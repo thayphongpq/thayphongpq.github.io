@@ -647,9 +647,15 @@
     thanCon(e).forEach(function (c) { c.classList.toggle("an-trang", c._phan !== e._trang); });
     if (e === slides[hienTai]) { san.scrollTop = 0; capNhatSo(); }
   }
-  window.addEventListener("resize", function () { if (slides[hienTai] && !BG.slides[hienTai].ppt) vuaSlide(slides[hienTai]); });
+  function vuaLai() { var e = slides[hienTai]; if (e && !BG.slides[hienTai].ppt) { var k = e._trang || 0; vuaSlide(e); if (k) hienTrang(e, k); capNhatSo(); } }
+  window.addEventListener("resize", vuaLai);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(vuaLai);
+  document.addEventListener("load", function (ev) { // ảnh trong slide đang chiếu vừa tải xong: đo lại
+    if (ev.target.tagName === "IMG" && slides[hienTai] && slides[hienTai].contains(ev.target)) vuaLai();
+  }, true);
   // Kiểm tra tràn chữ cả bài: mở trang với ?kiem-chu (in danh sách slide tràn ở cuối trang).
-  if (/[?&]kiem-chu/.test(location.search)) setTimeout(function kiem() {
+  if (/[?&]kiem-chu/.test(location.search)) (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function () { setTimeout(kiem, 800); });
+  function kiem() {
     var ds = [], nho = [], chia = [], i = 0;
     (function buoc() {
       if (i >= slides.length) {
@@ -675,14 +681,23 @@
       }
       den(i, true, true);
       setTimeout(function () {
+        var e = slides[i];
+        if (!BG.slides[i].ppt) { // chờ ảnh của slide tải xong rồi đo lại cho đúng
+          var cho = [].filter.call(e.querySelectorAll("img"), function (x) { return !x.complete; });
+          if (cho.length && !e._daCho) { e._daCho = 1; setTimeout(function () { vuaSlide(e); i = i; buoc2(); }, 1500); return; }
+          if (e._daCho) vuaSlide(e);
+        }
+        buoc2();
+      }, BG.slides[i].ppt ? 350 : 40);
+      function buoc2() {
         var e = slides[i], tran = BG.slides[i].ppt ? e.querySelectorAll(".ppt-chu.tran").length > 0 : e.classList.contains("tran");
         if (tran) ds.push(i + 1);
         if (!BG.slides[i].ppt && e._soTrang > 1) chia.push((i + 1) + "(" + e._soTrang + ")");
         if (BG.slides[i].ppt && e.querySelectorAll(".ppt-chu.nho").length) nho.push(i + 1);
         i++; buoc();
-      }, BG.slides[i].ppt ? 350 : 40);
+      }
     })();
-  }, 800);
+  }
   function tien() {
     if (dk && dk.tien()) { capNhatSo(); gui(); return; }
     var e = slides[hienTai];
