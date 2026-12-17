@@ -66,3 +66,34 @@ cd bai-giang && node ../cong-cu/chay.js "$PWD" tin10-bai18 # dựng thử toàn 
 ## 7. Vật lí
 
 Bài giảng song ngữ Vật lí 10, 12 (tệp `bai-giang/vl10-baiNN.js`, `vl12-baiNN.js`): xem `bai-giang/HUONG-DAN-VAT-LI.md`. Kiểm tra bài giảng: `node cong-cu/kiem-bai-giang.js bai-giang/vl10-bai14.js`.
+
+## 8. Cỡ chữ to trên slide (thêm 17/12/2026, đang bật cho Tin học 10)
+
+Thầy yêu cầu: tiếng Anh 26–28 pt cho nội dung, 30–32 pt cho tiêu đề và đề mục, tiếng Việt nhỏ hơn.
+
+**Quy đổi pt sang trang web.** Slide PowerPoint 16:9 rộng 13,333 inch = 960 pt. Trang web đặt cỡ chữ theo
+bề rộng slide đang hiện: `1 pt = bề rộng slide / 960`. Vì vậy chữ trên máy chiếu luôn đúng tỉ lệ như
+28 pt trong PowerPoint, dù màn hình to hay nhỏ. (Slide lấy từ PowerPoint gốc được vẽ trong khung
+1280 × 720 px, tức 1 pt = 4/3 px rồi thu phóng cả khung.)
+
+**Bật/tắt.** Lớp `chu-to` trên thẻ `<body>`. Tự bật cho mọi bài có mã bắt đầu `tin10-`
+(`bai-giang/trinh-chieu.js`, dòng có `body.classList.add("chu-to")`). Muốn bật/tắt riêng một bài:
+thêm `chuTo: true` hoặc `chuTo: false` vào `window.BAI_GIANG` trong tệp `.js` của bài.
+Muốn bật cho Tin 11: sửa `/^tin10-/` thành `/^tin1[01]-/`.
+
+**Đổi cỡ chữ.**
+- Slide thầy soạn trên web: `bai-giang/trinh-chieu.css`, khối "Chữ to cho học sinh ngồi xa".
+  Số `28` trong `* 28 / 960` là cỡ chữ nội dung (pt). Tiêu đề `h2` = `1.11em` (≈ 31 pt).
+  Bảng, câu hỏi, khung Python = `.93em` (≈ 26 pt). Tiếng Việt song ngữ = `.7em` (tiêu đề `.6em`).
+- Slide từ PowerPoint gốc: `bai-giang/trinh-chieu-pptx.js`, hàm `themDich`, dòng
+  `var muon = Math.max(pt, pt >= 28 ? 31 : 28);` (chữ gốc từ 28 pt coi là tiêu đề → 31 pt, còn lại → 28 pt).
+  Ô bảng của PowerPoint giữ cỡ gốc để không vỡ cột.
+
+**Khi chữ không vừa slide.** Trang tự làm theo thứ tự: thu nhỏ tiếng Việt → thu cả slide nhưng tiếng Anh
+không dưới 26 pt → nếu vẫn dài thì để slide cuộn xuống (đánh dấu `tran`). Với slide PowerPoint gốc,
+khung chữ có kích thước cố định nên trang lùi dần cỡ tiếng Anh về cỡ gốc của PowerPoint cho vừa khung
+(đánh dấu `nho` nếu dưới 26 pt). Muốn chữ to hơn ở những slide đó thì sửa khung chữ trong tệp PowerPoint gốc.
+
+**Kiểm tra.** Mở bài với `?kiem-chu`, ví dụ `bai-giang/tin10-bai05.html?kiem-chu`: trang tự lật hết các slide
+rồi ghi ở cuối trang slide nào còn tràn và slide PowerPoint nào tiếng Anh dưới 26 pt.
+`?kiem-chu=tat-ca` mở ở Bài 1 thì kiểm lần lượt cả khối, gom kết quả ở bài cuối.
