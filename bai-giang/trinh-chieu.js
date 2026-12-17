@@ -543,53 +543,77 @@
   }
   function boTrang(e) {
     thanCon(e).forEach(function (c) { c.classList.remove("an-trang"); });
-    if (e._goc) { // ghép lại bảng/danh sách đã tách
-      e._goc.forEach(function (g) { g.manh[0].parentNode.insertBefore(g.goc, g.manh[0]); g.manh.forEach(function (m) { m.remove(); }); });
+    if (e._goc) { // ghép lại khối đã tách: trả từng phần tử gốc về chỗ cũ (giữ nguyên nút bấm, sự kiện)
+      e._goc.slice().reverse().forEach(function (g) {
+        g.manh[0].parentNode.insertBefore(g.goc, g.manh[0]);
+        g.tra.forEach(function (t) { t.con.forEach(function (n) { t.cha.appendChild(n); }); });
+        g.manh.forEach(function (m) { m.remove(); });
+      });
       e._goc = null;
     }
     e._soTrang = 0; e._trang = 0;
   }
-  // Tách bảng (theo hàng, lặp lại hàng tiêu đề) hoặc danh sách (theo mục) thành các mảnh cao không quá cho.
-  function tachKhoi(e, c, cho) {
-    var bang = c.tagName === "TABLE" ? c : (c.children.length === 1 && c.firstElementChild.tagName === "TABLE" ? c.firstElementChild : null);
-    var ds = /^(UL|OL)$/.test(c.tagName) ? c : null;
-    if (!bang && !ds) return [c];
-    var hang, dau = null;
-    if (bang) {
-      var tb = bang.tBodies[0]; if (!tb) return [c];
-      hang = Array.prototype.slice.call(tb.rows);
-      dau = bang.tHead;
-      if (!dau && hang.length > 1 && hang[0].querySelector("th")) { dau = hang[0]; hang = hang.slice(1); }
-    } else hang = Array.prototype.slice.call(ds.children);
-    if (hang.length < 2) return [c];
-    var coDinh = caoKhoi(c) - hang.reduce(function (t, h) { return t + h.getBoundingClientRect().height; }, 0);
+  function laDs(c) { return /^(UL|OL)$/.test(c.tagName); }
+  function bangTrong(c) { return c.tagName === "TABLE" ? c : (c.children.length === 1 && c.firstElementChild.tagName === "TABLE" ? c.firstElementChild : null); }
+  function caoMuc(h) { var cs = getComputedStyle(h); return h.getBoundingClientRect().height + (parseFloat(cs.marginTop) || 0) + (parseFloat(cs.marginBottom) || 0); }
+  function chiaNhom(hang, coDinh, cho) {
     var nhom = [[]], cao = coDinh;
     hang.forEach(function (h) {
-      var hh = h.getBoundingClientRect().height + (ds ? (parseFloat(getComputedStyle(h).marginTop) || 0) + (parseFloat(getComputedStyle(h).marginBottom) || 0) : 0);
+      var hh = caoMuc(h);
       if (nhom[nhom.length - 1].length && cao + hh > cho) { nhom.push([]); cao = coDinh; }
       nhom[nhom.length - 1].push(h); cao += hh;
     });
+    return nhom;
+  }
+  // Tách một khối cao hơn khung thành các mảnh cao không quá cho. Phần tử gốc được chuyển (không sao chép)
+  // sang các mảnh để nút bấm, trò chơi vẫn chạy. Khối có thể là: bảng (lặp lại hàng tiêu đề), danh sách,
+  // hộp chứa một bảng/danh sách (nhãn đầu hộp lặp lại ở mỗi mảnh), hoặc hộp nhiều đoạn (chia theo đoạn).
+  function tachKhoi(e, c, cho) {
+    var con = Array.prototype.slice.call(c.children);
+    var T = (bangTrong(c) || laDs(c)) ? c : null, truoc = [], sau = [];
+    if (!T) {
+      var ung = con.filter(function (x) { return bangTrong(x) || laDs(x); });
+      if (ung.length === 1) { T = ung[0]; var i = con.indexOf(T); truoc = con.slice(0, i); sau = con.slice(i + 1); }
+    }
+    var bang = T && bangTrong(T), hang, dau = null, tb = null, cha;
+    if (bang) {
+      tb = bang.tBodies[0]; if (!tb) return [c];
+      hang = Array.prototype.slice.call(tb.rows);
+      if (!bang.tHead && hang.length > 1 && hang[0].querySelector("th")) { dau = hang[0]; hang = hang.slice(1); }
+      cha = tb;
+    } else if (T) { hang = Array.prototype.slice.call(T.children); cha = T; }
+    else { if (con.length < 2) return [c]; hang = con; cha = c; }
+    if (hang.length < 2) return [c];
+    var tong = hang.reduce(function (t, h) { return t + caoMuc(h); }, 0);
+    var nhom = chiaNhom(hang, caoKhoi(c) - tong, cho);
     if (nhom.length < 2) return [c];
-    var dem = 0, manh = nhom.map(function (n) {
-      var v = c.cloneNode(false), dich = v;
-      if (bang && bang !== c) { dich = bang.cloneNode(false); v.appendChild(dich); }
+    var dem = 0, cuoi = nhom.length - 1, manh = nhom.map(function (n, k) {
+      var v = c.cloneNode(false); v.removeAttribute("id");
+      if (T && T !== c) {
+        truoc.forEach(function (x) { v.appendChild(x.cloneNode(true)); });
+        var t2 = T.cloneNode(false); t2.removeAttribute("id"); v.appendChild(t2);
+        var dichT = t2;
+      } else var dichT = v;
       if (bang) {
-        if (bang.caption) dich.appendChild(bang.caption.cloneNode(true));
-        if (bang.tHead) dich.appendChild(bang.tHead.cloneNode(true));
+        var b2 = bang === T ? dichT : (function () { var b = bang.cloneNode(false); dichT.appendChild(b); return b; })();
+        if (bang.caption) b2.appendChild(bang.caption.cloneNode(true));
+        if (bang.tHead) b2.appendChild(bang.tHead.cloneNode(true));
         var tb2 = document.createElement("tbody");
-        if (!bang.tHead && dau) tb2.appendChild(dau.cloneNode(true));
-        n.forEach(function (h) { tb2.appendChild(h.cloneNode(true)); });
-        dich.appendChild(tb2);
+        if (dau) tb2.appendChild(dau.cloneNode(true));
+        n.forEach(function (h) { tb2.appendChild(h); });
+        b2.appendChild(tb2);
       } else {
-        if (c.tagName === "OL") v.start = (c.start || 1) + dem;
-        n.forEach(function (h) { v.appendChild(h.cloneNode(true)); });
+        if (T && T.tagName === "OL") dichT.start = (T.start || 1) + dem;
+        n.forEach(function (h) { dichT.appendChild(h); });
       }
+      if (k === cuoi) sau.forEach(function (x) { v.appendChild(x); });
       dem += n.length;
       return v;
     });
+    var tra = [{ cha: cha, con: hang }]; if (sau.length) tra.push({ cha: c, con: sau });
     manh.forEach(function (m) { c.parentNode.insertBefore(m, c); });
     c.remove();
-    (e._goc = e._goc || []).push({ goc: c, manh: manh });
+    (e._goc = e._goc || []).push({ goc: c, manh: manh, tra: tra });
     return manh;
   }
   function chiaTrang(e, gioi) {
@@ -599,7 +623,12 @@
     var cho = (gioi - dau - duoi) * 0.97;
     if (cho < 80) return false;
     var khoi = [];
-    con.forEach(function (c) { khoi = khoi.concat(caoKhoi(c) > cho ? tachKhoi(e, c, cho) : [c]); });
+    function tach(c, sau) { // tách khối quá cao, rồi tách tiếp mảnh vẫn quá cao (tối đa 3 lớp)
+      if (sau > 2 || caoKhoi(c) <= cho) return [c];
+      var m = tachKhoi(e, c, cho); if (m.length < 2) return m;
+      return m.reduce(function (t, x) { return t.concat(tach(x, sau + 1)); }, []);
+    }
+    con.forEach(function (c) { khoi = khoi.concat(tach(c, 0)); });
     var trang = 0, cao = 0;
     khoi.forEach(function (c) {
       var h = caoKhoi(c);
