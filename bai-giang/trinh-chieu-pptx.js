@@ -1769,6 +1769,14 @@
       });
       var m = p._mau;
       if (m) ["fontSize", "fontWeight", "fontStyle", "color", "fontFamily", "letterSpacing", "textShadow", "webkitTextStroke", "textDecoration"].forEach(function (k) { if (m.style[k]) t.style[k] = m.style[k]; });
+      // Chữ to (body.chu-to): tiếng Anh tối thiểu 28 pt, tiêu đề (cỡ gốc từ 28 pt) tối thiểu 31 pt.
+      // Khung 1280 px = 960 pt, nên 1 pt = 4/3 px; cỡ thật = cỡ em × cỡ khung chữ (10 px × tỉ lệ autofit).
+      if (document.body.classList.contains("chu-to")) {
+        var kh = p.closest(".ppt-chu-trong"), heSo = kh && kh._co ? kh._co / 10 : 1;
+        var goc = (parseFloat(t.style.fontSize) || 1.8 * 4 / 3) * 10 * heSo, pt = goc * 3 / 4;
+        var muon = Math.max(pt, pt >= 28 ? 31 : 28);
+        if (muon > pt) t.style.fontSize = (muon * 4 / 3 / 10 / heSo) + "em";
+      }
       o.appendChild(t);
       // Tiếng Anh là chủ đạo: đặt bản tiếng Anh lên trước, tiếng Việt của slide xuống dưới để giải nghĩa.
       var g = p.querySelector(":scope > .goc");
@@ -1784,7 +1792,8 @@
     if (!trang || !trang.isConnected) return;
     var ds = Array.prototype.slice.call(trang.querySelectorAll(".ppt-chu.co-dich"));
     if (!ds.length) return;
-    ds.forEach(function (o) { var t = o.firstChild; t.style.fontSize = t._co + "px"; });
+    var chuTo = document.body.classList.contains("chu-to");
+    ds.forEach(function (o) { var t = o.firstChild; t.style.fontSize = t._co + "px"; o.classList.remove("vi-nho", "tran"); });
     trang.classList.add("do-vi");
     var goc = ds.map(function (o) { var t = o.firstChild; return { h: t.scrollHeight, w: t.scrollWidth }; });
     trang.classList.remove("do-vi");
@@ -1794,6 +1803,23 @@
       var rongKhung = o.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
       var choH = Math.max(caoKhung, goc[i].h) + 1, choW = Math.max(rongKhung, goc[i].w) + 1;
       var tl = 1;
+      if (chuTo) {
+        // Chữ to: (1) thu nhỏ dòng tiếng Việt, (2) thu cả khung nhưng tiếng Anh không dưới 26 pt, (3) còn tràn thì đánh dấu.
+        o.classList.remove("vi-nho", "tran");
+        var vua = function () { return t.scrollHeight <= choH && t.scrollWidth <= choW; };
+        if (vua()) return;
+        o.classList.add("vi-nho");
+        if (vua()) return;
+        var nhoNhat = Infinity;
+        o.querySelectorAll(".dich-noi").forEach(function (x) { if (x.offsetParent) nhoNhat = Math.min(nhoNhat, parseFloat(getComputedStyle(x).fontSize)); });
+        var san = isFinite(nhoNhat) ? Math.min(1, 26 * 4 / 3 / nhoNhat) : 1;
+        for (var l2 = 0; l2 < 8 && !vua() && tl > san; l2++) {
+          tl = Math.max(san, tl * Math.max(0.85, Math.min(0.97, Math.sqrt(choH / t.scrollHeight))));
+          t.style.fontSize = (t._co * tl) + "px";
+        }
+        if (!vua()) o.classList.add("tran");
+        return;
+      }
       for (var lan = 0; lan < 8; lan++) {
         if (t.scrollHeight <= choH && t.scrollWidth <= choW) break;
         tl *= Math.max(0.6, Math.min(0.95, Math.sqrt(choH / t.scrollHeight)));

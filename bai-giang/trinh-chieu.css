@@ -343,3 +343,21 @@ body.may-chieu .slide { max-width: none; min-height: 100vh; border-radius: 0; bo
 body.ng-che .slide .cap > .vi, body.ng-che .ppt-dv.co-dich > .goc, body.ng-che .cau-chieu .vi { filter: blur(.32em); cursor: pointer; user-select: none; transition: filter .2s; }
 body.ng-che .slide .cap > .vi.lo-vi, body.ng-che .ppt-dv.co-dich > .goc.lo-vi, body.ng-che .cau-chieu .vi.lo-vi { filter: none; user-select: auto; }
 @media print { body.ng-che .vi, body.ng-che .goc { filter: none !important; } }
+
+/* ===== Chữ to cho học sinh ngồi xa (body.chu-to; bật cho Tin 10 từ 17/12/2026) =====
+   Quy đổi: slide PowerPoint 16:9 rộng 13,333 in = 960 pt. Trên web, cỡ chữ tính theo bề rộng slide:
+   1 pt = bề rộng slide / 960. Chữ tiếng Anh nội dung 28 pt (tối thiểu 26 pt khi phải thu cho vừa),
+   tiêu đề 31 pt; tiếng Việt nhỏ hơn (khoảng 20 pt). Đổi số 28 ở dưới để đổi cỡ chữ chung. */
+body.chu-to .san { container-type: inline-size; }
+body.chu-to .slide:not(.ppt) { font-size: calc(min(100cqw - 28px, 1400px) * 28 / 960 * var(--thu, 1)); }
+body.chu-to .slide h2 { font-size: 1.11em; }                 /* 31 pt */
+body.chu-to .slide.bia h2 { font-size: 1.6em; }
+body.chu-to .slide .hd { font-size: .72em; }
+body.chu-to .slide table, body.chu-to .py, body.chu-to .py__vao,
+body.chu-to .tro-choi, body.chu-to .hoi .chon button, body.chu-to .hoi .giai { font-size: .93em; } /* 26 pt */
+body.chu-to .slide code { font-size: 1em; }
+body.chu-to.ng-song .slide .cap > .vi { font-size: .7em; }   /* tiếng Việt ≈ 20 pt */
+body.chu-to.ng-song .slide h2.cap > .vi { font-size: .6em; }
+body.chu-to.ng-song .slide td .cap > .vi, body.chu-to.ng-song .slide th .cap > .vi { font-size: .78em; }
+body.chu-to.ng-song .slide.vi-nho .cap > .vi { font-size: .58em; }
+body.chu-to.ng-song .ppt-chu.vi-nho .ppt-dv.co-dich > .goc { font-size: .55em; }

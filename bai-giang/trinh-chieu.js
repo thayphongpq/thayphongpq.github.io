@@ -19,6 +19,8 @@
 
   function khoiDong() {
   var body = document.body;
+  // Chữ to cho học sinh ngồi xa: mặc định bật cho Tin 10; bài khác bật bằng chuTo: true trong tệp .js của bài.
+  if (BG.chuTo != null ? BG.chuTo : /^tin10-/.test(BG.ma)) body.classList.add("chu-to");
   var PP = BG.pptx ? window.PPTX : null;
   var tuDien = {};
   if (BG.dich) Object.keys(BG.dich).forEach(function (k) { tuDien[window.PPTX.chuanChu(k)] = BG.dich[k]; });
@@ -509,10 +511,42 @@
     document.querySelector(".duoi .tien-do i").style.width = (100 * (i + 1) / slides.length) + "%";
     dungDoc();
     dungGiang(s);
+    if (!s.ppt) vuaSlide(slides[i]);
     san.scrollTop = 0;
     if (!mayChieu) luu("slide", String(i));
     if (!khongGui) gui();
   }
+  // Chữ to: slide thường quá cao so với khung 16:9 thì thu nhỏ tiếng Việt, rồi thu cả slide
+  // nhưng tiếng Anh không dưới 26 pt (28 × 0,93); còn tràn thì đánh dấu .tran (cần chia slide).
+  function caoNoiDung(e) { var m = e.style.minHeight; e.style.minHeight = "0"; var h = e.scrollHeight; e.style.minHeight = m; return h; }
+  function vuaSlide(e) {
+    if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
+    e.classList.remove("vi-nho", "tran"); e.style.removeProperty("--thu");
+    var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
+    if (caoNoiDung(e) <= gioi) return false;
+    e.classList.add("vi-nho");
+    while (caoNoiDung(e) > gioi && thu > 0.93) { thu = Math.max(0.93, thu - 0.01); e.style.setProperty("--thu", thu); }
+    if (caoNoiDung(e) > gioi) { e.classList.add("tran"); return true; }
+    return false;
+  }
+  window.addEventListener("resize", function () { if (slides[hienTai] && !BG.slides[hienTai].ppt) vuaSlide(slides[hienTai]); });
+  // Kiểm tra tràn chữ cả bài: mở trang với ?kiem-chu (in danh sách slide tràn ở cuối trang).
+  if (/[?&]kiem-chu/.test(location.search)) setTimeout(function kiem() {
+    var ds = [], i = 0;
+    (function buoc() {
+      if (i >= slides.length) {
+        var o = tao("pre", "", "KIỂM TRA CHỮ " + BG.ma + ": " + (ds.length ? "tràn ở slide " + ds.join(", ") : "không slide nào tràn"));
+        o.id = "bao-cao-chu"; o.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;margin:0;padding:8px;font:14px monospace;white-space:pre-wrap";
+        document.body.appendChild(o); return;
+      }
+      den(i, true, true);
+      setTimeout(function () {
+        var e = slides[i], tran = BG.slides[i].ppt ? e.querySelectorAll(".ppt-chu.tran").length > 0 : e.classList.contains("tran");
+        if (tran) ds.push(i + 1);
+        i++; buoc();
+      }, BG.slides[i].ppt ? 350 : 40);
+    })();
+  }, 800);
   function tien() {
     if (dk && dk.tien()) { capNhatSo(); gui(); return; }
     if (hienTai < slides.length - 1) den(hienTai + 1);
@@ -591,6 +625,7 @@
     document.documentElement.lang = k === "vi" ? "vi" : "en";
     luu("ngu", k);
     if (dk) requestAnimationFrame(function () { if (dk) dk.vuaChu(); });
+    if (slides[hienTai] && !BG.slides[hienTai].ppt) vuaSlide(slides[hienTai]);
     if (!khongGui) gui();
   }
   // Chế độ che tiếng Việt: bấm vào dòng tiếng Việt bị làm mờ thì hiện nghĩa (không chuyển slide).
