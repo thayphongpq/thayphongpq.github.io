@@ -524,12 +524,18 @@
   function vuaSlide(e) {
     if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
     boTrang(e);
-    e.classList.remove("vi-nho", "tran"); e.style.removeProperty("--thu");
+    e.classList.remove("vi-nho", "tran"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
     e.classList.add("vi-nho");
     while (caoNoiDung(e) > gioi && thu > 0.93) { thu = Math.max(0.93, thu - 0.01); e.style.setProperty("--thu", thu); }
     if (caoNoiDung(e) <= gioi) return false;
+    // Có hình: thu hình (không thu chữ) xuống tới 24vh trước khi chia
+    if (e.querySelector("figure img")) {
+      for (var a = 42; a >= 24 && caoNoiDung(e) > gioi; a -= 3) e.style.setProperty("--anh", a + "vh");
+      if (caoNoiDung(e) <= gioi) return false;
+      e.style.removeProperty("--anh");
+    }
     // Vẫn dài: giữ chữ 28 pt, chia nội dung thành các phần (trang con) vừa khung; phím → / ← lật từng phần.
     e.style.removeProperty("--thu");
     if (chiaTrang(e, gioi)) return false;
@@ -577,8 +583,8 @@
     }
     var bang = T && bangTrong(T), hang, dau = null, tb = null, cha;
     if (bang) {
-      tb = bang.tBodies[0]; if (!tb) return [c];
-      hang = Array.prototype.slice.call(tb.rows);
+      tb = bang.tBodies[0] || bang; // bảng dựng bằng DOM có thể không có tbody
+      hang = Array.prototype.filter.call(tb.rows, function (r) { return r.parentNode === tb; });
       if (!bang.tHead && hang.length > 1 && hang[0].querySelector("th")) { dau = hang[0]; hang = hang.slice(1); }
       cha = tb;
     } else if (T) { hang = Array.prototype.slice.call(T.children); cha = T; }
