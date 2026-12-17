@@ -538,6 +538,7 @@
     }
     // Vẫn dài: giữ chữ 28 pt, chia nội dung thành các phần (trang con) vừa khung; phím → / ← lật từng phần.
     e.style.removeProperty("--thu");
+    if (e.querySelector(".tro-choi")) { e.style.setProperty("--thu", 0.93); e.classList.add("tran"); return true; } // trò chơi giữ nguyên một trang
     if (chiaTrang(e, gioi)) return false;
     e.classList.add("tran"); return true;
   }
