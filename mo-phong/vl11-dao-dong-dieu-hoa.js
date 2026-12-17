@@ -40,7 +40,9 @@
     const c = ctx; c.clearRect(0, 0, 640, 290); c.fillStyle = "#fff"; c.fillRect(0, 0, 640, 290);
     if (thuThach) {
       c.fillStyle = "#5b6877"; c.font = "16px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.textBaseline = "middle";
-      c.fillText(MP.t("Thử thách: hình chuyển động được ẩn, chỉ đọc đồ thị x(t)", "Challenge: the motion is hidden – use only the x–t graph"), 320, 145);
+      const n = MP.ngu(), vi = "Thử thách: hình chuyển động được ẩn, chỉ đọc đồ thị x(t)", en = "Challenge: the motion is hidden – use only the x–t graph";
+      if (n !== "en") c.fillText(vi, 320, n === "song" ? 130 : 145);
+      if (n !== "vi") { c.fillStyle = "#2a5d8f"; c.fillText(en, 320, n === "song" ? 160 : 145); }
       return;
     }
     const a = A(), Tv = T(), p = phi(), th = D.omega(Tv) * t + p, xv = D.x(a, Tv, p, t);
