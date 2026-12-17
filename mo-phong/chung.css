@@ -85,8 +85,8 @@ body { background: radial-gradient(1200px 500px at 10% -10%, #e4eef8 0%, transpa
 .ngu button:hover { background: rgba(255,255,255,.18); }
 .bai-sgk { background: rgba(255,255,255,.7); border-left: 4px solid var(--ly); border-radius: 0 10px 10px 0; padding: 8px 12px; }
 .hop { border: 1px solid rgba(23,40,59,.07); border-radius: 16px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(15,35,60,.05), 0 8px 24px rgba(15,35,60,.07); }
-.hop h2 { font-size: 1.05rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.hop h2::before { content: ""; width: 6px; height: 18px; border-radius: 3px; background: linear-gradient(var(--ly), #f08a5d); flex: none; }
+.hop h2 { font-size: 1.05rem; }
+.hop h2::before { content: ""; display: inline-block; vertical-align: -3px; margin-right: 8px; width: 6px; height: 18px; border-radius: 3px; background: linear-gradient(var(--ly), #f08a5d); flex: none; }
 canvas { border-radius: 12px; box-shadow: inset 0 0 0 1px rgba(23,40,59,.08); }
 .nut { border-radius: 999px; padding: 10px 18px; box-shadow: 0 2px 6px rgba(15,35,60,.18); transition: transform .12s, box-shadow .2s, filter .2s; }
 .nut:hover:not(:disabled) { filter: brightness(1.08); box-shadow: 0 4px 12px rgba(15,35,60,.24); }

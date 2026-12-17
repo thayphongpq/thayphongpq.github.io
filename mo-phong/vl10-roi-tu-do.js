@@ -17,7 +17,7 @@
     const xG = 260;
     // giá đỡ kim loại, chân đế và thước
     MP.bong(ctx); MP.kimLoai(ctx, xG - 70, 20, 12, 420); MP.bong(ctx, 0);
-    MP.bong(ctx); ctx.fillStyle = "#26384c"; ctx.beginPath(); ctx.roundRect(xG - 140, 432, 220, 14, 4); ctx.fill(); MP.bong(ctx, 0);
+    MP.bong(ctx); ctx.fillStyle = "#26384c"; ctx.beginPath(); ctx.roundRect(xG - 140, 437, 220, 10, 4); ctx.fill(); MP.bong(ctx, 0);
     MP.bong(ctx, .5); ctx.fillStyle = "#fff8e6"; ctx.fillRect(xG - 58, Y0, 22, 0.9 * TL); MP.bong(ctx, 0);
     ctx.strokeStyle = "#c9b48a"; ctx.strokeRect(xG - 58, Y0, 22, 0.9 * TL);
     ctx.fillStyle = "#5b6877"; ctx.font = "11px 'Be Vietnam Pro', Arial"; ctx.textAlign = "right"; ctx.textBaseline = "middle";
