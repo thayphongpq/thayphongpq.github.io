@@ -524,7 +524,7 @@
   function vuaSlide(e) {
     if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
     boTrang(e);
-    e.classList.remove("vi-nho", "tran"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh");
+    e.classList.remove("vi-nho", "tran", "gon"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
     e.classList.add("vi-nho");
@@ -538,7 +538,12 @@
     }
     // Vẫn dài: giữ chữ 28 pt, chia nội dung thành các phần (trang con) vừa khung; phím → / ← lật từng phần.
     e.style.removeProperty("--thu");
-    if (e.querySelector(".tro-choi")) { e.style.setProperty("--thu", 0.93); e.classList.add("tran"); return true; } // trò chơi giữ nguyên một trang
+    if (e.querySelector(".tro-choi")) { // trò chơi giữ nguyên một trang: gọn bảng điểm, thu ô chữ/thẻ (không thu lời dẫn)
+      e.style.setProperty("--thu", 0.93); e.classList.add("gon");
+      for (var tc = 0.95; tc >= 0.6 && caoNoiDung(e) > gioi; tc -= 0.05) e.style.setProperty("--tc", tc.toFixed(2));
+      if (caoNoiDung(e) <= gioi) return false;
+      e.classList.add("tran"); return true;
+    }
     if (chiaTrang(e, gioi)) return false;
     e.classList.add("tran"); return true;
   }
@@ -553,8 +558,8 @@
     if (e._goc) { // ghép lại khối đã tách: trả từng phần tử gốc về chỗ cũ (giữ nguyên nút bấm, sự kiện)
       e._goc.slice().reverse().forEach(function (g) {
         g.manh[0].parentNode.insertBefore(g.goc, g.manh[0]);
-        g.tra.forEach(function (t) { t.con.forEach(function (n) { t.cha.appendChild(n); }); });
-        g.manh.forEach(function (m) { m.remove(); });
+        g.tra.forEach(function (t) { t.con.forEach(function (n) { n.classList.remove("cot-don"); t.cha.appendChild(n); }); });
+        g.manh.forEach(function (m) { if (!g.tra.some(function (t) { return t.con.indexOf(m) >= 0; })) m.remove(); });
       });
       e._goc = null;
     }
@@ -577,6 +582,12 @@
   // hộp chứa một bảng/danh sách (nhãn đầu hộp lặp lại ở mỗi mảnh), hoặc hộp nhiều đoạn (chia theo đoạn).
   function tachKhoi(e, c, cho) {
     var con = Array.prototype.slice.call(c.children);
+    if (c.classList.contains("cot") && con.length > 1) { // hai cột quá cao: xếp từng cột thành khối riêng (rồi chia tiếp)
+      con.forEach(function (x) { x.classList.add("cot-don"); c.parentNode.insertBefore(x, c); });
+      c.remove();
+      (e._goc = e._goc || []).push({ goc: c, manh: con, tra: [{ cha: c, con: con }] });
+      return con;
+    }
     var T = (bangTrong(c) || laDs(c)) ? c : null, truoc = [], sau = [];
     if (!T) {
       var ung = con.filter(function (x) { return bangTrong(x) || laDs(x); });

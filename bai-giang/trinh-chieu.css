@@ -380,3 +380,13 @@ body.chu-to .hoi .phan-hoi { margin-top: .15em; min-height: 0; }
 body.chu-to .slide .nhan-them { top: .3em; right: 4.2em; font-size: .45em; }
 /* Slide dài được chia thành phần (trang con): chỉ hiện phần đang chiếu. */
 .slide > .an-trang { display: none !important; }
+
+/* Trò chơi quá cao (chữ to): bảng điểm gọn một dòng, thu ô chữ/thẻ theo --tc; lời dẫn giữ cỡ */
+body.chu-to .slide.gon .bang-diem { font-size: calc(.8em * var(--tc, 1)); margin-bottom: .3em; }
+body.chu-to .slide.gon .bang-diem .doi { display: flex; align-items: center; gap: .45em; padding: .1em .5em; min-width: 0; }
+body.chu-to .slide.gon .bang-diem .ten-doi .vi { display: none; }
+body.chu-to .slide.gon .bang-diem .so-diem { font-size: 1.4em; }
+body.chu-to .slide.gon .bang-diem .chinh-doi { flex-direction: row; }
+body.chu-to .slide.gon .luoi, body.chu-to .slide.gon .cac-hop { font-size: calc(1em * var(--tc, 1)); }
+body.chu-to .slide.gon .cot-the, body.chu-to .slide.gon .the-hop { font-size: calc(1em * max(var(--tc, 1), .86)); }
+body.chu-to .slide.gon .o-chu .goi-y-hang { min-height: 0; }
