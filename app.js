@@ -94,6 +94,23 @@
     return Object.assign({}, t, { mon: "Vật lý", thuTu: i, slug: taoSlug(t.ten, slugTN) });
   });
 
+  /* ----- Mô phỏng song ngữ do Góc Lý - Tin tự viết (thư mục mo-phong/) ----- */
+  const MO_PHONG_TU = [
+    { ten: "Rơi tự do – Đo gia tốc rơi tự do", lop: "10", bai: "Bài 10, 11", tep: "vl10-roi-tu-do.html", anh: "roi-tu-do.svg" },
+    { ten: "Dao động điều hoà", lop: "11", bai: "Bài 1, 2, 3", tep: "vl11-dao-dong-dieu-hoa.html", anh: "dao-dong.svg" },
+    { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
+  ];
+  function theMoPhong(t) {
+    return '<a class="the-tn the-tn--tu ' + mauMon("Vật lý", t.lop) + '" href="mo-phong/' + esc(t.tep) + '"><span class="the-tn__anh">' +
+      '<img loading="lazy" alt="" src="mo-phong/anh/' + esc(t.anh) + '"></span>' +
+      '<span class="the-tn__chu"><span class="nhan-moi">Song ngữ · có phiếu học tập</span><b>' + esc(t.ten) + '</b><span class="phu">Vật lý ' + esc(t.lop) + " · " + esc(t.bai) + "</span></span></a>";
+  }
+  function luoiMoPhong(lop, dsPhet) {
+    const tu = MO_PHONG_TU.filter(function (t) { return t.lop === lop; });
+    if (!tu.length) return luoiThiNghiem(dsPhet);
+    return '<div class="luoi-tn">' + tu.map(theMoPhong).join("") + dsPhet.map(theThiNghiem).join("") + "</div>";
+  }
+
   /* ----- Thí nghiệm ảo (mô phỏng PhET tiếng Việt) ----- */
   const PHET = "https://phet.colorado.edu/sims/html/";
   function theThiNghiem(t) {
@@ -114,22 +131,22 @@
       document.title = t.ten + " - Thí nghiệm ảo - " + THONG_TIN.tenTrang;
       const link = PHET + t.phet + "/latest/" + t.phet + "_vi.html";
       const khac = dsThiNghiem.filter(function (x) { return x !== t && x.lop === t.lop && capCua(x) === capCua(t); });
-      return '<a class="quay-lai" href="#/thi-nghiem">‹ Thí nghiệm ảo</a>' + dauMuc(t.ten, "Vật lý · " + tenLop(t) + (t.chuDe ? " · " + t.chuDe : "")) +
+      return '<a class="quay-lai" href="#/thi-nghiem">‹ Mô phỏng – Thí nghiệm ảo</a>' + dauMuc(t.ten, "Vật lý · " + tenLop(t) + (t.chuDe ? " · " + t.chuDe : "")) +
         (t.moTa ? '<p class="xem__mota">' + esc(t.moTa) + "</p>" : "") +
         '<div class="khung-tn"><iframe src="' + link + '" title="' + esc(t.ten) + '" allowfullscreen></iframe></div>' +
         '<p class="phu">Mô phỏng của PhET, Đại học Colorado Boulder (miễn phí, giấy phép CC-BY). Trên điện thoại nên xoay ngang màn hình hoặc mở toàn màn hình.</p>' +
         '<a class="nut" target="_blank" rel="noopener" href="' + link + '">Mở toàn màn hình ↗</a>' +
         (khac.length ? '<div style="height:32px"></div>' + khoi("Thí nghiệm khác của " + tenLop(t), luoiThiNghiem(khac)) : "");
     }
-    document.title = "Thí nghiệm ảo - " + THONG_TIN.tenTrang;
+    document.title = "Mô phỏng – Thí nghiệm ảo - " + THONG_TIN.tenTrang;
     const nhom = [["10", "Vật lý 10"], ["11", "Vật lý 11"], ["12", "Vật lý 12"], ["HSG-THCS", "Ôn thi HSG THCS"], ["HSG-THPT", "Ôn thi HSG THPT"]];
-    return dauMuc("Thí nghiệm ảo Vật lý", "Mô phỏng PhET bằng tiếng Việt: em tự thay đổi thông số, quan sát hiện tượng và rút ra quy luật. Chạy ngay trên máy tính và điện thoại, không cần cài đặt.") +
+    return dauMuc("Mô phỏng – Thí nghiệm ảo Vật lý", "Em tự thay đổi thông số, đo đạc, quan sát hiện tượng và rút ra quy luật. Thẻ “Song ngữ” là mô phỏng do Góc Lý - Tin tự viết theo bài SGK Kết nối tri thức, có phiếu học tập Việt – Anh; các thẻ còn lại là mô phỏng PhET tiếng Việt. Chạy ngay trên máy tính và điện thoại, không cần cài đặt.") +
       '<div class="loc"><div class="loc__hang"><span class="loc__ten">Khối</span>' +
       [["", "Tất cả"]].concat(nhom.filter(function (n) { return dsThiNghiem.some(hopLopTN(n[0])); })).map(function (n) {
         return '<button type="button" class="chip" data-loc="lop" data-giatri="' + n[0] + '" aria-pressed="' + (boLoc.lop === n[0]) + '">' + esc(n[1].replace("Vật lý ", "Lớp ").replace("Ôn thi ", "")) + "</button>";
       }).join("") + "</div></div>" +
       nhom.filter(function (n) { return (!boLoc.lop || boLoc.lop === n[0]) && dsThiNghiem.some(hopLopTN(n[0])); }).map(function (n) {
-        return khoi(n[1], luoiThiNghiem(dsThiNghiem.filter(hopLopTN(n[0]))));
+        return khoi(n[1], luoiMoPhong(n[0], dsThiNghiem.filter(hopLopTN(n[0]))));
       }).join("");
   }
 
@@ -616,7 +633,7 @@
         '<a class="nut" href="#/song-ngu">Vào học song ngữ ›</a></div>') +
       khoi("Công cụ học tập", '<div class="lien-ket">' + [
         ["#/giao-vien", "Dạy bằng tiếng Anh (giáo viên)", "Lộ trình tự học miễn phí để dạy Lý – Tin song ngữ: nghe, nói, chép chính tả, kịch bản tiết dạy"],
-        ["#/thi-nghiem", "Thí nghiệm ảo Vật lý", dsThiNghiem.length + " mô phỏng PhET tiếng Việt, tự làm thí nghiệm ngay trên trang"],
+        ["#/thi-nghiem", "Mô phỏng – Thí nghiệm ảo Vật lý", MO_PHONG_TU.length + " mô phỏng song ngữ tự viết và " + dsThiNghiem.length + " mô phỏng PhET tiếng Việt, tự làm thí nghiệm ngay trên trang"],
         ["#/python", "Chạy Python trực tuyến", "Viết và chạy chương trình Python không cần cài đặt"],
         ["#/ket-qua", "Kết quả của em", "Xem lại điểm các bài đã làm và theo dõi tiến bộ"],
         ["#/tro-choi", "Leo tháp kiến thức", "Trò chơi trả lời nhanh 15 câu hỏi"]
@@ -723,7 +740,7 @@
     const vdLop = dsVideo.filter(hop);
     if (vdLop.length || !baiGiang) muc.push(["video", "Video bài giảng", luoiVideo(vdLop, "Video bài giảng sắp có.")]);
     const tnLop = mon === "Vật lý" ? dsThiNghiem.filter(function (t) { return t.lop === lop; }) : [];
-    if (tnLop.length) muc.push(["thi-nghiem", "Thí nghiệm ảo", luoiThiNghiem(tnLop)]);
+    if (tnLop.length) muc.push(["thi-nghiem", "Mô phỏng – Thí nghiệm ảo", luoiMoPhong(lop, tnLop)]);
     if (mon === "Tin học") muc.push(["python", "Chạy Python trực tuyến", '<div class="song-ngu-gt"><p>Viết và chạy thử chương trình Python ngay trên trang, không cần cài đặt; có sẵn chương trình mẫu.</p><a class="nut" href="#/python">Mở trình chạy Python ›</a></div>']);
     return '<a class="quay-lai" href="#/' + duongMon(mon) + '">‹ ' + esc(mon) + "</a>" +
       dauMuc(mon + " " + lop, baiGiang ? "Mở bài giảng để dạy ngay; bên cạnh mỗi bài có tóm tắt, trò chơi và đề trắc nghiệm cho học sinh." : lop === "12" ? "Luyện trắc nghiệm, đọc bài giảng, xem video và thi thử tốt nghiệp THPT ngay trên trang." : "Luyện trắc nghiệm, đọc bài giảng và xem video ngay trên trang.") +
