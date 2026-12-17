@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Dao động điều hoà | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng dao động điều hoà: hình chiếu chuyển động tròn đều, đồ thị li độ, vận tốc, gia tốc (Vật lí 11, Bài 1, 2, 3 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=1">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Dao động điều hoà</span><span class="en">Simple harmonic motion</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 1: Dao động điều hoà; Bài 2: Mô tả dao động điều hoà; Bài 3: Vận tốc, gia tốc trong dao động điều hoà (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lessons 1–3: Simple harmonic motion; describing SHM; velocity and acceleration in SHM</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="290" aria-label="Điểm M chuyển động tròn đều và hình chiếu P của nó trên trục Ox; con lắc lò xo dao động cùng li độ"></canvas>
+      </div>
+      <div class="hop">
+        <canvas id="dt" width="640" height="460" aria-label="Đồ thị li độ, vận tốc, gia tốc theo thời gian"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien" id="bang-dk">
+        <div class="dk-dong">
+          <label for="A"><span><span class="vi">Biên độ</span><span class="en">Amplitude</span>, A</span><output id="A-ra"></output></label>
+          <input type="range" id="A" min="1" max="10" step="1" value="6">
+        </div>
+        <div class="dk-dong">
+          <label for="T"><span><span class="vi">Chu kì</span><span class="en">Period</span>, T</span><output id="T-ra"></output></label>
+          <input type="range" id="T" min="0.5" max="4" step="0.5" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="phi"><span><span class="vi">Pha ban đầu</span><span class="en">Initial phase</span>, φ</span><output id="phi-ra"></output></label>
+          <input type="range" id="phi" min="-5" max="6" step="1" value="0">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="vecto" checked> <span><span class="vi">Hiện vectơ vận tốc, gia tốc</span><span class="en">Show velocity and acceleration vectors</span></span></label>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Tạm dừng</span><span class="en">Pause</span></button>
+          <button type="button" class="nut nut--phu" id="dau"><span class="vi">Về t = 0</span><span class="en">Reset to t = 0</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <p class="cong-thuc" id="pt"></p>
+      </div>
+      <div class="hop thu-thach">
+        <h2><span class="vi">Thử thách: đọc đồ thị</span><span class="en">Challenge: read the graph</span></h2>
+        <p><span class="vi">Máy chọn ngẫu nhiên A, T, φ và chỉ cho xem đồ thị x(t). Em đọc đồ thị rồi nhập kết quả.</span><span class="en dong">The computer picks A, T and φ at random and shows only the x–t graph. Read the graph and enter your answers.</span></p>
+        <div class="hang-nut"><button type="button" class="nut" id="tt-bat"><span class="vi">Bắt đầu thử thách</span><span class="en">Start a challenge</span></button></div>
+        <div id="tt-o" class="an">
+          <div class="dk-dong"><label for="tt-A">A (cm)</label><input id="tt-A" inputmode="decimal"></div>
+          <div class="dk-dong"><label for="tt-T">T (s)</label><input id="tt-T" inputmode="decimal"></div>
+          <div class="dk-dong"><label for="tt-phi">φ (rad)</label><select id="tt-phi"></select></div>
+          <div class="hang-nut">
+            <button type="button" class="nut nut--ly" id="tt-kiem"><span class="vi">Kiểm tra</span><span class="en">Check</span></button>
+            <button type="button" class="nut nut--phu" id="tt-thoi"><span class="vi">Thoát thử thách</span><span class="en">Leave the challenge</span></button>
+          </div>
+          <div class="ket-qua" id="tt-kq" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <ol>
+          <li><span class="vi">Đặt φ = 0. Khi M ở vị trí nào trên đường tròn thì P ở biên dương? Ở vị trí cân bằng?</span><span class="en dong">Set φ = 0. Where is M on the circle when P is at the positive extreme? At equilibrium?</span></li>
+          <li><span class="vi">Quan sát ba đồ thị: v sớm pha bao nhiêu so với x? a ngược pha với x nghĩa là gì?</span><span class="en dong">Look at the three graphs. By how much does v lead x? What does “a is in antiphase with x” mean?</span></li>
+          <li><span class="vi">Tăng T lên gấp đôi, giữ A. v<sub>max</sub> và a<sub>max</sub> thay đổi thế nào? Kiểm tra bằng công thức v<sub>max</sub> = ωA, a<sub>max</sub> = ω²A.</span><span class="en dong">Double T and keep A. How do v<sub>max</sub> and a<sub>max</sub> change? Check with v<sub>max</sub> = ωA and a<sub>max</sub> = ω²A.</span></li>
+          <li><span class="vi">Ở vị trí nào tốc độ lớn nhất? Gia tốc bằng 0?</span><span class="en dong">Where is the speed greatest? Where is the acceleration zero?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. x = A cos(ωt + φ), v = −ωA sin(ωt + φ), a = −ω²x, ω = 2π/T.</span><span class="en dong">Simulation written for Góc Lý - Tin.</span></footer>
+<script src="chung.js?v=1"></script>
+<script src="loi/dao-dong.js?v=1"></script>
+<script src="vl11-dao-dong-dieu-hoa.js?v=1"></script>
+</body>
+</html>

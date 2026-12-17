@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Hiện tượng phóng xạ – Chu kì bán rã | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng ngẫu nhiên sự phân rã phóng xạ, định luật phóng xạ N = N0·2^(−t/T) và đo chu kì bán rã (Vật lí 12, Bài 23 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=1">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Hiện tượng phóng xạ – Chu kì bán rã</span><span class="en">Radioactive decay – Half-life</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 23: Hiện tượng phóng xạ (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 23: Radioactivity</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="330" aria-label="Mẫu chất: mỗi chấm là một hạt nhân; chấm cam chưa phân rã, chấm xám đã phân rã"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Số hạt nhân còn lại theo thời gian</span><span class="en">Number of undecayed nuclei against time</span></h2>
+        <canvas id="dt" width="640" height="300" aria-label="Đồ thị N theo t: điểm mô phỏng và đường lí thuyết"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="chat"><span class="vi">Chất phóng xạ</span><span class="en">Radioactive isotope</span></label>
+        <select id="chat"></select>
+        <p class="cong-thuc" id="pu"></p>
+        <label for="n0"><span class="vi">Số hạt nhân ban đầu</span><span class="en">Initial number of nuclei</span>, N₀</label>
+        <select id="n0"><option value="100">100</option><option value="400" selected>400</option><option value="2500">2500</option></select>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25 T / s</option><option value="0.5" selected>0,5 T / s</option><option value="1">1 T / s</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Bắt đầu</span><span class="en">Start</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Reset</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">So sánh với định luật phóng xạ</span><span class="en">Compare with the decay law</span></h2>
+        <div class="bang-cuon"><table>
+          <thead><tr><th>t</th><th>N <span class="vi">(mô phỏng)</span><span class="en">(simulated)</span></th><th>N₀·2<sup>−t/T</sup></th></tr></thead>
+          <tbody id="bang"></tbody>
+        </table></div>
+      </div>
+      <div class="hop thu-thach">
+        <h2><span class="vi">Thử thách: đo chu kì bán rã của chất X</span><span class="en">Challenge: find the half-life of substance X</span></h2>
+        <p><span class="vi">Chọn “Chất bí ẩn X” ở trên, cho chạy rồi đọc đồ thị: sau bao lâu số hạt nhân còn lại một nửa?</span><span class="en dong">Choose “Mystery substance X” above, run it and read the graph: how long until half the nuclei are left?</span></p>
+        <div class="dk-dong"><label for="tt-T">T (<span class="vi">ngày</span><span class="en">days</span>)</label><input id="tt-T" inputmode="decimal"></div>
+        <div class="hang-nut"><button type="button" class="nut" id="tt-kiem"><span class="vi">Kiểm tra</span><span class="en">Check</span></button></div>
+        <div class="ket-qua" id="tt-kq" aria-live="polite"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <ol>
+          <li><span class="vi">Có thể đoán trước hạt nhân nào sẽ phân rã tiếp theo không? Vì sao?</span><span class="en dong">Can you predict which nucleus will decay next? Why or why not?</span></li>
+          <li><span class="vi">Sau T, 2T, 3T thì N còn khoảng bao nhiêu phần N₀? So với bảng.</span><span class="en dong">What fraction of N₀ is left after T, 2T and 3T? Compare with the table.</span></li>
+          <li><span class="vi">Chạy với N₀ = 100 rồi N₀ = 2500. Trường hợp nào điểm mô phỏng bám sát đường lí thuyết hơn? Giải thích.</span><span class="en dong">Run with N₀ = 100, then N₀ = 2500. In which case do the points follow the theory curve more closely? Explain.</span></li>
+          <li><span class="vi">Độ phóng xạ H = λN giảm theo thời gian như thế nào?</span><span class="en dong">How does the activity H = λN change with time?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Chu kì bán rã lấy theo số liệu hạt nhân (làm tròn). Mỗi hạt nhân phân rã ngẫu nhiên, độc lập với các hạt khác.</span><span class="en dong">Simulation written for Góc Lý - Tin. Half-lives from nuclear data (rounded). Each nucleus decays at random, independently of the others.</span></footer>
+<script src="chung.js?v=1"></script>
+<script src="loi/phong-xa.js?v=1"></script>
+<script src="vl12-phong-xa.js?v=1"></script>
+</body>
+</html>

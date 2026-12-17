@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Rơi tự do – Đo gia tốc rơi tự do | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thí nghiệm đo gia tốc rơi tự do bằng cổng quang điện và đồng hồ đo thời gian hiện số (Vật lí 10, Bài 10, 11 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=1">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Rơi tự do – Đo gia tốc rơi tự do</span><span class="en">Free fall – Measuring g</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 10: Sự rơi tự do; Bài 11: Thực hành đo gia tốc rơi tự do (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 10: Free fall; Lesson 11: Practical – measuring the free-fall acceleration</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="460" aria-label="Bộ thí nghiệm: nam châm điện giữ viên bi, cổng quang E và F, đồng hồ đo thời gian"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị s theo t²</span><span class="en">Graph of s against t²</span></h2>
+        <canvas id="dt" width="640" height="300" aria-label="Đồ thị quãng đường theo bình phương thời gian"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <div class="dk-dong">
+          <label for="s"><span><span class="vi">Khoảng cách EF</span><span class="en">Distance EF</span>, s</span><output id="s-ra">0,500 m</output></label>
+          <input type="range" id="s" min="0.10" max="0.90" step="0.05" value="0.50">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="can"> <span><span class="vi">Có lực cản không khí</span><span class="en">With air resistance</span></span></label>
+        <select id="vat" aria-label="Vật rơi / Falling object">
+          <option value="bi">Viên bi thép 16 mm · steel ball</option>
+          <option value="bong">Quả bóng bàn 40 mm · table-tennis ball</option>
+        </select>
+        <label class="dk-chon"><input type="checkbox" id="cham"> <span><span class="vi">Chiếu chậm 10 lần</span><span class="en">Slow motion ×10</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả vật</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>s (m)</th><th>t (s)</th><th>t² (s²)</th><th>g = 2s/t² (m/s²)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu thực hành</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo gia tốc rơi tự do g bằng cổng quang điện và đồng hồ đo thời gian hiện số; tính sai số phép đo.</span><span class="en dong">Measure the free-fall acceleration g with light gates and a digital timer, and work out the uncertainty.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt s = 0,50 m. Bấm <b>Thả vật</b> 5 lần, ghi t.</span><span class="en dong">Set s = 0.50 m. Press <b>Release</b> five times and record t.</span></li>
+          <li><span class="vi">Tính <span class="cong-thuc">g = 2s/t²</span>, giá trị trung bình và sai số tuyệt đối.</span><span class="en dong">Calculate g = 2s/t², the mean value and the absolute uncertainty.</span></li>
+          <li><span class="vi">Đổi s từ 0,20 m đến 0,90 m, mỗi lần thả 1 – 2 lần. Đồ thị s theo t² là đường thẳng qua gốc, hệ số góc bằng g/2.</span><span class="en dong">Change s from 0.20 m to 0.90 m. The graph of s against t² is a straight line through the origin with gradient g/2.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao các lần đo t ở cùng s không bằng nhau hoàn toàn?</span><span class="en dong">Why are repeated readings of t at the same s not exactly equal?</span></li>
+          <li><span class="vi">Bật “Có lực cản không khí” và chọn quả bóng bàn. g đo được lớn hơn hay nhỏ hơn? Vì sao?</span><span class="en dong">Switch on air resistance and choose the table-tennis ball. Is the measured g larger or smaller? Why?</span></li>
+          <li><span class="vi">Nếu đồ thị s theo t² không đi qua gốc toạ độ thì có thể do sai số hệ thống nào?</span><span class="en dong">If the s–t² graph does not pass through the origin, what systematic error could cause it?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Giá trị g đặt sẵn 9,78 m/s² (gần đúng ở Việt Nam); thời gian đo có sai số ngẫu nhiên khoảng 0,002 s như đồng hồ thật.</span><span class="en dong">Simulation written for Góc Lý - Tin. g is set to 9.78 m/s²; timer readings include a random error of about 0.002 s, as with a real timer.</span></footer>
+<script src="chung.js?v=1"></script>
+<script src="loi/roi-tu-do.js?v=1"></script>
+<script src="vl10-roi-tu-do.js?v=1"></script>
+</body>
+</html>
