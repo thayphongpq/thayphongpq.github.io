@@ -532,10 +532,11 @@
   window.addEventListener("resize", function () { if (slides[hienTai] && !BG.slides[hienTai].ppt) vuaSlide(slides[hienTai]); });
   // Kiểm tra tràn chữ cả bài: mở trang với ?kiem-chu (in danh sách slide tràn ở cuối trang).
   if (/[?&]kiem-chu/.test(location.search)) setTimeout(function kiem() {
-    var ds = [], i = 0;
+    var ds = [], nho = [], i = 0;
     (function buoc() {
       if (i >= slides.length) {
-        var o = tao("pre", "", "KIỂM TRA CHỮ " + BG.ma + ": " + (ds.length ? "tràn ở slide " + ds.join(", ") : "không slide nào tràn"));
+        var o = tao("pre", "", "KIỂM TRA CHỮ " + BG.ma + ": " + (ds.length ? "tràn ở slide " + ds.join(", ") : "không slide nào tràn") +
+          (nho.length ? " | slide PowerPoint gốc có khung chật, tiếng Anh dưới 26 pt: " + nho.join(", ") : ""));
         o.id = "bao-cao-chu"; o.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;margin:0;padding:8px;font:14px monospace;white-space:pre-wrap";
         document.body.appendChild(o); return;
       }
@@ -543,6 +544,7 @@
       setTimeout(function () {
         var e = slides[i], tran = BG.slides[i].ppt ? e.querySelectorAll(".ppt-chu.tran").length > 0 : e.classList.contains("tran");
         if (tran) ds.push(i + 1);
+        if (BG.slides[i].ppt && e.querySelectorAll(".ppt-chu.nho").length) nho.push(i + 1);
         i++; buoc();
       }, BG.slides[i].ppt ? 350 : 40);
     })();

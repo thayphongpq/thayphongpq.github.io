@@ -350,7 +350,17 @@ body.ng-che .slide .cap > .vi.lo-vi, body.ng-che .ppt-dv.co-dich > .goc.lo-vi, b
    tiêu đề 31 pt; tiếng Việt nhỏ hơn (khoảng 20 pt). Đổi số 28 ở dưới để đổi cỡ chữ chung. */
 body.chu-to .san { container-type: inline-size; }
 body.chu-to .slide:not(.ppt) { font-size: calc(min(100cqw - 28px, 1400px) * 28 / 960 * var(--thu, 1)); }
-body.chu-to .slide h2 { font-size: 1.11em; }                 /* 31 pt */
+/* Chữ to thì lề và khoảng cách gọn lại (tính theo em nên lớn theo chữ) để slide vừa khung 16:9 hơn. */
+body.chu-to .slide:not(.ppt):not(.bia) { padding: .7em 1.3em .6em; border-top-width: .22em; line-height: 1.3; }
+body.chu-to .slide .hd { margin-bottom: .15em; }
+body.chu-to .slide p { margin: .15em 0 .35em; }
+body.chu-to .slide ul, body.chu-to .slide ol { margin: .1em 0 .35em; padding-left: 1.1em; }
+body.chu-to .slide li { margin: .08em 0; }
+body.chu-to .slide th, body.chu-to .slide td { padding: .12em .45em; }
+body.chu-to .slide table { margin: .2em 0 .4em; }
+body.chu-to .slide pre { margin: .3em 0; padding: .4em .7em; }
+body.chu-to .slide figure img { max-height: 46vh; }
+body.chu-to .slide h2 { font-size: 1.11em; margin: 0 0 .3em; }  /* 31 pt */
 body.chu-to .slide.bia h2 { font-size: 1.6em; }
 body.chu-to .slide .hd { font-size: .72em; }
 body.chu-to .slide table, body.chu-to .py, body.chu-to .py__vao,
