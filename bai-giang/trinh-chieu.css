@@ -371,3 +371,10 @@ body.chu-to.ng-song .slide h2.cap > .vi { font-size: .6em; }
 body.chu-to.ng-song .slide td .cap > .vi, body.chu-to.ng-song .slide th .cap > .vi { font-size: .78em; }
 body.chu-to.ng-song .slide.vi-nho .cap > .vi { font-size: .58em; }
 body.chu-to.ng-song .ppt-chu.vi-nho .ppt-dv.co-dich > .goc { font-size: .55em; }
+/* Chữ to: câu hỏi trắc nghiệm xếp phương án 2 cột, nhãn "Phần thêm" không đè đồng hồ. */
+body.chu-to .hoi { padding: .35em .7em; margin: .35em 0; }
+body.chu-to .hoi .cau { margin-bottom: .2em; }
+body.chu-to .hoi .chon { grid-template-columns: 1fr 1fr; gap: .25em .4em; }
+body.chu-to .hoi .chon button { padding: .2em .5em; }
+body.chu-to .hoi .phan-hoi { margin-top: .15em; min-height: 0; }
+body.chu-to .slide .nhan-them { top: .3em; right: 4.2em; font-size: .45em; }

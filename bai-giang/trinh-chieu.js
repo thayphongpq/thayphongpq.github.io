@@ -538,7 +538,22 @@
         var o = tao("pre", "", "KIỂM TRA CHỮ " + BG.ma + ": " + (ds.length ? "tràn ở slide " + ds.join(", ") : "không slide nào tràn") +
           (nho.length ? " | slide PowerPoint gốc có khung chật, tiếng Anh dưới 26 pt: " + nho.join(", ") : ""));
         o.id = "bao-cao-chu"; o.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99;background:#fff;color:#000;margin:0;padding:8px;font:14px monospace;white-space:pre-wrap";
-        document.body.appendChild(o); return;
+        document.body.appendChild(o);
+        // ?kiem-chu=tat-ca: kiểm lần lượt mọi bài cùng khối (tin10-bai01 → bài cuối), gom kết quả ở bài cuối.
+        if (/[?&]kiem-chu=tat-ca/.test(location.search)) {
+          var m = /^(.*-bai)(\d+)$/.exec(BG.ma), kq = [];
+          try { kq = JSON.parse(sessionStorage.getItem("kiem-chu") || "[]"); } catch (e) { kq = []; }
+          if (m && +m[2] === 1) kq = [];
+          kq.push(o.textContent.replace("KIỂM TRA CHỮ ", ""));
+          sessionStorage.setItem("kiem-chu", JSON.stringify(kq));
+          if (m) {
+            var sau = m[1] + String(+m[2] + 1).padStart(m[2].length, "0") + ".html?kiem-chu=tat-ca";
+            fetch(sau, { method: "HEAD" }).then(function (r) {
+              if (r.ok) location.href = sau; else o.textContent = "XONG KIỂM TRA CẢ KHỐI\n" + kq.join("\n");
+            });
+          }
+        }
+        return;
       }
       den(i, true, true);
       setTimeout(function () {
