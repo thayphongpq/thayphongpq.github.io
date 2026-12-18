@@ -104,5 +104,6 @@
   $("xoa").addEventListener("click", function () { du.length = 0; bang(); nhan(); });
   MP.khiDoiNgu(function () { nhan(); bang(); });
   window.addEventListener("resize", function () { ctx = MP.ve(cv, W, H); ctxDt = MP.ve(dt, 640, 260); nhan(); });
+  $("ds").checked = true;
   nhan(); bang();
 })();

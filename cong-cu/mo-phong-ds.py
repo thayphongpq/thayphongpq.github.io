@@ -863,5 +863,5 @@ DS.append(dict(
                  ("Tính E tại điểm cách q = 5 nC một khoảng 3 cm trong chân không rồi so với mô phỏng.", "Work out E 3 cm from a 5 nC charge in vacuum and compare with the simulation.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Các điện tích đặt trong chân không, k = 9·10⁹ N·m²/C²; q₁ ở x = −4 cm, q₂ ở x = 4 cm. E tại M là tổng vectơ các điện trường thành phần. Số đường sức tỉ lệ với độ lớn điện tích; độ dài vectơ E vẽ theo thang lôgarit để luôn nhìn thấy được.",
           "Simulation written for Góc Lý - Tin. The charges are in vacuum, k = 9·10⁹ N·m²/C²; q₁ is at x = −4 cm and q₂ at x = 4 cm. E at M is the vector sum of the separate fields. The number of field lines is proportional to the size of the charge; the E arrow is drawn on a logarithmic scale so that it is always visible."),
-    js=["vl11-dien-truong.js?v=1"],
+    js=["vl11-dien-truong.js?v=2"],
 ))
