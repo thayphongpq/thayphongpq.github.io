@@ -102,6 +102,7 @@
     { ten: "Tổng hợp lực – quy tắc hình bình hành", lop: "10", bai: "Bài 13", tep: "vl10-tong-hop-luc.html", anh: "tong-hop-luc.svg" },
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },
+    { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
     { ten: "Va chạm trên đệm khí", lop: "10", bai: "Bài 29, 30", tep: "vl10-va-cham.html", anh: "va-cham.svg" },
     { ten: "Chuyển động tròn đều", lop: "10", bai: "Bài 31, 32", tep: "vl10-tron-deu.html", anh: "tron-deu.svg" },

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Công và công suất – kéo thùng trên sàn | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng kéo thùng gỗ trên sàn bằng lực F hợp với phương ngang góc α: tính công A = F·s·cosα, công của lực ma sát, công suất trung bình 𝒫 = A/t và công suất tức thời 𝒫 = F·v·cosα; đồ thị công theo thời gian (Vật lí 10, Bài 23–24 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Công và công suất – kéo thùng trên sàn</span><span class="en">Work and power – pulling a crate across the floor</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 23: Năng lượng. Công cơ học; Bài 24: Công suất (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 23: Energy and mechanical work; Lesson 24: Power</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="320" aria-label="Thùng gỗ được kéo trên sàn bằng dây hợp với phương ngang góc alpha, có thước và vạch đích"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Công của lực kéo theo thời gian</span><span class="en">Work done by the pull against time</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị công của lực kéo theo thời gian"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <p class="ghi-chu"><span class="vi">Thời gian kéo thùng từ lúc đứng yên tới vạch đích.</span><span class="en dong">Time to pull the crate from rest to the finish line.</span></p>
+        <div class="dk-dong">
+          <label for="F"><span><span class="vi">Lực kéo</span><span class="en">Pulling force</span>, F</span><output id="F-ra">30 N</output></label>
+          <input type="range" id="F" min="10" max="50" step="1" value="30">
+        </div>
+        <div class="dk-dong">
+          <label for="al"><span><span class="vi">Góc giữa dây và phương ngang</span><span class="en">Angle of the rope to the horizontal</span>, α</span><output id="al-ra">30°</output></label>
+          <input type="range" id="al" min="0" max="60" step="5" value="30">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng thùng</span><span class="en">Mass of the crate</span>, m</span><output id="m-ra">8 kg</output></label>
+          <input type="range" id="m" min="5" max="20" step="1" value="8">
+        </div>
+        <div class="dk-dong">
+          <label for="mu"><span><span class="vi">Hệ số ma sát trượt</span><span class="en">Coefficient of sliding friction</span>, μ</span><output id="mu-ra">0,20</output></label>
+          <input type="range" id="mu" min="0" max="0.4" step="0.02" value="0.2">
+        </div>
+        <div class="dk-dong">
+          <label for="s"><span><span class="vi">Quãng đường kéo</span><span class="en">Distance pulled</span>, s</span><output id="s-ra">2,00 m</output></label>
+          <input type="range" id="s" min="0.5" max="3.0" step="0.1" value="2.0">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="luc"> <span><span class="vi">Hiện các lực tác dụng lên thùng</span><span class="en">Show the forces on the crate</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="keo"><span class="vi">Kéo thùng</span><span class="en">Pull</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>F (N)</th><th>α</th><th>s (m)</th><th>t (s)</th><th>A (J)</th><th>𝒫 = A/t (W)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Tính công của lực không đổi A = F·s·cosα, nhận ra lực vuông góc với phương dịch chuyển không sinh công, lực ma sát sinh công âm; tính công suất 𝒫 = A/t và 𝒫 = F·v.</span><span class="en dong">Work out the work done by a constant force, A = F s cos α; see that a force at right angles to the motion does no work and friction does negative work; work out power as A/t and as F v.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt μ = 0, α = 0°. Kéo thùng, ghi A và t. Tăng α lên 30°, 60°, kéo lại. A thay đổi thế nào?</span><span class="en dong">Set μ = 0 and α = 0°. Pull the crate and write down A and t. Raise α to 30° and 60° and pull again. How does A change?</span></li>
+          <li><span class="vi">Bật hiện lực. Đặt μ = 0,2. Vì sao khi α tăng thì lực ma sát giảm? Kiểm tra A + A<sub>ms</sub> = ½mv².</span><span class="en dong">Show the forces. Set μ = 0.2. Why does friction get smaller when α increases? Check that A + A(friction) = ½mv².</span></li>
+          <li><span class="vi">Giữ nguyên s, tăng F. So sánh thời gian kéo và công suất trung bình.</span><span class="en dong">Keep s the same and increase F. Compare the time taken and the average power.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Trường hợp nào lực kéo không sinh công dù thùng vẫn chịu lực?</span><span class="en dong">When does the pull do no work even though it acts on the crate?</span></li>
+          <li><span class="vi">Hai lần kéo cùng công A nhưng thời gian khác nhau. Lần nào công suất lớn hơn?</span><span class="en dong">Two pulls do the same work A in different times. Which has the larger power?</span></li>
+          <li><span class="vi">Vì sao đồ thị A theo t là đường cong chứ không phải đường thẳng? Độ dốc của đồ thị cho biết gì?</span><span class="en dong">Why is the graph of A against t curved, not straight? What does its slope tell you?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Thùng bắt đầu từ trạng thái nghỉ; N = mg − F·sinα, F<sub>ms</sub> = μN, a = (F·cosα − F<sub>ms</sub>)/m; g = 9,78 m/s². Lấy hệ số ma sát nghỉ cực đại bằng hệ số ma sát trượt. Vectơ lực vẽ cùng tỉ lệ.</span><span class="en dong">Simulation written for Góc Lý - Tin. The crate starts from rest; N = mg − F sin α, friction = μN, a = (F cos α − friction)/m; g = 9.78 m/s². The limiting static coefficient is taken equal to the sliding one. Force arrows share one scale.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-cong-suat.js?v=1"></script>
+</body>
+</html>
