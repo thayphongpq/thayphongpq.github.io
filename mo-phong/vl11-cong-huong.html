@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Dao động tắt dần, cưỡng bức và cộng hưởng | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc lò xo có lực cản, treo vào giá rung: quan sát dao động tắt dần, dao động cưỡng bức, hiện tượng cộng hưởng khi tần số lực cưỡng bức bằng tần số riêng; đồ thị x – t và đường cộng hưởng (Vật lí 11, Bài 5 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Dao động tắt dần, cưỡng bức và cộng hưởng</span><span class="en">Damped and forced oscillations, resonance</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 5: Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 5: Damped and forced oscillations; resonance</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="330" aria-label="Con lắc lò xo treo vào giá rung có động cơ, bên phải là đồ thị li độ theo thời gian trong 10 giây"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đường cộng hưởng</span><span class="en">Resonance curve</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị biên độ dao động cưỡng bức theo tần số lực cưỡng bức"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label class="dk-chon"><input type="checkbox" id="cb"> <span><span class="vi">Bật lực cưỡng bức (giá treo rung với biên độ 1 cm)</span><span class="en">Drive the support (it moves with an amplitude of 1 cm)</span></span></label>
+        <div class="dk-dong">
+          <label for="f"><span><span class="vi">Tần số lực cưỡng bức</span><span class="en">Driving frequency</span>, f</span><output id="f-ra">0,60 Hz</output></label>
+          <input type="range" id="f" min="0.2" max="2.0" step="0.05" value="0.6">
+        </div>
+        <div class="dk-dong">
+          <label for="b"><span><span class="vi">Hệ số lực cản</span><span class="en">Damping coefficient</span>, b</span><output id="b-ra">0,6 kg/s</output></label>
+          <input type="range" id="b" min="0.2" max="3.0" step="0.1" value="0.6">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="keo"><span class="vi">Kéo vật xuống 15 cm rồi thả</span><span class="en">Pull down 15 cm and let go</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi biên độ</span><span class="en">Record amplitude</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>b (kg/s)</th><th>f (Hz)</th><th>A (cm)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết dao động tắt dần, dao động cưỡng bức; thấy biên độ dao động cưỡng bức lớn nhất khi tần số lực cưỡng bức bằng tần số riêng (cộng hưởng) và phụ thuộc lực cản.</span><span class="en dong">Recognise damped and forced oscillations; see that the forced amplitude is largest when the driving frequency equals the natural frequency (resonance) and that it depends on damping.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Tắt lực cưỡng bức. Bấm Kéo vật rồi thả với b = 0,6 rồi b = 2,0 kg/s. So sánh đồ thị x – t.</span><span class="en dong">Turn the driving force off. Press Pull down and let go with b = 0.6, then b = 2.0 kg/s. Compare the x–t graphs.</span></li>
+          <li><span class="vi">Bật lực cưỡng bức, b = 0,6 kg/s. Đặt f = 0,4; 0,6; 0,8; 0,9; 1,0; 1,1; 1,2; 1,5 Hz. Mỗi lần đợi khoảng 10 s rồi ghi biên độ.</span><span class="en dong">Turn the driving force on with b = 0.6 kg/s. Set f = 0.4, 0.6, 0.8, 0.9, 1.0, 1.1, 1.2 and 1.5 Hz. Wait about 10 s each time, then record the amplitude.</span></li>
+          <li><span class="vi">Đổi b = 1,5 kg/s, đo lại vài điểm gần 1 Hz. So sánh hai đường cộng hưởng.</span><span class="en dong">Change to b = 1.5 kg/s and measure a few points near 1 Hz again. Compare the two resonance curves.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao biên độ dao động tắt dần giảm theo thời gian? Năng lượng đi đâu?</span><span class="en dong">Why does the amplitude of a damped oscillation fall with time? Where does the energy go?</span></li>
+          <li><span class="vi">Dao động cưỡng bức ổn định có tần số bằng tần số nào?</span><span class="en dong">What is the frequency of a steady forced oscillation?</span></li>
+          <li><span class="vi">Nêu một ví dụ cộng hưởng có lợi và một ví dụ có hại trong thực tế.</span><span class="en dong">Give one useful and one harmful example of resonance in real life.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Vật 1 kg, lò xo k = 4π² N/m nên tần số riêng f₀ = 1 Hz; lực cản tỉ lệ với vận tốc F<sub>c</sub> = −bv; điểm treo dao động x<sub>s</sub> = 1 cm·cos(2πft). Biên độ ổn định A = A₀k/√((k − mω²)² + (bω)²).</span><span class="en dong">Simulation written for Góc Lý - Tin. A 1 kg mass on a spring with k = 4π² N/m, so the natural frequency f₀ = 1 Hz; damping force proportional to velocity, F = −bv; the support moves as x = 1 cm × cos(2πft). Steady amplitude A = A₀k/√((k − mω²)² + (bω)²).</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-cong-huong.js?v=1"></script>
+</body>
+</html>

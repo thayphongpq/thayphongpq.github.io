@@ -551,7 +551,7 @@ DS.append(dict(
     tep="vl11-dinh-luat-ohm", lop="11",
     ten=("Điện trở – định luật Ohm", "Resistance and Ohm's law"),
     mo_ta="Mô phỏng đo hiệu điện thế và cường độ dòng điện qua điện trở và đèn sợi đốt, vẽ đặc tuyến vôn – ampe; điện trở có I tỉ lệ với U, đèn sợi đốt có điện trở tăng khi nóng lên (Vật lí 11, Bài 23 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 23: Điện trở. Định luật Ôm (Kết nối tri thức)", "Physics 11 – Lesson 23: Resistance and Ohm's law"),
+    bai=("Vật lí 11 – Bài 23: Điện trở. Định luật Ohm (Kết nối tri thức)", "Physics 11 – Lesson 23: Resistance and Ohm's law"),
     hinh=[dict(id="cv", w=640, h=320, aria="Sơ đồ mạch: bộ nguồn điều chỉnh được, ampe kế, điện trở hoặc đèn sợi đốt, vôn kế mắc song song; hai đồng hồ số"),
           dict(id="dt", w=640, h=280, aria="Đặc tuyến vôn – ampe của các linh kiện", tieu=("Đặc tuyến vôn – ampe I(U)", "Current–voltage graph I(U)"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -577,4 +577,33 @@ DS.append(dict(
     chan=("Mô phỏng do Góc Lý - Tin tự viết. R1 = 20 Ω, R2 = 40 Ω không đổi; đèn 6 V – 3 W lấy gần đúng I = 0,5·(U/6)^0,6 A, sáng đúng định mức ở 6 V. Dụng cụ đo lí tưởng, số đo có sai số ngẫu nhiên nhỏ.",
           "Simulation written for Góc Lý - Tin. R1 = 20 Ω and R2 = 40 Ω are constant; the 6 V 3 W lamp is approximated by I = 0.5 (U/6)^0.6 A, at its rated brightness at 6 V. Meters are ideal; readings carry a small random error."),
     js=["vl11-dinh-luat-ohm.js?v=1"],
+))
+DS.append(dict(
+    tep="vl11-cong-huong", lop="11",
+    ten=("Dao động tắt dần, cưỡng bức và cộng hưởng", "Damped and forced oscillations, resonance"),
+    mo_ta="Mô phỏng con lắc lò xo có lực cản, treo vào giá rung: quan sát dao động tắt dần, dao động cưỡng bức, hiện tượng cộng hưởng khi tần số lực cưỡng bức bằng tần số riêng; đồ thị x – t và đường cộng hưởng (Vật lí 11, Bài 5 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 5: Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng (Kết nối tri thức)", "Physics 11 – Lesson 5: Damped and forced oscillations; resonance"),
+    hinh=[dict(id="cv", w=640, h=330, aria="Con lắc lò xo treo vào giá rung có động cơ, bên phải là đồ thị li độ theo thời gian trong 10 giây"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị biên độ dao động cưỡng bức theo tần số lực cưỡng bức", tieu=("Đường cộng hưởng", "Resonance curve"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        chon("cb", "Bật lực cưỡng bức (giá treo rung với biên độ 1 cm)", "Drive the support (it moves with an amplitude of 1 cm)"),
+        truot("f", "Tần số lực cưỡng bức", "Driving frequency", "f", 0.2, 2.0, 0.05, 0.6, "0,60 Hz"),
+        truot("b", "Hệ số lực cản", "Damping coefficient", "b", 0.2, 3.0, 0.1, 0.6, "0,6 kg/s"),
+        hangNut(nut("keo", "Kéo vật xuống 15 cm rồi thả", "Pull down 15 cm and let go"), nut("lai", "Đặt lại", "Reset", "phu")),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi biên độ", "Record amplitude"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "b (kg/s)", "f (Hz)", "A (cm)"],
+    phieu=dict(
+        muc_tieu=("Nhận biết dao động tắt dần, dao động cưỡng bức; thấy biên độ dao động cưỡng bức lớn nhất khi tần số lực cưỡng bức bằng tần số riêng (cộng hưởng) và phụ thuộc lực cản.",
+                  "Recognise damped and forced oscillations; see that the forced amplitude is largest when the driving frequency equals the natural frequency (resonance) and that it depends on damping."),
+        buoc=[("Tắt lực cưỡng bức. Bấm Kéo vật rồi thả với b = 0,6 rồi b = 2,0 kg/s. So sánh đồ thị x – t.", "Turn the driving force off. Press Pull down and let go with b = 0.6, then b = 2.0 kg/s. Compare the x–t graphs."),
+              ("Bật lực cưỡng bức, b = 0,6 kg/s. Đặt f = 0,4; 0,6; 0,8; 0,9; 1,0; 1,1; 1,2; 1,5 Hz. Mỗi lần đợi khoảng 10 s rồi ghi biên độ.", "Turn the driving force on with b = 0.6 kg/s. Set f = 0.4, 0.6, 0.8, 0.9, 1.0, 1.1, 1.2 and 1.5 Hz. Wait about 10 s each time, then record the amplitude."),
+              ("Đổi b = 1,5 kg/s, đo lại vài điểm gần 1 Hz. So sánh hai đường cộng hưởng.", "Change to b = 1.5 kg/s and measure a few points near 1 Hz again. Compare the two resonance curves.")],
+        cau_hoi=[("Vì sao biên độ dao động tắt dần giảm theo thời gian? Năng lượng đi đâu?", "Why does the amplitude of a damped oscillation fall with time? Where does the energy go?"),
+                 ("Dao động cưỡng bức ổn định có tần số bằng tần số nào?", "What is the frequency of a steady forced oscillation?"),
+                 ("Nêu một ví dụ cộng hưởng có lợi và một ví dụ có hại trong thực tế.", "Give one useful and one harmful example of resonance in real life.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Vật 1 kg, lò xo k = 4π² N/m nên tần số riêng f₀ = 1 Hz; lực cản tỉ lệ với vận tốc F<sub>c</sub> = −bv; điểm treo dao động x<sub>s</sub> = 1 cm·cos(2πft). Biên độ ổn định A = A₀k/√((k − mω²)² + (bω)²).",
+          "Simulation written for Góc Lý - Tin. A 1 kg mass on a spring with k = 4π² N/m, so the natural frequency f₀ = 1 Hz; damping force proportional to velocity, F = −bv; the support moves as x = 1 cm × cos(2πft). Steady amplitude A = A₀k/√((k − mω²)² + (bω)²)."),
+    js=["vl11-cong-huong.js?v=1"],
 ))
