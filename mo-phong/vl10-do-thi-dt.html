@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đồ thị độ dịch chuyển – thời gian | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng xe chạy trên đường thẳng qua ba giai đoạn với vận tốc chọn được (có thể âm): vẽ đồ thị độ dịch chuyển – thời gian, so sánh độ dịch chuyển với quãng đường, vận tốc trung bình với tốc độ trung bình; độ dốc đồ thị là vận tốc (Vật lí 10, Bài 4, 5, 7 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đồ thị độ dịch chuyển – thời gian</span><span class="en">Displacement–time graphs</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 4: Độ dịch chuyển và quãng đường; Bài 5: Tốc độ và vận tốc; Bài 7: Đồ thị độ dịch chuyển – thời gian (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lessons 4, 5 and 7: displacement and distance; speed and velocity; displacement–time graphs</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="200" aria-label="Xe chạy trên đường thẳng có trục toạ độ, gốc O và vectơ độ dịch chuyển"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị độ dịch chuyển – thời gian</span><span class="en">Displacement–time graph</span></h2>
+        <canvas id="dt" width="640" height="280" aria-label="Đồ thị độ dịch chuyển theo thời gian gồm ba đoạn"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <p class="ghi-chu"><span class="vi">Mỗi giai đoạn kéo dài 3 s. Chiều dương hướng sang phải; vận tốc âm là xe chạy sang trái.</span><span class="en dong">Each stage lasts 3 s. Right is the positive direction; a negative velocity means the car drives to the left.</span></p>
+        <div class="dk-dong">
+          <label for="v1"><span><span class="vi">Vận tốc giai đoạn 1 (0 – 3 s)</span><span class="en">Velocity in stage 1 (0–3 s)</span>, v<sub>1</sub></span><output id="v1-ra">3,0 m/s</output></label>
+          <input type="range" id="v1" min="-4" max="4" step="0.5" value="3">
+        </div>
+        <div class="dk-dong">
+          <label for="v2"><span><span class="vi">Vận tốc giai đoạn 2 (3 – 6 s)</span><span class="en">Velocity in stage 2 (3–6 s)</span>, v<sub>2</sub></span><output id="v2-ra">0,0 m/s</output></label>
+          <input type="range" id="v2" min="-4" max="4" step="0.5" value="0">
+        </div>
+        <div class="dk-dong">
+          <label for="v3"><span><span class="vi">Vận tốc giai đoạn 3 (6 – 9 s)</span><span class="en">Velocity in stage 3 (6–9 s)</span>, v<sub>3</sub></span><output id="v3-ra">-2,0 m/s</output></label>
+          <input type="range" id="v3" min="-4" max="4" step="0.5" value="-2">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Cho xe chạy</span><span class="en">Run</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>v<sub>1</sub></th><th>v<sub>2</sub></th><th>v<sub>3</sub></th><th>d (m)</th><th>s (m)</th><th>d/t (m/s)</th><th>s/t (m/s)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Vẽ và đọc đồ thị độ dịch chuyển – thời gian; biết độ dốc của đồ thị là vận tốc; phân biệt độ dịch chuyển với quãng đường, vận tốc trung bình với tốc độ trung bình.</span><span class="en dong">Draw and read a displacement–time graph; know that its slope is the velocity; tell displacement from distance and average velocity from average speed.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để nguyên v₁ = 3, v₂ = 0, v₃ = −2 m/s. Nhìn ba đoạn nét đứt, đoán xe chạy thế nào rồi cho xe chạy để kiểm tra.</span><span class="en dong">Keep v₁ = 3, v₂ = 0, v₃ = −2 m/s. Look at the three dashed lines, guess how the car moves, then run it to check.</span></li>
+          <li><span class="vi">Ghi d và s vào bảng. Vì sao d < s? Khi nào d = s?</span><span class="en dong">Record d and s. Why is d less than s? When is d equal to s?</span></li>
+          <li><span class="vi">Chọn vận tốc sao cho xe quay về đúng gốc O sau 9 s. Khi đó vận tốc trung bình bằng bao nhiêu?</span><span class="en dong">Choose velocities so the car is back at O after 9 s. What is the average velocity then?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Đoạn đồ thị nằm ngang cho biết gì về chuyển động của xe?</span><span class="en dong">What does a horizontal part of the graph tell you about the car?</span></li>
+          <li><span class="vi">Đoạn đồ thị đi xuống có độ dốc âm. Điều đó có nghĩa là gì?</span><span class="en dong">A part of the graph that slopes down has a negative slope. What does that mean?</span></li>
+          <li><span class="vi">Tính vận tốc trung bình và tốc độ trung bình trong cả 9 s từ đồ thị. So sánh với số liệu của mô phỏng.</span><span class="en dong">Use the graph to work out the average velocity and the average speed over the 9 s. Compare with the simulation.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Trong mỗi giai đoạn xe chuyển động thẳng đều; bỏ qua thời gian tăng, giảm tốc khi đổi vận tốc. Gốc toạ độ O là vị trí xuất phát, chiều dương hướng sang phải.</span><span class="en dong">Simulation written for Góc Lý - Tin. In each stage the car moves at a constant velocity; the time taken to speed up or slow down between stages is ignored. The origin O is the starting point and right is positive.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-do-thi-dt.js?v=1"></script>
+</body>
+</html>

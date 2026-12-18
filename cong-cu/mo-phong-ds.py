@@ -392,3 +392,33 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Drag is approximated as 6πηrv + ½ρC·πr²·v² with C = 0.47; upthrust = ρgV; g = 9.78 m/s². Glycerol: ρ = 1260 kg/m³, η = 1.41 Pa·s at about 20 °C. The ball is drawn larger than life."),
     js=["vl10-luc-can.js?v=2"],
 ))
+DS.append(dict(
+    tep="vl10-do-thi-dt", lop="10",
+    ten=("Đồ thị độ dịch chuyển – thời gian", "Displacement–time graphs"),
+    mo_ta="Mô phỏng xe chạy trên đường thẳng qua ba giai đoạn với vận tốc chọn được (có thể âm): vẽ đồ thị độ dịch chuyển – thời gian, so sánh độ dịch chuyển với quãng đường, vận tốc trung bình với tốc độ trung bình; độ dốc đồ thị là vận tốc (Vật lí 10, Bài 4, 5, 7 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 4: Độ dịch chuyển và quãng đường; Bài 5: Tốc độ và vận tốc; Bài 7: Đồ thị độ dịch chuyển – thời gian (Kết nối tri thức)", "Physics 10 – Lessons 4, 5 and 7: displacement and distance; speed and velocity; displacement–time graphs"),
+    hinh=[dict(id="cv", w=640, h=200, aria="Xe chạy trên đường thẳng có trục toạ độ, gốc O và vectơ độ dịch chuyển"),
+          dict(id="dt", w=640, h=280, aria="Đồ thị độ dịch chuyển theo thời gian gồm ba đoạn", tieu=("Đồ thị độ dịch chuyển – thời gian", "Displacement–time graph"))],
+    dieu_khien="\n".join([
+        '''        <p class="ghi-chu">''' + hai("Mỗi giai đoạn kéo dài 3 s. Chiều dương hướng sang phải; vận tốc âm là xe chạy sang trái.", "Each stage lasts 3 s. Right is the positive direction; a negative velocity means the car drives to the left.", True) + '''</p>''',
+        truot("v1", "Vận tốc giai đoạn 1 (0 – 3 s)", "Velocity in stage 1 (0–3 s)", "v<sub>1</sub>", -4, 4, 0.5, 3, "3,0 m/s"),
+        truot("v2", "Vận tốc giai đoạn 2 (3 – 6 s)", "Velocity in stage 2 (3–6 s)", "v<sub>2</sub>", -4, 4, 0.5, 0, "0,0 m/s"),
+        truot("v3", "Vận tốc giai đoạn 3 (6 – 9 s)", "Velocity in stage 3 (6–9 s)", "v<sub>3</sub>", -4, 4, 0.5, -2, "-2,0 m/s"),
+        hangNut(nut("chay", "Cho xe chạy", "Run"), nut("lai", "Đặt lại", "Reset", "phu"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), "v<sub>1</sub>", "v<sub>2</sub>", "v<sub>3</sub>", "d (m)", "s (m)", "d/t (m/s)", "s/t (m/s)"],
+    phieu=dict(
+        muc_tieu=("Vẽ và đọc đồ thị độ dịch chuyển – thời gian; biết độ dốc của đồ thị là vận tốc; phân biệt độ dịch chuyển với quãng đường, vận tốc trung bình với tốc độ trung bình.",
+                  "Draw and read a displacement–time graph; know that its slope is the velocity; tell displacement from distance and average velocity from average speed."),
+        buoc=[("Để nguyên v₁ = 3, v₂ = 0, v₃ = −2 m/s. Nhìn ba đoạn nét đứt, đoán xe chạy thế nào rồi cho xe chạy để kiểm tra.",
+               "Keep v₁ = 3, v₂ = 0, v₃ = −2 m/s. Look at the three dashed lines, guess how the car moves, then run it to check."),
+              ("Ghi d và s vào bảng. Vì sao d < s? Khi nào d = s?", "Record d and s. Why is d less than s? When is d equal to s?"),
+              ("Chọn vận tốc sao cho xe quay về đúng gốc O sau 9 s. Khi đó vận tốc trung bình bằng bao nhiêu?", "Choose velocities so the car is back at O after 9 s. What is the average velocity then?")],
+        cau_hoi=[("Đoạn đồ thị nằm ngang cho biết gì về chuyển động của xe?", "What does a horizontal part of the graph tell you about the car?"),
+                 ("Đoạn đồ thị đi xuống có độ dốc âm. Điều đó có nghĩa là gì?", "A part of the graph that slopes down has a negative slope. What does that mean?"),
+                 ("Tính vận tốc trung bình và tốc độ trung bình trong cả 9 s từ đồ thị. So sánh với số liệu của mô phỏng.", "Use the graph to work out the average velocity and the average speed over the 9 s. Compare with the simulation.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Trong mỗi giai đoạn xe chuyển động thẳng đều; bỏ qua thời gian tăng, giảm tốc khi đổi vận tốc. Gốc toạ độ O là vị trí xuất phát, chiều dương hướng sang phải.",
+          "Simulation written for Góc Lý - Tin. In each stage the car moves at a constant velocity; the time taken to speed up or slow down between stages is ignored. The origin O is the starting point and right is positive."),
+    js=["vl10-do-thi-dt.js?v=1"],
+))

@@ -97,6 +97,7 @@
   /* ----- Mô phỏng song ngữ do Góc Lý - Tin tự viết (thư mục mo-phong/) ----- */
   const MO_PHONG_TU = [
     { ten: "Sai số trong phép đo thời gian rơi", lop: "10", bai: "Bài 3", tep: "vl10-sai-so.html", anh: "sai-so.svg" },
+    { ten: "Đồ thị độ dịch chuyển – thời gian", lop: "10", bai: "Bài 4, 5, 7", tep: "vl10-do-thi-dt.html", anh: "do-thi-dt.svg" },
     { ten: "Đo tốc độ bằng cổng quang điện", lop: "10", bai: "Bài 6", tep: "vl10-do-toc-do.html", anh: "do-toc-do.svg" },
     { ten: "Chuyển động thẳng biến đổi đều", lop: "10", bai: "Bài 8, 9", tep: "vl10-bien-doi-deu.html", anh: "bien-doi-deu.svg" },
     { ten: "Tổng hợp lực – quy tắc hình bình hành", lop: "10", bai: "Bài 13", tep: "vl10-tong-hop-luc.html", anh: "tong-hop-luc.svg" },
