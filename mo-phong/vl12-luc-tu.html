@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Lực từ tác dụng lên dây dẫn mang dòng điện | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng khung dây treo vào lực kế, cạnh dưới nằm trong từ trường đều: thay đổi cường độ dòng điện, cảm ứng từ, chiều dài đoạn dây và góc θ; đọc lực kế, kiểm chứng F = BIL sinθ và quy tắc bàn tay trái (Vật lí 12, Bài 14, 15 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Lực từ tác dụng lên dây dẫn mang dòng điện</span><span class="en">Magnetic force on a current-carrying wire</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 14: Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ; Bài 15: Thực hành đo độ lớn cảm ứng từ (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lessons 14 and 15: Magnetic force on a current-carrying wire; measuring magnetic flux density</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Khung dây treo vào lực kế, cạnh dưới trong vùng từ trường hướng vào trong, mũi tên dòng điện và lực từ, hình nhỏ nhìn từ trên thể hiện góc θ"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Lực từ theo cường độ dòng điện</span><span class="en">Magnetic force against current</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị lực từ F theo cường độ dòng điện I"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="i"><span><span class="vi">Cường độ dòng điện</span><span class="en">Current</span>, I</span><output id="i-ra">2,0 A</output></label>
+          <input type="range" id="i" min="0" max="5" step="0.1" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="b"><span><span class="vi">Cảm ứng từ</span><span class="en">Magnetic flux density</span>, B</span><output id="b-ra">0,10 T</output></label>
+          <input type="range" id="b" min="0.02" max="0.2" step="0.01" value="0.1">
+        </div>
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Chiều dài đoạn dây trong từ trường</span><span class="en">Length of wire in the field</span>, L</span><output id="l-ra">8 cm</output></label>
+          <input type="range" id="l" min="2" max="10" step="1" value="8">
+        </div>
+        <div class="dk-dong">
+          <label for="th"><span><span class="vi">Góc giữa dây và đường sức từ</span><span class="en">Angle between wire and field</span>, θ</span><output id="th-ra">90°</output></label>
+          <input type="range" id="th" min="0" max="90" step="5" value="90">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="dao"> <span><span class="vi">Đổi chiều dòng điện</span><span class="en">Reverse the current</span></span></label>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>I (A)</th><th>B (T)</th><th>L (cm)</th><th>θ (°)</th><th>F (mN)</th><th>F/(IL sinθ) (T)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm chứng F = BIL sinθ; dùng quy tắc bàn tay trái xác định chiều lực từ; đo cảm ứng từ B bằng cân lực kế như bài thực hành.</span><span class="en dong">Check that F = BIL sinθ; use the left-hand rule to find the direction of the force; measure B with a spring balance as in the practical lesson.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt I = 0, đọc lực kế (trọng lượng khung). Tăng I lên 1; 2; 3; 4; 5 A, ghi số đo. F có tỉ lệ với I không?</span><span class="en dong">Set I = 0 and read the balance (the frame's weight). Raise I to 1, 2, 3, 4 and 5 A and record each. Is F proportional to I?</span></li>
+          <li><span class="vi">Giữ I = 3 A, đổi θ = 90°, 60°, 30°, 0°. So sánh F với BIL sinθ.</span><span class="en dong">Keep I = 3 A and set θ = 90°, 60°, 30° and 0°. Compare F with BIL sinθ.</span></li>
+          <li><span class="vi">Bật Đổi chiều dòng điện. Lực kế chỉ tăng hay giảm? Kiểm tra bằng quy tắc bàn tay trái.</span><span class="en dong">Tick Reverse the current. Does the balance reading go up or down? Check with the left-hand rule.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khi nào lực từ lên đoạn dây bằng 0?</span><span class="en dong">When is the magnetic force on the wire zero?</span></li>
+          <li><span class="vi">Từ bảng số liệu, tính B = F/(IL sinθ). Kết quả có phụ thuộc I không?</span><span class="en dong">From the table, work out B = F/(IL sinθ). Does the result depend on I?</span></li>
+          <li><span class="vi">Phát biểu quy tắc bàn tay trái và áp dụng cho hình mô phỏng.</span><span class="en dong">State the left-hand rule and apply it to the picture in the simulation.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Khung dây nặng 0,200 N; chỉ cạnh dưới dài L nằm trong từ trường đều nên chỉ cạnh này chịu lực từ thẳng đứng F = BIL sinθ (lực lên hai cạnh bên triệt tiêu nhau). Dòng điện sang phải, B hướng vào trong thì lực hướng lên và lực kế chỉ P − F. Độ dãn lò xo được phóng to để dễ nhìn.</span><span class="en dong">Simulation written for Góc Lý - Tin. The frame weighs 0.200 N; only the bottom side of length L is in the uniform field, so only it feels the vertical force F = BIL sinθ (the forces on the two sides cancel). With the current to the right and B into the page, the force is upward and the balance reads P − F. The spring stretch is exaggerated to be easy to see.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-luc-tu.js?v=1"></script>
+</body>
+</html>
