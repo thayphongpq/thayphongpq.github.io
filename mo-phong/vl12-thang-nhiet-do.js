@@ -35,7 +35,7 @@
     c.strokeStyle = "#c8441b"; c.lineWidth = 2; c.beginPath(); c.moveTo(60, yv(s.t)); c.lineTo(400, yv(s.t)); c.stroke();
     // nhãn mốc
     c.textAlign = "left"; c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
-    MOC.forEach(function (m) { c.fillText(MP.t(m.vi, m.en), 392, yv(m.t) - 3, 110); });
+    MOC.forEach(function (m) { c.fillText(MP.t(m.vi, m.en), 392, yv(m.t) + (m.t === 0 ? 12 : -3), 110); });
     // hộp phân tử
     const bx = 510, by = 70, bw = 110, bh = 150, v = 70 * Math.sqrt(Math.max(0, s.T) / 300);
     c.fillStyle = "rgba(42,93,143,.06)"; c.fillRect(bx, by, bw, bh); c.strokeStyle = "#3a4652"; c.lineWidth = 3; c.strokeRect(bx, by, bw, bh);

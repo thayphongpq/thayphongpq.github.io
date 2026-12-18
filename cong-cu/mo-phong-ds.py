@@ -1206,5 +1206,5 @@ DS.append(dict(
                  ("Một vật nóng thêm 15 K. Nhiệt độ Celsius của nó tăng thêm bao nhiêu?", "An object warms up by 15 K. By how much does its Celsius temperature rise?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. T (K) = t (°C) + 273,15; t_F (°F) = 1,8·t (°C) + 32. Tốc độ phân tử trong hộp vẽ tỉ lệ với √T, chậm hơn thực rất nhiều. Các mốc ở áp suất 1 atm.",
           "Simulation written for Góc Lý - Tin. T (K) = t (°C) + 273.15; t_F (°F) = 1.8·t (°C) + 32. The molecules in the box move at a speed proportional to √T, far slower than real. Reference points are at 1 atm pressure."),
-    js=["vl12-thang-nhiet-do.js?v=1"],
+    js=["vl12-thang-nhiet-do.js?v=2"],
 ))
