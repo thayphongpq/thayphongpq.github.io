@@ -674,3 +674,38 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Ideal capacitors, fully charged: Q = CU; in series 1/C = 1/C₁ + 1/C₂, in parallel C = C₁ + C₂; W = CU²/2. The number of + and − signs on a plate only shows whether the charge is large or small."),
     js=["vl11-tu-dien.js?v=3"],
 ))
+
+DS.append(dict(
+    tep="vl11-song-co", lop="11",
+    ten=("Sóng ngang và sóng dọc", "Transverse and longitudinal waves"),
+    mo_ta="Mô phỏng sóng cơ truyền trên dãy phần tử: chọn sóng ngang hoặc sóng dọc, thay đổi tần số, tốc độ truyền, biên độ; quan sát phương dao động của phần tử, đo bước sóng và kiểm chứng v = λf (Vật lí 11, Bài 8, 9 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 8: Mô tả sóng; Bài 9: Sóng ngang. Sóng dọc (Kết nối tri thức)", "Physics 11 – Lessons 8 and 9: Describing waves; transverse and longitudinal waves"),
+    hinh=[dict(id="cv", w=640, h=280, aria="Dãy phần tử môi trường dao động khi sóng truyền qua, một phần tử tô đỏ, thước đo bước sóng"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị li độ các phần tử theo vị trí tại một thời điểm", tieu=("Hình dạng sóng u(x)", "Wave profile u(x)"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="kieu">''' + hai("Loại sóng", "Type of wave") + '''</label></div>
+        <select id="kieu">
+          <option>Sóng ngang · transverse wave</option>
+          <option>Sóng dọc · longitudinal wave</option>
+        </select>''',
+        truot("f", "Tần số", "Frequency", "f", 0.5, 4, 0.25, 1, "1,00 Hz"),
+        truot("v", "Tốc độ truyền sóng", "Wave speed", "v", 5, 40, 1, 20, "20 cm/s"),
+        truot("a", "Biên độ", "Amplitude", "A", 0.5, 2, 0.1, 1.5, "1,5 cm"),
+        chon("dung", "Dừng hình", "Freeze"),
+        soLieu(),
+        hangNut(nut("lai", "Phát lại sóng", "Start the wave again", "phu"), nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "f (Hz)", "v (cm/s)", "λ (cm)", "λ·f (cm/s)"],
+    phieu=dict(
+        muc_tieu=("Phân biệt sóng ngang và sóng dọc theo phương dao động của phần tử; nêu được biên độ, chu kì, tần số, bước sóng, tốc độ truyền sóng và kiểm chứng v = λf.",
+                  "Tell transverse from longitudinal waves by the direction in which the particles move; describe amplitude, period, frequency, wavelength and wave speed, and check that v = λf."),
+        buoc=[("Chọn sóng ngang, bấm Phát lại sóng. Theo dõi phần tử đỏ: nó có đi theo sóng không?", "Choose a transverse wave and press Start the wave again. Watch the red particle: does it travel along with the wave?"),
+              ("Bật Dừng hình, đọc bước sóng λ trên thước. Ghi số đo với f = 0,5; 1; 2 Hz, giữ v = 20 cm/s. Tính λ·f.", "Tick Freeze and read λ from the scale. Record readings for f = 0.5, 1 and 2 Hz with v = 20 cm/s. Work out λf."),
+              ("Chuyển sang sóng dọc. Tìm chỗ nén và chỗ dãn; khoảng cách hai chỗ nén liên tiếp là bao nhiêu?", "Change to a longitudinal wave. Find the compressions and rarefactions; how far apart are two neighbouring compressions?")],
+        cau_hoi=[("Sóng ngang và sóng dọc khác nhau ở điểm nào? Mỗi loại truyền được trong môi trường nào?", "How do transverse and longitudinal waves differ? Which media can each travel through?"),
+                 ("Khi tăng tần số mà tốc độ truyền không đổi thì bước sóng thay đổi thế nào?", "If the frequency goes up and the wave speed stays the same, what happens to the wavelength?"),
+                 ("Sóng truyền năng lượng hay truyền vật chất? Dẫn chứng từ chuyển động của phần tử đỏ.", "Does a wave carry energy or matter? Use the red particle's motion as evidence.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Phần tử ở vị trí x dao động u = A sin(2πf(t − x/v)) khi sóng đã tới. Với sóng ngang, độ lệch vẽ phóng to 2 lần cho dễ nhìn; với sóng dọc, biên độ vẽ được giảm khi bước sóng ngắn để các phần tử không vượt qua nhau.",
+          "Simulation written for Góc Lý - Tin. A particle at position x moves as u = A sin(2πf(t − x/v)) once the wave has reached it. For the transverse wave the displacement is drawn twice as large to be easy to see; for the longitudinal wave the drawn amplitude is reduced at short wavelengths so that particles do not pass each other."),
+    js=["vl11-song-co.js?v=1"],
+))
