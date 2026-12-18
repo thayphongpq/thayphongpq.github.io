@@ -422,3 +422,63 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. In each stage the car moves at a constant velocity; the time taken to speed up or slow down between stages is ignored. The origin O is the starting point and right is positive."),
     js=["vl10-do-thi-dt.js?v=2"],
 ))
+DS.append(dict(
+    tep="vl11-nguon-dien", lop="11",
+    ten=("Đo suất điện động và điện trở trong của pin", "Measuring the e.m.f. and internal resistance of a cell"),
+    mo_ta="Mô phỏng thực hành đo suất điện động E và điện trở trong r của pin điện hoá: mạch có pin, ampe kế, vôn kế, điện trở bảo vệ R₀ và biến trở; vẽ đồ thị U theo I và suy ra E, r (Vật lí 11, Bài 26 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 26: Thực hành: Đo suất điện động và điện trở trong của pin điện hoá (Kết nối tri thức)", "Physics 11 – Lesson 26: Practical: measuring the e.m.f. and internal resistance of a cell"),
+    hinh=[dict(id="cv", w=640, h=340, aria="Sơ đồ mạch: pin, khoá K, ampe kế, điện trở R0, biến trở R, vôn kế mắc hai cực pin; hai đồng hồ số"),
+          dict(id="dt", w=640, h=280, aria="Đồ thị hiệu điện thế hai cực pin theo cường độ dòng điện", tieu=("Đồ thị U theo I", "Graph of U against I"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="pin">''' + hai("Chọn pin", "Cell") + '''</label></div>
+        <select id="pin">
+          <option>Pin 1: pin 1,5 V mới · new 1.5 V cell</option>
+          <option>Pin 2: pin 1,5 V đã dùng lâu · well-used 1.5 V cell</option>
+          <option>Pin 3: hai pin 1,5 V nối tiếp · two 1.5 V cells in series</option>
+        </select>''',
+        truot("R", "Giá trị biến trở", "Variable resistor", "R", 0, 50, 1, 10, "10 Ω"),
+        chon("K", "Đóng khoá K", "Close switch K"),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Pin", "Cell"), "R (Ω)", "I (A)", "U (V)"],
+    phieu=dict(
+        muc_tieu=("Đo được suất điện động E và điện trở trong r của pin từ đồ thị U = E − r·I.",
+                  "Measure the e.m.f. E and the internal resistance r of a cell from the graph U = E − r I."),
+        buoc=[("Khoá K mở, đọc số chỉ vôn kế. So sánh với E.", "With switch K open, read the voltmeter. Compare it with E."),
+              ("Đóng K. Lần lượt đặt R = 0, 5, 10, 20, 30, 50 Ω, mỗi lần bấm Ghi số đo.", "Close K. Set R = 0, 5, 10, 20, 30 and 50 Ω in turn and press Record reading each time."),
+              ("Đọc E và r trên đồ thị. Làm lại với pin 2 và pin 3, so sánh.", "Read E and r from the graph. Repeat with cell 2 and cell 3 and compare.")],
+        cau_hoi=[("Vì sao khi dòng điện tăng thì số chỉ vôn kế giảm?", "Why does the voltmeter reading fall as the current rises?"),
+                 ("Điện trở R₀ dùng để làm gì?", "What is the resistor R₀ for?"),
+                 ("Pin đã dùng lâu khác pin mới ở đại lượng nào nhiều nhất?", "Which quantity is most different between the well-used cell and the new one?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. I = E/(R + R₀ + r), U = E − r·I; vôn kế lí tưởng mắc hai cực pin, ampe kế lí tưởng. Số đo có sai số ngẫu nhiên nhỏ (khoảng 0,4 %). Chấm vàng chạy theo chiều dòng điện quy ước.",
+          "Simulation written for Góc Lý - Tin. I = E/(R + R₀ + r), U = E − r I; ideal voltmeter across the cell terminals and ideal ammeter. Readings carry a small random error (about 0.4%). Yellow dots move in the conventional current direction."),
+    js=["vl11-nguon-dien.js?v=1"],
+))
+DS.append(dict(
+    tep="vl11-song-dung", lop="11",
+    ten=("Sóng dừng trên dây", "Standing waves on a string"),
+    mo_ta="Mô phỏng sóng dừng trên sợi dây hai đầu cố định nối với cần rung: thay đổi tần số và lực căng dây, quan sát nút, bụng, điều kiện L = nλ/2, đồ thị biên độ bụng theo tần số; đo bước sóng và tốc độ truyền sóng (Vật lí 11, Bài 13 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 13: Sóng dừng (Kết nối tri thức)", "Physics 11 – Lesson 13: Standing waves"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Sợi dây dài 1 m nối cần rung, vắt qua ròng rọc treo quả nặng; dây dao động tạo sóng dừng"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị biên độ ở bụng sóng theo tần số cần rung", tieu=("Biên độ bụng sóng theo tần số", "Antinode amplitude against frequency"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("f", "Tần số cần rung", "Vibrator frequency", "f", 5, 60, 0.1, 12, "12,0 Hz"),
+        truot("m", "Khối lượng quả nặng (lực căng dây)", "Hanging mass (sets the tension)", "m", 50, 200, 10, 100, "100 g"),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("dung", "Dừng / chạy hình", "Freeze / run", "phu"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), "m (g)", "f (Hz)", hai("Số bụng n", "Antinodes n"), "λ = 2L/n (m)", "v = λf (m/s)"],
+    phieu=dict(
+        muc_tieu=("Quan sát sóng dừng, nhận biết nút và bụng; kiểm chứng điều kiện có sóng dừng trên dây hai đầu cố định L = nλ/2; đo tốc độ truyền sóng.",
+                  "Observe standing waves and identify nodes and antinodes; check the condition for a standing wave on a string fixed at both ends, L = nλ/2; measure the wave speed."),
+        buoc=[("Giữ m = 100 g. Tăng dần tần số từ 5 Hz, tìm các tần số có 1, 2, 3, 4 bụng sóng rõ nhất. Mỗi lần bấm Ghi số đo.",
+               "Keep m = 100 g. Raise the frequency from 5 Hz and find the frequencies that give 1, 2, 3 and 4 clear antinodes. Press Record reading each time."),
+              ("Tính λ = 2L/n và v = λf. Tốc độ truyền sóng có thay đổi theo tần số không?", "Work out λ = 2L/n and v = λf. Does the wave speed change with frequency?"),
+              ("Đổi m lên 200 g, tìm lại tần số có 2 bụng. So sánh v.", "Change m to 200 g and find the two-antinode frequency again. Compare v.")],
+        cau_hoi=[("Khoảng cách giữa hai nút liên tiếp bằng bao nhiêu lần bước sóng?", "What fraction of a wavelength is the distance between two neighbouring nodes?"),
+                 ("Vì sao chỉ ở một số tần số nhất định mới thấy sóng dừng rõ?", "Why do clear standing waves appear only at certain frequencies?"),
+                 ("Khi tăng lực căng dây, các tần số cho sóng dừng thay đổi thế nào?", "How do the standing-wave frequencies change when the tension is increased?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Dây dài L = 1 m, khối lượng trên một đơn vị dài 4 g/m, tốc độ truyền sóng v = √(mg/μ); g = 9,78 m/s². Đầu nối cần rung dao động với biên độ 1 mm; có tắt dần nhỏ nên biên độ bụng hữu hạn. Hình chiếu chậm, biên độ phóng to.",
+          "Simulation written for Góc Lý - Tin. String length L = 1 m, mass per unit length 4 g/m, wave speed v = √(mg/μ); g = 9.78 m/s². The vibrator end moves with an amplitude of 1 mm; a little damping keeps the antinode amplitude finite. Motion is slowed down and the amplitude enlarged."),
+    js=["vl11-song-dung.js?v=1"],
+))

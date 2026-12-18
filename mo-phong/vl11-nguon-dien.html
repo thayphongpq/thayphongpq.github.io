@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đo suất điện động và điện trở trong của pin | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thực hành đo suất điện động E và điện trở trong r của pin điện hoá: mạch có pin, ampe kế, vôn kế, điện trở bảo vệ R₀ và biến trở; vẽ đồ thị U theo I và suy ra E, r (Vật lí 11, Bài 26 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đo suất điện động và điện trở trong của pin</span><span class="en">Measuring the e.m.f. and internal resistance of a cell</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 26: Thực hành: Đo suất điện động và điện trở trong của pin điện hoá (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 26: Practical: measuring the e.m.f. and internal resistance of a cell</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="340" aria-label="Sơ đồ mạch: pin, khoá K, ampe kế, điện trở R0, biến trở R, vôn kế mắc hai cực pin; hai đồng hồ số"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị U theo I</span><span class="en">Graph of U against I</span></h2>
+        <canvas id="dt" width="640" height="280" aria-label="Đồ thị hiệu điện thế hai cực pin theo cường độ dòng điện"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="pin"><span class="vi">Chọn pin</span><span class="en">Cell</span></label></div>
+        <select id="pin">
+          <option>Pin 1: pin 1,5 V mới · new 1.5 V cell</option>
+          <option>Pin 2: pin 1,5 V đã dùng lâu · well-used 1.5 V cell</option>
+          <option>Pin 3: hai pin 1,5 V nối tiếp · two 1.5 V cells in series</option>
+        </select>
+        <div class="dk-dong">
+          <label for="R"><span><span class="vi">Giá trị biến trở</span><span class="en">Variable resistor</span>, R</span><output id="R-ra">10 Ω</output></label>
+          <input type="range" id="R" min="0" max="50" step="1" value="10">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="K"> <span><span class="vi">Đóng khoá K</span><span class="en">Close switch K</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Pin</span><span class="en">Cell</span></th><th>R (Ω)</th><th>I (A)</th><th>U (V)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo được suất điện động E và điện trở trong r của pin từ đồ thị U = E − r·I.</span><span class="en dong">Measure the e.m.f. E and the internal resistance r of a cell from the graph U = E − r I.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Khoá K mở, đọc số chỉ vôn kế. So sánh với E.</span><span class="en dong">With switch K open, read the voltmeter. Compare it with E.</span></li>
+          <li><span class="vi">Đóng K. Lần lượt đặt R = 0, 5, 10, 20, 30, 50 Ω, mỗi lần bấm Ghi số đo.</span><span class="en dong">Close K. Set R = 0, 5, 10, 20, 30 and 50 Ω in turn and press Record reading each time.</span></li>
+          <li><span class="vi">Đọc E và r trên đồ thị. Làm lại với pin 2 và pin 3, so sánh.</span><span class="en dong">Read E and r from the graph. Repeat with cell 2 and cell 3 and compare.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao khi dòng điện tăng thì số chỉ vôn kế giảm?</span><span class="en dong">Why does the voltmeter reading fall as the current rises?</span></li>
+          <li><span class="vi">Điện trở R₀ dùng để làm gì?</span><span class="en dong">What is the resistor R₀ for?</span></li>
+          <li><span class="vi">Pin đã dùng lâu khác pin mới ở đại lượng nào nhiều nhất?</span><span class="en dong">Which quantity is most different between the well-used cell and the new one?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. I = E/(R + R₀ + r), U = E − r·I; vôn kế lí tưởng mắc hai cực pin, ampe kế lí tưởng. Số đo có sai số ngẫu nhiên nhỏ (khoảng 0,4 %). Chấm vàng chạy theo chiều dòng điện quy ước.</span><span class="en dong">Simulation written for Góc Lý - Tin. I = E/(R + R₀ + r), U = E − r I; ideal voltmeter across the cell terminals and ideal ammeter. Readings carry a small random error (about 0.4%). Yellow dots move in the conventional current direction.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-nguon-dien.js?v=1"></script>
+</body>
+</html>

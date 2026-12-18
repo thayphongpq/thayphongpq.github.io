@@ -111,6 +111,8 @@
     { ten: "Định luật Hooke", lop: "10", bai: "Bài 33", tep: "vl10-hooke.html", anh: "hooke.svg" },
     { ten: "Rơi tự do – Đo gia tốc rơi tự do", lop: "10", bai: "Bài 10, 11", tep: "vl10-roi-tu-do.html", anh: "roi-tu-do.svg" },
     { ten: "Dao động điều hoà", lop: "11", bai: "Bài 1, 2, 3", tep: "vl11-dao-dong-dieu-hoa.html", anh: "dao-dong.svg" },
+    { ten: "Sóng dừng trên dây", lop: "11", bai: "Bài 13", tep: "vl11-song-dung.html", anh: "song-dung.svg" },
+    { ten: "Đo suất điện động và điện trở trong của pin", lop: "11", bai: "Bài 26", tep: "vl11-nguon-dien.html", anh: "nguon-dien.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
   ];
   function theMoPhong(t) {
