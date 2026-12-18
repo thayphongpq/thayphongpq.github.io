@@ -45,7 +45,8 @@
     // thước đo góc
     const O = P(0, 0, 0);
     c.strokeStyle = "rgba(23,40,59,.35)"; c.font = "10px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6877"; c.textAlign = "center";
-    for (let a = -30; a <= 30; a += 5) { const r = a * Math.PI / 180, A = P(0.16 * Math.sin(r), -0.16 * Math.cos(r)), B = P((a % 10 ? 0.18 : 0.2) * Math.sin(r), -(a % 10 ? 0.18 : 0.2) * Math.cos(r)); c.beginPath(); c.moveTo(A.X, A.Y); c.lineTo(B.X, B.Y); c.stroke(); if (a % 10 === 0) { const T2 = P(0.23 * Math.sin(r), -0.23 * Math.cos(r)); c.fillText(Math.abs(a) + "°", T2.X, T2.Y + 3); } }
+    const R0 = 0.3 * p.l; // thước đo góc tỉ lệ với chiều dài dây
+    for (let a = -30; a <= 30; a += 2) { const r = a * Math.PI / 180, d = a % 10 ? 0.06 : 0.1, A = P(R0 * Math.sin(r), -R0 * Math.cos(r)), B = P(R0 * (1 + d) * Math.sin(r), -R0 * (1 + d) * Math.cos(r)); c.beginPath(); c.moveTo(A.X, A.Y); c.lineTo(B.X, B.Y); c.stroke(); if (a && Math.abs(a) % 10 === 0 && Math.abs(a) !== 20) { const T2 = P(R0 * 1.25 * Math.sin(r), -R0 * 1.25 * Math.cos(r)); c.fillText(Math.abs(a) + "°", T2.X, T2.Y + 3); } }
     // đường thẳng đứng qua điểm treo
     const V = P(0, -p.l - 0.05); c.setLineDash([4, 4]); c.beginPath(); c.moveTo(O.X, O.Y); c.lineTo(V.X, V.Y); c.stroke(); c.setLineDash([]);
     // dây và quả nặng
