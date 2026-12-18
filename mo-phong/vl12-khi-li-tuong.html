@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Định luật Boyle và định luật Charles | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng một lượng khí trong xi lanh có pit-tông: quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Định luật Boyle và định luật Charles</span><span class="en">Boyle's law and Charles's law</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 9: Định luật Boyle; Bài 10: Định luật Charles (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lessons 9 and 10: Boyle's law; Charles's law</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="280" aria-label="Xi lanh nằm ngang chứa các phân tử khí chuyển động, pit-tông, áp kế và nhiệt kế"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị của quá trình</span><span class="en">Graph of the process</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị p theo V (đẳng nhiệt) hoặc V theo T (đẳng áp)"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="qt"><span class="vi">Quá trình</span><span class="en">Process</span></label></div>
+        <select id="qt">
+          <option>Đẳng nhiệt (Boyle) · isothermal</option>
+          <option>Đẳng áp (Charles) · isobaric</option>
+        </select>
+        <div class="dk-dong">
+          <label for="v"><span><span class="vi">Thể tích khí (đẳng nhiệt)</span><span class="en">Gas volume (isothermal)</span>, V</span><output id="v-ra">30,0 cm³</output></label>
+          <input type="range" id="v" min="10" max="50" step="1" value="30">
+        </div>
+        <div class="dk-dong">
+          <label for="t"><span><span class="vi">Nhiệt độ khí</span><span class="en">Gas temperature</span>, t</span><output id="t-ra">27 °C</output></label>
+          <input type="range" id="t" min="0" max="100" step="1" value="27">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Quá trình</span><span class="en">Process</span></th><th>p (10⁵ Pa)</th><th>V (cm³)</th><th>T (K)</th><th>p·V (J)</th><th>V/T (cm³/K)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm chứng định luật Boyle (T không đổi: pV = hằng số) và định luật Charles (p không đổi: V/T = hằng số); vẽ và đọc đường đẳng nhiệt, đường đẳng áp.</span><span class="en dong">Check Boyle's law (constant T: pV = constant) and Charles's law (constant p: V/T = constant); draw and read isotherms and isobars.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn Đẳng nhiệt, giữ t = 27 °C. Ghi số đo với V = 15, 20, 30, 40, 50 cm³. Cột p·V có thay đổi không?</span><span class="en dong">Choose Isothermal and keep t = 27 °C. Record readings for V = 15, 20, 30, 40 and 50 cm³. Does the p·V column change?</span></li>
+          <li><span class="vi">Đổi sang t = 80 °C rồi lặp lại. So sánh hai đường đẳng nhiệt trên đồ thị.</span><span class="en dong">Change to t = 80 °C and repeat. Compare the two isotherms on the graph.</span></li>
+          <li><span class="vi">Chọn Đẳng áp. Ghi số đo với t = 0, 25, 50, 75, 100 °C. Tính V/T và xem đường kéo dài cắt trục T ở đâu.</span><span class="en dong">Choose Isobaric. Record readings for t = 0, 25, 50, 75 and 100 °C. Work out V/T and see where the extended line meets the T axis.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao khi nén khí ở nhiệt độ không đổi thì áp suất tăng? Giải thích bằng chuyển động của phân tử.</span><span class="en dong">Why does the pressure rise when a gas is compressed at constant temperature? Explain using the molecules' motion.</span></li>
+          <li><span class="vi">Đường đẳng nhiệt ở nhiệt độ cao hơn nằm trên hay dưới? Vì sao?</span><span class="en dong">Is the isotherm at the higher temperature above or below the other? Why?</span></li>
+          <li><span class="vi">Vì sao định luật Charles phải dùng nhiệt độ tuyệt đối T (K) mà không dùng t (°C)?</span><span class="en dong">Why must Charles's law use the absolute temperature T (K) rather than t (°C)?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V. Trong quá trình đẳng áp, áp suất giữ 1,0·10⁵ Pa. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ.</span><span class="en dong">Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V. In the isobaric process the pressure is held at 1.0·10⁵ Pa. The dots' speed is proportional to √T; their number is for illustration only.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-khi-li-tuong.js?v=1"></script>
+</body>
+</html>

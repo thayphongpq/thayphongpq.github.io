@@ -709,3 +709,36 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. A particle at position x moves as u = A sin(2πf(t − x/v)) once the wave has reached it. For the transverse wave the displacement is drawn twice as large to be easy to see; for the longitudinal wave the drawn amplitude is reduced at short wavelengths so that particles do not pass each other."),
     js=["vl11-song-co.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-khi-li-tuong", lop="12",
+    ten=("Định luật Boyle và định luật Charles", "Boyle's law and Charles's law"),
+    mo_ta="Mô phỏng một lượng khí trong xi lanh có pit-tông: quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 9: Định luật Boyle; Bài 10: Định luật Charles (Kết nối tri thức)", "Physics 12 – Lessons 9 and 10: Boyle's law; Charles's law"),
+    hinh=[dict(id="cv", w=640, h=280, aria="Xi lanh nằm ngang chứa các phân tử khí chuyển động, pit-tông, áp kế và nhiệt kế"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị p theo V (đẳng nhiệt) hoặc V theo T (đẳng áp)", tieu=("Đồ thị của quá trình", "Graph of the process"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="qt">''' + hai("Quá trình", "Process") + '''</label></div>
+        <select id="qt">
+          <option>Đẳng nhiệt (Boyle) · isothermal</option>
+          <option>Đẳng áp (Charles) · isobaric</option>
+        </select>''',
+        truot("v", "Thể tích khí (đẳng nhiệt)", "Gas volume (isothermal)", "V", 10, 50, 1, 30, "30,0 cm³"),
+        truot("t", "Nhiệt độ khí", "Gas temperature", "t", 0, 100, 1, 27, "27 °C"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Quá trình", "Process"), "p (10⁵ Pa)", "V (cm³)", "T (K)", "p·V (J)", "V/T (cm³/K)"],
+    phieu=dict(
+        muc_tieu=("Kiểm chứng định luật Boyle (T không đổi: pV = hằng số) và định luật Charles (p không đổi: V/T = hằng số); vẽ và đọc đường đẳng nhiệt, đường đẳng áp.",
+                  "Check Boyle's law (constant T: pV = constant) and Charles's law (constant p: V/T = constant); draw and read isotherms and isobars."),
+        buoc=[("Chọn Đẳng nhiệt, giữ t = 27 °C. Ghi số đo với V = 15, 20, 30, 40, 50 cm³. Cột p·V có thay đổi không?", "Choose Isothermal and keep t = 27 °C. Record readings for V = 15, 20, 30, 40 and 50 cm³. Does the p·V column change?"),
+              ("Đổi sang t = 80 °C rồi lặp lại. So sánh hai đường đẳng nhiệt trên đồ thị.", "Change to t = 80 °C and repeat. Compare the two isotherms on the graph."),
+              ("Chọn Đẳng áp. Ghi số đo với t = 0, 25, 50, 75, 100 °C. Tính V/T và xem đường kéo dài cắt trục T ở đâu.", "Choose Isobaric. Record readings for t = 0, 25, 50, 75 and 100 °C. Work out V/T and see where the extended line meets the T axis.")],
+        cau_hoi=[("Vì sao khi nén khí ở nhiệt độ không đổi thì áp suất tăng? Giải thích bằng chuyển động của phân tử.", "Why does the pressure rise when a gas is compressed at constant temperature? Explain using the molecules' motion."),
+                 ("Đường đẳng nhiệt ở nhiệt độ cao hơn nằm trên hay dưới? Vì sao?", "Is the isotherm at the higher temperature above or below the other? Why?"),
+                 ("Vì sao định luật Charles phải dùng nhiệt độ tuyệt đối T (K) mà không dùng t (°C)?", "Why must Charles's law use the absolute temperature T (K) rather than t (°C)?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V. Trong quá trình đẳng áp, áp suất giữ 1,0·10⁵ Pa. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ.",
+          "Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V. In the isobaric process the pressure is held at 1.0·10⁵ Pa. The dots' speed is proportional to √T; their number is for illustration only."),
+    js=["vl12-khi-li-tuong.js?v=1"],
+))
