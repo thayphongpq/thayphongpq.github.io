@@ -34,7 +34,6 @@
     // nhãn
     c.textAlign = "left"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.fillStyle = "#17283b";
     c.fillText(MP.t("Lò xo " + ($("lo-xo").selectedIndex + 1), "Spring " + ($("lo-xo").selectedIndex + 1)), 400, 70);
-    c.font = "13px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Đọc vạch ngang kim đỏ.", "Read the mark level with the red pointer."), 400, 94);
   }
   function chinh(dn) {
     n = Math.max(0, Math.min(6, n + dn)); $("so-qua").textContent = n + " × 50 g = " + n * 50 + " g";
@@ -73,7 +72,7 @@
       day.push({ kieu: "diem", diem: xs.map(function (x, i) { return [x, ys[i]]; }), mau: mau[lo - 1], r: 5 });
       if (xs.some(function (x) { return x > 0; })) {
         const kk = MP.hoiQuyGoc(xs, ys); day.unshift({ kieu: "duong", diem: [[0, 0], [16, kk * 16]], mau: mau[lo - 1], net: [6, 4] });
-        chu.push([MP.t("Lò xo ", "Spring ") + lo + ": k ≈ " + MP.so(kk * 100, 1) + " N/m"]);
+        chu.push([MP.t("Lò xo " + lo, "Spring " + lo) + ": k ≈ " + MP.so(kk * 100, 1) + " N/m"]);
       }
     });
     MP.doThi(c, { x: 50, y: 16, w: 570, h: 225 }, { xMin: 0, xMax: 16, yMin: 0, yMax: 3.2, tenX: "Δl (cm)", tenY: "F (N)", soLeY: 1 }, day);

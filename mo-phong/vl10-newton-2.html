@@ -35,7 +35,7 @@
         <p class="ghi-chu"><span class="vi">Đồng hồ đo thời gian từ lúc thả xe đến khi xe chắn cổng quang.</span><span class="en dong">The timer runs from release until the cart blocks the light gate.</span></p>
         <div class="dk-dong">
           <label for="M"><span><span class="vi">Khối lượng xe (kể cả gia trọng)</span><span class="en">Mass of cart (with added masses)</span>, M</span><output id="M-ra">0,30 kg</output></label>
-          <input type="range" id="M" min="0.2" max="0.5" step="0.05" value="0.3">
+          <input type="range" id="M" min="0.2" max="0.5" step="0.01" value="0.3">
         </div>
         <div class="dk-dong">
           <label for="m"><span><span class="vi">Khối lượng quả nặng treo</span><span class="en">Hanging mass</span>, m</span><output id="m-ra">20 g</output></label>
@@ -71,7 +71,7 @@
         <p><span class="vi">Kiểm chứng gia tốc tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng của vật: a = F/m.</span><span class="en dong">Check that the acceleration is proportional to the resultant force and inversely proportional to the mass: a = F/m.</span></p>
         <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
         <ol>
-          <li><span class="vi">Giữ tổng khối lượng không đổi: lần lượt đặt (M; m) = (0,35 kg; 10 g), (0,35; 20 g)… nghĩa là chuyển gia trọng 10 g từ xe sang móc treo. Mỗi cặp đo 2 lần. Chọn đồ thị a theo F.</span><span class="en dong">Keep the total mass constant: set (M; m) = (0.35 kg; 10 g), (0.35; 20 g)… that is, move 10 g masses from the cart to the hanger. Time each pair twice. Choose the a against F graph.</span></li>
+          <li><span class="vi">Giữ tổng khối lượng không đổi: lần lượt đặt (M; m) = (0,34 kg; 10 g), (0,33 kg; 20 g), (0,32 kg; 30 g)… nghĩa là chuyển dần 10 g từ xe sang móc treo, tổng luôn 0,35 kg. Mỗi cặp đo 2 lần. Chọn đồ thị a theo F.</span><span class="en dong">Keep the total mass constant: set (M; m) = (0.34 kg; 10 g), (0.33 kg; 20 g), (0.32 kg; 30 g)… that is, move 10 g at a time from the cart to the hanger, so the total stays 0.35 kg. Time each pair twice. Choose the a against F graph.</span></li>
           <li><span class="vi">Giữ lực kéo không đổi (m = 20 g), tăng M từ 0,20 kg đến 0,50 kg. Chọn đồ thị a theo 1/(M + m).</span><span class="en dong">Keep the pulling force constant (m = 20 g) and raise M from 0.20 kg to 0.50 kg. Choose the a against 1/(M + m) graph.</span></li>
           <li><span class="vi">Tính gia tốc từ a = 2s/t² (xe bắt đầu từ nghỉ), so sánh với F/(M + m).</span><span class="en dong">Work out the acceleration from a = 2s/t² (the cart starts from rest) and compare it with F/(M + m).</span></li>
         </ol>
@@ -88,6 +88,6 @@
 <footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua ma sát, khối lượng dây và ròng rọc: a = mg/(M + m), g = 9,78 m/s². Thời gian đo có sai số ngẫu nhiên khoảng 0,004 s. Hoạt hình chạy chậm lại cho dễ quan sát.</span><span class="en dong">Simulation written for Góc Lý - Tin. Friction and the mass of the string and pulley are ignored: a = mg/(M + m), g = 9.78 m/s². Timings carry a random error of about 0.004 s. The animation is slowed down so it is easy to watch.</span></footer>
 <script src="chung.js?v=4"></script>
 <script src="loi/co-hoc-10.js?v=1"></script>
-<script src="vl10-newton-2.js?v=1"></script>
+<script src="vl10-newton-2.js?v=2"></script>
 </body>
 </html>

@@ -74,7 +74,7 @@ DS.append(dict(
           dict(id="dt", w=640, h=280, aria="Đồ thị gia tốc theo lực kéo hoặc theo nghịch đảo khối lượng", tieu=("Đồ thị gia tốc", "Acceleration graph"), kq="kq-dt")],
     dieu_khien="\n".join([
         dongHo(chu=("Đồng hồ đo thời gian từ lúc thả xe đến khi xe chắn cổng quang.", "The timer runs from release until the cart blocks the light gate.")),
-        truot("M", "Khối lượng xe (kể cả gia trọng)", "Mass of cart (with added masses)", "M", 0.20, 0.50, 0.05, 0.30, "0,30 kg"),
+        truot("M", "Khối lượng xe (kể cả gia trọng)", "Mass of cart (with added masses)", "M", 0.20, 0.50, 0.01, 0.30, "0,30 kg"),
         truot("m", "Khối lượng quả nặng treo", "Hanging mass", "m", 0.010, 0.050, 0.010, 0.020, "20 g"),
         truot("s", "Quãng đường tới cổng quang", "Distance to the light gate", "s", 0.30, 0.70, 0.05, 0.50, "0,50 m"),
         hangNut(nut("tha", "Thả xe", "Release"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
@@ -88,8 +88,8 @@ DS.append(dict(
     phieu=dict(
         muc_tieu=("Kiểm chứng gia tốc tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng của vật: a = F/m.",
                   "Check that the acceleration is proportional to the resultant force and inversely proportional to the mass: a = F/m."),
-        buoc=[("Giữ tổng khối lượng không đổi: lần lượt đặt (M; m) = (0,35 kg; 10 g), (0,35; 20 g)… nghĩa là chuyển gia trọng 10 g từ xe sang móc treo. Mỗi cặp đo 2 lần. Chọn đồ thị a theo F.",
-               "Keep the total mass constant: set (M; m) = (0.35 kg; 10 g), (0.35; 20 g)… that is, move 10 g masses from the cart to the hanger. Time each pair twice. Choose the a against F graph."),
+        buoc=[("Giữ tổng khối lượng không đổi: lần lượt đặt (M; m) = (0,34 kg; 10 g), (0,33 kg; 20 g), (0,32 kg; 30 g)… nghĩa là chuyển dần 10 g từ xe sang móc treo, tổng luôn 0,35 kg. Mỗi cặp đo 2 lần. Chọn đồ thị a theo F.",
+               "Keep the total mass constant: set (M; m) = (0.34 kg; 10 g), (0.33 kg; 20 g), (0.32 kg; 30 g)… that is, move 10 g at a time from the cart to the hanger, so the total stays 0.35 kg. Time each pair twice. Choose the a against F graph."),
               ("Giữ lực kéo không đổi (m = 20 g), tăng M từ 0,20 kg đến 0,50 kg. Chọn đồ thị a theo 1/(M + m).",
                "Keep the pulling force constant (m = 20 g) and raise M from 0.20 kg to 0.50 kg. Choose the a against 1/(M + m) graph."),
               ("Tính gia tốc từ a = 2s/t² (xe bắt đầu từ nghỉ), so sánh với F/(M + m).",
@@ -99,7 +99,7 @@ DS.append(dict(
                  ("Nếu máng còn ma sát nhỏ, đường thẳng a theo F sẽ thay đổi thế nào?", "If the track had a little friction, how would the a against F line change?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua ma sát, khối lượng dây và ròng rọc: a = mg/(M + m), g = 9,78 m/s². Thời gian đo có sai số ngẫu nhiên khoảng 0,004 s. Hoạt hình chạy chậm lại cho dễ quan sát.",
           "Simulation written for Góc Lý - Tin. Friction and the mass of the string and pulley are ignored: a = mg/(M + m), g = 9.78 m/s². Timings carry a random error of about 0.004 s. The animation is slowed down so it is easy to watch."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-newton-2.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-newton-2.js?v=2"],
 ))
 DS.append(dict(
     tep="vl10-ma-sat", lop="10",
@@ -134,7 +134,7 @@ DS.append(dict(
                  ("Góc nghiêng nhỏ nhất làm khối gỗ trượt cho biết điều gì về hệ số ma sát?", "What does the smallest angle at which the block slides tell you about the coefficient of friction?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. a = g(sinα − μcosα), g = 9,78 m/s²; lấy hệ số ma sát nghỉ cực đại bằng hệ số ma sát trượt cho đơn giản. Thời gian đo có sai số ngẫu nhiên khoảng 0,003 s. Vectơ lực vẽ theo tỉ lệ cho vật 1 kg.",
           "Simulation written for Góc Lý - Tin. a = g(sin α − μ cos α), g = 9.78 m/s²; for simplicity the limiting static coefficient equals the sliding one. Timings carry a random error of about 0.003 s. Force arrows are drawn to scale for a 1 kg block."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-ma-sat.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-ma-sat.js?v=2"],
 ))
 DS.append(dict(
     tep="vl10-hooke", lop="10",
@@ -165,5 +165,5 @@ DS.append(dict(
                  ("Lò xo nào cứng hơn? Căn cứ vào đâu?", "Which spring is stiffer? How can you tell?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. F = k·Δl, g = 9,78 m/s²; lò xo nhẹ, chưa vượt giới hạn đàn hồi. Đọc thước có sai số ngẫu nhiên khoảng 0,4 mm.",
           "Simulation written for Góc Lý - Tin. F = k·Δl, g = 9.78 m/s²; the spring is light and stays within its elastic limit. Readings carry a random error of about 0.4 mm."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-hooke.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-hooke.js?v=2"],
 ))

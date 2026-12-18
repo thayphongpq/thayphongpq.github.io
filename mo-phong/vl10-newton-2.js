@@ -36,10 +36,10 @@
     for (let i = 0; i < soGt; i++) { MP.kimLoai(c, xe + 6 + i * 11, YM - 20, 9, 12, false); }
     // dây và quả nặng
     const dai = 50 + x * PX, qy = ry + dai * 0.15 + 30, cao = 14 + m() * 500;
-    c.strokeStyle = "#3b434c"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(kx, YM + 4); c.lineTo(rx, ry - 13 + 13 - 13); c.arc(rx, ry, 13, -Math.PI / 2, 0); c.lineTo(rx + 13, qy); c.stroke(); c.lineWidth = 1;
+    c.strokeStyle = "#3b434c"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(kx, ry - 13); c.lineTo(rx, ry - 13); c.arc(rx, ry, 13, -Math.PI / 2, 0); c.lineTo(rx + 13, qy); c.stroke(); c.lineWidth = 1;
     MP.bong(c, .6); const gq = c.createLinearGradient(rx, 0, rx + 26, 0); gq.addColorStop(0, "#a3320f"); gq.addColorStop(.5, "#f07a4f"); gq.addColorStop(1, "#a3320f");
     c.fillStyle = gq; c.beginPath(); c.roundRect(rx + 2, qy, 22, cao, 3); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#17283b"; c.textAlign = "left"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillText("m = " + MP.so(m() * 1000, 0) + " g", rx - 70, Math.min(qy + cao / 2 + 4, 290));
+    c.fillStyle = "#17283b"; c.textAlign = "right"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillText("m = " + MP.so(m() * 1000, 0) + " g", rx - 2, Math.min(qy + cao + 16, 296));
     c.textAlign = "center";
   }
   function nhan() {
@@ -88,7 +88,7 @@
       : ["Các lần đo có cùng lực kéo (m = " + MP.so(m() * 1000, 0) + " g).", "Trials with the same pulling force (m = " + MP.so(m() * 1000, 0) + " g)."];
     if (k) chu = [chu[0] + " Đường thẳng qua gốc: hệ số góc " + MP.so(k, 3) + (theoF ? " kg⁻¹ ≈ 1/(M + m) = " + MP.so(1 / tong, 3) : " N ≈ F = " + MP.so(m() * G, 3)) + ".",
       chu[1] + " Line through the origin: gradient " + MP.so(k, 3) + (theoF ? " kg⁻¹ ≈ 1/(M + m) = " + MP.so(1 / tong, 3) : " N ≈ F = " + MP.so(m() * G, 3)) + "."];
-    $("kq-dt").innerHTML = "<span class='vi'>" + chu[0] + "</span><span class='en dong'>" + chu[1] + "</span>";
+    $("kq-dt").innerHTML = "<span class='vi'>" + chu[0] + "</span><span class='en dong'>" + chu[1].replace(/(\d),(\d)/g, "$1.$2") + "</span>";
   }
   $("truc").addEventListener("change", doThi);
   $("tha").addEventListener("click", tha);

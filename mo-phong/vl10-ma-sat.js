@@ -20,7 +20,7 @@
     c.restore();
     // góc α ở chân
     c.strokeStyle = "#17283b"; c.beginPath(); c.arc(BX + 6, BY, 46, Math.PI, Math.PI + a); c.stroke();
-    c.fillStyle = "#17283b"; c.font = "italic 600 15px 'Cambria Math', Cambria, serif"; c.fillText("α = " + $("goc").value + "°", BX - 84, BY - 8);
+    c.fillStyle = "#17283b"; c.font = "italic 600 15px 'Cambria Math', Cambria, serif"; c.textAlign = "right"; c.fillText("α = " + $("goc").value + "°", BX - 60, BY - 4); c.textAlign = "center";
     // cổng quang
     const g = P(0.05 + s(), 0);
     c.save(); c.translate(g[0], g[1]); c.rotate(a); c.fillStyle = "#22364d"; c.beginPath(); c.roundRect(-7, -80, 14, 80, 4); c.fill();
@@ -34,7 +34,7 @@
     c.strokeStyle = "rgba(255,255,255,.25)"; for (let i = 1; i < 4; i++) { c.beginPath(); c.moveTo(4, -i * 6); c.lineTo(DAI * PX - 4, -i * 6 - 2); c.stroke(); }
     c.restore();
     if ($("luc").checked) {
-      const tam = P(d + DAI / 2, CAO / 2), k = 7, mu = MAT[mat()], dung = Math.tan(a) <= mu;
+      const tam = P(d + DAI / 2, CAO / 2), k = 9, mu = MAT[mat()], dung = Math.tan(a) <= mu;
       const fms = dung ? G * sn : mu * G * cs;
       function mt(dx, dy, mau, nhan) {
         const e = [tam[0] + dx * k, tam[1] + dy * k]; c.strokeStyle = c.fillStyle = mau; c.lineWidth = 3;
@@ -42,7 +42,7 @@
         const g2 = Math.atan2(dy, dx); c.beginPath(); c.moveTo(e[0], e[1]); c.lineTo(e[0] - 10 * Math.cos(g2 - .4), e[1] - 10 * Math.sin(g2 - .4)); c.lineTo(e[0] - 10 * Math.cos(g2 + .4), e[1] - 10 * Math.sin(g2 + .4)); c.fill();
         c.lineWidth = 1; c.font = "italic 700 15px 'Cambria Math', Cambria, serif"; c.fillText(nhan, e[0] + 12 * Math.cos(g2), e[1] + 12 * Math.sin(g2) + 5);
       }
-      mt(0, G, "#c8441b", "P"); mt(G * cs * sn, -G * cs * cs, "#0b7a75", "N"); mt(-fms * cs, -fms * sn, "#8a3fb0", "F");
+      mt(0, G, "#c8441b", "P"); mt(G * cs * sn, -G * cs * cs, "#0b7a75", "N"); mt(-fms * cs, -fms * sn, "#8a3fb0", "Fms");
     }
   }
   function nhan() {
