@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Áp suất chất lỏng – lực đẩy Archimedes (3D) | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D bể kính chứa nước, dầu, nước biển hoặc thuỷ ngân: đầu dò đo áp suất p = pₐ + ρgh theo độ sâu; vật lập phương nhôm, sắt, đồng, gỗ treo vào lực kế nhúng dần vào chất lỏng để đo lực đẩy Archimedes F_A = ρgV, tính khối lượng riêng (Vật lí 10, Bài 34 – Kết nối tri thức; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Áp suất chất lỏng – lực đẩy Archimedes (3D)</span><span class="en">Liquid pressure and upthrust (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 34: Khối lượng riêng. Áp suất chất lỏng (Kết nối tri thức); ôn HSG THCS: lực đẩy Archimedes</span><span class="en dong">Physics 10 – Lesson 34: Density and liquid pressure; lower-secondary review: upthrust</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Hình 3D bể kính chứa chất lỏng, đầu dò áp suất nối đồng hồ, vật lập phương treo vào lực kế"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Áp suất theo độ sâu</span><span class="en">Pressure against depth</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị áp suất theo độ sâu cho các chất lỏng, các lần đo là chấm xanh"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="cl"><span class="vi">Chất lỏng</span><span class="en">Liquid</span></label>
+        <select id="cl"><option>Nước · water (1000 kg/m³)</option><option>Dầu ăn · cooking oil (800 kg/m³)</option><option>Nước biển · seawater (1030 kg/m³)</option><option>Thuỷ ngân · mercury (13 600 kg/m³)</option></select>
+        <div class="dk-dong">
+          <label for="h"><span><span class="vi">Độ sâu đầu dò</span><span class="en">Probe depth</span>, h</span><output id="h-ra">10,0 cm</output></label>
+          <input type="range" id="h" min="0" max="25" step="0.5" value="10">
+        </div>
+        <label for="vat"><span class="vi">Vật</span><span class="en">Block</span></label>
+        <select id="vat"><option>Nhôm · aluminium (2700 kg/m³)</option><option>Sắt · iron (7800 kg/m³)</option><option>Đồng · copper (8900 kg/m³)</option><option>Gỗ · wood (600 kg/m³)</option></select>
+        <div class="dk-dong">
+          <label for="V"><span><span class="vi">Thể tích vật</span><span class="en">Block volume</span>, V</span><output id="V-ra">100 cm³</output></label>
+          <input type="range" id="V" min="20" max="200" step="10" value="100">
+        </div>
+        <div class="dk-dong">
+          <label for="d"><span><span class="vi">Độ sâu đáy vật</span><span class="en">Depth of the block's base</span>, d</span><output id="d-ra">−3,0 cm</output></label>
+          <input type="range" id="d" min="-6" max="20" step="0.5" value="-3">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghip"><span class="vi">Ghi áp suất</span><span class="en">Record pressure</span></button>
+          <button type="button" class="nut nut--phu" id="ghif"><span class="vi">Ghi lực đẩy</span><span class="en">Record upthrust</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Đại lượng</span><span class="en">Quantity</span></th><th><span class="vi">Chất lỏng</span><span class="en">Liquid</span></th><th>h / V</th><th><span class="vi">Đo được</span><span class="en">Measured</span></th><th>ρgh / ρgV</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo áp suất chất lỏng ở các độ sâu, kiểm chứng p = pₐ + ρgh; đo lực đẩy Archimedes bằng lực kế, kiểm chứng F_A = ρgV; dùng lực đẩy để tính khối lượng riêng của vật.</span><span class="en dong">Measure liquid pressure at different depths and check p = pₐ + ρgh; measure the upthrust with a spring balance and check F_A = ρgV; use the upthrust to find the density of the block.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn nước. Đặt đầu dò ở h = 0, 5, 10, 15, 20 cm, mỗi lần bấm Ghi áp suất. Nhận xét đồ thị p theo h.</span><span class="en dong">Choose water. Put the probe at h = 0, 5, 10, 15 and 20 cm and press Record pressure each time. Describe the p–h graph.</span></li>
+          <li><span class="vi">Lặp lại với dầu ăn và nước biển. Độ dốc của đồ thị phụ thuộc vào gì?</span><span class="en dong">Repeat for cooking oil and seawater. What does the slope of the graph depend on?</span></li>
+          <li><span class="vi">Treo vật nhôm 100 cm³. Đọc P khi vật ở ngoài chất lỏng, rồi hạ vật từng 1 cm và ghi lực đẩy. Khi vật chìm hẳn, lực đẩy còn thay đổi theo độ sâu không?</span><span class="en dong">Hang the 100 cm³ aluminium block. Read W with the block out of the liquid, then lower it 1 cm at a time and record the upthrust. Once it is fully under, does the upthrust still change with depth?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tính chênh lệch áp suất giữa hai điểm cách nhau 15 cm theo phương thẳng đứng trong nước. So sánh với mô phỏng.</span><span class="en dong">Work out the pressure difference between two points 15 cm apart vertically in water. Compare with the simulation.</span></li>
+          <li><span class="vi">Từ P và F_A khi vật chìm hẳn trong nước, chứng minh ρ_vật = ρ_nước·P/F_A. Tính khối lượng riêng của nhôm.</span><span class="en dong">Using W and F_A with the block fully under water, show that ρ_block = ρ_water·W/F_A. Work out the density of aluminium.</span></li>
+          <li><span class="vi">Vì sao miếng sắt chìm trong nước nhưng nổi trên thuỷ ngân?</span><span class="en dong">Why does iron sink in water but float on mercury?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. g = 9,8 m/s², pₐ = 1,013·10⁵ Pa; khối lượng riêng: nước 1000, dầu ăn 800, nước biển 1030, thuỷ ngân 13 600, nhôm 2700, sắt 7800, đồng 8900, gỗ 600 kg/m³. Bể rộng nên bỏ qua mực chất lỏng dâng khi nhúng vật. Áp kế đọc đến 10 Pa, lực kế đọc đến 0,01 N.</span><span class="en dong">Simulation written for Góc Lý - Tin. g = 9.8 m/s², pₐ = 1.013×10⁵ Pa; densities: water 1000, cooking oil 800, seawater 1030, mercury 13 600, aluminium 2700, iron 7800, copper 8900, wood 600 kg/m³. The tank is wide, so the rise in liquid level is ignored. The pressure gauge reads to 10 Pa and the spring balance to 0.01 N.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl10-ap-suat-chat-long.js?v=1"></script>
+</body>
+</html>

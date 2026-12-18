@@ -1111,7 +1111,7 @@ const THI_NGHIEM_AO = [
   { ten: "Va chạm và động lượng", phet: "collision-lab", thay: "vl10-va-cham.html", lop: "10", chuDe: "Chương V. Động lượng · Bài 29. Định luật bảo toàn động lượng", moTa: "Va chạm đàn hồi, va chạm mềm; kiểm chứng bảo toàn động lượng." },
   { ten: "Lực hấp dẫn và quỹ đạo", phet: "gravity-and-orbits", thay: "vl10-tron-deu.html", lop: "10", chuDe: "Chương VI. Chuyển động tròn đều · Bài 32. Lực hướng tâm và gia tốc hướng tâm", moTa: "Chuyển động của Trái Đất, Mặt Trăng; lực hướng tâm." },
   { ten: "Lực đàn hồi của lò xo", phet: "masses-and-springs", thay: "vl10-hooke.html", lop: "10", chuDe: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng · Bài 33. Biến dạng của vật rắn", moTa: "Treo vật vào lò xo, đo độ giãn để kiểm chứng định luật Hooke." },
-  { ten: "Áp suất chất lỏng", phet: "under-pressure", lop: "10", chuDe: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng · Bài 34. Khối lượng riêng. Áp suất chất lỏng", moTa: "Áp suất phụ thuộc độ sâu và khối lượng riêng chất lỏng." },
+  { ten: "Áp suất chất lỏng", phet: "under-pressure", thay: "vl10-ap-suat-chat-long.html", lop: "10", chuDe: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng · Bài 34. Khối lượng riêng. Áp suất chất lỏng", moTa: "Áp suất phụ thuộc độ sâu và khối lượng riêng chất lỏng." },
 
   // ----- Vật lý 11 -----
   { ten: "Con lắc đơn", phet: "pendulum-lab", lop: "11", chuDe: "Chương I. Dao động · Bài 1. Dao động điều hoà", moTa: "Chu kì con lắc phụ thuộc chiều dài, gia tốc trọng trường." },
@@ -1137,9 +1137,9 @@ const THI_NGHIEM_AO = [
   { ten: "Đồng vị và khối lượng nguyên tử", phet: "isotopes-and-atomic-mass", thay: "vl12-cau-truc-hat-nhan.html", lop: "12", chuDe: "Chương IV. Vật lí hạt nhân · Bài 21. Cấu trúc hạt nhân", moTa: "Hạt nhân đồng vị, độ bền của hạt nhân." },
 
   // ----- HSG THCS -----
-  { ten: "Khối lượng riêng", phet: "density", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Đo khối lượng, thể tích để tìm khối lượng riêng của vật." },
-  { ten: "Lực đẩy Ác-si-mét", phet: "buoyancy", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Vật nổi, vật chìm; độ lớn lực đẩy Ác-si-mét." },
-  { ten: "Áp suất chất lỏng, bình thông nhau", phet: "under-pressure", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Áp suất phụ thuộc độ sâu; bình có hình dạng khác nhau." },
+  { ten: "Khối lượng riêng", phet: "density", thay: "vl10-ap-suat-chat-long.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Đo khối lượng, thể tích để tìm khối lượng riêng của vật." },
+  { ten: "Lực đẩy Ác-si-mét", phet: "buoyancy", thay: "vl10-ap-suat-chat-long.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Vật nổi, vật chìm; độ lớn lực đẩy Ác-si-mét." },
+  { ten: "Áp suất chất lỏng, bình thông nhau", phet: "under-pressure", thay: "vl10-ap-suat-chat-long.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Áp suất phụ thuộc độ sâu; bình có hình dạng khác nhau." },
   { ten: "Cơ năng và bảo toàn cơ năng", phet: "energy-skate-park-basics", thay: "vl10-co-nang.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 3", moTa: "Động năng, thế năng, cơ năng; ảnh hưởng của ma sát." },
   { ten: "Mạch điện nối tiếp, song song", phet: "circuit-construction-kit-dc", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 4", moTa: "Lắp mạch, mắc vôn kế, ampe kế; chập mạch." }
 ];

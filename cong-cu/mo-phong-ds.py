@@ -1477,3 +1477,37 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Air resistance is ignored and g = 9.8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt²; flight time t = (v₀sinα + √(v₀²sin²α + 2gh))/g; with h = 0: L = v₀²sin2α/g, H = v₀²sin²α/(2g). Times are given to 0.001 s and lengths to 0.01 m."),
     js=["ba-chieu.js?v=1", "vl10-chuyen-dong-nem.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl10-ap-suat-chat-long", lop="10",
+    ten=("Áp suất chất lỏng – lực đẩy Archimedes (3D)", "Liquid pressure and upthrust (3D)"),
+    mo_ta="Mô phỏng 3D bể kính chứa nước, dầu, nước biển hoặc thuỷ ngân: đầu dò đo áp suất p = pₐ + ρgh theo độ sâu; vật lập phương nhôm, sắt, đồng, gỗ treo vào lực kế nhúng dần vào chất lỏng để đo lực đẩy Archimedes F_A = ρgV, tính khối lượng riêng (Vật lí 10, Bài 34 – Kết nối tri thức; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 34: Khối lượng riêng. Áp suất chất lỏng (Kết nối tri thức); ôn HSG THCS: lực đẩy Archimedes", "Physics 10 – Lesson 34: Density and liquid pressure; lower-secondary review: upthrust"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D bể kính chứa chất lỏng, đầu dò áp suất nối đồng hồ, vật lập phương treo vào lực kế"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị áp suất theo độ sâu cho các chất lỏng, các lần đo là chấm xanh", tieu=("Áp suất theo độ sâu", "Pressure against depth"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <label for="cl">''' + hai("Chất lỏng", "Liquid") + '''</label>
+        <select id="cl"><option>Nước · water (1000 kg/m³)</option><option>Dầu ăn · cooking oil (800 kg/m³)</option><option>Nước biển · seawater (1030 kg/m³)</option><option>Thuỷ ngân · mercury (13 600 kg/m³)</option></select>''',
+        truot("h", "Độ sâu đầu dò", "Probe depth", "h", 0, 25, 0.5, 10, "10,0 cm"),
+        '''        <label for="vat">''' + hai("Vật", "Block") + '''</label>
+        <select id="vat"><option>Nhôm · aluminium (2700 kg/m³)</option><option>Sắt · iron (7800 kg/m³)</option><option>Đồng · copper (8900 kg/m³)</option><option>Gỗ · wood (600 kg/m³)</option></select>''',
+        truot("V", "Thể tích vật", "Block volume", "V", 20, 200, 10, 100, "100 cm³"),
+        truot("d", "Độ sâu đáy vật", "Depth of the block's base", "d", -6, 20, 0.5, -3, "−3,0 cm"),
+        hangNut(nut("ghip", "Ghi áp suất", "Record pressure"), nut("ghif", "Ghi lực đẩy", "Record upthrust", "phu")),
+        hangNut(nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Đại lượng", "Quantity"), hai("Chất lỏng", "Liquid"), "h / V", hai("Đo được", "Measured"), "ρgh / ρgV"],
+    phieu=dict(
+        muc_tieu=("Đo áp suất chất lỏng ở các độ sâu, kiểm chứng p = pₐ + ρgh; đo lực đẩy Archimedes bằng lực kế, kiểm chứng F_A = ρgV; dùng lực đẩy để tính khối lượng riêng của vật.",
+                  "Measure liquid pressure at different depths and check p = pₐ + ρgh; measure the upthrust with a spring balance and check F_A = ρgV; use the upthrust to find the density of the block."),
+        buoc=[("Chọn nước. Đặt đầu dò ở h = 0, 5, 10, 15, 20 cm, mỗi lần bấm Ghi áp suất. Nhận xét đồ thị p theo h.", "Choose water. Put the probe at h = 0, 5, 10, 15 and 20 cm and press Record pressure each time. Describe the p–h graph."),
+              ("Lặp lại với dầu ăn và nước biển. Độ dốc của đồ thị phụ thuộc vào gì?", "Repeat for cooking oil and seawater. What does the slope of the graph depend on?"),
+              ("Treo vật nhôm 100 cm³. Đọc P khi vật ở ngoài chất lỏng, rồi hạ vật từng 1 cm và ghi lực đẩy. Khi vật chìm hẳn, lực đẩy còn thay đổi theo độ sâu không?", "Hang the 100 cm³ aluminium block. Read W with the block out of the liquid, then lower it 1 cm at a time and record the upthrust. Once it is fully under, does the upthrust still change with depth?")],
+        cau_hoi=[("Tính chênh lệch áp suất giữa hai điểm cách nhau 15 cm theo phương thẳng đứng trong nước. So sánh với mô phỏng.", "Work out the pressure difference between two points 15 cm apart vertically in water. Compare with the simulation."),
+                 ("Từ P và F_A khi vật chìm hẳn trong nước, chứng minh ρ_vật = ρ_nước·P/F_A. Tính khối lượng riêng của nhôm.", "Using W and F_A with the block fully under water, show that ρ_block = ρ_water·W/F_A. Work out the density of aluminium."),
+                 ("Vì sao miếng sắt chìm trong nước nhưng nổi trên thuỷ ngân?", "Why does iron sink in water but float on mercury?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. g = 9,8 m/s², pₐ = 1,013·10⁵ Pa; khối lượng riêng: nước 1000, dầu ăn 800, nước biển 1030, thuỷ ngân 13 600, nhôm 2700, sắt 7800, đồng 8900, gỗ 600 kg/m³. Bể rộng nên bỏ qua mực chất lỏng dâng khi nhúng vật. Áp kế đọc đến 10 Pa, lực kế đọc đến 0,01 N.",
+          "Simulation written for Góc Lý - Tin. g = 9.8 m/s², pₐ = 1.013×10⁵ Pa; densities: water 1000, cooking oil 800, seawater 1030, mercury 13 600, aluminium 2700, iron 7800, copper 8900, wood 600 kg/m³. The tank is wide, so the rise in liquid level is ignored. The pressure gauge reads to 10 Pa and the spring balance to 0.01 N."),
+    js=["ba-chieu.js?v=1", "vl10-ap-suat-chat-long.js?v=1"],
+))
