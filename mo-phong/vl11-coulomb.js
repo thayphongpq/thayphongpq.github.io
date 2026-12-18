@@ -24,7 +24,7 @@
     c.font = "italic 700 16px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText(nhan, x + dx / 2, y - 12);
   }
   function ve() {
-    const c = ctx, x2 = X1 + r() * PX, F = luc(q1(), q2(), r(), eps()), day = q1() * q2() > 0, L0 = q1() * q2() === 0 ? 0 : 130 * F / (F + 2), L = day ? Math.min(L0, X1 - 20) : Math.min(L0, r() * PX / 2 - 8);
+    const c = ctx, x2 = X1 + r() * PX, F = luc(q1(), q2(), r(), eps()), day = q1() * q2() > 0, L0 = q1() * q2() === 0 ? 0 : 130 * F / (F + 2), L = day ? Math.min(L0, X1 - 20, 620 - x2) : Math.min(L0, r() * PX / 2 - 8);
     MP.nen(c, 640, 280, 250);
     if (eps() > 1) { c.fillStyle = eps() > 10 ? "rgba(90,160,220,.18)" : "rgba(220,180,90,.18)"; c.fillRect(0, 0, 640, 250); }
     // thước khoảng cách

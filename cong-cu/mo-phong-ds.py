@@ -545,5 +545,5 @@ DS.append(dict(
                  ("Vì sao trong nước lực tương tác nhỏ hơn rất nhiều so với trong không khí?", "Why is the force much smaller in water than in air?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. F = k|q₁q₂|/(εr²), k = 9·10⁹ N·m²/C²; hằng số điện môi: dầu hoả 2,1, nước nguyên chất 81. Coi hai quả cầu là điện tích điểm. Độ dài mũi tên chỉ cho biết lực lớn hay nhỏ, không theo đúng tỉ lệ.",
           "Simulation written for Góc Lý - Tin. F = k|q₁q₂|/(εr²), k = 9 × 10⁹ N m²/C²; relative permittivity: kerosene 2.1, pure water 81. The spheres are treated as point charges. Arrow length shows whether the force is large or small, not to scale."),
-    js=["vl11-coulomb.js?v=2"],
+    js=["vl11-coulomb.js?v=3"],
 ))
