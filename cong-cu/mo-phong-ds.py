@@ -1442,5 +1442,5 @@ DS.append(dict(
                  ("Vì sao đồ thị Wđ(t) có chu kì bằng một nửa chu kì dao động?", "Why does the KE–t graph repeat every half period of the oscillation?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Con lắc lò xo nằm ngang, bỏ qua ma sát và khối lượng lò xo; x = A cos ωt, ω = √(k/m), Wđ = ½mv², Wt = ½kx², W = ½kA². Số liệu tính đúng theo công thức tại thời điểm tạm dừng.",
           "Simulation written for Góc Lý - Tin. Horizontal spring–mass system with no friction and a massless spring; x = A cos ωt, ω = √(k/m), KE = ½mv², PE = ½kx², W = ½kA². Readings are calculated exactly from the formulas at the paused moment."),
-    js=["vl11-nang-luong-dao-dong.js?v=1"],
+    js=["vl11-nang-luong-dao-dong.js?v=2"],
 ))

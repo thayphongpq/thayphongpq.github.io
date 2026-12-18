@@ -85,9 +85,9 @@
        { kieu: "duong", diem: ds.Wd, mau: MAU.Wd }, { kieu: "duong", diem: ds.Wt, mau: MAU.Wt }]);
     c.strokeStyle = "#17283b"; c.setLineDash([2, 3]); c.beginPath(); c.moveTo(ham.X(tc), 14); c.lineTo(ham.X(tc), 200); c.stroke(); c.setLineDash([]);
     c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    let x = 70; [["Wđ", MAU.Wd], ["Wt", MAU.Wt], ["W", MAU.W]].forEach(function (q) { c.fillStyle = q[1]; c.fillRect(x, 226, 14, 4); c.fillStyle = "#17283b"; c.fillText(q[0], x + 18, 232); x += 70; });
+    let x = 70; [["Wđ", MAU.Wd], ["Wt", MAU.Wt], ["W", MAU.W]].forEach(function (q) { c.fillStyle = q[1]; c.fillRect(x, 226, 14, 4); c.fillStyle = "#17283b"; c.fillText(q[0], x + 18, 232); x += 52; });
     c.fillStyle = "#5b6877"; c.font = "11px 'Be Vietnam Pro', Arial";
-    c.fillText(MP.t("T = " + f(P, 3) + " s; Wđ và Wt biến đổi với chu kì T/2", "T = " + f(P, 3) + " s; KE and PE change with period T/2"), x + 10, 232);
+    c.fillText("T = " + f(P, 3) + " s · " + MP.t("Wđ, Wt có chu kì T/2", "KE, PE repeat every T/2"), x, 232, 630 - x);
   }
   function soLieu() {
     const s = trangThai(t), o = $("so-lieu"); o.textContent = "";
