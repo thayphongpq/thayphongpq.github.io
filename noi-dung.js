@@ -1096,49 +1096,51 @@ const BAI_HOC = [
 /* ---------- THÍ NGHIỆM ẢO (mô phỏng PhET tiếng Việt, chạy ngay trên trang) ----------
    phet: tên mô phỏng trong đường link PhET, ví dụ link
    https://phet.colorado.edu/vi/simulations/pendulum-lab  ->  phet: "pendulum-lab"
+   thay: tên tệp mô phỏng song ngữ của trang (thư mục mo-phong/) đã thay cho mô phỏng PhET này.
+     Có "thay" thì trang Mô phỏng chỉ hiện mô phỏng của trang, link cũ tự chuyển sang mô phỏng mới.
    lop: "10", "11", "12" hoặc "HSG" (kèm cap: "THCS" / "THPT"). */
 const THI_NGHIEM_AO = [
   // ▼▼▼ DÁN THÍ NGHIỆM MỚI NGAY DƯỚI DÒNG NÀY ▼▼▼
 
   // ----- Vật lý 10 -----
-  { ten: "Cộng vectơ: độ dịch chuyển, tổng hợp lực", phet: "vector-addition", lop: "10", chuDe: "Chương II. Động học · Bài 4. Độ dịch chuyển và quãng đường đi được", moTa: "Cộng hai vectơ độ dịch chuyển (hoặc hai lực); xem độ lớn, hướng và các thành phần của vectơ tổng." },
+  { ten: "Cộng vectơ: độ dịch chuyển, tổng hợp lực", phet: "vector-addition", thay: "vl10-tong-hop-luc.html", lop: "10", chuDe: "Chương II. Động học · Bài 4. Độ dịch chuyển và quãng đường đi được", moTa: "Cộng hai vectơ độ dịch chuyển (hoặc hai lực); xem độ lớn, hướng và các thành phần của vectơ tổng." },
   { ten: "Chuyển động ném", phet: "projectile-motion", lop: "10", chuDe: "Chương II. Động học · Bài 12. Chuyển động ném", moTa: "Thay đổi góc ném, vận tốc đầu, độ cao; quan sát quỹ đạo, tầm xa và tầm cao." },
-  { ten: "Lực và chuyển động", phet: "forces-and-motion-basics", lop: "10", chuDe: "Chương III. Động lực học · Bài 15. Định luật 2 Newton", moTa: "Hợp lực, lực ma sát và định luật 2 Newton." },
+  { ten: "Lực và chuyển động", phet: "forces-and-motion-basics", thay: "vl10-newton-2.html", lop: "10", chuDe: "Chương III. Động lực học · Bài 15. Định luật 2 Newton", moTa: "Hợp lực, lực ma sát và định luật 2 Newton." },
   { ten: "Moment lực và cân bằng", phet: "balancing-act", lop: "10", chuDe: "Chương III. Động lực học · Bài 21. Moment lực. Cân bằng của vật rắn", moTa: "Đặt vật lên đòn cân để tìm điều kiện cân bằng của vật rắn." },
-  { ten: "Bảo toàn cơ năng (trượt ván)", phet: "energy-skate-park-basics", lop: "10", chuDe: "Chương IV. Năng lượng, công, công suất · Bài 26. Cơ năng và định luật bảo toàn cơ năng", moTa: "Quan sát động năng, thế năng và cơ năng khi người trượt ván chuyển động." },
-  { ten: "Va chạm và động lượng", phet: "collision-lab", lop: "10", chuDe: "Chương V. Động lượng · Bài 29. Định luật bảo toàn động lượng", moTa: "Va chạm đàn hồi, va chạm mềm; kiểm chứng bảo toàn động lượng." },
-  { ten: "Lực hấp dẫn và quỹ đạo", phet: "gravity-and-orbits", lop: "10", chuDe: "Chương VI. Chuyển động tròn đều · Bài 32. Lực hướng tâm và gia tốc hướng tâm", moTa: "Chuyển động của Trái Đất, Mặt Trăng; lực hướng tâm." },
-  { ten: "Lực đàn hồi của lò xo", phet: "masses-and-springs", lop: "10", chuDe: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng · Bài 33. Biến dạng của vật rắn", moTa: "Treo vật vào lò xo, đo độ giãn để kiểm chứng định luật Hooke." },
+  { ten: "Bảo toàn cơ năng (trượt ván)", phet: "energy-skate-park-basics", thay: "vl10-co-nang.html", lop: "10", chuDe: "Chương IV. Năng lượng, công, công suất · Bài 26. Cơ năng và định luật bảo toàn cơ năng", moTa: "Quan sát động năng, thế năng và cơ năng khi người trượt ván chuyển động." },
+  { ten: "Va chạm và động lượng", phet: "collision-lab", thay: "vl10-va-cham.html", lop: "10", chuDe: "Chương V. Động lượng · Bài 29. Định luật bảo toàn động lượng", moTa: "Va chạm đàn hồi, va chạm mềm; kiểm chứng bảo toàn động lượng." },
+  { ten: "Lực hấp dẫn và quỹ đạo", phet: "gravity-and-orbits", thay: "vl10-tron-deu.html", lop: "10", chuDe: "Chương VI. Chuyển động tròn đều · Bài 32. Lực hướng tâm và gia tốc hướng tâm", moTa: "Chuyển động của Trái Đất, Mặt Trăng; lực hướng tâm." },
+  { ten: "Lực đàn hồi của lò xo", phet: "masses-and-springs", thay: "vl10-hooke.html", lop: "10", chuDe: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng · Bài 33. Biến dạng của vật rắn", moTa: "Treo vật vào lò xo, đo độ giãn để kiểm chứng định luật Hooke." },
   { ten: "Áp suất chất lỏng", phet: "under-pressure", lop: "10", chuDe: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng · Bài 34. Khối lượng riêng. Áp suất chất lỏng", moTa: "Áp suất phụ thuộc độ sâu và khối lượng riêng chất lỏng." },
 
   // ----- Vật lý 11 -----
   { ten: "Con lắc đơn", phet: "pendulum-lab", lop: "11", chuDe: "Chương I. Dao động · Bài 1. Dao động điều hoà", moTa: "Chu kì con lắc phụ thuộc chiều dài, gia tốc trọng trường." },
-  { ten: "Con lắc lò xo", phet: "masses-and-springs", lop: "11", chuDe: "Chương I. Dao động · Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà", moTa: "Dao động của vật nặng gắn lò xo; động năng, thế năng." },
-  { ten: "Sóng cơ", phet: "waves-intro", lop: "11", chuDe: "Chương II. Sóng · Bài 8. Mô tả sóng", moTa: "Sóng nước, sóng âm, sóng ánh sáng: biên độ, tần số, bước sóng." },
-  { ten: "Sóng trên sợi dây, sóng dừng", phet: "wave-on-a-string", lop: "11", chuDe: "Chương II. Sóng · Bài 13. Sóng dừng", moTa: "Tạo sóng trên dây, đầu cố định để quan sát sóng dừng." },
-  { ten: "Giao thoa sóng", phet: "wave-interference", lop: "11", chuDe: "Chương II. Sóng · Bài 12. Giao thoa sóng", moTa: "Giao thoa sóng nước và giao thoa ánh sáng qua hai khe." },
-  { ten: "Điện tích và điện trường", phet: "charges-and-fields", lop: "11", chuDe: "Chương III. Điện trường · Bài 17. Khái niệm điện trường", moTa: "Đặt điện tích, quan sát đường sức và cường độ điện trường." },
-  { ten: "Tụ điện", phet: "capacitor-lab-basics", lop: "11", chuDe: "Chương III. Điện trường · Bài 21. Tụ điện", moTa: "Điện dung phụ thuộc diện tích bản, khoảng cách giữa hai bản." },
+  { ten: "Con lắc lò xo", phet: "masses-and-springs", thay: "vl11-nang-luong-dao-dong.html", lop: "11", chuDe: "Chương I. Dao động · Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà", moTa: "Dao động của vật nặng gắn lò xo; động năng, thế năng." },
+  { ten: "Sóng cơ", phet: "waves-intro", thay: "vl11-song-co.html", lop: "11", chuDe: "Chương II. Sóng · Bài 8. Mô tả sóng", moTa: "Sóng nước, sóng âm, sóng ánh sáng: biên độ, tần số, bước sóng." },
+  { ten: "Sóng trên sợi dây, sóng dừng", phet: "wave-on-a-string", thay: "vl11-song-dung.html", lop: "11", chuDe: "Chương II. Sóng · Bài 13. Sóng dừng", moTa: "Tạo sóng trên dây, đầu cố định để quan sát sóng dừng." },
+  { ten: "Giao thoa sóng", phet: "wave-interference", thay: "vl11-giao-thoa.html", lop: "11", chuDe: "Chương II. Sóng · Bài 12. Giao thoa sóng", moTa: "Giao thoa sóng nước và giao thoa ánh sáng qua hai khe." },
+  { ten: "Điện tích và điện trường", phet: "charges-and-fields", thay: "vl11-dien-truong.html", lop: "11", chuDe: "Chương III. Điện trường · Bài 17. Khái niệm điện trường", moTa: "Đặt điện tích, quan sát đường sức và cường độ điện trường." },
+  { ten: "Tụ điện", phet: "capacitor-lab-basics", thay: "vl11-tu-dien.html", lop: "11", chuDe: "Chương III. Điện trường · Bài 21. Tụ điện", moTa: "Điện dung phụ thuộc diện tích bản, khoảng cách giữa hai bản." },
   { ten: "Lắp mạch điện một chiều", phet: "circuit-construction-kit-dc", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 22. Cường độ dòng điện", moTa: "Lắp mạch nối tiếp, song song; đo cường độ dòng điện, hiệu điện thế." },
-  { ten: "Định luật Ohm", phet: "ohms-law", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 23. Điện trở. Định luật Ohm", moTa: "Quan hệ giữa U, I và R." },
+  { ten: "Định luật Ohm", phet: "ohms-law", thay: "vl11-dinh-luat-ohm.html", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 23. Điện trở. Định luật Ohm", moTa: "Quan hệ giữa U, I và R." },
   { ten: "Điện trở của dây dẫn", phet: "resistance-in-a-wire", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 23. Điện trở. Định luật Ohm", moTa: "Điện trở phụ thuộc chiều dài, tiết diện và điện trở suất." },
 
   // ----- Vật lý 12 -----
-  { ten: "Các thể của chất", phet: "states-of-matter-basics", lop: "12", chuDe: "Chương I. Vật lí nhiệt · Bài 1. Cấu trúc của chất. Sự chuyển thể", moTa: "Chuyển động phân tử ở thể rắn, lỏng, khí; sự chuyển thể." },
-  { ten: "Năng lượng và sự truyền nhiệt", phet: "energy-forms-and-changes", lop: "12", chuDe: "Chương I. Vật lí nhiệt · Bài 4. Nhiệt dung riêng", moTa: "Nhiệt lượng, cân bằng nhiệt và các dạng năng lượng." },
-  { ten: "Khí lí tưởng", phet: "gas-properties", lop: "12", chuDe: "Chương II. Khí lí tưởng · Bài 11. Phương trình trạng thái của khí lí tưởng", moTa: "Quan hệ giữa áp suất, thể tích và nhiệt độ của khối khí." },
-  { ten: "Định luật chất khí", phet: "gases-intro", lop: "12", chuDe: "Chương II. Khí lí tưởng · Bài 9. Định luật Boyle", moTa: "Kiểm chứng các định luật Boyle, Charles." },
+  { ten: "Các thể của chất", phet: "states-of-matter-basics", thay: "vl12-cau-truc-chat.html", lop: "12", chuDe: "Chương I. Vật lí nhiệt · Bài 1. Cấu trúc của chất. Sự chuyển thể", moTa: "Chuyển động phân tử ở thể rắn, lỏng, khí; sự chuyển thể." },
+  { ten: "Năng lượng và sự truyền nhiệt", phet: "energy-forms-and-changes", thay: "vl12-chuyen-the.html", lop: "12", chuDe: "Chương I. Vật lí nhiệt · Bài 4. Nhiệt dung riêng", moTa: "Nhiệt lượng, cân bằng nhiệt và các dạng năng lượng." },
+  { ten: "Khí lí tưởng", phet: "gas-properties", thay: "vl12-phuong-trinh-trang-thai.html", lop: "12", chuDe: "Chương II. Khí lí tưởng · Bài 11. Phương trình trạng thái của khí lí tưởng", moTa: "Quan hệ giữa áp suất, thể tích và nhiệt độ của khối khí." },
+  { ten: "Định luật chất khí", phet: "gases-intro", thay: "vl12-khi-li-tuong.html", lop: "12", chuDe: "Chương II. Khí lí tưởng · Bài 9. Định luật Boyle", moTa: "Kiểm chứng các định luật Boyle, Charles." },
   { ten: "Nam châm và nam châm điện", phet: "magnets-and-electromagnets", lop: "12", chuDe: "Chương III. Từ trường · Bài 14. Từ trường", moTa: "Từ trường của nam châm, của dòng điện trong ống dây." },
   { ten: "Cảm ứng điện từ", phet: "faradays-law", lop: "12", chuDe: "Chương III. Từ trường · Bài 16. Từ thông. Hiện tượng cảm ứng điện từ", moTa: "Di chuyển nam châm qua cuộn dây để tạo dòng điện cảm ứng." },
-  { ten: "Mạch điện xoay chiều", phet: "circuit-construction-kit-ac", lop: "12", chuDe: "Chương III. Từ trường · Bài 17. Máy phát điện xoay chiều", moTa: "Lắp mạch có nguồn xoay chiều, cuộn cảm, tụ điện." },
-  { ten: "Cấu tạo nguyên tử", phet: "build-an-atom", lop: "12", chuDe: "Chương IV. Vật lí hạt nhân · Bài 21. Cấu trúc hạt nhân", moTa: "Ghép proton, neutron, electron; số khối và điện tích." },
-  { ten: "Đồng vị và khối lượng nguyên tử", phet: "isotopes-and-atomic-mass", lop: "12", chuDe: "Chương IV. Vật lí hạt nhân · Bài 21. Cấu trúc hạt nhân", moTa: "Hạt nhân đồng vị, độ bền của hạt nhân." },
+  { ten: "Mạch điện xoay chiều", phet: "circuit-construction-kit-ac", thay: "vl12-may-phat-dien.html", lop: "12", chuDe: "Chương III. Từ trường · Bài 17. Máy phát điện xoay chiều", moTa: "Lắp mạch có nguồn xoay chiều, cuộn cảm, tụ điện." },
+  { ten: "Cấu tạo nguyên tử", phet: "build-an-atom", thay: "vl12-cau-truc-hat-nhan.html", lop: "12", chuDe: "Chương IV. Vật lí hạt nhân · Bài 21. Cấu trúc hạt nhân", moTa: "Ghép proton, neutron, electron; số khối và điện tích." },
+  { ten: "Đồng vị và khối lượng nguyên tử", phet: "isotopes-and-atomic-mass", thay: "vl12-cau-truc-hat-nhan.html", lop: "12", chuDe: "Chương IV. Vật lí hạt nhân · Bài 21. Cấu trúc hạt nhân", moTa: "Hạt nhân đồng vị, độ bền của hạt nhân." },
 
   // ----- HSG THCS -----
   { ten: "Khối lượng riêng", phet: "density", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Đo khối lượng, thể tích để tìm khối lượng riêng của vật." },
   { ten: "Lực đẩy Ác-si-mét", phet: "buoyancy", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Vật nổi, vật chìm; độ lớn lực đẩy Ác-si-mét." },
   { ten: "Áp suất chất lỏng, bình thông nhau", phet: "under-pressure", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Áp suất phụ thuộc độ sâu; bình có hình dạng khác nhau." },
-  { ten: "Cơ năng và bảo toàn cơ năng", phet: "energy-skate-park-basics", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 3", moTa: "Động năng, thế năng, cơ năng; ảnh hưởng của ma sát." },
+  { ten: "Cơ năng và bảo toàn cơ năng", phet: "energy-skate-park-basics", thay: "vl10-co-nang.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 3", moTa: "Động năng, thế năng, cơ năng; ảnh hưởng của ma sát." },
   { ten: "Mạch điện nối tiếp, song song", phet: "circuit-construction-kit-dc", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 4", moTa: "Lắp mạch, mắc vôn kế, ampe kế; chập mạch." }
 ];
 

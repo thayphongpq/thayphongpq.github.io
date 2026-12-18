@@ -93,6 +93,8 @@
   }).map(function (t, i) {
     return Object.assign({}, t, { mon: "Vật lý", thuTu: i, slug: taoSlug(t.ten, slugTN) });
   });
+  // Mục PhET đã có mô phỏng song ngữ của trang thay thế (trường "thay") thì không hiện nữa.
+  const dsPhet = dsThiNghiem.filter(function (t) { return !t.thay; });
 
   /* ----- Mô phỏng song ngữ do Góc Lý - Tin tự viết (thư mục mo-phong/) ----- */
   const MO_PHONG_TU = [
@@ -149,10 +151,14 @@
       '<img loading="lazy" alt="" src="mo-phong/anh/' + esc(t.anh) + '"></span>' +
       '<span class="the-tn__chu"><span class="nhan-moi">Song ngữ · có phiếu học tập</span><b>' + esc(t.ten) + '</b><span class="phu">Vật lý ' + esc(t.lop) + " · " + esc(t.bai) + "</span></span></a>";
   }
-  function luoiMoPhong(lop, dsPhet) {
-    const tu = MO_PHONG_TU.filter(function (t) { return t.lop === lop; });
-    if (!tu.length) return luoiThiNghiem(dsPhet);
-    return '<div class="luoi-tn">' + tu.map(theMoPhong).join("") + dsPhet.map(theThiNghiem).join("") + "</div>";
+  function luoiMoPhong(lop, dsTN) {
+    // Lớp 10, 11, 12: mọi mô phỏng của trang theo lớp. Mục HSG: mô phỏng của trang đã thay cho PhET trong mục đó.
+    const tep = [];
+    dsTN.forEach(function (t) { if (t.thay && tep.indexOf(t.thay) < 0) tep.push(t.thay); });
+    const tu = MO_PHONG_TU.filter(function (t) { return /^1[012]$/.test(lop) ? t.lop === lop : tep.indexOf(t.tep) >= 0; });
+    const con = dsTN.filter(function (t) { return !t.thay; });
+    if (!tu.length) return luoiThiNghiem(con);
+    return '<div class="luoi-tn">' + tu.map(theMoPhong).join("") + con.map(theThiNghiem).join("") + "</div>";
   }
 
   /* ----- Thí nghiệm ảo (mô phỏng PhET tiếng Việt) ----- */
@@ -172,9 +178,10 @@
     if (phu) {
       const t = dsThiNghiem.find(function (x) { return x.slug === phu; });
       if (!t) return khongThay();
+      if (t.thay && /^[a-z0-9-]+\.html$/.test(t.thay)) { location.replace("mo-phong/" + t.thay); return '<p class="phu">Đang mở mô phỏng song ngữ…</p>'; }
       document.title = t.ten + " - Thí nghiệm ảo - " + THONG_TIN.tenTrang;
       const link = PHET + t.phet + "/latest/" + t.phet + "_vi.html";
-      const khac = dsThiNghiem.filter(function (x) { return x !== t && x.lop === t.lop && capCua(x) === capCua(t); });
+      const khac = dsPhet.filter(function (x) { return x !== t && x.lop === t.lop && capCua(x) === capCua(t); });
       return '<a class="quay-lai" href="#/thi-nghiem">‹ Mô phỏng – Thí nghiệm ảo</a>' + dauMuc(t.ten, "Vật lý · " + tenLop(t) + (t.chuDe ? " · " + t.chuDe : "")) +
         (t.moTa ? '<p class="xem__mota">' + esc(t.moTa) + "</p>" : "") +
         '<div class="khung-tn"><iframe src="' + link + '" title="' + esc(t.ten) + '" allowfullscreen></iframe></div>' +
@@ -677,7 +684,7 @@
         '<a class="nut" href="#/song-ngu">Vào học song ngữ ›</a></div>') +
       khoi("Công cụ học tập", '<div class="lien-ket">' + [
         ["#/giao-vien", "Dạy bằng tiếng Anh (giáo viên)", "Lộ trình tự học miễn phí để dạy Lý – Tin song ngữ: nghe, nói, chép chính tả, kịch bản tiết dạy"],
-        ["#/thi-nghiem", "Mô phỏng – Thí nghiệm ảo Vật lý", MO_PHONG_TU.length + " mô phỏng song ngữ tự viết và " + dsThiNghiem.length + " mô phỏng PhET tiếng Việt, tự làm thí nghiệm ngay trên trang"],
+        ["#/thi-nghiem", "Mô phỏng – Thí nghiệm ảo Vật lý", MO_PHONG_TU.length + " mô phỏng song ngữ tự viết và " + dsPhet.length + " mô phỏng PhET tiếng Việt, tự làm thí nghiệm ngay trên trang"],
         ["#/python", "Chạy Python trực tuyến", "Viết và chạy chương trình Python không cần cài đặt"],
         ["#/ket-qua", "Kết quả của em", "Xem lại điểm các bài đã làm và theo dõi tiến bộ"],
         ["#/tro-choi", "Leo tháp kiến thức", "Trò chơi trả lời nhanh 15 câu hỏi"]
@@ -1358,7 +1365,7 @@
       khoi("Video bài giảng", luoiVideo(video.filter(function (v) { return !v.nhom; })), playlist, "Xem trên YouTube ↗") +
       nhomVideo(video) +
       khoi("Chuyên đề và đề thi", (tatCa.length ? '<div class="loc">' + hangLoc("Loại", "loai", duyNhat(tatCa, "loai")) + "</div>" : "") + dsTL(tl)) +
-      (dsThiNghiem.some(laHSG(cap)) ? khoi("Thí nghiệm ảo", luoiThiNghiem(dsThiNghiem.filter(laHSG(cap)))) : "") +
+      (dsThiNghiem.some(laHSG(cap)) ? khoi("Thí nghiệm ảo", luoiMoPhong("HSG", dsThiNghiem.filter(laHSG(cap)))) : "") +
       '<a class="nut" href="#/hsg/' + khac.toLowerCase() + '">Sang thư mục ' + esc(THU_MUC[khac].ten) + " ›</a>";
   }
   function trangVideo() {
@@ -1425,7 +1432,7 @@
     const tv = TV.filter(function (x) {
       return tu.length > 0 && boDau(x.en + " " + x.vi).indexOf(cumTu(q)) >= 0;
     });
-    const tn = dsThiNghiem.filter(function (x) { return khop(Object.assign({}, x, { loai: x.moTa })); });
+    const tn = dsPhet.filter(function (x) { return khop(Object.assign({}, x, { loai: x.moTa })); });
     const az = dsAzota.filter(function (x) { return khop({ ten: "Đề thi thử số " + x.so + " " + x.ten + " " + x.bo, mon: "Vật lý", lop: "12", chuDe: x.tenNhom, loai: "Thi thử tốt nghiệp THPT Azota" }); });
     const tong = az.length + v.length + t.length + d.length + bh.length + tv.length + tn.length;
     return dauMuc('Kết quả cho "' + q + '"', tong + " kết quả") +
