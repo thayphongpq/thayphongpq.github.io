@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Chuyển động tròn đều – gia tốc hướng tâm | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng chuyển động tròn đều: vectơ vận tốc tiếp tuyến, gia tốc hướng tâm; tính tốc độ góc, tốc độ, gia tốc và lực hướng tâm khi đổi bán kính, chu kì, khối lượng (Vật lí 10, Bài 31, 32 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Chuyển động tròn đều – gia tốc hướng tâm</span><span class="en">Uniform circular motion – centripetal acceleration</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 31: Động học của chuyển động tròn đều; Bài 32: Lực hướng tâm và gia tốc hướng tâm (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lessons 31–32: Kinematics of uniform circular motion; centripetal force and acceleration</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Vật chuyển động tròn đều trên đĩa quay, vectơ vận tốc và gia tốc hướng tâm"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Bán kính quỹ đạo</span><span class="en">Radius</span>, r</span><output id="r-ra">0,40 m</output></label>
+          <input type="range" id="r" min="0.1" max="0.55" step="0.05" value="0.4">
+        </div>
+        <div class="dk-dong">
+          <label for="T"><span><span class="vi">Chu kì quay</span><span class="en">Period</span>, T</span><output id="T-ra">3,0 s</output></label>
+          <input type="range" id="T" min="0.5" max="6" step="0.5" value="3">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng vật</span><span class="en">Mass</span>, m</span><output id="m-ra">100 g</output></label>
+          <input type="range" id="m" min="0.05" max="0.5" step="0.05" value="0.1">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="vec"> <span><span class="vi">Hiện vectơ vận tốc và gia tốc</span><span class="en">Show velocity and acceleration vectors</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Tạm dừng</span><span class="en">Pause</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết vectơ vận tốc luôn tiếp tuyến, gia tốc luôn hướng vào tâm; vận dụng ω = 2π/T, v = ωr, a<sub>ht</sub> = v²/r = ω²r, F<sub>ht</sub> = m·a<sub>ht</sub>.</span><span class="en dong">See that the velocity is always along the tangent and the acceleration always points to the centre; use ω = 2π/T, v = ωr, a = v²/r = ω²r, F = m·a.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bật hiện vectơ. Quan sát độ lớn và hướng của v, a khi vật quay.</span><span class="en dong">Turn on the vectors. Watch the size and direction of v and a as the object goes round.</span></li>
+          <li><span class="vi">Giữ T = 3 s, tăng r từ 0,1 m đến 0,5 m. Ghi v và a<sub>ht</sub>.</span><span class="en dong">Keep T = 3 s and raise r from 0.1 m to 0.5 m. Write down v and the centripetal acceleration.</span></li>
+          <li><span class="vi">Giữ r = 0,4 m, giảm T. Khi T giảm một nửa thì a<sub>ht</sub> tăng mấy lần?</span><span class="en dong">Keep r = 0.4 m and lower T. When T halves, how many times bigger is the centripetal acceleration?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Chuyển động tròn đều có tốc độ không đổi, vì sao vẫn có gia tốc?</span><span class="en dong">The speed is constant in uniform circular motion. Why is there still an acceleration?</span></li>
+          <li><span class="vi">Với cùng chu kì, điểm ở xa tâm hay gần tâm có tốc độ lớn hơn?</span><span class="en dong">For the same period, does a point far from the centre or near it move faster?</span></li>
+          <li><span class="vi">Lực nào đóng vai trò lực hướng tâm giữ vật nằm trên đĩa quay?</span><span class="en dong">Which force acts as the centripetal force that keeps the object on the turntable?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. ω = 2π/T, v = ωr, a = v²/r, F = ma. Đĩa quay ngược chiều kim đồng hồ. Vectơ gia tốc được giới hạn độ dài khi quá lớn.</span><span class="en dong">Simulation written for Góc Lý - Tin. ω = 2π/T, v = ωr, a = v²/r, F = ma. The disc turns anticlockwise. Very long acceleration arrows are capped.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-tron-deu.js?v=1"></script>
+</body>
+</html>

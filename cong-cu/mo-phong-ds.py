@@ -167,3 +167,89 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. F = k·Δl, g = 9.78 m/s²; the spring is light and stays within its elastic limit. Readings carry a random error of about 0.4 mm."),
     js=["loi/co-hoc-10.js?v=1", "vl10-hooke.js?v=2"],
 ))
+DS.append(dict(
+    tep="vl10-co-nang", lop="10",
+    ten=("Bảo toàn cơ năng – con lắc đơn", "Conservation of mechanical energy – simple pendulum"),
+    mo_ta="Mô phỏng con lắc đơn: quan sát động năng, thế năng, cơ năng biến đổi theo thời gian; cơ năng bảo toàn khi không có lực cản và giảm khi có lực cản (Vật lí 10, Bài 26 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 26: Cơ năng và định luật bảo toàn cơ năng (Kết nối tri thức)", "Physics 10 – Lesson 26: Mechanical energy and its conservation"),
+    hinh=[dict(id="cv", w=640, h=360, aria="Con lắc đơn dao động và ba cột động năng, thế năng, cơ năng"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị động năng, thế năng, cơ năng theo thời gian", tieu=("Năng lượng theo thời gian", "Energy against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("L", "Chiều dài dây", "String length", "L", 0.30, 1.50, 0.05, 1.00, "1,00 m"),
+        truot("th0", "Góc lệch ban đầu", "Starting angle", "θ<sub>0</sub>", 5, 60, 1, 30, "30°"),
+        truot("m", "Khối lượng quả nặng", "Mass of the bob", "m", 0.05, 0.50, 0.05, 0.20, "200 g"),
+        chon("can", "Có lực cản không khí", "Include air resistance"),
+        hangNut(nut("chay", "Thả con lắc", "Release"), nut("lai", "Đặt lại", "Reset", "phu")),
+        soLieu(),
+    ]),
+    phieu=dict(
+        muc_tieu=("Thấy động năng và thế năng chuyển hoá qua lại, cơ năng W = Wđ + Wt không đổi khi chỉ có trọng lực sinh công.",
+                  "See kinetic and potential energy change into each other while the total W = KE + PE stays constant when only gravity does work."),
+        buoc=[("Đặt L = 1 m, θ₀ = 30°, m = 200 g. Thả con lắc. Ở vị trí nào Wđ lớn nhất, Wt lớn nhất?", "Set L = 1 m, θ₀ = 30°, m = 200 g. Release. Where is KE largest? Where is PE largest?"),
+              ("Tạm dừng tại vài vị trí, ghi Wđ, Wt, W. Kiểm tra W = mgL(1 − cosθ₀).", "Pause at a few positions and write down KE, PE and W. Check that W = mgL(1 − cos θ₀)."),
+              ("Bật lực cản, quan sát đồ thị cơ năng.", "Turn on air resistance and watch the graph of the total energy.")],
+        cau_hoi=[("Tính tốc độ của quả nặng ở vị trí thấp nhất theo L, g, θ₀. So sánh với số đo v.", "Find the speed of the bob at the lowest point in terms of L, g and θ₀. Compare with the reading of v."),
+                 ("Tốc độ ở vị trí thấp nhất có phụ thuộc khối lượng m không? Vì sao?", "Does the speed at the lowest point depend on the mass m? Why?"),
+                 ("Khi có lực cản, phần cơ năng mất đi chuyển thành dạng năng lượng nào?", "With air resistance, what does the lost mechanical energy turn into?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Phương trình θ'' = −(g/L)sinθ (không dùng gần đúng góc nhỏ), giải bằng Runge–Kutta 4; g = 9,78 m/s²; mốc thế năng tại vị trí thấp nhất. Lực cản lấy tỉ lệ với vận tốc.",
+          "Simulation written for Góc Lý - Tin. θ'' = −(g/L) sin θ (no small-angle approximation), solved with Runge–Kutta 4; g = 9.78 m/s²; potential energy is zero at the lowest point. Drag is taken proportional to velocity."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-co-nang.js?v=1"],
+))
+DS.append(dict(
+    tep="vl10-va-cham", lop="10",
+    ten=("Va chạm trên đệm khí – bảo toàn động lượng", "Collisions on an air track – conservation of momentum"),
+    mo_ta="Mô phỏng thực hành xác định động lượng hai xe trước và sau va chạm đàn hồi, va chạm mềm trên đệm khí; đo vận tốc bằng cổng quang, so sánh động lượng và động năng (Vật lí 10, Bài 29, 30 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 29: Định luật bảo toàn động lượng; Bài 30: Thực hành xác định động lượng của vật trước và sau va chạm (Kết nối tri thức)", "Physics 10 – Lessons 29–30: Conservation of momentum; practical on momentum before and after a collision"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Hai xe trên máng đệm khí, hai cổng quang")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="kieu">''' + hai("Kiểu va chạm", "Collision type") + '''</label></div>
+        <select id="kieu">
+          <option value="dh">Đàn hồi (lắp lò xo lá) · elastic (spring buffers)</option>
+          <option value="m">Mềm (lắp băng dính gai, hai xe dính nhau) · inelastic (Velcro, carts stick)</option>
+        </select>''',
+        truot("m1", "Khối lượng xe 1", "Mass of cart 1", "m<sub>1</sub>", 0.10, 0.50, 0.05, 0.25, "250 g"),
+        truot("m2", "Khối lượng xe 2 (đứng yên)", "Mass of cart 2 (at rest)", "m<sub>2</sub>", 0.10, 0.50, 0.05, 0.25, "250 g"),
+        truot("v1", "Vận tốc xe 1 trước va chạm", "Velocity of cart 1 before", "v<sub>1</sub>", 0.20, 1.00, 0.05, 0.50, "0,50 m/s"),
+        hangNut(nut("tha", "Đẩy xe 1", "Push cart 1"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Kiểu", "Type"), "m₁ (kg)", "m₂ (kg)", "v₁ (m/s)", "v₁' (m/s)", "v₂' (m/s)", hai("p trước", "p before"), hai("p sau", "p after"), hai("Wđ trước (mJ)", "KE before (mJ)"), hai("Wđ sau (mJ)", "KE after (mJ)")],
+    phieu=dict(
+        muc_tieu=("Xác định động lượng của hệ hai xe trước và sau va chạm; kiểm chứng định luật bảo toàn động lượng; so sánh động năng trong va chạm đàn hồi và va chạm mềm.",
+                  "Find the momentum of the two carts before and after a collision; check conservation of momentum; compare the kinetic energy in elastic and inelastic collisions."),
+        buoc=[("Chọn va chạm đàn hồi, m₁ = m₂ = 250 g. Đẩy xe 1. Vận tốc đo bằng cổng quang: v = d/Δt với tấm chắn d = 2,0 cm.", "Choose an elastic collision with m₁ = m₂ = 250 g. Push cart 1. The light gates give v = d/Δt with a 2.0 cm card."),
+              ("Đổi m₂ = 500 g rồi m₂ = 100 g, đo tiếp. Chú ý dấu của v₁' (chiều dương sang phải).", "Change m₂ to 500 g, then 100 g, and measure again. Watch the sign of v₁' (positive to the right)."),
+              ("Chọn va chạm mềm, lặp lại. So sánh p trước, p sau và Wđ trước, Wđ sau.", "Choose an inelastic collision and repeat. Compare p before and after, and KE before and after.")],
+        cau_hoi=[("Trong những lần đo, động lượng của hệ trước và sau va chạm có bằng nhau không? Vì sao chỉ gần bằng?", "Is the momentum of the system the same before and after each collision? Why only nearly the same?"),
+                 ("Trong va chạm mềm, phần động năng bị mất đi đâu?", "In the inelastic collision, where does the lost kinetic energy go?"),
+                 ("Khi m₁ = m₂ và va chạm đàn hồi, hai xe trao đổi vận tốc. Giải thích bằng hai định luật bảo toàn.", "When m₁ = m₂ and the collision is elastic, the carts swap velocities. Explain this with the two conservation laws.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua ma sát trên đệm khí; va chạm đàn hồi (e = 1) và mềm (e = 0); thời gian chắn cổng làm tròn tới 0,001 s nên vận tốc đo có sai số nhỏ.",
+          "Simulation written for Góc Lý - Tin. Friction on the air track is ignored; elastic (e = 1) and inelastic (e = 0) collisions; gate times are rounded to 0.001 s, so the measured velocities carry a small error."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-va-cham.js?v=1"],
+))
+DS.append(dict(
+    tep="vl10-tron-deu", lop="10",
+    ten=("Chuyển động tròn đều – gia tốc hướng tâm", "Uniform circular motion – centripetal acceleration"),
+    mo_ta="Mô phỏng chuyển động tròn đều: vectơ vận tốc tiếp tuyến, gia tốc hướng tâm; tính tốc độ góc, tốc độ, gia tốc và lực hướng tâm khi đổi bán kính, chu kì, khối lượng (Vật lí 10, Bài 31, 32 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 31: Động học của chuyển động tròn đều; Bài 32: Lực hướng tâm và gia tốc hướng tâm (Kết nối tri thức)", "Physics 10 – Lessons 31–32: Kinematics of uniform circular motion; centripetal force and acceleration"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Vật chuyển động tròn đều trên đĩa quay, vectơ vận tốc và gia tốc hướng tâm")],
+    dieu_khien="\n".join([
+        truot("r", "Bán kính quỹ đạo", "Radius", "r", 0.10, 0.55, 0.05, 0.40, "0,40 m"),
+        truot("T", "Chu kì quay", "Period", "T", 0.5, 6, 0.5, 3, "3,0 s"),
+        truot("m", "Khối lượng vật", "Mass", "m", 0.05, 0.50, 0.05, 0.10, "100 g"),
+        chon("vec", "Hiện vectơ vận tốc và gia tốc", "Show velocity and acceleration vectors"),
+        hangNut(nut("chay", "Tạm dừng", "Pause")),
+        soLieu(),
+    ]),
+    phieu=dict(
+        muc_tieu=("Nhận biết vectơ vận tốc luôn tiếp tuyến, gia tốc luôn hướng vào tâm; vận dụng ω = 2π/T, v = ωr, a<sub>ht</sub> = v²/r = ω²r, F<sub>ht</sub> = m·a<sub>ht</sub>.",
+                  "See that the velocity is always along the tangent and the acceleration always points to the centre; use ω = 2π/T, v = ωr, a = v²/r = ω²r, F = m·a."),
+        buoc=[("Bật hiện vectơ. Quan sát độ lớn và hướng của v, a khi vật quay.", "Turn on the vectors. Watch the size and direction of v and a as the object goes round."),
+              ("Giữ T = 3 s, tăng r từ 0,1 m đến 0,5 m. Ghi v và a<sub>ht</sub>.", "Keep T = 3 s and raise r from 0.1 m to 0.5 m. Write down v and the centripetal acceleration."),
+              ("Giữ r = 0,4 m, giảm T. Khi T giảm một nửa thì a<sub>ht</sub> tăng mấy lần?", "Keep r = 0.4 m and lower T. When T halves, how many times bigger is the centripetal acceleration?")],
+        cau_hoi=[("Chuyển động tròn đều có tốc độ không đổi, vì sao vẫn có gia tốc?", "The speed is constant in uniform circular motion. Why is there still an acceleration?"),
+                 ("Với cùng chu kì, điểm ở xa tâm hay gần tâm có tốc độ lớn hơn?", "For the same period, does a point far from the centre or near it move faster?"),
+                 ("Lực nào đóng vai trò lực hướng tâm giữ vật nằm trên đĩa quay?", "Which force acts as the centripetal force that keeps the object on the turntable?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. ω = 2π/T, v = ωr, a = v²/r, F = ma. Đĩa quay ngược chiều kim đồng hồ. Vectơ gia tốc được giới hạn độ dài khi quá lớn.",
+          "Simulation written for Góc Lý - Tin. ω = 2π/T, v = ωr, a = v²/r, F = ma. The disc turns anticlockwise. Very long acceleration arrows are capped."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-tron-deu.js?v=1"],
+))

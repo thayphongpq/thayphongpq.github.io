@@ -1,0 +1,62 @@
+/* Chuyển động tròn đều – gia tốc và lực hướng tâm (Vật lí 10, Bài 31, 32). Phần vật lí ở loi/co-hoc-10.js. */
+(function () {
+  "use strict";
+  const C = window.CoHoc10, $ = function (id) { return document.getElementById(id); };
+  const cv = $("cv"), O = [220, 200], PX = 300;
+  let ctx = MP.ve(cv, 640, 400), phi = 0, chay = true, truoc = performance.now(), vet = [];
+  const r = function () { return +$("r").value; }, T = function () { return +$("T").value; }, m = function () { return +$("m").value; };
+  function muiTen(c, x, y, dx, dy, mau, nhan) {
+    const L = Math.hypot(dx, dy); if (L < 2) return; const g = Math.atan2(dy, dx), ex = x + dx, ey = y + dy;
+    c.strokeStyle = c.fillStyle = mau; c.lineWidth = 3; c.beginPath(); c.moveTo(x, y); c.lineTo(ex, ey); c.stroke();
+    c.beginPath(); c.moveTo(ex, ey); c.lineTo(ex - 11 * Math.cos(g - .4), ey - 11 * Math.sin(g - .4)); c.lineTo(ex - 11 * Math.cos(g + .4), ey - 11 * Math.sin(g + .4)); c.fill(); c.lineWidth = 1;
+    c.font = "italic 700 16px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText(nhan, ex + 16 * Math.cos(g), ey + 16 * Math.sin(g) + 5);
+  }
+  function ve() {
+    const c = ctx, R = r() * PX, k = C.tron(r(), T(), m()), x = O[0] + R * Math.cos(phi), y = O[1] - R * Math.sin(phi);
+    MP.nen(c, 640, 400);
+    // mặt đĩa
+    const g = c.createRadialGradient(O[0], O[1], 10, O[0], O[1], 175); g.addColorStop(0, "#f4f7fb"); g.addColorStop(1, "#cfd9e4");
+    MP.bong(c, .6); c.fillStyle = g; c.beginPath(); c.arc(O[0], O[1], 175, 0, 7); c.fill(); MP.bong(c, 0);
+    c.strokeStyle = "#9aa7b4"; c.setLineDash([5, 5]); c.beginPath(); c.arc(O[0], O[1], R, 0, 7); c.stroke(); c.setLineDash([]);
+    // vệt
+    c.strokeStyle = "rgba(200,68,27,.35)"; c.lineWidth = 4; c.beginPath(); c.arc(O[0], O[1], R, -phi, -phi + Math.min(2 * Math.PI, 1.2)); c.stroke(); c.lineWidth = 1;
+    // bán kính và góc quay
+    c.strokeStyle = "#17283b"; c.beginPath(); c.moveTo(O[0], O[1]); c.lineTo(x, y); c.stroke();
+    c.fillStyle = "#17283b"; c.beginPath(); c.arc(O[0], O[1], 4, 0, 7); c.fill(); c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText("O", O[0] - 8, O[1] + 16);
+    c.textAlign = "center"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.fillText("r", (O[0] + x) / 2 + 10 * Math.sin(phi), (O[1] + y) / 2 + 10 * Math.cos(phi));
+    // vật
+    const gv = c.createRadialGradient(x - 4, y - 4, 1, x, y, 11); gv.addColorStop(0, "#fff"); gv.addColorStop(.4, "#f07a4f"); gv.addColorStop(1, "#a3320f");
+    MP.bong(c); c.fillStyle = gv; c.beginPath(); c.arc(x, y, 11, 0, 7); c.fill(); MP.bong(c, 0);
+    // vectơ v (tiếp tuyến, chiều quay ngược kim đồng hồ) và a_ht (hướng tâm)
+    const kv = 40 / 1.5, ka = 22 / 2;
+    if ($("vec").checked) {
+      muiTen(c, x, y, -Math.sin(phi) * Math.min(150, k.v * kv), -Math.cos(phi) * Math.min(150, k.v * kv), "#2a5d8f", "v");
+      muiTen(c, x, y, -Math.cos(phi) * Math.min(150, k.aht * ka), Math.sin(phi) * Math.min(150, k.aht * ka), "#0b7a75", "a");
+    }
+    // bảng tóm tắt bên phải
+    c.textAlign = "left"; c.fillStyle = "#17283b"; c.font = "600 14px 'Be Vietnam Pro', Arial";
+    c.fillText(MP.t("Đĩa quay đều", "Uniform rotation"), 430, 60);
+    c.font = "13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#2a5d8f"; c.fillText(MP.t("Xanh dương: vận tốc", "Blue: velocity"), 430, 90);
+    c.fillStyle = "#0b7a75"; c.fillText(MP.t("Xanh lục: gia tốc hướng tâm", "Green: centripetal acc."), 430, 112);
+  }
+  function soLieu() {
+    const k = C.tron(r(), T(), m());
+    $("so-lieu").innerHTML = "<div><small>ω</small><b>" + MP.so(k.w, 2) + " rad/s</b></div><div><small>f</small><b>" + MP.so(1 / T(), 2) + " Hz</b></div><div><small>v</small><b>" + MP.so(k.v, 2) + " m/s</b></div>" +
+      "<div><small>a<sub>ht</sub></small><b>" + MP.so(k.aht, 2) + " m/s²</b></div><div><small>F<sub>ht</sub></small><b>" + MP.so(k.fht, 3) + " N</b></div><div><small>" + MP.t("Góc quay", "Angle") + "</small><b>" + MP.so((phi * 180 / Math.PI) % 360, 0) + "°</b></div>";
+  }
+  function nhan() {
+    $("r-ra").textContent = MP.so(r(), 2) + " m"; $("T-ra").textContent = MP.so(T(), 1) + " s"; $("m-ra").textContent = MP.so(m() * 1000, 0) + " g";
+    ve(); soLieu();
+  }
+  ["r", "T", "m"].forEach(function (id) { $(id).addEventListener("input", nhan); });
+  $("vec").addEventListener("change", ve);
+  function vong(now) {
+    const h = Math.min(0.05, (now - truoc) / 1000); truoc = now;
+    if (chay) { phi += 2 * Math.PI / T() * h; ve(); soLieu(); }
+    requestAnimationFrame(vong);
+  }
+  $("chay").addEventListener("click", function () { chay = !chay; $("chay").innerHTML = chay ? "<span class='vi'>Tạm dừng</span><span class='en'>Pause</span>" : "<span class='vi'>Quay tiếp</span><span class='en'>Resume</span>"; });
+  MP.khiDoiNgu(function () { ve(); soLieu(); });
+  window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 400); ve(); });
+  $("vec").checked = true; nhan(); requestAnimationFrame(vong);
+})();

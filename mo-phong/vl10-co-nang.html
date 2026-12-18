@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bảo toàn cơ năng – con lắc đơn | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc đơn: quan sát động năng, thế năng, cơ năng biến đổi theo thời gian; cơ năng bảo toàn khi không có lực cản và giảm khi có lực cản (Vật lí 10, Bài 26 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Bảo toàn cơ năng – con lắc đơn</span><span class="en">Conservation of mechanical energy – simple pendulum</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 26: Cơ năng và định luật bảo toàn cơ năng (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 26: Mechanical energy and its conservation</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="360" aria-label="Con lắc đơn dao động và ba cột động năng, thế năng, cơ năng"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Năng lượng theo thời gian</span><span class="en">Energy against time</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị động năng, thế năng, cơ năng theo thời gian"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="L"><span><span class="vi">Chiều dài dây</span><span class="en">String length</span>, L</span><output id="L-ra">1,00 m</output></label>
+          <input type="range" id="L" min="0.3" max="1.5" step="0.05" value="1.0">
+        </div>
+        <div class="dk-dong">
+          <label for="th0"><span><span class="vi">Góc lệch ban đầu</span><span class="en">Starting angle</span>, θ<sub>0</sub></span><output id="th0-ra">30°</output></label>
+          <input type="range" id="th0" min="5" max="60" step="1" value="30">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng quả nặng</span><span class="en">Mass of the bob</span>, m</span><output id="m-ra">200 g</output></label>
+          <input type="range" id="m" min="0.05" max="0.5" step="0.05" value="0.2">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="can"> <span><span class="vi">Có lực cản không khí</span><span class="en">Include air resistance</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả con lắc</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy động năng và thế năng chuyển hoá qua lại, cơ năng W = Wđ + Wt không đổi khi chỉ có trọng lực sinh công.</span><span class="en dong">See kinetic and potential energy change into each other while the total W = KE + PE stays constant when only gravity does work.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt L = 1 m, θ₀ = 30°, m = 200 g. Thả con lắc. Ở vị trí nào Wđ lớn nhất, Wt lớn nhất?</span><span class="en dong">Set L = 1 m, θ₀ = 30°, m = 200 g. Release. Where is KE largest? Where is PE largest?</span></li>
+          <li><span class="vi">Tạm dừng tại vài vị trí, ghi Wđ, Wt, W. Kiểm tra W = mgL(1 − cosθ₀).</span><span class="en dong">Pause at a few positions and write down KE, PE and W. Check that W = mgL(1 − cos θ₀).</span></li>
+          <li><span class="vi">Bật lực cản, quan sát đồ thị cơ năng.</span><span class="en dong">Turn on air resistance and watch the graph of the total energy.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tính tốc độ của quả nặng ở vị trí thấp nhất theo L, g, θ₀. So sánh với số đo v.</span><span class="en dong">Find the speed of the bob at the lowest point in terms of L, g and θ₀. Compare with the reading of v.</span></li>
+          <li><span class="vi">Tốc độ ở vị trí thấp nhất có phụ thuộc khối lượng m không? Vì sao?</span><span class="en dong">Does the speed at the lowest point depend on the mass m? Why?</span></li>
+          <li><span class="vi">Khi có lực cản, phần cơ năng mất đi chuyển thành dạng năng lượng nào?</span><span class="en dong">With air resistance, what does the lost mechanical energy turn into?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Phương trình θ'' = −(g/L)sinθ (không dùng gần đúng góc nhỏ), giải bằng Runge–Kutta 4; g = 9,78 m/s²; mốc thế năng tại vị trí thấp nhất. Lực cản lấy tỉ lệ với vận tốc.</span><span class="en dong">Simulation written for Góc Lý - Tin. θ'' = −(g/L) sin θ (no small-angle approximation), solved with Runge–Kutta 4; g = 9.78 m/s²; potential energy is zero at the lowest point. Drag is taken proportional to velocity.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-co-nang.js?v=1"></script>
+</body>
+</html>

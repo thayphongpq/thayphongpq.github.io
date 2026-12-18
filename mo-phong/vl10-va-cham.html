@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Va chạm trên đệm khí – bảo toàn động lượng | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thực hành xác định động lượng hai xe trước và sau va chạm đàn hồi, va chạm mềm trên đệm khí; đo vận tốc bằng cổng quang, so sánh động lượng và động năng (Vật lí 10, Bài 29, 30 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Va chạm trên đệm khí – bảo toàn động lượng</span><span class="en">Collisions on an air track – conservation of momentum</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 29: Định luật bảo toàn động lượng; Bài 30: Thực hành xác định động lượng của vật trước và sau va chạm (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lessons 29–30: Conservation of momentum; practical on momentum before and after a collision</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Hai xe trên máng đệm khí, hai cổng quang"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="kieu"><span class="vi">Kiểu va chạm</span><span class="en">Collision type</span></label></div>
+        <select id="kieu">
+          <option value="dh">Đàn hồi (lắp lò xo lá) · elastic (spring buffers)</option>
+          <option value="m">Mềm (lắp băng dính gai, hai xe dính nhau) · inelastic (Velcro, carts stick)</option>
+        </select>
+        <div class="dk-dong">
+          <label for="m1"><span><span class="vi">Khối lượng xe 1</span><span class="en">Mass of cart 1</span>, m<sub>1</sub></span><output id="m1-ra">250 g</output></label>
+          <input type="range" id="m1" min="0.1" max="0.5" step="0.05" value="0.25">
+        </div>
+        <div class="dk-dong">
+          <label for="m2"><span><span class="vi">Khối lượng xe 2 (đứng yên)</span><span class="en">Mass of cart 2 (at rest)</span>, m<sub>2</sub></span><output id="m2-ra">250 g</output></label>
+          <input type="range" id="m2" min="0.1" max="0.5" step="0.05" value="0.25">
+        </div>
+        <div class="dk-dong">
+          <label for="v1"><span><span class="vi">Vận tốc xe 1 trước va chạm</span><span class="en">Velocity of cart 1 before</span>, v<sub>1</sub></span><output id="v1-ra">0,50 m/s</output></label>
+          <input type="range" id="v1" min="0.2" max="1.0" step="0.05" value="0.5">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Đẩy xe 1</span><span class="en">Push cart 1</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Kiểu</span><span class="en">Type</span></th><th>m₁ (kg)</th><th>m₂ (kg)</th><th>v₁ (m/s)</th><th>v₁' (m/s)</th><th>v₂' (m/s)</th><th><span class="vi">p trước</span><span class="en">p before</span></th><th><span class="vi">p sau</span><span class="en">p after</span></th><th><span class="vi">Wđ trước (mJ)</span><span class="en">KE before (mJ)</span></th><th><span class="vi">Wđ sau (mJ)</span><span class="en">KE after (mJ)</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Xác định động lượng của hệ hai xe trước và sau va chạm; kiểm chứng định luật bảo toàn động lượng; so sánh động năng trong va chạm đàn hồi và va chạm mềm.</span><span class="en dong">Find the momentum of the two carts before and after a collision; check conservation of momentum; compare the kinetic energy in elastic and inelastic collisions.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn va chạm đàn hồi, m₁ = m₂ = 250 g. Đẩy xe 1. Vận tốc đo bằng cổng quang: v = d/Δt với tấm chắn d = 2,0 cm.</span><span class="en dong">Choose an elastic collision with m₁ = m₂ = 250 g. Push cart 1. The light gates give v = d/Δt with a 2.0 cm card.</span></li>
+          <li><span class="vi">Đổi m₂ = 500 g rồi m₂ = 100 g, đo tiếp. Chú ý dấu của v₁' (chiều dương sang phải).</span><span class="en dong">Change m₂ to 500 g, then 100 g, and measure again. Watch the sign of v₁' (positive to the right).</span></li>
+          <li><span class="vi">Chọn va chạm mềm, lặp lại. So sánh p trước, p sau và Wđ trước, Wđ sau.</span><span class="en dong">Choose an inelastic collision and repeat. Compare p before and after, and KE before and after.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Trong những lần đo, động lượng của hệ trước và sau va chạm có bằng nhau không? Vì sao chỉ gần bằng?</span><span class="en dong">Is the momentum of the system the same before and after each collision? Why only nearly the same?</span></li>
+          <li><span class="vi">Trong va chạm mềm, phần động năng bị mất đi đâu?</span><span class="en dong">In the inelastic collision, where does the lost kinetic energy go?</span></li>
+          <li><span class="vi">Khi m₁ = m₂ và va chạm đàn hồi, hai xe trao đổi vận tốc. Giải thích bằng hai định luật bảo toàn.</span><span class="en dong">When m₁ = m₂ and the collision is elastic, the carts swap velocities. Explain this with the two conservation laws.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua ma sát trên đệm khí; va chạm đàn hồi (e = 1) và mềm (e = 0); thời gian chắn cổng làm tròn tới 0,001 s nên vận tốc đo có sai số nhỏ.</span><span class="en dong">Simulation written for Góc Lý - Tin. Friction on the air track is ignored; elastic (e = 1) and inelastic (e = 0) collisions; gate times are rounded to 0.001 s, so the measured velocities carry a small error.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-va-cham.js?v=1"></script>
+</body>
+</html>
