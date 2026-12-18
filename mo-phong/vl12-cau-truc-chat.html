@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Cấu trúc của chất – sự chuyển thể (3D) | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D cấu trúc chất rắn, lỏng, khí theo mô hình động học phân tử: đun 100 g nước đá từ −20 °C bằng bếp có công suất chọn được, xem phân tử dao động quanh nút mạng, chuyển động hỗn loạn khi nóng chảy và bay tự do khi sôi; đo nhiệt độ bằng nhiệt kế độ chia 0,1 °C, đồng hồ 0,1 s; vẽ đồ thị nhiệt độ theo thời gian và tính nhiệt nóng chảy riêng, nhiệt hoá hơi riêng (Vật lí 12, Bài 1 – Kết nối tri thức). Kéo để xoay, có chế độ 2D cho máy yếu. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Cấu trúc của chất – sự chuyển thể (3D)</span><span class="en">Structure of matter – changes of state (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 1: Cấu trúc của chất. Sự chuyển thể (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 1: Structure of matter. Changes of state</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="360" aria-label="Hộp 3D chứa 64 phân tử nước xếp thành mạng tinh thể, bên phải là nhiệt kế điện tử, đồng hồ bấm giây và nhiệt lượng đã cấp"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Nhiệt độ theo thời gian khi đun</span><span class="en">Temperature against time while heating</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị nhiệt độ theo thời gian khi đun nước đá đến khi sôi"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng nước đá</span><span class="en">Mass of ice</span>, m</span><output id="m-ra">100 g</output></label>
+          <input type="range" id="m" min="50" max="200" step="10" value="100">
+        </div>
+        <div class="dk-dong">
+          <label for="p"><span><span class="vi">Công suất bếp</span><span class="en">Heater power</span>, P</span><output id="p-ra">200 W</output></label>
+          <input type="range" id="p" min="100" max="500" step="10" value="200">
+        </div>
+        <div class="dk-dong"><label for="toc"><span class="vi">Tốc độ thời gian</span><span class="en">Time speed</span></label></div>
+        <select id="toc">
+          <option value="1">×1 (thời gian thật · real time)</option>
+          <option value="5">×5</option>
+          <option value="20" selected>×20</option>
+          <option value="100">×100</option>
+        </select>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Bật bếp đun</span><span class="en">Heater on</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>t (s)</th><th>t (°C)</th><th>Q (J)</th><th><span class="vi">Giai đoạn</span><span class="en">Stage</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Mô tả cấu trúc chất rắn, lỏng, khí bằng mô hình động học phân tử; giải thích vì sao khi nóng chảy và khi sôi nhiệt độ không đổi dù vẫn nhận nhiệt; đo thời gian chuyển thể để tính nhiệt nóng chảy riêng λ và nhiệt hoá hơi riêng L.</span><span class="en dong">Describe solids, liquids and gases with the kinetic molecular model; explain why the temperature stays the same while melting and boiling although heat is supplied; time the changes of state to find the specific latent heats λ and L.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bật bếp, xoay hình để quan sát: ở thể rắn các phân tử làm gì? Khi nóng chảy, phân tử nào rời mạng tinh thể trước?</span><span class="en dong">Turn the heater on and rotate the picture. What do the molecules do in the solid? When melting starts, which molecules leave the lattice first?</span></li>
+          <li><span class="vi">Ghi số đo mỗi 20 s. Đọc trên đồ thị thời gian nóng chảy Δt. Tính λ = PΔt/m và so sánh với 3,34·10⁵ J/kg.</span><span class="en dong">Record a reading every 20 s. Read the melting time Δt from the graph. Work out λ = PΔt/m and compare it with 3.34×10⁵ J/kg.</span></li>
+          <li><span class="vi">Tăng công suất bếp lên 400 W, làm lại. Thời gian nóng chảy thay đổi thế nào? λ có đổi không?</span><span class="en dong">Raise the heater power to 400 W and repeat. How does the melting time change? Does λ change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao trong khi nước đá đang tan, nhiệt độ vẫn là 0 °C dù bếp vẫn cấp nhiệt?</span><span class="en dong">Why does the temperature stay at 0 °C while the ice melts, although the heater keeps supplying heat?</span></li>
+          <li><span class="vi">Tính nhiệt lượng cần để 100 g nước đá ở −20 °C biến hoàn toàn thành hơi ở 100 °C.</span><span class="en dong">Work out the heat needed to turn 100 g of ice at −20 °C completely into steam at 100 °C.</span></li>
+          <li><span class="vi">So sánh khoảng cách và chuyển động của phân tử ở ba thể rắn, lỏng, khí.</span><span class="en dong">Compare how far apart the molecules are and how they move in a solid, a liquid and a gas.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua hao phí nhiệt, áp suất 1 atm. c nước đá 2100, c nước 4180, c hơi nước 2010 J/(kg·K); λ = 3,34·10⁵ J/kg; L = 2,26·10⁶ J/kg. 64 phân tử trên hình chỉ là mô hình tượng trưng cho tỉ lệ rắn, lỏng, khí; số liệu đo lấy theo khối lượng thật.</span><span class="en dong">Simulation written for Góc Lý - Tin. No heat losses, pressure 1 atm. c of ice 2100, of water 4180, of steam 2010 J/(kg·K); λ = 3.34×10⁵ J/kg; L = 2.26×10⁶ J/kg. The 64 molecules shown only model the proportions of solid, liquid and gas; the readings use the real mass.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/chuyen-the.js?v=1"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-cau-truc-chat.js?v=1"></script>
+</body>
+</html>

@@ -125,6 +125,7 @@
     { ten: "Điện trở – định luật Ohm", lop: "11", bai: "Bài 23", tep: "vl11-dinh-luat-ohm.html", anh: "dinh-luat-ohm.svg" },
     { ten: "Năng lượng điện và công suất điện – ấm điện", lop: "11", bai: "Bài 25", tep: "vl11-cong-suat-dien.html", anh: "cong-suat-dien.svg" },
     { ten: "Đo suất điện động và điện trở trong của pin", lop: "11", bai: "Bài 26", tep: "vl11-nguon-dien.html", anh: "nguon-dien.svg" },
+    { ten: "Cấu trúc của chất – sự chuyển thể (3D)", lop: "12", bai: "Bài 1", tep: "vl12-cau-truc-chat.html", anh: "cau-truc-chat.svg" },
     { ten: "Nội năng – định luật I của nhiệt động lực học", lop: "12", bai: "Bài 2", tep: "vl12-dinh-luat-1.html", anh: "dinh-luat-1.svg" },
     { ten: "Thang nhiệt độ Celsius, Kelvin, Fahrenheit", lop: "12", bai: "Bài 3", tep: "vl12-thang-nhiet-do.html", anh: "thang-nhiet-do.svg" },
     { ten: "Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi", lop: "12", bai: "Bài 4–6", tep: "vl12-chuyen-the.html", anh: "chuyen-the.svg" },

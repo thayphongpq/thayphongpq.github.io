@@ -1238,3 +1238,39 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Ideal transformer (no losses), 50 Hz: U₂ = U₁N₂/N₁, I₂ = U₂/R, I₁ = I₂N₂/N₁, P₁ = P₂. The turns in the picture are only symbolic; the lamp's brightness follows the load power."),
     js=["vl12-may-bien-ap.js?v=1"],
 ))
+
+DS.append(dict(
+    tep="vl12-cau-truc-chat", lop="12",
+    ten=("Cấu trúc của chất – sự chuyển thể (3D)", "Structure of matter – changes of state (3D)"),
+    mo_ta="Mô phỏng 3D cấu trúc chất rắn, lỏng, khí theo mô hình động học phân tử: đun 100 g nước đá từ −20 °C bằng bếp có công suất chọn được, xem phân tử dao động quanh nút mạng, chuyển động hỗn loạn khi nóng chảy và bay tự do khi sôi; đo nhiệt độ bằng nhiệt kế độ chia 0,1 °C, đồng hồ 0,1 s; vẽ đồ thị nhiệt độ theo thời gian và tính nhiệt nóng chảy riêng, nhiệt hoá hơi riêng (Vật lí 12, Bài 1 – Kết nối tri thức). Kéo để xoay, có chế độ 2D cho máy yếu. Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 1: Cấu trúc của chất. Sự chuyển thể (Kết nối tri thức)", "Physics 12 – Lesson 1: Structure of matter. Changes of state"),
+    hinh=[dict(id="cv", w=640, h=360, aria="Hộp 3D chứa 64 phân tử nước xếp thành mạng tinh thể, bên phải là nhiệt kế điện tử, đồng hồ bấm giây và nhiệt lượng đã cấp"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị nhiệt độ theo thời gian khi đun nước đá đến khi sôi", tieu=("Nhiệt độ theo thời gian khi đun", "Temperature against time while heating"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("m", "Khối lượng nước đá", "Mass of ice", "m", 50, 200, 10, 100, "100 g"),
+        truot("p", "Công suất bếp", "Heater power", "P", 100, 500, 10, 200, "200 W"),
+        '''        <div class="dk-dong"><label for="toc">''' + hai("Tốc độ thời gian", "Time speed") + '''</label></div>
+        <select id="toc">
+          <option value="1">×1 (thời gian thật · real time)</option>
+          <option value="5">×5</option>
+          <option value="20" selected>×20</option>
+          <option value="100">×100</option>
+        </select>''',
+        soLieu(),
+        hangNut(nut("chay", "Bật bếp đun", "Heater on"), nut("lai", "Làm lại", "Start again", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "t (s)", "t (°C)", "Q (J)", hai("Giai đoạn", "Stage")],
+    phieu=dict(
+        muc_tieu=("Mô tả cấu trúc chất rắn, lỏng, khí bằng mô hình động học phân tử; giải thích vì sao khi nóng chảy và khi sôi nhiệt độ không đổi dù vẫn nhận nhiệt; đo thời gian chuyển thể để tính nhiệt nóng chảy riêng λ và nhiệt hoá hơi riêng L.",
+                  "Describe solids, liquids and gases with the kinetic molecular model; explain why the temperature stays the same while melting and boiling although heat is supplied; time the changes of state to find the specific latent heats λ and L."),
+        buoc=[("Bật bếp, xoay hình để quan sát: ở thể rắn các phân tử làm gì? Khi nóng chảy, phân tử nào rời mạng tinh thể trước?", "Turn the heater on and rotate the picture. What do the molecules do in the solid? When melting starts, which molecules leave the lattice first?"),
+              ("Ghi số đo mỗi 20 s. Đọc trên đồ thị thời gian nóng chảy Δt. Tính λ = PΔt/m và so sánh với 3,34·10⁵ J/kg.", "Record a reading every 20 s. Read the melting time Δt from the graph. Work out λ = PΔt/m and compare it with 3.34×10⁵ J/kg."),
+              ("Tăng công suất bếp lên 400 W, làm lại. Thời gian nóng chảy thay đổi thế nào? λ có đổi không?", "Raise the heater power to 400 W and repeat. How does the melting time change? Does λ change?")],
+        cau_hoi=[("Vì sao trong khi nước đá đang tan, nhiệt độ vẫn là 0 °C dù bếp vẫn cấp nhiệt?", "Why does the temperature stay at 0 °C while the ice melts, although the heater keeps supplying heat?"),
+                 ("Tính nhiệt lượng cần để 100 g nước đá ở −20 °C biến hoàn toàn thành hơi ở 100 °C.", "Work out the heat needed to turn 100 g of ice at −20 °C completely into steam at 100 °C."),
+                 ("So sánh khoảng cách và chuyển động của phân tử ở ba thể rắn, lỏng, khí.", "Compare how far apart the molecules are and how they move in a solid, a liquid and a gas.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua hao phí nhiệt, áp suất 1 atm. c nước đá 2100, c nước 4180, c hơi nước 2010 J/(kg·K); λ = 3,34·10⁵ J/kg; L = 2,26·10⁶ J/kg. 64 phân tử trên hình chỉ là mô hình tượng trưng cho tỉ lệ rắn, lỏng, khí; số liệu đo lấy theo khối lượng thật.",
+          "Simulation written for Góc Lý - Tin. No heat losses, pressure 1 atm. c of ice 2100, of water 4180, of steam 2010 J/(kg·K); λ = 3.34×10⁵ J/kg; L = 2.26×10⁶ J/kg. The 64 molecules shown only model the proportions of solid, liquid and gas; the readings use the real mass."),
+    js=["loi/chuyen-the.js?v=1", "ba-chieu.js?v=1", "vl12-cau-truc-chat.js?v=1"],
+))

@@ -108,5 +108,24 @@ for (const s of [0.1, 0.5, 0.9]) {
   kiem("Bài 3: Ā = 2,2; ΔĀ = 0,0667; ΔA = ΔĀ + ΔA_dc", gan(ss.tb, 2.2, 1e-12) && gan(ss.nn, 0.2 / 3, 1e-12) && gan(ss.d, 0.2 / 3 + 0.05, 1e-12));
 }
 
+// Cấu trúc chất, sự chuyển thể (Vật lí 12, Bài 1)
+{
+  const CT = require(path.join(goc, "chuyen-the.js"));
+  const m = 0.1, t0 = -20, P = 200, k = CT.moc(m, t0);
+  kiem("Nước đá −20 → 0 °C cần mcΔt = 4200 J", gan(k[0], 4200, 1e-9));
+  kiem("Nóng chảy 100 g cần mλ = 33 400 J", gan(k[1] - k[0], 33400, 1e-9));
+  kiem("Nước 0 → 100 °C cần 41 800 J", gan(k[2] - k[1], 41800, 1e-9));
+  kiem("Hoá hơi 100 g cần mL = 226 000 J", gan(k[3] - k[2], 226000, 1e-6));
+  const giua = CT.trangThai(m, t0, (k[0] + k[1]) / 2);
+  kiem("Giữa lúc nóng chảy: 0 °C, tan một nửa", giua.t === 0 && gan(giua.long, 0.5, 1e-12) && giua.gd === 1);
+  const sau = CT.trangThai(m, t0, k[1] + 0.1 * 4180 * 25);
+  kiem("Nước nhận thêm 10 450 J: 25 °C", gan(sau.t, 25, 1e-9) && sau.gd === 2);
+  const dtNc = CT.thoiGian(k[1], P) - CT.thoiGian(k[0], P);
+  kiem("Bếp 200 W: nóng chảy kéo dài 167 s", gan(dtNc, 167, 1e-9));
+  kiem("Đo lại λ = PΔt/m = 3,34·10⁵ J/kg", gan(CT.nhietRieng(P, dtNc, m), 3.34e5, 1e-6));
+  kiem("Nhiệt kế 0,1 °C: 23,46 đọc 23,5", CT.docNhietKe(23.46) === 23.5);
+  kiem("Hoá hơi hết rồi hơi nước nóng lên", CT.trangThai(m, t0, k[3] + 0.1 * 2010 * 5).t === 105);
+}
+
 console.log(loi ? "\nCó " + loi + " phép thử LỖI." : "\nTất cả phép thử ĐẠT.");
 process.exitCode = loi ? 1 : 0;
