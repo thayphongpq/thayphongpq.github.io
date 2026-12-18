@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Lực cản của chất lưu – bi rơi trong ống | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng viên bi rơi trong ống chứa không khí, nước hoặc glixerin: lực cản tăng theo tốc độ, bi đạt tốc độ giới hạn khi P = F_A + F_c; đo tốc độ giữa hai vạch, đồ thị v – t (Vật lí 10, Bài 19 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Lực cản của chất lưu – bi rơi trong ống</span><span class="en">Drag in fluids – a ball falling in a tube</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 19: Lực cản và lực nâng (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 19: Drag and lift</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="340" aria-label="Ống thẳng đứng chứa chất lưu, thước, hai vạch A và B, viên bi và các lực"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tốc độ của bi theo thời gian</span><span class="en">Speed of the ball against time</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị tốc độ của bi theo thời gian"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <p class="ghi-chu"><span class="vi">Thời gian từ lúc thả bi ở miệng ống.</span><span class="en dong">Time since the ball was let go at the top of the tube.</span></p>
+        <p class="ghi-chu" id="ghi-cham" hidden></p>
+        <div class="dk-dong"><label for="mt"><span class="vi">Chất lưu trong ống</span><span class="en">Fluid in the tube</span></label></div>
+        <select id="mt">
+          <option value="gly">Glixerin · glycerol</option>
+          <option value="nuoc">Nước · water</option>
+          <option value="khi">Không khí · air</option>
+        </select>
+        <div class="dk-dong"><label for="vl"><span class="vi">Vật liệu viên bi</span><span class="en">Ball material</span></label></div>
+        <select id="vl">
+          <option value="thep">Thép · steel</option>
+          <option value="nhom">Nhôm · aluminium</option>
+          <option value="tt">Thuỷ tinh · glass</option>
+        </select>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Bán kính bi</span><span class="en">Radius of the ball</span>, r</span><output id="r-ra">5 mm</output></label>
+          <input type="range" id="r" min="3" max="8" step="1" value="5">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="luc"> <span><span class="vi">Hiện các lực tác dụng lên bi</span><span class="en">Show the forces on the ball</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả bi</span><span class="en">Drop the ball</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Chất lưu</span><span class="en">Fluid</span></th><th><span class="vi">Bi</span><span class="en">Ball</span></th><th>r (mm)</th><th>Δt<sub>AB</sub> (s)</th><th>v = AB/Δt (m/s)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy lực cản của chất lưu tăng khi tốc độ tăng; khi P = F<sub>A</sub> + F<sub>c</sub> vật rơi đều với tốc độ giới hạn. Tốc độ giới hạn phụ thuộc chất lưu, kích thước và khối lượng riêng của vật.</span><span class="en dong">See that drag grows as the speed grows; when weight = upthrust + drag, the object falls at a steady terminal speed. The terminal speed depends on the fluid and on the size and density of the object.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn glixerin, bi thép r = 5 mm, bật hiện lực. Thả bi. Quan sát độ dài mũi tên F<sub>c</sub> và đồ thị v – t.</span><span class="en dong">Choose glycerol, a 5 mm steel ball and show the forces. Drop the ball. Watch the length of the drag arrow and the v–t graph.</span></li>
+          <li><span class="vi">Đọc Δt giữa hai vạch A, B (AB = 0,40 m), tính v = AB/Δt và so sánh với tốc độ giới hạn.</span><span class="en dong">Read Δt between marks A and B (AB = 0.40 m), work out v = AB/Δt and compare it with the terminal speed.</span></li>
+          <li><span class="vi">Đổi bán kính, vật liệu và chất lưu. Ghi tốc độ đo được vào bảng và rút ra nhận xét.</span><span class="en dong">Change the radius, the material and the fluid. Record the speeds and draw a conclusion.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao lúc đầu bi tăng tốc rồi sau đó chuyển động đều?</span><span class="en dong">Why does the ball speed up at first and then move at a steady speed?</span></li>
+          <li><span class="vi">Bi lớn hơn rơi nhanh hơn hay chậm hơn trong glixerin? Giải thích.</span><span class="en dong">Does a bigger ball fall faster or slower in glycerol? Explain.</span></li>
+          <li><span class="vi">Vì sao trong ống không khí cao 1 m bi gần như rơi tự do?</span><span class="en dong">Why does the ball fall almost freely in a 1 m tube of air?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Lực cản lấy gần đúng F<sub>c</sub> = 6πηrv + ½ρC·πr²·v² với C = 0,47; lực đẩy F<sub>A</sub> = ρgV; g = 9,78 m/s². Glixerin ρ = 1260 kg/m³, η = 1,41 Pa·s ở khoảng 20 °C. Hình vẽ phóng to viên bi.</span><span class="en dong">Simulation written for Góc Lý - Tin. Drag is approximated as 6πηrv + ½ρC·πr²·v² with C = 0.47; upthrust = ρgV; g = 9.78 m/s². Glycerol: ρ = 1260 kg/m³, η = 1.41 Pa·s at about 20 °C. The ball is drawn larger than life.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-luc-can.js?v=1"></script>
+</body>
+</html>

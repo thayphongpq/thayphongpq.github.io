@@ -349,3 +349,46 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The crate starts from rest; N = mg − F sin α, friction = μN, a = (F cos α − friction)/m; g = 9.78 m/s². The limiting static coefficient is taken equal to the sliding one. Force arrows share one scale."),
     js=["vl10-cong-suat.js?v=2"],
 ))
+DS.append(dict(
+    tep="vl10-luc-can", lop="10",
+    ten=("Lực cản của chất lưu – bi rơi trong ống", "Drag in fluids – a ball falling in a tube"),
+    mo_ta="Mô phỏng viên bi rơi trong ống chứa không khí, nước hoặc glixerin: lực cản tăng theo tốc độ, bi đạt tốc độ giới hạn khi P = F_A + F_c; đo tốc độ giữa hai vạch, đồ thị v – t (Vật lí 10, Bài 19 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 19: Lực cản và lực nâng (Kết nối tri thức)", "Physics 10 – Lesson 19: Drag and lift"),
+    hinh=[dict(id="cv", w=640, h=340, aria="Ống thẳng đứng chứa chất lưu, thước, hai vạch A và B, viên bi và các lực"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị tốc độ của bi theo thời gian", tieu=("Tốc độ của bi theo thời gian", "Speed of the ball against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        dongHo(chu=("Thời gian từ lúc thả bi ở miệng ống.", "Time since the ball was let go at the top of the tube.")),
+        '''        <p class="ghi-chu" id="ghi-cham" hidden></p>''',
+        '''        <div class="dk-dong"><label for="mt">''' + hai("Chất lưu trong ống", "Fluid in the tube") + '''</label></div>
+        <select id="mt">
+          <option value="gly">Glixerin · glycerol</option>
+          <option value="nuoc">Nước · water</option>
+          <option value="khi">Không khí · air</option>
+        </select>''',
+        '''        <div class="dk-dong"><label for="vl">''' + hai("Vật liệu viên bi", "Ball material") + '''</label></div>
+        <select id="vl">
+          <option value="thep">Thép · steel</option>
+          <option value="nhom">Nhôm · aluminium</option>
+          <option value="tt">Thuỷ tinh · glass</option>
+        </select>''',
+        truot("r", "Bán kính bi", "Radius of the ball", "r", 3, 8, 1, 5, "5 mm"),
+        chon("luc", "Hiện các lực tác dụng lên bi", "Show the forces on the ball"),
+        hangNut(nut("tha", "Thả bi", "Drop the ball"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Chất lưu", "Fluid"), hai("Bi", "Ball"), "r (mm)", "Δt<sub>AB</sub> (s)", "v = AB/Δt (m/s)"],
+    phieu=dict(
+        muc_tieu=("Thấy lực cản của chất lưu tăng khi tốc độ tăng; khi P = F<sub>A</sub> + F<sub>c</sub> vật rơi đều với tốc độ giới hạn. Tốc độ giới hạn phụ thuộc chất lưu, kích thước và khối lượng riêng của vật.",
+                  "See that drag grows as the speed grows; when weight = upthrust + drag, the object falls at a steady terminal speed. The terminal speed depends on the fluid and on the size and density of the object."),
+        buoc=[("Chọn glixerin, bi thép r = 5 mm, bật hiện lực. Thả bi. Quan sát độ dài mũi tên F<sub>c</sub> và đồ thị v – t.",
+               "Choose glycerol, a 5 mm steel ball and show the forces. Drop the ball. Watch the length of the drag arrow and the v–t graph."),
+              ("Đọc Δt giữa hai vạch A, B (AB = 0,40 m), tính v = AB/Δt và so sánh với tốc độ giới hạn.",
+               "Read Δt between marks A and B (AB = 0.40 m), work out v = AB/Δt and compare it with the terminal speed."),
+              ("Đổi bán kính, vật liệu và chất lưu. Ghi tốc độ đo được vào bảng và rút ra nhận xét.",
+               "Change the radius, the material and the fluid. Record the speeds and draw a conclusion.")],
+        cau_hoi=[("Vì sao lúc đầu bi tăng tốc rồi sau đó chuyển động đều?", "Why does the ball speed up at first and then move at a steady speed?"),
+                 ("Bi lớn hơn rơi nhanh hơn hay chậm hơn trong glixerin? Giải thích.", "Does a bigger ball fall faster or slower in glycerol? Explain."),
+                 ("Vì sao trong ống không khí cao 1 m bi gần như rơi tự do?", "Why does the ball fall almost freely in a 1 m tube of air?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Lực cản lấy gần đúng F<sub>c</sub> = 6πηrv + ½ρC·πr²·v² với C = 0,47; lực đẩy F<sub>A</sub> = ρgV; g = 9,78 m/s². Glixerin ρ = 1260 kg/m³, η = 1,41 Pa·s ở khoảng 20 °C. Hình vẽ phóng to viên bi.",
+          "Simulation written for Góc Lý - Tin. Drag is approximated as 6πηrv + ½ρC·πr²·v² with C = 0.47; upthrust = ρgV; g = 9.78 m/s². Glycerol: ρ = 1260 kg/m³, η = 1.41 Pa·s at about 20 °C. The ball is drawn larger than life."),
+    js=["vl10-luc-can.js?v=1"],
+))
