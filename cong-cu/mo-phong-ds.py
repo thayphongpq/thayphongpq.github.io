@@ -1208,3 +1208,33 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. T (K) = t (°C) + 273.15; t_F (°F) = 1.8·t (°C) + 32. The molecules in the box move at a speed proportional to √T, far slower than real. Reference points are at 1 atm pressure."),
     js=["vl12-thang-nhiet-do.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-may-bien-ap", lop="12",
+    ten=("Máy biến áp", "The transformer"),
+    mo_ta="Mô phỏng máy biến áp lí tưởng: đổi điện áp cuộn sơ cấp, số vòng hai cuộn và điện trở tải; tính U₂ = U₁N₂/N₁, cường độ dòng điện hai cuộn và công suất; quan sát từ thông biến thiên trong lõi sắt, đèn sáng mạnh yếu; đồ thị điện áp tức thời u₁, u₂ (Vật lí 12, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 18: Ứng dụng hiện tượng cảm ứng điện từ (Kết nối tri thức)", "Physics 12 – Lesson 18: Applications of electromagnetic induction"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Lõi sắt hình khung với cuộn sơ cấp bên trái nối nguồn xoay chiều và cuộn thứ cấp bên phải nối bóng đèn, các vôn kế chỉ U₁, U₂"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị điện áp tức thời u₁ và u₂ theo thời gian trong hai chu kì", tieu=("Điện áp tức thời hai cuộn dây", "Instantaneous voltages of the two coils"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("u", "Điện áp hiệu dụng sơ cấp", "Primary r.m.s. voltage", "U₁", 0, 240, 5, 220, "220 V"),
+        truot("n1", "Số vòng cuộn sơ cấp", "Primary turns", "N₁", 100, 2000, 50, 1100, "1100"),
+        truot("n2", "Số vòng cuộn thứ cấp", "Secondary turns", "N₂", 25, 2000, 5, 60, "60"),
+        truot("r", "Điện trở tải", "Load resistance", "R", 2, 200, 1, 6, "6 Ω"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "U₁ (V)", "N₁", "N₂", "U₂ (V)", "I₁ (A)", "I₂ (A)"],
+    phieu=dict(
+        muc_tieu=("Hiểu nguyên tắc hoạt động của máy biến áp dựa trên hiện tượng cảm ứng điện từ; vận dụng U₁/U₂ = N₁/N₂ và, với máy lí tưởng, U₁I₁ = U₂I₂; phân biệt máy tăng áp và máy hạ áp.",
+                  "Understand that a transformer works by electromagnetic induction; use U₁/U₂ = N₁/N₂ and, for an ideal transformer, U₁I₁ = U₂I₂; tell a step-up transformer from a step-down one."),
+        buoc=[("Giữ U₁ = 220 V, N₁ = 1100. Đổi N₂ = 60, 550, 2000. Ghi U₂. Máy nào tăng áp, máy nào hạ áp?", "Keep U₁ = 220 V and N₁ = 1100. Set N₂ = 60, 550 and 2000. Record U₂. Which settings step the voltage up and which step it down?"),
+              ("Với N₂ = 60, giảm R. I₂, I₁ thay đổi thế nào? Kiểm tra U₁I₁ = U₂I₂.", "With N₂ = 60, reduce R. How do I₂ and I₁ change? Check that U₁I₁ = U₂I₂."),
+              ("Đặt U₁ = 0. Đèn có sáng không? Vì sao máy biến áp không dùng được với dòng điện không đổi?", "Set U₁ = 0. Does the lamp light? Why can a transformer not work with a steady (direct) current?")],
+        cau_hoi=[("Cuộn sơ cấp 1100 vòng nối điện áp 220 V. Muốn lấy ra 12 V thì cuộn thứ cấp cần bao nhiêu vòng?", "A 1100-turn primary is connected to 220 V. How many secondary turns are needed to get 12 V out?"),
+                 ("Vì sao truyền tải điện đi xa người ta dùng máy tăng áp ở nhà máy?", "Why are step-up transformers used at power stations for sending electricity over long distances?"),
+                 ("Vì sao lõi máy biến áp làm bằng các lá thép mỏng ghép cách điện?", "Why is a transformer core made of thin steel sheets insulated from one another?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Máy biến áp lí tưởng (không hao phí), tần số 50 Hz: U₂ = U₁N₂/N₁, I₂ = U₂/R, I₁ = I₂N₂/N₁, P₁ = P₂. Số vòng trên hình chỉ tượng trưng; độ sáng đèn theo công suất tải.",
+          "Simulation written for Góc Lý - Tin. Ideal transformer (no losses), 50 Hz: U₂ = U₁N₂/N₁, I₂ = U₂/R, I₁ = I₂N₂/N₁, P₁ = P₂. The turns in the picture are only symbolic; the lamp's brightness follows the load power."),
+    js=["vl12-may-bien-ap.js?v=1"],
+))

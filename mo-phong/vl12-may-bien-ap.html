@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Máy biến áp | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng máy biến áp lí tưởng: đổi điện áp cuộn sơ cấp, số vòng hai cuộn và điện trở tải; tính U₂ = U₁N₂/N₁, cường độ dòng điện hai cuộn và công suất; quan sát từ thông biến thiên trong lõi sắt, đèn sáng mạnh yếu; đồ thị điện áp tức thời u₁, u₂ (Vật lí 12, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Máy biến áp</span><span class="en">The transformer</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 18: Ứng dụng hiện tượng cảm ứng điện từ (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 18: Applications of electromagnetic induction</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Lõi sắt hình khung với cuộn sơ cấp bên trái nối nguồn xoay chiều và cuộn thứ cấp bên phải nối bóng đèn, các vôn kế chỉ U₁, U₂"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Điện áp tức thời hai cuộn dây</span><span class="en">Instantaneous voltages of the two coils</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị điện áp tức thời u₁ và u₂ theo thời gian trong hai chu kì"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="u"><span><span class="vi">Điện áp hiệu dụng sơ cấp</span><span class="en">Primary r.m.s. voltage</span>, U₁</span><output id="u-ra">220 V</output></label>
+          <input type="range" id="u" min="0" max="240" step="5" value="220">
+        </div>
+        <div class="dk-dong">
+          <label for="n1"><span><span class="vi">Số vòng cuộn sơ cấp</span><span class="en">Primary turns</span>, N₁</span><output id="n1-ra">1100</output></label>
+          <input type="range" id="n1" min="100" max="2000" step="50" value="1100">
+        </div>
+        <div class="dk-dong">
+          <label for="n2"><span><span class="vi">Số vòng cuộn thứ cấp</span><span class="en">Secondary turns</span>, N₂</span><output id="n2-ra">60</output></label>
+          <input type="range" id="n2" min="25" max="2000" step="5" value="60">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Điện trở tải</span><span class="en">Load resistance</span>, R</span><output id="r-ra">6 Ω</output></label>
+          <input type="range" id="r" min="2" max="200" step="1" value="6">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>U₁ (V)</th><th>N₁</th><th>N₂</th><th>U₂ (V)</th><th>I₁ (A)</th><th>I₂ (A)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Hiểu nguyên tắc hoạt động của máy biến áp dựa trên hiện tượng cảm ứng điện từ; vận dụng U₁/U₂ = N₁/N₂ và, với máy lí tưởng, U₁I₁ = U₂I₂; phân biệt máy tăng áp và máy hạ áp.</span><span class="en dong">Understand that a transformer works by electromagnetic induction; use U₁/U₂ = N₁/N₂ and, for an ideal transformer, U₁I₁ = U₂I₂; tell a step-up transformer from a step-down one.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Giữ U₁ = 220 V, N₁ = 1100. Đổi N₂ = 60, 550, 2000. Ghi U₂. Máy nào tăng áp, máy nào hạ áp?</span><span class="en dong">Keep U₁ = 220 V and N₁ = 1100. Set N₂ = 60, 550 and 2000. Record U₂. Which settings step the voltage up and which step it down?</span></li>
+          <li><span class="vi">Với N₂ = 60, giảm R. I₂, I₁ thay đổi thế nào? Kiểm tra U₁I₁ = U₂I₂.</span><span class="en dong">With N₂ = 60, reduce R. How do I₂ and I₁ change? Check that U₁I₁ = U₂I₂.</span></li>
+          <li><span class="vi">Đặt U₁ = 0. Đèn có sáng không? Vì sao máy biến áp không dùng được với dòng điện không đổi?</span><span class="en dong">Set U₁ = 0. Does the lamp light? Why can a transformer not work with a steady (direct) current?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Cuộn sơ cấp 1100 vòng nối điện áp 220 V. Muốn lấy ra 12 V thì cuộn thứ cấp cần bao nhiêu vòng?</span><span class="en dong">A 1100-turn primary is connected to 220 V. How many secondary turns are needed to get 12 V out?</span></li>
+          <li><span class="vi">Vì sao truyền tải điện đi xa người ta dùng máy tăng áp ở nhà máy?</span><span class="en dong">Why are step-up transformers used at power stations for sending electricity over long distances?</span></li>
+          <li><span class="vi">Vì sao lõi máy biến áp làm bằng các lá thép mỏng ghép cách điện?</span><span class="en dong">Why is a transformer core made of thin steel sheets insulated from one another?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Máy biến áp lí tưởng (không hao phí), tần số 50 Hz: U₂ = U₁N₂/N₁, I₂ = U₂/R, I₁ = I₂N₂/N₁, P₁ = P₂. Số vòng trên hình chỉ tượng trưng; độ sáng đèn theo công suất tải.</span><span class="en dong">Simulation written for Góc Lý - Tin. Ideal transformer (no losses), 50 Hz: U₂ = U₁N₂/N₁, I₂ = U₂/R, I₁ = I₂N₂/N₁, P₁ = P₂. The turns in the picture are only symbolic; the lamp's brightness follows the load power.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-may-bien-ap.js?v=1"></script>
+</body>
+</html>
