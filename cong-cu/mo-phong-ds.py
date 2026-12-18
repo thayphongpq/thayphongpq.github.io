@@ -193,7 +193,7 @@ DS.append(dict(
                  ("Khi có lực cản, phần cơ năng mất đi chuyển thành dạng năng lượng nào?", "With air resistance, what does the lost mechanical energy turn into?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Phương trình θ'' = −(g/L)sinθ (không dùng gần đúng góc nhỏ), giải bằng Runge–Kutta 4; g = 9,78 m/s²; mốc thế năng tại vị trí thấp nhất. Lực cản lấy tỉ lệ với vận tốc.",
           "Simulation written for Góc Lý - Tin. θ'' = −(g/L) sin θ (no small-angle approximation), solved with Runge–Kutta 4; g = 9.78 m/s²; potential energy is zero at the lowest point. Drag is taken proportional to velocity."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-co-nang.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-co-nang.js?v=2"],
 ))
 DS.append(dict(
     tep="vl10-va-cham", lop="10",
@@ -252,4 +252,32 @@ DS.append(dict(
     chan=("Mô phỏng do Góc Lý - Tin tự viết. ω = 2π/T, v = ωr, a = v²/r, F = ma. Đĩa quay ngược chiều kim đồng hồ. Vectơ gia tốc được giới hạn độ dài khi quá lớn.",
           "Simulation written for Góc Lý - Tin. ω = 2π/T, v = ωr, a = v²/r, F = ma. The disc turns anticlockwise. Very long acceleration arrows are capped."),
     js=["loi/co-hoc-10.js?v=1", "vl10-tron-deu.js?v=1"],
+))
+DS.append(dict(
+    tep="vl10-tong-hop-luc", lop="10",
+    ten=("Tổng hợp hai lực đồng quy", "Adding two concurrent forces"),
+    mo_ta="Mô phỏng tổng hợp hai lực đồng quy theo quy tắc hình bình hành; so sánh hợp lực tính được với số chỉ lực kế giữ cân bằng (Vật lí 10, Bài 13 và bài thực hành tổng hợp lực – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 13: Tổng hợp và phân tích lực. Cân bằng lực; bài thực hành tổng hợp lực (Kết nối tri thức)", "Physics 10 – Lesson 13: Adding and resolving forces. Equilibrium; practical on adding forces"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Hai lực F1, F2 đồng quy, hình bình hành và hợp lực F, lực cân bằng F3")],
+    dieu_khien="\n".join([
+        truot("F1", "Độ lớn lực F₁", "Size of F₁", "F<sub>1</sub>", 0.5, 6, 0.1, 3, "3,0 N"),
+        truot("F2", "Độ lớn lực F₂", "Size of F₂", "F<sub>2</sub>", 0.5, 6, 0.1, 4, "4,0 N"),
+        truot("al", "Góc giữa hai lực", "Angle between the forces", "α", 0, 180, 5, 90, "90°"),
+        chon("hbh", "Vẽ hình bình hành và hợp lực", "Draw the parallelogram and the resultant"),
+        soLieu(),
+        hangNut(nut("ghi", "Đọc lực kế F₃", "Read balance F₃"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "F₁ (N)", "F₂ (N)", "α", hai("F₃ đo (N)", "F₃ read (N)"), hai("F tính (N)", "F worked out (N)"), hai("Sai lệch", "Difference")],
+    phieu=dict(
+        muc_tieu=("Tổng hợp hai lực đồng quy bằng quy tắc hình bình hành; kiểm chứng hợp lực F = √(F₁² + F₂² + 2F₁F₂cosα) bằng lực kế giữ cân bằng.",
+                  "Add two concurrent forces with the parallelogram rule; check that F = √(F₁² + F₂² + 2F₁F₂ cos α) using a balance that holds the ring still."),
+        buoc=[("Đặt F₁ = 3 N, F₂ = 4 N, α = 90°. Đọc F trên bảng số liệu và kiểm tra bằng định lí Py-ta-go.", "Set F₁ = 3 N, F₂ = 4 N, α = 90°. Read F and check it with Pythagoras."),
+              ("Đổi α từ 0° đến 180°. Ghi F lớn nhất, nhỏ nhất và góc ứng với chúng.", "Change α from 0° to 180°. Write down the largest and smallest F and the angles they happen at."),
+              ("Bấm Đọc lực kế F₃ ở vài cấu hình. So sánh F₃ đo với F tính.", "Press Read balance F₃ for a few set-ups. Compare F₃ with the F you work out.")],
+        cau_hoi=[("Vì sao lực kế F₃ giữ vòng nhẫn cân bằng phải có độ lớn bằng hợp lực F và ngược chiều?", "Why must the balance F₃ that holds the ring still be equal in size and opposite in direction to F?"),
+                 ("Chứng tỏ |F₁ − F₂| ≤ F ≤ F₁ + F₂.", "Show that |F₁ − F₂| ≤ F ≤ F₁ + F₂."),
+                 ("Hai lực 3 N và 4 N có thể có hợp lực 8 N không? Vì sao?", "Can forces of 3 N and 4 N have a resultant of 8 N? Why?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Hợp lực theo quy tắc hình bình hành; lực kế F₃ có độ chia 0,1 N và sai số ngẫu nhiên nhỏ.",
+          "Simulation written for Góc Lý - Tin. The resultant follows the parallelogram rule; balance F₃ reads to 0.1 N with a small random error."),
+    js=["vl10-tong-hop-luc.js?v=1"],
 ))

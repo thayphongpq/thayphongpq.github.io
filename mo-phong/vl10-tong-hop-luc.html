@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Tổng hợp hai lực đồng quy | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng tổng hợp hai lực đồng quy theo quy tắc hình bình hành; so sánh hợp lực tính được với số chỉ lực kế giữ cân bằng (Vật lí 10, Bài 13 và bài thực hành tổng hợp lực – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Tổng hợp hai lực đồng quy</span><span class="en">Adding two concurrent forces</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 13: Tổng hợp và phân tích lực. Cân bằng lực; bài thực hành tổng hợp lực (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 13: Adding and resolving forces. Equilibrium; practical on adding forces</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Hai lực F1, F2 đồng quy, hình bình hành và hợp lực F, lực cân bằng F3"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="F1"><span><span class="vi">Độ lớn lực F₁</span><span class="en">Size of F₁</span>, F<sub>1</sub></span><output id="F1-ra">3,0 N</output></label>
+          <input type="range" id="F1" min="0.5" max="6" step="0.1" value="3">
+        </div>
+        <div class="dk-dong">
+          <label for="F2"><span><span class="vi">Độ lớn lực F₂</span><span class="en">Size of F₂</span>, F<sub>2</sub></span><output id="F2-ra">4,0 N</output></label>
+          <input type="range" id="F2" min="0.5" max="6" step="0.1" value="4">
+        </div>
+        <div class="dk-dong">
+          <label for="al"><span><span class="vi">Góc giữa hai lực</span><span class="en">Angle between the forces</span>, α</span><output id="al-ra">90°</output></label>
+          <input type="range" id="al" min="0" max="180" step="5" value="90">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="hbh"> <span><span class="vi">Vẽ hình bình hành và hợp lực</span><span class="en">Draw the parallelogram and the resultant</span></span></label>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Đọc lực kế F₃</span><span class="en">Read balance F₃</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>F₁ (N)</th><th>F₂ (N)</th><th>α</th><th><span class="vi">F₃ đo (N)</span><span class="en">F₃ read (N)</span></th><th><span class="vi">F tính (N)</span><span class="en">F worked out (N)</span></th><th><span class="vi">Sai lệch</span><span class="en">Difference</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Tổng hợp hai lực đồng quy bằng quy tắc hình bình hành; kiểm chứng hợp lực F = √(F₁² + F₂² + 2F₁F₂cosα) bằng lực kế giữ cân bằng.</span><span class="en dong">Add two concurrent forces with the parallelogram rule; check that F = √(F₁² + F₂² + 2F₁F₂ cos α) using a balance that holds the ring still.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt F₁ = 3 N, F₂ = 4 N, α = 90°. Đọc F trên bảng số liệu và kiểm tra bằng định lí Py-ta-go.</span><span class="en dong">Set F₁ = 3 N, F₂ = 4 N, α = 90°. Read F and check it with Pythagoras.</span></li>
+          <li><span class="vi">Đổi α từ 0° đến 180°. Ghi F lớn nhất, nhỏ nhất và góc ứng với chúng.</span><span class="en dong">Change α from 0° to 180°. Write down the largest and smallest F and the angles they happen at.</span></li>
+          <li><span class="vi">Bấm Đọc lực kế F₃ ở vài cấu hình. So sánh F₃ đo với F tính.</span><span class="en dong">Press Read balance F₃ for a few set-ups. Compare F₃ with the F you work out.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao lực kế F₃ giữ vòng nhẫn cân bằng phải có độ lớn bằng hợp lực F và ngược chiều?</span><span class="en dong">Why must the balance F₃ that holds the ring still be equal in size and opposite in direction to F?</span></li>
+          <li><span class="vi">Chứng tỏ |F₁ − F₂| ≤ F ≤ F₁ + F₂.</span><span class="en dong">Show that |F₁ − F₂| ≤ F ≤ F₁ + F₂.</span></li>
+          <li><span class="vi">Hai lực 3 N và 4 N có thể có hợp lực 8 N không? Vì sao?</span><span class="en dong">Can forces of 3 N and 4 N have a resultant of 8 N? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Hợp lực theo quy tắc hình bình hành; lực kế F₃ có độ chia 0,1 N và sai số ngẫu nhiên nhỏ.</span><span class="en dong">Simulation written for Góc Lý - Tin. The resultant follows the parallelogram rule; balance F₃ reads to 0.1 N with a small random error.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-tong-hop-luc.js?v=1"></script>
+</body>
+</html>

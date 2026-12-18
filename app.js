@@ -98,6 +98,7 @@
   const MO_PHONG_TU = [
     { ten: "Đo tốc độ bằng cổng quang điện", lop: "10", bai: "Bài 6", tep: "vl10-do-toc-do.html", anh: "do-toc-do.svg" },
     { ten: "Chuyển động thẳng biến đổi đều", lop: "10", bai: "Bài 8, 9", tep: "vl10-bien-doi-deu.html", anh: "bien-doi-deu.svg" },
+    { ten: "Tổng hợp lực – quy tắc hình bình hành", lop: "10", bai: "Bài 13", tep: "vl10-tong-hop-luc.html", anh: "tong-hop-luc.svg" },
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },

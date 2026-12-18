@@ -14,7 +14,7 @@
     c.strokeStyle = "#9aa7b4"; c.setLineDash([5, 5]); c.beginPath(); c.moveTo(O[0], O[1]); c.lineTo(O[0], yThap + 20); c.stroke();
     c.beginPath(); c.moveTo(60, yThap); c.lineTo(400, yThap); c.stroke(); c.setLineDash([]);
     c.fillStyle = "#5b6877"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText(MP.t("Mốc thế năng", "Zero of PE"), 62, yThap - 6);
+    c.fillText(MP.t("Mốc thế năng", "Zero of PE"), 62, yThap + 16);
     // quỹ đạo
     c.strokeStyle = "rgba(42,93,143,.25)"; c.beginPath(); c.arc(O[0], O[1], R, Math.PI / 2 - th0(), Math.PI / 2 + th0()); c.stroke();
     if (h > 0.005) {
