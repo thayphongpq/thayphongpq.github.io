@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Từ trường nam châm – cảm ứng điện từ (3D) | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D thanh nam châm: đường sức từ, kim nam châm thử chỉ hướng từ trường; đẩy nam châm qua cuộn dây nối điện kế, đo suất điện động cảm ứng e = −NΔΦ/Δt, thấy e đổi chiều theo định luật Lenz và tỉ lệ với N, tốc độ, độ mạnh nam châm (Vật lí 12, Bài 14 và Bài 16 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Từ trường nam châm – cảm ứng điện từ (3D)</span><span class="en">Magnetic field of a magnet – electromagnetic induction (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 14: Từ trường; Bài 16: Từ thông. Hiện tượng cảm ứng điện từ (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 14: Magnetic fields; Lesson 16: Magnetic flux and electromagnetic induction</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Hình 3D thanh nam châm hai cực đỏ xanh, các đường sức từ, cuộn dây đồng nối với điện kế"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Suất điện động cảm ứng theo thời gian</span><span class="en">Induced EMF against time</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị suất điện động cảm ứng theo thời gian khi nam châm đi qua cuộn dây"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="N"><span><span class="vi">Số vòng dây</span><span class="en">Number of turns</span>, N</span><output id="N-ra">500 vòng</output></label>
+          <input type="range" id="N" min="100" max="1000" step="100" value="500">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Độ mạnh nam châm (mômen từ)</span><span class="en">Magnet strength (magnetic moment)</span>, m</span><output id="m-ra">1,0 A·m²</output></label>
+          <input type="range" id="m" min="0.5" max="5" step="0.5" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="v"><span><span class="vi">Tốc độ nam châm</span><span class="en">Magnet speed</span>, v</span><output id="v-ra">0,50 m/s</output></label>
+          <input type="range" id="v" min="0.1" max="1" step="0.05" value="0.5">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="ds" checked> <span class="vi">Hiện đường sức từ</span><span class="en">Show field lines</span></label>
+        <label class="dk-chon"><input type="checkbox" id="kim"> <span class="vi">Hiện kim nam châm thử</span><span class="en">Show test compasses</span></label>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="1">1×</option><option value="0.25" selected>0,25×</option><option value="0.1">0,1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="vao"><span class="vi">Đẩy nam châm qua cuộn dây</span><span class="en">Push the magnet through</span></button>
+          <button type="button" class="nut nut--phu" id="ra"><span class="vi">Kéo ngược lại</span><span class="en">Pull it back</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>N</th><th>m (A·m²)</th><th>v (m/s)</th><th><span class="vi">Chiều</span><span class="en">Direction</span></th><th>|e|max (mV)</th><th>I max (mA)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Mô tả từ trường của nam châm bằng đường sức từ và kim nam châm thử; nêu được từ thông và hiện tượng cảm ứng điện từ; thấy suất điện động cảm ứng e = −NΔΦ/Δt tỉ lệ với tốc độ biến thiên từ thông và đổi chiều theo định luật Lenz.</span><span class="en dong">Describe the field of a magnet with field lines and test compasses; state what magnetic flux and electromagnetic induction are; see that the induced EMF e = −NΔΦ/Δt is proportional to the rate of change of flux and changes direction as Lenz's law says.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bật Hiện kim nam châm thử. Đường sức từ đi ra từ cực nào, đi vào cực nào?</span><span class="en dong">Turn on the test compasses. Which pole do field lines leave, and which do they enter?</span></li>
+          <li><span class="vi">Đặt N = 500, m = 1, v = 0,5 m/s. Đẩy nam châm qua cuộn dây, quan sát kim điện kế và đồ thị e(t). Ghi số đo.</span><span class="en dong">Set N = 500, m = 1 and v = 0.5 m/s. Push the magnet through the coil, watch the meter and the e–t graph. Record the reading.</span></li>
+          <li><span class="vi">Lần lượt tăng gấp đôi v, rồi N, rồi m. Mỗi lần ghi |e| lớn nhất và so sánh.</span><span class="en dong">Double v, then N, then m in turn. Record the peak |e| each time and compare.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao kim điện kế lệch sang một phía khi nam châm lại gần và lệch sang phía kia khi nam châm ra xa cuộn dây?</span><span class="en dong">Why does the meter swing one way as the magnet approaches and the other way as it moves away?</span></li>
+          <li><span class="vi">Khi nam châm đứng yên trong cuộn dây, có dòng điện cảm ứng không? Giải thích.</span><span class="en dong">Is there an induced current while the magnet is at rest inside the coil? Explain.</span></li>
+          <li><span class="vi">Nêu hai cách làm tăng suất điện động cảm ứng mà không đổi nam châm.</span><span class="en dong">Give two ways to increase the induced EMF without changing the magnet.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Đường sức vẽ theo mô hình hai cực từ ở hai đầu thanh. Từ thông qua cuộn dây bán kính 2 cm tính theo lưỡng cực từ đặt trên trục: Φ = μ₀ma²/(2(a² + d²)^{3/2}), nên số liệu gần đúng khi nam châm ở rất sát cuộn dây; e = −NΔΦ/Δt, điện kế có điện trở 10 Ω, bỏ qua độ tự cảm của cuộn dây.</span><span class="en dong">Simulation written for Góc Lý - Tin. Field lines use a two-pole model with poles at the ends of the bar. The flux through the 2 cm-radius coil is worked out for a magnetic dipole on the axis: Φ = μ₀ma²/(2(a² + d²)^{3/2}), so values are approximate when the magnet is very close to the coil; e = −NΔΦ/Δt, the meter has a resistance of 10 Ω and the coil's self-inductance is ignored.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-cam-ung-dien-tu.js?v=1"></script>
+</body>
+</html>

@@ -1614,3 +1614,37 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. It solves θ'' = −(g/l)sinθ exactly (RK4, step ≤ 2 ms) with no small-angle approximation; the exact period is T = 4√(l/g)·K(sin(α₀/2)). Air resistance is ignored, the string does not stretch and the bob is a point mass. The timer reads to 0.01 s."),
     js=["ba-chieu.js?v=1", "vl11-con-lac-don.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-cam-ung-dien-tu", lop="12",
+    ten=("Từ trường nam châm – cảm ứng điện từ (3D)", "Magnetic field of a magnet – electromagnetic induction (3D)"),
+    mo_ta="Mô phỏng 3D thanh nam châm: đường sức từ, kim nam châm thử chỉ hướng từ trường; đẩy nam châm qua cuộn dây nối điện kế, đo suất điện động cảm ứng e = −NΔΦ/Δt, thấy e đổi chiều theo định luật Lenz và tỉ lệ với N, tốc độ, độ mạnh nam châm (Vật lí 12, Bài 14 và Bài 16 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 14: Từ trường; Bài 16: Từ thông. Hiện tượng cảm ứng điện từ (Kết nối tri thức)", "Physics 12 – Lesson 14: Magnetic fields; Lesson 16: Magnetic flux and electromagnetic induction"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D thanh nam châm hai cực đỏ xanh, các đường sức từ, cuộn dây đồng nối với điện kế"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị suất điện động cảm ứng theo thời gian khi nam châm đi qua cuộn dây", tieu=("Suất điện động cảm ứng theo thời gian", "Induced EMF against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("N", "Số vòng dây", "Number of turns", "N", 100, 1000, 100, 500, "500 vòng"),
+        truot("m", "Độ mạnh nam châm (mômen từ)", "Magnet strength (magnetic moment)", "m", 0.5, 5, 0.5, 1, "1,0 A·m²"),
+        truot("v", "Tốc độ nam châm", "Magnet speed", "v", 0.1, 1, 0.05, 0.5, "0,50 m/s"),
+        '''        <label class="dk-chon"><input type="checkbox" id="ds" checked> ''' + hai("Hiện đường sức từ", "Show field lines") + '''</label>
+        <label class="dk-chon"><input type="checkbox" id="kim"> ''' + hai("Hiện kim nam châm thử", "Show test compasses") + '''</label>
+        <label for="toc">''' + hai("Tốc độ chạy", "Playback speed") + '''</label>
+        <select id="toc"><option value="1">1×</option><option value="0.25" selected>0,25×</option><option value="0.1">0,1×</option></select>''',
+        hangNut(nut("vao", "Đẩy nam châm qua cuộn dây", "Push the magnet through"), nut("ra", "Kéo ngược lại", "Pull it back", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading", "phu"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), "N", "m (A·m²)", "v (m/s)", hai("Chiều", "Direction"), "|e|max (mV)", "I max (mA)"],
+    phieu=dict(
+        muc_tieu=("Mô tả từ trường của nam châm bằng đường sức từ và kim nam châm thử; nêu được từ thông và hiện tượng cảm ứng điện từ; thấy suất điện động cảm ứng e = −NΔΦ/Δt tỉ lệ với tốc độ biến thiên từ thông và đổi chiều theo định luật Lenz.",
+                  "Describe the field of a magnet with field lines and test compasses; state what magnetic flux and electromagnetic induction are; see that the induced EMF e = −NΔΦ/Δt is proportional to the rate of change of flux and changes direction as Lenz's law says."),
+        buoc=[("Bật Hiện kim nam châm thử. Đường sức từ đi ra từ cực nào, đi vào cực nào?", "Turn on the test compasses. Which pole do field lines leave, and which do they enter?"),
+              ("Đặt N = 500, m = 1, v = 0,5 m/s. Đẩy nam châm qua cuộn dây, quan sát kim điện kế và đồ thị e(t). Ghi số đo.", "Set N = 500, m = 1 and v = 0.5 m/s. Push the magnet through the coil, watch the meter and the e–t graph. Record the reading."),
+              ("Lần lượt tăng gấp đôi v, rồi N, rồi m. Mỗi lần ghi |e| lớn nhất và so sánh.", "Double v, then N, then m in turn. Record the peak |e| each time and compare.")],
+        cau_hoi=[("Vì sao kim điện kế lệch sang một phía khi nam châm lại gần và lệch sang phía kia khi nam châm ra xa cuộn dây?", "Why does the meter swing one way as the magnet approaches and the other way as it moves away?"),
+                 ("Khi nam châm đứng yên trong cuộn dây, có dòng điện cảm ứng không? Giải thích.", "Is there an induced current while the magnet is at rest inside the coil? Explain."),
+                 ("Nêu hai cách làm tăng suất điện động cảm ứng mà không đổi nam châm.", "Give two ways to increase the induced EMF without changing the magnet.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Đường sức vẽ theo mô hình hai cực từ ở hai đầu thanh. Từ thông qua cuộn dây bán kính 2 cm tính theo lưỡng cực từ đặt trên trục: Φ = μ₀ma²/(2(a² + d²)^{3/2}), nên số liệu gần đúng khi nam châm ở rất sát cuộn dây; e = −NΔΦ/Δt, điện kế có điện trở 10 Ω, bỏ qua độ tự cảm của cuộn dây.",
+          "Simulation written for Góc Lý - Tin. Field lines use a two-pole model with poles at the ends of the bar. The flux through the 2 cm-radius coil is worked out for a magnetic dipole on the axis: Φ = μ₀ma²/(2(a² + d²)^{3/2}), so values are approximate when the magnet is very close to the coil; e = −NΔΦ/Δt, the meter has a resistance of 10 Ω and the coil's self-inductance is ignored."),
+    js=["ba-chieu.js?v=1", "vl12-cam-ung-dien-tu.js?v=1"],
+))
