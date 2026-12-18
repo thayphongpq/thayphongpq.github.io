@@ -1,0 +1,42 @@
+name: Kiểm tra tự động (Playwright)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 1 * * 1"   # 8 giờ sáng thứ Hai (giờ Việt Nam): kiểm tra trang thật
+
+permissions:
+  contents: read
+
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tests
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Cài Playwright
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Chạy kiểm tra
+        env:
+          BASE_URL: ${{ github.event_name == 'schedule' && 'https://thayphongpq.github.io' || '' }}
+        run: |
+          if [ -z "$BASE_URL" ]; then unset BASE_URL; fi
+          npx playwright test
+      - name: Lưu báo cáo
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bao-cao-kiem-tra
+          path: tests/playwright-report
+          retention-days: 14

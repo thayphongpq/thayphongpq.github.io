@@ -1,0 +1,12 @@
+{
+  "name": "kiem-tra-goc-ly-tin",
+  "private": true,
+  "description": "Kiểm tra tự động Góc Lý - Tin bằng Playwright (không ảnh hưởng trang học sinh xem)",
+  "scripts": {
+    "test": "playwright test",
+    "test:that": "BASE_URL=https://thayphongpq.github.io playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}

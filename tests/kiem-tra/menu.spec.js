@@ -1,0 +1,46 @@
+// Bấm các mục menu chính, ô tìm kiếm và nút đổi ngôn ngữ.
+const { test, expect } = require("./chung");
+
+const MENU = [
+  ["#/", "Trang chủ"], ["#/vat-ly", "Vật lý"], ["#/tin-hoc", "Tin học"], ["#/thi-nghiem", "Mô phỏng"],
+  ["#/hsg", "Ôn thi HSG"], ["#/song-ngu", "Song ngữ"], ["#/giao-vien", "Dạy bằng tiếng Anh"],
+  ["#/video", "Video"], ["#/tro-choi", "Trò chơi"], ["#/hoi-dap", "Hỏi – Đáp"], ["#/lien-he", "Liên hệ"]
+];
+
+test("Trang chủ mở được, không lỗi", async ({ page, daChan, loiTrang }) => {
+  await page.goto("/");
+  await expect(page.locator("#app")).not.toBeEmpty();
+  await expect(page.locator("nav.menu a")).toHaveCount(MENU.length);
+  expect(loiTrang).toEqual([]);
+});
+
+for (const [duong, ten] of MENU) {
+  test("Menu: " + ten, async ({ page, daChan, loiTrang }) => {
+    await page.goto("/");
+    await page.locator("nav.menu a", { hasText: ten }).first().click();
+    await expect(page).toHaveURL(new RegExp(duong.replace(/[/#]/g, "\\$&") + "$"));
+    await expect(page.locator("#app")).not.toBeEmpty();
+    await expect(page.locator("#app")).not.toContainText("Không tìm thấy trang");
+    expect(loiTrang).toEqual([]);
+  });
+}
+
+test("Tìm kiếm ra kết quả", async ({ page, daChan, loiTrang }) => {
+  await page.goto("/");
+  await page.fill("#o-tim", "điện");
+  await page.press("#o-tim", "Enter");
+  await expect(page).toHaveURL(/#\/tim\//);
+  await expect(page.locator("#app a").first()).toBeVisible();
+  expect(loiTrang).toEqual([]);
+});
+
+test("Lớp 10, 11, 12 của mỗi môn đều có bài", async ({ page, daChan, loiTrang }) => {
+  for (const mon of ["vat-ly", "tin-hoc"]) {
+    for (const lop of ["10", "11", "12"]) {
+      await page.goto("/#/" + mon + "/" + lop);
+      await expect(page.locator("#app")).not.toBeEmpty();
+      await expect(page.locator("#app a[href^='#/']").first()).toBeVisible();
+    }
+  }
+  expect(loiTrang).toEqual([]);
+});
