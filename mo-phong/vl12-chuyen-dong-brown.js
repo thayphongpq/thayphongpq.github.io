@@ -59,8 +59,8 @@
     c.strokeStyle = "#17283b"; c.lineWidth = 6; c.beginPath(); c.arc(cx, cy, RR + 3, 0, 7); c.stroke();
     // thước tỉ lệ
     const thuoc = MP.buocDep(80 / k, 1), lt = thuoc * k;
-    c.fillStyle = "#17283b"; c.fillRect(cx + 40, cy + RR - 26, lt, 4);
-    c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(f(thuoc, thuoc < 1 ? 1 : 0) + " µm", cx + 40 + lt / 2, cy + RR - 32);
+    c.fillStyle = "#17283b"; c.fillRect(cx - lt / 2, cy + RR - 40, lt, 4);
+    c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(f(thuoc, thuoc < 1 ? 1 : 0) + " µm", cx, cy + RR - 46);
     c.textAlign = "left"; c.font = "700 14px 'Be Vietnam Pro', Arial";
     c.fillText(MP.t("Kính hiển vi", "Microscope") + " · t = " + f(Math.min(thoiGian, T_MAX), 1) + " s", 26, 20);
     // hình phóng to
@@ -84,8 +84,8 @@
     c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial";
     c.fillText(MP.t("Phóng to: hạt và phân tử nước", "Magnified: particle and water molecules"), 336, 32, 284);
     c.font = "12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
-    c.fillText(MP.t("Minh hoạ, không đúng tỉ lệ", "Illustration, not to scale"), 336, 270, 284);
-    c.fillText(MP.t("Chấm đỏ: vị trí hạt sau mỗi 1 s", "Red dots: particle position every 1 s"), 26, 296 - 4, 290);
+    c.fillText(MP.t("Minh hoạ, không đúng tỉ lệ", "Illustration, not to scale"), 336, 268, 284);
+    c.fillStyle = "#c8441b"; c.fillText(MP.t("Chấm đỏ: vị trí hạt sau mỗi 1 s", "Red dots: particle position every 1 s"), 336, 288, 284);
     $("so-lieu").innerHTML = "<div><small>" + MP.t("Độ nhớt nước η", "Water viscosity η") + "</small><b>" + mu(s.eta, 3) + " Pa·s</b></div>" +
       "<div><small>D = kT/(6πηa)</small><b>" + mu(s.D, 3) + " m²/s</b></div>" +
       "<div><small>√⟨r²⟩ " + MP.t("sau 10 s", "after 10 s") + "</small><b>" + f(s.r10, 2) + " µm</b></div>" +

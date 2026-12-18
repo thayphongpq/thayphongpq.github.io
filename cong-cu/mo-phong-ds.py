@@ -1102,5 +1102,5 @@ DS.append(dict(
                  ("Tốc độ trung bình của phân tử nước ở 20 °C cỡ vài trăm m/s, nhưng hạt Brown chỉ dời được cỡ µm mỗi giây. Giải thích.", "Water molecules at 20 °C move at a few hundred m/s, yet a Brownian particle moves only about a micrometre each second. Explain why.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Hạt cầu trong nước: hệ số khuếch tán D = kT/(6πηa) (Einstein – Stokes), độ nhớt của nước η(T) theo công thức thực nghiệm; mỗi bước, độ dời theo mỗi trục lấy ngẫu nhiên theo phân bố chuẩn với phương sai 2DΔt. Đồ thị dùng 300 hạt ẩn. Hình phóng to bên phải chỉ minh hoạ, không đúng tỉ lệ.",
           "Simulation written for Góc Lý - Tin. Sphere in water: diffusion coefficient D = kT/(6πηa) (Einstein – Stokes), water viscosity η(T) from an empirical formula; at each step the displacement along each axis is drawn from a normal distribution with variance 2DΔt. The graph uses 300 hidden particles. The magnified picture on the right is only an illustration, not to scale."),
-    js=["vl12-chuyen-dong-brown.js?v=1"],
+    js=["vl12-chuyen-dong-brown.js?v=2"],
 ))
