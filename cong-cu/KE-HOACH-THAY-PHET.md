@@ -53,3 +53,8 @@ Mẫu: vl12-cau-truc-chat và vl12-cau-truc-hat-nhan dùng `mo-phong/ba-chieu.js
   - Thẻ Toán đưa số liệu thật vào công thức (I = P/U = 60 W / 230 V = 0,26 A), nhấn mạnh dòng điện như nhau ở mọi điểm của mạch nối tiếp.
   - Khi máy không có WebGL vẫn học được phần chữ và toán.
 - Áp dụng cho đợt 2: bộ lắp mạch điện một chiều (Lí 11 Bài 22–23) nên có cảnh 3D + sơ đồ 2D, chấm sáng chỉ dòng điện, ampe kế/vôn kế đọc số đúng theo định luật Ohm, cảnh báo quá tải.
+
+## Kết quả (19/12/2026)
+- Cả 33 mục PhET trên trang Mô phỏng đã có trường `thay` trỏ tới mô phỏng của trang; trang không còn hiện thẻ PhET, link cũ `#/thi-nghiem/<tên>` tự chuyển sang mô phỏng mới.
+- Mô phỏng 3D mới (có nút Xem 2D): vl10-chuyen-dong-nem (B12), vl10-moment-luc (B21), vl10-ap-suat-chat-long (B34, HSG THCS khối lượng riêng, Archimedes, áp suất), vl11-con-lac-don (B1–2), vl11-mach-dien (B22–23, điện trở dây, HSG THCS mạch), vl12-cam-ung-dien-tu (B14, B16).
+- Còn giữ: link "Mô phỏng PhET (tiếng Việt)" ở mục Liên kết và "PhET Simulations (English)" ở Học thêm bằng tiếng Anh, để tham khảo. Bỏ nếu thầy muốn.
