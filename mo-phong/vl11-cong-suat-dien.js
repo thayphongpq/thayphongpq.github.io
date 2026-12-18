@@ -19,7 +19,7 @@
     const c = ctx, s = so();
     MP.nen(c, 640, 300);
     // dây nối
-    c.strokeStyle = "#5b6b7a"; c.lineWidth = 4; c.beginPath(); c.moveTo(250, 150); c.lineTo(300, 150); c.moveTo(250, 200); c.lineTo(300, 200); c.moveTo(420, 150); c.lineTo(470, 150); c.moveTo(420, 200); c.lineTo(470, 200); c.stroke();
+    c.strokeStyle = "#5b6b7a"; c.lineWidth = 4; c.beginPath(); c.moveTo(243, 222); c.lineTo(300, 222); c.moveTo(244, 234); c.lineTo(300, 234); c.moveTo(420, 150); c.lineTo(470, 150); c.moveTo(420, 200); c.lineTo(470, 200); c.stroke();
     // ấm điện
     MP.bong(c); c.fillStyle = "#dfe6ec"; c.beginPath(); c.moveTo(60, 90); c.lineTo(230, 90); c.lineTo(245, 250); c.lineTo(45, 250); c.closePath(); c.fill(); MP.bong(c, 0);
     const hm = 40 + 70 * (s.m - 0.5) / 1.5, yn = 240 - hm;
@@ -43,7 +43,7 @@
     c.fillStyle = "#17283b"; c.font = "700 12px Arial"; c.fillText("kWh", 360, 148);
     c.fillStyle = "#b8c2cc"; c.beginPath(); c.ellipse(360, 196, 40, 9, 0, 0, 7); c.fill();
     c.fillStyle = "#c8441b"; const gx = 360 + 38 * Math.cos(dia); c.fillRect(gx - 3, 188, 6, 16);
-    c.fillStyle = "#5b6b7a"; c.font = "11px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Công tơ điện", "Energy meter"), 360, 228);
+    c.fillStyle = "#5b6b7a"; c.font = "10px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Công tơ điện", "Energy meter"), 360, 228, 112);
     // nguồn
     MP.bong(c); c.fillStyle = "#2a5d8f"; c.beginPath(); c.roundRect(470, 120, 140, 110, 10); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#fff"; c.font = "700 15px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Nguồn", "Supply"), 540, 145);
@@ -53,7 +53,7 @@
     c.textAlign = "left"; c.fillStyle = "#17283b"; c.font = "700 14px 'Be Vietnam Pro', Arial";
     c.fillText("P = UI = U²/R = " + f(s.P, 0) + " W", 300, 30);
     c.fillText("t = " + f(t, 0) + " s    A = Pt = " + f(A / 1000, 1) + " kJ", 300, 54);
-    c.font = "12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.fillText(MP.t("Thời gian chạy nhanh 20 lần", "Time runs 20× faster"), 470, 262);
+    c.font = "12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.textAlign = "center"; c.fillText(MP.t("Thời gian chạy nhanh 20 lần", "Time runs 20× faster"), 455, 282, 330);
     const Qn = s.m * C * (nhiet - T0);
     $("so-lieu").innerHTML = "<div><small>I = U/R</small><b>" + f(s.I, 2) + " A</b></div><div><small>P</small><b>" + f(s.P, 0) + " W</b></div><div><small>t</small><b>" + f(t, 0) + " s</b></div>" +
       "<div><small>" + MP.t("Điện năng A", "Energy A") + "</small><b>" + f(A / 1000, 1) + " kJ</b></div><div><small>" + MP.t("Nhiệt nước nhận", "Heat to water") + "</small><b>" + f(Qn / 1000, 1) + " kJ</b></div><div><small>" + MP.t("Nhiệt độ", "Temperature") + "</small><b>" + f(nhiet, 1) + " °C</b></div>";

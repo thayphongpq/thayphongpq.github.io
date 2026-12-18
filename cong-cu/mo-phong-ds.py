@@ -966,5 +966,5 @@ DS.append(dict(
                  ("Muốn ấm đun nhanh hơn với cùng nguồn 220 V thì dây đốt nên có điện trở lớn hơn hay nhỏ hơn? Vì sao?", "To make the kettle boil faster on the same 220 V supply, should the element have a larger or a smaller resistance? Why?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. I = U/R, P = UI = U²/R, A = Pt; 1 kWh = 3,6·10⁶ J. Nước ban đầu 25 °C, c = 4 200 J/(kg·K), 90 % điện năng truyền cho nước; khi nước sôi nhiệt độ giữ ở 100 °C. Thời gian chạy nhanh 20 lần.",
           "Simulation written for Góc Lý - Tin. I = U/R, P = UI = U²/R, A = Pt; 1 kWh = 3.6·10⁶ J. The water starts at 25 °C, c = 4200 J/(kg·K), and 90 % of the energy goes into the water; once it boils it stays at 100 °C. Time runs 20 times faster."),
-    js=["vl11-cong-suat-dien.js?v=1"],
+    js=["vl11-cong-suat-dien.js?v=2"],
 ))
