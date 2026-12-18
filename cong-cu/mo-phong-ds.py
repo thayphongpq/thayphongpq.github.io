@@ -748,7 +748,7 @@ DS.append(dict(
     ten=("Lực từ tác dụng lên dây dẫn mang dòng điện", "Magnetic force on a current-carrying wire"),
     mo_ta="Mô phỏng khung dây treo vào lực kế, cạnh dưới nằm trong từ trường đều: thay đổi cường độ dòng điện, cảm ứng từ, chiều dài đoạn dây và góc θ; đọc lực kế, kiểm chứng F = BIL sinθ và quy tắc bàn tay trái (Vật lí 12, Bài 14, 15 – Kết nối tri thức). Song ngữ Việt – Anh.",
     bai=("Vật lí 12 – Bài 14: Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ; Bài 15: Thực hành đo độ lớn cảm ứng từ (Kết nối tri thức)", "Physics 12 – Lessons 14 and 15: Magnetic force on a current-carrying wire; measuring magnetic flux density"),
-    hinh=[dict(id="cv", w=640, h=300, aria="Khung dây treo vào lực kế, cạnh dưới trong vùng từ trường hướng vào trong, mũi tên dòng điện và lực từ, hình nhỏ nhìn từ trên thể hiện góc θ"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Khung dây treo vào lực kế, chỉ cạnh dưới nằm trong vùng từ trường hướng vào trong, mũi tên dòng điện và lực từ, hình nhỏ nhìn từ trên thể hiện góc θ"),
           dict(id="dt", w=640, h=260, aria="Đồ thị lực từ F theo cường độ dòng điện I", tieu=("Lực từ theo cường độ dòng điện", "Magnetic force against current"), kq="kq-dt")],
     dieu_khien="\n".join([
         truot("i", "Cường độ dòng điện", "Current", "I", 0, 5, 0.1, 2, "2,0 A"),
@@ -771,5 +771,5 @@ DS.append(dict(
                  ("Phát biểu quy tắc bàn tay trái và áp dụng cho hình mô phỏng.", "State the left-hand rule and apply it to the picture in the simulation.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Khung dây nặng 0,200 N; chỉ cạnh dưới dài L nằm trong từ trường đều nên chỉ cạnh này chịu lực từ thẳng đứng F = BIL sinθ (lực lên hai cạnh bên triệt tiêu nhau). Dòng điện sang phải, B hướng vào trong thì lực hướng lên và lực kế chỉ P − F. Độ dãn lò xo được phóng to để dễ nhìn.",
           "Simulation written for Góc Lý - Tin. The frame weighs 0.200 N; only the bottom side of length L is in the uniform field, so only it feels the vertical force F = BIL sinθ (the forces on the two sides cancel). With the current to the right and B into the page, the force is upward and the balance reads P − F. The spring stretch is exaggerated to be easy to see."),
-    js=["vl12-luc-tu.js?v=1"],
+    js=["vl12-luc-tu.js?v=2"],
 ))

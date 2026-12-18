@@ -20,7 +20,7 @@
     const c = ctx, s = so(), dich = (s.len ? -1 : 1) * s.F * 260; // độ dãn lò xo thêm
     MP.nen(c, 640, 300);
     // vùng từ trường giữa hai cực (nhìn chính diện: B hướng vào trong)
-    const VX = 150, VY = 150, VW = 260, VH = 120;
+    const VX = 150, VY = 196, VW = 260, VH = 84;
     c.fillStyle = "rgba(42,93,143,.08)"; c.fillRect(VX, VY, VW, VH);
     c.strokeStyle = "rgba(42,93,143,.6)"; c.lineWidth = 2;
     for (let x = VX + 20; x < VX + VW; x += 40) for (let y = VY + 20; y < VY + VH; y += 40) { c.beginPath(); c.moveTo(x - 6, y - 6); c.lineTo(x + 6, y + 6); c.moveTo(x + 6, y - 6); c.lineTo(x - 6, y + 6); c.stroke(); }
