@@ -26,7 +26,7 @@
       for (let x = X0 + 24; x < xE; x += 40) {
         const y1 = dao() ? yD : yT, y2 = dao() ? yT : yD, h = Math.sign(y2 - y1);
         c.beginPath(); c.moveTo(x, y1 + h * 4); c.lineTo(x, y2 - h * 4); c.stroke();
-        const ym = (y1 + y2) / 2 + h * 6; c.beginPath(); c.moveTo(x, ym); c.lineTo(x - 5, ym - h * 9); c.lineTo(x + 5, ym - h * 9); c.fill();
+        const ym = y1 + (y2 - y1) * 0.8; c.beginPath(); c.moveTo(x, ym); c.lineTo(x - 5, ym - h * 9); c.lineTo(x + 5, ym - h * 9); c.fill();
       }
       c.lineWidth = 1;
       c.font = "italic 700 17px 'Cambria Math', Cambria, serif"; c.textAlign = "left"; c.fillText("E", X0 + 30, (yT + yD) / 2 + 22);
@@ -42,7 +42,8 @@
     c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     c.fillText("U = " + f(U(), 0) + " V,  d = " + f(d, 1) + " cm,  ℓ = " + LP + " cm", X0, 22);
     // súng electron
-    MP.kimLoai(c, 14, CY - 18, 84, 36, false); c.fillStyle = "#e7edf3"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("súng e", "e gun"), 56, CY + 4);
+    MP.kimLoai(c, 14, CY - 18, 84, 36, false); c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+    MP.t("súng electron", "electron gun").split(" / ").forEach(function (t, i) { c.fillText(t, 56, CY + 36 + 15 * i, 100); });
     // màn huỳnh quang
     c.fillStyle = "#1f3b2a"; c.fillRect(XM, 40, 12, 200); c.fillStyle = "#5fd38a"; c.fillRect(XM, 40, 3, 200);
     // quỹ đạo

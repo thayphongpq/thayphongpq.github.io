@@ -636,5 +636,5 @@ DS.append(dict(
                  ("Chứng minh y = eUℓ²/(2mdv₀²). Ứng dụng của sự lệch này trong dao động kí điện tử là gì?", "Show that y = eUℓ²/(2mdv₀²). How is this deflection used in a cathode-ray oscilloscope?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Bản dài ℓ = 8 cm, màn cách mép bản 4 cm; e/m = 1,759·10¹¹ C/kg; bỏ qua trọng lực của electron và hiệu ứng ở mép bản. Hình vẽ đúng tỉ lệ 1 cm thật = 40 px.",
           "Simulation written for Góc Lý - Tin. Plate length ℓ = 8 cm, screen 4 cm beyond the plates; e/m = 1.759 × 10¹¹ C/kg; the electron's weight and edge effects are ignored. The drawing is to scale, 1 cm = 40 px."),
-    js=["vl11-dien-truong-deu.js?v=1"],
+    js=["vl11-dien-truong-deu.js?v=2"],
 ))
