@@ -672,5 +672,5 @@ DS.append(dict(
                  ("Vì sao trong máy ảnh, đèn flash dùng tụ điện? Năng lượng của tụ chuyển hoá thành dạng nào?", "Why does a camera flash use a capacitor? What does the stored energy turn into?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Tụ lí tưởng, đã nạp đầy: Q = C<sub>b</sub>U; nối tiếp 1/C<sub>b</sub> = 1/C₁ + 1/C₂, song song C<sub>b</sub> = C₁ + C₂; W = C<sub>b</sub>U²/2. Số dấu + và − trên bản chỉ cho biết điện tích nhiều hay ít.",
           "Simulation written for Góc Lý - Tin. Ideal capacitors, fully charged: Q = CU; in series 1/C = 1/C₁ + 1/C₂, in parallel C = C₁ + C₂; W = CU²/2. The number of + and − signs on a plate only shows whether the charge is large or small."),
-    js=["vl11-tu-dien.js?v=1"],
+    js=["vl11-tu-dien.js?v=2"],
 ))

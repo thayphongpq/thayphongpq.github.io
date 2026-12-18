@@ -15,12 +15,11 @@
   function tu(c, x, y, ten, z, ben) {
     // hai bản thẳng đứng, bản trái nối về phía cực dương
     c.strokeStyle = "#17283b"; c.lineWidth = 3;
-    c.beginPath(); c.moveTo(x - 30, y); c.lineTo(x - 10, y); c.moveTo(x + 10, y); c.lineTo(x + 30, y); c.stroke(); c.lineWidth = 1;
-    [[-13, "#c8441b"], [7, "#2a5d8f"]].forEach(function (b) { const g = c.createLinearGradient(x + b[0], 0, x + b[0] + 6, 0); g.addColorStop(0, "#dfe6ee"); g.addColorStop(1, b[1]); c.fillStyle = g; c.fillRect(x + b[0], y - 34, 6, 68); });
-    const n = z.q <= 0 ? 0 : Math.min(9, Math.max(1, Math.round(z.q / 12)));
+    c.beginPath(); c.moveTo(x - 30, y); c.lineTo(x - 22, y); c.moveTo(x + 22, y); c.lineTo(x + 30, y); c.stroke(); c.lineWidth = 1;
+    [[-22, "#c8441b"], [14, "#2a5d8f"]].forEach(function (b) { const g = c.createLinearGradient(x + b[0], 0, x + b[0] + 8, 0); g.addColorStop(0, "#dfe6ee"); g.addColorStop(1, b[1]); MP.bong(c, .3); c.fillStyle = g; c.fillRect(x + b[0], y - 36, 8, 72); MP.bong(c, 0); });
+    const n = z.q <= 0 ? 0 : Math.min(8, Math.max(2, Math.round(z.q / 10)));
     c.font = "700 13px Arial"; c.textAlign = "center";
-    for (let i = 0; i < n; i++) { const yy = y - 28 + 56 * (i + 0.5) / n; c.fillStyle = "#c8441b"; c.fillText("+", x - 20, yy + 4); c.fillStyle = "#2a5d8f"; c.fillText("−", x + 20, yy + 4); }
-    if (z.q > 0) { c.strokeStyle = "rgba(200,68,27,.45)"; for (let i = 0; i < 3; i++) { const yy = y - 20 + 20 * i; c.beginPath(); c.moveTo(x - 6, yy); c.lineTo(x + 5, yy); c.stroke(); c.beginPath(); c.moveTo(x + 6, yy); c.lineTo(x + 2, yy - 3); c.lineTo(x + 2, yy + 3); c.fillStyle = "rgba(200,68,27,.6)"; c.fill(); } }
+    for (let i = 0; i < n; i++) { const yy = y - 32 + 64 * (i + 0.5) / n; c.fillStyle = "#c8441b"; c.fillText("+", x - 8, yy + 4); c.fillStyle = "#2a5d8f"; c.fillText("−", x + 8, yy + 4); }
     c.fillStyle = "#17283b"; c.font = "italic 700 15px 'Cambria Math', Cambria, serif";
     const l1 = ten + " = " + f(z.c, 1) + " μF", l2 = "Q = " + f(z.q, 1) + " μC", l3 = "U = " + f(z.u, 2) + " V";
     if (ben) { c.textAlign = "left"; c.fillText(l1, x + 60, y - 12); c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#4a5866"; c.fillText(l2, x + 60, y + 6); c.fillText(l3, x + 60, y + 21); return; }
