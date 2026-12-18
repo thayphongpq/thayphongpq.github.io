@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const cv = $("cv"), O = [250, 260], K = 22, du = [];
+  const cv = $("cv"), O = [230, 245], K = 30, du = [];
   let ctx = MP.ve(cv, 640, 400);
   const F1 = function () { return +$("F1").value; }, F2 = function () { return +$("F2").value; }, al = function () { return +$("al").value * Math.PI / 180; };
   function hop() {

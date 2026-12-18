@@ -251,7 +251,7 @@ DS.append(dict(
                  ("Lực nào đóng vai trò lực hướng tâm giữ vật nằm trên đĩa quay?", "Which force acts as the centripetal force that keeps the object on the turntable?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. ω = 2π/T, v = ωr, a = v²/r, F = ma. Đĩa quay ngược chiều kim đồng hồ. Vectơ gia tốc được giới hạn độ dài khi quá lớn.",
           "Simulation written for Góc Lý - Tin. ω = 2π/T, v = ωr, a = v²/r, F = ma. The disc turns anticlockwise. Very long acceleration arrows are capped."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-tron-deu.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-tron-deu.js?v=2"],
 ))
 DS.append(dict(
     tep="vl10-tong-hop-luc", lop="10",
@@ -279,5 +279,5 @@ DS.append(dict(
                  ("Hai lực 3 N và 4 N có thể có hợp lực 8 N không? Vì sao?", "Can forces of 3 N and 4 N have a resultant of 8 N? Why?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Hợp lực theo quy tắc hình bình hành; lực kế F₃ có độ chia 0,1 N và sai số ngẫu nhiên nhỏ.",
           "Simulation written for Góc Lý - Tin. The resultant follows the parallelogram rule; balance F₃ reads to 0.1 N with a small random error."),
-    js=["vl10-tong-hop-luc.js?v=1"],
+    js=["vl10-tong-hop-luc.js?v=2"],
 ))

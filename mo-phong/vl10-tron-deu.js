@@ -28,16 +28,19 @@
     const gv = c.createRadialGradient(x - 4, y - 4, 1, x, y, 11); gv.addColorStop(0, "#fff"); gv.addColorStop(.4, "#f07a4f"); gv.addColorStop(1, "#a3320f");
     MP.bong(c); c.fillStyle = gv; c.beginPath(); c.arc(x, y, 11, 0, 7); c.fill(); MP.bong(c, 0);
     // vectơ v (tiếp tuyến, chiều quay ngược kim đồng hồ) và a_ht (hướng tâm)
-    const kv = 40 / 1.5, ka = 22 / 2;
+    const kv = 80, ka = 40;
     if ($("vec").checked) {
       muiTen(c, x, y, -Math.sin(phi) * Math.min(150, k.v * kv), -Math.cos(phi) * Math.min(150, k.v * kv), "#2a5d8f", "v");
       muiTen(c, x, y, -Math.cos(phi) * Math.min(150, k.aht * ka), Math.sin(phi) * Math.min(150, k.aht * ka), "#0b7a75", "a");
     }
-    // bảng tóm tắt bên phải
-    c.textAlign = "left"; c.fillStyle = "#17283b"; c.font = "600 14px 'Be Vietnam Pro', Arial";
-    c.fillText(MP.t("Đĩa quay đều", "Uniform rotation"), 430, 60);
-    c.font = "13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#2a5d8f"; c.fillText(MP.t("Xanh dương: vận tốc", "Blue: velocity"), 430, 90);
-    c.fillStyle = "#0b7a75"; c.fillText(MP.t("Xanh lục: gia tốc hướng tâm", "Green: centripetal acc."), 430, 112);
+    // chú thích bên phải: mỗi màu một dòng, tiếng Anh xuống dòng riêng
+    const ngu = MP.ngu(), dong = [[MP.t("Đĩa quay đều", "Uniform rotation"), "#17283b", "600 14px"]];
+    [["v: vận tốc", "v: velocity", "#2a5d8f"], ["a: gia tốc hướng tâm", "a: centripetal acceleration", "#0b7a75"]].forEach(function (d) {
+      if (ngu !== "en") dong.push([d[0], d[2], "13px"]);
+      if (ngu !== "vi") dong.push([d[1], d[2], ngu === "song" ? "12px" : "13px"]);
+    });
+    c.textAlign = "left";
+    dong.forEach(function (d, i) { c.fillStyle = d[1]; c.font = d[2] + " 'Be Vietnam Pro', Arial"; c.fillText(d[0], 425, 60 + i * 22 + (i ? 8 : 0)); });
   }
   function soLieu() {
     const k = C.tron(r(), T(), m());
