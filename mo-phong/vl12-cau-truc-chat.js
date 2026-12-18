@@ -99,7 +99,11 @@
     c.strokeStyle = "#d5dee8"; c.lineWidth = 1; c.stroke();
     c.textAlign = "left"; c.fillStyle = "#5b6b7a"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.fillText(ten, x + 10, y + 15, w - 20);
     c.fillStyle = "#0f2a44"; c.font = "700 20px 'Be Vietnam Pro', Arial"; c.fillText(gt, x + 10, y + 39, w - 20);
-    if (ghiChu) { c.textAlign = "right"; c.fillStyle = "#8995a2"; c.font = "11px 'Be Vietnam Pro', Arial"; c.fillText(ghiChu, x + w - 10, y + 15); }
+    if (ghiChu) {
+      c.font = "700 20px 'Be Vietnam Pro', Arial"; const rong = c.measureText(gt).width;
+      c.textAlign = "right"; c.fillStyle = "#8995a2"; c.font = "10px 'Be Vietnam Pro', Arial";
+      c.fillText(ghiChu, x + w - 10, y + 39, Math.max(30, w - 34 - rong));
+    }
   }
   function ve(d) {
     const c = ctx;
@@ -108,7 +112,11 @@
       Q += P() * buoc; ts += buoc;
       const truoc = tt.gd;
       tt = CT.trangThai(m(), T0, Q);
-      if (tt.gd !== truoc) moc[tt.gd] = { t: ts, Q: Q };
+      if (tt.gd !== truoc) {
+        // thời điểm chuyển giai đoạn tính đúng theo ngưỡng Q, không phụ thuộc bước khung hình
+        const k = CT.moc(m(), T0);
+        for (let g = truoc + 1; g <= tt.gd; g++) moc[g] = { t: ts - (Q - k[g - 1]) / P(), Q: k[g - 1] };
+      }
       if (!vet.length || ts - vet[vet.length - 1][0] >= 0.5) vet.push([ts, tt.t]);
       if (tt.gd === 4 && tt.t >= 110) { dang = false; nutChay(); }
       doThi();
@@ -138,13 +146,15 @@
     c.fillText(MP.t("Nhiệt độ đầu: −20 °C", "Start: −20 °C"), x, 308, w);
     // chú giải
     c.textAlign = "left"; c.font = "12px 'Be Vietnam Pro', Arial";
-    [["r", MP.t("rắn", "solid")], ["l", MP.t("lỏng", "liquid")], ["k", MP.t("khí", "gas")]].forEach(function (o, i) {
-      BC.cau(c, 26 + i * 80, 344, 7, MAU[o[0]][0], MAU[o[0]][1], cam.phang); c.fillStyle = "#17283b"; c.fillText(o[1], 38 + i * 80, 348);
+    let xc = 26;
+    [["r", MP.t("rắn", "solid")], ["l", MP.t("lỏng", "liquid")], ["k", MP.t("khí", "gas")]].forEach(function (o) {
+      BC.cau(c, xc, 344, 7, MAU[o[0]][0], MAU[o[0]][1], cam.phang); c.fillStyle = "#17283b"; c.fillText(o[1], xc + 12, 348);
+      xc += 12 + c.measureText(o[1]).width + 18;
     });
-    c.fillStyle = "#8995a2"; c.textAlign = "right";
-    c.fillText(cam.phang ? MP.t("Hình phẳng (2D)", "Flat view (2D)") : MP.t("Kéo trên hình để xoay", "Drag the picture to rotate"), 400, 348);
     c.textAlign = "left"; c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial";
     c.fillText(tenGiaiDoan(), 16, 22, 390);
+    c.fillStyle = "#8995a2"; c.font = "11px 'Be Vietnam Pro', Arial";
+    c.fillText(cam.phang ? MP.t("Hình phẳng (2D)", "Flat view (2D)") : MP.t("Kéo trên hình để xoay", "Drag the picture to rotate"), 16, 38, 390);
     soLieu();
   }
   function tenGiaiDoan() {
@@ -165,8 +175,8 @@
       { kieu: "duong", diem: vet, mau: "#c8441b", day: 2.5 },
       { kieu: "diem", diem: du.map(function (z) { return [z.t, z.T]; }), mau: "#2a5d8f", r: 4 }]);
     const vi = [], en = [];
-    if (moc[2]) { const lam = (moc[2].Q - moc[1].Q) / m(); vi.push("Nóng chảy kéo dài " + MP.so(moc[2].t - moc[1].t, 1) + " s, nhiệt độ giữ 0 °C. λ = Q/m = " + MP.so(lam / 1e5, 2) + "·10⁵ J/kg (SGK: 3,34·10⁵)."); en.push("Melting took " + f(moc[2].t - moc[1].t, 1) + " s at a steady 0 °C. λ = Q/m = " + f(lam / 1e5, 2) + "×10⁵ J/kg (textbook: 3.34×10⁵)."); }
-    if (moc[4]) { const L = (moc[4].Q - moc[3].Q) / m(); vi.push("Sôi kéo dài " + MP.so(moc[4].t - moc[3].t, 1) + " s ở 100 °C. L = Q/m = " + MP.so(L / 1e6, 2) + "·10⁶ J/kg (SGK: 2,26·10⁶)."); en.push("Boiling took " + f(moc[4].t - moc[3].t, 1) + " s at 100 °C. L = Q/m = " + f(L / 1e6, 2) + "×10⁶ J/kg (textbook: 2.26×10⁶)."); }
+    if (moc[2]) { const lam = (moc[2].Q - moc[1].Q) / m(); vi.push("Nóng chảy kéo dài " + MP.so(moc[2].t - moc[1].t, 1) + " s, nhiệt độ giữ 0 °C. λ = Q/m = " + MP.so(lam / 1e5, 3) + "·10⁵ J/kg (SGK: 3,34·10⁵)."); en.push("Melting took " + (moc[2].t - moc[1].t).toFixed(1) + " s at a steady 0 °C. λ = Q/m = " + (lam / 1e5).toFixed(3) + "×10⁵ J/kg (textbook: 3.34×10⁵)."); }
+    if (moc[4]) { const L = (moc[4].Q - moc[3].Q) / m(); vi.push("Sôi kéo dài " + MP.so(moc[4].t - moc[3].t, 1) + " s ở 100 °C. L = Q/m = " + MP.so(L / 1e6, 3) + "·10⁶ J/kg (SGK: 2,26·10⁶)."); en.push("Boiling took " + (moc[4].t - moc[3].t).toFixed(1) + " s at 100 °C. L = Q/m = " + (L / 1e6).toFixed(3) + "×10⁶ J/kg (textbook: 2.26×10⁶)."); }
     if (!vi.length) { vi.push("Đồ thị nhiệt độ theo thời gian khi đun. Hai đoạn nằm ngang là lúc chuyển thể: nhiệt độ không đổi dù vẫn nhận nhiệt."); en.push("Temperature against time while heating. The two flat parts are the changes of state: the temperature stays the same although heat is still supplied."); }
     $("kq-dt").innerHTML = "<span class='vi'>" + vi.join(" ") + "</span><span class='en'>" + en.join(" ") + "</span>";
   }

@@ -1272,5 +1272,5 @@ DS.append(dict(
                  ("So sánh khoảng cách và chuyển động của phân tử ở ba thể rắn, lỏng, khí.", "Compare how far apart the molecules are and how they move in a solid, a liquid and a gas.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua hao phí nhiệt, áp suất 1 atm. c nước đá 2100, c nước 4180, c hơi nước 2010 J/(kg·K); λ = 3,34·10⁵ J/kg; L = 2,26·10⁶ J/kg. 64 phân tử trên hình chỉ là mô hình tượng trưng cho tỉ lệ rắn, lỏng, khí; số liệu đo lấy theo khối lượng thật.",
           "Simulation written for Góc Lý - Tin. No heat losses, pressure 1 atm. c of ice 2100, of water 4180, of steam 2010 J/(kg·K); λ = 3.34×10⁵ J/kg; L = 2.26×10⁶ J/kg. The 64 molecules shown only model the proportions of solid, liquid and gas; the readings use the real mass."),
-    js=["loi/chuyen-the.js?v=1", "ba-chieu.js?v=1", "vl12-cau-truc-chat.js?v=1"],
+    js=["loi/chuyen-the.js?v=1", "ba-chieu.js?v=1", "vl12-cau-truc-chat.js?v=2"],
 ))
