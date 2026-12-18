@@ -59,7 +59,7 @@
     c.strokeStyle = "#c8441b"; c.lineWidth = 3; c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + (rr - 10) * Math.cos(ga), cy + (rr - 10) * Math.sin(ga)); c.stroke();
     c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     c.fillText("p = " + mu(s.p, 2) + " Pa", cx, cy + rr + 20);
-    c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.fillText("0 – 5·10⁵ Pa", cx, cy + 20);
+    c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.font = "10px Arial"; c.fillText("0 – 5·10⁵ Pa", cx, cy + 32);
     // nhãn
     c.textAlign = "left"; c.fillStyle = "#17283b"; c.font = "700 14px 'Be Vietnam Pro', Arial";
     c.fillText(MP.t("Khí", "Gas") + " " + KHI[s.k].ten + ", n = 0,1 mol, T = " + f(s.T, 0) + " K, V = " + f(s.V, 1) + " L", X0, 30);

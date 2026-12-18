@@ -1000,5 +1000,5 @@ DS.append(dict(
                  ("Dùng mô hình động học, giải thích vì sao nén khí đẳng nhiệt thì áp suất tăng.", "Use the kinetic model to explain why compressing a gas at constant temperature raises its pressure.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. 0,1 mol khí lí tưởng: p = nRT/V = ⅔μW_đ, W_đ = 3kT/2, v_rms = √(3RT/M); R = 8,31 J/(mol·K), k = 1,38·10⁻²³ J/K, N_A = 6,02·10²³ mol⁻¹. Tốc độ các phân tử trên hình lấy ngẫu nhiên theo phân bố Maxwell, vẽ 70 phân tử và chậm hơn thực.",
           "Simulation written for Góc Lý - Tin. 0.1 mol of ideal gas: p = nRT/V = ⅔μW_k, W_k = 3kT/2, v_rms = √(3RT/M); R = 8.31 J/(mol·K), k = 1.38·10⁻²³ J/K, N_A = 6.02·10²³ mol⁻¹. The molecules' speeds in the picture are drawn at random from the Maxwell distribution; 70 molecules are shown, moving slower than real."),
-    js=["vl12-ap-suat-khi.js?v=1"],
+    js=["vl12-ap-suat-khi.js?v=2"],
 ))
