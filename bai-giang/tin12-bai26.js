@@ -445,3 +445,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["The text is too long for the home page. What can we do?", "Bài viết quá dài cho trang chủ. Làm thế nào?", "Put a short intro on the home page and the full text on a subpage."]]}, "7": {"t": [["hierarchy", "/ˈhaɪərɑːki/", "cấu trúc phân cấp"], ["subpage", "/ˈsʌbpeɪdʒ/", "trang con"]]}, "8": {"t": [["navigation bar", "/ˌnævɪˈɡeɪʃn bɑː/", "thanh điều hướng"], ["link", "/lɪŋk/", "liên kết"]]}, "9": {"l": [["Open the Pages tab on the right.", "Mở thẻ Pages ở bên phải."]], "g": [["Use Add subpage so the new page sits under its parent.", "Dùng Add subpage để trang mới nằm dưới trang cha."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]]}, "12": {"g": [["Google Sites builds the menu from the page list automatically.", "Google Sites tự tạo menu từ danh sách trang."]]}, "13": {"q": [["What is a broken link?", "Liên kết hỏng là gì?", "A link that points to a page that does not exist."]]}, "14": {"l": [["Select Read more, then click Insert link.", "Chọn chữ Read more rồi nhấn Insert link."]]}, "15": {"t": [["hide from navigation", "/haɪd frəm ˌnævɪˈɡeɪʃn/", "ẩn khỏi thanh điều hướng"]]}, "19": {"m": "Cho HS vẽ nhanh cây trang web của nhóm và đọc tên các cấp bằng tiếng Anh: home page, level 2, level 3."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

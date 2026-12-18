@@ -442,3 +442,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Which digital devices have you connected to a computer?", "Em đã kết nối thiết bị số nào với máy tính?", "For example a phone, a printer, a projector, a USB stick."]]}, "7": {"t": [["wired", "/ˈwaɪəd/", "có dây"], ["wireless", "/ˈwaɪələs/", "không dây"]]}, "8": {"l": [["Plug the cable in, then press Source on the projector.", "Cắm cáp rồi nhấn Source trên máy chiếu."]], "t": [["port", "/pɔːt/", "cổng kết nối"]]}, "9": {"g": [["Press Windows plus P to choose a display mode.", "Nhấn Windows + P để chọn chế độ hiển thị."]]}, "10": {"q": [["Your laptop has only USB-C and the projector has HDMI. What do you need?", "Máy tính chỉ có USB-C, máy chiếu có HDMI. Cần gì?", "A USB-C to HDMI adapter or cable."]]}, "11": {"l": [["Hands up for true, hands down for false.", "Giơ tay nếu đúng, bỏ tay nếu sai."]]}, "12": {"t": [["pair", "/peə/", "ghép đôi"]], "l": [["Make your phone visible, then pair it.", "Bật chế độ hiển thị trên điện thoại rồi ghép đôi."]]}, "13": {"m": "Nhắc HS chỉ cài ứng dụng từ kho chính thức và đặt mật khẩu mạnh cho tài khoản nhà thông minh."}, "15": {"q": [["The projector says No signal. What do you check first?", "Máy chiếu báo No signal. Em kiểm tra gì trước?", "The Source button and the cable."]]}, "19": {"m": "Gọi 2–3 HS mô tả bằng tiếng Anh cách nối máy tính với máy chiếu: First…, then…, finally…"}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

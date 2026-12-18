@@ -439,3 +439,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Where are the contact details on most websites?", "Thông tin liên hệ thường nằm ở đâu trên trang web?", "In the footer, at the bottom."]]}, "7": {"t": [["header", "/ˈhedə/", "đầu trang"], ["navigation", "/ˌnævɪˈɡeɪʃn/", "thanh điều hướng"]]}, "8": {"t": [["body", "/ˈbɒdi/", "thân trang"], ["footer", "/ˈfʊtə/", "chân trang"]], "g": [["The body is made of blocks; each block holds one item.", "Thân trang gồm các khối; mỗi khối chứa một nội dung."]]}, "9": {"l": [["Write the purpose and the audience of your site.", "Viết mục đích và đối tượng của trang web."]], "t": [["audience", "/ˈɔːdiəns/", "đối tượng người xem"]]}, "11": {"l": [["Write T or F on your mini whiteboard.", "Viết T hoặc F lên bảng con."]]}, "12": {"q": [["How many levels does our site outline have?", "Sơ đồ trang của dự án có mấy cấp?", "Three levels."]]}, "14": {"t": [["font", "/fɒnt/", "phông chữ"]], "l": [["Choose no more than two fonts.", "Chọn không quá hai phông chữ."]]}, "15": {"g": [["Collect photos you are allowed to use and write down where they come from.", "Thu thập ảnh được phép dùng và ghi nguồn."]]}, "16": {"m": "Cho HS chỉ ra lỗi sai trên một trang web mẫu và nói bằng tiếng Anh."}, "19": {"l": [["Bring your outline and materials next lesson.", "Mang sơ đồ trang và tư liệu vào bài sau."]], "m": "Gọi HS kể tên ba phần của trang web bằng tiếng Anh và nêu một thành phần của mỗi phần."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

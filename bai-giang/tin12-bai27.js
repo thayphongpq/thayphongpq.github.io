@@ -446,3 +446,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["How can the site owner learn what visitors think?", "Chủ trang web biết ý kiến người xem bằng cách nào?", "By putting a feedback form on the site."]]}, "7": {"t": [["form", "/fɔːm/", "biểu mẫu"], ["survey", "/ˈsɜːveɪ/", "khảo sát"]]}, "8": {"l": [["Open forms.google.com and choose a blank form.", "Mở forms.google.com và chọn biểu mẫu trống."]]}, "9": {"t": [["multiple choice", "/ˌmʌltɪpl ˈtʃɔɪs/", "trắc nghiệm chọn một"], ["checkboxes", "/ˈtʃekbɒksɪz/", "hộp kiểm (chọn nhiều)"], ["required", "/rɪˈkwaɪəd/", "bắt buộc"]]}, "10": {"q": [["Which question type lets people score from 1 to 5?", "Kiểu câu hỏi nào cho chấm điểm từ 1 đến 5?", "Linear scale."]]}, "11": {"l": [["Write T or F on your mini whiteboard.", "Viết T hoặc F lên bảng con."]]}, "12": {"g": [["Open the Feedback page, choose Insert, then Forms, and pick your form.", "Mở trang Góp ý, chọn Insert, rồi Forms và chọn biểu mẫu."]]}, "14": {"t": [["response", "/rɪˈspɒns/", "câu trả lời"], ["summary", "/ˈsʌməri/", "tóm tắt"]]}, "15": {"m": "Nhắc HS không hỏi thông tin cá nhân không cần thiết (số điện thoại, địa chỉ nhà) trong biểu mẫu."}, "19": {"m": "Mời HS đọc một câu hỏi trong biểu mẫu của nhóm bằng tiếng Anh và nói kiểu câu hỏi đã chọn."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

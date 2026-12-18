@@ -433,3 +433,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What is the first step when we build a website?", "Bước đầu tiên khi xây dựng trang web là gì?", "Choose a topic and plan the site."]]}, "7": {"t": [["requirement", "/rɪˈkwaɪəmənt/", "yêu cầu"], ["criterion", "/kraɪˈtɪəriən/", "tiêu chí"]]}, "8": {"l": [["Choose a topic that is close to you and has enough materials.", "Chọn chủ đề gần gũi và đủ tư liệu."]], "t": [["analyse", "/ˈænəlaɪz/", "phân tích"]]}, "9": {"g": [["Drag a page up or down to change the menu order.", "Kéo trang lên hoặc xuống để đổi thứ tự menu."]]}, "11": {"l": [["Stand up if you think it is true.", "Đứng lên nếu em cho là đúng."]]}, "12": {"t": [["theme", "/θiːm/", "chủ đề giao diện"]], "q": [["Where can we change the menu from top to side?", "Đổi menu từ trên xuống bên ở đâu?", "Settings, then Navigation."]]}, "13": {"t": [["peer review", "/pɪə rɪˈvjuː/", "đánh giá chéo"]]}, "14": {"t": [["preview", "/ˈpriːvjuː/", "xem trước"], ["publish", "/ˈpʌblɪʃ/", "xuất bản"]], "l": [["Click every link before you publish.", "Nhấn thử mọi liên kết trước khi xuất bản."]]}, "16": {"m": "Cho các nhóm luyện câu mở đầu thuyết trình: Our website is about…, It has … pages."}, "19": {"l": [["Each group, present your site in three minutes.", "Mỗi nhóm trình bày trang web trong ba phút."]], "m": "Khen nhóm có bài trình bày tiếng Anh tốt nhất để khuyến khích cả lớp."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

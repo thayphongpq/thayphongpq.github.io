@@ -451,3 +451,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Does a hospital need IT workers? Why?", "Bệnh viện có cần người làm CNTT không? Vì sao?", "Yes, to run patient records, equipment software and the network."]]}, "7": {"t": [["field", "/fiːld/", "lĩnh vực"], ["role", "/rəʊl/", "vai trò"]]}, "8": {"l": [["Use the six questions to explore one job.", "Dùng sáu câu hỏi để tìm hiểu một nghề."]], "t": [["requirement", "/rɪˈkwaɪəmənt/", "yêu cầu"]]}, "9": {"g": [["Official websites of universities and ministries are the most reliable sources.", "Trang chính thức của trường đại học và bộ là nguồn tin cậy nhất."]], "t": [["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]]}, "12": {"l": [["One idea per slide, please.", "Mỗi slide một ý thôi nhé."]], "t": [["outline", "/ˈaʊtlaɪn/", "dàn ý"]]}, "14": {"t": [["moderator", "/ˈmɒdəreɪtə/", "người dẫn chương trình"]], "l": [["Please keep to your time: seven minutes.", "Giữ đúng thời gian: bảy phút."]]}, "15": {"q": [["Why must we write the year of salary data?", "Vì sao phải ghi năm của số liệu lương?", "Salaries change over time; old data can mislead."]]}, "16": {"m": "Khuyến khích mỗi nhóm mở đầu và kết thúc bài trình bày bằng một câu tiếng Anh."}, "19": {"l": [["Ask the speakers one question in English.", "Hỏi người trình bày một câu bằng tiếng Anh."]], "m": "Gợi ý câu hỏi mẫu: What skills do you need for this job? Where can you study it?"}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

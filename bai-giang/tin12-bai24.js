@@ -429,3 +429,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What is the last step after we build the header?", "Bước cuối sau khi làm đầu trang là gì?", "Preview and publish the site."]]}, "7": {"l": [["Sign in to your school Google account.", "Đăng nhập tài khoản Google của trường."]]}, "8": {"t": [["side panel", "/saɪd ˈpænl/", "bảng bên"]], "g": [["Google Sites saves your work automatically.", "Google Sites tự động lưu bài làm."]]}, "9": {"t": [["favicon", "/ˈfævɪkɒn/", "biểu tượng trên thẻ trình duyệt"], ["logo", "/ˈləʊɡəʊ/", "biểu trưng"]]}, "10": {"q": [["Why must the web address have no accents or spaces?", "Vì sao địa chỉ web không được có dấu và dấu cách?", "Web addresses only accept plain letters, numbers and hyphens."]]}, "11": {"l": [["Stand up if you think it is true.", "Đứng lên nếu em cho là đúng."]]}, "12": {"l": [["Hover over the header and choose a header type.", "Rê chuột lên đầu trang và chọn kiểu đầu trang."]], "t": [["banner", "/ˈbænə/", "băng rôn, dải ảnh"]]}, "13": {"g": [["Dark text on a light background is easiest to read.", "Chữ tối trên nền sáng dễ đọc nhất."]]}, "14": {"t": [["publish", "/ˈpʌblɪʃ/", "xuất bản"]], "l": [["Preview on a phone screen before you publish.", "Xem trước trên màn hình điện thoại trước khi xuất bản."]]}, "19": {"m": "Mời HS chia sẻ đường link trang của mình và giới thiệu đầu trang bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

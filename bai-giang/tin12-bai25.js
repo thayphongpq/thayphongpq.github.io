@@ -429,3 +429,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What should the footer of our home page hold?", "Chân trang chủ nên chứa gì?", "Contact details, the author's name and the year."]]}, "7": {"t": [["insert", "/ɪnˈsɜːt/", "chèn"], ["embed", "/ɪmˈbed/", "nhúng"]]}, "8": {"t": [["section", "/ˈsekʃn/", "khối, phần"]], "l": [["Build the structure first, then add the content.", "Dựng cấu trúc trước rồi mới thêm nội dung."]]}, "9": {"g": [["Click the text box, type the heading, then choose the paragraph style.", "Nhấn vào hộp văn bản, gõ tiêu đề rồi chọn kiểu đoạn."]]}, "10": {"q": [["Why should we resize a photo before uploading it?", "Vì sao nên thu nhỏ ảnh trước khi tải lên?", "Big photos make the page load slowly."]]}, "11": {"l": [["Show me T or F with your fingers.", "Ra dấu T hoặc F bằng ngón tay."]]}, "12": {"t": [["handle", "/ˈhændl/", "nút kéo chỉnh cỡ"], ["duplicate", "/ˈdjuːplɪkeɪt/", "nhân bản"]]}, "14": {"t": [["footer", "/ˈfʊtə/", "chân trang"]], "g": [["The footer is shared: it appears on every page of the site.", "Chân trang dùng chung, hiện ở mọi trang."]]}, "16": {"l": [["Add one YouTube video and one map to your page.", "Thêm một video YouTube và một bản đồ vào trang."]]}, "19": {"m": "Gọi HS kể ba nhóm lệnh của thẻ Insert bằng tiếng Anh: basic objects, content blocks, Google apps."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
