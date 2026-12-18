@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Sóng điện từ – thang sóng điện từ | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng sóng điện từ với vectơ E và B vuông góc; kéo bước sóng từ tia gamma tới sóng vô tuyến trên thang lôgarit, đọc tần số f = c/λ, tên miền theo Bảng 11.1 SGK; chọn nguồn thực tế như Wi-Fi, lò vi sóng, điều khiển ti vi, X quang (Vật lí 11, Bài 11 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Sóng điện từ – thang sóng điện từ</span><span class="en">Electromagnetic waves – the electromagnetic spectrum</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 11: Sóng điện từ (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 11: Electromagnetic waves</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="340" aria-label="Sóng điện từ với điện trường E và từ trường B dao động vuông góc, bên dưới là thang sóng điện từ theo bước sóng"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="vd"><span class="vi">Nguồn bức xạ</span><span class="en">Source</span></label></div>
+        <select id="vd">
+          <option>Tự chọn bằng thanh trượt · use the slider</option>
+          <option>Côban-60 (tia gamma) · cobalt-60 (gamma)</option>
+          <option>Chụp X quang · medical X-ray</option>
+          <option>Đèn tử ngoại soi tiền · UV lamp</option>
+          <option>Bút laser đỏ · red laser pointer</option>
+          <option>Điều khiển ti vi · TV remote</option>
+          <option>Lò vi sóng · microwave oven</option>
+          <option>Wi-Fi 2,4 GHz</option>
+          <option>Đài FM 100 MHz · FM radio</option>
+          <option>Đài AM 702 kHz · AM radio</option>
+        </select>
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Bước sóng (thang lôgarit)</span><span class="en">Wavelength (log scale)</span>, λ</span><output id="l-ra">5,01·10⁻⁷ m</output></label>
+          <input type="range" id="l" min="-13" max="5" step="0.01" value="-6.3">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>λ (m)</th><th>f (Hz)</th><th><span class="vi">Miền</span><span class="en">Band</span></th><th>λ·f (m/s)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nêu được sóng điện từ gồm điện trường và từ trường dao động vuông góc, truyền được trong chân không với tốc độ c = 3·10⁸ m/s; nhận biết các miền của thang sóng điện từ theo bước sóng hoặc tần số; vận dụng c = λf.</span><span class="en dong">State that an electromagnetic wave is made of electric and magnetic fields oscillating at right angles and travels through a vacuum at c = 3×10⁸ m/s; recognise the bands of the electromagnetic spectrum by wavelength or frequency; use c = λf.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn lần lượt các nguồn trong danh sách. Ghi số đo và cho biết mỗi nguồn thuộc miền nào.</span><span class="en dong">Choose each source in the list in turn. Record a reading and say which band each one belongs to.</span></li>
+          <li><span class="vi">Kéo thanh trượt từ trái sang phải. Tần số thay đổi thế nào khi bước sóng tăng?</span><span class="en dong">Move the slider from left to right. How does the frequency change as the wavelength increases?</span></li>
+          <li><span class="vi">So sánh cột λ·f của mọi lần đo. Rút ra kết luận về tốc độ của sóng điện từ trong chân không.</span><span class="en dong">Compare the λ·f column for all readings. What can you conclude about the speed of electromagnetic waves in a vacuum?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Sóng Wi-Fi 2,4 GHz có bước sóng bao nhiêu? Thuộc miền nào?</span><span class="en dong">What is the wavelength of 2.4 GHz Wi-Fi? Which band is it in?</span></li>
+          <li><span class="vi">Một bức xạ có tần số 5·10¹⁴ Hz. Tính bước sóng và cho biết đó là loại bức xạ gì.</span><span class="en dong">A radiation has a frequency of 5×10¹⁴ Hz. Work out its wavelength and say what kind of radiation it is.</span></li>
+          <li><span class="vi">Sóng điện từ và sóng âm khác nhau ở điểm nào khi truyền qua chân không?</span><span class="en dong">How do electromagnetic waves and sound waves differ when it comes to travelling through a vacuum?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. c = 3·10⁸ m/s. Phạm vi các miền theo Bảng 11.1 SGK Vật lí 11 Kết nối tri thức (vô tuyến 1 m – 100 km; vi ba 1 mm – 1 m; hồng ngoại 0,76 µm – 1 mm; nhìn thấy 0,38 – 0,76 µm; tử ngoại 10 – 400 nm; tia X 30 pm – 3 nm); tia gamma lấy dưới khoảng 10 pm. Ranh giới các miền chỉ gần đúng, có chỗ chồng nhau. Màu của ánh sáng nhìn thấy là gần đúng.</span><span class="en dong">Simulation written for Góc Lý - Tin. c = 3×10⁸ m/s. Band ranges follow Table 11.1 of the Kết nối tri thức Physics 11 textbook (radio 1 m – 100 km; microwaves 1 mm – 1 m; infrared 0.76 µm – 1 mm; visible 0.38 – 0.76 µm; ultraviolet 10 – 400 nm; X-rays 30 pm – 3 nm); gamma rays are taken as below about 10 pm. The band edges are approximate and some overlap. Visible colours are approximate.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-thang-song-dien-tu.js?v=1"></script>
+</body>
+</html>

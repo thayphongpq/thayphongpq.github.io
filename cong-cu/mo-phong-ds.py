@@ -1374,3 +1374,42 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Speed of sound v = 331.3·√(1 + t/273.15) m/s; tube radius 2 cm, end correction e = 0.6r = 1.2 cm, so resonance happens when l + e = (2k + 1)λ/4, and the end correction cancels in l₂ − l₁. The resonance peaks have a width because energy is lost; the scale reads to 1 mm."),
     js=["vl11-toc-do-am.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-thang-song-dien-tu", lop="11",
+    ten=("Sóng điện từ – thang sóng điện từ", "Electromagnetic waves – the electromagnetic spectrum"),
+    mo_ta="Mô phỏng sóng điện từ với vectơ E và B vuông góc; kéo bước sóng từ tia gamma tới sóng vô tuyến trên thang lôgarit, đọc tần số f = c/λ, tên miền theo Bảng 11.1 SGK; chọn nguồn thực tế như Wi-Fi, lò vi sóng, điều khiển ti vi, X quang (Vật lí 11, Bài 11 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 11: Sóng điện từ (Kết nối tri thức)", "Physics 11 – Lesson 11: Electromagnetic waves"),
+    hinh=[dict(id="cv", w=640, h=340, aria="Sóng điện từ với điện trường E và từ trường B dao động vuông góc, bên dưới là thang sóng điện từ theo bước sóng", kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="vd">''' + hai("Nguồn bức xạ", "Source") + '''</label></div>
+        <select id="vd">
+          <option>Tự chọn bằng thanh trượt · use the slider</option>
+          <option>Côban-60 (tia gamma) · cobalt-60 (gamma)</option>
+          <option>Chụp X quang · medical X-ray</option>
+          <option>Đèn tử ngoại soi tiền · UV lamp</option>
+          <option>Bút laser đỏ · red laser pointer</option>
+          <option>Điều khiển ti vi · TV remote</option>
+          <option>Lò vi sóng · microwave oven</option>
+          <option>Wi-Fi 2,4 GHz</option>
+          <option>Đài FM 100 MHz · FM radio</option>
+          <option>Đài AM 702 kHz · AM radio</option>
+        </select>''',
+        truot("l", "Bước sóng (thang lôgarit)", "Wavelength (log scale)", "λ", -13, 5, 0.01, -6.3, "5,01·10⁻⁷ m"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "λ (m)", "f (Hz)", hai("Miền", "Band"), "λ·f (m/s)"],
+    phieu=dict(
+        muc_tieu=("Nêu được sóng điện từ gồm điện trường và từ trường dao động vuông góc, truyền được trong chân không với tốc độ c = 3·10⁸ m/s; nhận biết các miền của thang sóng điện từ theo bước sóng hoặc tần số; vận dụng c = λf.",
+                  "State that an electromagnetic wave is made of electric and magnetic fields oscillating at right angles and travels through a vacuum at c = 3×10⁸ m/s; recognise the bands of the electromagnetic spectrum by wavelength or frequency; use c = λf."),
+        buoc=[("Chọn lần lượt các nguồn trong danh sách. Ghi số đo và cho biết mỗi nguồn thuộc miền nào.", "Choose each source in the list in turn. Record a reading and say which band each one belongs to."),
+              ("Kéo thanh trượt từ trái sang phải. Tần số thay đổi thế nào khi bước sóng tăng?", "Move the slider from left to right. How does the frequency change as the wavelength increases?"),
+              ("So sánh cột λ·f của mọi lần đo. Rút ra kết luận về tốc độ của sóng điện từ trong chân không.", "Compare the λ·f column for all readings. What can you conclude about the speed of electromagnetic waves in a vacuum?")],
+        cau_hoi=[("Sóng Wi-Fi 2,4 GHz có bước sóng bao nhiêu? Thuộc miền nào?", "What is the wavelength of 2.4 GHz Wi-Fi? Which band is it in?"),
+                 ("Một bức xạ có tần số 5·10¹⁴ Hz. Tính bước sóng và cho biết đó là loại bức xạ gì.", "A radiation has a frequency of 5×10¹⁴ Hz. Work out its wavelength and say what kind of radiation it is."),
+                 ("Sóng điện từ và sóng âm khác nhau ở điểm nào khi truyền qua chân không?", "How do electromagnetic waves and sound waves differ when it comes to travelling through a vacuum?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. c = 3·10⁸ m/s. Phạm vi các miền theo Bảng 11.1 SGK Vật lí 11 Kết nối tri thức (vô tuyến 1 m – 100 km; vi ba 1 mm – 1 m; hồng ngoại 0,76 µm – 1 mm; nhìn thấy 0,38 – 0,76 µm; tử ngoại 10 – 400 nm; tia X 30 pm – 3 nm); tia gamma lấy dưới khoảng 10 pm. Ranh giới các miền chỉ gần đúng, có chỗ chồng nhau. Màu của ánh sáng nhìn thấy là gần đúng.",
+          "Simulation written for Góc Lý - Tin. c = 3×10⁸ m/s. Band ranges follow Table 11.1 of the Kết nối tri thức Physics 11 textbook (radio 1 m – 100 km; microwaves 1 mm – 1 m; infrared 0.76 µm – 1 mm; visible 0.38 – 0.76 µm; ultraviolet 10 – 400 nm; X-rays 30 pm – 3 nm); gamma rays are taken as below about 10 pm. The band edges are approximate and some overlap. Visible colours are approximate."),
+    js=["vl11-thang-song-dien-tu.js?v=1"],
+))
