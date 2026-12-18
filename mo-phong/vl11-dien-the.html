@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Thế năng điện – điện thế – hiệu điện thế | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng điện tích di chuyển giữa hai bản kim loại phẳng song song tích điện trái dấu theo ba đường đi khác nhau: tính điện thế V_M, V_N, hiệu điện thế U_MN, công A_MN = qU_MN và thấy công không phụ thuộc hình dạng đường đi; đồ thị điện thế theo vị trí (Vật lí 11, Bài 19, 20 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Thế năng điện – điện thế – hiệu điện thế</span><span class="en">Electric potential energy, potential and potential difference</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 19: Thế năng điện; Bài 20: Điện thế (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lessons 19 and 20: Electric potential energy; electric potential</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Hai bản kim loại song song, đường sức điện trường đều, hai điểm M và N nối bằng đường đi nét đứt, điện tích chạy từ M đến N"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Điện thế theo vị trí giữa hai bản</span><span class="en">Potential against position between the plates</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị điện thế V theo khoảng cách x tính từ bản dương, đánh dấu M và N"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="u"><span><span class="vi">Hiệu điện thế giữa hai bản (d = 10 cm)</span><span class="en">Voltage across the plates (d = 10 cm)</span>, U</span><output id="u-ra">100 V</output></label>
+          <input type="range" id="u" min="0" max="200" step="5" value="100">
+        </div>
+        <div class="dk-dong">
+          <label for="q"><span><span class="vi">Điện tích di chuyển</span><span class="en">Charge moved</span>, q</span><output id="q-ra">2,0 µC</output></label>
+          <input type="range" id="q" min="-5" max="5" step="0.5" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="xm"><span><span class="vi">Vị trí điểm M (cách bản +)</span><span class="en">Position of M (from + plate)</span>, x_M</span><output id="xm-ra">2,0 cm</output></label>
+          <input type="range" id="xm" min="0" max="10" step="0.5" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="xn"><span><span class="vi">Vị trí điểm N (cách bản +)</span><span class="en">Position of N (from + plate)</span>, x_N</span><output id="xn-ra">8,0 cm</output></label>
+          <input type="range" id="xn" min="0" max="10" step="0.5" value="8">
+        </div>
+        <div class="dk-dong"><label for="duong"><span class="vi">Đường đi từ M đến N</span><span class="en">Path from M to N</span></label></div>
+        <select id="duong">
+          <option>Đường thẳng · straight line</option>
+          <option>Đường gấp khúc · two straight pieces</option>
+          <option>Đường cong vòng · curved detour</option>
+        </select>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Cho điện tích đi từ M đến N</span><span class="en">Move the charge from M to N</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>q (µC)</th><th>V_M (V)</th><th>V_N (V)</th><th><span class="vi">Đường đi</span><span class="en">Path</span></th><th>A_MN (µJ)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Hiểu thế năng điện W = qV, điện thế V, hiệu điện thế U_MN = V_M − V_N; tính công của lực điện A_MN = qU_MN = W_M − W_N và thấy công không phụ thuộc hình dạng đường đi.</span><span class="en dong">Understand electric potential energy W = qV, potential V and potential difference U_MN = V_M − V_N; work out the work done by the electric force, A_MN = qU_MN = W_M − W_N, and see that it does not depend on the shape of the path.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt U = 100 V, q = 2 µC, M ở 2 cm, N ở 8 cm. Bấm cho điện tích đi theo đường thẳng, đọc công trên cả đường đi.</span><span class="en dong">Set U = 100 V, q = 2 µC, M at 2 cm and N at 8 cm. Move the charge along the straight line and read the work over the whole path.</span></li>
+          <li><span class="vi">Đổi sang đường gấp khúc rồi đường cong vòng, cho điện tích đi lại. Công có thay đổi không?</span><span class="en dong">Switch to the two-piece path and then the curved detour and move the charge again. Does the work change?</span></li>
+          <li><span class="vi">Đổi dấu q (q = −2 µC). Công âm hay dương? Thế năng điện của điện tích tăng hay giảm?</span><span class="en dong">Make q negative (q = −2 µC). Is the work positive or negative? Does the charge's potential energy rise or fall?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tính điện thế tại M và N và hiệu điện thế U_MN trong bước 1. Kiểm tra bằng số đo.</span><span class="en dong">Work out the potentials at M and N and U_MN for step 1. Check against the readings.</span></li>
+          <li><span class="vi">Nếu M và N cùng cách bản dương 5 cm thì công của lực điện bằng bao nhiêu? Vì sao?</span><span class="en dong">If M and N are both 5 cm from the positive plate, what is the work done by the electric force? Why?</span></li>
+          <li><span class="vi">Một electron đi từ bản âm sang bản dương với U = 100 V. Lực điện thực hiện công bao nhiêu (tính ra J và eV)?</span><span class="en dong">An electron goes from the negative plate to the positive plate with U = 100 V. How much work does the electric force do (in J and in eV)?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Điện trường đều E = U/d với d = 10 cm; chọn mốc điện thế ở bản âm (V = 0) nên V = U(1 − x/d). A_MN = qU_MN = qE(x_N − x_M) = W_M − W_N. Khi điện tích chạy, công được cộng dần từng đoạn nhỏ dọc đường đi.</span><span class="en dong">Simulation written for Góc Lý - Tin. Uniform field E = U/d with d = 10 cm; the negative plate is taken as zero potential, so V = U(1 − x/d). A_MN = qU_MN = qE(x_N − x_M) = W_M − W_N. While the charge moves, the work is added up piece by piece along the path.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-dien-the.js?v=1"></script>
+</body>
+</html>

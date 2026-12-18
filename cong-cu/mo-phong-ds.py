@@ -1002,3 +1002,40 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. 0.1 mol of ideal gas: p = nRT/V = ⅔μW_k, W_k = 3kT/2, v_rms = √(3RT/M); R = 8.31 J/(mol·K), k = 1.38·10⁻²³ J/K, N_A = 6.02·10²³ mol⁻¹. The molecules' speeds in the picture are drawn at random from the Maxwell distribution; 70 molecules are shown, moving slower than real."),
     js=["vl12-ap-suat-khi.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-dien-the", lop="11",
+    ten=("Thế năng điện – điện thế – hiệu điện thế", "Electric potential energy, potential and potential difference"),
+    mo_ta="Mô phỏng điện tích di chuyển giữa hai bản kim loại phẳng song song tích điện trái dấu theo ba đường đi khác nhau: tính điện thế V_M, V_N, hiệu điện thế U_MN, công A_MN = qU_MN và thấy công không phụ thuộc hình dạng đường đi; đồ thị điện thế theo vị trí (Vật lí 11, Bài 19, 20 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 19: Thế năng điện; Bài 20: Điện thế (Kết nối tri thức)", "Physics 11 – Lessons 19 and 20: Electric potential energy; electric potential"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Hai bản kim loại song song, đường sức điện trường đều, hai điểm M và N nối bằng đường đi nét đứt, điện tích chạy từ M đến N"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị điện thế V theo khoảng cách x tính từ bản dương, đánh dấu M và N", tieu=("Điện thế theo vị trí giữa hai bản", "Potential against position between the plates"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("u", "Hiệu điện thế giữa hai bản (d = 10 cm)", "Voltage across the plates (d = 10 cm)", "U", 0, 200, 5, 100, "100 V"),
+        truot("q", "Điện tích di chuyển", "Charge moved", "q", -5, 5, 0.5, 2, "2,0 µC"),
+        truot("xm", "Vị trí điểm M (cách bản +)", "Position of M (from + plate)", "x_M", 0, 10, 0.5, 2, "2,0 cm"),
+        truot("xn", "Vị trí điểm N (cách bản +)", "Position of N (from + plate)", "x_N", 0, 10, 0.5, 8, "8,0 cm"),
+        '''        <div class="dk-dong"><label for="duong">''' + hai("Đường đi từ M đến N", "Path from M to N") + '''</label></div>
+        <select id="duong">
+          <option>Đường thẳng · straight line</option>
+          <option>Đường gấp khúc · two straight pieces</option>
+          <option>Đường cong vòng · curved detour</option>
+        </select>''',
+        soLieu(),
+        hangNut(nut("chay", "Cho điện tích đi từ M đến N", "Move the charge from M to N")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "q (µC)", "V_M (V)", "V_N (V)", hai("Đường đi", "Path"), "A_MN (µJ)"],
+    phieu=dict(
+        muc_tieu=("Hiểu thế năng điện W = qV, điện thế V, hiệu điện thế U_MN = V_M − V_N; tính công của lực điện A_MN = qU_MN = W_M − W_N và thấy công không phụ thuộc hình dạng đường đi.",
+                  "Understand electric potential energy W = qV, potential V and potential difference U_MN = V_M − V_N; work out the work done by the electric force, A_MN = qU_MN = W_M − W_N, and see that it does not depend on the shape of the path."),
+        buoc=[("Đặt U = 100 V, q = 2 µC, M ở 2 cm, N ở 8 cm. Bấm cho điện tích đi theo đường thẳng, đọc công trên cả đường đi.", "Set U = 100 V, q = 2 µC, M at 2 cm and N at 8 cm. Move the charge along the straight line and read the work over the whole path."),
+              ("Đổi sang đường gấp khúc rồi đường cong vòng, cho điện tích đi lại. Công có thay đổi không?", "Switch to the two-piece path and then the curved detour and move the charge again. Does the work change?"),
+              ("Đổi dấu q (q = −2 µC). Công âm hay dương? Thế năng điện của điện tích tăng hay giảm?", "Make q negative (q = −2 µC). Is the work positive or negative? Does the charge's potential energy rise or fall?")],
+        cau_hoi=[("Tính điện thế tại M và N và hiệu điện thế U_MN trong bước 1. Kiểm tra bằng số đo.", "Work out the potentials at M and N and U_MN for step 1. Check against the readings."),
+                 ("Nếu M và N cùng cách bản dương 5 cm thì công của lực điện bằng bao nhiêu? Vì sao?", "If M and N are both 5 cm from the positive plate, what is the work done by the electric force? Why?"),
+                 ("Một electron đi từ bản âm sang bản dương với U = 100 V. Lực điện thực hiện công bao nhiêu (tính ra J và eV)?", "An electron goes from the negative plate to the positive plate with U = 100 V. How much work does the electric force do (in J and in eV)?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Điện trường đều E = U/d với d = 10 cm; chọn mốc điện thế ở bản âm (V = 0) nên V = U(1 − x/d). A_MN = qU_MN = qE(x_N − x_M) = W_M − W_N. Khi điện tích chạy, công được cộng dần từng đoạn nhỏ dọc đường đi.",
+          "Simulation written for Góc Lý - Tin. Uniform field E = U/d with d = 10 cm; the negative plate is taken as zero potential, so V = U(1 − x/d). A_MN = qU_MN = qE(x_N − x_M) = W_M − W_N. While the charge moves, the work is added up piece by piece along the path."),
+    js=["vl11-dien-the.js?v=1"],
+))
