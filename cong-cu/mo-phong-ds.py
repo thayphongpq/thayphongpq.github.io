@@ -1074,5 +1074,5 @@ DS.append(dict(
                  ("Vì sao khối lượng hạt nhân nhỏ hơn tổng khối lượng các nuclôn tạo nên nó?", "Why is the mass of a nucleus less than the total mass of the nucleons that make it up?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. m_p = 1,007276 u, m_n = 1,008665 u, 1 u = 931,5 MeV/c²; khối lượng hạt nhân lấy bằng khối lượng nguyên tử (bảng AME) trừ Z lần khối lượng electron. Các chấm xám trên đồ thị là giá trị W_lk/A đo được của một số hạt nhân khác. Cân vẽ phóng đại độ lệch.",
           "Simulation written for Góc Lý - Tin. m_p = 1.007276 u, m_n = 1.008665 u, 1 u = 931.5 MeV/c²; each nuclear mass is the atomic mass (AME table) minus Z electron masses. The grey dots on the graph are measured W_b/A values for some other nuclei. The tilt of the balance is exaggerated."),
-    js=["vl12-nang-luong-lien-ket.js?v=1"],
+    js=["vl12-nang-luong-lien-ket.js?v=2"],
 ))

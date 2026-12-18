@@ -23,14 +23,14 @@
     c.fillStyle = "rgba(42,93,143,.06)"; c.beginPath(); c.roundRect(24, 24, 270, 150, 14); c.fill();
     for (let i = 0; i < kp + kn; i++) hat(c, 44 + ngau(i + 1) * 230, 44 + ngau(i + 101) * 110, 9, i < kp);
     c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    c.fillText(s.Z + " proton + " + s.N + MP.t(" nơtron", " neutrons") + (rut ? MP.t(" (vẽ tượng trưng)", " (drawn as a sample)") : ""), 159, 192, 270);
+    c.fillText(MP.t(s.Z + " proton + " + s.N + " nơtron" + (rut ? " (vẽ tượng trưng)" : ""), s.Z + " protons + " + s.N + " neutrons" + (rut ? " (sample)" : "")), 159, 192, 270);
     // mũi tên
     c.strokeStyle = "#0b7a75"; c.fillStyle = "#0b7a75"; c.lineWidth = 4; c.beginPath(); c.moveTo(304, 100); c.lineTo(352, 100); c.stroke(); c.beginPath(); c.moveTo(362, 100); c.lineTo(348, 92); c.lineTo(348, 108); c.fill();
     c.font = "12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("liên kết", "bind"), 330, 86);
     // hạt nhân
     const R = 9, n = Math.min(s.A, 60), cx = 470, cy = 100;
     for (let i = n - 1; i >= 0; i--) { const r = 7.2 * Math.sqrt(i), g = i * 2.39996; hat(c, cx + r * Math.cos(g), cy + r * Math.sin(g), R, ngau(i + 7) < s.Z / s.A); }
-    c.fillStyle = "#17283b"; c.font = "700 16px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Hạt nhân ", "Nucleus ") + s.ten, cx, 192);
+    c.fillStyle = "#17283b"; c.font = "700 16px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Hạt nhân", "Nucleus") + " " + s.ten, cx, 192);
     // cân
     const goc = -0.07, bx = 320, by = 232, L = 190;
     c.fillStyle = "#5b6b7a"; c.beginPath(); c.moveTo(bx, by); c.lineTo(bx - 16, 290); c.lineTo(bx + 16, 290); c.fill();
