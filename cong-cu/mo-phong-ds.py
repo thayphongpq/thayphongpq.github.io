@@ -905,3 +905,36 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The screen is 10 divisions across and 8 down; the signal is u = U₀ sin(2πft). The three tuning forks have fixed frequencies (tick Show answer to see them); the signal generator goes from 100 Hz to 2000 Hz. With the trigger off the trace drifts, as on a real oscilloscope."),
     js=["vl11-dao-dong-ki.js?v=1"],
 ))
+
+DS.append(dict(
+    tep="vl11-cuong-do-dong-dien", lop="11",
+    ten=("Cường độ dòng điện – tốc độ trôi của electron", "Electric current – electron drift speed"),
+    mo_ta="Mô phỏng các electron tự do trôi chậm trong dây dẫn đồng hoặc nhôm ngược chiều dòng điện: đổi cường độ dòng điện và tiết diện dây, tính tốc độ trôi v = I/(Sne), số electron qua tiết diện mỗi giây N = I/e; đồ thị v theo S (Vật lí 11, Bài 22 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 22: Cường độ dòng điện (Kết nối tri thức)", "Physics 11 – Lesson 22: Electric current"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Đoạn dây dẫn có các electron trôi sang trái, tiết diện S tô màu, ampe kế ở đầu dây, mũi tên chiều dòng điện và chiều electron"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị tốc độ trôi v theo tiết diện S của dây đồng và dây nhôm", tieu=("Tốc độ trôi theo tiết diện dây", "Drift speed against cross-sectional area"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="vl">''' + hai("Chất làm dây", "Wire material") + '''</label></div>
+        <select id="vl">
+          <option>Đồng (n = 8,5·10²⁸ m⁻³) · copper</option>
+          <option>Nhôm (n = 6,0·10²⁸ m⁻³) · aluminium</option>
+        </select>''',
+        truot("i", "Cường độ dòng điện", "Current", "I", 0.5, 5, 0.1, 2, "2,0 A"),
+        truot("s", "Tiết diện dây", "Cross-sectional area", "S", 0.5, 4, 0.1, 1, "1,0 mm²"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Chất", "Material"), "I (A)", "S (mm²)", "v (mm/s)"],
+    phieu=dict(
+        muc_tieu=("Hiểu cường độ dòng điện là điện lượng qua tiết diện dây trong một đơn vị thời gian, I = Δq/Δt; dùng I = Snev để tính tốc độ trôi của electron và thấy nó rất nhỏ.",
+                  "Understand current as the charge passing a cross-section per unit time, I = Δq/Δt; use I = Snev to work out the electrons' drift speed and see how small it is."),
+        buoc=[("Chọn dây đồng, S = 1 mm². Tăng I từ 1 A lên 4 A, ghi v mỗi lần. v phụ thuộc I thế nào?", "Choose copper, S = 1 mm². Raise I from 1 A to 4 A and record v each time. How does v depend on I?"),
+              ("Giữ I = 2 A, đổi S từ 0,5 mm² lên 4 mm². Đọc đồ thị v theo S.", "Keep I = 2 A and change S from 0.5 mm² to 4 mm². Read the graph of v against S."),
+              ("Đổi sang dây nhôm cùng I và S. So sánh tốc độ trôi và giải thích bằng mật độ electron n.", "Switch to aluminium with the same I and S. Compare the drift speeds and explain using the electron density n.")],
+        cau_hoi=[("Với I = 2 A, mỗi phút có bao nhiêu culông điện lượng và bao nhiêu electron đi qua tiết diện dây?", "With I = 2 A, how many coulombs, and how many electrons, pass a cross-section each minute?"),
+                 ("Electron trôi rất chậm, vậy tại sao bật công tắc là đèn sáng gần như ngay lập tức?", "Electrons drift very slowly, so why does a lamp light almost as soon as the switch is closed?"),
+                 ("Hai dây đồng cùng cường độ dòng điện, dây A có đường kính gấp đôi dây B. Tốc độ trôi trong dây nào lớn hơn, lớn hơn bao nhiêu lần?", "Two copper wires carry the same current; wire A has twice the diameter of wire B. In which is the drift speed larger, and by what factor?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. I = Δq/Δt = Snev với e = 1,6·10⁻¹⁹ C; mật độ electron tự do lấy n = 8,5·10²⁸ m⁻³ (đồng) và 6,0·10²⁸ m⁻³ (nhôm). Hình phóng to và chậm, số chấm electron chỉ để minh hoạ mật độ; các số đo tính theo công thức thật.",
+          "Simulation written for Góc Lý - Tin. I = Δq/Δt = Snev with e = 1.6·10⁻¹⁹ C; free-electron density n = 8.5·10²⁸ m⁻³ (copper) and 6.0·10²⁸ m⁻³ (aluminium). The picture is enlarged and slowed down, and the dots only suggest the density; readings use the real formulas."),
+    js=["vl11-cuong-do-dong-dien.js?v=1"],
+))
