@@ -607,3 +607,34 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. A 1 kg mass on a spring with k = 4π² N/m, so the natural frequency f₀ = 1 Hz; damping force proportional to velocity, F = −bv; the support moves as x = 1 cm × cos(2πft). Steady amplitude A = A₀k/√((k − mω²)² + (bω)²)."),
     js=["vl11-cong-huong.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-dien-truong-deu", lop="11",
+    ten=("Điện trường đều – chuyển động của electron", "Uniform electric field – motion of an electron"),
+    mo_ta="Mô phỏng electron bay vào điện trường đều giữa hai bản phẳng song song: thay đổi hiệu điện thế, khoảng cách hai bản, vận tốc ban đầu; quan sát quỹ đạo parabol, tính E = U/d, gia tốc và độ lệch (Vật lí 11, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 18: Điện trường đều (Kết nối tri thức)", "Physics 11 – Lesson 18: Uniform electric fields"),
+    hinh=[dict(id="cv", w=640, h=280, aria="Súng electron, hai bản kim loại phẳng song song có đường sức điện trường, quỹ đạo của electron và màn huỳnh quang"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị độ lệch của electron khi ra khỏi hai bản theo hiệu điện thế", tieu=("Độ lệch theo hiệu điện thế", "Deflection against voltage"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("u", "Hiệu điện thế giữa hai bản", "Voltage between the plates", "U", 0, 300, 5, 100, "100 V"),
+        truot("d", "Khoảng cách hai bản", "Distance between the plates", "d", 1, 4, 0.5, 2, "2,0 cm"),
+        truot("v0", "Vận tốc ban đầu của electron", "Initial speed of the electron", "v₀", 2, 5, 0.1, 3, "3,0·10⁷ m/s"),
+        chon("dao", "Đảo cực: bản dưới nối cực dương", "Swap polarity: the lower plate is positive"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "U (V)", "d (cm)", "v₀ (10⁷ m/s)", "E (V/m)", "y (mm)"],
+    phieu=dict(
+        muc_tieu=("Nhận biết điện trường đều giữa hai bản phẳng tích điện trái dấu, E = U/d; thấy electron bay vuông góc với đường sức chuyển động theo quỹ đạo parabol, lệch về phía bản dương.",
+                  "Recognise the uniform field between two oppositely charged parallel plates, E = U/d; see that an electron moving across the field lines follows a parabola and bends towards the positive plate."),
+        buoc=[("Giữ d = 2 cm, v₀ = 3·10⁷ m/s. Đặt U = 0, 50, 100, 150, 200 V, mỗi lần ghi số đo. Vẽ y theo U.", "Keep d = 2 cm and v₀ = 3 × 10⁷ m/s. Set U = 0, 50, 100, 150 and 200 V and record each time. Plot y against U."),
+              ("Giữ U = 100 V, đổi d = 1 cm rồi 4 cm. E và y thay đổi thế nào?", "Keep U = 100 V and change d to 1 cm, then 4 cm. How do E and y change?"),
+              ("Giữ U, d, tăng v₀ từ 2 lên 4·10⁷ m/s. Độ lệch giảm bao nhiêu lần?", "Keep U and d fixed and raise v₀ from 2 to 4 × 10⁷ m/s. By what factor does the deflection fall?"),
+              ("Bật Đảo cực. Electron lệch về phía nào?", "Tick Swap polarity. Which way does the electron bend now?")],
+        cau_hoi=[("Vì sao electron lệch về phía bản dương? Lực điện có hướng thế nào so với vectơ E?", "Why does the electron bend towards the positive plate? How is the electric force directed compared with E?"),
+                 ("Vì sao quỹ đạo giữa hai bản là parabol còn sau khi ra khỏi bản là đường thẳng?", "Why is the path a parabola between the plates but a straight line after it leaves them?"),
+                 ("Chứng minh y = eUℓ²/(2mdv₀²). Ứng dụng của sự lệch này trong dao động kí điện tử là gì?", "Show that y = eUℓ²/(2mdv₀²). How is this deflection used in a cathode-ray oscilloscope?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Bản dài ℓ = 8 cm, màn cách mép bản 4 cm; e/m = 1,759·10¹¹ C/kg; bỏ qua trọng lực của electron và hiệu ứng ở mép bản. Hình vẽ đúng tỉ lệ 1 cm thật = 40 px.",
+          "Simulation written for Góc Lý - Tin. Plate length ℓ = 8 cm, screen 4 cm beyond the plates; e/m = 1.759 × 10¹¹ C/kg; the electron's weight and edge effects are ignored. The drawing is to scale, 1 cm = 40 px."),
+    js=["vl11-dien-truong-deu.js?v=1"],
+))

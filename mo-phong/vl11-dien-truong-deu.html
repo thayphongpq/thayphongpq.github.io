@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Điện trường đều – chuyển động của electron | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng electron bay vào điện trường đều giữa hai bản phẳng song song: thay đổi hiệu điện thế, khoảng cách hai bản, vận tốc ban đầu; quan sát quỹ đạo parabol, tính E = U/d, gia tốc và độ lệch (Vật lí 11, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Điện trường đều – chuyển động của electron</span><span class="en">Uniform electric field – motion of an electron</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 18: Điện trường đều (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 18: Uniform electric fields</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="280" aria-label="Súng electron, hai bản kim loại phẳng song song có đường sức điện trường, quỹ đạo của electron và màn huỳnh quang"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Độ lệch theo hiệu điện thế</span><span class="en">Deflection against voltage</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị độ lệch của electron khi ra khỏi hai bản theo hiệu điện thế"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="u"><span><span class="vi">Hiệu điện thế giữa hai bản</span><span class="en">Voltage between the plates</span>, U</span><output id="u-ra">100 V</output></label>
+          <input type="range" id="u" min="0" max="300" step="5" value="100">
+        </div>
+        <div class="dk-dong">
+          <label for="d"><span><span class="vi">Khoảng cách hai bản</span><span class="en">Distance between the plates</span>, d</span><output id="d-ra">2,0 cm</output></label>
+          <input type="range" id="d" min="1" max="4" step="0.5" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="v0"><span><span class="vi">Vận tốc ban đầu của electron</span><span class="en">Initial speed of the electron</span>, v₀</span><output id="v0-ra">3,0·10⁷ m/s</output></label>
+          <input type="range" id="v0" min="2" max="5" step="0.1" value="3">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="dao"> <span><span class="vi">Đảo cực: bản dưới nối cực dương</span><span class="en">Swap polarity: the lower plate is positive</span></span></label>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>U (V)</th><th>d (cm)</th><th>v₀ (10⁷ m/s)</th><th>E (V/m)</th><th>y (mm)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết điện trường đều giữa hai bản phẳng tích điện trái dấu, E = U/d; thấy electron bay vuông góc với đường sức chuyển động theo quỹ đạo parabol, lệch về phía bản dương.</span><span class="en dong">Recognise the uniform field between two oppositely charged parallel plates, E = U/d; see that an electron moving across the field lines follows a parabola and bends towards the positive plate.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Giữ d = 2 cm, v₀ = 3·10⁷ m/s. Đặt U = 0, 50, 100, 150, 200 V, mỗi lần ghi số đo. Vẽ y theo U.</span><span class="en dong">Keep d = 2 cm and v₀ = 3 × 10⁷ m/s. Set U = 0, 50, 100, 150 and 200 V and record each time. Plot y against U.</span></li>
+          <li><span class="vi">Giữ U = 100 V, đổi d = 1 cm rồi 4 cm. E và y thay đổi thế nào?</span><span class="en dong">Keep U = 100 V and change d to 1 cm, then 4 cm. How do E and y change?</span></li>
+          <li><span class="vi">Giữ U, d, tăng v₀ từ 2 lên 4·10⁷ m/s. Độ lệch giảm bao nhiêu lần?</span><span class="en dong">Keep U and d fixed and raise v₀ from 2 to 4 × 10⁷ m/s. By what factor does the deflection fall?</span></li>
+          <li><span class="vi">Bật Đảo cực. Electron lệch về phía nào?</span><span class="en dong">Tick Swap polarity. Which way does the electron bend now?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao electron lệch về phía bản dương? Lực điện có hướng thế nào so với vectơ E?</span><span class="en dong">Why does the electron bend towards the positive plate? How is the electric force directed compared with E?</span></li>
+          <li><span class="vi">Vì sao quỹ đạo giữa hai bản là parabol còn sau khi ra khỏi bản là đường thẳng?</span><span class="en dong">Why is the path a parabola between the plates but a straight line after it leaves them?</span></li>
+          <li><span class="vi">Chứng minh y = eUℓ²/(2mdv₀²). Ứng dụng của sự lệch này trong dao động kí điện tử là gì?</span><span class="en dong">Show that y = eUℓ²/(2mdv₀²). How is this deflection used in a cathode-ray oscilloscope?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bản dài ℓ = 8 cm, màn cách mép bản 4 cm; e/m = 1,759·10¹¹ C/kg; bỏ qua trọng lực của electron và hiệu ứng ở mép bản. Hình vẽ đúng tỉ lệ 1 cm thật = 40 px.</span><span class="en dong">Simulation written for Góc Lý - Tin. Plate length ℓ = 8 cm, screen 4 cm beyond the plates; e/m = 1.759 × 10¹¹ C/kg; the electron's weight and edge effects are ignored. The drawing is to scale, 1 cm = 40 px.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-dien-truong-deu.js?v=1"></script>
+</body>
+</html>
