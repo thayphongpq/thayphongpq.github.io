@@ -638,3 +638,39 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Plate length ℓ = 8 cm, screen 4 cm beyond the plates; e/m = 1.759 × 10¹¹ C/kg; the electron's weight and edge effects are ignored. The drawing is to scale, 1 cm = 40 px."),
     js=["vl11-dien-truong-deu.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-tu-dien", lop="11",
+    ten=("Tụ điện – điện dung, ghép tụ, năng lượng", "Capacitors – capacitance, combinations, energy"),
+    mo_ta="Mô phỏng nạp điện cho tụ điện từ nguồn: thay đổi điện dung, hiệu điện thế, ghép nối tiếp hoặc song song; đọc điện tích, hiệu điện thế từng tụ, điện dung bộ tụ và năng lượng W = CU²/2 (Vật lí 11, Bài 21 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 21: Tụ điện (Kết nối tri thức)", "Physics 11 – Lesson 21: Capacitors"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Mạch gồm bộ pin và một hoặc hai tụ điện, các bản tụ tích điện trái dấu, ghi điện dung, điện tích và hiệu điện thế từng tụ"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị điện tích của bộ tụ theo hiệu điện thế", tieu=("Điện tích theo hiệu điện thế", "Charge against voltage"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="kieu">''' + hai("Cách mắc", "Arrangement") + '''</label></div>
+        <select id="kieu">
+          <option>Một tụ C₁ · C₁ only</option>
+          <option>C₁ nối tiếp C₂ · C₁ and C₂ in series</option>
+          <option>C₁ song song C₂ · C₁ and C₂ in parallel</option>
+        </select>''',
+        truot("c1", "Điện dung tụ 1", "Capacitance of capacitor 1", "C₁", 1, 10, 0.5, 2, "2,0 μF"),
+        truot("c2", "Điện dung tụ 2", "Capacitance of capacitor 2", "C₂", 1, 10, 0.5, 3, "3,0 μF"),
+        truot("u", "Hiệu điện thế của nguồn", "Supply voltage", "U", 0, 12, 0.5, 6, "6,0 V"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Cách mắc", "Arrangement"), "C<sub>b</sub> (μF)", "U (V)", "Q (μC)", "W (μJ)"],
+    phieu=dict(
+        muc_tieu=("Hiểu điện dung C = Q/U; tính điện dung của bộ tụ ghép nối tiếp, song song; tính năng lượng của tụ điện đã tích điện.",
+                  "Understand capacitance C = Q/U; work out the capacitance of capacitors in series and in parallel; work out the energy stored in a charged capacitor."),
+        buoc=[("Chọn một tụ C₁ = 2 μF. Đặt U = 2, 4, 6, 8, 10 V, mỗi lần ghi số đo. Tính Q/U.", "Choose C₁ = 2 μF only. Set U = 2, 4, 6, 8 and 10 V and record each time. Work out Q/U."),
+              ("Chọn C₁ = 2 μF nối tiếp C₂ = 3 μF. So sánh điện tích và hiệu điện thế của hai tụ, so sánh C<sub>b</sub> với C₁, C₂.", "Choose C₁ = 2 μF in series with C₂ = 3 μF. Compare the charges and voltages of the two capacitors, and compare C with C₁ and C₂."),
+              ("Chuyển sang song song. Lặp lại so sánh.", "Change to parallel and compare again."),
+              ("Giữ một cách mắc, tăng U gấp đôi. Năng lượng W tăng bao nhiêu lần?", "Keep one arrangement and double U. By what factor does the energy W grow?")],
+        cau_hoi=[("Khi ghép nối tiếp, đại lượng nào bằng nhau ở hai tụ? Khi ghép song song thì sao?", "In series, which quantity is the same for both capacitors? And in parallel?"),
+                 ("Viết công thức điện dung bộ tụ ghép nối tiếp và song song. Kiểm tra bằng số liệu.", "Write the formulas for capacitors in series and in parallel. Check them against your data."),
+                 ("Vì sao trong máy ảnh, đèn flash dùng tụ điện? Năng lượng của tụ chuyển hoá thành dạng nào?", "Why does a camera flash use a capacitor? What does the stored energy turn into?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Tụ lí tưởng, đã nạp đầy: Q = C<sub>b</sub>U; nối tiếp 1/C<sub>b</sub> = 1/C₁ + 1/C₂, song song C<sub>b</sub> = C₁ + C₂; W = C<sub>b</sub>U²/2. Số dấu + và − trên bản chỉ cho biết điện tích nhiều hay ít.",
+          "Simulation written for Góc Lý - Tin. Ideal capacitors, fully charged: Q = CU; in series 1/C = 1/C₁ + 1/C₂, in parallel C = C₁ + C₂; W = CU²/2. The number of + and − signs on a plate only shows whether the charge is large or small."),
+    js=["vl11-tu-dien.js?v=1"],
+))
