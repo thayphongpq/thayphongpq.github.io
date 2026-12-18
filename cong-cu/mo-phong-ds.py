@@ -347,7 +347,7 @@ DS.append(dict(
                  ("Vì sao đồ thị A theo t là đường cong chứ không phải đường thẳng? Độ dốc của đồ thị cho biết gì?", "Why is the graph of A against t curved, not straight? What does its slope tell you?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Thùng bắt đầu từ trạng thái nghỉ; N = mg − F·sinα, F<sub>ms</sub> = μN, a = (F·cosα − F<sub>ms</sub>)/m; g = 9,78 m/s². Lấy hệ số ma sát nghỉ cực đại bằng hệ số ma sát trượt. Vectơ lực vẽ cùng tỉ lệ.",
           "Simulation written for Góc Lý - Tin. The crate starts from rest; N = mg − F sin α, friction = μN, a = (F cos α − friction)/m; g = 9.78 m/s². The limiting static coefficient is taken equal to the sliding one. Force arrows share one scale."),
-    js=["vl10-cong-suat.js?v=2"],
+    js=["vl10-cong-suat.js?v=3"],
 ))
 DS.append(dict(
     tep="vl10-luc-can", lop="10",
@@ -390,5 +390,5 @@ DS.append(dict(
                  ("Vì sao trong ống không khí cao 1 m bi gần như rơi tự do?", "Why does the ball fall almost freely in a 1 m tube of air?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Lực cản lấy gần đúng F<sub>c</sub> = 6πηrv + ½ρC·πr²·v² với C = 0,47; lực đẩy F<sub>A</sub> = ρgV; g = 9,78 m/s². Glixerin ρ = 1260 kg/m³, η = 1,41 Pa·s ở khoảng 20 °C. Hình vẽ phóng to viên bi.",
           "Simulation written for Góc Lý - Tin. Drag is approximated as 6πηrv + ½ρC·πr²·v² with C = 0.47; upthrust = ρgV; g = 9.78 m/s². Glycerol: ρ = 1260 kg/m³, η = 1.41 Pa·s at about 20 °C. The ball is drawn larger than life."),
-    js=["vl10-luc-can.js?v=1"],
+    js=["vl10-luc-can.js?v=2"],
 ))

@@ -1,6 +1,7 @@
 /* Công và công suất – kéo thùng trên sàn (Vật lí 10, Bài 23–24). */
 (function () {
   "use strict";
+  const le = function (b) { for (let d = 0; d < 4; d++) if (Math.abs(b * Math.pow(10, d) - Math.round(b * Math.pow(10, d))) < 1e-9) return d; return 3; };
   const $ = function (id) { return document.getElementById(id); };
   const G = 9.78, X0 = 70, PX = 160, SAN = 250, RW = 64, RH = 48, cv = $("cv"), dt = $("dt"), du = [];
   let ctx = MP.ve(cv, 640, 320), ctxDt = MP.ve(dt, 640, 260), chay = null, vet = [];
@@ -53,7 +54,7 @@
     const day = [{ kieu: "duong", diem: vet.map(function (p) { return [p.t, p.A]; }), mau: "#c8441b", day: 2.5 }];
     if (chay && chay.xong) day.push({ kieu: "duong", diem: [[0, 0], [chay.t, chay.A]], mau: "#0b7a75", day: 1.5, net: [6, 5] });
     const xMax = MP.buocDep(tMax, 1) * Math.ceil(tMax * 1.05 / MP.buocDep(tMax, 1));
-    MP.doThi(c, { x: 56, y: 16, w: 564, h: 205 }, { xMin: 0, xMax: xMax, soLeX: MP.buocDep(xMax, 6) < 1 ? 1 : 0, yMin: 0, yMax: MP.buocDep(Amax, 2) * Math.ceil(Amax * 1.1 / MP.buocDep(Amax, 2)), tenX: "t (s)", tenY: "A (J)" }, day);
+    MP.doThi(c, { x: 56, y: 16, w: 564, h: 205 }, { xMin: 0, xMax: xMax, soLeX: le(MP.buocDep(xMax, 6)), yMin: 0, yMax: MP.buocDep(Amax, 2) * Math.ceil(Amax * 1.1 / MP.buocDep(Amax, 2)), tenX: "t (s)", tenY: "A (J)" }, day);
   }
   function soLieu(t, x, v) {
     const k = tinh(F(), al(), m(), mu());

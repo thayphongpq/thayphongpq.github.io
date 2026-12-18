@@ -1,6 +1,7 @@
 /* Lực cản của chất lưu – vật rơi trong ống (Vật lí 10, Bài 19). */
 (function () {
   "use strict";
+  const le = function (b) { for (let d = 0; d < 4; d++) if (Math.abs(b * Math.pow(10, d) - Math.round(b * Math.pow(10, d))) < 1e-9) return d; return 3; };
   const $ = function (id) { return document.getElementById(id); };
   const G = 9.78, CAO = 1.0, Y0 = 34, PX = 270, TX = 250, M1 = 0.50, M2 = 0.90, cv = $("cv"), dt = $("dt"), du = [];
   const MT = { khi: { rho: 1.2, eta: 1.8e-5, mau: "rgba(220,235,250,.35)", ten: ["không khí", "air"] },
@@ -39,7 +40,7 @@
       c.fillStyle = "#c8441b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(g[1] + " (" + f(g[0], 2) + " m)", TX + 56, yy + 4);
     });
     // nhãn chất lưu
-    c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t(a.ten[0], a.ten[1]), TX, Y0 + CAO * PX + 28);
+    c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t(a.ten[0], a.ten[1]), TX + 44, Y0 + 6);
     // bi
     const g = c.createRadialGradient(TX - rv / 3, by - rv / 3, 1, TX, by, rv); g.addColorStop(0, b.mau[0]); g.addColorStop(.35, b.mau[1]); g.addColorStop(1, b.mau[2]);
     MP.bong(c); c.fillStyle = g; c.beginPath(); c.arc(TX, by, rv, 0, 7); c.fill(); MP.bong(c, 0);
@@ -70,7 +71,7 @@
     const day = [{ kieu: "duong", diem: hien.map(function (p) { return [p.t, p.v]; }), mau: "#c8441b", day: 2.5 }];
     if (vt <= vMax * 1.2) day.push({ kieu: "duong", diem: [[0, vt], [xMax, vt]], mau: "#0b7a75", day: 1.5, net: [6, 5] });
     const yMax = MP.buocDep(vMax, 2) * Math.ceil(vMax * 1.15 / MP.buocDep(vMax, 2));
-    MP.doThi(c, { x: 56, y: 16, w: 564, h: 205 }, { xMin: 0, xMax: xMax, soLeX: MP.buocDep(xMax, 6) < 1 ? 1 : 0, yMin: 0, yMax: yMax, soLeY: MP.buocDep(yMax, 5) < 1 ? 1 : 0, tenX: "t (s)", tenY: "v (m/s)" }, day);
+    MP.doThi(c, { x: 56, y: 16, w: 564, h: 205 }, { xMin: 0, xMax: xMax, soLeX: le(MP.buocDep(xMax, 6)), yMin: 0, yMax: yMax, soLeY: le(MP.buocDep(yMax, 5)), tenX: "t (s)", tenY: "v (m/s)" }, day);
   }
   function nhan() {
     $("r-ra").textContent = $("r").value + " mm";
