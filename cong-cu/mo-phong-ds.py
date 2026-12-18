@@ -938,3 +938,33 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. I = Δq/Δt = Snev with e = 1.6·10⁻¹⁹ C; free-electron density n = 8.5·10²⁸ m⁻³ (copper) and 6.0·10²⁸ m⁻³ (aluminium). The picture is enlarged and slowed down, and the dots only suggest the density; readings use the real formulas."),
     js=["vl11-cuong-do-dong-dien.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-cong-suat-dien", lop="11",
+    ten=("Năng lượng điện và công suất điện – ấm điện đun nước", "Electrical energy and power – heating water in a kettle"),
+    mo_ta="Mô phỏng ấm điện mắc vào nguồn qua công tơ điện: chỉnh hiệu điện thế, điện trở dây đốt và khối lượng nước, bật ấm để xem công tơ quay, điện năng tiêu thụ A = UIt, công suất P = UI = U²/R và nhiệt độ nước tăng; đồ thị nhiệt độ theo thời gian (Vật lí 11, Bài 25 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 25: Năng lượng và công suất điện (Kết nối tri thức)", "Physics 11 – Lesson 25: Electrical energy and power"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Ấm điện có dây đốt và nhiệt kế, nối với công tơ điện và nguồn điện, các số đo công suất và điện năng"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị nhiệt độ nước theo thời gian, đường dự đoán nét đứt", tieu=("Nhiệt độ nước theo thời gian", "Water temperature against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("u", "Hiệu điện thế nguồn", "Supply voltage", "U", 100, 240, 5, 220, "220 V"),
+        truot("r", "Điện trở dây đốt", "Element resistance", "R", 20, 100, 0.1, 48.4, "48,4 Ω"),
+        truot("m", "Khối lượng nước", "Mass of water", "m", 0.5, 2, 0.1, 1, "1,0 kg"),
+        soLieu(),
+        hangNut(nut("chay", "Bật ấm", "Switch on"), nut("lai", "Làm lại", "Start again", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "U (V)", "R (Ω)", "P (W)", "t (s)", "A (kJ)", hai("Nhiệt độ (°C)", "Temp. (°C)")],
+    phieu=dict(
+        muc_tieu=("Tính điện năng tiêu thụ A = UIt và công suất P = UI = U²/R = RI² của dụng cụ toả nhiệt; đổi J sang kWh; so sánh điện năng với nhiệt lượng nước nhận được để thấy hiệu suất.",
+                  "Work out the energy used, A = UIt, and the power, P = UI = U²/R = RI², of a heating device; convert J to kWh; compare the energy used with the heat the water takes in to see the efficiency."),
+        buoc=[("Giữ U = 220 V, R = 48,4 Ω, m = 1 kg. Bật ấm, đến khi nước sôi thì ghi số đo. Kiểm tra P = U²/R và A = Pt.", "Keep U = 220 V, R = 48.4 Ω, m = 1 kg. Switch on and record a reading when the water boils. Check P = U²/R and A = Pt."),
+              ("Tính nhiệt lượng nước nhận Q = mcΔt (c = 4 200 J/kg·K) và hiệu suất H = Q/A.", "Work out the heat taken in by the water, Q = mcΔt (c = 4200 J/kg·K), and the efficiency H = Q/A."),
+              ("Làm lại với U = 110 V (giữ R). Công suất giảm mấy lần? Thời gian đun sôi thay đổi thế nào?", "Repeat with U = 110 V (same R). By what factor does the power fall? How does the boiling time change?")],
+        cau_hoi=[("Ấm ghi 220 V – 1 000 W. Tính điện trở dây đốt và cường độ dòng điện khi ấm hoạt động bình thường.", "A kettle is marked 220 V – 1000 W. Work out the element's resistance and the current when it runs normally."),
+                 ("Đun 1 kg nước từ 25 °C đến sôi hết bao nhiêu kWh điện? Với giá 2 000 đồng/kWh, tốn bao nhiêu tiền?", "How many kWh does it take to bring 1 kg of water from 25 °C to the boil? At 2000 đồng per kWh, what does it cost?"),
+                 ("Muốn ấm đun nhanh hơn với cùng nguồn 220 V thì dây đốt nên có điện trở lớn hơn hay nhỏ hơn? Vì sao?", "To make the kettle boil faster on the same 220 V supply, should the element have a larger or a smaller resistance? Why?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. I = U/R, P = UI = U²/R, A = Pt; 1 kWh = 3,6·10⁶ J. Nước ban đầu 25 °C, c = 4 200 J/(kg·K), 90 % điện năng truyền cho nước; khi nước sôi nhiệt độ giữ ở 100 °C. Thời gian chạy nhanh 20 lần.",
+          "Simulation written for Góc Lý - Tin. I = U/R, P = UI = U²/R, A = Pt; 1 kWh = 3.6·10⁶ J. The water starts at 25 °C, c = 4200 J/(kg·K), and 90 % of the energy goes into the water; once it boils it stays at 100 °C. Time runs 20 times faster."),
+    js=["vl11-cong-suat-dien.js?v=1"],
+))

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Năng lượng điện và công suất điện – ấm điện đun nước | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng ấm điện mắc vào nguồn qua công tơ điện: chỉnh hiệu điện thế, điện trở dây đốt và khối lượng nước, bật ấm để xem công tơ quay, điện năng tiêu thụ A = UIt, công suất P = UI = U²/R và nhiệt độ nước tăng; đồ thị nhiệt độ theo thời gian (Vật lí 11, Bài 25 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Năng lượng điện và công suất điện – ấm điện đun nước</span><span class="en">Electrical energy and power – heating water in a kettle</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 25: Năng lượng và công suất điện (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 25: Electrical energy and power</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Ấm điện có dây đốt và nhiệt kế, nối với công tơ điện và nguồn điện, các số đo công suất và điện năng"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Nhiệt độ nước theo thời gian</span><span class="en">Water temperature against time</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị nhiệt độ nước theo thời gian, đường dự đoán nét đứt"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="u"><span><span class="vi">Hiệu điện thế nguồn</span><span class="en">Supply voltage</span>, U</span><output id="u-ra">220 V</output></label>
+          <input type="range" id="u" min="100" max="240" step="5" value="220">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Điện trở dây đốt</span><span class="en">Element resistance</span>, R</span><output id="r-ra">48,4 Ω</output></label>
+          <input type="range" id="r" min="20" max="100" step="0.1" value="48.4">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng nước</span><span class="en">Mass of water</span>, m</span><output id="m-ra">1,0 kg</output></label>
+          <input type="range" id="m" min="0.5" max="2" step="0.1" value="1">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Bật ấm</span><span class="en">Switch on</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>U (V)</th><th>R (Ω)</th><th>P (W)</th><th>t (s)</th><th>A (kJ)</th><th><span class="vi">Nhiệt độ (°C)</span><span class="en">Temp. (°C)</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Tính điện năng tiêu thụ A = UIt và công suất P = UI = U²/R = RI² của dụng cụ toả nhiệt; đổi J sang kWh; so sánh điện năng với nhiệt lượng nước nhận được để thấy hiệu suất.</span><span class="en dong">Work out the energy used, A = UIt, and the power, P = UI = U²/R = RI², of a heating device; convert J to kWh; compare the energy used with the heat the water takes in to see the efficiency.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Giữ U = 220 V, R = 48,4 Ω, m = 1 kg. Bật ấm, đến khi nước sôi thì ghi số đo. Kiểm tra P = U²/R và A = Pt.</span><span class="en dong">Keep U = 220 V, R = 48.4 Ω, m = 1 kg. Switch on and record a reading when the water boils. Check P = U²/R and A = Pt.</span></li>
+          <li><span class="vi">Tính nhiệt lượng nước nhận Q = mcΔt (c = 4 200 J/kg·K) và hiệu suất H = Q/A.</span><span class="en dong">Work out the heat taken in by the water, Q = mcΔt (c = 4200 J/kg·K), and the efficiency H = Q/A.</span></li>
+          <li><span class="vi">Làm lại với U = 110 V (giữ R). Công suất giảm mấy lần? Thời gian đun sôi thay đổi thế nào?</span><span class="en dong">Repeat with U = 110 V (same R). By what factor does the power fall? How does the boiling time change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Ấm ghi 220 V – 1 000 W. Tính điện trở dây đốt và cường độ dòng điện khi ấm hoạt động bình thường.</span><span class="en dong">A kettle is marked 220 V – 1000 W. Work out the element's resistance and the current when it runs normally.</span></li>
+          <li><span class="vi">Đun 1 kg nước từ 25 °C đến sôi hết bao nhiêu kWh điện? Với giá 2 000 đồng/kWh, tốn bao nhiêu tiền?</span><span class="en dong">How many kWh does it take to bring 1 kg of water from 25 °C to the boil? At 2000 đồng per kWh, what does it cost?</span></li>
+          <li><span class="vi">Muốn ấm đun nhanh hơn với cùng nguồn 220 V thì dây đốt nên có điện trở lớn hơn hay nhỏ hơn? Vì sao?</span><span class="en dong">To make the kettle boil faster on the same 220 V supply, should the element have a larger or a smaller resistance? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. I = U/R, P = UI = U²/R, A = Pt; 1 kWh = 3,6·10⁶ J. Nước ban đầu 25 °C, c = 4 200 J/(kg·K), 90 % điện năng truyền cho nước; khi nước sôi nhiệt độ giữ ở 100 °C. Thời gian chạy nhanh 20 lần.</span><span class="en dong">Simulation written for Góc Lý - Tin. I = U/R, P = UI = U²/R, A = Pt; 1 kWh = 3.6·10⁶ J. The water starts at 25 °C, c = 4200 J/(kg·K), and 90 % of the energy goes into the water; once it boils it stays at 100 °C. Time runs 20 times faster.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-cong-suat-dien.js?v=1"></script>
+</body>
+</html>
