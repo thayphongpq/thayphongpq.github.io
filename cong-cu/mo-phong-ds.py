@@ -936,5 +936,5 @@ DS.append(dict(
                  ("Hai dây đồng cùng cường độ dòng điện, dây A có đường kính gấp đôi dây B. Tốc độ trôi trong dây nào lớn hơn, lớn hơn bao nhiêu lần?", "Two copper wires carry the same current; wire A has twice the diameter of wire B. In which is the drift speed larger, and by what factor?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. I = Δq/Δt = Snev với e = 1,6·10⁻¹⁹ C; mật độ electron tự do lấy n = 8,5·10²⁸ m⁻³ (đồng) và 6,0·10²⁸ m⁻³ (nhôm). Hình phóng to và chậm, số chấm electron chỉ để minh hoạ mật độ; các số đo tính theo công thức thật.",
           "Simulation written for Góc Lý - Tin. I = Δq/Δt = Snev with e = 1.6·10⁻¹⁹ C; free-electron density n = 8.5·10²⁸ m⁻³ (copper) and 6.0·10²⁸ m⁻³ (aluminium). The picture is enlarged and slowed down, and the dots only suggest the density; readings use the real formulas."),
-    js=["vl11-cuong-do-dong-dien.js?v=1"],
+    js=["vl11-cuong-do-dong-dien.js?v=2"],
 ))

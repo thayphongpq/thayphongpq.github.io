@@ -58,10 +58,12 @@
     // số đo trên hình
     const N1 = s.I / E, t1 = 1000 / s.v; // electron/s; s để trôi 1 m
     c.textAlign = "left"; c.fillStyle = "#17283b"; c.font = "700 15px 'Be Vietnam Pro', Arial";
-    c.fillText(MP.t("Tốc độ trôi", "Drift speed") + ": v = I / (Sne) = " + f(s.v, 3) + " mm/s", 40, 214);
-    c.fillText(MP.t("Mỗi giây qua S có", "Electrons through S each second") + ": N = I/e = " + mu(N1, 2), 40, 240);
+    c.fillText(MP.t("Tốc độ trôi", "Drift speed") + ": v = I / (Sne) = " + f(s.v, 3) + " mm/s", 40, 208);
+    c.fillText(MP.t("Mỗi giây qua S có", "Electrons through S each second") + ": N = I/e = " + mu(N1, 2), 40, 234);
     c.font = "13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
-    c.fillText(MP.t("Để electron trôi được 1 m cần khoảng ", "To drift 1 m an electron needs about ") + f(t1 / 3600, 1) + MP.t(" giờ.", " hours.") + MP.t(" Hình phóng to và chậm hơn thực.", " Picture enlarged and slowed down."), 40, 268, 580);
+    const gio = t1 / 3600;
+    c.fillText(MP.t("Để electron trôi được 1 m cần khoảng " + MP.so(gio, 1) + " giờ", "To drift 1 m an electron needs about " + MP.so(gio, 1).replace(",", ".") + " hours"), 40, 264, 590);
+    c.fillText(MP.t("Hình phóng to và chậm hơn thực", "Picture enlarged and slowed down"), 40, 286, 590);
     $("so-lieu").innerHTML = "<div><small>I</small><b>" + f(s.I, 1) + " A</b></div><div><small>S</small><b>" + f(s.S, 1) + " mm²</b></div>" +
       "<div><small>n</small><b>" + mu(s.n, 1) + " m⁻³</b></div><div><small>v</small><b>" + f(s.v, 3) + " mm/s</b></div>" +
       "<div><small>" + MP.t("Số e qua S / giây", "Electrons / s") + "</small><b>" + mu(N1, 2) + "</b></div><div><small>" + MP.t("Điện lượng 1 phút", "Charge in 1 min") + "</small><b>" + f(s.I * 60, 0) + " C</b></div>";
@@ -71,7 +73,7 @@
     const vS = function (k, S) { return s.I / (VL[k].n * S * 1e-6 * E) * 1000; };
     const ymx = vS(1, 0.5) * 1.05, bc = MP.buocDep(ymx, 4), yM = Math.ceil(ymx / bc) * bc;
     const dong = [0, 1].map(function (k) { const d = []; for (let S = 0.5; S <= 4.0001; S += 0.05) d.push([S, vS(k, S)]); return d; });
-    MP.nen(ctxDt, 640, 240);
+    MP.nen(ctxDt, 640, 234);
     MP.doThi(ctxDt, { x: 64, y: 14, w: 556, h: 190 }, { xMin: 0, xMax: 4, yMin: 0, yMax: yM, soLeX: 1, soLeY: bc < 0.1 ? 2 : 1, tenX: "S (mm²)", tenY: "v (mm/s)" }, [
       { kieu: "duong", diem: dong[1 - s.k], mau: "#9aa7b4", day: 2, net: [6, 5] },
       { kieu: "duong", diem: dong[s.k], mau: "#c8441b", day: 3 },
@@ -92,7 +94,7 @@
   $("ghi").addEventListener("click", function () { du.push(so()); bang(); });
   $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
   MP.khiDoiNgu(function () { nhan(); bang(); });
-  window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 300); ctxDt = MP.ve(dt, 640, 240); nhan(); });
+  window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 300); ctxDt = MP.ve(dt, 640, 234); nhan(); });
   let truoc = 0;
   function chay(ms) { const d = truoc ? Math.min(0.05, (ms - truoc) / 1000) : 0; truoc = ms; ve(d); requestAnimationFrame(chay); }
   nhan(); bang(); requestAnimationFrame(chay);
