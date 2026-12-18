@@ -107,6 +107,7 @@
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },
     { ten: "Lực cản của chất lưu", lop: "10", bai: "Bài 19", tep: "vl10-luc-can.html", anh: "luc-can.svg" },
+    { ten: "Moment lực – quy tắc moment (3D)", lop: "10", bai: "Bài 21", tep: "vl10-moment-luc.html", anh: "moment-luc.svg" },
     { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
     { ten: "Va chạm trên đệm khí", lop: "10", bai: "Bài 29, 30", tep: "vl10-va-cham.html", anh: "va-cham.svg" },

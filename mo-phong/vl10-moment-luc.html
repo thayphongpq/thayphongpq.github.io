@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Moment lực – quy tắc moment (3D) | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D thanh có lỗ treo quay quanh trục: treo quả nặng 50 g hai bên hoặc dùng lực kế, tìm điều kiện cân bằng M₁ = M₂, đo lực và cánh tay đòn; đồ thị F₂ theo d₂ (Vật lí 10, Bài 21 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Moment lực – quy tắc moment (3D)</span><span class="en">Moment of a force – principle of moments (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 21: Moment lực. Cân bằng của vật rắn (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 21: Moment of a force; equilibrium of a rigid body</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="380" aria-label="Hình 3D thanh kim loại có lỗ treo quay quanh trục O trên giá đỡ, quả nặng treo hai bên"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Lực cần để cân bằng theo cánh tay đòn</span><span class="en">Force needed to balance against distance</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị lực F2 cần để cân bằng theo cánh tay đòn d2"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="n1"><span><span class="vi">Số quả nặng bên trái</span><span class="en">Masses on the left</span>, n₁</span><output id="n1-ra">2</output></label>
+          <input type="range" id="n1" min="1" max="6" step="1" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="d1"><span><span class="vi">Khoảng cách bên trái</span><span class="en">Distance on the left</span>, d₁</span><output id="d1-ra">15 cm</output></label>
+          <input type="range" id="d1" min="5" max="25" step="5" value="15">
+        </div>
+        <label for="phai"><span class="vi">Bên phải dùng</span><span class="en">On the right use</span></label>
+        <select id="phai"><option>Quả nặng · masses</option><option>Lực kế kéo thẳng đứng · a spring balance pulling down</option></select>
+        <div class="dk-dong">
+          <label for="n2"><span><span class="vi">Số quả nặng bên phải</span><span class="en">Masses on the right</span>, n₂</span><output id="n2-ra">3</output></label>
+          <input type="range" id="n2" min="1" max="6" step="1" value="3">
+        </div>
+        <div class="dk-dong">
+          <label for="d2"><span><span class="vi">Khoảng cách bên phải</span><span class="en">Distance on the right</span>, d₂</span><output id="d2-ra">10 cm</output></label>
+          <input type="range" id="d2" min="5" max="25" step="5" value="10">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>F₁ (N)</th><th>d₁ (m)</th><th>M₁ (N·m)</th><th>F₂ (N)</th><th>d₂ (m)</th><th>M₂ (N·m)</th><th><span class="vi">Cân bằng?</span><span class="en">Balanced?</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nêu được moment lực M = Fd; vận dụng quy tắc moment cho vật có trục quay cố định: vật cân bằng khi tổng moment làm vật quay theo chiều kim đồng hồ bằng tổng moment làm vật quay ngược chiều kim đồng hồ.</span><span class="en dong">State that the moment of a force is M = Fd; apply the principle of moments to a body with a fixed pivot: it balances when the total clockwise moment equals the total anticlockwise moment.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Treo 2 quả nặng bên trái ở 15 cm. Bên phải dùng quả nặng, thử các vị trí và số quả khác nhau cho tới khi thanh nằm ngang. Ghi số đo.</span><span class="en dong">Hang 2 masses on the left at 15 cm. On the right, use masses and try different positions and numbers until the bar is level. Record it.</span></li>
+          <li><span class="vi">Chuyển bên phải sang lực kế. Đặt d₂ = 5, 10, 15, 20, 25 cm, đọc F₂ và ghi lại.</span><span class="en dong">Switch the right side to the spring balance. Set d₂ = 5, 10, 15, 20 and 25 cm, read F₂ and record it.</span></li>
+          <li><span class="vi">Tính F₂·d₂ cho mỗi lần. Nhận xét đồ thị F₂ theo d₂.</span><span class="en dong">Work out F₂·d₂ each time. Describe the F₂–d₂ graph.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Bên trái treo 3 quả nặng ở 20 cm. Bên phải phải treo mấy quả ở 15 cm để thanh cân bằng?</span><span class="en dong">On the left, 3 masses hang at 20 cm. How many masses at 15 cm on the right will balance the bar?</span></li>
+          <li><span class="vi">Vì sao tay nắm cửa đặt xa bản lề?</span><span class="en dong">Why is a door handle placed far from the hinges?</span></li>
+          <li><span class="vi">Lực có giá đi qua trục quay có làm vật quay không? Vì sao?</span><span class="en dong">Does a force whose line of action passes through the pivot turn the body? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Thanh nhẹ, trọng tâm ở trục quay O, bỏ qua ma sát ở trục; mỗi quả nặng 50 g, g = 9,8 m/s²; lực kế kéo theo phương thẳng đứng nên cánh tay đòn bằng khoảng cách từ điểm treo tới O khi thanh nằm ngang. Khi chưa cân bằng, thanh quay tới chốt chặn 12°.</span><span class="en dong">Simulation written for Góc Lý - Tin. The bar is light with its centre of mass at the pivot O, and pivot friction is ignored; each mass is 50 g and g = 9.8 m/s²; the spring balance pulls vertically, so its moment arm is the distance from O when the bar is level. When unbalanced, the bar turns until it reaches a stop at 12°.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl10-moment-luc.js?v=1"></script>
+</body>
+</html>

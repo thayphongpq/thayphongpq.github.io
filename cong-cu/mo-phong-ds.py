@@ -1549,3 +1549,35 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The ammeter and voltmeter are ideal, the connecting wires have negligible resistance and resistance does not change with temperature. Resistivity at 20 °C: nichrome 1.1×10⁻⁶ Ω·m, constantan 0.5×10⁻⁶ Ω·m. The meters read to 0.01 A and 0.01 V."),
     js=["ba-chieu.js?v=1", "vl11-mach-dien.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl10-moment-luc", lop="10",
+    ten=("Moment lực – quy tắc moment (3D)", "Moment of a force – principle of moments (3D)"),
+    mo_ta="Mô phỏng 3D thanh có lỗ treo quay quanh trục: treo quả nặng 50 g hai bên hoặc dùng lực kế, tìm điều kiện cân bằng M₁ = M₂, đo lực và cánh tay đòn; đồ thị F₂ theo d₂ (Vật lí 10, Bài 21 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 21: Moment lực. Cân bằng của vật rắn (Kết nối tri thức)", "Physics 10 – Lesson 21: Moment of a force; equilibrium of a rigid body"),
+    hinh=[dict(id="cv", w=640, h=380, aria="Hình 3D thanh kim loại có lỗ treo quay quanh trục O trên giá đỡ, quả nặng treo hai bên"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị lực F2 cần để cân bằng theo cánh tay đòn d2", tieu=("Lực cần để cân bằng theo cánh tay đòn", "Force needed to balance against distance"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("n1", "Số quả nặng bên trái", "Masses on the left", "n₁", 1, 6, 1, 2, "2"),
+        truot("d1", "Khoảng cách bên trái", "Distance on the left", "d₁", 5, 25, 5, 15, "15 cm"),
+        '''        <label for="phai">''' + hai("Bên phải dùng", "On the right use") + '''</label>
+        <select id="phai"><option>Quả nặng · masses</option><option>Lực kế kéo thẳng đứng · a spring balance pulling down</option></select>''',
+        truot("n2", "Số quả nặng bên phải", "Masses on the right", "n₂", 1, 6, 1, 3, "3"),
+        truot("d2", "Khoảng cách bên phải", "Distance on the right", "d₂", 5, 25, 5, 10, "10 cm"),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), "F₁ (N)", "d₁ (m)", "M₁ (N·m)", "F₂ (N)", "d₂ (m)", "M₂ (N·m)", hai("Cân bằng?", "Balanced?")],
+    phieu=dict(
+        muc_tieu=("Nêu được moment lực M = Fd; vận dụng quy tắc moment cho vật có trục quay cố định: vật cân bằng khi tổng moment làm vật quay theo chiều kim đồng hồ bằng tổng moment làm vật quay ngược chiều kim đồng hồ.",
+                  "State that the moment of a force is M = Fd; apply the principle of moments to a body with a fixed pivot: it balances when the total clockwise moment equals the total anticlockwise moment."),
+        buoc=[("Treo 2 quả nặng bên trái ở 15 cm. Bên phải dùng quả nặng, thử các vị trí và số quả khác nhau cho tới khi thanh nằm ngang. Ghi số đo.", "Hang 2 masses on the left at 15 cm. On the right, use masses and try different positions and numbers until the bar is level. Record it."),
+              ("Chuyển bên phải sang lực kế. Đặt d₂ = 5, 10, 15, 20, 25 cm, đọc F₂ và ghi lại.", "Switch the right side to the spring balance. Set d₂ = 5, 10, 15, 20 and 25 cm, read F₂ and record it."),
+              ("Tính F₂·d₂ cho mỗi lần. Nhận xét đồ thị F₂ theo d₂.", "Work out F₂·d₂ each time. Describe the F₂–d₂ graph.")],
+        cau_hoi=[("Bên trái treo 3 quả nặng ở 20 cm. Bên phải phải treo mấy quả ở 15 cm để thanh cân bằng?", "On the left, 3 masses hang at 20 cm. How many masses at 15 cm on the right will balance the bar?"),
+                 ("Vì sao tay nắm cửa đặt xa bản lề?", "Why is a door handle placed far from the hinges?"),
+                 ("Lực có giá đi qua trục quay có làm vật quay không? Vì sao?", "Does a force whose line of action passes through the pivot turn the body? Why?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Thanh nhẹ, trọng tâm ở trục quay O, bỏ qua ma sát ở trục; mỗi quả nặng 50 g, g = 9,8 m/s²; lực kế kéo theo phương thẳng đứng nên cánh tay đòn bằng khoảng cách từ điểm treo tới O khi thanh nằm ngang. Khi chưa cân bằng, thanh quay tới chốt chặn 12°.",
+          "Simulation written for Góc Lý - Tin. The bar is light with its centre of mass at the pivot O, and pivot friction is ignored; each mass is 50 g and g = 9.8 m/s²; the spring balance pulls vertically, so its moment arm is the distance from O when the bar is level. When unbalanced, the bar turns until it reaches a stop at 12°."),
+    js=["ba-chieu.js?v=1", "vl10-moment-luc.js?v=1"],
+))
