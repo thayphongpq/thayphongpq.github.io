@@ -113,6 +113,7 @@
     { ten: "Dao động điều hoà", lop: "11", bai: "Bài 1, 2, 3", tep: "vl11-dao-dong-dieu-hoa.html", anh: "dao-dong.svg" },
     { ten: "Dao động tắt dần, cưỡng bức, cộng hưởng", lop: "11", bai: "Bài 5", tep: "vl11-cong-huong.html", anh: "cong-huong.svg" },
     { ten: "Sóng ngang và sóng dọc", lop: "11", bai: "Bài 8, 9", tep: "vl11-song-co.html", anh: "song-co.svg" },
+    { ten: "Đo tần số sóng âm bằng dao động kí", lop: "11", bai: "Bài 10", tep: "vl11-dao-dong-ki.html", anh: "dao-dong-ki.svg" },
     { ten: "Giao thoa sóng trên mặt nước", lop: "11", bai: "Bài 12", tep: "vl11-giao-thoa.html", anh: "giao-thoa.svg" },
     { ten: "Sóng dừng trên dây", lop: "11", bai: "Bài 13", tep: "vl11-song-dung.html", anh: "song-dung.svg" },
     { ten: "Định luật Coulomb", lop: "11", bai: "Bài 16", tep: "vl11-coulomb.html", anh: "coulomb.svg" },

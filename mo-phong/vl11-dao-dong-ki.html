@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đo tần số sóng âm bằng dao động kí | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng dao động kí điện tử hiển thị tín hiệu âm từ micro: chọn nguồn âm (âm thoa hoặc máy phát tần số), chỉnh núm TIME/DIV và VOLTS/DIV, đếm số ô trong một chu kì để tính chu kì và tần số; có nút hiện đáp án để tự kiểm tra (Vật lí 11, Bài 10 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đo tần số sóng âm bằng dao động kí</span><span class="en">Measuring sound frequency with an oscilloscope</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 10: Thực hành đo tần số của sóng âm (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 10: Practical – measuring the frequency of a sound wave</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Màn hình dao động kí có lưới 10 × 8 ô, đường tín hiệu hình sin, hai núm chỉnh TIME/DIV và VOLTS/DIV"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="nguon"><span class="vi">Nguồn âm</span><span class="en">Sound source</span></label></div>
+        <select id="nguon">
+          <option>Âm thoa A · tuning fork A</option>
+          <option>Âm thoa B · tuning fork B</option>
+          <option>Âm thoa C · tuning fork C</option>
+          <option>Loa + máy phát tần số · loudspeaker and signal generator</option>
+        </select>
+        <div class="dk-dong">
+          <label for="f"><span><span class="vi">Tần số máy phát</span><span class="en">Generator frequency</span>, f</span><output id="f-ra">500 Hz</output></label>
+          <input type="range" id="f" min="100" max="2000" step="10" value="500">
+        </div>
+        <div class="dk-dong"><label for="td">TIME/DIV</label></div>
+        <select id="td"><option>0,1 ms</option><option>0,2 ms</option><option>0,5 ms</option><option>1 ms</option><option>2 ms</option><option>5 ms</option></select>
+        <div class="dk-dong"><label for="vd">VOLTS/DIV</label></div>
+        <select id="vd"><option>0,05 V</option><option>0,1 V</option><option>0,2 V</option><option>0,5 V</option><option>1 V</option></select>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Biên độ tín hiệu (to hay nhỏ)</span><span class="en">Signal amplitude (loud or soft)</span>, U₀</span><output id="a-ra">0,50 V</output></label>
+          <input type="range" id="a" min="0.1" max="1" step="0.05" value="0.5">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="dongbo"> <span><span class="vi">Đồng bộ (hình đứng yên)</span><span class="en">Trigger on (steady trace)</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="dapan"> <span><span class="vi">Hiện đáp án</span><span class="en">Show answer</span></span></label>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Nguồn</span><span class="en">Source</span></th><th>TIME/DIV (ms)</th><th><span class="vi">Số ô / chu kì</span><span class="en">Div / period</span></th><th>T (ms)</th><th>f (Hz)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng dao động kí đo chu kì, tần số của sóng âm: đếm số ô trong một chu kì, nhân với TIME/DIV, tính f = 1/T; nhận ra âm to thì biên độ lớn, âm cao thì tần số lớn.</span><span class="en dong">Use an oscilloscope to measure the period and frequency of a sound: count the divisions in one period, multiply by TIME/DIV and work out f = 1/T; see that a louder sound has a bigger amplitude and a higher-pitched one a higher frequency.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn âm thoa A. Chỉnh TIME/DIV sao cho thấy 2–4 chu kì trên màn hình. Đếm số ô của một chu kì (đo nhiều chu kì rồi chia cho số chu kì để chính xác hơn).</span><span class="en dong">Choose tuning fork A. Set TIME/DIV so that 2–4 periods fit on the screen. Count the divisions in one period (measure several periods and divide, for better accuracy).</span></li>
+          <li><span class="vi">Tính T = số ô × TIME/DIV và f = 1/T. Làm tương tự với âm thoa B, C. Bật Hiện đáp án để kiểm tra.</span><span class="en dong">Work out T = divisions × TIME/DIV and f = 1/T. Do the same for forks B and C. Tick Show answer to check.</span></li>
+          <li><span class="vi">Chọn loa + máy phát. Đổi tần số và biên độ, quan sát hình dạng tín hiệu thay đổi thế nào.</span><span class="en dong">Choose the loudspeaker and signal generator. Change the frequency and the amplitude and watch how the trace changes.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Âm thoa nào phát âm cao nhất? Vì sao?</span><span class="en dong">Which tuning fork gives the highest note? Why?</span></li>
+          <li><span class="vi">Nếu chọn TIME/DIV quá nhỏ hoặc quá lớn thì việc đọc số ô gặp khó khăn gì?</span><span class="en dong">What goes wrong with reading the divisions if TIME/DIV is set much too small or much too large?</span></li>
+          <li><span class="vi">Muốn giảm sai số khi đo chu kì, ta nên làm gì?</span><span class="en dong">How can the error in measuring the period be reduced?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Màn hình 10 ô ngang, 8 ô dọc; tín hiệu u = U₀ sin(2πft). Ba âm thoa có tần số cố định (bật Hiện đáp án để xem), máy phát tần số chỉnh được từ 100 Hz đến 2 000 Hz. Tắt đồng bộ thì hình trôi như trên máy thật.</span><span class="en dong">Simulation written for Góc Lý - Tin. The screen is 10 divisions across and 8 down; the signal is u = U₀ sin(2πft). The three tuning forks have fixed frequencies (tick Show answer to see them); the signal generator goes from 100 Hz to 2000 Hz. With the trigger off the trace drifts, as on a real oscilloscope.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-dao-dong-ki.js?v=1"></script>
+</body>
+</html>

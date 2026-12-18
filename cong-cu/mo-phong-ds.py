@@ -865,3 +865,43 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The charges are in vacuum, k = 9·10⁹ N·m²/C²; q₁ is at x = −4 cm and q₂ at x = 4 cm. E at M is the vector sum of the separate fields. The number of field lines is proportional to the size of the charge; the E arrow is drawn on a logarithmic scale so that it is always visible."),
     js=["vl11-dien-truong.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-dao-dong-ki", lop="11",
+    ten=("Đo tần số sóng âm bằng dao động kí", "Measuring sound frequency with an oscilloscope"),
+    mo_ta="Mô phỏng dao động kí điện tử hiển thị tín hiệu âm từ micro: chọn nguồn âm (âm thoa hoặc máy phát tần số), chỉnh núm TIME/DIV và VOLTS/DIV, đếm số ô trong một chu kì để tính chu kì và tần số; có nút hiện đáp án để tự kiểm tra (Vật lí 11, Bài 10 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 10: Thực hành đo tần số của sóng âm (Kết nối tri thức)", "Physics 11 – Lesson 10: Practical – measuring the frequency of a sound wave"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Màn hình dao động kí có lưới 10 × 8 ô, đường tín hiệu hình sin, hai núm chỉnh TIME/DIV và VOLTS/DIV")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="nguon">''' + hai("Nguồn âm", "Sound source") + '''</label></div>
+        <select id="nguon">
+          <option>Âm thoa A · tuning fork A</option>
+          <option>Âm thoa B · tuning fork B</option>
+          <option>Âm thoa C · tuning fork C</option>
+          <option>Loa + máy phát tần số · loudspeaker and signal generator</option>
+        </select>''',
+        truot("f", "Tần số máy phát", "Generator frequency", "f", 100, 2000, 10, 500, "500 Hz"),
+        '''        <div class="dk-dong"><label for="td">TIME/DIV</label></div>
+        <select id="td"><option>0,1 ms</option><option>0,2 ms</option><option>0,5 ms</option><option>1 ms</option><option>2 ms</option><option>5 ms</option></select>
+        <div class="dk-dong"><label for="vd">VOLTS/DIV</label></div>
+        <select id="vd"><option>0,05 V</option><option>0,1 V</option><option>0,2 V</option><option>0,5 V</option><option>1 V</option></select>''',
+        truot("a", "Biên độ tín hiệu (to hay nhỏ)", "Signal amplitude (loud or soft)", "U₀", 0.1, 1, 0.05, 0.5, "0,50 V"),
+        chon("dongbo", "Đồng bộ (hình đứng yên)", "Trigger on (steady trace)"),
+        chon("dapan", "Hiện đáp án", "Show answer"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Nguồn", "Source"), "TIME/DIV (ms)", hai("Số ô / chu kì", "Div / period"), "T (ms)", "f (Hz)"],
+    phieu=dict(
+        muc_tieu=("Dùng dao động kí đo chu kì, tần số của sóng âm: đếm số ô trong một chu kì, nhân với TIME/DIV, tính f = 1/T; nhận ra âm to thì biên độ lớn, âm cao thì tần số lớn.",
+                  "Use an oscilloscope to measure the period and frequency of a sound: count the divisions in one period, multiply by TIME/DIV and work out f = 1/T; see that a louder sound has a bigger amplitude and a higher-pitched one a higher frequency."),
+        buoc=[("Chọn âm thoa A. Chỉnh TIME/DIV sao cho thấy 2–4 chu kì trên màn hình. Đếm số ô của một chu kì (đo nhiều chu kì rồi chia cho số chu kì để chính xác hơn).", "Choose tuning fork A. Set TIME/DIV so that 2–4 periods fit on the screen. Count the divisions in one period (measure several periods and divide, for better accuracy)."),
+              ("Tính T = số ô × TIME/DIV và f = 1/T. Làm tương tự với âm thoa B, C. Bật Hiện đáp án để kiểm tra.", "Work out T = divisions × TIME/DIV and f = 1/T. Do the same for forks B and C. Tick Show answer to check."),
+              ("Chọn loa + máy phát. Đổi tần số và biên độ, quan sát hình dạng tín hiệu thay đổi thế nào.", "Choose the loudspeaker and signal generator. Change the frequency and the amplitude and watch how the trace changes.")],
+        cau_hoi=[("Âm thoa nào phát âm cao nhất? Vì sao?", "Which tuning fork gives the highest note? Why?"),
+                 ("Nếu chọn TIME/DIV quá nhỏ hoặc quá lớn thì việc đọc số ô gặp khó khăn gì?", "What goes wrong with reading the divisions if TIME/DIV is set much too small or much too large?"),
+                 ("Muốn giảm sai số khi đo chu kì, ta nên làm gì?", "How can the error in measuring the period be reduced?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Màn hình 10 ô ngang, 8 ô dọc; tín hiệu u = U₀ sin(2πft). Ba âm thoa có tần số cố định (bật Hiện đáp án để xem), máy phát tần số chỉnh được từ 100 Hz đến 2 000 Hz. Tắt đồng bộ thì hình trôi như trên máy thật.",
+          "Simulation written for Góc Lý - Tin. The screen is 10 divisions across and 8 down; the signal is u = U₀ sin(2πft). The three tuning forks have fixed frequencies (tick Show answer to see them); the signal generator goes from 100 Hz to 2000 Hz. With the trigger off the trace drifts, as on a real oscilloscope."),
+    js=["vl11-dao-dong-ki.js?v=1"],
+))
