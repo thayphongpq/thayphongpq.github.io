@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đo hệ số ma sát trượt trên mặt phẳng nghiêng | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đo hệ số ma sát trượt: khối gỗ trượt trên mặt phẳng nghiêng, đo quãng đường và thời gian bằng cổng quang, tính μ = tanα − 2s/(g t² cosα); hiện các lực P, N, Fms (Vật lí 10, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đo hệ số ma sát trượt trên mặt phẳng nghiêng</span><span class="en">Measuring the coefficient of sliding friction on a slope</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 18: Lực ma sát (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 18: Friction</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="330" aria-label="Khối gỗ trên mặt phẳng nghiêng có thước, cổng quang và các vectơ lực"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <p class="ghi-chu"><span class="vi">Đồng hồ đo thời gian từ lúc thả khối gỗ đến khi chắn cổng quang.</span><span class="en dong">The timer runs from release until the block blocks the light gate.</span></p>
+        <div class="dk-dong"><label for="mat"><span class="vi">Mặt tiếp xúc</span><span class="en">Surface</span></label></div>
+        <select id="mat">
+          <option value="go">Gỗ trên gỗ · wood on wood</option>
+          <option value="nhom">Gỗ trên nhôm · wood on aluminium</option>
+          <option value="nhua">Gỗ trên nhựa · wood on plastic</option>
+        </select>
+        <div class="dk-dong">
+          <label for="goc"><span><span class="vi">Góc nghiêng</span><span class="en">Slope angle</span>, α</span><output id="goc-ra">25°</output></label>
+          <input type="range" id="goc" min="10" max="40" step="1" value="25">
+        </div>
+        <div class="dk-dong">
+          <label for="s"><span><span class="vi">Quãng đường tới cổng quang</span><span class="en">Distance to the light gate</span>, s</span><output id="s-ra">0,60 m</output></label>
+          <input type="range" id="s" min="0.3" max="0.8" step="0.05" value="0.6">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="luc"> <span><span class="vi">Hiện các lực tác dụng lên khối gỗ</span><span class="en">Show the forces on the block</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả khối gỗ</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Mặt</span><span class="en">Surface</span></th><th>α</th><th>s (m)</th><th>t (s)</th><th>a = 2s/t² (m/s²)</th><th>μ</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo hệ số ma sát trượt giữa khối gỗ và mặt phẳng nghiêng; nhận ra μ phụ thuộc vật liệu mặt tiếp xúc, không phụ thuộc góc nghiêng.</span><span class="en dong">Measure the coefficient of sliding friction between the block and the slope; see that μ depends on the surfaces, not on the angle.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bật hiện lực. Tăng dần góc nghiêng từ 10° đến khi khối gỗ bắt đầu trượt. Ghi góc đó.</span><span class="en dong">Show the forces. Raise the angle from 10° until the block starts to slide. Write that angle down.</span></li>
+          <li><span class="vi">Chọn một góc lớn hơn, đo 3 lần thời gian t trượt hết quãng đường s. Mô phỏng tính a = 2s/t² và μ = tanα − a/(g cosα).</span><span class="en dong">Pick a larger angle and time the block over the distance s three times. The simulation works out a = 2s/t² and μ = tan α − a/(g cos α).</span></li>
+          <li><span class="vi">Đổi góc nghiêng, đo tiếp. Đổi mặt tiếp xúc, so sánh μ.</span><span class="en dong">Change the angle and measure again. Change the surface and compare μ.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Viết định luật II Newton cho khối gỗ theo phương mặt nghiêng để suy ra công thức tính μ.</span><span class="en dong">Write Newton's second law along the slope to derive the formula for μ.</span></li>
+          <li><span class="vi">Khi góc nghiêng tăng, lực ma sát trượt tăng hay giảm? Vì sao?</span><span class="en dong">When the slope gets steeper, does the sliding friction force increase or decrease? Why?</span></li>
+          <li><span class="vi">Góc nghiêng nhỏ nhất làm khối gỗ trượt cho biết điều gì về hệ số ma sát?</span><span class="en dong">What does the smallest angle at which the block slides tell you about the coefficient of friction?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. a = g(sinα − μcosα), g = 9,78 m/s²; lấy hệ số ma sát nghỉ cực đại bằng hệ số ma sát trượt cho đơn giản. Thời gian đo có sai số ngẫu nhiên khoảng 0,003 s. Vectơ lực vẽ theo tỉ lệ cho vật 1 kg.</span><span class="en dong">Simulation written for Góc Lý - Tin. a = g(sin α − μ cos α), g = 9.78 m/s²; for simplicity the limiting static coefficient equals the sliding one. Timings carry a random error of about 0.003 s. Force arrows are drawn to scale for a 1 kg block.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-ma-sat.js?v=1"></script>
+</body>
+</html>

@@ -65,3 +65,105 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. v = v₀ + at; d = v₀t + at²/2; the positive direction is to the right."),
     js=["loi/co-hoc-10.js?v=1", "vl10-bien-doi-deu.js?v=1"],
 ))
+DS.append(dict(
+    tep="vl10-newton-2", lop="10",
+    ten=("Định luật II Newton", "Newton's second law"),
+    mo_ta="Mô phỏng thí nghiệm kiểm chứng định luật II Newton: xe trên máng đệm khí được quả nặng kéo qua ròng rọc, đo gia tốc bằng cổng quang; vẽ đồ thị a theo F và a theo 1/m (Vật lí 10, Bài 15 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 15: Định luật 2 Newton (Kết nối tri thức)", "Physics 10 – Lesson 15: Newton's second law"),
+    hinh=[dict(id="cv", w=640, h=330, aria="Xe trên máng đệm khí, ròng rọc, quả nặng treo, cổng quang"),
+          dict(id="dt", w=640, h=280, aria="Đồ thị gia tốc theo lực kéo hoặc theo nghịch đảo khối lượng", tieu=("Đồ thị gia tốc", "Acceleration graph"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        dongHo(chu=("Đồng hồ đo thời gian từ lúc thả xe đến khi xe chắn cổng quang.", "The timer runs from release until the cart blocks the light gate.")),
+        truot("M", "Khối lượng xe (kể cả gia trọng)", "Mass of cart (with added masses)", "M", 0.20, 0.50, 0.05, 0.30, "0,30 kg"),
+        truot("m", "Khối lượng quả nặng treo", "Hanging mass", "m", 0.010, 0.050, 0.010, 0.020, "20 g"),
+        truot("s", "Quãng đường tới cổng quang", "Distance to the light gate", "s", 0.30, 0.70, 0.05, 0.50, "0,50 m"),
+        hangNut(nut("tha", "Thả xe", "Release"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        '''        <div class="dk-dong"><label for="truc">''' + hai("Trục hoành đồ thị", "Graph x-axis") + '''</label></div>
+        <select id="truc">
+          <option value="F">a theo F (giữ M + m không đổi) · a against F (constant M + m)</option>
+          <option value="m">a theo 1/(M + m) (giữ F không đổi) · a against 1/(M + m) (constant F)</option>
+        </select>''',
+    ]),
+    bang=[hai("Lần", "Trial"), "M (kg)", "m (kg)", "F = mg (N)", "M + m (kg)", "t (s)", "a = 2s/t² (m/s²)", "F/(M + m)"],
+    phieu=dict(
+        muc_tieu=("Kiểm chứng gia tốc tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng của vật: a = F/m.",
+                  "Check that the acceleration is proportional to the resultant force and inversely proportional to the mass: a = F/m."),
+        buoc=[("Giữ tổng khối lượng không đổi: lần lượt đặt (M; m) = (0,35 kg; 10 g), (0,35; 20 g)… nghĩa là chuyển gia trọng 10 g từ xe sang móc treo. Mỗi cặp đo 2 lần. Chọn đồ thị a theo F.",
+               "Keep the total mass constant: set (M; m) = (0.35 kg; 10 g), (0.35; 20 g)… that is, move 10 g masses from the cart to the hanger. Time each pair twice. Choose the a against F graph."),
+              ("Giữ lực kéo không đổi (m = 20 g), tăng M từ 0,20 kg đến 0,50 kg. Chọn đồ thị a theo 1/(M + m).",
+               "Keep the pulling force constant (m = 20 g) and raise M from 0.20 kg to 0.50 kg. Choose the a against 1/(M + m) graph."),
+              ("Tính gia tốc từ a = 2s/t² (xe bắt đầu từ nghỉ), so sánh với F/(M + m).",
+               "Work out the acceleration from a = 2s/t² (the cart starts from rest) and compare it with F/(M + m).")],
+        cau_hoi=[("Vì sao khi chuyển gia trọng từ xe sang móc treo thì khối lượng của hệ không đổi nhưng lực kéo thay đổi?", "Why does moving a mass from the cart to the hanger change the pulling force but not the mass of the system?"),
+                 ("Đồ thị a theo F là đường gì? Hệ số góc của nó bằng đại lượng nào?", "What shape is the a against F graph? What does its gradient equal?"),
+                 ("Nếu máng còn ma sát nhỏ, đường thẳng a theo F sẽ thay đổi thế nào?", "If the track had a little friction, how would the a against F line change?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua ma sát, khối lượng dây và ròng rọc: a = mg/(M + m), g = 9,78 m/s². Thời gian đo có sai số ngẫu nhiên khoảng 0,004 s. Hoạt hình chạy chậm lại cho dễ quan sát.",
+          "Simulation written for Góc Lý - Tin. Friction and the mass of the string and pulley are ignored: a = mg/(M + m), g = 9.78 m/s². Timings carry a random error of about 0.004 s. The animation is slowed down so it is easy to watch."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-newton-2.js?v=1"],
+))
+DS.append(dict(
+    tep="vl10-ma-sat", lop="10",
+    ten=("Đo hệ số ma sát trượt trên mặt phẳng nghiêng", "Measuring the coefficient of sliding friction on a slope"),
+    mo_ta="Mô phỏng đo hệ số ma sát trượt: khối gỗ trượt trên mặt phẳng nghiêng, đo quãng đường và thời gian bằng cổng quang, tính μ = tanα − 2s/(g t² cosα); hiện các lực P, N, Fms (Vật lí 10, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 18: Lực ma sát (Kết nối tri thức)", "Physics 10 – Lesson 18: Friction"),
+    hinh=[dict(id="cv", w=640, h=330, aria="Khối gỗ trên mặt phẳng nghiêng có thước, cổng quang và các vectơ lực")],
+    dieu_khien="\n".join([
+        dongHo(chu=("Đồng hồ đo thời gian từ lúc thả khối gỗ đến khi chắn cổng quang.", "The timer runs from release until the block blocks the light gate.")),
+        '''        <div class="dk-dong"><label for="mat">''' + hai("Mặt tiếp xúc", "Surface") + '''</label></div>
+        <select id="mat">
+          <option value="go">Gỗ trên gỗ · wood on wood</option>
+          <option value="nhom">Gỗ trên nhôm · wood on aluminium</option>
+          <option value="nhua">Gỗ trên nhựa · wood on plastic</option>
+        </select>''',
+        truot("goc", "Góc nghiêng", "Slope angle", "α", 10, 40, 1, 25, "25°"),
+        truot("s", "Quãng đường tới cổng quang", "Distance to the light gate", "s", 0.30, 0.80, 0.05, 0.60, "0,60 m"),
+        chon("luc", "Hiện các lực tác dụng lên khối gỗ", "Show the forces on the block"),
+        hangNut(nut("tha", "Thả khối gỗ", "Release"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Mặt", "Surface"), "α", "s (m)", "t (s)", "a = 2s/t² (m/s²)", "μ"],
+    phieu=dict(
+        muc_tieu=("Đo hệ số ma sát trượt giữa khối gỗ và mặt phẳng nghiêng; nhận ra μ phụ thuộc vật liệu mặt tiếp xúc, không phụ thuộc góc nghiêng.",
+                  "Measure the coefficient of sliding friction between the block and the slope; see that μ depends on the surfaces, not on the angle."),
+        buoc=[("Bật hiện lực. Tăng dần góc nghiêng từ 10° đến khi khối gỗ bắt đầu trượt. Ghi góc đó.",
+               "Show the forces. Raise the angle from 10° until the block starts to slide. Write that angle down."),
+              ("Chọn một góc lớn hơn, đo 3 lần thời gian t trượt hết quãng đường s. Mô phỏng tính a = 2s/t² và μ = tanα − a/(g cosα).",
+               "Pick a larger angle and time the block over the distance s three times. The simulation works out a = 2s/t² and μ = tan α − a/(g cos α)."),
+              ("Đổi góc nghiêng, đo tiếp. Đổi mặt tiếp xúc, so sánh μ.", "Change the angle and measure again. Change the surface and compare μ.")],
+        cau_hoi=[("Viết định luật II Newton cho khối gỗ theo phương mặt nghiêng để suy ra công thức tính μ.", "Write Newton's second law along the slope to derive the formula for μ."),
+                 ("Khi góc nghiêng tăng, lực ma sát trượt tăng hay giảm? Vì sao?", "When the slope gets steeper, does the sliding friction force increase or decrease? Why?"),
+                 ("Góc nghiêng nhỏ nhất làm khối gỗ trượt cho biết điều gì về hệ số ma sát?", "What does the smallest angle at which the block slides tell you about the coefficient of friction?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. a = g(sinα − μcosα), g = 9,78 m/s²; lấy hệ số ma sát nghỉ cực đại bằng hệ số ma sát trượt cho đơn giản. Thời gian đo có sai số ngẫu nhiên khoảng 0,003 s. Vectơ lực vẽ theo tỉ lệ cho vật 1 kg.",
+          "Simulation written for Góc Lý - Tin. a = g(sin α − μ cos α), g = 9.78 m/s²; for simplicity the limiting static coefficient equals the sliding one. Timings carry a random error of about 0.003 s. Force arrows are drawn to scale for a 1 kg block."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-ma-sat.js?v=1"],
+))
+DS.append(dict(
+    tep="vl10-hooke", lop="10",
+    ten=("Định luật Hooke", "Hooke's law"),
+    mo_ta="Mô phỏng thí nghiệm định luật Hooke: treo quả nặng 50 g vào lò xo, đọc chiều dài trên thước, vẽ đồ thị lực đàn hồi theo độ dãn và tìm độ cứng k (Vật lí 10, Bài 33 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 33: Biến dạng của vật rắn (Kết nối tri thức)", "Physics 10 – Lesson 33: Deformation of solids"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Lò xo treo trên giá, thước đo chiều dài và các quả nặng 50 g"),
+          dict(id="dt", w=640, h=280, aria="Đồ thị lực đàn hồi theo độ dãn của lò xo", tieu=("Lực đàn hồi theo độ dãn", "Elastic force against extension"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="lo-xo">''' + hai("Chọn lò xo", "Spring") + '''</label></div>
+        <select id="lo-xo">
+          <option value="25">Lò xo 1 · spring 1</option>
+          <option value="50">Lò xo 2 · spring 2</option>
+        </select>''',
+        '        <p class="ket-qua" id="so-qua">0 × 50 g = 0 g</p>',
+        hangNut(nut("them", "Treo thêm 1 quả", "Add a mass"), nut("bot", "Bỏ bớt 1 quả", "Remove a mass", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Lò xo", "Spring"), "m (kg)", "F = mg (N)", "l (cm)", "Δl = l − l₀ (cm)"],
+    phieu=dict(
+        muc_tieu=("Kiểm chứng lực đàn hồi tỉ lệ với độ dãn của lò xo, F = k·Δl, và xác định độ cứng k.",
+                  "Check that the elastic force is proportional to the extension of the spring, F = k·Δl, and find the spring constant k."),
+        buoc=[("Chưa treo quả nặng, đọc chiều dài tự nhiên l₀ ngang kim đỏ (10,0 cm).", "With no mass on, read the natural length l₀ level with the red pointer (10.0 cm)."),
+              ("Treo lần lượt 1 đến 6 quả nặng 50 g. Đợi lò xo đứng yên rồi bấm Ghi số đo.", "Hang 1 to 6 masses of 50 g one at a time. Wait until the spring is still, then press Record reading."),
+              ("Làm lại với lò xo 2. So sánh hai đường thẳng trên đồ thị.", "Repeat with spring 2. Compare the two lines on the graph.")],
+        cau_hoi=[("Khi vật cân bằng, lực đàn hồi của lò xo bằng bao nhiêu? Vì sao?", "When the mass hangs at rest, how big is the elastic force? Why?"),
+                 ("Đồ thị F theo Δl có dạng gì? Hệ số góc cho biết điều gì?", "What shape is the graph of F against Δl? What does its gradient tell you?"),
+                 ("Lò xo nào cứng hơn? Căn cứ vào đâu?", "Which spring is stiffer? How can you tell?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. F = k·Δl, g = 9,78 m/s²; lò xo nhẹ, chưa vượt giới hạn đàn hồi. Đọc thước có sai số ngẫu nhiên khoảng 0,4 mm.",
+          "Simulation written for Góc Lý - Tin. F = k·Δl, g = 9.78 m/s²; the spring is light and stays within its elastic limit. Readings carry a random error of about 0.4 mm."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-hooke.js?v=1"],
+))

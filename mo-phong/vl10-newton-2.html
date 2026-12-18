@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Định luật II Newton | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thí nghiệm kiểm chứng định luật II Newton: xe trên máng đệm khí được quả nặng kéo qua ròng rọc, đo gia tốc bằng cổng quang; vẽ đồ thị a theo F và a theo 1/m (Vật lí 10, Bài 15 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Định luật II Newton</span><span class="en">Newton's second law</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 15: Định luật 2 Newton (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 15: Newton's second law</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="330" aria-label="Xe trên máng đệm khí, ròng rọc, quả nặng treo, cổng quang"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị gia tốc</span><span class="en">Acceleration graph</span></h2>
+        <canvas id="dt" width="640" height="280" aria-label="Đồ thị gia tốc theo lực kéo hoặc theo nghịch đảo khối lượng"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <p class="ghi-chu"><span class="vi">Đồng hồ đo thời gian từ lúc thả xe đến khi xe chắn cổng quang.</span><span class="en dong">The timer runs from release until the cart blocks the light gate.</span></p>
+        <div class="dk-dong">
+          <label for="M"><span><span class="vi">Khối lượng xe (kể cả gia trọng)</span><span class="en">Mass of cart (with added masses)</span>, M</span><output id="M-ra">0,30 kg</output></label>
+          <input type="range" id="M" min="0.2" max="0.5" step="0.05" value="0.3">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng quả nặng treo</span><span class="en">Hanging mass</span>, m</span><output id="m-ra">20 g</output></label>
+          <input type="range" id="m" min="0.01" max="0.05" step="0.01" value="0.02">
+        </div>
+        <div class="dk-dong">
+          <label for="s"><span><span class="vi">Quãng đường tới cổng quang</span><span class="en">Distance to the light gate</span>, s</span><output id="s-ra">0,50 m</output></label>
+          <input type="range" id="s" min="0.3" max="0.7" step="0.05" value="0.5">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả xe</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="dk-dong"><label for="truc"><span class="vi">Trục hoành đồ thị</span><span class="en">Graph x-axis</span></label></div>
+        <select id="truc">
+          <option value="F">a theo F (giữ M + m không đổi) · a against F (constant M + m)</option>
+          <option value="m">a theo 1/(M + m) (giữ F không đổi) · a against 1/(M + m) (constant F)</option>
+        </select>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>M (kg)</th><th>m (kg)</th><th>F = mg (N)</th><th>M + m (kg)</th><th>t (s)</th><th>a = 2s/t² (m/s²)</th><th>F/(M + m)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm chứng gia tốc tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng của vật: a = F/m.</span><span class="en dong">Check that the acceleration is proportional to the resultant force and inversely proportional to the mass: a = F/m.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Giữ tổng khối lượng không đổi: lần lượt đặt (M; m) = (0,35 kg; 10 g), (0,35; 20 g)… nghĩa là chuyển gia trọng 10 g từ xe sang móc treo. Mỗi cặp đo 2 lần. Chọn đồ thị a theo F.</span><span class="en dong">Keep the total mass constant: set (M; m) = (0.35 kg; 10 g), (0.35; 20 g)… that is, move 10 g masses from the cart to the hanger. Time each pair twice. Choose the a against F graph.</span></li>
+          <li><span class="vi">Giữ lực kéo không đổi (m = 20 g), tăng M từ 0,20 kg đến 0,50 kg. Chọn đồ thị a theo 1/(M + m).</span><span class="en dong">Keep the pulling force constant (m = 20 g) and raise M from 0.20 kg to 0.50 kg. Choose the a against 1/(M + m) graph.</span></li>
+          <li><span class="vi">Tính gia tốc từ a = 2s/t² (xe bắt đầu từ nghỉ), so sánh với F/(M + m).</span><span class="en dong">Work out the acceleration from a = 2s/t² (the cart starts from rest) and compare it with F/(M + m).</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao khi chuyển gia trọng từ xe sang móc treo thì khối lượng của hệ không đổi nhưng lực kéo thay đổi?</span><span class="en dong">Why does moving a mass from the cart to the hanger change the pulling force but not the mass of the system?</span></li>
+          <li><span class="vi">Đồ thị a theo F là đường gì? Hệ số góc của nó bằng đại lượng nào?</span><span class="en dong">What shape is the a against F graph? What does its gradient equal?</span></li>
+          <li><span class="vi">Nếu máng còn ma sát nhỏ, đường thẳng a theo F sẽ thay đổi thế nào?</span><span class="en dong">If the track had a little friction, how would the a against F line change?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua ma sát, khối lượng dây và ròng rọc: a = mg/(M + m), g = 9,78 m/s². Thời gian đo có sai số ngẫu nhiên khoảng 0,004 s. Hoạt hình chạy chậm lại cho dễ quan sát.</span><span class="en dong">Simulation written for Góc Lý - Tin. Friction and the mass of the string and pulley are ignored: a = mg/(M + m), g = 9.78 m/s². Timings carry a random error of about 0.004 s. The animation is slowed down so it is easy to watch.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-newton-2.js?v=1"></script>
+</body>
+</html>
