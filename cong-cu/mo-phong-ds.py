@@ -1142,3 +1142,31 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Plane electromagnetic wave in a vacuum: E = E₀cos(ωt − kx), B = B₀cos(ωt − kx), B₀ = E₀/c, c = 3.00·10⁸ m/s, λ = c/f. The picture always shows two wavelengths, whatever the wave, and runs far slower than real."),
     js=["vl12-song-dien-tu.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-dinh-luat-1", lop="12",
+    ten=("Nội năng – định luật I của nhiệt động lực học", "Internal energy and the first law of thermodynamics"),
+    mo_ta="Mô phỏng 1 mol khí đơn nguyên tử trong xi lanh nhận hoặc truyền nhiệt Q (ngọn lửa hoặc nước đá) và nhận hoặc thực hiện công A (đẩy hoặc kéo pít-tông): tính độ biến thiên nội năng ΔU = A + Q theo quy ước dấu của SGK, nhiệt độ cuối của khí; đồ thị ΔU theo Q (Vật lí 12, Bài 2 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 2: Nội năng. Định luật I của nhiệt động lực học (Kết nối tri thức)", "Physics 12 – Lesson 2: Internal energy; the first law of thermodynamics"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Xi lanh chứa khí, pít-tông bên phải có mũi tên công A, bên dưới là ngọn lửa hoặc nước đá với mũi tên nhiệt Q, bên cạnh là nhiệt kế"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị độ biến thiên nội năng ΔU theo nhiệt lượng Q với công A đang chọn", tieu=("Độ biến thiên nội năng theo nhiệt lượng", "Change in internal energy against heat"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("q", "Nhiệt lượng khí nhận", "Heat received by the gas", "Q", -800, 800, 50, 600, "600 J"),
+        truot("a", "Công khí nhận", "Work done on the gas", "A", -800, 800, 50, -200, "−200 J"),
+        soLieu(),
+        hangNut(nut("lam", "Thực hiện quá trình", "Run the process"), nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "Q (J)", "A (J)", "ΔU (J)", "T₁ (K)", "T₂ (K)"],
+    phieu=dict(
+        muc_tieu=("Hiểu nội năng và hai cách làm thay đổi nội năng (truyền nhiệt, thực hiện công); vận dụng định luật I ΔU = A + Q với quy ước: hệ nhận thì dương, hệ truyền đi thì âm.",
+                  "Understand internal energy and the two ways to change it (heating and doing work); apply the first law ΔU = A + Q with the sign rule: positive when the system receives energy, negative when it gives energy out."),
+        buoc=[("Đặt A = 0, tăng Q từ 0 lên 800 J. Bấm Thực hiện quá trình. ΔU và nhiệt độ khí thay đổi thế nào?", "Set A = 0 and raise Q from 0 to 800 J. Press Run the process. How do ΔU and the gas temperature change?"),
+              ("Đặt Q = 0, cho A = 400 J (nén khí) rồi A = −400 J (khí đẩy pít-tông ra). So sánh ΔU.", "Set Q = 0 and make A = 400 J (compressing the gas), then A = −400 J (the gas pushes the piston out). Compare ΔU."),
+              ("Tìm một cặp Q, A khác 0 sao cho nội năng không đổi. Ghi vào bảng.", "Find a pair of non-zero Q and A that leaves the internal energy unchanged. Record it in the table.")],
+        cau_hoi=[("Người ta truyền cho khí trong xi lanh 600 J nhiệt, khí nở ra thực hiện công 200 J đẩy pít-tông. Tính độ biến thiên nội năng.", "600 J of heat is given to the gas in a cylinder and the gas expands, doing 200 J of work on the piston. Work out the change in internal energy."),
+                 ("Trong quá trình nào ΔU = A? Trong quá trình nào ΔU = Q?", "In which process is ΔU = A? In which is ΔU = Q?"),
+                 ("Vì sao xoa hai bàn tay vào nhau thì tay nóng lên? Đó là cách nào làm thay đổi nội năng?", "Why do your hands get warm when you rub them together? Which way of changing internal energy is that?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. 1 mol khí lí tưởng đơn nguyên tử, nhiệt độ đầu 300 K: ΔU = A + Q (SGK Kết nối tri thức; hệ nhận thì dương), ΔU = (3/2)nRΔT, R = 8,31 J/(mol·K). Vị trí pít-tông chỉ minh hoạ chiều của công.",
+          "Simulation written for Góc Lý - Tin. 1 mol of monatomic ideal gas, starting at 300 K: ΔU = A + Q (Kết nối tri thức textbook; positive when the system receives energy), ΔU = (3/2)nRΔT, R = 8.31 J/(mol·K). The piston's position only shows the direction of the work."),
+    js=["vl12-dinh-luat-1.js?v=1"],
+))

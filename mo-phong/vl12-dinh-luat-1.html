@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Nội năng – định luật I của nhiệt động lực học | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 1 mol khí đơn nguyên tử trong xi lanh nhận hoặc truyền nhiệt Q (ngọn lửa hoặc nước đá) và nhận hoặc thực hiện công A (đẩy hoặc kéo pít-tông): tính độ biến thiên nội năng ΔU = A + Q theo quy ước dấu của SGK, nhiệt độ cuối của khí; đồ thị ΔU theo Q (Vật lí 12, Bài 2 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Nội năng – định luật I của nhiệt động lực học</span><span class="en">Internal energy and the first law of thermodynamics</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 2: Nội năng. Định luật I của nhiệt động lực học (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 2: Internal energy; the first law of thermodynamics</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Xi lanh chứa khí, pít-tông bên phải có mũi tên công A, bên dưới là ngọn lửa hoặc nước đá với mũi tên nhiệt Q, bên cạnh là nhiệt kế"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Độ biến thiên nội năng theo nhiệt lượng</span><span class="en">Change in internal energy against heat</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị độ biến thiên nội năng ΔU theo nhiệt lượng Q với công A đang chọn"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="q"><span><span class="vi">Nhiệt lượng khí nhận</span><span class="en">Heat received by the gas</span>, Q</span><output id="q-ra">600 J</output></label>
+          <input type="range" id="q" min="-800" max="800" step="50" value="600">
+        </div>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Công khí nhận</span><span class="en">Work done on the gas</span>, A</span><output id="a-ra">−200 J</output></label>
+          <input type="range" id="a" min="-800" max="800" step="50" value="-200">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="lam"><span class="vi">Thực hiện quá trình</span><span class="en">Run the process</span></button>
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>Q (J)</th><th>A (J)</th><th>ΔU (J)</th><th>T₁ (K)</th><th>T₂ (K)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Hiểu nội năng và hai cách làm thay đổi nội năng (truyền nhiệt, thực hiện công); vận dụng định luật I ΔU = A + Q với quy ước: hệ nhận thì dương, hệ truyền đi thì âm.</span><span class="en dong">Understand internal energy and the two ways to change it (heating and doing work); apply the first law ΔU = A + Q with the sign rule: positive when the system receives energy, negative when it gives energy out.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt A = 0, tăng Q từ 0 lên 800 J. Bấm Thực hiện quá trình. ΔU và nhiệt độ khí thay đổi thế nào?</span><span class="en dong">Set A = 0 and raise Q from 0 to 800 J. Press Run the process. How do ΔU and the gas temperature change?</span></li>
+          <li><span class="vi">Đặt Q = 0, cho A = 400 J (nén khí) rồi A = −400 J (khí đẩy pít-tông ra). So sánh ΔU.</span><span class="en dong">Set Q = 0 and make A = 400 J (compressing the gas), then A = −400 J (the gas pushes the piston out). Compare ΔU.</span></li>
+          <li><span class="vi">Tìm một cặp Q, A khác 0 sao cho nội năng không đổi. Ghi vào bảng.</span><span class="en dong">Find a pair of non-zero Q and A that leaves the internal energy unchanged. Record it in the table.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Người ta truyền cho khí trong xi lanh 600 J nhiệt, khí nở ra thực hiện công 200 J đẩy pít-tông. Tính độ biến thiên nội năng.</span><span class="en dong">600 J of heat is given to the gas in a cylinder and the gas expands, doing 200 J of work on the piston. Work out the change in internal energy.</span></li>
+          <li><span class="vi">Trong quá trình nào ΔU = A? Trong quá trình nào ΔU = Q?</span><span class="en dong">In which process is ΔU = A? In which is ΔU = Q?</span></li>
+          <li><span class="vi">Vì sao xoa hai bàn tay vào nhau thì tay nóng lên? Đó là cách nào làm thay đổi nội năng?</span><span class="en dong">Why do your hands get warm when you rub them together? Which way of changing internal energy is that?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. 1 mol khí lí tưởng đơn nguyên tử, nhiệt độ đầu 300 K: ΔU = A + Q (SGK Kết nối tri thức; hệ nhận thì dương), ΔU = (3/2)nRΔT, R = 8,31 J/(mol·K). Vị trí pít-tông chỉ minh hoạ chiều của công.</span><span class="en dong">Simulation written for Góc Lý - Tin. 1 mol of monatomic ideal gas, starting at 300 K: ΔU = A + Q (Kết nối tri thức textbook; positive when the system receives energy), ΔU = (3/2)nRΔT, R = 8.31 J/(mol·K). The piston's position only shows the direction of the work.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-dinh-luat-1.js?v=1"></script>
+</body>
+</html>
