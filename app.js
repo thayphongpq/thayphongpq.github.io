@@ -114,6 +114,7 @@
     { ten: "Giao thoa sóng trên mặt nước", lop: "11", bai: "Bài 12", tep: "vl11-giao-thoa.html", anh: "giao-thoa.svg" },
     { ten: "Sóng dừng trên dây", lop: "11", bai: "Bài 13", tep: "vl11-song-dung.html", anh: "song-dung.svg" },
     { ten: "Định luật Coulomb", lop: "11", bai: "Bài 16", tep: "vl11-coulomb.html", anh: "coulomb.svg" },
+    { ten: "Điện trở – định luật Ohm", lop: "11", bai: "Bài 23", tep: "vl11-dinh-luat-ohm.html", anh: "dinh-luat-ohm.svg" },
     { ten: "Đo suất điện động và điện trở trong của pin", lop: "11", bai: "Bài 26", tep: "vl11-nguon-dien.html", anh: "nguon-dien.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
   ];

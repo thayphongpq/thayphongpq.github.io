@@ -547,3 +547,34 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. F = k|q₁q₂|/(εr²), k = 9 × 10⁹ N m²/C²; relative permittivity: kerosene 2.1, pure water 81. The spheres are treated as point charges. Arrow length shows whether the force is large or small, not to scale."),
     js=["vl11-coulomb.js?v=3"],
 ))
+DS.append(dict(
+    tep="vl11-dinh-luat-ohm", lop="11",
+    ten=("Điện trở – định luật Ohm", "Resistance and Ohm's law"),
+    mo_ta="Mô phỏng đo hiệu điện thế và cường độ dòng điện qua điện trở và đèn sợi đốt, vẽ đặc tuyến vôn – ampe; điện trở có I tỉ lệ với U, đèn sợi đốt có điện trở tăng khi nóng lên (Vật lí 11, Bài 23 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 23: Điện trở. Định luật Ôm (Kết nối tri thức)", "Physics 11 – Lesson 23: Resistance and Ohm's law"),
+    hinh=[dict(id="cv", w=640, h=320, aria="Sơ đồ mạch: bộ nguồn điều chỉnh được, ampe kế, điện trở hoặc đèn sợi đốt, vôn kế mắc song song; hai đồng hồ số"),
+          dict(id="dt", w=640, h=280, aria="Đặc tuyến vôn – ampe của các linh kiện", tieu=("Đặc tuyến vôn – ampe I(U)", "Current–voltage graph I(U)"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="lk">''' + hai("Linh kiện", "Component") + '''</label></div>
+        <select id="lk">
+          <option>Điện trở R1 · resistor R1</option>
+          <option>Điện trở R2 · resistor R2</option>
+          <option>Đèn sợi đốt 6 V – 3 W · filament lamp 6 V 3 W</option>
+        </select>''',
+        truot("U", "Hiệu điện thế của nguồn", "Supply voltage", "U", 0, 12, 0.5, 3, "3,0 V"),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Linh kiện", "Component"), "U (V)", "I (A)", "R = U/I (Ω)"],
+    phieu=dict(
+        muc_tieu=("Vẽ đặc tuyến vôn – ampe; nhận ra với vật dẫn kim loại ở nhiệt độ không đổi I tỉ lệ thuận với U (định luật Ohm), còn điện trở dây tóc đèn tăng theo nhiệt độ.",
+                  "Plot current–voltage graphs; see that for a metal conductor at constant temperature I is proportional to U (Ohm's law), while a lamp filament's resistance rises with temperature."),
+        buoc=[("Chọn R1. Đặt U = 0, 2, 4, 6, 8, 10, 12 V, mỗi lần ghi số đo. Tính R = U/I.", "Choose R1. Set U = 0, 2, 4, 6, 8, 10 and 12 V and record each time. Work out R = U/I."),
+              ("Làm lại với R2. So sánh độ dốc hai đường thẳng.", "Repeat with R2. Compare the slopes of the two lines."),
+              ("Làm lại với đèn sợi đốt. Đồ thị có còn là đường thẳng không? Theo dõi U/I.", "Repeat with the filament lamp. Is the graph still a straight line? Watch U/I.")],
+        cau_hoi=[("Độ dốc của đường I(U) cho biết điều gì về điện trở?", "What does the slope of the I–U line tell you about the resistance?"),
+                 ("Vì sao điện trở của đèn tăng khi hiệu điện thế tăng?", "Why does the lamp's resistance increase as the voltage increases?"),
+                 ("Dây tóc đèn có tuân theo định luật Ohm không? Vì sao?", "Does the lamp filament obey Ohm's law? Why?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. R1 = 20 Ω, R2 = 40 Ω không đổi; đèn 6 V – 3 W lấy gần đúng I = 0,5·(U/6)^0,6 A, sáng đúng định mức ở 6 V. Dụng cụ đo lí tưởng, số đo có sai số ngẫu nhiên nhỏ.",
+          "Simulation written for Góc Lý - Tin. R1 = 20 Ω and R2 = 40 Ω are constant; the 6 V 3 W lamp is approximated by I = 0.5 (U/6)^0.6 A, at its rated brightness at 6 V. Meters are ideal; readings carry a small random error."),
+    js=["vl11-dinh-luat-ohm.js?v=1"],
+))

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Điện trở – định luật Ohm | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đo hiệu điện thế và cường độ dòng điện qua điện trở và đèn sợi đốt, vẽ đặc tuyến vôn – ampe; điện trở có I tỉ lệ với U, đèn sợi đốt có điện trở tăng khi nóng lên (Vật lí 11, Bài 23 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Điện trở – định luật Ohm</span><span class="en">Resistance and Ohm's law</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 23: Điện trở. Định luật Ôm (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 23: Resistance and Ohm's law</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="320" aria-label="Sơ đồ mạch: bộ nguồn điều chỉnh được, ampe kế, điện trở hoặc đèn sợi đốt, vôn kế mắc song song; hai đồng hồ số"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đặc tuyến vôn – ampe I(U)</span><span class="en">Current–voltage graph I(U)</span></h2>
+        <canvas id="dt" width="640" height="280" aria-label="Đặc tuyến vôn – ampe của các linh kiện"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="lk"><span class="vi">Linh kiện</span><span class="en">Component</span></label></div>
+        <select id="lk">
+          <option>Điện trở R1 · resistor R1</option>
+          <option>Điện trở R2 · resistor R2</option>
+          <option>Đèn sợi đốt 6 V – 3 W · filament lamp 6 V 3 W</option>
+        </select>
+        <div class="dk-dong">
+          <label for="U"><span><span class="vi">Hiệu điện thế của nguồn</span><span class="en">Supply voltage</span>, U</span><output id="U-ra">3,0 V</output></label>
+          <input type="range" id="U" min="0" max="12" step="0.5" value="3">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Linh kiện</span><span class="en">Component</span></th><th>U (V)</th><th>I (A)</th><th>R = U/I (Ω)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Vẽ đặc tuyến vôn – ampe; nhận ra với vật dẫn kim loại ở nhiệt độ không đổi I tỉ lệ thuận với U (định luật Ohm), còn điện trở dây tóc đèn tăng theo nhiệt độ.</span><span class="en dong">Plot current–voltage graphs; see that for a metal conductor at constant temperature I is proportional to U (Ohm's law), while a lamp filament's resistance rises with temperature.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn R1. Đặt U = 0, 2, 4, 6, 8, 10, 12 V, mỗi lần ghi số đo. Tính R = U/I.</span><span class="en dong">Choose R1. Set U = 0, 2, 4, 6, 8, 10 and 12 V and record each time. Work out R = U/I.</span></li>
+          <li><span class="vi">Làm lại với R2. So sánh độ dốc hai đường thẳng.</span><span class="en dong">Repeat with R2. Compare the slopes of the two lines.</span></li>
+          <li><span class="vi">Làm lại với đèn sợi đốt. Đồ thị có còn là đường thẳng không? Theo dõi U/I.</span><span class="en dong">Repeat with the filament lamp. Is the graph still a straight line? Watch U/I.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Độ dốc của đường I(U) cho biết điều gì về điện trở?</span><span class="en dong">What does the slope of the I–U line tell you about the resistance?</span></li>
+          <li><span class="vi">Vì sao điện trở của đèn tăng khi hiệu điện thế tăng?</span><span class="en dong">Why does the lamp's resistance increase as the voltage increases?</span></li>
+          <li><span class="vi">Dây tóc đèn có tuân theo định luật Ohm không? Vì sao?</span><span class="en dong">Does the lamp filament obey Ohm's law? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. R1 = 20 Ω, R2 = 40 Ω không đổi; đèn 6 V – 3 W lấy gần đúng I = 0,5·(U/6)^0,6 A, sáng đúng định mức ở 6 V. Dụng cụ đo lí tưởng, số đo có sai số ngẫu nhiên nhỏ.</span><span class="en dong">Simulation written for Góc Lý - Tin. R1 = 20 Ω and R2 = 40 Ω are constant; the 6 V 3 W lamp is approximated by I = 0.5 (U/6)^0.6 A, at its rated brightness at 6 V. Meters are ideal; readings carry a small random error.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-dinh-luat-ohm.js?v=1"></script>
+</body>
+</html>
