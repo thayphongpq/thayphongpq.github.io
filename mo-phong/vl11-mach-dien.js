@@ -8,7 +8,7 @@
   const DAY = [["Nichrome", "Nichrome", 1.1e-6], ["Constantan", "Constantan", 0.5e-6]];
   const cv = $("cv"), dt = $("dt"), du = [];
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, W, 260), pha = 0, dong = true;
-  const cam = BC.mayQuay(cv, { cx: 320, cy: 190, k: 8.6, yaw: 0.35, pitch: -0.35, f: 90 });
+  const cam = BC.mayQuay(cv, { cx: 320, cy: 200, k: 8.4, yaw: 0.3, pitch: -0.3, f: 220 });
   cam.tuXoay = false;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   function tinh() {

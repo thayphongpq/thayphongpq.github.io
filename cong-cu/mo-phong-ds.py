@@ -1547,5 +1547,5 @@ DS.append(dict(
                  ("Muốn dây R₂ có điện trở gấp đôi mà vẫn giữ chiều dài, phải đổi tiết diện thế nào?", "To double the resistance of wire R₂ without changing its length, how must the cross-section change?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Ampe kế và vôn kế coi là lí tưởng, dây nối có điện trở không đáng kể, điện trở không đổi theo nhiệt độ. Điện trở suất ở 20 °C: nichrome 1,1·10⁻⁶ Ω·m, constantan 0,5·10⁻⁶ Ω·m. Đồng hồ đọc đến 0,01 A và 0,01 V.",
           "Simulation written for Góc Lý - Tin. The ammeter and voltmeter are ideal, the connecting wires have negligible resistance and resistance does not change with temperature. Resistivity at 20 °C: nichrome 1.1×10⁻⁶ Ω·m, constantan 0.5×10⁻⁶ Ω·m. The meters read to 0.01 A and 0.01 V."),
-    js=["ba-chieu.js?v=1", "vl11-mach-dien.js?v=1"],
+    js=["ba-chieu.js?v=1", "vl11-mach-dien.js?v=2"],
 ))
