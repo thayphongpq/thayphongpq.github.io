@@ -58,15 +58,15 @@
   }
   function ketLuan(m) {
     const k = Math.round(m.x), du2 = Math.abs(m.x - k), dc = Math.abs(Math.abs(m.x - Math.floor(m.x)) - .5);
-    if (du2 < 0.08) return MP.t("cực đại bậc " + Math.abs(k), "maximum, order " + Math.abs(k));
-    if (dc < 0.08) return MP.t("cực tiểu", "minimum");
-    return MP.t("không phải cực đại, cực tiểu", "neither maximum nor minimum");
+    if (du2 < 0.08) return ["cực đại bậc " + Math.abs(k), "maximum, order " + Math.abs(k)];
+    if (dc < 0.08) return ["cực tiểu", "minimum"];
+    return ["không phải cực đại, cực tiểu", "neither a maximum nor a minimum"];
   }
   function soLieu() {
     const m = doM(), L = lam(), n = 2 * Math.floor(a() / L - 1e-9) + 1;
     $("so-lieu").innerHTML = "<div><small>λ = v/f</small><b>" + f(L, 2) + " cm</b></div><div><small>d₁</small><b>" + f(m.d1, 2) + " cm</b></div><div><small>d₂</small><b>" + f(m.d2, 2) + " cm</b></div>" +
       "<div><small>(d₂ − d₁)/λ</small><b>" + f(m.x, 2) + "</b></div><div><small>A<sub>M</sub>/A</small><b>" + f(m.A, 2) + "</b></div><div><small>" + MP.t("Số cực đại trên S₁S₂", "Maxima between S₁ and S₂") + "</small><b>" + n + "</b></div>";
-    $("ket-luan").textContent = MP.t("Điểm M: ", "Point M: ") + ketLuan(m);
+    const kl = ketLuan(m); $("ket-luan").textContent = MP.t("Điểm M: " + kl[0], "Point M: " + kl[1]);
   }
   function vong(now) {
     const h = Math.min(0.05, (now - truoc) / 1000); truoc = now;
@@ -83,7 +83,7 @@
   cv.style.touchAction = "none"; cv.style.cursor = "crosshair";
   function ghi() {
     const m = doM();
-    du.push({ a: a(), f: tanSo(), L: lam(), d1: m.d1, d2: m.d2, x: m.x, kl: ketLuan(m) }); bang();
+    du.push({ a: a(), f: tanSo(), L: lam(), d1: m.d1, d2: m.d2, x: m.x }); bang();
   }
   function bang() {
     const b = $("bang"); b.textContent = "";

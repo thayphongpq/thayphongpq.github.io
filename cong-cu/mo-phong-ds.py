@@ -511,5 +511,5 @@ DS.append(dict(
                  ("Muốn có nhiều vân giao thoa hơn thì thay đổi f như thế nào?", "How should you change f to get more fringes?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Hai nguồn cùng pha, cùng biên độ; tốc độ truyền sóng trên mặt nước v = 30 cm/s, λ = v/f. Biên độ sóng giảm dần theo khoảng cách. Vân cực đại, cực tiểu vẽ theo đúng phương trình hypebol |d₂ − d₁| = hằng số. Hình chiếu chậm.",
           "Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down."),
-    js=["vl11-giao-thoa.js?v=1"],
+    js=["vl11-giao-thoa.js?v=2"],
 ))
