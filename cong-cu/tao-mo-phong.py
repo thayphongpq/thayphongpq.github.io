@@ -3,7 +3,7 @@ Chạy: python3 cong-cu/tao-mo-phong.py  — ghi lại mọi trang có trong DS 
 Phần chữ hai thứ tiếng viết dạng (vi, en). Phần vẽ và tính ở mo-phong/<tep>.js và mo-phong/loi/."""
 import html, os
 GOC = os.path.join(os.path.dirname(__file__), "..", "mo-phong")
-V_CHUNG = "5"   # đổi khi sửa chung.css / chung.js
+V_CHUNG = "6"   # đổi khi sửa chung.css / chung.js
 V_JS_CHUNG = "4"
 
 def hai(vi, en, dong=False):

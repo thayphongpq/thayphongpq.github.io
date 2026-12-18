@@ -29,7 +29,9 @@ button, input, select { font: inherit; }
 .khung { max-width: 1180px; margin: 0 auto; padding: 14px; }
 .bai-sgk { color: var(--mo); font-size: .92rem; margin: 0 0 10px; }
 .luoi { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr); gap: 14px; }
-@media (max-width: 820px) { .luoi { grid-template-columns: 1fr; } }
+@media (max-width: 820px) { .luoi { grid-template-columns: minmax(0, 1fr); } }
+.luoi > * { min-width: 0; }
+select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
 
 .hop { background: var(--trang); border: 1px solid var(--vien); border-radius: 12px; padding: 12px 14px; margin-bottom: 14px; }
 .hop h2 { font-size: 1.02rem; margin: 0 0 8px; }

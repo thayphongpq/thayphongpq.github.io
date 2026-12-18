@@ -39,7 +39,9 @@ for (const url of TRANG) {
     await page.goto(url);
     await expect(page.locator("body")).not.toBeEmpty();
     await page.waitForTimeout(600);
-    await info.attach("anh-dien-thoai", { body: await page.screenshot({ fullPage: true }), contentType: "image/png" });
+    let anh;
+    try { anh = await page.screenshot({ fullPage: true }); } catch (e) { anh = await page.screenshot(); } // trang quá dài thì chụp một màn hình
+    await info.attach("anh-dien-thoai", { body: anh, contentType: "image/png" });
     const kq = await choTranRong(page);
     expect(kq.cuonNgang, "trang tràn ngang: " + kq.tran.join(", ")).toBeLessThanOrEqual(2);
     expect(kq.tran, "phần tử tràn ra ngoài màn hình").toEqual([]);
