@@ -31,7 +31,7 @@
     c.beginPath(); c.moveTo(572, 30); c.lineTo(558, 22); c.lineTo(558, 38); c.fill();
     c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("Phương truyền sóng", "Direction of travel"), 410, 35);
     c.fillStyle = "#17283b"; c.textAlign = "left"; c.font = "600 13px 'Be Vietnam Pro', Arial";
-    c.fillText(D ? MP.t("Sóng dọc: phần tử dao động dọc phương truyền", "Longitudinal: particles move along the direction of travel") : MP.t("Sóng ngang: phần tử dao động vuông góc phương truyền", "Transverse: particles move at right angles to the direction of travel"), 20, 262, 600);
+    (D ? MP.t("Sóng dọc: phần tử dao động dọc phương truyền", "Longitudinal: particles move along the direction of travel") : MP.t("Sóng ngang: phần tử dao động vuông góc phương truyền", "Transverse: particles move at right angles to the direction of travel")).split(" / ").forEach(function (l, i, m) { c.fillText(l, 20, 272 - 16 * (m.length - 1 - i), 600); });
     // thước λ dưới hình (khi sóng đã lan đủ dài)
     if (V() * t > lam + 2 && lam < 58) {
       const x1 = X0 + 2 * PX, x2 = x1 + lam * PX, y = D ? 214 : 228;

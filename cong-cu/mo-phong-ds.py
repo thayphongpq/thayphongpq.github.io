@@ -707,5 +707,5 @@ DS.append(dict(
                  ("Sóng truyền năng lượng hay truyền vật chất? Dẫn chứng từ chuyển động của phần tử đỏ.", "Does a wave carry energy or matter? Use the red particle's motion as evidence.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Phần tử ở vị trí x dao động u = A sin(2πf(t − x/v)) khi sóng đã tới. Với sóng ngang, độ lệch vẽ phóng to 2 lần cho dễ nhìn; với sóng dọc, biên độ vẽ được giảm khi bước sóng ngắn để các phần tử không vượt qua nhau.",
           "Simulation written for Góc Lý - Tin. A particle at position x moves as u = A sin(2πf(t − x/v)) once the wave has reached it. For the transverse wave the displacement is drawn twice as large to be easy to see; for the longitudinal wave the drawn amplitude is reduced at short wavelengths so that particles do not pass each other."),
-    js=["vl11-song-co.js?v=1"],
+    js=["vl11-song-co.js?v=2"],
 ))
