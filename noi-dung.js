@@ -1151,7 +1151,8 @@ const HOC_TIENG_ANH = [
   { ten: "Harvard CS50", mon: "Tin học", moTa: "Khóa nhập môn Khoa học máy tính nổi tiếng của Đại học Harvard.", link: "https://cs50.harvard.edu/x/" },
   { ten: "W3Schools - Python", mon: "Tin học", moTa: "Học Python từng bước, có ví dụ chạy thử ngay.", link: "https://www.w3schools.com/python/" },
   { ten: "Khan Academy - Computing", mon: "Tin học", moTa: "Lập trình, thuật toán, Internet và khoa học dữ liệu.", link: "https://www.khanacademy.org/computing" },
-  { ten: "The Python Tutorial", mon: "Tin học", moTa: "Tài liệu hướng dẫn chính thức của Python.", link: "https://docs.python.org/3/tutorial/" }
+  { ten: "The Python Tutorial", mon: "Tin học", moTa: "Tài liệu hướng dẫn chính thức của Python.", link: "https://docs.python.org/3/tutorial/" },
+  { ten: "RoverKit - build a robot car (STEM)", mon: "Tin học", moTa: "Bàn lắp ráp 3D: lắp xe robot Arduino/ESP32 từng bước, nối dây, nạp code. Tiếng Anh, miễn phí, không cần đăng nhập; cần máy có WebGL. A free 3D, step-by-step guide to building and coding an Arduino robot car.", link: "https://roverkit.vercel.app/" }
 ];
 
 /* ---------- TỪ ĐIỂN THUẬT NGỮ VIỆT - ANH (trang "Học song ngữ") ----------
