@@ -465,3 +465,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What two things must we do to keep only the houses?", "Phải làm hai việc gì để chỉ giữ lại dãy nhà?", "Rotate the photo straight and crop it."]]}, "7": {"t": [["pixel", "/ˈpɪksl/", "điểm ảnh"], ["resolution", "/ˌrezəˈluːʃn/", "độ phân giải"]], "g": [["A megapixel is one million pixels.", "Một megapixel là một triệu điểm ảnh."]]}, "8": {"l": [["Find the toolbox and the menu bar on your screen.", "Tìm hộp công cụ và thanh menu trên màn hình."]]}, "9": {"q": [["A 3000-pixel-wide photo at 300 dpi prints how many inches wide?", "Ảnh rộng 3000 điểm ảnh, 300 dpi in rộng bao nhiêu inch?", "10 inches."]]}, "10": {"l": [["Zoom in until you can see single pixels.", "Phóng to đến khi thấy từng điểm ảnh."]]}, "11": {"l": [["Write T or F on your mini whiteboard.", "Viết T hoặc F lên bảng con."]], "m": "Với câu sai, cho HS sửa thành câu đúng bằng tiếng Anh."}, "12": {"t": [["crop", "/krɒp/", "cắt xén"], ["rotate", "/rəʊˈteɪt/", "xoay"]]}, "14": {"g": [["Save as xcf to keep editing later; export as jpg to share.", "Lưu xcf để sửa tiếp; xuất jpg để chia sẻ."]], "t": [["export", "/ɪkˈspɔːt/", "xuất tệp"]]}, "16": {"q": [["Is it honest to post an AI-edited photo without saying so?", "Đăng ảnh sửa bằng AI mà không nói ra có trung thực không?", "No. We should say that the photo was edited."]]}, "19": {"l": [["Bring a photo of your own for the next lesson.", "Mang một ảnh của em cho bài sau."]], "m": "Gọi HS đọc to công thức kích thước in bằng tiếng Anh: print size equals pixels divided by resolution."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

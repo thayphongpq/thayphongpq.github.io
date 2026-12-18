@@ -465,3 +465,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Is searching for a song updating or retrieving?", "Tìm một bài hát là cập nhật hay truy xuất?", "Retrieving."]]}, "7": {"l": [["Open the Data tab and insert a new row.", "Mở thẻ Data và chèn một hàng mới."]], "t": [["insert", "/ɪnˈsɜːt/", "chèn, thêm"]]}, "8": {"g": [["Always check the WHERE part before you run UPDATE or DELETE.", "Luôn kiểm tra phần WHERE trước khi chạy UPDATE hoặc DELETE."]], "t": [["update", "/ʌpˈdeɪt/", "cập nhật"]]}, "9": {"q": [["What does UPDATE without WHERE do?", "UPDATE không có WHERE thì làm gì?", "It changes every row (sửa tất cả các hàng)."]]}, "10": {"l": [["Click a column name to sort the table.", "Nháy tên cột để sắp xếp bảng."]], "t": [["filter", "/ˈfɪltə/", "lọc"]]}, "11": {"l": [["Show me with your fingers: one for true, two for false.", "Giơ một ngón nếu đúng, hai ngón nếu sai."]]}, "12": {"g": [["SELECT says which fields, FROM says which table, WHERE says which rows.", "SELECT chọn trường, FROM chọn bảng, WHERE chọn hàng."]], "t": [["query", "/ˈkwɪəri/", "truy vấn"]]}, "14": {"m": "Cho HS đoán kết quả trước khi chạy, rồi so sánh."}, "15": {"l": [["Write each query in your notebook first.", "Viết từng câu truy vấn vào vở trước."]]}, "16": {"q": [["Why must we never run a DELETE that AI writes for a search?", "Vì sao không chạy câu DELETE mà AI viết cho việc tìm kiếm?", "DELETE removes data; a search only needs SELECT."]]}, "19": {"l": [["Read the query aloud in English.", "Đọc to câu truy vấn bằng tiếng Anh."]], "m": "Mời HS đọc một câu SELECT thành câu tiếng Anh tự nhiên, ví dụ: Show the names of the composers, sorted by name."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

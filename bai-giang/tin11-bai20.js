@@ -456,3 +456,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Which table must exist before bannhac?", "Bảng nào phải có trước bảng bannhac?", "nhacsi, because bannhac refers to it."]]}, "7": {"l": [["Look at the table and find the foreign keys.", "Nhìn bảng và tìm các khoá ngoài."]], "t": [["reference", "/ˈrefrəns/", "tham chiếu"]]}, "8": {"l": [["Type an order and run the program.", "Gõ một thứ tự rồi chạy chương trình."]]}, "10": {"g": [["The foreign key field must have exactly the same type as the field it points to.", "Trường khoá ngoài phải cùng kiểu dữ liệu với trường mà nó tham chiếu."]], "t": [["data type", "/ˈdeɪtə taɪp/", "kiểu dữ liệu"]]}, "11": {"l": [["Stand up if you think it is true.", "Đứng lên nếu em cho là đúng."]], "m": "Với câu sai, mời HS nói lại câu đúng bằng tiếng Anh."}, "12": {"q": [["Why do we put UNIQUE on the pair tenBannhac and idNhacsi?", "Vì sao đặt UNIQUE cho cặp tenBannhac và idNhacsi?", "So one composer cannot have the same song twice (không nhập trùng)."]], "t": [["constraint", "/kənˈstreɪnt/", "ràng buộc"]]}, "13": {"q": [["Why can we delete composer 5 but not composer 2?", "Vì sao xoá được nhạc sĩ 5 mà không xoá được nhạc sĩ 2?", "Composer 5 has no songs; composer 2 still has songs in bannhac."]]}, "14": {"m": "Cho HS cố ý đặt idNhacsi kiểu VARCHAR để thấy lỗi, rồi đọc to thông báo lỗi tiếng Anh."}, "15": {"l": [["Work in pairs: one clicks, one checks.", "Làm theo cặp: một em thao tác, một em kiểm tra."]]}, "16": {"g": [["AI can explain an error, but you decide what to change.", "AI giải thích được lỗi, nhưng em là người quyết định sửa gì."]]}, "19": {"l": [["Save your database; we need it next lesson.", "Lưu CSDL lại; bài sau còn dùng."]], "m": "Gọi 2–3 HS nói một câu tiếng Anh về khoá ngoài."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

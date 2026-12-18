@@ -458,3 +458,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Can a song have a composer who is not in nhacsi?", "Một bài hát có thể có nhạc sĩ không có trong nhacsi không?", "No, the foreign key does not allow it."]]}, "7": {"l": [["Choose the composer from the list; do not type the number.", "Chọn nhạc sĩ trong danh sách; đừng gõ số."]], "t": [["drop-down list", "/ˈdrɒp daʊn lɪst/", "danh sách thả xuống"]]}, "8": {"l": [["Check each song with your partner.", "Kiểm tra từng bài hát với bạn bên cạnh."]]}, "9": {"q": [["Predict: will test a) work?", "Dự đoán: thử nghiệm a) có chạy được không?", "No, composer 9 does not exist (lỗi 1452)."]]}, "10": {"g": [["Error 1452 means the parent row is missing; error 1451 means the parent row is still in use.", "Lỗi 1452: thiếu hàng cha; lỗi 1451: hàng cha vẫn đang được dùng."]], "t": [["parent row", "/ˈpeərənt rəʊ/", "hàng cha"], ["child row", "/tʃaɪld rəʊ/", "hàng con"]]}, "11": {"l": [["Hands up for true, hands down for false.", "Giơ tay nếu đúng, bỏ tay nếu sai."]]}, "12": {"t": [["IN", "/ɪn/", "thuộc tập giá trị"]]}, "14": {"m": "Chia lớp thành nhóm, mỗi nhóm giải thích một lỗi bằng một câu tiếng Anh."}, "15": {"l": [["Fill the parent tables first, then the child tables.", "Nhập bảng cha trước, rồi đến bảng con."]]}, "16": {"g": [["Turning off FOREIGN_KEY_CHECKS breaks the rules that protect our data.", "Tắt FOREIGN_KEY_CHECKS là phá các quy tắc bảo vệ dữ liệu."]], "t": [["referential integrity", "/ˌrefəˈrenʃl ɪnˈteɡrəti/", "toàn vẹn tham chiếu"]]}, "19": {"l": [["Before you leave, check that all four tables have data.", "Trước khi về, kiểm tra bốn bảng đều có dữ liệu."]], "m": "Gọi HS nhắc lại hai mã lỗi 1451, 1452 và ý nghĩa bằng tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

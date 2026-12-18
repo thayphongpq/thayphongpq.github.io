@@ -479,3 +479,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What parts does Nam's film have?", "Phim của Nam gồm những phần nào?", "An intro, the main part and an outro."]]}, "7": {"t": [["scene", "/siːn/", "cảnh"], ["transition", "/trænˈzɪʃn/", "hiệu ứng chuyển cảnh"]]}, "8": {"t": [["timeline", "/ˈtaɪmlaɪn/", "dòng thời gian"], ["storyboard", "/ˈstɔːribɔːd/", "bảng phân cảnh"]], "g": [["Story board shows the order; Timeline shows the time.", "Story board cho thấy thứ tự; Timeline cho thấy thời gian."]]}, "9": {"l": [["Type your scenes and their seconds.", "Gõ các cảnh và số giây của từng cảnh."]]}, "11": {"l": [["Write T or F on your mini whiteboard.", "Viết T hoặc F lên bảng con."]]}, "12": {"q": [["Can we use any music we find online?", "Có được dùng bất kì bản nhạc nào tìm trên mạng không?", "No, we must respect copyright and use free or permitted music."]], "t": [["copyright", "/ˈkɒpiraɪt/", "bản quyền"]]}, "14": {"l": [["Save the project before you export.", "Lưu dự án trước khi xuất phim."]], "t": [["project", "/ˈprɒdʒekt/", "dự án"]]}, "16": {"m": "Cho HS xem một đoạn phụ đề tự động sai, tìm lỗi và sửa bằng tiếng Anh."}, "19": {"l": [["Keep your project file for the next lesson.", "Giữ tệp dự án cho bài sau."]], "m": "Gọi 2–3 HS kể tên năm phần giao diện bằng tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

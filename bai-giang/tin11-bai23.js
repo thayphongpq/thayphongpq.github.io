@@ -462,3 +462,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Which table holds the composer's name?", "Tên nhạc sĩ nằm trong bảng nào?", "nhacsi."]]}, "7": {"g": [["After ON we write: foreign key equals primary key.", "Sau ON ta viết: khoá ngoài bằng khoá chính."]], "t": [["join", "/dʒɔɪn/", "nối"]]}, "8": {"l": [["Press F9 to run the query.", "Nhấn F9 để chạy truy vấn."]]}, "9": {"q": [["What happens if we forget ON?", "Quên ON thì sao?", "Every row is paired with every row (ghép mọi hàng với mọi hàng)."]]}, "10": {"t": [["alias", "/ˈeɪliəs/", "bí danh, tên tạm"]], "l": [["Give each table a short alias.", "Đặt cho mỗi bảng một tên tạm ngắn."]]}, "11": {"l": [["Write T or F on your mini whiteboard.", "Viết T hoặc F lên bảng con."]]}, "12": {"q": [["How many JOINs do we need for three tables?", "Ba bảng cần mấy JOIN?", "Two (n − 1)."]]}, "14": {"g": [["If a field name is in two tables, write the table name before it.", "Nếu tên trường có ở hai bảng, viết tên bảng phía trước."]], "t": [["ambiguous", "/æmˈbɪɡjuəs/", "mơ hồ, không rõ"]]}, "15": {"l": [["Do question 1 first, then add WHERE for question 2.", "Làm câu 1 trước, rồi thêm WHERE cho câu 2."]]}, "16": {"m": "Cho HS chỉ ra chỗ sai trong câu ON của AI và sửa lại bằng tiếng Anh."}, "19": {"l": [["Save your queries in a file.", "Lưu các câu truy vấn vào tệp."]], "m": "Gọi 2–3 HS đọc to một câu JOIN và giải thích bằng tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

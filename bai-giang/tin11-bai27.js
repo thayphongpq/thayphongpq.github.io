@@ -470,3 +470,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Why do film makers use a green background?", "Vì sao làm phim dùng phông xanh lá?", "It is one colour, very different from skin, so it is easy to remove."]]}, "7": {"t": [["layer", "/ˈleɪə/", "lớp"]], "g": [["Think of layers as sheets of clear plastic stacked on top of each other.", "Hãy hình dung các lớp như những tấm nhựa trong xếp chồng lên nhau."]]}, "8": {"t": [["paintbrush", "/ˈpeɪntbrʌʃ/", "cọ vẽ"], ["eraser", "/ɪˈreɪzə/", "tẩy"]]}, "9": {"q": [["What do we see through a transparent pixel?", "Qua điểm ảnh trong suốt ta thấy gì?", "The layer below it."]]}, "10": {"t": [["alpha channel", "/ˈælfə ˈtʃænl/", "kênh alpha (độ trong suốt)"]], "l": [["Add an alpha channel before you erase.", "Thêm kênh alpha trước khi tẩy."]]}, "11": {"l": [["Show me with your fingers: one for true, two for false.", "Giơ một ngón nếu đúng, hai ngón nếu sai."]]}, "12": {"l": [["Hold Ctrl and click to choose the source.", "Giữ Ctrl và nháy để chọn vùng nguồn."]], "t": [["clone", "/kləʊn/", "nhân bản"], ["heal", "/hiːl/", "chữa, làm liền"]]}, "14": {"g": [["Always duplicate the layer first so the original stays safe.", "Luôn nhân đôi lớp trước để giữ an toàn ảnh gốc."]]}, "16": {"m": "Cho HS phóng to ảnh AI tạo ra, tìm một chi tiết sai và mô tả bằng tiếng Anh."}, "19": {"l": [["Save your work as an xcf file.", "Lưu bài làm thành tệp xcf."]], "m": "Gọi HS nói khác nhau giữa Clone và Heal bằng một câu tiếng Anh."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

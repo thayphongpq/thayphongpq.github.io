@@ -455,3 +455,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What would you like to change in your film?", "Em muốn sửa gì trong phim của mình?", "For example: the durations, the music ending and the transitions."]]}, "7": {"t": [["subtitle", "/ˈsʌbtaɪtl/", "phụ đề"], ["volume", "/ˈvɒljuːm/", "âm lượng"]]}, "8": {"l": [["Right-click the photo and choose Replace File.", "Nháy phải vào ảnh và chọn Replace File."]]}, "9": {"q": [["How many words per second can people read comfortably?", "Mỗi giây người xem đọc thoải mái khoảng bao nhiêu từ?", "About two to three words."]]}, "11": {"l": [["Stand up if you think it is true.", "Đứng lên nếu em cho là đúng."]]}, "12": {"t": [["fade out", "/feɪd aʊt/", "nhỏ dần, mờ dần"]], "g": [["Fade Out makes the music end softly, not suddenly.", "Fade Out làm nhạc kết thúc nhẹ nhàng chứ không đột ngột."]]}, "14": {"t": [["duration", "/djuˈreɪʃn/", "thời lượng"]], "l": [["Type the duration and press Enter.", "Gõ thời lượng rồi nhấn Enter."]]}, "15": {"l": [["Swap films with another group and give feedback.", "Đổi phim với nhóm khác và góp ý."]]}, "16": {"m": "Nhắc HS luôn đọc lại phụ đề AI tạo ra, nhất là tên riêng và dấu tiếng Việt."}, "19": {"m": "Gọi HS nêu năm công cụ biên tập bằng tiếng Anh: images, sound, transitions, timing, subtitles."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

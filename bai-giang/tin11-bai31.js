@@ -463,3 +463,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What did Nam add to the start of his film?", "Nam đã thêm gì vào đầu phim?", "An animated part with characters, dialogue and subtitles."]]}, "7": {"t": [["script", "/skrɪpt/", "kịch bản"], ["feasible", "/ˈfiːzəbl/", "khả thi"]], "l": [["Work in groups of four and write your script.", "Làm việc nhóm bốn em và viết kịch bản."]]}, "8": {"g": [["Each row of the script is one scene.", "Mỗi hàng của kịch bản là một cảnh."]]}, "9": {"q": [["The dialogue is too long for the scene. What can you do?", "Lời thoại quá dài so với cảnh. Em làm gì?", "Make the scene longer or shorten the dialogue."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]]}, "12": {"t": [["narration", "/næˈreɪʃn/", "lời thuyết minh, lời dẫn"]], "l": [["Speak clearly and slowly into the microphone.", "Nói rõ và chậm vào micro."]]}, "14": {"l": [["Check that each subtitle matches the voice.", "Kiểm tra từng phụ đề khớp với lời nói."]]}, "15": {"l": [["Give one thing you liked and one thing to improve.", "Nêu một điều em thích và một điều cần cải thiện."]], "t": [["feedback", "/ˈfiːdbæk/", "nhận xét, góp ý"]]}, "16": {"m": "Nhấn mạnh: không dùng AI bắt chước giọng người thật khi chưa được phép."}, "19": {"m": "Mỗi nhóm giới thiệu phim của mình bằng hai câu tiếng Anh trước khi chiếu."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

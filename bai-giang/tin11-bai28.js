@@ -464,3 +464,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Where have you seen moving pictures that are not videos?", "Em đã thấy ảnh động không phải video ở đâu?", "Gifs on social media, stickers, loading icons."]]}, "7": {"t": [["merge", "/mɜːdʒ/", "gộp"], ["lock", "/lɒk/", "khoá"]], "l": [["Open all the images as layers.", "Mở tất cả ảnh dưới dạng các lớp."]]}, "8": {"g": [["Each layer is one frame; GIMP plays them from the bottom up.", "Mỗi lớp là một khung hình; GIMP phát từ dưới lên."]], "t": [["frame", "/freɪm/", "khung hình"]]}, "9": {"q": [["Frame 2 is named (1500ms). How long does it show?", "Lớp Frame 2 đặt tên (1500ms) hiện bao lâu?", "1.5 seconds."]]}, "10": {"t": [["blend", "/blend/", "chuyển dần, hoà trộn"]]}, "11": {"l": [["Hands up for true, hands down for false.", "Giơ tay nếu đúng, bỏ tay nếu sai."]]}, "12": {"l": [["Follow the steps with me, one by one.", "Làm theo thầy từng bước một."]]}, "14": {"t": [["loop", "/luːp/", "lặp vòng"]], "l": [["Export as Waiting.gif and tick As animation.", "Xuất thành Waiting.gif và đánh dấu As animation."]]}, "16": {"m": "Nhắc HS chỉ dùng ảnh của mình hoặc ảnh được phép; mời HS nói lại quy tắc bằng tiếng Anh."}, "19": {"l": [["Show your gif to your partner.", "Cho bạn bên cạnh xem ảnh gif của em."]], "m": "Gọi HS giải thích bằng tiếng Anh cách đặt thời gian cho một khung hình."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

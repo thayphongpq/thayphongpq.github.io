@@ -465,3 +465,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["What is wrong with the photo?", "Ảnh bị lỗi gì?", "It is too dark, low in contrast and dull."]]}, "7": {"t": [["brightness", "/ˈbraɪtnəs/", "độ sáng"], ["contrast", "/ˈkɒntrɑːst/", "độ tương phản"]], "l": [["Untick Preview to see the original.", "Bỏ chọn Preview để xem ảnh gốc."]]}, "8": {"t": [["hue", "/hjuː/", "sắc độ màu"], ["saturation", "/ˌsætʃəˈreɪʃn/", "độ bão hoà"]]}, "9": {"q": [["What happens to R, G, B when we raise the brightness?", "Tăng độ sáng thì R, G, B thay đổi thế nào?", "All three numbers go up."]]}, "10": {"l": [["Save your settings as a preset.", "Lưu các thiết lập thành mẫu."]]}, "11": {"l": [["Hands up for true.", "Giơ tay nếu đúng."]]}, "12": {"g": [["Without a selection, a command changes the whole picture.", "Không có vùng chọn thì lệnh tác động lên cả ảnh."]], "t": [["selection", "/sɪˈlekʃn/", "vùng chọn"]]}, "14": {"l": [["Select the dahlias first, then change the colour.", "Chọn khóm hoa thược dược trước rồi mới chỉnh màu."]]}, "16": {"m": "Cho HS so sánh ảnh tự chỉnh với ảnh AI tự chỉnh màu, nói một câu tiếng Anh: I prefer… because…"}, "19": {"l": [["Edit one of your own photos at home.", "Ở nhà chỉnh một ảnh của em."]], "m": "Gọi 2–3 HS nêu tên ba lệnh màu bằng tiếng Anh và tác dụng."}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();

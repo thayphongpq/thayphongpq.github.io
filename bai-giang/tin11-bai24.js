@@ -461,3 +461,17 @@ window.BAI_GIANG = {
     }
   ]
 };
+
+/* Phần thêm lời giảng 18/12/2026: thêm câu giảng, câu hỏi, câu lệnh lớp học, thuật ngữ và gợi ý dạy cho giáo viên.
+   Sửa nội dung trong biến T (khoá là số thứ tự slide). g = lời giảng, q = câu hỏi [EN, VI, đáp án], l = câu lệnh, t = thuật ngữ, m = gợi ý dạy. */
+(function () {
+  var B = window.BAI_GIANG, T = {"5": {"q": [["Where should we keep the backup copies?", "Nên cất bản sao lưu ở đâu?", "Away from the main computer, for example on a USB stick or in the cloud."]]}, "7": {"t": [["backup", "/ˈbækʌp/", "sao lưu"], ["restore", "/rɪˈstɔː/", "khôi phục"]]}, "8": {"l": [["Open the Tools menu and choose Export database as SQL.", "Mở menu Tools, chọn Export database as SQL."]]}, "10": {"g": [["A backup file is plain text, so we can read it in Notepad.", "Tệp sao lưu là văn bản thường nên đọc được bằng Notepad."]], "q": [["What does DROP TABLE IF EXISTS do?", "DROP TABLE IF EXISTS làm gì?", "It deletes the old table before creating it again."]]}, "11": {"l": [["Thumbs up for true, thumbs down for false.", "Ngón cái lên nếu đúng, xuống nếu sai."]]}, "12": {"l": [["Load the file, then press F9 to run it.", "Nạp tệp rồi nhấn F9 để chạy."]]}, "14": {"g": [["Put the date in the file name, for example mymusic_2026-12-18.sql.", "Ghi ngày vào tên tệp, ví dụ mymusic_2026-12-18.sql."]], "t": [["incident", "/ˈɪnsɪdənt/", "sự cố"]]}, "15": {"l": [["Back up only banthuam this time.", "Lần này chỉ sao lưu bảng banthuam."]]}, "16": {"m": "Nhấn mạnh: không dán dữ liệu thật, nhất là thông tin cá nhân, vào AI. Mời HS nói lại quy tắc này bằng tiếng Anh."}, "19": {"l": [["Copy your backup file to your USB stick.", "Chép tệp sao lưu vào USB của em."]], "m": "Gọi 2–3 HS nói các bước sao lưu bằng câu tiếng Anh ngắn: First…, then…, finally…"}};
+  Object.keys(T).forEach(function (k) {
+    var s = B.slides[k - 1], t = T[k]; if (!s) return;
+    if (t.g) s.giang = (s.giang || []).concat(t.g);
+    if (t.q) s.hoiGV = (s.hoiGV || []).concat(t.q);
+    if (t.l) s.lenh = (s.lenh || []).concat(t.l);
+    if (t.t) s.tu = (s.tu || []).concat(t.t);
+    if (t.m) s.meo = (s.meo ? s.meo + " " : "") + t.m;
+  });
+})();
