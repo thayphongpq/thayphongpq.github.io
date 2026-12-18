@@ -773,3 +773,34 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The frame weighs 0.200 N; only the bottom side of length L is in the uniform field, so only it feels the vertical force F = BIL sinθ (the forces on the two sides cancel). With the current to the right and B into the page, the force is upward and the balance reads P − F. The spring stretch is exaggerated to be easy to see."),
     js=["vl12-luc-tu.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-may-phat-dien", lop="12",
+    ten=("Từ thông – Máy phát điện xoay chiều", "Magnetic flux – AC generator"),
+    mo_ta="Mô phỏng khung dây quay đều trong từ trường đều giữa hai cực nam châm: từ thông qua khung biến thiên, sinh suất điện động cảm ứng làm đèn sáng nhấp nháy; thay đổi số vòng dây, cảm ứng từ, diện tích khung, tốc độ quay; vẽ đồ thị e(t) và Φ(t), tính E₀ = NBSω và giá trị hiệu dụng (Vật lí 12, Bài 16, 17 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 16: Từ thông. Hiện tượng cảm ứng điện từ; Bài 17: Máy phát điện xoay chiều (Kết nối tri thức)", "Physics 12 – Lessons 16 and 17: Magnetic flux and electromagnetic induction; the AC generator"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Khung dây quay giữa hai cực nam châm, vành khuyên nối với bóng đèn, hình nhỏ nhìn từ trên với pháp tuyến n và cảm ứng từ B"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị suất điện động e và từ thông Φ theo thời gian trong hai chu kì", tieu=("Suất điện động và từ thông theo thời gian", "E.m.f. and flux against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("n", "Số vòng dây", "Number of turns", "N", 50, 500, 50, 200, "200 vòng"),
+        truot("b", "Cảm ứng từ", "Magnetic flux density", "B", 0.05, 0.5, 0.05, 0.2, "0,20 T"),
+        truot("s", "Diện tích khung", "Area of the coil", "S", 50, 400, 10, 200, "200 cm²"),
+        truot("q", "Tốc độ quay", "Rotation rate", "n", 0.5, 5, 0.5, 1, "1,0 vòng/s"),
+        chon("dung", "Dừng hình", "Freeze"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "N", "B (T)", "S (cm²)", hai("n (vòng/s)", "n (rev/s)"), "E₀ (V)", "E (V)"],
+    phieu=dict(
+        muc_tieu=("Nêu được từ thông Φ = NBS cos α; giải thích hiện tượng cảm ứng điện từ khi từ thông biến thiên; mô tả nguyên tắc máy phát điện xoay chiều và kiểm chứng E₀ = NBSω, E = E₀/√2.",
+                  "Describe magnetic flux Φ = NBS cos α; explain electromagnetic induction when the flux changes; describe how an AC generator works and check that E₀ = NBSω and E = E₀/√2."),
+        buoc=[("Bật Dừng hình ở vài vị trí khác nhau. Khi mặt khung vuông góc với B, Φ và e bằng bao nhiêu? Khi mặt khung song song với B thì sao?", "Tick Freeze at a few positions. When the coil faces B squarely, what are Φ and e? What about when the coil is parallel to B?"),
+              ("Giữ B, S, n. Ghi số đo với N = 100, 200, 400 vòng. E₀ thay đổi thế nào?", "Keep B, S and n fixed. Record readings for N = 100, 200 and 400 turns. How does E₀ change?"),
+              ("Tăng tốc độ quay từ 1 lên 2 vòng/s. Chu kì, tần số và E₀ thay đổi ra sao? Quan sát đèn.", "Raise the rotation rate from 1 to 2 rev/s. How do the period, frequency and E₀ change? Watch the lamp.")],
+        cau_hoi=[("Vì sao khung dây quay đều trong từ trường đều lại tạo ra suất điện động xoay chiều?", "Why does a coil spinning steadily in a uniform field produce an alternating e.m.f.?"),
+                 ("Tính E₀ khi N = 200 vòng, B = 0,2 T, S = 200 cm², n = 1 vòng/s rồi so với mô phỏng.", "Work out E₀ for N = 200 turns, B = 0.2 T, S = 200 cm² and n = 1 rev/s, and compare with the simulation."),
+                 ("Muốn tăng điện áp do máy phát tạo ra, có thể làm những cách nào?", "In what ways could the generator's output voltage be increased?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Khung N vòng, diện tích S quay đều với tốc độ góc ω = 2πn quanh trục vuông góc với B; góc giữa pháp tuyến và B là α = ωt nên Φ = NBS cos ωt và e = −dΦ/dt = NBSω sin ωt. Hình quay chậm 5 lần so với thực để dễ nhìn; số đo và đồ thị tính theo tốc độ thực.",
+          "Simulation written for Góc Lý - Tin. A coil of N turns and area S spins at ω = 2πn about an axis perpendicular to B; the angle between its normal and B is α = ωt, so Φ = NBS cos ωt and e = −dΦ/dt = NBSω sin ωt. The picture turns 5 times slower than real so it is easy to follow; readings and graphs use the real rate."),
+    js=["vl12-may-phat-dien.js?v=1"],
+))
