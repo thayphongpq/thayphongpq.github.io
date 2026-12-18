@@ -116,6 +116,7 @@
     { ten: "Áp suất chất lỏng – lực đẩy Archimedes (3D)", lop: "10", bai: "Bài 34", tep: "vl10-ap-suat-chat-long.html", anh: "ap-suat-chat-long.svg" },
     { ten: "Rơi tự do – Đo gia tốc rơi tự do", lop: "10", bai: "Bài 10, 11", tep: "vl10-roi-tu-do.html", anh: "roi-tu-do.svg" },
     { ten: "Dao động điều hoà", lop: "11", bai: "Bài 1–4", tep: "vl11-dao-dong-dieu-hoa.html", anh: "dao-dong.svg" },
+    { ten: "Con lắc đơn – đo chu kì, tìm g (3D)", lop: "11", bai: "Bài 1, 2", tep: "vl11-con-lac-don.html", anh: "con-lac-don.svg" },
     { ten: "Năng lượng trong dao động điều hoà", lop: "11", bai: "Bài 5, 7", tep: "vl11-nang-luong-dao-dong.html", anh: "nang-luong-dao-dong.svg" },
     { ten: "Dao động tắt dần, cưỡng bức, cộng hưởng", lop: "11", bai: "Bài 6", tep: "vl11-cong-huong.html", anh: "cong-huong.svg" },
     { ten: "Sóng ngang và sóng dọc", lop: "11", bai: "Bài 8, 9, 14", tep: "vl11-song-co.html", anh: "song-co.svg" },

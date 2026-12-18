@@ -1114,7 +1114,7 @@ const THI_NGHIEM_AO = [
   { ten: "Áp suất chất lỏng", phet: "under-pressure", thay: "vl10-ap-suat-chat-long.html", lop: "10", chuDe: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng · Bài 34. Khối lượng riêng. Áp suất chất lỏng", moTa: "Áp suất phụ thuộc độ sâu và khối lượng riêng chất lỏng." },
 
   // ----- Vật lý 11 -----
-  { ten: "Con lắc đơn", phet: "pendulum-lab", lop: "11", chuDe: "Chương I. Dao động · Bài 1. Dao động điều hoà", moTa: "Chu kì con lắc phụ thuộc chiều dài, gia tốc trọng trường." },
+  { ten: "Con lắc đơn", phet: "pendulum-lab", thay: "vl11-con-lac-don.html", lop: "11", chuDe: "Chương I. Dao động · Bài 1. Dao động điều hoà", moTa: "Chu kì con lắc phụ thuộc chiều dài, gia tốc trọng trường." },
   { ten: "Con lắc lò xo", phet: "masses-and-springs", thay: "vl11-nang-luong-dao-dong.html", lop: "11", chuDe: "Chương I. Dao động · Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà", moTa: "Dao động của vật nặng gắn lò xo; động năng, thế năng." },
   { ten: "Sóng cơ", phet: "waves-intro", thay: "vl11-song-co.html", lop: "11", chuDe: "Chương II. Sóng · Bài 8. Mô tả sóng", moTa: "Sóng nước, sóng âm, sóng ánh sáng: biên độ, tần số, bước sóng." },
   { ten: "Sóng trên sợi dây, sóng dừng", phet: "wave-on-a-string", thay: "vl11-song-dung.html", lop: "11", chuDe: "Chương II. Sóng · Bài 13. Sóng dừng", moTa: "Tạo sóng trên dây, đầu cố định để quan sát sóng dừng." },

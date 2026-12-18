@@ -1581,3 +1581,36 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The bar is light with its centre of mass at the pivot O, and pivot friction is ignored; each mass is 50 g and g = 9.8 m/s²; the spring balance pulls vertically, so its moment arm is the distance from O when the bar is level. When unbalanced, the bar turns until it reaches a stop at 12°."),
     js=["ba-chieu.js?v=1", "vl10-moment-luc.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-con-lac-don", lop="11",
+    ten=("Con lắc đơn – đo chu kì, tìm g (3D)", "Simple pendulum – timing the period, finding g (3D)"),
+    mo_ta="Mô phỏng 3D con lắc đơn giải đúng phương trình θ'' = −(g/l)sinθ: đổi chiều dài dây, biên độ góc, nơi làm thí nghiệm (Trái Đất, Mặt Trăng, Sao Hoả); đồng hồ tự đo thời gian 10 dao động; vẽ T² theo l để tìm g; thấy chu kì tăng nhẹ khi biên độ lớn (Vật lí 11, Bài 1–2 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 1: Dao động điều hoà; Bài 2: Mô tả dao động điều hoà – con lắc đơn (Kết nối tri thức)", "Physics 11 – Lessons 1–2: Simple harmonic motion – the simple pendulum"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D con lắc đơn treo trên giá, thước đo góc và đồng hồ bấm giây điện tử"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị bình phương chu kì theo chiều dài dây, các lần đo là chấm đỏ", tieu=("T² theo chiều dài dây", "T² against string length"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("l", "Chiều dài dây", "String length", "l", 0.2, 2, 0.05, 1, "1,00 m"),
+        truot("a", "Biên độ góc", "Angular amplitude", "α₀", 2, 30, 1, 8, "8°"),
+        '''        <label for="noi">''' + hai("Nơi làm thí nghiệm", "Location") + '''</label>
+        <select id="noi"><option>Trái Đất · Earth (g = 9,8 m/s²)</option><option>Mặt Trăng · Moon (g = 1,62 m/s²)</option><option>Sao Hoả · Mars (g = 3,71 m/s²)</option></select>
+        <label for="toc">''' + hai("Tốc độ chạy", "Playback speed") + '''</label>
+        <select id="toc"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option></select>''',
+        hangNut(nut("tha", "Thả con lắc", "Release"), nut("dem", "Đo 10 dao động", "Time 10 swings", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading", "phu"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Nơi", "Place"), "l (m)", "α₀ (°)", "t₁₀ (s)", "T (s)", "T² (s²)", "g = 4π²l/T² (m/s²)"],
+    phieu=dict(
+        muc_tieu=("Đo chu kì con lắc đơn bằng cách đo thời gian 10 dao động; kiểm chứng T = 2π√(l/g) khi biên độ nhỏ; dùng đồ thị T² theo l để xác định gia tốc trọng trường g.",
+                  "Measure the period of a simple pendulum by timing 10 swings; check T = 2π√(l/g) for small amplitudes; use the T²–l graph to find the acceleration due to gravity g."),
+        buoc=[("Trên Trái Đất, đặt α₀ = 8°. Với l = 0,4; 0,8; 1,2; 1,6; 2,0 m, bấm Thả rồi Đo 10 dao động, ghi lại.", "On Earth, set α₀ = 8°. For l = 0.4, 0.8, 1.2, 1.6 and 2.0 m, press Release then Time 10 swings, and record it."),
+              ("Nhận xét đồ thị T² theo l. Tính g từ hệ số góc.", "Describe the T²–l graph. Work out g from the gradient."),
+              ("Giữ l = 1 m, đổi α₀ = 5°, 15°, 30°. Chu kì có đổi không? Lặp lại trên Mặt Trăng.", "Keep l = 1 m and set α₀ = 5°, 15° and 30°. Does the period change? Repeat on the Moon.")],
+        cau_hoi=[("Vì sao đo thời gian 10 dao động rồi chia 10 mà không đo một dao động?", "Why time 10 swings and divide by 10 instead of timing one swing?"),
+                 ("Muốn chu kì tăng gấp đôi thì chiều dài dây phải thay đổi thế nào?", "How must the string length change to double the period?"),
+                 ("Một con lắc dài 1 m trên Mặt Trăng có chu kì bao nhiêu? Kiểm tra bằng mô phỏng.", "What is the period of a 1 m pendulum on the Moon? Check with the simulation.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Giải đúng phương trình θ'' = −(g/l)sinθ (RK4, bước ≤ 2 ms), không dùng gần đúng góc nhỏ; chu kì chính xác T = 4√(l/g)·K(sin(α₀/2)). Bỏ qua sức cản không khí, dây không dãn, quả nặng coi là chất điểm. Đồng hồ đọc đến 0,01 s.",
+          "Simulation written for Góc Lý - Tin. It solves θ'' = −(g/l)sinθ exactly (RK4, step ≤ 2 ms) with no small-angle approximation; the exact period is T = 4√(l/g)·K(sin(α₀/2)). Air resistance is ignored, the string does not stretch and the bob is a point mass. The timer reads to 0.01 s."),
+    js=["ba-chieu.js?v=1", "vl11-con-lac-don.js?v=1"],
+))

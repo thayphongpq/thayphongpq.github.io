@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc đơn – đo chu kì, tìm g (3D) | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D con lắc đơn giải đúng phương trình θ&#x27;&#x27; = −(g/l)sinθ: đổi chiều dài dây, biên độ góc, nơi làm thí nghiệm (Trái Đất, Mặt Trăng, Sao Hoả); đồng hồ tự đo thời gian 10 dao động; vẽ T² theo l để tìm g; thấy chu kì tăng nhẹ khi biên độ lớn (Vật lí 11, Bài 1–2 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc đơn – đo chu kì, tìm g (3D)</span><span class="en">Simple pendulum – timing the period, finding g (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 1: Dao động điều hoà; Bài 2: Mô tả dao động điều hoà – con lắc đơn (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lessons 1–2: Simple harmonic motion – the simple pendulum</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Hình 3D con lắc đơn treo trên giá, thước đo góc và đồng hồ bấm giây điện tử"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">T² theo chiều dài dây</span><span class="en">T² against string length</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị bình phương chu kì theo chiều dài dây, các lần đo là chấm đỏ"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Chiều dài dây</span><span class="en">String length</span>, l</span><output id="l-ra">1,00 m</output></label>
+          <input type="range" id="l" min="0.2" max="2" step="0.05" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Biên độ góc</span><span class="en">Angular amplitude</span>, α₀</span><output id="a-ra">8°</output></label>
+          <input type="range" id="a" min="2" max="30" step="1" value="8">
+        </div>
+        <label for="noi"><span class="vi">Nơi làm thí nghiệm</span><span class="en">Location</span></label>
+        <select id="noi"><option>Trái Đất · Earth (g = 9,8 m/s²)</option><option>Mặt Trăng · Moon (g = 1,62 m/s²)</option><option>Sao Hoả · Mars (g = 3,71 m/s²)</option></select>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả con lắc</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="dem"><span class="vi">Đo 10 dao động</span><span class="en">Time 10 swings</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Nơi</span><span class="en">Place</span></th><th>l (m)</th><th>α₀ (°)</th><th>t₁₀ (s)</th><th>T (s)</th><th>T² (s²)</th><th>g = 4π²l/T² (m/s²)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo chu kì con lắc đơn bằng cách đo thời gian 10 dao động; kiểm chứng T = 2π√(l/g) khi biên độ nhỏ; dùng đồ thị T² theo l để xác định gia tốc trọng trường g.</span><span class="en dong">Measure the period of a simple pendulum by timing 10 swings; check T = 2π√(l/g) for small amplitudes; use the T²–l graph to find the acceleration due to gravity g.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Trên Trái Đất, đặt α₀ = 8°. Với l = 0,4; 0,8; 1,2; 1,6; 2,0 m, bấm Thả rồi Đo 10 dao động, ghi lại.</span><span class="en dong">On Earth, set α₀ = 8°. For l = 0.4, 0.8, 1.2, 1.6 and 2.0 m, press Release then Time 10 swings, and record it.</span></li>
+          <li><span class="vi">Nhận xét đồ thị T² theo l. Tính g từ hệ số góc.</span><span class="en dong">Describe the T²–l graph. Work out g from the gradient.</span></li>
+          <li><span class="vi">Giữ l = 1 m, đổi α₀ = 5°, 15°, 30°. Chu kì có đổi không? Lặp lại trên Mặt Trăng.</span><span class="en dong">Keep l = 1 m and set α₀ = 5°, 15° and 30°. Does the period change? Repeat on the Moon.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao đo thời gian 10 dao động rồi chia 10 mà không đo một dao động?</span><span class="en dong">Why time 10 swings and divide by 10 instead of timing one swing?</span></li>
+          <li><span class="vi">Muốn chu kì tăng gấp đôi thì chiều dài dây phải thay đổi thế nào?</span><span class="en dong">How must the string length change to double the period?</span></li>
+          <li><span class="vi">Một con lắc dài 1 m trên Mặt Trăng có chu kì bao nhiêu? Kiểm tra bằng mô phỏng.</span><span class="en dong">What is the period of a 1 m pendulum on the Moon? Check with the simulation.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Giải đúng phương trình θ'' = −(g/l)sinθ (RK4, bước ≤ 2 ms), không dùng gần đúng góc nhỏ; chu kì chính xác T = 4√(l/g)·K(sin(α₀/2)). Bỏ qua sức cản không khí, dây không dãn, quả nặng coi là chất điểm. Đồng hồ đọc đến 0,01 s.</span><span class="en dong">Simulation written for Góc Lý - Tin. It solves θ'' = −(g/l)sinθ exactly (RK4, step ≤ 2 ms) with no small-angle approximation; the exact period is T = 4√(l/g)·K(sin(α₀/2)). Air resistance is ignored, the string does not stretch and the bob is a point mass. The timer reads to 0.01 s.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl11-con-lac-don.js?v=1"></script>
+</body>
+</html>
