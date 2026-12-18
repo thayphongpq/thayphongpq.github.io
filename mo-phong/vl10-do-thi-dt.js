@@ -3,12 +3,19 @@
   "use strict";
   const le = function (b) { for (let d = 0; d < 4; d++) if (Math.abs(b * Math.pow(10, d) - Math.round(b * Math.pow(10, d))) < 1e-9) return d; return 3; };
   const $ = function (id) { return document.getElementById(id); };
-  const DT = 3, XMIN = -30, XMAX = 40, L = 40, R = 600, DUONG = 120, cv = $("cv"), dt = $("dt"), du = [];
+  const DT = 3, L = 40, R = 600, DUONG = 120, cv = $("cv"), dt = $("dt"), du = [];
   const MAU = ["#c8441b", "#2a5d8f", "#0b7a75"];
   let ctx = MP.ve(cv, 640, 200), ctxDt = MP.ve(dt, 640, 280), chay = null, t = 0, vet = [{ t: 0, d: 0 }];
   const v = function () { return [+$("v1").value, +$("v2").value, +$("v3").value]; };
   const f = function (x, n) { const s = MP.so(x, n); return MP.ngu() === "en" ? s.replace(/,/g, ".") : s; };
+  let XMIN = -10, XMAX = 20;
   const X = function (d) { return L + (d - XMIN) / (XMAX - XMIN) * (R - L); };
+  function khung0(vs) {
+    const ds = [0, DT, 2 * DT, 3 * DT].map(function (tt) { return trang(tt, vs).d; });
+    let a = Math.floor((Math.min.apply(null, ds) - 3) / 5) * 5, b = Math.ceil((Math.max.apply(null, ds) + 3) / 5) * 5;
+    if (b - a < 20) { const c = (a + b) / 2; a = Math.floor((c - 10) / 5) * 5; b = a + 20; }
+    XMIN = a; XMAX = b;
+  }
   function trang(tt, vs) {
     let d = 0, s = 0;
     for (let i = 0; i < 3; i++) { const h = Math.max(0, Math.min(DT, tt - i * DT)); d += vs[i] * h; s += Math.abs(vs[i]) * h; }
@@ -16,13 +23,13 @@
     return { d: d, s: s, v: vs[k], k: k };
   }
   function ve() {
-    const c = ctx, vs = chay ? chay.v : v(), st = trang(t, vs), px = X(st.d);
+    const c = ctx, vs = chay ? chay.v : v(); khung0(vs); const st = trang(t, vs), px = X(st.d), buoc = XMAX - XMIN > 40 ? 10 : 5;
     MP.nen(c, 640, 200, DUONG + 26);
     // đường và vạch mét
     c.fillStyle = "#4a535d"; c.fillRect(0, DUONG + 8, 640, 18);
     c.fillStyle = "#f4f1e6"; for (let x = 10; x < 640; x += 40) c.fillRect(x, DUONG + 16, 20, 2);
     c.fillStyle = "rgba(23,40,59,.7)"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    for (let d = XMIN; d <= XMAX; d += 10) { c.fillRect(X(d), DUONG + 26, 1, 6); c.fillText(f(d, 0), X(d), DUONG + 44); }
+    for (let d = XMIN; d <= XMAX; d += buoc) { c.fillRect(X(d), DUONG + 26, 1, 6); c.fillText(f(d, 0), X(d), DUONG + 44); }
     c.textAlign = "right"; c.fillText("x (m)", 636, DUONG + 58);
     // gốc O
     c.fillStyle = "#17283b"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("O", X(0), DUONG - 90);

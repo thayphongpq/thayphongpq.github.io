@@ -420,5 +420,5 @@ DS.append(dict(
                  ("Tính vận tốc trung bình và tốc độ trung bình trong cả 9 s từ đồ thị. So sánh với số liệu của mô phỏng.", "Use the graph to work out the average velocity and the average speed over the 9 s. Compare with the simulation.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Trong mỗi giai đoạn xe chuyển động thẳng đều; bỏ qua thời gian tăng, giảm tốc khi đổi vận tốc. Gốc toạ độ O là vị trí xuất phát, chiều dương hướng sang phải.",
           "Simulation written for Góc Lý - Tin. In each stage the car moves at a constant velocity; the time taken to speed up or slow down between stages is ignored. The origin O is the starting point and right is positive."),
-    js=["vl10-do-thi-dt.js?v=1"],
+    js=["vl10-do-thi-dt.js?v=2"],
 ))
