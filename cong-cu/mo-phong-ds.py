@@ -347,5 +347,5 @@ DS.append(dict(
                  ("Vì sao đồ thị A theo t là đường cong chứ không phải đường thẳng? Độ dốc của đồ thị cho biết gì?", "Why is the graph of A against t curved, not straight? What does its slope tell you?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Thùng bắt đầu từ trạng thái nghỉ; N = mg − F·sinα, F<sub>ms</sub> = μN, a = (F·cosα − F<sub>ms</sub>)/m; g = 9,78 m/s². Lấy hệ số ma sát nghỉ cực đại bằng hệ số ma sát trượt. Vectơ lực vẽ cùng tỉ lệ.",
           "Simulation written for Góc Lý - Tin. The crate starts from rest; N = mg − F sin α, friction = μN, a = (F cos α − friction)/m; g = 9.78 m/s². The limiting static coefficient is taken equal to the sliding one. Force arrows share one scale."),
-    js=["vl10-cong-suat.js?v=1"],
+    js=["vl10-cong-suat.js?v=2"],
 ))

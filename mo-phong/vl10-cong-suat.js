@@ -31,7 +31,7 @@
     c.fillStyle = kg; c.beginPath(); c.roundRect(px, SAN - RH, RW, RH, 4); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "rgba(255,255,255,.35)"; c.lineWidth = 2; c.strokeRect(px + 5, SAN - RH + 5, RW - 10, RH - 10);
     c.beginPath(); c.moveTo(px + 5, SAN - RH + 5); c.lineTo(px + RW - 5, SAN - 5); c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#fff"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.fillText(f(m(), 0) + " kg", px + RW / 2, SAN - RH / 2 + 4);
+    c.fillStyle = "#fff"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.fillText(f(m(), 0) + " kg", px + RW / 2, SAN - 8);
     // dây kéo
     const goc = [px + RW, SAN - RH / 2], dai = 95, tay = [goc[0] + dai * Math.cos(a), goc[1] - dai * Math.sin(a)];
     c.strokeStyle = "#6b4a1f"; c.lineWidth = 2; c.beginPath(); c.moveTo(goc[0], goc[1]); c.lineTo(tay[0], tay[1]); c.stroke(); c.lineWidth = 1;
@@ -51,8 +51,9 @@
     const c = ctxDt; MP.nenDoThi(c, 640, 260);
     const k = tinh(F(), al(), m(), mu()), Amax = Math.max(1, k.keo * s()), tMax = k.a > 0 ? Math.sqrt(2 * s() / k.a) : 1;
     const day = [{ kieu: "duong", diem: vet.map(function (p) { return [p.t, p.A]; }), mau: "#c8441b", day: 2.5 }];
-    if (chay && chay.xong) day.push({ kieu: "duong", diem: [[0, 0], [chay.t, chay.A]], mau: "#0b7a75", day: 1.5 });
-    MP.doThi(c, { x: 56, y: 16, w: 564, h: 205 }, { xMin: 0, xMax: MP.buocDep(tMax, 1) * Math.ceil(tMax * 1.05 / MP.buocDep(tMax, 1)), yMin: 0, yMax: MP.buocDep(Amax, 2) * Math.ceil(Amax * 1.1 / MP.buocDep(Amax, 2)), tenX: "t (s)", tenY: "A (J)" }, day);
+    if (chay && chay.xong) day.push({ kieu: "duong", diem: [[0, 0], [chay.t, chay.A]], mau: "#0b7a75", day: 1.5, net: [6, 5] });
+    const xMax = MP.buocDep(tMax, 1) * Math.ceil(tMax * 1.05 / MP.buocDep(tMax, 1));
+    MP.doThi(c, { x: 56, y: 16, w: 564, h: 205 }, { xMin: 0, xMax: xMax, soLeX: MP.buocDep(xMax, 6) < 1 ? 1 : 0, yMin: 0, yMax: MP.buocDep(Amax, 2) * Math.ceil(Amax * 1.1 / MP.buocDep(Amax, 2)), tenX: "t (s)", tenY: "A (J)" }, day);
   }
   function soLieu(t, x, v) {
     const k = tinh(F(), al(), m(), mu());
