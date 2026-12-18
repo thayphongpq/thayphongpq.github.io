@@ -6,7 +6,7 @@
   const G = 9.8, M0 = 0.05, W = 640, H = 380;
   const cv = $("cv"), dt = $("dt"), du = [];
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, W, 240), goc = 0;
-  const cam = BC.mayQuay(cv, { cx: 320, cy: 175, k: 8.5, yaw: 0.35, pitch: 0.22, f: 160 });
+  const cam = BC.mayQuay(cv, { cx: 320, cy: 150, k: 7.6, yaw: 0.12, pitch: 0.14, f: 160 });
   cam.tuXoay = false;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   function tinh() {
@@ -57,10 +57,10 @@
     }
     // nhãn cánh tay đòn
     c.font = "italic 600 13px Cambria, serif"; c.textAlign = "center"; c.fillStyle = "#c8441b";
-    const n1p = P(T(s.d1 * 50)[0], T(s.d1 * 50)[1] + 5, 0); c.fillText("d₁ = " + f(s.d1 * 100, 0) + " cm", n1p.X, n1p.Y);
-    c.fillStyle = "#2a5d8f"; const n2p = P(T(-s.d2 * 50)[0], T(-s.d2 * 50)[1] + 5, 0); c.fillText("d₂ = " + f(s.d2 * 100, 0) + " cm", n2p.X, n2p.Y);
+    const n1p = P(T(s.d1 * 50)[0], T(s.d1 * 50)[1] + 7.5, 0); c.fillText("d₁ = " + f(s.d1 * 100, 0) + " cm", n1p.X, n1p.Y);
+    c.fillStyle = "#2a5d8f"; const n2p = P(T(-s.d2 * 50)[0], T(-s.d2 * 50)[1] + 7.5, 0); c.fillText("d₂ = " + f(s.d2 * 100, 0) + " cm", n2p.X, n2p.Y);
     c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillStyle = s.cb ? "#0b7a75" : "#c8441b";
-    c.fillText(s.cb ? MP.t("Thanh cân bằng: M₁ = M₂", "The bar balances: M₁ = M₂") : MP.t("Thanh quay về phía moment lớn hơn", "The bar turns towards the larger moment"), 320, 360);
+    c.fillText(s.cb ? MP.t("Thanh cân bằng: M₁ = M₂", "The bar balances: M₁ = M₂") : MP.t("Thanh quay về phía moment lớn hơn", "The bar turns towards the larger moment"), 320, 370);
     c.textAlign = "left"; c.fillStyle = "#5b6877"; c.font = "11px 'Be Vietnam Pro', Arial";
     c.fillText(MP.t("Mỗi quả nặng 50 g. Số trên thanh là khoảng cách tới trục O (cm). Kéo trên hình để xoay.", "Each mass is 50 g. Numbers on the bar are distances from the pivot O (cm). Drag to turn."), 12, 18, 616);
     soLieu(s);

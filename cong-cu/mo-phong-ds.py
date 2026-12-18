@@ -1579,5 +1579,5 @@ DS.append(dict(
                  ("Lực có giá đi qua trục quay có làm vật quay không? Vì sao?", "Does a force whose line of action passes through the pivot turn the body? Why?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Thanh nhẹ, trọng tâm ở trục quay O, bỏ qua ma sát ở trục; mỗi quả nặng 50 g, g = 9,8 m/s²; lực kế kéo theo phương thẳng đứng nên cánh tay đòn bằng khoảng cách từ điểm treo tới O khi thanh nằm ngang. Khi chưa cân bằng, thanh quay tới chốt chặn 12°.",
           "Simulation written for Góc Lý - Tin. The bar is light with its centre of mass at the pivot O, and pivot friction is ignored; each mass is 50 g and g = 9.8 m/s²; the spring balance pulls vertically, so its moment arm is the distance from O when the bar is level. When unbalanced, the bar turns until it reaches a stop at 12°."),
-    js=["ba-chieu.js?v=1", "vl10-moment-luc.js?v=1"],
+    js=["ba-chieu.js?v=1", "vl10-moment-luc.js?v=2"],
 ))
