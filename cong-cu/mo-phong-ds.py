@@ -281,3 +281,36 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The resultant follows the parallelogram rule; balance F₃ reads to 0.1 N with a small random error."),
     js=["vl10-tong-hop-luc.js?v=2"],
 ))
+DS.append(dict(
+    tep="vl10-sai-so", lop="10",
+    ten=("Sai số trong phép đo thời gian rơi", "Measurement error when timing a fall"),
+    mo_ta="Mô phỏng thực hành tính sai số: đo thời gian viên bi rơi giữa hai cổng quang bằng đồng hồ hiện số và bằng đồng hồ bấm tay, tính giá trị trung bình, sai số tuyệt đối, sai số tỉ đối và ghi kết quả đo (Vật lí 10, Bài 3 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 3: Thực hành tính sai số trong phép đo. Ghi kết quả đo (Kết nối tri thức)", "Physics 10 – Lesson 3: Practical – working out measurement errors and writing results"),
+    hinh=[dict(id="cv", w=640, h=340, aria="Viên bi rơi qua hai cổng quang A và B, đồng hồ đo thời gian")],
+    dieu_khien="\n".join([
+        dongHo(chu=("Thời gian bi đi từ cổng A đến cổng B. Hình chạy chậm 4 lần cho dễ nhìn.", "Time for the ball to go from gate A to gate B. The picture runs 4 times slower so you can follow it.")),
+        '''        <div class="dk-dong"><label for="dung-cu">''' + hai("Dụng cụ đo", "Timer") + '''</label></div>
+        <select id="dung-cu">
+          <option value="so">Đồng hồ hiện số + cổng quang (0,001 s) · digital timer with light gates (0.001 s)</option>
+          <option value="tay">Đồng hồ bấm tay (0,01 s) · hand stopwatch (0.01 s)</option>
+        </select>''',
+        truot("h", "Khoảng cách hai cổng", "Distance between the gates", "AB", 0.20, 0.70, 0.05, 0.50, "0,50 m"),
+        hangNut(nut("tha", "Thả bi", "Drop the ball"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Dụng cụ", "Timer"), "AB (m)", "t (s)", "|t − t̄| (s)"],
+    phieu=dict(ten=("Phiếu thực hành", "Worksheet"),
+        muc_tieu=("Đo một đại lượng nhiều lần, tính giá trị trung bình, sai số ngẫu nhiên, sai số dụng cụ, sai số tỉ đối và ghi kết quả đo đúng quy ước.",
+                  "Measure one quantity several times, work out the mean, the random error, the instrument error and the percentage error, and write the result in the standard form."),
+        buoc=[("Chọn đồng hồ hiện số, AB = 0,50 m. Thả bi 5 lần, ghi t vào bảng.",
+               "Choose the digital timer and AB = 0.50 m. Drop the ball five times and record t."),
+              ("Tính t̄ = (t₁ + … + tₙ)/n, Δt̄ = (|t₁ − t̄| + … + |tₙ − t̄|)/n. Lấy sai số dụng cụ Δt<sub>dc</sub> bằng một độ chia nhỏ nhất (thầy cô có thể hướng dẫn lấy nửa độ chia). Δt = Δt̄ + Δt<sub>dc</sub>, δt = Δt/t̄ · 100 %.",
+               "Work out t̄ = (t₁ + … + tₙ)/n and Δt̄ = (|t₁ − t̄| + … + |tₙ − t̄|)/n. Take the instrument error Δt<sub>inst</sub> as one smallest division (your teacher may ask for half a division). Δt = Δt̄ + Δt<sub>inst</sub>, δt = Δt/t̄ × 100 %."),
+              ("Ghi kết quả t = t̄ ± Δt. Lặp lại 5 lần với đồng hồ bấm tay và so sánh δt.",
+               "Write the result as t = t̄ ± Δt. Repeat five times with the hand stopwatch and compare δt.")],
+        cau_hoi=[("Vì sao đo bằng tay có sai số tỉ đối lớn hơn nhiều? Nguyên nhân chính là sai số ngẫu nhiên hay sai số dụng cụ?", "Why is the percentage error much bigger with the hand stopwatch? Is it mainly random error or instrument error?"),
+                 ("Tăng khoảng cách AB thì sai số tỉ đối của phép đo bằng tay thay đổi thế nào? Vì sao?", "What happens to the percentage error of the hand timing when AB is longer? Why?"),
+                 ("Nêu hai cách giảm sai số khi đo thời gian rơi.", "Give two ways to reduce the error when timing the fall.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Bi được thả không vận tốc đầu cách cổng A 5,0 cm, g = 9,78 m/s², bỏ qua sức cản không khí. Đồng hồ hiện số có sai số ngẫu nhiên rất nhỏ; bấm tay có sai số phản xạ cỡ 0,05 – 0,1 s.",
+          "Simulation written for Góc Lý - Tin. The ball is dropped from rest 5.0 cm above gate A, g = 9.78 m/s², air resistance ignored. The digital timer has a very small random error; hand timing has a reaction error of about 0.05–0.1 s."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-sai-so.js?v=1"],
+))

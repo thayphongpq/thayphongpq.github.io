@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Sai số trong phép đo thời gian rơi | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thực hành tính sai số: đo thời gian viên bi rơi giữa hai cổng quang bằng đồng hồ hiện số và bằng đồng hồ bấm tay, tính giá trị trung bình, sai số tuyệt đối, sai số tỉ đối và ghi kết quả đo (Vật lí 10, Bài 3 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Sai số trong phép đo thời gian rơi</span><span class="en">Measurement error when timing a fall</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 3: Thực hành tính sai số trong phép đo. Ghi kết quả đo (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 3: Practical – working out measurement errors and writing results</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="340" aria-label="Viên bi rơi qua hai cổng quang A và B, đồng hồ đo thời gian"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <p class="ghi-chu"><span class="vi">Thời gian bi đi từ cổng A đến cổng B. Hình chạy chậm 4 lần cho dễ nhìn.</span><span class="en dong">Time for the ball to go from gate A to gate B. The picture runs 4 times slower so you can follow it.</span></p>
+        <div class="dk-dong"><label for="dung-cu"><span class="vi">Dụng cụ đo</span><span class="en">Timer</span></label></div>
+        <select id="dung-cu">
+          <option value="so">Đồng hồ hiện số + cổng quang (0,001 s) · digital timer with light gates (0.001 s)</option>
+          <option value="tay">Đồng hồ bấm tay (0,01 s) · hand stopwatch (0.01 s)</option>
+        </select>
+        <div class="dk-dong">
+          <label for="h"><span><span class="vi">Khoảng cách hai cổng</span><span class="en">Distance between the gates</span>, AB</span><output id="h-ra">0,50 m</output></label>
+          <input type="range" id="h" min="0.2" max="0.7" step="0.05" value="0.5">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả bi</span><span class="en">Drop the ball</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Dụng cụ</span><span class="en">Timer</span></th><th>AB (m)</th><th>t (s)</th><th>|t − t̄| (s)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu thực hành</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo một đại lượng nhiều lần, tính giá trị trung bình, sai số ngẫu nhiên, sai số dụng cụ, sai số tỉ đối và ghi kết quả đo đúng quy ước.</span><span class="en dong">Measure one quantity several times, work out the mean, the random error, the instrument error and the percentage error, and write the result in the standard form.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn đồng hồ hiện số, AB = 0,50 m. Thả bi 5 lần, ghi t vào bảng.</span><span class="en dong">Choose the digital timer and AB = 0.50 m. Drop the ball five times and record t.</span></li>
+          <li><span class="vi">Tính t̄ = (t₁ + … + tₙ)/n, Δt̄ = (|t₁ − t̄| + … + |tₙ − t̄|)/n. Lấy sai số dụng cụ Δt<sub>dc</sub> bằng một độ chia nhỏ nhất (thầy cô có thể hướng dẫn lấy nửa độ chia). Δt = Δt̄ + Δt<sub>dc</sub>, δt = Δt/t̄ · 100 %.</span><span class="en dong">Work out t̄ = (t₁ + … + tₙ)/n and Δt̄ = (|t₁ − t̄| + … + |tₙ − t̄|)/n. Take the instrument error Δt<sub>inst</sub> as one smallest division (your teacher may ask for half a division). Δt = Δt̄ + Δt<sub>inst</sub>, δt = Δt/t̄ × 100 %.</span></li>
+          <li><span class="vi">Ghi kết quả t = t̄ ± Δt. Lặp lại 5 lần với đồng hồ bấm tay và so sánh δt.</span><span class="en dong">Write the result as t = t̄ ± Δt. Repeat five times with the hand stopwatch and compare δt.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao đo bằng tay có sai số tỉ đối lớn hơn nhiều? Nguyên nhân chính là sai số ngẫu nhiên hay sai số dụng cụ?</span><span class="en dong">Why is the percentage error much bigger with the hand stopwatch? Is it mainly random error or instrument error?</span></li>
+          <li><span class="vi">Tăng khoảng cách AB thì sai số tỉ đối của phép đo bằng tay thay đổi thế nào? Vì sao?</span><span class="en dong">What happens to the percentage error of the hand timing when AB is longer? Why?</span></li>
+          <li><span class="vi">Nêu hai cách giảm sai số khi đo thời gian rơi.</span><span class="en dong">Give two ways to reduce the error when timing the fall.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bi được thả không vận tốc đầu cách cổng A 5,0 cm, g = 9,78 m/s², bỏ qua sức cản không khí. Đồng hồ hiện số có sai số ngẫu nhiên rất nhỏ; bấm tay có sai số phản xạ cỡ 0,05 – 0,1 s.</span><span class="en dong">Simulation written for Góc Lý - Tin. The ball is dropped from rest 5.0 cm above gate A, g = 9.78 m/s², air resistance ignored. The digital timer has a very small random error; hand timing has a reaction error of about 0.05–0.1 s.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-sai-so.js?v=1"></script>
+</body>
+</html>
