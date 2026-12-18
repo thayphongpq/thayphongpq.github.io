@@ -1343,7 +1343,7 @@ DS.append(dict(
                  ("Thế nào là đồng vị? Kể tên hai đồng vị có trên mô phỏng.", "What are isotopes? Name two isotopes in the simulation.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. R = R₀A^(1/3) với R₀ = 1,2 fm (1 fm = 10⁻¹⁵ m); e = 1,6·10⁻¹⁹ C; khối lượng hạt nhân lấy gần đúng bằng A·u với u = 1,66·10⁻²⁷ kg. Các nuclôn xếp đặc với mật độ không đổi nên kích thước hình đúng tỉ lệ giữa các hạt nhân; vị trí từng proton chỉ để minh hoạ.",
           "Simulation written for Góc Lý - Tin. R = R₀A^(1/3) with R₀ = 1.2 fm (1 fm = 10⁻¹⁵ m); e = 1.6×10⁻¹⁹ C; nuclear mass taken as about A·u with u = 1.66×10⁻²⁷ kg. Nucleons are packed at a constant density, so the picture sizes are to scale between nuclei; where each proton sits is for illustration only."),
-    js=["ba-chieu.js?v=1", "vl12-cau-truc-hat-nhan.js?v=1"],
+    js=["ba-chieu.js?v=1", "vl12-cau-truc-hat-nhan.js?v=2"],
 ))
 
 DS.append(dict(
@@ -1372,5 +1372,5 @@ DS.append(dict(
                  ("Khi nhiệt độ phòng tăng, các vị trí cộng hưởng dịch về phía nào? Vì sao?", "When the room gets warmer, which way do the resonance positions move? Why?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Tốc độ âm v = 331,3·√(1 + t/273,15) m/s; ống bán kính 2 cm, hiệu chỉnh miệng ống e = 0,6r = 1,2 cm, nên cộng hưởng khi l + e = (2k + 1)λ/4 và hiệu chỉnh bị triệt tiêu khi lấy l₂ − l₁. Đỉnh cộng hưởng có độ rộng do hao phí năng lượng; thước chia đến 1 mm.",
           "Simulation written for Góc Lý - Tin. Speed of sound v = 331.3·√(1 + t/273.15) m/s; tube radius 2 cm, end correction e = 0.6r = 1.2 cm, so resonance happens when l + e = (2k + 1)λ/4, and the end correction cancels in l₂ − l₁. The resonance peaks have a width because energy is lost; the scale reads to 1 mm."),
-    js=["vl11-toc-do-am.js?v=1"],
+    js=["vl11-toc-do-am.js?v=2"],
 ))

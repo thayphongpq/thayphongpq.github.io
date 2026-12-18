@@ -4,7 +4,7 @@
   const $ = function (id) { return document.getElementById(id); };
   const BAN_KINH = 2.0, E_MIENG = 0.6 * BAN_KINH, LMAX = 100; // cm; hiệu chỉnh miệng ống 0,6r
   const cv = $("cv"), dt = $("dt"), du = [];
-  let ctx = MP.ve(cv, 640, 300), ctxDt = MP.ve(dt, 640, 260), tau = 0;
+  let ctx = MP.ve(cv, 640, 300), ctxDt = MP.ve(dt, 640, 260), tau = 0, daQuet = null;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   const tanSo = function () { return +$("f").value; }, nhietDo = function () { return +$("t").value; }, l = function () { return +$("l").value; };
   function vAm() { return 331.3 * Math.sqrt(1 + nhietDo() / 273.15); } // m/s
@@ -51,8 +51,8 @@
     c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#17283b";
     c.fillText(MP.t("Dịch pit-tông, tìm vị trí nghe âm to nhất", "Move the piston and find where the sound is loudest"), X0 - 50, 34, 520);
     c.fillStyle = "#8995a2"; c.font = "11px 'Be Vietnam Pro', Arial";
-    c.fillText(MP.t("Loa nối máy phát tần số", "Speaker on a signal generator"), X0 - 50, 56, 300);
-    c.fillText(MP.t("Ống cộng hưởng, pit-tông kín một đầu", "Resonance tube closed by a piston"), X0 + 230, 56, 260);
+    c.fillText(MP.t("Loa nối máy phát tần số", "Speaker on a signal generator"), X0 - 50, 56, 520);
+    c.fillText(MP.t("Ống cộng hưởng, một đầu kín bằng pit-tông", "Resonance tube closed at one end by a piston"), 110, 280, 480);
     soLieu();
   }
   function soLieu() {
@@ -60,15 +60,19 @@
       "<div><small>" + MP.t("Nhiệt độ phòng", "Room temperature") + "</small><b>" + f(nhietDo(), 0) + " °C</b></div>";
   }
   function doThi() {
-    const d = []; for (let x = 0; x <= LMAX; x += 0.1) d.push([x, 20 * Math.log10(bienDo(x) / BD_MAX)]);
+    // Chỉ vẽ phần pit-tông đã đi qua, như khi đo thật: học sinh phải tự dò đỉnh.
+    const khoa = tanSo() + "|" + nhietDo();
+    if (!daQuet || daQuet.khoa !== khoa) daQuet = { khoa: khoa, a: l(), b: l() };
+    daQuet.a = Math.min(daQuet.a, l()); daQuet.b = Math.max(daQuet.b, l());
+    const d = []; for (let x = daQuet.a; x <= daQuet.b + 1e-9; x += 0.1) d.push([x, 20 * Math.log10(bienDo(x) / BD_MAX)]);
     const cac = [{ kieu: "duong", diem: d, mau: "#2a5d8f", day: 2 }];
     const cung = du.filter(function (z) { return z.f === tanSo() && z.t === nhietDo(); });
     if (cung.length) cac.push({ kieu: "diem", diem: cung.map(function (z) { return [z.l, 20 * Math.log10(z.A)]; }), mau: "#0b7a75", r: 5 });
     cac.push({ kieu: "diem", diem: [[l(), 20 * Math.log10(bienDo(l()) / BD_MAX)]], mau: "#c8441b", r: 6 });
     MP.doThi(ctxDt, { x: 64, y: 14, w: 556, h: 206 }, { xMin: 0, xMax: LMAX, yMin: -30, yMax: 2, soLeX: 0, soLeY: 0, tenX: "l (cm)", tenY: MP.t("mức âm (dB)", "level (dB)") }, cac);
     const cap = cacCap();
-    let vi = "Các đỉnh là vị trí cộng hưởng: khoảng cách hai đỉnh liền nhau bằng nửa bước sóng. Ghi hai vị trí âm to liền nhau để tính v = 2f(l₂ − l₁).";
-    let en = "The peaks are the resonance positions: two neighbouring peaks are half a wavelength apart. Record two neighbouring loud positions to work out v = 2f(l₂ − l₁).";
+    let vi = "Đồ thị chỉ hiện đoạn pit-tông đã đi qua. Các đỉnh là vị trí cộng hưởng, hai đỉnh liền nhau cách nhau nửa bước sóng. Ghi hai vị trí âm to liền nhau để tính v = 2f(l₂ − l₁).";
+    let en = "The graph shows only the part the piston has passed over. The peaks are the resonance positions, half a wavelength apart. Record two neighbouring loud positions to work out v = 2f(l₂ − l₁).";
     if (cap.length) {
       const z = cap[cap.length - 1];
       vi = "Lần đo cuối: λ = 2(l₂ − l₁) = " + MP.so(z.lam, 1) + " cm, v = λf = " + MP.so(z.v, 0) + " m/s. Tốc độ âm trong không khí ở " + z.t + " °C khoảng " + MP.so(331.3 * Math.sqrt(1 + z.t / 273.15), 0) + " m/s.";

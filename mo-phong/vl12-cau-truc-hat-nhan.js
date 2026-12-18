@@ -63,27 +63,25 @@
     });
     c.strokeStyle = "rgba(42,93,143,.8)"; c.setLineDash([6, 5]); c.beginPath(); c.moveTo(xc, 344); c.lineTo(xc + 22, 344); c.stroke(); c.setLineDash([]);
     c.fillText("R = R₀A^⅓", xc + 28, 348);
-    c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Hạt nhân ", "Nucleus of ") + MP.t(dv[3], dv[4]), 16, 22, 390);
+    c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Hạt nhân " + dv[3], "Nucleus of " + dv[4]), 16, 22, 390);
     c.fillStyle = "#8995a2"; c.font = "11px 'Be Vietnam Pro', Arial";
     c.fillText(cam.phang ? MP.t("Hình phẳng (2D)", "Flat view (2D)") : MP.t("Kéo trên hình để xoay", "Drag the picture to rotate"), 16, 38, 390);
     // kí hiệu hạt nhân
     const x = 430;
     MP.bong(c); c.fillStyle = "#fff"; c.beginPath(); c.roundRect(x - 10, 16, 200, 112, 12); c.fill(); MP.bong(c, 0); c.strokeStyle = "#d5dee8"; c.stroke();
     c.fillStyle = "#0f2a44"; c.font = "700 56px Cambria, 'Times New Roman', serif"; c.textAlign = "left";
-    const rongKi = c.measureText(dv[0]).width;
-    c.fillText(dv[0], x + 70, 96);
+        c.fillText(dv[0], x + 70, 96);
     c.font = "700 22px Cambria, 'Times New Roman', serif"; c.textAlign = "right";
     c.fillStyle = "#2a5d8f"; c.fillText(String(A), x + 64, 56);
     c.fillStyle = "#c8441b"; c.fillText(String(Z), x + 64, 104);
     c.textAlign = "left"; c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
-    c.fillText(MP.t("A: số khối", "A: mass number"), x + 78 + rongKi, 52, 110 - rongKi);
-    c.fillText(MP.t("Z: số proton", "Z: proton number"), x + 78 + rongKi, 104, 110 - rongKi);
+    c.fillText(MP.t("A: số khối · Z: số proton", "A: mass number · Z: proton number"), x - 10, 144, 200);
     // số liệu
-    const dong = [[MP.t("Số proton", "Protons") + " Z", String(Z)], [MP.t("Số nơtron", "Neutrons") + " N = A − Z", String(N)],
-      [MP.t("Điện tích", "Charge") + " Q = Ze", f(Z * E * 1e19, 1) + "·10⁻¹⁹ C"], [MP.t("Bán kính", "Radius") + " R", f(R, 2) + " fm"]];
+    const dong = [[MP.t("Số proton", "Protons") + " Z", String(Z)], [MP.t("Số nơtron", "Neutrons") + " N", String(N)],
+      [MP.t("Điện tích", "Charge") + " Q", f(Z * E * 1e19, 1) + "·10⁻¹⁹ C"], [MP.t("Bán kính", "Radius") + " R", f(R, 2) + " fm"]];
     dong.forEach(function (o, i) {
-      c.fillStyle = "#5b6b7a"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(o[0], x - 10, 158 + i * 26, 120);
-      c.fillStyle = "#0f2a44"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(o[1], x + 190, 158 + i * 26, 76);
+      c.fillStyle = "#5b6b7a"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(o[0], x - 10, 170 + i * 26, 124);
+      c.fillStyle = "#0f2a44"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(o[1], x + 190, 170 + i * 26, 76);
     });
     c.textAlign = "left";
     soLieu();
