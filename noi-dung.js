@@ -1121,9 +1121,9 @@ const THI_NGHIEM_AO = [
   { ten: "Giao thoa sóng", phet: "wave-interference", thay: "vl11-giao-thoa.html", lop: "11", chuDe: "Chương II. Sóng · Bài 12. Giao thoa sóng", moTa: "Giao thoa sóng nước và giao thoa ánh sáng qua hai khe." },
   { ten: "Điện tích và điện trường", phet: "charges-and-fields", thay: "vl11-dien-truong.html", lop: "11", chuDe: "Chương III. Điện trường · Bài 17. Khái niệm điện trường", moTa: "Đặt điện tích, quan sát đường sức và cường độ điện trường." },
   { ten: "Tụ điện", phet: "capacitor-lab-basics", thay: "vl11-tu-dien.html", lop: "11", chuDe: "Chương III. Điện trường · Bài 21. Tụ điện", moTa: "Điện dung phụ thuộc diện tích bản, khoảng cách giữa hai bản." },
-  { ten: "Lắp mạch điện một chiều", phet: "circuit-construction-kit-dc", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 22. Cường độ dòng điện", moTa: "Lắp mạch nối tiếp, song song; đo cường độ dòng điện, hiệu điện thế." },
+  { ten: "Lắp mạch điện một chiều", phet: "circuit-construction-kit-dc", thay: "vl11-mach-dien.html", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 22. Cường độ dòng điện", moTa: "Lắp mạch nối tiếp, song song; đo cường độ dòng điện, hiệu điện thế." },
   { ten: "Định luật Ohm", phet: "ohms-law", thay: "vl11-dinh-luat-ohm.html", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 23. Điện trở. Định luật Ohm", moTa: "Quan hệ giữa U, I và R." },
-  { ten: "Điện trở của dây dẫn", phet: "resistance-in-a-wire", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 23. Điện trở. Định luật Ohm", moTa: "Điện trở phụ thuộc chiều dài, tiết diện và điện trở suất." },
+  { ten: "Điện trở của dây dẫn", phet: "resistance-in-a-wire", thay: "vl11-mach-dien.html", lop: "11", chuDe: "Chương IV. Dòng điện. Mạch điện · Bài 23. Điện trở. Định luật Ohm", moTa: "Điện trở phụ thuộc chiều dài, tiết diện và điện trở suất." },
 
   // ----- Vật lý 12 -----
   { ten: "Các thể của chất", phet: "states-of-matter-basics", thay: "vl12-cau-truc-chat.html", lop: "12", chuDe: "Chương I. Vật lí nhiệt · Bài 1. Cấu trúc của chất. Sự chuyển thể", moTa: "Chuyển động phân tử ở thể rắn, lỏng, khí; sự chuyển thể." },
@@ -1141,7 +1141,7 @@ const THI_NGHIEM_AO = [
   { ten: "Lực đẩy Ác-si-mét", phet: "buoyancy", thay: "vl10-ap-suat-chat-long.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Vật nổi, vật chìm; độ lớn lực đẩy Ác-si-mét." },
   { ten: "Áp suất chất lỏng, bình thông nhau", phet: "under-pressure", thay: "vl10-ap-suat-chat-long.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 2", moTa: "Áp suất phụ thuộc độ sâu; bình có hình dạng khác nhau." },
   { ten: "Cơ năng và bảo toàn cơ năng", phet: "energy-skate-park-basics", thay: "vl10-co-nang.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 3", moTa: "Động năng, thế năng, cơ năng; ảnh hưởng của ma sát." },
-  { ten: "Mạch điện nối tiếp, song song", phet: "circuit-construction-kit-dc", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 4", moTa: "Lắp mạch, mắc vôn kế, ampe kế; chập mạch." }
+  { ten: "Mạch điện nối tiếp, song song", phet: "circuit-construction-kit-dc", thay: "vl11-mach-dien.html", lop: "HSG", cap: "THCS", chuDe: "Chuyên đề 4", moTa: "Lắp mạch, mắc vôn kế, ampe kế; chập mạch." }
 ];
 
 /* ---------- HỌC THÊM BẰNG TIẾNG ANH (hiện ở cuối trang "Học song ngữ") ---------- */

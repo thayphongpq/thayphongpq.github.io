@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bàn lắp mạch điện một chiều (3D) | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D bàn thí nghiệm mạch điện: nguồn có suất điện động và điện trở trong, khoá K, ampe kế, vôn kế, điện trở R₁ và dây dẫn R₂ = ρl/S mắc nối tiếp hoặc song song; chấm sáng chỉ chiều dòng điện; đo U, I, kiểm chứng định luật Ohm và điện trở của dây dẫn (Vật lí 11, Bài 22–23 – Kết nối tri thức; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Bàn lắp mạch điện một chiều (3D)</span><span class="en">DC circuit bench (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 22: Cường độ dòng điện; Bài 23: Điện trở. Định luật Ohm (Kết nối tri thức); ôn HSG THCS: mạch nối tiếp, song song</span><span class="en dong">Physics 11 – Lessons 22–23: Current; resistance and Ohm's law; lower-secondary review: series and parallel circuits</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Hình 3D bảng gỗ có nguồn điện, khoá K, ampe kế, điện trở R1, cuộn dây R2 và vôn kế nối bằng dây đỏ"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đặc tuyến U – I</span><span class="en">U–I characteristic</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị hiệu điện thế theo cường độ dòng điện của R1 và R2, các lần đo là chấm"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="E"><span><span class="vi">Suất điện động</span><span class="en">EMF</span>, E</span><output id="E-ra">6,0 V</output></label>
+          <input type="range" id="E" min="1.5" max="12" step="0.5" value="6">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Điện trở trong</span><span class="en">Internal resistance</span>, r</span><output id="r-ra">0,5 Ω</output></label>
+          <input type="range" id="r" min="0" max="2" step="0.1" value="0.5">
+        </div>
+        <div class="dk-dong">
+          <label for="R1"><span><span class="vi">Điện trở</span><span class="en">Resistor</span>, R₁</span><output id="R1-ra">10,0 Ω</output></label>
+          <input type="range" id="R1" min="1" max="50" step="0.5" value="10">
+        </div>
+        <label for="day"><span class="vi">Dây dẫn R₂</span><span class="en">Wire R₂</span></label>
+        <select id="day"><option>Nichrome · nichrome (ρ = 1,1·10⁻⁶ Ω·m)</option><option>Constantan · constantan (ρ = 0,5·10⁻⁶ Ω·m)</option></select>
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Chiều dài dây</span><span class="en">Wire length</span>, l</span><output id="l-ra">1,00 m</output></label>
+          <input type="range" id="l" min="0.1" max="2" step="0.05" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="S"><span><span class="vi">Tiết diện dây</span><span class="en">Cross-section</span>, S</span><output id="S-ra">0,20 mm²</output></label>
+          <input type="range" id="S" min="0.1" max="1" step="0.05" value="0.2">
+        </div>
+        <label for="kieu"><span class="vi">Cách mắc R₁, R₂</span><span class="en">How R₁ and R₂ are joined</span></label>
+        <select id="kieu"><option>Nối tiếp · series</option><option>Song song · parallel</option></select>
+        <label for="vk"><span class="vi">Vôn kế mắc vào</span><span class="en">Voltmeter across</span></label>
+        <select id="vk"><option>R₁</option><option>R₂</option><option>Hai cực nguồn · source terminals</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="K"><span class="vi">Mở khoá K</span><span class="en">Open switch K</span></button>
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Mạch</span><span class="en">Circuit</span></th><th>R₁ (Ω)</th><th>R₂ (Ω)</th><th><span class="vi">Vôn kế đo</span><span class="en">Voltmeter on</span></th><th>U (V)</th><th><span class="vi">I qua phần tử (A)</span><span class="en">I through it (A)</span></th><th>U/I (Ω)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo cường độ dòng điện và hiệu điện thế trong mạch nối tiếp, song song; kiểm chứng định luật Ohm U = IR, công thức điện trở tương đương, điện trở dây dẫn R = ρl/S và định luật Ohm cho toàn mạch I = E/(R_N + r).</span><span class="en dong">Measure current and voltage in series and parallel circuits; check Ohm's law U = IR, the formulas for combined resistance, the resistance of a wire R = ρl/S and Ohm's law for the whole circuit I = E/(R + r).</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Mạch nối tiếp, vôn kế vào R₁. Đổi E = 3, 6, 9, 12 V, mỗi lần ghi số đo. Vẽ đồ thị U theo I và tìm R₁.</span><span class="en dong">Series circuit, voltmeter across R₁. Set E = 3, 6, 9 and 12 V and record each time. Plot U against I and find R₁.</span></li>
+          <li><span class="vi">Vôn kế vào R₂. Giữ S, đổi l = 0,5; 1; 1,5; 2 m. R₂ thay đổi thế nào theo l? Sau đó giữ l, đổi S.</span><span class="en dong">Voltmeter across R₂. Keep S fixed and set l = 0.5, 1, 1.5 and 2 m. How does R₂ change with l? Then keep l fixed and change S.</span></li>
+          <li><span class="vi">Chuyển sang song song. So sánh I với I₁ + I₂ và so sánh U₁, U₂.</span><span class="en dong">Switch to parallel. Compare I with I₁ + I₂, and compare U₁ with U₂.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Với E = 6 V, r = 0,5 Ω, R₁ = 10 Ω, R₂ = 5,5 Ω mắc nối tiếp, tính I và U₁. Kiểm tra bằng mô phỏng.</span><span class="en dong">With E = 6 V, r = 0.5 Ω, R₁ = 10 Ω and R₂ = 5.5 Ω in series, work out I and U₁. Check with the simulation.</span></li>
+          <li><span class="vi">Vì sao hiệu điện thế giữa hai cực nguồn nhỏ hơn suất điện động khi khoá K đóng?</span><span class="en dong">Why is the voltage across the source terminals less than the EMF when switch K is closed?</span></li>
+          <li><span class="vi">Muốn dây R₂ có điện trở gấp đôi mà vẫn giữ chiều dài, phải đổi tiết diện thế nào?</span><span class="en dong">To double the resistance of wire R₂ without changing its length, how must the cross-section change?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Ampe kế và vôn kế coi là lí tưởng, dây nối có điện trở không đáng kể, điện trở không đổi theo nhiệt độ. Điện trở suất ở 20 °C: nichrome 1,1·10⁻⁶ Ω·m, constantan 0,5·10⁻⁶ Ω·m. Đồng hồ đọc đến 0,01 A và 0,01 V.</span><span class="en dong">Simulation written for Góc Lý - Tin. The ammeter and voltmeter are ideal, the connecting wires have negligible resistance and resistance does not change with temperature. Resistivity at 20 °C: nichrome 1.1×10⁻⁶ Ω·m, constantan 0.5×10⁻⁶ Ω·m. The meters read to 0.01 A and 0.01 V.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl11-mach-dien.js?v=1"></script>
+</body>
+</html>

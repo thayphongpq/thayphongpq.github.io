@@ -1511,3 +1511,41 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. g = 9.8 m/s², pₐ = 1.013×10⁵ Pa; densities: water 1000, cooking oil 800, seawater 1030, mercury 13 600, aluminium 2700, iron 7800, copper 8900, wood 600 kg/m³. The tank is wide, so the rise in liquid level is ignored. The pressure gauge reads to 10 Pa and the spring balance to 0.01 N."),
     js=["ba-chieu.js?v=1", "vl10-ap-suat-chat-long.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl11-mach-dien", lop="11",
+    ten=("Bàn lắp mạch điện một chiều (3D)", "DC circuit bench (3D)"),
+    mo_ta="Mô phỏng 3D bàn thí nghiệm mạch điện: nguồn có suất điện động và điện trở trong, khoá K, ampe kế, vôn kế, điện trở R₁ và dây dẫn R₂ = ρl/S mắc nối tiếp hoặc song song; chấm sáng chỉ chiều dòng điện; đo U, I, kiểm chứng định luật Ohm và điện trở của dây dẫn (Vật lí 11, Bài 22–23 – Kết nối tri thức; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 22: Cường độ dòng điện; Bài 23: Điện trở. Định luật Ohm (Kết nối tri thức); ôn HSG THCS: mạch nối tiếp, song song", "Physics 11 – Lessons 22–23: Current; resistance and Ohm's law; lower-secondary review: series and parallel circuits"),
+    hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D bảng gỗ có nguồn điện, khoá K, ampe kế, điện trở R1, cuộn dây R2 và vôn kế nối bằng dây đỏ"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị hiệu điện thế theo cường độ dòng điện của R1 và R2, các lần đo là chấm", tieu=("Đặc tuyến U – I", "U–I characteristic"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("E", "Suất điện động", "EMF", "E", 1.5, 12, 0.5, 6, "6,0 V"),
+        truot("r", "Điện trở trong", "Internal resistance", "r", 0, 2, 0.1, 0.5, "0,5 Ω"),
+        truot("R1", "Điện trở", "Resistor", "R₁", 1, 50, 0.5, 10, "10,0 Ω"),
+        '''        <label for="day">''' + hai("Dây dẫn R₂", "Wire R₂") + '''</label>
+        <select id="day"><option>Nichrome · nichrome (ρ = 1,1·10⁻⁶ Ω·m)</option><option>Constantan · constantan (ρ = 0,5·10⁻⁶ Ω·m)</option></select>''',
+        truot("l", "Chiều dài dây", "Wire length", "l", 0.1, 2, 0.05, 1, "1,00 m"),
+        truot("S", "Tiết diện dây", "Cross-section", "S", 0.1, 1, 0.05, 0.2, "0,20 mm²"),
+        '''        <label for="kieu">''' + hai("Cách mắc R₁, R₂", "How R₁ and R₂ are joined") + '''</label>
+        <select id="kieu"><option>Nối tiếp · series</option><option>Song song · parallel</option></select>
+        <label for="vk">''' + hai("Vôn kế mắc vào", "Voltmeter across") + '''</label>
+        <select id="vk"><option>R₁</option><option>R₂</option><option>Hai cực nguồn · source terminals</option></select>''',
+        hangNut(nut("K", "Mở khoá K", "Open switch K"), nut("ghi", "Ghi số đo", "Record reading", "phu")),
+        hangNut(nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Mạch", "Circuit"), "R₁ (Ω)", "R₂ (Ω)", hai("Vôn kế đo", "Voltmeter on"), "U (V)", hai("I qua phần tử (A)", "I through it (A)"), "U/I (Ω)"],
+    phieu=dict(
+        muc_tieu=("Đo cường độ dòng điện và hiệu điện thế trong mạch nối tiếp, song song; kiểm chứng định luật Ohm U = IR, công thức điện trở tương đương, điện trở dây dẫn R = ρl/S và định luật Ohm cho toàn mạch I = E/(R_N + r).",
+                  "Measure current and voltage in series and parallel circuits; check Ohm's law U = IR, the formulas for combined resistance, the resistance of a wire R = ρl/S and Ohm's law for the whole circuit I = E/(R + r)."),
+        buoc=[("Mạch nối tiếp, vôn kế vào R₁. Đổi E = 3, 6, 9, 12 V, mỗi lần ghi số đo. Vẽ đồ thị U theo I và tìm R₁.", "Series circuit, voltmeter across R₁. Set E = 3, 6, 9 and 12 V and record each time. Plot U against I and find R₁."),
+              ("Vôn kế vào R₂. Giữ S, đổi l = 0,5; 1; 1,5; 2 m. R₂ thay đổi thế nào theo l? Sau đó giữ l, đổi S.", "Voltmeter across R₂. Keep S fixed and set l = 0.5, 1, 1.5 and 2 m. How does R₂ change with l? Then keep l fixed and change S."),
+              ("Chuyển sang song song. So sánh I với I₁ + I₂ và so sánh U₁, U₂.", "Switch to parallel. Compare I with I₁ + I₂, and compare U₁ with U₂.")],
+        cau_hoi=[("Với E = 6 V, r = 0,5 Ω, R₁ = 10 Ω, R₂ = 5,5 Ω mắc nối tiếp, tính I và U₁. Kiểm tra bằng mô phỏng.", "With E = 6 V, r = 0.5 Ω, R₁ = 10 Ω and R₂ = 5.5 Ω in series, work out I and U₁. Check with the simulation."),
+                 ("Vì sao hiệu điện thế giữa hai cực nguồn nhỏ hơn suất điện động khi khoá K đóng?", "Why is the voltage across the source terminals less than the EMF when switch K is closed?"),
+                 ("Muốn dây R₂ có điện trở gấp đôi mà vẫn giữ chiều dài, phải đổi tiết diện thế nào?", "To double the resistance of wire R₂ without changing its length, how must the cross-section change?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Ampe kế và vôn kế coi là lí tưởng, dây nối có điện trở không đáng kể, điện trở không đổi theo nhiệt độ. Điện trở suất ở 20 °C: nichrome 1,1·10⁻⁶ Ω·m, constantan 0,5·10⁻⁶ Ω·m. Đồng hồ đọc đến 0,01 A và 0,01 V.",
+          "Simulation written for Góc Lý - Tin. The ammeter and voltmeter are ideal, the connecting wires have negligible resistance and resistance does not change with temperature. Resistivity at 20 °C: nichrome 1.1×10⁻⁶ Ω·m, constantan 0.5×10⁻⁶ Ω·m. The meters read to 0.01 A and 0.01 V."),
+    js=["ba-chieu.js?v=1", "vl11-mach-dien.js?v=1"],
+))
