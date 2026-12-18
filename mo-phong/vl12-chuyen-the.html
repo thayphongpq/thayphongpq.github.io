@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đun một lượng nước đá ở −20 °C bằng bếp điện cho tới khi hoá hơi hết: nhiệt kế, đồ thị nhiệt độ theo thời gian với hai đoạn nằm ngang khi nóng chảy và sôi; tính Q = mcΔt, Q = λm, Q = Lm (Vật lí 12, Bài 4, 5, 6 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi</span><span class="en">Heating ice – specific heat, latent heat of fusion and vaporisation</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 4: Nhiệt dung riêng; Bài 5: Nhiệt nóng chảy riêng; Bài 6: Nhiệt hoá hơi riêng (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lessons 4, 5 and 6: Specific heat capacity; specific latent heat of fusion; specific latent heat of vaporisation</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Cốc chứa nước đá và nước trên bếp điện, nhiệt kế bên cạnh, bọt và hơi khi sôi"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Nhiệt độ theo thời gian</span><span class="en">Temperature against time</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị nhiệt độ theo thời gian khi đun"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng nước đá</span><span class="en">Mass of ice</span>, m</span><output id="m-ra">200 g</output></label>
+          <input type="range" id="m" min="0.1" max="0.5" step="0.05" value="0.2">
+        </div>
+        <div class="dk-dong">
+          <label for="p"><span><span class="vi">Công suất bếp</span><span class="en">Heater power</span>, P</span><output id="p-ra">500 W</output></label>
+          <input type="range" id="p" min="200" max="1000" step="50" value="500">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Bật bếp</span><span class="en">Switch on</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Thời gian (s)</span><span class="en">Time (s)</span></th><th>Q (kJ)</th><th>t (°C)</th><th><span class="vi">Trạng thái</span><span class="en">State</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nêu được nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng; vận dụng Q = mcΔt, Q = λm, Q = Lm; giải thích vì sao nhiệt độ không đổi khi chuyển thể.</span><span class="en dong">Describe specific heat capacity and the specific latent heats of fusion and vaporisation; use Q = mcΔt, Q = λm and Q = Lm; explain why the temperature stays the same during a change of state.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt m = 200 g, P = 500 W, bấm Bật bếp. Ghi số đo khi bắt đầu và khi kết thúc mỗi đoạn trên đồ thị.</span><span class="en dong">Set m = 200 g and P = 500 W, then press Switch on. Record a reading at the start and end of each part of the graph.</span></li>
+          <li><span class="vi">Từ thời gian của đoạn nóng chảy, tính λ = P·Δt/m. So với 3,4·10⁵ J/kg.</span><span class="en dong">From the length of the melting part, work out λ = PΔt/m. Compare it with 3.4·10⁵ J/kg.</span></li>
+          <li><span class="vi">Từ đoạn nước nóng lên từ 0 °C đến 100 °C, tính c = P·Δt/(m·100). Từ đoạn sôi, tính L.</span><span class="en dong">From the part where water warms from 0 °C to 100 °C, work out c = PΔt/(m × 100). From the boiling part, work out L.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao trong khi nước đá tan, bếp vẫn cung cấp nhiệt mà nhiệt độ không tăng?</span><span class="en dong">While the ice is melting the heater still supplies heat. Why does the temperature not rise?</span></li>
+          <li><span class="vi">Vì sao đoạn sôi dài hơn nhiều so với đoạn nóng chảy?</span><span class="en dong">Why is the boiling part so much longer than the melting part?</span></li>
+          <li><span class="vi">Thực tế, nhiệt lượng bếp toả ra có truyền hết cho nước không? Kết quả đo λ, c, L sẽ lớn hơn hay nhỏ hơn giá trị thật?</span><span class="en dong">In real life does all the heater's heat go into the water? Would your measured λ, c and L come out larger or smaller than the true values?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Lấy c nước đá = 2 100 J/(kg·K), c nước = 4 200 J/(kg·K), λ = 3,4·10⁵ J/kg, L = 2,3·10⁶ J/kg; áp suất khí quyển chuẩn; coi toàn bộ nhiệt của bếp truyền cho nước đá, nước. Thời gian chạy nhanh 20 lần so với thực, số đo hiển thị theo thời gian thực.</span><span class="en dong">Simulation written for Góc Lý - Tin. Uses c(ice) = 2100 J/(kg·K), c(water) = 4200 J/(kg·K), λ = 3.4·10⁵ J/kg and L = 2.3·10⁶ J/kg at standard atmospheric pressure; all the heater's heat is taken to go into the ice and water. The animation runs 20 times faster than real; the readings show real time.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-chuyen-the.js?v=1"></script>
+</body>
+</html>

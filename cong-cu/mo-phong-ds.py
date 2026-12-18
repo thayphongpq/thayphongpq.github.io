@@ -771,7 +771,7 @@ DS.append(dict(
                  ("Phát biểu quy tắc bàn tay trái và áp dụng cho hình mô phỏng.", "State the left-hand rule and apply it to the picture in the simulation.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Khung dây nặng 0,200 N; chỉ cạnh dưới dài L nằm trong từ trường đều nên chỉ cạnh này chịu lực từ thẳng đứng F = BIL sinθ (lực lên hai cạnh bên triệt tiêu nhau). Dòng điện sang phải, B hướng vào trong thì lực hướng lên và lực kế chỉ P − F. Độ dãn lò xo được phóng to để dễ nhìn.",
           "Simulation written for Góc Lý - Tin. The frame weighs 0.200 N; only the bottom side of length L is in the uniform field, so only it feels the vertical force F = BIL sinθ (the forces on the two sides cancel). With the current to the right and B into the page, the force is upward and the balance reads P − F. The spring stretch is exaggerated to be easy to see."),
-    js=["vl12-luc-tu.js?v=2"],
+    js=["vl12-luc-tu.js?v=3"],
 ))
 
 DS.append(dict(
@@ -803,4 +803,33 @@ DS.append(dict(
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Khung N vòng, diện tích S quay đều với tốc độ góc ω = 2πn quanh trục vuông góc với B; góc giữa pháp tuyến và B là α = ωt nên Φ = NBS cos ωt và e = −dΦ/dt = NBSω sin ωt. Hình quay chậm 5 lần so với thực để dễ nhìn; số đo và đồ thị tính theo tốc độ thực.",
           "Simulation written for Góc Lý - Tin. A coil of N turns and area S spins at ω = 2πn about an axis perpendicular to B; the angle between its normal and B is α = ωt, so Φ = NBS cos ωt and e = −dΦ/dt = NBSω sin ωt. The picture turns 5 times slower than real so it is easy to follow; readings and graphs use the real rate."),
     js=["vl12-may-phat-dien.js?v=1"],
+))
+
+DS.append(dict(
+    tep="vl12-chuyen-the", lop="12",
+    ten=("Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi", "Heating ice – specific heat, latent heat of fusion and vaporisation"),
+    mo_ta="Mô phỏng đun một lượng nước đá ở −20 °C bằng bếp điện cho tới khi hoá hơi hết: nhiệt kế, đồ thị nhiệt độ theo thời gian với hai đoạn nằm ngang khi nóng chảy và sôi; tính Q = mcΔt, Q = λm, Q = Lm (Vật lí 12, Bài 4, 5, 6 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 4: Nhiệt dung riêng; Bài 5: Nhiệt nóng chảy riêng; Bài 6: Nhiệt hoá hơi riêng (Kết nối tri thức)", "Physics 12 – Lessons 4, 5 and 6: Specific heat capacity; specific latent heat of fusion; specific latent heat of vaporisation"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Cốc chứa nước đá và nước trên bếp điện, nhiệt kế bên cạnh, bọt và hơi khi sôi"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị nhiệt độ theo thời gian khi đun", tieu=("Nhiệt độ theo thời gian", "Temperature against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("m", "Khối lượng nước đá", "Mass of ice", "m", 0.1, 0.5, 0.05, 0.2, "200 g"),
+        truot("p", "Công suất bếp", "Heater power", "P", 200, 1000, 50, 500, "500 W"),
+        hangNut(nut("chay", "Bật bếp", "Switch on"), nut("lai", "Làm lại", "Start again", "phu")),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Thời gian (s)", "Time (s)"), "Q (kJ)", "t (°C)", hai("Trạng thái", "State")],
+    phieu=dict(
+        muc_tieu=("Nêu được nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng; vận dụng Q = mcΔt, Q = λm, Q = Lm; giải thích vì sao nhiệt độ không đổi khi chuyển thể.",
+                  "Describe specific heat capacity and the specific latent heats of fusion and vaporisation; use Q = mcΔt, Q = λm and Q = Lm; explain why the temperature stays the same during a change of state."),
+        buoc=[("Đặt m = 200 g, P = 500 W, bấm Bật bếp. Ghi số đo khi bắt đầu và khi kết thúc mỗi đoạn trên đồ thị.", "Set m = 200 g and P = 500 W, then press Switch on. Record a reading at the start and end of each part of the graph."),
+              ("Từ thời gian của đoạn nóng chảy, tính λ = P·Δt/m. So với 3,4·10⁵ J/kg.", "From the length of the melting part, work out λ = PΔt/m. Compare it with 3.4·10⁵ J/kg."),
+              ("Từ đoạn nước nóng lên từ 0 °C đến 100 °C, tính c = P·Δt/(m·100). Từ đoạn sôi, tính L.", "From the part where water warms from 0 °C to 100 °C, work out c = PΔt/(m × 100). From the boiling part, work out L.")],
+        cau_hoi=[("Vì sao trong khi nước đá tan, bếp vẫn cung cấp nhiệt mà nhiệt độ không tăng?", "While the ice is melting the heater still supplies heat. Why does the temperature not rise?"),
+                 ("Vì sao đoạn sôi dài hơn nhiều so với đoạn nóng chảy?", "Why is the boiling part so much longer than the melting part?"),
+                 ("Thực tế, nhiệt lượng bếp toả ra có truyền hết cho nước không? Kết quả đo λ, c, L sẽ lớn hơn hay nhỏ hơn giá trị thật?", "In real life does all the heater's heat go into the water? Would your measured λ, c and L come out larger or smaller than the true values?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Lấy c nước đá = 2 100 J/(kg·K), c nước = 4 200 J/(kg·K), λ = 3,4·10⁵ J/kg, L = 2,3·10⁶ J/kg; áp suất khí quyển chuẩn; coi toàn bộ nhiệt của bếp truyền cho nước đá, nước. Thời gian chạy nhanh 20 lần so với thực, số đo hiển thị theo thời gian thực.",
+          "Simulation written for Góc Lý - Tin. Uses c(ice) = 2100 J/(kg·K), c(water) = 4200 J/(kg·K), λ = 3.4·10⁵ J/kg and L = 2.3·10⁶ J/kg at standard atmospheric pressure; all the heater's heat is taken to go into the ice and water. The animation runs 20 times faster than real; the readings show real time."),
+    js=["vl12-chuyen-the.js?v=1"],
 ))

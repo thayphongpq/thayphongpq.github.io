@@ -48,7 +48,7 @@
     const hx = 540, hy = 210; c.fillStyle = "#fff"; c.beginPath(); c.roundRect(hx - 80, hy - 62, 160, 124, 10); c.fill(); c.strokeStyle = "#c9d3dd"; c.stroke();
     c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Nhìn từ trên", "Seen from above"), hx, hy - 46, 150);
     c.strokeStyle = "#b5651d"; c.lineWidth = 4; c.beginPath(); c.moveTo(hx - 55, hy + 10); c.lineTo(hx + 55, hy + 10); c.stroke(); c.lineWidth = 1;
-    const g = -s.th * Math.PI / 180; muiTen(c, hx - 30, hy + 10, hx - 30 + Math.cos(g) * 70, hy + 10 + Math.sin(g) * 70, "#2a5d8f", 2.5);
+    const g = -s.th * Math.PI / 180; muiTen(c, hx - 30, hy + 10, hx - 30 + Math.cos(g) * 52, hy + 10 + Math.sin(g) * 52, "#2a5d8f", 2.5);
     c.strokeStyle = "#0b7a75"; c.beginPath(); c.arc(hx - 30, hy + 10, 22, g, 0); c.stroke();
     c.fillStyle = "#0b7a75"; c.font = "italic 700 14px Cambria, serif"; c.fillText("θ = " + s.th + "°", hx + 25, hy + 40);
     $("so-lieu").innerHTML = "<div><small>F = BIL sinθ</small><b>" + f(s.F * 1000, 1) + " mN</b></div><div><small>" + MP.t("Chiều lực", "Direction") + "</small><b>" + (s.F < 1e-6 ? "–" : (s.len ? MP.t("lên", "up") : MP.t("xuống", "down"))) + "</b></div><div><small>" + MP.t("Lực kế", "Balance") + "</small><b>" + f(s.doc, 3) + " N</b></div>";
