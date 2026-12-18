@@ -8,7 +8,7 @@
   const VAT = [["Nhôm", "Aluminium", 2700, "#c9ced6", "#7d8794"], ["Sắt", "Iron", 7800, "#8a8f98", "#3f444c"], ["Đồng", "Copper", 8900, "#e08a4a", "#8a4512"], ["Gỗ", "Wood", 600, "#c89b5e", "#7a5528"]];
   const cv = $("cv"), dt = $("dt"), du = [];
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, W, 260);
-  const cam = BC.mayQuay(cv, { cx: 320, cy: 250, k: 7.2, yaw: 0.45, pitch: 0.3, f: 120 });
+  const cam = BC.mayQuay(cv, { cx: 300, cy: 205, k: 5.3, yaw: 0.45, pitch: 0.3, f: 120 });
   cam.tuXoay = false;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   function tinh() {
@@ -30,7 +30,7 @@
     return m.map(function (q, i) { const p = q.map(function (r) { return v(r[0], r[1], r[2]); }); return { p: p, z: p.reduce(function (s, r) { return s + r.z; }, 0) / 4, i: i }; });
   }
   function ve() {
-    const s = tinh(), c = ctx, P = function (x, y, z) { return cam.chieu(x, y - 24, z); };
+    const s = tinh(), c = ctx, P = function (x, y, z) { return cam.chieu(x, y - 32, z); };
     MP.nen(c, W, H);
     // bàn
     da(c, [P(-30, 0, -16), P(30, 0, -16), P(30, 0, 16), P(-30, 0, 16)], "rgba(150,120,90,.18)", "rgba(23,40,59,.2)");

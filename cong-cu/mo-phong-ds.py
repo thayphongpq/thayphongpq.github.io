@@ -1509,5 +1509,5 @@ DS.append(dict(
                  ("Vì sao miếng sắt chìm trong nước nhưng nổi trên thuỷ ngân?", "Why does iron sink in water but float on mercury?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. g = 9,8 m/s², pₐ = 1,013·10⁵ Pa; khối lượng riêng: nước 1000, dầu ăn 800, nước biển 1030, thuỷ ngân 13 600, nhôm 2700, sắt 7800, đồng 8900, gỗ 600 kg/m³. Bể rộng nên bỏ qua mực chất lỏng dâng khi nhúng vật. Áp kế đọc đến 10 Pa, lực kế đọc đến 0,01 N.",
           "Simulation written for Góc Lý - Tin. g = 9.8 m/s², pₐ = 1.013×10⁵ Pa; densities: water 1000, cooking oil 800, seawater 1030, mercury 13 600, aluminium 2700, iron 7800, copper 8900, wood 600 kg/m³. The tank is wide, so the rise in liquid level is ignored. The pressure gauge reads to 10 Pa and the spring balance to 0.01 N."),
-    js=["ba-chieu.js?v=1", "vl10-ap-suat-chat-long.js?v=1"],
+    js=["ba-chieu.js?v=1", "vl10-ap-suat-chat-long.js?v=2"],
 ))
