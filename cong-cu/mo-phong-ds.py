@@ -1,0 +1,67 @@
+# Danh sách mô phỏng tạo bằng tao-mo-phong.py (đọc bằng exec, dùng các hàm hai, truot, nut...).
+DS.append(dict(
+    tep="vl10-do-toc-do", lop="10",
+    ten=("Đo tốc độ bằng cổng quang điện", "Measuring speed with light gates"),
+    mo_ta="Mô phỏng thực hành đo tốc độ trung bình và tốc độ tức thời của viên bi lăn trên máng nghiêng bằng hai cổng quang điện (Vật lí 10, Bài 6 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 6: Thực hành đo tốc độ của vật chuyển động (Kết nối tri thức)", "Physics 10 – Lesson 6: Practical – measuring the speed of a moving object"),
+    hinh=[dict(id="cv", w=640, h=320, aria="Máng nghiêng, viên bi, cổng quang A và B, đồng hồ đo thời gian"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị tốc độ đo được tại cổng B theo quãng đường", tieu=("Tốc độ tức thời tại B theo vị trí", "Instantaneous speed at B against position"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        dongHo(chu=("Đồng hồ hiện số, độ chia nhỏ nhất 0,001 s.", "Digital timer, resolution 0.001 s.")),
+        '''        <div class="dk-dong"><label for="che-do">''' + hai("Cách đo", "Timer mode") + '''</label></div>
+        <select id="che-do">
+          <option value="AB">Mode A↔B: thời gian bi đi từ A đến B · time from A to B</option>
+          <option value="B">Mode B: thời gian bi chắn cổng B · time the ball blocks gate B</option>
+        </select>''',
+        truot("goc", "Góc nghiêng máng", "Slope angle", "α", 5, 20, 1, 10, "10°"),
+        truot("xA", "Vị trí cổng A", "Position of gate A", "x<sub>A</sub>", 0.10, 0.40, 0.05, 0.20, "0,20 m"),
+        truot("xB", "Vị trí cổng B", "Position of gate B", "x<sub>B</sub>", 0.30, 0.90, 0.05, 0.60, "0,60 m"),
+        hangNut(nut("tha", "Thả bi", "Release"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "α", hai("Cách đo", "Mode"), "s (m)", "t (s)", "v (m/s)"],
+    phieu=dict(ten=("Phiếu thực hành", "Worksheet"),
+        muc_tieu=("Đo tốc độ trung bình của viên bi giữa hai cổng quang và tốc độ tức thời của bi khi đi qua cổng B.",
+                  "Measure the average speed of the ball between two light gates and its instantaneous speed as it passes gate B."),
+        buoc=[("Chọn Mode A↔B. Đo 3 lần thời gian t bi đi từ A đến B. Tính tốc độ trung bình v = s/t với s = x<sub>B</sub> − x<sub>A</sub>.",
+               "Choose Mode A↔B. Time the ball from A to B three times. Average speed v = s/t, with s = x<sub>B</sub> − x<sub>A</sub>."),
+              ("Chọn Mode B. Đo 3 lần thời gian Δt bi chắn tia sáng ở cổng B. Đường kính bi d = 2,00 cm, tốc độ tức thời v ≈ d/Δt.",
+               "Choose Mode B. Time how long the ball blocks gate B three times. With ball diameter d = 2.00 cm, the instantaneous speed is v ≈ d/Δt."),
+              ("Dời cổng B tới 4 – 5 vị trí khác nhau, đo tốc độ tức thời ở mỗi vị trí và xem đồ thị.",
+               "Move gate B to four or five positions, measure the instantaneous speed at each and look at the graph.")],
+        cau_hoi=[("Vì sao tốc độ trung bình giữa A và B nhỏ hơn tốc độ tức thời tại B?", "Why is the average speed between A and B less than the instantaneous speed at B?"),
+                 ("Δt ở Mode B rất nhỏ (cỡ 0,02 s). Độ chia 0,001 s của đồng hồ gây sai số tỉ đối khoảng bao nhiêu phần trăm?", "Δt in Mode B is very short (about 0.02 s). Roughly what percentage error does the 0.001 s resolution cause?"),
+                 ("Tăng góc nghiêng thì tốc độ tại B thay đổi thế nào? Vì sao?", "How does the speed at B change when the slope is steeper? Why?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Bi thép đường kính 2,00 cm lăn không trượt: a = (5/7)·g·sinα, g = 9,78 m/s²; bỏ qua ma sát lăn. Đồng hồ làm tròn tới 0,001 s.",
+          "Simulation written for Góc Lý - Tin. A 2.00 cm steel ball rolls without slipping: a = (5/7)·g·sinα, g = 9.78 m/s²; rolling friction is ignored. The timer rounds to 0.001 s."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-do-toc-do.js?v=1"],
+))
+DS.append(dict(
+    tep="vl10-bien-doi-deu", lop="10",
+    ten=("Chuyển động thẳng biến đổi đều", "Uniformly accelerated motion"),
+    mo_ta="Mô phỏng chuyển động thẳng biến đổi đều: chọn vận tốc đầu và gia tốc, xem đồ thị v–t, d–t; diện tích dưới đồ thị v–t bằng độ dịch chuyển (Vật lí 10, Bài 8, 9 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 8: Chuyển động biến đổi. Gia tốc; Bài 9: Chuyển động thẳng biến đổi đều (Kết nối tri thức)", "Physics 10 – Lesson 8: Accelerated motion. Acceleration; Lesson 9: Uniformly accelerated motion"),
+    hinh=[dict(id="cv", w=640, h=200, aria="Ô tô chạy trên đường thẳng có vạch chia mét"),
+          dict(id="dt", w=640, h=420, aria="Đồ thị vận tốc và độ dịch chuyển theo thời gian", tieu=("Đồ thị v–t và d–t", "v–t and d–t graphs"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("v0", "Vận tốc đầu", "Initial velocity", "v<sub>0</sub>", -6, 12, 1, 2, "2 m/s"),
+        truot("a", "Gia tốc", "Acceleration", "a", -3, 3, 0.5, 1, "1 m/s²"),
+        chon("dien-tich", "Tô diện tích dưới đồ thị v–t", "Shade the area under the v–t graph"),
+        hangNut(nut("chay", "Chạy", "Run"), nut("lai", "Về t = 0", "Reset", "phu")),
+        soLieu(),
+        '        <p class="cong-thuc" id="pt"></p>',
+    ]),
+    phieu=dict(
+        muc_tieu=("Nhận biết chuyển động nhanh dần, chậm dần qua dấu của a và v; đọc gia tốc từ độ dốc đồ thị v–t, độ dịch chuyển từ diện tích dưới đồ thị.",
+                  "Tell speeding up from slowing down from the signs of a and v; read the acceleration from the gradient of the v–t graph and the displacement from the area under it."),
+        buoc=[("Đặt v<sub>0</sub> = 2 m/s, a = 1 m/s². Chạy và đọc v, d tại t = 4 s. Kiểm tra bằng công thức v = v<sub>0</sub> + at, d = v<sub>0</sub>t + at²/2.",
+               "Set v<sub>0</sub> = 2 m/s, a = 1 m/s². Run and read v and d at t = 4 s. Check with v = v<sub>0</sub> + at and d = v<sub>0</sub>t + at²/2."),
+              ("Đặt v<sub>0</sub> = 8 m/s, a = −2 m/s². Xe dừng lại lúc nào? Sau đó xe chuyển động ra sao?",
+               "Set v<sub>0</sub> = 8 m/s, a = −2 m/s². When does the car stop? What happens after that?"),
+              ("Bật tô diện tích, so sánh diện tích dưới đồ thị v–t với d đọc được.", "Turn on shading and compare the area under the v–t graph with the reading of d.")],
+        cau_hoi=[("Chuyển động là nhanh dần đều khi nào, chậm dần đều khi nào? (Xét dấu a·v.)", "When is the motion speeding up and when is it slowing down? (Look at the sign of a·v.)"),
+                 ("Đồ thị d–t có dạng gì? Độ dốc của nó tại mỗi thời điểm cho biết đại lượng nào?", "What shape is the d–t graph? What does its gradient at each instant tell you?"),
+                 ("Chứng tỏ v² − v<sub>0</sub>² = 2ad bằng số liệu em đọc được.", "Use your readings to show that v² − v<sub>0</sub>² = 2ad.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. v = v₀ + at; d = v₀t + at²/2; trục Ox chiều dương sang phải.",
+          "Simulation written for Góc Lý - Tin. v = v₀ + at; d = v₀t + at²/2; the positive direction is to the right."),
+    js=["loi/co-hoc-10.js?v=1", "vl10-bien-doi-deu.js?v=1"],
+))

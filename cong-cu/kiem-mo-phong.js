@@ -69,5 +69,44 @@ for (const s of [0.1, 0.5, 0.9]) {
   kiem("Một bước dài 2T cho N ≈ N0/4", Math.abs(tong2 / lan - N0 / 4) / (N0 / 4) < 0.02, (tong2 / lan).toFixed(1));
 }
 
+// Cơ học 10 (loi/co-hoc-10.js)
+{
+  const C = require(path.join(goc, "co-hoc-10.js")), g = 9.78;
+  const a = C.aLan(g, 10 * Math.PI / 180);
+  kiem("Bi lăn: a = 5/7·g·sinα", gan(a, 5 / 7 * g * Math.sin(Math.PI / 18), 1e-12), a.toFixed(4) + " m/s²");
+  const dt = C.tChan(0.5, 0.02, a);
+  kiem("Bài 6: d/Δt ≈ tốc độ tức thời tại cổng (lệch < 0,1 %)", Math.abs(0.02 / dt - C.vTai(0.5, a)) / C.vTai(0.5, a) < 1e-3, (0.02 / dt).toFixed(4) + " / " + C.vTai(0.5, a).toFixed(4));
+  kiem("Bài 6: tốc độ TB giữa hai cổng = s/t, bằng (vA + vB)/2", gan(0.4 / (C.tToi(0.6, a) - C.tToi(0.2, a)), (C.vTai(0.2, a) + C.vTai(0.6, a)) / 2, 1e-9));
+  // biến đổi đều: diện tích dưới v–t (tích phân số) = độ dịch chuyển; v² − v0² = 2ad
+  let dien = 0; const v0 = 3, ac = -0.8, T = 6, n = 6000;
+  for (let i = 0; i < n; i++) dien += C.vBdd(v0, ac, (i + 0.5) * T / n) * T / n;
+  kiem("Bài 8, 9: diện tích dưới đồ thị v–t = độ dịch chuyển", gan(dien, C.dBdd(v0, ac, T), 1e-9), dien.toFixed(4) + " m");
+  kiem("Bài 9: v² − v0² = 2ad", gan(C.vBdd(v0, ac, T) ** 2 - v0 * v0, 2 * ac * C.dBdd(v0, ac, T), 1e-9));
+  kiem("Bài 15: a = mg/(M+m); F = (M+m)a", gan(C.aNewton(0.4, 0.05, g) * 0.45, 0.05 * g, 1e-12));
+  const al = 30 * Math.PI / 180, mu = 0.25, an = C.aNghieng(g, al, mu), tn = Math.sqrt(2 * 0.8 / an);
+  kiem("Bài 18: tính lại μ từ s, t đúng bằng μ", gan(C.muTuPhepDo(g, al, 0.8, tn), mu, 1e-9), an.toFixed(3) + " m/s²");
+  kiem("Bài 18: tanα < μ thì vật đứng yên", C.aNghieng(g, 10 * Math.PI / 180, 0.3) === 0);
+  kiem("Bài 33: Δl = mg/k", gan(C.dlHooke(0.2, g, 40), 0.0489, 1e-4));
+  // con lắc: không cản thì cơ năng bảo toàn; góc nhỏ thì T ≈ 2π√(L/g)
+  let th = 0.1, om = 0, tg = 0, lanQua = 0, tQua = [];
+  const L = 1, h = 1e-3, E0 = C.nangLuong(th, om, 1, L, g).w; let lechE = 0;
+  while (tg < 10) { const truoc = th; [th, om] = C.buocConLac(th, om, L, g, 0, h); tg += h; lechE = Math.max(lechE, Math.abs(C.nangLuong(th, om, 1, L, g).w - E0) / E0); if (truoc > 0 && th <= 0) tQua.push(tg); }
+  const Tdo = (tQua[tQua.length - 1] - tQua[0]) / (tQua.length - 1);
+  kiem("Bài 26: không ma sát, cơ năng bảo toàn (lệch < 1e-6)", lechE < 1e-6, lechE.toExponential(1));
+  kiem("Con lắc góc nhỏ: T ≈ 2π√(L/g)", Math.abs(Tdo - 2 * Math.PI * Math.sqrt(L / g)) / Tdo < 2e-3, Tdo.toFixed(4) + " s");
+  th = 0.5; om = 0; for (let i = 0; i < 5000; i++) [th, om] = C.buocConLac(th, om, L, g, 0.3, h);
+  kiem("Có cản: cơ năng giảm", C.nangLuong(th, om, 1, L, g).w < C.nangLuong(0.5, 0, 1, L, g).w * 0.5);
+  for (const e of [0, 0.5, 1]) {
+    const v = C.vaCham(0.3, 0.6, 0.5, -0.2, e);
+    kiem("Bài 29, 30: e = " + e + " bảo toàn động lượng", gan(0.3 * v[0] + 0.5 * v[1], 0.3 * 0.6 + 0.5 * -0.2, 1e-12), v.map(function (x) { return x.toFixed(3); }).join(", "));
+  }
+  const ve = C.vaCham(0.3, 0.6, 0.5, -0.2, 1);
+  kiem("Va chạm đàn hồi bảo toàn động năng", gan(0.3 * ve[0] ** 2 + 0.5 * ve[1] ** 2, 0.3 * 0.36 + 0.5 * 0.04, 1e-12));
+  const ct = C.tron(0.5, 2, 0.2);
+  kiem("Bài 31, 32: a_ht = ω²r = v²/r", gan(ct.aht, ct.w * ct.w * 0.5, 1e-12), ct.aht.toFixed(3) + " m/s²");
+  const ss = C.saiSo([2.1, 2.3, 2.2], 0.05);
+  kiem("Bài 3: Ā = 2,2; ΔĀ = 0,0667; ΔA = ΔĀ + ΔA_dc", gan(ss.tb, 2.2, 1e-12) && gan(ss.nn, 0.2 / 3, 1e-12) && gan(ss.d, 0.2 / 3 + 0.05, 1e-12));
+}
+
 console.log(loi ? "\nCó " + loi + " phép thử LỖI." : "\nTất cả phép thử ĐẠT.");
 process.exitCode = loi ? 1 : 0;

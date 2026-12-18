@@ -49,14 +49,14 @@
   };
   /* Máy cũ chưa có roundRect: vẽ hình chữ nhật thường */
   if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h) { this.rect(x, y, w, h); };
-  /* Trên điện thoại canvas bị thu nhỏ, nên chữ vẽ trên canvas được phóng to theo tỉ lệ (tối đa 1,4 lần) */
+  /* Trên điện thoại canvas bị thu nhỏ, nên chữ vẽ trên canvas được phóng to theo tỉ lệ (tối đa 1,6 lần) */
   const datChu = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype, "font");
   MP.ve = function (cv, W, H) {
     const r = window.devicePixelRatio || 1;
     cv.width = Math.round(W * r); cv.height = Math.round(H * r);
     const ctx = cv.getContext("2d");
     ctx.setTransform(r, 0, 0, r, 0, 0);
-    const rong = cv.clientWidth || W, k = Math.min(1.4, Math.max(1, 0.78 * W / rong));
+    const rong = cv.clientWidth || W, k = Math.min(1.6, Math.max(1, 0.9 * W / rong));
     if (datChu && k > 1.01) {
       Object.defineProperty(ctx, "font", {
         configurable: true,

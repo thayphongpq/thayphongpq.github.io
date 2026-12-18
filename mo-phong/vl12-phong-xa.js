@@ -55,8 +55,10 @@
       else { c.fillStyle = "#4a5d72"; c.beginPath(); c.arc(xi, yi, r * .8, 0, 2 * Math.PI); c.fill(); }
     }
     c.font = "13px 'Be Vietnam Pro', Arial"; c.textBaseline = "middle"; c.textAlign = "left";
-    c.drawImage(hat(6), 118, 304, 24, 24); c.fillStyle = "#e9f1f8"; c.fillText(MP.t("chưa phân rã", "undecayed") + " (" + (chat.biMat ? "X" : chat.me) + ")", 142, 316);
-    c.fillStyle = "#4a5d72"; c.beginPath(); c.arc(370, 316, 5, 0, 7); c.fill(); c.fillStyle = "#e9f1f8"; c.fillText(MP.t("đã phân rã", "decayed") + " (" + (chat.biMat ? "Y" : chat.con) + ")", 382, 316);
+    const chu1 = MP.t("chưa phân rã", "undecayed") + " (" + (chat.biMat ? "X" : chat.me) + ")", chu2 = MP.t("đã phân rã", "decayed") + " (" + (chat.biMat ? "Y" : chat.con) + ")";
+    const w1 = c.measureText(chu1).width, w2 = c.measureText(chu2).width, x1 = Math.max(4, (640 - (w1 + w2 + 70)) / 2), x2 = x1 + 24 + w1 + 22;
+    c.drawImage(hat(6), x1 - 12, 304, 24, 24); c.fillStyle = "#e9f1f8"; c.fillText(chu1, x1 + 12, 316);
+    c.fillStyle = "#4a5d72"; c.beginPath(); c.arc(x2, 316, 5, 0, 7); c.fill(); c.fillStyle = "#e9f1f8"; c.fillText(chu2, x2 + 12, 316);
   }
   function veDoThi() {
     const tMax = tCuoi(), ly = [];

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đo tốc độ bằng cổng quang điện | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thực hành đo tốc độ trung bình và tốc độ tức thời của viên bi lăn trên máng nghiêng bằng hai cổng quang điện (Vật lí 10, Bài 6 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đo tốc độ bằng cổng quang điện</span><span class="en">Measuring speed with light gates</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 6: Thực hành đo tốc độ của vật chuyển động (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 6: Practical – measuring the speed of a moving object</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="320" aria-label="Máng nghiêng, viên bi, cổng quang A và B, đồng hồ đo thời gian"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tốc độ tức thời tại B theo vị trí</span><span class="en">Instantaneous speed at B against position</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị tốc độ đo được tại cổng B theo quãng đường"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">0.000 s</div>
+        <p class="ghi-chu"><span class="vi">Đồng hồ hiện số, độ chia nhỏ nhất 0,001 s.</span><span class="en dong">Digital timer, resolution 0.001 s.</span></p>
+        <div class="dk-dong"><label for="che-do"><span class="vi">Cách đo</span><span class="en">Timer mode</span></label></div>
+        <select id="che-do">
+          <option value="AB">Mode A↔B: thời gian bi đi từ A đến B · time from A to B</option>
+          <option value="B">Mode B: thời gian bi chắn cổng B · time the ball blocks gate B</option>
+        </select>
+        <div class="dk-dong">
+          <label for="goc"><span><span class="vi">Góc nghiêng máng</span><span class="en">Slope angle</span>, α</span><output id="goc-ra">10°</output></label>
+          <input type="range" id="goc" min="5" max="20" step="1" value="10">
+        </div>
+        <div class="dk-dong">
+          <label for="xA"><span><span class="vi">Vị trí cổng A</span><span class="en">Position of gate A</span>, x<sub>A</sub></span><output id="xA-ra">0,20 m</output></label>
+          <input type="range" id="xA" min="0.1" max="0.4" step="0.05" value="0.2">
+        </div>
+        <div class="dk-dong">
+          <label for="xB"><span><span class="vi">Vị trí cổng B</span><span class="en">Position of gate B</span>, x<sub>B</sub></span><output id="xB-ra">0,60 m</output></label>
+          <input type="range" id="xB" min="0.3" max="0.9" step="0.05" value="0.6">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả bi</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>α</th><th><span class="vi">Cách đo</span><span class="en">Mode</span></th><th>s (m)</th><th>t (s)</th><th>v (m/s)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu thực hành</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo tốc độ trung bình của viên bi giữa hai cổng quang và tốc độ tức thời của bi khi đi qua cổng B.</span><span class="en dong">Measure the average speed of the ball between two light gates and its instantaneous speed as it passes gate B.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn Mode A↔B. Đo 3 lần thời gian t bi đi từ A đến B. Tính tốc độ trung bình v = s/t với s = x<sub>B</sub> − x<sub>A</sub>.</span><span class="en dong">Choose Mode A↔B. Time the ball from A to B three times. Average speed v = s/t, with s = x<sub>B</sub> − x<sub>A</sub>.</span></li>
+          <li><span class="vi">Chọn Mode B. Đo 3 lần thời gian Δt bi chắn tia sáng ở cổng B. Đường kính bi d = 2,00 cm, tốc độ tức thời v ≈ d/Δt.</span><span class="en dong">Choose Mode B. Time how long the ball blocks gate B three times. With ball diameter d = 2.00 cm, the instantaneous speed is v ≈ d/Δt.</span></li>
+          <li><span class="vi">Dời cổng B tới 4 – 5 vị trí khác nhau, đo tốc độ tức thời ở mỗi vị trí và xem đồ thị.</span><span class="en dong">Move gate B to four or five positions, measure the instantaneous speed at each and look at the graph.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao tốc độ trung bình giữa A và B nhỏ hơn tốc độ tức thời tại B?</span><span class="en dong">Why is the average speed between A and B less than the instantaneous speed at B?</span></li>
+          <li><span class="vi">Δt ở Mode B rất nhỏ (cỡ 0,02 s). Độ chia 0,001 s của đồng hồ gây sai số tỉ đối khoảng bao nhiêu phần trăm?</span><span class="en dong">Δt in Mode B is very short (about 0.02 s). Roughly what percentage error does the 0.001 s resolution cause?</span></li>
+          <li><span class="vi">Tăng góc nghiêng thì tốc độ tại B thay đổi thế nào? Vì sao?</span><span class="en dong">How does the speed at B change when the slope is steeper? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bi thép đường kính 2,00 cm lăn không trượt: a = (5/7)·g·sinα, g = 9,78 m/s²; bỏ qua ma sát lăn. Đồng hồ làm tròn tới 0,001 s.</span><span class="en dong">Simulation written for Góc Lý - Tin. A 2.00 cm steel ball rolls without slipping: a = (5/7)·g·sinα, g = 9.78 m/s²; rolling friction is ignored. The timer rounds to 0.001 s.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-do-toc-do.js?v=1"></script>
+</body>
+</html>

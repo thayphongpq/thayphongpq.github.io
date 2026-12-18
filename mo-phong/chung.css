@@ -110,3 +110,4 @@ tbody tr:nth-child(even) td { background: #fafcfd; }
   .dk-chon input { width: 22px; height: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .nut, .ngu button { transition: none; } }
+.chu-hinh { margin: 8px 0 0; text-align: center; }

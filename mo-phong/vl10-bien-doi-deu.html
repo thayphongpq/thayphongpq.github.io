@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Chuyển động thẳng biến đổi đều | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng chuyển động thẳng biến đổi đều: chọn vận tốc đầu và gia tốc, xem đồ thị v–t, d–t; diện tích dưới đồ thị v–t bằng độ dịch chuyển (Vật lí 10, Bài 8, 9 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Chuyển động thẳng biến đổi đều</span><span class="en">Uniformly accelerated motion</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 8: Chuyển động biến đổi. Gia tốc; Bài 9: Chuyển động thẳng biến đổi đều (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 8: Accelerated motion. Acceleration; Lesson 9: Uniformly accelerated motion</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="200" aria-label="Ô tô chạy trên đường thẳng có vạch chia mét"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị v–t và d–t</span><span class="en">v–t and d–t graphs</span></h2>
+        <canvas id="dt" width="640" height="420" aria-label="Đồ thị vận tốc và độ dịch chuyển theo thời gian"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="v0"><span><span class="vi">Vận tốc đầu</span><span class="en">Initial velocity</span>, v<sub>0</sub></span><output id="v0-ra">2 m/s</output></label>
+          <input type="range" id="v0" min="-6" max="12" step="1" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Gia tốc</span><span class="en">Acceleration</span>, a</span><output id="a-ra">1 m/s²</output></label>
+          <input type="range" id="a" min="-3" max="3" step="0.5" value="1">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="dien-tich"> <span><span class="vi">Tô diện tích dưới đồ thị v–t</span><span class="en">Shade the area under the v–t graph</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Chạy</span><span class="en">Run</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Về t = 0</span><span class="en">Reset</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <p class="cong-thuc" id="pt"></p>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết chuyển động nhanh dần, chậm dần qua dấu của a và v; đọc gia tốc từ độ dốc đồ thị v–t, độ dịch chuyển từ diện tích dưới đồ thị.</span><span class="en dong">Tell speeding up from slowing down from the signs of a and v; read the acceleration from the gradient of the v–t graph and the displacement from the area under it.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt v<sub>0</sub> = 2 m/s, a = 1 m/s². Chạy và đọc v, d tại t = 4 s. Kiểm tra bằng công thức v = v<sub>0</sub> + at, d = v<sub>0</sub>t + at²/2.</span><span class="en dong">Set v<sub>0</sub> = 2 m/s, a = 1 m/s². Run and read v and d at t = 4 s. Check with v = v<sub>0</sub> + at and d = v<sub>0</sub>t + at²/2.</span></li>
+          <li><span class="vi">Đặt v<sub>0</sub> = 8 m/s, a = −2 m/s². Xe dừng lại lúc nào? Sau đó xe chuyển động ra sao?</span><span class="en dong">Set v<sub>0</sub> = 8 m/s, a = −2 m/s². When does the car stop? What happens after that?</span></li>
+          <li><span class="vi">Bật tô diện tích, so sánh diện tích dưới đồ thị v–t với d đọc được.</span><span class="en dong">Turn on shading and compare the area under the v–t graph with the reading of d.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Chuyển động là nhanh dần đều khi nào, chậm dần đều khi nào? (Xét dấu a·v.)</span><span class="en dong">When is the motion speeding up and when is it slowing down? (Look at the sign of a·v.)</span></li>
+          <li><span class="vi">Đồ thị d–t có dạng gì? Độ dốc của nó tại mỗi thời điểm cho biết đại lượng nào?</span><span class="en dong">What shape is the d–t graph? What does its gradient at each instant tell you?</span></li>
+          <li><span class="vi">Chứng tỏ v² − v<sub>0</sub>² = 2ad bằng số liệu em đọc được.</span><span class="en dong">Use your readings to show that v² − v<sub>0</sub>² = 2ad.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. v = v₀ + at; d = v₀t + at²/2; trục Ox chiều dương sang phải.</span><span class="en dong">Simulation written for Góc Lý - Tin. v = v₀ + at; d = v₀t + at²/2; the positive direction is to the right.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/co-hoc-10.js?v=1"></script>
+<script src="vl10-bien-doi-deu.js?v=1"></script>
+</body>
+</html>

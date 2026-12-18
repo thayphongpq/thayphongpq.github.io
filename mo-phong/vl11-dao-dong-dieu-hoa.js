@@ -88,8 +88,8 @@
     c.fillStyle = "#fff"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("m", xm, yb - 10);
     c.strokeStyle = "#17283b"; c.setLineDash([3, 3]); c.beginPath(); c.moveTo(x0, 80); c.lineTo(x0, 205); c.stroke(); c.setLineDash([]);
     c.fillStyle = "#17283b"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    c.fillText(MP.t("Vị trí cân bằng O", "Equilibrium position O"), x0, 222);
-    c.fillText(MP.t("Hình chiếu P của M dao động giống hệt vật nặng", "The projection P of M moves exactly like the block"), 320, 270);
+    const chuO = MP.t("Vị trí cân bằng O", "Equilibrium position O"), wO = c.measureText(chuO).width;
+    c.fillText(chuO, Math.min(x0, 636 - wO / 2), 222);
   }
 
   function khoang(m) { const b = MP.buocDep(m * 1.15, 2); return Math.ceil(m * 1.15 / b) * b; }
