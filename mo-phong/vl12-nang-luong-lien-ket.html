@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Độ hụt khối – năng lượng liên kết hạt nhân | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng ghép các proton và nơtron rời nhau thành hạt nhân: cân so sánh tổng khối lượng các nuclôn với khối lượng hạt nhân để thấy độ hụt khối Δm, tính năng lượng liên kết W_lk = Δm·c² và năng lượng liên kết riêng của ²H, ⁴He, ⁷Li, ¹²C, ¹⁶O, ⁵⁶Fe, ²³⁵U, ²³⁸U; đồ thị W_lk/A theo số khối A (Vật lí 12, Bài 22 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Độ hụt khối – năng lượng liên kết hạt nhân</span><span class="en">Mass defect and nuclear binding energy</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 22: Phản ứng hạt nhân và năng lượng liên kết (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 22: Nuclear reactions and binding energy</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Các proton và nơtron rời nhau ghép thành hạt nhân, bên dưới là cân so sánh tổng khối lượng nuclôn với khối lượng hạt nhân"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Năng lượng liên kết riêng theo số khối</span><span class="en">Binding energy per nucleon against mass number</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị năng lượng liên kết riêng theo số khối, đánh dấu hạt nhân đang chọn"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="hn"><span class="vi">Hạt nhân</span><span class="en">Nucleus</span></label></div>
+        <select id="hn">
+          <option>Đơteri ²H · deuterium</option>
+          <option>Heli ⁴He · helium-4</option>
+          <option>Liti ⁷Li · lithium-7</option>
+          <option>Cacbon ¹²C · carbon-12</option>
+          <option>Oxi ¹⁶O · oxygen-16</option>
+          <option>Sắt ⁵⁶Fe · iron-56</option>
+          <option>Urani ²³⁵U · uranium-235</option>
+          <option>Urani ²³⁸U · uranium-238</option>
+        </select>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Hạt nhân</span><span class="en">Nucleus</span></th><th>Δm (u)</th><th>W_lk (MeV)</th><th>W_lk/A (MeV)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Hiểu độ hụt khối Δm = Zm_p + (A − Z)m_n − m_X, năng lượng liên kết W_lk = Δm·c² và năng lượng liên kết riêng W_lk/A; dùng W_lk/A để so sánh độ bền vững của hạt nhân.</span><span class="en dong">Understand the mass defect Δm = Zm_p + (A − Z)m_n − m_X, the binding energy W_b = Δm·c² and the binding energy per nucleon W_b/A; use W_b/A to compare how stable nuclei are.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn ⁴He. Đọc tổng khối lượng các nuclôn và khối lượng hạt nhân trên cân, tính Δm rồi W_lk (1 u = 931,5 MeV/c²). So với số đo.</span><span class="en dong">Choose ⁴He. Read the total mass of the nucleons and the mass of the nucleus from the balance, work out Δm and then W_b (1 u = 931.5 MeV/c²). Compare with the readings.</span></li>
+          <li><span class="vi">Lần lượt chọn các hạt nhân khác, ghi Δm, W_lk, W_lk/A vào bảng.</span><span class="en dong">Choose each of the other nuclei in turn and record Δm, W_b and W_b/A in the table.</span></li>
+          <li><span class="vi">Đọc đồ thị: hạt nhân nào bền nhất? Vì sao phân hạch hạt nhân nặng và tổng hợp hạt nhân nhẹ đều toả năng lượng?</span><span class="en dong">Read the graph: which nucleus is the most stable? Why do both fission of heavy nuclei and fusion of light nuclei release energy?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Hạt nhân nào có năng lượng liên kết lớn hơn: ²³⁵U hay ⁵⁶Fe? Hạt nhân nào bền hơn? Vì sao hai câu trả lời khác nhau?</span><span class="en dong">Which nucleus has the larger binding energy, ²³⁵U or ⁵⁶Fe? Which is more stable? Why are the two answers different?</span></li>
+          <li><span class="vi">Tính năng lượng tối thiểu cần để tách hạt nhân ¹²C thành các nuclôn riêng rẽ.</span><span class="en dong">Work out the minimum energy needed to split a ¹²C nucleus into separate nucleons.</span></li>
+          <li><span class="vi">Vì sao khối lượng hạt nhân nhỏ hơn tổng khối lượng các nuclôn tạo nên nó?</span><span class="en dong">Why is the mass of a nucleus less than the total mass of the nucleons that make it up?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. m_p = 1,007276 u, m_n = 1,008665 u, 1 u = 931,5 MeV/c²; khối lượng hạt nhân lấy bằng khối lượng nguyên tử (bảng AME) trừ Z lần khối lượng electron. Các chấm xám trên đồ thị là giá trị W_lk/A đo được của một số hạt nhân khác. Cân vẽ phóng đại độ lệch.</span><span class="en dong">Simulation written for Góc Lý - Tin. m_p = 1.007276 u, m_n = 1.008665 u, 1 u = 931.5 MeV/c²; each nuclear mass is the atomic mass (AME table) minus Z electron masses. The grey dots on the graph are measured W_b/A values for some other nuclei. The tilt of the balance is exaggerated.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-nang-luong-lien-ket.js?v=1"></script>
+</body>
+</html>

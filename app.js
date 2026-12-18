@@ -130,6 +130,7 @@
     { ten: "Áp suất khí theo mô hình động học phân tử", lop: "12", bai: "Bài 12", tep: "vl12-ap-suat-khi.html", anh: "ap-suat-khi.svg" },
     { ten: "Lực từ lên dây dẫn mang dòng điện – cảm ứng từ", lop: "12", bai: "Bài 14–15", tep: "vl12-luc-tu.html", anh: "luc-tu.svg" },
     { ten: "Từ thông – Máy phát điện xoay chiều", lop: "12", bai: "Bài 16–17", tep: "vl12-may-phat-dien.html", anh: "may-phat-dien.svg" },
+    { ten: "Độ hụt khối – năng lượng liên kết hạt nhân", lop: "12", bai: "Bài 22", tep: "vl12-nang-luong-lien-ket.html", anh: "nang-luong-lien-ket.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
   ];
   function theMoPhong(t) {

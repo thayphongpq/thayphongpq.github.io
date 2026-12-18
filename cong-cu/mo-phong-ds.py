@@ -1039,3 +1039,40 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Uniform field E = U/d with d = 10 cm; the negative plate is taken as zero potential, so V = U(1 − x/d). A_MN = qU_MN = qE(x_N − x_M) = W_M − W_N. While the charge moves, the work is added up piece by piece along the path."),
     js=["vl11-dien-the.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-nang-luong-lien-ket", lop="12",
+    ten=("Độ hụt khối – năng lượng liên kết hạt nhân", "Mass defect and nuclear binding energy"),
+    mo_ta="Mô phỏng ghép các proton và nơtron rời nhau thành hạt nhân: cân so sánh tổng khối lượng các nuclôn với khối lượng hạt nhân để thấy độ hụt khối Δm, tính năng lượng liên kết W_lk = Δm·c² và năng lượng liên kết riêng của ²H, ⁴He, ⁷Li, ¹²C, ¹⁶O, ⁵⁶Fe, ²³⁵U, ²³⁸U; đồ thị W_lk/A theo số khối A (Vật lí 12, Bài 22 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 22: Phản ứng hạt nhân và năng lượng liên kết (Kết nối tri thức)", "Physics 12 – Lesson 22: Nuclear reactions and binding energy"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Các proton và nơtron rời nhau ghép thành hạt nhân, bên dưới là cân so sánh tổng khối lượng nuclôn với khối lượng hạt nhân"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị năng lượng liên kết riêng theo số khối, đánh dấu hạt nhân đang chọn", tieu=("Năng lượng liên kết riêng theo số khối", "Binding energy per nucleon against mass number"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="hn">''' + hai("Hạt nhân", "Nucleus") + '''</label></div>
+        <select id="hn">
+          <option>Đơteri ²H · deuterium</option>
+          <option>Heli ⁴He · helium-4</option>
+          <option>Liti ⁷Li · lithium-7</option>
+          <option>Cacbon ¹²C · carbon-12</option>
+          <option>Oxi ¹⁶O · oxygen-16</option>
+          <option>Sắt ⁵⁶Fe · iron-56</option>
+          <option>Urani ²³⁵U · uranium-235</option>
+          <option>Urani ²³⁸U · uranium-238</option>
+        </select>''',
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Hạt nhân", "Nucleus"), "Δm (u)", "W_lk (MeV)", "W_lk/A (MeV)"],
+    phieu=dict(
+        muc_tieu=("Hiểu độ hụt khối Δm = Zm_p + (A − Z)m_n − m_X, năng lượng liên kết W_lk = Δm·c² và năng lượng liên kết riêng W_lk/A; dùng W_lk/A để so sánh độ bền vững của hạt nhân.",
+                  "Understand the mass defect Δm = Zm_p + (A − Z)m_n − m_X, the binding energy W_b = Δm·c² and the binding energy per nucleon W_b/A; use W_b/A to compare how stable nuclei are."),
+        buoc=[("Chọn ⁴He. Đọc tổng khối lượng các nuclôn và khối lượng hạt nhân trên cân, tính Δm rồi W_lk (1 u = 931,5 MeV/c²). So với số đo.", "Choose ⁴He. Read the total mass of the nucleons and the mass of the nucleus from the balance, work out Δm and then W_b (1 u = 931.5 MeV/c²). Compare with the readings."),
+              ("Lần lượt chọn các hạt nhân khác, ghi Δm, W_lk, W_lk/A vào bảng.", "Choose each of the other nuclei in turn and record Δm, W_b and W_b/A in the table."),
+              ("Đọc đồ thị: hạt nhân nào bền nhất? Vì sao phân hạch hạt nhân nặng và tổng hợp hạt nhân nhẹ đều toả năng lượng?", "Read the graph: which nucleus is the most stable? Why do both fission of heavy nuclei and fusion of light nuclei release energy?")],
+        cau_hoi=[("Hạt nhân nào có năng lượng liên kết lớn hơn: ²³⁵U hay ⁵⁶Fe? Hạt nhân nào bền hơn? Vì sao hai câu trả lời khác nhau?", "Which nucleus has the larger binding energy, ²³⁵U or ⁵⁶Fe? Which is more stable? Why are the two answers different?"),
+                 ("Tính năng lượng tối thiểu cần để tách hạt nhân ¹²C thành các nuclôn riêng rẽ.", "Work out the minimum energy needed to split a ¹²C nucleus into separate nucleons."),
+                 ("Vì sao khối lượng hạt nhân nhỏ hơn tổng khối lượng các nuclôn tạo nên nó?", "Why is the mass of a nucleus less than the total mass of the nucleons that make it up?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. m_p = 1,007276 u, m_n = 1,008665 u, 1 u = 931,5 MeV/c²; khối lượng hạt nhân lấy bằng khối lượng nguyên tử (bảng AME) trừ Z lần khối lượng electron. Các chấm xám trên đồ thị là giá trị W_lk/A đo được của một số hạt nhân khác. Cân vẽ phóng đại độ lệch.",
+          "Simulation written for Góc Lý - Tin. m_p = 1.007276 u, m_n = 1.008665 u, 1 u = 931.5 MeV/c²; each nuclear mass is the atomic mass (AME table) minus Z electron masses. The grey dots on the graph are measured W_b/A values for some other nuclei. The tilt of the balance is exaggerated."),
+    js=["vl12-nang-luong-lien-ket.js?v=1"],
+))
