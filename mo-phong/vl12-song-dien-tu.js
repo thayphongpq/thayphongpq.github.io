@@ -9,7 +9,7 @@
   let ctx = MP.ve(cv, 640, 300), ctxDt = MP.ve(dt, 640, 240), pha = 0, dung = false;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   const SUP = { "-": "⁻", "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹" };
-  function mu(x, n) { const k = Math.floor(Math.log10(Math.abs(x)) + 1e-9), m = x / Math.pow(10, k); if (k >= -2 && k <= 3) return f(x, Math.max(0, n - k)); return f(m, n) + "·10" + String(k).split("").map(function (c) { return SUP[c]; }).join(""); }
+  function mu(x, n) { const k = Math.floor(Math.log10(Math.abs(x)) + 1e-9), m = x / Math.pow(10, k); if (k >= -2 && k <= 3) return f(x, Math.max(0, n - 1 - k)); return f(m, n - 1) + "·10" + String(k).split("").map(function (c) { return SUP[c]; }).join(""); }
   function so() {
     const k = $("loai").selectedIndex, E0 = +$("e").value, fr = LOAI[k].f;
     return { k: k, E0: E0, f: fr, T: 1 / fr, lam: C / fr, B0: E0 / C };
@@ -50,7 +50,7 @@
     c.beginPath(); c.moveTo(x0, 50); c.lineTo(xl, 50); c.stroke();
     c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("λ = " + mu(s.lam, 3) + " m", (x0 + xl) / 2, 44);
     c.textAlign = "left"; c.fillStyle = "#17283b"; c.font = "700 14px 'Be Vietnam Pro', Arial";
-    c.fillText(MP.t(LOAI[s.k].vi, LOAI[s.k].en) + ": f = " + mu(s.f, 3) + " Hz", 360, 22, 270);
+    c.fillText((LOAI[s.k].vi === LOAI[s.k].en ? LOAI[s.k].vi : MP.t(LOAI[s.k].vi, LOAI[s.k].en)) + ": f = " + mu(s.f, 3) + " Hz", 360, 22, 270);
     c.font = "12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
     c.fillText(MP.t("E đỏ thẳng đứng, B xanh nằm ngang (vẽ phối cảnh)", "E red, vertical; B blue, horizontal (in perspective)"), 110, 290, 520);
     $("so-lieu").innerHTML = "<div><small>" + MP.t("Tần số f", "Frequency f") + "</small><b>" + mu(s.f, 3) + " Hz</b></div><div><small>" + MP.t("Chu kì T = 1/f", "Period T = 1/f") + "</small><b>" + mu(s.T, 3) + " s</b></div>" +

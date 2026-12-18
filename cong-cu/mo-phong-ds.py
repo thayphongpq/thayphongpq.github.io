@@ -1140,5 +1140,5 @@ DS.append(dict(
                  ("Sóng điện từ khác sóng âm ở điểm nào khi truyền qua chân không?", "How does an electromagnetic wave differ from a sound wave when it meets a vacuum?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Sóng điện từ phẳng trong chân không: E = E₀cos(ωt − kx), B = B₀cos(ωt − kx), B₀ = E₀/c, c = 3,00·10⁸ m/s, λ = c/f. Hình vẽ cùng một khoảng hai bước sóng cho mọi loại sóng và rất chậm so với thực.",
           "Simulation written for Góc Lý - Tin. Plane electromagnetic wave in a vacuum: E = E₀cos(ωt − kx), B = B₀cos(ωt − kx), B₀ = E₀/c, c = 3.00·10⁸ m/s, λ = c/f. The picture always shows two wavelengths, whatever the wave, and runs far slower than real."),
-    js=["vl12-song-dien-tu.js?v=1"],
+    js=["vl12-song-dien-tu.js?v=2"],
 ))
