@@ -833,3 +833,35 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Uses c(ice) = 2100 J/(kg·K), c(water) = 4200 J/(kg·K), λ = 3.4·10⁵ J/kg and L = 2.3·10⁶ J/kg at standard atmospheric pressure; all the heater's heat is taken to go into the ice and water. The animation runs 20 times faster than real; the readings show real time."),
     js=["vl12-chuyen-the.js?v=1"],
 ))
+
+DS.append(dict(
+    tep="vl11-dien-truong", lop="11",
+    ten=("Điện trường – đường sức điện", "Electric field – field lines"),
+    mo_ta="Mô phỏng điện trường của một hoặc hai điện tích điểm: vẽ đường sức điện, vectơ cường độ điện trường tại điểm M; đo E theo khoảng cách, kiểm chứng E = k|q|/r² và nguyên lí chồng chất điện trường (Vật lí 11, Bài 17 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 17: Khái niệm điện trường (Kết nối tri thức)", "Physics 11 – Lesson 17: The electric field"),
+    hinh=[dict(id="cv", w=640, h=320, aria="Một hoặc hai điện tích điểm với các đường sức điện, điểm M và vectơ cường độ điện trường tại M"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị cường độ điện trường do q1 theo khoảng cách r", tieu=("Cường độ điện trường theo khoảng cách", "Field strength against distance"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("q1", "Điện tích q₁", "Charge q₁", "q₁", -10, 10, 0.5, 5, "5,0 nC"),
+        chon("hai", "Thêm điện tích q₂", "Add charge q₂"),
+        truot("q2", "Điện tích q₂", "Charge q₂", "q₂", -10, 10, 0.5, -5, "−5,0 nC"),
+        truot("x", "Toạ độ x của M", "x position of M", "x", -14, 14, 0.5, 2, "2,0 cm"),
+        truot("y", "Toạ độ y của M", "y position of M", "y", -7, 7, 0.5, 0, "0,0 cm"),
+        chon("ds", "Hiện đường sức", "Show field lines"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "q₁ (nC)", "q₂ (nC)", "r₁ (cm)", "E₁ (V/m)", hai("E tại M (V/m)", "E at M (V/m)")],
+    phieu=dict(
+        muc_tieu=("Nêu được điện trường, cường độ điện trường E = F/q và E = k|Q|/r² của điện tích điểm; vẽ và đọc được đường sức điện; vận dụng nguyên lí chồng chất điện trường.",
+                  "Describe the electric field, field strength E = F/q and E = k|Q|/r² for a point charge; draw and read field lines; use the superposition of fields."),
+        buoc=[("Chỉ dùng q₁ = 5 nC, đặt M trên trục (y = 0). Ghi số đo với r₁ = 2; 4; 6; 8 cm. Khi r tăng gấp đôi thì E thay đổi thế nào?", "Use q₁ = 5 nC only and put M on the axis (y = 0). Record readings for r₁ = 2, 4, 6 and 8 cm. What happens to E when r doubles?"),
+              ("Đổi dấu q₁. Hướng vectơ E tại M và chiều đường sức thay đổi ra sao?", "Change the sign of q₁. How do the direction of E at M and the direction of the field lines change?"),
+              ("Bật Thêm điện tích q₂ với q₂ = −q₁ rồi q₂ = +q₁. Đặt M ở trung điểm (x = 0, y = 0). So sánh E trong hai trường hợp.", "Tick Add charge q₂ with q₂ = −q₁, then with q₂ = +q₁. Put M at the midpoint (x = 0, y = 0). Compare E in the two cases.")],
+        cau_hoi=[("Đường sức điện của điện tích dương và điện tích âm có đặc điểm gì?", "What do the field lines of a positive and of a negative charge look like?"),
+                 ("Vì sao ở trung điểm của hai điện tích cùng dấu, cùng độ lớn, E = 0?", "Why is E zero at the midpoint between two equal charges of the same sign?"),
+                 ("Tính E tại điểm cách q = 5 nC một khoảng 3 cm trong chân không rồi so với mô phỏng.", "Work out E 3 cm from a 5 nC charge in vacuum and compare with the simulation.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Các điện tích đặt trong chân không, k = 9·10⁹ N·m²/C²; q₁ ở x = −4 cm, q₂ ở x = 4 cm. E tại M là tổng vectơ các điện trường thành phần. Số đường sức tỉ lệ với độ lớn điện tích; độ dài vectơ E vẽ theo thang lôgarit để luôn nhìn thấy được.",
+          "Simulation written for Góc Lý - Tin. The charges are in vacuum, k = 9·10⁹ N·m²/C²; q₁ is at x = −4 cm and q₂ at x = 4 cm. E at M is the vector sum of the separate fields. The number of field lines is proportional to the size of the charge; the E arrow is drawn on a logarithmic scale so that it is always visible."),
+    js=["vl11-dien-truong.js?v=1"],
+))

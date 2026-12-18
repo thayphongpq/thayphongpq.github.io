@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Điện trường – đường sức điện | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng điện trường của một hoặc hai điện tích điểm: vẽ đường sức điện, vectơ cường độ điện trường tại điểm M; đo E theo khoảng cách, kiểm chứng E = k|q|/r² và nguyên lí chồng chất điện trường (Vật lí 11, Bài 17 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Điện trường – đường sức điện</span><span class="en">Electric field – field lines</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 17: Khái niệm điện trường (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 17: The electric field</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="320" aria-label="Một hoặc hai điện tích điểm với các đường sức điện, điểm M và vectơ cường độ điện trường tại M"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Cường độ điện trường theo khoảng cách</span><span class="en">Field strength against distance</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị cường độ điện trường do q1 theo khoảng cách r"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="q1"><span><span class="vi">Điện tích q₁</span><span class="en">Charge q₁</span>, q₁</span><output id="q1-ra">5,0 nC</output></label>
+          <input type="range" id="q1" min="-10" max="10" step="0.5" value="5">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="hai"> <span><span class="vi">Thêm điện tích q₂</span><span class="en">Add charge q₂</span></span></label>
+        <div class="dk-dong">
+          <label for="q2"><span><span class="vi">Điện tích q₂</span><span class="en">Charge q₂</span>, q₂</span><output id="q2-ra">−5,0 nC</output></label>
+          <input type="range" id="q2" min="-10" max="10" step="0.5" value="-5">
+        </div>
+        <div class="dk-dong">
+          <label for="x"><span><span class="vi">Toạ độ x của M</span><span class="en">x position of M</span>, x</span><output id="x-ra">2,0 cm</output></label>
+          <input type="range" id="x" min="-14" max="14" step="0.5" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="y"><span><span class="vi">Toạ độ y của M</span><span class="en">y position of M</span>, y</span><output id="y-ra">0,0 cm</output></label>
+          <input type="range" id="y" min="-7" max="7" step="0.5" value="0">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="ds"> <span><span class="vi">Hiện đường sức</span><span class="en">Show field lines</span></span></label>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>q₁ (nC)</th><th>q₂ (nC)</th><th>r₁ (cm)</th><th>E₁ (V/m)</th><th><span class="vi">E tại M (V/m)</span><span class="en">E at M (V/m)</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nêu được điện trường, cường độ điện trường E = F/q và E = k|Q|/r² của điện tích điểm; vẽ và đọc được đường sức điện; vận dụng nguyên lí chồng chất điện trường.</span><span class="en dong">Describe the electric field, field strength E = F/q and E = k|Q|/r² for a point charge; draw and read field lines; use the superposition of fields.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chỉ dùng q₁ = 5 nC, đặt M trên trục (y = 0). Ghi số đo với r₁ = 2; 4; 6; 8 cm. Khi r tăng gấp đôi thì E thay đổi thế nào?</span><span class="en dong">Use q₁ = 5 nC only and put M on the axis (y = 0). Record readings for r₁ = 2, 4, 6 and 8 cm. What happens to E when r doubles?</span></li>
+          <li><span class="vi">Đổi dấu q₁. Hướng vectơ E tại M và chiều đường sức thay đổi ra sao?</span><span class="en dong">Change the sign of q₁. How do the direction of E at M and the direction of the field lines change?</span></li>
+          <li><span class="vi">Bật Thêm điện tích q₂ với q₂ = −q₁ rồi q₂ = +q₁. Đặt M ở trung điểm (x = 0, y = 0). So sánh E trong hai trường hợp.</span><span class="en dong">Tick Add charge q₂ with q₂ = −q₁, then with q₂ = +q₁. Put M at the midpoint (x = 0, y = 0). Compare E in the two cases.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Đường sức điện của điện tích dương và điện tích âm có đặc điểm gì?</span><span class="en dong">What do the field lines of a positive and of a negative charge look like?</span></li>
+          <li><span class="vi">Vì sao ở trung điểm của hai điện tích cùng dấu, cùng độ lớn, E = 0?</span><span class="en dong">Why is E zero at the midpoint between two equal charges of the same sign?</span></li>
+          <li><span class="vi">Tính E tại điểm cách q = 5 nC một khoảng 3 cm trong chân không rồi so với mô phỏng.</span><span class="en dong">Work out E 3 cm from a 5 nC charge in vacuum and compare with the simulation.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Các điện tích đặt trong chân không, k = 9·10⁹ N·m²/C²; q₁ ở x = −4 cm, q₂ ở x = 4 cm. E tại M là tổng vectơ các điện trường thành phần. Số đường sức tỉ lệ với độ lớn điện tích; độ dài vectơ E vẽ theo thang lôgarit để luôn nhìn thấy được.</span><span class="en dong">Simulation written for Góc Lý - Tin. The charges are in vacuum, k = 9·10⁹ N·m²/C²; q₁ is at x = −4 cm and q₂ at x = 4 cm. E at M is the vector sum of the separate fields. The number of field lines is proportional to the size of the charge; the E arrow is drawn on a logarithmic scale so that it is always visible.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-dien-truong.js?v=1"></script>
+</body>
+</html>

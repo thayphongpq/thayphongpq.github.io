@@ -116,6 +116,7 @@
     { ten: "Giao thoa sóng trên mặt nước", lop: "11", bai: "Bài 12", tep: "vl11-giao-thoa.html", anh: "giao-thoa.svg" },
     { ten: "Sóng dừng trên dây", lop: "11", bai: "Bài 13", tep: "vl11-song-dung.html", anh: "song-dung.svg" },
     { ten: "Định luật Coulomb", lop: "11", bai: "Bài 16", tep: "vl11-coulomb.html", anh: "coulomb.svg" },
+    { ten: "Điện trường – đường sức điện", lop: "11", bai: "Bài 17", tep: "vl11-dien-truong.html", anh: "dien-truong.svg" },
     { ten: "Điện trường đều – chuyển động của electron", lop: "11", bai: "Bài 18", tep: "vl11-dien-truong-deu.html", anh: "dien-truong-deu.svg" },
     { ten: "Tụ điện – điện dung, ghép tụ, năng lượng", lop: "11", bai: "Bài 21", tep: "vl11-tu-dien.html", anh: "tu-dien.svg" },
     { ten: "Điện trở – định luật Ohm", lop: "11", bai: "Bài 23", tep: "vl11-dinh-luat-ohm.html", anh: "dinh-luat-ohm.svg" },
