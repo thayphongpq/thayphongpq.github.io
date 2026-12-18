@@ -1104,3 +1104,41 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Sphere in water: diffusion coefficient D = kT/(6πηa) (Einstein – Stokes), water viscosity η(T) from an empirical formula; at each step the displacement along each axis is drawn from a normal distribution with variance 2DΔt. The graph uses 300 hidden particles. The magnified picture on the right is only an illustration, not to scale."),
     js=["vl12-chuyen-dong-brown.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-song-dien-tu", lop="12",
+    ten=("Mô hình sóng điện từ", "Model of an electromagnetic wave"),
+    mo_ta="Mô phỏng sóng điện từ lan truyền: vectơ cường độ điện trường E và cảm ứng từ B vuông góc với nhau và với phương truyền, dao động cùng pha; chọn loại sóng trong thang sóng điện từ, đổi biên độ E₀, tính λ = c/f = cT, B₀ = E₀/c; đồ thị E và B theo vị trí (Vật lí 12, Bài 19 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 19: Điện từ trường. Mô hình sóng điện từ (Kết nối tri thức)", "Physics 12 – Lesson 19: The electromagnetic field; model of an electromagnetic wave"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Hình phối cảnh sóng điện từ: các vectơ E màu đỏ theo phương thẳng đứng, các vectơ B màu xanh theo phương nằm ngang, cùng lan truyền theo trục Ox"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị E và cB theo vị trí x tại một thời điểm", tieu=("E và c·B theo vị trí tại một thời điểm", "E and c·B against position at one instant"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="loai">''' + hai("Loại sóng", "Type of wave") + '''</label></div>
+        <select id="loai">
+          <option>Sóng vô tuyến AM (1 MHz) · AM radio</option>
+          <option>Sóng vô tuyến FM (100 MHz) · FM radio</option>
+          <option>Vi sóng, wifi (2,45 GHz) · microwaves, wifi</option>
+          <option>Tia hồng ngoại (30 THz) · infrared</option>
+          <option>Ánh sáng đỏ (450 THz) · red light</option>
+          <option>Ánh sáng tím (750 THz) · violet light</option>
+          <option>Tia tử ngoại (1500 THz) · ultraviolet</option>
+          <option>Tia X (3·10¹⁸ Hz) · X-rays</option>
+        </select>''',
+        truot("e", "Biên độ điện trường", "Electric field amplitude", "E₀", 10, 1000, 10, 300, "300 V/m"),
+        soLieu(),
+        hangNut(nut("dung", "Tạm dừng", "Pause"), nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Loại sóng", "Wave"), "f (Hz)", "λ (m)", "E₀ (V/m)", "B₀ (T)"],
+    phieu=dict(
+        muc_tieu=("Mô tả sóng điện từ: E và B dao động cùng pha, vuông góc với nhau và với phương truyền; truyền trong chân không với tốc độ c; dùng λ = c/f = cT và E₀ = cB₀; xếp các loại sóng trong thang sóng điện từ.",
+                  "Describe an electromagnetic wave: E and B oscillate in phase, at right angles to each other and to the direction of travel; it travels through a vacuum at speed c; use λ = c/f = cT and E₀ = cB₀; place the types of wave on the electromagnetic spectrum."),
+        buoc=[("Bấm Tạm dừng. Tại một vị trí, E hướng lên thì B hướng về phía nào? Khi E bằng 0 thì B bằng bao nhiêu?", "Press Pause. At one place, when E points up, which way does B point? When E is zero, what is B?"),
+              ("Lần lượt chọn từng loại sóng, ghi f, λ vào bảng. Kiểm tra λ·f = c.", "Choose each type of wave in turn and record f and λ in the table. Check that λ·f = c."),
+              ("Đổi E₀ từ 100 V/m lên 1000 V/m. B₀ thay đổi thế nào? Tính E₀/B₀.", "Change E₀ from 100 V/m to 1000 V/m. How does B₀ change? Work out E₀/B₀.")],
+        cau_hoi=[("Sóng điện từ là sóng ngang hay sóng dọc? Vì sao?", "Is an electromagnetic wave transverse or longitudinal? Why?"),
+                 ("Tính bước sóng của sóng FM tần số 100 MHz trong chân không.", "Work out the wavelength in a vacuum of an FM radio wave of frequency 100 MHz."),
+                 ("Sóng điện từ khác sóng âm ở điểm nào khi truyền qua chân không?", "How does an electromagnetic wave differ from a sound wave when it meets a vacuum?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Sóng điện từ phẳng trong chân không: E = E₀cos(ωt − kx), B = B₀cos(ωt − kx), B₀ = E₀/c, c = 3,00·10⁸ m/s, λ = c/f. Hình vẽ cùng một khoảng hai bước sóng cho mọi loại sóng và rất chậm so với thực.",
+          "Simulation written for Góc Lý - Tin. Plane electromagnetic wave in a vacuum: E = E₀cos(ωt − kx), B = B₀cos(ωt − kx), B₀ = E₀/c, c = 3.00·10⁸ m/s, λ = c/f. The picture always shows two wavelengths, whatever the wave, and runs far slower than real."),
+    js=["vl12-song-dien-tu.js?v=1"],
+))

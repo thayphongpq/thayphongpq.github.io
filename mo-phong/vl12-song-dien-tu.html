@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Mô hình sóng điện từ | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng sóng điện từ lan truyền: vectơ cường độ điện trường E và cảm ứng từ B vuông góc với nhau và với phương truyền, dao động cùng pha; chọn loại sóng trong thang sóng điện từ, đổi biên độ E₀, tính λ = c/f = cT, B₀ = E₀/c; đồ thị E và B theo vị trí (Vật lí 12, Bài 19 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Mô hình sóng điện từ</span><span class="en">Model of an electromagnetic wave</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 19: Điện từ trường. Mô hình sóng điện từ (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 19: The electromagnetic field; model of an electromagnetic wave</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Hình phối cảnh sóng điện từ: các vectơ E màu đỏ theo phương thẳng đứng, các vectơ B màu xanh theo phương nằm ngang, cùng lan truyền theo trục Ox"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">E và c·B theo vị trí tại một thời điểm</span><span class="en">E and c·B against position at one instant</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị E và cB theo vị trí x tại một thời điểm"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="loai"><span class="vi">Loại sóng</span><span class="en">Type of wave</span></label></div>
+        <select id="loai">
+          <option>Sóng vô tuyến AM (1 MHz) · AM radio</option>
+          <option>Sóng vô tuyến FM (100 MHz) · FM radio</option>
+          <option>Vi sóng, wifi (2,45 GHz) · microwaves, wifi</option>
+          <option>Tia hồng ngoại (30 THz) · infrared</option>
+          <option>Ánh sáng đỏ (450 THz) · red light</option>
+          <option>Ánh sáng tím (750 THz) · violet light</option>
+          <option>Tia tử ngoại (1500 THz) · ultraviolet</option>
+          <option>Tia X (3·10¹⁸ Hz) · X-rays</option>
+        </select>
+        <div class="dk-dong">
+          <label for="e"><span><span class="vi">Biên độ điện trường</span><span class="en">Electric field amplitude</span>, E₀</span><output id="e-ra">300 V/m</output></label>
+          <input type="range" id="e" min="10" max="1000" step="10" value="300">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="dung"><span class="vi">Tạm dừng</span><span class="en">Pause</span></button>
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Loại sóng</span><span class="en">Wave</span></th><th>f (Hz)</th><th>λ (m)</th><th>E₀ (V/m)</th><th>B₀ (T)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Mô tả sóng điện từ: E và B dao động cùng pha, vuông góc với nhau và với phương truyền; truyền trong chân không với tốc độ c; dùng λ = c/f = cT và E₀ = cB₀; xếp các loại sóng trong thang sóng điện từ.</span><span class="en dong">Describe an electromagnetic wave: E and B oscillate in phase, at right angles to each other and to the direction of travel; it travels through a vacuum at speed c; use λ = c/f = cT and E₀ = cB₀; place the types of wave on the electromagnetic spectrum.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bấm Tạm dừng. Tại một vị trí, E hướng lên thì B hướng về phía nào? Khi E bằng 0 thì B bằng bao nhiêu?</span><span class="en dong">Press Pause. At one place, when E points up, which way does B point? When E is zero, what is B?</span></li>
+          <li><span class="vi">Lần lượt chọn từng loại sóng, ghi f, λ vào bảng. Kiểm tra λ·f = c.</span><span class="en dong">Choose each type of wave in turn and record f and λ in the table. Check that λ·f = c.</span></li>
+          <li><span class="vi">Đổi E₀ từ 100 V/m lên 1000 V/m. B₀ thay đổi thế nào? Tính E₀/B₀.</span><span class="en dong">Change E₀ from 100 V/m to 1000 V/m. How does B₀ change? Work out E₀/B₀.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Sóng điện từ là sóng ngang hay sóng dọc? Vì sao?</span><span class="en dong">Is an electromagnetic wave transverse or longitudinal? Why?</span></li>
+          <li><span class="vi">Tính bước sóng của sóng FM tần số 100 MHz trong chân không.</span><span class="en dong">Work out the wavelength in a vacuum of an FM radio wave of frequency 100 MHz.</span></li>
+          <li><span class="vi">Sóng điện từ khác sóng âm ở điểm nào khi truyền qua chân không?</span><span class="en dong">How does an electromagnetic wave differ from a sound wave when it meets a vacuum?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Sóng điện từ phẳng trong chân không: E = E₀cos(ωt − kx), B = B₀cos(ωt − kx), B₀ = E₀/c, c = 3,00·10⁸ m/s, λ = c/f. Hình vẽ cùng một khoảng hai bước sóng cho mọi loại sóng và rất chậm so với thực.</span><span class="en dong">Simulation written for Góc Lý - Tin. Plane electromagnetic wave in a vacuum: E = E₀cos(ωt − kx), B = B₀cos(ωt − kx), B₀ = E₀/c, c = 3.00·10⁸ m/s, λ = c/f. The picture always shows two wavelengths, whatever the wave, and runs far slower than real.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-song-dien-tu.js?v=1"></script>
+</body>
+</html>
