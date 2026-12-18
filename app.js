@@ -126,6 +126,7 @@
     { ten: "Đo suất điện động và điện trở trong của pin", lop: "11", bai: "Bài 26", tep: "vl11-nguon-dien.html", anh: "nguon-dien.svg" },
     { ten: "Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi", lop: "12", bai: "Bài 4–6", tep: "vl12-chuyen-the.html", anh: "chuyen-the.svg" },
     { ten: "Định luật Boyle và định luật Charles (khí lí tưởng)", lop: "12", bai: "Bài 9–10", tep: "vl12-khi-li-tuong.html", anh: "khi-li-tuong.svg" },
+    { ten: "Áp suất khí theo mô hình động học phân tử", lop: "12", bai: "Bài 12", tep: "vl12-ap-suat-khi.html", anh: "ap-suat-khi.svg" },
     { ten: "Lực từ lên dây dẫn mang dòng điện – cảm ứng từ", lop: "12", bai: "Bài 14–15", tep: "vl12-luc-tu.html", anh: "luc-tu.svg" },
     { ten: "Từ thông – Máy phát điện xoay chiều", lop: "12", bai: "Bài 16–17", tep: "vl12-may-phat-dien.html", anh: "may-phat-dien.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }

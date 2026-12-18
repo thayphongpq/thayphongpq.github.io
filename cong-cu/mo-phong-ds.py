@@ -968,3 +968,37 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. I = U/R, P = UI = U²/R, A = Pt; 1 kWh = 3.6·10⁶ J. The water starts at 25 °C, c = 4200 J/(kg·K), and 90 % of the energy goes into the water; once it boils it stays at 100 °C. Time runs 20 times faster."),
     js=["vl11-cong-suat-dien.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-ap-suat-khi", lop="12",
+    ten=("Áp suất khí theo mô hình động học phân tử", "Gas pressure from the kinetic model"),
+    mo_ta="Mô phỏng các phân tử khí chuyển động hỗn loạn trong xi lanh, va chạm vào pít-tông gây ra áp suất: chọn khí He, N₂, O₂, đổi nhiệt độ và thể tích, đọc áp kế, tính p = ⅔μW_đ, W_đ = 3kT/2 và tốc độ căn quân phương; đồ thị phân bố tốc độ phân tử (Vật lí 12, Bài 12 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 12: Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ (Kết nối tri thức)", "Physics 12 – Lesson 12: Gas pressure from the kinetic model; molecular kinetic energy and temperature"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Xi lanh chứa các phân tử khí chuyển động hỗn loạn, pít-tông bên phải nối với áp kế"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị phân bố tốc độ phân tử ở nhiệt độ đang chọn và ở 300 K", tieu=("Phân bố tốc độ phân tử", "Spread of molecular speeds"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="khi">''' + hai("Chất khí (0,1 mol)", "Gas (0.1 mol)") + '''</label></div>
+        <select id="khi">
+          <option>Heli He (M = 4 g/mol) · helium</option>
+          <option>Nitơ N₂ (M = 28 g/mol) · nitrogen</option>
+          <option>Oxi O₂ (M = 32 g/mol) · oxygen</option>
+        </select>''',
+        truot("t", "Nhiệt độ", "Temperature", "T", 100, 600, 10, 300, "300 K"),
+        truot("v", "Thể tích", "Volume", "V", 1, 5, 0.1, 2.5, "2,5 L"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Khí", "Gas"), "T (K)", "V (L)", "p (Pa)", "v_rms (m/s)"],
+    phieu=dict(
+        muc_tieu=("Giải thích áp suất khí bằng va chạm của phân tử lên thành bình; dùng p = ⅓μmv̄² = ⅔μW_đ và W_đ = 3kT/2 để thấy nhiệt độ là số đo động năng trung bình của phân tử.",
+                  "Explain gas pressure as molecules hitting the walls; use p = ⅓μmv̄² = ⅔μW_k and W_k = 3kT/2 to see that temperature measures the average kinetic energy of the molecules."),
+        buoc=[("Chọn N₂, V = 2,5 L. Tăng T từ 300 K lên 600 K. Áp suất, v_rms và W_đ thay đổi thế nào? Kiểm tra W_đ tỉ lệ với T.", "Choose N₂, V = 2.5 L. Raise T from 300 K to 600 K. How do the pressure, v_rms and W_k change? Check that W_k is proportional to T."),
+              ("Giữ T = 300 K, giảm V từ 5 L xuống 1 L. Mật độ phân tử và áp suất thay đổi ra sao?", "Keep T = 300 K and reduce V from 5 L to 1 L. How do the number density and the pressure change?"),
+              ("So sánh He, N₂, O₂ ở cùng T và V: áp suất, động năng trung bình và v_rms có giống nhau không?", "Compare He, N₂ and O₂ at the same T and V: are the pressure, the average kinetic energy and v_rms the same?")],
+        cau_hoi=[("Vì sao ở cùng nhiệt độ, phân tử heli chuyển động nhanh hơn phân tử oxi nhưng động năng trung bình như nhau?", "Why, at the same temperature, do helium molecules move faster than oxygen molecules yet have the same average kinetic energy?"),
+                 ("Tính tốc độ căn quân phương của phân tử N₂ ở 27 °C.", "Work out the root-mean-square speed of N₂ molecules at 27 °C."),
+                 ("Dùng mô hình động học, giải thích vì sao nén khí đẳng nhiệt thì áp suất tăng.", "Use the kinetic model to explain why compressing a gas at constant temperature raises its pressure.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. 0,1 mol khí lí tưởng: p = nRT/V = ⅔μW_đ, W_đ = 3kT/2, v_rms = √(3RT/M); R = 8,31 J/(mol·K), k = 1,38·10⁻²³ J/K, N_A = 6,02·10²³ mol⁻¹. Tốc độ các phân tử trên hình lấy ngẫu nhiên theo phân bố Maxwell, vẽ 70 phân tử và chậm hơn thực.",
+          "Simulation written for Góc Lý - Tin. 0.1 mol of ideal gas: p = nRT/V = ⅔μW_k, W_k = 3kT/2, v_rms = √(3RT/M); R = 8.31 J/(mol·K), k = 1.38·10⁻²³ J/K, N_A = 6.02·10²³ mol⁻¹. The molecules' speeds in the picture are drawn at random from the Maxwell distribution; 70 molecules are shown, moving slower than real."),
+    js=["vl12-ap-suat-khi.js?v=1"],
+))
