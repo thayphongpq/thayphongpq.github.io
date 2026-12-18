@@ -1475,5 +1475,5 @@ DS.append(dict(
                  ("Ở độ cao cực đại, vận tốc của vật có bằng 0 không? Giải thích.", "Is the velocity zero at the highest point? Explain.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua sức cản không khí, g = 9,8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt²; thời gian bay t = (v₀sinα + √(v₀²sin²α + 2gh))/g; khi h = 0: L = v₀²sin2α/g, H = v₀²sin²α/(2g). Số đo thời gian lấy đến 0,001 s, độ dài đến 0,01 m.",
           "Simulation written for Góc Lý - Tin. Air resistance is ignored and g = 9.8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt²; flight time t = (v₀sinα + √(v₀²sin²α + 2gh))/g; with h = 0: L = v₀²sin2α/g, H = v₀²sin²α/(2g). Times are given to 0.001 s and lengths to 0.01 m."),
-    js=["ba-chieu.js?v=1", "vl10-chuyen-dong-nem.js?v=1"],
+    js=["ba-chieu.js?v=1", "vl10-chuyen-dong-nem.js?v=2"],
 ))

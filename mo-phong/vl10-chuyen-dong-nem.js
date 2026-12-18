@@ -7,7 +7,8 @@
   const cv = $("cv"), dt = $("dt"), du = [], cu = [];
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, W, 260);
   const cam = BC.mayQuay(cv, { cx: 320, cy: 230, k: 10, yaw: -0.45, pitch: 0.32, f: 60 });
-  let t = 0, bay = false, xong = false, ve0 = null;
+  cam.tuXoay = false; // không tự xoay để hướng ném luôn từ trái sang phải
+  let t = 0, bay = false, xong = false;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   function tso() { return { a: +$("a").value * Math.PI / 180, v: +$("v").value, h: +$("h").value }; }
   function tinh(p) {
@@ -16,7 +17,7 @@
     const tDinh = Math.max(0, vy / G);
     return { vx: vx, vy: vy, tf: tf, L: vx * tf, Hd: p.h + vy * tDinh - 0.5 * G * tDinh * tDinh, tDinh: tDinh, vCham: Math.sqrt(vx * vx + Math.pow(vy - G * tf, 2)) };
   }
-  function viTri(p, k, tt) { return { x: k.vx * tt, y: p.h + k.vy * tt - 0.5 * G * tt * tt, vy: k.vy - G * tt }; }
+  function viTri(p, k, tt) { return { x: k.vx * tt, y: Math.max(0, p.h + k.vy * tt - 0.5 * G * tt * tt), vy: k.vy - G * tt }; }
   // Khung nhìn: canh để cả quỹ đạo nằm gọn trong hình.
   function khung(p, k) {
     const rong = Math.max(k.L, 4), cao = Math.max(k.Hd, 2);
@@ -43,7 +44,7 @@
     c.strokeStyle = "#17283b"; c.lineWidth = 2; c.beginPath(); c.moveTo(T0.X, T0.Y); c.lineTo(T1.X, T1.Y); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17283b"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     for (let x = 0; x <= xMax + 1e-9; x += b) { const q = P(x, 0, 0); c.fillRect(q.X - 0.5, q.Y - 4, 1, 8); c.fillText(f(x, b < 1 ? 1 : 0), q.X, q.Y + 16); }
-    c.textAlign = "left"; c.fillText("x (m)", T1.X + 8, T1.Y + 4);
+    const T2 = P(xMax + b * 0.8, 0, 0); c.fillText("x (m)", T2.X, T2.Y + 4);
     // tháp ném cao h
     if (p.h > 0) {
       const w = b * 0.3;
@@ -100,7 +101,7 @@
     c.font = "italic 600 13px Cambria, serif"; c.textAlign = "center"; c.fillText(nhan, B.X + 10 * Math.cos(g), B.Y + 10 * Math.sin(g) - 2);
   }
   function soLieu(p, k, o) {
-    const ds = [["t", f(bay || xong ? t : 0, 3) + " s"], ["x", f(o.x, 2) + " m"], ["y", f(o.y, 2) + " m"],
+    const ds = [["t", f(bay || xong ? t : 0, 3) + " s"], ["x", f(o.x, 2) + " m"], ["y", f(xong ? 0 : o.y, 2) + " m"],
       ["vₓ = v₀cosα", f(k.vx, 2) + " m/s"], ["vᵧ", f(xong ? k.vy - G * k.tf : o.vy, 2) + " m/s"], [MP.t("Thời gian bay", "Flight time"), xong ? f(k.tf, 3) + " s" : "–"]];
     const el = $("so-lieu"); el.textContent = "";
     ds.forEach(function (q) { const d = document.createElement("div"), s = document.createElement("small"), b = document.createElement("b"); s.textContent = q[0]; b.textContent = q[1]; d.appendChild(s); d.appendChild(b); el.appendChild(d); });
