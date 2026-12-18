@@ -24,7 +24,7 @@
     c.font = "italic 700 16px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText(nhan, x + dx / 2, y - 12);
   }
   function ve() {
-    const c = ctx, x2 = X1 + r() * PX, F = luc(q1(), q2(), r(), eps()), day = q1() * q2() > 0, L = q1() * q2() === 0 ? 0 : 130 * F / (F + 2);
+    const c = ctx, x2 = X1 + r() * PX, F = luc(q1(), q2(), r(), eps()), day = q1() * q2() > 0, L0 = q1() * q2() === 0 ? 0 : 130 * F / (F + 2), L = day ? Math.min(L0, X1 - 20) : Math.min(L0, r() * PX / 2 - 8);
     MP.nen(c, 640, 280, 250);
     if (eps() > 1) { c.fillStyle = eps() > 10 ? "rgba(90,160,220,.18)" : "rgba(220,180,90,.18)"; c.fillRect(0, 0, 640, 250); }
     // thước khoảng cách
@@ -32,7 +32,7 @@
     c.fillStyle = "#17283b"; c.font = "italic 600 15px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText("r = " + f(r(), 1) + " cm", (X1 + x2) / 2, CY - 8);
     cau(c, X1, q1()); cau(c, x2, q2());
     c.font = "italic 700 15px 'Cambria Math', Cambria, serif"; c.fillStyle = "#17283b";
-    c.fillText("q₁ = " + f(q1(), 1) + " μC", X1, 238); c.fillText("q₂ = " + f(q2(), 1) + " μC", x2, 238);
+    c.textAlign = "left"; c.fillText("q₁ = " + f(q1(), 1) + " μC", X1 + 10, CY + 46); c.fillText("q₂ = " + f(q2(), 1) + " μC", x2 + 10, CY + 46);
     // lực: đẩy thì hướng ra xa nhau, hút thì hướng vào nhau
     muiTen(c, X1, day ? -L : L, "#8a3fb0", "F₂₁"); muiTen(c, x2, day ? L : -L, "#0b7a75", "F₁₂");
     c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
