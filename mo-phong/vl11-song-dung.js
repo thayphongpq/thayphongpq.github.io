@@ -66,7 +66,7 @@
     MP.doThi(c, { x: 56, y: 16, w: 564, h: 200 }, { xMin: 5, xMax: 60, yMin: 0, yMax: 40, tenX: "f (Hz)", tenY: MP.t("A bụng (mm)", "A (mm)") },
       [{ kieu: "duong", diem: d, mau: "#2a5d8f", day: 2 }, { kieu: "diem", diem: [[fNow, Math.min(40, bienDoMax(fNow, v))]], mau: "#c8441b", r: 6 }]);
     const f1 = v / (2 * L);
-    $("kq-dt").innerHTML = "<span class='vi'>Các đỉnh nằm ở f<sub>n</sub> = n·v/(2L) = n × " + f(f1, 2) + " Hz.</span><span class='en'>The peaks are at f<sub>n</sub> = n v/(2L) = n × " + f(f1, 2) + " Hz.</span>";
+    $("kq-dt").innerHTML = "<span class='vi'>Các đỉnh nằm ở f<sub>n</sub> = n·v/(2L) = n × " + f(f1, 2) + " Hz.</span><span class='en'>The peaks are at f<sub>n</sub> = n v/(2L) = n × " + MP.so(f1, 2).replace(",", ".") + " Hz.</span>";
   }
   function ghi() {
     const s = trangThai();

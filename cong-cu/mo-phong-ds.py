@@ -452,7 +452,7 @@ DS.append(dict(
                  ("Pin đã dùng lâu khác pin mới ở đại lượng nào nhiều nhất?", "Which quantity is most different between the well-used cell and the new one?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. I = E/(R + R₀ + r), U = E − r·I; vôn kế lí tưởng mắc hai cực pin, ampe kế lí tưởng. Số đo có sai số ngẫu nhiên nhỏ (khoảng 0,4 %). Chấm vàng chạy theo chiều dòng điện quy ước.",
           "Simulation written for Góc Lý - Tin. I = E/(R + R₀ + r), U = E − r I; ideal voltmeter across the cell terminals and ideal ammeter. Readings carry a small random error (about 0.4%). Yellow dots move in the conventional current direction."),
-    js=["vl11-nguon-dien.js?v=2"],
+    js=["vl11-nguon-dien.js?v=3"],
 ))
 DS.append(dict(
     tep="vl11-song-dung", lop="11",
@@ -480,7 +480,7 @@ DS.append(dict(
                  ("Khi tăng lực căng dây, các tần số cho sóng dừng thay đổi thế nào?", "How do the standing-wave frequencies change when the tension is increased?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Dây dài L = 1 m, khối lượng trên một đơn vị dài 4 g/m, tốc độ truyền sóng v = √(mg/μ); g = 9,78 m/s². Đầu nối cần rung dao động với biên độ 1 mm; có tắt dần nhỏ nên biên độ bụng hữu hạn. Hình chiếu chậm, biên độ phóng to.",
           "Simulation written for Góc Lý - Tin. String length L = 1 m, mass per unit length 4 g/m, wave speed v = √(mg/μ); g = 9.78 m/s². The vibrator end moves with an amplitude of 1 mm; a little damping keeps the antinode amplitude finite. Motion is slowed down and the amplitude enlarged."),
-    js=["vl11-song-dung.js?v=1"],
+    js=["vl11-song-dung.js?v=2"],
 ))
 DS.append(dict(
     tep="vl11-giao-thoa", lop="11",
@@ -576,7 +576,7 @@ DS.append(dict(
                  ("Dây tóc đèn có tuân theo định luật Ohm không? Vì sao?", "Does the lamp filament obey Ohm's law? Why?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. R1 = 20 Ω, R2 = 40 Ω không đổi; đèn 6 V – 3 W lấy gần đúng I = 0,5·(U/6)^0,6 A, sáng đúng định mức ở 6 V. Dụng cụ đo lí tưởng, số đo có sai số ngẫu nhiên nhỏ.",
           "Simulation written for Góc Lý - Tin. R1 = 20 Ω and R2 = 40 Ω are constant; the 6 V 3 W lamp is approximated by I = 0.5 (U/6)^0.6 A, at its rated brightness at 6 V. Meters are ideal; readings carry a small random error."),
-    js=["vl11-dinh-luat-ohm.js?v=1"],
+    js=["vl11-dinh-luat-ohm.js?v=2"],
 ))
 DS.append(dict(
     tep="vl11-cong-huong", lop="11",
@@ -605,5 +605,5 @@ DS.append(dict(
                  ("Nêu một ví dụ cộng hưởng có lợi và một ví dụ có hại trong thực tế.", "Give one useful and one harmful example of resonance in real life.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Vật 1 kg, lò xo k = 4π² N/m nên tần số riêng f₀ = 1 Hz; lực cản tỉ lệ với vận tốc F<sub>c</sub> = −bv; điểm treo dao động x<sub>s</sub> = 1 cm·cos(2πft). Biên độ ổn định A = A₀k/√((k − mω²)² + (bω)²).",
           "Simulation written for Góc Lý - Tin. A 1 kg mass on a spring with k = 4π² N/m, so the natural frequency f₀ = 1 Hz; damping force proportional to velocity, F = −bv; the support moves as x = 1 cm × cos(2πft). Steady amplitude A = A₀k/√((k − mω²)² + (bω)²)."),
-    js=["vl11-cong-huong.js?v=1"],
+    js=["vl11-cong-huong.js?v=2"],
 ))

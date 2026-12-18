@@ -57,7 +57,7 @@
     if (r.length) ds.push({ kieu: "diem", diem: r.map(function (z) { return [z.f, Math.min(40, z.A)]; }), mau: "#0b7a75", r: 5 });
     if (cb()) ds.push({ kieu: "diem", diem: [[tanSo(), Math.min(40, bienDoLT(tanSo(), bb))]], mau: "#c8441b", r: 6 });
     MP.doThi(c, { x: 56, y: 16, w: 564, h: 200 }, { xMin: 0, xMax: 2, soLeX: 1, yMin: 0, yMax: 40, tenX: "f (Hz)", tenY: "A (cm)" }, ds);
-    $("kq-dt").innerHTML = "<span class='vi'>Đường cộng hưởng với lực cản b = " + f(bb, 1) + " kg/s. Đỉnh ở gần f = f<sub>0</sub> = 1 Hz; lực cản càng nhỏ, đỉnh càng cao và nhọn.</span><span class='en'>Resonance curve for damping b = " + f(bb, 1) + " kg/s. The peak is near f = f<sub>0</sub> = 1 Hz; the smaller the damping, the higher and sharper the peak.</span>";
+    $("kq-dt").innerHTML = "<span class='vi'>Đường cộng hưởng với lực cản b = " + f(bb, 1) + " kg/s. Đỉnh ở gần f = f<sub>0</sub> = 1 Hz; lực cản càng nhỏ, đỉnh càng cao và nhọn.</span><span class='en'>Resonance curve for damping b = " + MP.so(bb, 1).replace(",", ".") + " kg/s. The peak is near f = f<sub>0</sub> = 1 Hz; the smaller the damping, the higher and sharper the peak.</span>";
   }
   function vongLap(now) {
     const h = Math.min(0.04, (now - truoc) / 1000); truoc = now;

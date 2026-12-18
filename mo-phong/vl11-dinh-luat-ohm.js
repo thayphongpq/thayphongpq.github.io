@@ -18,9 +18,9 @@
   function lcd(c, x, y, ten, gt, dv, mau) {
     MP.bong(c, .5); c.fillStyle = "#2b3440"; c.beginPath(); c.roundRect(x, y, 170, 92, 12); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#c9d8b6"; c.beginPath(); c.roundRect(x + 12, y + 26, 146, 52, 6); c.fill();
-    c.fillStyle = "#e7edf3"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(ten, x + 14, y + 18);
+    c.fillStyle = "#e7edf3"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(ten, x + 14, y + 18, 128);
     c.fillStyle = mau; c.beginPath(); c.arc(x + 154, y + 13, 5, 0, 7); c.fill();
-    c.fillStyle = "#1d2a1a"; c.font = "700 30px Consolas, 'Courier New', monospace"; c.textAlign = "right"; c.fillText(gt, x + 120, y + 63);
+    c.fillStyle = "#1d2a1a"; c.font = "700 30px Consolas, 'Courier New', monospace"; c.textAlign = "right"; c.fillText(gt, x + 122, y + 63, 106);
     c.font = "700 16px 'Be Vietnam Pro', Arial"; c.fillText(dv, x + 150, y + 62);
   }
   function ve() {
