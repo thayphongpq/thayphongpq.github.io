@@ -1444,3 +1444,36 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. Horizontal spring–mass system with no friction and a massless spring; x = A cos ωt, ω = √(k/m), KE = ½mv², PE = ½kx², W = ½kA². Readings are calculated exactly from the formulas at the paused moment."),
     js=["vl11-nang-luong-dao-dong.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl10-chuyen-dong-nem", lop="10",
+    ten=("Chuyển động ném ngang và ném xiên (3D)", "Horizontal and oblique projectile motion (3D)"),
+    mo_ta="Mô phỏng 3D chuyển động ném: chọn góc ném, vận tốc đầu, độ cao; quan sát quỹ đạo parabol, vectơ vận tốc và hai thành phần; đo thời gian bay, tầm xa, độ cao cực đại; đồ thị tầm xa theo góc ném (Vật lí 10, Bài 12 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 12: Chuyển động ném (Kết nối tri thức)", "Physics 10 – Lesson 12: Projectile motion"),
+    hinh=[dict(id="cv", w=640, h=380, aria="Hình 3D quả bóng được ném từ đỉnh tháp, quỹ đạo parabol trên mặt đất có thước chia mét"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị tầm xa theo góc ném, các lần đo là chấm đỏ", tieu=("Tầm xa theo góc ném", "Range against launch angle"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("a", "Góc ném", "Launch angle", "α", 0, 90, 1, 45, "45°"),
+        truot("v", "Vận tốc đầu", "Launch speed", "v₀", 1, 20, 0.5, 10, "10,0 m/s"),
+        truot("h", "Độ cao ném", "Launch height", "h", 0, 20, 0.5, 0, "0,0 m"),
+        '''        <label class="dk-chon"><input type="checkbox" id="vt" checked> ''' + hai("Hiện vectơ vận tốc", "Show velocity vectors") + '''</label>
+        <label class="dk-chon"><input type="checkbox" id="dk"> ''' + hai("Hiện quỹ đạo dự kiến", "Show the predicted path") + '''</label>
+        <label for="toc">''' + hai("Tốc độ chạy", "Playback speed") + '''</label>
+        <select id="toc"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select>''',
+        hangNut(nut("nem", "Ném", "Launch"), nut("ghi", "Ghi số đo", "Record reading", "phu"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), "α (°)", "v₀ (m/s)", "h (m)", "t (s)", "L (m)", "H (m)"],
+    phieu=dict(
+        muc_tieu=("Phân tích chuyển động ném thành hai chuyển động thành phần: thẳng đều theo phương ngang và biến đổi đều theo phương thẳng đứng; vận dụng công thức tầm xa, thời gian bay, độ cao cực đại; tìm góc ném cho tầm xa lớn nhất.",
+                  "Split projectile motion into two parts: constant velocity horizontally and constant acceleration vertically; use the formulas for range, flight time and maximum height; find the angle that gives the greatest range."),
+        buoc=[("Ném ngang: đặt α = 0°, h = 5 m. Ném với v₀ = 4, 8, 12 m/s. So sánh thời gian rơi và tầm xa.", "Horizontal launch: set α = 0° and h = 5 m. Launch at v₀ = 4, 8 and 12 m/s. Compare the fall time and the range."),
+              ("Ném xiên từ mặt đất: h = 0, v₀ = 10 m/s. Ném với α = 15°, 30°, 45°, 60°, 75°. Ghi tầm xa L và độ cao H.", "Oblique launch from the ground: h = 0, v₀ = 10 m/s. Launch at α = 15°, 30°, 45°, 60° and 75°. Record the range L and the height H."),
+              ("Đánh dấu các lần đo trên đồ thị L theo α. Góc nào cho tầm xa lớn nhất? Hai góc nào cho cùng tầm xa?", "Mark the readings on the L–α graph. Which angle gives the greatest range? Which pairs of angles give the same range?")],
+        cau_hoi=[("Một vật được ném ngang từ độ cao 20 m với v₀ = 15 m/s. Tính thời gian rơi và tầm xa (g = 9,8 m/s²). Kiểm tra bằng mô phỏng.", "An object is thrown horizontally from 20 m at v₀ = 15 m/s. Work out the fall time and the range (g = 9.8 m/s²). Check with the simulation."),
+                 ("Vì sao khi ném ngang, thời gian rơi không phụ thuộc vận tốc đầu?", "Why does the fall time of a horizontal launch not depend on the launch speed?"),
+                 ("Ở độ cao cực đại, vận tốc của vật có bằng 0 không? Giải thích.", "Is the velocity zero at the highest point? Explain.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua sức cản không khí, g = 9,8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt²; thời gian bay t = (v₀sinα + √(v₀²sin²α + 2gh))/g; khi h = 0: L = v₀²sin2α/g, H = v₀²sin²α/(2g). Số đo thời gian lấy đến 0,001 s, độ dài đến 0,01 m.",
+          "Simulation written for Góc Lý - Tin. Air resistance is ignored and g = 9.8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt²; flight time t = (v₀sinα + √(v₀²sin²α + 2gh))/g; with h = 0: L = v₀²sin2α/g, H = v₀²sin²α/(2g). Times are given to 0.001 s and lengths to 0.01 m."),
+    js=["ba-chieu.js?v=1", "vl10-chuyen-dong-nem.js?v=1"],
+))

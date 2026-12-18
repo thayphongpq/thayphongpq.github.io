@@ -102,6 +102,7 @@
     { ten: "Đồ thị độ dịch chuyển – thời gian", lop: "10", bai: "Bài 4, 5, 7", tep: "vl10-do-thi-dt.html", anh: "do-thi-dt.svg" },
     { ten: "Đo tốc độ bằng cổng quang điện", lop: "10", bai: "Bài 6", tep: "vl10-do-toc-do.html", anh: "do-toc-do.svg" },
     { ten: "Chuyển động thẳng biến đổi đều", lop: "10", bai: "Bài 8, 9", tep: "vl10-bien-doi-deu.html", anh: "bien-doi-deu.svg" },
+    { ten: "Chuyển động ném ngang, ném xiên (3D)", lop: "10", bai: "Bài 12", tep: "vl10-chuyen-dong-nem.html", anh: "chuyen-dong-nem.svg" },
     { ten: "Tổng hợp lực – quy tắc hình bình hành", lop: "10", bai: "Bài 13", tep: "vl10-tong-hop-luc.html", anh: "tong-hop-luc.svg" },
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },

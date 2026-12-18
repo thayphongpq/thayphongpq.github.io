@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Chuyển động ném ngang và ném xiên (3D) | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D chuyển động ném: chọn góc ném, vận tốc đầu, độ cao; quan sát quỹ đạo parabol, vectơ vận tốc và hai thành phần; đo thời gian bay, tầm xa, độ cao cực đại; đồ thị tầm xa theo góc ném (Vật lí 10, Bài 12 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Chuyển động ném ngang và ném xiên (3D)</span><span class="en">Horizontal and oblique projectile motion (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 12: Chuyển động ném (Kết nối tri thức)</span><span class="en dong">Physics 10 – Lesson 12: Projectile motion</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="380" aria-label="Hình 3D quả bóng được ném từ đỉnh tháp, quỹ đạo parabol trên mặt đất có thước chia mét"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tầm xa theo góc ném</span><span class="en">Range against launch angle</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị tầm xa theo góc ném, các lần đo là chấm đỏ"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Góc ném</span><span class="en">Launch angle</span>, α</span><output id="a-ra">45°</output></label>
+          <input type="range" id="a" min="0" max="90" step="1" value="45">
+        </div>
+        <div class="dk-dong">
+          <label for="v"><span><span class="vi">Vận tốc đầu</span><span class="en">Launch speed</span>, v₀</span><output id="v-ra">10,0 m/s</output></label>
+          <input type="range" id="v" min="1" max="20" step="0.5" value="10">
+        </div>
+        <div class="dk-dong">
+          <label for="h"><span><span class="vi">Độ cao ném</span><span class="en">Launch height</span>, h</span><output id="h-ra">0,0 m</output></label>
+          <input type="range" id="h" min="0" max="20" step="0.5" value="0">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="vt" checked> <span class="vi">Hiện vectơ vận tốc</span><span class="en">Show velocity vectors</span></label>
+        <label class="dk-chon"><input type="checkbox" id="dk"> <span class="vi">Hiện quỹ đạo dự kiến</span><span class="en">Show the predicted path</span></label>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="nem"><span class="vi">Ném</span><span class="en">Launch</span></button>
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>α (°)</th><th>v₀ (m/s)</th><th>h (m)</th><th>t (s)</th><th>L (m)</th><th>H (m)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Phân tích chuyển động ném thành hai chuyển động thành phần: thẳng đều theo phương ngang và biến đổi đều theo phương thẳng đứng; vận dụng công thức tầm xa, thời gian bay, độ cao cực đại; tìm góc ném cho tầm xa lớn nhất.</span><span class="en dong">Split projectile motion into two parts: constant velocity horizontally and constant acceleration vertically; use the formulas for range, flight time and maximum height; find the angle that gives the greatest range.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Ném ngang: đặt α = 0°, h = 5 m. Ném với v₀ = 4, 8, 12 m/s. So sánh thời gian rơi và tầm xa.</span><span class="en dong">Horizontal launch: set α = 0° and h = 5 m. Launch at v₀ = 4, 8 and 12 m/s. Compare the fall time and the range.</span></li>
+          <li><span class="vi">Ném xiên từ mặt đất: h = 0, v₀ = 10 m/s. Ném với α = 15°, 30°, 45°, 60°, 75°. Ghi tầm xa L và độ cao H.</span><span class="en dong">Oblique launch from the ground: h = 0, v₀ = 10 m/s. Launch at α = 15°, 30°, 45°, 60° and 75°. Record the range L and the height H.</span></li>
+          <li><span class="vi">Đánh dấu các lần đo trên đồ thị L theo α. Góc nào cho tầm xa lớn nhất? Hai góc nào cho cùng tầm xa?</span><span class="en dong">Mark the readings on the L–α graph. Which angle gives the greatest range? Which pairs of angles give the same range?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Một vật được ném ngang từ độ cao 20 m với v₀ = 15 m/s. Tính thời gian rơi và tầm xa (g = 9,8 m/s²). Kiểm tra bằng mô phỏng.</span><span class="en dong">An object is thrown horizontally from 20 m at v₀ = 15 m/s. Work out the fall time and the range (g = 9.8 m/s²). Check with the simulation.</span></li>
+          <li><span class="vi">Vì sao khi ném ngang, thời gian rơi không phụ thuộc vận tốc đầu?</span><span class="en dong">Why does the fall time of a horizontal launch not depend on the launch speed?</span></li>
+          <li><span class="vi">Ở độ cao cực đại, vận tốc của vật có bằng 0 không? Giải thích.</span><span class="en dong">Is the velocity zero at the highest point? Explain.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua sức cản không khí, g = 9,8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt²; thời gian bay t = (v₀sinα + √(v₀²sin²α + 2gh))/g; khi h = 0: L = v₀²sin2α/g, H = v₀²sin²α/(2g). Số đo thời gian lấy đến 0,001 s, độ dài đến 0,01 m.</span><span class="en dong">Simulation written for Góc Lý - Tin. Air resistance is ignored and g = 9.8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt²; flight time t = (v₀sinα + √(v₀²sin²α + 2gh))/g; with h = 0: L = v₀²sin2α/g, H = v₀²sin²α/(2g). Times are given to 0.001 s and lengths to 0.01 m.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl10-chuyen-dong-nem.js?v=1"></script>
+</body>
+</html>
