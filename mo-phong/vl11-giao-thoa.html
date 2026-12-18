@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Giao thoa sóng trên mặt nước | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Giao thoa sóng trên mặt nước</span><span class="en">Interference of water waves</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 12: Giao thoa sóng (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 12: Interference of waves</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="360" aria-label="Mặt nước nhìn từ trên xuống với hai nguồn sóng S1, S2 và điểm M chọn được bằng cách chạm"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Khoảng cách hai nguồn</span><span class="en">Distance between the sources</span>, S₁S₂</span><output id="a-ra">5,0 cm</output></label>
+          <input type="range" id="a" min="2" max="8" step="0.5" value="5">
+        </div>
+        <div class="dk-dong">
+          <label for="f"><span><span class="vi">Tần số hai nguồn</span><span class="en">Frequency of the sources</span>, f</span><output id="f-ra">20 Hz</output></label>
+          <input type="range" id="f" min="10" max="40" step="1" value="20">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="van"> <span><span class="vi">Hiện vân cực đại (liền) và cực tiểu (nét đứt)</span><span class="en">Show maxima (solid) and minima (dashed)</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="dung"> <span><span class="vi">Dừng hình</span><span class="en">Freeze</span></span></label>
+        <p class="ghi-chu"><span class="vi">Chạm hoặc kéo trên mặt nước để đặt điểm M.</span><span class="en dong">Tap or drag on the water to place point M.</span></p>
+        <p class="ket-qua" id="ket-luan"></p>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi điểm M</span><span class="en">Record point M</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>f (Hz)</th><th>λ (cm)</th><th>d₁ (cm)</th><th>d₂ (cm)</th><th>d₂ − d₁ (cm)</th><th>(d₂ − d₁)/λ</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Quan sát hình ảnh giao thoa của hai sóng kết hợp; kiểm chứng điều kiện cực đại d₂ − d₁ = kλ, cực tiểu d₂ − d₁ = (k + ½)λ khi hai nguồn cùng pha.</span><span class="en dong">Observe the interference pattern of two coherent waves; check the conditions for a maximum, d₂ − d₁ = kλ, and a minimum, d₂ − d₁ = (k + ½)λ, when the sources are in phase.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt S₁S₂ = 5 cm, f = 20 Hz. Bật hiện vân. Đặt M lên vài điểm trên vân liền, ghi lại. (d₂ − d₁)/λ có đặc điểm gì?</span><span class="en dong">Set S₁S₂ = 5 cm and f = 20 Hz. Show the fringes. Put M on a few points of a solid line and record them. What do you notice about (d₂ − d₁)/λ?</span></li>
+          <li><span class="vi">Làm lại với các điểm trên vân nét đứt.</span><span class="en dong">Repeat with points on a dashed line.</span></li>
+          <li><span class="vi">Tăng tần số lên 30 Hz. Đếm số vân cực đại trên đoạn S₁S₂ và so sánh với lúc 20 Hz.</span><span class="en dong">Raise the frequency to 30 Hz. Count the maxima between S₁ and S₂ and compare with 20 Hz.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Điểm nằm trên đường trung trực của S₁S₂ dao động với biên độ thế nào? Vì sao?</span><span class="en dong">How does a point on the perpendicular bisector of S₁S₂ vibrate? Why?</span></li>
+          <li><span class="vi">Khoảng cách giữa hai cực đại liên tiếp trên đoạn S₁S₂ bằng bao nhiêu?</span><span class="en dong">What is the distance between two neighbouring maxima on the line S₁S₂?</span></li>
+          <li><span class="vi">Muốn có nhiều vân giao thoa hơn thì thay đổi f như thế nào?</span><span class="en dong">How should you change f to get more fringes?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Hai nguồn cùng pha, cùng biên độ; tốc độ truyền sóng trên mặt nước v = 30 cm/s, λ = v/f. Biên độ sóng giảm dần theo khoảng cách. Vân cực đại, cực tiểu vẽ theo đúng phương trình hypebol |d₂ − d₁| = hằng số. Hình chiếu chậm.</span><span class="en dong">Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-giao-thoa.js?v=1"></script>
+</body>
+</html>

@@ -452,7 +452,7 @@ DS.append(dict(
                  ("Pin đã dùng lâu khác pin mới ở đại lượng nào nhiều nhất?", "Which quantity is most different between the well-used cell and the new one?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. I = E/(R + R₀ + r), U = E − r·I; vôn kế lí tưởng mắc hai cực pin, ampe kế lí tưởng. Số đo có sai số ngẫu nhiên nhỏ (khoảng 0,4 %). Chấm vàng chạy theo chiều dòng điện quy ước.",
           "Simulation written for Góc Lý - Tin. I = E/(R + R₀ + r), U = E − r I; ideal voltmeter across the cell terminals and ideal ammeter. Readings carry a small random error (about 0.4%). Yellow dots move in the conventional current direction."),
-    js=["vl11-nguon-dien.js?v=1"],
+    js=["vl11-nguon-dien.js?v=2"],
 ))
 DS.append(dict(
     tep="vl11-song-dung", lop="11",
@@ -481,4 +481,35 @@ DS.append(dict(
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Dây dài L = 1 m, khối lượng trên một đơn vị dài 4 g/m, tốc độ truyền sóng v = √(mg/μ); g = 9,78 m/s². Đầu nối cần rung dao động với biên độ 1 mm; có tắt dần nhỏ nên biên độ bụng hữu hạn. Hình chiếu chậm, biên độ phóng to.",
           "Simulation written for Góc Lý - Tin. String length L = 1 m, mass per unit length 4 g/m, wave speed v = √(mg/μ); g = 9.78 m/s². The vibrator end moves with an amplitude of 1 mm; a little damping keeps the antinode amplitude finite. Motion is slowed down and the amplitude enlarged."),
     js=["vl11-song-dung.js?v=1"],
+))
+DS.append(dict(
+    tep="vl11-giao-thoa", lop="11",
+    ten=("Giao thoa sóng trên mặt nước", "Interference of water waves"),
+    mo_ta="Mô phỏng giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 12: Giao thoa sóng (Kết nối tri thức)", "Physics 11 – Lesson 12: Interference of waves"),
+    hinh=[dict(id="cv", w=640, h=360, aria="Mặt nước nhìn từ trên xuống với hai nguồn sóng S1, S2 và điểm M chọn được bằng cách chạm")],
+    dieu_khien="\n".join([
+        truot("a", "Khoảng cách hai nguồn", "Distance between the sources", "S₁S₂", 2, 8, 0.5, 5, "5,0 cm"),
+        truot("f", "Tần số hai nguồn", "Frequency of the sources", "f", 10, 40, 1, 20, "20 Hz"),
+        chon("van", "Hiện vân cực đại (liền) và cực tiểu (nét đứt)", "Show maxima (solid) and minima (dashed)"),
+        chon("dung", "Dừng hình", "Freeze"),
+        '''        <p class="ghi-chu">''' + hai("Chạm hoặc kéo trên mặt nước để đặt điểm M.", "Tap or drag on the water to place point M.", True) + '''</p>''',
+        '''        <p class="ket-qua" id="ket-luan"></p>''',
+        soLieu(),
+        hangNut(nut("ghi", "Ghi điểm M", "Record point M"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "f (Hz)", "λ (cm)", "d₁ (cm)", "d₂ (cm)", "d₂ − d₁ (cm)", "(d₂ − d₁)/λ"],
+    phieu=dict(
+        muc_tieu=("Quan sát hình ảnh giao thoa của hai sóng kết hợp; kiểm chứng điều kiện cực đại d₂ − d₁ = kλ, cực tiểu d₂ − d₁ = (k + ½)λ khi hai nguồn cùng pha.",
+                  "Observe the interference pattern of two coherent waves; check the conditions for a maximum, d₂ − d₁ = kλ, and a minimum, d₂ − d₁ = (k + ½)λ, when the sources are in phase."),
+        buoc=[("Đặt S₁S₂ = 5 cm, f = 20 Hz. Bật hiện vân. Đặt M lên vài điểm trên vân liền, ghi lại. (d₂ − d₁)/λ có đặc điểm gì?",
+               "Set S₁S₂ = 5 cm and f = 20 Hz. Show the fringes. Put M on a few points of a solid line and record them. What do you notice about (d₂ − d₁)/λ?"),
+              ("Làm lại với các điểm trên vân nét đứt.", "Repeat with points on a dashed line."),
+              ("Tăng tần số lên 30 Hz. Đếm số vân cực đại trên đoạn S₁S₂ và so sánh với lúc 20 Hz.", "Raise the frequency to 30 Hz. Count the maxima between S₁ and S₂ and compare with 20 Hz.")],
+        cau_hoi=[("Điểm nằm trên đường trung trực của S₁S₂ dao động với biên độ thế nào? Vì sao?", "How does a point on the perpendicular bisector of S₁S₂ vibrate? Why?"),
+                 ("Khoảng cách giữa hai cực đại liên tiếp trên đoạn S₁S₂ bằng bao nhiêu?", "What is the distance between two neighbouring maxima on the line S₁S₂?"),
+                 ("Muốn có nhiều vân giao thoa hơn thì thay đổi f như thế nào?", "How should you change f to get more fringes?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Hai nguồn cùng pha, cùng biên độ; tốc độ truyền sóng trên mặt nước v = 30 cm/s, λ = v/f. Biên độ sóng giảm dần theo khoảng cách. Vân cực đại, cực tiểu vẽ theo đúng phương trình hypebol |d₂ − d₁| = hằng số. Hình chiếu chậm.",
+          "Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down."),
+    js=["vl11-giao-thoa.js?v=1"],
 ))

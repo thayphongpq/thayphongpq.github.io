@@ -71,7 +71,7 @@
     lcd(c, 458, 60, MP.t("Vôn kế", "Voltmeter"), f(d.U, 2), "V", "#2a5d8f");
     lcd(c, 458, 172, MP.t("Ampe kế", "Ammeter"), f(d.I, 3), "A", "#c8441b");
     c.fillStyle = "#4a5a6b"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText(dong() ? MP.t("Khoá K đóng: có dòng điện", "Switch K closed: current flows") : MP.t("Khoá K mở: vôn kế chỉ ≈ E", "Switch K open: voltmeter reads ≈ E"), 458, 290);
+    MP.t(dong() ? "Khoá K đóng: có dòng điện" : "Khoá K mở: vôn kế chỉ ≈ E", dong() ? "Switch K closed: current flows" : "Switch K open: voltmeter reads ≈ E").split(" / ").forEach(function (dong1, i) { c.fillText(dong1, 458, 286 + i * 16); });
     c.textAlign = "left";
   }
   function vong(now) {
