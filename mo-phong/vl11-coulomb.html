@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Định luật Coulomb | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng lực tương tác giữa hai điện tích điểm: thay đổi độ lớn, dấu điện tích, khoảng cách và môi trường; quan sát lực hút, lực đẩy, đồ thị F theo r và kiểm chứng F = k|q₁q₂|/(εr²) (Vật lí 11, Bài 16 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Định luật Coulomb</span><span class="en">Coulomb's law</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 16: Lực tương tác giữa hai điện tích (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 16: The force between two charges</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="280" aria-label="Hai quả cầu tích điện trên giá cách điện, khoảng cách r và hai vectơ lực tương tác"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Lực tương tác theo khoảng cách</span><span class="en">Force against distance</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị độ lớn lực tương tác theo khoảng cách"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="q1"><span><span class="vi">Điện tích quả cầu 1</span><span class="en">Charge on sphere 1</span>, q₁</span><output id="q1-ra">2,0 μC</output></label>
+          <input type="range" id="q1" min="-5" max="5" step="0.5" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="q2"><span><span class="vi">Điện tích quả cầu 2</span><span class="en">Charge on sphere 2</span>, q₂</span><output id="q2-ra">−3,0 μC</output></label>
+          <input type="range" id="q2" min="-5" max="5" step="0.5" value="-3">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Khoảng cách hai tâm</span><span class="en">Distance between the centres</span>, r</span><output id="r-ra">10,0 cm</output></label>
+          <input type="range" id="r" min="4" max="30" step="0.5" value="10">
+        </div>
+        <div class="dk-dong"><label for="mt"><span class="vi">Môi trường</span><span class="en">Medium</span></label></div>
+        <select id="mt">
+          <option>Chân không (không khí) · vacuum (air)</option>
+          <option>Dầu hoả · kerosene</option>
+          <option>Nước nguyên chất · pure water</option>
+        </select>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>q₁ (μC)</th><th>q₂ (μC)</th><th>ε</th><th>r (cm)</th><th>F (N)</th><th>F·r² (N·m²)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết lực hút, lực đẩy giữa hai điện tích; kiểm chứng lực tỉ lệ thuận với tích độ lớn hai điện tích, tỉ lệ nghịch với bình phương khoảng cách và giảm ε lần trong điện môi.</span><span class="en dong">Tell attraction from repulsion between two charges; check that the force is proportional to the product of the charges, inversely proportional to the square of the distance, and ε times smaller in a dielectric.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Giữ q₁, q₂, đặt r = 5, 10, 15, 20 cm, mỗi lần ghi số đo. Tính F·r².</span><span class="en dong">Keep q₁ and q₂ fixed, set r = 5, 10, 15 and 20 cm and record each time. Work out F r².</span></li>
+          <li><span class="vi">Giữ r, tăng q₂ lên gấp đôi. F thay đổi thế nào?</span><span class="en dong">Keep r fixed and double q₂. How does F change?</span></li>
+          <li><span class="vi">Đổi môi trường sang dầu hoả rồi nước. So sánh F với trong chân không.</span><span class="en dong">Change the medium to kerosene, then water. Compare F with its value in a vacuum.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Hai điện tích cùng dấu thì hút hay đẩy nhau? Hai vectơ lực có đặc điểm gì?</span><span class="en dong">Do like charges attract or repel? What can you say about the two force vectors?</span></li>
+          <li><span class="vi">Khi khoảng cách giảm một nửa thì lực tăng bao nhiêu lần?</span><span class="en dong">By what factor does the force grow when the distance is halved?</span></li>
+          <li><span class="vi">Vì sao trong nước lực tương tác nhỏ hơn rất nhiều so với trong không khí?</span><span class="en dong">Why is the force much smaller in water than in air?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. F = k|q₁q₂|/(εr²), k = 9·10⁹ N·m²/C²; hằng số điện môi: dầu hoả 2,1, nước nguyên chất 81. Coi hai quả cầu là điện tích điểm. Độ dài mũi tên chỉ cho biết lực lớn hay nhỏ, không theo đúng tỉ lệ.</span><span class="en dong">Simulation written for Góc Lý - Tin. F = k|q₁q₂|/(εr²), k = 9 × 10⁹ N m²/C²; relative permittivity: kerosene 2.1, pure water 81. The spheres are treated as point charges. Arrow length shows whether the force is large or small, not to scale.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-coulomb.js?v=1"></script>
+</body>
+</html>

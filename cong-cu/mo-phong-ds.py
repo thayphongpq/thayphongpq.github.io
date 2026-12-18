@@ -513,3 +513,37 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down."),
     js=["vl11-giao-thoa.js?v=2"],
 ))
+DS.append(dict(
+    tep="vl11-coulomb", lop="11",
+    ten=("Định luật Coulomb", "Coulomb's law"),
+    mo_ta="Mô phỏng lực tương tác giữa hai điện tích điểm: thay đổi độ lớn, dấu điện tích, khoảng cách và môi trường; quan sát lực hút, lực đẩy, đồ thị F theo r và kiểm chứng F = k|q₁q₂|/(εr²) (Vật lí 11, Bài 16 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 16: Lực tương tác giữa hai điện tích (Kết nối tri thức)", "Physics 11 – Lesson 16: The force between two charges"),
+    hinh=[dict(id="cv", w=640, h=280, aria="Hai quả cầu tích điện trên giá cách điện, khoảng cách r và hai vectơ lực tương tác"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị độ lớn lực tương tác theo khoảng cách", tieu=("Lực tương tác theo khoảng cách", "Force against distance"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("q1", "Điện tích quả cầu 1", "Charge on sphere 1", "q₁", -5, 5, 0.5, 2, "2,0 μC"),
+        truot("q2", "Điện tích quả cầu 2", "Charge on sphere 2", "q₂", -5, 5, 0.5, -3, "−3,0 μC"),
+        truot("r", "Khoảng cách hai tâm", "Distance between the centres", "r", 4, 30, 0.5, 10, "10,0 cm"),
+        '''        <div class="dk-dong"><label for="mt">''' + hai("Môi trường", "Medium") + '''</label></div>
+        <select id="mt">
+          <option>Chân không (không khí) · vacuum (air)</option>
+          <option>Dầu hoả · kerosene</option>
+          <option>Nước nguyên chất · pure water</option>
+        </select>''',
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "q₁ (μC)", "q₂ (μC)", "ε", "r (cm)", "F (N)", "F·r² (N·m²)"],
+    phieu=dict(
+        muc_tieu=("Nhận biết lực hút, lực đẩy giữa hai điện tích; kiểm chứng lực tỉ lệ thuận với tích độ lớn hai điện tích, tỉ lệ nghịch với bình phương khoảng cách và giảm ε lần trong điện môi.",
+                  "Tell attraction from repulsion between two charges; check that the force is proportional to the product of the charges, inversely proportional to the square of the distance, and ε times smaller in a dielectric."),
+        buoc=[("Giữ q₁, q₂, đặt r = 5, 10, 15, 20 cm, mỗi lần ghi số đo. Tính F·r².", "Keep q₁ and q₂ fixed, set r = 5, 10, 15 and 20 cm and record each time. Work out F r²."),
+              ("Giữ r, tăng q₂ lên gấp đôi. F thay đổi thế nào?", "Keep r fixed and double q₂. How does F change?"),
+              ("Đổi môi trường sang dầu hoả rồi nước. So sánh F với trong chân không.", "Change the medium to kerosene, then water. Compare F with its value in a vacuum.")],
+        cau_hoi=[("Hai điện tích cùng dấu thì hút hay đẩy nhau? Hai vectơ lực có đặc điểm gì?", "Do like charges attract or repel? What can you say about the two force vectors?"),
+                 ("Khi khoảng cách giảm một nửa thì lực tăng bao nhiêu lần?", "By what factor does the force grow when the distance is halved?"),
+                 ("Vì sao trong nước lực tương tác nhỏ hơn rất nhiều so với trong không khí?", "Why is the force much smaller in water than in air?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. F = k|q₁q₂|/(εr²), k = 9·10⁹ N·m²/C²; hằng số điện môi: dầu hoả 2,1, nước nguyên chất 81. Coi hai quả cầu là điện tích điểm. Độ dài mũi tên chỉ cho biết lực lớn hay nhỏ, không theo đúng tỉ lệ.",
+          "Simulation written for Góc Lý - Tin. F = k|q₁q₂|/(εr²), k = 9 × 10⁹ N m²/C²; relative permittivity: kerosene 2.1, pure water 81. The spheres are treated as point charges. Arrow length shows whether the force is large or small, not to scale."),
+    js=["vl11-coulomb.js?v=1"],
+))
