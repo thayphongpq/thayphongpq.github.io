@@ -1411,5 +1411,36 @@ DS.append(dict(
                  ("Sóng điện từ và sóng âm khác nhau ở điểm nào khi truyền qua chân không?", "How do electromagnetic waves and sound waves differ when it comes to travelling through a vacuum?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. c = 3·10⁸ m/s. Phạm vi các miền theo Bảng 11.1 SGK Vật lí 11 Kết nối tri thức (vô tuyến 1 m – 100 km; vi ba 1 mm – 1 m; hồng ngoại 0,76 µm – 1 mm; nhìn thấy 0,38 – 0,76 µm; tử ngoại 10 – 400 nm; tia X 30 pm – 3 nm); tia gamma lấy dưới khoảng 10 pm. Ranh giới các miền chỉ gần đúng, có chỗ chồng nhau. Màu của ánh sáng nhìn thấy là gần đúng.",
           "Simulation written for Góc Lý - Tin. c = 3×10⁸ m/s. Band ranges follow Table 11.1 of the Kết nối tri thức Physics 11 textbook (radio 1 m – 100 km; microwaves 1 mm – 1 m; infrared 0.76 µm – 1 mm; visible 0.38 – 0.76 µm; ultraviolet 10 – 400 nm; X-rays 30 pm – 3 nm); gamma rays are taken as below about 10 pm. The band edges are approximate and some overlap. Visible colours are approximate."),
-    js=["vl11-thang-song-dien-tu.js?v=1"],
+    js=["vl11-thang-song-dien-tu.js?v=2"],
+))
+
+DS.append(dict(
+    tep="vl11-nang-luong-dao-dong", lop="11",
+    ten=("Năng lượng trong dao động điều hoà", "Energy in simple harmonic motion"),
+    mo_ta="Mô phỏng con lắc lò xo nằm ngang không ma sát: cột động năng, thế năng, cơ năng; đường thế năng theo li độ; đồ thị Wđ, Wt theo thời gian với chu kì T/2; tạm dừng để đọc x, v, Wđ, Wt và kiểm tra Wđ + Wt = ½kA² (Vật lí 11, Bài 5 và Bài 7 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 5: Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà; Bài 7: Bài tập (Kết nối tri thức)", "Physics 11 – Lesson 5: Kinetic energy, potential energy and energy changes in SHM; Lesson 7: Problems"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Con lắc lò xo nằm ngang, đường thế năng theo li độ và ba cột động năng, thế năng, cơ năng"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị động năng, thế năng và cơ năng theo thời gian", tieu=("Năng lượng theo thời gian", "Energy against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("k", "Độ cứng lò xo", "Spring constant", "k", 10, 100, 5, 40, "40 N/m"),
+        truot("m", "Khối lượng vật", "Mass", "m", 0.1, 1, 0.05, 0.4, "0,40 kg"),
+        truot("A", "Biên độ", "Amplitude", "A", 2, 10, 1, 5, "5 cm"),
+        '''        <label for="toc">''' + hai("Tốc độ chạy", "Playback speed") + '''</label>
+        <select id="toc"><option value="1">1×</option><option value="0.25" selected>0,25×</option><option value="0.1">0,1×</option></select>''',
+        hangNut(nut("chay", "Tạm dừng", "Pause"), nut("ghi", "Ghi số đo", "Record reading", "phu"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        soLieu(),
+    ]),
+    bang=[hai("Lần", "Trial"), "t (s)", "x (cm)", "v (m/s)", "Wđ (mJ)", "Wt (mJ)", "Wđ + Wt (mJ)"],
+    phieu=dict(
+        muc_tieu=("Viết được biểu thức động năng, thế năng, cơ năng của con lắc lò xo; thấy động năng và thế năng chuyển hoá cho nhau, biến đổi với chu kì T/2, còn cơ năng không đổi; vận dụng giải bài tập.",
+                  "Write the expressions for the kinetic, potential and total energy of a spring–mass system; see that kinetic and potential energy turn into each other with period T/2 while the total stays constant; use this to solve problems."),
+        buoc=[("Đặt k = 40 N/m, m = 0,40 kg, A = 5 cm. Tính trước ω, T và W = ½kA².", "Set k = 40 N/m, m = 0.40 kg, A = 5 cm. Work out ω, T and W = ½kA² first."),
+              ("Bấm Tạm dừng ở 4 vị trí khác nhau (gần O, gần biên, giữa). Mỗi lần bấm Ghi số đo.", "Pause at 4 different positions (near O, near the end, in between). Record a reading each time."),
+              ("Từ x và v trong bảng, tự tính Wđ, Wt rồi so sánh với bảng. Ở vị trí nào Wđ = Wt?", "From x and v in the table, work out KE and PE yourself and compare with the table. Where is KE = PE?")],
+        cau_hoi=[("Chứng minh tại vị trí Wđ = Wt thì |x| = A/√2. Kiểm tra bằng mô phỏng.", "Show that where KE = PE, |x| = A/√2. Check it with the simulation."),
+                 ("Tăng gấp đôi biên độ thì cơ năng thay đổi thế nào? Tăng gấp đôi khối lượng thì sao?", "What happens to the total energy if the amplitude is doubled? If the mass is doubled?"),
+                 ("Vì sao đồ thị Wđ(t) có chu kì bằng một nửa chu kì dao động?", "Why does the KE–t graph repeat every half period of the oscillation?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Con lắc lò xo nằm ngang, bỏ qua ma sát và khối lượng lò xo; x = A cos ωt, ω = √(k/m), Wđ = ½mv², Wt = ½kx², W = ½kA². Số liệu tính đúng theo công thức tại thời điểm tạm dừng.",
+          "Simulation written for Góc Lý - Tin. Horizontal spring–mass system with no friction and a massless spring; x = A cos ωt, ω = √(k/m), KE = ½mv², PE = ½kx², W = ½kA². Readings are calculated exactly from the formulas at the paused moment."),
+    js=["vl11-nang-luong-dao-dong.js?v=1"],
 ))

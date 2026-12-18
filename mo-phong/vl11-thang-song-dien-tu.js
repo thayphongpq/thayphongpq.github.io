@@ -19,7 +19,7 @@
   const cv = $("cv"), du = [];
   let ctx = MP.ve(cv, 640, 340), tau = 0;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
-  function lam() { return Math.pow(10, +$("l").value); }
+  function lam() { const v = VI_DU[$("vd").selectedIndex]; return v ? v[0] : Math.pow(10, +$("l").value); }
   // Viết số dạng a·10ⁿ với 3 chữ số có nghĩa.
   const MU = { "-": "⁻", 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹" };
   function khoaHoc(x) {
@@ -105,7 +105,7 @@
   function nhanTruot() { $("l-ra").textContent = khoaHoc(lam()) + " m"; ve(0); }
   $("l").addEventListener("input", function () { $("vd").selectedIndex = 0; nhanTruot(); });
   $("vd").addEventListener("change", function () { const v = VI_DU[$("vd").selectedIndex]; if (v) { $("l").value = Math.log10(v[0]).toFixed(2); nhanTruot(); } });
-  $("ghi").addEventListener("click", function () { const v = VI_DU[$("vd").selectedIndex]; du.push({ l: v ? v[0] : lam() }); bang(); });
+  $("ghi").addEventListener("click", function () { du.push({ l: lam() }); bang(); });
   $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
   MP.khiDoiNgu(function () { nhanTruot(); bang(); });
   window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 340); nhanTruot(); });

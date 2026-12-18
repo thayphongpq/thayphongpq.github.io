@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Năng lượng trong dao động điều hoà | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc lò xo nằm ngang không ma sát: cột động năng, thế năng, cơ năng; đường thế năng theo li độ; đồ thị Wđ, Wt theo thời gian với chu kì T/2; tạm dừng để đọc x, v, Wđ, Wt và kiểm tra Wđ + Wt = ½kA² (Vật lí 11, Bài 5 và Bài 7 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Năng lượng trong dao động điều hoà</span><span class="en">Energy in simple harmonic motion</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 5: Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà; Bài 7: Bài tập (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 5: Kinetic energy, potential energy and energy changes in SHM; Lesson 7: Problems</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Con lắc lò xo nằm ngang, đường thế năng theo li độ và ba cột động năng, thế năng, cơ năng"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Năng lượng theo thời gian</span><span class="en">Energy against time</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị động năng, thế năng và cơ năng theo thời gian"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="k"><span><span class="vi">Độ cứng lò xo</span><span class="en">Spring constant</span>, k</span><output id="k-ra">40 N/m</output></label>
+          <input type="range" id="k" min="10" max="100" step="5" value="40">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng vật</span><span class="en">Mass</span>, m</span><output id="m-ra">0,40 kg</output></label>
+          <input type="range" id="m" min="0.1" max="1" step="0.05" value="0.4">
+        </div>
+        <div class="dk-dong">
+          <label for="A"><span><span class="vi">Biên độ</span><span class="en">Amplitude</span>, A</span><output id="A-ra">5 cm</output></label>
+          <input type="range" id="A" min="2" max="10" step="1" value="5">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="1">1×</option><option value="0.25" selected>0,25×</option><option value="0.1">0,1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Tạm dừng</span><span class="en">Pause</span></button>
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>t (s)</th><th>x (cm)</th><th>v (m/s)</th><th>Wđ (mJ)</th><th>Wt (mJ)</th><th>Wđ + Wt (mJ)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Viết được biểu thức động năng, thế năng, cơ năng của con lắc lò xo; thấy động năng và thế năng chuyển hoá cho nhau, biến đổi với chu kì T/2, còn cơ năng không đổi; vận dụng giải bài tập.</span><span class="en dong">Write the expressions for the kinetic, potential and total energy of a spring–mass system; see that kinetic and potential energy turn into each other with period T/2 while the total stays constant; use this to solve problems.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt k = 40 N/m, m = 0,40 kg, A = 5 cm. Tính trước ω, T và W = ½kA².</span><span class="en dong">Set k = 40 N/m, m = 0.40 kg, A = 5 cm. Work out ω, T and W = ½kA² first.</span></li>
+          <li><span class="vi">Bấm Tạm dừng ở 4 vị trí khác nhau (gần O, gần biên, giữa). Mỗi lần bấm Ghi số đo.</span><span class="en dong">Pause at 4 different positions (near O, near the end, in between). Record a reading each time.</span></li>
+          <li><span class="vi">Từ x và v trong bảng, tự tính Wđ, Wt rồi so sánh với bảng. Ở vị trí nào Wđ = Wt?</span><span class="en dong">From x and v in the table, work out KE and PE yourself and compare with the table. Where is KE = PE?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Chứng minh tại vị trí Wđ = Wt thì |x| = A/√2. Kiểm tra bằng mô phỏng.</span><span class="en dong">Show that where KE = PE, |x| = A/√2. Check it with the simulation.</span></li>
+          <li><span class="vi">Tăng gấp đôi biên độ thì cơ năng thay đổi thế nào? Tăng gấp đôi khối lượng thì sao?</span><span class="en dong">What happens to the total energy if the amplitude is doubled? If the mass is doubled?</span></li>
+          <li><span class="vi">Vì sao đồ thị Wđ(t) có chu kì bằng một nửa chu kì dao động?</span><span class="en dong">Why does the KE–t graph repeat every half period of the oscillation?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Con lắc lò xo nằm ngang, bỏ qua ma sát và khối lượng lò xo; x = A cos ωt, ω = √(k/m), Wđ = ½mv², Wt = ½kx², W = ½kA². Số liệu tính đúng theo công thức tại thời điểm tạm dừng.</span><span class="en dong">Simulation written for Góc Lý - Tin. Horizontal spring–mass system with no friction and a massless spring; x = A cos ωt, ω = √(k/m), KE = ½mv², PE = ½kx², W = ½kA². Readings are calculated exactly from the formulas at the paused moment.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-nang-luong-dao-dong.js?v=1"></script>
+</body>
+</html>
