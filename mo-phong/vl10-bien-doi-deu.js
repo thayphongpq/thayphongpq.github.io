@@ -37,7 +37,7 @@
       c.beginPath(); c.moveTo(e, y); c.lineTo(e - Math.sign(L) * 10, y - 6); c.lineTo(e - Math.sign(L) * 10, y + 6); c.fill(); c.lineWidth = 1;
       c.font = "italic 600 15px 'Cambria Math', Cambria, serif"; c.fillText(nhan, e + Math.sign(L) * 12, y + 5);
     }
-    muiTen(36, v, 6, "#2a5d8f", "v"); muiTen(62, a(), 18, "#8a3fb0", "a");
+    muiTen(36, v, 10, "#2a5d8f", "v"); muiTen(62, a(), 25, "#8a3fb0", "a");
   }
   function veDt() {
     const c = ctxDt; MP.nenDoThi(c, 640, 420);

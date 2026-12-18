@@ -33,7 +33,7 @@ DS.append(dict(
                  ("Tăng góc nghiêng thì tốc độ tại B thay đổi thế nào? Vì sao?", "How does the speed at B change when the slope is steeper? Why?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Bi thép đường kính 2,00 cm lăn không trượt: a = (5/7)·g·sinα, g = 9,78 m/s²; bỏ qua ma sát lăn. Đồng hồ làm tròn tới 0,001 s.",
           "Simulation written for Góc Lý - Tin. A 2.00 cm steel ball rolls without slipping: a = (5/7)·g·sinα, g = 9.78 m/s²; rolling friction is ignored. The timer rounds to 0.001 s."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-do-toc-do.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-do-toc-do.js?v=2"],
 ))
 DS.append(dict(
     tep="vl10-bien-doi-deu", lop="10",
@@ -63,7 +63,7 @@ DS.append(dict(
                  ("Chứng tỏ v² − v<sub>0</sub>² = 2ad bằng số liệu em đọc được.", "Use your readings to show that v² − v<sub>0</sub>² = 2ad.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. v = v₀ + at; d = v₀t + at²/2; trục Ox chiều dương sang phải.",
           "Simulation written for Góc Lý - Tin. v = v₀ + at; d = v₀t + at²/2; the positive direction is to the right."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-bien-doi-deu.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-bien-doi-deu.js?v=2"],
 ))
 DS.append(dict(
     tep="vl10-newton-2", lop="10",

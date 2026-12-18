@@ -28,7 +28,7 @@
       c.strokeStyle = chan ? "#ffbf2e" : "rgba(235,60,40,.85)"; c.lineWidth = chan ? 2.5 : 1.5; c.setLineDash([4, 3]);
       c.beginPath(); c.moveTo(0, -r); c.lineTo(10, -r); c.stroke(); c.setLineDash([]); c.lineWidth = 1;
       c.restore();
-      c.fillStyle = "#17283b"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Cổng ", "Gate ") + g[1], gx + 14 * Math.sin(a), gy - 2 * r - 44);
+      c.fillStyle = "#17283b"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Cổng " + g[1], "Gate " + g[1]), gx + 14 * Math.sin(a), gy - 2 * r - 44);
     });
     // viên bi
     const x = xBi == null ? 0 : xBi, [bx, by] = diem(x), r = D / 2 * PX, cx = bx + r * Math.sin(a), cy = by - r * Math.cos(a);
