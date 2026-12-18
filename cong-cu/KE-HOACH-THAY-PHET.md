@@ -42,3 +42,14 @@ Khi đợt 2 xong: bỏ danh sách PhET khỏi `#/thi-nghiem`, giữ 1 đường
 
 ## Kiểu 3D
 Mẫu: vl12-cau-truc-chat và vl12-cau-truc-hat-nhan dùng `mo-phong/ba-chieu.js` (3D trên canvas 2D, không cần WebGL, có nút Xem 2D cho máy yếu). Chờ thầy duyệt mẫu rồi mới chuyển các mô phỏng khác sang 3D, ưu tiên bài mà không gian 3D giúp hiểu rõ hơn (điện trường, từ trường, sóng giao thoa, chất khí).
+
+## Tham khảo: How It's Wired (18/12/2026, thầy gửi qua reel)
+
+- https://how-its-wired.vercel.app/ — 37 bài mô phỏng 3D điện trong nhà (thiết kế: Dilum Sanjaya). Miễn phí, không đăng nhập, có tiếng Việt; cần WebGL. Chưa thấy giấy phép, nên chỉ đặt liên kết (đã thêm ở Học thêm bằng tiếng Anh, mục Vật lý), không nhúng, không chép mã.
+- Điểm hay nên học cho mô phỏng tự làm:
+  - Bố cục: cảnh 3D bên trái, bảng bên phải có 4 thẻ Tổng quan / Linh kiện / Mạch / Toán; dải bài học có tiến độ (0/4) bên dưới.
+  - Có sơ đồ mạch 2D song song với cảnh 3D; bấm vào nguồn, công tắc trên sơ đồ để đổi giá trị; nút "đặt lại giá trị".
+  - Dòng điện vẽ bằng chấm sáng chạy theo chiều dòng, mật độ theo độ lớn; dây quá tải đổi màu, aptomat nhảy.
+  - Thẻ Toán đưa số liệu thật vào công thức (I = P/U = 60 W / 230 V = 0,26 A), nhấn mạnh dòng điện như nhau ở mọi điểm của mạch nối tiếp.
+  - Khi máy không có WebGL vẫn học được phần chữ và toán.
+- Áp dụng cho đợt 2: bộ lắp mạch điện một chiều (Lí 11 Bài 22–23) nên có cảnh 3D + sơ đồ 2D, chấm sáng chỉ dòng điện, ampe kế/vôn kế đọc số đúng theo định luật Ohm, cảnh báo quá tải.

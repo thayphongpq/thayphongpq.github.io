@@ -1148,6 +1148,7 @@ const HOC_TIENG_ANH = [
   { ten: "The Physics Classroom", mon: "Vật lý", moTa: "Bài giảng dễ hiểu, hình động và bài tập tương tác.", link: "https://www.physicsclassroom.com/" },
   { ten: "OpenStax - College Physics", mon: "Vật lý", moTa: "Sách giáo khoa Vật lý tiếng Anh miễn phí, đọc trực tuyến.", link: "https://openstax.org/details/books/college-physics-2e" },
   { ten: "PhET Simulations (English)", mon: "Vật lý", moTa: "Thí nghiệm ảo bản tiếng Anh, để luyện thuật ngữ.", link: "https://phet.colorado.edu/en/simulations/browse" },
+  { ten: "How It's Wired - điện trong nhà (3D)", mon: "Vật lý", moTa: "37 bài mô phỏng 3D về mạch điện gia đình: công tắc, ổ cắm, quá tải, ngắn mạch, aptomat, chống giật, có phần tính P = UI. Miễn phí, không cần đăng nhập, có tiếng Việt; cần máy có WebGL; điện lưới 230 V. Free 3D lessons on how home wiring works.", link: "https://how-its-wired.vercel.app/" },
   { ten: "Harvard CS50", mon: "Tin học", moTa: "Khóa nhập môn Khoa học máy tính nổi tiếng của Đại học Harvard.", link: "https://cs50.harvard.edu/x/" },
   { ten: "W3Schools - Python", mon: "Tin học", moTa: "Học Python từng bước, có ví dụ chạy thử ngay.", link: "https://www.w3schools.com/python/" },
   { ten: "Khan Academy - Computing", mon: "Tin học", moTa: "Lập trình, thuật toán, Internet và khoa học dữ liệu.", link: "https://www.khanacademy.org/computing" },
