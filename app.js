@@ -126,6 +126,7 @@
     { ten: "Năng lượng điện và công suất điện – ấm điện", lop: "11", bai: "Bài 25", tep: "vl11-cong-suat-dien.html", anh: "cong-suat-dien.svg" },
     { ten: "Đo suất điện động và điện trở trong của pin", lop: "11", bai: "Bài 26", tep: "vl11-nguon-dien.html", anh: "nguon-dien.svg" },
     { ten: "Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi", lop: "12", bai: "Bài 4–6", tep: "vl12-chuyen-the.html", anh: "chuyen-the.svg" },
+    { ten: "Chuyển động Brown", lop: "12", bai: "Bài 8", tep: "vl12-chuyen-dong-brown.html", anh: "chuyen-dong-brown.svg" },
     { ten: "Định luật Boyle và định luật Charles (khí lí tưởng)", lop: "12", bai: "Bài 9–10", tep: "vl12-khi-li-tuong.html", anh: "khi-li-tuong.svg" },
     { ten: "Áp suất khí theo mô hình động học phân tử", lop: "12", bai: "Bài 12", tep: "vl12-ap-suat-khi.html", anh: "ap-suat-khi.svg" },
     { ten: "Lực từ lên dây dẫn mang dòng điện – cảm ứng từ", lop: "12", bai: "Bài 14–15", tep: "vl12-luc-tu.html", anh: "luc-tu.svg" },

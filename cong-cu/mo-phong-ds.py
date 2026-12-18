@@ -1076,3 +1076,31 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. m_p = 1.007276 u, m_n = 1.008665 u, 1 u = 931.5 MeV/c²; each nuclear mass is the atomic mass (AME table) minus Z electron masses. The grey dots on the graph are measured W_b/A values for some other nuclei. The tilt of the balance is exaggerated."),
     js=["vl12-nang-luong-lien-ket.js?v=2"],
 ))
+
+DS.append(dict(
+    tep="vl12-chuyen-dong-brown", lop="12",
+    ten=("Chuyển động Brown", "Brownian motion"),
+    mo_ta="Mô phỏng hạt nhỏ lơ lửng trong nước bị các phân tử nước va chạm hỗn loạn: quan sát quỹ đạo gấp khúc dưới kính hiển vi, đổi nhiệt độ và kích thước hạt, đo độ dời bình phương trung bình của 300 hạt và so với công thức Einstein ⟨r²⟩ = 4Dt (Vật lí 12, Bài 8 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 8: Mô hình động học phân tử chất khí (Kết nối tri thức)", "Physics 12 – Lesson 8: The kinetic molecular model of gases"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Thị trường kính hiển vi với một hạt nhỏ và quỹ đạo gấp khúc của nó; bên phải là hình phóng to hạt bị các phân tử nước va chạm"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị độ dời bình phương trung bình theo thời gian: các điểm đo và đường lí thuyết 4Dt", tieu=("Độ dời bình phương trung bình theo thời gian", "Mean squared displacement against time"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("t", "Nhiệt độ nước", "Water temperature", "t", 0, 90, 1, 20, "20 °C"),
+        truot("d", "Đường kính hạt", "Particle diameter", "d", 0.5, 3, 0.1, 1, "1,0 µm"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("lai", "Quan sát lại", "Start again", "phu"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "t (°C)", "d (µm)", "t_đo (s)", hai("⟨r²⟩ đo (µm²)", "⟨r²⟩ measured (µm²)"), "4Dt (µm²)"],
+    phieu=dict(
+        muc_tieu=("Quan sát chuyển động Brown và giải thích nó bằng va chạm hỗn loạn của các phân tử chất lỏng; thấy chuyển động càng mạnh khi nhiệt độ càng cao và hạt càng nhỏ – bằng chứng các phân tử chuyển động không ngừng.",
+                  "Observe Brownian motion and explain it by the random collisions of the liquid's molecules; see that the motion is stronger when the temperature is higher and the particle is smaller, which is evidence that molecules never stop moving."),
+        buoc=[("Để t = 20 °C, d = 1,0 µm. Quan sát quỹ đạo của hạt (mỗi chấm cách nhau 1 s). Quỹ đạo có quy luật không?", "Keep t = 20 °C and d = 1.0 µm. Watch the particle's path (one dot each second). Does the path follow any pattern?"),
+              ("Sau khoảng 30 s, ghi số đo. So ⟨r²⟩ đo được của 300 hạt với 4Dt.", "After about 30 s, record a reading. Compare the measured ⟨r²⟩ of 300 particles with 4Dt."),
+              ("Tăng nhiệt độ lên 80 °C rồi tăng đường kính hạt lên 3 µm, mỗi lần bấm Quan sát lại. Chuyển động mạnh lên hay yếu đi?", "Raise the temperature to 80 °C, then raise the diameter to 3 µm, pressing Start again each time. Does the motion get stronger or weaker?")],
+        cau_hoi=[("Vì sao hạt phấn hoa chuyển động hỗn loạn dù nước trong cốc đứng yên?", "Why does a pollen grain move about at random even though the water in the glass is still?"),
+                 ("Vì sao hạt càng nhỏ thì chuyển động Brown càng rõ?", "Why is Brownian motion more noticeable for smaller particles?"),
+                 ("Tốc độ trung bình của phân tử nước ở 20 °C cỡ vài trăm m/s, nhưng hạt Brown chỉ dời được cỡ µm mỗi giây. Giải thích.", "Water molecules at 20 °C move at a few hundred m/s, yet a Brownian particle moves only about a micrometre each second. Explain why.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Hạt cầu trong nước: hệ số khuếch tán D = kT/(6πηa) (Einstein – Stokes), độ nhớt của nước η(T) theo công thức thực nghiệm; mỗi bước, độ dời theo mỗi trục lấy ngẫu nhiên theo phân bố chuẩn với phương sai 2DΔt. Đồ thị dùng 300 hạt ẩn. Hình phóng to bên phải chỉ minh hoạ, không đúng tỉ lệ.",
+          "Simulation written for Góc Lý - Tin. Sphere in water: diffusion coefficient D = kT/(6πηa) (Einstein – Stokes), water viscosity η(T) from an empirical formula; at each step the displacement along each axis is drawn from a normal distribution with variance 2DΔt. The graph uses 300 hidden particles. The magnified picture on the right is only an illustration, not to scale."),
+    js=["vl12-chuyen-dong-brown.js?v=1"],
+))
