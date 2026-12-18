@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Phương trình trạng thái của khí lí tưởng | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng một lượng khí trong xi lanh có pit-tông: đổi cùng lúc thể tích và nhiệt độ, đọc áp suất trên áp kế; ghi các trạng thái và kiểm chứng pV/T = hằng số trên đồ thị p–V với các đường đẳng nhiệt (Vật lí 12, Bài 11 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Phương trình trạng thái của khí lí tưởng</span><span class="en">The ideal gas equation of state</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 11: Phương trình trạng thái của khí lí tưởng (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 11: The ideal gas equation of state</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="280" aria-label="Xi lanh nằm ngang chứa các phân tử khí chuyển động, pit-tông, áp kế và nhiệt kế"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Các trạng thái trên đồ thị p – V</span><span class="en">The states on a p – V graph</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị p theo V với các đường đẳng nhiệt và các trạng thái đã ghi"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="v"><span><span class="vi">Thể tích khí</span><span class="en">Gas volume</span>, V</span><output id="v-ra">30,0 cm³</output></label>
+          <input type="range" id="v" min="10" max="50" step="0.5" value="30">
+        </div>
+        <div class="dk-dong">
+          <label for="t"><span><span class="vi">Nhiệt độ khí</span><span class="en">Gas temperature</span>, t</span><output id="t-ra">27 °C</output></label>
+          <input type="range" id="t" min="0" max="100" step="1" value="27">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi trạng thái</span><span class="en">Record state</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>p (10⁵ Pa)</th><th>V (cm³)</th><th>T (K)</th><th>p·V (J)</th><th>pV/T (10⁻³ J/K)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm chứng phương trình trạng thái p₁V₁/T₁ = p₂V₂/T₂ khi cả ba thông số p, V, T cùng thay đổi; nhận ra ba định luật Boyle, Charles và đẳng tích là các trường hợp riêng.</span><span class="en dong">Check the equation of state p₁V₁/T₁ = p₂V₂/T₂ when p, V and T all change; see that Boyle's law, Charles's law and the constant-volume law are special cases.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Ghi trạng thái 1: V = 30 cm³, t = 27 °C. Đổi sang V = 20 cm³, t = 77 °C rồi ghi trạng thái 2. So sánh cột pV/T.</span><span class="en dong">Record state 1: V = 30 cm³, t = 27 °C. Change to V = 20 cm³, t = 77 °C and record state 2. Compare the pV/T column.</span></li>
+          <li><span class="vi">Từ p₁, V₁, T₁, V₂, T₂ tính trước p₂ bằng phương trình trạng thái, rồi so với số chỉ áp kế.</span><span class="en dong">Use p₁, V₁, T₁, V₂ and T₂ to predict p₂ with the equation of state, then compare with the gauge reading.</span></li>
+          <li><span class="vi">Giữ V không đổi, đổi t từ 0 °C đến 100 °C và ghi 4 trạng thái. Tính p/T: đây là định luật nào?</span><span class="en dong">Keep V fixed, change t from 0 °C to 100 °C and record 4 states. Work out p/T: which law is this?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao trong phương trình trạng thái phải dùng nhiệt độ tuyệt đối T (K)?</span><span class="en dong">Why must the equation of state use the absolute temperature T (K)?</span></li>
+          <li><span class="vi">Một lượng khí ở 27 °C, 1,0·10⁵ Pa, 30 cm³ được nén còn 15 cm³ và nung tới 127 °C. Tính áp suất mới.</span><span class="en dong">A gas at 27 °C, 1.0·10⁵ Pa and 30 cm³ is squeezed to 15 cm³ and heated to 127 °C. Work out the new pressure.</span></li>
+          <li><span class="vi">Từ phương trình trạng thái, suy ra định luật Boyle và định luật Charles.</span><span class="en dong">Derive Boyle's law and Charles's law from the equation of state.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V, nên pV/T = 0,01 J/K ở mọi trạng thái. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ.</span><span class="en dong">Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V, so pV/T = 0.01 J/K in every state. The dots' speed is proportional to √T; their number is for illustration only.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-phuong-trinh-trang-thai.js?v=1"></script>
+</body>
+</html>

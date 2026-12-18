@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Cấu trúc hạt nhân (3D) | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D hạt nhân của các đồng vị từ hiđrô đến urani: đếm proton, nơtron, đọc kí hiệu hạt nhân, điện tích, bán kính R = 1,2·A^(1/3) fm và khối lượng riêng hạt nhân; vẽ đồ thị R theo A^(1/3) (Vật lí 12, Bài 21 – Kết nối tri thức). Có chế độ xem 2D cho máy yếu. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Cấu trúc hạt nhân (3D)</span><span class="en">Structure of the nucleus (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 21: Cấu trúc hạt nhân (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 21: Structure of the nucleus</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="360" aria-label="Hình 3D hạt nhân gồm các proton màu cam và nơtron màu xám, bên phải là kí hiệu hạt nhân và số liệu"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bán kính hạt nhân theo A^⅓</span><span class="en">Nuclear radius against A^⅓</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị bán kính hạt nhân R theo căn bậc ba của số khối"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="dv"><span class="vi">Hạt nhân</span><span class="en">Nucleus</span></label></div>
+        <select id="dv">
+          <option>¹H · hiđrô · hydrogen</option>
+          <option>²H · đơteri · deuterium</option>
+          <option>³H · triti · tritium</option>
+          <option>³He · heli-3 · helium-3</option>
+          <option selected>⁴He · heli · helium</option>
+          <option>⁷Li · liti · lithium</option>
+          <option>¹²C · cacbon · carbon</option>
+          <option>¹⁴C · cacbon-14 · carbon-14</option>
+          <option>¹⁶O · oxi · oxygen</option>
+          <option>²³Na · natri · sodium</option>
+          <option>⁵⁶Fe · sắt · iron</option>
+          <option>¹⁰⁷Ag · bạc · silver</option>
+          <option>²³⁵U · urani-235 · uranium-235</option>
+          <option>²³⁸U · urani-238 · uranium-238</option>
+        </select>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Hạt nhân</span><span class="en">Nucleus</span></th><th>Z</th><th>N</th><th>A</th><th>R (fm)</th><th>ρ (10¹⁷ kg/m³)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Mô tả hạt nhân gồm Z proton và N nơtron, A = Z + N; đọc kí hiệu hạt nhân; nhận biết đồng vị; kiểm chứng R = 1,2·A^(1/3) fm và thấy khối lượng riêng hạt nhân gần như như nhau.</span><span class="en dong">Describe a nucleus as Z protons and N neutrons with A = Z + N; read nuclear notation; recognise isotopes; check R = 1.2·A^(1/3) fm and see that all nuclei have nearly the same density.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn lần lượt ¹H, ²H, ³H. Đếm proton, nơtron trên hình. Ba hạt nhân này giống và khác nhau ở điểm nào?</span><span class="en dong">Choose ¹H, ²H and ³H in turn. Count the protons and neutrons in the picture. How are these three nuclei alike, and how do they differ?</span></li>
+          <li><span class="vi">Ghi số đo với ⁴He, ¹²C, ⁵⁶Fe, ²³⁸U. Tính R/A^(1/3) và nhận xét.</span><span class="en dong">Record readings for ⁴He, ¹²C, ⁵⁶Fe and ²³⁸U. Work out R/A^(1/3) and comment.</span></li>
+          <li><span class="vi">So sánh cột khối lượng riêng ρ của các hạt nhân đã ghi. Vì sao gần như bằng nhau?</span><span class="en dong">Compare the density column ρ for the nuclei you recorded. Why are they nearly the same?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Hạt nhân ²³⁵U có bao nhiêu proton, bao nhiêu nơtron? Điện tích của nó là bao nhiêu culông?</span><span class="en dong">How many protons and neutrons are in ²³⁵U? What is its charge in coulombs?</span></li>
+          <li><span class="vi">Bán kính hạt nhân ²³⁸U lớn gấp bao nhiêu lần bán kính hạt nhân ⁴He?</span><span class="en dong">How many times larger is the radius of ²³⁸U than that of ⁴He?</span></li>
+          <li><span class="vi">Thế nào là đồng vị? Kể tên hai đồng vị có trên mô phỏng.</span><span class="en dong">What are isotopes? Name two isotopes in the simulation.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. R = R₀A^(1/3) với R₀ = 1,2 fm (1 fm = 10⁻¹⁵ m); e = 1,6·10⁻¹⁹ C; khối lượng hạt nhân lấy gần đúng bằng A·u với u = 1,66·10⁻²⁷ kg. Các nuclôn xếp đặc với mật độ không đổi nên kích thước hình đúng tỉ lệ giữa các hạt nhân; vị trí từng proton chỉ để minh hoạ.</span><span class="en dong">Simulation written for Góc Lý - Tin. R = R₀A^(1/3) with R₀ = 1.2 fm (1 fm = 10⁻¹⁵ m); e = 1.6×10⁻¹⁹ C; nuclear mass taken as about A·u with u = 1.66×10⁻²⁷ kg. Nucleons are packed at a constant density, so the picture sizes are to scale between nuclei; where each proton sits is for illustration only.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-cau-truc-hat-nhan.js?v=1"></script>
+</body>
+</html>

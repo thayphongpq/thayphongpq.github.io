@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đo tốc độ truyền âm bằng ống cộng hưởng | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thực hành đo tốc độ truyền âm: loa nối máy phát tần số đặt ở miệng ống, dịch pit-tông tìm hai vị trí nghe âm to nhất liền nhau, tính λ = 2(l₂ − l₁) và v = λf; có đồ thị mức âm theo vị trí pit-tông (Vật lí 11, Bài 15 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đo tốc độ truyền âm bằng ống cộng hưởng</span><span class="en">Measuring the speed of sound with a resonance tube</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 15: Thực hành: Đo tốc độ truyền âm (Kết nối tri thức)</span><span class="en dong">Physics 11 – Lesson 15: Practical – measuring the speed of sound</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Ống cộng hưởng nằm ngang, loa ở miệng ống, pit-tông có thước chia milimét và thanh mức âm"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Mức âm theo vị trí pit-tông</span><span class="en">Sound level against piston position</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị mức âm theo vị trí pit-tông, các đỉnh là vị trí cộng hưởng"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="f"><span><span class="vi">Tần số máy phát</span><span class="en">Generator frequency</span>, f</span><output id="f-ra">500 Hz</output></label>
+          <input type="range" id="f" min="300" max="1000" step="10" value="500">
+        </div>
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Vị trí pit-tông</span><span class="en">Piston position</span>, l</span><output id="l-ra">10,0 cm</output></label>
+          <input type="range" id="l" min="0" max="100" step="0.1" value="10">
+        </div>
+        <div class="dk-dong">
+          <label for="t"><span><span class="vi">Nhiệt độ phòng</span><span class="en">Room temperature</span>, t</span><output id="t-ra">25 °C</output></label>
+          <input type="range" id="t" min="10" max="40" step="1" value="25">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi vị trí âm to</span><span class="en">Record loud position</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>f (Hz)</th><th>t (°C)</th><th>l (cm)</th><th>l₂ − l₁ (cm)</th><th>λ (cm)</th><th>v (m/s)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo tốc độ truyền âm trong không khí bằng ống cộng hưởng: tìm hai vị trí cộng hưởng liền nhau, tính λ = 2(l₂ − l₁), v = λf; đánh giá sai số.</span><span class="en dong">Measure the speed of sound in air with a resonance tube: find two neighbouring resonance positions, work out λ = 2(l₂ − l₁) and v = λf, and estimate the uncertainty.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt f = 500 Hz. Kéo pit-tông từ 0 cm ra xa dần, dừng ở chỗ thanh mức âm lớn nhất (0,0 dB). Bấm Ghi vị trí âm to.</span><span class="en dong">Set f = 500 Hz. Pull the piston out from 0 cm and stop where the level bar is highest (0.0 dB). Press Record loud position.</span></li>
+          <li><span class="vi">Tiếp tục kéo tới vị trí âm to tiếp theo và ghi. Bảng tự tính λ và v.</span><span class="en dong">Keep pulling to the next loud position and record it. The table works out λ and v.</span></li>
+          <li><span class="vi">Lặp lại với f = 400, 600, 800 Hz. Tính giá trị trung bình của v và sai số tuyệt đối.</span><span class="en dong">Repeat for f = 400, 600 and 800 Hz. Work out the mean v and its absolute uncertainty.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao dùng hiệu l₂ − l₁ mà không lấy λ = 4l₁?</span><span class="en dong">Why use l₂ − l₁ instead of λ = 4l₁?</span></li>
+          <li><span class="vi">Ở vị trí âm to nhất, tại pit-tông là nút hay bụng sóng? Tại miệng ống thì sao?</span><span class="en dong">At the loudest position, is there a node or an antinode at the piston? And at the open end?</span></li>
+          <li><span class="vi">Khi nhiệt độ phòng tăng, các vị trí cộng hưởng dịch về phía nào? Vì sao?</span><span class="en dong">When the room gets warmer, which way do the resonance positions move? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Tốc độ âm v = 331,3·√(1 + t/273,15) m/s; ống bán kính 2 cm, hiệu chỉnh miệng ống e = 0,6r = 1,2 cm, nên cộng hưởng khi l + e = (2k + 1)λ/4 và hiệu chỉnh bị triệt tiêu khi lấy l₂ − l₁. Đỉnh cộng hưởng có độ rộng do hao phí năng lượng; thước chia đến 1 mm.</span><span class="en dong">Simulation written for Góc Lý - Tin. Speed of sound v = 331.3·√(1 + t/273.15) m/s; tube radius 2 cm, end correction e = 0.6r = 1.2 cm, so resonance happens when l + e = (2k + 1)λ/4, and the end correction cancels in l₂ − l₁. The resonance peaks have a width because energy is lost; the scale reads to 1 mm.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-toc-do-am.js?v=1"></script>
+</body>
+</html>

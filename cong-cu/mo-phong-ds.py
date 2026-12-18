@@ -581,8 +581,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-cong-huong", lop="11",
     ten=("Dao động tắt dần, cưỡng bức và cộng hưởng", "Damped and forced oscillations, resonance"),
-    mo_ta="Mô phỏng con lắc lò xo có lực cản, treo vào giá rung: quan sát dao động tắt dần, dao động cưỡng bức, hiện tượng cộng hưởng khi tần số lực cưỡng bức bằng tần số riêng; đồ thị x – t và đường cộng hưởng (Vật lí 11, Bài 5 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 5: Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng (Kết nối tri thức)", "Physics 11 – Lesson 5: Damped and forced oscillations; resonance"),
+    mo_ta="Mô phỏng con lắc lò xo có lực cản, treo vào giá rung: quan sát dao động tắt dần, dao động cưỡng bức, hiện tượng cộng hưởng khi tần số lực cưỡng bức bằng tần số riêng; đồ thị x – t và đường cộng hưởng (Vật lí 11, Bài 6 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 6: Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng (Kết nối tri thức)", "Physics 11 – Lesson 6: Damped and forced oscillations; resonance"),
     hinh=[dict(id="cv", w=640, h=330, aria="Con lắc lò xo treo vào giá rung có động cơ, bên phải là đồ thị li độ theo thời gian trong 10 giây"),
           dict(id="dt", w=640, h=260, aria="Đồ thị biên độ dao động cưỡng bức theo tần số lực cưỡng bức", tieu=("Đường cộng hưởng", "Resonance curve"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1273,4 +1273,104 @@ DS.append(dict(
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Bỏ qua hao phí nhiệt, áp suất 1 atm. c nước đá 2100, c nước 4180, c hơi nước 2010 J/(kg·K); λ = 3,34·10⁵ J/kg; L = 2,26·10⁶ J/kg. 64 phân tử trên hình chỉ là mô hình tượng trưng cho tỉ lệ rắn, lỏng, khí; số liệu đo lấy theo khối lượng thật.",
           "Simulation written for Góc Lý - Tin. No heat losses, pressure 1 atm. c of ice 2100, of water 4180, of steam 2010 J/(kg·K); λ = 3.34×10⁵ J/kg; L = 2.26×10⁶ J/kg. The 64 molecules shown only model the proportions of solid, liquid and gas; the readings use the real mass."),
     js=["loi/chuyen-the.js?v=1", "ba-chieu.js?v=1", "vl12-cau-truc-chat.js?v=2"],
+))
+
+DS.append(dict(
+    tep="vl12-phuong-trinh-trang-thai", lop="12",
+    ten=("Phương trình trạng thái của khí lí tưởng", "The ideal gas equation of state"),
+    mo_ta="Mô phỏng một lượng khí trong xi lanh có pit-tông: đổi cùng lúc thể tích và nhiệt độ, đọc áp suất trên áp kế; ghi các trạng thái và kiểm chứng pV/T = hằng số trên đồ thị p–V với các đường đẳng nhiệt (Vật lí 12, Bài 11 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 11: Phương trình trạng thái của khí lí tưởng (Kết nối tri thức)", "Physics 12 – Lesson 11: The ideal gas equation of state"),
+    hinh=[dict(id="cv", w=640, h=280, aria="Xi lanh nằm ngang chứa các phân tử khí chuyển động, pit-tông, áp kế và nhiệt kế"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị p theo V với các đường đẳng nhiệt và các trạng thái đã ghi", tieu=("Các trạng thái trên đồ thị p – V", "The states on a p – V graph"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("v", "Thể tích khí", "Gas volume", "V", 10, 50, 0.5, 30, "30,0 cm³"),
+        truot("t", "Nhiệt độ khí", "Gas temperature", "t", 0, 100, 1, 27, "27 °C"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi trạng thái", "Record state"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "p (10⁵ Pa)", "V (cm³)", "T (K)", "p·V (J)", "pV/T (10⁻³ J/K)"],
+    phieu=dict(
+        muc_tieu=("Kiểm chứng phương trình trạng thái p₁V₁/T₁ = p₂V₂/T₂ khi cả ba thông số p, V, T cùng thay đổi; nhận ra ba định luật Boyle, Charles và đẳng tích là các trường hợp riêng.",
+                  "Check the equation of state p₁V₁/T₁ = p₂V₂/T₂ when p, V and T all change; see that Boyle's law, Charles's law and the constant-volume law are special cases."),
+        buoc=[("Ghi trạng thái 1: V = 30 cm³, t = 27 °C. Đổi sang V = 20 cm³, t = 77 °C rồi ghi trạng thái 2. So sánh cột pV/T.", "Record state 1: V = 30 cm³, t = 27 °C. Change to V = 20 cm³, t = 77 °C and record state 2. Compare the pV/T column."),
+              ("Từ p₁, V₁, T₁, V₂, T₂ tính trước p₂ bằng phương trình trạng thái, rồi so với số chỉ áp kế.", "Use p₁, V₁, T₁, V₂ and T₂ to predict p₂ with the equation of state, then compare with the gauge reading."),
+              ("Giữ V không đổi, đổi t từ 0 °C đến 100 °C và ghi 4 trạng thái. Tính p/T: đây là định luật nào?", "Keep V fixed, change t from 0 °C to 100 °C and record 4 states. Work out p/T: which law is this?")],
+        cau_hoi=[("Vì sao trong phương trình trạng thái phải dùng nhiệt độ tuyệt đối T (K)?", "Why must the equation of state use the absolute temperature T (K)?"),
+                 ("Một lượng khí ở 27 °C, 1,0·10⁵ Pa, 30 cm³ được nén còn 15 cm³ và nung tới 127 °C. Tính áp suất mới.", "A gas at 27 °C, 1.0·10⁵ Pa and 30 cm³ is squeezed to 15 cm³ and heated to 127 °C. Work out the new pressure."),
+                 ("Từ phương trình trạng thái, suy ra định luật Boyle và định luật Charles.", "Derive Boyle's law and Charles's law from the equation of state.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V, nên pV/T = 0,01 J/K ở mọi trạng thái. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ.",
+          "Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V, so pV/T = 0.01 J/K in every state. The dots' speed is proportional to √T; their number is for illustration only."),
+    js=["vl12-phuong-trinh-trang-thai.js?v=1"],
+))
+
+DS.append(dict(
+    tep="vl12-cau-truc-hat-nhan", lop="12",
+    ten=("Cấu trúc hạt nhân (3D)", "Structure of the nucleus (3D)"),
+    mo_ta="Mô phỏng 3D hạt nhân của các đồng vị từ hiđrô đến urani: đếm proton, nơtron, đọc kí hiệu hạt nhân, điện tích, bán kính R = 1,2·A^(1/3) fm và khối lượng riêng hạt nhân; vẽ đồ thị R theo A^(1/3) (Vật lí 12, Bài 21 – Kết nối tri thức). Có chế độ xem 2D cho máy yếu. Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 21: Cấu trúc hạt nhân (Kết nối tri thức)", "Physics 12 – Lesson 21: Structure of the nucleus"),
+    hinh=[dict(id="cv", w=640, h=360, aria="Hình 3D hạt nhân gồm các proton màu cam và nơtron màu xám, bên phải là kí hiệu hạt nhân và số liệu"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị bán kính hạt nhân R theo căn bậc ba của số khối", tieu=("Bán kính hạt nhân theo A^⅓", "Nuclear radius against A^⅓"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        '''        <div class="dk-dong"><label for="dv">''' + hai("Hạt nhân", "Nucleus") + '''</label></div>
+        <select id="dv">
+          <option>¹H · hiđrô · hydrogen</option>
+          <option>²H · đơteri · deuterium</option>
+          <option>³H · triti · tritium</option>
+          <option>³He · heli-3 · helium-3</option>
+          <option selected>⁴He · heli · helium</option>
+          <option>⁷Li · liti · lithium</option>
+          <option>¹²C · cacbon · carbon</option>
+          <option>¹⁴C · cacbon-14 · carbon-14</option>
+          <option>¹⁶O · oxi · oxygen</option>
+          <option>²³Na · natri · sodium</option>
+          <option>⁵⁶Fe · sắt · iron</option>
+          <option>¹⁰⁷Ag · bạc · silver</option>
+          <option>²³⁵U · urani-235 · uranium-235</option>
+          <option>²³⁸U · urani-238 · uranium-238</option>
+        </select>''',
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), hai("Hạt nhân", "Nucleus"), "Z", "N", "A", "R (fm)", "ρ (10¹⁷ kg/m³)"],
+    phieu=dict(
+        muc_tieu=("Mô tả hạt nhân gồm Z proton và N nơtron, A = Z + N; đọc kí hiệu hạt nhân; nhận biết đồng vị; kiểm chứng R = 1,2·A^(1/3) fm và thấy khối lượng riêng hạt nhân gần như như nhau.",
+                  "Describe a nucleus as Z protons and N neutrons with A = Z + N; read nuclear notation; recognise isotopes; check R = 1.2·A^(1/3) fm and see that all nuclei have nearly the same density."),
+        buoc=[("Chọn lần lượt ¹H, ²H, ³H. Đếm proton, nơtron trên hình. Ba hạt nhân này giống và khác nhau ở điểm nào?", "Choose ¹H, ²H and ³H in turn. Count the protons and neutrons in the picture. How are these three nuclei alike, and how do they differ?"),
+              ("Ghi số đo với ⁴He, ¹²C, ⁵⁶Fe, ²³⁸U. Tính R/A^(1/3) và nhận xét.", "Record readings for ⁴He, ¹²C, ⁵⁶Fe and ²³⁸U. Work out R/A^(1/3) and comment."),
+              ("So sánh cột khối lượng riêng ρ của các hạt nhân đã ghi. Vì sao gần như bằng nhau?", "Compare the density column ρ for the nuclei you recorded. Why are they nearly the same?")],
+        cau_hoi=[("Hạt nhân ²³⁵U có bao nhiêu proton, bao nhiêu nơtron? Điện tích của nó là bao nhiêu culông?", "How many protons and neutrons are in ²³⁵U? What is its charge in coulombs?"),
+                 ("Bán kính hạt nhân ²³⁸U lớn gấp bao nhiêu lần bán kính hạt nhân ⁴He?", "How many times larger is the radius of ²³⁸U than that of ⁴He?"),
+                 ("Thế nào là đồng vị? Kể tên hai đồng vị có trên mô phỏng.", "What are isotopes? Name two isotopes in the simulation.")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. R = R₀A^(1/3) với R₀ = 1,2 fm (1 fm = 10⁻¹⁵ m); e = 1,6·10⁻¹⁹ C; khối lượng hạt nhân lấy gần đúng bằng A·u với u = 1,66·10⁻²⁷ kg. Các nuclôn xếp đặc với mật độ không đổi nên kích thước hình đúng tỉ lệ giữa các hạt nhân; vị trí từng proton chỉ để minh hoạ.",
+          "Simulation written for Góc Lý - Tin. R = R₀A^(1/3) with R₀ = 1.2 fm (1 fm = 10⁻¹⁵ m); e = 1.6×10⁻¹⁹ C; nuclear mass taken as about A·u with u = 1.66×10⁻²⁷ kg. Nucleons are packed at a constant density, so the picture sizes are to scale between nuclei; where each proton sits is for illustration only."),
+    js=["ba-chieu.js?v=1", "vl12-cau-truc-hat-nhan.js?v=1"],
+))
+
+DS.append(dict(
+    tep="vl11-toc-do-am", lop="11",
+    ten=("Đo tốc độ truyền âm bằng ống cộng hưởng", "Measuring the speed of sound with a resonance tube"),
+    mo_ta="Mô phỏng thực hành đo tốc độ truyền âm: loa nối máy phát tần số đặt ở miệng ống, dịch pit-tông tìm hai vị trí nghe âm to nhất liền nhau, tính λ = 2(l₂ − l₁) và v = λf; có đồ thị mức âm theo vị trí pit-tông (Vật lí 11, Bài 15 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 15: Thực hành: Đo tốc độ truyền âm (Kết nối tri thức)", "Physics 11 – Lesson 15: Practical – measuring the speed of sound"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Ống cộng hưởng nằm ngang, loa ở miệng ống, pit-tông có thước chia milimét và thanh mức âm"),
+          dict(id="dt", w=640, h=260, aria="Đồ thị mức âm theo vị trí pit-tông, các đỉnh là vị trí cộng hưởng", tieu=("Mức âm theo vị trí pit-tông", "Sound level against piston position"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("f", "Tần số máy phát", "Generator frequency", "f", 300, 1000, 10, 500, "500 Hz"),
+        truot("l", "Vị trí pit-tông", "Piston position", "l", 0, 100, 0.1, 10, "10,0 cm"),
+        truot("t", "Nhiệt độ phòng", "Room temperature", "t", 10, 40, 1, 25, "25 °C"),
+        soLieu(),
+        hangNut(nut("ghi", "Ghi vị trí âm to", "Record loud position"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "f (Hz)", "t (°C)", "l (cm)", "l₂ − l₁ (cm)", "λ (cm)", "v (m/s)"],
+    phieu=dict(
+        muc_tieu=("Đo tốc độ truyền âm trong không khí bằng ống cộng hưởng: tìm hai vị trí cộng hưởng liền nhau, tính λ = 2(l₂ − l₁), v = λf; đánh giá sai số.",
+                  "Measure the speed of sound in air with a resonance tube: find two neighbouring resonance positions, work out λ = 2(l₂ − l₁) and v = λf, and estimate the uncertainty."),
+        buoc=[("Đặt f = 500 Hz. Kéo pit-tông từ 0 cm ra xa dần, dừng ở chỗ thanh mức âm lớn nhất (0,0 dB). Bấm Ghi vị trí âm to.", "Set f = 500 Hz. Pull the piston out from 0 cm and stop where the level bar is highest (0.0 dB). Press Record loud position."),
+              ("Tiếp tục kéo tới vị trí âm to tiếp theo và ghi. Bảng tự tính λ và v.", "Keep pulling to the next loud position and record it. The table works out λ and v."),
+              ("Lặp lại với f = 400, 600, 800 Hz. Tính giá trị trung bình của v và sai số tuyệt đối.", "Repeat for f = 400, 600 and 800 Hz. Work out the mean v and its absolute uncertainty.")],
+        cau_hoi=[("Vì sao dùng hiệu l₂ − l₁ mà không lấy λ = 4l₁?", "Why use l₂ − l₁ instead of λ = 4l₁?"),
+                 ("Ở vị trí âm to nhất, tại pit-tông là nút hay bụng sóng? Tại miệng ống thì sao?", "At the loudest position, is there a node or an antinode at the piston? And at the open end?"),
+                 ("Khi nhiệt độ phòng tăng, các vị trí cộng hưởng dịch về phía nào? Vì sao?", "When the room gets warmer, which way do the resonance positions move? Why?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Tốc độ âm v = 331,3·√(1 + t/273,15) m/s; ống bán kính 2 cm, hiệu chỉnh miệng ống e = 0,6r = 1,2 cm, nên cộng hưởng khi l + e = (2k + 1)λ/4 và hiệu chỉnh bị triệt tiêu khi lấy l₂ − l₁. Đỉnh cộng hưởng có độ rộng do hao phí năng lượng; thước chia đến 1 mm.",
+          "Simulation written for Góc Lý - Tin. Speed of sound v = 331.3·√(1 + t/273.15) m/s; tube radius 2 cm, end correction e = 0.6r = 1.2 cm, so resonance happens when l + e = (2k + 1)λ/4, and the end correction cancels in l₂ − l₁. The resonance peaks have a width because energy is lost; the scale reads to 1 mm."),
+    js=["vl11-toc-do-am.js?v=1"],
 ))
