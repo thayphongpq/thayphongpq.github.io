@@ -28,9 +28,11 @@
     const cy = Y0 + 16 + (sBi == null ? 0 : sBi) * PX + 4, r = R * PX * 0.9;
     const gr = c.createRadialGradient(X - r / 3, cy - r / 3, 1, X, cy, r); gr.addColorStop(0, "#fff"); gr.addColorStop(.35, "#c9d2db"); gr.addColorStop(1, "#4d5865");
     MP.bong(c, .8); c.fillStyle = gr; c.beginPath(); c.arc(X, cy, r, 0, 7); c.fill(); MP.bong(c, 0);
-    // dụng cụ đang dùng
-    c.fillStyle = "#17283b"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.fillText(dc() === "so" ? MP.t("Đồng hồ hiện số", "Digital timer") : MP.t("Đồng hồ bấm tay", "Hand stopwatch"), 430, 300);
-    c.font = "12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#4a5866"; c.fillText(MP.t("Độ chia nhỏ nhất: ", "Smallest division: ") + (dc() === "so" ? "0,001 s" : "0,01 s"), 430, 318);
+    // dụng cụ đang dùng: tiếng Việt và tiếng Anh mỗi thứ một dòng để không tràn khung trên điện thoại
+    const so = dc() === "so", ngu = MP.ngu(), dong = [];
+    if (ngu !== "en") dong.push([so ? "Đồng hồ hiện số" : "Đồng hồ bấm tay", "600 14px", "#17283b"], ["Độ chia nhỏ nhất: " + (so ? "0,001 s" : "0,01 s"), "12px", "#4a5866"]);
+    if (ngu !== "vi") dong.push([so ? "Digital timer" : "Hand stopwatch", "600 14px", "#2a5d8f"], ["Smallest division: " + (so ? "0.001 s" : "0.01 s"), "12px", "#2a5d8f"]);
+    c.textAlign = "left"; dong.forEach(function (d, i) { c.font = d[1] + " 'Be Vietnam Pro', Arial"; c.fillStyle = d[2]; c.fillText(d[0], 360, 326 - (dong.length - 1 - i) * 19); });
   }
   function nhan() { $("h-ra").textContent = MP.so(h(), 2) + " m"; if (!chay) ve(null); }
   $("h").addEventListener("input", nhan); $("dung-cu").addEventListener("change", function () { if (!chay) ve(null); });
@@ -62,7 +64,7 @@
     if (!cuoi) return;
     const g = nhom(cuoi), n = cuoi.dc === "so" ? 3 : 2, chia = cuoi.dc === "so" ? 0.001 : 0.01;
     if (g.length < 3) { kq.textContent = MP.t("Đo thêm " + (3 - g.length) + " lần nữa (cùng dụng cụ, cùng AB) để tính sai số.", "Measure " + (3 - g.length) + " more time(s) with the same timer and AB to work out the error."); return; }
-    const ss = C.saiSo(g.map(function (e) { return e.tDo; }), chia), f = function (x, k) { const v = MP.so(x, k); return MP.ngu() === "en" ? v.replace(/,/g, ".") : v; };
+    const ss = C.saiSo(g.map(function (e) { return e.tDo; }), chia), f = function (x, k) { return MP.so(x, k).replace(/,/g, "."); };
     const vi = "n = " + g.length + ": t̄ = " + MP.so(ss.tb, n + 1) + " s; Δt̄ = " + MP.so(ss.nn, n + 1) + " s; Δt<sub>dc</sub> = " + MP.so(chia, n) + " s; Δt = " + MP.so(ss.d, n + 1) + " s.<br><b>t = " + MP.so(ss.tb, n) + " ± " + MP.so(Math.ceil(ss.d / chia) * chia, n) + " s; δt ≈ " + MP.so(ss.tiDoi, 1) + " %</b>. Giá trị lí thuyết để so sánh: " + MP.so(cuoi.tt, 3) + " s.";
     const en2 = "n = " + g.length + ": t̄ = " + f(ss.tb, n + 1) + " s; Δt̄ = " + f(ss.nn, n + 1) + " s; Δt<sub>inst</sub> = " + f(chia, n) + " s; Δt = " + f(ss.d, n + 1) + " s.<br><b>t = " + f(ss.tb, n) + " ± " + f(Math.ceil(ss.d / chia) * chia, n) + " s; δt ≈ " + f(ss.tiDoi, 1) + " %</b>. Theoretical value for comparison: " + f(cuoi.tt, 3) + " s.";
     const ngu = MP.ngu();

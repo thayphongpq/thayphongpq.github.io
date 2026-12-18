@@ -312,5 +312,5 @@ DS.append(dict(
                  ("Nêu hai cách giảm sai số khi đo thời gian rơi.", "Give two ways to reduce the error when timing the fall.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Bi được thả không vận tốc đầu cách cổng A 5,0 cm, g = 9,78 m/s², bỏ qua sức cản không khí. Đồng hồ hiện số có sai số ngẫu nhiên rất nhỏ; bấm tay có sai số phản xạ cỡ 0,05 – 0,1 s.",
           "Simulation written for Góc Lý - Tin. The ball is dropped from rest 5.0 cm above gate A, g = 9.78 m/s², air resistance ignored. The digital timer has a very small random error; hand timing has a reaction error of about 0.05–0.1 s."),
-    js=["loi/co-hoc-10.js?v=1", "vl10-sai-so.js?v=1"],
+    js=["loi/co-hoc-10.js?v=1", "vl10-sai-so.js?v=2"],
 ))
