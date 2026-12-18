@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Thang nhiệt độ Celsius, Kelvin, Fahrenheit | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng ba thang nhiệt độ đặt cạnh nhau: kéo nhiệt độ từ độ không tuyệt đối đến 400 °C, đọc giá trị trên thang Celsius, Kelvin, Fahrenheit, các mốc nhiệt độ quen thuộc và chuyển động nhiệt của phân tử; dùng T = t + 273,15 và t_F = 1,8t + 32; đồ thị T và t_F theo t (Vật lí 12, Bài 3 – Kết nối tri thức). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=5">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Thang nhiệt độ Celsius, Kelvin, Fahrenheit</span><span class="en">The Celsius, Kelvin and Fahrenheit scales</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 3: Nhiệt độ. Thang nhiệt độ – nhiệt kế (Kết nối tri thức)</span><span class="en dong">Physics 12 – Lesson 3: Temperature; temperature scales and thermometers</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="300" aria-label="Ba thang nhiệt độ Celsius, Kelvin, Fahrenheit đặt cạnh nhau với vạch chỉ nhiệt độ đang chọn, các mốc quen thuộc và một hộp phân tử chuyển động nhiệt"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">T (K) và t_F (°F) theo t (°C)</span><span class="en">T (K) and t_F (°F) against t (°C)</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị nhiệt độ Kelvin và Fahrenheit theo nhiệt độ Celsius"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="t"><span><span class="vi">Nhiệt độ</span><span class="en">Temperature</span>, t</span><output id="t-ra">25,00 °C</output></label>
+          <input type="range" id="t" min="-273.15" max="400" step="0.05" value="25">
+        </div>
+        <div class="dk-dong"><label for="moc"><span class="vi">Chọn nhanh mốc nhiệt độ</span><span class="en">Jump to a reference point</span></label></div>
+        <select id="moc">
+          <option value="">—</option>
+          <option value="-273.15">Độ không tuyệt đối · absolute zero</option>
+          <option value="-196">Nitơ lỏng sôi · liquid nitrogen boils</option>
+          <option value="-40">−40 °C = −40 °F</option>
+          <option value="0">Nước đá tan · ice melts</option>
+          <option value="37">Thân nhiệt người · body temperature</option>
+          <option value="100">Nước sôi (1 atm) · water boils</option>
+          <option value="327.5">Chì nóng chảy · lead melts</option>
+        </select>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>t (°C)</th><th>T (K)</th><th>t_F (°F)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Biết nhiệt độ cho biết mức độ nóng lạnh và động năng trung bình của phân tử; chuyển đổi giữa các thang Celsius, Kelvin, Fahrenheit bằng T = t + 273,15 và t_F = 1,8t + 32; hiểu ý nghĩa độ không tuyệt đối.</span><span class="en dong">Know that temperature tells how hot or cold something is and measures the average kinetic energy of its molecules; convert between the Celsius, Kelvin and Fahrenheit scales with T = t + 273.15 and t_F = 1.8t + 32; understand absolute zero.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn lần lượt các mốc: nước đá tan, thân nhiệt, nước sôi. Ghi t, T, t_F vào bảng. Kiểm tra hai công thức chuyển đổi.</span><span class="en dong">Choose the reference points in turn: ice melting, body temperature, water boiling. Record t, T and t_F. Check the two conversion formulas.</span></li>
+          <li><span class="vi">Tăng nhiệt độ thêm 10 °C. T và t_F tăng thêm bao nhiêu? So sánh độ lớn một độ của mỗi thang.</span><span class="en dong">Raise the temperature by 10 °C. By how much do T and t_F rise? Compare the size of one degree on each scale.</span></li>
+          <li><span class="vi">Kéo về độ không tuyệt đối. Các phân tử trong hộp chuyển động thế nào? Vì sao thang Kelvin không có giá trị âm?</span><span class="en dong">Drag down to absolute zero. How do the molecules in the box move? Why does the Kelvin scale have no negative values?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Đổi 27 °C và −23 °C sang kelvin.</span><span class="en dong">Convert 27 °C and −23 °C to kelvins.</span></li>
+          <li><span class="vi">Ở nhiệt độ nào số chỉ trên thang Celsius và thang Fahrenheit bằng nhau?</span><span class="en dong">At what temperature do the Celsius and Fahrenheit scales give the same number?</span></li>
+          <li><span class="vi">Một vật nóng thêm 15 K. Nhiệt độ Celsius của nó tăng thêm bao nhiêu?</span><span class="en dong">An object warms up by 15 K. By how much does its Celsius temperature rise?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. T (K) = t (°C) + 273,15; t_F (°F) = 1,8·t (°C) + 32. Tốc độ phân tử trong hộp vẽ tỉ lệ với √T, chậm hơn thực rất nhiều. Các mốc ở áp suất 1 atm.</span><span class="en dong">Simulation written for Góc Lý - Tin. T (K) = t (°C) + 273.15; t_F (°F) = 1.8·t (°C) + 32. The molecules in the box move at a speed proportional to √T, far slower than real. Reference points are at 1 atm pressure.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-thang-nhiet-do.js?v=1"></script>
+</body>
+</html>

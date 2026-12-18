@@ -1170,3 +1170,41 @@ DS.append(dict(
           "Simulation written for Góc Lý - Tin. 1 mol of monatomic ideal gas, starting at 300 K: ΔU = A + Q (Kết nối tri thức textbook; positive when the system receives energy), ΔU = (3/2)nRΔT, R = 8.31 J/(mol·K). The piston's position only shows the direction of the work."),
     js=["vl12-dinh-luat-1.js?v=1"],
 ))
+
+DS.append(dict(
+    tep="vl12-thang-nhiet-do", lop="12",
+    ten=("Thang nhiệt độ Celsius, Kelvin, Fahrenheit", "The Celsius, Kelvin and Fahrenheit scales"),
+    mo_ta="Mô phỏng ba thang nhiệt độ đặt cạnh nhau: kéo nhiệt độ từ độ không tuyệt đối đến 400 °C, đọc giá trị trên thang Celsius, Kelvin, Fahrenheit, các mốc nhiệt độ quen thuộc và chuyển động nhiệt của phân tử; dùng T = t + 273,15 và t_F = 1,8t + 32; đồ thị T và t_F theo t (Vật lí 12, Bài 3 – Kết nối tri thức). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 3: Nhiệt độ. Thang nhiệt độ – nhiệt kế (Kết nối tri thức)", "Physics 12 – Lesson 3: Temperature; temperature scales and thermometers"),
+    hinh=[dict(id="cv", w=640, h=300, aria="Ba thang nhiệt độ Celsius, Kelvin, Fahrenheit đặt cạnh nhau với vạch chỉ nhiệt độ đang chọn, các mốc quen thuộc và một hộp phân tử chuyển động nhiệt"),
+          dict(id="dt", w=640, h=240, aria="Đồ thị nhiệt độ Kelvin và Fahrenheit theo nhiệt độ Celsius", tieu=("T (K) và t_F (°F) theo t (°C)", "T (K) and t_F (°F) against t (°C)"), kq="kq-dt")],
+    dieu_khien="\n".join([
+        truot("t", "Nhiệt độ", "Temperature", "t", -273.15, 400, 0.05, 25, "25,00 °C"),
+        '''        <div class="dk-dong"><label for="moc">''' + hai("Chọn nhanh mốc nhiệt độ", "Jump to a reference point") + '''</label></div>
+        <select id="moc">
+          <option value="">—</option>
+          <option value="-273.15">Độ không tuyệt đối · absolute zero</option>
+          <option value="-196">Nitơ lỏng sôi · liquid nitrogen boils</option>
+          <option value="-40">−40 °C = −40 °F</option>
+          <option value="0">Nước đá tan · ice melts</option>
+          <option value="37">Thân nhiệt người · body temperature</option>
+          <option value="100">Nước sôi (1 atm) · water boils</option>
+          <option value="327.5">Chì nóng chảy · lead melts</option>
+        </select>''',
+        soLieu(),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+    ]),
+    bang=[hai("Lần", "Trial"), "t (°C)", "T (K)", "t_F (°F)"],
+    phieu=dict(
+        muc_tieu=("Biết nhiệt độ cho biết mức độ nóng lạnh và động năng trung bình của phân tử; chuyển đổi giữa các thang Celsius, Kelvin, Fahrenheit bằng T = t + 273,15 và t_F = 1,8t + 32; hiểu ý nghĩa độ không tuyệt đối.",
+                  "Know that temperature tells how hot or cold something is and measures the average kinetic energy of its molecules; convert between the Celsius, Kelvin and Fahrenheit scales with T = t + 273.15 and t_F = 1.8t + 32; understand absolute zero."),
+        buoc=[("Chọn lần lượt các mốc: nước đá tan, thân nhiệt, nước sôi. Ghi t, T, t_F vào bảng. Kiểm tra hai công thức chuyển đổi.", "Choose the reference points in turn: ice melting, body temperature, water boiling. Record t, T and t_F. Check the two conversion formulas."),
+              ("Tăng nhiệt độ thêm 10 °C. T và t_F tăng thêm bao nhiêu? So sánh độ lớn một độ của mỗi thang.", "Raise the temperature by 10 °C. By how much do T and t_F rise? Compare the size of one degree on each scale."),
+              ("Kéo về độ không tuyệt đối. Các phân tử trong hộp chuyển động thế nào? Vì sao thang Kelvin không có giá trị âm?", "Drag down to absolute zero. How do the molecules in the box move? Why does the Kelvin scale have no negative values?")],
+        cau_hoi=[("Đổi 27 °C và −23 °C sang kelvin.", "Convert 27 °C and −23 °C to kelvins."),
+                 ("Ở nhiệt độ nào số chỉ trên thang Celsius và thang Fahrenheit bằng nhau?", "At what temperature do the Celsius and Fahrenheit scales give the same number?"),
+                 ("Một vật nóng thêm 15 K. Nhiệt độ Celsius của nó tăng thêm bao nhiêu?", "An object warms up by 15 K. By how much does its Celsius temperature rise?")]),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. T (K) = t (°C) + 273,15; t_F (°F) = 1,8·t (°C) + 32. Tốc độ phân tử trong hộp vẽ tỉ lệ với √T, chậm hơn thực rất nhiều. Các mốc ở áp suất 1 atm.",
+          "Simulation written for Góc Lý - Tin. T (K) = t (°C) + 273.15; t_F (°F) = 1.8·t (°C) + 32. The molecules in the box move at a speed proportional to √T, far slower than real. Reference points are at 1 atm pressure."),
+    js=["vl12-thang-nhiet-do.js?v=1"],
+))
