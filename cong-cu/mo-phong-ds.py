@@ -1037,5 +1037,5 @@ DS.append(dict(
                  ("Một electron đi từ bản âm sang bản dương với U = 100 V. Lực điện thực hiện công bao nhiêu (tính ra J và eV)?", "An electron goes from the negative plate to the positive plate with U = 100 V. How much work does the electric force do (in J and in eV)?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Điện trường đều E = U/d với d = 10 cm; chọn mốc điện thế ở bản âm (V = 0) nên V = U(1 − x/d). A_MN = qU_MN = qE(x_N − x_M) = W_M − W_N. Khi điện tích chạy, công được cộng dần từng đoạn nhỏ dọc đường đi.",
           "Simulation written for Góc Lý - Tin. Uniform field E = U/d with d = 10 cm; the negative plate is taken as zero potential, so V = U(1 − x/d). A_MN = qU_MN = qE(x_N − x_M) = W_M − W_N. While the charge moves, the work is added up piece by piece along the path."),
-    js=["vl11-dien-the.js?v=1"],
+    js=["vl11-dien-the.js?v=2"],
 ))

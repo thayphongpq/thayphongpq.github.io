@@ -14,7 +14,7 @@
   function diem(s, k) { // điểm trên đường đi, k từ 0 đến 1 → [x (cm), y (px)]
     if (s.kieu === 0) return [s.xm + (s.xn - s.xm) * k, YM + (YN - YM) * k];
     if (s.kieu === 1) return k < 0.5 ? [s.xm, YM + (YN - YM) * 2 * k] : [s.xm + (s.xn - s.xm) * (2 * k - 1), YN];
-    const xa = s.xm, xb = s.xn, xc = Math.min(D, Math.max(0, (xa + xb) / 2 + (xb >= xa ? -1 : 1) * 3.5)), yc = (YM + YN) / 2 - 90, a = 1 - k; // đường cong vòng
+    const xa = s.xm, xb = s.xn, xc = Math.min(D, Math.max(0, xb + (xb >= xa ? 1.5 : -1.5))), yc = 20, a = 1 - k; // đường cong vòng
     return [a * a * xa + 2 * a * k * xc + k * k * xb, a * a * YM + 2 * a * k * yc + k * k * YN];
   }
   function ve(d) {
@@ -42,11 +42,11 @@
       const x = XA + p[0] * PX; MP.bong(c); c.fillStyle = s.q >= 0 ? "#c8441b" : "#2a5d8f"; c.beginPath(); c.arc(x, p[1], 12, 0, 7); c.fill(); MP.bong(c, 0);
       c.fillStyle = "#fff"; c.font = "700 16px Arial"; c.fillText(s.q >= 0 ? "+" : "−", x, p[1] + 6);
       c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial";
-      c.fillText(MP.t("Công đã thực hiện", "Work done so far") + ": " + f(Acong, 1) + " µJ", 300, 278);
+      c.fillText(MP.t("Công đã thực hiện", "Work done so far") + ": " + f(Acong, 1) + " µJ", 300, 278, 320);
       if (u >= 1) { u = -2; }
     } else if (u === -2) {
       c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial";
-      c.fillText(MP.t("Công trên cả đường đi", "Work over the whole path") + ": A_MN = " + f(Acong, 1) + " µJ", 300, 278);
+      c.fillText(MP.t("Công trên cả đường đi", "Work over the whole path") + ": A_MN = " + f(Acong, 1) + " µJ", 300, 278, 320);
     }
     c.textAlign = "left";
     $("so-lieu").innerHTML = "<div><small>E = U/d</small><b>" + f(s.E, 0) + " V/m</b></div><div><small>V_M</small><b>" + f(s.VM, 1) + " V</b></div><div><small>V_N</small><b>" + f(s.VN, 1) + " V</b></div>" +
