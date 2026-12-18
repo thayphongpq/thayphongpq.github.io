@@ -22,7 +22,7 @@
     for (let i = 0; i < n; i++) { const yy = y - 32 + 64 * (i + 0.5) / n; c.fillStyle = "#c8441b"; c.fillText("+", x - 8, yy + 4); c.fillStyle = "#2a5d8f"; c.fillText("−", x + 8, yy + 4); }
     c.fillStyle = "#17283b"; c.font = "italic 700 15px 'Cambria Math', Cambria, serif";
     const l1 = ten + " = " + f(z.c, 1) + " μF", l2 = "Q = " + f(z.q, 1) + " μC", l3 = "U = " + f(z.u, 2) + " V";
-    if (ben) { c.textAlign = "left"; c.fillText(l1, x + 60, y - 12); c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#4a5866"; c.fillText(l2, x + 60, y + 6); c.fillText(l3, x + 60, y + 21); return; }
+    if (ben) { c.textAlign = "left"; c.fillText(l1, x + 94, y - 12); c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#4a5866"; c.fillText(l2, x + 94, y + 6); c.fillText(l3, x + 94, y + 21); return; }
     c.fillText(l1, x, y - 44); c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#4a5866";
     c.fillText(l2, x, y + 50); c.fillText(l3, x, y + 65);
   }
