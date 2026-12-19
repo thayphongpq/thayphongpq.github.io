@@ -740,7 +740,7 @@ DS.append(dict(
                  ("Vì sao định luật Charles phải dùng nhiệt độ tuyệt đối T (K) mà không dùng t (°C)?", "Why must Charles's law use the absolute temperature T (K) rather than t (°C)?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V. Trong quá trình đẳng áp, áp suất giữ 1,0·10⁵ Pa. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ. Áp kế có độ chia nhỏ nhất 0,1·10⁵ Pa, thước thể tích 1 cm³; số đọc ghi kèm sai số bằng nửa độ chia nhỏ nhất.",
           "Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V. In the isobaric process the pressure is held at 1.0·10⁵ Pa. The dots' speed is proportional to √T; their number is for illustration only. The gauge has a smallest division of 0.1·10⁵ Pa and the volume scale 1 cm³; readings are shown with an uncertainty of half the smallest division."),
-    js=["ba-chieu.js?v=1", "vl12-khi-li-tuong.js?v=2"],
+    js=["ba-chieu.js?v=1", "vl12-khi-li-tuong.js?v=3"],
 ))
 
 DS.append(dict(

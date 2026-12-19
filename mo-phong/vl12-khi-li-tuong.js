@@ -31,7 +31,7 @@
       c.strokeStyle = "#2b3440"; c.lineWidth = k % 10 === 0 ? 1.6 : 1; c.beginPath(); c.moveTo(ax + Math.cos(g) * (r - 3 - dai), ay + Math.sin(g) * (r - 3 - dai)); c.lineTo(ax + Math.cos(g) * (r - 3), ay + Math.sin(g) * (r - 3)); c.stroke();
       if (k % 10 === 0) c.fillText(String(k / 10), ax + Math.cos(g) * (r - 20), ay + Math.sin(g) * (r - 20) + 3);
     }
-    c.lineWidth = 1; c.fillText("×10⁵ Pa", ax, ay + 22);
+    c.lineWidth = 1; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.fillText("×10⁵ Pa", ax, ay + r + 13);
     c.strokeStyle = "#c8441b"; c.lineWidth = 2.5; c.beginPath(); c.moveTo(ax, ay); c.lineTo(ax + Math.cos(goc) * (r - 8), ay + Math.sin(goc) * (r - 8)); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#2b3440"; c.beginPath(); c.arc(ax, ay, 3.5, 0, 7); c.fill();
   }
@@ -42,7 +42,7 @@
     c.strokeStyle = "#2b3440"; for (let k = 0; k <= 10; k++) { const y = ty0 + th + 4 - th * k / 10; c.beginPath(); c.moveTo(tx + 6, y); c.lineTo(tx + (k % 5 ? 10 : 13), y); c.stroke(); }
     c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(f(tC(), 0) + " °C", tx - 12, ty0 + th);
   }
-  const cam = BC.mayQuay(cv, { cx: 360, cy: 128, k: 38, yaw: 0.42, pitch: 0.32, f: 20 });
+  const cam = BC.mayQuay(cv, { cx: 372, cy: 130, k: 39, yaw: 0.3, pitch: 0.26, f: 42 });
   cam.tuXoay = false;
   const RX = 1.9, XV = function (v) { return v * 0.19 - 4.6; }; // bán kính xi lanh; toạ độ x theo thể tích (cm³)
   function ve(dtg) {
