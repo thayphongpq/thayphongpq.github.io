@@ -8,7 +8,7 @@ const MO_PHONG = [...new Set([...index.matchAll(/href="(v[l][^"]+\.html)"/g)].ma
 
 const TRANG = [
   "/", "/#/vat-ly", "/#/vat-ly/10", "/#/vat-ly/11", "/#/vat-ly/12", "/#/tin-hoc", "/#/tin-hoc/10",
-  "/#/tin-hoc/11", "/#/tin-hoc/12", "/#/thi-nghiem", "/#/thi-nghiem-thuc-te", "/#/hsg", "/#/song-ngu", "/#/giao-vien",
+  "/#/tin-hoc/11", "/#/tin-hoc/12", "/#/thi-nghiem", "/#/thi-nghiem-thuc-te", "/#/trang-hay", "/#/hsg", "/#/song-ngu", "/#/giao-vien",
   "/#/video", "/#/tro-choi", "/#/hoi-dap", "/#/lien-he", "/#/ket-qua", "/mo-phong/"
 ].concat(MO_PHONG);
 

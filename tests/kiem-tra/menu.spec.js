@@ -2,7 +2,7 @@
 const { test, expect } = require("./chung");
 
 const MENU = [
-  ["#/", "Trang chủ"], ["#/vat-ly", "Vật lý"], ["#/tin-hoc", "Tin học"], ["#/thi-nghiem", "Mô phỏng"], ["#/thi-nghiem-thuc-te", "Thí nghiệm thật"],
+  ["#/", "Trang chủ"], ["#/vat-ly", "Vật lý"], ["#/tin-hoc", "Tin học"], ["#/thi-nghiem", "Mô phỏng"], ["#/thi-nghiem-thuc-te", "Thí nghiệm thật"], ["#/trang-hay", "Trang web hay"],
   ["#/hsg", "Ôn thi HSG"], ["#/song-ngu", "Song ngữ"], ["#/giao-vien", "Dạy bằng tiếng Anh"],
   ["#/video", "Video"], ["#/tro-choi", "Trò chơi"], ["#/hoi-dap", "Hỏi – Đáp"], ["#/lien-he", "Liên hệ"]
 ];

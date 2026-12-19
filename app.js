@@ -249,6 +249,28 @@
       '<a class="nut nut--phu" href="#/thi-nghiem">Sang Mô phỏng – Thí nghiệm ảo ›</a>';
   }
 
+  /* ----- Trang web hay: các trang học tương tác miễn phí (danh sách trong trang-hay.js, cộng HOC_TIENG_ANH) ----- */
+  function trangWebHay() {
+    document.title = "Trang web hay - " + THONG_TIN.tenTrang;
+    const ds = (typeof TRANG_HAY === "undefined" ? [] : TRANG_HAY).filter(function (x) { return x && /^https:\/\//.test(x.link); });
+    const nhom = [];
+    ds.forEach(function (x) { if (nhom.indexOf(x.nhom) < 0) nhom.push(x.nhom); });
+    const anh = (typeof HOC_TIENG_ANH === "undefined" ? [] : HOC_TIENG_ANH).filter(function (x) {
+      return x && /^https:\/\//.test(x.link) && !ds.some(function (y) { return y.link.replace(/\/$/, "") === x.link.replace(/\/$/, ""); });
+    });
+    function the(x) {
+      return '<a class="lien-ket__muc ' + mauMon(x.mon === "STEM" ? "Tin học" : x.mon, "") + '" target="_blank" rel="noopener" href="' + esc(linkAnToan(x.link)) + '"><b>' + esc(x.ten) + ' ↗</b>' +
+        '<span>' + esc(x.moTa) + '</span><span class="phu" lang="en"><i>' + esc(x.moTaEn || "") + '</i></span>' +
+        (x.ghiChu ? '<span class="phu">' + esc(x.ghiChu) + "</span>" : "") + "</a>";
+    }
+    return dauMuc("Trang web hay", "Các trang học tương tác miễn phí cho học sinh và giáo viên Lý – Tin, đã mở kiểm tra trước khi đưa lên. Useful free interactive websites for Physics and Computer Science.") +
+      nhom.map(function (n) { return khoi(n, '<div class="lien-ket">' + ds.filter(function (x) { return x.nhom === n; }).map(the).join("") + "</div>"); }).join("") +
+      (anh.length ? khoi("Học thêm bằng tiếng Anh", '<div class="lien-ket">' + anh.map(function (x) {
+        return '<a class="lien-ket__muc ' + mauMon(x.mon, "") + '" target="_blank" rel="noopener" href="' + esc(linkAnToan(x.link)) + '"><b>' + esc(x.ten) + ' ↗</b><span class="phu">' + esc(x.mon + " · " + x.moTa) + "</span></a>";
+      }).join("") + "</div>") : "") +
+      '<p class="phu">Các trang này do tác giả khác làm; Góc Lý Tin chỉ đặt liên kết. Thầy cô, các em thấy trang nào hay, gửi ở mục Hỏi – Đáp để thầy xem và thêm vào.</p>';
+  }
+
   /* ----- Kết quả của em (lưu trên trình duyệt của máy đang dùng) ----- */
   const KHOA_LS = "lich-su-lam-bai";
   function docLichSu() { const d = docLuu(KHOA_LS); return Array.isArray(d) ? d : []; }
@@ -1542,6 +1564,7 @@
     if (ten === "song-ngu") return trangSongNgu(phu);
     if (ten === "thi-nghiem") return trangThiNghiem(phu);
     if (ten === "thi-nghiem-thuc-te") return trangTNThat(phu);
+    if (ten === "trang-hay") return trangWebHay();
     if (ten === "ket-qua") return trangKetQua();
     if (ten === "python") return trangPython();
     if (ten === "giao-vien") return window.GiaoVien ? window.GiaoVien.trang(phu) : khongThay();
