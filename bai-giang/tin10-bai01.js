@@ -1001,7 +1001,7 @@ window.BAI_GIANG = {
       "hs": [
         {
           "vi": "SGK Tin học 10, vở ghi.",
-          "en": "Informatics 10 textbook (Connecting knowledge with life), notebook."
+          "en": "Informatics 10 textbook, notebook."
         },
         {
           "vi": "Máy tính bỏ túi để đổi đơn vị.",

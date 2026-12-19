@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 2. Thực hành sử dụng hệ điều hành", en: "Lesson 2. Practice: using an operating system" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết thực hành · Tuần 1–2 (theo kế hoạch giáo dục)", en: "Time: 2 practice periods · Weeks 1–2 (school teaching plan)" } }
       ],
       giang: [

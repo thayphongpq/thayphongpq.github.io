@@ -308,7 +308,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương VI. Chuyển động tròn", en: "Chapter 6. Circular motion" },
       tieu: { vi: "Bài 32. Lực hướng tâm và gia tốc hướng tâm", en: "Lesson 32. Centripetal force and centripetal acceleration" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 32 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 32 (teaching plan)" } }
       ],
       giang: [

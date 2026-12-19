@@ -313,7 +313,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 18. Lực ma sát", en: "Lesson 18. Friction" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 16 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 16 (teaching plan)" } }
       ],
       giang: [

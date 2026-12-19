@@ -17,7 +17,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1 · Máy tính và xã hội tri thức", en: "Topic 1 · Computers and the knowledge society" },
       tieu: { vi: "Bài 2. Vai trò của thiết bị thông minh và tin học đối với xã hội", en: "Lesson 2. The role of smart devices and informatics in society" },
       khoi: [
-        { p: { vi: "Tin học 10 · 2 tiết", en: "Informatics 10 · Connecting knowledge with life · 2 periods" } }
+        { p: { vi: "Tin học 10 · 2 tiết", en: "Informatics 10 · 2 periods" } }
       ],
       giang: [
         ["Good morning, class. Please sit down.", "Chào cả lớp. Các em ngồi xuống."],
@@ -991,7 +991,7 @@ window.BAI_GIANG = {
       "hs": [
         {
           "vi": "SGK Tin học 10, vở ghi.",
-          "en": "Informatics 10 textbook (Connecting knowledge with life), notebook."
+          "en": "Informatics 10 textbook, notebook."
         }
       ]
     },

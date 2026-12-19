@@ -290,7 +290,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 15. Định luật 2 Newton", en: "Lesson 15. Newton's second law" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 13, 14 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Weeks 13 and 14 (teaching plan) · In the lab" } }
       ],
       giang: [

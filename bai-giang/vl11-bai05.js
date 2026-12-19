@@ -273,7 +273,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà", en: "Lesson 5. Kinetic energy. Potential energy. Energy transfer in simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 5–6 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 5–6 (school teaching plan)" } }
       ],
       giang: [

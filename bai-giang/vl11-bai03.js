@@ -294,7 +294,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 3. Vận tốc, gia tốc trong dao động điều hoà", en: "Lesson 3. Velocity and acceleration in simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 3 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 3 (school teaching plan)" } }
       ],
       giang: [

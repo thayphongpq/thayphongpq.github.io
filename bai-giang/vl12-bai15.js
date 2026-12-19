@@ -315,7 +315,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic fields" },
       tieu: { vi: "Bài 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ", en: "Lesson 15. Magnetic force on a current-carrying wire. Magnetic flux density" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 20 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 20 (school teaching plan)" } }
       ],
       giang: [

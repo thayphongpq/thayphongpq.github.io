@@ -305,7 +305,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 13. Sóng dừng", en: "Lesson 13. Standing waves" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 14 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 14 (school teaching plan)" } }
       ],
       giang: [

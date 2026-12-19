@@ -304,7 +304,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 21. Tụ điện", en: "Lesson 21. Capacitors" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 25–26 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 25–26 (school teaching plan)" } }
       ],
       giang: [

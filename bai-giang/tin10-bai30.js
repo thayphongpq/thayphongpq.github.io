@@ -17,7 +17,7 @@ window.BAI_GIANG = {
       hd: { vi: "Tin học 10 · Bài 30", en: "Computer Science 10 · Lesson 30" },
       tieu: { vi: "Kiểm thử và gỡ lỗi chương trình", en: "Testing and debugging programs" },
       khoi: [
-        { p: { vi: "Tin học 10", en: "Computer Science 10 · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 10", en: "Computer Science 10" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

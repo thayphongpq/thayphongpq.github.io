@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 26. Liên kết và thanh điều hướng", en: "Lesson 26. Links and the navigation bar" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics" } },
         { p: { vi: "Dự án: “Việt Nam – Vẻ đẹp tiềm ẩn” · Google Sites · 2 tiết", en: "Project: “Viet Nam – Hidden beauty” · Google Sites · 2 periods" } }
       ],
       giang: [

@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 21. Thực hành cập nhật và truy xuất dữ liệu các bảng", en: "Lesson 21. Practice: updating and retrieving table data" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

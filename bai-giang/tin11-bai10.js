@@ -150,7 +150,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu", en: "Topic 4. Introduction to database systems" },
       tieu: { vi: "Bài 10. Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí", en: "Lesson 10. Storing data and using information for management" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

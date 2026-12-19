@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 30. Biên tập phim", en: "Lesson 30. Video editing" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

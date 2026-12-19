@@ -284,7 +284,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 7. Bài tập về sự chuyển hoá năng lượng trong dao động điều hoà", en: "Lesson 7. Problems on energy changes in simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 7–8 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 7–8 (school teaching plan)" } }
       ],
       giang: [

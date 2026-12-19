@@ -290,7 +290,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương V. Động lượng", en: "Chapter 5. Momentum" },
       tieu: { vi: "Bài 28. Động lượng", en: "Lesson 28. Momentum" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 28 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 28 (teaching plan)" } }
       ],
       giang: [

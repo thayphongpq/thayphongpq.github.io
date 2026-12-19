@@ -351,7 +351,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 23. Hiện tượng phóng xạ", en: "Lesson 23. Radioactivity" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 4 tiết · Tuần 30, 31, 32 (theo kế hoạch giáo dục)", en: "Time: 4 periods · Weeks 30, 31, 32 (school teaching plan)" } }
       ],
       giang: [

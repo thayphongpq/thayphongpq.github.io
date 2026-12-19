@@ -257,7 +257,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 1. Dao động điều hoà", en: "Lesson 1. Simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 1 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 1 (school teaching plan)" } }
       ],
       giang: [

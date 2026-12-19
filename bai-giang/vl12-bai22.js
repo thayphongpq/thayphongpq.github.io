@@ -355,7 +355,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 22. Phản ứng hạt nhân và năng lượng liên kết", en: "Lesson 22. Nuclear reactions and binding energy" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 29–30 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 29–30 (school teaching plan)" } }
       ],
       giang: [

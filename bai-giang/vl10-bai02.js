@@ -275,7 +275,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Mở đầu", en: "Chapter 1. Introduction" },
       tieu: { vi: "Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí", en: "Lesson 2. Safety rules in the physics laboratory" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 2 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 2 (teaching plan)" } }
       ],
       giang: [

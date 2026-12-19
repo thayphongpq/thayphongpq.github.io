@@ -282,7 +282,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 21. Moment lực. Cân bằng của vật rắn", en: "Lesson 21. Moment of a force. Equilibrium of a rigid body" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 20 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 20 (teaching plan)" } }
       ],
       giang: [

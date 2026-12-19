@@ -275,7 +275,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 25. Năng lượng và công suất điện", en: "Lesson 25. Electrical energy and power" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 31, tiết 61–62 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 31, periods 61–62 (school teaching plan)" } }
       ],
       giang: [

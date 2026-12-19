@@ -246,7 +246,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 11. Sóng điện từ", en: "Lesson 11. Electromagnetic waves" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 12 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 12 (school teaching plan)" } }
       ],
       giang: [

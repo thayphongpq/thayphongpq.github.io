@@ -150,7 +150,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Mạng máy tính và Internet", en: "Topic 2. Computer networks and the Internet" },
       tieu: { vi: "Bài 5. Thực hành chia sẻ tài nguyên trên mạng", en: "Lesson 5. Practice: sharing resources on a network" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết (PPCT 4 tiết)", en: "Time: 2 periods (4 in the syllabus)" } }
       ],
       giang: [

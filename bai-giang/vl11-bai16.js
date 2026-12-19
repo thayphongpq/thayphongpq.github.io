@@ -298,7 +298,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 16. Lực tương tác giữa các điện tích", en: "Lesson 16. Forces between electric charges" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 19–20 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 19–20 (school teaching plan)" } }
       ],
       giang: [

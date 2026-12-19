@@ -273,7 +273,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học", en: "Lesson 20. Worked examples of solving dynamics problems" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 19 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 19 (teaching plan)" } }
       ],
       giang: [

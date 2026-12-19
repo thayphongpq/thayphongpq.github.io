@@ -296,7 +296,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ", en: "Lesson 12. Gas pressure in the kinetic molecular model. Molecular kinetic energy and temperature" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 15–16 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 15–16 (school teaching plan)" } }
       ],
       giang: [

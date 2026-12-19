@@ -309,7 +309,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 11. Phương trình trạng thái của khí lí tưởng", en: "Lesson 11. The equation of state of an ideal gas" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 14 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 14 (school teaching plan)" } }
       ],
       giang: [

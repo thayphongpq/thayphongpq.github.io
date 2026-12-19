@@ -325,7 +325,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng", en: "Chapter 7. Deformation of solids. Pressure of liquids" },
       tieu: { vi: "Bài 33. Biến dạng của vật rắn", en: "Lesson 33. Deformation of solids" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 33 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 33 (teaching plan)" } }
       ],
       giang: [

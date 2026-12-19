@@ -293,7 +293,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương V. Động lượng", en: "Chapter 5. Momentum" },
       tieu: { vi: "Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm", en: "Lesson 30. Practical: determining the momentum of objects before and after a collision" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 30 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 30 (teaching plan)" } }
       ],
       giang: [

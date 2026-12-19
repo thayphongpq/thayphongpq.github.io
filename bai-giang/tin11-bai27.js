@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 27. Công cụ vẽ và một số ứng dụng", en: "Lesson 27. Drawing tools and some applications" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết (PPCT: 1 tiết)", en: "Time: 2 periods (curriculum plan: 1 period)" } }
       ],
       giang: [

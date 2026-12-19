@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Mạng máy tính và Internet", en: "Topic 2. Computer networks and the Internet" },
       tieu: { vi: "Bài 4. Giao thức mạng", en: "Lesson 4. Network protocols" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

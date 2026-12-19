@@ -334,7 +334,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic field" },
       tieu: { vi: "Bài 17. Máy phát điện xoay chiều", en: "Lesson 17. Alternating current generators" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 22–23 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 22–23 (school teaching plan)" } }
       ],
       giang: [

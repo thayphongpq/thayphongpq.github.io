@@ -313,7 +313,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Mở đầu", en: "Chapter 1. Introduction" },
       tieu: { vi: "Bài 1. Làm quen với Vật lí", en: "Lesson 1. Getting to know Physics" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 1 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 1 (teaching plan)" } }
       ],
       giang: [

@@ -318,7 +318,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 9. Định luật Boyle", en: "Lesson 9. Boyle's law" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 11–12 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 11–12 (school teaching plan)" } }
       ],
       giang: [

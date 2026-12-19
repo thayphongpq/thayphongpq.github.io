@@ -274,7 +274,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 16. Định luật 3 Newton", en: "Lesson 16. Newton's third law" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 14 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 14 (teaching plan)" } }
       ],
       giang: [

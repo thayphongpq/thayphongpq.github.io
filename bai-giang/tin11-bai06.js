@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", en: "Topic 2. Storing, searching and exchanging information" },
       tieu: { vi: "Bài 6. Lưu trữ và chia sẻ tệp tin trên Internet", en: "Lesson 6. Storing and sharing files on the Internet" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

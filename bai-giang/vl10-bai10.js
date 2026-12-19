@@ -270,7 +270,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 10. Sự rơi tự do", en: "Lesson 10. Free fall" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 9 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 9 (teaching plan)" } }
       ],
       giang: [

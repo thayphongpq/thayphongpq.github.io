@@ -286,7 +286,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 24. Nguồn điện", en: "Lesson 24. Sources of electromotive force" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 30, tiết 59–60 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 30, periods 59–60 (school teaching plan)" } }
       ],
       giang: [

@@ -18,7 +18,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Ứng dụng tin học", en: "Topic 4. Computer applications" },
       tieu: { vi: "Bài 12. Phần mềm thiết kế đồ hoạ", en: "Lesson 12. Graphic design software" },
       khoi: [
-        { p: { vi: "Tin học 10", en: "Informatics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 10", en: "Informatics 10" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

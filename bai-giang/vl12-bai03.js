@@ -312,7 +312,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế", en: "Lesson 3. Temperature. Temperature scales – thermometers" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 3–4 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 3–4 (school teaching plan)" } }
       ],
       giang: [

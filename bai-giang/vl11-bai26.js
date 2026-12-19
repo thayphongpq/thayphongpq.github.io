@@ -300,7 +300,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 26. Thực hành: Đo suất điện động và điện trở trong của pin điện hoá", en: "Lesson 26. Practical: measuring the emf and internal resistance of an electrochemical cell" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 33, tiết 65–66 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Week 33, periods 65–66 (school teaching plan) · Physics lab" } }
       ],
       giang: [

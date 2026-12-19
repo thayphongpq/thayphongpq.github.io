@@ -276,7 +276,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 15. Thực hành: Đo tốc độ truyền âm", en: "Lesson 15. Practical: measuring the speed of sound" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 16, 17 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Weeks 16 and 17 (school teaching plan) · Physics lab" } }
       ],
       giang: [

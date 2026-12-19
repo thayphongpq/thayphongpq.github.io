@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 28. Thực hành tổng hợp", en: "Lesson 28. Final practice" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics" } },
         { p: { vi: "Dự án: trang web theo chủ đề tự chọn · Google Sites · 2 tiết", en: "Project: a website on your own topic · Google Sites · 2 periods" } }
       ],
       giang: [

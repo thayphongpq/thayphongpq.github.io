@@ -296,7 +296,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 6. Thực hành: Đo tốc độ của vật chuyển động", en: "Lesson 6. Practical: Measuring the speed of a moving object" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 5 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 5 (teaching plan)" } }
       ],
       giang: [

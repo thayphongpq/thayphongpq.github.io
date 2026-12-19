@@ -281,7 +281,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 10. Thực hành: Đo tần số của sóng âm", en: "Lesson 10. Practical: measuring the frequency of a sound wave" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 11 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Week 11 (school teaching plan) · Physics lab" } }
       ],
       giang: [

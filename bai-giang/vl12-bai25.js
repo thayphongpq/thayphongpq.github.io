@@ -321,7 +321,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 25. Bài tập về vật lí hạt nhân", en: "Lesson 25. Problems on nuclear physics" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 33, 34 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 33, 34 (school teaching plan)" } }
       ],
       giang: [

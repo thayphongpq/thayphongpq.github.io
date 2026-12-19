@@ -19,7 +19,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4 · Ứng dụng tin học", en: "Topic 4 · IT applications" },
       tieu: { vi: "Bài 15. Hoàn thiện hình ảnh đồ hoạ", en: "Lesson 15. Completing a graphic design" },
       khoi: [
-        { p: { vi: "Tin học 10", en: "Informatics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 10", en: "Informatics 10" } },
         { p: { vi: "Bài thực hành với Inkscape · 2 tiết", en: "A practice lesson with Inkscape · 2 periods" } }
       ],
       giang: [

@@ -299,7 +299,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 24. Công nghiệp hạt nhân", en: "Lesson 24. The nuclear industry" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 32, 33 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 32, 33 (school teaching plan)" } }
       ],
       giang: [

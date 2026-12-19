@@ -284,7 +284,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic field" },
       tieu: { vi: "Bài 18. Ứng dụng hiện tượng cảm ứng điện từ", en: "Lesson 18. Applications of electromagnetic induction" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 24 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 24 (school teaching plan)" } }
       ],
       giang: [

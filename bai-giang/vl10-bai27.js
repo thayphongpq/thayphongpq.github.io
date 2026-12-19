@@ -311,7 +311,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Năng lượng, công, công suất", en: "Chapter 4. Energy, work and power" },
       tieu: { vi: "Bài 27. Hiệu suất", en: "Lesson 27. Efficiency" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 26 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 26 (teaching plan)" } }
       ],
       giang: [

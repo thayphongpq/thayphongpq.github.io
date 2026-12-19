@@ -288,7 +288,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 8. Chuyển động biến đổi. Gia tốc", en: "Lesson 8. Non-uniform motion. Acceleration" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 7 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 7 (teaching plan)" } }
       ],
       giang: [

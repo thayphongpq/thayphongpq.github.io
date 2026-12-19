@@ -295,7 +295,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 12. Giao thoa sóng", en: "Lesson 12. Wave interference" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 13 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 13 (school teaching plan)" } }
       ],
       giang: [

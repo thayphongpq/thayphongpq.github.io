@@ -287,7 +287,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 18. Điện trường đều", en: "Lesson 18. Uniform electric fields" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 22 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 22 (school teaching plan)" } }
       ],
       giang: [

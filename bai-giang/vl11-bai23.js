@@ -285,7 +285,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 23. Điện trở. Định luật Ohm", en: "Lesson 23. Resistance. Ohm's law" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 29, tiết 57–58 (theo phân phối chương trình)", en: "Time: 2 periods · Week 29, periods 57–58 (school teaching plan)" } }
       ],
       giang: [

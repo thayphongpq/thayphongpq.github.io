@@ -480,7 +480,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "Mẹo tìm tài liệu học tập bằng máy tìm kiếm:", en: "Tips for finding learning materials with a search engine:" } },
         { ds: [
-          { vi: "Dùng từ khóa ngắn, cụ thể: “Tin học 10 bài 10 kết nối tri thức”.", en: "Use short, exact keywords: “Tin học 10 bài 10 kết nối tri thức”." },
+          { vi: "Dùng từ khóa ngắn, cụ thể: “Tin học 10 bài 10 SGK”.", en: "Use short, exact keywords: “Tin học 10 bài 10 SGK”." },
           { vi: "Đặt cụm từ trong dấu ngoặc kép để tìm đúng cụm: \"học liệu mở\".", en: "Put a phrase in quotation marks to find the exact phrase: \"open educational resources\"." },
           { vi: "Thêm filetype:pdf để chỉ tìm tệp PDF.", en: "Add filetype:pdf to find only PDF files." },
           { vi: "Chỉ tải tệp từ trang web tin cậy (trang của Bộ, nhà xuất bản, trường học); không mở tệp .exe lạ.", en: "Only download files from trusted websites (the Ministry, publishers, schools); never open strange .exe files." },
@@ -492,7 +492,7 @@ window.BAI_GIANG = {
         ["Be careful when you download files. Only use trusted websites.", "Cẩn thận khi tải tệp. Chỉ dùng trang web tin cậy."]
       ],
       hoiGV: [
-        ["Which keyword is better: “bài học” or “Tin học 10 bài 10 kết nối tri thức”? Why?", "Từ khóa nào tốt hơn: “bài học” hay “Tin học 10 bài 10 kết nối tri thức”? Vì sao?", "The second one – it is more exact (cụ thể hơn)."],
+        ["Which keyword is better: “bài học” or “Tin học 10 bài 10 SGK”? Why?", "Từ khóa nào tốt hơn: “bài học” hay “Tin học 10 bài 10 SGK”? Vì sao?", "The second one – it is more exact (cụ thể hơn)."],
         ["A website asks you to download “free-textbook.exe”. Should you open it?", "Một trang web bảo em tải “sach-mien-phi.exe”. Có nên mở không?", "No – it may be malware (không, có thể là phần mềm độc hại)."]
       ],
       lenh: [["Search for “Tin học 10 bài 10” and show me the first result.", "Tìm “Tin học 10 bài 10” và cho thầy/cô xem kết quả đầu tiên."]],

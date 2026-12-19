@@ -371,7 +371,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic fields" },
       tieu: { vi: "Bài 16. Từ thông. Hiện tượng cảm ứng điện từ", en: "Lesson 16. Magnetic flux. Electromagnetic induction" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 21–22 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 21–22 (school teaching plan)" } }
       ],
       giang: [

@@ -310,7 +310,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ", en: "Lesson 9. Transverse waves. Longitudinal waves. Energy transfer by mechanical waves" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 10 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 10 (school teaching plan)" } }
       ],
       giang: [

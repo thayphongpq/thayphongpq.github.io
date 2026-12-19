@@ -275,7 +275,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Năng lượng, công, công suất", en: "Chapter 4. Energy, work and power" },
       tieu: { vi: "Bài 25. Động năng, thế năng", en: "Lesson 25. Kinetic energy and potential energy" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 24 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 24 (teaching plan)" } }
       ],
       giang: [

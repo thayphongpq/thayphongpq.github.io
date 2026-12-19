@@ -266,7 +266,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 14. Bài tập về sóng", en: "Lesson 14. Problems on waves" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 15–16 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 15–16 (school teaching plan)" } }
       ],
       giang: [

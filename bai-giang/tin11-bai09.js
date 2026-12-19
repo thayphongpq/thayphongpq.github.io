@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số", en: "Topic 3. Ethics, law and culture in the digital environment" },
       tieu: { vi: "Bài 9. Giao tiếp an toàn trên Internet", en: "Lesson 9. Communicating safely on the Internet" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

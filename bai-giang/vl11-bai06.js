@@ -282,7 +282,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng", en: "Lesson 6. Damped oscillation. Forced oscillation. Resonance" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 6–7 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 6–7 (school teaching plan)" } }
       ],
       giang: [

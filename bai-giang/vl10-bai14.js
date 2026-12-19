@@ -282,7 +282,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 14. Định luật 1 Newton", en: "Lesson 14. Newton's first law" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 12, 13 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 12 and 13 (teaching plan)" } }
       ],
       giang: [

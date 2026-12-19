@@ -300,7 +300,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic fields" },
       tieu: { vi: "Bài 20. Bài tập về từ trường", en: "Lesson 20. Problems on magnetic fields" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 25–26 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 25–26 (school teaching plan)" } }
       ],
       giang: [

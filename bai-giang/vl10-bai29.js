@@ -294,7 +294,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương V. Động lượng", en: "Chapter 5. Momentum" },
       tieu: { vi: "Bài 29. Định luật bảo toàn động lượng", en: "Lesson 29. Law of conservation of momentum" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 29 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 29 (teaching plan)" } }
       ],
       giang: [

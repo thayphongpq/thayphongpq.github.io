@@ -329,7 +329,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 17. Trọng lực và lực căng", en: "Lesson 17. Weight and tension" },
       khoi: [
-        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 15 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 15 (teaching plan)" } }
       ],
       giang: [

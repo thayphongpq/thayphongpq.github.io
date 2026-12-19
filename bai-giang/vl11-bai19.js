@@ -319,7 +319,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 19. Thế năng điện", en: "Lesson 19. Electric potential energy" },
       khoi: [
-        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 23–24 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 23–24 (school teaching plan)" } }
       ],
       giang: [

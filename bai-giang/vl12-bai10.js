@@ -331,7 +331,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 10. Định luật Charles", en: "Lesson 10. Charles's law" },
       khoi: [
-        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 12–13 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 12–13 (school teaching plan)" } }
       ],
       giang: [
