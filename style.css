@@ -528,3 +528,7 @@ a.gv-viec:hover { border-color: var(--tin); }
 .nut-de.nut-day:hover { background: var(--muc); border-color: var(--muc); color: #fff; }
 .nut-de--tat { color: var(--mo); font-weight: 500; cursor: default; }
 .nut-de--tat:hover { background: var(--trang); border-color: var(--vien); }
+
+/* Trang Xem điểm cả lớp */
+.bang-kq tr.duoi-5 td { background: #fdecea; }
+.buoc { padding-left: 22px; line-height: 1.7; }

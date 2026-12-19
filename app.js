@@ -271,6 +271,72 @@
       '<p class="phu">Các trang này do tác giả khác làm; Góc Lý Tin chỉ đặt liên kết. Thầy cô, các em thấy trang nào hay, gửi ở mục Hỏi – Đáp để thầy xem và thêm vào.</p>';
   }
 
+  /* ----- Xem điểm cả lớp (cho giáo viên): đọc tệp CSV tải từ trang tính Diem, xử lí ngay trên máy, không gửi đi đâu ----- */
+  function docCSV(chu) {
+    const hang = []; let o = [], f = "", trong = false;
+    for (let i = 0; i < chu.length; i++) {
+      const c = chu[i];
+      if (trong) { if (c === '"') { if (chu[i + 1] === '"') { f += '"'; i++; } else trong = false; } else f += c; continue; }
+      if (c === '"') trong = true; else if (c === ",") { o.push(f); f = ""; } else if (c === "\n" || c === "\r") { if (c === "\r" && chu[i + 1] === "\n") i++; o.push(f); hang.push(o); o = []; f = ""; } else f += c;
+    }
+    if (f || o.length) { o.push(f); hang.push(o); }
+    return hang.filter(function (h) { return h.some(function (x) { return x.trim(); }); });
+  }
+  let duLieuDiem = null;
+  function trangXemDiem() {
+    document.title = "Xem điểm cả lớp - " + THONG_TIN.tenTrang;
+    return dauMuc("Xem điểm cả lớp (dành cho thầy cô)", "Xem điểm học sinh nộp qua trang theo lớp, theo đề. Dữ liệu chỉ đọc trên máy này, không gửi đi đâu và không sửa trang tính gốc.") +
+      khoi("Cách lấy tệp điểm", '<ol class="buoc"><li>Mở trang tính “Điểm trắc nghiệm online – Góc Lý Tin” trên Google Drive, chọn trang <b>Diem</b>.</li><li>Chọn <b>Tệp → Tải xuống → Giá trị được phân tách bằng dấu phẩy (.csv)</b>.</li><li>Chọn tệp vừa tải ở ô dưới đây.</li></ol>' +
+        '<p><input type="file" id="tep-diem" accept=".csv,text/csv"></p><p class="phu" id="bao-diem" role="status"></p>') +
+      '<div id="kq-diem"></div>';
+  }
+  function soTrungBinh(a) { return a.length ? a.reduce(function (s, x) { return s + x; }, 0) / a.length : 0; }
+  function veXemDiem() {
+    const o = document.getElementById("kq-diem"); if (!o || !duLieuDiem) return;
+    const d = duLieuDiem, chonLop = boLoc.lopDiem || "", chonDe = boLoc.deDiem || "";
+    const lopDs = duyNhatChu(d.map(function (x) { return x.lop; })), deDs = duyNhatChu(d.filter(function (x) { return !chonLop || x.lop === chonLop; }).map(function (x) { return x.de; }));
+    const loc = d.filter(function (x) { return (!chonLop || x.lop === chonLop) && (!chonDe || x.de === chonDe); });
+    const nhom = {};
+    loc.forEach(function (x) { const k = x.lop + "\u0001" + x.de; (nhom[k] = nhom[k] || []).push(x); });
+    const tongHop = Object.keys(nhom).sort().map(function (k) {
+      const ds = nhom[k], hs = {}; ds.forEach(function (x) { const t = x.ten.toLowerCase(); if (!hs[t] || x.diem > hs[t].diem) hs[t] = x; });
+      const cao = Object.keys(hs).map(function (t) { return hs[t].diem; });
+      return [ds[0].lop, ds[0].de, ds.length, cao.length, soDiem(soTrungBinh(cao)), soDiem(Math.max.apply(null, cao)), soDiem(Math.min.apply(null, cao)), cao.filter(function (v) { return v < 5; }).length];
+    });
+    const hsDs = {}; loc.forEach(function (x) { const t = x.lop + "\u0001" + x.ten.toLowerCase() + "\u0001" + x.de; if (!hsDs[t] || x.diem > hsDs[t].diem) hsDs[t] = Object.assign({ lan: 0 }, x); hsDs[t].lan = (hsDs[t].lan || 0) + 1; });
+    const chon = function (ten, kieu, ds, gt) { return '<label>' + esc(ten) + ' <select data-loc-diem="' + kieu + '"><option value="">Tất cả</option>' + ds.map(function (x) { return '<option' + (x === gt ? " selected" : "") + ">" + esc(x) + "</option>"; }).join("") + "</select></label> "; };
+    o.innerHTML = '<div class="loc">' + chon("Lớp", "lop", lopDs, chonLop) + chon("Đề", "de", deDs, chonDe) + "</div>" +
+      '<div class="so-lieu">' + [[loc.length, "lượt nộp"], [duyNhatChu(loc.map(function (x) { return x.lop + x.ten.toLowerCase(); })).length, "học sinh"], [soDiem(soTrungBinh(loc.map(function (x) { return x.diem; }))), "điểm trung bình các lượt"]].map(function (x) { return "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div>"; }).join("") + "</div>" +
+      khoi("Tổng hợp theo lớp và đề (lấy điểm cao nhất của mỗi em)", '<div class="bang-cuon"><table class="bang-kq"><thead><tr><th>Lớp</th><th>Đề</th><th>Lượt</th><th>Số em</th><th>TB</th><th>Cao nhất</th><th>Thấp nhất</th><th>Dưới 5</th></tr></thead><tbody>' +
+        tongHop.map(function (h) { return "<tr>" + h.map(function (x) { return "<td>" + esc(x) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>") +
+      khoi("Từng học sinh", '<div class="bang-cuon"><table class="bang-kq"><thead><tr><th>Lớp</th><th>Họ và tên</th><th>Đề</th><th>Điểm cao nhất</th><th>Số lần làm</th><th>Chi tiết lần cao nhất</th></tr></thead><tbody>' +
+        Object.keys(hsDs).sort(function (a, b) { return hsDs[a].diem - hsDs[b].diem; }).map(function (k) { const x = hsDs[k];
+          return '<tr' + (x.diem < 5 ? ' class="duoi-5"' : "") + "><td>" + esc(x.lop) + "</td><td>" + esc(x.ten) + "</td><td>" + esc(x.de) + "</td><td><b>" + soDiem(x.diem) + "</b></td><td>" + x.lan + "</td><td class=\"phu\">" + esc(x.chiTiet) + "</td></tr>"; }).join("") + "</tbody></table></div>" +
+        '<p class="phu">Xếp từ điểm thấp lên để thầy cô thấy ngay em cần kèm thêm. Các dòng tên “TEST” là bài nộp thử.</p>');
+    o.querySelectorAll("[data-loc-diem]").forEach(function (s) { s.addEventListener("change", function () { if (s.dataset.locDiem === "lop") { boLoc.lopDiem = s.value; boLoc.deDiem = ""; } else boLoc.deDiem = s.value; veXemDiem(); }); });
+  }
+  function duyNhatChu(a) { return a.filter(function (x, i) { return x && a.indexOf(x) === i; }).sort(function (x, y) { return x.localeCompare(y, "vi"); }); }
+  function ganXemDiem() {
+    const tep = document.getElementById("tep-diem"); if (!tep) return;
+    if (duLieuDiem) veXemDiem();
+    tep.addEventListener("change", function () {
+      const f = tep.files && tep.files[0], bao = document.getElementById("bao-diem"); if (!f) return;
+      const r = new FileReader();
+      r.onload = function () {
+        const h = docCSV(String(r.result).replace(/^\uFEFF/, ""));
+        if (h.length < 2) { bao.textContent = "Tệp không có dòng điểm nào."; return; }
+        const dau = h[0].map(function (x) { return x.trim().toLowerCase(); });
+        const cot = function (re) { return dau.findIndex(function (x) { return re.test(x); }); };
+        const c = { ten: cot(/họ và tên|họ tên/), lop: cot(/^lớp$/), de: cot(/^đề$/), diem: cot(/điểm/), chiTiet: cot(/chi tiết/) };
+        if (c.ten < 0 || c.lop < 0 || c.de < 0 || c.diem < 0) { bao.textContent = "Không nhận ra các cột Họ và tên, Lớp, Đề, Điểm. Thầy cô kiểm tra lại đã tải đúng trang Diem chưa."; return; }
+        duLieuDiem = h.slice(1).map(function (x) { return { ten: (x[c.ten] || "").trim(), lop: (x[c.lop] || "").trim().toUpperCase(), de: (x[c.de] || "").trim(), diem: Number(String(x[c.diem] || "").replace(",", ".")) || 0, chiTiet: c.chiTiet >= 0 ? (x[c.chiTiet] || "") : "" }; }).filter(function (x) { return x.ten; });
+        bao.textContent = "Đã đọc " + duLieuDiem.length + " lượt nộp từ tệp " + f.name + ".";
+        boLoc.lopDiem = ""; boLoc.deDiem = ""; veXemDiem();
+      };
+      r.readAsText(f, "utf-8");
+    });
+  }
+
   /* ----- Kết quả của em (lưu trên trình duyệt của máy đang dùng) ----- */
   const KHOA_LS = "lich-su-lam-bai";
   function docLichSu() { const d = docLuu(KHOA_LS); return Array.isArray(d) ? d : []; }
@@ -757,6 +823,7 @@
         ["#/thi-nghiem", "Mô phỏng – Thí nghiệm ảo Vật lý", MO_PHONG_TU.length + " mô phỏng song ngữ tự viết" + (dsPhet.length ? " và " + dsPhet.length + " mô phỏng PhET tiếng Việt" : "") + ", tự làm thí nghiệm ngay trên trang"],
         ["#/python", "Chạy Python trực tuyến", "Viết và chạy chương trình Python không cần cài đặt"],
         ["#/ket-qua", "Kết quả của em", "Xem lại điểm các bài đã làm và theo dõi tiến bộ"],
+        ["#/xem-diem", "Xem điểm cả lớp (giáo viên)", "Đọc tệp điểm tải từ trang tính: tổng hợp theo lớp, theo đề, em nào dưới 5"],
         ["#/tro-choi", "Leo tháp kiến thức", "Trò chơi trả lời nhanh 15 câu hỏi"]
       ].map(function (x) {
         return '<a class="lien-ket__muc" href="' + x[0] + '"><b>' + esc(x[1]) + ' ›</b><span class="phu">' + esc(x[2]) + "</span></a>";
@@ -1565,6 +1632,7 @@
     if (ten === "thi-nghiem") return trangThiNghiem(phu);
     if (ten === "thi-nghiem-thuc-te") return trangTNThat(phu);
     if (ten === "trang-hay") return trangWebHay();
+    if (ten === "xem-diem") return trangXemDiem();
     if (ten === "ket-qua") return trangKetQua();
     if (ten === "python") return trangPython();
     if (ten === "giao-vien") return window.GiaoVien ? window.GiaoVien.trang(phu) : khongThay();
@@ -1601,6 +1669,7 @@
       if (f) f.addEventListener("submit", guiCauHoi);
       napHoiDap();
     }
+    if (d[0] === "xem-diem") ganXemDiem();
   }
 
   function datLocTheoDuong() {
