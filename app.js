@@ -198,6 +198,7 @@
     document.title = "Mô phỏng – Thí nghiệm ảo - " + THONG_TIN.tenTrang;
     const nhom = [["10", "Vật lý 10"], ["11", "Vật lý 11"], ["12", "Vật lý 12"], ["HSG-THCS", "Ôn thi HSG THCS"], ["HSG-THPT", "Ôn thi HSG THPT"]];
     return dauMuc("Mô phỏng – Thí nghiệm ảo Vật lý", "Em tự thay đổi thông số, đo đạc, quan sát hiện tượng và rút ra quy luật. Mọi mô phỏng do Góc Lý - Tin tự viết theo bài SGK chương trình GDPT 2018, có phiếu học tập Việt – Anh; nhiều bài có hình 3D xoay được và nút xem 2D cho máy yếu. Chạy ngay trên máy tính và điện thoại, không cần cài đặt.") +
+      '<p><a class="nut nut--phu" href="#/thi-nghiem-thuc-te">Xem video thí nghiệm thật ›</a></p>' +
       '<div class="loc"><div class="loc__hang"><span class="loc__ten">Khối</span>' +
       [["", "Tất cả"]].concat(nhom.filter(function (n) { return dsThiNghiem.some(hopLopTN(n[0])); })).map(function (n) {
         return '<button type="button" class="chip" data-loc="lop" data-giatri="' + n[0] + '" aria-pressed="' + (boLoc.lop === n[0]) + '">' + esc(n[1].replace("Vật lý ", "Lớp ").replace("Ôn thi ", "")) + "</button>";
@@ -205,6 +206,47 @@
       nhom.filter(function (n) { return (!boLoc.lop || boLoc.lop === n[0]) && dsThiNghiem.some(hopLopTN(n[0])); }).map(function (n) {
         return khoi(n[1], luoiMoPhong(n[0], dsThiNghiem.filter(hopLopTN(n[0]))));
       }).join("");
+  }
+
+
+  /* ----- Thí nghiệm thực tế: video thí nghiệm thật trên YouTube theo bài (danh sách trong thi-nghiem-thuc-te.js) ----- */
+  const dsTNThat = (typeof THI_NGHIEM_THUC_TE === "undefined" ? [] : THI_NGHIEM_THUC_TE).filter(function (t) { return t && /^[A-Za-z0-9_-]{11}$/.test(String(t.yt || "")); });
+  const TRANG_TN_THAT = [
+    ["https://sciencedemonstrations.fas.harvard.edu/", "Harvard – Natural Sciences Lecture Demonstrations", "Thư viện thí nghiệm biểu diễn Vật lí thật của Đại học Harvard, có ảnh và video, tiếng Anh."],
+    ["https://www.iop.org/explore-physics", "Institute of Physics – Explore physics", "Viện Vật lí Anh: mục “Do Try This at Home” có video ngắn và hướng dẫn tự làm thí nghiệm ở nhà, tiếng Anh."]
+  ];
+  function theTNThat(t) {
+    return '<a class="the-tn ' + mauMon("Vật lý", t.lop) + '" href="#/thi-nghiem-thuc-te/' + esc(t.yt) + '"><span class="the-tn__anh">' +
+      '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(t.yt) + '/hqdefault.jpg"></span>' +
+      '<span class="the-tn__chu"><span class="nhan-moi">Video thí nghiệm thật' + (t.dai ? " · " + esc(t.dai) : "") + '</span><b>' + esc(t.ten) + '</b><span class="phu">Vật lý ' + esc(t.lop) + " · " + esc(t.tenBai) + "</span></span></a>";
+  }
+  function trangTNThat(phu) {
+    if (phu) {
+      const t = dsTNThat.find(function (x) { return x.yt === phu; });
+      if (!t) return khongThay();
+      document.title = t.ten + " - Thí nghiệm thực tế - " + THONG_TIN.tenTrang;
+      const khac = dsTNThat.filter(function (x) { return x !== t && x.lop === t.lop; });
+      return '<a class="quay-lai" href="#/thi-nghiem-thuc-te">‹ Thí nghiệm thực tế</a>' + dauMuc(t.ten, "Vật lý " + t.lop + " · " + t.tenBai) +
+        (t.tenEn ? '<p class="xem__mota">' + esc(t.tenEn) + "</p>" : "") +
+        '<div class="khung-tn"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(t.yt) + '" title="' + esc(t.ten) + '" allowfullscreen></iframe></div>' +
+        '<p class="phu">Nguồn: ' + esc(t.nguon) + '. Video mở từ YouTube; xem nội dung gốc trên kênh của tác giả.</p>' +
+        '<div class="hang-nut"><a class="nut" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + esc(t.yt) + '">Mở trên YouTube ↗</a>' +
+        (/^vl1[012]-bai\d+$/.test(t.tep) ? '<a class="nut nut--phu" href="bai-giang/' + esc(t.tep) + '.html">Xem bài giảng ›</a>' : "") + "</div>" +
+        (khac.length ? '<div style="height:32px"></div>' + khoi("Thí nghiệm thật khác của Vật lý " + t.lop, '<div class="luoi-tn">' + khac.map(theTNThat).join("") + "</div>") : "");
+    }
+    document.title = "Thí nghiệm thực tế - " + THONG_TIN.tenTrang;
+    const nhom = ["10", "11", "12"].filter(function (l) { return dsTNThat.some(function (t) { return t.lop === l; }); });
+    return dauMuc("Thí nghiệm thực tế Vật lý", "Video thí nghiệm thật theo từng bài Vật lí 10, 11, 12, chọn từ các kênh uy tín và đã kiểm tra. Xem video thật trước, rồi tự làm lại bằng mô phỏng của trang để đo đạc.") +
+      '<div class="loc"><div class="loc__hang"><span class="loc__ten">Khối</span>' + [["", "Tất cả"]].concat(nhom.map(function (l) { return [l, "Lớp " + l]; })).map(function (n) {
+        return '<button type="button" class="chip" data-loc="lop" data-giatri="' + n[0] + '" aria-pressed="' + (boLoc.lop === n[0]) + '">' + esc(n[1]) + "</button>";
+      }).join("") + "</div></div>" +
+      nhom.filter(function (l) { return !boLoc.lop || boLoc.lop === l; }).map(function (l) {
+        return khoi("Vật lý " + l, '<div class="luoi-tn">' + dsTNThat.filter(function (t) { return t.lop === l; }).map(theTNThat).join("") + "</div>");
+      }).join("") +
+      khoi("Trang thí nghiệm thật uy tín", '<div class="lien-ket">' + TRANG_TN_THAT.map(function (x) {
+        return '<a class="lien-ket__muc" target="_blank" rel="noopener" href="' + esc(x[0]) + '"><b>' + esc(x[1]) + " ↗</b><span>" + esc(x[2]) + "</span></a>";
+      }).join("") + "</div>") +
+      '<a class="nut nut--phu" href="#/thi-nghiem">Sang Mô phỏng – Thí nghiệm ảo ›</a>';
   }
 
   /* ----- Kết quả của em (lưu trên trình duyệt của máy đang dùng) ----- */
@@ -1499,6 +1541,7 @@
     if (ten === "doc") return docTaiLieu(phu);
     if (ten === "song-ngu") return trangSongNgu(phu);
     if (ten === "thi-nghiem") return trangThiNghiem(phu);
+    if (ten === "thi-nghiem-thuc-te") return trangTNThat(phu);
     if (ten === "ket-qua") return trangKetQua();
     if (ten === "python") return trangPython();
     if (ten === "giao-vien") return window.GiaoVien ? window.GiaoVien.trang(phu) : khongThay();
