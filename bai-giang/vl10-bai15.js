@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 15. Định luật 2 Newton
+/* Bài giảng song ngữ – Vật lí 10 – Bài 15. Định luật 2 Newton
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 15 định luật II Niu ton.pptx" (Google Drive) – đã đọc phần chữ và xem
      ảnh các slide (chuyển sang PDF) để lấy lại công thức, đồ thị, đáp số bị mất khi đọc chữ.
@@ -42,7 +42,7 @@ window.BAI_GIANG = {
         { vi: "Máy tính phòng thực hành có bảng tính (Excel/Google Sheets) và trình duyệt mở được PhET; phiếu học tập ghi bảng số liệu.", en: "Lab computers with a spreadsheet (Excel/Google Sheets) and a browser for PhET; worksheets with the data table." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô li; ôn Bài 13 (tổng hợp lực) và Bài 14 (định luật 1 Newton).", en: "Physics 10 textbook, notebook, calculator, graph paper; review Lesson 13 (resultant force) and Lesson 14 (Newton's first law)." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay, giấy kẻ ô li; ôn Bài 13 (tổng hợp lực) và Bài 14 (định luật 1 Newton).", en: "Physics 10 textbook, notebook, calculator, graph paper; review Lesson 13 (resultant force) and Lesson 14 (Newton's first law)." },
         { vi: "Chia 4 nhóm; mỗi nhóm dùng chung một máy tính ở phòng thực hành.", en: "Four groups; each group shares one lab computer." }
       ]
     },
@@ -109,7 +109,7 @@ window.BAI_GIANG = {
           { loai: "giaiThich", de: "A loaded truck has a much greater mass than an empty car. Using Newton's second law, explain why the truck needs a much larger braking force than the car to achieve the same deceleration when stopping quickly on a highway.", dap: "F = ma. For the same deceleration a, the braking force is directly proportional to the mass. The truck's mass is much greater, so it needs a much larger braking force (for example, 10 times the mass needs 10 times the force). With the same braking force, the truck would decelerate less and need a longer stopping distance." },
           { loai: "giaiThich", de: "A trolley on a track is connected to a hanging mass by a light string passing over a pulley; a light gate measures the trolley's acceleration. To change the force, slotted masses are moved from the trolley to the hanger. (a) Identify the independent, dependent and controlled variables. (b) Explain why the total mass of the system should be kept constant. (c) State the relationship between the resultant force and the acceleration of the trolley.", dap: "(a) Independent: the resultant force (the weight of the hanging masses). Dependent: the acceleration. Controlled: the total mass of the system (trolley + hanging masses), the same track and the same friction. (b) The force accelerates the whole system, a = F/(M + m); if the total mass also changed, we could not tell whether the change in a was caused by F or by the mass. Moving masses from the trolley to the hanger changes F but keeps the total mass the same. (c) For a constant mass, a is directly proportional to F: the a–F graph is a straight line through the origin (a linear relationship)." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet Lesson 10, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); giữ ví dụ mẫu và câu 1, 3, 4, 5, 6, 7, 9 (câu 5 gộp vào câu tính; câu 9 viết lại bằng lời vì không có Hình 10.1), câu 2 chuyển thành ý (3) của câu điền khuyết; bỏ câu 8 (tên lửa) vì khi cất cánh phải tính cả trọng lực (F = lực đẩy − mg), dễ gây hiểu lầm nếu chỉ dùng F = ma; thêm câu nối cột; ví dụ mẫu đổi u thành v₀ theo kí hiệu SGK KNTT."
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 10, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); giữ ví dụ mẫu và câu 1, 3, 4, 5, 6, 7, 9 (câu 5 gộp vào câu tính; câu 9 viết lại bằng lời vì không có Hình 10.1), câu 2 chuyển thành ý (3) của câu điền khuyết; bỏ câu 8 (tên lửa) vì khi cất cánh phải tính cả trọng lực (F = lực đẩy − mg), dễ gây hiểu lầm nếu chỉ dùng F = ma; thêm câu nối cột; ví dụ mẫu đổi u thành v₀ theo kí hiệu SGK."
       },
       docCongThuc: [
         ["a = F/m", "a equals F over m", "Acceleration equals the resultant force divided by the mass."],
@@ -290,7 +290,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 15. Định luật 2 Newton", en: "Lesson 15. Newton's second law" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 13, 14 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Weeks 13 and 14 (teaching plan) · In the lab" } }
       ],
       giang: [

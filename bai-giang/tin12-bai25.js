@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 25. Xây dựng phần thân và chân trang web · Chủ đề 7. Ứng dụng tin học · 2 tiết (bài thực hành Google Sites)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai25.html (theo SGK Tin học 12 KNTT và bài giảng của thầy; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai25.html (theo SGK Tin học 12 và bài giảng của thầy; hình do trang vẽ để tóm tắt).
    Tiếp tục dự án “Việt Nam – Vẻ đẹp tiềm ẩn” của Bài 23, 24.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    tên lệnh Google Sites theo trang tóm tắt, có thể khác tuỳ phiên bản; khối "Bố cục" trên giao diện mới nằm riêng, SGK gộp vào nhóm 2.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS đọc tên lệnh bằng tiếng Anh (Insert, Text box, Embed, Layouts, Duplicate section, Add footer), dùng mẫu câu mô tả bố cục khối và hướng dẫn thao tác; bảng từ (slide 4), Worksheet 25. Lớp mới làm quen: Mức 2 – giao diện tiếng Việt, đối chiếu tên tiếng Anh. Lớp chuyên sâu: Mức 4 – viết lời giới thiệu các khối bằng tiếng Anh.", en: "Level 3: Ss read command names in English (Insert, Text box, Embed, Layouts, Duplicate section, Add footer) and use phrases to describe block layouts and give instructions; word list (slide 4), Worksheet 25. New classes: Level 2 – Vietnamese interface with English names alongside. Advanced classes: Level 4 – write the block introductions in English." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 25; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 25; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "insert", am: "/ɪnˈsɜːt/", nghia: "chèn", cau: "Open the Insert tab on the right." },
         { tu: "section", am: "/ˈsekʃn/", nghia: "phần, khối", cau: "Each section runs across the whole page." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A 4 MB photo loads on a 5 Mbit/s connection. About how many seconds does it take?", dap: "4 × 8 / 5 = 6.4 seconds." },
           { loai: "giaiThich", de: "Explain in English why you should use Add footer instead of a text box at the bottom of the home page.", dap: "The footer is shared by all pages, so the contact details appear everywhere; a text box stays only on the home page." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 25; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 25; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 25. Xây dựng phần thân và chân trang web", en: "Lesson 25. Building the body and footer of a website" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Dự án: “Việt Nam – Vẻ đẹp tiềm ẩn” · Google Sites · 2 tiết", en: "Project: “Viet Nam – Hidden beauty” · Google Sites · 2 periods" } }
       ],
       giang: [

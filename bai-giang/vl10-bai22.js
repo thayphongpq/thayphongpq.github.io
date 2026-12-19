@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 22. Thực hành: Tổng hợp lực
+/* Bài giảng song ngữ – Vật lí 10 – Bài 22. Thực hành: Tổng hợp lực
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 22. Thực hành Tổng hợp lực.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      tiến trình theo PowerPoint: trò “Đào vàng” 6 câu, I. Tổng hợp hai lực đồng quy (dụng cụ, thảo luận 3 câu, các bước,
      Bảng 22.1, nhận xét, phương án khác), II. Tổng hợp hai lực song song cùng chiều (dụng cụ, thảo luận, các bước 1–9,
      Bảng 22.2, nhận xét, phương án khác).
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Mẫu báo cáo thực hành in sẵn (Bảng 22.1, 22.2); một trang tính dùng chung của lớp (Google Trang tính) đã kẻ sẵn các cột.", en: "Printed lab report sheets (Tables 22.1 and 22.2); one shared class spreadsheet with the columns ready." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay (chế độ độ), thước kẻ, giấy kẻ ô.", en: "Physics 10 textbook, notebook, calculator (degree mode), ruler, squared paper." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay (chế độ độ), thước kẻ, giấy kẻ ô.", en: "Physics 10 textbook, notebook, calculator (degree mode), ruler, squared paper." },
         { vi: "Đọc trước Bài 22, ôn Bài 13 (tổng hợp lực) và Bài 21 (moment lực); mỗi nhóm một điện thoại để chụp ảnh và nhập số liệu vào trang tính.", en: "Read Lesson 22; review Lesson 13 (adding forces) and Lesson 21 (moments); one phone per group for photos and the spreadsheet." }
       ]
     },
@@ -274,7 +274,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 22. Thực hành: Tổng hợp lực", en: "Lesson 22. Practical: Adding forces" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 21 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 21 (teaching plan)" } }
       ],
       giang: [

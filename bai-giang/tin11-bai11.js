@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 11. Cơ sở dữ liệu · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT (qua trang tóm tắt tin-hoc/tin11-bai11.html). Chưa đối chiếu với tệp PowerPoint Bài 11 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11 (qua trang tóm tắt tin-hoc/tin11-bai11.html). Chưa đối chiếu với tệp PowerPoint Bài 11 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI và CSDL) là mở rộng.
    Bảng điểm lớp ở slide 7 là bảng ví dụ của trang tóm tắt (không in trong SGK), tên học sinh là tên ví dụ, không phải học sinh thật.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 11 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên năm thuộc tính. Lớp khá: Mức 3 – nhóm giải thích bằng tiếng Anh một thuộc tính với ví dụ thư viện trường. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 11 in English. New classes: Level 1 – only the word list and the names of the five properties. Stronger classes: Level 3 – groups explain one property in English with the school library example. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 11; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 11; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "database", am: "/ˈdeɪtəbeɪs/", nghia: "cơ sở dữ liệu (CSDL)", cau: "The school database stores students, subjects and marks." },
         { tu: "redundancy", am: "/rɪˈdʌndənsi/", nghia: "sự dư thừa (dữ liệu)", cau: "Storing the same mark twice is data redundancy." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Le Thai Anh has 9, 7, 8 and 9 in four subjects. What is the average, and should it be stored?", dap: "(9 + 7 + 8 + 9) : 4 = 8.25; no, it can be calculated." },
           { loai: "giaiThich", de: "Explain in English how redundancy causes inconsistency.", dap: "When the same data is stored in two places, we may update one place and forget the other, so the data has two different values." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 11."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 11."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu", en: "Topic 4. Introduction to database systems" },
       tieu: { vi: "Bài 11. Cơ sở dữ liệu", en: "Lesson 11. Databases" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

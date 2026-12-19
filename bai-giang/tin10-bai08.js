@@ -1062,7 +1062,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1072,7 +1072,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, hai thảo luận bằng tiếng Anh và Worksheet 8. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “A LAN is … , but the Internet is …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, two English discussions and Worksheet 8. Beginner classes: Level 1 – only the word list and the frame “A LAN is …, but the Internet is …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "computer network",
@@ -1281,7 +1281,7 @@ window.BAI_GIANG = {
             "dap": "Example: A sensor could turn off the lights and fans when the classroom is empty, so the school saves energy."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 8 (Mạng máy tính trong cuộc sống hiện đại)."
+        "nguon": "SGK Tin học 10, Bài 8 (Mạng máy tính trong cuộc sống hiện đại)."
       },
       "danhGia": {
         "vatLi": [

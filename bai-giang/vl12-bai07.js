@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương I. Vật lí nhiệt – Bài 7. Bài tập về vật lí nhiệt
+/* Bài giảng song ngữ – Vật lí 12 – Chương I. Vật lí nhiệt – Bài 7. Bài tập về vật lí nhiệt
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 7–8; yêu cầu cần đạt,
      năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI (AI là trợ lí giải bài toán nhiệt đa tham số, tư duy phản biện);
@@ -39,7 +39,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (cột giai đoạn, m, c/λ/L, ΔT, Q); câu trả lời mẫu của chatbot in sẵn cho lớp không có mạng.", en: "A sample spreadsheet (stage, m, c/λ/L, ΔT, Q); printed sample chatbot answers for classes without Internet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Ôn Bài 1–6 (cấu trúc chất, nhiệt độ, nội năng, định luật I, c, λ, L); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính).", en: "Review Lessons 1–6; one phone or computer with a spreadsheet app per group." },
         { vi: "Giấy A3, bút màu để vẽ sơ đồ chương (hoặc ứng dụng sơ đồ tư duy số).", en: "A3 paper and coloured pens for the chapter map (or a digital mind-map app)." }
       ]
@@ -287,7 +287,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 7. Bài tập về vật lí nhiệt", en: "Lesson 7. Problems on thermal physics" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 7–8 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 7–8 (school teaching plan)" } }
       ],
       giang: [

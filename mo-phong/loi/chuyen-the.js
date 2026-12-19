@@ -1,6 +1,6 @@
 /* Phần tính toán của mô phỏng "Cấu trúc của chất. Sự chuyển thể" (Vật lí 12, Bài 1).
    Đun nóng m (kg) nước đá từ t0 (°C) bằng bếp công suất P (W), bỏ qua hao phí: nhiệt lượng nhận được Q = P·t.
-   Số liệu SGK Vật lí 12 (Kết nối tri thức): c nước đá 2100, c nước 4180, c hơi nước 2010 J/(kg·K);
+   Số liệu SGK Vật lí 12: c nước đá 2100, c nước 4180, c hơi nước 2010 J/(kg·K);
    nhiệt nóng chảy riêng λ = 3,34·10⁵ J/kg; nhiệt hoá hơi riêng L = 2,26·10⁶ J/kg (ở 100 °C, áp suất 1 atm). */
 (function (goc, tao) { if (typeof module === "object" && module.exports) module.exports = tao(); else goc.ChuyenThe = tao(); })(this, function () {
   "use strict";

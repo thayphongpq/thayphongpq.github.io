@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 1. Làm quen với Trí tuệ nhân tạo · 2 tiết (90 phút), khớp PPCT (2LT) · Chủ đề 1
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai01.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ (năng lực số 2.2.NC1a, 5.2.NC1a, 5.2.NC1b;
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai01.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ (năng lực số 2.2.NC1a, 5.2.NC1a, 5.2.NC1b;
    AI 12.C3.1, 12.A1.2). Chưa đối chiếu với tệp PowerPoint Bài 1 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: thông tin trợ lí ảo (Cortana đã ngừng trên Windows, chuyển sang Copilot) là mở rộng, cần cập nhật khi dạy;
    slide 16 (AI tạo sinh, Teachable Machine) là mở rộng theo mã 12.C3.1 trong PPCT.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, tên ứng dụng tiếng Anh và một phần Worksheet 1. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ. Lớp khá: Mức 3 – HS trình bày một ứng dụng AI bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, English app names and part of Worksheet 1. New classes: Level 1 – only the word list. Stronger classes: Level 3 – Ss present an AI app in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 1; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 1; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "artificial intelligence", am: "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", nghia: "trí tuệ nhân tạo", cau: "Artificial intelligence lets computers do tasks that need human intelligence." },
         { tu: "automation", am: "/ˌɔːtəˈmeɪʃn/", nghia: "tự động hoá", cau: "An automatic door is automation, not AI." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "How many years passed between the Dartmouth workshop and 2026?", dap: "2026 - 1956 = 70 years." },
           { loai: "giaiThich", de: "Explain in English why a chess program is called narrow AI.", dap: "It can play chess very well, even better than people, but it cannot do other intelligent tasks such as translating a sentence." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 1; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 1; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 1. Làm quen với Trí tuệ nhân tạo", en: "Lesson 1. Getting to know artificial intelligence" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

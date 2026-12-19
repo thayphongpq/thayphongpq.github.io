@@ -2,8 +2,8 @@
 DS.append(dict(
     tep="vl10-do-toc-do", lop="10",
     ten=("Đo tốc độ bằng cổng quang điện", "Measuring speed with light gates"),
-    mo_ta="Mô phỏng thực hành đo tốc độ trung bình và tốc độ tức thời của viên bi lăn trên máng nghiêng bằng hai cổng quang điện (Vật lí 10, Bài 6 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 6: Thực hành đo tốc độ của vật chuyển động (Kết nối tri thức)", "Physics 10 – Lesson 6: Practical – measuring the speed of a moving object"),
+    mo_ta="Mô phỏng thực hành đo tốc độ trung bình và tốc độ tức thời của viên bi lăn trên máng nghiêng bằng hai cổng quang điện (Vật lí 10, Bài 6). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 6: Thực hành đo tốc độ của vật chuyển động", "Physics 10 – Lesson 6: Practical – measuring the speed of a moving object"),
     hinh=[dict(id="cv", w=640, h=320, aria="Máng nghiêng, viên bi, cổng quang A và B, đồng hồ đo thời gian"),
           dict(id="dt", w=640, h=260, aria="Đồ thị tốc độ đo được tại cổng B theo quãng đường", tieu=("Tốc độ tức thời tại B theo vị trí", "Instantaneous speed at B against position"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -38,8 +38,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-bien-doi-deu", lop="10",
     ten=("Chuyển động thẳng biến đổi đều", "Uniformly accelerated motion"),
-    mo_ta="Mô phỏng chuyển động thẳng biến đổi đều: chọn vận tốc đầu và gia tốc, xem đồ thị v–t, d–t; diện tích dưới đồ thị v–t bằng độ dịch chuyển (Vật lí 10, Bài 8, 9 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 8: Chuyển động biến đổi. Gia tốc; Bài 9: Chuyển động thẳng biến đổi đều (Kết nối tri thức)", "Physics 10 – Lesson 8: Accelerated motion. Acceleration; Lesson 9: Uniformly accelerated motion"),
+    mo_ta="Mô phỏng chuyển động thẳng biến đổi đều: chọn vận tốc đầu và gia tốc, xem đồ thị v–t, d–t; diện tích dưới đồ thị v–t bằng độ dịch chuyển (Vật lí 10, Bài 8, 9). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 8: Chuyển động biến đổi. Gia tốc; Bài 9: Chuyển động thẳng biến đổi đều", "Physics 10 – Lesson 8: Accelerated motion. Acceleration; Lesson 9: Uniformly accelerated motion"),
     hinh=[dict(id="cv", w=640, h=200, aria="Ô tô chạy trên đường thẳng có vạch chia mét"),
           dict(id="dt", w=640, h=420, aria="Đồ thị vận tốc và độ dịch chuyển theo thời gian", tieu=("Đồ thị v–t và d–t", "v–t and d–t graphs"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -68,8 +68,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-newton-2", lop="10",
     ten=("Định luật II Newton", "Newton's second law"),
-    mo_ta="Mô phỏng thí nghiệm kiểm chứng định luật II Newton: xe trên máng đệm khí được quả nặng kéo qua ròng rọc, đo gia tốc bằng cổng quang; vẽ đồ thị a theo F và a theo 1/m (Vật lí 10, Bài 15 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 15: Định luật 2 Newton (Kết nối tri thức)", "Physics 10 – Lesson 15: Newton's second law"),
+    mo_ta="Mô phỏng thí nghiệm kiểm chứng định luật II Newton: xe trên máng đệm khí được quả nặng kéo qua ròng rọc, đo gia tốc bằng cổng quang; vẽ đồ thị a theo F và a theo 1/m (Vật lí 10, Bài 15). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 15: Định luật 2 Newton", "Physics 10 – Lesson 15: Newton's second law"),
     hinh=[dict(id="cv", w=640, h=330, aria="Xe trên máng đệm khí, ròng rọc, quả nặng treo, cổng quang"),
           dict(id="dt", w=640, h=280, aria="Đồ thị gia tốc theo lực kéo hoặc theo nghịch đảo khối lượng", tieu=("Đồ thị gia tốc", "Acceleration graph"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -104,8 +104,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-ma-sat", lop="10",
     ten=("Đo hệ số ma sát trượt trên mặt phẳng nghiêng", "Measuring the coefficient of sliding friction on a slope"),
-    mo_ta="Mô phỏng đo hệ số ma sát trượt: khối gỗ trượt trên mặt phẳng nghiêng, đo quãng đường và thời gian bằng cổng quang, tính μ = tanα − 2s/(g t² cosα); hiện các lực P, N, Fms (Vật lí 10, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 18: Lực ma sát (Kết nối tri thức)", "Physics 10 – Lesson 18: Friction"),
+    mo_ta="Mô phỏng đo hệ số ma sát trượt: khối gỗ trượt trên mặt phẳng nghiêng, đo quãng đường và thời gian bằng cổng quang, tính μ = tanα − 2s/(g t² cosα); hiện các lực P, N, Fms (Vật lí 10, Bài 18). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 18: Lực ma sát", "Physics 10 – Lesson 18: Friction"),
     hinh=[dict(id="cv", w=640, h=330, aria="Khối gỗ trên mặt phẳng nghiêng có thước, cổng quang và các vectơ lực")],
     dieu_khien="\n".join([
         dongHo(chu=("Đồng hồ đo thời gian từ lúc thả khối gỗ đến khi chắn cổng quang.", "The timer runs from release until the block blocks the light gate.")),
@@ -139,8 +139,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-hooke", lop="10",
     ten=("Định luật Hooke", "Hooke's law"),
-    mo_ta="Mô phỏng thí nghiệm định luật Hooke: treo quả nặng 50 g vào lò xo, đọc chiều dài trên thước, vẽ đồ thị lực đàn hồi theo độ dãn và tìm độ cứng k (Vật lí 10, Bài 33 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 33: Biến dạng của vật rắn (Kết nối tri thức)", "Physics 10 – Lesson 33: Deformation of solids"),
+    mo_ta="Mô phỏng thí nghiệm định luật Hooke: treo quả nặng 50 g vào lò xo, đọc chiều dài trên thước, vẽ đồ thị lực đàn hồi theo độ dãn và tìm độ cứng k (Vật lí 10, Bài 33). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 33: Biến dạng của vật rắn", "Physics 10 – Lesson 33: Deformation of solids"),
     hinh=[dict(id="cv", w=640, h=400, aria="Lò xo treo trên giá, thước đo chiều dài và các quả nặng 50 g"),
           dict(id="dt", w=640, h=280, aria="Đồ thị lực đàn hồi theo độ dãn của lò xo", tieu=("Lực đàn hồi theo độ dãn", "Elastic force against extension"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -170,8 +170,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-co-nang", lop="10",
     ten=("Bảo toàn cơ năng – con lắc đơn", "Conservation of mechanical energy – simple pendulum"),
-    mo_ta="Mô phỏng con lắc đơn: quan sát động năng, thế năng, cơ năng biến đổi theo thời gian; cơ năng bảo toàn khi không có lực cản và giảm khi có lực cản (Vật lí 10, Bài 26 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 26: Cơ năng và định luật bảo toàn cơ năng (Kết nối tri thức)", "Physics 10 – Lesson 26: Mechanical energy and its conservation"),
+    mo_ta="Mô phỏng con lắc đơn: quan sát động năng, thế năng, cơ năng biến đổi theo thời gian; cơ năng bảo toàn khi không có lực cản và giảm khi có lực cản (Vật lí 10, Bài 26). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 26: Cơ năng và định luật bảo toàn cơ năng", "Physics 10 – Lesson 26: Mechanical energy and its conservation"),
     hinh=[dict(id="cv", w=640, h=360, aria="Con lắc đơn dao động và ba cột động năng, thế năng, cơ năng"),
           dict(id="dt", w=640, h=260, aria="Đồ thị động năng, thế năng, cơ năng theo thời gian", tieu=("Năng lượng theo thời gian", "Energy against time"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -198,8 +198,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-va-cham", lop="10",
     ten=("Va chạm trên đệm khí – bảo toàn động lượng", "Collisions on an air track – conservation of momentum"),
-    mo_ta="Mô phỏng thực hành xác định động lượng hai xe trước và sau va chạm đàn hồi, va chạm mềm trên đệm khí; đo vận tốc bằng cổng quang, so sánh động lượng và động năng (Vật lí 10, Bài 29, 30 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 29: Định luật bảo toàn động lượng; Bài 30: Thực hành xác định động lượng của vật trước và sau va chạm (Kết nối tri thức)", "Physics 10 – Lessons 29–30: Conservation of momentum; practical on momentum before and after a collision"),
+    mo_ta="Mô phỏng thực hành xác định động lượng hai xe trước và sau va chạm đàn hồi, va chạm mềm trên đệm khí; đo vận tốc bằng cổng quang, so sánh động lượng và động năng (Vật lí 10, Bài 29, 30). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 29: Định luật bảo toàn động lượng; Bài 30: Thực hành xác định động lượng của vật trước và sau va chạm", "Physics 10 – Lessons 29–30: Conservation of momentum; practical on momentum before and after a collision"),
     hinh=[dict(id="cv", w=640, h=300, aria="Hai xe trên máng đệm khí, hai cổng quang")],
     dieu_khien="\n".join([
         '''        <div class="dk-dong"><label for="kieu">''' + hai("Kiểu va chạm", "Collision type") + '''</label></div>
@@ -229,8 +229,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-tron-deu", lop="10",
     ten=("Chuyển động tròn đều – gia tốc hướng tâm", "Uniform circular motion – centripetal acceleration"),
-    mo_ta="Mô phỏng chuyển động tròn đều: vectơ vận tốc tiếp tuyến, gia tốc hướng tâm; tính tốc độ góc, tốc độ, gia tốc và lực hướng tâm khi đổi bán kính, chu kì, khối lượng (Vật lí 10, Bài 31, 32 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 31: Động học của chuyển động tròn đều; Bài 32: Lực hướng tâm và gia tốc hướng tâm (Kết nối tri thức)", "Physics 10 – Lessons 31–32: Kinematics of uniform circular motion; centripetal force and acceleration"),
+    mo_ta="Mô phỏng chuyển động tròn đều: vectơ vận tốc tiếp tuyến, gia tốc hướng tâm; tính tốc độ góc, tốc độ, gia tốc và lực hướng tâm khi đổi bán kính, chu kì, khối lượng (Vật lí 10, Bài 31, 32). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 31: Động học của chuyển động tròn đều; Bài 32: Lực hướng tâm và gia tốc hướng tâm", "Physics 10 – Lessons 31–32: Kinematics of uniform circular motion; centripetal force and acceleration"),
     hinh=[dict(id="cv", w=640, h=400, aria="Vật chuyển động tròn đều trên đĩa quay, vectơ vận tốc và gia tốc hướng tâm")],
     dieu_khien="\n".join([
         truot("r", "Bán kính quỹ đạo", "Radius", "r", 0.10, 0.55, 0.05, 0.40, "0,40 m"),
@@ -256,8 +256,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-tong-hop-luc", lop="10",
     ten=("Tổng hợp hai lực đồng quy", "Adding two concurrent forces"),
-    mo_ta="Mô phỏng tổng hợp hai lực đồng quy theo quy tắc hình bình hành; so sánh hợp lực tính được với số chỉ lực kế giữ cân bằng (Vật lí 10, Bài 13 và bài thực hành tổng hợp lực – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 13: Tổng hợp và phân tích lực. Cân bằng lực; bài thực hành tổng hợp lực (Kết nối tri thức)", "Physics 10 – Lesson 13: Adding and resolving forces. Equilibrium; practical on adding forces"),
+    mo_ta="Mô phỏng tổng hợp hai lực đồng quy theo quy tắc hình bình hành; so sánh hợp lực tính được với số chỉ lực kế giữ cân bằng (Vật lí 10, Bài 13 và bài thực hành tổng hợp lực). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 13: Tổng hợp và phân tích lực. Cân bằng lực; bài thực hành tổng hợp lực", "Physics 10 – Lesson 13: Adding and resolving forces. Equilibrium; practical on adding forces"),
     hinh=[dict(id="cv", w=640, h=400, aria="Hai lực F1, F2 đồng quy, hình bình hành và hợp lực F, lực cân bằng F3")],
     dieu_khien="\n".join([
         truot("F1", "Độ lớn lực F₁", "Size of F₁", "F<sub>1</sub>", 0.5, 6, 0.1, 3, "3,0 N"),
@@ -284,8 +284,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-sai-so", lop="10",
     ten=("Sai số trong phép đo thời gian rơi", "Measurement error when timing a fall"),
-    mo_ta="Mô phỏng thực hành tính sai số: đo thời gian viên bi rơi giữa hai cổng quang bằng đồng hồ hiện số và bằng đồng hồ bấm tay, tính giá trị trung bình, sai số tuyệt đối, sai số tỉ đối và ghi kết quả đo (Vật lí 10, Bài 3 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 3: Thực hành tính sai số trong phép đo. Ghi kết quả đo (Kết nối tri thức)", "Physics 10 – Lesson 3: Practical – working out measurement errors and writing results"),
+    mo_ta="Mô phỏng thực hành tính sai số: đo thời gian viên bi rơi giữa hai cổng quang bằng đồng hồ hiện số và bằng đồng hồ bấm tay, tính giá trị trung bình, sai số tuyệt đối, sai số tỉ đối và ghi kết quả đo (Vật lí 10, Bài 3). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 3: Thực hành tính sai số trong phép đo. Ghi kết quả đo", "Physics 10 – Lesson 3: Practical – working out measurement errors and writing results"),
     hinh=[dict(id="cv", w=640, h=340, aria="Viên bi rơi qua hai cổng quang A và B, đồng hồ đo thời gian")],
     dieu_khien="\n".join([
         dongHo(chu=("Thời gian bi đi từ cổng A đến cổng B. Hình chạy chậm 4 lần cho dễ nhìn.", "Time for the ball to go from gate A to gate B. The picture runs 4 times slower so you can follow it.")),
@@ -317,8 +317,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-cong-suat", lop="10",
     ten=("Công và công suất – kéo thùng trên sàn", "Work and power – pulling a crate across the floor"),
-    mo_ta="Mô phỏng kéo thùng gỗ trên sàn bằng lực F hợp với phương ngang góc α: tính công A = F·s·cosα, công của lực ma sát, công suất trung bình 𝒫 = A/t và công suất tức thời 𝒫 = F·v·cosα; đồ thị công theo thời gian (Vật lí 10, Bài 23–24 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 23: Năng lượng. Công cơ học; Bài 24: Công suất (Kết nối tri thức)", "Physics 10 – Lesson 23: Energy and mechanical work; Lesson 24: Power"),
+    mo_ta="Mô phỏng kéo thùng gỗ trên sàn bằng lực F hợp với phương ngang góc α: tính công A = F·s·cosα, công của lực ma sát, công suất trung bình 𝒫 = A/t và công suất tức thời 𝒫 = F·v·cosα; đồ thị công theo thời gian (Vật lí 10, Bài 23–24). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 23: Năng lượng. Công cơ học; Bài 24: Công suất", "Physics 10 – Lesson 23: Energy and mechanical work; Lesson 24: Power"),
     hinh=[dict(id="cv", w=640, h=320, aria="Thùng gỗ được kéo trên sàn bằng dây hợp với phương ngang góc alpha, có thước và vạch đích"),
           dict(id="dt", w=640, h=260, aria="Đồ thị công của lực kéo theo thời gian", tieu=("Công của lực kéo theo thời gian", "Work done by the pull against time"))],
     dieu_khien="\n".join([
@@ -352,8 +352,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-luc-can", lop="10",
     ten=("Lực cản của chất lưu – bi rơi trong ống", "Drag in fluids – a ball falling in a tube"),
-    mo_ta="Mô phỏng viên bi rơi trong ống chứa không khí, nước hoặc glixerin: lực cản tăng theo tốc độ, bi đạt tốc độ giới hạn khi P = F_A + F_c; đo tốc độ giữa hai vạch, đồ thị v – t (Vật lí 10, Bài 19 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 19: Lực cản và lực nâng (Kết nối tri thức)", "Physics 10 – Lesson 19: Drag and lift"),
+    mo_ta="Mô phỏng viên bi rơi trong ống chứa không khí, nước hoặc glixerin: lực cản tăng theo tốc độ, bi đạt tốc độ giới hạn khi P = F_A + F_c; đo tốc độ giữa hai vạch, đồ thị v – t (Vật lí 10, Bài 19). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 19: Lực cản và lực nâng", "Physics 10 – Lesson 19: Drag and lift"),
     hinh=[dict(id="cv", w=640, h=340, aria="Ống thẳng đứng chứa chất lưu, thước, hai vạch A và B, viên bi và các lực"),
           dict(id="dt", w=640, h=260, aria="Đồ thị tốc độ của bi theo thời gian", tieu=("Tốc độ của bi theo thời gian", "Speed of the ball against time"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -395,8 +395,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-do-thi-dt", lop="10",
     ten=("Đồ thị độ dịch chuyển – thời gian", "Displacement–time graphs"),
-    mo_ta="Mô phỏng xe chạy trên đường thẳng qua ba giai đoạn với vận tốc chọn được (có thể âm): vẽ đồ thị độ dịch chuyển – thời gian, so sánh độ dịch chuyển với quãng đường, vận tốc trung bình với tốc độ trung bình; độ dốc đồ thị là vận tốc (Vật lí 10, Bài 4, 5, 7 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 4: Độ dịch chuyển và quãng đường; Bài 5: Tốc độ và vận tốc; Bài 7: Đồ thị độ dịch chuyển – thời gian (Kết nối tri thức)", "Physics 10 – Lessons 4, 5 and 7: displacement and distance; speed and velocity; displacement–time graphs"),
+    mo_ta="Mô phỏng xe chạy trên đường thẳng qua ba giai đoạn với vận tốc chọn được (có thể âm): vẽ đồ thị độ dịch chuyển – thời gian, so sánh độ dịch chuyển với quãng đường, vận tốc trung bình với tốc độ trung bình; độ dốc đồ thị là vận tốc (Vật lí 10, Bài 4, 5, 7). Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 4: Độ dịch chuyển và quãng đường; Bài 5: Tốc độ và vận tốc; Bài 7: Đồ thị độ dịch chuyển – thời gian", "Physics 10 – Lessons 4, 5 and 7: displacement and distance; speed and velocity; displacement–time graphs"),
     hinh=[dict(id="cv", w=640, h=200, aria="Xe chạy trên đường thẳng có trục toạ độ, gốc O và vectơ độ dịch chuyển"),
           dict(id="dt", w=640, h=280, aria="Đồ thị độ dịch chuyển theo thời gian gồm ba đoạn", tieu=("Đồ thị độ dịch chuyển – thời gian", "Displacement–time graph"))],
     dieu_khien="\n".join([
@@ -425,8 +425,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-nguon-dien", lop="11",
     ten=("Đo suất điện động và điện trở trong của pin", "Measuring the e.m.f. and internal resistance of a cell"),
-    mo_ta="Mô phỏng thực hành đo suất điện động E và điện trở trong r của pin điện hoá: mạch có pin, ampe kế, vôn kế, điện trở bảo vệ R₀ và biến trở; vẽ đồ thị U theo I và suy ra E, r (Vật lí 11, Bài 26 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 26: Thực hành: Đo suất điện động và điện trở trong của pin điện hoá (Kết nối tri thức)", "Physics 11 – Lesson 26: Practical: measuring the e.m.f. and internal resistance of a cell"),
+    mo_ta="Mô phỏng thực hành đo suất điện động E và điện trở trong r của pin điện hoá: mạch có pin, ampe kế, vôn kế, điện trở bảo vệ R₀ và biến trở; vẽ đồ thị U theo I và suy ra E, r (Vật lí 11, Bài 26). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 26: Thực hành: Đo suất điện động và điện trở trong của pin điện hoá", "Physics 11 – Lesson 26: Practical: measuring the e.m.f. and internal resistance of a cell"),
     hinh=[dict(id="cv", w=640, h=340, aria="Sơ đồ mạch: pin, khoá K, ampe kế, điện trở R0, biến trở R, vôn kế mắc hai cực pin; hai đồng hồ số"),
           dict(id="dt", w=640, h=280, aria="Đồ thị hiệu điện thế hai cực pin theo cường độ dòng điện", tieu=("Đồ thị U theo I", "Graph of U against I"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -457,8 +457,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-song-dung", lop="11",
     ten=("Sóng dừng trên dây", "Standing waves on a string"),
-    mo_ta="Mô phỏng sóng dừng trên sợi dây hai đầu cố định nối với cần rung: thay đổi tần số và lực căng dây, quan sát nút, bụng, điều kiện L = nλ/2, đồ thị biên độ bụng theo tần số; đo bước sóng và tốc độ truyền sóng (Vật lí 11, Bài 13 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 13: Sóng dừng (Kết nối tri thức)", "Physics 11 – Lesson 13: Standing waves"),
+    mo_ta="Mô phỏng sóng dừng trên sợi dây hai đầu cố định nối với cần rung: thay đổi tần số và lực căng dây, quan sát nút, bụng, điều kiện L = nλ/2, đồ thị biên độ bụng theo tần số; đo bước sóng và tốc độ truyền sóng (Vật lí 11, Bài 13). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 13: Sóng dừng", "Physics 11 – Lesson 13: Standing waves"),
     hinh=[dict(id="cv", w=640, h=300, aria="Sợi dây dài 1 m nối cần rung, vắt qua ròng rọc treo quả nặng; dây dao động tạo sóng dừng"),
           dict(id="dt", w=640, h=260, aria="Đồ thị biên độ ở bụng sóng theo tần số cần rung", tieu=("Biên độ bụng sóng theo tần số", "Antinode amplitude against frequency"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -485,8 +485,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-giao-thoa", lop="11",
     ten=("Giao thoa sóng trên mặt nước", "Interference of water waves"),
-    mo_ta="Mô phỏng giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 12: Giao thoa sóng (Kết nối tri thức)", "Physics 11 – Lesson 12: Interference of waves"),
+    mo_ta="Mô phỏng giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 12: Giao thoa sóng", "Physics 11 – Lesson 12: Interference of waves"),
     hinh=[dict(id="cv", w=640, h=360, aria="Mặt nước nhìn từ trên xuống với hai nguồn sóng S1, S2 và điểm M chọn được bằng cách chạm")],
     dieu_khien="\n".join([
         truot("a", "Khoảng cách hai nguồn", "Distance between the sources", "S₁S₂", 2, 8, 0.5, 5, "5,0 cm"),
@@ -516,8 +516,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-coulomb", lop="11",
     ten=("Định luật Coulomb", "Coulomb's law"),
-    mo_ta="Mô phỏng lực tương tác giữa hai điện tích điểm: thay đổi độ lớn, dấu điện tích, khoảng cách và môi trường; quan sát lực hút, lực đẩy, đồ thị F theo r và kiểm chứng F = k|q₁q₂|/(εr²) (Vật lí 11, Bài 16 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 16: Lực tương tác giữa hai điện tích (Kết nối tri thức)", "Physics 11 – Lesson 16: The force between two charges"),
+    mo_ta="Mô phỏng lực tương tác giữa hai điện tích điểm: thay đổi độ lớn, dấu điện tích, khoảng cách và môi trường; quan sát lực hút, lực đẩy, đồ thị F theo r và kiểm chứng F = k|q₁q₂|/(εr²) (Vật lí 11, Bài 16). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 16: Lực tương tác giữa hai điện tích", "Physics 11 – Lesson 16: The force between two charges"),
     hinh=[dict(id="cv", w=640, h=280, aria="Hai quả cầu tích điện trên giá cách điện, khoảng cách r và hai vectơ lực tương tác"),
           dict(id="dt", w=640, h=260, aria="Đồ thị độ lớn lực tương tác theo khoảng cách", tieu=("Lực tương tác theo khoảng cách", "Force against distance"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -550,8 +550,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-dinh-luat-ohm", lop="11",
     ten=("Điện trở – định luật Ohm", "Resistance and Ohm's law"),
-    mo_ta="Mô phỏng đo hiệu điện thế và cường độ dòng điện qua điện trở và đèn sợi đốt, vẽ đặc tuyến vôn – ampe; điện trở có I tỉ lệ với U, đèn sợi đốt có điện trở tăng khi nóng lên (Vật lí 11, Bài 23 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 23: Điện trở. Định luật Ohm (Kết nối tri thức)", "Physics 11 – Lesson 23: Resistance and Ohm's law"),
+    mo_ta="Mô phỏng đo hiệu điện thế và cường độ dòng điện qua điện trở và đèn sợi đốt, vẽ đặc tuyến vôn – ampe; điện trở có I tỉ lệ với U, đèn sợi đốt có điện trở tăng khi nóng lên (Vật lí 11, Bài 23). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 23: Điện trở. Định luật Ohm", "Physics 11 – Lesson 23: Resistance and Ohm's law"),
     hinh=[dict(id="cv", w=640, h=320, aria="Sơ đồ mạch: bộ nguồn điều chỉnh được, ampe kế, điện trở hoặc đèn sợi đốt, vôn kế mắc song song; hai đồng hồ số"),
           dict(id="dt", w=640, h=280, aria="Đặc tuyến vôn – ampe của các linh kiện", tieu=("Đặc tuyến vôn – ampe I(U)", "Current–voltage graph I(U)"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -581,8 +581,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-cong-huong", lop="11",
     ten=("Dao động tắt dần, cưỡng bức và cộng hưởng", "Damped and forced oscillations, resonance"),
-    mo_ta="Mô phỏng con lắc lò xo có lực cản, treo vào giá rung: quan sát dao động tắt dần, dao động cưỡng bức, hiện tượng cộng hưởng khi tần số lực cưỡng bức bằng tần số riêng; đồ thị x – t và đường cộng hưởng (Vật lí 11, Bài 6 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 6: Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng (Kết nối tri thức)", "Physics 11 – Lesson 6: Damped and forced oscillations; resonance"),
+    mo_ta="Mô phỏng con lắc lò xo có lực cản, treo vào giá rung: quan sát dao động tắt dần, dao động cưỡng bức, hiện tượng cộng hưởng khi tần số lực cưỡng bức bằng tần số riêng; đồ thị x – t và đường cộng hưởng (Vật lí 11, Bài 6). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 6: Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng", "Physics 11 – Lesson 6: Damped and forced oscillations; resonance"),
     hinh=[dict(id="cv", w=640, h=330, aria="Con lắc lò xo treo vào giá rung có động cơ, bên phải là đồ thị li độ theo thời gian trong 10 giây"),
           dict(id="dt", w=640, h=260, aria="Đồ thị biên độ dao động cưỡng bức theo tần số lực cưỡng bức", tieu=("Đường cộng hưởng", "Resonance curve"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -611,8 +611,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-dien-truong-deu", lop="11",
     ten=("Điện trường đều – chuyển động của electron", "Uniform electric field – motion of an electron"),
-    mo_ta="Mô phỏng electron bay vào điện trường đều giữa hai bản phẳng song song: thay đổi hiệu điện thế, khoảng cách hai bản, vận tốc ban đầu; quan sát quỹ đạo parabol, tính E = U/d, gia tốc và độ lệch (Vật lí 11, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 18: Điện trường đều (Kết nối tri thức)", "Physics 11 – Lesson 18: Uniform electric fields"),
+    mo_ta="Mô phỏng electron bay vào điện trường đều giữa hai bản phẳng song song: thay đổi hiệu điện thế, khoảng cách hai bản, vận tốc ban đầu; quan sát quỹ đạo parabol, tính E = U/d, gia tốc và độ lệch (Vật lí 11, Bài 18). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 18: Điện trường đều", "Physics 11 – Lesson 18: Uniform electric fields"),
     hinh=[dict(id="cv", w=640, h=280, aria="Súng electron, hai bản kim loại phẳng song song có đường sức điện trường, quỹ đạo của electron và màn huỳnh quang"),
           dict(id="dt", w=640, h=260, aria="Đồ thị độ lệch của electron khi ra khỏi hai bản theo hiệu điện thế", tieu=("Độ lệch theo hiệu điện thế", "Deflection against voltage"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -642,8 +642,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-tu-dien", lop="11",
     ten=("Tụ điện – điện dung, ghép tụ, năng lượng", "Capacitors – capacitance, combinations, energy"),
-    mo_ta="Mô phỏng nạp điện cho tụ điện từ nguồn: thay đổi điện dung, hiệu điện thế, ghép nối tiếp hoặc song song; đọc điện tích, hiệu điện thế từng tụ, điện dung bộ tụ và năng lượng W = CU²/2 (Vật lí 11, Bài 21 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 21: Tụ điện (Kết nối tri thức)", "Physics 11 – Lesson 21: Capacitors"),
+    mo_ta="Mô phỏng nạp điện cho tụ điện từ nguồn: thay đổi điện dung, hiệu điện thế, ghép nối tiếp hoặc song song; đọc điện tích, hiệu điện thế từng tụ, điện dung bộ tụ và năng lượng W = CU²/2 (Vật lí 11, Bài 21). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 21: Tụ điện", "Physics 11 – Lesson 21: Capacitors"),
     hinh=[dict(id="cv", w=640, h=300, aria="Mạch gồm bộ pin và một hoặc hai tụ điện, các bản tụ tích điện trái dấu, ghi điện dung, điện tích và hiệu điện thế từng tụ"),
           dict(id="dt", w=640, h=260, aria="Đồ thị điện tích của bộ tụ theo hiệu điện thế", tieu=("Điện tích theo hiệu điện thế", "Charge against voltage"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -678,8 +678,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-song-co", lop="11",
     ten=("Sóng ngang và sóng dọc", "Transverse and longitudinal waves"),
-    mo_ta="Mô phỏng sóng cơ truyền trên dãy phần tử: chọn sóng ngang hoặc sóng dọc, thay đổi tần số, tốc độ truyền, biên độ; quan sát phương dao động của phần tử, đo bước sóng và kiểm chứng v = λf (Vật lí 11, Bài 8, 9 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 8: Mô tả sóng; Bài 9: Sóng ngang. Sóng dọc (Kết nối tri thức)", "Physics 11 – Lessons 8 and 9: Describing waves; transverse and longitudinal waves"),
+    mo_ta="Mô phỏng sóng cơ truyền trên dãy phần tử: chọn sóng ngang hoặc sóng dọc, thay đổi tần số, tốc độ truyền, biên độ; quan sát phương dao động của phần tử, đo bước sóng và kiểm chứng v = λf (Vật lí 11, Bài 8, 9). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 8: Mô tả sóng; Bài 9: Sóng ngang. Sóng dọc", "Physics 11 – Lessons 8 and 9: Describing waves; transverse and longitudinal waves"),
     hinh=[dict(id="cv", w=640, h=280, aria="Dãy phần tử môi trường dao động khi sóng truyền qua, một phần tử tô đỏ, thước đo bước sóng"),
           dict(id="dt", w=640, h=260, aria="Đồ thị li độ các phần tử theo vị trí tại một thời điểm", tieu=("Hình dạng sóng u(x)", "Wave profile u(x)"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -713,8 +713,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-khi-li-tuong", lop="12",
     ten=("Định luật Boyle và định luật Charles", "Boyle's law and Charles's law"),
-    mo_ta="Mô phỏng một lượng khí trong xi lanh có pit-tông: quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 9: Định luật Boyle; Bài 10: Định luật Charles (Kết nối tri thức)", "Physics 12 – Lessons 9 and 10: Boyle's law; Charles's law"),
+    mo_ta="Mô phỏng một lượng khí trong xi lanh có pit-tông: quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 9: Định luật Boyle; Bài 10: Định luật Charles", "Physics 12 – Lessons 9 and 10: Boyle's law; Charles's law"),
     hinh=[dict(id="cv", w=640, h=280, aria="Xi lanh nằm ngang chứa các phân tử khí chuyển động, pit-tông, áp kế và nhiệt kế"),
           dict(id="dt", w=640, h=260, aria="Đồ thị p theo V (đẳng nhiệt) hoặc V theo T (đẳng áp)", tieu=("Đồ thị của quá trình", "Graph of the process"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -746,8 +746,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-luc-tu", lop="12",
     ten=("Lực từ tác dụng lên dây dẫn mang dòng điện", "Magnetic force on a current-carrying wire"),
-    mo_ta="Mô phỏng khung dây treo vào lực kế, cạnh dưới nằm trong từ trường đều: thay đổi cường độ dòng điện, cảm ứng từ, chiều dài đoạn dây và góc θ; đọc lực kế, kiểm chứng F = BIL sinθ và quy tắc bàn tay trái (Vật lí 12, Bài 14, 15 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 14: Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ; Bài 15: Thực hành đo độ lớn cảm ứng từ (Kết nối tri thức)", "Physics 12 – Lessons 14 and 15: Magnetic force on a current-carrying wire; measuring magnetic flux density"),
+    mo_ta="Mô phỏng khung dây treo vào lực kế, cạnh dưới nằm trong từ trường đều: thay đổi cường độ dòng điện, cảm ứng từ, chiều dài đoạn dây và góc θ; đọc lực kế, kiểm chứng F = BIL sinθ và quy tắc bàn tay trái (Vật lí 12, Bài 14, 15). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 14: Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ; Bài 15: Thực hành đo độ lớn cảm ứng từ", "Physics 12 – Lessons 14 and 15: Magnetic force on a current-carrying wire; measuring magnetic flux density"),
     hinh=[dict(id="cv", w=640, h=300, aria="Khung dây treo vào lực kế, chỉ cạnh dưới nằm trong vùng từ trường hướng vào trong, mũi tên dòng điện và lực từ, hình nhỏ nhìn từ trên thể hiện góc θ"),
           dict(id="dt", w=640, h=260, aria="Đồ thị lực từ F theo cường độ dòng điện I", tieu=("Lực từ theo cường độ dòng điện", "Magnetic force against current"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -777,8 +777,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-may-phat-dien", lop="12",
     ten=("Từ thông – Máy phát điện xoay chiều", "Magnetic flux – AC generator"),
-    mo_ta="Mô phỏng khung dây quay đều trong từ trường đều giữa hai cực nam châm: từ thông qua khung biến thiên, sinh suất điện động cảm ứng làm đèn sáng nhấp nháy; thay đổi số vòng dây, cảm ứng từ, diện tích khung, tốc độ quay; vẽ đồ thị e(t) và Φ(t), tính E₀ = NBSω và giá trị hiệu dụng (Vật lí 12, Bài 16, 17 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 16: Từ thông. Hiện tượng cảm ứng điện từ; Bài 17: Máy phát điện xoay chiều (Kết nối tri thức)", "Physics 12 – Lessons 16 and 17: Magnetic flux and electromagnetic induction; the AC generator"),
+    mo_ta="Mô phỏng khung dây quay đều trong từ trường đều giữa hai cực nam châm: từ thông qua khung biến thiên, sinh suất điện động cảm ứng làm đèn sáng nhấp nháy; thay đổi số vòng dây, cảm ứng từ, diện tích khung, tốc độ quay; vẽ đồ thị e(t) và Φ(t), tính E₀ = NBSω và giá trị hiệu dụng (Vật lí 12, Bài 16, 17). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 16: Từ thông. Hiện tượng cảm ứng điện từ; Bài 17: Máy phát điện xoay chiều", "Physics 12 – Lessons 16 and 17: Magnetic flux and electromagnetic induction; the AC generator"),
     hinh=[dict(id="cv", w=640, h=300, aria="Khung dây quay giữa hai cực nam châm, vành khuyên nối với bóng đèn, hình nhỏ nhìn từ trên với pháp tuyến n và cảm ứng từ B"),
           dict(id="dt", w=640, h=260, aria="Đồ thị suất điện động e và từ thông Φ theo thời gian trong hai chu kì", tieu=("Suất điện động và từ thông theo thời gian", "E.m.f. and flux against time"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -808,8 +808,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-chuyen-the", lop="12",
     ten=("Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi", "Heating ice – specific heat, latent heat of fusion and vaporisation"),
-    mo_ta="Mô phỏng đun một lượng nước đá ở −20 °C bằng bếp điện cho tới khi hoá hơi hết: nhiệt kế, đồ thị nhiệt độ theo thời gian với hai đoạn nằm ngang khi nóng chảy và sôi; tính Q = mcΔt, Q = λm, Q = Lm (Vật lí 12, Bài 4, 5, 6 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 4: Nhiệt dung riêng; Bài 5: Nhiệt nóng chảy riêng; Bài 6: Nhiệt hoá hơi riêng (Kết nối tri thức)", "Physics 12 – Lessons 4, 5 and 6: Specific heat capacity; specific latent heat of fusion; specific latent heat of vaporisation"),
+    mo_ta="Mô phỏng đun một lượng nước đá ở −20 °C bằng bếp điện cho tới khi hoá hơi hết: nhiệt kế, đồ thị nhiệt độ theo thời gian với hai đoạn nằm ngang khi nóng chảy và sôi; tính Q = mcΔt, Q = λm, Q = Lm (Vật lí 12, Bài 4, 5, 6). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 4: Nhiệt dung riêng; Bài 5: Nhiệt nóng chảy riêng; Bài 6: Nhiệt hoá hơi riêng", "Physics 12 – Lessons 4, 5 and 6: Specific heat capacity; specific latent heat of fusion; specific latent heat of vaporisation"),
     hinh=[dict(id="cv", w=640, h=300, aria="Cốc chứa nước đá và nước trên bếp điện, nhiệt kế bên cạnh, bọt và hơi khi sôi"),
           dict(id="dt", w=640, h=260, aria="Đồ thị nhiệt độ theo thời gian khi đun", tieu=("Nhiệt độ theo thời gian", "Temperature against time"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -837,8 +837,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-dien-truong", lop="11",
     ten=("Điện trường – đường sức điện", "Electric field – field lines"),
-    mo_ta="Mô phỏng điện trường của một hoặc hai điện tích điểm: vẽ đường sức điện, vectơ cường độ điện trường tại điểm M; đo E theo khoảng cách, kiểm chứng E = k|q|/r² và nguyên lí chồng chất điện trường (Vật lí 11, Bài 17 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 17: Khái niệm điện trường (Kết nối tri thức)", "Physics 11 – Lesson 17: The electric field"),
+    mo_ta="Mô phỏng điện trường của một hoặc hai điện tích điểm: vẽ đường sức điện, vectơ cường độ điện trường tại điểm M; đo E theo khoảng cách, kiểm chứng E = k|q|/r² và nguyên lí chồng chất điện trường (Vật lí 11, Bài 17). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 17: Khái niệm điện trường", "Physics 11 – Lesson 17: The electric field"),
     hinh=[dict(id="cv", w=640, h=320, aria="Một hoặc hai điện tích điểm với các đường sức điện, điểm M và vectơ cường độ điện trường tại M"),
           dict(id="dt", w=640, h=260, aria="Đồ thị cường độ điện trường do q1 theo khoảng cách r", tieu=("Cường độ điện trường theo khoảng cách", "Field strength against distance"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -869,8 +869,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-dao-dong-ki", lop="11",
     ten=("Đo tần số sóng âm bằng dao động kí", "Measuring sound frequency with an oscilloscope"),
-    mo_ta="Mô phỏng dao động kí điện tử hiển thị tín hiệu âm từ micro: chọn nguồn âm (âm thoa hoặc máy phát tần số), chỉnh núm TIME/DIV và VOLTS/DIV, đếm số ô trong một chu kì để tính chu kì và tần số; có nút hiện đáp án để tự kiểm tra (Vật lí 11, Bài 10 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 10: Thực hành đo tần số của sóng âm (Kết nối tri thức)", "Physics 11 – Lesson 10: Practical – measuring the frequency of a sound wave"),
+    mo_ta="Mô phỏng dao động kí điện tử hiển thị tín hiệu âm từ micro: chọn nguồn âm (âm thoa hoặc máy phát tần số), chỉnh núm TIME/DIV và VOLTS/DIV, đếm số ô trong một chu kì để tính chu kì và tần số; có nút hiện đáp án để tự kiểm tra (Vật lí 11, Bài 10). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 10: Thực hành đo tần số của sóng âm", "Physics 11 – Lesson 10: Practical – measuring the frequency of a sound wave"),
     hinh=[dict(id="cv", w=640, h=400, aria="Màn hình dao động kí có lưới 10 × 8 ô, đường tín hiệu hình sin, hai núm chỉnh TIME/DIV và VOLTS/DIV")],
     dieu_khien="\n".join([
         '''        <div class="dk-dong"><label for="nguon">''' + hai("Nguồn âm", "Sound source") + '''</label></div>
@@ -909,8 +909,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-cuong-do-dong-dien", lop="11",
     ten=("Cường độ dòng điện – tốc độ trôi của electron", "Electric current – electron drift speed"),
-    mo_ta="Mô phỏng các electron tự do trôi chậm trong dây dẫn đồng hoặc nhôm ngược chiều dòng điện: đổi cường độ dòng điện và tiết diện dây, tính tốc độ trôi v = I/(Sne), số electron qua tiết diện mỗi giây N = I/e; đồ thị v theo S (Vật lí 11, Bài 22 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 22: Cường độ dòng điện (Kết nối tri thức)", "Physics 11 – Lesson 22: Electric current"),
+    mo_ta="Mô phỏng các electron tự do trôi chậm trong dây dẫn đồng hoặc nhôm ngược chiều dòng điện: đổi cường độ dòng điện và tiết diện dây, tính tốc độ trôi v = I/(Sne), số electron qua tiết diện mỗi giây N = I/e; đồ thị v theo S (Vật lí 11, Bài 22). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 22: Cường độ dòng điện", "Physics 11 – Lesson 22: Electric current"),
     hinh=[dict(id="cv", w=640, h=300, aria="Đoạn dây dẫn có các electron trôi sang trái, tiết diện S tô màu, ampe kế ở đầu dây, mũi tên chiều dòng điện và chiều electron"),
           dict(id="dt", w=640, h=240, aria="Đồ thị tốc độ trôi v theo tiết diện S của dây đồng và dây nhôm", tieu=("Tốc độ trôi theo tiết diện dây", "Drift speed against cross-sectional area"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -942,8 +942,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-cong-suat-dien", lop="11",
     ten=("Năng lượng điện và công suất điện – ấm điện đun nước", "Electrical energy and power – heating water in a kettle"),
-    mo_ta="Mô phỏng ấm điện mắc vào nguồn qua công tơ điện: chỉnh hiệu điện thế, điện trở dây đốt và khối lượng nước, bật ấm để xem công tơ quay, điện năng tiêu thụ A = UIt, công suất P = UI = U²/R và nhiệt độ nước tăng; đồ thị nhiệt độ theo thời gian (Vật lí 11, Bài 25 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 25: Năng lượng và công suất điện (Kết nối tri thức)", "Physics 11 – Lesson 25: Electrical energy and power"),
+    mo_ta="Mô phỏng ấm điện mắc vào nguồn qua công tơ điện: chỉnh hiệu điện thế, điện trở dây đốt và khối lượng nước, bật ấm để xem công tơ quay, điện năng tiêu thụ A = UIt, công suất P = UI = U²/R và nhiệt độ nước tăng; đồ thị nhiệt độ theo thời gian (Vật lí 11, Bài 25). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 25: Năng lượng và công suất điện", "Physics 11 – Lesson 25: Electrical energy and power"),
     hinh=[dict(id="cv", w=640, h=300, aria="Ấm điện có dây đốt và nhiệt kế, nối với công tơ điện và nguồn điện, các số đo công suất và điện năng"),
           dict(id="dt", w=640, h=240, aria="Đồ thị nhiệt độ nước theo thời gian, đường dự đoán nét đứt", tieu=("Nhiệt độ nước theo thời gian", "Water temperature against time"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -972,8 +972,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-ap-suat-khi", lop="12",
     ten=("Áp suất khí theo mô hình động học phân tử", "Gas pressure from the kinetic model"),
-    mo_ta="Mô phỏng các phân tử khí chuyển động hỗn loạn trong xi lanh, va chạm vào pít-tông gây ra áp suất: chọn khí He, N₂, O₂, đổi nhiệt độ và thể tích, đọc áp kế, tính p = ⅔μW_đ, W_đ = 3kT/2 và tốc độ căn quân phương; đồ thị phân bố tốc độ phân tử (Vật lí 12, Bài 12 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 12: Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ (Kết nối tri thức)", "Physics 12 – Lesson 12: Gas pressure from the kinetic model; molecular kinetic energy and temperature"),
+    mo_ta="Mô phỏng các phân tử khí chuyển động hỗn loạn trong xi lanh, va chạm vào pít-tông gây ra áp suất: chọn khí He, N₂, O₂, đổi nhiệt độ và thể tích, đọc áp kế, tính p = ⅔μW_đ, W_đ = 3kT/2 và tốc độ căn quân phương; đồ thị phân bố tốc độ phân tử (Vật lí 12, Bài 12). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 12: Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ", "Physics 12 – Lesson 12: Gas pressure from the kinetic model; molecular kinetic energy and temperature"),
     hinh=[dict(id="cv", w=640, h=300, aria="Xi lanh chứa các phân tử khí chuyển động hỗn loạn, pít-tông bên phải nối với áp kế"),
           dict(id="dt", w=640, h=240, aria="Đồ thị phân bố tốc độ phân tử ở nhiệt độ đang chọn và ở 300 K", tieu=("Phân bố tốc độ phân tử", "Spread of molecular speeds"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1006,8 +1006,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-dien-the", lop="11",
     ten=("Thế năng điện – điện thế – hiệu điện thế", "Electric potential energy, potential and potential difference"),
-    mo_ta="Mô phỏng điện tích di chuyển giữa hai bản kim loại phẳng song song tích điện trái dấu theo ba đường đi khác nhau: tính điện thế V_M, V_N, hiệu điện thế U_MN, công A_MN = qU_MN và thấy công không phụ thuộc hình dạng đường đi; đồ thị điện thế theo vị trí (Vật lí 11, Bài 19, 20 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 19: Thế năng điện; Bài 20: Điện thế (Kết nối tri thức)", "Physics 11 – Lessons 19 and 20: Electric potential energy; electric potential"),
+    mo_ta="Mô phỏng điện tích di chuyển giữa hai bản kim loại phẳng song song tích điện trái dấu theo ba đường đi khác nhau: tính điện thế V_M, V_N, hiệu điện thế U_MN, công A_MN = qU_MN và thấy công không phụ thuộc hình dạng đường đi; đồ thị điện thế theo vị trí (Vật lí 11, Bài 19, 20). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 19: Thế năng điện; Bài 20: Điện thế", "Physics 11 – Lessons 19 and 20: Electric potential energy; electric potential"),
     hinh=[dict(id="cv", w=640, h=300, aria="Hai bản kim loại song song, đường sức điện trường đều, hai điểm M và N nối bằng đường đi nét đứt, điện tích chạy từ M đến N"),
           dict(id="dt", w=640, h=240, aria="Đồ thị điện thế V theo khoảng cách x tính từ bản dương, đánh dấu M và N", tieu=("Điện thế theo vị trí giữa hai bản", "Potential against position between the plates"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1043,8 +1043,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-nang-luong-lien-ket", lop="12",
     ten=("Độ hụt khối – năng lượng liên kết hạt nhân", "Mass defect and nuclear binding energy"),
-    mo_ta="Mô phỏng ghép các proton và nơtron rời nhau thành hạt nhân: cân so sánh tổng khối lượng các nuclôn với khối lượng hạt nhân để thấy độ hụt khối Δm, tính năng lượng liên kết W_lk = Δm·c² và năng lượng liên kết riêng của ²H, ⁴He, ⁷Li, ¹²C, ¹⁶O, ⁵⁶Fe, ²³⁵U, ²³⁸U; đồ thị W_lk/A theo số khối A (Vật lí 12, Bài 22 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 22: Phản ứng hạt nhân và năng lượng liên kết (Kết nối tri thức)", "Physics 12 – Lesson 22: Nuclear reactions and binding energy"),
+    mo_ta="Mô phỏng ghép các proton và nơtron rời nhau thành hạt nhân: cân so sánh tổng khối lượng các nuclôn với khối lượng hạt nhân để thấy độ hụt khối Δm, tính năng lượng liên kết W_lk = Δm·c² và năng lượng liên kết riêng của ²H, ⁴He, ⁷Li, ¹²C, ¹⁶O, ⁵⁶Fe, ²³⁵U, ²³⁸U; đồ thị W_lk/A theo số khối A (Vật lí 12, Bài 22). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 22: Phản ứng hạt nhân và năng lượng liên kết", "Physics 12 – Lesson 22: Nuclear reactions and binding energy"),
     hinh=[dict(id="cv", w=640, h=300, aria="Các proton và nơtron rời nhau ghép thành hạt nhân, bên dưới là cân so sánh tổng khối lượng nuclôn với khối lượng hạt nhân"),
           dict(id="dt", w=640, h=240, aria="Đồ thị năng lượng liên kết riêng theo số khối, đánh dấu hạt nhân đang chọn", tieu=("Năng lượng liên kết riêng theo số khối", "Binding energy per nucleon against mass number"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1080,8 +1080,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-chuyen-dong-brown", lop="12",
     ten=("Chuyển động Brown", "Brownian motion"),
-    mo_ta="Mô phỏng hạt nhỏ lơ lửng trong nước bị các phân tử nước va chạm hỗn loạn: quan sát quỹ đạo gấp khúc dưới kính hiển vi, đổi nhiệt độ và kích thước hạt, đo độ dời bình phương trung bình của 300 hạt và so với công thức Einstein ⟨r²⟩ = 4Dt (Vật lí 12, Bài 8 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 8: Mô hình động học phân tử chất khí (Kết nối tri thức)", "Physics 12 – Lesson 8: The kinetic molecular model of gases"),
+    mo_ta="Mô phỏng hạt nhỏ lơ lửng trong nước bị các phân tử nước va chạm hỗn loạn: quan sát quỹ đạo gấp khúc dưới kính hiển vi, đổi nhiệt độ và kích thước hạt, đo độ dời bình phương trung bình của 300 hạt và so với công thức Einstein ⟨r²⟩ = 4Dt (Vật lí 12, Bài 8). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 8: Mô hình động học phân tử chất khí", "Physics 12 – Lesson 8: The kinetic molecular model of gases"),
     hinh=[dict(id="cv", w=640, h=300, aria="Thị trường kính hiển vi với một hạt nhỏ và quỹ đạo gấp khúc của nó; bên phải là hình phóng to hạt bị các phân tử nước va chạm"),
           dict(id="dt", w=640, h=240, aria="Đồ thị độ dời bình phương trung bình theo thời gian: các điểm đo và đường lí thuyết 4Dt", tieu=("Độ dời bình phương trung bình theo thời gian", "Mean squared displacement against time"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1108,8 +1108,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-song-dien-tu", lop="12",
     ten=("Mô hình sóng điện từ", "Model of an electromagnetic wave"),
-    mo_ta="Mô phỏng sóng điện từ lan truyền: vectơ cường độ điện trường E và cảm ứng từ B vuông góc với nhau và với phương truyền, dao động cùng pha; chọn loại sóng trong thang sóng điện từ, đổi biên độ E₀, tính λ = c/f = cT, B₀ = E₀/c; đồ thị E và B theo vị trí (Vật lí 12, Bài 19 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 19: Điện từ trường. Mô hình sóng điện từ (Kết nối tri thức)", "Physics 12 – Lesson 19: The electromagnetic field; model of an electromagnetic wave"),
+    mo_ta="Mô phỏng sóng điện từ lan truyền: vectơ cường độ điện trường E và cảm ứng từ B vuông góc với nhau và với phương truyền, dao động cùng pha; chọn loại sóng trong thang sóng điện từ, đổi biên độ E₀, tính λ = c/f = cT, B₀ = E₀/c; đồ thị E và B theo vị trí (Vật lí 12, Bài 19). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 19: Điện từ trường. Mô hình sóng điện từ", "Physics 12 – Lesson 19: The electromagnetic field; model of an electromagnetic wave"),
     hinh=[dict(id="cv", w=640, h=300, aria="Hình phối cảnh sóng điện từ: các vectơ E màu đỏ theo phương thẳng đứng, các vectơ B màu xanh theo phương nằm ngang, cùng lan truyền theo trục Ox"),
           dict(id="dt", w=640, h=240, aria="Đồ thị E và cB theo vị trí x tại một thời điểm", tieu=("E và c·B theo vị trí tại một thời điểm", "E and c·B against position at one instant"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1146,8 +1146,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-dinh-luat-1", lop="12",
     ten=("Nội năng – định luật I của nhiệt động lực học", "Internal energy and the first law of thermodynamics"),
-    mo_ta="Mô phỏng 1 mol khí đơn nguyên tử trong xi lanh nhận hoặc truyền nhiệt Q (ngọn lửa hoặc nước đá) và nhận hoặc thực hiện công A (đẩy hoặc kéo pít-tông): tính độ biến thiên nội năng ΔU = A + Q theo quy ước dấu của SGK, nhiệt độ cuối của khí; đồ thị ΔU theo Q (Vật lí 12, Bài 2 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 2: Nội năng. Định luật I của nhiệt động lực học (Kết nối tri thức)", "Physics 12 – Lesson 2: Internal energy; the first law of thermodynamics"),
+    mo_ta="Mô phỏng 1 mol khí đơn nguyên tử trong xi lanh nhận hoặc truyền nhiệt Q (ngọn lửa hoặc nước đá) và nhận hoặc thực hiện công A (đẩy hoặc kéo pít-tông): tính độ biến thiên nội năng ΔU = A + Q theo quy ước dấu của SGK, nhiệt độ cuối của khí; đồ thị ΔU theo Q (Vật lí 12, Bài 2). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 2: Nội năng. Định luật I của nhiệt động lực học", "Physics 12 – Lesson 2: Internal energy; the first law of thermodynamics"),
     hinh=[dict(id="cv", w=640, h=300, aria="Xi lanh chứa khí, pít-tông bên phải có mũi tên công A, bên dưới là ngọn lửa hoặc nước đá với mũi tên nhiệt Q, bên cạnh là nhiệt kế"),
           dict(id="dt", w=640, h=240, aria="Đồ thị độ biến thiên nội năng ΔU theo nhiệt lượng Q với công A đang chọn", tieu=("Độ biến thiên nội năng theo nhiệt lượng", "Change in internal energy against heat"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1166,16 +1166,16 @@ DS.append(dict(
         cau_hoi=[("Người ta truyền cho khí trong xi lanh 600 J nhiệt, khí nở ra thực hiện công 200 J đẩy pít-tông. Tính độ biến thiên nội năng.", "600 J of heat is given to the gas in a cylinder and the gas expands, doing 200 J of work on the piston. Work out the change in internal energy."),
                  ("Trong quá trình nào ΔU = A? Trong quá trình nào ΔU = Q?", "In which process is ΔU = A? In which is ΔU = Q?"),
                  ("Vì sao xoa hai bàn tay vào nhau thì tay nóng lên? Đó là cách nào làm thay đổi nội năng?", "Why do your hands get warm when you rub them together? Which way of changing internal energy is that?")]),
-    chan=("Mô phỏng do Góc Lý - Tin tự viết. 1 mol khí lí tưởng đơn nguyên tử, nhiệt độ đầu 300 K: ΔU = A + Q (SGK Kết nối tri thức; hệ nhận thì dương), ΔU = (3/2)nRΔT, R = 8,31 J/(mol·K). Vị trí pít-tông chỉ minh hoạ chiều của công.",
-          "Simulation written for Góc Lý - Tin. 1 mol of monatomic ideal gas, starting at 300 K: ΔU = A + Q (Kết nối tri thức textbook; positive when the system receives energy), ΔU = (3/2)nRΔT, R = 8.31 J/(mol·K). The piston's position only shows the direction of the work."),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. 1 mol khí lí tưởng đơn nguyên tử, nhiệt độ đầu 300 K: ΔU = A + Q (quy ước SGK: hệ nhận thì dương), ΔU = (3/2)nRΔT, R = 8,31 J/(mol·K). Vị trí pít-tông chỉ minh hoạ chiều của công.",
+          "Simulation written for Góc Lý - Tin. 1 mol of monatomic ideal gas, starting at 300 K: ΔU = A + Q (textbook convention: positive when the system receives energy), ΔU = (3/2)nRΔT, R = 8.31 J/(mol·K). The piston's position only shows the direction of the work."),
     js=["vl12-dinh-luat-1.js?v=1"],
 ))
 
 DS.append(dict(
     tep="vl12-thang-nhiet-do", lop="12",
     ten=("Thang nhiệt độ Celsius, Kelvin, Fahrenheit", "The Celsius, Kelvin and Fahrenheit scales"),
-    mo_ta="Mô phỏng ba thang nhiệt độ đặt cạnh nhau: kéo nhiệt độ từ độ không tuyệt đối đến 400 °C, đọc giá trị trên thang Celsius, Kelvin, Fahrenheit, các mốc nhiệt độ quen thuộc và chuyển động nhiệt của phân tử; dùng T = t + 273,15 và t_F = 1,8t + 32; đồ thị T và t_F theo t (Vật lí 12, Bài 3 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 3: Nhiệt độ. Thang nhiệt độ – nhiệt kế (Kết nối tri thức)", "Physics 12 – Lesson 3: Temperature; temperature scales and thermometers"),
+    mo_ta="Mô phỏng ba thang nhiệt độ đặt cạnh nhau: kéo nhiệt độ từ độ không tuyệt đối đến 400 °C, đọc giá trị trên thang Celsius, Kelvin, Fahrenheit, các mốc nhiệt độ quen thuộc và chuyển động nhiệt của phân tử; dùng T = t + 273,15 và t_F = 1,8t + 32; đồ thị T và t_F theo t (Vật lí 12, Bài 3). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 3: Nhiệt độ. Thang nhiệt độ – nhiệt kế", "Physics 12 – Lesson 3: Temperature; temperature scales and thermometers"),
     hinh=[dict(id="cv", w=640, h=300, aria="Ba thang nhiệt độ Celsius, Kelvin, Fahrenheit đặt cạnh nhau với vạch chỉ nhiệt độ đang chọn, các mốc quen thuộc và một hộp phân tử chuyển động nhiệt"),
           dict(id="dt", w=640, h=240, aria="Đồ thị nhiệt độ Kelvin và Fahrenheit theo nhiệt độ Celsius", tieu=("T (K) và t_F (°F) theo t (°C)", "T (K) and t_F (°F) against t (°C)"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1212,8 +1212,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-may-bien-ap", lop="12",
     ten=("Máy biến áp", "The transformer"),
-    mo_ta="Mô phỏng máy biến áp lí tưởng: đổi điện áp cuộn sơ cấp, số vòng hai cuộn và điện trở tải; tính U₂ = U₁N₂/N₁, cường độ dòng điện hai cuộn và công suất; quan sát từ thông biến thiên trong lõi sắt, đèn sáng mạnh yếu; đồ thị điện áp tức thời u₁, u₂ (Vật lí 12, Bài 18 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 18: Ứng dụng hiện tượng cảm ứng điện từ (Kết nối tri thức)", "Physics 12 – Lesson 18: Applications of electromagnetic induction"),
+    mo_ta="Mô phỏng máy biến áp lí tưởng: đổi điện áp cuộn sơ cấp, số vòng hai cuộn và điện trở tải; tính U₂ = U₁N₂/N₁, cường độ dòng điện hai cuộn và công suất; quan sát từ thông biến thiên trong lõi sắt, đèn sáng mạnh yếu; đồ thị điện áp tức thời u₁, u₂ (Vật lí 12, Bài 18). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 18: Ứng dụng hiện tượng cảm ứng điện từ", "Physics 12 – Lesson 18: Applications of electromagnetic induction"),
     hinh=[dict(id="cv", w=640, h=300, aria="Lõi sắt hình khung với cuộn sơ cấp bên trái nối nguồn xoay chiều và cuộn thứ cấp bên phải nối bóng đèn, các vôn kế chỉ U₁, U₂"),
           dict(id="dt", w=640, h=240, aria="Đồ thị điện áp tức thời u₁ và u₂ theo thời gian trong hai chu kì", tieu=("Điện áp tức thời hai cuộn dây", "Instantaneous voltages of the two coils"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1242,8 +1242,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-cau-truc-chat", lop="12",
     ten=("Cấu trúc của chất – sự chuyển thể (3D)", "Structure of matter – changes of state (3D)"),
-    mo_ta="Mô phỏng 3D cấu trúc chất rắn, lỏng, khí theo mô hình động học phân tử: đun 100 g nước đá từ −20 °C bằng bếp có công suất chọn được, xem phân tử dao động quanh nút mạng, chuyển động hỗn loạn khi nóng chảy và bay tự do khi sôi; đo nhiệt độ bằng nhiệt kế độ chia 0,1 °C, đồng hồ 0,1 s; vẽ đồ thị nhiệt độ theo thời gian và tính nhiệt nóng chảy riêng, nhiệt hoá hơi riêng (Vật lí 12, Bài 1 – Kết nối tri thức). Kéo để xoay, có chế độ 2D cho máy yếu. Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 1: Cấu trúc của chất. Sự chuyển thể (Kết nối tri thức)", "Physics 12 – Lesson 1: Structure of matter. Changes of state"),
+    mo_ta="Mô phỏng 3D cấu trúc chất rắn, lỏng, khí theo mô hình động học phân tử: đun 100 g nước đá từ −20 °C bằng bếp có công suất chọn được, xem phân tử dao động quanh nút mạng, chuyển động hỗn loạn khi nóng chảy và bay tự do khi sôi; đo nhiệt độ bằng nhiệt kế độ chia 0,1 °C, đồng hồ 0,1 s; vẽ đồ thị nhiệt độ theo thời gian và tính nhiệt nóng chảy riêng, nhiệt hoá hơi riêng (Vật lí 12, Bài 1). Kéo để xoay, có chế độ 2D cho máy yếu. Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 1: Cấu trúc của chất. Sự chuyển thể", "Physics 12 – Lesson 1: Structure of matter. Changes of state"),
     hinh=[dict(id="cv", w=640, h=360, aria="Hộp 3D chứa 64 phân tử nước xếp thành mạng tinh thể, bên phải là nhiệt kế điện tử, đồng hồ bấm giây và nhiệt lượng đã cấp"),
           dict(id="dt", w=640, h=260, aria="Đồ thị nhiệt độ theo thời gian khi đun nước đá đến khi sôi", tieu=("Nhiệt độ theo thời gian khi đun", "Temperature against time while heating"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1278,8 +1278,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-phuong-trinh-trang-thai", lop="12",
     ten=("Phương trình trạng thái của khí lí tưởng", "The ideal gas equation of state"),
-    mo_ta="Mô phỏng một lượng khí trong xi lanh có pit-tông: đổi cùng lúc thể tích và nhiệt độ, đọc áp suất trên áp kế; ghi các trạng thái và kiểm chứng pV/T = hằng số trên đồ thị p–V với các đường đẳng nhiệt (Vật lí 12, Bài 11 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 11: Phương trình trạng thái của khí lí tưởng (Kết nối tri thức)", "Physics 12 – Lesson 11: The ideal gas equation of state"),
+    mo_ta="Mô phỏng một lượng khí trong xi lanh có pit-tông: đổi cùng lúc thể tích và nhiệt độ, đọc áp suất trên áp kế; ghi các trạng thái và kiểm chứng pV/T = hằng số trên đồ thị p–V với các đường đẳng nhiệt (Vật lí 12, Bài 11). Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 11: Phương trình trạng thái của khí lí tưởng", "Physics 12 – Lesson 11: The ideal gas equation of state"),
     hinh=[dict(id="cv", w=640, h=280, aria="Xi lanh nằm ngang chứa các phân tử khí chuyển động, pit-tông, áp kế và nhiệt kế"),
           dict(id="dt", w=640, h=260, aria="Đồ thị p theo V với các đường đẳng nhiệt và các trạng thái đã ghi", tieu=("Các trạng thái trên đồ thị p – V", "The states on a p – V graph"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1306,8 +1306,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-cau-truc-hat-nhan", lop="12",
     ten=("Cấu trúc hạt nhân (3D)", "Structure of the nucleus (3D)"),
-    mo_ta="Mô phỏng 3D hạt nhân của các đồng vị từ hiđrô đến urani: đếm proton, nơtron, đọc kí hiệu hạt nhân, điện tích, bán kính R = 1,2·A^(1/3) fm và khối lượng riêng hạt nhân; vẽ đồ thị R theo A^(1/3) (Vật lí 12, Bài 21 – Kết nối tri thức). Có chế độ xem 2D cho máy yếu. Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 21: Cấu trúc hạt nhân (Kết nối tri thức)", "Physics 12 – Lesson 21: Structure of the nucleus"),
+    mo_ta="Mô phỏng 3D hạt nhân của các đồng vị từ hiđrô đến urani: đếm proton, nơtron, đọc kí hiệu hạt nhân, điện tích, bán kính R = 1,2·A^(1/3) fm và khối lượng riêng hạt nhân; vẽ đồ thị R theo A^(1/3) (Vật lí 12, Bài 21). Có chế độ xem 2D cho máy yếu. Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 21: Cấu trúc hạt nhân", "Physics 12 – Lesson 21: Structure of the nucleus"),
     hinh=[dict(id="cv", w=640, h=360, aria="Hình 3D hạt nhân gồm các proton màu cam và nơtron màu xám, bên phải là kí hiệu hạt nhân và số liệu"),
           dict(id="dt", w=640, h=260, aria="Đồ thị bán kính hạt nhân R theo căn bậc ba của số khối", tieu=("Bán kính hạt nhân theo A^⅓", "Nuclear radius against A^⅓"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1349,8 +1349,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-toc-do-am", lop="11",
     ten=("Đo tốc độ truyền âm bằng ống cộng hưởng", "Measuring the speed of sound with a resonance tube"),
-    mo_ta="Mô phỏng thực hành đo tốc độ truyền âm: loa nối máy phát tần số đặt ở miệng ống, dịch pit-tông tìm hai vị trí nghe âm to nhất liền nhau, tính λ = 2(l₂ − l₁) và v = λf; có đồ thị mức âm theo vị trí pit-tông (Vật lí 11, Bài 15 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 15: Thực hành: Đo tốc độ truyền âm (Kết nối tri thức)", "Physics 11 – Lesson 15: Practical – measuring the speed of sound"),
+    mo_ta="Mô phỏng thực hành đo tốc độ truyền âm: loa nối máy phát tần số đặt ở miệng ống, dịch pit-tông tìm hai vị trí nghe âm to nhất liền nhau, tính λ = 2(l₂ − l₁) và v = λf; có đồ thị mức âm theo vị trí pit-tông (Vật lí 11, Bài 15). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 15: Thực hành: Đo tốc độ truyền âm", "Physics 11 – Lesson 15: Practical – measuring the speed of sound"),
     hinh=[dict(id="cv", w=640, h=300, aria="Ống cộng hưởng nằm ngang, loa ở miệng ống, pit-tông có thước chia milimét và thanh mức âm"),
           dict(id="dt", w=640, h=260, aria="Đồ thị mức âm theo vị trí pit-tông, các đỉnh là vị trí cộng hưởng", tieu=("Mức âm theo vị trí pit-tông", "Sound level against piston position"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1378,8 +1378,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-thang-song-dien-tu", lop="11",
     ten=("Sóng điện từ – thang sóng điện từ", "Electromagnetic waves – the electromagnetic spectrum"),
-    mo_ta="Mô phỏng sóng điện từ với vectơ E và B vuông góc; kéo bước sóng từ tia gamma tới sóng vô tuyến trên thang lôgarit, đọc tần số f = c/λ, tên miền theo Bảng 11.1 SGK; chọn nguồn thực tế như Wi-Fi, lò vi sóng, điều khiển ti vi, X quang (Vật lí 11, Bài 11 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 11: Sóng điện từ (Kết nối tri thức)", "Physics 11 – Lesson 11: Electromagnetic waves"),
+    mo_ta="Mô phỏng sóng điện từ với vectơ E và B vuông góc; kéo bước sóng từ tia gamma tới sóng vô tuyến trên thang lôgarit, đọc tần số f = c/λ, tên miền theo Bảng 11.1 SGK; chọn nguồn thực tế như Wi-Fi, lò vi sóng, điều khiển ti vi, X quang (Vật lí 11, Bài 11). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 11: Sóng điện từ", "Physics 11 – Lesson 11: Electromagnetic waves"),
     hinh=[dict(id="cv", w=640, h=340, aria="Sóng điện từ với điện trường E và từ trường B dao động vuông góc, bên dưới là thang sóng điện từ theo bước sóng", kq="kq-dt")],
     dieu_khien="\n".join([
         '''        <div class="dk-dong"><label for="vd">''' + hai("Nguồn bức xạ", "Source") + '''</label></div>
@@ -1409,16 +1409,16 @@ DS.append(dict(
         cau_hoi=[("Sóng Wi-Fi 2,4 GHz có bước sóng bao nhiêu? Thuộc miền nào?", "What is the wavelength of 2.4 GHz Wi-Fi? Which band is it in?"),
                  ("Một bức xạ có tần số 5·10¹⁴ Hz. Tính bước sóng và cho biết đó là loại bức xạ gì.", "A radiation has a frequency of 5×10¹⁴ Hz. Work out its wavelength and say what kind of radiation it is."),
                  ("Sóng điện từ và sóng âm khác nhau ở điểm nào khi truyền qua chân không?", "How do electromagnetic waves and sound waves differ when it comes to travelling through a vacuum?")]),
-    chan=("Mô phỏng do Góc Lý - Tin tự viết. c = 3·10⁸ m/s. Phạm vi các miền theo Bảng 11.1 SGK Vật lí 11 Kết nối tri thức (vô tuyến 1 m – 100 km; vi ba 1 mm – 1 m; hồng ngoại 0,76 µm – 1 mm; nhìn thấy 0,38 – 0,76 µm; tử ngoại 10 – 400 nm; tia X 30 pm – 3 nm); tia gamma lấy dưới khoảng 10 pm. Ranh giới các miền chỉ gần đúng, có chỗ chồng nhau. Màu của ánh sáng nhìn thấy là gần đúng.",
-          "Simulation written for Góc Lý - Tin. c = 3×10⁸ m/s. Band ranges follow Table 11.1 of the Kết nối tri thức Physics 11 textbook (radio 1 m – 100 km; microwaves 1 mm – 1 m; infrared 0.76 µm – 1 mm; visible 0.38 – 0.76 µm; ultraviolet 10 – 400 nm; X-rays 30 pm – 3 nm); gamma rays are taken as below about 10 pm. The band edges are approximate and some overlap. Visible colours are approximate."),
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. c = 3·10⁸ m/s. Phạm vi các miền theo Bảng 11.1 SGK Vật lí 11 (vô tuyến 1 m – 100 km; vi ba 1 mm – 1 m; hồng ngoại 0,76 µm – 1 mm; nhìn thấy 0,38 – 0,76 µm; tử ngoại 10 – 400 nm; tia X 30 pm – 3 nm); tia gamma lấy dưới khoảng 10 pm. Ranh giới các miền chỉ gần đúng, có chỗ chồng nhau. Màu của ánh sáng nhìn thấy là gần đúng.",
+          "Simulation written for Góc Lý - Tin. c = 3×10⁸ m/s. Band ranges follow Table 11.1 of the Physics 11 textbook (radio 1 m – 100 km; microwaves 1 mm – 1 m; infrared 0.76 µm – 1 mm; visible 0.38 – 0.76 µm; ultraviolet 10 – 400 nm; X-rays 30 pm – 3 nm); gamma rays are taken as below about 10 pm. The band edges are approximate and some overlap. Visible colours are approximate."),
     js=["vl11-thang-song-dien-tu.js?v=2"],
 ))
 
 DS.append(dict(
     tep="vl11-nang-luong-dao-dong", lop="11",
     ten=("Năng lượng trong dao động điều hoà", "Energy in simple harmonic motion"),
-    mo_ta="Mô phỏng con lắc lò xo nằm ngang không ma sát: cột động năng, thế năng, cơ năng; đường thế năng theo li độ; đồ thị Wđ, Wt theo thời gian với chu kì T/2; tạm dừng để đọc x, v, Wđ, Wt và kiểm tra Wđ + Wt = ½kA² (Vật lí 11, Bài 5 và Bài 7 – Kết nối tri thức). Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 5: Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà; Bài 7: Bài tập (Kết nối tri thức)", "Physics 11 – Lesson 5: Kinetic energy, potential energy and energy changes in SHM; Lesson 7: Problems"),
+    mo_ta="Mô phỏng con lắc lò xo nằm ngang không ma sát: cột động năng, thế năng, cơ năng; đường thế năng theo li độ; đồ thị Wđ, Wt theo thời gian với chu kì T/2; tạm dừng để đọc x, v, Wđ, Wt và kiểm tra Wđ + Wt = ½kA² (Vật lí 11, Bài 5 và Bài 7). Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 5: Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà; Bài 7: Bài tập", "Physics 11 – Lesson 5: Kinetic energy, potential energy and energy changes in SHM; Lesson 7: Problems"),
     hinh=[dict(id="cv", w=640, h=300, aria="Con lắc lò xo nằm ngang, đường thế năng theo li độ và ba cột động năng, thế năng, cơ năng"),
           dict(id="dt", w=640, h=240, aria="Đồ thị động năng, thế năng và cơ năng theo thời gian", tieu=("Năng lượng theo thời gian", "Energy against time"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1448,8 +1448,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-chuyen-dong-nem", lop="10",
     ten=("Chuyển động ném ngang và ném xiên (3D)", "Horizontal and oblique projectile motion (3D)"),
-    mo_ta="Mô phỏng 3D chuyển động ném: chọn góc ném, vận tốc đầu, độ cao; quan sát quỹ đạo parabol, vectơ vận tốc và hai thành phần; đo thời gian bay, tầm xa, độ cao cực đại; đồ thị tầm xa theo góc ném (Vật lí 10, Bài 12 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 12: Chuyển động ném (Kết nối tri thức)", "Physics 10 – Lesson 12: Projectile motion"),
+    mo_ta="Mô phỏng 3D chuyển động ném: chọn góc ném, vận tốc đầu, độ cao; quan sát quỹ đạo parabol, vectơ vận tốc và hai thành phần; đo thời gian bay, tầm xa, độ cao cực đại; đồ thị tầm xa theo góc ném (Vật lí 10, Bài 12). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 12: Chuyển động ném", "Physics 10 – Lesson 12: Projectile motion"),
     hinh=[dict(id="cv", w=640, h=380, aria="Hình 3D quả bóng được ném từ đỉnh tháp, quỹ đạo parabol trên mặt đất có thước chia mét"),
           dict(id="dt", w=640, h=260, aria="Đồ thị tầm xa theo góc ném, các lần đo là chấm đỏ", tieu=("Tầm xa theo góc ném", "Range against launch angle"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1481,8 +1481,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-ap-suat-chat-long", lop="10",
     ten=("Áp suất chất lỏng – lực đẩy Archimedes (3D)", "Liquid pressure and upthrust (3D)"),
-    mo_ta="Mô phỏng 3D bể kính chứa nước, dầu, nước biển hoặc thuỷ ngân: đầu dò đo áp suất p = pₐ + ρgh theo độ sâu; vật lập phương nhôm, sắt, đồng, gỗ treo vào lực kế nhúng dần vào chất lỏng để đo lực đẩy Archimedes F_A = ρgV, tính khối lượng riêng (Vật lí 10, Bài 34 – Kết nối tri thức; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 34: Khối lượng riêng. Áp suất chất lỏng (Kết nối tri thức); ôn HSG THCS: lực đẩy Archimedes", "Physics 10 – Lesson 34: Density and liquid pressure; lower-secondary review: upthrust"),
+    mo_ta="Mô phỏng 3D bể kính chứa nước, dầu, nước biển hoặc thuỷ ngân: đầu dò đo áp suất p = pₐ + ρgh theo độ sâu; vật lập phương nhôm, sắt, đồng, gỗ treo vào lực kế nhúng dần vào chất lỏng để đo lực đẩy Archimedes F_A = ρgV, tính khối lượng riêng (Vật lí 10, Bài 34; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 34: Khối lượng riêng. Áp suất chất lỏng; ôn HSG THCS: lực đẩy Archimedes", "Physics 10 – Lesson 34: Density and liquid pressure; lower-secondary review: upthrust"),
     hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D bể kính chứa chất lỏng, đầu dò áp suất nối đồng hồ, vật lập phương treo vào lực kế"),
           dict(id="dt", w=640, h=260, aria="Đồ thị áp suất theo độ sâu cho các chất lỏng, các lần đo là chấm xanh", tieu=("Áp suất theo độ sâu", "Pressure against depth"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1515,8 +1515,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-mach-dien", lop="11",
     ten=("Bàn lắp mạch điện một chiều (3D)", "DC circuit bench (3D)"),
-    mo_ta="Mô phỏng 3D bàn thí nghiệm mạch điện: nguồn có suất điện động và điện trở trong, khoá K, ampe kế, vôn kế, điện trở R₁ và dây dẫn R₂ = ρl/S mắc nối tiếp hoặc song song; chấm sáng chỉ chiều dòng điện; đo U, I, kiểm chứng định luật Ohm và điện trở của dây dẫn (Vật lí 11, Bài 22–23 – Kết nối tri thức; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 22: Cường độ dòng điện; Bài 23: Điện trở. Định luật Ohm (Kết nối tri thức); ôn HSG THCS: mạch nối tiếp, song song", "Physics 11 – Lessons 22–23: Current; resistance and Ohm's law; lower-secondary review: series and parallel circuits"),
+    mo_ta="Mô phỏng 3D bàn thí nghiệm mạch điện: nguồn có suất điện động và điện trở trong, khoá K, ampe kế, vôn kế, điện trở R₁ và dây dẫn R₂ = ρl/S mắc nối tiếp hoặc song song; chấm sáng chỉ chiều dòng điện; đo U, I, kiểm chứng định luật Ohm và điện trở của dây dẫn (Vật lí 11, Bài 22–23; ôn HSG THCS). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 22: Cường độ dòng điện; Bài 23: Điện trở. Định luật Ohm; ôn HSG THCS: mạch nối tiếp, song song", "Physics 11 – Lessons 22–23: Current; resistance and Ohm's law; lower-secondary review: series and parallel circuits"),
     hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D bảng gỗ có nguồn điện, khoá K, ampe kế, điện trở R1, cuộn dây R2 và vôn kế nối bằng dây đỏ"),
           dict(id="dt", w=640, h=260, aria="Đồ thị hiệu điện thế theo cường độ dòng điện của R1 và R2, các lần đo là chấm", tieu=("Đặc tuyến U – I", "U–I characteristic"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1553,8 +1553,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl10-moment-luc", lop="10",
     ten=("Moment lực – quy tắc moment (3D)", "Moment of a force – principle of moments (3D)"),
-    mo_ta="Mô phỏng 3D thanh có lỗ treo quay quanh trục: treo quả nặng 50 g hai bên hoặc dùng lực kế, tìm điều kiện cân bằng M₁ = M₂, đo lực và cánh tay đòn; đồ thị F₂ theo d₂ (Vật lí 10, Bài 21 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
-    bai=("Vật lí 10 – Bài 21: Moment lực. Cân bằng của vật rắn (Kết nối tri thức)", "Physics 10 – Lesson 21: Moment of a force; equilibrium of a rigid body"),
+    mo_ta="Mô phỏng 3D thanh có lỗ treo quay quanh trục: treo quả nặng 50 g hai bên hoặc dùng lực kế, tìm điều kiện cân bằng M₁ = M₂, đo lực và cánh tay đòn; đồ thị F₂ theo d₂ (Vật lí 10, Bài 21). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 10 – Bài 21: Moment lực. Cân bằng của vật rắn", "Physics 10 – Lesson 21: Moment of a force; equilibrium of a rigid body"),
     hinh=[dict(id="cv", w=640, h=380, aria="Hình 3D thanh kim loại có lỗ treo quay quanh trục O trên giá đỡ, quả nặng treo hai bên"),
           dict(id="dt", w=640, h=240, aria="Đồ thị lực F2 cần để cân bằng theo cánh tay đòn d2", tieu=("Lực cần để cân bằng theo cánh tay đòn", "Force needed to balance against distance"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1585,8 +1585,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-con-lac-don", lop="11",
     ten=("Con lắc đơn – đo chu kì, tìm g (3D)", "Simple pendulum – timing the period, finding g (3D)"),
-    mo_ta="Mô phỏng 3D con lắc đơn giải đúng phương trình θ'' = −(g/l)sinθ: đổi chiều dài dây, biên độ góc, nơi làm thí nghiệm (Trái Đất, Mặt Trăng, Sao Hoả); đồng hồ tự đo thời gian 10 dao động; vẽ T² theo l để tìm g; thấy chu kì tăng nhẹ khi biên độ lớn (Vật lí 11, Bài 1–2 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
-    bai=("Vật lí 11 – Bài 1: Dao động điều hoà; Bài 2: Mô tả dao động điều hoà – con lắc đơn (Kết nối tri thức)", "Physics 11 – Lessons 1–2: Simple harmonic motion – the simple pendulum"),
+    mo_ta="Mô phỏng 3D con lắc đơn giải đúng phương trình θ'' = −(g/l)sinθ: đổi chiều dài dây, biên độ góc, nơi làm thí nghiệm (Trái Đất, Mặt Trăng, Sao Hoả); đồng hồ tự đo thời gian 10 dao động; vẽ T² theo l để tìm g; thấy chu kì tăng nhẹ khi biên độ lớn (Vật lí 11, Bài 1–2). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 11 – Bài 1: Dao động điều hoà; Bài 2: Mô tả dao động điều hoà – con lắc đơn", "Physics 11 – Lessons 1–2: Simple harmonic motion – the simple pendulum"),
     hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D con lắc đơn treo trên giá, thước đo góc và đồng hồ bấm giây điện tử"),
           dict(id="dt", w=640, h=260, aria="Đồ thị bình phương chu kì theo chiều dài dây, các lần đo là chấm đỏ", tieu=("T² theo chiều dài dây", "T² against string length"), kq="kq-dt")],
     dieu_khien="\n".join([
@@ -1618,8 +1618,8 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-cam-ung-dien-tu", lop="12",
     ten=("Từ trường nam châm – cảm ứng điện từ (3D)", "Magnetic field of a magnet – electromagnetic induction (3D)"),
-    mo_ta="Mô phỏng 3D thanh nam châm: đường sức từ, kim nam châm thử chỉ hướng từ trường; đẩy nam châm qua cuộn dây nối điện kế, đo suất điện động cảm ứng e = −NΔΦ/Δt, thấy e đổi chiều theo định luật Lenz và tỉ lệ với N, tốc độ, độ mạnh nam châm (Vật lí 12, Bài 14 và Bài 16 – Kết nối tri thức). Có nút xem 2D. Song ngữ Việt – Anh.",
-    bai=("Vật lí 12 – Bài 14: Từ trường; Bài 16: Từ thông. Hiện tượng cảm ứng điện từ (Kết nối tri thức)", "Physics 12 – Lesson 14: Magnetic fields; Lesson 16: Magnetic flux and electromagnetic induction"),
+    mo_ta="Mô phỏng 3D thanh nam châm: đường sức từ, kim nam châm thử chỉ hướng từ trường; đẩy nam châm qua cuộn dây nối điện kế, đo suất điện động cảm ứng e = −NΔΦ/Δt, thấy e đổi chiều theo định luật Lenz và tỉ lệ với N, tốc độ, độ mạnh nam châm (Vật lí 12, Bài 14 và Bài 16). Có nút xem 2D. Song ngữ Việt – Anh.",
+    bai=("Vật lí 12 – Bài 14: Từ trường; Bài 16: Từ thông. Hiện tượng cảm ứng điện từ", "Physics 12 – Lesson 14: Magnetic fields; Lesson 16: Magnetic flux and electromagnetic induction"),
     hinh=[dict(id="cv", w=640, h=400, aria="Hình 3D thanh nam châm hai cực đỏ xanh, các đường sức từ, cuộn dây đồng nối với điện kế"),
           dict(id="dt", w=640, h=260, aria="Đồ thị suất điện động cảm ứng theo thời gian khi nam châm đi qua cuộn dây", tieu=("Suất điện động cảm ứng theo thời gian", "Induced EMF against time"), kq="kq-dt")],
     dieu_khien="\n".join([

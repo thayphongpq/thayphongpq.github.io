@@ -1,8 +1,8 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 26. Cơ năng và định luật bảo toàn cơ năng
+/* Bài giảng song ngữ – Vật lí 10 – Bài 26. Cơ năng và định luật bảo toàn cơ năng
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 26 - Cơ năng và định luật bảo toàn cơ năng.pptx" (Google Drive, thư mục LÝ 10).
      CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT: tệp nặng khoảng 64 MB, công cụ đọc Drive trả về rỗng (đã thử hai lần) và
-     vượt giới hạn tải 10 MB → bài soạn theo SGK Vật lí 10 KNTT, Phụ lục I/III và trang bài học đã có.
+     vượt giới hạn tải 10 MB → bài soạn theo SGK Vật lí 10, Phụ lục I/III và trang bài học đã có.
    - Một số câu hỏi ôn tập lấy từ phần khởi động "Hộp quà may mắn" trong PowerPoint Bài 27 của thầy (ôn Bài 26):
      cơ năng vật 2 kg ở độ cao 5 m; vật rơi từ 10 m; nhảy sào. Đáp án câu "con lắc tại vị trí cân bằng" trong PowerPoint
      Bài 27 ghi C (cơ năng bằng không) – sai; ở đây dùng đáp án đúng: động năng cực đại.
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (bảng chuyển hoá năng lượng, bảng số liệu); thẻ Đúng/Sai; mẫu báo cáo nhóm trên Google Docs/Padlet.", en: "Worksheets (energy-change table, data table); TRUE/FALSE cards; a group report template in Google Docs or Padlet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Ôn Bài 25 (động năng, thế năng, công của trọng lực); mỗi nhóm một điện thoại có bảng tính; vật liệu dự án “Xe thế năng” (giao trước).", en: "Review Lesson 25 (KE, PE, work done by gravity); one phone with a spreadsheet per group; materials for the gravity-powered car project (given earlier)." }
       ]
     },
@@ -295,7 +295,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Năng lượng, công, công suất", en: "Chapter 4. Energy, work and power" },
       tieu: { vi: "Bài 26. Cơ năng và định luật bảo toàn cơ năng", en: "Lesson 26. Mechanical energy and the law of conservation of mechanical energy" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 25 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 25 (teaching plan)" } }
       ],
       giang: [

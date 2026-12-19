@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương I. Dao động – Bài 7. Bài tập về sự chuyển hoá năng lượng trong dao động điều hoà
+/* Bài giảng song ngữ – Vật lí 11 – Chương I. Dao động – Bài 7. Bài tập về sự chuyển hoá năng lượng trong dao động điều hoà
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 7. Bài tập về sự chuyển hóa năng lượng trong dao động điều hòa.pptx" (Drive 1wK246HtvN8q-FPsTV7HbLMyhAZzi_EpA,
+   - PowerPoint của thầy: "VL11 Bài 7. Bài tập về sự chuyển hóa năng lượng trong dao động điều hòa.pptx" (Drive 1wK246HtvN8q-FPsTV7HbLMyhAZzi_EpA,
      6,7 MB, đọc được chữ; công thức, hình và lời giải dạng ảnh bị mất khi đọc → dựng lại theo SGK, mọi đáp số tính lại). Thứ tự PPT: “Em đã biết – Em đã học”
      (sơ đồ chu kì, tần số, phương trình, vận tốc, gia tốc, động năng, thế năng, cơ năng của con lắc lò xo, con lắc đơn) → câu hỏi mở đầu SGK → I. Các ví dụ
      (Ví dụ 1 con lắc đơn – Hình 7.1, Ví dụ 2, Ví dụ 3, “Em nên biết: sơ đồ quan hệ động năng – thế năng theo li độ x”) → II. Bài tập luyện tập 1–4 SGK
      (có hướng dẫn giải) → “Trắc nghiệm kiến thức đã học” 7 câu → “Em nên biết” (quả lắc đồng hồ, dây cót) + bài tập về nhà (hệ hai lò xo và vật nặng).
-   - SGK Vật lí 11 KNTT, Bài 7 tr.27–30 (chữ OCR + đọc trang PDF 30–31 bằng Drive viewer để lấy số liệu Hình 7.2, 7.4, 7.5; PDF = trang sách + 1).
+   - SGK Vật lí 11, Bài 7 tr.27–30 (chữ OCR + đọc trang PDF 30–31 bằng Drive viewer để lấy số liệu Hình 7.2, 7.4, 7.5; PDF = trang sách + 1).
    - Phụ lục III Vật lí 11: Bài 7 – 2 tiết, tuần 7, 8, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác;
      năng lực số 1.3.NC1a (thao tác với tập dữ liệu số về động năng, thế năng từ đồ thị để tổ chức, tính toán các thông số dao động có hệ thống),
      3.2.NC1a (sửa đổi, tinh chỉnh, tích hợp dữ liệu thực nghiệm vào biểu đồ số minh hoạ sự chuyển hoá Wđ – Wt trong một chu kì),
@@ -54,7 +54,7 @@ window.BAI_GIANG = {
         { vi: "Một con lắc đơn (dây nhẹ, quả nặng) để minh hoạ Ví dụ 1; lời giải mẫu của chatbot in sẵn cho lớp không có mạng (slide 19); thẻ Đúng/Sai cho các đội.", en: "A simple pendulum (light string, bob) for Example 1; a printed sample chatbot solution for classes without Internet (slide 19); True/False cards for the teams." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay (chế độ rad).", en: "Physics 11 textbook, notebook, a calculator (radian mode)." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay (chế độ rad).", en: "Physics 11 textbook, notebook, a calculator (radian mode)." },
         { vi: "Ôn Bài 5: động năng, thế năng, cơ năng của vật dao động điều hoà, con lắc lò xo, con lắc đơn; Bài 6: tần số riêng, cộng hưởng.", en: "Review Lesson 5: kinetic, potential and mechanical energy in SHM, the spring–mass system and the simple pendulum; Lesson 6: natural frequency and resonance." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) nếu có.", en: "One phone or computer per group with a spreadsheet app if possible." }
       ]
@@ -284,7 +284,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 7. Bài tập về sự chuyển hoá năng lượng trong dao động điều hoà", en: "Lesson 7. Problems on energy changes in simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 7–8 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 7–8 (school teaching plan)" } }
       ],
       giang: [
@@ -294,7 +294,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Sit in six groups, please.", "Các em ngồi thành sáu nhóm."], ["Take out your calculators.", "Lấy máy tính cầm tay ra."]],
       tu: [["energy", "/ˈenədʒi/", "năng lượng"], ["energy change", "/ˈenədʒi tʃeɪndʒ/", "sự chuyển hoá năng lượng"], ["problem", "/ˈprɒbləm/", "bài tập, bài toán"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 7, 8, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác). Theo PowerPoint của thầy “VL11 KNTT Bài 7. Bài tập về sự chuyển hóa năng lượng trong dao động điều hòa”. Tiết 1: slide 1–12 (mở đầu, ôn công thức, Ví dụ 1–3 SGK, mô phỏng). Tiết 2: slide 13–25 (Bài tập 1–4 SGK, trắc nghiệm PPT, Worksheet 7, AI, đúng/sai, đồng hồ quả lắc, củng cố). Chuẩn bị con lắc đơn, phiếu bảng dữ liệu, thẻ Đúng/Sai."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 7, 8, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác). Theo PowerPoint của thầy “VL11 Bài 7. Bài tập về sự chuyển hóa năng lượng trong dao động điều hòa”. Tiết 1: slide 1–12 (mở đầu, ôn công thức, Ví dụ 1–3 SGK, mô phỏng). Tiết 2: slide 13–25 (Bài tập 1–4 SGK, trắc nghiệm PPT, Worksheet 7, AI, đúng/sai, đồng hồ quả lắc, củng cố). Chuẩn bị con lắc đơn, phiếu bảng dữ liệu, thẻ Đúng/Sai."
     },
 
     /* ===== 2. Mục tiêu ===== */

@@ -1,4 +1,4 @@
-/* Con lắc đơn – đo chu kì, tìm g (Vật lí 11, Bài 1–2 – Kết nối tri thức). Hình 3D trên canvas 2D (ba-chieu.js).
+/* Con lắc đơn – đo chu kì, tìm g (Vật lí 11, Bài 1–2). Hình 3D trên canvas 2D (ba-chieu.js).
    Phương trình chính xác θ'' = −(g/l)·sinθ giải bằng RK4; chu kì chính xác T = 4√(l/g)·K(sin(α₀/2)).
    Với α₀ nhỏ, T ≈ 2π√(l/g). Bỏ qua sức cản không khí, dây không dãn, khối lượng dây không đáng kể. */
 (function () {

@@ -1032,7 +1032,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1042,7 +1042,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô “Try it” chạy Python trên web và Worksheet 17. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “x is assigned the value …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, the “Try it” in-browser Python cells and Worksheet 17. Beginner classes: Level 1 – only the word list and the frame “x is assigned the value …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "variable",
@@ -1251,7 +1251,7 @@ window.BAI_GIANG = {
             "dap": "Example: class is a keyword in Python. Keywords have special meanings, so we cannot use them as variable names."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 17 (Biến và lệnh gán)."
+        "nguon": "SGK Tin học 10, Bài 17 (Biến và lệnh gán)."
       },
       "danhGia": {
         "vatLi": [

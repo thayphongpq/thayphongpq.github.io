@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 17. Trọng lực và lực căng
+/* Bài giảng song ngữ – Vật lí 10 – Bài 17. Trọng lực và lực căng
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 17 Trọng lực và lực căng.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      đề bài lấy theo chữ trong PowerPoint (trò “Cướp vàng”, phiếu học tập 1–8, bóng đèn 500 g, con khỉ Hình 17.7),
      mọi đáp số đã tính lại.
    - Phụ lục I và Phụ lục III: 2 tiết, tuần 15; năng lực số 1.1.NC1b, 3.2.NC1a, 5.2.NC1b; mục tiêu tích hợp AI
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Nếu có: cảm biến lực số nối máy tính/điện thoại; điện thoại cài ứng dụng đo gia tốc (ví dụ phyphox).", en: "If available: a digital force sensor linked to a computer or phone; a phone with an acceleration app (for example phyphox)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước kẻ, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, thước kẻ, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, calculator." },
         { vi: "Ôn ba định luật Newton (Bài 13–16); mỗi nhóm một điện thoại để chụp ảnh tấm bìa và tìm thông tin về g (làm ở nhà nếu lớp không có mạng).", en: "Review Newton's three laws (Lessons 13–16); one phone per group to photograph the card and search for g (at home if there is no Internet in class)." }
       ]
     },
@@ -110,7 +110,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A large decorative lantern is suspended above a public square by two steel cables. One cable has a tension of 410 N and makes an angle of 60° with the horizontal. The other cable has a tension of 208 N and makes an angle of 10° with the horizontal. The lantern is stationary. Calculate the mass of the lantern. (Take g = 9.8 m/s².)", dap: "Horizontal check: 410 × cos 60° = 205 N and 208 × cos 10° ≈ 205 N, so the horizontal components balance. Vertical: the upward components balance the weight: P = 410 × sin 60° + 208 × sin 10° ≈ 355.1 + 36.1 = 391.2 N. m = P/g = 391.2/9.8 ≈ 40 kg." },
           { loai: "giaiThich", de: "Engineers are designing the cable for a cable car (gondola). Explain why they need to know the weight of the fully loaded gondola and the maximum safe tension of the cable.", dap: "The cable must hold the gondola: at rest the tension equals the weight of the fully loaded gondola, and it becomes even greater when the gondola speeds up, slows down or is pushed by wind. If the tension is greater than the maximum safe tension, the cable may break. So engineers compare the largest expected tension with the maximum safe tension and choose a cable with a safety margin." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet Lesson 12, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); dùng kí hiệu P cho trọng lực theo SGK KNTT (tài liệu dùng W ở ví dụ mẫu); đã chỉnh câu chiếc đèn lồng: lực căng dây thứ hai 210 N → 208 N để thành phần nằm ngang của hai dây cân bằng (210 · cos 10° ≈ 206,8 N ≠ 205 N), đáp số vẫn ≈ 40 kg; thêm câu trắc nghiệm, nối cột và điền khuyết."
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 12, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); dùng kí hiệu P cho trọng lực theo SGK (tài liệu dùng W ở ví dụ mẫu); đã chỉnh câu chiếc đèn lồng: lực căng dây thứ hai 210 N → 208 N để thành phần nằm ngang của hai dây cân bằng (210 · cos 10° ≈ 206,8 N ≠ 205 N), đáp số vẫn ≈ 40 kg; thêm câu trắc nghiệm, nối cột và điền khuyết."
       },
       docCongThuc: [
         ["P⃗ = m·g⃗", "vector P equals m times vector g", "The gravitational force equals the mass times the free-fall acceleration; both point vertically downwards."],
@@ -329,7 +329,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 17. Trọng lực và lực căng", en: "Lesson 17. Weight and tension" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 15 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 15 (teaching plan)" } }
       ],
       giang: [

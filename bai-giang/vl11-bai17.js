@@ -1,9 +1,9 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương III. Điện trường – Bài 17. Khái niệm điện trường
+/* Bài giảng song ngữ – Vật lí 11 – Chương III. Điện trường – Bài 17. Khái niệm điện trường
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 17. Khái niệm điện trường.pptx" (Drive id 1yANDRYrKO04PE6P428laO4sxz1AfnSP7, 90 MB):
+   - PowerPoint của thầy: "VL11 Bài 17. Khái niệm điện trường.pptx" (Drive id 1yANDRYrKO04PE6P428laO4sxz1AfnSP7, 90 MB):
      công cụ Drive đọc ra RỖNG (tệp quá lớn) → CHƯA đối chiếu được PowerPoint. Bài giảng soạn theo SGK + Phụ lục III + tài liệu
      tập huấn + trang tóm tắt; mạch bài theo đúng các mục SGK. Thầy mở PPT so lại thứ tự hoạt động, câu hỏi, ví dụ riêng của thầy.
-   - SGK Vật lí 11 KNTT tr.65–70 (chữ OCR của tệp PDF trên Drive): câu hỏi mở đầu (hai quả cầu tích điện treo bằng dây mảnh),
+   - SGK Vật lí 11 tr.65–70 (chữ OCR của tệp PDF trên Drive): câu hỏi mở đầu (hai quả cầu tích điện treo bằng dây mảnh),
      I. Khái niệm điện trường (Hình 17.1, 17.2, câu hỏi 1–2), II. Cường độ điện trường (điện tích thử, Hình 17.3, (17.1)–(17.3),
      câu hỏi chứng tỏ phương/chiều/độ lớn của E⃗, câu hỏi vẽ vectơ với Q = 6·10⁻¹⁴ C, câu hỏi Q = 6·10⁻¹³ C ở 1, 2, 3 cm),
      Em có biết (sét, tr.67), Hình 17.4 (nguyên lí chồng chất), câu hỏi 1 (Q₁ = 6·10⁻⁸ C, Q₂ = −2·10⁻⁸ C, AB = 3 cm), câu hỏi 2 (tam giác
@@ -56,7 +56,7 @@ window.BAI_GIANG = {
         { vi: "Nếu có: khay dầu, mạt cưa (hoặc bột semolina), hai điện cực và máy phát tĩnh điện để tạo điện phổ; phiếu từ vựng, Worksheet 17, phiếu “Ảnh AI vẽ đường sức điện”.", en: "If possible: a tray of oil, sawdust (or semolina), two electrodes and an electrostatic generator to show field patterns; the vocabulary list, Worksheet 17 and the “AI field-line pictures” sheet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ, bút màu.", en: "Physics 11 textbook, notebook, calculator, ruler, coloured pens." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ, bút màu.", en: "Physics 11 textbook, notebook, calculator, ruler, coloured pens." },
         { vi: "Ôn định luật Coulomb (Bài 16), từ trường của nam châm (KHTN 9), quy tắc tổng hợp vectơ; đọc trước SGK tr.65–70.", en: "Review Coulomb's law (Lesson 16), the magnetic field of a magnet (Science 9) and vector addition; read pages 65–70." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để chạy mô phỏng, chụp và lưu ảnh điện phổ, làm infographic.", en: "One phone or computer per group (if possible) to run the simulation, save field-pattern pictures and make an infographic." }
       ]
@@ -314,7 +314,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 17. Khái niệm điện trường", en: "Lesson 17. The electric field" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 20–21 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 20–21 (school teaching plan)" } }
       ],
       giang: [

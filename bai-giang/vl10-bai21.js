@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 21. Moment lực. Cân bằng của vật rắn
+/* Bài giảng song ngữ – Vật lí 10 – Bài 21. Moment lực. Cân bằng của vật rắn
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 21 Momen luc - Can bang cua vat ran.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      tiến trình theo PowerPoint: mở đầu Archimedes, I. Moment lực (phiếu học tập: búa nhổ đinh, thước OA),
      II. Quy tắc moment lực (thí nghiệm đĩa moment, bập bênh), III. Ngẫu lực (phiếu học tập số 4),
      IV. Điều kiện cân bằng tổng quát (phiếu học tập số 5), trò “Fishing game” 10 câu. Mọi đáp số đã tính lại.
@@ -21,7 +21,7 @@
    - Năm sinh – mất của Archimedes (khoảng 287 – 212 TCN) theo PowerPoint (thường ghi là “khoảng”).
    - Ví dụ xà ngang (slide 17) và ví dụ vô lăng (slide 15) là ví dụ bổ sung theo Phụ lục I, số liệu tự đặt, đã tính lại.
    - Slide cuối PowerPoint có thông tin liên hệ của người soạn khác – không đưa vào bài.
-   Rà soát 13/12/2026: đối chiếu SGK KNTT (Hình 21.2: 2 N·m và ≈ 0,94 N·m) và tính lại toàn bộ – đúng; vẽ lại theo tỉ lệ độ dài vectơ ở hình đĩa moment, thước OA, thanh tựa tường, xà ngang; hình cờ lê chép về vl10-bai21/co-le.svg (cắt khoảng trống, thêm nhãn Anh); thêm slide 11 thí nghiệm (PhET Balancing Act + video YouTube R8A-R-fm7iY), đánh số lại tham chiếu slide; thêm lenh slide 3, 21; thêm khbd 8 hoạt động.
+   Rà soát 13/12/2026: đối chiếu SGK (Hình 21.2: 2 N·m và ≈ 0,94 N·m) và tính lại toàn bộ – đúng; vẽ lại theo tỉ lệ độ dài vectơ ở hình đĩa moment, thước OA, thanh tựa tường, xà ngang; hình cờ lê chép về vl10-bai21/co-le.svg (cắt khoảng trống, thêm nhãn Anh); thêm slide 11 thí nghiệm (PhET Balancing Act + video YouTube R8A-R-fm7iY), đánh số lại tham chiếu slide; thêm lenh slide 3, 21; thêm khbd 8 hoạt động.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
   ma: "vl10-bai21",
@@ -37,7 +37,7 @@ window.BAI_GIANG = {
         { vi: "Thẻ Đúng/Sai cho học sinh; cờ lê, tua vít hoặc ảnh vô lăng để minh hoạ.", en: "True/False cards; a spanner, a screwdriver or a photo of a steering wheel for demonstration." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước, bút chì, máy tính cầm tay (chế độ độ – D).", en: "Physics 10 textbook, notebook, ruler, pencil, calculator (in degree mode)." },
+        { vi: "SGK Vật lí 10, vở ghi, thước, bút chì, máy tính cầm tay (chế độ độ – D).", en: "Physics 10 textbook, notebook, ruler, pencil, calculator (in degree mode)." },
         { vi: "Ôn tổng hợp lực, cân bằng lực, trọng lực (Bài 13, 17); mỗi nhóm một điện thoại hoặc máy tính có Google Docs/Padlet (nếu được phép).", en: "Review adding forces, balanced forces and weight (Lessons 13 and 17); one phone or computer with Google Docs/Padlet per group (if allowed)." }
       ]
     },
@@ -282,7 +282,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 21. Moment lực. Cân bằng của vật rắn", en: "Lesson 21. Moment of a force. Equilibrium of a rigid body" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 20 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 20 (teaching plan)" } }
       ],
       giang: [

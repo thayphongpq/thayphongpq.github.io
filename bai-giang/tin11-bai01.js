@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 1. Hệ điều hành · 2 tiết (90 phút) · tuần 1 theo kế hoạch giáo dục (PPCT_TinHoc_10_11_12.xlsx)
-   Nguồn: SGK Tin học 11 KNTT tr.5–9 (qua trang tóm tắt tin-hoc/tin11-bai01.html); yêu cầu cần đạt, năng lực số
+   Nguồn: SGK Tin học 11 tr.5–9 (qua trang tóm tắt tin-hoc/tin11-bai01.html); yêu cầu cần đạt, năng lực số
    1.1.NC1a, 1.1.NC1b và AI 11.C3.2 theo PPCT của tổ. Chưa đối chiếu với tệp PowerPoint Bài 1 (không tìm thấy trên Drive).
    Theo yêu cầu của thầy cho Tin 11: không dùng video, thay bằng hình và câu lệnh; chữ tiếng Anh nổi hơn chữ tiếng Việt.
    Thầy kiểm tra giúp: mốc phiên bản Windows (SGK), câu về Windows 10 ngừng hỗ trợ ngày 14/10/2025 (bổ sung ngoài SGK).
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 1 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “An operating system manages the hardware”. Lớp khá: Mức 3 – nhóm trình bày 1 phút bằng tiếng Anh về một tính năng AI của hệ điều hành. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 1 in English. New classes: Level 1 – only the word list and the frame “An operating system manages the hardware”. Stronger classes: Level 3 – groups give a one-minute English talk about one AI feature of an operating system. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 1 (tài liệu tập huấn dạy học bằng tiếng Anh của Bộ chưa có bảng từ riêng cho bài này); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 1 (tài liệu tập huấn dạy học bằng tiếng Anh của Bộ chưa có bảng từ riêng cho bài này); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "operating system (OS)", am: "/ˈɒpəreɪtɪŋ ˈsɪstəm/", nghia: "hệ điều hành", cau: "An operating system manages the hardware and provides services for application software." },
         { tu: "graphical user interface (GUI)", am: "/ˈɡræfɪkl ˈjuːzə(r) ˈɪntəfeɪs/", nghia: "giao diện đồ hoạ", cau: "A graphical user interface uses windows, icons and a mouse instead of typed commands." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "dien", de: "Fill in the blanks: Applications do not control the hardware directly. They request ______ from the operating system, and the OS controls the ______.", dap: "services; hardware." },
           { loai: "giaiThich", de: "Name one AI feature of the operating system on your phone and explain in one or two English sentences what it does.", dap: "Example: The virtual assistant understands my voice and sets an alarm. / Adaptive battery learns which apps I use and saves energy." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 1, tr.5–9."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 1, tr.5–9."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 1. Hệ điều hành", en: "Lesson 1. Operating systems" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 1 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 1 (school teaching plan)" } }
       ],
       giang: [

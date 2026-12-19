@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 18. Lực ma sát
+/* Bài giảng song ngữ – Vật lí 10 – Bài 18. Lực ma sát
    Nguồn:
    - PowerPoint của thầy trong thư mục "LÝ 10": "Bai 18 Ma sat.pptx" (62 MB) – CHƯA ĐỐI CHIẾU ĐƯỢC: công cụ đọc
      trả về rỗng, tệp quá 10 MB nên không tải được.
      Thay vào đó đã đọc phần chữ của "Bai 18 - Luc ma sat.pptx" (một bộ PowerPoint khác trên Drive của thầy, cùng thư mục
      với "Bai 17 - Trọng luc va luc cang.pptx", "Bai 19 - Lực cản và lực nâng.pptx"): khởi động cái tủ, ma sát nghỉ,
      thí nghiệm 1–2 (Bảng 18.1, 18.2), bảng hệ số ma sát, ví dụ xe đạp 86 kg, bài cái tủ 300 N, ma sát trong đời sống,
-     ma sát lăn. Tiến trình bám theo bộ này và SGK Vật lí 10 KNTT. Công thức, hình bị mất → dựng lại; mọi đáp số đã tính lại.
+     ma sát lăn. Tiến trình bám theo bộ này và SGK Vật lí 10. Công thức, hình bị mất → dựng lại; mọi đáp số đã tính lại.
    - Phụ lục I và Phụ lục III: 2 tiết, tuần 16; năng lực số 1.1.NC1a, 1.3.NC1a, 3.1.NC1b; mục tiêu tích hợp AI
      (AI tối ưu vật liệu, điều khiển lực phanh trong giao thông tự hành); khung 3439 NLc, NLa.
    - Trang bài học bai/vl10-b18-luc-ma-sat.json (tên tiếng Anh, thuật ngữ, ví dụ kéo xiên).
@@ -45,7 +45,7 @@ window.BAI_GIANG = {
         { vi: "Máy tính hoặc điện thoại có bảng tính (Excel, Google Sheets) để xử lí số liệu Thí nghiệm 2.", en: "A computer or phone with a spreadsheet (Excel, Google Sheets) for the Experiment 2 data." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước kẻ, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, thước kẻ, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, calculator." },
         { vi: "Ôn định luật 1, 2, 3 Newton, trọng lực và lực căng (Bài 14–17); mỗi nhóm một điện thoại để tìm thông tin và làm infographic (làm ở nhà nếu lớp không có mạng).", en: "Review Newton's laws, weight and tension (Lessons 14–17); one phone per group to search and make the infographic (at home if there is no Internet in class)." }
       ]
     },
@@ -112,7 +112,7 @@ window.BAI_GIANG = {
           { loai: "giaiThich", de: "Car tyres have tread patterns with grooves rather than being completely smooth. Explain why tyre tread is especially important for safe braking on wet roads.", dap: "On a wet road, a layer of water between the tyre and the road acts like a lubricant and reduces friction. The grooves push the water away, so the rubber stays in contact with the road and the coefficient of friction stays high. More friction gives a larger deceleration and a shorter braking distance, and the car is less likely to skid." },
           { loai: "giaiThich", de: "An airport is designing a baggage conveyor belt. Explain why the friction between the conveyor belt and the suitcases should be neither too low nor too high.", dap: "Too low: static friction cannot hold the suitcases, so they slide on the belt, especially when it starts, stops or goes up a slope. Too high: suitcases are hard to move off the belt or to push onto another belt, and the belt and the bags wear out faster. A moderate friction moves the bags with the belt but still lets them be removed easily." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet Lesson 13, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã kiểm tra lại mọi đáp số (a = −4,0 m/s², 320 N, μ ≈ 0,41; μ ≈ 0,20; 420 N) – không phải chỉnh số liệu; thêm câu nối cột và điền khuyết. Ở SGK KNTT, N trong F_mst = μN là độ lớn áp lực, bằng độ lớn lực pháp tuyến (normal force)."
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 13, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã kiểm tra lại mọi đáp số (a = −4,0 m/s², 320 N, μ ≈ 0,41; μ ≈ 0,20; 420 N) – không phải chỉnh số liệu; thêm câu nối cột và điền khuyết. Ở SGK, N trong F_mst = μN là độ lớn áp lực, bằng độ lớn lực pháp tuyến (normal force)."
       },
       docCongThuc: [
         ["F_mst = μN", "F equals mu N", "Sliding friction equals the coefficient of friction times the normal force."],
@@ -313,7 +313,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 18. Lực ma sát", en: "Lesson 18. Friction" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 16 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 16 (teaching plan)" } }
       ],
       giang: [
@@ -419,7 +419,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “ma sát nghỉ”?", "Từ nào có nghĩa là “ma sát nghỉ”?", "Static friction."], ["Does a rough surface or a smooth surface usually give more friction?", "Bề mặt nhám hay bề mặt nhẵn thường cho ma sát lớn hơn?", "A rough surface (bề mặt nhám)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["friction", "/ˈfrɪkʃn/", "ma sát"], ["coefficient", "/ˌkəʊɪˈfɪʃnt/", "hệ số"], ["kinetic", "/kɪˈnetɪk/", "(thuộc) chuyển động"], ["lubricant", "/ˈluːbrɪkənt/", "chất bôi trơn"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (coefficient, lubricant, kinetic); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 23: friction, static friction, sliding friction, coefficient of friction, lubricant). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Lưu ý thuật ngữ: bảng từ của tài liệu dịch “normal force” là “lực pháp tuyến” (phản lực vuông góc của mặt tiếp xúc); SGK KNTT viết F_mst = μN với N là độ lớn áp lực – hai lực này bằng nhau về độ lớn (định luật III Newton) nên dùng chung kí hiệu N. Bài giảng dùng “sliding friction”, tài liệu ghi cả “kinetic friction” (cùng nghĩa). Từ khoá lấy đúng bảng từ vựng Lesson 13 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (coefficient, lubricant, kinetic); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 23: friction, static friction, sliding friction, coefficient of friction, lubricant). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Lưu ý thuật ngữ: bảng từ của tài liệu dịch “normal force” là “lực pháp tuyến” (phản lực vuông góc của mặt tiếp xúc); SGK viết F_mst = μN với N là độ lớn áp lực – hai lực này bằng nhau về độ lớn (định luật III Newton) nên dùng chung kí hiệu N. Bài giảng dùng “sliding friction”, tài liệu ghi cả “kinetic friction” (cùng nghĩa). Từ khoá lấy đúng bảng từ vựng Lesson 13 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */

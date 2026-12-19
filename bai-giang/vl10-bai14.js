@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 14. Định luật 1 Newton
+/* Bài giảng song ngữ – Vật lí 10 – Bài 14. Định luật 1 Newton
    Nguồn:
    - PowerPoint ghi trong danh sách: "Bài 14 Định luật I Newton.pptx" (Google Drive, ~83 MB) – CHƯA ĐỌC ĐƯỢC:
      công cụ đọc trả về rỗng và tệp vượt giới hạn tải 10 MB → chưa đối chiếu được với tệp này.
@@ -19,7 +19,7 @@
    - Slide AI (phanh khẩn cấp tự động): thời gian phản ứng 1 s / 0,2 s và gia tốc phanh 5 m/s² là SỐ LIỆU GIẢ ĐỊNH để minh hoạ.
    - Khởi động Voyager: chỉ giữ các ý chắc chắn (phóng năm 1977 từ Florida, Mỹ; đã bay ra khỏi vùng gió Mặt Trời).
    Rà soát 13/12/2026: 23 → 24 slide. Nội dung vật lí, đáp số đã soát lại (2 000 N, 500 N, 5 N, 40 m, 60 m, 44 m, 60 N): đúng;
-     định luật 1, định nghĩa quán tính khớp SGK KNTT. Sửa tiếng Anh: định nghĩa quán tính (slide 12), câu người trượt ván (slide 10).
+     định luật 1, định nghĩa quán tính khớp SGK. Sửa tiếng Anh: định nghĩa quán tính (slide 12), câu người trượt ván (slide 10).
      Hình: luc-can-bang.svg bỏ kí tự mũi tên vectơ ghép (hiện thành ô vuông); hình mới o-to-thang-deu.svg (slide 11, ví dụ 1).
      Thêm slide 8 thí nghiệm (them): PhET Forces and Motion: Basics (màn hình Friction) + video “Galileo Ramp and Inertia”
      (YouTube 0xheym1tmeM). Thêm khbd (8 hoạt động). Thầy xem lại: video chỉ kiểm tra được tiêu đề; PowerPoint 83 MB vẫn chưa đối chiếu.
@@ -39,7 +39,7 @@ window.BAI_GIANG = {
         { vi: "Cốc nhựa ít nước và tờ giấy (thí nghiệm kéo nhanh tờ giấy); Padlet hoặc Google Docs chung của lớp cho dự án nhóm.", en: "A plastic cup with a little water and a sheet of paper (the quick-pull demo); a shared class Padlet or Google Doc for the group project." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 13 (hợp lực, lực cân bằng).", en: "Physics 10 textbook, notebook, calculator; review Lesson 13 (resultant force, balanced forces)." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay; ôn Bài 13 (hợp lực, lực cân bằng).", en: "Physics 10 textbook, notebook, calculator; review Lesson 13 (resultant force, balanced forces)." },
         { vi: "Mỗi nhóm một điện thoại có mạng để tìm video, đăng Padlet và làm infographic (Canva/PowerPoint) ở nhà.", en: "One phone with Internet per group to find videos, post on Padlet and make an infographic (Canva/PowerPoint) at home." }
       ]
     },
@@ -282,7 +282,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 14. Định luật 1 Newton", en: "Lesson 14. Newton's first law" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 12, 13 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 12 and 13 (teaching plan)" } }
       ],
       giang: [

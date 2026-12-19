@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương I. Dao động – Bài 3. Vận tốc, gia tốc trong dao động điều hoà
+/* Bài giảng song ngữ – Vật lí 11 – Chương I. Dao động – Bài 3. Vận tốc, gia tốc trong dao động điều hoà
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 3. Vận tốc và gia tốc trong dao động điều hòa.pptx" (Drive, thư mục VL11, 1,4 MB) – ĐỌC ĐƯỢC CHỮ:
+   - PowerPoint của thầy: "VL11 Bài 3. Vận tốc và gia tốc trong dao động điều hòa.pptx" (Drive, thư mục VL11, 1,4 MB) – ĐỌC ĐƯỢC CHỮ:
      câu hỏi khởi động (dựa vào đồ thị x – t xác định v, a?); Phiếu học tập số 1–4 (phương trình vận tốc, liên hệ v – x; đồ thị v – t có số liệu
      hai dao động; phương trình gia tốc, liên hệ v – a; đồ thị a – t và so sánh đồ thị x, v, a); nhận xét về chiều vận tốc, v sớm pha π/2;
      ví dụ luyện tập x = 2cos(πt + π/6) cm (π² = 10); bài vận dụng ω = 10 rad/s, x = 3 cm, v = 40 cm/s. Công thức và hình trong PPT bị mất khi đọc
@@ -13,7 +13,7 @@
    - Tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT), Tập 2 – Lớp 11, "Lesson 3 – Velocity and acceleration in SHM": bảng 9 từ khoá
      (dùng đúng ở slide 4 và khbd.clil.tuVung), Summary, Worksheet 3. Công thức trong Worksheet 3 bị mất khi đọc: giữ câu 2 (con lắc 0,80 s, A = 15 cm –
      đã tính lại), câu 4 (mất số) được thay bằng số liệu tự chọn; câu 5 (Hình 3.1 của tài liệu) không dùng.
-   - SGK Vật lí 11 KNTT, Bài 3 (tr.13–16, chữ OCR): độ dốc đồ thị, Hình 3.1–3.3, phương trình (3.1)–(3.4), hoạt động dùng thước kẻ 20 cm,
+   - SGK Vật lí 11, Bài 3 (tr.13–16, chữ OCR): độ dốc đồ thị, Hình 3.1–3.3, phương trình (3.1)–(3.4), hoạt động dùng thước kẻ 20 cm,
      câu hỏi so sánh pha, các khoảng 0 – T/4…, câu hỏi x = 5cos4πt, hai bài cuối bài (tốc độ 20 cm/s – 10 cm/s – 40√3 cm/s²; Hình 3.4), Em đã học, Em có thể.
    - Trang tóm tắt bai/vl11-b03-van-toc-gia-toc.json (tên tiếng Anh, thuật ngữ, ví dụ). Hình: tự vẽ mới trong vl11-bai03/ (7 tệp SVG).
    ĐÃ BỎ / ĐÃ SỬA / THẦY CẦN XEM LẠI
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (cột t, x, v ≈ Δx/Δt, a ≈ Δv/Δt) cho hoạt động năng lực số; bản in bảng số liệu nếu lớp không có máy tính.", en: "A sample spreadsheet (columns t, x, v ≈ Δx/Δt, a ≈ Δv/Δt) for the digital task; a printed data table if the class has no computers." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ 20 cm.", en: "Physics 11 textbook, notebook, calculator, a 20 cm ruler." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ 20 cm.", en: "Physics 11 textbook, notebook, calculator, a 20 cm ruler." },
         { vi: "Ôn Bài 1, 2 (li độ, biên độ, chu kì, tần số góc, pha); ôn vận tốc, gia tốc ở lớp 10 (độ dốc đồ thị).", en: "Review Lessons 1 and 2 (displacement, amplitude, period, angular frequency, phase) and velocity and acceleration from Grade 10 (gradient of a graph)." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) nếu có.", en: "One phone or computer with a spreadsheet app per group, if possible." }
       ]
@@ -294,7 +294,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 3. Vận tốc, gia tốc trong dao động điều hoà", en: "Lesson 3. Velocity and acceleration in simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 3 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 3 (school teaching plan)" } }
       ],
       giang: [

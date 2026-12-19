@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương III. Từ trường – Bài 17. Máy phát điện xoay chiều
+/* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 17. Máy phát điện xoay chiều
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 3 tiết, tuần 22–23; yêu cầu cần đạt,
      năng lực số 3.1.NC1a, 5.2.NC1b, 1.3.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
@@ -10,7 +10,7 @@
      PHT 2–4; hai cách cấu tạo máy phát (cách 2: rôto là nam châm điện nuôi bằng dòng một chiều); nhóm chẵn/lẻ (kĩ thuật khăn trải bàn);
      các tác dụng của dòng điện xoay chiều; 5 câu hỏi tính toán; phần mở rộng.
    - Trang bài học bai/vl12-b17-may-phat-dien-xoay-chieu.json (tên tiếng Anh, thuật ngữ); hình dùng lại: ../bai/hinh/vl12-b17-suat-dien-dong.svg.
-   Công cụ đọc PowerPoint chỉ trả chữ (mất công thức, hình): công thức dựng lại theo SGK KNTT; Hình 17.2 vẽ lại thành sơ đồ khung dây quay,
+   Công cụ đọc PowerPoint chỉ trả chữ (mất công thức, hình): công thức dựng lại theo SGK; Hình 17.2 vẽ lại thành sơ đồ khung dây quay,
    Hình 17.3 vẽ lại theo đúng số liệu lời giải của KGV (T = 0,02 s, I₀ = 4 A, t = 0 thì i = 0 và đang tăng) – thư mục vl12-bai17/.
    ĐÃ BỎ / ĐÃ SỬA / CẦN XEM LẠI (thầy xem lại):
    - KGV câu 5 (động cơ có hệ số công suất 0,88, hiệu suất ≥ 50%) vượt yêu cầu cần đạt Bài 17 → bỏ.
@@ -26,7 +26,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (0,02), tiếng Anh dùng dấu chấm (0.02). Liên kết ngoài chỉ có ở khối thiNghiem (slide 10).
-   Rà soát 13/12/2026: đối chiếu số trang/câu hỏi với SGK KNTT (lời giải SGK trên loigiaihay.com, vietjack.com): Câu hỏi mở đầu và
+   Rà soát 13/12/2026: đối chiếu số trang/câu hỏi với SGK (lời giải SGK trên loigiaihay.com, vietjack.com): Câu hỏi mở đầu và
    Câu hỏi 1–2 tr72 (Hình 17.2: e cực đại ở vị trí 1, 5), Hoạt động tr73, Hoạt động tr74 (Hình 17.3: T = 0,02 s, I₀ = 4 A, φ = −π/2 – khớp),
    Hoạt động tr75, Hoạt động 1 tr76, Hoạt động 2 tr77 → sửa ghi nguồn ở slide 8 (“Hoạt động” → Câu hỏi 1–2), 9, 16, 17, 18 (an toàn điện
    là Hoạt động 2 tr77, không phải tr76). Slide 14: bỏ ý “đồ thị điện áp” của mô phỏng PhET (mô phỏng máy phát PhET chỉ có đèn, vôn kế),
@@ -52,7 +52,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu U, U₀, I, I₀.", en: "A sample spreadsheet of U, U₀, I, I₀." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay (chế độ radian); ôn Bài 16 (từ thông, định luật Lenz, Faraday).", en: "Physics 12 textbook, notebook, calculator (radian mode); review Lesson 16 (flux, Lenz's and Faraday's laws)." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay (chế độ radian); ôn Bài 16 (từ thông, định luật Lenz, Faraday).", en: "Physics 12 textbook, notebook, calculator (radian mode); review Lesson 16 (flux, Lenz's and Faraday's laws)." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có trình duyệt và ứng dụng bảng tính; bảng con.", en: "One phone or computer per group with a browser and a spreadsheet app; mini whiteboards." }
       ]
     },
@@ -334,7 +334,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic field" },
       tieu: { vi: "Bài 17. Máy phát điện xoay chiều", en: "Lesson 17. Alternating current generators" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 22–23 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 22–23 (school teaching plan)" } }
       ],
       giang: [

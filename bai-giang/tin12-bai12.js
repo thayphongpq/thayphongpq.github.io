@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 12. Tạo biểu mẫu · Chủ đề 4 · 2 tiết (tiết 1 lí thuyết, tiết 2 thực hành)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai12.html (theo SGK Tin học 12 KNTT, tr. 67–70 và bài giảng của thầy).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai12.html (theo SGK Tin học 12, tr. 67–70 và bài giảng của thầy).
    Chưa đối chiếu với tệp PowerPoint Bài 12 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết: 1 lí thuyết + 1 thực hành) và mã AI 12.C2.1 là tôi lấy theo
    các bài HTML trước; nội dung chi tiết hai biểu mẫu thực hành do trang tóm tắt soạn; number, email, reset, required là phần mở rộng;
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: form, input, label, submit, radio, checkbox, select, option đều là tiếng Anh thông dụng, nên dạy được nhiều bằng tiếng Anh; bảng từ (slide 4), Worksheet 12. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên thẻ bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: form, input, label, submit, radio, checkbox, select and option are everyday English, so much can be taught in English; word list (slide 4), Worksheet 12. New classes: Level 2 – teach in Vietnamese and read tag names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 12; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 12; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "form", am: "/fɔːm/", nghia: "biểu mẫu", cau: "Fill in the form and press Submit." },
         { tu: "label", am: "/ˈleɪbl/", nghia: "nhãn", cau: "Click the label to move into the box." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A form sends tu_khoa=html and lop=12 to tim_kiem.html with GET. Write the address.", dap: "tim_kiem.html?tu_khoa=html&lop=12" },
           { loai: "giaiThich", de: "Explain in English why a province field should be a drop-down list, not radio buttons.", dap: "There are many provinces; a drop-down list saves space and still allows only one choice." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 12; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 12; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 12. Tạo biểu mẫu", en: "Lesson 12. Making forms" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (1 lí thuyết + 1 thực hành)", en: "Time: 2 periods (1 theory + 1 practice)" } }
       ],
       giang: [

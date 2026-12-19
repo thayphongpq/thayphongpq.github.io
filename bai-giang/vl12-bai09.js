@@ -1,13 +1,13 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương II. Khí lí tưởng – Bài 9. Định luật Boyle
+/* Bài giảng song ngữ – Vật lí 12 – Chương II. Khí lí tưởng – Bài 9. Định luật Boyle
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 3 tiết, tuần 11–12; yêu cầu cần đạt,
      năng lực số 1.3.NC1a, 5.1.NC1a, 2.4.NC1a; mục tiêu tích hợp AI (khớp hàm đồ thị hypebol); khung 3439 NLc, NLd.
    - PowerPoint bộ KGV: "bai 9_dinh_luat_boyle.pptx" (khởi động SGK tr.37; câu hỏi về dụng cụ đo, đơn vị; bóng bay trong bóng mát – ngoài nắng;
      quá trình đẳng nhiệt; phiếu học tập thí nghiệm 5 cặp p, V; câu hỏi tr.39 về đồ thị p – 1/V và ví dụ thực tế; Bài tập ví dụ tr.39;
      5 câu trắc nghiệm; câu đúng/sai a–d; 2 bài vận dụng tr.40; hướng dẫn về nhà).
-   - PowerPoint bộ PPTVL 12: "BÀI 9- ĐỊNH LUẬT BOYLE-VL12 KNTT.pptx" (bảng đơn vị và đổi đơn vị; áp suất trung bình; giới thiệu Robert Boyle;
+   - PowerPoint bộ PPTVL 12: "BÀI 9- ĐỊNH LUẬT BOYLE-VL12.pptx" (bảng đơn vị và đổi đơn vị; áp suất trung bình; giới thiệu Robert Boyle;
      dụng cụ: xi lanh ĐCNN 0,5 cm³, áp kế ĐCNN 0,05·10⁵ Pa; BẢNG 9.1 có số liệu; đường đẳng nhiệt trong (p,T), (V,T); 8 câu trắc nghiệm;
-     5 câu trả lời ngắn). Tệp thứ hai "Bài 9 Định luật Boyle Vật lý 12 KNTT.pptx" (fileId 1GGW1FQ6cUouN-Op0nsHuIb5_r9SLmfSs): công cụ đọc ra rỗng,
+     5 câu trả lời ngắn). Tệp thứ hai "Bài 9 Định luật Boyle Vật lý 12.pptx" (fileId 1GGW1FQ6cUouN-Op0nsHuIb5_r9SLmfSs): công cụ đọc ra rỗng,
      chưa đối chiếu được.
    - Trang bài học bai/vl12-b09-dinh-luat-boyle.json; hình dùng lại ../bai/hinh/vl12-b09-dang-nhiet.svg; hình mới trong vl12-bai09/
      (bố trí thí nghiệm, đồ thị p – V có đường khớp, sơ đồ hệ thống đo thông minh).
@@ -51,7 +51,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (cột V, p, pV, 1/V; biểu đồ điểm, đường xu hướng luỹ thừa); thư mục lớp hoặc Google Docs/Padlet dùng chung.", en: "A sample spreadsheet (V, p, pV, 1/V; scatter chart, power trendline); a shared class folder or Google Docs/Padlet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô li.", en: "Physics 12 textbook, notebook, calculator, graph paper." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay, giấy kẻ ô li.", en: "Physics 12 textbook, notebook, calculator, graph paper." },
         { vi: "Ôn Bài 8 (mô hình động học phân tử, áp suất do va chạm); đọc trước SGK tr.37–40.", en: "Review Lesson 8 (kinetic model, pressure from collisions); read pages 37–40." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) và tài khoản cộng tác (Google Docs/Padlet) nếu có.", en: "One phone or computer per group with a spreadsheet app and a shared document (Google Docs/Padlet) if possible." }
       ]
@@ -318,7 +318,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 9. Định luật Boyle", en: "Lesson 9. Boyle's law" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 11–12 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 11–12 (school teaching plan)" } }
       ],
       giang: [

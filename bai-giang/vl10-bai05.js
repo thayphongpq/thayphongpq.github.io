@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 5. Tốc độ và vận tốc
+/* Bài giảng song ngữ – Vật lí 10 – Bài 5. Tốc độ và vận tốc
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 5 Tốc độ và vận tốc.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      mọi đề bài lấy đúng chữ trong PowerPoint, mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 4;
      năng lực số 1.3.NC1b, 3.2.NC1a, 5.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
@@ -41,7 +41,7 @@ window.BAI_GIANG = {
         { vi: "Thước dây 10 m, đồng hồ bấm giây hoặc điện thoại có camera cho hoạt động đo tốc độ đi bộ.", en: "A 10 m tape measure, a stopwatch or a phone camera for the walking-speed activity." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Ôn Bài 4 (độ dịch chuyển, quãng đường đi được); mỗi nhóm một điện thoại có bảng tính (Excel/Google Trang tính).", en: "Review Lesson 4 (displacement, distance travelled); one phone with a spreadsheet app per group." }
       ]
     },
@@ -286,7 +286,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 5. Tốc độ và vận tốc", en: "Lesson 5. Speed and velocity" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 4 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 4 (teaching plan)" } }
       ],
       giang: [

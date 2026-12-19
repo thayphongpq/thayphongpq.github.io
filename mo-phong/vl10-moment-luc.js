@@ -1,4 +1,4 @@
-/* Moment lực – quy tắc moment (Vật lí 10, Bài 21 – Kết nối tri thức). Hình 3D trên canvas 2D (ba-chieu.js).
+/* Moment lực – quy tắc moment (Vật lí 10, Bài 21). Hình 3D trên canvas 2D (ba-chieu.js).
    Thanh nhẹ quay quanh trục ở giữa, lỗ treo cách nhau 5 cm. Quả nặng 50 g, g = 9,8 m/s². M = F·d. */
 (function () {
   "use strict";

@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 28. Thực hành tổng hợp · Chủ đề 7. Ứng dụng tin học · 2 tiết (dự án Google Sites theo chủ đề tự chọn)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai28.html (theo SGK Tin học 12 KNTT và bài giảng của thầy; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai28.html (theo SGK Tin học 12 và bài giảng của thầy; hình do trang vẽ để tóm tắt).
    Khép lại dự án Bài 23–27.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    dự án thực tế thường cần thêm thời gian ở nhà; thang điểm 0–2 cho năm tiêu chí là tôi đề xuất, thầy chỉnh theo cách chấm của tổ.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS đọc tên lệnh bằng tiếng Anh (Pages, Settings, Navigation, Top, Side, Themes, Preview, Publish), dùng mẫu câu thuyết minh sản phẩm và nhận xét sản phẩm nhóm bạn; bảng từ (slide 4), Worksheet 28. Lớp mới làm quen: Mức 2 – thuyết minh tiếng Việt, đọc tên phần bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – thuyết minh toàn bộ bằng tiếng Anh.", en: "Level 3: Ss read command names in English (Pages, Settings, Navigation, Top, Side, Themes, Preview, Publish) and use phrases to present their product and review other groups; word list (slide 4), Worksheet 28. New classes: Level 2 – present in Vietnamese, read part names in English. Advanced classes: Level 4 – the whole presentation in English." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 28; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 28; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "theme", am: "/θiːm/", nghia: "mẫu giao diện", cau: "Choose a simple theme for the whole site." },
         { tu: "preview", am: "/ˈpriːvjuː/", nghia: "xem trước", cau: "Preview the site on a phone screen." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A group gets 2, 2, 1, 2, 1 for five criteria (0–2 each). What is the total out of 10?", dap: "2 + 2 + 1 + 2 + 1 = 8 out of 10." },
           { loai: "giaiThich", de: "Explain in English why you should choose a theme early.", dap: "A new theme can change the colours and fonts you set block by block, so choosing it early saves work." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 28; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 28; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 28. Thực hành tổng hợp", en: "Lesson 28. Final practice" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Dự án: trang web theo chủ đề tự chọn · Google Sites · 2 tiết", en: "Project: a website on your own topic · Google Sites · 2 periods" } }
       ],
       giang: [

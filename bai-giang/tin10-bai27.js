@@ -1057,7 +1057,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1067,7 +1067,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, phân biệt tham số và đối số bằng tiếng Anh, ô “Try it” và Worksheet 27. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “a is a parameter; 5 is an argument”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, telling parameters and arguments apart in English, the “Try it” cells and Worksheet 27. Beginner classes: Level 1 – only the word list and the frame “a is a parameter; 5 is an argument”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "parameter",
@@ -1276,7 +1276,7 @@ window.BAI_GIANG = {
             "dap": "Example: We can reuse a subprogram many times, so the program is shorter. Different people can write different subprograms at the same time."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 27 (Tham số của hàm)."
+        "nguon": "SGK Tin học 10, Bài 27 (Tham số của hàm)."
       },
       "danhGia": {
         "vatLi": [

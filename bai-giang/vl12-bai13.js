@@ -1,13 +1,13 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương II. Khí lí tưởng – Bài 13. Bài tập về khí lí tưởng
+/* Bài giảng song ngữ – Vật lí 12 – Chương II. Khí lí tưởng – Bài 13. Bài tập về khí lí tưởng
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 16–17; yêu cầu cần đạt,
      năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLb, NLc, NLa.
    - PowerPoint bộ KGV: "bai 13_BT Khi lituong.pptx" (khởi động: Phiếu học tập số 1 – bảng hệ thức đẳng nhiệt, đẳng tích, đẳng áp;
      I. lưu ý giải bài tập định tính, định lượng (3 bước), thí nghiệm; lưu ý đơn vị; Hoạt động SGK tr.54; 5 câu trắc nghiệm; 2 câu đúng/sai
      (thuyết động học phân tử; khí cầu thám không 34 m³); Vận dụng 1–5; hướng dẫn về nhà).
-   - PowerPoint bộ PPTVL 12: "Bài 13 Bài tập khí lý tưởng Vật lý 12 KNTT.pptx" (fileId 1EwYrqwneMFZ0jEZyVWPETTt7rdASnWBA): trò chơi đúng/sai
+   - PowerPoint bộ PPTVL 12: "Bài 13 Bài tập khí lý tưởng Vật lý 12.pptx" (fileId 1EwYrqwneMFZ0jEZyVWPETTt7rdASnWBA): trò chơi đúng/sai
      khởi động, bảng công thức – ý nghĩa – cách dùng, Bài tập ví dụ 1–3 có lời giải, Phiếu học tập số 1, 2, lời giải Vận dụng 1–5, trò chơi
-     "Triệu phú kiến thức" 5 câu. Cùng thư mục còn tệp cũ "Bài 13-VL  KNTT - BAI TAP VE KLT.ppt" (fileId 1OUzajSCB-g53XkYaIovrfxm-vL3ox1_K):
+     "Triệu phú kiến thức" 5 câu. Cùng thư mục còn tệp cũ "Bài 13-VL - BAI TAP VE KLT.ppt" (fileId 1OUzajSCB-g53XkYaIovrfxm-vL3ox1_K):
      đã tải về và tự trích chữ – nội dung trùng (ôn tập, 3 bước, ví dụ 1–3, vận dụng 1–5, bài bóng thám không 200 lít).
    - Trang bài học bai/vl12-b13-bai-tap-khi-li-tuong.json (tên tiếng Anh, thuật ngữ). Chưa có hình SVG → vẽ mới trong vl12-bai13/
      (lực tác dụng lên nắp bình; hai đường đẳng nhiệt – Hình 13.1, 13.2; đồ thị p–T – Hình 13.4 vẽ lại theo mô tả, chỉ minh hoạ).
@@ -24,7 +24,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (8,31), tiếng Anh dùng dấu chấm (8.31).
-   Rà soát 13/12/2026: đối chiếu SGK KNTT qua trang lời giải (vietjack.com, loigiaihay.com): Bài 13 ở tr.52–54 (sửa "trang 53" → 52
+   Rà soát 13/12/2026: đối chiếu SGK qua trang lời giải (vietjack.com, loigiaihay.com): Bài 13 ở tr.52–54 (sửa "trang 53" → 52
    ở slide 1); đề Vận dụng 3 đúng là oxygen 3,96 kg, ρ₀ = 1,43 kg/m³ ⇒ T ≈ 236,6 K ≈ −36,4 °C (vietjack: 236,5 K) – giữ nguyên; các trang
    lời giải ghi sai đáp số Vận dụng 4 (20 atm, 30 atm) – bài giảng giữ 19 atm (đã tính lại). Tính lại mọi phép tính: đều đúng.
    Hình: sửa nap-binh.svg (mg vẽ lệch ra ngoài nắp, có nét nối thừa → đặt mg tại tâm nắp, màu riêng); vẽ mới nua-khi-thoat.svg
@@ -48,7 +48,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (Excel/Google Trang tính) có các cột p, V, T, lượng khí, pV/T; một lời giải AI có lỗi chuẩn bị sẵn (quên nửa lượng khí thoát ra, ra 38 atm).", en: "A sample spreadsheet with columns p, V, T, amount of gas, pV/T; a prepared AI solution with a mistake (it forgets the half that escapes and gets 38 atm)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức) tr.52–54, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook (pages 52–54), notebook, calculator." },
+        { vi: "SGK Vật lí 12 tr.52–54, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook (pages 52–54), notebook, calculator." },
         { vi: "Ôn Bài 8–12 (mô hình động học phân tử, định luật Boyle, Charles, phương trình trạng thái); mỗi nhóm một điện thoại hoặc máy tính có bảng tính.", en: "Review Lessons 8–12; one phone or laptop with a spreadsheet app per group." }
       ]
     },
@@ -278,7 +278,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 13. Bài tập về khí lí tưởng", en: "Lesson 13. Problems on ideal gases" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 16–17 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 16–17 (school teaching plan)" } }
       ],
       giang: [
@@ -291,7 +291,7 @@ window.BAI_GIANG = {
         ["Get your calculators ready.", "Chuẩn bị máy tính cầm tay."]
       ],
       tu: [["problem", "/ˈprɒbləm/", "bài tập, bài toán"], ["method", "/ˈmeθəd/", "phương pháp"], ["ideal gas", "/aɪˈdiːəl ɡæs/", "khí lí tưởng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 16–17, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Lưu ý khi giải bài tập, II. Bài tập ví dụ 1–3 và Hoạt động tr.54 (slide 2–11). Tiết 2: hoạt động năng lực số/AI, bài tập vận dụng 1–5, trò chơi, củng cố, thí nghiệm kiểm chứng (slide 18, phần thêm), tổng kết (slide 12–23). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập, trắc nghiệm, đúng/sai, vận dụng) và PPTVL 12 (trò chơi khởi động, bảng công thức, lời giải, trò chơi “Triệu phú kiến thức”). Trang SGK: Bài 13 ở tr.52–54 (Hoạt động và bài tập Vận dụng 1–5 ở tr.54) – đã đối chiếu với trang lời giải SGK KNTT (vietjack.com, loigiaihay.com)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 16–17, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Lưu ý khi giải bài tập, II. Bài tập ví dụ 1–3 và Hoạt động tr.54 (slide 2–11). Tiết 2: hoạt động năng lực số/AI, bài tập vận dụng 1–5, trò chơi, củng cố, thí nghiệm kiểm chứng (slide 18, phần thêm), tổng kết (slide 12–23). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập, trắc nghiệm, đúng/sai, vận dụng) và PPTVL 12 (trò chơi khởi động, bảng công thức, lời giải, trò chơi “Triệu phú kiến thức”). Trang SGK: Bài 13 ở tr.52–54 (Hoạt động và bài tập Vận dụng 1–5 ở tr.54) – đã đối chiếu với trang lời giải SGK (vietjack.com, loigiaihay.com)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -385,7 +385,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["thermodynamic temperature", "/ˌθɜːməʊdaɪˈnæmɪk ˈtemprətʃə(r)/", "nhiệt độ nhiệt động lực học"], ["isochoric", "/ˌaɪsəˈkɒrɪk/", "đẳng tích"], ["isothermal", "/ˌaɪsəˈθɜːml/", "đẳng nhiệt"], ["molar mass", "/ˈməʊlə mæs/", "khối lượng mol"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (thermodynamic, isochoric, isothermal); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: isothermal, isobaric, isochoric, amount of substance). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.13 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: bài giảng có chỗ dùng “absolute temperature” (nhiệt độ tuyệt đối) và “amount of gas” (lượng khí) – cùng nghĩa với “thermodynamic temperature”, “amount of substance” trong bảng từ; SGK KNTT gọi pV = nRT là phương trình Clapeyron, tài liệu tiếng Anh gọi là “equation of state for an ideal gas” – cả hai cách gọi đều dùng được."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (thermodynamic, isochoric, isothermal); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: isothermal, isobaric, isochoric, amount of substance). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.13 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: bài giảng có chỗ dùng “absolute temperature” (nhiệt độ tuyệt đối) và “amount of gas” (lượng khí) – cùng nghĩa với “thermodynamic temperature”, “amount of substance” trong bảng từ; SGK gọi pV = nRT là phương trình Clapeyron, tài liệu tiếng Anh gọi là “equation of state for an ideal gas” – cả hai cách gọi đều dùng được."
     },
 
     /* ===== 4. Khởi động: phiếu học tập 1 ===== */
@@ -448,7 +448,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why is it false? Correct it, please.", "Vì sao sai? Em sửa lại nhé.", "Students give the correct statement (học sinh nói câu đúng)."]],
       lenh: [["You have fifteen seconds.", "Các em có mười lăm giây."], ["Time's up! Show your answers.", "Hết giờ! Giơ đáp án lên."]],
       tu: [["true", "/truː/", "đúng"], ["false", "/fɔːls/", "sai"], ["interact", "/ˌɪntərˈækt/", "tương tác"]],
-      meo: "Theo PowerPoint PPTVL 12, trò chơi khởi động “Câu cá” (7 câu đúng/sai, luật +20/−10 điểm). Đã chỉnh câu 4 (PowerPoint gọi pV = nRT là “phương trình trạng thái”; SGK KNTT gọi là phương trình Clapeyron). Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) nên tiết 1 trả 4 phút ở phần mở đầu – slide 3 (năng lực số & AI) 2 → 1 phút, Phiếu học tập 1 (slide 5) 4 → 3 phút, trò chơi này 5 → 3 phút: chơi 4 câu (câu 2, 3, 4, 5), các câu còn lại dùng nếu còn giờ."
+      meo: "Theo PowerPoint PPTVL 12, trò chơi khởi động “Câu cá” (7 câu đúng/sai, luật +20/−10 điểm). Đã chỉnh câu 4 (PowerPoint gọi pV = nRT là “phương trình trạng thái”; SGK gọi là phương trình Clapeyron). Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) nên tiết 1 trả 4 phút ở phần mở đầu – slide 3 (năng lực số & AI) 2 → 1 phút, Phiếu học tập 1 (slide 5) 4 → 3 phút, trò chơi này 5 → 3 phút: chơi 4 câu (câu 2, 3, 4, 5), các câu còn lại dùng nếu còn giờ."
     },
 
     /* ===== 6. I. Lưu ý khi giải bài tập ===== */
@@ -714,7 +714,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Check your answer with the Clapeyron equation.", "Kiểm tra đáp số bằng phương trình Clapeyron."]],
       tu: [["burst", "/bɜːst/", "vỡ, nổ"], ["density", "/ˈdensəti/", "khối lượng riêng"], ["overload", "/ˌəʊvəˈləʊd/", "quá tải"]],
-      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 3. Đã tính lại T = 236,6 K = −36,4 °C; lời giải PPTVL 12 ghi “273 − 236,53 = 36,47 °C” là SAI (nhầm dấu). Bài toán quen thuộc cùng số liệu với khí carbonic (ρ₀ = 1,98 kg/m³ ⇒ V₀ = 2 m³ ⇒ T = 327,6 K ≈ 54,6 °C) cho kết quả thực tế hơn. Đối chiếu 13/12/2026: đề SGK KNTT tr.54 đúng là oxygen 3,96 kg, ρ₀ = 1,43 kg/m³ (vietjack.com ghi đáp số ≈ 236,5 K ≈ −36,5 °C, khớp bài giảng; loigiaihay.com ghi 116,67 °C là sai). Nên nhấn mạnh ý nghĩa an toàn: lượng khí này quá nhiều cho bình."
+      meo: "Theo PowerPoint KGV và PPTVL 12, Vận dụng câu 3. Đã tính lại T = 236,6 K = −36,4 °C; lời giải PPTVL 12 ghi “273 − 236,53 = 36,47 °C” là SAI (nhầm dấu). Bài toán quen thuộc cùng số liệu với khí carbonic (ρ₀ = 1,98 kg/m³ ⇒ V₀ = 2 m³ ⇒ T = 327,6 K ≈ 54,6 °C) cho kết quả thực tế hơn. Đối chiếu 13/12/2026: đề SGK tr.54 đúng là oxygen 3,96 kg, ρ₀ = 1,43 kg/m³ (vietjack.com ghi đáp số ≈ 236,5 K ≈ −36,5 °C, khớp bài giảng; loigiaihay.com ghi 116,67 °C là sai). Nên nhấn mạnh ý nghĩa an toàn: lượng khí này quá nhiều cho bình."
     },
 
     /* ===== 15. Vận dụng 4 ===== */

@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương I. Dao động – Bài 1. Dao động điều hoà
+/* Bài giảng song ngữ – Vật lí 11 – Chương I. Dao động – Bài 1. Dao động điều hoà
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 1. Dao động điều hòa.pptx" (Drive, thư mục VL11, 2,5 MB – đọc được chữ): video khởi động
+   - PowerPoint của thầy: "VL11 Bài 1. Dao động điều hòa.pptx" (Drive, thư mục VL11, 2,5 MB – đọc được chữ): video khởi động
      "Quan sát video và nhận xét chuyển động"; I.1 Thí nghiệm con lắc lò xo, con lắc đơn (phiếu: vị trí cân bằng, đặc điểm chung);
      I.2 Dao động cơ, dao động toàn phần, dao động tuần hoàn; II.1 Đồ thị (đường hình sin); II.2 Phương trình (biên, VTCB, li độ, câu
      hỏi t = 2 s); câu ?2 đồ thị con lắc đơn (Hình 1.3); câu ?3 pit-tông 16 cm; II.3 Liên hệ với chuyển động tròn đều; sơ đồ tổng kết;
      III. Vận dụng Câu 1 (quỹ đạo 10 cm), Câu 4 (hình chiếu chuyển động tròn – biên độ R). Câu 2, 3 của phần Vận dụng bị mất khi đọc
      (chỉ còn tiêu đề) → không dùng. Công thức và hình trong PPT bị mất → dựng lại theo SGK.
-   - SGK Vật lí 11 KNTT tr.6–9 (đọc chữ OCR và xem trực tiếp trang PDF 8–9 bằng Drive viewer): câu hỏi x = 2cos(4πt + π/2) (cm);
+   - SGK Vật lí 11 tr.6–9 (đọc chữ OCR và xem trực tiếp trang PDF 8–9 bằng Drive viewer): câu hỏi x = 2cos(4πt + π/2) (cm);
      Hình 1.3: x tính bằng mm, A = 40 mm, x(0) = +40 mm, x = 0 lúc t = 1,0 s, x = −40 mm lúc t = 2,0 s (chu kì 4 s); câu hỏi đọc li độ
      tại t = 0; 0,5 s; 2,0 s; Hình 1.4 pit-tông; Em có biết (cảm biến khoảng cách, Hình 1.5; chuyển động tròn đều, Hình 1.6, 1.7);
      Em đã học; Em có thể (pit-tông, con lắc đồng hồ).
@@ -55,7 +55,7 @@ window.BAI_GIANG = {
         { vi: "Bản in bảng số liệu “cảm biến khoảng cách” (slide 17) để lớp làm được cả khi không có mạng.", en: "A printed “motion sensor” data table (slide 17) so the class can work without the Internet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay (chế độ rad), bút màu.", en: "Physics 11 textbook, notebook, calculator (radian mode), coloured pens." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay (chế độ rad), bút màu.", en: "Physics 11 textbook, notebook, calculator (radian mode), coloured pens." },
         { vi: "Ôn kiến thức chuyển động tròn đều (Vật lí 10, Bài 31) và hàm số lượng giác y = cos x (Toán 11); đọc trước SGK tr.6–9.", en: "Review uniform circular motion (Physics 10, Lesson 31) and the function y = cos x (Maths 11); read pages 6–9." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để tìm ảnh, video dao động tự do và vẽ sơ đồ tư duy số.", en: "One phone or computer per group (if possible) to search for photos and videos of free oscillations and to draw a digital mind map." }
       ]
@@ -257,7 +257,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 1. Dao động điều hoà", en: "Lesson 1. Simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 1 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 1 (school teaching plan)" } }
       ],
       giang: [

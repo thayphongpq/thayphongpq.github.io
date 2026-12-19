@@ -1,23 +1,23 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương III. Từ trường – Bài 14. Từ trường
+/* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 14. Từ trường
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 19; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 3.1.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - PowerPoint: CHƯA ĐỐI CHIẾU ĐƯỢC. Cả hai tệp của bài đều đọc ra rỗng (công cụ Drive không trả chữ – tệp rất nặng):
      bộ KGV "VL12_KNTT_C3. Bài 14. Từ trường.pptx" (khoảng 180 MB) và bộ PPTVL 12 "Bai 14 Từ trường.pptx"
      (fileId 1A7H6KOWTwNys1BFM_lX0BlJNu6hPB_xc, khoảng 126 MB). Đã thử đọc mỗi tệp hai lần.
-     → Bài giảng soạn theo SGK Vật lí 12 Kết nối tri thức và Phụ lục I/III; trang bài học bai/vl12-b14-tu-truong.json
+     → Bài giảng soạn theo SGK Vật lí 12 và Phụ lục I/III; trang bài học bai/vl12-b14-tu-truong.json
        (tên tiếng Anh, thuật ngữ, ví dụ). Thầy nên đối chiếu với PowerPoint gốc (phần khởi động, bài tập) và thay nếu cần.
    - Hình: vẽ mới trong thư mục vl12-bai14/ (từ phổ nam châm thẳng – đường sức tính theo mô hình hai cực từ; dòng điện thẳng;
      ống dây – đường sức tính theo mô hình hai hàng dòng điện; ba loại tương tác từ; hệ thống mô phỏng từ trường).
    CẦN XEM LẠI (thầy xem lại)
-   - Bài 14 SGK KNTT ở tr.56–60 (đã đối chiếu 13/12/2026 qua trang lời giải SGK vietjack.com, loigiaihay.com).
+   - Bài 14 SGK ở tr.56–60 (đã đối chiếu 13/12/2026 qua trang lời giải SGK vietjack.com, loigiaihay.com).
    - Bài 14 chỉ nêu "hướng của từ trường" (theo kim nam châm thử); độ lớn cảm ứng từ B và đơn vị tesla để sang Bài 15 (theo Phụ lục I).
      Một số trang lí thuyết (loigiaihay) đưa vectơ cảm ứng từ vào Bài 14 – thầy đối chiếu SGK in nếu muốn giới thiệu sớm.
    - Dòng điện thẳng và ống dây có trong Thí nghiệm 2 SGK Bài 14 (quy tắc nắm tay phải) – đã xác nhận.
    - Câu hỏi luyện tập, ô chữ, hộp quà: tự soạn theo yêu cầu cần đạt (không lấy từ PowerPoint).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
-   Rà soát 13/12/2026 (PowerPoint vẫn chưa đọc được → rà theo SGK KNTT qua trang lời giải): thêm trang SGK (slide 1, tr.56);
+   Rà soát 13/12/2026 (PowerPoint vẫn chưa đọc được → rà theo SGK qua trang lời giải): thêm trang SGK (slide 1, tr.56);
    bám Hoạt động tr.56 (Hình 14.1–14.3, thêm câu hỏi kim có tác dụng lực lên dòng điện không), Thí nghiệm 1 (Hình 14.4–14.5,
    thêm 2 câu hỏi SGK về từ phổ, hộp nhựa chứa dầu và mạt sắt), Thí nghiệm 2 (dòng điện thẳng, ống dây), Câu hỏi tr.60 (thêm câu 3
    ở slide 17 với hình mới kim-gan-day.svg), Em có thể (thêm tàu đệm từ ở slide 19). Bỏ "(hoặc vô hạn ở hai đầu)" ở tính chất
@@ -42,7 +42,7 @@ window.BAI_GIANG = {
         { vi: "Cho GV: 1 la bàn, 1 pin 1,5 V và đoạn dây dẫn (thí nghiệm Oersted nhanh); thẻ ✔/✘ cho trò chơi đúng – sai; thẻ từ vựng ghép Anh – Việt.", en: "For the teacher: a compass, a 1.5 V cell and a wire (quick Oersted demo); ✔/✘ cards; English–Vietnamese word cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức) tr.56–60, vở ghi; ôn kiến thức về nam châm, la bàn (KHTN 7, 9).", en: "Physics 12 textbook (pages 56–60), notebook; review magnets and compasses from lower secondary science." },
+        { vi: "SGK Vật lí 12 tr.56–60, vở ghi; ôn kiến thức về nam châm, la bàn (KHTN 7, 9).", en: "Physics 12 textbook (pages 56–60), notebook; review magnets and compasses from lower secondary science." },
         { vi: "Mỗi nhóm một điện thoại để chụp ảnh từ phổ và tìm mô phỏng; tài khoản dùng chung tài liệu trực tuyến (nếu có) cho báo cáo nhóm.", en: "One phone per group to photograph the field pattern and search for simulations; a shared online document (if possible) for the group report." }
       ]
     },
@@ -286,7 +286,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic fields" },
       tieu: { vi: "Bài 14. Từ trường", en: "Lesson 14. Magnetic fields" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 19 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 19 (school teaching plan)" } }
       ],
       giang: [
@@ -296,7 +296,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 56, please.", "Các em mở sách trang 56."], ["Please sit in your groups of four or five.", "Các em ngồi theo nhóm 4–5 bạn."], ["Put your phones and bank cards away from the magnets.", "Để điện thoại và thẻ ngân hàng xa nam châm."]],
       tu: [["magnetic field", "/mæɡˈnetɪk fiːld/", "từ trường"], ["magnet", "/ˈmæɡnət/", "nam châm"], ["chapter", "/ˈtʃæptə(r)/", "chương"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 19, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Từ trường (tương tác từ, khái niệm), II. Đường sức từ – thí nghiệm từ phổ, định nghĩa, tính chất (slide 4–11). Tiết 2: từ trường của dòng điện thẳng và ống dây, thí nghiệm mô phỏng + video (slide 14, phần thêm), hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–23). SGK KNTT: Bài 14 ở tr.56–60 (Hoạt động tr.56 – Hình 14.1–14.3; Thí nghiệm 1 – mạt sắt và nam châm, Hình 14.4–14.5; Thí nghiệm 2 – dòng điện thẳng và ống dây; Câu hỏi tr.60 – Hình 14.11; Em có thể – la bàn, tàu đệm từ). Chuẩn bị cho mỗi nhóm: 1 nam châm thẳng, 1 nam châm chữ U, lọ mạt sắt, tấm nhựa trong (hoặc bìa cứng), vài la bàn nhỏ. Lưu ý: hai tệp PowerPoint của bài không đọc được bằng công cụ → bài soạn theo SGK và phụ lục."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 19, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Từ trường (tương tác từ, khái niệm), II. Đường sức từ – thí nghiệm từ phổ, định nghĩa, tính chất (slide 4–11). Tiết 2: từ trường của dòng điện thẳng và ống dây, thí nghiệm mô phỏng + video (slide 14, phần thêm), hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–23). SGK: Bài 14 ở tr.56–60 (Hoạt động tr.56 – Hình 14.1–14.3; Thí nghiệm 1 – mạt sắt và nam châm, Hình 14.4–14.5; Thí nghiệm 2 – dòng điện thẳng và ống dây; Câu hỏi tr.60 – Hình 14.11; Em có thể – la bàn, tàu đệm từ). Chuẩn bị cho mỗi nhóm: 1 nam châm thẳng, 1 nam châm chữ U, lọ mạt sắt, tấm nhựa trong (hoặc bìa cứng), vài la bàn nhỏ. Lưu ý: hai tệp PowerPoint của bài không đọc được bằng công cụ → bài soạn theo SGK và phụ lục."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -390,7 +390,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["magnetic", "/mæɡˈnetɪk/", "(thuộc) từ"], ["solenoid", "/ˈsəʊlənɔɪd/", "ống dây"], ["magnetic flux density", "/mæɡˈnetɪk flʌks ˈdensəti/", "cảm ứng từ"], ["right-hand grip rule", "/ˌraɪt hænd ˈɡrɪp ruːl/", "quy tắc nắm bàn tay phải"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (magnetic, solenoid, flux density); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: magnetic field, magnetic field line, solenoid, right-hand grip rule); slide 21 là phần thêm – nếu bỏ qua thì dùng câu hỏi từ khoá trong phiếu ra lớp (mục IV. Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.14 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: bảng từ ghi “quy tắc nắm bàn tay phải”, bài giảng có chỗ ghi “quy tắc nắm tay phải” – hai cách gọi cùng một quy tắc. “Magnetic flux density” (cảm ứng từ, B) có trong bảng từ của tài liệu; SGK KNTT giới thiệu độ lớn của B và đơn vị tesla ở Bài 15 – hôm nay chỉ cần biết hướng của B là hướng của từ trường (hướng Nam → Bắc của kim nam châm thử)."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (magnetic, solenoid, flux density); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: magnetic field, magnetic field line, solenoid, right-hand grip rule); slide 21 là phần thêm – nếu bỏ qua thì dùng câu hỏi từ khoá trong phiếu ra lớp (mục IV. Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.14 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: bảng từ ghi “quy tắc nắm bàn tay phải”, bài giảng có chỗ ghi “quy tắc nắm tay phải” – hai cách gọi cùng một quy tắc. “Magnetic flux density” (cảm ứng từ, B) có trong bảng từ của tài liệu; SGK giới thiệu độ lớn của B và đơn vị tesla ở Bài 15 – hôm nay chỉ cần biết hướng của B là hướng của từ trường (hướng Nam → Bắc của kim nam châm thử)."
     },
 
     /* ===== 4. Khởi động: ô chữ ===== */
@@ -664,7 +664,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Everyone, show me the right-hand grip rule.", "Cả lớp làm động tác quy tắc nắm tay phải."], ["Thumb up! Which way do your fingers curl?", "Ngón cái hướng lên! Các ngón tay khum theo chiều nào?"]],
       tu: [["right-hand grip rule", "/ˌraɪt hænd ˈɡrɪp ruːl/", "quy tắc nắm tay phải"], ["concentric circles", "/kənˈsentrɪk ˈsɜːklz/", "đường tròn đồng tâm"], ["perpendicular", "/ˌpɜːpənˈdɪkjələ(r)/", "vuông góc"], ["anticlockwise", "/ˌæntiˈklɒkwaɪz/", "ngược chiều kim đồng hồ"]],
-      meo: "Theo SGK KNTT, Thí nghiệm 2 (từ phổ của dòng điện thẳng: những vòng tròn đồng tâm, mau ở gần dây) và quy tắc nắm tay phải; video thật ở slide 14. Làm thí nghiệm nếu có: cắm dây thẳng đứng xuyên qua tấm bìa, rắc mạt sắt, cho dòng điện lớn (khoảng vài ampe, thời gian ngắn) – từ phổ là những vòng tròn đồng tâm. Hình phải: kim nam châm nằm tiếp tuyến với đường sức."
+      meo: "Theo SGK, Thí nghiệm 2 (từ phổ của dòng điện thẳng: những vòng tròn đồng tâm, mau ở gần dây) và quy tắc nắm tay phải; video thật ở slide 14. Làm thí nghiệm nếu có: cắm dây thẳng đứng xuyên qua tấm bìa, rắc mạt sắt, cho dòng điện lớn (khoảng vài ampe, thời gian ngắn) – từ phổ là những vòng tròn đồng tâm. Hình phải: kim nam châm nằm tiếp tuyến với đường sức."
     },
 
     /* ===== 12. Ống dây ===== */
@@ -697,7 +697,7 @@ window.BAI_GIANG = {
       hoiGV: [["How can we make an electromagnet stronger?", "Làm thế nào để nam châm điện mạnh hơn?", "More current, more turns, an iron core (tăng dòng điện, tăng số vòng, thêm lõi sắt)."]],
       lenh: [["Look at the dots and crosses. Which way does the current flow?", "Nhìn các dấu chấm và dấu nhân. Dòng điện chạy theo chiều nào?"]],
       tu: [["solenoid", "/ˈsəʊlənɔɪd/", "ống dây"], ["coil", "/kɔɪl/", "cuộn dây"], ["turn", "/tɜːn/", "vòng dây"], ["electromagnet", "/ɪˌlektrəʊˈmæɡnət/", "nam châm điện"]],
-      meo: "Quy ước: ⊙ dòng điện hướng ra khỏi mặt phẳng hình, ⊗ hướng vào. Hình tính từ mô hình hai hàng dòng điện. Ống dây có trong Thí nghiệm 2 của SGK KNTT Bài 14 (trong lòng ống: mạt sắt xếp thành các đường song song; bên ngoài: giống nam châm thẳng) – đã đối chiếu qua loigiaihay.com 13/12/2026. Kiểm chứng bằng mô phỏng ở slide 14. Có thể cho học sinh nối ống dây với pin, rắc mạt sắt quanh ống."
+      meo: "Quy ước: ⊙ dòng điện hướng ra khỏi mặt phẳng hình, ⊗ hướng vào. Hình tính từ mô hình hai hàng dòng điện. Ống dây có trong Thí nghiệm 2 của SGK Bài 14 (trong lòng ống: mạt sắt xếp thành các đường song song; bên ngoài: giống nam châm thẳng) – đã đối chiếu qua loigiaihay.com 13/12/2026. Kiểm chứng bằng mô phỏng ở slide 14. Có thể cho học sinh nối ống dây với pin, rắc mạt sắt quanh ống."
     },
 
     /* ===== 13. Thí nghiệm: mô phỏng và video thật (thêm) ===== */

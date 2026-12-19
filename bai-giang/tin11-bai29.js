@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 29. Khám phá phần mềm làm phim · 2 tiết (90 phút) · Chủ đề 7
-   Nguồn: SGK Tin học 11 KNTT trang 137–142 (qua trang tóm tắt tin-hoc/tin11-bai29.html, có ghi chú chỗ SGK khác VideoPad bản mới:
+   Nguồn: SGK Tin học 11 trang 137–142 (qua trang tóm tắt tin-hoc/tin11-bai29.html, có ghi chú chỗ SGK khác VideoPad bản mới:
    Video Maker Wizard, Menu → Tools; bản miễn phí chỉ dùng phi thương mại). Chưa đối chiếu với tệp PowerPoint Bài 29 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11); hình là sơ đồ giản lược do trang web vẽ.
    Thầy kiểm tra giúp: phòng máy đã cài VideoPad bản phi thương mại chưa; HS chuẩn bị 5 ảnh và 1 video clip (lưu ý bản quyền);
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, giao diện tiếng Anh của VideoPad và một phần Worksheet 29. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh. Lớp khá: Mức 3 – HS trình bày kịch bản phim bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, VideoPad's English interface and part of Worksheet 29. New classes: Level 1 – only the word list and the command names. Stronger classes: Level 3 – Ss present their film script in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 29 và giao diện VideoPad; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 29 và giao diện VideoPad; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "scene", am: "/siːn/", nghia: "phân cảnh", cau: "Each photo becomes one scene of the film." },
         { tu: "storyboard", am: "/ˈstɔːribɔːd/", nghia: "bảng phân cảnh", cau: "The storyboard shows the scenes in order." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A film has an intro of 4 s, five photos of 3 s each, a 6 s clip and an outro of 4 s. How long is it?", dap: "4 + 5 × 3 + 6 + 4 = 29 seconds (transitions may make it a little shorter)." },
           { loai: "giaiThich", de: "Explain in English the difference between saving the project and exporting the video.", dap: "The project file (.vpj) keeps all the media and settings so you can edit again; exporting makes a finished film file (e.g. .mp4) that anyone can watch." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 29, trang 137–142; trợ giúp chính thức VideoPad (nchsoftware.com)."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 29, trang 137–142; trợ giúp chính thức VideoPad (nchsoftware.com)."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 29. Khám phá phần mềm làm phim", en: "Lesson 29. Exploring video making software" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

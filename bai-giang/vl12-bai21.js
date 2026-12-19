@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương IV. Vật lí hạt nhân – Bài 21. Cấu trúc hạt nhân
+/* Bài giảng song ngữ – Vật lí 12 – Chương IV. Vật lí hạt nhân – Bài 21. Cấu trúc hạt nhân
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 28; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
-   - CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT: cả hai tệp "Bài 21 Cấu trúc hạt nhân Vật lý 12 KNTT.pptx" (bộ KGV, fileId 1CMqYn7jNfYnGoxsMpOAgEK5_8eMmDVd5)
-     và "Bài 21 Cấu trúc hạt nhân Vật lý 12 KNTT (1).pptx" (bộ PPTVL 12, fileId 1eqLq42GIJExbSQB4ZhH1zqj_hbztZvUO) nặng khoảng 85 MB:
+   - CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT: cả hai tệp "Bài 21 Cấu trúc hạt nhân Vật lý 12.pptx" (bộ KGV, fileId 1CMqYn7jNfYnGoxsMpOAgEK5_8eMmDVd5)
+     và "Bài 21 Cấu trúc hạt nhân Vật lý 12 (1).pptx" (bộ PPTVL 12, fileId 1eqLq42GIJExbSQB4ZhH1zqj_hbztZvUO) nặng khoảng 85 MB:
      công cụ đọc trả về rỗng, tải về bị từ chối (quá 10 MB). Không tìm thấy tệp Bài 21 khác trong hai thư mục.
-     → Bài giảng soạn theo SGK Vật lí 12 Kết nối tri thức, Phụ lục I/III và trang bài học bai/vl12-b21-cau-truc-hat-nhan.json.
+     → Bài giảng soạn theo SGK Vật lí 12, Phụ lục I/III và trang bài học bai/vl12-b21-cau-truc-hat-nhan.json.
      Năm câu “kiểm tra bài cũ” ở đầu PowerPoint Bài 22 (cả hai bộ) chính là nội dung Bài 21 → dùng cho trắc nghiệm và trò chơi hộp quà (slide 15–16).
    - Hình mới vẽ trong vl12-bai21/ (thí nghiệm tán xạ α, hạt nhân rất nhỏ, mô hình nguyên tử helium, sơ đồ hệ thống AI nhận diện đồng vị).
    CẦN XEM LẠI (thầy xem lại):
@@ -19,7 +19,7 @@
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Kí hiệu hạt nhân ᴬ_Z X viết bằng chữ số mũ/chỉ số Unicode, ví dụ ²³⁵₉₂U (số khối A ở trên, số hiệu nguyên tử Z ở dưới).
    Tiếng Việt dùng dấu phẩy thập phân (1,00728), tiếng Anh dùng dấu chấm (1.00728).
-   Rà soát 13/12/2026: đối chiếu SGK KNTT tr.91–95 (vẫn CHƯA mở được PowerPoint); sửa cách nêu kết quả tán xạ theo Hoạt động tr.92,
+   Rà soát 13/12/2026: đối chiếu SGK tr.91–95 (vẫn CHƯA mở được PowerPoint); sửa cách nêu kết quả tán xạ theo Hoạt động tr.92,
    thêm câu hỏi SGK tr.92, 93, 94, 95 vào hoiGV/lệnh; mục II đổi tên “Nucleon và kí hiệu hạt nhân”, “III. Đồng vị” → “II.3. Đồng vị” cho khớp SGK; thêm slide 7 thí nghiệm
    (PhET Rutherford Scattering + video thật BackstageScience), đánh số lại slide 8–19; vẽ lại hat-nhan-nho.svg (quỹ đạo cũ bị lệch
    về phía hạt nhân – sai, nay là quỹ đạo đẩy Coulomb); thêm khbd.
@@ -38,7 +38,7 @@ window.BAI_GIANG = {
         { vi: "Ba hình mô hình nguyên tử in sẵn và bảng tiêu chí đánh giá (cho lớp không có mạng); thẻ A–D; bộ thẻ thuật ngữ.", en: "Three printed atom pictures and a checklist (for classes without Internet); A–D cards; word cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn cấu tạo nguyên tử (Hoá học 10).", en: "Physics 12 textbook, notebook, calculator; review the structure of the atom (Chemistry 10)." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay; ôn cấu tạo nguyên tử (Hoá học 10).", en: "Physics 12 textbook, notebook, calculator; review the structure of the atom (Chemistry 10)." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có Internet (nếu được phép) để chạy mô phỏng và tìm hình.", en: "One phone or computer with Internet per group (if allowed) for the simulation and the picture search." }
       ]
     },
@@ -287,7 +287,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 21. Cấu trúc hạt nhân", en: "Lesson 21. The structure of the nucleus" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 28 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 28 (school teaching plan)" } }
       ],
       giang: [
@@ -297,7 +297,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 21, please.", "Các em mở sách đến Bài 21."], ["Work in groups of four.", "Làm việc theo nhóm 4 bạn."]],
       tu: [["nuclear physics", "/ˈnjuːkliə ˈfɪzɪks/", "vật lí hạt nhân"], ["nucleus", "/ˈnjuːkliəs/", "hạt nhân (số nhiều: nuclei)"], ["structure", "/ˈstrʌktʃə(r)/", "cấu trúc"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 28; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Thí nghiệm tán xạ hạt α, thí nghiệm mô phỏng/video, II. Nucleon và kí hiệu hạt nhân (slide 4–10; slide 4 là bảng từ vựng). Tiết 2: ví dụ tính số hạt, II.3. Đồng vị, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố, tổng kết (slide 11–20). CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT của thầy (tệp quá lớn, công cụ không đọc được) – bài soạn theo SGK KNTT và phụ lục; thầy bổ sung hoạt động riêng nếu cần."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 28; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Thí nghiệm tán xạ hạt α, thí nghiệm mô phỏng/video, II. Nucleon và kí hiệu hạt nhân (slide 4–10; slide 4 là bảng từ vựng). Tiết 2: ví dụ tính số hạt, II.3. Đồng vị, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố, tổng kết (slide 11–20). CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT của thầy (tệp quá lớn, công cụ không đọc được) – bài soạn theo SGK và phụ lục; thầy bổ sung hoạt động riêng nếu cần."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -471,7 +471,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Look at the diagram and describe what happens to the alpha particles.", "Nhìn sơ đồ và mô tả điều xảy ra với các hạt alpha."]],
       tu: [["alpha particle", "/ˈælfə ˈpɑːtɪkl/", "hạt alpha"], ["scattering", "/ˈskætərɪŋ/", "sự tán xạ"], ["deflect", "/dɪˈflekt/", "làm lệch hướng"], ["fluorescent screen", "/flɔːˈresnt skriːn/", "màn huỳnh quang"]],
-      meo: "Theo SGK KNTT mục I, tr.91–92 (Hoạt động tr.92, ý 1a–1c đưa vào hoiGV). Kiểm chứng bằng mô phỏng PhET “Rutherford Scattering” và video thí nghiệm thật ở slide 8. Câu nói của Rutherford (“bắn đạn pháo vào tờ giấy”) là giai thoại quen thuộc, kể để gây hứng thú."
+      meo: "Theo SGK mục I, tr.91–92 (Hoạt động tr.92, ý 1a–1c đưa vào hoiGV). Kiểm chứng bằng mô phỏng PhET “Rutherford Scattering” và video thí nghiệm thật ở slide 8. Câu nói của Rutherford (“bắn đạn pháo vào tờ giấy”) là giai thoại quen thuộc, kể để gây hứng thú."
     },
 
     /* ===== 7. I.2 Kết luận, kích thước ===== */
@@ -512,7 +512,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Compare the size of the atom and the nucleus with your partner.", "So sánh kích thước nguyên tử và hạt nhân với bạn bên cạnh."]],
       tu: [["planetary model", "/ˈplænətri ˈmɒdl/", "mô hình hành tinh"], ["repulsion", "/rɪˈpʌlʃn/", "lực đẩy"], ["radius", "/ˈreɪdiəs/", "bán kính"]],
-      meo: "Theo SGK KNTT mục I và tr.94 (mô hình hành tinh nguyên tử – Hoạt động tr.92 ý 2; công thức (21.1) R = 1,2·10⁻¹⁵·A^(1/3) m, SGK lưu ý dùng tốt hơn với A > 12; Câu hỏi tr.94 cho học sinh kiểm tra công thức với Bảng 21.1). Tính lại: Al-27 → 3,6·10⁻¹⁵ m; Au-197 → 7,0·10⁻¹⁵ m. Phép so sánh viên bi – sân bóng chỉ để hình dung bậc độ lớn (10⁴ – 10⁵ lần)."
+      meo: "Theo SGK mục I và tr.94 (mô hình hành tinh nguyên tử – Hoạt động tr.92 ý 2; công thức (21.1) R = 1,2·10⁻¹⁵·A^(1/3) m, SGK lưu ý dùng tốt hơn với A > 12; Câu hỏi tr.94 cho học sinh kiểm tra công thức với Bảng 21.1). Tính lại: Al-27 → 3,6·10⁻¹⁵ m; Au-197 → 7,0·10⁻¹⁵ m. Phép so sánh viên bi – sân bóng chỉ để hình dung bậc độ lớn (10⁴ – 10⁵ lần)."
     },
 
     /* ===== 8. Thí nghiệm: mô phỏng và video thật ===== */
@@ -616,7 +616,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the table into your notebook.", "Chép bảng vào vở."]],
       tu: [["proton", "/ˈprəʊtɒn/", "proton"], ["neutron", "/ˈnjuːtrɒn/", "neutron"], ["electron", "/ɪˈlektrɒn/", "electron"], ["atomic mass unit", "/əˈtɒmɪk mæs ˈjuːnɪt/", "đơn vị khối lượng nguyên tử (amu)"]],
-      meo: "Theo SGK KNTT mục II.1 và Câu hỏi tr.93 (m_p ≈ 1,007276 amu; m_n ≈ 1,008665 amu; 1 amu = 1,66054·10⁻²⁷ kg). Khối lượng electron đổi ra amu: 9,109·10⁻³¹/1,66054·10⁻²⁷ ≈ 0,000549 amu. Câu hỏi nhanh lấy từ phần “kiểm tra bài cũ” của PowerPoint Bài 22 (câu 1)."
+      meo: "Theo SGK mục II.1 và Câu hỏi tr.93 (m_p ≈ 1,007276 amu; m_n ≈ 1,008665 amu; 1 amu = 1,66054·10⁻²⁷ kg). Khối lượng electron đổi ra amu: 9,109·10⁻³¹/1,66054·10⁻²⁷ ≈ 0,000549 amu. Câu hỏi nhanh lấy từ phần “kiểm tra bài cũ” của PowerPoint Bài 22 (câu 1)."
     },
 
     /* ===== 10. II.2 Kí hiệu ===== */
@@ -665,7 +665,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Question p.95: write the symbols for gold (Z = 79, A = 197), helium (Z = 2, A = 4) and nitrogen (Z = 7, A = 14).", "Câu hỏi tr.95: viết kí hiệu hạt nhân vàng (Z = 79, A = 197), helium (Z = 2, A = 4) và nitrogen (Z = 7, A = 14)."]],
       tu: [["symbol", "/ˈsɪmbl/", "kí hiệu"], ["subtract", "/səbˈtrækt/", "trừ"], ["element", "/ˈelɪmənt/", "nguyên tố"]],
-      meo: "Theo SGK KNTT mục II.2 và Câu hỏi 1 tr.95 (ý nghĩa N = A − Z; cách đọc Z, N từ kí hiệu). Ví dụ ²³⁵₉₂U, ⁵⁶₂₆Fe theo trang bài học. Đáp án lệnh: ¹⁹⁷₇₉Au, ⁴₂He, ¹⁴₇N. Câu hỏi nhanh lấy từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 5). Cách đọc tiếng Anh: “carbon-twelve”, “uranium-two-three-five”."
+      meo: "Theo SGK mục II.2 và Câu hỏi 1 tr.95 (ý nghĩa N = A − Z; cách đọc Z, N từ kí hiệu). Ví dụ ²³⁵₉₂U, ⁵⁶₂₆Fe theo trang bài học. Đáp án lệnh: ¹⁹⁷₇₉Au, ⁴₂He, ¹⁴₇N. Câu hỏi nhanh lấy từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 5). Cách đọc tiếng Anh: “carbon-twelve”, “uranium-two-three-five”."
     },
 
     /* ===== 11. II.3 Ví dụ tính số hạt ===== */
@@ -746,7 +746,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Find the number of neutrons in each isotope in the table.", "Tìm số neutron của mỗi đồng vị trong bảng."]],
       tu: [["isotope", "/ˈaɪsətəʊp/", "đồng vị"], ["stable", "/ˈsteɪbl/", "bền"], ["radioactive", "/ˌreɪdiəʊˈæktɪv/", "phóng xạ"], ["deuterium", "/djuːˈtɪəriəm/", "đơteri"]],
-      meo: "Theo SGK KNTT mục II.3 (SGK xếp đồng vị là ý 3 của mục II) và Câu hỏi 2 tr.95; trang bài học Bài 21 (đồng vị hydrogen; ¹²C – ¹⁴C). Nước nặng D₂O ≈ 1,11 g/cm³ so với nước thường 1,00 g/cm³. Câu hỏi nhanh và câu hoiGV thứ hai lấy ý từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 3: đồng vị cùng Z khác N)."
+      meo: "Theo SGK mục II.3 (SGK xếp đồng vị là ý 3 của mục II) và Câu hỏi 2 tr.95; trang bài học Bài 21 (đồng vị hydrogen; ¹²C – ¹⁴C). Nước nặng D₂O ≈ 1,11 g/cm³ so với nước thường 1,00 g/cm³. Câu hỏi nhanh và câu hoiGV thứ hai lấy ý từ PowerPoint Bài 22, phần kiểm tra bài cũ (câu 3: đồng vị cùng Z khác N)."
     },
 
     /* ===== 13. Năng lực số: mô phỏng, đánh giá hình ảnh ===== */

@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí
+/* Bài giảng song ngữ – Vật lí 10 – Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 2 Các qui tắc an toàn trong phòng thực hành Vật lý.pptx" (Google Drive) –
      đã đọc phần chữ: tai nạn trong phòng thí nghiệm (khởi động), Phiếu học tập 1–7 (thiết bị điện, nhiệt, quang; thao tác
@@ -43,7 +43,7 @@ window.BAI_GIANG = {
         { vi: "Thiết bị thật để học sinh quan sát (không cắm điện): máy biến áp nguồn, ampe kế (giới hạn đo 3 A), đồng hồ đo điện đa năng, nhiệt kế, đèn cồn có nắp, thấu kính, kính bảo hộ, găng tay.", en: "Real equipment to look at (not plugged in): a power supply, an ammeter (3 A range), a multimeter, a thermometer, a spirit lamp with its cap, a lens, safety goggles, gloves." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi; đọc trước Bài 2.", en: "Physics 10 textbook, notebook; read Lesson 2 before class." },
+        { vi: "SGK Vật lí 10, vở ghi; đọc trước Bài 2.", en: "Physics 10 textbook, notebook; read Lesson 2 before class." },
         { vi: "Nhóm 4 bạn: bút dạ, giấy A0 hoặc bảng nhóm để làm phiếu học tập.", en: "Groups of four: marker pens and a large sheet or group board for the worksheets." }
       ]
     },
@@ -111,7 +111,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "An extension lead is rated 10 A. An electric kettle is rated 220 V – 1 800 W. (a) Calculate the current taken by one kettle. (b) Is it safe to plug two such kettles into the lead at the same time? Explain.", dap: "(a) I = P/U = 1 800 / 220 ≈ 8.2 A. (b) Two kettles take about 16.4 A, which is more than 10 A. The lead is overloaded, gets hot and can start a fire, so it is not safe." },
           { loai: "giaiThich", de: "In an experiment, two crocodile clips connected to the two terminals of a battery accidentally touch each other. Explain why this is dangerous.", dap: "The clips make a short circuit: the current flows through a path with almost no resistance instead of through the lamp, so the current becomes very large. The wires and the battery get very hot and can cause burns or a fire. Keep the clips apart and switch off the supply before changing the circuit." }
         ],
-        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – Questions) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng); nội dung theo SGK KNTT Bài 2 và Phiếu học tập 1–7 của bài giảng; câu tính dùng công thức P = U·I đã học ở THCS, số liệu do tổ chọn cho sát thực tế, đã tự kiểm tra mọi đáp số."
+        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – Questions) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng); nội dung theo SGK Bài 2 và Phiếu học tập 1–7 của bài giảng; câu tính dùng công thức P = U·I đã học ở THCS, số liệu do tổ chọn cho sát thực tế, đã tự kiểm tra mọi đáp số."
       },
       docCongThuc: [
         ["220 V → 110 V", "two hundred and twenty volts in, one hundred and ten volts out", "The input and output voltages of a voltage converter."],
@@ -275,7 +275,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Mở đầu", en: "Chapter 1. Introduction" },
       tieu: { vi: "Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí", en: "Lesson 2. Safety rules in the physics laboratory" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 2 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 2 (teaching plan)" } }
       ],
       giang: [
@@ -375,7 +375,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “đèn cồn”?", "Từ nào có nghĩa là “đèn cồn”?", "Spirit lamp."], ["What can happen if two crocodile clips touch each other?", "Điều gì có thể xảy ra nếu hai kẹp cá sấu chạm nhau?", "A short circuit (chập mạch)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["laboratory", "/ləˈbɒrətri/", "phòng thí nghiệm"], ["multimeter", "/ˈmʌltimiːtə(r)/", "đồng hồ đo điện đa năng"], ["flammable", "/ˈflæməbl/", "dễ cháy"], ["alternating current", "/ˈɔːltəneɪtɪŋ ˈkʌrənt/", "dòng điện xoay chiều"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (laboratory, multimeter, flammable); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng phiếu ra lớp (câu 3 của danhGia.exit: ghép spirit lamp, short circuit, electric shock, warning sign với nghĩa); còn giờ hoặc đầu tiết sau dùng trò ghép thẻ (slide 18, phần thêm – các cặp đều là từ khoá của bảng). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng (Bài 2 thuộc chương Mở đầu) nên tổ tự soạn bảng từ theo đúng mẫu, dùng thuật ngữ SGK Vật lí 10 Kết nối tri thức."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (laboratory, multimeter, flammable); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng phiếu ra lớp (câu 3 của danhGia.exit: ghép spirit lamp, short circuit, electric shock, warning sign với nghĩa); còn giờ hoặc đầu tiết sau dùng trò ghép thẻ (slide 18, phần thêm – các cặp đều là từ khoá của bảng). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng (Bài 2 thuộc chương Mở đầu) nên tổ tự soạn bảng từ theo đúng mẫu, dùng thuật ngữ SGK Vật lí 10."
     },
 
     /* ===== 5. Khởi động ===== */

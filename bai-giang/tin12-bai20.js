@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 20. Nhóm nghề quản trị thuộc ngành Công nghệ thông tin · Chủ đề 5. Hướng nghiệp với tin học · 2 tiết
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai20.html (theo SGK Tin học 12 KNTT; bảng, hình, ví dụ do trang soạn để tóm tắt và mở rộng).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai20.html (theo SGK Tin học 12; bảng, hình, ví dụ do trang soạn để tóm tắt và mở rộng).
    Chưa đối chiếu với tệp PowerPoint Bài 20 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    slide AI là phần mở rộng; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải; quản trị CSDL và quản lí dự án là ví dụ mở rộng theo trang tóm tắt;
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: tên nghề (network administrator, security specialist, system administrator) và từ bảo mật là tiếng Anh; HS đọc tình huống ngắn bằng tiếng Anh; bảng từ (slide 4), Worksheet 20. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên nghề bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: job names (network administrator, security specialist, system administrator) and security words are English; Ss read short English cases; word list (slide 4), Worksheet 20. New classes: Level 2 – teach in Vietnamese and read job names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 20; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 20; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "administrator", am: "/ədˈmɪnɪstreɪtə/", nghia: "người quản trị", cau: "The network administrator set up the school Wi-Fi." },
         { tu: "security", am: "/sɪˈkjʊərəti/", nghia: "an ninh, bảo mật", cau: "Information security protects customer data." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A school has 40 computers and 10 are not patched. What percentage is at risk?", dap: "10 / 40 = 25%." },
           { loai: "giaiThich", de: "Explain in English why an administrator needs to know the law.", dap: "To follow the rules on information security and personal data, and to know the limits of their own rights." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 20; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 20; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 5. Hướng nghiệp với tin học", en: "Topic 5. Careers in informatics" },
       tieu: { vi: "Bài 20. Nhóm nghề quản trị thuộc ngành Công nghệ thông tin", en: "Lesson 20. IT administration careers" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

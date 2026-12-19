@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 6. Lưu trữ và chia sẻ tệp tin trên Internet · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT tr.32–35 (qua trang tóm tắt tin-hoc/tin11-bai06.html; tên nút Google Drive đã cập nhật theo
+   Nguồn: SGK Tin học 11 tr.32–35 (qua trang tóm tắt tin-hoc/tin11-bai06.html; tên nút Google Drive đã cập nhật theo
    Trung tâm trợ giúp Google, trang tóm tắt kiểm 08/12/2026). Chưa đối chiếu với tệp PowerPoint Bài 6 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết: 1 tiết lí thuyết, 1 tiết thực hành; PPCT có thể chỉ 1 tiết); slide 3 chưa ghi mã
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 6 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và chuyển giao diện Google Drive sang tiếng Anh (New, File upload, Share, Viewer, Commenter, Editor). Lớp khá: Mức 3 – nhóm so sánh hai dịch vụ lưu trữ bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 6 in English. New classes: Level 1 – only the word list and Google Drive in English (New, File upload, Share, Viewer, Commenter, Editor). Stronger classes: Level 3 – groups compare two storage services in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 6 và giao diện tiếng Anh của Google Drive; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 6 và giao diện tiếng Anh của Google Drive; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "cloud storage", am: "/klaʊd ˈstɔːrɪdʒ/", nghia: "lưu trữ đám mây", cau: "Cloud storage keeps your files on servers on the Internet." },
         { tu: "upload", am: "/ˌʌpˈləʊd/", nghia: "tải lên", cau: "Upload the group plan to Google Drive." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A free plan gives 15 GB. Your photos use 9.6 GB and your documents use 2.4 GB. How much space is left?", dap: "15 − (9.6 + 2.4) = 3 GB." },
           { loai: "giaiThich", de: "Explain in English why it is called “cloud storage”.", dap: "Files are kept on the provider's servers somewhere on the Internet; we do not need to know where, and the Internet is often drawn as a cloud." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 6, tr.32–35."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 6, tr.32–35."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", en: "Topic 2. Storing, searching and exchanging information" },
       tieu: { vi: "Bài 6. Lưu trữ và chia sẻ tệp tin trên Internet", en: "Lesson 6. Storing and sharing files on the Internet" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

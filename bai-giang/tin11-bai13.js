@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 13. Cơ sở dữ liệu quan hệ · soạn 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT, trang 64–68 (qua trang tóm tắt tin-hoc/tin11-bai13.html). Chưa đối chiếu với tệp PowerPoint Bài 13 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, trang 64–68 (qua trang tóm tắt tin-hoc/tin11-bai13.html). Chưa đối chiếu với tệp PowerPoint Bài 13 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: LỆCH PPCT – theo ghi chú PPCT ngày 15/12 bài này 3 tiết, bài giảng mới soạn 2 tiết (có thể tách slide 15 Luyện tập và phần Vận dụng kì thi tốt nghiệp sang tiết 3); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng.
    Dữ liệu CSDL âm nhạc và bảng điểm thi lấy theo SGK; tên học sinh là tên ví dụ của SGK. Phần SQL mở rộng của trang tóm tắt để dành cho Bài 14.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 13 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và chỉ ra bản ghi, trường trên bảng. Lớp khá: Mức 3 – nhóm giải thích bằng tiếng Anh khoá chính, khoá ngoài của CSDL học tập. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 13 in English. New classes: Level 1 – only the word list and pointing to records and fields. Stronger classes: Level 3 – groups explain the primary and foreign keys of a school database in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 13; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 13; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "model", am: "/ˈmɒdl/", nghia: "mô hình", cau: "The relational model organises data into tables." },
         { tu: "relational", am: "/rɪˈleɪʃənl/", nghia: "(thuộc) quan hệ", cau: "MySQL is a relational DBMS." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "The Songs table has 6 records, and composer Van Cao wrote 2 of them. If we stored the joined table, how many times would his name be stored? How many times in the Composers table?", dap: "2 times in the joined table; only 1 time in the Composers table." },
           { loai: "giaiThich", de: "Explain in English why we choose data types for fields.", dap: "Data types save storage space and stop wrong data, for example letters in a mark field or 31/02 as a date." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 13."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 13."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu", en: "Topic 4. Introduction to database systems" },
       tieu: { vi: "Bài 13. Cơ sở dữ liệu quan hệ", en: "Lesson 13. Relational databases" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

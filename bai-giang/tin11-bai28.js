@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 28. Tạo ảnh động · 2 tiết (90 phút) · Chủ đề 7
-   Nguồn: SGK Tin học 11 KNTT trang 133–136 (qua trang tóm tắt tin-hoc/tin11-bai28.html, có ghi chú chỗ SGK khác GIMP bản mới:
+   Nguồn: SGK Tin học 11 trang 133–136 (qua trang tóm tắt tin-hoc/tin11-bai28.html, có ghi chú chỗ SGK khác GIMP bản mới:
    ô khoá ở từng lớp, bỏ ô dây xích, Duplicate Layers, nhãn hộp thoại xuất gif). Chưa đối chiếu với tệp PowerPoint Bài 28 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11); hình là sơ đồ giản lược do trang web vẽ.
    Thầy kiểm tra giúp: đáp án câu Blend (15 khung hình trung gian, tính theo mô tả SGK; hộp thoại GIMP có thêm tuỳ chọn có thể cho số khác);
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, giao diện tiếng Anh của GIMP và một phần Worksheet 28. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh. Lớp khá: Mức 3 – HS mô tả các khung hình của một ảnh động bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, GIMP's English interface and part of Worksheet 28. New classes: Level 1 – only the word list and the command names. Stronger classes: Level 3 – Ss describe the frames of an animation in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 28 và giao diện GIMP; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 28 và giao diện GIMP; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "animation", am: "/ˌænɪˈmeɪʃn/", nghia: "ảnh động, hoạt hình", cau: "A gif animation shows frames one after another." },
         { tu: "frame", am: "/freɪm/", nghia: "khung hình", cau: "Each layer becomes one frame." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "An image has 5 layers. You use Blend with 5 intermediate frames. How many intermediate frames does GIMP make (following the textbook)?", dap: "Layer 1 is the background; 4 source layers give 3 changes; 3 × 5 = 15 intermediate frames." },
           { loai: "giaiThich", de: "Explain in English how the 8 frames of the loading icon are made.", dap: "Each frame is a copy of the circle with one stroke in a different colour; the different stroke moves one step clockwise in each new frame, so the circle seems to spin." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 28, trang 133–136; hướng dẫn chính thức GIMP (docs.gimp.org)."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 28, trang 133–136; hướng dẫn chính thức GIMP (docs.gimp.org)."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 28. Tạo ảnh động", en: "Lesson 28. Creating animated images" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 26. Liên kết và thanh điều hướng · Chủ đề 7. Ứng dụng tin học · 2 tiết (bài thực hành Google Sites)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai26.html (theo SGK Tin học 12 KNTT và bài giảng của thầy; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai26.html (theo SGK Tin học 12 và bài giảng của thầy; hình do trang vẽ để tóm tắt).
    Tiếp tục dự án “Việt Nam – Vẻ đẹp tiềm ẩn” của Bài 23–25.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    tên lệnh Google Sites theo trang tóm tắt, có thể khác tuỳ phiên bản; vị trí thanh điều hướng (trên/bên) để thực hành ở Bài 28.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS đọc tên lệnh bằng tiếng Anh (Pages, Add subpage, Hide from navigation, Insert link, Apply), dùng mẫu câu mô tả cấu trúc trang và hướng dẫn tạo liên kết; bảng từ (slide 4), Worksheet 26. Lớp mới làm quen: Mức 2 – giao diện tiếng Việt, đối chiếu tên tiếng Anh. Lớp chuyên sâu: Mức 4 – thuyết trình sơ đồ trang web bằng tiếng Anh.", en: "Level 3: Ss read command names in English (Pages, Add subpage, Hide from navigation, Insert link, Apply) and use phrases to describe site structure and explain links; word list (slide 4), Worksheet 26. New classes: Level 2 – Vietnamese interface with English names alongside. Advanced classes: Level 4 – present the site map in English." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 26; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 26; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "link", am: "/lɪŋk/", nghia: "liên kết", cau: "Click the link to read more." },
         { tu: "subpage", am: "/ˈsʌbpeɪdʒ/", nghia: "trang con", cau: "Ban Don is a subpage of Highlands." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A site has 1 home page, 6 region pages and 2 place pages in each region. How many pages are there?", dap: "1 + 6 + 6 × 2 = 19 pages." },
           { loai: "giaiThich", de: "Explain in English why you should hide a page instead of deleting it.", dap: "Deleting removes the page and its subpages and breaks links; hiding keeps the page so links still work." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 26; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 26; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 26. Liên kết và thanh điều hướng", en: "Lesson 26. Links and the navigation bar" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Dự án: “Việt Nam – Vẻ đẹp tiềm ẩn” · Google Sites · 2 tiết", en: "Project: “Viet Nam – Hidden beauty” · Google Sites · 2 periods" } }
       ],
       giang: [

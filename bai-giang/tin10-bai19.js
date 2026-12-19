@@ -103,7 +103,7 @@ window.BAI_GIANG = {
         ["Listen carefully.", "Các em chú ý lắng nghe."]
       ],
       tu: [["if", "/ɪf/", "nếu"], ["conditional statement", "/kənˈdɪʃənl ˈsteɪtmənt/", "câu lệnh điều kiện"], ["branching", "/ˈbrɑːntʃɪŋ/", "rẽ nhánh"]],
-      meo: "Tên bài trên slide là “Câu lệnh điều kiện if”, còn SGK Kết nối tri thức ghi “Câu lệnh rẽ nhánh if”. Hai cách gọi đều được; thầy/cô có thể nói cả hai để học sinh tra sách không bị lạ."
+      meo: "Tên bài trên slide là “Câu lệnh điều kiện if”, còn SGK ghi “Câu lệnh rẽ nhánh if”. Hai cách gọi đều được; thầy/cô có thể nói cả hai để học sinh tra sách không bị lạ."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -1033,7 +1033,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1043,7 +1043,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc lệnh if thành câu tiếng Anh, ô “Try it” và Worksheet 19. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “If …, … Otherwise, …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading if statements as English sentences, the “Try it” cells and Worksheet 19. Beginner classes: Level 1 – only the word list and the frame “If …, … Otherwise, …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "condition",
@@ -1252,7 +1252,7 @@ window.BAI_GIANG = {
             "dap": "Example: I would test an even number like 8 and an odd number like 7, so both branches run. I would also test 0."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 19 (Câu lệnh rẽ nhánh if)."
+        "nguon": "SGK Tin học 10, Bài 19 (Câu lệnh rẽ nhánh if)."
       },
       "danhGia": {
         "vatLi": [

@@ -1,10 +1,10 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương II. Khí lí tưởng – Bài 8. Mô hình động học phân tử chất khí
+/* Bài giảng song ngữ – Vật lí 12 – Chương II. Khí lí tưởng – Bài 8. Mô hình động học phân tử chất khí
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 10; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 3.1.NC1b, 5.2.NC1b; mục tiêu tích hợp AI (trực quan hoá chuyển động nhiệt, vi mô → vĩ mô); khung 3439 NLc, NLd.
    - PowerPoint bộ KGV: "bai 8_mo_hinh_khi lt.pptx" (khởi động mở lọ nước hoa; Hoạt động SGK tr.34–36 có gợi ý trả lời; Bảng 8.1;
      kết luận ba ý; mô hình khí lí tưởng; trò chơi “Theo dòng thời gian” 5 câu; câu đúng/sai a–d; vận dụng “bạn cuối lớp”; về nhà).
-   - PowerPoint bộ PPTVL 12: "Bài 8- VL12 KNTT MO HINH DHPT CHAT KHI.pptx" (câu hỏi mở đầu “vì sao dùng mô hình khí lí tưởng để dự đoán
+   - PowerPoint bộ PPTVL 12: "Bài 8- VL12 MO HINH DHPT CHAT KHI.pptx" (câu hỏi mở đầu “vì sao dùng mô hình khí lí tưởng để dự đoán
      các định luật chất khí”; CH1–CH7; chú ý về tốc độ trung bình, oxygen ở điều kiện chuẩn cỡ 400 m/s; 4 câu trắc nghiệm vận dụng;
      plasma; ô nhiễm không khí).
    - Trang bài học bai/vl12-b08-mo-hinh-khi.json (tên tiếng Anh, thuật ngữ). Bài này chưa có hình SVG → vẽ mới trong vl12-bai08/
@@ -47,7 +47,7 @@ window.BAI_GIANG = {
         { vi: "Bản tải về của mô phỏng Gas Properties (chạy không cần mạng) nếu lớp không có Internet.", en: "The downloaded Gas Properties simulation (works offline) for classes without Internet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Ôn Bài 1 (cấu trúc của chất, chuyển động Brown trong chất lỏng); mỗi cặp một điện thoại hoặc máy tính có mạng để tìm và chạy mô phỏng.", en: "Review Lesson 1 (structure of matter, Brownian motion in liquids); one phone or computer with Internet per pair." },
         { vi: "Ứng dụng sơ đồ tư duy số (hoặc giấy A3, bút màu) cho sản phẩm 3.1.NC1b.", en: "A digital mind-map app (or A3 paper and coloured pens) for the 3.1.NC1b product." }
       ]
@@ -295,7 +295,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 8. Mô hình động học phân tử chất khí", en: "Lesson 8. The kinetic molecular model of gases" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 10 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 10 (school teaching plan)" } }
       ],
       giang: [

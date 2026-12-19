@@ -18,7 +18,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Ứng dụng tin học", en: "Topic 4. Computer applications" },
       tieu: { vi: "Bài 12. Phần mềm thiết kế đồ hoạ", en: "Lesson 12. Graphic design software" },
       khoi: [
-        { p: { vi: "Tin học 10 · Kết nối tri thức", en: "Informatics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 10", en: "Informatics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [
@@ -946,7 +946,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -956,7 +956,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), tên công cụ và lệnh Inkscape bằng tiếng Anh, thí nghiệm phóng to ảnh và Worksheet 12. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên nút trên màn hình.",
         "en": "Level 2: the word list (slide 3), English Inkscape tool and command names, the zoom experiment and Worksheet 12. Beginner classes: Level 1 – only the word list and the on-screen button names."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "graphic design",
@@ -1165,7 +1165,7 @@ window.BAI_GIANG = {
             "dap": "Example: It should use vector graphics. Vector graphics stay sharp at any size, so the logo looks good on a pen and on a banner."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 12 (Phần mềm thiết kế đồ hoạ)."
+        "nguon": "SGK Tin học 10, Bài 12 (Phần mềm thiết kế đồ hoạ)."
       },
       "danhGia": {
         "vatLi": [

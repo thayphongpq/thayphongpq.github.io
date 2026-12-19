@@ -881,7 +881,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -891,7 +891,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô Python và Worksheet 5 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “p AND q is true when …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, the Python cells and Worksheet 5 in English. Beginner classes: Level 1 – only the word list and the frame “p AND q is true when …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "proposition",
@@ -1100,7 +1100,7 @@ window.BAI_GIANG = {
             "dap": "Example: The lamp is on only when switch A is closed and switch B is closed, so it works like AND."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 5 (Dữ liệu lôgic)."
+        "nguon": "SGK Tin học 10, Bài 5 (Dữ liệu lôgic)."
       },
       "danhGia": {
         "vatLi": [

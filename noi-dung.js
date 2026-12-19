@@ -497,7 +497,7 @@ const DE_THI = [
   { ten: "Đề chính thức TN THPT 2026 - Vật lí (mã đề 0214)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/2026-vat-li-chinh-thuc-0214.txt", thoiGian: 50, ngay: "2026-06-12" },
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Khoa học máy tính", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-cs.txt"], thoiGian: 50, ngay: "2026-06-12" },
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Tin học ứng dụng", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-ict.txt"], thoiGian: 50, ngay: "2026-06-12" },
-  // ----- Tin học 10: đề luyện tập theo bài SGK Kết nối tri thức -----
+  // ----- Tin học 10: đề luyện tập theo bài SGK -----
   { ten: "Bài 1 – Đề 1. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 1 – Đề 2. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 1 – Từ vựng tiếng Anh. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-tu-vung.txt", thoiGian: 10, ngay: "2026-12-17" },
@@ -906,7 +906,7 @@ const BAI_HOC = [
 
   // ----- Bài học song ngữ theo lớp -----
 
-  // Vật lý 10 – theo SGK Vật lí 10 (Kết nối tri thức, bộ thống nhất)
+  // Vật lý 10 – theo SGK Vật lí 10 (bộ sách thống nhất toàn quốc)
   { ten: "Bài 1. Làm quen với Vật lí", tenEn: "Lesson 1. Getting to know Physics", mon: "Vật lý", lop: "10", chuong: "Chương I. Mở đầu", soBai: 1, tep: "bai/vl10-b01-lam-quen-vat-li.json", ngay: "2026-11-19" },
   { ten: "Bài 2. Các quy tắc an toàn trong phòng thực hành Vật lí", tenEn: "Lesson 2. Safety rules in the physics laboratory", mon: "Vật lý", lop: "10", chuong: "Chương I. Mở đầu", soBai: 2, tep: "bai/vl10-b02-an-toan-thuc-hanh.json", ngay: "2026-11-19" },
   { ten: "Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo", tenEn: "Lesson 3. Practical: calculating measurement errors and recording results", mon: "Vật lý", lop: "10", chuong: "Chương I. Mở đầu", soBai: 3, tep: "bai/vl10-b03-sai-so-phep-do.json", ngay: "2026-11-19" },
@@ -941,7 +941,7 @@ const BAI_HOC = [
   { ten: "Bài 32. Lực hướng tâm và gia tốc hướng tâm", tenEn: "Lesson 32. Centripetal force and centripetal acceleration", mon: "Vật lý", lop: "10", chuong: "Chương VI. Chuyển động tròn đều", soBai: 32, tep: "bai/vl10-b32-luc-huong-tam.json", ngay: "2026-11-19" },
   { ten: "Bài 33. Biến dạng của vật rắn", tenEn: "Lesson 33. Deformation of solids", mon: "Vật lý", lop: "10", chuong: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng", soBai: 33, tep: "bai/vl10-b33-bien-dang-vat-ran.json", ngay: "2026-11-19" },
   { ten: "Bài 34. Khối lượng riêng. Áp suất chất lỏng", tenEn: "Lesson 34. Density. Liquid pressure", mon: "Vật lý", lop: "10", chuong: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng", soBai: 34, tep: "bai/vl10-b34-ap-suat-chat-long.json", ngay: "2026-11-19" },
-  // Vật lý 11 – theo SGK Vật lí 11 (Kết nối tri thức)
+  // Vật lý 11 – theo SGK Vật lí 11
   { ten: "Bài 1. Dao động điều hoà", tenEn: "Lesson 1. Simple harmonic motion", mon: "Vật lý", lop: "11", chuong: "Chương I. Dao động", soBai: 1, tep: "bai/vl11-dao-dong-dieu-hoa.json", ngay: "2026-11-19" },
   { ten: "Bài 2. Mô tả dao động điều hoà", tenEn: "Lesson 2. Describing simple harmonic motion", mon: "Vật lý", lop: "11", chuong: "Chương I. Dao động", soBai: 2, tep: "bai/vl11-b02-mo-ta-dao-dong.json", ngay: "2026-11-19" },
   { ten: "Bài 3. Vận tốc, gia tốc trong dao động điều hoà", tenEn: "Lesson 3. Velocity and acceleration in simple harmonic motion", mon: "Vật lý", lop: "11", chuong: "Chương I. Dao động", soBai: 3, tep: "bai/vl11-b03-van-toc-gia-toc.json", ngay: "2026-11-19" },
@@ -968,7 +968,7 @@ const BAI_HOC = [
   { ten: "Bài 24. Nguồn điện", tenEn: "Lesson 24. Sources of electromotive force", mon: "Vật lý", lop: "11", chuong: "Chương IV. Dòng điện. Mạch điện", soBai: 24, tep: "bai/vl11-b24-nguon-dien.json", ngay: "2026-11-19" },
   { ten: "Bài 25. Năng lượng và công suất điện", tenEn: "Lesson 25. Electrical energy and power", mon: "Vật lý", lop: "11", chuong: "Chương IV. Dòng điện. Mạch điện", soBai: 25, tep: "bai/vl11-b25-nang-luong-cong-suat-dien.json", ngay: "2026-11-19" },
   { ten: "Bài 26. Thực hành: Đo suất điện động và điện trở trong của pin điện hoá", tenEn: "Lesson 26. Practical: measuring the emf and internal resistance of an electrochemical cell", mon: "Vật lý", lop: "11", chuong: "Chương IV. Dòng điện. Mạch điện", soBai: 26, tep: "bai/vl11-b26-thuc-hanh-suat-dien-dong.json", ngay: "2026-11-22" },
-  // Vật lý 12 – theo SGK Vật lí 12 (Kết nối tri thức)
+  // Vật lý 12 – theo SGK Vật lí 12
   { ten: "Bài 1. Cấu trúc của chất. Sự chuyển thể", tenEn: "Lesson 1. The structure of matter. Changes of state", mon: "Vật lý", lop: "12", chuong: "Chương I. Vật lí nhiệt", soBai: 1, tep: "bai/vl12-b01-cau-truc-chat.json", ngay: "2026-11-19" },
   { ten: "Bài 2. Nội năng. Định luật I của nhiệt động lực học", tenEn: "Lesson 2. Internal energy. The first law of thermodynamics", mon: "Vật lý", lop: "12", chuong: "Chương I. Vật lí nhiệt", soBai: 2, tep: "bai/vl12-b02-noi-nang.json", ngay: "2026-11-19" },
   { ten: "Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế", tenEn: "Lesson 3. Temperature. Temperature scales – thermometers", mon: "Vật lý", lop: "12", chuong: "Chương I. Vật lí nhiệt", soBai: 3, tep: "bai/vl12-b03-nhiet-do.json", ngay: "2026-11-19" },

@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương III. Điện trường – Bài 16. Lực tương tác giữa các điện tích
+/* Bài giảng song ngữ – Vật lí 11 – Chương III. Điện trường – Bài 16. Lực tương tác giữa các điện tích
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 16. Lực tương tác giữa hai điện tích.pptx" (Drive, 30 MB, đọc được chữ): thí nghiệm mở đầu
+   - PowerPoint của thầy: "VL11 Bài 16. Lực tương tác giữa hai điện tích.pptx" (Drive, 30 MB, đọc được chữ): thí nghiệm mở đầu
      (vật nào nhiễm điện, cách kiểm tra); CH1–CH3 (thước nhựa A, B đẩy nhau; A và thuỷ tinh C hút nhau; cách biết vật nhiễm điện);
      CH4, CH5 (vẽ vectơ lực Hình 16.2, ba điện tích ở đỉnh tam giác đều); ví dụ sơn tĩnh điện, lọc khí thải bụi tĩnh điện;
      kết luận hai loại điện tích; II. Định luật Coulomb (đơn vị điện tích, điện tích điểm, phát biểu, F = k|q₁q₂|/r², k = 9·10⁹,
      k = 1/(4πε₀), ε₀ = 8,85·10⁻¹²); III. Bài tập (bài tập ví dụ – mất nội dung khi đọc; 10 câu trắc nghiệm luyện tập);
      câu hỏi định hướng 2 chủ đề (Sơn tĩnh điện; Lọc khí thải bụi nhờ tĩnh điện).
-   - SGK Vật lí 11 KNTT tr.61–64 (đọc chữ OCR của tệp PDF trên Drive): câu hỏi mở đầu, thí nghiệm Hình 16.1, Hình 16.2, câu hỏi
+   - SGK Vật lí 11 tr.61–64 (đọc chữ OCR của tệp PDF trên Drive): câu hỏi mở đầu, thí nghiệm Hình 16.1, Hình 16.2, câu hỏi
      đề xuất phương án thí nghiệm, Hình 16.3 (Charles Coulomb 1736–1806), Hình 16.4 (cân xoắn), biểu thức (16.1)–(16.3),
      Em có biết (hằng số điện môi ε), câu hỏi 1–3, Bài tập ví dụ (9,45·10⁻⁷ C; 10 cm; 0,8 N; 0,2 N; 0,4 N), Bài tập luyện tập 1–4,
      Em đã học, Em có biết (sơn tĩnh điện Hình 16.6), Em có thể (máy lọc không khí Hình 16.7).
@@ -55,7 +55,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập (Worksheet 16); bảng phụ vẽ sơ đồ lực; tệp bảng tính mẫu (cột q₁, q₂, r, F).", en: "The vocabulary list and Worksheet 16; a mini-board for force diagrams; a sample spreadsheet (columns q₁, q₂, r, F)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
         { vi: "Ôn sự nhiễm điện (KHTN 8): cọ xát, hai loại điện tích, cấu tạo nguyên tử; đọc trước SGK tr.61–64.", en: "Review charging by friction, the two kinds of charge and the atom (Science 8); read pages 61–64." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để tìm kiếm hình ảnh, video và dùng Padlet/Google Docs.", en: "One phone or computer per group (if possible) to search for images and videos and to use Padlet/Google Docs." }
       ]
@@ -298,7 +298,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 16. Lực tương tác giữa các điện tích", en: "Lesson 16. Forces between electric charges" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 19–20 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 19–20 (school teaching plan)" } }
       ],
       giang: [

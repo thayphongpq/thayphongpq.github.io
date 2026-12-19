@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm
+/* Bài giảng song ngữ – Vật lí 10 – Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 30. Thực hành Xác định động lượng của vật trước và sau va chạm.pptx"
      (Google Drive) – đã đọc phần chữ và hai bảng số liệu mẫu (Bảng 30.1, 30.2). Hình trong PowerPoint bị mất → vẽ lại sơ đồ.
@@ -42,7 +42,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập thiết kế phương án (4 câu); mẫu Bảng 30.1, 30.2; mẫu báo cáo thực hành; thẻ ghép Anh – Việt, thẻ Đúng/Sai.", en: "The planning worksheet (4 questions); blank Tables 30.1 and 30.2; the report template; word cards and TRUE/FALSE cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 28, 29 (p = mv, hệ kín, định luật bảo toàn động lượng).", en: "Physics 10 textbook, notebook, calculator; review Lessons 28 and 29 (p = mv, closed systems, conservation of momentum)." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay; ôn Bài 28, 29 (p = mv, hệ kín, định luật bảo toàn động lượng).", en: "Physics 10 textbook, notebook, calculator; review Lessons 28 and 29 (p = mv, closed systems, conservation of momentum)." },
         { vi: "Mỗi nhóm một điện thoại/máy tính có ứng dụng bảng tính (Excel/Google Trang tính) để nhập số liệu, vẽ biểu đồ; giấy kẻ ô nếu không có máy.", en: "One phone or computer with a spreadsheet app per group for data and charts; graph paper if there is no device." }
       ]
     },
@@ -293,7 +293,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương V. Động lượng", en: "Chapter 5. Momentum" },
       tieu: { vi: "Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm", en: "Lesson 30. Practical: determining the momentum of objects before and after a collision" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 30 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 30 (teaching plan)" } }
       ],
       giang: [

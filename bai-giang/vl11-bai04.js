@@ -1,10 +1,10 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương I. Dao động – Bài 4. Bài tập về dao động điều hoà
+/* Bài giảng song ngữ – Vật lí 11 – Chương I. Dao động – Bài 4. Bài tập về dao động điều hoà
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy (thư mục Drive VL11 KNTT), bài có 2 tệp, gộp thành một bài giảng:
-     + "VL11 KNTT Bài 4. Bài tập về dao động điều hòa. Phần 1.pptx" (2,6 MB): ôn tập lí thuyết dao động điều hoà – trò chơi
+   - PowerPoint của thầy (thư mục Drive VL11), bài có 2 tệp, gộp thành một bài giảng:
+     + "VL11 Bài 4. Bài tập về dao động điều hòa. Phần 1.pptx" (2,6 MB): ôn tập lí thuyết dao động điều hoà – trò chơi
        “Những người nổi tiếng này sẽ đặt câu hỏi cho em”, 6 câu hỏi, trả lời đúng được bốc thăm quà. Đọc được chữ câu 1, 3, 4, 5;
        câu 2 và câu 6 nằm trong hình nên không đọc được → bài giảng tự soạn câu 2, 6 (xem slide 6).
-     + "VL11 KNTT Bài 4. Bài tập về dao động điều hòa. Phần 2.pptx" (3,4 MB): nội dung bài (ôn tập lí thuyết – khăn trải bàn, vấn đáp –
+     + "VL11 Bài 4. Bài tập về dao động điều hòa. Phần 2.pptx" (3,4 MB): nội dung bài (ôn tập lí thuyết – khăn trải bàn, vấn đáp –
        Blooket), Phiếu học tập 1 (x = 10cos(4πt − π/3) cm, câu a–d), Phiếu học tập 2 (đề nằm trong hình, không đọc được),
        Phiếu học tập 3 (đồ thị x, v, a), Blooket 10 câu, luyện tập bài trang 18, 19 SGK, thực hành nhóm với đồng hồ quả lắc, dặn dò.
    - Phụ lục III Vật lí 11: Bài 4 – 3 tiết, tuần 4–5, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính;
@@ -13,7 +13,7 @@
      mục tiêu AI: đạo đức học tập, dùng AI như trợ lí thông minh để kiểm chứng kết quả, tối ưu cách giải; khung 3439: NLb (liêm chính
      học thuật khi dùng công cụ giải bài bằng AI, đề xuất quy tắc dùng AI có trách nhiệm), NLc (dùng chatbot phân tích bài toán phức hợp,
      cải tiến câu lệnh để nhận lời giải chính xác).
-   - SGK Vật lí 11 KNTT, Bài 4 tr.17–19 (đọc trang sách bằng Drive viewer, PDF trang 18–20): Ví dụ 1, 2, 3 (Hình 4.1), Bài tập luyện tập 1–4
+   - SGK Vật lí 11, Bài 4 tr.17–19 (đọc trang sách bằng Drive viewer, PDF trang 18–20): Ví dụ 1, 2, 3 (Hình 4.1), Bài tập luyện tập 1–4
      (Hình 4.2 bàn xoay – con lắc, Hình 4.3 đồ thị li độ – thời gian), “Em đã học”, “Em có thể”.
    - Tài liệu tập huấn dạy học Vật lí bằng tiếng Anh – Tập 2, Lớp 11 (Bộ GD&ĐT): KHÔNG có bảng từ vựng cho Lesson 4 (bài bài tập) →
      bảng từ slide 4 tự soạn theo mẫu; 6 từ lấy đúng câu của bảng Lesson 1, 2 (amplitude, displacement, period, frequency, phase difference,
@@ -58,7 +58,7 @@ window.BAI_GIANG = {
         { vi: "Bảng phấn để vẽ đường tròn lượng giác; lời giải mẫu của chatbot in sẵn cho lớp không có mạng (slide 21).", en: "A board for drawing the phase circle; a printed sample chatbot solution for classes without Internet (slide 21)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay (biết chuyển chế độ rad).", en: "Physics 11 textbook, notebook, a calculator (able to switch to radian mode)." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay (biết chuyển chế độ rad).", en: "Physics 11 textbook, notebook, a calculator (able to switch to radian mode)." },
         { vi: "Ôn Bài 1–3: phương trình dao động, chu kì, tần số, tần số góc, pha, vận tốc, gia tốc.", en: "Review Lessons 1–3: the equation of motion, period, frequency, angular frequency, phase, velocity and acceleration." },
         { vi: "Mỗi nhóm một điện thoại có đồng hồ bấm giây (đo chu kì đồng hồ quả lắc hoặc con lắc tự làm).", en: "One phone with a stopwatch per group (to time a pendulum clock or a home-made pendulum)." }
       ]
@@ -289,7 +289,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 4. Bài tập về dao động điều hoà", en: "Lesson 4. Problems on simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 4–5 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 4–5 (school teaching plan)" } }
       ],
       giang: [

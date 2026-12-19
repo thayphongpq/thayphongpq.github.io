@@ -4,7 +4,7 @@
    dich: chữ tiếng Việt trên slide PowerPoint -> bản tiếng Anh hiện bên dưới (chế độ VI+EN) hoặc thay thế (EN).
    giang: [câu tiếng Anh, nghĩa tiếng Việt]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời];
    lenh: câu lệnh lớp học; tu: [thuật ngữ, IPA, nghĩa]; meo: gợi ý dạy học.
-   Bài hướng nghiệp (Chủ đề 6), nội dung theo SGK Kết nối tri thức tr. 156–159. */
+   Bài hướng nghiệp (Chủ đề 6), nội dung theo SGK tr. 156–159. */
 window.BAI_GIANG = {
   ma: "tin10-bai33",
   pptx: "tin10-bai33/",
@@ -1094,7 +1094,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi; tìm trước một poster em thích.",
+          "vi": "SGK Tin học 10, vở ghi; tìm trước một poster em thích.",
           "en": "Informatics 10 textbook, notebook; find a poster you like before class."
         }
       ]
@@ -1104,7 +1104,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả một thiết kế và nói về nghề nghiệp bằng tiếng Anh, Worksheet 33. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “I want to be a … because …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing a design and talking about jobs in English, Worksheet 33. Beginner classes: Level 1 – only the word list and the frame “I want to be a … because …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "graphic design",
@@ -1313,7 +1313,7 @@ window.BAI_GIANG = {
             "dap": "Example: Yes, I would. I love drawing and I am good at using design software."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 33 (Nghề thiết kế đồ hoạ máy tính)."
+        "nguon": "SGK Tin học 10, Bài 33 (Nghề thiết kế đồ hoạ máy tính)."
       },
       "danhGia": {
         "vatLi": [

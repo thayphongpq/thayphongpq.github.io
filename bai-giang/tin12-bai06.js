@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 6. Giao tiếp và ứng xử trong không gian mạng · Chủ đề 3 · 2 tiết (PPCT 2LT)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai06.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai06.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ
    (năng lực số 1.1.NC1a, 2.1.NC1a, 2.3.NC1b; AI 12.A3.1, 12.B2.1, 12.B3.1).
    Chưa đối chiếu với tệp PowerPoint Bài 6 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: Luật An ninh mạng 2018 và Quyết định 874/QĐ-BTTTT (2021) là phần mở rộng của trang tóm tắt; slide AI (chatbot,
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, bảng ưu, nhược điểm và tình huống bằng tiếng Anh, Worksheet 6. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ. Lớp khá: Mức 3 – HS viết thư điện tử bằng tiếng Anh (slide 16). Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, the pros and cons table and situations in English, Worksheet 6. New classes: Level 1 – only the word list. Stronger classes: Level 3 – Ss write the email in English (slide 16). Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 6; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 6; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "cyberspace", am: "/ˈsaɪbəspeɪs/", nghia: "không gian mạng", cau: "People meet and talk in cyberspace every day." },
         { tu: "non-verbal cue", am: "/ˌnɒn ˈvɜːbl kjuː/", nghia: "tín hiệu phi ngôn ngữ", cau: "Text messages have no non-verbal cues." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A rumour is shared by 3 people, and each new person shares it with 3 more every hour. How many new people receive it in the third hour?", dap: "3 × 3 × 3 = 27 new people in the third hour; fake news spreads very fast." },
           { loai: "giaiThich", de: "Explain in English why misunderstandings happen more often in text messages.", dap: "Text messages have no facial expressions, gestures or tone of voice, so a joke can look serious or rude." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 6; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 6; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số", en: "Topic 3. Ethics, law and culture in the digital environment" },
       tieu: { vi: "Bài 6. Giao tiếp và ứng xử trong không gian mạng", en: "Lesson 6. Communication and behaviour in cyberspace" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

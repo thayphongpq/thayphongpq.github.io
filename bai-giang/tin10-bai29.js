@@ -20,7 +20,7 @@ window.BAI_GIANG = {
       hd: { vi: "Tin học 10 · Bài 29", en: "Computer Science 10 · Lesson 29" },
       tieu: { vi: "Bài 29. Nhận biết lỗi chương trình", en: "Lesson 29. Recognising program errors" },
       khoi: [
-        { p: { vi: "Tin học 10 · Kết nối tri thức với cuộc sống", en: "Computer Science 10 · Kết nối tri thức (Connecting Knowledge with Life)" } },
+        { p: { vi: "Tin học 10", en: "Computer Science 10" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [
@@ -958,7 +958,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -968,7 +968,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc thông báo lỗi Python bằng tiếng Anh, ô “Try it” và Worksheet 29. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “This is a … error”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading Python error messages in English, the “Try it” cells and Worksheet 29. Beginner classes: Level 1 – only the word list and the frame “This is a … error”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "syntax error",
@@ -1177,7 +1177,7 @@ window.BAI_GIANG = {
             "dap": "Example: An exception stops the program and shows an error message. A logic error gives no message, but the result is wrong."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 29 (Nhận biết lỗi chương trình). Bài này soạn mới, không có PowerPoint gốc."
+        "nguon": "SGK Tin học 10, Bài 29 (Nhận biết lỗi chương trình). Bài này soạn mới, không có PowerPoint gốc."
       },
       "danhGia": {
         "vatLi": [

@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 4. Bên trong máy tính · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT tr.21–26 (qua trang tóm tắt tin-hoc/tin11-bai04.html). Chưa đối chiếu với tệp PowerPoint Bài 4
+   Nguồn: SGK Tin học 11 tr.21–26 (qua trang tóm tắt tin-hoc/tin11-bai04.html). Chưa đối chiếu với tệp PowerPoint Bài 4
    (không tìm thấy trên Drive). Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT (tổ chưa đối chiếu), chỉ mô tả việc làm;
    slide 16 (bộ xử lí thần kinh NPU cho AI) là mở rộng ngoài SGK.
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 4 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và cách đọc thông số “three point two gigahertz, eight cores”. Lớp khá: Mức 3 – nhóm giới thiệu bằng tiếng Anh cấu hình máy tính của phòng tin. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 4 in English. New classes: Level 1 – only the word list and reading specifications aloud (“three point two gigahertz, eight cores”). Stronger classes: Level 3 – groups present the specifications of a lab computer in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 4 (SGK có sẵn thuật ngữ tiếng Anh CPU, ALU, Control Unit, register, cache, core, RAM, ROM, logic gate); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 4 (SGK có sẵn thuật ngữ tiếng Anh CPU, ALU, Control Unit, register, cache, core, RAM, ROM, logic gate); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "mainboard (motherboard)", am: "/ˈmeɪnbɔːd/", nghia: "bảng mạch chính", cau: "All the parts inside a computer are connected to the mainboard." },
         { tu: "central processing unit (CPU)", am: "/ˈsentrəl ˈprəʊsesɪŋ ˈjuːnɪt/", nghia: "bộ xử lí trung tâm", cau: "The CPU carries out the instructions of computer programs." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Work out 1010 + 101 in binary and check it in decimal.", dap: "1111; 10 + 5 = 15." },
           { loai: "giaiThich", de: "Explain in English why the carry of a two-bit addition equals x AND y.", dap: "The carry is 1 only when both x and y are 1, which is exactly the AND operation." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 4, tr.21–26."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 4, tr.21–26."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 4. Bên trong máy tính", en: "Lesson 4. Inside the computer" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

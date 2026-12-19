@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương I. Vật lí nhiệt – Bài 4. Nhiệt dung riêng
+/* Bài giảng song ngữ – Vật lí 12 – Chương I. Vật lí nhiệt – Bài 4. Nhiệt dung riêng
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 4–5; yêu cầu cần đạt,
      năng lực số 1.3.NC1a, 2.4.NC1a, 3.2.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
@@ -47,7 +47,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (4 câu); mẫu bảng số liệu τ – t – P; giấy kẻ ô hoặc tệp bảng tính mẫu có số liệu PPTVL 12.", en: "The worksheet (4 questions); a τ – t – P data table; graph paper or a spreadsheet with the PPTVL 12 data." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Ôn Bài 2, Bài 3 (nội năng, nhiệt độ, thang Kelvin); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính), Padlet hoặc Google Slides.", en: "Review Lessons 2 and 3 (internal energy, temperature, the Kelvin scale); one phone or computer per group with a spreadsheet, Padlet or Google Slides." }
       ]
     },
@@ -277,7 +277,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 4. Nhiệt dung riêng", en: "Lesson 4. Specific heat capacity" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 4–5 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 4–5 (school teaching plan)" } }
       ],
       giang: [

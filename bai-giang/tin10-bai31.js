@@ -1072,7 +1072,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1082,7 +1082,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả các bước viết chương trình bằng tiếng Anh, ô “Try it” và Worksheet 31. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “The input is …; the output is …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing the steps of writing a program in English, the “Try it” cells and Worksheet 31. Beginner classes: Level 1 – only the word list and the frame “The input is …; the output is …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "define the problem",
@@ -1291,7 +1291,7 @@ window.BAI_GIANG = {
             "dap": "Example: First, define the problem. Second, describe the algorithm. Third, write the program. Finally, test and debug it."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 31 (Thực hành viết chương trình đơn giản)."
+        "nguon": "SGK Tin học 10, Bài 31 (Thực hành viết chương trình đơn giản)."
       },
       "danhGia": {
         "vatLi": [

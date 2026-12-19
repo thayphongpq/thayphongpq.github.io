@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương II. Sóng – Bài 14. Bài tập về sóng
+/* Bài giảng song ngữ – Vật lí 11 – Chương II. Sóng – Bài 14. Bài tập về sóng
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 14. Bài tập về sóng.pptx" (1,7 MB, Drive thư mục VL11 KNTT) – đọc được chữ: trò chơi
+   - PowerPoint của thầy: "VL11 Bài 14. Bài tập về sóng.pptx" (1,7 MB, Drive thư mục VL11) – đọc được chữ: trò chơi
      “Tìm ngôi sao may mắn” (6 ngôi sao: 5 câu hỏi ôn tập + 1 ngôi sao may mắn, 10 điểm/5 điểm, 4 nhóm); I. Các ví dụ (Ví dụ 1–4 SGK);
      II. Bài tập luyện tập (Bài 1, 2, 3 SGK); III. Luyện tập trắc nghiệm (Câu 1–5 và Câu 9 đọc được; Câu 6–8 nằm trong hình, không đọc
      được); IV. Bài tập về nhà (dây đàn 60 cm – nốt La 220 Hz; tiếng gõ đường ray 1376 m – 3,5 s). Công thức và đồ thị trong PPT là hình
@@ -11,7 +11,7 @@
      phương án phân tích đồ thị qua công cụ số để cùng phản biện); mục tiêu AI: dùng AI như trợ lí học tập cá nhân hoá để kiểm chứng kết
      quả, rèn tư duy phản biện; khung 3439: NLb (liêm chính học thuật khi dùng chatbot giải bài toán sóng; đề xuất quy tắc dùng AI có
      trách nhiệm), NLc (cải tiến câu lệnh để nhận lời giải thích chính xác, chuyên sâu về chồng chất sóng).
-   - SGK Vật lí 11 KNTT, Bài 14 tr.55–57 (chữ OCR của Drive): câu mở bài, Ví dụ 1–4 (Hình 14.1), Bài tập luyện tập 1–3 (Hình 14.2),
+   - SGK Vật lí 11, Bài 14 tr.55–57 (chữ OCR của Drive): câu mở bài, Ví dụ 1–4 (Hình 14.1), Bài tập luyện tập 1–3 (Hình 14.2),
      “Em đã học”, “Em có thể”.
    - Tài liệu tập huấn dạy học Vật lí bằng tiếng Anh – Tập 2, Lớp 11 (Bộ GD&ĐT): có “Worksheet 14: Revision – Waves” (ví dụ mẫu sóng âm
      192 Hz và 9 bài luyện tập) nhưng KHÔNG có bảng từ vựng riêng cho Bài 14 → bảng từ slide 4 ghép từ các bảng của Bộ: frequency,
@@ -22,7 +22,7 @@
    - Hình: 5 hình SVG vẽ mới trong bai-giang/vl11-bai14/ (hinh-14-1.svg = Hình 14.1, hinh-14-2.svg = Hình 14.2, dap-an-bai-2c.svg = đồ thị
      đáp án Bài 2c, lo-xo-song-dung.svg = Bài 1, van-trung.svg = Ví dụ 4).
    ĐÃ BỎ / ĐÃ SỬA / THẦY CẦN XEM LẠI
-   - PPT ghi câu hỏi ôn tập 3, 4 và Câu 9 về giao thoa ÁNH SÁNG, Bài 3 và Ví dụ 4 dùng khe Young – đúng như SGK KNTT (Bài 12 có giao thoa
+   - PPT ghi câu hỏi ôn tập 3, 4 và Câu 9 về giao thoa ÁNH SÁNG, Bài 3 và Ví dụ 4 dùng khe Young – đúng như SGK (Bài 12 có giao thoa
      ánh sáng). Giữ nguyên.
    - Hình 14.1 và 14.2: chữ OCR chỉ đọc được các vạch (14.1: u = 4, 2, −2, −4, −6 cm; x = 10…25 cm; 14.2: u = ±6 cm, x = 50, 100 cm).
      Hình vẽ lại: 14.1 biên độ 4 cm, sóng đã truyền tới R (x = 20 cm), O ở x = 0, P ở 5 cm, Q ở 10 cm (khớp lời giải SGK: Q cách R 1λ,
@@ -55,7 +55,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (hoặc bảng kẻ sẵn trên giấy A0 cho lớp không có máy) để nhập dữ liệu đọc từ đồ thị; lời giải mẫu của chatbot in sẵn (slide 19).", en: "A sample spreadsheet file (or a table drawn on A0 paper for classes without computers) for data read from graphs; a printed sample chatbot solution (slide 19)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, a calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, a calculator." },
         { vi: "Ôn Bài 8, 12, 13: các đại lượng đặc trưng của sóng, v = λf, giao thoa ánh sáng (khoảng vân i = λD/a), sóng dừng.", en: "Review Lessons 8, 12 and 13: wave quantities, v = λf, light interference (fringe spacing i = λD/a) and standing waves." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có ứng dụng bảng tính (nếu có).", en: "One phone or computer with a spreadsheet app per group (if available)." }
       ]
@@ -266,7 +266,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 14. Bài tập về sóng", en: "Lesson 14. Problems on waves" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 15–16 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 15–16 (school teaching plan)" } }
       ],
       giang: [

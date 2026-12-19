@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 16. Định luật 3 Newton
+/* Bài giảng song ngữ – Vật lí 10 – Bài 16. Định luật 3 Newton
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 16 Dinh luat III Niuton.ppt" (định dạng .ppt cũ, Google Drive). Công cụ đọc chữ
      của Drive không đọc được .ppt; đã tải tệp về, chuyển sang .pptx/PDF bằng LibreOffice để đọc chữ và xem ảnh các slide.
@@ -7,7 +7,7 @@
      xuất hiện, điểm đặt, phương, chiều, độ lớn); 3. Lực và phản lực (xuất hiện và mất đi đồng thời, hai lực trực đối,
      không cân bằng nhau; hình vật trên mặt bàn với N, P, P′); Vận dụng: Câu 1 bàn đạp xuất phát, Câu 2 chèo thuyền;
      ôn tập chủ đề ba định luật: BT1–BT3, Câu 1–7.
-     Hình và công thức trong PowerPoint chỉ xem được qua ảnh; công thức F⃗_BA = −F⃗_AB viết lại theo SGK KNTT.
+     Hình và công thức trong PowerPoint chỉ xem được qua ảnh; công thức F⃗_BA = −F⃗_AB viết lại theo SGK.
    - Phụ lục I và Phụ lục III: 1 tiết, tuần 14; năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a; mục tiêu tích hợp AI;
      khung 3439 NLc, NLb.
    - Trang bài học bai/vl10-b16-dinh-luat-3-newton.json (tên tiếng Anh của bài, ví dụ quả táo – Trái Đất, hai bạn trượt ván).
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập so sánh F⃗_AB và F⃗_BA (bảng 5 dòng ở slide 7); bảng phụ vẽ quyển sách trên bàn.", en: "A worksheet comparing F⃗_AB and F⃗_BA (the 5-row table on slide 7); a board with the book-on-a-table diagram." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Ôn định luật 1, định luật 2 Newton (Bài 14, 15); mỗi nhóm một điện thoại để đăng bài lên Padlet (làm ở nhà nếu lớp không có mạng).", en: "Review Newton's first and second laws (Lessons 14, 15); one phone per group to post on Padlet (at home if there is no Internet in class)." }
       ]
     },
@@ -274,7 +274,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 16. Định luật 3 Newton", en: "Lesson 16. Newton's third law" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 14 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 14 (teaching plan)" } }
       ],
       giang: [
@@ -907,7 +907,7 @@ window.BAI_GIANG = {
       hoiGV: [["State the third law in one sentence.", "Phát biểu định luật 3 trong một câu.", "When A exerts a force on B, B exerts an equal and opposite force on A."]],
       lenh: [["Write down your homework.", "Ghi bài tập về nhà."]],
       tu: [["mind map", "/ˈmaɪnd mæp/", "sơ đồ tư duy"]],
-      meo: "Sơ đồ tư duy ba định luật theo phẩm chất “chăm chỉ” của Phụ lục I; sơ đồ lực vẽ bằng công cụ số theo năng lực 3.1.NC1a. Tên Bài 17 theo SGK KNTT: “Trọng lực và lực căng” (trùng tên tệp PowerPoint Bài 17 của thầy)."
+      meo: "Sơ đồ tư duy ba định luật theo phẩm chất “chăm chỉ” của Phụ lục I; sơ đồ lực vẽ bằng công cụ số theo năng lực 3.1.NC1a. Tên Bài 17 theo SGK: “Trọng lực và lực căng” (trùng tên tệp PowerPoint Bài 17 của thầy)."
     },
     /* ===== Kết thúc ===== */
     {

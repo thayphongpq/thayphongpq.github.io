@@ -17,7 +17,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1 · Máy tính và xã hội tri thức", en: "Topic 1 · Computers and the knowledge society" },
       tieu: { vi: "Bài 2. Vai trò của thiết bị thông minh và tin học đối với xã hội", en: "Lesson 2. The role of smart devices and informatics in society" },
       khoi: [
-        { p: { vi: "Tin học 10 · Kết nối tri thức · 2 tiết", en: "Informatics 10 · Connecting knowledge with life · 2 periods" } }
+        { p: { vi: "Tin học 10 · 2 tiết", en: "Informatics 10 · Connecting knowledge with life · 2 periods" } }
       ],
       giang: [
         ["Good morning, class. Please sit down.", "Chào cả lớp. Các em ngồi xuống."],
@@ -990,7 +990,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook (Connecting knowledge with life), notebook."
         }
       ]
@@ -1000,7 +1000,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ và Worksheet 2 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “A smart device can …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk and Worksheet 2 in English. Beginner classes: Level 1 – only the word list and the frame “A smart device can …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "smart device",
@@ -1209,7 +1209,7 @@ window.BAI_GIANG = {
             "dap": "Example: Doctors would find diseases more slowly. Patients' records would be lost more easily."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 2 (Vai trò của thiết bị thông minh và tin học đối với xã hội)."
+        "nguon": "SGK Tin học 10, Bài 2 (Vai trò của thiết bị thông minh và tin học đối với xã hội)."
       },
       "danhGia": {
         "vatLi": [

@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 24. Xây dựng phần đầu trang web · Chủ đề 7. Ứng dụng tin học · 2 tiết (bài thực hành Google Sites)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai24.html (theo SGK Tin học 12 KNTT; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai24.html (theo SGK Tin học 12; hình do trang vẽ để tóm tắt).
    Tiếp tục dự án “Việt Nam – Vẻ đẹp tiềm ẩn” của Bài 23.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    tên mục ghi theo giao diện tiếng Việt của Google Sites (kèm tên tiếng Anh) như trang tóm tắt; Google hay đổi giao diện nên có thể khác;
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS đọc tên nút Google Sites bằng tiếng Anh (Blank, Add logo, Header type, Preview, Publish), dùng mẫu câu hướng dẫn thao tác và nhận xét phần đầu trang; bảng từ (slide 4), Worksheet 24. Lớp mới làm quen: Mức 2 – dùng giao diện tiếng Việt, đối chiếu tên tiếng Anh. Lớp chuyên sâu: Mức 4 – đổi giao diện Google Sites sang tiếng Anh, làm cả bài.", en: "Level 3: Ss read Google Sites buttons in English (Blank, Add logo, Header type, Preview, Publish) and use phrases to give instructions and comment on headers; word list (slide 4), Worksheet 24. New classes: Level 2 – use the Vietnamese interface and compare the English names. Advanced classes: Level 4 – switch Google Sites to English for the whole lesson." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 24; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 24; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "template", am: "/ˈtempleɪt/", nghia: "mẫu có sẵn", cau: "Choose Blank or a template." },
         { tu: "logo", am: "/ˈləʊɡəʊ/", nghia: "biểu trưng", cau: "Click Add logo to upload a picture." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "White text on a background has a contrast ratio of 2.8. Is it readable for normal text (needs 4.5)?", dap: "No: 2.8 < 4.5 (and < 3 for big titles); change the colour or the picture." },
           { loai: "giaiThich", de: "Explain in English why you must click Publish again after editing.", dap: "Visitors see the last published version; the new edits stay in the draft until you publish." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 24; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 24; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 24. Xây dựng phần đầu trang web", en: "Lesson 24. Building the header of a website" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Dự án: “Việt Nam – Vẻ đẹp tiềm ẩn” · Google Sites · 2 tiết", en: "Project: “Viet Nam – Hidden beauty” · Google Sites · 2 periods" } }
       ],
       giang: [

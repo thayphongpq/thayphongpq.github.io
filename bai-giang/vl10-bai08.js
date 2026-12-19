@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 8. Chuyển động biến đổi. Gia tốc
+/* Bài giảng song ngữ – Vật lí 10 – Bài 8. Chuyển động biến đổi. Gia tốc
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 8 Chuyển động biến đổi. Gia tốc.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      mọi đề bài lấy đúng chữ trong PowerPoint, mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 7;
      năng lực số 1.2.NC1b, 2.4.NC1a, 5.4.NC1a; mục tiêu tích hợp AI (giám sát, điều chỉnh gia tốc của phương tiện
@@ -21,7 +21,7 @@
      Δv = 12,5 m/s và (trung bình mỗi giây) 1,56 m/s.
    - Khởi động: PowerPoint là "Vòng quay may mắn" (9 ô, 3 ô may mắn); ở đây chuyển thành trò Hộp quà bí mật 8 hộp
      (5 câu hỏi của PowerPoint + 3 hộp may mắn).
-   Rà soát 13/12/2026: đối chiếu lời giải SGK KNTT (vietjack.com): Bảng 8.1 (Phiếu số 1: 5,28 m/s; 12,5 m/s; 1,32 và 1,805 m/s²),
+   Rà soát 13/12/2026: đối chiếu lời giải SGK (vietjack.com): Bảng 8.1 (Phiếu số 1: 5,28 m/s; 12,5 m/s; 1,32 và 1,805 m/s²),
      Hình 8.1 (0 – 1 – 4 – 6 – 7 s; 5 – 29 – 49 – 30 km/h; a = 1,39; 2,22; 2,78; −5,28 m/s²), Hình 8.2 (5; 0; −2,5; −2,5 m/s²) – khớp
      slide, không phải sửa số liệu. Sửa tiếng Anh: “size” → “magnitude” (5 chỗ); hộp quà 2: “Xe” → “Xe máy” cho khớp bản tiếng Anh.
      Hình: sửa nhãn “20” chồng điểm trên do-thi-v-t-o-to.svg; thêm vl10-bai08/do-thi-phieu-1.svg (slide 7, đồ thị v – t Phiếu số 1).
@@ -45,7 +45,7 @@ window.BAI_GIANG = {
         { vi: "Thẻ ✔/✘ cho trò chơi Đúng hay sai; tệp Google Trang tính mẫu chia sẻ cho các nhóm.", en: "✔/✘ cards for True or false; a template Google Sheet shared with the groups." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước.", en: "Physics 10 textbook, notebook, calculator, ruler." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay, thước.", en: "Physics 10 textbook, notebook, calculator, ruler." },
         { vi: "Ôn Bài 5 (tốc độ, vận tốc, đổi km/h ra m/s); mỗi nhóm một điện thoại hoặc máy tính có tài khoản để mở bảng tính, Google Docs dùng chung (nếu có).", en: "Review Lesson 5 (speed, velocity, km/h to m/s); one phone or computer per group to open a shared spreadsheet and Google Docs (if available)." }
       ]
     },
@@ -288,7 +288,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 8. Chuyển động biến đổi. Gia tốc", en: "Lesson 8. Non-uniform motion. Acceleration" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 7 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 7 (teaching plan)" } }
       ],
       giang: [
@@ -542,7 +542,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the formula into your notebook.", "Chép công thức vào vở."], ["Repeat after me: metres per second squared.", "Nhắc lại theo thầy/cô: metres per second squared."]],
       tu: [["acceleration", "/əkˌseləˈreɪʃn/", "gia tốc"], ["metres per second squared", "/ˈmiːtəz pə ˈsekənd skweəd/", "mét trên giây bình phương"], ["initial velocity", "/ɪˈnɪʃl vəˈlɒsəti/", "vận tốc ban đầu"]],
-      meo: "Theo PowerPoint của thầy, slide “II. Gia tốc chuyển động biến đổi – 1. Khái niệm gia tốc” (gia tốc cho biết sự thay đổi nhanh hay chậm của vận tốc; đơn vị m/s² (m.s⁻²)). Công thức trong PowerPoint bị mất khi đọc, đã viết lại theo SGK KNTT. Nhấn mạnh: luôn đổi km/h ra m/s trước khi tính."
+      meo: "Theo PowerPoint của thầy, slide “II. Gia tốc chuyển động biến đổi – 1. Khái niệm gia tốc” (gia tốc cho biết sự thay đổi nhanh hay chậm của vận tốc; đơn vị m/s² (m.s⁻²)). Công thức trong PowerPoint bị mất khi đọc, đã viết lại theo SGK. Nhấn mạnh: luôn đổi km/h ra m/s trước khi tính."
     },
 
     /* ===== 8. Gia tốc là vectơ – nhanh dần, chậm dần ===== */

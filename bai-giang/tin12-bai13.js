@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 13. Khái niệm, vai trò của CSS · Chủ đề 4 · 2 tiết (tiết 2 có phần làm trang Lịch sử CSS trên máy)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai13.html (theo SGK Tin học 12 KNTT và bài giảng của thầy).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai13.html (theo SGK Tin học 12 và bài giảng của thầy).
    Chưa đối chiếu với tệp PowerPoint Bài 13 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) và mã AI 12.C2.1 là tôi lấy theo các bài HTML trước;
    bài SGK không có mục thực hành riêng, tiết 2 dùng câu Vận dụng 2 (trang Lịch sử CSS) làm phần thực hành; slide AI là phần mở rộng;
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: CSS (Cascading Style Sheets), selector, property, value đều là tiếng Anh, tên thuộc tính CSS là từ tiếng Anh thật (color, border), nên dạy được nhiều bằng tiếng Anh; bảng từ (slide 4), Worksheet 13. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc thuộc tính bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: CSS (Cascading Style Sheets), selector, property and value are English, and CSS properties are real English words (color, border), so much can be taught in English; word list (slide 4), Worksheet 13. New classes: Level 2 – teach in Vietnamese and read properties in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 13; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 13; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "style sheet", am: "/ˈstaɪl ʃiːt/", nghia: "bảng mẫu định dạng", cau: "One style sheet can style a whole website." },
         { tu: "selector", am: "/sɪˈlektə/", nghia: "bộ chọn", cau: "The selector h1 picks every main heading." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A website has 40 pages with 5 headings each, all styled inline. How many places must you edit to change the heading colour? With external CSS?", dap: "200 places inline; 1 place with external CSS." },
           { loai: "giaiThich", de: "Explain in English one way Word Styles are like CSS.", dap: "Both are named formats defined once and applied to many parts; change the style and every part using it changes." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 13; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 13; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 13. Khái niệm, vai trò của CSS", en: "Lesson 13. What CSS is and why we use it" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

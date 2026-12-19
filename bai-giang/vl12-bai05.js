@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương I. Vật lí nhiệt – Bài 5. Nhiệt nóng chảy riêng
+/* Bài giảng song ngữ – Vật lí 12 – Chương I. Vật lí nhiệt – Bài 5. Nhiệt nóng chảy riêng
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 5–6; yêu cầu cần đạt,
      năng lực số 1.3.NC1a, 2.4.NC1a, 3.1.NC1a; mục tiêu tích hợp AI (mô hình dự báo AI về tan băng); khung 3439 NLa, NLb.
@@ -45,7 +45,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (3 câu); mẫu bảng số liệu τ – t – P; bảng số liệu mẫu (Bảng 5.2, m = 0,025 kg) cho nhóm không làm được thí nghiệm; giấy nhớ cho hoạt động AI.", en: "The worksheet (3 questions); a τ – t – P data table; the sample data (Table 5.2, m = 0.025 kg) for groups without apparatus; sticky notes for the AI task." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, bảng con và thẻ đáp án A–D.", en: "Physics 12 textbook, notebook, calculator, a mini whiteboard and A–D answer cards." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay, bảng con và thẻ đáp án A–D.", en: "Physics 12 textbook, notebook, calculator, a mini whiteboard and A–D answer cards." },
         { vi: "Ôn Bài 1 (sự chuyển thể) và Bài 4 (Q = mcΔT); mỗi nhóm một điện thoại hoặc máy tính có bảng tính trực tuyến, nhóm trò chuyện hoặc Padlet.", en: "Review Lesson 1 (changes of state) and Lesson 4 (Q = mcΔT); one phone or computer per group with an online spreadsheet, a group chat or Padlet." }
       ]
     },
@@ -110,7 +110,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "In a laboratory experiment, 6 250 J of electrical energy is needed to melt 250 g of an unknown metal at its melting point. Find the specific latent heat of fusion of this metal in J/kg. Could the metal be lead? (λ of lead = 0.25 × 10⁵ J/kg.)", dap: "m = 0.250 kg; λ = Q/m = 6 250/0.250 = 25 000 J/kg = 0.25 × 10⁵ J/kg. This equals the value for lead, so the metal is probably lead (its melting point, 327 °C, could be checked too)." },
           { loai: "giaiThich", de: "Using the data of Table 5.2, a group finds λ(ice) = 3.48 × 10⁵ J/kg. Calculate the percentage difference from 3.34 × 10⁵ J/kg and give two reasons why the measured value is too large.", dap: "(3.48 − 3.34)/3.34 × 100% ≈ 4%. Reasons: part of the energy P·τ warms the calorimeter, the heater and the stirrer instead of melting the ice; the ice may start below 0 °C, so extra energy is needed to warm it to 0 °C; τM may be read too late because the readings are 2 minutes apart." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet 5, Lesson 12.5, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã kiểm tra lại đáp số (lò nung 36 s; 1,67·10⁵ J; 45 g; 25 000 J/kg – khớp chì), không có số sai; đổi kí hiệu L của tài liệu thành λ theo SGK KNTT; thêm câu chọn, đúng/sai, nối cột, điền khuyết và câu giải thích sai số (số liệu Bảng 5.2 của bài giảng)."
+        nguon: "Phiếu chuyển thể từ Worksheet 5, Lesson 12.5, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã kiểm tra lại đáp số (lò nung 36 s; 1,67·10⁵ J; 45 g; 25 000 J/kg – khớp chì), không có số sai; đổi kí hiệu L của tài liệu thành λ theo SGK; thêm câu chọn, đúng/sai, nối cột, điền khuyết và câu giải thích sai số (số liệu Bảng 5.2 của bài giảng)."
       },
       docCongThuc: [
         ["Q = λm", "Q equals lambda m", "The thermal energy needed to melt a solid completely equals the specific latent heat of fusion times the mass."],
@@ -293,7 +293,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 5. Nhiệt nóng chảy riêng", en: "Lesson 5. Specific latent heat of fusion" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 5–6 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 5–6 (school teaching plan)" } }
       ],
       giang: [

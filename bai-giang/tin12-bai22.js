@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 22. Thực hành kết nối các thiết bị số · Chủ đề 5. Hướng nghiệp với tin học · 2 tiết (bài thực hành)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai22.html (theo SGK Tin học 12 KNTT; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai22.html (theo SGK Tin học 12; hình do trang vẽ để tóm tắt).
    Chưa đối chiếu với tệp PowerPoint Bài 22 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    tên mục trong Windows 10/11 và Android theo trang tóm tắt, có thể khác tuỳ máy; chiếu không dây (Windows + K) là phần mở rộng;
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS dùng tiếng Anh cho tên cổng, cáp, chế độ hiển thị, các nút trong Windows (Duplicate, Extend, Send a File) và mẫu câu hướng dẫn từng bước; bảng từ (slide 4), Worksheet 22. Lớp mới làm quen: Mức 2 – đọc tên nút bằng tiếng Anh, giải thích bằng tiếng Việt. Lớp chuyên sâu: Mức 4 – HS hướng dẫn bạn cả quy trình bằng tiếng Anh.", en: "Level 3: Ss use English for port, cable and display-mode names, Windows buttons (Duplicate, Extend, Send a File) and step-by-step instructions; word list (slide 4), Worksheet 22. New classes: Level 2 – read the button names in English, explain in Vietnamese. Advanced classes: Level 4 – Ss guide a partner through the whole process in English." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 22; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 22; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "connect", am: "/kəˈnekt/", nghia: "kết nối", cau: "Connect the laptop to the projector." },
         { tu: "cable", am: "/ˈkeɪbl/", nghia: "cáp, dây cáp", cau: "An HDMI cable carries picture and sound." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A garden valve opens at 06:00 for 10 minutes and again at 17:30 for 15 minutes. How many minutes of watering per day?", dap: "10 + 15 = 25 minutes." },
           { loai: "giaiThich", de: "Explain in English why the projector says “No signal” and how to fix it.", dap: "The wrong input is selected or the cable is loose. Press Source to choose the right port and plug the cable in again." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 22; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 22; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 5. Hướng nghiệp với tin học", en: "Topic 5. Careers in informatics" },
       tieu: { vi: "Bài 22. Thực hành kết nối các thiết bị số", en: "Lesson 22. Practice: connecting digital devices" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

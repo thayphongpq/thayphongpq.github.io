@@ -1,13 +1,13 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương II. Sóng – Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ
+/* Bài giảng song ngữ – Vật lí 11 – Chương II. Sóng – Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 9. Sóng ngang, sóng dọc, sự truyền năng lượng bởi sóng.pptx" (Drive id 1y_nn_USsAr1CGjChhnlPePXZIC0v_Bkw,
+   - PowerPoint của thầy: "VL11 Bài 9. Sóng ngang, sóng dọc, sự truyền năng lượng bởi sóng.pptx" (Drive id 1y_nn_USsAr1CGjChhnlPePXZIC0v_Bkw,
      6 MB, 28 slide) – ĐỌC ĐƯỢC CHỮ: chia nhóm + luật chơi (trả lời đúng +2, chưa chính xác +1, 3 nhóm cao nhất có quà); nhiệm vụ khởi động "quan sát
      video, nêu phương dao động của phần tử và phương truyền sóng"; I. Sóng ngang (định nghĩa, chú ý: truyền trong chất rắn và trên bề mặt chất lỏng);
      II. Sóng dọc (định nghĩa, chú ý: truyền trong rắn, lỏng, khí); chú ý: sóng cơ không truyền được trong chân không; "phần tử chỉ dao động tại chỗ,
      chỉ pha dao động được lan truyền; quá trình truyền sóng là quá trình lan truyền dao động"; III. Năng lượng sóng (định nghĩa; quá trình truyền
      sóng là quá trình truyền năng lượng); bài đọc năng lượng sóng biển (15–30 kW/m ven bờ Việt Nam; trạm Hawaii, Na Uy, Wavestar – Đan Mạch, Úc);
      Củng cố 3 câu trắc nghiệm; nhiệm vụ sau bài học (Quizizz, thảo luận). Video, hình và công thức trong PPT không đọc được → dựng lại theo SGK, vẽ SVG.
-   - SGK Vật lí 11 KNTT tr.37–40 (chữ OCR Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): câu mở đầu (sóng mặt nước – sóng âm giống, khác nhau?);
+   - SGK Vật lí 11 tr.37–40 (chữ OCR Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): câu mở đầu (sóng mặt nước – sóng âm giống, khác nhau?);
      I. Sóng ngang (Hình 8.1, Hình 9.1, câu hỏi chỉ ra phương dao động – phương truyền); II. Sóng dọc (lò xo ống, Hình 9.2 với X, Y, Z, câu hỏi
      giống – khác); III. Quá trình truyền năng lượng bởi sóng; IV. Sử dụng mô hình sóng để giải thích một số tính chất của âm (Hình 9.3 lớp khí
      nén – dãn, biên độ ↔ độ to, tần số ↔ độ cao, 20 Hz – 20 000 Hz, Em có biết: ánh sáng); hoạt động Hình 9.4 (dao động kí); 2 câu luyện tập;
@@ -64,7 +64,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (bảng so sánh sóng ngang – sóng dọc; phiếu từ vựng; phiếu bài tập tiếng Anh); thư mục lớp hoặc Google Docs/Padlet dùng chung.", en: "Worksheets (a table comparing transverse and longitudinal waves; the vocabulary list; the English practice worksheet); a shared class folder or Google Docs/Padlet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn Bài 8 (sóng, bước sóng λ, chu kì T, tần số f, tốc độ truyền sóng v = λf); đọc trước SGK tr.37–40.", en: "Review Lesson 8 (waves, wavelength λ, period T, frequency f, wave speed v = λf); read pages 37–40." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính bảng (nếu được phép) để mở mô phỏng và tài liệu chung.", en: "One phone or tablet per group (if allowed) to open the simulation and the shared document." }
       ]
@@ -310,7 +310,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ", en: "Lesson 9. Transverse waves. Longitudinal waves. Energy transfer by mechanical waves" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 10 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 10 (school teaching plan)" } }
       ],
       giang: [
@@ -408,7 +408,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “độ cao” of a sound?", "Từ nào có nghĩa là “độ cao” của âm?", "Pitch."], ["Which two words describe the squeezed and stretched parts of a sound wave?", "Hai từ nào chỉ phần bị nén và phần bị dãn của sóng âm?", "Compression and rarefaction (vùng nén và vùng dãn)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["longitudinal", "/ˌlɒŋɡɪˈtjuːdɪnl/", "dọc"], ["compression", "/kəmˈpreʃn/", "vùng nén"], ["rarefaction", "/ˌreərɪˈfækʃn/", "vùng dãn"], ["loudness", "/ˈlaʊdnəs/", "độ to"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 9): 8 từ khoá lấy đúng bảng của Bộ để cả tổ dùng thống nhất. Đầu bài phát phiếu từ vựng, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (longitudinal /ˌlɒŋɡɪˈtjuːdɪnl/, rarefaction /ˌreərɪˈfækʃn/); không dịch cả bảng, không bắt học thuộc. Cuối bài kiểm tra nhanh bằng ghép thẻ (slide 22) và phiếu ra lớp. Bảng của Bộ dịch rarefaction là “vùng dãn” (trang tóm tắt ghi “vùng giãn (thưa)”) – SGK KNTT dùng “dãn”."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 9): 8 từ khoá lấy đúng bảng của Bộ để cả tổ dùng thống nhất. Đầu bài phát phiếu từ vựng, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (longitudinal /ˌlɒŋɡɪˈtjuːdɪnl/, rarefaction /ˌreərɪˈfækʃn/); không dịch cả bảng, không bắt học thuộc. Cuối bài kiểm tra nhanh bằng ghép thẻ (slide 22) và phiếu ra lớp. Bảng của Bộ dịch rarefaction là “vùng dãn” (trang tóm tắt ghi “vùng giãn (thưa)”) – SGK dùng “dãn”."
     },
 
     /* ===== 5. Khởi động ===== */

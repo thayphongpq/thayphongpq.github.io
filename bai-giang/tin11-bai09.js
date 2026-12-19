@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 9. Giao tiếp an toàn trên Internet · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT tr.43–48 (qua trang tóm tắt tin-hoc/tin11-bai09.html); Quyết định 874/QĐ-BTTTT ngày 17/6/2021
+   Nguồn: SGK Tin học 11 tr.43–48 (qua trang tóm tắt tin-hoc/tin11-bai09.html); Quyết định 874/QĐ-BTTTT ngày 17/6/2021
    (Bộ Quy tắc ứng xử trên mạng xã hội). Chưa đối chiếu với tệp PowerPoint Bài 9 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT, chỉ mô tả việc làm; slide 16 (lừa đảo
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 9 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và ba câu khẩu hiệu Slow down – Check – Stop, don't send. Lớp khá: Mức 3 – nhóm đóng vai nạn nhân và kẻ gian bằng tiếng Anh, người còn lại vận dụng ba nguyên tắc. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 9 in English. New classes: Level 1 – only the word list and the three slogans Slow down – Check – Stop, don't send. Stronger classes: Level 3 – groups role-play a scammer and a target in English while others apply the three rules. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 9; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 9; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "scam", am: "/skæm/", nghia: "trò lừa đảo", cau: "The prize message was a scam." },
         { tu: "scammer", am: "/ˈskæmə(r)/", nghia: "kẻ lừa đảo", cau: "Scammers often pretend to be the police." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A scammer asks for 20 phone cards of 200,000 VND and 20 cards of 500,000 VND. How much money is that?", dap: "20 × 200,000 + 20 × 500,000 = 14,000,000 VND." },
           { loai: "giaiThich", de: "Explain in English why scammers create a feeling of urgency.", dap: "So that the victim has no time to think clearly or check, and acts quickly." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 9, tr.43–48; Quyết định 874/QĐ-BTTTT (17/6/2021)."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 9, tr.43–48; Quyết định 874/QĐ-BTTTT (17/6/2021)."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số", en: "Topic 3. Ethics, law and culture in the digital environment" },
       tieu: { vi: "Bài 9. Giao tiếp an toàn trên Internet", en: "Lesson 9. Communicating safely on the Internet" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

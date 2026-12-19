@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương III. Từ trường – Bài 18. Ứng dụng hiện tượng cảm ứng điện từ
+/* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 18. Ứng dụng hiện tượng cảm ứng điện từ
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 1 tiết, tuần 24; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 2.2.NC1a, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLa, NLb.
@@ -21,7 +21,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm. Liên kết ngoài chỉ có ở khối thiNghiem (slide 12).
-   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 18 tr78–80 (CHMĐ tr78; HĐ1, HĐ2 tr78; Câu hỏi tr79, Hình 18.4; HĐ tr80; Câu hỏi tr80), ghi
+   Rà soát 13/12/2026: đối chiếu SGK Bài 18 tr78–80 (CHMĐ tr78; HĐ1, HĐ2 tr78; Câu hỏi tr79, Hình 18.4; HĐ tr80; Câu hỏi tr80), ghi
      nguồn vào meo slide 5, 7–10, 16; tính lại các ví dụ (11 V; 1 000 vòng; N₁ = 1 170 vòng – đúng); sửa hình bep-tu-phanh (kí hiệu vectơ lỗi,
      nhãn chồng mũi tên), ghi-ta-dien (chữ tràn lề); thêm hình la-thep-ghep.svg (slide 7); sửa lệnh “chạm thử mặt kính” thành lời nhắc an toàn;
      thêm slide 12 thí nghiệm (PhET màn hình Transformer + video 0b0V0impJ_E “Faraday's Law Demo: Eddy Pendulum” – kênh Physics Demos, them);
@@ -41,7 +41,7 @@ window.BAI_GIANG = {
         { vi: "Vật thật nếu có: một bộ sạc không dây và điện thoại, một máy biến áp học tập (hoặc biến áp nguồn tháo vỏ), một nồi đáy nhiễm từ và một nồi nhôm/thuỷ tinh để so sánh; bộ thẻ “dùng / không dùng cảm ứng điện từ”.", en: "Real objects if available: a wireless charger and a phone, a school transformer (or an opened power adapter), a magnetic-base pot and an aluminium or glass pot; a set of “uses / does not use induction” cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức) Bài 18 tr78–80, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, Lesson 18, pages 78–80; notebook; calculator." },
+        { vi: "SGK Vật lí 12 Bài 18 tr78–80, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, Lesson 18, pages 78–80; notebook; calculator." },
         { vi: "Ôn Bài 16, 17 (từ thông, định luật Faraday, định luật Lenz, dòng điện xoay chiều, an toàn điện); mỗi nhóm một điện thoại có mạng cho hoạt động tìm kiếm.", en: "Review Lessons 16 and 17 (flux, Faraday's law, Lenz's law, AC, electrical safety); one phone with Internet per group for the search task." }
       ]
     },
@@ -284,7 +284,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic field" },
       tieu: { vi: "Bài 18. Ứng dụng hiện tượng cảm ứng điện từ", en: "Lesson 18. Applications of electromagnetic induction" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 24 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 24 (school teaching plan)" } }
       ],
       giang: [
@@ -406,7 +406,7 @@ window.BAI_GIANG = {
       hoiGV: [["Does a wireless charger work with a direct current in the pad?", "Sạc không dây có hoạt động nếu đế sạc dùng dòng điện không đổi không?", "Let students guess; answer later: no, the field must change (để học sinh dự đoán)."]],
       lenh: [["Fill in worksheet one in two minutes.", "Điền phiếu học tập số 1 trong hai phút."]],
       tu: [["wireless charger", "/ˈwaɪələs ˈtʃɑːdʒə(r)/", "sạc không dây"], ["charging pad", "/ˈtʃɑːdʒɪŋ pæd/", "đế sạc"]],
-      meo: "SGK KNTT tr78, câu hỏi mở đầu (“Sạc điện hoạt động dựa trên hiện tượng nào…”). Theo PowerPoint KGV (slide khởi động và Phiếu học tập số 1) và PPTVL 12 (tình huống mở đầu). Giữ lại PHT 1 để quay lại ở slide Tổng kết."
+      meo: "SGK tr78, câu hỏi mở đầu (“Sạc điện hoạt động dựa trên hiện tượng nào…”). Theo PowerPoint KGV (slide khởi động và Phiếu học tập số 1) và PPTVL 12 (tình huống mở đầu). Giữ lại PHT 1 để quay lại ở slide Tổng kết."
     },
 
     /* ===== 6. Ô chữ khởi động (phần thêm) ===== */
@@ -469,7 +469,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in groups and complete worksheet two, questions one to four.", "Làm nhóm, hoàn thành phiếu học tập số 2, câu 1 đến 4."]],
       tu: [["primary coil", "/ˈpraɪməri kɔɪl/", "cuộn sơ cấp"], ["secondary coil", "/ˈsekəndri kɔɪl/", "cuộn thứ cấp"], ["core", "/kɔː(r)/", "lõi"], ["insulated", "/ˈɪnsjuleɪtɪd/", "được cách điện"]],
-      meo: "Theo PowerPoint KGV, đặt vấn đề truyền tải điện và PHT số 2 câu 1–4 (cấu tạo, đặc điểm lõi, sơ đồ nguyên tắc: dòng xoay chiều → cuộn sơ cấp → từ trường biến thiên → từ thông biến thiên → lõi → suất điện động cảm ứng → cuộn thứ cấp) và phần Kết luận; PPTVL 12 mục I.1, I.2. SGK KNTT HĐ2 tr78: “Giải thích nguyên nhân xuất hiện điện áp u₂ ở hai đầu cuộn thứ cấp” – dùng đoạn Nguyên tắc để trả lời. Hình lá thép ghép là sơ đồ minh hoạ (không theo tỉ lệ), dùng cho câu hỏi về lõi."
+      meo: "Theo PowerPoint KGV, đặt vấn đề truyền tải điện và PHT số 2 câu 1–4 (cấu tạo, đặc điểm lõi, sơ đồ nguyên tắc: dòng xoay chiều → cuộn sơ cấp → từ trường biến thiên → từ thông biến thiên → lõi → suất điện động cảm ứng → cuộn thứ cấp) và phần Kết luận; PPTVL 12 mục I.1, I.2. SGK HĐ2 tr78: “Giải thích nguyên nhân xuất hiện điện áp u₂ ở hai đầu cuộn thứ cấp” – dùng đoạn Nguyên tắc để trả lời. Hình lá thép ghép là sơ đồ minh hoạ (không theo tỉ lệ), dùng cho câu hỏi về lõi."
     },
 
     /* ===== 8. I. Công thức máy biến áp ===== */
@@ -504,7 +504,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Prove the formula in worksheet two, question five.", "Chứng minh công thức ở câu 5 phiếu học tập số 2."]],
       tu: [["step-up transformer", "/ˈstep ʌp trænsˈfɔːmə(r)/", "máy tăng áp"], ["step-down transformer", "/ˈstep daʊn trænsˈfɔːmə(r)/", "máy hạ áp"], ["substation", "/ˈsʌbsteɪʃn/", "trạm biến áp"], ["ideal", "/aɪˈdiːəl/", "lí tưởng"]],
-      meo: "SGK KNTT HĐ1 tr78: từ định luật Faraday chứng tỏ U₁/U₂ = N₁/N₂ (U₁, U₂ là điện áp hiệu dụng). Theo PowerPoint KGV, PHT số 2 câu 5 (chứng minh với máy biến áp lí tưởng) và PPTVL 12 (chứng minh từ e = −NΔΦ/Δt). Hai ví dụ lấy từ trang bài học vl12-b18 (đã tính lại: 11 V; 1 000 vòng)."
+      meo: "SGK HĐ1 tr78: từ định luật Faraday chứng tỏ U₁/U₂ = N₁/N₂ (U₁, U₂ là điện áp hiệu dụng). Theo PowerPoint KGV, PHT số 2 câu 5 (chứng minh với máy biến áp lí tưởng) và PPTVL 12 (chứng minh từ e = −NΔΦ/Δt). Hai ví dụ lấy từ trang bài học vl12-b18 (đã tính lại: 11 V; 1 000 vòng)."
     },
 
     /* ===== 9. Sạc không dây ===== */
@@ -526,7 +526,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why must you put the phone in the centre of the pad?", "Vì sao phải đặt điện thoại vào giữa đế sạc?", "So that most of the changing flux goes through the phone's coil (để từ thông biến thiên qua cuộn điện thoại lớn nhất)."]],
       lenh: [["Check your answer in worksheet one.", "Đối chiếu với câu trả lời ở phiếu học tập số 1."]],
       tu: [["flat coil", "/flæt kɔɪl/", "cuộn dây phẳng"], ["battery", "/ˈbætri/", "pin"]],
-      meo: "Theo SGK KNTT mục I (Hình 18.2, 18.3) và PowerPoint PPTVL 12, mục “Sạc điện thoại không dây” – trả lời câu hỏi khởi động của KGV. Sơ đồ là hình minh hoạ, không theo tỉ lệ."
+      meo: "Theo SGK mục I (Hình 18.2, 18.3) và PowerPoint PPTVL 12, mục “Sạc điện thoại không dây” – trả lời câu hỏi khởi động của KGV. Sơ đồ là hình minh hoạ, không theo tỉ lệ."
     },
 
     /* ===== 10. II. Đàn ghi ta điện ===== */
@@ -558,7 +558,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Answer worksheet three, questions four to six.", "Trả lời phiếu học tập số 3, câu 4 đến 6."]],
       tu: [["pickup", "/ˈpɪkʌp/", "cuộn cảm ứng (của đàn điện)"], ["amplifier", "/ˈæmplɪfaɪə(r)/", "máy tăng âm"], ["pluck", "/plʌk/", "gảy (đàn)"], ["magnetise", "/ˈmæɡnətaɪz/", "từ hoá"]],
-      meo: "SGK KNTT: Câu hỏi tr79 (Hình 18.4 – gảy dây đàn (3), từ thông qua cuộn cảm ứng (2) biến thiên thế nào: câu hỏi thứ ba) và Hoạt động tr80 (3 câu: vì sao dây bằng thép, vì sao không cần hộp cộng hưởng, vì sao gảy mạnh/nhẹ thì độ to khác – khớp ba ý trong cột phải). Theo PowerPoint KGV, PHT số 3 (6 câu: cấu tạo, cuộn cảm ứng, nguyên tắc, dây thép, không có hộp cộng hưởng, gảy mạnh/nhẹ) và phần Ghi nhớ; PPTVL 12 (độ to phụ thuộc biên độ, N, S, B). Đã bỏ các lí do âm nhạc không thuộc vật lí trong PPTVL. Không dùng video – nếu có, gảy thử một đàn ghi ta điện thật trong lớp."
+      meo: "SGK: Câu hỏi tr79 (Hình 18.4 – gảy dây đàn (3), từ thông qua cuộn cảm ứng (2) biến thiên thế nào: câu hỏi thứ ba) và Hoạt động tr80 (3 câu: vì sao dây bằng thép, vì sao không cần hộp cộng hưởng, vì sao gảy mạnh/nhẹ thì độ to khác – khớp ba ý trong cột phải). Theo PowerPoint KGV, PHT số 3 (6 câu: cấu tạo, cuộn cảm ứng, nguyên tắc, dây thép, không có hộp cộng hưởng, gảy mạnh/nhẹ) và phần Ghi nhớ; PPTVL 12 (độ to phụ thuộc biên độ, N, S, B). Đã bỏ các lí do âm nhạc không thuộc vật lí trong PPTVL. Không dùng video – nếu có, gảy thử một đàn ghi ta điện thật trong lớp."
     },
 
     /* ===== 11. III. Dòng điện Foucault ===== */
@@ -590,7 +590,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Never touch the glass top right after cooking – it can still be hot.", "Không chạm vào mặt kính ngay sau khi nấu – mặt kính có thể còn nóng."]],
       tu: [["induction furnace", "/ɪnˈdʌkʃn ˈfɜːnɪs/", "lò cảm ứng"], ["eddy-current brake", "/ˈedi ˈkʌrənt breɪk/", "phanh điện từ"], ["pot", "/pɒt/", "nồi"]],
-      meo: "Theo phụ lục (bếp từ, phanh từ tính) và PowerPoint PPTVL 12 (mục “Một số ứng dụng”: bếp từ, dòng điện Foucault); KGV đặt phanh điện từ ở phần Vận dụng. Mặt kính bếp có thể nóng do nhận nhiệt từ đáy nồi – nhắc an toàn. Bếp từ cần nồi có đáy nhiễm từ (thép, gang, inox nhiễm từ). SGK KNTT Bài 18 chỉ có hai mục (I. Máy biến áp, II. Đàn ghi ta điện) và nhắc dòng Foucault khi nói về lõi máy biến áp; bếp từ, phanh từ tính lấy theo yêu cầu cần đạt của phụ lục. Lệnh cũ “chạm thử mặt kính” đã đổi thành lời nhắc an toàn."
+      meo: "Theo phụ lục (bếp từ, phanh từ tính) và PowerPoint PPTVL 12 (mục “Một số ứng dụng”: bếp từ, dòng điện Foucault); KGV đặt phanh điện từ ở phần Vận dụng. Mặt kính bếp có thể nóng do nhận nhiệt từ đáy nồi – nhắc an toàn. Bếp từ cần nồi có đáy nhiễm từ (thép, gang, inox nhiễm từ). SGK Bài 18 chỉ có hai mục (I. Máy biến áp, II. Đàn ghi ta điện) và nhắc dòng Foucault khi nói về lõi máy biến áp; bếp từ, phanh từ tính lấy theo yêu cầu cần đạt của phụ lục. Lệnh cũ “chạm thử mặt kính” đã đổi thành lời nhắc an toàn."
     },
 
     /* ===== 12. Góc thí nghiệm: mô phỏng máy biến áp và video dòng Foucault ===== */
@@ -758,7 +758,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Sort the cards into two groups.", "Xếp các thẻ thành hai nhóm."]],
       tu: [["microwave oven", "/ˈmaɪkrəweɪv ˈʌvn/", "lò vi sóng"], ["dynamic microphone", "/daɪˈnæmɪk ˈmaɪkrəfəʊn/", "micro điện động"], ["electric bell", "/ɪˈlektrɪk bel/", "chuông điện"]],
-      meo: "SGK KNTT Câu hỏi tr80: “Nêu một số ứng dụng đơn giản khác của hiện tượng cảm ứng điện từ” – một số trang lời giải liệt kê cả lò vi sóng, loa, chuông, máy in laser (không chính xác). Bảng phân loại xây dựng từ PowerPoint PPTVL 12 (mục “Một số ứng dụng”) sau khi sửa lỗi: lò vi sóng, chuông điện, máy in laser KHÔNG dựa trên cảm ứng điện từ (loa điện động cũng chủ yếu dựa trên lực từ – không xếp vào bảng để tránh tranh cãi). Dự án phanh điện từ theo PowerPoint KGV, phần Vận dụng (cấu tạo và gợi ý vật liệu)."
+      meo: "SGK Câu hỏi tr80: “Nêu một số ứng dụng đơn giản khác của hiện tượng cảm ứng điện từ” – một số trang lời giải liệt kê cả lò vi sóng, loa, chuông, máy in laser (không chính xác). Bảng phân loại xây dựng từ PowerPoint PPTVL 12 (mục “Một số ứng dụng”) sau khi sửa lỗi: lò vi sóng, chuông điện, máy in laser KHÔNG dựa trên cảm ứng điện từ (loa điện động cũng chủ yếu dựa trên lực từ – không xếp vào bảng để tránh tranh cãi). Dự án phanh điện từ theo PowerPoint KGV, phần Vận dụng (cấu tạo và gợi ý vật liệu)."
     },
 
     /* ===== 17. Củng cố ===== */

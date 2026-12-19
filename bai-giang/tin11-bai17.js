@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 17. Quản trị cơ sở dữ liệu trên máy tính · 2 tiết (90 phút) · Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu
-   Nguồn: SGK Tin học 11 KNTT, trang 81–85 (qua trang tóm tắt tin-hoc/tin11-bai17.html). Chưa đối chiếu với tệp PowerPoint Bài 17 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, trang 81–85 (qua trang tóm tắt tin-hoc/tin11-bai17.html). Chưa đối chiếu với tệp PowerPoint Bài 17 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11). Các hình MySQL/HeidiSQL là sơ đồ giản lược của trang web, không phải ảnh chụp màn hình.
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng; tiết 2 cần phòng máy đã cài MySQL và HeidiSQL (slide 15).
    Hai chương trình Python dùng SQLite trong trang để mô phỏng phần mềm khách dòng lệnh và so sánh tìm kiếm; không phải MySQL thật.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 17 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên các nút trong HeidiSQL. Lớp khá: Mức 3 – HS hướng dẫn bạn kết nối HeidiSQL bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en, để giao diện HeidiSQL bằng tiếng Anh.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 17 in English. New classes: Level 1 – only the word list and the button names in HeidiSQL. Stronger classes: Level 3 – Ss guide a partner through connecting HeidiSQL in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column, with HeidiSQL in English." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 17; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 17; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "manual", am: "/ˈmænjuəl/", nghia: "thủ công (bằng tay)", cau: "Manual record keeping on paper is slow." },
         { tu: "server", am: "/ˈsɜːvə(r)/", nghia: "máy chủ, phần mềm chủ", cau: "The MySQL server stores the databases." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A school has 1 200 students. A clerk needs about 30 seconds to find one student's card by hand. How long would it take to look up all students by hand, in hours?", dap: "1 200 × 30 = 36 000 seconds = 10 hours (a query takes well under a second)." },
           { loai: "giaiThich", de: "Explain in English why HeidiSQL cannot open a connection if the MySQL server is not running.", dap: "HeidiSQL is only a client: it does not store any databases. It sends queries to the server, so if no server is running, there is nothing to connect to." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 17."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 17."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 17. Quản trị cơ sở dữ liệu trên máy tính", en: "Lesson 17. Managing a database on the computer" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

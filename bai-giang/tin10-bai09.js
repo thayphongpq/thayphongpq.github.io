@@ -904,7 +904,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -914,7 +914,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, tình huống “What would you do?” bằng tiếng Anh và Worksheet 9. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “I would …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, the English “What would you do?” situations and Worksheet 9. Beginner classes: Level 1 – only the word list and the frame “I would …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "cyberspace",
@@ -1123,7 +1123,7 @@ window.BAI_GIANG = {
             "dap": "Example: I would take screenshots as evidence and block the person. Then I would tell my teacher or my parents."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 9 (An toàn trên không gian mạng)."
+        "nguon": "SGK Tin học 10, Bài 9 (An toàn trên không gian mạng)."
       },
       "danhGia": {
         "vatLi": [

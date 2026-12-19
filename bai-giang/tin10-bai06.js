@@ -854,7 +854,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi, máy tính bỏ túi.",
+          "vi": "SGK Tin học 10, vở ghi, máy tính bỏ túi.",
           "en": "Informatics 10 textbook, notebook, calculator."
         }
       ]
@@ -864,7 +864,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô Python và Worksheet 6 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “The file size is …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, the Python cells and Worksheet 6 in English. Beginner classes: Level 1 – only the word list and the frame “The file size is …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "analog",
@@ -1073,7 +1073,7 @@ window.BAI_GIANG = {
             "dap": "Example: I choose JPEG because the file is much smaller and loads faster, and the quality is still good for a photo."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 6 (Dữ liệu âm thanh và hình ảnh)."
+        "nguon": "SGK Tin học 10, Bài 6 (Dữ liệu âm thanh và hình ảnh)."
       },
       "danhGia": {
         "vatLi": [

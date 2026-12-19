@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 1. Làm quen với Vật lí
+/* Bài giảng song ngữ – Vật lí 10 – Bài 1. Làm quen với Vật lí
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: tệp ghi trong danh sách là "Bai 1 lam quen voi vat li.pptx" (Google Drive,
      khoảng 84 MB) – công cụ đọc trả về rỗng, CHƯA đọc được. Đã đọc thay bằng tệp cùng bài của thầy trong Drive:
@@ -6,7 +6,7 @@
      thảo luận lĩnh vực đã học ở THCS, I. Đối tượng và mục tiêu, III. Vai trò (CMCN 1.0–4.0, tắc kè, chim di trú,
      thảo luận giao thông – thông tin – năng lượng – du hành vũ trụ), IV. Phương pháp thực nghiệm (Aristotle, Galilei,
      5 bước) và phương pháp mô hình (3 loại, 4 bước). Mục II (quá trình phát triển) trong PowerPoint là hình, không còn
-     chữ → soạn theo SGK và trang bài học. Công thức trong PowerPoint bị mất → dựng lại theo SGK KNTT.
+     chữ → soạn theo SGK và trang bài học. Công thức trong PowerPoint bị mất → dựng lại theo SGK.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 1;
      năng lực số 1.1.NC1a, 1.2.NC1a, 3.1.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLa, NLc.
    - Trang bài học bai/vl10-b01-lam-quen-vat-li.json (tên tiếng Anh của bài, thuật ngữ, mốc thời gian).
@@ -22,7 +22,7 @@
    - Mốc giai đoạn tiền vật lí ghi "khoảng 350 TCN – thế kỉ XVI" theo trang bài học; James Watt: PowerPoint ghi
      "sáng chế năm 1765", ở đây viết "cải tiến máy hơi nước (1765)" cho chính xác hơn.
    - Ví dụ mô hình toán học: phương trình x = x₀ + v·t (PowerPoint mất công thức).
-   Rà soát 13/12/2026: đối chiếu lại nội dung với SGK KNTT và Phụ lục I/III – không phát hiện sai kiến thức, năm,
+   Rà soát 13/12/2026: đối chiếu lại nội dung với SGK và Phụ lục I/III – không phát hiện sai kiến thức, năm,
      IPA (giữ nguyên); thêm 2 hình tự vẽ: vl10-bai01/tu-vi-mo-den-vi-mo.svg (slide 7, trục kích thước theo cỡ độ lớn)
      và vl10-bai01/roi-tu-do.svg (slide 15, rơi trong không khí – trong chân không); thêm slide 20 (them) "Thí nghiệm":
      mô phỏng PhET Projectile Motion (tắt/bật sức cản không khí) + video BBC "Brian Cox visits the world's biggest vacuum"
@@ -45,7 +45,7 @@ window.BAI_GIANG = {
         { vi: "Dụng cụ thí nghiệm nhanh: 2 tờ giấy A4 giống nhau, 1 hòn bi (hoặc viên phấn).", en: "Quick experiment: two identical A4 sheets and a marble (or a piece of chalk)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi; thẻ ✔/✘ cho trò chơi đúng/sai.", en: "Physics 10 textbook, notebook; TRUE/FALSE cards." },
+        { vi: "SGK Vật lí 10, vở ghi; thẻ ✔/✘ cho trò chơi đúng/sai.", en: "Physics 10 textbook, notebook; TRUE/FALSE cards." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có mạng (nếu được phép) để tìm kiếm và làm báo cáo số trên tệp trình chiếu dùng chung.", en: "One phone or computer per group (if allowed) for searching and for the shared digital report." }
       ]
     },
@@ -114,7 +114,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A car 4.5 m long travels about 1 700 km from Ha Noi to Ho Chi Minh City. Calculate the ratio of its length to the distance travelled. Can the car be treated as a point particle on this journey?", dap: "1 700 km = 1.7 × 10⁶ m. Ratio = 4.5 / 1.7 × 10⁶ ≈ 2.6 × 10⁻⁶. The car's length is tiny compared with the distance, so yes, it can be treated as a point particle." },
           { loai: "giaiThich", de: "You drop a flat sheet of paper and a crumpled sheet of the same paper from the same height at the same time. Which one lands first? Does this result support Aristotle's idea that heavy objects fall faster? Explain.", dap: "The crumpled sheet lands first. Both sheets have the same mass, so mass cannot explain the difference; the flat sheet has a larger area and feels a larger air resistance. So the result does not support Aristotle's idea: without air resistance (in a vacuum) all objects fall equally fast." }
         ],
-        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – Questions) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng); số liệu theo SGK KNTT và bài giảng (bán kính Trái Đất khoảng 6 400 km, khoảng cách Trái Đất – Mặt Trời khoảng 150 triệu km, c = 3,0 × 10⁸ m/s); đã tự kiểm tra mọi đáp số."
+        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – Questions) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng); số liệu theo SGK và bài giảng (bán kính Trái Đất khoảng 6 400 km, khoảng cách Trái Đất – Mặt Trời khoảng 150 triệu km, c = 3,0 × 10⁸ m/s); đã tự kiểm tra mọi đáp số."
       },
       docCongThuc: [
         ["E = mc²", "E equals m c squared", "Energy equals mass times the speed of light squared (Einstein, 1905)."],
@@ -313,7 +313,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Mở đầu", en: "Chapter 1. Introduction" },
       tieu: { vi: "Bài 1. Làm quen với Vật lí", en: "Lesson 1. Getting to know Physics" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 1 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 1 (teaching plan)" } }
       ],
       giang: [
@@ -419,7 +419,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “vật chất”?", "Từ nào có nghĩa là “vật chất”?", "Matter."], ["Is an atom microscopic or macroscopic?", "Nguyên tử là vi mô hay vĩ mô?", "Microscopic (vi mô)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["microscopic", "/ˌmaɪkrəˈskɒpɪk/", "vi mô"], ["macroscopic", "/ˌmækrəʊˈskɒpɪk/", "vĩ mô"], ["experimental method", "/ɪkˌsperɪˈmentl ˈmeθəd/", "phương pháp thực nghiệm"], ["industrial revolution", "/ɪnˈdʌstriəl ˌrevəˈluːʃn/", "cách mạng công nghiệp"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (microscopic, macroscopic, industrial revolution); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt bài (cả tiết 2); cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 22: matter, energy, experimental method, model method, prediction, point particle…). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng (Bài 1 thuộc chương Mở đầu) nên tổ tự soạn bảng từ theo đúng mẫu, dùng thuật ngữ SGK Vật lí 10 Kết nối tri thức."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (microscopic, macroscopic, industrial revolution); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt bài (cả tiết 2); cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 22: matter, energy, experimental method, model method, prediction, point particle…). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng (Bài 1 thuộc chương Mở đầu) nên tổ tự soạn bảng từ theo đúng mẫu, dùng thuật ngữ SGK Vật lí 10."
     },
 
     /* ===== 5. Khởi động: ba nhà vật lí ===== */

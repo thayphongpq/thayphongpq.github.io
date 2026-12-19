@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 14. SQL – Ngôn ngữ truy vấn có cấu trúc · soạn 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT, trang 69–72 (qua trang tóm tắt tin-hoc/tin11-bai14.html). Chưa đối chiếu với tệp PowerPoint Bài 14 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, trang 69–72 (qua trang tóm tắt tin-hoc/tin11-bai14.html). Chưa đối chiếu với tệp PowerPoint Bài 14 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: LỆCH PPCT – theo ghi chú PPCT ngày 15/12 bài này 3 tiết, bài giảng mới soạn 2 tiết (có thể dành tiết 3 cho slide 15 Luyện tập và phần Vận dụng liên kết ba bảng); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng.
    Hai chương trình Python dùng mô-đun sqlite3 chạy ngay trên trang (SQLite, cú pháp gần MySQL); SQLite không có GRANT/REVOKE nên phần DCL chỉ trình bày câu lệnh MySQL.
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 14 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và đọc to các từ khoá SQL. Lớp khá: Mức 3 – HS đọc một câu truy vấn thành câu tiếng Anh hoàn chỉnh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 14 in English. New classes: Level 1 – only the word list and reading SQL keywords aloud. Stronger classes: Level 3 – Ss read a query aloud as a full English sentence. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 14; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 14; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "query", am: "/ˈkwɪəri/", nghia: "truy vấn, câu truy vấn", cau: "A query asks the DBMS for data." },
         { tu: "clause", am: "/klɔːz/", nghia: "mệnh đề", cau: "The WHERE clause chooses the rows." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Six maths averages are 6.50, 8.00, 7.25, 4.00, 6.25 and 9.75. What does SELECT AVG(DTB_Toan) return?", dap: "41.75 : 6 ≈ 6.96." },
           { loai: "giaiThich", de: "Explain in English the difference between writing a Python program and writing an SQL query to get data.", dap: "In Python we describe every step and must know how the file is stored; in SQL we only say what data we want and the DBMS decides how to get it." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 14."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 14."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu", en: "Topic 4. Introduction to database systems" },
       tieu: { vi: "Bài 14. SQL – Ngôn ngữ truy vấn có cấu trúc", en: "Lesson 14. SQL – Structured Query Language" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

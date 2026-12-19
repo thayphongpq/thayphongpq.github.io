@@ -1,9 +1,9 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương III. Điện trường – Bài 21. Tụ điện
+/* Bài giảng song ngữ – Vật lí 11 – Chương III. Điện trường – Bài 21. Tụ điện
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 21. Tụ điện.pptx" (Drive, 66 MB) – công cụ Drive đọc ra RỖNG, trình xem Drive yêu cầu đăng nhập
+   - PowerPoint của thầy: "VL11 Bài 21. Tụ điện.pptx" (Drive, 66 MB) – công cụ Drive đọc ra RỖNG, trình xem Drive yêu cầu đăng nhập
      → KHÔNG đối chiếu được PPT. Bài giảng soạn theo SGK + Phụ lục III + tài liệu tập huấn + trang tóm tắt (như VL10 Bài 10, 26;
      VL12 Bài 14, 21). Thầy nên mở PPT so lại thứ tự hoạt động, câu hỏi khởi động và bài tập luyện tập.
-   - SGK Vật lí 11 KNTT tr.83–89 (đọc bằng trình xem Drive, PDF = trang sách + 1): mở đầu (tụ điện trong quạt điện dân dụng – quạt quay
+   - SGK Vật lí 11 tr.83–89 (đọc bằng trình xem Drive, PDF = trang sách + 1): mở đầu (tụ điện trong quạt điện dân dụng – quạt quay
      chậm, không quay, động cơ nóng … có thể do hỏng tụ); I. Tụ điện (Hình 21.1 một số loại tụ: CBB61 4,5 μF – 450 V, tụ hoá 100 μF – 250 V,
      tụ 25 μF; định nghĩa; điện môi bị đánh thủng; Hình 21.2 kí hiệu; Hình 21.3 tích điện; phóng điện; Em có biết: tụ phẳng Hình 21.4,
      tụ hình trụ Hình 21.5 – giấy thiếc/kẽm/nhôm, giấy tẩm paraffin); II.1 Điện dung (Q = CU (21.1), C = Q/U (21.2), fara, μF, nF, pF,
@@ -35,7 +35,7 @@
      U₂₃ = 48 V; Q₂ = 240 μC, Q₃ = 144 μC). Thầy kiểm tra lại sơ đồ gốc trong tài liệu.
    - Ví dụ thực tế (đèn flash 100 μF – 300 V: 4,5 J; máy khử rung tim 32 μF – 5 000 V: 400 J; máy hàn 0,11 F – 150 V: ≈ 1,24 kJ;
      tia sét Q ≈ 20 C, U ≈ 10⁸ V: W ≈ 10⁹ J) là số liệu minh hoạ do bài giảng chọn, cỡ độ lớn hợp lí, không có trong SGK.
-   - Công thức điện dung tụ phẳng C = εS/(4πkd) KHÔNG có trong SGK KNTT 2026 – chỉ nói định tính ở slide thí nghiệm ảo (S tăng thì C
+   - Công thức điện dung tụ phẳng C = εS/(4πkd) KHÔNG có trong SGK 2026 – chỉ nói định tính ở slide thí nghiệm ảo (S tăng thì C
      tăng, d tăng thì C giảm, có điện môi thì C tăng) theo mục tiêu NLc của Phụ lục III.
    QUY ƯỚC DỮ LIỆU (như vl12-bai09.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý]; lenh = câu lệnh lớp học;
    tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch. Tiếng Việt dấu phẩy thập phân,
@@ -59,7 +59,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập (Worksheet 21); bảng phụ vẽ sơ đồ ghép tụ; mẫu báo cáo “Một số ứng dụng của tụ điện trong cuộc sống” (SGK tr.88).", en: "The vocabulary list and Worksheet 21; mini-boards for capacitor circuits; the report template “Some uses of capacitors in daily life” (p.88)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn Bài 18–20: điện trường đều, công của lực điện, hiệu điện thế U = A/q; đọc trước SGK tr.83–89.", en: "Review Lessons 18–20: uniform electric fields, the work done by the electric force, potential difference U = A/q; read pages 83–89." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để tìm kiếm thông tin, làm slide/infographic và dùng Padlet/Google Docs.", en: "One phone or computer per group (if possible) to search for information, make slides or an infographic and use Padlet/Google Docs." }
       ]
@@ -304,7 +304,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 21. Tụ điện", en: "Lesson 21. Capacitors" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 25–26 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 25–26 (school teaching plan)" } }
       ],
       giang: [
@@ -625,7 +625,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs: one student moves the sliders, one records what happens.", "Làm theo cặp: một bạn kéo thanh trượt, một bạn ghi lại kết quả."]],
       tu: [["plate area", "/pleɪt ˈeəriə/", "diện tích bản"], ["separation", "/ˌsepəˈreɪʃn/", "khoảng cách (hai bản)"], ["meter", "/ˈmiːtə(r)/", "đồng hồ đo"]],
-      meo: "Slide thêm (14/12/2026): mô phỏng PhET Capacitor Lab: Basics – đúng gợi ý của trang tóm tắt và mục tiêu NLc của Phụ lục III (dùng phần mềm mô phỏng khảo sát sự thay đổi điện dung khi điều chỉnh cấu tạo tụ). SGK KNTT không có công thức điện dung tụ phẳng – chỉ dừng ở nhận xét định tính (S tăng → C tăng; d tăng → C giảm); học sinh khá có thể đọc giá trị trên đồng hồ đo. Có bản tiếng Việt (đổi locale=vi). Không có mạng: GV mô tả kết quả bằng bảng, hoặc bỏ slide này."
+      meo: "Slide thêm (14/12/2026): mô phỏng PhET Capacitor Lab: Basics – đúng gợi ý của trang tóm tắt và mục tiêu NLc của Phụ lục III (dùng phần mềm mô phỏng khảo sát sự thay đổi điện dung khi điều chỉnh cấu tạo tụ). SGK không có công thức điện dung tụ phẳng – chỉ dừng ở nhận xét định tính (S tăng → C tăng; d tăng → C giảm); học sinh khá có thể đọc giá trị trên đồng hồ đo. Có bản tiếng Việt (đổi locale=vi). Không có mạng: GV mô tả kết quả bằng bảng, hoặc bỏ slide này."
     },
     /* ===== 12. II.2 Ghép nối tiếp ===== */
     {

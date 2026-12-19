@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 31. Thực hành tạo phim hoạt hình · Chủ đề 7
    PPCT ghi 3 tiết; bài giảng giữ khung 2 tiết (90 phút) như các bài khác, thầy có thể tách phần luyện tập, vận dụng sang tiết 3.
-   Nguồn: SGK Tin học 11 KNTT trang 148–150 (qua trang tóm tắt tin-hoc/tin11-bai31.html, có ghi chú SGK khác VideoPad bản mới:
+   Nguồn: SGK Tin học 11 trang 148–150 (qua trang tóm tắt tin-hoc/tin11-bai31.html, có ghi chú SGK khác VideoPad bản mới:
    Video Wizard → Video Maker Wizard; At the end of sequence → At the end of video; Menu → File → Record → Record Narration).
    Chưa đối chiếu với tệp PowerPoint Bài 31 (không tìm thấy trên Drive). Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: phòng máy cần micro (hoặc tai nghe có micro) để ghi âm; kịch bản mẫu "nếp sống văn minh" là mở rộng, không có trong SGK;
@@ -27,7 +27,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, giao diện tiếng Anh của VideoPad và một phần Worksheet 31. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh. Lớp khá: Mức 3 – HS viết kịch bản và lời thoại bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, VideoPad's English interface and part of Worksheet 31. New classes: Level 1 – only the word list and the command names. Stronger classes: Level 3 – Ss write the script and dialogue in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 31 và giao diện VideoPad; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 31 và giao diện VideoPad; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "animation", am: "/ˌænɪˈmeɪʃn/", nghia: "phim hoạt hình", cau: "Our animation is about keeping the school clean." },
         { tu: "script", am: "/skrɪpt/", nghia: "kịch bản", cau: "Write the script before you make the film." },
@@ -74,7 +74,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A film has 8 scenes of 15 seconds and an intro and outro of 10 seconds each. Is it under 3 minutes?", dap: "8 x 15 + 10 + 10 = 140 seconds, which is under 180 seconds." },
           { loai: "giaiThich", de: "Explain in English why you should watch the preview while you record the dialogue.", dap: "So each line is spoken during its own scene; otherwise the dialogue drifts away from the pictures." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 31, trang 148–150; trợ giúp chính thức VideoPad (nchsoftware.com)."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 31, trang 148–150; trợ giúp chính thức VideoPad (nchsoftware.com)."
       },
       danhGia: {
         vatLi: [
@@ -150,7 +150,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 31. Thực hành tạo phim hoạt hình", en: "Lesson 31. Practice: making an animated film" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (PPCT 3 tiết)", en: "Time: 2 periods (3 in the syllabus)" } }
       ],
       giang: [

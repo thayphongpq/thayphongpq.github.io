@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 15. Bảo mật và an toàn hệ cơ sở dữ liệu · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT, trang 73–76 (qua trang tóm tắt tin-hoc/tin11-bai15.html). Chưa đối chiếu với tệp PowerPoint Bài 15 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, trang 73–76 (qua trang tóm tắt tin-hoc/tin11-bai15.html). Chưa đối chiếu với tệp PowerPoint Bài 15 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết, khớp ghi chú PPCT ngày 15/12); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI và bảo mật) là mở rộng.
    Bảng quyền guest/moderator/admin và các câu GRANT là ví dụ của trang tóm tắt (cú pháp MySQL); hai chương trình Python là mô phỏng tự soạn.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 15 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên các nhóm người dùng. Lớp khá: Mức 3 – nhóm trình bày bằng tiếng Anh chính sách bảo mật cho CSDL của lớp. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 15 in English. New classes: Level 1 – only the word list and the names of the user groups. Stronger classes: Level 3 – groups present a security policy for a class database in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 15; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 15; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "account", am: "/əˈkaʊnt/", nghia: "tài khoản", cau: "Each teacher has an account with a user name and a password." },
         { tu: "authenticate", am: "/ɔːˈθentɪkeɪt/", nghia: "xác thực", cau: "The DBMS authenticates you when you log in." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A shop backs up its database every 3 days (day 0, day 3, day 6, …). A virus destroys the data at the end of day 8. How many days of changes are lost?", dap: "The last backup was on day 6, so the changes of days 7 and 8 are lost: 2 days." },
           { loai: "giaiThich", de: "Explain in English why guests of a music website should not be allowed to delete songs.", dap: "Anyone can be a guest without logging in, so if guests could delete songs, any stranger could destroy the data and nobody would know who did it." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 15."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 15."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu", en: "Topic 4. Introduction to database systems" },
       tieu: { vi: "Bài 15. Bảo mật và an toàn hệ cơ sở dữ liệu", en: "Lesson 15. Database system security and safety" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

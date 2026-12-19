@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương I. Vật lí nhiệt – Bài 1. Cấu trúc của chất. Sự chuyển thể
+/* Bài giảng song ngữ – Vật lí 12 – Chương I. Vật lí nhiệt – Bài 1. Cấu trúc của chất. Sự chuyển thể
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 1; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 3.1.NC1b, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
@@ -47,7 +47,7 @@ window.BAI_GIANG = {
         { vi: "Thẻ ✔ Đúng / ✘ Sai cho mỗi học sinh (slide 24); bảng điểm 4 đội cho trò chơi.", en: "TRUE / FALSE cards for every student (slide 24); a score board for 4 teams." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Ôn kiến thức KHTN về nguyên tử, phân tử và áp suất (Vật lí 10); mỗi nhóm một điện thoại hoặc máy tính có mạng (nếu có) để tìm và dùng mô phỏng.", en: "Review atoms, molecules and pressure; one phone or computer with Internet per group (if possible) to find and use a simulation." }
       ]
     },
@@ -294,7 +294,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 1. Cấu trúc của chất. Sự chuyển thể", en: "Lesson 1. The structure of matter. Changes of state" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 1 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 1 (school teaching plan)" } }
       ],
       giang: [

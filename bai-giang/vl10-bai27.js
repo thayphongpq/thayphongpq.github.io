@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 27. Hiệu suất
+/* Bài giảng song ngữ – Vật lí 10 – Bài 27. Hiệu suất
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 27 - HIỆU SUẤT.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT.
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10.
      Tiến trình bám PowerPoint: khởi động "Hộp quà may mắn" (ôn Bài 26) → câu hỏi thuỷ điện → I. Năng lượng có ích và
      hao phí (bảng thảo luận 6 thiết bị, VD chơi thể thao) → II. Hiệu suất (khái niệm, biểu thức, động cơ nhiệt H = A/Q,
      bảng hiệu suất, nhãn năng lượng) → III. Luyện tập (câu 1, 2 SGK tr. 108; bài em bé chơi cầu trượt) → IV. Vận dụng.
@@ -45,7 +45,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (bảng chuyển hoá năng lượng 6 thiết bị); thẻ Đúng/Sai; Padlet của lớp; ảnh nhãn năng lượng.", en: "Worksheets (energy-change table for 6 devices); TRUE/FALSE cards; the class Padlet; pictures of energy labels." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Ôn Bài 25, 26 (động năng, thế năng, cơ năng); mỗi nhóm một điện thoại có ứng dụng bảng tính; hoá đơn tiền điện của gia đình (nếu có).", en: "Review Lessons 25 and 26 (KE, PE, mechanical energy); one phone with a spreadsheet app per group; a family electricity bill (if possible)." }
       ]
     },
@@ -311,7 +311,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Năng lượng, công, công suất", en: "Chapter 4. Energy, work and power" },
       tieu: { vi: "Bài 27. Hiệu suất", en: "Lesson 27. Efficiency" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 26 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 26 (teaching plan)" } }
       ],
       giang: [

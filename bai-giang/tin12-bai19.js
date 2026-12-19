@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 19. Dịch vụ sửa chữa và bảo trì máy tính · Chủ đề 5. Hướng nghiệp với tin học · 2 tiết
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai19.html (theo SGK Tin học 12 KNTT và bài giảng của thầy).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai19.html (theo SGK Tin học 12 và bài giảng của thầy).
    Chưa đối chiếu với tệp PowerPoint Bài 19 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    slide AI là phần mở rộng; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải; danh sách ngành học theo trang tóm tắt, thầy đối chiếu với các trường trong tỉnh.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: tên công việc và kĩ năng (repair, maintenance, upgrade, technical support) là tiếng Anh; HS đọc tin tuyển dụng ngắn bằng tiếng Anh; bảng từ (slide 4), Worksheet 19. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên công việc bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: job and skill names (repair, maintenance, upgrade, technical support) are English; Ss read short English job ads; word list (slide 4), Worksheet 19. New classes: Level 2 – teach in Vietnamese and read job names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 19; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 19; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "repair", am: "/rɪˈpeə/", nghia: "sửa chữa", cau: "We repair computers that have stopped working." },
         { tu: "maintenance", am: "/ˈmeɪntənəns/", nghia: "bảo trì", cau: "Regular maintenance keeps a computer running well." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "An ad lists 5 skills and you have 3. What is your match?", dap: "3 / 5 = 60%." },
           { loai: "giaiThich", de: "Explain in English why companies pay for regular maintenance.", dap: "A broken computer can stop work and lose data; regular maintenance finds problems early and costs less than a sudden failure." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 19; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 19; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 5. Hướng nghiệp với tin học", en: "Topic 5. Careers in informatics" },
       tieu: { vi: "Bài 19. Dịch vụ sửa chữa và bảo trì máy tính", en: "Lesson 19. Computer repair and maintenance services" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

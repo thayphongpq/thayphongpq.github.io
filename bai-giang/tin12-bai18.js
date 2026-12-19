@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 18. Thực hành tổng hợp thiết kế trang web · Chủ đề 4 · 2 tiết (thực hành dự án website câu lạc bộ)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai18.html (soạn theo gợi ý SGK Tin học 12 KNTT; tên tệp, nội dung và mã mẫu do trang soạn).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai18.html (soạn theo gợi ý SGK Tin học 12; tên tệp, nội dung và mã mẫu do trang soạn).
    Chưa đối chiếu với tệp PowerPoint Bài 18 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) và mã AI 12.C2.1 là tôi lấy theo các bài HTML trước;
    slide AI là phần mở rộng; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải; display: flex và @media là phần trang tóm tắt bổ sung (SGK chưa học kĩ).
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: banner, footer, layout, flex, row, link là tiếng Anh; HS mô tả cấu trúc website bằng câu ngắn; bảng từ (slide 4), Worksheet 18. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên vùng và tệp bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: banner, footer, layout, flex, row and link are English; Ss describe the site structure in short sentences; word list (slide 4), Worksheet 18. New classes: Level 2 – teach in Vietnamese and read area and file names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 18; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 18; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "layout", am: "/ˈleɪaʊt/", nghia: "bố cục", cau: "Every page has the same layout." },
         { tu: "banner", am: "/ˈbænə/", nghia: "phần đầu trang (băng rôn)", cau: "The banner shows the site name." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Three blocks of 31% each, margin 1% on both sides: what is the total width?", dap: "3 x (31% + 2%) = 99%, so they fit in one row." },
           { loai: "giaiThich", de: "Explain in English why .block_3:hover h3 beats .block_3 h3.", dap: ".block_3:hover h3 weighs 21 and .block_3 h3 weighs 11, so the hover rule wins." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 18; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 18; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 18. Thực hành tổng hợp thiết kế trang web", en: "Lesson 18. Web design practice" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

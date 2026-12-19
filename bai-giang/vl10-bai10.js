@@ -1,8 +1,8 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 10. Sự rơi tự do
+/* Bài giảng song ngữ – Vật lí 10 – Bài 10. Sự rơi tự do
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 10 Su roi tu do.pptx" (Google Drive) – CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT:
      công cụ đọc trả về nội dung rỗng (đã thử 2 lần) và tệp lớn hơn 10 MB nên không tải về được. Bài giảng soạn theo
-     SGK Vật lí 10 KNTT và Phụ lục I/III; mọi đáp số đã tính lại. Thầy/cô đối chiếu với PowerPoint của mình
+     SGK Vật lí 10 và Phụ lục I/III; mọi đáp số đã tính lại. Thầy/cô đối chiếu với PowerPoint của mình
      (khởi động, ví dụ, bài tập) và bổ sung nếu cần.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 1 tiết, tuần 9;
      năng lực số 4.1.NC1a, 1.3.NC1a, 5.3.NC1a; mục tiêu tích hợp AI (mô hình lí thuyết và thực tế có lực cản);
@@ -42,7 +42,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập: Bảng 10.1 (t, s, Δs, g) để học sinh điền; thẻ Đúng/Sai; bộ thẻ từ vựng Anh – Việt.", en: "Worksheet: Table 10.1 (t, s, Δs, g) for students to complete; True/False cards; English–Vietnamese word cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Mỗi cặp: hai tờ giấy giống nhau và một đồng xu (hoặc hòn sỏi); mỗi nhóm một điện thoại có bảng tính (Excel/Google Trang tính) nếu được phép.", en: "Each pair: two identical sheets of paper and a coin (or a small stone); one phone with a spreadsheet app per group, if allowed." },
         { vi: "Ôn Bài 9 (chuyển động thẳng biến đổi đều: v = v₀ + at; d = v₀t + ½at²; v² − v₀² = 2ad).", en: "Review Lesson 9 (uniformly accelerated motion: v = v₀ + at; d = v₀t + ½at²; v² − v₀² = 2ad)." }
       ]
@@ -270,7 +270,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 10. Sự rơi tự do", en: "Lesson 10. Free fall" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 9 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 9 (teaching plan)" } }
       ],
       giang: [
@@ -280,7 +280,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 10, please.", "Các em mở sách đến Bài 10."], ["Take out two sheets of paper and a small stone or a coin.", "Các em lấy hai tờ giấy và một hòn sỏi nhỏ hoặc đồng xu."]],
       tu: [["free fall", "/friː fɔːl/", "sự rơi tự do"], ["fall", "/fɔːl/", "rơi"]],
-      meo: "Bài 1 tiết (Phụ lục III: tuần 9). Tiến trình (45′): mục tiêu, năng lực số (2′) → từ vựng (4′) → khởi động (2′) → I. Sự rơi trong không khí (5′) → II. Rơi tự do: định nghĩa, ống Newton (4′), đặc điểm (4′), công thức và g (5′), ví dụ (4′) → xử lí số liệu Bảng 10.1 (5′) → AI: lí thuyết và thực tế (3′) → luyện tập hộp quà (3′) → củng cố (2′) → về nhà (2′). Slide thí nghiệm (video, mô phỏng – slide 8), vận dụng và Đúng/Sai là phần thêm. CHƯA ĐỐI CHIẾU ĐƯỢC PowerPoint của thầy (tệp không đọc được) – soạn theo SGK KNTT và Phụ lục I/III. Bài 11 (thực hành đo g) sẽ làm thí nghiệm thật."
+      meo: "Bài 1 tiết (Phụ lục III: tuần 9). Tiến trình (45′): mục tiêu, năng lực số (2′) → từ vựng (4′) → khởi động (2′) → I. Sự rơi trong không khí (5′) → II. Rơi tự do: định nghĩa, ống Newton (4′), đặc điểm (4′), công thức và g (5′), ví dụ (4′) → xử lí số liệu Bảng 10.1 (5′) → AI: lí thuyết và thực tế (3′) → luyện tập hộp quà (3′) → củng cố (2′) → về nhà (2′). Slide thí nghiệm (video, mô phỏng – slide 8), vận dụng và Đúng/Sai là phần thêm. CHƯA ĐỐI CHIẾU ĐƯỢC PowerPoint của thầy (tệp không đọc được) – soạn theo SGK và Phụ lục I/III. Bài 11 (thực hành đo g) sẽ làm thí nghiệm thật."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -440,7 +440,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs. Drop them from the same height.", "Làm theo cặp. Thả từ cùng một độ cao."], ["Listen: which one lands first?", "Nghe xem: vật nào chạm sàn trước?"]],
       tu: [["drop", "/drɒp/", "thả rơi"], ["surface area", "/ˈsɜːfɪs ˈeəriə/", "diện tích bề mặt"], ["marble", "/ˈmɑːbl/", "viên bi"]],
-      meo: "Theo SGK KNTT, phần I. Sự rơi trong không khí (các thí nghiệm thả vật) và Phụ lục I (“qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”). Học sinh làm ngay tại chỗ với giấy và đồng xu/hòn sỏi; thả từ độ cao khoảng 1,5 m. Với thí nghiệm 3, giáo viên chuẩn bị tấm bìa đủ rộng."
+      meo: "Theo SGK, phần I. Sự rơi trong không khí (các thí nghiệm thả vật) và Phụ lục I (“qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”). Học sinh làm ngay tại chỗ với giấy và đồng xu/hòn sỏi; thả từ độ cao khoảng 1,5 m. Với thí nghiệm 3, giáo viên chuẩn bị tấm bìa đủ rộng."
     },
 
     /* ===== 6. Định nghĩa, ống Newton ===== */
@@ -472,7 +472,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why does the feather fall as fast as the marble in a vacuum?", "Vì sao trong chân không lông chim rơi nhanh như viên bi?", "No air resistance – only gravity acts (không còn lực cản)."]],
       lenh: [["Look at the picture and describe it in English.", "Nhìn hình và mô tả bằng tiếng Anh."]],
       tu: [["vacuum", "/ˈvækjuːm/", "chân không"], ["feather", "/ˈfeðə(r)/", "lông chim"], ["Newton's tube", "/ˈnjuːtnz tjuːb/", "ống Newton"]],
-      meo: "Theo SGK KNTT, II.1 (định nghĩa) và thí nghiệm ống Newton. Hình: bản song ngữ của hình trang bài học. Nếu trường có ống Newton và bơm chân không: làm thí nghiệm thật; nếu không, chiếu video buồng chân không ở slide 8."
+      meo: "Theo SGK, II.1 (định nghĩa) và thí nghiệm ống Newton. Hình: bản song ngữ của hình trang bài học. Nếu trường có ống Newton và bơm chân không: làm thí nghiệm thật; nếu không, chiếu video buồng chân không ở slide 8."
     },
 
     /* ===== 7. Thí nghiệm: video thật và mô phỏng ===== */
@@ -554,7 +554,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why do the gaps between the balls in the photo get bigger?", "Vì sao khoảng cách giữa các vị trí trong ảnh tăng dần?", "The ball speeds up (vật rơi nhanh dần)."]],
       lenh: [["Hold a string with a weight. That is a plumb line.", "Cầm sợi dây có treo vật nặng. Đó là dây dọi."]],
       tu: [["vertical", "/ˈvɜːtɪkl/", "thẳng đứng"], ["downwards", "/ˈdaʊnwədz/", "hướng xuống"], ["plumb line", "/plʌm laɪn/", "dây dọi"], ["stroboscopic photo", "/ˌstrəʊbəˈskɒpɪk ˈfəʊtəʊ/", "ảnh hoạt nghiệm"]],
-      meo: "Theo SGK KNTT, II. Đặc điểm của chuyển động rơi tự do (phương, chiều, tính chất, gia tốc) và Phụ lục I. Hình ảnh hoạt nghiệm: bản song ngữ của hình trang bài học (g = 10 m/s²: 5 – 15 – 25 m). Số liệu thật của SGK (Bảng 10.1) dùng ở slide 12."
+      meo: "Theo SGK, II. Đặc điểm của chuyển động rơi tự do (phương, chiều, tính chất, gia tốc) và Phụ lục I. Hình ảnh hoạt nghiệm: bản song ngữ của hình trang bài học (g = 10 m/s²: 5 – 15 – 25 m). Số liệu thật của SGK (Bảng 10.1) dùng ở slide 12."
     },
 
     /* ===== 9. Công thức, g ===== */
@@ -594,7 +594,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the three equations.", "Chép ba công thức."]],
       tu: [["acceleration due to gravity", "/əkˌseləˈreɪʃn djuː tə ˈɡrævəti/", "gia tốc rơi tự do"], ["latitude", "/ˈlætɪtjuːd/", "vĩ độ"], ["equator", "/ɪˈkweɪtə(r)/", "xích đạo"], ["pole", "/pəʊl/", "cực"]],
-      meo: "Theo SGK KNTT và Phụ lục I (v = gt; s = ½gt²; v² = 2gs; đặc điểm của g và sự thay đổi theo vị trí địa lí). Phụ lục ghi v² = 2gs; một số tài liệu dùng h thay s. Giá trị g ở xích đạo, hai cực là giá trị phổ biến – nếu SGK in khác, dùng số SGK."
+      meo: "Theo SGK và Phụ lục I (v = gt; s = ½gt²; v² = 2gs; đặc điểm của g và sự thay đổi theo vị trí địa lí). Phụ lục ghi v² = 2gs; một số tài liệu dùng h thay s. Giá trị g ở xích đạo, hai cực là giá trị phổ biến – nếu SGK in khác, dùng số SGK."
     },
 
     /* ===== 10. Ví dụ ===== */
@@ -659,7 +659,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Do not drop the ball on the light gate.", "Không để bi rơi trúng cổng quang."], ["Write your results in the shared table.", "Ghi kết quả vào bảng chung."]],
       tu: [["light gate", "/laɪt ɡeɪt/", "cổng quang"], ["mean value", "/miːn ˈvæljuː/", "giá trị trung bình"], ["absolute error", "/ˈæbsəluːt ˈerə(r)/", "sai số tuyệt đối"]],
-      meo: "Theo Phụ lục I (“tính g và xác định sai số từ số liệu thực nghiệm”) và năng lực số 4.1.NC1a, 1.3.NC1a. Số liệu: Bảng 10.1 SGK KNTT (Câu hỏi 2 mục II: chứng tỏ rơi tự do nhanh dần đều, tính gia tốc) – đối chiếu lời giải SGK trên loigiaihay.com (13/12/2026). Đã tính lại: 2·0,049/0,01 = 9,80; 2·0,197/0,04 = 9,85; 2·0,441/0,09 = 9,80; 2·0,785/0,16 = 9,8125; 2·1,227/0,25 = 9,816; trung bình 9,816 ≈ 9,82; Δg trung bình (0,016 + 0,034 + 0,016 + 0,003 + 0,000)/5 ≈ 0,014 ≈ 0,01 m/s². Δs: 0,049; 0,148; 0,244; 0,344; 0,442 (hiệu 0,099; 0,096; 0,100; 0,098). Sơ đồ bộ đo g là minh hoạ thiết bị (Bài 11 thực hành đo thật). Thiếu giờ: chỉ tính g ở 2 hàng đầu (SGK) rồi giao phần bảng tính về nhà."
+      meo: "Theo Phụ lục I (“tính g và xác định sai số từ số liệu thực nghiệm”) và năng lực số 4.1.NC1a, 1.3.NC1a. Số liệu: Bảng 10.1 SGK (Câu hỏi 2 mục II: chứng tỏ rơi tự do nhanh dần đều, tính gia tốc) – đối chiếu lời giải SGK trên loigiaihay.com (13/12/2026). Đã tính lại: 2·0,049/0,01 = 9,80; 2·0,197/0,04 = 9,85; 2·0,441/0,09 = 9,80; 2·0,785/0,16 = 9,8125; 2·1,227/0,25 = 9,816; trung bình 9,816 ≈ 9,82; Δg trung bình (0,016 + 0,034 + 0,016 + 0,003 + 0,000)/5 ≈ 0,014 ≈ 0,01 m/s². Δs: 0,049; 0,148; 0,244; 0,344; 0,442 (hiệu 0,099; 0,096; 0,100; 0,098). Sơ đồ bộ đo g là minh hoạ thiết bị (Bài 11 thực hành đo thật). Thiếu giờ: chỉ tính g ở 2 hàng đầu (SGK) rồi giao phần bảng tính về nhà."
     },
 
     /* ===== 12. AI: lí thuyết và thực tế ===== */

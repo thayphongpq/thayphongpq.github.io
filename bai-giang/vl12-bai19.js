@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương III. Từ trường – Bài 19. Điện từ trường. Mô hình sóng điện từ
+/* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 19. Điện từ trường. Mô hình sóng điện từ
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 24–25; yêu cầu cần đạt,
      năng lực số 1.2.NC1b, 3.1.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
@@ -45,7 +45,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập số 1 (bảng so sánh điện trường tĩnh – điện trường xoáy), số 2 (điện từ trường); phiếu đánh giá mô phỏng 3D (bước 3, slide 10).", en: "Worksheet 1 (electrostatic vs induced electric field), Worksheet 2 (the electromagnetic field); a checklist for judging the 3D simulation (step 3, slide 10)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; hai cây thước (minh hoạ E⃗ ⊥ B⃗).", en: "Physics 12 textbook, notebook, calculator; two rulers (to show E⃗ ⊥ B⃗)." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay; hai cây thước (minh hoạ E⃗ ⊥ B⃗).", en: "Physics 12 textbook, notebook, calculator; two rulers (to show E⃗ ⊥ B⃗)." },
         { vi: "Ôn Bài 16 (hiện tượng cảm ứng điện từ) và thang sóng điện từ (Vật lí 11); mỗi cặp một điện thoại hoặc máy tính có mạng (nếu được phép).", en: "Review Lesson 16 (electromagnetic induction) and the electromagnetic spectrum (Physics 11); one phone or computer with Internet per pair (if allowed)." }
       ]
     },
@@ -292,7 +292,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic field" },
       tieu: { vi: "Bài 19. Điện từ trường. Mô hình sóng điện từ", en: "Lesson 19. The electromagnetic field. The electromagnetic wave model" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 24–25 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 24–25 (school teaching plan)" } }
       ],
       giang: [
@@ -755,7 +755,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw a block diagram: transmitter → wave → receiver.", "Vẽ sơ đồ khối: máy phát → sóng → máy thu."]],
       tu: [["transmitter", "/trænzˈmɪtə(r)/", "máy phát"], ["receiver", "/rɪˈsiːvə(r)/", "máy thu"], ["amplitude", "/ˈæmplɪtjuːd/", "biên độ"], ["decode", "/ˌdiːˈkəʊd/", "giải mã"]],
-      meo: "Theo phụ lục: năng lực “giải thích một số vấn đề thực tế về truyền thông tin liên lạc vô tuyến”, mục tiêu AI và khung 3439 NLc, NLd. Nội dung ở mức sơ lược (biến điệu, mạch chọn sóng không thuộc chương trình 12 KNTT – không đi sâu). PowerPoint PPTVL 12 giao về nhà “tìm hiểu cách mã hoá tín hiệu để truyền dữ liệu trong truyền thông không dây” – đưa vào slide về nhà."
+      meo: "Theo phụ lục: năng lực “giải thích một số vấn đề thực tế về truyền thông tin liên lạc vô tuyến”, mục tiêu AI và khung 3439 NLc, NLd. Nội dung ở mức sơ lược (biến điệu, mạch chọn sóng không thuộc chương trình 12 – không đi sâu). PowerPoint PPTVL 12 giao về nhà “tìm hiểu cách mã hoá tín hiệu để truyền dữ liệu trong truyền thông không dây” – đưa vào slide về nhà."
     },
 
     /* ===== 16. Luyện tập: trắc nghiệm ===== */

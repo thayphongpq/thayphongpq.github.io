@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 2. Thực hành sử dụng hệ điều hành · 2 tiết (90 phút) · tuần 1–2 theo kế hoạch giáo dục
-   Nguồn: SGK Tin học 11 KNTT tr.10–14 (qua trang tóm tắt tin-hoc/tin11-bai02.html, đã cập nhật Windows 11 theo trang hỗ trợ
+   Nguồn: SGK Tin học 11 tr.10–14 (qua trang tóm tắt tin-hoc/tin11-bai02.html, đã cập nhật Windows 11 theo trang hỗ trợ
    Microsoft, Android/iOS theo trang trợ giúp Google, Apple); năng lực số 1.1.NC1c, AI 11.C3.MR2 theo PPCT của tổ.
    Chưa đối chiếu với tệp PowerPoint Bài 2 (không tìm thấy trên Drive). Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: cách mô tả mã AI 11.C3.MR2 ở slide 3 (soạn theo ý “dùng tính năng AI của hệ điều hành”, chưa đối chiếu nguyên văn).
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, các lệnh tiếng Anh trên giao diện (New, Rename, Cut, Paste…) và một phần Worksheet 2. Lớp mới làm quen: Mức 1 – chỉ đọc đúng tên lệnh và mẫu câu “Right-click the folder and choose Rename”. Lớp khá: Mức 3 – học sinh hướng dẫn bạn bằng tiếng Anh các bước hợp mảnh đĩa. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, the English command names on screen (New, Rename, Cut, Paste…) and part of Worksheet 2. New classes: Level 1 – only reading the command names and the frame “Right-click the folder and choose Rename”. Stronger classes: Level 3 – students guide a partner through the defragmenting steps in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 2 và tên lệnh trên giao diện Windows 11 (tài liệu tập huấn của Bộ chưa có bảng từ riêng cho bài này); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 2 và tên lệnh trên giao diện Windows 11 (tài liệu tập huấn của Bộ chưa có bảng từ riêng cho bài này); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "desktop", am: "/ˈdesktɒp/", nghia: "màn hình nền", cau: "Icons of files, folders and apps appear on the desktop." },
         { tu: "taskbar", am: "/ˈtɑːskbɑː(r)/", nghia: "thanh công việc", cau: "Pin the apps you use most to the taskbar." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "dien", de: "Fill in the blanks: To fix disk errors, open Properties → Tools and click ______. To put the clusters of each file together, click ______.", dap: "Check; Optimize." },
           { loai: "giaiThich", de: "Explain in one or two English sentences why a fragmented file takes longer to read.", dap: "Its clusters are on different tracks, so the read/write head has to move many times, and each move takes time." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 2, tr.10–14; trang hỗ trợ Microsoft, Google, Apple."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 2, tr.10–14; trang hỗ trợ Microsoft, Google, Apple."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 2. Thực hành sử dụng hệ điều hành", en: "Lesson 2. Practice: using an operating system" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết thực hành · Tuần 1–2 (theo kế hoạch giáo dục)", en: "Time: 2 practice periods · Weeks 1–2 (school teaching plan)" } }
       ],
       giang: [

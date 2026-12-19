@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương IV. Dòng điện. Mạch điện – Bài 24. Nguồn điện
+/* Bài giảng song ngữ – Vật lí 11 – Chương IV. Dòng điện. Mạch điện – Bài 24. Nguồn điện
    NGUỒN ĐÃ ĐỐI CHIẾU (phần nào dùng nguồn nào)
    - Phân phối chương trình của trường: "THPT AN THỚI VAT LY - PPCT KHOI 11 -26-27(NLS).docx" (Drive), dòng Bài 24: tuần 30, tiết 59–60;
      yêu cầu cần đạt "Mô tả được ảnh hưởng của điện trở trong của nguồn điện lên hiệu điện thế giữa hai cực của nguồn"; cột năng lực số
@@ -9,7 +9,7 @@
      1.1.NC1a, 2.4.NC1a, 6.1.NC1a, 6.3.NC1a, 5.2.NC1b (slide 3, 18, 19); tiến trình 4 hoạt động hình thành kiến thức (I. Nguồn điện. Suất
      điện động – II. Ảnh hưởng của điện trở trong – Đoản mạch – Bài tập mạch điện trên Padlet/Miro rồi so với lời giải của chatbot AI);
      câu hỏi SGK tr.102–105 và đáp án; quiz luyện tập (câu 1–4 → hộp quà slide 19); vận dụng (A = 6 J; acquy 4 A – 2 h → slide 10, 21).
-   - SGK Vật lí 11 KNTT tr.102–105 (đối chiếu qua trang lời giải SGK trên mạng, vietjack.com, loigiaihay.com): mở đầu tr.102; câu hỏi
+   - SGK Vật lí 11 tr.102–105 (đối chiếu qua trang lời giải SGK trên mạng, vietjack.com, loigiaihay.com): mở đầu tr.102; câu hỏi
      Hình 24.1 tr.102; câu hỏi vôn kế tr.103 (theo giáo án; trang lời giải xếp ở tr.104); 3 câu hỏi tr.104; câu hỏi đoản mạch và 2 bài tập
      tr.105; kí hiệu suất điện động ℰ; định luật Ohm toàn mạch I = ℰ/(R + r), U = ℰ − Ir.
    - Tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT) – Tập 2, Lớp 11, Lesson 24 – Power supply (/home/claude/work/tap2/vl11-bai24.md):
@@ -21,13 +21,13 @@
    - Hình: tự vẽ trong vl11-bai24/ (hai-qua-cau.svg, luc-la.svg, mach-kin.svg, do-thi-u-i.svg, doan-mach.svg, bai-tap.svg). Trong SVG,
      suất điện động viết bằng chữ E nghiêng (phông serif) vì nhiều phông không có kí tự ℰ.
    ĐÃ BỎ / ĐÃ SỬA / THẦY CẦN XEM LẠI
-   - Giáo án dùng kí hiệu ξ, SGK KNTT và trang lời giải dùng ℰ → bài giảng dùng ℰ (tiếng Anh: e.m.f., đọc "epsilon" hoặc "E").
+   - Giáo án dùng kí hiệu ξ, SGK và trang lời giải dùng ℰ → bài giảng dùng ℰ (tiếng Anh: e.m.f., đọc "epsilon" hoặc "E").
    - Số hình SGK: giáo án ghi bài tập 1 là Hình 24.6, bài tập 2 là Hình 24.7; một trang lời giải ghi bài tập 2 là Hình 24.6 → slide chỉ ghi
      "Bài tập 1, 2 (SGK tr.105)". Không ghi số thứ tự công thức (24.x) vì chưa đối chiếu được trang sách.
    - Câu hỏi tr.104 ý 3: giáo án trả lời "r = 0"; bài giảng bổ sung trường hợp mạch hở (I = 0) – đúng theo U = ℰ − Ir.
    - Bài tập 2: một trang lời giải trên mạng ghi I₂ = I₃ = 2 A (sai); đúng là I₂ = 1,2 A, I₃ = 0,8 A – dùng làm "lời giải của AI cần kiểm
      tra" ở slide 18 (6.3.NC1a).
-   - Quiz câu 5 của giáo án (hai nguồn, "hình 10.11") không thuộc Bài 24 KNTT và thiếu hình → bỏ. Câu 2, 4 (đơn vị, I = q/t) là ôn Bài 22.
+   - Quiz câu 5 của giáo án (hai nguồn, "hình 10.11") không thuộc Bài 24 và thiếu hình → bỏ. Câu 2, 4 (đơn vị, I = q/t) là ôn Bài 22.
    - Video trong giáo án: 3Q5U3Tjp46A ("Mô phỏng Lực lạ, Công của nguồn điện, Dòng điện", kênh KIẾN THỨC PHỔ THÔNG – oEmbed 14/12/2026)
      ghi trong meo slide 8 để thầy tự chọn; o9Z_aQCB8AQ có tên kênh không rõ nguồn → không nhúng. Video AI khởi động của thầy: thầy tự chiếu.
    - Giá trị suất điện động ở slide 9 (pin AA 1,5 V; pin 9 V; pin điện thoại 3,7 V; acquy 12 V; pin chanh ≈ 0,9–1 V) là số liệu thông dụng,
@@ -53,7 +53,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập (Worksheet 24); đường dẫn Padlet/Miro của lớp; bản in “lời giải của AI” (slide 18) cho lớp không có mạng.", en: "The vocabulary list and Worksheet 24; the class Padlet/Miro link; a printed “AI solution” (slide 18) for classes without Internet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn Bài 22–23: cường độ dòng điện I = Δq/Δt, điện trở, định luật Ohm I = U/R, đoạn mạch nối tiếp và song song; đọc trước SGK tr.102–105.", en: "Review Lessons 22–23: current I = Δq/Δt, resistance, Ohm's law I = U/R, series and parallel circuits; read pages 102–105." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để dùng Padlet/Miro, Quizizz và chatbot AI.", en: "One phone or computer per group (if possible) for Padlet/Miro, Quizizz and an AI chatbot." }
       ]
@@ -286,7 +286,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 24. Nguồn điện", en: "Lesson 24. Sources of electromotive force" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 30, tiết 59–60 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 30, periods 59–60 (school teaching plan)" } }
       ],
       giang: [

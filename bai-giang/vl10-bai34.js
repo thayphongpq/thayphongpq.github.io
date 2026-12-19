@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 34. Khối lượng riêng. Áp suất chất lỏng
+/* Bài giảng song ngữ – Vật lí 10 – Bài 34. Khối lượng riêng. Áp suất chất lỏng
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "BÀI 34 KHỐI-LƯỢNG-RIÊNG. ÁP-SUẤT-CHẤT-LỎNG.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      đề bài lấy đúng chữ trong PowerPoint (trò chơi Đào vàng, phiếu học tập 1–5, hoạt động trải nghiệm, SBT 34.7, 34.8),
      mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 34;
@@ -43,7 +43,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập 1–5; bảng hộp quà “Đào vàng” và “Hộp quà bí mật”; thẻ từ vựng Anh – Việt.", en: "Worksheets 1–5; the “Dig for gold” and “Mystery boxes” games; English–Vietnamese word cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), SBT, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, workbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, SBT, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, workbook, notebook, calculator." },
         { vi: "Ôn Bài 33 (biến dạng, định luật Hooke) và kiến thức KHTN về chất rắn, lỏng, khí; mỗi nhóm một điện thoại hoặc máy tính có Internet để tìm tư liệu, làm infographic.", en: "Review Lesson 33 (deformation, Hooke's law) and lower-secondary science on solids, liquids and gases; one phone or computer with Internet per group to search and make an infographic." }
       ]
     },
@@ -325,7 +325,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng", en: "Chapter 7. Deformation of solids. Pressure of liquids" },
       tieu: { vi: "Bài 34. Khối lượng riêng. Áp suất chất lỏng", en: "Lesson 34. Density. Liquid pressure" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 34 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 34 (teaching plan)" } }
       ],
       giang: [
@@ -507,7 +507,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the formula and the unit change.", "Chép công thức và cách đổi đơn vị."]],
       tu: [["volume", "/ˈvɒljuːm/", "thể tích"], ["cubic metre", "/ˈkjuːbɪk ˈmiːtə(r)/", "mét khối"], ["mercury", "/ˈmɜːkjəri/", "thuỷ ngân"], ["aluminium", "/ˌæləˈmɪniəm/", "nhôm"]],
-      meo: "Theo PowerPoint của thầy: “I. Khối lượng riêng” (định nghĩa, công thức, đơn vị, chú ý 1 g/cm³ = 1 000 kg/m³). Công thức dựng lại theo SGK KNTT. Bảng giá trị theo trang bài học vl10-b34. Câu hỏi nhanh lấy từ Ví dụ 1 trang bài học (5,4 / 0,002 = 2 700 kg/m³)."
+      meo: "Theo PowerPoint của thầy: “I. Khối lượng riêng” (định nghĩa, công thức, đơn vị, chú ý 1 g/cm³ = 1 000 kg/m³). Công thức dựng lại theo SGK. Bảng giá trị theo trang bài học vl10-b34. Câu hỏi nhanh lấy từ Ví dụ 1 trang bài học (5,4 / 0,002 = 2 700 kg/m³)."
     },
 
     /* ===== 6. Phiếu học tập 1 ===== */
@@ -720,7 +720,7 @@ window.BAI_GIANG = {
       hoiGV: [["Does the pressure depend on the area S?", "Áp suất có phụ thuộc diện tích S không?", "No – S cancels out (không, S bị triệt tiêu)."]],
       lenh: [["Do the proof in your notebook, step by step.", "Chứng minh từng bước vào vở."]],
       tu: [["free surface", "/friː ˈsɜːfɪs/", "mặt thoáng"], ["column", "/ˈkɒləm/", "cột"], ["cancel out", "/ˈkænsl aʊt/", "triệt tiêu"]],
-      meo: "Theo PowerPoint của thầy: Phiếu học tập số 4 câu 2 (chứng minh p = ρgh, giải thích các đại lượng) và “III.2. Công thức tính áp suất của chất lỏng”. Công thức dựng lại theo SGK KNTT."
+      meo: "Theo PowerPoint của thầy: Phiếu học tập số 4 câu 2 (chứng minh p = ρgh, giải thích các đại lượng) và “III.2. Công thức tính áp suất của chất lỏng”. Công thức dựng lại theo SGK."
     },
 
     /* ===== 13. Phương trình cơ bản ===== */
@@ -752,7 +752,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why do divers come up slowly?", "Vì sao thợ lặn phải nổi lên từ từ?", "The pressure changes a lot; the body needs time to adjust (áp suất thay đổi lớn, cơ thể cần thời gian thích nghi)."]],
       lenh: [["Say the equation aloud: p equals p a plus rho g h.", "Đọc to: p bằng p a cộng rô g h."]],
       tu: [["atmospheric pressure", "/ˌætməsˈferɪk ˈpreʃə(r)/", "áp suất khí quyển"], ["fluid", "/ˈfluːɪd/", "chất lưu"], ["diver", "/ˈdaɪvə(r)/", "thợ lặn"]],
-      meo: "Theo PowerPoint của thầy: “III.2” (p_a là áp suất khí quyển) và “III.3. Phương trình cơ bản của chất lưu đứng yên” (công thức mất khi đọc, dựng lại theo SGK KNTT). Ví dụ thợ lặn theo trang bài học vl10-b34, đã tính lại: 1030·9,8·20 = 201 880 Pa; tổng 303 180 Pa."
+      meo: "Theo PowerPoint của thầy: “III.2” (p_a là áp suất khí quyển) và “III.3. Phương trình cơ bản của chất lưu đứng yên” (công thức mất khi đọc, dựng lại theo SGK). Ví dụ thợ lặn theo trang bài học vl10-b34, đã tính lại: 1030·9,8·20 = 201 880 Pa; tổng 303 180 Pa."
     },
 
     /* ===== 14. Thí nghiệm: áp suất theo độ sâu ===== */
@@ -890,7 +890,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why is the spout of a kettle as high as the top of the kettle?", "Vì sao vòi ấm phải cao bằng miệng ấm?", "If it were lower, water would spill out of the spout (mực nước trong vòi bằng trong ấm)."]],
       lenh: [["Look at points A, B and C. Compare their pressures.", "Nhìn ba điểm A, B, C. So sánh áp suất."]],
       tu: [["communicating vessels", "/kəˈmjuːnɪkeɪtɪŋ ˈveslz/", "bình thông nhau"], ["spout", "/spaʊt/", "vòi (ấm)"], ["level", "/ˈlevl/", "mực, độ cao"]],
-      meo: "Theo SGK KNTT và trang bài học vl10-b34 (mục “Áp suất chất lỏng không phụ thuộc hình dạng bình”, bình thông nhau). PowerPoint không có slide riêng; trình bày nhanh 2 phút."
+      meo: "Theo SGK và trang bài học vl10-b34 (mục “Áp suất chất lỏng không phụ thuộc hình dạng bình”, bình thông nhau). PowerPoint không có slide riêng; trình bày nhanh 2 phút."
     },
 
     /* ===== 18. Năng lực số ===== */
@@ -990,7 +990,7 @@ window.BAI_GIANG = {
       hoiGV: [["How many cubic metres is one litre?", "Một lít bằng bao nhiêu mét khối?", "10⁻³ m³ (0.001 m³)."]],
       lenh: [["Change cm² and litres into SI units first.", "Đổi cm² và lít ra đơn vị SI trước."]],
       tu: [["litre", "/ˈliːtə(r)/", "lít"], ["piston", "/ˈpɪstən/", "pít-tông"]],
-      meo: "Theo PowerPoint của thầy, bài 34.7 (SBT Vật lí 10 KNTT, tr. 66). PowerPoint ghi p_a = “1,1013.10⁵ Pa” (nghi lỗi chép) – ở đây dùng 1,013·10⁵ Pa; nếu SBT ghi khác thì sửa đáp số b, c. Đã tính lại: h = 0,2 m; 1 960 Pa; 103 260 Pa; 3 920 Pa; 107 180 Pa. Phần thêm – giao về nhà nếu thiếu giờ."
+      meo: "Theo PowerPoint của thầy, bài 34.7 (SBT Vật lí 10, tr. 66). PowerPoint ghi p_a = “1,1013.10⁵ Pa” (nghi lỗi chép) – ở đây dùng 1,013·10⁵ Pa; nếu SBT ghi khác thì sửa đáp số b, c. Đã tính lại: h = 0,2 m; 1 960 Pa; 103 260 Pa; 3 920 Pa; 107 180 Pa. Phần thêm – giao về nhà nếu thiếu giờ."
     },
 
     /* ---- Thêm: SBT 34.8 ---- */
@@ -1013,7 +1013,7 @@ window.BAI_GIANG = {
       hoiGV: [["Without calculating: is the answer more or less than 90 N?", "Không tính, đoán: đáp số lớn hơn hay nhỏ hơn 90 N?", "More – the liquid is less dense than water (lớn hơn)."]],
       lenh: [["Find the volume first.", "Tìm thể tích vật trước."]],
       tu: [["reading", "/ˈriːdɪŋ/", "số chỉ"], ["fully submerged", "/ˈfʊli səbˈmɜːdʒd/", "chìm hoàn toàn"]],
-      meo: "Theo PowerPoint của thầy, bài 34.8 (SBT Vật lí 10 KNTT, tr. 66; lời giải trong PowerPoint mất các phép tính). Đã giải lại: V = 0,006 m³; F_A′ = 45 N; số chỉ 105 N. Phần thêm – giao về nhà nếu thiếu giờ."
+      meo: "Theo PowerPoint của thầy, bài 34.8 (SBT Vật lí 10, tr. 66; lời giải trong PowerPoint mất các phép tính). Đã giải lại: V = 0,006 m³; F_A′ = 45 N; số chỉ 105 N. Phần thêm – giao về nhà nếu thiếu giờ."
     },
 
     /* ===== 22. Hộp quà bí mật ===== */

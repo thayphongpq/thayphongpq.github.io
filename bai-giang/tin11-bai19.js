@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 19. Thực hành tạo lập cơ sở dữ liệu và các bảng · 2 tiết (90 phút) · Chủ đề 6
-   Nguồn: SGK Tin học 11 KNTT, trang 91–94 (qua trang tóm tắt tin-hoc/tin11-bai19.html). Chưa đối chiếu với tệp PowerPoint Bài 19 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, trang 91–94 (qua trang tóm tắt tin-hoc/tin11-bai19.html). Chưa đối chiếu với tệp PowerPoint Bài 19 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: tên mục trong HeidiSQL (Tạo mới, Create new index, Lưu) theo phiên bản cài ở phòng máy; bộ mã utf8mb4_general_ci theo bài giảng trên lớp;
    slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng. Hai chương trình Python là mô phỏng tự soạn (bộ mã, nút Lưu của HeidiSQL), không phải HeidiSQL thật.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, tên mục tiếng Anh trên HeidiSQL và một phần Worksheet 19 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên các nút. Lớp khá: Mức 3 – HS đọc to từng bước thao tác bằng tiếng Anh khi làm mẫu. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, the English menu names in HeidiSQL and part of Worksheet 19 in English. New classes: Level 1 – only the word list and the button names. Stronger classes: Level 3 – Ss read each step aloud in English while they demonstrate. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 19 và giao diện HeidiSQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 19 và giao diện HeidiSQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "collation", am: "/kəˈleɪʃn/", nghia: "kiểu đối chiếu (quy tắc so sánh, sắp xếp chữ)", cau: "We choose the collation utf8mb4_general_ci." },
         { tu: "character set", am: "/ˈkærəktə set/", nghia: "bộ mã kí tự", cau: "The character set utf8mb4 stores Vietnamese letters correctly." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "In utf8mb4, the letter a uses 1 byte and the letter ă uses 2 bytes. How many bytes does the name Văn use?", dap: "V (1) + ă (2) + n (1) = 4 bytes." },
           { loai: "giaiThich", de: "Explain in English why we create nhacsi and casi in this lesson but bannhac and banthuam in Lesson 20.", dap: "bannhac and banthuam have foreign keys that reference nhacsi and casi, so the referenced tables must exist first." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 19; giao diện HeidiSQL."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 19; giao diện HeidiSQL."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 19. Thực hành tạo lập cơ sở dữ liệu và các bảng", en: "Lesson 19. Practice: creating a database and its tables" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

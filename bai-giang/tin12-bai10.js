@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 10. Tạo liên kết · Chủ đề 4 · 2 tiết (PPCT 1LT + 1TH: tiết 1 lí thuyết, tiết 2 thực hành)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai10.html (theo SGK Tin học 12 KNTT, tr. 57–61); PPCT Tin học 12 của tổ (AI 12.C2.1; PPCT không ghi mã năng lực số).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai10.html (theo SGK Tin học 12, tr. 57–61); PPCT Tin học 12 của tổ (AI 12.C2.1; PPCT không ghi mã năng lực số).
    Chưa đối chiếu với tệp PowerPoint Bài 10 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: phần thực hành (CLB.html, thong_tin.html) do trang tóm tắt soạn theo yêu cầu SGK, các bước có thể khác SGK;
    rel="noopener" và thuộc tính download là phần mở rộng; slide AI là phần mở rộng theo mã 12.C2.1; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải.
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: thẻ a (anchor), href (hypertext reference), URL và các giá trị target đều là tiếng Anh, nên dạy được nhiều bằng tiếng Anh; bảng từ (slide 4), Worksheet 10. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên đầy đủ bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: the a tag (anchor), href (hypertext reference), URL and the target values are all English, so much can be taught in English; word list (slide 4), Worksheet 10. New classes: Level 2 – teach in Vietnamese and read full names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 10; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 10; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "hypertext", am: "/ˈhaɪpətekst/", nghia: "siêu văn bản", cau: "A web page is a hypertext document." },
         { tu: "hyperlink", am: "/ˈhaɪpəlɪŋk/", nghia: "siêu liên kết", cau: "Click the hyperlink to open the page." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A page is in a/b/page.html and the target is in the site folder. How many ../ do you need?", dap: "Two: ../../target.html." },
           { loai: "giaiThich", de: "Explain in English why a website should use relative paths for its own pages.", dap: "Relative paths do not depend on the computer or the domain, so the links still work when the folder is moved or put online." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 10; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 10; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 10. Tạo liên kết", en: "Lesson 10. Making links" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (1 lí thuyết + 1 thực hành)", en: "Time: 2 periods (1 theory + 1 practice)" } }
       ],
       giang: [

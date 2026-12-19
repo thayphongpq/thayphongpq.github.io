@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 10. Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT (qua trang tóm tắt tin-hoc/tin11-bai10.html). Chưa đối chiếu với tệp PowerPoint Bài 10 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11 (qua trang tóm tắt tin-hoc/tin11-bai10.html). Chưa đối chiếu với tệp PowerPoint Bài 10 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI và dữ liệu lớn) là mở rộng.
    Tên học sinh trong bảng điểm là tên ví dụ của SGK, không phải học sinh thật. Slide 12 dùng công thức điểm trung bình môn học kì
@@ -27,7 +27,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 10 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và ba động từ add, delete, edit. Lớp khá: Mức 3 – nhóm trình bày bằng tiếng Anh một hoạt động quản lí trong trường và dữ liệu cần lưu. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 10 in English. New classes: Level 1 – only the word list and the verbs add, delete, edit. Stronger classes: Level 3 – groups present a school management task and the data it needs in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 10; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 10; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "data", am: "/ˈdeɪtə/", nghia: "dữ liệu", cau: "The school stores data about every student." },
         { tu: "store", am: "/stɔː(r)/", nghia: "lưu trữ", cau: "Teachers store marks in a mark book." },
@@ -74,7 +74,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "In a class of 40, 16 students are Good. What percentage is that?", dap: "16 : 40 = 0.4 = 40%." },
           { loai: "giaiThich", de: "Explain in English why data must be updated often.", dap: "New data appears all the time and mistakes must be fixed, so the information we get from the data stays correct." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 10."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 10."
       },
       danhGia: {
         vatLi: [
@@ -150,7 +150,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giới thiệu các hệ cơ sở dữ liệu", en: "Topic 4. Introduction to database systems" },
       tieu: { vi: "Bài 10. Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí", en: "Lesson 10. Storing data and using information for management" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

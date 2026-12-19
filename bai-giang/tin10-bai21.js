@@ -1058,7 +1058,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1068,7 +1068,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc vòng lặp while thành câu tiếng Anh, ô “Try it” và Worksheet 21. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “While …, keep …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading while loops as English sentences, the “Try it” cells and Worksheet 21. Beginner classes: Level 1 – only the word list and the frame “While …, keep …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "while loop",
@@ -1277,7 +1277,7 @@ window.BAI_GIANG = {
             "dap": "Example: I use while when I do not know how many times to repeat. For example, I keep adding numbers while the sum is not greater than 100."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 21 (Câu lệnh lặp while)."
+        "nguon": "SGK Tin học 10, Bài 21 (Câu lệnh lặp while)."
       },
       "danhGia": {
         "vatLi": [

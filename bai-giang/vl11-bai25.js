@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương IV. Dòng điện. Mạch điện – Bài 25. Năng lượng và công suất điện
+/* Bài giảng song ngữ – Vật lí 11 – Chương IV. Dòng điện. Mạch điện – Bài 25. Năng lượng và công suất điện
    NGUỒN ĐÃ ĐỐI CHIẾU (phần nào dùng nguồn nào)
    - Phân phối chương trình của trường: "THPT AN THỚI VAT LY - PPCT KHOI 11 -26-27(NLS).docx" (Drive), dòng Bài 25 ("Năng lượng điện và
      công suất điện"): tuần 31, tiết 61–62; yêu cầu cần đạt "Nêu được năng lượng điện tiêu thụ của đoạn mạch được đo bằng công của lực điện
@@ -10,7 +10,7 @@
      khởi động bằng video AI + hoá đơn tiền điện (slide 5); HĐ1 Năng lượng điện – câu hỏi SGK tr.107 (slide 7–9); HĐ2 Công suất điện –
      Hoạt động SGK tr.108 + lập bảng so sánh chi phí bằng Excel/Google Sheets (slide 10–12); HĐ3 Bài tập ví dụ (ấm điện), bài tập 1, 2
      (slide 14, 16); quiz luyện tập câu 1–5 (hộp quà slide 17); vận dụng câu 1, 2 (slide 20); hướng dẫn về nhà (slide 23).
-   - SGK Vật lí 11 KNTT tr.106–110 (đối chiếu qua trang lời giải SGK trên mạng, vietjack.com): Hình 25.1 (xe đạp điện, ấm siêu tốc, đèn sợi
+   - SGK Vật lí 11 tr.106–110 (đối chiếu qua trang lời giải SGK trên mạng, vietjack.com): Hình 25.1 (xe đạp điện, ấm siêu tốc, đèn sợi
      đốt, đèn LED) và 2 câu hỏi tr.107; câu hỏi 1 kWh = 3,6·10³ kJ tr.107; Hoạt động 1, 2 tr.108 (đèn sợi đốt 100 W – 8 000 đ – 1 000 h;
      đèn LED 20 W – 48 000 đ – 30 000 h; 5 h/ngày; giá điện 2 000 đ/kWh theo lời giải); bài tập 1, 2 tr.109; Em có thể tr.110. Bảng hoá đơn
      ở đầu bài và Bảng 25.1 trong SGK là hình, không đọc được → hoá đơn và bảng công suất trong bài giảng là SỐ LIỆU MINH HOẠ (ghi rõ trên slide).
@@ -59,7 +59,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập (Worksheet 25); tệp bảng tính mẫu (slide 12) hoặc bản in cho lớp không có mạng.", en: "The vocabulary list and Worksheet 25; a sample spreadsheet file (slide 12) or a printed copy for classes without Internet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn: công A = qU (Bài 19–20), cường độ dòng điện I = Δq/Δt (Bài 22), định luật Ohm, đoạn mạch nối tiếp, song song (Bài 23), công suất cơ học P = A/t (Lí 10); đọc trước SGK tr.106–110.", en: "Review: work A = qU (Lessons 19–20), current I = Δq/Δt (Lesson 22), Ohm's law, series and parallel circuits (Lesson 23), mechanical power P = A/t (Physics 10); read pages 106–110." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) có Excel/Google Sheets và Quizizz; ghi lại số oát của 3–5 thiết bị ở nhà.", en: "One phone or computer per group (if possible) with Excel/Google Sheets and Quizizz; note the wattage of 3–5 appliances at home." }
       ]
@@ -275,7 +275,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 25. Năng lượng và công suất điện", en: "Lesson 25. Electrical energy and power" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 31, tiết 61–62 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 31, periods 61–62 (school teaching plan)" } }
       ],
       giang: [

@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương II. Sóng – Bài 8. Mô tả sóng
+/* Bài giảng song ngữ – Vật lí 11 – Chương II. Sóng – Bài 8. Mô tả sóng
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 8. Mô tả sóng.pptx" (Drive id 1L5Fsy1qal-UttPyWCtnn0hWEsiMv4bsG, 4,7 MB, đọc được chữ):
+   - PowerPoint của thầy: "VL11 Bài 8. Mô tả sóng.pptx" (Drive id 1L5Fsy1qal-UttPyWCtnn0hWEsiMv4bsG, 4,7 MB, đọc được chữ):
      mục tiêu; 3 mục I. Thí nghiệm tạo sóng mặt nước, II. Giải thích sự tạo thành sóng, III. Các đại lượng đặc trưng của sóng;
      câu hỏi Hình 8.1 (nguồn sóng, phương truyền sóng, miếng xốp); điểm cùng pha – ngược pha – vuông pha; định nghĩa sóng cơ;
      hai nguyên nhân tạo sóng; sự lệch pha (Hình 8.2); làm việc nhóm 4 nhóm (biên độ – bước sóng; chu kì – tần số; tần số góc – tốc độ;
      cường độ sóng); sơ đồ tổng kết; 6 câu trắc nghiệm luyện tập; bài vận dụng con thuyền (SGK Câu 1 tr.35); dặn dò Ôn – Luyện – Rèn.
-   - SGK Vật lí 11 KNTT, Bài 8 tr.32–36 (đọc chữ OCR từ Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): Hình 8.1 kênh tạo sóng, Hình 8.2
+   - SGK Vật lí 11, Bài 8 tr.32–36 (đọc chữ OCR từ Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): Hình 8.1 kênh tạo sóng, Hình 8.2
      quá trình truyền sóng, Hình 8.3 đồ thị (u – x), định nghĩa các đại lượng, I = E/(S·Δt), Em có biết, câu hỏi đề xuất cách đo trên hồ,
      bài tập 1–3, Em đã học, Em có thể.
    - Phụ lục III Vật lí 11: Bài 8 – 2 tiết, Tuần 9, dạy tại lớp học (kế hoạch bài dạy, bảng phấn, ti vi, máy tính); năng lực số
@@ -25,7 +25,7 @@
      "quãng đường sóng truyền được trong hai chu kì" để chỉ còn A đúng.
    - PPT Câu 4 phương án A "3.108 m/s" mất số mũ (3·10⁸ m/s) và âm không truyền được trong chân không → giữ là phương án sai, viết lại số mũ.
      Câu 2 phương án A "Rắn, khí nà lỏng" → sửa chính tả "và". Câu 3 hỏi "cường độ âm" (Bài 9/10) → đổi thành "cường độ sóng" cho đúng bài.
-   - PPT nhóm 3 "Tần số góc ω" không có trong SGK KNTT Bài 8 → chỉ nhắc ω = 2πf như kiến thức Bài 2, không thêm mục riêng.
+   - PPT nhóm 3 "Tần số góc ω" không có trong SGK Bài 8 → chỉ nhắc ω = 2πf như kiến thức Bài 2, không thêm mục riêng.
    - Tài liệu tập huấn: hàng "wave speed" trong bảng bị lệch cột (in "wave speed | wave speed (v)" rồi "tốc độ sóng" ở hàng dưới) và
      "wavelength ()" mất kí hiệu → bài giảng ghép lại "wave speed (v) – tốc độ truyền sóng" và "wavelength (λ)". Các công thức trong
      Summary/Worked example bị mất → dựng lại: λ = vT = v/f; T = 1/f = 0.040 s; v = 0.080 × 25 = 2.0 m/s.
@@ -57,7 +57,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (cột x, u; biểu đồ đường) cho hoạt động năng lực số; bản in bảng số liệu (x, u) cho lớp không có máy.", en: "A sample spreadsheet (columns x, u; line chart) for the digital task; a printed (x, u) data table for classes without computers." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn Bài 1–3 (biên độ, chu kì, tần số, pha, độ lệch pha của dao động điều hoà); đọc trước SGK tr.32–36.", en: "Review Lessons 1–3 (amplitude, period, frequency, phase, phase difference in SHM); read pages 32–36." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) nếu có.", en: "One phone or computer per group with a spreadsheet app if possible." }
       ]
@@ -305,7 +305,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 8. Mô tả sóng", en: "Lesson 8. Describing waves" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 9 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 9 (school teaching plan)" } }
       ],
       giang: [
@@ -315,7 +315,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 32, please.", "Các em mở sách trang 32."], ["Sit in your groups.", "Các em ngồi theo nhóm."]],
       tu: [["wave", "/weɪv/", "sóng"], ["describe", "/dɪˈskraɪb/", "mô tả"], ["chapter", "/ˈtʃæptə(r)/", "chương"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 9, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Thí nghiệm tạo sóng mặt nước, II. Giải thích sự tạo thành sóng (slide 1–11). Tiết 2: III. Các đại lượng đặc trưng, thí nghiệm ảo, ví dụ, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–24). Nội dung theo PowerPoint “VL11 KNTT Bài 8. Mô tả sóng.pptx” của thầy (bỏ các chữ còn sót của tệp mẫu ở slide 1–2 PPT) và SGK tr.32–36."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 9, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Thí nghiệm tạo sóng mặt nước, II. Giải thích sự tạo thành sóng (slide 1–11). Tiết 2: III. Các đại lượng đặc trưng, thí nghiệm ảo, ví dụ, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–24). Nội dung theo PowerPoint “VL11 Bài 8. Mô tả sóng.pptx” của thầy (bỏ các chữ còn sót của tệp mẫu ở slide 1–2 PPT) và SGK tr.32–36."
     },
 
     /* ===== 2. Mục tiêu ===== */

@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 13. Tổng hợp và phân tích lực. Cân bằng lực
+/* Bài giảng song ngữ – Vật lí 10 – Bài 13. Tổng hợp và phân tích lực. Cân bằng lực
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 13 TONG HOP va PHAN TICH LUC - CAN BANG LUC.pptx" (Google Drive) – đã đọc phần chữ:
      I. Tổng hợp lực – hợp lực (điền khuyết, PHT2, hai lực cùng phương, quy tắc hình bình hành B1–B3, PHT3 “10² = 6² + 8²”);
      II. Các lực cân bằng và không cân bằng (điền khuyết, PHT4: quyển sách, bút chì, quả bóng); III. Phân tích lực
      (khái niệm, quy tắc, chú ý, lực kéo xiên, vật trên mặt phẳng nghiêng có lò xo); tóm tắt 4 ý; trò chơi “Tảng băng trôi”
      (3 câu: hai lực vuông góc, hai lực hợp góc, con nhện treo trong gió); dặn dò.
-     Công thức, số liệu (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT; đáp số đã tính lại.
+     Công thức, số liệu (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10; đáp số đã tính lại.
    - Phụ lục I và Phụ lục III: 1 tiết, tuần 12, lớp học; năng lực số 3.1.NC1a, 5.2.NC1b, 2.2.NC1a; mục tiêu tích hợp AI
      (robot, gimbal); khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b13-tong-hop-phan-tich-luc.json (tên tiếng Anh, thuật ngữ).
@@ -22,7 +22,7 @@
    - PHT2 (“2N” – tỉ xích) dựng lại: 1 ô ứng với 2 N.
    - Ví dụ đèn treo, kéo xe sa lầy là ví dụ minh hoạ theo yêu cầu Phụ lục I, số liệu tự chọn.
    Rà soát 13/12/2026: 20 → 21 slide. Mục tiêu bổ sung ý năng lực còn thiếu so với Phụ lục I (“nhận biết, nêu được đặc điểm
-     của lực, quy tắc hình bình hành, điều kiện cân bằng”). Slide 8: ví dụ hai tàu kéo thay bằng số liệu SGK KNTT tr.57
+     của lực, quy tắc hình bình hành, điều kiện cân bằng”). Slide 8: ví dụ hai tàu kéo thay bằng số liệu SGK tr.57
      (8 000 N, 30° → ≈ 15 455 N; 90° → ≈ 11 314 N; nguồn: lời giải SGK loigiaihay.com/vietjack.com). Hình mới:
      hai-luc-cung-phuong.svg (slide 7, kèm ví dụ ô tô 400 N – 300 N của SGK tr.58), sach-can-bang.svg (slide 9, Hình 13.5 vẽ lại);
      sửa den-treo.svg (mũi tên T₁, T₂ vẽ đúng tỉ lệ với P ở θ = 60°). Thêm slide 11 thí nghiệm (them): PhET Vector Addition
@@ -44,7 +44,7 @@ window.BAI_GIANG = {
         { vi: "Nếu trường có: hai lực kế, một vòng nhỏ, dây chỉ và quả nặng để làm nhanh thí nghiệm ba lực cân bằng.", en: "If available: two spring balances, a small ring, string and a hanging mass for a quick three-force equilibrium demo." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước kẻ, thước đo góc, bút chì, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, protractor, pencil, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, thước kẻ, thước đo góc, bút chì, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, protractor, pencil, calculator." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính bảng có GeoGebra hoặc trình duyệt (mô phỏng), tham gia nhóm lớp (Zalo/Google Classroom/Padlet).", en: "One phone or tablet per group with GeoGebra or a web browser, in the class group (Zalo/Google Classroom/Padlet)." }
       ]
     },
@@ -294,7 +294,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 13. Tổng hợp và phân tích lực. Cân bằng lực", en: "Lesson 13. Adding and resolving forces. Balanced forces" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 12 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 12 (teaching plan)" } }
       ],
       giang: [
@@ -485,7 +485,7 @@ window.BAI_GIANG = {
       hoiGV: [["Fill in the blanks: Adding forces is replacing … with … . This force is called the … .", "Điền khuyết: Tổng hợp lực là phép thay thế … bằng … . Lực thay thế gọi là … .", "the forces acting at the same time on one object / one force with the same effect / resultant (các lực / một lực / hợp lực)."]],
       lenh: [["Complete the sentence in your notebook.", "Hoàn thành câu vào vở."]],
       tu: [["resultant", "/rɪˈzʌltənt/", "hợp lực"], ["tug of war", "/ˌtʌɡ əv ˈwɔː(r)/", "kéo co"], ["opposite", "/ˈɒpəzɪt/", "ngược chiều"], ["forward", "/ˈfɔːwəd/", "về phía trước"]],
-      meo: "Theo PowerPoint của thầy: slide điền khuyết “Tổng hợp lực là phép thay thế ……” rồi slide đáp án; “Lực tổng hợp của hai lực cùng phương” (cùng chiều F = F₁ + F₂; ngược chiều F = |F₁ − F₂|, cùng chiều với lực lớn hơn). Hình mới: ví dụ ô tô lấy đúng SGK KNTT (Câu hỏi trang 58: F₁ = 400 N về trước, F₂ = 300 N về sau → 100 N về trước; nguồn: lời giải SGK trên loigiaihay.com). Ví dụ kéo co thêm vào."
+      meo: "Theo PowerPoint của thầy: slide điền khuyết “Tổng hợp lực là phép thay thế ……” rồi slide đáp án; “Lực tổng hợp của hai lực cùng phương” (cùng chiều F = F₁ + F₂; ngược chiều F = |F₁ − F₂|, cùng chiều với lực lớn hơn). Hình mới: ví dụ ô tô lấy đúng SGK (Câu hỏi trang 58: F₁ = 400 N về trước, F₂ = 300 N về sau → 100 N về trước; nguồn: lời giải SGK trên loigiaihay.com). Ví dụ kéo co thêm vào."
     },
 
     /* ===== 8. Quy tắc hình bình hành ===== */
@@ -520,7 +520,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw the parallelogram with a ruler. Measure the diagonal.", "Vẽ hình bình hành bằng thước. Đo đường chéo."]],
       tu: [["parallelogram rule", "/ˌpærəˈleləɡræm ruːl/", "quy tắc hình bình hành"], ["diagonal", "/daɪˈæɡənl/", "đường chéo"], ["adjacent", "/əˈdʒeɪsnt/", "kề nhau"], ["bisector", "/baɪˈsektə(r)/", "đường phân giác"]],
-      meo: "Theo PowerPoint của thầy: “Tổng hợp hai lực đồng quy tuân theo quy tắc hình bình hành” B1–B3; “Hoàn thành PHT3 – Ta thấy 10² = 6² + 8²”; phần hai dây cáp: số liệu lấy theo SGK KNTT trang 57 (mỗi tàu kéo 8 000 N, góc 30°; đáp số SGK ≈ 15 455 N, lệch 15°; góc 90° đã tính ≈ 11 314 N – nguồn: lời giải SGK trên loigiaihay.com, vietjack.com). Công thức định lí côsin theo SGK, hình dùng lại từ trang bài học (√148 ≈ 12,17 N)."
+      meo: "Theo PowerPoint của thầy: “Tổng hợp hai lực đồng quy tuân theo quy tắc hình bình hành” B1–B3; “Hoàn thành PHT3 – Ta thấy 10² = 6² + 8²”; phần hai dây cáp: số liệu lấy theo SGK trang 57 (mỗi tàu kéo 8 000 N, góc 30°; đáp số SGK ≈ 15 455 N, lệch 15°; góc 90° đã tính ≈ 11 314 N – nguồn: lời giải SGK trên loigiaihay.com, vietjack.com). Công thức định lí côsin theo SGK, hình dùng lại từ trang bài học (√148 ≈ 12,17 N)."
     },
 
     /* ===== 9. Lực cân bằng và không cân bằng ===== */
@@ -632,7 +632,7 @@ window.BAI_GIANG = {
         ["Watch carefully and tell me what you see.", "Quan sát kĩ và nói cho thầy/cô biết em thấy gì."]
       ],
       tu: [["simulation", "/ˌsɪmjuˈleɪʃn/", "mô phỏng"], ["prediction", "/prɪˈdɪkʃn/", "dự đoán"], ["equilibrium", "/ˌiːkwɪˈlɪbriəm/", "trạng thái cân bằng"], ["string", "/strɪŋ/", "sợi dây"]],
-      meo: "Slide thêm (năng lực số 5.2.NC1b, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK KNTT; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay.",
+      meo: "Slide thêm (năng lực số 5.2.NC1b, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay.",
       them: true
     },
 

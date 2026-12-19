@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương II. Khí lí tưởng – Bài 12. Áp suất khí theo mô hình động học phân tử.
+/* Bài giảng song ngữ – Vật lí 12 – Chương II. Khí lí tưởng – Bài 12. Áp suất khí theo mô hình động học phân tử.
    Quan hệ giữa động năng phân tử và nhiệt độ
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 3 tiết, tuần 15–16; yêu cầu cần đạt,
@@ -6,7 +6,7 @@
    - PowerPoint bộ KGV: "bai 12_ap_suat_do.pptx" (khởi động: áp suất phụ thuộc khối lượng, tốc độ, mật độ phân tử, lực liên kết?;
      Phiếu học tập số 1 – va chạm một phân tử; thảo luận N phân tử; công thức (12.1), (12.2); câu hỏi về định luật Boyle và mật độ phân tử;
      Phiếu học tập số 2 – Ēđ = (3/2)kT, k = R/N_A; hệ quả; Câu hỏi tr.50; 5 câu trắc nghiệm; Vận dụng: nhiệt độ là gì; về nhà).
-   - PowerPoint bộ PPTVL 12: "Bài 12-VL12 KNTT AP SUAT KHI THEO MHDHPT.ppt" (fileId 1Z5t1EX-Y6GBXwC8FgOHRqLZDK5Fa7jTY), định dạng .ppt cũ:
+   - PowerPoint bộ PPTVL 12: "Bài 12-VL12 AP SUAT KHI THEO MHDHPT.ppt" (fileId 1Z5t1EX-Y6GBXwC8FgOHRqLZDK5Fa7jTY), định dạng .ppt cũ:
      công cụ đọc Drive không mở được → đã tải tệp về và tự trích phần chữ (công thức và hình vẫn mất). Nội dung đọc được: ôn tập phương trình
      trạng thái (đơn vị, điều kiện tiêu chuẩn, bơm xe đạp); bình lập phương cạnh ℓ với các mặt ABCD, EFOH; Hoạt động 1 (vì sao coi chuyển động
      thẳng đều), Hoạt động 2 (thời gian giữa hai va chạm, xung lượng của lực), Hoạt động 3 (rút ra Ēđ = (3/2)kT); Câu hỏi 1–4 (SGK);
@@ -14,7 +14,7 @@
      và phương trình Clapeyron.
    - Trang bài học bai/vl12-b12-ap-suat-dong-nang.json (tên tiếng Anh, thuật ngữ, kí hiệu μ, ví dụ). Chưa có hình SVG → vẽ mới trong vl12-bai12/.
    ĐÃ BỎ / ĐÃ SỬA / CẦN XEM LẠI (thầy xem lại):
-   - Kí hiệu mật độ phân tử: SGK KNTT và cả hai bộ PowerPoint dùng μ = N/V; Phụ lục I ghi "n là số phân tử trong một đơn vị thể tích" → bài giảng
+   - Kí hiệu mật độ phân tử: SGK và cả hai bộ PowerPoint dùng μ = N/V; Phụ lục I ghi "n là số phân tử trong một đơn vị thể tích" → bài giảng
      dùng μ (vì n đã là số mol trong pV = nRT), có ghi chú trên slide.
    - Kí hiệu: trung bình của bình phương tốc độ (SGK viết gạch ngang trên v²) được viết ⟨v²⟩; động năng tịnh tiến trung bình Ēđ (tiếng Anh: Ēk).
    - KGV câu 5 (hai bình cùng V, T, cùng khối lượng khí; khối lượng phân tử bình 1 gấp đôi): PowerPoint chọn "bằng áp suất khí ở bình 2" – SAI.
@@ -26,7 +26,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (1,38), tiếng Anh dùng dấu chấm (1.38).
-   Rà soát 13/12/2026: đối chiếu SGK KNTT (Bài 12 tr.48–50; câu hỏi mục I tr.49, mục II tr.50 – qua lời giải loigiaihay.com), tính lại mọi
+   Rà soát 13/12/2026: đối chiếu SGK (Bài 12 tr.48–50; câu hỏi mục I tr.49, mục II tr.50 – qua lời giải loigiaihay.com), tính lại mọi
    phép tính (đều đúng); thêm 4 hình vào slide 8 (va chạm – động lượng), 9 (N/3 mỗi phương), 11 (đồ thị Ēđ – T, hình mới), 12 (Ēđ và √⟨v²⟩ của
    N₂, O₂, CO₂); hình bình lập phương (slide 7) đã sửa trước đó, đã xem lại; thêm góc thí nghiệm (nay là slide 14) (PhET Gas Properties ?locale=en + video
    “Astro Academy: Principia - Kinetic Theory of Gases”, kênh National Space Academy) → các slide sau lùi 1 số; thống nhất kí hiệu Ēk trong
@@ -50,7 +50,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu 5 tốc độ (slide 20); 1–2 hình phân tử do AI tạo (có một hình sai) cho hoạt động AI.", en: "A sample spreadsheet with 5 speeds (slide 20); 1–2 AI-made pictures of molecules (one of them wrong) for the AI activity." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Ôn: động lượng, định lí biến thiên động lượng (Vật lí 10); phương trình Clapeyron pV = nRT (Bài 11).", en: "Review momentum and the impulse–momentum theorem (Physics 10) and the Clapeyron equation pV = nRT (Lesson 11)." },
         { vi: "Mỗi nhóm một điện thoại/máy tính có bảng tính (Excel/Google Trang tính) và ứng dụng thiết kế để làm infographic.", en: "One phone or computer per group with a spreadsheet app and a design app for the infographic." }
       ]
@@ -115,7 +115,7 @@ window.BAI_GIANG = {
           { loai: "giaiThich", de: "Compare the ideal gas equation pV = NkT with the kinetic theory equation pV = (1/3)Nm⟨v²⟩. Use this comparison to show that the average translational kinetic energy of one molecule is Ēk = (3/2)kT.", dap: "The left sides are equal, so NkT = (1/3)Nm⟨v²⟩. Dividing by N and multiplying by 3: m⟨v²⟩ = 3kT. Then Ēk = (1/2)m⟨v²⟩ = (1/2) × 3kT = (3/2)kT." },
           { loai: "giaiThich", de: "A container of hydrogen (M = 2 g/mol) and a container of nitrogen (M = 28 g/mol) are at the same temperature. Which molecules have the greater average translational kinetic energy? Which have the greater root-mean-square speed? Explain.", dap: "They have the same Ēk because Ēk = (3/2)kT depends only on T. Hydrogen molecules are faster: √⟨v²⟩ = √(3kT/m) ∝ 1/√m, so they are √(28/2) ≈ 3.7 times faster than nitrogen molecules." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet 12, Lesson 12.12, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ bài mẫu và 3 câu hỏi (đã tính lại: N ≈ 1,45·10²⁴ ≈ 1,4·10²⁴; Ēđ của N₂ ở 293 K ≈ 6,07·10⁻²¹ J – đúng); câu 1 chuyển thành đúng/sai, câu 2 thêm ý tính tốc độ căn quân phương (≈ 511 m/s), câu 3 thành câu giải thích; đổi kí hiệu ⟨c²⟩ của tài liệu thành ⟨v²⟩ cho khớp SGK KNTT và các slide; thêm câu trắc nghiệm, nối cột, điền khuyết, mật độ phân tử và câu so sánh H₂ – N₂."
+        nguon: "Phiếu chuyển thể từ Worksheet 12, Lesson 12.12, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ bài mẫu và 3 câu hỏi (đã tính lại: N ≈ 1,45·10²⁴ ≈ 1,4·10²⁴; Ēđ của N₂ ở 293 K ≈ 6,07·10⁻²¹ J – đúng); câu 1 chuyển thành đúng/sai, câu 2 thêm ý tính tốc độ căn quân phương (≈ 511 m/s), câu 3 thành câu giải thích; đổi kí hiệu ⟨c²⟩ của tài liệu thành ⟨v²⟩ cho khớp SGK và các slide; thêm câu trắc nghiệm, nối cột, điền khuyết, mật độ phân tử và câu so sánh H₂ – N₂."
       },
       docCongThuc: [
         ["p = (1/3)μm⟨v²⟩", "p equals one third mu m times the mean square speed", "Gas pressure from molecular collisions; mu is the number density."],
@@ -296,7 +296,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ", en: "Lesson 12. Gas pressure in the kinetic molecular model. Molecular kinetic energy and temperature" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 15–16 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 15–16 (school teaching plan)" } }
       ],
       giang: [
@@ -309,7 +309,7 @@ window.BAI_GIANG = {
         ["Work in groups of four today.", "Hôm nay các em làm việc theo nhóm bốn bạn."]
       ],
       tu: [["kinetic molecular model", "/kɪˈnetɪk məˈlekjələ ˈmɒdl/", "mô hình động học phân tử"], ["gas pressure", "/ɡæs ˈpreʃə(r)/", "áp suất chất khí"], ["molecule", "/ˈmɒlɪkjuːl/", "phân tử"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 15–16, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động (ô chữ là phần thêm), I. Áp suất khí theo mô hình động học phân tử (slide 2–10). Tiết 2: II. Quan hệ giữa động năng phân tử và nhiệt độ, thí nghiệm (slide 14, phần thêm), ví dụ, luyện tập (slide 11–19). Tiết 3: hoạt động năng lực số/AI, trò chơi, vận dụng, củng cố, tổng kết (slide 20–28). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập 1, 2; câu hỏi; trắc nghiệm) và PPTVL 12 (.ppt cũ – đã tự trích chữ: hoạt động 1–3, bình lập phương ABCD, bài tập vận dụng). Trang SGK đã đối chiếu: Bài 12 SGK KNTT tr.48–50 (câu hỏi mục I tr.49, mục II tr.50)."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 15–16, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động (ô chữ là phần thêm), I. Áp suất khí theo mô hình động học phân tử (slide 2–10). Tiết 2: II. Quan hệ giữa động năng phân tử và nhiệt độ, thí nghiệm (slide 14, phần thêm), ví dụ, luyện tập (slide 11–19). Tiết 3: hoạt động năng lực số/AI, trò chơi, vận dụng, củng cố, tổng kết (slide 20–28). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập 1, 2; câu hỏi; trắc nghiệm) và PPTVL 12 (.ppt cũ – đã tự trích chữ: hoạt động 1–3, bình lập phương ABCD, bài tập vận dụng). Trang SGK đã đối chiếu: Bài 12 SGK tr.48–50 (câu hỏi mục I tr.49, mục II tr.50)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -335,7 +335,7 @@ window.BAI_GIANG = {
       hoiGV: [["What causes gas pressure: molecules hitting the walls or molecules attracting the walls?", "Nguyên nhân gây áp suất khí: phân tử va vào thành bình hay phân tử hút thành bình?", "Molecules hitting the walls (phân tử va chạm vào thành bình)."]],
       lenh: [["Read after me, please.", "Các em đọc theo thầy/cô."]],
       tu: [["translational kinetic energy", "/trænzˈleɪʃənl kɪˈnetɪk ˈenədʒi/", "động năng tịnh tiến"], ["Boltzmann constant", "/ˈbɒltsmən ˈkɒnstənt/", "hằng số Boltzmann"], ["wall", "/wɔːl/", "thành bình"]],
-      meo: "Mục tiêu lấy đúng ý “Yêu cầu cần đạt” của Phụ lục I. Phụ lục ghi mật độ phân tử là “n”; SGK KNTT và hai bộ PowerPoint dùng μ – bài giảng dùng μ để không nhầm với số mol n."
+      meo: "Mục tiêu lấy đúng ý “Yêu cầu cần đạt” của Phụ lục I. Phụ lục ghi mật độ phân tử là “n”; SGK và hai bộ PowerPoint dùng μ – bài giảng dùng μ để không nhầm với số mol n."
     },
 
     /* ===== 3. Năng lực số & AI ===== */

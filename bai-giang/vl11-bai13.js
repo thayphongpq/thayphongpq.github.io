@@ -1,13 +1,13 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương II. Sóng – Bài 13. Sóng dừng
+/* Bài giảng song ngữ – Vật lí 11 – Chương II. Sóng – Bài 13. Sóng dừng
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 13. Sóng dừng.pptx" (Drive id 1fZjLPj50-Ys45Vzmwco1E-jC8H6B4oKH, 6 MB) – ĐỌC ĐƯỢC CHỮ: khởi động video
+   - PowerPoint của thầy: "VL11 Bài 13. Sóng dừng.pptx" (Drive id 1fZjLPj50-Ys45Vzmwco1E-jC8H6B4oKH, 6 MB) – ĐỌC ĐƯỢC CHỮ: khởi động video
      đàn Klông pút (YouTube mMjYmrmhZa8 – biểu diễn Klông pút) với 3 nhận xét (chiều dài ống khác nhau, cột khí dao động, trầm – bổng do tần số);
      Phiếu học tập 1 (dụng cụ, các bước, kết luận thí nghiệm); I. Thí nghiệm tạo sóng dừng (video gbMCwntYCr4, dụng cụ: giá, dây đàn hồi PQ, bộ rung,
      máy phát âm tần) + nhận xét (điểm dao động mạnh, điểm đứng yên cách đều; số bó thay đổi khi đổi tần số, các tần số cách đều); hình động sóng tới –
      sóng phản xạ; Phiếu học tập 2; II. Sóng dừng (định nghĩa, chú ý: trường hợp đặc biệt của giao thoa; đặc điểm, nút, bụng); điều kiện hai đầu cố
      định (số bó = số bụng = k, số nút = k + 1) và một đầu cố định – một đầu tự do (số bụng = số nút = k + 1); Phiếu học tập 3, 4; bài toán áp dụng
      (dây 1,2 m, 4 nút, v = 80 m/s); ứng dụng (đo tốc độ truyền sóng); Củng cố 3 câu (C, B, B). Công thức, hình trong PPT không đọc được → dựng lại.
-   - SGK Vật lí 11 KNTT tr.51–54 (chữ OCR Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): câu mở đầu đàn Klông pút; I. Thí nghiệm (Hình 13.1, 3 bước);
+   - SGK Vật lí 11 tr.51–54 (chữ OCR Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): câu mở đầu đàn Klông pút; I. Thí nghiệm (Hình 13.1, 3 bước);
      II.1 Đặc điểm (hai sóng cùng biên độ, cùng bước sóng truyền ngược chiều; nút: hai sóng ngược pha; bụng: đồng pha; Hình 13.2, câu hỏi Hình 13.3);
      II.2 Điều kiện L = nλ/2 (13.1), n = 1, 2, 3…; III. Sóng dừng trong nhạc cụ (dây: đàn tính Hình 13.4, λ = 2L, f = v/2L; khí: sáo trúc Hình 13.5);
      2 câu luyện tập (dây 0,6 m; Hình 13.6: L = 1,2 m, f = 13,3 Hz); câu hỏi Hình 13.7 (ống một đầu kín, một đầu hở); Em đã học: L = (2n + 1)λ/4,
@@ -60,7 +60,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập 1–4 (theo PPT), phiếu từ vựng, phiếu bài tập tiếng Anh; bảng tính dùng chung (Google Sheets) cho dữ liệu tần số – số bó.", en: "Worksheets 1–4, the vocabulary list, the English practice worksheet; a shared spreadsheet (Google Sheets) for the frequency–loop data." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn Bài 12 (giao thoa sóng, cực đại – cực tiểu, hai nguồn kết hợp) và Bài 8 (v = λf); đọc trước SGK tr.51–54.", en: "Review Lesson 12 (interference, maxima and minima, coherent sources) and Lesson 8 (v = λf); read pages 51–54." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính bảng (nếu được phép) để quay chậm, mở mô phỏng và bảng tính chung.", en: "One phone or tablet per group (if allowed) to film in slow motion, open the simulation and the shared spreadsheet." }
       ]
@@ -305,7 +305,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 13. Sóng dừng", en: "Lesson 13. Standing waves" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 14 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 14 (school teaching plan)" } }
       ],
       giang: [

@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương IV. Dòng điện. Mạch điện – Bài 23. Điện trở. Định luật Ohm
+/* Bài giảng song ngữ – Vật lí 11 – Chương IV. Dòng điện. Mạch điện – Bài 23. Điện trở. Định luật Ohm
    NGUỒN ĐÃ ĐỐI CHIẾU (soạn 14/12/2026)
    - Phân phối chương trình của trường: "THPT AN THỚI VAT LY - PPCT KHOI 11 -26-27(NLS).docx" (Drive), dòng Bài 23: tuần 29, tiết
      57–58 (2 tiết); yêu cầu cần đạt: định nghĩa điện trở, đơn vị, nguyên nhân chính gây ra điện trở; vẽ phác, thảo luận đường đặc
@@ -18,7 +18,7 @@
      đáp án, bài giảng tự giải: 30 Ω, 0,60 A, 22,5 V; 16,7 Ω, 7,69 Ω, NTC; 1 : 2 : 4, 4,0 Ω, 16 Ω; 5,0 Ω, 5,36 Ω, 6,90 Ω, đèn sợi đốt.
    - Trang tóm tắt bai/vl11-b23-dien-tro-dinh-luat-ohm.json: tên tiếng Anh, thuật ngữ (IPA), ví dụ 12 V – 0,5 A → 24 Ω, 18 V → 0,75 A;
      dây đồng 100 m – 0,5 mm² → 3,4 Ω; câu tự kiểm tra; gợi ý mô phỏng ohms-law.
-   - SGK Vật lí 11 KNTT tr.95–101 (không có tệp SGK; đối chiếu qua giáo án của thầy và trang lời giải vietjack.com): câu hỏi mở đầu;
+   - SGK Vật lí 11 tr.95–101 (không có tệp SGK; đối chiếu qua giáo án của thầy và trang lời giải vietjack.com): câu hỏi mở đầu;
      thí nghiệm Hình 23.1, Bảng 23.1 (15; 30; 45; 60 V – X: 75; 150; 225; 300 mA – Y: 150; 300; 450; 600 mA → X 200 Ω, Y 100 Ω);
      câu hỏi tr.95, tr.97; Hoạt động tr.98 (I = Snve → R = ρl/S); câu hỏi NTC tr.100; Hình 23.9 (dây kim loại ở t₁, t₂: 25 V – 2 A →
      12,5 Ω; 15 V – 1,5 A → 10 Ω); Hoạt động tr.100 (Hình 23.10 đèn sợi đốt – dây kim loại); Em có thể tr.101 (nguyên nhân điện
@@ -53,7 +53,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập (Worksheet 23); giấy kẻ ô; bảng phụ; bộ câu hỏi Quizizz/PowerPoint tương tác.", en: "The vocabulary list and Worksheet 23; graph paper; mini-boards; the Quizizz/interactive PowerPoint quiz." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
         { vi: "Ôn Bài 22 (I = Δq/Δt, I = Snve) và kiến thức THCS về điện trở, đoạn mạch nối tiếp, song song; đọc trước SGK tr.95–101.", en: "Review Lesson 22 (I = Δq/Δt, I = Snve) and lower-secondary work on resistance, series and parallel circuits; read pages 95–101." },
         { vi: "Mỗi nhóm một máy tính hoặc điện thoại (nếu có) có Excel/Google Sheets hoặc GeoGebra để vẽ đồ thị I – U; tài khoản Quizizz (nếu dùng).", en: "One computer or phone per group (if possible) with Excel/Google Sheets or GeoGebra to plot I–U graphs; Quizizz access (if used)." }
       ]
@@ -285,7 +285,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 23. Điện trở. Định luật Ohm", en: "Lesson 23. Resistance. Ohm's law" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 29, tiết 57–58 (theo phân phối chương trình)", en: "Time: 2 periods · Week 29, periods 57–58 (school teaching plan)" } }
       ],
       giang: [
@@ -384,7 +384,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “nhiệt điện trở”?", "Từ nào có nghĩa là “nhiệt điện trở”?", "Thermistor."], ["What is the difference between resistance and resistor?", "Resistance và resistor khác nhau thế nào?", "Resistance is the quantity (điện trở – đại lượng); a resistor is the component (điện trở – linh kiện)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."]],
       tu: [["thermistor", "/θɜːˈmɪstə(r)/", "nhiệt điện trở"], ["ohmmeter", "/ˈəʊmˌmiːtə(r)/", "ôm kế"], ["filament", "/ˈfɪləmənt/", "dây tóc"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 23 – Resistance. Ohm's law): đủ 8 từ, nghĩa và câu ví dụ lấy nguyên văn (tài liệu ghi “I-V characteristics”, “định luật Ôm”, “bóng đèn dây tóc”, “nhiệt điện trở” – SGK KNTT dùng “đường đặc trưng I – U”, “định luật Ohm”, “đèn sợi đốt”, “điện trở nhiệt”). Phát phiếu từ vựng đầu bài, GV đọc mẫu từ khó: thermistor /θɜːˈmɪstə/ (trọng âm âm 2), ohmmeter /ˈəʊmˌmiːtə/, characteristics /ˌkærəktəˈrɪstɪks/. Cuối bài kiểm tra bằng trò ghép thẻ (slide 21)."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 23 – Resistance. Ohm's law): đủ 8 từ, nghĩa và câu ví dụ lấy nguyên văn (tài liệu ghi “I-V characteristics”, “định luật Ôm”, “bóng đèn dây tóc”, “nhiệt điện trở” – SGK dùng “đường đặc trưng I – U”, “định luật Ohm”, “đèn sợi đốt”, “điện trở nhiệt”). Phát phiếu từ vựng đầu bài, GV đọc mẫu từ khó: thermistor /θɜːˈmɪstə/ (trọng âm âm 2), ohmmeter /ˈəʊmˌmiːtə/, characteristics /ˌkærəktəˈrɪstɪks/. Cuối bài kiểm tra bằng trò ghép thẻ (slide 21)."
     },
 
     /* ===== 5. Khởi động: video, câu hỏi mở đầu ===== */

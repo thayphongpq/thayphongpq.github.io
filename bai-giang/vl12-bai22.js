@@ -1,9 +1,9 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương IV. Vật lí hạt nhân – Bài 22. Phản ứng hạt nhân và năng lượng liên kết
+/* Bài giảng song ngữ – Vật lí 12 – Chương IV. Vật lí hạt nhân – Bài 22. Phản ứng hạt nhân và năng lượng liên kết
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 3 tiết, tuần 29–30; yêu cầu cần đạt,
      năng lực số 1.3.NC1a, 5.2.NC1b, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
-   - PowerPoint bộ KGV: "Bài 22 Phản ứng hạt nhân và năng lượng liên kết Vật lý 12 KNTT.pptx" (fileId 1mKDRuwistiqG4iYyuoqtdptJ_JA72qZz).
-   - PowerPoint bộ PPTVL 12: "Bài 22 Phản ứng hạt nhân và năng lượng liên kết Vật lý 12 KNTT.pptx" (fileId 1fQ7JVU-7T3bEJGBIE28A4HXRztHNofv0).
+   - PowerPoint bộ KGV: "Bài 22 Phản ứng hạt nhân và năng lượng liên kết Vật lý 12.pptx" (fileId 1mKDRuwistiqG4iYyuoqtdptJ_JA72qZz).
+   - PowerPoint bộ PPTVL 12: "Bài 22 Phản ứng hạt nhân và năng lượng liên kết Vật lý 12.pptx" (fileId 1fQ7JVU-7T3bEJGBIE28A4HXRztHNofv0).
      Hai tệp gần như GIỐNG HỆT nhau (cùng một bộ; bản PPTVL 12 thêm vài dòng so sánh phản ứng hạt nhân – hoá học). Nội dung: 5 câu kiểm tra
      bài cũ (Bài 21); khởi động con tem in hình Rutherford; 8 phiếu học tập (thí nghiệm Rutherford – Blackett; phân loại phản ứng; so sánh với
      phản ứng hoá học; bảo toàn số nucleon – điện tích; lực hạt nhân, năng lượng liên kết riêng – đồ thị Hình 22.3; độ hụt khối O-16, He-4;
@@ -24,7 +24,7 @@
    - PHT số 5: đồ thị Hình 22.3 SGK không đọc được; đáp án PowerPoint “Fe ≈ 8,7 MeV, As ≈ 8,6 MeV; Li, Be, B, He, N; Hf, Au, Bi, U” để thầy đối chiếu
      với hình SGK. Hình nang-luong-lien-ket-rieng.svg vẽ lại bằng số liệu gần đúng (Fe-56 ≈ 8,8 MeV/nucleon).
    - Năng suất toả nhiệt của than đá 27·10⁶ J/kg (số liệu SGK Vật lí THCS) dùng để so sánh ở phần vận dụng.
-   Rà soát 13/12/2026: đối chiếu SGK KNTT (lời giải SGK trên loigiaihay.com, vietjack.com): khởi động tr.96; HĐ1, HĐ2 tr.97 (đã dựng lại
+   Rà soát 13/12/2026: đối chiếu SGK (lời giải SGK trên loigiaihay.com, vietjack.com): khởi động tr.96; HĐ1, HĐ2 tr.97 (đã dựng lại
      bài U-235 + n → ²³⁶X → Mo-99 + 3n + Y: X = ²³⁶U, Y = ¹³⁴Sn ở slide 8); Hình 22.3 tr.98; câu hỏi O-16 tr.99 (SGK cho 15,99492 amu ≈ khối lượng
      nguyên tử → slide 13 ghi thêm đáp số theo SGK Δm ≈ 0,1326 amu); He-4 và 931,5 MeV tr.100; phân hạch tr.101; tổng hợp tr.103. Tính lại mọi
      phép tính (28,3 MeV; 7,07; 127,6 MeV; 7,98; 1,6963 amu; 17,60 MeV; 2,56·10²⁴; 8,197·10¹³ J; 3,04·10⁶ kg; g ≈ 81; 931,5/934 MeV) – đúng.
@@ -53,7 +53,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (khối lượng hạt nhân, công thức Δm, E_lkr; mô hình N_g = N₀·kᵍ) để dự phòng khi học sinh không có máy.", en: "A sample spreadsheet (nuclear masses, Δm and E_lkr formulas; the model N_g = N₀·kᵍ) as a backup." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 21 (cấu trúc hạt nhân, kí hiệu ᴬ_Z X, đơn vị amu).", en: "Physics 12 textbook, notebook, calculator; review Lesson 21 (nuclear structure, the symbol ᴬ_Z X, the unit amu)." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay; ôn Bài 21 (cấu trúc hạt nhân, kí hiệu ᴬ_Z X, đơn vị amu).", en: "Physics 12 textbook, notebook, calculator; review Lesson 21 (nuclear structure, the symbol ᴬ_Z X, the unit amu)." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) và tài liệu chung trực tuyến cho báo cáo nhóm.", en: "One phone or computer with a spreadsheet app per group, and a shared online document for the group report." }
       ]
     },
@@ -355,7 +355,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 22. Phản ứng hạt nhân và năng lượng liên kết", en: "Lesson 22. Nuclear reactions and binding energy" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 29–30 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 29–30 (school teaching plan)" } }
       ],
       giang: [
@@ -462,7 +462,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["spontaneous", "/spɒnˈteɪniəs/", "tự phát"], ["equivalence", "/ɪˈkwɪvələns/", "sự tương đương"], ["binding energy per nucleon", "/ˈbaɪndɪŋ ˈenədʒi pə ˈnjuːkliɒn/", "năng lượng liên kết riêng"], ["unified atomic mass unit", "/ˈjuːnɪfaɪd əˈtɒmɪk mæs ˈjuːnɪt/", "đơn vị khối lượng nguyên tử thống nhất"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (spontaneous, equivalence, nucleon); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt 3 tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò ghép thẻ (slide 25, các cặp nuclear reaction, mass defect, binding energy per nucleon, nuclear fission, chain reaction là từ khoá); nếu tiết 3 hết giờ (slide 25 là phần thêm) thì dùng câu hỏi từ khoá trong phiếu ra lớp (mục IV. Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.22 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý: tài liệu viết đơn vị khối lượng nguyên tử là “u” (unified atomic mass unit), SGK KNTT và các slide của bài dùng “amu” – hai cách viết cùng một đơn vị, 1 u = 1 amu ≈ 1,66·10⁻²⁷ kg."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (spontaneous, equivalence, nucleon); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt 3 tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò ghép thẻ (slide 25, các cặp nuclear reaction, mass defect, binding energy per nucleon, nuclear fission, chain reaction là từ khoá); nếu tiết 3 hết giờ (slide 25 là phần thêm) thì dùng câu hỏi từ khoá trong phiếu ra lớp (mục IV. Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.22 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý: tài liệu viết đơn vị khối lượng nguyên tử là “u” (unified atomic mass unit), SGK và các slide của bài dùng “amu” – hai cách viết cùng một đơn vị, 1 u = 1 amu ≈ 1,66·10⁻²⁷ kg."
     },
 
     /* ===== 4. Khởi động ===== */

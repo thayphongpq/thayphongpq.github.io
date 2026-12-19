@@ -1,4 +1,4 @@
-/* Sóng điện từ – thang sóng điện từ (Vật lí 11, Bài 11). Phạm vi bước sóng theo Bảng 11.1 SGK KNTT. */
+/* Sóng điện từ – thang sóng điện từ (Vật lí 11, Bài 11). Phạm vi bước sóng theo Bảng 11.1 SGK. */
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };

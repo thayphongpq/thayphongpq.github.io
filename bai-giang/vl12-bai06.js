@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương I. Vật lí nhiệt – Bài 6. Nhiệt hoá hơi riêng
+/* Bài giảng song ngữ – Vật lí 12 – Chương I. Vật lí nhiệt – Bài 6. Nhiệt hoá hơi riêng
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 6–7; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 5.2.NC1b, 3.2.NC1a; mục tiêu tích hợp AI (mô phỏng chuyển thể, dự báo thông số hệ thống nhiệt); khung 3439 NLc, NLd.
    - CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT: tệp bộ KGV "kenhgiaovien_b6_nhiet_hoa_hoi_rieng.pptx" (fileId 1cOF5oaBitmeXXQO-PHzF5HQk3WfgD6JF, 53 MB)
-     và các bản sao cùng dung lượng, cả tệp "Bài 6. Nhiệt hoá hơi riêng -KNTT.pptx", đều trả về nội dung rỗng khi đọc (tệp quá lớn để trích chữ).
+     và các bản sao cùng dung lượng, cả tệp "Bài 6. Nhiệt hoá hơi riêng -.pptx", đều trả về nội dung rỗng khi đọc (tệp quá lớn để trích chữ).
      Bộ PPTVL 12: không tìm thấy tệp nào về nhiệt hoá hơi riêng trong thư mục "PPTVL 12" (đã tìm theo tên và nội dung).
-     → Bài giảng soạn theo SGK Vật lí 12 Kết nối tri thức, phụ lục I/III và trang bài học bai/vl12-b06-nhiet-hoa-hoi-rieng.json (Bảng 6.1, ví dụ).
+     → Bài giảng soạn theo SGK Vật lí 12, phụ lục I/III và trang bài học bai/vl12-b06-nhiet-hoa-hoi-rieng.json (Bảng 6.1, ví dụ).
    - Tham khảo thêm tệp Word trong Drive của thầy "BAI 6. NHIET_HOA_HOI_RIENG.docx" (các bước thí nghiệm, mẫu bảng τ – P – m, đề ôn tập):
      lấy 5 câu trắc nghiệm và 3 câu trả lời ngắn, đã tính lại từng đáp số.
    CẦN XEM LẠI (thầy xem lại):
@@ -41,7 +41,7 @@ window.BAI_GIANG = {
         { vi: "Mẫu bảng số liệu τ – P – m; 3 phiếu thông tin in về nồi hấp tiệt trùng (cho lớp không có mạng); giấy A3.", en: "A τ – P – m data table; 3 printed fact sheets about autoclaves (for classes without Internet); A3 paper." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, thẻ đáp án A–D.", en: "Physics 12 textbook, notebook, calculator, A–D answer cards." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay, thẻ đáp án A–D.", en: "Physics 12 textbook, notebook, calculator, A–D answer cards." },
         { vi: "Ôn Bài 4, Bài 5 (Q = mcΔT, Q = λm); mỗi nhóm một điện thoại hoặc máy tính để tìm kiếm thông tin, dùng bảng tính và làm báo cáo số.", en: "Review Lessons 4 and 5 (Q = mcΔT, Q = λm); one phone or computer per group to search, use a spreadsheet and make a digital report." }
       ]
     },
@@ -306,7 +306,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 6. Nhiệt hoá hơi riêng", en: "Lesson 6. Specific latent heat of vaporization" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 6–7 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 6–7 (school teaching plan)" } }
       ],
       giang: [

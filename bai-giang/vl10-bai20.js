@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học
+/* Bài giảng song ngữ – Vật lí 10 – Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "bài 20 Một số ví dụ về cách giải bài toán động lực học.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      mọi đề bài lấy đúng chữ trong PowerPoint (khởi động “Vòng quay may mắn” 9 câu, các bước giải, ví dụ thùng hàng 50 kg,
      thùng gỗ 35 kg, hộp trượt trên tấm gỗ nghiêng, Bài tập 1–4 trang 82), mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 19;
@@ -43,7 +43,7 @@ window.BAI_GIANG = {
         { vi: "Có thể chuẩn bị: lực kế, khối gỗ, tấm gỗ làm mặt phẳng nghiêng để minh hoạ cách đo hệ số ma sát.", en: "Optional: a force meter, a wooden block and a board as a slope to show how to measure the coefficient of friction." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước, bút chì, máy tính cầm tay (chế độ độ – D).", en: "Physics 10 textbook, notebook, ruler, pencil, calculator (in degree mode)." },
+        { vi: "SGK Vật lí 10, vở ghi, thước, bút chì, máy tính cầm tay (chế độ độ – D).", en: "Physics 10 textbook, notebook, ruler, pencil, calculator (in degree mode)." },
         { vi: "Ôn ba định luật Newton, trọng lực, lực ma sát, lực căng (Bài 13–18); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính).", en: "Review Newton's three laws, weight, friction and tension (Lessons 13–18); one phone or computer with a spreadsheet per group." }
       ]
     },
@@ -273,7 +273,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học", en: "Lesson 20. Worked examples of solving dynamics problems" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 19 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 19 (teaching plan)" } }
       ],
       giang: [

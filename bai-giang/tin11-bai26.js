@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 26. Công cụ tinh chỉnh màu sắc và công cụ chọn · 2 tiết (90 phút) · Chủ đề 7
-   Nguồn: SGK Tin học 11 KNTT trang 122–127 (qua trang tóm tắt tin-hoc/tin11-bai26.html, có ghi chú chỗ SGK khác GIMP bản mới). Chưa đối chiếu với tệp PowerPoint Bài 26 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11 trang 122–127 (qua trang tóm tắt tin-hoc/tin11-bai26.html, có ghi chú chỗ SGK khác GIMP bản mới). Chưa đối chiếu với tệp PowerPoint Bài 26 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11); hình là sơ đồ giản lược do trang web vẽ.
    Thầy kiểm tra giúp: ảnh mẫu (vườn hoa Tết, bình minh, quả táo) cho HS thực hành; các giá trị 42, 59 và 3, −11, 10 chỉ hợp với ảnh SGK; slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng.
    Hai chương trình Python tự viết: công thức sáng – tương phản minh hoạ trên một điểm ảnh (không phải đúng công thức của GIMP); mô phỏng vùng chọn trên ảnh kí tự.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, giao diện tiếng Anh của GIMP và một phần Worksheet 26. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh. Lớp khá: Mức 3 – HS mô tả tác động của từng tham số bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, GIMP's English interface and part of Worksheet 26. New classes: Level 1 – only the word list and the command names. Stronger classes: Level 3 – Ss describe what each setting does in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 26 và giao diện GIMP; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 26 và giao diện GIMP; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "brightness", am: "/ˈbraɪtnəs/", nghia: "độ sáng", cau: "Increase the brightness of the dark photo." },
         { tu: "contrast", am: "/ˈkɒntrɑːst/", nghia: "độ tương phản", cau: "More contrast separates light and dark areas." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "In the textbook's Task 1, which Brightness and Contrast values were used?", dap: "Brightness 42 and Contrast 59 (values that suit that photo only)." },
           { loai: "giaiThich", de: "Explain in English how to make only the dahlias redder.", dap: "First select the dahlias with a selection tool, then use Color Balance (move Cyan – Red towards Red) or Hue-Saturation (choose R, raise Saturation); only the selection changes." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 26, trang 122–127; hướng dẫn chính thức GIMP (docs.gimp.org)."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 26, trang 122–127; hướng dẫn chính thức GIMP (docs.gimp.org)."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 26. Công cụ tinh chỉnh màu sắc và công cụ chọn", en: "Lesson 26. Colour adjustment tools and selection tools" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

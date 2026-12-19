@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 7. Đồ thị độ dịch chuyển – thời gian
+/* Bài giảng song ngữ – Vật lí 10 – Bài 7. Đồ thị độ dịch chuyển – thời gian
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 7 Do thi do dich chuyen - thoi gian.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và đồ thị trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT và theo số liệu
+     Công thức (Equation) và đồ thị trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 và theo số liệu
      còn trong PowerPoint (bảng d – t của bạn A, toạ độ các điểm A, B, C của người bơi, bảng Luyện tập câu 1,
      lời giải Luyện tập câu 2); mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 6;
@@ -23,7 +23,7 @@
      4–9 s chuyển động ngược chiều dương, 9–10 s đứng yên.
    - Khởi động: PowerPoint dùng trò “Vòng quay may mắn” (9 ô, câu hỏi ôn Bài 4–5) → chuyển thành ô chữ tiếng Anh SLOPE
      cùng nội dung ôn tập.
-   Rà soát 13/12/2026: đối chiếu lời giải SGK KNTT (vietjack.com): Hình 7.1 (trường 1 000 m, siêu thị cách nhà 800 m), Bảng 7.1,
+   Rà soát 13/12/2026: đối chiếu lời giải SGK (vietjack.com): Hình 7.1 (trường 1 000 m, siêu thị cách nhà 800 m), Bảng 7.1,
      Hình 7.2 (người bơi, bể dài 50 m), Hoạt động 1, 2 trang 36 – mọi đáp số khớp, không phải sửa số liệu. Sửa: “size of velocity”
      → “magnitude of velocity” (3 chỗ); câu AI ghi d ≈ (800/300)·350 ≈ 933 m (trước ghi 2,67·350, lệch 934,5); ghi chú “bể 50 m” là của SGK.
      Hình mới: vl10-bai07/nha-truong-sieu-thi.svg (slide 6, trục Ox nhà – siêu thị – trường), vl10-bai07/tam-giac-do-doc.svg
@@ -48,7 +48,7 @@ window.BAI_GIANG = {
         { vi: "Thẻ ✔/✘ cho trò chơi Đúng hay sai; câu trả lời mẫu của “AI” (in sẵn hoặc chiếu ở slide 17).", en: "✔/✘ cards for True or false; the sample “AI” answer (printed or on slide 17)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, giấy kẻ ô, thước, bút chì, máy tính cầm tay.", en: "Physics 10 textbook, notebook, graph paper, ruler, pencil, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, giấy kẻ ô, thước, bút chì, máy tính cầm tay.", en: "Physics 10 textbook, notebook, graph paper, ruler, pencil, calculator." },
         { vi: "Ôn Bài 4, Bài 5 (độ dịch chuyển, quãng đường, tốc độ, vận tốc); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (nếu có).", en: "Review Lessons 4 and 5 (displacement, distance, speed, velocity); one phone or computer with a spreadsheet per group (if available)." }
       ]
     },
@@ -295,7 +295,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 7. Đồ thị độ dịch chuyển – thời gian", en: "Lesson 7. Displacement–time graphs" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 6 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 6 (teaching plan)" } }
       ],
       giang: [

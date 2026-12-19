@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 18. Thực hành xác định cấu trúc bảng và các trường khoá · soạn 2 tiết (90 phút) · Chủ đề 6
-   Nguồn: SGK Tin học 11 KNTT, trang 86–90 và dữ liệu ví dụ theo bài giảng trên lớp (qua trang tóm tắt tin-hoc/tin11-bai18.html).
+   Nguồn: SGK Tin học 11, trang 86–90 và dữ liệu ví dụ theo bài giảng trên lớp (qua trang tóm tắt tin-hoc/tin11-bai18.html).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    LỆCH PPCT: ghi chú PPCT ngày 15/12 ghi Bài 18 là 3 tiết; bài này soạn 2 tiết, thầy có thể tách slide 15 (luyện tập, vận dụng) thành tiết 3.
    Thầy kiểm tra giúp: slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng; ví dụ tỉnh – huyện ở slide 15 là đơn vị hành chính trước năm 2025.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 18 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên ba loại khoá. Lớp khá: Mức 3 – nhóm trình bày thiết kế CSDL của mình bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 18 in English. New classes: Level 1 – only the word list and the names of the three key types. Stronger classes: Level 3 – groups present their database design in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 18; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 18; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "redundancy", am: "/rɪˈdʌndənsi/", nghia: "sự dư thừa (dữ liệu)", cau: "Writing Van Cao four times is redundancy." },
         { tu: "consistent", am: "/kənˈsɪstənt/", nghia: "nhất quán", cau: "Data stays consistent when each name is stored once." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "In the 10-row recordings list, Van Cao appears 4 times and each other composer twice. After splitting, each name is stored once. How many composer names do we store before and after?", dap: "Before: 4 + 2 + 2 + 2 = 10 names; after: 4 names (one per composer)." },
           { loai: "giaiThich", de: "Explain in English why we add the field idBanthuam to the first table.", dap: "None of the other fields has values that never repeat (a title, a composer or a singer can appear many times), so we need a number that is different for every recording to be the primary key." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 18; dữ liệu ví dụ theo bài giảng trên lớp."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 18; dữ liệu ví dụ theo bài giảng trên lớp."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 18. Thực hành xác định cấu trúc bảng và các trường khoá", en: "Lesson 18. Practice: deciding table structures and key fields" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (PPCT ghi 3 tiết)", en: "Time: 2 periods (the school plan lists 3)" } }
       ],
       giang: [

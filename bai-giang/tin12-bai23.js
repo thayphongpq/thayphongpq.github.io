@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 23. Chuẩn bị xây dựng trang web · Chủ đề 7. Ứng dụng tin học · 2 tiết
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai23.html (theo SGK Tin học 12 KNTT và bài giảng của thầy; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai23.html (theo SGK Tin học 12 và bài giảng của thầy; hình do trang vẽ để tóm tắt).
    Ví dụ xuyên suốt Chủ đề 7: dự án trang web “Việt Nam – Vẻ đẹp tiềm ẩn”, làm bằng Google Sites.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    số hiệu hình theo trang tóm tắt, có thể khác SGK; các website SGK gợi ý ở phần luyện tập được nêu chung, giao diện có thể đã đổi.
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS dùng tiếng Anh cho tên các phần trang web (header, body, footer, favicon, navigation bar) và mẫu câu mô tả bố cục, mục đích, đối tượng; bảng từ (slide 4), Worksheet 23. Lớp mới làm quen: Mức 2 – gọi tên phần bằng tiếng Anh, mô tả bằng tiếng Việt. Lớp chuyên sâu: Mức 4 – trình bày cả bản thiết kế bằng tiếng Anh.", en: "Level 3: Ss use English for the parts of a web page (header, body, footer, favicon, navigation bar) and phrases to describe layout, purpose and audience; word list (slide 4), Worksheet 23. New classes: Level 2 – name the parts in English, describe them in Vietnamese. Advanced classes: Level 4 – present the whole design in English." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 23; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 23; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "header", am: "/ˈhedə/", nghia: "phần đầu trang", cau: "The logo is in the header." },
         { tu: "body", am: "/ˈbɒdi/", nghia: "phần thân trang", cau: "The body shows articles in blocks." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "The site has 1 home page, 3 region pages and 2 place pages for each region. How many pages in total?", dap: "1 + 3 + 3 × 2 = 10 pages." },
           { loai: "giaiThich", de: "Explain in English why you should make an outline before building a website.", dap: "Without an outline you may miss pages or link them badly and have to redo the work." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 23; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 23; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 23. Chuẩn bị xây dựng trang web", en: "Lesson 23. Preparing to build a website" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Dự án: “Việt Nam – Vẻ đẹp tiềm ẩn” · 2 tiết", en: "Project: “Viet Nam – Hidden beauty” · 2 periods" } }
       ],
       giang: [

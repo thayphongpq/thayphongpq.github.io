@@ -1,10 +1,10 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 12. Chuyển động ném
+/* Bài giảng song ngữ – Vật lí 10 – Bài 12. Chuyển động ném
    Nguồn:
    - PowerPoint của thầy: "Bài 12. Chuyển động  ném.pptx" (Google Drive, khoảng 141 MB) – CHƯA ĐỐI CHIẾU ĐƯỢC PowerPoint:
      công cụ đọc trả về nội dung rỗng (tệp quá lớn, nhiều video). Thay vào đó đã đọc kế hoạch bài dạy của thầy cùng thư mục
      Drive: "Bài 12. Chuyển động ném.docx" (KHBD THPT An Thới, GV Lâm Thế Phong) → tiến trình, câu hỏi khởi động (nhảy xa),
      câu hỏi SGK trang 49–53, ví dụ viên bi 4 m/s – 45°, 5 câu trắc nghiệm, bài máy bay thả hàng 490 m – 100 m/s
-     lấy theo KHBD; công thức bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT; mọi đáp số đã tính lại.
+     lấy theo KHBD; công thức bị mất khi đọc → dựng lại theo SGK Vật lí 10; mọi đáp số đã tính lại.
    - Phụ lục I và Phụ lục III: 2 tiết, tuần 10, lớp học; năng lực số 1.1.NC1b, 3.1.NC1a, 3.2.NC1a; mục tiêu tích hợp AI;
      khung 3439 NLc, NLa. (KHBD ghi tuần 11 – bài giảng theo Phụ lục III: tuần 10.)
    - Trang bài học bai/vl10-b12-chuyen-dong-nem.json (tên tiếng Anh, thuật ngữ, Ví dụ 1 ném ngang 45 m – 20 m/s).
@@ -39,7 +39,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (bảng hai chuyển động thành phần, bài tập máy bay thả hàng); bảng số liệu phân tích video in sẵn.", en: "Worksheets (the two component motions, the aid-drop problem); a printed video-analysis data table." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), máy tính cầm tay, thước kẻ, vở ghi.", en: "Physics 10 textbook, calculator, ruler, notebook." },
+        { vi: "SGK Vật lí 10, máy tính cầm tay, thước kẻ, vở ghi.", en: "Physics 10 textbook, calculator, ruler, notebook." },
         { vi: "Ôn Bài 10 (rơi tự do), Bài 8–9 (chuyển động biến đổi, gia tốc); đọc trước Bài 12; mỗi nhóm một điện thoại quay video nếu được phép (phần năng lực số, dự án).", en: "Review Lesson 10 (free fall) and Lessons 8–9 (acceleration); read Lesson 12; one phone per group to film, if allowed (digital skills, project)." }
       ]
     },
@@ -287,7 +287,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 12. Chuyển động ném", en: "Lesson 12. Projectile motion" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 10 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 10 (teaching plan)" } }
       ],
       giang: [

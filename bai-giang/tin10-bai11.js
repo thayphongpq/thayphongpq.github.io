@@ -941,7 +941,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -951,7 +951,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, thảo luận “legal or not?” bằng tiếng Anh và Worksheet 11. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “It is (not) allowed …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, English “legal or not?” discussions and Worksheet 11. Beginner classes: Level 1 – only the word list and the frame “It is (not) allowed …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "digital environment",
@@ -1160,7 +1160,7 @@ window.BAI_GIANG = {
             "dap": "Example: Using cracked software is copyright infringement and it may contain malware. You should use licensed software or free open-source software like LibreOffice."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 11 (Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền)."
+        "nguon": "SGK Tin học 10, Bài 11 (Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền)."
       },
       "danhGia": {
         "vatLi": [

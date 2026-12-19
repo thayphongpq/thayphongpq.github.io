@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 23. Thực hành truy xuất dữ liệu qua liên kết các bảng · 2 tiết (90 phút) · Chủ đề 6
-   Nguồn: SGK Tin học 11 KNTT trang 109–112 (qua trang tóm tắt tin-hoc/tin11-bai23.html). Chưa đối chiếu với tệp PowerPoint Bài 23 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11 trang 109–112 (qua trang tóm tắt tin-hoc/tin11-bai23.html). Chưa đối chiếu với tệp PowerPoint Bài 23 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: bảng theloai và cách xếp thể loại chỉ là ví dụ của trang tóm tắt (SGK hỏi tenTheloai ở phần Luyện tập); LEFT JOIN (slide 14) là mở rộng, SGK không yêu cầu;
    slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng; dữ liệu huyện trước 01/7/2025 (đã ghi chú). Hai chương trình Python chạy SQLite trong trang (thông báo lỗi của SQLite hơi khác MySQL, đã ghi chú).
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, từ khoá SQL tiếng Anh và một phần Worksheet 23. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và đọc to câu lệnh. Lớp khá: Mức 3 – HS đọc câu truy vấn thành câu tiếng Anh hoàn chỉnh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, English SQL keywords and part of Worksheet 23. New classes: Level 1 – only the word list and reading statements aloud. Stronger classes: Level 3 – Ss read a query as a full English sentence. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 23 và từ khoá SQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 23 và từ khoá SQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "join", am: "/dʒɔɪn/", nghia: "ghép, nối (bảng)", cau: "We join bannhac with nhacsi." },
         { tu: "inner", am: "/ˈɪnə(r)/", nghia: "bên trong (INNER JOIN: ghép trong)", cau: "INNER JOIN keeps only matching rows." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "If you forget ON when joining bannhac (8 rows) and nhacsi (7 rows), how many rows does MySQL return?", dap: "8 × 7 = 56 rows: every row is joined with every row." },
           { loai: "giaiThich", de: "Explain in English why the singer Tan Nhan query returns two rows.", dap: "Tan Nhan has idCasi 3; banthuam has two rows with idCasi 3 (recordings 4 and 8), which match the songs Xa khoi and Tieng hat giua rung Pac Bo." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 23, trang 109–112."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 23, trang 109–112."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 23. Thực hành truy xuất dữ liệu qua liên kết các bảng", en: "Lesson 23. Practice: retrieving data through linked tables" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

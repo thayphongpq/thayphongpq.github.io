@@ -1,9 +1,9 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 11. Thực hành: Đo gia tốc rơi tự do
+/* Bài giảng song ngữ – Vật lí 10 – Bài 11. Thực hành: Đo gia tốc rơi tự do
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 11 TH ĐO GIA TOC ROI TU DO.pptx" (Google Drive) – đã đọc phần chữ:
      I. Dụng cụ (7 dụng cụ đánh số), II. Phương án thí nghiệm (công thức, đại lượng cần đo), III. Tiến hành (7 bước),
      bảng số liệu (5 lần đo cho mỗi quãng đường), "Dạng của đồ thị mô tả mối quan hệ s và t²".
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT.
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10.
      PowerPoint không có phần khởi động, luyện tập → soạn thêm theo SGK và phụ lục.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 1 tiết, tuần 9, phòng thực hành;
      năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
@@ -23,7 +23,7 @@
      tiếng Anh, IPA (đúng); bảng số liệu slide 11 điền 1,000 m và 1,200 m cho hai hàng cuối (khớp dãy 0,4 – 1,2 m của bảng lời
      giải SGK trên vietjack.com – thầy kiểm tra lại với chiều dài máng); thêm câu hỏi SGK “có dùng bi thép thay trụ thép được
      không?” (slide 6); hình bộ thí nghiệm và đồ thị s – t² làm bản song ngữ; thêm slide 10 thí nghiệm (2 video: Physics Online
-     esfy8_u01KA, video tiếng Việt KNTT MlOjCh3YesI); thêm khbd (1 tiết, 8 hoạt động); đánh số lại slide.
+     esfy8_u01KA, video tiếng Việt MlOjCh3YesI); thêm khbd (1 tiết, 8 hoạt động); đánh số lại slide.
      Thầy xem lại: nội dung video tiếng Việt (chỉ kiểm tra được tiêu đề); MODE của đồng hồ (slide dùng A ↔ B).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
@@ -41,7 +41,7 @@ window.BAI_GIANG = {
         { vi: "Mẫu báo cáo thực hành, bảng số liệu in sẵn (5 quãng đường × 5 lần đo); tệp bảng tính mẫu.", en: "Lab report forms, printed data tables (5 distances × 5 trials); a sample spreadsheet file." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), máy tính cầm tay, thước kẻ, giấy kẻ ô (vẽ đồ thị).", en: "Physics 10 textbook, calculator, ruler, graph paper." },
+        { vi: "SGK Vật lí 10, máy tính cầm tay, thước kẻ, giấy kẻ ô (vẽ đồ thị).", en: "Physics 10 textbook, calculator, ruler, graph paper." },
         { vi: "Ôn Bài 3 (sai số phép đo) và Bài 10 (sự rơi tự do, s = ½gt²); đọc trước Bài 11; mỗi nhóm một điện thoại hoặc máy tính có bảng tính nếu được phép.", en: "Review Lesson 3 (measurement errors) and Lesson 10 (free fall, s = ½gt²); read Lesson 11; one phone or computer with a spreadsheet per group, if allowed." }
       ]
     },
@@ -289,7 +289,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 11. Thực hành: Đo gia tốc rơi tự do", en: "Lesson 11. Practical: measuring free-fall acceleration" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 9 · Phòng thực hành (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 9 · In the lab (teaching plan)" } }
       ],
       giang: [
@@ -601,10 +601,10 @@ window.BAI_GIANG = {
           ],
           [
             { thiNghiem: {
-              ten: { vi: "Bài 11. Thực hành: Đo gia tốc rơi tự do (Vật lí 10 KNTT, tiếng Việt)", en: "Lesson 11. Practical: measuring free-fall acceleration (Vietnamese)" },
+              ten: { vi: "Bài 11. Thực hành: Đo gia tốc rơi tự do (Vật lí 10, tiếng Việt)", en: "Lesson 11. Practical: measuring free-fall acceleration (Vietnamese)" },
               yt: "MlOjCh3YesI",
               nguon: "YouTube – kênh Luyện thi cùng cô Thu, miễn phí",
-              ghi: { vi: "Video tiếng Việt theo SGK KNTT; thầy xem trước để chọn đoạn tiến hành thí nghiệm.", en: "A Vietnamese video for this textbook lesson; the teacher chooses the part that shows the procedure." },
+              ghi: { vi: "Video tiếng Việt theo SGK; thầy xem trước để chọn đoạn tiến hành thí nghiệm.", en: "A Vietnamese video for this textbook lesson; the teacher chooses the part that shows the procedure." },
               kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “BÀI 11: THỰC HÀNH ĐO GIA TỐC RƠI TỰ DO | VẬT LÝ 10 - KẾT NỐI TRI THỨC”, kênh Luyện thi cùng cô Thu",
               ds: [
                 { vi: "Đối chiếu từng bước trong video với 7 bước ở slide 9.", en: "Match each step in the video with the 7 steps on slide 9." },

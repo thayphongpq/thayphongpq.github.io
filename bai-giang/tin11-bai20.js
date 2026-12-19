@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 20. Thực hành tạo lập các bảng có khoá ngoài · 2 tiết (90 phút) · Chủ đề 6
-   Nguồn: SGK Tin học 11 KNTT, Chủ đề 6 và dữ liệu theo bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai20.html). Chưa đối chiếu với tệp PowerPoint Bài 20 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, Chủ đề 6 và dữ liệu theo bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai20.html). Chưa đối chiếu với tệp PowerPoint Bài 20 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: tên thẻ, cột trong HeidiSQL (Foreign keys, Columns, Reference table, Foreign columns) theo phiên bản ở phòng máy; slide 3 chưa ghi mã năng lực số và AI theo PPCT;
    slide 16 (AI) là mở rộng; ví dụ bảng huyện giữ theo SGK, có ghi chú chính quyền hai cấp từ 01/7/2025. Hai chương trình Python là mô phỏng tự soạn.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, tên thẻ và cột tiếng Anh trên HeidiSQL, một phần Worksheet 20. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên ba cột của thẻ Foreign keys. Lớp khá: Mức 3 – HS đọc to câu CREATE TABLE và giải thích bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, the English tab and column names in HeidiSQL and part of Worksheet 20. New classes: Level 1 – only the word list and the three column names on the Foreign keys tab. Stronger classes: Level 3 – Ss read CREATE TABLE aloud and explain it in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 20 và giao diện HeidiSQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 20 và giao diện HeidiSQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "foreign key", am: "/ˈfɒrən kiː/", nghia: "khoá ngoài", cau: "idNhacsi is a foreign key in bannhac." },
         { tu: "reference table", am: "/ˈrefrəns ˈteɪbl/", nghia: "bảng tham chiếu", cau: "The reference table of idNhacsi is nhacsi." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "In the sample data, how many songs in bannhac reference composer 2 (Van Cao)?", dap: "Two songs: Truong ca song Lo (2) and Tien ve Ha Noi (6)." },
           { loai: "giaiThich", de: "Explain in English why the unique key of bannhac is the pair (tenBannhac, idNhacsi).", dap: "Two composers may write songs with the same title, but one composer has no two songs with the same title, so only the pair must not repeat." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 20; dữ liệu ví dụ theo bài giảng trên lớp."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 20; dữ liệu ví dụ theo bài giảng trên lớp."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 20. Thực hành tạo lập các bảng có khoá ngoài", en: "Lesson 20. Practice: creating tables with foreign keys" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

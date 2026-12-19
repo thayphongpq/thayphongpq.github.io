@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 3. Một số thiết bị mạng thông dụng · 2 tiết (90 phút), khớp PPCT (2LT) · Chủ đề 2
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai03.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ (năng lực số 2.1.NC1a, 2.1.NC1b;
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai03.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ (năng lực số 2.1.NC1a, 2.1.NC1b;
    AI 12.D2.MR2). Chưa đối chiếu với tệp PowerPoint Bài 3 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải theo nội dung bài (chưa có lời mô tả mã 12.D2.MR2);
    tên mục cài đặt Wi-Fi trên Android khác nhau tuỳ hãng; đèn báo PON/LOS ở slide 16 là thông tin mở rộng.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, tên thiết bị và tên nút bấm tiếng Anh, một phần Worksheet 3. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ. Lớp khá: Mức 3 – HS mô tả sơ đồ mạng gia đình bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, English device and button names, part of Worksheet 3. New classes: Level 1 – only the word list. Stronger classes: Level 3 – Ss describe their home network in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 3; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 3; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "hub", am: "/hʌb/", nghia: "bộ chia", cau: "A hub sends data to every port." },
         { tu: "switch", am: "/swɪtʃ/", nghia: "bộ chuyển mạch", cau: "A switch sends data only to the right port." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A lab has 30 computers. Each switch has 24 ports. One port goes to the router and each link between two switches uses 2 ports. How many switches are needed?", dap: "One switch gives 24 - 1 = 23 ports: not enough. Two switches give 48 - 2 - 1 = 45 ports, so 2 switches are needed." },
           { loai: "giaiThich", de: "Explain in English why a switch makes a LAN faster than a hub.", dap: "A switch sends data only to the receiver's port, so there are fewer collisions and different pairs of computers can send data at the same time." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 3; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 3; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Mạng máy tính và Internet", en: "Topic 2. Computer networks and the Internet" },
       tieu: { vi: "Bài 3. Một số thiết bị mạng thông dụng", en: "Lesson 3. Common network devices" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 3. Phần mềm nguồn mở và phần mềm chạy trên Internet · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT tr.15–20 (qua trang tóm tắt tin-hoc/tin11-bai03.html); năng lực số 1.1.NC1c, AI 11.A2.1 theo PPCT của tổ.
+   Nguồn: SGK Tin học 11 tr.15–20 (qua trang tóm tắt tin-hoc/tin11-bai03.html); năng lực số 1.1.NC1c, AI 11.A2.1 theo PPCT của tổ.
    Chưa đối chiếu với tệp PowerPoint Bài 3 (không tìm thấy trên Drive). Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết), cách mô tả mã AI 11.A2.1 ở slide 3 (chưa đối chiếu nguyên văn PPCT);
    phần “freeware” và 4 quyền tự do của FSF là mở rộng ngoài SGK (SGK dùng “phần mềm tự do” theo nghĩa rộng).
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 3 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “Open-source software comes with its source code”. Lớp khá: Mức 3 – tranh luận ngắn bằng tiếng Anh “Can open-source software replace commercial software?”. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 3 in English. New classes: Level 1 – only the word list and the frame “Open-source software comes with its source code”. Stronger classes: Level 3 – a short English debate “Can open-source software replace commercial software?”. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 3 (SGK có sẵn các thuật ngữ tiếng Anh commercial software, free software, open-source software, license); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 3 (SGK có sẵn các thuật ngữ tiếng Anh commercial software, free software, open-source software, license); phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "source code", am: "/ˈsɔːs kəʊd/", nghia: "mã nguồn", cau: "Source code is a program written in a high-level language that people can read." },
         { tu: "machine code", am: "/məˈʃiːn kəʊd/", nghia: "mã máy", cau: "Machine code is very hard for people to read." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "dien", de: "Fill in the blanks: Software that you can use through the Internet without ______ it is called ______ software.", dap: "installing; online." },
           { loai: "giaiThich", de: "Can open-source software completely replace commercial software? Give one reason in English.", dap: "No. Open-source software meets common needs, but special needs require custom (commercial) software; commercial software also pays for software companies." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 3, tr.15–20; www.gnu.org/licenses/gpl.html."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 3, tr.15–20; www.gnu.org/licenses/gpl.html."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 3. Phần mềm nguồn mở và phần mềm chạy trên Internet", en: "Lesson 3. Open-source software and software on the Internet" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

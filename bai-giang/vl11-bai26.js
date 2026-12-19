@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương IV. Dòng điện. Mạch điện –
+/* Bài giảng song ngữ – Vật lí 11 – Chương IV. Dòng điện. Mạch điện –
    Bài 26. Thực hành: Đo suất điện động và điện trở trong của pin điện hoá
    NGUỒN ĐÃ ĐỐI CHIẾU (phần nào dùng nguồn nào)
    - Phân phối chương trình của trường: "THPT AN THỚI VAT LY - PPCT KHOI 11 -26-27(NLS).docx" (Drive), dòng Bài 26: tuần 33, tiết 65–66;
@@ -12,7 +12,7 @@
      được…”) → HĐ1 dụng cụ (câu hỏi gợi mở chọn dụng cụ đo, giới thiệu đồng hồ đa năng, đo thử điện trở dây) → HĐ2 thiết kế phương án (câu
      hỏi a, b, c SGK tr.111, chia 6–8 nhóm) → HĐ3 tiến hành (pin cũ, pin mới, Bảng 26.1, 26.2) → HĐ4 báo cáo, Hoạt động SGK tr.113 (nhận xét
      đồ thị; phương án khác: hệ hai phương trình) → luyện tập – vận dụng (Em có thể, Em có biết tr.113) → về nhà.
-   - SGK Vật lí 11 KNTT tr.111–113 (đối chiếu qua trang lời giải vietjack.com): mở đầu tr.111; Hoạt động tr.111 (a, b, c); thí nghiệm
+   - SGK Vật lí 11 tr.111–113 (đối chiếu qua trang lời giải vietjack.com): mở đầu tr.111; Hoạt động tr.111 (a, b, c); thí nghiệm
      tr.112 (10 bước với pin cũ, chọn hai điểm M, N trên đồ thị, r = (U_M − U_N)/(I_N − I_M), ước lượng sai số bằng đồ thị; pin mới làm
      tương tự, Bảng 26.2); Hoạt động tr.113; Em có thể tr.113.
    - Tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT) – Tập 2, Lớp 11, Lesson 26 (/home/claude/work/tap2/vl11-bai26.md): bản
@@ -300,7 +300,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 26. Thực hành: Đo suất điện động và điện trở trong của pin điện hoá", en: "Lesson 26. Practical: measuring the emf and internal resistance of an electrochemical cell" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 33, tiết 65–66 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Week 33, periods 65–66 (school teaching plan) · Physics lab" } }
       ],
       giang: [

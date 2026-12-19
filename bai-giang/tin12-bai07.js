@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 7. HTML và cấu trúc trang web · Chủ đề 4 · 2 tiết (PPCT 2LT)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai07.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai07.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ
    (năng lực số 3.4.NC1a, 5.3.NC1b; AI 12.C2.1).
    Chưa đối chiếu với tệp PowerPoint Bài 7 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: ví dụ trang "Lớp 12A1" là ví dụ của trang tóm tắt, thay cho tệp ở Hình 7.1 SGK; slide AI (nhờ AI giải thích, sửa mã HTML)
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: tên thẻ HTML vốn là tiếng Anh viết tắt (head, body, title, p = paragraph, b = bold…), nên dạy được nhiều bằng tiếng Anh; dùng bảng từ (slide 4), lời giảng song ngữ, Worksheet 7. Lớp mới làm quen: Mức 2 – giảng chủ yếu bằng tiếng Việt, đọc tên thẻ bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: HTML tag names are English words or short forms (head, body, title, p = paragraph, b = bold…), so much can be taught in English; use the word list (slide 4), bilingual teacher talk and Worksheet 7. New classes: Level 2 – teach mainly in Vietnamese and read tag names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 7; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 7; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "markup language", am: "/ˈmɑːkʌp ˌlæŋɡwɪdʒ/", nghia: "ngôn ngữ đánh dấu", cau: "HTML is a markup language, not a programming language." },
         { tu: "tag", am: "/tæɡ/", nghia: "thẻ", cau: "A tag is written between angle brackets." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "How many elements are in: <body><h1>Hi</h1><p>A <b>B</b></p><hr></body>?", dap: "5 elements: body, h1, p, b, hr." },
           { loai: "giaiThich", de: "Explain in English why we add <meta charset=\"utf-8\">.", dap: "It tells the browser to use UTF-8, so Vietnamese letters are shown correctly." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 7; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 7; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 7. HTML và cấu trúc trang web", en: "Lesson 7. HTML and the structure of a web page" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

@@ -1,4 +1,4 @@
-/* Từ trường nam châm và hiện tượng cảm ứng điện từ (Vật lí 12, Bài 14 và Bài 16 – Kết nối tri thức). Hình 3D (ba-chieu.js).
+/* Từ trường nam châm và hiện tượng cảm ứng điện từ (Vật lí 12, Bài 14 và Bài 16). Hình 3D (ba-chieu.js).
    Đường sức vẽ theo mô hình hai cực từ của thanh nam châm. Từ thông qua cuộn dây bán kính a tính theo lưỡng cực từ m nằm trên trục:
    Φ = μ₀·m·a² / (2(a² + d²)^{3/2}); e = −N·dΦ/dt; I = e/R (điện kế có R = 10 Ω). */
 (function () {

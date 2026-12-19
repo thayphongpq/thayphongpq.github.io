@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Bài 10. Thực hành: Đo tần số của sóng âm
+/* Bài giảng song ngữ – Vật lí 11 – Bài 10. Thực hành: Đo tần số của sóng âm
    NGUỒN ĐÃ ĐỐI CHIẾU:
-   - PowerPoint của thầy Lâm Thế Phong: "VL11 KNTT Bài 10. Thực hành Đo tần số của sóng âm.pptx" (Drive, 6,6 MB) – đã đọc phần chữ:
+   - PowerPoint của thầy Lâm Thế Phong: "VL11 Bài 10. Thực hành Đo tần số của sóng âm.pptx" (Drive, 6,6 MB) – đã đọc phần chữ:
      I. Giới thiệu về dao động kí điện tử (công dụng, các chức năng cơ bản, cách sử dụng: que đo, AC/DC, TRIGGER Auto,
      VOLTS/DIV, SEC/DIV, nút lên xuống); II. Thực hành: 1. Dụng cụ (5 dụng cụ, đánh số (1)–(4)), 2. Thiết kế phương án
      (4 câu hỏi thảo luận nhóm), 3. Tiến hành, 4. Kết quả (bảng chu kì T – tần số, 3 lần đo, giá trị trung bình);
      III. Vận dụng (ứng dụng điện thoại chỉnh dây đàn ghita, đo tần số sóng âm). Hình trong PowerPoint bị mất khi đọc → vẽ lại SVG.
      PowerPoint không có phần khởi động trò chơi, xử lí sai số chi tiết, luyện tập → soạn thêm theo SGK, Phụ lục I, III.
-   - SGK Vật lí 11 KNTT trang 41–43 (chữ OCR): câu mở bài (chỉnh dây đàn bằng âm thoa), mục I (dao động kí, lưu ý an toàn về
+   - SGK Vật lí 11 trang 41–43 (chữ OCR): câu mở bài (chỉnh dây đàn bằng âm thoa), mục I (dao động kí, lưu ý an toàn về
      hiệu điện thế giới hạn, câu hỏi Hình 10.2), mục II (Hình 10.3, 10.4, 4 câu hỏi thiết kế, 6 bước, Bảng 10.1),
      Em đã học, Em có thể, Em có biết (Bảng 10.2 tần số các nốt nhạc).
    - Phụ lục III Vật lí 11: Bài 10 – 2 tiết, tuần 11, phòng thực hành; thiết bị: KHBD, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ;
@@ -55,7 +55,7 @@ window.BAI_GIANG = {
         { vi: "Mẫu báo cáo thực hành, Bảng 10.1 in sẵn; tệp bảng tính mẫu; phiếu từ vựng, phiếu bài tập (nút “Phiếu cho học sinh”).", en: "Lab report forms, printed Table 10.1; a sample spreadsheet file; vocabulary list and worksheet (the “Student worksheets” button)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), máy tính cầm tay, vở ghi, giấy nháp.", en: "Physics 11 textbook, calculator, notebook, scrap paper." },
+        { vi: "SGK Vật lí 11, máy tính cầm tay, vở ghi, giấy nháp.", en: "Physics 11 textbook, calculator, notebook, scrap paper." },
         { vi: "Ôn Bài 8 (chu kì, tần số, f = 1/T), Bài 9 (sóng âm là sóng dọc), Bài 6 (dao động cưỡng bức) và cách tính sai số (Vật lí 10, Bài 3); đọc trước Bài 10; mỗi nhóm một điện thoại có ứng dụng đo tần số/chỉnh dây đàn nếu được phép.", en: "Review Lesson 8 (period, frequency, f = 1/T), Lesson 9 (sound is a longitudinal wave), Lesson 6 (forced oscillations) and measurement errors (Physics 10, Lesson 3); read Lesson 10; one phone with a frequency or tuner app per group, if allowed." }
       ]
     },
@@ -281,7 +281,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 10. Thực hành: Đo tần số của sóng âm", en: "Lesson 10. Practical: measuring the frequency of a sound wave" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 11 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Week 11 (school teaching plan) · Physics lab" } }
       ],
       giang: [

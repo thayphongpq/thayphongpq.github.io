@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương IV. Dòng điện. Mạch điện – Bài 22. Cường độ dòng điện
+/* Bài giảng song ngữ – Vật lí 11 – Chương IV. Dòng điện. Mạch điện – Bài 22. Cường độ dòng điện
    NGUỒN ĐÃ ĐỐI CHIẾU (nguồn nào dùng cho phần nào)
    - Phân phối chương trình của trường "THPT AN THỚI VAT LY - PPCT KHOI 11 -26-27(NLS).docx" (Drive), dòng Bài 22: tuần 28, tiết 55–56;
      yêu cầu cần đạt (thí nghiệm hoặc tài liệu đa phương tiện → cường độ dòng điện đặc trưng cho tác dụng mạnh yếu, xác định bằng điện
@@ -19,7 +19,7 @@
      “I equals n A v q” (chung.md) → docCongThuc. Tài liệu không có kế hoạch bài dạy minh hoạ cho Lesson 22.
    - Trang tóm tắt bai/vl11-b22-cuong-do-dong-dien.json: tên tiếng Anh “Lesson 22. Electric current”, thuật ngữ (charge carrier, free
      electron, conventional current…), ví dụ 30 C trong 2 phút, gợi ý mô phỏng circuit-construction-kit-dc → slide 9, 10, 20.
-   - SGK Vật lí 11 KNTT tr.91–94: đối chiếu số trang và câu hỏi qua trang lời giải vietjack.com (khởi động, câu hỏi tr.91, câu hỏi
+   - SGK Vật lí 11 tr.91–94: đối chiếu số trang và câu hỏi qua trang lời giải vietjack.com (khởi động, câu hỏi tr.91, câu hỏi
      10 000 mAh tr.92, Em có thể tr.94: tia sét, mA.h, điện tâm đồ). Không đọc được trực tiếp SGK; nội dung Em có biết tr.94 chưa đối chiếu.
    - Hình: tự vẽ trong vl11-bai22/ (thi-nghiem.svg – vẽ lại Hình 22.1a, b; tiet-dien.svg; chieu-dong-dien.svg – theo ý Hình 22.3;
      doan-day.svg – theo ý Hình 22.4; do-thi-i-t.svg – câu 6 Worksheet 22).
@@ -57,7 +57,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập Worksheet 22; một sạc dự phòng có ghi dung lượng mAh; trò chơi trắc nghiệm trên Quizizz hoặc PowerPoint tương tác.", en: "The vocabulary list and Worksheet 22; a power bank with its mAh rating; a quiz on Quizizz or in interactive PowerPoint." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn kiến thức về dòng điện, ampe kế ở môn Khoa học tự nhiên 8; ôn điện trường (Bài 17–18); đọc trước SGK tr.91–94.", en: "Review electric current and ammeters from Natural Science 8 and electric fields (Lessons 17–18); read pages 91–94." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để dùng mô phỏng PhET và trả lời trắc nghiệm.", en: "One phone or computer per group (if possible) for the PhET simulation and the quiz." }
       ]
@@ -289,7 +289,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Dòng điện. Mạch điện", en: "Chapter IV. Electric current. Circuits" },
       tieu: { vi: "Bài 22. Cường độ dòng điện", en: "Lesson 22. Electric current" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 28, tiết 55–56 (theo phân phối chương trình)", en: "Time: 2 periods · Week 28, periods 55–56 (school teaching plan)" } }
       ],
       giang: [

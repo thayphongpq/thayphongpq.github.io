@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 16. Công việc quản trị cơ sở dữ liệu · 2 tiết (90 phút) · Chủ đề 5. Hướng nghiệp với tin học
-   Nguồn: SGK Tin học 11 KNTT, trang 77–80 và bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai16.html).
+   Nguồn: SGK Tin học 11, trang 77–80 và bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai16.html).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI và nghề DBA) là mở rộng.
    Danh sách trường ở slide 15 lấy từ trang tóm tắt (theo bài giảng của thầy), chỉ là ví dụ để tìm hiểu; tin tuyển dụng trong chương trình Python là tự soạn, không phải tin thật.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 16 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên các công việc của DBA. Lớp khá: Mức 3 – nhóm đọc một tin tuyển dụng tiếng Anh và trình bày yêu cầu bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 16 in English. New classes: Level 1 – only the word list and the names of the DBA's jobs. Stronger classes: Level 3 – groups read an English job advert and present its requirements in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 16; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 16; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "administrator", am: "/ədˈmɪnɪstreɪtə(r)/", nghia: "nhà quản trị", cau: "A database administrator keeps the database running." },
         { tu: "install", am: "/ɪnˈstɔːl/", nghia: "cài đặt", cau: "First the DBA installs MySQL on the server." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A job advert lists 8 requirements. You meet 5 of them. What percentage do you meet, and how many skills do you still need?", dap: "5 / 8 = 62.5%; 3 skills still needed." },
           { loai: "giaiThich", de: "Explain in English why the demand for DBAs keeps growing.", dap: "Because of digital transformation, almost every organisation now has a database, and databases are getting bigger and more complex, with higher security needs, so organisations need professional administrators." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 16; bài giảng của thầy."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 16; bài giảng của thầy."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 5. Hướng nghiệp với tin học", en: "Topic 5. Careers in informatics" },
       tieu: { vi: "Bài 16. Công việc quản trị cơ sở dữ liệu", en: "Lesson 16. Database administration" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

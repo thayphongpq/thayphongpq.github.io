@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 32. Lực hướng tâm và gia tốc hướng tâm
+/* Bài giảng song ngữ – Vật lí 10 – Bài 32. Lực hướng tâm và gia tốc hướng tâm
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 32. lực hướng tâm và gia tốc hướng tâm.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      đề bài lấy đúng chữ trong PowerPoint (phiếu học tập 1–4, ví dụ vệ tinh, Mặt Trăng, kim phút), mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 32;
      năng lực số 5.2.NC1b, 2.2.NC1a, 1.3.NC1b; mục tiêu tích hợp AI (AI phân tích rủi ro, điều khiển xe thông minh ở khúc cua);
@@ -14,7 +14,7 @@
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
    Kí hiệu: a_ht (gia tốc hướng tâm), F_ht (lực hướng tâm), F_msn (lực ma sát nghỉ), ω (tốc độ góc), T (chu kì; trong hình là lực căng).
    Thầy/cô nên kiểm tra lại:
-   - Tên chương: ghi "Chương VI. Chuyển động tròn" theo SGK KNTT (trang web đang ghi "Chuyển động tròn đều").
+   - Tên chương: ghi "Chương VI. Chuyển động tròn" theo SGK (trang web đang ghi "Chuyển động tròn đều").
    - Hình 32.4 của SGK (PHT 3, câu 2) được hiểu là con lắc nón (vật treo bằng dây quay tròn trong mặt phẳng ngang) – vẽ lại.
    - Ví dụ máy giặt (1 200 vòng/phút, lồng bán kính 0,25 m), số liệu ở hoạt động bảng tính và ở hoạt động AI là số liệu minh hoạ.
    - PowerPoint có ảnh "tai nạn khi xe đi tốc độ cao ở đoạn đường vòng" – không đưa ảnh vào trang, thay bằng thảo luận an toàn.
@@ -44,7 +44,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập 1–4; bảng phụ vẽ sơ đồ lực xe vào cua (đường ngang, đường nghiêng) và xe qua cầu vồng.", en: "Worksheets 1–4; a board with force diagrams of a car on a flat bend, a banked bend and a humpback bridge." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 10 textbook, notebook, calculator, ruler." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 10 textbook, notebook, calculator, ruler." },
         { vi: "Ôn Bài 31 (tốc độ góc, chu kì, v = ωr) và định luật II Newton; mỗi nhóm một điện thoại hoặc máy tính có bảng tính.", en: "Review Lesson 31 (angular speed, period, v = ωr) and Newton's second law; one phone or computer with a spreadsheet per group." }
       ]
     },
@@ -308,7 +308,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương VI. Chuyển động tròn", en: "Chapter 6. Circular motion" },
       tieu: { vi: "Bài 32. Lực hướng tâm và gia tốc hướng tâm", en: "Lesson 32. Centripetal force and centripetal acceleration" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 32 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 32 (teaching plan)" } }
       ],
       giang: [
@@ -551,7 +551,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Say the formula aloud: a equals v squared over r.", "Đọc to công thức: a bằng v bình phương chia r."]],
       tu: [["centripetal acceleration", "/ˌsentrɪˈpiːtl əkˌseləˈreɪʃn/", "gia tốc hướng tâm"], ["angular speed", "/ˈæŋɡjələ spiːd/", "tốc độ góc"], ["magnitude", "/ˈmæɡnɪtjuːd/", "độ lớn"], ["perpendicular", "/ˌpɜːpənˈdɪkjələ(r)/", "vuông góc"]],
-      meo: "Theo PowerPoint của thầy, “II. Gia tốc hướng tâm là gì?” và Phiếu học tập số 2 (khái niệm, phương, chiều, độ lớn). Công thức trong PowerPoint bị mất khi đọc → viết lại theo SGK KNTT: a_ht = v²/r = ω²r. Nhắc lại liên hệ v = ωr, ω = 2π/T của Bài 31."
+      meo: "Theo PowerPoint của thầy, “II. Gia tốc hướng tâm là gì?” và Phiếu học tập số 2 (khái niệm, phương, chiều, độ lớn). Công thức trong PowerPoint bị mất khi đọc → viết lại theo SGK: a_ht = v²/r = ω²r. Nhắc lại liên hệ v = ωr, ω = 2π/T của Bài 31."
     },
 
     /* ===== 8. Ví dụ vệ tinh ===== */
@@ -665,7 +665,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Write the formula and the units in your notebook.", "Ghi công thức và đơn vị vào vở."]],
       tu: [["Newton's second law", "/ˈnjuːtnz ˈsekənd lɔː/", "định luật II Newton"], ["mass", "/mæs/", "khối lượng"], ["linear speed", "/ˈlɪniə spiːd/", "tốc độ dài"]],
-      meo: "Theo PowerPoint của thầy, “Phiếu học tập 3, câu 1” và “III. Công thức độ lớn lực hướng tâm” (bảng giải thích F_ht, a_ht, m, r, v, ω). Công thức dựng lại theo SGK KNTT. Hết tiết 1 ở slide này; giao: đọc trước các ví dụ lực hướng tâm trong SGK."
+      meo: "Theo PowerPoint của thầy, “Phiếu học tập 3, câu 1” và “III. Công thức độ lớn lực hướng tâm” (bảng giải thích F_ht, a_ht, m, r, v, ω). Công thức dựng lại theo SGK. Hết tiết 1 ở slide này; giao: đọc trước các ví dụ lực hướng tâm trong SGK."
     },
 
     /* ===== 11. Con lắc nón ===== */
@@ -781,7 +781,7 @@ window.BAI_GIANG = {
       hoiGV: [["On an icy road, why is it hard to turn a car?", "Trên đường đóng băng, vì sao khó lái xe vào cua?", "Friction is too small to be the centripetal force (ma sát quá nhỏ)."]],
       lenh: [["Cover the right column and guess the force.", "Che cột bên phải và đoán lực."]],
       tu: [["static friction", "/ˈstætɪk ˈfrɪkʃn/", "lực ma sát nghỉ"], ["normal force", "/ˈnɔːml fɔːs/", "phản lực (vuông góc)"], ["humpback bridge", "/ˈhʌmpbæk brɪdʒ/", "cầu vồng lên"]],
-      meo: "Tổng hợp theo SGK KNTT và trang bài học vl10-b32 (quay vật bằng dây, xe vào cua, vệ tinh, cầu vồng lên, đường nghiêng). Phụ lục I yêu cầu “nhận diện được lực hướng tâm trong các ví dụ thực tế” – cho học sinh tự điền cột phải trước khi hiện đáp án."
+      meo: "Tổng hợp theo SGK và trang bài học vl10-b32 (quay vật bằng dây, xe vào cua, vệ tinh, cầu vồng lên, đường nghiêng). Phụ lục I yêu cầu “nhận diện được lực hướng tâm trong các ví dụ thực tế” – cho học sinh tự điền cột phải trước khi hiện đáp án."
     },
 
     /* ===== 14. Phiếu học tập 4: xe vào cua ===== */

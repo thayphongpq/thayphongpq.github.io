@@ -1,8 +1,8 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 5. Thực hành chia sẻ tài nguyên trên mạng · Chủ đề 2
    PPCT ghi 4 tiết (1LT+3TH); bài giảng giữ khung 2 tiết (90 phút) như các bài khác, thầy có thể dùng thêm 2 tiết cho Luyện tập (slide 16)
    và cho HS làm lại các nhiệm vụ trên máy thật.
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai05.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ (AI 12.D2.MR2; PPCT không ghi mã năng lực số).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai05.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ (AI 12.D2.MR2; PPCT không ghi mã năng lực số).
    Chưa đối chiếu với tệp PowerPoint Bài 5 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: tên mục trong Settings khác nhau giữa Windows 10 và 11 (đã ghi cả hai ở nơi trang tóm tắt có); việc tạm tắt tường lửa
    theo SGK chỉ nên làm khi thực hành và phải bật lại; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải theo nội dung bài.
@@ -27,7 +27,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, tên nút và hộp thoại tiếng Anh của Windows, một phần Worksheet 5. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ. Lớp khá: Mức 3 – HS hướng dẫn bạn chia sẻ thư mục bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, Windows button and dialog names in English, part of Worksheet 5. New classes: Level 1 – only the word list. Stronger classes: Level 3 – Ss guide a partner through sharing a folder in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 5; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 5; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "share", am: "/ʃeə/", nghia: "chia sẻ", cau: "Share the folder with Everyone." },
         { tu: "resource", am: "/rɪˈzɔːs/", nghia: "tài nguyên", cau: "Folders and printers are network resources." },
@@ -74,7 +74,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "An office has 5 computers. A printer costs 3 million dong. How much is saved by sharing one printer instead of buying one for each computer?", dap: "5 × 3 = 15 million; 15 − 3 = 12 million dong saved." },
           { loai: "giaiThich", de: "Explain in English why you should not give Read/Write to Everyone on an important folder.", dap: "Anyone on the network could change or delete the data, so give write permission only when it is really needed." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 5; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 5; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -150,7 +150,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Mạng máy tính và Internet", en: "Topic 2. Computer networks and the Internet" },
       tieu: { vi: "Bài 5. Thực hành chia sẻ tài nguyên trên mạng", en: "Lesson 5. Practice: sharing resources on a network" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (PPCT 4 tiết)", en: "Time: 2 periods (4 in the syllabus)" } }
       ],
       giang: [

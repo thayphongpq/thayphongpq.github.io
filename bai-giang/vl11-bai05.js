@@ -1,10 +1,10 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương I. Dao động – Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà
+/* Bài giảng song ngữ – Vật lí 11 – Chương I. Dao động – Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 5. Động năng..._.pptx" (Drive 1wbpARK2v4UG3eYzABOyG5SyYWRpK3f-m, 2,7 MB, đọc được chữ; công thức và hình bị mất
+   - PowerPoint của thầy: "VL11 Bài 5. Động năng..._.pptx" (Drive 1wbpARK2v4UG3eYzABOyG5SyYWRpK3f-m, 2,7 MB, đọc được chữ; công thức và hình bị mất
      khi đọc → dựng lại theo SGK). Thứ tự PPT: Đặt vấn đề (câu hỏi mở đầu SGK tr.19) → I. Động năng (HS đọc SGK, Hình 5.1) → II. Thế năng (Hình 5.2)
      → III. Cơ năng (câu hỏi Hình 5.3, 5.4 có lời giải) → IV. Cơ năng con lắc lò xo, con lắc đơn (chu kì, đo bằng đồng hồ) → Vận dụng 1, 2 (SGK tr.23),
      Vận dụng 3 (k = 40 N/m, biểu thức thế năng) → 6 câu trắc nghiệm → Hướng dẫn về nhà.
-   - SGK Vật lí 11 KNTT tr.19–23 (chữ OCR từ Drive 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN; công thức (5.1)–(5.8) tự kiểm lại).
+   - SGK Vật lí 11 tr.19–23 (chữ OCR từ Drive 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN; công thức (5.1)–(5.8) tự kiểm lại).
    - Phụ lục III Vật lí 11: Bài 5 – 2 tiết, tuần 5, 6, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính; năng lực số
      1.2.NC1a (đánh giá độ tin cậy dữ liệu năng lượng từ thí nghiệm ảo so với lí thuyết bảo toàn cơ năng), 3.2.NC1a (tích hợp dữ liệu Wđ, Wt vào biểu đồ số),
      3.1.NC1a (tạo slide/infographic mô tả tiến trình biến đổi năng lượng); mục tiêu AI: vận dụng mô hình dự báo AI phân tích sự bảo toàn và chuyển hoá
@@ -45,7 +45,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập: bảng tính Wt, Wđ theo li độ; tệp bảng tính mẫu (cột x, Wt, Wđ, W; biểu đồ đường).", en: "Worksheet: table of Wt and Wd against displacement; a sample spreadsheet (columns x, Wt, Wd, W; line chart)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô li.", en: "Physics 11 textbook, notebook, calculator, graph paper." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, giấy kẻ ô li.", en: "Physics 11 textbook, notebook, calculator, graph paper." },
         { vi: "Ôn động năng, thế năng, cơ năng (Vật lí 10, Bài 25–26) và phương trình x, v của dao động điều hoà (Bài 1–3); đọc trước SGK tr.19–23.", en: "Review kinetic energy, potential energy and mechanical energy (Physics 10, Lessons 25–26) and the equations for x and v in SHM (Lessons 1–3); read pages 19–23." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) nếu có.", en: "One phone or computer per group with a spreadsheet app if possible." }
       ]
@@ -273,7 +273,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà", en: "Lesson 5. Kinetic energy. Potential energy. Energy transfer in simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 5–6 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 5–6 (school teaching plan)" } }
       ],
       giang: [
@@ -283,7 +283,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 19, please.", "Các em mở sách trang 19."], ["Sit in your groups of four.", "Các em ngồi theo nhóm bốn bạn."]],
       tu: [["kinetic energy", "/kɪˈnetɪk ˈenədʒi/", "động năng"], ["potential energy", "/pəˈtenʃl ˈenədʒi/", "thế năng"], ["simple harmonic motion", "/ˈsɪmpl hɑːˈmɒnɪk ˈməʊʃn/", "dao động điều hoà"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 5, 6, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Động năng, II. Thế năng, III. Cơ năng (slide 1–10). Tiết 2: thí nghiệm ảo, IV. Cơ năng con lắc lò xo, con lắc đơn, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–23). Theo PowerPoint “VL11 KNTT Bài 5. Động năng..._.pptx” của thầy (tiêu đề ghi 2 tiết)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 5, 6, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Động năng, II. Thế năng, III. Cơ năng (slide 1–10). Tiết 2: thí nghiệm ảo, IV. Cơ năng con lắc lò xo, con lắc đơn, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 11–23). Theo PowerPoint “VL11 Bài 5. Động năng..._.pptx” của thầy (tiêu đề ghi 2 tiết)."
     },
 
     /* ===== 2. Mục tiêu ===== */

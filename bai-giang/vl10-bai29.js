@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 29. Định luật bảo toàn động lượng
+/* Bài giảng song ngữ – Vật lí 10 – Bài 29. Định luật bảo toàn động lượng
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 29 Bảo toàn động lượng - kn.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT.
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10.
      Tiến trình bám PowerPoint: Vòng quay may mắn (6 câu ôn Bài 28) → đặt vấn đề “người bước từ thuyền lên bờ” →
      I.1 Hệ kín (Phiếu học tập số 1) → I.2 Định luật bảo toàn động lượng (Phiếu học tập số 2) →
      II. Các loại va chạm (Phiếu học tập số 3, 4+5: h.1 va chạm đàn hồi, h.2 va chạm mềm) → Luyện tập (giải thích thuyền lùi).
@@ -43,7 +43,7 @@ window.BAI_GIANG = {
         { vi: "Dụng cụ minh hoạ nhanh: vài quả bóng bay; hai xe đồ chơi nối bằng lò xo nén và sợi chỉ (nếu có), thước, đồng hồ bấm giây.", en: "Quick demos: some balloons; two toy carts with a compressed spring tied by a thread (if available), a ruler, a stopwatch." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Ôn Bài 28 (p⃗ = m v⃗, F⃗Δt = Δp⃗) và định luật III Newton; mỗi nhóm một điện thoại/máy tính bảng có mạng để mở mô phỏng và bảng tính chung.", en: "Review Lesson 28 (p⃗ = m v⃗, F⃗Δt = Δp⃗) and Newton's third law; one phone or tablet with Internet per group for the simulation and the shared spreadsheet." }
       ]
     },
@@ -294,7 +294,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương V. Động lượng", en: "Chapter 5. Momentum" },
       tieu: { vi: "Bài 29. Định luật bảo toàn động lượng", en: "Lesson 29. Law of conservation of momentum" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 29 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 29 (teaching plan)" } }
       ],
       giang: [

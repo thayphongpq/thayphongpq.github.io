@@ -197,7 +197,7 @@ def tao(f):
     for i, x in enumerate(['Trường: ........................................', 'Họ và tên giáo viên: ........................................', 'Tổ: ........................................', 'Ngày soạn: ..... /..... /..........']):
         t.cell(i // 2, i % 2).text = x
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'KẾ HOẠCH BÀI DẠY SONG NGỮ · BILINGUAL LESSON PLAN (CLIL)', dam=True, co=15)
-    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, (MON + ' %s (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học ' + ('các môn khoa học' if TIN else 'Vật lí') + ' bằng tiếng Anh của Bộ GD&ĐT') % lop, nghieng=True, co=11)
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, (MON + ' %s (chương trình GDPT 2018) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học ' + ('các môn khoa học' if TIN else 'Vật lí') + ' bằng tiếng Anh của Bộ GD&ĐT') % lop, nghieng=True, co=11)
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, B['tieuDe']['en'].upper(), XANH, dam=True); p.add_run('\n'); chu(p, B['tieuDe']['vi'].upper(), dam=True)
     if K.get('thoiLuong'):
         p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; chu(p, 'Duration – Thời lượng: ' + K['thoiLuong'])

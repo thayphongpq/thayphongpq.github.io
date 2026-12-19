@@ -1000,7 +1000,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook (Connecting knowledge with life), notebook."
         },
         {
@@ -1014,7 +1014,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ và một phần Worksheet 1 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “Data is …, information is …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk and part of Worksheet 1 in English. Beginner classes: Level 1 – only the word list and the frame “Data is …, information is …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "data",
@@ -1223,7 +1223,7 @@ window.BAI_GIANG = {
             "dap": "Example: The sound of a school drum means “break time” to students, but “the end of the lesson” to teachers."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 1 (Thông tin và xử lí thông tin)."
+        "nguon": "SGK Tin học 10, Bài 1 (Thông tin và xử lí thông tin)."
       },
       "danhGia": {
         "vatLi": [

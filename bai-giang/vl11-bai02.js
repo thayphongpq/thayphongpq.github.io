@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương I. Dao động – Bài 2. Mô tả dao động điều hoà
+/* Bài giảng song ngữ – Vật lí 11 – Chương I. Dao động – Bài 2. Mô tả dao động điều hoà
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 2. Mô tả dao động điều hòa.pptx" (Drive 11SqTsSBbaEFY_jeimuWq2xbwbHoBEL17, 5 MB, đọc được chữ):
+   - PowerPoint của thầy: "VL11 Bài 2. Mô tả dao động điều hòa.pptx" (Drive 11SqTsSBbaEFY_jeimuWq2xbwbHoBEL17, 5 MB, đọc được chữ):
      kiểm tra bài cũ trò chơi “Mảnh ghép” 9 câu + hình bí mật (động cơ đốt trong / động cơ điện); làm việc nhóm ghép mảnh vào bảng các đại lượng
      đặc trưng (li độ, biên độ, tần số góc, chu kì, tần số, pha ban đầu, pha tại t); Phiếu học tập 1 (vị trí 1–5 trên đồ thị, phần chu kì);
      4 bước xác định pha ban đầu; Phiếu học tập 2 (pha ban đầu từ đồ thị); Phiếu học tập 3 (chứng minh độ lệch pha không đổi; sớm/trễ/cùng/ngược pha;
@@ -13,7 +13,7 @@
      của mô phỏng số so với thực tế), NLb (trung thực, liêm chính khi dùng kết quả phân tích độ lệch pha từ AI trong báo cáo).
    - Tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (Bộ GD&ĐT) – Tập 2, Lớp 11, Lesson 2 – Describing simple harmonic motion: bảng từ vựng 6 từ
      (period, frequency, angular frequency, phase difference, in phase, antiphase), Summary, Worksheet 2 (ví dụ mẫu + 4 câu).
-   - SGK Vật lí 11 KNTT, Bài 2 (bản chữ OCR): câu hỏi mở đầu; I. các đại lượng đặc trưng (Hình 2.1); tần số góc (2.2); II. pha ban đầu (Hình 2.2, 2.3),
+   - SGK Vật lí 11, Bài 2 (bản chữ OCR): câu hỏi mở đầu; I. các đại lượng đặc trưng (Hình 2.1); tần số góc (2.2); II. pha ban đầu (Hình 2.2, 2.3),
      độ lệch pha (Hình 2.4, 2.5); III. Ví dụ 1 (Hình 2.6), Ví dụ 2 (Hình 2.7); Luyện tập 1, 2; câu hỏi 1, 2; Em đã học.
    - Trang tóm tắt bai/vl11-b02-mo-ta-dao-dong.json (tên tiếng Anh, thuật ngữ); hình dùng lại ../bai/hinh/vl11-b02-do-thi-li-do.svg;
      hình mới tự vẽ trong vl11-bai02/ (hinh-2-1, vi-tri-1-5, hai-dao-dong, xac-dinh-pha, cung-nguoc-pha, hai-con-lac, vi-du-1, vi-du-2, dien-tam-do).
@@ -56,7 +56,7 @@ window.BAI_GIANG = {
         { vi: "Bảng dữ liệu cảm biến và hai “mô hình AI” in sẵn (slide 21); Padlet hoặc Google Docs dùng chung của lớp.", en: "A printed sensor data table and two “AI models” (slide 21); a shared class Padlet or Google Doc." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay (để chế độ radian), thước kẻ.", en: "Physics 11 textbook, notebook, calculator (in radian mode), ruler." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay (để chế độ radian), thước kẻ.", en: "Physics 11 textbook, notebook, calculator (in radian mode), ruler." },
         { vi: "Ôn Bài 1 (dao động điều hoà, phương trình x = A cos(ωt + φ)); đọc trước SGK Bài 2.", en: "Review Lesson 1 (simple harmonic motion, x = A cos(ωt + φ)); read Lesson 2 in the textbook." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để mở mô phỏng và đăng kết quả lên Padlet/Google Docs.", en: "One phone or computer per group (if possible) to open the simulations and post results on Padlet or Google Docs." }
       ]
@@ -290,7 +290,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 2. Mô tả dao động điều hoà", en: "Lesson 2. Describing simple harmonic motion" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 2 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 2 (school teaching plan)" } }
       ],
       giang: [
@@ -299,7 +299,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 2, please.", "Các em mở sách Bài 2."], ["Sit in your groups.", "Các em ngồi theo nhóm."]],
       tu: [["simple harmonic motion", "/ˈsɪmpl hɑːˈmɒnɪk ˈməʊʃn/", "dao động điều hoà"], ["describe", "/dɪˈskraɪb/", "mô tả"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 2, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1: slide 1–12 (từ vựng, Mảnh ghép, I. Các đại lượng đặc trưng, tần số góc, Phiếu học tập 1). Tiết 2: slide 13–29 (II. Pha ban đầu, độ lệch pha, thí nghiệm ảo – phần thêm, ví dụ, năng lực số/AI, luyện tập, vận dụng, củng cố). Bài soạn theo PowerPoint “VL11 KNTT Bài 2. Mô tả dao động điều hòa.pptx” của thầy, giữ trình tự: kiểm tra bài cũ Mảnh ghép → làm việc nhóm ghép bảng → Phiếu học tập 1–4 → ô chữ → điện tâm đồ."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 2, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1: slide 1–12 (từ vựng, Mảnh ghép, I. Các đại lượng đặc trưng, tần số góc, Phiếu học tập 1). Tiết 2: slide 13–29 (II. Pha ban đầu, độ lệch pha, thí nghiệm ảo – phần thêm, ví dụ, năng lực số/AI, luyện tập, vận dụng, củng cố). Bài soạn theo PowerPoint “VL11 Bài 2. Mô tả dao động điều hòa.pptx” của thầy, giữ trình tự: kiểm tra bài cũ Mảnh ghép → làm việc nhóm ghép bảng → Phiếu học tập 1–4 → ô chữ → điện tâm đồ."
     },
 
     /* ===== 2. Mục tiêu ===== */

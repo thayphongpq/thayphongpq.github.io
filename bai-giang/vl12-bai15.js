@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương III. Từ trường – Bài 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ
+/* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 20; yêu cầu cần đạt,
      năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
@@ -27,7 +27,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (0,13), tiếng Anh dùng dấu chấm (0.13).
-   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 15 tr.61–64 qua lời giải SGK (loigiaihay.com, vietjack.com): Hoạt động Hình 15.2 và Câu hỏi
+   Rà soát 13/12/2026: đối chiếu SGK Bài 15 tr.61–64 qua lời giải SGK (loigiaihay.com, vietjack.com): Hoạt động Hình 15.2 và Câu hỏi
    Hình 15.4 ở tr.62, Câu hỏi 1–2 tr.63 (0,13 N; 0,16 A; 4·10⁻⁴ N – khớp), thực hành tr.63–64; tính lại mọi đáp số (đều đúng). Đổi kí hiệu góc θ → α
    ở slide 2, 3, 19 cho thống nhất với SGK (Phụ lục viết θ). Bảng số liệu PPTVL cho đúng kết quả lời giải SGK (B̄ = 0,0115 T, ΔB = 0,001 T khi làm tròn
    cột B) → ghi thêm trên slide 17. Hình: các hình người trước đã sửa đã xem lại (chiều lực đúng quy tắc bàn tay trái ở cả 4 hình); sửa thêm
@@ -51,7 +51,7 @@ window.BAI_GIANG = {
         { vi: "Nam châm chữ U, một đoạn dây đồng, pin để biểu diễn nhanh lực từ; phiếu học tập (4 câu hỏi nhóm, bảng số liệu); thẻ màu A–D và thẻ Đúng/Sai.", en: "A U-shaped magnet, a copper wire and a battery for a quick demo; worksheets (4 group questions, the data table); A–D colour cards and True/False cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô.", en: "Physics 12 textbook, notebook, calculator, squared paper." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay, giấy kẻ ô.", en: "Physics 12 textbook, notebook, calculator, squared paper." },
         { vi: "Ôn Bài 14 (từ trường, đường sức từ, quy tắc nắm tay phải); ôn điều kiện cân bằng lực (Vật lí 10).", en: "Review Lesson 14 (magnetic fields, field lines, the right-hand grip rule) and force equilibrium (Physics 10)." },
         { vi: "Mỗi nhóm một điện thoại/máy tính có bảng tính (Excel/Google Trang tính).", en: "One phone or computer with a spreadsheet app per group." }
       ]
@@ -117,7 +117,7 @@ window.BAI_GIANG = {
           ], dap: "a True (left-hand rule). b True: B = F/(IL) = 0.020/(1.5 × 0.10) ≈ 0.13 T. c True: the force becomes upwards. d False: B depends only on the magnets; doubling I doubles the force, not B." },
           { loai: "giaiThich", de: "In the current balance above, the field between the magnets points into the page and the magnetic force on the bottom side is downwards. Use Fleming's left-hand rule to find the direction of the current in the bottom side, and say what happens to the force if the field is reversed.", dap: "Hold the left hand so that the field lines go into the palm (field into the page) and the thumb points down along the force: the fingers then point from right to left, so the current in the bottom side flows from right to left. If the field (or the current) is reversed, the force becomes upwards." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet 15 (Lesson 12.15), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã tính lại ví dụ mẫu và câu 1–4 (đúng: 0,13 N; 0,20 N; 0,15 N – 0,30 N – 0; B ≈ 0,13 T; 0,60 A); câu 3 (khung dây treo trên cân, tài liệu dẫn “hình thí nghiệm trong SGK”) ghi số liệu ngay trong đề và tách thành câu đúng/sai và câu giải thích có cho sẵn chiều từ trường; góc θ của tài liệu đổi thành α cho thống nhất với SGK KNTT; thêm câu nối cột, điền khuyết và trắc nghiệm."
+        nguon: "Phiếu chuyển thể từ Worksheet 15 (Lesson 12.15), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); đã tính lại ví dụ mẫu và câu 1–4 (đúng: 0,13 N; 0,20 N; 0,15 N – 0,30 N – 0; B ≈ 0,13 T; 0,60 A); câu 3 (khung dây treo trên cân, tài liệu dẫn “hình thí nghiệm trong SGK”) ghi số liệu ngay trong đề và tách thành câu đúng/sai và câu giải thích có cho sẵn chiều từ trường; góc θ của tài liệu đổi thành α cho thống nhất với SGK; thêm câu nối cột, điền khuyết và trắc nghiệm."
       },
       docCongThuc: [
         ["F = BIL sin α", "F equals B I L sine alpha", "The magnetic force equals the flux density times the current times the length of wire times the sine of the angle between the wire and the field."],
@@ -315,7 +315,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic fields" },
       tieu: { vi: "Bài 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ", en: "Lesson 15. Magnetic force on a current-carrying wire. Magnetic flux density" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 20 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 20 (school teaching plan)" } }
       ],
       giang: [
@@ -325,7 +325,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Please sit in your groups.", "Các em ngồi theo nhóm."], ["Prepare your colour cards for the warm-up game.", "Chuẩn bị thẻ màu cho trò chơi khởi động."]],
       tu: [["magnetic flux density", "/mæɡˈnetɪk flʌks ˈdensəti/", "cảm ứng từ"], ["current-carrying wire", "/ˈkʌrənt ˌkæriɪŋ ˈwaɪə(r)/", "dây dẫn mang dòng điện"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 20, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Thí nghiệm về lực từ, quy tắc bàn tay trái, II. Độ lớn cảm ứng từ – thí nghiệm (slide 4–12; slide 13 thí nghiệm – phần thêm). Tiết 2: F = BILsinα, đơn vị, ví dụ, III. Thực hành đo cảm ứng từ, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 14–26). SGK KNTT Bài 15 tr.61–64 (đã đối chiếu qua lời giải SGK). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, bài tập) và PPTVL 12 (trò chơi khởi động, phiếu học tập, bảng số liệu, 7 câu luyện tập)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 20, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Thí nghiệm về lực từ, quy tắc bàn tay trái, II. Độ lớn cảm ứng từ – thí nghiệm (slide 4–12; slide 13 thí nghiệm – phần thêm). Tiết 2: F = BILsinα, đơn vị, ví dụ, III. Thực hành đo cảm ứng từ, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 14–26). SGK Bài 15 tr.61–64 (đã đối chiếu qua lời giải SGK). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, bài tập) và PPTVL 12 (trò chơi khởi động, phiếu học tập, bảng số liệu, 7 câu luyện tập)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -351,7 +351,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is the unit of magnetic flux density?", "Đơn vị của cảm ứng từ là gì?", "The tesla, T (tesla)."]],
       lenh: [["Read after me, please.", "Các em đọc theo thầy/cô."]],
       tu: [["tesla", "/ˈteslə/", "tesla (đơn vị cảm ứng từ)"], ["current balance", "/ˈkʌrənt ˈbæləns/", "cân dòng điện"], ["derived unit", "/dɪˈraɪvd ˈjuːnɪt/", "đơn vị dẫn xuất"]],
-      meo: "Mục tiêu lấy đúng ý “Yêu cầu cần đạt” của Phụ lục I, chỉ rút gọn câu chữ. Phụ lục viết F = BILsinθ; SGK KNTT (theo lời giải SGK tr.62–64) và hai bộ PowerPoint viết α – bài giảng thống nhất dùng α (góc giữa đoạn dây dẫn và vectơ cảm ứng từ)."
+      meo: "Mục tiêu lấy đúng ý “Yêu cầu cần đạt” của Phụ lục I, chỉ rút gọn câu chữ. Phụ lục viết F = BILsinθ; SGK (theo lời giải SGK tr.62–64) và hai bộ PowerPoint viết α – bài giảng thống nhất dùng α (góc giữa đoạn dây dẫn và vectơ cảm ứng từ)."
     },
 
     /* ===== 3. Năng lực số & AI ===== */
@@ -420,7 +420,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["perpendicular", "/ˌpɜːpənˈdɪkjələ(r)/", "vuông góc"], ["magnetic flux density", "/mæɡˈnetɪk flʌks ˈdensəti/", "cảm ứng từ"], ["Fleming's left-hand rule", "/ˈflemɪŋz ˌleft hænd ˈruːl/", "quy tắc bàn tay trái"], ["electromagnet", "/ɪˈlektrəʊmæɡnət/", "nam châm điện"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (perpendicular, flux density, electromagnet); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 24: magnetic force, magnetic flux density, Fleming's left-hand rule, current-carrying conductor); slide 24 là phần thêm – nếu bỏ qua thì dùng câu hỏi từ khoá trong phiếu ra lớp (mục IV. Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.15 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: bảng từ ghi “Fleming's left-hand rule”, bài giảng ghi gọn “left-hand rule” – cùng là quy tắc bàn tay trái; tài liệu tiếng Anh viết góc là θ (F = BIL sin θ), bài giảng dùng α như SGK KNTT."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (perpendicular, flux density, electromagnet); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 24: magnetic force, magnetic flux density, Fleming's left-hand rule, current-carrying conductor); slide 24 là phần thêm – nếu bỏ qua thì dùng câu hỏi từ khoá trong phiếu ra lớp (mục IV. Đánh giá của KHBD). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 12.15 (Tập 3 – Lớp 12) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: bảng từ ghi “Fleming's left-hand rule”, bài giảng ghi gọn “left-hand rule” – cùng là quy tắc bàn tay trái; tài liệu tiếng Anh viết góc là θ (F = BIL sin θ), bài giảng dùng α như SGK."
     },
 
     /* ===== 4. Khởi động: hộp quà ôn Bài 14 ===== */

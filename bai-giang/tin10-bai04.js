@@ -840,7 +840,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi, máy tính bỏ túi.",
+          "vi": "SGK Tin học 10, vở ghi, máy tính bỏ túi.",
           "en": "Informatics 10 textbook, notebook, calculator."
         }
       ]
@@ -850,7 +850,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, ô Python và Worksheet 4 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “… in binary is …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, the Python cells and Worksheet 4 in English. Beginner classes: Level 1 – only the word list and the frame “… in binary is …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "binary system",
@@ -1053,7 +1053,7 @@ window.BAI_GIANG = {
             "dap": "Example: First, it encodes 5 and 3 in binary as 101 and 011. Then it adds them to get 1000 and decodes the result as 8."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 4 (Hệ nhị phân và dữ liệu số nguyên)."
+        "nguon": "SGK Tin học 10, Bài 4 (Hệ nhị phân và dữ liệu số nguyên)."
       },
       "danhGia": {
         "vatLi": [

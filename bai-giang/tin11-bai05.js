@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 5. Kết nối máy tính với các thiết bị số · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT tr.27–31 (qua trang tóm tắt tin-hoc/tin11-bai05.html, các bước đã cập nhật theo Windows 11).
+   Nguồn: SGK Tin học 11 tr.27–31 (qua trang tóm tắt tin-hoc/tin11-bai05.html, các bước đã cập nhật theo Windows 11).
    Chưa đối chiếu với tệp PowerPoint Bài 5 (không tìm thấy trên Drive). Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT, chỉ mô tả việc làm;
    slide 16 (hỏi trợ lí AI cách kết nối rồi đối chiếu tài liệu hãng) là mở rộng ngoài SGK.
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 5 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên tiếng Anh trên giao diện Windows (Settings, Bluetooth & devices, Add device). Lớp khá: Mức 3 – nhóm đọc và giải thích bằng tiếng Anh thông số một màn hình hoặc máy in thật. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 5 in English. New classes: Level 1 – only the word list and the English names on the Windows screens (Settings, Bluetooth & devices, Add device). Stronger classes: Level 3 – groups read and explain the specifications of a real monitor or printer in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 5 (SGK có sẵn các từ tiếng Anh dpi, pointing device, plug & play, pairing, Mass Storage) và giao diện Windows 11; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 5 (SGK có sẵn các từ tiếng Anh dpi, pointing device, plug & play, pairing, Mass Storage) và giao diện Windows 11; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "peripheral device", am: "/pəˈrɪfərəl dɪˈvaɪs/", nghia: "thiết bị ngoại vi", cau: "Printers and scanners are peripheral devices." },
         { tu: "resolution", am: "/ˌrezəˈluːʃn/", nghia: "độ phân giải", cau: "A Full HD screen has a resolution of 1920 by 1080 pixels." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "How many pixels does a 1920 × 1080 screen have? How many colours can 24-bit colour show?", dap: "2 073 600 pixels; 2^24 = 16 777 216 colours (about 16.7 million)." },
           { loai: "giaiThich", de: "Explain in English how to get photos from a camera to a computer with a USB cable.", dap: "Plug in the cable, choose USB Mode Mass Storage, open File Explorer, open the camera drive and the DCIM folder, then copy the photos." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 5, tr.27–31."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 5, tr.27–31."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 5. Kết nối máy tính với các thiết bị số", en: "Lesson 5. Connecting a computer to digital devices" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

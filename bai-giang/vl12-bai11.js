@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương II. Khí lí tưởng – Bài 11. Phương trình trạng thái của khí lí tưởng
+/* Bài giảng song ngữ – Vật lí 12 – Chương II. Khí lí tưởng – Bài 11. Phương trình trạng thái của khí lí tưởng
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 14; yêu cầu cần đạt,
      năng lực số 3.2.NC1a, 5.2.NC1b, 2.2.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - PowerPoint bộ KGV: "Bài 11. phuong_TT Khi li_tuong.pptx" (khởi động: Boyle, Charles chỉ liên hệ hai thông số; Hoạt động SGK tr.44 với
      Hình 11.1; Câu hỏi tr.45; Hoạt động tr.45 – đồ thị p–V, quá trình đẳng tích; Bài tập ví dụ tr.45 (cái bơm); phiếu học tập lập phương trình
      Clapeyron từ điều kiện tiêu chuẩn; 5 câu trắc nghiệm; Vận dụng: bóng thám không, túi khí ô tô; hướng dẫn về nhà).
-   - PowerPoint bộ PPTVL 12: "BÀI 11- PHƯƠNG TRÌNH TRẠNG THÁI KHÍ LÍ TƯỞNG_VL12 KNTT.pptx" (fileId 1JlufZ9q6PO25jgGpPa5jofmL3AR01QCS):
+   - PowerPoint bộ PPTVL 12: "BÀI 11- PHƯƠNG TRÌNH TRẠNG THÁI KHÍ LÍ TƯỞNG_VL12.pptx" (fileId 1JlufZ9q6PO25jgGpPa5jofmL3AR01QCS):
      cách chuyển trạng thái khác (đẳng áp rồi đẳng nhiệt), giải thích khí thực – khí lí tưởng, R = 0,082 L·atm/(mol·K), các ứng dụng
      (khí cầu, bình khí, đồ lặn, điều hoà, máy nén khí, dự báo thời tiết), 10 câu trắc nghiệm, 6 câu trả lời ngắn.
    - Trang bài học bai/vl12-khi-li-tuong.json (tên tiếng Anh, thuật ngữ). Chưa có hình SVG của bài → vẽ mới trong vl12-bai11/
@@ -17,11 +17,11 @@
    - PPTVL 12: câu trắc nghiệm 5, 6 (đồ thị) và 6 câu trả lời ngắn mất hết số liệu khi đọc → không dùng. Câu 10 bị lỗi chữ → viết lại phương án.
      Tiêu đề lạc "BÀI 01", "MÔ HÌNH ĐỘNG HỌC PHÂN TỬ CHẤT KHÍ", "LƯỢNG CHẤT, MOL (MỞ RỘNG)" là lỗi bố cục trong tệp gốc, đã bỏ.
    - Túi khí ô tô (liên môn Hoá học) để thành slide phần thêm (them: true); câu b) tính thể tích N₂ theo thể tích mol 24,0 L/mol ≈ 55,4 L.
-   - Phương trình Clapeyron SGK KNTT viết pV = nRT; tên "Clapeyron – Mendeleev" (khung 3439) chỉ nhắc ở hoạt động AI.
+   - Phương trình Clapeyron SGK viết pV = nRT; tên "Clapeyron – Mendeleev" (khung 3439) chỉ nhắc ở hoạt động AI.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (8,31), tiếng Anh dùng dấu chấm (8.31).
-   Rà soát 13/12/2026: đối chiếu trang SGK KNTT (vietjack.com, loigiaihay.com): Khởi động, Hoạt động, Câu hỏi 1–2, Hoạt động 1–2 đều ở tr.45
+   Rà soát 13/12/2026: đối chiếu trang SGK (vietjack.com, loigiaihay.com): Khởi động, Hoạt động, Câu hỏi 1–2, Hoạt động 1–2 đều ở tr.45
    (KGV ghi tr.44 – lệch trang) → sửa slide 1 (trang 44 → 45), slide 7 (tr.44 → tr.45); Bài tập ví dụ bỏ số trang (chưa xác minh, có thể tr.46);
    Vận dụng (bóng thám không, túi khí) ở tr.47 – lời giải SGK ghi bán kính 10 m, đáp số ≈ 7,6 m, túi khí 100 g NaN₃, 48 L, 30 °C → khớp bài giảng.
    Tính lại mọi phép tính (5,2·10⁵ Pa; R = 8,312; n = 0,999 mol; 1,29·10⁵ Pa; 0,75 kg; r₁ = 7,61 m; 64,6 g – 2,31 mol – 55,4 L – 1,21·10⁵ Pa) – đúng.
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu “máy giải bài tập khí” (slide 16); một câu trả lời AI mẫu có lỗi đổi đơn vị (slide 17); thẻ đáp án A, B, C, D.", en: "A sample “gas problem solver” spreadsheet (slide 16); a sample AI answer with a unit mistake (slide 17); answer cards A, B, C, D." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay (có căn bậc ba).", en: "Physics 12 textbook, notebook, calculator (with cube root)." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay (có căn bậc ba).", en: "Physics 12 textbook, notebook, calculator (with cube root)." },
         { vi: "Ôn Bài 9, Bài 10 (định luật Boyle, Charles, đổi °C sang K); mỗi nhóm 4 bạn một điện thoại hoặc máy tính có bảng tính và tài khoản nhóm lớp để chia sẻ sản phẩm.", en: "Review Lessons 9 and 10 (Boyle's and Charles's laws, °C to K); one phone or computer with a spreadsheet per group of four, and access to the class group to share work." }
       ]
     },
@@ -309,7 +309,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 11. Phương trình trạng thái của khí lí tưởng", en: "Lesson 11. The equation of state of an ideal gas" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 14 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 14 (school teaching plan)" } }
       ],
       giang: [

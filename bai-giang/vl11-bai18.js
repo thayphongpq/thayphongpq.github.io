@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương III. Điện trường – Bài 18. Điện trường đều
+/* Bài giảng song ngữ – Vật lí 11 – Chương III. Điện trường – Bài 18. Điện trường đều
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 18. Điện trường đều.pptx" (Drive, 22 MB, đọc được chữ; công thức và hình bị mất khi đọc):
+   - PowerPoint của thầy: "VL11 Bài 18. Điện trường đều.pptx" (Drive, 22 MB, đọc được chữ; công thức và hình bị mất khi đọc):
      trò chơi khởi động 7 câu ôn Bài 17 (đường sức, E của điện tích điểm, E tổng hợp bằng 0, ba điện tích cân bằng…); câu hỏi mở đầu;
      dàn ý I–III; Phiếu học tập số 1 (khái niệm, cách tạo, công thức E); kết luận I, II (E = U/d, vectơ E vuông góc hai bản, hướng từ
      bản dương sang bản âm); bài tập ví dụ tr.71 (hạt bụi); câu hỏi điện tích dương/âm di chuyển thế nào; III – Phiếu học tập số 2
      (so sánh với ném ngang), thảo luận nhóm, kết luận quỹ đạo parabol; Ứng dụng: lái tia điện tử (Hình 18.6), công nghệ ion âm
      (Hình 18.7, cách tạo ion âm, giải thích); 2 câu trắc nghiệm (150 V/m – 50 m; ba điểm M, N, P); bài toán chùm ion âm; về nhà.
-   - SGK Vật lí 11 KNTT tr.70–75 (chữ OCR của tệp PDF trên Drive): câu hỏi mở đầu; I. Khái niệm; II. Hai bản phẳng (Hình 18.1 thí
+   - SGK Vật lí 11 tr.70–75 (chữ OCR của tệp PDF trên Drive): câu hỏi mở đầu; I. Khái niệm; II. Hai bản phẳng (Hình 18.1 thí
      nghiệm dây treo q < 0 lệch góc không đổi; đường sức song song, cách đều, vuông góc bản; E = U/d (18.1)); Bài tập ví dụ (d = 20 cm,
      U = 1000 V, hạt bụi PM2.5 q = 16·10⁻¹⁹ C → E = 5000 V/m, F = 8·10⁻¹⁵ N); câu hỏi ống tia X (2 cm, 120 kV, Hình 18.2);
      III. Câu hỏi 1, 2 (Hình 18.3, 18.4); Bài tập ví dụ (d = 24 cm, U = 48 V, electron 200 m/s, Hình 18.5 → y = 4,395·10⁸x²);
@@ -57,7 +57,7 @@ window.BAI_GIANG = {
         { vi: "Nếu có: hai tấm kim loại phẳng, nguồn điện một chiều, quả cầu nhẹ tích điện treo bằng dây (biểu diễn Hình 18.1); ảnh hoặc mô hình ống phóng tia điện tử.", en: "If available: two flat metal plates, a DC supply, a light charged ball on a thread (to show Figure 18.1); a picture or model of a cathode-ray tube." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
         { vi: "Ôn Bài 17 (cường độ điện trường, đường sức) và chuyển động ném ngang (Vật lí 10); đọc trước SGK tr.70–75.", en: "Review Lesson 17 (electric field strength, field lines) and horizontal projectile motion (Physics 10); read pages 70–75." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để tìm kiếm ứng dụng, dùng máy tính cầm tay trực tuyến hoặc chatbot AI.", en: "One phone or computer per group (if possible) to search for applications and to use an online calculator or an AI chatbot." }
       ]
@@ -287,7 +287,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 18. Điện trường đều", en: "Lesson 18. Uniform electric fields" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 22 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 22 (school teaching plan)" } }
       ],
       giang: [

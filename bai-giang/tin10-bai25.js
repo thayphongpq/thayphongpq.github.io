@@ -1056,7 +1056,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1066,7 +1066,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả kết quả find(), split(), join() bằng tiếng Anh, ô “Try it” và Worksheet 25. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing find(), split() and join() results in English, the “Try it” cells and Worksheet 25. Beginner classes: Level 1 – only the word list and the command names."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "substring",
@@ -1275,7 +1275,7 @@ window.BAI_GIANG = {
             "dap": "Example: First, read one line and split it into a list of strings. Then convert each part to a number with int() or float() and add them up."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 25 (Một số lệnh làm việc với xâu kí tự)."
+        "nguon": "SGK Tin học 10, Bài 25 (Một số lệnh làm việc với xâu kí tự)."
       },
       "danhGia": {
         "vatLi": [

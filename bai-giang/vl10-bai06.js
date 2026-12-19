@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 6. Thực hành: Đo tốc độ của vật chuyển động
+/* Bài giảng song ngữ – Vật lí 10 – Bài 6. Thực hành: Đo tốc độ của vật chuyển động
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 6 Thực hành đo tốc độ của vật chuyển động.pptx" (Google Drive) – đã đọc
      phần chữ. Hình (Hình 6.5, 6.6…) bị mất khi đọc → dùng lại hình của trang bài học và vẽ thêm hình minh hoạ;
@@ -19,7 +19,7 @@
      Thực tế bi lăn xuống máng nghiêng là nhanh dần; slide giữ nhận xét của PowerPoint và ghi chú thêm điều này.
    - PowerPoint câu 6: “đo tốc độ tức thời: MODE B”; slide ghi “MODE A hoặc MODE B” (tuỳ cổng nối ổ A hay ổ B) theo trang bài học.
    - Các bước “Đo tốc độ tức thời” trong PowerPoint thiếu bước 5–6 (chỉ có 1–4, 7–10) → slide đánh số lại liền mạch.
-   Rà soát 13/12/2026: thêm slide 13 (thí nghiệm, them: true) gồm hai video thật: kKk7R-KNwKI (thí nghiệm Bài 6 KNTT,
+   Rà soát 13/12/2026: thêm slide 13 (thí nghiệm, them: true) gồm hai video thật: kKk7R-KNwKI (thí nghiệm Bài 6,
      kênh Học Vật Lý với thầy Khiêm) và NiaoU2UX8mg (trolley + light gates, Mr Simon Science); không dùng mô phỏng vì không có
      mô phỏng cổng quang điện ở nguồn được phép. các slide sau lùi 1 số, đã sửa chỗ nhắc số slide. Sửa: IPA caliper
      /ˈkælɪpə(r)/; nhận xét Bảng 6.2 không còn khẳng định “bi chuyển động đều” (bi lăn xuống máng nhanh dần); câu trả lời
@@ -44,7 +44,7 @@ window.BAI_GIANG = {
         { vi: "Một đồng hồ cần rung và băng giấy (nếu có) để giới thiệu; phiếu học tập câu 1 – 6; mẫu báo cáo thực hành in sẵn.", en: "A ticker-tape timer and paper tape (if available); worksheet questions 1–6; printed lab report forms." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 3 (sai số) và Bài 5 (tốc độ).", en: "Physics 10 textbook, notebook, calculator; review Lesson 3 (errors) and Lesson 5 (speed)." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay; ôn Bài 3 (sai số) và Bài 5 (tốc độ).", en: "Physics 10 textbook, notebook, calculator; review Lesson 3 (errors) and Lesson 5 (speed)." },
         { vi: "Mỗi nhóm một máy tính hoặc điện thoại có bảng tính (Excel/Google Trang tính) nếu nhà trường cho phép; thẻ Đúng/Sai.", en: "One computer or phone with a spreadsheet per group (if allowed); TRUE/FALSE cards." }
       ]
     },
@@ -296,7 +296,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 6. Thực hành: Đo tốc độ của vật chuyển động", en: "Lesson 6. Practical: Measuring the speed of a moving object" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 5 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 5 (teaching plan)" } }
       ],
       giang: [
@@ -650,7 +650,7 @@ window.BAI_GIANG = {
         { cot: [
           [
             { thiNghiem: {
-              ten: { vi: "Thực hành đo tốc độ của vật chuyển động – Bài 6, Vật lí 10 KNTT", en: "Measuring the speed of a moving object – Lesson 6, Physics 10 (real experiment)" },
+              ten: { vi: "Thực hành đo tốc độ của vật chuyển động – Bài 6, Vật lí 10", en: "Measuring the speed of a moving object – Lesson 6, Physics 10 (real experiment)" },
               yt: "kKk7R-KNwKI",
               nguon: "YouTube – kênh Học Vật Lý với thầy Khiêm, miễn phí",
               kiem: "13/12/2026: YouTube oEmbed trả về tiêu đề “Thực hành đo tốc độ của vật chuyển động, bài 6, vật lí 10, kết nối tri thức với cuộc sống #gdpt2018”, tác giả Học Vật Lý với thầy Khiêm",
@@ -787,7 +787,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why do we add the instrument error?", "Vì sao phải cộng thêm sai số dụng cụ?", "No instrument is perfect; the timer reads only to 0.001 s (dụng cụ có giới hạn độ chia)."]],
       lenh: [["Copy the formulas into your report.", "Chép các công thức vào báo cáo."]],
       tu: [["mean value", "/miːn ˈvæljuː/", "giá trị trung bình"], ["absolute error", "/ˈæbsəluːt ˈerə(r)/", "sai số tuyệt đối"], ["relative error", "/ˈrelətɪv ˈerə(r)/", "sai số tỉ đối"]],
-      meo: "Công thức sai số theo Bài 3 SGK KNTT và trang bài học (PowerPoint chỉ còn số liệu, công thức bị mất). Δt_dc lấy bằng độ chia nhỏ nhất 0,001 s; Δs lấy theo PowerPoint (0,0005 m – nửa độ chia 1 mm của thước trên máng)."
+      meo: "Công thức sai số theo Bài 3 SGK và trang bài học (PowerPoint chỉ còn số liệu, công thức bị mất). Δt_dc lấy bằng độ chia nhỏ nhất 0,001 s; Δs lấy theo PowerPoint (0,0005 m – nửa độ chia 1 mm của thước trên máng)."
     },
 
     /* ===== 16. Bảng 6.1 ===== */

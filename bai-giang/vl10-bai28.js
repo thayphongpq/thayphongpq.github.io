@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 28. Động lượng
+/* Bài giảng song ngữ – Vật lí 10 – Bài 28. Động lượng
    Nguồn:
    - KHÔNG CÓ POWERPOINT: đã tìm trong thư mục "LÝ 10" trên Google Drive (tìm theo "28", "động lượng", "dong luong")
-     – chỉ có Bài 29 (Bảo toàn động lượng) và Bài 30 (Thực hành), không có tệp Bài 28 → bài soạn theo SGK Vật lí 10 KNTT,
+     – chỉ có Bài 29 (Bảo toàn động lượng) và Bài 30 (Thực hành), không có tệp Bài 28 → bài soạn theo SGK Vật lí 10,
      Phụ lục I/III và trang bài học đã có.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 28;
      năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLb.
@@ -14,12 +14,12 @@
    Kí hiệu: động lượng p⃗ = m v⃗ (độ lớn p = mv), xung lượng F⃗Δt, động năng W_đ (tiếng Anh E_k).
    Thầy/cô nên kiểm tra lại:
    - Cách chia mục I (Động lượng), II (Xung lượng của lực, F⃗Δt = Δp⃗), III (Ứng dụng) theo trang bài học và Phụ lục I;
-     nếu SGK KNTT xếp “mối liên hệ giữa lực và tốc độ thay đổi động lượng” sang bài khác thì dời slide 11–14 cho khớp.
+     nếu SGK xếp “mối liên hệ giữa lực và tốc độ thay đổi động lượng” sang bài khác thì dời slide 11–14 cho khớp.
    - Ví dụ quả bóng tennis (slide 16): khối lượng ≈ 58 g theo quy chuẩn bóng tennis; tốc độ và thời gian tiếp xúc
      (20 m/s, 30 m/s, 0,005 s) là SỐ LIỆU MINH HOẠ. Ví dụ cú sút bóng đá (25 m/s, 0,01 s) cũng là số liệu minh hoạ.
    - Thời gian dừng có/không có túi khí (0,2 s; 0,01 s) theo trang bài học, là số liệu minh hoạ.
    Rà soát 13/12/2026: đối chiếu cấu trúc SGK (I. Động lượng; II. Xung lượng của lực, liên hệ F⃗Δt = Δp⃗, dạng tổng quát
-   định luật 2 Newton – theo tóm tắt lí thuyết KNTT trên vietjack.com) → giữ slide 11–14; tính lại mọi phép tính (đúng);
+   định luật 2 Newton – theo tóm tắt lí thuyết trên vietjack.com) → giữ slide 11–14; tính lại mọi phép tính (đúng);
    tiếng Anh: “size” → “magnitude” (8 chỗ, thêm từ magnitude ở slide 7); hình: sửa nhãn p_B đè nhau ở p-va-wd.svg,
    thay 2 hình chung (chỉ tiếng Việt) bằng bản sao song ngữ vl10-bai28/bong-dap-tuong.svg, vl10-bai28/luc-va-cham.svg;
    thêm slide 15 thí nghiệm (them): PhET Collision Lab (màn Intro, bật mũi tên Momentum) + video YouTube “Throwing an egg
@@ -42,7 +42,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập: bảng so sánh động lượng – động năng, bảng tiêu chí đánh giá video (slide 17); thẻ Đúng/Sai; bộ thẻ ghép Anh – Việt.", en: "Worksheets: momentum–kinetic energy table, video checklist (slide 17); TRUE/FALSE cards; English–Vietnamese word cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Ôn định luật 2 Newton (F = ma) và động năng (W_đ = ½mv²); mỗi nhóm một điện thoại/máy tính bảng có mạng để tìm video và làm sơ đồ tư duy.", en: "Review Newton's second law (F = ma) and kinetic energy (½mv²); one phone or tablet with Internet per group for videos and mind maps." }
       ]
     },
@@ -290,7 +290,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương V. Động lượng", en: "Chapter 5. Momentum" },
       tieu: { vi: "Bài 28. Động lượng", en: "Lesson 28. Momentum" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 28 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 28 (teaching plan)" } }
       ],
       giang: [

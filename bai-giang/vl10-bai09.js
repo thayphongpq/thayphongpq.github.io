@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 9. Chuyển động thẳng biến đổi đều
+/* Bài giảng song ngữ – Vật lí 10 – Bài 9. Chuyển động thẳng biến đổi đều
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 9 Chuyen dong thang bien doi deu.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      mọi đề bài lấy đúng chữ trong PowerPoint, mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 8;
      năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI (mô hình AI dự báo vị trí, vận tốc); khung 3439 NLc, NLd.
@@ -23,7 +23,7 @@
      slide sửa theo đồ thị: 7–8 s đứng yên, a = −1 m/s².
    - Trò khởi động: PowerPoint là trò "Đào vàng"; ở đây chuyển thành Hộp quà 6 hộp (4 câu của PowerPoint + 2 hộp vàng).
    - Số liệu đo vị trí xe trong hoạt động AI dự báo (slide 18) là SỐ LIỆU MINH HOẠ.
-   Rà soát 13/12/2026: đối chiếu lời giải SGK KNTT (vietjack.com): Hình 9.3b (4 → 16 m/s trong 6 s, 60 m), Hình 9.4 (8 → 0 → −4 m/s;
+   Rà soát 13/12/2026: đối chiếu lời giải SGK (vietjack.com): Hình 9.3b (4 → 16 m/s trong 6 s, 60 m), Hình 9.4 (8 → 0 → −4 m/s;
      16 m, −4 m, −12 m; −2 m/s²), Hình 9.5 chó con (2; 6; 10,5 m; sau 10 s s = 12 m, d = 9 m), Bài 2 trang 43 (−2,5 m/s²; 4 s; 5 m/s)
      – khớp slide. Sửa: “size” → “magnitude” (3 chỗ); nhiệm vụ về nhà ghi nhầm “bài tập trang 43 SGK (bảng vận động viên xe đạp,
      đồ thị xe máy)” – trang 43 chỉ có Bài 1 chó con, Bài 2 xe đạp qua vạch đích → sửa lại; meo slide 14 ghi đã đối chiếu SGK.
@@ -49,7 +49,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu cho hoạt động mô hình dự báo (slide 18); thẻ ✔/✘.", en: "A template spreadsheet for the prediction model (slide 18); ✔/✘ cards." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, giấy kẻ ô, thước, máy tính cầm tay.", en: "Physics 10 textbook, notebook, graph paper, ruler, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, giấy kẻ ô, thước, máy tính cầm tay.", en: "Physics 10 textbook, notebook, graph paper, ruler, calculator." },
         { vi: "Ôn Bài 8 (gia tốc, a·v, đổi đơn vị); mỗi nhóm một điện thoại hoặc máy tính có mạng (tìm kiếm, bảng tính, sơ đồ tư duy số) nếu có.", en: "Review Lesson 8 (acceleration, a·v, units); one phone or computer with Internet per group (search, spreadsheet, digital mind map) if available." }
       ]
     },
@@ -298,7 +298,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 9. Chuyển động thẳng biến đổi đều", en: "Lesson 9. Uniformly accelerated linear motion" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 8 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 8 (teaching plan)" } }
       ],
       giang: [
@@ -954,7 +954,7 @@ window.BAI_GIANG = {
       hoiGV: [["From 30 s to 45 s, is the acceleration constant? How do you know?", "Từ 30 s đến 45 s gia tốc có không đổi không? Vì sao?", "Yes – v increases by 2 m/s every 5 s (mỗi 5 s tăng 2 m/s)."]],
       lenh: [["Do this at home and send me your file.", "Làm ở nhà và gửi tệp cho thầy/cô."]],
       tu: [["stage", "/steɪdʒ/", "giai đoạn"], ["digital product", "/ˈdɪdʒɪtl ˈprɒdʌkt/", "sản phẩm số"]],
-      meo: "Theo PowerPoint của thầy, phần “Vận dụng” (Bài 1: bảng vận tốc vận động viên xe đạp – vẽ đồ thị v – t, mô tả; Bài 2: xe máy theo đồ thị). Lưu ý: trang 43 SGK KNTT chỉ có Bài 1 (chó con) và Bài 2 (vận động viên xe đạp qua vạch đích, 10 m/s, 20 m) – đã dùng ở slide 16, 17; bảng vận tốc xe đạp ở đây theo PowerPoint, không phải bài tập trang 43 (đối chiếu lời giải SGK trên vietjack.com, 13/12/2026). Gợi ý đã tính lại: (8 − 5)/5 = 0,6; (10 − 8)/10 = 0,2; (16 − 10)/15 = 0,4 m/s². Ghi chú: 10–20 s vận tốc tăng 1 m/s mỗi 5 s (đoạn 5–10 s tăng 3 m/s) nên 5–20 s không phải một đoạn biến đổi đều. Sơ đồ tư duy số theo năng lực 3.1.NC1b."
+      meo: "Theo PowerPoint của thầy, phần “Vận dụng” (Bài 1: bảng vận tốc vận động viên xe đạp – vẽ đồ thị v – t, mô tả; Bài 2: xe máy theo đồ thị). Lưu ý: trang 43 SGK chỉ có Bài 1 (chó con) và Bài 2 (vận động viên xe đạp qua vạch đích, 10 m/s, 20 m) – đã dùng ở slide 16, 17; bảng vận tốc xe đạp ở đây theo PowerPoint, không phải bài tập trang 43 (đối chiếu lời giải SGK trên vietjack.com, 13/12/2026). Gợi ý đã tính lại: (8 − 5)/5 = 0,6; (10 − 8)/10 = 0,2; (16 − 10)/15 = 0,4 m/s². Ghi chú: 10–20 s vận tốc tăng 1 m/s mỗi 5 s (đoạn 5–10 s tăng 3 m/s) nên 5–20 s không phải một đoạn biến đổi đều. Sơ đồ tư duy số theo năng lực 3.1.NC1b."
     },
 
     /* ===== 20. Củng cố: ghép thẻ ===== */

@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương I. Dao động – Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng
+/* Bài giảng song ngữ – Vật lí 11 – Chương I. Dao động – Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 6. Dao động tắt dần dao động cưỡng bức.pptx" (Drive, 26 MB) – ĐỌC ĐƯỢC CHỮ: kiểm tra bài cũ (dao động
+   - PowerPoint của thầy: "VL11 Bài 6. Dao động tắt dần dao động cưỡng bức.pptx" (Drive, 26 MB) – ĐỌC ĐƯỢC CHỮ: kiểm tra bài cũ (dao động
      điều hoà, các hệ dao động đã học); khởi động xích đu (video "Hệ dao động" YouTube wBKiKckaWuY – không dùng vì không phải video thí nghiệm);
      I. Dao động tự do, dao động tắt dần, ứng dụng, dao động duy trì; II. Dao động cưỡng bức (khái niệm, đặc điểm, đọc mục II tr.25);
      thí nghiệm con lắc; III. Cộng hưởng (định nghĩa, điều kiện f = f₀, đồ thị (1), (2), giải thích, có lợi – có hại); sơ đồ tổng hợp;
      Vận dụng 5 câu trắc nghiệm. Hình, công thức trong PPT bị mất khi đọc → dựng lại theo SGK, vẽ lại SVG.
-   - SGK Vật lí 11 KNTT tr.24–27 (chữ OCR của Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): dao động tự do, thí nghiệm Hình 6.1 (con lắc có bút dạ
+   - SGK Vật lí 11 tr.24–27 (chữ OCR của Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): dao động tự do, thí nghiệm Hình 6.1 (con lắc có bút dạ
      ghi đồ thị lên tấm nhựa), giảm xóc Hình 6.2, ví dụ xe buýt dừng không tắt máy, thí nghiệm Hình 6.3 (con lắc điều khiển Đ và 3 con lắc thử),
      đồ thị cộng hưởng Hình 6.4 (A: lực cản nhỏ, B: lực cản lớn), hộp đàn, lò vi sóng, cầu Fontanka, cầu Tacoma; 3 câu hỏi cuối bài.
    - Phụ lục III Vật lí 11: 2 tiết, tuần 6–7, dạy tại lớp học (kế hoạch bài dạy, bảng phấn, ti vi, máy tính); năng lực số 1.1.NC1b, 1.2.NC1b,
@@ -24,7 +24,7 @@
    - PPT Câu 5 (biên độ giảm 0,5% mỗi chu kì): tính lại ΔW/W = 1 − 0,995² = 0,009975 ≈ 1% → đáp án B đúng (gần đúng). PPT Câu 3: ω = 10 rad/s (A) đúng
      (tần số góc riêng √(k/m) = √1000 ≈ 31,6 rad/s chỉ là phương án nhiễu).
    - PPT ghi lực cưỡng bức "Fcb = F0cos(ωt + ϕ)", SGK/trang tóm tắt dùng tần số f → bài giảng viết F = F₀cos(2πft) và nói rõ ω = 2πf.
-   - PPT có "dao động duy trì" (không có trong chữ OCR của SGK KNTT) → giữ ở slide 9 và sơ đồ với nhãn "mở rộng". Thầy xem lại có muốn dạy không.
+   - PPT có "dao động duy trì" (không có trong chữ OCR của SGK) → giữ ở slide 9 và sơ đồ với nhãn "mở rộng". Thầy xem lại có muốn dạy không.
    - PPT ghi biên độ cưỡng bức phụ thuộc "lực cản trong hệ" – khớp SGK ("độ lớn lực cản của môi trường") – giữ.
    - SGK (chữ OCR) ghi cầu Fontanka sập khi trung đội 36 người đi đều qua "năm 1960"; tư liệu lịch sử ghi cầu Ai Cập (Egyptian Bridge) trên sông Fontanka
      sập năm 1905 khi một đội kị binh đi qua → bài giảng KHÔNG ghi năm, thầy đối chiếu SGK in. Cầu Tacoma Narrows (Mỹ) sập ngày 7/11/1940 – các nhà
@@ -54,7 +54,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (bảng: loại dao động – nguyên nhân – biên độ – tần số; phiếu “có lợi / có hại”); phiếu từ vựng; thư mục lớp hoặc Padlet/Google Docs dùng chung.", en: "Worksheets (table: type of oscillation – cause – amplitude – frequency; “useful or harmful” sheet); the vocabulary list; a shared class folder or Padlet/Google Docs." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn Bài 1–5 (dao động điều hoà, chu kì con lắc đơn T = 2π√(l/g), cơ năng W ∝ A²); đọc trước SGK tr.24–27.", en: "Review Lessons 1–5 (SHM, the period of a simple pendulum T = 2π√(l/g), energy W ∝ A²); read pages 24–27." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để tìm ví dụ, hình ảnh về giảm xóc và cộng hưởng; tài khoản Padlet/Google Docs của nhóm.", en: "One phone or computer per group (if possible) to search for examples and pictures of shock absorbers and resonance; a group Padlet/Google Docs." }
       ]
@@ -282,7 +282,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Dao động", en: "Chapter I. Oscillations" },
       tieu: { vi: "Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng", en: "Lesson 6. Damped oscillation. Forced oscillation. Resonance" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 6–7 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 6–7 (school teaching plan)" } }
       ],
       giang: [
@@ -292,7 +292,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 24, please.", "Các em mở sách trang 24."], ["Sit in your groups.", "Các em ngồi theo nhóm."]],
       tu: [["damped oscillation", "/dæmpt ˌɒsɪˈleɪʃn/", "dao động tắt dần"], ["forced oscillation", "/fɔːst ˌɒsɪˈleɪʃn/", "dao động cưỡng bức"], ["resonance", "/ˈrezənəns/", "cộng hưởng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 6–7, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1 (slide 1–11): từ vựng, khởi động, I. Dao động tắt dần, II. Dao động cưỡng bức và dự đoán thí nghiệm Hình 6.3. Tiết 2 (slide 12–26): kiểm chứng bằng thí nghiệm/mô phỏng, III. Cộng hưởng, năng lực số – AI, luyện tập, vận dụng, củng cố. Bài soạn theo PowerPoint “VL11 KNTT Bài 6. Dao động tắt dần dao động cưỡng bức.pptx” của thầy (đọc được chữ, hình bị mất nên vẽ lại)."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 6–7, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1 (slide 1–11): từ vựng, khởi động, I. Dao động tắt dần, II. Dao động cưỡng bức và dự đoán thí nghiệm Hình 6.3. Tiết 2 (slide 12–26): kiểm chứng bằng thí nghiệm/mô phỏng, III. Cộng hưởng, năng lực số – AI, luyện tập, vận dụng, củng cố. Bài soạn theo PowerPoint “VL11 Bài 6. Dao động tắt dần dao động cưỡng bức.pptx” của thầy (đọc được chữ, hình bị mất nên vẽ lại)."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -541,7 +541,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Post one useful and one harmful example on the Padlet.", "Đăng một ví dụ có lợi và một ví dụ có hại lên Padlet."]],
       tu: [["shock absorber", "/ʃɒk əbˈzɔːbə(r)/", "bộ giảm xóc"], ["bump", "/bʌmp/", "chỗ mấp mô, gờ"], ["sustained oscillation", "/səˈsteɪnd ˌɒsɪˈleɪʃn/", "dao động duy trì"]],
-      meo: "Theo SGK tr.25 (mục I.3, câu hỏi “tìm ví dụ dao động tắt dần, có lợi hay có hại”) và PPT (slide “3. Ứng dụng”, “Trong thực tế các dao động tắt dần có lợi hay có hại?”, “làm thế nào để dao động không tắt dần?”, sơ đồ dao động tắt dần → dao động duy trì / dao động cưỡng bức). Dao động duy trì không có trong chữ OCR của SGK KNTT – để ở mức “mở rộng”, thầy có thể bỏ. Năng lực số 1.1.NC1b: nếu có mạng, nhóm tìm ảnh/video giảm xóc."
+      meo: "Theo SGK tr.25 (mục I.3, câu hỏi “tìm ví dụ dao động tắt dần, có lợi hay có hại”) và PPT (slide “3. Ứng dụng”, “Trong thực tế các dao động tắt dần có lợi hay có hại?”, “làm thế nào để dao động không tắt dần?”, sơ đồ dao động tắt dần → dao động duy trì / dao động cưỡng bức). Dao động duy trì không có trong chữ OCR của SGK – để ở mức “mở rộng”, thầy có thể bỏ. Năng lực số 1.1.NC1b: nếu có mạng, nhóm tìm ảnh/video giảm xóc."
     },
 
     /* ===== 10. II. Dao động cưỡng bức ===== */

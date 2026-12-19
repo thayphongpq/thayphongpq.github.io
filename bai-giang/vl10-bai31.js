@@ -1,9 +1,9 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 31. Động học của chuyển động tròn đều
+/* Bài giảng song ngữ – Vật lí 10 – Bài 31. Động học của chuyển động tròn đều
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: có 2 tệp gần như trùng nội dung, đã đọc cả hai:
      "Bai 31 - ĐỘNG-HỌC-CỦA-CHUYỂN-ĐỘNG-TRÒN-ĐỀU.pptx" (dùng tệp này – thứ tự slide hợp lí, số liệu đúng hơn) và
      "Bai 31 ĐỘNG-HỌC-CỦA-CHUYỂN-ĐỘNG-TRÒN-ĐỀU.pptx" (thứ tự slide đảo, ghi nhầm “12 giờ = 1036800 s”).
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT.
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10.
      Tiến trình bám PowerPoint: trò chơi trắc nghiệm 6 câu ôn chương Động lượng → I. Mô tả chuyển động tròn (Phiếu 1, 2:
      radian, kim giờ) → II. Chuyển động tròn đều, tốc độ, tốc độ góc (Phiếu 3: kim giây, kim giờ – kim phút, rôto
      thuỷ điện Hoà Bình) → III. Vận tốc (tiếp tuyến) → Phiếu 4 (kim phút – kim giây, điểm trên xích đạo) → về nhà.
@@ -14,7 +14,7 @@
    hình mới tự vẽ trong thư mục vl10-bai31/ (kim-giay.svg, ve-tinh-dia-tinh.svg – sơ đồ minh hoạ).
    Quy ước: slide `them: true` = phần thêm ngoài kế hoạch; `phut` = phút dự kiến. Các trường giang/hoiGV/lenh/tu/meo như bài mẫu.
    Thầy/cô nên kiểm tra lại:
-   - PowerPoint ghi chương là “CHỦ ĐỀ 5: CHUYỂN ĐỘNG TRÒN ĐỀU”; ở đây ghi theo SGK KNTT: “Chương VI. Chuyển động tròn”.
+   - PowerPoint ghi chương là “CHỦ ĐỀ 5: CHUYỂN ĐỘNG TRÒN ĐỀU”; ở đây ghi theo SGK: “Chương VI. Chuyển động tròn”.
    - Phiếu học tập số 3 (kim giây): PowerPoint trả lời “tốc độ của các điểm … là như nhau” – chưa đúng: các điểm cùng tốc độ
      góc nhưng điểm càng xa trục quay có tốc độ (dài) càng lớn (v = ωr). Slide 11 đã sửa và ghi chú.
    - Phiếu học tập số 4, câu 2: PowerPoint ghi “24 giờ = 2 073 600 s” – sai, đúng là 24 h = 86 400 s; đã tính lại
@@ -43,7 +43,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập số 1, 2, 3 (A, B), 4; bảng phụ vẽ đường tròn để vẽ vectơ vận tốc.", en: "Worksheets 1, 2, 3 (A, B) and 4; a board with a circle for drawing velocity vectors." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay (biết chuyển chế độ radian), thước, compa.", en: "Physics 10 textbook, notebook, calculator (with radian mode), ruler and compasses." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay (biết chuyển chế độ radian), thước, compa.", en: "Physics 10 textbook, notebook, calculator (with radian mode), ruler and compasses." },
         { vi: "Ôn chương V (động lượng); mỗi nhóm một điện thoại hoặc máy tính có bảng tính và trình duyệt (tìm dữ liệu, GeoGebra).", en: "Review Chapter 5 (momentum); one phone or computer per group with a spreadsheet and a browser (data search, GeoGebra)." }
       ]
     },
@@ -293,7 +293,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương VI. Chuyển động tròn", en: "Chapter 6. Circular motion" },
       tieu: { vi: "Bài 31. Động học của chuyển động tròn đều", en: "Lesson 31. Kinematics of uniform circular motion" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 31 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 31 (teaching plan)" } }
       ],
       giang: [
@@ -395,7 +395,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “chu kì”?", "Từ nào có nghĩa là “chu kì”?", "Period."], ["What is the unit of frequency?", "Đơn vị của tần số là gì?", "Hertz, Hz (héc)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["radian", "/ˈreɪdiən/", "rad, đơn vị đo góc"], ["angular velocity", "/ˈæŋɡjələ vəˈlɒsəti/", "tốc độ góc"], ["tangential", "/tænˈdʒenʃl/", "(thuộc) tiếp tuyến"], ["subtend", "/səbˈtend/", "chắn (cung)"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (radian, angular velocity, tangential); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: uniform circular motion, angular displacement, angular velocity, period, frequency, tangential direction, radius of the circular path, radian). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 23 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: tài liệu của Bộ gọi ω là “angular velocity”, các slide của bài dùng “angular speed” – cả hai đều dịch là tốc độ góc (SGK KNTT); nói rõ cho học sinh ngay ở slide này."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (radian, angular velocity, tangential); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng trò chơi ghép thẻ (slide 21: uniform circular motion, angular displacement, angular velocity, period, frequency, tangential direction, radius of the circular path, radian). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Từ khoá lấy đúng bảng từ vựng Lesson 23 (Tập 1 – Lớp 10) để cả tổ dùng thống nhất. Lưu ý thuật ngữ: tài liệu của Bộ gọi ω là “angular velocity”, các slide của bài dùng “angular speed” – cả hai đều dịch là tốc độ góc (SGK); nói rõ cho học sinh ngay ở slide này."
     },
 
     /* ===== 4. Khởi động: trò chơi trắc nghiệm ===== */
@@ -649,7 +649,7 @@ window.BAI_GIANG = {
       hoiGV: [["If the period gets smaller, does the object turn faster or slower?", "Nếu chu kì nhỏ đi, vật quay nhanh hơn hay chậm hơn?", "Faster: ω = 2π/T gets bigger (nhanh hơn)."]],
       lenh: [["Copy the three formulas.", "Chép ba công thức."]],
       tu: [["period", "/ˈpɪəriəd/", "chu kì"], ["frequency", "/ˈfriːkwənsi/", "tần số"], ["hertz", "/hɜːts/", "héc (Hz)"]],
-      meo: "PowerPoint của thầy dùng chu kì, tần số trong lời giải Phiếu 3, 4 (công thức bị mất khi đọc); slide này hệ thống lại theo SGK KNTT: T = 2π/ω, f = 1/T, v = ωr. Đã tính lại câu hỏi."
+      meo: "PowerPoint của thầy dùng chu kì, tần số trong lời giải Phiếu 3, 4 (công thức bị mất khi đọc); slide này hệ thống lại theo SGK: T = 2π/ω, f = 1/T, v = ωr. Đã tính lại câu hỏi."
     },
 
     /* ===== 12. Phiếu học tập số 3B ===== */

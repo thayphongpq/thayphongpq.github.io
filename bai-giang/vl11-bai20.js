@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương III. Điện trường – Bài 20. Điện thế
+/* Bài giảng song ngữ – Vật lí 11 – Chương III. Điện trường – Bài 20. Điện thế
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 20. Điện thế.pptx" (Drive, 2,7 MB, đọc được chữ nhưng rất ngắn): mở đầu “Đường dây điện
+   - PowerPoint của thầy: "VL11 Bài 20. Điện thế.pptx" (Drive, 2,7 MB, đọc được chữ nhưng rất ngắn): mở đầu “Đường dây điện
      cao thế – Từ ‘thế’ được hiểu như thế nào?”; dàn ý I. Điện thế, II. Mối liên hệ giữa điện thế và cường độ điện trường;
      định nghĩa “Điện thế tại một điểm trong điện trường đặc trưng cho điện trường tại điểm đó về thế năng, được xác định bằng công
      dịch chuyển một đơn vị điện tích dương từ vô cực về điểm đó”; mục “Mối liên hệ giữa điện thế với thế năng điện”; hình hai bản
      phẳng (+ / −) với các điểm M, N, M’, N’. Công thức và hình trong PPT bị mất khi đọc → dựng lại theo SGK, mọi đáp số tính lại.
-   - SGK Vật lí 11 KNTT, Bài 20, tr.79–82 (trang PDF 80–83 = trang sách + 1), đọc bằng Drive viewer, chụp màn hình từng phần trang
+   - SGK Vật lí 11, Bài 20, tr.79–82 (trang PDF 80–83 = trang sách + 1), đọc bằng Drive viewer, chụp màn hình từng phần trang
      (14/12/2026): câu hỏi mở đầu tr.79 (cao thế, trung thế, hạ thế; “thế” liên quan thế năng điện Bài 19?); I. Điện thế tại một điểm
      trong điện trường – hoạt động 1, 2a, 2b; định nghĩa; V = A/q (20.1), A là công dịch chuyển q từ vô cực về M; vôn, kilôvôn; lưu ý
      (giá trị đại số; mốc: vô cực, bản âm, mặt đất); U_MN = V_M − V_N (20.2); Em có biết tr.80 (điện áp, biến áp; hạ thế < 1 kV, trung thế
@@ -63,7 +63,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập (Worksheet 20); tệp bảng tính mẫu (cột x, V, W) cho hoạt động năng lực số.", en: "The vocabulary list and Worksheet 20; a sample spreadsheet (columns x, V, W) for the digital-skills task." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
         { vi: "Ôn Bài 18 (điện trường đều, E = U/d) và Bài 19 (công của lực điện A = qEd, thế năng điện); đọc trước Bài 20.", en: "Review Lesson 18 (uniform field, E = U/d) and Lesson 19 (work of the electric force A = qEd, electric potential energy); read Lesson 20." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để tìm kiếm học liệu số và dùng bảng tính.", en: "One phone or computer per group (if possible) to search for digital resources and use a spreadsheet." }
       ]
@@ -305,7 +305,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 20. Điện thế", en: "Lesson 20. Electric potential" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 24–25 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 24–25 (school teaching plan)" } }
       ],
       giang: [

@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 21. Thực hành cập nhật và truy xuất dữ liệu các bảng · 2 tiết (90 phút) · Chủ đề 6
-   Nguồn: SGK Tin học 11 KNTT, Chủ đề 6 và dữ liệu theo bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai21.html). Chưa đối chiếu với tệp PowerPoint Bài 21 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, Chủ đề 6 và dữ liệu theo bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai21.html). Chưa đối chiếu với tệp PowerPoint Bài 21 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: tên mục HeidiSQL (Dữ liệu, Chèn hàng, Xoá hàng, Quick Filter, Truy vấn) theo phiên bản ở phòng máy; slide 3 chưa ghi mã năng lực số và AI theo PPCT;
    slide 16 (AI) là mở rộng; danh sách tỉnh ở slide 15 có trước đợt sắp xếp năm 2025 (đã ghi chú). Hai chương trình Python chạy SQLite trong trang (thứ tự sắp xếp chữ có dấu khác MySQL, đã ghi chú ở slide 13).
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, câu lệnh SQL (vốn là tiếng Anh) và một phần Worksheet 21. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và đọc nghĩa các từ khoá SQL. Lớp khá: Mức 3 – HS đọc câu truy vấn thành câu tiếng Anh tự nhiên. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, SQL statements (which are English) and part of Worksheet 21. New classes: Level 1 – only the word list and the meaning of SQL keywords. Stronger classes: Level 3 – Ss read queries as natural English sentences. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 21 và cú pháp SQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 21 và cú pháp SQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "insert", am: "/ɪnˈsɜːt/", nghia: "chèn, thêm", cau: "Right-click and choose Insert row." },
         { tu: "update", am: "/ʌpˈdeɪt/", nghia: "cập nhật, sửa", cau: "UPDATE changes data that is already in the table." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "The table nhacsi has ids 1 to 7. How many rows does WHERE idNhacsi > 5 OR idNhacsi = 1 return?", dap: "3 rows: ids 1, 6 and 7." },
           { loai: "giaiThich", de: "Explain in English why WHERE tenNhacsi LIKE 'P%' AND (idNhacsi = 1 OR idNhacsi = 2) returns no rows.", dap: "The composers with ids 1 and 2 are Do Nhuan and Van Cao, and neither name starts with P, so no row meets both conditions." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 21; dữ liệu ví dụ theo bài giảng trên lớp."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 21; dữ liệu ví dụ theo bài giảng trên lớp."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 21. Thực hành cập nhật và truy xuất dữ liệu các bảng", en: "Lesson 21. Practice: updating and retrieving table data" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

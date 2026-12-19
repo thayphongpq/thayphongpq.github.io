@@ -1,4 +1,4 @@
-/* Chuyển động ném ngang và ném xiên (Vật lí 10, Bài 12 – Kết nối tri thức). Hình 3D trên canvas 2D (ba-chieu.js).
+/* Chuyển động ném ngang và ném xiên (Vật lí 10, Bài 12). Hình 3D trên canvas 2D (ba-chieu.js).
    Bỏ qua sức cản không khí, g = 9,8 m/s². x = v₀cosα·t; y = h + v₀sinα·t − ½gt². Đơn vị SI. */
 (function () {
   "use strict";

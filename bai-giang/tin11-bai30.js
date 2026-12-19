@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 30. Biên tập phim · 2 tiết (90 phút) · Chủ đề 7
-   Nguồn: SGK Tin học 11 KNTT trang 143–147 (qua trang tóm tắt tin-hoc/tin11-bai30.html, có ghi chú chỗ SGK khác VideoPad bản mới:
+   Nguồn: SGK Tin học 11 trang 143–147 (qua trang tóm tắt tin-hoc/tin11-bai30.html, có ghi chú chỗ SGK khác VideoPad bản mới:
    Add Subtitle, Show/Hide, Auto Generate, tệp SRT). Chưa đối chiếu với tệp PowerPoint Bài 30 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11); hình là sơ đồ giản lược do trang web vẽ.
    Thầy kiểm tra giúp: HS cần mang dự án .vpj của Bài 29; bài hát dùng ở phần vận dụng phải được phép sử dụng; slide 3 chưa ghi mã năng lực số và AI theo PPCT;
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, giao diện tiếng Anh của VideoPad và một phần Worksheet 30. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh. Lớp khá: Mức 3 – HS viết phụ đề tiếng Anh cho phim. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, VideoPad's English interface and part of Worksheet 30. New classes: Level 1 – only the word list and the command names. Stronger classes: Level 3 – Ss write English subtitles for their film. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 30 và giao diện VideoPad; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 30 và giao diện VideoPad; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "edit", am: "/ˈedɪt/", nghia: "biên tập, chỉnh sửa", cau: "Edit your film to make it more interesting." },
         { tu: "replace", am: "/rɪˈpleɪs/", nghia: "thay thế", cau: "Replace photo 5 with a new photo." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A subtitle has 60 characters. At about 15 characters per second, how long should it stay on screen?", dap: "60 / 15 = 4 seconds at least." },
           { loai: "giaiThich", de: "Explain in English why music should fade out at the end of a film.", dap: "If loud music stops suddenly when the film ends, it feels abrupt; fading out makes the ending gentle and professional." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 30, trang 143–147; trợ giúp chính thức VideoPad (nchsoftware.com)."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 30, trang 143–147; trợ giúp chính thức VideoPad (nchsoftware.com)."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 30. Biên tập phim", en: "Lesson 30. Video editing" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

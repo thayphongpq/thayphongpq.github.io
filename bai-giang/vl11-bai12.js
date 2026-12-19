@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương II. Sóng – Bài 12. Giao thoa sóng
+/* Bài giảng song ngữ – Vật lí 11 – Chương II. Sóng – Bài 12. Giao thoa sóng
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 12. Giao thoa sóng.pptx" (Drive id 1tTShjEPpMHpsU9t-U7Rh4oaxZNBi22yJ, 0,7 MB) – ĐỌC ĐƯỢC CHỮ nhưng rất
+   - PowerPoint của thầy: "VL11 Bài 12. Giao thoa sóng.pptx" (Drive id 1tTShjEPpMHpsU9t-U7Rh4oaxZNBi22yJ, 0,7 MB) – ĐỌC ĐƯỢC CHỮ nhưng rất
      ngắn: Khởi động; I. Hiện tượng giao thoa của hai sóng mặt nước (1. Thí nghiệm – hình S1, S2, vân giao thoa, vân trung tâm, đứng yên,
      dao động cực đại; 2. Giải thích – định nghĩa giao thoa, vân giao thoa; 3. Điều kiện để xảy ra giao thoa – nguồn kết hợp, sóng kết hợp,
      "hiện tượng đặc trưng của sóng"); II. Thí nghiệm của Young về giao thoa ánh sáng (1. Thí nghiệm – hình mượn có dòng chữ "facebook:vatlytrucquan";
      2. Công thức xác định bước sóng – sơ đồ F1, F2, a, D, d1, d2, x, O, A; điều kiện vân sáng/vân tối; vị trí vân sáng/vân tối). Công thức,
      hình, video trong PPT không đọc được → dựng lại theo SGK, vẽ SVG. PPT không có phần luyện tập, trò chơi, về nhà → bài giảng bổ sung.
-   - SGK Vật lí 11 KNTT tr.48–51 (chữ OCR Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): khởi động hai loa + micro + dao động kí (điểm L to, B nhỏ);
+   - SGK Vật lí 11 tr.48–51 (chữ OCR Drive id 1MzUrVuGA6sJMMV1xMQB6477GnX3UMOIN): khởi động hai loa + micro + dao động kí (điểm L to, B nhỏ);
      I.1 Thí nghiệm (đèn chiếu, cần rung một/hai quả cầu, khay nước đáy trong, gương 45°; Bước 1–3; Hình 12.1, 12.2); I.2 Giải thích (a: mỗi nguồn phát
      sóng tròn như khi không có nguồn khác; điểm cách nguồn kλ đồng pha, (k + 1/2)λ ngược pha với nguồn; b: điểm đứng yên – hai sóng ngược pha, điểm dao
      động mạnh – hai sóng đồng pha; hypebol nét đứt/nét liền; định nghĩa); I.3 Điều kiện (cùng phương, cùng tần số, độ lệch pha không đổi; nguồn kết
@@ -67,7 +67,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (phiếu từ vựng, phiếu bài tập tiếng Anh, bảng dữ liệu a – D – λ – i cho hoạt động dự đoán khoảng vân); thư mục lớp hoặc Google Docs/Padlet dùng chung.", en: "Worksheets (vocabulary list, English practice worksheet, an a – D – λ – i data table for predicting fringe spacing); a shared class folder or Google Docs/Padlet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ, compa.", en: "Physics 11 textbook, notebook, calculator, ruler, compasses." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ, compa.", en: "Physics 11 textbook, notebook, calculator, ruler, compasses." },
         { vi: "Ôn Bài 8 (bước sóng λ, v = λf, độ lệch pha, đồng pha – ngược pha) và Bài 11 (ánh sáng là sóng điện từ, c = 3·10⁸ m/s); đọc trước SGK tr.48–51.", en: "Review Lesson 8 (wavelength λ, v = λf, phase difference, in phase and out of phase) and Lesson 11 (light is an electromagnetic wave, c = 3 × 10⁸ m/s); read pages 48–51." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính bảng (nếu được phép) để mở mô phỏng và tài liệu chung.", en: "One phone or tablet per group (if allowed) to open the simulation and the shared document." }
       ]
@@ -295,7 +295,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 12. Giao thoa sóng", en: "Lesson 12. Wave interference" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 13 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 13 (school teaching plan)" } }
       ],
       giang: [

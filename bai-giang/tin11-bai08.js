@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 8. Thực hành nâng cao sử dụng thư điện tử và mạng xã hội · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT tr.39–42 (qua trang tóm tắt tin-hoc/tin11-bai08.html; đường dẫn Gmail và Facebook theo trang trợ giúp
+   Nguồn: SGK Tin học 11 tr.39–42 (qua trang tóm tắt tin-hoc/tin11-bai08.html; đường dẫn Gmail và Facebook theo trang trợ giúp
    chính thức, trang tóm tắt kiểm 08/12/2026). Chưa đối chiếu với tệp PowerPoint Bài 8 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT, chỉ mô tả việc làm; slide 16 (AI trong
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 8 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và giao diện Gmail tiếng Anh (Inbox, Labels, Create new label, Important). Lớp khá: Mức 3 – nhóm viết lời giới thiệu Fanpage lớp bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 8 in English. New classes: Level 1 – only the word list and Gmail in English (Inbox, Labels, Create new label, Important). Stronger classes: Level 3 – groups write the class Page bio in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 8 và giao diện tiếng Anh của Gmail, Facebook; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 8 và giao diện tiếng Anh của Gmail, Facebook; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "inbox", am: "/ˈɪnbɒks/", nghia: "hộp thư đến", cau: "New emails appear in your inbox." },
         { tu: "importance marker", am: "/ɪmˈpɔːtns ˈmɑːkə(r)/", nghia: "dấu quan trọng", cau: "Gmail adds a yellow importance marker to important emails." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "You have 120 emails. 35 have the label School, 20 have Club, and 8 of them have both. How many emails have at least one of these labels?", dap: "35 + 20 − 8 = 47 emails." },
           { loai: "giaiThich", de: "Explain in English why you should turn on tag review.", dap: "So that posts I am tagged in only appear on my profile after I approve them, which protects my privacy." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 8, tr.39–42."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 8, tr.39–42."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", en: "Topic 2. Storing, searching and exchanging information" },
       tieu: { vi: "Bài 8. Thực hành nâng cao sử dụng thư điện tử và mạng xã hội", en: "Lesson 8. Advanced practice with email and social networks" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

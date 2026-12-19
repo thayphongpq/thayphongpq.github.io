@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương II. Sóng – Bài 11. Sóng điện từ
+/* Bài giảng song ngữ – Vật lí 11 – Chương II. Sóng – Bài 11. Sóng điện từ
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 11. Sóng điện từ.pptx" (Drive, thư mục VL11, 3,7 MB) – đọc được chữ: khởi động (điện thoại,
+   - PowerPoint của thầy: "VL11 Bài 11. Sóng điện từ.pptx" (Drive, thư mục VL11, 3,7 MB) – đọc được chữ: khởi động (điện thoại,
      internet – SGK tr.44), câu hỏi thảo luận (ai xây dựng lí thuyết điện từ?), Faraday (1791–1867), Maxwell (1831–1879); I. Sóng điện từ
      (định nghĩa, sóng ngang, 3.10⁸ m/s, ánh sáng là sóng điện từ, thang sóng điện từ); II. Thang sóng điện từ – nhiệm vụ 4 nhóm
      (N1 ánh sáng nhìn thấy; N2 hồng ngoại, tử ngoại; N3 sóng vô tuyến; N4 tia X, tia gamma); 6 mục ánh sáng nhìn thấy, IR, UV, sóng vô tuyến,
      tia X, tia gamma; bảng củng cố “xác định phạm vi tần số”; 2 câu hỏi (mặt nạ thợ hàn, tia tử ngoại của Mặt Trời).
      Hình, ảnh trong PPT không đọc được → dựng lại bằng SVG.
-   - SGK Vật lí 11 KNTT, Bài 11 tr.44–47 (chữ OCR từ Drive): mục I, câu hỏi vệ tinh địa tĩnh (h = 36 600 km, R = 6 400 km), Hình 11.3 thang
+   - SGK Vật lí 11, Bài 11 tr.44–47 (chữ OCR từ Drive): mục I, câu hỏi vệ tinh địa tĩnh (h = 36 600 km, R = 6 400 km), Hình 11.3 thang
      sóng điện từ, mục II.1–6, Hình 11.4 truyền sóng vô tuyến, Bảng 11.1 và các câu hỏi 1–3 tr.47, “Em đã học”.
    - Phụ lục III (kế hoạch giáo dục của GV): 2 tiết, tuần 12, dạy tại lớp học (KHBD, bảng phấn, ti vi, máy tính); năng lực số 1.1.NC1b (tìm kiếm
      bậc độ lớn bước sóng và ứng dụng), 1.2.NC1b (đánh giá dữ liệu về phản xạ, khúc xạ, giao thoa của sóng điện từ), 3.1.NC1b (sơ đồ tư duy số /
@@ -19,7 +19,7 @@
    - Trang tóm tắt song ngữ: bai/vl11-b11-song-dien-tu.json (tên tiếng Anh, thuật ngữ). Hình mới vẽ trong vl11-bai11/: song-dien-tu.svg,
      thang-song.svg, tang-dien-li.svg, ve-tinh.svg.
    ĐÃ BỎ / ĐÃ SỬA / THẦY CẦN XEM LẠI
-   - PPT ghi tia tử ngoại “từ 10 nm đến 400 nm” (cả ở slide nội dung và bảng củng cố) → SGK KNTT tr.45 và Bảng 11.1 ghi “từ 1 nm đến 380 nm”;
+   - PPT ghi tia tử ngoại “từ 10 nm đến 400 nm” (cả ở slide nội dung và bảng củng cố) → SGK tr.45 và Bảng 11.1 ghi “từ 1 nm đến 380 nm”;
      bài giảng theo SGK. (Trang tóm tắt bai/vl11-b11 ghi “khoảng 10 nm đến 380 nm” – thầy xem lại cho thống nhất; tệp đó không thuộc phiên này.)
    - PPT ghi “3.108m/s” (mất số mũ) → 3.10⁸ m/s; “Chuẩn đoán” → “chẩn đoán”; “vê tinh” → “vệ tinh”; “rõ rang” → “rõ ràng”; “Ronghen” → Rơn-ghen.
    - PPT ghi sóng vô tuyến “được sử dụng để mang thông tin…”, SGK thêm “sóng này bị phản xạ bởi tầng điện li trước khi tới máy thu” – bài giảng nói
@@ -57,7 +57,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng và phiếu bài tập tiếng Anh (Phụ lục 2, 3 của kế hoạch bài dạy).", en: "The vocabulary list and the English worksheet (Appendices 2 and 3)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay.", en: "Physics 11 textbook, notebook, calculator." },
         { vi: "Ôn Bài 8 (bước sóng, tần số, v = λf) và Bài 9 (sóng ngang, sóng dọc); đọc trước SGK tr.44–47.", en: "Review Lesson 8 (wavelength, frequency, v = λf) and Lesson 9 (transverse and longitudinal waves); read pages 44–47." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu được phép) để tìm kiếm thông tin, làm sơ đồ tư duy số; giấy A0, bút màu nếu không có mạng.", en: "One phone or computer per group (if allowed) to search for information and make a digital mind map; A0 paper and coloured pens if there is no Internet." }
       ]
@@ -246,7 +246,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 11. Sóng điện từ", en: "Lesson 11. Electromagnetic waves" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 12 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 12 (school teaching plan)" } }
       ],
       giang: [
@@ -256,7 +256,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 44, please.", "Các em mở sách trang 44."], ["Sit in your groups.", "Các em ngồi theo nhóm."]],
       tu: [["electromagnetic wave", "/ɪˌlektrəʊmæɡˈnetɪk weɪv/", "sóng điện từ"], ["wave", "/weɪv/", "sóng"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 12, dạy tại lớp học; thiết bị: KHBD, bảng phấn, ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Sóng điện từ, câu hỏi vệ tinh, góc thí nghiệm (slide 1–11). Tiết 2: II. Thang sóng điện từ theo 4 nhóm chuyên gia, Bảng 11.1, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–26). Nội dung theo PowerPoint “VL11 KNTT Bài 11. Sóng điện từ” của thầy, đối chiếu SGK tr.44–47."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 12, dạy tại lớp học; thiết bị: KHBD, bảng phấn, ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Sóng điện từ, câu hỏi vệ tinh, góc thí nghiệm (slide 1–11). Tiết 2: II. Thang sóng điện từ theo 4 nhóm chuyên gia, Bảng 11.1, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 12–26). Nội dung theo PowerPoint “VL11 Bài 11. Sóng điện từ” của thầy, đối chiếu SGK tr.44–47."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -348,7 +348,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “tia tử ngoại”?", "Từ nào có nghĩa là “tia tử ngoại”?", "Ultraviolet."], ["Which waves do doctors use to look at broken bones?", "Bác sĩ dùng sóng nào để xem xương gãy?", "X-rays (tia X)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["electromagnetic", "/ɪˌlektrəʊmæɡˈnetɪk/", "điện từ"], ["spectrum", "/ˈspektrəm/", "phổ, thang (sóng)"], ["infrared", "/ˌɪnfrəˈred/", "hồng ngoại"], ["ultraviolet", "/ˌʌltrəˈvaɪələt/", "tử ngoại"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 11 – Electromagnetic waves): bảng từ lấy đúng 9 từ của tài liệu. Phát phiếu từ vựng đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó (electromagnetic /ɪˌlektrəʊmæɡˈnetɪk/, ultraviolet, spectrum); không dịch cả bảng, không bắt học thuộc. Cuối bài kiểm tra nhanh bằng ghép thẻ (slide 23). Lưu ý: “microwaves” trong tài liệu dịch là “vi sóng”; SGK KNTT gọi là “sóng vi ba” – bài giảng ghi cả hai."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 11 – Electromagnetic waves): bảng từ lấy đúng 9 từ của tài liệu. Phát phiếu từ vựng đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó (electromagnetic /ɪˌlektrəʊmæɡˈnetɪk/, ultraviolet, spectrum); không dịch cả bảng, không bắt học thuộc. Cuối bài kiểm tra nhanh bằng ghép thẻ (slide 23). Lưu ý: “microwaves” trong tài liệu dịch là “vi sóng”; SGK gọi là “sóng vi ba” – bài giảng ghi cả hai."
     },
 
     /* ===== 5. Khởi động ===== */
@@ -679,7 +679,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Group two, present your findings, please.", "Nhóm 2 trình bày kết quả."], ["Other groups, take notes.", "Các nhóm khác ghi chép."]],
       tu: [["heating effect", "/ˈhiːtɪŋ ɪˌfekt/", "tác dụng nhiệt"], ["sterilise", "/ˈsterəlaɪz/", "tiệt trùng"], ["ionise", "/ˈaɪənaɪz/", "ion hoá"], ["electric arc", "/ɪˌlektrɪk ˈɑːk/", "hồ quang điện"]],
-      meo: "Theo PowerPoint của thầy, 4 slide “2. Tia hồng ngoại” và “3. Tia tử ngoại”, đối chiếu SGK tr.45–46. SỬA: PPT ghi tử ngoại “10 nm đến 400 nm”, SGK KNTT ghi “1 nm đến 380 nm” → theo SGK (nói thêm: các dải không có ranh giới rõ ràng, tài liệu khác có thể ghi 10 nm – 400 nm). “Tìm vết nứt trên bề mặt kim loại” và “diode hồng ngoại” theo SGK (PPT không có); camera nhìn đêm theo trang tóm tắt. Nếu bỏ slide 11, làm phần soi điều khiển bằng camera ở đây."
+      meo: "Theo PowerPoint của thầy, 4 slide “2. Tia hồng ngoại” và “3. Tia tử ngoại”, đối chiếu SGK tr.45–46. SỬA: PPT ghi tử ngoại “10 nm đến 400 nm”, SGK ghi “1 nm đến 380 nm” → theo SGK (nói thêm: các dải không có ranh giới rõ ràng, tài liệu khác có thể ghi 10 nm – 400 nm). “Tìm vết nứt trên bề mặt kim loại” và “diode hồng ngoại” theo SGK (PPT không có); camera nhìn đêm theo trang tóm tắt. Nếu bỏ slide 11, làm phần soi điều khiển bằng camera ở đây."
     },
 
     /* ===== 15. Câu hỏi SGK tr.46 ===== */

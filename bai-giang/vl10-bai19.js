@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 19. Lực cản và lực nâng
+/* Bài giảng song ngữ – Vật lí 10 – Bài 19. Lực cản và lực nâng
    Nguồn:
    - Danh sách PowerPoint (ppt.json) không có tệp cho bài này; thư mục "LÝ 10" trên Drive cũng không có
-     (chỉ có "Bai 19.1 ÔN TẬP HK1 KNTT.pptx" – bài ôn tập, không phải bài này).
+     (chỉ có "Bai 19.1 ÔN TẬP HK1.pptx" – bài ôn tập, không phải bài này).
      Tìm trên Drive của thầy thấy "Bai 19 - Lực cản và lực nâng.pptx" (thư mục khác, cùng bộ với "Bai 18 - Luc ma sat.pptx")
      – đã đọc phần chữ và dùng làm tham khảo: lực cản (tên lửa, xe đạp, nhảy dù, tàu thuỷ; vật thuôn cản nhỏ),
      Câu 1 (ô tô nào cản nhỏ hơn), lực nâng (khinh khí cầu, máy bay, tàu thuyền), Câu 2 (chuồn chuồn), Câu 3 (khí cầu
      lơ lửng), Câu 4 (máy bay 500 tấn bay ngang đều), Câu 5 (khác biệt lực cản – lực nâng).
-     Phần còn lại soạn theo SGK Vật lí 10 KNTT và Phụ lục I.
+     Phần còn lại soạn theo SGK Vật lí 10 và Phụ lục I.
    - Phụ lục I và Phụ lục III: 2 tiết, tuần 17; năng lực số 5.3.NC1a, 2.4.NC1a, 1.1.NC1b; mục tiêu tích hợp AI
      (AI thiết kế tối ưu khí động học, tiết kiệm năng lượng); khung 3439 NLd, NLa.
    - Trang bài học bai/vl10-b19-luc-can-luc-nang.json (tên tiếng Anh, thuật ngữ, ví dụ khối sắt, nhảy dù F_c = kv²).
@@ -23,7 +23,7 @@
    - Hoạt động CFD có AI (NLd): trường không có phần mềm thì dùng bảng kết quả mô phỏng giả định ở slide 20 (minh hoạ).
    - Tàu ngầm: lặn/nổi nhờ thay đổi trọng lượng (két dằn) so với lực đẩy Ác-si-mét; khi đang chạy, bánh lái độ sâu tạo lực
      nâng động lực học – nội dung này giải thích thêm để phân biệt hai loại lực theo yêu cầu Phụ lục I.
-   Rà soát 13/12/2026: đối chiếu SGK KNTT (tóm tắt lí thuyết, lời giải trang 77–79 trên vietjack.com):
+   Rà soát 13/12/2026: đối chiếu SGK (tóm tắt lí thuyết, lời giải trang 77–79 trên vietjack.com):
      đổi “tốc độ giới hạn” → “vận tốc giới hạn” (thuật ngữ SGK); định nghĩa lực nâng theo SGK (“ngoài lực cản, vật còn chịu
      lực nâng”), thêm ý SGK coi lực đẩy Archimedes là trường hợp riêng của lực nâng khi vật đứng yên; câu máy bay 500 tấn
      (Câu hỏi 3 SGK) ghi thêm đáp số với g = 9,8 (4,9 · 10⁶ N); sửa “drag cars” → “drag-racing cars”; bổ sung lenh/hoiGV.
@@ -49,7 +49,7 @@ window.BAI_GIANG = {
         { vi: "Có thể chuẩn bị: lực kế, khối kim loại, cốc nước để minh hoạ lực đẩy Archimedes (slide 16, 18).", en: "Optional: a force meter, a metal block and a beaker of water to show upthrust (slides 16, 18)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, bảng con.", en: "Physics 10 textbook, notebook, calculator, mini-board." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay, bảng con.", en: "Physics 10 textbook, notebook, calculator, mini-board." },
         { vi: "Ôn Bài 10 (rơi tự do), lực đẩy Archimedes (KHTN 8); mỗi nhóm một điện thoại để bấm giờ, quay chậm và làm việc trên tài liệu dùng chung.", en: "Review Lesson 10 (free fall) and upthrust (Science 8); one phone per group for timing, slow-motion video and the shared document." }
       ]
     },
@@ -298,7 +298,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Động lực học", en: "Chapter 3. Dynamics" },
       tieu: { vi: "Bài 19. Lực cản và lực nâng", en: "Lesson 19. Drag and lift" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 17 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 17 (teaching plan)" } }
       ],
       giang: [
@@ -524,7 +524,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Describe the graph in three steps.", "Mô tả đồ thị theo ba giai đoạn."]],
       tu: [["terminal velocity", "/ˈtɜːmɪnl vəˈlɒsəti/", "vận tốc giới hạn"], ["parachute", "/ˈpærəʃuːt/", "dù"], ["constant", "/ˈkɒnstənt/", "không đổi"]],
-      meo: "Theo PowerPoint tham khảo (lực cản phụ thuộc tốc độ; ví dụ nhảy dù) và trang bài học. SGK KNTT dùng thuật ngữ “vận tốc giới hạn” (rà soát 13/12/2026 đổi từ “tốc độ giới hạn” cho khớp SGK). Hình vl10-bai19/van-toc-gioi-han.svg vẽ lại song ngữ từ hình chung của trang bài học (mô hình v = 50·tanh(0,2t), F_c = kv², g = 10 m/s²). Câu “tốc độ gấp đôi, lực cản khoảng gấp 4” đúng gần đúng cho vật chuyển động nhanh trong không khí (F_c ≈ kv²), nêu như “em có biết”. Không yêu cầu học sinh tính bằng công thức này nếu SGK không có."
+      meo: "Theo PowerPoint tham khảo (lực cản phụ thuộc tốc độ; ví dụ nhảy dù) và trang bài học. SGK dùng thuật ngữ “vận tốc giới hạn” (rà soát 13/12/2026 đổi từ “tốc độ giới hạn” cho khớp SGK). Hình vl10-bai19/van-toc-gioi-han.svg vẽ lại song ngữ từ hình chung của trang bài học (mô hình v = 50·tanh(0,2t), F_c = kv², g = 10 m/s²). Câu “tốc độ gấp đôi, lực cản khoảng gấp 4” đúng gần đúng cho vật chuyển động nhanh trong không khí (F_c ≈ kv²), nêu như “em có biết”. Không yêu cầu học sinh tính bằng công thức này nếu SGK không có."
     },
 
     /* ===== 8. Thí nghiệm ===== */
@@ -737,7 +737,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Draw the four forces on a plane in level flight.", "Vẽ bốn lực tác dụng lên máy bay bay ngang."]],
       tu: [["lift", "/lɪft/", "lực nâng"], ["wing", "/wɪŋ/", "cánh"], ["dragonfly", "/ˈdræɡənflaɪ/", "chuồn chuồn"], ["thrust", "/θrʌst/", "lực đẩy (của động cơ)"]],
-      meo: "Theo PowerPoint tham khảo, mục “02 Lực nâng của chất lưu” và “Câu 2” (chuồn chuồn bay lượn không rơi do lực nâng của không khí). Định nghĩa theo SGK KNTT (“ngoài lực cản, vật còn chịu tác dụng của lực nâng”); SGK xếp lực đẩy Archimedes là trường hợp riêng của lực nâng khi vật đứng yên – xem slide 16–17. Giải thích lực nâng bằng định luật III (cánh đẩy khí xuống), tránh giải thích sai kiểu “không khí ở trên và dưới phải gặp nhau cùng lúc”. Hình tự vẽ."
+      meo: "Theo PowerPoint tham khảo, mục “02 Lực nâng của chất lưu” và “Câu 2” (chuồn chuồn bay lượn không rơi do lực nâng của không khí). Định nghĩa theo SGK (“ngoài lực cản, vật còn chịu tác dụng của lực nâng”); SGK xếp lực đẩy Archimedes là trường hợp riêng của lực nâng khi vật đứng yên – xem slide 16–17. Giải thích lực nâng bằng định luật III (cánh đẩy khí xuống), tránh giải thích sai kiểu “không khí ở trên và dưới phải gặp nhau cùng lúc”. Hình tự vẽ."
     },
 
     /* ===== 14. Máy bay bay được ===== */

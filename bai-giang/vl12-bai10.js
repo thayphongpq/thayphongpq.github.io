@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương II. Khí lí tưởng – Bài 10. Định luật Charles
+/* Bài giảng song ngữ – Vật lí 12 – Chương II. Khí lí tưởng – Bài 10. Định luật Charles
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 3 tiết, tuần 12–13; yêu cầu cần đạt,
      năng lực số 3.1.NC1a, 5.2.NC1b, 1.3.NC1b; mục tiêu tích hợp AI (mô hình dự báo ở nhiệt độ cực hạn); khung 3439 NLc, NLa.
    - PowerPoint bộ KGV: "bai 10_dinh_luat_charles.pptx" (khởi động so sánh sự nở vì nhiệt của rắn, lỏng, khí; quá trình đẳng áp; nghiên cứu của
      Charles – hệ số 1/273; Hoạt động tr.41 (đồ thị V – t, V – T); câu hỏi tr.42 (so sánh p₁, p₂; ví dụ); thí nghiệm 5 bước và 2 câu thảo luận có
      đáp án; Bài tập ví dụ tr.43; IV. Các định luật Boyle và Charles là gần đúng; trò chơi “Về đích” 5 câu; đúng/sai a–d; 2 bài vận dụng).
-   - PowerPoint bộ PPTVL 12: "BÀI 10 --ĐỊNH LUẬT CHARLES_VL12 KNTT.pptx" (câu hỏi mở đầu; Charles 1746–1823, năm 1787; lời giải cách vẽ đồ thị
+   - PowerPoint bộ PPTVL 12: "BÀI 10 --ĐỊNH LUẬT CHARLES_VL12.pptx" (câu hỏi mở đầu; Charles 1746–1823, năm 1787; lời giải cách vẽ đồ thị
      V = V₀(1 + αt); dụng cụ: xi lanh 50 mL ĐCNN 1 mL, nhiệt kế điện tử…; BẢNG KẾT QUẢ thí nghiệm có số liệu; IV; định luật Dalton (mở rộng);
      10 câu trắc nghiệm; 3 câu trả lời ngắn).
    - Trang bài học bai/vl12-b10-dinh-luat-charles.json; hình dùng lại ../bai/hinh/vl12-b10-dang-ap.svg; hình mới trong vl12-bai10/
@@ -26,7 +26,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (6,1), tiếng Anh dùng dấu chấm (6.1).
-   Rà soát 13/12/2026: đối chiếu trang SGK KNTT (vietjack.com, loigiaihay.com): bài bắt đầu tr.41 (sửa “trang 40” → 41 ở slide 1), Hoạt động 1, 2
+   Rà soát 13/12/2026: đối chiếu trang SGK (vietjack.com, loigiaihay.com): bài bắt đầu tr.41 (sửa “trang 40” → 41 ở slide 1), Hoạt động 1, 2
    tr.41, Câu hỏi tr.42, Bài tập ví dụ tr.43, Bài tập 1, 2 tr.44. Bảng kết quả thí nghiệm khớp số liệu lời giải SGK (30/27/33/35 mL; 297,5/273,5/
    314,5/332,3 K). Tính lại mọi phép tính (V/T; 283 cm³; 6,1 L – 7,8 L; 5,7 L; 5,1 L; 8 L; 100 cm; 291 K; 700 K; khớp hàm −192,9 °C, R² 0,994) – đúng.
    Sửa slide 8: lí do nét đứt (cũ “thể tích không thể âm” – sai; nay: đường ngoại suy, khí hoá lỏng trước −273 °C). Thêm hình xi-lanh-dang-ap.svg
@@ -50,7 +50,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (bảng số liệu nhóm, slide 14); bảng tính chung (Google Trang tính hoặc Excel) có sẵn các cột Nhóm, t, T, V, V/T; thẻ đáp án A, B, C, D.", en: "Worksheets (group data table, slide 14); a shared spreadsheet with columns Group, t, T, V, V/T; answer cards A, B, C, D." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô li.", en: "Physics 12 textbook, notebook, calculator, graph paper." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay, giấy kẻ ô li.", en: "Physics 12 textbook, notebook, calculator, graph paper." },
         { vi: "Ôn Bài 9 (định luật Boyle, các thông số trạng thái, đổi °C sang K); mỗi nhóm một điện thoại hoặc máy tính có bảng tính để nhập số liệu, vẽ đồ thị và làm báo cáo số.", en: "Review Lesson 9 (Boyle's law, state variables, °C to K); one phone or computer with a spreadsheet per group for the data, the graph and the digital report." }
       ]
     },
@@ -331,7 +331,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Khí lí tưởng", en: "Chapter II. Ideal gases" },
       tieu: { vi: "Bài 10. Định luật Charles", en: "Lesson 10. Charles's law" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 12–13 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 12–13 (school teaching plan)" } }
       ],
       giang: [

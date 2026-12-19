@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 25. Phần mềm chỉnh sửa ảnh · 2 tiết (90 phút) · Chủ đề 7
-   Nguồn: SGK Tin học 11 KNTT trang 116–121 (qua trang tóm tắt tin-hoc/tin11-bai25.html, đã đối chiếu tên lệnh với hướng dẫn GIMP bản mới). Chưa đối chiếu với tệp PowerPoint Bài 25 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11 trang 116–121 (qua trang tóm tắt tin-hoc/tin11-bai25.html, đã đối chiếu tên lệnh với hướng dẫn GIMP bản mới). Chưa đối chiếu với tệp PowerPoint Bài 25 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11); hình là sơ đồ giản lược do trang web vẽ.
    Thầy kiểm tra giúp: phiên bản GIMP ở phòng máy (SGK dùng 2.10.24; bản mới mở sẵn chế độ một cửa sổ, lệnh xuất là File → Export As…); slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng.
    Hai chương trình Python tự viết: tính kích thước in theo dpi; mô phỏng ảnh điểm ảnh bằng kí tự (cắt, xoay, phóng to).
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, giao diện tiếng Anh của GIMP và một phần Worksheet 25. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh. Lớp khá: Mức 3 – HS giải thích phép tính dpi bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, GIMP's English interface and part of Worksheet 25. New classes: Level 1 – only the word list and the command names. Stronger classes: Level 3 – Ss explain dpi calculations in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 25 và giao diện GIMP; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 25 và giao diện GIMP; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "pixel", am: "/ˈpɪksl/", nghia: "điểm ảnh", cau: "A bitmap image is made of pixels." },
         { tu: "resolution", am: "/ˌrezəˈluːʃn/", nghia: "độ phân giải", cau: "Photos for printing need a resolution of 300 dpi." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A photo has 3000 × 2000 pixels. What is its print size at 150 dpi?", dap: "3000 ÷ 150 = 20 inches; 2000 ÷ 150 ≈ 13.33 inches." },
           { loai: "giaiThich", de: "Explain in English why a 600 × 600 photo printed at 100 dpi is twice as wide as at 200 dpi.", dap: "Print size = pixels ÷ dpi: 600 ÷ 100 = 6 inches and 600 ÷ 200 = 3 inches, so each side is twice as long (four times the area)." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 25, trang 116–121; hướng dẫn chính thức GIMP (docs.gimp.org)."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 25, trang 116–121; hướng dẫn chính thức GIMP (docs.gimp.org)."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video", en: "Topic 7. Photo editing and video making software" },
       tieu: { vi: "Bài 25. Phần mềm chỉnh sửa ảnh", en: "Lesson 25. Photo editing software" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

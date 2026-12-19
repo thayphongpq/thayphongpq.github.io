@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Bài 15. Thực hành: Đo tốc độ truyền âm
+/* Bài giảng song ngữ – Vật lí 11 – Bài 15. Thực hành: Đo tốc độ truyền âm
    NGUỒN ĐÃ ĐỐI CHIẾU:
-   - PowerPoint của thầy Lâm Thế Phong: "VL11 KNTT Bài 15. Thực hành đo tốc độ truyền âm.pptx" (Drive, 1,6 MB) – đã đọc phần chữ
+   - PowerPoint của thầy Lâm Thế Phong: "VL11 Bài 15. Thực hành đo tốc độ truyền âm.pptx" (Drive, 1,6 MB) – đã đọc phần chữ
      (10 slide): Khởi động (câu hỏi mở bài SGK); I. Dụng cụ thí nghiệm (máy phát tần số, bộ thí nghiệm đo tốc độ truyền âm);
      II. Thiết kế phương án (lắp ống trụ lồng pit-tông lên giá, ghép loa sát đầu dưới; có thể dùng âm thoa thay loa;
      3 câu hỏi a, b, c); III. Tiến hành (3 bước, tần số 500 Hz, đo l₁, l₂ mỗi vị trí 3 lần); IV. Kết quả (Bảng 15.1);
      link mẫu báo cáo thực hành (rút gọn bom.so – không chép vào bài, thầy tự phát mẫu). Hình trong PowerPoint bị mất khi đọc → vẽ lại SVG.
      PowerPoint không có trò chơi, đáp án câu hỏi thiết kế, xử lí số liệu chi tiết, luyện tập, vận dụng → soạn thêm theo SGK, phụ lục.
-   - SGK Vật lí 11 KNTT trang 58–59 (chữ OCR): câu mở bài, mục I (5 dụng cụ (1)–(5), Hình 15.1), mục II (3 câu hỏi), mục III
+   - SGK Vật lí 11 trang 58–59 (chữ OCR): câu mở bài, mục I (5 dụng cụ (1)–(5), Hình 15.1), mục II (3 câu hỏi), mục III
      (3 bước), mục IV (Bảng 15.1: chiều dài cột không khí khi âm to nhất (mm), lần 1–3, giá trị trung bình, sai số; xử lí kết quả
      a–d: d = l₂ − l₁, v = λf = 2df, sai số, giải thích vì sao không dùng riêng l₁ hay l₂), Em đã học, Em có thể (đàn K'lông pút),
      Em có biết (Bảng 15.2 tốc độ âm: không khí 340, nước 1 500, gỗ 3 400, thuỷ tinh 5 500, thép 6 100 m/s).
@@ -57,7 +57,7 @@ window.BAI_GIANG = {
         { vi: "Mẫu báo cáo thực hành, Bảng 15.1 in sẵn; tệp bảng tính mẫu; phiếu từ vựng, phiếu bài tập (nút “Phiếu cho học sinh”).", en: "Lab report forms, printed Table 15.1; a sample spreadsheet file; vocabulary list and worksheet (the “Student worksheets” button)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), máy tính cầm tay, vở ghi, giấy nháp.", en: "Physics 11 textbook, calculator, notebook, scrap paper." },
+        { vi: "SGK Vật lí 11, máy tính cầm tay, vở ghi, giấy nháp.", en: "Physics 11 textbook, calculator, notebook, scrap paper." },
         { vi: "Ôn Bài 8 (v = λf), Bài 13 (sóng dừng: nút, bụng, điều kiện có sóng dừng) và cách tính sai số (Vật lí 10, Bài 3); đọc trước Bài 15; mỗi nhóm một điện thoại có ứng dụng phát tần số nếu được phép.", en: "Review Lesson 8 (v = λf), Lesson 13 (standing waves: nodes, antinodes, conditions) and measurement errors (Physics 10, Lesson 3); read Lesson 15; one phone with a tone-generator app per group, if allowed." }
       ]
     },
@@ -276,7 +276,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Sóng", en: "Chapter II. Waves" },
       tieu: { vi: "Bài 15. Thực hành: Đo tốc độ truyền âm", en: "Lesson 15. Practical: measuring the speed of sound" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 16, 17 (theo kế hoạch giáo dục) · Phòng thực hành", en: "Time: 2 periods · Weeks 16 and 17 (school teaching plan) · Physics lab" } }
       ],
       giang: [

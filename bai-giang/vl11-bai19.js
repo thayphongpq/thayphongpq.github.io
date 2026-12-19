@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 11 (Kết nối tri thức) – Chương III. Điện trường – Bài 19. Thế năng điện
+/* Bài giảng song ngữ – Vật lí 11 – Chương III. Điện trường – Bài 19. Thế năng điện
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - PowerPoint của thầy: "VL11 KNTT Bài 19. Thế năng điện.pptx" (Drive, 2,4 MB, đọc được chữ; công thức và hình bị mất khi đọc):
+   - PowerPoint của thầy: "VL11 Bài 19. Thế năng điện.pptx" (Drive, 2,4 MB, đọc được chữ; công thức và hình bị mất khi đọc):
      khởi động Thế năng trọng trường – Thế năng đàn hồi; I. Công của lực điện (đoạn MN, đường gấp khúc MPN; hình có M, P, N, s, s₁, s₂,
      d, M', P', P''; kết luận không phụ thuộc hình dạng đường đi; biểu thức A_MN = qEd (19.1), bảng q, E, d; lưu ý trường tĩnh điện là
      trường thế); II.1 Thế năng trong điện trường đều W_M = qEd (19.2), mốc ở bản âm hoặc vô cực; II.2 Thế năng trong điện trường bất kì
      (19.3) – khả năng sinh công của điện trường, mốc ở vô cực, “V là hệ số tỉ lệ, phụ thuộc điện trường và vị trí điểm M”;
      Luyện tập Câu 1–8.
-   - SGK Vật lí 11 KNTT, Bài 19, tr.76–78 (PDF trang 77–79; trang PDF = trang sách + 1), đọc bằng Drive viewer (chụp màn hình từng trang)
+   - SGK Vật lí 11, Bài 19, tr.76–78 (PDF trang 77–79; trang PDF = trang sách + 1), đọc bằng Drive viewer (chụp màn hình từng trang)
      ngày 14/12/2026: câu hỏi mở đầu tr.76 (quỹ đạo điện tích q > 0 bay vuông góc đường sức; “điện tích q có tồn tại thế năng tương tự
      như vật khối lượng m trong trọng trường không?”); I. Công của lực điện (Hình 19.1: M, P, N, s, s₁, s₂, M', d; A_MN = qEd (19.1),
      “d là độ dài đại số của đoạn MM', là hình chiếu của đoạn MN trên một đường sức điện”; với điện trường bất kì công cũng không phụ thuộc
@@ -29,7 +29,7 @@
    - Trang tóm tắt bai/vl11-b19-the-nang-dien.json (tên tiếng Anh “Electric potential energy”, 6 thuật ngữ, Ví dụ 1–2).
    - Hình: tự vẽ trong vl11-bai19/ (cong-luc-dien, the-nang, tam-giac, sung-electron). Không dùng ảnh chụp, không video.
    ĐÃ BỎ / ĐÃ SỬA / THẦY CẦN XEM LẠI
-   - PPT “làm dịch chuyên của điện tích” → “làm dịch chuyển điện tích”; “điện trường bất kỳ” → “bất kì” (theo SGK KNTT); “Một tích q” (Câu 8)
+   - PPT “làm dịch chuyên của điện tích” → “làm dịch chuyển điện tích”; “điện trường bất kỳ” → “bất kì” (theo SGK); “Một tích q” (Câu 8)
      → “Một điện tích q”.
    - PPT ghi (19.3) cho cả hai công thức của điện trường bất kì (công thức bị mất khi đọc); bài giảng theo SGK: W_M = A_M∞ (19.3) và
      W_M = V_M·q (19.4). PPT “Trường tĩnh điện là một trường thế” giữ lại; SGK diễn đạt “tính chất chung của một số trường lực như trường
@@ -61,7 +61,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu từ vựng, phiếu bài tập (Worksheet 19); bảng phụ cho các nhóm; tệp bảng tính mẫu (cột q, E, d, A, W).", en: "The vocabulary list and Worksheet 19; mini-boards for groups; a sample spreadsheet (columns q, E, d, A, W)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 11 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
+        { vi: "SGK Vật lí 11, vở ghi, máy tính cầm tay, thước kẻ.", en: "Physics 11 textbook, notebook, calculator, ruler." },
         { vi: "Ôn công cơ học A = F·s·cosα, thế năng trọng trường Wt = mgh (Vật lí 10) và điện trường đều E = U/d (Bài 18); đọc trước SGK tr.76–78.", en: "Review mechanical work A = F s cos α, gravitational potential energy Wt = mgh (Physics 10) and the uniform field E = U/d (Lesson 18); read pages 76–78." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính (nếu có) để xem video/mô phỏng và dùng Padlet/Google Docs.", en: "One phone or computer per group (if possible) to watch videos or simulations and to use Padlet/Google Docs." }
       ]
@@ -319,7 +319,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Điện trường", en: "Chapter III. Electric field" },
       tieu: { vi: "Bài 19. Thế năng điện", en: "Lesson 19. Electric potential energy" },
       khoi: [
-        { p: { vi: "Vật lí 11 · Kết nối tri thức", en: "Physics 11 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 11", en: "Physics 11 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 23–24 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 23–24 (school teaching plan)" } }
       ],
       giang: [
@@ -452,7 +452,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss with your partner for one minute.", "Thảo luận với bạn bên cạnh một phút."], ["Write down your prediction.", "Ghi lại dự đoán của em."]],
       tu: [["gravitational potential energy", "/ˌɡrævɪˈteɪʃənl pəˈtenʃl ˈenədʒi/", "thế năng trọng trường"], ["elastic potential energy", "/ɪˈlæstɪk pəˈtenʃl ˈenədʒi/", "thế năng đàn hồi"], ["predict", "/prɪˈdɪkt/", "dự đoán"]],
-      meo: "Theo hai slide mở đầu PowerPoint của thầy (“Thế năng trọng trường”, “Thế năng đàn hồi”) và câu hỏi mở đầu SGK tr.76 (hình quỹ đạo parabol của điện tích bay vuông góc đường sức – nối với Bài 18). Ôn nhanh Vật lí 10 (Bài 25, 26 KNTT): công của trọng lực không phụ thuộc đường đi. Ghi dự đoán lên góc bảng để quay lại ở slide 11–12."
+      meo: "Theo hai slide mở đầu PowerPoint của thầy (“Thế năng trọng trường”, “Thế năng đàn hồi”) và câu hỏi mở đầu SGK tr.76 (hình quỹ đạo parabol của điện tích bay vuông góc đường sức – nối với Bài 18). Ôn nhanh Vật lí 10 (Bài 25, 26): công của trọng lực không phụ thuộc đường đi. Ghi dự đoán lên góc bảng để quay lại ở slide 11–12."
     },
 
     /* ===== 6. Ô chữ khởi động (thêm) ===== */

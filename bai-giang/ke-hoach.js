@@ -191,7 +191,7 @@
     ["Trường: ..............................................", "Họ và tên giáo viên: ...........................................", "Tổ: ..............................................", "Ngày soạn: ..... /..... /.........."].forEach(function (x) { dt.appendChild(tao("div", "", x)); });
     main.appendChild(dt);
     main.appendChild(tao("h1", "", "Kế hoạch bài dạy song ngữ · Bilingual lesson plan (CLIL)"));
-    main.appendChild(tao("p", "phu", MON + " " + lop + " (Kết nối tri thức với cuộc sống) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học " + (tin ? "các môn khoa học" : "Vật lí") + " bằng tiếng Anh của Bộ GD&ĐT"));
+    main.appendChild(tao("p", "phu", MON + " " + lop + " (chương trình GDPT 2018) · theo mẫu kế hoạch bài dạy minh hoạ trong tài liệu dạy học " + (tin ? "các môn khoa học" : "Vật lí") + " bằng tiếng Anh của Bộ GD&ĐT"));
     var tb = tao("div", "giua"); tb.appendChild(khoi2({ en: B.tieuDe.en.toUpperCase(), vi: B.tieuDe.vi.toUpperCase() }, "ten-bai"));
     if (K.thoiLuong) tb.appendChild(tao("p", "", "Duration – Thời lượng: " + K.thoiLuong));
     main.appendChild(tb);

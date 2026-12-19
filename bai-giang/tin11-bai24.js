@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 24. Thực hành sao lưu dữ liệu · 2 tiết (90 phút) · Chủ đề 6 (bài cuối chủ đề)
-   Nguồn: SGK Tin học 11 KNTT trang 113–115 (qua trang tóm tắt tin-hoc/tin11-bai24.html). Chưa đối chiếu với tệp PowerPoint Bài 24 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11 trang 113–115 (qua trang tóm tắt tin-hoc/tin11-bai24.html). Chưa đối chiếu với tệp PowerPoint Bài 24 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: tên bảng chọn và tuỳ chọn Export database as SQL theo phiên bản HeidiSQL ở phòng máy; mysqldump (slide 14) là mở rộng, SGK không nêu;
    slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng. Hai chương trình Python tự viết, mô phỏng tệp sao lưu kiểu HeidiSQL bằng SQLite trong trang.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, giao diện tiếng Anh của HeidiSQL và một phần Worksheet 24. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh trên giao diện. Lớp khá: Mức 3 – HS trình bày quy trình sao lưu bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, HeidiSQL's English interface and part of Worksheet 24. New classes: Level 1 – only the word list and the command names. Stronger classes: Level 3 – Ss present the backup steps in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 24 và giao diện HeidiSQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 24 và giao diện HeidiSQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "back up", am: "/bæk ʌp/", nghia: "sao lưu (động từ)", cau: "Back up the database every week." },
         { tu: "restore", am: "/rɪˈstɔː(r)/", nghia: "phục hồi", cau: "We restore mymusic from the file." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "You delete rows with idBanthuam > 5 from banthuam (9 rows). How many rows are left, and how many after restoring?", dap: "5 rows are left; 9 rows after restoring." },
           { loai: "giaiThich", de: "Explain in English how to move a database to another computer.", dap: "Export it as a .sql file on the old computer, copy the file (USB, network or cloud), then load and run it in HeidiSQL on the new computer and check the tables." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 24, trang 113–115."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 24, trang 113–115."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 24. Thực hành sao lưu dữ liệu", en: "Lesson 24. Practice: backing up data" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

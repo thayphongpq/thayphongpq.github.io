@@ -197,7 +197,7 @@
     }
     document.title = "Mô phỏng – Thí nghiệm ảo - " + THONG_TIN.tenTrang;
     const nhom = [["10", "Vật lý 10"], ["11", "Vật lý 11"], ["12", "Vật lý 12"], ["HSG-THCS", "Ôn thi HSG THCS"], ["HSG-THPT", "Ôn thi HSG THPT"]];
-    return dauMuc("Mô phỏng – Thí nghiệm ảo Vật lý", "Em tự thay đổi thông số, đo đạc, quan sát hiện tượng và rút ra quy luật. Mọi mô phỏng do Góc Lý - Tin tự viết theo bài SGK Kết nối tri thức, có phiếu học tập Việt – Anh; nhiều bài có hình 3D xoay được và nút xem 2D cho máy yếu. Chạy ngay trên máy tính và điện thoại, không cần cài đặt.") +
+    return dauMuc("Mô phỏng – Thí nghiệm ảo Vật lý", "Em tự thay đổi thông số, đo đạc, quan sát hiện tượng và rút ra quy luật. Mọi mô phỏng do Góc Lý - Tin tự viết theo bài SGK chương trình GDPT 2018, có phiếu học tập Việt – Anh; nhiều bài có hình 3D xoay được và nút xem 2D cho máy yếu. Chạy ngay trên máy tính và điện thoại, không cần cài đặt.") +
       '<div class="loc"><div class="loc__hang"><span class="loc__ten">Khối</span>' +
       [["", "Tất cả"]].concat(nhom.filter(function (n) { return dsThiNghiem.some(hopLopTN(n[0])); })).map(function (n) {
         return '<button type="button" class="chip" data-loc="lop" data-giatri="' + n[0] + '" aria-pressed="' + (boLoc.lop === n[0]) + '">' + esc(n[1].replace("Vật lý ", "Lớp ").replace("Ôn thi ", "")) + "</button>";

@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 14. Định dạng văn bản bằng CSS · Chủ đề 4 · 2 tiết (tiết 2 có thực hành trang Lịch sử CSS)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai14.html (theo SGK Tin học 12 KNTT và bài giảng của thầy).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai14.html (theo SGK Tin học 12 và bài giảng của thầy).
    Chưa đối chiếu với tệp PowerPoint Bài 14 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) và mã AI 12.C2.1 là tôi lấy theo các bài HTML trước;
    slide AI là phần mở rộng; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải; cỡ px của từ khoá large, small... là giá trị thường gặp ở trình duyệt.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: tên thuộc tính CSS là từ tiếng Anh thật (font, size, weight, italic, indent, align), học sinh vừa học CSS vừa học từ; bảng từ (slide 4), Worksheet 14. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc thuộc tính bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: CSS property names are real English words (font, size, weight, italic, indent, align), so Ss learn CSS and English together; word list (slide 4), Worksheet 14. New classes: Level 2 – teach in Vietnamese and read properties in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 14; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 14; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "font family", am: "/fɒnt ˈfæməli/", nghia: "họ phông chữ", cau: "Arial belongs to the sans-serif font family." },
         { tu: "serif", am: "/ˈserɪf/", nghia: "chân chữ (phông có chân)", cau: "Times New Roman is a serif font." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "The parent text is 20px. Find 1.5em, 200% and 12pt in px.", dap: "30px; 40px; 16px (12 x 96 / 72)." },
           { loai: "giaiThich", de: "Rules: h1 {text-align: center !important;} then h1 {text-align: right;}. Explain in English how h1 is aligned.", dap: "h1 is centred, because !important has the highest priority even though the right rule comes later." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 14; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 14; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 14. Định dạng văn bản bằng CSS", en: "Lesson 14. Styling text with CSS" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

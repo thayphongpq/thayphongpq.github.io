@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 16. Định dạng khung · Chủ đề 4 · 2 tiết (tiết 2 có thực hành bảng 16 tên màu)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai16.html (theo SGK Tin học 12 KNTT và bài giảng của thầy).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai16.html (theo SGK Tin học 12 và bài giảng của thầy).
    Chưa đối chiếu với tệp PowerPoint Bài 16 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) và mã AI 12.C2.1 là tôi lấy theo các bài HTML trước;
    slide AI, inline-block và border-radius là phần mở rộng; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải;
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: block, inline, padding, margin, border, class, id là tiếng Anh; mô hình khung dễ minh hoạ bằng hình nên dạy được nhiều bằng tiếng Anh; bảng từ (slide 4), Worksheet 16. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc thuộc tính bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: block, inline, padding, margin, border, class and id are English; the box model is easy to show in pictures, so much can be taught in English; word list (slide 4), Worksheet 16. New classes: Level 2 – teach in Vietnamese and read properties in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 16; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 16; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "block", am: "/blɒk/", nghia: "khối (phần tử khối)", cau: "A block element starts on a new line." },
         { tu: "inline", am: "/ˈɪnlaɪn/", nghia: "nội tuyến", cau: "strong is an inline element." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Write what margin: 10px 20px 30px 40px; means.", dap: "Top 10px, right 20px, bottom 30px, left 40px." },
           { loai: "giaiThich", de: "Explain in English the difference between .test .more and .test.more.", dap: ".test .more picks elements in class more inside an element of class test; .test.more picks elements in both classes." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 16; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 16; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 16. Định dạng khung", en: "Lesson 16. Styling boxes" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

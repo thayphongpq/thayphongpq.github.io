@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 21. Hội thảo hướng nghiệp · Chủ đề 5. Hướng nghiệp với tin học · 2 tiết (bài hoạt động theo nhóm)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai21.html (theo SGK Tin học 12 KNTT; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai21.html (theo SGK Tin học 12; hình do trang vẽ để tóm tắt).
    Chưa đối chiếu với tệp PowerPoint Bài 21 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    tiết 1 là chuẩn bị, tiết 2 là buổi hội thảo – thầy có thể tách xa hai tiết để HS có thời gian tìm thông tin;
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS dùng tiếng Anh cho tên vai trò (presenter, moderator), tên công việc CNTT và mẫu câu trình bày; mỗi nhóm mở đầu hoặc kết thúc bài bằng 2–3 câu tiếng Anh; bảng từ (slide 4), Worksheet 21. Lớp mới làm quen: Mức 2 – trình bày tiếng Việt, tên công việc bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – cả hội thảo bằng tiếng Anh.", en: "Level 3: Ss use English for role names (presenter, moderator), IT job names and presentation phrases; each group opens or closes with 2–3 English sentences; word list (slide 4), Worksheet 21. New classes: Level 2 – present in Vietnamese with English job names. Advanced classes: Level 4 – the whole workshop in English." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 21; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 21; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "workshop", am: "/ˈwɜːkʃɒp/", nghia: "hội thảo", cau: "Our class holds a career workshop." },
         { tu: "career guidance", am: "/kəˈrɪə ˈɡaɪdns/", nghia: "hướng nghiệp", cau: "Career guidance helps you choose a job." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A group scores 8, 7, 9, 8 and 10. What is the average?", dap: "(8 + 7 + 9 + 8 + 10) / 5 = 8.4." },
           { loai: "giaiThich", de: "Explain in English why you should not post a person's phone number with your career poster.", dap: "It is personal information; sharing it without permission can put the person at risk." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 21; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 21; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 5. Hướng nghiệp với tin học", en: "Topic 5. Careers in informatics" },
       tieu: { vi: "Bài 21. Hội thảo hướng nghiệp", en: "Lesson 21. Career workshop" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

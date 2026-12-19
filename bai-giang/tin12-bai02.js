@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 2. Trí tuệ nhân tạo trong khoa học và đời sống · 2 tiết (90 phút), khớp PPCT (2LT) · Chủ đề 1
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai02.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ (năng lực số 1.1.NC1a, 1.1.NC1b;
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai02.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ (năng lực số 1.1.NC1a, 1.1.NC1b;
    AI 12.A1.1, 12.A2.1). Chưa đối chiếu với tệp PowerPoint Bài 2 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải theo nội dung bài, chưa có lời mô tả mã 12.A1.1, 12.A2.1 trong PPCT;
    các ví dụ như DeepMind, robot Grace, Google Maps là thông tin cập nhật nhanh, nên kiểm tra lại khi dạy.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, tên lĩnh vực tiếng Anh và một phần Worksheet 2. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ. Lớp khá: Mức 3 – nhóm trình bày một nguy cơ của AI bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, English field names and part of Worksheet 2. New classes: Level 1 – only the word list. Stronger classes: Level 3 – groups present one AI risk in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 2; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 2; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "machine learning", am: "/məˈʃiːn ˌlɜːnɪŋ/", nghia: "học máy", cau: "Machine learning finds patterns in data." },
         { tu: "computer vision", am: "/kəmˈpjuːtə ˌvɪʒn/", nghia: "thị giác máy tính", cau: "Computer vision reads number plates on cars." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Without traffic, route A takes 15 minutes and route B takes 16 minutes. A jam adds 10 minutes to route A. Which route is faster now, and by how many minutes?", dap: "Route A: 15 + 10 = 25 minutes; route B: 16 minutes. Route B is faster by 9 minutes." },
           { loai: "giaiThich", de: "Explain in English why we should check information that a chatbot gives us.", dap: "A chatbot can make up information that sounds correct, so we should check it with reliable sources before we use it." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 2; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 2; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 1. Máy tính và xã hội tri thức", en: "Topic 1. Computers and the knowledge society" },
       tieu: { vi: "Bài 2. Trí tuệ nhân tạo trong khoa học và đời sống", en: "Lesson 2. Artificial intelligence in science and daily life" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

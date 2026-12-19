@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương I. Vật lí nhiệt – Bài 2. Nội năng. Định luật I của nhiệt động lực học
+/* Bài giảng song ngữ – Vật lí 12 – Chương I. Vật lí nhiệt – Bài 2. Nội năng. Định luật I của nhiệt động lực học
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 3 tiết, tuần 2–3; yêu cầu cần đạt,
      năng lực số 1.3.NC1a, 5.1.NC1a, 2.2.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLa.
@@ -19,17 +19,17 @@
    - PPTVL 12: công thức Q = mcΔT thuộc Bài 4 (Nhiệt dung riêng) → không đưa vào bài này.
    - Câu đúng/sai KGV số 2 dùng công của khí khi áp suất không đổi |A| = p·ΔV (suy ra từ F = pS, A = F·d của Vật lí 10); SGK Bài 2 không
      nêu công thức này → giữ, có ghi gợi ý trong lời giải.
-   - Tài liệu tiếng Anh thường viết ΔU = Q − W (W là công hệ THỰC HIỆN); SGK KNTT viết ΔU = A + Q (A là công hệ NHẬN) → bài giảng dùng
+   - Tài liệu tiếng Anh thường viết ΔU = Q − W (W là công hệ THỰC HIỆN); SGK viết ΔU = A + Q (A là công hệ NHẬN) → bài giảng dùng
      đúng SGK và nhắc học sinh phân biệt (slide hoạt động AI).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (0,6), tiếng Anh dùng dấu chấm (0.6).
-   Rà soát 13/12/2026: SGK KNTT Bài 2 ở tr.10–14 (đối chiếu lời giải SGK trên loigiaihay.com, vietjack.com). PowerPoint KGV ghi
-   trang 12–16, “Hình 2.1 mài dao”, “Luyện tập 1, 2”, “Vận dụng búa đập miếng sắt” – KHÔNG khớp SGK KNTT → đổi “mở sách trang 10”,
-   gắn đúng câu hỏi KNTT: mở đầu tr.10 (nước đang sôi), câu hỏi tr.10 (U phụ thuộc T, V), Hoạt động tr.11 (ống nghiệm – nút bấc),
+   Rà soát 13/12/2026: SGK Bài 2 ở tr.10–14 (đối chiếu lời giải SGK trên loigiaihay.com, vietjack.com). PowerPoint KGV ghi
+   trang 12–16, “Hình 2.1 mài dao”, “Luyện tập 1, 2”, “Vận dụng búa đập miếng sắt” – KHÔNG khớp SGK → đổi “mở sách trang 10”,
+   gắn đúng câu hỏi: mở đầu tr.10 (nước đang sôi), câu hỏi tr.10 (U phụ thuộc T, V), Hoạt động tr.11 (ống nghiệm – nút bấc),
    câu hỏi 1, 2 tr.11, câu hỏi tr.12 (ý nghĩa ΔU = Q, ΔU = A, ΔU = A + Q – thêm bảng ở slide 15), Hoạt động tr.13 (máy hơi nước,
    động cơ đốt trong – slide 18), câu hỏi 1, 2 tr.14 (nóng chảy/ngưng tụ; vật trượt dốc A_ms = −94,5 J – thêm bài 3 slide 17);
-   ví dụ/bài tập không có trong KNTT bỏ chữ “SGK”. Vẽ lại hình quy ước dấu (song ngữ, nhãn không đè mũi tên): vl12-bai02/quy-uoc-dau.svg.
+   ví dụ/bài tập không có trong bỏ chữ “SGK”. Vẽ lại hình quy ước dấu (song ngữ, nhãn không đè mũi tên): vl12-bai02/quy-uoc-dau.svg.
    Thêm slide 12 thí nghiệm: PhET “Gas Properties” + YouTube ElRq5v8GZEg “Adiabatic Compression” (Williams College Physics).
    Đánh số lại slide 13–28; thêm đáp án mẫu câu hỏi GV trò chơi; thêm khbd. Thầy xem lại: đáp án câu hỏi tr.12, tr.14 theo SGV.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
@@ -50,7 +50,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập: bảng ghi số liệu 3 lần đo; thẻ ✔ Đúng / ✘ Sai; bảng điểm 4 đội.", en: "Worksheet: a data table for 3 trials; TRUE / FALSE cards; a score board for 4 teams." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Ôn Bài 1 (mô hình động học phân tử) và Vật lí 10 (công A = F·d, động năng, thế năng, bảo toàn năng lượng); mỗi nhóm một điện thoại/máy tính có bảng tính (Excel/Google Trang tính).", en: "Review Lesson 1 and Physics 10 (work, kinetic and potential energy, conservation of energy); one phone or computer with a spreadsheet app per group." }
       ]
     },
@@ -115,7 +115,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "In one cycle of a heat engine, the working substance absorbs 1200 J of heat from the hot reservoir and does 400 J of useful mechanical work. Its internal energy is the same at the end of the cycle. Calculate the heat transferred to the cold reservoir.", dap: "Over one cycle ΔU = 0, so the energy in equals the energy out: Q₁ = Q₂ + A, so Q₂ = 1200 − 400 = 800 J." },
           { loai: "giaiThich", de: "A blacksmith hammers a piece of iron until it is hot, then drops it into a bucket of cold water. (a) In each stage, how does the internal energy of the iron change, and in which way (doing work or heat transfer)? (b) When does the heat transfer stop?", dap: "(a) Hammering: work is done on the iron (A > 0), so its internal energy increases. In the water: the iron gives heat to the water (Q < 0 for the iron), so its internal energy decreases and that of the water increases. (b) The heat transfer stops when the iron and the water reach the same temperature: they are in thermal equilibrium." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet 2, Lesson 12.2, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); viết định luật I theo kí hiệu SGK KNTT ΔU = A + Q (tài liệu: ΔU = q + W, cùng quy ước dấu); câu vật trượt dốc đổi g = 9,81 thành 9,8 m/s² cho khớp SGK tr.14 (đáp số −94,5 J) và hỏi độ tăng nội năng của cả vật và mặt dốc (tài liệu giả sử toàn bộ vào vật – chưa sát thực tế); thêm câu trắc nghiệm, nối cột, điền khuyết, đúng/sai và câu giải thích thợ rèn. Câu động cơ nhiệt dùng cho học sinh đã học slide mở rộng."
+        nguon: "Phiếu chuyển thể từ Worksheet 2, Lesson 12.2, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); viết định luật I theo kí hiệu SGK ΔU = A + Q (tài liệu: ΔU = q + W, cùng quy ước dấu); câu vật trượt dốc đổi g = 9,81 thành 9,8 m/s² cho khớp SGK tr.14 (đáp số −94,5 J) và hỏi độ tăng nội năng của cả vật và mặt dốc (tài liệu giả sử toàn bộ vào vật – chưa sát thực tế); thêm câu trắc nghiệm, nối cột, điền khuyết, đúng/sai và câu giải thích thợ rèn. Câu động cơ nhiệt dùng cho học sinh đã học slide mở rộng."
       },
       docCongThuc: [
         ["ΔU = A + Q", "delta U equals A plus Q", "The increase in internal energy equals the work done on the system plus the heat transferred to the system."],
@@ -314,7 +314,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 2. Nội năng. Định luật I của nhiệt động lực học", en: "Lesson 2. Internal energy. The first law of thermodynamics" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 2–3 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 2–3 (school teaching plan)" } }
       ],
       giang: [
@@ -327,7 +327,7 @@ window.BAI_GIANG = {
         ["Work in your groups of four or five.", "Các em làm việc theo nhóm 4–5 bạn."]
       ],
       tu: [["internal energy", "/ɪnˈtɜːnl ˈenədʒi/", "nội năng"], ["thermodynamics", "/ˌθɜːməʊdaɪˈnæmɪks/", "nhiệt động lực học"], ["law", "/lɔː/", "định luật"]],
-      meo: "Bài 3 tiết (Phụ lục III: tuần 2, 3, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 Khái niệm nội năng, I.2 Các cách làm biến đổi nội năng và hai thí nghiệm, góc thí nghiệm mô phỏng – video (slide 4–12, gồm slide Từ vựng 4). Tiết 2: câu hỏi SGK tr.11, hoạt động năng lực số với dữ liệu thí nghiệm, II. Định luật I, ví dụ và bài tập (slide 13–17; slide 18 động cơ nhiệt là phần thêm). Tiết 3: hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 19–27). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thí nghiệm, câu hỏi) và PPTVL 12 (ví dụ thực tế, câu hỏi trắc nghiệm, trả lời ngắn). Rà soát 13/12/2026: SGK KNTT Bài 2 ở tr.10–14 (lời giải SGK trên loigiaihay.com, vietjack.com); số trang, số câu hỏi, Hình 2.1 trong PowerPoint KGV KHÔNG khớp SGK KNTT (có thể theo bộ sách khác) → đã đổi các nhãn “SGK” cho khớp KNTT, phần không có trong KNTT ghi là bài tập/ví dụ bổ sung."
+      meo: "Bài 3 tiết (Phụ lục III: tuần 2, 3, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 Khái niệm nội năng, I.2 Các cách làm biến đổi nội năng và hai thí nghiệm, góc thí nghiệm mô phỏng – video (slide 4–12, gồm slide Từ vựng 4). Tiết 2: câu hỏi SGK tr.11, hoạt động năng lực số với dữ liệu thí nghiệm, II. Định luật I, ví dụ và bài tập (slide 13–17; slide 18 động cơ nhiệt là phần thêm). Tiết 3: hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 19–27). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thí nghiệm, câu hỏi) và PPTVL 12 (ví dụ thực tế, câu hỏi trắc nghiệm, trả lời ngắn). Rà soát 13/12/2026: SGK Bài 2 ở tr.10–14 (lời giải SGK trên loigiaihay.com, vietjack.com); số trang, số câu hỏi, Hình 2.1 trong PowerPoint KGV KHÔNG khớp SGK (có thể theo bộ sách khác) → đã đổi các nhãn “SGK” cho khớp, phần không có trong ghi là bài tập/ví dụ bổ sung."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -449,7 +449,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss in pairs for one minute.", "Thảo luận theo cặp trong một phút."]],
       tu: [["sharpen", "/ˈʃɑːpən/", "mài (cho sắc)"], ["blade", "/bleɪd/", "lưỡi dao"], ["extra energy", "/ˈekstrə ˈenədʒi/", "năng lượng nhận thêm"]],
-      meo: "Theo PowerPoint KGV, slide “Khởi động – Mài dao” (ví dụ của PowerPoint, không phải hình SGK KNTT). Câu hỏi GV thứ 3 là câu hỏi mở đầu SGK KNTT tr.10 (nối với Bài 1: đang sôi nhiệt độ không đổi). Gợi ý: năng lượng nhận thêm làm phân tử chuyển động nhanh hơn → động năng phân tử tăng → năng lượng các phân tử tăng. Chưa cần chốt; quay lại ở slide tổng kết. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) trong tiết 1; bù bằng slide Năng lực số & AI (slide 3) 2 → 1 phút và ô chữ (slide 6) 5 → 3 phút – tiết 1 vẫn 45 phút."
+      meo: "Theo PowerPoint KGV, slide “Khởi động – Mài dao” (ví dụ của PowerPoint, không phải hình SGK). Câu hỏi GV thứ 3 là câu hỏi mở đầu SGK tr.10 (nối với Bài 1: đang sôi nhiệt độ không đổi). Gợi ý: năng lượng nhận thêm làm phân tử chuyển động nhanh hơn → động năng phân tử tăng → năng lượng các phân tử tăng. Chưa cần chốt; quay lại ở slide tổng kết. Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) trong tiết 1; bù bằng slide Năng lực số & AI (slide 3) 2 → 1 phút và ô chữ (slide 6) 5 → 3 phút – tiết 1 vẫn 45 phút."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
@@ -549,7 +549,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Work in pairs and fill in the table.", "Làm theo cặp và điền vào bảng."]],
       tu: [["temperature", "/ˈtemprətʃə(r)/", "nhiệt độ"], ["volume", "/ˈvɒljuːm/", "thể tích"], ["depend on", "/dɪˈpend ɒn/", "phụ thuộc vào"]],
-      meo: "Câu hỏi SGK KNTT tr.10 (PowerPoint KGV ghi “Câu hỏi 1 tr.13”, lời tương tự) và phần giải thích; câu trắc nghiệm theo PPTVL 12 (Câu 3), sửa phương án nhiễu cuối. Có thể nói thêm: với khí lí tưởng (học ở chương II) bỏ qua thế năng tương tác, nên nội năng chỉ phụ thuộc nhiệt độ – chỉ nêu nếu học sinh hỏi."
+      meo: "Câu hỏi SGK tr.10 (PowerPoint KGV ghi “Câu hỏi 1 tr.13”, lời tương tự) và phần giải thích; câu trắc nghiệm theo PPTVL 12 (Câu 3), sửa phương án nhiễu cuối. Có thể nói thêm: với khí lí tưởng (học ở chương II) bỏ qua thế năng tương tác, nên nội năng chỉ phụ thuộc nhiệt độ – chỉ nêu nếu học sinh hỏi."
     },
 
     /* ===== 8. I.2 Các cách làm biến đổi nội năng ===== */
@@ -735,7 +735,7 @@ window.BAI_GIANG = {
         ["Watch the cotton carefully.", "Quan sát kĩ mẩu bông."]
       ],
       tu: [["fire syringe", "/ˈfaɪə sɪˈrɪndʒ/", "ống nén đốt (xilanh tạo lửa)"], ["cotton", "/ˈkɒtn/", "bông"], ["cork", "/kɔːk/", "nút bấc"], ["test tube", "/ˈtest tjuːb/", "ống nghiệm"]],
-      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng hai cách làm biến đổi nội năng (Phụ lục I: thực hiện được thí nghiệm, nêu mối liên hệ nội năng – năng lượng phân tử). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Hoạt động ống nghiệm – nút bấc là Hoạt động SGK KNTT tr.11 (câu 1, 2a–2c): nếu có dụng cụ, GV làm biểu diễn (đeo kính, hướng miệng ống ra chỗ trống, không đậy quá chặt). Không có mạng: dùng hai thí nghiệm slide 10, 11.",
+      meo: "Slide thêm (rà soát 13/12/2026) để kiểm chứng hai cách làm biến đổi nội năng (Phụ lục I: thực hiện được thí nghiệm, nêu mối liên hệ nội năng – năng lượng phân tử). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Hoạt động ống nghiệm – nút bấc là Hoạt động SGK tr.11 (câu 1, 2a–2c): nếu có dụng cụ, GV làm biểu diễn (đeo kính, hướng miệng ống ra chỗ trống, không đậy quá chặt). Không có mạng: dùng hai thí nghiệm slide 10, 11.",
       them: true
     },
 
@@ -766,7 +766,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Each group writes two examples on the board.", "Mỗi nhóm viết hai ví dụ lên bảng."]],
       tu: [["pump", "/pʌmp/", "cái bơm; bơm"], ["brake", "/breɪk/", "phanh"], ["stove", "/stəʊv/", "bếp"]],
-      meo: "Câu hỏi 1, 2 SGK KNTT tr.11 (PowerPoint KGV ghi “Câu hỏi 2 tr.14”, “Luyện tập 1 tr.15” với nội dung tương tự) kèm gợi ý (bơm xe đạp, đun nước); thêm ví dụ phanh xe, viên đá. Cho các nhóm thi đua ví dụ nhanh."
+      meo: "Câu hỏi 1, 2 SGK tr.11 (PowerPoint KGV ghi “Câu hỏi 2 tr.14”, “Luyện tập 1 tr.15” với nội dung tương tự) kèm gợi ý (bơm xe đạp, đun nước); thêm ví dụ phanh xe, viên đá. Cho các nhóm thi đua ví dụ nhanh."
     },
 
     /* ===== 13. Năng lực số: dữ liệu thí nghiệm ===== */
@@ -849,7 +849,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the law and the sign rules into your notebook.", "Chép định luật và quy ước dấu vào vở."]],
       tu: [["first law of thermodynamics", "/fɜːst lɔː əv ˌθɜːməʊdaɪˈnæmɪks/", "định luật I nhiệt động lực học"], ["system", "/ˈsɪstəm/", "hệ"], ["conservation of energy", "/ˌkɒnsəˈveɪʃn əv ˈenədʒi/", "bảo toàn năng lượng"], ["sign", "/saɪn/", "dấu"]],
-      meo: "Theo PowerPoint KGV, mục “II. Định luật 1 của nhiệt động lực học” và slide “Quy ước dấu”; bảng dưới là câu hỏi SGK KNTT tr.12 (ý nghĩa các hệ thức ΔU = Q, ΔU = A, ΔU = A + Q), đáp án soạn theo SGK – thầy đối chiếu SGV; PPTVL 12 thêm ý “vận dụng định luật bảo toàn năng lượng”. Mẹo nhớ: “nhận – dương, cho – âm”. Lưu ý PPTVL 12 có lỗi gõ “ΔU < 0 nội năng tăng” – đúng là giảm."
+      meo: "Theo PowerPoint KGV, mục “II. Định luật 1 của nhiệt động lực học” và slide “Quy ước dấu”; bảng dưới là câu hỏi SGK tr.12 (ý nghĩa các hệ thức ΔU = Q, ΔU = A, ΔU = A + Q), đáp án soạn theo SGK – thầy đối chiếu SGV; PPTVL 12 thêm ý “vận dụng định luật bảo toàn năng lượng”. Mẹo nhớ: “nhận – dương, cho – âm”. Lưu ý PPTVL 12 có lỗi gõ “ΔU < 0 nội năng tăng” – đúng là giảm."
     },
 
     /* ===== 15. Ví dụ + Luyện tập 2 ===== */
@@ -880,7 +880,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Two students, come to the board and solve parts a and b.", "Hai em lên bảng giải câu a và b."]],
       tu: [["surroundings", "/səˈraʊndɪŋz/", "môi trường xung quanh"], ["expand", "/ɪkˈspænd/", "giãn nở"], ["give out heat", "/ɡɪv aʊt hiːt/", "toả nhiệt"]],
-      meo: "Theo PowerPoint KGV (ghi “Ví dụ, Luyện tập 2 SGK tr.16” – không có trong SGK KNTT nên ở đây ghi là ví dụ, bài luyện tập bổ sung), đã tính lại: 150 − 95 = 55 kJ; 250 + 500 = 750 kJ; 250 − 100 = 150 kJ. Yêu cầu học sinh luôn viết bước “xác định dấu” trước khi thay số."
+      meo: "Theo PowerPoint KGV (ghi “Ví dụ, Luyện tập 2 SGK tr.16” – không có trong SGK nên ở đây ghi là ví dụ, bài luyện tập bổ sung), đã tính lại: 150 − 95 = 55 kJ; 250 + 500 = 750 kJ; 250 − 100 = 150 kJ. Yêu cầu học sinh luôn viết bước “xác định dấu” trước khi thay số."
     },
 
     /* ===== 16. Bài tập thêm (PPTVL 12) ===== */
@@ -919,7 +919,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Solve problem 1 on your own, then check with your partner.", "Tự giải bài 1, rồi đối chiếu với bạn bên cạnh."]],
       tu: [["constant speed", "/ˈkɒnstənt spiːd/", "chuyển động đều"], ["friction force", "/ˈfrɪkʃn fɔːs/", "lực ma sát"], ["horizontal", "/ˌhɒrɪˈzɒntl/", "nằm ngang"]],
-      meo: "Theo PowerPoint PPTVL 12: câu trả lời ngắn 1, 2 và trắc nghiệm Câu 10 (đã sửa hai phương án trùng nhau). Đã tính lại: 2 000 − 1 500 = 500 J; 20 · 0,05 = 1 J, 1,5 − 1 = 0,5 J; Q = 10 − 100 = −90 J. Bài 2 nối với Vật lí 10 (A = F·d, định luật I Newton). Bài 3 là câu hỏi 2 SGK KNTT tr.14 (lời giải loigiaihay.com: A_ms = −94,5 J); đã tính lại: 102,9 − 8,405 = 94,495 J. Nếu thiếu giờ, giao bài 3 về nhà."
+      meo: "Theo PowerPoint PPTVL 12: câu trả lời ngắn 1, 2 và trắc nghiệm Câu 10 (đã sửa hai phương án trùng nhau). Đã tính lại: 2 000 − 1 500 = 500 J; 20 · 0,05 = 1 J, 1,5 − 1 = 0,5 J; Q = 10 − 100 = −90 J. Bài 2 nối với Vật lí 10 (A = F·d, định luật I Newton). Bài 3 là câu hỏi 2 SGK tr.14 (lời giải loigiaihay.com: A_ms = −94,5 J); đã tính lại: 102,9 − 8,405 = 94,495 J. Nếu thiếu giờ, giao bài 3 về nhà."
     },
 
     /* ===== 17. Thêm: động cơ nhiệt ===== */
@@ -941,7 +941,7 @@ window.BAI_GIANG = {
       ],
       hoiGV: [["Where is the cold reservoir of a motorbike engine?", "Nguồn lạnh của động cơ xe máy là gì?", "The outside air (không khí bên ngoài)."]],
       tu: [["heat engine", "/hiːt ˈendʒɪn/", "động cơ nhiệt"], ["efficiency", "/ɪˈfɪʃnsi/", "hiệu suất"], ["reservoir", "/ˈrezəvwɑː(r)/", "nguồn (nóng/lạnh)"]],
-      meo: "Phần thêm, theo PowerPoint PPTVL 12 (mục 4 “Động cơ nhiệt – hiệu suất”). SGK KNTT tr.13 có Hoạt động “dựa vào Hình 2.6b, c trình bày sơ lược cấu tạo và hoạt động của máy hơi nước và động cơ đốt trong” → nên dùng slide này cho hoạt động đó; công thức hiệu suất H = A/Q₁ là mở rộng. Đã sửa lời giải gốc: Q₁/Q₂ = 20/13 (gốc ghi 13/20). Dùng khi lớp khá hoặc giao đọc thêm, gắn với mục tiêu AI “tối ưu hoá hiệu suất truyền nhiệt”."
+      meo: "Phần thêm, theo PowerPoint PPTVL 12 (mục 4 “Động cơ nhiệt – hiệu suất”). SGK tr.13 có Hoạt động “dựa vào Hình 2.6b, c trình bày sơ lược cấu tạo và hoạt động của máy hơi nước và động cơ đốt trong” → nên dùng slide này cho hoạt động đó; công thức hiệu suất H = A/Q₁ là mở rộng. Đã sửa lời giải gốc: Q₁/Q₂ = 20/13 (gốc ghi 13/20). Dùng khi lớp khá hoặc giao đọc thêm, gắn với mục tiêu AI “tối ưu hoá hiệu suất truyền nhiệt”."
     },
 
     /* ===== 18. AI – NLc ===== */
@@ -1175,7 +1175,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Explain it to your partner in English, if you can.", "Giải thích cho bạn bên cạnh bằng tiếng Anh nếu được."]],
       tu: [["hammer", "/ˈhæmə(r)/", "búa"], ["anvil", "/ˈænvɪl/", "cái đe"], ["iron", "/ˈaɪən/", "sắt"], ["blacksmith", "/ˈblæksmɪθ/", "thợ rèn"]],
-      meo: "Theo PowerPoint KGV, slide “Vận dụng” (búa đập miếng sắt – ví dụ của PowerPoint, không phải câu SGK KNTT); câu hỏi GV thứ 3 là câu hỏi 1 SGK KNTT tr.14 (nối với Bài 1) và PowerPoint PPTVL 12 (slide mở đầu về Joule – năm sinh, năm mất đúng: 1818–1889)."
+      meo: "Theo PowerPoint KGV, slide “Vận dụng” (búa đập miếng sắt – ví dụ của PowerPoint, không phải câu SGK); câu hỏi GV thứ 3 là câu hỏi 1 SGK tr.14 (nối với Bài 1) và PowerPoint PPTVL 12 (slide mở đầu về Joule – năm sinh, năm mất đúng: 1818–1889)."
     },
 
     /* ===== 24. Củng cố: ghép thẻ ===== */

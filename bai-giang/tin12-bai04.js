@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 4. Giao thức mạng · 2 tiết (90 phút), khớp PPCT (2LT) · Chủ đề 2
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai04.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ (năng lực số 2.2.NC1a;
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai04.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ (năng lực số 2.2.NC1a;
    AI 12.D2.MR2). Chưa đối chiếu với tệp PowerPoint Bài 4 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải theo nội dung bài; UDP, DNS (VNNIC nay thuộc Bộ Khoa học và
    Công nghệ) và lệnh ping là mở rộng theo trang tóm tắt; kết quả ping ở slide 16 là ví dụ minh hoạ.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, tên giao thức và lệnh tiếng Anh, một phần Worksheet 4. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ. Lớp khá: Mức 3 – HS giải thích đường đi của gói tin bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, English protocol names and commands, part of Worksheet 4. New classes: Level 1 – only the word list. Stronger classes: Level 3 – Ss explain a packet's journey in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 4; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 4; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "protocol", am: "/ˈprəʊtəkɒl/", nghia: "giao thức", cau: "Devices must follow the same protocol to talk." },
         { tu: "frame", am: "/freɪm/", nghia: "khung dữ liệu", cau: "Ethernet sends data in frames." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Convert 10000011 11010110 00010111 00010000 to decimal.", dap: "128+2+1 = 131; 128+64+16+4+2 = 214; 16+4+2+1 = 23; 16. Answer: 131.214.23.16." },
           { loai: "giaiThich", de: "Explain in English why TCP is called a reliable protocol.", dap: "TCP numbers the packets so the receiver can reassemble them in order, and it uses acknowledgements so that lost or damaged packets are sent again." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 4; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 4; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Mạng máy tính và Internet", en: "Topic 2. Computer networks and the Internet" },
       tieu: { vi: "Bài 4. Giao thức mạng", en: "Lesson 4. Network protocols" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

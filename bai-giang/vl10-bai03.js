@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo
+/* Bài giảng song ngữ – Vật lí 10 – Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 3 Thuc hanh tinh sai so trong phep do - ghi ket qua do.pptx" (Google Drive) –
      đã đọc phần chữ: ôn Bài 2 (dùng ở Bài 2), I. Phép đo trực tiếp – gián tiếp (bình chia độ, cân; Phiếu 1 – đo tốc độ
      xe ô tô đồ chơi), II.1 Phân loại sai số (VD1 Hình 3.3 hai thước; VD2 Hình 3.2; VD3 Hình 3.4 cân trái cây),
      Phiếu 2 (cách tính sai số), Phiếu 3 (sai số phép đo gián tiếp), quy tắc làm tròn, các bước làm bài toán sai số,
      Luyện tập Câu 3 (Bảng 3.1: 5 lần đo s, t), Câu 1 (t = 2,2458 s; Δt = 0,00256 s), Câu 2 (a = 51 ± 1 cm, b = 49 ± 1 cm).
-     Công thức (Equation) bị mất → dựng lại theo SGK KNTT. Mọi số liệu tính lại bằng máy (Python).
+     Công thức (Equation) bị mất → dựng lại theo SGK. Mọi số liệu tính lại bằng máy (Python).
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 1 tiết, tuần 2;
      năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - Trang bài học bai/vl10-b03-sai-so-phep-do.json (tên tiếng Anh của bài, thuật ngữ).
@@ -43,7 +43,7 @@ window.BAI_GIANG = {
         { vi: "Mỗi nhóm: xe đồ chơi chạy pin, thước có độ chia nhỏ nhất 1 mm, đồng hồ đo thời gian (hoặc đồng hồ bấm giây) có độ chia nhỏ nhất 0,01 s, băng dính đánh dấu A, B.", en: "For each group: a battery toy car, a ruler with 1 mm divisions, a timer (or stopwatch) with 0.01 s divisions, tape to mark A and B." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay; đọc trước Bài 3.", en: "Physics 10 textbook, notebook, calculator; read Lesson 3 before class." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay; đọc trước Bài 3.", en: "Physics 10 textbook, notebook, calculator; read Lesson 3 before class." },
         { vi: "Nhóm 4 bạn: bảng nhóm, bút dạ; một máy tính hoặc điện thoại có bảng tính (nếu nhà trường cho phép).", en: "Groups of four: a group board and markers; one computer or phone with a spreadsheet app (if the school allows)." }
       ]
     },
@@ -112,7 +112,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A toy car travels s = 1.20 ± 0.01 m in t = 2.40 ± 0.02 s. Calculate its speed v = s/t, the relative error and the absolute error of v, and write the result.", dap: "v̄ = 1.20 / 2.40 = 0.500 m/s. δv = δs + δt = 0.01/1.20 + 0.02/2.40 ≈ 0.83% + 0.83% ≈ 1.7%. Δv = 0.500 × 0.0167 ≈ 0.008 m/s. Result: v = 0.500 ± 0.008 m/s." },
           { loai: "giaiThich", de: "To find the period of a pendulum, a student times 10 oscillations and divides by 10 instead of timing just one oscillation. Explain why this is better.", dap: "The main error comes from the reaction time when we start and stop the stopwatch, and it is about the same for one oscillation or for ten. When we divide the time of 10 oscillations by 10, this error is also divided by 10, so the absolute and relative errors of the period are about 10 times smaller." }
         ],
-        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – Questions) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng); nội dung theo SGK KNTT Bài 3 và các slide của bài giảng; số liệu ví dụ và câu tính do tổ đặt, đã tự kiểm tra mọi đáp số."
+        nguon: "Phiếu do tổ biên soạn theo mẫu Worksheet (Summary – Worked example – Questions) trong tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (tài liệu không có bài tương ứng); nội dung theo SGK Bài 3 và các slide của bài giảng; số liệu ví dụ và câu tính do tổ đặt, đã tự kiểm tra mọi đáp số."
       },
       docCongThuc: [
         ["Ā = (A₁ + A₂ + … + Aₙ)/n", "A bar equals A one plus A two plus … plus A n, all over n", "The mean value of n measurements."],
@@ -286,7 +286,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Mở đầu", en: "Chapter 1. Introduction" },
       tieu: { vi: "Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo", en: "Lesson 3. Practical: calculating measurement errors and recording results" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 1 tiết · Tuần 2 (theo kế hoạch giáo dục)", en: "Time: 1 period · Week 2 (teaching plan)" } }
       ],
       giang: [
@@ -385,7 +385,7 @@ window.BAI_GIANG = {
       hoiGV: [["Which word means “sai số tỉ đối”?", "Từ nào có nghĩa là “sai số tỉ đối”?", "Relative error."], ["How many significant figures does 0.0260 have?", "Số 0,0260 có mấy chữ số có nghĩa?", "Three (ba chữ số: 2, 6, 0)."]],
       lenh: [["Read the third column silently.", "Đọc thầm cột thứ ba."], ["Listen and repeat after me.", "Nghe và nhắc lại theo thầy/cô."], ["Keep this list on your desk.", "Để bảng từ này trên bàn."]],
       tu: [["systematic error", "/ˌsɪstəˈmætɪk ˈerə(r)/", "sai số hệ thống"], ["absolute error", "/ˈæbsəluːt ˈerə(r)/", "sai số tuyệt đối"], ["relative error", "/ˈrelətɪv ˈerə(r)/", "sai số tỉ đối"], ["significant figure", "/sɪɡˈnɪfɪkənt ˈfɪɡə(r)/", "chữ số có nghĩa"]],
-      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (systematic, absolute, relative, significant); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng phiếu ra lớp (câu 3 của danhGia.exit: ghép systematic error, random error, absolute error, relative error với nghĩa); còn giờ hoặc đầu tiết sau dùng trò ghép thẻ (slide 21, phần thêm – 8 cặp đều là từ khoá của bảng). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng (Bài 3 thuộc chương Mở đầu) nên tổ tự soạn bảng từ theo đúng mẫu, dùng thuật ngữ SGK Vật lí 10 Kết nối tri thức."
+      meo: "Theo tài liệu tập huấn của Bộ GD&ĐT: phát phiếu từ vựng (Phụ lục 2 của KHBD, nút “Phiếu cho học sinh”) đầu bài, học sinh đọc thầm cột Word in context, GV đọc mẫu 2–3 từ khó phát âm (systematic, absolute, relative, significant); không dịch cả bảng, không bắt học thuộc. Để bảng từ trên bàn suốt tiết; cuối bài kiểm tra nhanh 3–5 từ bằng phiếu ra lớp (câu 3 của danhGia.exit: ghép systematic error, random error, absolute error, relative error với nghĩa); còn giờ hoặc đầu tiết sau dùng trò ghép thẻ (slide 21, phần thêm – 8 cặp đều là từ khoá của bảng). Lớp đã quen: che cột Nghĩa, cho học sinh đoán nghĩa từ câu. Tài liệu của Bộ không có bài tương ứng (Bài 3 thuộc chương Mở đầu) nên tổ tự soạn bảng từ theo đúng mẫu, dùng thuật ngữ SGK Vật lí 10."
     },
 
     /* ===== 5. Khởi động ===== */

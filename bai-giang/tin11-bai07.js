@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 7. Thực hành tìm kiếm thông tin trên Internet · 2 tiết (90 phút)
-   Nguồn: SGK Tin học 11 KNTT tr.36–38 (qua trang tóm tắt tin-hoc/tin11-bai07.html; toán tử tìm kiếm theo trang trợ giúp
+   Nguồn: SGK Tin học 11 tr.36–38 (qua trang tóm tắt tin-hoc/tin11-bai07.html; toán tử tìm kiếm theo trang trợ giúp
    Google, trang tóm tắt kiểm 08/12/2026: không dùng dấu “+” trước filetype như SGK). Chưa đối chiếu với tệp PowerPoint Bài 7
    (không tìm thấy trên Drive). Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: số tiết (soạn 2 tiết; PPCT có thể chỉ 1 tiết); slide 3 chưa ghi mã năng lực số và AI theo PPCT, chỉ mô tả
@@ -26,7 +26,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ và một phần Worksheet 7 bằng tiếng Anh. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và các nhãn tiếng Anh của máy tìm kiếm (All, News, Images, Videos). Lớp khá: Mức 3 – học sinh tìm kiếm bằng tiếng nói với từ khoá tiếng Anh và báo cáo bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk and part of Worksheet 7 in English. New classes: Level 1 – only the word list and the search engine's English labels (All, News, Images, Videos). Stronger classes: Level 3 – Ss do voice searches with English keywords and report in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 7 và trang trợ giúp tìm kiếm của Google; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 7 và trang trợ giúp tìm kiếm của Google; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "search engine", am: "/ˈsɜːtʃ endʒɪn/", nghia: "máy tìm kiếm", cau: "Google and Bing are popular search engines." },
         { tu: "keyword", am: "/ˈkiːwɜːd/", nghia: "từ khoá", cau: "Choose short keywords that match what you need." },
@@ -73,7 +73,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Write a search query to find PowerPoint files about the solar system.", dap: "solar system filetype:pptx (or hệ Mặt Trời filetype:pptx)." },
           { loai: "giaiThich", de: "Explain in English why two people searching for the same thing can get different quality results.", dap: "One person may choose better keywords and use criteria such as result types, filetype and quotation marks." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 7, tr.36–38."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 7, tr.36–38."
       },
       danhGia: {
         vatLi: [
@@ -149,7 +149,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin", en: "Topic 2. Storing, searching and exchanging information" },
       tieu: { vi: "Bài 7. Thực hành tìm kiếm thông tin trên Internet", en: "Lesson 7. Practice: searching for information on the Internet" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (theo kế hoạch giáo dục)", en: "Time: 2 periods (school teaching plan)" } }
       ],
       giang: [

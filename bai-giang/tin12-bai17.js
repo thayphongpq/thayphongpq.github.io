@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 17. Các mức ưu tiên của bộ chọn · Chủ đề 4 · 2 tiết (tiết 2 có thực hành trang Giới thiệu HTML và CSS)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai17.html (theo SGK Tin học 12 KNTT trang 96–101 và bài giảng của thầy).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai17.html (theo SGK Tin học 12 trang 96–101 và bài giảng của thầy).
    Chưa đối chiếu với tệp PowerPoint Bài 17 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) và mã AI 12.C2.1 là tôi lấy theo các bài HTML trước;
    slide AI, :not(), ::selection là phần mở rộng; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải; ghi chú về @media là của trang tóm tắt.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: hover, visited, active, focus, first-line, specificity, cascade là tiếng Anh; quy tắc ưu tiên nói được bằng câu ngắn; bảng từ (slide 4), Worksheet 17. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên lớp giả bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: hover, visited, active, focus, first-line, specificity and cascade are English; priority rules fit in short sentences; word list (slide 4), Worksheet 17. New classes: Level 2 – teach in Vietnamese and read pseudo-class names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 17; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 17; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "pseudo-class", am: "/ˈsjuːdəʊ klɑːs/", nghia: "lớp giả", cau: ":hover is a pseudo-class." },
         { tu: "pseudo-element", am: "/ˈsjuːdəʊ ˈelɪmənt/", nghia: "phần tử giả", cau: "::first-line is a pseudo-element." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Work out the weights of #n12 > .test and p + em.test.", dap: "110 and 12." },
           { loai: "giaiThich", de: "Explain in English why the order :link, :visited, :hover, :active matters.", dap: "All four have the same weight, so the last rule wins; if :hover comes before :visited, visited links do not change colour on hover." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 17; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 17; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 17. Các mức ưu tiên của bộ chọn", en: "Lesson 17. Selector priorities" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

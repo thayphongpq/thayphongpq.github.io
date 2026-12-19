@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương III. Từ trường – Bài 16. Từ thông. Hiện tượng cảm ứng điện từ
+/* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 16. Từ thông. Hiện tượng cảm ứng điện từ
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 3 tiết, tuần 21–22; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 1.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLa, NLc.
@@ -25,7 +25,7 @@
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (0,05), tiếng Anh dùng dấu chấm (0.05). Suất điện động cảm ứng viết e_c (không có chữ c chỉ số
    dưới trong Unicode; thống nhất với vl12-bai20.js). Liên kết ngoài chỉ có ở khối thiNghiem (slide 14).
-   Rà soát 13/12/2026: đối chiếu số trang/câu hỏi với SGK KNTT (lời giải SGK trên loigiaihay.com): Câu hỏi mở đầu và Câu hỏi tr66,
+   Rà soát 13/12/2026: đối chiếu số trang/câu hỏi với SGK (lời giải SGK trên loigiaihay.com): Câu hỏi mở đầu và Câu hỏi tr66,
    Hoạt động tr67 (Hình 16.4, 16.5), Câu hỏi tr67, Hoạt động 1–2 tr68 (Hình 16.6, 16.7), Hoạt động tr69 (Lenz), Hoạt động tr70 (Hình 16.9)
    → sửa ghi chú nguồn ở slide 6, 8, 9, 11, 12, 15; viết lại bảng slide 12 đúng 3 câu hỏi của Hoạt động 1 tr68; thêm dòng “dịch con chạy
    biến trở” ở slide 15 (Thí nghiệm 2 có biến trở). Hình: bỏ kí tự vectơ kết hợp (U+20D7) không hiển thị trong 3 hình (B⃗c viết B có chỉ số
@@ -51,7 +51,7 @@ window.BAI_GIANG = {
         { vi: "Phiếu học tập (3 câu hỏi Hoạt động 1 tr68; bảng định luật Lenz); tệp bảng tính mẫu kiểm chứng định luật Faraday.", en: "Worksheets (the 3 questions of Activity 1, p. 68; the Lenz's law table); a sample spreadsheet for checking Faraday's law." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 14–15 (từ trường, cảm ứng từ, quy tắc nắm tay phải).", en: "Physics 12 textbook, notebook, calculator; review Lessons 14–15 (magnetic field, flux density, right-hand grip rule)." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay; ôn Bài 14–15 (từ trường, cảm ứng từ, quy tắc nắm tay phải).", en: "Physics 12 textbook, notebook, calculator; review Lessons 14–15 (magnetic field, flux density, right-hand grip rule)." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có trình duyệt, ứng dụng bảng tính, tài khoản Google Docs hoặc Padlet (nếu có).", en: "One phone or computer per group with a browser, a spreadsheet app and Google Docs or Padlet (if available)." }
       ]
     },
@@ -371,7 +371,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic fields" },
       tieu: { vi: "Bài 16. Từ thông. Hiện tượng cảm ứng điện từ", en: "Lesson 16. Magnetic flux. Electromagnetic induction" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 3 tiết · Tuần 21–22 (theo kế hoạch giáo dục)", en: "Time: 3 periods · Weeks 21–22 (school teaching plan)" } }
       ],
       giang: [

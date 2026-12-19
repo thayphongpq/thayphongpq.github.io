@@ -1302,7 +1302,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi; ôn lại Bài 16–31.",
+          "vi": "SGK Tin học 10, vở ghi; ôn lại Bài 16–31.",
           "en": "Informatics 10 textbook, notebook; review Lessons 16–31."
         }
       ]
@@ -1312,7 +1312,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, tóm tắt kiến thức Python bằng tiếng Anh, ô “Try it” và Worksheet 32. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “We use … to …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, summing up Python knowledge in English, the “Try it” cells and Worksheet 32. Beginner classes: Level 1 – only the word list and the frame “We use … to …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "data type",
@@ -1521,7 +1521,7 @@ window.BAI_GIANG = {
             "dap": "Example: It checks that the month is from 1 to 12, then checks that the day is not greater than the number of days in that month, using leap years for February."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 32 (Ôn tập lập trình Python)."
+        "nguon": "SGK Tin học 10, Bài 32 (Ôn tập lập trình Python)."
       },
       "danhGia": {
         "vatLi": [

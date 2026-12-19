@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web · Chủ đề 4 · 2 tiết (PPCT 1LT + 1TH: tiết 1 lí thuyết, tiết 2 thực hành)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai11.html (theo SGK Tin học 12 KNTT, tr. 62–66 và bài giảng của thầy); PPCT Tin học 12 của tổ (AI 12.C2.1; PPCT không ghi mã năng lực số).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai11.html (theo SGK Tin học 12, tr. 62–66 và bài giảng của thầy); PPCT Tin học 12 của tổ (AI 12.C2.1; PPCT không ghi mã năng lực số).
    Chưa đối chiếu với tệp PowerPoint Bài 11 (không tìm thấy trên Drive). Không nhúng video vào bài giảng, theo cách làm của Tin 11; thẻ video được dạy bằng mã và hình mô phỏng.
    Thầy kiểm tra giúp: Nhiệm vụ 1 (trang Câu lạc bộ Nhiếp ảnh) do trang tóm tắt soạn thêm; Nhiệm vụ 2 theo bài giảng của thầy; định dạng WebP, thẻ source,
    thuộc tính poster, allowfullscreen là phần mở rộng; slide AI là phần mở rộng theo mã 12.C2.1; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải.
@@ -24,7 +24,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: img (image), src (source), alt (alternative text), audio, video, iframe (inline frame) đều là tiếng Anh, nên dạy được nhiều bằng tiếng Anh; bảng từ (slide 4), Worksheet 11. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên đầy đủ bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: img (image), src (source), alt (alternative text), audio, video and iframe (inline frame) are all English, so much can be taught in English; word list (slide 4), Worksheet 11. New classes: Level 2 – teach in Vietnamese and read full names in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 11; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 11; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "bitmap", am: "/ˈbɪtmæp/", nghia: "ảnh điểm ảnh", cau: "A JPG photo is a bitmap image." },
         { tu: "vector", am: "/ˈvektə/", nghia: "ảnh vectơ", cau: "A vector logo stays sharp when you zoom in." },
@@ -71,7 +71,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A photo is 800 x 600 pixels and is inserted with height=\"300\" only. What is the width?", dap: "800 x 300 / 600 = 400 pixels." },
           { loai: "giaiThich", de: "Explain in English why you should always write alt for an image.", dap: "alt shows when the image cannot load, and screen readers read it to blind users." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 11; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 11; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -147,7 +147,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 11. Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web", en: "Lesson 11. Adding media files and inline frames to a web page" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (1 lí thuyết + 1 thực hành)", en: "Time: 2 periods (1 theory + 1 practice)" } }
       ],
       giang: [

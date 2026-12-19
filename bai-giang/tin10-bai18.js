@@ -19,7 +19,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 5 · Bài 18", en: "Topic 5 · Lesson 18" },
       tieu: { vi: "Bài 18. Các lệnh vào ra đơn giản", en: "Lesson 18. Simple input and output commands" },
       khoi: [
-        { p: { vi: "Tin học 10 · Kết nối tri thức", en: "Computer Science 10 · Connecting Knowledge with Life" } },
+        { p: { vi: "Tin học 10", en: "Computer Science 10" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [
@@ -978,7 +978,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -988,7 +988,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, đọc thông báo lỗi tiếng Anh, ô “Try it” và Worksheet 18. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và tên lệnh.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, reading English error messages, the “Try it” cells and Worksheet 18. Beginner classes: Level 1 – only the word list and the command names."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "input",
@@ -1197,7 +1197,7 @@ window.BAI_GIANG = {
             "dap": "Example: input() returns strings, so a + b joins \"5\" and \"7\". Use a = int(input(\"a = \")) and b = int(input(\"b = \"))."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 18 (Các lệnh vào ra đơn giản)."
+        "nguon": "SGK Tin học 10, Bài 18 (Các lệnh vào ra đơn giản)."
       },
       "danhGia": {
         "vatLi": [

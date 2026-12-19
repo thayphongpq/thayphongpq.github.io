@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 33. Biến dạng của vật rắn
+/* Bài giảng song ngữ – Vật lí 10 – Bài 33. Biến dạng của vật rắn
    Nguồn:
-   - PowerPoint của thầy Lâm Thế Phong: "Bài 33 Biến dạng của vật rắn Vật lý 10 KNTT.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation), đồ thị và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+   - PowerPoint của thầy Lâm Thế Phong: "Bài 33 Biến dạng của vật rắn Vật lý 10.pptx" (Google Drive) – đã đọc phần chữ.
+     Công thức (Equation), đồ thị và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      đề bài lấy đúng chữ trong PowerPoint (phiếu học tập 1–3, luyện tập, vận dụng câu 1–4), mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 33;
      năng lực số 1.3.NC1a, 3.1.NC1a, 5.1.NC1a; mục tiêu tích hợp AI (giám sát công trình bằng cảm biến biến dạng thông minh);
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Mỗi nhóm: lò xo xoắn, quả bóng cao su, dây chun (Phiếu học tập 1); Phiếu học tập 1, 2, 3; bút bi có lò xo.", en: "For each group: a coil spring, a rubber ball and a rubber band (Worksheet 1); Worksheets 1, 2, 3; a click pen." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay, thước kẻ, giấy kẻ ô vẽ đồ thị.", en: "Physics 10 textbook, notebook, calculator, ruler, graph paper." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay, thước kẻ, giấy kẻ ô vẽ đồ thị.", en: "Physics 10 textbook, notebook, calculator, ruler, graph paper." },
         { vi: "Ôn Bài 31–32; mỗi nhóm một điện thoại hoặc máy tính có bảng tính và công cụ làm slide; mang 1 lò xo hoặc dây chun.", en: "Review Lessons 31–32; one phone or computer per group with a spreadsheet and a slide app; bring a spring or a rubber band." }
       ]
     },
@@ -325,7 +325,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương VII. Biến dạng của vật rắn. Áp suất chất lỏng", en: "Chapter 7. Deformation of solids. Pressure of liquids" },
       tieu: { vi: "Bài 33. Biến dạng của vật rắn", en: "Lesson 33. Deformation of solids" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 33 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 33 (teaching plan)" } }
       ],
       giang: [
@@ -590,7 +590,7 @@ window.BAI_GIANG = {
       hoiGV: [["What is l₀?", "l₀ là gì?", "The natural length – the length with no force (chiều dài tự nhiên)."]],
       lenh: [["Show me stretching and compression with your hands.", "Dùng tay minh hoạ kéo và nén."]],
       tu: [["natural length", "/ˈnætʃrəl leŋθ/", "chiều dài tự nhiên"], ["extension", "/ɪkˈstenʃn/", "độ dãn"], ["outwards", "/ˈaʊtwədz/", "ra phía ngoài"], ["inwards", "/ˈɪnwədz/", "vào phía trong"]],
-      meo: "Theo PowerPoint của thầy: Phiếu học tập số 2 câu 2 và slide “Kết luận” (biến dạng nén: cặp lực ngược chiều, vuông góc bề mặt, hướng vào trong; biến dạng kéo: hướng ra ngoài). Công thức Δl = l − l₀ theo SGK KNTT."
+      meo: "Theo PowerPoint của thầy: Phiếu học tập số 2 câu 2 và slide “Kết luận” (biến dạng nén: cặp lực ngược chiều, vuông góc bề mặt, hướng vào trong; biến dạng kéo: hướng ra ngoài). Công thức Δl = l − l₀ theo SGK."
     },
 
     /* ===== 9. Ví dụ biến dạng trong đời sống ===== */

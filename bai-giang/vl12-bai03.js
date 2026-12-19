@@ -1,8 +1,8 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương I. Vật lí nhiệt – Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế
+/* Bài giảng song ngữ – Vật lí 12 – Chương I. Vật lí nhiệt – Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 3–4; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 5.2.NC1b, 1.3.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLb.
-   - SGK Vật lí 12 KNTT Bài 3 tr.15–19 (đối chiếu qua lời giải SGK trên loigiaihay.com, vietjack.com): câu hỏi mở đầu tr.15, Hoạt động
+   - SGK Vật lí 12 Bài 3 tr.15–19 (đối chiếu qua lời giải SGK trên loigiaihay.com, vietjack.com): câu hỏi mở đầu tr.15, Hoạt động
      cốc nhôm – bình cách nhiệt tr.15, Câu hỏi tr.16, Hoạt động tr.17 câu 1–4, Câu hỏi 1–3 tr.18.
    - PowerPoint bộ KGV: "kenhgiaovien_b3_thang_nhiet_do.pptx" (khởi động rửa tay nước nóng – lạnh, Hình 3.1; Câu hỏi 1–3 và thực hành
      hai cốc nước tr.17–18 với Bảng 3.1; Luyện tập nước đá; phiếu học tập về thang Celsius, Kelvin, nhiệt độ không tuyệt đối; công thức
@@ -25,8 +25,8 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (273,15), tiếng Anh dùng dấu chấm (273.15). Không có video, không liên kết ngoài trang (trừ slide góc thí nghiệm).
-   Rà soát 13/12/2026: 25 → 26 slide. Đối chiếu SGK KNTT tr.15–19: PowerPoint KGV theo bộ sách khác (Bảng 3.1, Hình 3.1, Hình 3.3,
-     “Vận dụng tr.20” không có trong KNTT) → slide 7 thay bằng Hoạt động cốc nhôm SGK tr.15, thực hành hai cốc chuyển thành thực hành
+   Rà soát 13/12/2026: 25 → 26 slide. Đối chiếu SGK tr.15–19: PowerPoint KGV theo bộ sách khác (Bảng 3.1, Hình 3.1, Hình 3.3,
+     “Vận dụng tr.20” không có trong) → slide 7 thay bằng Hoạt động cốc nhôm SGK tr.15, thực hành hai cốc chuyển thành thực hành
      bổ sung (slide 8), thêm Câu hỏi tr.16 (slide 9), Hoạt động tr.17 câu 1–4 và Câu hỏi 1–3 tr.18 (slide 13–15), bảng Luyện tập 2 – Hình 3.3
      thay bằng Câu hỏi 1, 2 tr.18 (tính lại với 273,15). Thêm slide 10 (thêm) góc thí nghiệm: PhET Energy Forms and Changes + video YouTube
      xcyU8oXBn6k. Hình mới: vl12-bai03/coc-nhom.svg, vl12-bai03/nhiet-do-noi-nang.svg; sửa hai-coc.svg (mũi tên đè nhiệt kế t₁, chữ tràn).
@@ -48,7 +48,7 @@ window.BAI_GIANG = {
         { vi: "Thẻ ✔ Đúng / ✘ Sai cho mỗi học sinh (slide 21); bảng điểm 4 đội cho trò chơi.", en: "TRUE / FALSE cards for every student (slide 21); a score board for 4 teams." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay.", en: "Physics 12 textbook, notebook, calculator." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có bảng tính và mạng (nếu có) để tra cứu, làm bộ chuyển đổi °C ↔ K.", en: "One phone or computer per group with a spreadsheet and Internet (if possible) to search and build a °C ↔ K converter." }
       ]
     },
@@ -113,7 +113,7 @@ window.BAI_GIANG = {
           { loai: "giaiThich", de: "Explain the meaning of absolute zero in terms of the kinetic energy of the particles, and state its value on the Celsius scale.", dap: "At absolute zero the particles would have their lowest possible energy: the kinetic energy of their thermal motion would be zero and their potential energy would be at a minimum. No lower temperature is possible. Absolute zero is 0 K = −273.15 °C." },
           { loai: "giaiThich", de: "A physical property that changes with temperature can be used to measure temperature. Name two such properties and give one example of a thermometer that uses each.", dap: "For example: (1) the thermal expansion of a liquid – a liquid-in-glass (alcohol or mercury) thermometer; (2) the electrical resistance of a metal – a resistance thermometer; also the e.m.f. of a thermocouple – a thermocouple thermometer, or infrared radiation – an infrared thermometer." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet 3, Lesson 12.3, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12): giữ tóm tắt, ví dụ mẫu (nitrogen lỏng, ghi đủ 77,35 K ≈ 77,4 K) và 4 câu hỏi; thêm câu trắc nghiệm, nối cột, điền khuyết và đúng/sai. Câu độ không tuyệt đối trả lời theo SGK KNTT (động năng chuyển động nhiệt bằng 0, thế năng tối thiểu)."
+        nguon: "Phiếu chuyển thể từ Worksheet 3, Lesson 12.3, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12): giữ tóm tắt, ví dụ mẫu (nitrogen lỏng, ghi đủ 77,35 K ≈ 77,4 K) và 4 câu hỏi; thêm câu trắc nghiệm, nối cột, điền khuyết và đúng/sai. Câu độ không tuyệt đối trả lời theo SGK (động năng chuyển động nhiệt bằng 0, thế năng tối thiểu)."
       },
       docCongThuc: [
         ["T = t + 273.15", "T equals t plus two hundred and seventy-three point one five", "The temperature in kelvin equals the temperature in degrees Celsius plus 273.15."],
@@ -312,7 +312,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương I. Vật lí nhiệt", en: "Chapter I. Thermal physics" },
       tieu: { vi: "Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế", en: "Lesson 3. Temperature. Temperature scales – thermometers" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 3–4 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 3–4 (school teaching plan)" } }
       ],
       giang: [
@@ -322,7 +322,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to page 15, please.", "Các em mở sách trang 15."], ["Work in your groups of four or five.", "Làm việc theo nhóm 4–5 bạn."]],
       tu: [["temperature", "/ˈtemprətʃə(r)/", "nhiệt độ"], ["temperature scale", "/ˈtemprətʃə skeɪl/", "thang nhiệt độ"], ["thermometer", "/θəˈmɒmɪtə(r)/", "nhiệt kế"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 3, 4, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Sự truyền năng lượng nhiệt (hoạt động cốc nhôm SGK tr.15, thực hành hai cốc nước), góc thí nghiệm mô phỏng – video (slide 10, phần thêm), hoạt động dữ liệu 1.3.NC1b, II.1 Thang Celsius, II.2 Thang Kelvin (slide 4–13, gồm slide Từ vựng 4). Tiết 2: nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ, hoạt động số 1.1/5.2, III. Nhiệt kế, hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 14–26; slide 16 là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập, vận dụng) và PPTVL 12 (phần nhiệt kế, câu hỏi trắc nghiệm, đúng/sai). Rà soát 13/12/2026: SGK KNTT Bài 3 ở tr.15–19; số trang, Bảng 3.1, Hình 3.1, Hình 3.3, “Vận dụng tr.20” trong PowerPoint KGV KHÔNG khớp SGK KNTT (có thể theo bộ sách khác) → đã đổi nhãn “SGK” cho khớp KNTT; phần không có trong KNTT ghi là thực hành/bài tập bổ sung."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 3, 4, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Sự truyền năng lượng nhiệt (hoạt động cốc nhôm SGK tr.15, thực hành hai cốc nước), góc thí nghiệm mô phỏng – video (slide 10, phần thêm), hoạt động dữ liệu 1.3.NC1b, II.1 Thang Celsius, II.2 Thang Kelvin (slide 4–13, gồm slide Từ vựng 4). Tiết 2: nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ, hoạt động số 1.1/5.2, III. Nhiệt kế, hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 14–26; slide 16 là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập, vận dụng) và PPTVL 12 (phần nhiệt kế, câu hỏi trắc nghiệm, đúng/sai). Rà soát 13/12/2026: SGK Bài 3 ở tr.15–19; số trang, Bảng 3.1, Hình 3.1, Hình 3.3, “Vận dụng tr.20” trong PowerPoint KGV KHÔNG khớp SGK (có thể theo bộ sách khác) → đã đổi nhãn “SGK” cho khớp; phần không có trong ghi là thực hành/bài tập bổ sung."
     },
 
     /* ===== 2. Mục tiêu ===== */
@@ -445,7 +445,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Discuss in pairs for one minute.", "Thảo luận theo cặp trong một phút."]],
       tu: [["tap", "/tæp/", "vòi nước"], ["heat flow", "/hiːt fləʊ/", "dòng nhiệt, chiều truyền nhiệt"], ["warm", "/wɔːm/", "ấm"]],
-      meo: "Theo PowerPoint KGV, slide “Khởi động – rửa tay” (ví dụ của PowerPoint, không phải hình SGK KNTT); câu hỏi GV thứ 3 là câu hỏi mở đầu SGK KNTT tr.15. Gợi ý: nước lạnh → nhiệt từ tay sang nước; nước nóng → nhiệt từ nước sang tay. Học sinh điền mũi tên vào bảng (tay → nước, nước → tay). Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) trong tiết 1; bù bằng slide Năng lực số & AI (slide 3) 2 → 1 phút và ô chữ (slide 6) 4 → 3 phút – tiết 1 còn 44 phút. Tiết 2 trước đây 46 phút: trò hộp quà (slide 22) 5 → 4 phút, nay 45 phút."
+      meo: "Theo PowerPoint KGV, slide “Khởi động – rửa tay” (ví dụ của PowerPoint, không phải hình SGK); câu hỏi GV thứ 3 là câu hỏi mở đầu SGK tr.15. Gợi ý: nước lạnh → nhiệt từ tay sang nước; nước nóng → nhiệt từ nước sang tay. Học sinh điền mũi tên vào bảng (tay → nước, nước → tay). Rà soát theo tài liệu tập huấn (13/12/2026): thêm slide Từ vựng (slide 4, 4 phút) trong tiết 1; bù bằng slide Năng lực số & AI (slide 3) 2 → 1 phút và ô chữ (slide 6) 4 → 3 phút – tiết 1 còn 44 phút. Tiết 2 trước đây 46 phút: trò hộp quà (slide 22) 5 → 4 phút, nay 45 phút."
     },
 
     /* ===== 5. Khởi động: ô chữ ===== */
@@ -511,7 +511,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Group leaders, collect the cups and thermometers.", "Nhóm trưởng nhận cốc và nhiệt kế."], ["Be careful with hot water.", "Cẩn thận với nước nóng."]],
       tu: [["aluminium cup", "/ˌæljəˈmɪniəm kʌp/", "cốc nhôm"], ["insulated container", "/ˈɪnsjuleɪtɪd kənˈteɪnə(r)/", "bình cách nhiệt"], ["in contact", "/ɪn ˈkɒntækt/", "tiếp xúc"]],
-      meo: "Hoạt động SGK KNTT tr.15 (cốc nhôm khoảng 200 mL nước khoảng 30 °C trong bình cách nhiệt chứa khoảng 500 mL nước khoảng 60 °C; 2 câu hỏi). Hình vẽ minh hoạ, thầy đối chiếu hình SGK. An toàn: nước nóng khoảng 60 °C, không dùng nước sôi. Nếu không đủ nhiệt kế, giáo viên làm biểu diễn và đọc số cho cả lớp; có thể ghi số đo mỗi phút để dùng ở hoạt động bảng tính (slide 11)."
+      meo: "Hoạt động SGK tr.15 (cốc nhôm khoảng 200 mL nước khoảng 30 °C trong bình cách nhiệt chứa khoảng 500 mL nước khoảng 60 °C; 2 câu hỏi). Hình vẽ minh hoạ, thầy đối chiếu hình SGK. An toàn: nước nóng khoảng 60 °C, không dùng nước sôi. Nếu không đủ nhiệt kế, giáo viên làm biểu diễn và đọc số cho cả lớp; có thể ghi số đo mỗi phút để dùng ở hoạt động bảng tính (slide 11)."
     },
 
     /* ===== 7. Thực hành hai cốc (bổ sung) ===== */
@@ -557,7 +557,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Compare your group's results with the table.", "So sánh kết quả nhóm em với bảng."]],
       tu: [["result", "/rɪˈzʌlt/", "kết quả"], ["cool down", "/kuːl daʊn/", "nguội đi"], ["warm up", "/wɔːm ʌp/", "ấm lên"]],
-      meo: "Thực hành bổ sung theo PowerPoint KGV (“Thực hành”, “Bảng 3.1”, “Câu hỏi 2, 3” – không có trong SGK KNTT, có thể theo bộ sách khác); số liệu là số tham khảo của PowerPoint. Thiếu thời gian: chỉ chiếu bảng kết quả. An toàn: nước nóng khoảng 40–50 °C là đủ. Đã tính lại: cốc (2) giảm 42,6 − 36,5 = 6,1 °C; cốc (1) tăng 24,5 − 22,5 = 2,0 °C."
+      meo: "Thực hành bổ sung theo PowerPoint KGV (“Thực hành”, “Bảng 3.1”, “Câu hỏi 2, 3” – không có trong SGK, có thể theo bộ sách khác); số liệu là số tham khảo của PowerPoint. Thiếu thời gian: chỉ chiếu bảng kết quả. An toàn: nước nóng khoảng 40–50 °C là đủ. Đã tính lại: cốc (2) giảm 42,6 − 36,5 = 6,1 °C; cốc (1) tăng 24,5 − 22,5 = 2,0 °C."
     },
 
     /* ===== 8. Ghi nhớ ===== */
@@ -592,7 +592,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Copy the two key points into your notebook.", "Chép hai ý chính vào vở."]],
       tu: [["thermal equilibrium", "/ˈθɜːml ˌiːkwɪˈlɪbriəm/", "cân bằng nhiệt"], ["higher", "/ˈhaɪə(r)/", "cao hơn"], ["lower", "/ˈləʊə(r)/", "thấp hơn"]],
-      meo: "Theo PowerPoint KGV, slide “Ghi nhớ” và “Luyện tập” nước đá (không có trong SGK KNTT, giữ làm vận dụng); câu hỏi SGK KNTT tr.16 về nội năng và chiều truyền nhiệt, ví dụ đinh sắt – xô nước (hình vẽ mới). Sửa quan niệm sai “truyền lạnh”: chỉ có năng lượng nhiệt truyền từ vật nóng sang vật lạnh."
+      meo: "Theo PowerPoint KGV, slide “Ghi nhớ” và “Luyện tập” nước đá (không có trong SGK, giữ làm vận dụng); câu hỏi SGK tr.16 về nội năng và chiều truyền nhiệt, ví dụ đinh sắt – xô nước (hình vẽ mới). Sửa quan niệm sai “truyền lạnh”: chỉ có năng lượng nhiệt truyền từ vật nóng sang vật lạnh."
     },
 
     /* ===== 9. Góc thí nghiệm (thêm) ===== */
@@ -732,7 +732,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Answer question 1 for the Kelvin scale.", "Trả lời câu 1 phần thang Kelvin."]],
       tu: [["triple point", "/ˈtrɪpl pɔɪnt/", "điểm ba"], ["water vapour", "/ˈwɔːtə ˈveɪpə(r)/", "hơi nước"], ["absolute temperature", "/ˈæbsəluːt ˈtemprətʃə(r)/", "nhiệt độ tuyệt đối"]],
-      meo: "Theo PowerPoint KGV, “2. Thang nhiệt độ Kelvin” (hình điểm ba của nước) và PPTVL 12; câu hỏi GV thứ 3 là Hoạt động SGK KNTT tr.17 câu 1. Nguồn PPTVL 12 (tiểu sử Kelvin 1824–1907). Đã sửa PPTVL 12: 1 K = 1/273,16 khoảng cách hai mốc (gốc ghi thiếu); điểm ba KHÔNG ở áp suất tiêu chuẩn (khoảng 611 Pa). Thông tin thêm cho giáo viên: từ năm 2019, kelvin được định nghĩa lại theo hằng số Boltzmann; SGK vẫn dùng cách định nghĩa theo điểm ba – dạy theo SGK."
+      meo: "Theo PowerPoint KGV, “2. Thang nhiệt độ Kelvin” (hình điểm ba của nước) và PPTVL 12; câu hỏi GV thứ 3 là Hoạt động SGK tr.17 câu 1. Nguồn PPTVL 12 (tiểu sử Kelvin 1824–1907). Đã sửa PPTVL 12: 1 K = 1/273,16 khoảng cách hai mốc (gốc ghi thiếu); điểm ba KHÔNG ở áp suất tiêu chuẩn (khoảng 611 Pa). Thông tin thêm cho giáo viên: từ năm 2019, kelvin được định nghĩa lại theo hằng số Boltzmann; SGK vẫn dùng cách định nghĩa theo điểm ba – dạy theo SGK."
     },
 
     /* ===== 13. Nhiệt độ không tuyệt đối ===== */
@@ -812,7 +812,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Do question 1 with 273.15, then check with the table.", "Làm câu hỏi 1 với 273,15 rồi đối chiếu bảng."]],
       tu: [["add", "/æd/", "cộng"], ["subtract", "/səbˈtrækt/", "trừ"], ["advantage", "/ədˈvɑːntɪdʒ/", "ưu điểm"]],
-      meo: "Theo PowerPoint KGV, mục “3. Chuyển đổi giữa các thang nhiệt độ”. Rà soát 13/12/2026: bảng “Luyện tập 2 – Hình 3.3” của PowerPoint (4027 °C, 1811 K, −183 °C) không có trong SGK KNTT → thay bằng Câu hỏi 1, 2 SGK KNTT tr.18; câu hỏi 3 (ưu điểm thang Kelvin) và Hoạt động tr.17 câu 3, 4 ở phần câu hỏi GV. Đã tính lại: 543,15 K; 3,15 K; 773,15 K; −273,15 °C; 226,85 °C; 726,85 °C; giảm 100 K."
+      meo: "Theo PowerPoint KGV, mục “3. Chuyển đổi giữa các thang nhiệt độ”. Rà soát 13/12/2026: bảng “Luyện tập 2 – Hình 3.3” của PowerPoint (4027 °C, 1811 K, −183 °C) không có trong SGK → thay bằng Câu hỏi 1, 2 SGK tr.18; câu hỏi 3 (ưu điểm thang Kelvin) và Hoạt động tr.17 câu 3, 4 ở phần câu hỏi GV. Đã tính lại: 543,15 K; 3,15 K; 773,15 K; −273,15 °C; 226,85 °C; 726,85 °C; giảm 100 K."
     },
 
     /* ---- Thêm: thang Fahrenheit ---- */
@@ -1076,7 +1076,7 @@ window.BAI_GIANG = {
       hoiGV: [["Why didn't we need to add 273 in application 2?", "Vì sao ở vận dụng 2 không cần cộng 273?", "Because ΔT = Δt; we only need the difference (chỉ cần hiệu nhiệt độ)."]],
       lenh: [["Solve both problems in your notebook.", "Giải hai bài vào vở."]],
       tu: [["average rate", "/ˈævərɪdʒ reɪt/", "tốc độ trung bình"], ["weather report", "/ˈweðə rɪˈpɔːt/", "bản tin thời tiết"]],
-      meo: "Theo PowerPoint KGV, “Vận dụng 1, 2” (PowerPoint ghi SGK tr.20 – không có trong SGK KNTT, dùng làm bài vận dụng bổ sung; số liệu Spearfish: −4 °F → 45 °F, tức −20 °C → 7,2 °C); đã tính lại: 7 K; 27,2/120 = 0,2267 ≈ 0,23 K/s. Lưu ý kí hiệu: trong SGK, Δt cũng dùng cho độ biến thiên nhiệt độ Celsius – ở đây viết rõ “thời gian = 120 s” để học sinh khỏi nhầm."
+      meo: "Theo PowerPoint KGV, “Vận dụng 1, 2” (PowerPoint ghi SGK tr.20 – không có trong SGK, dùng làm bài vận dụng bổ sung; số liệu Spearfish: −4 °F → 45 °F, tức −20 °C → 7,2 °C); đã tính lại: 7 K; 27,2/120 = 0,2267 ≈ 0,23 K/s. Lưu ý kí hiệu: trong SGK, Δt cũng dùng cho độ biến thiên nhiệt độ Celsius – ở đây viết rõ “thời gian = 120 s” để học sinh khỏi nhầm."
     },
 
     /* ===== 23. Củng cố: ghép thẻ ===== */
@@ -1145,7 +1145,7 @@ window.BAI_GIANG = {
       hoiGV: [["What will you bring next lesson?", "Buổi sau em mang theo gì?", "The spreadsheet file and the group design (tệp bảng tính và bản thiết kế nhóm)."]],
       lenh: [["Send your files before the next lesson.", "Gửi tệp trước buổi học sau."]],
       tu: [["homework", "/ˈhəʊmwɜːk/", "bài về nhà"], ["specific heat capacity", "/spəˈsɪfɪk hiːt kəˈpæsəti/", "nhiệt dung riêng"]],
-      meo: "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (sửa tên bài sau theo SGK KNTT: Bài 4. Nhiệt dung riêng). Sản phẩm đáp ứng năng lực số 1.1, 1.3, 5.2 và NLd, NLb (Phụ lục I/III)."
+      meo: "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (sửa tên bài sau theo SGK: Bài 4. Nhiệt dung riêng). Sản phẩm đáp ứng năng lực số 1.1, 1.3, 5.2 và NLd, NLb (Phụ lục I/III)."
     },
 
     /* ===== Kết thúc ===== */

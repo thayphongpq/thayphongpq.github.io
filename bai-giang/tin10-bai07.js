@@ -838,7 +838,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         },
         {
@@ -852,7 +852,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: học sinh làm theo các lệnh tiếng Anh của GV trên điện thoại (Teacher says), dùng bảng từ (slide 3) và Worksheet 7. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và các lệnh tap, swipe, open.",
         "en": "Level 2: students follow the teacher's English instructions on the phone (Teacher says), use the word list (slide 3) and Worksheet 7. Beginner classes: Level 1 – only the word list and the commands tap, swipe, open."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "Personal Digital Assistant (PDA)",
@@ -1061,7 +1061,7 @@ window.BAI_GIANG = {
             "dap": "Example: My phone runs Android. I use the dictionary app to look up new English words."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 7 (Thực hành sử dụng thiết bị số thông dụng)."
+        "nguon": "SGK Tin học 10, Bài 7 (Thực hành sử dụng thiết bị số thông dụng)."
       },
       "danhGia": {
         "vatLi": [

@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 23. Năng lượng. Công cơ học
+/* Bài giảng song ngữ – Vật lí 10 – Bài 23. Năng lượng. Công cơ học
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bài 23 Năng lượng - Công cơ học.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      đề bài lấy theo chữ trong PowerPoint (phiếu học tập 1–5, 2 bài tập ví dụ, 2 câu trắc nghiệm), mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 22;
      năng lực số 1.1.NC1a, 5.3.NC1a, 4.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLa, NLc.
@@ -24,7 +24,7 @@
    - Ví dụ “nhiều lực” (slide 18), “máy cơ đơn giản” (slide 19), câu trả lời AI (slide 20) là ví dụ do người soạn thêm
      theo yêu cầu của Phụ lục I, không có trong PowerPoint.
    Rà soát 13/12/2026: đã tính lại mọi phép tính (24 kJ; 1 500 J; 304 J; 200 N; 2 598 J; 462,8 J; 3 750 J; 1 000 J; 29,4 J) – đúng.
-   Kí hiệu độ dịch chuyển thống nhất là s (SGK KNTT trang 95 viết A = F.s.cosα): sửa “A = F·d·cos α” ở ví dụ cầu thang (slide 17)
+   Kí hiệu độ dịch chuyển thống nhất là s (SGK trang 95 viết A = F.s.cosα): sửa “A = F·d·cos α” ở ví dụ cầu thang (slide 17)
    và nhãn d → s trong cau-thang.svg (dời nhãn F = P = 500 N khỏi mũi tên). Hai hình dùng chung chuyển sang bản sao song ngữ
    (tiêu đề, nhãn tiếng Anh; dau-cua-cong.svg thêm dòng tiếng Việt, viewBox cao 432). Tiếng Anh: “size of the force” → “magnitude”,
    “Does he do…” → “Does the guard do…”. Thêm slide 9 thí nghiệm (PhET Energy Skate Park: Basics + video YouTube zBcqS9mDifk
@@ -46,7 +46,7 @@ window.BAI_GIANG = {
         { vi: "Dụng cụ minh hoạ: quả bóng cao su, con lắc dây (vật nặng buộc chỉ), lực kế, khúc gỗ có móc, tấm ván làm mặt phẳng nghiêng.", en: "Demo items: a rubber ball, a simple pendulum (a mass on a thread), a force meter, a wooden block with a hook, a board as a ramp." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay (để chế độ độ D).", en: "Physics 10 textbook, notebook, calculator (in degree mode)." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay (để chế độ độ D).", en: "Physics 10 textbook, notebook, calculator (in degree mode)." },
         { vi: "Đọc trước Bài 23; mỗi nhóm một điện thoại hoặc máy tính có mạng để tìm thông tin, làm áp phích số; vật liệu tái chế cho dự án xe thế năng (làm ở nhà).", en: "Read Lesson 23; one phone or computer with Internet per group for searching and the digital poster; recycled materials for the car project (at home)." }
       ]
     },
@@ -112,7 +112,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A force F acts on an object in the direction of motion as it moves 14 m along segments AB, BC and CD: on AB (from s = 0 to s = 4 m) F = 15 N; on BC (from s = 4 m to s = 10 m) F = 20 N; on CD (from s = 10 m to s = 14 m) F = 10 N. (a) Compare the work done on the three segments: A. A_AB = A_BC = A_CD; B. A_AB < A_BC < A_CD; C. A_AB < A_BC > A_CD; D. A_AB < A_CD < A_BC. (b) Calculate the total work done from A to D.", dap: "(a) A_AB = 15 × 4 = 60 J; A_BC = 20 × 6 = 120 J; A_CD = 10 × 4 = 40 J, so A_AB < A_BC > A_CD – answer C. (b) A = 60 + 120 + 40 = 220 J." },
           { loai: "giaiThich", de: "Student A pulls a suitcase 6 m along a horizontal floor with a 50 N force parallel to the floor. Student B pulls an identical suitcase the same distance with a 50 N force at 30° above the horizontal. Which pulling force does more work? Explain using the component of the force.", dap: "Student A: A = 50 × 6 = 300 J. Student B: only the horizontal component F·cos 30° ≈ 43.3 N acts along the displacement, so A ≈ 43.3 × 6 ≈ 260 J. Student A's force does more work because all of it is along the direction of motion; the vertical component of B's force does no work." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet Lesson 16, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã chỉnh: kí hiệu độ dịch chuyển d → s và công thức A = F·s·cos α theo SGK KNTT; câu 4 của tài liệu (đồ thị F – s, hình bị mất) viết lại bằng số liệu từng đoạn (60 J, 120 J, 40 J; tổng 220 J); thêm câu nối cột, đúng/sai, câu rơi tự do 2 s và câu giải thích."
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 16, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã chỉnh: kí hiệu độ dịch chuyển d → s và công thức A = F·s·cos α theo SGK; câu 4 của tài liệu (đồ thị F – s, hình bị mất) viết lại bằng số liệu từng đoạn (60 J, 120 J, 40 J; tổng 220 J); thêm câu nối cột, đúng/sai, câu rơi tự do 2 s và câu giải thích."
       },
       docCongThuc: [
         ["A = F·s·cos α", "A equals F s cos alpha", "Work equals the magnitude of the force times the displacement times the cosine of the angle between them."],
@@ -310,7 +310,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Năng lượng, công, công suất", en: "Chapter 4. Energy, work and power" },
       tieu: { vi: "Bài 23. Năng lượng. Công cơ học", en: "Lesson 23. Energy. Mechanical work" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 22 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 22 (teaching plan)" } }
       ],
       giang: [

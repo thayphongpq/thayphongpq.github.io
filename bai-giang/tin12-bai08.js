@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 8. Định dạng văn bản · Chủ đề 4 · 2 tiết (PPCT 1LT + 1TH: tiết 1 lí thuyết, tiết 2 thực hành)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai08.html (theo SGK Tin học 12 KNTT); PPCT Tin học 12 của tổ (AI 12.C2.1; PPCT không ghi mã năng lực số).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai08.html (theo SGK Tin học 12); PPCT Tin học 12 của tổ (AI 12.C2.1; PPCT không ghi mã năng lực số).
    Chưa đối chiếu với tệp PowerPoint Bài 8 (không tìm thấy trên Drive). Không dùng video, theo cách làm của Tin 11.
    Thầy kiểm tra giúp: văn bản thực hành "Nước và sự sống" là của trang tóm tắt, soạn theo yêu cầu SGK (thay Hình 8.3 SGK); đặc tính background-color
    chỉ có trong chương trình kiểm tra, chưa dạy ở bài này; slide AI là phần mở rộng theo mã 12.C2.1; cột "Em sẽ làm gì?" ở slide 3 là tôi diễn giải.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: tên thẻ và đặc tính style đều là tiếng Anh (bold, italic, color, font-size, text-align, center…), nên giảng được nhiều bằng tiếng Anh; bảng từ (slide 4), Worksheet 8. Lớp mới làm quen: Mức 2 – giảng tiếng Việt, đọc tên thẻ, đặc tính bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 3: tag names and style properties are English (bold, italic, color, font-size, text-align, center…), so much can be taught in English; word list (slide 4), Worksheet 8. New classes: Level 2 – teach in Vietnamese and read tags and properties in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 8; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 8; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "heading", am: "/ˈhedɪŋ/", nghia: "tiêu đề", cau: "Use h1 for the main heading." },
         { tu: "paragraph", am: "/ˈpærəɡrɑːf/", nghia: "đoạn văn", cau: "Each paragraph starts on a new line." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "How many lines does the browser show for: <h2>A</h2><p>B<br>C</p><p>D</p>?", dap: "4 lines: A, B, C, D." },
           { loai: "giaiThich", de: "Explain in English the difference between b and strong.", dap: "Both look bold, but strong also marks the text as important, so screen readers stress it." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 8; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 8; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4. Giải quyết vấn đề với sự trợ giúp của máy tính", en: "Topic 4. Solving problems with the help of computers" },
       tieu: { vi: "Bài 8. Định dạng văn bản", en: "Lesson 8. Formatting text" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết (1 lí thuyết + 1 thực hành)", en: "Time: 2 periods (1 theory + 1 practice)" } }
       ],
       giang: [

@@ -1,11 +1,11 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương IV. Vật lí hạt nhân – Bài 25. Bài tập về vật lí hạt nhân
+/* Bài giảng song ngữ – Vật lí 12 – Chương IV. Vật lí hạt nhân – Bài 25. Bài tập về vật lí hạt nhân
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 33, 34; yêu cầu cần đạt,
      năng lực số 1.3.NC1a, 5.2.NC1b, 3.1.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLd.
    - PowerPoint bộ KGV: "Bài 25 Bài tập Vật lý hạt nhân.pptx" (fileId 1kn7kTCiS6Tm2iUPvZMqZ9ahLgPl7-edH): trò chơi lật thẻ
      “nhanh tay tinh mắt” (khái niệm – định nghĩa), 3 loại bài tập, 3 ví dụ, Phiếu học tập 1–3 (6 bài vận dụng SGK) có lời giải,
      7 câu trắc nghiệm, nhiệm vụ về nhà.
-   - PowerPoint bộ PPTVL 12: "KNTT  Bai 25 Bai tap ve vat li hat nhan.pptx" (fileId 1umxNM4LHVWUgBAFW-rh8s1mMfiRmz5k4) – bản KHÁC:
+   - PowerPoint bộ PPTVL 12: "Bai 25 Bai tap ve vat li hat nhan.pptx" (fileId 1umxNM4LHVWUgBAFW-rh8s1mMfiRmz5k4) – bản KHÁC:
      khởi động bằng sơ đồ tư duy nộp Padlet, thảo luận nhóm 3 ví dụ, 15 câu trắc nghiệm + 1 câu đúng/sai (chiếu xạ trái cây bằng ⁶⁰Co),
      Bảng 25.1 đầy đủ số liệu, lời giải 6 bài vận dụng.
    - Trang bài học bai/vl12-b25-bai-tap-hat-nhan.json (tên tiếng Anh, đề và gợi ý đáp án).
@@ -28,7 +28,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (1,52), tiếng Anh dùng dấu chấm (1.52).
-   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 25 tr.119–122 (lời giải loigiaihay.com, vietjack.com): Bảng 25.1 xác nhận H₀ = 151 Bq,
+   Rà soát 13/12/2026: đối chiếu SGK Bài 25 tr.119–122 (lời giải loigiaihay.com, vietjack.com): Bảng 25.1 xác nhận H₀ = 151 Bq,
    H(30 s) = 85 Bq → T ≈ 36,2 s (vietjack) – khớp số liệu đang dùng; bỏ ghi chú “trang bài học ghi bảng khác”. Bài 5: lời giải loigiaihay
    (108 phút) sai chiều tỉ lệ, giữ 206 phút; Bài 6: loigiaihay ghi 31,5%, giữ 46% (so với người tiêm trước) – thầy xem SGV. Bài 3: tính đủ
    ra 1 523 năm (các trang lời giải 1 507 năm do làm tròn 1,2). Kí hiệu W_lk, E_b → E_lk, E_lkr (thống nhất Bài 22). Thay câu hộp quà động
@@ -54,7 +54,7 @@ window.BAI_GIANG = {
         { vi: "Tệp bảng tính mẫu (khối lượng hạt nhân – độ hụt khối; mô phỏng phân rã N, H theo t) để chiếu khi lớp không có máy.", en: "A sample spreadsheet (nuclear masses and mass defects; a decay simulation of N and H against t) to show if students have no devices." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay, giấy kẻ ô li để vẽ đồ thị; ôn Bài 21–24.", en: "Physics 12 textbook, notebook, calculator, graph paper; review Lessons 21–24." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay, giấy kẻ ô li để vẽ đồ thị; ôn Bài 21–24.", en: "Physics 12 textbook, notebook, calculator, graph paper; review Lessons 21–24." },
         { vi: "Mỗi cặp một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) nếu nhà trường cho phép; tài khoản Padlet của lớp cho sơ đồ tư duy.", en: "One phone or computer with a spreadsheet per pair (if the school allows); the class Padlet for the mind map." }
       ]
     },
@@ -120,7 +120,7 @@ window.BAI_GIANG = {
           { loai: "giaiThich", de: "A positively charged electroscope is placed near a strong alpha source. Explain why the gold leaf slowly falls back, although the source never touches the electroscope.", dap: "Alpha particles strongly ionise the air molecules near the source, producing positive ions and free electrons (negative ions). The positive electroscope attracts the negative charges, which land on it and neutralise its charge, and it repels the positive ions. As the charge on the electroscope decreases, the electrostatic repulsion between the leaf and the rod decreases, so the leaf falls." },
           { loai: "tinh", de: "A nuclear power plant has an electrical output of 1,200 MW and an overall efficiency of 35%. It uses uranium-235 as fuel, and each fission releases 200 MeV. (a) Calculate the thermal power of the reactor. (b) Find the mass of uranium-235 used in one year (365 days). (1 eV = 1.60 × 10⁻¹⁹ J, N_A = 6.02 × 10²³ mol⁻¹, M = 235 g/mol.)", dap: "(a) P_th = 1,200/0.35 ≈ 3.43 × 10³ MW. (b) Energy in one year: E = 3.43 × 10⁹ W × 365 × 86,400 s ≈ 1.08 × 10¹⁷ J. Energy per fission: 200 × 10⁶ × 1.60 × 10⁻¹⁹ = 3.20 × 10⁻¹¹ J. Number of fissions: N = 1.08 × 10¹⁷/3.20 × 10⁻¹¹ ≈ 3.38 × 10²⁷. Mass: m = (N/N_A)·M ≈ (3.38 × 10²⁷/6.02 × 10²³) × 235 g ≈ 1.32 × 10⁶ g ≈ 1.32 × 10³ kg (about 1.3 tonnes)." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet 25 (Lesson 12.25), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ ví dụ mẫu ⁶⁰Co và 3 câu hỏi (đã kiểm tra: ví dụ ≈ 0,555 năm ≈ 6,7 tháng – bản gốc lặp “Step 1” hai lần, đã sắp lại 3 bước; câu phân hạch x = 3; câu nhà máy P_nhiệt ≈ 3,43·10³ MW, ≈ 1,32·10³ kg ²³⁵U/năm – số liệu hợp lí, không phải sửa); đổi kí hiệu độ phóng xạ A → H cho thống nhất SGK KNTT; ghi Z của Ba, Kr vào đề; thêm câu chọn đáp án, đúng/sai (¹³¹I), nối cột, điền khuyết và câu tính tuổi bằng C-14."
+        nguon: "Phiếu chuyển thể từ Worksheet 25 (Lesson 12.25), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ ví dụ mẫu ⁶⁰Co và 3 câu hỏi (đã kiểm tra: ví dụ ≈ 0,555 năm ≈ 6,7 tháng – bản gốc lặp “Step 1” hai lần, đã sắp lại 3 bước; câu phân hạch x = 3; câu nhà máy P_nhiệt ≈ 3,43·10³ MW, ≈ 1,32·10³ kg ²³⁵U/năm – số liệu hợp lí, không phải sửa); đổi kí hiệu độ phóng xạ A → H cho thống nhất SGK; ghi Z của Ba, Kr vào đề; thêm câu chọn đáp án, đúng/sai (¹³¹I), nối cột, điền khuyết và câu tính tuổi bằng C-14."
       },
       docCongThuc: [
         ["N = N₀·2^(−t/T)", "N equals N nought times two to the minus t over T", "The number of nuclei left after a time t."],
@@ -321,7 +321,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 25. Bài tập về vật lí hạt nhân", en: "Lesson 25. Problems on nuclear physics" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 33, 34 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 33, 34 (school teaching plan)" } }
       ],
       giang: [
@@ -330,7 +330,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Take out your calculators and your notebooks.", "Các em lấy máy tính cầm tay và vở ra."], ["Sit in your groups, please.", "Các em ngồi theo nhóm."]],
       tu: [["problem", "/ˈprɒbləm/", "bài toán, bài tập"], ["nuclear physics", "/ˈnjuːkliə ˈfɪzɪks/", "vật lí hạt nhân"], ["review", "/rɪˈvjuː/", "ôn tập"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 33–34, tại lớp học; ti vi, máy tính, bảng phấn). Tiết 1 (slide 1–13): khởi động, hệ thống hoá, lưu ý, 3 bài tập ví dụ, dạng độ hụt khối – năng lượng liên kết – năng lượng phản ứng, bảng phân hạch/nhiệt hạch. Tiết 2 (slide 14–26): Phiếu học tập 1–3 (6 bài vận dụng SGK tr.121–122), thí nghiệm mô phỏng/video (slide 15), trắc nghiệm, vận dụng số và AI, củng cố, tổng kết. Slide 15 và 21 là phần thêm. SGK Vật lí 12 KNTT Bài 25 tr.119–122."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 33–34, tại lớp học; ti vi, máy tính, bảng phấn). Tiết 1 (slide 1–13): khởi động, hệ thống hoá, lưu ý, 3 bài tập ví dụ, dạng độ hụt khối – năng lượng liên kết – năng lượng phản ứng, bảng phân hạch/nhiệt hạch. Tiết 2 (slide 14–26): Phiếu học tập 1–3 (6 bài vận dụng SGK tr.121–122), thí nghiệm mô phỏng/video (slide 15), trắc nghiệm, vận dụng số và AI, củng cố, tổng kết. Slide 15 và 21 là phần thêm. SGK Vật lí 12 Bài 25 tr.119–122."
     },
 
     /* ===== 2. Mục tiêu ===== */

@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 25. Động năng, thế năng
+/* Bài giảng song ngữ – Vật lí 10 – Bài 25. Động năng, thế năng
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 25 Dong nang va the nang.pptx" (Google Drive) – đã đọc phần chữ.
-     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      đề bài lấy theo chữ trong PowerPoint (vòng quay may mắn kiểm tra bài cũ, tàu lượn, phiếu học tập 1–4,
      trò chơi lật mảnh ghép 10 câu), mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 24;
@@ -47,7 +47,7 @@ window.BAI_GIANG = {
         { vi: "Điện thoại quay video (60 khung hình/s) hoặc cảm biến, cổng quang nếu trường có, cho hoạt động khảo sát vật rơi.", en: "A phone that films at 60 frames per second, or a sensor and light gates if the school has them, for the falling-ball investigation." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay.", en: "Physics 10 textbook, notebook, calculator." },
         { vi: "Ôn Bài 23 (công cơ học); mỗi nhóm một điện thoại có bảng tính (Excel/Google Trang tính).", en: "Review Lesson 23 (work); one phone with a spreadsheet app per group." }
       ]
     },
@@ -275,7 +275,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Năng lượng, công, công suất", en: "Chapter 4. Energy, work and power" },
       tieu: { vi: "Bài 25. Động năng, thế năng", en: "Lesson 25. Kinetic energy and potential energy" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 24 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 24 (teaching plan)" } }
       ],
       giang: [
@@ -646,7 +646,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Choose the zero level first, then calculate.", "Chọn mốc trước, rồi tính."]],
       tu: [["gravitational potential energy", "/ˌɡrævɪˈteɪʃənl pəˈtenʃl ˈenədʒi/", "thế năng trọng trường"], ["height", "/haɪt/", "độ cao"], ["balcony", "/ˈbælkəni/", "ban công"]],
-      meo: "Theo PowerPoint của thầy, slide “II. 1. Khái niệm thế năng trọng trường” (Wt = P.h = mgh; lưu ý độ lớn thế năng phụ thuộc việc chọn mốc). Hình: bản sao song ngữ của hình trang bài học (2·10·10 = 200 J; 2·10·6 = 120 J; 2·10·(−5) = −100 J). SGK KNTT viết Wt = P·h = mgh; một số tài liệu viết mgz (z là độ cao) – hộp quà số 6 dùng cách viết này."
+      meo: "Theo PowerPoint của thầy, slide “II. 1. Khái niệm thế năng trọng trường” (Wt = P.h = mgh; lưu ý độ lớn thế năng phụ thuộc việc chọn mốc). Hình: bản sao song ngữ của hình trang bài học (2·10·10 = 200 J; 2·10·6 = 120 J; 2·10·(−5) = −100 J). SGK viết Wt = P·h = mgh; một số tài liệu viết mgz (z là độ cao) – hộp quà số 6 dùng cách viết này."
     },
 
     /* ===== 13. Thế năng và công của lực thế ===== */

@@ -19,7 +19,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 4 · Ứng dụng tin học", en: "Topic 4 · IT applications" },
       tieu: { vi: "Bài 15. Hoàn thiện hình ảnh đồ hoạ", en: "Lesson 15. Completing a graphic design" },
       khoi: [
-        { p: { vi: "Tin học 10 · Kết nối tri thức", en: "Informatics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 10", en: "Informatics 10 · Connecting knowledge with life" } },
         { p: { vi: "Bài thực hành với Inkscape · 2 tiết", en: "A practice lesson with Inkscape · 2 periods" } }
       ],
       giang: [
@@ -1038,7 +1038,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi, các tệp đã vẽ ở Bài 12–14.",
+          "vi": "SGK Tin học 10, vở ghi, các tệp đã vẽ ở Bài 12–14.",
           "en": "Informatics 10 textbook, notebook, drawings from Lessons 12–14."
         }
       ]
@@ -1048,7 +1048,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), câu lệnh tiếng Anh cho bảy nhiệm vụ, phần hỏi AI và thuyết trình sản phẩm bằng tiếng Anh, Worksheet 15. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu giới thiệu sản phẩm.",
         "en": "Level 2: the word list (slide 3), English instructions for the seven tasks, the AI prompt activity and presenting products in English, Worksheet 15. Beginner classes: Level 1 – only the word list and the presentation frames."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "flyer",
@@ -1257,7 +1257,7 @@ window.BAI_GIANG = {
             "dap": "Example: The colours are bright and the layout is clear. You could make the date and place bigger."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 15 (Hoàn thiện hình ảnh đồ hoạ)."
+        "nguon": "SGK Tin học 10, Bài 15 (Hoàn thiện hình ảnh đồ hoạ)."
       },
       "danhGia": {
         "vatLi": [

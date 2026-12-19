@@ -1,12 +1,12 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương IV. Vật lí hạt nhân – Bài 24. Công nghiệp hạt nhân
+/* Bài giảng song ngữ – Vật lí 12 – Chương IV. Vật lí hạt nhân – Bài 24. Công nghiệp hạt nhân
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 32, 33; yêu cầu cần đạt,
      năng lực số 1.1.NC1b, 1.2.NC1b, 2.4.NC1a, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLa, NLc.
-   - PowerPoint bộ KGV: "Bài 24 Công nghiệp hạt nhân - Vật lí 12 - KNTT.pptx" (fileId 1ZD00teINkgLiIoeWWcaG9X46nb6PTWj7): 6 câu khởi động,
+   - PowerPoint bộ KGV: "Bài 24 Công nghiệp hạt nhân - Vật lí 12 -.pptx" (fileId 1ZD00teINkgLiIoeWWcaG9X46nb6PTWj7): 6 câu khởi động,
      tình huống “nhiều nước định đóng cửa nhà máy điện hạt nhân”, “Trạm dừng thú vị” 3 trạm × 7 phút (Trạm 1: nhà máy điện hạt nhân;
      Trạm 2: y học hạt nhân; Trạm 3: công nghệ sinh học và bảo quản thực phẩm) kèm đáp án, sơ đồ tổng kết, trò chơi Domino, nhiệm vụ về nhà.
-   - PowerPoint bộ PPTVL 12: "Bài 24 Công nghiệp hạt nhân - Vật lí 12 - KNTT (1).pptx" (fileId 11Aqbri9jQ5Zyy-w7iKkJpJriC3F0gAGf) – gần như
-     TRÙNG bộ KGV (thêm “Tiết 64-65”, đánh số mục I, II). Tệp thứ hai trong thư mục PPTVL 12, "KNTT Bai 24 Cong nghiep hat nhan.pptx"
+   - PowerPoint bộ PPTVL 12: "Bài 24 Công nghiệp hạt nhân - Vật lí 12 - (1).pptx" (fileId 11Aqbri9jQ5Zyy-w7iKkJpJriC3F0gAGf) – gần như
+     TRÙNG bộ KGV (thêm “Tiết 64-65”, đánh số mục I, II). Tệp thứ hai trong thư mục PPTVL 12, "Bai 24 Cong nghiep hat nhan.pptx"
      (fileId 1Vfnnx8_9aNs3J35D8bxDKL8tIUvMygCK), chỉ đọc được các dòng quảng cáo tải tài liệu, không có nội dung bài → không dùng được.
    - Trang bài học bai/vl12-b24-cong-nghiep-hat-nhan.json (tên tiếng Anh, thuật ngữ). Bài này chưa có hình trên trang → vẽ mới sơ đồ nhà máy
      điện hạt nhân trong vl12-bai24/.
@@ -26,7 +26,7 @@
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (8,2), tiếng Anh dùng dấu chấm (8.2).
-   Rà soát 13/12/2026: đối chiếu SGK KNTT Bài 24 tr.114–118 (qua lời giải loigiaihay.com, vietjack.com): bộ KGV khớp SGK (3 trạm = mục I, II, III);
+   Rà soát 13/12/2026: đối chiếu SGK Bài 24 tr.114–118 (qua lời giải loigiaihay.com, vietjack.com): bộ KGV khớp SGK (3 trạm = mục I, II, III);
    ghi số trang/câu hỏi SGK vào meo; đổi tên mục III theo SGK (“Ứng dụng của phóng xạ hạt nhân trong công nghệ sinh học và trong bảo quản thực phẩm”),
    slide thách thức đổi tiêu đề thành “Thách thức” (SGK đặt ý chất thải ở mục I); thêm ví dụ thuốc ²²³Ra, ¹⁷⁷Lu (SGK), quả trái mùa/không hạt;
    sửa phương án nhiễu “chở nhiên liệu bằng tàu” (lời giải SGK coi vận chuyển là lí do phụ) → “dòng sông làm quay tua bin”; thêm đáp án hoiGV hộp quà,
@@ -51,7 +51,7 @@ window.BAI_GIANG = {
         { vi: "Giấy nhớ, bảng phụ chia hai cột Ưu điểm/Nhược điểm; thẻ A, B, C, D; 2–3 đoạn trích in sẵn (bài báo, tài liệu khoa học, bài mạng xã hội) cho lớp không có mạng.", en: "Sticky notes, a board with Advantages/Disadvantages columns; A–B–C–D cards; 2–3 printed extracts (news, science text, social media post) for classes without Internet." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay; ôn Bài 22 (phân hạch, phản ứng dây chuyền) và Bài 23 (phóng xạ, an toàn phóng xạ).", en: "Physics 12 textbook, notebook, calculator; review Lesson 22 (fission, chain reactions) and Lesson 23 (radioactivity, radiation safety)." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay; ôn Bài 22 (phân hạch, phản ứng dây chuyền) và Bài 23 (phóng xạ, an toàn phóng xạ).", en: "Physics 12 textbook, notebook, calculator; review Lesson 22 (fission, chain reactions) and Lesson 23 (radioactivity, radiation safety)." },
         { vi: "Mỗi nhóm một điện thoại hoặc máy tính có Google Docs/Padlet (nếu nhà trường cho phép) để cùng viết báo cáo, làm infographic.", en: "One phone or computer with Google Docs/Padlet per group (if the school allows) to write the report and make the infographic." }
       ]
     },
@@ -116,7 +116,7 @@ window.BAI_GIANG = {
           { loai: "giaiThich", de: "In external-beam radiotherapy, a cobalt-60 source outside the body gives out gamma rays that are aimed at a tumour deep inside the body. Explain why gamma rays, not alpha particles, are used for this.", dap: "Alpha particles are strongly ionising but have a very short range: they are stopped by a sheet of paper or the outer layer of skin, so they cannot reach a tumour deep inside the body from outside. Gamma rays are very penetrating, so they pass through tissue and reach the tumour; beams from several directions meet at the tumour, so it gets a high dose while healthy tissue gets less. (Alpha emitters such as ²²³Ra are used only when a drug carries them right to the cancer cells.)" },
           { loai: "giaiThich", de: "Food irradiation is used to preserve agricultural products such as lychees. Evaluate one major benefit and one possible drawback of irradiating food.", dap: "Benefit: radiation kills bacteria, moulds and insects and slows sprouting and ripening, so the fruit stays fresh longer, less food is wasted and it can be exported. Drawback: if the dose is too high, some vitamins are lost and the taste or texture may change; irradiation centres are expensive and need strict control. The food does not become radioactive." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet 24 (Lesson 12.24), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ ví dụ mẫu ⁹⁰Sr và 4 câu hỏi (đã kiểm tra: λ ≈ 7,33·10⁻¹⁰ s⁻¹; câu PET T ≈ 108 phút, sát ¹⁸F); dùng kí hiệu T cho chu kì bán rã như SGK KNTT; đã chỉnh câu xạ trị: đề gốc ghi “bệnh nhân được đưa vào cơ thể đồng vị phát tia gamma” rồi so sánh với alpha – nhưng khi đồng vị nằm ngay trong khối u thì chất phát α (²²³Ra, SGK) lại hiệu quả, nên đổi thành xạ trị chiếu ngoài bằng nguồn ⁶⁰Co; thêm câu chọn đáp án, đúng/sai, nối cột và điền khuyết."
+        nguon: "Phiếu chuyển thể từ Worksheet 24 (Lesson 12.24), tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 3 – Lớp 12); giữ ví dụ mẫu ⁹⁰Sr và 4 câu hỏi (đã kiểm tra: λ ≈ 7,33·10⁻¹⁰ s⁻¹; câu PET T ≈ 108 phút, sát ¹⁸F); dùng kí hiệu T cho chu kì bán rã như SGK; đã chỉnh câu xạ trị: đề gốc ghi “bệnh nhân được đưa vào cơ thể đồng vị phát tia gamma” rồi so sánh với alpha – nhưng khi đồng vị nằm ngay trong khối u thì chất phát α (²²³Ra, SGK) lại hiệu quả, nên đổi thành xạ trị chiếu ngoài bằng nguồn ⁶⁰Co; thêm câu chọn đáp án, đúng/sai, nối cột và điền khuyết."
       },
       docCongThuc: [
         ["λ = ln 2/T ≈ 0.693/T", "lambda equals l n two over T, approximately nought point six nine three over T", "The decay constant equals the natural log of two divided by the half-life."],
@@ -299,7 +299,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Vật lí hạt nhân", en: "Chapter IV. Nuclear physics" },
       tieu: { vi: "Bài 24. Công nghiệp hạt nhân", en: "Lesson 24. The nuclear industry" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 32, 33 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 32, 33 (school teaching plan)" } }
       ],
       giang: [
@@ -309,7 +309,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open your textbooks to Lesson 24, please.", "Các em mở sách đến Bài 24."], ["Sit in your three station groups.", "Các em ngồi theo ba nhóm trạm."]],
       tu: [["nuclear industry", "/ˈnjuːkliə ˈɪndəstri/", "công nghiệp hạt nhân"], ["nuclear power plant", "/ˈnjuːkliə ˈpaʊə plɑːnt/", "nhà máy điện hạt nhân"], ["nuclear medicine", "/ˈnjuːkliə ˈmedsn/", "y học hạt nhân"]],
-      meo: "Bài 2 tiết (Phụ lục III: tuần 32–33, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, tổ chức “Trạm dừng thú vị”, I. Nhà máy điện hạt nhân (có slide thí nghiệm 9), II. Y học hạt nhân (slide 1–12). Tiết 2: đánh giá y học hạt nhân, III. Ứng dụng phóng xạ trong công nghệ sinh học và bảo quản thực phẩm, thách thức, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 13–24). SGK Vật lí 12 KNTT Bài 24 tr.114–118. Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản."
+      meo: "Bài 2 tiết (Phụ lục III: tuần 32–33, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, tổ chức “Trạm dừng thú vị”, I. Nhà máy điện hạt nhân (có slide thí nghiệm 9), II. Y học hạt nhân (slide 1–12). Tiết 2: đánh giá y học hạt nhân, III. Ứng dụng phóng xạ trong công nghệ sinh học và bảo quản thực phẩm, thách thức, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 13–24). SGK Vật lí 12 Bài 24 tr.114–118. Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản."
     },
 
     /* ===== 2. Mục tiêu ===== */

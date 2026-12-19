@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Vật lí 12 (Kết nối tri thức) – Chương III. Từ trường – Bài 20. Bài tập về từ trường
+/* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 20. Bài tập về từ trường
    NGUỒN ĐÃ ĐỐI CHIẾU
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 25–26; yêu cầu cần đạt,
      năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLb.
@@ -23,7 +23,7 @@
      Vận dụng câu 2 (Hình 20.5) cần hình SGK → giao về nhà, đáp án theo KGV (cạnh AB: dòng điện từ B đến A).
    - Hình 20.4 SGK không đọc được: hình khung-nen.svg vẽ dòng điện ngược chiều kim đồng hồ để lực từ nén khung (đáp án C của KGV);
      đổi chiều dòng điện thì lực từ làm dãn khung – trong cả hai trường hợp khung không quay.
-   - Phụ lục (khung 3439) nhắc “lực Lorentz”: SGK KNTT Bài 20 dùng lực từ F = BIL sinθ và định luật Faraday → hoạt động AI dùng hai nội dung này.
+   - Phụ lục (khung 3439) nhắc “lực Lorentz”: SGK Bài 20 dùng lực từ F = BIL sinθ và định luật Faraday → hoạt động AI dùng hai nội dung này.
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
    Tiếng Việt dùng dấu phẩy thập phân (0,25), tiếng Anh dùng dấu chấm (0.25). Suất điện động cảm ứng viết e_c (SGK: e c chỉ số dưới).
@@ -51,7 +51,7 @@ window.BAI_GIANG = {
         { vi: "Nếu có: nam châm thẳng, vòng nhôm treo bằng chỉ (minh hoạ Ví dụ 1); một lời giải AI in sẵn có lỗi (cho lớp không có mạng).", en: "If available: a bar magnet and an aluminium ring on a thread (Example 1); a printed AI solution with a mistake (for classes without Internet)." }
       ],
       hs: [
-        { vi: "SGK Vật lí 12 (Kết nối tri thức), vở ghi, máy tính cầm tay (chế độ độ – D), giấy A3 và bút màu vẽ sơ đồ tư duy.", en: "Physics 12 textbook, notebook, calculator (degree mode), A3 paper and coloured pens for the mind map." },
+        { vi: "SGK Vật lí 12, vở ghi, máy tính cầm tay (chế độ độ – D), giấy A3 và bút màu vẽ sơ đồ tư duy.", en: "Physics 12 textbook, notebook, calculator (degree mode), A3 paper and coloured pens for the mind map." },
         { vi: "Ôn Bài 14–19 (Chương III); mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Trang tính) và trợ lí AI nếu được phép.", en: "Review Lessons 14–19 (Chapter III); one phone or computer per group with a spreadsheet and an AI assistant, if allowed." }
       ]
     },
@@ -300,7 +300,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương III. Từ trường", en: "Chapter III. Magnetic fields" },
       tieu: { vi: "Bài 20. Bài tập về từ trường", en: "Lesson 20. Problems on magnetic fields" },
       khoi: [
-        { p: { vi: "Vật lí 12 · Kết nối tri thức", en: "Physics 12 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 12", en: "Physics 12 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 25–26 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Weeks 25–26 (school teaching plan)" } }
       ],
       giang: [
@@ -828,7 +828,7 @@ window.BAI_GIANG = {
       ],
       lenh: [["Open a new spreadsheet and type the table.", "Mở bảng tính mới và nhập bảng số liệu."], ["Write your prompt, then check the AI answer with your group.", "Viết prompt rồi cùng nhóm kiểm tra câu trả lời của AI."]],
       tu: [["formula", "/ˈfɔːmjələ/", "công thức"], ["fill down", "/fɪl daʊn/", "kéo (sao chép) xuống"], ["reliable", "/rɪˈlaɪəbl/", "đáng tin cậy"], ["check", "/tʃek/", "kiểm tra, kiểm chứng"]],
-      meo: "Hoạt động cho năng lực số 1.3.NC1b, 5.2.NC1b và khung 3439 NLc, NLb (Phụ lục I/III). Bảng tính tiếng Việt có thể dùng “;” thay “,” trong hàm. Gợi ý lỗi thường gặp của AI với Ví dụ 3: dùng F = P sin 60°, quên hai dây, đổi g = 9,8 trong khi đề cho g = 10. Phụ lục nhắc “lực Lorentz” – SGK KNTT dùng lực từ F = BIL sinθ và định luật Faraday nên hoạt động bám hai nội dung này."
+      meo: "Hoạt động cho năng lực số 1.3.NC1b, 5.2.NC1b và khung 3439 NLc, NLb (Phụ lục I/III). Bảng tính tiếng Việt có thể dùng “;” thay “,” trong hàm. Gợi ý lỗi thường gặp của AI với Ví dụ 3: dùng F = P sin 60°, quên hai dây, đổi g = 9,8 trong khi đề cho g = 10. Phụ lục nhắc “lực Lorentz” – SGK dùng lực từ F = BIL sinθ và định luật Faraday nên hoạt động bám hai nội dung này."
     },
 
     /* ===== 16. Luyện tập: trắc nghiệm ===== */

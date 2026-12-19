@@ -1,4 +1,4 @@
-/* Phần tính toán cho các mô phỏng Vật lí 10 tự viết (Kết nối tri thức).
+/* Phần tính toán cho các mô phỏng Vật lí 10 tự viết.
    Mỗi nhóm hàm ghi rõ công thức dùng. Kiểm tra: node cong-cu/kiem-mo-phong.js */
 (function (goc, tao) { if (typeof module === "object" && module.exports) module.exports = tao(); else goc.CoHoc10 = tao(); })(this, function () {
   "use strict";

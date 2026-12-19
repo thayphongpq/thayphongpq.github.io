@@ -1,10 +1,10 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 24. Công suất
+/* Bài giảng song ngữ – Vật lí 10 – Bài 24. Công suất
    Nguồn:
-   - PowerPoint của thầy Lâm Thế Phong: "Bài 24. Công suất KNTT.pptx" (Google Drive, khoảng 98 MB) – công cụ đọc trả về
+   - PowerPoint của thầy Lâm Thế Phong: "Bài 24. Công suất.pptx" (Google Drive, khoảng 98 MB) – công cụ đọc trả về
      NỘI DUNG RỖNG (2 lần) → CHƯA ĐỐI CHIẾU ĐƯỢC POWERPOINT.
      Thay vào đó đã đọc kế hoạch bài dạy của thầy trên Drive: "Bài 24. Công suất.docx" (khởi động, phiếu học tập hai công
      nhân kéo xô vữa, câu hỏi trái tim 3 W, công thức 24.1–24.3, câu hỏi líp xe đạp, hộp số, thang máy, ô tô lên dốc,
-     hoạt động “Ai có công suất lớn nhất”, bài tập rơ moóc). Tiến trình và bài tập lấy theo tệp này + SGK Vật lí 10 KNTT.
+     hoạt động “Ai có công suất lớn nhất”, bài tập rơ moóc). Tiến trình và bài tập lấy theo tệp này + SGK Vật lí 10.
      Công thức và số liệu trong ảnh bị mất → dựng lại, mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 23;
      năng lực số 1.3.NC1a, 3.1.NC1b, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLa.
@@ -40,7 +40,7 @@ window.BAI_GIANG = {
         { vi: "Dụng cụ cho hoạt động “Ai có công suất lớn nhất?”: thước dây, đồng hồ bấm giây (điện thoại), cân điện tử; một xe đạp thể thao hoặc hình ảnh líp nhiều tầng.", en: "For “Who is the most powerful?”: a tape measure, a stopwatch (phone), bathroom scales; a sports bike or a picture of its gears." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, máy tính cầm tay (để chế độ độ D).", en: "Physics 10 textbook, notebook, calculator (in degree mode)." },
+        { vi: "SGK Vật lí 10, vở ghi, máy tính cầm tay (để chế độ độ D).", en: "Physics 10 textbook, notebook, calculator (in degree mode)." },
         { vi: "Đọc trước Bài 24; mỗi nhóm một điện thoại hoặc máy tính có bảng tính (Excel/Google Sheets) để xử lí số liệu, lập bảng điện năng và sơ đồ tư duy số.", en: "Read Lesson 24; one phone or computer with a spreadsheet (Excel/Google Sheets) per group for the data, the energy table and the digital mind map." }
       ]
     },
@@ -286,7 +286,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương IV. Năng lượng, công, công suất", en: "Chapter 4. Energy, work and power" },
       tieu: { vi: "Bài 24. Công suất", en: "Lesson 24. Power" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 23 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 23 (teaching plan)" } }
       ],
       giang: [

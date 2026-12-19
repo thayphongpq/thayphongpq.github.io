@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 11 (Tin học ứng dụng)
    Bài 22. Thực hành cập nhật bảng dữ liệu có tham chiếu · 2 tiết (90 phút) · Chủ đề 6
-   Nguồn: SGK Tin học 11 KNTT, Chủ đề 6 và dữ liệu theo bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai22.html). Chưa đối chiếu với tệp PowerPoint Bài 22 (không tìm thấy trên Drive).
+   Nguồn: SGK Tin học 11, Chủ đề 6 và dữ liệu theo bài giảng của thầy (qua trang tóm tắt tin-hoc/tin11-bai22.html). Chưa đối chiếu với tệp PowerPoint Bài 22 (không tìm thấy trên Drive).
    Không dùng video (theo yêu cầu của thầy cho Tin 11).
    Thầy kiểm tra giúp: cách HeidiSQL hiện danh sách thả xuống cho khoá ngoài theo phiên bản ở phòng máy; mã lỗi MySQL 1452, 1451, 1062 theo trang tóm tắt;
    slide 3 chưa ghi mã năng lực số và AI theo PPCT; slide 16 (AI) là mở rộng; dữ liệu huyện trước 01/7/2025 (đã ghi chú). Hai chương trình Python chạy SQLite trong trang; thông báo lỗi kiểu MySQL do chương trình tự in.
@@ -23,7 +23,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 2: dùng bảng từ vựng (slide 4), lời giảng song ngữ, đọc thông báo lỗi tiếng Anh của MySQL và một phần Worksheet 22. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và đọc từ khoá trong thông báo lỗi. Lớp khá: Mức 3 – HS giải thích thông báo lỗi bằng tiếng Anh. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.", en: "Level 2: the vocabulary list (slide 4), bilingual teacher talk, reading MySQL's English error messages and part of Worksheet 22. New classes: Level 1 – only the word list and the keywords in the error messages. Stronger classes: Level 3 – Ss explain error messages in English. Advanced classes: Level 4 – teach the whole lesson in English, following the English column." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 KNTT Bài 22 và thông báo lỗi MySQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 11 Bài 22 và thông báo lỗi MySQL; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "parent row", am: "/ˈpeərənt rəʊ/", nghia: "dòng ở bảng cha (bảng được tham chiếu)", cau: "Van Cao is a parent row for two songs." },
         { tu: "child row", am: "/tʃaɪld rəʊ/", nghia: "dòng ở bảng con (bảng có khoá ngoài)", cau: "Each song is a child row of a composer." },
@@ -70,7 +70,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "Using the sample banthuam data, how many recordings does song 4 (Xa khoi) have?", dap: "Two: rows 4 (Tan Nhan) and 9 (Quoc Huong)." },
           { loai: "giaiThich", de: "Explain in English why adding Xa khoi with idNhacsi = 4 again gives error 1062.", dap: "bannhac has a unique key on (tenBannhac, idNhacsi); the pair (Xa khoi, 4) is already in the table, so it is a duplicate entry." }
         ],
-        nguon: "SGK Tin học 11 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 22; dữ liệu ví dụ theo bài giảng trên lớp."
+        nguon: "SGK Tin học 11 (Tin học ứng dụng), Bài 22; dữ liệu ví dụ theo bài giảng trên lớp."
       },
       danhGia: {
         vatLi: [
@@ -146,7 +146,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu", en: "Topic 6. Practice: creating and using a database" },
       tieu: { vi: "Bài 22. Thực hành cập nhật bảng dữ liệu có tham chiếu", en: "Lesson 22. Practice: updating tables that reference other tables" },
       khoi: [
-        { p: { vi: "Tin học 11 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 11 · Tin học ứng dụng", en: "Informatics 11 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết", en: "Time: 2 periods" } }
       ],
       giang: [

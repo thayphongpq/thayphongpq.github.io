@@ -1,6 +1,6 @@
-/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng) · Kết nối tri thức với cuộc sống
+/* Bài giảng song ngữ Anh – Việt · Tin học 12 (Tin học ứng dụng)
    Bài 27. Biểu mẫu trên trang web · Chủ đề 7. Ứng dụng tin học · 2 tiết (bài thực hành Google Forms, Google Sites)
-   Nguồn: trang tóm tắt tin-hoc/tin12-bai27.html (theo SGK Tin học 12 KNTT và bài giảng của thầy; hình do trang vẽ để tóm tắt).
+   Nguồn: trang tóm tắt tin-hoc/tin12-bai27.html (theo SGK Tin học 12 và bài giảng của thầy; hình do trang vẽ để tóm tắt).
    Tiếp tục dự án “Việt Nam – Vẻ đẹp tiềm ẩn” của Bài 23–26.
    Thầy kiểm tra giúp: bản PPCT tôi có chỉ đọc được tới Bài 11, nên số tiết (2 tiết) là tôi suy ra và để trống mã năng lực số, AI;
    tên lệnh Google Forms theo trang tóm tắt, có thể khác tuỳ phiên bản; mã nhúng iframe là mở rộng, nối với Bài 11.
@@ -25,7 +25,7 @@ window.BAI_GIANG = {
     },
     clil: {
       mucDo: { vi: "Mức 3: HS đọc tên lệnh bằng tiếng Anh (Blank form, Add question, Required, Send, Responses, Link to Sheets), viết câu hỏi khảo sát bằng tiếng Anh và đọc kết quả thống kê; bảng từ (slide 4), Worksheet 27. Lớp mới làm quen: Mức 2 – giao diện tiếng Việt, đối chiếu tên tiếng Anh. Lớp chuyên sâu: Mức 4 – làm biểu mẫu hoàn toàn bằng tiếng Anh và báo cáo kết quả.", en: "Level 3: Ss read command names in English (Blank form, Add question, Required, Send, Responses, Link to Sheets), write survey questions in English and read the results; word list (slide 4), Worksheet 27. New classes: Level 2 – Vietnamese interface with English names alongside. Advanced classes: Level 4 – build the whole form in English and report the results." },
-      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 KNTT Bài 27; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      nguonTu: "Từ vựng do tổ chọn theo SGK Tin học 12 Bài 27; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       tuVung: [
         { tu: "form", am: "/fɔːm/", nghia: "biểu mẫu", cau: "Fill in the form and click Submit." },
         { tu: "survey", am: "/ˈsɜːveɪ/", nghia: "khảo sát", cau: "We made a survey about our website." },
@@ -72,7 +72,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "20 people answered. 9 chose the Central Highlands. What percentage is that?", dap: "9 / 20 × 100 = 45%." },
           { loai: "giaiThich", de: "Explain in English why you should not make every question required.", dap: "People may stop and not submit if they must answer personal or unneeded questions; only the questions you really need should be required." }
         ],
-        nguon: "SGK Tin học 12 (Tin học ứng dụng), Kết nối tri thức với cuộc sống, Bài 27; trang tóm tắt Góc Lý Tin."
+        nguon: "SGK Tin học 12 (Tin học ứng dụng), Bài 27; trang tóm tắt Góc Lý Tin."
       },
       danhGia: {
         vatLi: [
@@ -148,7 +148,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chủ đề 7. Ứng dụng tin học", en: "Topic 7. Applied informatics" },
       tieu: { vi: "Bài 27. Biểu mẫu trên trang web", en: "Lesson 27. Forms on a website" },
       khoi: [
-        { p: { vi: "Tin học 12 · Tin học ứng dụng · Kết nối tri thức", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
+        { p: { vi: "Tin học 12 · Tin học ứng dụng", en: "Informatics 12 · Applied Informatics · Connecting knowledge with life" } },
         { p: { vi: "Dự án: “Việt Nam – Vẻ đẹp tiềm ẩn” · Google Forms, Google Sites · 2 tiết", en: "Project: “Viet Nam – Hidden beauty” · Google Forms, Google Sites · 2 periods" } }
       ],
       giang: [

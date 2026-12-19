@@ -1,7 +1,7 @@
-/* Bài giảng song ngữ – Vật lí 10 (Kết nối tri thức) – Bài 4. Độ dịch chuyển và quãng đường đi được
+/* Bài giảng song ngữ – Vật lí 10 – Bài 4. Độ dịch chuyển và quãng đường đi được
    Nguồn:
    - PowerPoint của thầy Lâm Thế Phong: "Bai 4 Do dich chuyen và quang duong di duoc - chinh sua.pptx" (Google Drive) –
-     đã đọc phần chữ. Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10 KNTT;
+     đã đọc phần chữ. Công thức (Equation) và hình trong PowerPoint bị mất khi đọc → dựng lại theo SGK Vật lí 10;
      các phiếu học tập 1–6, bài tập 1 và nhiệm vụ về nhà lấy đúng theo PowerPoint, mọi đáp số đã tính lại.
    - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 3;
      năng lực số 1.1.NC1b, 5.2.NC1b, 5.3.NC1a; mục tiêu tích hợp AI (bản đồ số, định vị GPS); khung 3439 NLc, NLb.
@@ -49,7 +49,7 @@ window.BAI_GIANG = {
         { vi: "Thước kẻ dài, phấn màu để vẽ vectơ nối đuôi; giấy kẻ ô cho phương án không có mạng.", en: "A long ruler and coloured chalk to draw vectors tip to tail; squared paper for the offline option." }
       ],
       hs: [
-        { vi: "SGK Vật lí 10 (Kết nối tri thức), vở ghi, thước kẻ, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, calculator." },
+        { vi: "SGK Vật lí 10, vở ghi, thước kẻ, máy tính cầm tay.", en: "Physics 10 textbook, notebook, ruler, calculator." },
         { vi: "Mỗi nhóm một điện thoại có Google Maps (nếu nhà trường cho phép); thẻ Đúng/Sai cho trò chơi.", en: "One phone with Google Maps per group (if the school allows it); TRUE/FALSE cards for the game." }
       ]
     },
@@ -118,7 +118,7 @@ window.BAI_GIANG = {
           { loai: "tinh", de: "A car drives 6 km due west, then 4 km due south, and finally 3 km due east. (a) Calculate the total distance travelled by the car. (b) Calculate the magnitude of the car's displacement from its starting point. (c) Draw a scale diagram (1 cm for 1 km) to show the car's path and its displacement vector.", dap: "(a) s = 6 + 4 + 3 = 13 km. (b) West–east: 6 − 3 = 3 km west; south: 4 km. d = √(3² + 4²) = 5 km, south-west of the start (about 37° west of south). (c) Three arrows tip to tail: 6 cm left, 4 cm down, 3 cm right; the displacement arrow goes from the start to the end and is 5 cm long." },
           { loai: "giaiThich", de: "A hiking group's trail app records a distance travelled of 18 km along a winding mountain trail, but the straight-line distance between the starting point and the end point is only 9 km. Explain why the distance travelled is greater than the magnitude of the displacement. Describe the features of the trail that make the difference so large.", dap: "The app adds up the length of the whole path, while the displacement only joins the initial and final positions with a straight line, so s ≥ |d|. The trail winds around the mountain with many bends, zigzags (switchbacks) and changes of direction, so the path is much longer than the straight line: here s = 2|d|." }
         ],
-        nguon: "Phiếu chuyển thể từ Worksheet Lesson 1, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã kiểm tra lại mọi đáp số (không phải sửa số liệu), thêm câu nối cột và câu điền khuyết có d = x₂ − x₁ theo SGK KNTT, câu (c) vẽ hình ghi rõ tỉ lệ."
+        nguon: "Phiếu chuyển thể từ Worksheet Lesson 1, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 1 – Lớp 10); đã kiểm tra lại mọi đáp số (không phải sửa số liệu), thêm câu nối cột và câu điền khuyết có d = x₂ − x₁ theo SGK, câu (c) vẽ hình ghi rõ tỉ lệ."
       },
       docCongThuc: [
         ["d = x₂ − x₁", "d equals x two minus x one", "Displacement equals the final position minus the initial position on the x-axis."],
@@ -318,7 +318,7 @@ window.BAI_GIANG = {
       hd: { vi: "Chương II. Động học", en: "Chapter 2. Kinematics" },
       tieu: { vi: "Bài 4. Độ dịch chuyển và quãng đường đi được", en: "Lesson 4. Displacement and distance travelled" },
       khoi: [
-        { p: { vi: "Vật lí 10 · Kết nối tri thức", en: "Physics 10 · Connecting knowledge with life" } },
+        { p: { vi: "Vật lí 10", en: "Physics 10 · Connecting knowledge with life" } },
         { p: { vi: "Thời lượng: 2 tiết · Tuần 3 (theo kế hoạch giáo dục)", en: "Time: 2 periods · Week 3 (teaching plan)" } }
       ],
       giang: [
@@ -587,7 +587,7 @@ window.BAI_GIANG = {
       hoiGV: [["What do we need to know besides the distance?", "Ngoài quãng đường, ta cần biết thêm gì?", "The starting position and the direction of motion (vị trí ban đầu và chiều chuyển động)."]],
       lenh: [["Work individually. Then check with your partner.", "Làm cá nhân, rồi kiểm tra chéo với bạn bên cạnh."]],
       tu: [["axis", "/ˈæksɪs/", "trục"], ["positive direction", "/ˈpɒzətɪv dəˈrekʃn/", "chiều dương"]],
-      meo: "Theo PowerPoint của thầy, “Phiếu học tập số 2” (lời giải: thời gian 11 − 8 = 3 h; 1 giờ đi 40 km; 3 · 40 = 120 km). PowerPoint có chữ “4 giờ vật di chuyển được” là lỗi gõ (đúng là 3 giờ). Hình 4.3 bị mất khi đọc PowerPoint: khi dạy, chiếu Hình 4.3 SGK để học sinh đọc toạ độ cụ thể (lời giải tham khảo trên vietjack.com, Vật lí 10 KNTT trang 22: “vật A nằm trên trục Ox cách gốc toạ độ O 120 km”, tức coi lúc 8 h vật ở O – đối chiếu với hình SGK)."
+      meo: "Theo PowerPoint của thầy, “Phiếu học tập số 2” (lời giải: thời gian 11 − 8 = 3 h; 1 giờ đi 40 km; 3 · 40 = 120 km). PowerPoint có chữ “4 giờ vật di chuyển được” là lỗi gõ (đúng là 3 giờ). Hình 4.3 bị mất khi đọc PowerPoint: khi dạy, chiếu Hình 4.3 SGK để học sinh đọc toạ độ cụ thể (lời giải tham khảo trên vietjack.com, Vật lí 10 trang 22: “vật A nằm trên trục Ox cách gốc toạ độ O 120 km”, tức coi lúc 8 h vật ở O – đối chiếu với hình SGK)."
     },
 
     /* ===== 9. II. Độ dịch chuyển ===== */

@@ -4,7 +4,7 @@
    dich: chữ tiếng Việt trên slide PowerPoint -> bản tiếng Anh hiện bên dưới (chế độ VI+EN) hoặc thay thế (EN).
    giang: [câu tiếng Anh, nghĩa tiếng Việt]; hoiGV: [câu hỏi tiếng Anh, nghĩa, gợi ý trả lời];
    lenh: câu lệnh lớp học; tu: [thuật ngữ, IPA, nghĩa]; meo: gợi ý dạy học.
-   Bài hướng nghiệp (Chủ đề 6, bài cuối sách), nội dung theo SGK Kết nối tri thức tr. 160–164.
+   Bài hướng nghiệp (Chủ đề 6, bài cuối sách), nội dung theo SGK tr. 160–164.
    Lưu ý: KHÔNG đưa vòng lặp vô hạn vào ô Python (trình duyệt sẽ bị treo). */
 window.BAI_GIANG = {
   ma: "tin10-bai34",
@@ -1040,7 +1040,7 @@ window.BAI_GIANG = {
       ],
       "hs": [
         {
-          "vi": "SGK Tin học 10 (Kết nối tri thức), vở ghi.",
+          "vi": "SGK Tin học 10, vở ghi.",
           "en": "Informatics 10 textbook, notebook."
         }
       ]
@@ -1050,7 +1050,7 @@ window.BAI_GIANG = {
         "vi": "Mức 2: dùng bảng từ vựng (slide 3), lời giảng song ngữ, mô tả các giai đoạn phát triển phần mềm và nói về nghề bằng tiếng Anh, Worksheet 34. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ và mẫu câu “First, … Then, …”.",
         "en": "Level 2: the word list (slide 3), bilingual teacher talk, describing the stages of software development and talking about jobs in English, Worksheet 34. Beginner classes: Level 1 – only the word list and the frame “First, … Then, …”."
       },
-      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 Kết nối tri thức (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
+      "nguonTu": "Từ vựng chọn theo SGK Tin học 10 (bài này) và lời giảng trên slide; phát âm theo Từ điển Oxford, câu ví dụ tự soạn.",
       "tuVung": [
         {
           "tu": "software development",
@@ -1259,7 +1259,7 @@ window.BAI_GIANG = {
             "dap": "Example: First, survey. Then, design. Finally, testing."
           }
         ],
-        "nguon": "SGK Tin học 10, Kết nối tri thức với cuộc sống, Bài 34 (Nghề phát triển phần mềm)."
+        "nguon": "SGK Tin học 10, Bài 34 (Nghề phát triển phần mềm)."
       },
       "danhGia": {
         "vatLi": [
