@@ -771,7 +771,7 @@ DS.append(dict(
                  ("Phát biểu quy tắc bàn tay trái và áp dụng cho hình mô phỏng.", "State the left-hand rule and apply it to the picture in the simulation.")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Khung dây nặng 0,200 N; chỉ cạnh dưới dài L nằm trong từ trường đều nên chỉ cạnh này chịu lực từ thẳng đứng F = BIL sinθ (lực lên hai cạnh bên triệt tiêu nhau). Dòng điện sang phải, B hướng vào trong thì lực hướng lên và lực kế chỉ P − F. Độ dãn lò xo được phóng to để dễ nhìn.",
           "Simulation written for Góc Lý - Tin. The frame weighs 0.200 N; only the bottom side of length L is in the uniform field, so only it feels the vertical force F = BIL sinθ (the forces on the two sides cancel). With the current to the right and B into the page, the force is upward and the balance reads P − F. The spring stretch is exaggerated to be easy to see."),
-    js=["ba-chieu.js?v=1", "vl12-luc-tu.js?v=4"],
+    js=["ba-chieu.js?v=1", "vl12-luc-tu.js?v=5"],
 ))
 
 DS.append(dict(

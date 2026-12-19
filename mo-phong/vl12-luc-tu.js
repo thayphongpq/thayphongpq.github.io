@@ -19,7 +19,7 @@
   }
   /* Hình 3D: trục x sang phải (dọc dây dưới), y hướng lên, z hướng ra xa người xem.
      B nằm ngang, hợp với dây góc θ: B = B(cosθ, 0, sinθ); hai cực nam châm đặt dọc theo B. */
-  const cam = BC.mayQuay(cv, { cx: 300, cy: 150, k: 40, yaw: 0.55, pitch: 0.32, f: 16 });
+  const cam = BC.mayQuay(cv, { cx: 290, cy: 168, k: 36, yaw: 0.42, pitch: 0.28, f: 18 });
   cam.tuXoay = false;
   function hop3(c, x0, y0, z0, a, b, d, mau, toi) { // hộp tâm (x0,y0,z0) cạnh a (x) × b (y) × d (z), tô các mặt nhìn thấy
     const P = function (i, j, k) { return cam.chieu(x0 + i * a / 2, y0 + j * b / 2, z0 + k * d / 2); };
@@ -65,7 +65,7 @@
     const Q = cam.chieu(1.1 * Math.cos(g / 2), yd, 1.1 * Math.sin(g / 2)); c.fillStyle = "#0b7a75"; c.font = "italic 700 14px Cambria, serif"; c.textAlign = "left"; c.fillText("θ", Q.X + 2, Q.Y + 4);
     if (s.I > 0) { const A = cam.chieu(s.len ? -0.8 : 0.8, yd - 0.28, 0), B = cam.chieu(s.len ? 0.8 : -0.8, yd - 0.28, 0); muiTen(c, A.X, A.Y, B.X, B.Y, "#c8441b", 3); const p = cam.chieu(0, yd - 0.65, 0); c.fillStyle = "#c8441b"; c.textAlign = "center"; c.fillText("I", p.X, p.Y); }
     if (s.F > 1e-4) { const d = Math.min(1.6, 0.3 + s.F * 12), A = cam.chieu(dx + 0.45, yd, 0), B = cam.chieu(dx + 0.45, s.len ? yd + d : yd - d, 0); muiTen(c, A.X, A.Y, B.X, B.Y, "#0b7a75", 4); c.fillStyle = "#0b7a75"; c.textAlign = "left"; c.fillText("F", B.X + 8, (A.Y + B.Y) / 2); }
-    veCuc(sau[1]);
+    c.globalAlpha = 0.45; veCuc(sau[1]); c.globalAlpha = 1; // cực phía trước vẽ mờ để thấy dây và lực
     c.fillStyle = "#17283b"; c.textAlign = "left"; c.font = "700 14px 'Be Vietnam Pro', Arial";
     c.fillText(MP.t("Lực kế", "Spring balance") + ": " + f(s.doc, 3) + " N", 380, 40, 250);
     c.fillStyle = "#5d6773"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Kéo trên hình để xoay", "Drag to rotate"), 14, 290);
