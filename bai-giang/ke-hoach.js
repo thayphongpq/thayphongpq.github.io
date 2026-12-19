@@ -4,7 +4,7 @@
   "use strict";
   var qs = new URLSearchParams(location.search), ma = (qs.get("b") || "").trim(), hs = qs.get("hs") === "1";
   var main = document.getElementById("kh");
-  if (!/^(vl|tin)1[0-2]-bai\d\d$/.test(ma)) { main.textContent = "Thiếu hoặc sai mã bài (ví dụ: ke-hoach.html?b=vl10-bai05)."; return; }
+  if (!/^(vl|tin)1[0-2]-bai\d\d(-moi)?$/.test(ma)) { main.textContent = "Thiếu hoặc sai mã bài (ví dụ: ke-hoach.html?b=vl10-bai05)."; return; }
   var tin = ma.slice(0, 3) === "tin", lop = tin ? ma.slice(3, 5) : ma.slice(2, 4);
   var MON = tin ? "Tin học" : "Vật lí", MONTHUONG = tin ? "tin học" : "vật lí";
   document.querySelector(".ve").href = "../#/" + (tin ? "tin-hoc/" : "vat-ly/") + lop;

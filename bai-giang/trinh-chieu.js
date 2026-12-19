@@ -211,6 +211,7 @@
   }
   /* Thí nghiệm mô phỏng / video thí nghiệm thật: chỉ nhúng từ các trang miễn phí trong danh sách (CSP frame-src khớp). */
   var NHUNG_OK = /^https:\/\/(phet\.colorado\.edu|www\.youtube-nocookie\.com|www\.geogebra\.org)\//;
+  var MP_TRANG = /^\.\.\/mo-phong\/[a-z0-9-]+\.html$/; // mô phỏng của chính Góc Lý Tin (cần frame-src 'self' trong CSP của trang bài giảng)
   function dungThiNghiem(t, cha) {
     var video = !!t.yt, o = tao("div", "thi-nghiem" + (video ? " tn-video" : " tn-mo-phong"));
     var dau = tao("div", "tn-dau");
@@ -226,7 +227,7 @@
       mo = "https://www.youtube.com/watch?v=" + id + (t.bd ? "&t=" + (t.bd | 0) + "s" : "");
     } else { mo = t.url; nhung = t.url; }
     var hang = tao("div", "tn-nut");
-    if (NHUNG_OK.test(nhung)) {
+    if (NHUNG_OK.test(nhung) || MP_TRANG.test(nhung)) {
       var b = nut("▶ Mở ngay trên slide", "Nhúng vào slide (cần mạng)");
       b.addEventListener("click", function () {
         var cu = o.querySelector("iframe");
@@ -238,7 +239,7 @@
       });
       hang.appendChild(b);
     }
-    if (/^https:\/\//.test(mo)) { var a = tao("a", "tn-tab", "↗ Mở tab mới"); a.href = mo; a.target = "_blank"; a.rel = "noopener"; hang.appendChild(a); }
+    if (/^https:\/\//.test(mo) || MP_TRANG.test(mo)) { var a = tao("a", "tn-tab", "↗ Mở tab mới"); a.href = mo; a.target = "_blank"; a.rel = "noopener"; hang.appendChild(a); }
     if (t.nguon) hang.appendChild(tao("span", "tn-nguon", t.nguon + (t.dai ? " · " + t.dai : "")));
     o.appendChild(hang);
     if (t.ghi) o.appendChild(cap(t.ghi, "div")).classList.add("tn-ghi");
