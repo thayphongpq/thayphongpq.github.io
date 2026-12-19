@@ -1,5 +1,5 @@
 /* ---------- THÍ NGHIỆM THỰC TẾ (video thí nghiệm thật trên YouTube, theo từng bài Vật lí 10–12) ----------
-   Lấy từ các bài giảng song ngữ (khối "thiNghiem"); mỗi video đã được kiểm tra tên và kênh qua YouTube oEmbed ngày 13/12/2026.
+   Lấy từ các bài giảng song ngữ (khối "thiNghiem"); mỗi video đã được kiểm tra tên và kênh qua YouTube oEmbed ngày 13/12/2026; 10 video tiếng Việt (vi: true) thêm 19/12/2026, kiểm tra tên và kênh trên trang kênh YouTube.
    Thêm video: chép một dòng, sửa lop, bai, tep (tên tệp bài giảng), ten, yt (11 kí tự sau watch?v=), nguon, dai. */
 const THI_NGHIEM_THUC_TE = [
  {
@@ -147,6 +147,18 @@ const THI_NGHIEM_THUC_TE = [
  },
  {
   "lop": "10",
+  "bai": 11,
+  "tep": "vl10-bai11",
+  "tenBai": "Bài 11. Thực hành: Đo gia tốc rơi tự do",
+  "ten": "Đo gia tốc rơi tự do bằng bộ thí nghiệm có cổng quang (tiếng Việt)",
+  "tenEn": "Measuring free-fall acceleration with a light-gate kit (Vietnamese)",
+  "yt": "yBqyKOhHGpw",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~5 phút",
+  "vi": true
+ },
+ {
+  "lop": "10",
   "bai": 12,
   "tep": "vl10-bai12",
   "tenBai": "Bài 12. Chuyển động ném",
@@ -202,6 +214,18 @@ const THI_NGHIEM_THUC_TE = [
  },
  {
   "lop": "10",
+  "bai": 15,
+  "tep": "vl10-bai15",
+  "tenBai": "Bài 15. Định luật 2 Newton",
+  "ten": "Bộ thí nghiệm kiểm chứng các định luật Newton (tiếng Việt)",
+  "tenEn": "A kit for testing Newton's laws (Vietnamese)",
+  "yt": "0LKNIujsecw",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~5 phút",
+  "vi": true
+ },
+ {
+  "lop": "10",
   "bai": 16,
   "tep": "vl10-bai16",
   "tenBai": "Bài 16. Định luật 3 Newton",
@@ -232,6 +256,18 @@ const THI_NGHIEM_THUC_TE = [
   "yt": "zWaPU0V4OfY",
   "nguon": "YouTube – kênh Flipping Physics, miễn phí",
   "dai": ""
+ },
+ {
+  "lop": "10",
+  "bai": 18,
+  "tep": "vl10-bai18",
+  "tenBai": "Bài 18. Lực ma sát",
+  "ten": "Đo lực ma sát bằng bộ thí nghiệm ma sát (tiếng Việt)",
+  "tenEn": "Measuring friction with a friction kit (Vietnamese)",
+  "yt": "5HJ9X3JAgKk",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~9 phút",
+  "vi": true
  },
  {
   "lop": "10",
@@ -268,6 +304,18 @@ const THI_NGHIEM_THUC_TE = [
  },
  {
   "lop": "10",
+  "bai": 21,
+  "tep": "vl10-bai21",
+  "tenBai": "Bài 21. Moment lực. Cân bằng của vật rắn",
+  "ten": "Thí nghiệm moment lực, điều kiện cân bằng (tiếng Việt)",
+  "tenEn": "Moments of force and equilibrium experiment (Vietnamese)",
+  "yt": "f4wMIKPfjrA",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~8 phút",
+  "vi": true
+ },
+ {
+  "lop": "10",
   "bai": 22,
   "tep": "vl10-bai22",
   "tenBai": "Bài 22. Thực hành: Tổng hợp lực",
@@ -276,6 +324,18 @@ const THI_NGHIEM_THUC_TE = [
   "yt": "H9katVGy29o",
   "nguon": "YouTube – kênh Học liệu số online, miễn phí",
   "dai": ""
+ },
+ {
+  "lop": "10",
+  "bai": 22,
+  "tep": "vl10-bai22",
+  "tenBai": "Bài 22. Thực hành: Tổng hợp lực",
+  "ten": "Thực hành tổng hợp, phân tích lực đồng quy (tiếng Việt)",
+  "tenEn": "Adding and resolving concurrent forces (Vietnamese)",
+  "yt": "b1OcWF2Q83g",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~8 phút",
+  "vi": true
  },
  {
   "lop": "10",
@@ -400,6 +460,18 @@ const THI_NGHIEM_THUC_TE = [
  },
  {
   "lop": "10",
+  "bai": 33,
+  "tep": "vl10-bai33",
+  "tenBai": "Bài 33. Biến dạng của vật rắn",
+  "ten": "Thí nghiệm lực đàn hồi của lò xo (tiếng Việt)",
+  "tenEn": "Spring force experiment (Vietnamese)",
+  "yt": "4G3KSFztImM",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~3 phút",
+  "vi": true
+ },
+ {
+  "lop": "10",
   "bai": 34,
   "tep": "vl10-bai34",
   "tenBai": "Bài 34. Khối lượng riêng. Áp suất chất lỏng",
@@ -408,6 +480,18 @@ const THI_NGHIEM_THUC_TE = [
   "yt": "uXZi5Fw3Ytk",
   "nguon": "YouTube – kênh Physics Rox by Ms Hoo, miễn phí",
   "dai": ""
+ },
+ {
+  "lop": "10",
+  "bai": 34,
+  "tep": "vl10-bai34",
+  "tenBai": "Bài 34. Khối lượng riêng. Áp suất chất lỏng",
+  "ten": "Thí nghiệm đo lực đẩy Archimedes (tiếng Việt)",
+  "tenEn": "Measuring the buoyant force (Vietnamese)",
+  "yt": "8MBV7PUvoUg",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~3 phút",
+  "vi": true
  },
  {
   "lop": "11",
@@ -510,6 +594,18 @@ const THI_NGHIEM_THUC_TE = [
  },
  {
   "lop": "11",
+  "bai": 13,
+  "tep": "vl11-bai13",
+  "tenBai": "Bài 13. Sóng dừng",
+  "ten": "Bộ thí nghiệm sóng dừng trên dây (tiếng Việt)",
+  "tenEn": "Standing waves on a string kit (Vietnamese)",
+  "yt": "Bxb5h24p330",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~3 phút",
+  "vi": true
+ },
+ {
+  "lop": "11",
   "bai": 15,
   "tep": "vl11-bai15",
   "tenBai": "Bài 15. Thực hành: Đo tốc độ truyền âm",
@@ -551,6 +647,18 @@ const THI_NGHIEM_THUC_TE = [
   "yt": "fTy63edg5d8",
   "nguon": "YouTube – Burrows Physics, miễn phí",
   "dai": ""
+ },
+ {
+  "lop": "11",
+  "bai": 23,
+  "tep": "vl11-bai23",
+  "tenBai": "Bài 23. Điện trở. Định luật Ohm",
+  "ten": "Điện trở, kiểm chứng định luật Ohm (tiếng Việt)",
+  "tenEn": "Resistance and testing Ohm's law (Vietnamese)",
+  "yt": "Na84bIP8BE0",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~15 phút",
+  "vi": true
  },
  {
   "lop": "11",
@@ -683,6 +791,18 @@ const THI_NGHIEM_THUC_TE = [
   "yt": "Nn08kwmPbcQ",
   "nguon": "YouTube – kênh UnitedScientific (nhà sản xuất thiết bị thí nghiệm), miễn phí",
   "dai": ""
+ },
+ {
+  "lop": "12",
+  "bai": 9,
+  "tep": "vl12-bai09",
+  "tenBai": "Bài 9. Định luật Boyle",
+  "ten": "Thí nghiệm kiểm tra định luật Boyle (tiếng Việt)",
+  "tenEn": "Testing Boyle's law (Vietnamese)",
+  "yt": "i4CcQQil00k",
+  "nguon": "YouTube – kênh Trung Tâm Thí Nghiệm Vật Lý EDISON (đơn vị sản xuất thiết bị thí nghiệm), tiếng Việt",
+  "dai": "~5 phút",
+  "vi": true
  },
  {
   "lop": "12",

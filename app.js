@@ -218,7 +218,7 @@
   function theTNThat(t) {
     return '<a class="the-tn ' + mauMon("Vật lý", t.lop) + '" href="#/thi-nghiem-thuc-te/' + esc(t.yt) + '"><span class="the-tn__anh">' +
       '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(t.yt) + '/hqdefault.jpg"></span>' +
-      '<span class="the-tn__chu"><span class="nhan-moi">Video thí nghiệm thật' + (t.dai ? " · " + esc(t.dai) : "") + '</span><b>' + esc(t.ten) + '</b><span class="phu">Vật lý ' + esc(t.lop) + " · " + esc(t.tenBai) + "</span></span></a>";
+      '<span class="the-tn__chu"><span class="nhan-moi">Video thí nghiệm thật' + (t.vi ? " · tiếng Việt" : "") + (t.dai ? " · " + esc(t.dai) : "") + '</span><b>' + esc(t.ten) + '</b><span class="phu">Vật lý ' + esc(t.lop) + " · " + esc(t.tenBai) + "</span></span></a>";
   }
   function trangTNThat(phu) {
     if (phu) {
@@ -236,7 +236,7 @@
     }
     document.title = "Thí nghiệm thực tế - " + THONG_TIN.tenTrang;
     const nhom = ["10", "11", "12"].filter(function (l) { return dsTNThat.some(function (t) { return t.lop === l; }); });
-    return dauMuc("Thí nghiệm thực tế Vật lý", "Video thí nghiệm thật theo từng bài Vật lí 10, 11, 12, chọn từ các kênh uy tín và đã kiểm tra. Xem video thật trước, rồi tự làm lại bằng mô phỏng của trang để đo đạc.") +
+    return dauMuc("Thí nghiệm thực tế Vật lý", "Video thí nghiệm thật theo từng bài Vật lí 10, 11, 12, chọn từ các kênh uy tín và đã kiểm tra, có video tiếng Việt. Xem video thật trước, rồi tự làm lại bằng mô phỏng của trang để đo đạc.") +
       '<div class="loc"><div class="loc__hang"><span class="loc__ten">Khối</span>' + [["", "Tất cả"]].concat(nhom.map(function (l) { return [l, "Lớp " + l]; })).map(function (n) {
         return '<button type="button" class="chip" data-loc="lop" data-giatri="' + n[0] + '" aria-pressed="' + (boLoc.lop === n[0]) + '">' + esc(n[1]) + "</button>";
       }).join("") + "</div></div>" +
