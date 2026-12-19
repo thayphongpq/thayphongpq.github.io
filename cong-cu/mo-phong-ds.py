@@ -777,7 +777,7 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-may-phat-dien", lop="12",
     ten=("Từ thông – Máy phát điện xoay chiều", "Magnetic flux – AC generator"),
-    mo_ta="Mô phỏng khung dây quay đều trong từ trường đều giữa hai cực nam châm: từ thông qua khung biến thiên, sinh suất điện động cảm ứng làm đèn sáng nhấp nháy; thay đổi số vòng dây, cảm ứng từ, diện tích khung, tốc độ quay; vẽ đồ thị e(t) và Φ(t), tính E₀ = NBSω và giá trị hiệu dụng (Vật lí 12, Bài 16, 17). Song ngữ Việt – Anh.",
+    mo_ta="Mô phỏng 3D khung dây quay đều trong từ trường đều giữa hai cực nam châm: từ thông qua khung biến thiên, sinh suất điện động cảm ứng làm đèn sáng nhấp nháy; thay đổi số vòng dây, cảm ứng từ, diện tích khung, tốc độ quay; vẽ đồ thị e(t) và Φ(t), tính E₀ = NBSω và giá trị hiệu dụng (Vật lí 12, Bài 16, 17). Song ngữ Việt – Anh.",
     bai=("Vật lí 12 – Bài 16: Từ thông. Hiện tượng cảm ứng điện từ; Bài 17: Máy phát điện xoay chiều", "Physics 12 – Lessons 16 and 17: Magnetic flux and electromagnetic induction; the AC generator"),
     hinh=[dict(id="cv", w=640, h=300, aria="Khung dây quay giữa hai cực nam châm, vành khuyên nối với bóng đèn, hình nhỏ nhìn từ trên với pháp tuyến n và cảm ứng từ B"),
           dict(id="dt", w=640, h=260, aria="Đồ thị suất điện động e và từ thông Φ theo thời gian trong hai chu kì", tieu=("Suất điện động và từ thông theo thời gian", "E.m.f. and flux against time"), kq="kq-dt")],
@@ -788,7 +788,7 @@ DS.append(dict(
         truot("q", "Tốc độ quay", "Rotation rate", "n", 0.5, 5, 0.5, 1, "1,0 vòng/s"),
         chon("dung", "Dừng hình", "Freeze"),
         soLieu(),
-        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
     ]),
     bang=[hai("Lần", "Trial"), "N", "B (T)", "S (cm²)", hai("n (vòng/s)", "n (rev/s)"), "E₀ (V)", "E (V)"],
     phieu=dict(
@@ -802,7 +802,7 @@ DS.append(dict(
                  ("Muốn tăng điện áp do máy phát tạo ra, có thể làm những cách nào?", "In what ways could the generator's output voltage be increased?")]),
     chan=("Mô phỏng do Góc Lý - Tin tự viết. Khung N vòng, diện tích S quay đều với tốc độ góc ω = 2πn quanh trục vuông góc với B; góc giữa pháp tuyến và B là α = ωt nên Φ = NBS cos ωt và e = −dΦ/dt = NBSω sin ωt. Hình quay chậm 5 lần so với thực để dễ nhìn; số đo và đồ thị tính theo tốc độ thực.",
           "Simulation written for Góc Lý - Tin. A coil of N turns and area S spins at ω = 2πn about an axis perpendicular to B; the angle between its normal and B is α = ωt, so Φ = NBS cos ωt and e = −dΦ/dt = NBSω sin ωt. The picture turns 5 times slower than real so it is easy to follow; readings and graphs use the real rate."),
-    js=["vl12-may-phat-dien.js?v=1"],
+    js=["ba-chieu.js?v=1", "vl12-may-phat-dien.js?v=2"],
 ))
 
 DS.append(dict(

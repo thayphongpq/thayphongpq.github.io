@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Từ thông – Máy phát điện xoay chiều | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
-<meta name="description" content="Mô phỏng khung dây quay đều trong từ trường đều giữa hai cực nam châm: từ thông qua khung biến thiên, sinh suất điện động cảm ứng làm đèn sáng nhấp nháy; thay đổi số vòng dây, cảm ứng từ, diện tích khung, tốc độ quay; vẽ đồ thị e(t) và Φ(t), tính E₀ = NBSω và giá trị hiệu dụng (Vật lí 12, Bài 16, 17). Song ngữ Việt – Anh.">
+<meta name="description" content="Mô phỏng 3D khung dây quay đều trong từ trường đều giữa hai cực nam châm: từ thông qua khung biến thiên, sinh suất điện động cảm ứng làm đèn sáng nhấp nháy; thay đổi số vòng dây, cảm ứng từ, diện tích khung, tốc độ quay; vẽ đồ thị e(t) và Φ(t), tính E₀ = NBSω và giá trị hiệu dụng (Vật lí 12, Bài 16, 17). Song ngữ Việt – Anh.">
 <link rel="stylesheet" href="chung.css?v=6">
 </head>
 <body class="ng-song">
@@ -52,6 +52,7 @@
         <div class="hang-nut">
           <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
           <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
         </div>
       </div>
       <div class="hop">
@@ -86,6 +87,7 @@
 </main>
 <footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Khung N vòng, diện tích S quay đều với tốc độ góc ω = 2πn quanh trục vuông góc với B; góc giữa pháp tuyến và B là α = ωt nên Φ = NBS cos ωt và e = −dΦ/dt = NBSω sin ωt. Hình quay chậm 5 lần so với thực để dễ nhìn; số đo và đồ thị tính theo tốc độ thực.</span><span class="en dong">Simulation written for Góc Lý - Tin. A coil of N turns and area S spins at ω = 2πn about an axis perpendicular to B; the angle between its normal and B is α = ωt, so Φ = NBS cos ωt and e = −dΦ/dt = NBSω sin ωt. The picture turns 5 times slower than real so it is easy to follow; readings and graphs use the real rate.</span></footer>
 <script src="chung.js?v=4"></script>
-<script src="vl12-may-phat-dien.js?v=1"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-may-phat-dien.js?v=2"></script>
 </body>
 </html>
