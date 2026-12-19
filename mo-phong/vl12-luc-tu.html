@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Lực từ tác dụng lên dây dẫn mang dòng điện | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
-<meta name="description" content="Mô phỏng khung dây treo vào lực kế, cạnh dưới nằm trong từ trường đều: thay đổi cường độ dòng điện, cảm ứng từ, chiều dài đoạn dây và góc θ; đọc lực kế, kiểm chứng F = BIL sinθ và quy tắc bàn tay trái (Vật lí 12, Bài 14, 15). Song ngữ Việt – Anh.">
+<meta name="description" content="Mô phỏng 3D khung dây treo vào lực kế, cạnh dưới nằm trong từ trường đều: thay đổi cường độ dòng điện, cảm ứng từ, chiều dài đoạn dây và góc θ; đọc lực kế, kiểm chứng F = BIL sinθ và quy tắc bàn tay trái (Vật lí 12, Bài 14, 15). Song ngữ Việt – Anh.">
 <link rel="stylesheet" href="chung.css?v=6">
 </head>
 <body class="ng-song">
@@ -52,6 +52,7 @@
         <div class="hang-nut">
           <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
           <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
         </div>
       </div>
       <div class="hop">
@@ -86,6 +87,7 @@
 </main>
 <footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Khung dây nặng 0,200 N; chỉ cạnh dưới dài L nằm trong từ trường đều nên chỉ cạnh này chịu lực từ thẳng đứng F = BIL sinθ (lực lên hai cạnh bên triệt tiêu nhau). Dòng điện sang phải, B hướng vào trong thì lực hướng lên và lực kế chỉ P − F. Độ dãn lò xo được phóng to để dễ nhìn.</span><span class="en dong">Simulation written for Góc Lý - Tin. The frame weighs 0.200 N; only the bottom side of length L is in the uniform field, so only it feels the vertical force F = BIL sinθ (the forces on the two sides cancel). With the current to the right and B into the page, the force is upward and the balance reads P − F. The spring stretch is exaggerated to be easy to see.</span></footer>
 <script src="chung.js?v=4"></script>
-<script src="vl12-luc-tu.js?v=3"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-luc-tu.js?v=4"></script>
 </body>
 </html>
