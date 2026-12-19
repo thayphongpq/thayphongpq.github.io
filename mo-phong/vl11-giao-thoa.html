@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Giao thoa sóng trên mặt nước | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
-<meta name="description" content="Mô phỏng giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12). Song ngữ Việt – Anh.">
+<meta name="description" content="Mô phỏng 3D giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12). Song ngữ Việt – Anh.">
 <link rel="stylesheet" href="chung.css?v=6">
 </head>
 <body class="ng-song">
@@ -36,12 +36,13 @@
         </div>
         <label class="dk-chon"><input type="checkbox" id="van"> <span><span class="vi">Hiện vân cực đại (liền) và cực tiểu (nét đứt)</span><span class="en">Show maxima (solid) and minima (dashed)</span></span></label>
         <label class="dk-chon"><input type="checkbox" id="dung"> <span><span class="vi">Dừng hình</span><span class="en">Freeze</span></span></label>
-        <p class="ghi-chu"><span class="vi">Chạm hoặc kéo trên mặt nước để đặt điểm M.</span><span class="en dong">Tap or drag on the water to place point M.</span></p>
+        <p class="ghi-chu"><span class="vi">Chạm vào mặt nước để đặt điểm M; kéo để xoay hình 3D.</span><span class="en dong">Tap the water to place point M; drag to rotate the 3D view.</span></p>
         <p class="ket-qua" id="ket-luan"></p>
         <div class="so-lieu" id="so-lieu"></div>
         <div class="hang-nut">
           <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi điểm M</span><span class="en">Record point M</span></button>
           <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
         </div>
       </div>
       <div class="hop">
@@ -74,8 +75,9 @@
     </section>
   </div>
 </main>
-<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Hai nguồn cùng pha, cùng biên độ; tốc độ truyền sóng trên mặt nước v = 30 cm/s, λ = v/f. Biên độ sóng giảm dần theo khoảng cách. Vân cực đại, cực tiểu vẽ theo đúng phương trình hypebol |d₂ − d₁| = hằng số. Hình chiếu chậm.</span><span class="en dong">Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down.</span></footer>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Hai nguồn cùng pha, cùng biên độ; tốc độ truyền sóng trên mặt nước v = 30 cm/s, λ = v/f. Biên độ sóng giảm dần theo khoảng cách. Vân cực đại, cực tiểu vẽ theo đúng phương trình hypebol |d₂ − d₁| = hằng số. Hình chiếu chậm. Ở hình 3D, độ cao mặt nước vẽ phóng đại theo li độ tổng hợp u = u₁ + u₂.</span><span class="en dong">Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down. In the 3D view the water height is drawn, exaggerated, from the total displacement u = u₁ + u₂.</span></footer>
 <script src="chung.js?v=4"></script>
-<script src="vl11-giao-thoa.js?v=2"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl11-giao-thoa.js?v=3"></script>
 </body>
 </html>

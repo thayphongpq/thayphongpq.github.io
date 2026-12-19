@@ -1,4 +1,5 @@
-/* Giao thoa sóng trên mặt nước (Vật lí 11, Bài 12). Hai nguồn kết hợp cùng pha S1, S2. */
+/* Giao thoa sóng trên mặt nước (Vật lí 11, Bài 12). Hai nguồn kết hợp cùng pha S1, S2.
+   Hình 3D: mặt nước gợn sóng theo đúng li độ tổng hợp; nút Xem 2D cho hình nhìn từ trên xuống (nhẹ hơn). */
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
@@ -52,6 +53,75 @@
     c.fillStyle = "rgba(255,255,255,.9)"; c.fillRect(20, H - 24, PX, 3); c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillText("1 cm", 20, H - 30);
     c.textAlign = "left";
   }
+  /* Hình 3D: mặt nước là lưới ô, độ cao từng đỉnh là li độ u tổng hợp của hai sóng; vẽ từ xa đến gần. */
+  const cam = BC.mayQuay(cv, { cx: 320, cy: 175, k: 34, yaw: 0.25, pitch: -0.85, f: 30 });
+  cam.tuXoay = false;
+  const GX = 56, GZ = 32, XM = 8, ZM = 4.5, CAO = 0.28; // nửa bề rộng mặt nước (cm), độ cao vẽ của biên độ
+  function liDo(x, z) { // x, z theo cm
+    const h = a() / 2, k = 2 * Math.PI / lam(), w = 2 * Math.PI * 1.2 * t;
+    const r1 = Math.hypot(x + h, z), r2 = Math.hypot(x - h, z);
+    return Math.cos(w - k * r1) / Math.sqrt(1 + r1 / 1.5) + Math.cos(w - k * r2) / Math.sqrt(1 + r2 / 1.5);
+  }
+  const P3 = function (x, y, z) { return cam.chieu(x, y, -z); }; // z (cm) dương: phía người xem
+  function ve3D() {
+    const c = ctx, dinh = [], u = [];
+    MP.nen(c, W, H);
+    for (let j = 0; j <= GZ; j++) for (let i = 0; i <= GX; i++) {
+      const x = -XM + 2 * XM * i / GX, z = -ZM + 2 * ZM * j / GZ, v = liDo(x, z);
+      u.push(v); dinh.push(P3(x, CAO * v, z));
+    }
+    const o = [];
+    for (let j = 0; j < GZ; j++) for (let i = 0; i < GX; i++) { const q = j * (GX + 1) + i; o.push([q, dinh[q].z + dinh[q + GX + 2].z]); }
+    o.sort(function (A, B) { return B[1] - A[1]; });
+    o.forEach(function (e) {
+      const q = e[0], A = dinh[q], B = dinh[q + 1], C = dinh[q + GX + 2], D = dinh[q + GX + 1];
+      const tb = (u[q] + u[q + 1] + u[q + GX + 2] + u[q + GX + 1]) / 4, doc = (u[q + 1] - u[q]) - (u[q + GX + 1] - u[q]) * .6;
+      const s = Math.max(0, Math.min(1, .5 + tb / 3.2 + doc * .35));
+      c.fillStyle = "rgb(" + (55 + 150 * s | 0) + "," + (120 + 115 * s | 0) + "," + (175 + 75 * s | 0) + ")";
+      c.beginPath(); c.moveTo(A.X, A.Y); c.lineTo(B.X, B.Y); c.lineTo(C.X, C.Y); c.lineTo(D.X, D.Y); c.closePath(); c.fill();
+    });
+    // vân cực đại (liền), cực tiểu (nét đứt) vẽ trên mặt nước yên lặng
+    if ($("van").checked) {
+      const cc = a() / 2, L = lam();
+      for (let n = -40; n <= 40; n++) [0, .5].forEach(function (them) {
+        const hieu = (n + them) * L; if (Math.abs(hieu) >= a() - 1e-6) return;
+        const am = hieu / 2, bm = Math.sqrt(cc * cc - am * am);
+        c.strokeStyle = them ? "rgba(255,255,255,.8)" : "rgba(200,68,27,.9)"; c.lineWidth = them ? 1.3 : 2; c.setLineDash(them ? [5, 5] : []);
+        c.beginPath(); let dau = true;
+        for (let sv = -3.2; sv <= 3.2; sv += 0.04) {
+          const x = Math.abs(am) < 1e-9 ? 0 : -am * Math.cosh(sv), z = Math.abs(am) < 1e-9 ? sv * 3 : bm * Math.sinh(sv);
+          if (Math.abs(x) > XM || Math.abs(z) > ZM) { dau = true; continue; }
+          const p = P3(x, CAO * 2.2, z); if (dau) c.moveTo(p.X, p.Y); else c.lineTo(p.X, p.Y); dau = false;
+        }
+        c.stroke();
+      });
+      c.setLineDash([]); c.lineWidth = 1;
+    }
+    // hai nguồn: cần rung nhỏ
+    const h = a() / 2;
+    [-h, h].forEach(function (x, i) {
+      const tren = P3(x, 1.2, 0), duoi = P3(x, CAO * liDo(x, 0.01), 0);
+      c.strokeStyle = "#17283b"; c.lineWidth = 3; c.beginPath(); c.moveTo(tren.X, tren.Y); c.lineTo(duoi.X, duoi.Y); c.stroke(); c.lineWidth = 1;
+      BC.cau(c, duoi.X, duoi.Y, 6 * duoi.s, "#3f444c", "#0d1620", false);
+      c.fillStyle = "#17283b"; c.font = "italic 700 15px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText("S" + (i + 1), tren.X, tren.Y - 6);
+    });
+    // điểm M (phao nhỏ) và hai đoạn d1, d2
+    const mx = (M[0] - CX) / PX, mz = (M[1] - CY) / PX, PM = P3(mx, CAO * liDo(mx, mz), mz), S1 = P3(-h, 0, 0), S2 = P3(h, 0, 0);
+    c.strokeStyle = "rgba(23,40,59,.85)"; c.setLineDash([4, 4]); c.beginPath(); c.moveTo(S1.X, S1.Y); c.lineTo(PM.X, PM.Y); c.lineTo(S2.X, S2.Y); c.stroke(); c.setLineDash([]);
+    BC.cau(c, PM.X, PM.Y, 7 * PM.s, "#f2b233", "#9a6a07", false);
+    c.fillStyle = "#17283b"; c.font = "italic 700 15px 'Cambria Math', Cambria, serif"; c.textAlign = "left"; c.fillText("M", PM.X + 10, PM.Y - 8);
+    // thước 1 cm trên mặt nước
+    const T1 = P3(-XM + .4, 0, ZM - .3), T2 = P3(-XM + 1.4, 0, ZM - .3);
+    c.strokeStyle = "#fff"; c.lineWidth = 3; c.beginPath(); c.moveTo(T1.X, T1.Y); c.lineTo(T2.X, T2.Y); c.stroke(); c.lineWidth = 1;
+    c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillText("1 cm", T1.X, T1.Y - 8);
+    c.fillStyle = "#5d6773"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Chạm để đặt M · kéo để xoay", "Tap to place M · drag to rotate"), 14, 20);
+  }
+  function chamMatNuoc3D(e) { // tìm điểm trên mặt nước gần chỗ chạm nhất
+    const r = cv.getBoundingClientRect(), X = (e.clientX - r.left) * W / r.width, Y = (e.clientY - r.top) * H / r.height;
+    let tot = null, dm = 1e9;
+    for (let z = -ZM; z <= ZM; z += 0.1) for (let x = -XM; x <= XM; x += 0.1) { const p = P3(x, 0, z), d = (p.X - X) * (p.X - X) + (p.Y - Y) * (p.Y - Y); if (d < dm) { dm = d; tot = [x, z]; } }
+    if (tot && dm < 400) { M = [CX + tot[0] * PX, CY + tot[1] * PX]; soLieu(); }
+  }
   function doM() {
     const S = nguon(), d1 = Math.hypot(M[0] - S[0][0], M[1] - S[0][1]) / PX, d2 = Math.hypot(M[0] - S[1][0], M[1] - S[1][1]) / PX, L = lam(), x = (d2 - d1) / L;
     return { d1: d1, d2: d2, hieu: d2 - d1, x: x, A: Math.abs(2 * Math.cos(Math.PI * x)) };
@@ -71,16 +141,20 @@
   function vong(now) {
     const h = Math.min(0.05, (now - truoc) / 1000); truoc = now;
     if (!$("dung").checked) t += h;
-    ve(); requestAnimationFrame(vong);
+    if (cam.phang) ve(); else ve3D(); requestAnimationFrame(vong);
   }
   function datM(e) {
     const r = cv.getBoundingClientRect();
     M = [Math.max(8, Math.min(W - 8, (e.clientX - r.left) * W / r.width)), Math.max(8, Math.min(H - 8, (e.clientY - r.top) * H / r.height))];
     soLieu();
   }
-  cv.addEventListener("pointerdown", function (e) { datM(e); cv.setPointerCapture(e.pointerId); });
-  cv.addEventListener("pointermove", function (e) { if (e.buttons) datM(e); });
-  cv.style.touchAction = "none"; cv.style.cursor = "crosshair";
+  let cham0 = null;
+  cv.addEventListener("pointerdown", function (e) { cham0 = [e.clientX, e.clientY]; if (cam.phang) { datM(e); cv.setPointerCapture(e.pointerId); } });
+  cv.addEventListener("pointermove", function (e) { if (e.buttons && cam.phang) datM(e); });
+  cv.addEventListener("pointerup", function (e) { if (!cam.phang && cham0 && Math.hypot(e.clientX - cham0[0], e.clientY - cham0[1]) < 6) chamMatNuoc3D(e); cham0 = null; });
+  function kieuChuot() { cv.style.touchAction = cam.phang ? "none" : "pan-y"; cv.style.cursor = cam.phang ? "crosshair" : "grab"; }
+  function nut2D() { kieuChuot(); $("xem2d").innerHTML = cam.phang ? "<span class='vi'>Xem 3D</span><span class='en'>3D view</span>" : "<span class='vi'>Xem 2D (máy yếu)</span><span class='en'>2D view (slow devices)</span>"; }
+  $("xem2d").addEventListener("click", function () { cam.phang = !cam.phang; BC.datXem2D(cam.phang); nut2D(); });
   function ghi() {
     const m = doM();
     du.push({ a: a(), f: tanSo(), L: lam(), d1: m.d1, d2: m.d2, x: m.x }); bang();
@@ -99,5 +173,5 @@
   $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
   MP.khiDoiNgu(function () { nhan(); bang(); });
   window.addEventListener("resize", function () { ctx = MP.ve(cv, W, H); });
-  nhan(); bang(); truoc = performance.now(); requestAnimationFrame(vong);
+  nhan(); bang(); nut2D(); truoc = performance.now(); requestAnimationFrame(vong);
 })();

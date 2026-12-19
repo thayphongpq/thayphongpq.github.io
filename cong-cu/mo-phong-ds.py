@@ -485,7 +485,7 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-giao-thoa", lop="11",
     ten=("Giao thoa sóng trên mặt nước", "Interference of water waves"),
-    mo_ta="Mô phỏng giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12). Song ngữ Việt – Anh.",
+    mo_ta="Mô phỏng 3D giao thoa hai sóng kết hợp cùng pha trên mặt nước: quan sát vân cực đại, cực tiểu dạng hypebol; chạm vào mặt nước để chọn điểm M, đọc d₁, d₂, kiểm tra điều kiện d₂ − d₁ = kλ và (k + ½)λ (Vật lí 11, Bài 12). Song ngữ Việt – Anh.",
     bai=("Vật lí 11 – Bài 12: Giao thoa sóng", "Physics 11 – Lesson 12: Interference of waves"),
     hinh=[dict(id="cv", w=640, h=360, aria="Mặt nước nhìn từ trên xuống với hai nguồn sóng S1, S2 và điểm M chọn được bằng cách chạm")],
     dieu_khien="\n".join([
@@ -493,10 +493,10 @@ DS.append(dict(
         truot("f", "Tần số hai nguồn", "Frequency of the sources", "f", 10, 40, 1, 20, "20 Hz"),
         chon("van", "Hiện vân cực đại (liền) và cực tiểu (nét đứt)", "Show maxima (solid) and minima (dashed)"),
         chon("dung", "Dừng hình", "Freeze"),
-        '''        <p class="ghi-chu">''' + hai("Chạm hoặc kéo trên mặt nước để đặt điểm M.", "Tap or drag on the water to place point M.", True) + '''</p>''',
+        '''        <p class="ghi-chu">''' + hai("Chạm vào mặt nước để đặt điểm M; kéo để xoay hình 3D.", "Tap the water to place point M; drag to rotate the 3D view.", True) + '''</p>''',
         '''        <p class="ket-qua" id="ket-luan"></p>''',
         soLieu(),
-        hangNut(nut("ghi", "Ghi điểm M", "Record point M"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        hangNut(nut("ghi", "Ghi điểm M", "Record point M"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
     ]),
     bang=[hai("Lần", "Trial"), "f (Hz)", "λ (cm)", "d₁ (cm)", "d₂ (cm)", "d₂ − d₁ (cm)", "(d₂ − d₁)/λ"],
     phieu=dict(
@@ -509,9 +509,9 @@ DS.append(dict(
         cau_hoi=[("Điểm nằm trên đường trung trực của S₁S₂ dao động với biên độ thế nào? Vì sao?", "How does a point on the perpendicular bisector of S₁S₂ vibrate? Why?"),
                  ("Khoảng cách giữa hai cực đại liên tiếp trên đoạn S₁S₂ bằng bao nhiêu?", "What is the distance between two neighbouring maxima on the line S₁S₂?"),
                  ("Muốn có nhiều vân giao thoa hơn thì thay đổi f như thế nào?", "How should you change f to get more fringes?")]),
-    chan=("Mô phỏng do Góc Lý - Tin tự viết. Hai nguồn cùng pha, cùng biên độ; tốc độ truyền sóng trên mặt nước v = 30 cm/s, λ = v/f. Biên độ sóng giảm dần theo khoảng cách. Vân cực đại, cực tiểu vẽ theo đúng phương trình hypebol |d₂ − d₁| = hằng số. Hình chiếu chậm.",
-          "Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down."),
-    js=["vl11-giao-thoa.js?v=2"],
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Hai nguồn cùng pha, cùng biên độ; tốc độ truyền sóng trên mặt nước v = 30 cm/s, λ = v/f. Biên độ sóng giảm dần theo khoảng cách. Vân cực đại, cực tiểu vẽ theo đúng phương trình hypebol |d₂ − d₁| = hằng số. Hình chiếu chậm. Ở hình 3D, độ cao mặt nước vẽ phóng đại theo li độ tổng hợp u = u₁ + u₂.",
+          "Simulation written for Góc Lý - Tin. The two sources are in phase with equal amplitude; the wave speed on the water is v = 30 cm/s, λ = v/f. The wave amplitude falls off with distance. Maxima and minima are drawn from the hyperbola |d₂ − d₁| = constant. Motion is slowed down. In the 3D view the water height is drawn, exaggerated, from the total displacement u = u₁ + u₂."),
+    js=["ba-chieu.js?v=1", "vl11-giao-thoa.js?v=3"],
 ))
 DS.append(dict(
     tep="vl11-coulomb", lop="11",
@@ -713,7 +713,7 @@ DS.append(dict(
 DS.append(dict(
     tep="vl12-khi-li-tuong", lop="12",
     ten=("Định luật Boyle và định luật Charles", "Boyle's law and Charles's law"),
-    mo_ta="Mô phỏng một lượng khí trong xi lanh có pit-tông: quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10). Song ngữ Việt – Anh.",
+    mo_ta="Mô phỏng 3D một lượng khí trong xi lanh có pit-tông (có nút xem 2D cho máy yếu): quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10). Song ngữ Việt – Anh.",
     bai=("Vật lí 12 – Bài 9: Định luật Boyle; Bài 10: Định luật Charles", "Physics 12 – Lessons 9 and 10: Boyle's law; Charles's law"),
     hinh=[dict(id="cv", w=640, h=280, aria="Xi lanh nằm ngang chứa các phân tử khí chuyển động, pit-tông, áp kế và nhiệt kế"),
           dict(id="dt", w=640, h=260, aria="Đồ thị p theo V (đẳng nhiệt) hoặc V theo T (đẳng áp)", tieu=("Đồ thị của quá trình", "Graph of the process"), kq="kq-dt")],
@@ -726,7 +726,7 @@ DS.append(dict(
         truot("v", "Thể tích khí (đẳng nhiệt)", "Gas volume (isothermal)", "V", 10, 50, 1, 30, "30,0 cm³"),
         truot("t", "Nhiệt độ khí", "Gas temperature", "t", 0, 100, 1, 27, "27 °C"),
         soLieu(),
-        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
     ]),
     bang=[hai("Lần", "Trial"), hai("Quá trình", "Process"), "p (10⁵ Pa)", "V (cm³)", "T (K)", "p·V (J)", "V/T (cm³/K)"],
     phieu=dict(
@@ -738,9 +738,9 @@ DS.append(dict(
         cau_hoi=[("Vì sao khi nén khí ở nhiệt độ không đổi thì áp suất tăng? Giải thích bằng chuyển động của phân tử.", "Why does the pressure rise when a gas is compressed at constant temperature? Explain using the molecules' motion."),
                  ("Đường đẳng nhiệt ở nhiệt độ cao hơn nằm trên hay dưới? Vì sao?", "Is the isotherm at the higher temperature above or below the other? Why?"),
                  ("Vì sao định luật Charles phải dùng nhiệt độ tuyệt đối T (K) mà không dùng t (°C)?", "Why must Charles's law use the absolute temperature T (K) rather than t (°C)?")]),
-    chan=("Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V. Trong quá trình đẳng áp, áp suất giữ 1,0·10⁵ Pa. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ.",
-          "Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V. In the isobaric process the pressure is held at 1.0·10⁵ Pa. The dots' speed is proportional to √T; their number is for illustration only."),
-    js=["vl12-khi-li-tuong.js?v=1"],
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V. Trong quá trình đẳng áp, áp suất giữ 1,0·10⁵ Pa. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ. Áp kế có độ chia nhỏ nhất 0,1·10⁵ Pa, thước thể tích 1 cm³; số đọc ghi kèm sai số bằng nửa độ chia nhỏ nhất.",
+          "Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V. In the isobaric process the pressure is held at 1.0·10⁵ Pa. The dots' speed is proportional to √T; their number is for illustration only. The gauge has a smallest division of 0.1·10⁵ Pa and the volume scale 1 cm³; readings are shown with an uncertainty of half the smallest division."),
+    js=["ba-chieu.js?v=1", "vl12-khi-li-tuong.js?v=2"],
 ))
 
 DS.append(dict(
@@ -837,7 +837,7 @@ DS.append(dict(
 DS.append(dict(
     tep="vl11-dien-truong", lop="11",
     ten=("Điện trường – đường sức điện", "Electric field – field lines"),
-    mo_ta="Mô phỏng điện trường của một hoặc hai điện tích điểm: vẽ đường sức điện, vectơ cường độ điện trường tại điểm M; đo E theo khoảng cách, kiểm chứng E = k|q|/r² và nguyên lí chồng chất điện trường (Vật lí 11, Bài 17). Song ngữ Việt – Anh.",
+    mo_ta="Mô phỏng 3D điện trường của một hoặc hai điện tích điểm (xoay được, có nút xem 2D cho máy yếu): vẽ đường sức điện, vectơ cường độ điện trường tại điểm M; đo E theo khoảng cách, kiểm chứng E = k|q|/r² và nguyên lí chồng chất điện trường (Vật lí 11, Bài 17). Song ngữ Việt – Anh.",
     bai=("Vật lí 11 – Bài 17: Khái niệm điện trường", "Physics 11 – Lesson 17: The electric field"),
     hinh=[dict(id="cv", w=640, h=320, aria="Một hoặc hai điện tích điểm với các đường sức điện, điểm M và vectơ cường độ điện trường tại M"),
           dict(id="dt", w=640, h=260, aria="Đồ thị cường độ điện trường do q1 theo khoảng cách r", tieu=("Cường độ điện trường theo khoảng cách", "Field strength against distance"), kq="kq-dt")],
@@ -849,7 +849,7 @@ DS.append(dict(
         truot("y", "Toạ độ y của M", "y position of M", "y", -7, 7, 0.5, 0, "0,0 cm"),
         chon("ds", "Hiện đường sức", "Show field lines"),
         soLieu(),
-        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu")),
+        hangNut(nut("ghi", "Ghi số đo", "Record reading"), nut("xoa", "Xoá bảng", "Clear table", "phu"), nut("xem2d", "Xem 2D (máy yếu)", "2D view (slow devices)", "phu")),
     ]),
     bang=[hai("Lần", "Trial"), "q₁ (nC)", "q₂ (nC)", "r₁ (cm)", "E₁ (V/m)", hai("E tại M (V/m)", "E at M (V/m)")],
     phieu=dict(
@@ -861,9 +861,9 @@ DS.append(dict(
         cau_hoi=[("Đường sức điện của điện tích dương và điện tích âm có đặc điểm gì?", "What do the field lines of a positive and of a negative charge look like?"),
                  ("Vì sao ở trung điểm của hai điện tích cùng dấu, cùng độ lớn, E = 0?", "Why is E zero at the midpoint between two equal charges of the same sign?"),
                  ("Tính E tại điểm cách q = 5 nC một khoảng 3 cm trong chân không rồi so với mô phỏng.", "Work out E 3 cm from a 5 nC charge in vacuum and compare with the simulation.")]),
-    chan=("Mô phỏng do Góc Lý - Tin tự viết. Các điện tích đặt trong chân không, k = 9·10⁹ N·m²/C²; q₁ ở x = −4 cm, q₂ ở x = 4 cm. E tại M là tổng vectơ các điện trường thành phần. Số đường sức tỉ lệ với độ lớn điện tích; độ dài vectơ E vẽ theo thang lôgarit để luôn nhìn thấy được.",
-          "Simulation written for Góc Lý - Tin. The charges are in vacuum, k = 9·10⁹ N·m²/C²; q₁ is at x = −4 cm and q₂ at x = 4 cm. E at M is the vector sum of the separate fields. The number of field lines is proportional to the size of the charge; the E arrow is drawn on a logarithmic scale so that it is always visible."),
-    js=["vl11-dien-truong.js?v=2"],
+    chan=("Mô phỏng do Góc Lý - Tin tự viết. Các điện tích đặt trong chân không, k = 9·10⁹ N·m²/C²; q₁ ở x = −4 cm, q₂ ở x = 4 cm. E tại M là tổng vectơ các điện trường thành phần. Số đường sức tỉ lệ với độ lớn điện tích; độ dài vectơ E vẽ theo thang lôgarit để luôn nhìn thấy được. Hình 3D quay đường sức quanh trục nối hai điện tích; M nằm trong mặt phẳng Oxy có lưới ô 2 cm.",
+          "Simulation written for Góc Lý - Tin. The charges are in vacuum, k = 9·10⁹ N·m²/C²; q₁ is at x = −4 cm and q₂ at x = 4 cm. E at M is the vector sum of the separate fields. The number of field lines is proportional to the size of the charge; the E arrow is drawn on a logarithmic scale so that it is always visible. The 3D view turns the field lines around the axis through the charges; M lies in the Oxy plane, drawn with a 2 cm grid."),
+    js=["ba-chieu.js?v=1", "vl11-dien-truong.js?v=3"],
 ))
 
 DS.append(dict(

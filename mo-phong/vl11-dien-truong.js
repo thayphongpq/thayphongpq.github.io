@@ -1,10 +1,12 @@
-/* Điện trường của điện tích điểm, nguyên lí chồng chất, đường sức điện (Vật lí 11, Bài 17). */
+/* Điện trường của điện tích điểm, nguyên lí chồng chất, đường sức điện (Vật lí 11, Bài 17).
+   Hình 3D: điện tích là quả cầu, đường sức quay quanh trục Ox (trục đối xứng); nút Xem 2D vẽ mặt phẳng Oxy. */
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
   const K = 9e9, PX = 20, W = 640, H = 320, OX = 320, OY = 160; // 20 px = 1 cm
   const cv = $("cv"), dt = $("dt"), du = [];
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, 640, 260);
+  const cam = BC.mayQuay(cv, { cx: OX, cy: OY, k: PX, yaw: 0.55, pitch: 0.38, f: 48 });
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   function dien() {
     const ds = [{ q: +$("q1").value, x: -4, y: 0 }];
@@ -16,28 +18,59 @@
     ds.forEach(function (d) { const rx = (x - d.x) / 100, ry = (y - d.y) / 100, r2 = rx * rx + ry * ry, r = Math.sqrt(r2), e = K * d.q * 1e-9 / r2; ex += e * rx / r; ey += e * ry / r; });
     return [ex, ey];
   }
-  const cm = function (px, py) { return [(px - OX) / PX, (OY - py) / PX]; };
-  function duongSuc(c, ds) {
-    c.strokeStyle = "rgba(42,93,143,.55)"; c.fillStyle = "rgba(42,93,143,.75)"; c.lineWidth = 1.4;
-    const coDuong = ds.some(function (d) { return d.q > 0; });
+  /* Đường sức theo cm, vạch trong mặt phẳng Oxy. Hệ có trục đối xứng Ox nên ở 3D quay mỗi đường quanh Ox. */
+  let dsDuong = [], khoaDuong = "";
+  function vachDuong(ds, nuaTren) {
+    const ra = [], coDuong = ds.some(function (d) { return d.q > 0; });
     ds.forEach(function (d) {
       if ((d.q > 0) !== coDuong) return;
-      const n = Math.max(6, Math.round(Math.abs(d.q) * 1.6)), dau = coDuong ? 1 : -1;
-      for (let k = 0; k < n; k++) {
-        const g = 2 * Math.PI * (k + .5) / n; let px = OX + d.x * PX + 12 * Math.cos(g), py = OY - d.y * PX - 12 * Math.sin(g);
-        c.beginPath(); c.moveTo(px, py); let muiTen = null;
-        for (let i = 0; i < 700; i++) {
-          const p = cm(px, py), e = E(ds, p[0], p[1]), m = Math.hypot(e[0], e[1]) || 1;
-          px += dau * 3 * e[0] / m; py -= dau * 3 * e[1] / m; c.lineTo(px, py);
-          if (i === 30) muiTen = [px, py, Math.atan2(-e[1], e[0])];
-          if (px < -10 || px > W + 10 || py < -10 || py > H + 10) break;
-          if (ds.some(function (o) { return o !== d && Math.hypot(px - (OX + o.x * PX), py - (OY - o.y * PX)) < 10; })) break;
+      const n = Math.max(6, Math.round(Math.abs(d.q) * 1.6)), dau = coDuong ? 1 : -1, nn = Math.ceil(n / 2);
+      for (let k = 0; k < (nuaTren ? nn + 1 : n); k++) {
+        const g = nuaTren ? Math.PI * k / nn : 2 * Math.PI * (k + .5) / n;
+        let x = d.x + 0.6 * Math.cos(g), y = d.y + 0.6 * Math.sin(g);
+        if (nuaTren && Math.abs(y) < 1e-9) y = 0;
+        const pt = [[x, y]];
+        for (let i = 0; i < 900; i++) {
+          const e = E(ds, x, y), m = Math.hypot(e[0], e[1]) || 1;
+          x += dau * 0.15 * e[0] / m; y += dau * 0.15 * e[1] / m; pt.push([x, y]);
+          if (Math.abs(x) > 17 || Math.abs(y) > 9) break;
+          if (ds.some(function (o) { return o !== d && Math.hypot(x - o.x, y - o.y) < 0.5; })) break;
         }
-        c.stroke();
-        if (muiTen) { c.save(); c.translate(muiTen[0], muiTen[1]); c.rotate(muiTen[2]); c.beginPath(); c.moveTo(6, 0); c.lineTo(-4, -4); c.lineTo(-4, 4); c.fill(); c.restore(); }
+        ra.push(pt);
       }
     });
+    return ra;
+  }
+  function layDuong(ds) {
+    const khoa = JSON.stringify(ds) + (cam.phang ? "p" : "3");
+    if (khoa !== khoaDuong) { khoaDuong = khoa; dsDuong = ds.length ? vachDuong(ds, !cam.phang) : []; }
+    return dsDuong;
+  }
+  function veDuongSuc(c, ds) {
+    const quay = cam.phang ? [0] : [0, 1, 2, 3, 4, 5].map(function (k) { return k * Math.PI / 3; });
+    const coDuong = ds.some(function (d) { return d.q > 0; });
+    c.lineWidth = 1.4;
+    layDuong(ds).forEach(function (pt) {
+      const trenTruc = pt.every(function (q) { return Math.abs(q[1]) < 1e-6; });
+      (trenTruc ? [0] : quay).forEach(function (phi) {
+        const cp = Math.cos(phi), sp = Math.sin(phi), P = pt.map(function (q) { return cam.chieu(q[0], q[1] * cp, q[1] * sp); });
+        const mo = cam.phang || phi === 0 ? .6 : Math.max(.12, .38 - P[Math.min(20, P.length - 1)].z * .015);
+        c.strokeStyle = "rgba(42,93,143," + mo + ")"; c.fillStyle = "rgba(42,93,143," + Math.min(.85, mo + .2) + ")";
+        c.beginPath(); c.moveTo(P[0].X, P[0].Y); for (let i = 1; i < P.length; i++) c.lineTo(P[i].X, P[i].Y); c.stroke();
+        const i = Math.min(14, P.length - 2);
+        if (i > 0) { const g = Math.atan2(P[i + 1].Y - P[i].Y, P[i + 1].X - P[i].X) + (coDuong ? 0 : Math.PI); c.save(); c.translate(P[i].X, P[i].Y); c.rotate(g); c.beginPath(); c.moveTo(6, 0); c.lineTo(-4, -4); c.lineTo(-4, 4); c.fill(); c.restore(); }
+      });
+    });
     c.lineWidth = 1;
+  }
+  function luoiMatPhang(c) { // mặt phẳng Oxy chứa M, ô 2 cm
+    c.strokeStyle = "rgba(23,40,59,.10)"; c.lineWidth = 1;
+    for (let x = -16; x <= 16; x += 2) { const A = cam.chieu(x, -8, 0), B = cam.chieu(x, 8, 0); c.beginPath(); c.moveTo(A.X, A.Y); c.lineTo(B.X, B.Y); c.stroke(); }
+    for (let y = -8; y <= 8; y += 2) { const A = cam.chieu(-16, y, 0), B = cam.chieu(16, y, 0); c.beginPath(); c.moveTo(A.X, A.Y); c.lineTo(B.X, B.Y); c.stroke(); }
+    c.strokeStyle = "rgba(23,40,59,.35)";
+    [[-16, 0, 16, 0], [0, -8, 0, 8]].forEach(function (t) { const A = cam.chieu(t[0], t[1], 0), B = cam.chieu(t[2], t[3], 0); c.beginPath(); c.moveTo(A.X, A.Y); c.lineTo(B.X, B.Y); c.stroke(); });
+    const Ox = cam.chieu(16.6, 0, 0), Oy = cam.chieu(0, 8.6, 0);
+    c.fillStyle = "rgba(23,40,59,.6)"; c.font = "italic 13px Cambria, serif"; c.textAlign = "center"; c.fillText("x", Ox.X, Ox.Y + 4); c.fillText("y", Oy.X, Oy.Y);
   }
   function muiTen(c, x1, y1, x2, y2, mau, day) {
     const g = Math.atan2(y2 - y1, x2 - x1);
@@ -54,24 +87,25 @@
   function ve() {
     const c = ctx, s = soLieu();
     MP.nen(c, W, H);
-    if ($("ds").checked && s.ds.length) duongSuc(c, s.ds);
-    // điện tích
+    luoiMatPhang(c);
+    if ($("ds").checked && s.ds.length) veDuongSuc(c, s.ds);
     [{ q: s.q1, x: -4, ten: "q₁" }].concat($("hai").checked ? [{ q: s.q2, x: 4, ten: "q₂" }] : []).forEach(function (d) {
-      const X = OX + d.x * PX, g = c.createRadialGradient(X - 4, OY - 4, 2, X, OY, 14);
-      g.addColorStop(0, "#fff"); g.addColorStop(1, d.q > 0 ? "#c8441b" : d.q < 0 ? "#2a5d8f" : "#8a96a3");
-      MP.bong(c); c.fillStyle = g; c.beginPath(); c.arc(X, OY, 14, 0, 7); c.fill(); MP.bong(c, 0);
-      c.fillStyle = "#fff"; c.font = "700 18px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(d.q > 0 ? "+" : d.q < 0 ? "−" : "0", X, OY + 6);
-      c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillText(d.ten + " = " + f(d.q, 1) + " nC", X, OY + 34);
+      const P = cam.chieu(d.x, 0, 0), r = 14 * P.s;
+      MP.bong(c); BC.cau(c, P.X, P.Y, r, d.q > 0 ? "#e0623a" : d.q < 0 ? "#3f78b0" : "#a3adb8", d.q > 0 ? "#8f2a0c" : d.q < 0 ? "#173f66" : "#5d6773", false); MP.bong(c, 0);
+      c.fillStyle = "#fff"; c.font = "700 " + Math.round(18 * P.s) + "px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(d.q > 0 ? "+" : d.q < 0 ? "−" : "0", P.X, P.Y + 6 * P.s);
+      c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillText(d.ten + " = " + f(d.q, 1) + " nC", P.X, P.Y + r + 18);
     });
-    // điểm M và vectơ E
-    const MX = OX + s.x * PX, MY = OY - s.y * PX;
+    const M = cam.chieu(s.x, s.y, 0);
     if (s.gan) { c.fillStyle = "#c8441b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("M trùng điện tích: dời M ra xa hơn", "M is on a charge: move M away"), 14, 44, 400); }
-    else if (s.Em > 0) { const L = Math.min(110, 18 + 26 * Math.log10(1 + s.Em / 1e3)); muiTen(c, MX, MY, MX + L * s.e[0] / s.Em, MY - L * s.e[1] / s.Em, "#0b7a75", 3.5); }
-    c.fillStyle = "#17283b"; c.beginPath(); c.arc(MX, MY, 5, 0, 7); c.fill();
-    c.font = "italic 700 15px Cambria, serif"; c.textAlign = "left"; c.fillText("M", MX + 8, MY + 16);
+    else if (s.Em > 0) {
+      const L = Math.min(110, 18 + 26 * Math.log10(1 + s.Em / 1e3)) / PX, N = cam.chieu(s.x + L * s.e[0] / s.Em, s.y + L * s.e[1] / s.Em, 0);
+      muiTen(c, M.X, M.Y, N.X, N.Y, "#0b7a75", 3.5);
+    }
+    c.fillStyle = "#17283b"; c.beginPath(); c.arc(M.X, M.Y, 5, 0, 7); c.fill();
+    c.font = "italic 700 15px Cambria, serif"; c.textAlign = "left"; c.fillText("M", M.X + 8, M.Y + 16);
     c.fillStyle = "#0b7a75"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillText("E = " + dep(s.Em) + " V/m", 14, 22);
-    // thước 1 cm
-    c.fillStyle = "#17283b"; c.fillRect(W - 60, H - 16, PX * 2, 2); c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("2 cm", W - 40, H - 22);
+    c.fillStyle = "#5d6773"; c.font = "600 11px 'Be Vietnam Pro', Arial";
+    c.fillText(cam.phang ? MP.t("Ô lưới 2 cm", "Grid squares: 2 cm") : MP.t("Ô lưới 2 cm · kéo trên hình để xoay", "Grid squares: 2 cm · drag to rotate"), 14, H - 12);
     $("so-lieu").innerHTML = "<div><small>r₁ = q₁M</small><b>" + f(s.r1, 2) + " cm</b></div><div><small>E₁ = k|q₁|/r₁²</small><b>" + dep(s.E1) + " V/m</b></div><div><small>" + MP.t("E tổng hợp tại M", "Resultant E at M") + "</small><b>" + dep(s.Em) + " V/m</b></div>";
     return s;
   }
@@ -104,6 +138,11 @@
   $("xoa").addEventListener("click", function () { du.length = 0; bang(); nhan(); });
   MP.khiDoiNgu(function () { nhan(); bang(); });
   window.addEventListener("resize", function () { ctx = MP.ve(cv, W, H); ctxDt = MP.ve(dt, 640, 260); nhan(); });
+  function nut2D() { $("xem2d").innerHTML = cam.phang ? "<span class='vi'>Xem 3D</span><span class='en'>3D view</span>" : "<span class='vi'>Xem 2D (máy yếu)</span><span class='en'>2D view (slow devices)</span>"; }
+  $("xem2d").addEventListener("click", function () { cam.phang = !cam.phang; BC.datXem2D(cam.phang); nut2D(); nhan(); });
+  let truoc = 0;
+  function vong(ms) { const d = truoc ? Math.min(0.05, (ms - truoc) / 1000) : 0; truoc = ms; if (!cam.phang && cam.tuXoay) { cam.buoc(d); ve(); } requestAnimationFrame(vong); }
+  cv.addEventListener("pointermove", function () { if (!cam.phang && !cam.tuXoay) ve(); });
   $("ds").checked = true;
-  nhan(); bang();
+  nhan(); bang(); nut2D(); requestAnimationFrame(vong);
 })();

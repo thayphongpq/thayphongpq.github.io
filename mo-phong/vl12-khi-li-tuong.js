@@ -1,4 +1,5 @@
-/* Định luật Boyle và định luật Charles (Vật lí 12, Bài 9, 10). */
+/* Định luật Boyle và định luật Charles (Vật lí 12, Bài 9, 10).
+   Hình 3D: xi lanh tròn, phân tử chuyển động trong không gian; áp kế độ chia 0,1·10⁵ Pa, thước thể tích độ chia 1 cm³. */
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
@@ -8,41 +9,105 @@
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   const boyle = function () { return $("qt").selectedIndex === 0; }, tC = function () { return +$("t").value; };
   function trangThai() { const T = tC() + 273; if (boyle()) { const V = +$("v").value; return { V: V, T: T, p: NR * T / (V * 1e-6) }; } return { p: PC, T: T, V: NR * T / PC * 1e6 }; }
-  for (let i = 0; i < 46; i++) ht.push({ x: Math.random(), y: Math.random(), a: Math.random() * 6.283 });
-  function ve(dtg) {
-    const c = ctx, s = trangThai(), X0 = 150, Y0 = 60, H = 150, Lp = s.V * 7.6, vt = Math.sqrt(s.T / 300);
-    MP.nen(c, 640, 280);
-    // xi lanh nằm ngang, pit-tông bên phải
-    MP.bong(c, .4); c.fillStyle = "rgba(220,235,248,.9)"; c.fillRect(X0, Y0, 400, H); MP.bong(c, 0);
-    c.strokeStyle = "#5b6b7a"; c.lineWidth = 4; c.beginPath(); c.moveTo(X0 + 400, Y0); c.lineTo(X0, Y0); c.lineTo(X0, Y0 + H); c.lineTo(X0 + 400, Y0 + H); c.stroke(); c.lineWidth = 1;
-    const nong = Math.min(1, Math.max(0, tC() / 100)); c.fillStyle = "rgba(" + Math.round(120 + 135 * nong) + "," + Math.round(180 - 60 * nong) + "," + Math.round(240 - 180 * nong) + ",.22)"; c.fillRect(X0, Y0, Lp, H);
-    // phân tử khí
+  /* Phân tử: toạ độ x ∈ [0, 1] dọc xi lanh, (y, z) trong hình tròn bán kính 1. */
+  for (let i = 0; i < 46; i++) { const a = Math.random() * 6.283, r = Math.sqrt(Math.random()) * .95, g = Math.random() * 6.283, b = Math.acos(2 * Math.random() - 1); ht.push({ x: Math.random(), y: r * Math.cos(a), z: r * Math.sin(a), vx: Math.sin(b) * Math.cos(g), vy: Math.sin(b) * Math.sin(g), vz: Math.cos(b) }); }
+  function chuyenDong(dtg, Lp) {
+    const vt = Math.sqrt(trangThai().T / 300) * dtg * 0.9 * 400 / Math.max(60, Lp);
     ht.forEach(function (h) {
-      h.x += Math.cos(h.a) * vt * dtg * 0.9; h.y += Math.sin(h.a) * vt * dtg * 0.9 * 400 / H;
-      if (h.x < 0) { h.x = -h.x; h.a = Math.PI - h.a; } if (h.x > 1) { h.x = 2 - h.x; h.a = Math.PI - h.a; }
-      if (h.y < 0) { h.y = -h.y; h.a = -h.a; } if (h.y > 1) { h.y = 2 - h.y; h.a = -h.a; }
-      c.fillStyle = "#2a5d8f"; c.beginPath(); c.arc(X0 + 6 + h.x * (Lp - 12), Y0 + 6 + h.y * (H - 12), 3.5, 0, 7); c.fill();
+      h.x += h.vx * vt; h.y += h.vy * vt * Lp / 75; h.z += h.vz * vt * Lp / 75;
+      if (h.x < 0) { h.x = -h.x; h.vx = -h.vx; } if (h.x > 1) { h.x = 2 - h.x; h.vx = -h.vx; }
+      const r2 = h.y * h.y + h.z * h.z;
+      if (r2 > 1) { const r = Math.sqrt(r2), ny = h.y / r, nz = h.z / r, vn = h.vy * ny + h.vz * nz; h.vy -= 2 * vn * ny; h.vz -= 2 * vn * nz; h.y = ny * (2 - r); h.z = nz * (2 - r); }
     });
-    MP.kimLoai(c, X0 + Lp, Y0 + 2, 16, H - 4, false); MP.kimLoai(c, X0 + Lp + 16, Y0 + H / 2 - 6, 90, 12, true);
-    // vạch chia thể tích
-    c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    for (let v = 10; v <= 50; v += 10) { const x = X0 + v * 7.6; c.fillRect(x, Y0 + H, 1.5, 8); c.fillText(v, x, Y0 + H + 20); }
-    c.textAlign = "left"; c.fillText("cm³", X0 + 400 + 4, Y0 + H + 20);
-    // áp kế
-    const ax = 70, ay = 92, r = 40, goc = Math.PI * (0.75 + 1.5 * Math.min(1, s.p / 4e5));
-    c.strokeStyle = "#5b6b7a"; c.lineWidth = 4; c.beginPath(); c.moveTo(ax + r, ay); c.lineTo(X0, ay); c.stroke(); c.lineWidth = 1;
+  }
+  /* Áp kế: thang 0 – 4·10⁵ Pa, độ chia nhỏ nhất 0,1·10⁵ Pa. */
+  function veApKe(c, s, ax, ay, ongX, ongY) {
+    const r = 46, g0 = Math.PI * 0.75, goc = g0 + Math.PI * 1.5 * Math.min(1, s.p / 4e5);
+    c.strokeStyle = "#5b6b7a"; c.lineWidth = 4; c.beginPath(); c.moveTo(ax + r, ay); c.lineTo(ongX, ongY); c.stroke(); c.lineWidth = 1;
     MP.bong(c, .4); c.fillStyle = "#fff"; c.beginPath(); c.arc(ax, ay, r, 0, 7); c.fill(); MP.bong(c, 0); c.strokeStyle = "#2b3440"; c.lineWidth = 3; c.stroke(); c.lineWidth = 1;
-    for (let k = 0; k <= 4; k++) { const g = Math.PI * (0.75 + 1.5 * k / 4); c.strokeStyle = "#2b3440"; c.beginPath(); c.moveTo(ax + Math.cos(g) * (r - 8), ay + Math.sin(g) * (r - 8)); c.lineTo(ax + Math.cos(g) * (r - 2), ay + Math.sin(g) * (r - 2)); c.stroke(); }
-    c.strokeStyle = "#c8441b"; c.lineWidth = 2.5; c.beginPath(); c.moveTo(ax, ay); c.lineTo(ax + Math.cos(goc) * (r - 10), ay + Math.sin(goc) * (r - 10)); c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(f(s.p / 1e5, 2) + "·10⁵ Pa", ax, ay + r + 18);
-    // nhiệt kế
-    const tx = 90, ty0 = 170, th = 80, muc = th * tC() / 100;
+    c.font = "600 9px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillStyle = "#2b3440";
+    for (let k = 0; k <= 40; k++) {
+      const g = g0 + Math.PI * 1.5 * k / 40, dai = k % 10 === 0 ? 9 : k % 5 === 0 ? 6 : 3;
+      c.strokeStyle = "#2b3440"; c.lineWidth = k % 10 === 0 ? 1.6 : 1; c.beginPath(); c.moveTo(ax + Math.cos(g) * (r - 3 - dai), ay + Math.sin(g) * (r - 3 - dai)); c.lineTo(ax + Math.cos(g) * (r - 3), ay + Math.sin(g) * (r - 3)); c.stroke();
+      if (k % 10 === 0) c.fillText(String(k / 10), ax + Math.cos(g) * (r - 20), ay + Math.sin(g) * (r - 20) + 3);
+    }
+    c.lineWidth = 1; c.fillText("×10⁵ Pa", ax, ay + 22);
+    c.strokeStyle = "#c8441b"; c.lineWidth = 2.5; c.beginPath(); c.moveTo(ax, ay); c.lineTo(ax + Math.cos(goc) * (r - 8), ay + Math.sin(goc) * (r - 8)); c.stroke(); c.lineWidth = 1;
+    c.fillStyle = "#2b3440"; c.beginPath(); c.arc(ax, ay, 3.5, 0, 7); c.fill();
+  }
+  function veNhietKe(c, tx, ty0) {
+    const th = 80, muc = th * tC() / 100;
     c.fillStyle = "#fff"; c.beginPath(); c.roundRect(tx - 6, ty0, 12, th + 8, 6); c.fill(); c.strokeStyle = "#5b6b7a"; c.stroke();
     c.fillStyle = "#c8441b"; c.fillRect(tx - 3, ty0 + th - muc + 4, 6, muc + 4); c.beginPath(); c.arc(tx, ty0 + th + 12, 9, 0, 7); c.fill();
-    c.fillStyle = "#17283b"; c.textAlign = "right"; c.fillText(f(tC(), 0) + " °C", tx - 14, ty0 + th);
-    c.textAlign = "left"; c.font = "600 13px 'Be Vietnam Pro', Arial";
-    c.fillText(boyle() ? MP.t("Đẳng nhiệt: giữ T, đẩy pit-tông", "Isothermal: T fixed, move the piston") : MP.t("Đẳng áp: giữ p, đun nóng khí", "Isobaric: p fixed, heat the gas"), X0, 30, 470);
-    $("so-lieu").innerHTML = "<div><small>p</small><b>" + f(s.p / 1e5, 3) + "·10⁵ Pa</b></div><div><small>V</small><b>" + f(s.V, 1) + " cm³</b></div><div><small>T</small><b>" + f(s.T, 0) + " K</b></div>" +
+    c.strokeStyle = "#2b3440"; for (let k = 0; k <= 10; k++) { const y = ty0 + th + 4 - th * k / 10; c.beginPath(); c.moveTo(tx + 6, y); c.lineTo(tx + (k % 5 ? 10 : 13), y); c.stroke(); }
+    c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(f(tC(), 0) + " °C", tx - 12, ty0 + th);
+  }
+  const cam = BC.mayQuay(cv, { cx: 360, cy: 128, k: 38, yaw: 0.42, pitch: 0.32, f: 20 });
+  cam.tuXoay = false;
+  const RX = 1.9, XV = function (v) { return v * 0.19 - 4.6; }; // bán kính xi lanh; toạ độ x theo thể tích (cm³)
+  function ve(dtg) {
+    const c = ctx, s = trangThai();
+    MP.nen(c, 640, 280);
+    c.fillStyle = "#17283b"; c.textAlign = "left"; c.font = "600 13px 'Be Vietnam Pro', Arial";
+    c.fillText(boyle() ? MP.t("Đẳng nhiệt: giữ T, đẩy pit-tông", "Isothermal: T fixed, move the piston") : MP.t("Đẳng áp: giữ p, đun nóng khí", "Isobaric: p fixed, heat the gas"), 150, 24, 470);
+    const nong = Math.min(1, Math.max(0, tC() / 100)), mauKhi = "rgba(" + Math.round(120 + 135 * nong) + "," + Math.round(180 - 60 * nong) + "," + Math.round(240 - 180 * nong) + ",";
+    if (cam.phang) {
+      const X0 = 150, Y0 = 60, H = 150, Lp = s.V * 7.6;
+      chuyenDong(dtg, Lp);
+      MP.bong(c, .4); c.fillStyle = "rgba(220,235,248,.9)"; c.fillRect(X0, Y0, 400, H); MP.bong(c, 0);
+      c.strokeStyle = "#5b6b7a"; c.lineWidth = 4; c.beginPath(); c.moveTo(X0 + 400, Y0); c.lineTo(X0, Y0); c.lineTo(X0, Y0 + H); c.lineTo(X0 + 400, Y0 + H); c.stroke(); c.lineWidth = 1;
+      c.fillStyle = mauKhi + ".22)"; c.fillRect(X0, Y0, Lp, H);
+      ht.forEach(function (h) { c.fillStyle = "#2a5d8f"; c.beginPath(); c.arc(X0 + 6 + h.x * (Lp - 12), Y0 + 6 + (h.y + 1) / 2 * (H - 12), 3.5, 0, 7); c.fill(); });
+      MP.kimLoai(c, X0 + Lp, Y0 + 2, 16, H - 4, false); MP.kimLoai(c, X0 + Lp + 16, Y0 + H / 2 - 6, 90, 12, true);
+      c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+      for (let v = 0; v <= 52; v++) { const x = X0 + v * 7.6; c.fillRect(x, Y0 + H, 1, v % 10 === 0 ? 10 : v % 5 === 0 ? 7 : 4); if (v % 10 === 0 && v) c.fillText(v, x, Y0 + H + 22); }
+      c.textAlign = "left"; c.fillText("cm³", X0 + 400 + 4, Y0 + H + 22);
+      veApKe(c, s, 70, 92, X0, 92); veNhietKe(c, 92, 172);
+    } else {
+      const xP = XV(s.V), x0 = XV(0), x1 = XV(53), N = 28, P = function (x, y, z) { return cam.chieu(x, y, z); };
+      chuyenDong(dtg, s.V * 7.6);
+      const vong = function (x, rr) { const ra = []; for (let i = 0; i <= N; i++) { const g = 2 * Math.PI * i / N; ra.push(P(x, rr * Math.cos(g), rr * Math.sin(g))); } return ra; };
+      const A = vong(x0, RX), B = vong(x1, RX), G = vong(xP, RX);
+      // thành xi lanh: các dải mặt bên, mặt sau vẽ trước
+      const dai = []; for (let i = 0; i < N; i++) dai.push([i, (A[i].z + A[i + 1].z + B[i].z + B[i + 1].z) / 4]);
+      dai.sort(function (u, v) { return v[1] - u[1]; });
+      const zTb = (A[0].z + B[0].z) / 2;
+      const veDai = function (sau) {
+        dai.forEach(function (e) {
+          const i = e[0]; if ((e[1] > zTb) !== sau) return;
+          const kh = i * 2 * Math.PI / N, tren = Math.max(0, Math.cos(kh)); // trong khí: đoạn x0 → piston
+          c.fillStyle = sau ? "rgba(205,222,238,.9)" : "rgba(220,235,248," + (.18 + .12 * tren) + ")";
+          c.beginPath(); c.moveTo(A[i].X, A[i].Y); c.lineTo(B[i].X, B[i].Y); c.lineTo(B[i + 1].X, B[i + 1].Y); c.lineTo(A[i + 1].X, A[i + 1].Y); c.closePath(); c.fill();
+          if (sau) { c.fillStyle = mauKhi + ".22)"; c.beginPath(); c.moveTo(A[i].X, A[i].Y); c.lineTo(G[i].X, G[i].Y); c.lineTo(G[i + 1].X, G[i + 1].Y); c.lineTo(A[i + 1].X, A[i + 1].Y); c.closePath(); c.fill(); }
+        });
+      };
+      veDai(true);
+      // đáy kín
+      c.fillStyle = "#9aa7b4"; c.beginPath(); A.forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.fill(); c.strokeStyle = "#5b6b7a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
+      // phân tử (xa vẽ trước)
+      ht.map(function (h) { return P(x0 + .12 + h.x * (xP - x0 - .24), h.y * (RX - .15), h.z * (RX - .15)); }).sort(function (u, v) { return v.z - u.z; })
+        .forEach(function (q) { BC.cau(c, q.X, q.Y, 4.2 * q.s, "#3f78b0", "#173f66", false); });
+      // pit-tông và cán
+      c.fillStyle = "#8d98a4"; c.beginPath(); G.forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.fill(); c.strokeStyle = "#4a5562"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
+      const C1 = P(xP, 0, 0), C2 = P(xP + 2.6, 0, 0); c.strokeStyle = "#6d7884"; c.lineWidth = 7 * C1.s; c.beginPath(); c.moveTo(C1.X, C1.Y); c.lineTo(C2.X, C2.Y); c.stroke(); c.lineWidth = 1;
+      veDai(false);
+      // miệng xi lanh và vạch chia thể tích (độ chia nhỏ nhất 1 cm³) trên đường sinh phía trước
+      c.strokeStyle = "#5b6b7a"; c.lineWidth = 2; c.beginPath(); B.forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.stroke(); c.lineWidth = 1;
+      c.fillStyle = "#17283b"; c.strokeStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+      for (let v = 0; v <= 52; v++) {
+        const q1 = P(XV(v), -RX * .72, RX * .72), q2 = P(XV(v), -RX * .72 + (v % 10 === 0 ? .32 : v % 5 === 0 ? .22 : .12), RX * .72);
+        c.beginPath(); c.moveTo(q1.X, q1.Y); c.lineTo(q2.X, q2.Y); c.stroke();
+        if (v % 10 === 0 && v) c.fillText(v, q1.X, q1.Y + 14);
+      }
+      const qc = P(XV(53), -RX * .72, RX * .72); c.textAlign = "left"; c.fillText("cm³", qc.X + 6, qc.Y + 14);
+      const day = P(x0, 0, 0);
+      veApKe(c, s, 64, 96, day.X, day.Y); veNhietKe(c, 88, 176);
+      c.fillStyle = "#5d6773"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Kéo trên hình để xoay", "Drag to rotate"), 150, 270);
+    }
+    const dp = 0.05, dv = 0.5;
+    $("so-lieu").innerHTML = "<div><small>" + MP.t("p đọc trên áp kế", "p read from the gauge") + "</small><b>(" + f(Math.round(s.p / 1e5 * 10) / 10, 1) + " ± " + f(dp, 2) + ")·10⁵ Pa</b></div>" +
+      "<div><small>" + MP.t("V đọc trên thước", "V read from the scale") + "</small><b>" + f(Math.round(s.V), 0) + " ± " + f(dv, 1) + " cm³</b></div><div><small>T</small><b>" + f(s.T, 0) + " K</b></div>" +
+      "<div><small>" + MP.t("p, V tính đúng", "Exact p, V") + "</small><b>" + f(s.p / 1e5, 3) + "·10⁵ Pa; " + f(s.V, 1) + " cm³</b></div>" +
       (boyle() ? "<div><small>p·V</small><b>" + f(s.p * s.V * 1e-6, 2) + " J</b></div>" : "<div><small>V/T</small><b>" + f(s.V / s.T, 4) + " cm³/K</b></div>");
   }
   function doThi() {
@@ -82,5 +147,7 @@
   window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 280); ctxDt = MP.ve(dt, 640, 260); nhan(); });
   let truoc = 0;
   function chay(ms) { const d = truoc ? Math.min(0.05, (ms - truoc) / 1000) : 0; truoc = ms; ve(d); requestAnimationFrame(chay); }
-  nhan(); bang(); requestAnimationFrame(chay);
+  function nut2D() { $("xem2d").innerHTML = cam.phang ? "<span class='vi'>Xem 3D</span><span class='en'>3D view</span>" : "<span class='vi'>Xem 2D (máy yếu)</span><span class='en'>2D view (slow devices)</span>"; }
+  $("xem2d").addEventListener("click", function () { cam.phang = !cam.phang; BC.datXem2D(cam.phang); nut2D(); });
+  nhan(); bang(); nut2D(); requestAnimationFrame(chay);
 })();

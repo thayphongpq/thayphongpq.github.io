@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Định luật Boyle và định luật Charles | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
-<meta name="description" content="Mô phỏng một lượng khí trong xi lanh có pit-tông: quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10). Song ngữ Việt – Anh.">
+<meta name="description" content="Mô phỏng 3D một lượng khí trong xi lanh có pit-tông (có nút xem 2D cho máy yếu): quá trình đẳng nhiệt (đẩy pit-tông, đo áp suất) và đẳng áp (đun nóng, đo thể tích); vẽ đường đẳng nhiệt p–V và đường đẳng áp V–T, kiểm chứng pV = hằng số và V/T = hằng số (Vật lí 12, Bài 9, 10). Song ngữ Việt – Anh.">
 <link rel="stylesheet" href="chung.css?v=6">
 </head>
 <body class="ng-song">
@@ -48,6 +48,7 @@
         <div class="hang-nut">
           <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
           <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
         </div>
       </div>
       <div class="hop">
@@ -80,8 +81,9 @@
     </section>
   </div>
 </main>
-<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V. Trong quá trình đẳng áp, áp suất giữ 1,0·10⁵ Pa. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ.</span><span class="en dong">Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V. In the isobaric process the pressure is held at 1.0·10⁵ Pa. The dots' speed is proportional to √T; their number is for illustration only.</span></footer>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Khí lí tưởng với nR = 0,01 J/K (khoảng 30 cm³ khí ở 27 °C và 1,0·10⁵ Pa): p = nRT/V. Trong quá trình đẳng áp, áp suất giữ 1,0·10⁵ Pa. Tốc độ chấm phân tử tỉ lệ với √T, số chấm chỉ để minh hoạ. Áp kế có độ chia nhỏ nhất 0,1·10⁵ Pa, thước thể tích 1 cm³; số đọc ghi kèm sai số bằng nửa độ chia nhỏ nhất.</span><span class="en dong">Simulation written for Góc Lý - Tin. Ideal gas with nR = 0.01 J/K (about 30 cm³ of gas at 27 °C and 1.0·10⁵ Pa): p = nRT/V. In the isobaric process the pressure is held at 1.0·10⁵ Pa. The dots' speed is proportional to √T; their number is for illustration only. The gauge has a smallest division of 0.1·10⁵ Pa and the volume scale 1 cm³; readings are shown with an uncertainty of half the smallest division.</span></footer>
 <script src="chung.js?v=4"></script>
-<script src="vl12-khi-li-tuong.js?v=1"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-khi-li-tuong.js?v=2"></script>
 </body>
 </html>
