@@ -1,6 +1,7 @@
 /* Ô thử mã HTML, CSS trên trang tự học Tin 12.
-   Tự tìm các khối <pre><code> là một trang HTML đầy đủ (có <!DOCTYPE, <html hoặc <body)
+   Tự tìm các khối <pre><code> chứa mã HTML (cả trang đầy đủ lẫn đoạn mã có thẻ)
    và thêm nút "Thử mã này": mã thành ô sửa được, kết quả hiện trong khung xem trước.
+   Đoạn mã chưa có <html>/<body> được đặt vào một trang trống khi xem.
    Khung xem trước là trang thu-html.html, chạy trong iframe sandbox (nguồn gốc riêng),
    không chạy được JavaScript của học sinh, không gửi được biểu mẫu. */
 (function () {
@@ -21,7 +22,9 @@
     f.addEventListener("load", function () {
       if (f.getAttribute("data-da-gui")) return;
       f.setAttribute("data-da-gui", "1");
-      f.contentWindow.postMessage({ loai: "thu-html", ma: maHtml }, "*");
+      var ma = /<!DOCTYPE|<html[\s>]|<body[\s>]/i.test(maHtml) ? maHtml :
+        "<!DOCTYPE html><html><head><meta charset=\"utf-8\"></head><body>" + maHtml + "</body></html>";
+      f.contentWindow.postMessage({ loai: "thu-html", ma: ma }, "*");
     });
     f.src = "thu-html.html";
     noi.appendChild(f);
@@ -71,7 +74,9 @@
   document.querySelectorAll("pre").forEach(function (pre) {
     if (pre.getAttribute("data-da-gan")) return;
     var t = (pre.textContent || "");
-    if (!/<!DOCTYPE|<html[\s>]|<body[\s>]/i.test(t)) return;
+    // Có ít nhất một thẻ HTML; bỏ qua đoạn chỉ có phần <head> hay thẻ <link> (không có gì để xem).
+    if (!/<[a-z][a-z0-9]*[\s>\/]/i.test(t)) return;
+    if (!/<!DOCTYPE|<html[\s>]|<body[\s>]/i.test(t) && (/^\s*<head[\s>]/i.test(t) || /<link[\s>]/i.test(t))) return;
     pre.setAttribute("data-da-gan", "1");
     gan(pre);
   });
