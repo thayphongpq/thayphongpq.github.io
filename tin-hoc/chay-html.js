@@ -75,7 +75,8 @@
     if (pre.getAttribute("data-da-gan")) return;
     var t = (pre.textContent || "");
     // Có ít nhất một thẻ HTML; bỏ qua đoạn chỉ có phần <head> hay thẻ <link> (không có gì để xem).
-    if (!/<[a-z][a-z0-9]*[\s>\/]/i.test(t)) return;
+    // Thẻ HTML chỉ nằm trong chú thích CSS /* ... */ thì đó là đoạn CSS, không có gì để xem.
+    if (!/<[a-z][a-z0-9]*[\s>\/]/i.test(t.replace(/\/\*[\s\S]*?\*\//g, ""))) return;
     if (!/<!DOCTYPE|<html[\s>]|<body[\s>]/i.test(t) && (/^\s*<head[\s>]/i.test(t) || /<link[\s>]/i.test(t))) return;
     pre.setAttribute("data-da-gan", "1");
     gan(pre);
