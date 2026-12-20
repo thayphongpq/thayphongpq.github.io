@@ -904,7 +904,7 @@
           (b.day ? '<a class="nut-de nut-day" href="' + esc(b.day) + '">▶ Vào dạy</a>' : '<span class="nut-de nut-de--tat">Chưa có bài giảng</span>') +
           (mon === "Vật lý" && /(^|\/)bai-giang\/vl1[0-2]-bai\d\d\.html$/.test(b.day) ? '<a class="nut-de" href="' + esc("bai-giang/ke-hoach.html?b=" + b.day.match(/(vl1[0-2]-bai\d\d)\.html$/)[1]) + '" title="Kế hoạch bài dạy song ngữ (in được, tải Word)">📘 KHBD</a>' : "") +
           (b.moi ? '<a class="nut-de nut-day" href="' + esc(b.moi) + '" title="Bài giảng soạn lại theo khung 6 bước của Góc Lý Tin: thí nghiệm thật, mô phỏng, xử lí số liệu, AI">✨ Bài mới</a>' +
-            (mon === "Vật lý" && /(vl1[0-2]-bai\d\d-moi)\.html$/.test(b.moi) ? '<a class="nut-de" href="' + esc("bai-giang/ke-hoach.html?b=" + b.moi.match(/(vl1[0-2]-bai\d\d-moi)\.html$/)[1]) + '" title="Kế hoạch bài dạy của bài mới">📘 KHBD mới</a>' : "") : "") +
+            (/((?:vl|tin)1[0-2]-bai\d\d-moi)\.html$/.test(b.moi) ? '<a class="nut-de" href="' + esc("bai-giang/ke-hoach.html?b=" + b.moi.match(/((?:vl|tin)1[0-2]-bai\d\d-moi)\.html$/)[1]) + '" title="Kế hoạch bài dạy của bài mới">📘 KHBD mới</a>' : "") : "") +
           (b.tomTat ? '<a class="nut-de" href="' + esc(b.tomTat) + '">Tóm tắt</a>' : "") +
           (b.de.length ? '<a class="nut-de" href="#/tro-choi/' + esc(b.de[0].d.slug) + '">Trò chơi</a>' : "") +
           b.de.map(function (x, i) { return '<a class="nut-de" href="#/lam-bai/' + esc(x.d.slug) + '">Đề ' + (x.soDe || i + 1) + "</a>"; }).join("") +
