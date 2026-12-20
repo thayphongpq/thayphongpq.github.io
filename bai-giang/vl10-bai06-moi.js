@@ -1498,8 +1498,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Kết quả mẫu: v_B ≈ 1,21 ± 0,08 m/s ở 10° (sai số chủ yếu do đường kính bi và thời gian chắn rất ngắn).",
-      "en": "Sample result: v_B ≈ 1.21 ± 0.08 m/s at 10° (the error comes mainly from the ball diameter and the very short blocking time)."
+      "vi": "Kết quả mẫu: v_B ≈ 1,21 ± 0,04 m/s ở 10° (sai số tỉ đối khoảng 3 %, chủ yếu do thời gian chắn rất ngắn).",
+      "en": "Sample result: v_B ≈ 1.21 ± 0.04 m/s at 10° (about 3% error, mainly from the very short blocking time)."
      }
     }
    ],
