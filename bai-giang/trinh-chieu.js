@@ -211,11 +211,11 @@
   }
   /* Thí nghiệm mô phỏng / video thí nghiệm thật: chỉ nhúng từ các trang miễn phí trong danh sách (CSP frame-src khớp). */
   var NHUNG_OK = /^https:\/\/(phet\.colorado\.edu|www\.youtube-nocookie\.com|www\.geogebra\.org)\//;
-  var MP_TRANG = /^\.\.\/mo-phong\/[a-z0-9-]+\.html$/; // mô phỏng của chính Góc Lý Tin (cần frame-src 'self' trong CSP của trang bài giảng)
+  var MP_TRANG = /^\.\.\/(mo-phong\/[a-z0-9-]+|tin-hoc\/tin1[0-2]-bai\d\d)\.html$/; // mô phỏng hoặc trang tự học Tin của chính Góc Lý Tin (cần frame-src 'self' hoặc default-src 'self' trong CSP của trang bài giảng)
   function dungThiNghiem(t, cha) {
     var video = !!t.yt, o = tao("div", "thi-nghiem" + (video ? " tn-video" : " tn-mo-phong"));
     var dau = tao("div", "tn-dau");
-    dau.appendChild(tao("span", "tn-loai", video ? "🎬 Video thí nghiệm · Real experiment" : "🧪 Mô phỏng · Simulation"));
+    dau.appendChild(tao("span", "tn-loai", video ? "🎬 Video thí nghiệm · Real experiment" : /^\.\.\/tin-hoc\//.test(t.url || "") ? "💻 Thực hành chạy mã · Hands-on coding" : "🧪 Mô phỏng · Simulation"));
     dau.appendChild(cap(t.ten, "b"));
     o.appendChild(dau);
     if (t.ds) { var ol = tao("ol", "tn-buoc"); t.ds.forEach(function (x) { ol.appendChild(cap(x, "li")); }); o.appendChild(ol); }
