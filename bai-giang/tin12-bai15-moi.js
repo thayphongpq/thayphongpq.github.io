@@ -452,7 +452,7 @@ window.BAI_GIANG = {
      },
      "ketLuan": {
       "vi": "GV chốt: kiểm thử với nhiều bộ dữ liệu, kể cả trường hợp đặc biệt.",
-      "en": "T concludes: test with many inputs, including special cases.sult holds within the uncertainty.",
+      "en": "T concludes: test with many inputs, including special cases.",
       "noi": [
        [
         "Always test special cases.",
