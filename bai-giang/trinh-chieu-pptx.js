@@ -867,6 +867,13 @@
     var loc = eff ? locBong(eff, ctx.mc) : (st.loc || "");
     var o = taoDong(cha, b, ctx);
     veKhoi(o.x, b.w, b.h, hinh, to, vien, loc, lat(b));
+    // Vẽ lại hình theo cỡ mới (dùng khi nới khung chữ có nền/viền để chữ to vừa khung).
+    o.d._veLai = function (W, H) {
+      Array.prototype.slice.call(o.x.querySelectorAll(":scope > .ppt-svg")).forEach(function (x) { x.remove(); });
+      var h2 = !geo ? hinhPreset("rect", {}, W, H) : geo.localName === "custGeom" ? hinhTuVe(geo, W, H) : hinhPreset(at(geo, "prst"), dieuChinh(geo), W, H);
+      var sv = veKhoi(o.x, W, H, h2, to, vien, loc, lat(b));
+      if (sv && sv.parentNode === o.x) o.x.insertBefore(sv, o.x.firstChild);
+    };
     var id = laDsp ? at(sp, "modelId") : at(cNv, "id");
     var tx = con(sp, "txBody");
     if (tx && cac(tx, "p").some(function (p) { return theo(p, "r") || theo(p, "fld"); })) {
@@ -888,7 +895,7 @@
       }
       o.x.appendChild(c);
       // Khung chữ trong suốt (không nền, không viền, không xoay, không thuộc nhóm): có thể nới rộng khi chữ to.
-      if (!laDsp && !tb && !b.rot && !vien && (!to || to.loai === "none") && !(ctx.dx || ctx.dy)) c._noiDuoc = true;
+      if (!laDsp && !tb && !b.rot && !(ctx.dx || ctx.dy) && (!lat(b))) c._noiDuoc = true;
       if (laDsp) c._doan.forEach(function (e) { e._soDo = true; });
     }
     if (!laDsp && id) dangKy(ctx.reg, id, o.d);
@@ -1858,6 +1865,7 @@
     if (!d || !d._gocKhung) return;
     var g = d._gocKhung;
     d.style.left = g.x + "px"; d.style.top = g.y + "px"; d.style.width = g.w + "px"; d.style.height = g.h + "px";
+    if (d._hopNay && d._veLai) d._veLai(g.w, g.h);
     d._hopNay = null;
   }
   function hopNay(e) { return e._hopNay || e._hop; }
@@ -1887,7 +1895,7 @@
     if (day - (y + h) < 4 && phai - (x + w) < 4) return false;
     d._gocKhung = { x: x, y: y, w: w, h: h };
     o._dongNoi = d;
-    var dat = function (W, H) { d.style.width = W + "px"; d.style.height = H + "px"; };
+    var dat = function (W, H) { d.style.width = W + "px"; d.style.height = H + "px"; d._coVe = [W, H]; };
     dat(phai - x, day - y);
     if (!vua()) { traKhung(o); return false; }
     // thu chiều cao rồi chiều rộng về nhỏ nhất vẫn vừa
@@ -1900,6 +1908,7 @@
     if (!vua()) dat(phai - x, Hm);
     if (!vua()) dat(phai - x, day - y);
     d._hopNay = { x: x, y: y, w: parseFloat(d.style.width), h: parseFloat(d.style.height) };
+    if (d._veLai) d._veLai(d._hopNay.w, d._hopNay.h);
     return true;
   }
   // Danh sách chữ của mọi slide (để soạn bản dịch)
