@@ -1876,6 +1876,7 @@
       var dat = function (k) { noi.forEach(function (x) { x.style.fontSize = (x._gocEm + (x._mucEm - x._gocEm) * k) + "em"; }); };
       dat(0);
       var cao0 = tbl.offsetHeight, choCao = cao0, d = tbl.closest(".ppt-dong");
+      if (!cao0) return; // bảng chưa được dàn trang (slide đang ẩn): giữ cỡ gốc, lần đo sau sẽ phóng
       if (d && d._hop && d.parentElement === trang) {
         var b0 = d._hop, day = trang.offsetHeight - 6, duoi = b0.y + Math.max(b0.h, cao0);
         Array.prototype.forEach.call(trang.children, function (e) {
@@ -1889,7 +1890,11 @@
       }
       var vua = function () {
         tbl.classList.add("do-tu");
-        var ok = tbl.offsetHeight <= choCao + 1 && Array.prototype.every.call(tbl.querySelectorAll("td"), function (td) { return td.scrollWidth <= td.clientWidth + 1; });
+        var ok = tbl.offsetHeight <= choCao + 1 && o.every(function (c) {
+          if (c.scrollWidth > c.clientWidth + 1) return false;
+          // không từ nào được dài hơn bề ngang ô
+          return Array.prototype.every.call(c.querySelectorAll(".dich-noi, .goc"), function (x) { return x.getBoundingClientRect().width <= c.getBoundingClientRect().width + 1; });
+        });
         tbl.classList.remove("do-tu");
         return ok;
       };
