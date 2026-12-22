@@ -43,9 +43,9 @@ main:focus { outline: none; }
 .tim input { flex: 1; min-width: 0; font: inherit; font-size: 15px; padding: 8px 12px; border: 1px solid var(--vien); border-right: 0; border-radius: 8px 0 0 8px; background: var(--giay); color: inherit; }
 .tim button { font: inherit; font-size: 15px; font-weight: 600; padding: 8px 14px; border: 0; border-radius: 0 8px 8px 0; background: var(--sau); color: #fff; cursor: pointer; }
 
-.menu { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 2px; row-gap: 0; overflow: visible; }
 .menu::-webkit-scrollbar { display: none; }
-.menu a { flex: none; text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 12px; border-bottom: 3px solid transparent; color: var(--mo); }
+.menu a { flex: none; white-space: nowrap; text-decoration: none; font-weight: 500; font-size: 15px; padding: 7px 11px; border-bottom: 3px solid transparent; color: var(--mo); }
 .menu a:hover { color: var(--muc); }
 .menu a[aria-current="page"] { color: var(--muc); font-weight: 600; border-bottom-color: var(--ly); }
 
