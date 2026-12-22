@@ -8,108 +8,126 @@ A. ngược hướng với lực tác dụng lên vật.
 *B. cùng hướng với lực tác dụng lên vật; có độ lớn tỉ lệ thuận với độ lớn của lực và tỉ lệ nghịch với khối lượng của vật.
 C. tỉ lệ thuận với khối lượng của vật.
 D. không phụ thuộc vào khối lượng của vật.
+Lời giải: Định luật 2: gia tốc cùng hướng với lực, tỉ lệ thuận với lực và tỉ lệ nghịch với khối lượng.
 
 Câu 2. Biểu thức của định luật 2 Newton là
 A. $\vec{a} = m.\vec{F}$.
 *B. $\vec{a} = \dfrac{\vec{F}}{m}$.
 C. $\vec{a} = \dfrac{m}{\vec{F}}$.
 D. $\vec{F} = \dfrac{\vec{a}}{m}$.
+Lời giải: $\vec{a} = \dfrac{\vec{F}}{m}$.
 
 Câu 3. Đơn vị niutơn (N) được định nghĩa từ định luật 2 Newton là
 *A. 1 N = 1 kg.1 m/s².
 B. 1 N = 1 kg.1 m/s.
 C. 1 N = 1 g.1 m/s².
 D. 1 N = 1 kg/1 m/s².
+Lời giải: 1 N là lực gây gia tốc 1 m/s² cho vật 1 kg: 1 N = 1 kg·m/s².
 
 Câu 4. Đẩy một xe chở hàng với lực không đổi. Nếu khối lượng hàng trên xe tăng lên thì gia tốc của xe
 A. tăng.
 *B. giảm.
 C. không đổi.
 D. bằng 0.
+Lời giải: Lực không đổi, khối lượng tăng thì a = F/m giảm.
 
 Câu 5. Giữ nguyên khối lượng xe chở hàng, nếu tăng lực đẩy thì gia tốc của xe
 *A. tăng.
 B. giảm.
 C. không đổi.
 D. bằng 0.
+Lời giải: Khối lượng không đổi, lực tăng thì gia tốc tăng.
 
 Câu 6. Một vật khối lượng 2 kg chịu tác dụng của hợp lực 10 N. Gia tốc của vật là
 A. 20 m/s².
 B. 0,2 m/s².
 C. 12 m/s².
 *D. 5 m/s².
+Lời giải: $a = \dfrac{F}{m} = \dfrac{10}{2} = 5$ m/s².
 
 Câu 7. Một vật khối lượng 0,5 kg chuyển động với gia tốc 4 m/s². Hợp lực tác dụng lên vật là
 A. 8 N.
 *B. 2 N.
 C. 4,5 N.
 D. 0,125 N.
+Lời giải: F = m.a = 0,5 × 4 = 2 N.
 
 Câu 8. Một hợp lực 6 N gây cho vật gia tốc 3 m/s². Khối lượng của vật là
 A. 18 kg.
 B. 0,5 kg.
 *C. 2 kg.
 D. 9 kg.
+Lời giải: $m = \dfrac{F}{a} = \dfrac{6}{3} = 2$ kg.
 
 Câu 9. Khối lượng của vật là đại lượng đặc trưng cho
 A. lực tác dụng lên vật.
 *B. mức quán tính của vật.
 C. vận tốc của vật.
 D. thể tích của vật.
+Lời giải: Khối lượng đặc trưng cho mức quán tính của vật.
 
 Câu 10. Phát biểu nào sau đây về khối lượng là SAI?
 A. Khối lượng là đại lượng vô hướng.
 B. Khối lượng là đại lượng dương, không đổi đối với mỗi vật.
 C. Khối lượng có tính chất cộng được.
 *D. Khối lượng là đại lượng vectơ cùng hướng với gia tốc.
+Lời giải: Khối lượng là đại lượng vô hướng, không phải vectơ.
 
 Câu 11. Các vật khác nhau lần lượt chịu tác dụng của cùng một lực không đổi. Vật nào có khối lượng lớn hơn thì
 A. có gia tốc lớn hơn.
 *B. có gia tốc nhỏ hơn, khó thay đổi vận tốc hơn.
 C. có vận tốc luôn lớn hơn.
 D. không chuyển động.
+Lời giải: Cùng lực, khối lượng lớn thì gia tốc nhỏ, khó thay đổi vận tốc hơn.
 
 Câu 12. Một xe chở cát và một xe chở gạo được coi là có khối lượng bằng nhau nếu
 *A. dưới tác dụng của hợp lực như nhau, chúng có gia tốc như nhau.
 B. chúng có cùng thể tích.
 C. chúng chạy cùng tốc độ.
 D. chúng có cùng màu sơn.
+Lời giải: Hai vật có cùng gia tốc dưới cùng hợp lực thì có cùng mức quán tính, tức cùng khối lượng.
 
 Câu 13. Hệ thức nào sau đây viết đúng định luật 2 Newton?
 A. $\vec{F} = m.a$.
 B. $\vec{F} = -m.\vec{a}$.
 *C. $\vec{F} = m.\vec{a}$.
 D. $-\vec{F} = m.\vec{a}$.
+Lời giải: $\vec{F} = m\vec{a}$ (hai vế đều là vectơ, cùng hướng).
 
 Câu 14. Khi vật chịu tác dụng của nhiều lực $\vec{F}_1, \vec{F}_2, \vec{F}_3, ...$ thì trong định luật 2 Newton, $\vec{F}$ là
 A. lực lớn nhất trong các lực.
 *B. hợp lực của các lực đó.
 C. tổng độ lớn của các lực.
 D. lực nhỏ nhất trong các lực.
+Lời giải: F trong định luật 2 là hợp lực của các lực tác dụng lên vật.
 
 Câu 15. Đồ thị biểu diễn lực tác dụng F theo gia tốc a của một vật là đường thẳng đi qua gốc toạ độ và điểm (a = 2 m/s²; F = 1,0 N). Khối lượng của vật là
 A. 2 kg.
 *B. 0,5 kg.
 C. 1 kg.
 D. 1,5 kg.
+Lời giải: $m = \dfrac{F}{a} = \dfrac{1,0}{2} = 0,5$ kg.
 
 Câu 16. Trong thí nghiệm minh hoạ định luật 2 Newton, dùng máng trượt đệm khí có các lỗ nhỏ thổi không khí nhằm
 A. làm xe chạy nhanh hơn.
 *B. giảm tối đa ma sát khi xe di chuyển trên máng.
 C. làm xe nặng hơn.
 D. đo thời gian chuyển động.
+Lời giải: Đệm khí làm xe nổi nhẹ trên máng, giảm tối đa ma sát.
 
 Câu 17. Máy bay có khối lượng càng lớn thì đường băng cất cánh phải càng dài vì
 A. máy bay lớn bay chậm hơn.
 *B. với lực đẩy tương đương, khối lượng lớn thì gia tốc nhỏ, cần quãng đường dài hơn để đạt tốc độ cất cánh.
 C. máy bay lớn không có quán tính.
 D. đường băng dài giúp máy bay nhẹ hơn.
+Lời giải: Cùng lực đẩy, máy bay nặng có gia tốc nhỏ hơn nên cần đường băng dài hơn để đạt tốc độ cất cánh.
 
 Câu 18. Một vật khối lượng 1 kg chịu tác dụng của hợp lực 1 N. Theo định nghĩa đơn vị niutơn, gia tốc của vật là
 *A. 1 m/s², theo hướng của lực.
 B. 1 m/s², ngược hướng của lực.
 C. 10 m/s².
 D. 0,1 m/s².
+Lời giải: Theo định nghĩa: lực 1 N gây gia tốc 1 m/s² cho vật 1 kg, theo hướng của lực.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một quả bóng khối lượng 0,50 kg đang nằm yên trên mặt đất. Một cầu thủ đá bóng với lực 250 N, thời gian chân tác dụng vào bóng là 0,02 s.
@@ -143,12 +161,15 @@ Lời giải: Khối lượng càng lớn thì mức quán tính càng lớn, c�
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật khối lượng 3 kg chịu tác dụng của hợp lực 15 N. Gia tốc của vật là bao nhiêu m/s²?
 Đáp án: 5
+Lời giải: $a = \dfrac{F}{m} = \dfrac{15}{3} = 5$ m/s².
 
 Câu 2. Một ô tô khối lượng 1 200 kg tăng tốc với gia tốc 1,5 m/s². Hợp lực tác dụng lên ô tô là bao nhiêu niutơn?
 Đáp án: 1800
+Lời giải: F = m.a = 1 200 × 1,5 = 1 800 N.
 
 Câu 3. Một hợp lực 24 N gây cho vật gia tốc 8 m/s². Khối lượng của vật là bao nhiêu kilôgam?
 Đáp án: 3
+Lời giải: $m = \dfrac{F}{a} = \dfrac{24}{8} = 3$ kg.
 
 Câu 4. Một vật khối lượng 2 kg chịu tác dụng của hai lực vuông góc có độ lớn 6 N và 8 N. Gia tốc của vật là bao nhiêu m/s²?
 Đáp án: 5
@@ -160,3 +181,4 @@ Lời giải: a = 2 m/s²; v = 2 . 3 = 6 m/s.
 
 Câu 6. Đồ thị lực F theo gia tốc a của một vật là đường thẳng qua gốc toạ độ và điểm (a = 4 m/s²; F = 6 N). Khối lượng của vật là bao nhiêu kilôgam?
 Đáp án: 1,5|1.5
+Lời giải: $m = \dfrac{F}{a} = \dfrac{6}{4} = 1{,}5$ kg.

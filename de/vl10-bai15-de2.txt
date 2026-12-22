@@ -8,108 +8,126 @@ A. vận tốc của vật.
 B. màu sắc của vật.
 *C. khối lượng của vật.
 D. nhiệt độ của vật.
+Lời giải: Gia tốc phụ thuộc cả lực và khối lượng: a = F/m.
 
 Câu 2. Hướng của gia tốc theo định luật 2 Newton là
 *A. hướng của hợp lực tác dụng lên vật.
 B. ngược hướng của hợp lực.
 C. hướng của vận tốc ban đầu.
 D. luôn thẳng đứng xuống dưới.
+Lời giải: Gia tốc cùng hướng với hợp lực.
 
 Câu 3. Theo định luật 2 Newton, với cùng một vật, độ lớn gia tốc
 A. tỉ lệ nghịch với độ lớn của lực.
 *B. tỉ lệ thuận với độ lớn của lực.
 C. không phụ thuộc lực.
 D. tỉ lệ với bình phương lực.
+Lời giải: Cùng vật (m không đổi), a tỉ lệ thuận với F.
 
 Câu 4. Với cùng một lực tác dụng, độ lớn gia tốc của vật
 A. tỉ lệ thuận với khối lượng.
 *B. tỉ lệ nghịch với khối lượng.
 C. không phụ thuộc khối lượng.
 D. tỉ lệ với bình phương khối lượng.
+Lời giải: Cùng lực, a tỉ lệ nghịch với m.
 
 Câu 5. Trong hệ SI, đơn vị của khối lượng, lực và gia tốc lần lượt là
 A. g, N, m/s.
 *B. kg, N, m/s².
 C. kg, kg.m/s, m/s².
 D. kg, J, m/s².
+Lời giải: Đơn vị SI: khối lượng kg, lực N, gia tốc m/s².
 
 Câu 6. Một vật khối lượng 4 kg chịu tác dụng của hợp lực 12 N. Gia tốc của vật là
 *A. 3 m/s².
 B. 48 m/s².
 C. 0,33 m/s².
 D. 16 m/s².
+Lời giải: $a = \dfrac{F}{m} = \dfrac{12}{4} = 3$ m/s².
 
 Câu 7. Một ô tô khối lượng 1 000 kg chuyển động với gia tốc 2 m/s². Hợp lực tác dụng lên ô tô là
 A. 500 N.
 B. 1 002 N.
 *C. 2 000 N.
 D. 200 N.
+Lời giải: F = m.a = 1 000 × 2 = 2 000 N.
 
 Câu 8. Một hợp lực 15 N gây cho vật gia tốc 5 m/s². Khối lượng của vật là
 A. 75 kg.
 B. 0,33 kg.
 C. 10 kg.
 *D. 3 kg.
+Lời giải: $m = \dfrac{F}{a} = \dfrac{15}{5} = 3$ kg.
 
 Câu 9. Cùng một lực tác dụng lần lượt vào vật A (khối lượng 2 kg) và vật B (khối lượng 4 kg). Tỉ số gia tốc $\dfrac{a_A}{a_B}$ là
 A. 0,5.
 *B. 2.
 C. 4.
 D. 1.
+Lời giải: Cùng lực, a tỉ lệ nghịch với m: a_A/a_B = m_B/m_A = 4/2 = 2.
 
 Câu 10. Lực tác dụng vào một vật tăng gấp 3 lần, khối lượng vật không đổi. Gia tốc của vật
 *A. tăng 3 lần.
 B. giảm 3 lần.
 C. tăng 9 lần.
 D. không đổi.
+Lời giải: a tỉ lệ thuận với F nên lực gấp 3 thì gia tốc gấp 3.
 
 Câu 11. Vật nào có mức quán tính lớn hơn?
 A. Vật có thể tích lớn hơn.
 *B. Vật có khối lượng lớn hơn.
 C. Vật có vận tốc lớn hơn.
 D. Vật có màu sẫm hơn.
+Lời giải: Khối lượng lớn hơn thì mức quán tính lớn hơn.
 
 Câu 12. Ô tô chở hàng nặng khó hãm phanh hơn khi không chở hàng vì
 A. ô tô chở hàng chạy nhanh hơn.
 *B. khối lượng lớn hơn nên với cùng lực hãm, gia tốc (độ lớn) nhỏ hơn, khó thay đổi vận tốc hơn.
 C. phanh của ô tô chở hàng yếu hơn.
 D. ô tô chở hàng không có quán tính.
+Lời giải: Khối lượng lớn nên cùng lực hãm thì gia tốc nhỏ, khó dừng hơn.
 
 Câu 13. Trong thí nghiệm minh hoạ định luật 2 Newton (xe trượt trên máng đệm khí, kéo bởi quả nặng qua ròng rọc), lực kéo hệ vật là
 A. lực đẩy của tay.
 *B. trọng lượng của các quả nặng.
 C. lực ma sát.
 D. lực của bơm khí.
+Lời giải: Trọng lượng các quả nặng kéo cả hệ chuyển động.
 
 Câu 14. Trong thí nghiệm trên, gia tốc được tính theo công thức $a = \dfrac{2d}{t^2}$ vì
 *A. xe xuất phát không vận tốc đầu và chuyển động thẳng nhanh dần đều.
 B. xe chuyển động thẳng đều.
 C. xe chuyển động chậm dần.
 D. xe đứng yên.
+Lời giải: Xuất phát từ nghỉ, nhanh dần đều: $d = \dfrac{1}{2}at^2$ nên $a = \dfrac{2d}{t^2}$.
 
 Câu 15. Đặt tấm chắn sáng sát cổng quang điện 1 khi bắt đầu thí nghiệm nhằm
 A. làm xe chạy nhanh hơn.
 *B. để đồng hồ bắt đầu đếm thời gian khi xe có vận tốc ban đầu bằng 0.
 C. đo khối lượng xe.
 D. giảm ma sát.
+Lời giải: Đặt tấm chắn sát cổng 1 để đồng hồ bắt đầu đếm khi xe có vận tốc ban đầu bằng 0.
 
 Câu 16. Từ số liệu thí nghiệm với khối lượng hệ không đổi, đồ thị gia tốc a theo lực F là
 A. đường cong đi lên.
 *B. đường thẳng đi qua gốc toạ độ.
 C. đường nằm ngang.
 D. đường thẳng đi xuống.
+Lời giải: m không đổi thì a tỉ lệ thuận với F: đồ thị a – F là đường thẳng qua gốc.
 
 Câu 17. Một vật chịu tác dụng của hai lực cùng phương, ngược chiều có độ lớn 10 N và 4 N; khối lượng vật 3 kg. Gia tốc của vật là
 A. 4,67 m/s².
 *B. 2 m/s².
 C. 3 m/s².
 D. 1,33 m/s².
+Lời giải: Hợp lực 10 − 4 = 6 N; $a = \dfrac{6}{3} = 2$ m/s².
 
 Câu 18. Một vật đang đứng yên chịu hợp lực không đổi. Vật sẽ
 A. đứng yên.
 B. chuyển động thẳng đều.
 *C. chuyển động thẳng nhanh dần đều theo hướng của hợp lực.
 D. chuyển động chậm dần.
+Lời giải: Hợp lực không đổi gây gia tốc không đổi cùng hướng lực: vật nhanh dần đều theo hướng hợp lực.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Cùng một lực F tác dụng lần lượt vào xe 1 khối lượng $m_1$ thì xe có gia tốc 3 m/s², tác dụng vào xe 2 khối lượng $m_2$ thì xe có gia tốc 6 m/s².
@@ -138,16 +156,20 @@ a) Khối lượng là đại lượng đặc trưng cho mức quán tính của
 b) Khối lượng là đại lượng vectơ. (S)
 c) Khối lượng có tính chất cộng được. (Đ)
 d) Vật có khối lượng càng lớn thì càng khó thay đổi vận tốc. (Đ)
+Lời giải: Khối lượng là đại lượng vô hướng.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật khối lượng 5 kg chịu tác dụng của hợp lực 20 N. Gia tốc của vật là bao nhiêu m/s²?
 Đáp án: 4
+Lời giải: $a = \dfrac{F}{m} = \dfrac{20}{5} = 4$ m/s².
 
 Câu 2. Một xe khối lượng 800 kg tăng tốc với gia tốc 2,5 m/s². Hợp lực tác dụng lên xe là bao nhiêu niutơn?
 Đáp án: 2000
+Lời giải: F = m.a = 800 × 2,5 = 2 000 N.
 
 Câu 3. Một hợp lực 30 N gây cho vật gia tốc 1,5 m/s². Khối lượng của vật là bao nhiêu kilôgam?
 Đáp án: 20
+Lời giải: $m = \dfrac{F}{a} = \dfrac{30}{1{,}5} = 20$ kg.
 
 Câu 4. Một vật khối lượng 0,5 kg đang đứng yên thì chịu tác dụng của hợp lực 2 N. Quãng đường vật đi được trong 3 s đầu là bao nhiêu mét?
 Đáp án: 18

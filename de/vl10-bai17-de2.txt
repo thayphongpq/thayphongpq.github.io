@@ -8,108 +8,126 @@ A. không khí đẩy vật xuống.
 *B. vật chịu tác dụng của trọng lực do Trái Đất hút.
 C. vật có khối lượng.
 D. vật bị mặt đất đẩy.
+Lời giải: Vật rơi vì chịu trọng lực do Trái Đất hút.
 
 Câu 2. Theo SGK, trọng lực có chiều hướng về phía
 A. Mặt Trời.
 *B. tâm Trái Đất.
 C. Bắc Cực.
 D. phía chuyển động của vật.
+Lời giải: Trọng lực hướng về tâm Trái Đất.
 
 Câu 3. Công thức $\vec{P} = m\vec{g}$ của trọng lực được tìm ra bằng cách áp dụng
 A. định luật 1 Newton cho vật đứng yên.
 *B. định luật 2 Newton cho vật rơi tự do.
 C. định luật 3 Newton cho hai vật tương tác.
 D. quy tắc hình bình hành.
+Lời giải: Vật rơi tự do chỉ chịu trọng lực, có gia tốc $\vec{g}$; theo định luật 2: $\vec{P} = m\vec{g}$.
 
 Câu 4. Trong công thức P = m.g, đơn vị của P và m lần lượt là
 A. kg và N.
 *B. N và kg.
 C. N và m/s².
 D. kg và m/s².
+Lời giải: P tính bằng N, m tính bằng kg.
 
 Câu 5. Khi vật đứng yên trên Trái Đất, trọng lượng của vật
 *A. bằng độ lớn của trọng lực tác dụng lên vật.
 B. bằng khối lượng của vật.
 C. bằng 0.
 D. lớn hơn độ lớn của trọng lực.
+Lời giải: Vật đứng yên trên Trái Đất có trọng lượng bằng độ lớn trọng lực.
 
 Câu 6. Phát biểu nào sau đây là SAI?
 A. Khối lượng là số đo lượng chất của vật.
 B. Trọng lượng là độ lớn của trọng lực.
 *C. Khối lượng của vật thay đổi khi đem vật lên Mặt Trăng.
 D. Trọng lượng của vật thay đổi khi đem vật lên Mặt Trăng.
+Lời giải: Khối lượng không đổi khi lên Mặt Trăng; chỉ trọng lượng thay đổi.
 
 Câu 7. Một vật có trọng lượng 20 N ở nơi có g = 10 m/s². Khối lượng của vật là
 A. 200 kg.
 B. 0,5 kg.
 *C. 2 kg.
 D. 20 kg.
+Lời giải: $m = \dfrac{P}{g} = \dfrac{20}{10} = 2$ kg.
 
 Câu 8. Một vật khối lượng 3 kg. Ở nơi có g = 9,78 m/s², trọng lượng của vật là
 A. 3 N.
 *B. 29,34 N.
 C. 3,26 N.
 D. 12,78 N.
+Lời giải: P = mg = 3 × 9,78 = 29,34 N.
 
 Câu 9. Trọng tâm của vật phẳng, mỏng, đồng chất có dạng hình học đối xứng nằm ở
 A. mép của vật.
 *B. tâm đối xứng của vật.
 C. điểm thấp nhất của vật.
 D. bất kì điểm nào của vật.
+Lời giải: Vật phẳng đồng chất đối xứng có trọng tâm ở tâm đối xứng.
 
 Câu 10. Để xác định trọng tâm của một tấm bìa phẳng có hình dạng bất kì, cách làm đúng là
 A. đặt tấm bìa lên bàn rồi đo chiều dài.
 *B. treo tấm bìa lần lượt ở hai điểm, kẻ đường thẳng đứng theo dây treo; giao điểm hai đường là trọng tâm.
 C. cân tấm bìa bằng cân đồng hồ.
 D. cắt đôi tấm bìa.
+Lời giải: Treo ở hai điểm, kẻ hai đường thẳng đứng theo dây; giao điểm là trọng tâm.
 
 Câu 11. Khi dùng hai tay kéo dãn một sợi dây cao su thì
 A. dây cao su không tác dụng lực lên tay.
 *B. dây cao su cũng kéo trở lại hai tay.
 C. dây cao su đẩy hai tay ra xa nhau.
 D. dây cao su chỉ kéo tay phải.
+Lời giải: Kéo dãn dây cao su thì dây kéo trở lại hai tay (lực căng).
 
 Câu 12. Một vật treo vào đầu dưới một sợi dây thẳng đứng. Lực căng dây tác dụng lên vật có
 A. phương ngang, chiều sang phải.
 B. phương thẳng đứng, chiều từ trên xuống.
 *C. phương thẳng đứng, chiều từ dưới lên.
 D. phương xiên.
+Lời giải: Dây treo thẳng đứng kéo vật lên: phương thẳng đứng, chiều từ dưới lên.
 
 Câu 13. Trong trò chơi kéo co, lực căng của dây tác dụng lên mỗi đội
 A. cùng hướng về phía đội mạnh hơn.
 *B. hướng dọc theo dây, về phía đội bên kia.
 C. hướng thẳng đứng lên.
 D. hướng ra xa đội bên kia.
+Lời giải: Lực căng dọc theo dây, kéo mỗi đội về phía đội bên kia.
 
 Câu 14. Một quả cầu treo đứng yên bằng sợi dây thẳng đứng. Các lực tác dụng lên quả cầu là
 A. chỉ có trọng lực.
 B. chỉ có lực căng.
 *C. trọng lực và lực căng, hai lực cân bằng nhau.
 D. trọng lực và lực căng, lực căng lớn hơn.
+Lời giải: Quả cầu chịu trọng lực và lực căng; đứng yên nên hai lực cân bằng.
 
 Câu 15. Một vật khối lượng 800 g treo đứng yên vào sợi dây; lấy g = 10 m/s². Lực căng dây là
 A. 800 N.
 B. 0,8 N.
 *C. 8 N.
 D. 80 N.
+Lời giải: Vật đứng yên nên lực căng cân bằng trọng lực: T = 0,8 × 10 = 8 N.
 
 Câu 16. Một sợi dây vắt qua ròng rọc, nối một khối gỗ trên bàn với một quả nặng. Bỏ qua khối lượng của dây và ròng rọc thì lực căng ở các điểm trên dây
 A. lớn nhất ở đầu buộc khối gỗ.
 B. lớn nhất ở đầu buộc quả nặng.
 *C. có độ lớn bằng nhau.
 D. bằng 0 tại ròng rọc.
+Lời giải: Dây và ròng rọc khối lượng không đáng kể thì lực căng ở mọi điểm trên dây bằng nhau.
 
 Câu 17. Một vật trên Trái Đất (g = 9,8 m/s²) có trọng lượng 49 N. Đem vật lên Mặt Trăng (gia tốc rơi tự do 1,6 m/s²) thì khối lượng của vật là
 A. 8 kg.
 *B. 5 kg.
 C. 30,6 kg.
 D. 0,8 kg.
+Lời giải: $m = \dfrac{49}{9{,}8} = 5$ kg; khối lượng không đổi khi lên Mặt Trăng.
 
 Câu 18. Trường hợp nào sau đây sợi dây có thể bị đứt?
 A. Lực căng của dây nhỏ hơn lực căng giới hạn.
 B. Lực căng của dây bằng 0.
 *C. Lực tác dụng lên dây vượt quá lực căng giới hạn mà dây chịu được.
 D. Dây được treo thẳng đứng.
+Lời giải: Lực vượt quá lực căng giới hạn thì dây đứt.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Về trọng lực và trọng lượng:
@@ -117,6 +135,7 @@ a) Trọng lực là đại lượng vectơ. (Đ)
 b) Trọng lượng của một vật luôn có giá trị như nhau ở mọi nơi. (S)
 c) Trọng lượng của vật có thể đo bằng cân lò xo. (Đ)
 d) Trọng lực tác dụng lên vật có điểm đặt tại trọng tâm của vật. (Đ)
+Lời giải: Trọng lượng P = mg thay đổi theo nơi đặt vật vì g thay đổi.
 
 Câu 2. Một nhà du hành có khối lượng 60 kg. Gia tốc rơi tự do trên Trái Đất là 9,8 m/s², trên Mặt Trăng là 1,6 m/s².
 a) Trọng lượng của nhà du hành trên Trái Đất là 588 N. (Đ)
@@ -130,28 +149,35 @@ a) Khi quả nặng đứng yên, lực căng dây tác dụng lên quả nặng
 b) Khi quả nặng đứng yên, dây tác dụng lên tay một lực hướng xuống. (Đ)
 c) Lực căng dây tác dụng lên quả nặng hướng thẳng đứng xuống dưới. (S)
 d) Nếu dây chỉ chịu được lực căng tối đa 1,5 N thì dây bị đứt khi treo quả nặng đứng yên. (Đ)
+Lời giải: T = mg = 2 N; quả nặng kéo dây (và tay) xuống. Lực căng lên quả nặng hướng lên. 2 N > 1,5 N nên dây đứt.
 
 Câu 4. Một bạn cắt các tấm bìa đồng chất, phẳng, mỏng hình chữ nhật, hình tròn và một tấm hình dạng bất kì để tìm trọng tâm.
 a) Trọng tâm tấm bìa hình chữ nhật nằm tại giao điểm hai đường chéo. (Đ)
 b) Trọng tâm tấm bìa hình tròn nằm tại tâm hình tròn. (Đ)
 c) Với tấm bìa hình dạng bất kì, không thể xác định được trọng tâm. (S)
 d) Khi treo tấm bìa đứng yên bằng một sợi dây, trọng lực và lực căng dây cân bằng nhau. (Đ)
+Lời giải: Vật bất kì vẫn tìm được trọng tâm bằng cách treo ở hai điểm khác nhau.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật có khối lượng 2,5 kg ở nơi có g = 10 m/s². Trọng lượng của vật là bao nhiêu niutơn?
 Đáp án: 25
+Lời giải: P = mg = 2,5 × 10 = 25 N.
 
 Câu 2. Một vật trên Trái Đất có trọng lượng 98 N, ở nơi g = 9,8 m/s². Khối lượng của vật là bao nhiêu kilôgam?
 Đáp án: 10
+Lời giải: $m = \dfrac{98}{9{,}8} = 10$ kg.
 
 Câu 3. Một vật có khối lượng 2 kg ở nơi có g = 9,78 m/s². Trọng lượng của vật là bao nhiêu niutơn? (Làm tròn đến hàng phần mười.)
 Đáp án: 19,6|19.6
+Lời giải: P = 2 × 9,78 = 19,56 ≈ 19,6 N.
 
 Câu 4. Một chậu cây khối lượng 3,5 kg treo đứng yên bằng sợi dây thẳng đứng; lấy g = 10 m/s². Lực căng dây có độ lớn bao nhiêu niutơn?
 Đáp án: 35
+Lời giải: Vật đứng yên nên lực căng cân bằng trọng lực: T = 3,5 × 10 = 35 N.
 
 Câu 5. Một sợi dây chịu lực căng tối đa 45 N. Lấy g = 10 m/s². Treo thẳng đứng đứng yên được vật nặng có khối lượng tối đa bao nhiêu kilôgam?
 Đáp án: 4,5|4.5
+Lời giải: $m = \dfrac{45}{10} = 4{,}5$ kg.
 
 Câu 6. Một vật khối lượng 2 kg treo vào sợi dây thẳng đứng, đang đi lên chậm dần đều với gia tốc có độ lớn 3 m/s². Lấy g = 10 m/s². Lực căng của dây có độ lớn bao nhiêu niutơn?
 Đáp án: 14

@@ -8,108 +8,126 @@ Câu 1. Theo định luật 2 Newton, 1 N là độ lớn của lực gây ra
 B. vận tốc 1 m/s cho vật 1 kg.
 C. gia tốc 1 m/s² cho vật 1 g.
 D. gia tốc 10 m/s² cho vật 1 kg.
+Lời giải: 1 N gây gia tốc 1 m/s² cho vật 1 kg, theo hướng của lực.
 
 Câu 2. Từ định luật 2 Newton, độ lớn hợp lực tác dụng lên vật được tính bằng
 A. $F = \dfrac{a}{m}$.
 B. $F = \dfrac{m}{a}$.
 *C. $F = m.a$.
 D. $F = m + a$.
+Lời giải: Từ a = F/m suy ra F = m.a.
 
 Câu 3. Lúc đầu, khối lượng chỉ được hiểu là đại lượng chỉ lượng chất chứa trong vật. Theo định luật 2 Newton, khối lượng còn là đại lượng
 A. chỉ vận tốc của vật.
 *B. đặc trưng cho mức quán tính của vật.
 C. chỉ hướng chuyển động.
 D. chỉ lực tác dụng.
+Lời giải: Khối lượng còn đặc trưng cho mức quán tính của vật.
 
 Câu 4. Khi đẩy một xe hàng với lực không đổi, xe càng chở nặng thì
 A. gia tốc càng lớn.
 *B. gia tốc càng nhỏ.
 C. vận tốc không đổi.
 D. xe không chuyển động.
+Lời giải: Lực không đổi, xe càng nặng thì gia tốc càng nhỏ.
 
 Câu 5. Một vật khối lượng 0,2 kg chịu tác dụng của hợp lực 1 N. Gia tốc của vật là
 A. 0,2 m/s².
 B. 1,2 m/s².
 C. 2 m/s².
 *D. 5 m/s².
+Lời giải: $a = \dfrac{F}{m} = \dfrac{1}{0{,}2} = 5$ m/s².
 
 Câu 6. Một vật khối lượng 50 kg chuyển động với gia tốc 0,2 m/s². Hợp lực tác dụng lên vật là
 *A. 10 N.
 B. 250 N.
 C. 50,2 N.
 D. 0,004 N.
+Lời giải: F = m.a = 50 × 0,2 = 10 N.
 
 Câu 7. Một xe đồ chơi chịu hợp lực 20 N thì có gia tốc 0,4 m/s². Dưới tác dụng của hợp lực 30 N, gia tốc của xe là
 A. 0,27 m/s².
 *B. 0,6 m/s².
 C. 1,2 m/s².
 D. 0,8 m/s².
+Lời giải: $m = \dfrac{20}{0{,}4} = 50$ kg; $a' = \dfrac{30}{50} = 0{,}6$ m/s².
 
 Câu 8. Khối lượng của vật tăng gấp đôi, lực tác dụng giữ nguyên. Gia tốc của vật
 A. tăng gấp đôi.
 *B. giảm một nửa.
 C. không đổi.
 D. tăng gấp 4.
+Lời giải: a tỉ lệ nghịch với m: m gấp đôi thì a giảm một nửa.
 
 Câu 9. Khối lượng là đại lượng
 A. vectơ, có hướng của gia tốc.
 *B. vô hướng, dương, không đổi đối với mỗi vật và có tính chất cộng được.
 C. có thể âm.
 D. thay đổi theo vận tốc của vật trong cơ học thông thường.
+Lời giải: Khối lượng là đại lượng vô hướng, dương, không đổi với mỗi vật và cộng được.
 
 Câu 10. Trong thí nghiệm minh hoạ định luật 2 Newton, khối lượng của hệ khi treo n quả nặng (mỗi quả khối lượng m) vào xe trượt khối lượng M là
 A. M.
 B. n.m.
 *C. M + n.m.
 D. M − n.m.
+Lời giải: Khối lượng có tính cộng được: M + n.m.
 
 Câu 11. Trong thí nghiệm trên, hai cổng quang điện cách nhau 0,5 m; xe xuất phát không vận tốc đầu tại cổng 1 và đi đến cổng 2 hết 0,5 s. Gia tốc của xe là
 A. 2 m/s².
 *B. 4 m/s².
 C. 1 m/s².
 D. 0,25 m/s².
+Lời giải: $a = \dfrac{2d}{t^2} = \dfrac{2 \cdot 0{,}5}{0{,}5^2} = 4$ m/s².
 
 Câu 12. Có thể xác định gia tốc trong thí nghiệm theo công thức $a = \dfrac{v_2^2 - v_1^2}{2d}$, trong đó $v_1$, $v_2$ là
 A. vận tốc trung bình của xe.
 *B. vận tốc tức thời của xe khi đi qua hai cổng quang điện.
 C. vận tốc của các quả nặng lúc thả.
 D. vận tốc của bơm khí.
+Lời giải: v₁, v₂ là vận tốc tức thời của xe khi qua hai cổng quang điện.
 
 Câu 13. Đồ thị gia tốc a theo $\dfrac{1}{m}$ (với lực F không đổi) là
 *A. đường thẳng đi qua gốc toạ độ.
 B. đường nằm ngang.
 C. đường parabol.
 D. đường thẳng đi xuống.
+Lời giải: F không đổi thì $a = F \cdot \dfrac{1}{m}$ tỉ lệ với $\dfrac{1}{m}$: đường thẳng qua gốc.
 
 Câu 14. Một vật khối lượng 2 kg chịu tác dụng của hai lực cùng phương, cùng chiều 3 N và 5 N. Gia tốc của vật là
 A. 1 m/s².
 *B. 4 m/s².
 C. 16 m/s².
 D. 8 m/s².
+Lời giải: $a = \dfrac{F}{m} = \dfrac{3 + 5}{2} = 4$ m/s².
 
 Câu 15. Một vật khối lượng 4 kg chịu tác dụng của hai lực vuông góc 12 N và 16 N. Gia tốc của vật là
 A. 7 m/s².
 B. 1 m/s².
 *C. 5 m/s².
 D. 20 m/s².
+Lời giải: Hợp lực $\sqrt{12^2 + 16^2} = 20$ N; $a = \dfrac{20}{4} = 5$ m/s².
 
 Câu 16. Một quả bóng khối lượng 0,5 kg đang nằm yên bị đá với lực 100 N, thời gian tác dụng 0,05 s. Tốc độ quả bóng bay đi là
 A. 2,5 m/s.
 B. 5 m/s.
 *C. 10 m/s.
 D. 200 m/s.
+Lời giải: $a = \dfrac{100}{0{,}5} = 200$ m/s²; v = at = 200 × 0,05 = 10 m/s.
 
 Câu 17. Một vật có khối lượng 3 kg đang đứng yên thì chịu hợp lực 6 N trong 4 s. Vận tốc của vật cuối khoảng thời gian đó là
 A. 2 m/s.
 *B. 8 m/s.
 C. 24 m/s.
 D. 4,5 m/s.
+Lời giải: $a = \dfrac{6}{3} = 2$ m/s²; v = at = 2 × 4 = 8 m/s.
 
 Câu 18. Hai vật A, B chịu cùng một hợp lực; gia tốc của A gấp 3 lần gia tốc của B. Khối lượng của A so với B
 A. lớn gấp 3 lần.
 *B. bằng một phần ba.
 C. bằng nhau.
 D. lớn gấp 9 lần.
+Lời giải: Cùng lực, m tỉ lệ nghịch với a: a_A gấp 3 thì m_A bằng một phần ba m_B.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một máy bay khối lượng 60 tấn được động cơ tạo hợp lực đẩy 120 000 N trên đường băng, xuất phát từ trạng thái đứng yên.
@@ -124,12 +142,14 @@ a) Hợp lực tác dụng lên vật có độ lớn 5 N. (Đ)
 b) Gia tốc của vật có độ lớn 2,5 m/s². (Đ)
 c) Gia tốc của vật cùng hướng với lực 4 N. (S)
 d) Gia tốc của vật cùng hướng với hợp lực của hai lực. (Đ)
+Lời giải: $F = \sqrt{3^2 + 4^2} = 5$ N, $a = \dfrac{5}{2} = 2{,}5$ m/s². Gia tốc cùng hướng hợp lực, không cùng hướng lực 4 N.
 
 Câu 3. Kết quả thí nghiệm với lực kéo không đổi F = 1 N: khối lượng hệ 0,25 kg; 0,5 kg; 1 kg cho gia tốc lần lượt 4 m/s²; 2 m/s²; 1 m/s².
 a) Gia tốc tỉ lệ nghịch với khối lượng của hệ. (Đ)
 b) Đồ thị a theo $\dfrac{1}{m}$ là đường thẳng qua gốc toạ độ. (Đ)
 c) Tích m.a luôn bằng 1 N. (Đ)
 d) Khối lượng hệ càng lớn thì gia tốc càng lớn. (S)
+Lời giải: m.a = 0,25 × 4 = 0,5 × 2 = 1 × 1 = 1 N: a tỉ lệ nghịch với m; khối lượng lớn thì gia tốc nhỏ.
 
 Câu 4. Một xe tải khối lượng 5 tấn đang chạy với tốc độ 20 m/s thì hãm phanh, chuyển động chậm dần đều với lực hãm (hợp lực) 10 000 N.
 a) Độ lớn gia tốc của xe là 2 m/s². (Đ)
@@ -141,12 +161,15 @@ Lời giải: a = −2 m/s²; t = 10 s; $s = \dfrac{20^2}{2\cdot 2} = 100$ m.
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật khối lượng 0,8 kg chịu tác dụng của hợp lực 4 N. Gia tốc của vật là bao nhiêu m/s²?
 Đáp án: 5
+Lời giải: $a = \dfrac{F}{m} = \dfrac{4}{0{,}8} = 5$ m/s².
 
 Câu 2. Một xe khối lượng 1,2 tấn tăng tốc với gia tốc 0,5 m/s². Hợp lực tác dụng lên xe là bao nhiêu niutơn?
 Đáp án: 600
+Lời giải: 1,2 tấn = 1 200 kg; F = m.a = 1 200 × 0,5 = 600 N.
 
 Câu 3. Lực 18 N gây cho vật gia tốc 6 m/s². Khối lượng của vật là bao nhiêu kilôgam?
 Đáp án: 3
+Lời giải: $m = \dfrac{F}{a} = \dfrac{18}{6} = 3$ kg.
 
 Câu 4. Một vật khối lượng 4 kg đang chuyển động với vận tốc 2 m/s thì chịu hợp lực 8 N cùng hướng chuyển động. Vận tốc của vật sau 5 s là bao nhiêu m/s?
 Đáp án: 12
