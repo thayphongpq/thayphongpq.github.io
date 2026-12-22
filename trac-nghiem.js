@@ -24,10 +24,12 @@
   function dongChu(doan) {
     doan = doan.replace(/^\n+|\n+$/g, "");
     if (!doan) return "";
-    return esc(doan)
-      .replace(/`([^`\n]+)`/g, "<code>$1</code>")
-      .replace(/\*\*([^*\n]+)\*\*/g, "<b>$1</b>")
-      .replace(/\n/g, "<br>");
+    // Mã trong `...` giữ nguyên văn (không đổi ** thành chữ đậm). Chữ đậm chỉ khi **chữ** sát dấu,
+    // nên phép luỹ thừa có dấu cách như 2 ** 2 ** 3 vẫn hiện đúng.
+    return doan.split(/(`[^`\n]+`)/).map(function (m, i) {
+      if (i % 2) return "<code>" + esc(m.slice(1, -1)) + "</code>";
+      return esc(m).replace(/(^|[^\w*])\*\*(?=\S)([^*\n]*?\S)\*\*(?![\w*])/g, "$1<b>$2</b>");
+    }).join("").replace(/\n/g, "<br>");
   }
   // Đổi chữ trong đề thành HTML: giữ xuống dòng, `mã`, **đậm** và khối ```ngôn-ngữ ... ```.
   // Dấu $ nằm trong mã được giữ nguyên (KaTeX bỏ qua thẻ <pre>, <code>).
