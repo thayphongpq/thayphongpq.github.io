@@ -8,108 +8,126 @@ A. Chuyển động của viên bi rơi tự do.
 *B. Chuyển động của một điểm trên cánh quạt đang quay.
 C. Chuyển động của ô tô trên đường thẳng.
 D. Chuyển động của quả bóng ném xiên.
+Lời giải: Mỗi điểm trên cánh quạt quay quanh trục theo đường tròn.
 
 Câu 2. Để xác định vị trí của vật chuyển động tròn, có thể dựa vào
 A. khối lượng của vật.
 *B. quãng đường đi s (độ dài cung tròn) hoặc độ dịch chuyển góc θ tính từ vị trí ban đầu.
 C. nhiệt độ của vật.
 D. thể tích của vật.
+Lời giải: Vị trí xác định bằng độ dài cung s hoặc độ dịch chuyển góc θ từ vị trí ban đầu.
 
 Câu 3. Góc 60° bằng
 A. π/6 rad.
 *B. π/3 rad.
 C. π/2 rad.
 D. 2π/3 rad.
+Lời giải: $60^\circ = \dfrac{180^\circ}{3} = \dfrac{\pi}{3}$ rad.
 
 Câu 4. 1 rad xấp xỉ bằng
 A. 1°.
 B. 3,14°.
 *C. 57,3°.
 D. 90°.
+Lời giải: $1 \text{ rad} = \dfrac{180^\circ}{\pi} \approx 57{,}3^\circ$.
 
 Câu 5. Đơn vị thường dùng của tốc độ góc là
 A. m/s.
 *B. rad/s.
 C. Hz.
 D. vòng.
+Lời giải: $\omega = \dfrac{\theta}{t}$ nên đơn vị là rad/s.
 
 Câu 6. Tần số của chuyển động tròn đều là
 A. thời gian quay hết một vòng.
 *B. số vòng vật đi được trong một giây.
 C. góc quét được trong một giây.
 D. quãng đường đi được trong một giây.
+Lời giải: Tần số là số vòng đi được trong một giây.
 
 Câu 7. Một vật chuyển động tròn đều với tần số 50 Hz. Chu kì của chuyển động là
 *A. 0,02 s.
 B. 50 s.
 C. 0,2 s.
 D. 2 s.
+Lời giải: $T = \dfrac{1}{50} = 0{,}02$ s.
 
 Câu 8. Liên hệ giữa tốc độ góc và tần số là
 A. $\omega = \dfrac{f}{2\pi}$.
 *B. $\omega = 2\pi f$.
 C. $\omega = \dfrac{2\pi}{f}$.
 D. $\omega = f$.
+Lời giải: $\omega = \dfrac{2\pi}{T} = 2\pi f$.
 
 Câu 9. Liên hệ giữa tốc độ v, chu kì T và bán kính r của vật chuyển động tròn đều là
 A. $v = \dfrac{T}{2\pi r}$.
 B. $v = 2\pi r T$.
 *C. $v = \dfrac{2\pi r}{T}$.
 D. $v = \dfrac{r}{T}$.
+Lời giải: Một vòng dài $2\pi r$ đi trong T: $v = \dfrac{2\pi r}{T}$.
 
 Câu 10. Tốc độ góc của kim giây đồng hồ xấp xỉ bằng
 *A. 0,105 rad/s.
 B. 6,28 rad/s.
 C. 1,75.10⁻³ rad/s.
 D. 60 rad/s.
+Lời giải: $\omega = \dfrac{2\pi}{60} \approx 0{,}105$ rad/s.
 
 Câu 11. Một vật chuyển động tròn đều với tốc độ góc 4 rad/s. Độ dịch chuyển góc của vật trong 2 s là
 A. 2 rad.
 *B. 8 rad.
 C. 0,5 rad.
 D. 6 rad.
+Lời giải: $\theta = \omega t = 4 \cdot 2 = 8$ rad.
 
 Câu 12. Một vật chuyển động tròn trên đường tròn bán kính 0,5 m có độ dịch chuyển góc 3 rad. Quãng đường vật đi được là
 A. 6 m.
 *B. 1,5 m.
 C. 3,5 m.
 D. 0,17 m.
+Lời giải: $s = \theta r = 3 \cdot 0{,}5 = 1{,}5$ m.
 
 Câu 13. Một bánh xe bán kính 0,4 m quay đều với tốc độ góc 10 rad/s. Tốc độ của một điểm trên vành bánh xe là
 A. 25 m/s.
 B. 10,4 m/s.
 *C. 4 m/s.
 D. 0,04 m/s.
+Lời giải: $v = \omega r = 10 \cdot 0{,}4 = 4$ m/s.
 
 Câu 14. Một đĩa quay đều 120 vòng mỗi phút. Tần số quay của đĩa là
 A. 120 Hz.
 *B. 2 Hz.
 C. 0,5 Hz.
 D. 60 Hz.
+Lời giải: $f = \dfrac{120}{60} = 2$ Hz.
 
 Câu 15. Trên một đĩa tròn đang quay đều, một điểm ở mép đĩa và một điểm ở gần tâm đĩa có
 A. cùng tốc độ.
 *B. cùng tốc độ góc.
 C. cùng bán kính quỹ đạo.
 D. cùng quãng đường đi được trong cùng thời gian.
+Lời giải: Mọi điểm trên đĩa quay cùng góc trong cùng thời gian nên cùng tốc độ góc.
 
 Câu 16. Trong chuyển động tròn, vectơ vận tốc tức thời tại mỗi điểm
 A. hướng vào tâm.
 B. hướng ra xa tâm.
 *C. vuông góc với bán kính tại điểm đó.
 D. song song với bán kính.
+Lời giải: Vận tốc tức thời tiếp tuyến với đường tròn nên vuông góc với bán kính.
 
 Câu 17. Độ dịch chuyển góc của kim giờ từ 12 giờ đến 15 giờ 30 phút là
 A. π/2 rad.
 *B. 7π/12 rad.
 C. 7π/6 rad.
 D. π rad.
+Lời giải: 3,5 giờ; mỗi giờ kim giờ quay $\dfrac{\pi}{6}$: $\theta = 3{,}5 \cdot \dfrac{\pi}{6} = \dfrac{7\pi}{12}$ rad.
 
 Câu 18. Phát biểu nào sau đây về tốc độ và vận tốc trong chuyển động tròn đều là đúng?
 *A. Tốc độ là đại lượng không đổi; vận tốc là đại lượng vectơ có hướng luôn thay đổi.
 B. Tốc độ và vận tốc đều không đổi.
 C. Tốc độ thay đổi, vận tốc không đổi.
 D. Tốc độ và vận tốc đều bằng 0.
+Lời giải: Tốc độ không đổi; vận tốc là vectơ, hướng tiếp tuyến luôn đổi.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Roto của một tổ máy thuỷ điện quay đều 125 vòng mỗi phút. Xét một điểm trên roto cách trục quay 2 m.
@@ -131,28 +149,36 @@ a) Tốc độ của vật không đổi. (Đ)
 b) Quãng đường vật đi được tỉ lệ thuận với thời gian chuyển động. (Đ)
 c) Tốc độ góc của vật không đổi. (Đ)
 d) Chu kì của chuyển động thay đổi theo thời gian. (S)
+Lời giải: Tròn đều: tốc độ và tốc độ góc không đổi, quãng đường s = vt tỉ lệ với thời gian, chu kì không đổi.
 
 Câu 4. Một chiếc đu quay có bán kính 10 m quay đều với chu kì 40 s. Lấy π = 3,14.
 a) Tốc độ góc của đu quay là 0,157 rad/s. (Đ)
 b) Tốc độ của một ca-bin ở mép đu quay là 1,57 m/s. (Đ)
 c) Trong 10 s, đu quay quay được 1/4 vòng. (Đ)
 d) Tần số quay của đu quay là 40 Hz. (S)
+Lời giải: ω = 2π/40 = 0,157 rad/s; v = ωr = 1,57 m/s; 10 s là T/4 nên quay 1/4 vòng. Tần số f = 1/40 = 0,025 Hz.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Góc 45° bằng bao nhiêu rađian? (Lấy π = 3,14; làm tròn đến hàng phần trăm.)
 Đáp án: 0,79|0.79
+Lời giải: $45^\circ = \dfrac{\pi}{4} = \dfrac{3{,}14}{4} \approx 0{,}79$ rad.
 
 Câu 2. Góc 2 rad bằng bao nhiêu độ? (Lấy π = 3,14; làm tròn đến hàng đơn vị.)
 Đáp án: 115
+Lời giải: $2 \text{ rad} = 2 \cdot \dfrac{180^\circ}{3{,}14} \approx 115^\circ$.
 
 Câu 3. Một vật chuyển động tròn đều với tần số 50 Hz. Chu kì là bao nhiêu giây?
 Đáp án: 0,02|0.02
+Lời giải: $T = \dfrac{1}{50} = 0{,}02$ s.
 
 Câu 4. Một vật chuyển động tròn đều với tốc độ góc 3 rad/s trên đường tròn bán kính 0,2 m. Tốc độ của vật là bao nhiêu m/s?
 Đáp án: 0,6|0.6
+Lời giải: $v = \omega r = 3 \cdot 0{,}2 = 0{,}6$ m/s.
 
 Câu 5. Một động cơ quay đều 300 vòng mỗi phút. Tốc độ góc của trục động cơ là bao nhiêu rad/s? (Lấy π = 3,14.)
 Đáp án: 31,4|31.4
+Lời giải: $f = \dfrac{300}{60}$ Hz; $\omega = 2\pi f = 2 \cdot 3{,}14 \cdot 5 = 31{,}4$ rad/s.
 
 Câu 6. Một vật chuyển động tròn đều với tốc độ 6 m/s trên đường tròn bán kính 1,5 m. Tốc độ góc của vật là bao nhiêu rad/s?
 Đáp án: 4
+Lời giải: $\omega = \dfrac{v}{r} = \dfrac{6}{1{,}5} = 4$ rad/s.

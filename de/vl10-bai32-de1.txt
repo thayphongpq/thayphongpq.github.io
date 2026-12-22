@@ -8,108 +8,126 @@ Câu 1. Lực hướng tâm là
 B. lực hướng ra xa tâm quỹ đạo.
 C. lực có phương tiếp tuyến với quỹ đạo.
 D. trọng lực của vật.
+Lời giải: Lực hướng tâm là lực hoặc hợp lực hướng vào tâm, giữ vật chuyển động tròn đều.
 
 Câu 2. Gia tốc hướng tâm của vật chuyển động tròn đều có hướng
 A. tiếp tuyến với quỹ đạo.
 *B. hướng vào tâm quỹ đạo.
 C. hướng ra xa tâm.
 D. cùng hướng với vận tốc.
+Lời giải: Vận tốc chỉ đổi hướng; gia tốc hướng tâm luôn hướng vào tâm quỹ đạo.
 
 Câu 3. Biểu thức tính độ lớn gia tốc hướng tâm là
 *A. $a_{ht} = \dfrac{v^2}{r} = \omega^2 r$.
 B. $a_{ht} = \dfrac{v}{r} = \omega r$.
 C. $a_{ht} = v^2 r$.
 D. $a_{ht} = \dfrac{\omega}{r}$.
+Lời giải: $a_{ht} = \dfrac{v^2}{r} = \omega^2 r$ (vì $v = \omega r$).
 
 Câu 4. Biểu thức tính độ lớn lực hướng tâm là
 A. $F_{ht} = m v r$.
 *B. $F_{ht} = \dfrac{m v^2}{r}$.
 C. $F_{ht} = \dfrac{m r}{v^2}$.
 D. $F_{ht} = m \omega r$.
+Lời giải: $F_{ht} = ma_{ht} = \dfrac{mv^2}{r}$.
 
 Câu 5. Buộc cái tẩy vào sợi dây rồi quay cho tẩy chuyển động tròn đều trong mặt phẳng nằm ngang. Lực đóng vai trò lực hướng tâm là
 A. trọng lực tác dụng lên cái tẩy.
 B. lực cản của không khí.
 *C. lực căng dây hướng vào tâm quỹ đạo.
 D. lực đẩy của tay.
+Lời giải: Dây kéo tẩy về phía tay (tâm), nên lực căng dây là lực hướng tâm.
 
 Câu 6. Cái tẩy đang chuyển động tròn thì ta buông tay ra. Cái tẩy sẽ
 A. tiếp tục chuyển động tròn.
 B. rơi thẳng đứng xuống đất ngay.
 *C. văng ra theo phương tiếp tuyến với quỹ đạo, theo hướng vận tốc tại điểm buông.
 D. bay theo bán kính ra xa tâm.
+Lời giải: Buông tay thì mất lực hướng tâm, tẩy chuyển động theo quán tính theo hướng vận tốc lúc đó, tức tiếp tuyến.
 
 Câu 7. Lực duy trì chuyển động gần tròn của Trái Đất quanh Mặt Trời là
 A. lực ma sát.
 *B. lực hấp dẫn của Mặt Trời tác dụng lên Trái Đất.
 C. lực đẩy Archimedes.
 D. lực đàn hồi.
+Lời giải: Lực hấp dẫn của Mặt Trời giữ Trái Đất chuyển động gần tròn.
 
 Câu 8. Một vệ tinh nhân tạo chuyển động tròn đều quanh Trái Đất. Lực hướng tâm tác dụng lên vệ tinh là
 *A. lực hấp dẫn của Trái Đất.
 B. lực đẩy của động cơ.
 C. lực cản của không khí.
 D. lực ma sát.
+Lời giải: Lực hấp dẫn của Trái Đất đóng vai trò lực hướng tâm.
 
 Câu 9. Một vật chuyển động tròn đều với tốc độ 4 m/s trên đường tròn bán kính 2 m. Gia tốc hướng tâm của vật là
 A. 2 m/s².
 *B. 8 m/s².
 C. 16 m/s².
 D. 32 m/s².
+Lời giải: $a_{ht} = \dfrac{v^2}{r} = \dfrac{4^2}{2} = 8$ m/s².
 
 Câu 10. Một vật chuyển động tròn đều với tốc độ góc 3 rad/s trên đường tròn bán kính 0,5 m. Gia tốc hướng tâm của vật là
 A. 1,5 m/s².
 B. 3 m/s².
 *C. 4,5 m/s².
 D. 18 m/s².
+Lời giải: $a_{ht} = \omega^2 r = 3^2 \cdot 0{,}5 = 4{,}5$ m/s².
 
 Câu 11. Một vật khối lượng 0,2 kg chuyển động tròn đều với tốc độ 2 m/s trên đường tròn bán kính 0,5 m. Lực hướng tâm tác dụng lên vật là
 A. 0,8 N.
 *B. 1,6 N.
 C. 4 N.
 D. 0,4 N.
+Lời giải: $F_{ht} = \dfrac{mv^2}{r} = \dfrac{0{,}2 \cdot 2^2}{0{,}5} = 1{,}6$ N.
 
 Câu 12. Một vệ tinh nhân tạo chuyển động tròn đều quanh Trái Đất với bán kính quỹ đạo 7 000 km và tốc độ 7,57 km/s. Gia tốc hướng tâm của vệ tinh xấp xỉ bằng
 A. 1,08 m/s².
 *B. 8,19 m/s².
 C. 9,8 m/s².
 D. 819 m/s².
+Lời giải: $a_{ht} = \dfrac{(7570)^2}{7 \cdot 10^6} \approx 8{,}19$ m/s².
 
 Câu 13. Ô tô chuyển động tròn đều trên đoạn đường cong nằm ngang. Lực đóng vai trò lực hướng tâm là
 A. trọng lực.
 B. phản lực của mặt đường.
 *C. lực ma sát nghỉ của mặt đường lên bánh xe.
 D. lực kéo của động cơ.
+Lời giải: Trên đường nằm ngang, ma sát nghỉ giữa bánh xe và mặt đường hướng vào tâm cung đường.
 
 Câu 14. Ở các đoạn đường cong, mặt đường được làm nghiêng về phía tâm để
 *A. hợp lực của trọng lực và phản lực của mặt đường góp phần tạo ra lực hướng tâm.
 B. xe chạy chậm lại.
 C. trọng lực tăng lên.
 D. giảm lực hướng tâm cần thiết.
+Lời giải: Mặt đường nghiêng làm hợp lực của trọng lực và phản lực hướng vào tâm, góp phần tạo lực hướng tâm.
 
 Câu 15. Các phương tiện giao thông phải giảm tốc độ khi vào đoạn đường cong vì
 A. lực hướng tâm cần thiết không phụ thuộc tốc độ.
 *B. tốc độ càng lớn thì lực hướng tâm cần thiết càng lớn, xe dễ bị trượt ra khỏi đường.
 C. đường cong luôn dốc.
 D. tốc độ lớn làm trọng lực giảm.
+Lời giải: $F_{ht} = \dfrac{mv^2}{r}$ tăng theo v², ma sát không đủ thì xe trượt ra ngoài.
 
 Câu 16. Thành thùng giặt của máy giặt có nhiều lỗ thủng nhằm
 A. làm thùng nhẹ hơn.
 *B. khi thùng quay nhanh, nước không được giữ chuyển động tròn, văng ra ngoài qua các lỗ (chuyển động li tâm).
 C. làm quần áo quay chậm lại.
 D. cho không khí vào để làm khô.
+Lời giải: Khi quay nhanh, lực bám không đủ giữ nước chuyển động tròn nên nước văng ra qua các lỗ.
 
 Câu 17. Giữ nguyên bán kính quỹ đạo, nếu tốc độ của vật chuyển động tròn đều tăng gấp đôi thì gia tốc hướng tâm
 A. tăng gấp đôi.
 *B. tăng gấp bốn.
 C. không đổi.
 D. giảm một nửa.
+Lời giải: $a_{ht} = \dfrac{v^2}{r}$: v tăng 2 lần thì $a_{ht}$ tăng 4 lần.
 
 Câu 18. Trong thực tế người ta làm cầu vồng lên chứ không làm cầu võng xuống vì khi xe đi qua điểm cao nhất của cầu vồng lên, áp lực của xe lên mặt cầu
 *A. nhỏ hơn trọng lượng của xe.
 B. lớn hơn trọng lượng của xe.
 C. bằng 0 trong mọi trường hợp.
 D. bằng hai lần trọng lượng của xe.
+Lời giải: Ở đỉnh cầu vồng: $P - N = \dfrac{mv^2}{r}$ ⇒ $N < P$, cầu chịu áp lực nhỏ hơn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một vật nhỏ khối lượng 0,5 kg buộc vào sợi dây dài 0,8 m, chuyển động tròn đều trên mặt bàn nằm ngang nhẵn quanh đầu dây cố định, với tốc độ 4 m/s.
@@ -131,6 +149,7 @@ a) Chu kì quay của Mặt Trăng xấp xỉ 2,35.10⁶ s. (Đ)
 b) Tốc độ góc của Mặt Trăng xấp xỉ 2,67.10⁻⁶ rad/s. (Đ)
 c) Gia tốc hướng tâm của Mặt Trăng xấp xỉ 2,7.10⁻³ m/s². (Đ)
 d) Gia tốc hướng tâm của Mặt Trăng hướng ra xa Trái Đất. (S)
+Lời giải: T = 27,2 × 86 400 ≈ 2,35.10⁶ s; ω = 2π/T ≈ 2,67.10⁻⁶ rad/s; a = ω²r ≈ 2,7.10⁻³ m/s². Gia tốc hướng tâm hướng về Trái Đất.
 
 Câu 4. Một vật nhỏ khối lượng 0,1 kg đặt trên mặt bàn quay, cách trục quay 0,2 m; lực ma sát nghỉ cực đại giữa vật và mặt bàn là 0,8 N.
 a) Lực hướng tâm cần thiết để giữ vật chuyển động tròn là $m\omega^2 r$. (Đ)
@@ -142,15 +161,19 @@ Lời giải: ω²max = 0,8 : (0,1 . 0,2) = 40. Vượt quá thì vật trượt
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật chuyển động tròn đều với tốc độ 6 m/s trên đường tròn bán kính 3 m. Gia tốc hướng tâm của vật là bao nhiêu m/s²?
 Đáp án: 12
+Lời giải: $a_{ht} = \dfrac{v^2}{r} = \dfrac{6^2}{3} = 12$ m/s².
 
 Câu 2. Một vật chuyển động tròn đều với tốc độ góc 2 rad/s trên đường tròn bán kính 1,5 m. Gia tốc hướng tâm của vật là bao nhiêu m/s²?
 Đáp án: 6
+Lời giải: $a_{ht} = \omega^2 r = 2^2 \cdot 1{,}5 = 6$ m/s².
 
 Câu 3. Một vật khối lượng 2 kg chuyển động tròn đều với tốc độ 3 m/s trên đường tròn bán kính 0,9 m. Lực hướng tâm tác dụng lên vật là bao nhiêu niutơn?
 Đáp án: 20
+Lời giải: $F_{ht} = \dfrac{mv^2}{r} = \dfrac{2 \cdot 3^2}{0{,}9} = 20$ N.
 
 Câu 4. Một vật khối lượng 1 kg chuyển động tròn đều trên đường tròn bán kính 0,5 m dưới tác dụng của lực hướng tâm 50 N. Tốc độ của vật là bao nhiêu m/s?
 Đáp án: 5
+Lời giải: $v = \sqrt{\dfrac{F_{ht} r}{m}} = \sqrt{\dfrac{50 \cdot 0{,}5}{1}} = 5$ m/s.
 
 Câu 5. Kim phút của một chiếc đồng hồ dài 8 cm. Gia tốc hướng tâm của đầu kim là $x.10^{-7}$ m/s². Giá trị của x là bao nhiêu? (Lấy π = 3,14; làm tròn đến hàng phần trăm.)
 Đáp án: 2,43|2.43|2,44|2.44

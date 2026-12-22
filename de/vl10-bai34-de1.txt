@@ -8,108 +8,126 @@ Câu 1. Khối lượng riêng của một chất là
 B. trọng lượng của một đơn vị thể tích chất đó.
 C. thể tích của một đơn vị khối lượng chất đó.
 D. khối lượng của vật làm bằng chất đó.
+Lời giải: Khối lượng riêng là khối lượng của một đơn vị thể tích chất.
 
 Câu 2. Công thức tính khối lượng riêng là
 A. $\rho = m.V$.
 *B. $\rho = \dfrac{m}{V}$.
 C. $\rho = \dfrac{V}{m}$.
 D. $\rho = \dfrac{m}{g.V}$.
+Lời giải: $\rho = \dfrac{m}{V}$.
 
 Câu 3. Trong hệ SI, đơn vị của khối lượng riêng là
 A. N/m³.
 B. kg/m².
 *C. kg/m³.
 D. g/cm².
+Lời giải: Khối lượng (kg) chia thể tích (m³): kg/m³.
 
 Câu 4. 1 g/cm³ bằng
 A. 1 kg/m³.
 B. 10 kg/m³.
 C. 100 kg/m³.
 *D. 1 000 kg/m³.
+Lời giải: $1 \text{ g/cm}^3 = \dfrac{10^{-3} \text{ kg}}{10^{-6} \text{ m}^3} = 1000$ kg/m³.
 
 Câu 5. Áp lực là
 *A. lực ép có phương vuông góc với mặt bị ép.
 B. lực có phương song song với mặt bị ép.
 C. lực kéo vật chuyển động trên mặt bị ép.
 D. lực ma sát giữa vật và mặt bị ép.
+Lời giải: Áp lực là lực ép vuông góc với mặt bị ép.
 
 Câu 6. Công thức tính áp suất là
 A. $p = F_N.S$.
 *B. $p = \dfrac{F_N}{S}$.
 C. $p = \dfrac{S}{F_N}$.
 D. $p = \dfrac{F_N}{S^2}$.
+Lời giải: $p = \dfrac{F_N}{S}$.
 
 Câu 7. Đơn vị của áp suất là
 A. N.
 B. N.m.
 *C. Pa (1 Pa = 1 N/m²).
 D. kg/m³.
+Lời giải: Áp suất có đơn vị Pa, 1 Pa = 1 N/m².
 
 Câu 8. Một điểm nằm ở độ sâu h trong chất lỏng đứng yên có khối lượng riêng ρ; áp suất khí quyển trên mặt thoáng là $p_a$. Áp suất tại điểm đó là
 A. $p = \rho g h$.
 *B. $p = p_a + \rho g h$.
 C. $p = p_a - \rho g h$.
 D. $p = \dfrac{p_a}{\rho g h}$.
+Lời giải: $p = p_a + \rho g h$.
 
 Câu 9. Chất lỏng gây ra áp suất
 A. chỉ lên đáy bình.
 B. chỉ lên thành bình.
 C. chỉ theo phương thẳng đứng từ trên xuống.
 *D. theo mọi hướng, lên đáy bình, thành bình và các vật ở trong lòng nó.
+Lời giải: Chất lỏng gây áp suất theo mọi hướng: lên đáy, thành bình và vật trong lòng nó.
 
 Câu 10. Áp suất do chất lỏng đứng yên gây ra tại một điểm phụ thuộc vào
 A. thể tích chất lỏng trong bình.
 B. diện tích đáy bình.
 C. hình dạng của bình.
 *D. khối lượng riêng của chất lỏng và độ sâu của điểm đó.
+Lời giải: $p = \rho g h$ chỉ phụ thuộc khối lượng riêng và độ sâu, không phụ thuộc hình dạng bình.
 
 Câu 11. Xe tăng nặng hơn ô tô nhiều lần nhưng vẫn chạy được trên đất bùn, còn ô tô lại bị lún bánh, vì
 A. xe tăng có động cơ mạnh hơn.
 *B. xích của xe tăng có diện tích tiếp xúc với mặt đất lớn, nên áp suất lên mặt đất nhỏ.
 C. áp lực của xe tăng lên mặt đất nhỏ hơn của ô tô.
 D. ô tô chạy nhanh hơn xe tăng.
+Lời giải: Xích xe tăng có diện tích tiếp xúc lớn nên $p = \dfrac{F}{S}$ nhỏ, không bị lún.
 
 Câu 12. Một vật đặc có khối lượng 5,4 kg và thể tích 2 dm³. Khối lượng riêng của chất làm vật là
 A. 2,7 kg/m³.
 B. 10,8 kg/m³.
 *C. 2 700 kg/m³.
 D. 270 kg/m³.
+Lời giải: $\rho = \dfrac{m}{V} = \dfrac{5{,}4}{2 \cdot 10^{-3}} = 2700 \text{ kg/m}^3$.
 
 Câu 13. Khối lượng của 0,5 m³ dầu có khối lượng riêng 800 kg/m³ là
 A. 1 600 kg.
 *B. 400 kg.
 C. 800 kg.
 D. 40 kg.
+Lời giải: $m = \rho V = 800 \cdot 0{,}5 = 400 \text{ kg}$.
 
 Câu 14. Một cái hộp khối lượng 40 kg đặt trên sàn nằm ngang, diện tích mặt tiếp xúc là 0,2 m²; lấy g = 10 m/s². Áp suất của hộp lên sàn là
 A. 200 Pa.
 B. 80 Pa.
 *C. 2 000 Pa.
 D. 8 000 Pa.
+Lời giải: $p = \dfrac{F_N}{S} = \dfrac{40 \cdot 10}{0{,}2} = 2000$ Pa.
 
 Câu 15. Lấy g = 10 m/s², khối lượng riêng của nước 1 000 kg/m³. Áp suất do nước gây ra ở độ sâu 5 m là
 A. 5.10² Pa.
 B. 5.10³ Pa.
 *C. 5.10⁴ Pa.
 D. 5.10⁵ Pa.
+Lời giải: $p = \rho g h = 1000 \cdot 10 \cdot 5 = 5 \cdot 10^4 \text{ Pa}$.
 
 Câu 16. Hai điểm trong nước đứng yên nằm trên cùng một đường thẳng đứng, cách nhau 30 cm. Lấy g = 9,8 m/s², khối lượng riêng của nước 1 000 kg/m³. Độ chênh lệch áp suất giữa hai điểm là
 A. 294 Pa.
 *B. 2 940 Pa.
 C. 29 400 Pa.
 D. 3 000 Pa.
+Lời giải: $\Delta p = \rho g \Delta h = 1000 \cdot 9{,}8 \cdot 0{,}3 = 2940$ Pa.
 
 Câu 17. Người thợ lặn muốn lặn sâu dưới biển phải mặc bộ áo lặn chuyên dụng vì
 A. càng xuống sâu nước càng lạnh.
 *B. càng xuống sâu, áp suất của nước tác dụng lên cơ thể càng lớn.
 C. càng xuống sâu, khối lượng riêng của nước càng nhỏ.
 D. ở dưới sâu không có áp suất.
+Lời giải: Áp suất nước tăng theo độ sâu, xuống sâu cơ thể chịu áp suất rất lớn nên cần áo lặn.
 
 Câu 18. Lưỡi dao, lưỡi kéo thường được mài sắc để
 A. tăng áp lực lên vật cần cắt.
 *B. giảm diện tích bị ép, làm tăng áp suất lên vật cần cắt.
 C. tăng diện tích bị ép, làm giảm áp suất.
 D. giảm khối lượng của dao, kéo.
+Lời giải: Mài sắc làm giảm diện tích bị ép, cùng lực thì áp suất lớn hơn, cắt dễ hơn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một người khối lượng 60 kg đứng trên sàn nhà nằm ngang; diện tích tiếp xúc của mỗi bàn chân với sàn là 0,02 m²; lấy g = 10 m/s².
@@ -143,12 +161,15 @@ Lời giải: F = Δp.S = 2 000 . 0,04 = 80 N, hướng thẳng đứng lên tr�
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật đặc có khối lượng 1,56 kg và thể tích 200 cm³. Khối lượng riêng của chất làm vật là bao nhiêu g/cm³?
 Đáp án: 7,8|7.8
+Lời giải: $\rho = \dfrac{m}{V} = \dfrac{1560 \text{ g}}{200 \text{ cm}^3} = 7{,}8 \text{ g/cm}^3$.
 
 Câu 2. Một thùng hàng khối lượng 30 kg đặt trên sàn nằm ngang, diện tích mặt tiếp xúc là 0,25 m²; lấy g = 10 m/s². Áp suất của thùng hàng lên sàn là bao nhiêu Pa?
 Đáp án: 1200
+Lời giải: $p = \dfrac{F_N}{S} = \dfrac{30 \cdot 10}{0{,}25} = 1200$ Pa.
 
 Câu 3. Khối lượng riêng của nước biển là 1 030 kg/m³; lấy g = 10 m/s². Áp suất do nước biển gây ra ở độ sâu 10 m là bao nhiêu kPa?
 Đáp án: 103
+Lời giải: $p = \rho g h = 1030 \cdot 10 \cdot 10 = 103\,000 \text{ Pa} = 103 \text{ kPa}$.
 
 Câu 4. Một cái tủ khối lượng 80 kg có 4 chân, diện tích tiếp xúc của mỗi chân với sàn nằm ngang là 5 cm²; lấy g = 10 m/s². Áp suất của tủ lên sàn là bao nhiêu kPa?
 Đáp án: 400
@@ -156,6 +177,8 @@ Lời giải: p = 800 : (4 . 5.10⁻⁴) = 4.10⁵ Pa = 400 kPa.
 
 Câu 5. Trong một bể nước đứng yên, điểm A ở độ sâu 1,2 m, điểm B ở độ sâu 0,4 m; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Độ chênh lệch áp suất giữa A và B là bao nhiêu Pa?
 Đáp án: 8000
+Lời giải: $\Delta p = \rho g \Delta h = 1000 \cdot 10 \cdot (1{,}2 - 0{,}4) = 8000$ Pa.
 
 Câu 6. Một thùng đựng dầu có khối lượng riêng 800 kg/m³; áp suất do dầu gây ra ở đáy thùng là 4 000 Pa; lấy g = 10 m/s². Chiều cao cột dầu trong thùng là bao nhiêu xentimét?
 Đáp án: 50
+Lời giải: $h = \dfrac{p}{\rho g} = \dfrac{4000}{800 \cdot 10} = 0{,}5$ m $= 50$ cm.

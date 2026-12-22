@@ -8,108 +8,126 @@ A. theo quỹ đạo tròn có gia tốc bằng 0.
 *B. theo quỹ đạo tròn có tốc độ không thay đổi.
 C. theo quỹ đạo thẳng có tốc độ không đổi.
 D. theo quỹ đạo tròn có vận tốc không đổi.
+Lời giải: Chuyển động tròn đều: quỹ đạo tròn, tốc độ không đổi (vận tốc vẫn đổi hướng).
 
 Câu 2. Một rađian là
 *A. góc ở tâm chắn cung có độ dài bằng bán kính đường tròn.
 B. góc ở tâm chắn cung có độ dài bằng đường kính.
 C. góc bằng 1°.
 D. góc ở tâm chắn nửa đường tròn.
+Lời giải: 1 rad là góc ở tâm chắn cung dài bằng bán kính.
 
 Câu 3. Một vật chuyển động tròn đi được cung tròn dài s trên đường tròn bán kính r. Độ dịch chuyển góc của vật (tính bằng rad) là
 A. θ = s.r.
 *B. θ = s/r.
 C. θ = r/s.
 D. θ = 2πs.
+Lời giải: $\theta = \dfrac{s}{r}$ (rad).
 
 Câu 4. Một vòng tròn (360°) bằng
 A. π rad.
 *B. 2π rad.
 C. π/2 rad.
 D. 1 rad.
+Lời giải: Chu vi $2\pi r$ ứng với $\theta = \dfrac{2\pi r}{r} = 2\pi$ rad.
 
 Câu 5. Góc 180° bằng
 *A. π rad.
 B. 2π rad.
 C. π/2 rad.
 D. π/4 rad.
+Lời giải: $180^\circ = \dfrac{2\pi}{2} = \pi$ rad.
 
 Câu 6. Tốc độ góc trong chuyển động tròn đều được tính bằng
 A. $\omega = \theta . t$.
 *B. $\omega = \dfrac{\theta}{t}$.
 C. $\omega = \dfrac{t}{\theta}$.
 D. $\omega = \dfrac{s}{t}$.
+Lời giải: $\omega = \dfrac{\theta}{t}$.
 
 Câu 7. Liên hệ giữa tốc độ v, tốc độ góc ω và bán kính quỹ đạo r là
 A. $v = \dfrac{\omega}{r}$.
 *B. $v = \omega . r$.
 C. $v = \dfrac{r}{\omega}$.
 D. $v = \omega^2 r$.
+Lời giải: $s = \theta r$ nên $v = \dfrac{s}{t} = \omega r$.
 
 Câu 8. Chu kì của chuyển động tròn đều là
 *A. thời gian để vật quay hết một vòng tròn.
 B. số vòng vật quay được trong một giây.
 C. góc vật quét được trong một giây.
 D. quãng đường vật đi được trong một giây.
+Lời giải: Chu kì là thời gian vật quay hết một vòng.
 
 Câu 9. Đơn vị của tần số trong chuyển động tròn đều là
 A. rad/s.
 B. s.
 *C. Hz.
 D. m/s.
+Lời giải: Tần số là số vòng mỗi giây, đơn vị Hz.
 
 Câu 10. Liên hệ giữa chu kì T, tần số f và tốc độ góc ω là
 *A. $T = \dfrac{1}{f} = \dfrac{2\pi}{\omega}$.
 B. $T = f = \dfrac{\omega}{2\pi}$.
 C. $T = \dfrac{1}{f} = 2\pi\omega$.
 D. $T = 2\pi f$.
+Lời giải: Một vòng quét $2\pi$ trong thời gian T: $T = \dfrac{1}{f} = \dfrac{2\pi}{\omega}$.
 
 Câu 11. Trong chuyển động tròn, vectơ vận tốc tức thời tại mỗi điểm có phương
 A. trùng với bán kính.
 *B. trùng với tiếp tuyến của đường tròn tại điểm đó.
 C. thẳng đứng.
 D. hướng vào tâm.
+Lời giải: Vận tốc tức thời có phương tiếp tuyến với quỹ đạo tại điểm đó.
 
 Câu 12. Trong chuyển động tròn đều, vận tốc tức thời của vật
 A. không đổi cả độ lớn và hướng.
 *B. có độ lớn không đổi nhưng hướng luôn thay đổi.
 C. có độ lớn thay đổi, hướng không đổi.
 D. bằng 0.
+Lời giải: Tốc độ không đổi nhưng phương tiếp tuyến luôn đổi nên hướng vận tốc luôn đổi.
 
 Câu 13. Một vật chuyển động tròn trên đường tròn bán kính 2 m có độ dịch chuyển góc 1 rad. Quãng đường vật đi được là
 A. 1 m.
 *B. 2 m.
 C. 0,5 m.
 D. 6,28 m.
+Lời giải: $s = \theta r = 1 \cdot 2 = 2$ m.
 
 Câu 14. Độ dịch chuyển góc của kim giờ đồng hồ trong mỗi giờ là
 A. π/12 rad.
 *B. π/6 rad.
 C. π/3 rad.
 D. 2π rad.
+Lời giải: Kim giờ quay $2\pi$ trong 12 h: mỗi giờ $\dfrac{2\pi}{12} = \dfrac{\pi}{6}$ rad.
 
 Câu 15. Tốc độ góc của kim phút đồng hồ xấp xỉ bằng
 A. 0,105 rad/s.
 *B. 1,75.10⁻³ rad/s.
 C. 1,45.10⁻⁴ rad/s.
 D. 6,28 rad/s.
+Lời giải: $\omega = \dfrac{2\pi}{3600} \approx 1{,}75 \cdot 10^{-3}$ rad/s.
 
 Câu 16. Roto trong một tổ máy của nhà máy thuỷ điện Hoà Bình quay 125 vòng mỗi phút. Tốc độ góc của roto xấp xỉ bằng
 A. 125 rad/s.
 B. 2,08 rad/s.
 *C. 13,1 rad/s.
 D. 785 rad/s.
+Lời giải: $\omega = 2\pi \cdot \dfrac{125}{60} \approx 13{,}1$ rad/s.
 
 Câu 17. Hai điểm A và B trên cùng một kim giây đang quay đều, A gần trục quay hơn B. Nhận xét đúng là
 A. A có tốc độ góc lớn hơn B.
 B. A có tốc độ lớn hơn B.
 *C. A và B có cùng tốc độ góc, B có tốc độ lớn hơn A.
 D. A và B có cùng tốc độ.
+Lời giải: Cùng quay trên một kim nên cùng ω; v = ωr nên B xa trục hơn có tốc độ lớn hơn.
 
 Câu 18. Một vật chuyển động tròn đều, quay được 30 vòng trong 1 phút. Chu kì của chuyển động là
 A. 30 s.
 *B. 2 s.
 C. 0,5 s.
 D. 60 s.
+Lời giải: $T = \dfrac{60}{30} = 2$ s.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Xét một điểm nằm trên đường xích đạo trong chuyển động tự quay của Trái Đất; bán kính Trái Đất tại xích đạo là 6 400 km, chu kì tự quay là 24 h.
@@ -117,6 +135,7 @@ a) Chu kì chuyển động của điểm đó là 86 400 s. (Đ)
 b) Tốc độ góc của điểm đó xấp xỉ 7,27.10⁻⁵ rad/s. (Đ)
 c) Tốc độ của điểm đó xấp xỉ 465 m/s. (Đ)
 d) Một điểm ở gần cực Bắc có tốc độ bằng tốc độ của điểm trên xích đạo. (S)
+Lời giải: T = 24 × 3 600 = 86 400 s; ω = 2π/86 400 ≈ 7,27.10⁻⁵ rad/s; v = ωR = 7,27.10⁻⁵ × 6,4.10⁶ ≈ 465 m/s. Gần cực Bắc bán kính quay nhỏ hơn nên tốc độ nhỏ hơn.
 
 Câu 2. Kim phút và kim giây của một chiếc đồng hồ có chiều dài lần lượt là 4 cm và 5 cm.
 a) Chu kì quay của kim giây là 60 s. (Đ)
@@ -142,18 +161,23 @@ Lời giải: Quãng đường bằng nửa chu vi: π . 0,2 ≈ 0,628 m.
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Góc 90° bằng bao nhiêu rađian? (Lấy π = 3,14; làm tròn đến hàng phần trăm.)
 Đáp án: 1,57|1.57
+Lời giải: $90^\circ = \dfrac{\pi}{2} = \dfrac{3{,}14}{2} \approx 1{,}57$ rad.
 
 Câu 2. Một vật chuyển động tròn trên đường tròn bán kính 0,8 m có độ dịch chuyển góc 2,5 rad. Quãng đường vật đi được là bao nhiêu mét?
 Đáp án: 2
+Lời giải: $s = \theta r = 2{,}5 \cdot 0{,}8 = 2$ m.
 
 Câu 3. Một bánh xe quay đều 10 vòng mỗi giây. Tốc độ góc của bánh xe là bao nhiêu rad/s? (Lấy π = 3,14.)
 Đáp án: 62,8|62.8
+Lời giải: $\omega = 2\pi f = 2 \cdot 3{,}14 \cdot 10 = 62{,}8$ rad/s.
 
 Câu 4. Một vật chuyển động tròn đều với tốc độ góc 5 rad/s trên đường tròn bán kính 0,3 m. Tốc độ của vật là bao nhiêu m/s?
 Đáp án: 1,5|1.5
+Lời giải: $v = \omega r = 5 \cdot 0{,}3 = 1{,}5$ m/s.
 
 Câu 5. Một vật chuyển động tròn đều với tần số 4 Hz. Chu kì của chuyển động là bao nhiêu giây?
 Đáp án: 0,25|0.25
+Lời giải: $T = \dfrac{1}{f} = \dfrac{1}{4} = 0{,}25$ s.
 
 Câu 6. Một xe đạp chạy đều với tốc độ 18 km/h; bánh xe có bán kính 0,3 m và lăn không trượt. Tốc độ góc của bánh xe quanh trục là bao nhiêu rad/s? (Làm tròn đến hàng phần mười.)
 Đáp án: 16,7|16.7

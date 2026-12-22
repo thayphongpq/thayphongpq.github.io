@@ -8,108 +8,126 @@ A. khối lượng của vật thay đổi còn thể tích không đổi.
 *B. thể tích của vật thay đổi còn khối lượng không đổi.
 C. cả khối lượng và thể tích đều không đổi.
 D. trọng lượng của vật thay đổi.
+Lời giải: Nhiệt độ đổi làm thể tích đổi, khối lượng không đổi, nên ρ = m/V thay đổi.
 
 Câu 2. Khi nhiệt độ của nước tăng từ 20 °C lên 80 °C thì khối lượng riêng của nước
 A. tăng lên.
 *B. giảm đi.
 C. không đổi.
 D. tăng gấp 4 lần.
+Lời giải: Từ 20 °C lên 80 °C nước nở ra, V tăng nên ρ giảm.
 
 Câu 3. Khối lượng riêng của thuỷ ngân là 13 500 kg/m³. Khối lượng của 1 lít thuỷ ngân là
 A. 1,35 kg.
 *B. 13,5 kg.
 C. 135 kg.
 D. 13 500 kg.
+Lời giải: $m = \rho V = 13500 \cdot 10^{-3} = 13{,}5 \text{ kg}$. (1 lít = 10⁻³ m³)
 
 Câu 4. Một cuốn sách nằm yên trên mặt bàn nằm ngang. Áp lực của cuốn sách lên mặt bàn
 *A. có phương vuông góc với mặt bàn, chiều hướng xuống và có độ lớn bằng trọng lượng của cuốn sách.
 B. có phương song song với mặt bàn.
 C. có chiều hướng lên trên.
 D. bằng 0 vì cuốn sách đứng yên.
+Lời giải: Áp lực của sách vuông góc với mặt bàn, hướng xuống, bằng trọng lượng sách.
 
 Câu 5. Áp suất khí quyển ở độ cao của mặt nước biển có giá trị xấp xỉ
 A. 1.10² Pa.
 *B. 1.10⁵ Pa.
 C. 1.10⁸ Pa.
 D. 1.10¹¹ Pa.
+Lời giải: Áp suất khí quyển ở mực nước biển khoảng 1,013.10⁵ Pa ≈ 1.10⁵ Pa.
 
 Câu 6. Em bé kéo hộp đồ chơi chuyển động trên sàn nhà nằm ngang. Lực nào sau đây là áp lực?
 A. Lực của tay em bé kéo hộp đồ chơi.
 *B. Lực của hộp đồ chơi tác dụng lên sàn nhà.
 C. Lực ma sát của sàn nhà tác dụng lên hộp đồ chơi.
 D. Lực hút của Trái Đất tác dụng lên hộp đồ chơi.
+Lời giải: Lực hộp ép vuông góc lên sàn là áp lực.
 
 Câu 7. Áp suất là đại lượng có giá trị bằng
 A. áp lực nhân với diện tích bị ép.
 *B. áp lực trên một đơn vị diện tích bị ép.
 C. diện tích bị ép trên một đơn vị áp lực.
 D. trọng lượng trên một đơn vị thể tích.
+Lời giải: Áp suất là áp lực trên một đơn vị diện tích bị ép.
 
 Câu 8. Muốn tăng áp suất lên mặt bị ép thì
 A. giảm áp lực và tăng diện tích bị ép.
 B. giảm áp lực và giữ nguyên diện tích bị ép.
 *C. tăng áp lực và giảm diện tích bị ép.
 D. giữ nguyên áp lực và tăng diện tích bị ép.
+Lời giải: $p = \dfrac{F_N}{S}$: tăng áp lực, giảm diện tích.
 
 Câu 9. Chiếc xẻng có lưỡi nhọn dùng để xén đất tốt hơn chiếc xẻng có lưỡi bằng vì lưỡi nhọn
 *A. có diện tích bị ép nhỏ nên áp suất lên đất lớn.
 B. có diện tích bị ép lớn nên áp suất lên đất lớn.
 C. làm áp lực lên đất giảm đi.
 D. nặng hơn lưỡi bằng.
+Lời giải: Lưỡi nhọn có diện tích bị ép nhỏ nên áp suất lên đất lớn.
 
 Câu 10. Trong phương trình cơ bản của chất lưu đứng yên $\Delta p = \rho g \Delta h$, đại lượng $\Delta h$ là
 A. độ sâu của điểm thấp hơn.
 *B. hiệu độ sâu của hai điểm so với mặt thoáng.
 C. chiều cao của bình chứa.
 D. tổng độ sâu của hai điểm.
+Lời giải: $\Delta h$ là hiệu độ sâu của hai điểm.
 
 Câu 11. Đơn vị nào sau đây là đơn vị của áp suất?
 A. N.
 B. N/m.
 *C. N/m².
 D. kg/m³.
+Lời giải: $p = \dfrac{F}{S}$ có đơn vị N/m² (Pa).
 
 Câu 12. Một vật đặc có khối lượng 270 g và thể tích 100 cm³. Khối lượng riêng của chất làm vật là
 A. 27 g/cm³.
 *B. 2,7 g/cm³.
 C. 0,37 g/cm³.
 D. 270 g/cm³.
+Lời giải: $\rho = \dfrac{m}{V} = \dfrac{270}{100} = 2{,}7 \text{ g/cm}^3$.
 
 Câu 13. Khối lượng riêng của nước là 1 000 kg/m³. Khối lượng của 2,5 lít nước là
 A. 0,25 kg.
 *B. 2,5 kg.
 C. 25 kg.
 D. 2 500 kg.
+Lời giải: $m = \rho V = 1000 \cdot 2{,}5 \cdot 10^{-3} = 2{,}5 \text{ kg}$.
 
 Câu 14. Một áp lực 500 N tác dụng vuông góc lên diện tích 0,25 m². Áp suất do áp lực gây ra là
 A. 125 Pa.
 B. 500 Pa.
 *C. 2 000 Pa.
 D. 200 Pa.
+Lời giải: $p = \dfrac{F_N}{S} = \dfrac{500}{0{,}25} = 2000$ Pa.
 
 Câu 15. Áp suất 1,5.10⁵ Pa tác dụng đều lên một mặt có diện tích 0,02 m². Áp lực lên mặt đó là
 A. 7,5.10⁶ N.
 *B. 3 000 N.
 C. 300 N.
 D. 30 000 N.
+Lời giải: $F = pS = 1{,}5 \cdot 10^5 \cdot 0{,}02 = 3000$ N.
 
 Câu 16. Lấy g = 9,8 m/s², khối lượng riêng của nước 1 000 kg/m³. Áp suất do nước gây ra ở độ sâu 12 m xấp xỉ bằng
 A. 1,2.10⁴ Pa.
 B. 1,18.10⁴ Pa.
 *C. 1,18.10⁵ Pa.
 D. 2,18.10⁵ Pa.
+Lời giải: $p = \rho g h = 1000 \cdot 9{,}8 \cdot 12 = 117\,600 \approx 1{,}18 \cdot 10^5 \text{ Pa}$.
 
 Câu 17. Một thùng cao 1,5 m đựng đầy nước; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Áp suất do nước gây ra tại một điểm cách đáy thùng 0,5 m là
 A. 5 000 Pa.
 *B. 10 000 Pa.
 C. 15 000 Pa.
 D. 20 000 Pa.
+Lời giải: Điểm đó sâu $1{,}5 - 0{,}5 = 1$ m: $p = 1000 \cdot 10 \cdot 1 = 10\,000$ Pa.
 
 Câu 18. Chỉ cần đổ khoảng 1 lít nước vào một ống thuỷ tinh nhỏ, cao khoảng 10 m, cắm vào một thùng gỗ đầy nước là đủ làm vỡ thùng (thí nghiệm của Pascal). Thí nghiệm cho thấy áp suất của chất lỏng
 A. phụ thuộc vào lượng chất lỏng.
 *B. phụ thuộc vào độ sâu, không phụ thuộc vào lượng chất lỏng.
 C. phụ thuộc vào hình dạng ống.
 D. chỉ tác dụng lên đáy thùng.
+Lời giải: Chỉ 1 lít nước nhưng cột cao 10 m tạo áp suất lớn: áp suất phụ thuộc độ sâu, không phụ thuộc lượng chất lỏng.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một hộp đồ chơi khối lượng 2 kg đặt trên mặt bàn; diện tích mặt tiếp xúc giữa hộp và mặt bàn là 0,04 m²; lấy g = 10 m/s².
@@ -124,12 +142,14 @@ a) Áp suất do nước biển gây ra ở độ sâu đó là 2,06.10⁵ Pa. (
 b) Áp suất toàn phần tác dụng lên thợ lặn là 3,06.10⁵ Pa. (Đ)
 c) Lặn sâu thêm 10 m thì áp suất toàn phần tăng thêm 1,03.10⁵ Pa. (Đ)
 d) Áp suất của nước biển chỉ tác dụng lên thợ lặn theo phương thẳng đứng từ trên xuống. (S)
+Lời giải: Áp suất nước: 1 030 × 10 × 20 = 2,06.10⁵ Pa; toàn phần: 2,06.10⁵ + 1,0.10⁵ = 3,06.10⁵ Pa. Thêm 10 m: tăng 1 030 × 10 × 10 = 1,03.10⁵ Pa. Áp suất chất lỏng tác dụng theo mọi hướng.
 
 Câu 3. Trong một bình nước đứng yên, điểm M ở độ sâu 20 cm, điểm N ở độ sâu 50 cm; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s².
 a) Áp suất tại N lớn hơn áp suất tại M. (Đ)
 b) Hiệu áp suất $p_N - p_M$ bằng 3 000 Pa. (Đ)
 c) Hiệu áp suất $p_N - p_M$ phụ thuộc vào áp suất khí quyển trên mặt thoáng. (S)
 d) Nếu thay nước bằng dầu có khối lượng riêng 800 kg/m³ (M, N vẫn ở các độ sâu như trên) thì $p_N - p_M$ bằng 2 400 Pa. (Đ)
+Lời giải: N sâu hơn nên áp suất lớn hơn; p_N − p_M = 1 000 × 10 × 0,3 = 3 000 Pa, không phụ thuộc áp suất khí quyển. Với dầu: 800 × 10 × 0,3 = 2 400 Pa.
 
 Câu 4. Một khối kim loại đặc hình lập phương cạnh 10 cm, khối lượng 7,8 kg, đặt trên sàn nằm ngang; lấy g = 10 m/s².
 a) Thể tích của khối kim loại là 1 000 cm³. (Đ)
@@ -141,18 +161,24 @@ Lời giải: Khối lượng và diện tích tiếp xúc đều giảm một n
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật đặc có khối lượng 3,2 kg và thể tích 4 dm³. Khối lượng riêng của chất làm vật là bao nhiêu kg/m³?
 Đáp án: 800
+Lời giải: $\rho = \dfrac{m}{V} = \dfrac{3{,}2}{4 \cdot 10^{-3}} = 800 \text{ kg/m}^3$.
 
 Câu 2. Một cái bàn khối lượng 24 kg có 4 chân, diện tích tiếp xúc của mỗi chân với sàn nằm ngang là 5 cm²; lấy g = 10 m/s². Áp suất của bàn lên sàn là bao nhiêu kPa?
 Đáp án: 120
+Lời giải: $S = 4 \cdot 5 = 20$ cm² $= 2 \cdot 10^{-3}$ m²; $p = \dfrac{240}{2 \cdot 10^{-3}} = 120\,000$ Pa $= 120$ kPa.
 
 Câu 3. Khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Áp suất do nước gây ra ở độ sâu 3 m là bao nhiêu kPa?
 Đáp án: 30
+Lời giải: $p = \rho g h = 1000 \cdot 10 \cdot 3 = 30\,000 \text{ Pa} = 30 \text{ kPa}$.
 
 Câu 4. Áp suất do nước gây ra ở đáy một bể (không tính áp suất khí quyển) là 25 000 Pa; khối lượng riêng của nước 1 000 kg/m³; lấy g = 10 m/s². Độ sâu của nước trong bể là bao nhiêu mét?
 Đáp án: 2,5|2.5
+Lời giải: $h = \dfrac{p}{\rho g} = \dfrac{25\,000}{1000 \cdot 10} = 2{,}5$ m.
 
 Câu 5. Khối lượng riêng của xăng là 700 kg/m³. Khối lượng của 0,2 m³ xăng là bao nhiêu kilôgam?
 Đáp án: 140
+Lời giải: $m = \rho V = 700 \cdot 0{,}2 = 140 \text{ kg}$.
 
 Câu 6. Hai điểm trong dầu đứng yên có độ chênh lệch áp suất 1 600 Pa; khối lượng riêng của dầu 800 kg/m³; lấy g = 10 m/s². Hiệu độ sâu của hai điểm là bao nhiêu xentimét?
 Đáp án: 20
+Lời giải: $\Delta h = \dfrac{\Delta p}{\rho g} = \dfrac{1600}{800 \cdot 10} = 0{,}2$ m $= 20$ cm.
