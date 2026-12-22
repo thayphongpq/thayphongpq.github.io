@@ -8,108 +8,126 @@ Câu 1. Con lắc lò xo có độ cứng k dao động điều hoà với biên
 B. $W = kA^2$.
 C. $W = \dfrac{1}{2}kA$.
 D. $W = \dfrac{1}{2}k^2A$.
+Lời giải: Cơ năng bằng thế năng ở biên: $W = \dfrac{1}{2}kA^2$.
 
 Câu 2. Một vật khối lượng m dao động điều hoà với tần số góc ω và biên độ A. Động năng cực đại của vật là
 *A. $\dfrac{1}{2}m\omega^2A^2$.
 B. $\dfrac{1}{2}m\omega A^2$.
 C. $m\omega^2A^2$.
 D. $\dfrac{1}{4}m\omega^2A^2$.
+Lời giải: $W_{đmax} = \dfrac{1}{2}mv_{max}^2 = \dfrac{1}{2}m\omega^2A^2$.
 
 Câu 3. Đồ thị biểu diễn sự biến thiên của thế năng của vật dao động điều hoà theo li độ là
 A. một đường thẳng đi qua gốc toạ độ.
 *B. một đường parabol có bề lõm hướng lên.
 C. một đường parabol có bề lõm hướng xuống.
 D. một đường hình sin.
+Lời giải: $W_t = \dfrac{1}{2}kx^2$: parabol lõm hướng lên, đỉnh ở gốc toạ độ.
 
 Câu 4. Khi vật dao động điều hoà đi từ vị trí cân bằng ra vị trí biên thì
 *A. động năng chuyển hoá dần thành thế năng.
 B. thế năng chuyển hoá dần thành động năng.
 C. cơ năng tăng dần.
 D. cơ năng giảm dần.
+Lời giải: Ra biên, vật chậm dần: động năng chuyển hoá dần thành thế năng, cơ năng không đổi.
 
 Câu 5. Chu kì dao động điều hoà của con lắc lò xo không phụ thuộc vào
 *A. biên độ dao động.
 B. khối lượng của vật.
 C. độ cứng của lò xo.
 D. cả khối lượng của vật và độ cứng của lò xo.
+Lời giải: $T = 2\pi\sqrt{\dfrac{m}{k}}$ chỉ phụ thuộc m và k, không phụ thuộc biên độ.
 
 Câu 6. Chu kì dao động điều hoà của con lắc đơn (góc lệch nhỏ) không phụ thuộc vào
 A. chiều dài dây treo.
 B. gia tốc trọng trường.
 *C. khối lượng vật nặng.
 D. nơi đặt con lắc.
+Lời giải: $T = 2\pi\sqrt{\dfrac{l}{g}}$ không chứa khối lượng vật nặng.
 
 Câu 7. Chọn mốc thế năng ở vị trí cân bằng. Khi góc lệch nhỏ, thế năng của con lắc đơn (vật khối lượng m, dây dài l) ở li độ dài s là
 *A. $W_t = \dfrac{1}{2}\dfrac{mg}{l}s^2$.
 B. $W_t = \dfrac{1}{2}mgl\,s^2$.
 C. $W_t = \dfrac{mg}{l}s$.
 D. $W_t = \dfrac{1}{2}\dfrac{ml}{g}s^2$.
+Lời giải: Góc nhỏ: $1 - \cos\alpha \approx \dfrac{\alpha^2}{2}$ và $\alpha = \dfrac{s}{l}$, nên $W_t = mgl\dfrac{\alpha^2}{2} = \dfrac{1}{2}\dfrac{mg}{l}s^2$.
 
 Câu 8. Một con lắc lò xo dao động điều hoà. Nếu thay lò xo bằng lò xo có độ cứng lớn gấp 4 lần (giữ nguyên vật) thì chu kì dao động
 *A. giảm 2 lần.
 B. tăng 2 lần.
 C. giảm 4 lần.
 D. không đổi.
+Lời giải: $T \sim \dfrac{1}{\sqrt{k}}$: k tăng 4 lần thì T giảm 2 lần.
 
 Câu 9. Một vật dao động điều hoà với chu kì T. Động năng và thế năng của vật biến thiên tuần hoàn với chu kì
 *A. $\dfrac{T}{2}$.
 B. T.
 C. 2T.
 D. $\dfrac{T}{4}$.
+Lời giải: $W_t \sim \cos^2(\omega t + \varphi) = \dfrac{1 + \cos(2\omega t + 2\varphi)}{2}$ biến thiên với tần số góc 2ω, tức chu kì $\dfrac{T}{2}$.
 
 Câu 10. Cơ năng của vật dao động điều hoà được bảo toàn nếu
 *A. bỏ qua mọi ma sát và lực cản.
 B. biên độ dao động nhỏ.
 C. vật có khối lượng nhỏ.
 D. tần số dao động lớn.
+Lời giải: Cơ năng được bảo toàn khi bỏ qua mọi ma sát và lực cản.
 
 Câu 11. Một con lắc lò xo gồm vật khối lượng 0,1 kg và lò xo có độ cứng 10 N/m. Chu kì dao động của con lắc là
 *A. 0,2π s.
 B. 0,1π s.
 C. 2π s.
 D. 0,02π s.
+Lời giải: $T = 2\pi\sqrt{\dfrac{m}{k}} = 2\pi\sqrt{\dfrac{0{,}1}{10}} = 2\pi \cdot 0{,}1 = 0{,}2\pi$ s.
 
 Câu 12. Một con lắc đơn có chiều dài 0,16 m dao động điều hoà tại nơi có g = π² m/s². Chu kì dao động của con lắc là
 *A. 0,8 s.
 B. 0,4 s.
 C. 1,6 s.
 D. 0,16 s.
+Lời giải: $T = 2\pi\sqrt{\dfrac{l}{g}} = 2\pi\sqrt{\dfrac{0{,}16}{\pi^2}} = 2\sqrt{0{,}16} = 0{,}8$ s.
 
 Câu 13. Một con lắc lò xo có độ cứng 20 N/m dao động điều hoà với biên độ 10 cm. Cơ năng của con lắc là
 *A. 0,1 J.
 B. 0,2 J.
 C. 1 J.
 D. 100 J.
+Lời giải: $W = \dfrac{1}{2}kA^2 = \dfrac{1}{2} \cdot 20 \cdot 0{,}1^2 = 0{,}1$ J.
 
 Câu 14. Một vật khối lượng 0,1 kg dao động điều hoà với tần số góc 20 rad/s và biên độ 3 cm. Cơ năng của vật là
 *A. 0,018 J.
 B. 0,036 J.
 C. 1,8 J.
 D. 0,006 J.
+Lời giải: $W = \dfrac{1}{2}m\omega^2A^2 = \dfrac{1}{2} \cdot 0{,}1 \cdot 20^2 \cdot 0{,}03^2 = 0{,}018$ J.
 
 Câu 15. Một con lắc lò xo có độ cứng 40 N/m. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có li độ −5 cm thì thế năng của con lắc là
 *A. 0,05 J.
 B. −0,05 J.
 C. 0,1 J.
 D. 1 J.
+Lời giải: $W_t = \dfrac{1}{2} \cdot 40 \cdot (-0{,}05)^2 = 0{,}05$ J (thế năng không âm).
 
 Câu 16. Một vật dao động điều hoà có cơ năng 0,25 J. Tại vị trí vật có thế năng 0,09 J thì động năng của vật là
 *A. 0,16 J.
 B. 0,34 J.
 C. 0,09 J.
 D. 0,25 J.
+Lời giải: $W_đ = 0{,}25 - 0{,}09 = 0{,}16$ J.
 
 Câu 17. Một vật dao động điều hoà với biên độ A. Chọn mốc thế năng ở vị trí cân bằng. Thế năng bằng 3 lần động năng khi vật có li độ
 *A. $x = \pm\dfrac{A\sqrt{3}}{2}$.
 B. $x = \pm\dfrac{A}{2}$.
 C. $x = \pm\dfrac{A}{\sqrt{3}}$.
 D. $x = \pm\dfrac{3A}{4}$.
+Lời giải: $W_t = 3W_đ$ thì $W_t = \dfrac{3W}{4}$: $x^2 = \dfrac{3A^2}{4}$, $x = \pm\dfrac{A\sqrt{3}}{2}$.
 
 Câu 18. Một vật dao động điều hoà với biên độ A. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có li độ $x = \dfrac{A}{3}$ thì tỉ số giữa động năng và thế năng là
 *A. 8.
 B. 9.
 C. 3.
 D. $\dfrac{1}{8}$.
+Lời giải: $\dfrac{W_t}{W} = \dfrac{x^2}{A^2} = \dfrac{1}{9}$ nên $W_đ = \dfrac{8W}{9}$ và $\dfrac{W_đ}{W_t} = 8$.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một con lắc lò xo gồm vật khối lượng 0,5 kg và lò xo có độ cứng 200 N/m, dao động điều hoà với biên độ 5 cm. Chọn mốc thế năng ở vị trí cân bằng.
@@ -124,6 +142,7 @@ a) Khi vật ở vị trí biên, động năng của vật bằng 0. (Đ)
 b) Thế năng của con lắc lò xo tỉ lệ với li độ. (S)
 c) Khi biên độ tăng gấp đôi thì cơ năng tăng gấp bốn. (Đ)
 d) Con lắc đơn dao động điều hoà với mọi biên độ góc. (S)
+Lời giải: Thế năng $\dfrac{1}{2}kx^2$ tỉ lệ với bình phương li độ, không phải với li độ. Con lắc đơn chỉ dao động điều hoà khi biên độ góc nhỏ.
 
 Câu 3. Một con lắc đơn có chiều dài 0,64 m, vật nặng khối lượng 0,2 kg, dao động điều hoà tại nơi có g = π² m/s² với biên độ góc 0,1 rad. Chọn mốc thế năng ở vị trí cân bằng.
 a) Chu kì dao động của con lắc là 1,6 s. (Đ)
@@ -146,15 +165,19 @@ Lời giải: ω = 20 rad/s; T = 0,1π ≈ 0,31 s.
 
 Câu 2. Một con lắc đơn có chiều dài 1,21 m dao động điều hoà tại nơi có g = π² m/s². Chu kì dao động của con lắc là bao nhiêu giây?
 Đáp án: 2,2|2.2
+Lời giải: $T = 2\pi\sqrt{\dfrac{l}{g}} = 2\pi\sqrt{\dfrac{1{,}21}{\pi^2}} = 2\sqrt{1{,}21} = 2{,}2$ s.
 
 Câu 3. Một con lắc lò xo có độ cứng 150 N/m dao động điều hoà với biên độ 2 cm. Cơ năng của con lắc là bao nhiêu mili jun?
 Đáp án: 30
+Lời giải: $W = \dfrac{1}{2}kA^2 = \dfrac{1}{2} \cdot 150 \cdot 0{,}02^2 = 0{,}03$ J. = 30 mJ.
 
 Câu 4. Một vật khối lượng 0,5 kg dao động điều hoà với tốc độ cực đại 0,4 m/s. Cơ năng của vật là bao nhiêu mili jun?
 Đáp án: 40
+Lời giải: $W = \dfrac{1}{2} \cdot 0{,}5 \cdot 0{,}4^2 = 0{,}04$ J = 40 mJ.
 
 Câu 5. Một vật dao động điều hoà có cơ năng 50 mJ. Chọn mốc thế năng ở vị trí cân bằng. Khi vật có li độ bằng 0,6 lần biên độ thì thế năng của vật là bao nhiêu mili jun?
 Đáp án: 18
+Lời giải: $W_t = W\dfrac{x^2}{A^2} = 50 \cdot 0{,}6^2 = 18$ mJ.
 
 Câu 6. Một vật dao động điều hoà với biên độ 15 cm. Khi động năng bằng 24 lần thế năng thì độ lớn li độ của vật là bao nhiêu xentimét?
 Đáp án: 3

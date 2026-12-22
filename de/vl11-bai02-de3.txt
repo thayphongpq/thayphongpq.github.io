@@ -8,108 +8,126 @@ Câu 1. Sau mỗi chu kì, dao động điều hoà của một vật
 B. dừng lại.
 C. có biên độ tăng gấp đôi.
 D. đổi chiều quay.
+Lời giải: Sau mỗi chu kì, vật trở lại vị trí cũ theo hướng cũ: dao động lặp lại như cũ.
 
 Câu 2. Héc (Hz) là đơn vị của
 A. chu kì.
 *B. tần số.
 C. tần số góc.
 D. biên độ.
+Lời giải: Héc (Hz) là đơn vị của tần số.
 
 Câu 3. 1 Hz bằng
 A. 1 s.
 *B. 1 s⁻¹ (một trên giây).
 C. 1 rad.
 D. 1 rad/s.
+Lời giải: f = 1/T nên 1 Hz = 1 s⁻¹, tức một dao động mỗi giây.
 
 Câu 4. Tần số góc ω của dao động điều hoà có tần số f là
 A. ω = πf.
 *B. ω = 2πf.
 C. $\omega = \dfrac{f}{2\pi}$.
 D. $\omega = \dfrac{2\pi}{f}$.
+Lời giải: $\omega = \dfrac{2\pi}{T} = 2\pi f$.
 
 Câu 5. Trong dao động điều hoà của một vật, đại lượng nào sau đây không phụ thuộc vào thời điểm quan sát?
 A. Li độ.
 B. Pha của dao động.
 C. Vị trí của vật.
 *D. Tần số.
+Lời giải: Tần số là hằng số đặc trưng của dao động; li độ, pha và vị trí thay đổi theo thời gian.
 
 Câu 6. Một vật dao động điều hoà có pha ban đầu φ = 0. Ở thời điểm t = 0, vật
 *A. ở vị trí biên dương.
 B. ở vị trí biên âm.
 C. ở vị trí cân bằng.
 D. ở vị trí có li độ bằng nửa biên độ.
+Lời giải: Tại t = 0: $x = A\cos 0 = A$, vật ở biên dương.
 
 Câu 7. Pha ban đầu của dao động điều hoà có giá trị nằm trong khoảng
 A. từ 0 đến 2π (rad).
 *B. từ −π đến π (rad).
 C. từ 0 đến π/2 (rad).
 D. từ −2π đến 2π (rad).
+Lời giải: Theo quy ước, pha ban đầu được chọn trong khoảng từ −π đến π rad.
 
 Câu 8. Hai vật dao động điều hoà cùng chu kì và cùng pha. Khi vật 1 ở vị trí biên dương thì vật 2
 *A. cũng ở vị trí biên dương.
 B. ở vị trí biên âm.
 C. ở vị trí cân bằng.
 D. ở vị trí bất kì.
+Lời giải: Cùng pha thì hai vật luôn ở cùng trạng thái: vật 1 ở biên dương thì vật 2 cũng ở biên dương.
 
 Câu 9. Hai vật dao động điều hoà cùng chu kì và ngược pha. Khi vật 1 ở vị trí biên dương thì vật 2
 A. cũng ở vị trí biên dương.
 *B. ở vị trí biên âm.
 C. ở vị trí cân bằng.
 D. có li độ bằng nửa biên độ.
+Lời giải: Ngược pha thì li độ hai vật luôn trái dấu, cùng tỉ lệ biên độ: vật 1 ở biên dương thì vật 2 ở biên âm.
 
 Câu 10. Hai vật dao động điều hoà cùng chu kì, lệch pha nhau $\dfrac{\pi}{2}$. Khi vật 1 ở vị trí biên thì vật 2
 A. cũng ở vị trí biên cùng phía.
 B. ở vị trí biên phía bên kia.
 *C. ở vị trí cân bằng.
 D. đứng yên.
+Lời giải: Lệch pha $\dfrac{\pi}{2}$ tương ứng lệch một phần tư chu kì: vật 1 ở biên thì vật 2 ở vị trí cân bằng.
 
 Câu 11. Một vật dao động điều hoà với chu kì 0,25 s. Tần số dao động của vật là
 A. 0,25 Hz.
 *B. 4 Hz.
 C. 2 Hz.
 D. 8 Hz.
+Lời giải: f = 1/T = 1/0,25 = 4 Hz.
 
 Câu 12. Một vật dao động điều hoà với tần số 10 Hz. Tần số góc của dao động là
 A. 10 rad/s.
 B. 5π rad/s.
 *C. 20π rad/s.
 D. 10π rad/s.
+Lời giải: $\omega = 2\pi f = 2\pi \cdot 10 = 20\pi$ rad/s.
 
 Câu 13. Một vật dao động điều hoà với phương trình $x = 8\cos\left(\dfrac{2\pi}{3}t\right)$ (cm). Chu kì dao động của vật là
 A. 1,5 s.
 *B. 3 s.
 C. $\dfrac{2\pi}{3}$ s.
 D. 6 s.
+Lời giải: $T = \dfrac{2\pi}{\omega} = \dfrac{2\pi}{2\pi/3} = 3$ s.
 
 Câu 14. Một vật dao động điều hoà với phương trình $x = 5\cos\left(\pi t + \dfrac{\pi}{4}\right)$ (cm). Số dao động mà vật thực hiện được trong 10 s là
 *A. 5.
 B. 10.
 C. 20.
 D. 10π.
+Lời giải: $f = \dfrac{\pi}{2\pi} = 0{,}5$ Hz; trong 10 s vật thực hiện 0,5 · 10 = 5 dao động.
 
 Câu 15. Tim của một người đập 72 lần trong một phút; coi mỗi lần đập là một dao động. Chu kì đập của tim xấp xỉ bằng
 A. 1,2 s.
 *B. 0,83 s.
 C. 72 s.
 D. 0,72 s.
+Lời giải: T = 60 s : 72 ≈ 0,83 s.
 
 Câu 16. Với cùng một vật dao động điều hoà, nếu tần số tăng lên 2 lần thì chu kì
 A. tăng 2 lần.
 *B. giảm 2 lần.
 C. không đổi.
 D. tăng 4 lần.
+Lời giải: T = 1/f nên tần số tăng 2 lần thì chu kì giảm 2 lần.
 
 Câu 17. Ở thời điểm t = 0, một vật dao động điều hoà đi qua vị trí cân bằng theo chiều âm. Pha ban đầu của dao động là
 A. $-\dfrac{\pi}{2}$.
 *B. $\dfrac{\pi}{2}$.
 C. 0.
 D. π.
+Lời giải: Qua vị trí cân bằng: $\cos\varphi = 0$; đi theo chiều âm thì $\varphi = \dfrac{\pi}{2}$ (với $\varphi = -\dfrac{\pi}{2}$ vật đi theo chiều dương).
 
 Câu 18. Hai dao động điều hoà cùng chu kì có phương trình $x_1 = 4\cos\left(\pi t - \dfrac{\pi}{6}\right)$ (cm) và $x_2 = 6\cos\left(\pi t + \dfrac{\pi}{3}\right)$ (cm). Kết luận đúng là
 A. dao động 1 sớm pha $\dfrac{\pi}{2}$ so với dao động 2.
 *B. dao động 2 sớm pha $\dfrac{\pi}{2}$ so với dao động 1.
 C. hai dao động cùng pha.
 D. hai dao động ngược pha.
+Lời giải: $\varphi_2 - \varphi_1 = \dfrac{\pi}{3} - \left(-\dfrac{\pi}{6}\right) = \dfrac{\pi}{2} > 0$: dao động 2 sớm pha $\dfrac{\pi}{2}$ so với dao động 1.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một vật dao động điều hoà với phương trình $x = 12\cos\left(\pi t - \dfrac{\pi}{3}\right)$ (cm).
@@ -143,18 +161,23 @@ Lời giải: Mỗi chu kì vật qua vị trí cân bằng 2 lần: 2 . 440 = 8
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật dao động điều hoà với chu kì 0,02 s. Tần số dao động của vật là bao nhiêu héc?
 Đáp án: 50
+Lời giải: f = 1/T = 1/0,02 = 50 Hz.
 
 Câu 2. Một vật thực hiện được 120 dao động trong một phút. Chu kì dao động của vật là bao nhiêu giây?
 Đáp án: 0,5|0.5
+Lời giải: T = 60 s : 120 = 0,5 s.
 
 Câu 3. Một vật dao động điều hoà với phương trình $x = 7\cos(10\pi t)$ (cm). Số dao động mà vật thực hiện được trong 3 s là bao nhiêu?
 Đáp án: 15
+Lời giải: $f = \dfrac{10\pi}{2\pi} = 5$ Hz; trong 3 s vật thực hiện 5 · 3 = 15 dao động.
 
 Câu 4. Một vật dao động điều hoà với tần số góc 4π rad/s. Tần số dao động của vật là bao nhiêu héc?
 Đáp án: 2
+Lời giải: $f = \dfrac{\omega}{2\pi} = \dfrac{4\pi}{2\pi} = 2$ Hz.
 
 Câu 5. Một vật dao động điều hoà với tần số góc 10π rad/s. Chu kì dao động của vật là bao nhiêu mili giây?
 Đáp án: 200
+Lời giải: $T = \dfrac{2\pi}{10\pi} = 0{,}2$ s = 200 ms.
 
 Câu 6. Hai dao động điều hoà cùng chu kì 1,2 s; dao động 1 đạt li độ cực đại sớm hơn dao động 2 là 0,4 s. Độ lệch pha giữa hai dao động là bao nhiêu độ?
 Đáp án: 120

@@ -8,108 +8,126 @@ Câu 1. Chu kì của dao động điều hoà là
 B. số lần vật đi qua vị trí cân bằng trong một giây.
 C. độ dịch chuyển cực đại của vật.
 D. thời gian vật đi từ vị trí cân bằng ra vị trí biên.
+Lời giải: Chu kì T là thời gian vật thực hiện một dao động toàn phần.
 
 Câu 2. Tần số của dao động điều hoà là
 A. thời gian vật đi từ vị trí biên này đến vị trí biên kia.
 *B. số dao động mà vật thực hiện được trong một giây.
 C. độ dịch chuyển của vật trong một giây.
 D. góc mà vật quét được trong một giây.
+Lời giải: Tần số f là số dao động toàn phần thực hiện trong một giây: f = 1/T.
 
 Câu 3. Đơn vị của tần số là
 A. giây (s).
 B. radian (rad).
 *C. héc (Hz).
 D. mét (m).
+Lời giải: Tần số đo bằng héc (Hz), 1 Hz = 1 dao động mỗi giây.
 
 Câu 4. Mối liên hệ giữa tần số góc ω, chu kì T và tần số f là
 *A. $\omega = \dfrac{2\pi}{T} = 2\pi f$.
 B. $\omega = 2\pi T = \dfrac{2\pi}{f}$.
 C. $\omega = \dfrac{T}{2\pi} = \dfrac{f}{2\pi}$.
 D. $\omega = \pi T = \pi f$.
+Lời giải: $\omega = \dfrac{2\pi}{T} = 2\pi f$.
 
 Câu 5. Đơn vị của tần số góc là
 A. Hz.
 B. s.
 *C. rad/s.
 D. rad.
+Lời giải: Tần số góc đo bằng rad/s.
 
 Câu 6. Đại lượng nào sau đây không phải là đại lượng đặc trưng (không phụ thuộc thời điểm quan sát) của một dao động điều hoà?
 A. Biên độ.
 B. Chu kì.
 C. Tần số góc.
 *D. Li độ.
+Lời giải: Biên độ, chu kì, tần số góc là hằng số đặc trưng cho dao động; li độ thay đổi theo thời gian.
 
 Câu 7. Pha ban đầu của dao động điều hoà có giá trị nằm trong khoảng
 A. từ 0 đến π (rad).
 *B. từ −π đến π (rad).
 C. từ 0 đến 4π (rad).
 D. từ −2π đến 0 (rad).
+Lời giải: Theo quy ước, pha ban đầu được chọn trong khoảng từ −π đến π rad.
 
 Câu 8. Hai dao động điều hoà cùng chu kì có pha ban đầu bằng nhau ($\varphi_1 = \varphi_2$). Hai dao động đó
 *A. cùng pha.
 B. ngược pha.
 C. lệch pha nhau π/2.
 D. lệch pha nhau π/4.
+Lời giải: Hai dao động cùng chu kì và cùng pha ban đầu thì độ lệch pha bằng 0: hai dao động cùng pha.
 
 Câu 9. Với cùng một vật dao động điều hoà, nếu chu kì tăng gấp đôi thì tần số
 A. tăng gấp đôi.
 *B. giảm một nửa.
 C. không đổi.
 D. tăng gấp bốn.
+Lời giải: f = 1/T nên chu kì tăng gấp đôi thì tần số giảm một nửa.
 
 Câu 10. Đại lượng đặc trưng cho sự lệch nhau về thời gian giữa hai dao động điều hoà cùng chu kì là
 A. li độ.
 B. biên độ.
 C. tần số.
 *D. độ lệch pha.
+Lời giải: Độ lệch pha cho biết hai dao động cùng chu kì lệch nhau bao nhiêu về thời gian (Δt = Δφ·T/2π).
 
 Câu 11. Một vật thực hiện được 20 dao động trong 10 s. Tần số dao động của vật là
 A. 0,5 Hz.
 *B. 2 Hz.
 C. 10 Hz.
 D. 200 Hz.
+Lời giải: f = 20 : 10 = 2 Hz.
 
 Câu 12. Một vật dao động điều hoà với chu kì 0,1 s. Tần số góc của dao động là
 A. 10π rad/s.
 B. 5π rad/s.
 *C. 20π rad/s.
 D. 0,2π rad/s.
+Lời giải: $\omega = \dfrac{2\pi}{T} = \dfrac{2\pi}{0{,}1} = 20\pi$ rad/s.
 
 Câu 13. Một vật dao động điều hoà với phương trình $x = 6\cos\left(8\pi t + \dfrac{\pi}{3}\right)$ (cm). Tần số dao động của vật là
 A. 8 Hz.
 *B. 4 Hz.
 C. 8π Hz.
 D. 0,25 Hz.
+Lời giải: $\omega = 8\pi$ rad/s nên $f = \dfrac{\omega}{2\pi} = 4$ Hz.
 
 Câu 14. Một vật dao động điều hoà với phương trình $x = 5\cos(10\pi t)$ (cm). Chu kì dao động của vật là
 *A. 0,2 s.
 B. 5 s.
 C. 10 s.
 D. 0,1 s.
+Lời giải: $T = \dfrac{2\pi}{\omega} = \dfrac{2\pi}{10\pi} = 0{,}2$ s.
 
 Câu 15. Một vật dao động điều hoà với tần số 2,5 Hz. Chu kì dao động của vật là
 A. 2,5 s.
 *B. 0,4 s.
 C. 0,25 s.
 D. 4 s.
+Lời giải: T = 1/f = 1/2,5 = 0,4 s.
 
 Câu 16. Hai dao động điều hoà cùng chu kì có phương trình $x_1 = 4\cos\left(2\pi t + \dfrac{\pi}{3}\right)$ (cm) và $x_2 = 4\cos\left(2\pi t - \dfrac{\pi}{6}\right)$ (cm). Kết luận đúng là
 *A. dao động 1 sớm pha $\dfrac{\pi}{2}$ so với dao động 2.
 B. dao động 1 trễ pha $\dfrac{\pi}{2}$ so với dao động 2.
 C. hai dao động cùng pha.
 D. hai dao động ngược pha.
+Lời giải: $\Delta\varphi = \dfrac{\pi}{3} - \left(-\dfrac{\pi}{6}\right) = \dfrac{\pi}{2} > 0$: dao động 1 sớm pha $\dfrac{\pi}{2}$ so với dao động 2.
 
 Câu 17. Một vật dao động điều hoà với tần số 20 Hz. Chu kì dao động của vật là
 A. 20 s.
 B. 0,5 s.
 *C. 0,05 s.
 D. 0,2 s.
+Lời giải: T = 1/f = 1/20 = 0,05 s.
 
 Câu 18. Hai dao động điều hoà cùng chu kì T, dao động 1 đạt li độ cực đại sớm hơn dao động 2 một khoảng thời gian $\dfrac{T}{8}$. Độ lệch pha giữa hai dao động là
 A. $\dfrac{\pi}{8}$.
 *B. $\dfrac{\pi}{4}$.
 C. $\dfrac{\pi}{2}$.
 D. π.
+Lời giải: $\Delta\varphi = 2\pi \cdot \dfrac{\Delta t}{T} = 2\pi \cdot \dfrac{1}{8} = \dfrac{\pi}{4}$.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một vật dao động điều hoà với phương trình $x = 10\cos\left(4\pi t - \dfrac{\pi}{2}\right)$ (cm).
@@ -131,6 +149,7 @@ a) Hai dao động có cùng tần số 1 Hz. (Đ)
 b) Độ lệch pha $\varphi_1 - \varphi_2$ bằng $\dfrac{\pi}{2}$. (Đ)
 c) Dao động của con lắc 2 sớm pha hơn dao động của con lắc 1. (S)
 d) Khi con lắc 1 ở vị trí biên dương thì con lắc 2 ở vị trí cân bằng. (Đ)
+Lời giải: Cùng $\omega = 2\pi$ rad/s nên f = 1 Hz. $\varphi_1 - \varphi_2 = \dfrac{\pi}{6} + \dfrac{\pi}{3} = \dfrac{\pi}{2}$: con lắc 1 sớm pha. Khi con lắc 1 ở biên dương (pha 0) thì pha của con lắc 2 là $-\dfrac{\pi}{2}$, nó đang ở vị trí cân bằng.
 
 Câu 4. Đồ thị li độ – thời gian của một vật dao động điều hoà cho biết: li độ cực đại là 4 cm; ở thời điểm t = 0 vật có li độ 4 cm; lần đầu tiên sau đó vật trở lại li độ 4 cm là ở thời điểm t = 0,8 s.
 a) Biên độ dao động là 4 cm. (Đ)
@@ -142,18 +161,23 @@ Lời giải: f = 1 : 0,8 = 1,25 Hz; ω = 2π : 0,8 = 2,5π rad/s; φ = 0.
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật thực hiện được 15 dao động trong 6 s. Chu kì dao động của vật là bao nhiêu giây?
 Đáp án: 0,4|0.4
+Lời giải: T = 6 : 15 = 0,4 s.
 
 Câu 2. Một vật dao động điều hoà với tần số 2,5 Hz. Tần số góc của dao động là bao nhiêu rad/s? (Lấy π = 3,14.)
 Đáp án: 15,7|15.7
+Lời giải: $\omega = 2\pi f = 2 \cdot 3{,}14 \cdot 2{,}5 = 15{,}7$ rad/s.
 
 Câu 3. Một vật dao động điều hoà với phương trình $x = 3\cos\left(16\pi t + \dfrac{\pi}{4}\right)$ (cm). Tần số dao động của vật là bao nhiêu héc?
 Đáp án: 8
+Lời giải: $\omega = 16\pi$ rad/s nên $f = \dfrac{16\pi}{2\pi} = 8$ Hz.
 
 Câu 4. Một vật dao động điều hoà với tần số góc 8π rad/s. Chu kì dao động của vật là bao nhiêu giây?
 Đáp án: 0,25|0.25
+Lời giải: $T = \dfrac{2\pi}{8\pi} = 0{,}25$ s.
 
 Câu 5. Trong một phút, một vật thực hiện được 90 dao động. Tần số dao động của vật là bao nhiêu héc?
 Đáp án: 1,5|1.5
+Lời giải: f = 90 : 60 = 1,5 Hz.
 
 Câu 6. Hai dao động điều hoà cùng chu kì 3 s; dao động 1 đạt li độ cực đại sớm hơn dao động 2 là 0,5 s. Độ lệch pha giữa hai dao động là bao nhiêu độ?
 Đáp án: 60

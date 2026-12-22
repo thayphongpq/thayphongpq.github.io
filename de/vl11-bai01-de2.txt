@@ -8,108 +8,126 @@ A. Ô tô chạy trên đường thẳng.
 B. Viên bi lăn xuống máng nghiêng.
 *C. Chiếc đu đung đưa.
 D. Trái Đất quay quanh Mặt Trời.
+Lời giải: Chiếc đu đung đưa qua lại quanh vị trí cân bằng nên là dao động cơ. Các chuyển động còn lại không có vị trí cân bằng để qua lại.
 
 Câu 2. Vị trí cân bằng của con lắc là
 *A. vị trí mà vật đứng yên khi con lắc chưa dao động; vật dao động qua lại quanh vị trí này.
 B. vị trí xa nhất mà vật đi tới.
 C. vị trí mà vật bắt đầu được thả ra.
 D. vị trí điểm treo con lắc.
+Lời giải: Vị trí cân bằng là nơi vật đứng yên khi chưa dao động; khi dao động, vật đi qua lại quanh vị trí này.
 
 Câu 3. Dao động của quả lắc đồng hồ đang chạy là dao động
 *A. tuần hoàn.
 B. không tuần hoàn.
 C. thẳng đều.
 D. tròn đều.
+Lời giải: Quả lắc đồng hồ đang chạy lặp lại chuyển động sau những khoảng thời gian bằng nhau nên dao động tuần hoàn.
 
 Câu 4. Phương trình của dao động điều hoà có dạng
 A. $x = A + \omega t$.
 *B. $x = A\cos(\omega t + \varphi)$.
 C. $x = A t^2$.
 D. $x = \dfrac{A}{\omega t + \varphi}$.
+Lời giải: Dao động điều hoà có li độ $x = A\cos(\omega t + \varphi)$.
 
 Câu 5. Trong phương trình dao động điều hoà $x = A\cos(\omega t + \varphi)$, đại lượng $\varphi$ được gọi là
 A. biên độ.
 B. li độ.
 *C. pha ban đầu.
 D. pha ở thời điểm t.
+Lời giải: $\varphi$ là pha ban đầu, tức pha của dao động tại t = 0.
 
 Câu 6. Li độ x của một vật dao động cho biết
 *A. vị trí của vật so với vị trí cân bằng.
 B. quãng đường vật đã đi được.
 C. thời gian vật đã dao động.
 D. khối lượng của vật.
+Lời giải: Li độ cho biết vị trí của vật so với vị trí cân bằng (có dấu chỉ phía).
 
 Câu 7. Con lắc lò xo gồm
 *A. một vật nặng nhỏ gắn vào đầu tự do của một lò xo nhẹ.
 B. một vật nặng đặt trên mặt phẳng nghiêng.
 C. hai lò xo nối với nhau.
 D. một lò xo nặng không có vật.
+Lời giải: Con lắc lò xo gồm một vật nặng nhỏ gắn vào đầu tự do của một lò xo nhẹ.
 
 Câu 8. Con lắc đơn gồm
 A. hai vật nặng nối với nhau bằng một lò xo nặng.
 *B. một vật nặng, nhỏ treo vào một sợi dây nhẹ, không dãn.
 C. một thanh cứng quay quanh trục.
 D. một quả cầu lăn trên máng.
+Lời giải: Con lắc đơn gồm một vật nặng nhỏ treo vào một sợi dây nhẹ, không dãn.
 
 Câu 9. Đơn vị của pha ban đầu là
 A. giây (s).
 *B. radian (rad).
 C. xentimét (cm).
 D. radian trên giây (rad/s).
+Lời giải: Pha ban đầu là một góc nên đo bằng radian (rad).
 
 Câu 10. Khi vật dao động điều hoà đi qua vị trí cân bằng thì li độ của vật
 A. bằng biên độ.
 B. bằng âm biên độ.
 *C. bằng 0.
 D. bằng một nửa biên độ.
+Lời giải: Vị trí cân bằng là gốc toạ độ nên li độ bằng 0.
 
 Câu 11. Một vật dao động điều hoà với phương trình $x = 3\cos\left(10t - \dfrac{\pi}{6}\right)$ (cm). Pha ban đầu của dao động là
 *A. $-\dfrac{\pi}{6}$ rad.
 B. $\dfrac{\pi}{6}$ rad.
 C. 10 rad.
 D. 3 rad.
+Lời giải: So với $x = A\cos(\omega t + \varphi)$: $\varphi = -\dfrac{\pi}{6}$ rad.
 
 Câu 12. Một vật dao động điều hoà với phương trình $x = -6\cos(4\pi t)$ (cm). Biên độ dao động của vật là
 A. −6 cm.
 *B. 6 cm.
 C. 4π cm.
 D. 12 cm.
+Lời giải: $x = -6\cos(4\pi t) = 6\cos(4\pi t + \pi)$ nên biên độ là 6 cm (biên độ luôn dương).
 
 Câu 13. Một vật dao động điều hoà với phương trình $x = 4\cos\left(2\pi t + \dfrac{\pi}{6}\right)$ (cm). Pha của dao động ở thời điểm t = 0,25 s là
 A. $\dfrac{\pi}{6}$ rad.
 B. $\dfrac{\pi}{3}$ rad.
 *C. $\dfrac{2\pi}{3}$ rad.
 D. $\dfrac{7\pi}{6}$ rad.
+Lời giải: Pha ở t = 0,25 s: $2\pi \cdot 0{,}25 + \dfrac{\pi}{6} = \dfrac{\pi}{2} + \dfrac{\pi}{6} = \dfrac{2\pi}{3}$ rad.
 
 Câu 14. Một vật dao động điều hoà với phương trình $x = 10\cos(\pi t)$ (cm). Li độ của vật ở thời điểm $t = \dfrac{2}{3}$ s là
 A. 5 cm.
 *B. −5 cm.
 C. 10 cm.
 D. 0 cm.
+Lời giải: $x = 10\cos\left(\pi \cdot \dfrac{2}{3}\right) = 10\cos\dfrac{2\pi}{3} = -5$ cm.
 
 Câu 15. Một vật dao động điều hoà trên một đoạn thẳng dài 8 cm. Biên độ dao động của vật là
 A. 8 cm.
 B. 16 cm.
 *C. 4 cm.
 D. 2 cm.
+Lời giải: Đoạn thẳng dài bằng hai lần biên độ: A = 8 : 2 = 4 cm.
 
 Câu 16. Trong một dao động điều hoà, đại lượng nào sau đây không đổi theo thời gian?
 A. Li độ.
 B. Pha của dao động.
 *C. Biên độ.
 D. Vị trí của vật.
+Lời giải: Biên độ là hằng số; li độ, pha và vị trí của vật thay đổi theo thời gian.
 
 Câu 17. Một vật dao động điều hoà với phương trình $x = 6\cos\left(\pi t + \dfrac{\pi}{2}\right)$ (cm). Ở thời điểm t = 0, vật ở
 *A. vị trí cân bằng.
 B. vị trí biên dương.
 C. vị trí biên âm.
 D. vị trí có li độ 3 cm.
+Lời giải: Tại t = 0: $x = 6\cos\dfrac{\pi}{2} = 0$, vật ở vị trí cân bằng.
 
 Câu 18. Phương trình $x = 5\sin(2\pi t)$ (cm) viết dưới dạng hàm côsin là
 A. $x = 5\cos(2\pi t)$ (cm).
 B. $x = 5\cos\left(2\pi t + \dfrac{\pi}{2}\right)$ (cm).
 *C. $x = 5\cos\left(2\pi t - \dfrac{\pi}{2}\right)$ (cm).
 D. $x = 5\cos(2\pi t + \pi)$ (cm).
+Lời giải: Vì $\sin\alpha = \cos\left(\alpha - \dfrac{\pi}{2}\right)$ nên $x = 5\cos\left(2\pi t - \dfrac{\pi}{2}\right)$ cm.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một vật dao động điều hoà với phương trình $x = 6\cos\left(2\pi t - \dfrac{\pi}{3}\right)$ (cm).
@@ -138,10 +156,12 @@ a) Dao động điều hoà là một dao động tuần hoàn. (Đ)
 b) Dao động của cành cây đu đưa khi gió thổi là dao động tuần hoàn. (S)
 c) Đồ thị li độ – thời gian của một vật dao động điều hoà là một đường hình sin. (Đ)
 d) Hai vật dao động điều hoà có cùng biên độ thì luôn có cùng pha ban đầu. (S)
+Lời giải: Cành cây trong gió dao động không đều nên không tuần hoàn. Hai dao động cùng biên độ vẫn có thể khác pha ban đầu.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật dao động điều hoà với phương trình $x = 8\cos\left(2\pi t - \dfrac{\pi}{3}\right)$ (cm). Li độ của vật ở thời điểm t = 0 là bao nhiêu xentimét?
 Đáp án: 4
+Lời giải: Tại t = 0: $x = 8\cos\left(-\dfrac{\pi}{3}\right) = 8 \cdot 0{,}5 = 4$ cm.
 
 Câu 2. Một vật dao động điều hoà với phương trình $x = 12\cos\left(\pi t + \dfrac{\pi}{6}\right)$ (cm). Li độ của vật ở thời điểm $t = \dfrac{1}{3}$ s là bao nhiêu xentimét?
 Đáp án: 0
@@ -149,6 +169,7 @@ Lời giải: Pha = π/3 + π/6 = π/2 nên x = 0.
 
 Câu 3. Một vật dao động điều hoà trên một đoạn thẳng dài 25 cm. Biên độ dao động của vật là bao nhiêu xentimét?
 Đáp án: 12,5|12.5
+Lời giải: A = 25 : 2 = 12,5 cm.
 
 Câu 4. Một vật dao động điều hoà với phương trình $x = 6\cos\left(4\pi t + \dfrac{\pi}{3}\right)$ (cm). Li độ của vật ở thời điểm t = 0,25 s là bao nhiêu xentimét?
 Đáp án: -3|−3
@@ -160,3 +181,4 @@ Lời giải: Pha = 3π + π/4 = 13π/4.
 
 Câu 6. Một vật dao động điều hoà có li độ lớn nhất là 9 cm. Li độ nhỏ nhất (giá trị đại số) của vật là bao nhiêu xentimét?
 Đáp án: -9|−9
+Lời giải: Li độ nằm trong khoảng từ −A đến A; li độ lớn nhất 9 cm nên A = 9 cm và li độ nhỏ nhất là −9 cm.

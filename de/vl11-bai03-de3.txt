@@ -8,108 +8,126 @@ Câu 1. Phương trình vận tốc $v = -\omega A\sin(\omega t + \varphi)$ củ
 B. tăng đều theo thời gian.
 C. theo hàm bậc hai của thời gian.
 D. không đổi theo thời gian.
+Lời giải: Vận tốc là hàm sin của thời gian với cùng ω, nên biến thiên tuần hoàn cùng chu kì với li độ.
 
 Câu 2. Gia tốc tức thời của vật dao động điều hoà bằng độ dốc của đồ thị nào tại điểm đang xét?
 *A. Đồ thị vận tốc – thời gian.
 B. Đồ thị li độ – thời gian.
 C. Đồ thị gia tốc – thời gian.
 D. Đồ thị gia tốc – li độ.
+Lời giải: Gia tốc là đạo hàm của vận tốc theo thời gian, nên bằng độ dốc của đồ thị vận tốc – thời gian.
 
 Câu 3. So với li độ, gia tốc của vật dao động điều hoà
 *A. ngược pha.
 B. cùng pha.
 C. sớm pha $\dfrac{\pi}{2}$.
 D. trễ pha $\dfrac{\pi}{2}$.
+Lời giải: $a = -\omega^2 x$: gia tốc luôn ngược dấu với li độ, tức ngược pha.
 
 Câu 4. Khi vật dao động điều hoà đi từ vị trí biên về vị trí cân bằng thì vật chuyển động
 *A. nhanh dần.
 B. chậm dần.
 C. thẳng đều.
 D. nhanh dần đều.
+Lời giải: Từ biên về vị trí cân bằng, gia tốc cùng chiều vận tốc nên vật chuyển động nhanh dần (không đều vì gia tốc thay đổi).
 
 Câu 5. Vectơ gia tốc của vật dao động điều hoà
 A. luôn hướng ra xa vị trí cân bằng.
 *B. luôn hướng về vị trí cân bằng.
 C. luôn cùng hướng với vectơ vận tốc.
 D. luôn có độ lớn không đổi.
+Lời giải: $a = -\omega^2 x$ luôn ngược dấu li độ nên vectơ gia tốc luôn hướng về vị trí cân bằng.
 
 Câu 6. Một vật dao động điều hoà với biên độ A, tần số góc ω. Khi vật có li độ x thì độ lớn vận tốc của vật là
 *A. $\omega\sqrt{A^2 - x^2}$.
 B. $\omega\sqrt{x^2 - A^2}$.
 C. $\dfrac{\sqrt{A^2 - x^2}}{\omega}$.
 D. $\omega(A - x)$.
+Lời giải: Từ $A^2 = x^2 + \dfrac{v^2}{\omega^2}$: $|v| = \omega\sqrt{A^2 - x^2}$.
 
 Câu 7. Một vật dao động điều hoà với biên độ A, tần số góc ω. Độ lớn gia tốc cực đại của vật là
 *A. $\omega^2 A$.
 B. ωA.
 C. $\omega^2 A^2$.
 D. $\dfrac{A}{\omega^2}$.
+Lời giải: $|a| = \omega^2|x|$, lớn nhất khi $|x| = A$: $a_{max} = \omega^2 A$.
 
 Câu 8. Trong hệ SI, đơn vị của gia tốc là
 *A. m/s².
 B. m/s.
 C. rad/s.
 D. m.
+Lời giải: Gia tốc là độ biến thiên vận tốc trong một đơn vị thời gian: đơn vị m/s².
 
 Câu 9. Đồ thị vận tốc – thời gian của một vật dao động điều hoà là
 *A. một đường hình sin.
 B. một đường thẳng.
 C. một đường parabol.
 D. một đường tròn.
+Lời giải: Vận tốc là hàm sin của thời gian nên đồ thị vận tốc – thời gian là đường hình sin.
 
 Câu 10. Trên đồ thị li độ – thời gian của một vật dao động điều hoà, tại điểm mà đồ thị có độ dốc bằng 0 thì vật
 *A. ở vị trí biên.
 B. ở vị trí cân bằng.
 C. có tốc độ cực đại.
 D. có gia tốc bằng 0.
+Lời giải: Độ dốc đồ thị li độ – thời gian là vận tốc; độ dốc bằng 0 nghĩa là v = 0, vật ở vị trí biên.
 
 Câu 11. Một vật dao động điều hoà với phương trình $x = 10\cos(3t)$ (cm). Tốc độ cực đại của vật là
 *A. 30 cm/s.
 B. 10 cm/s.
 C. 3 cm/s.
 D. 90 cm/s.
+Lời giải: $v_{max} = \omega A = 3 \cdot 10 = 30$ cm/s.
 
 Câu 12. Một vật dao động điều hoà với phương trình $x = 2\cos(6t)$ (cm). Độ lớn gia tốc cực đại của vật là
 *A. 72 cm/s².
 B. 12 cm/s².
 C. 36 cm/s².
 D. 144 cm/s².
+Lời giải: $a_{max} = \omega^2 A = 6^2 \cdot 2 = 72$ cm/s².
 
 Câu 13. Một vật dao động điều hoà với tần số góc 4 rad/s. Khi vật có li độ 3 cm thì gia tốc của vật là
 *A. −48 cm/s².
 B. 48 cm/s².
 C. −12 cm/s².
 D. 12 cm/s².
+Lời giải: $a = -\omega^2 x = -4^2 \cdot (3) = -48$ cm/s².
 
 Câu 14. Một vật dao động điều hoà với phương trình $x = 6\cos\left(\pi t - \dfrac{\pi}{2}\right)$ (cm). Vận tốc của vật ở thời điểm t = 0 là
 *A. 6π cm/s.
 B. −6π cm/s.
 C. 0.
 D. 6 cm/s.
+Lời giải: $v = -6\pi\sin\left(-\dfrac{\pi}{2}\right) = 6\pi$ cm/s.
 
 Câu 15. Một vật dao động điều hoà với biên độ 5 cm, tần số góc 10 rad/s. Khi vật có li độ 3 cm thì tốc độ của vật là
 *A. 40 cm/s.
 B. 50 cm/s.
 C. 30 cm/s.
 D. 20 cm/s.
+Lời giải: $|v| = \omega\sqrt{A^2 - x^2} = 10\sqrt{5^2 - 3^2} = 40$ cm/s.
 
 Câu 16. Một vật dao động điều hoà với tần số góc 6 rad/s và tốc độ cực đại 24 cm/s. Biên độ dao động của vật là
 *A. 4 cm.
 B. 144 cm.
 C. 0,25 cm.
 D. 18 cm.
+Lời giải: $A = \dfrac{v_{max}}{\omega} = \dfrac{24}{6} = 4$ cm.
 
 Câu 17. Một vật dao động điều hoà với biên độ 6 cm, độ lớn gia tốc cực đại 150 cm/s². Tần số góc của dao động là
 *A. 5 rad/s.
 B. 25 rad/s.
 C. 900 rad/s.
 D. 0,2 rad/s.
+Lời giải: $\omega = \sqrt{\dfrac{a_{max}}{A}} = \sqrt{\dfrac{150}{6}} = 5$ rad/s.
 
 Câu 18. Một vật dao động điều hoà với phương trình $x = 4\cos(2\pi t)$ (cm). Vận tốc của vật ở thời điểm t = 0,25 s là
 *A. −8π cm/s.
 B. 8π cm/s.
 C. 0.
 D. −4π cm/s.
+Lời giải: $v = -8\pi\sin(2\pi \cdot 0{,}25) = -8\pi\sin\dfrac{\pi}{2} = -8\pi$ cm/s.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một vật dao động điều hoà với phương trình $x = 5\cos\left(10t + \dfrac{\pi}{2}\right)$ (cm).
@@ -143,15 +161,19 @@ Lời giải: |a| = 36 . 8 = 288 cm/s² = 2,88 m/s².
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật dao động điều hoà với phương trình $x = 11\cos(5t)$ (cm). Tốc độ cực đại của vật là bao nhiêu cm/s?
 Đáp án: 55
+Lời giải: $v_{max} = \omega A = 5 \cdot 11 = 55$ cm/s.
 
 Câu 2. Một vật dao động điều hoà với phương trình $x = 3\cos(8t)$ (cm). Độ lớn gia tốc cực đại của vật là bao nhiêu cm/s²?
 Đáp án: 192
+Lời giải: $a_{max} = \omega^2 A = 8^2 \cdot 3 = 192$ cm/s².
 
 Câu 3. Một vật dao động điều hoà với tần số góc 4 rad/s. Khi vật có li độ −5 cm thì gia tốc của vật là bao nhiêu cm/s²?
 Đáp án: 80
+Lời giải: $a = -\omega^2 x = -4^2 \cdot (-5) = 80$ cm/s².
 
 Câu 4. Một vật dao động điều hoà với biên độ 17 cm, tần số góc 2 rad/s. Khi vật có li độ 8 cm thì tốc độ của vật là bao nhiêu cm/s?
 Đáp án: 30
+Lời giải: $|v| = \omega\sqrt{A^2 - x^2} = 2\sqrt{17^2 - 8^2} = 30$ cm/s.
 
 Câu 5. Một vật dao động điều hoà có tốc độ cực đại 28 cm/s và độ lớn gia tốc cực đại 56 cm/s². Biên độ dao động của vật là bao nhiêu xentimét?
 Đáp án: 14

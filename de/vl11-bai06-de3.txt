@@ -8,108 +8,126 @@ Câu 1. Dao động tắt dần càng nhanh khi
 B. lực cản của môi trường càng nhỏ.
 C. khối lượng của vật càng lớn và không có lực cản.
 D. tần số riêng của hệ càng lớn và không có lực cản.
+Lời giải: Lực cản càng lớn thì cơ năng mất càng nhanh, dao động tắt càng nhanh.
 
 Câu 2. Lực ma sát và lực cản của môi trường làm cơ năng của con lắc chuyển hoá dần thành
 *A. nhiệt năng.
 B. động năng.
 C. thế năng đàn hồi.
 D. điện năng.
+Lời giải: Công của ma sát và lực cản làm cơ năng chuyển hoá thành nhiệt năng.
 
 Câu 3. Khi không có ma sát, con lắc dao động tự do với tần số
 *A. bằng tần số riêng f₀ của con lắc.
 B. bằng tần số của ngoại lực.
 C. giảm dần theo thời gian.
 D. tăng dần theo thời gian.
+Lời giải: Không ma sát, con lắc dao động tự do với tần số riêng f₀.
 
 Câu 4. Ví dụ nào sau đây là dao động cưỡng bức?
 *A. Thân xe buýt rung khi xe dừng ở bến mà không tắt máy.
 B. Quả lắc được kéo lệch rồi thả, dao động trong không khí cho tới khi dừng.
 C. Con lắc lí tưởng dao động không ma sát.
 D. Khung xe hết rung nhờ bộ phận giảm xóc.
+Lời giải: Máy nổ tạo lực tuần hoàn tác dụng lên thân xe: dao động cưỡng bức.
 
 Câu 5. Khi đã ổn định, dao động cưỡng bức có
 *A. biên độ không đổi và tần số bằng tần số của ngoại lực.
 B. biên độ giảm dần và tần số bằng tần số riêng.
 C. biên độ tăng dần và tần số bằng tần số riêng.
 D. biên độ không đổi và tần số bằng tần số riêng.
+Lời giải: Khi ổn định, dao động cưỡng bức có biên độ không đổi, tần số bằng tần số ngoại lực.
 
 Câu 6. Điều kiện xảy ra hiện tượng cộng hưởng là
 *A. tần số f của lực cưỡng bức bằng tần số riêng f₀ của hệ.
 B. tần số f của lực cưỡng bức gấp đôi tần số riêng f₀.
 C. biên độ của lực cưỡng bức bằng biên độ dao động.
 D. lực cản của môi trường bằng 0.
+Lời giải: Cộng hưởng xảy ra khi f = f₀.
 
 Câu 7. Với cùng một hệ dao động, hiện tượng cộng hưởng thể hiện rõ nhất (đồ thị cộng hưởng nhọn nhất) khi
 *A. lực cản của môi trường nhỏ.
 B. lực cản của môi trường lớn.
 C. biên độ ngoại lực rất nhỏ.
 D. tần số ngoại lực rất lớn.
+Lời giải: Lực cản nhỏ thì biên độ cộng hưởng lớn, đồ thị nhọn, cộng hưởng rõ.
 
 Câu 8. Khi một đoàn quân đi qua cầu, người chỉ huy thường ra lệnh không đi đều bước để
 *A. tránh xảy ra cộng hưởng làm cầu dao động mạnh có thể bị hỏng.
 B. đi qua cầu nhanh hơn.
 C. làm dao động của cầu tắt nhanh hơn.
 D. giảm trọng lượng tác dụng lên cầu.
+Lời giải: Đi đều bước tạo lực tuần hoàn có thể trùng tần số riêng của cầu, gây cộng hưởng; đi không đều để tránh điều đó.
 
 Câu 9. Bộ phận giảm xóc của xe máy hoạt động dựa trên
 *A. dao động tắt dần.
 B. dao động cưỡng bức có cộng hưởng.
 C. dao động tự do không ma sát.
 D. dao động có biên độ tăng dần.
+Lời giải: Giảm xóc làm dao động của khung xe tắt nhanh: ứng dụng dao động tắt dần.
 
 Câu 10. Trong lò vi sóng, hệ dao động cưỡng bức hấp thụ năng lượng vi sóng là
 *A. các phân tử nước trong thực phẩm.
 B. vỏ kim loại của lò.
 C. đĩa thuỷ tinh trong lò.
 D. không khí ngoài lò.
+Lời giải: Các phân tử nước trong thực phẩm dao động cưỡng bức theo vi sóng và hấp thụ năng lượng.
 
 Câu 11. Hai con lắc A và B có tần số riêng lần lượt là 2 Hz và 5 Hz, cùng chịu tác dụng của một ngoại lực tuần hoàn tần số 4,5 Hz. Khi ổn định, con lắc dao động mạnh hơn là
 A. con lắc A.
 *B. con lắc B.
 C. cả hai dao động mạnh như nhau.
 D. không con lắc nào dao động.
+Lời giải: Tần số ngoại lực 4,5 Hz gần tần số riêng 5 Hz của B hơn (lệch 0,5 Hz so với 2,5 Hz) nên B dao động mạnh hơn.
 
 Câu 12. Một con lắc lò xo gồm vật khối lượng 0,1 kg và lò xo độ cứng 160 N/m chịu tác dụng của ngoại lực $F = F_0\cos(\omega t)$. Biên độ dao động cưỡng bức lớn nhất khi ω bằng
 *A. 40 rad/s.
 B. 1 600 rad/s.
 C. 4 rad/s.
 D. 16 rad/s.
+Lời giải: Cộng hưởng khi ω bằng tần số góc riêng: $\omega_0 = \sqrt{\dfrac{k}{m}} = \sqrt{\dfrac{160}{0{,}1}} = 40$ rad/s.
 
 Câu 13. Một con lắc đơn dài 0,16 m treo trong toa tàu, bị kích động mỗi khi bánh xe qua chỗ nối hai thanh ray dài 12 m. Lấy g = π² m/s². Con lắc dao động mạnh nhất khi tàu chạy với tốc độ
 *A. 15 m/s.
 B. 9,6 m/s.
 C. 1,2 m/s.
 D. 30 m/s.
+Lời giải: $T_0 = 2\pi\sqrt{\dfrac{0{,}16}{\pi^2}} = 0{,}8$ s; mạnh nhất khi $v = \dfrac{12}{0{,}8} = 15$ m/s.
 
 Câu 14. Một con lắc dao động tắt dần, sau mỗi chu kì biên độ giảm 20% so với biên độ trước đó. Sau một chu kì, cơ năng của con lắc còn bằng
 *A. 64% cơ năng trước đó.
 B. 80% cơ năng trước đó.
 C. 36% cơ năng trước đó.
 D. 20% cơ năng trước đó.
+Lời giải: Biên độ còn 80% nên cơ năng (tỉ lệ $A^2$) còn $0{,}8^2 = 0{,}64$, tức 64%.
 
 Câu 15. Một người xách xô nước đi đều, mỗi bước dài 0,4 m. Chu kì dao động riêng của nước trong xô là 0,5 s. Nước sóng sánh mạnh nhất khi người đó đi với tốc độ
 *A. 0,8 m/s.
 B. 0,2 m/s.
 C. 1,25 m/s.
 D. 0,9 m/s.
+Lời giải: Xe (người, tàu) bị kích động mạnh nhất khi thời gian đi hết một khoảng bằng chu kì riêng: $v = \dfrac{0{,}4}{0{,}5} = 0{,}8$ m/s.
 
 Câu 16. Giữ nguyên tần số của ngoại lực, nếu tăng biên độ của ngoại lực thì biên độ của dao động cưỡng bức
 *A. tăng.
 B. giảm.
 C. không đổi.
 D. bằng 0.
+Lời giải: Biên độ dao động cưỡng bức tỉ lệ với biên độ ngoại lực, nên tăng theo.
 
 Câu 17. Một con lắc dao động tắt dần chậm, sau mỗi chu kì cơ năng giảm 19%. Sau mỗi chu kì, biên độ giảm
 *A. 10%.
 B. 19%.
 C. 81%.
 D. 9,5%.
+Lời giải: Cơ năng còn 81% nên biên độ còn $\sqrt{0{,}81} = 0{,}9$, tức giảm 10%.
 
 Câu 18. Hộp cộng hưởng của đàn ghi ta có tác dụng
 *A. làm cho âm phát ra to hơn.
 B. làm dây đàn dao động tắt nhanh.
 C. làm dây đàn không dao động.
 D. làm giảm độ cao của âm.
+Lời giải: Hộp cộng hưởng khuếch đại dao động của dây đàn nên âm to hơn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Trong thí nghiệm khảo sát dao động tắt dần, vật nặng của con lắc đơn có gắn bút dạ luôn tiếp xúc với một tấm nhựa chuyển động đều.
@@ -117,24 +135,28 @@ a) Đường do bút ghi lại trên tấm nhựa có biên độ giảm dần. 
 b) Chu kì dao động của con lắc gần như không đổi. (Đ)
 c) Ma sát giữa bút dạ và tấm nhựa góp phần làm dao động tắt dần. (Đ)
 d) Nếu bỏ bút dạ ra và giảm ma sát ở chỗ treo thì dao động tắt nhanh hơn. (S)
+Lời giải: Bỏ bút và giảm ma sát thì lực cản nhỏ hơn, dao động tắt chậm hơn chứ không nhanh hơn.
 
 Câu 2. Một con lắc lò xo gồm vật khối lượng 0,25 kg và lò xo độ cứng 25 N/m chịu tác dụng của ngoại lực $F = F_0\cos(\omega t)$ có biên độ không đổi, ω thay đổi được.
 a) Tần số góc riêng của con lắc là 10 rad/s. (Đ)
 b) Khi ω = 10 rad/s thì xảy ra hiện tượng cộng hưởng. (Đ)
 c) Khi ω = 20 rad/s thì biên độ dao động cưỡng bức lớn hơn khi ω = 10 rad/s. (S)
 d) Chu kì dao động riêng của con lắc là 0,2π s. (Đ)
+Lời giải: $\omega_0 = \sqrt{\dfrac{25}{0{,}25}} = 10$ rad/s, $T_0 = \dfrac{2\pi}{10} = 0{,}2\pi$ s. Cộng hưởng ở ω = 10 rad/s, nên ω = 20 rad/s cho biên độ nhỏ hơn.
 
 Câu 3. Một con lắc đơn dài 0,64 m treo trên trần một toa tàu, bị kích động mỗi khi bánh xe qua chỗ nối hai thanh ray dài 12,8 m. Lấy g = π² m/s².
 a) Chu kì dao động riêng của con lắc là 1,6 s. (Đ)
 b) Con lắc dao động mạnh nhất khi tàu chạy với tốc độ 8 m/s. (Đ)
 c) Con lắc dao động mạnh nhất khi tàu chạy với tốc độ 16 m/s. (S)
 d) Khi tàu chạy đều, dao động của con lắc là dao động cưỡng bức. (Đ)
+Lời giải: $T_0 = 2\sqrt{0{,}64} = 1{,}6$ s; mạnh nhất khi $v = \dfrac{12{,}8}{1{,}6} = 8$ m/s, không phải 16 m/s.
 
 Câu 4. Khi máy giặt vắt, lồng giặt quay nhanh dần; có một lúc máy rung rất mạnh, sau đó lại êm hơn khi lồng quay nhanh hơn nữa.
 a) Máy rung mạnh nhất khi tần số quay của lồng bằng tần số riêng của máy. (Đ)
 b) Khi tốc độ quay tiếp tục tăng vượt qua giá trị đó thì máy rung yếu đi. (Đ)
 c) Lắp đệm cao su dưới chân máy giúp dao động của vỏ máy tắt nhanh hơn. (Đ)
 d) Dao động của vỏ máy khi lồng quay đều là dao động tự do. (S)
+Lời giải: Lồng quay tạo lực tuần hoàn lên vỏ máy nên vỏ máy dao động cưỡng bức, không phải dao động tự do.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một con lắc dao động tắt dần, cứ sau mỗi chu kì biên độ giảm 5%. Phần năng lượng của con lắc bị mất đi trong một chu kì bằng bao nhiêu phần trăm? (Làm tròn đến hàng phần mười.)
@@ -143,15 +165,19 @@ Lời giải: 1 − 0,95² = 0,0975 ≈ 9,8%.
 
 Câu 2. Một con lắc lò xo gồm vật khối lượng 0,1 kg và lò xo độ cứng 90 N/m chịu tác dụng của ngoại lực $F = F_0\cos(\omega t)$. Biên độ dao động cưỡng bức lớn nhất khi ω bằng bao nhiêu rad/s?
 Đáp án: 30
+Lời giải: Cộng hưởng khi ω bằng tần số góc riêng: $\omega_0 = \sqrt{\dfrac{k}{m}} = \sqrt{\dfrac{90}{0{,}1}} = 30$ rad/s.
 
 Câu 3. Một con lắc đơn dài 1 m treo trong toa tàu, bị kích động mỗi khi bánh xe qua chỗ nối hai thanh ray dài 25 m. Lấy g = π² m/s². Con lắc dao động mạnh nhất khi tàu chạy với tốc độ bao nhiêu m/s?
 Đáp án: 12,5|12.5
+Lời giải: $T_0 = 2\pi\sqrt{\dfrac{1}{\pi^2}} = 2$ s; mạnh nhất khi $v = \dfrac{25}{2} = 12{,}5$ m/s.
 
 Câu 4. Một xe chạy trên đường có những rãnh nhỏ cách đều nhau 2,4 m. Khung xe có chu kì dao động riêng 0,8 s. Xe bị rung mạnh nhất khi chạy với tốc độ bao nhiêu m/s?
 Đáp án: 3
+Lời giải: Xe (người, tàu) bị kích động mạnh nhất khi thời gian đi hết một khoảng bằng chu kì riêng: $v = \dfrac{2{,}4}{0{,}8} = 3$ m/s.
 
 Câu 5. Một hệ dao động có chu kì riêng 0,25 s. Ngoại lực tuần hoàn có tần số bằng bao nhiêu héc thì gây ra cộng hưởng?
 Đáp án: 4
+Lời giải: Cộng hưởng khi $f = f_0 = \dfrac{1}{0{,}25} = 4$ Hz.
 
 Câu 6. Một con lắc dao động tắt dần, sau một chu kì cơ năng giảm 75%. Sau chu kì đó, biên độ giảm bao nhiêu phần trăm?
 Đáp án: 50
