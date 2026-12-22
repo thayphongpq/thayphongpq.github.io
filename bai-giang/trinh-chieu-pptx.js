@@ -1904,7 +1904,8 @@
         for (var j = 0; j < buoc.length; j++) { dat(buoc[j]); if (vua()) { xong = true; return true; } }
         return false;
       });
-      if (!xong) { o.forEach(function (c) { c.classList.remove("vi-nho"); }); dat(0); }
+      // Không cỡ nào vừa: giữ cỡ gốc tiếng Anh, thu nhỏ tiếng Việt để bảng bớt dài.
+      if (!xong) { o.forEach(function (c) { c.classList.add("vi-nho"); }); dat(0); }
       o.forEach(function (c) {
         var nhoNhat = Infinity;
         c.querySelectorAll(".dich-noi").forEach(function (x) { if (x.offsetParent) nhoNhat = Math.min(nhoNhat, parseFloat(getComputedStyle(x).fontSize)); });
