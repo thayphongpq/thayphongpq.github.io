@@ -8,18 +8,21 @@ A. cùng hướng với vận tốc của vật so với bề mặt.
 *B. ngược hướng với vận tốc của vật so với bề mặt.
 C. vuông góc với bề mặt tiếp xúc.
 D. thẳng đứng hướng xuống.
+Lời giải: Ma sát trượt ngược hướng vận tốc của vật so với bề mặt.
 
 Câu 2. Hệ số ma sát trượt giữa hai bề mặt tiếp xúc phụ thuộc vào
 A. diện tích tiếp xúc giữa hai bề mặt.
 B. tốc độ trượt của vật.
 *C. vật liệu và tình trạng của hai bề mặt tiếp xúc.
 D. khối lượng của vật.
+Lời giải: Hệ số ma sát trượt phụ thuộc vật liệu và tình trạng hai bề mặt.
 
 Câu 3. Độ lớn của lực ma sát trượt KHÔNG phụ thuộc vào
 *A. diện tích tiếp xúc giữa vật và bề mặt.
 B. độ lớn của áp lực giữa vật và bề mặt.
 C. vật liệu của hai bề mặt tiếp xúc.
 D. tình trạng (độ nhám, độ khô ướt) của hai bề mặt tiếp xúc.
+Lời giải: F = μN không phụ thuộc diện tích tiếp xúc.
 
 Câu 4. Khi đi bộ trên đường, lực giúp người tiến về phía trước là
 A. lực ma sát trượt.
@@ -40,6 +43,7 @@ Câu 6. Người ta lắp ổ bi (vòng bi) vào trục quay của bánh xe nh�
 B. tăng ma sát để bánh xe quay đều.
 C. thay ma sát lăn bằng ma sát trượt.
 D. tăng áp lực lên trục quay.
+Lời giải: Ổ bi thay ma sát trượt bằng ma sát lăn nhỏ hơn nhiều.
 
 Câu 7. Một vật có khối lượng 5 kg đang trượt trên mặt sàn nằm ngang thì chỉ còn chịu tác dụng của lực ma sát theo phương ngang. Hệ số ma sát trượt là 0,3. Lấy $g = 10$ m/s². Độ lớn gia tốc của vật là
 A. 0,3 m/s².

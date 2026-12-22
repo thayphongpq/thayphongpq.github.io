@@ -8,6 +8,7 @@ Câu 1. Công thức vận tốc của chuyển động thẳng biến đổi đ
 B. $v = v_0 + \dfrac{1}{2}at^2$.
 C. $v = v_0 t + \dfrac{1}{2}at^2$.
 D. $v = at^2$.
+Lời giải: $v = v_0 + at$.
 
 Câu 2. Đồ thị vận tốc – thời gian của chuyển động thẳng biến đổi đều là
 *A. một đoạn thẳng xiên góc (không song song với trục thời gian).
@@ -21,12 +22,14 @@ Câu 3. Diện tích giới hạn bởi đồ thị vận tốc – thời gian 
 B. gia tốc của vật.
 C. vận tốc ban đầu của vật.
 D. thời gian chuyển động của vật.
+Lời giải: Diện tích dưới đồ thị v–t bằng độ dịch chuyển.
 
 Câu 4. Hệ thức liên hệ giữa vận tốc, gia tốc và độ dịch chuyển trong chuyển động thẳng biến đổi đều là
 *A. $v^2 - v_0^2 = 2ad$.
 B. $v - v_0 = 2ad$.
 C. $v^2 + v_0^2 = 2ad$.
 D. $v^2 - v_0^2 = ad$.
+Lời giải: $v^2 - v_0^2 = 2ad$.
 
 Câu 5. Một ô tô bắt đầu chuyển động nhanh dần đều từ trạng thái đứng yên với gia tốc 2 m/s². Quãng đường ô tô đi được trong 5 s đầu là
 *A. 25 m.
@@ -47,6 +50,7 @@ Câu 7. Vận tốc của một vật chuyển động thẳng biến đổi đ�
 B. 2 m/s và 4 m/s².
 C. 4 m/s và 1 m/s².
 D. 4 m/s và 4 m/s².
+Lời giải: So với $v = v_0 + at$: $v_0 = 4$ m/s, $a = 2$ m/s².
 
 Câu 8. Đồ thị vận tốc – thời gian của một vật là đoạn thẳng đi từ điểm (0 s; 20 m/s) đến điểm (10 s; 0 m/s). Vật đang
 A. chuyển động nhanh dần đều với gia tốc 2 m/s².

@@ -8,24 +8,28 @@ A. hiệu của động năng và thế năng của vật.
 B. tích của động năng và thế năng của vật.
 C. thế năng của vật.
 *D. tổng động năng và thế năng của vật.
+Lời giải: Cơ năng bằng tổng động năng và thế năng.
 
 Câu 2. Cơ năng của một vật được bảo toàn khi
 A. vật chịu tác dụng của lực ma sát.
 *B. vật chỉ chịu tác dụng của trọng lực.
 C. vật chuyển động thẳng đều theo phương thẳng đứng.
 D. vật chịu tác dụng của lực cản không khí.
+Lời giải: Cơ năng bảo toàn khi vật chỉ chịu trọng lực.
 
 Câu 3. Một vật được ném thẳng đứng lên cao, bỏ qua lực cản của không khí. Trong quá trình vật đi lên
 A. động năng tăng, thế năng giảm.
 B. động năng và thế năng đều tăng.
 *C. động năng giảm, thế năng tăng.
 D. cơ năng của vật giảm.
+Lời giải: Đi lên: tốc độ giảm nên động năng giảm, độ cao tăng nên thế năng tăng; cơ năng không đổi.
 
 Câu 4. Một con lắc đơn dao động, bỏ qua mọi lực cản. Khi vật nặng đi qua vị trí thấp nhất thì
 *A. động năng lớn nhất, thế năng nhỏ nhất.
 B. động năng bằng 0.
 C. thế năng lớn nhất.
 D. cơ năng lớn nhất.
+Lời giải: Ở vị trí thấp nhất thế năng nhỏ nhất nên động năng lớn nhất; cơ năng không đổi.
 
 Câu 5. Một vật có khối lượng 1 kg rơi tự do từ độ cao 20 m. Lấy $g = 10$ m/s². Tốc độ của vật ngay trước khi chạm đất là
 A. 10 m/s.

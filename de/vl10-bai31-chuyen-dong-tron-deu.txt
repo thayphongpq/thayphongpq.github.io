@@ -8,24 +8,28 @@ A. có quỹ đạo tròn và tốc độ tăng đều theo thời gian.
 *B. có quỹ đạo tròn và vật đi được những cung tròn có độ dài bằng nhau trong những khoảng thời gian bằng nhau bất kì.
 C. có vectơ vận tốc không đổi cả về hướng và độ lớn.
 D. có quỹ đạo tròn và gia tốc bằng 0.
+Lời giải: Tròn đều: quỹ đạo tròn, đi những cung bằng nhau trong những khoảng thời gian bằng nhau.
 
 Câu 2. Góc 1 rad là góc ở tâm chắn một cung có độ dài
 A. bằng đường kính của đường tròn.
 B. bằng $\pi$ lần bán kính của đường tròn.
 *C. bằng bán kính của đường tròn.
 D. bằng chu vi của đường tròn.
+Lời giải: 1 rad chắn cung dài bằng bán kính.
 
 Câu 3. Một vật chuyển động tròn đều trên quỹ đạo bán kính $r$ với tốc độ góc $\omega$. Tốc độ (tốc độ dài) của vật là
 *A. $v = \omega r$.
 B. $v = \dfrac{\omega}{r}$.
 C. $v = \omega r^2$.
 D. $v = \dfrac{r}{\omega}$.
+Lời giải: $s = \theta r$ nên $v = \omega r$.
 
 Câu 4. Chu kì $T$ của chuyển động tròn đều liên hệ với tốc độ góc $\omega$ theo công thức
 A. $T = 2\pi\omega$.
 B. $T = \dfrac{\omega}{2\pi}$.
 C. $T = \dfrac{1}{\omega}$.
 *D. $T = \dfrac{2\pi}{\omega}$.
+Lời giải: Một vòng quét $2\pi$ rad trong thời gian T: $T = \dfrac{2\pi}{\omega}$.
 
 Câu 5. Góc $120^\circ$ đổi ra radian là
 A. $\dfrac{\pi}{3}$ rad.

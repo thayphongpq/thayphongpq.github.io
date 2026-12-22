@@ -8,12 +8,14 @@ A. dừng lại ngay lập tức.
 B. chuyển động chậm dần rồi dừng lại.
 *C. tiếp tục chuyển động thẳng đều.
 D. chuyển động nhanh dần đều.
+Lời giải: Theo định luật 1 Newton, hợp lực bằng 0 thì vật đang chuyển động sẽ tiếp tục chuyển động thẳng đều.
 
 Câu 2. Quán tính là tính chất của mọi vật có xu hướng
 A. luôn chuyển động nhanh dần.
 *B. bảo toàn vận tốc cả về hướng và độ lớn.
 C. luôn trở về trạng thái đứng yên.
 D. chuyển động theo hướng của lực tác dụng.
+Lời giải: Quán tính là xu hướng bảo toàn vận tốc cả hướng và độ lớn.
 
 Câu 3. Hiện tượng nào sau đây KHÔNG phải là biểu hiện của quán tính?
 A. Hành khách ngả người về phía sau khi xe buýt đột ngột tăng tốc.
@@ -34,18 +36,21 @@ A. Newton.
 *B. Galilei.
 C. Aristotle.
 D. Archimedes.
+Lời giải: Galilei làm thí nghiệm máng nghiêng và rút ra nhận định này.
 
 Câu 6. Một quyển sách đang nằm yên trên mặt bàn nằm ngang. Phát biểu nào sau đây là đúng?
 A. Quyển sách không chịu tác dụng của lực nào.
 B. Trọng lực tác dụng lên quyển sách lớn hơn lực đỡ của mặt bàn.
 *C. Các lực tác dụng lên quyển sách cân bằng nhau.
 D. Quyển sách không có quán tính vì đang đứng yên.
+Lời giải: Sách đứng yên nên trọng lực và lực đỡ của bàn cân bằng nhau.
 
 Câu 7. Đẩy một hộp bút trượt trên mặt bàn rồi buông tay, hộp bút chuyển động chậm dần rồi dừng lại. Nguyên nhân là do
 *A. lực ma sát của mặt bàn cản trở chuyển động của hộp bút.
 B. hộp bút hết quán tính.
 C. lực đẩy của tay đã hết.
 D. trọng lực của hộp bút tăng dần.
+Lời giải: Ma sát của mặt bàn cản chuyển động nên hộp bút chậm dần rồi dừng.
 
 Câu 8. Một ô tô chuyển động thẳng đều trên đường nằm ngang, lực kéo của động cơ là 1 500 N. Tổng độ lớn các lực cản tác dụng lên ô tô theo phương ngang là
 A. 0 N.

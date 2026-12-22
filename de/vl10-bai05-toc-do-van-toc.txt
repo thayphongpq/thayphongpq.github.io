@@ -15,12 +15,14 @@ A. $v = \dfrac{s}{t}$.
 *B. $\vec{v} = \dfrac{\vec{d}}{t}$.
 C. $\vec{v} = \vec{d} \cdot t$.
 D. $v = s \cdot t$.
+Lời giải: Vận tốc trung bình là độ dịch chuyển chia thời gian: $\vec{v} = \dfrac{\vec{d}}{t}$.
 
 Câu 3. Trong hệ SI, đơn vị của vận tốc là
 A. km/h.
 *B. m/s.
 C. m/s².
 D. m.s.
+Lời giải: Độ dịch chuyển (m) chia thời gian (s): m/s.
 
 Câu 4. Tốc độ 72 km/h bằng
 *A. 20 m/s.
@@ -48,6 +50,7 @@ A. tốc độ trung bình của xe trên cả chặng đường.
 *B. tốc độ tức thời của xe.
 C. vận tốc trung bình của xe.
 D. quãng đường xe đã đi được.
+Lời giải: Đồng hồ tốc độ chỉ tốc độ của xe tại từng thời điểm, tức tốc độ tức thời.
 
 Câu 8. Một thuyền chạy xuôi dòng. Vận tốc của thuyền so với nước là 10 km/h, vận tốc của nước so với bờ là 2 km/h. Vận tốc của thuyền so với bờ có độ lớn là
 *A. 12 km/h.

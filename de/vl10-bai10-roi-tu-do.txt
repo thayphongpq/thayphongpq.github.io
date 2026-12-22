@@ -8,6 +8,7 @@ Câu 1. Sự rơi tự do là
 B. sự rơi của vật trong không khí.
 C. sự rơi của vật nặng trong nước.
 D. chuyển động của vật được ném lên cao.
+Lời giải: Rơi tự do là sự rơi chỉ dưới tác dụng của trọng lực.
 
 Câu 2. Phát biểu nào sau đây về sự rơi tự do là sai?
 A. Vật rơi tự do chuyển động theo phương thẳng đứng, chiều từ trên xuống.
@@ -21,12 +22,14 @@ Câu 3. Chuyển động nào sau đây có thể coi là rơi tự do?
 B. Một chiếc lá đang rơi.
 C. Một chiếc lông chim rơi trong không khí.
 D. Một người nhảy dù đã bung dù.
+Lời giải: Hòn sỏi nhỏ rơi vài mét có lực cản không đáng kể so với trọng lực, coi là rơi tự do.
 
 Câu 4. Trong một ống thủy tinh đã hút hết không khí, người ta thả cùng lúc một viên bi và một chiếc lông chim ở cùng độ cao. Kết quả là
 *A. hai vật rơi nhanh như nhau.
 B. viên bi rơi nhanh hơn.
 C. lông chim rơi nhanh hơn.
 D. lông chim không rơi.
+Lời giải: Không có không khí thì không có lực cản, mọi vật rơi tự do với cùng gia tốc g.
 
 Câu 5. Một vật được thả rơi tự do từ độ cao 20 m so với mặt đất. Lấy $g = 10$ m/s². Thời gian rơi của vật là
 *A. 2 s.

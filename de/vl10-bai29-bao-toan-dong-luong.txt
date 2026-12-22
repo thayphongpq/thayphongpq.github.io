@@ -8,24 +8,28 @@ A. hệ chỉ gồm một vật.
 B. các vật trong hệ chịu tác dụng của ngoại lực rất lớn.
 *C. các vật trong hệ không chịu tác dụng của ngoại lực hoặc các ngoại lực cân bằng nhau.
 D. các vật trong hệ đều đứng yên.
+Lời giải: Hệ kín: không có ngoại lực hoặc các ngoại lực cân bằng nhau.
 
 Câu 2. Nội dung của định luật bảo toàn động lượng là
 A. động lượng của từng vật trong hệ luôn không đổi.
 *B. tổng động lượng của một hệ kín được bảo toàn.
 C. tổng động năng của một hệ kín được bảo toàn.
 D. động lượng của hệ luôn bằng 0.
+Lời giải: Tổng động lượng của hệ kín được bảo toàn.
 
 Câu 3. Va chạm mềm là va chạm mà
 *A. sau va chạm, hai vật dính vào nhau và chuyển động với cùng một vận tốc.
 B. sau va chạm, hai vật tách rời nhau và động năng của hệ được bảo toàn.
 C. tổng động lượng của hệ sau va chạm bằng 0.
 D. tổng động năng của hệ sau va chạm tăng lên.
+Lời giải: Va chạm mềm: hai vật dính vào nhau, cùng vận tốc sau va chạm.
 
 Câu 4. Chuyển động bằng phản lực là chuyển động
 A. do lực ma sát giữa vật và mặt đường gây ra.
 B. do lực hấp dẫn của Trái Đất gây ra.
 C. do lực đẩy của không khí phía trước vật gây ra.
 *D. của một phần của hệ theo một hướng khi phần còn lại tách ra chuyển động theo hướng ngược lại.
+Lời giải: Một phần tách ra theo một hướng thì phần còn lại chuyển động theo hướng ngược lại, do bảo toàn động lượng.
 
 Câu 5. Một xe lăn có khối lượng 2 kg chuyển động với tốc độ 3 m/s đến va chạm với một xe lăn có khối lượng 1 kg đang đứng yên. Sau va chạm, hai xe dính vào nhau. Bỏ qua ma sát. Tốc độ của hai xe ngay sau va chạm là
 A. 1 m/s.
@@ -46,6 +50,7 @@ A. tổng động năng của hệ tăng lên.
 B. tổng động năng của hệ giảm về 0.
 C. toàn bộ động năng chuyển hết thành nhiệt.
 *D. cả tổng động lượng và tổng động năng của hệ đều được bảo toàn.
+Lời giải: Va chạm đàn hồi trong hệ kín bảo toàn cả động lượng và động năng.
 
 Câu 8. Viên bi thứ nhất có khối lượng 1 kg chuyển động với tốc độ 4 m/s đến va chạm trực diện với viên bi thứ hai có khối lượng 2 kg đang chuyển động ngược chiều với tốc độ 1 m/s. Sau va chạm, hai viên bi dính vào nhau. Bỏ qua ma sát. Vận tốc của hai viên bi ngay sau va chạm
 *A. có độ lớn xấp xỉ 0,67 m/s, cùng chiều chuyển động ban đầu của viên bi thứ nhất.

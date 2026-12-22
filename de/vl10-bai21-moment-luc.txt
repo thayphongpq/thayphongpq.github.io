@@ -8,18 +8,21 @@ Câu 1. Moment lực đối với một trục quay là đại lượng đặc t
 B. tác dụng làm vật chuyển động thẳng của lực.
 C. độ biến dạng của vật.
 D. khả năng giữ vật cân bằng của trục quay.
+Lời giải: Moment lực đặc trưng cho tác dụng làm quay của lực.
 
 Câu 2. Moment của lực $F$ đối với một trục quay được tính bằng $M = Fd$, trong đó $d$ là
 A. chiều dài của vật.
 B. khoảng cách từ trục quay đến điểm đặt của lực.
 *C. khoảng cách từ trục quay đến giá của lực (cánh tay đòn).
 D. quãng đường điểm đặt của lực dịch chuyển.
+Lời giải: d là cánh tay đòn: khoảng cách từ trục quay đến giá của lực.
 
 Câu 3. Đơn vị của moment lực trong hệ SI là
 A. N/m.
 *B. N·m.
 C. N.
 D. kg·m/s.
+Lời giải: M = Fd có đơn vị N·m.
 
 Câu 4. Một lực có độ lớn 20 N tác dụng lên một vật có trục quay cố định, cánh tay đòn của lực là 0,5 m. Moment của lực đối với trục quay là
 A. 40 N·m.
@@ -33,6 +36,7 @@ A. song song, cùng chiều, có độ lớn bằng nhau, cùng tác dụng vào
 *B. song song, ngược chiều, có độ lớn bằng nhau, cùng tác dụng vào một vật.
 C. cùng giá, ngược chiều, có độ lớn bằng nhau, tác dụng vào hai vật khác nhau.
 D. vuông góc với nhau, có độ lớn bằng nhau, cùng tác dụng vào một vật.
+Lời giải: Ngẫu lực: hai lực song song, ngược chiều, cùng độ lớn, cùng tác dụng vào một vật.
 
 Câu 6. Một lực tác dụng lên vật có trục quay cố định nhưng giá của lực đi qua trục quay. Lực này
 *A. không làm vật quay vì moment của lực bằng không.

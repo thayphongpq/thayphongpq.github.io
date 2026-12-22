@@ -22,12 +22,14 @@ A. chuyển động thẳng đều.
 *B. đứng yên.
 C. chuyển động nhanh dần.
 D. chuyển động ngược chiều dương.
+Lời giải: Đồ thị nằm ngang: độ dịch chuyển không đổi theo thời gian, vật đứng yên.
 
 Câu 4. Một vật chuyển động thẳng đều có độ dịch chuyển $d = 5t$ ($d$ tính bằng m, $t$ tính bằng s). Vận tốc của vật là
 *A. 5 m/s.
 B. 5t m/s.
 C. 0,2 m/s.
 D. 10 m/s.
+Lời giải: $d = vt$ so với $d = 5t$ cho $v = 5$ m/s.
 
 Câu 5. Đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng đều là đường thẳng đi qua gốc tọa độ và điểm (5 s; 30 m). Vận tốc của vật là
 *A. 6 m/s.
@@ -48,6 +50,7 @@ Câu 7. Hai xe A và B chuyển động thẳng đều theo chiều dương. Tr�
 B. Xe A có vận tốc nhỏ hơn xe B.
 C. Hai xe có vận tốc bằng nhau.
 D. Xe A chuyển động ngược chiều xe B.
+Lời giải: Độ dốc của đồ thị d–t là vận tốc; đồ thị A dốc hơn nên A có vận tốc lớn hơn.
 
 Câu 8. Một ô tô chuyển động thẳng đều với vận tốc 36 km/h. Sau 2 phút, độ dịch chuyển của ô tô có độ lớn là
 *A. 1 200 m.

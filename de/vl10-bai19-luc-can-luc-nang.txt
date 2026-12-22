@@ -8,12 +8,14 @@ A. cùng hướng với chuyển động của vật.
 B. luôn thẳng đứng hướng lên.
 *C. ngược hướng với chuyển động của vật.
 D. vuông góc với hướng chuyển động của vật.
+Lời giải: Lực cản của chất lưu ngược hướng chuyển động.
 
 Câu 2. Lực cản của không khí tác dụng lên một vật chuyển động trong không khí phụ thuộc chủ yếu vào
 *A. hình dạng và tốc độ của vật.
 B. màu sắc của vật.
 C. khối lượng riêng của chất làm vật.
 D. nhiệt độ của vật.
+Lời giải: Lực cản của không khí phụ thuộc chủ yếu vào hình dạng và tốc độ của vật.
 
 Câu 3. Một vật rơi trong không khí. Khi lực cản của không khí có độ lớn bằng trọng lượng của vật thì vật
 A. dừng lại.
@@ -27,6 +29,7 @@ A. thể tích của toàn bộ vật.
 *B. thể tích phần chất lỏng bị vật chiếm chỗ.
 C. thể tích của chất lỏng trong bình.
 D. thể tích phần vật nổi trên mặt chất lỏng.
+Lời giải: V là thể tích phần chất lỏng bị vật chiếm chỗ.
 
 Câu 5. Một vật có thể tích 2 dm³ được nhúng chìm hoàn toàn trong nước. Biết khối lượng riêng của nước là 1 000 kg/m³, lấy $g = 10$ m/s². Lực đẩy Archimedes tác dụng lên vật là
 A. 2 N.
@@ -40,12 +43,14 @@ A. tăng trọng lượng của phương tiện.
 B. tăng lực đẩy Archimedes của không khí.
 C. tăng ma sát với mặt đường.
 *D. giảm lực cản của không khí.
+Lời giải: Dạng thuôn, đầu nhọn giúp giảm lực cản của không khí.
 
 Câu 7. Một khúc gỗ nổi đứng yên trên mặt nước. Độ lớn lực đẩy Archimedes tác dụng lên khúc gỗ
 *A. bằng trọng lượng của khúc gỗ.
 B. lớn hơn trọng lượng của khúc gỗ.
 C. nhỏ hơn trọng lượng của khúc gỗ.
 D. bằng không.
+Lời giải: Gỗ nổi đứng yên nên lực đẩy Archimedes cân bằng trọng lượng.
 
 Câu 8. Một khối gỗ có khối lượng 600 g nổi đứng yên trên mặt nước. Biết khối lượng riêng của nước là 1 000 kg/m³, lấy $g = 10$ m/s². Thể tích phần khối gỗ chìm trong nước là
 A. 60 cm³.

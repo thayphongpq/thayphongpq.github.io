@@ -8,6 +8,7 @@ A. cùng giá, cùng chiều, cùng độ lớn.
 B. cùng giá, ngược chiều, độ lớn khác nhau.
 *C. cùng giá, ngược chiều, cùng độ lớn.
 D. khác giá, ngược chiều, cùng độ lớn.
+Lời giải: Theo định luật 3 Newton, lực và phản lực cùng giá, ngược chiều, cùng độ lớn.
 
 Câu 2. Phát biểu nào sau đây về cặp lực và phản lực là SAI?
 *A. Lực và phản lực là hai lực cân bằng nhau.
@@ -21,6 +22,7 @@ A. $F_1 > F_2$.
 *B. $F_1 = F_2$.
 C. $F_1 < F_2$.
 D. $F_2 = 0$ vì xe con đang đứng yên.
+Lời giải: Hai lực là cặp lực và phản lực nên bằng nhau về độ lớn.
 
 Câu 4. Khi đi bộ, người tiến được về phía trước là nhờ
 A. lực của chân đạp lên mặt đất.
@@ -41,12 +43,14 @@ A. định luật 1 Newton.
 B. định luật vạn vật hấp dẫn.
 *C. định luật 3 Newton.
 D. định luật Archimedes.
+Lời giải: Tên lửa đẩy khí ra sau, khí đẩy tên lửa về trước: định luật 3 Newton.
 
 Câu 7. Một quả bóng có khối lượng 0,5 kg bay đến đập vào tường. Trong lúc va chạm, tường tác dụng lên quả bóng một lực 50 N. Lực do quả bóng tác dụng lên tường có độ lớn
 A. 25 N.
 B. 0 N.
 C. 100 N.
 *D. 50 N.
+Lời giải: Theo định luật 3 Newton, bóng tác dụng lên tường lực cùng độ lớn 50 N.
 
 Câu 8. Hai xe lăn A và B có khối lượng lần lượt 1 kg và 2 kg, đặt sát nhau trên mặt bàn nằm ngang nhẵn. Hai xe đẩy nhau ra. Tỉ số độ lớn gia tốc $\dfrac{a_A}{a_B}$ trong lúc tương tác là
 A. $\dfrac{1}{2}$.

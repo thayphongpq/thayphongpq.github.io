@@ -8,6 +8,7 @@ Câu 1. Công suất là đại lượng đặc trưng cho
 B. độ lớn của công thực hiện được.
 C. năng lượng dự trữ của vật.
 D. độ lớn của lực tác dụng lên vật.
+Lời giải: Công suất là công thực hiện trong một đơn vị thời gian, tức tốc độ thực hiện công.
 
 Câu 2. Đơn vị nào sau đây KHÔNG phải là đơn vị của công suất?
 A. oát (W).
@@ -21,6 +22,7 @@ A. $P = \dfrac{F}{v}$.
 *B. $P = Fv$.
 C. $P = Fv^2$.
 D. $P = \dfrac{v}{F}$.
+Lời giải: $P = \dfrac{A}{t} = \dfrac{Fd}{t} = Fv$.
 
 Câu 4. Một máy thực hiện công 1 200 J trong 1 phút. Công suất của máy là
 A. 1 200 W.

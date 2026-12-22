@@ -8,18 +8,21 @@ A. định luật 3 Newton.
 *B. quy tắc hình bình hành.
 C. quy tắc moment lực.
 D. định luật 1 Newton.
+Lời giải: Thí nghiệm kiểm nghiệm quy tắc hình bình hành.
 
 Câu 2. Trong thí nghiệm tổng hợp lực, dụng cụ dùng để đo độ lớn của các lực là
 A. thước đo góc.
 B. thước thẳng.
 C. đồng hồ đo thời gian.
 *D. lực kế.
+Lời giải: Độ lớn lực đo bằng lực kế.
 
 Câu 3. Trong thí nghiệm tổng hợp hai lực đồng quy, dụng cụ dùng để xác định góc hợp bởi hai lực là
 *A. thước đo góc.
 B. lực kế.
 C. cân điện tử.
 D. quả nặng.
+Lời giải: Góc giữa hai lực đo bằng thước đo góc.
 
 Câu 4. Trong thí nghiệm tổng hợp hai lực đồng quy, người ta dùng hai lực kế kéo điểm nút O của các sợi dây đến một vị trí đã đánh dấu, sau đó thay bằng một lực kế duy nhất. Lực đo bởi lực kế duy nhất là hợp lực của hai lực ban đầu khi
 A. lực kế duy nhất được kéo theo phương thẳng đứng.
@@ -40,6 +43,7 @@ Câu 6. Hai lực song song, cùng chiều, có độ lớn $F_1 = 2$ N và $F_2
 B. song song, ngược chiều với hai lực và có độ lớn 1 N.
 C. song song, cùng chiều với hai lực và có độ lớn 1 N.
 D. vuông góc với hai lực và có độ lớn $\sqrt{13}$ N.
+Lời giải: Hai lực song song cùng chiều: hợp lực cùng chiều, độ lớn F = F₁ + F₂ = 5 N.
 
 Câu 7. Hai lực song song, cùng chiều, có độ lớn $F_1 = 2$ N và $F_2 = 3$ N, giá của hai lực cách nhau 50 cm. Giá của hợp lực nằm trong khoảng giữa hai giá và cách giá của lực $F_1$ một đoạn
 A. 20 cm.

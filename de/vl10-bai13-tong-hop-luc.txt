@@ -8,6 +8,7 @@ A. phân tích một lực thành hai lực thành phần vuông góc với nhau
 *B. thay thế các lực tác dụng đồng thời vào một vật bằng một lực có tác dụng giống hệt như các lực ấy.
 C. cộng độ lớn của tất cả các lực tác dụng lên vật.
 D. thay thế một lực bằng hai hay nhiều lực có tác dụng giống hệt lực đó.
+Lời giải: Tổng hợp lực là thay các lực đồng thời bằng một lực có tác dụng giống hệt.
 
 Câu 2. Hai lực đồng quy có độ lớn $F_1$ và $F_2$. Độ lớn $F$ của hợp lực luôn thỏa mãn
 A. $F = F_1 + F_2$.
@@ -49,6 +50,7 @@ A. chắc chắn đang đứng yên.
 B. chuyển động nhanh dần đều.
 *C. đứng yên hoặc chuyển động thẳng đều.
 D. chuyển động chậm dần rồi dừng lại.
+Lời giải: Hợp lực bằng 0 thì gia tốc bằng 0: vật đứng yên hoặc chuyển động thẳng đều.
 
 Câu 8. Một chất điểm đứng yên dưới tác dụng của ba lực đồng quy $\vec F_1$, $\vec F_2$, $\vec F_3$. Biết $F_1 = 3$ N, $F_2 = 4$ N và $\vec F_1$ vuông góc với $\vec F_2$. Lực $\vec F_3$
 A. có độ lớn 7 N, cùng hướng với hợp lực của $\vec F_1$ và $\vec F_2$.

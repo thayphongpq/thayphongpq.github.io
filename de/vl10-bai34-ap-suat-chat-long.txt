@@ -8,12 +8,14 @@ A. $\rho = mV$.
 B. $\rho = \dfrac{V}{m}$.
 C. $\rho = \dfrac{m}{g}$.
 *D. $\rho = \dfrac{m}{V}$.
+Lời giải: $\rho = \dfrac{m}{V}$.
 
 Câu 2. Đơn vị của áp suất trong hệ SI là
 A. niutơn (N).
 B. niutơn nhân mét vuông (N·m²).
 *C. paxcan (Pa), với 1 Pa = 1 N/m².
 D. jun (J).
+Lời giải: Áp suất có đơn vị Pa, 1 Pa = 1 N/m².
 
 Câu 3. Áp suất do chất lỏng đứng yên gây ra tại một điểm trong lòng chất lỏng phụ thuộc vào
 *A. khối lượng riêng của chất lỏng và độ sâu của điểm đó.
@@ -27,6 +29,7 @@ A. có áp suất khác nhau tùy vị trí.
 *B. có áp suất bằng nhau.
 C. điểm gần thành bình có áp suất lớn hơn.
 D. điểm gần giữa bình có áp suất lớn hơn.
+Lời giải: $p = p_a + \rho g h$: cùng độ sâu thì cùng áp suất.
 
 Câu 5. Một khối gỗ có khối lượng 600 g và thể tích 1 000 cm³. Khối lượng riêng của gỗ là
 A. 0,6 kg/m³.

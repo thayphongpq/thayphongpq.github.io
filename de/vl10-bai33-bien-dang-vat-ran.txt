@@ -8,24 +8,28 @@ A. vật không lấy lại được hình dạng và kích thước ban đầu 
 B. vật bị gãy hoặc bị đứt.
 *C. vật lấy lại được hình dạng và kích thước ban đầu khi ngoại lực thôi tác dụng.
 D. vật chỉ thay đổi khối lượng mà không thay đổi hình dạng.
+Lời giải: Biến dạng đàn hồi: thôi lực thì vật trở lại hình dạng, kích thước ban đầu.
 
 Câu 2. Trong giới hạn đàn hồi, độ lớn lực đàn hồi của lò xo có độ cứng $k$ khi lò xo biến dạng một đoạn $\Delta l$ là
 A. $F_{\text{đh}} = \dfrac{k}{|\Delta l|}$.
 *B. $F_{\text{đh}} = k|\Delta l|$.
 C. $F_{\text{đh}} = k l_0$.
 D. $F_{\text{đh}} = k(\Delta l)^2$.
+Lời giải: Định luật Hooke: $F_{đh} = k|\Delta l|$.
 
 Câu 3. Đơn vị của độ cứng lò xo trong hệ SI là
 A. niutơn (N).
 B. niutơn nhân mét (N·m).
 C. kilôgam trên mét (kg/m).
 *D. niutơn trên mét (N/m).
+Lời giải: $k = \dfrac{F}{|\Delta l|}$ có đơn vị N/m.
 
 Câu 4. Lực đàn hồi của lò xo có hướng
 *A. ngược với hướng của biến dạng (chống lại sự biến dạng).
 B. cùng hướng với hướng của biến dạng.
 C. luôn thẳng đứng hướng xuống.
 D. vuông góc với trục của lò xo.
+Lời giải: Lực đàn hồi chống lại sự biến dạng, ngược hướng biến dạng.
 
 Câu 5. Một lò xo có độ cứng 100 N/m bị kéo dãn 5 cm (trong giới hạn đàn hồi). Độ lớn lực đàn hồi của lò xo là
 *A. 5 N.
@@ -39,6 +43,7 @@ A. Lò xo trong bút bi bị nén nhẹ khi bấm bút.
 B. Sợi dây cao su bị kéo dãn nhẹ.
 *C. Thanh thép bị uốn cong vượt quá giới hạn đàn hồi.
 D. Quả bóng bị nén lại trong lúc va chạm với chân cầu thủ.
+Lời giải: Thép bị uốn quá giới hạn đàn hồi giữ nguyên hình cong: biến dạng dẻo.
 
 Câu 7. Một lò xo có chiều dài tự nhiên 20 cm, treo thẳng đứng. Khi treo vào đầu dưới một vật có khối lượng 200 g thì lò xo dài 22 cm. Lấy $g = 10$ m/s². Độ cứng của lò xo là
 A. 10 N/m.

@@ -8,24 +8,28 @@ A. tăng ma sát để xe dừng lại nhanh.
 B. tăng tốc độ của các xe.
 C. giữ cho các xe không bị lệch khỏi máng.
 *D. giảm ma sát đến mức có thể bỏ qua, để hệ hai xe gần đúng là hệ kín theo phương chuyển động.
+Lời giải: Đệm khí làm ma sát gần bằng 0 để hệ hai xe gần là hệ kín theo phương chuyển động.
 
 Câu 2. Khi xe đi qua cổng quang điện, đồng hồ đo được thời gian $\Delta t$ tấm chắn sáng có chiều rộng $d$ che chùm sáng. Tốc độ của xe được tính bằng
 *A. $v = \dfrac{d}{\Delta t}$.
 B. $v = \dfrac{\Delta t}{d}$.
 C. $v = d \cdot \Delta t$.
 D. $v = \dfrac{d}{2\Delta t}$.
+Lời giải: $v = \dfrac{d}{\Delta t}$.
 
 Câu 3. Dụng cụ dùng để xác định khối lượng của mỗi xe trong thí nghiệm là
 A. đồng hồ đo thời gian hiện số.
 B. thước đo chiều dài.
 *C. cân điện tử.
 D. cổng quang điện.
+Lời giải: Khối lượng xe đo bằng cân điện tử.
 
 Câu 4. Để tạo ra va chạm mềm giữa hai xe trên máng đệm khí, người ta
 A. gắn lò xo đàn hồi vào đầu va chạm của hai xe.
 *B. gắn vật liệu dính (băng dính, đất nặn hoặc khớp nối) vào đầu va chạm để hai xe dính vào nhau sau va chạm.
 C. cho hai xe chuyển động cùng chiều với cùng tốc độ.
 D. tắt bơm khí để hai xe chạm nhau chậm hơn.
+Lời giải: Gắn vật liệu dính hoặc khớp nối để hai xe dính vào nhau: va chạm mềm.
 
 Câu 5. Một xe trượt có gắn tấm chắn sáng rộng 1,0 cm đi qua cổng quang điện, đồng hồ chỉ thời gian chắn sáng 0,020 s. Tốc độ của xe là
 *A. 0,5 m/s.
@@ -46,6 +50,7 @@ A. đồng hồ đo thời gian chạy nhanh hơn thực tế.
 *B. vẫn còn ma sát nhỏ và lực cản của không khí tác dụng lên các xe.
 C. khối lượng các xe tăng lên sau va chạm.
 D. luồng khí của máng đệm khí quá mạnh.
+Lời giải: Ma sát nhỏ và lực cản không khí vẫn còn nên động lượng sau hơi giảm.
 
 Câu 8. Xe 1 có khối lượng 0,2 kg chuyển động với tốc độ 0,6 m/s đến va chạm với xe 2 có khối lượng 0,1 kg đang đứng yên; sau va chạm hai xe dính vào nhau. Khi đi qua cổng quang điện thứ hai, tấm chắn sáng rộng 1,0 cm che chùm sáng trong 0,025 s. Tổng động lượng của hệ ngay sau va chạm đo được là
 A. 0,04 kg·m/s.

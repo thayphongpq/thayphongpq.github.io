@@ -8,6 +8,7 @@ A. tính ngay độ lớn của gia tốc bằng cách cộng độ lớn các l
 B. vẽ đồ thị vận tốc – thời gian của vật.
 C. bỏ qua các lực vuông góc với hướng chuyển động.
 *D. chiếu phương trình vectơ lên các trục tọa độ đã chọn.
+Lời giải: Sau khi viết phương trình vectơ, chiếu lên các trục toạ độ để có phương trình đại số.
 
 Câu 2. Một vật trượt xuống trên một mặt phẳng nghiêng góc $\alpha$ so với phương ngang, bỏ qua ma sát. Gia tốc của vật là
 *A. $a = g\sin\alpha$.

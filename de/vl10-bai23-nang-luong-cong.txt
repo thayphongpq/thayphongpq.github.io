@@ -8,18 +8,21 @@ A. oát (W).
 *B. jun (J).
 C. niutơn (N).
 D. niutơn trên mét (N/m).
+Lời giải: Công có đơn vị jun (J).
 
 Câu 2. Theo định luật bảo toàn năng lượng, năng lượng
 A. tự sinh ra khi vật bắt đầu chuyển động.
 B. tự mất đi khi vật dừng lại.
 C. luôn giữ nguyên ở dạng ban đầu trong mọi quá trình.
 *D. không tự sinh ra hoặc tự mất đi mà chỉ chuyển hóa từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác.
+Lời giải: Năng lượng không tự sinh ra hay mất đi, chỉ chuyển hoá hoặc truyền từ vật này sang vật khác.
 
 Câu 3. Một lực $\vec F$ không đổi tác dụng lên vật làm vật dịch chuyển một đoạn $d$ theo hướng hợp với hướng của lực một góc $\alpha$. Công của lực $\vec F$ là
 *A. $A = Fd\cos\alpha$.
 B. $A = Fd\sin\alpha$.
 C. $A = Fd$.
 D. $A = \dfrac{F\cos\alpha}{d}$.
+Lời giải: $A = Fd\cos\alpha$.
 
 Câu 4. Công của lực $\vec F$ là công cản (có giá trị âm) khi góc $\alpha$ giữa lực và hướng dịch chuyển thỏa mãn
 A. $\alpha = 0^\circ$.

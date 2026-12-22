@@ -15,12 +15,14 @@ A. vật làm gốc và hệ tọa độ gắn với vật làm gốc.
 B. hệ tọa độ, mốc thời gian và đồng hồ.
 *C. vật làm gốc, hệ tọa độ gắn với vật làm gốc, mốc thời gian và đồng hồ.
 D. vật làm gốc, mốc thời gian và đồng hồ.
+Lời giải: Hệ quy chiếu gồm vật làm gốc, hệ toạ độ gắn với nó, mốc thời gian và đồng hồ.
 
 Câu 3. Độ lớn của độ dịch chuyển bằng quãng đường đi được khi vật
 *A. chuyển động thẳng và không đổi chiều.
 B. chuyển động tròn đều.
 C. chuyển động thẳng rồi quay ngược lại.
 D. chuyển động theo một đường cong bất kì.
+Lời giải: Chỉ khi chuyển động thẳng, không đổi chiều thì độ lớn độ dịch chuyển bằng quãng đường.
 
 Câu 4. Một người đi bộ 300 m về phía đông, rồi quay lại đi 100 m về phía tây. Độ dịch chuyển của người đó có
 A. độ lớn 400 m, hướng đông.

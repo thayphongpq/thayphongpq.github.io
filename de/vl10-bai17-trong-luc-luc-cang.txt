@@ -8,12 +8,14 @@ A. phương nằm ngang, chiều hướng về phía Trái Đất.
 B. phương thẳng đứng, chiều từ dưới lên trên.
 C. phương bất kì, chiều hướng xuống.
 *D. phương thẳng đứng, chiều từ trên xuống dưới.
+Lời giải: Trọng lực có phương thẳng đứng, chiều từ trên xuống.
 
 Câu 2. Điểm đặt của trọng lực tác dụng lên một vật là
 A. tâm của Trái Đất.
 *B. trọng tâm của vật.
 C. điểm thấp nhất của vật.
 D. điểm vật tiếp xúc với mặt đỡ.
+Lời giải: Trọng lực đặt tại trọng tâm của vật.
 
 Câu 3. Một vật có khối lượng 5 kg ở nơi có gia tốc rơi tự do $g = 9{,}8$ m/s². Trọng lượng của vật là
 A. 5 N.
@@ -27,6 +29,7 @@ Câu 4. Lực căng của một sợi dây tác dụng lên vật được treo 
 B. điểm đặt tại trọng tâm của vật, phương thẳng đứng, chiều hướng xuống.
 C. điểm đặt tại điểm treo dây, phương nằm ngang.
 D. điểm đặt tại chỗ dây gắn với vật, phương trùng với sợi dây, chiều hướng từ dây ra phía ngoài vật.
+Lời giải: Lực căng đặt tại chỗ dây gắn với vật, dọc theo dây, hướng từ vật vào giữa dây.
 
 Câu 5. Một vật có khối lượng 2 kg được treo yên lặng vào đầu một sợi dây nhẹ. Lấy $g = 10$ m/s². Lực căng của sợi dây có độ lớn là
 A. 2 N.
@@ -47,6 +50,7 @@ Câu 7. Đưa một vật từ Trái Đất lên Mặt Trăng (gia tốc rơi t�
 B. khối lượng và trọng lượng của vật đều giảm.
 C. khối lượng của vật giảm, trọng lượng của vật không đổi.
 D. khối lượng và trọng lượng của vật đều không đổi.
+Lời giải: Khối lượng không đổi; trọng lượng P = mg giảm vì g trên Mặt Trăng nhỏ hơn.
 
 Câu 8. Một vật có khối lượng 1 kg được kéo thẳng đứng lên trên bằng một sợi dây nhẹ, vật chuyển động nhanh dần đều với gia tốc 2 m/s². Lấy $g = 10$ m/s², bỏ qua lực cản. Lực căng của sợi dây có độ lớn là
 A. 8 N.

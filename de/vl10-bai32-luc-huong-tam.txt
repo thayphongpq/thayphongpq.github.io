@@ -8,24 +8,28 @@ Câu 1. Một vật chuyển động tròn đều trên quỹ đạo bán kính 
 B. $a_{ht} = \dfrac{v}{r}$.
 C. $a_{ht} = vr$.
 D. $a_{ht} = v^2r$.
+Lời giải: $a_{ht} = \dfrac{v^2}{r}$.
 
 Câu 2. Trong chuyển động tròn đều, vectơ gia tốc của vật
 A. tiếp tuyến với quỹ đạo, cùng chiều chuyển động.
 B. tiếp tuyến với quỹ đạo, ngược chiều chuyển động.
 C. hướng ra xa tâm quỹ đạo.
 *D. luôn hướng vào tâm quỹ đạo.
+Lời giải: Tròn đều: gia tốc luôn hướng vào tâm quỹ đạo.
 
 Câu 3. Một vật có khối lượng $m$ chuyển động tròn đều trên quỹ đạo bán kính $r$ với tốc độ góc $\omega$. Độ lớn lực hướng tâm tác dụng lên vật là
 A. $F_{ht} = \dfrac{m\omega}{r}$.
 B. $F_{ht} = m\omega r^2$.
 *C. $F_{ht} = m\omega^2r$.
 D. $F_{ht} = \dfrac{m\omega^2}{r}$.
+Lời giải: $F_{ht} = ma_{ht} = m\omega^2 r$.
 
 Câu 4. Khi ô tô chạy qua một khúc cua trên mặt đường nằm ngang, lực đóng vai trò lực hướng tâm là
 A. trọng lực tác dụng lên xe.
 *B. lực ma sát nghỉ giữa lốp xe và mặt đường.
 C. phản lực của mặt đường.
 D. lực kéo của động cơ.
+Lời giải: Trên mặt đường ngang, ma sát nghỉ giữa lốp và mặt đường hướng vào tâm cua.
 
 Câu 5. Một vật chuyển động tròn đều trên quỹ đạo bán kính 2 m với tốc độ 4 m/s. Gia tốc hướng tâm của vật có độ lớn
 A. 2 m/s².

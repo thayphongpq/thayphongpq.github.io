@@ -8,18 +8,21 @@ Câu 1. Gia tốc là đại lượng
 B. đặc trưng cho sự nhanh hay chậm của chuyển động.
 C. cho biết quãng đường vật đi được trong một đơn vị thời gian.
 D. cho biết hướng chuyển động của vật.
+Lời giải: Gia tốc đặc trưng cho sự biến thiên nhanh hay chậm của vận tốc.
 
 Câu 2. Trong hệ SI, đơn vị của gia tốc là
 A. m/s.
 *B. m/s².
 C. km/h.
 D. m.s².
+Lời giải: $a = \dfrac{\Delta v}{\Delta t}$ có đơn vị (m/s)/s = m/s².
 
 Câu 3. Biểu thức tính gia tốc trung bình là
 *A. $a = \dfrac{\Delta v}{\Delta t}$.
 B. $a = \dfrac{\Delta t}{\Delta v}$.
 C. $a = \Delta v \cdot \Delta t$.
 D. $a = \dfrac{v}{t^2}$.
+Lời giải: $a = \dfrac{\Delta v}{\Delta t}$.
 
 Câu 4. Một ô tô tăng tốc từ trạng thái đứng yên lên 20 m/s trong 10 s. Gia tốc trung bình của ô tô là
 *A. 2 m/s².
@@ -33,6 +36,7 @@ Câu 5. Một vật chuyển động thẳng nhanh dần khi
 B. vectơ gia tốc ngược chiều với vectơ vận tốc.
 C. gia tốc bằng 0.
 D. vectơ gia tốc vuông góc với vectơ vận tốc.
+Lời giải: Gia tốc cùng chiều vận tốc thì vận tốc tăng: nhanh dần.
 
 Câu 6. Một xe đang chạy thẳng với vận tốc 15 m/s thì hãm phanh, sau 5 s xe dừng lại. Chọn chiều dương là chiều chuyển động. Gia tốc trung bình của xe là
 *A. −3 m/s².

@@ -8,18 +8,21 @@ Câu 1. Bỏ qua sức cản của không khí. Một vật được ném ngang.
 B. chuyển động thẳng nhanh dần đều.
 C. chuyển động thẳng chậm dần đều.
 D. đứng yên.
+Lời giải: Theo phương ngang không có lực tác dụng nên vật chuyển động thẳng đều với vận tốc v₀.
 
 Câu 2. Bỏ qua sức cản của không khí. Một vật được ném ngang. Theo phương thẳng đứng, vật
 *A. chuyển động như một vật rơi tự do.
 B. chuyển động thẳng đều.
 C. chuyển động chậm dần đều.
 D. đứng yên.
+Lời giải: Theo phương thẳng đứng vận tốc đầu bằng 0, chỉ chịu trọng lực: như rơi tự do.
 
 Câu 3. Một vật được ném ngang từ độ cao $h$ với vận tốc đầu $v_0$. Thời gian chuyển động của vật đến khi chạm đất là
 *A. $t = \sqrt{\dfrac{2h}{g}}$, không phụ thuộc vào $v_0$.
 B. $t = \dfrac{v_0}{g}$.
 C. $t = \sqrt{\dfrac{2h}{g}} + \dfrac{v_0}{g}$.
 D. $t = \dfrac{2v_0}{g}$.
+Lời giải: Phương đứng: $h = \dfrac{1}{2}gt^2$ ⇒ $t = \sqrt{\dfrac{2h}{g}}$, không phụ thuộc $v_0$.
 
 Câu 4. Một vật được ném ngang từ độ cao 20 m với vận tốc đầu 15 m/s. Lấy $g = 10$ m/s². Tầm xa của vật là
 *A. 30 m.
@@ -40,6 +43,7 @@ Câu 6. Bỏ qua sức cản của không khí. Quỹ đạo của một vật �
 B. một đường thẳng.
 C. một đường tròn.
 D. một đường hypebol.
+Lời giải: $x = v_0t$, $y = \dfrac{1}{2}gt^2$ nên $y = \dfrac{g}{2v_0^2}x^2$: một nhánh parabol.
 
 Câu 7. Từ cùng một độ cao, cùng một lúc, viên bi A được ném ngang còn viên bi B được thả rơi tự do. Bỏ qua sức cản của không khí. Kết luận nào sau đây là đúng?
 *A. Hai viên bi chạm đất cùng lúc.

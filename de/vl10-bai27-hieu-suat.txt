@@ -8,6 +8,7 @@ A. $H = \dfrac{W_{tp}}{W_{ci}} \cdot 100\%$.
 *B. $H = \dfrac{W_{ci}}{W_{tp}} \cdot 100\%$.
 C. $H = W_{ci} \cdot W_{tp}$.
 D. $H = (W_{tp} + W_{ci}) \cdot 100\%$.
+Lời giải: $H = \dfrac{W_{ci}}{W_{tp}} \cdot 100\%$.
 
 Câu 2. Hiệu suất của một động cơ trong thực tế luôn
 *A. nhỏ hơn 100%.
@@ -21,12 +22,14 @@ A. cơ năng.
 B. hóa năng.
 C. năng lượng ánh sáng.
 *D. nhiệt năng (làm nóng động cơ và môi trường).
+Lời giải: Hao phí của động cơ điện chủ yếu thành nhiệt làm nóng động cơ và môi trường.
 
 Câu 4. Bóng đèn LED có hiệu suất phát sáng cao hơn bóng đèn sợi đốt vì
 A. bóng đèn LED tiêu thụ nhiều điện năng hơn.
 B. bóng đèn LED tỏa nhiều nhiệt hơn.
 *C. phần lớn điện năng được chuyển thành năng lượng ánh sáng, ít hao phí dưới dạng nhiệt.
 D. bóng đèn LED có công suất lớn hơn.
+Lời giải: Đèn LED chuyển phần lớn điện năng thành ánh sáng, ít toả nhiệt nên hiệu suất cao.
 
 Câu 5. Một động cơ nhận năng lượng toàn phần 1 000 J và sinh ra công có ích 750 J. Hiệu suất của động cơ là
 A. 25%.

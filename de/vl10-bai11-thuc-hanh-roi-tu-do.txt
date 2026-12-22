@@ -22,6 +22,7 @@ Câu 3. Dùng nam châm điện giữ vật rồi ngắt điện để thả v�
 B. làm vật rơi nhanh hơn.
 C. làm tăng gia tốc rơi của vật.
 D. làm giảm lực cản của không khí.
+Lời giải: Ngắt điện thì vật rời nam châm với vận tốc đầu bằng 0 đúng lúc đồng hồ bắt đầu đo.
 
 Câu 4. Một vật rơi tự do không vận tốc đầu được quãng đường 0,45 m trong 0,30 s. Gia tốc rơi tự do đo được là
 *A. 10 m/s².
@@ -49,6 +50,7 @@ Câu 7. Để giảm sai số ngẫu nhiên khi đo thời gian rơi, cần
 B. chỉ đo một lần thật cẩn thận.
 C. dùng vật nhẹ hơn.
 D. chọn quãng đường rơi rất ngắn.
+Lời giải: Đo nhiều lần rồi lấy trung bình để giảm sai số ngẫu nhiên.
 
 Câu 8. Gia tốc rơi tự do được tính bằng $g = \dfrac{2s}{t^2}$. Sai số tỉ đối của $g$ là
 *A. $\delta g = \delta s + 2\delta t$.
