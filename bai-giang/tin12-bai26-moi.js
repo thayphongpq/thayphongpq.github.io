@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: tạo trang con: bảng chọn Trang, dấu ⋮ bên cạnh trang mẹ, Thêm trang con; trang cùng cấp: nút +, Trang mới. Thanh điều hướng tạo tự động từ danh sách trang; trang con hiện ở bảng chọn thả xuống. Liên kết: bôi đen, Ctrl+K, chọn trang hoặc dán URL, Áp dụng; nút: Chèn → Nút. Xoá trang mẹ thì các trang con cũng bị xoá; muốn không hiện thì dùng Ẩn khỏi thanh điều hướng.
    Bài cũ tin12-bai26 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai26-moi",
  "tomTat": "../tin-hoc/tin12-bai26.html",
  "tieuDe": {

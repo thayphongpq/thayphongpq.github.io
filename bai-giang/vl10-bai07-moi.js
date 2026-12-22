@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Mỗi giai đoạn 3 s. v₁ = 3, v₂ = 0, v₃ = −2 m/s: d = 9 + 0 − 6 = 3 m; s = 9 + 0 + 6 = 15 m; t = 9 s; vận tốc trung bình d/t ≈ 0,33 m/s; tốc độ trung bình s/t ≈ 1,67 m/s. v₁ = v₂ = v₃ = 2 m/s: d = s = 18 m, đồ thị là đường thẳng hệ số góc 2. AI sai: đồ thị đi xuống nghĩa là vật đang chậm lại.
    Bài cũ vl10-bai07 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai07-moi",
  "tomTat": "../#/bai/bai-7-do-thi-do-dich-chuyen-thoi-gian",
  "tieuDe": {

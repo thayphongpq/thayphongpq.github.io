@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: hình sao/đa giác có Corners (số đỉnh, số cánh), Rounded (độ cong đỉnh), Spoke ratio, Randomized. Fill and Stroke: Shift + Ctrl + F; thẻ Fill, Stroke paint, Stroke style (nét đứt, độ dày). Phép ghép trong Path: Union Ctrl + +, Difference Ctrl + – (phần thuộc hình lớp dưới, không thuộc hình lớp trên), Intersection Ctrl + *, Exclusion Ctrl + ^, Division Ctrl + /, Cut Path Ctrl + Alt + /.
    Bài cũ tin10-bai13 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai13-moi",
  "tieuDe": {
   "vi": "Bài 13. Bổ sung các đối tượng đồ hoạ (khung Góc Lý Tin)",

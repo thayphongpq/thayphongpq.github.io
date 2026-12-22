@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: WannaCry (tháng 5/2017) khai thác lỗ hổng Windows ở máy chưa cập nhật bản vá. Nhóm nghề quản trị: quản trị mạng, bảo mật hệ thống thông tin, quản trị và bảo trì hệ thống, quản trị cơ sở dữ liệu, quản lí dự án CNTT. Việc khi có sự cố: phòng ngừa (bản vá, chống mã độc, tường lửa, sao lưu tách biệt, hướng dẫn người dùng), phát hiện (giám sát), ứng phó (cô lập máy nhiễm, thông báo), khôi phục (cài lại, khôi phục từ bản sao lưu, phân tích nguyên nhân).
    Bài cũ tin12-bai20 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai20-moi",
  "tomTat": "../tin-hoc/tin12-bai20.html",
  "tieuDe": {

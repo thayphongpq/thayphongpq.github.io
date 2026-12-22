@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: bảng chọn Chèn có ba nhóm: đối tượng cơ bản (Hộp văn bản, Hình ảnh, Nhúng, Drive); thành phần nội dung (bố cục, nhóm thu gọn, mục lục, băng chuyền ảnh, nút, đường phân cách); tư liệu từ ứng dụng Google (YouTube, Lịch, Bản đồ, Tài liệu, Trang trình bày, Trang tính, Biểu mẫu, Biểu đồ). Nhân bản phần tạo khối giống hệt bên dưới. Chân trang dùng chung cho mọi trang: sửa ở một trang thì các trang khác cũng thay đổi.
    Bài cũ tin12-bai25 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai25-moi",
  "tomTat": "../tin-hoc/tin12-bai25.html",
  "tieuDe": {

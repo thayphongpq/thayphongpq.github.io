@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng a = mg/(M + m), g = 9,78 m/s², s = 0,50 m, giữ M + m = 0,31 kg (chuyển gia trọng từ xe sang móc): m = 10; 20; 30; 40; 50 g → F = 0,098; 0,196; 0,293; 0,391; 0,489 N; t = 1,780; 1,259; 1,028; 0,890; 0,796 s; a = 2s/t² = 0,316; 0,631; 0,946; 1,262; 1,578 m/s² (a/F ≈ 3,23 kg⁻¹ = 1/0,31). Giữ m = 20 g: M + m = 0,22; 0,31; 0,42; 0,52 kg → a = 0,889; 0,631; 0,466; 0,376 m/s², a·(M + m) = 0,196 N. Ví dụ ô tô 1 200 kg, 0 → 20 m/s trong 10 s: a = 2,0 m/s², F = 2 400 N. AI: 10 N, 500 g → đúng 20 m/s² (AI chia 500 → 0,02). Luyện: 6,0 N, 2,0 kg → 3,0 m/s².
    Bài cũ vl10-bai15 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai15-moi",
  "tomTat": "../#/bai/bai-15-dinh-luat-2-newton",
  "tieuDe": {

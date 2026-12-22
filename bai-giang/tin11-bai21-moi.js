@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: thêm, sửa, xoá là cập nhật; xem, sắp xếp, lọc là truy xuất; INSERT INTO, UPDATE … SET … WHERE, DELETE FROM … WHERE; UPDATE không có WHERE thì sửa mọi dòng; sắp xếp bằng nháy tên trường; Quick Filter tạo điều kiện giống WHERE, ví dụ tenNhacsi LIKE '%Văn%'.
    Bài cũ tin11-bai21 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai21-moi",
  "tomTat": "../tin-hoc/tin11-bai21.html",
  "tieuDe": {

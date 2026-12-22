@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Tên tệp (ô Trang web không có tiêu đề) chỉ người soạn thấy; tên trang web hiện ở đầu trang và thẻ trình duyệt; tiêu đề trang là chữ lớn giữa đầu trang. Sửa xong phải Xuất bản lại thì người xem mới thấy. Trong ô thử mã, phần đầu trang có nền #0b7a75, chữ trắng căn giữa, logo hiện chữ alt.
    Bài cũ tin12-bai24 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai24-moi",
  "tomTat": "../tin-hoc/tin12-bai24.html",
  "tieuDe": {

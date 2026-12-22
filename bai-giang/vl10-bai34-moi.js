@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng p − pₐ = ρgh, g = 9,8: nước h = 5; 10; 15; 20 cm → 490; 980; 1470; 1960 Pa; dầu 10 cm → 784 Pa; nước biển 10 cm → 1009 Pa. Nhôm 100 cm³ chìm hẳn trong nước: P = 2,646 N, lực đẩy 0,98 N, lực kế 1,666 N. AI để h = 10 (cm): 98 000 Pa (đúng 980 Pa). Thợ lặn 10 m nước biển: ρgh ≈ 1,01·10⁵ Pa, p ≈ 2,02·10⁵ Pa. Khối lượng riêng 540 g/200 cm³ = 2,7 g/cm³ = 2700 kg/m³.
    Bài cũ vl10-bai34 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai34-moi",
  "tomTat": "../#/bai/bai-34-khoi-luong-rieng-ap-suat-chat-long",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: I = E/(R + R₀ + r); U = E − rI. Pin 1: R = 0 → I ≈ 0,323 A, U ≈ 1,29 V; R = 10 Ω → I ≈ 0,105 A, U ≈ 1,47 V; R = 20 Ω → I ≈ 0,063 A, U ≈ 1,50 V; R = 50 Ω → I ≈ 0,028 A, U ≈ 1,53 V. Pin 2: R = 0 → I ≈ 0,220 A, U ≈ 0,88 V; R = 10 Ω → I ≈ 0,087 A, U ≈ 1,22 V. Đồ thị pin 1: cắt trục U ở 1,55 V, hệ số góc −0,80 Ω. AI sai: r = U/I.
    Bài cũ vl11-bai26 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai26-moi",
  "tomTat": "../#/bai/bai-26-thuc-hanh-do-suat-dien-dong-va-dien-tro-trong-cua-pin-dien-hoa",
  "tieuDe": {

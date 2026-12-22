@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: phần mềm làm phim tạo phân cảnh từ ảnh, video clip, đặt thời lượng, chuyển cảnh, ghép âm thanh (nhạc nền, lồng tiếng, phụ đề); giao diện VideoPad: thanh công cụ, ngăn tư liệu, ngăn xem trước, con trỏ thời điểm, ngăn tiến trình; hai chế độ Phân cảnh (Story board) và Dòng thời gian (Timeline); thời gian ghi giờ:phút:giây.mili-giây.
    Bài cũ tin11-bai29 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai29-moi",
  "tomTat": "../tin-hoc/tin11-bai29.html",
  "tieuDe": {

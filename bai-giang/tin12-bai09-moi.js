@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: <ol type="A" start="3"> với ba mục hiện C. D. E. Bảng lịch câu lạc bộ: 7 hàng × 7 cột; hàng 1 có 3 ô (Câu lạc bộ rowspan=2, Ngày trong tuần colspan=5, Địa điểm rowspan=2), hàng 2 có 5 ô (Thứ Hai đến Thứ Sáu), 5 hàng sau mỗi hàng 7 ô. Bảng của AI thiếu colspan="5" nên hàng đầu chỉ chiếm 3 cột, các cột lệch. Bảng 3 hàng, mỗi hàng 4 ô td có 12 ô.
    Bài cũ tin12-bai09 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai09-moi",
  "tomTat": "../tin-hoc/tin12-bai09.html",
  "tieuDe": {

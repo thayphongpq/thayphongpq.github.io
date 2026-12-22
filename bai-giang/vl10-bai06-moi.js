@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: a = (5/7)·9,78·sinα. α = 10°: a ≈ 1,21 m/s²; xA = 0,20 m, xB = 0,60 m: t_AB ≈ 0,420 s, v_tb ≈ 0,95 m/s; Mode B: t ≈ 0,0166 s, v_B = d/t ≈ 1,21 m/s (lí thuyết √(2a·0,6) ≈ 1,21 m/s). α = 15°: t_AB ≈ 0,344 s, v_tb ≈ 1,16 m/s, v_B ≈ 1,47 m/s. α = 20°: v_B ≈ 1,69 m/s. AI sai: tốc độ tại B = AB/t_AB.
    Bài cũ vl10-bai06 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai06-moi",
  "tomTat": "../#/bai/bai-6-thuc-hanh-do-toc-do-cua-vat-chuyen-dong",
  "tieuDe": {

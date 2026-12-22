@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Đã kiểm tra bằng Python: 192.168.1.23 = 11000000 . 10101000 . 00000001 . 00010111. IPv4 32 bit có 2^32 = 4 294 967 296 địa chỉ. Mạng 192.168.1.0/24 đánh địa chỉ máy từ .1 đến .254 (254 địa chỉ). Theo trang: MAC 6 byte, IPv4 4 byte, IPv6 16 byte; web cổng 80, HTTPS 443, FTP 21.
    Bài cũ tin12-bai04 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai04-moi",
  "tomTat": "../tin-hoc/tin12-bai04.html",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Q = mcΔt; độ dốc = P/(mc). m = 0,2 kg, P = 500 W: nước đá −20 → 0 °C: Q = 8400 J, 16,8 s, độ dốc ≈ 1,19 °C/s; nước 0 → 100 °C: Q = 84 000 J, 168 s, độ dốc ≈ 0,595 °C/s → c = 500/(0,2·0,595) ≈ 4200 J/(kg·K). c_nước = 2·c_đá nên đoạn nước dốc bằng nửa đoạn đá. AI sai: Q = mc/Δt.
    Bài cũ vl12-bai04 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai04-moi",
  "tomTat": "../#/bai/bai-4-nhiet-dung-rieng",
  "tieuDe": {

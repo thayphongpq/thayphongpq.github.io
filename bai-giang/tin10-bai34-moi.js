@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: bảy công đoạn là điều tra khảo sát, phân tích hệ thống, thiết kế hệ thống, lập trình, kiểm thử, chuyển giao, bảo trì; quản trị dự án bao trùm. Bảo trì có thể là một vòng phát triển mới nên quá trình lặp lại. Kĩ sư phần mềm và lập trình viên khác nhau như kiến trúc sư và thợ xây. Muốn làm kĩ sư phần mềm cần học đại học về tin học hay CNTT.
    Bài cũ tin10-bai34 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai34-moi",
  "tieuDe": {
   "vi": "Bài 34. Nghề phát triển phần mềm (khung Góc Lý Tin)",

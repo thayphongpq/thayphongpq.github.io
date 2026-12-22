@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: λ = v/f = vT. v = 20 cm/s: f = 1 Hz → λ = 20 cm; f = 2 Hz → λ = 10 cm; f = 4 Hz → λ = 5 cm. v = 40 cm/s, f = 1 Hz → λ = 40 cm. λ·f luôn bằng v. AI sai: tăng tần số thì sóng truyền nhanh hơn (tốc độ do môi trường quyết định).
    Bài cũ vl11-bai08 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai08-moi",
  "tomTat": "../#/bai/bai-8-mo-ta-song",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Kết nối không phổ biến trên PDA hiện nay là hồng ngoại. Điện thoại thông minh khác điện thoại thường ở chỗ có hệ điều hành và chạy được ứng dụng. Ảnh chụp thường ở Bộ nhớ trong → DCIM → Camera. Sao chép giữ tệp cũ; di chuyển thì chỗ cũ không còn tệp; muốn chọn tệp phải chạm và giữ.
    Bài cũ tin10-bai07 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai07-moi",
  "tieuDe": {
   "vi": "Bài 7. Thực hành sử dụng thiết bị số thông dụng (khung Góc Lý Tin)",

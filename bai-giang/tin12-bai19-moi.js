@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: sửa chữa khi máy đã gặp sự cố; bảo trì định kì kể cả khi máy chạy bình thường để phòng ngừa. Kiến thức: phần cứng, phần mềm, mạng máy tính; kĩ năng: học hỏi, giải quyết vấn đề, giao tiếp, quản lí thời gian. Đạo đức: trung thực khi báo giá, giữ bí mật dữ liệu khách hàng, an toàn điện. Cảnh giác cuộc gọi, trang web giả danh hỗ trợ kĩ thuật.
    Bài cũ tin12-bai19 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai19-moi",
  "tomTat": "../tin-hoc/tin12-bai19.html",
  "tieuDe": {

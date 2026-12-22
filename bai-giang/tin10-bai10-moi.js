@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Ba cách nhập: gõ trực tiếp (mặc định), nói qua micro (phải chọn sẵn ngôn ngữ nguồn, không dùng Phát hiện ngôn ngữ), tải tệp (.docx, .xlsx, .pptx, .pdf; không quá 10 MB, PDF không quá 300 trang). Nút loa để nghe; tốc độ đọc chỉnh trong Cài đặt. Bản dịch máy cần người kiểm tra lại thuật ngữ, ví dụ offside là việt vị.
    Bài cũ tin10-bai10 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai10-moi",
  "tieuDe": {
   "vi": "Bài 10. Thực hành khai thác tài nguyên trên Internet (khung Góc Lý Tin)",

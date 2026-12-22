@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: dịch vụ: Google Drive, OneDrive, iCloud, Dropbox. Ba quyền: chỉ xem (Người xem), được nhận xét (Người nhận xét), chỉnh sửa (Người chỉnh sửa, cao nhất: xem, nhận xét, chỉnh sửa, xoá, tạo mới, đổi tên). Chủ sở hữu có thể huỷ chia sẻ hoặc đổi chế độ bất cứ lúc nào.
    Bài cũ tin11-bai06 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai06-moi",
  "tomTat": "../tin-hoc/tin11-bai06.html",
  "tieuDe": {

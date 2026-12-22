@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Vị trí thi đấu (chọn một): Trắc nghiệm; buổi tập có thể đến (chọn nhiều): Hộp kiểm; mức độ yêu thích 1–5: Phạm vi tuyến tính; lời nhắn: Đoạn; lớp (danh sách dài): Menu thả xuống. Mã nhúng là thẻ iframe có src dạng docs.google.com/forms/d/e/…/viewform?embedded=true. Thẻ Câu trả lời → Tóm tắt cho biểu đồ tròn với câu Trắc nghiệm, biểu đồ cột với câu Hộp kiểm.
    Bài cũ tin12-bai27 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai27-moi",
  "tomTat": "../tin-hoc/tin12-bai27.html",
  "tieuDe": {

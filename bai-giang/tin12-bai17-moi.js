@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: p class="test" với .test {color: green;} và p {color: red;}: chữ xanh lá, đổi chỗ hai mẫu vẫn xanh lá (trọng số 10 thắng 1). div id="khung" chữ đỏ, p bên trong có mẫu p {color: blue;}: chữ Xin chào xanh lam (mẫu trực tiếp thắng giá trị kế thừa). Trọng số: p > em = 2; .test #p11 = 110; a:hover = 11; #menu li a:hover = 112.
    Bài cũ tin12-bai17 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai17-moi",
  "tomTat": "../tin-hoc/tin12-bai17.html",
  "tieuDe": {

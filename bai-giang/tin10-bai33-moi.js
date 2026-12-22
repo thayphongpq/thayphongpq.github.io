@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: thiết kế đồ hoạ là dàn dựng bố cục, sắp xếp, chỉnh sửa hình ảnh, lựa chọn màu sắc để sáng tạo thông điệp truyền thông. Người làm nghề cần sáng tạo, cảm nhận cái đẹp, kiến thức công nghệ, kiến thức rộng (toán, vật lí, nghệ thuật, xã hội), kĩ năng máy tính và phần mềm, học hỏi, phản biện, tư duy con số, ngoại ngữ. Tìm thông tin: công cụ tìm kiếm, LinkedIn, Vietnamworks.
    Bài cũ tin10-bai33 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai33-moi",
  "tieuDe": {
   "vi": "Bài 33. Nghề thiết kế đồ hoạ máy tính (khung Góc Lý Tin)",

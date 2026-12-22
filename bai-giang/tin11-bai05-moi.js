@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: Full HD 1920 × 1080; màu 24 bit khoảng 16,7 triệu màu (kiểm: 2^24 = 16 777 216); máy in nhiệt in hoá đơn; máy in phun hợp in ảnh màu, phông bạt khổ lớn; máy in laser vài chục trang một phút; độ phân giải laser, phun 300–600 dpi hoặc hơn. Tuỳ chỉnh chuột: Mouse pointer speed, Primary mouse button.
    Bài cũ tin11-bai05 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai05-moi",
  "tomTat": "../tin-hoc/tin11-bai05.html",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: CREATE DATABASE mymusic CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci; utf8mb4 là Unicode tối đa 4 byte mỗi kí tự, _ci so sánh không phân biệt hoa thường; bảng nhacsi: idNhacsi INT NOT NULL AUTO_INCREMENT, tenNhacsi VARCHAR(255) NOT NULL, PRIMARY KEY (idNhacsi); trường AUTO_INCREMENT phải là một khoá; quên nháy Lưu thì bảng chưa được tạo.
    Bài cũ tin11-bai19 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai19-moi",
  "tomTat": "../tin-hoc/tin11-bai19.html",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: [1, 2, 3], insert(1, 9) → [1, 9, 2, 3]. Đội hình [1, 4, 9, 10], remove(9), insert(2, 18) → [1, 4, 18, 10], 18 in doi → True. Nhiệm vụ 1 nhập An, Bình, Chi in Chi, Bình, An. Nhiệm vụ 2: [0, 1, 5, 9, 55]. Nhiệm vụ 3: mẫu ở vị trí 3; với A = [0, 1, 2, 3] ở vị trí 1. Mã AI luôn tăng i → [0, 1, -10, 5, 9, 55] (sót -10). [5, 3, 5, 1], remove(5) → [3, 5, 1]. Luyện tập 1a: [1, 1, 2, 2, 3, 4, 5, 5]. Luyện tập 2: [1, 2, 5, 6]. Vận dụng 1 n = 5: [0, 2, 4, 6, 8]. Vận dụng 2 n = 10: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34].
    Bài cũ tin10-bai23 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai23-moi",
  "tieuDe": {
   "vi": "Bài 23. Một số lệnh làm việc với dữ liệu danh sách (khung Góc Lý Tin)",

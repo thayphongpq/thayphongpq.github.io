@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: m_p = 1,007276 u, m_n = 1,008665 u, 931,5 MeV/u. ²H: Δm ≈ 0,00239 u, W ≈ 2,22 MeV, W/A ≈ 1,11 MeV. ⁴He: Δm ≈ 0,03038 u, W ≈ 28,3 MeV, W/A ≈ 7,07 MeV. ¹²C: W/A ≈ 7,68 MeV. ⁵⁶Fe: W ≈ 492 MeV, W/A ≈ 8,79 MeV (gần lớn nhất). ²³⁵U: W ≈ 1784 MeV, W/A ≈ 7,59 MeV. AI sai: hạt nhân có năng lượng liên kết lớn hơn thì bền hơn (²³⁵U 1784 MeV > ⁵⁶Fe 492 MeV), đúng là so năng lượng liên kết riêng.
    Bài cũ vl12-bai22 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai22-moi",
  "tomTat": "../#/bai/bai-22-phan-ung-hat-nhan-va-nang-luong-lien-ket",
  "tieuDe": {

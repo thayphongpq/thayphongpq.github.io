@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Internet có phạm vi toàn cầu; điện thoại vào Internet qua 3G, 4G, 5G hoặc wifi. Hub, Switch chỉ chuyển tiếp dữ liệu trong LAN; Router nối các LAN, dữ liệu có địa chỉ nơi nhận không trong LAN thì gửi theo cổng Internet. Internet là một mạng diện rộng (WAN) quy mô toàn cầu, không có chủ sở hữu nhưng có tổ chức điều phối.
    Bài cũ tin10-bai08 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai08-moi",
  "tieuDe": {
   "vi": "Bài 8. Mạng máy tính trong cuộc sống hiện đại (khung Góc Lý Tin)",

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: ω = √(k/m); W = ½kA². k = 40 N/m, m = 0,4 kg: ω = 10 rad/s, T ≈ 0,63 s; A = 5 cm → W = 50 mJ, v_max = 0,5 m/s; x = 0 → Wđ = 50, Wt = 0; x = 2,5 cm → Wt = 12,5, Wđ = 37,5 mJ; x ≈ 3,54 cm (A/√2) → Wđ = Wt = 25 mJ; x = 5 cm → Wđ = 0, Wt = 50 mJ. A = 10 cm → W = 200 mJ. AI sai: tại x = A/2 thì Wđ = Wt.
    Bài cũ vl11-bai05 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai05-moi",
  "tomTat": "../#/bai/bai-5-dong-nang-the-nang-su-chuyen-hoa-nang-luong-trong-dao-dong-dieu-hoa",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: trang web gồm phần đầu (logo, favicon, tên trang, hình nền, tiêu đề, thanh điều hướng, tìm kiếm), phần thân (các khối nội dung), phần chân (bản quyền, liên hệ, bảo mật, mạng xã hội). Ba bước chuẩn bị: định hình ý tưởng → xây dựng thiết kế (dàn ý, bố cục, mĩ thuật) → lựa chọn phần mềm, chuẩn bị tư liệu. Hình ảnh, âm thanh lấy từ Internet phải được phép sử dụng và ghi nguồn; tên tệp không dấu.
    Bài cũ tin12-bai23 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai23-moi",
  "tomTat": "../tin-hoc/tin12-bai23.html",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Nháy vào nhãn có for đúng id thì con trỏ vào ô tương ứng. Các nút radio cùng name chỉ chọn được một; đặt name khác nhau thì chọn được nhiều nút cùng lúc. Kiểu password hiện kí tự thành dấu chấm. Thêm checked cho nút chọn sẵn, selected cho option chọn sẵn.
    Bài cũ tin12-bai12 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai12-moi",
  "tomTat": "../tin-hoc/tin12-bai12.html",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: thêm, xoá, sửa gọi chung là cập nhật dữ liệu; tìm kiếm, sắp xếp, lọc, ghép theo tiêu chí là truy xuất; phân tích, thống kê, tính toán là khai thác thông tin; mã vạch và công tơ điện tử thu thập dữ liệu tự động.
    Bài cũ tin11-bai10 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai10-moi",
  "tomTat": "../tin-hoc/tin11-bai10.html",
  "tieuDe": {

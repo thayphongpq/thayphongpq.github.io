@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: rgb(255, 165, 0) = #FFA500 (cam); rgb(255, 215, 0) = #FFD700 (gold); rgb(0, 128, 128) = #008080 (teal); rgb(220, 20, 60) = #DC143C (crimson). Trong ví dụ, em ~ strong tô đỏ cả Tim Berners-Lee và CERN; em + strong chỉ tô Tim Berners-Lee. Mã AI dùng h1 ~ p nên cả hai đoạn văn có nền xanh nhạt; sửa thành h1 + p thì chỉ đoạn ngay sau tiêu đề.
    Bài cũ tin12-bai15 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai15-moi",
  "tomTat": "../tin-hoc/tin12-bai15.html",
  "tieuDe": {

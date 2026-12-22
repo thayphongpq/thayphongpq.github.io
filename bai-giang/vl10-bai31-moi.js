@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: ω = 2π/T, v = ωr = 2πr/T: r = 0,40 m, T = 3 s → ω ≈ 2,09 rad/s, f ≈ 0,33 Hz, v ≈ 0,84 m/s; r = 0,20 m, T = 3 s → v ≈ 0,42 m/s; r = 0,40 m, T = 1,5 s → ω ≈ 4,19 rad/s, v ≈ 1,68 m/s. 1 rad ≈ 57,3°. Kim giây ω = 2π/60 ≈ 0,105 rad/s. AI sai: v = r/T = 0,13 m/s (thiếu 2π), đúng ≈ 0,84 m/s.
    Bài cũ vl10-bai31 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai31-moi",
  "tomTat": "../#/bai/bai-31-dong-hoc-cua-chuyen-dong-tron-deu",
  "tieuDe": {

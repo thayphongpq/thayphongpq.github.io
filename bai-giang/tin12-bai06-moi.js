@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: không gian mạng là môi trường con người giao tiếp, trao đổi thông tin qua phương tiện truyền thông dựa trên công nghệ số và nền tảng trực tuyến. Ưu điểm: thuận tiện, tiết kiệm, mở rộng kết nối, công cụ đa dạng. Nhược điểm: thiếu tín hiệu phi ngôn ngữ, nguy cơ bảo mật và quyền riêng tư, thiếu gắn bó, sự cố kĩ thuật. Ứng xử nhân văn: cảm thông, giúp đỡ, ngôn từ lịch sự, tôn trọng quyền riêng tư và quan điểm khác.
    Bài cũ tin12-bai06 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai06-moi",
  "tomTat": "../tin-hoc/tin12-bai06.html",
  "tieuDe": {

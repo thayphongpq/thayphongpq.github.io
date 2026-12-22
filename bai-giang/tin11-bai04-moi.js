@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: CPU gồm ALU và bộ điều khiển, đo bằng tần số xung (GHz) và số lõi; RAM ghi được, mất dữ liệu khi tắt máy; ROM chỉ đọc, giữ dữ liệu lâu dài, dung lượng nhỏ hơn, truy cập chậm hơn RAM; SSD nhanh hơn đĩa cứng, đĩa cứng nhanh hơn đĩa quang. AND cho 1 khi cả hai đầu vào là 1; OR cho 1 khi có ít nhất một đầu vào 1; NOT đảo giá trị.
    Bài cũ tin11-bai04 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai04-moi",
  "tomTat": "../tin-hoc/tin11-bai04.html",
  "tieuDe": {

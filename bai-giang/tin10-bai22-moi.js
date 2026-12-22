@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: A = [10, 7, 9, 1, 4] thì A[1] = 7. Ô ví dụ in 1 Python; Độ dài của A: 5; [1, 'One', 3, 4, 5]; [1, 'One', 3, 4]; 0; [1, 2, 3, 4, 5, 6]. A = [1, 0, "One", 9, 15, "Two", True, False]: A[0], A[2], A[7] = 1 One False, độ dài 8, A[8] báo IndexError. A = [3, -2, 5, 0, -7, 4, 8]: tổng số dương 20, có 4 số dương, số chẵn -2 0 4 8. Mã AI dùng range(1, len(A)) cho 17. Bàn thắng [2, 0, 3, 1, 4]: tổng 10, trung bình 2.0. [4, 8, 15], append(16), del A[0] → [8, 15, 16]. Nhỏ nhất của [5, 12, -3, 8, 15, 0, 7] là -3 ở chỉ số 2; lớn nhất 15 ở chỉ số 4.
    Bài cũ tin10-bai22 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai22-moi",
  "tieuDe": {
   "vi": "Bài 22. Kiểu dữ liệu danh sách (khung Góc Lý Tin)",

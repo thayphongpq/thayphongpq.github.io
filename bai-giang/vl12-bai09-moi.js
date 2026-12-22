@@ -7,6 +7,7 @@
    bọt khí: 1,013·10⁵ + 1 000·9,8·6 = 1,601·10⁵ Pa, tỉ số 1,58; lặn 10 m nước biển: 1,013·10⁵ + 1 025·9,8·10 ≈ 2,02·10⁵ Pa; 80 °C: pV = 3,53 J.
    Bài cũ vl12-bai09 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai09-moi",
  "tomTat": "../#/bai/bai-9-dinh-luat-boyle",
  "tieuDe": {

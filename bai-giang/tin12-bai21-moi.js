@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: sáu câu hỏi tìm hiểu ngành: ngành là gì, CNTT có vai trò gì, nhân lực CNTT làm gì, cần yêu cầu gì, học ở đâu, cơ hội việc làm (ghi rõ nguồn số liệu). Bốn bước hội thảo: chuẩn bị, xây dựng bài trình bày, tổ chức, đánh giá. Thông tin mạng xã hội, diễn đàn chỉ để tham khảo; điểm chuẩn, mức lương thay đổi theo năm, phải ghi rõ nguồn và thời điểm. Bài trình bày mỗi nhóm khoảng 5–7 phút.
    Bài cũ tin12-bai21 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai21-moi",
  "tomTat": "../tin-hoc/tin12-bai21.html",
  "tieuDe": {

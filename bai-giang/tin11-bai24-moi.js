@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: sao lưu là tạo bản sao CSDL (cấu trúc và dữ liệu) cất ra nơi khác; phục hồi là dùng bản sao dựng lại CSDL; HeidiSQL ghi bản sao thành tệp .sql gồm CREATE DATABASE, CREATE TABLE, INSERT INTO…; thiết đặt Drop, Create; Delete + insert; Single .sql file; sao lưu định kì, kiểm tra bản sao phục hồi được.
    Bài cũ tin11-bai24 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai24-moi",
  "tomTat": "../tin-hoc/tin11-bai24.html",
  "tieuDe": {

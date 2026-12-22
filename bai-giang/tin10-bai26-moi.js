@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: a = inc(3), b = inc(a) * 2 → 4 10. prime(13) True, prime(9) False, prime(1) False, prime(2) True; số nguyên tố đến 30: 2 3 5 7 11 13 17 19 23 29. diem(2,1) + diem(0,0) + diem(3,2) = 7. Hàm AI dùng print: in 4 rồi báo TypeError (None + 1). f(x) = x*x − 1: f(f(2)) = f(3) = 8. Ước nguyên tố của 60: 2 3 5. numbers("0101abc") = 4; "Lớp 10A3, năm 2026" có 7 chữ số. "Tin học 10A3, năm 2026": 7 chữ số, 8 chữ cái tiếng Anh.
    Bài cũ tin10-bai26 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai26-moi",
  "tieuDe": {
   "vi": "Bài 26. Hàm trong Python (khung Góc Lý Tin)",

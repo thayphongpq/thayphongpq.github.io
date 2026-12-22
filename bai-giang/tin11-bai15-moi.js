@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: bảo mật hệ CSDL là ngăn truy cập không được phép; người dùng có tài khoản, được xác thực, được cấp quyền (GRANT, REVOKE); bảo đảm an toàn là để dữ liệu không sai lệch, mất mát khi có sự cố; sự cố: mất điện, thiết bị hết tuổi thọ, lỗi phần mềm, thao tác nhầm, virus, tấn công mạng, cháy nổ, thiên tai; cất bản sao lưu ở nơi khác.
    Bài cũ tin11-bai15 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai15-moi",
  "tomTat": "../tin-hoc/tin11-bai15.html",
  "tieuDe": {

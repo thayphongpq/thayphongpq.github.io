@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: x = 10; y = x**2 − 1 = 99; x = x/2 + y = 104.0. a, b = 2, 3; a, b = a + b, a − b → 5 -1. (1 + … + 10)³ = 166375; 1/2 + 1/3 + 1/4 + 1/5 = 1.2833333333333332; x, y = 2, 5: 196; a, b, c = 2, 3, 4: 9. R = 4.5, pi = 3.14: chu vi 28.26, diện tích 63.585. Sân 105 × 68: chu vi 346, diện tích 7140. 17 // 5 = 3, 17 % 5 = 2. 684500 giây = 7 ngày 22 giờ 8 phút 20 giây. Tên biến chu vi (có dấu cách) báo SyntaxError.
    Bài cũ tin10-bai17 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai17-moi",
  "tieuDe": {
   "vi": "Bài 17. Biến và lệnh gán (khung Góc Lý Tin)",

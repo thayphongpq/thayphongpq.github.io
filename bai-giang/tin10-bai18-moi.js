@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Nhập 3 và 4 không đổi kiểu: a + b in 34; dùng int() thì in 7. Nhiệm vụ 1 với 12, 7, 30: tổng 49. Nhiệm vụ 2: Bạn Nguyễn Hoà Bình 15 tuổi. Trung bình bàn thắng 12 bàn sau 5 trận: 2.4. Mã AI tuoi = input() rồi tuoi + 1 báo TypeError. Nhập 5, x * 3 với x là xâu in 555. 100000 giây = 1 ngày 3 giờ 46 phút 40 giây. Tam giác 3, 4, 5: chu vi 12.0, diện tích 6.0.
    Bài cũ tin10-bai18 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai18-moi",
  "tieuDe": {
   "vi": "Bài 18. Các lệnh vào ra đơn giản (khung Góc Lý Tin)",

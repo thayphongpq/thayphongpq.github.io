@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: hệ QTCSDL là phần mềm cung cấp phương thức tạo lập, lưu trữ, cập nhật và truy xuất CSDL, đảm bảo bảo mật, an toàn và cung cấp công cụ để phần mềm ứng dụng khai thác CSDL; hệ CSDL gồm CSDL, hệ QTCSDL và các phần mềm ứng dụng.
    Bài cũ tin11-bai12 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai12-moi",
  "tomTat": "../tin-hoc/tin11-bai12.html",
  "tieuDe": {

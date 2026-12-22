@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: D = kT/(6πηa), ⟨r²⟩ = 4Dt. Sau 30 s: 20 °C, d = 1 µm → ⟨r²⟩ ≈ 51 µm² (D ≈ 4,3·10⁻¹³ m²/s); 60 °C, d = 1 µm → ≈ 126 µm²; 90 °C → ≈ 205 µm²; 20 °C, d = 2 µm → ≈ 26 µm². Số liệu đo trên mô phỏng dao động quanh các giá trị này vì chuyển động ngẫu nhiên. AI sai: hạt Brown chuyển động là do chúng tự sống, như vi khuẩn.
    Bài cũ vl12-bai08 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai08-moi",
  "tomTat": "../#/bai/bai-8-mo-hinh-dong-hoc-phan-tu-chat-khi",
  "tieuDe": {

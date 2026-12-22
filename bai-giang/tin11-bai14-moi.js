@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: SQL là ngôn ngữ định nghĩa, cập nhật, truy xuất dữ liệu trong CSDL quan hệ; ba thành phần DDL (định nghĩa), DML (thao tác), DCL (kiểm soát quyền); SELECT … FROM … WHERE … ORDER BY (DESC để giảm dần); INNER JOIN … ON …; INSERT, UPDATE, DELETE; hàm AVG, COUNT, SUM, MAX, MIN.
    Bài cũ tin11-bai14 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai14-moi",
  "tomTat": "../tin-hoc/tin11-bai14.html",
  "tieuDe": {

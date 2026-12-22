@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: A = Fs·cosα; 𝒫 = A/t; 𝒫 tức thời = Fv·cosα. m = 8 kg, μ = 0,2, α = 30°, s = 2 m, g = 9,78: F = 30 N → t ≈ 1,55 s, A ≈ 52,0 J, 𝒫 ≈ 33,5 W; F = 40 N → t ≈ 1,18 s, A ≈ 69,3 J, 𝒫 ≈ 58,7 W; F = 50 N → t ≈ 0,99 s, A ≈ 86,6 J, 𝒫 ≈ 87,5 W. AI sai: 𝒫 = A·t.
    Bài cũ vl10-bai24 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai24-moi",
  "tomTat": "../#/bai/bai-24-cong-suat",
  "tieuDe": {

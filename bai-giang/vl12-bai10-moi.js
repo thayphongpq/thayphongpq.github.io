@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng V = nRT/p = 0,01·T/10⁵ m³ = 0,100·T cm³ → 0 °C: 27,3 cm³; 25 °C: 29,8; 50 °C: 32,3; 75 °C: 34,8; 100 °C: 37,3; V/T = 0,100 cm³/K; đường V–t cắt trục t ở −273 °C. Ví dụ: 4,0 L, 27 °C → 127 °C: V₂ = 4,0·400/300 = 5,3 L (AI sai: 4,0·127/27 = 18,8 L). Khinh khí cầu 2 000 m³ từ 27 °C lên 87 °C: khí còn lại trong khí cầu = 300/360 = 5/6, thoát ra 1/6 ≈ 333 m³ (đo ở 87 °C). Bóng bàn 33,5 cm³ từ 20 °C vào nước 80 °C (p coi như không đổi): 33,5·353/293 ≈ 40,4 cm³.
    Bài cũ vl12-bai10 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai10-moi",
  "tomTat": "../#/bai/bai-10-dinh-luat-charles",
  "tieuDe": {

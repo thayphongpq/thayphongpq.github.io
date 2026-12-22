@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: CSDL quan hệ lưu dữ liệu dưới dạng các bảng có quan hệ với nhau; mỗi hàng là một bản ghi, mỗi cột là một trường; khoá là trường hay nhóm trường có giá trị không trùng, khoá chính thường có ít trường nhất; khoá ngoài là trường của bảng A là khoá chính của bảng B; Bản thu âm có khoá chính (Mid, Sid).
    Bài cũ tin11-bai13 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai13-moi",
  "tomTat": "../tin-hoc/tin11-bai13.html",
  "tieuDe": {

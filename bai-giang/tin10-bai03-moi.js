@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: G = 71 = 01000111; O = 79 = 01001111; A = 65 = 01000001; L = 76 = 01001100; "GOAL" theo ASCII là 4 byte. Theo UTF-8: "BÓNG" 5 byte (Ó 2 byte), "ĐÁ" 4 byte, "Bóng đá" 10 byte (đã kiểm bằng Python). Tiếng Việt có 134 kí tự riêng, phần mở rộng ASCII chỉ có 128 vị trí.
    Bài cũ tin10-bai03 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai03-moi",
  "tieuDe": {
   "vi": "Bài 3. Một số kiểu dữ liệu và dữ liệu văn bản (khung Góc Lý Tin)",

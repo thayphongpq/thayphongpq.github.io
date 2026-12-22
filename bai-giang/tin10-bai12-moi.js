@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: đồ hoạ điểm ảnh định nghĩa bằng tập điểm, phóng to ảnh hưởng chất lượng; đồ hoạ vectơ định nghĩa bằng phương trình toán học, co dãn không vỡ hình, dễ chuyển sang điểm ảnh. Inkscape lưu tệp .svg. Chọn màu vẽ (viền) phải giữ Shift khi nháy bảng màu. Đối tượng vẽ trước nằm lớp dưới.
    Bài cũ tin10-bai12 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai12-moi",
  "tieuDe": {
   "vi": "Bài 12. Phần mềm thiết kế đồ hoạ (khung Góc Lý Tin)",

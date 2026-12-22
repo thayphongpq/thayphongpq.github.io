@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: f = c/λ, c = 3·10⁸ m/s. Laser đỏ 650 nm → f ≈ 4,6·10¹⁴ Hz; điều khiển ti vi 940 nm → ≈ 3,2·10¹⁴ Hz (hồng ngoại); đèn tử ngoại 365 nm → ≈ 8,2·10¹⁴ Hz; Wi-Fi 2,4 GHz → λ = 0,125 m; FM 100 MHz → 3 m; AM 702 kHz → ≈ 427 m; X quang 50 pm → 6·10¹⁸ Hz. λ·f luôn bằng 3·10⁸ m/s. AI sai: sóng điện từ cần không khí để truyền, như âm.
    Bài cũ vl11-bai11 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai11-moi",
  "tomTat": "../#/bai/bai-11-song-dien-tu",
  "tieuDe": {

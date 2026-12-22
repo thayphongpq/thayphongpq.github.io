@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: range(10) cho k = 0, 1, …, 9 nên S = 45. range(1, 11): 1 + 2 + … + 10 = 55 (chống đẩy 10 ngày). Ước của 10: 1 2 5 10; của 12: 1 2 3 4 6 12. Ước thực sự: n = 10 → 3, n = 12 → 5. Luyện tập 1: n = 3 → S = 6, in 36. Tích n = 5: 120. Mã AI dùng range(1, n) nên n = 5 cho 24 (thiếu ×5). 1 + 1/2 + 1/3 + 1/4 = 2.083333333333333. 1³ + 2³ + 3³ = 36. range(2, 6) in 2 3 4 5.
    Bài cũ tin10-bai20 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai20-moi",
  "tieuDe": {
   "vi": "Bài 20. Câu lệnh lặp for (khung Góc Lý Tin)",

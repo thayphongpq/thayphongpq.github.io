@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng v₁' = (m₁v₁ − m₂e·v₁)/(m₁ + m₂), v₂' = (m₁v₁ + m₁e·v₁)/(m₁ + m₂): m₁ = m₂ = 0,25 kg, v₁ = 0,50 m/s: đàn hồi 0 và 0,50 m/s; mềm 0,25 m/s; m₁ = 0,25, m₂ = 0,50: đàn hồi −0,167 và 0,333; mềm 0,167 m/s; m₁ = 0,50, m₂ = 0,25: đàn hồi 0,167 và 0,667; mềm 0,333. p luôn bằng m₁v₁. Wđ mềm (0,25; 0,25): 31,25 → 15,63 mJ. AI dùng bảo toàn động năng cho va chạm mềm: v = 0,50·√(0,25/0,50) ≈ 0,354 m/s (sai, đúng 0,25). Súng 4,0 kg, đạn 10 g, 400 m/s → giật lùi 1,0 m/s.
    Bài cũ vl10-bai29 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai29-moi",
  "tomTat": "../#/bai/bai-29-dinh-luat-bao-toan-dong-luong",
  "tieuDe": {

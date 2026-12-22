@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: 3 MB = 3072 KB; 2 GB = 2 097 152 KB; 2048 B = 2 KB; video 4 GB = 4096 MB; thẻ nhớ 64 GB chứa được 64 : 4 = 16 video 4 GB. AI tính 2 MB = 2000 KB là sai vì các đơn vị hơn kém nhau 1024 lần: 2 MB = 2048 KB.
    Bài cũ tin10-bai01 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai01-moi",
  "tieuDe": {
   "vi": "Bài 1. Thông tin và xử lí thông tin (khung Góc Lý Tin)",

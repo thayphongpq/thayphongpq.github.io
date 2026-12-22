@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: khai báo khoá ngoài cần biết trường nào là khoá ngoài, tham chiếu tới bảng nào, trường nào; hai trường cùng kiểu, bảng tham chiếu phải có sẵn; thứ tự tạo: nhacsi, casi → bannhac → banthuam; CONSTRAINT FK_nhacsi FOREIGN KEY (idNhacsi) REFERENCES nhacsi (idNhacsi) ON UPDATE RESTRICT ON DELETE RESTRICT; không đặt AUTO_INCREMENT cho khoá ngoài.
    Bài cũ tin11-bai20 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai20-moi",
  "tomTat": "../tin-hoc/tin11-bai20.html",
  "tieuDe": {

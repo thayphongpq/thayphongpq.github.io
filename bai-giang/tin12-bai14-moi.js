@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Phần tử cha cỡ 16px: 1.5em = 24px, 200% = 32px; cha 20px: 1.5em = 30px. Chữ 16px với line-height: 2 cao 32px. h1 có text-align: center !important vẫn căn giữa dù mẫu căn phải viết sau. Mã AI có * {color: gray;} và body {color: blue;}: đoạn văn vẫn màu xám, vì * nhắm thẳng vào p còn màu xanh chỉ là kế thừa.
    Bài cũ tin12-bai14 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai14-moi",
  "tomTat": "../tin-hoc/tin12-bai14.html",
  "tieuDe": {

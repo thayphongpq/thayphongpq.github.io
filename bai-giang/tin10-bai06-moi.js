@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Ghi âm 30 giây, 8000 mẫu mỗi giây, mỗi mẫu 8 bit, một kênh: 8000 × 8 × 30 = 1 920 000 bit = 240 000 byte. Ảnh 1920 × 1080 điểm ảnh, 24 bit: 1920 × 1080 × 24 = 49 766 400 bit = 6 220 800 byte ≈ 5,93 MB; ảnh xám 8 bit cùng cỡ: 2 073 600 byte. Màu (0, 128, 128) là xanh mòng két.
    Bài cũ tin10-bai06 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai06-moi",
  "tieuDe": {
   "vi": "Bài 6. Dữ liệu âm thanh và hình ảnh (khung Góc Lý Tin)",

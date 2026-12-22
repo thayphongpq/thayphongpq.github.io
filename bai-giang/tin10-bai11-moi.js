@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang (đối chiếu SGK và mục Cập nhật): chia sẻ lại thông tin sai sự thật, bịa đặt cũng bị xử phạt; tin thật chưa chắc được phép đăng (thông tin cá nhân người khác khi chưa được phép, cảnh chém giết…); chia sẻ tác phẩm khi chưa được chủ thể quyền đồng ý là vi phạm. Quyền tác giả gồm quyền nhân thân và quyền tài sản.
    Bài cũ tin10-bai11 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai11-moi",
  "tieuDe": {
   "vi": "Bài 11. Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền (khung Góc Lý Tin)",

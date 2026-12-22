@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: HDMI truyền hình ảnh và âm thanh số; VGA truyền hình ảnh tương tự, không truyền âm thanh (cần nối thêm cáp âm thanh tới loa). Bluetooth khoảng cách gần (khoảng 10 m), truyền tệp dung lượng nhỏ. Windows + P có bốn chế độ: PC screen only, Duplicate, Extend, Second screen only. Windows + K kết nối màn hình không dây. Chỉ ghép nối với thiết bị tin cậy.
    Bài cũ tin12-bai22 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai22-moi",
  "tomTat": "../tin-hoc/tin12-bai22.html",
  "tieuDe": {

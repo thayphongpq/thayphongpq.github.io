@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: ƯCLN(20, 16): các vòng (20, 16) → (4, 16) → (4, 12) → (4, 8) → (4, 4), 4 vòng lặp, đáp số 4. ƯCLN(12, 18): 2 vòng, đáp số 6. Bộ test [20, 16, 4], [7, 7, 7], [1, 100, 1], [17, 5, 1], [36, 24, 12] đều đúng. m = 0, n = 5: m, n không đổi, lặp mãi. Luyện tập 2 nhập 12 và 5 in 125 (nối xâu), sửa int() thì in 17. Sắp xếp của AI (j > 1, range(len(A) - 1)) cho [10, 0, 1, 2, 5, 8, 4]; bản đã sửa (j > 0, range(1, len(A))) cho [0, 1, 2, 4, 5, 8, 10].
    Bài cũ tin10-bai30 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai30-moi",
  "tieuDe": {
   "vi": "Bài 30. Kiểm thử và gỡ lỗi chương trình (khung Góc Lý Tin)",

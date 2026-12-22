@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: SELECT … FROM bảng 1 INNER JOIN bảng 2 ON bảng 1.khoá ngoài = bảng 2.khoá chính; INNER JOIN chỉ lấy các cặp dòng thoả điều kiện; kết quả 8 dòng, nhạc sĩ chưa có bài không xuất hiện; bỏ ON thì 8 × 7 = 56 dòng, sai; thứ tự SELECT → FROM … JOIN … ON … → WHERE → ORDER BY; AS đặt bí danh.
    Bài cũ tin11-bai23 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai23-moi",
  "tomTat": "../tin-hoc/tin11-bai23.html",
  "tieuDe": {

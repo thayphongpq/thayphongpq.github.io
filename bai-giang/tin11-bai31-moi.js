@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: kịch bản phải khả thi, phù hợp tính năng của phần mềm làm phim; bảng kịch bản gồm phân cảnh, hình ảnh, lời thoại hoặc âm thanh, phụ đề; ảnh nhân vật đặt tên Anh 1, Anh 2, Anh 3; phân cảnh thiếu thời gian thì tăng Duration (Storyboard) hoặc kéo rộng (Timeline); ghi âm lời thoại bằng Record Narration.
    Bài cũ tin11-bai31 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai31-moi",
  "tomTat": "../tin-hoc/tin11-bai31.html",
  "tieuDe": {

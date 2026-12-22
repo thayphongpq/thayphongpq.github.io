@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: thay ảnh bằng Replace File…; Fade Out cho âm thanh ở chế độ Timeline; chuyển cảnh ở Storyboard; thời lượng ở ô Duration (Storyboard) hoặc kéo độ rộng (Timeline); phụ đề ở Sequence → Subtitles; muốn chỉnh âm lượng nhạc cần chế độ Timeline; clip hiện ở giây 10, chữ từ giây 12 đến 18 cần căn chỉnh thời gian và phụ đề.
    Bài cũ tin11-bai30 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai30-moi",
  "tomTat": "../tin-hoc/tin11-bai30.html",
  "tieuDe": {

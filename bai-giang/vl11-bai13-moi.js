@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng v = √(mg/μ), μ = 0,004 kg/m, L = 1,0 m: m = 100 g → v = 15,64 m/s, f_n = n·v/(2L) = 7,82n → 7,8; 15,6; 23,5; 31,3 Hz cho n = 1–4 bụng; λ = 2L/n = 2; 1; 0,667; 0,5 m; λf ≈ 15,6 m/s. m = 200 g → v = 22,1 m/s, f₁ = 11,1 Hz. Ví dụ L = 1,2 m, 4 bụng, 50 Hz → λ = 0,60 m, v = 30 m/s. AI lấy λ = L/n: λ = 0,25 m → v = 7,8 m/s (sai, đúng 15,6).
    Bài cũ vl11-bai13 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai13-moi",
  "tomTat": "../#/bai/bai-13-song-dung",
  "tieuDe": {

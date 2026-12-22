@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng p = 0,01·T/(V·10⁻⁶): V = 30 cm³, 27 °C → 1,00·10⁵ Pa; 20 cm³, 27 °C → 1,50·10⁵; 20 cm³, 87 °C → 1,80·10⁵; 40 cm³, 100 °C → 0,93·10⁵; 15 cm³, 0 °C → 1,82·10⁵; pV/T = 10·10⁻³ J/K mọi lần. Ví dụ 10 L, 1,0 atm, 27 °C → 4,0 L, 127 °C: p₂ = 1,0·10·400/(300·4,0) ≈ 3,3 atm (AI dùng °C: 11,8 atm). 1 mol, 0 °C, 1,013·10⁵ Pa → V = 8,31·273/1,013·10⁵ ≈ 22,4 L. Lốp 2,0·10⁵ Pa ở 27 °C, V không đổi, 57 °C → 2,2·10⁵ Pa.
    Bài cũ vl12-bai11 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai11-moi",
  "tomTat": "../#/bai/bai-11-phuong-trinh-trang-thai-cua-khi-li-tuong",
  "tieuDe": {

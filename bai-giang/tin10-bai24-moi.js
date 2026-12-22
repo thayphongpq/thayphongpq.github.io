@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: "Thời khoá biểu": len = 14, s[0] = T, s[10] = b. "Minh Khoa": 8 chữ cái (không tính dấu cách) → 80 nghìn đồng. Nhiệm vụ 2 với abc10xyz và 0101: có chứa '10'. Mã AI range(len(S)) với S = abc1 báo IndexError. "Lop 10A": len = 7, s[4] = 1. Luyện tập 1 với Python: Pyt. Lớp 10A1 có chữ số. Vận dụng 1: XYZ chèn vào abcdef tại 3 → abcXYZdef. Vận dụng 2: 2 bạn có tên chứa Hương (Hường không tính).
    Bài cũ tin10-bai24 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai24-moi",
  "tieuDe": {
   "vi": "Bài 24. Xâu kí tự (khung Góc Lý Tin)",

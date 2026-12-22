@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: 23 = 10111₂; 90 = 1011010₂; 45 = 101101₂; 101101 + 101101 = 1011010 (= 90). Với 8 bit: 23 = 00010111; −23 mã thuận 10010111, mã bù 1 11101000, mã bù 2 11101001. Đọc số dư từ trên xuống cho 11101 = 29, sai. 1011 × 11 = 100001 (11 × 3 = 33). Các số đã kiểm bằng Python.
    Bài cũ tin10-bai04 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai04-moi",
  "tieuDe": {
   "vi": "Bài 4. Hệ nhị phân và dữ liệu số nguyên (khung Góc Lý Tin)",

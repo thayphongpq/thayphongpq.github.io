@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: v = I/(nSe), e = 1,6·10⁻¹⁹ C. Đồng, I = 2 A, S = 1 mm²: v ≈ 0,147 mm/s; I = 4 A → 0,294 mm/s; S = 2 mm² → 0,0735 mm/s; nhôm I = 2 A, S = 1 mm² → ≈ 0,208 mm/s. I = 2 A: 2 C/s ≈ 1,25·10¹⁹ electron mỗi giây. AI sai: electron trong dây chạy với tốc độ ánh sáng 3·10⁸ m/s.
    Bài cũ vl11-bai22 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai22-moi",
  "tomTat": "../#/bai/bai-22-cuong-do-dong-dien",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: ô khoá ngoài hiện danh sách thả xuống từ bảng tham chiếu; thêm bài với idNhacsi = 9 báo lỗi 1452; xoá Văn Cao báo lỗi 1451 vì bài 2 và 6 còn tham chiếu; sửa mã 2 thành 20 báo lỗi 1451; xoá Phan Nhân (mã 6) được vì chưa có bài tham chiếu; thêm lại Xa khơi mã 4 báo lỗi 1062; hệ QTCSDL chỉ kiểm tra mã có tồn tại, chọn nhầm nhạc sĩ khác thì không báo lỗi.
    Bài cũ tin11-bai22 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai22-moi",
  "tomTat": "../tin-hoc/tin11-bai22.html",
  "tieuDe": {

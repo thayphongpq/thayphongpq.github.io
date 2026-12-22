@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: hieu(10, 3) = 7, hieu(3, 10) = -7. f_sum(10, x, y) với x, y = 5, 3 → 18. f(1, 2, 3) = 6, f(10, 20, 5) = 35, f(a, b, c) báo NameError (thêm a, b, c = 1, 1, 1 thì in 3). binh_phuong(3, 4) báo TypeError. tongduong: A → 17, B → 11. f_dem("2-1,0-0,3-2", ",") = 3. Lời gọi AI f_sum(1, [1, -2, 3, -4]) báo TypeError 'int' object is not iterable; đúng là f_sum([1, -2, 3, -4], 1) = 4, với b = 0 là -2. f(2, 3) = 8, f(3, 2) = 7 (f = x + 2y). power(1, 2, 3) = 27, power(2, -5, 2) = 9. Tổng 12 và 30 là 42. ƯCLN(24, 36) = 12.
    Bài cũ tin10-bai27 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai27-moi",
  "tieuDe": {
   "vi": "Bài 27. Tham số của hàm (khung Góc Lý Tin)",

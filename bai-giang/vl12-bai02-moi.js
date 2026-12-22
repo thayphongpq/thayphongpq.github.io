@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: ΔU = A + Q; A > 0 khí nhận công, Q > 0 khí nhận nhiệt. C_V = 1,5·8,31 ≈ 12,47 J/K. Q = 600, A = −200 → ΔU = 400 J, T₂ ≈ 332 K; Q = 0, A = 400 (nén nhanh) → ΔU = 400 J, T₂ ≈ 332 K; Q = −300, A = 0 → ΔU = −300 J, T₂ ≈ 276 K; Q = 500, A = −500 → ΔU = 0, T₂ = 300 K. AI sai: ΔU = Q − A với A là công khí nhận.
    Bài cũ vl12-bai02 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai02-moi",
  "tomTat": "../#/bai/bai-2-noi-nang-dinh-luat-i-cua-nhiet-dong-luc-hoc",
  "tieuDe": {

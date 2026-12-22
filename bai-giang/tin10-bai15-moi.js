@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: Duplicate Ctrl + D; Union Ctrl + +; Difference Ctrl + –; Group Ctrl + G, Ungroup Shift + Ctrl + G (mở rộng, SGK không ghi). Nét đứt: Pen rồi Fill and Stroke, Width 1, Dashes. Xuất: File > Export..., vùng Page hoặc Selection, Image Size, chọn PNG, bấm Export. Dây cờ dùng Group để co dãn đều rồi Ungroup để tô từng lá; không dùng Union vì chỉ tô được một màu.
    Bài cũ tin10-bai15 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai15-moi",
  "tieuDe": {
   "vi": "Bài 15. Hoàn thiện hình ảnh đồ hoạ (khung Góc Lý Tin)",

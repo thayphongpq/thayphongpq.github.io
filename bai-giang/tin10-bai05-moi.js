@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Bảng chân lí: p AND q chỉ đúng khi cả hai đúng; p OR q chỉ sai khi cả hai sai; p XOR q sai khi p, q như nhau; NOT p ngược với p. 1 OR 1 = 1 còn 1 XOR 1 = 0. Với p = 1, q = 0, r = 1: p AND (q OR r) = 1. Dãy bit 10010011 và 00100010: OR = 10110011, AND = 00000010, XOR = 10110001, NOT 10010011 = 01101100.
    Bài cũ tin10-bai05 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai05-moi",
  "tieuDe": {
   "vi": "Bài 5. Dữ liệu lôgic (khung Góc Lý Tin)",

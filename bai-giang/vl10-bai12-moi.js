@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: g = 9,8 m/s². Ném ngang h = 20 m, v₀ = 10 m/s: t = √(2h/g) ≈ 2,02 s; L = v₀t ≈ 20,2 m. Thả rơi cùng h: t ≈ 2,02 s. Ném xiên từ mặt đất v₀ = 10 m/s: α = 45° → t ≈ 1,44 s, L ≈ 10,2 m, H ≈ 2,55 m; α = 30° và 60° → L ≈ 8,84 m (bằng nhau). AI sai: t ném ngang = h/v₀ = 2 s nên L = 20 m (đúng số gần nhưng công thức sai; với h = 5 m, v₀ = 10 m/s AI cho 0,5 s, đúng là ≈ 1,01 s).
    Bài cũ vl10-bai12 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl10-bai12-moi",
  "tomTat": "../#/bai/bai-12-chuyen-dong-nem",
  "tieuDe": {

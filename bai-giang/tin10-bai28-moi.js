@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: f(5) = 6, t chương trình chính vẫn 10. func(1, 2) = 16 (trong hàm a = 2, b = 4, n = 10), sau đó a, b vẫn 1 2, print(n) báo NameError. f(1, 2) = 9, f(10, 20) = 630, a, b vẫn 1 2. Có global t: f(1) = 3 và t = 3; bỏ global: f(1) = 3, t = 10. dem_thang([1, 0, 2, -1]) = 2, print(thang) ngoài hàm báo NameError. Mã AI t = t + 1 trong hàm báo UnboundLocalError. x = 5; g() gán x = 1 → in 1 5. Dau(["Hà", "Nam", "an"]) → ['H', 'N', 'a']. Tach_day([5, 6, 7, 8, 9]) → [5, 7, 9] và [6, 8]. UB(12, 18) → 6 và 36. 29 2 2024 hợp lệ.
    Bài cũ tin10-bai28 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai28-moi",
  "tieuDe": {
   "vi": "Bài 28. Phạm vi của biến (khung Góc Lý Tin)",

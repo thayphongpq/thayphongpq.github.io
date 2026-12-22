@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: f₀ = 1 Hz; A = A₀·k/√((k − mω²)² + (bω)²), A₀ = 1 cm, k = 4π² N/m. b = 0,6 kg/s: f = 0,6 → 1,56 cm; 0,8 → 2,72; 1,0 → 10,5; 1,2 → 2,20; 1,5 → 0,79 cm. b = 1,5: f = 1,0 → 4,19 cm. b = 3,0: f = 1,0 → 2,09 cm (cực đại hơi lệch về 0,95 Hz, 2,16 cm). AI sai: lực cản càng lớn thì cộng hưởng càng mạnh.
    Bài cũ vl11-bai06 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai06-moi",
  "tomTat": "../#/bai/bai-6-dao-dong-tat-dan-dao-dong-cuong-buc-hien-tuong-cong-huong",
  "tieuDe": {

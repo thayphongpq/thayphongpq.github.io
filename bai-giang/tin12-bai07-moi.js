@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Tệp lop12a1.html có 10 phần tử: html, head, meta, title, body, h1, p, hr, p, b (dòng <!DOCTYPE html> không phải phần tử). Chữ Trang của em trong <title> hiện ở thẻ trang, không hiện trong vùng nội dung. <p>Trời <b>xanh</b>, mây <i>trắng</i>, nắng <u>vàng</u>.</p> có 4 phần tử: p, b, i, u. Mã AI <h1>Đội bóng 12A1<h1> thiếu dấu / nên phần sau cũng thành chữ tiêu đề.
    Bài cũ tin12-bai07 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai07-moi",
  "tomTat": "../tin-hoc/tin12-bai07.html",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: mạng phải là Private, bật Network discovery và File and printer sharing. Chia sẻ: Properties > Sharing > Share…, thêm Everyone, chọn Read hoặc Read/Write, nháy Share; đường dẫn dạng \\MAY_1\ChiaSe12A (hai dấu gạch ngược). Dừng: Advanced Sharing, bỏ Share this folder, hoặc Give access to > Remove access. Chỉ cấp quyền ghi khi thật cần; tắt tường lửa để thử thì phải bật lại.
    Bài cũ tin12-bai05 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai05-moi",
  "tomTat": "../tin-hoc/tin12-bai05.html",
  "tieuDe": {

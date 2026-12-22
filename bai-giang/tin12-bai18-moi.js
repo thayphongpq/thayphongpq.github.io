@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Ba khối flex: 0 0 33.33% có padding 0 12px: với * {box-sizing: border-box;} vừa một hàng; bỏ box-sizing thì mỗi khối rộng 33.33% cộng 24px nên khối thứ ba rớt xuống hàng dưới. Ba khối 31% cộng lề 1% mỗi bên: 3 × 33% = 99%. Khối rộng 300px, padding 20px, viền 2px: có border-box thì vẫn rộng 300px, không có thì 344px.
    Bài cũ tin12-bai18 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai18-moi",
  "tomTat": "../tin-hoc/tin12-bai18.html",
  "tieuDe": {

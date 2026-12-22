@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: "Trường Sơn" in "Bước chân trên dải Trường Sơn": True, find → 19. s = "ab bc cd 123 456 00": find("b") = 1, find("12") = 9, find("AB") = -1, find("b", 2) = 3. "Hà Nội - Đà Nẵng - Hồ Chí Minh".find("Đà Nẵng") = 9. "Hôm  nay   trời đẹp": split() → 4 phần tử, split(" ") → 7 phần tử (có xâu rỗng). Kết quả "2-1,0-0,3-2": 3 trận, 7 điểm. Mã AI lấy sline[1] của Nguyễn Văn An ra Văn (đúng là An). "-".join("Hôm nay trời đẹp".split()) → Hôm-nay-trời-đẹp. Luyện tập 1 với 1 2.5 3 -0.5: 6.0. ƯCLN(24, 36) = 12. Vận dụng 2 tìm An: 2 bạn.
    Bài cũ tin10-bai25 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai25-moi",
  "tieuDe": {
   "vi": "Bài 25. Một số lệnh làm việc với xâu kí tự (khung Góc Lý Tin)",

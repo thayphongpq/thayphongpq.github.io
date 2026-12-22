@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng v = 30 cm/s → f = 20 Hz: λ = 1,5 cm. S₁S₂ = 5 cm: số cực đại trên S₁S₂ là k = −3…3 → 7 (|k|·1,5 < 5); số cực tiểu (k + 0,5)·1,5 < 5 → 6. Ví dụ M: d₁ = 10 cm, d₂ = 13 cm → d₂ − d₁ = 3 cm = 2λ → cực đại bậc 2 (AI sai: “3 lẻ nên cực tiểu”). Khoảng cách hai cực đại liền kề trên S₁S₂ = λ/2 = 0,75 cm. Young: λ = 0,60 µm, a = 1,0 mm, D = 2,0 m → i = λD/a = 1,2 mm. Tai nghe chống ồn: âm 200 Hz, v = 340 m/s → λ = 1,7 m, lệch nửa chu kì = 1/400 s = 2,5 ms.
    Bài cũ vl11-bai12 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai12-moi",
  "tomTat": "../#/bai/bai-12-giao-thoa-song",
  "tieuDe": {

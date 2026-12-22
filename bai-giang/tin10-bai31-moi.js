@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: 100 = 2 x 2 x 5 x 5; 150 = 2 x 3 x 5 x 5; 12 = 2 x 2 x 3; 1 không là số nguyên tố; 7, 97 là số nguyên tố. Bóng: 5t² − 20t = 0, nhập 5 -20 0 → x1 = 4.0, x2 = 0.0, bóng chạm đất sau 4 s. 1 -3 2 → 2.0 và 1.0; 1 2 1 → nghiệm kép -1.0; 1 1 1 → vô nghiệm; 0 2 -4 → 2.0; 0 0 0 → vô số nghiệm; 0 0 5 → vô nghiệm. Mã AI duyệt ước từ 2 đến n − 1 với n = 100 ra [2, 4, 5, 10, 20, 25, 50] (danh sách ước, không phải thừa số nguyên tố). Năm nhuận 2001–2100: 24. ƯCLN(24, 36) = 12.
    Bài cũ tin10-bai31 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai31-moi",
  "tieuDe": {
   "vi": "Bài 31. Thực hành viết chương trình đơn giản (khung Góc Lý Tin)",

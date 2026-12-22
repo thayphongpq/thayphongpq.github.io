@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Giày: sau 7 tuần có 490 < 500, sau 8 tuần 560 ≥ 500 → 8 tuần. Hoạt động 1: k = 1, 8, …, 99 (15 lần lặp), S = 750, khi dừng k = 106. Theo dõi S = 0, k = 1, while k < 20: S = 1, 9, 24; k = 8, 15, 22; 3 lần lặp, in 24. 2 + 4 + … + 100 = 2550. Mã AI while k <= 100 (k từ 0, tăng rồi in) in 1 đến 101. break với k == 5: 0 1 2 3 4 5. Luyện tập 1: 97. Luyện tập 2: 47. k = 1; while k < 10: k = k*2 → in 16.
    Bài cũ tin10-bai21 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai21-moi",
  "tieuDe": {
   "vi": "Bài 21. Câu lệnh lặp while (khung Góc Lý Tin)",

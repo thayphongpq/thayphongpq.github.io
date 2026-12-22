@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Ảnh có src sai: trình duyệt hiện biểu tượng ảnh hỏng kèm chữ alt. Đổi src thành https://thayphongpq.github.io/anh-chia-se.png thì ảnh hiện. Mã AI gõ scr thay cho src nên không có ảnh, chỉ hiện chữ alt. controls hiện thanh điều khiển; autoplay thường chỉ chạy khi có muted. iframe src="https://thayphongpq.github.io/tin-hoc/tin12-bai07.html" hiện trang Bài 7 trong khung.
    Bài cũ tin12-bai11 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai11-moi",
  "tomTat": "../tin-hoc/tin12-bai11.html",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: f = 1/T, T = số ô × thời gian/ô. Âm thoa A 256 Hz: T ≈ 3,91 ms, núm 1 ms/ô → ≈ 3,9 ô. Âm thoa B 440 Hz: T ≈ 2,27 ms, núm 0,5 ms/ô → ≈ 4,5 ô. Âm thoa C 512 Hz: T ≈ 1,95 ms, núm 0,5 ms/ô → ≈ 3,9 ô. Máy phát 500 Hz: T = 2 ms, 0,5 ms/ô → 4 ô. Đo nhiều chu kì (ví dụ 4 chu kì) rồi chia để giảm sai số. AI sai: f = số ô × thời gian/ô.
    Bài cũ vl11-bai10 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai10-moi",
  "tomTat": "../#/bai/bai-10-thuc-hanh-do-tan-so-cua-song-am",
  "tieuDe": {

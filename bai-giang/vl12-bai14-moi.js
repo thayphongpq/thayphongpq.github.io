@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng dây thẳng B = 2·10⁻⁷·I/r: I = 5 A, r = 1; 2; 4; 5 cm → 100; 50; 25; 20 μT, B·r = 100 μT·cm; I = 10 A, r = 2 cm → 100 μT (B·r/I = 20 μT·cm/A). Dòng điện hướng ra phía người xem, kim dò ở bên phải dây → cực Bắc chỉ lên trên (đường sức ngược chiều kim đồng hồ). Ống dây mặc định (hàng trên ⊗, hàng dưới ⊙): bên trong từ trường hướng sang trái, đầu trái là cực Bắc. Đo thật: B·r = 98; 103; 101; 97 μT·cm → trung bình 100, lệch ≤ 3 %. Luyện tập: 60 μT ở 2 cm → ở 6 cm còn 20 μT.
    Bài cũ vl12-bai14 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai14-moi",
  "tomTat": "../#/bai/bai-14-tu-truong",
  "tieuDe": {

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Thiết bị thông minh phải vừa hoạt động tự chủ nhờ phần mềm cài sẵn, vừa tự kết nối với thiết bị khác để trao đổi dữ liệu. Điện thoại di động, camera kết nối Internet, đồng hồ kết nối điện thoại qua bluetooth là thiết bị thông minh; đồng hồ lịch vạn niên, cân điện tử, máy tính cầm tay, máy ảnh số thì không.
    Bài cũ tin10-bai02 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai02-moi",
  "tieuDe": {
   "vi": "Bài 2. Vai trò của thiết bị thông minh và tin học đối với xã hội (khung Góc Lý Tin)",

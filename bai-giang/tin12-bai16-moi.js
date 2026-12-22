@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Khối p có width: 200px, padding: 20px, border: 3px: phần nhìn thấy rộng 200 + 2 × 20 + 2 × 3 = 246px; thêm margin: 10px thì chiếm 266px. strong có width: 200px vẫn chỉ rộng vừa chữ vì là phần tử nội tuyến. Mã AI ghi class=".the-cau-thu" (có dấu chấm) nên mẫu .the-cau-thu không áp dụng; sửa thành class="the-cau-thu".
    Bài cũ tin12-bai16 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai16-moi",
  "tomTat": "../tin-hoc/tin12-bai16.html",
  "tieuDe": {

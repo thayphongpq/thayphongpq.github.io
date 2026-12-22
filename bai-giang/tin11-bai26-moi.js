@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: Colors → Brightness-Contrast chỉnh độ sáng, tương phản; Color Balance chọn Shadows, Midtones, Highlights rồi kéo ba thanh màu; Hue-Saturation chỉnh tông màu, độ sáng, độ bão hoà của một trong sáu màu; vùng chọn Rectangle (R), Ellipse (E), Free (F); Shift thêm vào, Ctrl trừ bớt; không có vùng chọn thì lệnh tác động lên toàn bộ ảnh; giá trị vượt 255 bị giữ ở 255.
    Bài cũ tin11-bai26 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai26-moi",
  "tomTat": "../tin-hoc/tin11-bai26.html",
  "tieuDe": {

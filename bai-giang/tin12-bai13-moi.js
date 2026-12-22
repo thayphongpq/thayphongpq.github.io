@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: p {color: blue;} làm mọi đoạn văn chữ xanh, tiêu đề h1 giữ nguyên. h1, h2 {color: red;} áp dụng cho cả h1 và h2. Mã AI p {color: blue text-align: center;} thiếu dấu chấm phẩy nên trình duyệt bỏ cả khai báo, đoạn văn vẫn chữ đen, căn trái. Đổi width: 80% thành 50% thì khung trang Lịch sử CSS hẹp lại.
    Bài cũ tin12-bai13 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai13-moi",
  "tomTat": "../tin-hoc/tin12-bai13.html",
  "tieuDe": {

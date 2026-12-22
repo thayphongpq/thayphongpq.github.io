@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Trường hợp 1: SyntaxError ở dòng 2, dòng 1 không được thực hiện (không in Bắt đầu). Trường hợp 2: nhập 1.5 → ValueError; nhập 7 → Em đã nhập 7. Trường hợp 3: in 1 3 10 0 rồi IndexError. Trường hợp 4: range(3) cho s = 0 + 1 + 2 = 3, sửa range(1, 4) cho 6. Đoạn lệnh thứ nhất range(1, len(A) + 1): in 3 5 10 0 rồi IndexError. "101010" + 1010101 → TypeError. A = [] thì sum(A)/len(A) → ZeroDivisionError. print(5 + "2") → TypeError. Nhiệm vụ 1 với 3 4: 7 -1 0.75; với 3 0: ZeroDivisionError. Ước thực sự của 12: [1, 2, 3, 4, 6].
    Bài cũ tin10-bai29 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai29-moi",
  "tieuDe": {
   "vi": "Bài 29. Nhận biết lỗi chương trình (khung Góc Lý Tin)",

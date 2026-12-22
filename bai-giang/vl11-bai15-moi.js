@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: v = 331,3·√(1 + t/273,15). 25 °C: v ≈ 346 m/s. f = 500 Hz: λ ≈ 69,2 cm; cộng hưởng ở l₁ ≈ 16,1 cm, l₂ ≈ 50,7 cm; l₂ − l₁ ≈ 34,6 cm → v = 2·0,346·500 ≈ 346 m/s. f = 800 Hz: l₁ ≈ 9,6 cm, l₂ ≈ 31,3 cm. 10 °C → v ≈ 337 m/s; 40 °C → 355 m/s. AI sai: λ = 4l₁ (bỏ qua hiệu chỉnh đầu ống) cho v ≈ 322 m/s.
    Bài cũ vl11-bai15 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai15-moi",
  "tomTat": "../#/bai/bai-15-thuc-hanh-do-toc-do-truyen-am",
  "tieuDe": {

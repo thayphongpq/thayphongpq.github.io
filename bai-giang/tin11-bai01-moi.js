@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: năm nhóm chức năng của hệ điều hành; plug & play lần đầu ở Windows 95; Windows 1 (1985) có giao diện đồ hoạ; Windows 3 (1990) đa nhiệm; Windows XP (2001) chạy bộ xử lí 64 bit; Windows 10 hết hỗ trợ từ 14/10/2025.
    Bài cũ tin11-bai01 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai01-moi",
  "tomTat": "../tin-hoc/tin11-bai01.html",
  "tieuDe": {

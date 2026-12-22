@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: yêu cầu sản phẩm: ít nhất 3–4 bài viết, đa phương tiện, đủ đầu, thân, chân trang, có liên kết, thanh điều hướng có bảng chọn tới trang con, có biểu mẫu, tư liệu được phép và ghi nguồn. Kéo thả trang để đổi thứ tự, kéo lệch phải để thành trang con. Cài đặt → Điều hướng → Chế độ Trên cùng hoặc Bên cạnh. Giao diện: chọn mẫu. Xuất bản dạng sites.google.com/view/ten-trang-web; sửa xong phải Xuất bản lại.
    Bài cũ tin12-bai28 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai28-moi",
  "tomTat": "../tin-hoc/tin12-bai28.html",
  "tieuDe": {

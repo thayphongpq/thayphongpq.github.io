@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: thuật ngữ AI do John McCarthy đề xuất, chính thức tại Hội thảo Dartmouth năm 1956. Năm đặc trưng: học, suy luận, nhận thức, hiểu ngôn ngữ, giải quyết vấn đề. Tự động hoá làm đúng thao tác định sẵn theo quy tắc cố định. AI hẹp làm tốt một nhiệm vụ; AI tổng quát làm nhiều việc trí tuệ như con người, theo SGK hiện chưa đạt được.
    Bài cũ tin12-bai01 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai01-moi",
  "tomTat": "../tin-hoc/tin12-bai01.html",
  "tieuDe": {

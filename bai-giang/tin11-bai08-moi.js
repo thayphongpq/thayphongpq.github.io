@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: Gmail tự đánh dấu quan trọng (màu vàng), tìm lại bằng is:important; nhãn do em tạo, một thư gắn được nhiều nhãn, xoá thư là xoá khỏi mọi nhãn; Fanpage để quảng bá tổ chức; quyền riêng tư: chọn người xem, Trang cá nhân và gắn thẻ, Chế độ xem.
    Bài cũ tin11-bai08 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai08-moi",
  "tomTat": "../tin-hoc/tin11-bai08.html",
  "tieuDe": {

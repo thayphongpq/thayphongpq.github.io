@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: tìm bằng từ khoá gõ, bằng tiếng nói (biểu tượng micro, cần cho phép micro); chọn dạng kết quả (tin tức, hình ảnh, video); thêm filetype:pdf để tìm tệp PDF; đặt cụm từ trong dấu nháy kép để thu hẹp, kết quả chính xác hơn.
    Bài cũ tin11-bai07 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai07-moi",
  "tomTat": "../tin-hoc/tin11-bai07.html",
  "tieuDe": {

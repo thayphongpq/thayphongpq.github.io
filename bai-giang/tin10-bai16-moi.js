@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: print(5 + 2*7) in 19 (nhân trước cộng sau). 90*60 = 5400 giây. 10 + 13 = 23; 20 − 7 = 13; 3*10 − 16 = 14; 12/5 + 13/6 = 4.566666666666666. 1*3*5*7 = 105. print("5 + 2*7") in nguyên văn 5 + 2*7. 2 + 3*4 − 1 = 13. 7 × 10 = 70.
    Bài cũ tin10-bai16 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai16-moi",
  "tieuDe": {
   "vi": "Bài 16. Ngôn ngữ lập trình bậc cao và Python (khung Góc Lý Tin)",

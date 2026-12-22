@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: phần mềm thương mại để bán, hầu hết nguồn đóng (Word, Photoshop); phần mềm nguồn mở cung cấp mã nguồn để sửa, phát triển, phân phối lại theo giấy phép (Inkscape, GIMP, Python); Acrobat Reader miễn phí, dạng mã máy. Giấy phép nguồn mở quy định quyền sử dụng, việc ghi tác giả trước, bản sửa đổi có phải công khai nguồn hay không.
    Bài cũ tin11-bai03 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai03-moi",
  "tomTat": "../tin-hoc/tin11-bai03.html",
  "tieuDe": {

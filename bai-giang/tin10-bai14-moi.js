@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: mỗi đoạn cong biểu diễn bởi bốn điểm (hai điểm mút, hai điểm điều khiển). Neo trơn hiện hình vuông hay hình tròn, hai đường chỉ hướng cùng phương; neo góc hiện hình thoi. Kết thúc đường bằng Enter hoặc nháy đúp. Đặt chữ theo đường: chọn cả chữ và đường rồi Text > Put on Path; bỏ: Text > Remove from Path; bỏ tuỳ chỉnh: Text > Remove Manual Kerns.
    Bài cũ tin10-bai14 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai14-moi",
  "tieuDe": {
   "vi": "Bài 14. Làm việc với đối tượng đường và văn bản (khung Góc Lý Tin)",

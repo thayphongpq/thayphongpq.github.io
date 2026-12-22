@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: dư thừa dữ liệu là lưu lặp lại, dẫn tới lỗi không nhất quán; dữ liệu cần độc lập với phần mềm; CSDL là tập hợp các dữ liệu có liên quan với nhau, được lưu trữ có tổ chức trên hệ thống máy tính; thuộc tính: không dư thừa, độc lập, toàn vẹn, nhất quán, bảo mật và an toàn.
    Bài cũ tin11-bai11 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai11-moi",
  "tomTat": "../tin-hoc/tin11-bai11.html",
  "tieuDe": {

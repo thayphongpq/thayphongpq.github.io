@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: T ≈ 2π√(l/g) (góc nhỏ). Trái Đất g = 9,8: l = 1 m → T ≈ 2,01 s (t₁₀ ≈ 20,1 s), f ≈ 0,50 Hz, ω ≈ 3,13 rad/s; l = 0,25 m → T ≈ 1,00 s; l = 0,5 m → 1,42 s; l = 2 m → 2,84 s. Mặt Trăng l = 1 m → T ≈ 4,94 s. g = 4π²l/T² ≈ 9,8 m/s². x₁ = 4cos(πt), x₂ = 4cos(πt + π) ngược pha. AI sai: chiều dài gấp đôi thì chu kì gấp đôi.
    Bài cũ vl11-bai02 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl11-bai02-moi",
  "tomTat": "../#/bai/bai-2-mo-ta-dao-dong-dieu-hoa",
  "tieuDe": {

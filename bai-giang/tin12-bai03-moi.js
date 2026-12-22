@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: Hub chuyển dữ liệu tới tất cả các cổng, dễ xung đột; Switch ghi nhớ địa chỉ MAC, chỉ chuyển tới cổng của thiết bị đích; Access Point thu phát Wi-Fi; Router nối các mạng, định tuyến, có cổng WAN; Modem chuyển đổi tín hiệu số với tín hiệu đường truyền của nhà mạng. Hai mạng LAN ở xa nhau nối qua Internet cần router và dịch vụ của nhà cung cấp, chỉ Hub hay Switch là không đủ.
    Bài cũ tin12-bai03 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai03-moi",
  "tomTat": "../tin-hoc/tin12-bai03.html",
  "tieuDe": {

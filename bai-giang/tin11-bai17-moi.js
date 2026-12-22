@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: CSDL trên máy tính nhanh chóng, kịp thời, chính xác, tiện lợi dùng chung, an toàn bảo mật; MySQL là hệ QTCSDL quan hệ, dùng SQL, nguồn mở, miễn phí, chạy trên Windows, Linux, macOS, Unix; phần mềm chủ (mysqld) chạy thường trực, lưu CSDL và thực hiện truy vấn, phần mềm khách gửi truy vấn và nhận kết quả.
    Bài cũ tin11-bai17 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai17-moi",
  "tomTat": "../tin-hoc/tin11-bai17.html",
  "tieuDe": {

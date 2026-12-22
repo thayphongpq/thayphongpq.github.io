@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: lĩnh vực AI gồm học máy, xử lí ngôn ngữ tự nhiên, thị giác máy tính và nhận dạng, robot thông minh, điều khiển tự động. Nguy cơ: mất việc làm, an ninh thông tin và lừa đảo (giả giọng, deepfake, tin giả), quyền riêng tư, bất bình đẳng, đạo đức và trách nhiệm, vũ khí tự động. Người dùng cần kiểm tra lại thông tin AI đưa ra, không dùng AI để gian lận, lừa đảo, xúc phạm người khác.
    Bài cũ tin12-bai02 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai02-moi",
  "tomTat": "../tin-hoc/tin12-bai02.html",
  "tieuDe": {

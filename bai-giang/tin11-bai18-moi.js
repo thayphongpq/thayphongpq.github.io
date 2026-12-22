@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: năm bước: xem xét bài toán, tạo lập bảng, tổ chức lại (tách bảng hạn chế dư thừa), các loại khoá, kiểu dữ liệu; bốn bảng nhacsi, casi, bannhac, banthuam; khoá cấm trùng lặp là cặp (tenBannhac, idNhacsi); khoá chính kiểu INT AUTO_INCREMENT, khoá ngoài cùng kiểu INT.
    Bài cũ tin11-bai18 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai18-moi",
  "tomTat": "../tin-hoc/tin11-bai18.html",
  "tieuDe": {

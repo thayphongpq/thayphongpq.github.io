@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Tin nhắn đòi mã OTP để nhận quà là lừa đảo; không bao giờ gửi OTP, mật khẩu. Không phải phần mềm độc hại nào cũng là virus: virus là đoạn mã gắn vào phần mềm khác; worm là phần mềm hoàn chỉnh tự lây qua lỗ hổng hoặc lừa người dùng; trojan (spyware, keylogger, backdoor, rootkit) chủ yếu nội gián, ít lây. Khi bị bắt nạt: không đáp trả, lưu bằng chứng, báo bố mẹ, thầy cô.
    Bài cũ tin10-bai09 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai09-moi",
  "tieuDe": {
   "vi": "Bài 9. An toàn trên không gian mạng (khung Góc Lý Tin)",

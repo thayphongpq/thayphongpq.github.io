@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Ví dụ 1 hiển thị 6 dòng: tiêu đề h2 Tin Học 12, đoạn Chủ đề 4, ba dòng Bài 7–9 (cùng một đoạn tách bằng br), đoạn Bài 10. H<sub>2</sub>O cho chỉ số dưới, x<sup>2</sup> cho chỉ số trên. style="color = red" (dấu bằng) bị trình duyệt bỏ qua, phải viết color: red. b và strong đều đậm, i và em đều nghiêng; strong, em mang thêm ý nhấn mạnh.
    Bài cũ tin12-bai08 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai08-moi",
  "tomTat": "../tin-hoc/tin12-bai08.html",
  "tieuDe": {

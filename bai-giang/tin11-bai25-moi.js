@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: ảnh bitmap là tập hợp điểm ảnh; độ phân giải là số điểm ảnh trên một inch (dpi, ppi), ảnh in thường ít nhất 300 dpi; megapixel là một triệu điểm ảnh, 2560 × 1920 ≈ 5 megapixel; kích thước in = điểm ảnh ÷ dpi; GIMP lưu tệp riêng xcf, mở được bmp, jpeg, png.
    Bài cũ tin11-bai25 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai25-moi",
  "tomTat": "../tin-hoc/tin11-bai25.html",
  "tieuDe": {

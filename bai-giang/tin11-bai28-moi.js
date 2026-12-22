@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: mở tệp làm lớp mới bằng File → Open as Layers; khoá điểm ảnh, vị trí và kích thước, kênh alpha; Ctrl + nháy chọn nhiều lớp; Merge Down gộp với lớp ngay dưới, lớp dưới cùng không Merge Down được; GIMP hiện các lớp từ dưới lên làm khung hình; xuất gif chọn As animation; thời gian khung hình ghi trong tên lớp, ví dụ (1000ms).
    Bài cũ tin11-bai28 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai28-moi",
  "tomTat": "../tin-hoc/tin11-bai28.html",
  "tieuDe": {

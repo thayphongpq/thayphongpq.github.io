@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: lớp ảnh giúp xử lí riêng từng phần; lớp hiển thị từ dưới lên, hình con mắt là lớp hiện; Paintbrush (P), Bucket Fill (Shift+B), Gradient (G), Eraser (Shift+E), Clone (C), Heal (H); Clone sao chép chính xác, Heal hoà điểm ảnh nguồn với chỗ sửa; kênh alpha cho điểm ảnh trong suốt, mặc định chỉ lớp dưới cùng không có alpha; Ctrl + nháy để chọn nguồn.
    Bài cũ tin11-bai27 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai27-moi",
  "tomTat": "../tin-hoc/tin11-bai27.html",
  "tieuDe": {

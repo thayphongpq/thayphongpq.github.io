@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: https://vi.wikipedia.org/wiki/HTML là đường dẫn tuyệt đối; thong_tin.html, bai_tap/bai_tap_1.html, ../index.html là tương đối. href="mail.google.com/mail" thiếu https:// nên bị hiểu là đường dẫn tương đối, báo không tìm thấy trang. Từ trang trong thư mục bai_tap về index.html ở thư mục cha: ../index.html. href="#lich" cuộn tới phần tử có id="lich". target="_blank" mở trang ở thẻ mới.
    Bài cũ tin12-bai10 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin12-bai10-moi",
  "tomTat": "../tin-hoc/tin12-bai10.html",
  "tieuDe": {

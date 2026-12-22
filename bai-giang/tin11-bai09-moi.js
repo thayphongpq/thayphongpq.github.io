@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: ba nguyên tắc Hãy chậm lại, Kiểm tra ngay, Dừng lại không gửi; bốn dạng lừa đảo: hỗ trợ kĩ thuật, thông báo tin tốt, thông báo tin xấu, trang web giả; không dùng thông tin liên hệ người gọi đưa; không bao giờ trả phí trước để nhận thưởng sau; không cho ai mã OTP.
    Bài cũ tin11-bai09 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai09-moi",
  "tomTat": "../tin-hoc/tin11-bai09.html",
  "tieuDe": {

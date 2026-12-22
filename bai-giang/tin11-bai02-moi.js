@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: File Explorer mở bằng Windows + E; Windows 11 có thanh lệnh gọn New, Cut, Paste… Sửa lỗi đĩa, hợp mảnh: File Explorer, nháy phải ổ đĩa, Properties, Tools; Check kiểm tra và khắc phục lỗi đĩa, Optimize tối ưu hoá, hợp mảnh.
    Bài cũ tin11-bai02 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai02-moi",
  "tomTat": "../tin-hoc/tin11-bai02.html",
  "tieuDe": {

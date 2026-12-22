@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Theo trang: quản trị CSDL là các hoạt động bảo đảm việc sử dụng CSDL thông suốt, an toàn, hiệu quả, CSDL luôn sẵn sàng khi cần; người làm là nhà quản trị CSDL (DBA); việc chính: cài đặt và cập nhật hệ QTCSDL, tạo lập và điều chỉnh CSDL, bảo đảm tài nguyên, bảo đảm an toàn bảo mật; người làm phần mềm thiết kế dữ liệu, người sử dụng cập nhật dữ liệu, DBA sao lưu dữ liệu.
    Bài cũ tin11-bai16 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin11-bai16-moi",
  "tomTat": "../tin-hoc/tin11-bai16.html",
  "tieuDe": {

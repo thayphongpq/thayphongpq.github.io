@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng cảm ứng: |e|max = 337 mV với N = 500, m = 1,0 A·m², v = 0,50 m/s; v = 1,0 m/s → 674 mV; N = 1000 → 674 mV; m = 2,0 → 674 mV; N = 200 → 135 mV (tính lại bằng chính công thức trong vl12-cam-ung-dien-tu.js). Ví dụ: 100 vòng, S = 50 cm² = 5,0·10⁻³ m², B ⊥ mặt khung giảm 0,20 T → 0 trong 0,10 s: ΔΦ một vòng = 1,0·10⁻³ Wb, |e| = 100·1,0·10⁻³/0,10 = 1,0 V. AI: B = 0,40 T, S = 0,010 m², B hợp mặt khung 30° → α = 60°, Φ = 2,0·10⁻³ Wb (AI dùng cos 30° → 3,5·10⁻³ Wb). Luyện: B = 0,50 T, S = 20 cm², α = 0 → Φ = 1,0·10⁻³ Wb.
    Bài cũ vl12-bai16 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "vl12-bai16-moi",
  "tomTat": "../#/bai/bai-16-tu-thong-hien-tuong-cam-ung-dien-tu",
  "tieuDe": {

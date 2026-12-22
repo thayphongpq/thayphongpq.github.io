@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Họ tên Nguyễn Thị Mai Hương: tên Hương, họ Nguyễn, đệm Thị Mai; Lê Na không có đệm. 490 N (50 kg): Mặt Trăng 81.0 N, Hoả tinh 185.55 N, Kim tinh 441.5 N, Mộc tinh 1239.5 N, Thổ tinh 522.0 N, Mặt Trời 13700.0 N. 600 N trên Mặt Trăng: 99.184 N. Ngày: 08-02-2021 hợp lệ, 29-02-2023 không, 29-02-2024 hợp lệ, 31-04-2021 không, 15-13-2020 không. Mã AI luôn cho tháng 2 có 28 ngày nên báo 29-02-2024 không hợp lệ. gravities[3] = 24.79 (Mộc tinh). Với 999983: cách cũ 999982 lần thử chia, cách mới 998 lần.
    Bài cũ tin10-bai32 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "hienTungPhan": true,
  "ma": "tin10-bai32-moi",
  "tieuDe": {
   "vi": "Bài 32. Ôn tập lập trình Python (khung Góc Lý Tin)",
