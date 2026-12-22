@@ -887,6 +887,8 @@
         if (b2.rot !== b.rot) c.style.transform = "rotate(" + f2(b2.rot - b.rot) + "deg)";
       }
       o.x.appendChild(c);
+      // Khung chữ trong suốt (không nền, không viền, không xoay, không thuộc nhóm): có thể nới rộng khi chữ to.
+      if (!laDsp && !tb && !b.rot && !vien && (!to || to.loai === "none") && !(ctx.dx || ctx.dy)) c._noiDuoc = true;
       if (laDsp) c._doan.forEach(function (e) { e._soDo = true; });
     }
     if (!laDsp && id) dangKy(ctx.reg, id, o.d);
@@ -1801,7 +1803,7 @@
     var ds = Array.prototype.slice.call(trang.querySelectorAll(".ppt-chu.co-dich"));
     if (!ds.length) return;
     var chuTo = document.body.classList.contains("chu-to");
-    ds.forEach(function (o) { var t = o.firstChild; t.style.fontSize = t._co + "px"; o.classList.remove("vi-nho", "tran", "nho"); });
+    ds.forEach(function (o) { var t = o.firstChild; t.style.fontSize = t._co + "px"; o.classList.remove("vi-nho", "tran", "nho", "noi-rong"); traKhung(o); });
     trang.classList.add("do-vi");
     var goc = ds.map(function (o) { var t = o.firstChild; return { h: t.scrollHeight, w: t.scrollWidth }; });
     trang.classList.remove("do-vi");
@@ -1814,13 +1816,24 @@
       if (chuTo) {
         // Chữ to: phóng tiếng Anh tới cỡ đích (28/31 pt) nếu khung đủ chỗ; chật thì thu nhỏ tiếng Việt rồi lùi dần
         // cỡ tiếng Anh về cỡ gốc của PowerPoint (không bao giờ vỡ khung). Chưa tới 26 pt thì đánh dấu .nho để báo cáo.
-        var vua = function () { return t.scrollHeight <= choH && t.scrollWidth <= choW; };
+        var vua = function () {
+          var cH = Math.max(o.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom), goc[i].h) + 1;
+          var cW = Math.max(o.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), goc[i].w) + 1;
+          return t.scrollHeight <= cH && t.scrollWidth <= cW;
+        };
         var noi = Array.prototype.slice.call(o.querySelectorAll(".dich-noi")).filter(function (x) { return x._mucEm; });
         var dat = function (k) { noi.forEach(function (x) { x.style.fontSize = (x._gocEm + (x._mucEm - x._gocEm) * k) + "em"; }); };
         var buocK = [1, 0.8, 0.6, 0.4, 0.2, 0], ok = false;
         dat(1);
         if (vua()) ok = true;
-        else { o.classList.add("vi-nho"); for (var j = 0; j < buocK.length; j++) { dat(buocK[j]); if (vua()) { ok = true; break; } } }
+        // Khung chật: nới khung chữ trong suốt sang khoảng trống bên dưới (và bên phải) mà không đè hình khác,
+        // rồi thu khung về nhỏ nhất vẫn vừa, để tiếng Anh giữ được cỡ đích 28/31 pt.
+        var thuNoi = function () { if (o._noiDuoc && noiKhung(o, trang, vua)) { o.classList.add("noi-rong"); return true; } return false; };
+        if (!ok && !thuNoi()) {
+          o.classList.add("vi-nho");
+          for (var j = 0; j < buocK.length; j++) { dat(buocK[j]); if (vua() || thuNoi()) { ok = true; break; } }
+        }
+        else ok = true;
         for (var l2 = 0; l2 < 8 && !ok; l2++) {
           tl *= Math.max(0.6, Math.min(0.95, Math.sqrt(choH / t.scrollHeight)));
           t.style.fontSize = (t._co * tl) + "px";
@@ -1839,6 +1852,55 @@
         if (tl < 0.4) break;
       }
     });
+  }
+  function traKhung(o) {
+    var d = o._dongNoi;
+    if (!d || !d._gocKhung) return;
+    var g = d._gocKhung;
+    d.style.left = g.x + "px"; d.style.top = g.y + "px"; d.style.width = g.w + "px"; d.style.height = g.h + "px";
+    d._hopNay = null;
+  }
+  function hopNay(e) { return e._hopNay || e._hop; }
+  // Nới khung (phần tử .ppt-dong chứa o) trong slide; trả về true nếu tìm được cỡ khung để chữ vừa ở cỡ đích.
+  function noiKhung(o, trang, vua) {
+    var d = o.closest(".ppt-dong");
+    if (!d || !d._hop || d.parentElement !== trang) return false;
+    var h0 = d._hop, x = h0.x, y = h0.y, w = h0.w, h = h0.h, LE = 6;
+    if (Math.abs(parseFloat(d.style.left) - x) > 0.5 || Math.abs(parseFloat(d.style.top) - y) > 0.5) return false;
+    var giao = function (a, b) { return a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h; };
+    var chua = function (a, b) { return a.x <= b.x + 1 && a.y <= b.y + 1 && a.x + a.w >= b.x + b.w - 1 && a.y + a.h >= b.y + b.h - 1; };
+    var goc = { x: x, y: y, w: w, h: h };
+    var vat = Array.prototype.filter.call(trang.children, function (e) {
+      if (e === d || !e._hop || !e.classList.contains("ppt-dong")) return false;
+      var b = hopNay(e);
+      if (b.w < 2 || b.h < 2) return false;
+      return !chua(b, goc) && !giao(b, goc);  // bỏ nền phủ cả khung và hình vốn đã chồng lên khung
+    }).map(hopNay);
+    var day = trang.offsetHeight - LE, phai = trang.offsetWidth - LE;
+    vat.forEach(function (b) { if (b.x < x + w && x < b.x + b.w && b.y >= y + h - 1) day = Math.min(day, b.y - LE); });
+    if (day < y + h) day = y + h;
+    vat.forEach(function (b) { if (b.y < day && y < b.y + b.h && b.x >= x + w - 1) phai = Math.min(phai, b.x - LE); });
+    if (phai < x + w) phai = x + w;
+    // Không nới quá gấp đôi chiều cao và quá 40% chiều rộng gốc, để giữ bố cục của thầy.
+    day = Math.min(day, y + Math.max(h * 2, h + 120));
+    phai = Math.min(phai, x + w * 1.4);
+    if (day - (y + h) < 4 && phai - (x + w) < 4) return false;
+    d._gocKhung = { x: x, y: y, w: w, h: h };
+    o._dongNoi = d;
+    var dat = function (W, H) { d.style.width = W + "px"; d.style.height = H + "px"; };
+    dat(phai - x, day - y);
+    if (!vua()) { traKhung(o); return false; }
+    // thu chiều cao rồi chiều rộng về nhỏ nhất vẫn vừa
+    var lo = h, hi = day - y;
+    for (var k = 0; k < 7; k++) { var m = (lo + hi) / 2; dat(phai - x, m); if (vua()) hi = m; else lo = m; }
+    var Hm = Math.ceil(hi) + 1;
+    lo = w; hi = phai - x;
+    for (var k2 = 0; k2 < 7; k2++) { var m2 = (lo + hi) / 2; dat(m2, Hm); if (vua()) hi = m2; else lo = m2; }
+    dat(Math.ceil(hi) + 1, Hm);
+    if (!vua()) dat(phai - x, Hm);
+    if (!vua()) dat(phai - x, day - y);
+    d._hopNay = { x: x, y: y, w: parseFloat(d.style.width), h: parseFloat(d.style.height) };
+    return true;
   }
   // Danh sách chữ của mọi slide (để soạn bản dịch)
   function chuCacSlide() {
