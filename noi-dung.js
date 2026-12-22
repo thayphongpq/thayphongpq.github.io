@@ -550,6 +550,9 @@ const DE_THI = [
   { ten: "Thi thử TN THPT – Trường THPT Cái Nước - Cà Mau", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-cai-nuoc-camau.txt", thoiGian: 50, ngay: "2026-12-22" },
   { ten: "Thi thử TN THPT – Trường THPT Trần Hưng Đạo - Hải Phòng", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-tran-hung-dao-haiphong.txt", thoiGian: 50, ngay: "2026-12-22" },
   { ten: "Thi thử TN THPT – Trường THPT Tam Đảo II - Vĩnh Phúc", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-tam-dao-2-vinhphuc.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường THPT Chuyên KHTN - Hà Nội", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-chuyen-khtn-hanoi.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường THPT Yên Lạc 2 - Phú Thọ", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-yen-lac-2-phutho.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường THPT Trần Phú - Phú Thọ", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-tran-phu-phutho.txt", thoiGian: 50, ngay: "2026-12-22" },
   // ----- Tin học 10: đề luyện tập theo bài SGK -----
   { ten: "Bài 1 – Đề 1. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 1 – Đề 2. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de2.txt", thoiGian: 45, ngay: "2026-11-30" },

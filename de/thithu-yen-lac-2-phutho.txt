@@ -1,0 +1,261 @@
+Trường THPT Yên Lạc 2 - Phú Thọ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thả 2 kg nước đá ở −20°C vào 5 kg nước ở 20°C trong bình cách nhiệt có nhiệt dung không đáng kể. Biết nhiệt dung riêng của nước và nước đá lần lượt là 1 kcal/(kg·K) và 0,5 kcal/(kg·K), nhiệt nóng chảy riêng của nước đá là 80 kcal/kg. Cuối cùng, khối lượng nước đá có trong bình là
+A. 4 kg.
+B. 6 kg.
+C. 3 kg.
+*D. 1 kg.
+Lời giải: Nước hạ xuống 0°C tỏa nhiệt; nước đá tăng đến 0°C thu nhiệt:
+$$Q_{n} = 5 \cdot 1 \cdot 20 = 100kcal;Q_{đ} = 2 \cdot 0,5 \cdot 20 = 20kcal.$$
+Nhiệt còn lại làm tan một phần nước đá:
+$$m_{\tan} = \frac{Q_{n} - Q_{đ}}{\lambda} = \frac{100 - 20}{80} = 1kg.$$
+Khối lượng đá còn lại: 2 − 1 = 1 kg. Hệ cân bằng ở 0°C vì vẫn còn cả nước và đá.
+
+Câu 2. Một lượng chất lỏng có khối lượng m (kg) và nhiệt hoá hơi riêng L (J/kg). Nhiệt lượng cần cung cấp cho lượng chất lỏng trên hoá hơi hoàn toàn ở nhiệt độ không đổi là Q (J). Hệ thức nào sau đây đúng?
+*A. $Q = mL$.
+B. $Q = \frac{L}{m}$.
+C. $m = QL$.
+D. $m = \frac{L}{Q}$.
+Lời giải: Theo định nghĩa nhiệt hóa hơi riêng, nhiệt lượng để hóa hơi hoàn toàn khối lượng m chất lỏng ở nhiệt độ không đổi là Q = mL.
+
+Câu 3. Trong phòng thí nghiệm, người ta điều chế được 40 cm³ khí hiđro ở áp suất 750 mmHg và nhiệt độ 27°C. Thể tích của lượng khí trên ở điều kiện áp suất 760 mmHg và nhiệt độ 0°C bằng
+A. 27,3 cm³.
+B. 44,5 cm³.
+*C. 35,9 cm³.
+D. 43,4 cm³.
+Lời giải: Lượng khí không đổi, áp dụng phương trình trạng thái với nhiệt độ tuyệt đối: T₁ = 300 K, T₂ = 273 K.
+$$\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}} \Rightarrow V_{2} = \frac{p_{1}V_{1}T_{2}}{p_{2}T_{1}}.$$
+$$V_{2} = \frac{750 \cdot 40 \cdot 273}{760 \cdot 300} \approx 35,92{cm}^{3}.$$
+Làm tròn được 35,9 cm³, ứng với C.
+
+Câu 4. Khi đun nóng một khối khí chứa trong một bình kín có thể tích cố định, áp suất chất khí tăng lên. Câu nào sau đây giải thích đúng hiện tượng này?
+A. Các phân tử khí dãn nở và trở nên nặng hơn, vì thế chúng va chạm nhau mạnh hơn.
+B. Các phân tử khí có ít không gian chuyển động hơn, nên chúng va chạm nhau thường xuyên hơn.
+C. Các phân tử khí va chạm vào thành bình mạnh hơn nhưng ít thường xuyên hơn.
+*D. Các phân tử khí chuyển động nhanh hơn, vì thế chúng va chạm với thành bình thường xuyên hơn.
+Lời giải: Khi nhiệt độ tăng, các phân tử chuyển động nhanh hơn, va chạm với thành bình thường xuyên hơn và trao đổi động lượng mạnh hơn. Vì thể tích bình không đổi nên áp suất tăng.
+
+Câu 5. Hai vật A và B tiếp xúc nhưng không xảy ra hiện tượng truyền nhiệt thì
+A. nội năng của hai vật bằng nhau.
+B. cơ năng của hai vật bằng nhau.
+C. khối lượng của hai vật bằng nhau.
+*D. nhiệt độ của hai vật bằng nhau.
+Lời giải: Trong điều kiện tiếp xúc trao đổi nhiệt thông thường, không có truyền nhiệt ròng khi hai vật cân bằng nhiệt, tức nhiệt độ của chúng bằng nhau.
+
+Câu 6. Ở nhiệt độ T₁ và áp suất p₁, khối lượng riêng của một chất khí là ρ₁. Hỏi ở nhiệt độ T₂ và áp suất p₂ khối lượng riêng của chất khí trên là
+A. $\rho_{2} = \frac{p_{1}T_{1}\rho_{1}}{p_{2}T_{2}}$.
+B. $\rho_{2} = \frac{p_{1}T_{2}\rho_{1}}{p_{2}T_{1}}$.
+C. $\rho_{2} = \frac{p_{2}T_{2}\rho_{1}}{p_{1}T_{1}}$.
+*D. $\rho_{2} = \frac{p_{2}T_{1}\rho_{1}}{p_{1}T_{2}}$.
+Lời giải: Với khí lí tưởng có khối lượng mol μ, từ pV = (m/μ)RT và ρ = m/V suy ra:
+$$\rho = \frac{\mu p}{RT} \Rightarrow \frac{\rho_{2}}{\rho_{1}} = \frac{p_{2}T_{1}}{p_{1}T_{2}}.$$
+Do đó ρ₂ = ρ₁p₂T₁/(p₁T₂), với T₁, T₂ tính bằng kelvin.
+
+Câu 7. Đơn vị của nhiệt hóa hơi riêng là
+*A. J/kg.
+B. J·kg.
+C. kg/J.
+D. J.
+Lời giải: Từ L = Q/m, đơn vị của L là J/kg.
+
+Câu 8. Người ta nén một khối khí bằng công cơ học 28 J. Khối khí nóng lên và truyền nhiệt lượng 16 J ra môi trường xung quanh. Trong quá trình này nội năng khí
+*A. tăng lên một lượng 12 J.
+B. giảm đi một lượng 44 J.
+C. giảm đi một lượng 12 J.
+D. tăng lên một lượng 44 J.
+Lời giải: Dùng quy ước ΔU = A + Q: khí nhận công nên A = +28 J; khí tỏa nhiệt nên Q = −16 J.
+$$\Delta U = 28 - 16 = 12J > 0.$$
+Vậy nội năng khí tăng 12 J.
+
+Câu 9. Chuyển động nào sau đây không được coi là chuyển động Brown?
+A. Chuyển động của hạt phấn hoa trên mặt nước.
+B. Chuyển động của các hạt bụi lơ lửng trong không khí khi quan sát dưới ánh nắng mặt trời vào buổi sáng.
+C. Chuyển động của các hạt mực khi nhỏ các giọt mực vào nước.
+*D. Chuyển động của các hạt bụi nhỏ trong ống khói của nhà máy xi măng đang vận hành.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn của hạt nhỏ do các phân tử môi trường va chạm không cân bằng. Nếu D mô tả bụi bị cuốn đi theo dòng khí trong ống khói thì đó là chuyển động theo dòng, không phải bản thân chuyển động Brown.
+Tuy nhiên, hạt bụi/khói vẫn có thể đồng thời chuyển động Brown. Đề chưa nói rõ đang xét chuyển động theo dòng hay dao động ngẫu nhiên của hạt; tương tự, quan sát bụi bằng mắt ở B cũng có thể chịu tác động của dòng khí. Vì vậy D là đáp án dự kiến, chưa thể chốt vô điều kiện chỉ từ câu chữ.
+Tham khảo đối chiếu: Institute of Physics -- Brownian motion in a smoke cell
+
+Câu 10. Đường nào mô tả quá trình đẳng áp?
+A. Hình H₁.
+B. Hình H₂.
+C. Hình H₃.
+*D. Hình H₄.
+Lời giải: Đẳng áp là p không đổi. Trên đồ thị p--V, đường biểu diễn song song với trục V, đúng với hình H₄.
+
+Câu 11. Động năng trung bình của các phân tử của một vật phụ thuộc vào
+A. thể tích của vật.
+*B. nhiệt độ của vật.
+C. áp suất của vật.
+D. khối lượng của vật.
+Lời giải: Nhiệt độ đặc trưng cho mức độ chuyển động nhiệt: nhiệt độ càng cao thì động năng trung bình của các phân tử càng lớn.
+
+Câu 12. Trong quá trình chất khí nhận nhiệt và sinh công thì Q và A trong hệ thức $\Delta U = A + Q$ phải có giá trị nào sau đây?
+A. Q \< 0 và A > 0.
+B. Q > 0 và A > 0.
+*C. Q > 0 và A \< 0.
+D. Q \< 0 và A \< 0.
+Lời giải: Khí nhận nhiệt nên Q > 0. Trong hệ thức ΔU = A + Q, A là công ngoại lực thực hiện lên khí; khí sinh công ra ngoài nên A \< 0.
+
+Câu 13. Đối với một lượng khí lí tưởng xác định, khi nhiệt độ không đổi thì áp suất
+*A. tỉ lệ nghịch với thể tích.
+B. tỉ lệ thuận với bình phương thể tích.
+C. tỉ lệ thuận với thể tích.
+D. tỉ lệ nghịch với bình phương thể tích.
+Lời giải: Định luật Boyle: pV = hằng số khi lượng khí và nhiệt độ không đổi, nên p tỉ lệ nghịch với V.
+
+Câu 14. Phát biểu nào sau đây về sự bay hơi và sự sôi là sai?
+A. Sự bay hơi có thể xảy ra ở mọi nhiệt độ.
+B. Sự sôi xảy ra ở nhiệt độ sôi.
+*C. Sự bay hơi và sự sôi đều chỉ xảy ra ở mặt thoáng chất lỏng.
+D. Nhiệt độ sôi phụ thuộc vào áp suất khí trên mặt thoáng chất lỏng.
+Lời giải: Bay hơi diễn ra ở mặt thoáng; khi sôi, sự hóa hơi diễn ra cả trong lòng và trên mặt thoáng chất lỏng. Vì vậy phát biểu "đều chỉ xảy ra ở mặt thoáng" là sai.
+
+Câu 15. Nội năng của một vật bằng tổng
+A. động năng của các phân tử cấu tạo nên vật.
+B. thế năng của các phân tử cấu tạo nên vật.
+C. động năng và thế năng của vật.
+*D. động năng và thế năng của các phân tử cấu tạo nên vật.
+Lời giải: Nội năng gồm động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật; không phải cơ năng chuyển động của cả vật.
+
+Câu 16. Nhiệt lượng cần cung cấp cho một lượng chất lỏng hóa hơi ở nhiệt độ không đổi
+A. phụ thuộc vào khối lượng và thể tích của chất lỏng.
+B. chỉ phụ thuộc vào bản chất của chất lỏng.
+*C. phụ thuộc vào khối lượng và bản chất của chất lỏng.
+D. phụ thuộc vào thể tích và bản chất của chất lỏng.
+Lời giải: Theo Q = mL, nhiệt lượng phụ thuộc khối lượng m và nhiệt hóa hơi riêng L của chất lỏng tại nhiệt độ đang xét. L đặc trưng cho chất lỏng ở điều kiện hóa hơi đó.
+
+Câu 17. Một nhiệt kế có phạm vi đo từ 263 K đến 1273 K, dùng để đo nhiệt độ của các lò nung. Phạm vi đo của nhiệt kế này trong thang nhiệt độ Celsius là
+A. −12°C đến 1000°C.
+B. −20°C đến 1200°C.
+C. 0°C đến 273°C.
+*D. −10°C đến 1000°C.
+Lời giải: Đổi theo t (°C) = T (K) − 273:
+$$t_{\min} = 263 - 273 = - 10{^\circ}C;t_{\max} = 1273 - 273 = 1000{^\circ}C.$$
+Vậy phạm vi đo là −10°C đến 1000°C.
+
+Câu 18. Hiện tượng nào sau đây không phải sự nóng chảy?
+A. Miếng bơ thực vật tan khi đun nóng.
+B. Nước đá khi đưa ra khỏi tủ lạnh chuyển thành nước lỏng.
+C. Băng tuyết tan vào mùa hè.
+*D. Nước đóng băng vào mùa đông.
+Lời giải: Nóng chảy là chuyển từ thể rắn sang thể lỏng. Nước đóng băng là quá trình ngược lại: chuyển từ lỏng sang rắn, gọi là đông đặc.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một ống hình chữ U tiết diện đều được đặt thẳng đứng có chứa thủy ngân, nhánh bên trái để hở có một piston nhẹ bịt kín cột khí A. Ban đầu, chưa tác dụng lên piston, chiều dài cột thủy ngân và các cột khí được mô tả như hình vẽ bên. Sau đó, đẩy piston từ từ xuống cho tới khi chiều cao của cột thủy ngân ở hai bên bằng nhau. Biết áp suất khí quyển là 76 cmHg và nhiệt độ các cột khí không đổi.
+Hình: de/hinh/thithu-yen-lac-2-phutho-h1.png
+a) Piston đã dịch chuyển một đoạn là 7,5 cm. (S)
+b) Ban đầu, áp suất trong cột khí B là 91 cmHg. (Đ)
+c) Lúc sau, áp suất trong cột khí B là 144 cmHg. (S)
+d) Lúc sau, cột khí B có chiều dài là 12,5 cm. (Đ)
+Lời giải: Ban đầu pA₁ = 76 cmHg vì pít-tông nhẹ và chưa bị đẩy. Hai mặt thủy ngân cao 20 cm và 5 cm, chênh 15 cm:
+$$p_{B1} = p_{A1} + 15 = 91cmHg.$$
+Ống có tiết diện đều nên khi hai mặt thủy ngân ngang nhau, bên trái hạ 7,5 cm, bên phải dâng 7,5 cm. Cột khí B bị nén từ 20 cm xuống:
+$$l_{B2} = 20 - 7,5 = 12,5cm.$$
+Áp dụng định luật Boyle cho khí B:
+$$p_{B2} = \frac{p_{B1}l_{B1}}{l_{B2}} = \frac{91 \cdot 20}{12,5} = 145,6cmHg.$$
+Lúc sau hai mặt thủy ngân ngang nhau nên pA₂ = pB₂. Với khí A, ban đầu dài 4 cm:
+$$l_{A2} = \frac{p_{A1}l_{A1}}{p_{A2}} = \frac{76 \cdot 4}{145,6} \approx 2,088cm.$$
+Pít-tông hạ cùng mặt thủy ngân trái, đồng thời làm cột khí A ngắn đi:
+$$s = 7,5 + (4 - 2,088) \approx 9,412cm.$$
+a) Sai: Pít-tông dịch chuyển khoảng 9,41 cm; 7,5 cm chỉ là độ hạ của mặt thủy ngân trái.
+b) Đúng: Áp suất ban đầu của khí B là 91 cmHg.
+c) Sai: Áp suất cuối của khí B là 145,6 cmHg, không phải 144 cmHg.
+d) Đúng: Chiều dài cuối của khí B là 12,5 cm.
+
+Câu 2. Hình vẽ bên cho thấy đồ thị biểu diễn sự biến thiên của nhiệt độ t theo thời gian τ trong quá trình nung nóng một thỏi chì có khối lượng 1 kg. Biết nhiệt dung riêng của chì là 130 J/(kg·K).
+Hình: de/hinh/thithu-yen-lac-2-phutho-h2.png
+a) Nội năng của chì tăng 20800 J trong 8 phút đầu nung nóng. (Đ)
+b) Tại điểm B trên đồ thị chì ở trạng thái lỏng. (S)
+c) Nhiệt độ nóng chảy của chì là 27°C. (S)
+d) Khi chì chuyển từ trạng thái B sang trạng thái C, nội năng của chì không thay đổi. (S)
+Lời giải: a) Đúng: Đoạn đầu là đường thẳng: trong 5 phút nhiệt độ tăng từ 27°C lên 127°C, tức tăng 20°C mỗi phút. Trong 8 phút, độ tăng nhiệt độ là 160°C. Bỏ qua công do thỏi chì nở:
+$$\Delta U \approx Q = mc\Delta t = 1 \cdot 130 \cdot 160 = 20800J.$$
+b) Sai: B là đầu đoạn nằm ngang BC: chì vừa đạt nhiệt độ nóng chảy và bắt đầu nóng chảy, chưa chuyển hoàn toàn thành chất lỏng.
+c) Sai: Đoạn BC ứng với quá trình nóng chảy ở nhiệt độ không đổi 327°C; 27°C là nhiệt độ ban đầu.
+d) Sai: Trong đoạn BC, chì vẫn nhận nhiệt để nóng chảy nên nội năng tăng dù nhiệt độ không đổi. Nhiệt nhận vào làm tăng thế năng tương tác của các hạt.
+
+Câu 3. Để xác định nhiệt nóng chảy riêng của nước đá, có thể tiến hành thí nghiệm theo sơ đồ nguyên lí hình bên. Lắp các dụng cụ theo sơ đồ, oát kế được nối với biến áp nguồn và với nhiệt lượng kế.
+Bước 1:
++ Cho nước đá vào nhiệt lượng kế và hứng nước chảy ra bằng một chiếc cốc.
++ Sau khi nước chảy vào cốc khoảng một phút thì bỏ chiếc cốc này và cho nước chảy vào cốc ở trên cân trong thời gian t, xác định khối lượng m của nước trong cốc này.
+Bước 2:
++ Bật biến áp nguồn.
++ Đọc số chỉ P của oát kế.
++ Cho nước chảy thêm vào cốc trong thời gian t. Xác định khối lượng M của nước trong cốc lúc này.
++ Ghi các số liệu theo Bảng Kết quả thí nghiệm xác định nhiệt nóng chảy riêng:
+Hình: de/hinh/thithu-yen-lac-2-phutho-h3.png
+a) Nhiệt nóng chảy riêng của nước đá xác định được là 3,2·10⁵ J/kg. (Đ)
+b) Khối lượng nước đá nóng chảy do nhận nhiệt từ dây nung điện trở của nhiệt lượng kế được xác định là M − m. (S)
+c) Khối lượng nước đá tan chảy m sau thời gian t ở bước 1 được xác định bằng hiệu khối lượng cốc chứa nước và khối lượng cốc rỗng. (Đ)
+d) Công suất điện tiêu thụ được xác định bằng nhiệt kế. (S)
+Lời giải: Trong bước 1, khối lượng m tan do nhiệt từ môi trường. Ở bước 2, nước vẫn chảy vào chính cốc đó nên lượng nước tăng thêm là M − m. Nếu nhiệt môi trường truyền vào như nhau trong hai khoảng thời gian t, phần tan do dây nung là:
+$$m_{đ} = M - 2m = (17,5 - 2 \cdot 2,0) \cdot 10^{- 3} = 13,5 \cdot 10^{- 3}kg.$$
+a) Đúng: Lấy năng lượng điện Pt dùng để làm tan phần đá trên:
+$$\lambda = \frac{Pt}{M - 2m} = \frac{24 \cdot 180}{13,5 \cdot 10^{- 3}} = 3,2 \cdot 10^{5}J/kg.$$
+b) Sai: M − m gồm phần tan do cả dây nung và môi trường trong bước 2. Khối lượng tan do dây nung là M − 2m.
+c) Đúng: Khối lượng nước bằng khối lượng cốc chứa nước trừ khối lượng cốc rỗng.
+d) Sai: Công suất điện P đo bằng oát kế; nhiệt kế dùng đo nhiệt độ.
+
+Câu 4. Bảng bên cho biết nhiệt dung riêng của một số chất ở điều kiện bình thường.
+a) Nước có nhiệt dung riêng lớn nhất nên tốc độ truyền nhiệt nhanh nhất. (S)
+b) Xét các chất có cùng khối lượng và nhiệt độ ban đầu, nếu cung cấp một năng lượng nhiệt giống nhau cho chúng thì nước có nhiệt độ cao hơn. (S)
+c) Để tăng nhiệt độ cho 500 g một chất từ 25°C lên 50°C thì cần cung cấp năng lượng nhiệt là 52375 J. Chất dùng trong thí nghiệm là nước. (Đ)
+d) Thả một quả cầu bằng đồng có khối lượng 300 g ở 80°C vào một ca nhôm có khối lượng 500 g đang chứa m (g) nước ở 25°C, nhiệt độ sau khi cân bằng là 28°C. Xem quá trình trao đổi nhiệt với môi trường không đáng kể. Giá trị của m xấp xỉ là 367 g. (Đ)
+Lời giải: a) Sai: Nhiệt dung riêng đặc trưng cho nhiệt lượng cần làm tăng nhiệt độ, không quyết định riêng tốc độ truyền nhiệt; tốc độ còn phụ thuộc độ dẫn nhiệt và điều kiện trao đổi nhiệt.
+b) Sai: Với cùng Q và khối lượng, Δt = Q/(mc). Nước có c lớn nhất nên tăng nhiệt độ ít nhất, vì vậy nhiệt độ cuối thấp nhất.
+c) Đúng: Đổi 500 g = 0,5 kg; suy ra:
+$$c = \frac{Q}{m\Delta t} = \frac{52375}{0,5 \cdot (50 - 25)} = 4190J/(kg \cdot \ K).$$
+Giá trị này bằng 4,19 kJ/(kg·°C), đúng với nước trong bảng.
+d) Đúng: Đổi cđồng = 380, cnhôm = 880 và cnước = 4190 J/(kg·K). Gọi mₙ là khối lượng nước tính bằng kg. Bảo toàn năng lượng:
+$$m_{Cu}c_{Cu}(80 - 28) = m_{Al}c_{Al}(28 - 25) + m_{n}c_{n}(28 - 25).$$
+$$0,3 \cdot 380 \cdot 52 = 0,5 \cdot 880 \cdot 3 + m_{n} \cdot 4190 \cdot 3.$$
+$$m_{n} = \frac{5928 - 1320}{12570} \approx 0,36659kg \approx 367g.$$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Cho nhiệt dung riêng của nước là 4180 J/(kg·K); nhiệt hoá hơi riêng của nước ở 100°C là 2,26·10⁶ J/kg. Nhiệt lượng cần thiết để làm cho 10 kg nước ở 25°C tăng đến 100°C rồi chuyển hoàn toàn thành hơi ở 100°C là bao nhiêu MJ? (Kết quả làm tròn đến hàng phần mười)
+Đáp án: 25,7
+Lời giải: Quá trình gồm hai giai đoạn: đun nước đến 100°C rồi hóa hơi hoàn toàn ở nhiệt độ đó.
+$$Q_{1} = mc(100 - 25) = 10 \cdot 4180 \cdot 75 = 3135000J.$$
+$$Q_{2} = mL = 10 \cdot 2,26 \cdot 10^{6} = 22600000J.$$
+$$Q = Q_{1} + Q_{2} = 25735000J = 25,735MJ.$$
+Đáp số: 25,7 MJ.
+
+Câu 2. Biết nhiệt nóng chảy riêng của nước đá ở 0°C là 3,3·10⁵ J/kg. Nhiệt lượng cần cung cấp để 30 g nước đá tan chảy hoàn toàn ở 0°C bằng bao nhiêu kJ?
+Đáp án: 9,9
+Lời giải: Nước đá đã ở nhiệt độ nóng chảy nên chỉ cần nhiệt chuyển thể. Đổi m = 30 g = 0,030 kg.
+$$Q = m\lambda = 0,030 \cdot 3,3 \cdot 10^{5} = 9900J = 9,9kJ.$$
+Đáp số: 9,9 kJ.
+
+Câu 3. Người ta thả miếng đồng có khối lượng 2 kg được nung nóng đến 80°C vào 2 lít nước. Nhiệt độ của hệ khi có sự cân bằng nhiệt là 30°C. Biết nhiệt dung riêng của đồng là 380 J/(kg·K), của nước là 4200 J/(kg·K), khối lượng riêng của nước là 1 kg/lít. Tính nhiệt độ ban đầu của nước theo đơn vị °C (Kết quả làm tròn đến chữ số hàng phần mười).
+Đáp án: 25,5
+Lời giải: Khối lượng nước: mₙ = ρV = 1·2 = 2 kg. Trong mô hình cân bằng nhiệt giữa đồng và nước, bỏ qua nhiệt thu của bình và nhiệt trao đổi với ngoài:
+$$m_{Cu}c_{Cu}(80 - 30) = m_{n}c_{n}(30 - t_{0}).$$
+$$2 \cdot 380 \cdot 50 = 2 \cdot 4200 \cdot (30 - t_{0}).$$
+$$t_{0} = 30 - \frac{38000}{8400} \approx 25,476{^\circ}C.$$
+Đáp số: 25,5°C.
+
+Câu 4. **Dùng các thông tin sau cho Câu 4 và Câu 5:**
+Nhiệt độ của hỗn hợp khí ở cuối kỳ nén là bao nhiêu °C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 175
+Lời giải: Coi lượng khí trong xilanh không đổi và áp dụng phương trình khí lí tưởng. Nhiệt độ ban đầu T₁ = 47 + 273 = 320 K.
+$$\frac{T_{2}}{T_{1}} = \frac{p_{2}V_{2}}{p_{1}V_{1}} = 14 \cdot \frac{0,24}{2,4} = 1,4.$$
+$$T_{2} = 1,4 \cdot 320 = 448K;t_{2} = 448 - 273 = 175{^\circ}C.$$
+Đáp số: 175°C.
+
+Câu 5. **Dùng các thông tin sau cho Câu 4 và Câu 5:**
+Lượng khí trong xilanh trong mỗi lần nạp là bao nhiêu mol (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,14
+Lời giải: Dùng trạng thái ở kỳ nạp: p₁ = 1,5·10⁵ Pa; V₁ = 2,4 dm³ = 2,4·10⁻³ m³; T₁ = 320 K. Lấy R = 8,31 J/(mol·K).
+$$p_{1}V_{1} = nRT_{1} \Rightarrow n = \frac{p_{1}V_{1}}{RT_{1}}.$$
+$$n = \frac{1,5 \cdot 10^{5} \cdot 2,4 \cdot 10^{- 3}}{8,31 \cdot 320} \approx 0,13538mol.$$
+Đáp số: 0,14 mol.
+
+Câu 6. Thể tích của một lượng khí xác định tăng thêm 10% khi nhiệt độ của khí được tăng tới 47°C. Xác định nhiệt độ ban đầu của lượng khí theo độ C, biết quá trình trên là đẳng áp. (Kết quả được làm tròn đến phần nguyên)
+Đáp án: 18
+Lời giải: Đẳng áp nên V/T không đổi, trong đó T tính bằng kelvin. Thể tích sau V₂ = 1,10V₁ và nhiệt độ sau T₂ = 47 + 273 = 320 K.
+$$\frac{T_{2}}{T_{1}} = \frac{V_{2}}{V_{1}} = 1,10 \Rightarrow T_{1} = \frac{320}{1,10} \approx 290,909K.$$
+$$t_{1} = T_{1} - 273 \approx 17,909{^\circ}C.$$
+Đáp số: 18°C.

@@ -1,0 +1,221 @@
+Trường THPT Trần Phú - Phú Thọ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bản tin dự báo thời tiết cho biết nhiệt độ thấp nhất ở Vĩnh Phúc trong ngày mai là $17$°C. Lấy $\mathit{T(}$K$\mathit{)\  = \ t(}$°C$\mathit{)\  + \ }273$. Theo thang nhiệt độ Kelvin, nhiệt độ này là
+A. $\mathit{-}256$ K.
+B. $256$ K.
+C. $300$ K.
+*D. $290$ K.
+Lời giải: Theo quy ước đề cho, $T = 17 + 273 = 290\ \text{ }K.$
+
+Câu 2. Một khối khí được nhốt trong một xi lanh hình trụ đặt thẳng đứng nhờ một pit-tông. Truyền cho khối khí nhiệt lượng $50$ J thì khí nở ra, đẩy pit-tông lên làm thể tích khí tăng thêm 0,20 lít. Coi áp suất của khí không đổi và bằng 1,1. $10^{5}$ Pa trong quá trình khí thực hiện công. Độ biến thiên nội năng của khối khí là
+A. $72$ J.
+*B. $28$ J.
+C. $\mathit{-}28$ J.
+D. $22$ J.
+Lời giải: Đổi $0,20$ lít thành $2,0 \cdot 10^{- 4}\ \text{m}^{3}.$ Khí dãn đẳng áp nên sinh công $p\Delta V = 1,1 \cdot 10^{5} \cdot 2,0 \cdot 10^{- 4} = 22\ \text{ }J.$ Vì vậy $\Delta U = 50 - 22 = 28\ \text{ }J.$
+
+Câu 3. Một ống thuỷ tinh tiết diện nhỏ và đều, dài $80$ cm, một đầu kín, một đầu hở. Khi ống đặt thẳng đứng, miệng ống ở trên, trong ống có cột thuỷ ngân dài $20$ cm ngăn cách cột khí dài $40$ cm ở phía đáy ống với không khí bên ngoài. Lật ngược ống thật chậm để miệng ống ở dưới; trong quá trình lật, không khí bên ngoài không lọt vào trong ống. Biết áp suất khí quyển là $75$ cmHg, nhiệt độ không đổi. Khi ổn định, chiều dài cột thuỷ ngân còn lại trong ống xấp xỉ bằng
+A. 10,9 cm.
+B. 4,2 cm.
+*C. 15,8 cm.
+D. 20,0 cm.
+Lời giải: Miệng ống ở trên thì áp suất khí là $75 + 20 = 95\ \text{cmHg}.$ Nếu lật ngược và còn đủ 20 cm thủy ngân, áp suất khí là 55 cmHg. Định luật Boyle cho cột khí dài $95 \cdot 40/55 \approx 69,1$ cm, nên cả hai cột sẽ dài hơn 80 cm và thủy ngân phải chảy bớt.
+Gọi $x$ là chiều dài thủy ngân còn lại. Thủy ngân chạm miệng ống và cột khí dài $80 - x$ cm. Suy ra $(75 - x)(80 - x) = 95 \cdot 40.$ Nghiệm thỏa mãn $0 < x < 20$ là $x \approx 15,8\ \text{cm}.$
+
+Câu 4. Khi nhiệt độ của một vật tăng thêm $1$°C trong thang nhiệt độ Celsius thì nhiệt độ của vật
+A. tăng thêm $273$ K trong thang nhiệt độ Kelvin.
+*B. tăng thêm $1$ K trong thang nhiệt độ Kelvin.
+C. giảm $1$ K trong thang nhiệt độ Kelvin.
+D. tăng thêm $274$ K trong thang nhiệt độ Kelvin.
+Lời giải: Độ tăng 1 °C bằng độ tăng 1 K vì hai thang có độ lớn mỗi độ chia như nhau.
+
+Câu 5. Người thợ rèn đặt miếng sắt nguội trên đe rồi dùng búa đập nhiều lần liên tiếp vào miếng sắt, thấy miếng sắt nóng lên. Bỏ qua sự truyền nhiệt giữa miếng sắt với búa, đe và môi trường. Theo định luật I của nhiệt động lực học, phát biểu nào sau đây đúng với quá trình trên?
+*A. Miếng sắt nhận công và nội năng của miếng sắt tăng.
+B. Miếng sắt nhận công và nội năng của miếng sắt không đổi.
+C. Miếng sắt nhận công và nội năng của miếng sắt giảm.
+D. Miếng sắt thực hiện công và nội năng của miếng sắt tăng.
+Lời giải: Miếng sắt nhận công dương từ búa. Bỏ qua truyền nhiệt nên $\Delta U = A > 0$ và miếng sắt nóng lên.
+
+Câu 6. Cung cấp nhiệt lượng một cách đều đặn cho 0,2 kg một chất rắn kết tinh ở $20$°C. Đồ thị biểu diễn sự phụ thuộc của nhiệt độ $\mathit{t}$ của khối chất theo nhiệt lượng $\mathit{Q}$ mà nó nhận được như hình bên. Bỏ qua mọi hao phí nhiệt. Nhiệt nóng chảy riêng của chất này là
+Hình: de/hinh/thithu-tran-phu-phutho-h1.png
+A. 1,8. $10^{5}$ J/kg.
+*B. 1,5. $10^{5}$ J/kg.
+C. 3,6. $10^{4}$ J/kg.
+D. 3,0. $10^{4}$ J/kg.
+Lời giải: Đoạn nằm ngang từ 6 kJ đến 36 kJ ứng với quá trình nóng chảy. Vậy
+$\lambda = \frac{\Delta Q}{m} = \frac{(36 - 6) \cdot 10^{3}}{0,2} = 1,5 \cdot 10^{5}\ \text{J}\text{/}\text{kg}$
+
+Câu 7. Thả một cục nước đá có khối lượng $30$ g ở $0$°C vào một cốc chứa $200$ g nước ở $20$°C. Bỏ qua nhiệt dung của cốc và sự trao đổi nhiệt với môi trường. Biết nhiệt dung riêng của nước là $4200$ J$\mathit{/(}$kg.K$\mathit{)}$, nhiệt nóng chảy riêng của nước đá là 3,34. $10^{5}$ J/kg. Nhiệt độ cuối cùng của nước trong cốc gần nhất với giá trị nào sau đây?
+A. $5$°C.
+*B. $7$°C.
+C. $0$°C.
+D. $10$°C.
+Lời giải: Nước nguội đến 0 °C có thể tỏa $0,200 \cdot 4200 \cdot 20 = 16800\ \text{ }J,$ lớn hơn $0,030 \cdot 3,34 \cdot 10^{5} = 10020\ \text{ }J$ cần để làm tan đá. Vì vậy đá tan hết và cân bằng ở $t > 0.$
+$t = \frac{16800 - 10020}{(0,200 + 0,030) \cdot 4200} \approx 7,02\ \text{°}\text{C}$
+
+Câu 8. Khi đun nóng một vật (vật không chuyển thể), nhiệt lượng cần truyền cho vật để làm vật nóng lên không phụ thuộc vào yếu tố nào sau đây?
+A. Độ tăng nhiệt độ của vật.
+B. Khối lượng của vật.
+C. Chất cấu tạo nên vật.
+*D. Hình dạng của vật.
+Lời giải: Khi vật chỉ tăng nhiệt độ, $Q = mc\Delta t.$ Hình dạng của vật không xuất hiện trong công thức.
+
+Câu 9. Cho vài viên nước đá vào một cốc thuỷ tinh khô. Một lát sau, thấy mặt ngoài thành cốc xuất hiện nhiều giọt nước nhỏ. Các giọt nước này được tạo thành do
+A. hơi nước trong không khí ngưng kết trên thành cốc.
+*B. hơi nước trong không khí gặp thành cốc lạnh bị ngưng tụ.
+C. nước trong cốc thấm qua thành cốc ra ngoài.
+D. nước đá trong cốc thăng hoa rồi đọng lại ở mặt ngoài cốc.
+Lời giải: Hơi nước trong không khí gặp mặt ngoài cốc lạnh, nguội đi và ngưng tụ thành giọt lỏng.
+
+Câu 10. Hình bên mô tả quỹ đạo chuyển động hỗn loạn của một hạt nhỏ lơ lửng (chuyển động Brown). Chuyển động Brown có thể quan sát được trong môi trường nào sau đây?
+Hình: de/hinh/thithu-tran-phu-phutho-h2.png
+A. Chỉ trong chất lỏng.
+*B. Trong chất lỏng và chất khí.
+C. Chỉ trong chất khí.
+D. Chỉ trong chất rắn.
+Lời giải: Hạt lơ lửng bị các phân tử môi trường va chạm không đều từ nhiều phía. Chuyển động Brown quan sát được trong cả chất lỏng và chất khí.
+
+Câu 11. Trong một bình giữ nhiệt có $800$ ml nước nóng ở $80$°C. Người ta rót một phần nước nóng trong bình ra cốc rồi pha với nước lạnh ở $20$°C để được $240$ ml nước ở $35$°C. Bỏ qua sự trao đổi nhiệt với cốc và môi trường; coi khối lượng riêng của nước không đổi. Thể tích nước nóng còn lại trong bình giữ nhiệt là
+A. $620$ ml.
+*B. $740$ ml.
+C. $60$ ml.
+D. $180$ ml.
+Lời giải: Gọi $x$ là thể tích nước nóng đem pha tính bằng ml. Khối lượng tỉ lệ với thể tích, nên cân bằng nhiệt cho $x(80 - 35) = (240 - x)(35 - 20).$ Suy ra $x = 60\ \text{ml}$ và nước nóng còn $800 - 60 = 740\ \text{ml}.$
+
+Câu 12. Đơn vị của nhiệt hoá hơi riêng trong hệ SI là
+*A. J/kg.
+B. J.
+C. J/K.
+D. J$\mathit{/(}$kg.K$\mathit{)}$.
+Lời giải: Từ $L = Q/m,$ nhiệt hóa hơi riêng có đơn vị SI là J/kg.
+
+Câu 13. Một khối khí nhận nhiệt lượng từ bên ngoài và đồng thời dãn nở, thực hiện công. Trong hệ thức $\mathit{\Delta U\  = \ A\  + \ Q}$ (định luật I của nhiệt động lực học), dấu của $\mathit{A}$ và $\mathit{Q}$ là
+A. $\mathit{Q\  < \ }0$; $\mathit{A\  < \ }0$.
+*B. $\mathit{Q\  > \ }0$; $\mathit{A\  < \ }0$.
+C. $\mathit{Q\  > \ }0$; $\mathit{A\  > \ }0$.
+D. $\mathit{Q\  < \ }0$; $\mathit{A\  > \ }0$.
+Lời giải: Khí nhận nhiệt nên $Q > 0.$ Khi dãn nở, khí sinh công ra ngoài nên công mà khí nhận trong phương trình có dấu $A < 0.$
+
+Câu 14. Trong thí nghiệm đo nhiệt hoá hơi riêng của nước, nước trong nhiệt lượng kế đã sôi ổn định ở áp suất không đổi và được tiếp tục đun bằng một dây điện trở có công suất không đổi; nhiệt lượng kế toả nhiệt ra môi trường với công suất không đổi và nhỏ hơn công suất của dây điện trở; hơi nước tạo thành thoát hết ra ngoài. Đồ thị nào dưới đây biểu diễn đúng sự phụ thuộc của khối lượng nước $\mathit{m}$ còn lại trong nhiệt lượng kế theo thời gian $\mathit{\tau}$?
+Hình: de/hinh/thithu-tran-phu-phutho-h3.png
+A. Đồ thị 1.
+*B. Đồ thị 3.
+C. Đồ thị 4.
+D. Đồ thị 2.
+Lời giải: Công suất có ích hóa hơi là hiệu giữa hai công suất không đổi. Vì $L$ không đổi, mỗi giây có cùng khối lượng nước bay hơi. Khối lượng còn lại giảm tuyến tính như đồ thị 3.
+
+Câu 15. Vào mùa đông ở các nước vùng băng tuyết, đường ống dẫn nước đặt ngoài trời thường bị nứt vỡ. Nguyên nhân chủ yếu là do
+A. nước trong ống đông đặc thì co lại, kéo thành ống làm ống bị nứt.
+*B. nước trong ống đông đặc thì nở ra, gây áp lực lớn lên thành ống.
+C. vật liệu làm ống nở ra khi nhiệt độ giảm mạnh nên bị nứt vỡ.
+D. nước trong ống bay hơi mạnh làm áp suất hơi tăng, gây nứt vỡ ống.
+Lời giải: Khi đông đặc, nước tăng thể tích. Sự giãn nở trong ống gây áp lực lớn lên thành ống.
+
+Câu 16. Ở các đồng muối ven biển, diêm dân dẫn nước biển vào ruộng muối đã được nện chặt. Sau một ngày nắng gió, nước cạn dần và những hạt muối trắng kết tinh trên mặt ruộng. Nước trong ruộng muối cạn dần chủ yếu là do hiện tượng
+A. ngưng tụ.
+B. đông đặc.
+*C. bay hơi.
+D. ngưng kết.
+Lời giải: Nhờ nắng và gió, nước ở mặt ruộng chuyển từ thể lỏng sang hơi và thoát vào không khí. Muối còn lại kết tinh.
+
+Câu 17. Một nhóm học sinh đun nóng ống nghiệm chứa $10$ g paradichlorobenzene trong chậu nước nóng cho đến khi chất này hoá lỏng hoàn toàn. Sau đó lấy ống nghiệm ra khỏi chậu và ghi lại nhiệt độ của chất trong quá trình nó nguội đi như bảng dưới đây. Lấy $\mathit{T(}$K$\mathit{)\  = \ t(}$°C$\mathit{)\  + \ }273$. Nhiệt độ đông đặc của paradichlorobenzene là
+| **Thời gian (phút)** | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  |
+| **Nhiệt độ (°C)**    | 70  | 61  | 55  | 52  | 54  | 54  | 54  | 54  | 54  | 49  | 44  |
+A. $343$ K.
+*B. $327$ K.
+C. $317$ K.
+D. $325$ K.
+Lời giải: Nhiệt độ đông đặc là giá trị giữ ổn định trong lúc chuyển thể, 54 °C từ phút thứ 4 đến phút thứ 8. Theo quy ước đề cho, $T = 54 + 273 = 327\ \text{ }K.$
+
+Câu 18. Hình bên là sơ đồ nguyên lí làm mát bằng dầu của một máy biến áp. Lõi thép và các cuộn dây của máy biến áp được ngâm trong bể dầu. Khi máy hoạt động, dầu nóng lên và được cho lưu thông qua bộ trao đổi nhiệt để làm mát. Dầu đi vào bộ trao đổi nhiệt ở $85$°C và đi ra ở $45$°C. Dầu có nhiệt dung riêng $2000$ J$\mathit{/(}$kg.K$\mathit{)}$ và khối lượng riêng $850$ kg/$\mathit{m}^{3}$. Nhiệt lượng mà $3$ lít dầu toả ra khi đi qua bộ trao đổi nhiệt là
+Hình: de/hinh/thithu-tran-phu-phutho-h4.png
+A. $240$ kJ.
+*B. $204$ kJ.
+C. $204$ MJ.
+D. $240$ MJ.
+Lời giải: Đổi 3 lít thành $0,003\ \text{m}^{3},$ suy ra $m = \rho V = 850 \cdot 0,003 = 2,55\ \text{kg}.$ Khi qua bộ trao đổi nhiệt, dầu tỏa $Q = mc(85 - 45) = 2,55 \cdot 2000 \cdot 40 = 204000\ \text{ }J = 204\ \text{kJ}.$
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một lượng khí lí tưởng được giữ trong một xi lanh đặt thẳng đứng bởi một pit-tông có khối lượng $2$ kg, diện tích $10$ c$\mathit{m}^{2}$, có thể trượt không ma sát. Áp suất khí quyển là 1,0. $10^{5}$ Pa; lấy $\mathit{g\  =}$ $10$ m/$\mathit{s}^{2}$. Đun nóng chậm khối khí, khí nhận nhiệt lượng $60$ J và đẩy pit-tông đi lên thêm $10$ cm.
+a) Trong quá trình trên, khí nhận nhiệt lượng và thực hiện công nên $\mathit{Q\  > \ }0$ và $\mathit{A\  < \ }0$ (theo quy ước dấu trong hệ thức $\mathit{\Delta U\  = \ A\  + \ Q}$). (Đ)
+b) Áp suất của khí trong xi lanh khi pit-tông đi lên là 1,0. $10^{5}$ Pa. (S)
+c) Độ lớn công mà khí thực hiện là $10$ J. (S)
+d) Nếu từ cùng trạng thái ban đầu, giữ chặt pit-tông rồi cung cấp cho khí nhiệt lượng $60$ J thì nội năng của khí tăng nhiều hơn so với quá trình trên là $12$ J. (Đ)
+Lời giải: a) Đúng: Khí nhận nhiệt nên $Q > 0.$ Khí đẩy pittông đi lên và thực hiện công nên $A < 0.$
+b) Sai: Đun chậm nên áp lực khí cân bằng áp suất khí quyển và trọng lượng pittông. Với $S = 10^{- 3}\ \text{m}^{2},$ $p = p_{0} + mg/S = 10^{5} + 2 \cdot 10/10^{- 3} = 1,2 \cdot 10^{5}\ \text{Pa}.$
+c) Sai: Thể tích tăng $Sh = 10^{- 3} \cdot 0,10 = 10^{- 4}\ \text{m}^{3}.$ Công khí sinh ra là $p\Delta V = 12\ \text{ }J,$ gồm công chống áp suất khí quyển và nâng pittông.
+d) Đúng: Nếu pittông bị giữ, khí không thực hiện công nên $\Delta U = 60\ \text{ }J.$ Khi pittông di chuyển, $\Delta U = 60 - 12 = 48\ \text{ }J,$ chênh 12 J.
+
+Câu 2. Một ấm điện có công suất $2000$ W, hiệu suất $84\mathit{\%}$ (coi như không đổi trong suốt quá trình đun), chứa 1,5 kg nước ở $20$°C. Do rơ-le tự ngắt bị hỏng nên sau khi nước sôi, ấm vẫn tiếp tục đun. Biết nhiệt dung riêng của nước là $4200$ J$\mathit{/(}$kg.K$\mathit{)}$, nhiệt hoá hơi riêng của nước ở $100$°C là 2,26. $10^{6}$ J/kg; áp suất khí quyển bằng áp suất tiêu chuẩn, bỏ qua sự bay hơi của nước trước khi sôi; hơi nước tạo thành thoát hết ra ngoài ấm.
+a) Nhiệt lượng nước thu vào để nóng lên từ $20$°C đến $100$°C là $504$ kJ. (Đ)
+b) Nhiệt lượng cần cung cấp để 1,5 kg nước ở $100$°C hoá hơi hoàn toàn được tính bằng $\mathit{Q\  = \ }\frac{\mathit{L}}{\mathit{m}}$. (S)
+c) Khi nước trong ấm đang sôi, nhiệt độ của nước không đổi dù ấm vẫn tiếp tục cung cấp nhiệt lượng. (Đ)
+d) Kể từ lúc bật ấm, sau khoảng 16,2 phút thì khối lượng nước còn lại trong ấm là 1,0 kg. (Đ)
+Lời giải: a) Đúng: Nhiệt lượng nước thu trước khi sôi là $Q_{1} = mc\Delta T = 1,5 \cdot 4200(100 - 20) = 504000\ \text{ }J = 504\ \text{kJ}.$
+b) Sai: Nhiệt hóa hơi hoàn toàn là $Q_{2} = mL = 1,5 \cdot 2,26 \cdot 10^{6} = 3,39 \cdot 10^{6}\ \text{ }J.$
+c) Đúng: Ở áp suất xác định, nhiệt cấp trong khi sôi dùng để hóa hơi. Nước còn lại giữ ở nhiệt độ sôi.
+d) Đúng: Để còn 1,0 kg, ấm phải hóa hơi $1,5 - 1,0 = 0,5\ \text{kg}.$ Thời gian gồm đun nóng và hóa hơi, $t = \frac{504000 + 0,5 \cdot 2,26 \cdot 10^{6}}{0,84 \cdot 2000} \approx 972,6\ \text{ }s \approx 16,2$ phút.
+
+Câu 3. Một số loại tàu ngầm có khoang ngoài (khoang dằn). Khi cần lặn xuống, người ta cho nước biển vào khoang ngoài; khi cần nổi lên, người ta xả khí nén vào khoang để đẩy nước ra ngoài (hình bên). Áp suất khí quyển trên mặt biển là $1$ atm; cứ xuống sâu $10$ m nước biển thì áp suất tăng thêm khoảng $1$ atm. Khi các van xả nước của khoang ngoài mở, áp suất khí trong khoang bằng áp suất nước biển tại vị trí của tàu. Coi nhiệt độ của khí không đổi trong mọi quá trình.
+Hình: de/hinh/thithu-tran-phu-phutho-h5.png
+a) Trong quá trình xả khí nén từ một bình chứa khí vào khoang ngoài, áp suất khí trong bình giảm dần. (Đ)
+b) Ở độ sâu $\mathit{h}$, khoang ngoài đang chứa nước và $1260$ lít khí ở áp suất $11$ atm, các van xả nước đang mở và tàu nổi lên. Khi tàu lên tới độ sâu 0,5$\mathit{h}$ (khoang vẫn còn nước), thể tích nước được đẩy ra thêm là $1050$ lít. (Đ)
+c) Tàu đang ở nơi có áp suất $12$ atm, thuỷ thủ mở van xả một bình khí nén dung tích $60$ lít có áp suất $120$ atm vào khoang ngoài (các van xả nước đang mở) cho đến khi áp suất trong bình còn $110$ atm. Độ sâu của tàu không đổi. Thể tích nước đã được đẩy ra khỏi khoang là $60$ lít. (S)
+d) Khi tàu ở vị trí có áp suất (kể cả áp suất khí quyển) là $12$ atm thì tàu ở độ sâu khoảng $110$ m. (Đ)
+Lời giải: a) Đúng: Trong bình cứng ở nhiệt độ không đổi, khí thoát ra làm số mol giảm. Theo $p = nRT/V,$ áp suất bình giảm.
+b) Đúng: Độ sâu giảm một nửa nên phần áp suất do nước giảm từ 10 atm xuống 5 atm. Áp suất tuyệt đối mới là 6 atm. Khí dãn đẳng nhiệt, $V_{2} = 11 \cdot 1260/6 = 2310$ lít, nên đẩy thêm $2310 - 1260 = 1050$ lít nước.
+c) Sai: Số mol khí thoát ra khỏi bình ứng với giảm áp suất 10 atm ở thể tích 60 lít. Ở áp suất khoang 12 atm, lượng khí này chiếm $V = (120 - 110) \cdot 60/12 = 50$ lít, bằng thể tích nước bị đẩy ra.
+d) Đúng: Áp suất riêng của cột nước là $12 - 1 = 11$ atm. Mỗi 1 atm ứng với 10 m, nên độ sâu khoảng 110 m.
+
+Câu 4. Để đo nhiệt nóng chảy riêng của nước đá, một nhóm học sinh cho 30,0 g nước đá viên nhỏ cùng một ít nước lạnh vào nhiệt lượng kế có điện trở, bật nguồn, khuấy liên tục và cứ sau $120$ s lại ghi nhiệt độ $\mathit{t}$ của hỗn hợp. Công suất trung bình của dòng điện qua điện trở đo bằng oát kế là $\overline{\mathit{\mathcal{P}}}\mathit{\  =}$ 18,0 W. Nhóm biểu diễn các điểm thực nghiệm trên đồ thị, vẽ hai đường thẳng đi gần nhất các điểm ở hai giai đoạn và lấy hoành độ giao điểm $\mathit{M}$ của chúng làm thời gian $\mathit{\tau}_{\mathit{M}}$ để nước đá nóng chảy hoàn toàn (hình bên; mỗi ô nhỏ trên trục hoành ứng với $40$ s). Giá trị tham chiếu của nhiệt nóng chảy riêng của nước đá là 3,34. $10^{5}$ J/kg.
+Hình: de/hinh/thithu-tran-phu-phutho-h6.png
+a) Đoạn đồ thị nằm ngang (từ $\mathit{\tau\  = \ }0$ đến $\mathit{\tau\  = \ }\mathit{\tau}_{\mathit{M}}$) ứng với quá trình nước đá nóng chảy ở $0$°C. (Đ)
+b) Nhiệt lượng do dòng điện toả ra trên điện trở trong thời gian $\mathit{\tau}_{\mathit{M}}$ là 10,8 kJ. (S)
+c) Nhiệt nóng chảy riêng của nước đá đo được là 3,12. $10^{5}$ J/kg (bỏ qua sự trao đổi nhiệt với môi trường). (Đ)
+d) Nếu coi sai lệch giữa kết quả đo và giá trị tham chiếu hoàn toàn do hỗn hợp nhận thêm nhiệt từ môi trường trong thời gian $\mathit{\tau}_{\mathit{M}}$, thì công suất nhận nhiệt trung bình từ môi trường xấp xỉ 1,3 W. (Đ)
+Lời giải: a) Đúng: Hỗn hợp nước và đá giữ ở 0 °C trong đoạn nằm ngang đến điểm M. Năng lượng nhận vào làm đá nóng chảy.
+b) Sai: Từ lưới đồ thị, M ở khoảng giây thứ 520. Dây điện trở tỏa khoảng $Q = 18,0 \cdot 520 = 9360\ \text{ }J = 9,36\ \text{kJ}.$
+c) Đúng theo cách đọc lưới: Bỏ qua nhiệt trao đổi với ngoài, $\lambda = Q/m \approx 9360/0,0300 = 3,12 \cdot 10^{5}\ \text{J}\text{/}\text{kg}.$
+d) Đúng: Theo giá trị tham chiếu, nhiệt cần là $Q_{\text{ref}} = 0,0300 \cdot 3,34 \cdot 10^{5} = 10020\ \text{ }J.$ Nếu chênh lệch do môi trường cấp thêm thì $P_{\text{mt}} \approx (10020 - 9360)/520 = 1,27\ \text{ }W,$ xấp xỉ 1,3 W.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Biết nhiệt dung riêng của nước đá là $2100$ J$\mathit{/(}$kg.K$\mathit{)}$, nhiệt nóng chảy riêng của nước đá là 3,34. $10^{5}$ J/kg. Bỏ qua mọi hao phí nhiệt. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn $500$ g nước đá ở $\mathit{-}12$°C bằng bao nhiêu kJ (làm tròn kết quả đến hàng đơn vị)?
+Đáp án: 180
+Lời giải: Đổi 500 g thành 0,500 kg. Đá phải nóng lên đến 0 °C rồi tan hết. Nhiệt cần là
+$Q = {mc}_{\text{đá}}\Delta t + m\lambda = 0,500 \cdot 2100 \cdot 12 + 0,500 \cdot 3,34 \cdot 10^{5} = 179600\ \text{ }J = 179,6\ \text{kJ}$
+Đáp số: 180 kJ.
+
+Câu 2. Người ta dùng một chùm tia laser hoạt động ở chế độ liên tục để khoan thủng một tấm thép. Công suất của chùm laser là $15$ W, đường kính của chùm sáng là $1$ mm, bề dày tấm thép là $2$ mm, nhiệt độ ban đầu của tấm thép là $25$°C. Thép có khối lượng riêng $7800$ kg/$\mathit{m}^{3}$, nhiệt dung riêng $448$ J$\mathit{/(}$kg.K$\mathit{)}$, nhiệt nóng chảy riêng $270$ kJ/kg, nhiệt độ nóng chảy $1535$°C. Coi lỗ khoan là hình trụ có đường kính bằng đường kính chùm sáng; toàn bộ năng lượng của chùm laser chỉ dùng để làm nóng và làm nóng chảy phần thép này. Thời gian khoan thủng lỗ là bao nhiêu giây (làm tròn kết quả đến hàng phần trăm)?
+Hình: de/hinh/thithu-tran-phu-phutho-h7.png
+Đáp án: 0,77
+Lời giải: Phần thép trong lỗ khoan có dạng hình trụ với bán kính $r = 0,5 \cdot 10^{- 3}\ \text{ }m$ và chiều dày $h = 2 \cdot 10^{- 3}\ \text{ }m.$ Khối lượng là $m = \rho\pi r^{2}h \approx 1,2252 \cdot 10^{- 5}\ \text{kg}.$
+Laser làm nóng phần thép tới 1535 °C rồi làm nó nóng chảy. Từ $Pt = m\lbrack c(1535 - 25) + \lambda\rbrack,$ dùng khối lượng chưa làm tròn được $t \approx 0,7731\ \text{ }s.$
+Đáp số: 0,77 s.
+
+Câu 3. Một máy hút chân không (hình bên) hoạt động theo chu trình: mỗi chu trình, khí trong bình cần hút được dãn đẳng nhiệt vào toàn bộ xi lanh của máy, sau đó van đóng lại và khí trong xi lanh bị đẩy ra ngoài. Dung tích của xi lanh là 0,5 lít, mỗi phút máy thực hiện $6$ chu trình. Dùng máy này hút khí cho một bình kín có dung tích $2$ lít, áp suất ban đầu $750$ mmHg. Coi nhiệt độ khí không đổi; bỏ qua thể tích ống nối và lượng khí sót lại trong xi lanh. Xét áp suất khí trong bình ở cuối mỗi chu trình. Thời gian tối thiểu để áp suất khí còn lại trong bình dưới $10$ mmHg là bao nhiêu giây?
+Hình: de/hinh/thithu-tran-phu-phutho-h8.png
+Đáp án: 200
+Lời giải: Trong mỗi chu trình, khí ban đầu ở thể tích 2 lít dãn đẳng nhiệt sang tổng thể tích 2,5 lít. Sau khi van đóng, áp suất trong bình còn $2/2,5 = 0,8$ lần giá trị trước chu trình.
+Sau $n$ chu trình, $p_{n} = 750(0,8)^{n}\ \text{mmHg}.$ Với 19 chu trình, $p_{19} \approx 10,81\ \text{mmHg}.$ Với 20 chu trình, $p_{20} \approx 8,65\ \text{mmHg}.$ Cần ít nhất 20 chu trình, mỗi chu trình mất $60/6 = 10\ \text{ }s,$ nên thời gian tối thiểu là 200 s.
+Đáp số: 200 s.
+
+Câu 4. Một nhiệt kế thuỷ ngân X chia độ theo thang Celsius có ống thuỷ tinh tiết diện nhỏ và đều nhưng các vạch chia bị khắc lệch. Gọi $\mathit{t}$ là nhiệt độ thực (tính theo thang Celsius, bằng số chỉ của nhiệt kế chuẩn) và $\mathit{t}_{\mathit{X}}$ là số chỉ của X; coi $\mathit{t}_{\mathit{X}}$ là hàm bậc nhất của $\mathit{t}$. Để kiểm định, người ta nhúng X cùng một nhiệt kế chuẩn vào bình nước: khi nhiệt kế chuẩn chỉ 20,0°C thì X chỉ 18,8°C; khi nhiệt kế chuẩn chỉ 80,0°C thì X chỉ 82,4°C. Khi $\mathit{t}_{\mathit{X}}\mathit{\  = \ t}$ thì nhiệt độ thực bằng bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 313
+Lời giải: Đặt $t_{X} = at + b.$ Từ hai phép đo, $a = (82,4 - 18,8)/(80 - 20) = 1,06$ và $b = 18,8 - 1,06 \cdot 20 = - 2,4.$ Khi chỉ đúng, $t = 1,06t - 2,4,$ suy ra $t = 40\ \text{°}\text{C}.$ Vậy $T = 313,15\ \text{ }K,$ làm tròn thành 313 K.
+Đáp số: 313 K.
+
+Câu 5. Vào vụ Đông Xuân ở miền Bắc, do thời tiết lạnh, khi ngâm thóc giống người ta thường dùng nước ấm khoảng $40$°C để kích thích hạt nảy mầm, bằng cách pha nước sôi với nước lạnh. Một người cần $36$ lít nước ở $40$°C để ngâm thóc. Biết nước sôi ở $100$°C, nước lạnh ở $20$°C; bỏ qua sự trao đổi nhiệt với dụng cụ và môi trường, coi khối lượng riêng của nước không đổi theo nhiệt độ. Cần pha bao nhiêu lít nước sôi?
+Đáp án: 9
+Lời giải: Gọi $V$ là thể tích nước sôi và $36 - V$ là thể tích nước lạnh. Khối lượng tỉ lệ với thể tích, nên cân bằng nhiệt cho $V(100 - 40) = (36 - V)(40 - 20).$ Giải được $V = 9$ lít.
+Đáp số: 9 lít.
+
+Câu 6. Thả 1,0 kg nước đá ở $\mathit{-}20$°C vào một bình cách nhiệt chứa 0,50 kg nước ở $10$°C. Bỏ qua nhiệt dung của bình và sự trao đổi nhiệt với môi trường. Biết nhiệt dung riêng của nước và nước đá lần lượt là $4200$ J$\mathit{/(}$kg.K$\mathit{)}$ và $2100$ J$\mathit{/(}$kg.K$\mathit{)}$; khối lượng riêng của nước và nước đá lần lượt là $1000$ kg/$\mathit{m}^{3}$ và $900$ kg/$\mathit{m}^{3}$; nhiệt nóng chảy riêng của nước đá là 3,4. $10^{5}$ J/kg. Khi có cân bằng nhiệt, thể tích của hỗn hợp trong bình bằng bao nhiêu lít (làm tròn kết quả đến hàng phần trăm)?
+Đáp án: 1,62
+Lời giải: Đá cần $1,0 \cdot 2100 \cdot 20 = 42000\ \text{ }J$ để lên 0 °C. Nước nguội đến 0 °C chỉ tỏa $0,50 \cdot 4200 \cdot 10 = 21000\ \text{ }J.$ Phần thiếu lấy từ một phần nước đông đặc:
+$m_{\text{đông}} = \frac{42000 - 21000}{3,4 \cdot 10^{5}} \approx 0,06176\ \text{kg}$
+Lượng nước ban đầu đủ để đông một phần nên cân bằng ở 0 °C. Với khối lượng riêng nước là 1 kg/lít và đá là 0,9 kg/lít, dùng $m_{\text{đông}}$ chưa làm tròn:
+$V = \frac{1,0 + m_{\text{đông}}}{0,9} + \frac{0,50 - m_{\text{đông}}}{1} \approx 1,62\ \text{ }l$
+Đáp số: 1,62 lít.
+**--- HẾT ---**

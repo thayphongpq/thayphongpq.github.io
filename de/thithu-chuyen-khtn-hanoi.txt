@@ -1,0 +1,236 @@
+Trường THPT Chuyên KHTN - Hà Nội
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Dụng cụ nào sau đây dùng để đo nhiệt độ?
+A. Cân đồng hồ
+*B. Nhiệt kế
+C. Vôn kế
+D. Tốc kế
+Lời giải: Nhiệt kế là dụng cụ đo nhiệt độ. Cân đo khối lượng, vôn kế đo hiệu điện thế, còn tốc kế đo tốc độ.
+
+Câu 2. Trong quá trình chất khí nhận nhiệt lượng Q và sinh công A, nội năng của một lượng khí biến thiên một lượng ΔU = A + Q. Khi đó, A và Q phải thỏa mãn điều kiện nào dưới đây?
+*A. Q > 0 và A \< 0
+B. Q \< 0 và A \< 0
+C. Q \< 0 và A > 0
+D. Q > 0 và A > 0
+Lời giải: Trong biểu thức $\Delta U = A + Q$, $A$ là công khí nhận vào. Khí nhận nhiệt nên $Q > 0$; khí sinh công ra ngoài nên $A < 0$.
+
+Câu 3. Trong hệ SI, đơn vị của nhiệt dung riêng các chất là
+*A. J/kgK
+B. J/kg
+C. kg/J
+D. kg/J.K
+Lời giải: Từ $c = \frac{Q}{m\Delta T}$, đơn vị nhiệt dung riêng trong SI là J/(kg·K).
+
+Câu 4. Cho đồ thị hai đường đẳng áp của cùng một khối khí xác định như hình vẽ. Đáp án nào sau đây đúng?
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h1.png
+A. $p_{1}$ > $p_{2}$
+*B. $p_{1}$ \< $p_{2}$
+C. $p_{1}$ = $p_{2}$
+D. $p_{1}$ ≥$p_{2}$
+Lời giải: Đường đẳng áp trong hệ $(V,T)$ có dạng $V = \frac{nR}{p}T$, nên độ dốc tỉ lệ nghịch với áp suất. Đường ghi $p_{1}$ dốc hơn đường $p_{2}$; do đó $p_{1} < p_{2}$.
+
+Câu 5. Hai vật rắn M và N được làm từ hai chất khác nhau, khối lượng của vật M lớn hơn của vật N. Hai vật nhận được nhiệt lượng bằng nhau, không tỏa nhiệt lượng và không chuyển thể. Độ tăng nhiệt độ của hai vật bằng nhau. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ ban đầu của vật M cao hơn nhiệt độ ban đầu của vật N
+B. Nhiệt độ ban đầu của hai vật bằng nhau
+C. Nhiệt dung riêng của vật M lớn hơn nhiệt dung riêng của vật N
+*D. Nhiệt dung riêng của vật M nhỏ hơn nhiệt dung riêng của vật N
+Lời giải: Hai vật nhận cùng nhiệt lượng và có cùng độ tăng nhiệt độ: $m_{M}c_{M}\Delta T = m_{N}c_{N}\Delta T$. Vì $m_{M} > m_{N}$, suy ra $\frac{c_{M}}{c_{N}} = \frac{m_{N}}{m_{M}} < 1$, tức $c_{M} < c_{N}$. Không có căn cứ so sánh nhiệt độ ban đầu.
+
+Câu 6. Những quá trình chuyển thể nào sau đây thu nhiệt lượng?
+A. Nóng chảy và ngưng tụ
+B. Đông đặc và ngưng tụ
+*C. Nóng chảy và sôi
+D. Đông đặc và sôi
+Lời giải: Nóng chảy và sôi đều cần chất thu năng lượng để thắng liên kết giữa các phân tử. Đông đặc và ngưng tụ là các quá trình tỏa nhiệt.
+
+Câu 7. Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để
+A. 1 phân tử chất đó tăng thêm 1 K (hoặc 1°C)
+B. 1 m³ chất đó tăng thêm 1 K (hoặc 1°C)
+*C. 1 kg chất đó tăng thêm 1 K (hoặc 1°C)
+D. 1 mol chất đó tăng thêm 1 K (hoặc 1°C)
+Lời giải: Nhiệt dung riêng bằng nhiệt lượng cần cung cấp để 1 kg chất tăng nhiệt độ thêm 1 K hoặc 1 °C, khi không xảy ra chuyển thể.
+
+Câu 8. Hai vật X và Y tiếp xúc với nhau và nhiệt lượng tự truyền từ vật X sang vật Y. Phát biểu nào sau đây là đúng?
+A. Nội năng của vật X luôn lớn hơn vật Y
+*B. Nhiệt độ ban đầu của vật X cao hơn của vật Y
+C. Vật X chứa nhiều nhiệt lượng hơn vật Y
+D. Vật X chứa ít nhiệt lượng hơn vật Y
+Lời giải: Nhiệt tự truyền từ nơi có nhiệt độ cao sang nơi có nhiệt độ thấp, nên ban đầu $T_{X} > T_{Y}$. "Nhiệt lượng chứa trong vật" không phải cách mô tả đúng trạng thái của vật.
+
+Câu 9. Trong trường hợp nào dưới đây, sự biến đổi nội năng của vật không phải do thực hiện công?
+*A. Nung sắt trong lò
+B. Đóng đinh
+C. Khuấy nước
+D. Mài dao
+Lời giải: Nung sắt trong lò làm sắt nhận năng lượng chủ yếu bằng truyền nhiệt. Đóng đinh, khuấy nước và mài dao làm thay đổi nội năng thông qua thực hiện công.
+
+Câu 10. Trong một thí nghiệm, người ta đặt một nhiệt kế vào một ống nghiệm chứa chất lỏng nóng. Nhiệt độ của chất lỏng được ghi lại cứ sau nửa phút. Bảng hiển thị kết quả bên dưới:
+| **Thời gian (phút)** | **Nhiệt độ (°C)** |
+| 0,0                  | 73                |
+| 0,5                  | 65                |
+| 1,0                  | 59                |
+| 1,5                  | 55                |
+| 2,0                  | 55                |
+| 2,5                  | 55                |
+| 3,0                  | 51                |
+| 3,5                  | 48                |
+| 4,0                  | 45                |
+| 4,5                  | 42                |
+| 5,0                  | 40                |
+| 5,5                  | 38                |
+| 6,0                  | 36                |
+| 6,5                  | 35                |
+| 7,0                  | 34                |
+| 7,5                  | 33                |
+Điểm nóng chảy của chất lỏng là
+A. 273 K.
+B. 33 °C.
+*C. 328 K.
+D. 73 °C.
+Lời giải: Từ 1,5 đến 2,5 phút, nhiệt độ giữ ở 55 °C trong khi chất tiếp tục tỏa nhiệt, đó là giai đoạn đông đặc. Nhiệt độ nóng chảy bằng nhiệt độ đông đặc của chất ở cùng áp suất.
+Vì vậy $T_{nc} = 55 + 273 = 328\, K$, chọn C.
+
+Câu 11. Làm lạnh một lượng khí lí tưởng trong bình kín có thể tích không đổi. Nội năng của lượng khí
+A. không đổi vì thể tích khí không đổi
+B. tăng do nhận công
+C. giảm do sinh công
+*D. giảm do tỏa nhiệt lượng
+Lời giải: Bình kín có thể tích không đổi nên khí không thực hiện công do thay đổi thể tích. Khi làm lạnh, khí tỏa nhiệt, $Q < 0$, và $\Delta U = Q < 0$ nên nội năng giảm.
+
+Câu 12. Khối khí lí tưởng không có đặc điểm nào sau đây?
+A. Gồm một số rất lớn các phân tử khí
+B. Lực tương tác giữa các phân tử rất nhỏ trừ khi va chạm nhau
+C. Thể tích của các phân tử khí rất nhỏ so với thể tích của bình chứa
+*D. Khi các phân tử khí va chạm nhau thì quá trình va chạm đó là va chạm không đàn hồi
+Lời giải: Mô hình khí lí tưởng coi các va chạm giữa các phân tử là đàn hồi. Phát biểu D nói va chạm không đàn hồi nên không phải đặc điểm của khí lí tưởng.
+
+Câu 13. Trong một quá trình nén một lượng khí thì khí nhận công 1250 J, đồng thời khí tỏa nhiệt lượng 250 J. Nội năng của khí
+A. tăng thêm 1500 J
+B. giảm đi 1500 J
+C. giảm đi 1000 J
+*D. tăng thêm 1000 J
+Lời giải: Khí nhận công $A = 1250\, J$ và tỏa nhiệt $Q = - 250\, J$. Do đó $\Delta U = A + Q = 1000\, J$; nội năng tăng 1000 J.
+
+Câu 14. Mối liên hệ giữa thể tích $V$ và nhiệt độ tuyệt đối $T$ của một lượng khí lí tưởng xác định, khi áp suất $p$ của khối khí không đổi là
+A. $pT = hằng\ số$.
+*B. $\frac{V}{T} = hằng\ số$.
+C. $\frac{p}{T} = hằng\ số$.
+D. $VT = hằng\ số$.
+Lời giải: Với lượng khí cố định, phương trình trạng thái $pV = nRT$ cho $\frac{V}{T} = \frac{nR}{p}$ không đổi khi áp suất không đổi.
+
+Câu 15. Chuyển động Brown chứng tỏ các phân tử chất khí
+A. chuyển động theo một đường thẳng xác định
+B. chuyển động qua lại quanh một vị trí cân bằng
+*C. chuyển động hỗn loạn, không ngừng
+D. đứng yên, không chuyển động
+Lời giải: Chuyển động Brown của các hạt nhỏ là bằng chứng gián tiếp về chuyển động nhiệt hỗn loạn, không ngừng của các phân tử môi trường.
+
+Câu 16. Cho nhiệt độ sôi của nước và thủy ngân lần lượt là 100°C và 357°C. Theo thang nhiệt độ Kelvin, nhiệt độ sôi của thủy ngân lớn hơn nhiệt độ sôi của nước là
+*A. 257 K
+B. 184 K
+C. 430 K
+D. 16 K
+Lời giải: Độ chênh lệch nhiệt độ theo kelvin bằng theo Celsius: $\Delta T = 357 - 100 = 257\, K$. Không cộng 273 vào một độ chênh lệch.
+
+Câu 17. Một khối khí lí tưởng có thể tích 50 lít, ở áp suất $10^{5}$ Pa. Nén khối khí với nhiệt độ không đổi sao cho áp suất tăng thêm 1,5 × $10^{5}$ Pa thì thể tích của khối khí đó là
+A. 25 lít
+B. 10 lít
+C. 16 lít
+*D. 20 lít
+Lời giải: Áp suất tăng thêm $1,5 \times 10^{5}\, Pa$ nên áp suất cuối là $p_{2} = 10^{5} + 1,5 \times 10^{5} = 2,5 \times 10^{5}\, Pa$.
+Theo Boyle, $V_{2} = \frac{p_{1}V_{1}}{p_{2}} = \frac{10^{5} \times 50}{2,5 \times 10^{5}} = 20$ lít.
+
+Câu 18. Giản đồ trong hình vẽ mô tả quá trình biến đổi trạng thái từ (1) sang (2) (đường đồ thị có hình dạng là một nhánh của đường hypebol) là quá trình
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h2.png
+A. nén đẳng nhiệt.
+B. đẳng áp.
+C. đẳng tích.
+*D. giãn đẳng nhiệt.
+Lời giải: Trong hệ $(p,V)$, nhánh hyperbol biểu diễn $pV$ không đổi, tức đẳng nhiệt. Mũi tên từ (1) sang (2) hướng về thể tích lớn hơn nên là giãn đẳng nhiệt.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một học sinh làm thí nghiệm để xác định nhiệt độ nóng chảy, nhiệt độ nóng chảy riêng, và nhiệt dung riêng ở thể lỏng của một chất. Học sinh đã chuẩn bị: Một lượng chất rắn tinh thể có khối lượng m = 500g; Một thiết bị phân tích nhiệt bao gồm lò đun cách nhiệt sử dụng điện cho phép lựa chọn công suất cấp nhiệt, có kèm theo cảm biến đo nhiệt độ bên trong lò, và đồng hồ hiển thị thời gian cấp nhiệt. Học sinh đã thực hiện các nội dung sau: (I) Cho lượng chất rắn vào lò đun, bật nguồn và điều chỉnh công suất tới giá trị P xác định. (II) Quan sát và ghi lại quá trình thay đổi nhiệt độ T bên trong lò theo thời gian cấp nhiệt t. (III) Đồ thị số liệu thực nghiệm về sự phụ thuộc của nhiệt độ T bên trong lò theo thời gian cấp nhiệt t được cho trên hình vẽ. Biết công suất cấp nhiệt của lò không đổi bằng 1000W suốt quá trình và toàn bộ lượng nhiệt cung cấp đều được lượng chất hấp thụ, mọi thất thoát nhiệt là không đáng kể. Thời gian $t_{1}$, $t_{2}$ tương ứng là 20s, 60s. Các nhận định dưới đây là đúng hay sai?
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h3.png
+a) Trong quãng thời gian từ $t_{1}$ đến $t_{2}$, chất tồn tại đồng thời ở cả thể rắn và thể lỏng. (Đ)
+b) Nhiệt nóng chảy riêng của chất là P. ($t_{2}$ −$t_{1}$). m. (S)
+c) Nhiệt độ nóng chảy của chất rắn là $T_{1}$. (Đ)
+d) Nhiệt nóng chảy riêng của chất rắn trên là 8 × $10^{4}$ J/kg. (Đ)
+Lời giải: a) Đúng: Đoạn nằm ngang từ $t_{1}$ đến $t_{2}$ là giai đoạn nóng chảy, chất rắn và chất lỏng cùng tồn tại ở nhiệt độ nóng chảy (trong khoảng thời gian bên trong hai mốc).
+b) Sai: Nhiệt cấp riêng cho nóng chảy là $Q = P\left( t_{2} - t_{1} \right) = m\lambda$. Do đó $\lambda = \frac{P\left( t_{2} - t_{1} \right)}{m}$, phải chia cho khối lượng, không nhân.
+c) Đúng: Nhiệt độ giữ không đổi trong suốt đoạn nóng chảy là $T_{1}$, nên đây là nhiệt độ nóng chảy.
+d) Đúng: Đổi $m = 500\, g = 0,5\, kg$. Suy ra $\lambda = \frac{1000(60 - 20)}{0,5} = 80000\, J/kg = 8 \times 10^{4}\, J/kg$.
+
+Câu 2. Một nhóm học sinh tiến hành thí nghiệm khảo sát mối liên hệ giữa thể tích và áp suất của một lượng khí xác định khi nhiệt độ giữ không đổi với bộ dụng cụ thí nghiệm như hình. • Bố trí thí nghiệm: Xi lanh trong suốt (1); Pit-tông có ống nối khí trong xi- lanh với áp kế (2); Áp kế (3); Giá đỡ thí nghiệm (4); Thước đo (5). • Tiến hành thí nghiệm: Kéo pit-tông lên trên lấy một lượng khí vào trong xi-lanh và bịt lại bằng nút cao su. Sau đó, ấn từ từ pit-tông xuống đến các giá trị thể tích thích hợp và đọc số chỉ áp suất trên áp kế tương ứng. Các nhận định dưới đây là đúng hay sai?
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h4.png
+a) Thí nghiệm này là thí nghiệm kiểm chứng luật Boyle. (Đ)
+b) Từ kết quả thí nghiệm nhóm học sinh vẽ được đồ thị của áp suất theo thể tích trong hệ tọa độ p-V là một đường thẳng có đường kéo dài qua gốc tọa độ. (S)
+c) Để thay đổi thể tích của khối khí mà giữ nguyên nhiệt độ, nhóm học sinh cần di chuyển từ từ ấn pit-tông chậm. (Đ)
+d) Kết quả thí nghiệm cho thấy khi ấn pit-tông xuống, thể tích của khối khí giảm dần còn áp suất tăng dần. (Đ)
+Lời giải: a) Đúng: Thí nghiệm khảo sát quan hệ giữa $p,V$ của cùng lượng khí ở nhiệt độ không đổi, chính là kiểm chứng định luật Boyle.
+b) Sai: Boyle cho $p = \frac{C}{V}$ nên đồ thị $p$ theo $V$ là một nhánh hyperbol. Đường thẳng qua gốc xuất hiện nếu biểu diễn $p$ theo $\frac{1}{V}$.
+c) Đúng: Nén chậm tạo điều kiện cho khí trao đổi nhiệt với môi trường và giữ nhiệt độ gần như không đổi; nén nhanh sẽ làm khí nóng lên.
+d) Đúng: Ở nhiệt độ không đổi, $pV$ không đổi; thể tích giảm thì áp suất tăng.
+
+Câu 3. Một nhóm học sinh đã chuẩn bị các dụng cụ: Xi-lanh cách nhiệt có pit- tông và cảm biến nhiệt độ (hình vẽ). Ban đầu, họ lấy một lượng khí vào trong xi-lanh và bịt kín đầu còn lại, rồi kết nối với một cảm biến nhiệt. Sau một khoảng thời gian thì đọc số chỉ nhiệt độ trên cảm biến. Sau đó, họ đẩy pit-tông rất chậm để nén khí trong xi-lanh thì thấy nhiệt độ của khí tăng lên. Bỏ qua lực ma sát giữa pit-tông và thành xi-lanh. Xác định tính đúng, sai của các nhận định dưới đây:
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h5.png
+a) Trong quá trình nén thì có sự chuyển hóa năng lượng từ nội năng sang cơ năng. (S)
+b) Khi nén khí trong xi lanh thì thể tích khí trong xi lanh giảm xuống và khí đã nhận công. (Đ)
+c) Nhiệt độ khí tăng lên, chứng tỏ chất khí đã nhận nhiệt lượng từ bên ngoài. (S)
+d) Nội năng của khối khí tăng lên. (Đ)
+Lời giải: a) Sai: Nén khí làm khí nhận công: cơ năng từ bên ngoài chuyển thành nội năng, ngược với chiều nêu trong nhận định.
+b) Đúng: Pít-tông đi vào làm thể tích khí giảm; lực bên ngoài thực hiện công lên khối khí nên khí nhận công.
+c) Sai: Xi-lanh cách nhiệt nên không có nhiệt lượng truyền từ ngoài vào, $Q = 0$. Nhiệt độ tăng là do khí nhận công trong quá trình nén.
+d) Đúng: Khí lí tưởng có nội năng phụ thuộc nhiệt độ. Nhiệt độ tăng nên nội năng tăng; cũng có thể thấy $\Delta U = A > 0$ khi $Q = 0$.
+
+Câu 4. Sơ đồ dưới đây mô tả quá trình thay đổi trạng thái của chất lỏng, chất rắn, chất khí theo chiều mũi tên. Xác định tính đúng, sai của các nhận định dưới đây.
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h6.png
+a) Để xảy ra quá trình A, B cần cung cấp năng lượng ban đầu cho các chất. (Đ)
+b) Quá trình D là sự nóng chảy. (S)
+c) Trong suốt thời gian xảy ra quá trình A thì nhiệt độ của chất rắn kết tinh không thay đổi. (Đ)
+d) Quá trình E là sự thăng hoa. (Đ)
+Lời giải: a) Đúng: A là nóng chảy và B là hóa hơi; cả hai đều là quá trình thu nhiệt, cần cung cấp năng lượng cho chất.
+b) Sai: Mũi tên D hướng từ chất lỏng về chất rắn, biểu diễn đông đặc. A mới là nóng chảy.
+c) Đúng: Trong quá trình nóng chảy của chất rắn kết tinh ở áp suất không đổi, nhiệt độ giữ ở nhiệt độ nóng chảy.
+d) Đúng: E nối trực tiếp từ chất rắn sang chất khí nên là thăng hoa; mũi tên F ngược lại là ngưng kết.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Hai vật A và B có tỉ số khối lượng $\frac{m_{A}}{m_{B}} = \frac{2}{3}$ và tỉ số nhiệt dung riêng $\frac{c_{A}}{c_{B}} = 3$. Cho hai vật hấp thụ nhiệt lượng như nhau, nếu nhiệt độ vật A tăng thêm 5°C thì nhiệt độ vật B tăng thêm bao nhiêu °C?
+Đáp án: 10
+Lời giải: Hai vật nhận cùng nhiệt lượng: $m_{A}c_{A}\Delta T_{A} = m_{B}c_{B}\Delta T_{B}$. Do đó $\frac{\Delta T_{B}}{\Delta T_{A}} = \frac{m_{A}}{m_{B}}\frac{c_{A}}{c_{B}} = \frac{2}{3} \times 3 = 2$.
+Với $\Delta T_{A} = 5\,{^\circ}C$, suy ra $\Delta T_{B} = 2 \times 5 = 10\,{^\circ}C$.
+Đáp số: 10 °C.
+
+Câu 2. Nung nóng một lượng không khí trong điều kiện đẳng áp, người ta thấy nhiệt độ của nó tăng thêm 3K, còn thể tích tăng thêm 1% thể tích ban đầu. Nhiệt độ ban đầu của lượng không khí là bao nhiêu °C (làm trò kết quả đến chữ số hàng đơn vị)?
+Đáp án: 27
+Lời giải: Quá trình đẳng áp có $\frac{\Delta V}{V_{1}} = \frac{\Delta T}{T_{1}}$. Thể tích tăng 1% và nhiệt độ tăng 3 K nên $0,01 = \frac{3}{T_{1}}$, suy ra $T_{1} = 300\, K$.
+Đổi về Celsius: $t_{1} = 300 - 273 = 27\,{^\circ}C$. Dùng mốc chính xác 273,15 cũng làm tròn được 27 °C.
+Đáp số: 27 °C.
+
+Câu 3. Một lượng không khí có thể tích 240 cm³ bị giam trong một xi-lanh có pit-tông đóng kín như hình vẽ, diện tích của pit-tông là 20 cm², áp suất khí trong xi-lanh bằng áp suất ngoài là 100 kPa. Bỏ qua mọi ma sát, coi quá trình trên là đẳng nhiệt. Để pit-tông dịch chuyển sang trái 4 cm thì cần tác dụng lên pit-tông một lực có độ lớn bằng bao nhiêu Niuton?
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h7.png
+Đáp án: 100
+Lời giải: Thể tích giảm $\Delta V = Sx = 20 \times 4 = 80\, cm^{3}$, nên $V_{2} = 240 - 80 = 160\, cm^{3}$. Theo Boyle: $p_{2} = p_{1}\frac{V_{1}}{V_{2}} = 100 \times \frac{240}{160} = 150\, kPa$.
+Ở vị trí cuối cân bằng, lực thêm vào $F = \left( p_{2} - p_{0} \right)S = (150000 - 100000) \times 20 \times 10^{- 4} = 100\, N$.
+Đáp số: 100 N.
+
+Câu 4. Một ấm siêu tốc có công suất tiêu thụ điện không đổi là 2100 W dùng để đun 1,5 kg nước từ 30°C đến khi sôi và bốc hơi ở 100°C. Hiệu suất của việc đun nước là 86%. Cho nhiệt dung riêng của nước là 4200 J/kgK, nhiệt hóa hơi riêng của nước ở 100°C là 2,3 × $10^{6}$ J/kg. Tính thời gian từ lúc bắt đầu đun đến khi 50 g nước bị hóa hơi theo đơn vị giây (làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 308
+Lời giải: Giai đoạn đầu làm nóng toàn bộ 1,5 kg nước từ 30 °C đến 100 °C: $Q_{1} = mc\Delta T = 1,5 \times 4200 \times 70 = 441000\, J$.
+Giai đoạn hai hóa hơi 50 g nước đã ở 100 °C: $Q_{2} = m_{h}L = 0,050 \times 2,3 \times 10^{6} = 115000\, J$. Tổng nhiệt hữu ích $Q = Q_{1} + Q_{2} = 556000\, J$.
+Vì $Q = \eta Pt$, thời gian $t = \frac{556000}{0,86 \times 2100} = 307,86267996\, s \approx 308\, s$.
+Đáp số: 308 s.
+
+Câu 5. Một lượng khí chứa trong một xi-lanh kín có pít-tông có thể chuyển động không ma sát dọc theo thành xi-lanh. Ban đầu, khối khí ở trạng thái có thể tích 0,010 m³, áp suất 100 kPa. Khí được làm lạnh đẳng áp tới khi thể tích còn là 0,006 m³. Nhiệt lượng mà khí mất đi trong quá trình làm lạnh là 800 J. Nội năng của khí biến thiên một lượng có độ lớn bằng bao nhiêu Jun?
+Đáp án: 400
+Lời giải: Khí tỏa nhiệt nên $Q = - 800\, J$. Khi làm lạnh đẳng áp, thể tích giảm; công khí nhận là $A = - p\left( V_{2} - V_{1} \right) = 100000(0,010 - 0,006) = 400\, J$.
+Nguyên lí I cho $\Delta U = Q + A = - 800 + 400 = - 400\, J$. Nội năng giảm 400 J, nên độ lớn biến thiên được hỏi là 400 J.
+Đáp số: 400 J.
+
+Câu 6. Một cột chất lỏng trong nhiệt kế thủy tinh có chiều dài 2 cm ở 0°C. Cột nở ra thêm 10 cm khi được làm nóng đến 100°C. Chiều dài tính theo đơn vị cm của cột thủy ngân tính từ P khi ở 30°C là bao nhiêu?
+Hình: de/hinh/thithu-chuyen-khtn-hanoi-h8.png
+Đáp án: 5
+Lời giải: Theo thang chia tuyến tính, cột chất lỏng dài 2 cm ở 0 °C và tăng thêm 10 cm khi tăng 100 °C. Độ dài tăng ứng với 30 °C là $\Delta l = 10 \times \frac{30}{100} = 3\, cm$.
+Chiều dài đo từ P phải gồm cả phần ban đầu: $l = 2 + 3 = 5\, cm$.
+Đáp số: 5 cm.
