@@ -31,6 +31,8 @@ Mọi bài hiện trên trang chủ là nhờ một dòng trong `noi-dung.js`. T
 
 Đề thi thử trên Azota nằm ở mục `DE_AZOTA` trong `noi-dung.js` (mỗi đề một dòng: số đề, tên, mã Azota). Đề hiện ở Vật lý 12 và ở trang `#/vat-ly/thi-thu`.
 
+Đề kiểm tra định kì (giữa kì, cuối kì) trên Azota nằm ở mục `DE_DINH_KI` trong `noi-dung.js`: mỗi kì kiểm tra của một lớp là một khối, mỗi đề ghi số đề và mã Azota. Đề hiện ở mục "Kiểm tra định kì" của từng khối lớp.
+
 ## 3. Cách viết đề luyện tập (`de/*.txt`)
 
 - Dòng đầu: `Thời gian: 45`

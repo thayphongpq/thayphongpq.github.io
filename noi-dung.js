@@ -928,6 +928,25 @@ const DE_AZOTA = {
   ],
 };
 
+/* ---------- ĐỀ KIỂM TRA ĐỊNH KÌ TRÊN AZOTA (giữa kì, cuối kì) ----------
+   Hiện ở từng khối lớp, mục "Kiểm tra định kì". Khối chưa có đề thì trang tự ghi "sắp có".
+   Thêm đề: chép một dòng { so: ..., ma: ... }. Thêm kì kiểm tra mới: chép cả khối { mon: ..., de: [...] }.
+   ma: phần cuối của link Azota (giống DE_AZOTA ở trên). */
+const DE_DINH_KI = [
+  { mon: "Vật lý", lop: "10", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề", de: [
+    { so: "1", ma: "r7712p" }, { so: "2", ma: "hkbhnq" }, { so: "3", ma: "cc4ck3" }, { so: "4", ma: "rdzngm" }, { so: "5", ma: "tf1wkq" },
+    { so: "6", ma: "rdkhbx" }, { so: "7", ma: "zwkmg5" }, { so: "8", ma: "zoyui2" }, { so: "9", ma: "o5mytm" }, { so: "10", ma: "5em9yy" },
+  ] },
+  { mon: "Vật lý", lop: "11", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề", de: [
+    { so: "1", ma: "yos0g8" }, { so: "2", ma: "eo7bzi" }, { so: "3", ma: "yj5b2q" }, { so: "4", ma: "xeavjr" }, { so: "5", ma: "0ishma" },
+    { so: "6", ma: "xnrftl" }, { so: "7", ma: "3em4cw" }, { so: "8", ma: "sgqoji" }, { so: "9", ma: "sxucjb" }, { so: "10", ma: "dlk0yk" },
+  ] },
+  { mon: "Vật lý", lop: "12", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề (đề 11 và 12: 40 phút)", de: [
+    { so: "11", ma: "ulqad1" }, { so: "12", ma: "lkjnht" }, { so: "13", ma: "kwlbqr" }, { so: "14", ma: "rkktmj" }, { so: "15", ma: "ok68gn" },
+    { so: "16", ma: "zflskx" }, { so: "17", ma: "jgczcg" }, { so: "18", ma: "f9vdon" }, { so: "19", ma: "iynhfm" }, { so: "20", ma: "3u91t5" },
+  ] },
+];
+
 /* ---------- BÀI HỌC SONG NGỮ VIỆT - ANH (đọc trực tiếp trên trang) ----------
    Mỗi bài là một tệp .json trong thư mục bai/ (soạn bằng Công cụ thêm bài, mục "Bài học song ngữ").
    Học sinh chọn xem Tiếng Việt, English hoặc Song ngữ; có thẻ thuật ngữ kèm phát âm.

@@ -44,3 +44,15 @@ test("Lớp 10, 11, 12 của mỗi môn đều có bài", async ({ page, daChan,
   }
   expect(loiTrang).toEqual([]);
 });
+
+test("Mỗi khối lớp có mục Kiểm tra định kì", async ({ page, daChan, loiTrang }) => {
+  for (const mon of ["vat-ly", "tin-hoc"]) {
+    for (const lop of ["10", "11", "12"]) {
+      await page.goto("/#/" + mon + "/" + lop);
+      await expect(page.locator(".muc-luc button[data-cuon='kiem-tra-dinh-ki']")).toBeVisible();
+      if (mon === "vat-ly") await expect(page.locator("#kiem-tra-dinh-ki a[href^='https://thptanthoi.azota.vn/de-thi/']")).toHaveCount(10);
+      else await expect(page.locator("#kiem-tra-dinh-ki")).toContainText("sắp có");
+    }
+  }
+  expect(loiTrang).toEqual([]);
+});
