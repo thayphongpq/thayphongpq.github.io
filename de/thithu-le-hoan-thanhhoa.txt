@@ -37,7 +37,7 @@ C. Tốc độ gió thổi qua ruộng muối.
 *D. Thể tích lượng nước biển trong ruộng muối.
 Lời giải: Tốc độ bay hơi ở mặt thoáng phụ thuộc vào diện tích mặt thoáng, nhiệt độ và gió. Khi những yếu tố này được giữ cố định, thay đổi thể tích nước trong ruộng muối không trực tiếp làm thay đổi tốc độ bay hơi.
 
-Câu 5. Hệ thức $\Delta U = A + Q$ với $A > 0\text{,}$ $Q < 0$ diễn tả cho quá trình nào của chất khí?
+Câu 5. Hệ thức $\Delta U = A + Q$ với $A > 0,$ $Q < 0$ diễn tả cho quá trình nào của chất khí?
 *A. Nhận công và truyền nhiệt.
 B. Nhận nhiệt và sinh công.
 C. Truyền nhiệt và nội năng giảm.
@@ -53,10 +53,10 @@ Lời giải: Khi bạc đã ở nhiệt độ nóng chảy, nhiệt lượng c�
 Tra bảng lấy $\lambda_{Ag} = 105\, kJ/kg$. Dùng cùng đơn vị kJ cho nhiệt lượng rồi thay số:
 $$m = \frac{26,25}{105} = 0,25\, kg.$$
 
-Câu 7. Một lượng khí lí tưởng thực hiện quá trình biến đổi trạng thái được biểu diễn trong hệ tọa độ ($p\text{,}$ $V\text{)}$ bằng một nhánh của đường hypebol như hình vẽ. Giá trị của $x$ trong hình vẽ là
+Câu 7. Một lượng khí lí tưởng thực hiện quá trình biến đổi trạng thái được biểu diễn trong hệ tọa độ ($p,$ $V\text{)}$ bằng một nhánh của đường hypebol như hình vẽ. Giá trị của $x$ trong hình vẽ là
 Hình: de/hinh/thithu-le-hoan-thanhhoa-h4.png
-A. $4,5 \cdot 10^{- 3}\text{.}$
-B. $0,5 \cdot 10^{- 3}\text{.}$
+A. $4,5 \cdot 10^{- 3}.$
+B. $0,5 \cdot 10^{- 3}.$
 *C. 4,5.
 D. 0,5.
 Lời giải: Đồ thị là nhánh hypebol đẳng nhiệt, nên theo định luật Boyle, $p_{1}V_{1} = p_{2}V_{2}$. Suy ra $V_{2} = p_{1}V_{1}/p_{2}$.
@@ -65,8 +65,8 @@ $$V_{2} = \frac{3 \cdot 10^{5}}{10^{5}} \cdot 1,5 = 4,5\,\text{lít}.$$
 Trục thể tích dùng đơn vị lít, nên giá trị cần điền là $x = 4,5$.
 Hình: de/hinh/thithu-le-hoan-thanhhoa-h5.png
 
-Câu 8. Hai bình kín có thể tích lần lượt là $V_{1}\text{,}$ $V_{2}$ chứa cùng một loại khí lí tưởng, cùng nhiệt độ ban đầu $T_{0}$ và cùng thực hiện quá trình biến đổi đẳng tích có đồ thị như hình bên. Biết hai bình được cấp nhiệt như nhau và mỗi bình chứa 1 mol khí. Nhận định nào sau đây đúng?
-A. $V_{1} > V_{2}\text{.}$
+Câu 8. Hai bình kín có thể tích lần lượt là $V_{1},$ $V_{2}$ chứa cùng một loại khí lí tưởng, cùng nhiệt độ ban đầu $T_{0}$ và cùng thực hiện quá trình biến đổi đẳng tích có đồ thị như hình bên. Biết hai bình được cấp nhiệt như nhau và mỗi bình chứa 1 mol khí. Nhận định nào sau đây đúng?
+A. $V_{1} > V_{2}.$
 B. Ở cùng thời điểm thì nhiệt độ của lượng khí trong hai bình luôn khác nhau.
 C. Khối lượng khí chứa trong bình có thể tích $V_{1}$ lớn hơn.
 *D. Khi nhiệt độ của lượng khí trong mỗi bình tăng gấp đôi thì áp suất của mỗi lượng khí đó tác dụng thành bình cũng tăng lên gấp đôi.
@@ -81,7 +81,7 @@ C. Tia $\alpha$ phát ra từ nguồn phóng xạ bị lệch về phía bản k
 Lời giải: Hạt $\alpha$ mang điện tích dương $q = + 2e$. Lực điện $\overrightarrow{F} = q\overrightarrow{E}$ cùng chiều điện trường, hướng từ bản dương sang bản âm. Do đó hạt bị lệch về phía bản âm.
 Hình: de/hinh/thithu-le-hoan-thanhhoa-h7.png
 
-Câu 10. Một lượng khí lí tưởng chứa trong xi lanh có pit-tông di chuyển không ma sát như hình vẽ. Pit-tông có tiết diện $S = 30$ $\text{c}\text{m}^{2}\text{.}$ Ban đầu khối khí có thể tích $V_{1} = 240$ $\text{c}\text{m}^{3}\text{,}$ áp suất $p_{1} = 10^{5}$ Pa. Sau đó, ta kéo pit-tông di chuyển chậm sang phải một đoạn 4 cm để nhiệt độ khối khí không đổi. Áp suất khí trong xi lanh khi đó đã giảm đi
+Câu 10. Một lượng khí lí tưởng chứa trong xi lanh có pit-tông di chuyển không ma sát như hình vẽ. Pit-tông có tiết diện $S = 30$ $\text{c}\text{m}^{2}.$ Ban đầu khối khí có thể tích $V_{1} = 240$ $\text{c}\text{m}^{3},$ áp suất $p_{1} = 10^{5}$ Pa. Sau đó, ta kéo pit-tông di chuyển chậm sang phải một đoạn 4 cm để nhiệt độ khối khí không đổi. Áp suất khí trong xi lanh khi đó đã giảm đi
 A. $0,67 \cdot 10^{5}$ Pa.
 *B. $0,33 \cdot 10^{5}$ Pa.
 C. $1,5 \cdot 10^{5}$ Pa.
@@ -91,11 +91,11 @@ Nhiệt độ giữ nguyên, nên $p_{1}V_{1} = p_{2}V_{2}$. Độ giảm áp su
 $$\Delta p = p_{1} - p_{2} = p_{1}\left( 1 - \frac{V_{1}}{V_{2}} \right).$$
 Thay số, $\Delta p = 10^{5}(1 - 240/360) \approx 0,33 \cdot 10^{5}\, Pa$.
 
-Câu 11. Trong một mẫu chất phóng xạ, tại thời điểm ban đầu ($t = 0\text{)}$, mẫu chất có $N_{0}$ hạt nhân. Biết hằng số phóng xạ và chu kì bán rã của chất phóng xạ này lần lượt là $\lambda$ và $T\text{.}$ Sau đó một khoảng thời gian $\Delta t\text{,}$ số lượng hạt nhân còn lại trong mẫu chất đó ($N_{t}\text{)}$ được xác định bằng biểu thức nào sau đây?
-A. $N_{t} = N_{0} \cdot e^{\lambda\Delta t}\text{.}$
-B. $N_{t} = N_{0} \cdot 2^{\frac{\Delta t}{T}}\text{.}$
-*C. $N_{t} = N_{0} \cdot e^{- \lambda\Delta t}\text{.}$
-D. $N_{t} = N_{0} \cdot 2^{- \Delta t}\text{.}$
+Câu 11. Trong một mẫu chất phóng xạ, tại thời điểm ban đầu ($t = 0\text{)}$, mẫu chất có $N_{0}$ hạt nhân. Biết hằng số phóng xạ và chu kì bán rã của chất phóng xạ này lần lượt là $\lambda$ và $T.$ Sau đó một khoảng thời gian $\Delta t,$ số lượng hạt nhân còn lại trong mẫu chất đó ($N_{t}\text{)}$ được xác định bằng biểu thức nào sau đây?
+A. $N_{t} = N_{0} \cdot e^{\lambda\Delta t}.$
+B. $N_{t} = N_{0} \cdot 2^{\frac{\Delta t}{T}}.$
+*C. $N_{t} = N_{0} \cdot e^{- \lambda\Delta t}.$
+D. $N_{t} = N_{0} \cdot 2^{- \Delta t}.$
 Lời giải: Theo định luật phóng xạ, số hạt nhân chưa phân rã giảm theo hàm mũ $N_{t} = N_{0}e^{- \lambda\Delta t}$, trong đó $\lambda = ln2/T$. Vì $\lambda > 0$, số mũ âm phù hợp với sự giảm dần của $N_{t}$.
 
 Câu 12. Hai dây dẫn thẳng dài được đặt song song với nhau, cách nhau $r = 5$ mm, mỗi dây dài 1 m mang dòng điện 5 A ngược chiều nhau. Lực từ do dây dẫn này tác dụng lên dây dẫn kia bằng
@@ -133,7 +133,7 @@ C. có thành phần điện trường và thành phần từ trường tại m�
 D. không truyền được trong chân không.
 Lời giải: Sóng điện từ là điện từ trường lan truyền trong không gian. Trong chân không, điện trường và từ trường của sóng điện từ dao động theo hai phương vuông góc nhau và đều vuông góc với phương truyền sóng.
 
-Câu 16. Hạt nhân deuterium $_{1}^{2}\text{H}$ có khối lượng 2,0136 amu. Biết khối lượng của hạt proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Biết $1$ amu = 931,5 $\text{MeV/}\text{c}^{2}\text{.}$ Năng lượng liên kết riêng của nó bằng
+Câu 16. Hạt nhân deuterium $_{1}^{2}\text{H}$ có khối lượng 2,0136 amu. Biết khối lượng của hạt proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Biết $1$ amu = 931,5 $\text{MeV/}\text{c}^{2}.$ Năng lượng liên kết riêng của nó bằng
 *A. 1,1178 MeV.
 B. 4,4712 MeV.
 C. 5,589 MeV.
@@ -159,7 +159,7 @@ Lời giải: Theo định luật phóng xạ, $H = H_{0} \cdot 2^{- t/T_{1/2}}$
 Thay số, $H_{0}/H = 320/20 = 16 = 2^{4}$. Thời gian tương ứng với bốn chu kì bán rã. Với $T_{1/2} = 110$ ngày như đề cho, $t = 4 \cdot 110 = 440$ ngày.
 
 PHẦN II. Câu trắc nghiệm đúng sai
-Câu 1. Hai thỏi băng có khối lượng lần lượt là $m_{1}$ (kg) và $m_{2} = m_{1} + 0,15$ (kg) được đặt trong hai nhiệt lượng kế giống hệt nhau. Cấp nhiệt cho hai thỏi băng bằng nguồn nhiệt (dây nung) có cùng công suất $\mathcal{P}$ không đổi và theo dõi sự thay đổi nhiệt độ của chúng trong 10 phút. Hình bên dưới là đồ thị biểu diễn sự phụ thuộc của độ chênh lệch nhiệt độ $\Delta t$ giữa hai nhiệt lượng kế theo thời gian $\tau\text{.}$ Các điểm ngắt trong đồ thị tương ứng với các thời điểm $\tau_{1} = 70$ s, $\tau_{2} = 95$ s, $\tau_{3} = 345$ s, $\tau_{4} = 468$ s, $\tau_{5} = 600$ s.
+Câu 1. Hai thỏi băng có khối lượng lần lượt là $m_{1}$ (kg) và $m_{2} = m_{1} + 0,15$ (kg) được đặt trong hai nhiệt lượng kế giống hệt nhau. Cấp nhiệt cho hai thỏi băng bằng nguồn nhiệt (dây nung) có cùng công suất $\mathcal{P}$ không đổi và theo dõi sự thay đổi nhiệt độ của chúng trong 10 phút. Hình bên dưới là đồ thị biểu diễn sự phụ thuộc của độ chênh lệch nhiệt độ $\Delta t$ giữa hai nhiệt lượng kế theo thời gian $\tau.$ Các điểm ngắt trong đồ thị tương ứng với các thời điểm $\tau_{1} = 70$ s, $\tau_{2} = 95$ s, $\tau_{3} = 345$ s, $\tau_{4} = 468$ s, $\tau_{5} = 600$ s.
 Cho nhiệt nóng chảy riêng của nước đá là $\lambda = 330$ kJ/kg, nhiệt dung riêng của nước đá là $c_{1} = 2100$ J/(kg·K) và nhiệt dung riêng của nước là $c_{2} = 4200$ J/(kg·K). Bỏ qua sự truyền nhiệt ra môi trường và nhiệt lượng kế.
 Hình: de/hinh/thithu-le-hoan-thanhhoa-h9.png
 a) Trong khoảng thời gian từ $\tau = 0$ s đến $\tau_{1} = 70$ s, nhiệt độ của thỏi băng có khối lượng $m_{1}$ tăng đến 0 °C. Đến thời điểm $\tau_{3} = 345$ s, thỏi băng có khối lượng $m_{1}$ nóng chảy hoàn toàn. (Đ)
@@ -179,7 +179,7 @@ Câu 2. Một mol khí helium chứa trong một xilanh đậy kín bởi một 
 Hình: de/hinh/thithu-le-hoan-thanhhoa-h10.png
 a) Nhiệt độ của khối khí ở trạng thái (1) xấp xỉ bằng 722 K. (Đ)
 b) Trong quá trình biến đổi trạng thái từ (1) → (2), nhiệt độ lớn nhất của khối khí xấp xỉ bằng 963 K. (Đ)
-c) Trong quá trình biến đổi trạng thái từ (1) → (2), tỉ số giữa động năng tịnh tiến trung bình (của nguyên tử khí helium) cực đại và cực tiểu là $\frac{4}{3}\text{.}$ (Đ)
+c) Trong quá trình biến đổi trạng thái từ (1) → (2), tỉ số giữa động năng tịnh tiến trung bình (của nguyên tử khí helium) cực đại và cực tiểu là $\frac{4}{3}.$ (Đ)
 d) Công mà khối khí nhận được trong quá trình biến đổi trạng thái từ (2) → (3) xấp xỉ 5 933 J. (S)
 Lời giải: a) Đúng: Từ phương trình khí lí tưởng, $T_{1} = p_{1}V_{1}/(nR)$. Thay số:
 $$T_{1} = \frac{6 \cdot 10^{5} \cdot 10 \cdot 10^{- 3}}{1 \cdot 8,31} \approx 722\, K.$$
@@ -194,7 +194,7 @@ d) Sai: Trên hình, O, (3) và (1) thẳng hàng, nên $p_{3}/V_{3} = p_{1}/V_{
 $$V_{3} = \frac{p_{2}}{p_{1}}V_{1} = \frac{2 \cdot 10^{5}}{6 \cdot 10^{5}} \cdot 10 \cdot 10^{- 3} = \frac{10}{3} \cdot 10^{- 3}\, m^{3}.$$
 Thể tích giảm nên khối khí nhận công $A_{nhận} = p_{2}\left( V_{2} - V_{3} \right)$. Thay số, $A_{nhận} = 2 \cdot 10^{5}(30 - 10/3) \cdot 10^{- 3} \approx 5\, 333\, J$.
 
-Câu 3. Xét một đoạn dây dẫn AB đồng chất nằm ngang có khối lượng 0,015 kg, thẳng và dài 0,25 m được treo trong từ trường đều có độ lớn cảm ứng từ là 0,15 T, các đường sức từ có phương nằm ngang và vuông góc với đoạn dây dẫn AB, có chiều như hình vẽ bên. Lấy $g = 10$ $\text{m/}\text{s}^{2}\text{.}$ Biết lò xo đang ở trạng thái tự nhiên và dây treo không nhiễm từ. Cho độ cứng của lò xo là 10 N/m.
+Câu 3. Xét một đoạn dây dẫn AB đồng chất nằm ngang có khối lượng 0,015 kg, thẳng và dài 0,25 m được treo trong từ trường đều có độ lớn cảm ứng từ là 0,15 T, các đường sức từ có phương nằm ngang và vuông góc với đoạn dây dẫn AB, có chiều như hình vẽ bên. Lấy $g = 10$ $\text{m/}\text{s}^{2}.$ Biết lò xo đang ở trạng thái tự nhiên và dây treo không nhiễm từ. Cho độ cứng của lò xo là 10 N/m.
 Hình: de/hinh/thithu-le-hoan-thanhhoa-h11.png
 a) Dòng điện chạy qua đoạn dây dẫn AB khi đó có chiều từ A đến B. (Đ)
 b) Cường độ dòng điện chạy qua đoạn dây dẫn AB khi đó là 4 A. (Đ)
@@ -209,7 +209,7 @@ $$\Delta\ell = \frac{mg + BI\ell}{2k} = \frac{0,015 \cdot 10 + 0,15 \cdot 4 \cdo
 
 Câu 4. Hạt nhân $_{92}^{235}\text{U}$ hấp thụ một neutron nhiệt rồi vỡ ra thành hai hạt nhân $_{}^{95}\text{X}$ và $_{55}^{137}\text{Cs}$ kèm theo giải phóng một số hạt neutron mới. Biết rằng tổng khối lượng các hạt tương tác lớn hơn tổng khối lượng các hạt sản phẩm là 0,182 amu. Cho 1 amu·$c^{2}$= 931,5 MeV.
 a) Đây là quá trình nhiệt hạch do tỏa ra năng lượng nhiệt rất lớn. (S)
-b) Hạt nhân X là rubidium $_{37}^{95}\text{Rb}\text{.}$ (Đ)
+b) Hạt nhân X là rubidium $_{37}^{95}\text{Rb}.$ (Đ)
 c) Quá trình này giải phóng kèm theo 3 hạt neutron mới. (S)
 d) Năng lượng tỏa ra sau phản ứng là 169,533 MeV. (Đ)
 Lời giải: a) Sai: Hạt nhân nặng uranium vỡ thành hai hạt nhân nhẹ hơn. Đó là phản ứng phân hạch.
@@ -220,8 +220,8 @@ $$W = 0,182 \cdot 931,5 = 169,533\, MeV.$$
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Xét một nhiệt kế sử dụng hai thang đo khác nhau với cách chọn mốc như sau:
-Thang đo Celsius (nhiệt độ kí hiệu $t\text{,}$ có đơn vị °C) chỉ vạch 0 °C ứng với điểm nước đá tinh khiết đang tan ở áp suất 1 atm và chỉ 100 °C ứng với điểm nước tinh khiết đang sôi ở áp suất 1 atm.
-Thang đo Y (nhiệt độ kí hiệu $T_{Y}\text{,}$ có đơn vị °Y) chỉ vạch −20 °Y ứng với điểm nước đá tinh khiết đang tan ở áp suất 1 atm và chỉ 180 °Y ứng với điểm nước tinh khiết đang sôi ở áp suất 1 atm.
+Thang đo Celsius (nhiệt độ kí hiệu $t,$ có đơn vị °C) chỉ vạch 0 °C ứng với điểm nước đá tinh khiết đang tan ở áp suất 1 atm và chỉ 100 °C ứng với điểm nước tinh khiết đang sôi ở áp suất 1 atm.
+Thang đo Y (nhiệt độ kí hiệu $T_{Y},$ có đơn vị °Y) chỉ vạch −20 °Y ứng với điểm nước đá tinh khiết đang tan ở áp suất 1 atm và chỉ 180 °Y ứng với điểm nước tinh khiết đang sôi ở áp suất 1 atm.
 Ở nhiệt độ bao nhiêu °C thì số chỉ trên hai thang đo cùng giá trị?
 Đáp án: 20
 Lời giải: Gọi $t$ và $T_{Y}$ là các số chỉ trên hai thang đo. Hai thang chia tuyến tính, nên độ tăng giữa các mốc tỉ lệ với độ tăng của số chỉ:

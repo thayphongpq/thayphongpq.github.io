@@ -1,0 +1,207 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT LẦN 1 - VẬT LÍ 12 - SỞ GD&ĐT HÀ TĨNH
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo mô hình động học phân tử về cấu tạo chất, phát biểu nào sau đây đúng?
+A. Khoảng cách giữa các phân tử luôn lớn hơn kích thước của bản thân phân tử trong mọi thể.
+B. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử và chúng luôn đứng yên ở mọi nhiệt độ.
+*C. Các phân tử chuyển động hỗn loạn không ngừng và chuyển động này càng nhanh thì nhiệt độ của vật càng cao.
+D. Giữa các phân tử chỉ có lực hút, không có lực đẩy.
+Lời giải: Các phân tử luôn chuyển động nhiệt hỗn loạn. Nhiệt độ tăng thì mức độ chuyển động nhiệt tăng.
+
+Câu 2. Khi so sánh cấu trúc vi mô của chất rắn, chất lỏng và chất khí ở cùng điều kiện, nhận định nào sau đây đúng?
+*A. Chất rắn có các phân tử dao động quanh vị trí cân bằng xác định và lực tương tác phân tử mạnh.
+B. Chất khí có lực tương tác phân tử mạnh nhất nên giữ được thể tích riêng xác định.
+C. Chất khí có thể tích riêng xác định nhưng không có hình dạng riêng.
+D. Chất lỏng có các phân tử sắp xếp có trật tự xa chặt chẽ như tinh thể rắn.
+Lời giải: Trong chất rắn, các hạt dao động quanh vị trí cân bằng xác định do tương tác giữa các hạt mạnh.
+
+Câu 3. Khi so sánh với chất rắn và chất lỏng, lực tương tác giữa các phân tử khí ở điều kiện thường rất yếu là do:
+*A. khoảng cách giữa các phân tử khí rất lớn so với kích thước của chúng.
+B. khối lượng của mỗi phân tử khí luôn bằng không.
+C. các phân tử khí không bao giờ va chạm với nhau.
+D. chất khí luôn có nhiệt độ thấp hơn chất rắn và chất lỏng.
+Lời giải: Phân tử khí ở cách xa nhau so với kích thước của chúng, nên tương tác ngoài thời gian va chạm rất yếu.
+
+Câu 4. Trong quá trình biến đổi đẳng áp của một lượng khí xác định theo định luật Charles, đại lượng nào sau đây được giữ không đổi?
+*A. Áp suất của lượng khí.
+B. Thể tích của lượng khí.
+C. Mật độ phân tử của lượng khí.
+D. Nhiệt độ tuyệt đối của lượng khí.
+Lời giải: Đẳng áp nghĩa là áp suất không đổi. Định luật Charles khi đó cho $V/T$ không đổi.
+
+Câu 5. Nhiệt nóng chảy riêng của một chất rắn kết tinh cho biết nhiệt lượng cần cung cấp cho 1 kg chất đó để:
+A. hóa hơi hoàn toàn ở nhiệt độ thường.
+*B. chuyển hoàn toàn từ thể rắn sang thể lỏng ở nhiệt độ nóng chảy.
+C. tăng nhiệt độ thêm 1 K ở thể rắn.
+D. chuyển hoàn toàn từ thể lỏng sang thể khí ở nhiệt độ không đổi.
+Lời giải: Ở nhiệt độ nóng chảy, nhiệt lượng để làm nóng chảy hoàn toàn khối lượng $m$ là $Q = \lambda m$.
+
+Câu 6. Nhiệt độ của một vật là đại lượng vật lí đặc trưng cho:
+A. áp suất khí quyển tại nơi đặt vật.
+*B. mức độ chuyển động nhiệt hỗn loạn của các phân tử cấu tạo nên vật.
+C. khả năng dẫn điện tốt hay kém của vật.
+D. tổng khối lượng của tất cả các phân tử trong vật.
+Lời giải: Nhiệt độ đặc trưng cho mức độ chuyển động nhiệt hỗn loạn của các phân tử.
+
+Câu 7. Theo quy ước của định luật I nhiệt động lực học, phát biểu nào sau đây đúng?
+A. Vật truyền nhiệt cho môi trường thì nhiệt lượng có giá trị dương.
+B. Vật sinh công ra môi trường thì công luôn có giá trị dương.
+C. Độ biến thiên nội năng luôn bằng không khi vật trao đổi nhiệt.
+*D. Vật nhận nhiệt lượng thì nhiệt lượng có giá trị dương.
+Lời giải: Với quy ước $\Delta U = Q + A$, vật nhận nhiệt thì $Q > 0$, vật nhận công thì $A > 0$.
+
+Câu 8. Theo mô hình động học phân tử chất khí, nguyên nhân trực tiếp gây ra áp suất của chất khí lên thành bình chứa là do:
+*A. các phân tử khí chuyển động hỗn loạn va chạm liên tục lên thành bình.
+B. lực hấp dẫn của Trái Đất tác dụng lên toàn bộ khối khí.
+C. các phân tử khí đứng yên ép chặt vào nhau dưới đáy bình.
+D. lực đẩy tĩnh điện giữa các thành bình đối diện nhau.
+Lời giải: Va chạm liên tục làm phân tử truyền động lượng cho thành bình, tạo áp suất.
+
+Câu 9. Nhiệt hóa hơi riêng của một chất lỏng cho biết nhiệt lượng cần cung cấp cho 1 kg chất đó để:
+A. nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+B. tăng nhiệt độ thêm 1 °C ở thể lỏng.
+*C. hóa hơi hoàn toàn ở nhiệt độ không đổi (nhiệt độ sôi).
+D. đông đặc hoàn toàn ở nhiệt độ đông đặc.
+Lời giải: Nhiệt hóa hơi riêng là nhiệt lượng để hóa hơi hoàn toàn 1 kg chất lỏng ở nhiệt độ sôi.
+
+Câu 10. Khi xét động năng tịnh tiến trung bình của các phân tử khí lí tưởng ở trạng thái cân bằng nhiệt, nhận định nào sau đây đúng?
+*A. Động năng tịnh tiến trung bình của phân tử tỉ lệ thuận với nhiệt độ tuyệt đối của khối khí.
+B. Ở cùng một nhiệt độ, phân tử khí có khối lượng lớn hơn luôn có động năng tịnh tiến trung bình lớn hơn.
+C. Động năng tịnh tiến trung bình của phân tử chỉ phụ thuộc vào thể tích bình chứa mà không phụ thuộc nhiệt độ.
+D. Động năng tịnh tiến trung bình của phân tử không thay đổi khi đun nóng đẳng tích khối khí.
+Lời giải: Động năng tịnh tiến trung bình là $\overline{E} = 3kT/2$, tỉ lệ thuận với nhiệt độ tuyệt đối.
+
+Câu 11. Trong các cách sau đây, cách nào làm thay đổi nội năng của một vật?
+A. Nội năng của một vật luôn không đổi trong mọi quá trình vật lí.
+B. Chỉ có thể làm thay đổi nội năng bằng cách đun nóng vật.
+C. Chỉ có thể làm thay đổi nội năng bằng cách tác dụng lực làm vật biến dạng.
+*D. Có thể làm thay đổi nội năng bằng cách thực hiện công hoặc truyền nhiệt.
+Lời giải: Cả truyền nhiệt và thực hiện công đều có thể làm biến đổi nội năng.
+
+Câu 12. Nhiệt dung riêng của một chất cho biết nhiệt lượng cần truyền cho 1 kg chất đó để:
+*A. tăng nhiệt độ thêm 1 K (hoặc 1 °C).
+B. hóa hơi hoàn toàn ở nhiệt độ sôi.
+C. giảm thể tích đi một nửa ở áp suất không đổi.
+D. nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+Lời giải: Từ $Q = mc\Delta T$, nhiệt dung riêng là nhiệt lượng để làm 1 kg chất tăng thêm 1 K.
+
+Câu 13. Trạng thái của một lượng khí xác định được đặc trưng đầy đủ bởi tập hợp ba thông số nào sau đây?
+A. Khối lượng, chiều dài và thời gian.
+B. Khối lượng riêng, nhiệt dung riêng và áp suất.
+*C. Thể tích, áp suất và nhiệt độ tuyệt đối.
+D. Vận tốc, gia tốc và nhiệt độ tuyệt đối.
+Lời giải: Với lượng khí đã xác định, ba thông số trạng thái là thể tích, áp suất và nhiệt độ tuyệt đối.
+
+Câu 14. Các định luật chất khí và phương trình trạng thái của khí lí tưởng phản ánh chính xác nhất hành vi của khí thực trong điều kiện nào sau đây?
+*A. Áp suất không quá lớn và nhiệt độ không quá thấp.
+B. Khí đang ở trạng thái sắp hóa lỏng hoàn toàn.
+C. Áp suất rất lớn và nhiệt độ rất thấp.
+D. Bình chứa khí liên tục bị rò rỉ ra môi trường bên ngoài.
+Lời giải: Áp suất vừa phải và nhiệt độ đủ cao giúp khí loãng, tương tác phân tử yếu và mô hình khí lí tưởng phù hợp.
+
+Câu 15. Theo định luật Boyle, đối với một lượng khí xác định ở nhiệt độ không đổi, khi thể tích của khí tăng lên thì áp suất của khí sẽ:
+A. tăng tỉ lệ thuận với bình phương thể tích.
+B. tăng tỉ lệ thuận với thể tích.
+C. luôn giữ nguyên không đổi.
+*D. giảm tỉ lệ nghịch với thể tích.
+Lời giải: Theo Boyle, khi nhiệt độ không đổi thì $pV$ không đổi, nên $p$ tỉ lệ nghịch với $V$.
+
+Câu 16. Trong mô hình khí lí tưởng, phát biểu nào sau đây đúng?
+A. Giữa các phân tử khí luôn tồn tại lực hút tĩnh điện rất mạnh ngay cả khi ở xa nhau.
+B. Các phân tử khí có kích thước đáng kể so với thể tích bình chứa.
+C. Các phân tử khí luôn chuyển động có trật tự thành từng lớp song song với nhau.
+*D. Va chạm giữa các phân tử khí với nhau và với thành bình là va chạm hoàn toàn đàn hồi.
+Lời giải: Mô hình khí lí tưởng coi va chạm giữa các phân tử và với thành bình là hoàn toàn đàn hồi.
+
+Câu 17. Chuyển động Brown của các hạt khói lơ lửng trong không khí chứng tỏ điều gì về các phân tử khí?
+*A. Các phân tử khí luôn chuyển động hỗn loạn không ngừng và va chạm với hạt khói từ mọi phía.
+B. Các phân tử khí đứng yên tại các vị trí cân bằng xác định.
+C. Các phân tử khí luôn chuyển động thẳng đều theo một phương xác định.
+D. Giữa các phân tử khí chỉ tồn tại lực hút mà không có lực đẩy.
+Lời giải: Hạt khói giật theo nhiều hướng do chịu các va chạm không cân bằng từ những phân tử khí đang chuyển động.
+
+Câu 18. Nội năng của một vật là:
+A. phần cơ năng do vật chuyển động tịnh tiến so với mặt đất.
+B. tổng nhiệt lượng mà vật nhận được trong quá trình truyền nhiệt.
+*C. tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+D. năng lượng chỉ xuất hiện khi nhiệt độ của vật cao hơn nhiệt độ môi trường.
+Lời giải: Nội năng gồm động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trong lịch sử vật lí nhiệt, quan niệm về "chất nhiệt" (một dạng chất lỏng vô hình không khối lượng truyền từ vật nóng sang vật lạnh) từng được nhiều nhà khoa học nổi tiếng sử dụng và được công nhận rộng rãi trong thời gian dài, trước khi bị các thí nghiệm về chuyển hóa công -- nhiệt (như thí nghiệm của Rumford, Joule) bác bỏ trong nhiều trường hợp để nhường chỗ cho mô hình động học phân tử. Từ tiến trình khoa học trên, hãy đánh giá các nhận định sau:
+a) Một nhận định khoa học dù do các nhà khoa học uy tín đưa ra và tồn tại lâu dài vẫn có thể bị bác bỏ hoặc giới hạn phạm vi áp dụng khi xuất hiện kết quả thí nghiệm mâu thuẫn. (Đ)
+b) Việc một mô hình cũ bị thí nghiệm phản bác đồng nghĩa với việc toàn bộ quá trình nghiên cứu và số liệu thực nghiệm trước đó đều không có giá trị khoa học. (S)
+c) Thí nghiệm là căn cứ thực tiễn giúp kiểm tra tính đúng đắn của giả thuyết và phát hiện những trường hợp mà mô hình hiện tại chưa giải thích thỏa đáng. (Đ)
+d) Tiến trình phát triển của khoa học diễn ra theo hướng hoàn thiện và thay thế mô hình cũ bằng mô hình mới có sức khái quát cao hơn, giải thích được cả các hiện tượng cũ và các trường hợp thực nghiệm mới. (Đ)
+Lời giải: a) Đúng: Kết quả thực nghiệm có thể bác bỏ hoặc giới hạn phạm vi áp dụng của một mô hình.
+b) Sai: Các số liệu quan sát đáng tin cậy vẫn có giá trị, dù cách giải thích cũ bị thay thế.
+c) Đúng: Thí nghiệm kiểm tra dự đoán và chỉ ra những hiện tượng giả thuyết chưa giải thích được.
+d) Đúng: Mô hình mới phải giải thích được các kết quả đáng tin cậy đã biết và các kết quả mới có liên quan.
+
+Câu 2. Hệ thống giám sát áp suất lốp điện tử (TPMS) trên các dòng xe ô tô hiện đại sử dụng cảm biến gắn bên trong mỗi bánh xe để đo trực tiếp áp suất và nhiệt độ của khối khí bên trong lốp, giúp cảnh báo kịp thời cho người lái khi lốp non hơi hoặc quá căng.
+Một chiếc xe du lịch có thể tích khí bên trong mỗi lốp là V = 35,0 lít (coi như không đổi khi lốp đã căng). Trước khi khởi hành vào buổi sáng ở nhiệt độ t$_{1}$ = 27 °C, màn hình TPMS hiển thị áp suất tuyệt đối của khí trong lốp là p$_{1}$ = 240 kPa. Sau khi xe chạy liên tục trên đường cao tốc, ma sát với mặt đường làm nhiệt độ khí trong lốp tăng lên đến t$_{2}$ = 57 °C. Coi không khí trong lốp là khí lí tưởng và lấy T(K) = t(°C) + 273, hằng số khí lí tưởng R = 8,31 J/(mol·K).
+Hãy đánh giá các nhận định sau:
+a) Khi nhiệt độ khí trong lốp tăng lên, tốc độ chuyển động nhiệt trung bình của các phân tử khí tăng nên tần suất và lực va chạm của chúng lên thành trong của lốp tăng lên. (Đ)
+b) Ở cùng một nhiệt độ trong lốp xe, các phân tử khí oxygen (O$_{2}$) có động năng tịnh tiến trung bình lớn hơn các phân tử khí nitrogen (N$_{2}$) vì khối lượng phân tử lớn hơn. (S)
+c) Khi nhiệt độ khí trong lốp đạt 57 °C (và chưa xả bớt khí), áp suất tuyệt đối của khí trong lốp lúc này bằng 264 kPa. (Đ)
+d) Để đưa áp suất trong lốp trở về đúng mức tiêu chuẩn 240 kPa ngay khi nhiệt độ khí vẫn đang ở 57 °C, người lái mở van xả bớt một lượng khí ra ngoài. Số mol khí đã thoát ra khỏi lốp xấp xỉ 0,31 mol. (Đ)
+Lời giải: a) Đúng: Khí nóng hơn làm phân tử chạy nhanh hơn. Ở cùng thể tích, phân tử đập vào thành thường xuyên hơn và truyền nhiều động lượng hơn mỗi lần.
+b) Sai: Ở cùng nhiệt độ, cả hai loại phân tử có cùng động năng tịnh tiến trung bình $3kT/2$.
+c) Đúng: Chưa xả khí nên lượng khí và thể tích cố định. $p_{2} = p_{1}T_{2}/T_{1} = 240 \cdot 330/300 = 264$ kPa.
+d) Đúng: Ở 330 K, giảm áp suất từ 264 xuống 240 kPa ứng với số mol thoát ra là $\Delta n = (264 - 240) \cdot 10^{3} \cdot 0,035/(8,31 \cdot 330) \approx 0,31$ mol.
+
+Câu 3. Một ấm điện cung cấp nhiệt lượng ổn định với công suất tỏa nhiệt truyền cho nước là P = 1,5 kW. Người ta dùng ấm này đun 0,50 kg nước có nhiệt dung riêng c = 4200 J/(kg·K) từ nhiệt độ ban đầu 20 °C.
+a) Nhiệt lượng nước nhận được khi đun làm tăng mức độ chuyển động nhiệt hỗn loạn của các phân tử nước. (Đ)
+b) Nếu tăng khối lượng nước lên gấp đôi thì nhiệt dung riêng của nước cũng tăng lên gấp đôi. (S)
+c) Để làm nhiệt độ của 0,50 kg nước này tăng thêm 10 °C, nhiệt lượng cần truyền cho nước theo đúng quy tắc chữ số có nghĩa là 21,0 kJ. (S)
+d) Nếu toàn bộ nhiệt lượng của ấm truyền cho lượng nước trên trong 28 s thì nhiệt độ của nước tăng thêm 20 °C. (Đ)
+Lời giải: a) Đúng: Nước nóng lên nên mức độ chuyển động nhiệt của các phân tử tăng.
+b) Sai: Nhiệt dung riêng là đặc tính của nước. Khi khối lượng gấp đôi, nhiệt dung của cả lượng nước mới gấp đôi.
+c) Sai: $Q = 0,50 \cdot 4200 \cdot 10 = 21000$ J. Phép tính có thể ghi $2,1 \cdot 10^{4}$ J theo hai chữ số có nghĩa của khối lượng. Viết 21,0 kJ thể hiện ba chữ số có nghĩa.
+d) Đúng: $\Delta T = Pt/(mc) = 1500 \cdot 28/(0,50 \cdot 4200) = 20$ °C.
+
+Câu 4. Một nhóm học sinh tiến hành thí nghiệm khảo sát mối liên hệ giữa áp suất p và thể tích V của một lượng khí lí tưởng xác định ở nhiệt độ phòng t = 27 °C. Trước khi đo, nhóm đưa ra giả thuyết: "Trong quá trình biến đổi đẳng nhiệt, tích của áp suất và thể tích (pV) của một lượng khí xác định luôn giữ giá trị không đổi trong giới hạn sai số phép đo khoảng 2%." Nhóm sử dụng xilanh có chia độ thể tích gắn với áp kế điện tử và thu được bảng số liệu sau:
+Lấy hằng số khí lí tưởng R = 8,31 J/(mol·K) và T(K) = t(°C) + 273. Từ thí nghiệm trên, hãy đánh giá các nhận định sau:
+a) Để đảm bảo quá trình biến đổi của khối khí trong xilanh là đẳng nhiệt, học sinh cần dịch chuyển pít-tông từ từ và giữ kín xilanh để lượng khí không thoát ra ngoài. (Đ)
+b) Từ kết quả tính toán trên cả 4 lần đo, tích pV của khối khí luôn nằm trong giới hạn sai số 2% nên bộ số liệu thí nghiệm hoàn toàn khẳng định giả thuyết ban đầu của nhóm. (S)
+c) Tại trạng thái ở lần đo thứ nhất, lượng khí chứa trong xilanh có số mol xấp xỉ 1,60 × 10$^{−3}$ mol. (Đ)
+d) Sự sai lệch số liệu ở các lần nén sau (lần 3 và lần 4) so với quy luật đẳng nhiệt là do khi nén nhanh pít-tông, khối khí thực hiện công ra bên ngoài nên nhiệt độ của khí giảm xuống. (S)
+Lời giải: a) Đúng: Dịch pít-tông từ từ để khí trao đổi nhiệt với phòng. Giữ kín xilanh để số mol khí không đổi.
+b) Sai: Tích $pV$ ở bốn lần đo là 4,00 J, 4,00 J, 4,125 J và 4,40 J. Lần 3 và 4 lệch khoảng 3,1% và 10% so với lần 1, đều quá 2%.
+c) Đúng: $n = pV/(RT) = 4,00/(8,31 \cdot 300) \approx 1,60 \cdot 10^{- 3}$ mol.
+d) Sai: Khi nén nhanh, khí nhận công. Nếu nhiệt chưa kịp thoát ra ngoài, nhiệt độ tăng, làm $pV$ lớn hơn giá trị đẳng nhiệt.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Sử dụng thông tin sau cho Câu 1, Câu 2 và Câu 3: Trong ngành khí tượng thủy văn, bóng thám không là một quả bóng cao su đàn hồi lớn được bơm khí nhẹ mang theo thiết bị đo chuyên dụng thả lên tầng cao khí quyển để thu thập dữ liệu phục vụ dự báo thời tiết.
+Động năng tịnh tiến trung bình của mỗi phân tử khí hydrogen bên trong quả bóng tại độ cao h bằng bao nhiêu zJ (zeptojoule, với 1 zJ = 10 $^{−21}$ J)? (Kết quả làm tròn theo đúng quy tắc chữ số có nghĩa).
+Đáp án: 4,56
+Lời giải: Nhiệt độ tại độ cao h là $T_{2} = 220$ K. Dùng $k = R/N_{A}$, ta được $\overline{E} = 3RT_{2}/(2N_{A}) = 3 \cdot 8,31 \cdot 220/(2 \cdot 6,02 \cdot 10^{23}) \approx 4,56 \cdot 10^{- 21}$ J. Đổi sang zJ được 4,56 zJ.
+Đáp số 4,56 zJ
+
+Câu 2. Sử dụng thông tin sau cho Câu 1, Câu 2 và Câu 3: Trong ngành khí tượng thủy văn, bóng thám không là một quả bóng cao su đàn hồi lớn được bơm khí nhẹ mang theo thiết bị đo chuyên dụng thả lên tầng cao khí quyển để thu thập dữ liệu phục vụ dự báo thời tiết.
+Thể tích của quả bóng thám không khi bay lên đến độ cao h bằng bao nhiêu m$^{3}$? (Kết quả làm tròn theo đúng quy tắc chữ số có nghĩa).
+Đáp án: 91,7
+Lời giải: Số mol không đổi nên $p_{1}V_{1}/T_{1} = p_{2}V_{2}/T_{2}$. Do đó $V_{2} = 15,0 \cdot 100 \cdot 220/(12,0 \cdot 300) \approx 91,7$ m³.
+Đáp số 91,7 m³
+
+Câu 3. Sử dụng thông tin sau cho Câu 1, Câu 2 và Câu 3: Trong ngành khí tượng thủy văn, bóng thám không là một quả bóng cao su đàn hồi lớn được bơm khí nhẹ mang theo thiết bị đo chuyên dụng thả lên tầng cao khí quyển để thu thập dữ liệu phục vụ dự báo thời tiết.
+Tốc độ căn quân phương của các phân tử khí hydrogen bên trong quả bóng tại độ cao h (được xác định bằng căn bậc hai của trung bình bình phương tốc độ chuyển động nhiệt của phân tử) bằng bao nhiêu km/s? (Kết quả làm tròn theo đúng quy tắc chữ số có nghĩa).
+Đáp án: 1,65
+Lời giải: Với $M = 2,02 \cdot 10^{- 3}$ kg/mol, tốc độ căn quân phương là $v_{rms} = \sqrt{3RT_{2}/M} = \sqrt{3 \cdot 8,31 \cdot 220/(2,02 \cdot 10^{- 3})} \approx 1648$ m/s. Đổi và làm tròn được 1,65 km/s.
+Đáp số 1,65 km/s
+
+Câu 4. Trong một thí nghiệm đo nhiệt nóng chảy riêng của nước đá, người ta dùng một dây nung điện có công suất tỏa nhiệt truyền cho nước đá là P = 120 W để làm nóng chảy hoàn toàn 0,25 kg nước đá tinh khiết đang ở 0,0 °C. Thời gian kể từ lúc bắt đầu cấp nhiệt đến khi toàn bộ nước đá vừa chuyển hoàn toàn thành nước ở 0,0 °C là 705 s. Nhiệt nóng chảy riêng của nước đá xác định được trong thí nghiệm này bằng bao nhiêu MJ/kg? (Kết quả làm tròn theo đúng quy tắc chữ số có nghĩa).
+Đáp án: 0,34
+Lời giải: Đá ở sẵn 0 °C nên điện năng chỉ dùng để làm tan đá. $\lambda = Pt/m = 120 \cdot 705/0,25 = 338400$ J/kg, làm tròn hai chữ số có nghĩa được 0,34 MJ/kg.
+Đáp số 0,34 MJ/kg
+
+Câu 5. Dùng một bếp điện có công suất tỏa nhiệt truyền cho nước là P = 1,5 kW để đun 0,80 kg nước có nhiệt độ ban đầu 25 °C đến nhiệt độ sôi 100 °C, sau đó tiếp tục đun cho đến khi một phần nước hóa hơi ở 100 °C. Biết nhiệt dung riêng của nước là c = 4,2 kJ/(kg·K), nhiệt hóa hơi riêng của nước ở 100 °C là L = 2,3 MJ/kg và tổng thời gian đun kể từ lúc bắt đầu đến khi ngừng đun là 320 s. Khối lượng nước đã hóa hơi trong quá trình này bằng bao nhiêu kg? (Kết quả làm tròn theo đúng quy tắc chữ số có nghĩa).
+Đáp án: 0,099
+Lời giải: Điện năng truyền vào là $Pt = 1,5 \cdot 320 = 480$ kJ. Để nước tới 100 °C cần $Q_{1} = 0,80 \cdot 4,2 \cdot (100 - 25) = 252$ kJ. Phần 228 kJ dùng hóa hơi, nên $m_{h} = 228/2300 \approx 0,099$ kg.
+Đáp số 0,099 kg
+
+Câu 6. Một cảm biến nhiệt độ dùng trong phòng thí nghiệm ghi nhận nhiệt độ của một mẫu chất lỏng là 150 K. Lấy mối liên hệ giữa thang nhiệt độ Kelvin và thang nhiệt độ Celsius là T(K) = t(°C) + 273. Nhiệt độ của mẫu chất lỏng này theo thang Celsius bằng bao nhiêu °C?
+Đáp án: -123
+Lời giải: Đổi từ thang Kelvin sang Celsius theo công thức đề cho: $t = T - 273 = 150 - 273 = - 123$ °C.
+Đáp số −123 °C

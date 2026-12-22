@@ -17,10 +17,10 @@ D. Truyền thẳng và hoàn toàn không bị hấp thụ bởi các vật li�
 Lời giải: Tia X xuyên qua hành lí và bị các vật liệu làm suy giảm khác nhau. Đầu thu ghi cường độ tia X truyền qua để tạo ảnh có độ tương phản giữa các vật bên trong.
 
 Câu 3. Truyền một nhiệt lượng $Q$ cho $m$ (kg) một chất rắn làm nhiệt độ của nó tăng lên một lượng là $\Delta t$ (không làm nó chuyển sang thể lỏng). Nhiệt dung riêng của chất này là
-*A. $\frac{Q}{m \cdot \Delta t}\text{.}$
-B. $\frac{Q \cdot \Delta t}{m}\text{.}$
-C. $\frac{Q \cdot m}{\Delta t}\text{.}$
-D. $\frac{m \cdot \Delta t}{Q}\text{.}$
+*A. $\frac{Q}{m \cdot \Delta t}.$
+B. $\frac{Q \cdot \Delta t}{m}.$
+C. $\frac{Q \cdot m}{\Delta t}.$
+D. $\frac{m \cdot \Delta t}{Q}.$
 Lời giải: Chất rắn tăng nhiệt độ mà chưa chuyển thể, nên $Q = mc\Delta t$. Chia hai vế cho $m\Delta t$, được
 $$c = \frac{Q}{m\Delta t}.$$
 
@@ -56,11 +56,11 @@ C. khi thể tích giảm 2 lần, nhiệt độ giảm 4 lần.
 D. khi thể tích tăng, nhiệt độ không đổi.
 Lời giải: Từ $pV = nRT$, khi áp suất và số mol không đổi ta có $V/T = nR/p$ không đổi. Do đó thể tích tỉ lệ thuận với nhiệt độ tuyệt đối $T$, đo bằng kelvin.
 
-Câu 8. Một khối khí lí tưởng gồm $n$ mol khí ở nhiệt độ tuyệt đối $T$ và có thể tích $V\text{.}$ Áp suất $p$ của khối khí này tác dụng lên thành bình được tính bằng biểu thức nào sau đây?
-A. $p = \frac{V}{nRT}\text{.}$
-B. $p = \frac{RT}{nV}\text{.}$
-C. $p = \frac{nV}{RT}\text{.}$
-*D. $p = \frac{nRT}{V}\text{.}$
+Câu 8. Một khối khí lí tưởng gồm $n$ mol khí ở nhiệt độ tuyệt đối $T$ và có thể tích $V.$ Áp suất $p$ của khối khí này tác dụng lên thành bình được tính bằng biểu thức nào sau đây?
+A. $p = \frac{V}{nRT}.$
+B. $p = \frac{RT}{nV}.$
+C. $p = \frac{nV}{RT}.$
+*D. $p = \frac{nRT}{V}.$
 Lời giải: Từ phương trình trạng thái khí lí tưởng $pV = nRT$, chia hai vế cho $V$ thu được
 $$p = \frac{nRT}{V}.$$
 
@@ -78,11 +78,11 @@ C. Khoảng cách trung bình giữa các phân tử trong khối khí không đ
 D. Nhiệt độ của khối khí giảm.
 Lời giải: Mật độ phân tử là $N/V$. Khí giãn nở nên $V$ tăng, còn số phân tử $N$ giữ nguyên. Vì vậy mật độ phân tử giảm.
 
-Câu 11. Để làm bay hơi một chất có khối lượng $m$ ở nhiệt độ sôi, cần cung cấp một nhiệt lượng $Q\text{.}$ Nhiệt hóa hơi riêng của chất đó được xác định bởi
-A. $L = Q \cdot m\text{.}$
-B. $L = \frac{m}{Q}\text{.}$
-*C. $L = \frac{Q}{m}\text{.}$
-D. $L = Q + m\text{.}$
+Câu 11. Để làm bay hơi một chất có khối lượng $m$ ở nhiệt độ sôi, cần cung cấp một nhiệt lượng $Q.$ Nhiệt hóa hơi riêng của chất đó được xác định bởi
+A. $L = Q \cdot m.$
+B. $L = \frac{m}{Q}.$
+*C. $L = \frac{Q}{m}.$
+D. $L = Q + m.$
 Lời giải: Nhiệt lượng dùng để hóa hơi hoàn toàn khối lượng $m$ ở nhiệt độ sôi là $Q = mL$. Suy ra
 $$L = \frac{Q}{m}.$$
 
@@ -123,10 +123,10 @@ Hình: de/hinh/thithu-chuyen-phan-boi-chau-h2.jpeg
 A. Băng khô thăng hoa giải phóng khí $\text{CO}_{2}$ màu trắng lơ lửng trên mặt sàn.
 *B. Băng khô thăng hoa thu nhiệt mạnh, làm hơi nước xung quanh ngưng tụ thành các hạt nước nhỏ li ti.
 C. Băng khô bị nóng chảy nhanh chóng tạo ra chất lỏng màu trắng.
-D. Băng khô thăng hoa thành khí $\text{CO}_{2}\text{,}$ khí này ngưng tụ tạo thành mây mù.
+D. Băng khô thăng hoa thành khí $\text{CO}_{2},$ khí này ngưng tụ tạo thành mây mù.
 Lời giải: Băng khô thăng hoa và thu nhiệt, làm vùng không khí xung quanh lạnh đi. Hơi nước ngưng tụ thành các giọt nhỏ li ti, tạo lớp sương trắng nhìn thấy được.
 
-Câu 17. Gọi $p\text{,}$ $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lý tưởng xác định. Công thức nào sau đây mô tả đúng định luật Boyle?
+Câu 17. Gọi $p,$ $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lý tưởng xác định. Công thức nào sau đây mô tả đúng định luật Boyle?
 A. $\frac{V}{T} =$ hằng số.
 B. $\frac{p}{T} =$ hằng số.
 C. $VT =$ hằng số.
@@ -173,7 +173,7 @@ Thí nghiệm đã được tiến hành qua hai giai đoạn và được tóm 
 Ở cả hai giai đoạn, coi nhiệt lượng do các phần bên trong NLK hấp thụ tỉ lệ với độ tăng nhiệt độ, nhiệt lượng từ trong NLK truyền ra ngoài môi trường là không đáng kể và bỏ qua các ảnh hưởng khác.
 Hình: de/hinh/thithu-chuyen-phan-boi-chau-h5.jpeg
 a) Để giảm thiểu sai số do sự bay hơi của nước, thí nghiệm cần được tiến hành ở nhiệt độ thấp hơn nhiều so với nhiệt độ sôi của nước. (Đ)
-b) Nhiệt lượng mà nước hấp thụ được trong Giai đoạn 1 là $P_{1}t_{1}\text{.}$ (S)
+b) Nhiệt lượng mà nước hấp thụ được trong Giai đoạn 1 là $P_{1}t_{1}.$ (S)
 c) Nhiệt dung riêng của nước được xác định qua thí nghiệm trên có giá trị bằng 4200 J/(kg·K). (Đ)
 d) Kết quả thí nghiệm chứng tỏ nhận định của nhóm học sinh là đúng. (Đ)
 Lời giải: Gọi $C_{NLK}$ là nhiệt dung của các phần bên trong nhiệt lượng kế cùng nóng lên với nước. Bỏ qua nhiệt truyền ra môi trường, cân bằng năng lượng ở mỗi giai đoạn là

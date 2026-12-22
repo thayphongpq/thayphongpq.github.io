@@ -1,0 +1,222 @@
+ĐỀ KHẢO SÁT VẬT LÍ 12 - TRƯỜNG THPT NGÔ SĨ LIÊN - BẮC NINH
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hình vẽ mô tả chuyển động phân tử ở các thể khác nhau. Hình cầu là phân tử, mũi tên là hướng chuyển động của phân tử. Hình vẽ mô tả chuyển động phân tử tương ứng với thể rắn, thể lỏng và thể khí lần lượt là:
+Hình: de/hinh/thithu-ngo-si-lien-bacninh-h1.jpeg
+A. (1), (2) và (3)
+*B. (2), (3) và (1)
+C. (3), (2) và (1)
+D. (2), (1) và (3)
+Lời giải: Hình b mô tả phân tử dao động quanh một vị trí cố định (rắn). Ở hình c, vị trí cân bằng có thể đổi (lỏng). Hình a mô tả chuyển động tự do theo từng đoạn giữa các va chạm (khí). Các nhãn a, b, c trên hình tương ứng với vị trí (1), (2), (3).
+
+Câu 2. Trong thí nghiệm xác định nhiệt nóng chảy riêng của nước đá bằng dây nung và nhiệt lượng kế, hai đại lượng chính cần đo đạc để tính toán kết quả là
+*A. điện năng cung cấp và khối lượng nước đá đã nóng chảy
+B. độ tăng nhiệt độ của nước đá và thời gian đun nóng
+C. nhiệt độ nóng chảy của nước đá và áp suất khí quyển tại nơi đo
+D. thể tích của khối nước đá ban đầu và nhiệt dung riêng của nước
+Lời giải: Khi đá ở nhiệt độ nóng chảy, $Q = m\lambda.$ Cần đo điện năng dùng để làm tan đá và khối lượng đá tan do nhận năng lượng ấy.
+
+Câu 3. Nội năng của một vật là
+*A. tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật
+B. tổng động năng và thế năng của vật khi chuyển động trong trọng trường
+C. nhiệt lượng mà vật tỏa ra hay thu vào trong quá trình truyền nhiệt
+D. năng lượng vật có được do chuyển động hỗn loạn của các electron
+Lời giải: Nội năng gồm động năng do chuyển động nhiệt và thế năng tương tác giữa các phân tử cấu tạo nên vật.
+
+Câu 4. Quá trình một chất chuyển từ thể lỏng sang thể rắn được gọi là
+A. sự nóng chảy
+*B. sự đông đặc
+C. sự hóa hơi
+D. sự ngưng tụ
+Lời giải: Sự đông đặc là quá trình chuyển từ thể lỏng sang thể rắn.
+
+Câu 5. Nguyên nhân gây ra chuyển động hỗn loạn của các hạt phấn hoa trong nước là do
+*A. các phân tử nước chuyển động hỗn loạn va chạm vào hạt phấn hoa từ mọi phía không cân bằng nhau
+B. các hạt phấn hoa là thực vật sống nên có khả năng tự bơi trong môi trường nước
+C. lực đẩy Archimedes (Ác-si-mét) tác dụng lên hạt phấn hoa thay đổi liên tục theo thời gian
+D. sự thay đổi nhiệt độ của nước làm thay đổi thể tích của các hạt phấn hoa
+Lời giải: Các phân tử nước va chạm với hạt phấn hoa từ nhiều phía. Các va chạm không cân bằng tức thời làm hạt đổi hướng liên tục.
+
+Câu 6. Trong suốt thời gian diễn ra quá trình nóng chảy (ở áp suất chuẩn), nhiệt độ của chất rắn kết tinh sẽ
+A. luôn tăng lên
+B. luôn giảm đi
+*C. không thay đổi
+D. biến thiên liên tục
+Lời giải: Ở áp suất chuẩn, nhiệt độ của chất rắn kết tinh giữ ở nhiệt độ nóng chảy trong suốt quá trình chuyển thể.
+
+Câu 7. Câu nào sau đây nói về truyền nhiệt và thực hiện công là không đúng?
+A. Thực hiện công là quá trình có thể làm thay đổi nội năng của vật
+B. Trong thực hiện công có sự chuyển hoá từ nội năng thành cơ năng và ngược lại
+C. Trong truyền nhiệt có sự truyền động năng từ phân tử này sang phân tử khác
+*D. Trong truyền nhiệt có sự chuyển hoá từ cơ năng sang nội năng và ngược lại.
+Lời giải: Truyền nhiệt là sự truyền năng lượng do chênh lệch nhiệt độ. Sự chuyển hóa giữa cơ năng và nội năng trong các phát biểu trên gắn với quá trình thực hiện công.
+
+Câu 8. Cho 20 g một chất ở thể rắn có nhiệt độ 70 °C vào 100 g một chất ở thể lỏng ở 20 °C. Cân bằng nhiệt đạt được ở 30 °C (không có sự chuyển thể). Nhiệt dung riêng của chất rắn này
+A. bằng nhiệt dung riêng của chất lỏng đã cho
+B. nhỏ hơn nhiệt dung riêng của chất lỏng đã cho
+*C. lớn hơn nhiệt dung riêng của chất lỏng đã cho
+D. có thể lớn hơn hoặc bằng nhiệt dung riêng của chất lỏng đã cho tuỳ thuộc vào chất liệu
+Lời giải: Vật rắn giảm $70 - 30 = 40\ \text{K},$ chất lỏng tăng $30 - 20 = 10\ \text{K}.$ Bỏ qua nhiệt trao đổi với bình và môi trường, cân bằng nhiệt cho
+$\frac{c_{r}}{c_{l}} = \frac{m_{l}(30 - 20)}{m_{r}(70 - 30)} = \frac{100 \cdot 10}{20 \cdot 40} = 1,25.$
+Vậy nhiệt dung riêng của chất rắn lớn hơn.
+
+Câu 9. Phương thức nào sau đây làm tăng nội năng của một vật chủ yếu bằng cách thực hiện công?
+*A. Cọ xát vật đó lên một bề mặt nhám
+B. Đặt vật đó vào trong tủ lạnh
+C. Phơi vật đó dưới ánh nắng Mặt Trời
+D. Nhúng vật đó vào một chậu nước nóng
+Lời giải: Khi cọ xát, công chống lại lực ma sát chuyển thành nội năng, làm vật nóng lên.
+
+Câu 10. Trong thang nhiệt độ Celsius, nhiệt độ đông đặc của nước tinh khiết ở áp suất tiêu chuẩn là
+*A. 0 °C
+B. 100 °C
+C. 273 °C
+D. 32 °C
+Lời giải: Nước tinh khiết đông đặc ở 0 °C tại áp suất tiêu chuẩn.
+
+Câu 11. Trong hệ (SI), đơn vị đo nhiệt độ là
+A. Celsius (°C)
+B. Fahrenheit (°F)
+*C. Kelvin (K)
+D. Rankine (°R)
+Lời giải: Kelvin, kí hiệu K, là đơn vị cơ bản của nhiệt độ nhiệt động lực học trong hệ SI.
+
+Câu 12. Sự truyền nhiệt tự nhiên giữa hai vật khi tiếp xúc với nhau xảy ra theo chiều nào?
+A. Từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn
+*B. Từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn
+C. Từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn
+D. Từ vật có khối lượng riêng lớn hơn sang vật có khối lượng riêng nhỏ hơn
+Lời giải: Khi hai vật tiếp xúc nhiệt, năng lượng tự truyền từ vật nóng hơn sang vật lạnh hơn.
+
+Câu 13. Để xác định nhiệt hóa hơi riêng của nước bằng ấm đun siêu tốc và cân điện tử, học sinh cần thực hiện các thao tác sau:
+(1) Đổ nước vào ấm, đặt lên cân và bật công tắc đun.
+(2) Ghi lại độ giảm khối lượng của nước sau khoảng thời gian $\Delta t$.
+(3) Khi nước sôi mạnh, mở nắp ấm và bấm đồng hồ đo thời gian $\Delta t$.
+(4) Tính toán kết quả dựa trên công suất của ấm và số liệu đo được.
+Trình tự thí nghiệm đúng là
+*A. (1) - (3) - (2) - (4)
+B. (1) - (2) - (3) - (4)
+C. (3) - (1) - (2) - (4)
+D. (2) - (1) - (3) - (4)
+Lời giải: Đun nước đến sôi, bắt đầu tính thời gian, rồi đo khối lượng giảm do hóa hơi. Từ đó tính $L \approx P\Delta t/\Delta m$ nếu bỏ qua hao phí.
+
+Câu 14. Trong nhiệt động lực học, Q là nhiệt lượng trao đổi và A là công trao đổi của hệ. Theo quy ước về dấu, khi một hệ nhận nhiệt lượng và thực hiện công thì
+A. $Q\  > \ 0$ và $A\  > \ 0$
+*B. $Q\  > \ 0$ và $A\  < \ 0$
+C. $Q\  < \ 0$ và $A\  > \ 0$
+D. $Q\  < \ 0$ và $A\  < \ 0$
+Lời giải: Với quy ước $\Delta U = Q + A,$ hệ nhận nhiệt nên $Q > 0.$ Hệ thực hiện công nên công hệ nhận có dấu $A < 0.$
+
+Câu 15. Trong công thức tính nhiệt lượng Q làm nóng chảy hoàn toàn một vật có khối lượng m : $Q\  = \ \lambda m$, đại lượng λ được gọi là
+*A. nhiệt nóng chảy riêng
+B. nhiệt dung riêng
+C. nhiệt hóa hơi riêng
+D. năng suất tỏa nhiệt
+Lời giải: Trong hệ thức $Q = \lambda m,$ $\lambda$ là nhiệt nóng chảy riêng, có đơn vị J/kg.
+
+Câu 16. Mỗi độ chia trong thang thang Celsius (1 °C) có độ lớn bằng
+A. $\frac{1}{100}$ khoảng từ độ không tuyệt đối đến điểm ba của nước
+B. $\frac{1}{180}$ khoảng từ độ không tuyệt đối đến điểm ba của nước
+*C. $\frac{1}{100}$ khoảng từ điểm đông đặc đến điểm sôi của nước tinh khiết ở áp suất chuẩn
+D. $\frac{1}{373,15}$ khoảng từ điểm đông đặc đến điểm sôi của nước tinh khiết ở áp suất chuẩn
+Lời giải: Theo cách chia thang Celsius trong đề, hai mốc đông đặc và sôi của nước ở áp suất chuẩn cách nhau 100 độ.
+
+Câu 17. Đặc điểm chuyển động nhiệt của các phân tử chất lỏng là
+A. chỉ đứng yên tại một vị trí cố định
+*B. dao động quanh vị trí cân bằng có thể dịch chuyển
+C. chuyển động hoàn toàn tự do và không có vị trí cân bằng
+D. chỉ chuyển động theo một hướng xác định
+Lời giải: Trong chất lỏng, phân tử dao động quanh các vị trí cân bằng có thể dịch chuyển, nhờ đó chất lỏng chảy được.
+
+Câu 18. Trong thí nghiệm đo nhiệt dung riêng của nước sử dụng nhiệt lượng kế và dây nung điện, dụng cụ nào sau đây không cần thiết?
+*A. Thước kẹp.
+B. Đồng hồ bấm giây.
+C. Cân điện tử.
+D. Nhiệt kế.
+Lời giải: Nhiệt kế đo độ tăng nhiệt độ, cân đo khối lượng và đồng hồ đo thời gian cấp điện. Phép đo không cần thước kẹp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Từ các thí nghiệm và thực tế, người ta đưa ra mô hình động phân tử từ chất khí.
+a) Lực liên kết giữa các phân tử ở thể khí lớn hơn so với ở thể lỏng và thể rắn. (S)
+b) Kích thước các phân tử khí rất lớn so với khoảng cách giữa chúng. (S)
+c) Khi chuyển động hỗn loạn, các phân tử khí va chạm với thành bình gây áp suất lên thành bình theo mọi hướng. (Đ)
+d) Nhiệt độ khí càng cao thì các phân tử khí chuyển động càng nhanh. (Đ)
+Lời giải: a) Sai: Các phân tử khí ở xa nhau nên tương tác trung bình yếu.
+b) Sai: Kích thước phân tử nhỏ so với khoảng cách trung bình giữa chúng.
+c) Đúng: Các va chạm truyền động lượng lên thành bình, gây áp suất theo mọi phương.
+d) Đúng: Nhiệt độ tăng thì động năng tịnh tiến trung bình, và do đó tốc độ căn quân phương, đều tăng.
+
+Câu 2. Nhiệt động lực học là lĩnh vực vật lí nghiên cứu về năng lượng nhiệt và sự truyền nhiệt.
+a) Có thể làm thay đổi nội năng của vật bằng cách thực hiện công, truyền nhiệt. (Đ)
+b) Khi hai vật có nhiệt độ chênh lệch tiếp xúc nhau thì nhiệt năng truyền từ vật có nhiệt độ thấp sang vật có nhiệt độ cao. (S)
+c) Công thức chuyển đổi gần đúng nhiệt độ từ thang Celsius sang thang Kelvin là $T\ (K)\  = \ t({^\circ}C)\  + \ 273$. (Đ)
+d) Động cơ nhiệt là động cơ hoạt động dựa trên nguyên tắc biến cơ năng thành nội năng của nhiên liệu. (S)
+Lời giải: a) Đúng: Công và nhiệt lượng là hai cách làm thay đổi nội năng.
+b) Sai: Nhiệt tự truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp.
+c) Đúng: Công thức gần đúng là $T = t + 273.$
+d) Sai: Động cơ nhiệt nhận nhiệt và chuyển một phần thành công cơ học.
+
+Câu 3. Một gia đình sử dụng ấm siêu tốc Philips HD9350/90 có công suất định mức 2200 W để đun sôi 1,5 kg nước từ nhiệt độ 24 °C. Biết nhiệt dung riêng của nước là $c\  = \ 4200\ J/kg.K$. Hiệu suất của ấm là 84%.
+a) Nhiệt lượng cần cung cấp để nước tăng thêm 1 K cũng bằng nhiệt lượng cần để nó tăng thêm 1 °C. (Đ)
+b) Nhiệt lượng mà ấm cung cấp chỉ dùng để làm nóng nước trong ấm. (S)
+c) Nhiệt lượng thực tế mà nước cần hấp thụ để đạt đến nhiệt độ sôi (100 °C) là 478,8 kJ. (Đ)
+d) Thời gian cần thiết để đun sôi lượng nước trên xấp xỉ là 218 giây. (S)
+Lời giải: a) Đúng: Độ tăng 1 K bằng độ tăng 1 °C.
+b) Sai: Hiệu suất 84% nghĩa là nước chỉ hấp thụ 84% năng lượng điện cung cấp.
+c) Đúng: Nước cần $Q = mc\Delta t = 1,5 \cdot 4200 \cdot (100 - 24) = 478800\ \text{J},$ tức 478,8 kJ.
+d) Sai: Từ $Q = \eta Pt,$ suy ra $t = 478800/(0,84 \cdot 2200) \approx 259\ \text{s}.$
+
+Câu 4. Trong thí nghiệm xác định nhiệt nóng chảy riêng của nước đá (Hình 4.4 SGK Cánh diều), Sơ đồ thí nghiệm như hình vẽ và được tiến hành theo các bước sau:
+Bước 1: Cho nước đá vào nhiệt lượng kế và hứng nước chảy ra bằng một chiếc cốc. Khi nước từ nhiệt lượng kế chảy ra đều, cho nước chảy vào cốc (ở trên cân) trong thời gian t phút, xác định khối lượng của nước trong cốc.
+Bước 2: Bật biến áp nguồn. Đọc số chỉ P của oát kế. Cho nước chảy thêm vào cốc trong thời gian t phút. Xác định khối lượng M của nước trong cốc lúc này. Ghi các số liệu theo mẫu ở Bảng 4.3. Kết quả thí nghiệm xác định nhiệt nóng chảy riêng
+Hình: de/hinh/thithu-ngo-si-lien-bacninh-h2.jpeg
+a) Nhiệt kế là thiết bị dùng để đo trực tiếp công suất của dòng điện trong thí nghiệm này. (S)
+b) Công thức tính nhiệt lượng để một vật rắn có khối lượng m nóng chảy hoàn toàn ở nhiệt độ nóng chảy là $Q\  = \ m\lambda$, với λ là nhiệt nóng chảy riêng của vật đó. (Đ)
+c) Khối lượng nước đá nóng chảy do nhận nhiệt lượng từ dây điện trở lại được xác định là $(M\  - \ 2m)$ vì trong bước 2 của thí nghiệm, đá vẫn nhận nhiệt từ môi trường làm tan một lượng đá đúng bằng m như ở bước 1. (Đ)
+d) Khi thực hiện thí nghiệm đo nhiệt nóng chảy riêng theo các bước trên, số chỉ Oát kế là 24 W, thời gian đo ở mỗi bước là 180 giây, khối lượng cân được ở bước 1 là 2 gam, khối lượng cân được ở bước 2 là 17,5 gam thì nhiệt nóng chảy riêng của nước đá đo được là $3,2 \cdot 10^{2}$ J/kg. (S)
+Lời giải: a) Sai: Oát kế đo công suất điện. Nhiệt kế đo nhiệt độ.
+b) Đúng: Ở nhiệt độ nóng chảy, nhiệt lượng cần để làm tan hoàn toàn khối lượng $m$ là $Q = m\lambda.$
+c) Đúng: Số cân $M$ gồm lượng $m$ đã có từ bước 1, lượng $m$ tan tiếp do môi trường trong bước 2 và lượng tan do dây nung.
+d) Sai: Dùng khối lượng đá tan do dây nung là $M - 2m = 0,0135\ \text{kg}.$
+$\lambda = \frac{Pt}{M - 2m} = \frac{24 \cdot 180}{0,0135} = 3,2 \cdot 10^{5}\ \text{J}\text{/}\text{kg}.$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Giả thiết rằng trong một tia sét có một điện tích $q\  = \ 25\ C$ được phóng từ đám mây dông xuống đất và khi đó hiệu điện thế giữa đám mây và mặt đất $U\  = \ 1,4 \cdot 10^{8}\ V$. Cho nhiệt hóa hơi riêng của nước bằng $2,3 \cdot 10^{6}$ J/kg. Hỏi năng lượng của tia sét đó có thể làm bao nhiêu kilôgam nước ở 100 °C biến thành hơi nước ở 100 °C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 1522
+Lời giải: Ở 100 °C, năng lượng tia sét dùng để hóa hơi nước. Theo giả thiết, $mL = qU.$
+$m = \frac{25 \cdot 1,4 \cdot 10^{8}}{2,3 \cdot 10^{6}} \approx 1521,739\ \text{kg}.$
+Đáp số: 1522 kg.
+
+Câu 2. Một lượng chất rắn xác định đang ở nhiệt độ nóng chảy 20 °C. Nếu ta cấp cho nó một nhiệt lượng Q thì $\frac{3}{4}$ khối lượng chất ở thể rắn bị nóng chảy. Nếu ta tiếp tục cung cấp một nhiệt lượng Q nữa thì toàn bộ chất rắn chuyển thành lỏng ở 50 °C. Xác định tỉ số giữa nhiệt nóng chảy riêng (J/g) và nhiệt dung riêng của chất ở dạng lỏng (J/g.°C).
+Đáp án: 60
+Lời giải: Lần đầu, $Q = \frac{3}{4}m\lambda.$ Lần hai, nhiệt lượng $Q$ làm tan phần tư còn lại rồi làm nóng toàn bộ chất lỏng thêm 30 °C.
+$\frac{3}{4}m\lambda = \frac{1}{4}m\lambda + 30mc\ \  \Rightarrow \ \ \frac{\lambda}{c} = 60\ {^\circ}\text{C}.$
+Đáp số: 60 °C.
+**Nội dung câu 3 và 4:** Sông Petermann Glacier là con sông băng dài nhất ở Green Land, diện tích bề mặt sông băng nhận bức xạ Mặt Trời là khoảng 1200 ${km}^{2}$. Mùa hè ở đây mặt trời không lặn, nó nhận được năng lượng mặt trời với cường độ trung bình trong 24 giờ có 300 W/$m^{2}$. Do bề mặt băng phản xạ ánh sáng, nó chỉ hấp thụ được khoảng 40% tổng năng lượng này. Toàn bộ năng lượng hấp thụ này được dùng để làm tan lớp băng đang có nhiệt độ 0 °C. Biết nhiệt nóng chảy riêng của băng là $3,34 \cdot 10^{5}$ J/kg và khối lượng riêng của nước lỏng là 1000 kg/$m^{3}$.
+Hình: de/hinh/thithu-ngo-si-lien-bacninh-h3.jpeg
+
+Câu 3. Nhiệt lượng mà sông băng hấp thụ trung bình trong một ngày có giá trị $a \cdot 10^{16}$ (J). Xác định giá trị của a (làm tròn đến phần nguyên).
+Đáp án: 1
+Lời giải: Đổi $S = 1200\ \text{km}^{2} = 1,2 \cdot 10^{9}\ \text{m}^{2}$ và $\Delta t = 86400\ \text{s}.$ Lấy 40% năng lượng bức xạ tới.
+$Q = 0,4 \cdot 300 \cdot 1,2 \cdot 10^{9} \cdot 86400 = 1,24416 \cdot 10^{16}\ \text{J}.$
+Do đó $a = 1,24416,$ làm tròn đến phần nguyên được 1.
+Đáp số: a = 1.
+
+Câu 4. Thể tích nước mà sông băng tạo ra trung bình trong một ngày ở đây bằng $x \cdot 10^{7}$ $m^{3}$. Xác định x? (làm tròn đến hàng phần trăm).
+Đáp án: 3,73
+Lời giải: Dùng nhiệt lượng chưa làm tròn ở câu 3. Băng đã ở 0 °C nên $m = Q/\lambda,$ còn thể tích nước lỏng là $V = m/\rho.$
+$V = \frac{1,24416 \cdot 10^{16}}{3,34 \cdot 10^{5} \cdot 1000} \approx 3,72503 \cdot 10^{7}\ \text{m}^{3}.$
+Đáp số: x = 3,73.
+
+Câu 5. Ta thấy các hạt khói chuyển động chậm lửng trong không khí với tốc độ khoảng 2 cm/s. Khối lượng của hạt khói gấp $x \cdot 10^{6}$ lần khối lượng của phân tử không khí có cùng động năng nhưng có tốc độ 300 m/s. Giá trị của x bằng bao nhiêu?
+Đáp án: 225
+Lời giải: Cùng động năng nên khối lượng tỉ lệ nghịch với bình phương tốc độ. Đổi $2\ \text{cm}\text{/}\text{s} = 0,02\ \text{m}\text{/}\text{s}.$
+$\frac{m_{khói}}{m_{phân\ tử}} = (\frac{300}{0,02})^{2} = 225 \cdot 10^{6}.$
+Đáp số: x = 225.
+
+Câu 6. Một lượng khí trong một xilanh nhận một nhiệt lượng 350 kJ và thực hiện công 130 kJ đẩy pít-tông đi ra. Độ biến thiên nội năng của lượng khí trong quá trình này là bao nhiêu kJ?
+Đáp án: 220
+Lời giải: Khí nhận nhiệt $Q = 350\ \text{kJ}$ và sinh công nên $A = - 130\ \text{kJ}$ theo quy ước công hệ nhận.
+$\Delta U = Q + A = 350 - 130 = 220\ \text{kJ}.$
+Đáp số: 220 kJ.

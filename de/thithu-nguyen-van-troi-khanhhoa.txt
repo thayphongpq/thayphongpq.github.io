@@ -1,0 +1,223 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT NGUYỄN VĂN TRỖI - KHÁNH HÒA
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhỏ một giọt nước đang sôi vào một cốc nước lạnh thì nhiệt năng của giọt nước và nước trong cốc thay đổi như thế nào?
+A. Nhiệt năng của giọt nước tăng, của nước trong cốc giảm.
+B. Nhiệt năng của giọt nước và nước trong cốc đều tăng.
+C. Nhiệt năng của giọt nước và nước trong cốc đều giảm.
+*D. Nhiệt năng của giọt nước giảm, của nước trong cốc tăng.
+Lời giải: Giọt nước nóng truyền nhiệt cho nước lạnh trong cốc. Vì vậy nhiệt năng của giọt nước giảm, còn nhiệt năng của nước trong cốc tăng.
+
+Câu 2. Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng của vật rắn?
+A. J/kg. K.
+B. J.
+*C. J/kg.
+D. J/K.
+Lời giải: Từ $\lambda = \frac{Q}{m}$, đơn vị của nhiệt nóng chảy riêng là J/kg.
+
+Câu 3. Nhiệt lượng cần cung cấp cho vật khi vật bắt đầu nóng chảy tới khi vật nóng chảy hoàn toàn phụ thuộc vào
+A. tính chất của chất làm vật và nhiệt độ nóng chảy của chất làm vật.
+B. nhiệt độ nóng chảy của chất làm vật và thời gian cung cấp năng lượng nhiệt cho vật.
+*C. khối lượng của vật và tính chất của chất làm vật.
+D. khối lượng của vật và nhiệt độ nóng chảy của chất làm vật.
+Lời giải: Trong quá trình nóng chảy hoàn toàn ở nhiệt độ nóng chảy, $Q = m\lambda$, phụ thuộc vào khối lượng và bản chất chất làm vật.
+
+Câu 4. Phát biểu nào sau đây không đúng với mô hình động học phân tử?
+A. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử.
+B. Các phân tử chuyển động không ngừng.
+*C. Tốc độ chuyển động của các phân tử càng chậm khi nhiệt độ càng lớn.
+D. Giữa các phân tử có lực liên kết phân tử.
+Lời giải: C sai: nhiệt độ càng cao thì chuyển động nhiệt của các phân tử càng nhanh, không phải càng chậm.
+
+Câu 5. Đồ thị nào sau đây biểu diễn mối quan hệ giữa khối lượng nước còn lại trong bình nhiệt lượng kế và thời gian của quá trình hoá hơi của nước
+Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h1.png
+A. Đồ thị (1).
+B. Đồ thị (4).
+C. Đồ thị (2)
+*D. Đồ thị (3).
+Lời giải: Ở công suất hóa hơi không đổi, khối lượng còn lại giảm theo $m = m_{0} - \frac{P}{L}\tau.$ Đồ thị (3) là đường giảm tương ứng.
+
+Câu 6. Khi bắt đầu đun, nhiệt độ của vật rắn kết tinh tăng dần. Đến nhiệt độ xác định, sự nóng chảy diễn ra, vật chuyển từ thể rắn sang thể lỏng và nhiệt độ...(1)... dù tiếp tục đun. Sau khi toàn bộ vật chuyển sang thể lỏng, nhiệt độ của chất lỏng...(2)... khi tiếp tục đun. Chỗ trống (1) và (2) lần lượt là
+*A. (1) không tăng và (2) tiếp tục tăng lên.
+B. (1) không tăng và (2) giảm xuống.
+C. (1) tăng lên và (2) tiếp tục tăng lên.
+D. (1) giảm xuống và (2) không tăng.
+Lời giải: Khi vật rắn kết tinh đang nóng chảy, nhiệt độ không tăng. Sau khi tan hoàn toàn, tiếp tục đun thì nhiệt độ chất lỏng tăng lên.
+
+Câu 7. Dùng tay nén pit-tông đồng thời nung nóng khí trong một xilanh. Dấu quy ước của A và Q trong biểu thức của nguyên lí I Nhiệt động lực học là
+*A. A > 0; Q > 0
+B. A \< 0; Q \< 0
+C. A \< 0; Q > 0
+D. A > 0; Q \< 0
+Lời giải: Khí bị nén nên nhận công, A > 0; đồng thời được nung nóng nên nhận nhiệt, Q > 0.
+
+Câu 8. Nhiệt dung riêng của đồng là 380 J/kg. K, điều này cho biết
+*A. Nhiệt lượng cần thiết để làm cho 1 kg đồng nóng lên thêm 1°C là 380 J.
+B. Nhiệt lượng cần thiết để làm cho 1 g đồng nóng lên thêm 1°C là 380 J.
+C. Nhiệt lượng cần thiết để làm cho 1 kg đồng nóng lên thêm 2°C là 380 J.
+D. Nhiệt lượng cần thiết để làm cho 2 g đồng nóng lên thêm 1°C là 380 J.
+Lời giải: Nhiệt dung riêng của đồng bằng 380 J/(kg·K) nghĩa là cần 380 J để làm 1 kg đồng tăng thêm 1 K, tương đương khoảng tăng 1 °C.
+
+Câu 9. Nhiệt lượng cần truyền cho một kilogam chất lỏng để nó hóa hơi hoàn toàn ở nhiệt độ xác định gọi là
+*A. nhiệt hóa hơi riêng.
+B. nhiệt dung riêng.
+C. nhiệt nóng chảy riêng.
+D. nhiệt hóa hơi.
+Lời giải: Nhiệt lượng làm 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định là nhiệt hóa hơi riêng.
+
+Câu 10. Trong công nghệ sản xuất nhôm, người ta làm cho quặng nhôm chuyển từ dạng rắn sang dạng lỏng trước khi điện phân. Quá trình chuyển thể này gọi là
+A. hóa hơi.
+*B. nóng chảy.
+C. ngưng tụ.
+D. đông đặc.
+Lời giải: Quá trình chuyển từ thể rắn sang thể lỏng gọi là nóng chảy.
+
+Câu 11. Với cùng một chất, quá trình chuyển thể nào sẽ làm giảm lực tương tác giữa các phân tử nhiều nhất?
+A. Đông đặc.
+B. Nóng chảy.
+C. Hóa hơi.
+*D. Thăng hoa.
+Lời giải: Thăng hoa chuyển trực tiếp từ rắn sang khí: từ trạng thái liên kết chặt sang trạng thái các phân tử cách xa, tương tác rất yếu; mức giảm liên kết lớn nhất trong các lựa chọn theo mô hình phổ thông.
+
+Câu 12. Khi một chất lỏng đang sôi mà ta tiếp tục cung cấp năng lượng ở áp suất không đổi thì năng lượng mà các phân tử chất lỏng nhận được lúc này dùng để
+A. giảm nhiệt độ của chất lỏng.
+*B. phá vỡ các liên kết với các phân tử xung quanh.
+C. tạo ra lực liên kết với các phân tử xung quanh.
+D. tăng nhiệt độ của chất lỏng.
+Lời giải: Ở áp suất không đổi, nhiệt độ sôi không tăng; năng lượng được dùng chủ yếu để tách các phân tử khỏi liên kết trong chất lỏng, đưa chúng sang thể hơi.
+
+Câu 13. Khoảng 70% bề mặt của Trái Đất được bao phủ bởi nước. Vì có...(1)... nên lượng nước này có thể hấp thụ năng lượng nhiệt khổng lồ của năng lượng Mặt Trời mà vẫn giữ cho...(2)... của bề mặt Trái Đất tăng không nhanh và không nhiều, tạo điều kiện thuận lợi cho sự sống con người và các sinh vật khác. Khoảng trống (1) và (2) lần lượt là
+A. "nhiệt dung riêng lớn"; "áp suất".
+B. "nhiệt độ sôi lớn"; "nhiệt độ".
+C. "nhiệt dung riêng nhỏ"; "nhiệt độ".
+*D. "nhiệt dung riêng lớn"; "nhiệt độ".
+Lời giải: Nước có nhiệt dung riêng lớn. Theo $\Delta T = \frac{Q}{mc}$, cùng nhiệt lượng hấp thụ thì nhiệt độ của khối nước tăng ít hơn.
+
+Câu 14. Vào những ngày mùa đông lạnh, một học sinh thực hiện việc xoa nhanh hai lòng bàn tay vào nhau trong một khoảng thời gian ngắn và cảm thấy tay ấm lên. Chọn kết luận đúng?
+A. Bàn tay đã nhận nhiệt lượng từ cơ thể và ấm lên.
+*B. Nội năng của bàn tay tăng lên do nhận công.
+C. Khi áp lòng bàn tay vào mặt, có sự truyền nhiệt lượng từ mặt vào bàn tay.
+D. Nội năng của bàn tay tăng lên do thực hiện công.
+Lời giải: Khi xoa tay, công của lực ma sát làm tăng nội năng của bàn tay. Theo quy ước hệ nhận năng lượng cơ học, đây là tăng nội năng do nhận công.
+
+Câu 15. Biểu thức chuyển đổi giữa thang nhiệt độ Celsius và thang nhiệt độ Kelvin (khi làm tròn số) là
+*A. $T(K) = t({^\circ}C) + 273.$
+B. $T(K) = t({^\circ}C) + 327.$
+C. $T(K) = t({^\circ}C) + 237.$
+D. $T(K) = t({^\circ}C) + 372.$
+Lời giải: Công thức gần đúng: $T(K) = t({^\circ}C) + 273.$
+
+Câu 16. Nhiệt lượng được truyền vào hỗn hợp nước đá để làm tan chảy một phần nước đá. Trong quá trình này, hỗn hợp nước đá
+A. có nhiệt độ tăng và nội năng cũng tăng.
+*B. có nội năng tăng lên.
+C. có nhiệt độ tăng lên.
+D. thực hiện công.
+Lời giải: Nước đá hấp thụ nhiệt để nóng chảy nên nội năng tăng, dù nhiệt độ hỗn hợp vẫn không đổi khi nước đá chưa tan hết.
+
+Câu 17. Nội năng của một vật là
+*A. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+B. nhiệt lượng vật nhận được trong quá trình truyền nhiệt.
+C. tổng động năng và thế năng của vật.
+D. tổng nhiệt lượng và cơ năng mà vật nhận được trong quá trình truyền nhiệt và thực hiện công.
+Lời giải: Nội năng gồm tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+Câu 18. Nhiệt kế nào sau đây hoạt động dựa trên hiện tượng giãn nở vì nhiệt của chất lỏng?
+A. Nhiệt kế điện tử.
+*B. Nhiệt kế thủy ngân.
+C. Nhiệt kế kim loại.
+D. Nhiệt kế hồng ngoại.
+Lời giải: Nhiệt kế thủy ngân dựa trên sự giãn nở vì nhiệt của chất lỏng thủy ngân.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một lượng khí chứa trong một xilanh có pít-tông di chuyển được. Ở trạng thái cân bằng, chất khí chiếm thể tích V ($m^{3}$) và tác dụng lên pít-tông một áp suất $4 \cdot 10^{5}$ N/$m^{2}.$ Truyền cho khí nhiệt lượng 1000 J, khí giãn nở đẩy pít-tông lên làm thể tích khí tăng thêm 0,0015 $m_{3}.$ Coi rằng áp suất chất khí không đổi.
+**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
+a) Theo quy ước dấu trong hệ thức định luật I nhiệt động lực học, khối khí nhận nhiệt và sinh công thì Q > 0, A > 0. (S)
+b) Lượng khí bên trong xilanh nhận nhiệt và sinh công làm biến đổi nội năng. (Đ)
+c) Công mà khối khí thực hiện có độ lớn bằng 600J. (Đ)
+d) Độ biến thiên nội năng của khối khí 1600J. (S)
+Lời giải: a) Sai: Khí nhận nhiệt nên Q > 0; khí sinh công nên công khí nhận A \< 0. Mệnh đề ghi A > 0 là sai.
+b) Đúng: Khí nhận nhiệt 1000 J và sinh công đẩy pít-tông. Hai quá trình trao đổi năng lượng làm thay đổi nội năng.
+c) Đúng: Công khí sinh ra: $A^{\prime} = p\Delta V = 4 \cdot 10^{5} \cdot 0,0015 = 600\, J.$
+d) Sai: $\Delta U = Q - A^{\prime} = 1000 - 600 = 400\, J$, không phải 1600 J.
+
+Câu 2. Một nhóm học sinh thực hiện thí nghiệm thực hành đo nhiệt hóa hơi riêng của nước ở nhiệt độ sôi. Họ lựa chọn phương án sử dụng ấm siêu tốc công suất P = 1200 W có vỏ cách nhiệt tốt để đun sôi nước. Họ tiến hành các bước như sau: Lấy một lượng nước vào ấm, đặt ấm lên cân điện tử và bắt đầu đun. Khi nước trong ấm sôi, thấy cân chỉ khối lượng $m_{0}$ = 528 g thì bắt đầu dùng đồng hồ đo thời gian. Sau thời gian 6 phút, ghi nhận số chỉ của cân điện tử là m = 358 g. Coi toàn bộ năng lượng cung cấp bởi dây đun đều dẫn đến sự bay hơi của nước.
+**Kết luận: a) Đúng; b) Sai; c) Đúng; d) Đúng.**
+a) Nhiệt hóa hơi riêng của nước được xác định bằng công thức: $L = \frac{P\tau}{\Delta m}$, $\Delta m$ là khối lượng nước bị bay hơi sau thời gian $\tau.$ (Đ)
+b) Khi nước trong ấm sôi, nhóm học sinh phải đóng kín nắp ấm để giảm hao phí ra môi trường. (S)
+c) Giá trị nhiệt hóa hơi riêng L của nước xấp xỉ là $2,54 \cdot 10^{6}$ J/kg. (Đ)
+d) Nếu một phần năng lượng từ dây đun bị thất thoát ra ngoài môi trường xung quanh và không góp phần làm nước bốc hơi thì giá trị nhiệt hóa hơi riêng của nước thu được theo công thức ở ý a lớn hơn giá trị nhiệt hóa hơi riêng thực tế của nước. (Đ)
+Lời giải: a) Đúng: Điện năng cấp trong thời gian τ là $P\tau.$ Theo giả thiết, $P\tau = L\Delta m$, suy ra $L = \frac{P\tau}{\Delta m}.$
+b) Sai: Không được bịt kín đường thoát hơi khi nước đang sôi; cần cho hơi thoát ra để đo khối lượng bay hơi và giữ áp suất gần áp suất khí quyển. "Đóng kín" làm sai điều kiện thí nghiệm và gây tăng áp.
+c) Đúng: $\Delta m = (528 - 358) \cdot 10^{- 3} = 0,170\, kg$; $\tau = 360\, s.$ Suy ra $L = \frac{1200 \cdot 360}{0,170} = 2,541176\ldots \cdot 10^{6}\, J/kg \approx 2,54 \cdot 10^{6}\, J/kg.$
+d) Đúng: Khi có hao phí, chỉ một phần điện năng làm nước hóa hơi. Dùng toàn bộ điện năng trong tử số sẽ làm L tính được lớn hơn L thực.
+
+Câu 3. Để xác định nhiệt dung riêng của nước, một học sinh tiến hành thí nghiệm theo sơ đồ nguyên lí như hình vẽ bên. Đổ một lượng nước vào bình nhiệt lượng kế, sao cho toàn bộ dây điện trở chìm trong nước. Dòng điện làm nóng dây điện trở trong một nhiệt lượng kế và làm nóng nước, bình nhiệt lượng kế cách nhiệt. Công suất tiêu thụ điện đo bằng Oát kế có chức năng đo thời gian. Bỏ qua sự trao đổi nhiệt với môi trường xung quanh.
+**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
+Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h2.png
+a) Độ lớn của nhiệt lượng cần cung cấp cho nước để làm tăng nhiệt độ của nước chỉ phụ thuộc vào khối lượng của nước, nhiệt dung riêng của nước. (S)
+b) Theo phương án này, để đo nhiệt dung riêng của nước cần đo công suất, thời gian, khối lượng nước và độ tăng nhiệt độ của nước. (Đ)
+c) Nhiệt dung riêng của nước là nhiệt lượng cần cung cấp để 1 kg nước tăng thêm 1 K. (Đ)
+d) Biết nhiệt lượng kế chứa 0,2 kg nước, oát kế chỉ 18,5 W sau thời gian 3 phút thì nhiệt độ của nước tăng thêm 4°C. Nhiệt dung riêng của nước đo được trong thí nghiệm này là 4262 J/kg. K. (S)
+Lời giải: a) Sai: Nhiệt lượng còn phụ thuộc độ tăng nhiệt độ: $Q = mc\Delta T$, không chỉ phụ thuộc m và c.
+b) Đúng: Từ $c = \frac{P\tau}{m\Delta T}$, cần đo đủ P, τ, m và ΔT.
+c) Đúng: Định nghĩa nhiệt dung riêng: nhiệt lượng cần cung cấp để 1 kg chất tăng thêm 1 K, trong điều kiện không chuyển thể.
+d) Sai: $c = \frac{18,5 \cdot (3 \cdot 60)}{0,2 \cdot 4} = 4162,5\, J/(kg \cdot K)$, không phải 4262. Giá trị này dùng phép gần đúng bỏ qua nhiệt dung dụng cụ trong cách đo của đề.
+
+Câu 4. Một học sinh thực hiện thí nghiệm khảo sát quá trình nóng chảy của một chậu nước đá. Cho nước đá và nước lạnh 0°C vào bình nhiệt lượng kế, sao cho toàn bộ điện trở chìm trong hỗn hợp nước và nước đá, tiến hành bật nguồn điện, ghi kết quả đo và vẽ đồ thị biểu diễn nhiệt độ của chậu nước đá theo thời gian như hình. Biết khối lượng nước đá m = 0,025 kg và bỏ qua sự truyền nhiệt giữa nhiệt lượng kế với môi trường. Công suất trung bình tiêu thụ được xác định bằng oát kế là 14,25 W.
+**Kết luận: a) Đúng; b) Đúng; c) Đúng; d) Sai.**
+Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h3.png
+Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h4.png
+a) Thời gian để nước đá nóng chảy hoàn toàn là 10 phút. (Đ)
+b) Nước đá nóng chảy ở nhiệt độ 0°C. (Đ)
+c) Dựa vào đồ thị, nhiệt nóng chảy riêng của nước đá là $3,42 \cdot 10^{5}$ J/kg. (Đ)
+d) Dựa vào nhiệt nóng chảy riêng của nước đá tính được trong thí nghiệm trên. Nếu người ta cung cấp nhiệt lượng $10^{5}$ J và hiệu suất quá trình 80% thì khối lượng nước đá có thể làm nóng chảy hoàn toàn là 2,3 kg. (S)
+Lời giải: a) Đúng: Đoạn nhiệt độ bằng 0 °C kết thúc ở 600 s, tương ứng 10 phút; đây là thời gian nước đá nóng chảy hết theo đồ thị.
+b) Đúng: Đồ thị có đoạn nằm ngang ở 0 °C trong quá trình nóng chảy.
+c) Đúng: $\lambda = \frac{P\tau}{m} = \frac{14,25 \cdot 600}{0,025} = 342000\, J/kg = 3,42 \cdot 10^{5}\, J/kg.$
+d) Sai: Khối lượng nóng chảy được: $m = \frac{\eta Q}{\lambda} = \frac{0,80 \cdot 10^{5}}{3,42 \cdot 10^{5}} = 0,233918\ldots\, kg \approx 0,234\, kg$, không phải 2,3 kg.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Lò vi sóng hiện nay được sử dụng phổ biến trong nhà bếp để làm nóng nhanh thực phẩm. Nó bức xạ vi sóng có tần số 2500 MHz được các phân tử nước hấp thụ. Các phân tử nước có sự phân bố điện tích không đối xứng nên bị điện trường trong bức xạ lò vi sóng làm cho dao động mạnh lên, nhiệt độ thực phẩm tăng lên. Chùm vi sóng có công suất 750 W rã đông hoàn toàn 0,25 kg súp đông ở nhiệt độ -10°C. Coi rằng súp làm hoàn toàn bằng nước và toàn bộ năng lượng của chùm vi sóng dùng để rã đông súp. Nhiệt dung riêng của nước đá là 2100 J/kg. K, nhiệt lượng cần thiết để làm nóng chảy 1 kg nước đá ở 0°C thành nước ở 0°C là 334 kJ. Thời gian để rã đông hoàn toàn súp là bao nhiêu giây? (kết quả làm tròn đến hàng đơn vị)
+Đáp án: 118
+Lời giải: Rã đông hoàn toàn nghĩa là đưa súp từ −10 °C lên 0 °C và làm tan hết ở 0 °C, không đun nóng nước sau khi tan.
+$Q = mc_{da}\left\lbrack 0 - ( - 10) \right\rbrack + m\lambda = 0,25 \cdot 2100 \cdot 10 + 0,25 \cdot 334000 = 88750\, J.$
+$\tau = \frac{Q}{P} = \frac{88750}{750} = 118,333333\ldots\, s \approx 118\, s.$
+Đáp số: 118 s.
+
+Câu 2. Trong máy nước nóng năng lượng Mặt Trời, năng lượng từ Mặt Trời được thu thập bằng nước lưu thông qua các ống trong bộ thu trên mái nhà. Bức xạ Mặt Trời đi vào bộ thu qua lớp vỏ trong suốt và làm nóng nước trong ống. Hiệu suất của toàn bộ hệ thống là 20%. Để tăng nhiệt độ của 100 lít nước trong bể từ 20°C đến 50°C trong 1 giờ khi cường độ ánh sáng Mặt Trời tới là 700 W/$m^{2}$ cần diện tích tiếp xúc trực tiếp với ánh sáng Mặt Trời là bao nhiêu $m^{2}.$ Biết khối lượng riêng của nước là 1000 kg/$m^{3}$, nhiệt dung riêng của nước là 4190 J/kg. K. (kết quả làm tròn đến hàng đơn vị)
+Đáp án: 25
+Lời giải: Khối lượng nước: $m = 1000 \cdot 0,100 = 100\, kg$; thời gian $\tau = 3600\, s.$
+Nhiệt lượng nước cần thu: $Q = mc\Delta T = 100 \cdot 4190(50 - 20) = 12570000\, J.$
+Năng lượng có ích từ bộ thu: $Q = \eta IS\tau.$ Suy ra $S = \frac{12570000}{0,20 \cdot 700 \cdot 3600} = 24,940476\ldots\, m^{2} \approx 25\, m^{2}.$
+Đáp số: 25 m².
+
+Câu 3. Hình bên mô tả mực chất lỏng trong một nhiệt kế đặt nằm ngang chưa được chia vạch. Trên nhiệt kế chỉ đánh dấu điểm đóng băng và điểm sôi của nước tinh khiết ở áp suất chuẩn. Nhiệt kế đang chỉ bao nhiêu độ C?
+Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h5.png
+Đáp án: 80
+Lời giải: Trên hình, 8 mm và 88 mm được đo từ cùng một mốc bên trái tới các vạch 0 °C và 100 °C. Đoạn 64 mm được đo từ vạch 0 °C tới mực chất lỏng hiện tại.
+Khoảng cách giữa hai vạch chuẩn là $\ell_{100} - \ell_{0} = 88 - 8 = 80\, mm.$
+Nhiệt độ biến thiên tuyến tính theo chiều dài cột chất lỏng: $t = 100\frac{64}{80} = 80\,{^\circ}C.$
+Đáp số: 80 °C.
+
+Câu 4. Một viên đạn chì đang bay với tốc độ $v_{0}$ = 180 km/h đến tấm thép. Sau khi xuyên qua tấm thép, tốc độ viên đạn giảm còn v = 36 km/h. Nếu 65% lượng nội năng tăng lên đã chuyển hóa thành nhiệt lượng làm nóng viên đạn thì độ tăng nhiệt độ của viên đạn là bao nhiêu Kelvin (K)? (làm tròn đến hàng đơn vị). Cho nhiệt dung riêng của chì là 130 J/kg. K.
+Đáp án: 6
+Lời giải: Đổi tốc độ: $v_{0} = 180/3,6 = 50\, m/s$; $v = 36/3,6 = 10\, m/s.$
+Phần động năng mất đi làm nóng viên đạn theo tỉ lệ đã cho: $mc\Delta T = 0,65 \cdot \frac{1}{2}m\left( v_{0}^{2} - v^{2} \right).$
+Khử m: $\Delta T = \frac{0,65\left( 50^{2} - 10^{2} \right)}{2 \cdot 130} = 6\, K.$
+Đáp số: 6 K.
+
+Câu 5. Đồ thị bên là đường biểu diễn sự thay đổi nhiệt độ theo thời gian của một chất rắn kết tinh. Nhiệt độ nóng chảy của chất đó là bao nhiêu độ C?
+Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h6.png
+Đáp án: 1085
+Lời giải: Trong quá trình nóng chảy của chất rắn kết tinh, nhiệt độ không đổi. Đọc tung độ đoạn nằm ngang của đồ thị được nhiệt độ nóng chảy 1085 °C.
+Đáp số: 1085 °C.
+
+Câu 6. Dùng bếp điện để đun một ấm nhôm có khối lượng 600 gram đựng 1,5 lít nước ở nhiệt độ 20°C. Sau khi đun 15 phút 27 giây đã có 20% lượng nước trong ấm hóa hơi ở nhiệt độ 100°C. Biết chỉ có 75% nhiệt lượng mà bếp điện tỏa ra được dùng vào việc đun ấm nước. Cho nhiệt dung riêng của nhôm là 880 J/kg. K, của nước là 4200 J/kg.K, nhiệt hóa hơi riêng của nước ở nhiệt độ sôi 100°C là $2,26 \cdot 10^{6}$ J/kg, khối lượng riêng của nước là 1 kg/lít. Nhiệt lượng trung bình mà bếp điện tỏa ra trong mỗi giây là x.$10^{3}$ J/s. Tìm x. (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,76
+Lời giải: Khối lượng nước ban đầu $m_{n} = 1,5\, kg$; lượng hóa hơi $m_{bh} = 0,20 \cdot 1,5 = 0,30\, kg$; thời gian $\tau = 15 \cdot 60 + 27 = 927\, s.$
+Nhiệt lượng có ích gồm đun ấm, đun nước và hóa hơi: $Q = \left( m_{Al}c_{Al} + m_{n}c_{n} \right)(100 - 20) + m_{bh}L.$
+$Q = (0,600 \cdot 880 + 1,5 \cdot 4200) \cdot 80 + 0,30 \cdot 2,26 \cdot 10^{6} = 1224240\, J.$
+Công suất trung bình của bếp: $P = \frac{Q}{\eta\tau} = \frac{1224240}{0,75 \cdot 927} = 1760,862999\ldots\, W.$
+Vì $P = x \cdot 10^{3}\, J/s$, suy ra $x = 1,760862\ldots \approx 1,76.$
+Đáp số: x = 1,76.
