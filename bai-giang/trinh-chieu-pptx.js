@@ -1849,7 +1849,7 @@
         if (!ok) o.classList.add("tran");
         var nhoNhat = Infinity;
         o.querySelectorAll(".dich-noi").forEach(function (x) { if (x.offsetParent) nhoNhat = Math.min(nhoNhat, parseFloat(getComputedStyle(x).fontSize)); });
-        if (nhoNhat < 26 * 4 / 3 - 0.5) o.classList.add("nho");
+        if (nhoNhat < 26 * 4 / 3 - 0.5) { o.classList.add("nho"); o._lyDoNho = (o._noiDuoc ? "" : "khong-noi ") + (o._lyDo || "") + " pt" + Math.round(nhoNhat * 0.75); }
         return;
       }
       for (var lan = 0; lan < 8; lan++) {
@@ -1872,7 +1872,7 @@
   // Nới khung (phần tử .ppt-dong chứa o) trong slide; trả về true nếu tìm được cỡ khung để chữ vừa ở cỡ đích.
   function noiKhung(o, trang, vua) {
     var d = o.closest(".ppt-dong");
-    if (!d || !d._hop || d.parentElement !== trang) return false;
+    if (!d || !d._hop || d.parentElement !== trang) { o._lyDo = "ngoai-trang"; return false; }
     var h0 = d._hop, x = h0.x, y = h0.y, w = h0.w, h = h0.h, LE = 6;
     if (Math.abs(parseFloat(d.style.left) - x) > 0.5 || Math.abs(parseFloat(d.style.top) - y) > 0.5) return false;
     var giao = function (a, b) { return a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h; };
@@ -1892,6 +1892,7 @@
     // Không nới quá gấp đôi chiều cao và quá 40% chiều rộng gốc, để giữ bố cục của thầy.
     day = Math.min(day, y + Math.max(h * 2, h + 120));
     phai = Math.min(phai, x + w * 1.4);
+    o._lyDo = "x" + Math.round(x) + " y" + Math.round(y) + " w" + Math.round(w) + " h" + Math.round(h) + " day" + Math.round(day) + " phai" + Math.round(phai);
     if (day - (y + h) < 4 && phai - (x + w) < 4) return false;
     d._gocKhung = { x: x, y: y, w: w, h: h };
     o._dongNoi = d;

@@ -775,7 +775,7 @@
         var e = slides[i], tran = BG.slides[i].ppt ? e.querySelectorAll(".ppt-chu.tran").length > 0 : e.classList.contains("tran");
         if (tran) ds.push((i + 1) + (e._dbg && /[?&]kiem-chu=dbg/.test(location.search) ? "[" + e._dbg + "]" : ""));
         if (!BG.slides[i].ppt && e._soTrang > 1) chia.push((i + 1) + "(" + e._soTrang + ")");
-        if (BG.slides[i].ppt && e.querySelectorAll(".ppt-chu.nho").length) nho.push(i + 1);
+        if (BG.slides[i].ppt && e.querySelectorAll(".ppt-chu.nho").length) nho.push((i + 1) + (/[?&]kiem-chu=dbg/.test(location.search) ? "[" + [].map.call(e.querySelectorAll(".ppt-chu.nho"), function (x) { return x._lyDoNho; }).join("; ") + "]" : ""));
         i++; buoc();
       }
     })();
