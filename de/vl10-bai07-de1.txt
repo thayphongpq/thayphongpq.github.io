@@ -8,48 +8,56 @@ A. tốc độ không đổi.
 *B. quỹ đạo là đường thẳng.
 C. quỹ đạo là đường tròn.
 D. vận tốc luôn bằng 0.
+Lời giải: Chuyển động thẳng là chuyển động có quỹ đạo là đường thẳng; tốc độ có thể thay đổi.
 
 Câu 2. Khi vật chuyển động thẳng theo một chiều không đổi thì
 *A. độ dịch chuyển và quãng đường đi được có độ lớn như nhau; vận tốc và tốc độ có độ lớn như nhau.
 B. độ dịch chuyển luôn lớn hơn quãng đường đi được.
 C. vận tốc luôn âm.
 D. quãng đường đi được bằng 0.
+Lời giải: Thẳng một chiều thì độ lớn độ dịch chuyển bằng quãng đường, nên độ lớn vận tốc bằng tốc độ.
 
 Câu 3. Một vật đang chuyển động thẳng theo chiều dương thì đổi chiều chuyển động. Trong khoảng thời gian vật chuyển động ngược chiều dương
 A. quãng đường đi được có giá trị âm.
 *B. quãng đường đi được vẫn có giá trị dương, còn độ dịch chuyển có giá trị âm.
 C. tốc độ có giá trị âm.
 D. vận tốc có giá trị dương.
+Lời giải: Quãng đường luôn dương; khi vật đi ngược chiều dương thì độ dịch chuyển (và vận tốc) mang giá trị âm.
 
 Câu 4. Trong chuyển động thẳng đều, d = v.t với v là hằng số. Đồ thị độ dịch chuyển – thời gian có dạng
 *A. một đoạn thẳng.
 B. một đường cong parabol.
 C. một đường tròn.
 D. một đường hypebol.
+Lời giải: d = v·t với v không đổi có dạng y = a·x nên đồ thị là đoạn thẳng.
 
 Câu 5. Độ dốc (hệ số góc) của đường biểu diễn trong đồ thị độ dịch chuyển – thời gian của chuyển động thẳng cho biết
 A. quãng đường đi được.
 B. thời gian chuyển động.
 *C. vận tốc của chuyển động.
 D. vị trí ban đầu của vật.
+Lời giải: Độ dốc $\dfrac{\Delta d}{\Delta t}$ của đồ thị d – t chính là vận tốc.
 
 Câu 6. Trên đồ thị độ dịch chuyển – thời gian, đoạn đồ thị nằm ngang (song song với trục thời gian) cho biết trong khoảng thời gian đó vật
 A. chuyển động nhanh dần.
 *B. đứng yên.
 C. chuyển động ngược chiều dương.
 D. chuyển động với vận tốc lớn nhất.
+Lời giải: Đoạn nằm ngang: d không đổi, vận tốc bằng 0, vật đứng yên.
 
 Câu 7. Trên đồ thị độ dịch chuyển – thời gian, đoạn đồ thị đi xuống (độ dịch chuyển giảm theo thời gian) cho biết trong khoảng thời gian đó vật
 A. đứng yên.
 B. chuyển động theo chiều dương.
 *C. chuyển động ngược chiều dương.
 D. có vận tốc dương.
+Lời giải: d giảm theo thời gian nên vận tốc âm: vật đi ngược chiều dương.
 
 Câu 8. Một bạn đi xe đạp thẳng, đều. Số liệu đo được: tại t = 0, d = 0; tại t = 50 s, d = 200 m; tại t = 100 s, d = 400 m. Vận tốc của bạn đó là
 A. 2 m/s.
 *B. 4 m/s.
 C. 0,25 m/s.
 D. 200 m/s.
+Lời giải: v = 200 : 50 = 4 m/s (kiểm tra: 400 : 100 = 4 m/s).
 
 Câu 9. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe đồ chơi chuyển động thẳng. Vận tốc của xe trên đoạn OA là
 Hình: de/hinh/vl10-b07-h1.svg
@@ -65,6 +73,7 @@ A. chuyển động theo chiều dương với vận tốc 3 m/s.
 *B. đứng yên.
 C. chuyển động ngược chiều dương.
 D. chuyển động với vận tốc 12 m/s.
+Lời giải: Từ 4 s đến 8 s đồ thị nằm ngang ở d = 12 m: xe đứng yên.
 
 Câu 11. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe đồ chơi chuyển động thẳng. Vận tốc của xe trên đoạn BC là
 Hình: de/hinh/vl10-b07-h1.svg
@@ -88,6 +97,7 @@ Hình: de/hinh/vl10-b07-h1.svg
 B. 12 m.
 C. 24 m.
 D. −12 m.
+Lời giải: Đồ thị đi từ O lên 12 m rồi trở về d = 0 lúc 12 s: xe về chỗ xuất phát, độ dịch chuyển bằng 0.
 
 Câu 14. Hình bên là đồ thị độ dịch chuyển – thời gian của hai xe (1) và (2) chuyển động thẳng cùng chiều. Vận tốc của xe (1) là
 Hình: de/hinh/vl10-b07-h2.svg
@@ -103,24 +113,28 @@ Hình: de/hinh/vl10-b07-h2.svg
 B. Xe (2) chuyển động nhanh hơn xe (1).
 C. Hai xe chuyển động nhanh như nhau.
 D. Xe (2) đứng yên.
+Lời giải: Trên đồ thị, sau 5 s xe (1) đi 50 m (v = 10 m/s), xe (2) đi 20 m (v = 4 m/s): đồ thị xe (1) dốc hơn nên xe (1) nhanh hơn.
 
 Câu 16. Hai vật chuyển động thẳng đều. Đồ thị độ dịch chuyển – thời gian của vật nào dốc hơn thì vật đó có
 *A. vận tốc lớn hơn.
 B. vận tốc nhỏ hơn.
 C. thời gian chuyển động dài hơn.
 D. quãng đường nhỏ hơn.
+Lời giải: Đồ thị càng dốc thì vận tốc càng lớn.
 
 Câu 17. Một vật chuyển động thẳng đều có độ dịch chuyển d = 5t (d tính bằng m, t tính bằng s). Độ dịch chuyển của vật sau 4 s là
 A. 9 m.
 *B. 20 m.
 C. 1,25 m.
 D. 5 m.
+Lời giải: d = 5 × 4 = 20 m.
 
 Câu 18. Khi vật chuyển động thẳng với vận tốc không đổi v > 0 (xuất phát từ gốc toạ độ) thì đồ thị d – t có dạng giống đồ thị của hàm số
 *A. y = a.x với a > 0 (đường xiên đi lên qua gốc toạ độ).
 B. y = a.x + b với a < 0 (đường xiên đi xuống).
 C. y = a (đường nằm ngang).
 D. y = a.x² (đường parabol).
+Lời giải: d = v·t với v > 0 giống hàm y = a·x (a > 0): đường xiên đi lên qua gốc toạ độ.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe đồ chơi điều khiển từ xa chuyển động thẳng. Các điểm gấp khúc của đồ thị ứng với: (2 s; 6 m), (5 s; 6 m), (9 s; −2 m), (11 s; −2 m).
@@ -156,6 +170,7 @@ Lời giải: Đồ thị chuyển động thẳng đều là đoạn thẳng. �
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng là đoạn thẳng đi từ điểm (0 s; 0 m) đến điểm (5 s; 18 m). Vận tốc của vật là bao nhiêu m/s?
 Đáp án: 3,6|3.6
+Lời giải: v = 18 : 5 = 3,6 m/s.
 
 Câu 2. Một xe đồ chơi chuyển động thẳng: trong 3 s đầu đi được 9 m theo chiều dương, sau đó đứng yên 2 s, rồi chuyển động ngược lại trong 3 s về đúng vị trí xuất phát. Quãng đường xe đi được trong 8 s là bao nhiêu mét?
 Đáp án: 18
@@ -167,6 +182,7 @@ Lời giải: $v = \dfrac{14 - 2}{3 - 0} = 4$ m/s.
 
 Câu 4. Đồ thị độ dịch chuyển – thời gian của một vật là đoạn thẳng đi từ điểm (0 s; 0 m) đến điểm (20 s; 50 m). Vận tốc của vật là bao nhiêu m/s?
 Đáp án: 2,5|2.5
+Lời giải: v = 50 : 20 = 2,5 m/s.
 
 Câu 5. Trên đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng đều có hai điểm (10 s; 15 m) và (30 s; 75 m). Vận tốc của vật là bao nhiêu m/s?
 Đáp án: 3

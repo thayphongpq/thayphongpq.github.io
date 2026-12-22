@@ -8,30 +8,35 @@ A. khối lượng của vật.
 *B. khi nào vật chuyển động, khi nào vật dừng, khi nào vật chuyển động nhanh, chậm, khi nào vật đổi chiều chuyển động.
 C. lực tác dụng lên vật.
 D. nhiệt độ của vật.
+Lời giải: Đồ thị d – t cho biết lúc nào vật chuyển động, dừng, nhanh hay chậm, đổi chiều.
 
 Câu 2. Trong đồ thị độ dịch chuyển – thời gian của chuyển động thẳng, vận tốc có giá trị bằng
 A. diện tích dưới đường biểu diễn.
 *B. hệ số góc (độ dốc) của đường biểu diễn.
 C. tung độ của điểm cuối.
 D. hoành độ của điểm cuối.
+Lời giải: Vận tốc bằng hệ số góc (độ dốc) của đồ thị d – t.
 
 Câu 3. Đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng đều là một đường xiên đi xuống. Vận tốc của vật
 A. dương.
 *B. âm.
 C. bằng 0.
 D. tăng dần.
+Lời giải: Đường xiên đi xuống: d giảm đều nên vận tốc âm.
 
 Câu 4. Khi vật chuyển động thẳng ngược chiều dương với tốc độ υ thì vận tốc của vật là
 A. v = υ.
 *B. v = −υ.
 C. v = 0.
 D. v = 2υ.
+Lời giải: Đi ngược chiều dương thì vận tốc mang dấu âm: v = −υ.
 
 Câu 5. Một học sinh đi xe đạp thẳng đều, cứ 100 m thì đi hết 20 s. Vận tốc của học sinh đó là
 A. 2 m/s.
 *B. 5 m/s.
 C. 20 m/s.
 D. 0,2 m/s.
+Lời giải: v = 100 : 20 = 5 m/s.
 
 Câu 6. Hình bên là đồ thị độ dịch chuyển – thời gian của một người bơi trong bể bơi dài 40 m. Vận tốc của người đó trong 20 s đầu là
 Hình: de/hinh/vl10-b07-h4.svg
@@ -39,6 +44,7 @@ Hình: de/hinh/vl10-b07-h4.svg
 B. 0,5 m/s.
 C. 40 m/s.
 D. 4 m/s.
+Lời giải: Trong 20 s đầu người đó đi được 40 m: v = 40 : 20 = 2 m/s.
 
 Câu 7. Hình bên là đồ thị độ dịch chuyển – thời gian của một người bơi trong bể bơi dài 40 m. Người đó không bơi (đứng yên) trong khoảng thời gian
 Hình: de/hinh/vl10-b07-h4.svg
@@ -46,6 +52,7 @@ A. từ 0 đến 20 s.
 *B. từ 20 s đến 30 s.
 C. từ 30 s đến 50 s.
 D. từ 0 đến 50 s.
+Lời giải: Từ 20 s đến 30 s đồ thị nằm ngang ở 40 m: người đó đứng yên.
 
 Câu 8. Hình bên là đồ thị độ dịch chuyển – thời gian của một người bơi trong bể bơi dài 40 m. Từ giây thứ 30 đến giây thứ 50, người đó
 Hình: de/hinh/vl10-b07-h4.svg
@@ -53,6 +60,7 @@ A. bơi theo chiều dương.
 *B. bơi ngược chiều dương (quay về chỗ xuất phát).
 C. đứng yên.
 D. bơi nhanh dần.
+Lời giải: Từ 30 s đến 50 s, d giảm từ 40 m về 0: bơi ngược chiều dương, quay về chỗ xuất phát.
 
 Câu 9. Hình bên là đồ thị độ dịch chuyển – thời gian của một người bơi trong bể bơi dài 40 m. Vận tốc của người đó từ B đến C là
 Hình: de/hinh/vl10-b07-h4.svg
@@ -68,6 +76,7 @@ A. 80 m và 0.
 *B. 0 và 80 m.
 C. 40 m và 80 m.
 D. 0 và 40 m.
+Lời giải: Bơi 40 m rồi về chỗ cũ: quãng đường 80 m, độ dịch chuyển bằng 0.
 
 Câu 11. Hình bên là đồ thị độ dịch chuyển – thời gian của một người bơi trong bể bơi dài 40 m. Tốc độ trung bình của người đó trong cả 50 s là
 Hình: de/hinh/vl10-b07-h4.svg
@@ -83,6 +92,7 @@ A. gốc toạ độ.
 *B. cách gốc toạ độ 10 m theo chiều dương.
 C. cách gốc toạ độ 50 m.
 D. cách gốc toạ độ 8 m.
+Lời giải: Tại t = 0 đồ thị bắt đầu ở d = 10 m: vật cách gốc 10 m theo chiều dương.
 
 Câu 13. Hình bên là đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng. Vận tốc của vật là
 Hình: de/hinh/vl10-b07-h5.svg
@@ -105,24 +115,28 @@ A. 4 m/s.
 *B. 5 m/s.
 C. 7,5 m/s.
 D. 20 m/s.
+Lời giải: $v = \dfrac{30 - 10}{6 - 2} = 5$ m/s.
 
 Câu 16. Đồ thị độ dịch chuyển – thời gian của một vật là đường thẳng song song với trục thời gian, cắt trục độ dịch chuyển tại 5 m. Vật
 A. chuyển động thẳng đều với vận tốc 5 m/s.
 *B. đứng yên tại vị trí cách gốc toạ độ 5 m.
 C. chuyển động ngược chiều dương.
 D. chuyển động nhanh dần.
+Lời giải: Đồ thị nằm ngang ở d = 5 m: vật đứng yên cách gốc 5 m.
 
 Câu 17. Một vật chuyển động thẳng đều từ vị trí cách gốc toạ độ 10 m với vận tốc −2 m/s. Đồ thị độ dịch chuyển – thời gian của vật
 A. là đường xiên đi lên qua gốc toạ độ.
 *B. là đường xiên đi xuống, cắt trục thời gian tại t = 5 s.
 C. là đường nằm ngang.
 D. là đường xiên đi lên, cắt trục thời gian tại t = 5 s.
+Lời giải: d = 10 − 2t giảm dần (đường xiên đi xuống); d = 0 khi t = 5 s.
 
 Câu 18. Một vật chuyển động thẳng theo chiều dương: từ 0 đến 2 s đi được 4 m; từ 2 s đến 4 s đi được thêm 10 m. Trên đồ thị độ dịch chuyển – thời gian
 A. đoạn từ 0 đến 2 s dốc hơn.
 *B. đoạn từ 2 s đến 4 s dốc hơn, vì vật chuyển động nhanh hơn.
 C. hai đoạn dốc như nhau.
 D. đoạn từ 2 s đến 4 s nằm ngang.
+Lời giải: Từ 2 s đến 4 s vật đi 10 m (5 m/s) nhanh hơn 4 m trong 2 s đầu (2 m/s), nên đoạn đó dốc hơn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Hình bên là đồ thị độ dịch chuyển – thời gian của một người bơi trong bể bơi dài 40 m.
@@ -158,9 +172,11 @@ Lời giải: Tốc độ luôn dương; chỉ vận tốc mới có thể âm k
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Đồ thị độ dịch chuyển – thời gian của một người bơi là đoạn thẳng đi từ điểm (0 s; 0 m) đến điểm (15 s; 45 m). Vận tốc của người đó là bao nhiêu m/s?
 Đáp án: 3
+Lời giải: v = 45 : 15 = 3 m/s.
 
 Câu 2. Một bạn đi bộ thẳng đều, cứ 100 m đi hết 25 s. Bạn đó đi hết quãng đường 1000 m trong bao nhiêu giây?
 Đáp án: 250
+Lời giải: v = 100 : 25 = 4 m/s; t = 1 000 : 4 = 250 s.
 
 Câu 3. Một vật chuyển động thẳng đều, độ dịch chuyển của vật giảm từ 40 m xuống 10 m trong 6 s. Vận tốc của vật là bao nhiêu m/s?
 Đáp án: -5|−5
@@ -168,6 +184,7 @@ Lời giải: $v = \dfrac{10 - 40}{6} = -5$ m/s.
 
 Câu 4. Một người bơi trong bể dài 25 m, bơi đi rồi bơi về 2 lượt (mỗi lượt gồm đi hết chiều dài bể và quay về chỗ xuất phát). Quãng đường người đó bơi được là bao nhiêu mét?
 Đáp án: 100
+Lời giải: Mỗi lượt đi và về: 2 × 25 = 50 m; 2 lượt: 100 m.
 
 Câu 5. Một người bơi xuất phát từ vị trí d = 0 tại t = 0; đến t = 40 s người đó ở vị trí d = 20 m (sau khi đã bơi đi và quay lại). Độ lớn vận tốc trung bình của người đó trong 40 s là bao nhiêu m/s?
 Đáp án: 0,5|0.5

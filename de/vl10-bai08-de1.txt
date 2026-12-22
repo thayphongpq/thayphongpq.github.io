@@ -8,36 +8,42 @@ A. quỹ đạo là đường thẳng.
 *B. vận tốc thay đổi.
 C. vận tốc không đổi.
 D. quãng đường không đổi.
+Lời giải: Chuyển động biến đổi là chuyển động có vận tốc thay đổi (về độ lớn hoặc hướng).
 
 Câu 2. Gia tốc là đại lượng cho biết
 A. vật chuyển động nhanh hay chậm.
 *B. sự thay đổi nhanh hay chậm của vận tốc theo thời gian.
 C. quãng đường vật đi được trong một đơn vị thời gian.
 D. hướng chuyển động của vật.
+Lời giải: Gia tốc cho biết vận tốc thay đổi nhanh hay chậm theo thời gian.
 
 Câu 3. Trong hệ SI, đơn vị của gia tốc là
 A. m/s.
 *B. m/s².
 C. km/h.
 D. m².s.
+Lời giải: a = Δv/Δt có đơn vị (m/s)/s = m/s².
 
 Câu 4. Gia tốc là một đại lượng vectơ vì
 *A. độ biến thiên vận tốc $\Delta\vec{v}$ là một đại lượng vectơ.
 B. gia tốc luôn dương.
 C. gia tốc có đơn vị là m/s².
 D. gia tốc đo được bằng tốc kế.
+Lời giải: $\vec{a} = \dfrac{\Delta\vec{v}}{\Delta t}$ mà $\Delta\vec{v}$ là vectơ nên gia tốc là vectơ.
 
 Câu 5. Chuyển động của vật là nhanh dần khi
 *A. vectơ gia tốc cùng chiều với vectơ vận tốc (a.v > 0).
 B. vectơ gia tốc ngược chiều với vectơ vận tốc (a.v < 0).
 C. gia tốc bằng 0.
 D. vận tốc bằng 0.
+Lời giải: Nhanh dần khi gia tốc cùng chiều vận tốc, tức a.v > 0.
 
 Câu 6. Chuyển động của vật là chậm dần khi
 A. a.v > 0.
 *B. a.v < 0.
 C. a = 0.
 D. v không đổi.
+Lời giải: Chậm dần khi gia tốc ngược chiều vận tốc, tức a.v < 0.
 
 Câu 7. Một xe đang chuyển động thẳng với vận tốc 8 m/s thì tăng tốc, sau 4 s đạt vận tốc 14 m/s. Gia tốc của xe là
 A. 2 m/s².
@@ -51,6 +57,7 @@ A. 3 m/s².
 *B. −3 m/s².
 C. −75 m/s².
 D. 0,33 m/s².
+Lời giải: $a = \dfrac{0 - 15}{5} = -3$ m/s².
 
 Câu 9. Một xe tăng tốc từ 36 km/h lên 72 km/h trong 10 s. Gia tốc của xe là
 *A. 1 m/s².
@@ -64,24 +71,28 @@ A. gia tốc.
 *B. vận tốc tức thời.
 C. quãng đường.
 D. vận tốc trung bình.
+Lời giải: Tốc kế đo trực tiếp vận tốc (tốc độ) tức thời.
 
 Câu 11. Gia tốc xác định bằng $a = \dfrac{\Delta v}{\Delta t}$ được gọi là gia tốc trung bình. Có thể coi đó là gia tốc tức thời khi
 A. Δt rất lớn.
 *B. Δt rất nhỏ.
 C. Δv = 0.
 D. vật đứng yên.
+Lời giải: Gia tốc trung bình trong khoảng Δt rất nhỏ được coi là gia tốc tức thời.
 
 Câu 12. Trong đời sống, "gia tốc" thường được hiểu là tăng thêm tốc độ. Trong vật lí, gia tốc
 A. chỉ dùng để mô tả sự tăng vận tốc.
 *B. được dùng để mô tả cả sự tăng và sự giảm vận tốc.
 C. chỉ dùng để mô tả sự giảm vận tốc.
 D. không liên quan đến vận tốc.
+Lời giải: Trong vật lí, gia tốc mô tả cả sự tăng và giảm vận tốc (gia tốc âm khi chậm dần theo chiều dương).
 
 Câu 13. Ngoài sự thay đổi độ lớn của vận tốc, gia tốc còn được dùng để mô tả
 A. sự thay đổi khối lượng của vật.
 *B. sự thay đổi hướng của vận tốc.
 C. sự thay đổi quỹ đạo thành đường thẳng.
 D. sự thay đổi nhiệt độ của vật.
+Lời giải: Vận tốc là vectơ nên gia tốc còn mô tả sự đổi hướng của vận tốc, ví dụ chuyển động tròn.
 
 Câu 14. Hình bên là đồ thị vận tốc – thời gian của một xe chuyển động thẳng. Gia tốc của xe trong 5 s đầu là
 Hình: de/hinh/vl10-b08-h1.svg
@@ -97,6 +108,7 @@ A. đứng yên.
 *B. chuyển động với vận tốc không đổi 10 m/s, gia tốc bằng 0.
 C. chuyển động nhanh dần.
 D. chuyển động chậm dần.
+Lời giải: Từ 5 s đến 15 s đồ thị nằm ngang ở 10 m/s: vận tốc không đổi, gia tốc bằng 0.
 
 Câu 16. Hình bên là đồ thị vận tốc – thời gian của một xe chuyển động thẳng. Gia tốc của xe từ giây thứ 15 đến giây thứ 20 là
 Hình: de/hinh/vl10-b08-h1.svg
@@ -104,6 +116,7 @@ A. 2 m/s².
 *B. −2 m/s².
 C. 0.
 D. −10 m/s².
+Lời giải: Vận tốc giảm từ 10 m/s về 0 trong 5 s: $a = \dfrac{0 - 10}{5} = -2$ m/s².
 
 Câu 17. Một xe đang chạy với vận tốc 18 m/s thì chuyển động chậm dần với gia tốc có độ lớn 1,5 m/s². Thời gian từ lúc bắt đầu chậm dần đến khi xe dừng lại là
 A. 27 s.
@@ -117,6 +130,7 @@ A. dương.
 *B. âm (ngược chiều với vận tốc).
 C. bằng 0.
 D. cùng chiều với vận tốc.
+Lời giải: Chậm dần theo chiều dương thì gia tốc ngược chiều vận tốc, tức âm.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Vận tốc tức thời của một ô tô chạy trên đường thẳng được ghi lại sau mỗi 2 s: t (s): 0; 2; 4; 6; 8 – v (m/s): 0; 3; 6; 9; 12.
@@ -155,6 +169,7 @@ Lời giải: 54 km/h = 15 m/s; $|a| = \dfrac{15}{5} = 3$ m/s².
 
 Câu 2. Một xe bắt đầu chuyển động nhanh dần từ trạng thái đứng yên với gia tốc 2,5 m/s². Sau 4 s, vận tốc của xe là bao nhiêu m/s?
 Đáp án: 10
+Lời giải: v = v₀ + at = 0 + 2,5 × 4 = 10 m/s.
 
 Câu 3. Một xe đang có vận tốc 5 m/s thì tăng tốc với gia tốc 0,5 m/s². Sau bao nhiêu giây xe đạt vận tốc 9 m/s?
 Đáp án: 8
@@ -166,6 +181,8 @@ Lời giải: 5 m/s → 15 m/s; $a = \dfrac{10}{5} = 2$ m/s².
 
 Câu 5. Một xe đang chạy với vận tốc 20 m/s thì chuyển động chậm dần với gia tốc −4 m/s². Sau bao nhiêu giây xe dừng lại?
 Đáp án: 5
+Lời giải: $t = \dfrac{0 - 20}{-4} = 5$ s.
 
 Câu 6. Vận tốc của một quả bóng tăng thêm 12 m/s trong thời gian 0,5 s khi bị đá. Độ lớn gia tốc trung bình của quả bóng trong thời gian đó là bao nhiêu m/s²?
 Đáp án: 24
+Lời giải: $a = \dfrac{12}{0{,}5} = 24$ m/s².

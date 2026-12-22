@@ -8,30 +8,35 @@ Câu 1. Dựa vào đồ thị độ dịch chuyển – thời gian của chuy�
 B. khối lượng của vật.
 C. lực tác dụng lên vật.
 D. hình dạng quỹ đạo của vật trong không gian.
+Lời giải: Từ đồ thị d – t đọc được vị trí, và từ độ dốc tính được vận tốc tại mọi thời điểm.
 
 Câu 2. Đồ thị độ dịch chuyển – thời gian của hai vật chuyển động thẳng đều là hai đường thẳng song song. Hai vật có
 *A. cùng vận tốc.
 B. cùng vị trí ban đầu.
 C. vận tốc ngược dấu.
 D. vận tốc bằng 0.
+Lời giải: Hai đường song song có cùng độ dốc nên cùng vận tốc.
 
 Câu 3. Đồ thị độ dịch chuyển – thời gian của hai vật chuyển động thẳng trên cùng một đường thẳng cắt nhau tại một điểm. Tại thời điểm ứng với giao điểm đó, hai vật
 A. có cùng vận tốc.
 *B. ở cùng một vị trí (gặp nhau).
 C. đều đứng yên.
 D. đổi chiều chuyển động.
+Lời giải: Giao điểm: cùng thời điểm, cùng toạ độ, tức hai vật gặp nhau.
 
 Câu 4. Đồ thị độ dịch chuyển – thời gian của chuyển động thẳng đều là một đoạn thẳng vì
 A. vật đi trên đường thẳng.
 *B. biểu thức d = v.t (v không đổi) có dạng hàm số y = a.x.
 C. vật đứng yên.
 D. thời gian chuyển động ngắn.
+Lời giải: d = v·t (v không đổi) có dạng hàm số bậc nhất y = a·x nên đồ thị là đoạn thẳng.
 
 Câu 5. Khi vẽ đồ thị độ dịch chuyển – thời gian, chọn trên trục tung 1 cm ứng với 200 m. Độ dịch chuyển 1000 m được biểu diễn bằng đoạn dài
 A. 2 cm.
 *B. 5 cm.
 C. 10 cm.
 D. 0,5 cm.
+Lời giải: 1 000 : 200 = 5 cm.
 
 Câu 6. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe chuyển động thẳng. Vận tốc của xe trong 3 s đầu là
 Hình: de/hinh/vl10-b07-h6.svg
@@ -39,6 +44,7 @@ A. 9 m/s.
 *B. 3 m/s.
 C. 0,33 m/s.
 D. 6 m/s.
+Lời giải: Trong 3 s đầu xe đi từ 0 đến 9 m: v = 9 : 3 = 3 m/s.
 
 Câu 7. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe chuyển động thẳng. Từ giây thứ 3 đến giây thứ 6, xe
 Hình: de/hinh/vl10-b07-h6.svg
@@ -46,6 +52,7 @@ Hình: de/hinh/vl10-b07-h6.svg
 B. chuyển động với vận tốc 9 m/s.
 C. chuyển động ngược chiều dương.
 D. đổi chiều chuyển động.
+Lời giải: Từ 3 s đến 6 s đồ thị nằm ngang ở 9 m: xe đứng yên cách gốc 9 m.
 
 Câu 8. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe chuyển động thẳng. Vận tốc của xe từ giây thứ 6 đến giây thứ 10 là
 Hình: de/hinh/vl10-b07-h6.svg
@@ -61,6 +68,7 @@ A. trùng với gốc toạ độ.
 *B. cách gốc toạ độ 3 m về phía ngược chiều dương.
 C. cách gốc toạ độ 9 m về phía chiều dương.
 D. cách gốc toạ độ 12 m.
+Lời giải: Từ 6 s đến 10 s xe lùi từ 9 m về −3 m; tại 10 s xe cách gốc 3 m về phía ngược chiều dương.
 
 Câu 10. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe chuyển động thẳng. Quãng đường xe đi được trong 12 s là
 Hình: de/hinh/vl10-b07-h6.svg
@@ -84,6 +92,7 @@ A. 100 m/s.
 *B. 10 m/s.
 C. 6 m/s.
 D. −6 m/s.
+Lời giải: Xe (1) đi từ gốc, sau 10 s ở 100 m: v₁ = 100 : 10 = 10 m/s.
 
 Câu 13. Hình bên là đồ thị độ dịch chuyển – thời gian của hai xe (1) và (2) chuyển động thẳng trên cùng một đường. Vận tốc của xe (2) là
 Hình: de/hinh/vl10-b07-h7.svg
@@ -99,6 +108,7 @@ A. Hai xe chuyển động cùng chiều.
 *B. Hai xe chuyển động ngược chiều nhau.
 C. Xe (2) đứng yên.
 D. Hai xe không bao giờ gặp nhau.
+Lời giải: Đồ thị xe (1) đi lên (v > 0), xe (2) đi xuống từ 60 m về 0 (v = −6 m/s): hai xe ngược chiều.
 
 Câu 15. Hình bên là đồ thị độ dịch chuyển – thời gian của hai xe (1) và (2) chuyển động thẳng trên cùng một đường. Tại thời điểm t = 0, hai xe cách nhau
 Hình: de/hinh/vl10-b07-h7.svg
@@ -106,24 +116,28 @@ A. 0.
 B. 40 m.
 *C. 60 m.
 D. 100 m.
+Lời giải: Lúc t = 0 xe (1) ở 0 m, xe (2) ở 60 m: cách nhau 60 m.
 
 Câu 16. Trên đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng đều có hai điểm (4 s; 30 m) và (10 s; 6 m). Vận tốc của vật là
 A. 4 m/s.
 *B. −4 m/s.
 C. −2,4 m/s.
 D. 3 m/s.
+Lời giải: $v = \dfrac{6 - 30}{10 - 4} = -4$ m/s.
 
 Câu 17. Một vật chuyển động thẳng có đổi chiều. Để tính quãng đường vật đi được từ đồ thị độ dịch chuyển – thời gian, ta
 A. lấy độ dịch chuyển ở thời điểm cuối.
 *B. cộng độ lớn của độ dịch chuyển trên từng đoạn chuyển động theo một chiều.
 C. lấy hiệu độ dịch chuyển cuối và đầu.
 D. nhân vận tốc cuối với thời gian.
+Lời giải: Có đổi chiều thì cộng độ lớn độ dịch chuyển của từng đoạn đi một chiều.
 
 Câu 18. Vận tốc trung bình của một vật trong khoảng thời gian từ $t_1$ đến $t_2$ được xác định từ đồ thị độ dịch chuyển – thời gian bằng
 A. $\dfrac{d_2 + d_1}{t_2 + t_1}$.
 *B. $\dfrac{d_2 - d_1}{t_2 - t_1}$.
 C. $d_2 - d_1$.
 D. $\dfrac{t_2 - t_1}{d_2 - d_1}$.
+Lời giải: $v_{tb} = \dfrac{d_2 - d_1}{t_2 - t_1}$.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Hình bên là đồ thị độ dịch chuyển – thời gian của một xe chuyển động thẳng. Các điểm gấp khúc ứng với (3 s; 9 m), (6 s; 9 m), (10 s; −3 m).
@@ -159,6 +173,7 @@ Lời giải: Cả chuyến: s = 1000 m, d = 600 m trong 250 s: tốc độ trun
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng là đoạn thẳng đi từ điểm (0 s; 0 m) đến điểm (8 s; 28 m). Vận tốc của vật là bao nhiêu m/s?
 Đáp án: 3,5|3.5
+Lời giải: v = 28 : 8 = 3,5 m/s.
 
 Câu 2. Xe (1) chuyển động thẳng đều từ gốc toạ độ với vận tốc 8 m/s; cùng lúc đó xe (2) chuyển động thẳng đều trên cùng đường từ vị trí d = 90 m với vận tốc −10 m/s. Hai xe gặp nhau sau bao nhiêu giây?
 Đáp án: 5
@@ -166,12 +181,16 @@ Lời giải: 8t = 90 − 10t ⇒ t = 5 s.
 
 Câu 3. Trên đồ thị độ dịch chuyển – thời gian của một vật chuyển động thẳng đều có hai điểm (2 s; 14 m) và (6 s; 2 m). Vận tốc của vật là bao nhiêu m/s?
 Đáp án: -3|−3
+Lời giải: $v = \dfrac{2 - 14}{6 - 2} = -3$ m/s.
 
 Câu 4. Một xe chuyển động thẳng: đi 15 m theo chiều dương, dừng lại một lúc, rồi đi ngược lại 20 m. Quãng đường xe đi được là bao nhiêu mét?
 Đáp án: 35
+Lời giải: Quãng đường = 15 + 20 = 35 m.
 
 Câu 5. Một xe chuyển động thẳng: đi 15 m theo chiều dương, dừng lại một lúc, rồi đi ngược lại 20 m. Độ dịch chuyển của xe là bao nhiêu mét?
 Đáp án: -5|−5
+Lời giải: Độ dịch chuyển = 15 − 20 = −5 m.
 
 Câu 6. Khi vẽ đồ thị độ dịch chuyển – thời gian, chọn trên trục hoành 1 cm ứng với 50 s. Thời điểm 175 s cách gốc toạ độ trên trục hoành bao nhiêu xentimét?
 Đáp án: 3,5|3.5
+Lời giải: 175 : 50 = 3,5 cm.

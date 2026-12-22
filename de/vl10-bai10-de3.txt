@@ -8,66 +8,77 @@ A. với gia tốc tỉ lệ thuận với khối lượng.
 B. với gia tốc tỉ lệ nghịch với khối lượng.
 *C. với cùng một gia tốc g.
 D. với vận tốc không đổi.
+Lời giải: Ở cùng một nơi gần mặt đất, mọi vật rơi tự do với cùng gia tốc g.
 
 Câu 2. Rơi tự do là chuyển động thẳng nhanh dần đều
 *A. không vận tốc ban đầu, theo phương thẳng đứng, chiều từ trên xuống.
 B. có vận tốc ban đầu, theo phương nằm ngang.
 C. theo phương thẳng đứng, chiều từ dưới lên.
 D. với gia tốc giảm dần.
+Lời giải: Rơi tự do: nhanh dần đều, không vận tốc ban đầu, thẳng đứng từ trên xuống.
 
 Câu 3. Bỏ qua sức cản không khí, một quả tạ và một viên bi nhỏ được thả rơi cùng lúc từ cùng một độ cao. Nhận xét nào đúng?
 A. Quả tạ chạm đất trước.
 B. Viên bi chạm đất trước.
 C. Không vật nào rơi.
 *D. Hai vật chạm đất cùng lúc.
+Lời giải: Bỏ qua sức cản, mọi vật rơi cùng gia tốc nên chạm đất cùng lúc.
 
 Câu 4. Chuyển động của chiếc lá rơi trong không khí không được coi là rơi tự do vì
 A. chiếc lá rất nhẹ nên không chịu trọng lực.
 *B. lực cản không khí tác dụng lên chiếc lá lớn so với trọng lực của nó.
 C. chiếc lá rơi theo phương thẳng đứng.
 D. chiếc lá có màu xanh.
+Lời giải: Lực cản không khí lên chiếc lá lớn so với trọng lực nên không thể coi là rơi tự do.
 
 Câu 5. Vận động viên nhảy dù khi dù đã mở không chuyển động rơi tự do vì
 A. vận động viên không chịu trọng lực.
 B. vận động viên rơi quá nhanh.
 *C. lực cản không khí tác dụng lên dù rất lớn, không thể bỏ qua.
 D. vận động viên chuyển động theo phương nằm ngang.
+Lời giải: Dù mở tạo lực cản rất lớn, không bỏ qua được nên không phải rơi tự do.
 
 Câu 6. Gia tốc rơi tự do g = 9,8 m/s² có nghĩa là
 A. mỗi giây vật rơi được 9,8 m.
 *B. mỗi giây vận tốc của vật rơi tự do tăng thêm 9,8 m/s.
 C. vận tốc của vật luôn bằng 9,8 m/s.
 D. vật rơi hết 9,8 s.
+Lời giải: g = 9,8 m/s² nghĩa là mỗi giây vận tốc vật tăng thêm 9,8 m/s.
 
 Câu 7. Một vật rơi tự do tại nơi có g = 9,8 m/s². Quãng đường vật rơi được trong 3 s đầu là
 A. 29,4 m.
 *B. 44,1 m.
 C. 88,2 m.
 D. 14,7 m.
+Lời giải: $s = \dfrac{1}{2}gt^2 = \dfrac{1}{2} \cdot 9{,}8 \cdot 3^2 = 44{,}1$ m.
 
 Câu 8. Một vật rơi tự do tại nơi có g = 10 m/s². Vận tốc của vật sau 5 s kể từ lúc bắt đầu rơi là
 A. 25 m/s.
 B. 125 m/s.
 *C. 50 m/s.
 D. 10 m/s.
+Lời giải: $v = gt = 10 \cdot 5 = 50$ m/s.
 
 Câu 9. Một vật rơi tự do từ độ cao 80 m xuống đất, lấy g = 10 m/s². Thời gian rơi của vật là
 *A. 4 s.
 B. 8 s.
 C. 16 s.
 D. 2 s.
+Lời giải: $t = \sqrt{\dfrac{2h}{g}} = \sqrt{\dfrac{2 \cdot 80}{10}} = 4$ s.
 
 Câu 10. Một vật rơi tự do từ độ cao 5 m xuống đất, lấy g = 10 m/s². Vận tốc của vật khi chạm đất là
 A. 50 m/s.
 B. 5 m/s.
 C. 100 m/s.
 *D. 10 m/s.
+Lời giải: $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 5} = 10$ m/s.
 
 Câu 11. Một vật rơi tự do không vận tốc đầu. Tỉ số giữa quãng đường vật rơi được trong 1 s đầu và trong 2 s đầu là
 A. 1 : 2.
 *B. 1 : 4.
 C. 1 : 3.
 D. 2 : 1.
+Lời giải: s tỉ lệ với $t^2$: $s_1 : s_2 = 1^2 : 2^2 = 1 : 4$.
 
 Câu 12. Một vật rơi tự do từ độ cao h, vận tốc lúc chạm đất là v. Khi vật đã rơi được nửa độ cao $\dfrac{h}{2}$ thì vận tốc của vật là
 A. $\dfrac{v}{2}$.
@@ -81,36 +92,42 @@ A. khối lượng của vật.
 *B. quãng đường vật rơi được và khoảng thời gian tương ứng.
 C. màu sắc của vật.
 D. thể tích của vật.
+Lời giải: Từ ảnh hoạt nghiệm đo quãng đường s và thời gian t, rồi tính $g = \dfrac{2s}{t^2}$.
 
 Câu 14. Hai viên bi cùng kích thước, một bằng sắt, một bằng thuỷ tinh, rơi nhanh như nhau trong không khí. Điều này chứng tỏ
 A. trọng lượng hai viên bi bằng nhau.
 B. vật nặng rơi nhanh hơn vật nhẹ.
 C. không khí không tác dụng lực lên vật.
 *D. sự rơi nhanh hay chậm không phụ thuộc vào vật nặng hay nhẹ khi lực cản không khí không đáng kể.
+Lời giải: Khi lực cản không đáng kể, vật nặng hay nhẹ rơi nhanh như nhau.
 
 Câu 15. Thả rơi tự do vật A từ độ cao $h_A$ và vật B từ độ cao $h_B = \dfrac{h_A}{4}$. Tỉ số thời gian rơi $\dfrac{t_A}{t_B}$ là
 A. 4.
 B. 16.
 *C. 2.
 D. 0,5.
+Lời giải: $t = \sqrt{\dfrac{2h}{g}}$ tỉ lệ với $\sqrt{h}$: $\dfrac{t_A}{t_B} = \sqrt{4} = 2$.
 
 Câu 16. Một vật rơi tự do tại nơi có g = 10 m/s². Quãng đường vật rơi được trong 2 s đầu là
 *A. 20 m.
 B. 40 m.
 C. 10 m.
 D. 80 m.
+Lời giải: $s = \dfrac{1}{2}gt^2 = \dfrac{1}{2} \cdot 10 \cdot 2^2 = 20$ m.
 
 Câu 17. Gia tốc rơi tự do ở các nơi khác nhau trên Trái Đất
 A. luôn bằng 9,8 m/s².
 *B. có thể khác nhau, vì phụ thuộc vĩ độ địa lí và độ cao.
 C. luôn bằng 10 m/s².
 D. phụ thuộc khối lượng của vật rơi.
+Lời giải: g thay đổi theo vĩ độ và độ cao (khoảng 9,78 đến 9,83 m/s² trên mặt đất).
 
 Câu 18. Đơn vị của gia tốc rơi tự do g là
 A. m/s.
 B. N.
 *C. m/s².
 D. m.
+Lời giải: g là gia tốc nên có đơn vị m/s².
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Thả một hòn bi từ trên cao, hòn bi rơi tự do và chạm đất sau 2,5 s. Lấy g = 9,8 m/s².
@@ -139,16 +156,20 @@ a) Giá trị của g phụ thuộc vào vĩ độ địa lí. (Đ)
 b) Giá trị của g phụ thuộc vào độ cao. (Đ)
 c) Vật nặng có gia tốc rơi tự do lớn hơn vật nhẹ. (S)
 d) Đơn vị của g trong hệ SI là m/s². (Đ)
+Lời giải: Gia tốc rơi tự do không phụ thuộc khối lượng: vật nặng và nhẹ rơi cùng gia tốc.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật rơi tự do tại nơi có g = 10 m/s². Vận tốc của vật sau 6 s kể từ lúc bắt đầu rơi là bao nhiêu m/s?
 Đáp án: 60
+Lời giải: $v = gt = 10 \cdot 6 = 60$ m/s.
 
 Câu 2. Một vật rơi tự do từ độ cao 125 m xuống đất, lấy g = 10 m/s². Vận tốc của vật lúc chạm đất là bao nhiêu m/s?
 Đáp án: 50
+Lời giải: $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 125} = 50$ m/s.
 
 Câu 3. Một vật rơi tự do tại nơi có g = 9,8 m/s². Quãng đường vật rơi được trong 2 s đầu là bao nhiêu mét?
 Đáp án: 19,6|19.6
+Lời giải: $s = \dfrac{1}{2}gt^2 = \dfrac{1}{2} \cdot 9{,}8 \cdot 2^2 = 19{,}6$ m.
 
 Câu 4. Một vật rơi tự do tại nơi có g = 10 m/s². Quãng đường vật rơi được trong giây thứ 5 (từ t = 4 s đến t = 5 s) là bao nhiêu mét?
 Đáp án: 45
@@ -156,6 +177,7 @@ Lời giải: 125 − 80 = 45 m.
 
 Câu 5. Một vật rơi tự do chạm đất với vận tốc 40 m/s, lấy g = 10 m/s². Thời gian rơi của vật là bao nhiêu giây?
 Đáp án: 4
+Lời giải: $t = \dfrac{v}{g} = \dfrac{40}{10} = 4$ s.
 
 Câu 6. Ảnh hoạt nghiệm cho thấy một hòn bi thép rơi tự do được 1,227 m trong 0,5 s đầu. Gia tốc rơi tự do tính từ số liệu này là bao nhiêu m/s²? (Làm tròn đến hàng phần mười.)
 Đáp án: 9,8|9.8

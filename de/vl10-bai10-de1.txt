@@ -8,18 +8,21 @@ A. sự rơi của vật nặng trong không khí.
 B. sự rơi có vận tốc không đổi.
 *C. sự rơi chỉ dưới tác dụng của trọng lực.
 D. sự rơi dưới tác dụng của lực cản không khí.
+Lời giải: Rơi tự do là sự rơi chỉ dưới tác dụng của trọng lực.
 
 Câu 2. Trong thí nghiệm với ống hút chân không, khi trong ống không còn không khí, viên bi chì và chiếc lông chim
 *A. rơi nhanh như nhau.
 B. viên bi chì rơi nhanh hơn.
 C. chiếc lông chim rơi nhanh hơn.
 D. đều không rơi.
+Lời giải: Hết không khí thì không còn lực cản, mọi vật rơi nhanh như nhau.
 
 Câu 3. Trong không khí, sự rơi nhanh hay chậm của các vật phụ thuộc vào
 A. màu sắc của vật.
 B. nhiệt độ của vật.
 C. thể tích của vật.
 *D. độ lớn của lực cản không khí so với trọng lực tác dụng lên vật.
+Lời giải: Trong không khí, vật rơi nhanh hay chậm tuỳ lực cản không khí lớn hay nhỏ so với trọng lực.
 
 Câu 4. Chuyển động nào sau đây có thể coi là rơi tự do?
 A. Chiếc lá vàng rơi.
@@ -33,30 +36,35 @@ A. phương nằm ngang, chiều từ trái sang phải.
 *B. phương thẳng đứng, chiều từ trên xuống.
 C. phương thẳng đứng, chiều từ dưới lên.
 D. phương xiên, chiều từ trên xuống.
+Lời giải: Trọng lực thẳng đứng hướng xuống nên rơi tự do theo phương thẳng đứng, chiều từ trên xuống.
 
 Câu 6. Chuyển động rơi tự do là chuyển động
 A. thẳng đều.
 B. thẳng chậm dần đều.
 *C. thẳng nhanh dần đều.
 D. tròn đều.
+Lời giải: Rơi tự do có gia tốc g không đổi, vận tốc tăng đều: thẳng nhanh dần đều.
 
 Câu 7. Giá trị của gia tốc rơi tự do g phụ thuộc vào
 *A. vĩ độ địa lí và độ cao.
 B. khối lượng của vật rơi.
 C. hình dạng của vật rơi.
 D. màu sắc của vật rơi.
+Lời giải: g phụ thuộc vĩ độ địa lí và độ cao, không phụ thuộc vật rơi.
 
 Câu 8. Một vật rơi tự do tại nơi có g = 9,8 m/s². Vận tốc của vật sau 2 s kể từ lúc bắt đầu rơi là
 A. 9,8 m/s.
 B. 4,9 m/s.
 C. 39,2 m/s.
 *D. 19,6 m/s.
+Lời giải: $v = gt = 9{,}8 \cdot 2 = 19{,}6$ m/s.
 
 Câu 9. Một vật rơi tự do tại nơi có g = 10 m/s². Quãng đường vật rơi được trong 3 s đầu tiên là
 A. 30 m.
 *B. 45 m.
 C. 90 m.
 D. 15 m.
+Lời giải: $s = \dfrac{1}{2}gt^2 = \dfrac{1}{2} \cdot 10 \cdot 3^2 = 45$ m.
 
 Câu 10. Một vật rơi tự do từ độ cao 20 m xuống đất, lấy g = 10 m/s². Vận tốc của vật khi chạm đất là
 A. 200 m/s.
@@ -70,36 +78,42 @@ Câu 11. Một vật rơi tự do từ độ cao 45 m xuống đất, lấy g = 
 B. 4,5 s.
 C. 9 s.
 D. 2 s.
+Lời giải: $t = \sqrt{\dfrac{2h}{g}} = \sqrt{\dfrac{2 \cdot 45}{10}} = 3$ s.
 
 Câu 12. Thả hai tờ giấy giống nhau, một tờ vo tròn và một tờ để nguyên, từ cùng một độ cao. Tờ giấy vo tròn rơi nhanh hơn vì
 A. tờ giấy vo tròn nặng hơn.
 B. tờ giấy vo tròn chịu trọng lực lớn hơn.
 *C. lực cản không khí tác dụng lên tờ giấy vo tròn nhỏ hơn.
 D. tờ giấy để nguyên không chịu trọng lực.
+Lời giải: Hai tờ nặng như nhau, nhưng tờ vo tròn có diện tích cản nhỏ hơn nên chịu lực cản không khí nhỏ hơn và rơi nhanh hơn.
 
 Câu 13. Thả hai viên bi có cùng kích thước, một bằng sắt và một bằng thuỷ tinh, từ cùng một độ cao. Hai viên bi rơi nhanh như nhau vì
 A. hai viên bi có cùng khối lượng.
 *B. lực cản không khí tác dụng lên hai viên bi đều không đáng kể so với trọng lực, nên cả hai coi như rơi tự do.
 C. hai viên bi không chịu tác dụng của trọng lực.
 D. lực cản không khí lên bi sắt lớn hơn.
+Lời giải: Với bi nhỏ và nặng, lực cản không khí không đáng kể so với trọng lực, nên cả hai coi như rơi tự do, nhanh như nhau.
 
 Câu 14. Dây dọi được dùng để xác định
 A. phương nằm ngang.
 *B. phương thẳng đứng.
 C. độ cao của vật.
 D. thời gian rơi.
+Lời giải: Dây dọi treo vật nặng chỉ phương thẳng đứng.
 
 Câu 15. Phương pháp chụp ảnh hoạt nghiệm dùng trong nghiên cứu sự rơi tự do là
 A. chụp một ảnh duy nhất khi vật chạm đất.
 B. quay phim chậm vật rơi.
 *C. dùng máy ảnh chụp liên tiếp vật chuyển động sau những khoảng thời gian bằng nhau.
 D. chụp ảnh vật trước khi thả.
+Lời giải: Chụp hoạt nghiệm là chụp liên tiếp vị trí vật sau những khoảng thời gian bằng nhau.
 
 Câu 16. Một vật rơi tự do không vận tốc đầu. Nếu thời gian rơi tăng gấp đôi thì quãng đường rơi được
 A. tăng gấp đôi.
 B. tăng gấp 8 lần.
 C. không đổi.
 *D. tăng gấp 4 lần.
+Lời giải: $s = \dfrac{1}{2}gt^2$ tỉ lệ với $t^2$: t tăng gấp đôi thì s tăng gấp 4.
 
 Câu 17. Một hòn bi thép rơi tự do; ảnh hoạt nghiệm cho thấy sau 0,2 s nó rơi được 0,196 m. Gia tốc rơi tự do tính từ số liệu này là
 *A. 9,8 m/s².
@@ -113,6 +127,7 @@ A. vật rơi chậm.
 B. vật có khối lượng nhỏ.
 *C. vật chuyển động thẳng theo một chiều (từ trên xuống), không đổi chiều.
 D. gia tốc bằng 0.
+Lời giải: Vật rơi thẳng một chiều từ trên xuống, không đổi chiều, nên độ dịch chuyển bằng quãng đường.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Thả một hòn bi từ trên cao, hòn bi rơi tự do và chạm đất sau 2 s. Lấy g = 9,8 m/s².
@@ -146,15 +161,19 @@ Lời giải: g phụ thuộc vĩ độ địa lí và độ cao, không phụ t
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật rơi tự do tại nơi có g = 10 m/s². Vận tốc của vật sau 4 s kể từ lúc bắt đầu rơi là bao nhiêu m/s?
 Đáp án: 40
+Lời giải: $v = gt = 10 \cdot 4 = 40$ m/s.
 
 Câu 2. Một vật rơi tự do tại nơi có g = 10 m/s². Quãng đường vật rơi được trong 4 s đầu là bao nhiêu mét?
 Đáp án: 80
+Lời giải: $s = \dfrac{1}{2}gt^2 = \dfrac{1}{2} \cdot 10 \cdot 4^2 = 80$ m.
 
 Câu 3. Một vật rơi tự do từ độ cao 125 m xuống đất, lấy g = 10 m/s². Thời gian rơi của vật là bao nhiêu giây?
 Đáp án: 5
+Lời giải: $t = \sqrt{\dfrac{2h}{g}} = \sqrt{\dfrac{2 \cdot 125}{10}} = 5$ s.
 
 Câu 4. Một vật rơi tự do từ độ cao 45 m xuống đất, lấy g = 10 m/s². Vận tốc của vật lúc chạm đất là bao nhiêu m/s?
 Đáp án: 30
+Lời giải: $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 45} = 30$ m/s.
 
 Câu 5. Một vật rơi tự do tại nơi có g = 9,8 m/s². Quãng đường vật rơi được trong 1,5 s đầu là bao nhiêu mét? (Làm tròn đến hàng phần mười.)
 Đáp án: 11|11,0|11.0

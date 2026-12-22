@@ -8,42 +8,49 @@ A. a.v > 0.
 *B. a.v < 0.
 C. a = 0.
 D. v không đổi.
+Lời giải: Chậm dần đều: gia tốc ngược chiều vận tốc, a.v < 0.
 
 Câu 2. Trong chuyển động thẳng biến đổi đều, gia tốc
 *A. không đổi theo thời gian: $a = \dfrac{\Delta v}{\Delta t}$ = hằng số.
 B. tăng đều theo thời gian.
 C. giảm đều theo thời gian.
 D. luôn bằng 0.
+Lời giải: Biến đổi đều nghĩa là gia tốc không đổi theo thời gian.
 
 Câu 3. Một vật bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên tại t = 0. Đồ thị vận tốc – thời gian của vật là
 *A. đường xiên đi lên, đi qua gốc toạ độ.
 B. đường nằm ngang.
 C. đường xiên đi xuống.
 D. đường parabol.
+Lời giải: v = a.t với a > 0: đường xiên đi lên qua gốc toạ độ.
 
 Câu 4. Đồ thị vận tốc – thời gian của một chuyển động thẳng biến đổi đều có vận tốc ban đầu $v_0 \ne 0$ cắt trục vận tốc tại điểm có tung độ
 A. bằng gia tốc.
 *B. bằng $v_0$.
 C. bằng 0.
 D. bằng thời gian chuyển động.
+Lời giải: Tại t = 0, v = v₀ nên đồ thị cắt trục vận tốc tại v₀.
 
 Câu 5. Một vật chuyển động thẳng đều với vận tốc v trong thời gian t. Độ dịch chuyển d = v.t bằng diện tích
 *A. hình chữ nhật có các cạnh là v và t trên đồ thị vận tốc – thời gian.
 B. hình tam giác có các cạnh là v và t.
 C. hình tròn bán kính v.
 D. hình vuông cạnh t.
+Lời giải: Đồ thị v – t là đường nằm ngang; diện tích dưới nó là hình chữ nhật cạnh v và t, bằng v.t.
 
 Câu 6. Gọi $v_0$ là vận tốc tại thời điểm $t_0$, $v_t$ là vận tốc tại thời điểm t của chuyển động thẳng biến đổi đều. Hệ thức đúng là
 A. $v_t = v_0 - a.\Delta t$.
 *B. $v_t = v_0 + a.\Delta t$ với $\Delta t = t - t_0$.
 C. $v_t = a.\Delta t - v_0$.
 D. $v_t = \dfrac{v_0}{a.\Delta t}$.
+Lời giải: v_t = v₀ + a.Δt với Δt = t − t₀.
 
 Câu 7. Một đoàn tàu đang chạy với vận tốc 15 m/s thì hãm phanh, chuyển động thẳng chậm dần đều với gia tốc −0,5 m/s². Vận tốc của tàu sau 10 s là
 A. 5 m/s.
 *B. 10 m/s.
 C. 20 m/s.
 D. 14,5 m/s.
+Lời giải: v = 15 + (−0,5) × 10 = 10 m/s.
 
 Câu 8. Một xe bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên, sau khi đi được 40 m thì đạt vận tốc 20 m/s. Gia tốc của xe là
 A. 0,5 m/s².
@@ -57,6 +64,7 @@ A. 12 m.
 *B. 18 m.
 C. 36 m.
 D. 6 m.
+Lời giải: $d = \dfrac{1}{2} \cdot 4 \cdot 3^2 = 18$ m.
 
 Câu 10. Một ô tô đang chạy với vận tốc 72 km/h thì hãm phanh, chuyển động thẳng chậm dần đều và dừng lại sau khi đi thêm 40 m. Gia tốc của ô tô là
 A. −0,5 m/s².
@@ -71,6 +79,7 @@ A. 0.
 *B. 12 m/s.
 C. −4 m/s.
 D. 8 m/s.
+Lời giải: Tại t = 0 đồ thị ở v = 12 m/s.
 
 Câu 12. Hình bên là đồ thị vận tốc – thời gian của một vật chuyển động thẳng. Gia tốc của vật là
 Hình: de/hinh/vl10-b09-h2.svg
@@ -86,6 +95,7 @@ A. 4 s.
 *B. 6 s.
 C. 8 s.
 D. 12 s.
+Lời giải: Đồ thị giảm đều từ 12 m/s, cắt trục thời gian (v = 0) tại t = 6 s.
 
 Câu 14. Hình bên là đồ thị vận tốc – thời gian của một vật chuyển động thẳng. Độ dịch chuyển của vật trong 6 s đầu là
 Hình: de/hinh/vl10-b09-h2.svg
@@ -101,6 +111,7 @@ A. đứng yên.
 B. chuyển động theo chiều dương, chậm dần đều.
 *C. chuyển động ngược chiều dương, nhanh dần đều.
 D. chuyển động thẳng đều.
+Lời giải: Từ 6 s đến 8 s vận tốc âm và độ lớn tăng (0 đến 4 m/s): vật đi ngược chiều dương, nhanh dần đều.
 
 Câu 16. Hình bên là đồ thị vận tốc – thời gian của một vật chuyển động thẳng. Độ dịch chuyển của vật trong 8 s là
 Hình: de/hinh/vl10-b09-h2.svg
@@ -122,6 +133,7 @@ A. trong Δt rất nhỏ, vật đứng yên.
 *B. trong Δt rất nhỏ, có thể coi chuyển động là thẳng đều với vận tốc bằng trung bình vận tốc ở hai đầu khoảng thời gian.
 C. trong Δt rất nhỏ, gia tốc bằng 0.
 D. để đồ thị trở thành đường cong.
+Lời giải: Trong Δt rất nhỏ, có thể coi vật chuyển động đều với vận tốc trung bình ở hai đầu khoảng; cộng các hình thang nhỏ được diện tích hình thang lớn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Hình bên là đồ thị vận tốc – thời gian của một vật chuyển động thẳng.
@@ -156,6 +168,7 @@ Lời giải: Nếu vật chuyển động ngược chiều dương và nhanh d�
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một xe đang chạy với vận tốc 18 m/s thì hãm phanh, chuyển động thẳng chậm dần đều với gia tốc −1,2 m/s². Sau bao nhiêu giây xe dừng lại?
 Đáp án: 15
+Lời giải: $t = \dfrac{0 - 18}{-1{,}2} = 15$ s.
 
 Câu 2. Một ô tô đang chạy với vận tốc 72 km/h thì hãm phanh, chuyển động thẳng chậm dần đều và dừng lại sau khi đi thêm 50 m. Gia tốc của ô tô là bao nhiêu m/s²?
 Đáp án: -4|−4
@@ -163,6 +176,7 @@ Lời giải: $a = \dfrac{0 - 20^2}{2\cdot 50} = -4$ m/s².
 
 Câu 3. Một vật bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên với gia tốc 3 m/s². Độ dịch chuyển của vật sau 4 s là bao nhiêu mét?
 Đáp án: 24
+Lời giải: $d = \dfrac{1}{2} \cdot 3 \cdot 4^2 = 24$ m.
 
 Câu 4. Một xe chuyển động thẳng nhanh dần đều với vận tốc ban đầu 2 m/s và gia tốc 0,5 m/s². Vận tốc của xe sau khi đi được 21 m là bao nhiêu m/s?
 Đáp án: 5
@@ -170,6 +184,8 @@ Lời giải: $v_t^2 = 2^2 + 2\cdot 0{,}5\cdot 21 = 25 \Rightarrow v_t = 5$ m/s.
 
 Câu 5. Một xe chuyển động thẳng nhanh dần đều, vận tốc tăng từ 6 m/s lên 14 m/s. Vận tốc trung bình của xe trong khoảng thời gian đó là bao nhiêu m/s?
 Đáp án: 10
+Lời giải: Biến đổi đều: $v_{tb} = \dfrac{v_0 + v_t}{2} = \dfrac{6 + 14}{2} = 10$ m/s.
 
 Câu 6. Đồ thị vận tốc – thời gian của một xe chuyển động thẳng là đoạn thẳng đi từ điểm (0 s; 10 m/s) đến điểm (5 s; 0 m/s). Độ dịch chuyển của xe trong 5 s đó là bao nhiêu mét?
 Đáp án: 25
+Lời giải: Diện tích tam giác dưới đồ thị: $d = \dfrac{1}{2} \cdot 10 \cdot 5 = 25$ m.

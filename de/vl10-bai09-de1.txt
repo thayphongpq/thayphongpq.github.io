@@ -8,60 +8,70 @@ A. có vận tốc không đổi.
 *B. có độ lớn vận tốc tăng hoặc giảm đều theo thời gian (gia tốc không đổi).
 C. có quãng đường không đổi.
 D. có gia tốc tăng đều theo thời gian.
+Lời giải: Thẳng biến đổi đều: gia tốc không đổi, nên độ lớn vận tốc tăng hoặc giảm đều theo thời gian.
 
 Câu 2. Chuyển động thẳng nhanh dần đều là chuyển động thẳng có
 *A. độ lớn vận tốc tăng đều theo thời gian.
 B. độ lớn vận tốc giảm đều theo thời gian.
 C. vận tốc không đổi.
 D. gia tốc tăng dần.
+Lời giải: Nhanh dần đều: độ lớn vận tốc tăng đều theo thời gian.
 
 Câu 3. Công thức vận tốc của chuyển động thẳng biến đổi đều (chọn $t_0 = 0$) là
 *A. $v_t = v_0 + a.t$.
 B. $v_t = v_0 + \dfrac{1}{2}a.t^2$.
 C. $v_t = v_0.t + a$.
 D. $v_t = a.t^2$.
+Lời giải: Từ a = (v_t − v₀)/t suy ra v_t = v₀ + a.t.
 
 Câu 4. Một vật bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên tại $t_0 = 0$. Vận tốc của vật tại thời điểm t là
 A. $v_t = v_0$.
 *B. $v_t = a.t$.
 C. $v_t = \dfrac{1}{2}a.t^2$.
 D. $v_t = \dfrac{a}{t}$.
+Lời giải: v₀ = 0 nên v_t = a.t.
 
 Câu 5. Đồ thị vận tốc – thời gian của chuyển động thẳng biến đổi đều có dạng
 *A. một đoạn thẳng (vì v là hàm bậc nhất của t).
 B. một đường parabol.
 C. một đường tròn.
 D. một đường hypebol.
+Lời giải: v = v₀ + a.t là hàm bậc nhất của t nên đồ thị là đoạn thẳng.
 
 Câu 6. Hệ số góc của đồ thị vận tốc – thời gian của chuyển động thẳng biến đổi đều cho biết
 A. độ dịch chuyển.
 B. vận tốc ban đầu.
 *C. giá trị của gia tốc.
 D. thời gian chuyển động.
+Lời giải: Hệ số góc Δv/Δt của đồ thị v – t chính là gia tốc.
 
 Câu 7. Độ lớn độ dịch chuyển của vật chuyển động thẳng (không đổi chiều) trong thời gian t bằng
 A. hệ số góc của đồ thị vận tốc – thời gian.
 *B. diện tích giới hạn bởi đồ thị vận tốc – thời gian và trục thời gian trong khoảng thời gian đó.
 C. tung độ của điểm cuối trên đồ thị vận tốc – thời gian.
 D. hoành độ của điểm cuối trên đồ thị vận tốc – thời gian.
+Lời giải: Độ lớn độ dịch chuyển bằng diện tích giữa đồ thị v – t và trục thời gian.
 
 Câu 8. Công thức tính độ dịch chuyển của chuyển động thẳng biến đổi đều là
 A. $d = v_0 + a.t$.
 *B. $d = v_0.t + \dfrac{1}{2}a.t^2$.
 C. $d = v_0.t + a.t^2$.
 D. $d = \dfrac{1}{2}v_0.t^2$.
+Lời giải: Diện tích hình thang dưới đồ thị: $d = v_0t + \dfrac{1}{2}at^2$.
 
 Câu 9. Hệ thức liên hệ giữa vận tốc, gia tốc và độ dịch chuyển của chuyển động thẳng biến đổi đều là
 *A. $v_t^2 - v_0^2 = 2.a.d$.
 B. $v_t - v_0 = 2.a.d$.
 C. $v_t^2 + v_0^2 = 2.a.d$.
 D. $v_t^2 - v_0^2 = a.d$.
+Lời giải: Khử t từ hai công thức v và d được $v_t^2 - v_0^2 = 2ad$.
 
 Câu 10. Một xe bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên với gia tốc 2 m/s². Vận tốc của xe sau 5 s là
 A. 2,5 m/s.
 *B. 10 m/s.
 C. 25 m/s.
 D. 7 m/s.
+Lời giải: v = a.t = 2 × 5 = 10 m/s.
 
 Câu 11. Một xe bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên với gia tốc 2 m/s². Độ dịch chuyển của xe sau 5 s là
 A. 10 m.
@@ -121,6 +131,7 @@ Câu 18. Trong chuyển động thẳng nhanh dần đều, tích của gia tố
 B. a.v < 0.
 C. a.v = 0.
 D. có thể có dấu bất kì.
+Lời giải: Nhanh dần đều: gia tốc cùng chiều vận tốc, a.v > 0.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Hình bên là đồ thị vận tốc – thời gian của một xe chuyển động thẳng.
@@ -155,9 +166,11 @@ Lời giải: Đồ thị v – t là đoạn thẳng vì v là hàm bậc nhấ
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một xe bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên với gia tốc 0,5 m/s². Vận tốc của xe sau 20 s là bao nhiêu m/s?
 Đáp án: 10
+Lời giải: v = a.t = 0,5 × 20 = 10 m/s.
 
 Câu 2. Một xe bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên với gia tốc 0,5 m/s². Độ dịch chuyển của xe sau 20 s là bao nhiêu mét?
 Đáp án: 100
+Lời giải: $d = \dfrac{1}{2}at^2 = \dfrac{1}{2} \cdot 0{,}5 \cdot 20^2 = 100$ m.
 
 Câu 3. Một xe đang chạy với vận tốc 20 m/s thì hãm phanh, chuyển động thẳng chậm dần đều với gia tốc −4 m/s². Quãng đường xe đi được đến khi dừng lại là bao nhiêu mét?
 Đáp án: 50

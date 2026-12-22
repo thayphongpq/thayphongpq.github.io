@@ -8,24 +8,28 @@ A. độ dịch chuyển.
 B. quãng đường.
 *C. gia tốc.
 D. vận tốc ban đầu.
+Lời giải: Hệ số góc của đồ thị v – t là gia tốc.
 
 Câu 2. Hệ thức $v_t^2 - v_0^2 = 2.a.d$ thường được dùng khi bài toán
 A. cho biết thời gian nhưng không cho độ dịch chuyển.
 *B. không cho biết thời gian chuyển động.
 C. chỉ cho biết gia tốc.
 D. có gia tốc thay đổi.
+Lời giải: Hệ thức v² − v₀² = 2ad không chứa t, dùng khi đề không cho thời gian.
 
 Câu 3. Đồ thị vận tốc – thời gian của một vật chuyển động thẳng theo chiều dương là đường xiên đi xuống, xuất phát từ $v_0 > 0$. Chuyển động của vật là
 A. thẳng nhanh dần đều.
 *B. thẳng chậm dần đều.
 C. thẳng đều.
 D. đứng yên.
+Lời giải: Vận tốc dương giảm đều: thẳng chậm dần đều.
 
 Câu 4. Một vật bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên. Độ dịch chuyển của vật sau thời gian t là
 A. $d = a.t$.
 *B. $d = \dfrac{1}{2}a.t^2$.
 C. $d = a.t^2$.
 D. $d = \dfrac{1}{2}a.t$.
+Lời giải: v₀ = 0 nên $d = \dfrac{1}{2}at^2$.
 
 Câu 5. Một vật bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên. Nếu thời gian chuyển động tăng gấp đôi thì độ dịch chuyển của vật
 A. tăng gấp đôi.
@@ -39,12 +43,14 @@ A. 10 m.
 *B. 50 m.
 C. 100 m.
 D. 5 m.
+Lời giải: $d = \dfrac{1}{2} \cdot 1 \cdot 10^2 = 50$ m.
 
 Câu 7. Một xe đang chạy với vận tốc 8 m/s thì chuyển động thẳng chậm dần đều với gia tốc −2 m/s². Thời gian từ lúc đó đến khi xe dừng lại là
 *A. 4 s.
 B. 16 s.
 C. 2 s.
 D. 8 s.
+Lời giải: $t = \dfrac{0 - 8}{-2} = 4$ s.
 
 Câu 8. Một xe đang chạy với vận tốc 8 m/s thì chuyển động thẳng chậm dần đều với gia tốc −2 m/s². Quãng đường xe đi được đến khi dừng lại là
 A. 32 m.
@@ -58,6 +64,7 @@ A. 3,33 m/s².
 *B. 2 m/s².
 C. 6 m/s².
 D. 0,5 m/s².
+Lời giải: $a = \dfrac{8 - 2}{3} = 2$ m/s².
 
 Câu 10. Vận tốc của một xe chuyển động thẳng nhanh dần đều tăng từ 2 m/s lên 8 m/s trong 3 s. Độ dịch chuyển của xe trong 3 s đó là
 A. 24 m.
@@ -72,6 +79,7 @@ A. đứng yên.
 *B. chuyển động thẳng đều với vận tốc 4 m/s.
 C. chuyển động nhanh dần đều.
 D. chuyển động chậm dần đều.
+Lời giải: Trong 3 s đầu đồ thị nằm ngang ở 4 m/s: thẳng đều với vận tốc 4 m/s.
 
 Câu 12. Hình bên là đồ thị vận tốc – thời gian của một xe chuyển động thẳng. Gia tốc của xe từ giây thứ 3 đến giây thứ 6 là
 Hình: de/hinh/vl10-b09-h3.svg
@@ -87,6 +95,7 @@ A. 2,5 m/s².
 *B. −2,5 m/s².
 C. −10 m/s².
 D. −1 m/s².
+Lời giải: Từ 6 s đến 10 s vận tốc giảm từ 10 m/s về 0: $a = \dfrac{0 - 10}{4} = -2{,}5$ m/s².
 
 Câu 14. Hình bên là đồ thị vận tốc – thời gian của một xe chuyển động thẳng. Độ dịch chuyển của xe từ giây thứ 3 đến giây thứ 6 là
 Hình: de/hinh/vl10-b09-h3.svg
@@ -102,6 +111,7 @@ A. 40 m.
 *B. 20 m.
 C. 10 m.
 D. 25 m.
+Lời giải: Diện tích tam giác: $d = \dfrac{1}{2} \cdot 10 \cdot 4 = 20$ m.
 
 Câu 16. Hình bên là đồ thị vận tốc – thời gian của một xe chuyển động thẳng. Độ dịch chuyển của xe trong 10 s là
 Hình: de/hinh/vl10-b09-h3.svg
@@ -116,6 +126,7 @@ A. −4 m/s².
 *B. −2 m/s².
 C. −0,5 m/s².
 D. 2 m/s².
+Lời giải: $a = \dfrac{0 - 8^2}{2 \cdot 16} = -2$ m/s².
 
 Câu 18. Một viên bi bắt đầu lăn thẳng nhanh dần đều từ trạng thái đứng yên; trong giây đầu tiên, nó đi được 1 m. Gia tốc của viên bi là
 A. 1 m/s².
@@ -157,12 +168,15 @@ Lời giải: Diện tích hình thang chính là $\dfrac{(v_0 + v_t)t}{2}$, tư
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một xe bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên với gia tốc 2,5 m/s². Vận tốc của xe sau 4 s là bao nhiêu m/s?
 Đáp án: 10
+Lời giải: v = 2,5 × 4 = 10 m/s.
 
 Câu 2. Một vật bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái đứng yên, sau 4 s đi được 20 m. Gia tốc của vật là bao nhiêu m/s²?
 Đáp án: 2,5|2.5
+Lời giải: $a = \dfrac{2d}{t^2} = \dfrac{2 \cdot 20}{4^2} = 2{,}5$ m/s².
 
 Câu 3. Một xe đang chạy với vận tốc 12 m/s thì chuyển động thẳng chậm dần đều và dừng lại sau khi đi thêm 24 m. Gia tốc của xe là bao nhiêu m/s²?
 Đáp án: -3|−3
+Lời giải: $a = \dfrac{0 - 12^2}{2 \cdot 24} = -3$ m/s².
 
 Câu 4. Vận tốc của một xe chuyển động thẳng nhanh dần đều tăng từ 5 m/s lên 13 m/s trong 4 s. Độ dịch chuyển của xe trong 4 s đó là bao nhiêu mét?
 Đáp án: 36
