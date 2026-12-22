@@ -8,108 +8,126 @@ A. không thể chuyển hoá cho nhau.
 *B. có thể chuyển hoá qua lại lẫn nhau.
 C. chỉ chuyển hoá từ động năng sang thế năng.
 D. chỉ chuyển hoá từ thế năng sang động năng.
+Lời giải: Động năng và thế năng có thể chuyển hoá qua lại lẫn nhau.
 
 Câu 2. Mô hình đơn giản của con lắc đồng hồ gồm
 *A. một thanh nhẹ, không dãn, một đầu giữ cố định, đầu còn lại nối với một vật nặng.
 B. một lò xo nằm ngang gắn vật nặng.
 C. một vật trượt trên mặt phẳng nghiêng.
 D. một ròng rọc và dây.
+Lời giải: Con lắc đồng hồ gồm thanh nhẹ không dãn, một đầu cố định, đầu kia gắn vật nặng.
 
 Câu 3. Phát biểu nào sau đây là SAI?
 A. Cơ năng bằng tổng động năng và thế năng.
 B. Khi vật chỉ chịu tác dụng của trọng lực thì cơ năng được bảo toàn.
 *C. Cơ năng của vật luôn được bảo toàn trong mọi trường hợp.
 D. Khi có lực ma sát, cơ năng của vật giảm.
+Lời giải: Cơ năng chỉ bảo toàn khi vật chỉ chịu lực thế (như trọng lực), không phải mọi trường hợp.
 
 Câu 4. Một vật trượt xuống trên mặt phẳng nghiêng nhẵn (bỏ qua mọi ma sát). Trong quá trình trượt
 A. cơ năng của vật tăng.
 B. cơ năng của vật giảm.
 *C. cơ năng của vật không đổi.
 D. động năng của vật giảm.
+Lời giải: Không ma sát, chỉ trọng lực sinh công nên cơ năng không đổi.
 
 Câu 5. Một vật được ném lên và đang đi lên chậm dần. Trong giai đoạn này
 *A. động năng chuyển hoá thành thế năng.
 B. thế năng chuyển hoá thành động năng.
 C. động năng và thế năng đều tăng.
 D. cơ năng tăng.
+Lời giải: Đi lên chậm dần: động năng chuyển thành thế năng.
 
 Câu 6. Khi nước chảy từ đỉnh thác xuống, lực làm cho nước chảy xuống là
 A. lực đẩy Archimedes.
 *B. trọng lực.
 C. lực ma sát.
 D. lực căng.
+Lời giải: Trọng lực làm nước chảy xuống.
 
 Câu 7. Một vật rơi tự do từ A xuống B. Công của trọng lực trong quá trình này bằng
 A. tổng thế năng tại A và B.
 *B. độ giảm thế năng từ A đến B, và cũng bằng độ tăng động năng từ A đến B.
 C. động năng tại A.
 D. 0.
+Lời giải: Công của trọng lực bằng độ giảm thế năng, cũng bằng độ tăng động năng.
 
 Câu 8. Một vật khối lượng 3 kg đang đứng yên ở độ cao 2 m so với mặt đất; lấy g = 10 m/s², gốc thế năng tại mặt đất. Cơ năng của vật là
 *A. 60 J.
 B. 6 J.
 C. 30 J.
 D. 0.
+Lời giải: Đứng yên nên W = W_t = 3 × 10 × 2 = 60 J.
 
 Câu 9. Một vật khối lượng 0,2 kg chuyển động với tốc độ 10 m/s trên mặt đất (gốc thế năng tại mặt đất). Cơ năng của vật là
 A. 20 J.
 B. 2 J.
 *C. 10 J.
 D. 1 J.
+Lời giải: Ở mặt đất W_t = 0: $W = \dfrac{1}{2} \cdot 0{,}2 \cdot 10^2 = 10$ J.
 
 Câu 10. Một vật rơi tự do từ độ cao 7,2 m; lấy g = 10 m/s², bỏ qua sức cản. Tốc độ của vật khi chạm đất là
 A. 8,5 m/s.
 *B. 12 m/s.
 C. 14,4 m/s.
 D. 72 m/s.
+Lời giải: Bảo toàn cơ năng: $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 7{,}2} = 12$ m/s.
 
 Câu 11. Ném một vật thẳng đứng lên cao từ mặt đất với tốc độ 4 m/s; lấy g = 10 m/s², bỏ qua sức cản. Độ cao cực đại vật đạt được là
 A. 0,4 m.
 *B. 0,8 m.
 C. 1,6 m.
 D. 8 m.
+Lời giải: Bảo toàn cơ năng: $h_{max} = \dfrac{v_0^2}{2g} = \dfrac{4^2}{20} = 0{,}8$ m.
 
 Câu 12. Ném một vật thẳng đứng lên cao từ mặt đất với tốc độ 10 m/s (gốc thế năng tại mặt đất); lấy g = 10 m/s², bỏ qua sức cản. Vật có động năng bằng thế năng ở độ cao
 *A. 2,5 m.
 B. 5 m.
 C. 1,25 m.
 D. 10 m.
+Lời giải: $h_{max} = \dfrac{10^2}{20} = 5$ m; W_đ = W_t khi h = h_max/2 = 2,5 m.
 
 Câu 13. Một vật được thả rơi tự do từ độ cao 45 m; lấy g = 10 m/s², bỏ qua sức cản. Khi vật ở độ cao 25 m, tốc độ của vật là
 A. 10 m/s.
 *B. 20 m/s.
 C. 30 m/s.
 D. 25 m/s.
+Lời giải: Rơi được 20 m: $v = \sqrt{2 \cdot 10 \cdot 20} = 20$ m/s.
 
 Câu 14. Một con lắc đơn có dây dài 0,9 m; kéo vật lệch khỏi phương thẳng đứng góc 60° rồi thả nhẹ; lấy g = 10 m/s², bỏ qua lực cản. Tốc độ của vật tại vị trí thấp nhất là
 A. 9 m/s.
 B. 4,2 m/s.
 *C. 3 m/s.
 D. 1,5 m/s.
+Lời giải: $h = l(1 - \cos\alpha_0) = 0{,}9(1 - \cos 60^\circ)$; $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 0{,}45} = 3$ m/s.
 
 Câu 15. Thả rơi từ cùng một độ cao hai vật có khối lượng khác nhau, bỏ qua sức cản. Tốc độ của hai vật khi chạm đất
 A. vật nặng hơn có tốc độ lớn hơn.
 B. vật nhẹ hơn có tốc độ lớn hơn.
 *C. bằng nhau.
 D. tỉ lệ với khối lượng.
+Lời giải: $v = \sqrt{2gh}$ không phụ thuộc khối lượng nên bằng nhau.
 
 Câu 16. Trong mô hình đường ray có vòng tròn, thả viên bi không vận tốc đầu từ điểm A. Nếu điểm D trên đường ray cao hơn A thì (bỏ qua ma sát)
 A. viên bi tới được D với tốc độ lớn.
 *B. viên bi không thể tới được D.
 C. viên bi tới D với tốc độ bằng 0.
 D. viên bi tới D rồi bay lên cao hơn.
+Lời giải: Cơ năng không đổi; điểm cao hơn A cần cơ năng lớn hơn nên bi không tới được.
 
 Câu 17. Ném một vật thẳng đứng lên cao, nếu có lực cản của không khí thì độ cao cực đại thực tế so với độ cao tính theo định luật bảo toàn cơ năng
 *A. nhỏ hơn.
 B. lớn hơn.
 C. bằng nhau.
 D. gấp đôi.
+Lời giải: Có lực cản, một phần cơ năng thành nhiệt nên vật lên thấp hơn tính toán.
 
 Câu 18. Ném một vật khối lượng 2 kg thẳng đứng lên từ mặt đất với tốc độ 5 m/s (gốc thế năng tại mặt đất). Cơ năng của vật là
 A. 10 J.
 *B. 25 J.
 C. 50 J.
 D. 100 J.
+Lời giải: Ở mặt đất: $W = \dfrac{1}{2} \cdot 2 \cdot 5^2 = 25$ J.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Thả một quả bóng khối lượng 0,5 kg từ độ cao 2 m so với mặt đất; sau khi chạm đất, quả bóng nảy lên tới độ cao 1,6 m; lấy g = 10 m/s², gốc thế năng tại mặt đất.
@@ -117,12 +135,14 @@ a) Cơ năng ban đầu của quả bóng là 10 J. (Đ)
 b) Cơ năng của quả bóng ở độ cao 1,6 m (khi dừng lại tức thời) là 8 J. (Đ)
 c) Cơ năng của quả bóng được bảo toàn trong cả quá trình. (S)
 d) Có 2 J cơ năng đã chuyển hoá thành các dạng năng lượng khác (nhiệt năng, năng lượng âm). (Đ)
+Lời giải: Ban đầu W = 0,5 × 10 × 2 = 10 J; ở 1,6 m: 8 J. Cơ năng giảm 2 J, chuyển thành nhiệt và âm thanh, nên không bảo toàn.
 
 Câu 2. Một con lắc đơn có dây dài 0,5 m, vật nặng 0,2 kg; kéo vật lệch khỏi phương thẳng đứng góc 60° rồi thả nhẹ; lấy g = 10 m/s², bỏ qua lực cản; gốc thế năng tại vị trí thấp nhất.
 a) Độ cao của vị trí thả so với vị trí thấp nhất là 0,25 m. (Đ)
 b) Cơ năng của con lắc là 0,5 J. (Đ)
 c) Tốc độ của vật tại vị trí thấp nhất xấp xỉ 2,24 m/s. (Đ)
 d) Tại vị trí thấp nhất, thế năng của vật lớn nhất. (S)
+Lời giải: h = 0,5(1 − cos 60°) = 0,25 m; W = 0,2 × 10 × 0,25 = 0,5 J; $v = \sqrt{2 \cdot 10 \cdot 0{,}25} \approx 2{,}24$ m/s. Ở vị trí thấp nhất thế năng nhỏ nhất.
 
 Câu 3. Ném một vật khối lượng 0,5 kg thẳng đứng lên cao từ mặt đất với tốc độ 20 m/s; lấy g = 10 m/s², bỏ qua sức cản, gốc thế năng tại mặt đất.
 a) Cơ năng của vật là 100 J. (Đ)
@@ -141,15 +161,19 @@ Lời giải: 50 J = 0,25 . 10 . s ⇒ s = 20 m; ma sát làm cơ năng giảm.
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật khối lượng 1,5 kg ở độ cao 2 m so với mặt đất, đang chuyển động với tốc độ 4 m/s; lấy g = 10 m/s², gốc thế năng tại mặt đất. Cơ năng của vật là bao nhiêu jun?
 Đáp án: 42
+Lời giải: $W = \dfrac{1}{2}mv^2 + mgh = \dfrac{1}{2} \cdot 1{,}5 \cdot 4^2 + 1{,}5 \cdot 10 \cdot 2 = 42$ J.
 
 Câu 2. Một vật rơi tự do từ độ cao 11,25 m; lấy g = 10 m/s², bỏ qua sức cản. Tốc độ của vật khi chạm đất là bao nhiêu m/s?
 Đáp án: 15
+Lời giải: Bảo toàn cơ năng: $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 11{,}25} = 15$ m/s.
 
 Câu 3. Ném một vật thẳng đứng lên cao từ mặt đất với tốc độ 9 m/s; lấy g = 10 m/s², bỏ qua sức cản. Độ cao cực đại vật đạt được là bao nhiêu mét?
 Đáp án: 4,05|4.05
+Lời giải: Bảo toàn cơ năng: $h_{max} = \dfrac{v_0^2}{2g} = \dfrac{9^2}{20} = 4{,}05$ m.
 
 Câu 4. Một vật được thả rơi tự do từ độ cao 24 m so với mặt đất (gốc thế năng tại mặt đất), bỏ qua sức cản. Ở độ cao bao nhiêu mét thì động năng của vật bằng ba lần thế năng?
 Đáp án: 6
+Lời giải: $W_đ = 3W_t$ thì $W_t = \dfrac{W}{3+1}$, tức $h = \dfrac{H}{3+1} = \dfrac{24}{3+1} = 6$ m.
 
 Câu 5. Ném một vật thẳng đứng lên cao từ mặt đất với tốc độ 12 m/s; lấy g = 10 m/s², bỏ qua sức cản. Khi vật ở độ cao 5 m, tốc độ của vật là bao nhiêu m/s? (Làm tròn đến hàng phần mười.)
 Đáp án: 6,6|6.6

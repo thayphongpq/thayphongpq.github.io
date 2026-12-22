@@ -8,108 +8,126 @@ Câu 1. Động năng của một vật là
 B. năng lượng mà vật có được do ở độ cao.
 C. năng lượng do vật bị biến dạng.
 D. nhiệt năng của vật.
+Lời giải: Động năng là năng lượng vật có do chuyển động.
 
 Câu 2. Biểu thức tính động năng của vật khối lượng m chuyển động với tốc độ v là
 A. $W_{\text{đ}} = m.v$.
 *B. $W_{\text{đ}} = \dfrac{1}{2}m.v^2$.
 C. $W_{\text{đ}} = m.v^2$.
 D. $W_{\text{đ}} = \dfrac{1}{2}m.v$.
+Lời giải: $W_đ = \dfrac{1}{2}mv^2$.
 
 Câu 3. Trong hệ SI, đơn vị của động năng là
 A. W.
 B. N.
 *C. J.
 D. kg.m/s.
+Lời giải: Động năng là năng lượng nên đơn vị là J.
 
 Câu 4. Một vật khối lượng 2 kg chuyển động với tốc độ 3 m/s. Động năng của vật là
 A. 6 J.
 *B. 9 J.
 C. 18 J.
 D. 3 J.
+Lời giải: $W_đ = \dfrac{1}{2}mv^2 = \dfrac{1}{2} \cdot 2 \cdot 3^2 = 9$ J.
 
 Câu 5. Giữ nguyên khối lượng, nếu tốc độ của vật tăng gấp đôi thì động năng của vật
 A. tăng gấp đôi.
 *B. tăng gấp bốn.
 C. không đổi.
 D. giảm một nửa.
+Lời giải: W_đ tỉ lệ với v²: v gấp đôi thì động năng gấp bốn.
 
 Câu 6. Giữ nguyên tốc độ, nếu khối lượng của vật tăng gấp đôi thì động năng của vật
 *A. tăng gấp đôi.
 B. tăng gấp bốn.
 C. không đổi.
 D. giảm một nửa.
+Lời giải: W_đ tỉ lệ với m: m gấp đôi thì động năng gấp đôi.
 
 Câu 7. Một mũi tên nặng 48 g đang chuyển động với tốc độ 10 m/s. Động năng của mũi tên là
 A. 240 J.
 B. 0,48 J.
 *C. 2,4 J.
 D. 4,8 J.
+Lời giải: $W_đ = \dfrac{1}{2}mv^2 = \dfrac{1}{2} \cdot 0{,}048 \cdot 10^2 = 2{,}4$ J.
 
 Câu 8. Thế năng trọng trường của vật khối lượng m ở độ cao h (so với gốc thế năng) là
 A. $W_t = m.h$.
 *B. $W_t = m.g.h$.
 C. $W_t = \dfrac{1}{2}m.g.h$.
 D. $W_t = \dfrac{m.g}{h}$.
+Lời giải: W_t = mgh.
 
 Câu 9. Độ lớn của thế năng trọng trường của một vật
 A. không phụ thuộc vào việc chọn mốc tính độ cao.
 *B. phụ thuộc vào việc chọn mốc tính độ cao.
 C. phụ thuộc vào tốc độ của vật.
 D. luôn dương.
+Lời giải: h đo từ gốc thế năng nên W_t phụ thuộc cách chọn gốc.
 
 Câu 10. Một vật khối lượng 3 kg ở độ cao 5 m so với mặt đất; lấy g = 10 m/s², chọn gốc thế năng tại mặt đất. Thế năng của vật là
 A. 15 J.
 B. 50 J.
 *C. 150 J.
 D. 1,5 J.
+Lời giải: W_t = mgh = 3 × 10 × 5 = 150 J.
 
 Câu 11. Một máy đóng cọc có đầu búa nặng 0,5 tấn được nâng lên độ cao 10 m so với mặt đất; lấy g = 9,8 m/s². Thế năng của đầu búa (gốc thế năng tại mặt đất) là
 A. 4,9 kJ.
 B. 490 kJ.
 *C. 49 kJ.
 D. 5 kJ.
+Lời giải: W_t = 500 × 9,8 × 10 = 49 000 J = 49 kJ.
 
 Câu 12. Năng lượng dự trữ trong cánh cung đang bị giương (biến dạng đàn hồi) được gọi là
 A. động năng.
 B. thế năng trọng trường.
 *C. thế năng đàn hồi.
 D. nhiệt năng.
+Lời giải: Cánh cung bị biến dạng đàn hồi dự trữ thế năng đàn hồi.
 
 Câu 13. Một vật đang đứng yên chịu tác dụng của lực 20 N không đổi trên mặt phẳng ngang nhẵn, vật đi được 5 m theo hướng của lực. Động năng của vật khi đó là
 A. 4 J.
 B. 25 J.
 *C. 100 J.
 D. 200 J.
+Lời giải: Động năng bằng công của lực: A = F.s = 20 × 5 = 100 J.
 
 Câu 14. Trong trọng trường, hiệu thế năng của một vật giữa hai điểm chỉ phụ thuộc vào
 A. khoảng cách giữa hai điểm.
 *B. chênh lệch độ cao giữa hai điểm theo phương thẳng đứng.
 C. quãng đường vật đi giữa hai điểm.
 D. tốc độ của vật.
+Lời giải: Hiệu thế năng = mgΔh chỉ phụ thuộc chênh lệch độ cao.
 
 Câu 15. Một cuốn sách khối lượng 0,5 kg đặt trên giá sách ở độ cao 2 m so với sàn nhà; mặt bàn cao 0,8 m so với sàn; lấy g = 10 m/s². Chọn gốc thế năng tại mặt bàn, thế năng của cuốn sách là
 A. 10 J.
 *B. 6 J.
 C. 4 J.
 D. 14 J.
+Lời giải: Độ cao so với mặt bàn: 2 − 0,8 = 1,2 m; W_t = 0,5 × 10 × 1,2 = 6 J.
 
 Câu 16. Một vật nằm ở vị trí thấp hơn gốc thế năng thì thế năng trọng trường của vật
 A. dương.
 *B. âm.
 C. bằng 0.
 D. không xác định được.
+Lời giải: Dưới gốc thế năng thì h < 0 nên thế năng âm.
 
 Câu 17. Đầu búa máy đóng cọc được thả rơi từ độ cao xuống. Trong quá trình rơi, năng lượng của búa chuyển hoá
 *A. từ thế năng sang động năng.
 B. từ động năng sang thế năng.
 C. từ nhiệt năng sang động năng.
 D. không chuyển hoá.
+Lời giải: Búa rơi: độ cao giảm, tốc độ tăng nên thế năng chuyển thành động năng.
 
 Câu 18. Sóng thần có sức tàn phá rất lớn chủ yếu vì
 A. nước biển có nhiệt độ cao.
 *B. khối nước rất lớn chuyển động nhanh nên có động năng rất lớn.
 C. nước biển có thế năng đàn hồi lớn.
 D. sóng thần không chịu lực cản.
+Lời giải: Khối nước lớn chuyển động nhanh nên động năng rất lớn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Trong một cú giao bóng kỉ lục, quả bóng quần vợt khối lượng 60 g đạt tốc độ 196 km/h.
@@ -124,6 +142,7 @@ a) Chọn gốc thế năng tại mặt đất, thế năng của khối vật l
 b) Công tối thiểu mà cần cẩu thực hiện là 196 000 J. (Đ)
 c) Vì vật đi theo đoạn AB dài 50 m nên công tối thiểu của cần cẩu là 245 000 J. (S)
 d) Nếu chọn gốc thế năng tại B thì thế năng của khối vật liệu tại A có giá trị âm. (Đ)
+Lời giải: W_t = 500 × 9,8 × 40 = 196 000 J; công tối thiểu bằng độ tăng thế năng, chỉ phụ thuộc độ cao 40 m, không phụ thuộc đường AB.
 
 Câu 3. Một vật khối lượng 4 kg đang chuyển động trên sàn nằm ngang với tốc độ 6 m/s thì trượt chậm dần đều do ma sát và dừng lại sau khi đi được 9 m; lấy g = 10 m/s².
 a) Động năng ban đầu của vật là 72 J. (Đ)
@@ -137,19 +156,24 @@ a) Thế năng của đầu búa là 10 kJ. (Đ)
 b) Khi búa rơi, thế năng chuyển hoá dần thành động năng. (Đ)
 c) Khi chạm vào đầu cọc, búa sinh công đẩy cọc lún xuống. (Đ)
 d) Nếu nâng búa lên độ cao 10 m so với đầu cọc thì thế năng của búa tăng gấp bốn. (S)
+Lời giải: W_t = 200 × 10 × 5 = 10 kJ. W_t tỉ lệ với h nên độ cao gấp đôi thì thế năng gấp đôi, không phải gấp bốn.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật khối lượng 0,5 kg chuyển động với tốc độ 4 m/s. Động năng của vật là bao nhiêu jun?
 Đáp án: 4
+Lời giải: $W_đ = \dfrac{1}{2}mv^2 = \dfrac{1}{2} \cdot 0{,}5 \cdot 4^2 = 4$ J.
 
 Câu 2. Một ô tô khối lượng 1 200 kg chuyển động với tốc độ 72 km/h. Động năng của ô tô là bao nhiêu kilôjun?
 Đáp án: 240
+Lời giải: 72 km/h = 20 m/s; W_đ = ½ × 1 200 × 20² = 240 000 J = 240 kJ.
 
 Câu 3. Một vật khối lượng 2 kg ở độ cao 6 m so với mặt đất; lấy g = 10 m/s², gốc thế năng tại mặt đất. Thế năng của vật là bao nhiêu jun?
 Đáp án: 120
+Lời giải: W_t = mgh = 2 × 10 × 6 = 120 J.
 
 Câu 4. Một vật khối lượng 2 kg có thế năng 50 J so với mặt đất (gốc thế năng tại mặt đất); lấy g = 10 m/s². Độ cao của vật là bao nhiêu mét?
 Đáp án: 2,5|2.5
+Lời giải: $h = \dfrac{W_t}{mg} = \dfrac{50}{2 \cdot 10} = 2{,}5$ m.
 
 Câu 5. Một vật khối lượng 3 kg đang đứng yên trên mặt phẳng ngang nhẵn thì chịu tác dụng của lực 15 N không đổi theo phương ngang; vật đi được 10 m. Tốc độ của vật khi đó là bao nhiêu m/s?
 Đáp án: 10
@@ -157,3 +181,4 @@ Lời giải: Wđ = A = 150 J; v = √(2.150 : 3) = 10 m/s.
 
 Câu 6. Một vật khối lượng 0,5 kg có động năng 36 J. Tốc độ của vật là bao nhiêu m/s?
 Đáp án: 12
+Lời giải: $v = \sqrt{\dfrac{2W_đ}{m}} = \sqrt{\dfrac{2 \cdot 36}{0{,}5}} = 12$ m/s.
