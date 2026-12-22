@@ -1,0 +1,211 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT VIỆT ĐỨC - HÀ NỘI
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhiệt độ thấp nhất mà các vật có thể đạt được mà tại đó động năng phân tử bằng 0 được gọi là gì?
+*A. Độ không tuyệt đối
+B. Nhiệt độ sôi
+C. Nhiệt độ điểm ba
+D. Nhiệt độ nóng chảy
+Lời giải: Theo mô hình động học phân tử dùng trong chương trình phổ thông, mốc nhiệt độ thấp nhất được gọi là độ không tuyệt đối, ứng với 0 K (−273,15 °C).
+
+Câu 2. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, bước đo công suất có mục đích gì?
+A. Để xác định nhiệt độ môi trường
+B. Để điều chỉnh nguồn điện
+C. Để xác định khối lượng nước đá
+*D. Để tính nhiệt lượng cung cấp
+Lời giải: Đo công suất để xác định nhiệt lượng cung cấp trong thời gian đun: $Q = Pt$ (nếu công suất không đổi). Từ đó mới tính nhiệt nóng chảy riêng bằng $\lambda = Q/m$ khi nhiệt dùng để làm tan khối lượng $m$.
+
+Câu 3. Nhiệt nóng chảy riêng là lượng nhiệt cần thiết để
+A. làm bay hơi một đơn vị khối lượng của một chất
+B. tăng nhiệt độ của một chất lên 1°C
+C. làm đông đặc một đơn vị khối lượng của một chất
+*D. làm nóng chảy hoàn toàn một đơn vị khối lượng của một chất ở nhiệt độ xác định
+Lời giải: Nhiệt nóng chảy riêng $\lambda$ là nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 1 kg chất ở nhiệt độ nóng chảy, không làm thay đổi nhiệt độ trong giai đoạn chuyển thể. Do đó chọn D.
+
+Câu 4. Đơn vị của nhiệt dung riêng là gì?
+*A. J/kgK
+B. J/kg
+C. kg/K
+D. J/K
+Lời giải: Từ $c = Q/(m\Delta T)$, đơn vị SI của nhiệt dung riêng là J/(kg·K), ứng với cách ghi ở A.
+
+Câu 5. Đơn vị nào sau đây là đơn vị của nhiệt hoá hơi riêng của chất lỏng?
+A. Jun trên kilogam độ (J/kg.độ)
+B. Jun trên độ (J/độ)
+*C. Jun trên kilogam (J/kg)
+D. Jun (J)
+Lời giải: Nhiệt hóa hơi riêng $L = Q/m$ có đơn vị J/kg. Đây là nhiệt lượng để hóa hơi một đơn vị khối lượng chất lỏng ở nhiệt độ xét.
+
+Câu 6. Khi nhiệt độ của một chất tăng, tốc độ chuyển động của các phân tử cấu tạo nên chất đó sẽ như thế nào?
+A. Không thay đổi
+*B. Tăng
+C. Dao động
+D. Giảm
+Lời giải: Nhiệt độ tăng thể hiện chuyển động nhiệt của các phân tử mạnh hơn; tốc độ chuyển động nhiệt trung bình tăng. Không có nghĩa là tốc độ tức thời của mọi phân tử đều tăng giống nhau.
+
+Câu 7. Hệ thức $\Delta U = A + Q$ khi $Q > 0$ và $A < 0$ mô tả quá trình
+A. hệ nhận nhiệt và nhận công
+B. hệ truyền nhiệt và sinh công
+*C. hệ nhận nhiệt và sinh công
+D. hệ truyền nhiệt và nhận công
+Lời giải: Trong quy ước $\Delta U = A + Q$, $Q > 0$ là hệ nhận nhiệt; $A < 0$ là hệ sinh công ra bên ngoài. Vì vậy chọn C.
+
+Câu 8. Nhiệt độ nào sau đây không tồn tại trong thực tế?
+A. 758°C
+B. 365°C
+*C. −303°C
+D. −142°C
+Lời giải: −303 °C thấp hơn độ không tuyệt đối −273,15 °C, nên không thể là nhiệt độ của vật trong phạm vi nhiệt độ thông thường được xét ở bài này. Chọn C.
+
+Câu 9. Công thức chuyển đổi từ thang đo Celsius sang Kelvin là gì?
+*A. $T\,(K) = t\,({^\circ}C) + 273,15$
+B. $T\,(K) = t\,({^\circ}C) \cdot 1,8 + 32$
+C. $T\,(K) = t\,({^\circ}C) + 32$
+D. $T\,(K) = t\,({^\circ}C)/1,8$
+Lời giải: Công thức đổi thang là $T\,(K) = t\,({^\circ}C) + 273,15$. Độ lớn 1 K bằng độ lớn 1 °C, còn hai mốc không lệch nhau 273,15 đơn vị.
+
+Câu 10. Nhiệt lượng cần cung cấp cho một lượng chất lỏng hoá hơi ở nhiệt độ không đổi
+A. chỉ phụ thuộc vào khối lượng của chất lỏng
+*B. phụ thuộc vào khối lượng và bản chất của chất lỏng
+C. chỉ phụ thuộc vào bản chất của chất lỏng
+D. phụ thuộc vào khối lượng và thể tích của chất lỏng
+Lời giải: Ở nhiệt độ hóa hơi xác định, nhiệt lượng cần là $Q = Lm$. Vì $L$ đặc trưng cho chất lỏng ở điều kiện đó, $Q$ phụ thuộc khối lượng và bản chất chất lỏng. Chọn B.
+
+Câu 11. Thang đo nhiệt độ nào có giá trị mốc 0 lấy nhiệt độ đóng băng, mốc 100 là nhiệt độ sôi của nước tinh khiết, ở áp suất tiêu chuẩn?
+A. Rankine
+B. Fahrenheit
+*C. Celsius
+D. Kelvin
+Lời giải: Thang Celsius lấy mốc 0 °C ở nhiệt độ nước tinh khiết đông đặc và 100 °C ở nhiệt độ nước sôi tại áp suất tiêu chuẩn, theo cách xây dựng thang nhiệt được nêu trong đề.
+
+Câu 12. Câu nào sau đây nói về nội năng là không đúng?
+A. Nội năng của một vật có thể tăng lên hoặc giảm đi
+*B. Nội năng là nhiệt lượng
+C. Nội năng có thể chuyển hóa thành các dạng năng lượng khác
+D. Nội năng là một dạng năng lượng
+Lời giải: Nội năng là năng lượng bên trong vật, gồm động năng và thế năng tương tác của các phân tử. Nhiệt lượng là năng lượng truyền giữa các vật do chênh lệch nhiệt độ, nên không thể đồng nhất nội năng với nhiệt lượng. B sai.
+
+Câu 13. Công thực hiện lên một vật làm thay đổi nội năng của vật như thế nào?
+A. Nội năng phụ thuộc vào áp suất
+B. Nội năng không đổi
+*C. Nội năng tăng
+D. Nội năng giảm
+Lời giải: Theo ngữ cảnh làm thay đổi nội năng bằng thực hiện công, vật nhận công $A > 0$ và bỏ qua trao đổi nhiệt thì $\Delta U = A > 0$: nội năng tăng, chọn C. Nếu đồng thời có trao đổi nhiệt, phải xét đầy đủ $\Delta U = A + Q$ mới kết luận được.
+
+Câu 14. Tại sao chất rắn có thể duy trì hình dạng xác định?
+*A. Do các phân tử sắp xếp trật tự và lực liên kết mạnh
+B. Do các phân tử chuyển động tự do
+C. Do các phân tử sắp xếp không trật tự
+D. Do không có lực liên kết giữa các phân tử
+Lời giải: Các hạt trong chất rắn bị liên kết mạnh, chủ yếu dao động quanh các vị trí cân bằng xác định, nên chất rắn giữ được hình dạng. Phương án A diễn tả cơ chế này; sự sắp xếp có trật tự dài hạn đặc biệt đúng với chất rắn kết tinh.
+
+Câu 15. Một số chất khí có mùi thơm toả ra từ bông hoa hồng làm ta có thể ngửi thấy mùi hoa thơm. Điều này thể hiện tính chất nào của khí trong mô hình động học phân tử về cấu tạo chất?
+A. Nhiệt độ càng tăng vận tốc phân tử càng lớn
+B. Gió thổi chất khí bay
+*C. Có thể lan toả trong không gian theo mọi hướng do các phân tử của chất khí chuyển động hỗn loạn
+D. Không có hình dạng xác định
+Lời giải: Các phân tử khí chuyển động nhiệt hỗn loạn, liên tục theo mọi hướng, làm các phân tử gây mùi khuếch tán ra không gian và đến mũi. Chọn C.
+
+Câu 16. Khi các phân tử chất lỏng nhận năng lượng đủ lớn để thắng lực hút của các phân tử khác và thoát ra khỏi mặt thoáng của chất lỏng, quá trình gì xảy ra?
+A. Ngưng tụ
+*B. Bay hơi
+C. Sôi
+D. Đông đặc
+Lời giải: Phân tử đủ năng lượng thoát khỏi mặt thoáng chất lỏng là sự bay hơi. Sự sôi có sự hóa hơi cả trong lòng chất lỏng và trên mặt thoáng.
+
+Câu 17. Nội năng của một vật phụ thuộc vào những yếu tố nào?
+A. Nhiệt độ và áp suất
+B. Công và nhiệt lượng
+C. Nhiệt lượng và thể tích
+*D. Nhiệt độ và thể tích
+Lời giải: Với một vật có lượng chất và thành phần xác định, động năng phân tử liên hệ với nhiệt độ, còn thế năng tương tác phụ thuộc khoảng cách giữa các phân tử, liên hệ với thể tích. Vì vậy nội năng nói chung phụ thuộc nhiệt độ và thể tích; chọn D.
+
+Câu 18. Nhiệt kế chất lỏng được chế tạo dựa trên nguyên tắc nào?
+A. Sự nở của chất lỏng không phụ thuộc vào nhiệt độ
+B. Sự co lại của chất lỏng khi nhiệt độ tăng
+*C. Sự nở vì nhiệt của chất lỏng
+D. Sự nở ra của chất lỏng khi nhiệt độ giảm
+Lời giải: Nhiệt kế chất lỏng hoạt động nhờ chất lỏng nở ra khi nóng lên, làm độ dài cột chất lỏng thay đổi theo nhiệt độ. Chọn C.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hình bên là đồ thị biểu diễn sự phụ thuộc của nhiệt độ theo thời gian của một khối nước đá.
+Hình: de/hinh/thithu-viet-duc-hanoi-h1.png
+a) Tại thời điểm từ 0 đến 5 phút các phân tử nước chuyển động quanh vị trí cân bằng không cố định. (S)
+b) Thời gian nóng chảy của chất rắn trên là 10 phút. (S)
+c) Đồ thị có quá trình nóng chảy của chất rắn kết tinh. (Đ)
+d) Trong suốt quá trình chuyển thể nhiệt độ của nước không tăng. (Đ)
+Lời giải: a) Sai: Từ 0 đến 5 phút, nước đá còn ở thể rắn và đang tăng nhiệt độ lên 0 °C. Các phân tử dao động quanh vị trí cân bằng xác định, không phải vị trí cân bằng không cố định như trong chất lỏng.
+b) Sai: Đoạn nằm ngang ở 0 °C kéo dài từ phút 5 đến phút 10. Thời gian nóng chảy là 10 − 5 = 5 phút, không phải 10 phút.
+c) Đúng: Nước đá là chất rắn kết tinh. Đoạn nằm ngang tại 0 °C biểu diễn giai đoạn nóng chảy ở nhiệt độ không đổi.
+d) Đúng: Trong giai đoạn chuyển từ nước đá sang nước, nhiệt lượng nhận vào dùng để chuyển thể, nên nhiệt độ giữ ở 0 °C theo đoạn đồ thị nằm ngang.
+
+Câu 2. Khi tiến hành nung nóng một chất rắn kết tinh bằng một bếp có công suất không đổi. Bỏ qua mất mát nhiệt lượng ra môi trường. Kể từ lúc bắt đầu đun (t = 0) người ta ghi nhận được đồ thị sự phụ thuộc của nhiệt độ khối chất và thời gian đun như hình bên.
+Hình: de/hinh/thithu-viet-duc-hanoi-h2.png
+a) Nhiệt độ nóng chảy của khối chất rắn trên là 327°C. (Đ)
+b) Tại phút thứ 40 chất rắn đã nóng chảy hoàn toàn. (S)
+c) Đoạn CD trên đồ thị thể hiện chất rắn đang tăng nhiệt độ. (S)
+d) Nếu nhiệt dung riêng của chất rắn này là 130 J/kgK thì nhiệt nóng chảy riêng của nó là $25 \times 10^{3}\, J/kg$. (Đ)
+Lời giải: a) Đúng: Đoạn BC nằm ngang tại 327 °C, vì vậy đây là nhiệt độ nóng chảy của chất.
+b) Sai: Chất bắt đầu nóng chảy ở phút 26 và nóng chảy hoàn toàn ở phút 51. Phút 40 nằm trong giai đoạn BC nên vẫn còn đồng thời rắn và lỏng.
+c) Sai: Sau điểm C, chất đã nóng chảy hoàn toàn. Đoạn CD biểu diễn chất lỏng tăng nhiệt độ, không phải chất rắn.
+d) Đúng: Ở đoạn AB, $P(26 \times 60) = mc(327 - 127)$, nên $P/m = c \times 200/(26 \times 60)$. Ở đoạn BC, $P\left\lbrack (51 - 26) \times 60 \right\rbrack = m\lambda$.
+Chia hai phương trình để khử $P$ và $m$: $\lambda = c \times 200 \times \frac{51 - 26}{26} = 130 \times 200 \times \frac{25}{26} = 25000\, J/kg = 25 \times 10^{3}\, J/kg$.
+
+Câu 3. Một nhóm học sinh tìm hiểu về mối liên hệ giữa sự thay đổi nội năng của một khối khí xác định và nhiệt độ của nó. Họ đã thực hiện các nội dung sau: (I) Chuẩn bị các dụng cụ: xilanh có pit-tông và cảm biến nhiệt độ như hình vẽ. (II) Họ cho rằng khi làm thay đổi nội năng của khối khí trong xilanh bằng cách tăng, giảm thể tích thì nhiệt độ của khối khí thay đổi. (III) Họ đã làm thí nghiệm nén khối khí trong xilanh và thu được kết quả là nhiệt độ khối khí tăng lên. (IV) Họ kết luận rằng thí nghiệm này đã chứng minh được nội dung ở (II).
+Hình: de/hinh/thithu-viet-duc-hanoi-h3.png
+a) Nội dung (II) thể hiện việc thực hiện một phần kế hoạch nghiên cứu. (S)
+b) Nội dung (II) là giả thuyết của nhóm học sinh. (Đ)
+c) Nội dung (III) là đủ để đưa ra kết luận (IV). (S)
+d) Trong thí nghiệm ở nội dung (III), nội năng của khối khí tăng lên là do khối khí đã nhận công. (Đ)
+Lời giải: a) Sai: Nội dung (II) là một dự đoán về mối liên hệ giữa biến đổi nội năng và nhiệt độ, chưa phải thao tác thực hiện kế hoạch nghiên cứu.
+b) Đúng: Nhóm đưa ra nhận định cần được kiểm tra bằng thí nghiệm, nên (II) là giả thuyết nghiên cứu.
+c) Sai: (III) mới kiểm tra trường hợp nén khí. Muốn kết luận cho cả tăng và giảm thể tích như (II), còn cần kiểm tra sự giãn nở và kiểm soát trao đổi nhiệt với môi trường; một kết quả nén khí chưa đủ chứng minh toàn bộ giả thuyết.
+d) Đúng: Khi nén, pít-tông thực hiện công lên khí. Trong thí nghiệm nén để khảo sát sự tăng nhiệt độ, khí nhận công làm nội năng tăng; sự tăng nhiệt độ không có nghĩa là khí nhất thiết đã nhận nhiệt.
+
+Câu 4. Người ta cung cấp nhiệt lượng 3,0J cho chất khí đựng trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pittông đi đều một đoạn 8cm. Biết lực ma sát giữa pittông và xilanh có độ lớn là 15N. Bỏ qua áp suất khí quyển
+a) Chất khí nhận một công A = 1,2J. (S)
+b) Biểu thức biểu diễn định luật I nhiệt động lực học $U = A + Q$. (S)
+c) Độ biến thiên nội năng của chất khí là 1,8J. (Đ)
+d) Chất khí nhận nhiệt, sinh công làm tăng nội năng của hệ. (Đ)
+Lời giải: a) Sai: Khí nở ra nên khí thực hiện công $W = Fs = 15 \times 0,08 = 1,2\, J$. Công khí nhận có dấu âm: $A = - W = - 1,2\, J$, không phải $+ 1,2\, J$.
+b) Sai: Định luật I phải viết cho độ biến thiên nội năng: $\Delta U = A + Q$. Biểu thức $U = A + Q$ trong đề thiếu dấu $\Delta$ nên không đúng.
+c) Đúng: Khí nhận nhiệt $Q = 3,0\, J$ và nhận công $A = - 1,2\, J$. Do đó $\Delta U = A + Q = - 1,2 + 3,0 = 1,8\, J$.
+d) Đúng: Khí nhận 3,0 J nhiệt lượng, dùng 1,2 J để sinh công; phần còn lại 1,8 J làm nội năng tăng. Việc tăng nội năng là do nhiệt nhận lớn hơn công sinh ra.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một thỏi nhôm có khối lượng 1,0 kg ở 8°C. Nhôm nóng chảy ở 658°C, nhiệt nóng chảy riêng của nhôm là $3,9 \times 10^{5}\, J/kg$ và nhiệt dung riêng của nhôm là 880 J/kg.K. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn thỏi nhôm là $a \times 10^{5}\, J$. Giá trị a là bao nhiêu (kết quả làm tròn ở hàng phần trăm)?
+Đáp án: 9,62
+Lời giải: Cần cung cấp nhiệt cho hai giai đoạn: làm nhôm tăng từ 8 °C đến 658 °C, rồi làm nhôm nóng chảy hoàn toàn ở 658 °C.
+Nhiệt làm nóng: $Q_{1} = mc(658 - 8) = 1,0 \times 880 \times 650 = 572000\, J$.
+Nhiệt nóng chảy: $Q_{2} = m\lambda = 1,0 \times 3,9 \times 10^{5} = 390000\, J$.
+Tổng $Q = Q_{1} + Q_{2} = 962000\, J = 9,62 \times 10^{5}\, J$. Vì đề viết $Q = a \times 10^{5}\, J$, suy ra $a = 9,62$.
+Đáp số: a = 9,62.
+
+Câu 2. Một bếp đun nước có công suất 500 W đun một lượng nước 300 g ở 20°C (áp suất 1 atm). Cho biết nhiệt dung riêng của nước là 4200 J/kg.K. Biết hiệu suất của bếp là 70%. Thời gian cần thiết để đun nước trong ấm đạt đến nhiệt độ sôi là bao nhiêu giây (s)?
+Đáp án: 288
+Lời giải: Ở áp suất 1 atm, nước sôi ở 100 °C. Đổi $m = 300\, g = 0,300\, kg$. Nhiệt lượng nước cần nhận là $Q = mc(100 - 20) = 0,300 \times 4200 \times 80 = 100800\, J$.
+Vì hiệu suất $\eta = 70\% = 0,70$, nhiệt hữu ích là $Q = \eta Pt$. Do đó $t = \frac{Q}{\eta P} = \frac{100800}{0,70 \times 500} = 288\, s$.
+Đáp số: 288 s.
+
+Câu 3. Nhiệt độ của vật ở 10°C sẽ tương ứng với nhiệt độ tuyệt đối là bao nhiêu kelvin (K) (kết quả làm tròn ở phần nguyên).
+Đáp án: 283
+Lời giải: Đổi từ Celsius sang kelvin: $T = t + 273,15 = 10 + 273,15 = 283,15\, K$. Làm tròn đến phần nguyên được 283 K.
+Đáp số: 283 K.
+
+Câu 4. Một mol khí lí tưởng đơn nguyên tử chứa trong xilanh ngăn với bên ngoài bởi pítông cách nhiệt có nội năng được tính theo công thức $U = \frac{3nRT}{2}$ (với n là số mol khí, R = 8,31 J/molK). Ban đầu nhiệt độ khí 300 K, sau đó khí được nung nóng đến nhiệt độ 500 K làm khí nở ra và thực hiện công 35J. Nhiệt lượng mà khối khí nhận được là bao nhiêu jun?
+Đáp án: 2528
+Lời giải: Nội năng khí đơn nguyên tử chỉ phụ thuộc nhiệt độ, nên $\Delta U = \frac{3}{2}nR\left( T_{2} - T_{1} \right)$. Thay số: $\Delta U = \frac{3}{2} \times 1 \times 8,31 \times (500 - 300) = 2493\, J$.
+Khí thực hiện công ra ngoài $W = 35\, J$, nên theo định luật I: $Q = \Delta U + W = 2493 + 35 = 2528\, J$. Pít-tông cách nhiệt không ngăn khí nhận nhiệt qua các phần khác của xilanh khi nung như đề đã cho.
+Đáp số: 2528 J.
+
+Câu 5. Một vật đồng chất khối lượng 300g khi thu vào nhiệt lượng 6900J đã làm nhiệt độ của vật tăng thêm 50°C. Nhiệt dung riêng của chất làm vật là bao nhiêu J/kgK?
+Đáp án: 460
+Lời giải: Đổi $m = 300\, g = 0,300\, kg$; độ tăng nhiệt độ $\Delta T = 50\, K$. Với vật không chuyển thể, $Q = mc\Delta T$.
+Suy ra $c = \frac{Q}{m\Delta T} = \frac{6900}{0,300 \times 50} = 460\, J/(kg \cdot K)$.
+Đáp số: 460 J/(kg·K).
+
+Câu 6. Người ta cung cấp nhiệt lượng 20,6J cho một lượng khí, khí nở ra và thực hiện công là 0,6J. Độ biến thiên nội năng của khí là bao nhiêu jun?
+Đáp án: 20
+Lời giải: Khí nhận nhiệt $Q = 20,6\, J$ và thực hiện công ra ngoài $W = 0,6\, J$. Theo định luật I, $\Delta U = Q - W = 20,6 - 0,6 = 20,0\, J$. Nội năng của khí tăng 20 J.
+Đáp số: 20 J.

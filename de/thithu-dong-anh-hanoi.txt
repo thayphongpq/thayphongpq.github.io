@@ -1,0 +1,236 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT ĐÔNG ANH - HÀ NỘI
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Với cùng một chất, quá trình chuyển thể nào sẽ làm giảm lực tương tác giữa các phân tử nhiều nhất?
+A. Nóng chảy.
+*B. Hoá hơi.
+C. Đông đặc.
+D. Ngưng tụ.
+Lời giải: Khi hoá hơi, chất chuyển từ lỏng sang khí; các phân tử ở xa nhau hơn nhiều nên tương tác phân tử giảm mạnh hơn khi nóng chảy.
+
+Câu 2. Đồ thị hình bên biểu diễn sự thay đổi nhiệt độ của một lượng nước đun sôi đến khi chuyển thể hoàn toàn thành hơi. Nhận định nào sau đây đúng?
+Hình: de/hinh/thithu-dong-anh-hanoi-h1.png
+A. Trong 4 phút đầu tiên nước sôi và tăng nhiệt độ đến 100°C.
+B. Nước bắt đầu hoá hơi từ t = 14 phút đến t = 16 phút.
+*C. Nước bắt đầu sôi từ t = 4 phút.
+D. Trong 14 phút đầu tiên, nhiệt độ của nước tăng liên tục.
+Lời giải: Tại phút thứ 4, nước đạt 100 °C và bắt đầu sôi. Từ phút 4 đến phút 14, nước nhận nhiệt để hoá hơi ở nhiệt độ không đổi; sau phút 14, hơi nước tiếp tục nóng lên.
+
+Câu 3. Phát biểu nào sau đây về nhiệt lượng là không đúng?
+*A. Một vật lúc nào cũng có nội năng do đó lúc nào cũng có nhiệt lượng.
+B. Đơn vị của nhiệt lượng cũng là đơn vị của nội năng.
+C. Nhiệt lượng không phải là nội năng.
+D. Nhiệt lượng là phần nội năng vật tăng thêm hoặc giảm đi khi nhận được từ vật khác hoặc truyền cho vật khác.
+Lời giải: Nội năng là năng lượng của vật. Nhiệt lượng là năng lượng trao đổi trong quá trình truyền nhiệt, nên không thể nói một vật "có sẵn nhiệt lượng" chỉ vì nó có nội năng.
+
+Câu 4. Quy ước dấu nào sau đây phù hợp với định luật I của Nhiệt động lực học?
+A. Vật nhận công: A \< 0; vật nhận nhiệt lượng: Q \< 0.
+*B. Vật thực hiện công: A \< 0; vật truyền nhiệt lượng: Q \< 0.
+C. Vật nhận công: A > 0; vật nhận nhiệt lượng: Q \< 0.
+D. Vật thực hiện công: A > 0; vật truyền nhiệt lượng: Q > 0.
+Lời giải: Với quy ước $\mathit{\Delta}\ \mathit{U} = \mathit{Q} + \mathit{A},$ A là công mà vật nhận. Vật thực hiện công thì A \< 0; vật truyền nhiệt ra ngoài thì Q \< 0.
+
+Câu 5. Điểm đóng băng và sôi của nước theo thang nhiệt độ Kelvin là
+A. 0 K và 100 K.
+B. 73 K và 37 K.
+C. 32 K và 212 K.
+*D. 273 K và 373 K.
+Lời giải: Ở áp suất khí quyển tiêu chuẩn, nước đóng băng ở 0 °C và sôi ở 100 °C. Dùng T = t + 273, hai mốc tương ứng là 273 K và 373 K.
+
+Câu 6. Bảng dưới đây ghi tên các loại nhiệt kế và nhiệt độ ghi trên thang đo của chúng.
+Dựa vào bảng trên, để đo nhiệt độ của bàn là ta cần dùng nhiệt kế
+Hình: de/hinh/thithu-dong-anh-hanoi-h2.png
+A. Y tế.
+B. Thủy ngân.
+C. Rượu.
+*D. Kim loại.
+Lời giải: Nhiệt kế kim loại trong bảng có thang đo từ 0 °C đến 400 °C, phù hợp với nhiệt độ cao của bàn là. Ba loại còn lại có giới hạn đo trên quá thấp.
+
+Câu 7. Công thức tính nhiệt lượng là
+*A. $\mathit{Q} = \mathit{m}\mathit{c}\mathit{\Delta}\ \mathit{t}.$
+B. $\mathit{Q} = \mathit{c}\mathit{\Delta}\ \mathit{t}.$
+C. $\mathit{Q} = \mathit{m}\mathit{\Delta}\ \mathit{t}.$
+D. $\mathit{Q} = \mathit{m}\mathit{c}.$
+Lời giải: Khi vật thay đổi nhiệt độ mà không chuyển thể, nhiệt lượng được tính bằng $\mathit{Q} = \mathit{m}\mathit{c}\mathit{\Delta}\ \mathit{t},$ với m là khối lượng, c là nhiệt dung riêng và Δt là độ tăng nhiệt độ.
+
+Câu 8. Nhiệt dung riêng của đồng lớn hơn chì. Vì vậy để tăng nhiệt độ của 3kg đồng và 3kg chì thêm 15°C thì
+A. khối chì cần nhiệt lượng lớn hơn khối đồng.
+*B. khối đồng cần nhiệt lượng lớn hơn khối chì.
+C. hai khối đều cần nhiệt lượng như nhau.
+D. không khẳng định được.
+Lời giải: Theo $\mathit{Q} = \mathit{m}\mathit{c}\mathit{\Delta}\ \mathit{t},$ hai khối có cùng khối lượng và cùng độ tăng nhiệt độ. Vì nhiệt dung riêng của đồng lớn hơn nên khối đồng cần nhiều nhiệt lượng hơn.
+
+Câu 9. Nhiệt lượng cần cung cấp cho 0,5 kg nước ở 0°C đến khi nó sôi là bao nhiêu? Biết nhiệt dung riêng của nước là 4180 J/kg.K.
+*A. $2,09\mathit{\cdot}10^{5}\ \text{J}.$
+B. $3\mathit{\cdot}10^{5}\ \text{J}.$
+C. $4,18\mathit{\cdot}10^{5}\ \text{J}.$
+D. $5\mathit{\cdot}10^{5}\ \text{J}.$
+Lời giải: Nước tăng từ 0 °C đến nhiệt độ bắt đầu sôi 100 °C, chưa cần tính nhiệt hoá hơi:
+$\mathit{Q} = \mathit{m}\mathit{c}(\mathit{t}_{2} - \mathit{t}_{1}) = 0,5\mathit{\cdot}4180(100 - 0) = 209000\ \text{J} = 2,09\mathit{\cdot}10^{5}\ \text{J}$
+
+Câu 10. Để giải thích hiện tượng tách kim loại bằng nóng chảy người ta dùng khái niệm về đại lượng nào?
+A. Nhiệt dung riêng
+B. Nhiệt lượng
+*C. Nhiệt độ nóng chảy
+D. Nhiệt hoá hơi riêng
+Lời giải: Các kim loại có nhiệt độ nóng chảy khác nhau. Có thể chọn nhiệt độ thích hợp để một thành phần nóng chảy trong khi thành phần khác còn rắn, từ đó thực hiện việc tách trong trường hợp phù hợp.
+
+Câu 11. Nhiệt lượng cần cung cấp cho 2 kg nước đá ở nhiệt độ 0°C là bao nhiêu để chuyển lên nhiệt độ 60°C. Biết nhiệt dung riêng của nước là 4200 J/kg.K, nhiệt nóng chảy riêng của nước đá là $3,4\mathit{\cdot}10^{5}\ \text{J/kg}.$
+A. $2,254\mathit{\cdot}10^{6}\ \text{J}.$
+B. $0,72\mathit{\cdot}10^{6}\ \text{J}.$
+*C. $1,184\mathit{\cdot}10^{6}\ \text{J}.$
+D. $1,548\mathit{\cdot}10^{6}\ \text{J}.$
+Lời giải: Cần làm tan hết đá ở 0 °C, rồi làm nước tăng từ 0 °C lên 60 °C:
+$\mathit{Q} = \mathit{m}\mathit{\lambda} + \mathit{m}\mathit{c}\mathit{\Delta}\ \mathit{t}$
+$\mathit{Q} = 2\mathit{\cdot}3,4\mathit{\cdot}10^{5} + 2\mathit{\cdot}4200\mathit{\cdot}60 = 1,184\mathit{\cdot}10^{6}\ \text{J}$
+
+Câu 12. Để đúc các vật bằng thép, người ta nấu chảy thép trong lò, Thép đưa vào lò có nhiệt độ 20°C, hiệu suất của lò là 60% (nghĩa là 60% nhiệt lượng cung cấp cho lò được dùng vào việc đun nóng thép cho đến khi nóng chảy). Để cung cấp nhiệt lượng, người ta đốt hết 200 kg than đá có năng suất tỏa nhiệt là $29\mathit{\cdot}10^{6}\ \text{J/kg}.$ Nhiệt nóng chảy riêng của thép là $\mathit{\lambda} = 83,7\mathit{\cdot}10^{3}\ \text{J/kg};$ nhiệt độ nóng chảy là 1400°C; nhiệt dung riêng của thép là 460 J/kg.K. Xác định khối lượng của mẻ thép đang nấu chảy là bao nhiêu?
+A. 3126 kg.
+*B. 4843 kg
+C. 1189 kg.
+D. 6826 kg.
+Lời giải: Nhiệt có ích từ than được dùng tăng nhiệt thép đến 1400 °C rồi làm thép nóng chảy:
+$\mathit{H}\ \mathit{m}_{\text{than}}\mathit{q} = \mathit{m}\lbrack\mathit{c}(1400 - 20) + \mathit{\lambda}\rbrack$
+$\mathit{m} = \frac{0,60\mathit{\cdot}200\mathit{\cdot}29\mathit{\cdot}10^{6}}{460\mathit{\cdot}1380 + 83,7\mathit{\cdot}10^{3}} = 4843,42\ \text{kg}\mathit{\approx}4843\ \text{kg}$
+
+Câu 13. Trong các hiện tượng sau đây, hiện tượng nào không phải là sự bay hơi?
+A. Quần áo sau khi giặt được phơi khô.
+B. Lau ướt bảng, một lúc sau bảng sẽ khô.
+C. Mực khô sau khi viết.
+*D. Sự tạo thành giọt nước đọng trên lá cây.
+Lời giải: Giọt nước đọng trên lá hình thành do hơi nước ngưng tụ thành nước lỏng. Ba hiện tượng còn lại có sự bay hơi của chất lỏng.
+
+Câu 14. Để đảm bảo an toàn trong tiến hành thí nghiệm xác định nhiệt hoá hơi riêng của nước cần chú ý. Chọn câu sai
+A. cẩn thận khi sử dụng nước nóng và nguồn điện
+B. cẩn thận khi bật tắt nguồn điện và dây điện trở
+C. Chú ý quan sát mọi người xung quanh khi thao tác thí nghiệm
+*D. nước không quá nóng và dòng điện nhỏ nên không cần chú ý.
+Lời giải: Thí nghiệm dùng nước nóng và thiết bị điện nên vẫn phải tuân thủ các yêu cầu an toàn. Nhận định cho rằng không cần chú ý là sai.
+
+Câu 15. Tìm nhiệt lượng để hóa hơi hoàn toàn 2,5 lít nước đang sôi ở nhiệt độ 100°C. Biết nhiệt hóa hơi riêng của nước ở 100°C là $2,26\mathit{\cdot}10^{6}\ \text{J/kg}.$
+*A. $5,65\mathit{\cdot}10^{6}\ \text{J}$
+B. $9,04\mathit{\cdot}10^{5}\ \text{J}$
+C. $8,24\mathit{\cdot}10^{6}\ \text{J}$
+D. $8,4\mathit{\cdot}10^{5}\ \text{J}$
+Lời giải: Theo quy ước gần đúng dùng trong bài, lấy khối lượng riêng của nước là 1 kg/lít, nên m = 2,5 kg. Nước đang sôi chỉ cần nhận nhiệt hoá hơi:
+$\mathit{Q} = \mathit{m}\mathit{L} = 2,5\mathit{\cdot}2,26\mathit{\cdot}10^{6} = 5,65\mathit{\cdot}10^{6}\ \text{J}$
+
+Câu 16. Một lượng xác định trong điều kiện áp suất bình thường khi ở thể lỏng và thể khí sẽ không khác nhau về
+A. khoảng cách giữa các phân tử (nguyên tử).
+B. khối lượng riêng.
+*C. kích thước phân tử (nguyên tử).
+D. vận tốc của các phân tử (nguyên tử).
+Lời giải: Sự chuyển thể làm thay đổi cách sắp xếp và khoảng cách giữa các phân tử, không làm thay đổi kích thước riêng của phân tử (nguyên tử).
+
+Câu 17. Công thức nào sau đây là công thức chuyển đổi đúng đơn vị nhiệt độ từ °C sang thang K?
+A. $\mathit{T}(\text{K}) = \mathit{t}(^{\mathit{{^\circ}}}\text{C}) - 273.$
+*B. $\mathit{T}(\text{K}) = \mathit{t}(^{\mathit{{^\circ}}}\text{C}) + 273.$
+C. $\mathit{T}(\text{K}) = \frac{9}{5}\mathit{t}(^{\mathit{{^\circ}}}\text{C}) - 273.$
+D. $\mathit{T}(\text{K}) = \frac{9}{5}\mathit{t}(^{\mathit{{^\circ}}}\text{C}) + 273.$
+Lời giải: Theo cách quy đổi gần đúng dùng trong chương trình phổ thông: $\mathit{T}(\text{K}) = \mathit{t}(^{\mathit{{^\circ}}}\text{C}) + 273.$
+
+Câu 18. Hai cốc giống nhau chứa nước nóng ở cùng một nhiệt độ ban đầu. Nước ở cốc thứ nhất nguội đi 15°C trong 5 phút trong khi nước ở cốc thứ hai chỉ nguội đi 10°C trong 5 phút. Đó là do
+*A. nước trong cốc thứ hai nhiều hơn.
+B. nước trong cốc thứ hai ít hơn.
+C. nước trong cốc thứ hai có nhiệt độ ban đầu cao hơn cốc thứ nhất.
+D. nước trong cốc thứ hai có nhiệt độ ban đầu thấp hơn cốc thứ nhất.
+Lời giải: Trong cùng điều kiện làm nguội, lượng nước nhiều hơn có nhiệt dung lớn hơn nên nhiệt độ giảm chậm hơn. Cốc thứ hai nguội ít hơn trong cùng thời gian nên chứa nhiều nước hơn.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi nói về tính chất của nguyên tử, phân tử
+a) phân tử của vật chất ở thể khí chuyển động hỗn loạn xung quanh các vị trí cân bằng xác định. (S)
+b) Khi khoảng cách giữa các phân tử rất nhỏ, thì giữa các phân tử có cả lực hút và lực đẩy, nhưng lực đẩy lớn hơn lực hút. (Đ)
+c) Phân tử có lúc đứng yên, có lúc chuyển động. (S)
+d) Vận tốc chuyển động của các phân tử không phụ thuộc vào nhiệt độ. (S)
+Lời giải: a) Sai: Phân tử khí chuyển động hỗn loạn trong toàn bộ thể tích khí, không dao động quanh các vị trí cân bằng cố định như trong chất rắn.
+b) Đúng: Ở khoảng cách rất nhỏ, lực đẩy phân tử trội hơn lực hút.
+c) Sai: Các phân tử luôn chuyển động nhiệt; không có giai đoạn toàn bộ chuyển động nhiệt dừng lại như phát biểu.
+d) Sai: Nhiệt độ càng cao thì chuyển động nhiệt càng mạnh. Với khí lí tưởng, động năng tịnh tiến trung bình tỉ lệ với nhiệt độ tuyệt đối.
+
+Câu 2. Bảng sau đây ghi sự thay đổi nhiệt độ của không khí theo thời gian dựa trên số liệu của một trạm khí tượng ở Hà Nội ghi được vào ngày mùa đông.
+a) Nhiệt độ lúc 4 giờ là 13°C (Đ)
+b) Nhiệt độ thấp nhất trong ngày là vào lúc 1 giờ. (S)
+c) Nhiệt độ cao nhất trong ngày là vào lúc 16 giờ. (Đ)
+d) Độ chênh lệch nhiệt độ trong ngày lớn nhất là 6°C. (S)
+Lời giải: a) Đúng: Bảng ghi nhiệt độ tại thời điểm 4 giờ là 13 °C.
+b) Sai: Trong các thời điểm đo, nhiệt độ thấp nhất là 12 °C lúc 22 giờ; lúc 1 giờ là 13 °C.
+c) Đúng: Giá trị lớn nhất trong bảng là 20 °C, ghi lúc 16 giờ.
+d) Sai: Độ chênh lệch lớn nhất theo bảng là 20 − 12 = 8 °C, không phải 6 °C.
+
+Câu 3. Một cốc nhôm có khối lượng 120 g chứa 400 g nước ở nhiệt độ 24°C. Người ta thả vào cốc nước một thìa đồng khối lượng 80 g ở nhiệt độ 100°C. Biết nhiệt dung riêng của nhôm là 880 J/kgK, của đồng là 380 J/kgK và của nước là $4,19\mathit{\cdot}10^{3}\ \text{J/kgK}.$
+a) Cốc nhôm và đồng tỏa nhiệt lượng, nước thu nhiệt lượng. (S)
+b) Nhiệt độ của nước khi có sự cân bằng nhiệt là 25,27°C. (S)
+c) Nhiệt lượng đồng tỏa ra là 2271,792 J. (S)
+d) Nhiệt lượng do nước thu vào là 2128,52 J. (S)
+Lời giải: Gọi t là nhiệt độ cân bằng. Bỏ qua trao đổi nhiệt với môi trường, nhiệt đồng tỏa ra bằng tổng nhiệt nước và cốc nhôm thu vào:
+$0,080\mathit{\cdot}380(100 - \mathit{t}) = (0,120\mathit{\cdot}880 + 0,400\mathit{\cdot}4190)(\mathit{t} - 24)$
+$30,4(100 - \mathit{t}) = 1781,6(\mathit{t} - 24)\mathit{\Rightarrow}\ \mathit{t} = \frac{45798,4}{1812} = 25,275055\mathit{\ldots}\ ^{\mathit{{^\circ}}}\text{C}$
+a) Sai: Thìa đồng nóng hơn nên tỏa nhiệt; nước và cốc nhôm cùng tăng từ 24 °C đến t nên đều thu nhiệt.
+b) Sai theo quy tắc làm tròn đến hai chữ số thập phân: Nhiệt độ đúng là 25,275055... °C, làm tròn thành **25,28 °C**, không phải 25,27 °C.
+c) Sai: Dùng nhiệt độ chưa làm tròn:
+$\mathit{Q}_{\text{đồng}} = 0,080\mathit{\cdot}380(100 - \mathit{t}) = 2271,638322\mathit{\ldots}\ \text{J}$
+d) Sai: 
+$\mathit{Q}_{\text{nước}} = 0,400\mathit{\cdot}4190(\mathit{t} - 24) = 2136,992494\mathit{\ldots}\ \text{J}$
+Lưu ý: 2271,792 J và 2128,52 J là các giá trị thu được nếu thay sớm t = 25,27 °C. Chúng không khớp kết quả tính từ đầy đủ dữ kiện. Nhiệt cốc nhôm thu là 134,645828... J; cộng với nhiệt nước thu bằng đúng nhiệt đồng tỏa.
+
+Câu 4. Người ta cung cấp nhiệt lượng 1,5 J cho chất khí đựng trong 1 xylanh đặt nằm ngang. Chất khí nở ra, đẩy piston đi một đoạn 5 cm. Biết lực ma sát giữa piston và xylanh có độ lớn là 20 N. Bỏ qua áp suất khí quyển.
+Hình: de/hinh/thithu-dong-anh-hanoi-h3.png
+a) Công của khối khí thực hiện có độ lớn là 100 J. (S)
+b) Do khối khí thực hiện công nên A = −1 J. (Đ)
+c) Do khối khí nhận nhiệt lượng nên Q = −1,5 J. (S)
+d) Độ biến thiên nội năng của khối khí là 0,5 J. (Đ)
+Lời giải: Dùng quy ước $\mathit{\Delta}\ \mathit{U} = \mathit{Q} + \mathit{A},$ trong đó A là công khí nhận. Đổi quãng đường: 5 cm = 0,05 m.
+a) Sai: Công khí thực hiện có độ lớn:
+$\mathit{W} = \mathit{F}_{\text{ms}}\mathit{s} = 20\mathit{\cdot}0,05 = 1\ \text{J}$
+b) Đúng: Khí thực hiện công ra ngoài nên công khí nhận là A = −W = −1 J.
+c) Sai: Khí nhận nhiệt nên Q = +1,5 J.
+d) Đúng: 
+$\mathit{\Delta}\ \mathit{U} = \mathit{Q} + \mathit{A} = 1,5 - 1 = 0,5\ \text{J}$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Hình dưới là đường biểu diễn sự thay đổi nhiệt độ theo thời gian của một chất. Nhiệt độ nóng chảy của chất đó là bao nhiêu °C?
+Hình: de/hinh/thithu-dong-anh-hanoi-h4.png
+Đáp án: 40
+Lời giải: Đây là đồ thị làm nguội. Đoạn nằm ngang từ phút 9 đến phút 11 ứng với quá trình đông đặc ở 40 °C. Nhiệt độ nóng chảy bằng nhiệt độ đông đặc của cùng chất ở cùng áp suất.
+Đáp số: 40 °C.
+
+Câu 2. Người ta cung cấp nhiệt lượng 2 J cho chất khí đựng trong 1 xilanh đặt nằm ngang. Chất khí nở ra, đẩy pittông đi một đoạn 4 cm. Biết lực ma sát giữa pittông và xilanh có độ lớn là 15 N. Bỏ qua áp suất khí quyển. Độ biến thiên nội năng của chất khí là bao nhiêu J?
+Đáp án: 1,4
+Lời giải: Đổi 4 cm = 0,04 m. Khí thực hiện công thắng ma sát nên công khí nhận là:
+$\mathit{A} = - \mathit{F}_{\text{ms}}\mathit{s} = - 15\mathit{\cdot}0,04 = - 0,6\ \text{J}$
+Khí nhận Q = 2 J. Theo nguyên lí I nhiệt động lực học:
+$\mathit{\Delta}\ \mathit{U} = \mathit{Q} + \mathit{A} = 2 - 0,6 = 1,4\ \text{J}$
+Đáp số: 1,4 J.
+
+Câu 3. Ở nhiệt độ nào (°C) thì số đọc trên thang nhiệt độ Fa-ren-hai gấp đôi số đọc trên thang nhiệt độ Xen-xi-út?
+Đáp án: 160
+Lời giải: Gọi t là số đọc theo °C. Số đọc theo °F là $\mathit{t}_{\mathit{F}} = \frac{9}{5}\mathit{t} + 32.$ Theo yêu cầu:
+$\frac{9}{5}\mathit{t} + 32 = 2\mathit{t}\mathit{\Rightarrow}\frac{1}{5}\mathit{t} = 32\mathit{\Rightarrow}\ \mathit{t} = 160\ ^{\mathit{{^\circ}}}\text{C}$
+Kiểm tra: 160 °C tương ứng 320 °F, đúng bằng hai lần số đọc theo °C.
+Đáp số: 160 °C.
+
+Câu 4. Sự biến thiên nhiệt độ của khối nước đá đựng trong ca nhôm theo nhiệt lượng cung cấp được cho trên đồ thị như hình. Biết nhiệt nóng chảy riêng của nước đá là $\mathit{\lambda} = 3,4\mathit{\cdot}10^{5}\ \text{J/kg};$ nhiệt dung riêng của nước $\mathit{c}_{1} = 4200\ \text{J/kg.K};$ nhiệt dung riêng của nhôm $\mathit{c}_{2} = 880\ \text{J/kg.K}.$ Tổng khối lượng nước đá và ca nhôm là bao nhiêu kg?
+Hình: de/hinh/thithu-dong-anh-hanoi-h5.png
+Đáp án: 1,6
+Lời giải: Đoạn nằm ngang tại 0 °C kết thúc ở Q = 204 kJ; toàn bộ nhiệt trong đoạn này dùng làm tan đá:
+$\mathit{m}_{\text{đ}} = \frac{204000}{3,4\mathit{\cdot}10^{5}} = 0,6\ \text{kg}$
+Từ các ô lưới đều nhau: 204 kJ ứng với 4 ô, nên mỗi ô là 51 kJ. Điểm C ở ô thứ 5 có Q = 255 kJ, nhiệt độ 15 °C. Nhiệt tăng nhiệt độ của nước và ca là:
+$255000 - 204000 = (0,6\mathit{\cdot}4200 + \mathit{m}_{\text{ca}}\mathit{\cdot}880)15$
+$\mathit{m}_{\text{ca}} = \frac{51000/15 - 0,6\mathit{\cdot}4200}{880} = 1\ \text{kg}$
+$\mathit{m}_{\text{tổng}} = \mathit{m}_{\text{đ}} + \mathit{m}_{\text{ca}} = 0,6 + 1 = 1,6\ \text{kg}$
+Đáp số: 1,6 kg.
+
+Câu 5. Một học sinh thực hiện thí nghiệm khảo sát quá trình nóng chảy của một chậu nước đá và vẽ đồ thị biểu diễn nhiệt độ của chậu nước đá theo thời gian như sau: Dựa vào đồ thị trên, thời gian chậu nước đá nóng chảy hoàn toàn là bao nhiêu phút (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thithu-dong-anh-hanoi-h6.png
+Đáp án: 10
+Lời giải: Đá nóng chảy ở 0 °C. Khi tan hết, nhiệt độ bắt đầu tăng; đường biểu diễn tăng nhiệt cắt mức 0 °C tại điểm M, ứng với khoảng 600 s.
+$\mathit{\tau} = \frac{600}{60} = 10\ \text{phút}$
+Đáp số: 10 phút.
+
+Câu 6. Trong một thí nghiệm xác định nhiệt hoá hơi riêng của nước, người ta dùng một ấm điện để đun sôi nước, khi nước sôi thì người ta mở nắp ấm cho nước bay hơi và tiến hành đo thời gian bay hơi của nước. Biết công suất của ấm, khối lượng nước và thời gian để nước bay hơi hết lần lượt là: $\mathit{P} = 1800\mathit{\pm}10\ \text{W};$ $\mathit{m} = 150\mathit{\pm}5\ \text{g};$ $\mathit{t} = 196\mathit{\pm}1\ \text{s}.$ Cho rằng ấm luôn hoạt động đúng định mức, mọi hao phí nhiệt là không đáng kể. Sai số tỉ đối của nhiệt hoá hơi riêng trong cách làm này bằng bao nhiêu %? Kết quả làm tròn về 1 chữ số thập phân sau dấu phẩy.
+Đáp án: 4,4
+Lời giải: Bỏ qua hao phí, $\mathit{L} = \mathit{P}\mathit{t}/\mathit{m}.$ Sai số tỉ đối của tích và thương bằng tổng các sai số tỉ đối:
+$\frac{\mathit{\Delta}\ \mathit{L}}{\mathit{L}} = \frac{\mathit{\Delta}\ \mathit{P}}{\mathit{P}} + \frac{\mathit{\Delta}\ \mathit{t}}{\mathit{t}} + \frac{\mathit{\Delta}\ \mathit{m}}{\mathit{m}}$
+$\mathit{\delta}_{\mathit{L}} = (\frac{10}{1800} + \frac{1}{196} + \frac{5}{150})100\% = 4,39909297\mathit{\ldots}\%$
+Đáp số: 4,4%.

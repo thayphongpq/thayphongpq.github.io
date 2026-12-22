@@ -1,0 +1,210 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT TRẦN NGUYÊN HÃN - PHÚ THỌ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hai vật A và B có cùng khối lượng, được cung cấp cùng một nhiệt lượng. Nhiệt độ của A tăng $20\mathit{\ {^\circ}C}$, còn nhiệt độ của B tăng $50\mathit{\ {^\circ}C}$. Bỏ qua mọi hao phí nhiệt. Tỉ số nhiệt dung riêng $\frac{\mathit{c}_{\mathit{A}}}{\mathit{c}_{\mathit{B}}}$ bằng
+A. $1,50$.
+*B. $2,50$.
+C. $3,50$.
+D. $0,40$.
+Lời giải: Hai vật cùng khối lượng, cùng nhận nhiệt lượng nên ${mc}_{A}\Delta t_{A} = {mc}_{B}\Delta t_{B}.$ Vậy $c_{A}/c_{B} = 50/20 = 2,50.$
+
+Câu 2. Một nhiệt kế có phạm vi đo từ $263\mathit{\ K}$ đến $1273\mathit{\ K}$. Phạm vi đo của nhiệt kế này trên thang Celsius tương ứng là
+A. $\mathit{-}20\mathit{\ {^\circ}C}$ đến $1200\mathit{\ {^\circ}C}$.
+B. $0\mathit{\ {^\circ}C}$ đến $1000\mathit{\ {^\circ}C}$.
+C. $10\mathit{\ {^\circ}C}$ đến $1200\mathit{\ {^\circ}C}$.
+*D. $\mathit{-}10\mathit{\ {^\circ}C}$ đến $1000\mathit{\ {^\circ}C}$.
+Lời giải: Dùng $t = T - 273,15$ được hai đầu mút −10,15 °C và 999,85 °C. Phạm vi tương ứng gần nhất là −10 °C đến 1000 °C.
+
+Câu 3. Một bình cách nhiệt chứa $0,40\mathit{\ kg}$ nước ở $20\mathit{\ {^\circ}C}$. Dẫn hơi nước ở $100\mathit{\ {^\circ}C}$ vào bình. Khi cân bằng nhiệt, nhiệt độ của hệ là $50\mathit{\ {^\circ}C}$. Cho nhiệt dung riêng của nước $\mathit{c\  = \ }4200\mathit{\ J/(kg}$. $\mathit{K)}$, nhiệt hóa hơi riêng của nước $\mathit{L\  = \ }2,26.10^{6}\mathit{J/kg}$. Bỏ qua nhiệt dung của bình. Khối lượng hơi nước đã ngưng tụ gần nhất với giá trị nào sau đây?
+*A. $20,4\mathit{\ g}$.
+B. $10,2\mathit{\ g}$.
+C. $40,8\mathit{\ g}$.
+D. $84,0\mathit{\ g}$.
+Lời giải: Gọi $m$ là khối lượng hơi ngưng tụ. Hơi tỏa nhiệt khi ngưng tụ ở 100 °C và phần nước ngưng tiếp tục nguội đến 50 °C. Cân bằng với nhiệt nước ban đầu thu vào,
+$m = \frac{0,40 \cdot 4200(50 - 20)}{2,26 \cdot 10^{6} + 4200(100 - 50)}\ \text{kg} \approx 20,4\ \text{ }g$
+
+Câu 4. Sau khi xoa một ít cồn lên da, ta thường cảm thấy mát. Giải thích nào sau đây phù hợp nhất với mô hình động học phân tử?
+A. Các phân tử cồn khi bay hơi truyền nhiệt cho da.
+B. Sự bay hơi làm động năng trung bình của các phân tử còn lại tăng.
+*C. Những phân tử cồn có động năng lớn dễ thoát khỏi bề mặt, mang theo năng lượng làm nhiệt độ phần còn lại giảm.
+D. Khi bay hơi, khoảng cách giữa các phân tử cồn giảm mạnh.
+Lời giải: Các phân tử có động năng lớn dễ thoát khỏi mặt cồn, làm phần cồn còn lại lạnh đi. Cồn thu nhiệt từ da nên da thấy mát.
+
+Câu 5. Một cốc nước nóng được đặt trong phòng. Sau một thời gian, nhiệt độ của nước giảm. Phát biểu nào sau đây đúng?
+A. Nhiệt dung riêng của nước giảm theo thời gian.
+B. Khối lượng của nước giảm nên nhiệt độ giảm.
+C. Nội năng của nước tăng vì các phân tử vẫn chuyển động.
+*D. Nội năng của nước giảm vì nước truyền năng lượng ra môi trường.
+Lời giải: Nước nóng truyền nhiệt ra môi trường lạnh hơn, nên nhiệt độ và nội năng giảm.
+
+Câu 6. Nội năng của một vật được định nghĩa là
+A. Nhiệt lượng mà vật nhận được trong quá trình truyền nhiệt.
+B. Tổng thế năng của các phân tử cấu tạo nên vật.
+C. Tổng động năng của các phân tử cấu tạo nên vật.
+*D. Tổng động năng chuyển động nhiệt và thế năng tương tác giữa các phân tử cấu tạo nên vật.
+Lời giải: Nội năng gồm động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+Câu 7. Về mặt ý nghĩa vật lí, nhiệt nóng chảy riêng của một chất rắn kết tinh đại diện cho
+A. Nhiệt lượng cần thiết để $1\mathit{\ kg}$ chất đó tăng nhiệt độ thêm $1\mathit{\ {^\circ}C}$ khi ở thể rắn.
+*B. Nhiệt lượng cần thiết để $1\mathit{\ kg}$ chất đó chuyển hoàn toàn từ thể rắn sang thể lỏng ở nhiệt độ nóng chảy.
+C. Nhiệt lượng tỏa ra khi $1\mathit{\ kg}$ chất đó hóa hơi hoàn toàn ở nhiệt độ sôi.
+D. Nhiệt độ mà tại đó chất rắn bắt đầu chuyển sang thể lỏng.
+Lời giải: Nhiệt nóng chảy riêng là nhiệt cần để chuyển hoàn toàn 1 kg chất rắn sang thể lỏng ngay tại nhiệt độ nóng chảy.
+
+Câu 8. Điểm khác nhau cơ bản giữa sự bay hơi và sự sôi của chất lỏng là
+A. Sự bay hơi không làm thay đổi nhiệt độ, sự sôi làm nhiệt độ tăng liên tục.
+*B. Sự bay hơi chỉ diễn ra trên bề mặt chất lỏng, còn sự sôi diễn ra cả trên bề mặt và trong lòng chất lỏng.
+C. Sự bay hơi xảy ra cả ở trong lòng và trên bề mặt chất lỏng.
+D. Sự bay hơi diễn ra ở nhiệt độ xác định, sự sôi diễn ra ở mọi nhiệt độ.
+Lời giải: Bay hơi xảy ra ở bề mặt. Khi sôi, hơi còn hình thành thành bọt ngay trong lòng chất lỏng.
+
+Câu 9. Hiện tượng nào sau đây không liên quan đến sự chuyển thể từ trạng thái rắn sang trạng thái lỏng?
+A. Luyện kim đúc tượng đồng.
+*B. Cho nước vào tủ lạnh để làm đá.
+C. Đốt một ngọn nến.
+D. Đun chảy mỡ động vật.
+Lời giải: Làm đá là quá trình nước chuyển từ lỏng sang rắn. Ba hiện tượng còn lại đều có sự nóng chảy.
+
+Câu 10. Một thanh kim loại được đặt trong lớp cách nhiệt rồi bị chà xát mạnh làm nhiệt độ của thanh tăng. Kết luận nào sau đây đúng?
+*A. Nội năng của thanh tăng do có công thực hiện lên thanh.
+B. Thanh vừa nhận nhiệt vừa truyền công ra môi trường.
+C. Nội năng của thanh tăng chủ yếu do thanh nhận nhiệt lượng.
+D. Nội năng của thanh không đổi vì thanh không nhận nhiệt.
+Lời giải: Thanh được cách nhiệt, còn lực chà xát thực hiện công làm thanh nóng lên và tăng nội năng.
+
+Câu 11. Khi đun một lượng nước bằng bếp có công suất không đổi, nhiệt độ của nước tăng từ $20\mathit{\ {^\circ}C}$ lên $40\mathit{\ {^\circ}C}$ trong $4$ phút. Nếu bỏ qua thất thoát nhiệt và tiếp tục đun với cùng công suất, thời gian để nhiệt độ nước tăng từ $40\mathit{\ {^\circ}C}$ lên $70\mathit{\ {^\circ}C}$ là
+A. $4$ phút.
+*B. $6$ phút.
+C. $8$ phút.
+D. $5$ phút.
+Lời giải: Với công suất không đổi và bỏ qua thất thoát, $Pt = mc\Delta T,$ nên thời gian tỉ lệ với độ tăng nhiệt độ. Vì vậy $t_{2} = 4 \cdot (70 - 40)/(40 - 20) = 6$ phút.
+
+Câu 12. Quá trình một chất chuyển từ thể lỏng sang thể khí diễn ra ở bề mặt chất lỏng và ở bất kì nhiệt độ nào được gọi là
+A. Sự ngưng tụ.
+*B. Sự bay hơi.
+C. Sự nóng chảy.
+D. Sự đông đặc.
+Lời giải: Chuyển từ lỏng sang hơi tại mặt thoáng là sự bay hơi.
+
+Câu 13. Một lượng khí trong xilanh được nén nhanh làm nhiệt độ của khí tăng. Theo mô hình động học phân tử, phát biểu nào sau đây phù hợp nhất?
+A. Số phân tử khí trong xilanh tăng lên.
+B. Lực hấp dẫn giữa Trái Đất và các phân tử khí tăng đáng kể.
+C. Khối lượng mỗi phân tử khí tăng lên.
+*D. Chuyển động nhiệt của các phân tử khí trở nên mạnh hơn.
+Lời giải: Nhiệt độ khí tăng nên động năng nhiệt trung bình của phân tử tăng và chuyển động nhiệt mạnh hơn.
+
+Câu 14. Mô hình động học phân tử về cấu tạo chất không đề cập đến nội dung nào sau đây?
+A. Nhiệt độ của vật càng cao thì chuyển động nhiệt của các phân tử càng mạnh.
+B. Các phân tử chuyển động không ngừng.
+C. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử.
+*D. Giữa các phân tử không có lực tương tác.
+Lời giải: Mô hình động học phân tử có tính đến lực tương tác giữa các phân tử, gồm thành phần hút và đẩy.
+
+Câu 15. Nhiệt nóng chảy riêng của nước đá là $3,34.10^{5}\mathit{J/kg}$. Nhiệt lượng cần thiết để làm tan chảy hoàn toàn $2\mathit{\ kg}$ nước đá ở $0\mathit{\ {^\circ}C}$ là
+A. $3,34.10^{5}\mathit{J}$.
+B. $6,68.10^{6}\mathit{J}$.
+C. $1,67.10^{5}\mathit{J}$.
+*D. $6,68.10^{5}\mathit{J}$.
+Lời giải: Đá ở sẵn nhiệt độ nóng chảy. Nhiệt lượng cần là $Q = m\lambda = 2 \cdot 3,34 \cdot 10^{5} = 6,68 \cdot 10^{5}\ \text{ }J.$
+
+Câu 16. Một lượng khí được nén trong xilanh. Trong quá trình đó, môi trường thực hiện công $120\mathit{\ J}$ lên khí, đồng thời khí truyền $50\mathit{\ J}$ nhiệt lượng ra môi trường. Độ biến thiên nội năng của khí là
+A. Giảm $70\mathit{\ J}$.
+B. Giảm $170\mathit{\ J}$.
+*C. Tăng $70\mathit{\ J}$.
+D. Tăng $170\mathit{\ J}$.
+Lời giải: Khí nhận công và tỏa nhiệt, nên $A = 120\ \text{ }J,$ $Q = - 50\ \text{ }J.$ Vậy $\Delta U = A + Q = 70\ \text{ }J.$
+
+Câu 17. Đối với một lượng khí lí tưởng xác định, nội năng của khối khí phụ thuộc trực tiếp vào
+*A. Nhiệt độ tuyệt đối của khối khí.
+B. Thể tích hình học của bình chứa.
+C. Khối lượng riêng của khối khí.
+D. Hình dạng của bình chứa.
+Lời giải: Theo mô hình khí lí tưởng, với một lượng khí xác định, nội năng là hàm của nhiệt độ tuyệt đối.
+
+Câu 18. Có hai lượng hơi nước A và B đang ở cùng nhiệt độ sôi. Khối lượng của A gấp đôi khối lượng của B. Cả hai lượng hơi ngưng tụ hoàn toàn thành nước ở cùng nhiệt độ, bỏ qua mọi trao đổi nhiệt khác. Tỉ số độ lớn nhiệt lượng tỏa ra $\frac{\mathit{Q}_{\mathit{A}}}{\mathit{Q}_{\mathit{B}}}$ bằng
+A. $1$.
+B. $\frac{1}{2}$.
+C. $4$.
+*D. $2$.
+Lời giải: Hai lượng hơi cùng ngưng tụ ở một nhiệt độ nên cùng có nhiệt hóa hơi riêng $L.$ Vì vậy $Q_{A}/Q_{B} = m_{A}L/(m_{B}L) = 2.$
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một bình hình chữ nhật được chia thành hai ngăn có cùng tiết diện bởi một vách thẳng đứng đặt ở giữa, chạm đáy nhưng thấp hơn thành bình. Ban đầu mức chất lỏng ở hai ngăn đều đúng bằng mép vách. Ngăn trái chỉ có chất lỏng ở $20\mathit{\ {^\circ}C}$. Ngăn phải có một vật rắn nhỏ thể tích $\mathit{V}_{\mathit{v}}$ và phần chất lỏng còn lại ở $40\mathit{\ {^\circ}C}$. Khối lượng riêng của vật bằng hai lần khối lượng riêng của chất lỏng nên vật chìm hoàn toàn. Chuyển nhanh vật từ ngăn phải sang ngăn trái; lượng chất lỏng tràn sang ngăn phải chưa kịp trao đổi nhiệt với vật. Sau khi từng ngăn đạt cân bằng nhiệt, ngăn trái ở $25\mathit{\ {^\circ}C}$ và ngăn phải ở $36\mathit{\ {^\circ}C}$. Bỏ qua trao đổi nhiệt với môi trường, thành bình và qua vách.
+Hình: de/hinh/thithu-tran-nguyen-han-phutho-h1.png
+a) Nếu tổng thể tích chất lỏng ban đầu là $1$ lít thì thể tích chất lỏng ban đầu ở ngăn trái là $\frac{5}{9}$ lít. (Đ)
+b) Tỉ số giữa tổng khối lượng chất lỏng và khối lượng vật là $\frac{9}{2}$. (Đ)
+c) Tỉ số giữa nhiệt dung riêng của vật và nhiệt dung riêng của chất lỏng là $\frac{2}{3}$. (Đ)
+d) Tỉ số giữa tổng thể tích chất lỏng ban đầu và thể tích vật là $\frac{3}{1}$. (S)
+Lời giải: a) Đúng: Gọi $V$ là thể tích mỗi ngăn đến mép vách và $v$ là thể tích vật. Ngăn phải ban đầu có $V - v$ chất lỏng ở 40 °C và nhận thêm $v$ chất lỏng ở 20 °C. Cân bằng nhiệt cho $4(V - v) = 16v,$ nên $V = 5v.$ Tổng thể tích chất lỏng là $2V - v = 9v,$ phần trái chiếm $5/9.$
+b) Đúng: Với $\rho$ là khối lượng riêng của chất lỏng, tổng khối lượng chất lỏng là $9\rho v$ và khối lượng vật là $2\rho v.$ Tỉ số bằng $9/2.$
+c) Đúng nếu vật ban đầu cân bằng nhiệt ở 40 °C: Sau khi tràn, ngăn trái còn $4v$ chất lỏng. Gọi $c_{v},c_{l}$ là nhiệt dung riêng của vật và chất lỏng. Cân bằng nhiệt cho $2\rho{vc}_{v}(40 - 25) = 4\rho{vc}_{l}(25 - 20),$ nên $c_{v}/c_{l} = 2/3.$
+d) Sai: Tổng thể tích chất lỏng là $2V - v = 9v,$ tức gấp 9 lần thể tích vật.
+
+Câu 2. Nhiệt độ sôi của nước phụ thuộc vào độ cao so với mực nước biển. Tại $\mathit{x\  = \ }0\mathit{\ m}$, nước sôi ở $\mathit{y\  =}$ $100\mathit{\ {^\circ}C}$; tại La Paz (Bolivia), $\mathit{x\  = \ }3600\mathit{\ m}$ thì $\mathit{y\  =}$ $88\mathit{\ {^\circ}C}$. Trong khoảng đang xét, coi mối liên hệ là hàm bậc nhất $\mathit{y\  = \ ax\  + \ b}$ như đồ thị.
+Hình: de/hinh/thithu-tran-nguyen-han-phutho-h2.png
+a) Càng lên cao, nhiệt độ sôi của nước càng giảm. (Đ)
+b) Theo mô hình trên, ở độ cao $1500\mathit{\ m}$, nước sôi ở $95\mathit{\ {^\circ}C}$. (Đ)
+c) Hệ số $\mathit{b\  = \ }88$. (S)
+d) Hệ số $\mathit{a\  = \  - \ }\frac{13}{3600}$. (S)
+Lời giải: a) Đúng: Nhiệt độ sôi giảm từ 100 °C xuống 88 °C khi độ cao tăng từ 0 lên 3600 m.
+b) Đúng: Độ giảm ở 1500 m là $12 \cdot 1500/3600 = 5\ \text{°}\text{C}.$ Nước sôi ở $100 - 5 = 95\ \text{°}\text{C}.$
+c) Sai: Thế $x = 0$ vào $y = ax + b$ được $b = y(0) = 100.$
+d) Sai: Hệ số góc là $a = (88 - 100)/(3600 - 0) = - 12/3600.$
+
+Câu 3. Cung cấp nhiệt lượng $2,3\mathit{\ J}$ cho một khối khí trong xilanh đặt nằm ngang. Khí nở ra đẩy piston đi $6,0\mathit{\ cm}$. Lực ma sát giữa piston và xilanh có độ lớn $20,0\mathit{\ N}$; diện tích tiết diện piston là $1,0\mathit{\ c}\mathit{m}^{2}$. Coi piston chuyển động thẳng đều và áp suất khí quyển bằng $10^{5}\mathit{Pa}$.
+Hình: de/hinh/thithu-tran-nguyen-han-phutho-h3.png
+a) Trong quá trình dãn nở, áp suất của chất khí trong xilanh là $3,0\mathit{\  \times \ }10^{5}\mathit{Pa}$. (Đ)
+b) Công của khối khí thực hiện để thắng lực ma sát là $1,2\mathit{\ J}$. (Đ)
+c) Thể tích khí trong xilanh tăng $6,0$ lít. (S)
+d) Độ biến thiên nội năng của khối khí là $0,50\mathit{\ J}$. (Đ)
+Lời giải: a) Đúng: Piston chuyển động đều nên $pS = p_{0}S + F_{\text{ms}}.$ Với $S = 10^{- 4}\ \text{m}^{2},$ ta có $p = 10^{5} + 20/10^{- 4} = 3,0 \cdot 10^{5}\ \text{Pa}.$
+b) Đúng: Đổi 6,0 cm thành 0,060 m. Phần công thắng ma sát là $20,0 \cdot 0,060 = 1,2\ \text{ }J.$
+c) Sai: Thể tích tăng $\Delta V = Ss = 10^{- 4} \cdot 0,060 = 6,0 \cdot 10^{- 6}\ \text{m}^{3} = 0,0060\ \text{ }l.$
+d) Đúng: Khí sinh tổng công $p\Delta V = 3,0 \cdot 10^{5} \cdot 6,0 \cdot 10^{- 6} = 1,8\ \text{ }J,$ gồm công thắng ma sát và áp suất khí quyển. Vậy $\Delta U = 2,3 - 1,8 = 0,50\ \text{ }J.$
+
+Câu 4. Một học sinh có đầy đủ thiết bị để xác định nhiệt nóng chảy riêng $\mathit{\lambda}$ của một chất rắn kết tinh. Đã biết nhiệt dung riêng của chất ở trạng thái rắn $\mathit{c}_{\mathit{r}}$ và trạng thái lỏng $\mathit{c}_{\mathit{l}}$. Hãy xác định đúng, sai cho các phương án sau:
+a) Bắt đầu khi mẫu hoàn toàn rắn ở nhiệt độ thấp hơn nhiệt độ nóng chảy và kết thúc khi mẫu đã hoàn toàn lỏng ở nhiệt độ cao hơn nhiệt độ nóng chảy. (Đ)
+b) Bắt đầu đúng khi mẫu vừa đạt nhiệt độ nóng chảy nhưng chưa nóng chảy; kết thúc khi mẫu vừa nóng chảy hoàn toàn và vẫn ở nhiệt độ nóng chảy. (Đ)
+c) Bắt đầu khi mẫu vừa đạt nhiệt độ nóng chảy nhưng chưa nóng chảy; kết thúc khi mẫu đã hoàn toàn lỏng, có thể ở nhiệt độ cao hơn nhiệt độ nóng chảy. (Đ)
+d) Bắt đầu khi mẫu hoàn toàn rắn ở nhiệt độ thấp hơn nhiệt độ nóng chảy; kết thúc ngay khi vừa quan sát thấy mẫu bắt đầu nóng chảy. (S)
+Lời giải: a) Đúng: Đo nhiệt tổng cộng rồi trừ nhiệt làm nóng mẫu rắn đến điểm nóng chảy và nhiệt làm nóng chất lỏng sau khi tan. Phần còn lại bằng $m\lambda.$
+b) Đúng: Hai mốc bao trọn quá trình chuyển thể ở nhiệt độ nóng chảy. Khi đã hiệu chỉnh hao phí, nhiệt cấp trong khoảng đó bằng $m\lambda.$
+c) Đúng: Mẫu bắt đầu ngay ở nhiệt độ nóng chảy. Nếu chất lỏng nóng thêm, trừ ${mc}_{l}\Delta T$ khỏi nhiệt đã cấp để tìm $m\lambda.$
+d) Sai: Dừng khi vừa bắt đầu nóng chảy chỉ cho biết nhiệt làm nóng chất rắn. Chưa đo được nhiệt của giai đoạn nóng chảy hoàn toàn.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một ấm điện công suất $1,2\mathit{\ kW}$, hiệu suất $80\mathit{\%}$, chứa $0,50\mathit{\ kg}$ nước ở $20\mathit{\ {^\circ}C}$. Ấm hoạt động trong $5$ phút. Cho $\mathit{c\  = \ }4200\mathit{\ J/(kg}$. $\mathit{K)}$, $\mathit{L\  = \ }2,26.10^{6}\mathit{J/kg}$. Giả sử nước đã đạt $100\mathit{\ {^\circ}C}$ và phần năng lượng còn lại dùng để hóa hơi nước. Khối lượng nước đã hóa hơi bằng bao nhiêu gam? Làm tròn đến hàng phần mười.
+Đáp án: 53,1
+Lời giải: Nhiệt có ích là $Q = 0,80 \cdot 1200 \cdot 300 = 288000\ \text{ }J.$ Để đưa nước lên 100 °C cần $Q_{1} = 0,50 \cdot 4200(100 - 20) = 168000\ \text{ }J.$ Phần còn lại dùng hóa hơi,
+$m = \frac{Q - Q_{1}}{L} = \frac{120000}{2,26 \cdot 10^{6}}\ \text{kg} \approx 53,1\ \text{ }g$
+Đáp số: 53,1 g.
+
+Câu 2. Một máy nước nóng trực tiếp có công suất điện $6,0\mathit{\ kW}$, hiệu suất chuyển điện năng thành nhiệt làm nóng nước là $85\mathit{\%}$. Nước vào ở $17\mathit{\ {^\circ}C}$ và ra ở $37\mathit{\ {^\circ}C}$. Cho $\mathit{c\  = \ }4200\mathit{\ J/(kg}$. $\mathit{K)}$. Khối lượng nước được làm nóng trong $1$ phút là bao nhiêu $\mathit{kg}$? Làm tròn đến hàng phần mười.
+Đáp án: 3,6
+Lời giải: Nhiệt có ích do máy cung cấp bằng nhiệt nước thu vào, $\eta Pt = mc(37 - 17).$ Thay số,
+$m = \frac{0,85 \cdot 6000 \cdot 60}{4200(37 - 17)}\ \text{kg} \approx 3,6\ \text{kg}$
+Đáp số: 3,6 kg.
+
+Câu 3. Trộn $100\mathit{\ g}$ nước đá ở $0\mathit{\ {^\circ}C}$ với $100\mathit{\ g}$ nước ở $100\mathit{\ {^\circ}C}$. Cho nhiệt dung riêng của nước $\mathit{c\  =}$ $4180\mathit{\ J/(kg}$. $\mathit{K)}$ và nhiệt nóng chảy riêng của nước đá $\mathit{\lambda\  = \ }3,34.10^{5}\mathit{J/kg}$. Bỏ qua trao đổi nhiệt với môi trường. Khi cân bằng nhiệt, nhiệt độ của hệ bằng bao nhiêu$\mathit{{^\circ}C}$? Làm tròn đến hàng đơn vị.
+Đáp án: 10
+Lời giải: Nếu nguội đến 0 °C, nước nóng có thể tỏa $0,100 \cdot 4180 \cdot 100 = 41800\ \text{ }J,$ lớn hơn $0,100 \cdot 3,34 \cdot 10^{5} = 33400\ \text{ }J$ để làm tan hết đá. Vậy nhiệt độ cân bằng $t > 0$ và
+$0,100 \cdot 4180(100 - t) = 33400 + 0,100 \cdot 4180t$
+Suy ra $t \approx 10,05\ \text{°}\text{C},$ làm tròn thành 10 °C.
+Đáp số: 10 °C.
+
+Câu 4. Một khối nước đá khối lượng $0,20\mathit{\ kg}$ ban đầu ở $\mathit{-}10\mathit{\ {^\circ}C}$. Dùng dây đốt công suất $500\mathit{\ W}$ để làm tan hoàn toàn khối nước đá. Hiệu suất truyền nhiệt từ dây đốt sang nước đá là $80\mathit{\%}$. Cho $\mathit{c}_{\mathit{da}}\mathit{\  =}$ $2100\mathit{\ J/(kg}$. $\mathit{K)}$, $\mathit{\lambda\  = \ }3,34\mathit{\  \times \ }10^{5}\mathit{J/kg}$. Thời gian để nước đá vừa tan hết là bao nhiêu giây? Làm tròn đến hàng đơn vị.
+Đáp án: 178
+Lời giải: Đá nhận nhiệt để tăng từ −10 °C lên 0 °C rồi nóng chảy. Nhiệt cần là $Q = 0,20 \cdot 2100 \cdot 10 + 0,20 \cdot 3,34 \cdot 10^{5} = 71000\ \text{ }J.$ Do đó $t = Q/(\eta P) = 71000/(0,80 \cdot 500) = 177,5\ \text{ }s.$
+Đáp số: 178 s.
+
+Câu 5. Một học sinh dùng dây đốt có công suất không đổi $120\mathit{\ W}$ để đun nóng $0,20\mathit{\ kg}$ một chất rắn kết tinh. Bỏ qua thất thoát nhiệt. Số liệu thí nghiệm cho thấy nhiệt độ của chất không đổi trong khoảng từ giây thứ $180$ đến giây thứ $330$. Nhiệt nóng chảy riêng của chất bằng bao nhiêu $\mathit{kJ/kg}$?
+Đáp án: 90
+Lời giải: Trong đoạn nhiệt độ không đổi, nhiệt cấp dùng làm chất nóng chảy. Ta có $\lambda = P(330 - 180)/m = 120 \cdot 150/0,20 = 90000\ \text{J}\text{/}\text{kg} = 90\ \text{kJ}\text{/}\text{kg}.$
+Đáp số: 90 kJ/kg.
+
+Câu 6. Một lượng khí trong xilanh nhận nhiệt lượng $200\mathit{\ J}$. Khí dãn nở đẩy piston đi $0,40\mathit{\ m}$ dưới tác dụng của lực cản không đổi $300\mathit{\ N}$. Bỏ qua các dạng công khác. Độ biến thiên nội năng của khí bằng bao nhiêu $\mathit{J}$?
+Đáp án: 80
+Lời giải: Khí sinh công để thắng lực cản, $A_{\text{sinh}} = Fs = 300 \cdot 0,40 = 120\ \text{ }J.$ Khí nhận 200 J nhiệt nên $\Delta U = Q - A_{\text{sinh}} = 200 - 120 = 80\ \text{ }J.$
+Đáp số: 80 J.
+**--- HẾT ---**

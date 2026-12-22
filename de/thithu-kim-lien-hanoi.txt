@@ -1,0 +1,210 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT KIM LIÊN - HÀ NỘI
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Pha một lượng nước nóng ở nhiệt độ $\mathit{t}$ vào nước lạnh ở $10\mathit{\ {^\circ}C}$. Nhiệt độ cuối cùng của hỗn hợp nước là $20\mathit{\ {^\circ}C}$. Biết khối lượng nước lạnh gấp $3$ lần khối lượng nước nóng. Hỏi nhiệt độ lúc đầu $\mathit{t}$ của nước nóng bằng bao nhiêu?
+A. $60\mathit{\ {^\circ}C}$.
+B. $70\mathit{\ {^\circ}C}$.
+*C. $50\mathit{\ {^\circ}C}$.
+D. $80\mathit{\ {^\circ}C}$.
+Lời giải: Gọi $m$ là khối lượng nước nóng. Nước nóng tỏa nhiệt, nước lạnh thu nhiệt. Cân bằng nhiệt cho $mc(t - 20) = 3mc(20 - 10).$ Suy ra $t = 20 + 30 = 50\ \text{°}\text{C}.$
+
+Câu 2. Biết nhiệt nóng chảy riêng của nước đá là $3,34.10^{5}\mathit{\ J/kg}$. Người ta cung cấp nhiệt lượng $5,01.10^{5}\mathit{\ J}$ có thể làm nóng chảy hoàn toàn bao nhiêu kg nước đá?
+*A. $1,5\mathit{\ kg}$.
+B. $16,7\mathit{\ kg}$.
+C. $0,668\mathit{\ kg}$.
+D. $8,35\mathit{\ kg}$.
+Lời giải: Với nước đá ở nhiệt độ nóng chảy, $Q = m\lambda.$ Khối lượng nóng chảy là $m = \frac{5,01 \cdot 10^{5}}{3,34 \cdot 10^{5}} = 1,5\ \text{kg}.$
+
+Câu 3. Tính nhiệt lượng $\mathit{Q}$ cần cung cấp để làm nóng chảy $200\mathit{\ g}$ nước đá ở $0\mathit{\ {^\circ}C}$. Biết nhiệt nóng chảy riêng của nước đá bằng $3,34.10^{5}\mathit{\ J/kg}$.
+A. $\mathit{Q\  = \ }668\mathit{\ kJ}$.
+B. $\mathit{Q\  = \ }6,68\mathit{\ J}$.
+*C. $\mathit{Q\  = \ }66,8\mathit{\ kJ}$.
+D. $\mathit{Q\  = \ }6,68\mathit{\ kJ}$.
+Lời giải: Nước đá ở sẵn nhiệt độ nóng chảy. Đổi $200\ \text{ }g = 0,200\ \text{kg},$ ta có $Q = m\lambda = 0,200 \cdot 3,34 \cdot 10^{5} = 66800\ \text{ }J = 66,8\ \text{kJ}.$
+
+Câu 4. Trong các tính chất sau, tính chất nào là của các phân tử chất rắn?
+A. Chiếm toàn bộ thể tích của bình chứa.
+*B. Có lực tương tác phân tử lớn.
+C. Chuyển động hỗn loạn không ngừng.
+D. Không có hình dạng cố định.
+Lời giải: Lực tương tác lớn giữ các phân tử chất rắn dao động quanh các vị trí cân bằng cố định.
+
+Câu 5. Nhiệt dung riêng của một chất cho ta biết
+A. nhiệt lượng cần cung cấp để $1\mathit{\ g}$ chất đó nóng lên thêm $1\mathit{\ {^\circ}C}$.
+B. nhiệt lượng cần cung cấp để chất đó nóng lên.
+C. nhiệt lượng cần cung cấp để chất đó nóng lên thêm $1\mathit{\ {^\circ}C}$.
+*D. nhiệt lượng cần cung cấp để $1\mathit{\ kg}$ chất đó nóng lên thêm $1\mathit{\ {^\circ}C}$.
+Lời giải: Nhiệt dung riêng cho biết nhiệt lượng cần để 1 kg chất tăng thêm 1 °C, tương ứng độ tăng 1 K.
+
+Câu 6. Gọi $\mathit{Q}$ là nhiệt lượng cần truyền cho vật có khối lượng $\mathit{m}$ để làm vật nóng chảy hoàn toàn ở nhiệt độ nóng chảy mà không thay đổi nhiệt độ của vật. Thì nhiệt nóng chảy riêng $\mathit{\lambda}$ của chất đó được tính theo công thức
+A. $\mathit{\lambda\  = \ Q}$. $\mathit{m}$.
+B. $\mathit{\lambda\  = \ Q\  - \ m}$.
+C. $\mathit{\lambda\  = \ Q\  + \ m}$.
+*D. $\mathit{\lambda\  = \ }\frac{\mathit{Q}}{\mathit{m}}$.
+Lời giải: Tại nhiệt độ nóng chảy, $Q = m\lambda.$ Chia cho $m$ được $\lambda = Q/m.$
+
+Câu 7. Nhiệt dung riêng của nước $4200\mathit{\ J/kg}$. $\mathit{K}$. Để $200\mathit{\ g}$ nước tăng thêm $20\mathit{\ {^\circ}C}$ thì cần cung cấp nhiệt lượng
+*A. $16800\mathit{\ J}$.
+B. $168\mathit{\ J}$.
+C. $168000\mathit{\ J}$.
+D. $1680\mathit{\ J}$.
+Lời giải: Đổi 200 g thành 0,200 kg. Nhiệt lượng nước thu vào là $Q = mc\Delta t = 0,200 \cdot 4200 \cdot 20 = 16800\ \text{ }J.$
+
+Câu 8. Gọi $\mathit{t}$ là nhiệt độ lúc sau, $\mathit{t}_{0}$ là nhiệt độ lúc đầu của vật. Công thức nào là công thức tính nhiệt lượng mà vật thu vào?
+A. $\mathit{Q\  = \ m(t\  - \ }\mathit{t}_{0}\mathit{)}$.
+*B. $\mathit{Q\  = \ mc(t\  - \ }\mathit{t}_{0}\mathit{)}$.
+C. $\mathit{Q\  = \ mc}$.
+D. $\mathit{Q\  = \ mc(}\mathit{t}_{0}\mathit{\  - \ t)}$.
+Lời giải: Vật thu nhiệt và nóng lên một lượng $t - t_{0},$ nên $Q = mc(t - t_{0}).$
+
+Câu 9. Khi trời lạnh, ô tô có bật điều hòa và đóng kín cửa, hành khách ngồi trên ô tô thấy hiện tượng gì?
+A. Hơi nước ngưng tụ tạo thành giọt nước phía ngoài kính xe.
+B. Nước bốc hơi trên xe.
+*C. Hơi nước ngưng tụ tạo thành giọt nước phía trong kính xe.
+D. Không có hiện tượng gì.
+Lời giải: Trong tình huống trời lạnh và kính xe lạnh, hơi nước trong khoang xe gặp mặt kính phía trong rồi ngưng tụ thành giọt.
+
+Câu 10. Dùng nhiệt kế vẽ ở hình bên, không thể đo được nhiệt độ của:
+Hình: de/hinh/thithu-kim-lien-hanoi-h1.png
+A. nước uống.
+*B. nước đang sôi.
+C. nước đá đang tan.
+D. nước sông đang chảy.
+Lời giải: Thang Celsius trên hình chỉ đến 50 °C. Nước đang sôi ở áp suất thường khoảng 100 °C, vượt giới hạn đo.
+
+Câu 11. Công thức mô tả đúng nguyên lí I của nhiệt động lực học là?
+*A. $\mathit{\Delta U\  = \ A\  + \ Q}$.
+B. $\mathit{\Delta U\  = \ A\  - \ Q}$.
+C. $\mathit{Q\  = \ A\  - \ \Delta U}$.
+D. $\mathit{Q\  = \ A\  + \ \Delta U}$.
+Lời giải: Độ biến thiên nội năng bằng tổng công và nhiệt lượng mà hệ nhận theo quy ước dấu $\Delta U = A + Q.$
+
+Câu 12. Biểu thức diễn tả đúng quá trình chất khí vừa nhận nhiệt vừa nhận công là
+A. $\mathit{\Delta U\  = \ Q\  + \ A}$; $\mathit{Q\  < \ }0$; $\mathit{A\  > \ }0$.
+B. $\mathit{\Delta U\  = \ A\  + \ Q}$; $\mathit{Q\  > \ }0$; $\mathit{A\  < \ }0$.
+C. $\mathit{\Delta U\  = \ Q}$; $\mathit{Q\  > \ }0$.
+*D. $\mathit{\Delta U\  = \ Q\  + \ A}$; $\mathit{Q\  > \ }0$; $\mathit{A\  > \ }0$.
+Lời giải: Khí nhận nhiệt nên $Q > 0.$ Khí nhận công nên $A > 0.$ Hai phần năng lượng đều góp vào $\Delta U = A + Q.$
+
+Câu 13. Trong thang nhiệt độ Kelvin, nhiệt độ của nước đá đang tan là $273\mathit{\ K}$. Hỏi nhiệt độ của nước đang sôi là bao nhiêu K?
+A. $100\mathit{\ K}$.
+B. $173\mathit{\ K}$.
+C. $0\mathit{\ K}$.
+*D. $373\mathit{\ K}$.
+Lời giải: Ở áp suất thường, nước sôi cao hơn điểm nước đá đang tan 100 °C. Chênh lệch này bằng 100 K, nên $T = 273 + 100 = 373\ \text{ }K.$
+
+Câu 14. Trong các câu so sánh nhiệt độ nóng chảy và nhiệt độ đông đặc của nước dưới đây, câu nào đúng?
+A. Nhiệt độ nóng chảy cao hơn nhiệt độ đông đặc.
+*B. Nhiệt độ nóng chảy bằng nhiệt độ đông đặc.
+C. Nhiệt độ nóng chảy thấp hơn nhiệt độ đông đặc.
+D. Nhiệt độ nóng chảy có thể cao hơn, cũng có thể thấp hơn nhiệt độ đông đặc.
+Lời giải: Ở cùng áp suất, nước tinh khiết nóng chảy và đông đặc ở cùng một nhiệt độ.
+
+Câu 15. Một lượng khí bị nén đã nhận được công là $150\mathit{\ kJ}$. Khí nóng lên và đã toả nhiệt lượng là $95\mathit{\ kJ}$ ra môi trường. Nội năng của lượng khí
+A. không thay đổi.
+*B. tăng $55\mathit{\ kJ}$.
+C. giảm $55\mathit{\ kJ}$.
+D. tăng $145\mathit{\ kJ}$.
+Lời giải: Khí nhận công $A = 150\ \text{kJ}$ và tỏa nhiệt nên $Q = - 95\ \text{kJ}.$ Vậy $\Delta U = A + Q = 150 - 95 = 55\ \text{kJ}.$
+
+Câu 16. Nhiệt lượng cần cung cấp cho một lượng chất lỏng hoá hơi ở nhiệt độ không đổi
+A. phụ thuộc vào khối lượng và thể tích của chất lỏng.
+B. chỉ phụ thuộc vào bản chất của chất lỏng.
+C. chỉ phụ thuộc vào khối lượng của chất lỏng.
+*D. phụ thuộc vào khối lượng và bản chất của chất lỏng.
+Lời giải: Khi hóa hơi ở điều kiện xác định, $Q = mL.$ Khối lượng là $m,$ còn nhiệt hóa hơi riêng $L$ phụ thuộc vào chất lỏng.
+
+Câu 17. Tính nhiệt lượng cần cung cấp cho $10\mathit{\ kg}$ nước ở $25\mathit{\ {^\circ}C}$ chuyển thành hơi ở $100\mathit{\ {^\circ}C}$. Cho biết nhiệt dung riêng của nước $4180\mathit{\ J/kg}$. $\mathit{K}$ và nhiệt hóa hơi riêng của nước là $2,3.10^{6}\mathit{\ J/kg}$.
+A. $804500\mathit{\ kJ}$.
+*B. $26135\mathit{\ kJ}$.
+C. $18450\mathit{\ kJ}$.
+D. $84500\mathit{\ kJ}$.
+Lời giải: Nước được đun từ 25 °C đến 100 °C rồi hóa hơi ở 100 °C. Vì vậy $Q = mc(100 - 25) + mL.$
+$Q = 10 \cdot 4180 \cdot 75 + 10 \cdot 2,3 \cdot 10^{6} = 26135000\ \text{ }J = 26135\ \text{kJ}$
+
+Câu 18. Nhiệt độ mùa đông tại Thành phố New York (Mỹ) là $23\mathit{\ {^\circ}F}$, ứng với nhiệt giai Celsius nhiệt độ ở đó là:
+*A. $\mathit{-}5\mathit{\ {^\circ}C}$.
+B. $10\mathit{\ {^\circ}C}$.
+C. $\mathit{-}10\mathit{\ {^\circ}C}$.
+D. $5\mathit{\ {^\circ}C}$.
+Lời giải: Đổi từ Fahrenheit sang Celsius theo $t_{C} = \frac{5}{9}(t_{F} - 32).$ Thay số $t_{C} = \frac{5}{9}(23 - 32) = - 5\ \text{°}\text{C}.$
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh làm thí nghiệm đo nhiệt dung riêng của nước. Họ đã lựa chọn bộ dụng cụ thí nghiệm theo sơ đồ nguyên lí như hình bên gồm: biến áp nguồn, oát kế, nhiệt kế điện tử có độ phân giải nhiệt độ $\mathit{\pm}0,1\mathit{\ {^\circ}C}$, nhiệt lượng kế bằng nhựa có vỏ xốp kèm dây điện trở, cân điện tử, các dây nối. Họ đổ một lượng nước vào trong bình nhiệt lượng kế và xác định khối lượng $\mathit{m}$ của lượng nước này. Sau đó cho dòng điện qua dây điện trở trong bình nhiệt lượng kế. Đo nhiệt độ của nước, số chỉ của oát kế sau mỗi khoảng thời gian $3\mathit{\ phút}$ và tính được công suất trung bình $\overline{\mathit{P}}$. Kết quả thí nghiệm được ghi trong bảng số liệu dưới đây. $\mathit{m\  = \ }0,150\mathit{\ kg}$; $\overline{\mathit{P}}\mathit{\  = \ }17,2\mathit{\ W}$
+Hình: de/hinh/thithu-kim-lien-hanoi-h2.png
+a) Nhiệt lượng trung bình toả ra trên dây điện trở trong khoảng thời gian từ $\mathit{\tau\  = \ }180\mathit{\ s}$ đến $\mathit{\tau\  =}$ $900\mathit{\ s}$ là $12384\mathit{\ J}$. (Đ)
+b) Họ xác định được nhiệt dung riêng của nước trong mỗi khoảng thời gian $3\mathit{\ phút}$, từ đó họ xác định được nhiệt dung riêng trung bình của nước có giá trị xấp xỉ là $4048\mathit{\ J/(kg}$. $\mathit{K)}$. (Đ)
+c) Đồ thị thực nghiệm biểu diễn sự phụ thuộc của nhiệt độ vào thời gian là một đường thẳng chếch xuống. (S)
+d) Khi cho dòng điện qua dây điện trở thì nội năng của nước giảm. (S)
+Lời giải: a) Đúng: Thời gian đun là $900 - 180 = 720\ \text{ }s$ nên $Q = 17,2 \cdot 720 = 12384\ \text{ }J.$
+b) Đúng: Trong mỗi khoảng 180 s, dùng $c = \frac{17,2 \cdot 180}{0,150\Delta t}.$ Bốn độ tăng nhiệt là 5,1 K, 5,2 K, 5,1 K và 5,0 K. Trung bình bốn giá trị $c$ xấp xỉ $4048\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$
+c) Sai: Nhiệt độ tăng từ 33,8 °C đến 54,2 °C theo thời gian, nên đồ thị có xu hướng chếch lên.
+d) Sai: Dây điện trở truyền nhiệt làm nước nóng lên, nên nội năng của nước tăng.
+
+Câu 2. Hơ nóng khối khí trong một ống nghiệm có nút đậy kín. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?
+a) Khí trong ống nghiệm sẽ nhận nhiệt. (Đ)
+b) Nội năng của khối khí trong ống nghiệm tăng lên. (Đ)
+c) Các phân tử khí trong ống nghiệm chuyển động nhanh hơn. (Đ)
+d) Sau một thời gian, nút đậy ống nghiệm bị đẩy bật ra. Tổng nhiệt lượng mà khối khí nhận được bằng độ tăng nội năng của khí. (S)
+Lời giải: a) Đúng: Ống được hơ nóng, truyền nhiệt vào khối khí.
+b) Đúng: Khi nút còn đậy kín, thể tích khí gần như không đổi. Khí nhận nhiệt, nhiệt độ và nội năng tăng.
+c) Đúng: Nhiệt độ tăng làm động năng chuyển động nhiệt trung bình của các phân tử tăng.
+d) Sai: Khí sinh công khi đẩy nút bật ra, nên $Q = \Delta U + A_{\text{sinh}}$ với $A_{\text{sinh}} > 0.$
+
+Câu 3. Người ta cung cấp nhiệt lượng $\mathit{Q}$ để làm nóng chảy $100\mathit{\ g}$ nước đá ở $\mathit{-}20\mathit{\ {^\circ}C}$. Biết nhiệt nóng chảy riêng của nước đá là $3,34.10^{5}\mathit{\ J/kg}$, nhiệt dung riêng của nước đá là $2,1.10^{3}\mathit{\ J/kg}$. $\mathit{K}$.
+a) Nhiệt lượng cần cung cấp để làm tăng nhiệt độ của $100\mathit{\ g}$ nước đá lên $0\mathit{\ {^\circ}C}$ là $4500\mathit{\ J}$. (S)
+b) Nhiệt lượng cần cung cấp để làm nóng chảy của $100\mathit{\ g}$ nước đá ở $0\mathit{\ {^\circ}C}$ là $4340\mathit{\ J}$. (S)
+c) Nhiệt lượng cần cung cấp để làm $100\mathit{\ g}$ nước đá ở $\mathit{-}20\mathit{\ {^\circ}C}$ nóng chảy hoàn toàn là $37600\mathit{\ J}$. (Đ)
+d) Nhiệt lượng cần cung cấp để làm $100\mathit{\ g}$ nước đá ở $\mathit{-}20\mathit{\ {^\circ}C}$ nóng chảy hoàn toàn cho đến khi nước bắt đầu sôi là $37600\mathit{\ J}$. (S)
+Lời giải: a) Sai: Đổi 100 g thành $0,100\ \text{kg}.$ Nhiệt làm ấm nước đá là $Q_{1} = {mc}_{\text{đá}}\Delta t = 0,100 \cdot 2100 \cdot 20 = 4200\ \text{ }J.$
+b) Sai: Nhiệt nóng chảy là $Q_{2} = m\lambda = 0,100 \cdot 3,34 \cdot 10^{5} = 33400\ \text{ }J.$
+c) Đúng: Đá cần lên tới 0 °C rồi nóng chảy, nên $Q = Q_{1} + Q_{2} = 4200 + 33400 = 37600\ \text{ }J.$
+d) Sai: Sau khi tan hết ở 0 °C, nước còn phải thu thêm ${mc}_{\text{nước}}(100 - 0)$ mới bắt đầu sôi.
+
+Câu 4. Đặt lon nước giải khát có nhiệt độ $28\mathit{\ {^\circ}C}$ vào thùng ướp lạnh chứa nước đá đang tan ở áp suất $1\mathit{\ atm}$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?
+a) Nhiệt độ của lon nước sẽ giảm sau khi đặt vào thùng ướp lạnh. (Đ)
+b) Nhiệt độ của nước trước khi đặt vào thùng trong thang nhiệt độ Kelvin là $301,15\mathit{\ K}$. (Đ)
+c) Nhiệt độ của nước trong thùng ướp lạnh trong thang nhiệt độ Kelvin là $273,15\mathit{\ K}$. (Đ)
+d) Các phân tử trong lon nước sẽ chuyển động nhiệt nhanh hơn sau khi đặt vào thùng ướp lạnh. (S)
+Lời giải: a) Đúng: Lon ở 28 °C tỏa nhiệt cho hỗn hợp nước và đá đang tan ở 0 °C, nên nhiệt độ lon giảm.
+b) Đúng: Nhiệt độ ban đầu của lon là $T = 28 + 273,15 = 301,15\ \text{ }K.$
+c) Đúng: Ở 1 atm, nước đá đang tan ở 0 °C, tức $273,15\ \text{ }K.$
+d) Sai: Khi lon nguội, chuyển động nhiệt của các phân tử chậm đi xét trung bình.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật khối lượng $2,5\mathit{\ kg}$ trượt không vận tốc ban đầu từ đỉnh xuống chân một mặt phẳng dài $5\mathit{\ m}$, nghiêng $30\mathit{{^\circ}}$ so với mặt nằm ngang. Hệ số ma sát giữa vật và sàn $\mathit{\mu\  = \ }0,15$. Lấy $\mathit{g\  =}$ $10\mathit{\ m/}\mathit{s}^{2}$. Bỏ qua sự trao đổi nhiệt với mặt phẳng nghiêng. Độ biến thiên nội năng của vật trong quá trình chuyển động trên là bao nhiêu J? (Kết quả lấy đến hàng phần chục)
+Đáp án: 16,2
+Lời giải: Lực ma sát có độ lớn $F_{\text{ms}} = \mu mg\cos 30{^\circ}.$ Theo giả thiết bỏ qua phần nhiệt truyền sang mặt phẳng nghiêng, độ lớn công ma sát chuyển thành nội năng của vật.
+$\Delta U = F_{\text{ms}}s = 0,15 \cdot 2,5 \cdot 10 \cdot \cos 30{^\circ} \cdot 5 \approx 16,2\ \text{ }J$
+Đáp số: 16,2 J.
+
+Câu 2. Sự biến thiên nhiệt độ của khối nước đá đựng trong ca nhôm theo nhiệt lượng cung cấp được cho trên đồ thị. Nhiệt lượng cung cấp để khối nước đá nóng chảy hoàn toàn là bao nhiêu kilojun?
+Hình: de/hinh/thithu-kim-lien-hanoi-h3.png
+Đáp án: 170
+Lời giải: Trong giai đoạn đá nóng chảy, nhiệt độ giữ ở 0 °C. Trên đồ thị, đoạn nằm ngang kéo dài từ $Q = 0$ đến $Q = 170\ \text{kJ},$ nên nhiệt lượng cần là $170 - 0 = 170\ \text{kJ}.$
+Đáp số: 170 kJ.
+
+Câu 3. Trong thí nghiệm đun nóng một chất, một học sinh thu được đồ thị sự thay đổi của nhiệt độ theo thời gian như dưới đây. Nhiệt độ nóng chảy của chất đó là bao nhiêu K (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thithu-kim-lien-hanoi-h4.png
+Đáp án: 290
+Lời giải: Đoạn nằm ngang đầu tiên là giai đoạn nóng chảy ở 17 °C. Đổi sang Kelvin, $T = 17 + 273,15 = 290,15\ \text{ }K,$ làm tròn được 290 K.
+Đáp số: 290 K.
+
+Câu 4. Lấy $0,01\mathit{\ kg}$ hơi nước ở $100\mathit{\ {^\circ}C}$ cho ngưng tụ trong bình nhiệt lượng kế chứa $0,2\mathit{\ kg}$ nước ở $9,5\mathit{\ {^\circ}C}$. Nhiệt độ cuối cùng là $40\mathit{\ {^\circ}C}$, cho nhiệt dung riêng của nước là $4180\mathit{\ J/kg}$. $\mathit{K}$. Nhiệt hóa hơi riêng của nước bằng bao nhiêu $10^{6}\mathit{\ J/kg}$? (Kết quả được làm tròn đến 1 chữ số sau dấu phẩy thập phân).
+Đáp án: 2,3
+Lời giải: Hơi ngưng tụ ở 100 °C rồi phần nước ngưng nguội xuống 40 °C. Bỏ qua nhiệt dung của bình, cân bằng nhiệt cho
+$0,01L + 0,01 \cdot 4180(100 - 40) = 0,2 \cdot 4180(40 - 9,5)$
+Suy ra $L = 2,299 \cdot 10^{6}\ \text{J}\text{/}\text{kg},$ làm tròn hệ số còn 2,3.
+Đáp số: 2,3 (theo đơn vị $10^{6}\ \text{J}\text{/}\text{kg}).$
+
+Câu 5. Biết nhiệt nóng chảy riêng của nước đá là $3,34.10^{5}\mathit{\ J/kg}$. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn $100\mathit{\ g}$ nước đá ở $0\mathit{\ {^\circ}C}$ bằng bao nhiêu kJ?
+Đáp án: 33,4
+Lời giải: Đá ở sẵn 0 °C. Đổi 100 g thành 0,100 kg, rồi tính $Q = m\lambda = 0,100 \cdot 3,34 \cdot 10^{5} = 33400\ \text{ }J = 33,4\ \text{kJ}.$
+Đáp số: 33,4 kJ.
+
+Câu 6. Thực hiện một công $90\mathit{\ J}$ để nén khí trong một xi-lanh, khí truyền ra môi trường xung quanh một nhiệt lượng $12\mathit{\ J}$. Tính độ biến thiên nội năng của khí ra đơn vị J. (Kết quả lấy đến hàng đơn vị)
+Đáp án: 78
+Lời giải: Khí nhận công nên $A = 90\ \text{ }J.$ Khí truyền nhiệt ra ngoài nên $Q = - 12\ \text{ }J.$ Vậy $\Delta U = A + Q = 90 - 12 = 78\ \text{ }J.$
+Đáp số: 78 J.
+**--- HẾT ---**

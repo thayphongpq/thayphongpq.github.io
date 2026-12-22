@@ -1,0 +1,239 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT BÌNH MINH - NINH BÌNH
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tại sao khi chế tạo các nhiệt kế dùng để đo nhiệt độ cao (như trong các lò nung thép), người ta không thể sử dụng thủy ngân hay rượu mà phải dùng các cảm biến điện trở hoặc cặp nhiệt điện?
+A. Vì thủy ngân và rượu có nhiệt độ nóng chảy quá cao.
+B. Vì các chất lỏng này không giãn nở vì nhiệt khi ở nhiệt độ cao.
+C. Vì các chất lỏng này dễ phản ứng hóa học với vỏ thủy tinh ở nhiệt độ cao.
+*D. Vì thủy ngân và rượu sẽ bị hóa hơi ở nhiệt độ thấp hơn nhiệt độ của lò nung.
+Lời giải: Thủy ngân và rượu có nhiệt độ sôi thấp hơn nhiều so với nhiệt độ lò nung thép. Chúng hóa hơi trước khi đo được nhiệt độ cần đo nên phải dùng cảm biến thích hợp.
+
+Câu 2. Quá trình chuyển từ thể rắn sang thể lỏng là quá trình
+A. hóa hơi.
+B. đông đặc.
+*C. nóng chảy.
+D. ngưng tụ.
+Lời giải: Nóng chảy là quá trình chuyển từ thể rắn sang thể lỏng.
+
+Câu 3. Tại sao vào những ngày thời tiết nồm ẩm ở miền Bắc Việt Nam, bề mặt tường nhà và nền gạch thường có hiện tượng "đổ mồ hôi" (đọng nước)?
+A. Do quá trình bay hơi của nước từ bên trong vật liệu xây dựng.
+B. Do gạch và tường nhà tự tiết ra nước khi áp suất không khí tăng cao.
+*C. Do hơi nước trong không khí gặp bề mặt lạnh của tường/nền nhà nên ngưng tụ lại.
+D. Do nước từ lòng đất thấm ngược lên bề mặt gạch.
+Lời giải: Hơi nước trong không khí ẩm gặp tường hoặc nền nhà có nhiệt độ thấp hơn điểm sương sẽ ngưng tụ thành các giọt nước.
+
+Câu 4. Khi tiến hành thí nghiệm dùng dây nung điện để làm nóng chảy nước đá, một học sinh ghi nhận: khối lượng đá nóng chảy là m, công suất dòng điện là P, thời gian đun là t. Công thức thực nghiệm để xác định nhiệt nóng chảy riêng λ (bỏ qua hao phí) là:
+A. $\lambda = \frac{Pm}{t}.$
+B. $\lambda = \frac{m}{Pt}.$
+C. $\lambda = Ptm.$
+*D. $\lambda = \frac{Pt}{m}.$
+Lời giải: Bỏ qua hao phí, điện năng chuyển thành nhiệt nóng chảy: $Pt = m\lambda.$ Suy ra $\lambda = \frac{Pt}{m}.$
+
+Câu 5. Một học sinh tiến hành thí nghiệm cọ xát một miếng kim loại lên mặt bàn gỗ. Sau một thời gian, học sinh thấy miếng kim loại nóng lên. Giải thích nào sau đây về sự thay đổi nội năng là đúng?
+A. Nội năng tăng do miếng kim loại nhận nhiệt lượng từ mặt bàn.
+B. Nội năng giảm do thế năng giữa các phân tử kim loại bị giảm đi.
+*C. Nội năng tăng do công của lực ma sát chuyển hóa thành động năng nhiệt của các phân tử.
+D. Nội năng không đổi vì đây là quá trình biến đổi cơ năng thuần túy.
+Lời giải: Lực ma sát thực hiện công làm tăng nội năng của miếng kim loại, khiến chuyển động nhiệt của các phân tử mạnh hơn.
+
+Câu 6. Đơn vị đo nhiệt độ trong hệ đo lường SI là
+A. độ Celsius (kí hiệu °C).
+B. độ Fahrenheit (kí hiệu °F).
+C. độ Kelvin (kí hiệu K) và độ Celsius (kí hiệu °C).
+*D. Kelvin (kí hiệu K).
+Lời giải: Đơn vị nhiệt độ trong hệ SI là kelvin, kí hiệu K; không viết "độ Kelvin".
+
+Câu 7. Trong một thí nghiệm khảo sát sự thay đổi nhiệt độ, một học sinh nhận thấy nhiệt độ của vật tăng thêm 20°C. Độ tăng nhiệt độ tương ứng theo thang Kelvin là bao nhiêu?
+A. 293 K.
+*B. 20 K.
+C. 36 K.
+D. 253 K.
+Lời giải: Hai thang có cùng độ lớn khoảng chia: $\Delta T = \Delta t = 20\, K.$
+
+Câu 8. Nội năng của một vật là
+A. tổng động năng của vật khi vật chuyển động và thế năng của vật khi vật đặt trong trường lực.
+B. năng lượng vật có được do chuyển động nhiệt hỗn loạn.
+*C. tổng động năng và thế năng tương tác giữa các phân tử cấu tạo nên vật.
+D. nhiệt lượng mà vật nhận được trong quá trình thực hiện công.
+Lời giải: Nội năng là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+Câu 9. Trong thí nghiệm đo nhiệt dung riêng của nước, dụng cụ nào sau đây dùng để đo năng lượng nhiệt mà nước thu vào?
+A. Cân điện tử.
+B. Bình nhiệt lượng kế.
+*C. Oát kế (Wattmeter) kết hợp với đồng hồ bấm giây.
+D. Nhiệt kế điện tử.
+Lời giải: Oát kế đo công suất P, đồng hồ đo thời gian đun. Khi bỏ qua hao phí, nhiệt lượng nước thu vào là $Q = P\tau.$
+
+Câu 10. Khi truyền cùng một nhiệt lượng Q cho hai thỏi kim loại có cùng khối lượng nhưng làm từ hai chất khác nhau (đồng và sắt), trong điều kiện không xảy ra sự chuyển thể, độ tăng nhiệt độ của hai thỏi kim loại khác nhau là do đại lượng nào sau đây quyết định?
+*A. Nhiệt dung riêng của chất làm vật.
+B. Khối lượng riêng của chất làm vật.
+C. Nhiệt hóa hơi riêng của chất.
+D. Nhiệt nóng chảy riêng của chất.
+Lời giải: Từ $Q = mc\Delta T$ suy ra $\Delta T = \frac{Q}{mc}.$ Với cùng Q và m, nhiệt dung riêng quyết định độ tăng nhiệt độ.
+
+Câu 11. Đơn vị của nhiệt dung riêng là
+*A. J/kgK.
+B. kg.K/J
+C. J.
+D. J/kg.
+Lời giải: Từ $c = \frac{Q}{m\Delta T}$, đơn vị của c là J/(kg·K).
+
+Câu 12. Trong thang nhiệt độ Celsius có một mốc là nhiệt độ sôi của nước tinh khiết (quy ước là 100°C), ở điều kiện áp suất tiêu chuẩn (1 atm). Trong thang nhiệt giai Kelvin thì nhiệt độ trên bằng bao nhiêu?
+A. 0 K.
+B. 100 K.
+*C. 373 K.
+D. 173 K.
+Lời giải: $T = t + 273,15 = 100 + 273,15 = 373,15\, K \approx 373\, K.$
+
+Câu 13. Để xác định nhiệt nóng chảy riêng của một chất bằng thực nghiệm, người ta cần phải đo các đại lượng nào?
+A. nhiệt lượng cần cung cấp để vật nóng chảy.
+B. khối lượng chất cần đo trong thí nghiệm.
+C. nhiệt lượng cần cung cấp, khối lượng và độ tăng nhiệt độ của vật cần đo trong thí nghiệm.
+*D. nhiệt lượng cần cung cấp để vật nóng chảy và khối lượng vật cần đo trong thí nghiệm.
+Lời giải: Từ $\lambda = \frac{Q}{m}$, cần đo nhiệt lượng dùng để nóng chảy và khối lượng đã nóng chảy; không cần độ tăng nhiệt độ trong quá trình chuyển thể.
+
+Câu 14. Khi hai vật được đặt tiếp xúc trực tiếp với nhau, năng lượng nhiệt chỉ tự truyền từ vật này sang vật kia nếu giữa chúng có sự khác biệt về đại lượng nào sau đây?
+A. Thế năng khác nhau.
+B. Thể tích khác nhau.
+*C. Nhiệt độ khác nhau.
+D. Khối lượng khác nhau.
+Lời giải: Nhiệt chỉ tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Chênh lệch nhiệt độ quyết định chiều truyền nhiệt.
+
+Câu 15. Câu nào sau đây nói về truyền nhiệt và thực hiện công là không đúng?
+A. Trong thực hiện công có sự chuyển hóa từ nội năng thành cơ năng và ngược lại.
+B. Trong truyền nhiệt có sự truyền động năng từ phân tử này sang phân tử khác
+*C. Trong truyền nhiệt có sự chuyển hóa từ cơ năng sang nội năng và ngược lại.
+D. Thực hiện công là quá trình có thể làm thay đổi nội năng của vật.
+Lời giải: C sai vì truyền nhiệt là sự truyền năng lượng do chênh lệch nhiệt độ; sự chuyển hóa giữa cơ năng và nội năng là đặc trưng của thực hiện công trong các ví dụ đang xét.
+
+Câu 16. Theo mô hình động học phân tử, phát biểu nào sau đây là đúng?
+A. Giữa các phân tử chỉ có lực hút.
+B. Giữa các phân tử không có khoảng cách.
+*C. Các phân tử chuyển động không ngừng.
+D. Giữa các phân tử chỉ có lực đẩy.
+Lời giải: Theo mô hình động học phân tử, các phân tử luôn chuyển động không ngừng; giữa chúng có khoảng cách và lực tương tác.
+
+Câu 17. Trong công nghệ hàn, tại sao người ta phải làm sạch bề mặt kim loại trước khi hàn hoặc dùng thêm chất trợ dung? Dưới góc độ lực liên kết phân tử, điều này có ý nghĩa gì?
+A. Để làm cho các phân tử kim loại chuyển động nhanh hơn.
+B. Để giảm nhiệt độ nóng chảy của kim loại.
+*C. Để các phân tử ở hai bề mặt có thể tiếp cận đủ gần, giúp lực liên kết phân tử phát huy tác dụng gắn kết.
+D. Để tạo ra khoảng cách lớn giữa các phân tử giúp chúng dễ hòa nhập.
+Lời giải: Lớp bẩn hoặc oxit ngăn các bề mặt tiếp cận nhau. Làm sạch hoặc dùng trợ dung giúp các phân tử kim loại đến đủ gần để tạo liên kết.
+
+Câu 18. Một chất lỏng có khối lượng m, nhiệt hoá hơi riêng là L, nhiệt nóng chảy riêng là λ, nhiệt dung riêng c. Nhiệt hóa hơi được xác định bằng công thức
+A. Q = ΔU −A.
+B. Q = λm.
+*C. $Q = Lm.$
+D. Q = mc. Δt.
+Lời giải: Nhiệt lượng làm hóa hơi khối lượng m chất lỏng ở nhiệt độ xác định là $Q = Lm.$
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi tìm hiểu về quá trình tản nhiệt, một nhóm học sinh thảo luận và cho rằng: Công suất tản nhiệt từ vật ra môi trường tỷ lệ thuận với độ chênh lệch nhiệt độ giữa chúng. Để kiểm chứng nhận định đó, nhóm thực hiện thí nghiệm về sự truyền nhiệt của một cốc nước ra môi trường. Các bước thí nghiệm như sau:
+Bước 1: Bố trí thí nghiệm theo sơ đồ như hình vẽ, điện trở chìm hoàn toàn trong nước. Ban đầu k ngắt, nhiệt kế chỉ $t_{0}.$
+Bước 2: Đóng khóa k, điều chỉnh công suất đủ nhỏ để nước không sôi, theo dõi nhiệt độ của nước thì nhóm nhận thấy, với một công suất điện P nhất định, nhiệt độ của nước tăng đến một giá trị rồi ổn định. Nhóm ghi lại công suất P và nhiệt độ ổn định t.
+Bước 3: Lặp lại thí nghiệm với các giá trị công suất khác nhau. Coi nhiệt độ môi trường không đổi, bỏ qua sự hóa hơi của nước.
+**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
+Hình: de/hinh/thithu-binh-minh-ninhbinh-h1.png
+a) Để kiểm chứng giả thuyết "Công suất tản nhiệt tỉ lệ thuận với độ chênh lệch nhiệt độ", nhóm học sinh cần vẽ đồ thị mối quan hệ giữa công suất điện P và căn bậc hai của độ chênh lệch nhiệt độ $\sqrt{t - t_{0}}.$ (S)
+b) Khi nhiệt độ của nước đạt đến giá trị ổn định t, công suất điện P cung cấp cho điện trở R đúng bằng công suất tản nhiệt từ cốc nước ra môi trường xung quanh. (Đ)
+c) Việc điều chỉnh công suất điện đủ nhỏ để nước không sôi nhằm mục đích loại bỏ quá trình chuyển pha (hóa hơi mạnh), giúp phép đo nhiệt độ ổn định t chính xác hơn dưới áp suất khí quyển. (Đ)
+d) Nếu nhóm học sinh thay cốc nước bằng một khối kim loại có cùng khối lượng và làm lại thí nghiệm, khi nhiệt độ đạt trạng thái ổn định mới thì nhiệt độ này sẽ không phụ thuộc vào công suất điện P. (S)
+Lời giải: a) Sai: Cần vẽ P theo độ chênh lệch $t - t_{0}$, vì giả thuyết cho $P = k\left( t - t_{0} \right)$ ở trạng thái ổn định. Đồ thị theo căn bậc hai không kiểm tra trực tiếp quan hệ tỉ lệ thuận này.
+b) Đúng: Ở nhiệt độ ổn định, nội năng không tăng: $\frac{dU}{d\tau} = P - P_{tan} = 0.$ Do đó công suất điện bằng công suất tản nhiệt.
+c) Đúng: Không để nước sôi giúp tránh tiêu thụ năng lượng cho quá trình hóa hơi mạnh và tránh nhiệt độ bị ghim ở nhiệt độ sôi. Điều này phù hợp với giả thiết bỏ qua hóa hơi của đề.
+d) Sai: Ở trạng thái ổn định vẫn có $P = P_{tan}.$ Với mô hình tản nhiệt tuyến tính, $t = t_{0} + \frac{P}{k}$ nên nhiệt độ ổn định phụ thuộc vào P.
+
+Câu 2. Năm 1827, khi làm thí nghiệm quan sát các hạt phấn hoa rất nhỏ trong nước bằng kính hiển vi, Brown thấy chúng chuyển động hỗn loạn, không ngừng. (Hình 1.1 và Hình 1.2). Chuyển động này được gọi là chuyển động Brown.
+Trong đó, ở hình 1.1, mũi tên màu đen (→) biểu diễn hướng chuyển động của các phân tử nước; mũi tên màu vàng (→) biểu diễn hướng chuyển động của hạt phấn hoa.
+Dựa vào hiện tượng chuyển động Brown của các hạt phấn hoa trong nước, hãy cho biết mỗi nhận định sau là đúng hay sai
+**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Đúng.**
+Hình: de/hinh/thithu-binh-minh-ninhbinh-h2.png
+Hình: de/hinh/thithu-binh-minh-ninhbinh-h3.png
+a) Hạt phấn hoa tự chuyển động vì chúng có năng lượng bên trong và không bị ảnh hưởng bởi môi trường xung quanh. (S)
+b) Nếu làm thí nghiệm chuyển động Brown ở nước lạnh và nước nóng, hạt phấn hoa trong nước nóng sẽ chuyển động mạnh hơn do phân tử nước chuyển động nhanh hơn. (Đ)
+c) Nếu quan sát kĩ hạt bụi nhỏ trong không khí dưới kính hiển vi, ta có thể phát hiện hiện tượng tương tự chuyển động Brown, vì không khí cũng gồm các phân tử luôn chuyển động hỗn loạn. (Đ)
+d) Chuyển động không ngừng và hỗn loạn của các hạt phấn hoa trong nước được quan sát bởi Brown là bằng chứng cho thấy phân tử nước luôn chuyển động. (Đ)
+Lời giải: a) Sai: Hạt phấn hoa bị các phân tử nước va chạm từ mọi phía không cân bằng tức thời, nên chuyển động hỗn loạn; không phải tự chuyển động độc lập với môi trường.
+b) Đúng: Nước nóng có chuyển động nhiệt phân tử mạnh hơn, làm chuyển động Brown của các hạt quan sát được mạnh hơn.
+c) Đúng: Các phân tử không khí cũng chuyển động nhiệt và va chạm không đều vào hạt bụi nhỏ nên có thể gây chuyển động Brown.
+d) Đúng: Chuyển động của hạt phấn hoa là bằng chứng gián tiếp về chuyển động nhiệt hỗn loạn, không ngừng của các phân tử nước.
+
+Câu 3. Một nhóm học sinh thảo luận phương án thí nghiệm làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường khi đo nhiệt nóng chảy riêng của nước đá. Họ dùng các dụng cụ: phễu chứa nước đá (1), dây điện trở (2), cốc (3), cân điện tử (4) như hình bên. Nhóm học sinh cho rằng: Trong thời gian cấp điện cho dây điện trở, nếu xác định được chính xác khối lượng nước đã tan chảy vào cốc do nhiệt lượng nhận từ dây điện trở thì sẽ giảm được càng nhiều ảnh hưởng của sự trao đổi nhiệt giữa nước đá với môi trường. Phương án thí nghiệm của họ gồm hai giai đoạn và được tóm tắt như sau:
+Giai đoạn 1: Chưa cấp điện cho dây điện trở: Xác định khối lượng $m_{1}$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $t_{1}.$
+Giai đoạn 2: Cấp điện cho dây điện trở: Xác định khối lượng $m_{2}$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $t_{2}.$ Ở cả hai giai đoạn, coi rằng khối lượng nước đá tan và đã chảy vào cốc do nhiệt lượng nhận từ môi trường trong khoảng thời gian bằng nhau là như nhau và bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ của nước,...)
+**Kết luận: a) Đúng; b) Đúng; c) Sai; d) Đúng.**
+Hình: de/hinh/thithu-binh-minh-ninhbinh-h4.png
+a) Ở giai đoạn 1, nước đá tan do nhận nhiệt lượng từ môi trường. (Đ)
+b) Ở giai đoạn 2, nước đá tan do nhận nhiệt lượng từ dây điện trở và từ môi trường. (Đ)
+c) Nếu $t_{2}$ = $t_{1}$ thì không thể có khối lượng của nước đá tan do nhận nhiệt lượng từ dây điện trở là m = $m_{2}$ −$m_{1}.$ (S)
+d) Phương án thí nghiệm này là một trong những phương án có thể làm giảm được ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả thí nghiệm. (Đ)
+Lời giải: a) Đúng: Khi chưa cấp điện, phần nước đá tan nhận năng lượng từ môi trường xung quanh.
+b) Đúng: Khi cấp điện, cả dây điện trở và môi trường đều cung cấp năng lượng làm tan nước đá.
+c) Sai: Khi $t_{2} = t_{1}$, khối lượng tan do môi trường bằng nhau ở hai giai đoạn. Vì vậy khối lượng tan do điện trở đúng bằng $m = m_{2} - m_{1}.$ Tổng quát, $m = m_{2} - m_{1}\frac{t_{2}}{t_{1}}.$
+d) Đúng: Lấy hiệu khối lượng đã loại bớt phần nước đá tan do môi trường, nhờ đó giảm sai số khi xác định nhiệt nóng chảy riêng.
+
+Câu 4. Một lượng khí lý tưởng xác định được giữ trong một xilanh kín có pít-tông dịch chuyển tự do. Người ta đặt xilanh lên một bếp lò để cung cấp cho khối khí một nhiệt lượng có độ lớn Q = 600 J. Khối khí bên trong nóng lên, giãn nở đẩy pít-tông đi lên và thực hiện một công có độ lớn A′ = 200J lên môi trường ngoài.
+**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
+a) Theo quy ước dấu của định luật I nhiệt động lực học, giá trị công hệ nhận là A = +200 J do pít-tông dịch chuyển đi lên. (S)
+b) Khối khí trong xilanh đang thực hiện quá trình nhận nhiệt lượng và sinh công ra bên ngoài. (Đ)
+c) Độ biến thiên nội năng ΔU của khối khí lý tưởng trong xilanh sau quá trình này bằng 400 J. (Đ)
+d) Sau quá trình giãn nở nói trên, nội năng của khối khí giảm đi do nó đã sinh công dịch chuyển píttông. (S)
+Lời giải: a) Sai: Khí sinh công ra ngoài nên công khí nhận là $A = - A^{\prime} = - 200\, J$, không phải +200 J.
+b) Đúng: Khí được bếp cung cấp nhiệt và đẩy pít-tông ra ngoài nên vừa nhận nhiệt, vừa sinh công.
+c) Đúng: Theo định luật I: $\Delta U = Q + A = 600 - 200 = 400\, J.$
+d) Sai: Nội năng tăng 400 J vì nhiệt lượng nhận 600 J lớn hơn công sinh ra 200 J. Không thể chỉ dựa vào việc khí giãn nở để kết luận nội năng giảm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. 100g chì được truyền nhiệt lượng 260J thì tăng nhiệt độ từ 15°C lên 35°C. Tìm nhiệt dung riêng của chì theo J/kg.K.
+Đáp án: 130
+Lời giải: Đổi $m = 100\, g = 0,1\, kg$; độ tăng nhiệt độ $\Delta T = 35 - 15 = 20\, K.$
+Từ $Q = mc\Delta T$, suy ra $c = \frac{Q}{m\Delta T} = \frac{260}{0,1 \cdot 20} = 130\, J/(kg \cdot K).$
+Đáp số: 130 J/(kg·K).
+
+Câu 2. Một hệ thống tản nhiệt cho CPU, có cấu trúc như hình bên. Bộ làm mát tiếp xúc trực tiếp với CPU, giúp hấp thụ nhiệt từ CPU. Chất lỏng (dung dịch EKWB CryoFuel) làm mát sẽ chảy qua bộ làm mát, hấp thụ nhiệt và nóng lên. Các ống dẫn giúp lưu thông chất lỏng từ bộ làm mát đến bộ tản nhiệt và ngược lại. Tại bộ tản nhiệt, nhiệt lượng được giải phóng ra ngoài không khí nhờ luồng không khí mát được quạt thổi liên tục. Hệ thống này có các thông số sau:
++ Lưu lượng nước: 0,4 lít/phút.
++ Nhiệt dung riêng của nước: 4200 J/kg.K.
++ Khối lượng riêng của nước: 1000 kg/$m^{3}.$
++ Công suất tỏa nhiệt của CPU khi hoạt động bình thường là 210 W.
++ Hiệu suất làm mát của hệ thống là: 80% (tức là 80% nhiệt lượng tỏa ra từ CPU được nước hấp thụ). Tính độ chênh lệch nhiệt độ của nước đầu vào và đầu ra ở bộ làm mát là bao nhiêu độ C?
+Hình: de/hinh/thithu-binh-minh-ninhbinh-h5.png
+Đáp án: 6
+Lời giải: Công suất nước hấp thụ: $P_{nuoc} = 0,80 \cdot 210 = 168\, W.$
+Khối lượng nước đi qua trong một giây: $\dot{m} = \frac{0,4}{60} = \frac{1}{150}\, kg/s.$
+Áp dụng $P_{nuoc} = \dot{m}c\Delta T$: $\Delta T = \frac{168}{(1/150) \cdot 4200} = 6\, K.$
+Độ chênh lệch nhiệt độ nước ở đầu ra so với đầu vào là 6 °C.
+Đáp số: 6 °C.
+
+Câu 3. Cho đồ thị biểu diễn sự thay đổi nhiệt độ của khối chất lỏng theo nhiệt lượng cung cấp có dạng như hình bên. Biết nhiệt dung riêng của chất lỏng đó là c = 2500 J/kg.K. Nhiệt hoá hơi riêng của chất lỏng này là x. $10^{5}$ J/kg. Tìm x làm tròn đến hàng đơn vị?
+Hình: de/hinh/thithu-binh-minh-ninhbinh-h6.png
+Đáp án: 9
+Lời giải: Từ đồ thị: $T_{A} = 20\,{^\circ}C$, $T_{B} = T_{C} = 80\,{^\circ}C$; $Q_{AB} = 1,8 \cdot 10^{5}\, J$ và $Q_{BC} = (12,5 - 1,8) \cdot 10^{5}\, J.$
+Đoạn AB đun nóng chất lỏng: $m = \frac{Q_{AB}}{c(80 - 20)} = \frac{1,8 \cdot 10^{5}}{2500 \cdot 60} = 1,2\, kg.$
+Đoạn BC hóa hơi: $L = \frac{Q_{BC}}{m} = \frac{10,7 \cdot 10^{5}}{1,2} = 8,916666\ldots \cdot 10^{5}\, J/kg.$
+Vậy $x = 8,916666\ldots$, làm tròn đến hàng đơn vị được x = 9.
+Đáp số: x = 9.
+
+Câu 4. Trong một nhiệt lượng kế bằng nhôm khối lượng $m_{nl}$ = 300 gam có một viên nước đá nặng $m_{nd}$ (gam). Nhiệt độ của lượng nhiệt kế và nước đá là $t_{1}$ = −5 °C. Sau đó, người ta cho $m_{hn}$ (gam) hơi nước ở $t_{2}$ = 100°C vào nhiệt lượng kế và khi đã cân bằng nhiệt độ thì nhiệt độ của nhiệt lượng kế là $t_{3}$ = 25°C. Lúc đó, trong nhiệt lượng kế có 500 gam nước. Cho biết nhiệt hóa hơi riêng của nước L = $2,26 \cdot 10^{3}$ J/g, nhiệt nóng chảy riêng của nước đá λ = 334 J/g, nhiệt dung riêng của nhôm, của nước đá và của nước lần lượt là $c_{nl}$ = 0,88 J/g. K, $c_{nd}$ = 2,09 J/g. K và $c_{n}$ = 4,19 J/g. K. Giá trị của ($m_{nd}$ −3$m_{hn}$) là bao nhiêu gam? (kết quả làm tròn đến hàng đơn vị).
+Đáp án: 192
+Lời giải: Đặt $x = m_{nd}$ và $y = m_{hn}$, đều tính bằng gam. Bảo toàn khối lượng: $x + y = 500.$
+Hơi nước ngưng tụ rồi nguội xuống 25 °C, tỏa nhiệt $Q_{toa} = y\left\lbrack 2260 + 4,19(100 - 25) \right\rbrack = 2574,25y.$
+Nước đá tăng từ −5 °C lên 0 °C, tan rồi tăng lên 25 °C: $Q_{da} = x\lbrack 2,09 \cdot 5 + 334 + 4,19 \cdot 25\rbrack = 449,2x.$
+Bình nhôm thu nhiệt $Q_{Al} = 300 \cdot 0,88\left\lbrack 25 - ( - 5) \right\rbrack = 7920\, J.$
+Cân bằng nhiệt: $2574,25y = 449,2x + 7920.$ Kết hợp $x + y = 500$ được $y = 76,9055\ldots\, g$, $x = 423,0945\ldots\, g.$
+$m_{nd} - 3m_{hn} = 500 - 4y = 192,378\ldots\, g \approx 192\, g.$
+Đáp số: 192 g.
+
+Câu 5. Hình vẽ đường biểu diễn sự thay đổi nhiệt độ theo thời gian của một chất rắn. Ở nhiệt độ nào (tính theo nhiệt độ K) chất này bắt đầu đông đặc (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thithu-binh-minh-ninhbinh-h7.png
+Đáp án: 353
+Lời giải: Đoạn nằm ngang của đường nguội ứng với quá trình đông đặc ở 80 °C.
+Đổi thang nhiệt độ: $T = 80 + 273,15 = 353,15\, K \approx 353\, K.$
+Đáp số: 353 K.
+
+Câu 6. Cần bao nhiêu thời gian (s) để làm nóng chảy hoàn toàn 5 kg chì có nhiệt độ ban đầu 30°C, trong một lò nung điện công suất 2000 W. Biết chỉ có 60% năng lượng tiêu thụ của lò được dùng vào việc làm chì nóng lên và nóng chảy hoàn toàn ở nhiệt độ 327°C. Nhiệt dung riêng của chì là 126 J/kgK và nhiệt nóng chảy riêng của chì là $0,25 \cdot 10^{5}$ J/kg (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 260
+Lời giải: Nhiệt lượng làm chì nóng lên và nóng chảy hoàn toàn: $Q = m\left\lbrack c\left( T_{nc} - T_{0} \right) + \lambda \right\rbrack.$
+$Q = 5\left\lbrack 126(327 - 30) + 0,25 \cdot 10^{5} \right\rbrack = 312110\, J.$
+Năng lượng hữu ích $Q = \eta P\tau$, do đó $\tau = \frac{312110}{0,60 \cdot 2000} = 260,091666\ldots\, s \approx 260\, s.$
+Đáp số: 260 s.

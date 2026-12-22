@@ -1,0 +1,230 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - CỤM TRƯỜNG BẮC NINH
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo mô hình động học phân tử, các phân tử chất rắn kết tinh
+*A. luôn dao động quanh vị trí cân bằng xác định.
+B. luôn đứng yên tại vị trí các nút mạng.
+C. luôn dao động quanh vị trí cân bằng không xác định.
+D. luôn chuyển động tự do về mọi phía.
+Lời giải: Trong chất rắn kết tinh, các phân tử dao động quanh các vị trí cân bằng xác định trong mạng tinh thể.
+
+Câu 2. Dưới góc độ mô hình động học phân tử, sự bay hơi của chất lỏng xảy ra là do
+*A. các phân tử ở bề mặt có đủ động năng thắng lực hút thoát ra ngoài.
+B. toàn bộ phân tử chất lỏng đồng loạt đứt gãy liên kết để tách rời nhau.
+C. lực hút của các phân tử khí phía trên kéo phân tử lỏng thoát ra ngoài.
+D. các phân tử từ đáy bình nhận đủ nhiệt lượng và bay thẳng lên mặt thoáng.
+Lời giải: Một số phân tử ở mặt thoáng có đủ động năng thắng lực hút của các phân tử lân cận và thoát khỏi chất lỏng, gây ra sự bay hơi.
+
+Câu 3. Nội năng của một vật cấu tạo từ các phân tử là
+*A. tổng động năng chuyển động nhiệt và thế năng tương tác của phân tử.
+B. tổng động năng và thế năng của vật trong trường trọng lực.
+C. tổng nhiệt lượng vật nhận vào và động năng tịnh tiến của các hạt.
+D. tổng nhiệt lượng và công cơ học mà vật đó trao đổi với môi trường.
+Lời giải: Nội năng là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử, không gồm cơ năng chuyển động của toàn vật.
+
+Câu 4. Đại lượng đo bằng nhiệt lượng cần truyền cho 1 kg một chất để nhiệt độ của nó tăng thêm 1°C gọi là
+A. nhiệt hóa hơi riêng.
+B. nhiệt lượng chuyển thể.
+C. nhiệt nóng chảy riêng.
+*D. nhiệt dung riêng.
+Lời giải: Nhiệt dung riêng đặc trưng cho nhiệt lượng cần để 1 kg chất tăng thêm 1 K, tương đương một khoảng tăng 1 °C.
+
+Câu 5. Có ý kiến cho rằng: "Bỏng hơi nước 100°C nặng hơn nước sôi 100°C là do phân tử hơi nước có tốc độ lớn, đâm xuyên sâu vào da gây thương tổn nặng". Nhận định này đúng hay sai?
+A. Đúng, vì áp suất hơi nước cao hơn lỏng nên ép nhiệt lượng vào da với cường độ mạnh hơn.
+B. Sai, vì thực chất hơi nước luôn có nhiệt độ cao hơn 100°C do bốc lên trực tiếp từ ngọn lửa.
+*C. Sai, vì nguyên nhân chính là hơi nước khi ngưng tụ trên da sẽ tỏa ra thêm một nhiệt lượng rất lớn (ẩn nhiệt hóa hơi).
+D. Đúng, vì động năng lớn của phân tử khí dễ dàng phá vỡ các tế bào da ở tầng sâu.
+Lời giải: Hơi nước 100 °C khi ngưng tụ trên da còn tỏa thêm nhiệt ngưng tụ rất lớn trước khi nguội đi. Đây là nguyên nhân chính gây bỏng nặng hơn so với cùng khối lượng nước ở 100 °C.
+
+Câu 6. Trong một giờ thực hành, học sinh hút một ít nước ấm (khoảng 60°C) vào một xi-lanh y tế bằng nhựa, sau đó bịt kín đầu vòi xả và dùng lực kéo thật mạnh pit-tông ra phía sau. Ngay lập tức, nước bên trong xi-lanh nổi bọt sùng sục như đang sôi. Hiện tượng nước sôi trong trường hợp này xảy ra chủ yếu là do
+A. nhiệt lượng từ tay người kéo đã cung cấp đủ ẩn nhiệt hóa hơi.
+B. ma sát ở pit-tông sinh nhiệt làm khối nước nóng lên đến 100°C.
+C. lượng khí dãn nở đã thực hiện công làm tăng nội năng của nước.
+*D. áp suất giảm mạnh làm nhiệt độ sôi của nước hạ xuống dưới 60°C.
+Lời giải: Kéo pít-tông làm áp suất trong xi-lanh giảm. Nhiệt độ sôi của nước giảm theo áp suất và có thể thấp hơn nhiệt độ nước đang có, nên nước sôi.
+
+Câu 7. Vào mùa hè ở các tỉnh miền Trung nước ta thường xuất hiện hiện tượng "gió Lào" (gió phơn). Mặc dù xuất phát là luồng gió mang hơi ẩm từ biển thổi vào, nhưng sau khi vượt qua dãy Trường Sơn để tràn xuống đồng bằng, luồng gió này lại trở nên vô cùng khô và nóng. Bản chất vật lí chủ yếu làm cho khối không khí này bị nóng lên nhanh chóng khi trượt xuống sườn núi là do
+*A. khối khí đi xuống sườn núi bị nén nhận công làm nội năng tăng, dẫn đến nhiệt độ tăng.
+B. quá trình hơi nước bay hơi trở lại ở sườn khuất gió đã giải phóng một lượng nhiệt khổng lồ.
+C. ma sát mạnh giữa khối khí chuyển động với tốc độ cao và bề mặt sườn núi sinh ra nhiệt lượng lớn.
+D. không khí đã mất hết hơi ẩm nên dễ dàng hấp thụ trực tiếp bức xạ nhiệt từ Mặt Trời.
+Lời giải: Khối không khí đi xuống vùng áp suất cao hơn bị nén gần đoạn nhiệt, nhận công làm nội năng và nhiệt độ tăng.
+
+Câu 8. Khi so sánh thang nhiệt độ Celsius (độ C) và thang nhiệt độ Kelvin (K), phát biểu nào sau đây là đúng?
+A. Nhiệt độ Kelvin và nhiệt độ Celsius tỉ lệ nghịch với nhau.
+B. Nhiệt độ Kelvin luôn nhỏ hơn giá trị nhiệt độ Celsius tương ứng.
+*C. Nhiệt độ Kelvin luôn có giá trị dương, trong khi nhiệt độ Celsius có thể âm.
+D. Mỗi độ chia trong thang Kelvin lớn hơn mỗi độ chia trong thang Celsius.
+Lời giải: Chọn C trong phạm vi các trạng thái nhiệt thông thường: $T = t + 273,15 > 0$, trong khi t có thể âm. Nói chính xác, thang Kelvin có giới hạn 0 K; từ "luôn dương" trong đề cần hiểu là các trạng thái nhiệt đang xét có T > 0.
+
+Câu 9. Gọi Q là nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn khối lượng chất lỏng m ở nhiệt độ sôi và L là nhiệt hóa hơi riêng của chất lỏng đó. Hệ thức nào sau đây đúng?
+A. $Q = \frac{L}{m}.$
+*B. $Q = mL.$
+C. $Q = \frac{m}{L}.$
+D. $Q = mL^{2}.$
+Lời giải: Theo định nghĩa nhiệt hóa hơi riêng, $Q = mL.$
+
+Câu 10. Đơn vị của nhiệt nóng chảy riêng (λ) trong hệ SI là gì?
+A. J/kg.K.
+*B. J/kg.
+C. J.kg.
+D. J/K.
+Lời giải: Từ $\lambda = Q/m$, đơn vị SI là J/kg.
+
+Câu 11. Khi hai vật có nhiệt độ khác nhau được đặt tiếp xúc với nhau và cô lập với môi trường xung quanh thì quá trình tự truyền nhiệt sẽ dừng lại khi hai vật
+A. có cùng nội năng.
+B. có cùng khối lượng.
+*C. có cùng nhiệt độ.
+D. có cùng nhiệt dung.
+Lời giải: Khi hai vật đạt cùng nhiệt độ thì cân bằng nhiệt; sự truyền nhiệt ròng giữa hai vật dừng lại.
+
+Câu 12. Cung cấp nhiệt lượng liên tục với công suất không đổi cho một ấm chứa nước đang ở 20°C. Quá trình (1) tính từ lúc bắt đầu đun cho đến khi nước vừa đạt 100°C; quá trình (2) tính từ lúc nước bắt đầu sôi ở 100°C cho đến khi hóa hơi hoàn toàn. Cho biết nhiệt dung riêng của nước là c = 4200 J/(kg. K) và nhiệt hóa hơi riêng của nước ở 100°C là L = $2,26 \cdot 10^{6}$ J/kg. Phát biểu nào sau đây là đúng?
+(2).
+A. Ở quá trình (2), toàn bộ nhiệt lượng nhận vào chuyển hóa hoàn toàn thành công cơ học để đẩy không khí xung quanh.
+*B. Thời gian đun nước ở quá trình (1) ngắn hơn thời gian hóa hơi hoàn toàn ở quá trình (2).
+C. Nhiệt lượng khối nước nhận được ở quá trình (1) lớn hơn nhiệt lượng nhận được ở quá trình
+D. Trong quá trình (2), động năng trung bình của các phân tử nước tiếp tục tăng lên do khối nước vẫn liên tục nhận nhiệt.
+Lời giải: Trên mỗi kilôgam, $Q_{1}/m = 4200 \cdot 80 = 336000\, J/kg$, nhỏ hơn $Q_{2}/m = 2,26 \cdot 10^{6}\, J/kg.$ Với cùng công suất, $\tau_{1} < \tau_{2}.$
+
+Câu 13. Trong mô hình động học phân tử, lực tương tác giữa các phân tử khí có đặc điểm là
+A. luôn tồn tại để duy trì thể tích của khối khí không bị thay đổi.
+B. luôn luôn là lực đẩy để giúp khối khí dễ dàng dãn nở ra vô hạn.
+C. rất lớn so với lực tương tác của các phân tử trong chất rắn và lỏng.
+*D. rất yếu, chỉ đáng kể khi các phân tử va chạm với nhau.
+Lời giải: Phân tử khí thường ở xa nhau nên lực tương tác rất yếu; trong mô hình khí lí tưởng chỉ xét tương tác đáng kể lúc va chạm.
+
+Câu 14. Quá trình một chất chuyển từ thể khí (hơi) sang thể lỏng được gọi là gì?
+A. Sự nóng chảy.
+B. Sự bay hơi.
+*C. Sự ngưng tụ.
+D. Sự đông đặc.
+Lời giải: Chuyển từ thể khí hoặc hơi sang thể lỏng là sự ngưng tụ.
+
+Câu 15. Vào mùa hè, sau khi tắm biển lên bờ, nếu có một cơn gió thổi qua ta thường cảm thấy ớn lạnh dù trời đang rất nóng. Hiện tượng này xảy ra chủ yếu là do
+*A. nước bám trên da bay hơi nhanh và thu nhiệt từ cơ thể.
+B. lớp nước mỏng trên da ngăn cản cơ thể hấp thụ nhiệt.
+C. gió thổi bay lớp không khí nóng quanh cơ thể.
+D. gió mang hơi lạnh từ mặt nước truyền thẳng vào cơ thể.
+Lời giải: Gió làm nước trên da bay hơi nhanh hơn. Quá trình bay hơi thu nhiệt từ da và cơ thể nên gây cảm giác lạnh.
+
+Câu 16. Khi nói về mô hình động học phân tử chất khí, phát biểu nào sau đây là sai?
+*A. Chất khí luôn bành trướng chiếm trọn bình chứa là do các phân tử đẩy nhau rất mạnh.
+B. Các phân tử khí chuyển động hỗn loạn càng nhanh khi nhiệt độ của khí càng cao.
+C. Áp suất mà chất khí tác dụng lên thành bình là do các phân tử khí va chạm vào.
+D. Lực tương tác giữa các phân tử khí rất yếu, chỉ đáng kể khi chúng va chạm với nhau.
+Lời giải: A sai: chất khí chiếm toàn bộ bình do các phân tử chuyển động nhiệt tự do và hỗn loạn; không phải do chúng đẩy nhau rất mạnh.
+
+Câu 17. Trong thang nhiệt độ Celsius, mỗi độ chia (1°C) có giá trị bằng 1/100 của khoảng cách giữa
+*A. nhiệt độ nước đá đang tan và nhiệt độ nước sôi (ở 1 atm).
+B. nhiệt độ không tuyệt đối đến nhiệt độ điểm ba của nước (ở 1 atm).
+C. nhiệt độ phòng tiêu chuẩn và nhiệt độ điểm ba của nước(ở 1 atm).
+D. nhiệt độ không tuyệt đối và nhiệt độ nước sôi (ở 1 atm).
+Lời giải: Theo cách xác lập thang Celsius trong đề, khoảng từ nước đá đang tan 0 °C đến nước sôi 100 °C ở 1 atm được chia thành 100 phần bằng nhau.
+
+Câu 18. Theo định luật 1 của nhiệt động lực học, độ biến thiên nội năng của một hệ thống bằng
+A. thương của công và nhiệt lượng mà hệ nhận được.
+B. hiệu của công và nhiệt lượng mà hệ nhận được.
+*C. tổng của công và nhiệt lượng mà hệ nhận được.
+D. tích của công và nhiệt lượng mà hệ nhận được.
+Lời giải: Định luật I: $\Delta U = A + Q$, tổng đại số công và nhiệt lượng hệ nhận.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Năm 1848, nhà vật lí Lord Kelvin đề xuất một thang đo nhiệt độ tuyệt đối dựa trên khái niệm "độ không tuyệt đối" - giới hạn nhiệt độ thấp nhất trong vũ trụ. Thang nhiệt độ Kelvin là thang đo chuẩn của Hệ SI và là cơ sở cho các tính toán nhiệt động lực học.
+**Kết luận: a) Đúng; b) Đúng; c) Sai; d) Sai.**
+a) Công thức liên hệ giữa nhiệt độ T trong thang Kelvin và nhiệt độ t trong thang Celsius là T = t + 273,15. (Đ)
+b) Ở nhiệt độ không độ tuyệt đối, chuyển động nhiệt của các phân tử cấu tạo nên vật hầu như ngừng lại. (Đ)
+c) Nhiệt độ tại điểm ba của nước có giá trị là 273,15 K. (S)
+d) Một khoảng chia trong thang Kelvin bằng 273,15 khoảng chia trong thang Celsius. (S)
+Lời giải: a) Đúng: Công thức đổi chính xác là $T(K) = t({^\circ}C) + 273,15.$
+b) Đúng: Theo cách diễn đạt của mô hình phổ thông, chuyển động nhiệt giảm tới mức tối thiểu khi tiến tới 0 K. Mệnh đề dùng "hầu như" phù hợp với ý này; không đồng nghĩa loại bỏ chuyển động lượng tử điểm không.
+c) Sai: Điểm ba của nước có nhiệt độ 273,16 K, không phải 273,15 K.
+d) Sai: Một khoảng chia 1 K có cùng độ lớn với khoảng tăng 1 °C. Số 273,15 là độ lệch hai gốc thang đo, không phải tỉ số khoảng chia.
+
+Câu 2. Dựa trên cơ sở lý thuyết: Nhiệt lượng cung cấp làm tăng nhiệt độ chất lỏng được xác định bởi công thức Q = mcΔT, một nhóm học sinh đưa ra giả thuyết: "Độ dốc của đồ thị nhiệt độ - thời gian phụ thuộc vào nhiệt dung riêng của chất lỏng và có thể dùng để đo đại lượng này".
+Để kiểm tra giả thuyết, họ dùng bình nhiệt lượng kế, dây điện trở nối với nguồn điện có công suất tiêu thụ điện P không đổi, cân, cảm biến nhiệt độ kết nối máy tính và làm thí nghiệm theo các bước sau:
+(1) Dùng cân lấy một lượng chất lỏng có khối lượng m cho vào bình nhiệt lượng kế.
+(2) Cấp điện cho dây điện trở để đun nóng chất lỏng, đồng thời dùng cảm biến và phần mềm máy tính để vẽ đồ thị sự phụ thuộc của nhiệt độ T vào thời gian đun t. Bỏ qua sự hao phí nhiệt và chất lỏng chưa sôi.
+**Kết luận: a) Sai; b) Sai; c) Đúng; d) Đúng.**
+a) Đồ thị T theo t là một đường thẳng luôn đi qua gốc tọa độ. (S)
+b) Với cùng P và m, chất lỏng có nhiệt dung riêng c càng lớn thì độ dốc tan α của đồ thị càng lớn. (S)
+c) Với $\tan\alpha$ là độ dốc của đồ thị, nhiệt dung riêng của chất lỏng được tính theo công thức $c = \frac{P}{m\tan\alpha}.$ (Đ)
+d) Thực tế do có thất thoát nhiệt ra môi trường, đồ thị thu được có xu hướng cong dần xuống dưới. (Đ)
+Lời giải: a) Sai: Bỏ qua hao phí, $T = T_{0} + \frac{P}{mc}t.$ Đồ thị là đường thẳng nhưng đi qua điểm (0; T₀), chỉ qua gốc khi T₀ = 0 trên thang đang dùng.
+b) Sai: Độ dốc $\tan\alpha = \frac{P}{mc}$, tỉ lệ nghịch với c khi P và m không đổi.
+c) Đúng: Từ $\tan\alpha = \frac{P}{mc}$ suy ra $c = \frac{P}{m\tan\alpha}$, với độ dốc được tính đúng theo các đơn vị trên hai trục.
+d) Đúng: Khi nhiệt độ tăng, hao phí ra môi trường thường tăng; công suất có ích làm nóng chất lỏng giảm dần nên độ dốc giảm, đồ thị cong xuống.
+
+Câu 3. Đun nóng liên tục một khối lượng nước đá ban đầu ở nhiệt độ âm bằng một nguồn nhiệt có công suất P không đổi. Sự phụ thuộc của nhiệt độ vào thời gian đun được biểu diễn bằng đồ thị như hình vẽ. Bỏ qua hao phí tỏa nhiệt ra môi trường.
+**Kết luận: a) Đúng; b) Sai; c) Đúng; d) Đúng.**
+Hình: de/hinh/thithu-cum-bac-ninh-h1.png
+a) Từ $t_{1}$ đến $t_{2}$, khối chất đang nóng chảy. (Đ)
+b) Từ $t_{3}$ đến $t_{4}$, nhiệt độ không đổi nên nội năng của khối chất không đổi. (S)
+c) Độ dốc đồ thị cho thấy nhiệt dung riêng của nước đá nhỏ hơn của nước lỏng. (Đ)
+d) Tỉ số giữa nhiệt hóa hơi riêng (L) và nhiệt nóng chảy riêng ($\lambda$) là $\frac{L}{\lambda} = \frac{t_{4} - t_{3}}{t_{2} - t_{1}}.$ (Đ)
+Lời giải: a) Đúng: Đoạn t₁ đến t₂ là đoạn nằm ngang ở 0 °C, ứng với nước đá đang nóng chảy.
+b) Sai: Đoạn t₃ đến t₄ là quá trình sôi. Dù nhiệt độ không đổi, vật vẫn nhận năng lượng làm hóa hơi và nội năng tăng.
+c) Đúng: Ở hai đoạn tăng nhiệt độ, $\frac{dT}{dt} = \frac{P}{mc}.$ Đoạn của nước đá dốc hơn đoạn nước lỏng nên $c_{da} < c_{nuoc}.$
+d) Đúng: $m\lambda = P\left( t_{2} - t_{1} \right)$ và $mL = P\left( t_{4} - t_{3} \right).$ Chia hai đẳng thức được $\frac{L}{\lambda} = \frac{t_{4} - t_{3}}{t_{2} - t_{1}}.$
+
+Câu 4. Quan sát một cốc nước đặt yên trên mặt bàn, ta thấy mặt nước hoàn toàn phẳng lặng. Từ quan sát này, một nhóm học sinh đưa ra giả thuyết: "Trong điều kiện bình thường, các phân tử nước hoàn toàn đứng yên".
+Để kiểm tra giả thuyết, họ dùng kính hiển vi, lam kính, nước cất, một ít hạt phấn hoa và làm thí nghiệm theo các bước sau:
+(1) Nhỏ một giọt nước cất lên lam kính và rắc một ít hạt phấn hoa vào giọt nước.
+(2) Đặt lam kính lên kính hiển vi và điều chỉnh tiêu cự để quan sát sự di chuyển của các hạt phấn hoa.
+(3) Ghi nhận vị trí của một hạt phấn hoa sau những khoảng thời gian bằng nhau liên tiếp.
+**Kết luận: a) Đúng; b) Đúng; c) Sai; d) Đúng.**
+a) Nếu giả thuyết đúng, hạt phấn hoa sẽ nằm yên hoặc chỉ chìm dần xuống theo đường thẳng. (Đ)
+b) Thực tế, đường nối các vị trí của hạt phấn hoa sau những khoảng thời gian bằng nhau là những đường gấp khúc ngẫu nhiên. (Đ)
+c) Hạt phấn hoa chuyển động là do nó là một thực thể sinh học. (S)
+d) Kết quả thí nghiệm đã bác bỏ giả thuyết của học sinh, chứng tỏ các phân tử nước luôn chuyển động không ngừng. (Đ)
+Lời giải: a) Đúng: Nếu các phân tử nước đứng yên theo giả thuyết thì không có các va chạm nhiệt ngẫu nhiên gây chuyển động Brown; trong mô hình thí nghiệm lí tưởng, hạt có thể đứng yên hoặc lắng xuống.
+b) Đúng: Hạt phấn hoa liên tục nhận các va chạm không đều từ phân tử nước nên chuỗi vị trí tạo thành đường gấp khúc ngẫu nhiên.
+c) Sai: Nguồn gốc chuyển động là va chạm của các phân tử môi trường, không phải hoạt động sống của hạt phấn hoa. Hạt vô cơ đủ nhỏ cũng có thể chuyển động Brown.
+d) Đúng: Quan sát chuyển động Brown bác bỏ giả thuyết các phân tử nước đứng yên và cung cấp bằng chứng gián tiếp về chuyển động phân tử không ngừng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Tổng công của lực ma sát sinh ra trong suốt quá trình đánh bóng có độ lớn là bao nhiêu jun?
+Đáp án: 2280
+Lời giải: Quãng đường trượt: $s = v\tau = 2,0 \cdot 76 = 152\, m.$
+Độ lớn tổng công ma sát: $A = Fs = 15 \cdot 152 = 2280\, J.$
+Đáp số: 2280 J.
+
+Câu 2. Nhiệt độ của phụ kiện ngay sau khi đánh bóng xong là bao nhiêu °C?
+Đáp án: 49
+Lời giải: Đặt phần nội năng vải nhám nhận là q; đồng nhận 4q. Bảo toàn năng lượng: $5q = A$, nên $Q_{Cu} = \frac{4}{5}A = 1824\, J.$
+Độ tăng nhiệt độ: $\Delta T = \frac{1824}{0,20 \cdot 380} = 24\, K.$
+Nhiệt độ cuối: $t = 25 + 24 = 49\,{^\circ}C.$
+Đáp số: 49 °C.
+Đọc đoạn thông tin và quan sát các đồ thị trả lời các câu hỏi 3 và 4: Trong một thí nghiệm về sự trao đổi nhiệt, hai mẫu vật liệu A và B có nhiệt độ ban đầu khác nhau được đặt trong một bình cách nhiệt và trao đổi nhiệt với nhau cho đến khi đạt cân bằng. Khối lượng của các mẫu lần lượt là $m_{A}$ = 5,0 kg và $m_{B}$ = 1,5 kg. Bỏ qua sự thất thoát nhiệt ra môi trường và nhiệt dung của bình chứa. Kết quả thí nghiệm được ghi nhận qua hai đồ thị bên dưới:
+Đồ thị (a): Biểu diễn sự thay đổi nhiệt độ theo thời gian của mẫu A (đường liền) và mẫu B (đường đứt nét).
+Đồ thị (b): Biểu diễn mối quan hệ giữa độ tăng nhiệt độ (ΔT) và nhiệt lượng truyền trên một đơn vị khối lượng (Q/m) cho riêng vật liệu B
+Hình: de/hinh/thithu-cum-bac-ninh-h2.png
+
+Câu 3. Nhiệt dung riêng của vật liệu B là bao nhiêu J/(kg.K)?
+Đáp án: 4000
+Lời giải: Từ đồ thị (b), khi $Q/m = 16\, kJ/kg = 16000\, J/kg$ thì $\Delta T = 4\, K.$
+Vì $Q/m = c_{B}\Delta T$, suy ra $c_{B} = \frac{16000}{4} = 4000\, J/(kg \cdot K).$
+Đáp số: 4000 J/(kg·K).
+
+Câu 4. Nhiệt dung riêng của vật liệu A là bao nhiêu J/(kg.K)?
+Đáp án: 400
+Lời giải: Đọc đồ thị (a): A ban đầu 100 °C, B ban đầu 20 °C và nhiệt độ cân bằng 40 °C.
+Bình cách nhiệt nên $m_{A}c_{A}(100 - 40) = m_{B}c_{B}(40 - 20).$
+$c_{A} = \frac{1,5 \cdot 4000 \cdot 20}{5,0 \cdot 60} = 400\, J/(kg \cdot K).$
+Đáp số: 400 J/(kg·K).
+Đọc đoạn thông tin sau và trả lời các câu hỏi 5 và 6: Người dân bản địa đôi khi đun nước bằng cách đặt những hòn đá nóng vào trong thùng nước. Một người sử dụng đá granit đang ở nhiệt độ 500°C để đun 4,00 kg nước ban đầu ở nhiệt độ 15°C cho đến khi nước sôi. Biết có 0,0250 kg nước thoát ra dưới dạng hơi từ tiếng xèo xèo ban đầu. Bỏ qua mọi sự thất thoát nhiệt ra môi trường xung quanh và nhiệt dung của thùng chứa. Cho nhiệt dung riêng của nước là 4180 J/(kg.K) và của đá granit là 800 J/(kg.K), nhiệt hóa hơi riêng của nước là $2,3 \cdot 10^{6}$ J/kg, áp suất khí quyển là 1 atm.
+
+Câu 5. Kể từ nhiệt độ ban đầu, nhiệt lượng cần thiết để làm hóa hơi nước qua tiếng xèo xèo là bao nhiêu kJ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 66
+Lời giải: Cụm "kể từ nhiệt độ ban đầu" yêu cầu tính cả nhiệt làm nóng phần nước hóa hơi từ 15 °C lên 100 °C và nhiệt hóa hơi phần nước đó.
+$Q_{5} = m_{bh}\left\lbrack c_{n}(100 - 15) + L \right\rbrack.$
+$Q_{5} = 0,0250\left\lbrack 4180 \cdot 85 + 2,3 \cdot 10^{6} \right\rbrack = 66382,5\, J = 66,3825\, kJ \approx 66\, kJ.$
+Đáp số: 66 kJ.
+
+Câu 6. Khối lượng đá granit tối thiểu cần sử dụng để đun sôi lượng nước trên là bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 4,62
+Lời giải: Khối lượng đá tối thiểu ứng với đá nguội từ 500 °C xuống nhiệt độ cân bằng 100 °C. Cần đun nóng toàn bộ 4,00 kg nước ban đầu và hóa hơi 0,0250 kg.
+$Q_{nuoc} = 4,00 \cdot 4180(100 - 15) + 0,0250 \cdot 2,3 \cdot 10^{6} = 1478700\, J.$
+Cân bằng nhiệt: $m_{gr} \cdot 800(500 - 100) = 1478700.$
+$m_{gr} = 4,6209375\, kg \approx 4,62\, kg.$ Không cộng thêm Q₅ vào biểu thức trên vì nhiệt làm nóng phần nước bay hơi đã nằm trong nhiệt làm nóng 4,00 kg nước.
+Đáp số: 4,62 kg.

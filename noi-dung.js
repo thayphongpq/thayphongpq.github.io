@@ -527,6 +527,13 @@ const DE_THI = [
   { ten: "Thi thử TN THPT – Sở Hà Tĩnh", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-so-ha-tinh-lan1.txt", thoiGian: 50, ngay: "2026-12-22" },
   { ten: "Thi thử TN THPT – Trường Ngô Sĩ Liên - Bắc Ninh", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-ngo-si-lien-bacninh.txt", thoiGian: 50, ngay: "2026-12-22" },
   { ten: "Thi thử TN THPT – Trường Nguyễn Văn Trỗi - Khánh Hòa", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-nguyen-van-troi-khanhhoa.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường Trương Định - Đồng Tháp", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-truong-dinh-dongthap.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường Đông Anh - Hà Nội", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-dong-anh-hanoi.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Cụm Bắc Ninh", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-cum-bac-ninh.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường Trần Nguyên Hãn - Phú Thọ", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-tran-nguyen-han-phutho.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường Bình Minh - Ninh Bình", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-binh-minh-ninhbinh.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường Kim Liên - Hà Nội", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-kim-lien-hanoi.txt", thoiGian: 50, ngay: "2026-12-22" },
+  { ten: "Thi thử TN THPT – Trường Việt Đức - Hà Nội", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-viet-duc-hanoi.txt", thoiGian: 50, ngay: "2026-12-22" },
   // ----- Tin học 10: đề luyện tập theo bài SGK -----
   { ten: "Bài 1 – Đề 1. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 1 – Đề 2. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
