@@ -1,0 +1,218 @@
+Trường THPT Cái Nước - Cà Mau
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn một khối lượng m chất rắn ở nhiệt độ nóng chảy được xác định bởi công thức:
+A. $\mathit{Q} = \mathit{mc}\Delta\ \mathit{t}$.
+B. $\mathit{Q} = \mathit{Lm}$.
+*C. $\mathit{Q} = \lambda\ \mathit{m}$.
+D. $\mathit{Q} = \frac{\mathit{L}}{\mathit{m}}$.
+Lời giải: Khi chất rắn đã ở nhiệt độ nóng chảy, nhiệt lượng dùng để chuyển thể là $\mathit{Q} = \lambda\ \mathit{m}$, với $\lambda$ là nhiệt nóng chảy riêng.
+
+Câu 2. Nhiệt lượng mà 1 kg nước lỏng ở 0 °C tỏa ra môi trường xung quanh để chuyển hoàn toàn thành nước đá ở 0°C có độ lớn bằng
+A. nhiệt dung riêng của nước đá.
+B. nhiệt hóa hơi riêng của nước.
+*C. nhiệt nóng chảy riêng của nước đá.
+D. nhiệt dung riêng của nước lỏng.
+Lời giải: Đông đặc là quá trình ngược với nóng chảy. Với 1 kg nước ở 0°C, độ lớn nhiệt lượng tỏa ra là $|\mathit{Q}| = \mathit{m}\lambda = \lambda$.
+
+Câu 3. Ba viên bi bằng sắt, đồng và chì có cùng khối lượng được nung nóng đến cùng một nhiệt độ t. Sau đó, người ta thả đồng thời ba viên bi này lên một tấm sáp dày. Nhiệt lượng do các viên bi tỏa ra làm sáp nóng chảy cục bộ và các viên bi lún sâu vào tấm sáp với các độ sâu khác nhau (như hình vẽ). Bỏ qua sự trao đổi nhiệt với môi trường. Sắp xếp nhiệt dung riêng của ba kim loại trên theo thứ tự tăng dần là
+Hình: de/hinh/thithu-cai-nuoc-camau-h1.png
+A. $\mathit{c}_{chì} < \mathit{c}_{sắt} < \mathit{c}_{đồng}$.
+B. $\mathit{c}_{đồng} < \mathit{c}_{chì} < \mathit{c}_{sắt}$.
+*C. $\mathit{c}_{chì} < \mathit{c}_{đồng} < \mathit{c}_{sắt}$.
+D. $\mathit{c}_{sắt} < \mathit{c}_{đồng} < \mathit{c}_{chì}$.
+Lời giải: Các viên bi có cùng khối lượng và cùng độ giảm nhiệt độ nên $\mathit{Q} = \mathit{mc}\Delta\ \mathit{t}$ tỉ lệ với $\mathit{c}$. Hình vẽ cho thấy bi sắt lún sâu nhất, bi đồng đứng thứ hai, bi chì lún nông nhất; do đó $\mathit{c}_{chì} < \mathit{c}_{đồng} < \mathit{c}_{sắt}$.
+
+Câu 4. Ở các vùng ven biển, người ta nhận thấy ban ngày thường có gió mát thổi từ biển vào đất liền (gió biển), nhưng ban đêm gió lại đổi chiều thổi ngược từ đất liền ra biển (gió đất). Yếu tố vật lý nào sau đây đóng vai trò quyết định hiện tượng trên?
+A. Quá trình bốc hơi và ngưng tụ của nước biển theo nhiệt độ.
+*B. Sự chênh lệch nhiệt dung riêng giữa đất và nước biển.
+C. Khối lượng riêng của nước biển lớn hơn nhiều so với đất cát.
+D. Hiện tượng thủy triều lên xuống theo chu kỳ ngày - đêm.
+Lời giải: Nước biển có nhiệt dung riêng lớn nên nóng lên và nguội đi chậm hơn đất. Sự chênh lệch nhiệt độ tạo chênh lệch áp suất, làm gió biển ban ngày và gió đất ban đêm.
+
+Câu 5. Trong thang nhiệt độ Kelvin (nhiệt độ tuyệt đối), nhiệt độ của điểm ba của nước được chọn làm mốc chuẩn cố định và được quy ước có giá trị là
+A. 100 K.
+*B. 273,16 K.
+C. 0 K.
+D. 273,15 K.
+Lời giải: Theo mốc điểm ba được nêu trong câu hỏi, nhiệt độ điểm ba của nước là 273,16 K. Không nhầm với nhiệt độ đóng băng xấp xỉ 273,15 K ở áp suất tiêu chuẩn.
+
+Câu 6. Khi đo nhiệt độ của một khối khí lí tưởng trong phòng thí nghiệm, nhiệt kế hiển thị giá trị là 320 K. Trong thang đo Celsius, nhiệt độ này tương ứng với
+A. 72 °C.
+*B. 47 °C.
+C. 593 °C.
+D. -47 °C.
+Lời giải: $\mathit{t} = \mathit{T} - 273,15 = 320 - 273,15 = 46,85$°C, xấp xỉ 47°C.
+
+Câu 7. Dựa vào kết luận "Nội năng phụ thuộc vào hai yếu tố: nhiệt độ và thể tích của vật", một học sinh đưa ra hai nhận định như sau:
+Nhận định 1: Nhiệt độ của vật liên quan đến tốc độ chuyển động của các phân tử, điều này có nghĩa nhiệt độ liên quan đến động năng phân tử;
+Nhận định 2: Thể tích của vật liên quan đến khoảng cách giữa các phân tử, điều này liên quan đến lực tương tác phân tử và thế năng phân tử. Nhận định nào sau đây là đúng?
+A. Nhận định (1).
+B. Nhận định (2).
+*C. Cả hai nhận định đều đúng.
+D. Cả hai nhận định đều sai.
+Lời giải: Nhiệt độ liên quan đến động năng chuyển động nhiệt; thể tích liên quan đến khoảng cách và thế năng tương tác phân tử. Cả hai nhận định đều đúng trong mô hình đang xét.
+
+Câu 8. Phát biểu nào sau đây không nằm trong mô hình động học phân tử?
+A. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử.
+B. Giữa các phân tử có lực tương tác gọi là lực liên kết phân tử.
+C. Các phân tử chuyển động không ngừng.
+*D. Tốc độ chuyển động của các phân tử càng lớn thì thể tích của vật càng lớn.
+Lời giải: Mô hình gồm cấu tạo hạt, chuyển động không ngừng và lực tương tác phân tử. Tốc độ phân tử tăng không bắt buộc thể tích vật tăng, ví dụ khí được đun nóng trong bình kín cứng.
+
+Câu 9. Trong nhiệt động lực học, một tập hợp xác định gồm một lượng lớn các phân tử, gọi là hệ nhiệt động (gọi tắt là hệ). Độ biến thiên nội năng của hệ
+*A. bằng tổng công và nhiệt mà hệ nhận được.
+B. hiệu công và nhiệt mà hệ nhận được.
+C. lớn hơn tổng công và nhiệt mà hệ nhận được.
+D. nhỏ hơn tổng công và nhiệt mà hệ nhận được.
+Lời giải: Theo định luật I với quy ước công và nhiệt nhận vào là dương: $\Delta\ \mathit{U} = \mathit{Q} + \mathit{A}$.
+
+Câu 10. Trong thời gian sắt nóng chảy, nhiệt độ của nó
+A. mới đầu tăng, sau giảm.
+B. không ngừng tăng.
+C. không ngừng giảm.
+*D. không đổi.
+Lời giải: Sắt là chất rắn kết tinh. Trong quá trình nóng chảy ở áp suất không đổi, nhiệt độ không đổi; nhiệt lượng cung cấp làm thay đổi trạng thái liên kết.
+
+Câu 11. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước, một học sinh đun nước bằng nguồn nhiệt có công suất P không đổi. Khi nước bắt đầu sôi (100 °C), học sinh đo thời gian đun t và xác định được khối lượng nước đã hóa hơi là m. Bỏ qua hao phí nhiệt ra môi trường, công thức tính nhiệt hóa hơi riêng nào sau đây là đúng?
+*A. $\mathit{L} = \frac{\mathit{Pt}}{\mathit{m}}$.
+B. $\mathit{L} = \mathit{Ptm}$.
+C. $\mathit{L} = \frac{\mathit{Pm}}{\mathit{t}}$.
+D. $\mathit{L} = \frac{\mathit{P}}{\mathit{mt}}$.
+Lời giải: Điện năng cung cấp là $\mathit{Q} = \mathit{Pt}$. Bỏ qua hao phí, $\mathit{Lm} = \mathit{Pt}$, suy ra $\mathit{L} = \frac{\mathit{Pt}}{\mathit{m}}$.
+
+Câu 12. Khi bôi cồn y tế lên da để sát trùng, ta cảm thấy chỗ da đó mát lạnh hơn rất nhiều so với khi thoa nước thường, nguyên nhân chủ yếu vì:
+A. Khối lượng riêng của cồn nhỏ hơn nước làm giảm độ ma sát với bề mặt da.
+B. Cồn phản ứng hóa học tỏa nhiệt âm (thu nhiệt) với các tế bào biểu bì trên da.
+*C. Cồn bay hơi nhanh hơn nước nên lấy nhiệt từ da trong thời gian ngắn hơn.
+D. Nhiệt độ ban đầu của cồn luôn thấp hơn nhiệt độ môi trường xung quanh.
+Lời giải: Cồn bay hơi nhanh và cần thu nhiệt để hóa hơi. Nhiệt được lấy từ da trong thời gian ngắn nên da có cảm giác mát lạnh.
+
+Câu 13. Công nghệ đúc kim loại liên quan đến
+A. sự nóng chảy và sự hóa hơi.
+B. sự thăng hoa và sự ngưng kết.
+C. sự ngưng kết và sự nóng chảy.
+*D. sự nóng chảy và sự đông đặc.
+Lời giải: Kim loại được nung chảy, rót vào khuôn rồi để nguội và đông đặc thành vật đúc.
+
+Câu 14. Hai vật tiếp xúc nhiệt với nhau mà không có sự truyền nhiệt lượng giữa chúng thì hai vật đó
+A. có cùng nhiệt dung riêng.
+B. có cùng nội năng.
+C. có cùng khối lượng.
+*D. có cùng nhiệt độ.
+Lời giải: Hai vật cân bằng nhiệt khi có cùng nhiệt độ, dù khối lượng, nội năng và nhiệt dung riêng có thể khác nhau.
+
+Câu 15. Một quả bóng cao su mỏng được bơm đầy không khí, sau đó dùng tay bóp nhanh vào quả bóng để nó thu nhỏ thể tích lại. So với lúc chưa bóp, nội năng của không khí trong quả bóng
+Hình: de/hinh/thithu-cai-nuoc-camau-h2.png
+A. giảm xuống.
+B. vẫn không đổi.
+*C. tăng lên.
+D. có thể tăng, có thể giảm.
+Lời giải: Bóp nhanh làm khí nhận công. Trong khoảng thời gian ngắn, trao đổi nhiệt nhỏ nên $\Delta\ \mathit{U} \approx \ \mathit{A} > 0$ và nội năng tăng.
+
+Câu 16. Nhiệt dung riêng của một chất là đại lượng có giá trị bằng nhiệt lượng cần cung cấp để
+A. toàn bộ khối lượng chất đó tăng thêm 1 °C.
+B. 1 kg chất đó hóa hơi hoàn toàn ở nhiệt độ sôi.
+C. 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+*D. 1 kg chất đó tăng thêm 1 °C (hoặc 1 K).
+Lời giải: Nhiệt dung riêng là nhiệt lượng cần để 1 kg chất tăng nhiệt độ thêm 1 K, tương đương độ tăng 1°C.
+
+Câu 17. Hệ thức định luật 1 của nhiệt động lực học ΔU = Q + A khi Q > 0 và A \< 0 mô tả quá trình
+A. hệ truyền nhiệt cho vật khác và thực hiện công lên vật khác.
+*B. hệ nhận nhiệt của vật khác và thực hiện công lên vật khác.
+C. hệ nhận nhiệt của vật khác và nhận công từ vật khác.
+D. hệ truyền nhiệt cho vật khác và nhận công từ vật khác.
+Lời giải: $\mathit{Q} > 0$ nghĩa là hệ nhận nhiệt; $\mathit{A} < 0$ nghĩa là hệ thực hiện công lên vật khác theo quy ước $\Delta\ \mathit{U} = \mathit{Q} + \mathit{A}$.
+
+Câu 18. Đơn vị của nhiệt hoá hơi riêng là
+*A. J/kg.
+B. kg/J.
+C. J.
+D. J.kg.
+Lời giải: Từ $\mathit{L} = \frac{\mathit{Q}}{\mathit{m}}$, đơn vị SI của nhiệt hóa hơi riêng là J/kg.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hiện tượng quả bóng bàn bị móp (nhưng chưa bị thủng) khi thả vào cốc nước nóng sẽ phồng trở lại như hình bên dưới.
+Hình: de/hinh/thithu-cai-nuoc-camau-h3.png
+a) Các phân tử khí chuyển động nhanh hơn và va chạm với nhau mạnh hơn. (Đ)
+b) Do các phân tử khí chuyển động nhanh hơn nên áp lực của chúng lên thành trong của quả bóng giảm, làm vỏ bóng phồng trở lại. (S)
+c) Hiện tượng trên được giải thích dựa vào mô hình động học phân tử. (Đ)
+d) Khi thả quả bóng bàn vào nước nóng, nhiệt độ của khí bên trong quả bóng tăng cao. Khi nhiệt độ tăng cao, động năng của các phân tử khí giảm. (S)
+Lời giải: a) Đúng. Khí nóng lên làm động năng trung bình của các phân tử tăng; chuyển động và va chạm mạnh hơn.
+b) Sai. Áp lực khí lên thành trong tăng khi khí được làm nóng, góp phần đẩy chỗ móp phồng trở lại.
+c) Đúng. Mô hình động học phân tử giải thích tác động của nhiệt độ lên chuyển động và va chạm phân tử.
+d) Sai. Nhiệt độ tăng thì động năng chuyển động nhiệt trung bình tăng, không giảm.
+
+Câu 2. Để giảm thiểu ảnh hưởng của sự mất mát nhiệt lượng ra môi trường xung quanh khi xác định nhiệt nóng chảy riêng λ của nước đá, một nhóm học sinh bố trí thí nghiệm như sau:
+• Chuẩn bị hai phễu thủy tinh giống hệt nhau, mỗi phễu chứa cùng một lượng nước đá vụn đang tan ở 0°C và đặt trên hai cốc hứng riêng biệt.
+• Phễu 1 chỉ để nước đá tan tự nhiên dưới tác động của nhiệt độ phòng.
+• Phễu 2 được đặt thêm một dây nung bằng điện có công suất xác định P.
+• Sau cùng một khoảng thời gian t, nhóm đo được khối lượng nước chảy xuống cốc hứng từ phễu 1 là $\mathit{m}_{1}$ và từ phễu 2 là $\mathit{m}_{2}$ ($\mathit{m}_{2}$ > $\mathit{m}_{1}$).
+a) Khối lượng nước đá tan trong phễu 1 là do thu nhiệt lượng từ môi trường không khí xung quanh. (Đ)
+b) Trong thời gian t, nhiệt lượng mà nước đá trong phễu 2 nhận từ không khí xung quanh sẽ lớn hơn phễu 1. (S)
+c) Nhiệt nóng chảy riêng của nước đá được xác định bằng biểu thức: $\lambda = \frac{\mathit{Pt}}{\mathit{m}_{2} - \mathit{m}_{1}}$. (Đ)
+d) Nếu kéo dài thời gian thí nghiệm t gấp đôi thì giá trị đo được của nhiệt nóng chảy riêng λ sẽ tăng lên gấp hai lần. (S)
+Lời giải: a) Đúng. Nước đá ở 0°C thu nhiệt từ không khí nên tan dù không có dây nung.
+b) Sai. Hai phễu giống nhau, cùng điều kiện và cùng thời gian nên coi nhiệt lượng nhận từ môi trường như nhau; không kết luận phễu 2 nhận nhiều hơn.
+c) Đúng. Phễu 1: $\mathit{Q}_{mt} = \mathit{m}_{1}\lambda$. Phễu 2: $\mathit{Pt} + \mathit{Q}_{mt} = \mathit{m}_{2}\lambda$. Lấy hiệu suy ra $\lambda = \frac{\mathit{Pt}}{\mathit{m}_{2} - \mathit{m}_{1}}$.
+d) Sai. $\lambda$ là đặc trưng của chất ở điều kiện xác định, không tỉ lệ với thời gian đo. Khi tăng thời gian, khối lượng tan thêm cũng tăng tương ứng.
+
+Câu 3. Hình bên minh họa sơ đồ nguyên lí cấu tạo của hệ thống làm mát động cơ bằng chất lỏng. Trong chu trình hoạt động, phản ứng đốt cháy nhiên liệu sinh ra một nhiệt lượng lớn làm tăng nhiệt độ thân máy. Để tránh hiện tượng quá nhiệt, một hệ thống bơm liên tục đẩy nước làm mát tuần hoàn qua các khoang rỗng bên trong thân máy. Tại đây, nước hấp thụ nhiệt lượng từ động cơ. Dòng nước nóng sau đó được dẫn qua két làm mát (bao gồm mạng lưới các ống kim loại tản nhiệt). Dưới tác dụng của luồng đối lưu không khí cưỡng bức do quạt gió tạo ra, hệ thống tiến hành tản nhiệt ra môi trường, làm giảm nhiệt độ của nước trước khi luân chuyển trở lại thân máy.
+Hình: de/hinh/thithu-cai-nuoc-camau-h4.png
+a) Nước thường được ưu tiên lựa chọn làm chất lỏng làm mát chủ yếu nhờ đặc tính có nhiệt dung riêng lớn. (Đ)
+b) Khi đi qua các khoang rỗng trong thân máy, nội năng của nước làm mát tăng lên là do nhận công từ động cơ. (S)
+c) Để nâng cao hiệu suất của động cơ nhiệt, giải pháp tối ưu là tìm cách triệt tiêu hoàn toàn lượng nhiệt tản ra ở két làm mát. (S)
+d) Thân máy truyền nhiệt lượng cho nước khi nước chảy qua nó. (Đ)
+Lời giải: a) Đúng. Nhiệt dung riêng lớn giúp nước nhận nhiều nhiệt với độ tăng nhiệt độ nhỏ.
+b) Sai. Nước tăng nội năng chủ yếu do nhận nhiệt từ thân máy. Không đồng nhất sự truyền nhiệt với việc động cơ thực hiện công lên nước.
+c) Sai. Động cơ nhiệt phải thải một phần nhiệt; két làm mát còn bảo vệ động cơ khỏi quá nhiệt. Không thể triệt tiêu hoàn toàn nhiệt thải để đạt mục tiêu đã nêu.
+d) Đúng. Nhiệt tự truyền từ thân máy nóng hơn sang nước làm mát lạnh hơn.
+
+Câu 4. Hình vẽ bên là một nhiệt kế thủy ngân được dùng trong y tế (chủ yếu là đo nhiệt độ của cơ thể người). Cho các phát biểu bên dưới về nhiệt kế này:
+Hình: de/hinh/thithu-cai-nuoc-camau-h5.png
+a) Có thể dùng nhiệt kế trên để đo nhiệt độ của nước đá đang tan. (S)
+b) Nguyên tắc của phép đo nhiệt độ của nhiệt kế trên là dựa vào sự giãn nở vì nhiệt của khối thủy ngân trong bầu nhiệt kế. (Đ)
+c) Vì mục đích sử dụng để đo nhiệt độ cơ thể người, do đó nhiệt kế được thiết kế có khoảng đo từ 35 °C đến 42 °C. (Đ)
+d) Đơn vị đo của nhiệt kế này là °C. (Đ)
+Lời giải: a) Sai. Nhiệt kế có khoảng đo 35--42°C nên không đo được nhiệt độ nước đá đang tan là 0°C.
+b) Đúng. Thủy ngân giãn nở theo nhiệt độ, làm thay đổi chiều dài cột chất lỏng trong ống mao quản.
+c) Đúng. Đọc các vạch trên hình, khoảng đo là từ 35°C đến 42°C.
+d) Đúng. Trên hình có ký hiệu °C, tức nhiệt độ được đo theo thang Celsius.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Cung cấp một nhiệt lượng 250 J cho một khối khí lí tưởng chứa trong xilanh. Khí nóng lên, dãn nở và đẩy pít-tông dịch chuyển, sinh một công có độ lớn 160 J. Nội năng của khối khí biến thiên một lượng bằng bao nhiêu jun (J)?
+Đáp án: 90
+Lời giải: Khí nhận nhiệt $\mathit{Q} = 250$ J và thực hiện công 160 J nên công nhận vào $\mathit{A} = - 160$ J.
+$\Delta\ \mathit{U} = \mathit{Q} + \mathit{A} = 250 - 160 = 90$ J. Nội năng tăng 90 J.
+
+Câu 2. Cho nhiệt nóng chảy riêng của nước đá tinh khiết ở 0 °C là 3,34 · $10^{5}$ J/kg và nhiệt dung riêng của nước là 4180 J/(kg. K). Nhiệt lượng cần cung cấp để viên nước đá tinh khiết có khối lượng 100 g ở 0°C thành nước ở 50 °C bằng bao nhiêu kJ?
+Đáp án: 54,3
+Lời giải: Đổi khối lượng: $\mathit{m} = 100$ g $= 0,1$ kg. Nhiệt lượng gồm phần làm tan nước đá và phần đun nước từ 0°C đến 50°C.
+$\mathit{Q} = \mathit{m}\lambda + \mathit{mc}\Delta\ \mathit{t} = 0,1 \cdot 3,34 \cdot 10^{5} + 0,1 \cdot 4180 \cdot 50 = 54300$ J $= 54,3$ kJ.
+
+Câu 3. Trong một bài thực hành Vật lí, người ta dùng đèn cồn để đun nóng một cốc nước từ nhiệt độ 25 °C lên đến 80 °C. Nhiệt độ của khối nước đã tăng thêm bao nhiêu kelvin (K) theo thang nhiệt độ tuyệt đối?
+Đáp án: 55
+Lời giải: Độ tăng nhiệt độ bằng nhau trên hai thang Celsius và Kelvin:
+$\Delta\ \mathit{T} = \Delta\ \mathit{t} = 80 - 25 = 55$ K.
+
+Câu 4. Một quán cà phê mỗi ngày cần đun sôi 25 lít nước từ nhiệt độ ban đầu 25 °C để pha chế. Ban đầu, quán sử dụng bếp hồng ngoại có hiệu suất truyền nhiệt là 60%. Sau đó, chủ quán thay thế bằng ấm đun siêu tốc công nghiệp có hiệu suất 85%. Biết nhiệt dung riêng của nước là 4200 J/(kgK), khối lượng riêng của nước là 1000 kg/$m^{3}$, nước sôi ở 100 °C và giá điện kinh doanh trung bình là 2800 đồng/kWh. Tính số tiền điện mà quán cà phê này tiết kiệm được trong một tháng (tính 30 ngày) theo đơn vị nghìn đồng. (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 90,1
+Lời giải: Khối lượng nước mỗi ngày: $\mathit{m} = \rho\ \mathit{V} = 1000 \cdot 0,025 = 25$ kg.
+Nhiệt có ích: $\mathit{Q} = 25 \cdot 4200 \cdot (100 - 25) = 7875000$ J $= 2,1875$ kWh.
+Điện tiết kiệm mỗi ngày: $\Delta\ \mathit{E} = 2,1875(\frac{1}{0,60} - \frac{1}{0,85}) = 1,0723039216$ kWh.
+Tiền tiết kiệm trong 30 ngày: $\mathit{C} = \Delta\ \mathit{E} \cdot 30 \cdot 2800 = 90073,5294$ đồng, bằng 90,1 nghìn đồng sau khi làm tròn.
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một ấm nhôm chứa nước ở nhiệt độ 20°C được đun nóng bằng một bếp điện. Sự biến thiên nhiệt độ của hệ (nước và ấm) theo nhiệt lượng cung cấp được biểu diễn trên đồ thị như hình vẽ. Biết nhiệt dung riêng của nước là 4200 J/(kg. K); nhiệt dung riêng của nhôm là 880 J/(kg. K); nhiệt hóa hơi riêng của nước là 2,3 · $10^{6}$ J/kg. Bỏ qua sự tỏa nhiệt ra môi trường không khí.
+Khối lượng nước đã hoá hơi ở 100°C bằng bao nhiêu kg? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 0,1
+Lời giải: Đoạn nằm ngang ở 100°C kéo dài từ $\mathit{Q}_{1} = 115$ kJ đến $\mathit{Q}_{2} = 345$ kJ nên nhiệt lượng hóa hơi là $\Delta\ \mathit{Q} = 230000$ J.
+$\mathit{m}_{hơi} = \frac{\Delta\ \mathit{Q}}{\mathit{L}} = \frac{230000}{2,3 \cdot 10^{6}} = 0,1$ kg.
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một ấm nhôm chứa nước ở nhiệt độ 20°C được đun nóng bằng một bếp điện. Sự biến thiên nhiệt độ của hệ (nước và ấm) theo nhiệt lượng cung cấp được biểu diễn trên đồ thị như hình vẽ. Biết nhiệt dung riêng của nước là 4200 J/(kg. K); nhiệt dung riêng của nhôm là 880 J/(kg. K); nhiệt hóa hơi riêng của nước là 2,3 · $10^{6}$ J/kg. Bỏ qua sự tỏa nhiệt ra môi trường không khí.
+Khối lượng của ấm nhôm bằng bao nhiêu kg? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 1,2
+Lời giải: Sau đoạn nằm ngang, nhiệt độ tiếp tục tăng trên 100°C: lượng nước ban đầu đã hóa hơi hết. Vì vậy khối lượng nước ban đầu là 0,1 kg như câu 5.
+Trước khi sôi, hệ nhận 115000 J để tăng từ 20°C lên 100°C:
+$115000 = (0,1 \cdot 4200 + \mathit{m}_{Al} \cdot 880) \cdot 80$.
+Suy ra $\mathit{m}_{Al} = \frac{115000/80 - 420}{880} = 1,15625$ kg, làm tròn được 1,2 kg.

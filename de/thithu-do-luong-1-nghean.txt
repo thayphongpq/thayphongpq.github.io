@@ -1,0 +1,227 @@
+Trường THPT Đô Lương 1 - Nghệ An
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Ở những ngày rất lạnh, nhiều khu vực ở nước ta như Sapa, Mẫu Sơn, nước có thể bị đóng băng. Hiện tượng này thể hiện sự chuyển thể nào của chất?
+A. Sự nóng chảy.
+*B. Sự đông đặc.
+C. Sự hóa hơi.
+D. Sự ngưng tụ.
+Lời giải: Nước chuyển từ thể lỏng sang thể rắn (nước đá), đó là sự đông đặc.
+
+Câu 2. Tại sao trong các hệ thống làm mát của động cơ ô tô hoặc xe máy, người ta thường chọn nước làm chất làm mát chính?
+A. Vì nước có nhiệt dung riêng nhỏ, dễ nóng lên và bay hơi nhanh.
+*B. Vì nước có nhiệt dung riêng lớn, nên nhiệt độ tăng lên chậm.
+C. Vì nước có khối lượng riêng rất nhỏ so với các chất lỏng khác.
+D. Vì nước không bao giờ sôi khi động cơ hoạt động.
+Lời giải: Với cùng nhiệt lượng nhận vào và cùng khối lượng, $\Delta T = Q/(mc).$ Nước có nhiệt dung riêng lớn nên hấp thụ được nhiều nhiệt mà nhiệt độ tăng ít, phù hợp để làm mát động cơ.
+
+Câu 3. Theo mô hình động học phân tử về cấu tạo chất thì các chất được cấu tạo từ các hạt riêng biệt được gọi chung là gì?
+A. Electron.
+*B. Phân tử.
+C. Ion.
+D. Nguyên tử.
+Lời giải: Trong cách gọi chung của mô hình động học phân tử ở chương trình phổ thông, các hạt riêng biệt cấu tạo nên chất được gọi là phân tử.
+
+Câu 4. Chất lỏng khó nén hơn chất khí vì
+A. các phân tử chất lỏng chuyển động chậm hơn.
+*B. khoảng cách giữa các phân tử chất lỏng rất nhỏ.
+C. lực hút giữa các phân tử chất lỏng rất yếu.
+D. các phân tử chất lỏng sắp xếp hoàn toàn có trật tự.
+Lời giải: Khoảng cách giữa các phân tử chất lỏng nhỏ hơn nhiều so với trong chất khí. Các phân tử đã ở gần nhau nên khó ép chúng lại gần hơn nữa; chất lỏng vì thế khó nén.
+
+Câu 5. Khi cho hai vật tiếp xúc nhau thì
+A. nhiệt tự truyền từ vật có nhiệt độ thấp hơn sang vật có nhiệt độ cao hơn.
+*B. nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+C. nhiệt truyền từ vật có nhiệt lượng cao hơn sang vật có nhiệt lượng thấp hơn.
+D. nhiệt truyền từ vật có nhiệt lượng thấp hơn sang vật có nhiệt lượng cao hơn.
+Lời giải: Khi hai vật có nhiệt độ khác nhau tiếp xúc nhiệt, nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi cân bằng nhiệt. Nếu ban đầu cùng nhiệt độ thì không có sự truyền nhiệt ròng.
+
+Câu 6. Cho biết nhiệt dung riêng của nước 4180 J/(kg.K) và nhiệt hóa hơi riêng của nước là $2,3 \cdot 10^{6}\text{ }\text{J/kg}$. Để làm cho 10 kg nước ở 25 °C chuyển thành hơi ở 100 °C ta cần cấp một nhiệt lượng
+A. 18450 kJ.
+*B. 26135 kJ.
+C. 84500 kJ.
+D. 804500 kJ.
+Lời giải: Nước phải được làm nóng từ 25 °C đến 100 °C rồi mới hóa hơi hoàn toàn ở nhiệt độ sôi. Tổng nhiệt lượng:
+$Q = mc(100 - 25) + mL.$
+$Q = 10 \cdot 4180 \cdot 75 + 10 \cdot 2,3 \cdot 10^{6} = 26135000\ \text{J} = 26135\ \text{kJ}.$
+
+Câu 7. Một lượng khí bị nén đã nhận được công là 150 kJ. Khí nóng lên và toả nhiệt lượng là 95 kJ ra môi trường. Nội năng của lượng khí này
+A. giảm 55 kJ.
+*B. tăng 55 kJ.
+C. giảm 95 kJ.
+D. tăng 245 kJ.
+Lời giải: Theo quy ước $\Delta U = A + Q,$ khí nhận công nên $A = + 150\ \text{kJ};$ khí tỏa nhiệt nên $Q = - 95\ \text{kJ}.$
+$\Delta U = 150 - 95 = 55\ \text{kJ} > 0.$
+Nội năng tăng 55 kJ, chọn B.
+
+Câu 8. Đơn vị của nhiệt dung riêng của vật là:
+A. J/kg.
+B. kg/J.
+*C. J/(kg.K).
+D. kg/(J.K).
+Lời giải: Từ $c = Q/(m\Delta T),$ đơn vị SI của nhiệt dung riêng là $\text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$
+
+Câu 9. Trong hệ đo lường quốc tế SI, đơn vị đo nhiệt độ là:
+A. Độ Celsius (°C).
+*B. Kelvin (K).
+C. Độ Fahrenheit (°F).
+D. Calo (cal).
+Lời giải: Đơn vị nhiệt độ nhiệt động lực học trong hệ SI là kelvin, kí hiệu K; khi viết đơn vị kelvin không dùng dấu độ.
+
+Câu 10. Sự bay hơi của chất lỏng xảy ra ở mọi nhiệt độ và ở
+A. trong lòng chất lỏng.
+*B. mặt thoáng chất lỏng.
+C. cả mặt thoáng và trong lòng chất lỏng.
+D. đáy bình.
+Lời giải: Sự bay hơi diễn ra tại mặt thoáng chất lỏng và có thể xảy ra ở mọi nhiệt độ. Hóa hơi cả trong lòng chất lỏng là đặc điểm của sự sôi.
+
+Câu 11. Hệ thức nào dưới đây là phù hợp với quá trình một khối khí trong bình kín bị nung nóng?
+A. $\Delta U = A$; $A < 0$.
+B. $\Delta U = Q$; $Q < 0$.
+C. $\Delta U = A$; $A > 0$.
+*D. $\Delta U = Q$; $Q > 0$.
+Lời giải: Với bình kín, cứng, thể tích khí không đổi nên không có công dãn nở: $A = 0.$ Khí được nung nóng, nhận nhiệt $Q > 0$ nên $\Delta U = Q > 0.$
+
+Câu 12. Trong suốt quá trình chuyển thể của một chất rắn kết tinh thì
+A. nhiệt độ sẽ tăng liên tục.
+B. nhiệt độ sẽ giảm liên tục.
+*C. nhiệt độ sẽ không thay đổi.
+D. nhiệt độ lúc đầu tăng sau đó giảm.
+Lời giải: Trong quá trình nóng chảy hoặc đông đặc của chất rắn kết tinh tinh khiết ở áp suất xác định, nhiệt độ không đổi. Năng lượng trao đổi dùng cho quá trình chuyển thể.
+
+Câu 13. Nhiệt dung riêng của nước là 4200 J/(kg.K), điều đó có nghĩa là:
+*A. để làm cho 1 kg nước tăng lên 1 độ ta cần cung cấp cho nó nhiệt lượng là 4200 J.
+B. để làm 1 kg nước bay hơi hoàn toàn ta phải cung cấp cho nó nhiệt lượng là 4200 J.
+C. 1 kg nước khi biến thành nước đá sẽ tỏa ra một nhiệt lượng là 4200 J.
+D. để làm cho 1 kg nước giảm đi 1 độ ta cần cung cấp cho nó nhiệt lượng là 4200 J.
+Lời giải: $c = 4200\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}$ nghĩa là cần cung cấp 4200 J để làm 1 kg nước tăng nhiệt độ thêm 1 K, cũng là tăng thêm 1 °C, khi không chuyển thể.
+
+Câu 14. Nội năng của một vật là
+A. tổng động năng và thế năng của vật.
+*B. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+C. tổng động năng và nhiệt năng của các phân tử cấu tạo nên vật.
+D. năng lượng chuyển động của các phân tử cấu tạo nên hệ vật.
+Lời giải: Nội năng là tổng động năng chuyển động nhiệt của các phân tử và thế năng tương tác giữa chúng; không phải cơ năng chuyển động của toàn bộ vật.
+
+Câu 15. Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng của chất rắn?
+A. Jun trên kilôgam độ (J/kg.độ).
+*B. Jun trên kilôgam (J/kg).
+C. Jun (J).
+D. Jun trên độ (J/độ).
+Lời giải: Từ $\lambda = Q/m,$ nhiệt nóng chảy riêng có đơn vị SI là J/kg.
+
+Câu 16. Bản tin dự báo thời tiết nhiệt độ của Hà Nội như sau: Hà Nội: Nhiệt độ từ 19 °C đến 28 °C. Nhiệt độ trên tương ứng với nhiệt độ nào trong thang nhiệt Kelvin?
+*A. Từ 292 K đến 301 K.
+B. Từ 19 K đến 28 K.
+C. Từ 273 K đến 301 K.
+D. Từ 273 K đến 292 K.
+Lời giải: Dùng hệ thức gần đúng của chương trình phổ thông $T = t + 273:$
+$T_{\min} = 19 + 273 = 292\ \text{K},\ \ T_{\max} = 28 + 273 = 301\ \text{K}.$
+Khoảng nhiệt độ tương ứng từ 292 K đến 301 K, chọn A.
+
+Câu 17. Hệ thức $\Delta U = A + Q$ với $A < 0$, $Q > 0$ diễn tả cho quá trình nào của chất khí?
+A. Nhận công và nội năng giảm.
+*B. Nhận nhiệt và sinh công.
+C. Tỏa nhiệt và nội năng giảm.
+D. Nhận công và tỏa nhiệt.
+Lời giải: Với $\Delta U = A + Q:$ $Q > 0$ nghĩa là khí nhận nhiệt; $A < 0$ nghĩa là khí sinh công ra ngoài. Chưa thể kết luận dấu của $\Delta U$ nếu chưa biết độ lớn của hai đại lượng.
+
+Câu 18. Đơn vị nhiệt hóa hơi riêng của chất lỏng trong hệ SI là:
+A. J.kg.
+*B. J/kg.
+C. J/(kg.K).
+D. cal/g.
+Lời giải: Từ $L = Q/m,$ nhiệt hóa hơi riêng có đơn vị SI là J/kg. cal/g không phải đơn vị SI.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi nói về thang nhiệt độ Celsius và thang nhiệt độ Kelvin thì:
+a) 1 °C tương ứng với 273 K. (S)
+b) Nếu trong thang Celsius, nhiệt độ của vật tăng 3 °C thì theo thang nhiệt độ của Kelvin, nhiệt độ tuyệt đối của vật cũng tăng tương ứng là 3 K. (Đ)
+c) Ở nước ta thang nhiệt độ Celsius được sử dụng phổ biến trong đời sống. (Đ)
+d) Nhiệt độ không tuyệt đối là nhiệt độ mà tại đó động năng chuyển động nhiệt của phân tử là bằng không và thế năng tương tác phân tử là tối thiểu. (Đ)
+Lời giải: a) Sai: Nhiệt độ 1 °C tương ứng khoảng $1 + 273 = 274\ \text{K},$ không phải 273 K. Nhiệt độ 0 °C mới tương ứng gần 273 K.
+b) Đúng: Độ tăng nhiệt độ theo hai thang bằng nhau: $\Delta T = \Delta t = 3\ \text{K},$ tương ứng tăng 3 °C.
+c) Đúng: Thang Celsius được dùng phổ biến ở Việt Nam trong sinh hoạt, dự báo thời tiết và đo nhiệt độ cơ thể.
+d) Đúng theo mô hình phổ thông: Ở nhiệt độ không tuyệt đối, chuyển động nhiệt được xem là ngừng và thế năng tương tác của hệ ở mức tối thiểu. Đây là cách mô tả trong mô hình đang học.
+
+Câu 2. Một lượng khí lý tưởng được giữ trong một xilanh có pittông kín. Người ta thực hiện hai quá trình: -- Quá trình (1): Dùng tay ấn mạnh nén nhanh khí để không kịp trao đổi nhiệt (nén đoạn nhiệt); -- Quá trình (2): Hơ nóng chậm khối khí bằng ngọn lửa đèn cồn đồng thời giữ pittông cố định.
+Hình: de/hinh/thithu-do-luong-1-nghean-h1.png
+a) Trong quá trình (1), hệ nhận công nên $A > 0$. (Đ)
+b) Trong quá trình (2), hệ nhận nhiệt nên $Q > 0$ và không thực hiện công nên $A = 0$. (Đ)
+c) Trong quá trình (1), vì không kịp trao đổi nhiệt nên $Q = 0$ và nội năng của hệ không đổi. (S)
+d) Độ biến thiên nội năng trong quá trình (2) hoàn toàn do nhiệt lượng cung cấp và làm tăng nhiệt độ của khí. (Đ)
+Lời giải: a) Đúng: Khi bị nén, khí nhận công từ tay qua pít-tông nên $A > 0.$
+b) Đúng: Khí được hơ nóng nên $Q > 0;$ pít-tông cố định nên thể tích không đổi, công bằng 0.
+c) Sai: Nén đoạn nhiệt có $Q = 0$ nhưng $A > 0,$ vì vậy $\Delta U = A > 0:$ nội năng tăng chứ không giữ nguyên.
+d) Đúng: Ở quá trình (2), $A = 0$ nên $\Delta U = Q > 0.$ Nội năng khí lí tưởng tăng làm nhiệt độ tăng.
+
+Câu 3. Để đo nhiệt dung riêng của nước, học sinh sử dụng các dụng cụ gồm: cân, nhiệt lượng kế chứa một lượng nước có khối lượng m, oát kế (công suất nhiệt P không đổi), nhiệt kế và đồng hồ bấm giây. Tiến trình thí nghiệm được thực hiện các bước sau: Bước 1: Cân khối lượng nước m. Bước 2: Đo nhiệt độ ban đầu $t_{1}$ của nước. Bước 3: Bật nguồn điện cấp nhiệt cho nước đồng thời bấm đồng hồ. Khuấy đều nước. Bước 4: Đọc nhiệt độ $t_{2}$ và thời gian đun τ tương ứng trên đồng hồ rồi tắt bếp.
+a) Nhiệt kế dùng để đo nhiệt độ ban đầu $t_{1}$ và nhiệt độ sau $t_{2}$ của nước, từ đó xác định độ biến thiên nhiệt độ $\Delta t = t_{2} - t_{1}$. (Đ)
+b) Nếu bỏ qua nhiệt lượng truyền ra môi trường và nhiệt lượng làm nóng nhiệt lượng kế, biểu thức xác định nhiệt dung riêng c của nước là: $c = \frac{P\tau}{m(t_{2} - t_{1})}$. (Đ)
+c) Nếu trong quá trình đun, một phần nhiệt lượng bị truyền ra môi trường xung quanh, học sinh không tính đến thì thời gian τ đo được sẽ ngắn hơn so với lúc không có hao phí nhiệt. (S)
+d) Việc khuấy đều nước liên tục trong quá trình đun giúp nhiệt độ phân bố đều trong toàn bộ khối nước. (Đ)
+Lời giải: a) Đúng: Hai lần đo nhiệt độ cho phép xác định độ tăng nhiệt độ của nước $\Delta t = t_{2} - t_{1}.$
+b) Đúng: Khi bỏ qua hao phí và nhiệt dung bình: $P\tau = mc(t_{2} - t_{1}),$ nên $c = P\tau/\lbrack m(t_{2} - t_{1})\rbrack.$
+c) Sai: Với cùng mức tăng nhiệt độ và cùng công suất, hao phí làm nước nhận nhiệt chậm hơn, nên thời gian đun dài hơn. Khi đó $P\tau = mc\Delta t + Q_{hp} > mc\Delta t.$
+d) Đúng: Khuấy đều giúp các vùng nước có nhiệt độ gần nhau, để số chỉ nhiệt kế đại diện tốt hơn cho cả lượng nước.
+
+Câu 4. Để minh họa sự biến đổi nội năng của chất lỏng bằng cách thực hiện công (mô phỏng thí nghiệm của Joule), học sinh bố trí một hệ thống gồm: một bình cách nhiệt chứa một lượng nước có khối lượng m, nhiệt dung riêng c, nhiệt độ ban đầu $t_{1}$. Bên trong bình có một hệ thống cánh khuấy nối với một quả nặng có khối lượng M qua một sợi dây vắt qua ròng rọc. Khi thả cho quả nặng rơi từ độ cao h xuống đất, dây kéo cánh khuấy quay làm nước trong bình nóng dần lên đến nhiệt độ $t_{2}$. Bỏ qua ma sát ở ròng rọc và khối lượng của cánh khuấy, dây dẫn.
+Hình: de/hinh/thithu-do-luong-1-nghean-h2.png
+a) Về mặt bản chất, nội năng của một lượng nước bao gồm tổng động năng chuyển động nhiệt của các phân tử và thế năng tương tác giữa chúng, và có thể làm thay đổi nội năng của nước bằng cả hai cách là thực hiện công hoặc truyền nhiệt. (Đ)
+b) Khi quả nặng rơi xuống thế năng của quả nặng giảm và chuyển hóa một phần thành động năng của cánh khuấy, lực ma sát giữa cánh khuấy và nước đã thực hiện công làm tăng động năng phân tử nước, dẫn đến nhiệt độ nước tăng lên. (Đ)
+c) Nếu trong quá trình thí nghiệm, bình cách nhiệt không tốt thì độ tăng nội năng của khối nước sẽ lớn hơn công mà trọng lực của quả nặng đã thực hiện. (S)
+d) Gọi $A = Mgh$ là công toàn phần do trọng lực của quả nặng thực hiện khi bắt đầu rơi cho đến lúc dừng, biểu thức xác định nhiệt lượng hao phí $Q_{hp}$ truyền ra môi trường ngoài trong quá trình thí nghiệm trên là: $Q_{hp} = Mgh - mc(t_{2} - t_{1})$. (Đ)
+Lời giải: a) Đúng: Nội năng gồm động năng chuyển động nhiệt và thế năng tương tác của các phân tử. Có thể làm thay đổi nội năng bằng truyền nhiệt hoặc thực hiện công.
+b) Đúng về cơ chế chuyển hóa năng lượng: Thế năng quả nặng được truyền qua cơ cấu khuấy; lực cản của nước làm cơ năng chuyển thành nội năng, khiến nước nóng lên. Với giả thiết bỏ qua khối lượng cánh khuấy, không tính phần động năng tích trữ của cánh khuấy trong cân bằng năng lượng cuối cùng.
+c) Sai: Nếu nước truyền nhiệt ra môi trường thì một phần năng lượng bị thất thoát. Khi bỏ qua các phần tích trữ cơ năng ở trạng thái cuối, $\Delta U = Mgh - Q_{hp} < Mgh.$
+d) Đúng trong mô hình năng lượng của đề: Nước tăng nội năng $\Delta U = mc(t_{2} - t_{1}).$ Từ $Mgh = \Delta U + Q_{hp}$ suy ra $Q_{hp} = Mgh - mc(t_{2} - t_{1}),$ khi hệ dừng và bỏ qua năng lượng nhận bởi các bộ phận khác.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Thả một quả cầu nhôm có khối lượng 0,5 kg được đun nóng tới 100 °C vào một cốc nước ở 20 °C. Sau một thời gian nhiệt độ của quả cầu và của nước đều bằng 35 °C. Khối lượng nước bằng bao nhiêu kg? (Coi như chỉ có quả cầu và nước truyền nhiệt cho nhau, $C_{\text{Al}} = \text{880 }\text{J/(kg.K)}$, $C_{\text{H}_{\text{2O}}} = \text{4200 }\text{J/(kg.K)}$.) (Làm tròn kết quả đến chữ số hàng phần trăm.)
+Đáp án: 0,45
+Lời giải: Quả cầu nhôm tỏa nhiệt khi nguội từ 100 °C xuống 35 °C; nước thu nhiệt để tăng từ 20 °C lên 35 °C. Cân bằng nhiệt:
+$m_{Al}c_{Al}(100 - 35) = {m_{nc}}_{n}(35 - 20).$
+$m_{n} = \frac{0,5 \cdot 880 \cdot 65}{4200 \cdot 15} \approx 0,453968\ \text{kg}.$
+Làm tròn đến hàng phần trăm được 0,45 kg.
+Đáp số: $0,45\ \text{kg}.$
+
+Câu 2. Hình bên là sơ đồ nguyên lí hoạt động của một máy làm nóng nước có dung tích 15 lít và công suất tiêu thụ điện là 2500 W. Vào một ngày mùa đông, khi bật máy, nhiệt độ nguồn nước lạnh đưa vào là 15 °C, khi nước đã làm nóng đến nhiệt độ tối đa là 70 °C thì rơ-le (thiết bị bật, ngắt dòng điện) của máy tự động ngắt (trong quá trình này ống dẫn nước nóng đang khóa). Biết nước có khối lượng riêng $\rho = \text{1000 }\text{kg/m}^{3}$, nhiệt dung riêng $c = \text{4180 }\text{J/(kg.K)}$, hiệu suất làm nóng nước là $H = \text{80\%}$. Thời gian để làm nóng nước từ khi bật máy đến khi rơ-le ngắt là bao nhiêu giây? (Làm tròn kết quả đến chữ số hàng đơn vị)
+Hình: de/hinh/thithu-do-luong-1-nghean-h3.png
+Đáp án: 1724
+Lời giải: Nước trong bình có khối lượng $m = \rho V = 1000 \cdot 15 \cdot 10^{- 3} = 15\ \text{kg}.$ Nhiệt có ích để làm nóng nước:
+$Q = mc\Delta t = 15 \cdot 4180 \cdot (70 - 15) = 3448500\ \text{J}.$
+Hiệu suất $H = Q/(P\tau)$ nên thời gian cần thiết:
+$\tau = \frac{Q}{HP} = \frac{3448500}{0,8 \cdot 2500} = 1724,25\ \text{s}.$
+Làm tròn đến hàng đơn vị: 1724 s.
+Đáp số: $1724\ \text{s}.$
+
+Câu 3. Để đúc các vật bằng thép, người ta phải nấu chảy thép trong lò. Thép đưa vào lò có nhiệt độ $t_{1} = \text{20 }\text{°C}$. Để cung cấp nhiệt lượng, người ta đã đốt hết $m_{t} = \text{200 }\text{kg}$ than đá có năng suất tỏa nhiệt là $q_{t} = 29 \cdot 10^{6}\text{ }\text{J/kg}$. Cho biết thép có nhiệt nóng chảy riêng $\lambda = 83,7 \cdot 10^{3}\text{ }\text{J/kg}$, nhiệt độ nóng chảy là $t_{2} = \text{1400 }\text{°C}$, nhiệt dung riêng ở thể rắn là $c = \text{0,46 }\text{kJ/(kg.K)}$. Hiệu suất của lò là 60%. Khối lượng của mẻ thép bị nấu chảy là bao nhiêu tấn? (Làm tròn kết quả đến chữ số hàng phần mười)
+Đáp án: 4,8
+Lời giải: Nhiệt lượng có ích của lò bằng $H = 60\%$ nhiệt do than tỏa ra. Thép nhận nhiệt để tăng từ 20 °C đến 1400 °C rồi nóng chảy. Đổi $c = 460\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$
+${{Hm}_{tq}}_{t} = m\lbrack c(t_{2} - t_{1}) + \lambda\rbrack.$
+$m = \frac{0,6 \cdot 200 \cdot 29 \cdot 10^{6}}{460 \cdot (1400 - 20) + 83,7 \cdot 10^{3}} \approx 4843,424\ \text{kg}.$
+Suy ra khối lượng mẻ thép khoảng 4,843424 tấn; làm tròn một chữ số thập phân được 4,8 tấn.
+Đáp số: $4,8\ \text{tấn}.$
+
+Câu 4. Người ta thực hiện công 200 J để nén khí trong một xilanh. Biết khí truyền ra môi trường xung quanh nhiệt lượng 40 J. Độ biến thiên nội năng của khí là bao nhiêu Jun?
+Đáp án: 160
+Lời giải: Khí nhận công $A = + 200\ \text{J}$ và tỏa nhiệt $Q = - 40\ \text{J}.$ Theo định luật I:
+$\Delta U = A + Q = 200 - 40 = 160\ \text{J}.$
+Nội năng của khí tăng 160 J.
+Đáp số: $160\ \text{J}.$
+
+Câu 5. Giá trị nhiệt độ đo được theo thang nhiệt độ Kelvin là 298 K. Hỏi theo thang nhiệt độ Celsius, nhiệt độ đó có giá trị là bao nhiêu độ (°C)?
+Đáp án: 24,85
+Lời giải: Theo hệ thức chuyển đổi chính xác $T = t + 273,15:$
+$t = T - 273,15 = 298 - 273,15 = 24,85{^\circ}\text{C}.$
+Nếu bài học sử dụng quy đổi gần đúng $T = t + 273,$ kết quả tương ứng là $298 - 273 = 25{^\circ}\text{C}.$ Đề không quy định làm tròn ở câu này nên nêu rõ cả giá trị chính xác và giá trị gần đúng.
+Đáp số: $24,85{^\circ}\text{C}$ theo hệ thức chính xác; xấp xỉ $25{^\circ}\text{C}.$
+
+Câu 6. Một học sinh làm thí nghiệm đo nhiệt hóa hơi riêng của nước (dụng cụ thí nghiệm gồm: cân điện tử, ấm siêu tốc, đồng hồ đo thời gian, chai nước). Biết ấm đun có công suất 1500 W. Khi nước bắt đầu sôi, số chỉ cân điện tử là 450 g, lúc này học sinh mở nắp ấm để nước bay hơi, sau khoảng thời gian 128 giây thì thấy số chỉ trên cân điện tử còn 360 g. Từ đó học sinh xác định được nhiệt hóa hơi riêng của nước bằng bao nhiêu MJ/kg? (Làm tròn kết quả đến chữ số hàng phần trăm)
+Đáp án: 2,13
+Lời giải: Số chỉ cân giảm chính là khối lượng nước hóa hơi: $\Delta m = 450 - 360 = 90\ \text{g} = 0,09\ \text{kg}.$ Trong mô hình bỏ qua hao phí, điện năng dùng để hóa hơi nước đang sôi:
+$P\tau = L\Delta m\ \  \Rightarrow \ \ L = \frac{P\tau}{\Delta m}.$
+$L = \frac{1500 \cdot 128}{0,09} \approx 2,133333 \cdot 10^{6}\ \text{J}\text{/}\text{kg} = 2,133333\ \text{MJ}\text{/}\text{kg}.$
+Làm tròn đến hàng phần trăm: 2,13 MJ/kg. Khối lượng của ấm không ảnh hưởng đến hiệu hai số chỉ cân.
+Đáp số: $2,13\ \text{MJ}\text{/}\text{kg}.$

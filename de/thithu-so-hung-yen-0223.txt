@@ -1,0 +1,263 @@
+Sở GD&ĐT Hưng Yên - Mã 0223
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một vật nóng thêm $15\text{~}\text{°C}.$ Độ tăng nhiệt độ của vật tính theo đơn vị Kelvin là
+A. $288,15\text{~}\text{K}.$
+B. $273,15\text{~}\text{K}.$
+C. $258,15\text{~}\text{K}.$
+*D. $15\text{~}\text{K}.$
+Lời giải: Độ lớn một độ chia của thang Kelvin bằng một độ chia của thang Celsius, nên độ tăng nhiệt độ có cùng giá trị số:
+$\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\mathit{\Delta}\text{ }\mathit{t}\mathit{=}15\text{~}\text{K}\mathit{.}$
+
+Câu 2. Khi nhiệt độ của một vật tăng từ $20\text{~}\text{°C}$ lên $50\text{~}\text{°C},$ độ tăng nhiệt độ đo theo thang Fahrenheit là
+A. $122\text{~}\text{°F}.$
+B. $86\text{~}\text{°F}.$
+C. $30\text{~}\text{°F}.$
+*D. $54\text{~}\text{°F}.$
+Lời giải: Độ tăng nhiệt độ theo thang Fahrenheit bằng 1,8 lần độ tăng theo thang Celsius:
+$\mathit{\Delta}\text{ }\mathit{t}_{\mathit{F}}\mathit{=}\frac{9}{5}\mathit{\Delta}\text{ }\mathit{t}_{\mathit{C}}\mathit{=}\frac{9}{5}\mathit{(}50\mathit{-}20\mathit{)}\mathit{=}54\text{~}\text{°F}\mathit{.}$
+Khi lấy hiệu hai nhiệt độ, hằng số 32 trong công thức đổi thang nhiệt độ bị triệt tiêu.
+
+Câu 3. Khi mở một chai nước ngọt lạnh trong không khí ẩm, đôi khi thấy màn sương trắng ở gần miệng chai. Màn sương đó chủ yếu gồm
+A. các tinh thể muối có trong nước ngọt.
+B. khí $\text{CO}_{2}$ đông đặc.
+*C. các giọt nước nhỏ do hơi nước ngưng tụ.
+D. hơi nước ở trạng thái khí có màu trắng.
+Lời giải: Khí thoát ra khi mở chai làm vùng gần miệng chai lạnh đi. Hơi nước trong không khí ẩm ngưng tụ thành các giọt nước rất nhỏ, tạo thành màn sương trắng.
+
+Câu 4. Một lượng nước lỏng có khối lượng xác định được đun nóng ở áp suất không đổi, không xảy ra chuyển thể. Đại lượng nào sau đây tăng?
+A. Nhiệt hóa hơi riêng của nước.
+B. Nhiệt nóng chảy riêng của nước.
+*C. Nội năng của nước.
+D. Khối lượng nước.
+Lời giải: Nước được đun nóng mà không chuyển thể nên nhiệt độ tăng. Chuyển động nhiệt của các phân tử mạnh hơn, làm nội năng của nước tăng.
+
+Câu 5. Một bếp điện truyền đều công suất hữu ích $500\text{~}\text{W}$ cho $0,50\text{~}\text{kg}$ nước đá ở $0\text{~}\text{°C}.$ Cho nhiệt nóng chảy riêng của nước đá là $3,4\mathit{\times}10^{5}\text{~}\text{J/kg}.$ Bỏ qua nhiệt lượng trao đổi với môi trường. Thời gian để nước đá tan hết là
+A. $680\text{~}\text{s}.$
+*B. $340\text{~}\text{s}.$
+C. $170\text{~}\text{s}.$
+D. $850\text{~}\text{s}.$
+Lời giải: Nước đá ban đầu ở nhiệt độ nóng chảy nên nhiệt lượng nhận được chỉ dùng để làm tan đá:
+$\mathit{Q}\mathit{=}\mathit{m}\mathit{\lambda}\mathit{,}\text{\quad}\text{ }\mathit{P}\mathit{=}\frac{\mathit{Q}}{\mathit{t}}\text{~}\mathit{\Rightarrow}\text{~}\mathit{t}\mathit{=}\frac{\mathit{m}\mathit{\lambda}}{\mathit{P}}\mathit{.}$
+$\mathit{t}\mathit{=}\frac{0,50\mathit{\cdot}3,4\mathit{\times}10^{5}}{500}\mathit{=}340\text{~}\text{s}\mathit{.}$
+
+Câu 6. Đơn vị của nhiệt hóa hơi riêng trong hệ SI là
+*A. $\text{J/kg}.$
+B. $\text{J/(kg·K)}.$
+C. $\text{J}.$
+D. $\text{J/K}.$
+Lời giải: Từ $\mathit{L}\mathit{=}\frac{\mathit{Q}}{\mathit{m}},$ với nhiệt lượng tính bằng jun và khối lượng tính bằng kilôgam, đơn vị của nhiệt hóa hơi riêng là $\text{J/kg}.$
+
+Câu 7. Một vật có nhiệt dung $\mathit{C}$ không đổi nhận nhiệt lượng $\mathit{Q},$ không thực hiện công và không xảy ra chuyển thể. Bỏ qua các quá trình trao đổi năng lượng khác. Độ tăng nhiệt độ của vật là
+A. $\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\frac{\mathit{C}}{\mathit{Q}}.$
+B. $\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\mathit{Q}\mathit{\cdot}\text{ }\mathit{C}.$
+*C. $\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\frac{\mathit{Q}}{\mathit{C}}.$
+D. $\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\frac{\mathit{Q}}{\mathit{m}\mathit{C}}.$
+Lời giải: Vật không chuyển thể và có nhiệt dung $\mathit{C}$ không đổi, nên:
+$\mathit{Q}\mathit{=}\mathit{C}\mathit{\Delta}\text{ }\mathit{T}\text{~}\mathit{\Rightarrow}\text{~}\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\frac{\mathit{Q}}{\mathit{C}}\mathit{.}$
+
+Câu 8. Người ta thường sử dụng nước để làm mát động cơ vì nước
+A. có nhiệt dung riêng nhỏ nên dễ tăng nhiệt độ.
+B. có khối lượng riêng lớn nhất trong các chất lỏng.
+C. có nhiệt nóng chảy riêng lớn nên không bị nóng lên.
+*D. có nhiệt dung riêng lớn nên nhận nhiều nhiệt lượng mà nhiệt độ tăng không quá lớn.
+Lời giải: Nước có nhiệt dung riêng lớn. Với cùng khối lượng và cùng độ tăng nhiệt độ, nước hấp thụ được nhiều nhiệt lượng, nhờ đó làm mát động cơ hiệu quả.
+
+Câu 9. Ở vùng núi cao, áp suất khí quyển thấp hơn ở đồng bằng. Trong cùng điều kiện đun nấu, nhiệt độ sôi của nước ở vùng núi cao thường
+A. bằng nhiệt độ sôi ở đồng bằng.
+B. cao hơn nhiệt độ sôi ở đồng bằng.
+C. không phụ thuộc áp suất khí quyển.
+*D. thấp hơn nhiệt độ sôi ở đồng bằng.
+Lời giải: Nhiệt độ sôi của nước giảm khi áp suất bên ngoài giảm. Vì áp suất khí quyển ở vùng núi cao thấp hơn ở đồng bằng nên nước sôi ở nhiệt độ thấp hơn.
+
+Câu 10. Theo mô hình động học phân tử cấu tạo chất thì động năng chuyển động của các phân tử phụ thuộc vào
+A. khoảng cách giữa các phân tử.
+B. kích thước của phân tử.
+C. mật độ phân tử.
+*D. nhiệt độ.
+Lời giải: Nhiệt độ đặc trưng cho mức độ chuyển động nhiệt của các phân tử. Nhiệt độ càng cao thì động năng chuyển động nhiệt trung bình của các phân tử càng lớn.
+
+Câu 11. Trong quá trình một chất rắn kết tinh nóng chảy ở áp suất không đổi, nhiệt lượng cung cấp được dùng chủ yếu để
+A. làm giảm nội năng của chất rắn để chuyển thành chất lỏng.
+B. làm tăng nhiệt dung riêng của chất rắn mà không làm thay đổi trạng thái.
+C. làm tăng động năng trung bình của các phân tử nên nhiệt độ tăng liên tục.
+*D. làm thay đổi sự sắp xếp và thế năng tương tác giữa các phân tử trong khi nhiệt độ gần như không đổi.
+Lời giải: Khi chất rắn kết tinh đang nóng chảy ở áp suất không đổi, nhiệt độ gần như không đổi nên động năng nhiệt trung bình không tăng. Nhiệt lượng chủ yếu làm thay đổi sự sắp xếp và thế năng tương tác giữa các phân tử để chất chuyển sang thể lỏng.
+
+Câu 12. Hai vật A và B có cùng khối lượng, được cung cấp cùng một nhiệt lượng có ích và đều không chuyển thể. Nhiệt dung riêng của A gấp đôi của B. Tỉ số độ tăng nhiệt độ của A và B bằng
+A. 4.
+B. 2.
+C. 1.
+*D. 0,5.
+Lời giải: Hai vật có cùng khối lượng và nhận cùng nhiệt lượng. Từ $\mathit{Q}\mathit{=}\mathit{m}\mathit{c}\mathit{\Delta}\text{ }\mathit{t},$ độ tăng nhiệt độ tỉ lệ nghịch với nhiệt dung riêng:
+$\frac{\mathit{\Delta}\text{ }\mathit{t}_{\mathit{A}}}{\mathit{\Delta}\text{ }\mathit{t}_{\mathit{B}}}\mathit{=}\frac{\mathit{c}_{\mathit{B}}}{\mathit{c}_{\mathit{A}}}\mathit{=}\frac{\mathit{c}_{\mathit{B}}}{2\mathit{c}_{\mathit{B}}}\mathit{=}0,5\mathit{.}$
+
+Câu 13. Trong hệ SI, nhiệt dung riêng của một chất có đơn vị là
+*A. $\text{J/(kg·K)}.$
+B. $\text{J/K}.$
+C. $\text{J/kg}.$
+D. $\text{J}.$
+Lời giải: Từ $\mathit{c}\mathit{=}\frac{\mathit{Q}}{\mathit{m}\mathit{\Delta}\text{ }\mathit{T}},$ nhiệt dung riêng có đơn vị là jun trên kilôgam trên kelvin, viết là $\text{J/(kg·K)}.$
+
+Câu 14. Nội năng của một vật là
+A. tổng động năng và thế năng của vật trong chuyển động cơ học.
+B. tổng thế năng tương tác giữa các phân tử cấu tạo nên vật.
+C. tổng động năng của các phân tử cấu tạo nên vật.
+*D. tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Lời giải: Nội năng là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+Câu 15. Thả $0,20\text{~}\text{kg}$ kim loại ở $80\text{~}\text{°C}$ vào $0,30\text{~}\text{kg}$ nước ở $20\text{~}\text{°C}$ trong bình cách nhiệt. Khi cân bằng nhiệt, hệ ở $25\text{~}\text{°C}.$ Bỏ qua nhiệt lượng bình thu vào. Biết nhiệt dung riêng của nước là $4200\text{~}\text{J/(kg·K)}.$ Nhiệt dung riêng của kim loại gần nhất với giá trị nào?
+A. $286\text{~}\text{J/(kg·K)}.$
+*B. $573\text{~}\text{J/(kg·K)}.$
+C. $840\text{~}\text{J/(kg·K)}.$
+D. $420\text{~}\text{J/(kg·K)}.$
+Lời giải: Bình cách nhiệt và không thu nhiệt nên nhiệt lượng kim loại tỏa ra bằng nhiệt lượng nước thu vào:
+$\mathit{m}_{\mathit{k}}\mathit{c}_{\mathit{k}}\mathit{(}80\mathit{-}25\mathit{)}\mathit{=}\mathit{m}_{\mathit{n}}\mathit{c}_{\mathit{n}}\mathit{(}25\mathit{-}20\mathit{)}\mathit{.}$
+$\mathit{c}_{\mathit{k}}\mathit{=}\frac{0,30\mathit{\cdot}4200\mathit{\cdot}\mathit{(}25\mathit{-}20\mathit{)}}{0,20\mathit{\cdot}\mathit{(}80\mathit{-}25\mathit{)}}\mathit{=}572,727\mathit{\ldots}\text{~}\text{J/(kg·K)}\mathit{.}$
+Giá trị gần nhất là $573\text{~}\text{J/(kg·K)},$ ứng với phương án B.
+
+Câu 16. Có hai lượng nước: lượng nước thứ nhất có khối lượng $\mathit{m}$ và lượng nước thứ hai có khối lượng là $2\mathit{m},$ đều đang ở nhiệt độ sôi dưới cùng áp suất. Nếu nhiệt hóa hơi riêng của nước không đổi và chỉ xét nhiệt lượng dùng để hóa hơi hoàn toàn, tỉ số nhiệt lượng cần cung cấp cho lượng nước thứ hai so với lượng nước thứ nhất bằng
+A. 0,5.
+B. 1.
+C. 2,5.
+*D. 2.
+Lời giải: Hai lượng nước đã ở nhiệt độ sôi và có cùng nhiệt hóa hơi riêng $\mathit{L},$ nên nhiệt lượng hóa hơi hoàn toàn được tính bằng $\mathit{Q}\mathit{=}\mathit{m}\mathit{L}\text{:}$
+$\frac{\mathit{Q}_{2}}{\mathit{Q}_{1}}\mathit{=}\frac{2\mathit{m}\mathit{L}}{\mathit{m}\mathit{L}}\mathit{=}2\mathit{.}$
+
+Câu 17. Lớp băng tuyết hình thành trên vách ngăn đông của tủ lạnh do hơi nước chuyển trực tiếp thành nước đá là hiện tượng
+A. ngưng tụ.
+*B. ngưng kết.
+C. nóng chảy.
+D. đông đặc.
+Lời giải: Hơi nước chuyển trực tiếp từ thể khí sang thể rắn, không qua thể lỏng, là hiện tượng ngưng kết.
+
+Câu 18. Một khối kim loại có nhiệt dung $200\text{~}\text{J/K}$ được cung cấp $6,0\text{~}\text{kJ}$ nhiệt lượng. Bỏ qua hao phí và coi nhiệt dung không đổi. Độ tăng nhiệt độ của khối kim loại là
+A. $120\text{~}\text{K}.$
+*B. $30\text{~}\text{K}.$
+C. $1200\text{~}\text{K}.$
+D. $12\text{~}\text{K}.$
+Lời giải: Nhiệt dung của cả khối kim loại là $\mathit{C}\mathit{=}200\text{~}\text{J/K}.$ Đổi $\mathit{Q}\mathit{=}6,0\text{~}\text{kJ}\mathit{=}6000\text{~}\text{J}.$
+$\mathit{Q}\mathit{=}\mathit{C}\mathit{\Delta}\text{ }\mathit{T}\text{~}\mathit{\Rightarrow}\text{~}\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\frac{\mathit{Q}}{\mathit{C}}\mathit{=}\frac{6000}{200}\mathit{=}30\text{~}\text{K}\mathit{.}$
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh dùng dây điện trở nhúng trong nước và nhiệt kế để xác định nhiệt dung riêng của nước (hình vẽ). Xét các phát biểu sau:
+Hình: de/hinh/thithu-so-hung-yen-0223-h1.png
+a) Trong quá trình đun, không được khuấy nước vì khuấy làm thay đổi nhiệt dung riêng của nước. (S)
+b) Dây điện trở cần được ngập trong nước trong thời gian cấp điện để hạn chế quá nóng và giúp truyền nhiệt cho nước. (Đ)
+c) Nếu nước không được khuấy đều, nhiệt độ đo tại một vị trí có thể không đại diện cho nhiệt độ trung bình của nước trong bình. (Đ)
+d) Trong thí nghiệm thực tế, nhiệt lượng nước nhận được luôn đúng bằng điện năng do nguồn cung cấp, kể cả khi bình và môi trường cũng nhận nhiệt. (S)
+Lời giải: a) Sai: Cần khuấy nhẹ để nhiệt độ nước trong bình đồng đều. Việc khuấy không phải là nguyên nhân làm thay đổi nhiệt dung riêng của nước như nhận định nêu.
+b) Đúng: Dây điện trở phải ngập trong nước khi cấp điện để truyền nhiệt cho nước và tránh bị quá nóng, cháy hỏng.
+c) Đúng: Nếu không khuấy, nước gần dây điện trở có thể nóng hơn những vùng khác. Vì vậy, số chỉ nhiệt kế ở một vị trí có thể không phản ánh nhiệt độ trung bình của cả lượng nước.
+d) Sai: Trong thực tế, điện năng còn dùng để làm nóng bình và truyền nhiệt ra môi trường:
+$\mathit{E}\mathit{=}\mathit{Q}_{\mathit{n}}\mathit{+}\mathit{Q}_{\mathit{b}}\mathit{+}\mathit{Q}_{\mathit{m}\mathit{t}}\mathit{.}$
+Vì thế nhiệt lượng nước nhận được $\mathit{Q}_{\mathit{n}}$ nhỏ hơn điện năng $\mathit{E}$ khi bình và môi trường cũng nhận nhiệt.
+
+Câu 2. Một học sinh đo nhiệt nóng chảy riêng của nước đá bằng hai phễu giống nhau như hình vẽ. Ban đầu, mỗi phễu chứa cùng lượng nước đá vụn ở $0\text{~}\text{°C}.$ Trong cùng khoảng thời gian $\mathit{t},$ phễu A được gia nhiệt bởi thiết bị điện có công suất không đổi $\mathit{P},$ phễu B không được gia nhiệt. Khối lượng nước thu được từ hai phễu lần lượt là $\mathit{M}$ và $\mathit{m}$ ($\mathit{M}\mathit{>}\mathit{m}$). Giả sử nhiệt từ môi trường truyền vào hai phễu như nhau; bỏ qua nhiệt làm nóng dụng cụ và hao phí điện, toàn bộ điện năng của thiết bị dùng để làm tan nước đá.
+Hình: de/hinh/thithu-so-hung-yen-0223-h2.png
+a) Khối lượng nước đá tan thêm trong phễu A là do thiết bị điện là $\mathit{M}.$ (S)
+b) Điện năng thiết bị cung cấp trong thời gian $\mathit{t}$ là $\mathit{P}\mathit{\cdot}\text{ }\mathit{t}.$ (Đ)
+c) Nhiệt độ của nước đá đang nóng chảy trong phễu B cao hơn nhiệt độ của nước đá đang tan trong phễu A. (S)
+d) Nhiệt nóng chảy riêng của nước đá được xác định bằng $\mathit{\lambda}\mathit{=}\frac{\mathit{P}\mathit{\cdot}\text{ }\mathit{t}}{\mathit{M}\mathit{-}\mathit{m}}.$ (Đ)
+Lời giải: a) Sai: Phễu B thu được $\mathit{m}$ nước tan do nhiệt môi trường. Phễu A nhận cùng lượng nhiệt từ môi trường, nên phần nước đá tan thêm do thiết bị điện có khối lượng $\mathit{M}\mathit{-}\mathit{m},$ không phải $\mathit{M}.$
+b) Đúng: Thiết bị có công suất không đổi $\mathit{P},$ hoạt động trong thời gian $\mathit{t},$ nên điện năng cung cấp là $\mathit{E}\mathit{=}\mathit{P}\mathit{t}.$
+c) Sai: Nước đá ở cả hai phễu đều đang nóng chảy nên cùng có nhiệt độ $0\text{~}\text{°C}.$ Gia nhiệt làm tăng tốc độ tan, không làm tăng nhiệt độ của nước đá đang nóng chảy.
+d) Đúng: Viết cân bằng năng lượng cho từng phễu, gọi nhiệt môi trường truyền vào mỗi phễu là $\mathit{Q}_{0}\text{:}$
+$\mathit{P}\mathit{t}\mathit{+}\mathit{Q}_{0}\mathit{=}\mathit{M}\mathit{\lambda}\mathit{,}\text{\quad}\text{ }\mathit{Q}_{0}\mathit{=}\mathit{m}\mathit{\lambda}\mathit{.}$
+Lấy hai phương trình trừ nhau được $\mathit{P}\mathit{t}\mathit{=}\mathit{(}\mathit{M}\mathit{-}\mathit{m}\mathit{)}\mathit{\lambda},$ do đó:
+$\mathit{\lambda}\mathit{=}\frac{\mathit{P}\mathit{t}}{\mathit{M}\mathit{-}\mathit{m}}\mathit{.}$
+
+Câu 3. Năm 1845, nhà bác học Prescott Joule đã tiến hành thí nghiệm như hình vẽ. Hai quả nặng $\mathit{m}_{1}$ và $\mathit{m}_{2}$ hạ xuống làm cánh quạt khuấy nước trong một bình cách nhiệt. Bỏ qua nhiệt dung của bình và cánh quạt.
+*Cánh quạt*
+Hình: de/hinh/thithu-so-hung-yen-0223-h3.png
+a) Nhiệt độ của nước trong bình tăng lên chứng tỏ nội năng của nước tăng. (Đ)
+b) Bằng mô hình thí nghiệm này ta cũng có thể làm giảm nội năng của nước ở trong bình. (S)
+c) Nếu bỏ qua ma sát tại trục, sự thay đổi động năng của hệ cơ và trao đổi nhiệt với môi trường thì độ giảm thế năng trọng trường của hai quả nặng bằng độ tăng nội năng của nước. (Đ)
+d) Mỗi quả nặng có khối lượng $1,0\text{~}\text{kg}$ hạ xuống $0,50\text{~}\text{m}$ với tốc độ gần như không đổi. Lấy $\mathit{g}\mathit{=}9,8\text{~}\text{m/s}^{2}.$ Nếu nhiệt lượng $0,8\text{~}\text{J}$ truyền từ nước ra môi trường và bỏ qua hao phí khác thì độ tăng nội năng của nước là $9,8\text{~}\text{J}.$ (S)
+Lời giải: a) Đúng: Nước không chuyển thể; nhiệt độ tăng cho thấy động năng chuyển động nhiệt trung bình của các phân tử tăng, nên nội năng của nước tăng.
+b) Sai: Trong mô hình này, các quả nặng hạ xuống làm cánh quạt thực hiện công lên nước. Công khuấy chuyển thành nội năng, làm nước nóng lên; mô hình không làm giảm nội năng của nước.
+c) Đúng: Khi không có hao phí và có thể bỏ qua thay đổi động năng của hệ cơ, toàn bộ phần thế năng trọng trường giảm của hai quả nặng chuyển thành nội năng của nước:
+$\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{(}\mathit{m}_{1}\mathit{+}\mathit{m}_{2}\mathit{)}\mathit{g}\mathit{h}\mathit{.}$
+d) Sai: Hai quả nặng chuyển động gần như đều nên công truyền cho nước bằng độ giảm thế năng:
+$\mathit{A}\mathit{=}\mathit{(}\mathit{m}_{1}\mathit{+}\mathit{m}_{2}\mathit{)}\mathit{g}\mathit{h}\mathit{=}2\mathit{\cdot}1,0\mathit{\cdot}9,8\mathit{\cdot}0,50\mathit{=}9,8\text{~}\text{J}\mathit{.}$
+Nước tỏa ra môi trường $0,8\text{~}\text{J},$ nên $\mathit{Q}\mathit{=}\mathit{-}0,8\text{~}\text{J}.$ Theo nguyên lí I nhiệt động lực học:
+$\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{A}\mathit{+}\mathit{Q}\mathit{=}9,8\mathit{-}0,8\mathit{=}9,0\text{~}\text{J}\mathit{.}$
+Vì vậy độ tăng nội năng là $9,0\text{~}\text{J},$ không phải $9,8\text{~}\text{J}.$
+
+Câu 4. Người ta đun một hỗn hợp gồm $\mathit{m}$ (kg) một chất rắn X dễ nóng chảy, có nhiệt độ sôi khoảng $357\text{~}\text{°C}$ và $\mathit{m}$ (kg) nước đá trong một nhiệt lượng kế cách nhiệt nhờ một dây đun điện có công suất không đổi. Nhiệt độ ban đầu của hỗn hợp này là $\mathit{-}45\text{~}\text{°C}.$ Cho đồ thị biểu diễn sự phụ thuộc nhiệt độ của hỗn hợp theo thời gian như hình vẽ. Biết nhiệt dung riêng của nước đá là $2100\text{~}\text{J/(kg·K)},$ của chất rắn X ở trạng thái rắn là $140\text{~}\text{J/(kg·K)}.$ Bỏ qua sự trao đổi nhiệt với nhiệt lượng kế và môi trường xung quanh.
+Hình: de/hinh/thithu-so-hung-yen-0223-h4.png
+a) Nhiệt độ nóng chảy của chất rắn X là $\mathit{-}38,83\text{~}\text{°C}.$ (Đ)
+b) Ở thời điểm $\mathit{T}_{2}$ phút, chất X đang hóa hơi. (S)
+c) Trong khoảng thời gian từ $\mathit{T}\mathit{=}15$ phút đến $\mathit{T}\mathit{\prime}\mathit{=}27,4$ phút, nhiệt độ của nước đá không đổi. (Đ)
+d) Nhiệt nóng chảy riêng của chất rắn X bằng $11,45\mathit{\cdot}10^{3}\text{~}\text{J/kg}.$ (S)
+Lời giải: a) Đúng: Đoạn AB nằm ngang ở $\mathit{-}38,83\text{~}\text{°C}$ thể hiện chất X đang nóng chảy. Nước đá chỉ nóng chảy ở $0\text{~}\text{°C},$ nên nhiệt độ nóng chảy của X là $\mathit{-}38,83\text{~}\text{°C}.$
+b) Sai: Tại $\mathit{T}_{2},$ hỗn hợp ở đoạn nằm ngang ứng với $0\text{~}\text{°C}\text{:}$ nước đá đang nóng chảy, còn X đã ở thể lỏng. X chưa đạt nhiệt độ sôi khoảng $357\text{~}\text{°C}$ nên không đang hóa hơi.
+c) Đúng: Từ phút 15 đến phút 27,4, đồ thị là đoạn AB nằm ngang. Trong suốt quá trình X nóng chảy, nhiệt độ chung của hỗn hợp và của nước đá đều giữ ở $\mathit{-}38,83\text{~}\text{°C}.$
+d) Sai: Trong 15 phút đầu, cả X rắn và nước đá cùng tăng nhiệt độ từ $\mathit{-}45\text{~}\text{°C}$ lên $\mathit{-}38,83\text{~}\text{°C}.$ Mỗi chất có khối lượng $\mathit{m},$ nên:
+$\mathit{P}\mathit{\cdot}15\mathit{\cdot}60\mathit{=}\mathit{m}\mathit{(}140\mathit{+}2100\mathit{)}\mathit{\lbrack}\mathit{-}38,83\mathit{-}\mathit{(}\mathit{-}45\mathit{)}\mathit{\rbrack}\mathit{.}$
+Trong đoạn AB, nhiệt độ không đổi; nhiệt lượng cung cấp chỉ dùng để làm nóng chảy X:
+$\mathit{P}\mathit{(}27,4\mathit{-}15\mathit{)}\mathit{\cdot}60\mathit{=}\mathit{m}\mathit{\lambda}_{\mathit{X}}\mathit{.}$
+Chia phương trình thứ hai cho phương trình thứ nhất để khử P và m:
+$\mathit{\lambda}_{\mathit{X}}\mathit{=}\frac{\mathit{(}140\mathit{+}2100\mathit{)}\mathit{\cdot}6,17\mathit{\cdot}\mathit{(}27,4\mathit{-}15\mathit{)}}{15}$
+$\mathit{\lambda}_{\mathit{X}}\mathit{=}11425,1946\mathit{\ldots}\text{~}\text{J/kg}\mathit{\approx}11,43\mathit{\times}10^{3}\text{~}\text{J/kg}\mathit{.}$
+Kết quả không bằng $11,45\mathit{\times}10^{3}\text{~}\text{J/kg}$ như nhận định.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Có 2 lít nước ở nhiệt độ ban đầu $30\text{~}\text{°C}.$ Người ta cung cấp nhiệt để đun nước đến $100\text{~}\text{°C}$ rồi làm hóa hơi hoàn toàn 20% khối lượng nước ban đầu ở nhiệt độ này. Biết khối lượng riêng của nước là $1000\text{~}\text{kg/m}^{3},$ nhiệt dung riêng của nước là $4200\text{~}\text{J/(kg·K)}$ và nhiệt hóa hơi riêng của nước là $2,3\mathit{\times}10^{6}\text{~}\text{J/kg}.$ Bỏ qua sự trao đổi nhiệt với môi trường và dụng cụ chứa. Tổng nhiệt lượng cần cung cấp bằng bao nhiêu kilôjun (kJ)?
+Đáp án: 1508
+Lời giải: Đổi $\mathit{V}\mathit{=}2\text{~}\text{L}\mathit{=}2\mathit{\times}10^{\mathit{-}3}\text{~}\text{m}^{3}.$ Khối lượng nước ban đầu và khối lượng cần hóa hơi:
+$\mathit{m}\mathit{=}\mathit{\rho}\text{ }\mathit{V}\mathit{=}1000\mathit{\cdot}2\mathit{\times}10^{\mathit{-}3}\mathit{=}2\text{~}\text{kg}\mathit{,}\text{\quad}\text{ }\mathit{m}_{\mathit{h}}\mathit{=}0,20\mathit{m}\mathit{=}0,4\text{~}\text{kg}\mathit{.}$
+Giai đoạn 1: đun toàn bộ nước từ $30\text{~}\text{°C}$ lên $100\text{~}\text{°C}\text{:}$
+$\mathit{Q}_{1}\mathit{=}\mathit{m}\mathit{c}\mathit{\Delta}\text{ }\mathit{t}\mathit{=}2\mathit{\cdot}4200\mathit{\cdot}\mathit{(}100\mathit{-}30\mathit{)}\mathit{=}588000\text{~}\text{J}\mathit{.}$
+Giai đoạn 2: hóa hơi $0,4\text{~}\text{kg}$ nước ở $100\text{~}\text{°C}\text{:}$
+$\mathit{Q}_{2}\mathit{=}\mathit{m}_{\mathit{h}}\mathit{L}\mathit{=}0,4\mathit{\cdot}2,3\mathit{\times}10^{6}\mathit{=}920000\text{~}\text{J}\mathit{.}$
+Tổng nhiệt lượng cần cung cấp:
+$\mathit{Q}\mathit{=}\mathit{Q}_{1}\mathit{+}\mathit{Q}_{2}\mathit{=}1508000\text{~}\text{J}\mathit{=}1508\text{~}\text{kJ}\mathit{.}$
+Đáp số: $1508\text{~}\text{kJ}.$
+
+Câu 2. Một lượng khí chứa trong xilanh nhận công $500\text{~}\text{J}$ do ngoại lực thực hiện khi nén khí. Trong quá trình đó, lượng khí truyền cho môi trường xung quanh nhiệt lượng $200\text{~}\text{J}.$ Độ biến thiên nội năng của lượng khí bằng bao nhiêu jun (J)?
+Đáp án: 300
+Lời giải: Quy ước công khí nhận và nhiệt lượng khí nhận mang dấu dương. Khí nhận công nên $\mathit{A}\mathit{=}500\text{~}\text{J}\text{;}$ khí truyền nhiệt ra ngoài nên $\mathit{Q}\mathit{=}\mathit{-}200\text{~}\text{J}.$
+Áp dụng nguyên lí I nhiệt động lực học:
+$\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{A}\mathit{+}\mathit{Q}\mathit{=}500\mathit{+}\mathit{(}\mathit{-}200\mathit{)}\mathit{=}300\text{~}\text{J}\mathit{.}$
+Nội năng của lượng khí tăng.
+Đáp số: $300\text{~}\text{J}.$
+
+Câu 3. Một khối nước đá $0,50\text{~}\text{kg}$ ở $0\text{~}\text{°C}$ nhận $204\text{~}\text{kJ}$ nhiệt lượng. Sau quá trình này, toàn bộ nước đá đã tan và nước thu được có nhiệt độ cao hơn $0\text{~}\text{°C}.$ Biết nhiệt nóng chảy riêng của nước đá là $3,4\mathit{\times}10^{5}\text{~}\text{J/kg},$ nhiệt dung riêng của nước là $4200\text{~}\text{J/(kg·K)}.$ Bỏ qua hao phí. Nhiệt độ cuối cùng của nước bằng bao nhiêu $\text{°C}\text{?}$ (Kết quả làm tròn đến hàng đơn vị)
+Đáp án: 16
+Lời giải: Nhiệt lượng nhận được dùng để làm tan hết nước đá, sau đó làm nóng lượng nước tạo thành.
+$\mathit{Q}_{\mathit{n}\mathit{c}}\mathit{=}\mathit{m}\mathit{\lambda}\mathit{=}0,50\mathit{\cdot}3,4\mathit{\times}10^{5}\mathit{=}170000\text{~}\text{J}\mathit{.}$
+Phần nhiệt lượng còn lại làm nước nóng lên từ $0\text{~}\text{°C}\text{:}$
+$\mathit{Q}_{\mathit{t}}\mathit{=}204000\mathit{-}170000\mathit{=}34000\text{~}\text{J}\mathit{.}$
+$\mathit{Q}_{\mathit{t}}\mathit{=}\mathit{m}\mathit{c}\mathit{(}\mathit{t}\mathit{-}0\mathit{)}\text{~}\mathit{\Rightarrow}\text{~}\mathit{t}\mathit{=}\frac{34000}{0,50\mathit{\cdot}4200}\mathit{=}16,190476\mathit{\ldots}\text{~}\text{°C}\mathit{.}$
+Làm tròn đến hàng đơn vị theo yêu cầu của đề.
+Đáp số: $16\text{~}\text{°C}.$
+
+Câu 4. Một bếp điện có công suất hữu ích không đổi $750\text{~}\text{W}$ nung nóng $1,8\text{~}\text{kg}$ chất rắn kết tinh X. Nhiệt độ chất tăng từ $60\text{~}\text{°C}$ đến $80\text{~}\text{°C}$ trong 6 phút đầu, giữ không đổi ở $80\text{~}\text{°C}$ từ phút thứ 6 đến phút thứ 12 khi chất nóng chảy hoàn toàn, sau đó tăng trở lại. Bỏ qua hao phí nhiệt. Nhiệt nóng chảy riêng của X bằng bao nhiêu kJ/kg?
+Đáp án: 150
+Lời giải: Chất nóng chảy ở $80\text{~}\text{°C}$ trong khoảng từ phút thứ 6 đến phút thứ 12. Thời gian nóng chảy là:
+$\mathit{\Delta}\mathit{\tau}\mathit{=}\mathit{(}12\mathit{-}6\mathit{)}\mathit{\cdot}60\mathit{=}360\text{~}\text{s}\mathit{.}$
+Trong khoảng này, toàn bộ nhiệt lượng hữu ích dùng để nóng chảy chất X:
+$\mathit{m}\mathit{\lambda}\mathit{=}\mathit{P}\mathit{\Delta}\mathit{\tau}\text{~}\mathit{\Rightarrow}\text{~}\mathit{\lambda}\mathit{=}\frac{\mathit{P}\mathit{\Delta}\mathit{\tau}}{\mathit{m}}\mathit{.}$
+$\mathit{\lambda}\mathit{=}\frac{750\mathit{\cdot}360}{1,8}\mathit{=}150000\text{~}\text{J/kg}\mathit{=}150\text{~}\text{kJ/kg}\mathit{.}$
+Đáp số: $150\text{~}\text{kJ/kg}.$
+
+Câu 5. Một mẫu kim loại có khối lượng $210\text{~}\text{g}$ và nhiệt độ ban đầu $30,5\text{~}\text{°C}$ được thả vào bình cách nhiệt chứa $410\text{~}\text{g}$ nước ở $50,1\text{~}\text{°C}.$ Khi hệ đạt cân bằng nhiệt, nhiệt độ chung là $48,2\text{~}\text{°C}.$ Biết nhiệt dung riêng của nước là $4180\text{~}\text{J/(kg·K)}.$ Bỏ qua sự trao đổi nhiệt với thành bình và môi trường xung quanh. Nhiệt dung riêng của kim loại bằng bao nhiêu $\text{J/(kg·K)}\text{?}$ (Kết quả làm tròn đến hàng đơn vị)
+Đáp án: 876
+Lời giải: Đổi khối lượng kim loại $\mathit{m}_{\mathit{k}}\mathit{=}0,210\text{~}\text{kg}$ và khối lượng nước $\mathit{m}_{\mathit{n}}\mathit{=}0,410\text{~}\text{kg}.$ Nước nóng hơn kim loại nên nước tỏa nhiệt, kim loại thu nhiệt.
+Bỏ qua nhiệt lượng trao đổi với bình và môi trường, ta có:
+$\mathit{m}_{\mathit{n}}\mathit{c}_{\mathit{n}}\mathit{(}50,1\mathit{-}48,2\mathit{)}\mathit{=}\mathit{m}_{\mathit{k}}\mathit{c}_{\mathit{k}}\mathit{(}48,2\mathit{-}30,5\mathit{)}\mathit{.}$
+$\mathit{c}_{\mathit{k}}\mathit{=}\frac{0,410\mathit{\cdot}4180\mathit{\cdot}\mathit{(}50,1\mathit{-}48,2\mathit{)}}{0,210\mathit{\cdot}\mathit{(}48,2\mathit{-}30,5\mathit{)}}$
+$\mathit{c}_{\mathit{k}}\mathit{=}\frac{3256,22}{3,717}\mathit{=}876,034436\mathit{\ldots}\text{~}\text{J/(kg·K)}\mathit{.}$
+Làm tròn đến hàng đơn vị theo yêu cầu của đề.
+Đáp số: $876\text{~}\text{J/(kg·K)}.$
+
+Câu 6. Một bộ đun điện hoạt động với hiệu điện thế không đổi $12\text{~}\text{V}$ được dùng để đun nóng $200\text{~}\text{g}$ nước từ $30\text{~}\text{°C}$ lên $50\text{~}\text{°C}$ trong thời gian 10 phút. Biết nhiệt dung riêng của nước là $4200\text{~}\text{J/(kg·K)}.$ Giả sử toàn bộ điện năng tiêu thụ của bộ đun được dùng để làm nóng nước. Cường độ dòng điện chạy qua bộ đun bằng bao nhiêu ampe (A)? (Kết quả làm tròn đến hàng phần mười)
+Đáp án: 2,3
+Lời giải: Đổi $\mathit{m}\mathit{=}200\text{~}\text{g}\mathit{=}0,200\text{~}\text{kg}$ và thời gian đun $\mathit{\tau}\mathit{=}10\mathit{\cdot}60\mathit{=}600\text{~}\text{s}.$ Nhiệt lượng làm nóng nước:
+$\mathit{Q}\mathit{=}\mathit{m}\mathit{c}\mathit{\Delta}\text{ }\mathit{t}\mathit{=}0,200\mathit{\cdot}4200\mathit{\cdot}\mathit{(}50\mathit{-}30\mathit{)}\mathit{=}16800\text{~}\text{J}\mathit{.}$
+Toàn bộ điện năng chuyển thành nhiệt làm nóng nước, nên $\mathit{U}\mathit{I}\mathit{\tau}\mathit{=}\mathit{Q}\text{:}$
+$\mathit{I}\mathit{=}\frac{\mathit{Q}}{\mathit{U}\mathit{\tau}}\mathit{=}\frac{16800}{12\mathit{\cdot}600}\mathit{=}2,333333\mathit{\ldots}\text{~}\text{A}\mathit{.}$
+Làm tròn đến hàng phần mười theo yêu cầu của đề.
+Đáp số: $2,3\text{~}\text{A}.$

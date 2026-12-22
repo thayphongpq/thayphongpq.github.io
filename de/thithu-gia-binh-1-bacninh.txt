@@ -1,0 +1,228 @@
+Trường THPT Gia Bình số 1 - Bắc Ninh
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Biết nhiệt hóa hơi riêng của nước ở 100 °C là $2,26 \cdot 10^{6}\text{ }\text{J/kg}$. Nhiệt lượng cần thiết để chuyển 2,5 kg nước ở 100 °C thành hơi hoàn toàn là
+*A. 5650 kJ.
+B. 904 kJ.
+C. 904 J.
+D. 5650 J.
+Lời giải: Nước đã ở nhiệt độ sôi nên nhiệt nhận vào chỉ dùng cho hóa hơi:
+$$Q = mL = 2,5 \cdot 2,26 \cdot 10^{6} = 5,65 \cdot 10^{6}\ \text{J} = 5650\ \text{kJ}.$$
+
+Câu 2. Theo Định luật I của Nhiệt động lực học, mối liên hệ giữa công, nhiệt lượng và độ biến thiên nội năng được biểu diễn bằng biểu thức nào?
+A. $U = A - Q$.
+*B. $\Delta U = A + Q$.
+C. $U = A + Q$.
+D. $\Delta U = A - Q$.
+Lời giải: Với quy ước công và nhiệt lượng hệ nhận mang dấu dương, định luật I là $\Delta U = A + Q.$ Vế trái phải là độ biến thiên nội năng, không phải nội năng U.
+
+Câu 3. Nội năng của khối khí giảm 15 J khi truyền cho khối khí một nhiệt lượng 35 J. Khi đó, khối khí đã
+A. thực hiện công là 20 J.
+B. nhận công là 50 J.
+C. nhận công là 20 J.
+*D. thực hiện công là 50 J.
+Lời giải: Khí giảm nội năng nên $\Delta U = - 15\ \text{J};$ khí nhận nhiệt nên $Q = + 35\ \text{J}.$ Suy ra:
+$$A = \Delta U - Q = - 15 - 35 = - 50\ \text{J}.$$
+Công nhận âm nghĩa là khí thực hiện công 50 J ra ngoài, chọn D.
+
+Câu 4. Một vật làm lạnh từ 20 °C xuống 10 °C. Quá trình làm lạnh đó, nhiệt độ của vật trong thang nhiệt độ Kelvin đã giảm
+*A. 10 K.
+B. 30 K.
+C. 293 K.
+D. 283 K.
+Lời giải: Độ giảm nhiệt độ có cùng trị số theo thang Celsius và kelvin: $\Delta T = 20 - 10 = 10\ \text{K}.$
+
+Câu 5. Trong hệ đơn vị SI, đơn vị của nhiệt hóa hơi riêng là
+*A. J/kg.
+B. J/(kg.K).
+C. J/K.
+D. J/°C.
+Lời giải: Từ $L = Q/m,$ đơn vị SI của nhiệt hóa hơi riêng là J/kg.
+
+Câu 6. Hình bên là các dụng cụ dùng trong thí nghiệm xác định nhiệt nóng chảy riêng của nước đá. Dụng cụ số (1) là
+Hình: de/hinh/thithu-gia-binh-1-bacninh-h1.png
+A. Bộ đo công suất nguồn điện.
+B. Cân điện tử.
+C. Nhiệt kế điện tử.
+*D. Biến thế nguồn.
+Lời giải: Bộ phận (1) là biến thế nguồn, dùng cấp điện cho dây đốt. Bộ phận đo công suất mang số (2), cân điện tử mang số (5).
+
+Câu 7. Nhiệt nóng chảy riêng của đồng là $1,8 \cdot 10^{5}\text{ }\text{J/kg}$. Câu nào dưới đây là đúng?
+*A. Mỗi kilogam đồng cần thu nhiệt lượng $1,8 \cdot 10^{5}\text{ }\text{J}$ để hóa lỏng hoàn toàn ở nhiệt độ nóng chảy.
+B. Mỗi kilogam đồng tỏa ra nhiệt lượng $1,8 \cdot 10^{5}\text{ }\text{J}$ khi hóa lỏng hoàn toàn.
+C. Khối đồng cần thu nhiệt lượng $1,8 \cdot 10^{5}\text{ }\text{J}$ để hóa lỏng.
+D. Khối đồng sẽ tỏa ra nhiệt lượng $1,8 \cdot 10^{5}\text{ }\text{J}$ khi nóng chảy hoàn toàn.
+Lời giải: $\lambda = 1,8 \cdot 10^{5}\ \text{J/kg}$ nghĩa là mỗi kilôgam đồng đã ở nhiệt độ nóng chảy cần thu nhiệt lượng này để chuyển hoàn toàn sang thể lỏng.
+
+Câu 8. Quá trình chuyển từ thể khí sang thể rắn của các chất được gọi là
+*A. sự ngưng kết.
+B. thăng hoa.
+C. sự ngưng tụ.
+D. sự đông đặc.
+Lời giải: Sự chuyển trực tiếp từ thể khí sang thể rắn gọi là sự ngưng kết. Quá trình ngược lại, rắn chuyển trực tiếp sang khí, là sự thăng hoa.
+
+Câu 9. Nhiệt lượng cần cung cấp cho một lượng chất lỏng có khối lượng m hóa hơi hoàn toàn ở một nhiệt độ xác định là Q. Nhiệt hóa hơi riêng L của chất lỏng này được xác định bằng công thức
+A. $L = \frac{Q}{2m}$.
+*B. $L = \frac{Q}{m}$.
+C. $L = mQ^{2}$.
+D. $L = Qm$.
+Lời giải: Tại nhiệt độ hóa hơi đang xét, $Q = mL,$ do đó $L = Q/m.$
+
+Câu 10. Nhiệt độ không tuyệt đối (0 K) là nhiệt độ mà tại đó các phân tử có
+A. động năng chuyển động nhiệt cực đại và thế năng tương tác giữa chúng là bằng không.
+B. động năng chuyển động nhiệt bằng không và thế năng tương tác giữa chúng là cực đại.
+*C. động năng chuyển động nhiệt bằng không và thế năng tương tác giữa chúng là tối thiểu.
+D. động năng chuyển động nhiệt cực đại và thế năng tương tác giữa chúng là cực đại.
+Lời giải: Theo mô hình phổ thông, ở 0 K, động năng chuyển động nhiệt được xem là bằng không và thế năng tương tác của hệ ở mức tối thiểu. Chọn C trong mô hình này.
+
+Câu 11. Sau khi giặt xong, quần áo ướt được phơi khô ngoài trời nắng. Quần áo khô được là nhờ hiện tượng
+A. ngưng tụ.
+B. đông đặc.
+*C. bay hơi.
+D. thăng hoa.
+Lời giải: Nước bám trong vải bay hơi vào không khí làm lượng nước trong quần áo giảm dần, nhờ đó quần áo khô.
+
+Câu 12. Một học sinh sử dụng bộ thiết bị như Hình (1) để so sánh năng lượng nhiệt cần thiết làm nóng những khối vật liệu khác nhau bởi cùng một nguồn nhiệt và được đặt trong cùng một môi trường. Mỗi khối có khối lượng bằng nhau và có nhiệt độ ban đầu là 20 °C. Học sinh đó tiến hành đo thời gian cần thiết để nhiệt độ của mỗi khối vật liệu tăng lên thêm 5 °C. Kết quả được biểu diễn trên Hình (2). Vật liệu nào có nhiệt dung riêng lớn nhất?
+Hình: de/hinh/thithu-gia-binh-1-bacninh-h2.png
+A. Đồng.
+B. Sắt.
+C. Thiếc.
+*D. Bê tông.
+Lời giải: Cùng khối lượng m, cùng mức tăng nhiệt độ 5 °C và cùng nguồn nhiệt, $P\tau = mc\Delta T$ nên c tỉ lệ với thời gian đun.
+Trên biểu đồ, bê tông cần thời gian dài nhất (khoảng 150 s), nên có nhiệt dung riêng lớn nhất. Chọn D.
+
+Câu 13. Trong các tính chất sau, tính chất nào không phải của chất khí?
+*A. Có thể tích và hình dạng riêng xác định.
+B. Chiếm toàn bộ thể tích của bình chứa.
+C. Thể tích giảm đáng kể khi tăng áp suất.
+D. Tác dụng lực lên mọi phần diện tích bình chứa.
+Lời giải: Chất khí không có hình dạng và thể tích riêng xác định; nó chiếm toàn bộ thể tích bình chứa. Vì câu hỏi yêu cầu chọn tính chất không phải của chất khí, chọn A.
+
+Câu 14. Cho biết nhiệt dung riêng của nước là 4180 J/(kg.K) và nhiệt hóa hơi riêng của nước là $2,3 \cdot 10^{6}\text{ }\text{J/kg}$. Nhiệt lượng cần thiết để cung cấp cho 10 kg nước ở 25 °C chuyển thành hơi hoàn toàn ở 100 °C là
+A. 18450 kJ.
+*B. 26135 kJ.
+C. 804500 kJ.
+D. 84500 kJ.
+Lời giải: Nhiệt cần cung cấp gồm hai phần: làm nóng nước từ 25 °C lên 100 °C và hóa hơi hoàn toàn ở 100 °C.
+$$Q = mc\Delta T + mL = 10 \cdot 4180 \cdot 75 + 10 \cdot 2,3 \cdot 10^{6}$$
+$$Q = 26135000\ \text{J} = 26135\ \text{kJ}.$$
+
+Câu 15. Theo biểu thức của Định luật I Nhiệt động lực học $\Delta U = A + Q$, quy ước dấu nào sau đây thích hợp cho trường hợp hệ nhận công, truyền nhiệt?
+A. $A < 0$, $Q > 0$.
+B. $A > 0$, $Q > 0$.
+*C. $A > 0$, $Q < 0$.
+D. $A < 0$, $Q < 0$.
+Lời giải: Trong $\Delta U = A + Q,$ hệ nhận công có $A > 0,$ truyền nhiệt ra ngoài có $Q < 0.$
+
+Câu 16. Gọi Q là nhiệt lượng cần thiết để làm một lượng chất có khối lượng m chuyển hoàn toàn từ thể rắn sang thể lỏng ở nhiệt độ nóng chảy. Công thức xác định nhiệt nóng chảy riêng λ của chất này ở nhiệt độ nóng chảy đó là
+A. $\lambda = \frac{Q}{2m}$.
+B. $\lambda = \frac{m}{Q}$.
+*C. $\lambda = \frac{Q}{m}$.
+D. $\lambda = \frac{2Q}{m}$.
+Lời giải: Ở nhiệt độ nóng chảy, $Q = m\lambda.$ Suy ra $\lambda = Q/m,$ chọn C.
+
+Câu 17. Nhiệt kế nào sau đây hoạt động dựa trên hiện tượng dãn nở vì nhiệt của chất lỏng?
+A. Nhiệt kế điện tử.
+B. Nhiệt kế kim loại.
+*C. Nhiệt kế thủy ngân.
+D. Nhiệt kế hồng ngoại.
+Lời giải: Thủy ngân nở vì nhiệt làm độ cao cột thủy ngân trong ống mao dẫn thay đổi; nhờ đó nhiệt kế chỉ nhiệt độ.
+
+Câu 18. Đặc điểm nào sau đây không phải đặc điểm của chất khí?
+A. Nhiệt độ càng cao thì các phân tử chuyển động càng nhanh.
+B. Lực tương tác giữa các phân tử rất nhỏ.
+*C. Các phân tử sắp xếp một cách có trật tự.
+D. Các phân tử chuyển động hỗn loạn, không ngừng.
+Lời giải: Các phân tử khí chuyển động hỗn loạn, không ngừng, không sắp xếp có trật tự như cấu trúc tinh thể. Vì cần chọn đặc điểm không phải của chất khí, chọn C.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi nói về tính chất của chất khí?
+a) Bành trướng là chiếm một phần thể tích của bình chứa. (S)
+b) Chất khí có khối lượng riêng nhỏ so với chất rắn và lớn hơn so với chất lỏng. (S)
+c) Chất khí có tính dễ nén. (Đ)
+d) Khi áp suất tác dụng lên một lượng khí tăng thì thể tích của khí có thể giảm đáng kể. (Đ)
+Lời giải: a) Sai: Bành trướng nghĩa là khí lan ra và chiếm toàn bộ thể tích có thể chứa nó, không chỉ một phần thể tích bình.
+b) Sai: Ở các điều kiện thông thường đang xét, chất khí có khối lượng riêng nhỏ hơn nhiều so với chất rắn và chất lỏng.
+c) Đúng: Khoảng cách giữa các phân tử khí lớn nên có thể làm giảm thể tích của khí đáng kể bằng cách nén.
+d) Đúng: Tăng áp suất tác dụng có thể làm khí bị nén và thể tích giảm đáng kể; đây là biểu hiện của tính dễ nén.
+
+Câu 2. Cho đồ thị biểu diễn sự thay đổi nhiệt độ của nước đá theo thời gian đun như hình bên. Biết nhiệt độ nóng chảy của nước đá là 0 °C, nhiệt độ sôi của nước là 100 °C.
+Hình: de/hinh/thithu-gia-binh-1-bacninh-h3.png
+a) Từ phút 25 đến phút 30 xảy ra quá trình sôi. (Đ)
+b) Từ phút 0 đến phút 5 nước ở thể rắn. (Đ)
+c) Từ phút thứ 10 đến phút thứ 25 nước ở thể lỏng và rắn. (S)
+d) Từ phút 5 đến phút 10 xảy ra quá trình nóng chảy. (Đ)
+Lời giải: a) Đúng: Đoạn từ phút 25 đến phút 30 nằm ngang ở 100 °C, là giai đoạn nước sôi.
+b) Đúng: Từ phút 0 đến phút 5, nhiệt độ tăng từ −10 °C lên 0 °C: nước đá được làm nóng khi còn ở thể rắn. Mốc phút 5 là lúc bắt đầu nóng chảy.
+c) Sai: Từ phút 10 đến phút 25, đá đã tan hết; nước lỏng tăng nhiệt độ từ 0 °C đến 100 °C. Không còn hỗn hợp rắn--lỏng trong giai đoạn này.
+d) Đúng: Từ phút 5 đến phút 10, nhiệt độ giữ ở 0 °C trong khi vẫn được đun: nước đá đang nóng chảy.
+
+Câu 3. Có hai cốc nước A và B chứa cùng một lượng nước ở nhiệt độ phòng. Người ta nhúng cốc A vào một bình chứa nước nóng và thả một viên nước đá vào cốc B.
+a) Khi nhiệt độ nước ở cốc A là $t_{1} = \text{65 }\text{°C}$ (theo thang nhiệt độ Celsius) thì trong thang nhiệt độ Kelvin, nhiệt độ này là 338 K. (Đ)
+b) Nhiệt độ nước ở cốc B giảm vì nhận nhiệt lượng từ nước đá. (S)
+c) Nhiệt lượng không thể tự truyền từ nước ở cốc A vào nước ở bình chứa nó. (Đ)
+d) Cốc A nhận nhiệt lượng từ nước ở bình, và nhiệt độ nước trong cốc tăng lên. (Đ)
+Lời giải: a) Đúng: $T = t + 273 = 65 + 273 = 338\ \text{K}.$
+b) Sai: Nước ở cốc B truyền nhiệt cho đá để đá nóng lên hoặc tan; vì mất nhiệt nên nhiệt độ nước giảm.
+c) Đúng: Nước trong bình ngoài nóng hơn nước cốc A. Nhiệt tự truyền từ bình ngoài vào cốc A, không tự truyền theo chiều ngược lại; khi cân bằng thì không có truyền nhiệt ròng.
+d) Đúng: Cốc A nhận nhiệt từ nước nóng xung quanh, vì thế nước trong cốc nóng lên cho đến khi tiến tới cân bằng nhiệt.
+
+Câu 4. Năm 1845, nhà bác học Prescott Joule đã tiến hành thí nghiệm như hình bên. Trong mô hình thí nghiệm của ông, bình nhiệt lượng kế cách nhiệt tốt, các quả nặng chuyển động dưới tác dụng của trọng lực làm cho các cánh quạt khuấy nước trong bình, dẫn đến nhiệt độ nước trong bình tăng lên, bỏ qua nhiệt dung của bình và các cánh quạt.
+Hình: de/hinh/thithu-gia-binh-1-bacninh-h4.png
+a) Nhiệt độ của nước trong bình tăng lên chứng tỏ nội năng của nước tăng. (Đ)
+b) Nếu bỏ qua ma sát ở các ổ trục ròng rọc, và sự mất nhiệt ra môi trường thì tổng độ giảm cơ năng của $m_{1}$ và $m_{2}$ bằng độ biến thiên nội năng của nước ở trong bình. (Đ)
+c) Bằng mô hình thí nghiệm này ta có thể làm giảm nội năng của nước ở trong bình. (S)
+d) Mỗi quả nặng có khối lượng 2 kg, được thả rơi từ độ cao 45 cm, các quả nặng rơi đều với tốc độ rất nhỏ, lấy $g = \text{9,8 }\text{m/s}^{2}$. Thực tế các thiết bị không hoàn toàn cách nhiệt nên kể từ lúc thả đến lúc các quả nặng chạm đất, có nhiệt lượng 0,6 J truyền từ nước ra môi trường. Độ tăng nội năng của nước trong quá trình trên là 17,4 J. (S)
+Lời giải: a) Đúng: Nước vẫn ở thể lỏng; nhiệt độ tăng biểu thị động năng chuyển động nhiệt tăng, do đó nội năng tăng.
+b) Đúng: Khi không có hao phí, không tính năng lượng tích trữ của cơ cấu và nhiệt dung các bộ phận, cơ năng giảm của hai quả nặng được chuyển thành nội năng của nước: $\Delta U = - \Delta E_{\text{cơ}}.$
+c) Sai: Trong cách vận hành đã nêu, trọng lực làm các quả nặng hạ xuống và khuấy nước, thực hiện công lên nước khiến nội năng tăng. Không thể dùng chính quá trình này để làm giảm nội năng nước.
+Hai quả nặng rơi đều, chậm nên động năng không đổi; tổng cơ năng giảm là tổng thế năng giảm:
+$$W = 2mgh = 2 \cdot 2 \cdot 9,8 \cdot 0,45 = 17,64\ \text{J}.$$
+d) Sai: Nước tỏa ra môi trường 0,6 J nên $\Delta U = W - Q_{hp} = 17,64 - 0,6 = 17,04\ \text{J},$ không phải 17,4 J. Phải dùng đúng $g = 9,8\ \text{m/}\text{s}^{2}$ mà đề cho.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một khối khí trong một xilanh nhận một nhiệt lượng 100 kJ, khối khí dãn nở thực hiện một công bằng 60 kJ đẩy pit-tông dịch chuyển. Độ biến thiên nội năng của khối khí trong quá trình trên bằng bao nhiêu kJ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 40
+Lời giải: Khí nhận nhiệt $Q = + 100\ \text{kJ}$ và thực hiện công $W = 60\ \text{kJ}$ ra ngoài, tức $A = - 60\ \text{kJ}.$
+$$\Delta U = A + Q = - 60 + 100 = 40\ \text{kJ}.$$
+Nội năng tăng 40 kJ.
+Đáp số: $40\ \text{kJ}.$
+
+Câu 2. Thế giới từng ghi nhận sự thay đổi nhiệt độ rất lớn diễn ra ở Spearfish, South Dakota vào ngày 22/01/1943. Lúc 7h30 sáng, nhiệt độ ngoài trời là −20 °C. Hai phút sau, nhiệt độ ngoài trời tăng lên đến 7,2 °C. Xác định độ tăng nhiệt độ trung bình trong 2 phút đó theo đơn vị K/s (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 0,23
+Lời giải: Độ tăng nhiệt độ theo hai thang Celsius và kelvin có cùng trị số. Trong 2 phút, tức 120 s:
+$$\Delta T = 7,2 - ( - 20) = 27,2\ \text{K}.$$
+$$\frac{\Delta T}{\Delta\tau} = \frac{27,2}{120} \approx 0,226667\ \text{K/s}.$$
+Làm tròn đến hàng phần trăm: 0,23 K/s. Đây là tốc độ tăng nhiệt độ trung bình.
+Đáp số: $0,23\ \text{K/s}.$
+
+Câu 3. Hình vẽ bên là đồ thị biểu diễn sự phụ thuộc nhiệt độ khối băng theo nhiệt lượng cung cấp. Biết nhiệt nóng chảy riêng của khối băng ở 0 °C là $3,34 \cdot 10^{5}\text{ }\text{J/kg}$. Xác định khối lượng của khối băng này theo đơn vị g (làm tròn kết quả đến chữ số hàng phần mười).
+Hình: de/hinh/thithu-gia-binh-1-bacninh-h5.png
+Đáp án: 0,3
+Lời giải: Mốc bên phải trên trục nhiệt lượng là 200 J. Điểm kết thúc đoạn nằm ngang ở 0 °C nằm giữa 0 và 200 J, tương ứng $Q_{nc} = 100\ \text{J}.$ Nhiệt này dùng để làm tan hoàn toàn khối băng.
+$$Q_{nc} = m\lambda\ \  \Rightarrow \ \ m = \frac{100}{3,34 \cdot 10^{5}} \approx 0,000299401\ \text{kg}.$$
+Đổi ra gam được 0,299401 g; làm tròn đến hàng phần mười: 0,3 g.
+Đáp số: $0,3\ \text{g}.$
+
+Câu 4. Người ta thả một miếng đồng khối lượng 600 g ở nhiệt độ 100 °C vào 2,5 kg nước. Nhiệt độ khi có sự cân bằng nhiệt là 30 °C. Lấy nhiệt dung riêng của đồng là 380 J/(kg.K) và của nước là 4200 J/(kg.K). Nhiệt độ ban đầu của nước là bao nhiêu °C, nếu bỏ qua sự trao đổi nhiệt với bình đựng nước và môi trường bên ngoài (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 28,5
+Lời giải: Gọi t là nhiệt độ ban đầu của nước. Đồng tỏa nhiệt khi nguội từ 100 °C xuống 30 °C; nước nhận nhiệt để tăng từ t lên 30 °C:
+$$m_{Cu}c_{Cu}(100 - 30) = {m_{nc}}_{n}(30 - t).$$
+$$t = 30 - \frac{0,6 \cdot 380 \cdot 70}{2,5 \cdot 4200} = 28,48{^\circ}\text{C}.$$
+Làm tròn đến hàng phần mười: 28,5 °C.
+Đáp số: $28,5{^\circ}\text{C}.$
+
+Câu 5. Biết nhiệt dung riêng của nước là 4200 J/(kg.K). Nhiệt lượng cần thiết để tăng nhiệt độ của 300 g nước ở 20 °C đến 95 °C là bao nhiêu kJ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 94,5
+Lời giải: Đổi $m = 300\ \text{g} = 0,3\ \text{kg}.$ Nước tăng nhiệt độ nhưng không chuyển thể nên:
+$$Q = mc\Delta T = 0,3 \cdot 4200 \cdot (95 - 20) = 94500\ \text{J} = 94,5\ \text{kJ}.$$
+Đáp số: $94,5\ \text{kJ}.$
+
+Câu 6. Hai vật A và B được làm bằng kim loại cùng bản chất, cùng nhiệt độ ban đầu nhưng có khối lượng khác nhau $(m_{A} > m_{B})$ được cho vào hai nhiệt lượng kế và được cấp nhiệt với công suất như nhau. Hình bên là đồ thị ghi lại sự chênh lệch nhiệt độ Δt của hai vật theo thời gian. Biết kim loại làm hai vật có nhiệt độ nóng chảy là $t_{c} = \text{420 }\text{°C}$. Nhiệt độ tại thời điểm ban đầu của hai khối kim loại là bao nhiêu °C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thithu-gia-binh-1-bacninh-h6.png
+Đáp án: 45
+Lời giải: Vì $m_{A} > m_{B},$ B nóng nhanh hơn. Tại $\tau_{1}$ (mốc t₁ trên hình), B bắt đầu nóng chảy ở 420 °C nên A ở $420 - 250 = 170{^\circ}\text{C}.$ Tại $\tau_{2} = 3\tau_{1},$ A cũng đạt 420 °C, rồi cả hai cùng nóng chảy.
+A còn rắn trước $\tau_{2};$ với công suất không đổi, độ tăng nhiệt độ tỉ lệ với thời gian. Gọi $t_{0}$ là nhiệt độ ban đầu:
+$$420 - t_{0} = 3(170 - t_{0})\ \  \Rightarrow \ \ t_{0} = 45{^\circ}\text{C}.$$
+Đáp số: $45{^\circ}\text{C}.$

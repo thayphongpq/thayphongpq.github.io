@@ -1,0 +1,210 @@
+Trường THPT Ngô Thì Nhậm - Hà Nội
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một khối chất lỏng có khối lượng m, nhiệt hóa hơi riêng của khối chất lỏng là L. Nhiệt lượng cần cung cấp để hóa hơi hoàn toàn khối chất lỏng ở nhiệt độ sôi là
+A. $\mathit{Q} = \mathit{m}^{2}\mathit{L}$
+B. $\mathit{Q} = \frac{\mathit{L}}{\mathit{m}}$
+*C. $\mathit{Q} = \mathit{mL}$
+D. $\mathit{m}\mathit{L}^{2}$
+Lời giải: Ở nhiệt độ sôi, nhiệt lượng hóa hơi hoàn toàn chất lỏng được tính bởi $\mathit{Q} = \mathit{mL}$.
+
+Câu 2. Nhiệt dung riêng của một chất cho biết điều gì?
+A. Khối lượng của chất
+B. Khối lượng riêng của chất
+*C. Nhiệt lượng cần truyền cho 1 kg chất đó để tăng 1°C
+D. Nhiệt độ của chất
+Lời giải: Nhiệt dung riêng cho biết nhiệt lượng cần truyền để 1 kg chất tăng nhiệt độ thêm 1°C hay 1 K.
+
+Câu 3. Ở độ không tuyệt đối, một vật có
+A. thế năng tương tác phân tử đạt cực đại
+B. động năng chuyển động phân tử đạt cực đại
+*C. nội năng là tối thiểu
+D. nội năng đạt cực đại
+Lời giải: Theo mô hình nhiệt học phổ thông, ở độ không tuyệt đối, nội năng đạt giá trị tối thiểu; không thể kết luận nội năng bằng không.
+
+Câu 4. Khi cho hai vật chênh lệch nhiệt độ tiếp xúc nhau, năng lượng nhiệt luôn truyền từ vật có
+A. nhiệt độ thấp hơn sang vật có nhiệt độ cao hơn
+B. khối lượng cao hơn và vật có khối lượng thấp hơn
+C. khối lượng thấp hơn sang vật có khối lượng cao hơn
+*D. nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn
+Lời giải: Nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+
+Câu 5. Câu nào dưới đây là không đúng khi nói về sự bay hơi của các chất lỏng?
+*A. Sự bay hơi là quá trình chuyển từ thể lỏng sang thể khí xảy ra ở cả bên trong và trên bề mặt chất lỏng
+B. Quá trình chuyển ngược lại từ thể khí sang thể lỏng là sự ngưng tụ
+C. Sự bay hơi là quá trình chuyển từ thể lỏng sang thể khí xảy ra ở bề mặt chất lỏng
+D. Sự bay hơi của chất lỏng xảy ra ở nhiệt độ bất kì
+Lời giải: Bay hơi chỉ diễn ra ở bề mặt. Hóa hơi cả trong lòng lẫn bề mặt chất lỏng là sự sôi, nên A là phát biểu không đúng.
+
+Câu 6. Biểu thức nào sau đây mô tả định luật 1 của nhiệt động lực học?
+A. U = A + Q
+B. U = A −Q
+*C. ΔU = A + Q
+D. ΔU = A −Q
+Lời giải: Định luật I: $\Delta\ \mathit{U} = \mathit{A} + \mathit{Q}$, với $\mathit{A}$ là công nhận vào và $\mathit{Q}$ là nhiệt lượng nhận vào.
+
+Câu 7. Trường hợp nào dưới đây làm biến đổi nội năng không do thực hiện công?
+A. Khuấy nước
+*B. Đun nước trên bếp lò
+C. Mài dao
+D. Đóng đinh
+Lời giải: Đun nước làm thay đổi nội năng chủ yếu bằng truyền nhiệt; khuấy, mài và đóng đinh làm thay đổi nội năng bằng thực hiện công.
+
+Câu 8. Sự hóa hơi có thể xảy ra dưới hình thức nào?
+A. Bay hơi và nóng chảy
+*B. Bay hơi và sôi
+C. Nóng chảy và thăng hoa
+D. Sôi và đông đặc
+Lời giải: Hóa hơi gồm hai hình thức là bay hơi và sôi.
+
+Câu 9. Sự chuyển thể từ rắn sang khí được gọi là quá trình
+A. nóng chảy
+B. ngưng kết
+*C. thăng hoa
+D. hóa hơi
+Lời giải: Sự chuyển trực tiếp từ thể rắn sang thể khí gọi là thăng hoa.
+
+Câu 10. Biết nhiệt nóng chảy riêng của nước đá là λ = 34 · $10^{4}$ J/kg. Nhiệt lượng cần cung cấp cho m = 4 kg nước đá ở 0°C để chuyển thành nước hoàn toàn ở 0°C là
+A. 850 kJ
+*B. 1360 kJ
+C. 1360 J
+D. 850 J
+Lời giải: $\mathit{Q} = \mathit{m}\lambda = 4 \cdot 34 \cdot 10^{4} = 1360000$ J $= 1360$ kJ.
+
+Câu 11. Để xác định nhiệt nóng chảy riêng của một chất bằng thực nghiệm, ta không cần dùng đến dụng cụ nào sau đây?
+A. Oát kế
+B. Cân điện tử
+*C. Lực kế
+D. Nhiệt kế
+Lời giải: Phép đo nhiệt nóng chảy riêng cần xác định nhiệt lượng và khối lượng; lực kế không cần cho bộ thí nghiệm này.
+
+Câu 12. Theo thang nhiệt độ Kelvin thì ở áp suất tiêu chuẩn, nhiệt độ đóng băng của nước tinh khiết là
+A. −273 K
+*B. 273 K
+C. 100 K
+D. 0 K
+Lời giải: Nhiệt độ đóng băng của nước ở áp suất tiêu chuẩn là 273,15 K, thường lấy gần đúng 273 K trong bài tập.
+
+Câu 13. Nhiệt độ cho biết điều gì về hai vật khi chúng tiếp xúc nhau?
+A. Khối lượng của hai vật
+B. Màu sắc của hai vật
+C. Hình dạng của hai vật
+*D. Trạng thái cân bằng nhiệt
+Lời giải: Nhiệt độ cho biết hai vật có cân bằng nhiệt hay không và chiều truyền nhiệt nếu chúng chưa cân bằng.
+
+Câu 14. Nội năng của một vật phụ thuộc vào những yếu tố nào?
+*A. Nhiệt độ và thể tích
+B. Khối lượng và thể tích
+C. Nhiệt độ và áp suất
+D. Nhiệt lượng và thể tích
+Lời giải: Với một vật xác định, nhiệt độ ảnh hưởng động năng phân tử, thể tích ảnh hưởng thế năng tương tác; do đó nội năng phụ thuộc nhiệt độ và thể tích.
+
+Câu 15. Một vật đang được làm lạnh sao cho thể tích của vật không thay đổi. Nội năng của vật
+A. tăng lên
+B. không thay đổi
+*C. giảm đi
+D. tăng lên rồi giảm đi
+Lời giải: Làm lạnh khi thể tích giữ nguyên làm giảm động năng chuyển động nhiệt nên nội năng giảm.
+
+Câu 16. Hình bên là các dụng cụ để đo nhiệt dung riêng của nước. Hãy cho biết dụng cụ số (4) và (5) là
+Hình: de/hinh/thithu-ngo-thi-nham-hanoi-h1.png
+*A. Nhiệt lượng kế và cân điện tử
+B. Nhiệt kế và cân điện tử
+C. Cân điện tử và nhiệt lượng kế
+D. Biến thế nguồn và cân điện tử
+Lời giải: Trên hình, số (4) là nhiệt lượng kế (bình chứa cách nhiệt) và số (5) là cân điện tử.
+
+Câu 17. Hình bên là đồ thị phác hoạ sự thay đổi nhiệt độ theo thời gian trong quá trình chuyển thể từ rắn sang lỏng của chất rắn kết tinh và chất rắn vô định hình tương ứng lần lượt là
+Hình: de/hinh/thithu-ngo-thi-nham-hanoi-h2.png
+A. Đường (2) và đường (3)
+B. Đường (1) và đường (3)
+*C. Đường (3) và đường (2)
+D. Đường (1) và đường (2)
+Lời giải: Đường (3) có đoạn nằm ngang ở nhiệt độ nóng chảy nên ứng với chất rắn kết tinh. Đường (2) tăng liên tục trong một khoảng nhiệt độ nên ứng với chất rắn vô định hình.
+
+Câu 18. Tính chất nào sau đây không phải là của chất khí?
+A. Các phân tử chuyển động hỗn loạn không ngừng.
+B. Có thể nén được dễ dàng.
+*C. Có hình dạng và thể tích xác định.
+D. Có khối lượng riêng nhỏ so với chất rắn và chất lỏng.
+Lời giải: Khí không có hình dạng và thể tích riêng xác định; nó chiếm thể tích của bình chứa. Do đó C không phải tính chất của chất khí.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi tiến hành đun một khối nước đá, một học sinh ghi lại được đồ thị sự phụ thuộc của nhiệt độ theo thời gian (từ lúc bắt đầu đun t = 0) như hình.
+Hình: de/hinh/thithu-ngo-thi-nham-hanoi-h3.png
+a) Trên đoạn AB, xảy ra quá trình tan chảy của nước đá. (S)
+b) Đồ thị hình bên có mô tả quá trình chuyển từ thể rắn sang thể lỏng và từ thể lỏng sang thể khí của chất. (Đ)
+c) Trên đoạn BC là giai đoạn nước đang sôi. (Đ)
+d) Trên đoạn OA, khối nước đá không tăng nhiệt độ vì vậy nó không nhận nhiệt lượng từ nguồn nhiệt đun nước. (S)
+Lời giải: a) Sai. Đoạn AB là quá trình nước lỏng tăng từ 0°C lên 100°C. Nước đá tan trên đoạn OA ở 0°C.
+b) Đúng. OA mô tả nóng chảy, BC mô tả sôi nên hình có cả hai quá trình chuyển thể nêu trong phát biểu.
+c) Đúng. BC nằm ngang ở 100°C, ứng với nước đang sôi ở áp suất không đổi.
+d) Sai. Trong OA, hệ vẫn nhận nhiệt nóng chảy dù nhiệt độ không tăng.
+
+Câu 2. Hình bên là giản đồ pha của nước.
+Hình: de/hinh/thithu-ngo-thi-nham-hanoi-h4.png
+a) Ở nhiệt độ không tuyệt đối, tất cả phân tử cấu tạo nên vật đều có động năng chuyển động nhiệt bằng không và thế năng của chúng là tối thiểu. (Đ)
+b) Hai điểm X và Z được chọn làm hai mốc nhiệt độ trong thang nhiệt độ Celsius. (Đ)
+c) Hiện nay, các nhà khoa học đã hạ thấp nhiệt độ đến 0 K. (S)
+d) Điểm Y là một mốc nhiệt độ trong thang nhiệt độ Kelvin. (Đ)
+Lời giải: a) Đúng. Theo mô hình cổ điển dùng trong chương trình phổ thông, ở 0 K động năng chuyển động nhiệt bằng không và thế năng tương tác là tối thiểu.
+b) Đúng. X ứng với 0°C và Z ứng với 100°C ở áp suất tiêu chuẩn, là hai mốc của thang Celsius theo cách xây dựng trong bài học.
+c) Sai. Độ không tuyệt đối là giới hạn không thể đạt tới bằng quá trình hữu hạn; không thể nói đã hạ nhiệt độ đến đúng 0 K.
+d) Đúng. Y là điểm ba của nước (0,01°C, tương ứng 273,16 K), mốc được dùng trong cách xây dựng thang Kelvin nêu ở chương trình.
+
+Câu 3. Đốt nóng khối khí trong xi lanh đặt nằm ngang bằng ngọn lửa đèn cồn như hình vẽ. Khí giãn nở đẩy pít - tông từ vị trí (1) đến vị trí (2).
+Hình: de/hinh/thithu-ngo-thi-nham-hanoi-h5.png
+a) Nội năng của khối khí khi pít - tông ở vị trí (2) là ΔU = A + Q. (S)
+b) Khối khí trong xi lanh nhận nhiệt lượng Q (Q > 0). (Đ)
+c) Khí dãn nở và nhận công A (A > 0). (S)
+d) Khi khối khí trong xi lanh nhận được một nhiệt lượng 150 J thì khối khí giãn nở làm thể tích tăng từ 20 ${cm}^{3}$ đến 30 ${cm}^{3}$, biết rằng áp suất của khối khí trong xilanh không đổi và bằng 5 · $10^{5}$ Pa. Nội năng của khối khí trong quá trình này tăng 145 J. (Đ)
+Lời giải: a) Sai. $\Delta\ \mathit{U} = \mathit{A} + \mathit{Q}$ là độ biến thiên nội năng từ (1) đến (2), không phải bản thân nội năng tại (2). Đúng phải viết $\mathit{U}_{2} = \mathit{U}_{1} + \mathit{A} + \mathit{Q}$. Nếu người ra đề muốn nói "độ biến thiên nội năng" thì công thức đó đúng; lời văn hiện tại chưa chính xác.
+b) Đúng. Ngọn lửa truyền nhiệt cho khí nên $\mathit{Q} > 0$.
+c) Sai. Khí giãn nở và thực hiện công ra ngoài nên công nhận vào $\mathit{A} < 0$, không phải $\mathit{A} > 0$.
+d) Đúng. $\mathit{A} = - \mathit{p}\Delta\ \mathit{V} = - 5 \cdot 10^{5} \cdot (30 - 20) \cdot 10^{- 6} = - 5$ J. Do đó $\Delta\ \mathit{U} = 150 - 5 = 145$ J.
+
+Câu 4. Để hàn các linh kiện bị đứt trong mạch điện tử, người thợ sửa chữa thường sử dụng mỏ hàn điện để làm nóng chảy dây thiếc hàn. Biết rằng loại thiếc hàn sử dụng là hỗn hợp của thiếc và chì với tỉ lệ khối lượng là 60: 40, khối lượng một cuộn dây thiếc hàn là 55 g. Biết nhiệt nóng chảy riêng của thiếc là 0,61 · $10^{5}$ J/kg; của chì là 0,25 · $10^{5}$ J/kg.
+a) Nhiệt nóng chảy riêng của dây thiếc hàn là 0,86 · $10^{5}$ J/kg. (S)
+b) Khối lượng của thiếc và của chì trong mỏ hàn là 33 g và 22 g. (Đ)
+c) Nhiệt lượng cần cung cấp cho phần thiếc nóng chảy gấp 1,5 lần phần chì. (S)
+d) Nhiệt lượng mỏ hàn cần cung cấp để làm nóng chảy hết một cuộn dây thiếc hàn ở nhiệt độ nóng chảy là 25,63 kJ. (S)
+Lời giải: a) Sai. Theo mô hình cộng nhiệt lượng của đề, $\lambda = 0,6\lambda_{Sn} + 0,4\lambda_{Pb} = (0,6 \cdot 0,61 + 0,4 \cdot 0,25) \cdot 10^{5} = 0,466 \cdot 10^{5}$ J/kg; không được cộng trực tiếp hai nhiệt nóng chảy riêng.
+b) Đúng. $\mathit{m}_{Sn} = 0,60 \cdot 55 = 33$ g; $\mathit{m}_{Pb} = 0,40 \cdot 55 = 22$ g. Đây là khối lượng hai thành phần của cuộn dây hàn.
+c) Sai. $\mathit{Q}_{Sn} = 0,033 \cdot 61000 = 2013$ J; $\mathit{Q}_{Pb} = 0,022 \cdot 25000 = 550$ J. Tỉ số là $2013/550 = 3,66$, không phải 1,5.
+d) Sai. $\mathit{Q} = 2013 + 550 = 2563$ J $= 2,563$ kJ, không phải 25,63 kJ.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một động cơ nhiệt có nhiệt độ nguồn nóng là 227°C, biết hiệu suất của động cơ 41%. Nhiệt độ nguồn lạnh có giá trị là bao nhiêu (tính theo nhiệt độ Celsius và làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 22
+Lời giải: Đề chỉ cho hiệu suất của một động cơ nhiệt nói chung. Công thức $\eta = 1 - \frac{\mathit{T}_{\mathit{l}}}{\mathit{T}_{\mathit{n}}}$ chỉ áp dụng khi động cơ làm việc theo chu trình Carnot thuận nghịch; vì thiếu giả thiết này, không xác định duy nhất nhiệt độ nguồn lạnh.
+Nếu bổ sung giả thiết động cơ Carnot: $\mathit{T}_{\mathit{n}} = 227 + 273,15 = 500,15$ K.
+$\mathit{T}_{\mathit{l}} = (1 - 0,41) \cdot 500,15 = 295,0885$ K, suy ra $\mathit{t}_{\mathit{l}} = 21,9385$°C, làm tròn 22°C.
+Với động cơ bất kỳ, giới hạn Carnot chỉ cho $\eta \leq 1 - \frac{\mathit{T}_{\mathit{l}}}{\mathit{T}_{\mathit{n}}}$, tức $\mathit{T}_{\mathit{l}} \leq 295,0885$ K trong điều kiện đang xét.
+
+Câu 2. Trong phòng thí nghiệm, một học sinh đổ 100 gam nước ở nhiệt độ 30°C vào bình cách nhiệt đựng m (kg) nước đá ở nhiệt độ −10°C. Biết nhiệt độ nóng chảy của nước đá là 0°C, nhiệt nóng chảy riêng của nước đá là 3,34 · $10^{5}$ J/kg, nhiệt dung riêng của nước và nước đá lần lượt là 4200 J/kg.K và 2100 J/kg.K. Khi có cân bằng nhiệt, học sinh cân được lượng nước trong bình là 80 gam. Bỏ qua sự trao đổi nhiệt của nước, nước đá với bình cách nhiệt và với môi trường bên ngoài. Giá trị của m bằng bao nhiêu? (Kết quả được làm tròn đến 2 chữ số thập phân)
+Đáp án: 0,92
+Lời giải: Lượng nước lỏng giảm từ 100 g xuống 80 g nên có 20 g nước đã đông đặc. Khi cân bằng còn cả nước và đá nên nhiệt độ cân bằng là 0°C.
+Nhiệt nước tỏa ra khi nguội đến 0°C và 20 g đông đặc:
+$\mathit{Q} = 0,100 \cdot 4200 \cdot 30 + 0,020 \cdot 3,34 \cdot 10^{5} = 19280$ J.
+Nhiệt nước đá ban đầu thu vào: $\mathit{Q} = \mathit{m} \cdot 2100 \cdot 10$. Suy ra $\mathit{m} = \frac{19280}{21000} = 0,918095\ldots$ kg, làm tròn 0,92 kg.
+
+Câu 3. Để xác định nhiệt hóa hơi của nước người ta làm thí nghiệm sau. Đưa 10 (g) hơi nước ở 100°C vào một nhiệt lượng kế chứa 290 (g) nước ở 20°C. Nhiệt độ cuối hệ là 40°C, biết nhiệt dung của nhiệt lượng kế là 46 (J/K), nhiệt dung riêng của nước là 4180 (J/kg.K). Nhiệt hóa hơi riêng của nước là bao nhiêu, tính theo đơn vị (MJ/kg) và làm tròn đến 2 chữ số thập phân?
+Đáp án: 2,27
+Lời giải: Hơi nước ngưng tụ ở 100°C rồi phần nước ngưng nguội xuống 40°C. Nước ban đầu và nhiệt lượng kế nóng từ 20°C lên 40°C.
+Cân bằng nhiệt: $0,010\mathit{L} + 0,010 \cdot 4180 \cdot 60 = (0,290 \cdot 4180 + 46) \cdot 20$.
+$\mathit{L} = 2265600$ J/kg $= 2,2656$ MJ/kg. Làm tròn được 2,27 MJ/kg.
+
+Câu 4. Ở nhiệt độ bao nhiêu °C thì số chỉ trên thang nhiệt độ Kelvin gấp 2,5 lần số chỉ trên thang nhiệt độ Celsius (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 182
+Lời giải: Theo điều kiện của bài, $\mathit{T} = 2,5\mathit{t}$, trong khi $\mathit{T} = \mathit{t} + 273,15$.
+$\mathit{t} + 273,15 = 2,5\mathit{t}$, suy ra $\mathit{t} = 182,1$°C. Làm tròn đến hàng đơn vị: 182°C.
+
+Câu 5. Người ta cung cấp nhiệt lượng 1,5J cho chất khí đựng trong 1 xilanh đặt nằm ngang. Chất khí nở ra, đẩy pittông đi một đoạn 5cm. Biết lực ma sát giữa pittông và xilanh có độ lớn là 20N. Bỏ qua áp suất khí quyển. Độ biến thiên nội năng của chất khí bằng bao nhiêu J?
+Đáp án: 0,5
+Lời giải: Công khí thực hiện để thắng ma sát: $\mathit{W} = \mathit{Fs} = 20 \cdot 0,05 = 1$ J. Công khí nhận là $\mathit{A} = - 1$ J.
+$\Delta\ \mathit{U} = \mathit{Q} + \mathit{A} = 1,5 - 1 = 0,5$ J.
+
+Câu 6. Một vật có khối lượng 1,5 kg hấp thụ nhiệt lượng 3000 J và nhiệt độ tăng thêm 4°C. Nhiệt dung riêng của vật là bao nhiêu J/kgK?
+Đáp án: 500
+Lời giải: Từ $\mathit{Q} = \mathit{mc}\Delta\ \mathit{t}$ suy ra $\mathit{c} = \frac{\mathit{Q}}{\mathit{m}\Delta\ \mathit{t}} = \frac{3000}{1,5 \cdot 4} = 500$ J/(kg·K).
