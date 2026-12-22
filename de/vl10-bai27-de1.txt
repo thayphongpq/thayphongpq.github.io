@@ -8,102 +8,119 @@ A. không có năng lượng hao phí.
 *B. luôn có một phần năng lượng bị hao phí.
 C. năng lượng có ích luôn lớn hơn năng lượng toàn phần.
 D. năng lượng tự sinh ra.
+Lời giải: Khi chuyển hoá hay truyền năng lượng luôn có một phần hao phí (thường thành nhiệt).
 
 Câu 2. Hiệu suất được tính bằng công thức
 *A. $H = \dfrac{W_{ci}}{W_{tp}}.100\%$.
 B. $H = \dfrac{W_{tp}}{W_{ci}}.100\%$.
 C. $H = W_{ci}.W_{tp}$.
 D. $H = W_{tp} - W_{ci}$.
+Lời giải: Hiệu suất là tỉ số năng lượng có ích và năng lượng toàn phần: $H = \dfrac{W_{ci}}{W_{tp}} \cdot 100\%$.
 
 Câu 3. Hiệu suất của một thiết bị thực tế
 A. luôn lớn hơn 100%.
 B. luôn bằng 100%.
 *C. luôn nhỏ hơn 100%.
 D. có thể âm.
+Lời giải: Luôn có hao phí nên năng lượng có ích nhỏ hơn toàn phần, H < 100%.
 
 Câu 4. Trong các động cơ nhiệt thông thường, phần năng lượng bị hao phí vào khoảng
 A. 1% đến 5%.
 B. 10%.
 *C. 60% đến 70%.
 D. 95%.
+Lời giải: Động cơ nhiệt có hiệu suất chỉ khoảng 30–40%, nên hao phí khoảng 60–70%.
 
 Câu 5. Trong pin mặt trời, phần năng lượng ánh sáng mặt trời được chuyển hoá thành điện năng chỉ vào khoảng
 *A. 10%.
 B. 50%.
 C. 90%.
 D. 100%.
+Lời giải: Pin mặt trời chỉ chuyển khoảng 10% năng lượng ánh sáng thành điện năng.
 
 Câu 6. Khi quạt điện hoạt động, năng lượng có ích là
 A. nhiệt năng làm nóng động cơ.
 *B. cơ năng làm cánh quạt quay.
 C. năng lượng âm thanh.
 D. quang năng.
+Lời giải: Quạt dùng để làm cánh quay, nên cơ năng là năng lượng có ích; nhiệt và âm thanh là hao phí.
 
 Câu 7. Khi bếp điện hoạt động, năng lượng có ích là
 A. quang năng.
 B. cơ năng.
 *C. nhiệt năng dùng để đun nấu.
 D. hoá năng.
+Lời giải: Bếp điện dùng để đun nấu, nên nhiệt năng truyền cho nồi là có ích.
 
 Câu 8. Theo bảng số liệu, đèn dây tóc có hiệu suất khoảng 7%, đèn LED có hiệu suất khoảng 95%. Nhận xét đúng là
 A. đèn dây tóc tiết kiệm điện hơn.
 *B. đèn LED chuyển hoá phần lớn điện năng thành quang năng, tiết kiệm điện hơn.
 C. hai loại đèn tiết kiệm điện như nhau.
 D. đèn LED hao phí nhiều năng lượng hơn.
+Lời giải: Hiệu suất đèn LED cao hơn nhiều: phần lớn điện năng thành ánh sáng nên tiết kiệm điện.
 
 Câu 9. Hiệu suất của động cơ nhiệt được tính bằng công thức $H = \dfrac{A}{Q}.100\%$, trong đó Q là
 A. công cơ học mà động cơ thực hiện.
 *B. nhiệt lượng mà động cơ nhận được từ nhiên liệu bị đốt cháy.
 C. công suất của động cơ.
 D. năng lượng hao phí.
+Lời giải: Q là nhiệt lượng động cơ nhận từ nhiên liệu cháy (năng lượng toàn phần); A là công có ích.
 
 Câu 10. Một thiết bị nhận năng lượng toàn phần 500 J và tạo ra năng lượng có ích 400 J. Hiệu suất của thiết bị là
 A. 125%.
 *B. 80%.
 C. 20%.
 D. 40%.
+Lời giải: $H = \dfrac{W_{ci}}{W_{tp}} \cdot 100\% = \dfrac{400}{500} \cdot 100\% = 80\%$.
 
 Câu 11. Một động cơ điện có công suất toàn phần 2 kW, hiệu suất 90%. Công suất có ích của động cơ là
 A. 2,2 kW.
 B. 0,2 kW.
 *C. 1,8 kW.
 D. 1,1 kW.
+Lời giải: $\mathscr{P}_{ci} = H \cdot \mathscr{P}_{tp} = 0{,}9 \cdot 2 = 1{,}8$ kW.
 
 Câu 12. Một động cơ xăng có hiệu suất 35% nhận nhiệt lượng 1 000 kJ từ nhiên liệu. Công cơ học động cơ thực hiện được là
 A. 650 kJ.
 *B. 350 kJ.
 C. 35 kJ.
 D. 2 857 kJ.
+Lời giải: $A = H \cdot Q = 0{,}35 \cdot 1000 = 350$ kJ.
 
 Câu 13. Một máy nâng đưa vật 50 kg lên cao 6 m và tiêu thụ năng lượng 4 000 J; lấy g = 10 m/s². Hiệu suất của máy nâng là
 A. 13%.
 B. 67%.
 *C. 75%.
 D. 133%.
+Lời giải: $W_{ci} = mgh = 50 \cdot 10 \cdot 6 = 3000$ J; $H = \dfrac{3000}{4000} = 75\%$.
 
 Câu 14. Năng lượng hao phí bằng
 *A. năng lượng toàn phần trừ năng lượng có ích.
 B. năng lượng có ích trừ năng lượng toàn phần.
 C. năng lượng có ích cộng năng lượng toàn phần.
 D. tích của hiệu suất và năng lượng toàn phần.
+Lời giải: $W_{hp} = W_{tp} - W_{ci}$.
 
 Câu 15. Dùng ròng rọc để kéo vật nặng lên cao, năng lượng có ích là
 *A. phần năng lượng làm tăng thế năng của vật.
 B. nhiệt năng do ma sát ở ròng rọc.
 C. năng lượng âm thanh.
 D. động năng của người kéo.
+Lời giải: Mục đích là nâng vật lên cao, nên phần năng lượng làm tăng thế năng của vật là có ích.
 
 Câu 16. Khi nạp điện cho acquy, năng lượng có ích là
 A. điện năng chuyển hoá thành nhiệt năng.
 *B. điện năng chuyển hoá thành hoá năng dự trữ trong acquy.
 C. hoá năng chuyển hoá thành điện năng.
 D. quang năng.
+Lời giải: Nạp acquy là để dự trữ năng lượng: điện năng thành hoá năng là có ích.
 
 Câu 17. Một đèn LED công suất 10 W có hiệu suất 95%. Năng lượng ánh sáng do đèn phát ra trong mỗi giây là
 A. 10 J.
 *B. 9,5 J.
 C. 0,5 J.
 D. 95 J.
+Lời giải: Mỗi giây đèn nhận 10 J; năng lượng ánh sáng $= 0{,}95 \cdot 10 = 9{,}5$ J.
 
 Câu 18. Một em bé 20 kg chơi cầu trượt từ trạng thái đứng yên ở đỉnh cầu trượt cao khoảng 2,57 m; đến chân cầu trượt, tốc độ của em bé là 3,2 m/s; lấy g = 10 m/s². Hiệu suất của quá trình chuyển thế năng thành động năng xấp xỉ bằng
 A. 80%.
@@ -139,22 +156,28 @@ a) Nhiệt lượng do 2 kg xăng toả ra là 92.10⁶ J. (Đ)
 b) Công cơ học động cơ thực hiện được là 23.10⁶ J. (Đ)
 c) Năng lượng hao phí là 69.10⁶ J. (Đ)
 d) Phần năng lượng hao phí biến mất hoàn toàn, không chuyển thành dạng năng lượng nào. (S)
+Lời giải: Q = 2 × 46.10⁶ = 92.10⁶ J; A = 25% × Q = 23.10⁶ J; hao phí = 92.10⁶ − 23.10⁶ = 69.10⁶ J. Năng lượng hao phí không mất đi mà thành nhiệt năng truyền ra môi trường.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một thiết bị nhận năng lượng toàn phần 800 J và tạo ra năng lượng có ích 600 J. Hiệu suất của thiết bị là bao nhiêu phần trăm?
 Đáp án: 75
+Lời giải: $H = \dfrac{W_{ci}}{W_{tp}} \cdot 100\% = \dfrac{600}{800} \cdot 100\% = 75\%$.
 
 Câu 2. Một động cơ có công suất toàn phần 2,5 kW và công suất có ích 2 kW. Hiệu suất của động cơ là bao nhiêu phần trăm?
 Đáp án: 80
+Lời giải: $H = \dfrac{2}{2{,}5} \cdot 100\% = 80\%$.
 
 Câu 3. Một bếp điện có công suất 2 000 W, hiệu suất 90%. Nhiệt lượng có ích bếp cung cấp trong mỗi giây là bao nhiêu jun?
 Đáp án: 1800
+Lời giải: Mỗi giây: $Q_{ci} = 0{,}9 \cdot 2000 = 1800$ J.
 
 Câu 4. Một động cơ nhiệt có hiệu suất 30% nhận nhiệt lượng 2.10⁶ J từ nhiên liệu. Công cơ học động cơ thực hiện được là bao nhiêu kilôjun?
 Đáp án: 600
+Lời giải: $A = 0{,}3 \cdot 2 \cdot 10^6 = 6 \cdot 10^5$ J $= 600$ kJ.
 
 Câu 5. Một máy bơm đưa 600 kg nước lên cao 5 m và tiêu thụ năng lượng 50 kJ; lấy g = 10 m/s². Hiệu suất của máy bơm là bao nhiêu phần trăm?
 Đáp án: 60
+Lời giải: $W_{ci} = 600 \cdot 10 \cdot 5 = 30\,000$ J; $H = \dfrac{30}{50} = 60\%$.
 
 Câu 6. Một ô tô chuyển động đều với tốc độ 54 km/h; động cơ có công suất 45 kW, hiệu suất 25%; 1 kg xăng đốt cháy hoàn toàn toả nhiệt lượng 46.10⁶ J. Khi tiêu thụ hết 21 kg xăng, ô tô đi được quãng đường bao nhiêu kilômét? (Làm tròn đến hàng phần mười.)
 Đáp án: 80,5|80.5

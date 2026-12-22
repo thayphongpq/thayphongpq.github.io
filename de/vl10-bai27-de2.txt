@@ -8,108 +8,126 @@ A. công suất của thiết bị.
 *B. tỉ lệ giữa năng lượng có ích và năng lượng toàn phần.
 C. năng lượng hao phí của thiết bị.
 D. thời gian hoạt động của thiết bị.
+Lời giải: Hiệu suất cho biết tỉ lệ năng lượng có ích trên năng lượng toàn phần.
 
 Câu 2. Hiệu suất cũng có thể tính theo công suất bằng công thức
 A. $H = \dfrac{\mathscr{P}_{tp}}{\mathscr{P}_{ci}}.100\%$.
 *B. $H = \dfrac{\mathscr{P}_{ci}}{\mathscr{P}_{tp}}.100\%$.
 C. $H = \mathscr{P}_{ci}.\mathscr{P}_{tp}$.
 D. $H = \mathscr{P}_{tp} - \mathscr{P}_{ci}$.
+Lời giải: Chia cả hai năng lượng cho cùng thời gian: $H = \dfrac{\mathscr{P}_{ci}}{\mathscr{P}_{tp}} \cdot 100\%$.
 
 Câu 3. Trong các động cơ điện, phần năng lượng hao phí vào khoảng
 *A. 10%.
 B. 50%.
 C. 70%.
 D. 90%.
+Lời giải: Động cơ điện có hiệu suất khoảng 90%, nên hao phí khoảng 10%.
 
 Câu 4. Khi ô tô chạy bằng động cơ xăng, năng lượng có ích là
 A. nhiệt năng toả ra môi trường.
 *B. cơ năng làm xe chuyển động.
 C. năng lượng âm thanh của động cơ.
 D. hoá năng của xăng.
+Lời giải: Mục đích của ô tô là chuyển động, nên cơ năng là có ích.
 
 Câu 5. Khi acquy phóng điện để thắp sáng đèn, quá trình chuyển hoá năng lượng trong acquy là
 A. điện năng thành hoá năng.
 *B. hoá năng thành điện năng.
 C. quang năng thành điện năng.
 D. nhiệt năng thành điện năng.
+Lời giải: Acquy phóng điện: hoá năng dự trữ chuyển thành điện năng.
 
 Câu 6. Khi bếp từ đang hoạt động, năng lượng có ích là
 *A. nhiệt năng làm nóng nồi và thức ăn.
 B. nhiệt năng làm nóng không khí xung quanh.
 C. năng lượng âm thanh.
 D. quang năng.
+Lời giải: Bếp từ dùng để làm nóng nồi và thức ăn; nhiệt toả ra không khí là hao phí.
 
 Câu 7. Theo bảng hiệu suất của một số thiết bị trong SGK, thiết bị có hiệu suất thấp nhất là
 A. máy phát điện.
 B. động cơ điện.
 *C. đèn dây tóc.
 D. bếp điện.
+Lời giải: Đèn dây tóc chỉ khoảng 7%, thấp nhất trong bảng.
 
 Câu 8. Theo bảng hiệu suất trong SGK, tuabin nước (chuyển cơ năng thành cơ năng) có hiệu suất khoảng
 A. 15%.
 B. 35%.
 *C. 90%.
 D. 7%.
+Lời giải: Tuabin nước có hiệu suất khoảng 90%.
 
 Câu 9. Một thiết bị nhận năng lượng toàn phần 1 200 J và tạo ra năng lượng có ích 300 J. Hiệu suất của thiết bị là
 *A. 25%.
 B. 75%.
 C. 40%.
 D. 400%.
+Lời giải: $H = \dfrac{W_{ci}}{W_{tp}} \cdot 100\% = \dfrac{300}{1200} \cdot 100\% = 25\%$.
 
 Câu 10. Một động cơ có công suất có ích 750 W, hiệu suất 75%. Công suất toàn phần của động cơ là
 A. 562,5 W.
 *B. 1 000 W.
 C. 825 W.
 D. 75 W.
+Lời giải: $\mathscr{P}_{tp} = \dfrac{\mathscr{P}_{ci}}{H} = \dfrac{750}{0{,}75} = 1000$ W.
 
 Câu 11. Một động cơ nhiệt có hiệu suất 40% thực hiện công 200 kJ. Nhiệt lượng động cơ nhận từ nhiên liệu là
 A. 80 kJ.
 B. 240 kJ.
 *C. 500 kJ.
 D. 8 000 kJ.
+Lời giải: $Q = \dfrac{A}{H} = \dfrac{200}{0{,}4} = 500$ kJ.
 
 Câu 12. Một máy kéo đều vật 80 kg lên cao 5 m với hiệu suất 80%; lấy g = 10 m/s². Năng lượng máy tiêu thụ là
 A. 3 200 J.
 B. 4 000 J.
 *C. 5 000 J.
 D. 400 J.
+Lời giải: $W_{ci} = 80 \cdot 10 \cdot 5 = 4000$ J; $W_{tp} = \dfrac{4000}{0{,}8} = 5000$ J.
 
 Câu 13. Một thiết bị có hiệu suất 70% nhận năng lượng toàn phần 1 000 J. Năng lượng hao phí là
 A. 700 J.
 *B. 300 J.
 C. 1 700 J.
 D. 70 J.
+Lời giải: $W_{ci} = 0{,}7 \cdot 1000 = 700$ J; $W_{hp} = 1000 - 700 = 300$ J.
 
 Câu 14. Khi chơi thể thao trong thời tiết lạnh, nhiệt năng do cơ thể toả ra có thể được xem là năng lượng có ích vì
 A. nó làm người chơi mệt hơn.
 *B. nó giúp giữ ấm cơ thể.
 C. nó làm tăng tốc độ chạy.
 D. nó không có tác dụng gì.
+Lời giải: Trời lạnh, nhiệt toả ra giúp giữ ấm cơ thể nên có thể xem là có ích.
 
 Câu 15. Hiệu suất của nhà máy điện mặt trời thấp hơn nhà máy nhiệt điện nhưng vẫn được khuyến khích xây dựng vì
 *A. năng lượng mặt trời là nguồn năng lượng sạch, gần như vô tận, ít gây ô nhiễm môi trường.
 B. nhà máy điện mặt trời có hiệu suất 100%.
 C. pin mặt trời không có năng lượng hao phí.
 D. nhà máy nhiệt điện không phát ra điện.
+Lời giải: Năng lượng mặt trời sạch, gần như vô tận, ít gây ô nhiễm, dù hiệu suất pin thấp.
 
 Câu 16. Biện pháp nào sau đây giúp giảm năng lượng hao phí khi sử dụng điện trong gia đình?
 A. Dùng bóng đèn dây tóc thay cho đèn LED.
 *B. Dùng đèn LED thay cho bóng đèn dây tóc.
 C. Để tủ lạnh mở cửa lâu.
 D. Bật đèn cả khi không dùng.
+Lời giải: Đèn LED có hiệu suất cao hơn đèn dây tóc nên ít hao phí.
 
 Câu 17. Một động cơ điện có hiệu suất 96% nhận công suất điện 500 W. Công suất cơ học có ích của động cơ là
 A. 500 W.
 *B. 480 W.
 C. 20 W.
 D. 520 W.
+Lời giải: $\mathscr{P}_{ci} = 0{,}96 \cdot 500 = 480$ W.
 
 Câu 18. Trong nhà máy thuỷ điện, máy phát điện chuyển hoá
 A. điện năng thành cơ năng.
 *B. cơ năng (của tuabin do nước làm quay) thành điện năng.
 C. hoá năng thành điện năng.
 D. quang năng thành điện năng.
+Lời giải: Nước làm tuabin quay; máy phát chuyển cơ năng của tuabin thành điện năng.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một bếp điện công suất 1 000 W, hiệu suất 90%, hoạt động trong 2 phút.
@@ -117,6 +135,7 @@ a) Điện năng bếp tiêu thụ là 120 kJ. (Đ)
 b) Nhiệt lượng có ích bếp cung cấp là 108 kJ. (Đ)
 c) Năng lượng hao phí là 12 kJ. (Đ)
 d) Hiệu suất của bếp là 111%. (S)
+Lời giải: Điện năng = 1000 × 120 = 120 000 J = 120 kJ; có ích = 90% × 120 = 108 kJ; hao phí = 12 kJ. Hiệu suất là 90%, không thể lớn hơn 100%.
 
 Câu 2. Một cần cẩu có công suất toàn phần 4 kW nâng đều một vật 500 kg lên cao 12 m trong 20 s; lấy g = 10 m/s².
 a) Công có ích của cần cẩu là 60 kJ. (Đ)
@@ -137,22 +156,29 @@ a) Trong mỗi giây, đèn dây tóc phát ra năng lượng ánh sáng 4,2 J. 
 b) Trong mỗi giây, đèn LED phát ra năng lượng ánh sáng 7,6 J. (Đ)
 c) Đèn dây tóc phát ra năng lượng ánh sáng nhiều hơn đèn LED trong cùng thời gian. (S)
 d) Trong mỗi giây, đèn LED hao phí 0,4 J. (Đ)
+Lời giải: Đèn dây tóc: 7% × 60 = 4,2 J mỗi giây; đèn LED: 95% × 8 = 7,6 J mỗi giây, nhiều hơn đèn dây tóc. LED hao phí 8 − 7,6 = 0,4 J mỗi giây.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một thiết bị nhận năng lượng toàn phần 1 500 J và tạo ra năng lượng có ích 1 200 J. Hiệu suất của thiết bị là bao nhiêu phần trăm?
 Đáp án: 80
+Lời giải: $H = \dfrac{W_{ci}}{W_{tp}} \cdot 100\% = \dfrac{1200}{1500} \cdot 100\% = 80\%$.
 
 Câu 2. Một động cơ có công suất toàn phần 5 kW, hiệu suất 92%. Công suất có ích của động cơ là bao nhiêu kilôoát?
 Đáp án: 4,6|4.6
+Lời giải: $\mathscr{P}_{ci} = 0{,}92 \cdot 5 = 4{,}6$ kW.
 
 Câu 3. Một động cơ nhận nhiệt lượng 4.10⁶ J từ nhiên liệu và thực hiện công 1,4.10⁶ J. Hiệu suất của động cơ là bao nhiêu phần trăm?
 Đáp án: 35
+Lời giải: $H = \dfrac{1{,}4 \cdot 10^6}{4 \cdot 10^6} \cdot 100\% = 35\%$.
 
 Câu 4. Một máy tiêu thụ năng lượng 10 kJ, hiệu suất 85%. Năng lượng hao phí là bao nhiêu jun?
 Đáp án: 1500
+Lời giải: $W_{hp} = (1 - 0{,}85) \cdot 10\,000 = 1500$ J.
 
 Câu 5. Một máy nâng đều vật 300 kg lên cao 4 m với hiệu suất 60%; lấy g = 10 m/s². Năng lượng máy tiêu thụ là bao nhiêu kilôjun?
 Đáp án: 20
+Lời giải: $W_{ci} = 300 \cdot 10 \cdot 4 = 12\,000$ J; $W_{tp} = \dfrac{12\,000}{0{,}6} = 20\,000$ J $= 20$ kJ.
 
 Câu 6. Một tấm pin mặt trời nhận năng lượng ánh sáng với công suất 1 000 W và có hiệu suất 12%. Công suất điện do tấm pin tạo ra là bao nhiêu oát?
 Đáp án: 120
+Lời giải: $\mathscr{P}_{điện} = 0{,}12 \cdot 1000 = 120$ W.

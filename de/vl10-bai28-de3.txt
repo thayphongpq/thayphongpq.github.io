@@ -8,108 +8,126 @@ Câu 1. Vật có khối lượng và vận tốc càng lớn thì
 B. sự truyền chuyển động càng yếu.
 C. động lượng càng nhỏ.
 D. càng dễ dừng lại.
+Lời giải: Động lượng p = mv càng lớn thì vật truyền chuyển động cho vật khác càng mạnh.
 
 Câu 2. Khi sút phạt 11 m, thủ môn khó bắt bóng hơn nếu
 A. bóng có động lượng nhỏ.
 *B. bóng có động lượng lớn.
 C. bóng đứng yên.
 D. bóng có khối lượng bằng 0.
+Lời giải: Bóng có động lượng lớn thì khó làm nó dừng lại, nên khó bắt hơn.
 
 Câu 3. Trong thí nghiệm thả bi trên máng nghiêng va chạm với bi C ở chân máng, muốn bi C lăn xa hơn thì nên
 A. dùng bi nhẹ hơn và giảm độ dốc.
 *B. dùng bi nặng hơn hoặc tăng độ dốc của máng.
 C. giảm vận tốc của bi.
 D. giữ bi C lại.
+Lời giải: Bi nặng hơn hoặc máng dốc hơn (vận tốc lớn hơn) thì động lượng lớn hơn, đẩy C xa hơn.
 
 Câu 4. Một vật khối lượng 4 kg chuyển động với tốc độ 5 m/s. Độ lớn động lượng của vật là
 A. 0,8 kg.m/s.
 B. 9 kg.m/s.
 *C. 20 kg.m/s.
 D. 50 kg.m/s.
+Lời giải: $p = mv = 4 \cdot 5 = 20$ kg.m/s.
 
 Câu 5. Một xe máy khối lượng tổng cộng 150 kg chạy với tốc độ 54 km/h. Độ lớn động lượng của xe là
 *A. 2 250 kg.m/s.
 B. 8 100 kg.m/s.
 C. 225 kg.m/s.
 D. 360 kg.m/s.
+Lời giải: $p = mv = 150 \cdot 15 = 2250$ kg.m/s. (54 km/h = 15 m/s)
 
 Câu 6. Một vật có động lượng 30 kg.m/s và khối lượng 6 kg. Tốc độ của vật là
 A. 180 m/s.
 *B. 5 m/s.
 C. 0,2 m/s.
 D. 36 m/s.
+Lời giải: $v = \dfrac{p}{m} = \dfrac{30}{6} = 5$ m/s.
 
 Câu 7. Hệ thức liên hệ giữa xung lượng của lực và độ biến thiên động lượng là
 A. $\vec{F}.\Delta t = \vec{p}_1 + \vec{p}_2$.
 *B. $\vec{F}.\Delta t = \vec{p}_2 - \vec{p}_1$.
 C. $\vec{F} = \vec{p}_2 - \vec{p}_1$.
 D. $\vec{F}.\Delta t = m\vec{a}$.
+Lời giải: $\vec{F}\Delta t = \vec{p}_2 - \vec{p}_1$.
 
 Câu 8. Phát biểu "lực tổng hợp tác dụng lên vật bằng tốc độ thay đổi động lượng của vật" là
 A. định luật 1 Newton.
 *B. dạng tổng quát của định luật 2 Newton.
 C. định luật 3 Newton.
 D. định luật bảo toàn cơ năng.
+Lời giải: Đó là dạng tổng quát của định luật 2 Newton: $\vec{F} = \dfrac{\Delta\vec{p}}{\Delta t}$.
 
 Câu 9. Quả bóng gôn đang nằm yên, sau cú đánh bay đi rất nhanh. Trong thời gian rất ngắn tiếp xúc với gậy, bóng chịu
 *A. lực rất lớn của gậy làm động lượng của bóng tăng nhanh.
 B. lực rất nhỏ.
 C. không chịu lực nào.
 D. lực ma sát của cỏ.
+Lời giải: Trong thời gian rất ngắn mà động lượng tăng nhiều thì lực của gậy phải rất lớn.
 
 Câu 10. Một lực 40 N tác dụng lên vật trong 0,25 s. Xung lượng của lực có độ lớn
 A. 160 N.s.
 *B. 10 N.s.
 C. 0,1 N.s.
 D. 40,25 N.s.
+Lời giải: $F\Delta t = 40 \cdot 0{,}25 = 10$ N.s.
 
 Câu 11. Một vật khối lượng 2 kg đang đứng yên chịu tác dụng của lực tổng hợp 8 N không đổi trong 1,5 s. Tốc độ của vật sau đó là
 A. 12 m/s.
 B. 3 m/s.
 *C. 6 m/s.
 D. 24 m/s.
+Lời giải: $mv = F\Delta t$ ⇒ $v = \dfrac{8 \cdot 1{,}5}{2} = 6$ m/s.
 
 Câu 12. Một ô tô khối lượng 1,2 tấn đang chạy với tốc độ 15 m/s thì hãm phanh và dừng lại trong 6 s. Độ lớn trung bình của lực hãm là
 A. 1 800 N.
 *B. 3 000 N.
 C. 18 000 N.
 D. 300 N.
+Lời giải: $F = \dfrac{mv}{\Delta t} = \dfrac{1200 \cdot 15}{6} = 3000$ N.
 
 Câu 13. Một quả bóng khối lượng 0,2 kg rơi thẳng đứng chạm đất với tốc độ 6 m/s và nảy thẳng đứng lên với tốc độ 4 m/s. Độ biến thiên động lượng của quả bóng có độ lớn
 A. 0,4 kg.m/s.
 *B. 2 kg.m/s.
 C. 0,8 kg.m/s.
 D. 10 kg.m/s.
+Lời giải: Chọn chiều dương hướng lên: $\Delta p = 0{,}2 \cdot 4 - 0{,}2 \cdot (-6) = 2$ kg.m/s.
 
 Câu 14. Hai vật có động lượng bằng nhau, vật 1 có khối lượng gấp đôi vật 2. Tốc độ của vật 1
 A. gấp đôi vật 2.
 *B. bằng một nửa vật 2.
 C. bằng vật 2.
 D. gấp bốn vật 2.
+Lời giải: $m_1 v_1 = m_2 v_2$, $m_1 = 2m_2$ ⇒ $v_1 = \dfrac{v_2}{2}$.
 
 Câu 15. Khi nhảy từ trên cao xuống đất, người ta thường co chân lại khi chạm đất để
 *A. kéo dài thời gian dừng lại, làm giảm lực tác dụng của mặt đất lên chân.
 B. làm giảm động lượng của người trước khi chạm đất.
 C. làm tăng lực tác dụng lên chân.
 D. làm độ biến thiên động lượng bằng 0.
+Lời giải: Co chân kéo dài thời gian dừng, cùng Δp nên $F = \dfrac{\Delta p}{\Delta t}$ nhỏ hơn.
 
 Câu 16. Một vật có động lượng không đổi thì vật đó
 A. chuyển động tròn đều.
 *B. đứng yên hoặc chuyển động thẳng đều.
 C. chuyển động nhanh dần đều.
 D. chuyển động chậm dần đều.
+Lời giải: Động lượng không đổi thì vận tốc không đổi cả hướng lẫn độ lớn: đứng yên hoặc thẳng đều.
 
 Câu 17. Hai xe chuyển động ngược chiều nhau. Động lượng của hai xe
 A. cùng hướng.
 *B. ngược hướng.
 C. vuông góc với nhau.
 D. luôn bằng nhau về độ lớn.
+Lời giải: Động lượng cùng hướng vận tốc; hai xe ngược chiều nên động lượng ngược hướng.
 
 Câu 18. Độ lớn động lượng của một hòn đá khối lượng 0,5 kg sau khi rơi tự do được 1,8 m từ trạng thái nghỉ (g = 10 m/s²) là
 A. 0,9 kg.m/s.
 *B. 3 kg.m/s.
 C. 9 kg.m/s.
 D. 6 kg.m/s.
+Lời giải: $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 1{,}8} = 6$ m/s; $p = 0{,}5 \cdot 6 = 3$ kg.m/s.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một xe buýt khối lượng 3 tấn đang chuyển động với tốc độ 72 km/h.
@@ -117,6 +135,7 @@ a) Tốc độ của xe buýt là 20 m/s. (Đ)
 b) Độ lớn động lượng của xe buýt là 6.10⁴ kg.m/s. (Đ)
 c) Nếu xe buýt dừng lại trong 10 s thì độ lớn trung bình của lực hãm là 6 000 N. (Đ)
 d) Nếu xe buýt chở thêm khách (khối lượng tăng), cùng tốc độ, thì động lượng của xe giảm. (S)
+Lời giải: 72 km/h = 20 m/s; p = 3 000 × 20 = 6.10⁴ kg.m/s; lực hãm F = 6.10⁴/10 = 6 000 N. Khối lượng tăng, cùng tốc độ thì động lượng tăng.
 
 Câu 2. Một vật khối lượng 1,5 kg đang chuyển động với tốc độ 4 m/s thì chịu tác dụng của lực 3 N cùng hướng chuyển động trong 2 s.
 a) Động lượng ban đầu của vật có độ lớn 6 kg.m/s. (Đ)
@@ -130,28 +149,36 @@ a) Động lượng của quả bóng sau va chạm ngược hướng với trư
 b) Độ lớn độ biến thiên động lượng của quả bóng là 10 kg.m/s. (Đ)
 c) Độ lớn độ biến thiên động lượng của quả bóng là 2 kg.m/s. (S)
 d) Độ lớn trung bình của lực do tường tác dụng lên bóng là 250 N. (Đ)
+Lời giải: Bóng bật ngược nên động lượng đổi hướng. Chọn chiều dương là chiều bay tới: Δp = 0,5 × (−8) − 0,5 × 12 = −10 kg.m/s, độ lớn 10 kg.m/s; F = 10/0,04 = 250 N.
 
 Câu 4. Xét động lượng của các vật sau:
 a) Electron khối lượng 9,1.10⁻³¹ kg chuyển động với tốc độ 2.10⁷ m/s có động lượng khoảng 1,82.10⁻²³ kg.m/s. (Đ)
 b) Hòn đá 500 g chuyển động với tốc độ 10 m/s có động lượng 5 kg.m/s. (Đ)
 c) Một vật đứng yên có động lượng khác 0. (S)
 d) Đơn vị kg.m/s tương đương với N.s. (Đ)
+Lời giải: Electron: 9,1.10⁻³¹ × 2.10⁷ = 1,82.10⁻²³ kg.m/s; hòn đá: 0,5 × 10 = 5 kg.m/s. Vật đứng yên có v = 0 nên p = 0. 1 N.s = 1 kg.m/s.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật khối lượng 0,6 kg chuyển động với tốc độ 25 m/s. Độ lớn động lượng của vật là bao nhiêu kg.m/s?
 Đáp án: 15
+Lời giải: $p = mv = 0{,}6 \cdot 25 = 15$ kg.m/s.
 
 Câu 2. Một xe tải khối lượng 1,5 tấn chuyển động với tốc độ 36 km/h. Độ lớn động lượng của xe tải là bao nhiêu nghìn kg.m/s (10³ kg.m/s)?
 Đáp án: 15
+Lời giải: $p = mv = 1500 \cdot 10 = 15\,000$ kg.m/s. (36 km/h = 10 m/s)
 
 Câu 3. Một vật có động lượng 24 kg.m/s, chuyển động với tốc độ 8 m/s. Khối lượng của vật là bao nhiêu kilôgam?
 Đáp án: 3
+Lời giải: $m = \dfrac{p}{v} = \dfrac{24}{8} = 3$ kg.
 
 Câu 4. Một ô tô khối lượng 800 kg tăng tốc từ 5 m/s lên 15 m/s trong 4 s (chuyển động thẳng). Độ lớn trung bình của lực tổng hợp tác dụng lên ô tô là bao nhiêu niutơn?
 Đáp án: 2000
+Lời giải: $F = \dfrac{m(v_2 - v_1)}{\Delta t} = \dfrac{800 \cdot 10}{4} = 2000$ N.
 
 Câu 5. Một quả bóng khối lượng 0,45 kg đang đứng yên, sau cú sút bay đi với tốc độ 20 m/s; thời gian chân tiếp xúc với bóng là 0,01 s. Độ lớn trung bình của lực do chân tác dụng lên bóng là bao nhiêu niutơn?
 Đáp án: 900
+Lời giải: $F = \dfrac{mv}{\Delta t} = \dfrac{0{,}45 \cdot 20}{0{,}01} = 900$ N.
 
 Câu 6. Một lực tác dụng lên vật trong 0,02 s làm động lượng của vật biến thiên một lượng có độ lớn 4 kg.m/s. Độ lớn trung bình của lực là bao nhiêu niutơn?
 Đáp án: 200
+Lời giải: $F = \dfrac{\Delta p}{\Delta t} = \dfrac{4}{0{,}02} = 200$ N.
