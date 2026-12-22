@@ -55,10 +55,19 @@
         const x1 = x + h * b[0] / m / 2, y1 = y + h * b[1] / m / 2; b = B(x1, y1, s); m = Math.hypot(b[0], b[1]); if (!m) break;
         x += h * b[0] / m; y += h * b[1] / m; diem.push([x, y]);
         if (Math.abs(x) > 9 || Math.abs(y) > 6) return [diem, false];
-        if (s.che === "nam" && Math.hypot(x + 3 * (s.dao ? -1 : 1), y) < 0.2) return [diem, false];
+        if (s.che === "nam" && Math.hypot(x + 3 * chieu * (s.dao ? -1 : 1), y) < 0.2) return [diem, false, true];
         if (s.che !== "nam" && n > 60 && Math.hypot(x - p0[0], y - p0[1]) < 0.06) { diem.push(p0); return [diem, true]; }
       }
       return [diem, false];
+    }
+    if (s.che === "nam") { // đường đi ra xa khỏi hình ở phía cực Nam: lần ngược từ cực Nam
+      const c0 = s.dao ? -1 : 1;
+      for (let i = 0; i < 14; i++) {
+        const g = (i + 0.5) / 14 * 2 * Math.PI, t = di([-3 * c0 + 0.25 * Math.cos(g), 0.25 * Math.sin(g)], -1);
+        if (t[2]) continue; const diem = t[0];
+        c.beginPath(); diem.forEach(function (p, k) { if (k) c.lineTo(PX(p[0]), PY(p[1])); else c.moveTo(PX(p[0]), PY(p[1])); }); c.stroke();
+        const q = diem[Math.floor(diem.length * 0.5)]; if (q) { const bq = B(q[0], q[1], s); muiTen(c, PX(q[0]), PY(q[1]), Math.atan2(bq[1], bq[0]), "#2a5d8f"); }
+      }
     }
     dau0.forEach(function (p0) {
       const t = di(p0, 1); let diem = t[0];
