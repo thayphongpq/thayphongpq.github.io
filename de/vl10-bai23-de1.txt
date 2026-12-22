@@ -8,108 +8,126 @@ A. Cơ năng.
 B. Nhiệt năng.
 C. Điện năng.
 *D. Khối lượng.
+Lời giải: Cơ năng, nhiệt năng, điện năng là các dạng năng lượng; khối lượng không phải năng lượng.
 
 Câu 2. Theo định luật bảo toàn năng lượng, năng lượng
 A. có thể tự sinh ra.
 B. có thể tự mất đi.
 *C. không tự sinh ra hoặc tự mất đi mà chỉ chuyển hoá từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác.
 D. chỉ tồn tại ở một dạng duy nhất.
+Lời giải: Năng lượng không tự sinh ra hay mất đi, chỉ chuyển hoá hoặc truyền từ vật này sang vật khác.
 
 Câu 3. Khi đun nước bằng ấm điện, năng lượng chủ yếu được chuyển hoá từ
 *A. điện năng sang nhiệt năng.
 B. nhiệt năng sang điện năng.
 C. quang năng sang điện năng.
 D. hoá năng sang cơ năng.
+Lời giải: Ấm điện chuyển điện năng thành nhiệt năng.
 
 Câu 4. Pin mặt trời (tấm quang điện) chuyển hoá
 A. điện năng thành quang năng.
 *B. quang năng thành điện năng.
 C. nhiệt năng thành hoá năng.
 D. cơ năng thành hoá năng.
+Lời giải: Pin mặt trời chuyển quang năng thành điện năng.
 
 Câu 5. Trong thí nghiệm của Joule, vật nặng đi xuống làm cánh quạt quay trong nước, nước nóng lên. Đã có sự chuyển hoá
 A. nhiệt năng của nước thành cơ năng của vật nặng.
 *B. cơ năng của vật nặng thành nhiệt năng của nước.
 C. điện năng thành nhiệt năng.
 D. quang năng thành nhiệt năng.
+Lời giải: Vật nặng đi xuống mất cơ năng, cánh quạt khuấy nước làm nước nóng: cơ năng thành nhiệt năng.
 
 Câu 6. Việc truyền năng lượng cho vật bằng cách tác dụng lực lên vật làm vật thay đổi trạng thái chuyển động được gọi là
 A. truyền nhiệt.
 *B. thực hiện công cơ học.
 C. bức xạ nhiệt.
 D. dẫn nhiệt.
+Lời giải: Dùng lực làm vật thay đổi chuyển động là thực hiện công cơ học.
 
 Câu 7. Đơn vị của công là
 A. N.
 B. W.
 *C. J.
 D. N/m.
+Lời giải: Đơn vị của công là jun (J).
 
 Câu 8. Một lực 20 N không đổi tác dụng lên vật, cùng hướng chuyển động, vật đi được 5 m. Công của lực là
 A. 4 J.
 B. 25 J.
 *C. 100 J.
 D. 0,25 J.
+Lời giải: A = F.s = 20 × 5 = 100 J.
 
 Câu 9. Một lực 10 N không đổi hợp với hướng chuyển động góc 60°, vật đi được 4 m. Công của lực là
 A. 40 J.
 *B. 20 J.
 C. 34,6 J.
 D. 0.
+Lời giải: A = F.s.cos α = 10 × 4 × cos 60° = 20 J.
 
 Câu 10. Lực có phương vuông góc với phương chuyển động của vật thì
 A. sinh công phát động.
 B. sinh công cản.
 *C. không sinh công.
 D. sinh công lớn nhất.
+Lời giải: α = 90° thì cos α = 0, lực không sinh công.
 
 Câu 11. Công của lực là công cản (A < 0) khi góc α giữa lực và hướng chuyển động thoả mãn
 A. 0 ≤ α < 90°.
 B. α = 90°.
 *C. 90° < α ≤ 180°.
 D. α = 0.
+Lời giải: A = Fs cos α < 0 khi cos α < 0, tức 90° < α ≤ 180°.
 
 Câu 12. Một ô tô đang xuống dốc. Công của trọng lực tác dụng lên ô tô là
 *A. công phát động.
 B. công cản.
 C. bằng 0.
 D. không xác định được.
+Lời giải: Xuống dốc, trọng lực có thành phần cùng hướng chuyển động: công phát động.
 
 Câu 13. Một vật trượt trên mặt sàn nằm ngang. Công của lực ma sát trượt tác dụng lên vật là
 A. công phát động.
 *B. công cản.
 C. bằng 0.
 D. luôn dương.
+Lời giải: Ma sát ngược hướng chuyển động nên sinh công cản.
 
 Câu 14. Một máy nâng đưa ô tô có khối lượng 1,5 tấn lên độ cao 160 cm; lấy g = 10 m/s². Công tối thiểu mà máy nâng đã thực hiện là
 A. 2,4 kJ.
 B. 240 kJ.
 *C. 24 kJ.
 D. 15 kJ.
+Lời giải: A = mgh = 1 500 × 10 × 1,6 = 24 000 J = 24 kJ.
 
 Câu 15. Công tối thiểu dùng để đưa một vật có trọng lượng P lên độ cao h
 A. lớn hơn khi đưa lên theo mặt phẳng nghiêng.
 B. lớn hơn khi đưa lên theo phương thẳng đứng.
 *C. luôn bằng P.h, không phụ thuộc vào đường đi.
 D. bằng 0.
+Lời giải: Công tối thiểu để nâng vật lên độ cao h bằng P.h, không phụ thuộc đường đi.
 
 Câu 16. Một người kéo thùng hàng trượt trên sàn bằng một dây hợp với phương ngang góc 30°, lực tác dụng lên dây là 150 N. Công của lực đó khi thùng trượt được 29 m xấp xỉ bằng
 A. 4 350 J.
 *B. 3 767 J.
 C. 2 175 J.
 D. 5 172 J.
+Lời giải: A = F.s.cos α = 150 × 29 × cos 30° = 3 767 J.
 
 Câu 17. Cho một miếng đồng tiếp xúc với ngọn lửa, miếng đồng nóng lên. Quá trình truyền năng lượng này
 A. là thực hiện công vì ngọn lửa tác dụng lực lên miếng đồng.
 *B. không phải là thực hiện công mà là truyền nhiệt.
 C. là chuyển hoá điện năng thành nhiệt năng.
 D. không có sự truyền năng lượng.
+Lời giải: Lửa làm nóng đồng là truyền nhiệt, không phải thực hiện công.
 
 Câu 18. Lực nào sau đây là lực thế (lực bảo toàn)?
 A. Lực ma sát trượt.
 *B. Lực hấp dẫn.
 C. Lực cản của không khí.
 D. Lực kéo của động cơ.
+Lời giải: Lực hấp dẫn là lực thế; ma sát, lực cản, lực kéo không phải.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một bạn học sinh có khối lượng 50 kg đi lên một cầu thang gồm 20 bậc, mỗi bậc cao 15 cm, dài 20 cm. Lấy g = 10 m/s².
@@ -131,22 +149,27 @@ a) Cơ năng của quả bóng giảm dần. (Đ)
 b) Hiện tượng này trái với định luật bảo toàn năng lượng. (S)
 c) Một phần cơ năng của quả bóng đã chuyển hoá thành nhiệt năng (và năng lượng âm thanh). (Đ)
 d) Tổng năng lượng của quả bóng và môi trường xung quanh được bảo toàn. (Đ)
+Lời giải: Độ cao giảm vì một phần cơ năng thành nhiệt năng, âm thanh; tổng năng lượng vẫn bảo toàn, không trái định luật.
 
 Câu 4. Một máy nâng đưa một ô tô khối lượng 1,2 tấn lên cao 2 m; lấy g = 10 m/s².
 a) Lực nâng tối thiểu có độ lớn 12 000 N. (Đ)
 b) Công tối thiểu của máy nâng là 24 kJ. (Đ)
 c) Trong quá trình nâng, trọng lực tác dụng lên ô tô sinh công phát động. (S)
 d) Công của trọng lực trong quá trình nâng là −24 000 J. (Đ)
+Lời giải: F = mg = 12 000 N; A = 12 000 × 2 = 24 kJ. Trọng lực ngược hướng đi lên nên sinh công cản −24 000 J.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một lực 50 N không đổi, cùng hướng chuyển động, làm vật đi được 8 m. Công của lực là bao nhiêu jun?
 Đáp án: 400
+Lời giải: A = F.s = 50 × 8 = 400 J.
 
 Câu 2. Một lực 40 N không đổi hợp với hướng chuyển động góc 60°, vật đi được 10 m. Công của lực là bao nhiêu jun?
 Đáp án: 200
+Lời giải: A = F.s.cos α = 40 × 10 × cos 60° = 200 J.
 
 Câu 3. Nâng đều một vật có khối lượng 25 kg lên cao 4 m; lấy g = 10 m/s². Công tối thiểu của lực nâng là bao nhiêu jun?
 Đáp án: 1000
+Lời giải: A = mgh = 25 × 10 × 4 = 1 000 J.
 
 Câu 4. Một người kéo xe bằng lực 300 N hợp với hướng chuyển động góc 30°, xe đi được 20 m. Công của lực kéo là bao nhiêu kilôjun? (Làm tròn đến hàng phần mười.)
 Đáp án: 5,2|5.2
@@ -158,3 +181,4 @@ Lời giải: Fms = 4 N; |A| = 4 . 5 = 20 J (công cản).
 
 Câu 6. Một người khối lượng 60 kg đi lên cầu thang gồm 15 bậc, mỗi bậc cao 20 cm; lấy g = 10 m/s². Công tối thiểu người đó phải thực hiện là bao nhiêu jun?
 Đáp án: 1800
+Lời giải: Độ cao h = 15 × 0,2 = 3 m; A = 60 × 10 × 3 = 1 800 J.

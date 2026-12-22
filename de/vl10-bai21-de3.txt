@@ -8,108 +8,126 @@ A. thương của lực và cánh tay đòn.
 *B. tích của lực với cánh tay đòn của nó.
 C. tổng của lực và cánh tay đòn.
 D. tích của lực với khối lượng của vật.
+Lời giải: Moment lực bằng tích của lực với cánh tay đòn.
 
 Câu 2. Hai lực có độ lớn bằng nhau tác dụng lên cùng một vật có trục quay cố định. Lực gây ra moment lớn hơn là lực có
 A. điểm đặt gần trục quay hơn.
 *B. cánh tay đòn lớn hơn.
 C. giá đi qua trục quay.
 D. phương song song với trục quay.
+Lời giải: Cùng độ lớn, lực có cánh tay đòn lớn hơn tạo moment lớn hơn.
 
 Câu 3. Một lực 30 N có cánh tay đòn 20 cm đối với trục quay. Moment của lực là
 A. 600 N.m.
 B. 1,5 N.m.
 *C. 6 N.m.
 D. 50 N.m.
+Lời giải: M = F.d = 30 × 0,2 = 6 N.m.
 
 Câu 4. Cánh tay đòn của lực bằng 0 khi
 A. lực có độ lớn rất lớn.
 *B. giá của lực đi qua trục quay.
 C. lực vuông góc với vật.
 D. điểm đặt của lực ở xa trục quay.
+Lời giải: Giá lực đi qua trục quay thì cánh tay đòn bằng 0.
 
 Câu 5. Khi dùng búa để nhổ đinh, điểm đóng vai trò trục quay là
 A. đầu đinh.
 *B. điểm tì của búa trên mặt gỗ.
 C. tay cầm búa.
 D. trọng tâm của búa.
+Lời giải: Khi nhổ đinh, búa quay quanh điểm tì trên mặt gỗ.
 
 Câu 6. Bập bênh đứng cân bằng nằm ngang khi
 A. hai người có trọng lượng bằng nhau trong mọi trường hợp.
 *B. moment của trọng lực hai người đối với trục quay bằng nhau (và làm quay ngược chiều nhau).
 C. hai người ngồi cách trục bằng nhau trong mọi trường hợp.
 D. tổng trọng lượng hai người bằng 0.
+Lời giải: Bập bênh cân bằng khi moment trọng lực của hai người bằng nhau và ngược chiều.
 
 Câu 7. Trên bập bênh, em có trọng lượng 200 N ngồi cách trục 1,8 m. Anh có trọng lượng 450 N phải ngồi phía bên kia, cách trục
 A. 1,8 m.
 B. 4,05 m.
 *C. 0,8 m.
 D. 1,25 m.
+Lời giải: Quy tắc moment: 200 × 1,8 = 450 × d nên d = 0,8 m.
 
 Câu 8. Một thanh quay được quanh trục cố định ở đầu O. Một lực 8 N vuông góc với thanh, đặt tại điểm cách O 40 cm. Moment của lực đối với trục O là
 *A. 3,2 N.m.
 B. 320 N.m.
 C. 20 N.m.
 D. 0,2 N.m.
+Lời giải: M = F.d = 8 × 0,4 = 3,2 N.m.
 
 Câu 9. Trường hợp nào sau đây ta tác dụng vào vật một ngẫu lực?
 A. Treo vật vào lò xo.
 *B. Dùng hai ngón tay vặn nắp chai.
 C. Đẩy xe về phía trước.
 D. Kéo gàu nước lên bằng dây.
+Lời giải: Hai ngón tay vặn nắp chai tạo ngẫu lực.
 
 Câu 10. Ngẫu lực không làm vật chuyển động tịnh tiến vì
 *A. hai lực có độ lớn bằng nhau, ngược chiều nên hợp lực của chúng bằng 0.
 B. hai lực cùng chiều.
 C. hai lực đặt vào hai vật khác nhau.
 D. hai lực có giá trùng nhau.
+Lời giải: Hai lực bằng nhau, ngược chiều nên hợp lực bằng 0, không làm vật tịnh tiến.
 
 Câu 11. Một ngẫu lực gồm hai lực có độ lớn 6 N, cánh tay đòn của ngẫu lực là 0,5 m. Moment của ngẫu lực là
 A. 12 N.m.
 *B. 3 N.m.
 C. 6,5 N.m.
 D. 1,5 N.m.
+Lời giải: M = 6 × 0,5 = 3 N.m.
 
 Câu 12. Giữ nguyên độ lớn hai lực của một ngẫu lực, tăng khoảng cách giữa hai giá của lực lên gấp đôi thì moment của ngẫu lực
 A. không đổi.
 B. giảm một nửa.
 *C. tăng gấp đôi.
 D. tăng gấp bốn.
+Lời giải: M = F.d: d gấp đôi thì moment gấp đôi.
 
 Câu 13. Điều kiện cân bằng thứ hai của vật rắn là
 A. tổng các lực tác dụng lên vật bằng 0.
 *B. tổng các moment lực tác dụng lên vật đối với một điểm bất kì chọn làm trục quay bằng 0.
 C. vật chỉ chịu tác dụng của hai lực.
 D. vật phải có trục quay cố định.
+Lời giải: Điều kiện thứ hai: tổng moment đối với trục bất kì bằng 0.
 
 Câu 14. Đặt một chiếc thước dài trên bàn, nâng đầu B lên và giữ yên, đầu A vẫn tì trên mặt bàn. Khi thay đổi lực nâng, thước quay quanh
 A. trục đi qua đầu B.
 *B. trục đi qua đầu A.
 C. trục đi qua trọng tâm của thước.
 D. không quay.
+Lời giải: Đầu A tì trên bàn nên thước quay quanh trục qua A.
 
 Câu 15. Một thước đồng chất, tiết diện đều, dài 1 m, trọng lượng 6 N, đầu A tì trên mặt bàn. Nâng đầu B bằng một lực thẳng đứng để giữ thước nằm ngang. Độ lớn lực nâng là
 A. 6 N.
 *B. 3 N.
 C. 12 N.
 D. 1,5 N.
+Lời giải: Quy tắc moment với trục qua A: F × 1 = 6 × 0,5 nên F = 3 N.
 
 Câu 16. Một người dùng đòn gánh dài 1,5 m gánh hai thúng: thúng gạo nặng 300 N và thúng ngô nặng 200 N ở hai đầu đòn gánh (bỏ qua trọng lượng đòn gánh). Vai người phải đặt cách thúng gạo
 A. 0,9 m.
 B. 0,75 m.
 *C. 0,6 m.
 D. 1 m.
+Lời giải: Đặt vai cách thúng gạo x: 300x = 200(1,5 − x) nên x = 0,6 m.
 
 Câu 17. Cẳng tay nằm ngang cầm một vật nặng 50 N ở bàn tay, cách khuỷu tay O 30 cm. Lực cơ bắp hướng lên đặt cách O 4 cm (bỏ qua trọng lượng cẳng tay). Để cẳng tay cân bằng, lực cơ bắp có độ lớn
 A. 50 N.
 B. 6,7 N.
 *C. 375 N.
 D. 1 500 N.
+Lời giải: Quy tắc moment: F × 4 = 50 × 30 nên F = 375 N.
 
 Câu 18. Khi áp dụng điều kiện $\sum M = 0$, moment của các lực làm vật quay theo chiều dương và ngược chiều dương được lấy
 A. cùng dấu.
 *B. trái dấu.
 C. đều bằng 0.
 D. đều dương.
+Lời giải: Moment theo chiều dương lấy dấu dương, ngược chiều lấy dấu âm: trái dấu.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Dùng một đòn bẩy để nâng tảng đá nặng 800 N. Tảng đá đè lên đòn tại điểm cách điểm tựa 0,2 m; tay ấn vào đầu kia của đòn, cách điểm tựa 1,6 m, lực của tay vuông góc với đòn (bỏ qua trọng lượng đòn).
@@ -117,12 +135,14 @@ a) Moment của lực do tảng đá đè lên đòn đối với điểm tựa 
 b) Lực tối thiểu của tay để nâng được tảng đá là 100 N. (Đ)
 c) Dời điểm tựa ra xa tảng đá hơn thì lực tay cần dùng nhỏ hơn. (S)
 d) Đòn bẩy cho lợi về lực khi cánh tay đòn của lực tay lớn hơn cánh tay đòn của lực do tảng đá đè lên. (Đ)
+Lời giải: M = 800 × 0,2 = 160 N.m; F = 160 : 1,6 = 100 N. Dời điểm tựa xa tảng đá thì cánh tay đòn của tảng đá tăng, tay giảm, nên phải dùng lực lớn hơn.
 
 Câu 2. Một thanh dài 0,6 m có trục quay cố định đi qua trung điểm. Tác dụng vào hai đầu thanh hai lực song song, ngược chiều, mỗi lực 10 N, vuông góc với thanh.
 a) Mỗi lực có moment 3 N.m đối với trục quay. (Đ)
 b) Moment của ngẫu lực là 6 N.m. (Đ)
 c) Hai lực làm thanh quay theo hai chiều ngược nhau. (S)
 d) Hợp lực của hai lực bằng 0. (Đ)
+Lời giải: Mỗi lực: 10 × 0,3 = 3 N.m; ngẫu lực: 10 × 0,6 = 6 N.m. Hai lực cùng làm thanh quay theo một chiều.
 
 Câu 3. Trên bập bênh, em có trọng lượng 200 N ngồi cách trục 1,5 m; anh có trọng lượng 500 N ngồi phía bên kia.
 a) Moment của trọng lực của em đối với trục quay là 300 N.m. (Đ)
@@ -141,15 +161,19 @@ Lời giải: Theo phương ngang: Fmsn = NB = 30 N, hướng về phía tườn
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một lực 40 N có cánh tay đòn 15 cm đối với trục quay. Moment của lực là bao nhiêu N.m?
 Đáp án: 6
+Lời giải: M = F.d = 40 × 0,15 = 6 N.m.
 
 Câu 2. Để tạo moment 12 N.m đối với trục quay bằng một lực có cánh tay đòn 0,4 m thì lực phải có độ lớn bao nhiêu niutơn?
 Đáp án: 30
+Lời giải: $F = \dfrac{12}{0{,}4} = 30$ N.
 
 Câu 3. Một ngẫu lực có moment 1,5 N.m, mỗi lực có độ lớn 5 N. Khoảng cách giữa hai giá của lực là bao nhiêu xentimét?
 Đáp án: 30
+Lời giải: $d = \dfrac{M}{F} = \dfrac{1{,}5}{5} = 0{,}3$ m = 30 cm.
 
 Câu 4. Trên bập bênh, bạn A trọng lượng 300 N ngồi cách trục 1 m. Bạn B trọng lượng 250 N phải ngồi cách trục bao nhiêu mét (phía bên kia) để bập bênh cân bằng nằm ngang?
 Đáp án: 1,2|1.2
+Lời giải: Quy tắc moment: 300 × 1 = 250 × d nên d = 1,2 m.
 
 Câu 5. Một đòn gánh dài 1,2 m, hai đầu treo hai thúng nặng 240 N và 160 N (bỏ qua trọng lượng đòn gánh). Vai người gánh phải đặt cách thúng 240 N bao nhiêu xentimét?
 Đáp án: 48
