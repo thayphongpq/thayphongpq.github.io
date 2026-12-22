@@ -1,0 +1,285 @@
+ĐỀ KHẢO SÁT CHẤT LƯỢNG THI TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT LÊ HOÀN - THANH HÓA (MÃ ĐỀ 001)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tàu đệm từ là một phương tiện giao thông chạy trên đệm từ trường. Ưu điểm chính của tàu đệm từ so với tàu hỏa là
+A. không cần cung cấp điện năng để hoạt động.
+B. hoạt động được trên mọi địa hình.
+*C. loại bỏ hoàn toàn ma sát giữa xe và đường ray khi chạy.
+D. khả năng chịu tải trọng lớn hơn.
+Lời giải: Khi chạy, tàu đệm từ được lực từ nâng lên khỏi đường ray. Nhờ đó, ma sát do tiếp xúc giữa tàu và đường ray được loại bỏ.
+
+Câu 2. Xét đoạn dây dẫn thẳng, dài mang dòng điện đặt trong từ trường đều theo phương vuông góc với đường sức từ. Hình vẽ nào sau đây biểu diễn đúng phương, chiều của lực từ tác dụng lên dây dẫn mang dòng điện?
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h1.png
+A. Hình 2.
+*B. Hình 1.
+C. Hình 3.
+D. Hình 4.
+Lời giải: Áp dụng quy tắc bàn tay trái cho Hình 1. Đường sức từ đi vào mặt phẳng hình vẽ, còn dòng điện chạy sang trái. Khi đặt bàn tay sao cho đường sức từ đi vào lòng bàn tay và các ngón tay hướng theo dòng điện, ngón cái chỉ xuống dưới, đúng với chiều lực từ trong Hình 1.
+
+Câu 3. Hình bên dưới mô tả sơ đồ nguyên lí hoạt động của ampe kế khung quay.
+**Chú thích:**
+(1) Nam châm (2) Lò xo xoắn (3) Chốt âm
+(4) Thang đo (5) Khung dây (6) Kim chỉ thị (7) Chốt dương
+Trong các nhận định sau về nguyên lí hoạt động của ampe kế khung quay, nhận định nào sai?
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h2.png
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h3.png
+A. Khi cường độ dòng điện chạy qua khung dây tăng thì góc lệch của kim chỉ thị so với vị trí ban đầu cũng tăng.
+*B. Khi có dòng điện chạy qua khung dây, khung dây sẽ quay tròn.
+C. Nếu đổi chiều dòng điện chạy qua khung dây thì chiều quay của kim chỉ thị cũng sẽ đổi chiều.
+D. Lò xo xoắn có vai trò tạo ra moment lực cân bằng với moment ngẫu lực của lực từ.
+Lời giải: Dòng điện qua khung tạo moment ngẫu lực từ làm khung quay lệch khỏi vị trí ban đầu. Lò xo xoắn tạo moment cản tăng theo góc lệch. Kim dừng ở góc mà hai moment cân bằng, nên nhận định khung quay tròn là sai.
+
+Câu 4. Tốc độ bay hơi của nước biển trong ruộng muối không phụ thuộc vào yếu tố nào sau đây?
+A. Diện tích mặt thoáng của ruộng muối.
+B. Nhiệt độ không khí và nước biển trong ruộng muối.
+C. Tốc độ gió thổi qua ruộng muối.
+*D. Thể tích lượng nước biển trong ruộng muối.
+Lời giải: Tốc độ bay hơi ở mặt thoáng phụ thuộc vào diện tích mặt thoáng, nhiệt độ và gió. Khi những yếu tố này được giữ cố định, thay đổi thể tích nước trong ruộng muối không trực tiếp làm thay đổi tốc độ bay hơi.
+
+Câu 5. Hệ thức $\Delta U = A + Q$ với $A > 0\text{,}$ $Q < 0$ diễn tả cho quá trình nào của chất khí?
+*A. Nhận công và truyền nhiệt.
+B. Nhận nhiệt và sinh công.
+C. Truyền nhiệt và nội năng giảm.
+D. Nhận công và nội năng giảm.
+Lời giải: Trong hệ thức $\Delta U = A + Q$, $A > 0$ nghĩa là chất khí nhận công và $Q < 0$ nghĩa là chất khí truyền nhiệt ra ngoài. Dấu của $\Delta U$ còn phụ thuộc vào độ lớn của hai đại lượng.
+
+Câu 6. Một người thợ bạc dùng máy khò nhiệt để cung cấp nhiệt lượng cho một miếng bạc làm tăng nhiệt độ miếng bạc đến nhiệt độ nóng chảy. Khi đến nhiệt độ nóng chảy, tiếp tục cung cấp nhiệt năng thì ta xác định được nhiệt lượng miếng bạc thu vào để hóa lỏng hoàn toàn là 26,25 kJ. Khối lượng miếng bạc là
+A. 400 g.
+*B. 0,25 kg.
+C. 25 g.
+D. 0,04 kg.
+Lời giải: Khi bạc đã ở nhiệt độ nóng chảy, nhiệt lượng cần để bạc hóa lỏng hoàn toàn là $Q = m\lambda_{Ag}$. Suy ra $m = Q/\lambda_{Ag}$.
+Tra bảng lấy $\lambda_{Ag} = 105\, kJ/kg$. Dùng cùng đơn vị kJ cho nhiệt lượng rồi thay số:
+$$m = \frac{26,25}{105} = 0,25\, kg.$$
+
+Câu 7. Một lượng khí lí tưởng thực hiện quá trình biến đổi trạng thái được biểu diễn trong hệ tọa độ ($p\text{,}$ $V\text{)}$ bằng một nhánh của đường hypebol như hình vẽ. Giá trị của $x$ trong hình vẽ là
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h4.png
+A. $4,5 \cdot 10^{- 3}\text{.}$
+B. $0,5 \cdot 10^{- 3}\text{.}$
+*C. 4,5.
+D. 0,5.
+Lời giải: Đồ thị là nhánh hypebol đẳng nhiệt, nên theo định luật Boyle, $p_{1}V_{1} = p_{2}V_{2}$. Suy ra $V_{2} = p_{1}V_{1}/p_{2}$.
+Đọc trên hình, $p_{1} = 3 \cdot 10^{5}\, Pa$, $V_{1} = 1,5\,\text{lít}$ và $p_{2} = 10^{5}\, Pa$. Thay số:
+$$V_{2} = \frac{3 \cdot 10^{5}}{10^{5}} \cdot 1,5 = 4,5\,\text{lít}.$$
+Trục thể tích dùng đơn vị lít, nên giá trị cần điền là $x = 4,5$.
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h5.png
+
+Câu 8. Hai bình kín có thể tích lần lượt là $V_{1}\text{,}$ $V_{2}$ chứa cùng một loại khí lí tưởng, cùng nhiệt độ ban đầu $T_{0}$ và cùng thực hiện quá trình biến đổi đẳng tích có đồ thị như hình bên. Biết hai bình được cấp nhiệt như nhau và mỗi bình chứa 1 mol khí. Nhận định nào sau đây đúng?
+A. $V_{1} > V_{2}\text{.}$
+B. Ở cùng thời điểm thì nhiệt độ của lượng khí trong hai bình luôn khác nhau.
+C. Khối lượng khí chứa trong bình có thể tích $V_{1}$ lớn hơn.
+*D. Khi nhiệt độ của lượng khí trong mỗi bình tăng gấp đôi thì áp suất của mỗi lượng khí đó tác dụng thành bình cũng tăng lên gấp đôi.
+Lời giải: Mỗi bình có số mol và thể tích cố định. Từ $pV = nRT$ suy ra $p/T = nR/V$ không đổi đối với từng bình. Khi nhiệt độ tuyệt đối $T$ tăng gấp đôi, áp suất $p$ cũng tăng gấp đôi.
+
+Câu 9. Hình bên biểu diễn sơ đồ hoạt động của cảm biến báo khói ion hóa. Nguồn phóng xạ $\alpha$ Americium $_{95}^{241}\text{Am}$ được đặt giữa hai bản kim loại nối với một pin. Các hạt $\alpha$ được phóng ra làm ion hóa không khí giữa hai bản kim loại đặt song song và nối vào hai cực của nguồn điện, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion trong này sẽ kết hợp với các phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện giữa hai bản kim loại giảm đi. Khi dòng điện giảm tới mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt đến chuông báo cháy.
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h6.png
+A. Tia $\alpha$ phát ra từ nguồn phóng xạ chuyển động tròn xoắn ốc trong khoảng giữa hai bản kim loại.
+B. Tia $\alpha$ phát ra từ nguồn phóng xạ chuyển động song song với hai bản kim loại tích điện trái dấu.
+C. Tia $\alpha$ phát ra từ nguồn phóng xạ bị lệch về phía bản kim loại nhiễm điện dương.
+*D. Tia $\alpha$ phát ra từ nguồn phóng xạ bị lệch về phía bản kim loại nhiễm điện âm.
+Lời giải: Hạt $\alpha$ mang điện tích dương $q = + 2e$. Lực điện $\overrightarrow{F} = q\overrightarrow{E}$ cùng chiều điện trường, hướng từ bản dương sang bản âm. Do đó hạt bị lệch về phía bản âm.
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h7.png
+
+Câu 10. Một lượng khí lí tưởng chứa trong xi lanh có pit-tông di chuyển không ma sát như hình vẽ. Pit-tông có tiết diện $S = 30$ $\text{c}\text{m}^{2}\text{.}$ Ban đầu khối khí có thể tích $V_{1} = 240$ $\text{c}\text{m}^{3}\text{,}$ áp suất $p_{1} = 10^{5}$ Pa. Sau đó, ta kéo pit-tông di chuyển chậm sang phải một đoạn 4 cm để nhiệt độ khối khí không đổi. Áp suất khí trong xi lanh khi đó đã giảm đi
+A. $0,67 \cdot 10^{5}$ Pa.
+*B. $0,33 \cdot 10^{5}$ Pa.
+C. $1,5 \cdot 10^{5}$ Pa.
+D. $0,5 \cdot 10^{5}$ Pa.
+Lời giải: Kéo pit-tông đi một đoạn $d$ làm thể tích khí tăng thêm $Sd$, nên $V_{2} = V_{1} + Sd$. Thay số, $V_{2} = 240 + 30 \cdot 4 = 360\, cm^{3}$.
+Nhiệt độ giữ nguyên, nên $p_{1}V_{1} = p_{2}V_{2}$. Độ giảm áp suất được tính bằng
+$$\Delta p = p_{1} - p_{2} = p_{1}\left( 1 - \frac{V_{1}}{V_{2}} \right).$$
+Thay số, $\Delta p = 10^{5}(1 - 240/360) \approx 0,33 \cdot 10^{5}\, Pa$.
+
+Câu 11. Trong một mẫu chất phóng xạ, tại thời điểm ban đầu ($t = 0\text{)}$, mẫu chất có $N_{0}$ hạt nhân. Biết hằng số phóng xạ và chu kì bán rã của chất phóng xạ này lần lượt là $\lambda$ và $T\text{.}$ Sau đó một khoảng thời gian $\Delta t\text{,}$ số lượng hạt nhân còn lại trong mẫu chất đó ($N_{t}\text{)}$ được xác định bằng biểu thức nào sau đây?
+A. $N_{t} = N_{0} \cdot e^{\lambda\Delta t}\text{.}$
+B. $N_{t} = N_{0} \cdot 2^{\frac{\Delta t}{T}}\text{.}$
+*C. $N_{t} = N_{0} \cdot e^{- \lambda\Delta t}\text{.}$
+D. $N_{t} = N_{0} \cdot 2^{- \Delta t}\text{.}$
+Lời giải: Theo định luật phóng xạ, số hạt nhân chưa phân rã giảm theo hàm mũ $N_{t} = N_{0}e^{- \lambda\Delta t}$, trong đó $\lambda = ln2/T$. Vì $\lambda > 0$, số mũ âm phù hợp với sự giảm dần của $N_{t}$.
+
+Câu 12. Hai dây dẫn thẳng dài được đặt song song với nhau, cách nhau $r = 5$ mm, mỗi dây dài 1 m mang dòng điện 5 A ngược chiều nhau. Lực từ do dây dẫn này tác dụng lên dây dẫn kia bằng
+A. 0,01 N.
+*B. 1 mN.
+C. 3,14 mN.
+D. 6,28 mN.
+Lời giải: Từ trường do dây thứ nhất gây ra tại dây thứ hai có độ lớn $B_{1} = \mu_{0}I_{1}/(2\pi r)$. Dây thứ hai vuông góc với ${\overrightarrow{B}}_{1}$, nên lực từ tác dụng lên đoạn dây dài $\ell$ có độ lớn $F = B_{1}I_{2}\ell$. Do đó
+$$F = \frac{\mu_{0}I_{1}I_{2}\ell}{2\pi r}.$$
+Với $r = 5 \cdot 10^{- 3}\, m$ và $\mu_{0}/(2\pi) \approx 2 \cdot 10^{- 7}\, N/A^{2}$, thay số:
+$$F = 2 \cdot 10^{- 7} \cdot \frac{5 \cdot 5 \cdot 1}{5 \cdot 10^{- 3}} = 10^{- 3}\, N = 1\, mN.$$
+
+Câu 13. Xét một khung dây dẫn kín, hình vuông có cạnh dài 10 cm được đặt trong từ trường đều có độ lớn cảm ứng từ $2 \cdot 10^{- 4}$ T. Biết vectơ pháp tuyến của mặt phẳng khung dây hợp với vectơ cảm ứng từ một góc 60°. Khi cho độ lớn cảm ứng từ giảm đều về 0 trong khoảng thời gian 0,01 s thì độ lớn suất điện động cảm ứng sinh ra trong khung dây bằng
+A. 1 mV.
+B. 1,73 mV.
+*C. $10^{- 4}$ V.
+D. $1,73 \cdot 10^{- 4}$ V.
+Lời giải: Diện tích khung cạnh $a$ là $S = a^{2}$. Từ thông qua khung là $\Phi = BS\cos\alpha$, với $\alpha$ là góc giữa pháp tuyến và vectơ cảm ứng từ. Theo định luật Faraday, khi $B$ giảm đều về $0$, ta có
+$$\left| e_{c} \right| = \frac{|\Delta\Phi|}{\Delta t} = \frac{B_{1}a^{2}\cos\alpha}{\Delta t}.$$
+Đổi $a = 0,10\, m$. Thay số:
+$$\left| e_{c} \right| = \frac{2 \cdot 10^{- 4} \cdot (0,10)^{2} \cdot cos60^{\circ}}{0,01} = 10^{- 4}\, V.$$
+
+Câu 14. Một học sinh đang tìm hiểu cấu tạo và nguyên lí hoạt động của một máy phát điện xoay chiều đơn giản được minh họa như hình bên. Kí hiệu X trên sơ đồ chỉ bộ phận nào sau đây?
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h8.png
+A. Thanh quét.
+B. Khung dây dẫn.
+C. Hai vòng nam châm.
+*D. Vành khuyên.
+Lời giải: Hai mũi tên từ X chỉ vào hai vành khuyên quay cùng khung dây. Mỗi vành nối với một đầu khung và tiếp xúc với thanh quét để đưa dòng điện ra mạch ngoài.
+
+Câu 15. Chọn phát biểu đúng. Sóng điện từ
+A. là sóng dọc.
+*B. là điện từ trường lan truyền trong không gian.
+C. có thành phần điện trường và thành phần từ trường tại một điểm dao động cùng phương.
+D. không truyền được trong chân không.
+Lời giải: Sóng điện từ là điện từ trường lan truyền trong không gian. Trong chân không, điện trường và từ trường của sóng điện từ dao động theo hai phương vuông góc nhau và đều vuông góc với phương truyền sóng.
+
+Câu 16. Hạt nhân deuterium $_{1}^{2}\text{H}$ có khối lượng 2,0136 amu. Biết khối lượng của hạt proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Biết $1$ amu = 931,5 $\text{MeV/}\text{c}^{2}\text{.}$ Năng lượng liên kết riêng của nó bằng
+*A. 1,1178 MeV.
+B. 4,4712 MeV.
+C. 5,589 MeV.
+D. 2,2356 MeV.
+Lời giải: Hạt nhân deuterium có một proton và một neutron. Độ hụt khối là $\Delta m = m_{p} + m_{n} - m_{D}$. Năng lượng liên kết riêng là $W_{lk,r} = \Delta mc^{2}/A$, trong đó số khối $A = 2$.
+Thay số, $\Delta m = 1,0073 + 1,0087 - 2,0136 = 0,0024\, amu$. Dùng quy đổi đề cho:
+$$W_{lk,r} = \frac{0,0024 \cdot 931,5}{2} = 1,1178\, MeV.$$
+
+Câu 17. Sau 3 giờ phóng xạ, số hạt nhân của một mẫu đồng vị phóng xạ chỉ còn 25% số hạt nhân ban đầu. Chu kì bán rã của đồng vị này là
+A. 1 giờ.
+B. 2 giờ.
+C. 2,5 giờ.
+*D. 1,5 giờ.
+Lời giải: Sau thời gian $t$, tỉ số số hạt còn lại so với ban đầu là $N/N_{0} = 2^{- t/T_{1/2}}$.
+Thay $N/N_{0} = 25\% = 1/4 = 2^{- 2}$, suy ra thời gian đã qua bằng hai chu kì bán rã. Vì vậy $T_{1/2} = t/2 = 3/2 = 1,5$ giờ.
+
+Câu 18. Hiện nay, đồng vị phóng xạ $_{9}^{18}\text{F}$ được sử dụng rộng rãi trong việc chẩn đoán các bệnh ung thư nhờ vào công nghệ chụp cắt lớp bằng phát xạ positron (Positron Emission Tomography - PET). Hình bên là máy PET. Giả sử rằng một bệnh nhân được tiêm một lượng chất phóng xạ $_{9}^{18}\text{F}$ với độ phóng xạ là 320 Bq trước khi quá trình chụp ảnh diễn ra. Hỏi sau bao lâu kể từ thời điểm tiêm thì độ phóng xạ trong cơ thể bệnh nhân giảm còn 20 Bq? Biết rằng chu kì bán rã của $_{9}^{18}\text{F}$ là 110 ngày.
+A. 220 ngày.
+B. 418 ngày.
+*C. 440 ngày.
+D. 1 760 ngày.
+Lời giải: Theo định luật phóng xạ, $H = H_{0} \cdot 2^{- t/T_{1/2}}$. Vì vậy số chu kì bán rã đã qua là $t/T_{1/2} = \log_{2}\left( H_{0}/H \right)$.
+Thay số, $H_{0}/H = 320/20 = 16 = 2^{4}$. Thời gian tương ứng với bốn chu kì bán rã. Với $T_{1/2} = 110$ ngày như đề cho, $t = 4 \cdot 110 = 440$ ngày.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hai thỏi băng có khối lượng lần lượt là $m_{1}$ (kg) và $m_{2} = m_{1} + 0,15$ (kg) được đặt trong hai nhiệt lượng kế giống hệt nhau. Cấp nhiệt cho hai thỏi băng bằng nguồn nhiệt (dây nung) có cùng công suất $\mathcal{P}$ không đổi và theo dõi sự thay đổi nhiệt độ của chúng trong 10 phút. Hình bên dưới là đồ thị biểu diễn sự phụ thuộc của độ chênh lệch nhiệt độ $\Delta t$ giữa hai nhiệt lượng kế theo thời gian $\tau\text{.}$ Các điểm ngắt trong đồ thị tương ứng với các thời điểm $\tau_{1} = 70$ s, $\tau_{2} = 95$ s, $\tau_{3} = 345$ s, $\tau_{4} = 468$ s, $\tau_{5} = 600$ s.
+Cho nhiệt nóng chảy riêng của nước đá là $\lambda = 330$ kJ/kg, nhiệt dung riêng của nước đá là $c_{1} = 2100$ J/(kg·K) và nhiệt dung riêng của nước là $c_{2} = 4200$ J/(kg·K). Bỏ qua sự truyền nhiệt ra môi trường và nhiệt lượng kế.
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h9.png
+a) Trong khoảng thời gian từ $\tau = 0$ s đến $\tau_{1} = 70$ s, nhiệt độ của thỏi băng có khối lượng $m_{1}$ tăng đến 0 °C. Đến thời điểm $\tau_{3} = 345$ s, thỏi băng có khối lượng $m_{1}$ nóng chảy hoàn toàn. (Đ)
+b) Khối lượng của hai thỏi băng lần lượt là $m_{1} = 0,42$ kg, $m_{2} = 0,57$ kg. (Đ)
+c) Công suất của nguồn nhiệt là $\mathcal{P} \approx 752$ W. (S)
+d) Nhiệt độ ban đầu của hai thỏi băng xấp xỉ bằng −60 °C. (S)
+Lời giải: a) Đúng: Hai thỏi có cùng nhiệt độ lúc đầu. Trước khi nóng chảy, tốc độ tăng nhiệt độ bằng $\mathcal{P}/\left( mc_{1} \right)$ nên thỏi nhẹ $m_{1}$ nóng lên nhanh hơn và đạt $0\,^{\circ}C$ tại $\tau_{1} = 70\, s$. Tại $\tau_{2}$, thỏi $m_{2}$ cũng đạt $0\,^{\circ}C$. Độ chênh lệch bằng $0$ trong lúc cả hai cùng nóng chảy. Tại $\tau_{3} = 345\, s$, thỏi $m_{1}$ nóng chảy xong, nước từ thỏi này bắt đầu tăng nhiệt độ và độ chênh lệch tăng trở lại.
+b) Đúng: Gọi $\Delta T$ là độ tăng nhiệt độ từ lúc đầu đến $0\,^{\circ}C$. Trong giai đoạn làm nóng đá, nhiệt lượng $\mathcal{P}\tau_{i} = m_{i}c_{1}\Delta T$. Vì $c_{1}$, $\Delta T$ và $\mathcal{P}$ giống nhau, $m_{1}/\tau_{1} = m_{2}/\tau_{2}$. Kết hợp $m_{2} = m_{1} + \Delta m$:
+$$m_{1} = \frac{\tau_{1}\Delta m}{\tau_{2} - \tau_{1}} = \frac{70 \cdot 0,15}{95 - 70} = 0,42\, kg.$$
+Từ đó $m_{2} = 0,42 + 0,15 = 0,57\, kg$.
+c) Sai: Thỏi $m_{1}$ nóng chảy từ $\tau_{1}$ đến $\tau_{3}$. Nhiệt lượng trong giai đoạn này thỏa $\mathcal{P}\left( \tau_{3} - \tau_{1} \right) = m_{1}\lambda$. Suy ra
+$$\mathcal{P} = \frac{m_{1}\lambda}{\tau_{3} - \tau_{1}} = \frac{0,42 \cdot 330\, 000}{345 - 70} = 504\, W.$$
+d) Sai: Khi thỏi $m_{1}$ tăng nhiệt độ từ $t_{0}$ đến $0\,^{\circ}C$, ta có $\mathcal{P}\tau_{1} = m_{1}c_{1}\left( 0 - t_{0} \right)$. Do đó
+$$t_{0} = 0 - \frac{\mathcal{P}\tau_{1}}{m_{1}c_{1}} = 0 - \frac{504 \cdot 70}{0,42 \cdot 2100} = - 40\,^{\circ}C.$$
+
+Câu 2. Một mol khí helium chứa trong một xilanh đậy kín bởi một pit-tông (pit-tông có thể dịch chuyển không ma sát), khối khí thực hiện quá trình biến đổi trạng thái từ (1) → (2) → (3) theo đồ thị hình bên. Biết rằng ở trạng thái (1), khối khí có thể tích $10 \cdot 10^{- 3}$ $\text{m}^{3}$ và áp suất $6 \cdot 10^{5}$ Pa. Ở trạng thái (2), khối khí có thể tích $30 \cdot 10^{- 3}$ $\text{m}^{3}$ và áp suất $2 \cdot 10^{5}$ Pa.
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h10.png
+a) Nhiệt độ của khối khí ở trạng thái (1) xấp xỉ bằng 722 K. (Đ)
+b) Trong quá trình biến đổi trạng thái từ (1) → (2), nhiệt độ lớn nhất của khối khí xấp xỉ bằng 963 K. (Đ)
+c) Trong quá trình biến đổi trạng thái từ (1) → (2), tỉ số giữa động năng tịnh tiến trung bình (của nguyên tử khí helium) cực đại và cực tiểu là $\frac{4}{3}\text{.}$ (Đ)
+d) Công mà khối khí nhận được trong quá trình biến đổi trạng thái từ (2) → (3) xấp xỉ 5 933 J. (S)
+Lời giải: a) Đúng: Từ phương trình khí lí tưởng, $T_{1} = p_{1}V_{1}/(nR)$. Thay số:
+$$T_{1} = \frac{6 \cdot 10^{5} \cdot 10 \cdot 10^{- 3}}{1 \cdot 8,31} \approx 722\, K.$$
+b) Đúng: Gọi $x$ và $y$ là số đọc của thể tích và áp suất theo đơn vị ghi trên các trục. Khi đó $V = x \cdot 10^{- 3}\, m^{3}$ và $p = y \cdot 10^{5}\, Pa$. Đoạn thẳng từ (1) đến (2) đi qua $(10;6)$ và $(30;2)$, nên
+$$y = 6 + \frac{2 - 6}{30 - 10}(x - 10) = 8 - 0,2x.$$
+Vì $T = pV/(nR)$, ta có
+$$T = \frac{100}{nR}\left( 8x - 0,2x^{2} \right) = \frac{100}{nR}\left\lbrack 80 - 0,2(x - 20)^{2} \right\rbrack.$$
+Trên đoạn $10 \leq x \leq 30$, nhiệt độ đạt cực đại tại $x = 20$. Thay số, $T_{\max} = 100 \cdot 80/(1 \cdot 8,31) \approx 963\, K$.
+c) Đúng: Động năng tịnh tiến trung bình của một nguyên tử helium là ${\overline{W}}_{đ} = 3k_{B}T/2$. Nhiệt độ nhỏ nhất trong quá trình (1) đến (2) đạt tại hai đầu đoạn thẳng, nơi $|x - 20|$ lớn nhất. Dùng giá trị $pV$ trước khi làm tròn nhiệt độ:
+$$\frac{{\overline{W}}_{đ,max}}{{\overline{W}}_{đ,min}} = \frac{T_{\max}}{T_{\min}} = \frac{(pV)_{\max}}{(pV)_{\min}} = \frac{8\, 000}{6\, 000} = \frac{4}{3}.$$
+d) Sai: Trên hình, O, (3) và (1) thẳng hàng, nên $p_{3}/V_{3} = p_{1}/V_{1}$. Do (2) đến (3) là quá trình đẳng áp, $p_{3} = p_{2}$. Vì vậy
+$$V_{3} = \frac{p_{2}}{p_{1}}V_{1} = \frac{2 \cdot 10^{5}}{6 \cdot 10^{5}} \cdot 10 \cdot 10^{- 3} = \frac{10}{3} \cdot 10^{- 3}\, m^{3}.$$
+Thể tích giảm nên khối khí nhận công $A_{nhận} = p_{2}\left( V_{2} - V_{3} \right)$. Thay số, $A_{nhận} = 2 \cdot 10^{5}(30 - 10/3) \cdot 10^{- 3} \approx 5\, 333\, J$.
+
+Câu 3. Xét một đoạn dây dẫn AB đồng chất nằm ngang có khối lượng 0,015 kg, thẳng và dài 0,25 m được treo trong từ trường đều có độ lớn cảm ứng từ là 0,15 T, các đường sức từ có phương nằm ngang và vuông góc với đoạn dây dẫn AB, có chiều như hình vẽ bên. Lấy $g = 10$ $\text{m/}\text{s}^{2}\text{.}$ Biết lò xo đang ở trạng thái tự nhiên và dây treo không nhiễm từ. Cho độ cứng của lò xo là 10 N/m.
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h11.png
+a) Dòng điện chạy qua đoạn dây dẫn AB khi đó có chiều từ A đến B. (Đ)
+b) Cường độ dòng điện chạy qua đoạn dây dẫn AB khi đó là 4 A. (Đ)
+c) Khi ta đổi chiều dòng điện chạy qua đoạn dây dẫn AB so với chiều ban đầu thì lực từ tác dụng lên đoạn dây dẫn đó có chiều hướng lên trên. (S)
+d) Sau khi ta đổi chiều dòng điện chạy qua đoạn dây dẫn AB thì lò xo bị biến dạng một đoạn 2 cm. (S)
+Lời giải: a) Đúng: Ban đầu hai lò xo ở chiều dài tự nhiên, nên lực đàn hồi bằng $0$. Lực từ phải hướng thẳng đứng lên để cân bằng trọng lực. Với chiều đường sức từ trên hình, quy tắc bàn tay trái cho chiều dòng điện từ A đến B.
+b) Đúng: Đoạn dây vuông góc với từ trường, nên $F_{t} = BI\ell$. Từ điều kiện cân bằng $F_{t} = mg$, suy ra
+$$I = \frac{mg}{B\ell} = \frac{0,015 \cdot 10}{0,15 \cdot 0,25} = 4\, A.$$
+c) Sai: Khi đổi chiều dòng điện và giữ nguyên từ trường, lực từ đổi chiều. Vì ban đầu lực từ hướng lên nên sau khi đổi chiều dòng điện, lực từ hướng xuống.
+d) Sai: Ở vị trí cân bằng mới, lực từ và trọng lực đều hướng xuống. Hai lực đàn hồi có tổng độ lớn $2k\Delta\ell$, với $k$ là độ cứng của mỗi lò xo. Từ $2k\Delta\ell = mg + BI\ell$, suy ra
+$$\Delta\ell = \frac{mg + BI\ell}{2k} = \frac{0,015 \cdot 10 + 0,15 \cdot 4 \cdot 0,25}{2 \cdot 10} = 0,015\, m = 1,5\, cm.$$
+
+Câu 4. Hạt nhân $_{92}^{235}\text{U}$ hấp thụ một neutron nhiệt rồi vỡ ra thành hai hạt nhân $_{}^{95}\text{X}$ và $_{55}^{137}\text{Cs}$ kèm theo giải phóng một số hạt neutron mới. Biết rằng tổng khối lượng các hạt tương tác lớn hơn tổng khối lượng các hạt sản phẩm là 0,182 amu. Cho 1 amu·$c^{2}$= 931,5 MeV.
+a) Đây là quá trình nhiệt hạch do tỏa ra năng lượng nhiệt rất lớn. (S)
+b) Hạt nhân X là rubidium $_{37}^{95}\text{Rb}\text{.}$ (Đ)
+c) Quá trình này giải phóng kèm theo 3 hạt neutron mới. (S)
+d) Năng lượng tỏa ra sau phản ứng là 169,533 MeV. (Đ)
+Lời giải: a) Sai: Hạt nhân nặng uranium vỡ thành hai hạt nhân nhẹ hơn. Đó là phản ứng phân hạch.
+b) Đúng: Gọi $Z_{X}$ là số proton của hạt nhân X. Bảo toàn điện tích cho $92 + 0 = Z_{X} + 55$. Suy ra $Z_{X} = 92 - 55 = 37$, ứng với rubidium. Vì số khối bằng 95 nên X là $_{37}^{95}Rb$.
+c) Sai: Gọi $\nu$ là số neutron mới sinh ra. Bảo toàn số nucleon cho $235 + 1 = 95 + 137 + \nu$. Do đó $\nu = 236 - 95 - 137 = 4$.
+d) Đúng: Năng lượng tỏa ra là $W = \left( m_{trước} - m_{sau} \right)c^{2}$. Thay độ giảm khối lượng và hệ số quy đổi đề cho:
+$$W = 0,182 \cdot 931,5 = 169,533\, MeV.$$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Xét một nhiệt kế sử dụng hai thang đo khác nhau với cách chọn mốc như sau:
+Thang đo Celsius (nhiệt độ kí hiệu $t\text{,}$ có đơn vị °C) chỉ vạch 0 °C ứng với điểm nước đá tinh khiết đang tan ở áp suất 1 atm và chỉ 100 °C ứng với điểm nước tinh khiết đang sôi ở áp suất 1 atm.
+Thang đo Y (nhiệt độ kí hiệu $T_{Y}\text{,}$ có đơn vị °Y) chỉ vạch −20 °Y ứng với điểm nước đá tinh khiết đang tan ở áp suất 1 atm và chỉ 180 °Y ứng với điểm nước tinh khiết đang sôi ở áp suất 1 atm.
+Ở nhiệt độ bao nhiêu °C thì số chỉ trên hai thang đo cùng giá trị?
+Đáp án: 20
+Lời giải: Gọi $t$ và $T_{Y}$ là các số chỉ trên hai thang đo. Hai thang chia tuyến tính, nên độ tăng giữa các mốc tỉ lệ với độ tăng của số chỉ:
+$$\frac{t - t_{0}}{t_{100} - t_{0}} = \frac{T_{Y} - T_{Y,0}}{T_{Y,100} - T_{Y,0}}.$$
+Thay các mốc, $\frac{t - 0}{100 - 0} = \frac{T_{Y} + 20}{180 + 20}$. Suy ra $T_{Y} = 2t - 20$.
+Hai số chỉ bằng nhau khi $T_{Y} = t$. Do đó $t = 2t - 20$, suy ra $t = 20$.
+Đáp số: $20\,^{\circ}C$.
+
+Câu 2. Một học sinh bố trí thí nghiệm đo nhiệt dung riêng của nước như hình bên. Khối lượng nước được sử dụng là 115 g. Khi công tắc K đóng, số chỉ trên ampe kế và vôn kế lần lượt là 5 A và 24 V.
+Học sinh theo dõi và vẽ đồ thị biểu diễn sự thay đổi nhiệt độ của nước theo thời gian như hình bên dưới.
+Bỏ qua sự trao đổi nhiệt lượng với môi trường, nhiệt lượng kế và que khuấy. Dựa vào tọa độ của hai điểm P và H, hãy tính nhiệt dung riêng của nước theo đơn vị J/(kg·K).
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h12.png
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h13.png
+Đáp án: 4383
+Lời giải: Gọi $\tau_{P},\tau_{H}$ là hai thời điểm tại P và H, còn $t_{P},t_{H}$ là nhiệt độ tương ứng. Theo giả thiết bỏ qua hao phí, nhiệt lượng nước thu vào bằng điện năng dây nung tiêu thụ trong khoảng thời gian đó:
+$$mc\left( t_{H} - t_{P} \right) = UI\left( \tau_{H} - \tau_{P} \right)\quad\quad \Rightarrow \quad\quad c = \frac{UI\left( \tau_{H} - \tau_{P} \right)}{m\left( t_{H} - t_{P} \right)}.$$
+Đọc tọa độ $P(30;35)$ và $H(135;60)$. Lấy giây cho trục thời gian, ta có $\tau_{H} - \tau_{P} = 135 - 30 = 105\, s$ và $t_{H} - t_{P} = 60 - 35 = 25\, K$. Đổi $m = 115\, g = 0,115\, kg$ rồi thay số:
+$$c = \frac{24 \cdot 5 \cdot 105}{0,115 \cdot 25} \approx 4\, 382,61\, J/(kg \cdot K).$$
+Đáp số: khoảng $4\, 383\, J/(kg \cdot K)$.
+
+Câu 3. Một thanh dẫn điện CD trượt không ma sát trên hai thanh kim loại song song đặt trong vùng từ trường đều và vuông góc với các đường sức từ như hình vẽ bên. Biết $B = 0,6$ T, $CD = AB = 0,15$ m, toàn bộ mạch có điện trở 20 Ω. Thanh đang chuyển động về bên trái với vận tốc có độ lớn 6 m/s và có hướng vuông góc với thanh CD. Tính cường độ dòng điện chạy trong mạch theo đơn vị mA (làm tròn kết quả đến hàng đơn vị).
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h14.png
+Đáp án: 27
+Lời giải: Gọi $\ell$ là chiều dài thanh CD. Trong thời gian $\Delta t$, độ lớn phần diện tích mạch thay đổi là $|\Delta S| = \ell v\Delta t$. Vì từ trường vuông góc với mặt phẳng mạch, độ lớn suất điện động cảm ứng là
+$$\left| e_{c} \right| = \frac{|\Delta\Phi|}{\Delta t} = B\ell v.$$
+Theo định luật Ohm, $I = \left| e_{c} \right|/R = B\ell v/R$. Thay số:
+$$I = \frac{0,6 \cdot 0,15 \cdot 6}{20} = 0,027\, A = 27\, mA.$$
+Đáp số: $27\, mA$.
+
+Câu 4. Hiện tượng lưu ảnh của mắt là hiện tượng mà cảm giác về ánh sáng của mắt vẫn được não ghi nhận dù ánh sáng không còn truyền vào mắt nữa. Thời gian lưu ảnh trung bình của mắt người vào khoảng 0,1 s. Thông số này rất quan trọng để các kĩ sư thiết kế tần số của mạng điện xoay chiều dùng trong thắp sáng.
+Một bóng đèn cần điện áp có độ lớn tối thiểu là 100 V để phát sáng, được đặt vào điện áp xoay chiều có giá trị hiệu dụng là 220 V. Tính tần số tối thiểu của điện áp (theo đơn vị Hz) để mắt người không cảm thấy đèn chớp nháy liên tục, làm ảnh hưởng đến sức khỏe của mắt người. (làm tròn kết quả đến hàng phần trăm)
+Đáp án: 1,04
+Lời giải: Gọi $U$ là điện áp hiệu dụng, $U_{0} = \sqrt{2}\, U$ là biên độ và $U_{\min}$ là ngưỡng phát sáng. Chọn gốc thời gian tại một lần điện áp qua $0$, ta có $u = U_{0}\sin(2\pi ft)$. Quanh lần qua $0$ này, đèn tắt khi $|u| < U_{\min}$.
+Hai biên của khoảng tắt có pha $- \alpha$ và $+ \alpha$, với $\alpha = arcsin\left( U_{\min}/U_{0} \right)$ tính bằng radian. Vậy mỗi khoảng tắt kéo dài
+$$\Delta t_{tắt} = \frac{2\alpha}{2\pi f} = \frac{\alpha}{\pi f}.$$
+Theo mô hình lưu ảnh của đề, khoảng tắt phải không dài hơn thời gian lưu ảnh $\tau$. Từ $\Delta t_{tắt} \leq \tau$ suy ra
+$$f_{\min} = \frac{1}{\pi\tau}\arcsin\left( \frac{U_{\min}}{\sqrt{2}\, U} \right).$$
+Thay số với $\tau = 0,1\, s$:
+$$f_{\min} = \frac{\arcsin\left( 100/\left( 220\sqrt{2} \right) \right)}{3,14 \cdot 0,1} \approx 1,0421\, Hz.$$
+Đáp số: $1,04\, Hz$.
+
+Câu 5. **Sử dụng các thông tin sau cho Câu 5 và Câu 6:** Trong thành phần sữa bò có chứa potassium với nồng độ 2 g/ℓ. Trong đó có 0,0117% là đồng vị phóng xạ potassium $_{19}^{40}\text{K}$ với chu kì bán rã là $1,25 \cdot 10^{9}$ năm.
+Tính độ phóng xạ của đồng vị phóng xạ $_{19}^{40}\text{K}$ có trong 3 lít sữa bò theo đơn vị Bq (làm tròn kết quả đến hàng đơn vị).
+Đáp án: 186
+Lời giải: Gọi $C$ là nồng độ khối lượng kali, $V$ là thể tích sữa và $w$ là phần khối lượng của kali-40 trong lượng kali. Khối lượng kali-40 là $m_{40} = CVw$. Thay số:
+$$m_{40} = 2 \cdot 3 \cdot \frac{0,0117}{100} = 7,02 \cdot 10^{- 4}\, g.$$
+Số hạt nhân kali-40 được tính theo $N = \left( m_{40}/M_{40} \right)N_{A}$. Với $M_{40} \approx 40\, g/mol$:
+$$N = \frac{7,02 \cdot 10^{- 4}}{40} \cdot 6,02 \cdot 10^{23} = 1,05651 \cdot 10^{19}.$$
+Hoạt độ $H_{K} = \lambda N = \left( \ln 2/T_{1/2} \right)N$. Đổi chu kì bán rã sang giây, $T_{1/2} = 1,25 \cdot 10^{9} \cdot 365 \cdot 24 \cdot 3600 = 3,942 \cdot 10^{16}\, s$. Thay số:
+$$H_{K} = \frac{\ln 2}{3,942 \cdot 10^{16}} \cdot 1,05651 \cdot 10^{19} \approx 185,77294\, Bq.$$
+Đáp số: $186\, Bq$.
+
+Câu 6. **Sử dụng các thông tin sau cho Câu 5 và Câu 6:** Trong thành phần sữa bò có chứa potassium với nồng độ 2 g/ℓ. Trong đó có 0,0117% là đồng vị phóng xạ potassium $_{19}^{40}\text{K}$ với chu kì bán rã là $1,25 \cdot 10^{9}$ năm.
+Sau bao lâu thì độ phóng xạ của đồng vị phóng xạ $_{53}^{131}\text{I}$ có trong 3 lít sữa bò ở Ba Lan khi đó giảm xuống bằng độ phóng xạ của đồng vị phóng xạ $_{19}^{40}\text{K}$ được tính ở Câu 5?
+Đáp án: 40,2
+Lời giải: Hoạt độ ban đầu của iodine-131 trong 3 lít sữa bằng hoạt độ trên một lít nhân với thể tích. Do đó $H_{I,0} = \left( 2 \cdot 10^{3} \right) \cdot 3 = 6\, 000\, Bq$.
+Sau thời gian $t$, $H_{I} = H_{I,0}2^{- t/T_{I}}$. Đặt $H_{I} = H_{K}$, lấy logarit cơ số 2 và giải theo $t$:
+$$t = T_{I}\log_{2}\left( \frac{H_{I,0}}{H_{K}} \right).$$
+Dùng kết quả ở Câu 5 trước khi làm tròn đến hàng đơn vị:
+$$t \approx 8,02\log_{2}\left( \frac{6\, 000}{185,77294} \right) \approx 40,207\,\text{ngày}.$$
+Đáp số: khoảng $40,2$ ngày.

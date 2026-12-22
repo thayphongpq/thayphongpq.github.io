@@ -1,0 +1,307 @@
+ĐỀ KIỂM TRA THƯỜNG XUYÊN LẦN 3 - VẬT LÍ 12 - TRƯỜNG THPT NGUYỄN THỊ DIỆU - HCM (MÃ ĐỀ 104)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Công thức nào sau đây không liên quan đến các đẳng quá trình?
+A. $p_{1}V_{1} = p_{2}V_{2}$.
+B. $\frac{p}{T}$ = hằng số.
+C. $\frac{V}{T}$ = hằng số.
+*D. $\frac{p}{V}$ = hằng số.
+Lời giải: Đối với một lượng khí xác định: quá trình đẳng nhiệt có $pV = \text{const}$; quá trình đẳng tích có $\frac{p}{T} = \text{const}$; quá trình đẳng áp có $\frac{V}{T} = \text{const}$. Hệ thức $\frac{p}{V} = \text{const}$ không phải hệ thức của các đẳng quá trình.
+
+Câu 2. Ở nhiệt độ $T_{1}$, áp suất $p_{1}$, khối lượng riêng chất khí là $\rho_{1}$. Ở nhiệt độ $T_{2}$, áp suất $p_{2}$ thì khối lượng riêng của chất khí là $\rho_{2}$. Chỉ ra biểu thức đúng.
+A. $\rho_{2} = \frac{p_{1} \cdot T_{1}}{p_{2} \cdot T_{2}}\rho_{1}$
+B. $\rho_{2} = \frac{p_{2} \cdot T_{2} \cdot T_{1}}{p_{1}}\rho_{1}$
+C. $\rho_{2} = \frac{p_{2} \cdot T_{2}}{p_{1} \cdot T_{1}}\rho_{1}$
+*D. $\rho_{2} = \frac{p_{2} \cdot T_{1}}{p_{1} \cdot T_{2}}\rho_{1}$
+Lời giải: Gọi $M$ là khối lượng mol của chất khí. Từ phương trình trạng thái khí lí tưởng và công thức khối lượng riêng:
+$$pV = \frac{m}{M}RT\quad \Rightarrow \quad\rho = \frac{m}{V} = \frac{pM}{RT}.$$
+Với cùng một chất khí, $M$ không đổi. Suy ra:
+$$\frac{\rho_{2}}{\rho_{1}} = \frac{p_{2}T_{1}}{p_{1}T_{2}}\quad \Rightarrow \quad\rho_{2} = \frac{p_{2}T_{1}}{p_{1}T_{2}}\rho_{1}.$$
+
+Câu 3. Một khối khí xác định ở trạng thái ban đầu xác định. Để đưa nhiệt độ của khí trở lại nhiệt độ ban đầu thông qua sự thay đổi trạng thái, các quá trình có thể được thực hiện là
+A. Đầu tiên giảm áp suất đẳng tích, sau đó giảm thể tích đẳng áp.
+B. Đầu tiên tăng áp suất đẳng tích, sau đó tăng thể tích đẳng áp.
+*C. Đầu tiên tăng thể tích đẳng áp, sau đó giảm áp suất đẳng tích.
+D. Đầu tiên giảm thể tích đẳng áp, sau đó giảm áp suất đẳng tích.
+Lời giải: Ở quá trình đẳng áp, $T \sim V$ nên khi tăng thể tích, nhiệt độ tăng. Sau đó, ở quá trình đẳng tích, $T \sim p$ nên khi giảm áp suất, nhiệt độ giảm. Có thể chọn mức giảm áp suất thích hợp để nhiệt độ trở về giá trị ban đầu.
+
+Câu 4. Giác hơi là một liệu pháp sức khỏe truyền thống. Trước tiên dùng một cục bông tẩm cồn đã được châm lửa để làm nóng không khí trong cốc, sau đó nhanh chóng úp ngược cốc xuống vùng cần điều trị, và cốc sẽ dính vào da. Giả sử thể tích khí trong cốc không đổi. Biết nhiệt độ khí trong cốc sau khi hơ nóng là 77 °C, nhiệt độ phòng là 28 °C, và áp suất khí quyển là $10^{5}$ Pa. Khi nhiệt độ khí trong cốc giảm xuống nhiệt độ phòng thì áp suất của khí trong cốc là bao nhiêu kPa (làm tròn kết quả đến chữ số hàng đơn vị)?
+A. 68.
+B. 98.
+C. 89.
+*D. 86.
+Lời giải: Khi vừa úp cốc, áp suất khí trong cốc bằng áp suất khí quyển. Sau đó, thể tích và lượng khí trong cốc không đổi.
+Đổi đơn vị: $T_{1} = 77 + 273 = 350\ \text{K}$; $T_{2} = 28 + 273 = 301\ \text{K}$.
+Áp dụng định luật đẳng tích:
+$$\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}\quad \Rightarrow \quad p_{2} = p_{1}\frac{T_{2}}{T_{1}}.$$
+Thay số: $p_{2} = 10^{5} \cdot \frac{301}{350} = 86000\ \text{Pa} = 86\ \text{kPa}.$
+
+Câu 5. Đối với khí lí tưởng, ta có thể bỏ qua đại lượng nào sau đây?
+A. Tốc độ chuyển động của phân tử khí.
+B. Khối lượng của phân tử khí.
+*C. Kích thước của phân tử khí.
+D. Động lượng của phân tử khí.
+Lời giải: Trong mô hình khí lí tưởng, kích thước của các phân tử rất nhỏ so với khoảng cách giữa chúng nên có thể bỏ qua. Các phân tử vẫn có khối lượng, vận tốc và động lượng.
+
+Câu 6. Khi một lượng khí lí tưởng nhất định thay đổi trạng thái thì sự thay đổi các đại lượng áp suất $p$, thể tích $V$ và nhiệt độ $T$ của nó không thể là
+A. $p$, $V$ và $T$ đều tăng.
+B. $p$ giảm, $V$ và $T$ tăng.
+*C. $p$ và $V$ giảm, $T$ tăng.
+D. $p$ và $T$ tăng, $V$ giảm.
+Lời giải: Phương trình trạng thái của một lượng khí xác định:
+$$T = \frac{pV}{nR}.$$
+Vì $n$ và $R$ không đổi nên khi cả áp suất $p$ và thể tích $V$ giảm thì tích $pV$ giảm, do đó nhiệt độ tuyệt đối $T$ phải giảm, không thể tăng.
+
+Câu 7. Hệ thức nào sau đây không phù hợp với phương trình trạng thái của khí lí tưởng?
+A. $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$
+*B. $\frac{pT}{V}$ = hằng số
+C. $\frac{pV}{T}$ = hằng số
+D. $pV \sim T$
+Lời giải: Từ phương trình trạng thái của khí lí tưởng, với lượng khí xác định:
+$$\frac{pV}{T} = nR = \text{const}.$$
+Do đó $pV \sim T$; còn hệ thức $\frac{pT}{V} = \text{const}$ không phù hợp với phương trình trạng thái tổng quát.
+
+Câu 8. Quan sát các hạt khói chuyển động lơ lửng trong không khí thì
+A. chuyển động của cả các hạt khói và các phân tử khí đều là chuyển động Brown.
+*B. chuyển động của các hạt khói là chuyển động Brown.
+C. chuyển động chậm của các hạt khói là chuyển động Brown còn chuyển động nhanh thì không phải.
+D. chuyển động của các phân tử không khí là chuyển động Brown.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn, không ngừng của các hạt nhỏ lơ lửng trong chất lưu do bị các phân tử chất lưu va chạm từ nhiều phía. Các hạt khói quan sát được có chuyển động Brown.
+
+Câu 9. Hãy dùng đồ thị $p - V$ để tìm xem dãy các quá trình nối tiếp nào có thể khép kín thành một chu trình?
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h1.png
+A. Đun nóng đẳng tích, dãn đẳng nhiệt, dãn đẳng áp.
+*B. Dãn đẳng nhiệt, nén đẳng áp, đun nóng đẳng tích.
+C. Dãn đẳng áp, dãn đẳng nhiệt, làm lạnh đẳng tích.
+D. Dãn đẳng áp, nén đẳng nhiệt, đun nóng đẳng tích.
+Lời giải: Biểu diễn các quá trình nối tiếp trên hệ trục $(p,V)$:
+$1 \rightarrow 2$: dãn đẳng nhiệt, thể tích tăng, áp suất giảm theo đường hypebol.
+$2 \rightarrow 3$: nén đẳng áp, thể tích giảm về thể tích ban đầu, áp suất không đổi.
+$3 \rightarrow 1$: đun nóng đẳng tích, áp suất tăng về áp suất ban đầu.
+Ba quá trình đưa khối khí trở lại trạng thái (1), tạo thành một chu trình kín.
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h2.png
+
+Câu 10. Một khối khí lí tưởng đựng trong một xi-lanh kín cách nhiệt. Đẩy pít-tông để nén khối khí trong xi-lanh, trong quá trình này,
+A. nhiệt độ khối khí không thay đổi.
+*B. nhiệt độ khối khí tăng lên.
+C. nội năng của khối khí giảm.
+D. nội năng của khối khí không thay đổi.
+Lời giải: Xi-lanh cách nhiệt nên $Q = 0$. Khi nén, khí nhận công $A > 0$. Theo định luật I nhiệt động lực học:
+$$\Delta U = Q + A = A > 0.$$
+Nội năng của khí lí tưởng tăng nên nhiệt độ của khối khí tăng.
+
+Câu 11. Gọi $\rho$ là khối lượng riêng của một chất khí lí tưởng xác định trong quá trình biến đổi đẳng áp. Biểu thức nào sau đây biểu diễn đúng mối liên hệ giữa nhiệt độ tuyệt đối $T$ và khối lượng riêng $\rho$?
+*A. $\rho T =$ Const.
+B. $\rho T^{2} =$ Const.
+C. $\frac{T}{\rho} =$ Const.
+D. $\frac{\rho}{T} =$ Const.
+Lời giải: Vì khối lượng khí không đổi, $\rho = \frac{m}{V}$. Trong quá trình đẳng áp:
+$$\frac{V}{T} = \text{const}\quad \Rightarrow \quad\rho T = \frac{mT}{V} = \text{const}.$$
+
+Câu 12. Hình vẽ bên là đồ thị biểu diễn đường đẳng nhiệt của 1 lượng khí lí tưởng xác định. Gọi $S_{1}$, $S_{2}$ lần lượt là diện tích hình chữ nhật OABC và ODEF. Kết luận nào sau đây đúng?
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h3.png
+A. $S_{1} = 1,2S_{2}$.
+B. $S_{1} > S_{2}$.
+*C. $S_{1} = S_{2}$.
+D. $S_{1} < S_{2}$.
+Lời giải: Diện tích hai hình chữ nhật trên đồ thị lần lượt là:
+$$S_{1} = p_{B}V_{B};\quad\quad S_{2} = p_{E}V_{E}.$$
+Hai điểm B và E nằm trên cùng một đường đẳng nhiệt. Theo định luật Boyle:
+$$p_{B}V_{B} = p_{E}V_{E}\quad \Rightarrow \quad S_{1} = S_{2}.$$
+
+Câu 13. Đối với một lượng khí lý tưởng xác định, liên hệ giữa thể tích và nhiệt độ tuyệt đối trong quá trình đẳng áp là:
+A. $\frac{p}{T}$ = hằng số
+B. $pV$ = hằng số
+C. $\frac{p}{V}$ = hằng số
+*D. $\frac{V}{T}$ = hằng số
+Lời giải: Theo định luật Charles, trong quá trình đẳng áp của một lượng khí xác định, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối:
+$$\frac{V}{T} = \text{const}.$$
+
+Câu 14. Nội năng của một khối khí lí tưởng
+A. tăng khi thể tích khối khí tăng và nhiệt độ khối khí không thay đổi.
+*B. tăng khi nhiệt độ khối khí tăng.
+C. tăng khi nhiệt độ khối khí giảm.
+D. tăng khi thể tích khối khí tăng và nhiệt độ khối khí giảm.
+Lời giải: Nội năng của một khối khí lí tưởng xác định chỉ phụ thuộc vào nhiệt độ. Khi nhiệt độ tăng, động năng trung bình của các phân tử tăng nên nội năng của khối khí tăng.
+
+Câu 15. Cho một khối khí lí tưởng có khối lượng 24 g, ở trạng thái ban đầu khối khí chiếm thể tích 8 lít và có nhiệt độ 127 °C. Thực hiện quá trình làm lạnh đẳng áp khối khí đến khi thể tích của nó giảm đi 30% so với thể tích ban đầu. Nhiệt độ của khối khí khi đó bằng bao nhiêu °C?
+A. 89.
+B. 280.
+*C. 7.
+D. −184.
+Lời giải: Nhiệt độ tuyệt đối ban đầu: $T_{1} = 127 + 273 = 400\ \text{K}$.
+Thể tích sau khi làm lạnh giảm 30% nên $V_{2} = 0,7V_{1}$.
+Áp dụng định luật Charles cho quá trình đẳng áp:
+$$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}\quad \Rightarrow \quad T_{2} = T_{1}\frac{V_{2}}{V_{1}}.$$
+Thay số:
+$$T_{2} = 400 \cdot 0,7 = 280\ \text{K}.$$
+Vậy nhiệt độ lúc sau là $t_{2} = 280 - 273 = 7$ °C.
+
+Câu 16. Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích $V$, áp suất $p$ và nhiệt độ tuyệt đối $T$. Hệ thức nào sau đây diễn tả sai định luật Boyle?
+*A. $\frac{p_{1}}{V_{1}} = \frac{p_{2}}{V_{2}}$.
+B. $p_{1}V_{1} = p_{2}V_{2}$.
+C. $\frac{p_{1}}{V_{2}} = \frac{p_{2}}{V_{1}}$.
+D. $pV$ = hằng số.
+Lời giải: Đối với một lượng khí xác định ở nhiệt độ không đổi, định luật Boyle cho:
+$$p_{1}V_{1} = p_{2}V_{2}\quad \Leftrightarrow \quad\frac{p_{1}}{V_{2}} = \frac{p_{2}}{V_{1}}.$$
+Vì vậy, $\frac{p_{1}}{V_{1}} = \frac{p_{2}}{V_{2}}$ là hệ thức sai.
+
+Câu 17. Đối với một lượng khí lí tưởng nhất định, trạng thái khí có thể biến đổi như nào?
+A. Khi nhiệt độ giảm, áp suất tăng và thể tích tăng.
+*B. Khi nhiệt độ giảm, áp suất giảm và thể tích tăng.
+C. Khi nhiệt độ tăng, áp suất giảm và thể tích giảm.
+D. Khi nhiệt độ tăng, áp suất giảm và thể tích không đổi.
+Lời giải: Theo phương trình trạng thái, $pV = nRT$. Khi nhiệt độ giảm thì tích $pV$ phải giảm. Điều này có thể xảy ra nếu áp suất giảm đủ nhiều trong khi thể tích tăng.
+
+Câu 18. Đường biểu diễn nào sau đây biểu diễn mối liên hệ giữa áp suất ($p$) và nghịch đảo thể tích của khối khí ($1/V$) của một lượng khí xác định trong quá trình đẳng nhiệt?
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h4.png
+A. Chỉ đường (3), (4).
+*B. Chỉ đường (2).
+C. Chỉ đường (1), (2).
+D. Chỉ đường (1).
+Lời giải: Theo định luật Boyle, $pV = nRT = \text{const}$. Viết lại:
+$$p = nRT \cdot \frac{1}{V}.$$
+Vì $nRT$ là hằng số dương nên đồ thị $p$ theo $1/V$ là đường thẳng có hệ số góc dương, đường kéo dài đi qua gốc tọa độ. Đó là đường (2).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một học sinh tiến hành thí nghiệm khảo sát quá trình đẳng áp (kiểm nghiệm định luật Charles) đối với một lượng khí lí tưởng xác định. Bộ dụng cụ thí nghiệm được bố trí như hình vẽ. Dựa vào bộ dụng cụ và nguyên lý thí nghiệm, đánh giá tính đúng/sai của các phát biểu sau:
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h5.png
+a) Mục đích của thí nghiệm là chứng minh định luật Charles. (Đ)
+b) Số chỉ của nhiệt kế cho biết nhiệt độ của khối khí bên trong xilanh khi đạt trạng thái cân bằng nhiệt. (Đ)
+c) Để giữ cho áp suất luôn không đổi, người làm thí nghiệm phải chốt chặt piston. (S)
+d) Quá trình biến đổi trạng thái của khối khí trong thí nghiệm là quá trình đẳng nhiệt. (S)
+Lời giải: a) Đúng: Thí nghiệm khảo sát mối liên hệ giữa thể tích và nhiệt độ tuyệt đối của một lượng khí khi áp suất không đổi, qua đó kiểm nghiệm định luật Charles.
+b) Đúng: Khi cân bằng nhiệt, nhiệt độ của khối khí bằng nhiệt độ đo được bằng nhiệt kế.
+c) Sai: Phải để pít-tông có thể dịch chuyển và theo dõi áp kế để điều chỉnh thể tích sao cho áp suất không đổi. Nếu chốt chặt pít-tông, thể tích khí không đổi.
+d) Sai: Thí nghiệm làm thay đổi nhiệt độ và thể tích ở áp suất không đổi nên đây là quá trình đẳng áp.
+
+Câu 2. Một lượng khí lí tưởng xác định biến đổi theo ba giai đoạn từ trạng thái 1 đến trạng thái 2 đến trạng thái 3 rồi về trạng thái 1 như Hình a
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h6.png
+a) Trong hệ trục tọa độ $OpT$ thì quá trình biến đổi trạng thái của lượng khí đã cho có dạng như Hình b. (Đ)
+b) Trong hệ trục tọa độ $OpV$ thì quá trình biến đổi trạng thái của lượng khí đã cho có dạng như Hình c. (S)
+c) Quá trình biến đổi từ trạng thái 1 đến trạng thái 2 là quá trình đẳng áp, thể tích tăng và nhiệt độ tăng. (Đ)
+d) Quá trình biến đổi từ trạng thái 2 đến trạng thái 3 là quá trình đẳng nhiệt, thể tích tăng và áp suất giảm. (S)
+Lời giải: Từ Hình a, xét ba quá trình trên hệ trục $(V,T)$:
+a) Đúng: Quá trình $1 \rightarrow 2$ có $V/T$ không đổi nên $p$ không đổi. Quá trình $2 \rightarrow 3$ có $T$ không đổi, $V$ giảm nên $p$ tăng. Quá trình $3 \rightarrow 1$ có $V$ không đổi, $T$ giảm nên $p$ giảm tỉ lệ với $T$. Đồ thị tương ứng là Hình b.
+b) Sai: Trên hệ trục $(p,V)$, đoạn $1 \rightarrow 2$ phải nằm ngang, đoạn $2 \rightarrow 3$ là một phần đường hypebol, còn đoạn $3 \rightarrow 1$ phải thẳng đứng. Hình c không biểu diễn đúng chu trình.
+c) Đúng: Đoạn $1 \rightarrow 2$ nằm trên đường thẳng kéo dài đi qua gốc tọa độ, tức $V/T = \text{const}$. Do đó, quá trình là đẳng áp với $V$ và $T$ cùng tăng.
+d) Sai: Đoạn $2 \rightarrow 3$ là quá trình đẳng nhiệt nhưng thể tích giảm. Theo định luật Boyle, áp suất tăng.
+
+Câu 3. Khi lấy nước từ một bình đang nút kín, ta chỉ lấy được một ít dù trong bình vẫn còn nhiều nước. Từ hiện tượng đó, một học sinh đã nảy ra ý tưởng thực hiện thí nghiệm xác định áp suất khí quyển bằng các dụng cụ đơn giản sau: Một ống thủy tinh hình trụ trong suốt có nút kín ở trên (N) và vòi nhỏ có khóa (k) ở đáy, thước đo chiều dài. Học sinh này tiến hành thí nghiệm theo các bước sau:
+Bước 1: Đo chiều dài của ống là $L_{0}$, mở nút đổ nước vào ống đến chiều dài là $L_{1}$ rồi nút kín ống ($L_{1} < L_{0}$).
+Bước 2: Mở khóa k để nước chảy ra ngoài cho đến khi nước không chảy ra dù vẫn còn nước trong ống, đo chiều dài cột nước được $L_{2}$.
+Bước 3: Thực hiện các thao tác tính toán và đưa ra kết quả về áp suất khí quyển. Coi khối lượng riêng của nước và gia tốc trọng trường là $D$ và $g$ đã biết, nhiệt độ không đổi trong quá trình thao tác.
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h7.png
+a) Trong quá trình nước chảy ra ở vòi, lượng không khí trong ống thực hiện quá trình đẳng nhiệt. (Đ)
+b) Khi nước đang chảy ra, áp suất khí trong ống không đổi. (S)
+c) Áp suất khí quyển tính theo công thức: $p = \frac{DgL_{2}(L_{0} - L_{1})}{L_{1} - L_{2}}$. (S)
+d) Khi nước trong ống không chảy ra nữa dù vẫn mở khóa k thì áp suất ở đáy ống bằng áp suất khí quyển. (Đ)
+Lời giải: a) Đúng: Lượng khí trong ống không đổi và theo giả thiết, nhiệt độ không đổi trong quá trình thao tác. Do đó, khí biến đổi đẳng nhiệt.
+b) Sai: Khi nước chảy ra, thể tích phần khí tăng. Theo định luật Boyle, $pV = \text{const}$ nên áp suất khí giảm.
+c) Sai: Gọi $p$ là áp suất khí quyển, $p_{2}$ là áp suất khí khi nước ngừng chảy và $S$ là tiết diện ống. Các thể tích khí trước và sau là:
+$$V_{1} = S\left( L_{0} - L_{1} \right);\quad\quad V_{2} = S\left( L_{0} - L_{2} \right).$$
+Khi nước ngừng chảy, áp suất ở vòi bằng áp suất khí quyển:
+$$p = p_{2} + DgL_{2}\quad \Rightarrow \quad p_{2} = p - DgL_{2}.$$
+Áp dụng định luật Boyle:
+$$p\left( L_{0} - L_{1} \right) = \left( p - DgL_{2} \right)\left( L_{0} - L_{2} \right).$$
+Biến đổi phương trình:
+$$p\left( L_{1} - L_{2} \right) = DgL_{2}\left( L_{0} - L_{2} \right).$$
+Suy ra công thức đúng:
+$$p = \frac{DgL_{2}\left( L_{0} - L_{2} \right)}{L_{1} - L_{2}}.$$
+d) Đúng: Khi nước ngừng chảy mà khóa vẫn mở, có sự cân bằng áp suất tại vòi: áp suất của nước ở đáy ống bằng áp suất khí quyển.
+
+Câu 4. Một khối khí lí tưởng đựng trong một xi-lanh kín cách nhiệt. Đẩy pít-tông để nén khối khí trong xi-lanh.
+a) Khối khí truyền nhiệt ra ngoài môi trường. (S)
+b) Nội năng của khối khí tăng lên do khối khí nhận công. (Đ)
+c) Động năng trung bình của các phân tử khí tăng lên. (Đ)
+d) Thế năng tương tác trung bình giữa các phân tử khí giảm do khoảng cách trung bình giữa các phân tử giảm. (S)
+Lời giải: a) Sai: Xi-lanh cách nhiệt nên khí không trao đổi nhiệt với môi trường, tức $Q = 0$.
+b) Đúng: Khi nén, khí nhận công $A > 0$. Theo định luật I nhiệt động lực học, $\Delta U = Q + A = A > 0$, nên nội năng của khí tăng.
+c) Đúng: Nội năng của lượng khí lí tưởng tăng nên nhiệt độ tuyệt đối tăng. Động năng tịnh tiến trung bình của mỗi phân tử $\overline{E_{đ}} = \frac{3}{2}kT$ tăng.
+d) Sai: Trong mô hình khí lí tưởng, thế năng tương tác giữa các phân tử được bỏ qua. Vì vậy không thể kết luận thế năng tương tác trung bình giảm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Xi-lanh và pit-tông (nhẹ) chứa bên trong nó một lượng khí xác định. Ban đầu thể tích khí chứa trong xi-lanh là 1000 cm³. Tiến hành đặt lên pit-tông một gia trọng có khối lượng 10 kg. Biết diện tích của pit-tông là $S = 100$ cm², lấy $g = 10$ m/s², áp suất khí quyển $p_{0} = 10^{5}$ Pa. Khi trạng thái cân bằng thiết lập thể tích của chất khí là $x$ cm³. Xác định $x$ và làm tròn đến chữ số hàng đơn vị. Cho rằng quá trình biến đổi trạng thái của chất khí là đẳng nhiệt.
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h8.png
+Đáp án: 909
+Lời giải: Ban đầu pít-tông nhẹ cân bằng dưới tác dụng của áp suất khí quyển nên $p_{1} = p_{0}$.
+Sau khi đặt gia trọng, lực do áp suất khí trong xi-lanh cân bằng với lực do áp suất khí quyển và trọng lực của gia trọng:
+$$p_{2}S = p_{0}S + mg\quad \Rightarrow \quad p_{2} = p_{0} + \frac{mg}{S}.$$
+Đổi đơn vị: $S = 100\ \text{cm}^{2} = 10^{- 2}\ \text{m}^{2}$.
+Thay số:
+$$p_{2} = 10^{5} + \frac{10 \cdot 10}{10^{- 2}} = 1,1 \cdot 10^{5}\ \text{Pa}.$$
+Áp dụng định luật Boyle cho quá trình đẳng nhiệt:
+$$p_{1}V_{1} = p_{2}V_{2}\quad \Rightarrow \quad V_{2} = \frac{p_{1}V_{1}}{p_{2}}.$$
+Thay số:
+$$V_{2} = \frac{10^{5} \cdot 1000}{1,1 \cdot 10^{5}} \approx 909,09\ \text{cm}^{3}.$$
+Đáp số: 909 cm³.
+
+Câu 2. Một xilanh chứa một lượng khí lí tưởng ở nhiệt độ không đổi, được đậy kín bởi một pít-tông di chuyển không ma sát.
+Lần 1: Nén pít-tông để thể tích khối khí giảm đi 25% so với thể tích ban đầu $V_{0}$, khi đó áp suất của khối khí tăng thêm $\Delta p_{1} = 0,5 \cdot 10^{5}$ Pa.
+Lần 2: Tiếp tục nén pít-tông sao cho thể tích khối khí giảm thêm $\Delta V_{2} = 3$ lít (so với cuối Lần 1), khi đó áp suất khối khí tăng thêm $\Delta p_{2} = 1,0 \cdot 10^{5}$ Pa (so với cuối Lần 1).
+Thể tích ban đầu $V_{0}$ của khối khí bằng bao nhiêu lít?
+Đáp án: 12
+Lời giải: Gọi $p_{0},V_{0}$ là áp suất và thể tích ban đầu của khí; $p_{1},V_{1}$ và $p_{2},V_{2}$ là các đại lượng tương ứng sau hai lần nén.
+Sau lần nén thứ nhất:
+$$V_{1} = 0,75V_{0};\quad\quad p_{1} = p_{0} + \Delta p_{1}.$$
+Vì quá trình đẳng nhiệt nên:
+$$p_{0}V_{0} = \left( p_{0} + \Delta p_{1} \right) \cdot 0,75V_{0}.$$
+Suy ra:
+$$p_{0} = 3\Delta p_{1} = 3 \cdot 0,5 \cdot 10^{5} = 1,5 \cdot 10^{5}\ \text{Pa}.$$
+Sau lần nén thứ hai:
+$$p_{2} = p_{0} + \Delta p_{1} + \Delta p_{2}.$$
+Thay số: $p_{2} = (1,5 + 0,5 + 1,0) \cdot 10^{5} = 3,0 \cdot 10^{5}\ \text{Pa}$.
+Theo định luật Boyle:
+$$p_{0}V_{0} = p_{2}V_{2}\quad \Rightarrow \quad V_{2} = \frac{p_{0}}{p_{2}}V_{0} = 0,5V_{0}.$$
+Mặt khác, thể tích giảm thêm 3 lít trong lần nén thứ hai nên:
+$$V_{1} - V_{2} = 3\quad \Rightarrow \quad 0,75V_{0} - 0,5V_{0} = 3.$$
+Suy ra $V_{0} = 12$ lít.
+Đáp số: 12 lít.
+
+Câu 3. Một chậu thuỷ ngân đặt ở ngoài khí quyển. Biết áp suất khí quyển ở mặt thoáng của thuỷ ngân là $p_{0}$. Một ống nghiệm kín đầu trên có chứa lượng khí lí tưởng có áp suất bằng 1,3 Bar và mức thuỷ ngân trong ống hạ xuống thấp hơn mặt thoáng bên ngoài một đoạn bằng 22 cm. Hãy tính theo đơn vị mmHg áp suất $p_{0}$ (lấy 1 Bar = 750 mmHg, kết quả được làm tròn đến chữ số hàng đơn vị)?
+Hình: de/hinh/thithu-nguyen-thi-dieu-hcm-h9.png
+Đáp án: 755
+Lời giải: Mực thủy ngân trong ống thấp hơn mặt thoáng bên ngoài nên áp suất của khối khí trong ống lớn hơn áp suất khí quyển:
+$$p = p_{0} + \rho_{Hg}gh\quad \Rightarrow \quad p_{0} = p - \rho_{Hg}gh.$$
+Đổi đơn vị:
+$$p = 1,3 \cdot 750 = 975\ \text{mmHg};\quad\quad h = 22\ \text{cm} = 220\ \text{mm}.$$
+Áp suất do cột thủy ngân cao 220 mm gây ra là 220 mmHg.
+Thay số:
+$$p_{0} = 975 - 220 = 755\ \text{mmHg}.$$
+Đáp số: 755 mmHg.
+
+Câu 4. Trước khi khởi hành, người lái xe điều chỉnh áp suất khí trong lốp xe ô tô về giá trị khuyến nghị của nhà sản xuất. Khi đó, nhiệt độ của khí trong lốp xe là 14,5 °C. Sau khi lái xe được một quãng đường, cảm biến cho biết nhiệt độ của khí trong lốp là 48,5 °C. Coi khí trong lốp xe là khí lí tưởng và thể tích lốp xe không thay đổi. Áp suất khí trong lốp xe đã tăng thêm bao nhiêu phần trăm so với giá trị khuyến nghị (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 11,8
+Lời giải: Vì lượng khí và thể tích lốp không đổi, áp dụng định luật đẳng tích:
+$$\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}\quad \Rightarrow \quad\frac{p_{2}}{p_{1}} = \frac{T_{2}}{T_{1}}.$$
+Độ tăng áp suất tính theo phần trăm so với giá trị ban đầu:
+$$\frac{p_{2} - p_{1}}{p_{1}} \cdot 100\% = \frac{T_{2} - T_{1}}{T_{1}} \cdot 100\%.$$
+Đổi đơn vị: $T_{1} = 14,5 + 273 = 287,5\ \text{K}$; $T_{2} = 48,5 + 273 = 321,5\ \text{K}$.
+Thay số:
+$$\frac{321,5 - 287,5}{287,5} \cdot 100\% \approx 11,826\%.$$
+Đáp số: 11,8%.
+
+Câu 5. Trong các trạm không gian vũ trụ, cần thu hồi khí oxygen O₂ từ khí carbon dioxide CO₂ do các nhà du hành thở ra để tái sử dụng. Trong một phương pháp thu hồi, cứ 1,00 mol CO₂ tạo ra 1,00 mol O₂ và 1,00 mol methane CH₄. Sau một thời gian, lượng khí CO₂ thu được là 0,390 kg. Khí CH₄ và O₂ tạo thành từ lượng CO₂ nói trên được chứa trong hai bình khác nhau ban đầu đều chứa khí. Khối lượng mol của CO₂ và O₂ lần lượt là 44,0 g/mol và 32,0 g/mol. Coi các khí là khí lí tưởng.
+Bình chứa khí CH₄ có thể tích 115 lít và được duy trì ở nhiệt độ −45 °C. Áp suất của khí CH₄ trong bình là $x \cdot 10^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,46
+Lời giải: Đổi đơn vị: 0,390 kg = 390 g. Số mol khí carbon dioxide thu được:
+$$n_{CO_{2}} = \frac{m_{CO_{2}}}{M_{CO_{2}}}.$$
+Theo tỉ lệ tạo thành khí đã cho, số mol methane thu được bằng số mol carbon dioxide:
+$$n_{CH_{4}} = n_{CO_{2}} = \frac{390}{44,0}\ \text{mol}.$$
+Đổi đơn vị: $V = 115\ \text{L} = 0,115\ \text{m}^{3}$; $T = - 45 + 273 = 228\ \text{K}$.
+Áp suất do lượng methane tạo thành gây ra trong bình được xác định theo phương trình trạng thái:
+$$p = \frac{n_{CH_{4}}RT}{V}.$$
+Thay số:
+$$p = \frac{\frac{390}{44,0} \cdot 8,31 \cdot 228}{0,115} \approx 1,46033 \cdot 10^{5}\ \text{Pa}.$$
+Đáp số: x = 1,46 (ứng với lượng methane tạo thành).
+
+Câu 6. Một bình khí Hydrogen đựng trong bình có thể tích 2 lít ở áp suất 1,5 atm, nhiệt độ 27 °C. Đun nóng khí đến nhiệt độ 127 °C. Xem rằng thể tích bình không đổi. Áp suất khí trong bình lúc sau là bao nhiêu atm (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 2
+Lời giải: Nhiệt độ tuyệt đối ban đầu và lúc sau:
+$$T_{1} = 27 + 273 = 300\ \text{K};\quad\quad T_{2} = 127 + 273 = 400\ \text{K}.$$
+Bình có thể tích không đổi, áp dụng định luật đẳng tích:
+$$\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}\quad \Rightarrow \quad p_{2} = p_{1}\frac{T_{2}}{T_{1}}.$$
+Thay số:
+$$p_{2} = 1,5 \cdot \frac{400}{300} = 2\ \text{atm}.$$
+Đáp số: 2 atm.

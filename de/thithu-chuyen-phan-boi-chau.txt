@@ -1,0 +1,258 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT 2027 - VẬT LÍ - TRƯỜNG THPT CHUYÊN PHAN BỘI CHÂU - NGHỆ AN (MÃ ĐỀ 0213)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phát biểu nào sau đây đúng khi nói về đặc điểm của chất lỏng?
+A. Không có thể tích xác định nhưng có hình dạng xác định.
+*B. Có thể tích xác định nhưng không có hình dạng xác định.
+C. Có thể tích và hình dạng xác định.
+D. Không có thể tích xác định và không có hình dạng xác định.
+Lời giải: Chất lỏng có thể tích xác định. Hình dạng của nó thay đổi theo phần bình chứa mà nó chiếm.
+
+Câu 2. Trong lĩnh vực an ninh, tia X được ứng dụng để kiểm tra hành lý tại các sân bay chủ yếu dựa vào tính chất nào sau đây?
+*A. Có khả năng đâm xuyên mạnh và mức độ hấp thụ phụ thuộc vào bản chất của vật liệu.
+B. Có khả năng làm phát quang một số chất.
+C. Có khả năng làm ion hóa mạnh không khí.
+D. Truyền thẳng và hoàn toàn không bị hấp thụ bởi các vật liệu.
+Lời giải: Tia X xuyên qua hành lí và bị các vật liệu làm suy giảm khác nhau. Đầu thu ghi cường độ tia X truyền qua để tạo ảnh có độ tương phản giữa các vật bên trong.
+
+Câu 3. Truyền một nhiệt lượng $Q$ cho $m$ (kg) một chất rắn làm nhiệt độ của nó tăng lên một lượng là $\Delta t$ (không làm nó chuyển sang thể lỏng). Nhiệt dung riêng của chất này là
+*A. $\frac{Q}{m \cdot \Delta t}\text{.}$
+B. $\frac{Q \cdot \Delta t}{m}\text{.}$
+C. $\frac{Q \cdot m}{\Delta t}\text{.}$
+D. $\frac{m \cdot \Delta t}{Q}\text{.}$
+Lời giải: Chất rắn tăng nhiệt độ mà chưa chuyển thể, nên $Q = mc\Delta t$. Chia hai vế cho $m\Delta t$, được
+$$c = \frac{Q}{m\Delta t}.$$
+
+Câu 4. Đối với khí lí tưởng, ta có thể bỏ qua đại lượng nào sau đây?
+A. Khoảng cách giữa các phân tử khí.
+B. Khối lượng của phân tử khí.
+C. Tốc độ chuyển động của phân tử khí.
+*D. Kích thước của phân tử khí.
+Lời giải: Trong mô hình khí lí tưởng, kích thước mỗi phân tử rất nhỏ so với khoảng cách giữa các phân tử. Vì vậy, có thể bỏ qua kích thước phân tử.
+
+Câu 5. **Sử dụng các thông tin ở bảng dưới đây cho Câu 5 và Câu 6.**
+Các miếng Nhôm, Đồng, Sắt và Vàng có cùng khối lượng. Nếu lần lượt cung cấp cho các miếng kim loại trên một nhiệt lượng bằng nhau thì miếng kim loại nào tăng nhiệt độ nhiều nhất?
+A. Đồng.
+B. Nhôm.
+*C. Vàng.
+D. Sắt.
+Lời giải: Từ $Q = mc\Delta t$, suy ra $\Delta t = Q/(mc)$. Với cùng $Q$ và $m$, chất có nhiệt dung riêng nhỏ nhất tăng nhiệt độ nhiều nhất. Trong bốn kim loại, vàng có $c = 129\, J/(kg \cdot K)$, nhỏ nhất.
+
+Câu 6. **Sử dụng các thông tin ở bảng dưới đây cho Câu 5 và Câu 6.**
+Thả 100 g vàng vào cốc chứa 100 g nước ở cùng nhiệt độ ban đầu. Cung cấp cho hệ một nhiệt lượng $Q$ và chờ cho đến khi hệ đạt trạng thái cân bằng nhiệt. Phát biểu nào sau đây đúng khi so sánh nhiệt lượng mà các chất hấp thụ?
+A. Chưa đủ dữ liệu để xác định.
+B. Hai chất hấp thụ lượng nhiệt như nhau.
+C. Vàng hấp thụ lượng nhiệt lớn hơn.
+*D. Nước hấp thụ lượng nhiệt lớn hơn.
+Lời giải: Vàng và nước có cùng nhiệt độ ban đầu và cùng nhiệt độ khi cân bằng nên độ tăng nhiệt độ $\Delta t$ bằng nhau. Với hai khối lượng bằng nhau, công thức $Q = mc\Delta t$ cho
+$$\frac{Q_{\text{nước}}}{Q_{\text{vàng}}} = \frac{c_{\text{nước}}}{c_{\text{vàng}}} = \frac{4200}{129} \approx 32,6.$$
+Vậy nước hấp thụ nhiều nhiệt lượng hơn vàng.
+
+Câu 7. Trong quá trình biến đổi đẳng áp của một lượng khí lí tưởng xác định thì
+A. thể tích tỷ lệ nghịch với nhiệt độ.
+*B. thể tích tỷ lệ thuận với nhiệt độ.
+C. khi thể tích giảm 2 lần, nhiệt độ giảm 4 lần.
+D. khi thể tích tăng, nhiệt độ không đổi.
+Lời giải: Từ $pV = nRT$, khi áp suất và số mol không đổi ta có $V/T = nR/p$ không đổi. Do đó thể tích tỉ lệ thuận với nhiệt độ tuyệt đối $T$, đo bằng kelvin.
+
+Câu 8. Một khối khí lí tưởng gồm $n$ mol khí ở nhiệt độ tuyệt đối $T$ và có thể tích $V\text{.}$ Áp suất $p$ của khối khí này tác dụng lên thành bình được tính bằng biểu thức nào sau đây?
+A. $p = \frac{V}{nRT}\text{.}$
+B. $p = \frac{RT}{nV}\text{.}$
+C. $p = \frac{nV}{RT}\text{.}$
+*D. $p = \frac{nRT}{V}\text{.}$
+Lời giải: Từ phương trình trạng thái khí lí tưởng $pV = nRT$, chia hai vế cho $V$ thu được
+$$p = \frac{nRT}{V}.$$
+
+Câu 9. Phát biểu nào sau đây là đúng về quá trình biến đổi trạng thái của một lượng khí lí tưởng xác định?
+A. Áp suất và thể tích cùng tăng thì nhiệt độ của lượng khí giảm.
+*B. Thể tích không đổi, nhiệt độ tăng thì áp suất của lượng khí tăng.
+C. Áp suất không đổi, nhiệt độ tăng thì thể tích của lượng khí giảm.
+D. Nhiệt độ không đổi, thể tích giảm thì áp suất của lượng khí giảm.
+Lời giải: Với lượng khí xác định, $p = nRT/V$. Giữ nguyên thể tích thì $p$ tỉ lệ thuận với nhiệt độ tuyệt đối $T$. Do đó tăng nhiệt độ làm áp suất tăng.
+
+Câu 10. Một khối khí lí tưởng xác định giãn nở đẳng áp. Phát biểu nào sau đây là đúng?
+A. Động năng trung bình của các phân tử trong khối khí giảm.
+*B. Mật độ phân tử của khối khí giảm.
+C. Khoảng cách trung bình giữa các phân tử trong khối khí không đổi.
+D. Nhiệt độ của khối khí giảm.
+Lời giải: Mật độ phân tử là $N/V$. Khí giãn nở nên $V$ tăng, còn số phân tử $N$ giữ nguyên. Vì vậy mật độ phân tử giảm.
+
+Câu 11. Để làm bay hơi một chất có khối lượng $m$ ở nhiệt độ sôi, cần cung cấp một nhiệt lượng $Q\text{.}$ Nhiệt hóa hơi riêng của chất đó được xác định bởi
+A. $L = Q \cdot m\text{.}$
+B. $L = \frac{m}{Q}\text{.}$
+*C. $L = \frac{Q}{m}\text{.}$
+D. $L = Q + m\text{.}$
+Lời giải: Nhiệt lượng dùng để hóa hơi hoàn toàn khối lượng $m$ ở nhiệt độ sôi là $Q = mL$. Suy ra
+$$L = \frac{Q}{m}.$$
+
+Câu 12. Khi một lượng nước đá (thể rắn) tan thành nước lỏng ở cùng một nhiệt độ, đại lượng nào sau đây của hệ không thay đổi?
+*A. Khối lượng của toàn bộ hệ chất.
+B. Cấu trúc trật tự của các phân tử.
+C. Lực tương tác giữa các phân tử.
+D. Khoảng cách trung bình giữa các phân tử.
+Lời giải: Nóng chảy là sự chuyển từ thể rắn sang thể lỏng. Các phân tử thay đổi cách sắp xếp, còn khối lượng toàn bộ lượng nước và nước đá được bảo toàn.
+
+Câu 13. Nhiệt dung riêng là đại lượng đặc trưng cho khả năng hấp thụ hoặc tỏa nhiệt của chất, đóng vai trò cốt lõi trong việc thiết kế
+A. các hệ thống bôi trơn động cơ.
+B. các hệ thống giảm áp suất.
+*C. các hệ thống làm mát, sưởi ấm.
+D. các hệ thống treo phương tiện.
+Lời giải: Nhiệt lượng trao đổi khi chất tăng hoặc giảm nhiệt độ được tính bằng $Q = mc|\Delta t|$. Vì thế nhiệt dung riêng $c$ giúp chọn chất truyền nhiệt và tính công suất cho hệ thống làm mát, sưởi ấm.
+
+Câu 14. **Sử dụng các thông tin sau cho Câu 14 và Câu 15.**
+Bước sóng trên mặt nước có giá trị bằng
+A. 8 cm.
+B. 16 cm.
+*C. 12 cm.
+D. 36 cm.
+Lời giải: Tính cả M và C có bốn đỉnh sóng, tạo ba khoảng liên tiếp. Hai đỉnh kế tiếp cách nhau một bước sóng, nên $MC = 3\lambda$. Do đó
+$$\lambda = \frac{MC}{3} = \frac{36}{3} = 12\, cm.$$
+
+Câu 15. **Sử dụng các thông tin sau cho Câu 14 và Câu 15.**
+Tốc độ truyền sóng trên mặt nước có giá trị bằng
+*A. 60 cm/s.
+B. 30 cm/s.
+C. 120 cm/s.
+D. 100 cm/s.
+Lời giải: Tần số sóng bằng số vòng quay của đĩa trong một giây. Vì vậy $f = 300/60 = 5\, Hz$. Dùng bước sóng ở Câu 14 và hệ thức $v = \lambda f$, ta được
+$$v = 12 \times 5 = 60\, cm/s.$$
+
+Câu 16. Trong các buổi biểu diễn sân khấu, người ta thường cho băng khô ($\text{CO}_{2}$ rắn) vào nước ấm để tạo ra lớp sương mù màu trắng bao phủ mặt sàn. Phát biểu nào sau đây giải thích đúng cơ chế của hiện tượng trên?
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h2.jpeg
+A. Băng khô thăng hoa giải phóng khí $\text{CO}_{2}$ màu trắng lơ lửng trên mặt sàn.
+*B. Băng khô thăng hoa thu nhiệt mạnh, làm hơi nước xung quanh ngưng tụ thành các hạt nước nhỏ li ti.
+C. Băng khô bị nóng chảy nhanh chóng tạo ra chất lỏng màu trắng.
+D. Băng khô thăng hoa thành khí $\text{CO}_{2}\text{,}$ khí này ngưng tụ tạo thành mây mù.
+Lời giải: Băng khô thăng hoa và thu nhiệt, làm vùng không khí xung quanh lạnh đi. Hơi nước ngưng tụ thành các giọt nhỏ li ti, tạo lớp sương trắng nhìn thấy được.
+
+Câu 17. Gọi $p\text{,}$ $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lý tưởng xác định. Công thức nào sau đây mô tả đúng định luật Boyle?
+A. $\frac{V}{T} =$ hằng số.
+B. $\frac{p}{T} =$ hằng số.
+C. $VT =$ hằng số.
+*D. $pV =$ hằng số.
+Lời giải: Định luật Boyle áp dụng cho một lượng khí xác định ở nhiệt độ không đổi. Khi đó $pV = nRT$ là hằng số.
+
+Câu 18. Những quá trình chuyển thể nào sau đây thu nhiệt lượng?
+A. Đông đặc và ngưng tụ.
+B. Đông đặc và sôi.
+C. Nóng chảy và ngưng tụ.
+*D. Nóng chảy và sôi.
+Lời giải: Chất rắn thu nhiệt khi nóng chảy. Chất lỏng cũng thu nhiệt khi sôi để chuyển thành hơi.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pit-tông cách nhiệt có thể dịch chuyển không ma sát. Trong mỗi ngăn có một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Dịch chuyển pit-tông thật chậm để nén khí ở ngăn 1 (coi khí biến đổi chuẩn tĩnh, không rò rỉ khí).
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h3.png
+a) Nội năng của khối khí ở ngăn 1 không đổi do ngăn này được cách nhiệt. (S)
+b) Khối khí ở ngăn 1 và khối khí ở ngăn 2 đều nhận công từ pit-tông. (S)
+c) Nhiệt độ của khối khí ở ngăn 2 giảm. (Đ)
+d) Khối khí ở ngăn 1 và khối khí ở ngăn 2 đều không nhận nhiệt lượng từ môi trường bên ngoài. (Đ)
+Lời giải: Quy ước $A$ là công khí nhận. Theo định luật I nhiệt động lực học, $\Delta U = Q + A$. Hai ngăn đều cách nhiệt nên $Q = 0$.
+a) Sai: Khí ở ngăn 1 bị nén nên nhận công, $A_{1} > 0$. Vì vậy nội năng của khí tăng.
+b) Sai: Khi ngăn 1 giảm thể tích, ngăn 2 tăng thể tích. Khí ở ngăn 1 nhận công, còn khí ở ngăn 2 thực hiện công.
+c) Đúng: Ngăn 2 giãn nở đoạn nhiệt nên $\Delta U_{2} = A_{2} < 0$. Nội năng của lượng khí lí tưởng xác định chỉ phụ thuộc vào nhiệt độ, do đó nhiệt độ giảm.
+d) Đúng: Xi lanh và pít-tông cách nhiệt nên nhiệt lượng trao đổi qua các vách và pít-tông đều bằng không.
+
+Câu 2. Khi lặn xuống sâu, cơ thể người chịu tác động của áp suất môi trường tăng cao. Để duy trì cân bằng, lượng khí nitơ hòa tan vào máu và các mô tăng lên đáng kể so với khi ở trên mặt nước. Trong quá trình nổi lên, nếu áp suất giảm từ từ, cơ thể sẽ đào thải lượng nitơ thừa này qua phổi một cách an toàn. Tuy nhiên, nếu thợ lặn nổi lên quá nhanh (giảm áp đột ngột), khí nitơ bị "kẹt" lại sẽ tách khỏi trạng thái hòa tan và chuyển sang dạng bọt khí (như sơ đồ minh họa). Sự hình thành đột ngột của các bọt khí này chèn ép và gây tắc nghẽn mạch máu, dẫn đến hội chứng thuyên tắc khí nguy hiểm, có thể làm tổn thương nghiêm trọng các cơ quan trong cơ thể. Xem bọt khí nitơ có dạng hình cầu và khí trong đó là khí lí tưởng.
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h4.jpeg
+a) Để tránh hiện tượng thuyên tắc khí, thợ lặn cần nổi lên từ từ. (Đ)
+b) Nếu coi nhiệt độ không đổi, khi một bọt khí hình thành trong mạch máu, thể tích các bọt khí sẽ giảm nếu áp suất môi trường tiếp tục giảm. (S)
+c) Nếu áp suất trong các bọt khí giảm 8 lần thì đường kính của nó tăng 2 lần. (Đ)
+d) Để cấp cứu thợ lặn bị thuyên tắc khí, các bác sĩ đưa bệnh nhân vào buồng tăng áp nhằm giảm thể tích bọt khí, thúc đẩy hòa tan khí để giảm nguy cơ chèn ép mạch máu đồng thời cung cấp oxy liều cao nuôi dưỡng mô. (Đ)
+Lời giải: a) Đúng: Khi áp suất giảm từ từ, cơ thể có thời gian đào thải nitơ qua phổi, giúp giảm nguy cơ xuất hiện bọt khí do giảm áp.
+b) Sai: Ở nhiệt độ không đổi và với lượng khí trong bọt được coi là cố định, định luật Boyle cho $pV$ không đổi. Khi áp suất của bọt giảm theo áp suất môi trường, thể tích bọt tăng.
+c) Đúng trong mô hình đẳng nhiệt: Gọi $d$ là đường kính của bọt khí. Vì $V = \pi d^{3}/6$ và $p_{1}V_{1} = p_{2}V_{2}$ với cùng lượng khí, ta có
+$$\frac{d_{2}}{d_{1}} = \sqrt[3]{\frac{p_{1}}{p_{2}}} = \sqrt[3]{8} = 2.$$
+d) Đúng: Khi tái tăng áp, áp suất cao hơn làm giảm thể tích bọt khí và thúc đẩy khí hòa tan trở lại. Oxygen trong buồng tăng áp hỗ trợ cung cấp oxygen cho mô và thải nitơ ra khỏi cơ thể. ([CDC Yellow Book]{.underline})
+
+Câu 3. Một nhóm học sinh dự định làm thí nghiệm để xác định nhiệt dung riêng của nước nguyên chất bằng bộ dụng cụ như hình bên gồm: Biến thế nguồn (1); Bộ đo công suất nguồn điện có tích hợp chức năng đo thời gian (2); Nhiệt kế điện tử (3); Nhiệt lượng kế (NLK) có kèm dây điện trở (4); Cân điện tử (5) và các dây nối.
+Nhóm học sinh đó nhận định: Nếu tiến hành đun hai lượng nước khác nhau, với công suất cấp nhiệt và thời gian đun khác nhau, thì số liệu thu được đủ để làm giảm ảnh hưởng của sự trao đổi nhiệt với các phần bên trong của nhiệt lượng kế đến độ chính xác của kết quả đo nhiệt dung riêng.
+Thí nghiệm đã được tiến hành qua hai giai đoạn và được tóm tắt như sau:
+**Giai đoạn 1:** Đun lượng nước có khối lượng $m_{1} = 0,2$ kg với công suất $P_{1} = 20$ W trong thời gian $t_{1} = 460$ s, độ tăng nhiệt độ đo được là $\Delta T_{1} = 10$ °C.
+**Giai đoạn 2:** Đun lượng nước có khối lượng $m_{2} = 0,4$ kg với công suất $P_{2} = 28$ W trong thời gian $t_{2} = 440$ s, độ tăng nhiệt độ đo được là $\Delta T_{2} = 7$ °C.
+Ở cả hai giai đoạn, coi nhiệt lượng do các phần bên trong NLK hấp thụ tỉ lệ với độ tăng nhiệt độ, nhiệt lượng từ trong NLK truyền ra ngoài môi trường là không đáng kể và bỏ qua các ảnh hưởng khác.
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h5.jpeg
+a) Để giảm thiểu sai số do sự bay hơi của nước, thí nghiệm cần được tiến hành ở nhiệt độ thấp hơn nhiều so với nhiệt độ sôi của nước. (Đ)
+b) Nhiệt lượng mà nước hấp thụ được trong Giai đoạn 1 là $P_{1}t_{1}\text{.}$ (S)
+c) Nhiệt dung riêng của nước được xác định qua thí nghiệm trên có giá trị bằng 4200 J/(kg·K). (Đ)
+d) Kết quả thí nghiệm chứng tỏ nhận định của nhóm học sinh là đúng. (Đ)
+Lời giải: Gọi $C_{NLK}$ là nhiệt dung của các phần bên trong nhiệt lượng kế cùng nóng lên với nước. Bỏ qua nhiệt truyền ra môi trường, cân bằng năng lượng ở mỗi giai đoạn là
+$$Pt = mc\Delta T + C_{NLK}\Delta T.$$
+a) Đúng: Duy trì nước ở nhiệt độ thấp hơn nhiều so với nhiệt độ sôi làm giảm lượng nước bay hơi và phần nhiệt bị lấy đi do hóa hơi.
+b) Sai: $P_{1}t_{1}$ là năng lượng cấp cho cả nước và các phần bên trong nhiệt lượng kế. Phần nước hấp thụ là $Q_{\text{nước},1} = m_{1}c\Delta T_{1}$.
+c) Đúng: Chia phương trình cân bằng cho $\Delta T$ ở mỗi giai đoạn rồi lấy phương trình thứ hai trừ phương trình thứ nhất để khử $C_{NLK}$. Suy ra
+$$c = \frac{P_{2}t_{2}/\Delta T_{2} - P_{1}t_{1}/\Delta T_{1}}{m_{2} - m_{1}}.$$
+Thay độ tăng nhiệt độ $10\, K$ và $7\, K$ cùng các giá trị công suất, thời gian và khối lượng vào công thức, ta được
+$$c = \frac{28 \times 440/7 - 20 \times 460/10}{0,40 - 0,20} = 4200\, J/(kg \cdot K).$$
+d) Đúng: Hai phép đo cho phép khử $C_{NLK}$ khi tính $c$. Cụ thể, $C_{NLK} = P_{1}t_{1}/\Delta T_{1} - m_{1}c = 920 - 0,20 \times 4200 = 80\, J/K$. Phần hấp thụ nhiệt của dụng cụ đã được tính đến.
+
+Câu 4. Hình bên là sơ đồ nguyên lí làm mát bằng dầu của một máy biến áp. Lõi thép và các cuộn dây quấn của máy biến áp được ngâm trong bể dầu. Khi lõi thép và các cuộn dây quấn nóng lên thì nhiệt độ của dầu tăng lên. Dầu được lưu thông qua bộ trao đổi nhiệt để làm mát. Biết rằng nhiệt độ của dầu khi bắt đầu đi vào bộ trao đổi nhiệt là 80 °C và sau khi làm mát là 42 °C; dầu làm mát có nhiệt dung riêng là $c = 2000$ J/(kg·K) và khối lượng riêng là 850 $\text{kg/}\text{m}^{3}\text{;}$ công suất tỏa nhiệt của máy biến áp khi vận hành là 500 kW. Bỏ qua công suất tỏa nhiệt của thùng máy ra môi trường.
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h6.png
+a) Trong thùng máy, nội năng của dầu giảm. (S)
+b) Nguyên nhân quan trọng khiến người ta dùng dầu thay vì dùng nước để làm mát máy biến áp là do dầu không dẫn điện để tránh nguy cơ hỏng hóc và sự cố chập điện. (Đ)
+c) Nhiệt độ của dầu khi vào bộ trao đổi nhiệt tính theo thang Kelvin là 358 K. (S)
+d) Để giữ cho nhiệt độ của máy biến áp ổn định ở 80 °C thì tốc độ lưu thông của dầu xấp xỉ 464 lít/phút. (Đ)
+Lời giải: a) Sai: Trong thùng máy, dầu nhận nhiệt từ lõi thép và các cuộn dây. Dầu nóng lên nên nội năng của phần dầu đi qua thùng tăng.
+b) Đúng: Dầu cách điện vừa mang nhiệt ra khỏi máy biến áp vừa duy trì khả năng cách điện giữa các bộ phận, giúp hạn chế chập điện.
+c) Sai: Đổi thang nhiệt độ theo $T = t + 273,15$. Nhiệt độ dầu lúc vào bộ trao đổi nhiệt là $T = 80 + 273,15 = 353,15\, K$, xấp xỉ $353\, K$.
+d) Đúng: Khi nhiệt độ ổn định, dầu mang đi nhiệt lượng mỗi giây bằng công suất tỏa nhiệt của máy. Gọi $\dot{V}$ là lưu lượng thể tích của dầu. Vì lưu lượng khối lượng bằng $\rho\dot{V}$, ta có
+$$P = \rho\dot{V}c\left( t_{vào} - t_{ra} \right).$$
+Suy ra
+$$\dot{V} = \frac{P}{\rho c\left( t_{vào} - t_{ra} \right)} = \frac{500 \times 10^{3}}{850 \times 2000 \times (80 - 42)} \approx 7,740 \times 10^{- 3}\, m^{3}/s.$$
+Đổi sang lít/phút, được $\dot{V} \approx 7,740 \times 10^{- 3} \times 1000 \times 60 \approx 464\,\text{lít/phút}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một lượng khí trong một xilanh hình trụ đặt nằm ngang bị nung nóng, khí nở ra và đẩy pít-tông dịch chuyển làm thể tích tăng thêm 0,004 $\text{m}^{3}$ và nội năng tăng thêm 1000 J. Biết áp suất của khối khí không đổi trong quá trình khí dãn nở và bằng áp suất khí quyển $10^{5}$ Pa, bỏ qua sự rò rỉ khí. Nhiệt lượng mà khối khí đã nhận được bằng bao nhiêu kilojun (kJ) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,4
+Lời giải: Khí giãn nở ở áp suất không đổi nên công do khí thực hiện là $W = p\Delta V$. Theo định luật I nhiệt động lực học, nhiệt lượng khí nhận bằng tổng độ tăng nội năng và công đó.
+$$Q = \Delta U + W = \Delta U + p\Delta V.$$
+Thay số vào biểu thức trên, ta được
+$$Q = 1000 + 10^{5} \times 0,004 = 1400\, J = 1,4\, kJ.$$
+Đáp số: 1,4 kJ.
+
+Câu 2. **Dùng thông tin sau cho Câu 2 và Câu 3:** Trong một giờ thực hành Vật lí, một nhóm học sinh đề xuất phương án xác định áp suất khí quyển bằng cách sử dụng một ống thủy tinh hình trụ tiết diện đều, một đầu kín, một đầu hở chứa một giọt thủy ngân dài $h = 10$ cm để giam một cột không khí ở bên trong ống. Thí nghiệm được tiến hành ở nhiệt độ môi trường không đổi bằng 27 °C qua các giai đoạn sau:
+Áp suất khí quyển tại nơi làm thí nghiệm bằng bao nhiêu mmHg (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 750
+Lời giải: Gọi $p_{0}$ là áp suất khí quyển và $S$ là tiết diện ống. Khi ống nằm ngang, hai mặt thủy ngân ngang mức nên áp suất khí bị nhốt là $p_{1} = p_{0}$. Khi miệng ống hướng lên, khí nằm dưới cột thủy ngân nên $p_{2} = p_{0} + 100\, mmHg$ vì cột thủy ngân dài $10\, cm = 100\, mm$.
+Nhiệt độ không đổi và $V = S\ell$. Định luật Boyle cho $p_{1}\ell_{1} = p_{2}\ell_{2}$. Nếu dùng đơn vị mmHg cho áp suất, ta có
+$$p_{0} = \frac{100\ell_{2}}{\ell_{1} - \ell_{2}} = \frac{100 \times 30}{34 - 30} = 750\, mmHg.$$
+Đáp số: 750 mmHg.
+
+Câu 3. **Dùng thông tin sau cho Câu 2 và Câu 3:** Trong một giờ thực hành Vật lí, một nhóm học sinh đề xuất phương án xác định áp suất khí quyển bằng cách sử dụng một ống thủy tinh hình trụ tiết diện đều, một đầu kín, một đầu hở chứa một giọt thủy ngân dài $h = 10$ cm để giam một cột không khí ở bên trong ống. Thí nghiệm được tiến hành ở nhiệt độ môi trường không đổi bằng 27 °C qua các giai đoạn sau:
+Khi đặt ống thẳng đứng với miệng ống hướng xuống dưới, đồng thời hơ nóng nhẹ để nhiệt độ của lượng khí trong ống tăng lên đến 33 °C, thì chiều dài cột không khí trong ống bằng bao nhiêu cm (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 40
+Lời giải: Khi miệng ống hướng xuống, khí bị nhốt ở phía trên cột thủy ngân. Do đó $p_{3} = p_{0} - 100\, mmHg = 650\, mmHg$.
+Từ phương trình trạng thái, với cùng lượng khí và cùng tiết diện ống, ta có
+$$\frac{p_{0}\ell_{1}}{T_{1}} = \frac{p_{3}\ell_{3}}{T_{3}}\quad \Rightarrow \quad\ell_{3} = \ell_{1}\frac{p_{0}}{p_{3}}\frac{T_{3}}{T_{1}}.$$
+Thay số với nhiệt độ tính theo kelvin, ta được
+$$\ell_{3} = 34 \times \frac{750}{650} \times \frac{33 + 273,15}{27 + 273,15} \approx 40,02\, cm.$$
+Đáp số: 40 cm.
+
+Câu 4. **Dùng thông tin sau cho Câu 4 và Câu 5:** Máy tạo oxygen ($\text{O}_{2}\text{)}$ là một thiết bị sử dụng để cung cấp oxy cho bệnh nhân mà không cần dùng tới $\text{O}_{2}$ hóa lỏng hay bình oxy, vốn khá nguy hiểm và bất tiện khi sử dụng tại nhà hay các cơ sở y tế nhỏ, vì yêu cầu về an toàn cháy nổ. Máy hoạt động theo cơ chế hút không khí tự nhiên xung quanh ($\text{O}_{2}$ chiếm 21% về số hạt) có áp suất 1 atm (1 atm = $1,013 \cdot 10^{5}$ Pa) và nhiệt độ 27 °C. Máy lọc bỏ nitơ và các tạp chất, sau đó nén lại để tạo ra dòng oxygen nồng độ cao phục vụ người bệnh. Máy tạo $\text{O}_{2}$ có lưu lượng đầu ra là 5 lít/phút và cung cấp một luồng khí chứa 96% $\text{O}_{2}$ ở áp suất 1,1 atm và nhiệt độ 27 °C. Giả sử lượng $\text{O}_{2}$ được hút vào từ không khí tự nhiên không bị hao hụt trong quá trình lọc và phụt ra.
+Trong mỗi phút số hạt $\text{O}_{2}$ được phụt ra từ máy là $x \cdot 10^{23}$ hạt. Giá trị của $x$ bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,3
+Lời giải: Trong một phút, máy phụt ra $V_{2} = 5 \times 10^{- 3}\, m^{3}$ khí. Gọi $y_{2} = 0,96$ là tỉ lệ số phân tử oxygen ở đầu ra. Từ phương trình khí lí tưởng $p_{2}V_{2} = Nk_{B}T$, số phân tử oxygen là
+$$N_{O_{2}} = y_{2}\frac{p_{2}V_{2}}{k_{B}T}.$$
+Thay số với $k_{B} = 1,38 \times 10^{- 23}\, J/K$, ta được
+$$N_{O_{2}} = \frac{0,96 \times 1,1 \times 1,013 \times 10^{5} \times 5 \times 10^{- 3}}{1,38 \times 10^{- 23} \times 300,15} \approx 1,29 \times 10^{23}.$$
+So với dạng $x \cdot 10^{23}$ phân tử, hệ số $x$ làm tròn đến hàng phần mười là $1,3$.
+Đáp số: 1,3.
+
+Câu 5. **Dùng thông tin sau cho Câu 4 và Câu 5:** Máy tạo oxygen ($\text{O}_{2}\text{)}$ là một thiết bị sử dụng để cung cấp oxy cho bệnh nhân mà không cần dùng tới $\text{O}_{2}$ hóa lỏng hay bình oxy, vốn khá nguy hiểm và bất tiện khi sử dụng tại nhà hay các cơ sở y tế nhỏ, vì yêu cầu về an toàn cháy nổ. Máy hoạt động theo cơ chế hút không khí tự nhiên xung quanh ($\text{O}_{2}$ chiếm 21% về số hạt) có áp suất 1 atm (1 atm = $1,013 \cdot 10^{5}$ Pa) và nhiệt độ 27 °C. Máy lọc bỏ nitơ và các tạp chất, sau đó nén lại để tạo ra dòng oxygen nồng độ cao phục vụ người bệnh. Máy tạo $\text{O}_{2}$ có lưu lượng đầu ra là 5 lít/phút và cung cấp một luồng khí chứa 96% $\text{O}_{2}$ ở áp suất 1,1 atm và nhiệt độ 27 °C. Giả sử lượng $\text{O}_{2}$ được hút vào từ không khí tự nhiên không bị hao hụt trong quá trình lọc và phụt ra.
+Máy được dùng cho bệnh nhân thở trong 30 phút. Thể tích không khí tự nhiên ở điều kiện môi trường xung quanh mà máy đã hút vào là bao nhiêu $\text{m}^{3}$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,75
+Lời giải: Trong 30 phút, thể tích khí đầu ra là $V_{2} = 5 \times 30 = 150$ lít, tức $0,150\, m^{3}$. Gọi $V_{1}$ là thể tích không khí đã hút vào, $y_{1} = 0,21$ và $y_{2} = 0,96$ là tỉ lệ số phân tử oxygen ở đầu vào và đầu ra.
+Do số phân tử oxygen được bảo toàn và hai dòng khí có cùng nhiệt độ, từ $N = pV/\left( k_{B}T \right)$ suy ra
+$$y_{1}p_{1}V_{1} = y_{2}p_{2}V_{2}\quad \Rightarrow \quad V_{1} = \frac{y_{2}p_{2}}{y_{1}p_{1}}V_{2}.$$
+Thay số với hai áp suất cùng tính bằng atm, ta được
+$$V_{1} = \frac{0,96 \times 1,1}{0,21 \times 1} \times 0,150 \approx 0,75429\, m^{3}.$$
+Đáp số: 0,75 m³.
+
+Câu 6. Đưa một khối sắt có khối lượng 10 kg ở nhiệt độ 25 °C vào trong một lò nung điện có công suất 10 kW. Biết rằng 90% điện năng tiêu thụ của lò nung chuyển thành nhiệt năng của khối sắt. Cho nhiệt độ nóng chảy của sắt là 1535 °C; nhiệt dung riêng của sắt là 440 J/(kg·K). Sau thời gian nung 17,4 phút, sắt vừa nóng chảy hoàn toàn. Nhiệt nóng chảy riêng của sắt bằng $x \cdot 10^{5}$ J/kg. Giá trị của $x$ bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,75
+Lời giải: Phần điện năng có ích dùng để nung sắt đến nhiệt độ nóng chảy rồi làm sắt nóng chảy hoàn toàn. Gọi $\eta$ là hiệu suất của lò và $\tau$ là thời gian nung. Cân bằng năng lượng cho
+$$\eta P\tau = mc\left( t_{nc} - t_{0} \right) + m\lambda\quad \Rightarrow \quad\lambda = \frac{\eta P\tau}{m} - c\left( t_{nc} - t_{0} \right).$$
+Đổi thời gian nung thành $\tau = 17,4 \times 60 = 1044\, s$. Thay số, ta được
+$$\lambda = \frac{0,90 \times 10^{4} \times 1044}{10} - 440(1535 - 25) = 275200\, J/kg.$$
+Vì $\lambda = 2,752 \times 10^{5}\, J/kg$, làm tròn hệ số $x$ đến hàng phần trăm được $2,75$.
+Đáp số: 2,75.

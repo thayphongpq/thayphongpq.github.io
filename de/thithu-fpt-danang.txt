@@ -1,0 +1,247 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT 2026 - 2027 - VẬT LÍ - TRƯỜNG THPT FPT - ĐÀ NẴNG (MÃ ĐỀ 101)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi cho 2 vật có nhiệt độ khác nhau tiếp xúc nhau thì nhiệt lượng luôn tự truyền từ
+*A. vật nóng hơn sang vật lạnh hơn.
+B. vật nặng hơn sang vật nhẹ hơn.
+C. vật nhẹ hơn sang vật nặng hơn.
+D. vật lạnh hơn sang vật nóng hơn.
+Lời giải: Nhiệt lượng tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn cho đến khi cân bằng nhiệt.
+
+Câu 2. Đặc điểm nào sau đây không phải là đặc điểm của chất khí?
+*A. Các phân tử sắp xếp một cách có trật tự.
+B. Nhiệt độ càng cao thì các phân tử chuyển động càng nhanh.
+C. Các phân tử chuyển động hỗn loạn, không ngừng.
+D. Lực tương tác giữa các phân tử rất nhỏ.
+Lời giải: Các phân tử khí chuyển động hỗn loạn không ngừng, ở xa nhau và không sắp xếp có trật tự.
+
+Câu 3. Khí lí tưởng là môi trường vật chất, trong đó các phân tử khí được xem như
+*A. chất điểm và chỉ tương tác với nhau khi va chạm.
+B. chất điểm, không có khối lượng.
+C. những đối tượng không tương tác nhau và có thể tích bằng không.
+D. chất điểm có khối lượng hút lẫn nhau và có thể tích khác không.
+Lời giải: Trong mô hình khí lí tưởng, phân tử được coi là chất điểm có khối lượng, chỉ tương tác đáng kể khi va chạm.
+
+Câu 4. Một xilanh chứa 120 cm³ khí ở áp suất 2,5.10⁵ Pa. Pittông nén khí trong xilanh xuống còn 60 cm³. Coi nhiệt độ không đổi. Áp suất khí trong xilanh lúc này có giá trị là
+A. 6.10⁵ Pa.
+*B. 5.10⁵ Pa.
+C. 9.10⁵ Pa.
+D. 4.10⁵ Pa.
+Lời giải: Nén đẳng nhiệt một lượng khí xác định, áp dụng định luật Boyle:
+$$p_{1}V_{1} = p_{2}V_{2} \Rightarrow p_{2} = p_{1}\frac{V_{1}}{V_{2}}.$$
+$$p_{2} = 2,5 \cdot 10^{5}\frac{120}{60} = 5 \cdot 10^{5}\ Pa.$$
+
+Câu 5. Đại lượng vật lí nào sau đây bằng nhiệt lượng cần truyền để làm cho 1 kg chất nóng lên thêm 1°C?
+A. Nội năng của vật.
+*B. Nhiệt dung riêng.
+C. Nhiệt hóa hơi riêng.
+D. Nhiệt nóng chảy riêng.
+Lời giải: Nhiệt dung riêng là nhiệt lượng cần để làm một kilôgam chất tăng thêm 1 K (hay 1°C).
+
+Câu 6. Đồ thị nào dưới đây biểu diễn quá trình đẳng nhiệt của một lượng khí nhất định?
+Hình: de/hinh/thithu-fpt-danang-h1.png
+A. (d).
+*B. (c).
+C. (a).
+D. (b).
+Lời giải: Đẳng nhiệt có $pV = const$, do đó đồ thị p--V là một nhánh hypebol, ứng với hình (c).
+
+Câu 7. Một căn phòng mở cửa, không khí trong phòng vào sáng sớm có nhiệt độ $t_{0}$=25°C. Đến giữa trưa, không khí trong phòng có nhiệt độ t=30°C. Coi không khí trong phòng là khí lí tưởng, áp suất khí quyển thay đổi không đáng kể, trời gần như lặng gió. So với khối lượng không khí trong phòng vào sáng sớm, tính đến giữa trưa, phần trăm khối lượng không khí đã thoát ra ngoài phòng là
+A. 80%.
+B. 20%.
+*C. 1,65%.
+D. 98,35%.
+Lời giải: Phòng có thể tích không đổi, mở cửa nên áp suất không đổi. Từ phương trình trạng thái, $mT = const$. Phần trăm khối lượng khí thoát ra:
+$$\frac{m_{0} - m}{m_{0}} \cdot 100\% = \left( 1 - \frac{T_{0}}{T} \right)100\% = \left( 1 - \frac{298}{303} \right)100\% \approx 1,65\%.$$
+
+Câu 8. Khi đun nóng một khối khí chứa trong một bình kín có thể tích cố định, áp suất chất khí tăng lên. Câu nào sau đây giải thích đúng hiện tượng này?
+A. Các phân tử khí giãn nở và trở nên nặng hơn, vì thế chúng va chạm nhau mạnh hơn.
+B. Các phân tử khí va chạm vào thành bình mạnh hơn nhưng ít thường xuyên hơn.
+C. Các phân tử khí có ít không gian chuyển động hơn, nên chúng va chạm nhau thường xuyên hơn.
+*D. Các phân tử khí chuyển động nhanh hơn, vì thế chúng va chạm với thành bình thường xuyên hơn.
+Lời giải: Khi đun nóng, tốc độ chuyển động nhiệt tăng. Các phân tử va chạm thường xuyên và mạnh hơn vào thành bình, làm áp suất tăng.
+
+Câu 9. Phát biểu nào sau đây là đúng khi nói về mô hình động học phân tử?
+A. Khoảng cách giữa các phân tử trong chất khí nhỏ hơn khoảng cách giữa các phân tử trong chất rắn.
+*B. Các phân tử trong chất khí chuyển động hỗn loạn, không ngừng.
+C. Các phân tử trong chất rắn chuyển động không ngừng, xung quanh vị trí cân bằng không cố định.
+D. Lực tương tác giữa các phân tử trong chất lỏng mạnh hơn so với các phân tử trong chất rắn.
+Lời giải: Theo mô hình động học phân tử, các phân tử khí chuyển động hỗn loạn không ngừng.
+
+Câu 10. Từ công thức gần đúng xác định nhiệt dung riêng của nước $c_{n} = \frac{UIt}{m_{n}(T - T_{0})}$, thí nghiệm đo nhiệt dung riêng của nước không sử dụng dụng cụ nào dưới đây?
+A. Biến thế nguồn.
+*B. Máy phát tần số.
+C. Cân điện tử.
+D. Nhiệt lượng kế.
+Lời giải: Để xác định nhiệt dung riêng bằng công thức đã cho, cần bộ cấp điện, dụng cụ đo khối lượng, thời gian, nhiệt độ và nhiệt lượng kế. Máy phát tần số không cần thiết.
+
+Câu 11. Hệ thức đúng của áp suất chất khí theo mô hình động học phân tử là
+A. $p = \mu m\overline{v^{2}}$.
+B. $p = \frac{3}{2}\mu m\overline{v^{2}}$.
+*C. $p = \frac{1}{3}\mu m\overline{v^{2}}$.
+D. $p = \frac{2}{3}\mu m\overline{v^{2}}$.
+Lời giải: Áp suất khí theo mô hình động học phân tử:
+$$p = \frac{1}{3}\mu m\overline{v^{2}},$$
+với $\mu$ là mật độ phân tử.
+
+Câu 12. Gọi p, V và T lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Charles?
+A. $\frac{p}{T}$=hằng số.
+*B. $\frac{V}{T}$=hằng số.
+C. VT=hằng số.
+D. pV=hằng số.
+Lời giải: Định luật Charles áp dụng cho một lượng khí xác định biến đổi ở áp suất không đổi: $V/T = const$.
+
+Câu 13. Phát biểu nào sau đây về nội năng là không đúng?
+A. Nội năng của một vật có thể bị biến đổi bằng quá trình truyền nhiệt hoặc thực hiện công.
+*B. Số đo độ biến thiên nội năng trong quá trình truyền nhiệt được gọi là công.
+C. Nội năng của một vật bằng tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+D. Nội năng của một vật phụ thuộc vào nhiệt độ và thể tích của vật.
+Lời giải: Số đo năng lượng truyền trong quá trình truyền nhiệt gọi là nhiệt lượng chứ không phải công.
+
+Câu 14. Một khối lượng khí lí tưởng biến đổi trạng thái theo các đẳng quá trình từ (1)--(2)--(3)--(4) như hình vẽ bên. Chọn phát biểu đúng.
+Hình: de/hinh/thithu-fpt-danang-h2.png
+*A. Quá trình biến đổi từ (3) sang (4) là quá trình nén đẳng áp.
+B. Quá trình biến đổi từ (3) sang (4) là quá trình nén đẳng nhiệt.
+C. Quá trình biến đổi từ (2) sang (3) là quá trình nén đẳng áp.
+D. Quá trình biến đổi từ (1) sang (2) là quá trình nén đẳng nhiệt.
+Lời giải: Đoạn 3--4 là đường nằm ngang trên đồ thị p--V, áp suất không đổi và thể tích giảm, nên là quá trình nén đẳng áp.
+
+Câu 15. Một khối khí xác định thực hiện một quá trình nén đẳng áp. Nhận định nào sau đây là đúng?
+A. Khối lượng khối khí giảm.
+B. Mật độ phân tử khí giảm.
+*C. Nhiệt độ khối khí giảm.
+D. Áp suất khối khí giảm.
+Lời giải: Nén đẳng áp làm thể tích giảm. Vì $V/T$ không đổi, nhiệt độ tuyệt đối của khối khí giảm.
+
+Câu 16. Một khối khí lí tưởng đang ở nhiệt độ tuyệt đối T. Với k là hằng số Boltzmann, động năng tịnh tiến trung bình của mỗi phân tử khí bằng
+A. kT².
+B. $\frac{2kT}{3}$.
+*C. $\frac{3kT}{2}$.
+D. $\frac{kT^{2}}{2}$.
+Lời giải: Động năng tịnh tiến trung bình của mỗi phân tử khí lí tưởng là $\overline{W} = 3kT/2$.
+
+Câu 17. Quá trình một chất chuyển từ thể lỏng sang thể rắn được gọi là quá trình
+A. nóng chảy.
+B. hóa hơi.
+*C. đông đặc.
+D. ngưng tụ.
+Lời giải: Sự chuyển thể từ lỏng sang rắn là đông đặc.
+
+Câu 18. Một vật rắn có khối lượng m được nung nóng đến nhiệt độ nóng chảy và nóng chảy hoàn toàn. Biết nhiệt nóng chảy riêng của vật rắn là λ. Công thức tính nhiệt lượng cần cung cấp cho quá trình nóng chảy là
+A. $Q = m\lambda\Delta t$.
+B. $Q = m/\lambda$.
+*C. $Q = \lambda m$.
+D. $Q = mc\Delta t$.
+Lời giải: Nhiệt lượng cần làm nóng chảy hoàn toàn chất rắn ở nhiệt độ nóng chảy là $Q = m\lambda$.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi tìm hiểu về sự biến đổi nội năng của một lượng khí xác định:
+(I) Một nhóm học sinh cho rằng: "nếu một lượng khí nhận được hoặc mất đi năng lượng nhiệt thì nội năng của nó thay đổi khi giữ cho thể tích không đổi."
+(II) Để kiểm tra nhận định trên, nhóm học sinh dùng: một xi lanh (có pittong) được gắn cố định trên giá đỡ, một cảm biến đo nhiệt độ của khí trong xilanh, một bình đựng nước cách nhiệt và thực hiện thí nghiệm theo các bước sau:
+Bước 1: Dùng pittong hút một lượng khí xác định vào xilanh; Ghi số chỉ $T_{0}$ của cảm biến nhiệt độ; Giữ pit-tông cố định, đổ nước nóng vào bình cho ngập hết phần xilanh chứa khí; Ghi số chỉ $T_{1}$ ở cảm biến nhiệt độ khi số chỉ ổn định. Nhóm học sinh thu được kết quả $T_{1} > T_{0}$.
+Bước 2: Thay nước nóng bằng nước đá đang tan. Nhóm học sinh thu được kết quả $T_{2} < T_{0}$.
+Hình: de/hinh/thithu-fpt-danang-h3.png
+a) (I) là giả thuyết của nhóm học sinh. (Đ)
+b) Thí nghiệm ở bước 2 cho thấy nội năng của khối khí trong xilanh giảm khi khối khí mất năng lượng nhiệt. (Đ)
+c) Kết quả thí nghiệm đã xác nhận giả thuyết của nhóm học sinh. (Đ)
+d) Không cần giữ pittong cố định ở bước 2. (S)
+Lời giải: a) Đúng: Nhận định (I) là giả thuyết mà nhóm học sinh đặt ra để kiểm chứng bằng thí nghiệm.
+b) Đúng: Ở bước 2, khí tỏa nhiệt cho nước đá; piston cố định nên khí không nhận hay thực hiện công thể tích. Theo nguyên lí I, nội năng giảm.
+c) Đúng: Các kết quả $T_{1} > T_{0}$ và $T_{2} < T_{0}$ cho thấy nội năng tăng khi nhận nhiệt và giảm khi tỏa nhiệt ở thể tích không đổi.
+d) Sai: Phải giữ piston cố định ở cả hai bước để thể tích không đổi, loại trừ tác động của công thể tích.
+
+Câu 2. Một khối khí lí tưởng đang ở trạng thái (1) có nhiệt độ 780 K biến đổi trạng thái được mô tả bởi đồ thị áp suất khí p phụ thuộc vào thể tích khí V như hình vẽ. Đường biểu diễn quá trình biến đổi từ trạng thái (1) sang trạng thái (2) là một phần của đường hyperbol.
+Hình: de/hinh/thithu-fpt-danang-h4.png
+a) Ở trạng thái (1), nhiệt độ của khối khí là 507°C. (Đ)
+b) Ở trạng thái (2), thể tích của khối khí là 6 lít. (Đ)
+c) Quá trình biến đổi từ trạng thái (1) sang trạng thái (2) là quá trình đẳng áp. (S)
+d) Quá trình biến đổi từ trạng thái (2) sang trạng thái (3) là quá trình đẳng tích. (S)
+Lời giải: a) Đúng: $t_{1} = T_{1} - 273 = 780 - 273 = 507^{\circ}C$.
+b) Đúng: 1--2 đẳng nhiệt, theo Boyle:
+$$V_{2} = \frac{p_{1}V_{1}}{p_{2}} = \frac{6 \cdot 10^{5} \cdot 2}{2 \cdot 10^{5}} = 6\ L.$$
+c) Sai: Đoạn 1--2 là nhánh hypebol đẳng nhiệt, áp suất thay đổi từ $6 \cdot 10^{5}$ Pa đến $2 \cdot 10^{5}$ Pa.
+d) Sai: 2--3 là đoạn nằm ngang, áp suất không đổi và thể tích giảm: nén đẳng áp.
+
+Câu 3. Một học sinh tiến hành thí nghiệm khảo sát các định luật chất khí bằng cách sử dụng một xilanh trong suốt có vạch chia thể tích. Bên trong xilanh chứa một lượng khí lí tưởng xác định, được nhốt kín bởi một pittong nhẹ, di chuyển không ma sát. Xi lanh được kết nối đồng bộ với cảm biến áp suất và nhiệt kế điện tử. Thí nghiệm được tiến hành liên tục qua hai giai đoạn:
+**Giai đoạn 1:** Khối khí ban đầu có thể tích $V_{1}$, nhiệt độ $T_{1}$ và áp suất $p_{1}$. Học sinh ấn pit-tông thật chậm để thể tích khối khí giảm xuống còn $V_{2}$, trong khi vẫn duy trì nhiệt độ môi trường ổn định ở mức $T_{1}$.
+**Giai đoạn 2:** Chốt chặt pittong ở vị trí $V_{2}$. Nhúng toàn bộ xilanh vào một chậu nước nóng để tăng nhiệt độ khối khí lên đến $T_{2}$ và đợi hệ đạt trạng thái cân bằng nhiệt.
+Hình: de/hinh/thithu-fpt-danang-h5.png
+a) Trong giai đoạn 1, thao tác ấn pittong "thật chậm" giúp hệ có đủ thời gian trao đổi nhiệt với môi trường, do đó quá trình biến đổi trạng thái của lượng khí được xem là quá trình đẳng nhiệt. (Đ)
+b) Ở giai đoạn 1, áp suất và thể tích khối khí liên hệ với nhau theo hệ thức: $p_{1}V_{1} = p_{2}V_{2}$. (Đ)
+c) Trong giai đoạn 2, khối khí trải qua quá trình đẳng tích. Áp suất của khối khí sẽ tăng tỉ lệ thuận với nhiệt độ đo bằng thang Celsius. (S)
+d) Giả sử trong lúc thực hiện giai đoạn 2, gioăng cao su bị hở khiến một lượng nhỏ không khí bị rò rỉ ra ngoài. Khi hệ đạt cân bằng ở nhiệt độ $T_{3}$, giá trị biểu thức $\frac{p_{3}V_{2}}{T_{3}}$ tính từ các số liệu cảm biến lúc này sẽ **nhỏ hơn** giá trị $\frac{p_{2}V_{2}}{T_{1}}$ ở đầu giai đoạn 2. (Đ)
+Lời giải: a) Đúng: Nén thật chậm trong môi trường có nhiệt độ ổn định để khí có đủ thời gian cân bằng nhiệt, nên gần đúng là đẳng nhiệt.
+b) Đúng: Theo định luật Boyle, $p_{1}V_{1} = p_{2}V_{2}$.
+c) Sai: Ở thể tích không đổi, $p/T$ không đổi với T đo bằng kelvin, không tỉ lệ thuận với nhiệt độ Celsius.
+d) Đúng: Theo phương trình trạng thái, $pV/T = nR$. Khi rò rỉ, số mol khí n giảm, do đó $p_{3}V_{2}/T_{3} < p_{2}V_{2}/T_{1}$.
+
+Câu 4. Một nhóm học sinh tiến hành thí nghiệm xác định nhiệt hoá hơi riêng L của nước tinh khiết ở áp suất tiêu chuẩn. Họ tiến hành lắp đặt thí nghiệm như hình vẽ. Dây điện trở làm nóng nước trong một nhiệt lượng kế (đã được mở nắp) và được đặt trên đĩa cân. Bỏ qua điện trở của các dây nối. Khi nước sôi, họ đã tiến hành thí nghiệm theo các bước sau:
+Bước 1: Họ điều chỉnh biến áp nguồn để dây điện trở cung cấp công suất P trong thời gian t thì họ thấy số chỉ trên cân giảm đi một lượng là m.
+Bước 2: Họ tiếp tục điều chỉnh biến áp nguồn một lượng nhỏ để dây điện trở cung cấp công suất P′ lớn hơn công suất P trong thời gian t tiếp theo thì họ thấy số chỉ trên cân giảm đi 1 lượng m′ kể từ thời điểm ban đầu.
+Hình: de/hinh/thithu-fpt-danang-h6.png
+a) Nhiệt độ sôi của nước trong thí nghiệm chính là một mốc trong thang nhiệt độ Celsius. (Đ)
+b) Sự sôi là sự phân li phân tử nước (H₂O) thành khí oxygen (O₂) và hydrogen (H₂) đồng thời xảy ra ở bên trong và trên bề mặt của chất lỏng. (S)
+c) Nhiệt hoá hơi riêng trong thí nghiệm nói trên được xác định bằng biểu thức $L = \frac{(P\prime - P)t}{m\prime - 2m}$. (Đ)
+d) Trong quá trình nước trong nhiệt lượng kế sôi thì nhiệt độ của nước không đổi. (Đ)
+Lời giải: a) Đúng: Điểm sôi của nước ở áp suất chuẩn (100°C) là một mốc của thang Celsius.
+b) Sai: Khi sôi, phân tử nước vẫn là H₂O; chỉ chuyển từ lỏng sang hơi ở mặt thoáng và trong lòng chất lỏng, không phân li thành oxygen và hydrogen.
+c) Đúng: (khi công suất hao phí nhiệt ở hai lần đo như nhau). Gọi $P_{h}$ là công suất hao phí. Lần 1 khối lượng giảm m, lần 2 giảm $m\prime - m$:
+$$\left( P - P_{h} \right)t = mL;\quad\left( P\prime - P_{h} \right)t = (m\prime - m)L.$$
+Lấy phương trình sau trừ phương trình trước:
+$$L = \frac{(P\prime - P)t}{m\prime - 2m}.$$
+d) Đúng: Trong quá trình sôi của nước tinh khiết ở áp suất không đổi, nhiệt độ giữ ở 100°C.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Người ta dùng một chùm tia laze có công suất không đổi bằng 600 W để khoan thủng một cái lỗ vuông góc với bề mặt một tấm thép. Đường kính của chùm laze bằng 1 mm, bề dày của tấm thép là 2 mm, nhiệt độ ban đầu của tấm thép 27°C. Biết khối lượng riêng của thép là 7800 kg/m³, nhiệt dung riêng của thép 448 J/(kg.K), nhiệt nóng chảy riêng của thép 270 kJ/kg, nhiệt độ nóng chảy của thép là 1535°C; lỗ khoan có đường kính bằng đường kính chùm tia laze và có ít nhất 85% năng lượng cung cấp của tia laze bị hao phí khi khoan (truyền nhiệt ra xung quanh, phản xạ trên bề mặt thép,...). Thời gian nhỏ nhất để khoan thép bằng bao nhiêu s (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,13
+Lời giải: Thể tích phần thép bị khoan là hình trụ bán kính $d/2$ và chiều cao h. Khối lượng thép cần nung nóng chảy:
+$$m = \rho\frac{\pi d^{2}}{4}h.$$
+Nhiệt cần để thép nóng tới nhiệt độ nóng chảy rồi hóa lỏng:
+$$Q = m\left\lbrack c\left( t_{c} - t_{0} \right) + \lambda \right\rbrack.$$
+Vì hao phí ít nhất 85%, hiệu suất tối đa là 15%; thời gian nhỏ nhất:
+$$\tau_{\min} = \frac{\rho\pi d^{2}h\left\lbrack c\left( t_{c} - t_{0} \right) + \lambda \right\rbrack}{4HP}.$$
+$$\tau_{\min} = \frac{7800\pi\left( 10^{- 3} \right)^{2} \cdot 0,002\left\lbrack 448(1535 - 27) + 270000 \right\rbrack}{4 \cdot 0,15 \cdot 600} \approx 0,1287\ s.$$
+Đáp số: 0,13 s.
+
+Câu 2. Một bóng đèn dây tóc có chứa khí Argon, khi chưa thắp sáng, nhiệt độ khí trong bóng đèn là 300 K. Khi đã thắp sáng ổn định thì nhiệt độ khí trong bóng đèn là 2500 K; coi khí Argon trong bóng đèn là khí lí tưởng. Động năng trung bình của các phân tử khí trong bóng đèn khi đã sáng ổn định tăng lên bao nhiêu lần so với khi chưa thắp sáng (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 8,3
+Lời giải: Động năng tịnh tiến trung bình của phân tử khí lí tưởng: $\overline{W} = 3kT/2$. Vì vậy
+$$\frac{{\overline{W}}_{2}}{{\overline{W}}_{1}} = \frac{T_{2}}{T_{1}} = \frac{2500}{300} \approx 8,3.$$
+Đáp số: 8,3 lần.
+
+Câu 3. Một xưởng đúc đồng sử dụng lò nung trung tần có công suất 100 kW, hiệu suất 80% (tỉ lệ chuyển hóa điện năng thành nhiệt năng để nung nóng đồng). Xưởng này muốn đúc một pho tượng từ 2 tấn đồng nguyên chất ở nhiệt độ ban đầu 33°C. Biết đồng có nhiệt độ nóng chảy là 1083°C, nhiệt dung riêng bằng 380 J/(kg.K), nhiệt nóng chảy riêng 1,8.10⁵ J/kg. Thời gian để làm đồng nóng chảy hoàn toàn từ nhiệt độ ban đầu bằng bao nhiêu giờ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 4
+Lời giải: Nhiệt lượng cần để 2000 kg đồng tăng đến nhiệt độ nóng chảy rồi nóng chảy hoàn toàn:
+$$Q = mc\left( t_{c} - t_{0} \right) + m\lambda.$$
+Với hiệu suất 80%, $HP\tau = Q$, suy ra
+$$\tau = \frac{2000\left\lbrack 380(1083 - 33) + 1,8 \cdot 10^{5} \right\rbrack}{0,8 \cdot 100000} \approx 14475\ s = 4,02\ h.$$
+Đáp số: 4 giờ.
+
+Câu 4. Một chai thủy tinh chứa không khí được đậy kín bằng một cái nút có khối lượng 300 g. Tiết diện trong của miệng chai là $S = 4\pi$ cm². Khi ở nhiệt độ phòng $t_{1} = 25$°C người ta xác định được áp suất của khối khí trong chai bằng với áp suất khí quyển và bằng $p_{kq} = 1$ atm (1 atm=101325 Pa). Nút chai bị đẩy thụt ngang với miệng chai nên không thể dùng tay lấy nút chai ra được. Người ta phải dùng biện pháp là nhúng ngập chai thủy tinh đó vào trong nồi nước sôi (như hình bên) thì sau một khoảng thời gian thấy cái nút bị đẩy di chuyển đi lên. Cho gia tốc trọng trường g=10 m/s²; 1 atm=101325 Pa; ma sát giữa nút và thành chai là $F_{ms} = 3$ N. Bỏ qua sự giãn nở vì nhiệt của vỏ chai. Tính nhiệt độ $T_{kk}$ của khối khí trong chai khi cái nút bắt đầu bị đẩy di chuyển đi lên (tính theo đơn vị kelvin và làm tròn đến hàng đơn vị).
+Hình: de/hinh/thithu-fpt-danang-h7.png
+Đáp án: 312
+Lời giải: Lúc nút chai vừa bắt đầu đi lên, lực do chênh lệch áp suất cân bằng trọng lực và lực ma sát:
+$$p_{2}S = p_{kq}S + mg + F_{ms}.$$
+$$p_{2} = p_{kq} + \frac{mg + F_{ms}}{S} = 101325 + \frac{0,3 \cdot 10 + 3}{4\pi \cdot 10^{- 4}}.$$
+Trước lúc nút dịch chuyển, khí đẳng tích. Áp dụng $p_{1}/T_{1} = p_{2}/T_{2}$:
+$$T_{2} = (25 + 273)\frac{101325 + 6/\left( 4\pi \cdot 10^{- 4} \right)}{101325} \approx 312,04\ K.$$
+Đáp số: 312 K.
+
+Câu 5. Người ta chứa 20 g khí Heli (M=4 g/mol) trong một xilanh có pittong rồi cho lượng khí đó biến đổi chậm từ trạng thái 1 có $V_{1} = 32$ l; $p_{1} = 4,1$ atm sang trạng thái 2 có $V_{2} = 9$ l; $p_{2} = 15,5$ atm. Biết trên một hệ trục (p, V) thì đồ thị biểu diễn quá trình biến đổi của khí có dạng như hình vẽ. Xác định nhiệt độ lớn nhất mà khối khí Heli có thể đạt được theo thang Kelvin. Kết quả làm tròn lấy phần nguyên.
+Hình: de/hinh/thithu-fpt-danang-h8.png
+Đáp án: 490
+Lời giải: Số mol He $n = m/M = 20/4 = 5$ mol. Đường biểu diễn là đường thẳng; dùng p theo atm và V theo lít, ta có
+$$p = p_{1} + \frac{p_{2} - p_{1}}{V_{2} - V_{1}}\left( V - V_{1} \right) \approx 19,96087 - 0,495652V.$$
+Vì $T = pV/(nR)$, T cực đại khi pV cực đại. Tam thức bậc hai $pV = 19,96087V - 0,495652V^{2}$ có đỉnh tại
+$$V_{m} = \frac{19,96087}{2 \cdot 0,495652} \approx 20,136\ L.$$
+Khi đó $p_{m} \approx 9,9804$ atm. Đổi 1 atm.L = 101,325 J:
+$$T_{\max} = \frac{p_{m}V_{m} \cdot 101,325}{nR} \approx 490,08\ K.$$
+Đáp số: 490 K.
+
+Câu 6. Ngày nay, trong ngành khí tượng, người ta dùng bóng thám không vô tuyến có mang các thiết bị cảm biến khí tượng, thiết bị vô tuyến điện và định vị toàn cầu để thu thập và gửi về các trung tâm khí tượng ở mặt đất số liệu về nhiệt độ, áp suất, độ ẩm của khí quyển, tốc độ gió, tốc độ di chuyển của các đám mây,... Vỏ bóng được làm bằng cao su tự nhiên hoặc cao su tổng hợp từ hợp chất polychloroprene. Bóng được bơm khí H₂ hoặc He. Tại một trạm khí tượng trên bề mặt trái đất, một bóng thám không được bơm đầy khí helium đến thể tích 30 m³, áp suất 76 cmHg và nhiệt độ 27°C. Sau khi thả, bóng bay lên đến độ cao mà áp suất 7,6 cmHg và nhiệt độ là --54°C. Coi khí heli trong bóng như một khí lí tưởng. Hỏi thể tích của khí trong bóng tăng thêm bao nhiêu mét khối khi bay đến độ cao trên? (Kết quả làm tròn đến chữ số hàng đơn vị).
+Đáp án: 189
+Lời giải: Lượng helium trong bóng không đổi. Áp dụng phương trình trạng thái:
+$$V_{2} = V_{1}\frac{p_{1}T_{2}}{p_{2}T_{1}} = 30\frac{76 \cdot (273 - 54)}{7,6 \cdot (273 + 27)} = 219\ m^{3}.$$
+Thể tích tăng thêm: $\Delta V = V_{2} - V_{1} = 219 - 30 = 189$ m³.
+Đáp số: 189 m³.

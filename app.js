@@ -72,7 +72,8 @@
   }
   function duongMon(mon) { return mon === "Tin học" ? "tin-hoc" : "vat-ly"; }
   function laThiThu(d) { return boDau(d.loai).indexOf("thi thu") >= 0; }
-  function laDinhKi(d) { return d.loai === "Kiểm tra định kì"; }
+  function laDinhKi(d) { return d.loai === "Kiểm tra định kì" || d.loai === "Thi thử (chuyển từ Azota)"; } /* đề chuyển từ Azota: chỉ mở qua nút của đề, không hiện ở danh sách luyện tập */
+  function linkDeTrang(tep) { const d = tep ? dsDe.find(function (x) { return x.tep === tep; }) : null; return d ? "#/lam-bai/" + d.slug : ""; }
 
   const slugVideo = {}, slugTL = {}, slugDe = {};
   const dsVideo = VIDEO.map(function (v, i) {
@@ -714,14 +715,15 @@
   const dsAzota = [];
   AZ.nhom.forEach(function (n) {
     n.de.forEach(function (d) {
-      const link = /^[a-z0-9]+$/i.test(String(d.ma || "")) ? linkAnToan(AZ.goc + d.ma) : "";
-      if (link) dsAzota.push({ nhom: n.id, tenNhom: n.ten, so: d.so, bo: d.bo || "", ten: d.ten || "", link: link });
+      const trang = linkDeTrang(d.tep);
+      const link = trang || (/^[a-z0-9]+$/i.test(String(d.ma || "")) ? linkAnToan(AZ.goc + d.ma) : "");
+      if (link) dsAzota.push({ nhom: n.id, tenNhom: n.ten, so: d.so, bo: d.bo || "", ten: d.ten || "", link: link, trang: !!trang });
     });
   });
   function dongAzota(d) {
     return '<li class="mau-hsg"><span class="ds__loai">Đề số ' + esc(d.so) + '</span><span class="ds__ten"><b>' + esc(d.ten) +
       '</b><span class="phu">Vật lý · Lớp 12 · 50 phút</span></span>' +
-      '<a class="ds__mo" target="_blank" rel="noopener" href="' + esc(d.link) + '" aria-label="Làm đề số ' + esc(d.so + ", " + d.ten) + '">Làm bài ↗</a></li>';
+      '<a class="ds__mo"' + (d.trang ? "" : ' target="_blank" rel="noopener"') + ' href="' + esc(d.link) + '" aria-label="Làm đề số ' + esc(d.so + ", " + d.ten) + '">Làm bài ' + (d.trang ? "›" : "↗") + "</a></li>";
   }
   function nhomAzota(n) {
     const de = dsAzota.filter(function (d) { return d.nhom === n.id; });
@@ -732,7 +734,7 @@
         const cung = theoBo.filter(function (d) { return d.bo === bo; });
         return '<li class="mau-hsg ds__bo"><span class="ds__ten"><b>' + esc(bo) + '</b><span class="phu">Vật lý · Lớp 12 · ' + cung.length + " đề · 50 phút mỗi đề</span></span>" +
           '<span class="ds__de">' + cung.map(function (d) {
-            return '<a class="nut-de" target="_blank" rel="noopener" href="' + esc(d.link) + '" aria-label="' + esc(bo + ", đề " + d.so) + '">' + esc(d.so) + "</a>";
+            return '<a class="nut-de"' + (d.trang ? "" : ' target="_blank" rel="noopener"') + ' href="' + esc(d.link) + '" aria-label="' + esc(bo + ", đề " + d.so) + '">' + esc(d.so) + "</a>";
           }).join("") + "</span></li>";
       }).join("") + "</ul></div>";
   }
@@ -748,15 +750,16 @@
   const dsDinhKi = [];
   (typeof DE_DINH_KI === "undefined" ? [] : DE_DINH_KI).forEach(function (k) {
     (k.de || []).forEach(function (d) {
-      const link = /^[a-z0-9]+$/i.test(String(d.ma || "")) ? linkAnToan((AZ.goc || "https://thptanthoi.azota.vn/de-thi/") + d.ma) : "";
-      if (link) dsDinhKi.push({ ki: k, so: d.so, link: link });
+      const trang = linkDeTrang(d.tep);
+      const link = trang || (/^[a-z0-9]+$/i.test(String(d.ma || "")) ? linkAnToan((AZ.goc || "https://thptanthoi.azota.vn/de-thi/") + d.ma) : "");
+      if (link) dsDinhKi.push({ ki: k, so: d.so, link: link, trang: !!trang });
     });
   });
   function dongKi(k) {
     const de = dsDinhKi.filter(function (d) { return d.ki === k; });
     return '<li class="' + mauMon(k.mon, k.lop) + ' ds__bo"><span class="ds__ten"><b>' + esc(k.ten + (k.nam ? " (" + k.nam + ")" : "")) + '</b><span class="phu">' + esc(k.mon) + " · Lớp " + esc(k.lop) + " · " + de.length + " đề" +
       (k.ghiChu ? " · " + esc(k.ghiChu) : "") + '</span></span><span class="ds__de">' + de.map(function (d) {
-        return '<a class="nut-de" target="_blank" rel="noopener" href="' + esc(d.link) + '" aria-label="' + esc(k.ten + " " + k.mon + " " + k.lop + ", đề " + d.so) + '">Đề ' + esc(d.so) + "</a>";
+        return '<a class="nut-de"' + (d.trang ? "" : ' target="_blank" rel="noopener"') + ' href="' + esc(d.link) + '" aria-label="' + esc(k.ten + " " + k.mon + " " + k.lop + ", đề " + d.so) + '">Đề ' + esc(d.so) + "</a>";
       }).join("") + "</span></li>";
   }
   function dinhKiHTML(mon, lop) {
