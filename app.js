@@ -143,6 +143,7 @@
     { ten: "Định luật Boyle và định luật Charles (khí lí tưởng)", lop: "12", bai: "Bài 9–10", tep: "vl12-khi-li-tuong.html", anh: "khi-li-tuong.svg" },
     { ten: "Phương trình trạng thái của khí lí tưởng", lop: "12", bai: "Bài 11", tep: "vl12-phuong-trinh-trang-thai.html", anh: "phuong-trinh-trang-thai.svg" },
     { ten: "Áp suất khí theo mô hình động học phân tử", lop: "12", bai: "Bài 12", tep: "vl12-ap-suat-khi.html", anh: "ap-suat-khi.svg" },
+    { ten: "Từ trường của nam châm, dòng điện thẳng, ống dây", lop: "12", bai: "Bài 14", tep: "vl12-tu-truong.html", anh: "tu-truong.svg" },
     { ten: "Từ trường nam châm – cảm ứng điện từ (3D)", lop: "12", bai: "Bài 14, 16", tep: "vl12-cam-ung-dien-tu.html", anh: "cam-ung-dien-tu.svg" },
     { ten: "Lực từ lên dây dẫn mang dòng điện – cảm ứng từ", lop: "12", bai: "Bài 14–15", tep: "vl12-luc-tu.html", anh: "luc-tu.svg" },
     { ten: "Từ thông – Máy phát điện xoay chiều", lop: "12", bai: "Bài 16–17", tep: "vl12-may-phat-dien.html", anh: "may-phat-dien.svg" },

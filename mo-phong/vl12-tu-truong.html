@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Từ trường của nam châm, dòng điện thẳng và ống dây | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng từ trường của nam châm thẳng, dòng điện thẳng dài và ống dây: đường sức từ, kim nam châm thử, kéo kim dò để đọc hướng từ trường và số chỉ cảm biến; đổi chiều dòng điện để kiểm tra quy tắc nắm tay phải (Vật lí 12, Bài 14). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Từ trường của nam châm, dòng điện thẳng và ống dây</span><span class="en">Magnetic fields of a magnet, a straight wire and a solenoid</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 14: Từ trường</span><span class="en dong">Physics 12 – Lesson 14: Magnetic fields</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Hình phẳng: nam châm thẳng, dây dẫn thẳng nhìn từ đầu dây hoặc mặt cắt ống dây, các đường sức từ, kim nam châm thử và một kim dò lớn kéo được"></canvas>
+      </div>
+      <div class="hop dieu-khien">
+        <label for="che"><span class="vi">Nguồn từ trường</span><span class="en">Source of the field</span></label>
+        <select id="che"><option value="nam">Nam châm thẳng / Bar magnet</option><option value="day" selected>Dòng điện thẳng dài (nhìn từ đầu dây) / Long straight wire (end view)</option><option value="ong">Ống dây (mặt cắt dọc) / Solenoid (cross-section)</option></select>
+        <div class="dk-dong" id="dong-i">
+          <label for="i"><span><span class="vi">Cường độ dòng điện</span><span class="en">Current</span>, I</span><output id="i-ra">5 A</output></label>
+          <input type="range" id="i" min="1" max="10" step="1" value="5">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Đặt kim dò bên phải tâm, cách tâm</span><span class="en">Put the probe to the right of the centre at</span> r</span><output id="r-ra">2,0 cm</output></label>
+          <input type="range" id="r" min="1" max="7" step="0.5" value="2">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="dao"> <span class="vi">Đổi chiều dòng điện (lật nam châm)</span><span class="en">Reverse the current (flip the magnet)</span></label>
+        <label class="dk-chon"><input type="checkbox" id="ds" checked> <span class="vi">Hiện đường sức từ</span><span class="en">Show field lines</span></label>
+        <label class="dk-chon"><input type="checkbox" id="kim"> <span class="vi">Hiện kim nam châm thử</span><span class="en">Show test compasses</span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Nguồn</span><span class="en">Source</span></th><th>I (A)</th><th>r (cm)</th><th><span class="vi">Hướng kim</span><span class="en">Compass points</span></th><th>B (μT)</th><th>B·r (μT·cm)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng kim nam châm thử để tìm hướng của từ trường; vẽ đường sức từ của nam châm thẳng, dòng điện thẳng và ống dây; xác định chiều đường sức bằng quy tắc nắm tay phải.</span><span class="en dong">Use test compasses to find the direction of a magnetic field; draw the field lines of a bar magnet, a straight wire and a solenoid; find their direction with the right-hand grip rule.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn Nam châm thẳng, bật Hiện kim nam châm thử. Đường sức từ đi ra từ cực nào, đi vào cực nào?</span><span class="en dong">Choose Bar magnet and turn on the test compasses. Which pole do the field lines leave, and which do they enter?</span></li>
+          <li><span class="vi">Chọn Dòng điện thẳng. Dự đoán chiều đường sức bằng quy tắc nắm tay phải, rồi kéo kim dò đi một vòng quanh dây để kiểm tra. Đổi chiều dòng điện và quan sát.</span><span class="en dong">Choose Straight wire. Predict the direction of the field lines with the right-hand grip rule, then drag the probe around the wire to check. Reverse the current and watch.</span></li>
+          <li><span class="vi">Giữ I = 5 A, đặt kim dò ở r = 1; 2; 4; 5 cm, mỗi lần bấm Ghi số đo. Đổi I = 10 A ở r = 2 cm, ghi tiếp.</span><span class="en dong">Keep I = 5 A and put the probe at r = 1, 2, 4 and 5 cm, recording each time. Then set I = 10 A at r = 2 cm and record again.</span></li>
+          <li><span class="vi">Chọn Ống dây. Xác định đầu nào là cực Bắc. Đổi chiều dòng điện thì sao?</span><span class="en dong">Choose Solenoid. Which end is the north pole? What happens when the current is reversed?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Từ trường của ống dây giống từ trường của vật nào? Bên trong ống dây, đường sức có dạng gì?</span><span class="en dong">The field of a solenoid looks like the field of what object? What do the field lines look like inside it?</span></li>
+          <li><span class="vi">Ở xa dây dẫn gấp đôi, kim dò đọc số chỉ thay đổi thế nào? Cột B·r cho em biết điều gì?</span><span class="en dong">Twice as far from the wire, how does the sensor reading change? What does the B·r column tell you?</span></li>
+          <li><span class="vi">Vì sao các đường sức từ không bao giờ cắt nhau?</span><span class="en dong">Why do field lines never cross?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, hình phẳng (1 ô = 1 cm). Dây thẳng dài: B = 2·10⁻⁷·I/r. Ống dây: mặt cắt dọc gồm hai hàng, mỗi hàng 10 dây trên 8 cm, cách nhau 3 cm; từ trường là tổng từ trường của các dây thẳng, nên số chỉ là giá trị của mô hình. Nam châm: đường sức vẽ theo mô hình hai cực từ ở hai đầu thanh, chỉ cho biết hướng. Bỏ qua từ trường Trái Đất (khoảng 50 μT). Độ lớn cảm ứng từ và đơn vị tesla học ở Bài 15.</span><span class="en dong">Simulation written for Góc Lý - Tin, flat view (1 square = 1 cm). Long straight wire: B = 2·10⁻⁷·I/r. Solenoid: a cross-section of two rows of 10 wires over 8 cm, 3 cm apart; the field adds up the fields of the straight wires, so readings are model values. Magnet: field lines use a two-pole model with poles at the ends of the bar and show direction only. The Earth's field (about 50 μT) is ignored. Flux density and the tesla come in Lesson 15.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-tu-truong.js?v=1"></script>
+</body>
+</html>
