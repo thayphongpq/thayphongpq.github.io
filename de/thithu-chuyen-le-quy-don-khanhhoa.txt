@@ -1,0 +1,243 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT CHUYÊN LÊ QUÝ ĐÔN - KHÁNH HÒA
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phát biểu nào sau đây là sai khi nói về nhiệt hóa hơi?
+A. Nhiệt hóa hơi tỉ lệ với khối lượng của chất lỏng.
+B. Nhiệt hóa hơi được tính bằng công thức $Q = Lm$, trong đó L là nhiệt hóa hơi riêng của chất lỏng, m là khối lượng của chất lỏng đã hóa hơi.
+C. Nhiệt lượng cần cung cấp cho một lượng chất lỏng hóa hơi ở nhiệt độ không đổi gọi là nhiệt hóa hơi của chất lỏng.
+*D. Đơn vị của nhiệt hóa hơi là J/kg.
+Lời giải: Nhiệt hóa hơi là nhiệt lượng $\mathit{Q}\mathit{=}\mathit{L}\mathit{m}$, có đơn vị J. Đơn vị J/kg thuộc về nhiệt hóa hơi riêng L.
+
+Câu 2. Phát biểu nào sau đây là đúng khi nói về tác dụng của nhiệt lượng mà nước nhận được từ nguồn nhiệt trong quá trình sôi dưới áp suất xác định?
+A. Nhiệt lượng mà nước nhận vào làm tăng nhiệt độ của nước.
+*B. Nhiệt lượng mà nước nhận vào làm phá vỡ liên kết các phân tử nước.
+C. Nhiệt lượng mà nước nhận vào làm tăng tổng động năng của các phân tử nước.
+D. Nhiệt lượng mà nước nhận vào làm giảm tổng thế năng của các phân tử nước.
+Lời giải: Ở áp suất xác định, nhiệt độ nước đang sôi không đổi. Nhiệt nhận vào dùng để thắng lực liên kết giữa các phân tử, chuyển nước lỏng thành hơi; thế năng tương tác tăng.
+
+Câu 3. Trong thang nhiệt độ Celsius, mỗi độ chia (1°C) có giá trị bằng $\frac{1}{100}$ của khoảng cách giữa
+A. nhiệt độ nước đá đang tan và nhiệt độ điểm ba của nước.
+*B. nhiệt độ đóng băng và nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn.
+C. nhiệt độ phòng tiêu chuẩn và nhiệt độ điểm ba của nước.
+D. nhiệt độ tuyệt đối và nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn.
+Lời giải: Hai mốc của thang Celsius là nhiệt độ nước tinh khiết đóng băng 0 °C và sôi 100 °C ở áp suất tiêu chuẩn. Khoảng này được chia thành 100 phần bằng nhau.
+
+Câu 4. Nhiệt lượng cần cung cấp cho một vật để làm tăng nhiệt độ của nó phụ thuộc vào?
+A. Độ tăng nhiệt độ của vật.
+B. Khối lượng của vật.
+C. Nhiệt dung riêng của chất làm nên vật.
+*D. Cả 3 phương án trên.
+Lời giải: Khi không chuyển thể, $\mathit{Q}\mathit{=}\mathit{m}\mathit{c}\mathit{\Delta}\text{ }\mathit{T}$. Nhiệt lượng phụ thuộc khối lượng, nhiệt dung riêng và độ tăng nhiệt độ của vật.
+
+Câu 5. Sản xuất muối là một nghề phổ biến của diêm dân ở các vùng ven biển nước ta. Sau khi cho nước biển chảy vào ruộng, nhờ ánh nắng mặt trời mà nước cạn dần để lại các hạt muối trắng tinh. Quá trình nước biển trong các ruộng muối cạn dần dưới tác dụng của ánh nắng mặt trời là quá trình chuyển thể nào?
+A. Sự nóng chảy.
+*B. Sự bay hơi.
+C. Sự ngưng tụ.
+D. Sự đông đặc.
+Lời giải: Nước lỏng chuyển dần thành hơi ở mặt thoáng của ruộng muối. Đó là sự bay hơi; muối còn lại khi nước cạn.
+
+Câu 6. Nguyên lý thông dụng để chế tạo nhiệt kế không dựa vào tính chất vật lí nào sau đây?
+A. Sự thay đổi bước sóng bức xạ điện từ theo nhiệt độ.
+B. Sự phụ thuộc của điện trở vào nhiệt độ của vật dẫn.
+C. Sự giãn nở của chất lỏng theo nhiệt độ ở trong ống thủy tinh.
+*D. Sự phụ thuộc của khối lượng vào nhiệt độ.
+Lời giải: Nhiệt kế cần một tính chất thay đổi theo nhiệt độ, như thể tích chất lỏng, điện trở hoặc bức xạ nhiệt. Sự phụ thuộc của khối lượng vào nhiệt độ không phải nguyên lí thông dụng để chế tạo nhiệt kế.
+
+Câu 7. Một học sinh làm thí nghiệm đo nhiệt hóa hơi riêng của nước. Ấm đun nước học sinh sử dụng có công suất 1450 W. Sau khi đun nước đến 100°C, học sinh tiến hành thu thập số liệu. Từ kết quả thí nghiệm, học sinh vẽ được đồ thị quan hệ giữa khối lượng nước trong ấm và thời gian của quá trình hoá hơi của nước như hình bên. Nhiệt hoá hơi riêng của nước mà học sinh này đo được gần đúng bằng
+Hình: de/hinh/thithu-chuyen-le-quy-don-khanhhoa-h1.png
+A. $2,43 \cdot 10^{6}$ J/kg.
+B. $2,34 \cdot 10^{6}$ J/kg.
+*C. $2,26 \cdot 10^{6}$ J/kg.
+D. $1,17 \cdot 10^{6}$ J/kg.
+Lời giải: Từ đồ thị: khối lượng nước giảm từ 300 g xuống 200 g trong 156 s. Khối lượng đã hóa hơi là $\mathit{\Delta}\text{ }\mathit{m}\mathit{=}0,100\text{ }\text{kg}$.
+Trong phép đo bỏ qua hao phí, điện năng dùng để hóa hơi nước: $\mathit{P}\mathit{\Delta}\mathit{\tau}\mathit{=}\mathit{L}\mathit{\Delta}\text{ }\mathit{m}$. Suy ra:
+$\mathit{L}\mathit{=}\frac{\mathit{P}\mathit{\Delta}\mathit{\tau}}{\mathit{\Delta}\text{ }\mathit{m}}\mathit{=}\frac{1450\mathit{\cdot}156}{0,100}\mathit{=}2,262\mathit{\times}10^{6}\text{ }\text{J/kg}.$
+Giá trị gần nhất là $2,26\mathit{\times}10^{6}\text{ }\text{J/kg}$.
+
+Câu 8. Nhiệt hoá hơi riêng là
+*A. nhiệt lượng cần để làm cho một kilogam chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ xác định.
+B. nhiệt lượng cần để làm cho một kilogam chất đó nóng chảy hoàn toàn ở nhiệt độ xác định.
+C. nhiệt lượng cần cung cấp cho một lượng chất lỏng hóa hơi hoàn toàn ở nhiệt độ không đổi.
+D. nhiệt lượng cần cung cấp cho một kilogam chất khí hóa hơi hoàn toàn ở nhiệt độ sôi.
+Lời giải: Nhiệt hóa hơi riêng là nhiệt lượng cần để 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định.
+
+Câu 9. Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng của vật rắn?
+A. J/kg.K.
+*B. J/kg.
+C. J/K.
+D. J.
+Lời giải: Từ $\mathit{Q}\mathit{=}\mathit{\lambda}\text{ }\mathit{m}$ suy ra $\mathit{\lambda}\mathit{=}\mathit{Q}\mathit{/}\mathit{m}$, nên đơn vị SI của nhiệt nóng chảy riêng là J/kg.
+
+Câu 10. Theo mô hình động học phân tử, ở thể rắn, các phân tử
+A. không có hình dạng xác định.
+B. chuyển động hỗn loạn.
+C. dao động quanh vị trí cân bằng không cố định.
+*D. dao động quanh vị trí cân bằng cố định.
+Lời giải: Trong mô hình chất rắn, các phân tử vẫn chuyển động nhiệt nhưng bị giữ quanh những vị trí cân bằng cố định.
+
+Câu 11. Những quá trình chuyển thể nào sau đây thu nhiệt lượng?
+A. Nóng chảy và ngưng tụ.
+B. Đông đặc và ngưng tụ.
+*C. Nóng chảy và sôi.
+D. Đông đặc và sôi.
+Lời giải: Nóng chảy và sôi đều cần nhận năng lượng để chuyển chất sang trạng thái có mức liên kết phân tử kém bền chặt hơn. Đông đặc và ngưng tụ tỏa nhiệt.
+
+Câu 12. Nén một khối khí trong xilanh kín, cách nhiệt. Nội năng của khối khí
+A. không đổi nếu xilanh cách nhiệt.
+*B. tăng do khối khí nhận công.
+C. giảm do khối khí nhận công.
+D. giảm do khối khí thực hiện công.
+Lời giải: Nén khí trong xilanh cách nhiệt: $\mathit{Q}\mathit{=}0$, $\mathit{A}\mathit{>}0$. Theo định luật I: $\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{A}\mathit{+}\mathit{Q}\mathit{=}\mathit{A}\mathit{>}0$. Nội năng tăng.
+
+Câu 13. Hai vật X và Y tiếp xúc với nhau và nhiệt lượng truyền từ vật X sang vật Y. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ ban đầu của vật X nhỏ hơn của vật Y.
+B. Nội năng của vật X nhỏ hơn nội năng của vật Y.
+C. Khối lượng vật X lớn hơn vật Y.
+*D. Nhiệt độ ban đầu của vật X cao hơn của vật Y.
+Lời giải: Nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Vì nhiệt truyền từ X sang Y nên ban đầu X nóng hơn Y.
+
+Câu 14. Quy ước dấu nào sau đây phù hợp với định luật I của nhiệt động lực học?
+A. Vật nhận công: A \< 0; vật nhận nhiệt lượng: Q \< 0.
+*B. Vật nhận công: A > 0; vật nhận nhiệt lượng: Q > 0.
+C. Vật thực hiện công: A > 0; vật truyền nhiệt lượng: Q \< 0.
+D. Vật thực hiện công: A > 0; vật truyền nhiệt lượng: Q > 0.
+Lời giải: Trong hệ thức $\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{A}\mathit{+}\mathit{Q}$, hệ nhận công thì $\mathit{A}\mathit{>}0$, nhận nhiệt thì $\mathit{Q}\mathit{>}0$.
+
+Câu 15. Khi tiến hành đun nước từ nhiệt độ 30°C đến 80°C, ta nói nhiệt độ đã biến thiên một lượng Δt = 50°C trong thang đo nhiệt độ Celsius. Độ biến thiên nhiệt độ theo thang Kelvin bằng bao nhiêu?
+*A. 50 K
+B. 80 K
+C. 323 K
+D. 233 K
+Lời giải: Độ lớn một độ chia Kelvin bằng một độ chia Celsius. Vì vậy $\mathit{\Delta}\text{ }\mathit{T}\mathit{=}80\mathit{-}30\mathit{=}50\text{ }\text{K}$.
+
+Câu 16. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước bằng bình nhiệt lượng kế, phải mở nắp bình nhiệt lượng kế trong suốt quá trình nước sôi
+A. để dễ dàng quan sát và đọc số liệu.
+B. để giảm nhiệt độ trong bình nhiệt lượng kế cho khỏi hỏng dụng cụ thí nghiệm.
+C. để tránh tình huống cạn nước dẫn đến gây cháy nổ.
+*D. để nước đã hóa hơi dễ dàng thoát ra ngoài.
+Lời giải: Cần để hơi nước thoát khỏi bình, nhờ đó đo được độ giảm khối lượng nước dùng để xác định lượng nước đã hóa hơi.
+
+Câu 17. Nhiệt nóng chảy riêng là đại lượng vật lý được xác định cho
+*A. chất rắn kết tinh.
+B. chất lỏng.
+C. chất rắn vô định hình.
+D. chất khí.
+Lời giải: Chất rắn kết tinh có nhiệt độ nóng chảy xác định ở áp suất xác định. Nhiệt nóng chảy riêng mô tả nhiệt lượng chuyển thể tính cho 1 kg chất này.
+
+Câu 18. Khi truyền cùng một nhiệt lượng cho hai vật có cùng khối lượng được làm từ hai chất khác nhau trong điều kiện không xảy ra sự chuyển thể, phát biểu nào sau đây là đúng?
+A. Hai vật có độ biến thiên nhiệt độ bằng nhau.
+B. Hai vật không thay đổi nhiệt độ.
+C. Vật được làm từ chất có nhiệt dung riêng lớn hơn có độ biến thiên nhiệt độ lớn hơn.
+*D. Vật được làm từ chất có nhiệt dung riêng lớn hơn có độ biến thiên nhiệt độ nhỏ hơn.
+Lời giải: Từ $\mathit{\Delta}\text{ }\mathit{T}\mathit{=}\mathit{Q}\mathit{/}\mathit{(}\mathit{m}\mathit{c}\mathit{)}$, với cùng Q và m, độ tăng nhiệt độ tỉ lệ nghịch với nhiệt dung riêng. Chất có c lớn hơn tăng nhiệt độ ít hơn.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhiệt dung riêng của nước được xác định bằng công thức: $c = \frac{Q}{m\Delta T}$. Trong đó: Q là nhiệt lượng cần cung cấp, m là khối lượng của nước, ΔT là độ thay đổi nhiệt độ của nước.
+Thảo luận về công thức này, một nhóm học sinh cho rằng: Nhiệt dung riêng của nước phụ thuộc vào khối lượng của nước.
+Để kiểm tra giả thuyết, nhóm học sinh dùng nhiệt lượng kế có dây điện trở hoạt động với dòng điện có cường độ I và hiệu điện thế U không đổi, cân, nhiệt kế, đồng hồ và làm thí nghiệm theo các bước sau:
+(1) Cho một lượng nước có khối lượng m ở nhiệt độ $T_{1}$ (nhiệt độ phòng) vào bình nhiệt lượng kế. Sau khoảng thời gian Δt tính từ lúc cấp điện cho dây điện trở, nhiệt độ của nước trong bình là $T_{2}$.
+(2) Tính giá trị nhiệt dung riêng của nước.
+(3) Lặp lại bước (1) và bước (2) với các giá trị khối lượng m khác nhau.
+Kết quả thí nghiệm cho thấy nhiệt dung riêng của nước không phụ thuộc vào khối lượng của nước.
+a) Khoảng thời gian cấp điện Δt càng lớn thì nhiệt lượng do dây điện trở tỏa ra càng lớn. (Đ)
+b) Tất cả nhiệt lượng do dây điện trở tỏa ra đều được dùng để làm tăng nhiệt độ của nước. (S)
+c) Nhiệt độ $T_{2}$ càng lớn thì nhiệt lượng bị mất mát từ nước ra môi trường càng nhỏ. (S)
+d) Kết quả thí nghiệm bác bỏ giả thuyết của nhóm học sinh. (Đ)
+Lời giải: a) Đúng: Dòng điện có I và U không đổi nên $\mathit{Q}_{\mathit{d}\mathit{i}\mathit{e}\mathit{n}}\mathit{=}\mathit{U}\mathit{I}\mathit{\Delta}\text{ }\mathit{t}$. Thời gian cấp điện càng dài thì nhiệt lượng dây điện trở tỏa ra càng lớn.
+b) Sai: Thực tế, một phần nhiệt làm nóng bình và dụng cụ, một phần truyền ra môi trường. Chỉ khi bỏ qua các phần này mới có thể coi toàn bộ nhiệt làm tăng nhiệt độ của nước.
+c) Sai: Khi nước nóng hơn môi trường nhiều hơn, nhiệt thường thất thoát ra môi trường mạnh hơn. Tăng nhiệt độ nước không làm hao phí nhỏ đi.
+d) Đúng: Giả thuyết cho rằng c phụ thuộc khối lượng, trong khi thí nghiệm với các khối lượng khác nhau cho c không đổi trong sai số đo. Kết quả bác bỏ giả thuyết đã nêu.
+
+Câu 2. Cung cấp một nhiệt lượng 1,5 J cho một khối khí trong một xilanh đặt nằm ngang trong chân không. Chất khí nở ra đẩy pít-tông đi một đoạn 6,0 cm. Biết lực ma sát giữa pít-tông và xilanh có độ lớn 20,0 N, tiết diện của pít-tông là 1,0 $\text{cm}^{2}$. Coi pít-tông chuyển động thẳng đều. Bỏ qua sự mất mát nhiệt với môi trường.
+a) Thể tích khí trong xilanh tăng 6,0 lít. (S)
+b) Công của khối khí thực hiện là 1,2 J. (Đ)
+c) Khối khí đã nhận một nhiệt lượng lớn hơn công thực hiện. (Đ)
+d) Độ biến thiên nội năng của khối khí là 0,5 J. (S)
+Lời giải: a) Sai: Độ tăng thể tích là $\mathit{\Delta}\text{ }\mathit{V}\mathit{=}\mathit{S}\mathit{\ell}$. Đổi $\mathit{S}\mathit{=}10^{\mathit{-}4}\text{ }\text{m}^{2}$, $\mathit{\ell}\mathit{=}0,060\text{ }\text{m}$:
+$\mathit{\Delta}\text{ }\mathit{V}\mathit{=}10^{\mathit{-}4}\mathit{\cdot}0,060\mathit{=}6,0\mathit{\times}10^{\mathit{-}6}\text{ }\text{m}^{3}\mathit{=}0,0060\text{ }\text{L}.$
+b) Đúng: Pít-tông chuyển động đều trong chân không nên lực đẩy của khí cân bằng lực ma sát. Công khí thực hiện:
+$\mathit{A}_{\mathit{s}\mathit{i}\mathit{n}\mathit{h}}\mathit{=}\mathit{F}_{\mathit{m}\mathit{s}}\mathit{\ell}\mathit{=}20,0\mathit{\cdot}0,060\mathit{=}1,2\text{ }\text{J}.$
+c) Đúng: Nhiệt lượng khí nhận là $\mathit{Q}\mathit{=}1,5\text{ }\text{J}$, lớn hơn công khí thực hiện $1,2\text{ }\text{J}$.
+d) Sai: Phần nhiệt còn lại làm tăng nội năng:
+$\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{Q}\mathit{-}\mathit{A}_{\mathit{s}\mathit{i}\mathit{n}\mathit{h}}\mathit{=}1,5\mathit{-}1,2\mathit{=}0,3\text{ }\text{J}.$
+
+Câu 3. Năm 1827 Robert Brown khi quan sát các hạt phấn hoa trong nước bằng kính hiển vi đã nhận thấy rằng chúng chuyển động không ngừng.
+a) Chuyển động hỗn loạn của các hạt phấn hoa và phân tử nước được gọi là chuyển động Brown. (S)
+b) Nhiệt độ nước càng cao thì các phân tử nước chuyển động càng nhanh, va chạm với các hạt phấn hoa mạnh hơn nên các hạt phấn hoa cũng sẽ chuyển động nhanh hơn và rõ rệt hơn. (Đ)
+c) Các hạt phấn hoa chuyển động với quỹ đạo là đường gấp khúc, không theo một trật tự nào. (Đ)
+d) Các phân tử nước có kích thước lớn hơn nhiều so với hạt phấn hoa nên khi va đập sẽ làm hạt phấn hoa chuyển động hỗn loạn. (S)
+Lời giải: a) Sai: Chuyển động Brown là chuyển động hỗn loạn của các hạt nhỏ như hạt phấn hoa lơ lửng trong chất lỏng. Chuyển động nhiệt của phân tử nước là nguyên nhân gây ra chuyển động ấy.
+b) Đúng: Nhiệt độ tăng làm chuyển động nhiệt của các phân tử nước mạnh hơn; các va chạm không cân bằng tác dụng lên hạt phấn hoa khiến chuyển động Brown rõ hơn.
+c) Đúng: Các va chạm phân tử làm hạt phấn hoa đổi hướng liên tục và ngẫu nhiên; quỹ đạo quan sát được là đường gấp khúc không có trật tự.
+d) Sai: Phân tử nước nhỏ hơn hạt phấn hoa rất nhiều. Chuyển động Brown xuất hiện do tổng tác dụng va chạm của nhiều phân tử lên hạt không cân bằng ở từng thời điểm.
+
+Câu 4. Một học sinh thực hiện thí nghiệm xác định nhiệt nóng chảy riêng và nhiệt hóa hơi riêng của một chất.
+Học sinh đã chuẩn bị các vật tư và dụng cụ sau: Một lượng chất rắn tinh thể có khối lượng m; Một nhiệt lượng kế cách nhiệt có kèm theo nhiệt kế; Một nguồn điện điều chỉnh được công suất, có kèm theo oát kế để đo công suất phát điện; Một đồng hồ bấm giờ.
+Học sinh thực hiện thí nghiệm theo các bước như sau:
+(I) Cho lượng chất vào nhiệt lượng kế.
+(II) Bật nguồn và điều chỉnh công suất cấp nhiệt đến giá trị P, giữ nguyên công suất trong suốt quá trình thí nghiệm.
+(III) Cho đồng hồ chạy, ghi thời gian cấp nhiệt và nhiệt độ bên trong nhiệt lượng kế vào bảng.
+(IV) Dựa vào bảng số liệu thực nghiệm, học sinh vẽ được đồ thị như hình bên.
+Giả sử toàn bộ nhiệt lượng cung cấp đều được chất hấp thụ, mọi thất thoát nhiệt là không đáng kể.
+Hình: de/hinh/thithu-chuyen-le-quy-don-khanhhoa-h2.png
+a) Trong khoảng thời gian từ $t_{1}$ đến $t_{2}$, chất tồn tại chủ yếu ở thể lỏng và thể rắn. (Đ)
+b) Nhiệt nóng chảy riêng của chất là $\frac{Pt_{2}}{m}$. (S)
+c) Nhiệt hóa hơi riêng của chất là $\frac{P(t_{4} - t_{3})}{m}$. (Đ)
+d) Giai đoạn sôi của chất kéo dài trong khoảng thời gian $t_{4} - t_{3}$. (Đ)
+Lời giải: a) Đúng: Đoạn nằm ngang từ $\mathit{t}_{1}$ đến $\mathit{t}_{2}$ ứng với nóng chảy: chất rắn và chất lỏng cùng tồn tại, nhiệt độ không đổi.
+b) Sai: Nhiệt làm nóng chảy chỉ được cấp trong khoảng thời gian của đoạn nằm ngang:
+$\mathit{Q}_{\mathit{n}\mathit{c}}\mathit{=}\mathit{P}\mathit{(}\mathit{t}_{2}\mathit{-}\mathit{t}_{1}\mathit{)},\text{\quad}\mathit{\lambda}\mathit{=}\frac{\mathit{P}\mathit{(}\mathit{t}_{2}\mathit{-}\mathit{t}_{1}\mathit{)}}{\mathit{m}}.$
+c) Đúng: Từ $\mathit{t}_{3}$ đến $\mathit{t}_{4}$, chất sôi ở nhiệt độ không đổi. Vì $\mathit{L}\mathit{m}\mathit{=}\mathit{P}\mathit{(}\mathit{t}_{4}\mathit{-}\mathit{t}_{3}\mathit{)}$ nên:
+$\mathit{L}\mathit{=}\frac{\mathit{P}\mathit{(}\mathit{t}_{4}\mathit{-}\mathit{t}_{3}\mathit{)}}{\mathit{m}}.$
+d) Đúng: Giai đoạn sôi bắt đầu tại $\mathit{t}_{3}$ và kết thúc tại $\mathit{t}_{4}$, nên kéo dài $\mathit{t}_{4}\mathit{-}\mathit{t}_{3}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Amos Dolbear, một nhà Vật lý người Mỹ, đã tìm ra liên hệ giữa tiếng kêu của con dế và nhiệt độ ngoài trời theo thang nhiệt giai Fahrenheit. Tới năm 2007, tiến sĩ Peggy LeMone của NASA đã tiến hành chương trình "The GLOBE" nhằm nghiên cứu lý thuyết trên để có thể đưa ra một công thức khoa học cụ thể, và công thức mà tiến sĩ tìm được là: $t_{F} = \frac{7n}{30} + 40$; trong đó n là số tiếng dế kêu trong thời gian 60 s và nhiệt độ ở nhiệt giai Fahrenheit $t_{F}$ liên hệ với nhiệt độ ở nhiệt giai Celsius $t_{C}$ theo công thức $t_{F} = 1,8t_{C} + 32$. Nếu trong đêm bạn ngồi nghe tiếng dế kêu và đếm được 168 lần trong thời gian 2 phút thì nhiệt độ ngoài trời sẽ khoảng bao nhiêu °C? (Làm tròn kết quả đến chữ số hàng phần mười)
+Đáp án: 15,3
+Lời giải: Trong 2 phút có 168 tiếng kêu, nên số tiếng trong 60 s là $\mathit{n}\mathit{=}168\mathit{/}2\mathit{=}84$.
+$\mathit{t}_{\mathit{F}}\mathit{=}\frac{7\mathit{n}}{30}\mathit{+}40\mathit{=}\frac{7\mathit{\cdot}84}{30}\mathit{+}40\mathit{=}59,6.$
+Đổi sang thang Celsius:
+$\mathit{t}_{\mathit{C}}\mathit{=}\frac{\mathit{t}_{\mathit{F}}\mathit{-}32}{1,8}\mathit{=}\frac{59,6\mathit{-}32}{1,8}\mathit{=}15,333\mathit{\ldots}\text{ }\text{°C}.$
+Đáp số: $15,3\text{ }\text{°C}$.
+
+Câu 2. Trà đá vỉa hè là một nét đặc trưng của phố phường Hà Nội. Khi có khách gọi trà, người bán hàng rót nước trà từ ấm vào cốc, sau đó bỏ ít viên nước đá vào cốc, du khách sẽ được thưởng thức một cốc trà đá thơm mát. Giả thiết mỗi viên đá trước khi bỏ vào cốc trà có khối lượng 30 g, nhiệt độ −3°C, nhiệt dung riêng của nước đá là 1800 J/kg.K, nhiệt nóng chảy riêng của nước đá là $3,4 \cdot 10^{5}$ J/kg. Mỗi cốc nước trà có khối lượng 250 g, nhiệt độ của nước trà trước khi rót nước vào cốc là 95°C, nhiệt dung riêng của nước là 4200 J/kg.K; nhiệt dung riêng của nước trà là 4090 J/kg.K. Bỏ qua sự mất mát nhiệt cho thành cốc và môi trường xung quanh. Sau khi đá tan hoàn toàn, để có một cốc nước trà có nhiệt độ 19,7°C thì người bán nước phải bỏ vào cốc mấy viên nước đá? (Làm tròn kết quả đến phần nguyên)
+Đáp án: 6
+Lời giải: Nước trà tỏa nhiệt khi nguội từ 95 °C xuống 19,7 °C. Mỗi viên đá nhận nhiệt để tăng từ −3 °C lên 0 °C, nóng chảy, rồi phần nước tan tăng đến 19,7 °C.
+$\mathit{Q}_{\mathit{t}\mathit{r}\mathit{a}}\mathit{=}\mathit{m}_{\mathit{t}\mathit{r}\mathit{a}}\mathit{c}_{\mathit{t}\mathit{r}\mathit{a}}\mathit{(}95\mathit{-}19,7\mathit{)}\mathit{=}0,250\mathit{\cdot}4090\mathit{\cdot}75,3\mathit{=}76994,25\text{ }\text{J}.$
+Nhiệt mỗi viên đá nhận:
+$\mathit{q}\mathit{=}0,030\mathit{\lbrack}1800\mathit{\cdot}3\mathit{+}3,4\mathit{\times}10^{5}\mathit{+}4200\mathit{\cdot}19,7\mathit{\rbrack}\mathit{=}12844,2\text{ }\text{J}.$
+Cân bằng nhiệt $\mathit{n}\mathit{q}\mathit{=}\mathit{Q}_{\mathit{t}\mathit{r}\mathit{a}}$ cho:
+$\mathit{n}\mathit{=}\frac{76994,25}{12844,2}\mathit{=}5,994476\mathit{\ldots}\mathit{\approx}6.$
+Theo yêu cầu làm tròn số viên, cần khoảng 6 viên; nhiệt độ 19,7 °C là giá trị gần đúng tương ứng.
+Đáp số: 6 viên nước đá.
+
+Câu 3. Một viên đạn chì có khối lượng 50 g đang bay với tốc độ 360 km/h đến một tấm thép. Sau khi xuyên qua một tấm thép, tốc độ viên đạn giảm còn 72 km/h. Lượng nội năng tăng thêm của đạn và thép bằng bao nhiêu J? (Làm tròn kết quả đến phần nguyên)
+Đáp án: 240
+Lời giải: Đổi $\mathit{m}\mathit{=}0,050\text{ }\text{kg}$, $\mathit{v}_{1}\mathit{=}360\mathit{/}3,6\mathit{=}100\text{ }\text{m/s}$ và $\mathit{v}_{2}\mathit{=}72\mathit{/}3,6\mathit{=}20\text{ }\text{m/s}$.
+Động năng viên đạn giảm chuyển thành nội năng của đạn và thép:
+$\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\frac{\mathit{m}}{2}\mathit{(}{\mathit{v}_{1}}^{2}\mathit{-}{\mathit{v}_{2}}^{2}\mathit{)}\mathit{=}\frac{0,050}{2}\mathit{(}100^{2}\mathit{-}20^{2}\mathit{)}\mathit{=}240\text{ }\text{J}.$
+Đáp số: $240\text{ }\text{J}$.
+
+Câu 4. Một người cọ xát một miếng sắt dẹt có khối lượng 300 g trên một tấm đá mài. Sau một khoảng thời gian, miếng sắt nóng thêm 12°C. Giả sử rằng 40% công đó được dùng để làm nóng miếng sắt. Biết nhiệt dung riêng của sắt là 460 J/kg.K. Công mà người này đã thực hiện là bao nhiêu Jun? (Làm tròn kết quả đến phần nguyên)
+Đáp án: 4140
+Lời giải: Nhiệt lượng miếng sắt nhận để nóng thêm 12 °C:
+$\mathit{Q}\mathit{=}\mathit{m}\mathit{c}\mathit{\Delta}\text{ }\mathit{T}\mathit{=}0,300\mathit{\cdot}460\mathit{\cdot}12\mathit{=}1656\text{ }\text{J}.$
+Vì chỉ 40% công làm nóng sắt, $\mathit{Q}\mathit{=}0,40\mathit{A}$. Do đó:
+$\mathit{A}\mathit{=}\frac{\mathit{Q}}{0,40}\mathit{=}\frac{1656}{0,40}\mathit{=}4140\text{ }\text{J}.$
+Đáp số: $4140\text{ }\text{J}$.
+
+Câu 5. Bảng dưới đây ghi nhiệt độ nóng chảy (đông đặc) của một số chất. Ở nhiệt độ phòng (khoảng 25°C), có mấy chất ở thể rắn? (Làm tròn kết quả đến phần nguyên)
+| **Chất**                | **Đồng (1)** | **Vàng (2)** | **Bạc (3)** | **Nước (4)** | **Thủy ngân (5)** | **Rượu (6)** |
+| Nhiệt độ nóng chảy (°C) | 1083         | 1063         | 960         | 0            | −39               | −114         |
+Đáp án: 3
+Lời giải: Ở 25 °C, chất có nhiệt độ nóng chảy cao hơn 25 °C vẫn ở thể rắn. Theo bảng, đồng, vàng và bạc thỏa mãn điều kiện này; nước, thủy ngân và rượu ở thể lỏng.
+Đáp số: 3 chất.
+
+Câu 6. Một em bé có khối lượng 23,2 kg bị sốt ở nhiệt độ 39°C được cho dùng thuốc hạ sốt. Giả sử cơ chế bay hơi của mồ hôi (coi như 100% thành phần là nước) là cách duy nhất để làm giảm nhiệt độ cơ thể. Nhiệt dung riêng của cơ thể con người gần bằng nhiệt dung riêng của nước là 1000 cal/kgK và nhiệt hóa hơi riêng của nước là 580 cal/g. Nếu nhiệt độ cơ thể hạ xuống 37,5°C thì lượng mồ hôi đã hóa hơi do thuốc gây ra là bao nhiêu gram? (Làm tròn kết quả đến phần nguyên)
+Đáp án: 60
+Lời giải: Nhiệt lượng cơ thể tỏa ra khi giảm từ 39 °C xuống 37,5 °C được dùng để hóa hơi mồ hôi:
+$\mathit{Q}\mathit{=}\mathit{M}\mathit{c}\mathit{\Delta}\text{ }\mathit{T}\mathit{=}23,2\mathit{\cdot}1000\mathit{\cdot}\mathit{(}39\mathit{-}37,5\mathit{)}\mathit{=}34800\text{ }\text{cal}.$
+Dùng L = 580 cal/g nên khối lượng mồ hôi tính trực tiếp theo gam:
+$\mathit{m}\mathit{=}\frac{\mathit{Q}}{\mathit{L}}\mathit{=}\frac{34800}{580}\mathit{=}60\text{ }\text{g}.$
+Đáp số: $60\text{ }\text{g}$.

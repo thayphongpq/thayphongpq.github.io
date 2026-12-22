@@ -1,0 +1,219 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT TRẦN PHÚ - HOÀN KIẾM - HÀ NỘI
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thiết bị nào sau đây không được sử dụng để đo nhiệt dung riêng của nước?
+Hình: de/hinh/thithu-tran-phu-hoankiem-h1.png
+*A. Biến trở (hình 4).
+B. Cân điện tử (hình 3).
+C. Nhiệt lượng kế (hình 1).
+D. Nhiệt kế (hình 2).
+Lời giải: Cân dùng để đo khối lượng, nhiệt kế đo độ tăng nhiệt độ, còn nhiệt lượng kế chứa nước và hạn chế thất thoát nhiệt. Biến trở ở hình 4 không thuộc bộ dụng cụ đo trong phương án này.
+
+Câu 2. Nhiệt độ vào một ngày mùa hè ở Hà Nội là $35\mathit{\ {^\circ}C}$. Nhiệt độ đó tương ứng với bao nhiêu K?
+A. $298\mathit{\ K}$
+B. $35\mathit{\ K}$
+C. $238$K
+*D. $308\mathit{\ K}$.
+Lời giải: Đổi sang Kelvin theo $T = t + 273,15 = 35 + 273,15 = 308,15\ \text{ }K,$ gần nhất với 308 K.
+
+Câu 3. Một học sinh dùng một sợi dây buộc một vật có khối lượng $500\mathit{\ kg}$ đang rơi qua ròng rọc vào trục bánh guồng. Học sinh này đặt hệ thống vào một bể chứa $25\mathit{\ kg}$ nước cách nhiệt tốt. Khi vật rơi xuống sẽ làm cho bánh guồng quay và khuấy động nước (Hình 1). Nếu vật rơi một khoảng cách thẳng đứng $100\mathit{\ m}$ với vận tốc không đổi thì nhiệt độ của nước tăng bao nhiêu độ? Biết nhiệt dung riêng của nước là $4,20\mathit{\ kJ/(kg}$. $\mathit{K)}$, $\mathit{g\  = \ }9,81\mathit{\ m/}\mathit{s}^{2}$.
+Hình: de/hinh/thithu-tran-phu-hoankiem-h2.png
+A. $6,1\mathit{\ K}$.
+B. $15\mathit{\ K}$.
+C. $18\mathit{\ K}$.
+*D. $4,7\mathit{\ K}$.
+Lời giải: Vật rơi với tốc độ không đổi nên động năng của vật không đổi. Bỏ qua các hao phí, phần thế năng giảm chuyển thành nội năng của nước khi bánh guồng khuấy.
+$\Delta T = \frac{Mgh}{mc} = \frac{500 \cdot 9,81 \cdot 100}{25 \cdot 4200} \approx 4,7\ \text{ }K$
+
+Câu 4. Ở miền Bắc nước ta, vào cuối mùa đông, hiện tượng nồm ẩm thường xảy ra gây ảnh hưởng tới các hoạt động thường ngày và sức khoẻ con người. Quần áo phơi trong những ngày nồm ẩm mất nhiều thời gian hơn để khô so với những ngày khô ráo. Nguyên nhân là do
+A. nhiệt độ môi trường thấp nên quần áo hấp thụ thêm hơi nước từ không khí và nước từ bề mặt vải của quần, áo không bay hơi.
+B. độ ẩm trong không khí cao nên nước không bay hơi từ bề mặt vải của quần, áo.
+*C. độ ẩm trong không khí cao làm giảm tốc độ bay hơi của nước từ bề mặt vải của quần, áo.
+D. nhiệt độ môi trường thấp nên nước không bay hơi từ bề mặt vải của quần, áo.
+Lời giải: Không khí có độ ẩm cao làm nước trên vải bay hơi chậm hơn. Vì vậy quần áo cần nhiều thời gian hơn để khô.
+
+Câu 5. Ứng dụng nào sau đây không phải là của sự hóa hơi?
+*A. Điều khiển từ xa.
+B. Thiết bị xử lí rác thải ứng dụng nhiệt hóa hơi.
+C. Máy điều hòa nhiệt độ.
+D. Nồi hấp tiệt trùng trong y học.
+Lời giải: Điều khiển từ xa truyền tín hiệu bằng sóng điện từ, chẳng hạn tia hồng ngoại. Tác dụng này không dựa trên sự hóa hơi.
+
+Câu 6. Vật không thể có nhiệt độ thấp hơn
+A. $100\mathit{\ K}$
+*B. $\mathit{-}273,15\mathit{\ {^\circ}C}$
+C. $\mathit{-}250\mathit{\ {^\circ}C}$
+D. $5\mathit{\ {^\circ}C}$
+Lời giải: Độ không tuyệt đối là $0\ \text{ }K,$ tương ứng $- 273,15\ \text{°}\text{C}.$ Theo thang nhiệt độ thông thường, vật không thể lạnh hơn mốc này.
+
+Câu 7. Một bình đựng nước ở $0,00\mathit{\ {^\circ}C}$. Người ta làm nước trong bình đông đặc lại bằng cách hút không khí và hơi nước trong bình ra ngoài. Lấy nhiệt nóng chảy riêng của nước là $3,3.10^{5}\mathit{J/kg}$ và nhiệt hoá hơi riêng ở nước là $2,48.10^{6}\mathit{J/kg}$. Bỏ qua sự trao đổi nhiệt với môi trường bên ngoài. Tỉ số giữa khối lượng nước bị hoá hơi và khối lượng nước ở trong bình lúc đầu là
+A. $0,84$.
+B. $0,16$.
+C. $0,07$.
+*D. $0,12$.
+Lời giải: Gọi $m$ là khối lượng ban đầu và $x$ là khối lượng hóa hơi. Nước đông đặc còn lại có khối lượng $m - x.$ Nhiệt đông đặc cung cấp cho sự hóa hơi, nên $xL = (m - x)\lambda.$
+$\frac{x}{m} = \frac{\lambda}{L + \lambda} = \frac{3,3 \cdot 10^{5}}{2,48 \cdot 10^{6} + 3,3 \cdot 10^{5}} \approx 0,12$
+
+Câu 8. Một vật được làm lạnh từ $25\mathit{\ {^\circ}C}$ xuống $5\mathit{\ {^\circ}C}$. Nhiệt độ của vật theo thang Kelvin giảm đi bao nhiêu kelvin?
+*A. $20\mathit{\ K}$.
+B. $18\mathit{\ K}$.
+C. $11\mathit{\ K}$.
+D. $15\mathit{\ K}$.
+Lời giải: Độ chênh lệch trên hai thang giống nhau. Vật giảm $25 - 5 = 20\ \text{ }K.$
+
+Câu 9. Nhiệt lượng được truyền vào hỗn hợp nước đá để làm tan chảy một phần nước đá. Trong quá trình này, hỗn hợp nước đá
+*A. có nội năng tăng lên.
+B. thực hiện công, có nhiệt độ tăng và nội năng cũng tăng.
+C. có nhiệt độ tăng lên.
+D. thực hiện công.
+Lời giải: Trong giai đoạn đá đang tan, nhiệt độ hỗn hợp giữ ở nhiệt độ nóng chảy. Nhiệt nhận vào vẫn làm tăng năng lượng tương tác giữa các phân tử, nên nội năng tăng.
+
+Câu 10. Nhỏ một giọt nước đang sôi vào một cốc nước ấm thì nhiệt năng của giọt nước và nước trong cốc thay đổi như thế nào?
+A. Nhiệt năng của giọt nước và nước trong cốc đều tăng.
+B. Nhiệt năng của giọt nước và nước trong cốc đều giảm.
+C. Nhiệt năng của giọt nước tăng, của nước trong cốc giảm.
+*D. Nhiệt năng của giọt nước giảm, của nước trong cốc tăng.
+Lời giải: Giọt nước nóng hơn nước trong cốc nên tỏa nhiệt và giảm nhiệt năng. Nước ấm thu nhiệt nên nhiệt năng tăng.
+
+Câu 11. Hình vẽ là đồ thị phác họa sự thay đổi nhiệt độ theo thời gian trong quá trình chuyển thể từ rắn sang lỏng của chất rắn kết tinh và chất rắn vô định hình tương ứng lần lượt là
+Hình: de/hinh/thithu-tran-phu-hoankiem-h3.png
+*A. Đường (3) và đường (2).
+B. Đường (1) và đường (2).
+C. Đường (2) và đường (3).
+D. Đường (1) và đường (3).
+Lời giải: Đường (3) có đoạn nhiệt độ không đổi tại $t_{C},$ đặc trưng cho chất rắn kết tinh nóng chảy. Đường (2) biểu diễn sự mềm dần trong một khoảng nhiệt độ của chất rắn vô định hình.
+
+Câu 12. Cồn y tế chuyển từ thể lỏng sang thể khí rất nhanh ở điều kiện thông thường. Khi xoa cồn vào da, ta cảm thấy lạnh ở vùng da đó vì cồn
+A. khi bay hơi tỏa nhiệt lượng vào chỗ da đó.
+B. khi bay hơi kéo theo lượng nước chỗ da đó ra khỏi cơ thể.
+C. khi bay hơi tạo ra dòng nước mát tại chỗ da đó.
+*D. thu nhiệt lượng từ cơ thể qua chỗ da đó để bay hơi.
+Lời giải: Cồn thu nhiệt ở vùng da để bay hơi. Vùng da mất nhiệt nên ta cảm thấy lạnh.
+
+Câu 13. Trong sơ đồ (hình vẽ), các vòng tròn nhỏ tượng trưng cho các phân tử, các mũi tên từ trái sang phải chỉ sự thay đổi cách sắp xếp các phân tử ở các thể khác nhau của chất. Phương án nào sau đây là đúng?
+Hình: de/hinh/thithu-tran-phu-hoankiem-h4.png
+A. X là quá trình biến đổi từ thể rắn sang thể khí, Y là quá trình biến đổi từ thể khí sang thể lỏng.
+*B. X là quá trình biến đổi từ thể rắn sang thể lỏng, Y là quá trình biến đổi từ thể lỏng sang thể khí.
+C. X là quá trình biến đổi từ thể lỏng sang thể khí, Y là quá trình biến đổi từ thể khí sang thể lỏng.
+D. X là quá trình biến đổi từ thể khí sang thể lỏng, Y là quá trình biến đổi từ thể lỏng sang thể rắn.
+Lời giải: Ở X, các phân tử từ xếp đều chuyển sang xếp sít nhưng mất trật tự, ứng với rắn sang lỏng. Ở Y, các phân tử tách xa nhau, ứng với lỏng sang khí.
+
+Câu 14. Một quả bóng khối lượng $100\mathit{\ g}$ rơi từ độ cao $10\mathit{\ m}$ xuống sân và nảy lên được $7\mathit{\ m}$. Lấy $\mathit{g\  =}$ $9,8\mathit{\ m/}\mathit{s}^{2}$. Độ biến thiên nội năng của quả bóng trong quá trình trên bằng
+A. $3,00\mathit{\ J}$.
+B. $294\mathit{\ J}$.
+*C. $2,94\mathit{\ J}$.
+D. $6,86\mathit{\ J}$.
+Lời giải: Đổi 100 g thành 0,100 kg. Theo mô hình quy toàn bộ phần cơ năng hao hụt cho nội năng của bóng, so sánh hai vị trí vận tốc bằng 0:
+$\Delta U = mg(h_{1} - h_{2}) = 0,100 \cdot 9,8(10 - 7) = 2,94\ \text{ }J$
+
+Câu 15. Khoảng $70\mathit{\%}$ bề mặt của Trái Đất được bao phủ bởi nước. Vì có...(1)... nên lượng nước này có thể hấp thụ năng lượng nhiệt khổng lồ của năng lượng mặt trời mà vẫn giữ cho...(2)... của bề mặt Trái Đất tăng không nhanh và không nhiều, tạo điều kiện thuận lợi cho sự sống con người và các sinh vật khác. Khoảng trống (1) và (2) lần lượt là
+A. "nhiệt dung riêng lớn"; "áp suất".
+*B. "nhiệt dung riêng lớn"; "nhiệt độ".
+C. "nhiệt độ sôi lớn"; "nhiệt độ".
+D. "nhiệt độ sôi lớn"; "áp suất".
+Lời giải: Nước có nhiệt dung riêng lớn. Với cùng nhiệt lượng hấp thụ, nhiệt độ tăng ít theo $\Delta T = Q/(mc).$
+
+Câu 16. Đồ thị nào sau đây biểu diễn sự thay đổi nhiệt độ theo thời gian của viên nước đá ở $0\mathit{\ {^\circ}C}$ trong bình nhiệt lượng kế.
+Hình: de/hinh/thithu-tran-phu-hoankiem-h5.png
+A. Đồ thị (3).
+B. Đồ thị (2).
+C. Đồ thị (4).
+*D. Đồ thị (1).
+Lời giải: Đá ban đầu ở 0 °C. Khi được truyền nhiệt, nhiệt độ giữ ở 0 °C cho đến khi đá tan hết, sau đó nhiệt độ nước tăng. Đồ thị (1) có dạng này.
+
+Câu 17. Nhiệt lượng cần phải cung cấp cho một đơn vị khối lượng của một chất để nhiệt độ của chất đó tăng lên một độ trong quá trình truyền nhiệt gọi là
+*A. nhiệt dung riêng.
+B. nhiệt hoá hơi riêng.
+C. nhiệt nóng chảy riêng.
+D. nhiệt hoá hơi.
+Lời giải: Nhiệt lượng để một đơn vị khối lượng tăng thêm một độ là định nghĩa của nhiệt dung riêng.
+
+Câu 18. Khi đúc đồng, gang, thép... người ta đã ứng dụng các hiện tượng vật lí nào?
+*A. Nóng chảy và đông đặc.
+B. Thăng hoa.
+C. Nung nóng.
+D. Hoá hơi và ngưng tụ.
+Lời giải: Kim loại được nung chảy rồi rót vào khuôn. Khi nguội, kim loại đông đặc và giữ hình dạng khuôn.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Có thể sử dụng bộ thí nghiệm như hình bên để đo nhiệt dung riêng của chất lỏng. Cho biết khối lượng nước trong bình là $\mathit{m}_{\mathit{n}}\mathit{\  = \ }150,0\mathit{\ g}$, cường độ dòng điện chạy qua dây điện trở và hiệu điện thế giữa hai đầu sợi dây điện trở coi như không thay đổi, lần lượt là $\mathit{I\  = \ }2,5\mathit{\ A}$ và $\mathit{U\  = \ }1,6\mathit{\ V}$. Bỏ qua sự trao đổi nhiệt của hệ với que khuấy, với bình nhiệt lượng kế và môi trường. Điện trở của nhiệt lượng kế luôn không đổi.
+Hình: de/hinh/thithu-tran-phu-hoankiem-h6.png
+a) Điện năng tiêu thụ trong lần đo thứ nhất là $884\mathit{\ J}$. (S)
+b) Giá trị trung bình của nhiệt dung chất lỏng đo được là $\mathit{c}_{\mathit{n}}\mathit{\  = \ }4640\mathit{\ J/(kg}$. $\mathit{K)}$. (Đ)
+c) Trình tự thí nghiệm: Nối Oát kế với biến áp nguồn và nhiệt lượng kế. Giữ nguyên điện áp nguồn; Ghi giá trị các thời điểm mà nhiệt kế tăng thêm $1\mathit{\ K}$, $2\mathit{\ K}$, $3\mathit{\ K}$; Lặp lại các thao tác. (S)
+d) Với giá trị thu được ở bảng, công thức nhiệt dung riêng của nước là $\mathit{c}_{\mathit{n}}\mathit{\  = \ }\frac{\mathit{U.I.t}}{\mathit{m}_{\mathit{n}}\mathit{.(T -}\mathit{T}_{0}\mathit{)}}$, $\mathit{m}$ đo bằng $\mathit{kg}$, $\mathit{t}$ đo bằng $\mathit{s}$. (Đ)
+Lời giải: a) Sai: Điện năng lần thứ nhất là $E = UIt = 1,6 \cdot 2,5 \cdot 171 = 684\ \text{ }J.$
+b) Đúng: Từ $c = UIt/(m\Delta T),$ ba giá trị tỉ lệ với $171/1,$ $350/2$ và $528/3.$ Trung bình là $\frac{1,6 \cdot 2,5}{0,150} \cdot \frac{171 + 175 + 176}{3} = 4640\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$
+c) Sai với bộ mạch trong hình: Hình sử dụng ampe kế mắc nối tiếp và vôn kế mắc song song với dây điện trở để đo $I$ và $U.$ Quy trình nêu việc nối oát kế thuộc cách lắp khác.
+d) Đúng: Bỏ qua trao đổi nhiệt ra ngoài, $UIt = {mc}_{n}(T - T_{0}).$ Từ đó suy ra đúng công thức trong phát biểu.
+
+Câu 2. Một nhóm học sinh lớp 12 thực hiện thí nghiệm thực hành đo nhiệt nóng chảy riêng của nước đá. Họ đã lựa chọn bộ dụng cụ thí nghiệm như hình 1 gồm: biến thế nguồn (1), bộ đo công suất nguồn điện có tích hợp chức năng đo thời gian (2), nhiệt kế điện tử có độ phân giải nhiệt độ $\mathit{\pm}0,1\mathit{\ {^\circ}C}$ (3), nhiệt lượng kế bằng nhựa có vỏ xốp kèm dây điện trở (4), cân điện tử (5), các dây nối. Họ cho viên nước đá có khối lượng $0,02\mathit{\ kg}$ và một ít nước vào bình nhiệt lượng kế sao cho dây điện trở chìm trong hỗn hợp nước và nước đá. Khi tiến hành đo họ khuấy liên tục nước đá, cứ sau mỗi hai phút lại ghi số đo công suất trên oát kế và nhiệt độ trên nhiệt kế. Kết quả đo được ở bảng sau: Từ bảng số liệu họ vẽ được đồ thị biểu diễn sự thay đổi nhiệt độ theo thời gian của nước trong bình nhiệt lượng kế như hình 2
+Hình: de/hinh/thithu-tran-phu-hoankiem-h7.png
+Hình: de/hinh/thithu-tran-phu-hoankiem-h8.png
+a) Công suất trung bình của dòng điện qua điện trở trong nhiệt lượng kế là $11,13\mathit{\ W}$. (Đ)
+b) Với kết quả họ thu được thì nhiệt nóng chảy riêng trung bình của nước đá đo được là $3,45.10^{5}\mathit{J/kg}$. (S)
+c) Trên đồ thị vẽ được, họ tìm ra thời điểm kết thúc quá trình nóng chảy của viên nước đá nằm trong khoảng thời gian từ thời điểm $600\mathit{\ s}$ đến thời điểm $700\mathit{\ s}$ là không phù hợp với bảng số liệu. (S)
+d) Khi tiến hành đo, họ khuấy liên tục nước đá để nhiệt độ của hỗn hợp nước và nước đá đồng đều. (Đ)
+Lời giải: a) Đúng: Trung bình 9 số đo công suất được $\overline{\ }P = 100,16/9 \approx 11,13\ \text{ }W.$
+b) Sai theo giao điểm trên đồ thị: Đoạn tăng nhiệt cắt đường 0 °C vào khoảng 640--650 s. Với $\lambda = \overline{\ }P\tau/m,$ kết quả khoảng $3,6 \cdot 10^{5}\ \text{J}\text{/}\text{kg}.$ Giá trị $3,45 \cdot 10^{5}\ \text{J}\text{/}\text{kg}$ sẽ cần thời gian khoảng 620 s.
+c) Sai: Bảng cho thấy hỗn hợp còn ở 0 °C lúc 600 s và đã lên 0,3 °C lúc 720 s. Do đó mốc kết thúc ước lượng trong khoảng 600--700 s từ đồ thị vẫn tương thích với bảng.
+d) Đúng: Khuấy đều giúp nhiệt độ trong hỗn hợp gần như đồng đều, tránh đo nhầm nhiệt độ cục bộ quanh dây nung.
+
+Câu 3. Cung cấp nhiệt lượng $1,5$ J cho một khối khí trong một xilanh đặt nằm ngang trong chân không. Chất khí nở ra đẩy pít-tông chuyển động thẳng đều đi một đoạn $6,0\mathit{\ cm}$. Biết lực ma sát giữa pít- tông và xilanh có độ lớn là $20,0\mathit{\ N}$; diện tích tiết diện của pít-tông là $1,0\mathit{\ c}\mathit{m}^{2}$.
+a) Thể tích khí trong xilanh tăng $6,0$ lít. (S)
+b) Công của khối khí thực hiện là $1,2\mathit{\ J}$. (Đ)
+c) Trong quá trình dãn nở, áp suất của chất khí là $2,0.10^{5}\mathit{Pa}$. (Đ)
+d) Độ biến thiên nội năng của khối khí là $0,50\mathit{\ J}$. (S)
+Lời giải: a) Sai: Đổi $S = 10^{- 4}\ \text{m}^{2}$ và $s = 0,060\ \text{ }m.$ Khi đó $\Delta V = Ss = 6,0 \cdot 10^{- 6}\ \text{m}^{3} = 0,0060\ \text{ }l.$
+b) Đúng: Pittông đi đều trong chân không, khí chỉ sinh công thắng ma sát. Công bằng $20,0 \cdot 0,060 = 1,2\ \text{ }J.$
+c) Đúng: Lực khí đẩy cân bằng ma sát, $pS = 20,0\ \text{ }N.$ Do đó $p = 20,0/10^{- 4} = 2,0 \cdot 10^{5}\ \text{Pa}.$
+d) Sai: Nội năng tăng $\Delta U = Q - A_{\text{sinh}} = 1,5 - 1,2 = 0,30\ \text{ }J.$
+
+Câu 4. Một học sinh làm thí nghiệm đun nóng để làm $0,020\mathit{\ kg}$ nước đá (thể rắn) ở $0\mathit{\ {^\circ}C}$ chuyển hoàn toàn thành hơi nước ở $100\mathit{\ {^\circ}C}$. Cho nhiệt nóng chảy riêng của nước đá ở $0\mathit{\ {^\circ}C}$ là $3,34.10^{5}\mathit{J/kg}$; nhiệt dung riêng của nước là $4,20\mathit{\ kJ/kgK}$; nhiệt hoá hơi riêng của nước ở $100\mathit{\ {^\circ}C}$ là $2,26.10^{6}\mathit{J/kg}$. Bỏ qua hao phí toả nhiệt ra môi trường.
+a) Nhiệt lượng cần thiết để làm nóng chảy hoàn toàn $0,020\mathit{\ kg}$ nước đá tại nhiệt độ nóng chảy là $6860\mathit{\ J}$. (S)
+b) Nhiệt lượng cần thiết để đưa $0,020\mathit{\ kg}$ nước từ $0\mathit{\ {^\circ}C}$ đến $100\mathit{\ {^\circ}C}$ là $8600\mathit{\ J}$. (S)
+c) Nhiệt lượng cần thiết để làm hoá hơi hoàn toàn $0,020\mathit{\ kg}$ nước ở $100\mathit{\ {^\circ}C}$ là $42500\mathit{\ J}$. (S)
+d) Nhiệt lượng để làm $0,020\mathit{\ kg}$ nước đá (thể rắn) ở $0\mathit{\ {^\circ}C}$ chuyển hoàn toàn thành hơi nước ở $100\mathit{\ {^\circ}C}$ là $60280\mathit{\ J}$. (Đ)
+Lời giải: a) Sai: Nhiệt làm tan đá ở 0 °C là $Q_{1} = m\lambda = 0,020 \cdot 3,34 \cdot 10^{5} = 6680\ \text{ }J.$
+b) Sai: Nhiệt làm nước tăng từ 0 °C đến 100 °C là $Q_{2} = mc\Delta T = 0,020 \cdot 4200 \cdot 100 = 8400\ \text{ }J.$
+c) Sai: Nhiệt hóa hơi ở 100 °C là $Q_{3} = mL = 0,020 \cdot 2,26 \cdot 10^{6} = 45200\ \text{ }J.$
+d) Đúng: Cộng ba giai đoạn, $Q = 6680 + 8400 + 45200 = 60280\ \text{ }J.$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Bỏ vài cục nước đá lấy từ tủ lạnh vào một cốc thuỷ tinh rồi theo dõi nhiệt độ của nước đá, người ta lập được bảng sau.
+| **Thời gian (phút)** | 0   | 3   | 6   | 8   | 10  | 12  | 14  | 16  |
+| **Nhiệt độ (°C)**    | −6  | −3  | 0   | 0   | 0   | 3   | 6   | 9   |
+Thời gian nóng chảy của nước đá là bao nhiêu phút?
+Đáp án: 4
+Lời giải: Nước đá đạt 0 °C ở phút thứ 6. Sau khi tan, nhiệt độ tăng đều 3 K trong 2 phút theo các mốc 12, 14 và 16 phút. Kéo dài đoạn tăng nhiệt về 0 °C cho thời điểm tan hết là phút thứ 10. Thời gian nóng chảy là $10 - 6 = 4$ phút.
+Đáp số: 4 phút theo các đoạn biến thiên đều của bảng.
+
+Câu 2. Thế giới từng ghi nhận sự thay đổi nhiệt độ rất lớn diễn ra ở Spearfish, South Dakota vào ngày 22/01/1943. Lúc 7h30 sáng, nhiệt độ ngoài trời là $\mathit{-}20\mathit{\ {^\circ}C}$. Hai phút sau, nhiệt độ ngoài trời tăng lên đến $7,2\mathit{\ {^\circ}C}$. Độ tăng nhiệt độ trung bình trong 2 phút đó là bao nhiêu Kelvin/giây? (Kết quả làm tròn đến chữ số thập phân phần trăm).
+Đáp án: 0,23
+Lời giải: Chênh lệch nhiệt độ là $7,2 - ( - 20) = 27,2\ \text{ }K.$ Trong 120 s, độ tăng trung bình mỗi giây bằng $27,2/120 \approx 0,23\ \text{K}\text{/}\text{s}.$
+Đáp số: 0,23 K/s.
+
+Câu 3. Một đứa trẻ bị sốt ở nhiệt độ $38,3\mathit{\ {^\circ}C}$ được cho dùng thuốc hạ sốt. Nếu cơn sốt hạ xuống $36,7\mathit{\ {^\circ}C}$ trong 20 phút thì tốc độ bay hơi trung bình do thuốc gây ra là bao nhiêu g/phút. Giả sử cơ chế bay hơi của mồ hôi là cách duy nhất để làm giảm nhiệt độ cơ thể. Khối lượng của đứa trẻ là $30\mathit{\ kg}$. Nhiệt dung riêng của cơ thể con người gần bằng nhiệt dung riêng của nước là $1000\mathit{cal/kg{^\circ}}$. $\mathit{C}$ và nhiệt hoá hơi của nước khoảng $580\mathit{cal/g}$. (Viết kết quả đến 1 chữ số sau dấu phẩy thập phân).
+Đáp án: 4,1
+Lời giải: Cơ thể hạ $38,3 - 36,7 = 1,6\ \text{ }K$ nên tỏa $Q = mc\Delta T = 30 \cdot 1000 \cdot 1,6 = 48000$ cal. Giả thiết toàn bộ nhiệt này làm bay hơi mồ hôi, tốc độ bay hơi là
+$\frac{m_{\text{hơi}}}{t} = \frac{48000}{580 \cdot 20} \approx 4,1\ \text{g}\text{/}\text{phút}$
+Đáp số: 4,1 g/phút.
+
+Câu 4. Trong một thí nghiệm, người ta thả rơi tự do một mảnh thép từ độ cao $500\mathit{\ m}$, khi tới mặt đất nó có vận tốc $50\mathit{\ m/s}$. Mảnh thép đã nóng lên bao nhiêu độ $\mathit{({^\circ}C}$) khi chạm đất? Nếu cho rằng toàn bộ công cản không khí chỉ dùng để làm nóng mảnh thép. Cho biết nhiệt dung riêng của thép là $460\mathit{\ J/kg}$. $\mathit{K}$ và lấy $\mathit{g\  = \ }10\mathit{\ m/}\mathit{s}^{2}$. (Kết quả làm tròn đến chữ số thập phân phần mười).
+Đáp án: 8,2
+Lời giải: Dùng giả thiết có lực cản không khí như đề nêu. Phần thế năng đã mất còn lại sau khi trừ động năng ở mặt đất làm nóng mảnh thép.
+$mc\Delta t = mgh - \frac{1}{2}{mv}^{2}\ \  \Rightarrow \ \ \Delta t = \frac{10 \cdot 500 - 50^{2}/2}{460} \approx 8,2\ \text{°}\text{C}$
+Đáp số: 8,2 °C.
+
+Câu 5. Người ta thả $0,2\mathit{\ kg}$ nước đá (thể rắn) ở $0\mathit{\ {^\circ}C}$ vào $0,3\mathit{\ kg}$ nước (thể lỏng) ở $40\mathit{\ {^\circ}C}$. Biết nhiệt nóng chảy riêng của nước đá là $334\mathit{\ kJ/kg}$ và nhiệt dung riêng của nước là $4200\mathit{\ J/kg}$. $\mathit{K}$. Tính khối lượng nước đá (thể rắn) theo đơn vị gam còn lại sau khi đạt cân bằng nhiệt? (Kết quả làm tròn đến phần nguyên).
+Đáp án: 49
+Lời giải: Nước nguội đến 0 °C tỏa tối đa $Q = 0,3 \cdot 4200 \cdot 40 = 50400\ \text{ }J.$ Nhiệt làm tan hết đá là $0,2 \cdot 334000 = 66800\ \text{ }J,$ nên đá còn lại và cân bằng ở 0 °C.
+$m_{\text{còn}} = 0,2 - \frac{50400}{334000}\ \text{kg} \approx 49\ \text{ }g$
+Đáp số: 49 g.
+
+Câu 6. Vận động viên điền kinh bị mất rất nhiều nước trong khi thi đấu. Các vận động viên thường chỉ có thể chuyển hoá khoảng $20\mathit{\%}$ năng lượng dự trữ trong cơ thể thành năng lượng dùng cho các hoạt động của cơ thể. Phần năng lượng còn lại chuyển thành nhiệt thải ra ngoài nhờ sự bay hơi của nước qua hô hấp và da để giữ cho nhiệt độ cơ thể không đổi. Nếu vận động viên dùng hết $10800\mathit{\ kJ}$ trong cuộc thi thì có bao nhiêu lít nước đã thoát ra ngoài cơ thể? Coi nhiệt độ cơ thể của vận động viên hoàn toàn không đổi và nhiệt hoá hơi riêng của nước ở nhiệt độ của vận động viên là $2,4.10^{6}\mathit{J/kg}$. Biết khối lượng riêng của nước là $1,0.10^{3}\mathit{kg/}\mathit{m}^{3}$.
+Đáp án: 3,6
+Lời giải: Nhiệt thải qua bay hơi là 80% năng lượng đã dùng, $Q = 0,80 \cdot 10800 = 8640\ \text{kJ}.$ Lấy $L = 2400\ \text{kJ}\text{/}\text{kg},$ khối lượng nước mất là $m = Q/L = 3,6\ \text{kg}.$ Với 1 kg nước tương ứng 1 lít, thể tích là 3,6 lít.
+Đáp số: 3,6 lít.
+**--- HẾT ---**

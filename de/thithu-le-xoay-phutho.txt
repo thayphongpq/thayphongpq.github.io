@@ -1,0 +1,223 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT LÊ XOAY - PHÚ THỌ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hiện tượng vào mùa đông ở các nước vùng băng tuyết thường xảy ra sự cố vỡ đường ống nước là do
+*A. thể tích nước khi đông đặc tăng lên gây ra áp lực lớn lên thành ống.
+B. tuyết rơi nhiều đè nặng thành ống.
+C. trời lạnh làm đường ống bị cứng giòn và rạn nứt.
+D. nước đông đặc và đường ống lạnh bị co lại gây nứt vỡ.
+Lời giải: Nước tăng thể tích khi đóng băng. Trong ống kín, sự giãn nở này gây lực lớn lên thành ống, có thể làm ống vỡ.
+
+Câu 2. Trong thời tiết mùa đông giá lạnh ở trong phòng học nếu sờ tay vào song sắt cửa sổ ta có cảm giác lạnh nhưng sờ tay vào bàn gỗ ta có cảm giác đỡ lạnh hơn. Gọi $\mathit{T}_{1}$, $\mathit{T}_{2}$ và $\mathit{T}_{3}$ lần lượt là nhiệt độ của bàn tay, song sắt cửa sổ và bàn gỗ. Phát biểu nào sau đây đúng?
+A. $\mathit{T}_{1}\mathit{\  < \ }\mathit{T}_{2}\mathit{\  = \ }\mathit{T}_{3}$
+B. $\mathit{T}_{3}\mathit{\  = \ }\mathit{T}_{1}\mathit{\  < \ }\mathit{T}_{2}$
+C. $\mathit{T}_{3}\mathit{\  = \ }\mathit{T}_{1}\mathit{\  > \ }\mathit{T}_{2}$
+*D. $\mathit{T}_{1}\mathit{\  > \ }\mathit{T}_{2}\mathit{\  = \ }\mathit{T}_{3}$
+Lời giải: Song sắt và bàn gỗ trong cùng môi trường đã cân bằng nhiệt, nên $T_{2} = T_{3} < T_{1}.$ Sắt dẫn nhiệt tốt hơn gỗ nên lấy nhiệt từ tay nhanh hơn và gây cảm giác lạnh hơn.
+
+Câu 3. Trong thí nghiệm đo nhiệt dung riêng của nước bằng nhiệt lượng kế, vì sao sau khi bật nguồn điện cho dây nung hoạt động cần dùng que khuấy để khuấy nhẹ và đều nước trong bình?
+A. Tránh cho dây nung bị quá nhiệt dẫn đến đứt mạch điện.
+B. Giúp hạn chế tối đa sự bay hơi của nước trong bình ra môi trường.
+*C. Giúp nhiệt độ của nước trong bình đồng đều tại mọi vị trí để nhiệt kế đo chính xác.
+D. Tăng tốc độ tỏa nhiệt từ bình nhiệt lượng kế ra không khí xung quanh.
+Lời giải: Khuấy đều giúp nhiệt phân bố trong nước, để nhiệt kế đo gần đúng nhiệt độ chung của cả lượng nước.
+
+Câu 4. Thả một thỏi nhôm khối lượng $0,5\mathit{\ kg}$ ở $100\mathit{\ {^\circ}C}$ vào một nhiệt lượng kế chứa $1\mathit{\ kg}$ nước ở $20\mathit{\ {^\circ}C}$. Nhiệt dung riêng của nhôm và nước lần lượt là $880\mathit{\ J/(kg}$. $\mathit{K)}$ và $4200\mathit{\ J/(kg}$. $\mathit{K)}$. Bỏ qua nhiệt dung của bình. Nhiệt độ của hệ khi cân bằng nhiệt xấp xỉ bằng
+A. $32,4\mathit{\ {^\circ}C}$.
+*B. $27,6\mathit{\ {^\circ}C}$.
+C. $23,8\mathit{\ {^\circ}C}$.
+D. $40,0\mathit{\ {^\circ}C}$.
+Lời giải: Nhôm nguội và tỏa nhiệt, nước nóng lên và thu nhiệt. Gọi $t$ là nhiệt độ cân bằng, ta có $0,5 \cdot 880(100 - t) = 1 \cdot 4200(t - 20).$ Suy ra $t \approx 27,6\ \text{°}\text{C}.$
+
+Câu 5. Hai nhiệt độ được lấy làm mốc trong thang Celsius: $0\mathit{\ {^\circ}C}$ là nhiệt độ đóng băng và $100\mathit{\ {^\circ}C}$ là nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn. Trong thang Kelvin thì hai mốc nhiệt độ trên chênh lệch nhau
+A. $0\mathit{\ K}$.
+B. $373\mathit{\ K}$.
+C. $273\mathit{\ K}$.
+*D. $100\mathit{\ K}$.
+Lời giải: Chênh lệch 100 °C bằng 100 K vì mỗi độ chia của hai thang có cùng độ lớn.
+
+Câu 6. Một ấm đun nước hoạt động với công suất hữu ích $1000\mathit{\ W}$. Coi toàn bộ nhiệt lượng cung cấp đều dùng để làm nóng và hoá hơi nước. Khi nước trong ấm đang sôi ở $100\mathit{\ {^\circ}C}$, khối lượng nước đã hoá hơi thoát ra ngoài trong thời gian $113\mathit{\ s}$ xấp xỉ là (cho $\mathit{L\  = \ }2,26.10^{6}\mathit{J/kg}$)
+*A. $0,05\mathit{\ kg}$.
+B. $0,10\mathit{\ kg}$.
+C. $0,025\mathit{\ kg}$.
+D. $0,20\mathit{\ kg}$.
+Lời giải: Nước đang sôi, nên toàn bộ nhiệt có ích dùng để hóa hơi. Từ $Pt = mL,$ được $m = \frac{1000 \cdot 113}{2,26 \cdot 10^{6}} = 0,05\ \text{kg}.$
+
+Câu 7. Cần cung cấp một nhiệt lượng bằng bao nhiêu để làm nóng chảy hoàn toàn $2\mathit{\ kg}$ nước đá ở $\mathit{-}10\mathit{\ {^\circ}C}$ thành nước ở $0\mathit{\ {^\circ}C}$? Biết nhiệt dung riêng của nước đá là $2100\mathit{\ J/(kg}$. $\mathit{K)}$ và nhiệt nóng chảy riêng của nước đá là $3,4.10^{5}\mathit{J/kg}$.
+*A. $722\mathit{\ kJ}$.
+B. $42\mathit{\ kJ}$.
+C. $382\mathit{\ kJ}$.
+D. $680\mathit{\ kJ}$.
+Lời giải: Cần làm nước đá ấm đến 0 °C, sau đó làm tan đá ở nhiệt độ này.
+$Q = {mc}_{\text{đá}}\Delta t + m\lambda = 2 \cdot 2100 \cdot 10 + 2 \cdot 3,4 \cdot 10^{5} = 722000\ \text{ }J = 722\ \text{kJ}$
+
+Câu 8. Một viên đạn bằng chì khối lượng $20\mathit{\ g}$ bay theo phương ngang với tốc độ $385\mathit{\ m/s}$ găm vào một tấm gỗ lớn đặt cố định và nằm yên trong đó. Cho biết nhiệt dung riêng của chì là $130\mathit{\ J/(kg}$. $\mathit{K)}$, nhiệt độ nóng chảy của chì là $327\mathit{\ {^\circ}C}$, nhiệt nóng chảy riêng của chì là $2,5.10^{4}\mathit{J/kg}$. Nhiệt độ ban đầu của đạn là $27\mathit{\ {^\circ}C}$. Giả sử có $60\mathit{\%}$ động năng ban đầu của viên đạn chuyển thành nội năng của viên đạn. Khối lượng chì bị nóng chảy là
+A. $3,60\mathit{\ g}$.
+*B. $4,37\mathit{\ g}$.
+C. $6,00\mathit{\ g}$.
+D. $2,16\mathit{\ g}$.
+Lời giải: Viên đạn nhận phần năng lượng $0,60 \cdot \frac{1}{2}{mv}^{2} = 0,60 \cdot \frac{1}{2} \cdot 0,020 \cdot 385^{2} = 889,35\ \text{ }J.$ Đưa toàn viên đạn đến 327 °C cần $mc\Delta t = 0,020 \cdot 130 \cdot 300 = 780\ \text{ }J.$ Phần còn lại làm chảy một phần chì:
+$m_{\text{tan}} = \frac{889,35 - 780}{2,5 \cdot 10^{4}}\ \text{kg} \approx 4,37\ \text{ }g$
+
+Câu 9. Biết nhiệt hoá hơi riêng của nước ở $100\mathit{\ {^\circ}C}$ là $\mathit{L\  = \ }2,26.10^{6}\mathit{J/kg}$. Nhiệt lượng cần cung cấp để làm hoá hơi hoàn toàn $500\mathit{\ g}$ nước sôi ở $100\mathit{\ {^\circ}C}$ là
+*A. $1,13.10^{6}\mathit{J}$.
+B. $2,26.10^{6}\mathit{J}$.
+C. $1,13.10^{3}\mathit{J}$.
+D. $4,52.10^{6}\mathit{J}$.
+Lời giải: Nước ở sẵn 100 °C. Đổi 500 g thành 0,500 kg rồi tính $Q = mL = 0,500 \cdot 2,26 \cdot 10^{6} = 1,13 \cdot 10^{6}\ \text{ }J.$
+
+Câu 10. Nội dung nào đúng khi so sánh nhiệt độ của một vật nóng với một vật lạnh?
+*A. Vật lạnh có nhiệt độ thấp hơn nhiệt độ của vật nóng.
+B. Vật nóng có nhiệt độ thấp hơn nhiệt độ của vật lạnh.
+C. Vật lạnh có nhiệt độ bằng nhiệt độ của vật nóng.
+D. Vật lạnh có nhiệt độ cao hơn nhiệt độ của vật nóng.
+Lời giải: Vật lạnh có nhiệt độ thấp hơn vật nóng. Khi tiếp xúc, nhiệt tự truyền từ vật nóng sang vật lạnh.
+
+Câu 11. Nhiệt hoá hơi riêng của một chất lỏng là
+*A. nhiệt lượng cần thiết để $1\mathit{\ kg}$ chất lỏng đó chuyển hoàn toàn thành hơi ở nhiệt độ sôi.
+B. nhiệt lượng toả ra khi $1\mathit{lít}$ chất lỏng giảm đi $1\mathit{\ {^\circ}C}$.
+C. nhiệt lượng cần thiết để tăng nhiệt độ của $1\mathit{\ kg}$ chất lỏng lên nhiệt độ sôi.
+D. nhiệt lượng cần cung cấp để $1\mathit{\ kg}$ chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+Lời giải: Nhiệt hóa hơi riêng ứng với nhiệt cần để 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ sôi.
+
+Câu 12. Đơn vị đo của nhiệt dung riêng trong hệ SI là
+A. $\mathit{W/(kg}$. $\mathit{K)}$.
+*B. $\mathit{J/(kg}$. $\mathit{K)}$.
+C. $\mathit{J}$. $\mathit{kg/K}$.
+D. $\mathit{J/kg}$.
+Lời giải: Theo $c = Q/(m\Delta T),$ đơn vị SI là $\text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$
+
+Câu 13. Hình bên là các dụng cụ để đo nhiệt dung riêng của nước (gồm các dụng cụ đánh số (1) đến (5)). Hãy cho biết dụng cụ số (3) là
+Hình: de/hinh/thithu-le-xoay-phutho-h1.png
+A. Biến thế nguồn.
+B. Nhiệt lượng kế.
+*C. Nhiệt kế điện tử.
+D. Cân điện tử.
+Lời giải: Dụng cụ (3) có đầu dò cắm vào bình để đo nhiệt độ của nước. Đó là nhiệt kế điện tử.
+
+Câu 14. Nhiệt kế chất lỏng được chế tạo dựa trên nguyên tắc
+*A. sự nở vì nhiệt của chất lỏng.
+B. sự nở của chất lỏng không phụ thuộc vào nhiệt độ.
+C. sự nở ra của chất lỏng khi nhiệt độ giảm.
+D. sự co lại của chất lỏng khi nhiệt độ tăng.
+Lời giải: Chất lỏng trong ống nở ra khi nóng lên và co lại khi nguội đi, làm thay đổi độ cao cột chất lỏng.
+
+Câu 15. Một bình nhiệt lượng kế cách nhiệt chứa khối lượng nước $\mathit{m}_{\mathit{n}}$ ở nhiệt độ $\mathit{t}_{1}\mathit{\  = \ }20\mathit{\ {^\circ}C}$. Người ta thả vào bình một khối nước đá hình trụ đặc đặt thẳng đứng, có tiết diện đáy $\mathit{S\  = \ }100\mathit{\ c}\mathit{m}^{2}$, chiều cao $\mathit{h}_{0}\mathit{\  = \ }10\mathit{\ cm}$ ở nhiệt độ ban đầu $\mathit{t}_{0}\mathit{\  = \  -}10\mathit{\ {^\circ}C}$. Khối đá nổi lơ lửng một phần trên mặt nước, trục luôn thẳng đứng. Khi hệ đạt cân bằng nhiệt, khối đá chưa tan hết, tiết diện đáy vẫn giữ không đổi và đo được chiều cao phần nổi trên mặt nước là $\mathit{h}_{\mathit{n}}\mathit{\  = \ }0,8\mathit{\ cm}$. Bỏ qua sự trao đổi nhiệt với bình và môi trường ngoài. Cho biết: Khối lượng riêng của nước, nước đá: $\mathit{\rho}_{\mathit{n}}\mathit{\  = \ }1000\mathit{\ kg/}\mathit{m}^{3}$, $\mathit{\rho}_{\mathit{d}}\mathit{\  =}$ $900\mathit{\ kg/}\mathit{m}^{3}$. Nhiệt dung riêng của nước, nước đá: $\mathit{c}_{\mathit{n}}\mathit{\  = \ }4200\mathit{\ J/(kg}$. $\mathit{K)}$, $\mathit{c}_{\mathit{d}}\mathit{\  = \ }2100\mathit{\ J/(kg}$. $\mathit{K)}$. Nhiệt nóng chảy riêng của nước đá: $\mathit{\lambda\  = \ }3,34.10^{5}\mathit{J/kg}$. Giá trị của $\mathit{m}_{\mathit{n}}$ gần nhất với giá trị nào sau đây?
+A. $1,34\mathit{\ kg}$.
+B. $0,55\mathit{\ kg}$.
+C. $1,85\mathit{\ kg}$.
+*D. $0,95\mathit{\ kg}$.
+Lời giải: Gọi $h$ là chiều cao khối đá còn lại. Cân bằng lực đẩy Archimede với trọng lượng cho $\rho_{n}(h - h_{n}) = \rho_{d}h,$ nên $h = 0,8/(1 - 0,9) = 8\ \text{cm}.$ Với $S = 0,010\ \text{m}^{2},$ khối lượng đá ban đầu là $m_{0} = \rho_{d}{Sh}_{0} = 0,90\ \text{kg}$ và khối lượng đã tan là $\Delta m = \rho_{d}S(h_{0} - h) = 0,18\ \text{kg}.$
+Đá còn lại nên hệ cân bằng ở 0 °C. Nhiệt nước tỏa ra làm ấm toàn bộ đá ban đầu rồi làm tan phần $\Delta m:$
+$m_{n} = \frac{m_{0}c_{d} \cdot 10 + \Delta m\lambda}{c_{n} \cdot 20} = \frac{0,90 \cdot 2100 \cdot 10 + 0,18 \cdot 3,34 \cdot 10^{5}}{4200 \cdot 20}\ \text{kg} \approx 0,941\ \text{kg}$
+Giá trị gần nhất là 0,95 kg.
+
+Câu 16. Phát biểu nào sau đây định nghĩa chính xác nhất về đại lượng nhiệt dung riêng của một chất?
+A. Nhiệt dung riêng là nhiệt lượng tỏa ra khi một vật rắn ngưng kết thành tinh thể rắn.
+B. Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để làm nóng chảy hoàn toàn $1\mathit{\ kg}$ chất đó ở nhiệt độ nóng chảy.
+*C. Nhiệt dung riêng của một chất là nhiệt lượng cần cung cấp cho một đơn vị khối lượng chất đó để nhiệt độ của nó tăng thêm $1\mathit{\ K}$ (hoặc $1\mathit{\ {^\circ}C}$).
+D. Nhiệt dung riêng là năng lượng nhiệt cần thiết để chuyển $1\mathit{mol}$ chất từ pha lỏng sang pha hơi ở nhiệt độ sôi.
+Lời giải: Nhiệt dung riêng là nhiệt lượng cần cấp cho một đơn vị khối lượng chất để tăng nhiệt độ thêm 1 K.
+
+Câu 17. Khi truyền cùng một nhiệt lượng cho hai vật có cùng khối lượng được làm từ hai chất khác nhau, trong điều kiện không xảy ra sự chuyển thể, phát biểu nào sau đây là đúng?
+A. Vật được làm từ chất có nhiệt dung riêng nhỏ hơn có độ biến thiên nhiệt độ nhỏ hơn.
+B. Hai vật có độ biến thiên nhiệt độ bằng nhau.
+C. Hai vật không thay đổi nhiệt độ.
+*D. Vật được làm từ chất có nhiệt dung riêng nhỏ hơn có độ biến thiên nhiệt độ lớn hơn.
+Lời giải: Từ $\Delta T = Q/(mc),$ với cùng $Q,m,$ vật có nhiệt dung riêng nhỏ hơn tăng nhiệt độ nhiều hơn.
+
+Câu 18. Cách nào sau đây làm biến đổi nội năng của một vật chỉ bằng hình thức truyền nhiệt?
+A. Nén pittông chứa không khí trong một xilanh cách nhiệt.
+B. Uốn cong thanh kim loại nhiều lần liên tiếp.
+*C. Thả thìa nhôm lạnh vào cốc nước nóng.
+D. Cọ xát thanh nhôm vào mặt bàn gỗ.
+Lời giải: Nhiệt tự truyền từ nước nóng sang thìa nhôm lạnh do chênh lệch nhiệt độ. Các trường hợp kia đều có công cơ học tác dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để tìm hiểu sâu hơn về sự tồn tại thế năng tương tác giữa các phân tử khí, một sinh viên triển khai nghiên cứu bao gồm các nội dung sau:
+(I) Chuẩn bị các dụng cụ: Buồng chứa khí có thành cách nhiệt gồm hai ngăn A và B, hai van dẫn khí; hai nhiệt kế; máy hút chân không; và bình khí nén để sử dụng.
+(II) Mở cả hai van (1) và (2), hút chân không toàn bộ cả hai ngăn, sau đó đóng các van lại.
+(III) Nén khí áp suất cao vào ngăn A qua van (1) sau đó đóng van lại, đo được nhiệt độ ngăn A là $\mathit{T}_{1}$.
+(IV) Mở van (2) cho khí từ ngăn A tràn sang ngăn B, chờ cho tới khi cân bằng cả áp suất và nhiệt độ, đo được nhiệt độ hai ngăn là $\mathit{T}_{2}$ thì nhận thấy $\mathit{T}_{2}\mathit{\  \neq \ }\mathit{T}_{1}$.
+(V) Học sinh đó kết luận rằng có tồn tại thế năng tương tác giữa các phân tử khí. Coi buồng chứa khí hấp thụ nhiệt không đáng kể và chân không tạo thành ở bước (II) là tuyệt đối.
+Hình: de/hinh/thithu-le-xoay-phutho-h2.png
+a) Sau khi hoàn thành bước (II), nhiệt độ bên trong hai ngăn A và B bằng nhau. (S)
+b) Sau khi hoàn thành bước (III), ngăn A chứa khí nén, ngăn B là chân không. (Đ)
+c) Khi mở van (2) ở nội dung (IV), khối khí giãn nở và sinh công nên nội năng giảm. (S)
+d) Kết luận ở nội dung (V) là chưa chính xác. (S)
+Lời giải: a) Sai: Cả hai ngăn là chân không tuyệt đối. Chưa có khí trong ngăn để xác định và so sánh nhiệt độ của khí.
+b) Đúng: Van (2) vẫn đóng. Khí nén chỉ được nạp qua van (1) vào A, nên B vẫn là chân không.
+c) Sai: Khí nở tự do vào ngăn chân không trong bình cách nhiệt và cứng, nên $Q = 0,$ công đối với môi trường ngoài cũng bằng 0. Do đó $\Delta U = 0.$
+d) Sai: Tổng nội năng bảo toàn, nhưng nhiệt độ thay đổi cho thấy động năng nhiệt thay đổi. Trong mô hình động học phân tử, phần thế năng tương tác phải thay đổi bù lại, phù hợp với kết luận (V).
+
+Câu 2. Một ống nghiệm chứa không khí được đậy kín bằng nút bấc và được đun nóng như hình vẽ. Khi đun đến một nhiệt độ nhất định thì nút bấc bị bật ra. Bỏ qua sự giãn nở của thủy tinh và coi lượng khí trong ống không đổi.
+Hình: de/hinh/thithu-le-xoay-phutho-h3.png
+a) Trong quá trình đun, toàn bộ nhiệt lượng khối khí nhận được đã chuyển hóa thành công làm bật nút bấc. (S)
+b) Nội năng của khối khí tăng chủ yếu do động năng phân tử tăng, còn thế năng tương tác giữa các phân tử thay đổi không đáng kể. (Đ)
+c) Nút bấc bật ra khi áp suất khí trong ống nghiệm lớn hơn áp suất khí quyển một lượng đủ thắng lực ma sát giữa nút và miệng ống. (Đ)
+d) Nếu thay nút bấc bằng nút có lỗ nhỏ thông với khí quyển thì dù đun đến cùng nhiệt độ như trên, nút cũng không bị bật ra. (Đ)
+Lời giải: a) Sai: Trước khi nút bật, khí nhận nhiệt và nóng lên ở thể tích gần như không đổi. Phần năng lượng đó làm tăng nội năng.
+b) Đúng: Nhiệt độ tăng làm động năng chuyển động nhiệt tăng. Với khí loãng và thể tích gần như không đổi trước lúc bật nút, biến thiên thế năng tương tác có thể bỏ qua.
+c) Đúng: Lực đẩy do chênh lệch áp suất có độ lớn $(p - p_{0})S.$ Nút bật khi lực này đủ thắng lực giữ nút.
+d) Đúng theo mô hình lỗ thông với khí quyển: Khi khí thoát ra qua lỗ đủ nhanh, áp suất trong ống gần bằng áp suất ngoài và không đủ đẩy nút bật.
+Hình: de/hinh/thithu-le-xoay-phutho-h4.png
+
+Câu 3. Hình bên mô tả thí nghiệm làm tan chảy đá bằng nguồn nóng để xác định nhiệt nóng chảy riêng của nước đá (kết quả được ghi tới chữ số thập phân đầu tiên). Biết công suất điện của nguồn nóng là $17\mathit{\ W}$. + Bước 1: Ban đầu, chưa bật nguồn điện, sau $5\mathit{phút}$, nước đá tan ra và chảy xuống cốc. Số chỉ hiện trên cân là $2\mathit{\ g}$. + Bước 2: Sau đó, bật nguồn điện để nguồn nóng làm tan đá. Sau $5\mathit{phút}$ tiếp theo, nước đá tan ra và chảy xuống cốc. Số chỉ hiện trên cân là $20\mathit{\ g}$.
+a) Trong $5\mathit{phút}$ đầu tiên, do chưa bật nguồn điện nên nội năng của nước đá không đổi. (S)
+b) Sau khi bật nguồn, khối lượng của nước đá đã tan do nhận nhiệt từ nguồn trong $5\mathit{phút}$ là $20\mathit{\ g}$. (S)
+c) Nhiệt nóng chảy riêng của nước đá tính ra trong thí nghiệm trên là $318,75\mathit{\ k}$J. (S)
+d) Biết giá trị nhiệt nóng chảy riêng của nước đá được ghi nhận là $333\mathit{\ kJ/kg}$. Sai lệch của kết quả thí nghiệm so với giá trị đã được ghi nhận là $4,82\mathit{\%}$. (S)
+Lời giải: a) Sai: Đá vẫn nhận nhiệt từ môi trường và một phần đá nóng chảy, nên nội năng của phần chất trong thí nghiệm thay đổi.
+b) Sai: Số chỉ 20 g là lượng nước cộng dồn. Trong 5 phút tiếp theo, nước chảy thêm $20 - 2 = 18\ \text{ }g.$ Trừ tiếp 2 g do môi trường (cùng thời gian), phần do nguồn điện là 16 g.
+c) Sai: Theo $Q = m\lambda,$ $\lambda = 17 \cdot 300/0,016 = 318750\ \text{J}\text{/}\text{kg} = 318,75\ \text{kJ}\text{/}\text{kg}.$ Đại lượng này phải có đơn vị kJ/kg.
+d) Sai: Sai lệch phần trăm là $\frac{|318,75 - 333|}{333} \cdot 100\% \approx 4,28\%,$ làm tròn một chữ số thập phân được 4,3%.
+
+Câu 4. Hình vẽ bên dưới biểu diễn hệ thống làm mát của động cơ ô tô. Trong một lần thử nghiệm hệ thống này, các số liệu được thống kê ở bảng bên dưới. Cho rằng, khi nhiên liệu bị đốt cháy hoàn toàn thì $30\mathit{\%}$ nhiệt năng từ nhiên liệu sẽ chuyển hóa thành cơ năng có ích.
+Hình: de/hinh/thithu-le-xoay-phutho-h5.png
+a) Trong thực tế người ta dùng nước (thay vì glycerine) để làm vận hành hệ thống làm mát trên. (Đ)
+b) Nhiệt lượng hao phí của động cơ là $25,76.10^{6}\mathit{J}$. (S)
+c) Nhiệt độ của dòng không khí khi đi qua các cánh tản nhiệt là $68,6\mathit{\ {^\circ}C}$. (Đ)
+d) Công suất làm mát qua các cánh tản nhiệt là $42600\mathit{\ W}$. (S)
+Lời giải: a) Đúng theo hệ thống minh họa: Hình và bảng dùng nước làm chất tải nhiệt. Với cùng khối lượng và cùng độ tăng nhiệt độ, nước tải được nhiều nhiệt hơn glycerine vì $4200 > 2430.$
+b) Sai: Động cơ hao phí 70% nhiệt do nhiên liệu tỏa ra, tức $0,70 \cdot 0,08 \cdot 4,6 \cdot 10^{7} = 2,576 \cdot 10^{6}\ \text{ }J.$
+c) Đúng: Nước qua cánh tản nhiệt nhả công suất $0,22 \cdot 4200(80 - 30) = 46200\ \text{ }W.$ Coi không khí nhận phần nhiệt này, $t = 20 + \frac{46200}{1,25 \cdot 760} \approx 68,6\ \text{°}\text{C}.$
+d) Sai: Cân bằng năng lượng ở bộ tản nhiệt cho $P = 0,22 \cdot 4200 \cdot 50 = 46200\ \text{ }W.$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một lượng khí trong một xilanh hình trụ bị nung nóng, khí nở ra đẩy pít-tông lên làm thể tích tăng thêm $0,01\mathit{\ }\mathit{m}^{3}$ và nội năng tăng thêm $1268\mathit{\ J}$. Biết áp suất của khối khí là $2.10^{5}\mathit{Pa}$ và không đổi trong quá trình giãn nở. Nhiệt lượng đã truyền cho khí bằng bao nhiêu $\mathit{J}$ (kết quả làm tròn đến chữ số hàng đơn vị)?
+Đáp án: 3268
+Lời giải: Khí dãn nở đẳng áp nên sinh công $A_{\text{sinh}} = p\Delta V = 2 \cdot 10^{5} \cdot 0,01 = 2000\ \text{ }J.$ Nhiệt khí nhận vừa làm tăng nội năng vừa cung cấp công: $Q = \Delta U + A_{\text{sinh}} = 1268 + 2000 = 3268\ \text{ }J.$
+Đáp số: 3268 J.
+
+Câu 2. Trong phòng thí nghiệm một nhóm học sinh xác định nhiệt hoá hơi riêng của nước, bằng cách dùng một ấm điện để đun sôi nước, khi nước sôi thì nhóm học sinh đó mở nắp ấm cho nước bay hơi và tiến hành đo thời gian bay hơi của nước. Biết công suất của ấm, khối lượng nước và thời gian để nước bay hơi hết lần lượt là: $\mathit{P\  = \ }1800\mathit{\  \pm \ }10\mathit{\ W}$; $\mathit{m\  = \ }150\mathit{\  \pm \ }5\mathit{\ g}$; $\mathit{t\  = \ }196\mathit{\  \pm \ }1\mathit{\ s}$. Cho rằng ấm luôn hoạt động đúng định mức, mọi hao phí nhiệt là không đáng kể. Sai số tỉ đối của nhiệt hoá hơi riêng trong cách làm này bằng bao nhiêu$\mathit{\%}$? (Kết quả làm tròn đến hàng phần mười)
+Đáp án: 4,4
+Lời giải: Bỏ qua hao phí, $L = Pt/m.$ Với tích và thương, sai số tỉ đối giới hạn bằng tổng sai số tỉ đối của các số đo.
+$\frac{\Delta L}{L} \cdot 100\% = (\frac{10}{1800} + \frac{1}{196} + \frac{5}{150}) \cdot 100\% \approx 4,4\%$
+Đáp số: 4,4%.
+
+Câu 3. Một bình nóng lạnh chứa $15\mathit{lít}$ nước, công suất tiêu thụ điện năng là $1800\mathit{\ W}$. Mùa đông nhiệt độ nước chảy vào bình nóng lạnh là $15\mathit{\ {^\circ}C}$. Biết nhiệt dung riêng của nước là $\mathit{c\  = \ }4200\mathit{\ J/(kg}$. $\mathit{K)}$, khối lượng riêng của nước là $1000\mathit{\ kg/}\mathit{m}^{3}$. Cho rằng bình nóng lạnh sử dụng đúng công suất, hiệu suất làm nóng nước của bình là $95\mathit{\%}$ và khi nước trong bình đạt $75\mathit{\ {^\circ}C}$ thì rơ le sẽ ngắt. Thời gian từ lúc bật bình nóng lạnh đun nóng nước đến khi rơ le ngắt bằng bao nhiêu giây (kết quả làm tròn đến chữ số hàng đơn vị)?
+Đáp án: 2211
+Lời giải: Đổi 15 lít thành $0,015\ \text{m}^{3},$ ứng với 15 kg nước. Dùng $\eta Pt = mc\Delta T,$ suy ra
+$t = \frac{15 \cdot 4200(75 - 15)}{0,95 \cdot 1800}\ \text{ }s \approx 2210,53\ \text{ }s$
+Đáp số: 2211 s.
+**Sử dụng cho câu 4 và câu 5:** Một đĩa kim loại mỏng treo lơ lửng nằm ngang trong không khí. Mặt trên đĩa tiếp xúc trực tiếp với ánh sáng Mặt Trời nên liên tục nhận được một công suất nhiệt không đổi là $\mathit{P}$. Nhiệt độ của không khí xung quanh luôn duy trì ở mức $300\mathit{\ K}$. Sau một thời gian, đĩa đạt trạng thái cân bằng nhiệt (nhiệt độ các phần của đĩa không đổi theo thời gian). Lúc này, người ta đo được nhiệt độ mặt trên của đĩa ổn định là $325\mathit{\ K}$ và mặt dưới là $45\mathit{\ {^\circ}C}$. Biết công suất tỏa nhiệt từ mỗi mặt của đĩa ra không khí tỉ lệ thuận với độ chênh lệch nhiệt độ giữa mặt đó và không khí. Bỏ qua sự trao đổi nhiệt ở phần viền xung quanh đĩa.
+
+Câu 4. Độ chênh lệch nhiệt độ giữa mặt trên và mặt dưới của đĩa có độ lớn bằng bao nhiêu $\mathit{K}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 7
+Lời giải: Mặt dưới ở $T_{d} = 45 + 273,15 = 318,15\ \text{ }K.$ Độ chênh lệch là $325 - 318,15 = 6,85\ \text{ }K,$ làm tròn thành 7 K.
+Đáp số: 7 K.
+
+Câu 5. Để mặt dưới duy trì được nhiệt độ ổn định, nó phải nhận được nhiệt lượng dẫn qua bề dày đĩa từ mặt trên truyền xuống (gọi công suất dẫn nhiệt này là $\mathit{P\prime}$). Tỉ số $\mathit{P/P\prime}$ bằng bao nhiêu? (kết quả làm tròn đến chữ số hàng phần mười)?
+Đáp án: 2,4
+Lời giải: Gọi $k$ là hệ số tỏa nhiệt của mỗi mặt theo mô hình hai mặt giống nhau. Ở trạng thái ổn định, mặt dưới nhận $P' = k(318,15 - 300),$ mặt trên nhận $P = P' + k(325 - 300).$
+$\frac{P}{P'} = 1 + \frac{325 - 300}{318,15 - 300} \approx 2,4$
+Nếu hệ số tỏa nhiệt của hai mặt khác nhau, cần thêm tỉ số hai hệ số để xác định kết quả.
+Đáp số: 2,4 nếu hai mặt có cùng hệ số tỏa nhiệt.
+
+Câu 6. Trong ruột cục nước đá lớn ở $0\mathit{\ {^\circ}C}$ có một cái hốc với thể tích bằng $\mathit{V\  = \ }150\mathit{\ c}\mathit{m}^{3}$. Người ta rót vào hốc đó $60\mathit{\ g}$ nước ở nhiệt độ $75\mathit{\ {^\circ}C}$. Cho khối lượng riêng của nước $\mathit{D}_{1}\mathit{\  = \ }1\mathit{\ g/c}\mathit{m}^{3}$ và của nước đá $\mathit{D}_{2}\mathit{\  = \ }0,9\mathit{\ g/c}\mathit{m}^{3}$, nhiệt dung riêng của nước là $\mathit{c\  = \ }4200\mathit{\ J/(kg}$. $\mathit{K)}$ và để làm nóng chảy hoàn toàn $1\mathit{\ kg}$ nước đá ở nhiệt độ nóng chảy cần cung cấp cho khối lượng nước đá này một nhiệt lượng $3,36.10^{5}\mathit{J}$. Hỏi khi nước nguội hẳn thì thể tích hốc rỗng còn lại là bao nhiêu $\mathit{c}\mathit{m}^{3}$ (làm tròn đến hàng đơn vị)?
+Đáp án: 96
+Lời giải: Nước ấm nguội đến 0 °C và làm tan đá ở thành hốc. Khối lượng đá tan là $m_{\text{tan}} = \frac{0,060 \cdot 4200 \cdot 75}{3,36 \cdot 10^{5}} = 0,05625\ \text{kg} = 56,25\ \text{ }g.$
+Hốc nở thêm $56,25/0,9 = 62,5\ \text{cm}^{3}.$ Nước trong hốc có tổng thể tích $(60 + 56,25)/1 = 116,25\ \text{cm}^{3}.$ Phần còn rỗng là $150 + 62,5 - 116,25 = 96,25\ \text{cm}^{3}.$
+Đáp số: 96 cm³.
+**--- HẾT ---**

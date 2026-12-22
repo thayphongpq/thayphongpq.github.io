@@ -1,0 +1,215 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT CHUYÊN LÝ TỰ TRỌNG - CẦN THƠ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi nhiệt độ tuyệt đối tăng thêm 6 K thì nhiệt độ Celsius
+A. tăng thêm 279°C.
+*B. tăng thêm 6°C.
+C. tăng thêm 267°C.
+D. tăng thêm 27°C.
+Lời giải: Hai thang Kelvin và Celsius chỉ lệch nhau ở mốc 0. Độ tăng 6 K tương ứng độ tăng 6 °C.
+
+Câu 2. Đá khô (dry ice) là tên gọi của carbon dioxide ở dạng đóng băng (thể rắn). Ở điều kiện áp suất khí quyển, đá khô gặp nước sẽ chuyển sang thể khí. Người ta ứng dụng hiện tượng này của đá khô để tạo khói trong tổ chức sự kiện, giải trí, ăn uống,... Hiện tượng tạo khói của đá khô liên quan đến sự chuyển thể nào sau đây?
+A. Sự ngưng kết.
+B. Sự nóng chảy.
+*C. Sự thăng hoa.
+D. Sự hóa hơi.
+Lời giải: Carbon dioxide rắn chuyển trực tiếp thành khí ở áp suất thường, gọi là thăng hoa.
+
+Câu 3. Theo mô hình động học phân tử,
+A. giữa các phân tử chỉ có lực hút.
+B. giữa các phân tử chỉ có lực đẩy.
+*C. các phân tử chuyển động không ngừng.
+D. giữa các phân tử không có khoảng cách.
+Lời giải: Các phân tử cấu tạo nên chất luôn chuyển động nhiệt, kể cả khi vật đứng yên.
+
+Câu 4. "Độ không tuyệt đối" là nhiệt độ ứng với
+*A. 0 K.
+B. 273 K.
+C. 0°C.
+D. 273°C.
+Lời giải: Độ không tuyệt đối là mốc $0\ \text{ }K,$ tương ứng −273,15 °C.
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h1.png
+
+Câu 5. Một bạn học sinh dùng ấm điện có công suất điện không thay đổi để đun hỗn hợp gồm nước và nước đá có nhiệt độ 0°C. Khảo sát sự thay đổi nhiệt độ của hỗn hợp nước và nước đá theo nhiệt lượng mà ấm điện cung cấp, thu được đồ thị như hình bên dưới. Bỏ qua sự truyền nhiệt ra môi trường và ấm; bỏ qua sự bay hơi của nước trong quá trình đun. Biết nhiệt dung riêng của nước là 4200 J/(kg.K). Khối lượng hỗn hợp ban đầu là
+A. 3 kg.
+B. 4 kg.
+C. 1 kg.
+*D. 2 kg.
+Lời giải: Từ A đến B đá đã tan hết, nên nhiệt làm nóng toàn bộ hỗn hợp ban đầu là $Q = (108,8 - 66,8)\ \text{kJ} = 42000\ \text{ }J.$ Nhiệt độ tăng 5 K, do đó
+$m = \frac{Q}{c\Delta t} = \frac{42000}{4200 \cdot 5} = 2\ \text{kg}$
+
+Câu 6. Pha một lượng nước nóng ở nhiệt độ t vào nước lạnh ở 10°C. Nhiệt độ cuối cùng của hỗn hợp nước là 20°C. Biết khối lượng nước lạnh gấp 3 lần khối lượng nước nóng. Hỏi nhiệt độ lúc đầu t của nước nóng bằng bao nhiêu?
+*A. 50°C.
+B. 80°C.
+C. 70°C.
+D. 60°C.
+Lời giải: Gọi $m$ là khối lượng nước nóng. Cân bằng nhiệt cho $mc(t - 20) = 3mc(20 - 10).$ Suy ra $t = 20 + 30 = 50\ \text{°}\text{C}.$
+
+Câu 7. Phát biểu nào sau đây là sai khi nói về nhiệt hoá hơi?
+*A. Đơn vị của nhiệt hoá hơi là Joule trên kilogram (J/kg).
+B. Nhiệt hoá hơi tỉ lệ với khối lượng của phần chất lỏng đã biến thành hơi.
+C. Nhiệt lượng cần cung cấp cho khối chất lỏng trong quá trình sôi gọi là nhiệt hoá hơi của khối chất lỏng ở nhiệt độ sôi.
+D. Nhiệt hoá hơi được tính bằng công thức $\mathit{Q\  = \ L}$. $\mathit{m}$ trong đó L là nhiệt hoá hơi riêng của chất lỏng, m là khối lượng của chất lỏng đã hóa hơi.
+Lời giải: Nhiệt hóa hơi $Q = mL$ là nhiệt lượng, đo bằng J. Đơn vị J/kg dùng cho nhiệt hóa hơi riêng $L.$
+
+Câu 8. Phát biểu nào sau đây là sai khi nói về lực liên kết giữa các phân tử?
+*A. Lực liên kết giữa các phân tử càng mạnh thì khoảng cách giữa chúng càng lớn.
+B. Khi các phân tử sắp xếp càng có trật tự thì lực liên kết giữa chúng càng mạnh.
+C. Lực liên kết giữa các phân tử một chất ở thể rắn sẽ lớn hơn lực liên kết giữa các phân tử chất đó ở thể khí.
+D. Lực liên kết giữa các phân tử gồm cả lực hút và lực đẩy.
+Lời giải: Khi phân tử cách xa như ở thể khí, tương tác rất yếu. Vì thế nhận định lực liên kết càng mạnh khi khoảng cách càng lớn là sai.
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h2.png
+
+Câu 9. Hai mẫu chất rắn kết tinh A và B nhận nhiệt với công suất bằng nhau và không đổi; bỏ qua sự thất thoát nhiệt. Đồ thị sự phụ thuộc của nhiệt độ vào thời gian của A và B được biểu diễn như hình vẽ. Nếu A và B có cùng khối lượng, phát biểu nào sau đây là đúng?
+A. Chất rắn A có nhiệt nóng chảy riêng và nhiệt dung riêng lớn hơn chất rắn B
+B. Chất rắn A có nhiệt nóng chảy riêng lớn hơn B nhưng nhiệt dung riêng nhỏ hơn B
+C. Chất rắn A có nhiệt nóng chảy riêng nhỏ hơn B nhưng nhiệt dung riêng lớn hơn B
+*D. Chất rắn A có nhiệt nóng chảy riêng và nhiệt dung riêng nhỏ hơn chất rắn B
+Lời giải: Với cùng $m,P,$ độ dốc lúc đun chất rắn là $P/(mc)$ và thời gian nóng chảy là $m\lambda/P.$ Đoạn đầu của A dốc hơn, còn đoạn nằm ngang ngắn hơn B. Vậy $c_{A} < c_{B}$ và $\lambda_{A} < \lambda_{B}.$
+
+Câu 10. Một trong những thông số cần thiết để một chất được ứng dụng làm mát của động cơ nhiệt là
+*A. có nhiệt dung riêng lớn.
+B. có nhiệt nóng chảy riêng lớn.
+C. có khối lượng riêng lớn.
+D. có nhiệt độ nóng chảy lớn.
+Lời giải: Chất có nhiệt dung riêng lớn thu được nhiều nhiệt ở cùng khối lượng và cùng độ tăng nhiệt độ, phù hợp để làm mát động cơ.
+
+Câu 11. Nội năng của vật
+A. là tổng động năng và thế năng của vật.
+*B. là tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+C. bằng tổng công và nhiệt lượng mà vật nhận được.
+D. chỉ phụ thuộc vào nhiệt độ và không phụ thuộc vào thể tích của vật.
+Lời giải: Nội năng là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+Câu 12. Khi tra thông tin trong bảng nhiệt dung riêng của một số chất, người ta đọc được nhiệt dung riêng của sắt là 440 J/(kg.K). Điều này có nghĩa là cần cung cấp một nhiệt lượng 440 J để làm
+*A. tăng nhiệt độ của 1 kg sắt thêm 1°C.
+B. hóa hơi hoàn toàn 1 kg sắt.
+C. tăng nhiệt độ của 1 kg sắt từ 0°C đến 100°C.
+D. nóng chảy hoàn toàn 1 kg sắt.
+Lời giải: Nhiệt dung riêng $440\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}$ nghĩa là cung cấp 440 J để 1 kg sắt nóng thêm 1 K, tức 1 °C.
+
+Câu 13. Đơn vị của nội năng là
+A. Newton (N).
+*B. Joule (J).
+C. Watt (W).
+D. mã lực (HP).
+Lời giải: Nội năng là một dạng năng lượng, có đơn vị joule (J).
+
+Câu 14. Cần Thơ: Nhiệt độ từ 20°C đến 29°C. Nhiệt độ trên tương ứng với nhiệt độ nào trong thang nhiệt Kelvin?
+A. Nhiệt độ từ 20 K đến 29 K.
+B. Nhiệt độ từ 273 K đến 292 K.
+C. Nhiệt độ từ -253 K đến -244 K.
+*D. Nhiệt độ từ 293 K đến 302 K.
+Lời giải: Dùng $T = t + 273,15,$ hai giá trị là 293,15 K và 302,15 K. Làm tròn đến đơn vị được 293 K và 302 K.
+
+Câu 15. Người ta cung cấp nhiệt lượng 500 J cho một lượng khí trong cylinder, khí thực hiện một công 200 J để đẩy piston lên. Nội năng của khí
+A. giảm 300 J.
+B. tăng 700 J.
+C. giảm 700 J.
+*D. tăng 300 J.
+Lời giải: Khí nhận nhiệt $Q = 500\ \text{ }J$ và sinh công 200 J nên $A = - 200\ \text{ }J.$ Nội năng tăng $\Delta U = 500 - 200 = 300\ \text{ }J.$
+
+Câu 16. Một mẫu chất rắn kết tinh khối lượng m đang thực hiện quá trình nóng chảy với nhiệt nóng chảy riêng $\mathit{\lambda}$, nhiệt lượng được cung cấp cho mẫu là Q. Công thức thể hiện đúng mối liên hệ giữa các đại lượng là
+A. $\mathit{\lambda\  = \ Q}$. $\mathit{m}$.
+B. $\mathit{m\  = \ Q}$. $\mathit{\lambda}$.
+*C. $\mathit{\lambda\  = \ }\frac{\mathit{Q}}{\mathit{m}}$.
+D. $\mathit{\lambda\  = \ }\frac{\mathit{m}}{\mathit{Q}}$.
+Lời giải: Nhiệt lượng làm nóng chảy là $Q = m\lambda.$ Suy ra $\lambda = Q/m.$
+
+Câu 17. Một lò chưng cất cung cấp nhiệt để làm hóa hơi hoàn toàn 2,0 kg ethanol ở nhiệt độ sôi 78°C. Biết nhiệt hóa hơi riêng của ethanol là $8,5.10^{5}\mathit{\ J/kg}$. Nhiệt lượng cần cung cấp trong quá trình này là
+A. $1,7.10^{5}\mathit{\ J}$.
+B. $5,2.10^{6}\mathit{\ J}$.
+C. $5,2.10^{5}\mathit{\ J}$.
+*D. $1,7.10^{6}\mathit{\ J}$.
+Lời giải: Ethanol đã ở nhiệt độ sôi nên nhiệt lượng chỉ dùng hóa hơi. Ta có $Q = mL = 2,0 \cdot 8,5 \cdot 10^{5} = 1,7 \cdot 10^{6}\ \text{ }J.$
+
+Câu 18. Nhiệt lượng cần truyền cho một kilogram chất lỏng để nó hóa hơi hoàn toàn ở nhiệt độ xác định gọi là
+*A. nhiệt hóa hơi riêng.
+B. nhiệt dung riêng.
+C. nhiệt nóng chảy riêng.
+D. nhiệt hóa hơi.
+Lời giải: Nhiệt lượng hóa hơi hoàn toàn một kilôgam chất lỏng ở nhiệt độ xác định là nhiệt hóa hơi riêng của chất đó.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một máy nước nóng được dùng ở điện áp ổn định 220 V, cường độ dòng điện qua máy 13 A. Cho biết hiệu suất của máy là 100%, nhiệt dung riêng của nước là 4180 J/(kg.K). Nhiệt độ của nước khi vào và ra khỏi bộ phận làm nóng lần lượt là 25°C và 100°C
+a) Dùng nhiệt kế đo nhiệt độ của nước khi vừa chảy ra khỏi máy nước nóng ta thu được kết quả thấp hơn 100°C. Nguyên nhân là do một phần nhiệt thất thoát ra môi trường, một phần truyền qua vỏ ống dẫn nước và vỏ cốc chứa nước, làm các bộ phận này nóng lên. (Đ)
+b) Ở điều kiện áp suất khoảng 1 atm nhiệt độ sôi của nước là 100°C. (Đ)
+c) Nhiệt lượng từ bộ phận làm nóng của máy toả ra trong 15 giây là 14300 J. (S)
+d) Lưu lượng nước (tỷ số $\frac{\mathit{m}}{\mathit{t}}$) chảy qua bộ phận này xấp xỉ là $9.10^{\mathit{-}3}\mathit{\ kg/s}$. (Đ)
+Lời giải: a) Đúng trong phép đo thực tế: Nước rời bộ phận đun ở 100 °C theo mô hình. Khi qua ống, tiếp xúc với cốc và môi trường lạnh hơn, nước có thể mất nhiệt trước khi đọc nhiệt kế.
+b) Đúng: Nước tinh khiết sôi xấp xỉ ở 100 °C tại áp suất 1 atm.
+c) Sai: Bộ phận làm nóng cấp nhiệt $Q = UIt = 220 \cdot 13 \cdot 15 = 42900\ \text{ }J.$
+d) Đúng: Cân bằng công suất khi hiệu suất 100%, $UI = (m/t)c(100 - 25).$ Vậy $m/t = \frac{220 \cdot 13}{4180 \cdot 75} \approx 9,12 \cdot 10^{- 3}\ \text{kg}\text{/}\text{s}.$
+
+Câu 2. Hình bên là đồ thị biểu diễn sự phụ thuộc nhiệt độ của một khối chất lỏng theo nhiệt lượng Q mà nó nhận được. Biết nhiệt dung riêng của chất lỏng này là 2500 J/(kg.K).
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h3.png
+a) Nhiệt độ sôi của chất lỏng này là 78°C. (Đ)
+b) Đoạn BC cho biết khối chất tồn tại ở thể lỏng và khí. (Đ)
+c) Khối lượng của khối chất này là 1,5 kg. (S)
+d) Nhiệt hóa hơi riêng của chất lỏng này là $9,0.10^{5}\mathit{\ J/kg}$. (Đ)
+Lời giải: a) Đúng: Đoạn nằm ngang BC ở 78 °C là giai đoạn sôi, nhiệt độ không đổi.
+b) Đúng: Trong đoạn BC, phần chất lỏng chưa hóa hơi cùng tồn tại với phần hơi đã tạo ra.
+c) Sai: Trên đoạn AB, $m = Q_{B}/\lbrack c(78 - 20)\rbrack = \frac{4,93 \cdot 10^{5}}{2500 \cdot 58} = 3,4\ \text{kg}.$
+d) Đúng: Nhiệt dùng để hóa hơi là $(35,53 - 4,93) \cdot 10^{5}\ \text{ }J.$ Vậy $L = \frac{(35,53 - 4,93) \cdot 10^{5}}{3,4} = 9,0 \cdot 10^{5}\ \text{J}\text{/}\text{kg}.$
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h4.png
+
+Câu 3. Ở áp suất tiêu chuẩn, cho một ít nước đá ở dưới 0°C vào bình chứa. Sau đó ta tiến hành đun nóng và thu được đồ thị bên.
+a) Đun nóng bình chứa thì nhiệt độ nước đá tăng dần, khi đạt nhiệt độ 0°C thì nước đá tan dần thành nước. (Đ)
+b) Trong suốt quá trình chuyển thành nước, nhiệt độ nước đá luôn tăng. (S)
+c) Khi nước đá chuyển hoàn toàn thành nước, tiếp tục đun nóng thì nhiệt độ của nước sẽ tăng dần và khi đạt 100°C nước sẽ sôi và chuyển dần sang thể hơi. (Đ)
+d) Nhiệt độ nóng chảy của nước đá là 0°C. (Đ)
+Lời giải: a) Đúng: Đoạn đầu biểu diễn đá nóng lên tới 0 °C. Đoạn nằm ngang tiếp theo ứng với quá trình tan.
+b) Sai: Suốt đoạn nóng chảy ở áp suất tiêu chuẩn, hỗn hợp nước và đá giữ ở 0 °C.
+c) Đúng: Sau khi đá tan hết, nước tăng nhiệt đến 100 °C rồi sôi và chuyển dần thành hơi.
+d) Đúng: Hỗn hợp nóng chảy ở đoạn nằm ngang thứ nhất, tại 0 °C.
+
+Câu 4. Xác định tính đúng/sai của các phát biểu sau khi nói về nội năng của một vật.
+a) Nội năng của vật bằng tổng đại số công và nhiệt lượng mà vật nhận được. (S)
+b) Nội năng của một vật chỉ phụ thuộc vào nhiệt độ của vật. (S)
+c) Hai vật A và B có cùng chất liệu. Nếu nội năng của vật A lớn hơn vật B thì nhiệt độ của vật A cũng lớn hơn vật B (S)
+d) Có hai cách làm thay đổi nội năng của một vật là thực hiện công và truyền nhiệt. (Đ)
+Lời giải: a) Sai: Tổng đại số $A + Q$ là độ biến thiên nội năng $\Delta U$ trong quá trình.
+b) Sai: Với vật nói chung, ngoài nhiệt độ, thể tích cũng ảnh hưởng đến nội năng qua thế năng tương tác giữa các phân tử.
+c) Sai: Nội năng còn phụ thuộc lượng chất. Cùng chất liệu, một vật lớn hơn có thể có nội năng lớn hơn dù nhiệt độ thấp hơn.
+d) Đúng: Truyền nhiệt và thực hiện công là hai cách trao đổi năng lượng làm biến đổi nội năng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Sự bay hơi của mồ hôi là một cơ chế quan trọng để điều hòa nhiệt độ ở một số động vật máu nóng. Tính khối lượng nước cần bay hơi từ da của một người đàn ông nặng 70 kg để nhiệt độ cơ thể anh ta giảm đi 1°C. Bỏ qua sự trao đổi nhiệt khác. Biết nhiệt hóa hơi riêng và nhiệt dung riêng trung bình của cơ thể người lần lượt là $2,436.10^{6}\mathit{\ J/kg}$ và $3480\mathit{\ J/(kg}$. $\mathit{K)}$ (khối lượng nước cần tính theo đơn vị là gam và làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 100
+Lời giải: Nhiệt hóa hơi của mồ hôi lấy từ cơ thể, nên $mL = Mc\Delta t.$ Với $M = 70\ \text{kg}$ và $\Delta t = 1\ \text{ }K,$ ta có
+$m = \frac{70 \cdot 3480 \cdot 1}{2,436 \cdot 10^{6}} = 0,100\ \text{kg} = 100\ \text{ }g$
+Đáp số: 100 g.
+
+Câu 2. Một máy nước nóng có công suất 3 kW, nước ở nhiệt độ 15°C được làm nóng khi chảy qua buồng đốt của máy với lưu lượng $9,5.10^{\mathit{-}3}\mathit{\ kg/s}$. Biết nhiệt dung riêng của nước là $4200\mathit{\ J/(kg}$. $\mathit{K)}$, hiệu suất truyền nhiệt 100%. Nhiệt độ của nước khi đi ra khỏi máy bằng bao nhiêu°C? (kết quả làm tròn đến chữ số hàng đơn vị).
+Đáp án: 90
+Lời giải: Trong mỗi giây, công suất có ích bằng lưu lượng khối nhân với nhiệt thu vào của 1 kg nước. Gọi $q$ là lưu lượng, $P = qc(t - 15).$ Do đó
+$t = 15 + \frac{3000}{9,5 \cdot 10^{- 3} \cdot 4200} \approx 90,19\ \text{°}\text{C}$
+Đáp số: 90 °C.
+
+Câu 3. Hình bên dưới mô tả mối liên hệ giữa hai thang đo nhiệt độ X và Y. Trong thang X nhiệt độ đo được là 50°X thì tương ứng trong thang Y bằng bao nhiêu°Y? (kết quả làm tròn đến chữ số hàng đơn vị).
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h5.png
+Đáp án: 122
+Lời giải: Đường thẳng đi qua hai điểm $(0;32)$ và $(100;212).$ Vì vậy $Y = 32 + (212 - 32)X/100.$ Tại $X = 50,$ ta được $Y = 32 + 1,8 \cdot 50 = 122.$
+Đáp số: 122 °Y.
+
+Câu 4. Người ta cung cấp một nhiệt lượng 4,0 J cho chất khí đựng trong cylinder đặt nằm ngang. Khí nở ra đẩy piston chuyển động đề u một đoạn 4 cm. Biết lực ma sát giữa piston và cylinder có độ lớn không đổi 15 N. Bỏ qua áp suất bên ngoài tác dụng lên pít-tông. Độ biến thiên nội năng của chất khí này bằng bao nhiêu J? (kết quả làm tròn đến chữ số hàng phần mười).
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h6.png
+Đáp án: 3,4
+Lời giải: Piston chuyển động đều và bỏ qua áp suất ngoài nên lực khí đẩy bằng lực ma sát. Công khí sinh ra là $15 \cdot 0,04 = 0,60\ \text{ }J.$ Nội năng tăng $\Delta U = Q - A_{\text{sinh}} = 4,0 - 0,60 = 3,4\ \text{ }J.$
+Đáp số: 3,4 J.
+
+Câu 5. **Sử dụng thông tin sau cho câu 5 và câu 6:** Đồ thị biểu diễn sự thay đổi nhiệt độ của một miếng chì theo nhiệt lượng cung cấp được mô tả như hình bên. Biết nhiệt nóng chảy riêng của chì là $0,25.10^{5}\mathit{\ J/kg}$.
+Khối lượng của miếng chì bằng bao nhiêu kg? (kết quả làm tròn đến chữ số hàng phần trăm).
+Đáp án: 0,88
+Lời giải: Đoạn nằm ngang từ 22 kJ đến 44 kJ là giai đoạn chì nóng chảy. Do đó
+$m = \frac{Q_{\text{nc}}}{\lambda} = \frac{(44 - 22) \cdot 10^{3}}{0,25 \cdot 10^{5}} = 0,88\ \text{kg}$
+Đáp số: 0,88 kg.
+
+Câu 6. **Sử dụng thông tin sau cho câu 5 và câu 6:** Đồ thị biểu diễn sự thay đổi nhiệt độ của một miếng chì theo nhiệt lượng cung cấp được mô tả như hình bên. Biết nhiệt nóng chảy riêng của chì là $0,25.10^{5}\mathit{\ J/kg}$.
+Nhiệt dung riêng của chì bằng bao nhiêu J/(kg.K)? (kết quả làm tròn đến hàng đơn vị).
+Đáp án: 127
+Lời giải: Đọc theo lưới, mốc 393 °C ứng với 6 khoảng chia tính từ 0 °C. Đoạn làm nóng chì rắn tăng từ vạch thứ 2 đến vạch thứ 5, tức $\Delta t \approx 3 \cdot 393/6 = 196,5\ \text{ }K.$
+Trong đoạn đó, chì nhận 22 kJ. Với $m = 0,88\ \text{kg},$ ta có $c = \frac{Q}{m\Delta t} \approx \frac{22000}{0,88 \cdot 196,5} \approx 127\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$ Kết quả phụ thuộc vào cách đọc các vạch lưới vì hình thiếu số nhiệt độ ở hai đầu đoạn này.
+Đáp số: Khoảng 127 J/(kg·K) theo vạch lưới.
+**--- HẾT ---**

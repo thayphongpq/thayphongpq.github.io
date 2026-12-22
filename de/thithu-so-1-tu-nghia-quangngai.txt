@@ -1,0 +1,209 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT SỐ 1 TƯ NGHĨA - QUẢNG NGÃI
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Hai vật làm từ cùng một chất, có khối lượng $\mathit{m}_{1}\mathit{\  = \ }2\mathit{\ }\mathit{m}_{2}$, cùng nhận một nhiệt lượng như nhau (không chuyển thể). Tỉ số $\frac{\mathit{\Delta}\mathit{T}_{1}}{\mathit{\Delta}\mathit{T}_{2}}$ bằng
+*A. $\frac{1}{2}$.
+B. $1$.
+C. $2$.
+D. $4$.
+Lời giải: Cùng chất và cùng nhận nhiệt lượng $Q,$ nên $m_{1}c\Delta T_{1} = m_{2}c\Delta T_{2}.$ Suy ra $\frac{\Delta T_{1}}{\Delta T_{2}} = \frac{m_{2}}{m_{1}} = \frac{1}{2}.$
+
+Câu 2. Đặc điểm nào sau đây không phải của sự sôi?
+A. Trong suốt quá trình diễn ra hiện tượng này, nhiệt độ của chất lỏng không thay đổi.
+B. Xảy ra ở một nhiệt độ xác định của chất lỏng.
+C. Xảy ra ở cả trong lòng lẫn mặt thoáng của chất lỏng.
+*D. Xảy ra ở bất kì nhiệt độ nào.
+Lời giải: Ở áp suất xác định, chất lỏng sôi ở nhiệt độ sôi tương ứng. Bay hơi ở mặt thoáng có thể diễn ra ở nhiều nhiệt độ.
+
+Câu 3. Nội năng của một vật
+A. không phụ thuộc vào nhiệt độ của vật, chỉ phụ thuộc vào thể tích của vật.
+B. là tổng động năng của các phân tử cấu tạo nên vật.
+C. không phụ thuộc vào thể tích của vật, chỉ phụ thuộc vào nhiệt độ của vật.
+*D. phụ thuộc cả thể tích và nhiệt độ của vật.
+Lời giải: Nội năng gồm động năng chuyển động nhiệt và thế năng tương tác của các phân tử. Với một vật xác định, chúng liên quan đến nhiệt độ và thể tích.
+
+Câu 4. Nhiệt dung riêng của một chất là nhiệt lượng cần truyền cho
+A. $1\mathit{\ }\mathit{m}^{3}$ chất đó để nhiệt độ tăng thêm $1$ K.
+*B. $1$ kg chất đó để nhiệt độ tăng thêm $1$ K.
+C. $1$ kg chất đó để chất đó chuyển thể.
+D. vật bất kì để nhiệt độ tăng thêm $1$ K.
+Lời giải: Theo định nghĩa, nhiệt dung riêng ứng với khối lượng 1 kg và độ tăng nhiệt độ 1 K.
+
+Câu 5. Người ta thực hiện công $100$ J để nén khí trong một cylinder. Tính độ biến thiên nội năng của khí, biết khí truyền ra môi trường xung quanh nhiệt lượng $20$ J.
+*A. $\mathit{\Delta U\  = \ }80$ J
+B. $\mathit{\Delta U\  = \ }60$ J
+C. $\mathit{\Delta U\  = \ }0$ J
+D. $\mathit{\Delta U\  = \ }120$ J
+Lời giải: Khí nhận công $A = 100\ \text{ }J$ và truyền nhiệt $Q = - 20\ \text{ }J.$ Do đó $\Delta U = A + Q = 80\ \text{ }J.$
+
+Câu 6. Nội năng của một vật là
+A. tổng công và nhiệt lượng mà vật nhận được.
+B. tổng động năng và thế năng của vật.
+*C. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+D. nhiệt lượng vật nhận được trong quá trình truyền nhiệt.
+Lời giải: Nội năng bằng tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+Câu 7. Nhiệt nóng chảy riêng của một chất là nhiệt lượng cần để làm cho
+A. $1$ kg chất rắn đó nóng chảy ở nhiệt độ bất kì.
+B. $1$ kg chất đó tăng thêm $1\mathit{{^\circ}}$C.
+*C. $1$ kg chất rắn đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+D. $1$ kg chất lỏng đó hóa hơi hoàn toàn ở nhiệt độ sôi.
+Lời giải: Nhiệt nóng chảy riêng ứng với sự nóng chảy hoàn toàn của 1 kg chất rắn ở nhiệt độ nóng chảy.
+
+Câu 8. Nhiệt nóng chảy riêng của đồng là $1,8.10^{5}$ J/kg có ý nghĩa gì?
+A. Mỗi kilôgam đồng tỏa ra nhiệt lượng $1,8.10^{5}$ J khi hoá lỏng hoàn toàn.
+*B. Mỗi kilôgam đồng cần thu nhiệt lượng $1,8.10^{5}$ J để hoá lỏng hoàn toàn ở nhiệt độ nóng chảy.
+C. Khối đồng sẽ toả ra nhiệt lượng $1,8.10^{5}$ J khi nóng chảy hoàn toàn.
+D. Khối đồng cần thu nhiệt lượng $1,8.10^{5}$ J để hoá lỏng.
+Lời giải: Mỗi kilôgam đồng ở nhiệt độ nóng chảy cần thu $1,8 \cdot 10^{5}\ \text{ }J$ để hóa lỏng hoàn toàn.
+
+Câu 9. Công thức tính nhiệt lượng $\mathit{Q}$ vật thu vào hay tỏa ra khi nhiệt độ của vật thay đổi một lượng $\mathit{\Delta T}$ là
+A. $\mathit{Q\  = \ }\frac{\mathit{m\Delta T}}{\mathit{c}}$
+B. $\mathit{Q\  = \ }\frac{\mathit{mc}}{\mathit{\Delta T}}$
+C. $\mathit{Q\  = \ }\frac{\mathit{c\Delta T}}{\mathit{m}}$.
+*D. $\mathit{Q\  = \ mc\Delta T}$
+Lời giải: Độ lớn nhiệt lượng là khối lượng nhân với nhiệt dung riêng và độ lớn của độ biến thiên nhiệt độ, $Q = mc\Delta T.$
+
+Câu 10. Nhiệt hóa hơi riêng của một chất là
+*A. lượng nhiệt cần thiết để $1$ kg chất đó chuyển hoàn toàn từ thể lỏng sang thể hơi ở nhiệt độ sôi.
+B. lượng nhiệt cần thiết để $1$ kg chất đó tăng nhiệt độ thêm $1\mathit{{^\circ}}$C.
+C. lượng nhiệt cần thiết để $1$ kg chất đó chuyển hoàn toàn từ thể rắn sang thể hơi ở nhiệt độ xác định.
+D. lượng nhiệt cần thiết để $1$ kg chất đó chuyển hoàn toàn từ thể rắn sang thể lỏng ở nhiệt độ nóng chảy.
+Lời giải: Nhiệt hóa hơi riêng là nhiệt lượng cần cung cấp để 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ sôi.
+
+Câu 11. Công thức chuyển từ nhiệt độ $\mathit{t\ ({^\circ}}$C$\mathit{)}$ sang nhiệt độ $\mathit{T\ (}$K$\mathit{)}$ (làm tròn) là
+A. $\mathit{T\  = \ t\  - \ }273$.
+B. $\mathit{T\  = \ }273\mathit{\  - \ t}$.
+C. $\mathit{T\  = \ }1,8\mathit{t\  + \ }32$.
+*D. $\mathit{T\  = \ t\  + \ }273$.
+Lời giải: Đổi từ Celsius sang Kelvin theo $T = t + 273,15,$ lấy gần đúng $T = t + 273.$
+
+Câu 12. Cách nào sau đây không làm thay đổi nội năng của vật?
+A. Đốt nóng vật.
+*B. Đưa vật lên cao.
+C. Cọ xát vật lên mặt bàn.
+D. Làm lạnh vật.
+Lời giải: Đưa vật lên cao làm tăng thế năng trọng trường của cả vật. Khi trạng thái nhiệt và cấu tạo của vật giữ nguyên, nội năng không đổi.
+
+Câu 13. Nhiệt kế thủy ngân hoạt động dựa trên hiện tượng
+*A. nở vì nhiệt của chất lỏng.
+B. bức xạ hồng ngoại.
+C. sự thay đổi áp suất của chất khí.
+D. sự thay đổi điện trở theo nhiệt độ.
+Lời giải: Thủy ngân nở khi nóng lên và co khi nguội đi, làm thay đổi độ cao của cột thủy ngân.
+
+Câu 14. Để khối chất rắn kết tinh đang ở nhiệt độ nóng chảy chuyển hoàn toàn sang thể lỏng thì phải
+A. nén khối chất lại.
+B. giữ nguyên khối chất, không trao đổi nhiệt.
+C. làm lạnh khối chất.
+*D. tiếp tục cung cấp nhiệt lượng cho khối chất.
+Lời giải: Ở nhiệt độ nóng chảy, chất rắn kết tinh cần tiếp tục nhận nhiệt để chuyển hoàn toàn sang thể lỏng.
+
+Câu 15. Điều nào sau đây là sai khi nói về mô hình động học phân tử?
+A. Vật chất được cấu tạo bởi một số rất lớn những hạt có kích thước rất nhỏ gọi là phân tử.
+B. Giữa các phân tử có khoảng cách.
+*C. Các phân tử chuyển động nhiệt càng nhanh thì nhiệt độ của vật càng thấp.
+D. Giữa các phân tử có các lực tương tác (hút và đẩy).
+Lời giải: Chuyển động nhiệt mạnh hơn ứng với nhiệt độ cao hơn, nên phát biểu C sai.
+
+Câu 16. Gọi $\mathit{n}_{\mathit{R}}$, $\mathit{n}_{\mathit{L}}$, $\mathit{n}_{\mathit{K}}$ lần lượt là mật độ phân tử của một chất (trừ nước) ở thể rắn, thể lỏng và thể khí. Thứ tự đúng là
+*A. $\mathit{n}_{\mathit{R}}\mathit{\  > \ }\mathit{n}_{\mathit{L}}\mathit{\  > \ }\mathit{n}_{\mathit{K}}$.
+B. $\mathit{n}_{\mathit{R}}\mathit{\  > \ }\mathit{n}_{\mathit{K}}\mathit{\  > \ }\mathit{n}_{\mathit{L}}$.
+C. $\mathit{n}_{\mathit{R}}\mathit{\  < \ }\mathit{n}_{\mathit{K}}\mathit{\  < \ }\mathit{n}_{\mathit{L}}$.
+D. $\mathit{n}_{\mathit{R}}\mathit{\  < \ }\mathit{n}_{\mathit{L}}\mathit{\  < \ }\mathit{n}_{\mathit{K}}$.
+Lời giải: Theo mô hình dùng trong câu hỏi, các phân tử xếp sít nhất trong chất rắn, thưa hơn trong chất lỏng và rất thưa trong chất khí. Vậy $n_{R} > n_{L} > n_{K}.$
+
+Câu 17. Chuyển động nào sau đây là chuyển động của riêng các phân tử ở thể lỏng?
+A. Chuyển động hoàn toàn tự do.
+B. Chuyển động hỗn loạn không ngừng.
+*C. Dao động xung quanh các vị trí cân bằng không cố định.
+D. Dao động xung quanh các vị trí cân bằng cố định.
+Lời giải: Trong chất lỏng, phân tử dao động quanh những vị trí cân bằng có thể thay đổi, nhờ đó chất lỏng chảy được.
+
+Câu 18. Đưa cốc nước lạnh ra ngoài trời nóng thì thấy xuất hiện một lớp nước bám ngoài thành cốc. Đó là do hiện tượng
+A. nóng chảy.
+*B. ngưng tụ.
+C. thăng hoa.
+D. bay hơi.
+Lời giải: Hơi nước trong không khí gặp mặt ngoài cốc lạnh rồi ngưng tụ thành giọt nước.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một học sinh sử dụng bình nhiệt lượng kế đặt trên một cân điện tử để đo nhiệt hoá hơi riêng của nước. Tại nhiệt độ sôi của nước, để loại bỏ ảnh hưởng của nhiệt lượng tỏa ra môi trường, học sinh tiến hành đun nước 2 lần trong cùng một khoảng thời gian $\mathit{t\  = \ }200$ giây với hai mức công suất $\mathit{P}$ khác nhau. Số liệu thu được ghi trong bảng sau:
+Coi công suất truyền nhiệt ra ngoài môi trường của bình là không đổi ở cả hai lần đun.
+a) Trong suốt quá trình nước sôi ở hai lần đun, nhiệt độ của nước và phần bên trong luôn tăng. (S)
+b) Khối lượng nước bị hoá hơi trong lần đun thứ nhất là $485$ g và trong lần đun thứ hai là $453$ g. (S)
+c) Công suất tỏa nhiệt từ bên trong bình nhiệt lượng kế ra môi trường ngoài trong quá trình sôi xấp xỉ bằng $100$ W. (Đ)
+d) Từ các số liệu thực nghiệm trên, giá trị nhiệt hoá hơi riêng của nước tính được bằng $2.10^{6}$ J/kg. (Đ)
+Lời giải: a) Sai: Ở áp suất không đổi, nước đang sôi giữ nhiệt độ sôi. Nhiệt cấp thêm chủ yếu dùng hóa hơi và bù hao phí.
+b) Sai: Khối lượng hóa hơi là phần khối lượng giảm đi, lần lượt $490 - 485 = 5\ \text{ }g$ và $460 - 453 = 7\ \text{ }g.$
+c) Đúng: Gọi $P_{0}$ là công suất thất thoát. Hai lần đun cho $(150 - P_{0})200 = 0,005L$ và $(170 - P_{0})200 = 0,007L.$ Khử $L$ bằng cách chia hai phương trình, suy ra $P_{0} = 100\ \text{ }W.$
+d) Đúng: Lấy hai phương trình cân bằng nhiệt trừ nhau, $(170 - 150)200 = (0,007 - 0,005)L.$ Suy ra $L = 2 \cdot 10^{6}\ \text{J}\text{/}\text{kg}.$
+
+Câu 2. Một nhiệt lượng kế bằng đồng thau khối lượng $100$ gam chứa $150$ gam nước ở nhiệt độ $8,5\mathit{{^\circ}}$C. Người ta thả một miếng kim loại khối lượng $190$ gam đã nung nóng tới $100\mathit{{^\circ}}$C vào nhiệt lượng kế. Nhiệt độ khi bắt đầu có sự cân bằng nhiệt là $20,5\mathit{{^\circ}}$C. Cho nhiệt dung riêng của nước là $4180$ J/kg.K, của đồng thau là $1280$ J/kg.K. Bỏ qua trao đổi nhiệt với môi trường
+a) Khi thả miếng kim loại vào nhiệt lượng kế thì miếng kim loại toả nhiệt. (Đ)
+b) Khi thả miếng kim loại vào nhiệt lượng kế thì nhiệt lượng kế và nước thu nhiệt. (Đ)
+c) Khi có sự cân bằng nhiệt thì nhiệt lượng của nhiệt lượng kế và nước thu vào bằng nhiệt lượng của miếng kim loại toả ra. (Đ)
+d) Nhiệt dung riêng của chất làm miếng kim loại là $900$ J/kg.K. (S)
+Lời giải: a) Đúng: Kim loại nguội từ 100 °C đến 20,5 °C nên tỏa nhiệt.
+b) Đúng: Nước và nhiệt lượng kế nóng lên từ 8,5 °C đến 20,5 °C nên đều thu nhiệt.
+c) Đúng: Hệ bỏ qua trao đổi nhiệt với môi trường, nên nhiệt lượng kim loại tỏa bằng tổng nhiệt nước và nhiệt lượng kế thu vào.
+d) Sai: Áp dụng cân bằng nhiệt và dùng đúng nhiệt dung riêng đề cho, $c = \frac{(0,100 \cdot 1280 + 0,150 \cdot 4180)(20,5 - 8,5)}{0,190(100 - 20,5)} \approx 600\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$
+
+Câu 3. Xét hiện tượng truyền nhiệt và trao đổi nhiệt của các chất trong đời sống và kỹ thuật, xét các nhận định sau đây:
+a) Để làm tan chảy hoàn toàn $1,2$ kg nước đá ở nhiệt độ $0\mathit{{^\circ}}$C thành nước ở cùng nhiệt độ đó, cần cung cấp một nhiệt lượng bằng $4,008.10^{5}$ J. Biết nhiệt nóng chảy riêng của nước đá là $3,34.10^{5}$ J/kg. (Đ)
+b) Trong quá trình một chất rắn kết tinh nóng chảy, mặc dù tiếp tục nhận nhiệt lượng nhưng nhiệt độ của chất đó vẫn không thay đổi. (Đ)
+c) Nhiệt nóng chảy riêng của một chất cho biết nhiệt lượng cần thiết để làm cho $1$ kg chất đó chuyển hoàn toàn từ thể rắn sang thể lỏng ở nhiệt độ nóng chảy. (Đ)
+d) Nhiệt nóng chảy riêng của một chất có giá trị càng lớn thì càng dễ nóng chảy. (S)
+Lời giải: a) Đúng: Ở 0 °C, nhiệt để làm tan đá là $Q = m\lambda = 1,2 \cdot 3,34 \cdot 10^{5} = 4,008 \cdot 10^{5}\ \text{ }J.$
+b) Đúng: Trong khi nóng chảy ở áp suất xác định, nhiệt nhận vào làm chất chuyển thể ở nhiệt độ nóng chảy.
+c) Đúng: Định nghĩa ứng với 1 kg chất ở ngay nhiệt độ nóng chảy.
+d) Sai: $\lambda$ càng lớn thì ở cùng khối lượng, nhiệt lượng cần để nóng chảy hoàn toàn càng lớn theo $Q = m\lambda.$
+
+Câu 4. Người ta cọ xát nhiều lần một miếng sắt dẹt có khối lượng $200$ g trên một tấm gỗ. Sau một thời gian thì thấy miếng sắt nóng lên thêm $40\mathit{{^\circ}}$C. Cho biết nhiệt dung riêng của sắt là $460$ J/kg.K.
+a) Nội năng của miếng sắt biến thiên là do nhận được công. (Đ)
+b) Độ biến thiên nội năng của miếng sắt là $3680$ J. (Đ)
+c) Trong quá trình cọ xát thì tổng động năng và thế năng của các phân tử cấu tạo nên miếng sắt tăng. (Đ)
+d) Giả sử rằng $60\mathit{\%}$ công thực hiện được dùng để làm nóng miếng sắt thì người ta đã tốn một công là $2208$ J. (làm tròn đến hàng đơn vị) (S)
+Lời giải: a) Đúng: Cọ xát là cách thực hiện công và làm miếng sắt nóng lên.
+b) Đúng: Đổi 200 g thành 0,200 kg, $\Delta U = mc\Delta t = 0,200 \cdot 460 \cdot 40 = 3680\ \text{ }J.$
+c) Đúng: Tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử chính là nội năng. Tổng này tăng khi miếng sắt nóng lên.
+d) Sai: Theo giả thiết, $0,60A = 3680\ \text{ }J.$ Công đã thực hiện là $A = 3680/0,60 \approx 6133\ \text{ }J.$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Cung cấp nhiệt lượng $4,5$ J cho chất khí đựng trong một xi lanh đặt nằm ngang. Khí nở ra đẩy pit tông đi một đoạn $8$ cm. Biết lực ma sát giữa pit tông và xi lanh có độ lớn $25$ N, coi pit tông chuyển động thẳng đều, bỏ qua áp lực khí quyển bên ngoài. Độ biến thiên nội năng của khối khí trên bằng bao nhiêu J? (Làm tròn đến chữ số thập phân thứ nhất)
+Đáp án: 2,5
+Lời giải: Pittông đi đều nên lực đẩy của khí cân bằng ma sát. Đổi 8 cm thành 0,08 m, công khí sinh ra là $A_{\text{sinh}} = 25 \cdot 0,08 = 2,0\ \text{ }J.$ Vì vậy $\Delta U = Q - A_{\text{sinh}} = 4,5 - 2,0 = 2,5\ \text{ }J.$
+Đáp số: 2,5 J.
+
+Câu 2. Một bạn học sinh sử dụng ấm điện bằng nhôm có khối lượng $0,25$ kg để đun $2,3$ kg nước ở nhiệt độ ban đầu $20\mathit{{^\circ}}$C. Bạn này đo được khoảng thời gian kể từ khi bật bếp đến lúc nước bắt đầu sôi là $5$ phút. Biết nhiệt dung riêng của nước là $4200$ J/(kg.K), nhiệt dung riêng của nhôm là $880$ J/(kg.K), nhiệt độ sôi của nước là $100\mathit{{^\circ}}$C. Trong quá trình đun, có $10\mathit{\%}$ nhiệt lượng bị tỏa ra môi trường xung quanh. Công suất điện của ấm trong quá trình đun bằng bao nhiêu kW? (Kết quả làm tròn đến chữ số hàng phần trăm)
+Đáp án: 2,93
+Lời giải: Nước và ấm nhôm cùng nóng lên 80 K. Nhiệt có ích là $Q_{\text{ích}} = (2,3 \cdot 4200 + 0,25 \cdot 880)(100 - 20) = 790400\ \text{ }J.$
+$P = \frac{Q_{\text{ích}}}{0,90t} = \frac{790400}{0,90 \cdot 300}\ \text{ }W \approx 2,93\ \text{kW}$
+Đáp số: 2,93 kW.
+
+Câu 3. Để hàn các linh kiện bị đứt trong mạch điện tử, người thợ sửa chữa thường sử dụng mỏ hàn điện để làm nóng chảy dây thiếc hàn. Biết rằng loại thiếc hàn sử dụng là hỗn hợp của thiếc và chì với tỉ lệ khối lượng là $63$: $37$, khối lượng cuộn dây thiếc hàn là $75$ g. Biết thiếc và chì có nhiệt nóng chảy riêng lần lượt là $0,61.10^{5}$ J/kg và $0,25.10^{5}$ J/kg. Coi rằng quá trình hàn môi trường hấp thụ $15\mathit{\%}$ nhiệt lượng mà mỏ hàn cung cấp. Hỏi nhiệt lượng mỏ hàn cần cung cấp để làm nóng chảy hết cuộn dây thiếc hàn ở nhiệt độ nóng chảy là bao nhiêu J? (Làm tròn kết quả đến chữ số hàng đơn vị)
+Đáp án: 4207
+Lời giải: Theo mô hình cộng nhiệt nóng chảy của hai thành phần, khối lượng thiếc và chì lần lượt là $0,075 \cdot 0,63$ và $0,075 \cdot 0,37$ kg. Nhiệt có ích làm chảy dây ở nhiệt độ nóng chảy là
+$Q_{\text{ích}} = 0,075(0,63 \cdot 61000 + 0,37 \cdot 25000) = 3576\ \text{ }J$
+Dây hàn nhận 85% nhiệt mỏ hàn cấp, nên $Q = 3576/0,85 \approx 4207\ \text{ }J.$
+Đáp số: 4207 J.
+
+Câu 4. Thang nhiệt độ Fahrenheit hiện nay (đơn vị là độ F) được sử dụng rộng rãi ở Mỹ và một số quốc gia nói tiếng Anh khác. Nhiệt kế thuỷ ngân đo nhiệt độ trong phòng thường có độ chia cả thang Celsius và thang Fahrenheit. Thang nhiệt độ Fahrenheit lấy điểm chuẩn của nước đóng băng là $32\mathit{{^\circ}}$F và nhiệt độ sôi của nước là $212\mathit{{^\circ}}$F. Thân nhiệt bình thường của con người là $37\mathit{{^\circ}}$C sẽ có nhiệt độ là bao nhiêu độ F? (làm tròn đến hàng phần mười)
+Đáp án: 98,6
+Lời giải: Hai thang tuyến tính. Khoảng 100 °C ứng với $212 - 32 = 180\ \text{°}\text{F}.$ Do đó $t_{F} = 32 + \frac{180}{100}t_{C} = 32 + 1,8 \cdot 37 = 98,6\ \text{°}\text{F}.$
+Đáp số: 98,6 °F.
+
+Câu 5. Đun một lượng nước trong bình bằng dây nung nhúng chìm có công suất tiêu thụ điện $\mathit{P\  =}$ $2,3$ kW. Biết rằng chỉ có $87,5\mathit{\%}$ điện năng tiêu thụ được biến đổi thành nhiệt năng cung cấp cho nước. Sau khoảng thời gian $\mathit{T}_{1}\mathit{\  = \ }4$ phút, nhiệt độ nước tăng từ $\mathit{t}_{1}\mathit{\  = \ }40\mathit{{^\circ}}$C đến $\mathit{t}_{2}\mathit{\  = \ }80\mathit{{^\circ}}$C. Nếu ngắt điện ngay lúc đó thì nhiệt độ nước giảm với tốc độ $\mathit{\Delta}\mathit{t}_{0}\mathit{\  = \ }1,5\mathit{{^\circ}}$C trong mỗi phút. Biết nhiệt dung riêng của nước $\mathit{c\  = \ }4200$ J/(kg.K), coi tốc độ tỏa nhiệt ra môi trường là không đổi, bỏ qua nhiệt lượng hấp thụ của vỏ bình và sự bay hơi. Khối lượng nước chứa trong bình bằng bao nhiêu kilôgam (kg)?
+Đáp án: 2,5
+Lời giải: Trong 4 phút, nhiệt thất thoát tương đương làm nước hạ $4 \cdot 1,5 = 6\ \text{ }K.$ Nhiệt dây nung cấp cho nước làm nước tăng 40 K và bù phần thất thoát đó.
+$0,875Pt = mc(40 + 6)\ \  \Rightarrow \ \ m = \frac{0,875 \cdot 2300 \cdot 240}{4200 \cdot 46} = 2,5\ \text{kg}$
+Đáp số: 2,5 kg.
+
+Câu 6. Một thiết bị đun cung cấp nhiệt với công suất không đổi cho $0,5$ kg chất lỏng X ban đầu ở $20\mathit{{^\circ}}$C, đựng trong bình nhiệt lượng kế (bỏ qua nhiệt dung của bình và sự tỏa nhiệt ra môi trường). Đồ thị bên biểu diễn sự phụ thuộc của nhiệt độ $\mathit{T}$ của chất lỏng theo thời gian đun $\mathit{t}$. Chất lỏng X sôi ở $100\mathit{{^\circ}}$C, và tại thời điểm $\mathit{t\  = \ }10$ phút thì khối lượng chất lỏng còn lại trong bình là $0,1$ kg. Biết nhiệt dung riêng của chất lỏng X ở thể lỏng là $4000$ J/(kg.K). Dựa vào đồ thị, xác định nhiệt hóa hơi riêng của chất lỏng X theo đơn vị kJ/kg. (làm tròn đến hàng đơn vị)
+Hình: de/hinh/thithu-so-1-tu-nghia-quangngai-h1.png
+Đáp án: 1600
+Lời giải: Theo đồ thị, chất lỏng đạt 100 °C sau 2 phút. Nhiệt làm nóng là $Q_{1} = mc\Delta T = 0,5 \cdot 4000 \cdot 80 = 160000\ \text{ }J.$ Công suất không đổi nên nhiệt cung cấp trong 8 phút sôi là $Q_{2} = (8/2)Q_{1} = 640000\ \text{ }J.$
+Khối lượng hóa hơi là $0,5 - 0,1 = 0,4\ \text{kg},$ nên $L = Q_{2}/0,4 = 1600000\ \text{J}\text{/}\text{kg} = 1600\ \text{kJ}\text{/}\text{kg}.$
+Đáp số: 1600 kJ/kg.
+**--- HẾT ---**

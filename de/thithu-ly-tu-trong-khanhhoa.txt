@@ -1,0 +1,245 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT LÝ TỰ TRỌNG - KHÁNH HÒA
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhiệt độ 0K (độ không tuyệt đối) ứng với nhiệt độ nào trong thang Celsius?
+A. 0°C.
+B. 100°C.
+C. −273,16°C.
+*D. −273,15°C.
+Lời giải: Quan hệ chính xác giữa hai thang nhiệt độ là $\mathit{t}\mathit{=}\mathit{T}\mathit{-}273,15$. Vì vậy 0 K ứng với −273,15 °C.
+
+Câu 2. Khi chất rắn kết tinh đang nóng chảy ở nhiệt độ không đổi, nhiệt lượng cung cấp cho chất đó chủ yếu dùng để
+A. làm tăng động năng chuyển động nhiệt của các phân tử.
+*B. phá vỡ cấu trúc tinh thể.
+C. làm tăng nhiệt độ của chất đó.
+D. làm giảm khoảng cách giữa các phân tử.
+Lời giải: Trong quá trình nóng chảy ở nhiệt độ không đổi, nhiệt nhận vào chủ yếu làm thay đổi cấu trúc tinh thể và thế năng tương tác giữa các phân tử, thay vì làm tăng nhiệt độ.
+
+Câu 3. Nội dung nào sau đây không thuộc mô hình động học phân tử về cấu tạo chất?
+A. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử.
+B. Các phân tử chuyển động không ngừng.
+C. Giữa các phân tử có lực tương tác gọi là lực liên kết phân tử.
+*D. Các phân tử chuyển động càng nhanh thì nhiệt độ của vật càng thấp.
+Lời giải: Trong mô hình động học phân tử, nhiệt độ càng cao thì chuyển động nhiệt của các phân tử càng mạnh. Phát biểu D nêu quan hệ ngược lại nên sai.
+
+Câu 4. Nhận xét nào sau đây đúng khi so sánh thạch anh (chất rắn kết tinh) và thủy tinh (chất rắn vô định hình)?
+A. Cả hai đều có cấu trúc tinh thể và nhiệt độ nóng chảy xác định.
+B. Cả hai đều không có cấu trúc tinh thể nên không có nhiệt độ nóng chảy xác định.
+C. Thủy tinh có nhiệt độ nóng chảy xác định, còn thạch anh mềm dần rồi chảy lỏng khi nhiệt độ tăng.
+*D. Thạch anh có nhiệt độ nóng chảy xác định, còn thủy tinh mềm dần rồi chảy lỏng khi nhiệt độ tăng.
+Lời giải: Thạch anh có cấu trúc tinh thể nên có nhiệt độ nóng chảy xác định ở áp suất xác định. Thủy tinh vô định hình mềm dần trong một khoảng nhiệt độ.
+
+Câu 5. Ở thể khí, các phân tử có đặc điểm nào sau đây?
+A. Sắp xếp có trật tự, dao động quanh vị trí cân bằng cố định.
+B. Nằm sát nhau, dao động quanh vị trí cân bằng luôn thay đổi.
+*C. Chuyển động hỗn loạn, khoảng cách giữa các phân tử lớn, lực tương tác yếu.
+D. Nằm sát nhau, sắp xếp có trật tự và lực tương tác rất mạnh.
+Lời giải: Ở thể khí, khoảng cách phân tử lớn, lực liên kết yếu và các phân tử chuyển động hỗn loạn không ngừng.
+
+Câu 6. Nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn vật rắn có khối lượng m ở nhiệt độ nóng chảy được tính bằng công thức nào sau đây (λ là nhiệt nóng chảy riêng)?
+*A. $Q = \lambda m$.
+B. $Q = mc\Delta T$.
+C. $Q = \frac{m}{\lambda}$.
+D. $Q = \frac{\lambda}{m}$.
+Lời giải: Nhiệt lượng làm nóng chảy hoàn toàn khối lượng m chất rắn đã ở nhiệt độ nóng chảy là $\mathit{Q}\mathit{=}\mathit{\lambda}\text{ }\mathit{m}$.
+
+Câu 7. Nhiệt độ của một vật cho biết
+A. nhiệt lượng chứa trong vật.
+*B. mức độ nóng, lạnh của vật.
+C. thể tích của vật.
+D. khối lượng của vật.
+Lời giải: Nhiệt độ đặc trưng cho mức độ nóng, lạnh của vật và quyết định chiều truyền nhiệt tự phát khi các vật tiếp xúc nhau.
+
+Câu 8. Nhiệt hóa hơi riêng của một chất lỏng là nhiệt lượng cần cung cấp để
+A. làm 1kg chất lỏng đó tăng thêm 1K.
+B. làm 1kg chất rắn đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+*C. làm 1kg chất lỏng đó hóa hơi hoàn toàn ở nhiệt độ xác định.
+D. làm một lượng chất lỏng bất kì hóa hơi hoàn toàn.
+Lời giải: Nhiệt hóa hơi riêng là nhiệt lượng cần cung cấp để 1 kg chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định.
+
+Câu 9. Trong hệ thức của định luật I nhiệt động lực học $\Delta U = A + Q$, quy ước dấu nào sau đây đúng?
+*A. Q > 0 khi vật nhận nhiệt lượng.
+B. Q > 0 khi vật truyền nhiệt lượng cho vật khác.
+C. A > 0 khi vật thực hiện công lên vật khác.
+D. A \< 0 khi vật nhận công.
+Lời giải: Với quy ước trong $\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{A}\mathit{+}\mathit{Q}$, hệ nhận nhiệt thì $\mathit{Q}\mathit{>}0$; hệ nhận công thì $\mathit{A}\mathit{>}0$.
+
+Câu 10. Vì sao hơi nước ở 100°C gây bỏng nặng hơn nước ở 100°C có cùng khối lượng?
+A. Vì hơi nước có nhiệt độ cao hơn nước sôi.
+B. Vì hơi nước có khối lượng riêng lớn hơn nước.
+C. Vì hơi nước có nhiệt dung riêng nhỏ hơn nước.
+*D. Vì hơi nước ngưng tụ thành nước còn tỏa thêm nhiệt lượng (bằng nhiệt hóa hơi) lên da.
+Lời giải: Ngoài phần nhiệt tỏa ra khi nước nguội, hơi nước còn tỏa thêm nhiệt ngưng tụ $\mathit{Q}\mathit{=}\mathit{L}\mathit{m}$ ở 100 °C. Vì vậy hơi nước có thể truyền nhiều nhiệt hơn cho da với cùng khối lượng ban đầu.
+
+Câu 11. Nội năng của một vật là
+A. tổng động năng và thế năng của vật chuyển động trong trọng trường.
+*B. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+C. nhiệt lượng mà vật nhận được trong quá trình truyền nhiệt.
+D. phần năng lượng của vật chỉ gồm động năng chuyển động nhiệt của các phân tử.
+Lời giải: Nội năng gồm động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật.
+
+Câu 12. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá bằng bình nhiệt lượng kế có dây điện trở trong sách giáo khoa Vật lí 12, ở bước tiến hành phải khuấy liên tục hỗn hợp nước và nước đá. Mục đích của việc khuấy là gì?
+A. Để nhiệt lượng do môi trường truyền vào bình bằng không, nhờ đó không cần tính đến sự mất mát nhiệt trong quá trình đo.
+B. Để nhiệt độ của hỗn hợp luôn tăng đều theo thời gian, nhờ đó đồ thị biểu diễn nhiệt độ theo thời gian là đường thẳng đi qua gốc tọa độ.
+*C. Để nhiệt độ trong toàn bộ hỗn hợp đồng đều, nhờ đó nhiệt kế cho biết đúng nhiệt độ của hỗn hợp ở mỗi lần đọc số liệu.
+D. Để nhiệt lượng do điện trở tỏa ra tăng lên, nhờ đó nước đá tan hết trong thời gian ngắn hơn.
+Lời giải: Khuấy giúp nhiệt độ trong hỗn hợp đồng đều, để số chỉ nhiệt kế đại diện cho nhiệt độ của cả hỗn hợp. Khuấy không loại bỏ hoàn toàn trao đổi nhiệt với môi trường.
+
+Câu 13. Đơn vị đo nhiệt dung riêng trong hệ SI là
+*A. J/(kg.K).
+B. J/kg.
+C. J/K.
+D. J.kg/K.
+Lời giải: Từ $\mathit{c}\mathit{=}\mathit{Q}\mathit{/}\mathit{(}\mathit{m}\mathit{\Delta}\text{ }\mathit{T}\mathit{)}$, đơn vị SI của nhiệt dung riêng là J/(kg·K).
+
+Câu 14. Trong sản xuất đúc kim loại, khi biết nhiệt nóng chảy riêng và nhiệt độ nóng chảy của một kim loại, người ta có thể xác định được những điều nào sau đây?
+A. Năng lượng cần cung cấp cho lò nung để làm kim loại rắn nóng lên từ nhiệt độ phòng đến nhiệt độ nóng chảy và thời điểm đổ kim loại vào khuôn.
+*B. Năng lượng cần cung cấp cho lò nung để làm kim loại nóng chảy hoàn toàn và thời điểm đổ kim loại nóng chảy vào khuôn.
+C. Năng lượng cần cung cấp cho lò nung để làm kim loại lỏng nóng lên đến nhiệt độ sôi và thời điểm kim loại bắt đầu hóa hơi.
+D. Năng lượng cần cung cấp cho lò nung để làm kim loại nóng chảy hoàn toàn và thời gian vật đúc nguội hẳn trong khuôn.
+Lời giải: Nhiệt nóng chảy riêng cho phép tính nhiệt lượng chuyển thể $\mathit{Q}\mathit{=}\mathit{\lambda}\text{ }\mathit{m}$ với khối lượng đã biết, khi kim loại ở nhiệt độ nóng chảy. Nhiệt độ nóng chảy giúp theo dõi thời điểm kim loại chuyển sang lỏng để đúc; đó là ý nghĩa của phương án B.
+
+Câu 15. Khi nước đang sôi ở áp suất tiêu chuẩn, nếu tiếp tục đun thì nhiệt độ của nước
+A. tiếp tục tăng dần.
+*B. không đổi.
+C. giảm dần.
+D. tăng rồi giảm.
+Lời giải: Ở áp suất tiêu chuẩn, nước tinh khiết đang sôi giữ ở 100 °C cho đến khi nước lỏng hóa hơi hết. Nhiệt cấp thêm dùng cho chuyển thể.
+
+Câu 16. Chất rắn kết tinh có đặc điểm nào sau đây?
+*A. Có cấu trúc tinh thể và nhiệt độ nóng chảy xác định.
+B. Không có cấu trúc tinh thể và nhiệt độ nóng chảy không xác định.
+C. Có cấu trúc tinh thể nhưng nhiệt độ nóng chảy không xác định.
+D. Không có cấu trúc tinh thể nhưng có nhiệt độ nóng chảy xác định.
+Lời giải: Chất rắn kết tinh có cấu trúc tinh thể và có nhiệt độ nóng chảy xác định ở áp suất xác định.
+
+Câu 17. Một lượng khí trong xilanh bị nén rất nhanh nên coi như không kịp trao đổi nhiệt với bên ngoài ($Q = 0$). Nội năng của lượng khí này
+A. giảm, vì khí nhận công.
+B. không đổi, vì $Q = 0$.
+*C. tăng, vì khí nhận công.
+D. giảm, vì khí thực hiện công.
+Lời giải: Khí bị nén nên nhận công $\mathit{A}\mathit{>}0$. Vì $\mathit{Q}\mathit{=}0$, định luật I cho $\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{A}\mathit{>}0$: nội năng tăng.
+
+Câu 18. Hai vật A và B có cùng khối lượng, nhận cùng một nhiệt lượng. Nhiệt độ của vật A tăng nhiều hơn nhiệt độ của vật B. Gọi $c_{A}$, $c_{B}$ lần lượt là nhiệt dung riêng của chất làm vật A và B. Biết trong quá trình nhận nhiệt, hai vật không xảy ra sự chuyển thể. Kết luận nào sau đây đúng?
+A. $c_{A}$ > $c_{B}$.
+B. $c_{A}$ = $c_{B}$.
+*C. $c_{A}$ \< $c_{B}$.
+D. Không thể so sánh $c_{A}$ và $c_{B}$.
+Lời giải: Với cùng Q và m, $\mathit{c}\mathit{=}\mathit{Q}\mathit{/}\mathit{(}\mathit{m}\mathit{\Delta}\text{ }\mathit{T}\mathit{)}$. Do $\mathit{\Delta}\text{ }\mathit{T}_{\mathit{A}}\mathit{>}\mathit{\Delta}\text{ }\mathit{T}_{\mathit{B}}$ nên $\mathit{c}_{\mathit{A}}\mathit{<}\mathit{c}_{\mathit{B}}$.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh lớp 12 tiến hành làm thí nghiệm đo nhiệt hóa hơi riêng của nước tựa như thí nghiệm mẫu của Bài 6: Nhiệt hóa hơi riêng, sách giáo khoa Vật lí 12. Sau khi thực hiện thí nghiệm và ghi nhận kết quả, học sinh tiến hành phân tích và tính toán để xác định nhiệt hóa hơi riêng của nước. Dưới đây là 4 nhận định của nhóm học sinh về thí nghiệm.
+Hình: de/hinh/thithu-ly-tu-trong-khanhhoa-h1.png
+a) Nhiệt lượng cung cấp trong quá trình sôi được tính bằng công thức $Q = \overline{\mathcal{P}}\ \tau$, trong đó $\overline{\mathcal{P}}$ là công suất trung bình của dòng điện qua điện trở nằm trong nhiệt lượng kế và $\tau$ là thời gian sôi. (Đ)
+b) Nhiệt hóa hơi riêng của nước được tính bằng công thức $L = \frac{\overline{\mathcal{P}}(\tau_{Q} - \tau_{P})}{m_{P} + m_{Q}}$. Trong thí nghiệm mẫu sách giáo khoa, dựa vào đồ thị bên thì sách giáo khoa đã chọn thời gian nước hóa hơi là 500 giây. (S)
+c) Đồ thị khối lượng m theo thời gian τ trong thí nghiệm mẫu sách giáo khoa (Hình 1) thì m là khối lượng nước đã hóa hơi. (S)
+d) Công suất trung bình của dòng điện qua điện trở được tính bằng cách lấy tổng công suất đo được tại mỗi thời điểm chia cho tổng số lần đo. (Đ)
+Lời giải: a) Đúng: Trong thời gian sôi, dùng công suất trung bình để tính điện năng cấp cho dây điện trở: $\mathit{Q}\mathit{=}\overline{\mathit{P}}\mathit{\tau}$, khi bỏ qua hao phí.
+b) Sai: Đồ thị cho $\mathit{\tau}_{\mathit{P}}\mathit{=}200\text{ }\text{s}$ và $\mathit{\tau}_{\mathit{Q}}\mathit{=}700\text{ }\text{s}$, nên khoảng đo là 500 s. Tuy nhiên, khối lượng hóa hơi là độ giảm khối lượng $\mathit{m}_{\mathit{P}}\mathit{-}\mathit{m}_{\mathit{Q}}$; công thức đúng là:
+$\mathit{L}\mathit{=}\frac{\overline{\mathit{P}}\mathit{(}\mathit{\tau}_{\mathit{Q}}\mathit{-}\mathit{\tau}_{\mathit{P}}\mathit{)}}{\mathit{m}_{\mathit{P}}\mathit{-}\mathit{m}_{\mathit{Q}}}.$
+c) Sai: Đồ thị m giảm theo thời gian nên m là khối lượng nước còn lại trong bình, không phải khối lượng nước đã hóa hơi.
+d) Đúng: Với các lần đo công suất lấy cách đều theo thời gian, công suất trung bình được xác định bằng trung bình cộng các số đo:
+$\overline{\mathit{P}}\mathit{=}\frac{\mathit{P}_{1}\mathit{+}\mathit{P}_{2}\mathit{+}\mathit{\ldots}\mathit{+}\mathit{P}_{\mathit{n}}}{\mathit{n}}.$
+
+Câu 2. Một học sinh xác định nhiệt dung riêng của một kim loại: đun nóng miếng kim loại khối lượng 0,4kg tới 100°C rồi thả nhanh vào bình chứa 0,5kg nước ở 20°C. Khuấy nhẹ, khi cân bằng nhiệt, nhiệt độ của hệ là 25°C. Biết nhiệt dung riêng của nước là 4200J/(kg. K). Ở các ý a, b, c, bỏ qua sự trao đổi nhiệt của bình và môi trường xung quanh.
+a) Nhiệt lượng do miếng kim loại tỏa ra bằng nhiệt lượng do nước thu vào. (Đ)
+b) Nhiệt dung riêng của nước là 4200J/(kg. K) có nghĩa là cần cung cấp 4200J để 1kg nước tăng thêm 1K. (Đ)
+c) Nhiệt lượng nước thu vào trong quá trình trên là 52500J. (S)
+d) Giả sử bình chứa nước làm bằng nhôm, có khối lượng 0,15kg, nhiệt dung riêng 880J/(kg. K) và ban đầu cũng ở 20°C. Các điều kiện khác giữ nguyên (nhiệt độ cân bằng của hệ vẫn là 25°C), có 20% nhiệt lượng do miếng kim loại tỏa ra bị hao phí ra môi trường xung quanh. Khi đó, nhiệt dung riêng của kim loại tính được là 465J/(kg. K). (Đ)
+Lời giải: a) Đúng: Ở các ý a--c, đề cho bỏ qua nhiệt mà bình và môi trường nhận. Bảo toàn năng lượng cho nhiệt kim loại tỏa ra bằng nhiệt nước thu vào.
+b) Đúng: Giá trị c = 4200 J/(kg·K) có nghĩa là cần 4200 J để làm 1 kg nước tăng 1 K, khi không xảy ra chuyển thể.
+c) Sai: Nhiệt lượng nước nhận khi tăng từ 20 °C lên 25 °C là:
+$\mathit{Q}_{\mathit{n}\mathit{u}\mathit{o}\mathit{c}}\mathit{=}\mathit{m}_{\mathit{n}}\mathit{c}_{\mathit{n}}\mathit{(}25\mathit{-}20\mathit{)}\mathit{=}0,5\mathit{\cdot}4200\mathit{\cdot}5\mathit{=}10500\text{ }\text{J}.$
+d) Đúng: Nhiệt lượng bình nhôm nhận:
+$\mathit{Q}_{\mathit{b}\mathit{i}\mathit{n}\mathit{h}}\mathit{=}0,15\mathit{\cdot}880\mathit{\cdot}\mathit{(}25\mathit{-}20\mathit{)}\mathit{=}660\text{ }\text{J}.$
+Vì 20% nhiệt do kim loại tỏa ra bị hao phí, chỉ 80% làm nóng nước và bình:
+$0,80\mathit{\cdot}0,4\mathit{c}\mathit{(}100\mathit{-}25\mathit{)}\mathit{=}10500\mathit{+}660.$
+$\mathit{c}\mathit{=}\frac{11160}{0,80\mathit{\cdot}0,4\mathit{\cdot}75}\mathit{=}465\text{ }\text{J/(kg·K)}.$
+
+Câu 3. Đun 0,1kg nước đá ban đầu ở −10°C bằng một nguồn nhiệt có công suất không đổi 100W (coi toàn bộ nhiệt lượng tỏa ra được nước đá hấp thụ). Đồ thị bên (Hình 2) biểu diễn sự thay đổi nhiệt độ t của khối chất theo thời gian τ. Cho nhiệt nóng chảy riêng của nước đá là $3,34 \cdot 10^{5}$J/kg, nhiệt dung riêng của nước đá là 2100J/(kg. K), nhiệt dung riêng của nước là 4200J/(kg. K).
+Hình: de/hinh/thithu-ly-tu-trong-khanhhoa-h2.png
+a) Trong đoạn BC, nguồn nhiệt vẫn liên tục cung cấp nhiệt lượng cho khối chất nhưng nhiệt độ không đổi. (Đ)
+b) Đoạn BC ứng với quá trình nước đá đang nóng chảy. (Đ)
+c) Dựa vào đồ thị và các dữ kiện đã cho, tại thời điểm τ = 188s, trong bình có 0,05 kg nước đá đã nóng chảy thành nước, phần nước đá còn lại vẫn ở 0°C. (Đ)
+d) Trong suốt đoạn BC, khối chất chỉ tồn tại ở thể rắn. (S)
+Lời giải: a) Đúng: Trong đoạn BC, nguồn vẫn cấp nhiệt nhưng nhiệt độ giữ ở 0 °C; nhiệt dùng để làm đá nóng chảy.
+b) Đúng: Đoạn BC là đoạn nằm ngang ở 0 °C, ứng với quá trình nóng chảy của nước đá.
+c) Đúng: Trước hết, toàn bộ đá tăng từ −10 °C lên 0 °C. Nhiệt lượng và thời gian giai đoạn này:
+$\mathit{Q}_{1}\mathit{=}0,1\mathit{\cdot}2100\mathit{\cdot}10\mathit{=}2100\text{ }\text{J},\text{\quad}\mathit{\tau}_{1}\mathit{=}\frac{\mathit{Q}_{1}}{100}\mathit{=}21\text{ }\text{s}.$
+Tới thời điểm 188 s, đá đã nóng chảy trong 188 − 21 = 167 s. Khối lượng đá tan:
+$\mathit{m}_{\mathit{t}\mathit{a}\mathit{n}}\mathit{=}\frac{\mathit{P}\mathit{(}188\mathit{-}21\mathit{)}}{\mathit{\lambda}}\mathit{=}\frac{100\mathit{\cdot}167}{3,34\mathit{\times}10^{5}}\mathit{=}0,050\text{ }\text{kg}.$
+Còn 0,050 kg đá chưa tan; nước và đá cùng ở 0 °C. Kết quả cũng khớp vị trí 188 s nằm giữa B và C trên đồ thị.
+d) Sai: Trong khoảng nóng chảy BC, chất tồn tại đồng thời ở thể rắn và thể lỏng; lượng rắn giảm còn lượng lỏng tăng.
+
+Câu 4. Một nhóm học sinh tìm hiểu các thang nhiệt độ. Họ dùng nhiệt kế thủy ngân chia độ theo thang Celsius để đo nhiệt độ ngoài sân trường và đọc được 27°C. Nhóm tra cứu thêm: thang Kelvin có gốc 0K là độ không tuyệt đối, mỗi độ chia trong thang Kelvin bằng một độ chia trong thang Celsius; công thức chuyển đổi là T(K) = t(°C) + 273 và t(°F) = 1,8. t(°C) + 32. Một giờ sau, nhiệt độ ngoài sân trường tăng lên 36°C.
+a) Trong thang Celsius, hai nhiệt độ dùng làm mốc là nhiệt độ đóng băng và sôi của nước tinh khiết ở áp suất tiêu chuẩn lần lượt được quy ước là 0°C và 100°C. (Đ)
+b) Nhiệt độ 27°C ứng với 300K. (Đ)
+c) Khi nhiệt độ ngoài sân trường tăng từ 27°C lên 36°C thì theo thang Fahrenheit, nhiệt độ tăng thêm 16,2°F. (Đ)
+d) Nhiệt độ trong thang Kelvin có thể nhận giá trị âm. (S)
+Lời giải: a) Đúng: Hai mốc của thang Celsius là nhiệt độ nước tinh khiết đóng băng 0 °C và sôi 100 °C ở áp suất chuẩn.
+b) Đúng: Theo công thức gần đúng đề cho: $\mathit{T}\mathit{=}27\mathit{+}273\mathit{=}300\text{ }\text{K}$.
+c) Đúng: Với độ tăng nhiệt độ, số hạng 32 triệt tiêu. Vì vậy:
+$\mathit{\Delta}\text{ }\mathit{t}_{\mathit{F}}\mathit{=}1,8\mathit{\Delta}\text{ }\mathit{t}_{\mathit{C}}\mathit{=}1,8\mathit{(}36\mathit{-}27\mathit{)}\mathit{=}16,2\text{ }\text{°F}.$
+d) Sai: Trong phạm vi nhiệt học phổ thông, 0 K là độ không tuyệt đối, giới hạn dưới của nhiệt độ; nhiệt độ Kelvin không âm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật khối lượng 2kg trượt không vận tốc đầu từ đỉnh xuống chân một mặt phẳng dài 15m, nghiêng 30° so với mặt nằm ngang. Tốc độ của vật ở chân mặt phẳng là 6m/s. Lấy g = 9,8m/$\text{s}^{2}$. Bỏ qua sự trao đổi nhiệt với mặt phẳng nghiêng và môi trường. Độ lớn của độ biến thiên nội năng của vật trong quá trình chuyển động trên bằng bao nhiêu Jun?
+Đáp án: 111
+Lời giải: Vật hạ độ cao $\mathit{h}\mathit{=}15\text{sin}30^{\text{°}}\mathit{=}7,5\text{ }\text{m}$. Thế năng giảm và động năng tăng lần lượt là:
+$\mathit{m}\mathit{g}\mathit{h}\mathit{=}2\mathit{\cdot}9,8\mathit{\cdot}7,5\mathit{=}147\text{ }\text{J},\text{\quad}\mathit{\Delta}\text{ }\mathit{W}_{\mathit{d}}\mathit{=}\frac{\mathit{m}\mathit{v}^{2}}{2}\mathit{=}\frac{2\mathit{\cdot}6^{2}}{2}\mathit{=}36\text{ }\text{J}.$
+Theo giả thiết không trao đổi nhiệt ra ngoài, phần cơ năng hao hụt chuyển thành nội năng của vật:
+$\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{m}\mathit{g}\mathit{h}\mathit{-}\mathit{\Delta}\text{ }\mathit{W}_{\mathit{d}}\mathit{=}147\mathit{-}36\mathit{=}111\text{ }\text{J}.$
+Đáp số: $111\text{ }\text{J}$.
+
+Câu 2. Một bình kín thành mỏng bằng nhôm, có thể tích ngoài V = 1 lít (thể tích của vỏ bình không đáng kể), khối lượng vỏ bình là 400g. Bình chứa rượu etylic ở nhiệt độ 20°C và một bộ đun điện có thể tích, khối lượng không đáng kể; phía trên bình có một lỗ nhỏ để hơi rượu thoát ra ngoài. Phần thể tích bình không chứa rượu chỉ có hơi rượu, khối lượng hơi trong bình coi như không đáng kể. Thả bình vào một bể nước rất lớn (khối lượng riêng của nước là 1000kg/$\text{m}^{3}$). Ban đầu bình chìm hoàn toàn và nằm yên ở đáy bể, lực ép của bình lên đáy bể là 1,6N (nước không lọt vào bình qua lỗ nhỏ). Bật bộ đun điện, rượu trong bình được đun nóng đến nhiệt độ sôi rồi sôi, hơi rượu thoát dần ra ngoài qua lỗ nhỏ. Đến một lúc nào đó bình bắt đầu nổi lên khỏi đáy bể. Biết rượu etylic có khối lượng riêng 800kg/$\text{m}^{3}$, nhiệt độ sôi 78°C, nhiệt dung riêng 2500J/(kg. K), nhiệt hóa hơi riêng ở nhiệt độ sôi là $0,9 \cdot 10^{6}$J/kg; nhiệt dung riêng của nhôm là 880J/(kg. K); lấy g = 10m/$\text{s}^{2}$. Bỏ qua sự nở vì nhiệt của các chất và nhiệt lượng truyền ra nước trong bể. Nhiệt lượng bộ đun điện đã cung cấp cho bình từ lúc bắt đầu đun cho đến khi bình bắt đầu nổi lên bằng bao nhiêu kJ? Không làm tròn các phép tính trung gian. Kết quả cuối cùng làm tròn đến chữ số hàng đơn vị.
+Đáp án: 275
+Lời giải: Ban đầu, lực đẩy Archimedes là $\mathit{F}_{\mathit{A}}\mathit{=}\mathit{\rho}_{\mathit{n}}\mathit{g}\mathit{V}\mathit{=}1000\mathit{\cdot}10\mathit{\cdot}10^{\mathit{-}3}\mathit{=}10\text{ }\text{N}$. Cân bằng lực khi bình nằm trên đáy:
+$\mathit{(}\mathit{m}_{\mathit{A}\mathit{l}}\mathit{+}\mathit{m}_{\mathit{r},0}\mathit{)}\mathit{g}\mathit{=}\mathit{F}_{\mathit{A}}\mathit{+}\mathit{N}.$
+$\mathit{m}_{\mathit{r},0}\mathit{=}\frac{10\mathit{+}1,6}{10}\mathit{-}0,400\mathit{=}0,760\text{ }\text{kg}.$
+Khi bình vừa bắt đầu nổi, lực ép lên đáy bằng 0. Thể tích ngoài không đổi nên lực đẩy vẫn là 10 N:
+$\mathit{m}_{\mathit{r},1}\mathit{=}\frac{\mathit{F}_{\mathit{A}}}{\mathit{g}}\mathit{-}\mathit{m}_{\mathit{A}\mathit{l}}\mathit{=}1,000\mathit{-}0,400\mathit{=}0,600\text{ }\text{kg}.$
+Khối lượng rượu đã hóa hơi là $\mathit{\Delta}\text{ }\mathit{m}\mathit{=}0,760\mathit{-}0,600\mathit{=}0,160\text{ }\text{kg}$.
+Nhiệt cần cấp gồm phần làm nóng bình nhôm và toàn bộ lượng rượu ban đầu từ 20 °C lên 78 °C, rồi hóa hơi 0,160 kg rượu:
+$\mathit{Q}\mathit{=}\mathit{(}\mathit{m}_{\mathit{A}\mathit{l}}\mathit{c}_{\mathit{A}\mathit{l}}\mathit{+}\mathit{m}_{\mathit{r},0}\mathit{c}_{\mathit{r}}\mathit{)}\mathit{(}78\mathit{-}20\mathit{)}\mathit{+}\mathit{L}\mathit{\Delta}\text{ }\mathit{m}.$
+$\mathit{Q}\mathit{=}\mathit{(}0,400\mathit{\cdot}880\mathit{+}0,760\mathit{\cdot}2500\mathit{)}\mathit{\cdot}58\mathit{+}0,9\mathit{\times}10^{6}\mathit{\cdot}0,160$
+$\mathit{Q}\mathit{=}274616\text{ }\text{J}\mathit{=}274,616\text{ }\text{kJ}\mathit{\approx}275\text{ }\text{kJ}.$
+Đáp số: $275\text{ }\text{kJ}$.
+
+Câu 3. Người ta đun một mẫu chất X có khối lượng 0,20kg, ban đầu ở thể rắn và có nhiệt độ 20°C, bằng một bếp có công suất cung cấp nhiệt cho mẫu không đổi, bỏ qua mọi hao phí. Đồ thị bên (Hình 3) biểu diễn sự phụ thuộc của nhiệt độ mẫu theo thời gian đun. Biết nhiệt dung riêng của chất X ở thể lỏng là 2400J/(kg. K). Một bình cách nhiệt bằng nhôm, khối lượng 0,1kg, nhiệt dung riêng 800J/(kg. K), chứa 0,3kg chất X ở thể lỏng, nhiệt độ 90°C. Thả vào bình 0,15kg chất X ở thể rắn, nhiệt độ 20°C. Bỏ qua trao đổi nhiệt với môi trường và sự hóa hơi của chất X. Khi hệ cân bằng nhiệt, khối lượng chất X còn ở thể rắn trong bình là bao nhiêu gam? (Làm tròn đến hàng đơn vị)
+Hình: de/hinh/thithu-ly-tu-trong-khanhhoa-h3.png
+Đáp án: 75
+Lời giải: Từ đồ thị: X nóng chảy ở 60 °C trong khoảng 40--160 s. Dùng đoạn chất lỏng tăng từ 60 °C lên 100 °C trong 60 s để xác định công suất:
+$\mathit{P}\mathit{=}\frac{\mathit{m}_{\mathit{m}\mathit{a}\mathit{u}}\mathit{c}_{\mathit{l}}\mathit{(}100\mathit{-}60\mathit{)}}{220\mathit{-}160}\mathit{=}\frac{0,20\mathit{\cdot}2400\mathit{\cdot}40}{60}\mathit{=}320\text{ }\text{W}.$
+Đoạn đầu 0--40 s cho nhiệt dung riêng thể rắn; đoạn nằm ngang cho nhiệt nóng chảy riêng:
+$\mathit{c}_{\mathit{r}}\mathit{=}\frac{\mathit{P}\mathit{\cdot}40}{0,20\mathit{(}60\mathit{-}20\mathit{)}}\mathit{=}1600\text{ }\text{J/(kg·K)},$
+$\mathit{\lambda}\mathit{=}\frac{\mathit{P}\mathit{(}160\mathit{-}40\mathit{)}}{0,20}\mathit{=}192000\text{ }\text{J/kg}.$
+Khi pha trộn, nhiệt mà chất lỏng và bình tỏa ra nếu nguội đến 60 °C:
+$\mathit{Q}_{\mathit{t}\mathit{o}\mathit{a}}\mathit{=}\mathit{(}0,3\mathit{\cdot}2400\mathit{+}0,1\mathit{\cdot}800\mathit{)}\mathit{(}90\mathit{-}60\mathit{)}\mathit{=}24000\text{ }\text{J}.$
+Nhiệt làm 0,15 kg chất rắn tăng từ 20 °C lên 60 °C:
+$\mathit{Q}_{\mathit{a}\mathit{m}}\mathit{=}0,15\mathit{\cdot}1600\mathit{(}60\mathit{-}20\mathit{)}\mathit{=}9600\text{ }\text{J}.$
+Phần còn lại làm tan khối lượng $\mathit{m}_{\mathit{t}\mathit{a}\mathit{n}}\mathit{=}\mathit{(}24000\mathit{-}9600\mathit{)}\mathit{/}192000\mathit{=}0,075\text{ }\text{kg}$. Lượng này nhỏ hơn 0,15 kg nên cân bằng ở 60 °C và vẫn còn chất rắn:
+$\mathit{m}_{\mathit{r}\mathit{a}\mathit{n}}\mathit{=}0,150\mathit{-}0,075\mathit{=}0,075\text{ }\text{kg}\mathit{=}75\text{ }\text{g}.$
+Đáp số: $75\text{ }\text{g}$.
+
+Câu 4. Ở nhiệt độ nào (tính theo thang Celsius) thì số chỉ của nhiệt kế Fahrenheit lớn hơn số chỉ của nhiệt kế Celsius đúng 50 đơn vị? Biết t(°F) = 1,8. t(°C) + 32. (Làm tròn kết quả đến chữ số thập phân thứ nhất)
+Đáp án: 22,5
+Lời giải: Gọi số chỉ Celsius là $\mathit{t}_{\mathit{C}}$. Điều kiện đề bài là $\mathit{t}_{\mathit{F}}\mathit{-}\mathit{t}_{\mathit{C}}\mathit{=}50$. Kết hợp công thức đổi thang:
+$1,8\mathit{t}_{\mathit{C}}\mathit{+}32\mathit{-}\mathit{t}_{\mathit{C}}\mathit{=}50\text{ }\mathit{\Rightarrow}\text{ }0,8\mathit{t}_{\mathit{C}}\mathit{=}18.$
+$\mathit{t}_{\mathit{C}}\mathit{=}\frac{18}{0,8}\mathit{=}22,5\text{ }\text{°C}.$
+Đáp số: $22,5\text{ }\text{°C}$.
+
+Câu 5. Một ấm điện công suất 1000W, hiệu suất 90%, dùng để đun 1,5kg nước từ 20°C đến 100°C. Biết nhiệt dung riêng của nước là 4200J/(kg. K). Thời gian đun nước là bao nhiêu giây?
+Đáp án: 560
+Lời giải: Nhiệt lượng có ích làm nước tăng từ 20 °C đến 100 °C:
+$\mathit{Q}\mathit{=}\mathit{m}\mathit{c}\mathit{\Delta}\text{ }\mathit{T}\mathit{=}1,5\mathit{\cdot}4200\mathit{(}100\mathit{-}20\mathit{)}\mathit{=}504000\text{ }\text{J}.$
+Với hiệu suất $\mathit{H}\mathit{=}0,90$, ta có $\mathit{Q}\mathit{=}\mathit{H}\mathit{P}\mathit{\tau}$. Do đó:
+$\mathit{\tau}\mathit{=}\frac{\mathit{Q}}{\mathit{H}\mathit{P}}\mathit{=}\frac{504000}{0,90\mathit{\cdot}1000}\mathit{=}560\text{ }\text{s}.$
+Đáp số: $560\text{ }\text{s}$.
+
+Câu 6. Một lượng khí trong xilanh nhận công 120J và nội năng của khí tăng 300J. Khí đã nhận từ môi trường xung quanh nhiệt lượng bao nhiêu Jun?
+Đáp án: 180
+Lời giải: Khí nhận công nên $\mathit{A}\mathit{=}\mathit{+}120\text{ }\text{J}$; nội năng tăng $\mathit{\Delta}\text{ }\mathit{U}\mathit{=}\mathit{+}300\text{ }\text{J}$. Định luật I cho:
+$\mathit{Q}\mathit{=}\mathit{\Delta}\text{ }\mathit{U}\mathit{-}\mathit{A}\mathit{=}300\mathit{-}120\mathit{=}180\text{ }\text{J}.$
+Q dương, đúng với việc khí nhận nhiệt từ môi trường.
+Đáp số: $180\text{ }\text{J}$.

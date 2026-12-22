@@ -1,0 +1,215 @@
+ĐỀ THI THỬ TỐT NGHIỆP THPT - VẬT LÍ - TRƯỜNG THPT LÊ HỒNG PHONG - NGHỆ AN
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Công thức nào sau đây là công thức tổng quát của nguyên lý một nhiệt động lực học?
+*A. $\mathit{\Delta U\  = \ A\  + \ Q}$
+B. $\mathit{\Delta U\  = \ Q}$
+C. $\mathit{\Delta U\  = \ A}$
+D. $\mathit{A\  + \ Q\  = \ }0$
+Lời giải: Nguyên lí I cho $\Delta U = A + Q,$ với $A$ là công và $Q$ là nhiệt lượng đại số mà vật nhận.
+
+Câu 2. Đơn vị nào sau đây là đơn vị của nhiệt hoá hơi riêng của chất lỏng?
+A. Jun trên kilôgam độ (J/kg.độ).
+*B. Jun trên kilôgam (J/kg).
+C. Jun (J).
+D. Jun trên độ (J/độ).
+Lời giải: Vì $L = Q/m,$ đơn vị của nhiệt hóa hơi riêng là jun trên kilôgam.
+
+Câu 3. Biết nhiệt dung riêng của sắt là $478$ J/kg.K. Nhiệt lượng tỏa ra khi một miếng sắt có khối lượng $2$ kg ở nhiệt độ $500\mathit{{^\circ}}$C hạ xuống còn $100\mathit{{^\circ}}$C là
+A. $219880$ J.
+B. $439760$ J.
+*C. $382400$ J.
+D. $109940$ J.
+Lời giải: Miếng sắt giảm nhiệt độ từ 500 °C xuống 100 °C. Nhiệt lượng tỏa ra là $Q = mc(500 - 100) = 2 \cdot 478 \cdot 400 = 382400\ \text{ }J.$
+
+Câu 4. Người ta thả một vật rắn có khối lượng $\mathit{m}_{1}$ có nhiệt độ $150\mathit{{^\circ}}$C vào một bình nước có khối lượng $\mathit{m}_{2}$, nhiệt độ của nước tăng từ $20\mathit{{^\circ}}$C đến $50\mathit{{^\circ}}$C. Gọi $\mathit{c}_{1}$, $\mathit{c}_{2}$ lần lượt là nhiệt dung riêng của vật rắn và nhiệt dung riêng của nước. Bỏ qua sự truyền nhiệt ra môi trường bên ngoài. Tỉ số đúng là
+*A. $\frac{\mathit{m}_{1}\mathit{c}_{1}}{\mathit{m}_{2}\mathit{c}_{2}}\mathit{\  = \ }\frac{3}{10}$.
+B. $\frac{\mathit{m}_{1}\mathit{c}_{1}}{\mathit{m}_{2}\mathit{c}_{2}}\mathit{\  = \ }\frac{1}{13}$.
+C. $\frac{\mathit{m}_{1}\mathit{c}_{1}}{\mathit{m}_{2}\mathit{c}_{2}}\mathit{\  = \ }\frac{10}{3}$.
+D. $\frac{\mathit{m}_{1}\mathit{c}_{1}}{\mathit{m}_{2}\mathit{c}_{2}}\mathit{\  = \ }\frac{13}{1}$.
+Lời giải: Vật rắn tỏa nhiệt khi giảm từ 150 °C xuống 50 °C, còn nước thu nhiệt khi tăng từ 20 °C đến 50 °C. Cân bằng nhiệt cho $m_{1}c_{1}(150 - 50) = m_{2}c_{2}(50 - 20).$ Suy ra $\frac{m_{1}c_{1}}{m_{2}c_{2}} = \frac{30}{100} = \frac{3}{10}.$
+
+Câu 5. Điều nào sau đây là sai khi nói về chất lỏng?
+*A. Chất lỏng không có thể tích riêng xác định.
+B. Các nguyên tử, phân tử cũng dao động quanh các vị trí cân bằng, nhưng những vị trí cân bằng này không cố định mà di chuyển.
+C. Lực tương tác giữa các phân tử chất lỏng lớn hơn lực tương tác giữa các nguyên tử, phân tử chất khí.
+D. Chất lỏng không có hình dạng riêng mà có hình dạng của phần bình chứa nó.
+Lời giải: Chất lỏng có thể tích riêng xác định và nhận hình dạng của phần bình chứa nó, nên A sai.
+
+Câu 6. Tính chất không phải là của phân tử của vật chất ở thể khí là
+A. chuyển động hỗn loạn.
+B. chuyển động không ngừng.
+C. chuyển động hỗn loạn và không ngừng.
+*D. chuyển động hỗn loạn xung quanh các vị trí cân bằng cố định.
+Lời giải: Các phân tử khí chuyển động hỗn loạn liên tục trong bình. Dao động quanh vị trí cân bằng cố định là đặc trưng của chất rắn.
+
+Câu 7. Thứ tự sắp xếp nhiệt độ của nước nóng, nước nguội, nước lạnh theo thứ tự tăng dần là
+*A. nhiệt độ nước lạnh \< nhiệt độ nước nguội \< nhiệt độ nước nóng.
+B. nhiệt độ nước nguội \< nhiệt độ nước lạnh \< nhiệt độ nước nóng.
+C. nhiệt độ nước lạnh \< nhiệt độ nước nóng \< nhiệt độ nước nguội.
+D. nhiệt độ nước nóng \< nhiệt độ nước nguội \< nhiệt độ nước lạnh.
+Lời giải: Theo thứ tự tăng dần, nước lạnh có nhiệt độ thấp nhất, tiếp đến là nước nguội rồi đến nước nóng.
+
+Câu 8. Quy ước về dấu nào sau đây phù hợp với công thức $\mathit{\Delta U\  = \ A\  + \ Q}$ của nguyên lí I nhiệt động lực học?
+A. Vật nhận công $\mathit{A\  < \ }0$, vật nhận nhiệt $\mathit{Q\  < \ }0$.
+*B. Vật nhận công $\mathit{A\  > \ }0$, vật nhận nhiệt $\mathit{Q\  > \ }0$.
+C. Vật thực hiện công $\mathit{A\  < \ }0$, vật truyền nhiệt $\mathit{Q\  > \ }0$.
+D. Vật thực hiện công $\mathit{A\  > \ }0$, vật truyền nhiệt $\mathit{Q\  < \ }0$.
+Lời giải: Với $\Delta U = A + Q,$ hệ nhận công khi $A > 0$ và nhận nhiệt khi $Q > 0.$
+
+Câu 9. Hình biểu diễn nhiệt kế dùng chất lỏng. Làm thế nào để tăng độ nhạy của nhiệt kế này?
+Hình: de/hinh/thithu-le-hong-phong-nghean-h1.png
+*A. Làm cho ống nhiệt kế hẹp lại.
+B. Khi đo phải hiệu chỉnh cẩn thận.
+C. Làm cho các vạch chia gần nhau hơn.
+D. Làm cho ống nhiệt kế dài hơn.
+Lời giải: Cùng một độ nở thể tích, ống hẹp hơn làm cột chất lỏng di chuyển xa hơn. Vì vậy dễ nhận ra một thay đổi nhiệt độ nhỏ.
+
+Câu 10. Đun nước trong thùng bằng một dây nung nhúng trong nước có công suất $1,2$ kW. Sau $3$ phút nước nóng lên từ $80\mathit{{^\circ}}$C đến $90\mathit{{^\circ}}$C. Sau đó người ta rút dây nung ra khỏi nước thì thấy cứ sau mỗi phút nước trong thùng nguội đi $1,5\mathit{{^\circ}}$C. Coi rằng nhiệt toả ra môi trường một cách đều đặn. Bỏ qua sự hấp thụ nhiệt của thùng. Biết rằng nhiệt dung riêng của nước là $\mathit{c\  = \ }4200$ J/kg.K. Khối lượng nước đựng trong thùng là
+A. $2,55$ kg.
+*B. $3,55$ kg.
+C. $1,55$ kg.
+D. $4,55$ kg.
+Lời giải: Trong 3 phút, phần nhiệt mất ra ngoài tương đương làm nước nguội $3 \cdot 1,5 = 4,5\ \text{ }K.$ Dây nung vừa làm nước nóng thêm 10 K, vừa bù nhiệt thất thoát.
+$Pt = mc(10 + 4,5)\ \  \Rightarrow \ \ m = \frac{1200 \cdot 180}{4200 \cdot 14,5} \approx 3,55\ \text{kg}$
+
+Câu 11. Nội năng của một vật phụ thuộc vào
+A. nhiệt độ, áp suất và khối lượng.
+B. nhiệt độ và áp suất.
+*C. nhiệt độ và thể tích của vật.
+D. nhiệt độ, áp suất và thể tích.
+Lời giải: Xét một vật xác định, nhiệt độ liên quan đến động năng phân tử và thể tích liên quan tới khoảng cách, thế năng tương tác giữa các phân tử.
+
+Câu 12. Tổng khối lượng của một vận động viên trượt tuyết và tấm ván trượt là $75$ kg. Hệ số ma sát giữa tấm ván trượt và mặt băng là $0,2$. Giả sử rằng toàn bộ tuyết bên dưới ván trượt đang ở $0\mathit{{^\circ}}$C và toàn bộ năng lượng sinh ra (dưới dạng nhiệt) do ma sát được lớp tuyết bên dưới ván hấp thụ. Tuyết dính vào ván trượt cho đến khi tan chảy. Cho biết nhiệt nóng chảy riêng của băng là $\mathit{\lambda\  =}$ $330$ kJ/kg. Vận động viên này phải trượt đi quãng đường bao xa để có thể làm tan chảy hết khối lượng $1$ kg băng?
+A. $22$ km.
+*B. $2,2$ km.
+C. $65$ km.
+D. $165$ km.
+Lời giải: Công của lực ma sát chuyển hết thành nhiệt làm tan băng. Lấy $g = 10\ \text{m}\text{/}\text{s}^{2},$ ta có $\mu Mg\ s = m\lambda.$
+$s = \frac{1 \cdot 330000}{0,2 \cdot 75 \cdot 10} = 2200\ \text{ }m = 2,2\ \text{km}$
+
+Câu 13. Điều nào sau đây là sai khi nói về nhiệt nóng chảy?
+A. Nhiệt nóng chảy của vật rắn là nhiệt cung cấp cho vật rắn trong quá trình nóng chảy.
+B. Đơn vị của nhiệt nóng chảy là Jun (J).
+*C. Các chất có khối lượng bằng nhau thì nhiệt nóng chảy như nhau.
+D. Nhiệt nóng chảy tính bằng công thức $\mathit{Q\  = \ \lambda m}$ trong đó $\mathit{\lambda}$ là nhiệt nóng chảy riêng của chất làm vật, $\mathit{m}$ là khối lượng của vật.
+Lời giải: Từ $Q = m\lambda,$ hai chất cùng khối lượng vẫn cần các nhiệt lượng khác nhau nếu nhiệt nóng chảy riêng khác nhau.
+
+Câu 14. Hình bên dưới là các dụng cụ để đo nhiệt dung riêng của nước. Hãy cho biết dụng cụ số (5) là
+Hình: de/hinh/thithu-le-hong-phong-nghean-h2.png
+A. Biến thế nguồn.
+*B. Cân điện tử.
+C. Nhiệt lượng kế.
+D. Nhiệt kế.
+Lời giải: Dụng cụ (5) có đĩa cân và màn hình hiển thị, dùng để đo khối lượng nước.
+
+Câu 15. Nhiệt hóa hơi riêng của nước là $2,3.10^{6}$ J/kg. Câu nào dưới đây là đúng?
+A. Một lượng nước bất kỳ cần thu một nhiệt lượng là $2,3.10^{6}$ J để bay hơi hoàn toàn.
+B. Mỗi kilôgam nước cần thu một lượng nhiệt lượng là $2,3.10^{6}$ J để bay hơi hoàn toàn.
+C. Mỗi kilôgam nước sẽ tỏa ra một lượng nhiệt lượng là $2,3.10^{6}$ J khi bay hơi hoàn toàn ở nhiệt độ sôi.
+*D. Mỗi kilôgam nước cần thu một lượng nhiệt lượng là $2,3.10^{6}$ J để bay hơi hoàn toàn ở nhiệt độ sôi và áp suất chuẩn.
+Lời giải: Phương án D nêu đầy đủ khối lượng 1 kg, quá trình thu nhiệt và điều kiện nước đang ở nhiệt độ sôi ứng với áp suất chuẩn.
+
+Câu 16. Thả đồng thời $0,2$ kg sắt ở $15\mathit{{^\circ}}$C và $450$ g đồng ở nhiệt độ $25\mathit{{^\circ}}$C vào $150$ g nước ở nhiệt độ $80\mathit{{^\circ}}$C. Biết rằng sự hao phí nhiệt vì môi trường là không đáng kể và nhiệt dung riêng của sắt, đồng, nước lần lượt bằng $460$ J/kg.K, $400$ J/kg.K và $4200$ J/kg.K. Khi cân bằng, nhiệt độ của hệ là
+*A. $62,4\mathit{{^\circ}}$C
+B. $40\mathit{{^\circ}}$C
+C. $65\mathit{{^\circ}}$C
+D. $23\mathit{{^\circ}}$C
+Lời giải: Sắt và đồng thu nhiệt, nước tỏa nhiệt. Đổi 450 g và 150 g thành 0,450 kg và 0,150 kg. Với nhiệt độ cân bằng $t,$ ta có
+$0,2 \cdot 460(t - 15) + 0,450 \cdot 400(t - 25) = 0,150 \cdot 4200(80 - t)$
+Suy ra $t = \frac{56280}{902}\ \text{°}\text{C} \approx 62,4\ \text{°}\text{C}.$
+
+Câu 17. Khi khoảng cách giữa các phân tử rất nhỏ, thì giữa các phân tử
+A. chỉ có lực hút.
+B. chỉ có lực đẩy.
+*C. có cả lực hút và lực đẩy, nhưng lực đẩy lớn hơn lực hút.
+D. có cả lực hút và lực đẩy, nhưng lực đẩy nhỏ hơn lực hút.
+Lời giải: Giữa các phân tử có thành phần hút và đẩy. Khi chúng ở rất gần nhau, lực đẩy chiếm ưu thế.
+
+Câu 18. Trường hợp nào dưới đây làm biến đổi nội năng không do thực hiện công?
+A. Khuấy nước.
+B. Đóng đinh.
+*C. Nung sắt trong lò.
+D. Mài dao, kéo.
+Lời giải: Khi nung sắt, năng lượng truyền từ lò sang sắt do chênh lệch nhiệt độ, tức truyền nhiệt.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhiệt lượng kế bằng đồng thau khối lượng $128$ gam chứa $210$ gam nước ở nhiệt độ $8,4\mathit{{^\circ}}$C. Người ta thả một miếng kim loại khối lượng $192$ gam đã nung nóng tới $100\mathit{{^\circ}}$C vào nhiệt lượng kế. Nhiệt độ khi bắt đầu có sự cân bằng nhiệt là $21,5\mathit{{^\circ}}$C. Cho nhiệt dung riêng của nước là $4,18.10^{3}$ J/kg.K, của đồng thau là $0,128.10^{3}$ J/kg.K. Bỏ qua hao phí nhiệt ra môi trường ngoài.
+a) Khi thả miếng kim loại vào nhiệt lượng kế thì miếng kim loại toả nhiệt. (Đ)
+b) Khi thả miếng kim loại vào nhiệt lượng kế thì nhiệt lượng kế và nước thu nhiệt. (Đ)
+c) Phương trình cân bằng nhiệt của hệ là $\mathit{Q}_{\mathit{thu}}\mathit{\  = \ }\mathit{Q}_{\mathit{tỏa}}\mathit{\  \Leftrightarrow \ }\mathit{Q}_{\mathit{thu}\text{đ}\mathit{ồng}}\mathit{\  + \ }\mathit{Q}_{\mathit{thunước}}\mathit{\  = \ }\mathit{Q}_{\mathit{tỏakimloại}}$. (Đ)
+d) Nhiệt dung riêng của chất làm miếng kim loại là $777,2$ J/kg.K. (Đ)
+Lời giải: a) Đúng: Miếng kim loại nguội từ 100 °C xuống 21,5 °C nên tỏa nhiệt.
+b) Đúng: Nước và nhiệt lượng kế nóng lên từ 8,4 °C đến 21,5 °C nên đều thu nhiệt.
+c) Đúng: Bỏ qua hao phí nên nhiệt lượng kim loại tỏa ra bằng tổng nhiệt lượng nước và nhiệt lượng kế thu vào.
+d) Đúng: Đổi các khối lượng sang kg. Từ cân bằng nhiệt, $c = \frac{(0,128 \cdot 128 + 0,210 \cdot 4180)(21,5 - 8,4)}{0,192(100 - 21,5)} \approx 777,2\ \text{J}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)}.$
+
+Câu 2. Bảng sau đây ghi sự thay đổi nhiệt độ của không khí theo thời gian dựa trên số liệu của một trạm khí tượng ở Hà Nội ghi được vào một ngày mùa đông:
+a) Nhiệt độ lúc 10 giờ là $18\mathit{{^\circ}}$C. (Đ)
+b) Nhiệt độ thấp nhất trong ngày là vào lúc 4 giờ. (S)
+c) Nhiệt độ cao nhất trong ngày là vào lúc 16 giờ. (Đ)
+d) Độ chênh lệch nhiệt độ trong ngày lớn nhất là $6\mathit{{^\circ}}$C. (S)
+Lời giải: a) Đúng: Tại cột 10 giờ, bảng ghi 18 °C.
+b) Sai: Trong các thời điểm đo, thấp nhất là 12 °C lúc 22 giờ. Lúc 4 giờ nhiệt độ là 13 °C.
+c) Đúng: Trong các số liệu, cao nhất là 20 °C lúc 16 giờ.
+d) Sai: Chênh lệch giữa cao nhất và thấp nhất theo bảng là $20 - 12 = 8\ \text{°}\text{C}.$
+
+Câu 3. Khi cung cấp nhiệt lượng $2$ J cho khí trong xilanh đặt nằm ngang trong chân không, khí nở ra đẩy pittông di chuyển đều đi được $5$ cm. Cho lực ma sát giữa pittông và xilanh là $10$ N.
+a) Quá trình trên hệ nhận nhiệt lượng nên $\mathit{Q\  > \ }0$. (Đ)
+b) Độ lớn của công chất khí thực hiện để pittông chuyển động đều là $5$ J. (S)
+c) Quá trình trên khí thực hiện công nên $\mathit{A\  < \ }0$. (Đ)
+d) Độ biến thiên nội năng của khí là $15$ J. (S)
+Lời giải: a) Đúng: Khí nhận nhiệt lượng 2 J nên $Q = + 2\ \text{ }J.$
+b) Sai: Pittông chuyển động đều trong chân không nên lực khí tác dụng cân bằng ma sát. Công có độ lớn $10 \cdot 0,05 = 0,5\ \text{ }J.$
+c) Đúng: Khí nở ra và đẩy pittông nên công mà khí nhận có dấu âm, $A = - 0,5\ \text{ }J.$
+d) Sai: Theo nguyên lí I, $\Delta U = Q + A = 2 - 0,5 = 1,5\ \text{ }J.$
+
+Câu 4. Một động cơ thực hiện công $500$ J khi nhận được từ nguồn nóng nhiệt lượng là $1000$ J.
+a) Hiệu suất của động cơ nhiệt $50\mathit{\%}$. (Đ)
+b) Nhiệt độ của nguồn lạnh là $250$ K. (S)
+c) Nguồn lạnh có nhiệt lượng là $500$ J. (Đ)
+d) Tỉ số nhiệt lượng của nguồn nóng và công động cơ thực hiện là $\frac{1}{2}$. (S)
+Lời giải: a) Đúng: Hiệu suất là $H = A/Q_{\text{nóng}} = 500/1000 = 0,5 = 50\%.$
+b) Sai: Đề chỉ cho công và nhiệt lượng nhận vào nên không xác định được nhiệt độ nguồn lạnh.
+c) Đúng: Nhiệt lượng nguồn lạnh nhận là $Q_{\text{lạnh}} = Q_{\text{nóng}} - A = 1000 - 500 = 500\ \text{ }J.$
+d) Sai: Theo đúng thứ tự nêu trong ý d, $Q_{\text{nóng}}/A = 1000/500 = 2.$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Để xác định nhiệt hóa hơi của nước người ta làm thí nghiệm sau. Đưa $10$ gam hơi nước ở $100\mathit{{^\circ}}$C vào một nhiệt lượng kế chứa $290$ gam nước ở $20\mathit{{^\circ}}$C. Nhiệt độ cuối của hệ là $40\mathit{{^\circ}}$C, biết nhiệt dung của nhiệt lượng kế là $46$ J/K, nhiệt dung riêng của nước là $4,18$ J/g.K. Nhiệt hóa hơi của nước là bao nhiêu MJ/kg (làm tròn đến 2 chữ số thập phân)?
+Đáp án: 2,27
+Lời giải: Mười gam hơi tỏa nhiệt khi ngưng tụ, rồi phần nước ngưng nguội từ 100 °C đến 40 °C. Nước ban đầu và nhiệt lượng kế đều nóng lên 20 K.
+$0,010L + 10 \cdot 4,18(100 - 40) = (290 \cdot 4,18 + 46)(40 - 20)$
+Suy ra $L = 2265600\ \text{J}\text{/}\text{kg} \approx 2,27\ \text{MJ}\text{/}\text{kg}.$
+Đáp số: 2,27 MJ/kg.
+
+Câu 2. Một cốc nhôm có khối lượng $100$ gam chứa $300$ gam nước ở nhiệt độ $20\mathit{{^\circ}}$C. Người ta thả vào cốc nước một thìa đồng khối lượng $75$ gam vừa rút ra từ nồi nước sôi $100\mathit{{^\circ}}$C. Xác định nhiệt độ của nước trong cốc khi có sự cân bằng nhiệt (theo đơn v$\mathit{ị{^\circ}}$C và làm tròn kết quả đến chữ số hàng phần mười)? Bỏ qua các hao phí nhiệt ra ngoài. Lấy $\mathit{c}_{\mathit{Al}}\mathit{\  = \ }880$ J/kg.K, $\mathit{c}_{\mathit{Cu}}\mathit{\  = \ }380$ J/kg.K, $\mathit{c}_{\mathit{H}2\mathit{O}}\mathit{\  = \ }4190$ J/kg.K.
+Đáp án: 21,7
+Lời giải: Thìa đồng tỏa nhiệt, cốc nhôm và nước cùng thu nhiệt. Đổi khối lượng sang kg, phương trình cân bằng nhiệt là
+$0,075 \cdot 380(100 - t) = (0,100 \cdot 880 + 0,300 \cdot 4190)(t - 20)$
+Suy ra $t \approx 21,66\ \text{°}\text{C},$ làm tròn thành 21,7 °C.
+Đáp số: 21,7 °C.
+
+Câu 3. Một động cơ nhiệt lý tưởng hoạt động giữa hai nguồn nhiệt $100\mathit{{^\circ}}$C và $25,4\mathit{{^\circ}}$C, thực hiện công $2$ kJ. Nhiệt lượng mà động cơ truyền cho nguồn lạnh là bao nhiêu kJ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 8
+Lời giải: Động cơ lí tưởng có $\frac{Q_{\text{lạnh}}}{Q_{\text{nóng}}} = \frac{T_{\text{lạnh}}}{T_{\text{nóng}}}.$ Đổi hai nhiệt độ thành 298,55 K và 373,15 K. Từ $A = Q_{\text{nóng}} - Q_{\text{lạnh}},$ suy ra
+$Q_{\text{lạnh}} = \frac{{AT}_{\text{lạnh}}}{T_{\text{nóng}} - T_{\text{lạnh}}} = \frac{2 \cdot 298,55}{373,15 - 298,55}\ \text{kJ} \approx 8,00\ \text{kJ}$
+Đáp số: 8 kJ.
+
+Câu 4. Biết nhôm có nhiệt dung riêng $\mathit{c\  = \ }896$ J/kg.K và nhiệt nóng chảy $\mathit{\lambda\  = \ }39.10^{4}$ J/kg. Nhiệt lượng cần cung cấp cho miếng nhôm khối lượng $\mathit{m\  = \ }100$ gam ở nhiệt độ $\mathit{t}_{1}\mathit{\  = \ }20\mathit{{^\circ}}$C, để nó hóa lỏng hoàn toàn ở nhiệt độ $\mathit{t}_{2}\mathit{\  = \ }658\mathit{{^\circ}}$C là bao nhiêu kJ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 96,2
+Lời giải: Miếng nhôm tăng nhiệt độ đến 658 °C rồi mới nóng chảy. Với $m = 0,100\ \text{kg},$
+$Q = mc(t_{2} - t_{1}) + m\lambda = 0,100 \cdot 896(658 - 20) + 0,100 \cdot 39 \cdot 10^{4} = 96164,8\ \text{ }J$
+Đáp số: 96,2 kJ.
+
+Câu 5. Tính nhiệt lượng cần thiết (theo đơn vị MJ và làm tròn đến hai chữ số thập phân) để đun $5$ kg nước từ $15\mathit{{^\circ}}$C đến $100\mathit{{^\circ}}$C trong một cái thùng bằng sắt có khối lượng $1,5$ kg. Biết nhiệt dung riêng của nước là $4200$ J/kg.K, của sắt là $460$ J/kg.K.
+Đáp án: 1,84
+Lời giải: Nước và thùng sắt đều nóng thêm 85 K. Nhiệt lượng tổng cộng là
+$Q = (m_{\text{ }n}c_{\text{ }n} + m_{\text{ }s}c_{\text{ }s})\Delta t = (5 \cdot 4200 + 1,5 \cdot 460)(100 - 15) = 1843650\ \text{ }J$
+Đáp số: 1,84 MJ.
+
+Câu 6. Tính nhiệt lượng một khối nhôm (theo đơn vị MJ và làm tròn đến 2 chữ số thập phân) nặng $5$ kg ở $200\mathit{{^\circ}}$C tỏa ra để hạ xuống $37\mathit{{^\circ}}$C. Biết muốn $1$ kg nhôm tăng lên $1\mathit{{^\circ}}$C thì ta cần cung cấp cho nó một nhiệt lượng là $0,9$ kJ.
+Đáp án: 0,73
+Lời giải: Với $c = 0,9\ \text{kJ}\text{/}\text{(}\text{kg}\text{·}\text{K}\text{)},$ nhiệt tỏa ra là $Q = mc(200 - 37) = 5 \cdot 0,9 \cdot 163 = 733,5\ \text{kJ} = 0,7335\ \text{MJ}.$
+Đáp số: 0,73 MJ.
+**--- HẾT ---**
