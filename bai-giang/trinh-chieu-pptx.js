@@ -1792,7 +1792,11 @@
         var goc = (parseFloat(t.style.fontSize) || 1.8 * 4 / 3) * 10 * heSo, pt = goc * 3 / 4;
         var muon = Math.max(pt, pt >= 28 ? 31 : 28);
         // Chỉ phóng chữ trong khung chữ (bảng của PowerPoint giữ cỡ gốc để không vỡ cột); vuaChu() lùi dần về cỡ gốc nếu khung chật.
-        if (muon > pt && p.closest(".ppt-chu") && !p.closest(".trong-o")) { t._gocEm = goc / 10 / heSo; t._mucEm = muon * 4 / 3 / 10 / heSo; t.style.fontSize = t._mucEm + "em"; }
+        if (muon > pt && p.closest(".ppt-chu")) {
+          t._gocEm = goc / 10 / heSo; t._mucEm = muon * 4 / 3 / 10 / heSo;
+          // Ô trong bảng: giữ cỡ gốc ở đây, vuaBang() thử phóng sau khi đo bảng.
+          if (!p.closest(".trong-o")) t.style.fontSize = t._mucEm + "em";
+        }
       }
       o.appendChild(t);
       // Tiếng Anh là chủ đạo: đặt bản tiếng Anh lên trước, tiếng Việt của slide xuống dưới để giải nghĩa.
@@ -1807,9 +1811,10 @@
   // Thu nhỏ chữ khi bản tiếng Anh dài hơn khung (so với bản tiếng Việt gốc).
   function vuaChu(trang) {
     if (!trang || !trang.isConnected) return;
-    var ds = Array.prototype.slice.call(trang.querySelectorAll(".ppt-chu.co-dich"));
-    if (!ds.length) return;
     var chuTo = document.body.classList.contains("chu-to");
+    var ds = Array.prototype.slice.call(trang.querySelectorAll(".ppt-chu.co-dich")).filter(function (o) { return !chuTo || !o.classList.contains("trong-o"); });
+    if (chuTo) vuaBang(trang);
+    if (!ds.length) return;
     ds.forEach(function (o) { var t = o.firstChild; t.style.fontSize = t._co + "px"; o.classList.remove("vi-nho", "tran", "nho", "noi-rong"); traKhung(o); });
     trang.classList.add("do-vi");
     var goc = ds.map(function (o) { var t = o.firstChild; return { h: t.scrollHeight, w: t.scrollWidth }; });
@@ -1858,6 +1863,48 @@
         t.style.fontSize = (t._co * tl) + "px";
         if (tl < 0.4) break;
       }
+    });
+  }
+  // Chữ to trong bảng PowerPoint: phóng tiếng Anh trong mọi ô tới cỡ lớn nhất mà không ô nào phải ngắt giữa từ
+  // và bảng không lấn xuống hình bên dưới; không được thì giữ cỡ gốc.
+  function vuaBang(trang) {
+    Array.prototype.forEach.call(trang.querySelectorAll(".ppt-bang"), function (tbl) {
+      var o = Array.prototype.slice.call(tbl.querySelectorAll(".ppt-chu.trong-o.co-dich"));
+      var noi = Array.prototype.slice.call(tbl.querySelectorAll(".dich-noi")).filter(function (x) { return x._mucEm; });
+      o.forEach(function (c) { c.classList.remove("vi-nho", "nho"); });
+      if (!noi.length) return;
+      var dat = function (k) { noi.forEach(function (x) { x.style.fontSize = (x._gocEm + (x._mucEm - x._gocEm) * k) + "em"; }); };
+      dat(0);
+      var cao0 = tbl.offsetHeight, choCao = cao0, d = tbl.closest(".ppt-dong");
+      if (d && d._hop && d.parentElement === trang) {
+        var b0 = d._hop, day = trang.offsetHeight - 6, duoi = b0.y + Math.max(b0.h, cao0);
+        Array.prototype.forEach.call(trang.children, function (e) {
+          if (e === d || !e._hop || !e.classList.contains("ppt-dong")) return;
+          var b = e._hopNay || e._hop;
+          if (b.w < 2 || b.h < 2) return;
+          var chua = b.x <= b0.x + 1 && b.y <= b0.y + 1 && b.x + b.w >= b0.x + b0.w - 1 && b.y + b.h >= duoi - 1;
+          if (!chua && b.x < b0.x + b0.w && b0.x < b.x + b.w && b.y >= duoi - 1) day = Math.min(day, b.y - 6);
+        });
+        choCao = Math.max(cao0, day - b0.y);
+      }
+      var vua = function () {
+        tbl.classList.add("do-tu");
+        var ok = tbl.offsetHeight <= choCao + 1 && Array.prototype.every.call(tbl.querySelectorAll("td"), function (td) { return td.scrollWidth <= td.clientWidth + 1; });
+        tbl.classList.remove("do-tu");
+        return ok;
+      };
+      var buoc = [1, 0.8, 0.6, 0.4, 0.2], xong = false;
+      [false, true].some(function (viNho) {
+        o.forEach(function (c) { c.classList.toggle("vi-nho", viNho); });
+        for (var j = 0; j < buoc.length; j++) { dat(buoc[j]); if (vua()) { xong = true; return true; } }
+        return false;
+      });
+      if (!xong) { o.forEach(function (c) { c.classList.remove("vi-nho"); }); dat(0); }
+      o.forEach(function (c) {
+        var nhoNhat = Infinity;
+        c.querySelectorAll(".dich-noi").forEach(function (x) { if (x.offsetParent) nhoNhat = Math.min(nhoNhat, parseFloat(getComputedStyle(x).fontSize)); });
+        if (nhoNhat < 26 * 4 / 3 - 0.5) { c.classList.add("nho"); c._lyDoNho = "bang pt" + Math.round(nhoNhat * 0.75); }
+      });
     });
   }
   function traKhung(o) {
