@@ -1,7 +1,7 @@
 VẬT LÍ 11 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 9 (năm học 2026 - 2027)
 Thời gian: 45
 
-PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 18. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 Câu 1. Sóng cơ học không truyền được trong môi trường
 A. không khí.
 *B. chân không.
@@ -129,7 +129,7 @@ C. 2 : 4 : 6 : …
 *D. 1 : 3 : 5 : …
 Lời giải: $l = (2k + 1)\dfrac{\lambda}{4}$ nên các chiều dài lần lượt là $\dfrac{\lambda}{4}, \dfrac{3\lambda}{4}, \dfrac{5\lambda}{4}, \ldots$, tỉ lệ 1 : 3 : 5 : …
 
-PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một vật dao động điều hòa với biên độ 10 cm, tần số 2 Hz.
 a) Động năng của vật biến thiên tuần hoàn với tần số 4 Hz. (Đ)
 b) Khi động năng bằng 3 lần thế năng, vật cách vị trí cân bằng 5 cm. (Đ)
@@ -172,7 +172,7 @@ b) Đúng: Đếm trên hình.
 c) Đúng: $\lambda = \dfrac{12}{30} = 0{,}4$ m.
 d) Sai: $\ell = 5\dfrac{\lambda}{4} = 0{,}5$ m.
 
-PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6.
+PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một con lắc lò xo gồm lò xo có độ cứng k = 100 N/m, vật nặng có khối lượng m = 200 g, dao động điều hoà với biên độ A = 5 cm. Tốc độ của vật khi ở vị trí cân bằng là bao nhiêu mét/giây? (Làm tròn đến 2 số thập phân)
 Đáp án: 1,12
 Lời giải: $v_{max} = \sqrt{\dfrac{k}{m}}A = \sqrt{500} \cdot 0{,}05 \approx 1{,}12$ m/s.

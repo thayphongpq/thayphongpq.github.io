@@ -1,7 +1,7 @@
 VẬT LÍ 11 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 10 (năm học 2026 - 2027)
 Thời gian: 45
 
-PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 18. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
 Câu 1. Quãng đường mà sóng truyền được trong một chu kì gọi là
 A. biên độ sóng.
 B. tần số sóng.
@@ -130,7 +130,7 @@ C. không đổi.
 D. bằng không.
 Lời giải: $l_2 - l_1 = \dfrac{\lambda}{2} = \dfrac{v}{2f}$; $f$ không đổi, $v$ tăng nên khoảng cách này tăng.
 
-PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một con lắc lò xo có k = 50 N/m, vật nặng 500 g dao động điều hòa với biên độ 6 cm.
 a) Cơ năng của con lắc tỉ lệ thuận với bình phương biên độ dao động. (Đ)
 b) Tần số góc của dao động là 10 rad/s. (Đ)
@@ -171,7 +171,7 @@ b) Đúng: Các điểm trong cùng một bó dao động cùng pha.
 c) Sai: Hai bó liền kề dao động ngược pha.
 d) Đúng: $\ell = 3\dfrac{\lambda}{2} \Rightarrow \lambda = 0{,}8$ m; $v = \dfrac{\lambda}{T} = \dfrac{0{,}8}{0{,}02} = 40$ m/s.
 
-PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6.
+PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một con lắc lò xo có độ cứng 80 N/m dao động điều hòa với biên độ 5 cm. Cơ năng của con lắc là bao nhiêu jun?
 Đáp án: 0,1
 Lời giải: $W = \dfrac{1}{2} \cdot 80 \cdot 0{,}05^2 = 0{,}1$ J.
