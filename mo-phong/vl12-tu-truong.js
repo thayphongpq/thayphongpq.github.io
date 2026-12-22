@@ -46,20 +46,25 @@
     c.strokeStyle = "rgba(42,93,143,.75)"; c.lineWidth = 1.6;
     let dau0 = [];
     if (s.che === "day") { const r = [1, 2, 3, 4, 5, 6]; dau0 = r.map(function (v) { return [v, 0]; }); }
-    else if (s.che === "ong") { for (let i = 0; i < 7; i++) dau0.push([0, -1.2 + i * 0.4]); dau0.push([0, 2.1], [0, 2.8], [0, -2.1], [0, -2.8]); }
+    else if (s.che === "ong") { [-1.0, -0.6, -0.25, 0.25, 0.6, 1.0].forEach(function (y) { dau0.push([0, y]); }); }
     else { const c0 = s.dao ? -1 : 1; for (let i = 0; i < 14; i++) { const g = (i + 0.5) / 14 * 2 * Math.PI; dau0.push([3 * c0 + 0.25 * Math.cos(g), 0.25 * Math.sin(g)]); } }
-    dau0.forEach(function (p0) {
-      let x = p0[0], y = p0[1]; const h = 0.05, diem = [[x, y]];
+    function di(p0, chieu) { // lần theo đường sức; trả về [các điểm, có khép kín không]
+      let x = p0[0], y = p0[1]; const h = 0.05 * chieu, diem = [[x, y]];
       for (let n = 0; n < 3000; n++) {
         let b = B(x, y, s), m = Math.hypot(b[0], b[1]); if (!m) break;
         const x1 = x + h * b[0] / m / 2, y1 = y + h * b[1] / m / 2; b = B(x1, y1, s); m = Math.hypot(b[0], b[1]); if (!m) break;
         x += h * b[0] / m; y += h * b[1] / m; diem.push([x, y]);
-        if (Math.abs(x) > 9 || Math.abs(y) > 6) break;
-        if (s.che === "nam" && Math.hypot(x + 3 * (s.dao ? -1 : 1), y) < 0.2) break;
-        if (s.che !== "nam" && n > 60 && Math.hypot(x - p0[0], y - p0[1]) < 0.06) { diem.push(p0); break; }
+        if (Math.abs(x) > 9 || Math.abs(y) > 6) return [diem, false];
+        if (s.che === "nam" && Math.hypot(x + 3 * (s.dao ? -1 : 1), y) < 0.2) return [diem, false];
+        if (s.che !== "nam" && n > 60 && Math.hypot(x - p0[0], y - p0[1]) < 0.06) { diem.push(p0); return [diem, true]; }
       }
+      return [diem, false];
+    }
+    dau0.forEach(function (p0) {
+      const t = di(p0, 1); let diem = t[0];
+      if (!t[1] && s.che !== "nam") diem = di(p0, -1)[0].reverse().concat(diem.slice(1));
       c.beginPath(); diem.forEach(function (p, i) { if (i) c.lineTo(PX(p[0]), PY(p[1])); else c.moveTo(PX(p[0]), PY(p[1])); }); c.stroke();
-      const g = diem[Math.floor(diem.length * 0.37)]; if (g) { const b = B(g[0], g[1], s); muiTen(c, PX(g[0]), PY(g[1]), Math.atan2(b[1], b[0]), "#2a5d8f"); }
+      const g = diem[Math.floor(diem.length * (t[1] ? 0.37 : 0.5))]; if (g) { const b = B(g[0], g[1], s); muiTen(c, PX(g[0]), PY(g[1]), Math.atan2(b[1], b[0]), "#2a5d8f"); }
     });
     c.lineWidth = 1;
   }
