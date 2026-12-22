@@ -481,7 +481,7 @@
   /* ---------- Chuyển slide, ngôn ngữ, đồng bộ hai cửa sổ ---------- */
   var hienTai = 0, ngu = lay("ngu") || "song", dk = null, cauDangChieu = null;
   var kenh = "BroadcastChannel" in window ? new BroadcastChannel(KHOA) : null;
-  function gui() { if (kenh) kenh.postMessage({ s: hienTai, b: dk ? dk.buoc : 0, t: slides[hienTai]._trang || 0, ngu: ngu, cau: cauDangChieu }); }
+  function gui() { if (kenh) kenh.postMessage({ s: hienTai, b: dk ? dk.buoc : 0, t: slides[hienTai]._trang || 0, r: slides[hienTai]._mo || 0, ngu: ngu, cau: cauDangChieu }); }
   if (kenh) kenh.onmessage = function (e) {
     var d = e.data || {};
     if (d.hoi) {
@@ -491,10 +491,11 @@
     }
     if (typeof d.ngu === "string" && d.ngu !== ngu) datNgu(d.ngu, true);
     if (typeof d.s === "number" && d.s !== hienTai) den(d.s, true, d.b);
-    if (typeof d.t === "number" && slides[hienTai]._soTrang > 1 && d.t !== slides[hienTai]._trang) hienTrang(slides[hienTai], d.t);
+    if (typeof d.t === "number" && slides[hienTai]._soTrang > 1 && d.t !== slides[hienTai]._trang) { hienTrang(slides[hienTai], d.t); datMo(slides[hienTai], typeof d.r === "number" ? d.r : 0); capNhatSo(); }
     else if (dk && typeof d.b === "number" && d.b !== dk.buoc) {
       if (d.b === dk.buoc + 1) dk.tien(); else dk.denBuoc(d.b);
     }
+    if (typeof d.r === "number" && slides[hienTai]._tp && d.r !== slides[hienTai]._mo) { datMo(slides[hienTai], d.r); capNhatSo(); }
     if ("cau" in d) chieuCau(d.cau ? d.cau[0] : null, d.cau ? d.cau[1] : null, true, d.cau ? d.cau[2] : false);
     if (d.tc && troChoi[d.tc[0]]) troChoi[d.tc[0]].lam(d.tc[1], true);
     if (d.tcChung && window.TRO_CHOI) window.TRO_CHOI.lamChung(d.tcChung);
@@ -503,8 +504,41 @@
       d.tcDat.forEach(function (x, i) { if (x && troChoi[i]) troChoi[i].lam(["dat", x], true); });
     }
   };
+  /* ---------- Hiện từng phần theo cú bấm ----------
+     Bật cho cả bài bằng BG.hienTungPhan = true; từng slide có thể ghi hien: "tung" (hiện từng ý) hoặc "ca" (hiện cả slide).
+     Mặc định khi đã bật: hiện cả với bìa, Mục tiêu, Từ vựng, Năng lực số, Cảm ơn, slide chỉ có một bảng, slide có trò chơi
+     hoặc thí nghiệm/mô phỏng, slide chỉ có một ý; các slide khác hiện từng ý: mỗi đoạn, bảng, khối mã, câu hỏi là một ý,
+     mỗi dòng của danh sách và của khung Ghi nhớ là một ý. Bấm tới hiện thêm một ý, hết ý mới sang slide sau; bấm lùi ẩn ý vừa hiện. */
+  function coTungPhan(i) {
+    var s = BG.slides[i] || {};
+    if (s.hien === "tung") return true;
+    if (s.hien === "ca" || !BG.hienTungPhan || s.ppt || s.bia || !s.khoi || !s.khoi.length) return false;
+    if (/^(Mục tiêu|Từ vựng|Năng lực số)/.test((s.hd && s.hd.vi) || "")) return false;
+    if (s.khoi.some(function (k) { return k.troChoi || k.thiNghiem; })) return false;
+    if (s.khoi.length === 1 && (s.khoi[0].bang || s.khoi[0].p || s.khoi[0].ma)) return false;
+    return true;
+  }
+  function donVi(e) { // mỗi ý là một nhóm phần tử (khối mã hai thứ tiếng tính là một ý)
+    var ra = [];
+    thanCon(e).forEach(function (c) {
+      if (c.classList.contains("an-trang")) return;
+      if (c.classList.contains("ma-vi") && ra.length) { ra[ra.length - 1].push(c); return; }
+      if (/^(UL|OL)$/.test(c.tagName)) Array.prototype.forEach.call(c.children, function (li) { ra.push([li]); });
+      else if (c.classList.contains("ghi-nho") && c.querySelector("ul")) Array.prototype.forEach.call(c.querySelector("ul").children, function (li) { ra.push([li]); });
+      else ra.push([c]);
+    });
+    return ra;
+  }
+  function datMo(e, n) {
+    if (!e || !e._tp) return;
+    var u = donVi(e); n = Math.max(0, Math.min(u.length, n));
+    e.querySelectorAll(".an-buoc").forEach(function (x) { x.classList.remove("an-buoc"); });
+    u.forEach(function (nhom, j) { nhom.forEach(function (x) { x.classList.add("buoc"); if (j >= n) x.classList.add("an-buoc"); }); });
+    e._mo = n; e._soMo = u.length;
+  }
   function capNhatSo() {
     var e0 = slides[hienTai], phu = dk && dk.soBuoc ? " · bước " + dk.buoc + "/" + dk.soBuoc : e0._soTrang > 1 ? " · phần " + (e0._trang + 1) + "/" + e0._soTrang : "";
+    if (e0._tp && e0._soMo) phu += " · ý " + e0._mo + "/" + e0._soMo;
     document.querySelector(".duoi .so").textContent = (hienTai + 1) + " / " + slides.length + phu;
   }
   // buoc: số bước hiệu ứng cần hiện sẵn (true = hiện hết, dùng khi lùi về slide trước)
@@ -526,7 +560,11 @@
     document.querySelector(".duoi .tien-do i").style.width = (100 * (i + 1) / slides.length) + "%";
     dungDoc();
     dungGiang(s);
-    if (!s.ppt) { vuaSlide(slides[i]); if (buoc === true && slides[i]._soTrang > 1) hienTrang(slides[i], slides[i]._soTrang - 1); capNhatSo(); }
+    if (!s.ppt) {
+      vuaSlide(slides[i]); if (buoc === true && slides[i]._soTrang > 1) hienTrang(slides[i], slides[i]._soTrang - 1);
+      slides[i]._tp = coTungPhan(i); if (slides[i]._tp) datMo(slides[i], buoc === true ? 1e9 : 0);
+      capNhatSo();
+    }
     san.scrollTop = 0;
     if (!mayChieu) luu("slide", String(i));
     if (!khongGui) gui();
@@ -691,7 +729,7 @@
     thanCon(e).forEach(function (c) { c.classList.toggle("an-trang", c._phan !== e._trang); });
     if (e === slides[hienTai]) { san.scrollTop = 0; capNhatSo(); }
   }
-  function vuaLai() { var e = slides[hienTai]; if (e && !BG.slides[hienTai].ppt) { var k = e._trang || 0; vuaSlide(e); if (k) hienTrang(e, k); capNhatSo(); } }
+  function vuaLai() { var e = slides[hienTai]; if (e && !BG.slides[hienTai].ppt) { var k = e._trang || 0, m = e._mo || 0; vuaSlide(e); if (k) hienTrang(e, k); if (e._tp) datMo(e, m); capNhatSo(); } }
   window.addEventListener("resize", vuaLai);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(vuaLai);
   document.addEventListener("load", function (ev) { // ảnh trong slide đang chiếu vừa tải xong: đo lại
@@ -745,13 +783,15 @@
   function tien() {
     if (dk && dk.tien()) { capNhatSo(); gui(); return; }
     var e = slides[hienTai];
-    if (e._soTrang > 1 && e._trang < e._soTrang - 1) { hienTrang(e, e._trang + 1); gui(); return; }
+    if (e._tp && e._mo < e._soMo) { datMo(e, e._mo + 1); capNhatSo(); gui(); return; }
+    if (e._soTrang > 1 && e._trang < e._soTrang - 1) { hienTrang(e, e._trang + 1); datMo(e, 0); capNhatSo(); gui(); return; }
     if (hienTai < slides.length - 1) den(hienTai + 1);
   }
   function lui() {
     if (dk && dk.lui()) { capNhatSo(); gui(); return; }
     var e = slides[hienTai];
-    if (e._soTrang > 1 && e._trang > 0) { hienTrang(e, e._trang - 1); gui(); return; }
+    if (e._tp && e._mo > 0) { datMo(e, e._mo - 1); capNhatSo(); gui(); return; }
+    if (e._soTrang > 1 && e._trang > 0) { hienTrang(e, e._trang - 1); datMo(e, 1e9); capNhatSo(); gui(); return; }
     if (hienTai > 0) den(hienTai - 1, false, true);
   }
   function chuyenTuLienKet(d) {

@@ -381,6 +381,9 @@ body.chu-to .hoi .phan-hoi { margin-top: .15em; min-height: 0; }
 body.chu-to .slide .nhan-them { top: .3em; right: 4.2em; font-size: .45em; }
 /* Slide dài được chia thành phần (trang con): chỉ hiện phần đang chiếu. */
 .slide > .an-trang { display: none !important; }
+/* Hiện từng phần: ý chưa bấm tới vẫn giữ chỗ (không làm xô lệch slide) */
+.slide .buoc { transition: opacity .3s ease; }
+.slide .an-buoc { visibility: hidden; opacity: 0; }
 
 /* Trò chơi quá cao (chữ to): bảng điểm gọn một dòng, thu ô chữ/thẻ theo --tc; lời dẫn giữ cỡ */
 body.chu-to .slide.gon .bang-diem { font-size: calc(.8em * var(--tc, 1)); margin-bottom: .3em; }

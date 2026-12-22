@@ -5,6 +5,7 @@
    Bài cũ tin10-bai19 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
  "ma": "tin10-bai19-moi",
+ "hienTungPhan": true,
  "tieuDe": {
   "vi": "Bài 19. Câu lệnh rẽ nhánh if (khung Góc Lý Tin)",
   "en": "Lesson 19. The if statement (branching) (Góc Lý Tin format)"
