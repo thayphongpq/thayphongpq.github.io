@@ -1143,9 +1143,15 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "x = 10\ny = x**2 - 1\nx = x/2 + y",
+      "en": "x = 10\ny = x**2 - 1\nx = x/2 + y"
+     }
+    },
+    {
      "p": {
-      "vi": "x = 10  ⏎  y = x**2 − 1  ⏎  x = x/2 + y. Sau ba lệnh, x và y bằng bao nhiêu?",
-      "en": "x = 10  ⏎  y = x**2 − 1  ⏎  x = x/2 + y. After these three lines, what are x and y?"
+      "vi": "Sau ba lệnh, x và y bằng bao nhiêu?",
+      "en": "After these three lines, what are x and y?"
      }
     },
     {
@@ -1535,9 +1541,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "dai = 105  ⏎  rong = 68  ⏎  chu_vi = 2 * (dai + rong)  ⏎  dien_tich = dai * rong  ⏎  print(chu_vi, dien_tich)",
-      "en": "length = 105  ⏎  width = 68  ⏎  perimeter = 2 * (length + width)  ⏎  area = length * width  ⏎  print(perimeter, area)"
+     "ma": {
+      "vi": "dai = 105\nrong = 68\nchu_vi = 2 * (dai + rong)\ndien_tich = dai * rong\nprint(chu_vi, dien_tich)",
+      "en": "length = 105\nwidth = 68\nperimeter = 2 * (length + width)\narea = length * width\nprint(perimeter, area)"
      }
     },
     {
@@ -1560,7 +1566,7 @@ window.BAI_GIANG = {
      "Tên biến rõ nghĩa giúp mã dễ đọc."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1575,8 +1581,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: tính chu vi hình tròn bán kính R. Chatbot viết: R = 4.5  ⏎  chu vi = 2 * R * 3.14  ⏎  print(chu vi).",
-      "en": "Task: work out the circumference for radius R. A chatbot writes: R = 4.5  ⏎  chu vi = 2 * R * 3.14  ⏎  print(chu vi)."
+      "vi": "Yêu cầu: tính chu vi hình tròn bán kính R. Chatbot viết:",
+      "en": "Task: work out the circumference for radius R. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "R = 4.5\nchu vi = 2 * R * 3.14\nprint(chu vi)",
+      "en": "R = 4.5\nchu vi = 2 * R * 3.14\nprint(chu vi)"
      }
     },
     {

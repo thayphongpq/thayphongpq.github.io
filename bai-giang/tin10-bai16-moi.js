@@ -1465,9 +1465,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "print(\"Một trận đấu dài\", 90*60, \"giây\")  ⏎  print(\"Hai hiệp phụ thêm\", 2*15*60, \"giây\")",
-      "en": "print(\"A match lasts\", 90*60, \"seconds\")  ⏎  print(\"Two extra halves add\", 2*15*60, \"seconds\")"
+     "ma": {
+      "vi": "print(\"Một trận đấu dài\", 90*60, \"giây\")\nprint(\"Hai hiệp phụ thêm\", 2*15*60, \"giây\")",
+      "en": "print(\"A match lasts\", 90*60, \"seconds\")\nprint(\"Two extra halves add\", 2*15*60, \"seconds\")"
      }
     },
     {
@@ -1490,7 +1490,7 @@ window.BAI_GIANG = {
      "Python tính số thay ta."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,

@@ -1491,9 +1491,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "def diem(a, b):  ⏎      if a > b: return 3  ⏎      elif a == b: return 1  ⏎      return 0  ⏎  print(diem(2, 1) + diem(0, 0) + diem(3, 2))",
-      "en": "def points(a, b):  ⏎      if a > b: return 3  ⏎      elif a == b: return 1  ⏎      return 0  ⏎  print(points(2, 1) + points(0, 0) + points(3, 2))"
+     "ma": {
+      "vi": "def diem(a, b):\n    if a > b:\n        return 3\n    elif a == b:\n        return 1\n    return 0\nprint(diem(2, 1) + diem(0, 0) + diem(3, 2))",
+      "en": "def points(a, b):\n    if a > b:\n        return 3\n    elif a == b:\n        return 1\n    return 0\nprint(points(2, 1) + points(0, 0) + points(3, 2))"
      }
     },
     {
@@ -1516,7 +1516,7 @@ window.BAI_GIANG = {
      "Ta gọi hàm ba lần."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới, các dòng trong hàm lùi 4 dấu cách."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1586,10 +1586,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "def f(x):\n    return x * x - 1\nprint(f(f(2)))",
+      "en": "def f(x):\n    return x * x - 1\nprint(f(f(2)))"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "def f(x): return x * x - 1  ⏎  print(f(f(2))). Kết quả in ra là",
-       "en": "def f(x): return x * x - 1  ⏎  print(f(f(2))). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

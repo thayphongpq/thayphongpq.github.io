@@ -1533,9 +1533,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "doi = [1, 4, 9, 10]  ⏎  doi.remove(9)  ⏎  doi.insert(2, 18)  ⏎  print(doi, 18 in doi)",
-      "en": "team = [1, 4, 9, 10]  ⏎  team.remove(9)  ⏎  team.insert(2, 18)  ⏎  print(team, 18 in team)"
+     "ma": {
+      "vi": "doi = [1, 4, 9, 10]\ndoi.remove(9)\ndoi.insert(2, 18)\nprint(doi, 18 in doi)",
+      "en": "team = [1, 4, 9, 10]\nteam.remove(9)\nteam.insert(2, 18)\nprint(team, 18 in team)"
      }
     },
     {
@@ -1558,7 +1558,7 @@ window.BAI_GIANG = {
      "Số 18 thế chỗ số 9."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1573,8 +1573,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: xoá các số âm của A = [0, 1, -3, -10, 5, 9, -20, 55]. Chatbot viết: i = 0  ⏎  while i < len(A):  ⏎      if A[i] < 0: A.remove(A[i])  ⏎      i = i + 1  ⏎  print(A).",
-      "en": "Task: delete the negatives of A = [0, 1, -3, -10, 5, 9, -20, 55]. A chatbot writes: i = 0  ⏎  while i < len(A):  ⏎      if A[i] < 0: A.remove(A[i])  ⏎      i = i + 1  ⏎  print(A)."
+      "vi": "Yêu cầu: xoá các số âm của A = [0, 1, -3, -10, 5, 9, -20, 55]. Chatbot viết:",
+      "en": "Task: delete the negatives of A = [0, 1, -3, -10, 5, 9, -20, 55]. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "i = 0\nwhile i < len(A):\n    if A[i] < 0:\n        A.remove(A[i])\n    i = i + 1\nprint(A)",
+      "en": "i = 0\nwhile i < len(A):\n    if A[i] < 0:\n        A.remove(A[i])\n    i = i + 1\nprint(A)"
      }
     },
     {
@@ -1628,10 +1634,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "A = [5, 3, 5, 1]\nA.remove(5)\nprint(A)",
+      "en": "A = [5, 3, 5, 1]\nA.remove(5)\nprint(A)"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "A = [5, 3, 5, 1]  ⏎  A.remove(5)  ⏎  print(A). Kết quả in ra là",
-       "en": "A = [5, 3, 5, 1]  ⏎  A.remove(5)  ⏎  print(A). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

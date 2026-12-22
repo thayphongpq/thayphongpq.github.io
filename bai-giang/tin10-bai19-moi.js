@@ -1,4 +1,4 @@
-/* Bài giảng song ngữ – Bài 19. Câu lệnh rẽ nhánh if – THEO KHUNG 6 BƯỚC GÓC LÝ TIN (20/12/2026)
+/* Bài giảng song ngữ – Bài 19. Câu lệnh rẽ nhánh if – THEO KHUNG 6 BƯỚC GÓC LÝ TIN (22/12/2026)
    Khung 6 bước cho Tin học: tình huống thực tế → thực hành chạy mã trên trang → phân tích kết quả, kiểm thử → kiến thức song ngữ → AI phản biện → luyện tập.
    Lấy từ bài cũ tin10-bai19.js: bảng từ vựng, khbd.clil (tài liệu tập huấn của Bộ), bảng năng lực số – AI (Phụ lục III).
    SỐ LIỆU ĐÃ TÍNH LẠI: n = 17 → số lẻ; n = 0 → số chẵn. Năm nhuận (n % 400 == 0 or (n % 4 == 0 and n % 100 != 0)): 2024 nhuận, 2023 không, 2000 nhuận, 1900 không, 2100 không. Mua cam: 7,5 kg × 10 000 = 75 000 đồng; 4 kg × 12 000 = 48 000 đồng. Điểm bóng đá: bàn thắng 2 – bàn thua 1 → 3 điểm; 1 – 1 → 1; 0 – 2 → 0. AI sai: chỉ xét n % 4 == 0 nên cho 1900 và 2100 là năm nhuận.
@@ -725,7 +725,7 @@ window.BAI_GIANG = {
      "điều kiện"
     ]
    ],
-   "meo": "Bài soạn theo khung 6 bước của Góc Lý Tin (20/12/2026), không theo thứ tự slide của PowerPoint tham khảo: 1 Khởi động bằng tình huống thực tế → 2 Khám phá bằng thực hành chạy mã trên trang tự học (ô Python chạy ngay trên trình duyệt) → 3 Phân tích kết quả, kiểm thử → 4 Kiến thức song ngữ → 5 AI và phản biện → 6 Luyện tập, vận dụng trên trang. Trang thực hành: tin-hoc/tin10-bai19.html (ô Python chạy trên trình duyệt bằng Pyodide; nhiệm vụ số chẵn lẻ, tiền điện, mua cam, năm nhuận). Bài cũ (tin10-bai19) vẫn giữ để so sánh."
+   "meo": "Bài soạn theo khung 6 bước của Góc Lý Tin (22/12/2026), không theo thứ tự slide của PowerPoint tham khảo: 1 Khởi động bằng tình huống thực tế → 2 Khám phá bằng thực hành chạy mã trên trang tự học (ô Python chạy ngay trên trình duyệt) → 3 Phân tích kết quả, kiểm thử → 4 Kiến thức song ngữ → 5 AI và phản biện → 6 Luyện tập, vận dụng trên trang. Trang thực hành: tin-hoc/tin10-bai19.html (ô Python chạy trên trình duyệt bằng Pyodide; nhiệm vụ số chẵn lẻ, tiền điện, mua cam, năm nhuận). Bài cũ (tin10-bai19) vẫn giữ để so sánh."
   },
   {
    "phut": 2,
@@ -1166,8 +1166,8 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Năm 1900 có phải năm nhuận không? (Năm nhuận thường chia hết cho 4.)",
-      "en": "Was 1900 a leap year? (Leap years are usually divisible by 4.)"
+      "vi": "Hôm nay ta còn viết chương trình kiểm tra một năm có phải năm nhuận không. Thử đoán trước: năm 1900 có phải năm nhuận không? (Năm nhuận thường chia hết cho 4.)",
+      "en": "Today we will also write a program that checks whether a year is a leap year. Guess first: was 1900 a leap year? (Leap years are usually divisible by 4.)"
      }
     },
     {
@@ -1512,18 +1512,20 @@ window.BAI_GIANG = {
     {
      "ghiNho": [
       {
-       "vi": "Biểu thức logic có giá trị True hoặc False; dùng phép so sánh ==, !=, <, <=, >, >= và phép logic and, or, not.",
+       "vi": "Biểu thức logic có giá trị True (đúng) hoặc False (sai); dùng phép so sánh ==, !=, <, <=, >, >= và phép logic and, or, not.",
        "en": "A logical expression is True or False; it uses ==, !=, <, <=, >, >= and the operators and, or, not."
       },
       {
-       "vi": "if <điều kiện>: khối lệnh. Khối lệnh lùi vào 4 dấu cách và chỉ chạy khi điều kiện đúng.",
-       "en": "if <condition>: block. The block is indented 4 spaces and runs only when the condition is True."
-      },
-      {
-       "vi": "if <điều kiện>: khối lệnh 1 else: khối lệnh 2 — chạy khối 1 nếu đúng, khối 2 nếu sai. Nhiều trường hợp dùng if … elif … else.",
-       "en": "if <condition>: block 1 else: block 2 — block 1 runs if True, block 2 if False. For more cases use if … elif … else."
+       "vi": "Khối lệnh sau if, else lùi vào 4 dấu cách. Dạng thiếu: khối lệnh chỉ chạy khi điều kiện đúng. Dạng đủ: đúng chạy khối 1, sai chạy khối 2.",
+       "en": "The block after if or else is indented 4 spaces. Short form: the block runs only when the condition is True. Full form: block 1 runs if True, block 2 if False."
       }
      ]
+    },
+    {
+     "ma": {
+      "vi": "# Dạng thiếu\nif <điều kiện>:\n    <khối lệnh>\n\n# Dạng đủ\nif <điều kiện>:\n    <khối lệnh 1>\nelse:\n    <khối lệnh 2>",
+      "en": "# Short form\nif <condition>:\n    <block>\n\n# Full form\nif <condition>:\n    <block 1>\nelse:\n    <block 2>"
+     }
     }
    ],
    "giang": [
@@ -1559,9 +1561,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "ban_thang = int(input()); ban_thua = int(input())  ⏎  if ban_thang > ban_thua: diem = 3  ⏎  elif ban_thang == ban_thua: diem = 1  ⏎  else: diem = 0  ⏎  print(diem)",
-      "en": "goals_for = int(input()); goals_against = int(input())  ⏎  if goals_for > goals_against: points = 3  ⏎  elif goals_for == goals_against: points = 1  ⏎  else: points = 0  ⏎  print(points)"
+     "ma": {
+      "vi": "ban_thang = int(input())\nban_thua = int(input())\nif ban_thang > ban_thua:\n    diem = 3\nelse:\n    if ban_thang == ban_thua:\n        diem = 1\n    else:\n        diem = 0\nprint(diem)",
+      "en": "goals_for = int(input())\ngoals_against = int(input())\nif goals_for > goals_against:\n    points = 3\nelse:\n    if goals_for == goals_against:\n        points = 1\n    else:\n        points = 0\nprint(points)"
      }
     },
     {
@@ -1580,11 +1582,11 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Elif means else if.",
-     "Elif nghĩa là nếu không thì nếu."
+     "If it is not a win, we check again: a draw or a loss.",
+     "Nếu không thắng, ta xét tiếp: hoà hay thua."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới và lùi đầu dòng đúng."
+   "meo": "Ba trường hợp nên dùng một if … else nằm trong khối else, đúng nội dung SGK (chỉ học if và if … else). Học sinh khá có thể biết thêm cách viết gọn if … elif … else."
   },
   {
    "phut": 7,
@@ -1654,10 +1656,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "x = 7\nif x > 5 and x % 2 == 0:\n    print(\"A\")\nelse:\n    print(\"B\")",
+      "en": "x = 7\nif x > 5 and x % 2 == 0:\n    print(\"A\")\nelse:\n    print(\"B\")"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "x = 7  ⏎  if x > 5 and x % 2 == 0: print(\"A\")  ⏎  else: print(\"B\"). Kết quả in ra là",
-       "en": "x = 7  ⏎  if x > 5 and x % 2 == 0: print(\"A\")  ⏎  else: print(\"B\"). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

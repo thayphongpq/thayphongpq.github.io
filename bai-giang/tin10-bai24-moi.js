@@ -1515,9 +1515,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "ten = \"Minh Khoa\"  ⏎  so_chu = 0  ⏎  for ch in ten:  ⏎      if ch != \" \": so_chu = so_chu + 1  ⏎  print(so_chu, so_chu * 10)",
-      "en": "name = \"Minh Khoa\"  ⏎  letters = 0  ⏎  for ch in name:  ⏎      if ch != \" \": letters = letters + 1  ⏎  print(letters, letters * 10)"
+     "ma": {
+      "vi": "ten = \"Minh Khoa\"\nso_chu = 0\nfor ch in ten:\n    if ch != \" \":\n        so_chu = so_chu + 1\nprint(so_chu, so_chu * 10)",
+      "en": "name = \"Minh Khoa\"\nletters = 0\nfor ch in name:\n    if ch != \" \":\n        letters = letters + 1\nprint(letters, letters * 10)"
      }
     },
     {
@@ -1540,7 +1540,7 @@ window.BAI_GIANG = {
      "Bỏ qua dấu cách khi đếm."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới, dòng trong vòng lặp lùi 4 dấu cách."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1555,8 +1555,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: kiểm tra S có chứa \"10\" không. Chatbot viết: for i in range(len(S)):  ⏎      if S[i] == \"1\" and S[i+1] == \"0\": …",
-      "en": "Task: check whether S contains \"10\". A chatbot writes: for i in range(len(S)):  ⏎      if S[i] == \"1\" and S[i+1] == \"0\": …"
+      "vi": "Yêu cầu: kiểm tra S có chứa \"10\" không. Chatbot viết:",
+      "en": "Task: check whether S contains \"10\". A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "for i in range(len(S)):\n    if S[i] == \"1\" and S[i+1] == \"0\":\n        …",
+      "en": "for i in range(len(S)):\n    if S[i] == \"1\" and S[i+1] == \"0\":\n        …"
      }
     },
     {
@@ -1610,10 +1616,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "s = \"Lop 10A\"\nprint(len(s), s[4])",
+      "en": "s = \"Lop 10A\"\nprint(len(s), s[4])"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "s = \"Lop 10A\"  ⏎  print(len(s), s[4]). Kết quả in ra là",
-       "en": "s = \"Lop 10A\"  ⏎  print(len(s), s[4]). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

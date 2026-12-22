@@ -1487,9 +1487,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "tran = int(input(\"Số trận: \"))  ⏎  ban = int(input(\"Số bàn thắng: \"))  ⏎  print(\"Trung bình\", ban / tran, \"bàn mỗi trận\")",
-      "en": "matches = int(input(\"Matches: \"))  ⏎  goals = int(input(\"Goals: \"))  ⏎  print(\"Average\", goals / matches, \"goals per match\")"
+     "ma": {
+      "vi": "tran = int(input(\"Số trận: \"))\nban = int(input(\"Số bàn thắng: \"))\nprint(\"Trung bình\", ban / tran, \"bàn mỗi trận\")",
+      "en": "matches = int(input(\"Matches: \"))\ngoals = int(input(\"Goals: \"))\nprint(\"Average\", goals / matches, \"goals per match\")"
      }
     },
     {
@@ -1512,7 +1512,7 @@ window.BAI_GIANG = {
      "Mỗi dòng dữ liệu vào cho một giá trị."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1527,8 +1527,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: nhập tuổi, in tuổi năm sau. Chatbot viết: tuoi = input(\"Nhập tuổi: \")  ⏎  print(\"Năm sau em\", tuoi + 1, \"tuổi\").",
-      "en": "Task: read an age and print next year's age. A chatbot writes: tuoi = input(\"Nhập tuổi: \")  ⏎  print(\"Năm sau em\", tuoi + 1, \"tuổi\")."
+      "vi": "Yêu cầu: nhập tuổi, in tuổi năm sau. Chatbot viết:",
+      "en": "Task: read an age and print next year's age. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "tuoi = input(\"Nhập tuổi: \")\nprint(\"Năm sau em\", tuoi + 1, \"tuổi\")",
+      "en": "tuoi = input(\"Nhập tuổi: \")\nprint(\"Năm sau em\", tuoi + 1, \"tuổi\")"
      }
     },
     {
@@ -1582,10 +1588,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "x = input()   # người dùng gõ 5\nprint(x * 3)",
+      "en": "x = input()   # the user types 5\nprint(x * 3)"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "x = input() (người dùng gõ 5)  ⏎  print(x * 3). Kết quả in ra là",
-       "en": "x = input() (the user types 5)  ⏎  print(x * 3). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

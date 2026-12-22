@@ -60,6 +60,12 @@ def ds(doc, items, so=False):
 def noi_dung(doc, k):
     if k.get('p'): sn(doc.add_paragraph(), k['p'])
     if k.get('ds'): ds(doc, k['ds'], k.get('so'))
+    if k.get('ma'):
+        m = k['ma']; m = m.get('vi', m.get('en', '')) if isinstance(m, dict) else m
+        for dong in m.split('\n'):
+            p = doc.add_paragraph(); p.paragraph_format.left_indent = Cm(1); p.paragraph_format.space_after = Pt(0)
+            r = p.add_run(dong.replace(' ', '\u00a0') or '\u00a0'); r.font.name = 'Consolas'; r.font.size = Pt(11)
+        doc.add_paragraph()
     if k.get('ghiNho'):
         chu(doc.add_paragraph(), 'Ghi nhớ / Remember:', dam=True); ds(doc, k['ghiNho'])
     if k.get('bang'):

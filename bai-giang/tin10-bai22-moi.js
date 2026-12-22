@@ -1527,9 +1527,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "ban = [2, 0, 3, 1, 4]  ⏎  tong = 0  ⏎  for i in range(len(ban)):  ⏎      tong = tong + ban[i]  ⏎  print(tong, tong / len(ban))",
-      "en": "goals = [2, 0, 3, 1, 4]  ⏎  total = 0  ⏎  for i in range(len(goals)):  ⏎      total = total + goals[i]  ⏎  print(total, total / len(goals))"
+     "ma": {
+      "vi": "ban = [2, 0, 3, 1, 4]\ntong = 0\nfor i in range(len(ban)):\n    tong = tong + ban[i]\nprint(tong, tong / len(ban))",
+      "en": "goals = [2, 0, 3, 1, 4]\ntotal = 0\nfor i in range(len(goals)):\n    total = total + goals[i]\nprint(total, total / len(goals))"
      }
     },
     {
@@ -1552,7 +1552,7 @@ window.BAI_GIANG = {
      "Ta cộng mọi phần tử của danh sách."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới, dòng trong vòng lặp lùi 4 dấu cách. Thêm 5 thì in 15 2.5."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. Thêm 5 thì in 15 2.5."
   },
   {
    "phut": 7,
@@ -1567,8 +1567,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: tính tổng các số dương của A = [3, -2, 5, 0, -7, 4, 8]. Chatbot viết: S = 0  ⏎  for i in range(1, len(A)):  ⏎      if A[i] > 0: S = S + A[i]  ⏎  print(S).",
-      "en": "Task: add the positive numbers of A = [3, -2, 5, 0, -7, 4, 8]. A chatbot writes: S = 0  ⏎  for i in range(1, len(A)):  ⏎      if A[i] > 0: S = S + A[i]  ⏎  print(S)."
+      "vi": "Yêu cầu: tính tổng các số dương của A = [3, -2, 5, 0, -7, 4, 8]. Chatbot viết:",
+      "en": "Task: add the positive numbers of A = [3, -2, 5, 0, -7, 4, 8]. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "S = 0\nfor i in range(1, len(A)):\n    if A[i] > 0:\n        S = S + A[i]\nprint(S)",
+      "en": "S = 0\nfor i in range(1, len(A)):\n    if A[i] > 0:\n        S = S + A[i]\nprint(S)"
      }
     },
     {
@@ -1622,10 +1628,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "A = [4, 8, 15]\nA.append(16)\ndel A[0]\nprint(A)",
+      "en": "A = [4, 8, 15]\nA.append(16)\ndel A[0]\nprint(A)"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "A = [4, 8, 15]  ⏎  A.append(16)  ⏎  del A[0]  ⏎  print(A). Kết quả in ra là",
-       "en": "A = [4, 8, 15]  ⏎  A.append(16)  ⏎  del A[0]  ⏎  print(A). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

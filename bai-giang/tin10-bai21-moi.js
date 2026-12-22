@@ -1557,9 +1557,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "tien = 0  ⏎  tuan = 0  ⏎  while tien < 500:  ⏎      tien = tien + 70  ⏎      tuan = tuan + 1  ⏎  print(tuan, tien)",
-      "en": "money = 0  ⏎  weeks = 0  ⏎  while money < 500:  ⏎      money = money + 70  ⏎      weeks = weeks + 1  ⏎  print(weeks, money)"
+     "ma": {
+      "vi": "tien = 0\ntuan = 0\nwhile tien < 500:\n    tien = tien + 70\n    tuan = tuan + 1\nprint(tuan, tien)",
+      "en": "money = 0\nweeks = 0\nwhile money < 500:\n    money = money + 70\n    weeks = weeks + 1\nprint(weeks, money)"
      }
     },
     {
@@ -1582,7 +1582,7 @@ window.BAI_GIANG = {
      "Vòng lặp đếm số tuần thay ta."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới, dòng trong vòng lặp lùi 4 dấu cách."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1597,8 +1597,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: in các số từ 1 đến 100. Chatbot viết: k = 0  ⏎  while k <= 100:  ⏎      k = k + 1  ⏎      print(k, end=\" \").",
-      "en": "Task: print the numbers 1 to 100. A chatbot writes: k = 0  ⏎  while k <= 100:  ⏎      k = k + 1  ⏎      print(k, end=\" \")."
+      "vi": "Yêu cầu: in các số từ 1 đến 100. Chatbot viết:",
+      "en": "Task: print the numbers 1 to 100. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "k = 0\nwhile k <= 100:\n    k = k + 1\n    print(k, end=\" \")",
+      "en": "k = 0\nwhile k <= 100:\n    k = k + 1\n    print(k, end=\" \")"
      }
     },
     {
@@ -1652,10 +1658,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "k = 1\nwhile k < 10:\n    k = k * 2\nprint(k)",
+      "en": "k = 1\nwhile k < 10:\n    k = k * 2\nprint(k)"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "k = 1  ⏎  while k < 10:  ⏎      k = k * 2  ⏎  print(k). Kết quả in ra là",
-       "en": "k = 1  ⏎  while k < 10:  ⏎      k = k * 2  ⏎  print(k). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

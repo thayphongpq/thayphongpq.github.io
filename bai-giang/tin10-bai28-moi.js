@@ -1471,9 +1471,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "def dem_thang(hieu_so):  ⏎      thang = 0  ⏎      for h in hieu_so:  ⏎          if h > 0: thang = thang + 1  ⏎      return thang  ⏎  print(dem_thang([1, 0, 2, -1]))  ⏎  print(thang)",
-      "en": "def count_wins(diffs):  ⏎      wins = 0  ⏎      for d in diffs:  ⏎          if d > 0: wins = wins + 1  ⏎      return wins  ⏎  print(count_wins([1, 0, 2, -1]))  ⏎  print(wins)"
+     "ma": {
+      "vi": "def dem_thang(hieu_so):\n    thang = 0\n    for h in hieu_so:\n        if h > 0:\n            thang = thang + 1\n    return thang\nprint(dem_thang([1, 0, 2, -1]))\nprint(thang)",
+      "en": "def count_wins(diffs):\n    wins = 0\n    for d in diffs:\n        if d > 0:\n            wins = wins + 1\n    return wins\nprint(count_wins([1, 0, 2, -1]))\nprint(wins)"
      }
     },
     {
@@ -1496,7 +1496,7 @@ window.BAI_GIANG = {
      "Dùng return để đưa giá trị ra ngoài."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới và lùi đầu dòng đúng."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1511,8 +1511,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: hàm tang() tăng biến đếm t lên 1. Chatbot viết: t = 10  ⏎  def tang():  ⏎      t = t + 1  ⏎      return t  ⏎  print(tang()).",
-      "en": "Task: a function tang() that adds 1 to the counter t. A chatbot writes: t = 10  ⏎  def tang():  ⏎      t = t + 1  ⏎      return t  ⏎  print(tang())."
+      "vi": "Yêu cầu: hàm tang() tăng biến đếm t lên 1. Chatbot viết:",
+      "en": "Task: a function tang() that adds 1 to the counter t. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "t = 10\ndef tang():\n    t = t + 1\n    return t\nprint(tang())",
+      "en": "t = 10\ndef tang():\n    t = t + 1\n    return t\nprint(tang())"
      }
     },
     {
@@ -1566,10 +1572,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "x = 5\ndef g():\n    x = 1\n    return x\nprint(g(), x)",
+      "en": "x = 5\ndef g():\n    x = 1\n    return x\nprint(g(), x)"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "x = 5  ⏎  def g():  ⏎      x = 1  ⏎      return x  ⏎  print(g(), x). Kết quả in ra là",
-       "en": "x = 5  ⏎  def g():  ⏎      x = 1  ⏎      return x  ⏎  print(g(), x). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

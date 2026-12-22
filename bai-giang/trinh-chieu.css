@@ -62,6 +62,7 @@ body.ng-song .slide.bia .cap > .vi { color: rgba(255,255,255,.82); }
 .slide code { font-family: Consolas, "Courier New", monospace; background: #eef3f2; padding: 0 .25em; border-radius: 4px; font-size: .92em; }
 .slide pre { background: #10263a; color: #e8f1f8; padding: .6em .9em; border-radius: 10px; overflow-x: auto; font: .85em/1.45 Consolas, "Courier New", monospace; margin: .5em 0; }
 .slide pre code { background: none; padding: 0; color: inherit; }
+body.ng-song .slide pre.ma-vi { display: none; }
 .slide pre.kq { background: #f4f7f9; color: var(--muc); border: 1px solid var(--vien); }
 .slide table { border-collapse: collapse; width: 100%; margin: .4em 0 .8em; font-size: .85em; }
 .slide th, .slide td { border: 1px solid var(--vien); padding: .35em .6em; text-align: left; vertical-align: top; }

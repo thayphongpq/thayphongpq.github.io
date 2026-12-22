@@ -1577,9 +1577,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "slist = hoten.split()  ⏎  n = len(slist)  ⏎  ho = slist[0]; ten = slist[n-1]  ⏎  dem = \" \".join(slist[1:n-1])",
-      "en": "slist = fullname.split()  ⏎  n = len(slist)  ⏎  family = slist[0]; given = slist[n-1]  ⏎  middle = \" \".join(slist[1:n-1])"
+     "ma": {
+      "vi": "slist = hoten.split()\nn = len(slist)\nho = slist[0]\nten = slist[n-1]\ndem = \" \".join(slist[1:n-1])",
+      "en": "slist = fullname.split()\nn = len(slist)\nfamily = slist[0]\ngiven = slist[n-1]\nmiddle = \" \".join(slist[1:n-1])"
      }
     },
     {
@@ -1602,7 +1602,7 @@ window.BAI_GIANG = {
      "Từ cuối là tên."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới, mỗi lệnh sau dấu ; viết một dòng riêng cũng được."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1617,8 +1617,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: kiểm tra ngày hợp lệ. Chatbot viết: thang = [31, 28, 31, 30, …]  ⏎  if 1 <= month <= 12 and 1 <= day <= thang[month-1]: hợp lệ.",
-      "en": "Task: check whether a date is valid. A chatbot writes: thang = [31, 28, 31, 30, …]  ⏎  if 1 <= month <= 12 and 1 <= day <= thang[month-1]: valid."
+      "vi": "Yêu cầu: kiểm tra ngày hợp lệ. Chatbot viết:",
+      "en": "Task: check whether a date is valid. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "thang = [31, 28, 31, 30, …]\nif 1 <= month <= 12 and 1 <= day <= thang[month-1]:\n    hợp lệ",
+      "en": "thang = [31, 28, 31, 30, …]\nif 1 <= month <= 12 and 1 <= day <= thang[month-1]:\n    valid"
      }
     },
     {

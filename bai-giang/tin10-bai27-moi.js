@@ -1479,9 +1479,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "def f_dem(msg, sep):  ⏎      return len(msg.split(sep))  ⏎  print(f_dem(\"2-1,0-0,3-2\", \",\"))  ⏎  print(f_dem(\"Mùa thu lịch sử\", \" \"))",
-      "en": "def f_dem(msg, sep):  ⏎      return len(msg.split(sep))  ⏎  print(f_dem(\"2-1,0-0,3-2\", \",\"))  ⏎  print(f_dem(\"Mùa thu lịch sử\", \" \"))"
+     "ma": {
+      "vi": "def f_dem(msg, sep):\n    return len(msg.split(sep))\nprint(f_dem(\"2-1,0-0,3-2\", \",\"))\nprint(f_dem(\"Mùa thu lịch sử\", \" \"))",
+      "en": "def f_dem(msg, sep):\n    return len(msg.split(sep))\nprint(f_dem(\"2-1,0-0,3-2\", \",\"))\nprint(f_dem(\"Mùa thu lịch sử\", \" \"))"
      }
     },
     {
@@ -1504,7 +1504,7 @@ window.BAI_GIANG = {
      "Dấu tách cũng là một tham số."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1574,10 +1574,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "def f(x, y):\n    return x + 2 * y\nprint(f(2, 3), f(3, 2))",
+      "en": "def f(x, y):\n    return x + 2 * y\nprint(f(2, 3), f(3, 2))"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "def f(x, y): return x + 2 * y  ⏎  print(f(2, 3), f(3, 2)). Kết quả in ra là",
-       "en": "def f(x, y): return x + 2 * y  ⏎  print(f(2, 3), f(3, 2)). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

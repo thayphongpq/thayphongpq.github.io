@@ -1610,8 +1610,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: phân tích n thành thừa số nguyên tố. Chatbot viết: NT = []  ⏎  for k in range(2, n):  ⏎      if n % k == 0: NT.append(k)  ⏎  print(NT).",
-      "en": "Task: write n as a product of prime factors. A chatbot writes: NT = []  ⏎  for k in range(2, n):  ⏎      if n % k == 0: NT.append(k)  ⏎  print(NT)."
+      "vi": "Yêu cầu: phân tích n thành thừa số nguyên tố. Chatbot viết:",
+      "en": "Task: write n as a product of prime factors. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "NT = []\nfor k in range(2, n):\n    if n % k == 0:\n        NT.append(k)\nprint(NT)",
+      "en": "NT = []\nfor k in range(2, n):\n    if n % k == 0:\n        NT.append(k)\nprint(NT)"
      }
     },
     {

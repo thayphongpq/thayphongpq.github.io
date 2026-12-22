@@ -1551,9 +1551,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "n = int(input())  ⏎  tong = 0  ⏎  for ngay in range(1, n + 1):  ⏎      tong = tong + ngay  ⏎  print(tong)",
-      "en": "n = int(input())  ⏎  total = 0  ⏎  for day in range(1, n + 1):  ⏎      total = total + day  ⏎  print(total)"
+     "ma": {
+      "vi": "n = int(input())\ntong = 0\nfor ngay in range(1, n + 1):\n    tong = tong + ngay\nprint(tong)",
+      "en": "n = int(input())\ntotal = 0\nfor day in range(1, n + 1):\n    total = total + day\nprint(total)"
      }
     },
     {
@@ -1576,7 +1576,7 @@ window.BAI_GIANG = {
      "Biến tổng bắt đầu bằng 0."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới, dòng trong vòng lặp lùi 4 dấu cách."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1591,8 +1591,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: tính tích 1 × 2 × … × n. Chatbot viết: P = 1  ⏎  for k in range(1, n):  ⏎      P = P * k  ⏎  print(P).",
-      "en": "Task: work out 1 × 2 × … × n. A chatbot writes: P = 1  ⏎  for k in range(1, n):  ⏎      P = P * k  ⏎  print(P)."
+      "vi": "Yêu cầu: tính tích 1 × 2 × … × n. Chatbot viết:",
+      "en": "Task: work out 1 × 2 × … × n. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "P = 1\nfor k in range(1, n):\n    P = P * k\nprint(P)",
+      "en": "P = 1\nfor k in range(1, n):\n    P = P * k\nprint(P)"
      }
     },
     {
@@ -1646,10 +1652,16 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "ma": {
+      "vi": "for i in range(2, 6):\n    print(i, end=\" \")",
+      "en": "for i in range(2, 6):\n    print(i, end=\" \")"
+     }
+    },
+    {
      "hoi": {
       "cau": {
-       "vi": "for i in range(2, 6):  ⏎      print(i, end=\" \"). Kết quả in ra là",
-       "en": "for i in range(2, 6):  ⏎      print(i, end=\" \"). The output is"
+       "vi": "Đoạn mã trên in ra",
+       "en": "The code above prints"
       },
       "chon": [
        {

@@ -1457,9 +1457,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "kq = \"2-1,0-0,3-2\"  ⏎  tran = kq.split(\",\")  ⏎  diem = 0  ⏎  for t in tran:  ⏎      so = t.split(\"-\"); a = int(so[0]); b = int(so[1])  ⏎      if a > b: diem = diem + 3  ⏎      elif a == b: diem = diem + 1  ⏎  print(len(tran), diem)",
-      "en": "res = \"2-1,0-0,3-2\"  ⏎  matches = res.split(\",\")  ⏎  points = 0  ⏎  for m in matches:  ⏎      g = m.split(\"-\"); a = int(g[0]); b = int(g[1])  ⏎      if a > b: points = points + 3  ⏎      elif a == b: points = points + 1  ⏎  print(len(matches), points)"
+     "ma": {
+      "vi": "kq = \"2-1,0-0,3-2\"\ntran = kq.split(\",\")\ndiem = 0\nfor t in tran:\n    so = t.split(\"-\")\n    a = int(so[0])\n    b = int(so[1])\n    if a > b:\n        diem = diem + 3\n    elif a == b:\n        diem = diem + 1\nprint(len(tran), diem)",
+      "en": "res = \"2-1,0-0,3-2\"\nmatches = res.split(\",\")\npoints = 0\nfor m in matches:\n    g = m.split(\"-\")\n    a = int(g[0])\n    b = int(g[1])\n    if a > b:\n        points = points + 3\n    elif a == b:\n        points = points + 1\nprint(len(matches), points)"
      }
     },
     {
@@ -1482,7 +1482,7 @@ window.BAI_GIANG = {
      "Mỗi phần thành số nhờ int."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới, mỗi lệnh sau dấu ; viết thành một dòng riêng cũng được."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1497,8 +1497,20 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: in tên (từ cuối) của một họ tên. Chatbot viết: sline = s.split()  ⏎  print(sline[1]). Thử với s = \"Nguyễn Văn An\".",
-      "en": "Task: print the given name (the last word) of a full name. A chatbot writes: sline = s.split()  ⏎  print(sline[1]). Try it with s = \"Nguyễn Văn An\"."
+      "vi": "Yêu cầu: in tên (từ cuối) của một họ tên. Chatbot viết:",
+      "en": "Task: print the given name (the last word) of a full name. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "sline = s.split()\nprint(sline[1])",
+      "en": "sline = s.split()\nprint(sline[1])"
+     }
+    },
+    {
+     "p": {
+      "vi": "Thử với s = \"Nguyễn Văn An\".",
+      "en": "Try it with s = \"Nguyễn Văn An\"."
      }
     },
     {

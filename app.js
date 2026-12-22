@@ -896,6 +896,7 @@
     const so = Object.keys(bai).map(Number).sort(function (x, y) { return x - y; });
     if (!so.some(function (k) { return bai[k].day; })) return "";
     return '<p class="bg-gt">Bấm <b>▶ Vào dạy</b> để mở ngay bài giảng trình chiếu song ngữ (có câu hỏi nhanh, trò chơi chia đội trong bài). ' +
+      'Nút <b>✨ Bài giảng mới</b> mở bài soạn lại theo khung 6 bước (khởi động, khám phá, phân tích, kiến thức, AI, luyện tập); bài ▶ Vào dạy là bản cũ, vẫn giữ để thầy cô chọn. ' +
       'Bên cạnh mỗi bài: ' + (mon === "Vật lý" ? '<b>📘 KHBD</b> (kế hoạch bài dạy song ngữ cho giáo viên), ' : "") + '<b>Tóm tắt</b>, <b>Trò chơi</b> Leo tháp kiến thức và các <b>Đề</b> trắc nghiệm cho học sinh.</p>' +
       '<ul class="ds ds--bg">' + so.map(function (k) {
         const b = bai[k];
@@ -904,7 +905,7 @@
           '<span class="ds__de">' +
           (b.day ? '<a class="nut-de nut-day" href="' + esc(b.day) + '">▶ Vào dạy</a>' : '<span class="nut-de nut-de--tat">Chưa có bài giảng</span>') +
           (mon === "Vật lý" && /(^|\/)bai-giang\/vl1[0-2]-bai\d\d\.html$/.test(b.day) ? '<a class="nut-de" href="' + esc("bai-giang/ke-hoach.html?b=" + b.day.match(/(vl1[0-2]-bai\d\d)\.html$/)[1]) + '" title="Kế hoạch bài dạy song ngữ (in được, tải Word)">📘 KHBD</a>' : "") +
-          (b.moi ? '<a class="nut-de nut-day" href="' + esc(b.moi) + '" title="Bài giảng soạn lại theo khung 6 bước của Góc Lý Tin: thí nghiệm thật, mô phỏng, xử lí số liệu, AI">✨ Bài mới</a>' +
+          (b.moi ? '<a class="nut-de nut-day" href="' + esc(b.moi) + '" title="' + (mon === "Vật lý" ? 'Bài giảng soạn lại theo khung 6 bước của Góc Lý Tin: thí nghiệm thật, mô phỏng, xử lí số liệu, AI' : 'Bài giảng soạn lại theo khung 6 bước của Góc Lý Tin: tình huống thực tế, chạy mã trên trang tự học, kiểm thử, AI') + '">✨ Bài giảng mới</a>' +
             (/((?:vl|tin)1[0-2]-bai\d\d-moi)\.html$/.test(b.moi) ? '<a class="nut-de" href="' + esc("bai-giang/ke-hoach.html?b=" + b.moi.match(/((?:vl|tin)1[0-2]-bai\d\d-moi)\.html$/)[1]) + '" title="Kế hoạch bài dạy của bài mới">📘 KHBD mới</a>' : "") : "") +
           (b.tomTat ? '<a class="nut-de" href="' + esc(b.tomTat) + '">Tóm tắt</a>' : "") +
           (b.de.length ? '<a class="nut-de" href="#/tro-choi/' + esc(b.de[0].d.slug) + '">Trò chơi</a>' : "") +

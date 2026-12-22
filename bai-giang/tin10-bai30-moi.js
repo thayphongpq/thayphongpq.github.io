@@ -1549,9 +1549,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "m = input(\"Nhập m: \")  ⏎  n = input(\"Nhập n: \")  ⏎  print(\"Tổng:\", m + n)",
-      "en": "m = input(\"Enter m: \")  ⏎  n = input(\"Enter n: \")  ⏎  print(\"Sum:\", m + n)"
+     "ma": {
+      "vi": "m = input(\"Nhập m: \")\nn = input(\"Nhập n: \")\nprint(\"Tổng:\", m + n)",
+      "en": "m = input(\"Enter m: \")\nn = input(\"Enter n: \")\nprint(\"Sum:\", m + n)"
      }
     },
     {
@@ -1574,7 +1574,7 @@ window.BAI_GIANG = {
      "Một bộ test có thể lộ ra lỗi."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. "
   },
   {
    "phut": 7,
@@ -1589,8 +1589,14 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: sắp xếp A = [10, 1, 5, 2, 8, 0, 4] tăng dần. Chatbot viết: for i in range(len(A) - 1):  ⏎      j = i  ⏎      while j > 1 and A[j] < A[j-1]: đổi chỗ A[j], A[j-1]; j = j − 1.",
-      "en": "Task: sort A = [10, 1, 5, 2, 8, 0, 4] in increasing order. A chatbot writes: for i in range(len(A) - 1):  ⏎      j = i  ⏎      while j > 1 and A[j] < A[j-1]: swap A[j], A[j-1]; j = j − 1."
+      "vi": "Yêu cầu: sắp xếp A = [10, 1, 5, 2, 8, 0, 4] tăng dần. Chatbot viết:",
+      "en": "Task: sort A = [10, 1, 5, 2, 8, 0, 4] in increasing order. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "for i in range(len(A) - 1):\n    j = i\n    while j > 1 and A[j] < A[j-1]:\n        đổi chỗ A[j], A[j-1]\n        j = j - 1",
+      "en": "for i in range(len(A) - 1):\n    j = i\n    while j > 1 and A[j] < A[j-1]:\n        swap A[j], A[j-1]\n        j = j - 1"
      }
     },
     {

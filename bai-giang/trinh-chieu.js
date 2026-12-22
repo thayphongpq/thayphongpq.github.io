@@ -45,11 +45,17 @@
 
   // Chữ có `mã` và **đậm** -> các nút DOM (không dùng innerHTML).
   function chuGiau(chu, cha) {
-    String(chu).split(/(`[^`]+`|\*\*[^*]+\*\*)/).forEach(function (m) {
+    // `mã` → <code>; **chữ đậm** chỉ khi dấu ** đứng sát chữ, không dính chữ số hay chữ cái (để x**2, 2**3 hiện đúng)
+    String(chu).split(/(`[^`]+`)/).forEach(function (m, i) {
       if (!m) return;
-      if (m[0] === "`") cha.appendChild(tao("code", "", m.slice(1, -1)));
-      else if (m.slice(0, 2) === "**") cha.appendChild(tao("b", "", m.slice(2, -2)));
-      else cha.appendChild(document.createTextNode(m));
+      if (i % 2) { cha.appendChild(tao("code", "", m.slice(1, -1))); return; }
+      var re = /(^|[^\w*])\*\*(?=\S)([^*\n]*?\S)\*\*(?![\w*])/g, cuoi = 0, r;
+      while ((r = re.exec(m))) {
+        var dau = r.index + r[1].length;
+        if (dau > cuoi) cha.appendChild(document.createTextNode(m.slice(cuoi, dau)));
+        cha.appendChild(tao("b", "", r[2])); cuoi = re.lastIndex;
+      }
+      if (cuoi < m.length) cha.appendChild(document.createTextNode(m.slice(cuoi)));
     });
     return cha;
   }
@@ -163,7 +169,13 @@
       });
       cha.appendChild(tb);
     }
-    if (k.ma != null) { var pre = tao("pre"); pre.appendChild(tao("code", "", k.ma)); cha.appendChild(pre); }
+    if (k.ma != null) {
+      if (typeof k.ma === "string" || k.ma.vi === k.ma.en) { var pre = tao("pre"); pre.appendChild(tao("code", "", typeof k.ma === "string" ? k.ma : k.ma.en)); cha.appendChild(pre); }
+      else { // mã hai bản: song ngữ và tiếng Anh hiện bản tiếng Anh, chế độ tiếng Việt hiện bản tiếng Việt
+        var pe = tao("pre", "en"); pe.appendChild(tao("code", "", k.ma.en)); cha.appendChild(pe);
+        var pv = tao("pre", "vi ma-vi"); pv.appendChild(tao("code", "", k.ma.vi)); cha.appendChild(pv);
+      }
+    }
     if (k.kq != null) cha.appendChild(tao("pre", "kq", k.kq));
     if (k.hinh) {
       var f = tao("figure"), im = tao("img");

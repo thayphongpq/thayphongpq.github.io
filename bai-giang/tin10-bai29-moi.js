@@ -1374,8 +1374,8 @@ window.BAI_GIANG = {
        ],
        [
         {
-         "vi": "for i in range(3): ⏎ print(i) (không lùi)",
-         "en": "for i in range(3): ⏎ print(i) (không lùi)"
+         "vi": "for i in range(3): / print(i) (không lùi)",
+         "en": "for i in range(3): / print(i) (không lùi)"
         },
         {
          "vi": "IndentationError",
@@ -1535,9 +1535,9 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
-     "p": {
-      "vi": "A = [1, 3, 5, 10, 0]  ⏎  for k in range(1, len(A) + 1):  ⏎      print(A[k])",
-      "en": "A = [1, 3, 5, 10, 0]  ⏎  for k in range(1, len(A) + 1):  ⏎      print(A[k])"
+     "ma": {
+      "vi": "A = [1, 3, 5, 10, 0]\nfor k in range(1, len(A) + 1):\n    print(A[k])",
+      "en": "A = [1, 3, 5, 10, 0]\nfor k in range(1, len(A) + 1):\n    print(A[k])"
      }
     },
     {
@@ -1560,7 +1560,7 @@ window.BAI_GIANG = {
      "Chỉ số hợp lệ từ 0 đến độ dài trừ một."
     ]
    ],
-   "meo": "Ở đây viết mã trên một dòng có ⏎ để vừa slide; khi gõ vào ô Python, mỗi ⏎ là một dòng mới và lùi đầu dòng đúng. Đoạn này có hai lỗi: bỏ sót A[0] (lôgic) và vượt chỉ số (ngoại lệ)."
+   "meo": "Mã viết thành khối nhiều dòng, lùi đầu dòng đúng như khi gõ vào ô Python. Đoạn này có hai lỗi: bỏ sót A[0] (lôgic) và vượt chỉ số (ngoại lệ)."
   },
   {
    "phut": 7,
@@ -1575,8 +1575,20 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Yêu cầu: tính trung bình các số trong danh sách A. Chatbot viết: gttb = sum(A) / len(A)  ⏎  print(gttb). Với A = [4, 5, 6] in 5.0.",
-      "en": "Task: work out the average of list A. A chatbot writes: gttb = sum(A) / len(A)  ⏎  print(gttb). With A = [4, 5, 6] it prints 5.0."
+      "vi": "Yêu cầu: tính trung bình các số trong danh sách A. Chatbot viết:",
+      "en": "Task: work out the average of list A. A chatbot writes:"
+     }
+    },
+    {
+     "ma": {
+      "vi": "gttb = sum(A) / len(A)\nprint(gttb)",
+      "en": "gttb = sum(A) / len(A)\nprint(gttb)"
+     }
+    },
+    {
+     "p": {
+      "vi": "Với A = [4, 5, 6] in 5.0.",
+      "en": "With A = [4, 5, 6] it prints 5.0."
      }
     },
     {
