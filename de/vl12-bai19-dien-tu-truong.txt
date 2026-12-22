@@ -15,18 +15,21 @@ A. những đường thẳng song song cách đều.
 B. những đường xuất phát từ điện tích dương và kết thúc ở điện tích âm.
 *C. những đường cong khép kín.
 D. những đường thẳng hội tụ tại một điểm.
+Lời giải: Điện trường xoáy do từ trường biến thiên sinh ra, không gắn với điện tích nên đường sức không có điểm đầu, điểm cuối mà là những đường cong khép kín.
 
 Câu 3. Phát biểu nào sau đây về sóng điện từ là đúng?
 A. Sóng điện từ là sóng dọc.
 B. Sóng điện từ không truyền được trong chân không.
 C. Tại mỗi điểm, điện trường và từ trường của sóng dao động lệch pha nhau $\dfrac{\pi}{2}$.
 *D. Sóng điện từ là sóng ngang; tại mỗi điểm, $\vec E$ và $\vec B$ dao động cùng pha, vuông góc với nhau và vuông góc với phương truyền sóng.
+Lời giải: Sóng điện từ là sóng ngang, truyền được cả trong chân không. Tại mỗi điểm $\vec E$ và $\vec B$ dao động cùng pha, vuông góc với nhau và với phương truyền sóng.
 
 Câu 4. Trong chân không, sóng điện từ truyền với tốc độ
 A. 340 m/s.
 *B. $3 \cdot 10^8$ m/s.
 C. $3 \cdot 10^5$ m/s.
 D. 1500 m/s.
+Lời giải: Trong chân không sóng điện từ truyền với tốc độ ánh sáng $c = 3 \cdot 10^8$ m/s; 340 m/s và 1500 m/s là tốc độ âm trong không khí và trong nước.
 
 Câu 5. Một đài phát thanh FM phát sóng điện từ có tần số 100 MHz. Lấy $c = 3 \cdot 10^8$ m/s. Bước sóng của sóng này trong không khí (coi như chân không) là
 A. 30 m.
@@ -40,6 +43,7 @@ Câu 6. Điện từ trường là
 B. trường gồm điện trường tĩnh và từ trường không đổi tồn tại độc lập với nhau.
 C. trường chỉ tồn tại bên trong dây dẫn có dòng điện xoay chiều.
 D. trường do các điện tích đứng yên gây ra.
+Lời giải: Điện trường biến thiên sinh ra từ trường, từ trường biến thiên sinh ra điện trường xoáy; hai trường này không tách rời nhau và tạo thành điện từ trường.
 
 Câu 7. Một sóng điện từ có bước sóng 600 m trong chân không. Lấy $c = 3 \cdot 10^8$ m/s. Tần số của sóng là
 A. 5 MHz.

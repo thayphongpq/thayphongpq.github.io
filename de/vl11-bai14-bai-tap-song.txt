@@ -50,6 +50,7 @@ Câu 7. Sóng nào sau đây là sóng dọc?
 B. Sóng ánh sáng.
 C. Sóng trên dây đàn đang rung.
 D. Sóng vô tuyến.
+Lời giải: Sóng âm trong không khí là sự nén, giãn dọc theo phương truyền nên là sóng dọc. Ánh sáng và sóng vô tuyến là sóng điện từ (sóng ngang); sóng trên dây đàn là sóng ngang.
 
 Câu 8. Một người quan sát chiếc phao trên mặt biển thấy nó nhô lên cao 6 lần trong 10 s, và đo được khoảng cách giữa 3 đỉnh sóng liên tiếp là 8 m. Tốc độ truyền sóng biển là
 A. 4 m/s.

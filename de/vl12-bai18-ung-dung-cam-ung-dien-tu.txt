@@ -15,6 +15,7 @@ Câu 2. Máy biến áp là thiết bị
 B. biến đổi điện áp của dòng điện không đổi.
 C. biến đổi tần số của dòng điện xoay chiều.
 D. biến đổi dòng điện xoay chiều thành dòng điện một chiều.
+Lời giải: Máy biến áp hoạt động nhờ cảm ứng điện từ nên chỉ dùng với dòng điện xoay chiều; nó đổi điện áp nhưng giữ nguyên tần số. Dòng điện không đổi không tạo ra từ thông biến thiên nên máy biến áp không hoạt động.
 
 Câu 3. Khi dùng bếp từ, nồi đặt trên mặt bếp nóng lên chủ yếu là do
 A. ngọn lửa cháy dưới đáy nồi.

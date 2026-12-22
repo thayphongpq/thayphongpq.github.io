@@ -8,30 +8,35 @@ A. chuyển động thẳng đều của vật.
 *B. chuyển động qua lại của vật quanh một vị trí đặc biệt gọi là vị trí cân bằng.
 C. chuyển động tròn đều của vật.
 D. chuyển động của vật có quỹ đạo là một đường parabol.
+Lời giải: Dao động cơ là chuyển động qua lại quanh vị trí cân bằng, ví dụ quả lắc đồng hồ, dây đàn rung. Chuyển động thẳng đều, tròn đều, ném xiên không có vị trí cân bằng để vật qua lại.
 
 Câu 2. Dao động tuần hoàn là dao động mà
 A. vật luôn chuyển động theo một chiều.
 B. tốc độ của vật không đổi.
 C. vật chỉ chuyển động một lần rồi dừng lại.
 *D. trạng thái chuyển động của vật được lặp lại như cũ sau những khoảng thời gian bằng nhau.
+Lời giải: Dao động tuần hoàn lặp lại trạng thái chuyển động (vị trí, vận tốc) sau những khoảng thời gian bằng nhau, gọi là chu kì.
 
 Câu 3. Dao động điều hoà là dao động trong đó li độ của vật là
 *A. một hàm côsin (hay sin) của thời gian.
 B. một hàm bậc nhất của thời gian.
 C. một hàm bậc hai của thời gian.
 D. một hằng số.
+Lời giải: Dao động điều hoà có li độ $x = A\cos(\omega t + \varphi)$, tức là một hàm côsin (hay sin) của thời gian.
 
 Câu 4. Trong phương trình dao động điều hoà $x = A\cos(\omega t + \varphi)$, đại lượng $x$ được gọi là
 A. biên độ của dao động.
 B. pha ban đầu của dao động.
 *C. li độ của vật.
 D. tần số góc của dao động.
+Lời giải: Trong $x = A\cos(\omega t + \varphi)$: $x$ là li độ, $A$ là biên độ, $\omega$ là tần số góc, $\varphi$ là pha ban đầu.
 
 Câu 5. Đồ thị li độ – thời gian của một vật dao động điều hoà có dạng
 A. đường thẳng đi qua gốc toạ độ.
 *B. đường hình sin.
 C. đường parabol.
 D. đường tròn.
+Lời giải: Li độ là hàm côsin của thời gian nên đồ thị li độ – thời gian là một đường hình sin.
 
 Câu 6. Một vật dao động điều hoà với phương trình $x = 5\cos\left(4\pi t + \dfrac{\pi}{3}\right)$ (cm). Biên độ dao động của vật là
 *A. 5 cm.

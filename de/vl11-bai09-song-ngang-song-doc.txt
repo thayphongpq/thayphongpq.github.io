@@ -8,36 +8,42 @@ Câu 1. Sóng ngang là sóng mà các phần tử môi trường dao động th
 B. trùng với phương truyền sóng.
 C. thẳng đứng trong mọi trường hợp.
 D. nằm ngang trong mọi trường hợp.
+Lời giải: Sóng ngang có phương dao động của phần tử vuông góc với phương truyền sóng, ví dụ sóng trên sợi dây.
 
 Câu 2. Sóng dọc truyền được trong
 A. chất rắn và bề mặt chất lỏng.
 B. chân không.
 C. chỉ chất khí.
 *D. chất rắn, chất lỏng và chất khí.
+Lời giải: Sóng dọc là sự nén, giãn của môi trường nên truyền được trong chất rắn, lỏng và khí; không truyền được trong chân không.
 
 Câu 3. Sóng âm truyền trong không khí là
 A. sóng ngang.
 *B. sóng dọc.
 C. sóng điện từ.
 D. không phải là sóng cơ.
+Lời giải: Trong không khí, các lớp khí bị nén, giãn dọc theo phương truyền âm nên sóng âm là sóng dọc.
 
 Câu 4. Sóng ngang truyền được trong
 A. chất khí.
 B. chân không.
 *C. chất rắn và trên bề mặt chất lỏng.
 D. lòng chất lỏng và chất khí.
+Lời giải: Sóng ngang cần lực đàn hồi chống lại biến dạng lệch, chỉ có trong chất rắn và trên bề mặt chất lỏng; chất khí và lòng chất lỏng chỉ truyền sóng dọc.
 
 Câu 5. Trường hợp nào sau đây tạo ra sóng dọc?
 A. Rung một đầu sợi dây đàn hồi căng ngang theo phương thẳng đứng.
 B. Thả một hòn đá xuống mặt hồ nước yên lặng.
 C. Kéo một đầu lò xo dài qua lại theo phương vuông góc với trục lò xo.
 *D. Nén rồi giãn liên tục một đầu lò xo dài theo phương dọc trục lò xo.
+Lời giải: Nén, giãn lò xo dọc theo trục làm các vòng lò xo dao động theo phương truyền sóng, tạo sóng dọc. Các trường hợp còn lại tạo sóng ngang.
 
 Câu 6. Quá trình truyền sóng cơ là quá trình
 A. truyền các phần tử vật chất từ nguồn đi xa.
 *B. truyền năng lượng (truyền dao động) từ nguồn đi xa.
 C. truyền khối lượng của môi trường.
 D. tạo ra năng lượng mới trong môi trường.
+Lời giải: Sóng truyền dao động và năng lượng từ nguồn đi xa; các phần tử môi trường không bị đưa đi theo sóng.
 
 Câu 7. Trong hệ SI, đơn vị của cường độ sóng là
 *A. W/m².

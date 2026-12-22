@@ -8,6 +8,7 @@ A. $v_{max} = \omega^2 A$.
 B. $v_{max} = \dfrac{A}{\omega}$.
 C. $v_{max} = \omega A^2$.
 *D. $v_{max} = \omega A$.
+Lời giải: Vận tốc $v = -\omega A\sin(\omega t + \varphi)$ nên tốc độ lớn nhất $v_{max} = \omega A$, đạt khi vật qua vị trí cân bằng.
 
 Câu 2. Trong dao động điều hoà, vectơ gia tốc của vật luôn
 A. hướng ra xa vị trí cân bằng.
@@ -21,6 +22,7 @@ Câu 3. Khi một vật dao động điều hoà đi qua vị trí cân bằng t
 B. tốc độ của vật bằng 0, gia tốc cực đại.
 C. tốc độ và gia tốc đều cực đại.
 D. tốc độ và gia tốc đều bằng 0.
+Lời giải: Tại vị trí cân bằng $x = 0$: gia tốc $a = -\omega^2 x = 0$, còn tốc độ đạt cực đại $\omega A$.
 
 Câu 4. Trong dao động điều hoà, so với li độ thì vận tốc của vật biến thiên
 A. cùng pha.

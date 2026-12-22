@@ -8,24 +8,28 @@ A. đo tốc độ truyền âm trong không khí.
 *B. đo tần số của sóng âm bằng dao động kí điện tử.
 C. đo bước sóng của ánh sáng.
 D. đo cường độ âm bằng micro.
+Lời giải: Bài thực hành dùng micro thu âm và dao động kí điện tử để hiển thị đồ thị dao động âm, từ đó đo chu kì và tính tần số âm.
 
 Câu 2. Trong bài thực hành, bộ phận thu sóng âm và biến dao động âm thành tín hiệu điện đưa vào dao động kí điện tử là
 A. loa.
 B. máy phát tần số.
 *C. micro.
 D. âm thoa.
+Lời giải: Micro biến dao động âm thành tín hiệu điện đưa vào dao động kí. Loa và máy phát tần số tạo ra âm.
 
 Câu 3. Trên màn hình của dao động kí điện tử, trục nằm ngang biểu diễn
 *A. thời gian.
 B. điện áp.
 C. cường độ âm.
 D. tần số.
+Lời giải: Trên màn hình dao động kí, trục ngang là thời gian, trục đứng là điện áp (tỉ lệ với li độ dao động âm).
 
 Câu 4. Núm điều chỉnh trên dao động kí điện tử cho biết giá trị thời gian ứng với mỗi ô theo phương ngang là
 A. VOLTS/DIV.
 B. POWER.
 C. FOCUS.
 *D. TIME/DIV.
+Lời giải: Núm TIME/DIV đặt thời gian ứng với một ô theo phương ngang; VOLTS/DIV đặt điện áp ứng với một ô theo phương đứng.
 
 Câu 5. Trên màn hình dao động kí, núm TIME/DIV đặt ở 0,5 ms/ô, một chu kì của tín hiệu âm chiếm 4 ô theo phương ngang. Tần số của âm là
 *A. 500 Hz.
@@ -46,6 +50,7 @@ A. chỉ đo một lần với một chu kì.
 B. đặt micro càng xa nguồn âm càng tốt.
 C. tăng thật lớn độ to của loa.
 *D. đo khoảng thời gian của nhiều chu kì rồi chia cho số chu kì, lặp lại phép đo nhiều lần.
+Lời giải: Đo thời gian của nhiều chu kì rồi chia cho số chu kì giúp giảm sai số đọc; lặp lại nhiều lần rồi lấy trung bình.
 
 Câu 8. Một nhóm học sinh đo tần số âm ba lần được các giá trị 498 Hz, 502 Hz, 500 Hz. Kết quả đo (lấy sai số tuyệt đối trung bình) được viết là
 A. $f = 500 \pm 2$ Hz.

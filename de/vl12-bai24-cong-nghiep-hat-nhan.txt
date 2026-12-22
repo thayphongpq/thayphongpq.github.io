@@ -15,6 +15,7 @@ A. chì.
 *B. nước nặng hoặc than chì (graphite).
 C. cadmium.
 D. uranium.
+Lời giải: Chất làm chậm phải có hạt nhân nhẹ, ít hấp thụ neutron, như nước nặng hoặc than chì. Cadmium hấp thụ mạnh neutron nên dùng làm thanh điều khiển; uranium là nhiên liệu.
 
 Câu 3. Để phản ứng phân hạch dây chuyền trong lò phản ứng của nhà máy điện hạt nhân được duy trì ổn định, hệ số nhân neutron $k$ phải thỏa mãn
 A. $k < 1$.
@@ -35,12 +36,14 @@ A. $^{60}_{27}\text{Co}$.
 *B. $^{14}_{6}\text{C}$.
 C. $^{131}_{53}\text{I}$.
 D. $^{235}_{92}\text{U}$.
+Lời giải: Sinh vật sống luôn hấp thụ carbon có lẫn $^{14}_{6}\text{C}$; khi chết, $^{14}\text{C}$ phân rã với chu kì bán rã khoảng 5 730 năm, đo lượng còn lại suy ra tuổi cổ vật.
 
 Câu 6. Trong y học, nguồn phóng xạ $^{60}_{27}\text{Co}$ phát tia $\gamma$ được dùng để
 A. chụp ảnh tim mạch thay cho siêu âm.
 B. làm thuốc bổ sung cho người bệnh.
 *C. xạ trị, tiêu diệt các tế bào ung thư.
 D. khử trùng vết thương bằng cách bôi trực tiếp lên da.
+Lời giải: Tia $\gamma$ của $^{60}\text{Co}$ có năng lượng lớn, chiếu tập trung vào khối u để tiêu diệt tế bào ung thư (xạ trị).
 
 Câu 7. Công suất nhiệt của một lò phản ứng hạt nhân là 1600 MW. Mỗi phân hạch $^{235}_{92}\text{U}$ tỏa ra năng lượng 200 MeV; $1\ \text{MeV} = 1{,}6 \cdot 10^{-13}$ J. Số phân hạch xảy ra trong lò trong mỗi giây là
 *A. $5 \cdot 10^{19}$.

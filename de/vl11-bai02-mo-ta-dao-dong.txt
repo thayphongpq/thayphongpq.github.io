@@ -8,24 +8,28 @@ Câu 1. Chu kì của dao động điều hoà là
 B. số dao động toàn phần vật thực hiện được trong một giây.
 C. khoảng thời gian vật đi từ vị trí cân bằng ra biên.
 D. độ lệch lớn nhất của vật so với vị trí cân bằng.
+Lời giải: Chu kì T là thời gian vật thực hiện một dao động toàn phần. Số dao động trong một giây là tần số f; độ lệch lớn nhất là biên độ.
 
 Câu 2. Trong hệ SI, đơn vị của tần số góc $\omega$ là
 A. héc (Hz).
 B. giây (s).
 *C. rađian trên giây (rad/s).
 D. rađian (rad).
+Lời giải: Tần số góc $\omega = 2\pi f$ đo bằng rađian trên giây (rad/s); tần số f mới đo bằng héc (Hz).
 
 Câu 3. Hệ thức liên hệ giữa tần số góc $\omega$ và tần số $f$ của dao động điều hoà là
 A. $\omega = \dfrac{2\pi}{f}$.
 *B. $\omega = 2\pi f$.
 C. $\omega = \dfrac{f}{2\pi}$.
 D. $\omega = \pi f$.
+Lời giải: Một dao động ứng với góc $2\pi$ rad nên $\omega = \dfrac{2\pi}{T} = 2\pi f$.
 
 Câu 4. Trong phương trình $x = A\cos(\omega t + \varphi)$, đại lượng $(\omega t + \varphi)$ được gọi là
 A. biên độ của dao động.
 B. tần số góc của dao động.
 C. pha ban đầu của dao động.
 *D. pha của dao động tại thời điểm $t$.
+Lời giải: $(\omega t + \varphi)$ là pha của dao động tại thời điểm $t$; tại $t = 0$ pha bằng $\varphi$, gọi là pha ban đầu.
 
 Câu 5. Một vật dao động điều hoà thực hiện được 30 dao động toàn phần trong 15 s. Tần số dao động của vật là
 A. 0,5 Hz.

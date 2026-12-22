@@ -8,24 +8,28 @@ A. $W = m\omega A^2$.
 *B. $W = \dfrac{1}{2}m\omega^2 A^2$.
 C. $W = \dfrac{1}{2}m\omega A^2$.
 D. $W = m\omega^2 A$.
+Lời giải: Cơ năng bằng động năng cực đại: $W = \dfrac{1}{2}mv_{max}^2 = \dfrac{1}{2}m\omega^2 A^2$.
 
 Câu 2. Khi một vật dao động điều hoà đi từ vị trí biên về vị trí cân bằng thì
 A. động năng giảm, thế năng tăng.
 B. động năng và thế năng đều tăng.
 C. động năng và thế năng đều giảm.
 *D. động năng tăng, thế năng giảm.
+Lời giải: Từ biên về vị trí cân bằng, tốc độ tăng nên động năng tăng; li độ giảm nên thế năng giảm. Tổng của chúng (cơ năng) không đổi.
 
 Câu 3. Trong dao động điều hoà của con lắc lò xo, bỏ qua mọi lực cản, cơ năng của vật
 *A. không đổi và tỉ lệ với bình phương biên độ.
 B. biến thiên tuần hoàn theo thời gian.
 C. tỉ lệ với biên độ dao động.
 D. bằng 0 khi vật đi qua vị trí cân bằng.
+Lời giải: Bỏ qua lực cản, cơ năng được bảo toàn: $W = \dfrac{1}{2}kA^2$, không đổi và tỉ lệ với bình phương biên độ.
 
 Câu 4. Con lắc lò xo có độ cứng $k$, vật ở li độ $x$. Thế năng đàn hồi của con lắc là
 A. $W_t = kx$.
 B. $W_t = kx^2$.
 *C. $W_t = \dfrac{1}{2}kx^2$.
 D. $W_t = \dfrac{1}{2}kx$.
+Lời giải: Thế năng đàn hồi của lò xo biến dạng $x$: $W_t = \dfrac{1}{2}kx^2$.
 
 Câu 5. Một con lắc lò xo có độ cứng 100 N/m dao động điều hoà với biên độ 5 cm. Cơ năng của con lắc là
 A. 250 J.

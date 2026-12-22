@@ -8,36 +8,42 @@ Câu 1. Dao động tắt dần là dao động có
 B. biên độ tăng dần theo thời gian.
 C. chu kì tăng dần theo thời gian.
 D. biên độ không đổi theo thời gian.
+Lời giải: Dao động tắt dần có biên độ (và cơ năng) giảm dần theo thời gian do lực cản.
 
 Câu 2. Nguyên nhân gây ra dao động tắt dần của con lắc dao động trong không khí là
 A. do trọng lực tác dụng lên vật.
 B. do lực đàn hồi của lò xo.
 *C. do lực cản của môi trường (lực ma sát, lực cản không khí).
 D. do ngoại lực tuần hoàn tác dụng lên vật.
+Lời giải: Lực cản của môi trường (ma sát, lực cản không khí) sinh công âm, làm cơ năng giảm dần nên dao động tắt dần.
 
 Câu 3. Khi ổn định, dao động cưỡng bức có tần số
 A. bằng tần số dao động riêng của hệ.
 B. luôn lớn hơn tần số của ngoại lực.
 C. giảm dần theo thời gian.
 *D. bằng tần số của ngoại lực cưỡng bức.
+Lời giải: Khi ổn định, vật dao động theo nhịp của ngoại lực nên tần số dao động cưỡng bức bằng tần số của ngoại lực.
 
 Câu 4. Hiện tượng cộng hưởng xảy ra khi
 A. tần số của ngoại lực rất lớn so với tần số riêng của hệ.
 *B. tần số của ngoại lực cưỡng bức bằng tần số dao động riêng của hệ.
 C. biên độ của ngoại lực bằng 0.
 D. lực cản của môi trường rất lớn.
+Lời giải: Cộng hưởng là hiện tượng biên độ dao động cưỡng bức tăng mạnh khi tần số ngoại lực bằng (hoặc rất gần) tần số riêng của hệ.
 
 Câu 5. Thiết bị nào sau đây là ứng dụng của dao động tắt dần?
 A. Hộp đàn của đàn ghi-ta.
 B. Lò vi sóng.
 *C. Bộ phận giảm xóc của ô tô, xe máy.
 D. Con lắc của đồng hồ quả lắc.
+Lời giải: Giảm xóc dùng dầu nhớt để dao động của khung xe tắt nhanh. Hộp đàn ghi-ta là ứng dụng cộng hưởng; con lắc đồng hồ được bổ sung năng lượng để dao động duy trì.
 
 Câu 6. Biên độ của dao động cưỡng bức KHÔNG phụ thuộc vào
 *A. pha ban đầu của ngoại lực cưỡng bức.
 B. biên độ của ngoại lực cưỡng bức.
 C. tần số của ngoại lực cưỡng bức.
 D. lực cản của môi trường.
+Lời giải: Biên độ dao động cưỡng bức phụ thuộc biên độ và tần số của ngoại lực và lực cản của môi trường, không phụ thuộc pha ban đầu của ngoại lực.
 
 Câu 7. Một người xách một xô nước đi trên đường, mỗi bước đi dài 60 cm. Chu kì dao động riêng của nước trong xô là 0,8 s. Nước trong xô bị sóng sánh mạnh nhất khi người đó đi với tốc độ
 A. 1,33 m/s.

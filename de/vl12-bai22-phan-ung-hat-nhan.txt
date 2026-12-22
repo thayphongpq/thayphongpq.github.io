@@ -22,6 +22,7 @@ Câu 3. Trong một phản ứng hạt nhân, các đại lượng luôn đượ
 B. số proton và khối lượng nghỉ.
 C. số neutron và số proton.
 D. khối lượng nghỉ và số nucleon.
+Lời giải: Phản ứng hạt nhân bảo toàn số nucleon (số khối A) và điện tích (số Z); khối lượng nghỉ không bảo toàn, số proton và số neutron riêng rẽ cũng có thể thay đổi.
 
 Câu 4. Hạt nhân $^{4}_{2}\text{He}$ có khối lượng 4,0015 u. Cho $m_p = 1{,}0073$ u, $m_n = 1{,}0087$ u, $1\ \text{u} = 931{,}5\ \text{MeV}/c^2$. Năng lượng liên kết của hạt nhân $^{4}_{2}\text{He}$ xấp xỉ bằng
 A. 0,0305 MeV.
@@ -35,6 +36,7 @@ A. hai hạt nhân nhẹ kết hợp thành một hạt nhân nặng hơn.
 B. một hạt nhân tự phát ra tia phóng xạ.
 *C. một hạt nhân nặng hấp thụ một neutron rồi vỡ thành hai hạt nhân có khối lượng trung bình.
 D. một hạt nhân hấp thụ một photon rồi phát ra một electron.
+Lời giải: Phân hạch: hạt nhân nặng (như U-235) hấp thụ một neutron chậm, vỡ thành hai hạt nhân trung bình và vài neutron, toả năng lượng. Hai hạt nhân nhẹ kết hợp là phản ứng nhiệt hạch.
 
 Câu 6. Phản ứng nhiệt hạch chỉ xảy ra được ở điều kiện
 *A. nhiệt độ rất cao (hàng chục triệu độ).

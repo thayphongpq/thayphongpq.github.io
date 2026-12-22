@@ -8,6 +8,7 @@ A. Li độ.
 B. Vận tốc.
 C. Động năng.
 *D. Cơ năng.
+Lời giải: Khi bỏ qua lực cản, cơ năng được bảo toàn. Li độ, vận tốc, động năng đều biến thiên theo thời gian.
 
 Câu 2. Một con lắc lò xo dao động điều hoà với biên độ 8 cm. Khi vật ở li độ 4 cm thì tỉ số giữa động năng và thế năng của con lắc là
 *A. 3.

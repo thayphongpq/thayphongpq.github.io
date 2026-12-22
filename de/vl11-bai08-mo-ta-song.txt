@@ -8,24 +8,28 @@ A. sự chuyển động của các phần tử vật chất theo phương truy�
 B. dao động điện từ lan truyền trong chân không.
 *C. dao động cơ lan truyền trong một môi trường.
 D. sự chuyển động thẳng đều của một vật trong môi trường.
+Lời giải: Sóng cơ là dao động cơ lan truyền trong môi trường vật chất; các phần tử chỉ dao động tại chỗ chứ không chuyển động theo sóng.
 
 Câu 2. Bước sóng là
 A. quãng đường sóng truyền được trong một giây.
 *B. quãng đường sóng truyền được trong một chu kì.
 C. khoảng cách giữa hai điểm bất kì trên phương truyền sóng.
 D. độ lệch lớn nhất của phần tử môi trường so với vị trí cân bằng.
+Lời giải: Bước sóng $\lambda$ là quãng đường sóng truyền được trong một chu kì: $\lambda = vT$. Quãng đường truyền trong một giây là tốc độ truyền sóng.
 
 Câu 3. Một sóng có tần số $f$, bước sóng $\lambda$, truyền với tốc độ $v$. Hệ thức đúng là
 *A. $v = \lambda f$.
 B. $v = \dfrac{\lambda}{f}$.
 C. $\lambda = vf$.
 D. $f = \lambda v$.
+Lời giải: Trong một chu kì sóng truyền được một bước sóng: $\lambda = vT = \dfrac{v}{f}$, nên $v = \lambda f$.
 
 Câu 4. Sóng cơ KHÔNG truyền được trong
 A. chất rắn.
 B. chất lỏng.
 C. chất khí.
 *D. chân không.
+Lời giải: Sóng cơ cần môi trường vật chất để truyền dao động, nên không truyền được trong chân không.
 
 Câu 5. Một sóng truyền trên mặt nước với tần số 50 Hz và tốc độ 2 m/s. Bước sóng của sóng là
 A. 100 cm.
@@ -53,6 +57,7 @@ Câu 8. Khi sóng cơ truyền trong một môi trường, các phần tử củ
 B. chuyển động theo sóng với tốc độ bằng tốc độ truyền sóng.
 C. đứng yên hoàn toàn.
 D. chuyển động tròn đều quanh nguồn sóng.
+Lời giải: Khi sóng truyền, các phần tử chỉ dao động quanh vị trí cân bằng của chúng; cái được truyền đi là trạng thái dao động và năng lượng.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một sóng truyền trên mặt nước với tần số 10 Hz và tốc độ 40 cm/s.

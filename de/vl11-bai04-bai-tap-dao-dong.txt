@@ -8,6 +8,7 @@ A. $\dfrac{\pi}{6}$ rad.
 B. $\left(\pi t - \dfrac{\pi}{6}\right)$ rad.
 *C. $-\dfrac{\pi}{6}$ rad.
 D. $\pi$ rad.
+Lời giải: So với dạng $x = A\cos(\omega t + \varphi)$: $A = 10$ cm, $\omega = \pi$ rad/s, pha ban đầu $\varphi = -\dfrac{\pi}{6}$ rad.
 
 Câu 2. Một vật dao động điều hoà với biên độ 5 cm và chu kì 2 s. Quãng đường vật đi được trong một chu kì là
 *A. 20 cm.

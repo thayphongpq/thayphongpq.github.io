@@ -8,24 +8,28 @@ A. đo tần số của âm thoa bằng dao động kí điện tử.
 B. đo cường độ âm tại một điểm.
 C. đo bước sóng của ánh sáng đơn sắc.
 *D. đo tốc độ truyền âm trong không khí.
+Lời giải: Bài thực hành đo tốc độ truyền âm trong không khí bằng hiện tượng sóng dừng (cộng hưởng âm) trong ống.
 
 Câu 2. Bộ dụng cụ chính dùng trong bài thực hành đo tốc độ truyền âm gồm
 A. lò xo, vật nặng, đồng hồ bấm giây.
 B. nguồn sáng laser, khe Y-âng, màn chắn.
 *C. ống cộng hưởng có pit-tông và thước đo, loa nhỏ, máy phát tần số.
 D. dây đàn hồi, cần rung, thước kẹp.
+Lời giải: Dụng cụ chính: ống cộng hưởng có pit-tông và thước đo, loa nhỏ đặt ở miệng ống, máy phát tần số để đặt tần số âm.
 
 Câu 3. Phương pháp đo tốc độ truyền âm trong bài thực hành dựa trên hiện tượng
 A. tán sắc ánh sáng.
 *B. sóng dừng (cộng hưởng âm) trong cột không khí.
 C. phản xạ toàn phần.
 D. dao động tắt dần.
+Lời giải: Khi chiều dài cột khí phù hợp sẽ có sóng dừng, âm nghe to nhất (cộng hưởng); đo khoảng cách giữa các vị trí đó suy ra $\lambda$, rồi $v = \lambda f$.
 
 Câu 4. Khi dịch chuyển pit-tông trong ống cộng hưởng, khoảng cách giữa hai vị trí liên tiếp của pit-tông mà tại đó nghe thấy âm to nhất bằng
 *A. $\dfrac{\lambda}{2}$.
 B. $\lambda$.
 C. $\dfrac{\lambda}{4}$.
 D. $2\lambda$.
+Lời giải: Hai vị trí cộng hưởng liên tiếp ứng với cột khí dài thêm một bó sóng, tức $\dfrac{\lambda}{2}$.
 
 Câu 5. Máy phát tần số đặt ở 500 Hz. Khoảng cách giữa hai vị trí liên tiếp của pit-tông nghe thấy âm to nhất là 34 cm. Tốc độ truyền âm trong không khí là
 A. 170 m/s.
@@ -46,6 +50,7 @@ Câu 7. Để kết quả đo tốc độ truyền âm chính xác hơn, cần
 B. chỉ đo một lần với tần số thật lớn.
 C. bật loa với âm lượng lớn nhất có thể.
 D. tiến hành ở nơi có nhiều tiếng ồn.
+Lời giải: Đo nhiều lần, có thể với nhiều tần số khác nhau, rồi lấy giá trị trung bình để giảm sai số ngẫu nhiên.
 
 Câu 8. Giữ nguyên các điều kiện khác, nếu tăng tần số âm do loa phát ra thì khoảng cách giữa hai vị trí liên tiếp của pit-tông nghe thấy âm to nhất sẽ
 A. tăng.

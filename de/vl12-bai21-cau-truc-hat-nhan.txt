@@ -22,6 +22,7 @@ A. cùng số khối nhưng khác số proton.
 *B. cùng số proton nhưng khác số neutron.
 C. cùng số neutron nhưng khác số proton.
 D. cùng số nucleon và cùng số neutron.
+Lời giải: Đồng vị là các hạt nhân cùng số proton Z (cùng nguyên tố) nhưng khác số neutron, nên số khối A khác nhau.
 
 Câu 4. Hạt nhân carbon có 6 proton và 8 neutron được kí hiệu là
 A. $^{8}_{6}\text{C}$.
@@ -42,6 +43,7 @@ A. khối lượng của một nguyên tử hydrogen $^{1}_{1}\text{H}$.
 *B. $\dfrac{1}{12}$ khối lượng của một nguyên tử carbon $^{12}_{6}\text{C}$.
 C. khối lượng của một proton.
 D. $\dfrac{1}{16}$ khối lượng của một nguyên tử oxygen $^{16}_{8}\text{O}$.
+Lời giải: Theo quy ước, $1\ \text{u} = \dfrac{1}{12}$ khối lượng nguyên tử $^{12}_{6}\text{C}$, khoảng $1{,}66 \cdot 10^{-27}$ kg.
 
 Câu 7. Lấy $N_A = 6{,}02 \cdot 10^{23}$ mol⁻¹, khối lượng mol của $^{16}_{8}\text{O}$ là 16 g/mol. Số proton có trong 16 g $^{16}_{8}\text{O}$ là
 *A. $4{,}82 \cdot 10^{24}$.

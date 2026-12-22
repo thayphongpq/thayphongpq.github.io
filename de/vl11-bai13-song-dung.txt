@@ -8,24 +8,28 @@ A. lan truyền mãi theo một chiều.
 B. chỉ truyền được trong chân không.
 *C. có các nút sóng và bụng sóng cố định trong không gian.
 D. có biên độ như nhau tại mọi điểm.
+Lời giải: Sóng dừng có các nút (luôn đứng yên) và bụng (dao động mạnh nhất) nằm cố định trong không gian.
 
 Câu 2. Khi có sóng dừng trên một sợi dây với bước sóng $\lambda$, khoảng cách giữa hai nút sóng liên tiếp là
 A. $\lambda$.
 B. $2\lambda$.
 C. $\dfrac{\lambda}{4}$.
 *D. $\dfrac{\lambda}{2}$.
+Lời giải: Hai nút sóng liên tiếp cách nhau $\dfrac{\lambda}{2}$; hai bụng liên tiếp cũng cách nhau $\dfrac{\lambda}{2}$.
 
 Câu 3. Khi có sóng dừng trên một sợi dây với bước sóng $\lambda$, khoảng cách giữa một nút sóng và bụng sóng liền kề là
 *A. $\dfrac{\lambda}{4}$.
 B. $\dfrac{\lambda}{2}$.
 C. $\lambda$.
 D. $2\lambda$.
+Lời giải: Nút và bụng liền kề cách nhau một phần tư bước sóng, $\dfrac{\lambda}{4}$.
 
 Câu 4. Điều kiện để có sóng dừng trên một sợi dây dài $\ell$ có hai đầu cố định là ($k$ là số bụng sóng)
 A. $\ell = k\lambda$.
 *B. $\ell = \dfrac{k\lambda}{2}$.
 C. $\ell = \dfrac{k\lambda}{4}$.
 D. $\ell = (2k + 1)\lambda$.
+Lời giải: Hai đầu cố định là hai nút, giữa chúng có k bó sóng, mỗi bó dài $\dfrac{\lambda}{2}$, nên $\ell = k\dfrac{\lambda}{2}$.
 
 Câu 5. Một sợi dây dài 1,2 m có hai đầu cố định, trên dây có sóng dừng với 3 bụng sóng. Bước sóng của sóng trên dây là
 A. 1,2 m.
@@ -39,6 +43,7 @@ Câu 6. Sóng dừng trên sợi dây được tạo thành do
 B. sự tắt dần của sóng trên dây.
 C. sự truyền sóng trong chân không.
 D. sự cộng hưởng của dây với ánh sáng.
+Lời giải: Sóng tới và sóng phản xạ cùng tần số, truyền ngược chiều trên cùng một phương giao thoa với nhau tạo ra sóng dừng.
 
 Câu 7. Một sợi dây dài 1 m có hai đầu cố định, dao động với tần số 50 Hz, trên dây có sóng dừng với 4 bụng sóng. Tốc độ truyền sóng trên dây là
 A. 50 m/s.

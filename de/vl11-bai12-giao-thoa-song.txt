@@ -8,24 +8,28 @@ A. cùng biên độ nhưng khác tần số.
 *B. cùng phương, cùng tần số và có hiệu số pha không đổi theo thời gian.
 C. có pha ban đầu thay đổi ngẫu nhiên theo thời gian.
 D. khác phương, khác tần số.
+Lời giải: Hai nguồn kết hợp dao động cùng phương, cùng tần số và có hiệu số pha không đổi theo thời gian, nên vân giao thoa đứng yên.
 
 Câu 2. Trong giao thoa sóng trên mặt nước với hai nguồn kết hợp cùng pha, bước sóng $\lambda$, những điểm dao động với biên độ cực đại có hiệu đường đi $d_2 - d_1$ thoả mãn ($k$ là số nguyên)
 *A. $d_2 - d_1 = k\lambda$.
 B. $d_2 - d_1 = \left(k + \dfrac{1}{2}\right)\lambda$.
 C. $d_2 - d_1 = \dfrac{k\lambda}{4}$.
 D. $d_2 - d_1 = (2k + 1)\lambda$.
+Lời giải: Hai nguồn cùng pha: điểm có hiệu đường đi bằng số nguyên lần bước sóng, $d_2 - d_1 = k\lambda$, nhận hai sóng cùng pha nên dao động cực đại.
 
 Câu 3. Trong giao thoa sóng với hai nguồn kết hợp cùng pha, những điểm dao động với biên độ cực tiểu có hiệu đường đi thoả mãn ($k$ là số nguyên)
 A. $d_2 - d_1 = k\lambda$.
 B. $d_2 - d_1 = 2k\lambda$.
 C. $d_2 - d_1 = \dfrac{k\lambda}{4}$.
 *D. $d_2 - d_1 = \left(k + \dfrac{1}{2}\right)\lambda$.
+Lời giải: Hai nguồn cùng pha: điểm có $d_2 - d_1 = \left(k + \dfrac{1}{2}\right)\lambda$ nhận hai sóng ngược pha nên dao động cực tiểu.
 
 Câu 4. Trong thí nghiệm Y-âng về giao thoa ánh sáng, khoảng cách giữa hai khe là $a$, khoảng cách từ hai khe đến màn là $D$, bước sóng ánh sáng là $\lambda$. Khoảng vân được tính bằng công thức
 A. $i = \dfrac{\lambda a}{D}$.
 B. $i = \dfrac{aD}{\lambda}$.
 *C. $i = \dfrac{\lambda D}{a}$.
 D. $i = \dfrac{D}{\lambda a}$.
+Lời giải: Khoảng vân $i = \dfrac{\lambda D}{a}$: tỉ lệ với bước sóng và khoảng cách tới màn, tỉ lệ nghịch với khoảng cách hai khe.
 
 Câu 5. Trong giao thoa sóng trên mặt nước với hai nguồn cùng pha, bước sóng là 2 cm. Khoảng cách giữa hai cực đại giao thoa liên tiếp trên đoạn thẳng nối hai nguồn là
 *A. 1 cm.

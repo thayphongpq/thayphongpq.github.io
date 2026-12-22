@@ -15,6 +15,7 @@ Câu 2. Một mặt phẳng diện tích $S$ đặt trong từ trường đều 
 B. $\Phi = BS\sin\alpha$.
 C. $\Phi = \dfrac{B}{S}\cos\alpha$.
 D. $\Phi = BS\tan\alpha$.
+Lời giải: Từ thông $\Phi = BS\cos\alpha$, với $\alpha$ là góc giữa $\vec B$ và pháp tuyến $\vec n$: lớn nhất khi $\vec B$ vuông góc với mặt phẳng ($\alpha = 0$), bằng 0 khi $\vec B$ song song với mặt phẳng.
 
 Câu 3. Hiện tượng cảm ứng điện từ xảy ra trong một mạch kín khi
 A. mạch được đặt trong một từ trường rất mạnh.

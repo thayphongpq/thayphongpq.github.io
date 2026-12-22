@@ -8,6 +8,7 @@ Câu 1. Tia $\alpha$ là dòng các hạt nhân
 B. $^{1}_{1}\text{H}$.
 C. $^{2}_{1}\text{H}$.
 D. $^{3}_{2}\text{He}$.
+Lời giải: Tia $\alpha$ là dòng hạt nhân helium $^{4}_{2}\text{He}$, gồm 2 proton và 2 neutron.
 
 Câu 2. Khi bay qua khoảng giữa hai bản của một tụ điện tích điện, tia phóng xạ KHÔNG bị lệch là
 A. tia $\alpha$.
@@ -21,6 +22,7 @@ A. Tốc độ phân rã phóng xạ tăng khi tăng nhiệt độ của mẫu.
 B. Tốc độ phân rã phóng xạ tăng khi tăng áp suất lên mẫu.
 *C. Phóng xạ là quá trình tự phát, không chịu tác động của các yếu tố bên ngoài.
 D. Phóng xạ chỉ xảy ra với các hạt nhân nhẹ.
+Lời giải: Phóng xạ xảy ra tự phát do cấu trúc hạt nhân, không phụ thuộc nhiệt độ, áp suất hay trạng thái hoá học của mẫu; nhiều hạt nhân nặng như U, Ra cũng phóng xạ.
 
 Câu 4. Một chất phóng xạ có chu kì bán rã $T$. Sau thời gian $3T$, số hạt nhân chưa phân rã còn lại bằng bao nhiêu phần số hạt nhân ban đầu?
 A. $\dfrac{1}{3}$.
@@ -34,6 +36,7 @@ Câu 5. Hằng số phóng xạ $\lambda$ liên hệ với chu kì bán rã $T$ 
 B. $\lambda = \dfrac{T}{\ln 2}$.
 C. $\lambda = T\ln 2$.
 D. $\lambda = \dfrac{1}{2T}$.
+Lời giải: Sau một chu kì bán rã số hạt còn một nửa: $e^{-\lambda T} = \dfrac{1}{2}$, suy ra $\lambda T = \ln 2$, tức $\lambda = \dfrac{\ln 2}{T}$.
 
 Câu 6. Hạt nhân $^{238}_{92}\text{U}$ phóng xạ $\alpha$. Hạt nhân con tạo thành là
 A. $^{238}_{90}\text{Th}$.
@@ -54,6 +57,7 @@ A. một proton trong hạt nhân biến thành neutron, phát ra positron.
 B. một electron ở lớp vỏ nguyên tử bị bứt ra.
 C. hạt nhân phát ra một hạt $^{4}_{2}\text{He}$.
 *D. một neutron trong hạt nhân biến thành proton, phát ra electron và phản neutrino.
+Lời giải: Trong phóng xạ $\beta^-$, một neutron trong hạt nhân biến thành proton, phát ra electron và phản neutrino: $n \to p + e^- + \bar\nu$. Electron này sinh ra trong hạt nhân, không phải electron ở lớp vỏ.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Đồng vị cobalt $^{60}_{27}\text{Co}$ phóng xạ $\beta^-$ với chu kì bán rã 5,27 năm, được dùng trong xạ trị và kiểm tra khuyết tật vật liệu.
