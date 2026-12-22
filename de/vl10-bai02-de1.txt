@@ -15,36 +15,42 @@ Câu 2. Trên thiết bị thí nghiệm, kí hiệu "DC" hoặc dấu "–" cho
 B. dòng điện xoay chiều.
 C. cực dương.
 D. đầu vào.
+Lời giải: DC (direct current) hoặc dấu “–” chỉ dòng điện một chiều.
 
 Câu 3. Trên thiết bị thí nghiệm, kí hiệu "AC" hoặc dấu "~" cho biết
 A. dòng điện một chiều.
 *B. dòng điện xoay chiều.
 C. cực âm.
 D. đầu ra.
+Lời giải: AC (alternating current) hoặc dấu “~” chỉ dòng điện xoay chiều.
 
 Câu 4. Kí hiệu "Input (I)" trên thiết bị điện có nghĩa là
 A. đầu ra.
 B. cực dương.
 *C. đầu vào.
 D. dòng điện xoay chiều.
+Lời giải: Input nghĩa là đầu vào; Output là đầu ra.
 
 Câu 5. Trên thiết bị thí nghiệm, cực dương của thiết bị điện thường được kí hiệu bằng
 *A. dấu "+" hoặc màu đỏ.
 B. dấu "–" hoặc màu xanh.
 C. chữ "AC".
 D. chữ "Output".
+Lời giải: Cực dương kí hiệu “+” hoặc màu đỏ; cực âm kí hiệu “–” hoặc màu xanh.
 
 Câu 6. Khi sử dụng các thiết bị đun nóng trong phòng thực hành, nguy cơ cần chú ý là
 A. làm mốc thấu kính.
 *B. gây bỏng cho người sử dụng, gây nứt, vỡ các bộ phận làm bằng thuỷ tinh.
 C. làm sai thang đo của ampe kế.
 D. làm nhiễm từ các dụng cụ bằng sắt.
+Lời giải: Thiết bị đun nóng có thể gây bỏng, và thuỷ tinh nóng không đều dễ nứt, vỡ.
 
 Câu 7. Các thiết bị quang học như thấu kính, gương rất dễ bị mốc, xước, nứt, vỡ và dính bụi bẩn. Điều đó làm
 A. tăng độ sáng của ảnh.
 *B. ảnh hưởng đến đường truyền tia sáng và sai lệch kết quả thí nghiệm.
 C. thiết bị bị nhiễm điện.
 D. dòng điện trong mạch tăng lên.
+Lời giải: Mốc, xước, bụi trên thấu kính, gương làm lệch đường truyền tia sáng, khiến kết quả sai lệch.
 
 Câu 8. Khi đun nước bằng đèn cồn để đo nhiệt độ sôi của nước, người ta dùng bình thuỷ tinh chịu nhiệt mà không dùng cốc thuỷ tinh thường vì
 A. bình thuỷ tinh chịu nhiệt rẻ hơn.
@@ -58,18 +64,21 @@ A. đã chuẩn bị xong dụng cụ.
 B. cả nhóm đã có mặt đầy đủ.
 *C. được sự cho phép của giáo viên hướng dẫn thí nghiệm.
 D. đã đọc xong phần lí thuyết trong sách.
+Lời giải: Chỉ làm thí nghiệm khi giáo viên hướng dẫn cho phép.
 
 Câu 10. Trước khi cắm hoặc tháo thiết bị điện, cần
 A. kiểm tra lại số chỉ của ampe kế.
 *B. tắt công tắc nguồn thiết bị điện.
 C. tăng hiệu điện thế của nguồn lên mức cao nhất.
 D. nối thêm một dây dẫn dự phòng.
+Lời giải: Tắt công tắc nguồn trước khi cắm, tháo thiết bị để tránh điện giật và tia lửa điện.
 
 Câu 11. Chỉ được cắm phích/giắc cắm của thiết bị điện vào ổ cắm khi
 A. thiết bị đã được lau sạch.
 B. ổ cắm còn mới.
 *C. hiệu điện thế của nguồn điện tương ứng với hiệu điện thế định mức của dụng cụ.
 D. dây điện dài hơn 1 m.
+Lời giải: Chỉ cắm điện khi hiệu điện thế nguồn phù hợp với hiệu điện thế định mức của dụng cụ, tránh làm hỏng thiết bị.
 
 Câu 12. Một ampe kế có chốt "–" và hai chốt đo "0,6 A", "3 A". Khi mắc dây vào chốt "0,6 A" thì giới hạn đo của ampe kế là
 *A. 0,6 A.
@@ -83,12 +92,14 @@ A. số chỉ của ampe kế chính xác hơn.
 *B. có thể làm hỏng ampe kế.
 C. dòng điện trong mạch giảm xuống.
 D. ampe kế tự chuyển sang thang đo lớn hơn.
+Lời giải: Dòng điện vượt giới hạn đo có thể làm hỏng ampe kế.
 
 Câu 14. Đồng hồ đo điện đa năng có các chức năng chính là
 A. đo khối lượng, đo thời gian và đo nhiệt độ.
 *B. đo điện trở, đo hiệu điện thế và đo dòng điện AC, DC.
 C. đo áp suất, đo thể tích và đo lực.
 D. đo cường độ ánh sáng và đo độ ẩm.
+Lời giải: Đồng hồ đa năng đo điện trở, hiệu điện thế và cường độ dòng điện (AC, DC).
 
 Câu 15. Khi phát hiện người bị điện giật, cần
 A. dùng tay kéo ngay người bị nạn ra.
@@ -102,6 +113,7 @@ A. nơi cấm lửa.
 *B. lối thoát hiểm.
 C. nơi nguy hiểm về điện.
 D. chất độc môi trường.
+Lời giải: Biển nền xanh lá, hình người chạy về phía cửa là lối thoát hiểm.
 
 Câu 17. Khi có đám cháy trong phòng thực hành ở nơi có thiết bị điện, việc KHÔNG được làm là
 A. ngắt toàn bộ hệ thống điện.
@@ -153,6 +165,7 @@ Lời giải: 1,2 A vượt quá 0,6 A nên phải dùng chốt 3 A.
 
 Câu 2. Trên một máy biến áp dùng trong phòng thực hành có ghi "AC – DC POWER SUPPLY 3...24 V". Hiệu điện thế lớn nhất mà máy có thể cung cấp là bao nhiêu vôn?
 Đáp án: 24
+Lời giải: Dải 3...24 V cho biết hiệu điện thế lớn nhất là 24 V.
 
 Câu 3. Trên vỏ một bộ nguồn có các kí hiệu: DC, AC, Input, Output, "+". Có bao nhiêu kí hiệu cho biết loại dòng điện (một chiều hay xoay chiều)?
 Đáp án: 2

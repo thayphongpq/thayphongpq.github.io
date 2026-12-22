@@ -8,42 +8,49 @@ Câu 1. Bài toán cơ bản của động học là
 B. xác định lực tác dụng lên vật.
 C. xác định khối lượng của vật.
 D. xác định nguyên nhân gây ra chuyển động.
+Lời giải: Động học trả lời câu hỏi vật ở đâu vào lúc nào, tức xác định vị trí của vật tại các thời điểm.
 
 Câu 2. Hệ quy chiếu gồm
 A. vật làm mốc và hệ toạ độ.
 B. hệ toạ độ và đồng hồ.
 *C. hệ toạ độ kết hợp với mốc thời gian và đồng hồ đo thời gian.
 D. vật làm mốc và thước đo.
+Lời giải: Hệ quy chiếu = hệ toạ độ gắn với vật mốc + mốc thời gian và đồng hồ.
 
 Câu 3. Động học là phần vật lí nghiên cứu
 *A. chuyển động của vật mà không đề cập đến tác dụng của lực lên chuyển động.
 B. nguyên nhân gây ra chuyển động.
 C. sự cân bằng của các vật.
 D. năng lượng của vật.
+Lời giải: Động học mô tả chuyển động mà không xét lực; nguyên nhân chuyển động thuộc động lực học.
 
 Câu 4. Độ dịch chuyển là
 A. độ dài quãng đường vật đi được.
 *B. đại lượng vừa cho biết độ dài vừa cho biết hướng của sự thay đổi vị trí của vật.
 C. khoảng thời gian vật chuyển động.
 D. tốc độ của vật.
+Lời giải: Độ dịch chuyển cho biết cả độ dài và hướng của sự thay đổi vị trí.
 
 Câu 5. Đại lượng nào sau đây là đại lượng vectơ?
 A. Quãng đường đi được.
 B. Thời gian.
 *C. Độ dịch chuyển.
 D. Khối lượng.
+Lời giải: Độ dịch chuyển có độ lớn và hướng nên là vectơ; quãng đường, thời gian, khối lượng là đại lượng vô hướng.
 
 Câu 6. Độ dịch chuyển được biểu diễn bằng
 A. một đoạn thẳng không có hướng.
 *B. một mũi tên nối vị trí đầu và vị trí cuối của chuyển động, có độ dài tỉ lệ với độ lớn của độ dịch chuyển.
 C. một đường cong theo quỹ đạo của vật.
 D. một điểm tại vị trí cuối của vật.
+Lời giải: Vectơ độ dịch chuyển là mũi tên nối vị trí đầu đến vị trí cuối, dài tỉ lệ với độ lớn.
 
 Câu 7. Độ lớn của độ dịch chuyển bằng quãng đường đi được khi vật
 A. chuyển động thẳng và có đổi chiều.
 *B. chuyển động thẳng và không đổi chiều.
 C. chuyển động theo đường cong.
 D. chuyển động tròn.
+Lời giải: Chỉ khi vật chuyển động thẳng và không đổi chiều thì độ lớn độ dịch chuyển mới bằng quãng đường.
 
 Câu 8. Một ô tô chuyển động với tốc độ không đổi 36 km/h. Quãng đường ô tô đi được trong 10 s là
 A. 36 m.
@@ -64,6 +71,7 @@ A. hệ toạ độ có hai trục vuông góc Ox, Oy.
 *B. hệ toạ độ có gốc O (vị trí vật mốc) và trục Ox trùng với quỹ đạo chuyển động.
 C. bản đồ địa lí.
 D. một chiếc đồng hồ.
+Lời giải: Chuyển động thẳng chỉ cần một trục Ox trùng quỹ đạo, gốc O tại vật mốc.
 
 Câu 11. Trên bản vẽ có tỉ lệ $\dfrac{1}{1000}$, một điểm cách gốc toạ độ 3 cm. Trên thực tế, điểm đó cách gốc toạ độ
 A. 3 m.
@@ -77,12 +85,14 @@ A. 400 m và 400 m.
 *B. 400 m và 200 m.
 C. 200 m và 400 m.
 D. 300 m và 100 m.
+Lời giải: Quãng đường: 300 + 100 = 400 m. Độ dịch chuyển: 300 − 100 = 200 m.
 
 Câu 13. Một vận động viên chạy đúng một vòng sân rồi dừng lại tại vạch xuất phát. Độ dịch chuyển của vận động viên
 A. bằng chu vi sân.
 B. bằng nửa chu vi sân.
 *C. bằng 0.
 D. bằng đường kính sân.
+Lời giải: Vị trí đầu và cuối trùng nhau nên độ dịch chuyển bằng 0.
 
 Câu 14. Một người đi 3 km theo hướng đông rồi đi tiếp 4 km theo hướng bắc. Độ lớn độ dịch chuyển của người đó là
 A. 7 km.
@@ -103,6 +113,7 @@ A. vật có khối lượng nhỏ.
 *B. kích thước của vật rất nhỏ so với độ dài quãng đường đi được.
 C. vật chuyển động chậm.
 D. vật đứng yên.
+Lời giải: Vật được coi là chất điểm khi kích thước rất nhỏ so với quãng đường đi.
 
 Câu 17. Hai bạn cùng đi từ nhà A đến trường C. Bạn thứ nhất đi theo đường gấp khúc qua B, bạn thứ hai đi thẳng từ A đến C. Nhận xét nào đúng?
 A. Hai bạn có cùng quãng đường đi được.

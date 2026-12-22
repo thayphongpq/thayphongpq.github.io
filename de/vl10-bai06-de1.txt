@@ -8,48 +8,56 @@ Câu 1. Để đo tốc độ chuyển động của một vật trong phòng th
 B. khối lượng và thời gian chuyển động của vật.
 C. lực tác dụng và quãng đường.
 D. nhiệt độ và thời gian.
+Lời giải: $v = \dfrac{s}{t}$ nên cần đo quãng đường và thời gian.
 
 Câu 2. Đồng hồ đo thời gian hiện số dùng trong phòng thí nghiệm có thể đo thời gian chính xác đến
 A. phần mười giây.
 B. phần trăm giây.
 *C. phần nghìn giây.
 D. phút.
+Lời giải: Đồng hồ hiện số có độ chia nhỏ nhất 0,001 s, tức chính xác đến phần nghìn giây.
 
 Câu 3. Trong thí nghiệm đo tốc độ, cổng quang điện có vai trò
 A. đo quãng đường vật đi được.
 *B. như công tắc điều khiển mở/đóng đồng hồ đo thời gian.
 C. giữ và thả viên bi.
 D. đo đường kính viên bi.
+Lời giải: Khi vật chắn tia sáng, cổng quang điện gửi tín hiệu đóng/mở đồng hồ, như một công tắc.
 
 Câu 4. Ở chế độ MODE A ↔ B, đồng hồ đo thời gian hiện số đo
 A. thời gian vật chắn cổng quang điện nối với ổ A.
 B. tổng hai khoảng thời gian vật chắn hai cổng quang điện.
 *C. thời gian vật chuyển động từ cổng quang điện nối với ổ A tới cổng quang điện nối với ổ B.
 D. chu kì dao động của vật.
+Lời giải: MODE A ↔ B đo thời gian vật đi từ cổng nối ổ A tới cổng nối ổ B.
 
 Câu 5. Muốn đo tốc độ trung bình của viên bi khi đi từ cổng quang điện E đến cổng quang điện F (E nối ổ A, F nối ổ B), cần đặt đồng hồ ở chế độ
 A. MODE A.
 B. MODE B.
 C. MODE A + B.
 *D. MODE A ↔ B.
+Lời giải: Tốc độ trung bình từ E đến F cần thời gian đi giữa hai cổng: chế độ MODE A ↔ B.
 
 Câu 6. Trước mỗi lần thả viên bi, cần nhấn nút RESET của đồng hồ đo thời gian hiện số để
 *A. đưa số hiển thị về giá trị ban đầu 0.000.
 B. tắt nguồn đồng hồ.
 C. chuyển sang MODE T.
 D. tăng độ chính xác của thang đo.
+Lời giải: RESET đưa số chỉ về 0.000 để đo lần mới.
 
 Câu 7. Trong thí nghiệm đo tốc độ tức thời của viên bi thép, thước cặp được dùng để
 A. đo quãng đường giữa hai cổng quang điện.
 *B. đo đường kính viên bi thép.
 C. đo góc nghiêng của máng.
 D. đo thời gian bi chắn cổng quang điện.
+Lời giải: Thước cặp đo đường kính d của viên bi để tính tốc độ tức thời $v = \dfrac{d}{t}$.
 
 Câu 8. Trong bộ thí nghiệm đo tốc độ của viên bi, nam châm điện và công tắc được dùng để
 A. đo thời gian.
 *B. giữ và thả viên bi thép.
 C. đẩy viên bi chuyển động nhanh hơn.
 D. đo tốc độ của viên bi.
+Lời giải: Nam châm điện giữ viên bi; ngắt công tắc thì bi được thả.
 
 Câu 9. Cần rung của đồng hồ cần rung rung đều đặn khoảng 50 lần trong một giây. Khoảng thời gian giữa hai chấm liên tiếp trên băng giấy là
 A. 0,05 s.
@@ -63,6 +71,7 @@ A. 0,2 m/s.
 *B. 0,8 m/s.
 C. 1,25 m/s.
 D. 0,9 m/s.
+Lời giải: v = 0,40 : 0,50 = 0,8 m/s.
 
 Câu 11. Một viên bi có đường kính 2,0 cm chắn một cổng quang điện trong thời gian 0,020 s. Tốc độ tức thời của viên bi khi đi qua cổng quang điện xấp xỉ
 A. 0,4 m/s.
@@ -76,6 +85,7 @@ A. $v = d\cdot t$.
 *B. $v = \dfrac{d}{t}$.
 C. $v = \dfrac{t}{d}$.
 D. $v = d + t$.
+Lời giải: Viên bi đi được quãng đường bằng đường kính d trong thời gian chắn cổng t: $v \approx \dfrac{d}{t}$.
 
 Câu 13. Có thể coi $\dfrac{d}{t}$ là tốc độ tức thời của viên bi khi đi qua cổng quang điện vì
 A. viên bi có khối lượng nhỏ.
@@ -96,24 +106,28 @@ A. cắm mạnh và lắc cho chặt.
 *B. xoay đúng khe định vị, cắm thẳng giắc cắm, không rung, lắc chân cắm.
 C. cắm khi đồng hồ đang đo.
 D. cắm nghiêng để dễ rút ra.
+Lời giải: Cắm giắc đúng khe định vị, cắm thẳng, không rung lắc để không hỏng chân cắm.
 
 Câu 16. Sau khi kết thúc thí nghiệm đo tốc độ, cần
 A. để nguyên đồng hồ đang bật cho lớp sau.
 *B. tắt nguồn điện đồng hồ đo thời gian, tháo các dụng cụ thí nghiệm và sắp xếp ngăn nắp.
 C. tháo cổng quang điện khi đồng hồ đang bật.
 D. để viên bi trên máng.
+Lời giải: Xong thí nghiệm: tắt nguồn, tháo dụng cụ và sắp xếp ngăn nắp.
 
 Câu 17. Cảm biến chuyển động dùng để đo tốc độ của xe hoạt động dựa trên
 A. sóng điện từ phát ra từ xe.
 *B. sóng siêu âm truyền tới tấm cản gắn trên xe và sóng phản xạ từ xe trở lại cảm biến.
 C. tia laser chiếu lên xe.
 D. lực từ của nam châm.
+Lời giải: Cảm biến phát sóng siêu âm tới tấm cản trên xe và thu sóng phản xạ để tính khoảng cách, từ đó ra tốc độ.
 
 Câu 18. Trong thí nghiệm đo tốc độ, mỗi phép đo thời gian được lặp lại ba lần nhằm mục đích chính là
 A. làm cho viên bi chuyển động nhanh hơn.
 *B. lấy giá trị trung bình và tính sai số, hạn chế ảnh hưởng của sai số ngẫu nhiên.
 C. làm giảm sai số dụng cụ.
 D. kiểm tra đồng hồ có hỏng không.
+Lời giải: Đo lặp lại để lấy trung bình và tính sai số, hạn chế sai số ngẫu nhiên.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Đo tốc độ trung bình của viên bi thép đi giữa hai cổng quang điện E và F trên máng nhôm. Quãng đường EF = 0,500 m. Ba lần đo thời gian bi đi từ E đến F được: 0,625 s; 0,627 s; 0,623 s.
@@ -147,6 +161,7 @@ Lời giải: $\delta v = \delta s + \delta t = 0{,}2\% + 0{,}8\% = 1\%$; $\Delt
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Khoảng cách giữa hai cổng quang điện là 0,45 m. Viên bi đi từ cổng thứ nhất đến cổng thứ hai hết 0,30 s. Tốc độ trung bình của viên bi trên đoạn đó là bao nhiêu m/s?
 Đáp án: 1,5|1.5
+Lời giải: v = 0,45 : 0,30 = 1,5 m/s.
 
 Câu 2. Một viên bi có đường kính 2,4 cm chắn một cổng quang điện trong thời gian 0,012 s. Tốc độ tức thời của viên bi khi đi qua cổng là bao nhiêu m/s?
 Đáp án: 2
@@ -154,6 +169,7 @@ Lời giải: $v = \dfrac{0{,}024}{0{,}012} = 2$ m/s.
 
 Câu 3. Đồng hồ cần rung rung 50 lần trong một giây. Trên băng giấy, giữa chấm đầu và chấm cuối có 6 khoảng. Thời gian xe đi giữa hai chấm đó là bao nhiêu giây?
 Đáp án: 0,12|0.12
+Lời giải: Mỗi khoảng ứng với 1/50 = 0,02 s; 6 khoảng: 6 × 0,02 = 0,12 s.
 
 Câu 4. Một đoạn video quay chuyển động của một xe có 30 khung hình mỗi giây. Giữa hai khung hình liên tiếp, xe dịch chuyển được 1,5 cm. Tốc độ của xe là bao nhiêu m/s?
 Đáp án: 0,45|0.45

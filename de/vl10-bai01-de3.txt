@@ -8,6 +8,7 @@ A. phân tử, nguyên tử.
 B. electron, proton, neutron.
 *C. các hành tinh, ngôi sao, thiên hà.
 D. hạt nhân nguyên tử.
+Lời giải: Thế giới vĩ mô gồm các vật rất lớn như hành tinh, ngôi sao, thiên hà; phân tử, nguyên tử, electron, hạt nhân thuộc thế giới vi mô.
 
 Câu 2. Hiện tượng nào sau đây thuộc lĩnh vực quang học?
 *A. Cầu vồng xuất hiện sau cơn mưa.
@@ -21,24 +22,28 @@ A. hình thành kiến thức, kĩ năng cơ bản về Vật lí.
 B. vận dụng kiến thức để giải thích hiện tượng tự nhiên.
 C. phát triển năng lực tìm hiểu thế giới tự nhiên.
 *D. đào tạo học sinh trở thành nhà vật lí chuyên nghiệp ngay khi học xong lớp 10.
+Lời giải: Môn Vật lí phổ thông giúp hình thành kiến thức, kĩ năng và năng lực, không nhằm đào tạo nhà vật lí chuyên nghiệp ngay sau lớp 10.
 
 Câu 4. Vật lí là cơ sở của nhiều ngành khoa học khác. Ví dụ nào sau đây thể hiện mối liên hệ giữa Vật lí và Hoá học?
 A. Dùng kính thiên văn quan sát các ngôi sao.
 *B. Dùng hiểu biết về cấu tạo nguyên tử để giải thích liên kết hoá học.
 C. Đo nhiệt độ cơ thể bằng nhiệt kế.
 D. Dùng kính lúp quan sát côn trùng.
+Lời giải: Liên kết hoá học được giải thích bằng cấu tạo nguyên tử, một kiến thức của Vật lí.
 
 Câu 5. Thí nghiệm của Galilei về sự rơi của các vật đã
 A. chứng minh quan niệm của Aristotle là đúng.
 *B. bác bỏ quan niệm vật nặng rơi nhanh hơn vật nhẹ.
 C. chứng minh mọi vật đều không rơi trong chân không.
 D. chứng minh vật nhẹ rơi nhanh hơn vật nặng.
+Lời giải: Galilei làm thí nghiệm cho thấy vật nặng và nhẹ rơi như nhau (khi bỏ qua sức cản), bác bỏ quan niệm của Aristotle.
 
 Câu 6. Giai đoạn Vật lí cổ điển kéo dài trong khoảng thời gian
 A. trước thế kỉ XVII.
 *B. từ thế kỉ XVII đến cuối thế kỉ XIX.
 C. từ cuối thế kỉ XIX đến nay.
 D. từ thế kỉ XXI.
+Lời giải: Vật lí cổ điển kéo dài từ thế kỉ XVII (Galilei, Newton) đến cuối thế kỉ XIX.
 
 Câu 7. Phát hiện nào sau đây là cơ sở để chế tạo máy phát điện?
 A. Định luật vạn vật hấp dẫn.
@@ -52,36 +57,42 @@ A. chỉ quan sát chuyển động của các vật trên mặt đất bằng m
 *B. tập trung vào các mô hình lí thuyết tìm hiểu thế giới vi mô và dùng thí nghiệm để kiểm chứng.
 C. chỉ dùng suy luận chủ quan, không làm thí nghiệm.
 D. chỉ nghiên cứu sự rơi của các vật nặng và nhẹ.
+Lời giải: Vật lí hiện đại xây dựng mô hình lí thuyết về thế giới vi mô và dùng thí nghiệm để kiểm chứng.
 
 Câu 9. Trí tuệ nhân tạo, robot, internet toàn cầu và công nghệ nano gắn liền với cuộc cách mạng công nghiệp lần thứ
 A. nhất.
 B. hai.
 C. ba.
 *D. tư.
+Lời giải: Trí tuệ nhân tạo, robot, internet, công nghệ nano gắn với cách mạng công nghiệp lần thứ tư.
 
 Câu 10. Thiết bị nào sau đây được dùng để chẩn đoán hình ảnh trong y học nhờ sóng siêu âm?
 A. Máy chụp X-quang.
 *B. Máy siêu âm.
 C. Máy chụp cộng hưởng từ.
 D. Máy đo điện tim.
+Lời giải: Máy siêu âm dùng sóng siêu âm để tạo ảnh; X-quang dùng tia X, cộng hưởng từ dùng từ trường.
 
 Câu 11. Nguồn năng lượng nào sau đây được tạo ra nhờ ứng dụng hiểu biết về hạt nhân nguyên tử?
 A. Thuỷ điện.
 B. Điện gió.
 *C. Điện hạt nhân.
 D. Điện mặt trời.
+Lời giải: Điện hạt nhân dùng năng lượng phân hạch hạt nhân.
 
 Câu 12. Thứ tự đúng các bước của phương pháp thực nghiệm là
 *A. xác định vấn đề cần nghiên cứu → quan sát, thu thập thông tin → đưa ra dự đoán → thí nghiệm kiểm tra dự đoán → kết luận.
 B. đưa ra dự đoán → quan sát, thu thập thông tin → kết luận → xác định vấn đề cần nghiên cứu → thí nghiệm kiểm tra dự đoán.
 C. quan sát, thu thập thông tin → kết luận → xác định vấn đề cần nghiên cứu → đưa ra dự đoán → thí nghiệm kiểm tra dự đoán.
 D. thí nghiệm kiểm tra dự đoán → xác định vấn đề cần nghiên cứu → quan sát, thu thập thông tin → đưa ra dự đoán → kết luận.
+Lời giải: Phương pháp thực nghiệm: xác định vấn đề → quan sát, thu thập thông tin → dự đoán → thí nghiệm kiểm tra → kết luận.
 
 Câu 13. “Một số bạn cho rằng nước nóng đông đá trong ngăn đá nhanh hơn nước lạnh.” Câu nói này, khi chưa được kiểm tra bằng thí nghiệm, đóng vai trò là
 A. một định luật Vật lí.
 *B. một dự đoán.
 C. một kết luận khoa học.
 D. một mô hình toán học.
+Lời giải: Ý kiến chưa được kiểm tra bằng thí nghiệm chỉ là một dự đoán.
 
 Câu 14. Trong phương pháp mô hình, bước tiếp theo sau khi xây dựng mô hình là
 *A. kiểm tra sự phù hợp của mô hình với đối tượng cần nghiên cứu.
@@ -109,12 +120,14 @@ Câu 17. Quả địa cầu đặt trên bàn học là ví dụ về
 B. mô hình toán học.
 C. mô hình lí thuyết.
 D. một phép đo.
+Lời giải: Quả địa cầu là vật thật thu nhỏ mô tả Trái Đất: mô hình vật chất.
 
 Câu 18. Phát biểu nào sau đây là đúng?
 A. Vật lí không có vai trò gì trong nông nghiệp.
 B. Phương pháp thực nghiệm chỉ dùng quan sát, không dùng thí nghiệm.
 *C. Nhiều thiết bị y tế hiện đại hoạt động dựa trên các thành tựu của Vật lí.
 D. Mọi dự đoán đều đúng nếu được nhiều người tin.
+Lời giải: Nhiều thiết bị y tế (X-quang, siêu âm, cộng hưởng từ, xạ trị) dựa trên thành tựu Vật lí.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Về đối tượng nghiên cứu của Vật lí:
@@ -152,9 +165,11 @@ Lời giải: Năm 1687, trong tác phẩm “Các nguyên lí toán học của
 
 Câu 2. Faraday phát hiện ra hiện tượng cảm ứng điện từ vào năm nào?
 Đáp án: 1831
+Lời giải: Faraday phát hiện hiện tượng cảm ứng điện từ năm 1831.
 
 Câu 3. Máy hơi nước gắn liền với cuộc cách mạng công nghiệp lần thứ mấy? (Ghi một chữ số.)
 Đáp án: 1
+Lời giải: Máy hơi nước gắn với cách mạng công nghiệp lần thứ 1.
 
 Câu 4. Phương pháp mô hình gồm bao nhiêu bước?
 Đáp án: 4

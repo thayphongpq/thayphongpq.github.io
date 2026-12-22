@@ -8,48 +8,56 @@ A. Phép đo được thực hiện cẩn thận sẽ cho giá trị đúng củ
 *B. Không một phép đo nào cho giá trị đúng của đại lượng cần đo; mọi phép đo đều có sai số.
 C. Chỉ phép đo gián tiếp mới có sai số.
 D. Dụng cụ đo hiện đại không có sai số.
+Lời giải: Mọi phép đo đều có sai số, không phép đo nào cho đúng giá trị thật.
 
 Câu 2. Dùng thước đo chiều dài và chiều rộng của một tấm bìa rồi tính diện tích $S = a\cdot b$. Nhận xét nào đúng?
 A. Cả ba phép đo a, b, S đều là phép đo trực tiếp.
 *B. Đo a, b là phép đo trực tiếp; xác định S là phép đo gián tiếp.
 C. Đo a, b là phép đo gián tiếp; xác định S là phép đo trực tiếp.
 D. Cả ba phép đo đều là phép đo gián tiếp.
+Lời giải: a và b đọc trên thước (trực tiếp); S tính qua công thức (gián tiếp).
 
 Câu 3. Phép đo nào sau đây là phép đo gián tiếp?
 A. Đo cường độ dòng điện bằng ampe kế.
 B. Đo thể tích nước bằng ống đong.
 *C. Xác định gia tốc rơi tự do $g = \dfrac{2h}{t^2}$ từ độ cao h và thời gian rơi t đo được.
 D. Đo nhiệt độ cơ thể bằng nhiệt kế điện tử.
+Lời giải: g tính qua công thức $g = \dfrac{2h}{t^2}$ nên là phép đo gián tiếp.
 
 Câu 4. Sai số dụng cụ còn được gọi là
 A. sai số ngẫu nhiên.
 *B. sai số hệ thống.
 C. sai số tỉ đối.
 D. sai số trung bình.
+Lời giải: Sai số dụng cụ là một loại sai số hệ thống.
 
 Câu 5. Nguyên nhân nào sau đây gây ra sai số ngẫu nhiên?
 A. Đồng hồ bấm giây chạy chậm do cấu tạo.
 B. Cân bị lệch vạch 0 do nhà sản xuất.
 *C. Mỗi lần bấm đồng hồ, phản xạ của tay người đo nhanh chậm khác nhau.
 D. Thước đo có vạch chia bị in lệch.
+Lời giải: Phản xạ tay mỗi lần khác nhau gây sai số ngẫu nhiên; các phương án còn lại do dụng cụ, là sai số hệ thống.
 
 Câu 6. Vì sao để đo chính xác một đại lượng, người ta cần lặp lại phép đo nhiều lần và tính sai số?
 A. Vì đo nhiều lần sẽ làm giảm sai số dụng cụ.
 *B. Vì các lần đo cho kết quả khác nhau do sai số ngẫu nhiên; lấy giá trị trung bình và tính sai số giúp đánh giá được kết quả.
 C. Vì đo một lần không ra kết quả.
 D. Vì quy định bắt buộc phải đo đúng 5 lần.
+Lời giải: Sai số ngẫu nhiên làm các lần đo khác nhau; lấy trung bình và tính sai số giúp đánh giá kết quả.
 
 Câu 7. Một cân điện tử có ghi sai số do nhà sản xuất là ± 0,1 g. Khi dùng cân này, sai số dụng cụ được lấy bằng
 A. một nửa độ chia nhỏ nhất của cân, không quan tâm đến số ghi trên cân.
 *B. 0,1 g (giá trị nhà sản xuất ghi trên dụng cụ).
 C. 0 vì cân điện tử không có sai số.
 D. 1 g.
+Lời giải: Khi nhà sản xuất ghi sai số trên dụng cụ thì lấy giá trị đó: 0,1 g.
 
 Câu 8. Đo đại lượng A ba lần được $A_1, A_2, A_3$. Giá trị trung bình là
 A. $\overline{A} = A_1 + A_2 + A_3$.
 *B. $\overline{A} = \dfrac{A_1 + A_2 + A_3}{3}$.
 C. $\overline{A} = \dfrac{A_1 + A_3}{2}$.
 D. $\overline{A} = A_2$.
+Lời giải: $\overline{A} = \dfrac{A_1 + A_2 + A_3}{3}$.
 
 Câu 9. Đo thời gian 3 lần được 2,4 s; 2,6 s; 2,5 s. Sai số ngẫu nhiên tuyệt đối của lần đo thứ nhất là
 A. 0 s.
@@ -63,18 +71,21 @@ Câu 10. Hai phép đo có sai số tỉ đối lần lượt là 0,5% và 2%. K
 B. Phép đo có sai số tỉ đối 2% chính xác hơn.
 C. Hai phép đo chính xác như nhau.
 D. Sai số tỉ đối không liên quan đến độ chính xác.
+Lời giải: Sai số tỉ đối nhỏ hơn thì phép đo chính xác hơn: 0,5% chính xác hơn 2%.
 
 Câu 11. Quãng đường s được đo thành hai đoạn $s_1$, $s_2$ với $s = s_1 + s_2$. Sai số tuyệt đối của s là
 A. $\Delta s = \Delta s_1 - \Delta s_2$.
 *B. $\Delta s = \Delta s_1 + \Delta s_2$.
 C. $\Delta s = \Delta s_1\cdot\Delta s_2$.
 D. $\Delta s = \dfrac{\Delta s_1}{\Delta s_2}$.
+Lời giải: Sai số tuyệt đối của tổng bằng tổng các sai số tuyệt đối.
 
 Câu 12. Tốc độ được xác định theo công thức $v = \dfrac{s}{t}$. Sai số tỉ đối của tốc độ là
 A. $\delta v = \dfrac{\Delta s}{\overline{s}}\cdot 100\% - \dfrac{\Delta t}{\overline{t}}\cdot 100\%$.
 *B. $\delta v = \dfrac{\Delta s}{\overline{s}}\cdot 100\% + \dfrac{\Delta t}{\overline{t}}\cdot 100\%$.
 C. $\delta v = \dfrac{\Delta s}{\Delta t}\cdot 100\%$.
 D. $\delta v = \dfrac{\overline{s}}{\overline{t}}\cdot 100\%$.
+Lời giải: v là thương của s và t nên sai số tỉ đối bằng tổng các sai số tỉ đối của s và t.
 
 Câu 13. Gia tốc rơi tự do được xác định theo công thức $g = \dfrac{2h}{t^2}$. Sai số tỉ đối của g là
 A. $\delta g = \delta h + \delta t$.
@@ -88,6 +99,7 @@ A. $t = 2{,}5372 \pm 0{,}02$ s.
 *B. $t = 2{,}54 \pm 0{,}02$ s.
 C. $t = 2{,}5 \pm 0{,}02$ s.
 D. $t = 3 \pm 0{,}02$ s.
+Lời giải: Sai số 0,02 s có hai chữ số thập phân nên giá trị trung bình cũng viết đến hai chữ số thập phân: 2,54 s.
 
 Câu 15. Theo quy tắc làm tròn số, làm tròn 9,85 đến hàng phần mười được
 A. 9,8.
@@ -101,6 +113,7 @@ A. $\Delta x$ và $\Delta y$.
 *B. $2\Delta x$ và $2\Delta y$.
 C. $x$ và $y$.
 D. $\dfrac{\Delta x}{2}$ và $\dfrac{\Delta y}{2}$.
+Lời giải: Ô bao sai số có cạnh $2\Delta x$ và $2\Delta y$.
 
 Câu 17. Kết quả đo khối lượng $m = 200 \pm 2$ g. Sai số tỉ đối của phép đo là
 A. 0,1%.
@@ -114,6 +127,7 @@ A. là sai số ngẫu nhiên, khắc phục bằng cách đo nhiều lần.
 *B. là sai số hệ thống có nguyên nhân chủ quan do người đo, cần loại bỏ bằng cách đặt mắt nhìn vuông góc với thước.
 C. là sai số dụng cụ, không thể khắc phục.
 D. không ảnh hưởng đến kết quả đo.
+Lời giải: Nhìn lệch luôn về một phía làm kết quả luôn lớn hơn: sai số hệ thống do người đo; khắc phục bằng cách đặt mắt nhìn vuông góc với thước.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một nhóm học sinh xác định tốc độ của một xe đồ chơi chạy pin bằng thước có độ chia nhỏ nhất 1 mm và đồng hồ đo thời gian có độ chia nhỏ nhất 0,01 s. Kết quả: $s = 0{,}800 \pm 0{,}002$ m; $t = 2{,}00 \pm 0{,}02$ s.
@@ -151,6 +165,7 @@ Lời giải: $\overline{\ell} = \dfrac{14{,}2 + 14{,}5 + 14{,}2}{3} = \dfrac{42
 
 Câu 2. Một nhiệt kế có độ chia nhỏ nhất là 1 °C. Sai số dụng cụ (lấy bằng một nửa độ chia nhỏ nhất) là bao nhiêu độ C?
 Đáp án: 0,5|0.5
+Lời giải: Sai số dụng cụ = 1 °C : 2 = 0,5 °C.
 
 Câu 3. Kết quả đo thời gian là $t = 2{,}50 \pm 0{,}05$ s. Sai số tỉ đối của phép đo là bao nhiêu phần trăm?
 Đáp án: 2

@@ -8,42 +8,49 @@ Câu 1. Để xác định độ nhanh hay chậm của chuyển động, ngư�
 B. so sánh khối lượng của các vật.
 C. so sánh kích thước của các vật.
 D. so sánh nhiệt độ của các vật.
+Lời giải: So sánh quãng đường trong cùng thời gian, hoặc thời gian đi cùng quãng đường.
 
 Câu 2. Gọi $s_1$, $s_2$ là quãng đường đi được tính từ lúc ban đầu tới các thời điểm $t_1$, $t_2$. Tốc độ trung bình trong khoảng thời gian từ $t_1$ đến $t_2$ là
 A. $v = \dfrac{s_2 + s_1}{t_2 + t_1}$.
 *B. $v = \dfrac{s_2 - s_1}{t_2 - t_1}$.
 C. $v = \dfrac{s_2}{t_1}$.
 D. $v = (s_2 - s_1)(t_2 - t_1)$.
+Lời giải: $v = \dfrac{\Delta s}{\Delta t} = \dfrac{s_2 - s_1}{t_2 - t_1}$.
 
 Câu 3. Từ công thức tốc độ trung bình $v = \dfrac{s}{t}$, quãng đường đi được là
 A. $s = \dfrac{v}{t}$.
 *B. $s = v\cdot t$.
 C. $s = \dfrac{t}{v}$.
 D. $s = v + t$.
+Lời giải: Từ $v = \dfrac{s}{t}$ suy ra $s = vt$.
 
 Câu 4. Vận tốc là một đại lượng vectơ vì
 A. vận tốc luôn có giá trị dương.
 *B. vận tốc được xác định từ độ dịch chuyển, mà độ dịch chuyển là một đại lượng vectơ.
 C. vận tốc được đo bằng tốc kế.
 D. vận tốc có đơn vị là m/s.
+Lời giải: Vận tốc xác định từ độ dịch chuyển (vectơ) nên cũng là vectơ.
 
 Câu 5. Hướng của vectơ vận tốc trung bình là
 A. hướng ngược với độ dịch chuyển.
 *B. hướng của độ dịch chuyển.
 C. luôn hướng lên trên.
 D. vuông góc với độ dịch chuyển.
+Lời giải: Vận tốc trung bình cùng hướng với độ dịch chuyển.
 
 Câu 6. Vận tốc tức thời là
 A. vận tốc trung bình trên cả quãng đường.
 *B. vận tốc tại một thời điểm xác định: $\vec{v}_t = \dfrac{\Delta\vec{d}}{\Delta t}$ với $\Delta t$ rất nhỏ.
 C. vận tốc lớn nhất của vật.
 D. vận tốc lúc vật bắt đầu chuyển động.
+Lời giải: Vận tốc tức thời là vận tốc tại một thời điểm: $\dfrac{\Delta\vec{d}}{\Delta t}$ với Δt rất nhỏ.
 
 Câu 7. Đổi 54 km/h sang đơn vị m/s được
 *A. 15 m/s.
 B. 5,4 m/s.
 C. 194,4 m/s.
 D. 20 m/s.
+Lời giải: 54 km/h = 54 : 3,6 = 15 m/s.
 
 Câu 8. Một người đi bộ với tốc độ trung bình 5 km/h. Thời gian để người đó đi hết quãng đường 3 km là
 A. 15 phút.
@@ -64,42 +71,49 @@ Câu 10. Một học sinh chạy đúng một vòng sân dài 400 m hết 80 s v
 B. 0 và 5 m/s.
 C. 5 m/s và 5 m/s.
 D. 0 và 0.
+Lời giải: Tốc độ trung bình = 400 : 80 = 5 m/s; về vạch xuất phát nên vận tốc trung bình bằng 0.
 
 Câu 11. Một ô tô chạy thẳng, không đổi chiều, đi được 100 km về phía đông trong 2 h. Vận tốc trung bình của ô tô là
 A. 50 km/h, hướng tây.
 *B. 50 km/h, hướng đông.
 C. 200 km/h, hướng đông.
 D. 100 km/h, hướng đông.
+Lời giải: Chạy thẳng không đổi chiều: v = 100 : 2 = 50 km/h, hướng đông.
 
 Câu 12. Một xe chạy với tốc độ trung bình 60 km/h. Thời gian để xe đi hết quãng đường 90 km là
 A. 1 h.
 *B. 1,5 h.
 C. 2 h.
 D. 0,67 h.
+Lời giải: t = s : v = 90 : 60 = 1,5 h.
 
 Câu 13. Trên đoàn tàu đang chạy thẳng với vận tốc 10 m/s so với mặt đường, một hành khách đi về phía cuối tàu với vận tốc 1 m/s so với sàn tàu. Vận tốc của hành khách so với mặt đường là
 A. 11 m/s, cùng hướng tàu chạy.
 *B. 9 m/s, cùng hướng tàu chạy.
 C. 9 m/s, ngược hướng tàu chạy.
 D. 1 m/s, ngược hướng tàu chạy.
+Lời giải: Người đi ngược hướng tàu: v = 10 − 1 = 9 m/s, vẫn cùng hướng tàu chạy.
 
 Câu 14. Một chiếc thuyền chạy xuôi dòng với vận tốc 3 m/s so với nước; nước chảy với vận tốc 1 m/s so với bờ. Độ lớn vận tốc của thuyền so với bờ là
 *A. 4 m/s.
 B. 2 m/s.
 C. 3 m/s.
 D. 1 m/s.
+Lời giải: Xuôi dòng: v = 3 + 1 = 4 m/s.
 
 Câu 15. Một chiếc xuồng máy chạy ngược dòng với vận tốc 5 m/s so với nước; nước chảy với vận tốc 2 m/s so với bờ. Độ lớn vận tốc của xuồng so với bờ là
 A. 7 m/s.
 *B. 3 m/s.
 C. 5 m/s.
 D. 2 m/s.
+Lời giải: Ngược dòng: v = 5 − 2 = 3 m/s.
 
 Câu 16. Một máy bay bay với vận tốc $\vec{v}_{1,2}$ so với không khí, gió thổi với vận tốc $\vec{v}_{2,3}$ vuông góc với $\vec{v}_{1,2}$. Độ lớn vận tốc của máy bay so với mặt đất là
 A. $v_{1,3} = v_{1,2} + v_{2,3}$.
 B. $v_{1,3} = \left|v_{1,2} - v_{2,3}\right|$.
 *C. $v_{1,3} = \sqrt{v_{1,2}^2 + v_{2,3}^2}$.
 D. $v_{1,3} = v_{1,2}\cdot v_{2,3}$.
+Lời giải: Hai vận tốc vuông góc nên $v_{1,3} = \sqrt{v_{1,2}^2 + v_{2,3}^2}$ (định lí Pythagore).
 
 Câu 17. Một ô tô chạy trong 1 h đầu với tốc độ 60 km/h, trong 2 h tiếp theo với tốc độ 45 km/h. Tốc độ trung bình của ô tô trong cả 3 h là
 A. 52,5 km/h.
@@ -147,18 +161,23 @@ Lời giải: Vuông góc: $\sqrt{80^2 + 60^2} = 100$ m/s; cùng hướng: 80 + 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Đổi tốc độ 15 m/s ra đơn vị km/h.
 Đáp án: 54
+Lời giải: 15 m/s = 15 × 3,6 = 54 km/h.
 
 Câu 2. Một xe đi được 45 km trong 45 phút. Tốc độ trung bình của xe là bao nhiêu km/h?
 Đáp án: 60
+Lời giải: 45 phút = 0,75 h; v = 45 : 0,75 = 60 km/h.
 
 Câu 3. Một xe chạy với tốc độ trung bình 12 m/s trong 25 s. Quãng đường xe đi được là bao nhiêu mét?
 Đáp án: 300
+Lời giải: s = vt = 12 × 25 = 300 m.
 
 Câu 4. Trên đoàn tàu đang chạy thẳng với vận tốc 12 m/s so với mặt đường, một hành khách đi về phía đầu tàu với vận tốc 2 m/s so với sàn tàu. Độ lớn vận tốc của hành khách so với mặt đường là bao nhiêu m/s?
 Đáp án: 14
+Lời giải: Cùng hướng tàu: v = 12 + 2 = 14 m/s.
 
 Câu 5. Một ca nô chạy ngang sông với vận tốc 8 m/s so với nước, theo hướng vuông góc với bờ; nước chảy với vận tốc 6 m/s. Độ lớn vận tốc của ca nô so với bờ là bao nhiêu m/s?
 Đáp án: 10
+Lời giải: Hai vận tốc vuông góc: $v = \sqrt{8^2 + 6^2} = 10$ m/s.
 
 Câu 6. Một người đi xe máy trên nửa đầu quãng đường với tốc độ 30 km/h và trên nửa sau quãng đường với tốc độ 60 km/h. Tốc độ trung bình trên cả quãng đường là bao nhiêu km/h?
 Đáp án: 40

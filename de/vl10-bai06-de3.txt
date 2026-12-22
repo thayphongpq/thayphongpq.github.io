@@ -8,78 +8,91 @@ A. một cổng quang điện và thước cặp.
 *B. hai cổng quang điện nối với đồng hồ đo thời gian hiện số.
 C. nam châm điện và dây dọi.
 D. thước đo góc.
+Lời giải: Tốc độ trung bình cần thời gian đi giữa hai điểm: dùng hai cổng quang điện nối đồng hồ hiện số.
 
 Câu 2. Để đo tốc độ tức thời của viên bi thép, người ta đo
 A. quãng đường giữa hai cổng quang điện và thời gian đi giữa hai cổng.
 *B. đường kính viên bi và thời gian viên bi chắn một cổng quang điện.
 C. khối lượng viên bi và thời gian rơi.
 D. chiều dài máng và góc nghiêng.
+Lời giải: Tốc độ tức thời $v = \dfrac{d}{t}$: đo đường kính bi và thời gian bi chắn một cổng.
 
 Câu 3. Máng nhôm trong bộ thí nghiệm có gắn thước đo góc và dây dọi. Dây dọi giúp
 A. đo đường kính viên bi.
 *B. xác định phương thẳng đứng, để đọc góc nghiêng của máng trên thước đo góc.
 C. giữ viên bi đứng yên.
 D. đo thời gian chuyển động.
+Lời giải: Dây dọi chỉ phương thẳng đứng để đọc góc nghiêng của máng trên thước đo góc.
 
 Câu 4. Khi nhấn nút của hộp công tắc kép để ngắt điện vào nam châm điện, hiện tượng xảy ra là
 *A. nam châm thôi giữ viên bi, viên bi lăn xuống máng.
 B. đồng hồ tự tắt.
 C. cổng quang điện ngừng hoạt động.
 D. viên bi bị hút chặt hơn.
+Lời giải: Ngắt điện thì nam châm hết từ tính, thôi giữ bi, bi lăn xuống máng.
 
 Câu 5. Thứ tự hợp lí của một lần đo tốc độ trung bình (đồng hồ đã bật, đặt MODE A ↔ B) là
 A. thả viên bi → nhấn RESET → đặt bi vào nam châm → ghi kết quả.
 *B. đặt bi tiếp xúc nam châm điện → nhấn RESET → ngắt điện nam châm để thả bi → ghi số chỉ đồng hồ.
 C. ghi kết quả → thả viên bi → nhấn RESET.
 D. nhấn RESET → ghi kết quả → thả viên bi.
+Lời giải: Đặt bi vào nam châm → RESET → ngắt điện thả bi → ghi số chỉ.
 
 Câu 6. Bạn An đo thời gian xe đồ chơi chạy qua đoạn 1 m bằng đồng hồ bấm giây cầm tay, bạn Bình đo bằng hai cổng quang điện và đồng hồ hiện số. Nhận xét nào hợp lí nhất?
 A. Kết quả của An chính xác hơn.
 *B. Kết quả của Bình chính xác hơn vì không phụ thuộc vào phản xạ tay của người đo.
 C. Hai cách cho kết quả chính xác như nhau.
 D. Không cách nào đo được thời gian.
+Lời giải: Cổng quang điện và đồng hồ hiện số không phụ thuộc phản xạ tay nên chính xác hơn.
 
 Câu 7. Trên băng giấy của đồng hồ cần rung gắn với một xe, các chấm ở cuối băng cách nhau xa hơn các chấm ở đầu băng. Điều đó cho biết
 A. xe chạy chậm dần.
 *B. xe chạy nhanh dần.
 C. xe chạy với tốc độ không đổi.
 D. cần rung đã rung chậm lại.
+Lời giải: Các chấm cách đều về thời gian; khoảng cách tăng dần nghĩa là xe chạy nhanh dần.
 
 Câu 8. Khoảng cách giữa hai cổng quang điện là 0,90 m, viên bi đi giữa hai cổng hết 0,60 s. Tốc độ trung bình của viên bi là
 A. 0,54 m/s.
 *B. 1,5 m/s.
 C. 0,67 m/s.
 D. 1,2 m/s.
+Lời giải: v = 0,90 : 0,60 = 1,5 m/s.
 
 Câu 9. Một viên bi đường kính 2,0 cm chắn cổng quang điện trong 0,0125 s. Tốc độ tức thời của viên bi khi qua cổng là
 A. 0,16 m/s.
 *B. 1,6 m/s.
 C. 16 m/s.
 D. 0,25 m/s.
+Lời giải: $v = \dfrac{0{,}020}{0{,}0125} = 1{,}6$ m/s.
 
 Câu 10. Muốn đo chu kì dao động của một con lắc bằng đồng hồ đo thời gian hiện số và cổng quang điện, cần đặt đồng hồ ở chế độ
 A. MODE A ↔ B.
 B. MODE A + B.
 *C. MODE T.
 D. MODE B.
+Lời giải: Đo chu kì dao động dùng MODE T.
 
 Câu 11. Mỗi lần đo, viên bi đều được thả từ vị trí tiếp xúc với nam châm điện. Mục đích là
 A. để viên bi lăn nhanh hơn.
 *B. để các lần đo được thực hiện trong cùng điều kiện, kết quả các lần đo có thể so sánh và lấy trung bình.
 C. để tiết kiệm điện.
 D. để đo được đường kính viên bi.
+Lời giải: Thả từ cùng vị trí để các lần đo cùng điều kiện, kết quả so sánh và lấy trung bình được.
 
 Câu 12. Đồng hồ đo thời gian hiện số được đặt ở thang đo có độ chia nhỏ nhất 0,01 s. Lấy sai số dụng cụ bằng một nửa độ chia nhỏ nhất thì sai số dụng cụ là
 A. 0,01 s.
 *B. 0,005 s.
 C. 0,001 s.
 D. 0,05 s.
+Lời giải: Sai số dụng cụ = 0,01 : 2 = 0,005 s.
 
 Câu 13. Giá trị $v = \dfrac{d}{t}$ (d là đường kính viên bi, t là thời gian bi chắn cổng) chỉ gần đúng bằng tốc độ tức thời vì
 *A. trong thời gian chắn cổng, tốc độ của viên bi có thay đổi nhưng rất ít.
 B. đường kính viên bi thay đổi khi lăn.
 C. cổng quang điện làm viên bi dừng lại.
 D. viên bi không chắn cổng quang điện.
+Lời giải: Trong thời gian chắn cổng, tốc độ bi thay đổi rất ít, nên d/t chỉ gần đúng tốc độ tức thời.
 
 Câu 14. Một video có 30 khung hình mỗi giây. Khoảng thời gian từ khung hình thứ 1 đến khung hình thứ 61 là
 A. 61 s.
@@ -100,18 +113,21 @@ A. $\delta v = \delta s - \delta t$.
 *B. $\delta v = \delta s + \delta t$.
 C. $\delta v = \delta s\cdot\delta t$.
 D. $\delta v = \dfrac{\delta s}{\delta t}$.
+Lời giải: v là thương của s và t nên sai số tỉ đối bằng tổng các sai số tỉ đối.
 
 Câu 17. Dụng cụ dùng để đo đường kính viên bi thép trong thí nghiệm là
 A. thước mét.
 B. thước đo góc.
 *C. thước cặp.
 D. dây dọi.
+Lời giải: Đường kính viên bi đo bằng thước cặp.
 
 Câu 18. Dùng điện thoại quay video rồi phân tích để xác định tốc độ của một vật, cần biết
 A. khối lượng của vật.
 *B. tỉ lệ giữa kích thước trên khung hình với khoảng cách thực tế và thời gian giữa các khung hình.
 C. màu sắc của vật.
 D. nhiệt độ phòng.
+Lời giải: Cần biết tỉ lệ kích thước khung hình với khoảng cách thật và thời gian giữa các khung hình để tính tốc độ.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Đo tốc độ tức thời của viên bi thép khi đi qua cổng quang điện nối với ổ A. Đường kính viên bi d = 1,60 cm. Ba lần đo thời gian bi chắn cổng được: 0,0100 s; 0,0102 s; 0,0098 s.
@@ -140,19 +156,24 @@ a) Cảm biến chuyển động truyền sóng siêu âm tới tấm cản gắ
 b) Máy tính kết nối với cảm biến chuyển động xác định được tốc độ của xe. (Đ)
 c) Khi phân tích video để đo tốc độ, không cần biết tỉ lệ giữa khung hình và khoảng cách thực tế. (S)
 d) Có thể dùng ảnh hoạt nghiệm hoặc camera quay chuyển động để xác định tốc độ của xe. (Đ)
+Lời giải: Phân tích video phải biết tỉ lệ giữa khung hình và khoảng cách thực tế mới đổi được ra quãng đường thật.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Khoảng cách giữa hai cổng quang điện là 0,64 m, viên bi đi giữa hai cổng hết 0,80 s. Tốc độ trung bình của viên bi là bao nhiêu m/s?
 Đáp án: 0,8|0.8
+Lời giải: v = 0,64 : 0,80 = 0,8 m/s.
 
 Câu 2. Một viên bi đường kính 1,0 cm chắn cổng quang điện trong 0,005 s. Tốc độ tức thời của viên bi khi qua cổng là bao nhiêu m/s?
 Đáp án: 2
+Lời giải: $v = \dfrac{0{,}010}{0{,}005} = 2$ m/s.
 
 Câu 3. Trên băng giấy của đồng hồ cần rung (50 lần/giây), hai chấm liên tiếp cách nhau 3 cm. Tốc độ trung bình của xe trong khoảng đó là bao nhiêu m/s?
 Đáp án: 1,5|1.5
+Lời giải: Hai chấm liên tiếp cách nhau 0,02 s: v = 0,03 : 0,02 = 1,5 m/s.
 
 Câu 4. Đồng hồ đặt ở MODE A ↔ B chỉ 0,350 s khi viên bi đi giữa hai cổng quang điện cách nhau 0,84 m. Tốc độ trung bình của viên bi là bao nhiêu m/s?
 Đáp án: 2,4|2.4
+Lời giải: v = 0,84 : 0,350 = 2,4 m/s.
 
 Câu 5. Một video có 30 khung hình mỗi giây. Trong 15 khoảng giữa các khung hình liên tiếp, một xe đi được 0,60 m. Tốc độ trung bình của xe là bao nhiêu m/s?
 Đáp án: 1,2|1.2
@@ -160,3 +181,4 @@ Lời giải: t = 15 . $\dfrac{1}{30}$ = 0,5 s; v = 0,60 : 0,5 = 1,2 m/s.
 
 Câu 6. Kết quả đo thời gian $t = 0{,}250 \pm 0{,}005$ s. Sai số tỉ đối của phép đo thời gian là bao nhiêu phần trăm?
 Đáp án: 2
+Lời giải: $\delta t = \dfrac{0{,}005}{0{,}250} \cdot 100\% = 2\%$.

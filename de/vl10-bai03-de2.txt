@@ -8,18 +8,21 @@ A. phép đo trực tiếp.
 *B. phép đo gián tiếp.
 C. phép đo hệ thống.
 D. phép đo tỉ đối.
+Lời giải: Xác định đại lượng qua công thức từ các đại lượng đo trực tiếp là phép đo gián tiếp.
 
 Câu 2. Phép đo nào sau đây là phép đo trực tiếp?
 *A. Đo nhiệt độ của nước bằng nhiệt kế.
 B. Xác định khối lượng riêng của vật bằng cách đo khối lượng và thể tích rồi tính $D = \dfrac{m}{V}$.
 C. Xác định diện tích sân trường bằng cách đo chiều dài, chiều rộng rồi nhân lại.
 D. Xác định gia tốc rơi tự do bằng cách đo độ cao và thời gian rơi rồi tính theo công thức.
+Lời giải: Nhiệt độ đọc ngay trên nhiệt kế nên là phép đo trực tiếp; các trường hợp khác phải tính qua công thức.
 
 Câu 3. Muốn xác định tốc độ của một chiếc xe đồ chơi chỉ bằng thước và đồng hồ bấm giây, cần đo trực tiếp các đại lượng
 A. khối lượng và thời gian.
 *B. quãng đường và thời gian.
 C. quãng đường và khối lượng.
 D. lực kéo và thời gian.
+Lời giải: $v = \dfrac{s}{t}$ nên cần đo trực tiếp quãng đường và thời gian.
 
 Câu 4. Sai số nào sau đây thuộc loại sai số hệ thống?
 *A. Một cân điện tử do lỗi chế tạo luôn chỉ lớn hơn khối lượng thật 0,1 g.
@@ -33,24 +36,28 @@ A. sai số hệ thống.
 *B. sai số ngẫu nhiên.
 C. sai số dụng cụ.
 D. sai số tỉ đối.
+Lời giải: Sai số không rõ nguyên nhân, thay đổi giữa các lần đo là sai số ngẫu nhiên.
 
 Câu 6. Một đồng hồ bấm giây có độ chia nhỏ nhất 0,1 s. Sai số dụng cụ của đồng hồ (lấy bằng một nửa độ chia nhỏ nhất) là
 A. 0,1 s.
 *B. 0,05 s.
 C. 0,2 s.
 D. 0,01 s.
+Lời giải: Sai số dụng cụ = 0,1 s : 2 = 0,05 s.
 
 Câu 7. Sai số ngẫu nhiên tuyệt đối trung bình của n lần đo được tính theo công thức
 A. $\overline{\Delta A} = \Delta A_1 + \Delta A_2 + ... + \Delta A_n$.
 *B. $\overline{\Delta A} = \dfrac{\Delta A_1 + \Delta A_2 + ... + \Delta A_n}{n}$.
 C. $\overline{\Delta A} = \dfrac{n}{\Delta A_1 + \Delta A_2 + ... + \Delta A_n}$.
 D. $\overline{\Delta A} = \Delta A_1\cdot\Delta A_2\cdots\Delta A_n$.
+Lời giải: $\overline{\Delta A} = \dfrac{\Delta A_1 + \Delta A_2 + ... + \Delta A_n}{n}$.
 
 Câu 8. Sai số tỉ đối của phép đo là
 A. hiệu giữa giá trị trung bình và sai số tuyệt đối.
 *B. tỉ lệ phần trăm giữa sai số tuyệt đối và giá trị trung bình của đại lượng đo.
 C. tổng các sai số tuyệt đối của mỗi lần đo.
 D. tỉ số giữa giá trị trung bình và độ chia nhỏ nhất.
+Lời giải: $\delta A = \dfrac{\Delta A}{\overline{A}} \cdot 100\%$: tỉ lệ phần trăm giữa sai số tuyệt đối và giá trị trung bình.
 
 Câu 9. Đại lượng A được tính bằng hiệu A = B − C. Sai số tuyệt đối của A là
 *A. $\Delta A = \Delta B + \Delta C$.
@@ -64,24 +71,28 @@ A. $\delta A = \delta B - \delta C$.
 *B. $\delta A = \delta B + \delta C$.
 C. $\delta A = \dfrac{\delta B}{\delta C}$.
 D. $\delta A = \delta B\cdot\delta C$.
+Lời giải: Với thương cũng như tích, sai số tỉ đối bằng tổng các sai số tỉ đối.
 
 Câu 11. Biết sai số tỉ đối $\delta A$ và giá trị trung bình $\overline{A}$, sai số tuyệt đối được tính bằng
 A. $\Delta A = \dfrac{\overline{A}}{\delta A}$.
 *B. $\Delta A = \delta A\cdot\overline{A}$.
 C. $\Delta A = \overline{A} - \delta A$.
 D. $\Delta A = \overline{A} + \delta A$.
+Lời giải: Từ $\delta A = \dfrac{\Delta A}{\overline{A}}$ suy ra $\Delta A = \delta A \cdot \overline{A}$.
 
 Câu 12. Kết quả đo $A = \overline{A} \pm \Delta A$ có nghĩa là giá trị của đại lượng A
 A. bằng đúng $\overline{A}$.
 B. lớn hơn $\overline{A} + \Delta A$.
 *C. nằm trong khoảng từ $\overline{A} - \Delta A$ đến $\overline{A} + \Delta A$.
 D. nhỏ hơn $\overline{A} - \Delta A$.
+Lời giải: Giá trị thật nằm trong khoảng từ $\overline{A} - \Delta A$ đến $\overline{A} + \Delta A$.
 
 Câu 13. Khi ghi kết quả đo, sai số tuyệt đối $\Delta A$ thường được viết
 *A. đến số chữ số có nghĩa tới đơn vị của độ chia nhỏ nhất trên dụng cụ đo.
 B. với càng nhiều chữ số thập phân càng tốt.
 C. luôn là số nguyên.
 D. bằng đúng giá trị trung bình.
+Lời giải: Sai số tuyệt đối được viết đến chữ số có nghĩa tương ứng với độ chia nhỏ nhất của dụng cụ.
 
 Câu 14. Theo quy tắc làm tròn số, làm tròn 0,0342 đến hàng phần trăm được
 *A. 0,03.
@@ -95,18 +106,21 @@ A. "an-pha".
 *B. "đen-ta".
 C. "bê-ta".
 D. "xích-ma".
+Lời giải: Δ là chữ đen-ta hoa, δ là chữ đen-ta thường.
 
 Câu 16. Hai học sinh đo cùng một quãng đường. Bạn An được $s = 12{,}0 \pm 0{,}2$ m, bạn Bình được $s = 12{,}0 \pm 0{,}1$ m. Kết luận nào đúng?
 A. Phép đo của An chính xác hơn.
 *B. Phép đo của Bình chính xác hơn vì có sai số tỉ đối nhỏ hơn.
 C. Hai phép đo chính xác như nhau vì có cùng giá trị trung bình.
 D. Không so sánh được.
+Lời giải: Cùng giá trị trung bình, sai số của Bình nhỏ hơn nên sai số tỉ đối nhỏ hơn: phép đo của Bình chính xác hơn.
 
 Câu 17. Đại lượng A được tính theo công thức $A = B\sqrt{C}$. Sai số tỉ đối của A là
 A. $\delta A = \delta B + \delta C$.
 *B. $\delta A = \delta B + \dfrac{1}{2}\delta C$.
 C. $\delta A = \delta B + 2\delta C$.
 D. $\delta A = \dfrac{1}{2}(\delta B + \delta C)$.
+Lời giải: $\sqrt{C} = C^{1/2}$ nên $\delta A = \delta B + \dfrac{1}{2}\delta C$.
 
 Câu 18. Khi đo thời gian chuyển động của xe, một bạn luôn bấm dừng đồng hồ trễ hơn so với lúc xe tới vạch đích. Cách khắc phục đúng là
 A. đo nhiều lần rồi lấy trung bình là đủ để loại bỏ sai số này.

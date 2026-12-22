@@ -8,54 +8,63 @@ Câu 1. Ở chế độ MODE A, đồng hồ đo thời gian hiện số đo
 B. thời gian vật đi từ cổng A tới cổng B.
 C. tổng thời gian vật chắn hai cổng.
 D. chu kì dao động.
+Lời giải: MODE A đo thời gian vật chắn cổng nối ổ A.
 
 Câu 2. Ở chế độ MODE A + B, đồng hồ đo thời gian hiện số đo
 A. thời gian vật đi từ cổng nối ổ A tới cổng nối ổ B.
 *B. tổng của hai khoảng thời gian vật chắn cổng quang điện nối với ổ A và vật chắn cổng quang điện nối với ổ B.
 C. hiệu hai khoảng thời gian vật chắn hai cổng.
 D. thời gian vật chắn cổng nối với ổ B.
+Lời giải: MODE A + B đo tổng hai thời gian chắn cổng A và chắn cổng B.
 
 Câu 3. Ở chế độ MODE T, đồng hồ đo thời gian hiện số đo
 A. tổng thời gian chắn hai cổng.
 B. thời gian vật chắn cổng nối với ổ A.
 *C. khoảng thời gian T của từng chu kì dao động.
 D. nhiệt độ của vật.
+Lời giải: MODE T đo chu kì dao động.
 
 Câu 4. Núm THANG ĐO của đồng hồ đo thời gian hiện số MC964 cho phép chọn độ chia nhỏ nhất là
 A. 0,1 s hoặc 1 s.
 *B. 0,001 s hoặc 0,01 s.
 C. 1 phút hoặc 1 giây.
 D. 0,5 s hoặc 0,05 s.
+Lời giải: Thang đo cho độ chia nhỏ nhất 0,001 s hoặc 0,01 s.
 
 Câu 5. Muốn đo tốc độ tức thời của viên bi khi đi qua một cổng quang điện nối với ổ A, cần đặt đồng hồ ở chế độ
 *A. MODE A.
 B. MODE A ↔ B.
 C. MODE T.
 D. MODE A + B.
+Lời giải: Tốc độ tức thời cần thời gian bi chắn một cổng: MODE A, rồi tính $v = \dfrac{d}{t}$.
 
 Câu 6. Cổng quang điện gồm một bộ phận phát tia sáng và một bộ phận thu. Đồng hồ được điều khiển khi
 A. cổng quang điện bị nung nóng.
 *B. vật chuyển động đi qua cổng và chắn tia sáng giữa bộ phận phát và bộ phận thu.
 C. vật chạm vào cổng.
 D. người đo nhấn nút trên cổng.
+Lời giải: Đồng hồ được điều khiển khi vật đi qua cổng và chắn tia sáng.
 
 Câu 7. Đồng hồ cần rung đo chuyển động của xe bằng cách
 A. đếm số vòng quay của bánh xe.
 *B. đánh dấu các chấm trên băng giấy gắn vào xe chuyển động, mỗi khoảng giữa hai chấm liên tiếp ứng với khoảng 0,02 s.
 C. chiếu tia laser vào xe.
 D. dùng sóng siêu âm.
+Lời giải: Cần rung đánh chấm lên băng giấy theo nhịp đều; mỗi khoảng giữa hai chấm ứng với 0,02 s (50 lần/giây).
 
 Câu 8. Ưu điểm chính của việc dùng đồng hồ đo thời gian hiện số và cổng quang điện so với đồng hồ bấm giây bằng tay là
 A. rẻ hơn.
 *B. đo thời gian chính xác đến phần nghìn giây, không phụ thuộc vào phản xạ của tay người đo.
 C. không cần nguồn điện.
 D. đo được khối lượng của vật.
+Lời giải: Đồng hồ hiện số chính xác đến 0,001 s và không phụ thuộc phản xạ tay.
 
 Câu 9. Trong thí nghiệm đo tốc độ của viên bi thép, việc cần làm ngay trước mỗi lần thả viên bi là
 A. tắt nguồn đồng hồ.
 *B. nhấn nút RESET để số hiển thị về 0.000.
 C. đổi MODE.
 D. tháo cổng quang điện.
+Lời giải: Nhấn RESET trước mỗi lần thả để số chỉ về 0.000.
 
 Câu 10. Trên băng giấy của đồng hồ cần rung (50 lần/giây), hai chấm liên tiếp cách nhau 1,2 cm. Tốc độ của xe trong khoảng đó là
 A. 0,24 m/s.
@@ -69,12 +78,14 @@ Câu 11. Khoảng cách giữa hai cổng quang điện là 0,60 m, viên bi đi
 B. 1,25 m/s.
 C. 0,45 m/s.
 D. 1,35 m/s.
+Lời giải: v = 0,60 : 0,75 = 0,8 m/s.
 
 Câu 12. Một viên bi đường kính 1,6 cm chắn cổng quang điện trong 0,008 s. Tốc độ tức thời của viên bi khi qua cổng là
 A. 0,2 m/s.
 *B. 2 m/s.
 C. 20 m/s.
 D. 0,5 m/s.
+Lời giải: $v = \dfrac{d}{t} = \dfrac{0{,}016}{0{,}008} = 2$ m/s.
 
 Câu 13. Để đo tốc độ tức thời của viên bi chính xác hơn, cổng quang điện cần được đặt sao cho tia sáng
 A. chỉ chạm vào mép viên bi.
@@ -88,30 +99,35 @@ A. 30 s.
 B. 0,3 s.
 *C. $\dfrac{1}{30}$ s.
 D. 3 s.
+Lời giải: 30 khung hình mỗi giây nên hai khung liên tiếp cách nhau 1/30 s.
 
 Câu 15. Nguyên nhân nào sau đây có thể gây ra sai số khi đo tốc độ trung bình của viên bi giữa hai cổng quang điện?
 A. Đồng hồ đặt đúng MODE A ↔ B.
 *B. Mỗi lần thả, viên bi không xuất phát từ cùng một vị trí.
 C. Nhấn RESET trước mỗi lần đo.
 D. Dùng thước cặp đo đường kính viên bi.
+Lời giải: Thả bi từ vị trí khác nhau làm thời gian mỗi lần khác nhau, gây sai số; các phương án còn lại là thao tác đúng.
 
 Câu 16. Tốc độ trung bình của viên bi trên đoạn EF được tính theo công thức
 A. $v = \overline{s}\cdot\overline{t}$.
 *B. $v = \dfrac{\overline{s}}{\overline{t}}$.
 C. $v = \dfrac{\overline{t}}{\overline{s}}$.
 D. $v = \overline{s} - \overline{t}$.
+Lời giải: Tốc độ trung bình $v = \dfrac{\overline{s}}{\overline{t}}$.
 
 Câu 17. Cảm biến chuyển động truyền các sóng siêu âm đập vào
 A. mặt đường.
 *B. tấm cản gắn trên xe.
 C. bánh xe.
 D. đồng hồ đo thời gian.
+Lời giải: Sóng siêu âm đập vào tấm cản gắn trên xe rồi phản xạ về cảm biến.
 
 Câu 18. Một học sinh đo thời gian xe chạy 10 m bằng đồng hồ bấm giây cầm tay. Nguồn sai số lớn nhất thường là
 A. độ dài 10 m.
 *B. phản xạ của tay khi bấm bắt đầu và kết thúc.
 C. khối lượng của xe.
 D. màu sơn của xe.
+Lời giải: Bấm tay có độ trễ phản xạ cả lúc bắt đầu và lúc kết thúc, đó là nguồn sai số lớn nhất.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một viên bi lăn qua hai cổng quang điện: cổng nối với ổ A, sau đó cổng nối với ổ B. Bi chắn cổng nối ổ A trong 0,015 s, chắn cổng nối ổ B trong 0,010 s; thời gian bi đi từ cổng nối ổ A đến cổng nối ổ B là 0,40 s.
@@ -145,18 +161,23 @@ Lời giải: Cổng quang điện tự điều khiển đóng/mở đồng hồ
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Khoảng cách giữa hai cổng quang điện là 0,72 m, viên bi đi giữa hai cổng hết 0,60 s. Tốc độ trung bình của viên bi là bao nhiêu m/s?
 Đáp án: 1,2|1.2
+Lời giải: v = 0,72 : 0,60 = 1,2 m/s.
 
 Câu 2. Một viên bi đường kính 1,8 cm chắn cổng quang điện trong 0,012 s. Tốc độ tức thời của viên bi khi qua cổng là bao nhiêu m/s?
 Đáp án: 1,5|1.5
+Lời giải: $v = \dfrac{0{,}018}{0{,}012} = 1{,}5$ m/s.
 
 Câu 3. Đồng hồ cần rung rung 50 lần trong một giây. Trên băng giấy, giữa chấm đầu và chấm cuối có 20 khoảng. Thời gian xe đi giữa hai chấm đó là bao nhiêu giây?
 Đáp án: 0,4|0.4
+Lời giải: 20 khoảng × 0,02 s = 0,4 s.
 
 Câu 4. Trên băng giấy của đồng hồ cần rung (50 lần/giây), hai chấm liên tiếp cách nhau 1,0 cm. Tốc độ trung bình của xe trong khoảng đó là bao nhiêu m/s?
 Đáp án: 0,5|0.5
+Lời giải: Hai chấm liên tiếp cách nhau 0,02 s: v = 0,010 : 0,02 = 0,5 m/s.
 
 Câu 5. Đồng hồ đặt ở MODE A + B. Viên bi chắn cổng quang điện nối với ổ A trong 0,016 s và chắn cổng quang điện nối với ổ B trong 0,014 s. Số chỉ của đồng hồ là bao nhiêu giây?
 Đáp án: 0,03|0.03
+Lời giải: MODE A + B cộng hai thời gian: 0,016 + 0,014 = 0,03 s.
 
 Câu 6. Đo tốc độ tức thời bằng $v = \dfrac{d}{t}$ với $d = 1{,}20 \pm 0{,}01$ cm và $t = 0{,}0100 \pm 0{,}0002$ s. Sai số tỉ đối của v là bao nhiêu phần trăm? (Làm tròn đến hàng phần mười.)
 Đáp án: 2,8|2.8

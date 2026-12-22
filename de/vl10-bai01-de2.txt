@@ -8,12 +8,14 @@ A. Hoá học.
 B. Sinh học.
 *C. Vật lí.
 D. Địa lí.
+Lời giải: Vật lí nghiên cứu các dạng vận động của vật chất và năng lượng.
 
 Câu 2. Lĩnh vực Vật lí nghiên cứu chuyển động của các vật và nguyên nhân gây ra chuyển động là
 *A. cơ học.
 B. âm học.
 C. nhiệt học.
 D. quang học.
+Lời giải: Cơ học nghiên cứu chuyển động của vật và nguyên nhân gây ra chuyển động.
 
 Câu 3. Hiện tượng nào sau đây là đối tượng nghiên cứu của điện học?
 A. Ánh sáng bị khúc xạ khi đi từ không khí vào nước.
@@ -27,18 +29,21 @@ A. các hành tinh và ngôi sao.
 B. các vật dụng hằng ngày.
 *C. các hạt nhỏ bé như phân tử, nguyên tử, hạt nhân.
 D. các thiên hà trong vũ trụ.
+Lời giải: Thế giới vi mô gồm các hạt rất nhỏ như phân tử, nguyên tử, hạt nhân.
 
 Câu 5. Trong giai đoạn tiền Vật lí, con người tìm hiểu tự nhiên chủ yếu bằng cách
 A. làm thí nghiệm với dụng cụ đo chính xác.
 *B. quan sát và suy luận chủ quan.
 C. dùng máy tính mô phỏng.
 D. dùng ngôn ngữ toán học chặt chẽ.
+Lời giải: Giai đoạn tiền Vật lí chưa có thí nghiệm khoa học; con người chủ yếu quan sát và suy luận chủ quan.
 
 Câu 6. Nhà vật lí nào đã xây dựng các định luật chuyển động và định luật vạn vật hấp dẫn?
 A. Galilei.
 B. Faraday.
 *C. Newton.
 D. Planck.
+Lời giải: Newton xây dựng ba định luật chuyển động và định luật vạn vật hấp dẫn.
 
 Câu 7. Mô hình nguyên tử có hạt nhân ở tâm và các electron chuyển động xung quanh, giống như các hành tinh quanh Mặt Trời, là mô hình nguyên tử của
 A. Newton.
@@ -52,12 +57,14 @@ A. Định luật vạn vật hấp dẫn.
 B. Phương pháp thực nghiệm.
 *C. Thuyết tương đối.
 D. Máy hơi nước.
+Lời giải: Einstein nổi tiếng với thuyết tương đối.
 
 Câu 9. Cuộc cách mạng công nghiệp lần thứ ba diễn ra vào khoảng thời gian nào?
 A. Cuối thế kỉ XVIII.
 B. Cuối thế kỉ XIX.
 *C. Những năm 70 của thế kỉ XX.
 D. Đầu thế kỉ XXI.
+Lời giải: Cách mạng công nghiệp lần thứ ba (tự động hoá, máy tính, điện tử) bắt đầu khoảng những năm 70 của thế kỉ XX.
 
 Câu 10. Hiểu biết Vật lí về lĩnh vực nào là cơ sở trực tiếp để chế tạo máy hơi nước?
 A. Quang học.
@@ -71,6 +78,7 @@ A. Máy siêu âm chẩn đoán.
 *B. Sóng vô tuyến của điện thoại di động.
 C. Máy chụp X-quang.
 D. Máy xạ trị ung thư.
+Lời giải: Điện thoại di động liên lạc bằng sóng vô tuyến; các thiết bị còn lại dùng trong y tế.
 
 Câu 12. Theo sơ đồ phương pháp thực nghiệm, bước thứ ba là
 A. xác định vấn đề cần nghiên cứu.
@@ -84,12 +92,14 @@ A. thay thế cho việc quan sát.
 *B. kiểm tra dự đoán là đúng hay sai.
 C. đặt tên cho hiện tượng.
 D. thay thế cho bước kết luận.
+Lời giải: Thí nghiệm dùng để kiểm tra dự đoán đúng hay sai.
 
 Câu 14. Hai phương pháp nghiên cứu Vật lí được giới thiệu trong bài là
 *A. phương pháp thực nghiệm và phương pháp mô hình.
 B. phương pháp quan sát và phương pháp ghi chép.
 C. phương pháp thống kê và phương pháp điều tra.
 D. phương pháp so sánh và phương pháp phỏng vấn.
+Lời giải: Bài học giới thiệu phương pháp thực nghiệm và phương pháp mô hình.
 
 Câu 15. Chất điểm và tia sáng là ví dụ về
 A. mô hình vật chất.
@@ -155,6 +165,7 @@ Lời giải: Bốn cuộc cách mạng: máy hơi nước; điện năng; đi�
 
 Câu 2. Einstein công bố thuyết tương đối hẹp vào năm nào?
 Đáp án: 1905
+Lời giải: Einstein công bố thuyết tương đối hẹp năm 1905.
 
 Câu 3. Trong phương pháp thực nghiệm, bước “thí nghiệm kiểm tra dự đoán” là bước thứ mấy? (Ghi một chữ số.)
 Đáp án: 4
@@ -162,6 +173,7 @@ Lời giải: (1) xác định vấn đề cần nghiên cứu; (2) quan sát, t
 
 Câu 4. Máy tính điện tử và vi mạch bán dẫn là thành tựu tiêu biểu của cuộc cách mạng công nghiệp lần thứ mấy? (Ghi một chữ số.)
 Đáp án: 3
+Lời giải: Máy tính điện tử và vi mạch bán dẫn tiêu biểu cho cách mạng công nghiệp lần thứ 3.
 
 Câu 5. Cho các thiết bị: máy chụp X-quang, máy siêu âm, máy chụp cộng hưởng từ, ống nghe tim phổi. Có bao nhiêu thiết bị hoạt động dựa trên tia X, sóng siêu âm hoặc từ trường mạnh?
 Đáp án: 3

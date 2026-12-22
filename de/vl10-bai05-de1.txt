@@ -8,6 +8,7 @@ Câu 1. Tốc độ trung bình của một chuyển động được tính bằ
 B. độ dịch chuyển chia cho thời gian.
 C. quãng đường đi được nhân với thời gian.
 D. thời gian chia cho quãng đường đi được.
+Lời giải: Tốc độ trung bình $v = \dfrac{s}{t}$: quãng đường chia thời gian.
 
 Câu 2. Một ô tô chạy với tốc độ 72 km/h. Tốc độ này bằng
 A. 7,2 m/s.
@@ -21,24 +22,28 @@ A. tốc độ trung bình của xe trên cả quãng đường.
 *B. tốc độ tức thời của xe tại thời điểm người lái đọc số chỉ.
 C. quãng đường xe đã đi.
 D. vận tốc trung bình của xe.
+Lời giải: Tốc kế chỉ tốc độ tức thời của xe tại lúc đọc.
 
 Câu 4. Vận tốc trung bình được xác định bằng
 A. thương số giữa quãng đường đi được và thời gian.
 *B. thương số giữa độ dịch chuyển và thời gian dịch chuyển: $\vec{v} = \dfrac{\vec{d}}{t}$.
 C. tích của độ dịch chuyển và thời gian.
 D. hiệu giữa độ dịch chuyển và quãng đường.
+Lời giải: Vận tốc trung bình $\vec{v} = \dfrac{\vec{d}}{t}$: độ dịch chuyển chia thời gian.
 
 Câu 5. Vectơ vận tốc có
 A. gốc nằm ở gốc toạ độ, hướng tuỳ ý.
 *B. gốc nằm trên vật chuyển động, hướng là hướng của độ dịch chuyển, độ dài tỉ lệ với độ lớn của vận tốc.
 C. gốc nằm trên vật chuyển động, hướng ngược hướng của độ dịch chuyển.
 D. độ dài tỉ lệ với quãng đường đi được.
+Lời giải: Vectơ vận tốc đặt trên vật, cùng hướng độ dịch chuyển, độ dài tỉ lệ với độ lớn vận tốc.
 
 Câu 6. Tốc độ và vận tốc của một vật có độ lớn bằng nhau khi vật
 A. chuyển động tròn.
 B. chuyển động thẳng có đổi chiều.
 *C. chuyển động thẳng theo một hướng.
 D. chuyển động trên đường cong.
+Lời giải: Chuyển động thẳng một hướng thì quãng đường bằng độ lớn độ dịch chuyển nên tốc độ bằng độ lớn vận tốc.
 
 Câu 7. Một vận động viên chạy 100 m hết 9,98 s. Tốc độ trung bình của vận động viên xấp xỉ
 A. 9,98 m/s.
@@ -73,6 +78,7 @@ A. $\dfrac{s}{t}$.
 B. $v\cdot t$.
 *C. $\dfrac{d}{t}$.
 D. $d\cdot t$.
+Lời giải: Vận tốc trung bình $v = \dfrac{d}{t}$; còn $\dfrac{s}{t}$ là tốc độ trung bình.
 
 Câu 12. Trên đoàn tàu đang chạy thẳng với vận tốc 36 km/h so với mặt đường, một hành khách đi về phía đầu tàu với vận tốc 1 m/s so với sàn tàu. Vận tốc của hành khách so với mặt đường là
 A. 9 m/s.
@@ -86,12 +92,14 @@ A. vận tốc của vật (1) đối với vật (2).
 *B. vận tốc của vật (2) so với vật (3) đứng yên.
 C. vận tốc của vật (1) đối với vật (3).
 D. vận tốc của vật (3) đối với vật (1).
+Lời giải: $\vec{v}_{2,3}$ là vận tốc của vật (2) so với vật (3) đứng yên (vận tốc kéo theo).
 
 Câu 14. Một người bơi ngược dòng sông với vận tốc 1,5 m/s so với nước; nước chảy với vận tốc 0,5 m/s so với bờ. Vận tốc của người đó so với bờ có độ lớn
 A. 2 m/s.
 *B. 1 m/s.
 C. 0,5 m/s.
 D. 1,5 m/s.
+Lời giải: Ngược dòng: v = 1,5 − 0,5 = 1 m/s.
 
 Câu 15. Một ca nô chạy ngang sông với vận tốc 4 m/s so với nước, theo hướng vuông góc với bờ; nước chảy với vận tốc 3 m/s. Vận tốc của ca nô so với bờ có độ lớn
 A. 7 m/s.
@@ -105,12 +113,14 @@ A. Tốc độ trung bình và vận tốc trung bình đều bằng 0.
 *B. Vận tốc trung bình bằng 0 nhưng tốc độ trung bình khác 0.
 C. Tốc độ trung bình bằng 0 nhưng vận tốc trung bình khác 0.
 D. Tốc độ trung bình bằng độ lớn vận tốc trung bình.
+Lời giải: Về vạch xuất phát nên độ dịch chuyển bằng 0, vận tốc trung bình bằng 0; quãng đường khác 0 nên tốc độ trung bình khác 0.
 
 Câu 17. Có thể coi tốc độ tức thời là
 A. tốc độ trung bình trên cả quãng đường.
 *B. tốc độ trung bình trong một khoảng thời gian rất ngắn.
 C. tốc độ lớn nhất của vật.
 D. tốc độ nhỏ nhất của vật.
+Lời giải: Tốc độ tức thời là tốc độ trung bình trong khoảng thời gian rất ngắn.
 
 Câu 18. Một ô tô đi nửa đầu quãng đường với tốc độ trung bình 40 km/h và nửa sau quãng đường với tốc độ trung bình 60 km/h. Tốc độ trung bình trên cả quãng đường là
 A. 50 km/h.
@@ -151,6 +161,7 @@ Lời giải: $v = \sqrt{4^2 + 3^2} = 5$ m/s. Thời gian sang sông chỉ phụ
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Đổi tốc độ 72 km/h ra đơn vị m/s.
 Đáp án: 20
+Lời giải: 72 km/h = 72 : 3,6 = 20 m/s.
 
 Câu 2. Một vận động viên chạy cự li 200 m hết 19,94 s. Tốc độ trung bình của vận động viên là bao nhiêu m/s? (Làm tròn đến hàng phần mười.)
 Đáp án: 10|10,0|10.0

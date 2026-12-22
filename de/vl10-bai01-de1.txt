@@ -22,6 +22,7 @@ A. cơ học.
 B. quang học.
 *C. nhiệt học.
 D. điện học.
+Lời giải: Nhiệt học nghiên cứu nhiệt độ, sự truyền nhiệt và sự chuyển thể.
 
 Câu 4. Nhà khoa học nào sau đây được coi là người đặt nền móng cho phương pháp thực nghiệm trong Vật lí?
 A. Aristotle.
@@ -42,6 +43,7 @@ A. Giai đoạn tiền Vật lí.
 B. Giai đoạn Vật lí cổ điển.
 C. Giai đoạn Vật lí thực nghiệm sơ khai.
 *D. Giai đoạn Vật lí hiện đại.
+Lời giải: Từ cuối thế kỉ XIX đến nay là giai đoạn Vật lí hiện đại (thuyết tương đối, cơ học lượng tử).
 
 Câu 7. Thuyết lượng tử và thuyết tương đối là những thành tựu tiêu biểu của giai đoạn
 A. tiền Vật lí.
@@ -55,6 +57,7 @@ Câu 8. Cuộc cách mạng công nghiệp lần thứ nhất gắn liền với
 B. động cơ điện.
 C. máy tính điện tử.
 D. trí tuệ nhân tạo.
+Lời giải: Cách mạng công nghiệp lần thứ nhất (cuối thế kỉ XVIII) gắn với máy hơi nước.
 
 Câu 9. Cuộc cách mạng công nghiệp lần thứ hai gắn liền với
 A. máy hơi nước.
@@ -68,12 +71,14 @@ A. Đầu máy xe lửa chạy bằng hơi nước.
 B. Bóng đèn điện sợi đốt.
 C. Dây chuyền lắp ráp chạy bằng điện.
 *D. Trí tuệ nhân tạo, robot và internet toàn cầu.
+Lời giải: Cách mạng công nghiệp lần thứ tư gắn với trí tuệ nhân tạo, robot, internet toàn cầu. Hơi nước là lần thứ nhất; điện là lần thứ hai.
 
 Câu 11. Thiết bị y tế nào sau đây hoạt động dựa trên tia X?
 *A. Máy chụp X-quang.
 B. Ống nghe của bác sĩ.
 C. Nhiệt kế thuỷ ngân.
 D. Máy đo huyết áp cơ.
+Lời giải: Máy chụp X-quang dùng tia X xuyên qua cơ thể để tạo ảnh.
 
 Câu 12. Theo sơ đồ phương pháp thực nghiệm, bước đầu tiên là
 A. đưa ra dự đoán.
@@ -108,6 +113,7 @@ A. mô hình vật chất.
 *B. mô hình toán học.
 C. thí nghiệm kiểm chứng.
 D. dự đoán chưa được kiểm tra.
+Lời giải: Công thức s = vt biểu diễn quy luật chuyển động bằng ngôn ngữ toán học: mô hình toán học.
 
 Câu 17. Trường hợp nào sau đây KHÔNG thể coi vật là chất điểm?
 A. Trái Đất chuyển động trên quỹ đạo quanh Mặt Trời.
@@ -121,6 +127,7 @@ A. Mỗi mô hình đúng trong mọi trường hợp.
 B. Mô hình phải giống hệt sự vật thật về mọi mặt.
 *C. Mỗi mô hình chỉ đúng trong một phạm vi nhất định.
 D. Mô hình chỉ dùng được cho các vật nhìn thấy bằng mắt thường.
+Lời giải: Mô hình chỉ phản ánh một số đặc điểm của sự vật nên chỉ đúng trong một phạm vi nhất định.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Khi nói về đối tượng và mục tiêu của môn Vật lí:

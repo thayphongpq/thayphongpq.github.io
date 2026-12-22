@@ -8,36 +8,42 @@ A. đại lượng vô hướng.
 *B. đại lượng vectơ.
 C. đại lượng trung bình.
 D. đại lượng tỉ đối.
+Lời giải: Đại lượng có cả độ lớn và hướng là đại lượng vectơ.
 
 Câu 2. Một học sinh đi thẳng từ nhà đến trường cách nhà 2 km, rồi quay về nhà theo đúng đường cũ. Quãng đường đi được và độ dịch chuyển của học sinh lần lượt là
 A. 2 km và 2 km.
 B. 4 km và 4 km.
 *C. 4 km và 0.
 D. 0 và 4 km.
+Lời giải: Quãng đường: 2 + 2 = 4 km; về đúng nhà nên độ dịch chuyển bằng 0.
 
 Câu 3. Trong hệ toạ độ dùng để xác định vị trí của vật, gốc toạ độ thường được chọn là
 *A. vị trí của vật mốc.
 B. vị trí cuối của vật.
 C. một điểm bất kì đang chuyển động.
 D. vị trí của người quan sát đang di chuyển.
+Lời giải: Gốc toạ độ thường đặt tại vật mốc.
 
 Câu 4. Quãng đường đi được khác độ dịch chuyển ở điểm nào?
 A. Quãng đường có hướng, độ dịch chuyển không có hướng.
 *B. Quãng đường chỉ cho biết độ dài đường đi, không cho biết hướng; độ dịch chuyển cho biết cả độ dài và hướng của sự thay đổi vị trí.
 C. Quãng đường luôn nhỏ hơn độ lớn độ dịch chuyển.
 D. Hai đại lượng luôn bằng nhau.
+Lời giải: Quãng đường chỉ cho biết độ dài đường đi; độ dịch chuyển cho biết cả độ dài và hướng.
 
 Câu 5. Trường hợp nào sau đây quãng đường đi được bằng độ lớn độ dịch chuyển?
 A. Quả bóng được ném lên rồi rơi về tay người ném.
 *B. Viên bi rơi thẳng đứng từ mép bàn xuống sàn.
 C. Con lắc đồng hồ dao động qua lại.
 D. Xe đạp đi một vòng quanh hồ.
+Lời giải: Viên bi rơi thẳng đứng, không đổi chiều nên quãng đường bằng độ lớn độ dịch chuyển.
 
 Câu 6. Trên trục Ox, độ dịch chuyển của vật mang giá trị âm khi
 A. vật đứng yên.
 *B. vị trí cuối của vật có toạ độ nhỏ hơn vị trí đầu (vật dịch chuyển ngược chiều dương).
 C. vật chuyển động nhanh.
 D. vật có toạ độ dương.
+Lời giải: Độ dịch chuyển d = x₂ − x₁ âm khi vị trí cuối có toạ độ nhỏ hơn vị trí đầu.
 
 Câu 7. Một tàu hoả xuất phát lúc 22 h và đến ga cuối lúc 5 h sáng hôm sau. Thời gian tàu chạy là
 A. 5 h.
@@ -51,42 +57,49 @@ A. Hướng đông.
 B. Hướng tây.
 *C. Hướng bắc.
 D. Hướng nam.
+Lời giải: Nửa trục tung dương hướng về phía bắc.
 
 Câu 9. Kí hiệu vị trí "A (d = 20 m; 45° đông – bắc)" có nghĩa là điểm A
 A. cách gốc 45 m theo hướng bắc.
 *B. cách gốc 20 m theo hướng hợp với hướng đông một góc 45° về phía bắc.
 C. cách gốc 20 m theo hướng đông.
 D. cách gốc 20 m theo hướng tây – nam.
+Lời giải: A cách gốc 20 m theo hướng lệch 45° từ hướng đông về phía bắc.
 
 Câu 10. Hai người đi xe đạp từ A đến C. Người thứ nhất đi từ A đến B (4 km) rồi từ B đến C (4 km), người thứ hai đi thẳng từ A đến C. Cả hai cùng xuất phát và về đích cùng một lúc. Nhận xét nào đúng?
 A. Hai người có quãng đường bằng nhau.
 B. Độ dịch chuyển của người thứ nhất lớn hơn.
 *C. Hai người có cùng độ dịch chuyển; người thứ nhất đi nhanh hơn vì phải đi quãng đường dài hơn.
 D. Người thứ hai đi nhanh hơn vì có độ dịch chuyển lớn hơn.
+Lời giải: Cùng điểm đầu A và điểm cuối C nên cùng độ dịch chuyển; người thứ nhất đi 8 km, dài hơn, trong cùng thời gian nên đi nhanh hơn.
 
 Câu 11. Khi vật chuyển động thẳng và có đổi chiều thì
 A. độ lớn độ dịch chuyển bằng quãng đường đi được.
 *B. độ lớn độ dịch chuyển và quãng đường đi được không bằng nhau.
 C. độ dịch chuyển luôn bằng 0.
 D. quãng đường đi được luôn bằng 0.
+Lời giải: Có đổi chiều thì quãng đường lớn hơn độ lớn độ dịch chuyển.
 
 Câu 12. Một quả bóng được ném thẳng đứng lên cao 5 m so với tay người ném rồi rơi trở lại đúng tay người đó. Quãng đường và độ dịch chuyển của quả bóng lần lượt là
 A. 5 m và 5 m.
 *B. 10 m và 0.
 C. 10 m và 10 m.
 D. 0 và 10 m.
+Lời giải: Lên 5 m rồi xuống 5 m: quãng đường 10 m, trở về tay nên độ dịch chuyển bằng 0.
 
 Câu 13. Một người đi 2 km theo hướng đông rồi đi tiếp 3 km cũng theo hướng đông. Độ dịch chuyển tổng hợp là
 A. 1 km, hướng đông.
 *B. 5 km, hướng đông.
 C. 5 km, hướng tây.
 D. 6 km, hướng đông.
+Lời giải: Cùng hướng đông nên cộng lại: 2 + 3 = 5 km, hướng đông.
 
 Câu 14. Một người đi 7 km theo hướng bắc rồi quay lại đi 3 km theo hướng nam. Độ dịch chuyển tổng hợp là
 A. 10 km, hướng bắc.
 *B. 4 km, hướng bắc.
 C. 4 km, hướng nam.
 D. 10 km, hướng nam.
+Lời giải: Ngược hướng nên trừ: 7 − 3 = 4 km, theo hướng bắc (hướng của đoạn dài hơn).
 
 Câu 15. Một vật thực hiện hai độ dịch chuyển vuông góc với nhau có độ lớn 12 m và 5 m. Độ lớn độ dịch chuyển tổng hợp là
 A. 17 m.
@@ -107,12 +120,14 @@ A. 40 km, hướng đông.
 *B. 20 km, hướng đông.
 C. 20 km, hướng tây.
 D. 10 km, hướng tây.
+Lời giải: 30 − 10 = 20 km, hướng đông.
 
 Câu 18. Vì sao chuyển động của một ô tô đi từ Rạch Giá đến Hà Tiên có thể coi ô tô là chất điểm?
 A. Vì ô tô có khối lượng nhỏ.
 *B. Vì kích thước ô tô rất nhỏ so với độ dài quãng đường đi được.
 C. Vì ô tô chạy chậm.
 D. Vì ô tô chạy trên đường thẳng.
+Lời giải: Ô tô rất nhỏ so với quãng đường Rạch Giá – Hà Tiên nên coi là chất điểm.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Thả một quả bóng từ độ cao 2 m so với mặt sàn. Quả bóng chạm sàn, nảy lên thẳng đứng đến độ cao 1,2 m thì được bắt lại.

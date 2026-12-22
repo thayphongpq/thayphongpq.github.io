@@ -8,12 +8,14 @@ A. chỉ cần người làm thí nghiệm không bị thương.
 B. chỉ cần thiết bị không bị hư hỏng.
 *C. người làm thí nghiệm không gặp nguy hiểm, đồ dùng, thiết bị không bị hư hỏng, không xảy ra cháy nổ.
 D. thí nghiệm cho kết quả đúng với dự đoán.
+Lời giải: An toàn là không nguy hiểm cho người, không hỏng thiết bị và không xảy ra cháy nổ.
 
 Câu 2. Để sử dụng thiết bị điện đúng chức năng, đúng yêu cầu kĩ thuật, trước hết cần
 A. thử cắm thiết bị vào nguồn điện lớn nhất.
 *B. quan sát kĩ các kí hiệu và nhãn thông số trên thiết bị.
 C. tháo vỏ thiết bị để xem bên trong.
 D. hỏi bạn cùng nhóm cách dùng.
+Lời giải: Cần quan sát kĩ các kí hiệu và nhãn thông số để dùng thiết bị đúng chức năng, đúng yêu cầu kĩ thuật.
 
 Câu 3. Một thiết bị trong phòng thực hành có ghi "INPUT 220 V AC" và "OUTPUT 3...24 V AC/DC", có núm xoay chọn điện áp. Chức năng của thiết bị này là
 A. đo cường độ dòng điện trong mạch.
@@ -27,24 +29,28 @@ A. dụng cụ dễ vỡ.
 *B. dụng cụ đặt đứng.
 C. tránh ánh nắng chiếu trực tiếp.
 D. lưu ý cẩn thận.
+Lời giải: Hai mũi tên cùng hướng lên nghĩa là đặt thùng, hộp đứng theo chiều mũi tên.
 
 Câu 5. Trên thiết bị thí nghiệm, kí hiệu hình thoi có viền đỏ cảnh báo
 A. chất độc môi trường.
 B. từ trường.
 *C. bình khí nén áp suất cao.
 D. nhiệt độ cao.
+Lời giải: Hình thoi viền đỏ (có hình bình khí) cảnh báo bình khí nén áp suất cao.
 
 Câu 6. Trên một hộp đựng ống thuỷ tinh có in kí hiệu hình chiếc cốc bị vỡ. Kí hiệu này cho biết
 A. dụng cụ không được phép bỏ vào thùng rác.
 *B. dụng cụ dễ vỡ.
 C. dụng cụ phải đặt đứng.
 D. dụng cụ chịu được nhiệt độ cao.
+Lời giải: Hình chiếc cốc vỡ nghĩa là dụng cụ dễ vỡ, cần nhẹ tay.
 
 Câu 7. Trên một thiết bị có kí hiệu "–" hoặc chốt cắm màu xanh. Đó là
 A. cực dương.
 *B. cực âm.
 C. đầu vào.
 D. dòng điện xoay chiều.
+Lời giải: Kí hiệu “–” hoặc chốt màu xanh là cực âm.
 
 Câu 8. Một học sinh dùng tay còn ướt để cắm phích điện của máy biến áp vào ổ cắm. Việc làm này nguy hiểm vì
 A. nước làm phích điện bị gỉ ngay lập tức.
@@ -65,12 +71,14 @@ A. dây điện ngắn lại.
 *B. phần lõi dẫn điện có thể lộ ra, gây điện giật hoặc chập điện.
 C. dòng điện qua dây yếu đi.
 D. dây điện nặng hơn.
+Lời giải: Dây sờn có thể lộ lõi kim loại, gây điện giật hoặc chập điện.
 
 Câu 11. Khi sử dụng đồng hồ đo điện đa năng, cần lưu ý
 A. luôn đặt ở thang đo nhỏ nhất.
 *B. chọn chức năng và thang đo phù hợp; cắm dây đo vào chốt cắm phù hợp với chức năng đo.
 C. cắm dây đo vào chốt bất kì.
 D. chỉ dùng để đo dòng điện một chiều.
+Lời giải: Cần chọn đúng chức năng, thang đo và cắm dây đo vào đúng chốt; chọn sai có thể làm hỏng đồng hồ.
 
 Câu 12. Muốn dùng đồng hồ đo điện đa năng để đo điện trở của một đoạn dây dẫn, cần vặn núm xoay đến vùng chức năng
 *A. đo điện trở (Ω).
@@ -84,6 +92,7 @@ A. ghi chép số liệu.
 *B. phòng cháy chữa cháy và an toàn khi sử dụng hoá chất dễ cháy, nổ.
 C. tính sai số phép đo.
 D. vẽ đồ thị.
+Lời giải: Với thiết bị điện và chất dễ cháy nổ, cần tuân thủ quy tắc phòng cháy chữa cháy và an toàn hoá chất.
 
 Câu 14. Khi làm thí nghiệm với mạch điện, tình huống nào sau đây có nguy cơ gây chập điện, cháy nổ?
 *A. Để các kẹp điện gần nhau.
@@ -111,6 +120,7 @@ A. nhìn thẳng vào tia laser để quan sát rõ.
 *B. giữ khoảng cách an toàn.
 C. đứng ngay sát vị trí vật bắn ra.
 D. tắt hết đèn trong phòng rồi đi lại tự do.
+Lời giải: Tia laser và vật bắn ra có thể gây thương tích, nên phải giữ khoảng cách an toàn.
 
 Câu 18. Sốc điện (điện giật) xảy ra khi
 A. người đứng gần ổ điện.
@@ -159,6 +169,7 @@ Lời giải: 1670 mA = 1,67 A ≈ 1,7 A.
 
 Câu 3. Một bộ chuyển đổi điện áp có nhãn INPUT 220–240 V AC 50/60 Hz. Hiệu điện thế đầu vào lớn nhất ghi trên nhãn là bao nhiêu vôn?
 Đáp án: 240
+Lời giải: Dải 220–240 V cho biết hiệu điện thế đầu vào lớn nhất là 240 V.
 
 Câu 4. Một bộ nguồn có nhãn OUTPUT 12 V – 1,5 A. Công suất lớn nhất mà bộ nguồn có thể cung cấp là bao nhiêu oát? (Dùng công thức P = U.I.)
 Đáp án: 18

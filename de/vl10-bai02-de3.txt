@@ -8,24 +8,28 @@ A. nguy cơ sai số và nguy cơ ghi chép nhầm.
 *B. nguy cơ gây nguy hiểm cho người sử dụng, nguy cơ hỏng thiết bị đo điện, nguy cơ cháy nổ.
 C. nguy cơ mất điện và nguy cơ mất nước.
 D. nguy cơ thiếu dụng cụ và nguy cơ hết giờ.
+Lời giải: Ba nhóm nguy cơ: gây nguy hiểm cho người, hỏng thiết bị đo điện, và cháy nổ.
 
 Câu 2. Máy biến áp trong phòng thực hành còn được gọi là
 A. máy phát điện.
 *B. máy biến thế.
 C. bộ chia điện.
 D. pin điện hoá.
+Lời giải: Máy biến áp còn gọi là máy biến thế.
 
 Câu 3. Trên thiết bị thí nghiệm, kí hiệu hình tam giác màu vàng có biểu tượng những đường lượn sóng hướng lên cảnh báo
 A. tia laser.
 B. từ trường.
 *C. nhiệt độ cao.
 D. bình khí nén áp suất cao.
+Lời giải: Tam giác vàng có các đường lượn sóng hướng lên cảnh báo nhiệt độ cao.
 
 Câu 4. Trên thiết bị thí nghiệm, kí hiệu hình tam giác màu vàng có hình nam châm chữ U cảnh báo
 *A. từ trường.
 B. nhiệt độ cao.
 C. dụng cụ dễ vỡ.
 D. dòng điện xoay chiều.
+Lời giải: Tam giác vàng có hình nam châm chữ U cảnh báo từ trường.
 
 Câu 5. Đang làm thí nghiệm với mạch điện, một nhóm học sinh thấy thiết bị bốc khói, có mùi khét. Việc cần làm ngay là
 A. tiếp tục làm cho xong thí nghiệm.
@@ -39,42 +43,49 @@ A. kéo mạnh dây điện.
 *B. tắt công tắc nguồn, cầm vào phần vỏ cách điện của phích rồi rút ra.
 C. dùng tay ướt rút phích ra cho nhanh.
 D. dùng kìm kim loại kẹp vào chân phích để rút.
+Lời giải: Tắt nguồn rồi cầm vào vỏ cách điện của phích để rút; kéo dây, tay ướt hay dùng kìm kim loại đều nguy hiểm.
 
 Câu 7. Theo quy tắc an toàn, khi không có dụng cụ bảo hộ thì
 A. được cầm các vật có nhiệt độ cao trong thời gian ngắn.
 *B. không tiếp xúc trực tiếp với các vật và các thiết bị thí nghiệm có nhiệt độ cao.
 C. được dùng khăn ướt để cầm bình đang đun.
 D. chỉ cần đeo kính.
+Lời giải: Không có dụng cụ bảo hộ thì không chạm trực tiếp vào vật, thiết bị có nhiệt độ cao.
 
 Câu 8. Sau khi tiến hành thí nghiệm, học sinh phải
 A. để nguyên dụng cụ trên bàn cho buổi sau.
 *B. vệ sinh, sắp xếp gọn gàng các thiết bị và dụng cụ thí nghiệm, bỏ chất thải thí nghiệm vào đúng nơi quy định.
 C. đổ hoá chất thừa vào bồn rửa tay.
 D. mang dụng cụ về nhà để tiếp tục làm.
+Lời giải: Làm xong phải vệ sinh, sắp xếp dụng cụ và bỏ chất thải đúng nơi quy định.
 
 Câu 9. Một học sinh không đeo găng tay cao su chịu nhiệt khi làm thí nghiệm với vật có nhiệt độ cao. Nguy cơ chủ yếu là
 A. bị điện giật.
 *B. bị bỏng.
 C. làm hỏng ampe kế.
 D. bị nhiễm phóng xạ.
+Lời giải: Không đeo găng chịu nhiệt khi làm với vật nóng thì dễ bị bỏng.
 
 Câu 10. Một nhóm học sinh để chai cồn (chất dễ cháy) ngay cạnh thí nghiệm mạch điện. Tình huống này nguy hiểm vì
 A. chất dễ cháy làm dòng điện mạnh lên.
 *B. tia lửa điện hoặc chỗ dây nóng lên có thể làm chất dễ cháy bốc cháy, gây cháy nổ.
 C. mạch điện làm chất dễ cháy đông đặc.
 D. chất dễ cháy làm ampe kế chỉ sai.
+Lời giải: Tia lửa điện hoặc dây dẫn nóng có thể làm cồn bốc cháy, gây cháy nổ.
 
 Câu 11. Theo SGK, không được sử dụng CO₂ để dập tắt đám cháy của
 A. giấy và gỗ.
 B. rác khô.
 *C. các chất cháy có khả năng tách oxygen như peroxide, chlorate, potassium nitrate.
 D. vải không có điện.
+Lời giải: Các chất như peroxide, chlorate, potassium nitrate tự tách ra oxygen nên CO₂ không dập tắt được đám cháy của chúng.
 
 Câu 12. Khi phát hiện một dây điện của bộ thí nghiệm bị sờn, lộ lõi dây, học sinh nên
 A. tiếp tục dùng nhưng không chạm tay vào chỗ sờn.
 B. dùng băng dính giấy quấn lại rồi dùng tiếp.
 *C. không sử dụng và báo ngay cho giáo viên.
 D. tự cắt bỏ đoạn sờn khi nguồn đang bật.
+Lời giải: Dây sờn có thể gây điện giật: ngừng dùng và báo ngay cho giáo viên.
 
 Câu 13. Một máy biến áp dùng trong phòng thực hành có hai cặp chốt lấy điện ghi "AC" và "DC". Muốn lấy dòng điện một chiều để thắp sáng một bóng đèn pin, cần nối dây vào cặp chốt
 A. ghi "AC".
@@ -88,24 +99,28 @@ A. đo điện trở (Ω).
 B. đo dòng điện một chiều (A–).
 *C. đo hiệu điện thế xoay chiều (V~).
 D. đo hiệu điện thế một chiều (V–).
+Lời giải: Đo hiệu điện thế xoay chiều phải chọn vùng V~ (ACV).
 
 Câu 15. Trong phòng thí nghiệm, biển báo hình tam giác màu vàng có biểu tượng tia sét có nghĩa là
 A. nơi cấm lửa.
 *B. nơi nguy hiểm về điện.
 C. chất ăn mòn.
 D. lối thoát hiểm.
+Lời giải: Tam giác vàng có tia sét cảnh báo nơi nguy hiểm về điện.
 
 Câu 16. Theo các biển báo trong phòng thí nghiệm ở SGK, biển báo hình vuông nền cam có hình đầu lâu và hai xương bắt chéo có nghĩa là
 *A. chất độc sức khoẻ.
 B. chất dễ cháy.
 C. nơi có chất phóng xạ.
 D. nơi nguy hiểm về điện.
+Lời giải: Biển có hình đầu lâu và hai xương bắt chéo báo chất độc sức khoẻ.
 
 Câu 17. Trong phòng thí nghiệm, biển báo hình tròn viền đỏ có ngọn lửa bị gạch chéo có nghĩa là
 A. chất dễ cháy.
 B. lối thoát hiểm.
 *C. nơi cấm lửa.
 D. chất độc môi trường.
+Lời giải: Hình tròn viền đỏ có ngọn lửa bị gạch chéo là biển cấm lửa.
 
 Câu 18. Một học sinh cần cắm một bóng đèn có hiệu điện thế định mức 6 V vào máy biến áp có các mức 3 V, 6 V, 9 V, 12 V. Để đèn sáng bình thường mà không bị hỏng, khi sử dụng cần đặt núm điều chỉnh ở mức
 A. 3 V.
@@ -154,6 +169,7 @@ Lời giải: 3 V → 6 V → 9 V → 12 V: tăng 3 lần.
 
 Câu 3. Một bộ chuyển đổi điện áp có nhãn INPUT 220–240 V AC 50/60 Hz. Tần số lớn nhất của dòng điện đầu vào ghi trên nhãn là bao nhiêu héc (Hz)?
 Đáp án: 60
+Lời giải: Nhãn 50/60 Hz cho biết tần số đầu vào lớn nhất là 60 Hz.
 
 Câu 4. Một bóng đèn có ghi 6 V – 3 W. Khi đèn sáng bình thường, cường độ dòng điện qua đèn là bao nhiêu ampe? (Dùng công thức P = U.I.)
 Đáp án: 0,5|0.5

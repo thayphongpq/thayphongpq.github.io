@@ -8,54 +8,63 @@ A. luôn không đổi.
 *B. thay đổi theo thời gian.
 C. chỉ thay đổi khi vật chuyển động thẳng.
 D. chỉ thay đổi khi vật chuyển động nhanh.
+Lời giải: Chuyển động là sự thay đổi vị trí của vật so với vật mốc theo thời gian.
 
 Câu 2. Để xác định vị trí của một vật, người ta dùng
 A. đồng hồ đo thời gian.
 *B. hệ toạ độ có gốc là vị trí của vật mốc.
 C. cân và thước.
 D. nhiệt kế.
+Lời giải: Vị trí được xác định bằng hệ toạ độ có gốc tại vật mốc.
 
 Câu 3. Trong hệ toạ độ trùng với hệ toạ độ địa lí, trục hoành và trục tung lần lượt là đường nối hai hướng
 *A. tây – đông và bắc – nam.
 B. bắc – nam và tây – đông.
 C. đông – bắc và tây – nam.
 D. tây – bắc và đông – nam.
+Lời giải: Trục hoành nối tây – đông, trục tung nối bắc – nam.
 
 Câu 4. Để xác định thời điểm, người ta phải
 A. chỉ cần có đồng hồ.
 *B. chọn một mốc thời gian, đo khoảng thời gian từ thời điểm được chọn làm mốc đến thời điểm cần xác định.
 C. chọn một vật làm mốc.
 D. đo quãng đường vật đi được.
+Lời giải: Thời điểm được xác định bằng khoảng thời gian tính từ mốc thời gian đã chọn.
 
 Câu 5. Trường hợp nào sau đây độ lớn của độ dịch chuyển bằng quãng đường đi được?
 *A. Một ô tô chạy thẳng từ A đến B, không quay đầu.
 B. Một người chạy ra cổng rồi quay về nhà.
 C. Một vận động viên chạy hai vòng sân.
 D. Một chiếc xe chạy lên dốc rồi lùi xuống.
+Lời giải: Ô tô chạy thẳng không quay đầu nên độ lớn độ dịch chuyển bằng quãng đường.
 
 Câu 6. Trường hợp nào sau đây độ lớn của độ dịch chuyển nhỏ hơn quãng đường đi được?
 A. Hòn bi lăn thẳng trên mặt bàn, không đổi chiều.
 *B. Thang máy đi lên tầng 5 rồi đi xuống tầng 2.
 C. Viên đá rơi thẳng đứng từ trên cao xuống đất.
 D. Tàu hoả chạy trên đường ray thẳng từ ga A đến ga B.
+Lời giải: Thang máy đổi chiều (lên tầng 5 rồi xuống tầng 2) nên độ dịch chuyển nhỏ hơn quãng đường.
 
 Câu 7. Kí hiệu của độ dịch chuyển là
 A. s.
 B. t.
 *C. $\vec{d}$.
 D. v.
+Lời giải: Độ dịch chuyển kí hiệu $\vec{d}$; s là quãng đường.
 
 Câu 8. Một người nói: "Tôi đã đi được 2 km kể từ nhà." Thông tin này chưa đủ để xác định vị trí của người đó vì
 A. thiếu khối lượng của người.
 *B. chưa biết hướng của chuyển động.
 C. chưa biết người đó đi bộ hay đi xe.
 D. chưa biết nhiệt độ ngoài trời.
+Lời giải: Biết khoảng cách 2 km mà chưa biết hướng thì chưa xác định được vị trí.
 
 Câu 9. Một vận động viên chạy đúng một vòng đường chạy dài 400 m và về đến vạch xuất phát. Quãng đường đi được và độ dịch chuyển lần lượt là
 A. 0 và 400 m.
 *B. 400 m và 0.
 C. 400 m và 400 m.
 D. 200 m và 0.
+Lời giải: Chạy một vòng: quãng đường 400 m, về vạch xuất phát nên độ dịch chuyển bằng 0.
 
 Câu 10. Một người đi bộ đúng nửa vòng của một đường tròn có đường kính 100 m. Độ lớn độ dịch chuyển của người đó là
 A. 50 m.
@@ -69,18 +78,21 @@ A. phép cộng các quãng đường.
 *B. phép cộng vectơ.
 C. phép nhân các độ dịch chuyển.
 D. phép chia quãng đường cho thời gian.
+Lời giải: Độ dịch chuyển là vectơ nên tổng hợp bằng phép cộng vectơ.
 
 Câu 12. Một người đi 4 km theo hướng đông rồi quay lại đi 4 km theo hướng tây. Độ dịch chuyển của người đó là
 *A. 0.
 B. 4 km.
 C. 8 km.
 D. 16 km.
+Lời giải: Đi 4 km rồi quay về 4 km: trở lại chỗ cũ nên độ dịch chuyển bằng 0.
 
 Câu 13. Một bộ phim bắt đầu lúc 19 h 30 min và kéo dài 1 h 45 min. Bộ phim kết thúc lúc
 A. 20 h 15 min.
 *B. 21 h 15 min.
 C. 21 h 45 min.
 D. 20 h 45 min.
+Lời giải: 19 h 30 min + 1 h 45 min = 21 h 15 min.
 
 Câu 14. Trên bản vẽ hệ toạ độ có tỉ lệ $\dfrac{1}{1000}$, điểm A có toạ độ thực x = 10 m; y = 20 m. Trên bản vẽ, điểm A cách trục Oy một đoạn
 *A. 1 cm.
@@ -94,6 +106,7 @@ A. 35 m.
 *B. 350 m.
 C. 3500 m.
 D. 103,5 m.
+Lời giải: 3,5 cm × 100 m/cm = 350 m.
 
 Câu 16. Một người đi 5 km theo hướng đông rồi đi tiếp 5 km theo hướng bắc. Hướng của độ dịch chuyển là
 A. hướng bắc.
@@ -107,6 +120,7 @@ A. Quãng đường đi được.
 B. Thời gian đi.
 *C. Độ dịch chuyển.
 D. Số lần rẽ.
+Lời giải: Cùng điểm đầu (nhà) và điểm cuối (trường) nên độ dịch chuyển bằng nhau, dù đường đi khác nhau.
 
 Câu 18. Trên trục Ox, một vật chuyển động thẳng từ vị trí x = 5 m đến vị trí x = −3 m. Độ dịch chuyển của vật là
 A. 8 m, theo chiều dương.
@@ -147,6 +161,7 @@ Lời giải: Độ dịch chuyển chỉ phụ thuộc vị trí đầu và v�
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vận động viên chạy 3 vòng trên đường chạy có chu vi 400 m và về đúng vạch xuất phát. Quãng đường vận động viên chạy được là bao nhiêu mét?
 Đáp án: 1200
+Lời giải: 3 × 400 = 1 200 m.
 
 Câu 2. Một người bơi ngang từ bờ bên này sang bờ bên kia của một dòng sông rộng 60 m, theo hướng vuông góc với bờ. Do nước chảy, khi sang tới bờ bên kia người đó đã bị trôi xuôi theo dòng nước 80 m. Độ lớn độ dịch chuyển của người đó là bao nhiêu mét?
 Đáp án: 100
@@ -154,6 +169,7 @@ Lời giải: $d = \sqrt{60^2 + 80^2} = 100$ m.
 
 Câu 3. Chọn mốc thời gian lúc 7 h 15 min. Một xe đến nơi lúc 9 h 45 min. Thời gian chuyển động của xe là bao nhiêu giờ?
 Đáp án: 2,5|2.5
+Lời giải: 9 h 45 min − 7 h 15 min = 2 h 30 min = 2,5 h.
 
 Câu 4. Một vật chuyển động thẳng trên trục Ox từ vị trí x = −4 m đến vị trí x = 6 m. Độ dịch chuyển của vật là bao nhiêu mét?
 Đáp án: 10

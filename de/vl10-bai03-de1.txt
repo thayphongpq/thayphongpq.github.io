@@ -8,6 +8,7 @@ Câu 1. Phép đo một đại lượng mà kết quả được đọc trực t
 B. phép đo gián tiếp.
 C. phép đo ngẫu nhiên.
 D. phép đo hệ thống.
+Lời giải: Đọc kết quả trực tiếp trên dụng cụ đo là phép đo trực tiếp.
 
 Câu 2. Phép đo nào sau đây là phép đo gián tiếp?
 A. Đo chiều dài bàn học bằng thước mét.
@@ -21,66 +22,77 @@ Câu 3. Sai số hệ thống là sai số
 B. không có nguyên nhân rõ ràng.
 C. chỉ xuất hiện khi đo nhiều lần.
 D. luôn bằng 0 nếu đo cẩn thận.
+Lời giải: Sai số hệ thống do đặc điểm, cấu tạo dụng cụ (hoặc cách đo sai lặp lại) gây ra, làm kết quả lệch về một phía.
 
 Câu 4. Sai số ngẫu nhiên có thể do nguyên nhân nào sau đây?
 A. Kim của đồng hồ đo không chỉ đúng vạch 0 khi chưa đo.
 *B. Thao tác đo không chuẩn, điều kiện làm thí nghiệm không ổn định.
 C. Thước đo bị in sai vạch chia ngay từ khi sản xuất.
 D. Độ chia nhỏ nhất của dụng cụ quá lớn.
+Lời giải: Thao tác đo không chuẩn, điều kiện thí nghiệm thay đổi gây sai số ngẫu nhiên; các phương án còn lại là sai số hệ thống.
 
 Câu 5. Để hạn chế sai số ngẫu nhiên, người ta thường
 A. chỉ đo một lần thật cẩn thận.
 *B. tiến hành đo nhiều lần và tính sai số.
 C. dùng nhiều loại dụng cụ khác nhau trong một lần đo.
 D. bỏ qua các lần đo có kết quả khác nhau.
+Lời giải: Đo nhiều lần rồi lấy trung bình giúp giảm ảnh hưởng của sai số ngẫu nhiên.
 
 Câu 6. Sai số dụng cụ của một dụng cụ đo thường được lấy bằng
 A. độ chia nhỏ nhất trên dụng cụ.
 *B. một nửa độ chia nhỏ nhất trên dụng cụ (hoặc giá trị do nhà sản xuất ghi trên dụng cụ).
 C. hai lần độ chia nhỏ nhất trên dụng cụ.
 D. giới hạn đo của dụng cụ.
+Lời giải: Sai số dụng cụ thường lấy bằng nửa độ chia nhỏ nhất, hoặc theo giá trị nhà sản xuất ghi.
 
 Câu 7. Đo một đại lượng A nhiều lần, giá trị trung bình là $\overline{A}$. Sai số ngẫu nhiên tuyệt đối của lần đo thứ i là
 A. $\Delta A_i = \overline{A} + A_i$.
 *B. $\Delta A_i = \left|\overline{A} - A_i\right|$.
 C. $\Delta A_i = \dfrac{A_i}{\overline{A}}$.
 D. $\Delta A_i = \overline{A}\cdot A_i$.
+Lời giải: Sai số tuyệt đối của lần đo thứ i: $\Delta A_i = \left|\overline{A} - A_i\right|$.
 
 Câu 8. Sai số tuyệt đối $\Delta A$ của phép đo bằng
 A. hiệu của sai số ngẫu nhiên và sai số dụng cụ.
 *B. tổng của sai số ngẫu nhiên tuyệt đối trung bình và sai số dụng cụ: $\Delta A = \overline{\Delta A} + \Delta A_{dc}$.
 C. tích của sai số ngẫu nhiên và sai số dụng cụ.
 D. sai số dụng cụ chia cho số lần đo.
+Lời giải: $\Delta A = \overline{\Delta A} + \Delta A_{dc}$: cộng sai số ngẫu nhiên trung bình với sai số dụng cụ.
 
 Câu 9. Sai số tỉ đối của phép đo cho biết
 A. giá trị trung bình của đại lượng đo.
 *B. mức độ chính xác của phép đo.
 C. số lần đo cần thực hiện.
 D. độ chia nhỏ nhất của dụng cụ.
+Lời giải: Sai số tỉ đối càng nhỏ thì phép đo càng chính xác.
 
 Câu 10. Công thức tính sai số tỉ đối là
 *A. $\delta A = \dfrac{\Delta A}{\overline{A}}\cdot 100\%$.
 B. $\delta A = \dfrac{\overline{A}}{\Delta A}\cdot 100\%$.
 C. $\delta A = \Delta A\cdot \overline{A}\cdot 100\%$.
 D. $\delta A = (\overline{A} - \Delta A)\cdot 100\%$.
+Lời giải: $\delta A = \dfrac{\Delta A}{\overline{A}} \cdot 100\%$.
 
 Câu 11. Đại lượng A được tính bằng tổng A = B + C. Sai số tuyệt đối của A là
 A. $\Delta A = \Delta B - \Delta C$.
 *B. $\Delta A = \Delta B + \Delta C$.
 C. $\Delta A = \Delta B\cdot \Delta C$.
 D. $\Delta A = \dfrac{\Delta B + \Delta C}{2}$.
+Lời giải: Sai số tuyệt đối của một tổng (hay hiệu) bằng tổng các sai số tuyệt đối.
 
 Câu 12. Đại lượng A được tính bằng tích A = B.C. Sai số tỉ đối của A là
 A. $\delta A = \delta B\cdot \delta C$.
 B. $\delta A = \delta B - \delta C$.
 *C. $\delta A = \delta B + \delta C$.
 D. $\delta A = \dfrac{\delta B}{\delta C}$.
+Lời giải: Sai số tỉ đối của một tích (hay thương) bằng tổng các sai số tỉ đối.
 
 Câu 13. Kết quả đo đại lượng A được ghi đúng dạng là
 A. $A = \overline{A} \cdot \Delta A$.
 *B. $A = \overline{A} \pm \Delta A$.
 C. $A = \Delta A \pm \overline{A}$.
 D. $A = \overline{A} : \Delta A$.
+Lời giải: Kết quả đo ghi dạng $A = \overline{A} \pm \Delta A$.
 
 Câu 14. Kết quả đo chiều dài được ghi là $\ell = 25{,}4 \pm 0{,}1$ cm. Chiều dài thật của vật nằm trong khoảng
 A. từ 25,0 cm đến 25,4 cm.
@@ -115,6 +127,7 @@ A. một đường tròn bán kính $\Delta x$.
 *B. một ô chữ nhật có cạnh $2\Delta x$ và $2\Delta y$.
 C. một ô vuông cạnh $\Delta x + \Delta y$.
 D. một đoạn thẳng dài $\Delta y$.
+Lời giải: Mỗi điểm đo nằm trong ô chữ nhật rộng từ $x - \Delta x$ đến $x + \Delta x$ và từ $y - \Delta y$ đến $y + \Delta y$, tức cạnh $2\Delta x$ và $2\Delta y$.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một học sinh dùng đồng hồ có độ chia nhỏ nhất 0,01 s đo 5 lần thời gian một viên bi lăn trên máng nghiêng, được: 1,52 s; 1,55 s; 1,53 s; 1,54 s; 1,51 s.
@@ -164,6 +177,7 @@ Lời giải: $\delta\ell = \dfrac{0{,}5}{50{,}0}\cdot 100\% = 1\%$.
 
 Câu 5. Một thước có độ chia nhỏ nhất là 1 mm. Sai số dụng cụ của thước (lấy bằng một nửa độ chia nhỏ nhất) là bao nhiêu milimét?
 Đáp án: 0,5|0.5
+Lời giải: Sai số dụng cụ = 1 mm : 2 = 0,5 mm.
 
 Câu 6. Diện tích hình chữ nhật được tính bằng $S = a\cdot b$. Biết sai số tỉ đối của phép đo a là 0,5% và của phép đo b là 1,5%. Sai số tỉ đối của S là bao nhiêu phần trăm?
 Đáp án: 2
