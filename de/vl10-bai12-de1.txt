@@ -8,84 +8,98 @@ A. có vận tốc ban đầu theo phương thẳng đứng.
 *B. có vận tốc ban đầu theo phương nằm ngang và chuyển động dưới tác dụng của trọng lực.
 C. thẳng đều theo phương nằm ngang.
 D. không chịu tác dụng của lực nào.
+Lời giải: Ném ngang: vận tốc ban đầu nằm ngang, sau đó vật chỉ chịu trọng lực.
 
 Câu 2. Trong thí nghiệm, búa đập vào thanh thép làm bi B rơi tự do đồng thời bi A bị đẩy theo phương nằm ngang từ cùng một độ cao. Kết quả là
 A. bi B chạm đất trước.
 B. bi A chạm đất trước.
 *C. hai bi chạm đất cùng một lúc.
 D. bi A không chạm đất.
+Lời giải: Theo phương thẳng đứng, cả hai bi đều rơi tự do từ cùng độ cao nên chạm đất cùng lúc.
 
 Câu 3. Bỏ qua sức cản không khí, thành phần chuyển động theo phương thẳng đứng của vật bị ném ngang là
 *A. chuyển động rơi tự do với vận tốc ban đầu bằng 0.
 B. chuyển động thẳng đều.
 C. chuyển động chậm dần đều.
 D. đứng yên.
+Lời giải: Theo phương thẳng đứng, vật ném ngang rơi tự do không vận tốc đầu.
 
 Câu 4. Thành phần chuyển động theo phương nằm ngang của vật bị ném ngang là
 A. chuyển động nhanh dần đều.
 B. chuyển động chậm dần đều.
 C. rơi tự do.
 *D. chuyển động thẳng đều với vận tốc $v_x = v_0$.
+Lời giải: Theo phương ngang không có lực nên vật chuyển động thẳng đều với vₓ = v₀.
 
 Câu 5. Thời gian rơi của vật bị ném ngang (bỏ qua sức cản không khí)
 A. chỉ phụ thuộc vận tốc ném.
 *B. chỉ phụ thuộc độ cao H khi bị ném, không phụ thuộc vận tốc ném.
 C. phụ thuộc khối lượng vật.
 D. phụ thuộc cả độ cao và vận tốc ném.
+Lời giải: $t = \sqrt{\dfrac{2H}{g}}$ chỉ phụ thuộc độ cao H.
 
 Câu 6. Công thức tính thời gian rơi của vật bị ném ngang từ độ cao H là
 A. $t = \dfrac{2H}{g}$.
 B. $t = \sqrt{\dfrac{H}{2g}}$.
 *C. $t = \sqrt{\dfrac{2H}{g}}$.
 D. $t = \sqrt{2Hg}$.
+Lời giải: Từ $H = \dfrac{1}{2}gt^2$ suy ra $t = \sqrt{\dfrac{2H}{g}}$.
 
 Câu 7. Tầm xa của vật bị ném ngang với vận tốc $v_0$ từ độ cao H là
 *A. $L = v_0\sqrt{\dfrac{2H}{g}}$.
 B. $L = v_0\dfrac{2H}{g}$.
 C. $L = \dfrac{v_0^2}{g}$.
 D. $L = v_0.g.H$.
+Lời giải: $L = v_0 t = v_0\sqrt{\dfrac{2H}{g}}$.
 
 Câu 8. Một vật được ném ngang từ độ cao 20 m, lấy g = 10 m/s². Thời gian rơi của vật là
 A. 4 s.
 *B. 2 s.
 C. 1 s.
 D. 20 s.
+Lời giải: $t = \sqrt{\dfrac{2H}{g}} = \sqrt{\dfrac{2 \cdot 20}{10}} = 2$ s.
 
 Câu 9. Một vật được ném ngang từ độ cao 20 m với vận tốc 15 m/s, lấy g = 10 m/s². Tầm xa của vật là
 A. 15 m.
 B. 20 m.
 C. 45 m.
 *D. 30 m.
+Lời giải: $L = v_0\sqrt{\dfrac{2H}{g}} = 15\sqrt{\dfrac{2 \cdot 20}{10}} = 30$ m.
 
 Câu 10. Từ cùng một độ cao, ném ngang hai vật với vận tốc ban đầu $v_0$ và $2v_0$. Tầm xa của vật thứ hai so với vật thứ nhất
 *A. gấp 2 lần.
 B. gấp 4 lần.
 C. bằng nhau.
 D. bằng một nửa.
+Lời giải: Cùng độ cao thì cùng thời gian rơi; L = v₀t nên v₀ gấp đôi thì tầm xa gấp đôi.
 
 Câu 11. Ném ngang hai vật với cùng vận tốc ban đầu từ hai độ cao H và 4H. Tầm xa của vật ném từ độ cao 4H so với vật ném từ độ cao H
 A. gấp 4 lần.
 *B. gấp 2 lần.
 C. gấp 16 lần.
 D. bằng nhau.
+Lời giải: L tỉ lệ với $\sqrt{H}$: độ cao gấp 4 thì tầm xa gấp 2.
 
 Câu 12. Quỹ đạo của quả bóng tennis được đánh lên cao theo phương xiên góc với phương nằm ngang (bỏ qua sức cản) có dạng
 A. đường thẳng.
 B. đường tròn.
 *C. hình parabol.
 D. đường gấp khúc.
+Lời giải: Ném xiên: ngang thẳng đều, đứng biến đổi đều với gia tốc g, nên quỹ đạo là parabol.
 
 Câu 13. Tầm cao của vật bị ném xiên với vận tốc $v_0$ hợp với phương ngang góc α là
 A. $H = \dfrac{v_0^2.\sin 2\alpha}{g}$.
 *B. $H = \dfrac{v_0^2.\sin^2\alpha}{2.g}$.
 C. $H = \dfrac{v_0.\sin\alpha}{g}$.
 D. $H = \dfrac{v_0^2}{2.g}$.
+Lời giải: Thành phần đứng $v_0\sin\alpha$ giảm về 0 tại tầm cao: $H = \dfrac{v_0^2\sin^2\alpha}{2g}$.
 
 Câu 14. Tầm xa của vật bị ném xiên từ mặt đất (rơi về cùng độ cao) với vận tốc $v_0$ hợp với phương ngang góc α là
 A. $L = \dfrac{v_0^2.\sin^2\alpha}{2.g}$.
 B. $L = \dfrac{v_0.\sin 2\alpha}{g}$.
 C. $L = v_0\sqrt{\dfrac{2H}{g}}$.
 *D. $L = \dfrac{v_0^2.\sin 2\alpha}{g}$.
+Lời giải: Thời gian bay $t = \dfrac{2v_0\sin\alpha}{g}$; $L = v_0\cos\alpha \cdot t = \dfrac{v_0^2\sin 2\alpha}{g}$.
 
 Câu 15. Một vật được ném xiên với vận tốc 20 m/s hợp với phương ngang góc 30°. Các thành phần vận tốc ban đầu theo phương thẳng đứng và phương nằm ngang lần lượt là
 *A. 10 m/s và khoảng 17,3 m/s.
@@ -106,12 +120,14 @@ A. vận tốc của vật bằng 0.
 *B. thành phần vận tốc theo phương thẳng đứng bằng 0.
 C. thành phần vận tốc theo phương nằm ngang bằng 0.
 D. gia tốc của vật bằng 0.
+Lời giải: Tại tầm cao, thành phần vận tốc đứng bằng 0; thành phần ngang vẫn còn.
 
 Câu 18. Các công thức tính tầm xa, tầm cao của chuyển động ném trong SGK chỉ đúng khi
 A. vật có khối lượng nhỏ.
 B. vật được ném rất nhanh.
 *C. lực cản của không khí không đáng kể.
 D. vật được ném theo phương thẳng đứng.
+Lời giải: Các công thức chỉ đúng khi bỏ qua lực cản không khí.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một vật được ném ngang từ độ cao 45 m với vận tốc 10 m/s. Bỏ qua sức cản không khí, lấy g = 10 m/s².
@@ -145,9 +161,11 @@ Lời giải: Theo phương nằm ngang, bi A chuyển động thẳng đều v�
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật được ném ngang từ độ cao 80 m, lấy g = 10 m/s². Thời gian rơi của vật là bao nhiêu giây?
 Đáp án: 4
+Lời giải: $t = \sqrt{\dfrac{2H}{g}} = \sqrt{\dfrac{2 \cdot 80}{10}} = 4$ s.
 
 Câu 2. Một vật được ném ngang từ độ cao 80 m với vận tốc 12 m/s, lấy g = 10 m/s². Tầm xa của vật là bao nhiêu mét?
 Đáp án: 48
+Lời giải: $L = v_0\sqrt{\dfrac{2H}{g}} = 12\sqrt{\dfrac{2 \cdot 80}{10}} = 48$ m.
 
 Câu 3. Một vật được ném ngang từ độ cao 45 m và có tầm xa 60 m, lấy g = 10 m/s². Vận tốc ném ban đầu là bao nhiêu m/s?
 Đáp án: 20
@@ -155,6 +173,7 @@ Lời giải: t = 3 s; $v_0 = \dfrac{60}{3} = 20$ m/s.
 
 Câu 4. Một vật được ném xiên từ mặt đất với vận tốc 10 m/s hợp với phương ngang góc 45°, lấy g = 10 m/s². Tầm xa của vật là bao nhiêu mét?
 Đáp án: 10
+Lời giải: $L = \dfrac{v_0^2\sin 2\alpha}{g} = \dfrac{10^2 \cdot \sin 90^\circ}{10} = 10$ m.
 
 Câu 5. Một vật được ném xiên từ mặt đất với vận tốc 40 m/s hợp với phương ngang góc 30°, lấy g = 10 m/s². Tầm cao của vật là bao nhiêu mét?
 Đáp án: 20

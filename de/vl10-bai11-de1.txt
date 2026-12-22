@@ -8,66 +8,77 @@ A. Nam châm điện.
 B. Đồng hồ đo thời gian hiện số.
 *C. Lực kế.
 D. Công tắc kép.
+Lời giải: Bộ dụng cụ gồm trụ thép, máng đứng, nam châm điện, công tắc kép, cổng quang điện, đồng hồ hiện số; không cần lực kế.
 
 Câu 2. Trong thí nghiệm đo gia tốc rơi tự do, nam châm điện được dùng để
 *A. giữ và thả trụ thép.
 B. đo thời gian rơi.
 C. đo quãng đường rơi.
 D. làm trụ thép rơi nhanh hơn.
+Lời giải: Nam châm điện giữ trụ thép và thả khi ngắt điện.
 
 Câu 3. Khi nhấn nút của hộp công tắc kép trong thí nghiệm, điều xảy ra là
 A. đồng hồ tự tắt.
 B. cổng quang điện ngừng hoạt động.
 C. trụ thép bị hút chặt hơn.
 *D. điện vào nam châm điện bị ngắt, trụ thép rơi xuống và đi qua cổng quang điện.
+Lời giải: Nhấn công tắc kép ngắt điện nam châm, trụ thép rơi và đồng hồ bắt đầu đếm; khi trụ qua cổng quang điện thì đồng hồ dừng.
 
 Câu 4. Gọi s là quãng đường rơi, t là thời gian rơi tương ứng. Gia tốc rơi tự do được xác định theo công thức
 A. $g = \dfrac{s}{t}$.
 *B. $g = \dfrac{2s}{t^2}$.
 C. $g = \dfrac{s}{2t^2}$.
 D. $g = 2s.t^2$.
+Lời giải: Rơi tự do từ nghỉ: $s = \dfrac{1}{2}gt^2$ nên $g = \dfrac{2s}{t^2}$.
 
 Câu 5. Để xác định gia tốc rơi tự do của trụ thép, cần đo
 A. khối lượng và thời gian rơi.
 B. đường kính và khối lượng trụ thép.
 *C. quãng đường từ vị trí trụ thép bắt đầu rơi đến cổng quang điện và thời gian rơi tương ứng.
 D. nhiệt độ và thời gian.
+Lời giải: $g = \dfrac{2s}{t^2}$: cần quãng đường từ điểm thả đến cổng quang điện và thời gian rơi.
 
 Câu 6. Theo SGK, khi lắp thí nghiệm, nam châm điện (qua công tắc) và cổng quang điện được cắm vào mặt sau đồng hồ đo thời gian ở
 *A. ổ A (nam châm điện) và ổ B (cổng quang điện).
 B. ổ B (nam châm điện) và ổ A (cổng quang điện).
 C. cùng ổ A.
 D. cùng ổ B.
+Lời giải: Nam châm điện (qua công tắc) cắm ổ A để bắt đầu đếm, cổng quang điện cắm ổ B để dừng đếm.
 
 Câu 7. Trước mỗi lần thả trụ thép, cần nhấn nút RESET của đồng hồ để
 A. tắt đồng hồ.
 *B. chuyển các số hiển thị về giá trị ban đầu 0.000.
 C. đổi thang đo.
 D. thả trụ thép.
+Lời giải: RESET đưa số chỉ về 0.000 trước mỗi lần đo.
 
 Câu 8. Để đo thời gian rơi ứng với nhiều quãng đường s khác nhau, người ta
 A. thay trụ thép khác.
 B. thay đồng hồ khác.
 *C. dịch chuyển cổng quang điện ra xa dần nam châm điện.
 D. dịch chuyển nam châm điện lại gần cổng quang điện.
+Lời giải: Dịch cổng quang điện xa dần nam châm để có các quãng đường s khác nhau.
 
 Câu 9. Dây dọi gắn trên máng đứng giúp
 A. đo thời gian rơi.
 *B. kiểm tra máng đặt theo phương thẳng đứng.
 C. giữ trụ thép.
 D. đo khối lượng trụ thép.
+Lời giải: Dây dọi giúp chỉnh máng đứng theo phương thẳng đứng.
 
 Câu 10. Trong thí nghiệm, người ta dùng trụ thép làm vật rơi vì
 A. trụ thép rất nhẹ.
 *B. trụ thép được nam châm điện giữ và thả dễ dàng, lực cản không khí tác dụng lên trụ thép không đáng kể so với trọng lượng của nó.
 C. trụ thép không chịu tác dụng của trọng lực.
 D. trụ thép rơi theo phương nằm ngang.
+Lời giải: Trụ thép được nam châm giữ, thả dễ dàng và nặng so với lực cản không khí nên coi như rơi tự do.
 
 Câu 11. Đồ thị biểu diễn quãng đường rơi s theo bình phương thời gian $t^2$ của vật rơi tự do có dạng
 A. đường parabol.
 B. đường nằm ngang.
 *C. đường thẳng đi qua gốc toạ độ.
 D. đường cong đi xuống.
+Lời giải: $s = \dfrac{g}{2}t^2$: s tỉ lệ với $t^2$ nên đồ thị s – $t^2$ là đường thẳng qua gốc.
 
 Câu 12. Hệ số góc của đồ thị s theo $t^2$ trong thí nghiệm rơi tự do bằng
 A. g.
@@ -88,30 +99,35 @@ A. $g = \overline{g}\cdot\Delta g$.
 *B. $g = \overline{g} \pm \Delta g$.
 C. $g = \Delta g \pm \overline{g}$.
 D. $g = \overline{g} - \Delta g$.
+Lời giải: Kết quả ghi $g = \overline{g} \pm \Delta g$.
 
 Câu 15. Phương án nào sau đây cũng có thể dùng để xác định gia tốc rơi tự do của một vật?
 A. Dùng nhiệt kế đo nhiệt độ vật khi rơi.
 B. Dùng lực kế đo lực cản không khí.
 *C. Dùng camera điện thoại quay vật rơi cạnh một thước đo rồi dùng phần mềm phân tích video.
 D. Dùng cân đo khối lượng vật.
+Lời giải: Quay video vật rơi cạnh thước rồi phân tích bằng phần mềm cũng đo được g.
 
 Câu 16. Theo phần "Em có biết" của bài, có thể đo gia tốc rơi tự do bằng con lắc đơn vì
 A. con lắc đơn chuyển động thẳng đều.
 *B. chu kì dao động của con lắc tỉ lệ với căn bậc hai chiều dài con lắc (phát hiện của Galilei).
 C. con lắc đơn không chịu trọng lực.
 D. con lắc đơn có chu kì luôn bằng 1 s.
+Lời giải: Chu kì con lắc đơn $T = 2\pi\sqrt{\dfrac{l}{g}}$ tỉ lệ với $\sqrt{l}$; đo T và l sẽ tính được g.
 
 Câu 17. Có thể xác định gia tốc rơi tự do bằng công thức của chuyển động thẳng nhanh dần đều vì
 *A. rơi tự do là chuyển động thẳng, nhanh dần đều.
 B. rơi tự do là chuyển động thẳng đều.
 C. rơi tự do là chuyển động chậm dần đều.
 D. rơi tự do có gia tốc thay đổi.
+Lời giải: Rơi tự do là chuyển động thẳng nhanh dần đều nên dùng được các công thức của nó.
 
 Câu 18. Gia tốc rơi tự do được tính theo $g = \dfrac{2s}{t^2}$. Sai số tỉ đối của g là
 A. $\delta g = \delta s + \delta t$.
 B. $\delta g = \delta s - 2\delta t$.
 C. $\delta g = 2\delta s + \delta t$.
 *D. $\delta g = \delta s + 2\delta t$.
+Lời giải: $g = \dfrac{2s}{t^2}$ nên $\delta g = \delta s + 2\delta t$ (t có số mũ 2).
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Đặt cổng quang điện cách vị trí trụ thép bắt đầu rơi một khoảng s = 0,500 m. Năm lần đo thời gian rơi được: 0,318 s; 0,320 s; 0,319 s; 0,321 s; 0,317 s.
@@ -153,6 +169,7 @@ Lời giải: $t = \sqrt{\dfrac{2\cdot 0{,}2}{9{,}8}} \approx 0{,}202 \approx 0{
 
 Câu 3. Đồ thị s theo $t^2$ của một vật rơi tự do là đường thẳng qua gốc có hệ số góc 4,9 m/s². Gia tốc rơi tự do là bao nhiêu m/s²?
 Đáp án: 9,8|9.8
+Lời giải: Hệ số góc $k = \dfrac{g}{2}$ nên g = 2 × 4,9 = 9,8 m/s².
 
 Câu 4. Kết quả đo: $s = 0{,}500 \pm 0{,}001$ m; $t = 0{,}320 \pm 0{,}002$ s. Sai số tỉ đối của g tính theo $g = \dfrac{2s}{t^2}$ là bao nhiêu phần trăm? (Làm tròn đến hàng phần trăm.)
 Đáp án: 1,45|1.45
@@ -160,6 +177,8 @@ Lời giải: $\delta s = 0{,}2\%$; $\delta t = 0{,}625\%$; $\delta g = 0{,}2\% 
 
 Câu 5. Ba giá trị gia tốc rơi tự do đo được là 9,78 m/s²; 9,82 m/s²; 9,80 m/s². Giá trị trung bình là bao nhiêu m/s²? (Làm tròn đến hàng phần mười.)
 Đáp án: 9,8|9.8
+Lời giải: (9,78 + 9,82 + 9,80) : 3 = 9,80 ≈ 9,8 m/s².
 
 Câu 6. Quãng đường s được đo bằng thước có độ chia nhỏ nhất 1 mm. Sai số dụng cụ của phép đo s (lấy bằng một nửa độ chia nhỏ nhất) là bao nhiêu milimét?
 Đáp án: 0,5|0.5
+Lời giải: 1 mm : 2 = 0,5 mm.

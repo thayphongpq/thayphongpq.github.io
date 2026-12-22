@@ -8,48 +8,56 @@ A. thước dây và đồng hồ bấm giây cầm tay.
 *B. đồng hồ đo thời gian hiện số và cổng quang điện.
 C. lực kế và cân.
 D. nhiệt kế và thước.
+Lời giải: SGK dùng đồng hồ đo thời gian hiện số và cổng quang điện.
 
 Câu 2. Gia tốc rơi tự do có thể xác định bằng công thức của chuyển động thẳng nhanh dần đều không vận tốc đầu. Công thức liên hệ quãng đường và thời gian được dùng là
 A. $s = g.t$.
 B. $s = 2g.t^2$.
 *C. $s = \dfrac{1}{2}g.t^2$.
 D. $s = \dfrac{g}{t^2}$.
+Lời giải: Rơi từ nghỉ: $s = \dfrac{1}{2}gt^2$.
 
 Câu 3. Trong thí nghiệm, trụ thép được giữ ở vị trí ban đầu nhờ
 A. dây dọi.
 B. công tắc kép.
 C. cổng quang điện.
 *D. nam châm điện N.
+Lời giải: Trụ thép được nam châm điện N giữ ở vị trí ban đầu.
 
 Câu 4. Trước khi đặt trụ thép tiếp xúc với nam châm điện, theo SGK cần
 *A. cắm nguồn điện của đồng hồ và bật công tắc nguồn.
 B. ngắt điện vào nam châm điện.
 C. tháo cổng quang điện.
 D. nhấn nút công tắc kép.
+Lời giải: Phải cắm nguồn và bật đồng hồ trước, để nam châm có điện giữ trụ thép.
 
 Câu 5. Cổng quang điện trong thí nghiệm có vai trò
 A. giữ và thả trụ thép.
 *B. cho tín hiệu để đồng hồ dừng đếm khi trụ thép đi qua và chắn tia sáng.
 C. đo khối lượng trụ thép.
 D. làm trụ thép rơi thẳng đứng.
+Lời giải: Khi trụ thép đi qua và chắn tia sáng, cổng quang điện báo đồng hồ dừng đếm.
 
 Câu 6. Trụ thép rơi được 0,200 m trong 0,202 s. Gia tốc rơi tự do tính từ số liệu này xấp xỉ
 A. 0,99 m/s².
 B. 4,9 m/s².
 *C. 9,8 m/s².
 D. 19,6 m/s².
+Lời giải: $g = \dfrac{2 \cdot 0{,}200}{0{,}202^2} \approx 9{,}8$ m/s².
 
 Câu 7. Lấy g = 9,8 m/s². Quãng đường trụ thép rơi tự do được trong 0,4 s là
 A. 0,392 m.
 *B. 0,784 m.
 C. 1,96 m.
 D. 3,92 m.
+Lời giải: $s = \dfrac{1}{2} \cdot 9{,}8 \cdot 0{,}4^2 = 0{,}784$ m.
 
 Câu 8. Ở hai vị trí cổng quang điện, thời gian rơi đo được lần lượt là t và 3t. Tỉ số quãng đường rơi tương ứng $\dfrac{s_2}{s_1}$ là
 A. 3.
 B. 6.
 *C. 9.
 D. $\sqrt{3}$.
+Lời giải: s tỉ lệ với $t^2$: $\dfrac{s_2}{s_1} = 3^2 = 9$.
 
 Câu 9. Nếu nam châm điện nhả trụ thép chậm hơn một chút so với lúc đồng hồ bắt đầu đếm (mỗi lần đều như vậy) thì thời gian đo được lớn hơn thời gian rơi thật. Khi đó giá trị g tính được sẽ
 *A. nhỏ hơn giá trị thật.
@@ -63,12 +71,14 @@ A. Vì trụ thép rơi trong chân không.
 *B. Vì lực cản không khí tác dụng lên trụ thép không đáng kể so với trọng lượng của nó.
 C. Vì trụ thép không có trọng lượng.
 D. Vì máng đứng đẩy trụ thép xuống.
+Lời giải: Lực cản không khí lên trụ thép không đáng kể so với trọng lượng nên coi là rơi tự do.
 
 Câu 11. Trên đồ thị s theo $t^2$, nếu đường biểu diễn là đường thẳng có hệ số góc k thì gia tốc rơi tự do bằng
 A. k.
 B. $\dfrac{k}{2}$.
 *C. 2k.
 D. $k^2$.
+Lời giải: $s = \dfrac{g}{2}t^2$ nên hệ số góc $k = \dfrac{g}{2}$, tức g = 2k.
 
 Câu 12. Một bạn dùng camera điện thoại quay một vật rơi (30 khung hình/giây) cạnh một thước. Từ khung hình đầu (vật bắt đầu rơi) đến khung hình thứ 11, vật rơi được 0,545 m. Gia tốc rơi tự do xấp xỉ
 A. 1,64 m/s².
@@ -82,36 +92,42 @@ Câu 13. Giá trị trung bình của g từ các lần đo là 9,81 m/s², sai 
 B. 3%.
 C. 0,03%.
 D. 30%.
+Lời giải: $\delta g = \dfrac{0{,}03}{9{,}81} \cdot 100\% \approx 0{,}3\%$.
 
 Câu 14. Muốn giảm sai số của g, cách làm hợp lí là
 A. chỉ đo một lần.
 *B. đo nhiều lần ở mỗi vị trí, đo nhiều vị trí, đọc thước cẩn thận và giữ máng thẳng đứng.
 C. dùng vật nhẹ như tờ giấy.
 D. ném trụ thép xuống.
+Lời giải: Đo nhiều lần, nhiều vị trí, đọc thước cẩn thận và giữ máng thẳng đứng sẽ giảm sai số.
 
 Câu 15. Dây dọi gắn trên máng đứng hoạt động dựa trên
 A. lực đàn hồi của dây.
 B. lực từ của nam châm.
 *C. trọng lực tác dụng lên quả nặng, có phương thẳng đứng.
 D. lực cản không khí.
+Lời giải: Quả nặng của dây dọi chịu trọng lực thẳng đứng nên dây chỉ phương thẳng đứng.
 
 Câu 16. Sai số tỉ đối của phép đo thời gian ảnh hưởng đến sai số tỉ đối của g
 A. bằng một nửa sai số tỉ đối của s.
 B. như sai số tỉ đối của s.
 *C. gấp 2 lần, vì g tỉ lệ với $\dfrac{1}{t^2}$.
 D. không ảnh hưởng.
+Lời giải: $g = \dfrac{2s}{t^2}$ nên sai số tỉ đối của t đóng góp gấp 2 vào sai số tỉ đối của g.
 
 Câu 17. Trong Bảng 11.1 (mẫu báo cáo), có bao nhiêu vị trí quãng đường $s_1$ đến $s_5$ cần đo thời gian? Ý nghĩa của việc làm này là
 A. 1 vị trí, để tiết kiệm thời gian.
 *B. 5 vị trí, để có nhiều số liệu tính giá trị trung bình và vẽ đồ thị.
 C. 2 vị trí, chỉ để so sánh.
 D. 10 vị trí, bắt buộc theo quy định.
+Lời giải: Đo 5 vị trí s₁ đến s₅ để có nhiều số liệu tính trung bình và vẽ đồ thị.
 
 Câu 18. Chuyển động rơi tự do của trụ thép trong thí nghiệm là chuyển động
 A. thẳng đều.
 *B. thẳng nhanh dần đều, không vận tốc đầu.
 C. thẳng chậm dần đều.
 D. tròn đều.
+Lời giải: Trụ thép rơi tự do: thẳng nhanh dần đều, không vận tốc đầu.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Cổng quang điện đặt cách vị trí trụ thép bắt đầu rơi s = 0,700 m. Năm lần đo thời gian rơi được: 0,377 s; 0,378 s; 0,379 s; 0,378 s; 0,378 s.
@@ -145,12 +161,15 @@ Lời giải: $g = \dfrac{2s}{t^2}$: s đo lớn hơn thật thì g tính đư�
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Trụ thép rơi được 0,784 m trong 0,400 s. Gia tốc rơi tự do tính từ số liệu này là bao nhiêu m/s²?
 Đáp án: 9,8|9.8|9,80
+Lời giải: $g = \dfrac{2 \cdot 0{,}784}{0{,}400^2} = 9{,}8$ m/s².
 
 Câu 2. Lấy g = 9,8 m/s². Vận tốc của trụ thép sau khi rơi tự do được 0,25 s là bao nhiêu m/s? (Làm tròn đến hàng phần trăm.)
 Đáp án: 2,45|2.45
+Lời giải: v = gt = 9,8 × 0,25 = 2,45 m/s.
 
 Câu 3. Ở hai vị trí cổng quang điện, quãng đường rơi lần lượt là s và 4s. Nếu thời gian rơi ứng với s là 0,2 s thì thời gian rơi ứng với 4s là bao nhiêu giây?
 Đáp án: 0,4|0.4
+Lời giải: t tỉ lệ với $\sqrt{s}$: quãng đường gấp 4 thì thời gian gấp 2, tức 0,4 s.
 
 Câu 4. Một bạn đo được g = 9,74 m/s². So với giá trị 9,80 m/s², sai lệch là bao nhiêu phần trăm? (Làm tròn đến hàng phần mười.)
 Đáp án: 0,6|0.6
@@ -162,3 +181,4 @@ Lời giải: $\dfrac{0{,}002}{0{,}350}\cdot 100\% \approx 0{,}571\% \approx 0{,
 
 Câu 6. Đồ thị s theo $t^2$ của trụ thép rơi là đường thẳng qua gốc có hệ số góc 4,91 m/s². Gia tốc rơi tự do đo được là bao nhiêu m/s²?
 Đáp án: 9,82|9.82
+Lời giải: g = 2k = 2 × 4,91 = 9,82 m/s².

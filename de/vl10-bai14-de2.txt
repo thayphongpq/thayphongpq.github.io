@@ -8,108 +8,126 @@ A. Muốn vật chuyển động phải luôn có lực tác dụng.
 *B. Nếu một vật không chịu tác dụng của lực nào hoặc chịu tác dụng của các lực có hợp lực bằng không thì vật đang đứng yên sẽ tiếp tục đứng yên, đang chuyển động sẽ tiếp tục chuyển động thẳng đều.
 C. Vật luôn chuyển động theo hướng của lực.
 D. Mọi vật đều tự dừng lại khi không có lực.
+Lời giải: Định luật 1: không có lực hoặc hợp lực bằng 0 thì vật đứng yên tiếp tục đứng yên, đang chuyển động tiếp tục chuyển động thẳng đều.
 
 Câu 2. Tàu thăm dò Voyager vẫn tiếp tục chuyển động rời xa Trái Đất dù hầu như không còn lực nào tác dụng lên nó. Điều này được giải thích bằng
 A. lực đẩy của động cơ.
 *B. quán tính (định luật 1 Newton).
 C. lực hút của Trái Đất.
 D. lực cản của không khí.
+Lời giải: Hầu như không chịu lực nên tàu tiếp tục chuyển động nhờ quán tính.
 
 Câu 3. Nguyên nhân làm quyển sách đang được đẩy trên bàn dừng lại khi ta ngừng đẩy là
 A. sách không còn quán tính.
 *B. lực ma sát của mặt bàn tác dụng lên sách.
 C. trọng lực của sách.
 D. sách tự dừng lại vì không có lực đẩy.
+Lời giải: Sách dừng lại vì lực ma sát của mặt bàn, không phải vì hết lực đẩy.
 
 Câu 4. Theo định luật 1 Newton, lực là nguyên nhân
 A. duy trì chuyển động của vật.
 *B. làm thay đổi trạng thái chuyển động (vận tốc) của vật, không phải nguyên nhân duy trì chuyển động.
 C. làm vật đứng yên.
 D. không liên quan đến chuyển động.
+Lời giải: Lực làm thay đổi vận tốc; không cần lực để duy trì chuyển động.
 
 Câu 5. Trong thí nghiệm của Galilei, khi hạ thấp dần độ nghiêng của máng 2 thì hòn bi
 A. lăn lên máng 2 một đoạn ngắn hơn.
 *B. lăn trên máng 2 được một đoạn dài hơn.
 C. không lăn lên máng 2.
 D. dừng ngay ở chân máng 1.
+Lời giải: Máng 2 càng thoải thì bi lăn càng xa trước khi lên tới độ cao ban đầu.
 
 Câu 6. Nhà khoa học đã làm thí nghiệm với các máng nghiêng và tiên đoán rằng nếu không có ma sát thì hòn bi sẽ lăn mãi trên mặt nằm ngang là
 *A. Galilei.
 B. Aristotle.
 C. Newton.
 D. Archimedes.
+Lời giải: Galilei làm thí nghiệm máng nghiêng và đưa ra tiên đoán này.
 
 Câu 7. Một người trượt ván giữ được vận tốc không đổi trên đường thẳng nằm ngang. Theo định luật 1 Newton, các lực tác dụng lên người và ván
 A. có hợp lực hướng về phía trước.
 B. có hợp lực hướng về phía sau.
 *C. có hợp lực bằng 0.
 D. chỉ có trọng lực.
+Lời giải: Vận tốc không đổi nên hợp lực tác dụng lên người và ván bằng 0.
 
 Câu 8. Tính chất bảo toàn trạng thái đứng yên hay chuyển động của vật được gọi là
 A. trọng lực.
 *B. quán tính.
 C. ma sát.
 D. gia tốc.
+Lời giải: Đó là quán tính.
 
 Câu 9. Khi xe buýt đang chạy thẳng đều mà đột ngột tăng tốc, hành khách đứng trên xe bị
 *A. ngả về phía sau.
 B. chúi về phía trước.
 C. nghiêng sang trái.
 D. không bị ảnh hưởng.
+Lời giải: Xe tăng tốc đột ngột, người do quán tính ngả về phía sau.
 
 Câu 10. Khi xe rẽ nhanh sang phải, hành khách trên xe có xu hướng
 A. nghiêng sang phải.
 *B. nghiêng sang trái.
 C. ngả về phía sau.
 D. chúi về phía trước.
+Lời giải: Xe rẽ phải, người do quán tính giữ hướng cũ nên nghiêng sang trái (phía ngoài khúc cua).
 
 Câu 11. Một vật đang chuyển động thẳng đều trên mặt phẳng nằm ngang nhẵn. Nếu không có lực nào tác dụng theo phương ngang thì vật
 A. dừng lại sau một thời gian.
 B. chuyển động chậm dần.
 *C. tiếp tục chuyển động thẳng đều.
 D. chuyển động nhanh dần.
+Lời giải: Không có lực ngang thì vật tiếp tục chuyển động thẳng đều.
 
 Câu 12. Đặt một cốc nước lên một tờ giấy trên mặt bàn rồi kéo tờ giấy từ từ. Hiện tượng xảy ra là
 *A. cốc chuyển động cùng tờ giấy.
 B. cốc đứng yên, tờ giấy trượt ra.
 C. cốc bị đổ ngay.
 D. cốc nảy lên.
+Lời giải: Kéo từ từ thì ma sát kịp kéo cốc theo, cốc chuyển động cùng tờ giấy.
 
 Câu 13. Ứng dụng nào sau đây KHÔNG liên quan đến quán tính?
 A. Thắt dây an toàn khi đi ô tô.
 B. Đập cán búa xuống đất để tra đầu búa vào cán.
 C. Giũ quần áo cho sạch bụi.
 *D. Dùng nhiệt kế đo nhiệt độ cơ thể.
+Lời giải: Nhiệt kế đo nhiệt độ, không liên quan quán tính; các ví dụ còn lại đều là ứng dụng quán tính.
 
 Câu 14. Khi giũ mạnh một chiếc áo, bụi bám trên áo rơi ra vì
 A. bụi bị hút xuống đất.
 *B. áo đột ngột dừng lại, bụi do quán tính tiếp tục chuyển động nên tách khỏi áo.
 C. bụi nhẹ hơn áo.
 D. không khí thổi bụi đi.
+Lời giải: Áo dừng đột ngột, bụi do quán tính tiếp tục chuyển động nên tách ra.
 
 Câu 15. Một quả cầu đứng yên khi được treo vào một sợi dây. Nếu bỗng nhiên dây đứt thì
 A. quả cầu vẫn đứng yên do quán tính.
 *B. quả cầu rơi xuống vì hợp lực lúc này khác 0 (chỉ còn trọng lực).
 C. quả cầu bay lên.
 D. quả cầu chuyển động thẳng đều theo phương ngang.
+Lời giải: Dây đứt thì chỉ còn trọng lực, hợp lực khác 0 nên quả cầu rơi.
 
 Câu 16. Trong thí nghiệm xe lăn chở vật nhỏ trượt xuống dốc rồi bị vật chắn cản lại, để vật nhỏ không bị văng đi có thể
 A. cho xe chạy nhanh hơn.
 *B. buộc (giữ) vật nhỏ chặt vào xe.
 C. dùng vật nhỏ nhẹ hơn.
 D. đặt vật nhỏ lên mép trước của xe.
+Lời giải: Buộc chặt vật vào xe thì xe dừng, vật cũng dừng theo.
 
 Câu 17. Nhiều vụ tai nạn giao thông có nguyên nhân từ quán tính vì
 A. xe không có quán tính.
 *B. xe đang chạy nhanh không thể dừng lại ngay khi phanh, mà còn tiếp tục đi thêm một đoạn.
 C. quán tính làm xe tăng tốc.
 D. quán tính chỉ có ở xe tải.
+Lời giải: Xe đang chạy nhanh có quán tính nên phanh rồi vẫn đi thêm một đoạn, dễ gây tai nạn.
 
 Câu 18. Một vật đứng yên trên mặt bàn nằm ngang chịu tác dụng của trọng lực 6 N. Lực đỡ của mặt bàn
 *A. có độ lớn 6 N, hướng lên.
 B. có độ lớn 6 N, hướng xuống.
 C. có độ lớn 12 N.
 D. bằng 0.
+Lời giải: Vật đứng yên nên lực đỡ cân bằng trọng lực: 6 N, hướng lên.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Về lực và chuyển động:
@@ -124,6 +142,7 @@ a) Hành khách trên xe có xu hướng nghiêng sang phải. (Đ)
 b) Do quán tính, hành khách có xu hướng giữ hướng chuyển động cũ. (Đ)
 c) Hành khách nghiêng sang phải vì có một lực đẩy hướng sang phải. (S)
 d) Nếu xe đang chạy thẳng đều thì hành khách không bị nghiêng người. (Đ)
+Lời giải: Không có lực nào đẩy hành khách sang phải; họ nghiêng sang phải vì quán tính giữ hướng chuyển động cũ trong khi xe rẽ trái.
 
 Câu 3. Thí nghiệm: đặt một cốc nước lên một tờ giấy trên mặt bàn.
 a) Khi giật thật nhanh tờ giấy, cốc gần như vẫn đứng yên tại chỗ. (Đ)
@@ -142,18 +161,24 @@ Lời giải: Đập đầu búa xuống đất thì đầu búa dừng lại, c
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một viên bi đang lăn thẳng đều trên mặt phẳng ngang nhẵn với vận tốc 0,5 m/s (hợp lực bằng 0). Sau 8 s, viên bi đi được quãng đường bao nhiêu mét?
 Đáp án: 4
+Lời giải: Thẳng đều: s = vt = 0,5 × 8 = 4 m.
 
 Câu 2. Một xe chuyển động thẳng đều, lực cản tác dụng lên xe là 1 200 N. Lực kéo của động cơ có độ lớn bao nhiêu niutơn?
 Đáp án: 1200
+Lời giải: Thẳng đều thì lực kéo cân bằng lực cản: 1 200 N.
 
 Câu 3. Một vật chịu tác dụng của ba lực cùng phương: 10 N và 5 N hướng sang phải, 15 N hướng sang trái; vật đang đứng yên. Hợp lực tác dụng lên vật có độ lớn bao nhiêu niutơn?
 Đáp án: 0
+Lời giải: Vật đứng yên nên hợp lực bằng 0 (10 + 5 − 15 = 0).
 
 Câu 4. Một vật đang chuyển động với vận tốc 6 m/s thì mọi lực tác dụng lên nó cân bằng nhau. Vận tốc của vật sau 20 s là bao nhiêu m/s?
 Đáp án: 6
+Lời giải: Theo định luật 1 Newton, hợp lực bằng 0 thì vận tốc không đổi: vẫn là 6 m/s.
 
 Câu 5. Một chiếc đèn trọng lượng 30 N được treo đứng yên bằng một sợi dây. Lực căng của dây có độ lớn bao nhiêu niutơn?
 Đáp án: 30
+Lời giải: Đèn cân bằng nên lực căng bằng trọng lượng: 30 N.
 
 Câu 6. Một quả bóng được đá lăn trên mặt sân rất nhẵn, coi như không có ma sát và lực cản, với vận tốc 3 m/s. Quả bóng đi được quãng đường 45 m sau bao nhiêu giây?
 Đáp án: 15
+Lời giải: t = s : v = 45 : 3 = 15 s.

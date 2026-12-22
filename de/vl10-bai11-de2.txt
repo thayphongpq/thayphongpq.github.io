@@ -8,30 +8,35 @@ A. đồng hồ bấm giây cầm tay.
 B. đồng hồ treo tường.
 *C. đồng hồ đo thời gian hiện số kết hợp với cổng quang điện.
 D. đồng hồ cát.
+Lời giải: Vật rơi rất nhanh nên dùng đồng hồ hiện số với cổng quang điện để đo chính xác.
 
 Câu 2. Trong thí nghiệm đo gia tốc rơi tự do theo SGK, vật được thả rơi là
 A. quả bóng bàn.
 *B. vật bằng thép hình trụ.
 C. tờ giấy.
 D. chiếc lông chim.
+Lời giải: SGK dùng vật bằng thép hình trụ (trụ thép).
 
 Câu 3. Quãng đường s cần đo trong thí nghiệm là khoảng cách
 A. từ mặt đất đến cổng quang điện.
 B. từ nam châm điện đến mặt đất.
 C. từ đồng hồ đến cổng quang điện.
 *D. từ vị trí trụ thép bắt đầu rơi đến cổng quang điện.
+Lời giải: s là khoảng cách từ điểm trụ thép bắt đầu rơi đến cổng quang điện.
 
 Câu 4. Công tắc kép trong bộ thí nghiệm được nối với
 *A. nam châm điện, để ngắt điện vào nam châm khi muốn thả trụ thép.
 B. cổng quang điện, để bật tắt tia sáng.
 C. nguồn điện của đồng hồ.
 D. dây dọi.
+Lời giải: Công tắc kép nối nam châm điện, dùng để ngắt điện thả trụ thép.
 
 Câu 5. Trong Bảng 11.1 (mẫu báo cáo), ứng với mỗi vị trí của cổng quang điện, người ta đo thời gian rơi
 A. 1 lần.
 B. 2 lần.
 *C. nhiều lần (5 lần) để lấy giá trị trung bình.
 D. không cần đo.
+Lời giải: Mỗi vị trí đo 5 lần để lấy giá trị trung bình.
 
 Câu 6. Trụ thép rơi được quãng đường 0,600 m trong thời gian 0,350 s. Gia tốc rơi tự do tính từ số liệu này xấp xỉ
 *A. 9,80 m/s².
@@ -52,18 +57,21 @@ A. tăng gấp 4 lần.
 *B. tăng gấp 2 lần.
 C. không đổi.
 D. giảm 2 lần.
+Lời giải: $t = \sqrt{\dfrac{2s}{g}}$ tỉ lệ với $\sqrt{s}$: s tăng 4 lần thì t tăng 2 lần.
 
 Câu 9. Mục đích của việc đo ở nhiều vị trí khác nhau của cổng quang điện là
 A. để trụ thép rơi nhanh hơn.
 *B. để có nhiều cặp giá trị (s, t), vẽ đồ thị s – $t^2$ và kiểm tra tính chất của chuyển động rơi tự do.
 C. để giảm khối lượng trụ thép.
 D. để đo được lực cản không khí.
+Lời giải: Nhiều cặp (s, t) giúp vẽ đồ thị s – t² và kiểm tra chuyển động rơi là nhanh dần đều.
 
 Câu 10. Đồ thị s theo $t^2$ vẽ từ số liệu thí nghiệm là một đường thẳng. Điều đó chứng tỏ
 A. trụ thép chuyển động thẳng đều.
 *B. quãng đường rơi tỉ lệ với bình phương thời gian, chuyển động rơi là nhanh dần đều.
 C. trụ thép chuyển động chậm dần đều.
 D. gia tốc rơi thay đổi.
+Lời giải: s tỉ lệ với t² chứng tỏ rơi tự do là nhanh dần đều.
 
 Câu 11. Mỗi lần đo quãng đường s, một học sinh đều đặt vạch số 0 của thước cao hơn vị trí trụ thép bắt đầu rơi 1 cm. Sai số này thuộc loại
 A. sai số ngẫu nhiên.
@@ -77,30 +85,35 @@ A. để nguyên đồng hồ đang bật.
 *B. tắt nguồn điện đồng hồ đo thời gian, tháo và sắp xếp dụng cụ ngăn nắp.
 C. tháo cổng quang điện khi đồng hồ đang bật.
 D. để trụ thép trên nam châm điện.
+Lời giải: Xong thí nghiệm: tắt nguồn, tháo và sắp xếp dụng cụ.
 
 Câu 13. Năm giá trị g đo được có trung bình là 9,79 m/s², sai số tuyệt đối 0,02 m/s². Kết quả đo được ghi là
 A. g = 9,79 . 0,02 m/s².
 *B. g = 9,79 ± 0,02 m/s².
 C. g = 0,02 ± 9,79 m/s².
 D. g = 9,81 m/s².
+Lời giải: Ghi $g = \overline{g} \pm \Delta g = 9{,}79 \pm 0{,}02$ m/s².
 
 Câu 14. Khi dùng camera điện thoại và phần mềm phân tích video để đo gia tốc rơi tự do, cần đặt cạnh vật rơi
 A. một nhiệt kế.
 *B. một thước đo độ dài, để quy đổi khoảng cách trên video ra khoảng cách thật.
 C. một lực kế.
 D. một cái cân.
+Lời giải: Cần thước đo đặt cạnh vật để đổi khoảng cách trên video ra khoảng cách thật.
 
 Câu 15. Gia tốc rơi tự do có thể đo bằng con lắc đơn nhờ phát hiện rằng chu kì dao động của con lắc
 A. tỉ lệ với khối lượng quả nặng.
 B. không phụ thuộc chiều dài con lắc.
 *C. tỉ lệ với căn bậc hai chiều dài con lắc.
 D. tỉ lệ với bình phương chiều dài con lắc.
+Lời giải: Chu kì con lắc đơn tỉ lệ với căn bậc hai chiều dài, nên từ T và l tính được g.
 
 Câu 16. Trong bộ dụng cụ, máng đứng có gắn
 A. nhiệt kế.
 B. lực kế.
 C. thước đo góc.
 *D. dây dọi.
+Lời giải: Máng đứng có gắn dây dọi để chỉnh thẳng đứng.
 
 Câu 17. Kết quả đo: $s = 0{,}400 \pm 0{,}001$ m; $t = 0{,}286 \pm 0{,}001$ s. Sai số tỉ đối của g gần nhất với giá trị nào sau đây?
 A. 0,35%.
@@ -114,6 +127,7 @@ Câu 18. Một học sinh muốn dùng viên bi thép thay cho trụ thép. Đi�
 B. viên bi phải nhẹ hơn tờ giấy.
 C. viên bi phải được ném xuống.
 D. không thể thay vì bi thép không rơi tự do.
+Lời giải: Chỉ cần nam châm giữ được bi và bi chắn được tia sáng khi qua cổng quang điện.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Cổng quang điện đặt cách vị trí trụ thép bắt đầu rơi 0,300 m. Năm lần đo thời gian rơi được: 0,247 s; 0,248 s; 0,247 s; 0,246 s; 0,247 s.
@@ -147,6 +161,7 @@ Lời giải: Các $\Delta g_i$: 0,04; 0,04; 0, nên $\overline{\Delta g} = \dfr
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Trụ thép rơi được quãng đường 0,60 m trong thời gian 0,35 s. Gia tốc rơi tự do tính từ số liệu này là bao nhiêu m/s²? (Làm tròn đến hàng phần mười.)
 Đáp án: 9,8|9.8
+Lời giải: $g = \dfrac{2s}{t^2} = \dfrac{2 \cdot 0{,}60}{0{,}35^2} \approx 9{,}8$ m/s².
 
 Câu 2. Lấy g = 9,8 m/s². Quãng đường trụ thép rơi tự do được trong 0,3 s là bao nhiêu mét? (Làm tròn đến hàng phần trăm.)
 Đáp án: 0,44|0.44

@@ -8,60 +8,70 @@ Câu 1. Đối với chuyển động ném ngang, người ta thường quan tâ
 B. khối lượng và màu sắc của vật.
 C. nhiệt độ của vật.
 D. lực cản của không khí.
+Lời giải: Với ném ngang, người ta quan tâm thời gian rơi và tầm xa.
 
 Câu 2. Để nghiên cứu chuyển động ném, người ta phân tích chuyển động đó thành
 A. một chuyển động thẳng đều.
 *B. hai chuyển động thành phần theo phương thẳng đứng và phương nằm ngang.
 C. ba chuyển động thành phần.
 D. một chuyển động tròn đều.
+Lời giải: Phân tích chuyển động ném thành hai thành phần theo phương đứng và phương ngang.
 
 Câu 3. Thành phần chuyển động theo phương thẳng đứng của bi bị ném ngang giống chuyển động của bi rơi tự do cùng độ cao. Điều đó chứng tỏ
 A. bi ném ngang không chịu trọng lực.
 B. thành phần nằm ngang làm bi rơi nhanh hơn.
 C. thành phần nằm ngang làm bi rơi chậm hơn.
 *D. hai chuyển động thành phần độc lập với nhau.
+Lời giải: Bi ném ngang rơi theo phương đứng giống hệt bi rơi tự do: hai chuyển động thành phần độc lập.
 
 Câu 4. Từ cùng một độ cao, đồng thời ném ngang các vật khác nhau với các vận tốc khác nhau (bỏ qua sức cản). Kết luận nào sau đây đúng?
 A. Vật có vận tốc lớn chạm đất trước.
 *B. Các vật đều chạm đất cùng một lúc.
 C. Vật nặng chạm đất trước.
 D. Vật có vận tốc nhỏ chạm đất trước.
+Lời giải: Thời gian rơi chỉ phụ thuộc độ cao, nên các vật chạm đất cùng lúc.
 
 Câu 5. Từ cùng một độ cao, đồng thời ném ngang các vật với vận tốc khác nhau. Vật có tầm xa lớn hơn là vật
 *A. có vận tốc ném lớn hơn.
 B. có khối lượng lớn hơn.
 C. có vận tốc ném nhỏ hơn.
 D. có kích thước nhỏ hơn.
+Lời giải: Cùng độ cao thì cùng thời gian rơi; L = v₀t nên vận tốc ném lớn hơn thì bay xa hơn.
 
 Câu 6. Ném ngang các vật với cùng vận tốc từ những độ cao khác nhau. Vật có tầm xa lớn hơn là vật
 A. được ném ở độ cao nhỏ hơn.
 B. có khối lượng nhỏ hơn.
 *C. được ném ở độ cao lớn hơn.
 D. có màu sẫm hơn.
+Lời giải: Cùng v₀, $L = v_0\sqrt{\dfrac{2H}{g}}$ lớn hơn khi H lớn hơn.
 
 Câu 7. Tầm xa L của chuyển động ném ngang được định nghĩa là
 A. độ cao lớn nhất của vật.
 *B. giá trị cực đại của độ dịch chuyển thành phần theo phương nằm ngang.
 C. quãng đường vật rơi theo phương thẳng đứng.
 D. độ dài quỹ đạo của vật.
+Lời giải: Tầm xa là độ dịch chuyển lớn nhất theo phương ngang.
 
 Câu 8. Một vật được ném ngang từ độ cao 45 m, lấy g = 10 m/s². Thời gian rơi của vật là
 A. 4,5 s.
 B. 9 s.
 *C. 3 s.
 D. 2 s.
+Lời giải: $t = \sqrt{\dfrac{2H}{g}} = \sqrt{\dfrac{2 \cdot 45}{10}} = 3$ s.
 
 Câu 9. Từ một đài quan sát cao 20 m, một người ném ngang một hòn đá với vận tốc 8 m/s. Bỏ qua sức cản, lấy g = 10 m/s². Tầm xa của hòn đá là
 A. 8 m.
 B. 20 m.
 C. 40 m.
 *D. 16 m.
+Lời giải: $L = v_0\sqrt{\dfrac{2H}{g}} = 8\sqrt{\dfrac{2 \cdot 20}{10}} = 16$ m.
 
 Câu 10. Một vật được ném ngang với vận tốc 5 m/s và chạm đất sau 2 s. Tầm xa của vật là
 *A. 10 m.
 B. 2,5 m.
 C. 20 m.
 D. 5 m.
+Lời giải: L = v₀t = 5 × 2 = 10 m.
 
 Câu 11. Một vật được ném ngang từ độ cao 125 m với vận tốc 4 m/s, lấy g = 10 m/s². Tầm xa của vật là
 A. 500 m.
@@ -75,18 +85,21 @@ A. nhanh dần đều.
 *B. chậm dần đều với gia tốc có độ lớn g.
 C. thẳng đều.
 D. đứng yên.
+Lời giải: Khi đi lên, gia tốc g hướng xuống ngược chiều vận tốc đứng: chậm dần đều.
 
 Câu 13. Một vật được ném xiên với vận tốc 10 m/s hợp với phương ngang góc 60°. Thành phần vận tốc ban đầu theo phương nằm ngang là
 A. 8,66 m/s.
 *B. 5 m/s.
 C. 10 m/s.
 D. 0.
+Lời giải: vₓ = v₀cos α = 10 × cos 60° = 5 m/s.
 
 Câu 14. Vật được ném xiên từ mặt đất và rơi xuống mặt đất (cùng độ cao). Thời gian bay so với thời gian từ lúc ném đến khi đạt tầm cao thì
 A. bằng nhau.
 B. gấp 4 lần.
 *C. gấp 2 lần.
 D. bằng một nửa.
+Lời giải: Thời gian lên bằng thời gian xuống nên thời gian bay gấp 2 thời gian lên tầm cao.
 
 Câu 15. Ném xiên một vật từ mặt đất với cùng độ lớn vận tốc ban đầu nhưng tăng góc ném α (từ 30° lên 60°). Tầm cao của vật
 *A. tăng.
@@ -107,12 +120,14 @@ A. Viên bi lăn ra khỏi mép bàn nằm ngang.
 B. Hòn đá được thả rơi từ trên cao.
 *C. Quả bóng đá được cầu thủ sút bay lên theo phương xiên.
 D. Thang máy đi lên.
+Lời giải: Bóng sút bay lên theo phương xiên là ném xiên; viên bi rời mép bàn là ném ngang.
 
 Câu 18. Vật bị ném xiên đạt tầm cao. Gia tốc của vật tại vị trí đó (bỏ qua sức cản) là
 A. 0.
 B. hướng lên, độ lớn g.
 *C. hướng thẳng đứng xuống dưới, độ lớn g.
 D. hướng theo phương nằm ngang.
+Lời giải: Bỏ qua sức cản, vật chỉ chịu trọng lực: gia tốc g hướng thẳng đứng xuống ở mọi vị trí.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một hòn đá được ném ngang từ độ cao 20 m với vận tốc 10 m/s. Bỏ qua sức cản, lấy g = 10 m/s².
@@ -146,15 +161,19 @@ Lời giải: Theo phương thẳng đứng, vật chuyển động với gia t�
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật được ném ngang từ độ cao 31,25 m, lấy g = 10 m/s². Thời gian rơi của vật là bao nhiêu giây?
 Đáp án: 2,5|2.5
+Lời giải: $t = \sqrt{\dfrac{2H}{g}} = \sqrt{\dfrac{2 \cdot 31{,}25}{10}} = 2{,}5$ s.
 
 Câu 2. Một vật được ném ngang từ độ cao 5 m với vận tốc 7 m/s, lấy g = 10 m/s². Tầm xa của vật là bao nhiêu mét?
 Đáp án: 7
+Lời giải: $L = v_0\sqrt{\dfrac{2H}{g}} = 7\sqrt{\dfrac{2 \cdot 5}{10}} = 7$ m.
 
 Câu 3. Một vật được ném ngang, chạm đất sau 4 s và có tầm xa 60 m. Vận tốc ném ban đầu là bao nhiêu m/s?
 Đáp án: 15
+Lời giải: v₀ = L : t = 60 : 4 = 15 m/s.
 
 Câu 4. Một vật được ném xiên từ mặt đất với vận tốc 20 m/s hợp với phương ngang góc 45°, lấy g = 10 m/s². Tầm xa của vật là bao nhiêu mét?
 Đáp án: 40
+Lời giải: $L = \dfrac{v_0^2\sin 2\alpha}{g} = \dfrac{20^2 \cdot \sin 90^\circ}{10} = 40$ m.
 
 Câu 5. Một vật được ném xiên từ mặt đất với vận tốc 10 m/s hợp với phương ngang góc 30°, lấy g = 10 m/s². Thời gian từ lúc ném đến khi vật rơi trở lại mặt đất là bao nhiêu giây?
 Đáp án: 1

@@ -8,42 +8,49 @@ A. phép thay thế một lực bằng hai lực thành phần.
 *B. phép thay thế các lực tác dụng đồng thời vào cùng một vật bằng một lực có tác dụng giống hệt như các lực ấy.
 C. phép cộng độ lớn của các lực.
 D. phép nhân các lực với nhau.
+Lời giải: Tổng hợp lực là thay các lực tác dụng đồng thời bằng một lực có tác dụng giống hệt.
 
 Câu 2. Lực thay thế các lực tác dụng đồng thời vào một vật và có tác dụng giống hệt các lực ấy được gọi là
 A. lực thành phần.
 B. lực cân bằng.
 *C. hợp lực.
 D. trọng lực.
+Lời giải: Lực thay thế đó gọi là hợp lực.
 
 Câu 3. Về mặt toán học, hợp lực của các lực $\vec{F}_1, \vec{F}_2, \vec{F}_3, ...$ được tìm bằng
 A. phép cộng độ lớn: $F = F_1 + F_2 + F_3 + ...$
 *B. phép cộng vectơ: $\vec{F} = \vec{F}_1 + \vec{F}_2 + \vec{F}_3 + ...$
 C. phép nhân vectơ.
 D. phép trừ độ lớn.
+Lời giải: Lực là vectơ nên hợp lực tìm bằng phép cộng vectơ.
 
 Câu 4. Hai lực cùng phương, cùng chiều có độ lớn 3 N và 5 N cùng tác dụng vào một vật. Hợp lực có độ lớn
 A. 2 N.
 B. 15 N.
 C. 4 N.
 *D. 8 N.
+Lời giải: Cùng phương cùng chiều: F = 3 + 5 = 8 N.
 
 Câu 5. Hai lực cùng phương, ngược chiều có độ lớn 3 N và 5 N cùng tác dụng vào một vật. Hợp lực có độ lớn và chiều là
 *A. 2 N, cùng chiều với lực 5 N.
 B. 2 N, cùng chiều với lực 3 N.
 C. 8 N, cùng chiều với lực 5 N.
 D. 0.
+Lời giải: Ngược chiều: F = 5 − 3 = 2 N, cùng chiều lực lớn hơn (5 N).
 
 Câu 6. Theo quy tắc hình bình hành, vectơ hợp lực của hai lực đồng quy $\vec{F}_1$, $\vec{F}_2$
 A. trùng với một cạnh của hình bình hành.
 B. vuông góc với $\vec{F}_1$.
 *C. trùng với đường chéo của hình bình hành có cùng gốc O với hai lực.
 D. trùng với đường chéo không đi qua gốc O.
+Lời giải: Hợp lực là đường chéo hình bình hành xuất phát từ gốc chung O.
 
 Câu 7. Hai lực đồng quy vuông góc có độ lớn 6 N và 8 N. Hợp lực có độ lớn
 A. 14 N.
 B. 2 N.
 *C. 10 N.
 D. 48 N.
+Lời giải: Hai lực vuông góc: $F = \sqrt{6^2 + 8^2} = 10$ N.
 
 Câu 8. Hai lực đồng quy có độ lớn 6 N và 8 N. Hợp lực của chúng có độ lớn 10 N. Góc giữa hai lực là
 A. 0°.
@@ -57,42 +64,49 @@ Câu 9. Một vật đứng yên dưới tác dụng của nhiều lực. Khi đ
 B. hợp lực tác dụng lên vật khác 0.
 C. vật không chịu tác dụng của lực nào.
 D. vận tốc của vật tăng dần.
+Lời giải: Vật đứng yên: hợp lực bằng 0, vật cân bằng.
 
 Câu 10. Khi các lực tác dụng lên một vật không cân bằng thì
 A. vật chắc chắn đứng yên.
 *B. hợp lực khác 0 và có thể làm thay đổi vận tốc của vật.
 C. hợp lực bằng 0.
 D. vận tốc của vật không đổi.
+Lời giải: Lực không cân bằng thì hợp lực khác 0, làm thay đổi vận tốc vật.
 
 Câu 11. Một ô tô chịu một lực 400 N hướng về phía trước và một lực 300 N hướng về phía sau. Hợp lực tác dụng lên ô tô là
 A. 700 N, hướng về phía trước.
 *B. 100 N, hướng về phía trước.
 C. 100 N, hướng về phía sau.
 D. 500 N, hướng về phía trước.
+Lời giải: Ngược chiều: 400 − 300 = 100 N, hướng về phía trước.
 
 Câu 12. Quyển sách nằm yên trên mặt bàn nằm ngang chịu tác dụng của
 A. chỉ trọng lực.
 B. chỉ lực đỡ của mặt bàn.
 *C. trọng lực và lực đỡ của mặt bàn, hai lực này cân bằng nhau.
 D. không có lực nào.
+Lời giải: Sách chịu trọng lực và lực đỡ của bàn; hai lực cân bằng nên sách nằm yên.
 
 Câu 13. Phân tích lực là
 A. phép thay thế nhiều lực bằng một lực.
 *B. phép thay thế một lực thành hai lực thành phần có tác dụng giống hệt như lực ấy.
 C. phép đo độ lớn của lực.
 D. phép tìm hợp lực.
+Lời giải: Phân tích lực là thay một lực bằng hai lực thành phần có tác dụng giống hệt.
 
 Câu 14. Người ta thường phân tích một lực thành hai lực thành phần
 A. cùng phương, cùng chiều.
 B. hợp với nhau góc 60°.
 *C. vuông góc với nhau, để lực thành phần này không có tác dụng nào theo phương của lực thành phần kia.
 D. ngược chiều nhau.
+Lời giải: Phân tích theo hai phương vuông góc để mỗi thành phần chỉ có tác dụng theo phương của nó.
 
 Câu 15. Một vật trượt trên mặt phẳng nghiêng nhẵn. Trọng lực tác dụng lên vật có tác dụng
 A. chỉ ép vật vào mặt phẳng nghiêng.
 B. chỉ kéo vật trượt xuống.
 *C. vừa ép vật vào mặt phẳng nghiêng, vừa kéo vật trượt theo mặt phẳng nghiêng xuống dưới.
 D. đẩy vật đi lên.
+Lời giải: Trọng lực có thành phần vuông góc ép vật vào mặt nghiêng và thành phần song song kéo vật trượt xuống.
 
 Câu 16. Hai lực đồng quy có cùng độ lớn 10 N, hợp với nhau góc 120°. Hợp lực có độ lớn
 A. 20 N.
@@ -113,6 +127,7 @@ Câu 18. Một lực 10 N hợp với phương nằm ngang góc 30°. Phân tíc
 B. 8,66 N.
 C. 10 N.
 D. 0.
+Lời giải: F_y = F sin 30° = 10 × 0,5 = 5 N.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Hai lực đồng quy $F_1 = 5$ N và $F_2 = 12$ N cùng tác dụng vào một vật.
@@ -146,9 +161,11 @@ Lời giải: $P_{//} = P\sin 30° = 10$ N; $P_{\perp} = P\cos 30° \approx 17{,
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Hai lực cùng phương, cùng chiều có độ lớn 12 N và 8 N cùng tác dụng vào một vật. Hợp lực có độ lớn bao nhiêu niutơn?
 Đáp án: 20
+Lời giải: F = 12 + 8 = 20 N.
 
 Câu 2. Hai lực đồng quy vuông góc có độ lớn 9 N và 12 N. Hợp lực có độ lớn bao nhiêu niutơn?
 Đáp án: 15
+Lời giải: Hai lực vuông góc: $F = \sqrt{9^2 + 12^2} = 15$ N.
 
 Câu 3. Hai lực đồng quy có cùng độ lớn 5 N, hợp với nhau góc 60°. Hợp lực có độ lớn bao nhiêu niutơn? (Làm tròn đến hàng phần mười.)
 Đáp án: 8,7|8.7
@@ -160,6 +177,8 @@ Lời giải: Vật cân bằng nên lực thứ ba cân bằng với hợp lự
 
 Câu 5. Một lực 20 N hợp với phương nằm ngang góc 60°. Thành phần của lực theo phương nằm ngang có độ lớn bao nhiêu niutơn?
 Đáp án: 10
+Lời giải: F_x = F cos 60° = 20 × 0,5 = 10 N.
 
 Câu 6. Một vật có trọng lượng 50 N nằm trên mặt phẳng nghiêng nhẵn có góc nghiêng 30°. Thành phần của trọng lực song song với mặt phẳng nghiêng có độ lớn bao nhiêu niutơn?
 Đáp án: 25
+Lời giải: P sin 30° = 50 × 0,5 = 25 N.

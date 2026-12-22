@@ -8,72 +8,84 @@ A. dừng lại ngay.
 B. chuyển động chậm dần rồi dừng lại.
 *C. tiếp tục chuyển động thẳng đều.
 D. chuyển động nhanh dần.
+Lời giải: Theo định luật 1 Newton, hợp lực bằng 0 thì vận tốc không đổi: vật đang chuyển động tiếp tục chuyển động thẳng đều.
 
 Câu 2. Theo định luật 1 Newton, một vật đang đứng yên mà hợp lực tác dụng lên nó bằng không thì vật
 *A. tiếp tục đứng yên.
 B. bắt đầu chuyển động.
 C. chuyển động thẳng đều.
 D. rơi xuống.
+Lời giải: Theo định luật 1 Newton, hợp lực bằng 0 thì vận tốc không đổi: vật đang đứng yên tiếp tục đứng yên.
 
 Câu 3. Định luật 1 Newton còn được gọi là
 A. định luật vạn vật hấp dẫn.
 *B. định luật quán tính.
 C. định luật bảo toàn năng lượng.
 D. định luật Hooke.
+Lời giải: Định luật 1 Newton còn gọi là định luật quán tính.
 
 Câu 4. Quán tính của vật là
 A. xu hướng làm vật dừng lại.
 *B. tính chất bảo toàn trạng thái đứng yên hay chuyển động của vật.
 C. lực giữ vật đứng yên.
 D. khả năng làm vật chuyển động nhanh dần.
+Lời giải: Quán tính là tính chất giữ nguyên trạng thái đứng yên hay chuyển động của vật.
 
 Câu 5. Do có quán tính mà mọi vật có xu hướng
 A. dừng lại khi không có lực.
 B. thay đổi hướng chuyển động.
 *C. bảo toàn vận tốc cả về hướng và độ lớn.
 D. tăng vận tốc.
+Lời giải: Do quán tính, vật có xu hướng giữ nguyên vận tốc cả hướng lẫn độ lớn.
 
 Câu 6. Trong thí nghiệm của Galilei với hai máng nghiêng, hòn bi lăn lên máng 2 không đạt tới độ cao ban đầu là do
 A. trọng lực quá lớn.
 *B. có ma sát.
 C. máng 2 quá dài.
 D. hòn bi quá nhẹ.
+Lời giải: Ma sát làm bi mất dần năng lượng nên không lên được độ cao ban đầu.
 
 Câu 7. Galilei tiên đoán rằng nếu không có ma sát và máng nghiêng 2 nằm ngang thì hòn bi sẽ
 A. dừng lại ngay ở chân máng.
 B. lăn chậm dần rồi dừng.
 C. quay ngược lại máng 1.
 *D. lăn mãi mãi với vận tốc không đổi.
+Lời giải: Không ma sát và máng nằm ngang thì bi không có lý do dừng lại, sẽ lăn mãi với vận tốc không đổi.
 
 Câu 8. Theo quan niệm của Aristotle, muốn duy trì chuyển động của một vật thì
 *A. phải có lực tác dụng lên vật.
 B. không cần lực.
 C. phải có ma sát.
 D. vật phải đứng yên.
+Lời giải: Aristotle cho rằng phải có lực tác dụng thì vật mới duy trì chuyển động (quan niệm sai).
 
 Câu 9. Một quả cầu được treo đứng yên bằng một sợi dây. Quả cầu đứng yên vì
 A. không có lực nào tác dụng lên quả cầu.
 *B. lực căng của dây và trọng lực tác dụng lên quả cầu cân bằng nhau.
 C. trọng lực lớn hơn lực căng của dây.
 D. quả cầu không có trọng lượng.
+Lời giải: Lực căng dây và trọng lực cân bằng nên quả cầu đứng yên.
 
 Câu 10. Một vật đang chuyển động với vận tốc 3 m/s dưới tác dụng của các lực. Nếu bỗng nhiên các lực này mất đi thì vật
 A. dừng lại ngay.
 B. đổi hướng chuyển động.
 C. chuyển động chậm dần rồi dừng lại.
 *D. tiếp tục chuyển động theo hướng cũ với vận tốc 3 m/s.
+Lời giải: Theo định luật 1 Newton, hợp lực bằng 0 thì vận tốc không đổi: vật tiếp tục đi theo hướng cũ với 3 m/s.
 
 Câu 11. Hành khách ngồi trên xe ô tô bị ngả người về phía sau khi
 *A. xe đột ngột tăng tốc.
 B. xe phanh gấp.
 C. xe rẽ sang trái.
 D. xe chuyển động thẳng đều.
+Lời giải: Xe tăng tốc đột ngột, người do quán tính giữ vận tốc cũ nên ngả về phía sau.
 
 Câu 12. Hành khách ngồi trên xe ô tô bị chúi người về phía trước khi
 A. xe đột ngột tăng tốc.
 *B. xe phanh gấp.
 C. xe đứng yên.
 D. xe chuyển động thẳng đều.
+Lời giải: Xe phanh gấp, người do quán tính tiếp tục lao tới nên chúi về phía trước.
 
 Câu 13. Khi xe ô tô rẽ nhanh sang trái, hành khách trên xe bị nghiêng người
 A. sang trái.
@@ -87,6 +99,7 @@ A. ngồi thoải mái hơn.
 *B. giữ người lại khi phương tiện thay đổi vận tốc đột ngột, tránh bị lao về phía trước do quán tính.
 C. phương tiện chạy nhanh hơn.
 D. giảm trọng lượng của người.
+Lời giải: Dây an toàn giữ người khi xe đổi vận tốc đột ngột, tránh bị lao về phía trước do quán tính.
 
 Câu 15. Để tra đầu búa vào cán, cách làm đúng là
 *A. đập mạnh đầu cán búa (phía không có đầu búa) xuống đất.
@@ -100,18 +113,21 @@ A. dừng lại cùng xe.
 *B. bị văng về phía trước.
 C. bị văng về phía sau.
 D. bị văng lên cao rồi rơi lại đúng chỗ cũ.
+Lời giải: Xe bị chặn dừng đột ngột, vật nhỏ do quán tính tiếp tục chuyển động nên văng về phía trước.
 
 Câu 17. Đặt một cốc nước lên một tờ giấy trên mặt bàn rồi giật thật nhanh tờ giấy theo phương ngang. Hiện tượng xảy ra là
 A. cốc chuyển động cùng tờ giấy.
 *B. cốc gần như đứng yên tại chỗ do quán tính.
 C. cốc bị hất lên cao.
 D. cốc bị đẩy về phía ngược lại thật xa.
+Lời giải: Giật nhanh thì lực ma sát tác dụng lên cốc trong thời gian rất ngắn; do quán tính, cốc gần như đứng yên.
 
 Câu 18. Năm 1687, nhà vật lí đã khái quát kết quả nghiên cứu của mình và phát triển ý tưởng của Galilei thành định luật 1 về chuyển động là
 A. Aristotle.
 B. Galilei.
 *C. Newton.
 D. Einstein.
+Lời giải: Năm 1687, Newton phát triển ý tưởng của Galilei thành định luật 1.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một người trượt ván chuyển động thẳng với vận tốc không đổi trên mặt đường nằm ngang.
@@ -145,6 +161,7 @@ Lời giải: Sách đứng yên nên hợp lực bằng 0: trọng lực phải
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật đang chuyển động thẳng với vận tốc 4 m/s thì tất cả các lực tác dụng lên nó mất đi. Vận tốc của vật sau đó 10 s là bao nhiêu m/s?
 Đáp án: 4
+Lời giải: Theo định luật 1 Newton, hợp lực bằng 0 thì vận tốc không đổi: vẫn là 4 m/s.
 
 Câu 2. Một vật đang chuyển động thẳng với vận tốc 4 m/s thì tất cả các lực tác dụng lên nó mất đi. Quãng đường vật đi được trong 10 s tiếp theo là bao nhiêu mét?
 Đáp án: 40
@@ -156,6 +173,7 @@ Lời giải: Thẳng đều nên hợp lực bằng 0: lực cản cân bằng 
 
 Câu 4. Một quả cầu có trọng lượng 5 N được treo đứng yên bằng một sợi dây. Lực căng của sợi dây có độ lớn bao nhiêu niutơn?
 Đáp án: 5
+Lời giải: Quả cầu cân bằng nên lực căng bằng trọng lượng: 5 N.
 
 Câu 5. Một tàu vũ trụ ở rất xa các thiên thể (coi như không chịu lực nào) đang chuyển động với tốc độ 15 km/s. Sau 1 giờ, tàu đi được quãng đường bao nhiêu nghìn kilômét?
 Đáp án: 54
