@@ -80,14 +80,14 @@
       if (R_PHAN.test(s)) { moPhan(s); cau = null; cheDo = "de"; return; }
       if ((m = s.match(R_CAU))) {
         if (!phan) moPhan("");
-        cau = { so: m[1], deBai: m[2] ? [m[2]] : [], luaChon: [], y: [], dapAn: null, loiGiai: "", hinh: [] };
+        cau = { so: m[1], deBai: m[2] ? [m[2]] : [], luaChon: [], y: [], dapAn: null, loiGiai: "", hinh: [], hinhGiai: [] };
         phan.cau.push(cau);
         cheDo = "de";
         return;
       }
       if (!cau) return; // dòng tiêu đề trước câu 1: bỏ qua
       if ((m = s.match(R_LOI_GIAI))) { cheDo = "loigiai"; cau.loiGiai = m[1]; return; }
-      if (cheDo === "loigiai") { themChu(goc); return; }
+      if (cheDo === "loigiai") { if ((m = s.match(R_HINH))) { cau.hinhGiai.push(m[1]); return; } themChu(goc); return; }
       if ((m = s.match(R_HINH))) { cau.hinh.push(m[1]); return; }
       if ((m = s.match(R_DAP_AN))) { cau.dapAn = m[1].trim(); return; }
       if ((m = s.match(R_LUA_CHON))) { cau.luaChon.push({ nhan: m[2], noiDung: m[3], dung: m[1] === "*" }); return; }

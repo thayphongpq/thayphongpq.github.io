@@ -1,0 +1,199 @@
+VẬT LÍ 11 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 9 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 18. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+Câu 1. Sóng cơ học không truyền được trong môi trường
+A. không khí.
+*B. chân không.
+C. thép.
+D. dầu hoả.
+Lời giải: Sóng cơ cần môi trường vật chất đàn hồi để truyền.
+
+Câu 2. Đơn vị của cường độ sóng là
+*A. W/m$^2$.
+B. W.m$^2$.
+C. J/m.
+D. W/m.
+Lời giải: $I = \dfrac{P}{S}$ có đơn vị W/m$^2$.
+
+Câu 3. Một sóng cơ truyền dọc theo trục Ox với phương trình $u = 5\cos(8\pi t - 0{,}04\pi x)$ (u và x tính bằng cm, t tính bằng s). Tốc độ truyền sóng là
+A. 200 m/s.
+B. 20 m/s.
+C. 0,2 m/s.
+*D. 2 m/s.
+Lời giải: $\dfrac{2\pi}{\lambda} = 0{,}04\pi \Rightarrow \lambda = 50$ cm; $f = 4$ Hz; $v = \lambda f = 200$ cm/s = 2 m/s.
+
+Câu 4. Phát biểu nào sau đây đúng khi nói về sóng cơ?
+A. Sóng cơ truyền trong chất lỏng luôn là sóng ngang.
+*B. Bước sóng là khoảng cách giữa hai điểm gần nhau nhất trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha.
+C. Bước sóng là khoảng cách giữa hai điểm trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha.
+D. Sóng cơ truyền trong chất rắn luôn là sóng dọc.
+Lời giải: Định nghĩa bước sóng (gần nhau nhất, cùng pha).
+
+Câu 5. Quá trình truyền sóng cơ là quá trình truyền
+A. vật chất.
+B. khối lượng.
+*C. năng lượng.
+D. điện tích.
+Lời giải: Sóng truyền năng lượng.
+
+Câu 6. Cường độ âm là năng lượng sóng âm truyền
+A. qua một đơn vị diện tích đặt vuông góc với phương truyền âm.
+B. trong một đơn vị thời gian.
+*C. trong một đơn vị thời gian qua một đơn vị diện tích đặt vuông góc với phương truyền âm.
+D. trong một đơn vị thời gian qua một đơn vị diện tích đặt song song với phương truyền âm.
+Lời giải: $I = \dfrac{E}{S \cdot t}$.
+
+Câu 7. Khi sóng âm truyền trong không khí, tạo ra các lớp không khí nén, dãn xen kẽ nhau dọc theo phương truyền âm. Điều này cho thấy sóng âm trong không khí là
+*A. sóng dọc, các phần tử không khí dao động dọc theo phương truyền âm.
+B. sóng ngang, các phần tử không khí dao động vuông góc với phương truyền âm.
+C. sóng dọc, các phần tử không khí chuyển động theo sóng ra xa nguồn.
+D. sóng ngang, các phần tử không khí chuyển động theo sóng ra xa nguồn.
+Lời giải: Các lớp nén, dãn tạo thành do phần tử không khí dao động dọc theo phương truyền âm quanh vị trí cân bằng.
+
+Câu 8. Trong thí nghiệm đo tần số âm, sóng âm được tạo ra từ
+A. dao động kí điện tử.
+B. máy phát tần số.
+*C. âm thoa.
+D. micro.
+Lời giải: Âm thoa phát ra sóng âm.
+
+Câu 9. Đơn vị đo tần số của sóng âm là
+A. giây (s).
+*B. héc (Hz).
+C. mét (m).
+D. vôn (V).
+Lời giải: Tần số có đơn vị héc (Hz).
+
+Câu 10. Dao động kí điện tử có hai kênh CH1 và CH2 dùng để
+A. tăng độ sáng tín hiệu.
+*B. hiển thị đồng thời hai tín hiệu để so sánh.
+C. phát ra hai âm khác nhau.
+D. đo nhiệt độ môi trường.
+Lời giải: Hai kênh cho phép quan sát đồng thời hai tín hiệu.
+
+Câu 11. Đồ thị tín hiệu hai âm thoa A, B như hình 2.10. Nếu tần số âm thoa A là 200 Hz thì tần số âm thoa B là
+Hình: de/hinh/li11-ck1-de9-c11.jpg
+*A. 600 Hz.
+B. 200 Hz.
+C. 400 Hz.
+D. 67 Hz.
+Lời giải: Trong cùng khoảng thời gian, B thực hiện số dao động gấp 3 lần A nên $f_B = 3 \cdot 200 = 600$ Hz.
+
+Câu 12. Với $f_1$, $f_2$, $f_3$ lần lượt là tần số của tia hồng ngoại, tia tử ngoại và tia gamma thì
+A. $f_1 > f_3 > f_2$.
+B. $f_3 > f_1 > f_2$.
+*C. $f_3 > f_2 > f_1$.
+D. $f_2 > f_1 > f_3$.
+Lời giải: Tần số tăng dần: hồng ngoại – tử ngoại – gamma.
+
+Câu 13. Trong sóng điện từ, tại mỗi điểm trên phương truyền sóng, vectơ cường độ điện trường $\vec{E}$ và vectơ cảm ứng từ $\vec{B}$ luôn
+A. cùng phương với phương truyền sóng.
+B. cùng phương với nhau.
+C. dao động ngược pha nhau.
+*D. vuông góc với nhau và cùng vuông góc với phương truyền sóng.
+Lời giải: Sóng điện từ là sóng ngang, $\vec{E} \perp \vec{B} \perp \vec{v}$; E và B dao động cùng pha.
+
+Câu 14. Sóng vi ba dùng trong thông tin vệ tinh có tần số 12 GHz. Lấy $c = 3 \cdot 10^{8}$ m/s. Bước sóng của sóng này trong chân không là
+*A. 2,5 cm.
+B. 25 cm.
+C. 4 cm.
+D. 3,6 cm.
+Lời giải: $\lambda = \dfrac{c}{f} = \dfrac{3 \cdot 10^{8}}{12 \cdot 10^{9}} = 0{,}025$ m = 2,5 cm.
+
+Câu 15. Trong thí nghiệm đo tốc độ truyền âm, khoảng cách giữa hai vị trí liên tiếp của pít-tông mà tại đó nghe được âm to nhất bằng
+*A. nửa bước sóng.
+B. một bước sóng.
+C. một phần tư bước sóng.
+D. hai bước sóng.
+Lời giải: $l_2 - l_1 = \left(k + 1 + \dfrac{1}{2}\right)\dfrac{\lambda}{2} - \left(k + \dfrac{1}{2}\right)\dfrac{\lambda}{2} = \dfrac{\lambda}{2}$.
+
+Câu 16. Để xác định chính xác vị trí có âm cộng hưởng, pít-tông cần phải
+A. làm bằng thép.
+*B. có vạch chuẩn.
+C. vừa khít với ống trụ.
+D. gắn nam châm.
+Lời giải: Vạch chuẩn trên pít-tông cho phép đọc chính xác vị trí pít-tông trên thước khi có âm cộng hưởng.
+
+Câu 17. Khi bắt đầu mỗi lần đo trong thí nghiệm đo tốc độ truyền âm, pít-tông cần được
+*A. đưa về sát miệng ống gần loa rồi kéo dần ra xa.
+B. đặt ở cuối ống rồi đẩy nhanh về phía loa.
+C. giữ cố định ở giữa ống.
+D. tháo ra khỏi ống trụ.
+Lời giải: Mỗi lần đo, cho pít-tông về sát miệng ống rồi kéo dần để lần lượt tìm vị trí âm to nhất thứ nhất và thứ hai.
+
+Câu 18. Với cột khí một đầu kín, một đầu hở, các chiều dài cột khí cho âm to nhất (theo lí thuyết) tỉ lệ với nhau theo
+A. 1 : 2 : 3 : …
+B. 1 : 4 : 9 : …
+C. 2 : 4 : 6 : …
+*D. 1 : 3 : 5 : …
+Lời giải: $l = (2k + 1)\dfrac{\lambda}{4}$ nên các chiều dài lần lượt là $\dfrac{\lambda}{4}, \dfrac{3\lambda}{4}, \dfrac{5\lambda}{4}, \ldots$, tỉ lệ 1 : 3 : 5 : …
+
+PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+Câu 1. Một vật dao động điều hòa với biên độ 10 cm, tần số 2 Hz.
+a) Động năng của vật biến thiên tuần hoàn với tần số 4 Hz. (Đ)
+b) Khi động năng bằng 3 lần thế năng, vật cách vị trí cân bằng 5 cm. (Đ)
+c) Tốc độ cực đại của vật là $20\pi$ cm/s. (S)
+d) Trong một chu kì, có 4 lần động năng bằng thế năng. (Đ)
+Lời giải: a) Đúng: Tần số của động năng gấp đôi: 4 Hz.
+b) Đúng: $W_t = \dfrac{W}{4} \Rightarrow |x| = \dfrac{A}{2} = 5$ cm.
+c) Sai: $v_{max} = 2\pi f A = 40\pi$ cm/s.
+d) Đúng: Mỗi chu kì có 4 lần $W_đ = W_t$.
+
+Câu 2. Con lắc lò xo có độ cứng 64 N/m một đầu cố định, đầu còn lại gắn vật có khối lượng m dao động điều hòa theo phương nằm ngang. Người ta tác dụng lên con lắc một ngoại lực tuần hoàn $F = F_0\cos\left(2\pi f t - \dfrac{\pi}{3}\right)$ (N). Thay đổi tần số ngoại lực từ 1,5 Hz đến 5 Hz thì nhận thấy tại giá trị tần số f = 2,55 Hz vật dao động với biên độ cực đại.
+a) Tần số dao động riêng của con lắc lò xo là 2,55 Hz. (Đ)
+b) Dao động của con lắc dưới tác dụng của ngoại lực tuần hoàn nói trên là dao động tắt dần. (S)
+c) Khi thay đổi tần số, biên độ dao động lúc đầu tăng lên sau đó giảm đi. (Đ)
+d) Khối lượng của vật nặng xấp xỉ 0,25 kg. (Đ)
+Lời giải: a) Đúng: Cộng hưởng: $f_0 = f = 2{,}55$ Hz.
+b) Sai: Đó là dao động cưỡng bức, khi ổn định có biên độ không đổi.
+c) Đúng: f tăng qua $f_0$ nên biên độ tăng rồi giảm (hình 2.13).
+d) Đúng: $m = \dfrac{k}{4\pi^2 f_0^2} = \dfrac{64}{4\pi^2 \cdot 2{,}55^2} \approx 0{,}25$ kg.
+Hình: de/hinh/li11-ck1-de9-p2c2-giai.png
+
+Câu 3. Ở mặt nước có hai nguồn kết hợp A, B cách nhau 20 cm, dao động cùng pha với tần số 10 Hz. Tốc độ truyền sóng ở mặt nước là 40 cm/s.
+a) Hai nguồn A, B là hai nguồn kết hợp vì chúng dao động cùng tần số và có hiệu số pha không đổi theo thời gian. (Đ)
+b) Bước sóng là 4 cm. (Đ)
+c) Điểm M ở mặt nước cách A 14 cm và cách B 20 cm dao động với biên độ cực tiểu. (Đ)
+d) Trên đoạn AB có 11 điểm dao động với biên độ cực đại. (S)
+Lời giải: a) Đúng: Điều kiện để có giao thoa.
+b) Đúng: $\lambda = \dfrac{v}{f} = 4$ cm.
+c) Đúng: $d_2 - d_1 = 6$ cm $= 1{,}5\lambda$: cực tiểu.
+d) Sai: $-20 < 4k < 20 \Rightarrow k = -4, \ldots, 4$: 9 điểm.
+
+Câu 4. Một sợi dây AB có đầu A cố định, đầu B tự do, đang có sóng dừng ổn định như hình bên. Tần số sóng là 30 Hz, tốc độ truyền sóng trên dây là 12 m/s.
+Hình: de/hinh/li11-ck1-de9-p2c4.png
+a) Đầu B tự do là một bụng sóng. (Đ)
+b) Tính cả đầu A, trên dây có 3 nút và 3 bụng. (Đ)
+c) Bước sóng là 0,4 m. (Đ)
+d) Chiều dài sợi dây là 0,6 m. (S)
+Lời giải: a) Đúng: Đầu tự do là bụng.
+b) Đúng: Đếm trên hình.
+c) Đúng: $\lambda = \dfrac{12}{30} = 0{,}4$ m.
+d) Sai: $\ell = 5\dfrac{\lambda}{4} = 0{,}5$ m.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6.
+Câu 1. Một con lắc lò xo gồm lò xo có độ cứng k = 100 N/m, vật nặng có khối lượng m = 200 g, dao động điều hoà với biên độ A = 5 cm. Tốc độ của vật khi ở vị trí cân bằng là bao nhiêu mét/giây? (Làm tròn đến 2 số thập phân)
+Đáp án: 1,12
+Lời giải: $v_{max} = \sqrt{\dfrac{k}{m}}A = \sqrt{500} \cdot 0{,}05 \approx 1{,}12$ m/s.
+
+Câu 2. Một người xách một xô nước đi trên đường, mỗi bước đi dài L = 50 cm thì nước trong xô bị sóng sánh mạnh nhất. Tốc độ đi của người đó là v = 2,5 km/h. Chu kì dao động riêng của nước trong xô tính theo đơn vị giây là bao nhiêu? (làm tròn đến chữ số thập phân thứ hai)
+Đáp án: 0,72
+Lời giải: $v = \dfrac{2{,}5}{3{,}6}$ m/s; nước sóng sánh mạnh nhất khi có cộng hưởng: $T_0 = \dfrac{L}{v} = 0{,}72$ s.
+
+Câu 3. Một nguồn âm điểm có công suất 12,56 W phát âm đẳng hướng, môi trường không hấp thụ âm. Lấy $\pi = 3{,}14$. Cường độ âm tại điểm cách nguồn 10 m là bao nhiêu mW/m$^2$?
+Đáp án: 10
+Lời giải: $I = \dfrac{P}{4\pi r^2} = \dfrac{12{,}56}{4 \cdot 3{,}14 \cdot 10^2} = 0{,}01$ W/m$^2$ = 10 mW/m$^2$.
+
+Câu 4. Một đài phát thanh FM phát sóng có tần số 98 MHz. Lấy $c = 3 \cdot 10^{8}$ m/s. Bước sóng của sóng này là bao nhiêu mét (làm tròn đến chữ số thập phân thứ hai)?
+Đáp án: 3,06
+Lời giải: $\lambda = \dfrac{c}{f} = \dfrac{3 \cdot 10^{8}}{98 \cdot 10^{6}} \approx 3{,}06$ m.
+
+Câu 5. Ở mặt nước, hai nguồn kết hợp A, B dao động cùng pha với tần số 25 Hz. Hình bên mô tả các đường dao động với biên độ cực đại; khoảng cách giữa hai giao điểm liên tiếp của các đường cực đại với đoạn AB là 1 cm. Tốc độ truyền sóng ở mặt nước là bao nhiêu cm/s?
+Hình: de/hinh/li11-ck1-de9-p3c5.png
+Đáp án: 50
+Lời giải: $\dfrac{\lambda}{2} = 1$ cm $\Rightarrow \lambda = 2$ cm; $v = \lambda f = 50$ cm/s.
+
+Câu 6. Sóng dừng trên sợi dây AB dài 1 m có hai đầu cố định. Biết tần số sóng có giá trị trong khoảng từ 300 Hz đến 450 Hz, tốc độ truyền sóng trên dây là 320 m/s. Tần số của sóng là bao nhiêu Hz?
+Đáp án: 320
+Lời giải: $f = \dfrac{kv}{2\ell} = 160k$; $300 \le 160k \le 450 \Rightarrow k = 2$, $f = 320$ Hz.

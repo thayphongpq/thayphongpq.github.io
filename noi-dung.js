@@ -517,6 +517,9 @@ const DE_THI = [
   { ten: "Đề chính thức TN THPT 2026 - Vật lí (mã đề 0214)", mon: "Vật lý", lop: "12", loai: "Thi thử TN THPT", tep: "de/2026-vat-li-chinh-thuc-0214.txt", thoiGian: 50, ngay: "2026-06-12" },
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Khoa học máy tính", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-cs.txt"], thoiGian: 50, ngay: "2026-06-12" },
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Tin học ứng dụng", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-ict.txt"], thoiGian: 50, ngay: "2026-06-12" },
+  // ----- Đề kiểm tra định kì chuyển từ Azota về làm trên trang (loai "Kiểm tra định kì": không hiện ở danh sách luyện tập) -----
+  { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 9", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de9.txt", thoiGian: 45, ngay: "2026-12-22" },
+  { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 10", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de10.txt", thoiGian: 45, ngay: "2026-12-22" },
   // ----- Tin học 10: đề luyện tập theo bài SGK -----
   { ten: "Bài 1 – Đề 1. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 1 – Đề 2. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de2.txt", thoiGian: 45, ngay: "2026-11-30" },

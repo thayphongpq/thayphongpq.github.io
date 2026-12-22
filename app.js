@@ -72,6 +72,7 @@
   }
   function duongMon(mon) { return mon === "Tin học" ? "tin-hoc" : "vat-ly"; }
   function laThiThu(d) { return boDau(d.loai).indexOf("thi thu") >= 0; }
+  function laDinhKi(d) { return d.loai === "Kiểm tra định kì"; }
 
   const slugVideo = {}, slugTL = {}, slugDe = {};
   const dsVideo = VIDEO.map(function (v, i) {
@@ -853,7 +854,7 @@
       khoi("Thi thử tốt nghiệp THPT", '<div class="thi-thu-mon">' + (dsAzota.length ? '<a class="nut" href="#/vat-ly/thi-thu">' + dsAzota.length + " đề thi thử Vật lý ›</a>" : "") + '<a class="nut nut--phu" href="#/vat-ly/12">Vật lý 12 ›</a><a class="nut nut--phu" href="#/tin-hoc/12">Tin học 12 ›</a></div>' +
         dsDeHTML(dsDe.filter(laThiThu).slice(0, 5), "Đề thi thử đang được biên soạn, sắp có."), "", "", "thi-thu") +
       khoi("Video mới đăng", luoiVideo(dsVideo.slice(0, 4)), "#/video", "Xem tất cả") +
-      (dsDe.some(function (d) { return !laThiThu(d); }) ? khoi("Trắc nghiệm luyện tập mới", dsDeHTML(dsDe.filter(function (d) { return !laThiThu(d); }).slice(0, 5))) : "") +
+      (dsDe.some(function (d) { return !laThiThu(d) && !laDinhKi(d); }) ? khoi("Trắc nghiệm luyện tập mới", dsDeHTML(dsDe.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }).slice(0, 5))) : "") +
       (dsTaiLieu.length ? khoi("Tài liệu mới", dsTL(dsTaiLieu.slice(0, 6))) : "") +
       lienKetHTML();
   }
@@ -941,14 +942,14 @@
     const muc = [];
     const baiLop = dsBai.filter(hop);
     let tlLop = dsTaiLieu.filter(hop);
-    const baiGiang = mucBaiGiang(mon, lop, tlLop, de.filter(function (d) { return !laThiThu(d); }), baiLop);
+    const baiGiang = mucBaiGiang(mon, lop, tlLop, de.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }), baiLop);
     if (baiGiang) {
       muc.push(["bai-giang", "Bài giảng", baiGiang]);
       tlLop = tlLop.filter(function (t) { return t.loai !== "Bài giảng song ngữ"; });
     }
     if (lop === "12") muc.push(["thi-thu", "Thi thử tốt nghiệp THPT", dsDeHTML(de.filter(laThiThu), "Đề thi thử đang được biên soạn, sắp có.") + (mon === "Vật lý" ? deAzotaHTML() : "")]);
     muc.push(["kiem-tra-dinh-ki", "Kiểm tra định kì", dinhKiHTML(mon, lop)]);
-    muc.push(["trac-nghiem", "Trắc nghiệm luyện tập", dsDeTheoBai(de.filter(function (d) { return !laThiThu(d); }), "Đề luyện tập đang được biên soạn, sắp có.")]);
+    muc.push(["trac-nghiem", "Trắc nghiệm luyện tập", dsDeTheoBai(de.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }), "Đề luyện tập đang được biên soạn, sắp có.")]);
     muc.push(["tai-lieu", "Tài liệu bài giảng", baiLop.length || tlLop.length
       ? (baiLop.length ? '<ul class="ds">' + baiLop.map(dongBai).join("") + "</ul>" : "") + (tlLop.length ? (baiLop.length ? '<div style="height:12px"></div>' : "") + dsTL(tlLop) : "")
       : '<div class="trong">Tài liệu bài giảng đang được cập nhật.</div>']);
@@ -1461,7 +1462,7 @@
     return '<article class="cau cau--' + ct.trangThai + '"><h3>Câu ' + esc(so) + ' <span class="nhan-kq">' + nhan + " · " + soDiem(ct.diem) + "/" + soDiem(ct.toiDa) + " điểm</span></h3>" +
       '<div class="cau__de">' + TN.dinhDang(c.deBai) + "</div>" +
       c.hinh.map(function (h) { return linkAnToan(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" alt="Hình minh họa" src="' + esc(h) + '">' : ""; }).join("") + o +
-      (c.loiGiai ? '<details class="loi-giai"><summary>Xem lời giải</summary><div>' + TN.dinhDang(c.loiGiai) + "</div></details>" : "") + "</article>";
+      (c.loiGiai ? '<details class="loi-giai"><summary>Xem lời giải</summary><div>' + TN.dinhDang(c.loiGiai) + (c.hinhGiai || []).map(function (h) { return linkAnToan(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" alt="Hình minh họa lời giải" src="' + esc(h) + '">' : ""; }).join("") + "</div></details>" : "") + "</article>";
   }
   function manHinhKetQua(kq, luc) {
     const b = baiThi, d = b.d;
