@@ -8,108 +8,126 @@ A. lực căng.
 *B. lực cản của chất lưu.
 C. lực ma sát nghỉ.
 D. lực đàn hồi.
+Lời giải: Vật chuyển động trong chất lưu luôn chịu lực cản của chất lưu.
 
 Câu 2. Lực cản của chất lưu làm cho chuyển động của vật
 A. nhanh hơn.
 *B. chậm lại.
 C. đổi sang chiều ngược lại ngay lập tức.
 D. không thay đổi.
+Lời giải: Lực cản làm chuyển động chậm lại.
 
 Câu 3. Vận động viên bơi lội thường đội mũ bơi, mặc đồ bơi bó sát và duỗi thẳng người khi bơi để
 A. tăng lực cản của nước.
 *B. giảm lực cản của nước.
 C. tăng trọng lượng.
 D. tăng lực đẩy Archimedes.
+Lời giải: Mũ, đồ bó sát, duỗi thẳng người giúp giảm lực cản của nước.
 
 Câu 4. Hai tờ giấy giống nhau, một tờ để phẳng, một tờ vo tròn, thả rơi cùng lúc từ cùng độ cao. Tờ giấy vo tròn chạm đất trước vì
 A. nó nặng hơn.
 *B. nó chịu lực cản của không khí nhỏ hơn do hình dạng gọn hơn.
 C. nó chịu lực nâng lớn hơn.
 D. trọng lực của nó lớn hơn.
+Lời giải: Hai tờ nặng như nhau; tờ vo tròn gọn hơn nên chịu lực cản nhỏ hơn và rơi nhanh hơn.
 
 Câu 5. Thí nghiệm nào sau đây chứng tỏ lực cản của không khí phụ thuộc vào tốc độ của vật?
 A. Thả hai hòn bi cùng kích thước rơi trong không khí.
 *B. Thò bàn tay ra ngoài cửa sổ ô tô: xe chạy càng nhanh, tay bị đẩy về phía sau càng mạnh.
 C. Đặt quyển sách lên bàn.
 D. Treo vật vào lực kế.
+Lời giải: Xe càng nhanh tay bị đẩy càng mạnh: lực cản phụ thuộc tốc độ.
 
 Câu 6. Lực nâng của chất lưu KHÔNG giúp
 A. máy bay di chuyển trong không khí.
 B. tàu thuyền nổi trên mặt nước.
 C. khinh khí cầu lơ lửng trên không trung.
 *D. ô tô chạy nhanh hơn trên đường nằm ngang.
+Lời giải: Ô tô chạy trên đường nhờ lực kéo và ma sát, không nhờ lực nâng của chất lưu.
 
 Câu 7. Khi máy bay bay, lực đẩy của động cơ có hướng
 *A. về phía trước, theo hướng chuyển động.
 B. thẳng đứng lên trên.
 C. thẳng đứng xuống dưới.
 D. về phía sau.
+Lời giải: Lực đẩy động cơ hướng về phía trước, theo hướng chuyển động.
 
 Câu 8. Khi máy bay bay ngang với tốc độ không đổi ở độ cao ổn định, lực cản của không khí lên máy bay cân bằng với
 A. trọng lực.
 B. lực nâng.
 *C. lực đẩy của động cơ.
 D. lực đẩy Archimedes.
+Lời giải: Bay ngang đều thì lực cản cân bằng lực đẩy của động cơ.
 
 Câu 9. Một chiếc thuyền nổi trên mặt nước. Khi chất thêm hàng lên thuyền (thuyền vẫn nổi) thì lực nâng của nước lên thuyền
 *A. tăng lên.
 B. giảm đi.
 C. không đổi.
 D. bằng 0.
+Lời giải: Thuyền nổi nên lực nâng bằng trọng lượng; thêm hàng thì lực nâng tăng theo.
 
 Câu 10. Lực đẩy Archimedes tác dụng lên vật nhúng trong chất lỏng có hướng
 A. thẳng đứng xuống dưới.
 *B. thẳng đứng lên trên.
 C. nằm ngang.
 D. ngược hướng chuyển động.
+Lời giải: Lực đẩy Archimedes hướng thẳng đứng lên trên.
 
 Câu 11. Một vật nhúng chìm hoàn toàn trong nước; nếu nhúng chìm hoàn toàn vật đó trong dầu (khối lượng riêng nhỏ hơn nước) thì lực đẩy Archimedes
 A. lớn hơn.
 *B. nhỏ hơn.
 C. bằng nhau.
 D. bằng 0.
+Lời giải: F_A = ρgV với V như nhau; dầu có ρ nhỏ hơn nên lực đẩy nhỏ hơn.
 
 Câu 12. Một vật rơi trong không khí từ trạng thái đứng yên. Trong giai đoạn đầu, khi tốc độ tăng thì lực cản của không khí
 A. giảm.
 *B. tăng.
 C. không đổi.
 D. bằng 0.
+Lời giải: Tốc độ tăng thì lực cản tăng.
 
 Câu 13. Khi vật rơi trong chất lưu đã đạt vận tốc giới hạn thì hợp lực tác dụng lên vật
 A. hướng xuống, bằng trọng lực.
 *B. bằng 0.
 C. hướng lên.
 D. tăng dần.
+Lời giải: Ở vận tốc giới hạn, vật rơi đều nên hợp lực bằng 0.
 
 Câu 14. Một vật thể tích 0,0002 m³ chìm hoàn toàn trong nước (ρ = 1 000 kg/m³), lấy g = 10 m/s². Lực đẩy Archimedes lên vật là
 A. 0,2 N.
 *B. 2 N.
 C. 20 N.
 D. 200 N.
+Lời giải: F_A = ρgV = 1 000 × 10 × 0,0002 = 2 N.
 
 Câu 15. Một máy bay khối lượng 50 tấn bay ngang với tốc độ không đổi ở độ cao ổn định, lấy g = 10 m/s². Lực nâng của không khí lên máy bay là
 A. 50 N.
 B. 5 000 N.
 C. 50 000 N.
 *D. 500 000 N.
+Lời giải: Lực nâng = mg = 50 000 × 10 = 500 000 N.
 
 Câu 16. Một vật khối lượng 3 kg đang rơi trong không khí, lực cản của không khí tại một thời điểm là 6 N, lấy g = 10 m/s². Gia tốc của vật tại thời điểm đó là
 A. 10 m/s².
 *B. 8 m/s².
 C. 2 m/s².
 D. 12 m/s².
+Lời giải: $a = \dfrac{mg - F_c}{m} = \dfrac{30 - 6}{3} = 8$ m/s².
 
 Câu 17. Treo một vật vào lực kế, ngoài không khí lực kế chỉ 12 N; nhúng chìm vật trong nước, giữ đứng yên thì lực kế chỉ 7 N. Lực đẩy Archimedes của nước lên vật là
 A. 19 N.
 *B. 5 N.
 C. 7 N.
 D. 12 N.
+Lời giải: F_A = 12 − 7 = 5 N.
 
 Câu 18. Khi máy bay cất cánh, để máy bay bắt đầu bay lên khỏi đường băng thì
 A. lực nâng phải nhỏ hơn trọng lực.
 *B. lực nâng phải lớn hơn trọng lực.
 C. lực cản phải lớn hơn lực đẩy.
 D. lực đẩy phải bằng 0.
+Lời giải: Muốn bay lên thì lực nâng phải lớn hơn trọng lực.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Về lực nâng của chất lưu:
@@ -117,6 +135,7 @@ a) Khi vật chuyển động trong nước hay trong không khí thì ngoài l�
 b) Lực đẩy Archimedes là một trường hợp riêng của lực nâng. (Đ)
 c) Lực nâng chỉ xuất hiện trong chất khí, không xuất hiện trong chất lỏng. (S)
 d) Nhiều sinh vật bay lượn dễ dàng trong không khí là nhờ lực nâng. (Đ)
+Lời giải: Lực nâng xuất hiện cả trong chất lỏng (tàu nổi) lẫn chất khí (máy bay).
 
 Câu 2. Một người nhảy dù có tổng khối lượng 80 kg (kể cả dù). Lấy g = 10 m/s², bỏ qua lực đẩy Archimedes của không khí.
 a) Trọng lực tác dụng lên người và dù là 800 N. (Đ)
@@ -137,19 +156,24 @@ a) Tàu chịu lực cản của nước ngược hướng chuyển động. (Đ
 b) Lực đẩy của động cơ cân bằng với tổng lực cản tác dụng lên tàu theo phương ngang. (Đ)
 c) Tàu có mũi nhọn, thon để tăng lực cản của nước. (S)
 d) Tàu nổi được trên mặt nước là nhờ lực nâng của nước. (Đ)
+Lời giải: Mũi nhọn, thon để giảm lực cản của nước.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một vật thể tích 0,0015 m³ chìm hoàn toàn trong nước (ρ = 1 000 kg/m³); lấy g = 10 m/s². Lực đẩy Archimedes lên vật là bao nhiêu niutơn?
 Đáp án: 15
+Lời giải: F_A = ρgV = 1 000 × 10 × 0,0015 = 15 N.
 
 Câu 2. Một vật thể tích 0,005 m³ chìm hoàn toàn trong dầu có khối lượng riêng 800 kg/m³; lấy g = 10 m/s². Lực đẩy Archimedes lên vật là bao nhiêu niutơn?
 Đáp án: 40
+Lời giải: F_A = ρgV = 800 × 10 × 0,005 = 40 N.
 
 Câu 3. Một khinh khí cầu lơ lửng đứng yên chịu lực nâng của không khí 3 500 N; lấy g = 10 m/s². Khối lượng tổng cộng của khinh khí cầu là bao nhiêu kilôgam?
 Đáp án: 350
+Lời giải: Lơ lửng nên mg = 3 500 N; m = 3 500 : 10 = 350 kg.
 
 Câu 4. Một vật khối lượng 0,2 kg rơi đều với vận tốc giới hạn trong không khí; lấy g = 9,8 m/s², bỏ qua lực đẩy Archimedes của không khí. Lực cản của không khí lên vật là bao nhiêu niutơn?
 Đáp án: 1,96|1.96
+Lời giải: Rơi đều nên lực cản bằng trọng lực: 0,2 × 9,8 = 1,96 N.
 
 Câu 5. Một vật khối lượng 1,5 kg đang rơi trong không khí; lấy g = 10 m/s². Khi lực cản của không khí là 9 N thì gia tốc của vật là bao nhiêu m/s²?
 Đáp án: 4
@@ -157,3 +181,4 @@ Lời giải: a = (15 − 9) : 1,5 = 4 m/s².
 
 Câu 6. Một tàu thuỷ chạy thẳng đều trên mặt nước với lực đẩy của động cơ 250 kN. Coi lực cản theo phương ngang chỉ gồm lực cản của nước và lực cản của không khí; lực cản của không khí là 30 kN. Lực cản của nước là bao nhiêu kilôniutơn (kN)?
 Đáp án: 220
+Lời giải: Chạy thẳng đều: lực đẩy = tổng lực cản; lực cản của nước = 250 − 30 = 220 kN.

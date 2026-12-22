@@ -8,102 +8,119 @@ Câu 1. Lực ma sát nghỉ và lực ma sát trượt đều là
 B. lực hấp dẫn.
 C. lực tác dụng từ xa.
 D. lực căng.
+Lời giải: Ma sát xuất hiện ở mặt tiếp xúc giữa hai vật nên là lực tiếp xúc.
 
 Câu 2. Một vật đứng yên trên mặt bàn nằm ngang chịu tác dụng của lực đẩy $\vec{F}$ song song với mặt bàn nhưng vẫn đứng yên. Lực ma sát nghỉ tác dụng lên vật
 A. cùng chiều với $\vec{F}$.
 *B. ngược chiều với $\vec{F}$.
 C. vuông góc với mặt bàn.
 D. bằng 0.
+Lời giải: Vật đứng yên nên ma sát nghỉ cân bằng với F, tức ngược chiều F.
 
 Câu 3. Xoa hai bàn tay vào nhau thì giữa hai bàn tay xuất hiện
 A. lực ma sát nghỉ.
 *B. lực ma sát trượt.
 C. lực căng.
 D. trọng lực.
+Lời giải: Hai bàn tay trượt lên nhau nên có ma sát trượt.
 
 Câu 4. Áp lực N trong công thức $F_{ms} = \mu N$ là
 A. trọng lượng của vật trong mọi trường hợp.
 *B. áp lực lên bề mặt vật trượt.
 C. lực kéo vật.
 D. lực ma sát nghỉ cực đại.
+Lời giải: N là áp lực vuông góc lên bề mặt vật trượt, không phải lúc nào cũng bằng trọng lượng.
 
 Câu 5. Khi vật đặt trên mặt tiếp xúc nằm ngang (không có lực nào khác ép vật theo phương thẳng đứng), áp lực của vật lên mặt tiếp xúc có độ lớn bằng
 A. lực ma sát trượt.
 *B. trọng lượng của vật.
 C. lực kéo vật.
 D. 0.
+Lời giải: Trên mặt ngang không có lực ép khác thì áp lực bằng trọng lượng.
 
 Câu 6. Trong thí nghiệm khảo sát ma sát trượt, lần lượt đặt thêm 1, 2 khối gỗ giống nhau lên khối gỗ đầu tiên. Kết quả cho thấy
 A. lực ma sát trượt không đổi.
 *B. lực ma sát trượt tăng tỉ lệ với áp lực.
 C. lực ma sát trượt giảm.
 D. hệ số ma sát trượt tăng.
+Lời giải: Thêm khối gỗ làm áp lực tăng và lực ma sát trượt tăng tỉ lệ theo.
 
 Câu 7. Đồ thị biểu diễn độ lớn lực ma sát trượt theo độ lớn áp lực (cùng vật liệu và tình trạng bề mặt) có dạng
 A. đường cong đi lên.
 *B. đường thẳng đi qua gốc toạ độ.
 C. đường thẳng song song với trục áp lực.
 D. đường thẳng đi xuống.
+Lời giải: F_ms = μN tỉ lệ với N: đường thẳng qua gốc.
 
 Câu 8. Đặt một khối gỗ hình hộp chữ nhật lần lượt bằng mặt lớn và mặt nhỏ lên cùng một mặt sàn rồi kéo trượt. Lực ma sát trượt trong hai trường hợp
 A. trường hợp mặt lớn lớn hơn.
 B. trường hợp mặt nhỏ lớn hơn.
 *C. như nhau.
 D. bằng 0.
+Lời giải: Ma sát trượt không phụ thuộc diện tích tiếp xúc nên như nhau.
 
 Câu 9. Lốp xe cao su trượt trên mặt bê tông ướt so với trên mặt bê tông khô (cùng áp lực) thì lực ma sát trượt
 A. lớn hơn.
 *B. nhỏ hơn.
 C. bằng nhau.
 D. bằng 0.
+Lời giải: Bê tông ướt có hệ số ma sát nhỏ hơn nên ma sát nhỏ hơn.
 
 Câu 10. Đơn vị của lực ma sát trượt là
 A. kg.
 *B. N.
 C. m/s².
 D. không có đơn vị.
+Lời giải: Lực ma sát là lực nên đơn vị là N.
 
 Câu 11. Trong trường hợp nào sau đây lực ma sát thúc đẩy chuyển động?
 *A. Ma sát giữa bàn chân và mặt đất khi người bước đi.
 B. Ma sát giữa má phanh và vành xe khi hãm phanh.
 C. Ma sát giữa thùng hàng và sàn khi đẩy thùng.
 D. Ma sát giữa trục quay và ổ trục.
+Lời giải: Khi bước đi, ma sát nghỉ của mặt đất đẩy chân về phía trước, giúp người đi được.
 
 Câu 12. Đi trên mặt băng trơn dễ bị ngã vì
 A. ma sát giữa giày và mặt băng quá lớn.
 *B. ma sát giữa giày và mặt băng quá nhỏ.
 C. mặt băng hút người.
 D. trọng lực tăng lên.
+Lời giải: Mặt băng trơn có ma sát rất nhỏ nên chân dễ trượt.
 
 Câu 13. Cách nào sau đây làm GIẢM ma sát?
 A. Rắc cát lên đường trơn.
 B. Làm rãnh trên lốp xe.
 *C. Lắp ổ bi vào trục bánh xe.
 D. Xoa phấn vào lòng bàn tay.
+Lời giải: Ổ bi thay trượt bằng lăn nên giảm ma sát; các cách còn lại làm tăng ma sát.
 
 Câu 14. Một vật khối lượng 10 kg trượt trên mặt ngang, hệ số ma sát trượt 0,4, lấy g = 10 m/s². Lực ma sát trượt là
 A. 4 N.
 B. 25 N.
 *C. 40 N.
 D. 400 N.
+Lời giải: F_ms = μmg = 0,4 × 10 × 10 = 40 N.
 
 Câu 15. Đẩy một thùng hàng trượt thẳng đều trên sàn ngang bằng lực nằm ngang 60 N. Lực ma sát trượt tác dụng lên thùng có độ lớn
 A. 0.
 B. 30 N.
 *C. 60 N.
 D. 120 N.
+Lời giải: Trượt thẳng đều nên ma sát cân bằng lực đẩy: 60 N.
 
 Câu 16. Một vật trượt trên mặt ngang có áp lực 25 N chịu lực ma sát trượt 5 N. Nếu áp lực tăng lên 75 N (cùng bề mặt) thì lực ma sát trượt là
 A. 5 N.
 B. 10 N.
 *C. 15 N.
 D. 25 N.
+Lời giải: Áp lực gấp 3 thì ma sát gấp 3: 5 × 3 = 15 N.
 
 Câu 17. Một chiếc tủ cần lực theo phương ngang tối thiểu 300 N mới bắt đầu dịch chuyển. Một người đẩy tủ với lực 180 N theo phương ngang. Lực ma sát nghỉ tác dụng lên tủ có độ lớn
 A. 300 N.
 *B. 180 N.
 C. 120 N.
 D. 480 N.
+Lời giải: Tủ chưa trượt nên ma sát nghỉ cân bằng lực đẩy: 180 N.
 
 Câu 18. Một xe trượt có hệ số ma sát trượt μ trên mặt ngang và chỉ chịu tác dụng của lực ma sát theo phương ngang. Độ lớn gia tốc của xe là
 A. $\dfrac{\mu}{g}$.
@@ -118,6 +135,7 @@ a) Khi vật chưa chuyển động, lực ma sát nghỉ cân bằng với lự
 b) Lực ma sát nghỉ có độ lớn không đổi bằng $F_0$ dù lực đẩy nhỏ hay lớn. (S)
 c) $F_0$ là giá trị cực đại của lực ma sát nghỉ. (Đ)
 d) Sau khi vật đã trượt, có thể duy trì chuyển động trượt bằng lực đẩy nhỏ hơn $F_0$. (Đ)
+Lời giải: Ma sát nghỉ thay đổi theo lực đẩy, luôn bằng lực đẩy khi vật còn đứng yên; F₀ chỉ là giá trị cực đại.
 
 Câu 2. Một thùng gỗ khối lượng 40 kg đặt trên sàn ngang, hệ số ma sát trượt giữa thùng và sàn là 0,2. Lấy g = 10 m/s².
 a) Áp lực của thùng lên sàn là 400 N. (Đ)
@@ -131,22 +149,27 @@ a) Cùng áp lực, lốp cao su trượt trên bê tông khô chịu ma sát l�
 b) Ô tô hãm phanh trên mặt đường đóng băng thì dừng lại nhanh hơn trên đường bê tông khô. (S)
 c) Với áp lực 100 N, lực ma sát trượt giữa gỗ và gỗ (khô) là 20 N. (Đ)
 d) Hệ số ma sát trượt phụ thuộc vào tình trạng của bề mặt tiếp xúc. (Đ)
+Lời giải: Trên băng μ = 0,10 nhỏ hơn bê tông khô 0,70 nên xe trượt xa hơn, dừng chậm hơn. Gỗ trên gỗ: 0,2 × 100 = 20 N.
 
 Câu 4. Một xe chở hàng chuyển động thẳng đều trên đường ngang. Các lực tác dụng lên xe gồm: trọng lực, lực đỡ của mặt đường, lực kéo của động cơ hướng về phía trước và lực cản (ma sát) hướng về phía sau.
 a) Trọng lực và lực đỡ của mặt đường là hai lực cân bằng. (Đ)
 b) Lực kéo và lực cản là hai lực cân bằng. (Đ)
 c) Hợp lực tác dụng lên xe khác 0. (S)
 d) Nếu lực cản tăng mà lực kéo giữ nguyên thì xe chuyển động chậm dần. (Đ)
+Lời giải: Xe chuyển động thẳng đều nên hợp lực bằng 0.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một khúc gỗ trượt trên mặt ngang với áp lực 120 N, hệ số ma sát trượt 0,25. Lực ma sát trượt là bao nhiêu niutơn?
 Đáp án: 30
+Lời giải: F_ms = μN = 0,25 × 120 = 30 N.
 
 Câu 2. Một vật chịu lực ma sát trượt 18 N khi trượt trên mặt ngang với áp lực 60 N. Hệ số ma sát trượt là bao nhiêu?
 Đáp án: 0,3|0.3
+Lời giải: μ = 18 : 60 = 0,3.
 
 Câu 3. Một vật khối lượng 8 kg trượt trên mặt ngang, lực ma sát trượt là 16 N. Lấy g = 10 m/s². Hệ số ma sát trượt là bao nhiêu?
 Đáp án: 0,2|0.2
+Lời giải: N = mg = 80 N; μ = 16 : 80 = 0,2.
 
 Câu 4. Kéo một vật khối lượng 3 kg trên mặt ngang bằng lực nằm ngang 15 N, vật trượt với gia tốc 2 m/s². Lấy g = 10 m/s². Lực ma sát trượt có độ lớn bao nhiêu niutơn?
 Đáp án: 9

@@ -8,108 +8,126 @@ Câu 1. Khi giải bài toán động lực học, bước đầu tiên là
 B. giải hệ phương trình tìm gia tốc.
 C. tính quãng đường vật đi được.
 D. tính vận tốc cuối của vật.
+Lời giải: Bước đầu: chọn vật khảo sát và biểu diễn các lực tác dụng lên vật.
 
 Câu 2. Khi giải bài toán động lực học, trục Ox thường được chọn
 A. vuông góc với hướng chuyển động của vật.
 *B. cùng hướng với chuyển động của vật (hay cùng hướng với lực kéo khi vật đứng yên).
 C. thẳng đứng hướng lên trong mọi trường hợp.
 D. ngược hướng chuyển động của vật.
+Lời giải: Thường chọn Ox cùng hướng chuyển động (hoặc cùng hướng lực kéo khi vật đứng yên).
 
 Câu 3. Một vật chuyển động trên mặt phẳng ngang, không chuyển động theo phương thẳng đứng Oy. Theo định luật 2 Newton, tổng các thành phần lực theo trục Oy
 A. bằng m.a.
 *B. bằng 0.
 C. bằng trọng lực.
 D. bằng lực ma sát.
+Lời giải: Theo Oy vật không chuyển động nên a_y = 0, tổng các thành phần lực theo Oy bằng 0.
 
 Câu 4. Một thùng hàng được đẩy bằng lực nằm ngang, trượt trên sàn nhà nằm ngang. Phản lực N của sàn lên thùng có độ lớn
 A. bằng lực đẩy.
 B. bằng lực ma sát.
 *C. bằng trọng lượng của thùng, N = mg.
 D. bằng 0.
+Lời giải: Theo phương đứng: N − mg = 0 nên N = mg.
 
 Câu 5. Một người đẩy thùng hàng 40 kg trượt trên sàn ngang bằng lực nằm ngang 160 N, hệ số ma sát trượt 0,25, lấy g = 10 m/s². Gia tốc của thùng là
 A. 4 m/s².
 *B. 1,5 m/s².
 C. 2,5 m/s².
 D. 6,5 m/s².
+Lời giải: N = mg; $a = \dfrac{F - \mu mg}{m} = \dfrac{160 - 0{,}25 \cdot 40 \cdot 10}{40} = 1{,}5$ m/s².
 
 Câu 6. Kéo một thùng gỗ 35 kg trượt đều trên sàn ngang bằng dây nằm ngang, hệ số ma sát trượt 0,3, lấy g = 10 m/s². Lực kéo có độ lớn
 A. 350 N.
 *B. 105 N.
 C. 35 N.
 D. 10,5 N.
+Lời giải: Trượt đều: F = μmg = 0,3 × 35 × 10 = 105 N.
 
 Câu 7. Kéo một vật khối lượng m trên sàn ngang bằng lực nằm ngang F, hệ số ma sát trượt μ, vật có gia tốc a. Hệ thức đúng là
 A. $F = m(a - \mu g)$.
 *B. $F = m(a + \mu g)$.
 C. $F = ma$.
 D. $F = \mu m g - ma$.
+Lời giải: F − μmg = ma nên F = m(a + μg).
 
 Câu 8. Một vật được thả trượt không vận tốc đầu trên mặt phẳng nghiêng góc 30° so với phương ngang, bỏ qua ma sát, lấy g = 10 m/s². Gia tốc của vật là
 A. 10 m/s².
 B. 8,7 m/s².
 *C. 5 m/s².
 D. 2,5 m/s².
+Lời giải: Không ma sát: $a = g\sin\alpha = 10 \cdot 0{,}5 = 5$ m/s².
 
 Câu 9. Một vật khối lượng m nằm trên mặt phẳng nghiêng góc α so với phương ngang. Phản lực N của mặt phẳng nghiêng lên vật có độ lớn
 A. mg.
 B. mg.sinα.
 *C. mg.cosα.
 D. mg.tanα.
+Lời giải: Theo phương vuông góc mặt nghiêng: $N = mg\cos\alpha$.
 
 Câu 10. Một vật trượt xuống trên mặt phẳng nghiêng góc α có hệ số ma sát trượt μ. Gia tốc của vật là
 *A. $a = g(\sin\alpha - \mu\cos\alpha)$.
 B. $a = g(\sin\alpha + \mu\cos\alpha)$.
 C. $a = g(\cos\alpha - \mu\sin\alpha)$.
 D. $a = \mu g$.
+Lời giải: $mg\sin\alpha - \mu mg\cos\alpha = ma$ nên $a = g(\sin\alpha - \mu\cos\alpha)$.
 
 Câu 11. Một hộp được thả trượt xuống mặt phẳng nghiêng có sinα = 0,6 và cosα = 0,8; hệ số ma sát trượt 0,25; lấy g = 10 m/s². Gia tốc của hộp là
 A. 6 m/s².
 B. 8 m/s².
 C. 2 m/s².
 *D. 4 m/s².
+Lời giải: $a = g(\sin\alpha - \mu\cos\alpha) = 10(0{,}6 - 0{,}25 \cdot 0{,}8) = 4$ m/s².
 
 Câu 12. Một hộp trượt từ trạng thái nghỉ, nhanh dần đều với gia tốc 4 m/s² dọc theo tấm gỗ nghiêng dài 2 m. Thời gian hộp trượt hết tấm gỗ là
 A. 0,5 s.
 *B. 1 s.
 C. 2 s.
 D. 4 s.
+Lời giải: $t = \sqrt{\dfrac{2s}{a}} = \sqrt{\dfrac{2 \cdot 2}{4}} = 1$ s.
 
 Câu 13. Hai vật khối lượng 2 kg và 3 kg nối với nhau bằng sợi dây không dãn, đặt trên mặt ngang nhẵn (bỏ qua ma sát). Kéo vật 2 kg bằng lực nằm ngang 10 N theo hướng từ vật 3 kg sang vật 2 kg. Gia tốc của hệ là
 A. 5 m/s².
 B. 3,3 m/s².
 *C. 2 m/s².
 D. 10 m/s².
+Lời giải: Coi hai vật là một hệ: $a = \dfrac{F}{m_1 + m_2} = \dfrac{10}{5} = 2$ m/s².
 
 Câu 14. Kéo một thùng bằng sợi dây hợp với phương ngang góc α (chếch lên trên), lực kéo có độ lớn F. Thành phần của lực kéo theo phương ngang là
 A. F.sinα.
 *B. F.cosα.
 C. F.tanα.
 D. F.
+Lời giải: Thành phần ngang của lực kéo: F cos α.
 
 Câu 15. Kéo một thùng trên sàn ngang bằng dây chếch lên trên góc α so với phương ngang. So với khi kéo bằng dây nằm ngang, phản lực của sàn lên thùng
 *A. nhỏ hơn, vì thành phần thẳng đứng của lực kéo hướng lên.
 B. lớn hơn.
 C. bằng nhau.
 D. bằng 0.
+Lời giải: Theo phương đứng: $N = mg - F\sin\alpha$, nhỏ hơn mg.
 
 Câu 16. Đẩy thùng 40 kg trên sàn ngang bằng lực nằm ngang 200 N, thùng trượt với gia tốc 2 m/s²; lấy g = 10 m/s². Hệ số ma sát trượt giữa thùng và sàn là
 A. 0,5.
 B. 0,2.
 *C. 0,3.
 D. 0,4.
+Lời giải: 200 − μ·400 = 40 × 2 nên μ = 120 : 400 = 0,3.
 
 Câu 17. Một ô tô khối lượng 1 000 kg đang chạy với tốc độ 20 m/s thì hãm phanh, tổng lực hãm không đổi có độ lớn 5 000 N. Quãng đường ô tô đi được từ lúc hãm đến khi dừng là
 A. 20 m.
 *B. 40 m.
 C. 80 m.
 D. 4 m.
+Lời giải: $a = -\dfrac{5\,000}{1\,000} = -5$ m/s²; $s = \dfrac{0 - 20^2}{2 \cdot (-5)} = 40$ m.
 
 Câu 18. Giải bài toán động lực học, ta tìm được gia tốc a < 0 (theo trục Ox đã chọn). Điều đó có nghĩa là
 A. bài giải sai.
 *B. gia tốc ngược chiều với trục Ox.
 C. vật đứng yên.
 D. vật chuyển động thẳng đều.
+Lời giải: a < 0 nghĩa là gia tốc ngược chiều trục Ox đã chọn.
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một người đẩy thùng hàng khối lượng 50 kg trượt trên sàn nhà nằm ngang bằng lực đẩy nằm ngang 180 N. Hệ số ma sát trượt giữa thùng và sàn là 0,25. Lấy g = 10 m/s².
@@ -143,9 +161,11 @@ Lời giải: N = 100 − 50 . 0,6 = 70 N; Fms = 14 N; a = (40 − 14) : 10 = 2,
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Đẩy một thùng 20 kg trên sàn ngang bằng lực nằm ngang 100 N, hệ số ma sát trượt 0,3; lấy g = 10 m/s². Gia tốc của thùng là bao nhiêu m/s²?
 Đáp án: 2
+Lời giải: N = mg; $a = \dfrac{F - \mu mg}{m} = \dfrac{100 - 0{,}3 \cdot 20 \cdot 10}{20} = 2$ m/s².
 
 Câu 2. Kéo một thùng 25 kg trượt thẳng đều trên sàn ngang bằng lực nằm ngang, hệ số ma sát trượt 0,4; lấy g = 10 m/s². Lực kéo là bao nhiêu niutơn?
 Đáp án: 100
+Lời giải: Trượt đều: F = μmg = 0,4 × 25 × 10 = 100 N.
 
 Câu 3. Kéo một thùng 30 kg trên sàn ngang bằng lực nằm ngang để thùng trượt với gia tốc 0,5 m/s²; hệ số ma sát trượt 0,2; lấy g = 10 m/s². Lực kéo là bao nhiêu niutơn?
 Đáp án: 75
@@ -157,6 +177,7 @@ Lời giải: a = 5 m/s²; $v = \sqrt{2.5.10} = 10$ m/s.
 
 Câu 5. Một vật trượt xuống mặt phẳng nghiêng có sinα = 0,6 và cosα = 0,8, hệ số ma sát trượt 0,375; lấy g = 10 m/s². Gia tốc của vật là bao nhiêu m/s²?
 Đáp án: 3
+Lời giải: $a = g(\sin\alpha - \mu\cos\alpha) = 10(0{,}6 - 0{,}375 \cdot 0{,}8) = 3$ m/s².
 
 Câu 6. Hai vật 1 kg và 2 kg nối với nhau bằng sợi dây nhẹ không dãn trên mặt ngang nhẵn. Kéo vật 1 kg bằng lực nằm ngang 6 N (vật 2 kg đi sau). Lực căng của dây nối là bao nhiêu niutơn?
 Đáp án: 4
