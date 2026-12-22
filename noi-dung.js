@@ -973,9 +973,16 @@ const DE_DINH_KI = [
     { so: "1", ma: "r7712p" }, { so: "2", ma: "hkbhnq" }, { so: "3", ma: "cc4ck3" }, { so: "4", ma: "rdzngm" }, { so: "5", ma: "tf1wkq" },
     { so: "6", ma: "rdkhbx" }, { so: "7", ma: "zwkmg5" }, { so: "8", ma: "zoyui2" }, { so: "9", ma: "o5mytm" }, { so: "10", ma: "5em9yy" },
   ] },
+  { mon: "Vật lý", lop: "10", ten: "Đề thi thử giữa học kì 1 của các trường", nam: "2026 – 2027", ghiChu: "50 phút mỗi đề; đề TTLT có phần tự luận", de: [
+    { so: "TTLT ĐHSP Hà Nội mã 01", ma: "xkslqa" }, { so: "TTLT ĐHSP Hà Nội mã 02", ma: "lkkf4n" }, { so: "TTLT ĐHSP Hà Nội mã 03", ma: "9bzxl4" },
+    { so: "TTLT ĐHSP Hà Nội mã 04", ma: "rvgo9p" }, { so: "kiểm tra 2K11 số 19", ma: "bkkrme" },
+  ] },
   { mon: "Vật lý", lop: "11", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề", de: [
     { so: "1", ma: "yos0g8" }, { so: "2", ma: "eo7bzi" }, { so: "3", ma: "yj5b2q" }, { so: "4", ma: "xeavjr" }, { so: "5", ma: "0ishma" },
     { so: "6", ma: "xnrftl" }, { so: "7", ma: "3em4cw" }, { so: "8", ma: "sgqoji" }, { so: "9", ma: "sxucjb" }, { so: "10", ma: "dlk0yk" },
+  ] },
+  { mon: "Vật lý", lop: "11", ten: "Đề thi thử giữa học kì 1 của các trường", nam: "2026 – 2027", ghiChu: "50 phút mỗi đề; có phần tự luận", de: [
+    { so: "Thực hành Sư phạm Cần Thơ", ma: "m5kagc" }, { so: "Chuyên Lý Tự Trọng Cần Thơ", ma: "d9w6cq" }, { so: "Phan Châu Trinh Đà Nẵng", ma: "lxidty" },
   ] },
   { mon: "Vật lý", lop: "12", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề (đề 11 và 12: 40 phút)", de: [
     { so: "11", ma: "ulqad1" }, { so: "12", ma: "lkjnht" }, { so: "13", ma: "kwlbqr" }, { so: "14", ma: "rkktmj" }, { so: "15", ma: "ok68gn" },
