@@ -6,7 +6,7 @@ Câu 1. Đơn vị đo áp suất là
 *A. Pa.
 B. N / m.
 C. kg.m.
-*A. m.
+D. m.
 Lời giải: **Chọn A**
 
 Câu 2. Phân tử khí lí tưởng có

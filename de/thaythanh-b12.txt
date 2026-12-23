@@ -1,0 +1,221 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B12
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo thuyết động học phân tử chất khí, với mô hình khí lí tưởng chuyển động của các phân tử cá thể được mô tả bằng
+*A. cơ học Newton.
+B. cơ học tương đối.
+C. lý thuyết dao động.
+D. lý thuyết thống kê.
+Lời giải: Trong mô hình khí lí tưởng, từng phân tử cá thể được coi là chất điểm và tuân theo các định luật **cơ học Newton**. **Chọn A**
+
+Câu 2. Ta có thể dùng các định luật cơ học Newton đã học ở lớp 10 vào việc mô tả và xác định các định luật của chất khí lý tưởng vì Cơ học Newton học ở lớp 10
+*A. là cơ học chất điểm mà khí lí tưởng gồm tập hợp các phân tử là các chất điểm.
+B. xây dựng trên cơ sở khí lí tưởng gồm tập hợp các phân tử là các chất điểm.
+C. là cơ học chỉ đúng với các chất điểm của phân tử khí lí tưởng.
+D. là cơ học chất điểm ra đời trước khi xuất hiện khí lí tưởng ra đời.
+Lời giải: Cơ học Newton nghiên cứu chuyển động của các chất điểm, và trong mô hình khí lí tưởng, các phân tử khí được coi là các **chất điểm**. **Chọn A**
+
+Câu 3. Chọn câu sai? Sở dĩ chất khí gây áp suất lên thành bình là vì
+*A. Các phân tử khí trong thành bình chuyển động hoàn toàn có trật tự.
+B. Khi va chạm tới thành bình các phân tử khí bị phản xạ và truyền động lượng cho thành bình.
+C. Mỗi phân tử khí tác dụng lên thành bình một lực rất nhỏ, nhưng vô số phân tử khí cùng tác dụng lên thành bình sẽ gây ra một lực tác dụng đáng kể.
+D. Lực này tạo ra áp suất chất khí lên thành bình.
+Lời giải: Câu A sai vì các phân tử khí chuyển động **hỗn loạn không ngừng** (chuyển động nhiệt), không phải chuyển động có trật tự. **Chọn A**
+
+Câu 4. Chọn câu trả lời đầy đủ. Áp suất của chất khí tác dụng lên thành bình phụ thuộc vào
+A. thể tích của bình, khối lượng khí và nhiệt độ
+B. thể tích của bình, loại chất khí và nhiệt độ
+C. loại chất khí, khối lượng khí và nhiệt độ
+*D. thể tích của bình, số mol khí và nhiệt độ
+Lời giải: Theo phương trình trạng thái khí lí tưởng $p = \frac{nRT}{V}$, áp suất $p$ phụ thuộc vào số mol $n$, nhiệt độ $T$ và thể tích $V$. **Chọn D**
+
+Câu 5. Nếu một lượng khí được nhận nhiệt nhưng thể tích vẫn được giữ không đổi thì theo thuyết động học phân tử chất khí áp suất của chất khí này
+*A. sẽ tăng.
+B. sẽ giảm.
+C. vẫn không đổi.
+D. có thể tăng, hoặc giảm tùy từng loại khí.
+Lời giải: Quá trình đẳng tích ($V$ không đổi), khi nhận nhiệt thì nhiệt độ $T$ tăng, dẫn đến áp suất $p$ tăng ($p \sim T$). **Chọn A**
+
+Câu 6. Xét một khối khí chứa trong một bình kín có dung tích không đổi. Khi nhiệt độ tăng, áp suất khối khí trong bình tăng lên là do
+A. số lượng phân tử tăng nên số va chạm vào thành bình tăng lên.
+*B. các phân tử khí chuyển động nhanh hơn, va chạm vào thành bình mạnh hơn.
+C. các phân tử khí chuyển động chậm hơn, va chạm vào thành bình yếu hơn.
+D. khối lượng phân tử khí tăng nên va chạm với thành bình mạnh hơn.
+Lời giải: Nhiệt độ tăng làm tốc độ chuyển động nhiệt của các phân tử tăng $\rightarrow$ va chạm vào thành bình thường xuyên hơn và mạnh hơn. **Chọn B**
+
+Câu 7. Khi một lượng khí lí tưởng xác định dãn nở đẳng nhiệt thì mật độ phân tử khí sẽ
+A. tăng tỉ lệ nghịch với áp suất.
+*B. giảm tỉ lệ thuận với áp suất.
+C. không thay đổi.
+D. tăng, không tỉ lệ với áp suất.
+Lời giải: Mật độ $\mu = \frac{N}{V}$. Dãn nở đẳng nhiệt thì $V$ tăng $\rightarrow \mu$ giảm. Mặt khác theo định luật Boyle, $p \sim \frac{1}{V}$, do đó $\mu \sim p$ (mật độ giảm tỉ lệ thuận với áp suất giảm). **Chọn B**
+
+Câu 8. Khi nén đẳng nhiệt một lượng khí lí tưởng xác định thì mật độ phân tử khí sẽ
+A. tăng tỉ lệ nghịch với áp suất.
+B. giảm tỉ lệ thuận với áp suất.
+C. giảm tỉ lệ nghịch với áp suất.
+*D. tăng tỉ lệ thuận với áp suất.
+Lời giải: Nén đẳng nhiệt thì $V$ giảm $\rightarrow \mu = \frac{N}{V}$ tăng; đồng thời áp suất $p$ tăng tỉ lệ nghịch với $V$. Do đó, mật độ phân tử $\mu$ **tăng tỉ lệ thuận với áp suất**. **Chọn D**
+
+Câu 9. Công thức tính áp suất của một lượng khí lí tưởng là $p = \frac{1}{3}.\frac{N}{V}.m.\overline{v^{2}}$. Trong đó: N là số phân tử khí; V là thể tích của khối khí; $\overline{v^{2}}$ là giá trị trung bình của bình phương tốc độ chuyển động nhiệt của các phân tử khí. Đại lượng m trong công thức trên là khối lượng
+A. mol của phân tử khí.
+B. riêng của khối khí.
+C. của khối khí.
+*D. của một phân tử khí.
+Lời giải: Trong công thức động học chất khí $p = \frac{1}{3}\frac{N}{V}m\overline{v^{2}}$, $m$ là **khối lượng của một phân tử khí**.
+**Chọn D**
+
+Câu 10. Ở điều kiện thường, ở cùng nhiệt độ, các phân tử khí khác nhau trong không khí có
+A. động năng trung bình của chuyển động tịnh tiến khác nhau nhiều.
+*B. động năng trung bình của chuyển động tịnh tiến xấp xỉ nhau.
+C. có khối lượng bằng nhau.
+D. tốc độ chuyền động tịnh tiến giống nhau
+Lời giải: Động năng tịnh tiến trung bình $\overline{E_{d}} = \frac{3}{2}kT$ chỉ phụ thuộc vào nhiệt độ tuyệt đối $T$, không phụ thuộc vào loại khí. Ở cùng nhiệt độ, các phân tử có $\overline{E_{d}}$ như nhau. **Chọn B**
+
+Câu 11. Phát biểu nào dưới đây không phù hợp với bản chất của mối quan hệ giữa động năng trung bình của phân tử khí và nhiệt độ khối khí?
+A. Động năng trung bình của các phân tử khí tỉ lệ thuận với nhiệt độ tuyệt đối.
+B. Động năng trung bình của các phân tử khí càng lớn thì nhiệt độ của khí càng cao.
+*C. Nhiệt độ tuyệt đối của khí tỉ lệ thuận với bình phương động năng trung bình của các phân tử khí.
+D. Nhiệt độ tuyệt đối của khí tỉ lệ thuận với động năng trung bình của các phân tử khí.
+Lời giải: Ta có $T = \frac{2}{3k}\overline{E_{d}}$ nên nhiệt độ tuyệt đối $T$ tỉ lệ bậc nhất (tỉ lệ thuận) với $\overline{E_{d}}$, phát biểu "tỉ lệ thuận với bình phương" là sai. **Chọn C**
+
+Câu 12. Khi một khối khí được cung cấp nhiệt trong một bình kín, áp suất trong bình tăng lên. Điều nào sau đây mô tả đúng nhất lý do việc gia tăng áp suất?
+A. Động năng trung bình của các phân tử khí giảm.
+B. Thế năng của khối khí tăng.
+*C. Động năng trung bình của các phân tử khí tăng.
+D. Thế năng của khối khí giảm.
+Lời giải: Cung cấp nhiệt làm nhiệt độ khối khí tăng, dẫn tới **động năng trung bình của các phân tử khí tăng** ($\overline{E_{d}} \sim T$), làm tăng lực va chạm lên thành bình. **Chọn C**
+
+Câu 13. Xét mô hình khí lí tưởng. Dạng đồ thị sự phụ thuộc của động năng tịnh tiến trung bình của phân tử khí theo nhiệt độ tuyệt đối là
+A. đường tròn.
+B. đuờng thẳng có đường kéo dài không qua gốc tọa độ.
+*C. đường thẳng có đường kéo dài qua gốc tọa độ.
+D. đường gấp khúc.
+Lời giải: Do $\overline{E_{d}} = \frac{3}{2}kT$, đây là hàm số bậc nhất dạng $y = ax$, đồ thị biểu diễn là một **đường thẳng có đường kéo dài đi qua gốc tọa độ**. **Chọn C**
+
+Câu 14. Đối với một lượng khí lí tưởng xác định, phát biểu nào sau đây đúng?
+*A. Khi áp suất tăng và thể tích tăng thì động năng trung bình của các phân tử phải tăng.
+B. Khi áp suất giảm và thể tích giảm thì động năng trung bình của các phân tử phải tăng.
+C. Khi áp suất giảm và thể tích tăng thì động năng trung bình của các phân tử phải tăng.
+D. Khi áp suất tăng và thể tích giảm thì động năng trung bình của các phân tử phải tăng.
+Lời giải: Ta có $\overline{E_{d}} \sim T \sim pV$. Do đó khi cả $p$ và $V$ đều tăng thì tích $pV$ tăng, tức $T$ tăng $\rightarrow \overline{E_{d}}$ chắc chắn phải tăng. **Chọn A**
+
+Câu 15. Để tăng động năng chuyển động nhiệt trung bình của các phân tử chất khí trong một ống xi lanh, ta làm cách sau:
+A. Cho ống xi lanh chuyển động nhanh hơn.
+B. Dãn đẳng nhiệt khối khí trong ống xi lanh. MAID
+*C. Dãn đẳng áp khối khí trong xi lanh.
+D. Cho ống xi lanh tiếp xúc với vật có nhiệt độ thấp hơn như cho vào cốc nước lạnh.
+Lời giải: Để tăng $\overline{E_{d}}$, cần làm tăng nhiệt độ $T$. Quá trình dãn đẳng áp có $V$ tăng, vì $\frac{V}{T} = \text{const}$ nên $T$ phải tăng. **Chọn C**
+
+Câu 16. Trong hệ SI, hằng số Boltzmann có giá trị
+*A. $k = \frac{R}{N_{A}} = \frac{8,31\text{ }J.{mol}^{- 1}.K^{- 1}}{6,02.10^{23}{\text{ }mol}^{- 1}} = 1,38.10^{- 23}\text{ }J/K$
+B. $k = \frac{N_{A}}{R} = \frac{8,31{\text{ }J.mol}^{- 1}.K^{- 1}}{6,02.10^{23}{\text{ }mol}^{- 1}} = 1,38{\text{ }J}^{- 1}K$
+C. $k = \frac{N_{A}}{R} = \frac{6,02.10^{23}{\text{ }mol}^{- 1}}{8,31\text{ }J.{mol}^{- 1}.K^{- 1}} = 0,72.10^{23}{\text{ }J}^{- 1}K$
+D. không tính được nếu không biết cấu tạo của phân tử khí.
+Lời giải: $k = \frac{R}{N_{A}} = \frac{8,31}{6,02 \times 10^{23}} \approx 1,38.10^{- 23}\text{~J/K}$. **Chọn A**
+
+Câu 17. Xét một khối khí lí tưởng có nhiệt độ $T$, có động năng chuyển động tịnh tiến trung bình phân tử ${\bar{E}}_{d}$; hằng số khí lí tưởng R; hằng số Boltzmann k; Số Avogdro $N_{A}$. Xét các công thức: ${\bar{E}}_{d} = \frac{2}{3}kT\ (1);{\bar{E}}_{d} = \frac{2}{3}\frac{R}{N_{A}}T$ (2); $T = \frac{2}{3k}{\bar{E}}_{d}$ (3). Công thức nào vừa thể hiện mối quan hệ toán học vừa thể hiện mối quan hệ vật lí giữa đại lượng nhiệt độ tuyệt đối của chất khí và động năng trung bình của các phân tử khí?
+A. Chỉ (1).
+B. chỉ (2).
+*C. chỉ (3).
+D. $Cả(1),(2),(3)$.
+Lời giải: Về mặt vật lí, nhiệt độ đo mức độ chuyển động nhiệt của phân tử, tức nhiệt độ được xác định thông qua động năng tịnh tiến trung bình: $T = \frac{2}{3k}\overline{E_{d}}$. **Chọn C**
+
+Câu 18. Tốc độ căn quân phương của phân tử của khối khí là $400\text{ }m/s$. Nếu một nửa lượng khí thoát và nhiệt độ của phần khí còn lại không đổi thì tốc độ căn quân phương của phân tử của phần khí còn lại là
+A. $800\text{ }m/s$.
+*B. $400\text{ }m/s$.
+C. $400\sqrt{2}\text{ }m/s$.
+D. $200\text{ }m/s$.
+Lời giải: Tốc độ căn quân phương $v_{rms} = \sqrt{\frac{3RT}{M}}$ chỉ phụ thuộc vào bản chất chất khí ($M$) và nhiệt độ ($T$). Do nhiệt độ không đổi và cùng một loại khí nên tốc độ căn quân phương vẫn bằng $400\text{~m/s}$.
+**Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Giả sử khối khí có trong bình có dạng hình lập phương. Để thiết lập biểu thức tính áp suất khối khí tác dụng lên thành bình, người ta đã áp dụng các kiến thức về động lực học cho bài toán va chạm của phân tử khí với thành bình. Những nhận định sau đây là đúng hay sai?
+a) Các phân tử khí chuyển động không có phương ưu tiên, số phân tử đến va chạm với các mặt của thành bình trong mỗi giây là như nhau. Động lượng của phân tử khí thay đổi trong khoảng thời gian va chạm với thành bình và với các phân tử khí khác. (Đ)
+b) Lực gây ra thay đổi động lượng của phân tử khí là lực do phân tử khí tác dụng lên thành bình. (S)
+c) Trong khoảng thời gian va chạm với thành bình, động lượng của phân tử khí thay đổi một lượng bằng tích khối lượng phân tử và tốc độ trung bình của nó. (S)
+d) Va chạm của phân tử khí với thành bình là hoàn toàn đàn hồi. Giữa hai va chạm liên tiếp, phân tử khí chuyển động thẳng đều. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: lực do thành bình tác dụng lên phân tử khí
+c) Sai: 
+d) Đúng: 
+Hình: de/hinh/thaythanh-b12-h7.png
+
+Câu 2. Một nhóm học sinh nhận định rằng áp suất chất khí tăng khi mật độ phân tử khí tăng trong điều kiện nhiệt độ thay đổi không đáng kể. Để kiểm tra nhận định đó nhóm học sinh đã tiến hành thí nghiệm với các dụng cụ sau (Hình a):
++ Một bình thủy tinh khô có nút vừa khít để khí không thể lọt qua.
++ Một lọ chứa ete gắn kim có kích thước phù hợp.
++ Một bình thông nhau (ống chữ U) có kích thước nhỏ, chứa nước màu vừa đủ được giữ cố định trên giá.
++ Một ống cao su mềm kích thước hợp lí nối thông khí trong bình thủy tinh với ống chữ U, một nhánh ống chữ U nối thông khí quyển.
+Hình: de/hinh/thaythanh-b12-h2.png
+Hình: de/hinh/thaythanh-b12-h3.png
+a) Ban đầu, mực nước ở hai nhánh của ống chữ U bằng nhau chứng tỏ áp suất khí bên trong bình bằng áp suất khí quyển. (Đ)
+b) Theo nhận định trên, nếu mật độ phân tử khí trong bình tăng thì mực nước bên nhánh thông khí quyển sẽ hạ xuống. (S)
+c) Nhóm học sinh dùng lọ chứa ete xuyên qua nút bình thủy tinh, bóp nhẹ nhỏ lượng vừa đủ ete vào bình (Hình b). Ete hóa hơi làm tăng mật độ khí trong bình. (Đ)
+d) Xem nhiệt độ và thể tích khí trong bình không thay đổi. Quan sát hiện tượng thí nghiệm thấy mực nước bên nhánh thông khí quyển dâng lên. Thí nghiệm trên đã minh họa được nhận định của nhóm học sinh là đúng. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: Khí trong bình thuỷ tinh tăng lên → áp suất sẽ đẩy xuống → Mực nước bên nhánh thông khí quyển sẽ dâng lên
+c) Đúng: 
+d) Đúng: 
+
+Câu 3. Có ba bình kín giống nhau, mỗi bình đều chứa 2 g chất khí ở cùng nhiệt độ. Bình 1 chứa khí oxygen $\left( O_{2} \right)$, bình 2 chứa khí carbon dioxide (${CO}_{2}$), bình 3 chứa khí hydrogen $\left( H_{2} \right)$ như hình bên.
+Hình: de/hinh/thaythanh-b12-h4.png
+a) Các phân tử khí trong ba bình luôn chuyển động không ngừng. (Đ)
+b) Mật độ phân tử khí ở bình 3 nhỏ nhất. (S)
+c) Áp suất khí trong bình 2 là lớn nhất. (S)
+d) Động năng tịnh tiến trung bình của phân tử khí trong ba bình là như nhau. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: 
+là bình 2
+c) Sai: 
+là bình 3
+d) Đúng: 
+Hình: de/hinh/thaythanh-b12-h8.png
+Hình: de/hinh/thaythanh-b12-h9.png
+Hình: de/hinh/thaythanh-b12-h10.png
+
+Câu 4. Hình vẽ là đồ thị biểu diễn sự thay đổi áp suất p theo nhiệt độ T của một khối khí lí tưởng. Khối khí này bắt đầu từ trạng thái A, sang trạng thái B, rồi chuyển sang trạng thái C. Phát biểu đúng là
+Hình: de/hinh/thaythanh-b12-h5.png
+a) Thể tích của khí ở trạng thái A nhỏ hơn so với ở trạng thái B (S)
+b) Thể tích của khí ở trạng thái A nhỏ hơn so với ở trạng thái C (Đ)
+c) Động năng trung bình của các phân tử khí ở trạng thái A lớn hơn so với ở trạng thái B (S)
+d) Động năng trung bình của các phân tử khí ở trạng thái A lớn hơn so với ở trạng thái C (S)
+Lời giải: AB là đẳng tích $\text{⇒}V_{A} = V_{B}\text{⇒}$ **a) Sai**
+BC là đẳng nhiệt $\text{⇒}pV = const$ mà $p_{B} > p_{C}\text{⇒}V_{B} < V_{C}\text{⇒}V_{A} < V_{C}\text{⇒}$ **b) Đúng**
+$T_{A} < T_{B} = T_{C}\text{⇒}W_{đA} < W_{đB} = W_{đC}\text{⇒}$ **c) Sai; d) Sai**
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một chất khí có tốc độ căn quân phương phân tử là $1760\text{ }m/s$ ở $0^{o}C.$ Tốc độ căn quân phương phân tử của chất khí này ở $27^{\circ}C$ là bao nhiêu $m/s$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 1845
+Lời giải: Trả lời ngắn: 1845
+Hình: de/hinh/thaythanh-b12-h11.png
+
+Câu 2. Một bình kín dung tích 1,8 lít chứa $0,5\text{ }g$ khí lí tưởng với tốc độ căn quân phương của phân tử khí là $160\text{ }m/s$. Áp suất của khí trong bình là bao nhiêu Pa (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 2370
+Lời giải: Trả lời ngắn: 2370
+Hình: de/hinh/thaythanh-b12-h12.png
+Hình: de/hinh/thaythanh-b12-h13.png
+
+Câu 3. Khối lượng mol của khí helium và khí hydrogen lần lượt là $4\text{ }g/mol$ và $2\text{ }g/mol$. Khí helium ở nhiệt độ $t\left( \ ^{\circ}C \right)$ và khí hydrogen ở nhiệt độ $20^{\circ}C$ có cùng tốc độ căn quân phương của phân tử. Giá trị của t là bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 313
+Lời giải: Trả lời ngắn: 313
+Hình: de/hinh/thaythanh-b12-h14.png
+
+Câu 4. Một buồng cách nhiệt chia thành hai nửa bằng nhau. Nửa trái chứa khí lý tưởng ở nhiệt độ 300 K. Nửa phải là chân không. Một lỗ nhỏ được mở giữa 2 nửa để khí đi qua đó cho đến khi hệ cân bằng. Nhiệt không trao đổi với các vách buồng tìm nhiệt độ cuối cùng của hệ theo đơn vị kelvin?
+Đáp án: 300
+Lời giải: Nội năng bảo toàn ⇒ nhiệt độ không đổi
+Trả lời ngắn: 300
+Nội dung câu 5 và 6: Hình vẽ bên dưới là đồ thị biểu diễn 4 quá trình biến đổi 4 trạng thái của một lượng khí lí tưởng xác định. Biết ở trạng thái (1) khí có nhiệt độ là 580 K và khối lượng mol là 29 gam/mol.
+Hình: de/hinh/thaythanh-b12-h6.png
+
+Câu 5. Động năng tịnh tiến trung bình của các phân tử khí ở trạng thái (3) bằng $x.10^{- 20}$ J. Hãy xác định $x$ (làm tròn kết quả đến hàng phần mười)?
+Đáp án: 1,2
+Lời giải: Trả lời ngắn: 1,2
+Hình: de/hinh/thaythanh-b12-h15.png
+Hình: de/hinh/thaythanh-b12-h16.png
+
+Câu 6. Trong bốn trạng thái cho trong hình vẽ thì trạng thái có tốc độ căn quân phương lớn nhất bằng bao nhiêu m/s (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 999
+Lời giải: Trả lời ngắn: 999
+Hình: de/hinh/thaythanh-b12-h17.png
+Hình: de/hinh/thaythanh-b12-h18.png
