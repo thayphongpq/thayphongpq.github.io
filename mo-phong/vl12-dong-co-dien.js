@@ -130,7 +130,7 @@
       nhanChu(c, [0, yN + 4.5, 0], chieuB > 0 ? "Cực Bắc (N) của nam châm" : "Cực Nam (S) của nam châm", chieuB > 0 ? "Magnet north pole (N)" : "Magnet south pole (S)");
       nhanChu(c, [0, -yN - 4, 0], chieuB > 0 ? "Cực Nam (S)" : "Cực Bắc (N)", chieuB > 0 ? "South pole (S)" : "North pole (N)");
       nhanChu(c, [5.5, -R - 1.5, 0], "Khung dây (rôto)", "Coil (rotor)", "#8a4b12");
-      nhanChu(c, [xGop, -1.8, 2], "Cổ góp", "Commutator", "#8a4b12");
+      nhanChu(c, [xGop + 1, -3.6, 0], "Cổ góp", "Commutator", "#8a4b12");
       nhanChu(c, [xChoi, yChoi + 2.8, 0], "Chổi quét", "Brush");
       nhanChu(c, [xPin, -4, 0], "Nguồn điện", "Power supply");
       nhanChu(c, [9, 1.5, 0], "Trục quay", "Shaft");
