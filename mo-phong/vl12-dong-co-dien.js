@@ -8,7 +8,7 @@
   const W = 640, H = 420, L = 0.10, WK = 0.08, J = 2e-4, C = 4e-3, R = 4;
   const cv = $("cv");
   let ctx = MP.ve(cv, W, H);
-  const cam = BC.mayQuay(cv, { cx: 330, cy: 215, k: 13, yaw: 0.55, pitch: 0.32, f: 90 });
+  const cam = BC.mayQuay(cv, { cx: 350, cy: 210, k: 9.5, yaw: 0.55, pitch: 0.3, f: 90 });
   cam.tuXoay = false;
   let th = 0.3, om = 0, chay = false, chieuI = 1, chieuB = 1, tach = 0, tachDich = 0;
   const f = function (q, n) { const r = MP.so(q, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
@@ -62,7 +62,7 @@
     if (th > Math.PI * 2) th -= Math.PI * 2; if (th < 0) th += Math.PI * 2;
 
     MP.nen(c, W, H);
-    const e = tach, yN = 7.5 + 7 * e, xGop = -8 - 6 * e, xChoi = xGop, yChoi = 2.2 + 3 * e, xPin = -19 - 4 * e;
+    const e = tach, yN = 7.5 + 7 * e, xGop = -8 - 6 * e, xChoi = xGop, yChoi = 2.2 + 3 * e, xPin = -18 - 3 * e;
     const nCuc = chieuB > 0 ? ["#c8441b", "#e0623a"] : ["#2a5d8f", "#3f78ad"], sCuc = chieuB > 0 ? ["#2a5d8f", "#3f78ad"] : ["#c8441b", "#e0623a"];
     // nam châm: cực trên và dưới
     hop(-6, 6, yN, yN + 3, -4, 4, nCuc);
