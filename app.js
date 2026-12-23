@@ -743,8 +743,8 @@
   }
   function deAzotaHTML() {
     if (!dsAzota.length) return "";
-    return '<p class="de-azota__gt">Đề mở trên Azota. Bấm <b>Bắt đầu thi</b>, ghi họ tên kèm lớp (ví dụ: Nguyễn Văn A - 12A1) rồi làm bài; không cần tài khoản. ' +
-      "Nộp bài xong xem được điểm, đáp án và lời giải.</p>" +
+    return '<p class="de-azota__gt">Đề có dấu <b>›</b> làm ngay trên trang này: ghi họ tên và lớp rồi bấm <b>Bắt đầu làm bài</b>. Nộp bài xong xem được điểm, đáp án và gợi ý từng bước. ' +
+      "Đề có dấu <b>↗</b> mở trên Azota (không cần tài khoản).</p>" +
       '<div class="muc-luc">' + AZ.nhom.map(function (n) {
         return '<button type="button" class="chip" data-cuon="' + esc(n.id) + '">' + esc(n.ten) + "</button>";
       }).join("") + "</div>" + AZ.nhom.map(nhomAzota).join("");
