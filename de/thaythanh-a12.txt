@@ -1,0 +1,213 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A12
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị nào sau đây có thể là đơn vị của áp suất:
+*A. kg/(m.s$^{2}$)
+B. m.s$^{2}$/kg
+C. kg.m/s$^{2}$
+D. $s$$^{2}$/(kg.m)
+Lời giải: $p = \frac{F}{S} = \frac{ma}{S}$ có đơn vị $\frac{\text{kg} \cdot \text{m/s}^{2}}{\text{m}^{2}} = \text{kg}/\left( \text{m}.\text{s}^{2} \right)$. **Chọn A**
+
+Câu 2. Xét một khối khí lí tưởng, áp suất khí tác dụng lên thành bình là?
+A. $p = \frac{1}{3}\mu m{\bar{v}}^{2}$
+*B. $p = \frac{1}{3}\mu m\overline{v^{2}}$
+C. $p = \frac{2}{3}\mu m{\bar{v}}^{2}$
+D. $p = \frac{2}{3}\mu m\overline{v^{2}}$
+Lời giải: Theo thuyết động học phân tử, áp suất khí lí tưởng là $p = \frac{1}{3}\mu m\overline{v^{2}}$ (trong đó $\overline{v^{2}}$ là trung bình của bình phương tốc độ). **Chọn B**
+
+Câu 3. Chuyển động Brown là chuyển động của các hạt nhỏ trong các môi trường
+*A. Khí và lỏng.
+B. Lỏng và rắn.
+C. Rắn, lỏng và khí.
+D. Rắn và khí.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn của các hạt nhỏ lơ lửng trong môi trường chất lưu (**chất lỏng và chất khí**). **Chọn A**
+
+Câu 4. Một lượng khí lí tưởng xác định khi nhiệt độ tăng thì đại lượng nào sau đây cũng tăng?
+A. thế năng phân tử khí.
+B. áp suất khí.
+*C. nội năng khí.
+D. thể tích khí.
+Lời giải: Khí lí tưởng bỏ qua thế năng tương tác, nội năng phụ thuộc trực tiếp vào nhiệt độ $(U \sim T)$, do đó khi $T$ tăng thì nội năng luôn tăng. **Chọn C**
+
+Câu 5. Quá trình mà hơi nước trong không khí chuyển thành các giọt sương vào ban đêm là quá trình
+A. hóa hơi.
+B. nóng chảy.
+*C. ngưng tụ.
+D. đông đặc.
+Lời giải: Hơi nước (chất khí) chuyển thành các giọt sương (chất lỏng) là quá trình **ngưng tụ**. **Chọn C**
+
+Câu 6. Giả định nào sau đây là của khí lí tưởng?
+A. Chỉ xét đến lực hút phân tử.
+B. Chỉ xét đến lực đẩy phân tử.
+C. Xét cả lực hút và lực đẩy phân tử.
+*D. Coi các phân tử khí là chất điểm.
+Lời giải: Mô hình khí lí tưởng coi các phân tử khí là các **chất điểm** và chỉ tương tác khi va chạm.
+**Chọn D**
+
+Câu 7. Hằng số Boltzmann có kí hiệu và giá trị là?
+*A. $k = \frac{R}{N_{A}} \approx 1,{38.10}^{- 23}\frac{J}{K}$
+B. $k = \frac{R}{N_{A}} \approx 1,{38.10}^{23}\frac{J}{K}$
+C. $k = \frac{N_{A}}{R} \approx 1,{38.10}^{- 23}\frac{J}{K}$
+D. $k = \frac{R}{N_{A}} \approx 1,{38.10}^{- 23}\frac{K}{J}$
+Lời giải: Hằng số Boltzmann: $k = \frac{R}{N_{A}} \approx 1,38 \cdot 10^{- 23}\text{~J/K}$. **Chọn A**
+
+Câu 8. Phương pháp sản xuất nào sau đây là một ứng dụng của sự bay hơi?
+A. Đốt nhiên liệu cung cấp nhiệt.
+*B. Làm muối bằng nước biển.
+C. Làm nước đá từ nước lỏng.
+D. Đúc chảy đồng
+Lời giải: Làm muối dựa trên sự bay hơi của nước biển dưới tác dụng của nhiệt và gió. **Chọn B**
+
+Câu 9. Đệm hơi cứu nạn sử dụng tính chất nào của chất khí để giảm thiểu sức va chạm?
+A. Có khối lượng riêng nhỏ.
+B. Khi nhiệt độ tăng thì áp suất tăng.
+*C. Dễ bị nén.
+D. Dẫn nhiệt tốt.
+Lời giải: Chất khí **dễ bị nén**, giúp hấp thụ xung lực khi va chạm để giảm chấn. **Chọn C**
+
+Câu 10. Đưa cốc nước lạnh ra ngoài trời thì thấy xuất hiện một lớp nước bám ngoài thành cốc. Đó là hiện tượng:
+A. Nóng chảy
+B. Sôi.
+C. Bay hơi.
+*D. Ngưng tụ
+Lời giải: Hơi nước trong không khí gặp thành cốc lạnh bị ngưng tụ thành nước lỏng. **Chọn D**
+
+Câu 11. Công thức nào sau đây mô tả đúng biểu thức tính động năng tịnh tiến trung bình của phân tử khí lí tưởng
+*A. $W_{t} = \frac{3}{2}kT$
+B. $W_{t} = \frac{2}{3}kT$
+C. $W_{t} = \frac{1}{2}kT$
+D. $W_{t} = 2kT$
+Lời giải: Động năng tịnh tiến trung bình của phân tử khí lí tưởng: ${\overline{W}}_{đ} = \frac{3}{2}kT$**. Chọn A**
+
+Câu 12. Một lượng khí lí tưởng có N phân tử, thể tích V và áp suất p. Động năng tịnh tiến trung bình của phân tử khí là
+A. $\frac{2pV}{3N}$.
+*B. $\frac{3pV}{2N}$.
+C. $\frac{3pV}{N}$.
+D. $\frac{pV}{2N}$.
+Lời giải: Ta có $p = \frac{2}{3}\frac{N}{V}{\overline{W}}_{đ} \Rightarrow {\overline{W}}_{đ} = \frac{3pV}{2N}$. **Chọn B**
+
+Câu 13. Gọi p, V và T lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Charles?
+A. VT = hằng số.
+*B. V/T = hằng số.
+C. p/T = hằng số.
+D. pV = hằng số.
+Lời giải: Định luật Charles cho quá trình đẳng áp: $\frac{V}{T} = \text{hằng~số}$. **Chọn B**
+
+Câu 14. Một chất lỏng có khối lượng m, nhiệt hóa hơi riêng của khối chất lỏng là L. Nhiệt lượng cần cung cấp để hóa hơi hoàn toàn khối chất lỏng ở nhiệt độ sôi là
+A. L/m.
+*B. m.L.
+C. m/L.
+D. m²L.
+Lời giải: Nhiệt lượng cần để hóa hơi chất lỏng ở nhiệt độ sôi là $Q = Lm$. **Chọn B**
+
+Câu 15. Công thức biến đổi $\frac{V}{T} = const$, áp dụng cho quá trình biến đổi trạng thái nào của một khối khí xác định với V là thể tích và T là nhiệt độ tuyệt đối của khí.
+*A. Đẳng áp
+B. Đẳng tích
+C. Đẳng nhiệt
+D. Đoạn nhiệt
+Lời giải: Hệ thức $\frac{V}{T} = \text{const}$ áp dụng cho quá trình **đẳng áp**. **Chọn A**
+
+Câu 16. Trong quá trình nung nóng đẳng áp của một lượng khí xác định, khoảng cách trung bình giữa các phân tử khí:
+A. không đổi.
+B. giảm đi.
+*C. tăng lên.
+D. giảm đến cực tiểu rồi tăng thêm.
+Lời giải: Quá trình nung nóng đẳng áp khiến nhiệt độ tăng $\Rightarrow$ thể tích $V$ tăng $\Rightarrow$ khoảng cách trung bình giữa các phân tử **tăng lên**. **Chọn C**
+
+Câu 17. Với một lượng khí lí tưởng xác định, nếu tăng nhiệt độ của khối khí này trong điều kiện áp suất không đổi thì khối lượng riêng của nó sẽ
+*A. giảm.
+B. có thể tăng hoặc giảm.
+C. tăng.
+D. không thay đổi.
+Lời giải: Quá trình đẳng áp khi $T$ tăng $\Rightarrow$ thể tích $V$ tăng $\Rightarrow$ khối lượng riêng $\rho = \frac{m}{V}$ **giảm**. **Chọn A**
+
+Câu 18. Một căn phòng cửa mở có nhiệt độ 25 °C lúc 10 giờ sáng và nhiệt độ 35 °C lúc 2 giờ chiều. Áp suất khí quyển không đổi. So với lúc 10 giờ sáng thì lúc 2 giờ chiều, không khí trong phòng có
+A. động năng trung bình của phân tử giảm.
+*B. mật độ phân tử giảm.
+C. khối lượng tăng.
+D. số lượng phân tử không đổi.
+Lời giải: Nhiệt độ phòng tăng ở áp suất không đổi khiến khí giãn nở và thoát bớt ra ngoài $\Rightarrow$ số phân tử khí trong phòng giảm $\Rightarrow$ **mật độ phân tử giảm**. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hình bên là "giản đồ chuyển thể nhiệt độ/áp suất của nước tinh khiết được đơn giản hoá". Xét tính đúng sai của từng ý sau
+Hình: de/hinh/thaythanh-a12-h2.png
+a) Nước tinh khiết có thể diễn ra quá trình nóng chảy khi tăng áp suất và giữ nguyên nhiệt độ (Đ)
+b) Nhiệt độ b trên đồ thị là một mốc của thang nhiệt độ Kelvin. (Đ)
+c) Nhiệt độ a và c là hai nhiệt độ mốc trong thang độ Celsius. (Đ)
+d) Xét khối chất ở nhiệt độ c, ta vẫn có thể đưa vật sang dạng rắn nếu tăng giảm áp suất (S)
+Lời giải: a) Đúng: Quan sát trên giản đồ, "Đường đông rắn" (ngăn cách pha Rắn và Lỏng) có chiều hướng nghiêng về bên trái. Nếu lấy một điểm trạng thái nằm trong vùng "Rắn" ngay sát đường ranh giới này, khi ta tăng áp suất (di chuyển theo chiều dọc hướng lên) mà vẫn giữ cố định nhiệt độ, điểm trạng thái sẽ cắt qua đường ranh giới và đi vào vùng "Lỏng". Quá trình vật chất chuyển từ thể rắn sang thể lỏng gọi là sự nóng chảy.
+b) Đúng: Tại điểm có nhiệt độ b và áp suất 0,006 atm trên đồ thị, ba đường ranh giới pha gặp nhau, cho thấy đây là điểm ba trạng thái (nơi rắn, lỏng, hơi cùng tồn tại). Trong nhiệt động lực học, nhiệt độ tại điểm ba của nước (273,16 K) được chọn làm mốc chuẩn cơ bản để định nghĩa thang nhiệt độ Kelvin.
+c) Đúng: Từ mốc áp suất chuẩn 1,00 atm dóng sang ngang, đường đứt nét cắt đường đông rắn tại nhiệt độ a và cắt đường hóa hơi tại nhiệt độ c. Điều này tương ứng với nhiệt độ nóng chảy của nước đá (0°C) và nhiệt độ sôi của nước (100°C) ở điều kiện áp suất khí quyển tiêu chuẩn. Việc sử dụng điểm đóng băng và điểm sôi của nước ở 1 atm làm mốc chính là cơ sở để xây dựng thang nhiệt độ Celsius.
+d) Sai: Xét dọc theo đường thẳng đứng tại vị trí nhiệt độ c trên trục hoành, đường này nằm hoàn toàn ở khu vực bên phải, cách xa vùng "Rắn". Khi vật chất đang ở nhiệt độ c, việc thay đổi áp suất lên hay xuống chỉ làm dịch chuyển trạng thái dọc theo đường thẳng đứng này, nghĩa là vật chỉ có thể chuyển đổi qua lại giữa vùng "Lỏng" và vùng "Hơi". Không thể đưa khối chất về vùng "Rắn" nếu chỉ thay đổi áp suất mà không giảm nhiệt độ xuống thấp hơn.
+
+Câu 2. Trong một thí nghiệm xác định nhiệt dung riêng của chất lỏng bằng dây điện trở có công suất không đổi, nhiệt độ $t$ của chất lỏng được đo theo thời gian $\tau$. Trong khoảng thời gian đầu, đồ thị $t$($\tau$) gần đúng là một đoạn thẳng.
+a) Độ dốc của đồ thị nhiệt độ -- thời gian cho biết tốc độ tăng nhiệt độ của chất lỏng. (Đ)
+b) Với cùng công suất cung cấp, chất lỏng có nhiệt dung của hệ lớn hơn thường tăng nhiệt độ chậm hơn. (Đ)
+c) Việc xác định độ dốc của đồ thị từ nhiều điểm thực nghiệm giúp giảm ảnh hưởng của sai số ngẫu nhiên. (Đ)
+d) Độ dốc của đồ thị không phụ thuộc vào công suất của dây điện trở. (S)
+Lời giải: a) Đúng: Độ dốc (hệ số góc) của đồ thị $t(\tau)$ được tính bằng $\frac{\Delta t}{\Delta\tau}$ (sự thay đổi nhiệt độ chia cho khoảng thời gian). Đại lượng này chính là tốc độ tăng nhiệt độ của chất lỏng.
+b) Đúng: $Q = P\tau = C_{hệ}.\Delta t$ ⇒ tốc độ tăng nhiệt độ (độ dốc) là: $\frac{\Delta t}{\tau} = \frac{P}{C_{hệ}}$.
+Nếu công suất $P$ không đổi, nhiệt dung của hệ ($C_{hệ}$) càng lớn thì tốc độ tăng nhiệt độ $\frac{\Delta t}{\tau}$ càng nhỏ, tức là hệ nóng lên chậm hơn.
+c) Đúng: Trong thực nghiệm vật lý, khi đo đạc luôn tồn tại các sai số ngẫu nhiên. Việc khớp một đường thẳng đi qua (hoặc nằm sát nhất) nhiều điểm dữ liệu thực nghiệm sẽ bù trừ các sai số này, cho ra kết quả độ dốc chính xác và đáng tin cậy hơn so với việc chỉ tính toán từ hai điểm ngẫu nhiên.
+d) Sai: Như đã chứng minh ở câu (b), độ dốc của đồ thị bằng $\frac{P}{C_{hệ}}$. Do đó, độ dốc **tỉ lệ thuận** với công suất $P$ của dây điện trở. Công suất tỏa nhiệt càng lớn thì chất lỏng nóng lên càng nhanh (độ dốc càng dốc).
+
+Câu 3. Hình vẽ là đồ thị biểu diễn sự thay đổi áp suất p theo $V^{- 1}$ (V là thể tích) của một khối khí lí tưởng biến đổi bắt đầu từ trạng thái A, qua các quá trình AB, $BC,CD,DA$, lại trở về trạng thái A.
+Hình: de/hinh/thaythanh-a12-h3.png
+a) Quá trình AB: nhiệt độ không đổi, thể tích giảm. (S)
+b) Quá trình BC: nhiệt độ giảm, thể tích tăng. (S)
+c) Quá trình CD: nhiệt độ giảm, thể tích giảm. (Đ)
+d) Quá trình DA: áp suất giảm, nhiệt độ giảm. (Đ)
+Lời giải: a) Sai: . $V^{- 1}$ giảm nên $V$ tăng
+b) Sai: $\frac{pV}{T} = const \Rightarrow \left{ \begin{aligned}
+& p \uparrow
+& V^{- 1} \downarrow \Rightarrow V \uparrow
+\end{aligned} \right.\ $ thì $T \uparrow$
+c) Đúng: $V^{- 1} \uparrow \Rightarrow V \downarrow$ thì $T \downarrow$
+d) Đúng: $p \downarrow \Rightarrow T \downarrow$
+
+Câu 4. Một bình tích áp được sử dụng trong máy lọc nước có hai phần: bóng chứa nước và bóng chứa khí lí tưởng như hình bên. Khi chứa chứa nước, bóng chứa khí chiếm toàn bộ thể tích trong bình là $V_{o}$, áp suất $p_{o}$. Đường ống dẫn nước vào, ra bóng chứa nước có gắn rơ le áp suất điều khiển động mở mạch điện. Khi lượng nước trong bóng chứa nước tăng đến $V_{n_{1}}$ thì áp suất khí đạt cực đại $p_{1}$, rơ le ngắt mạch, máy ngừng cung cấp nước vào bình. Khi lượng nước trong bình giảm còn $V_{n_{2}}$, rơ le tự động đóng mạch để máy cung cấp nước trở lại. Coi nhiệt độ trong bóng chứa khí không đổi, các bóng mềm, tổng thể tích nước và khí trong bình bằng thể tích bình, mặt tiếp xúc của bóng chứa nước và chứa khí luôn có dạng phẳng.
+Hình: de/hinh/thaythanh-a12-h4.jpeg
+a) Khi nước được bơm vào bình, áp suất trong bóng khí tăng. (Đ)
+b) Khi nước trong bình giảm, mật độ phân tử khí trong bóng khí tăng. (S)
+c) Biết rằng trong cả quá trình, lượng khí và nhiệt độ khí không thay đổi, ta có thể áp dụng định luật Charles cho quá trình biến đổi trạng thái của khí. (S)
+d) Áp suất cực đại $p_{1}$ được tính bằng công thức $\frac{p_{o}V_{o}}{V_{o} - V_{n_{1}}}$ (Đ)
+Lời giải: a) Đúng: Khi nước được bơm vào, thể tích nước tăng lên chiếm chỗ của bóng khí làm thể tích bóng khí giảm xuống. Do nhiệt độ khí không đổi (quá trình đẳng nhiệt), theo định luật Boyle, thể tích giảm sẽ làm áp suất khí tăng lên.
+b) Sai: Khi lượng nước trong bình giảm, thể tích dành cho bóng khí tăng lên. Vì lượng khí (số lượng phân tử khí) được giữ kín không đổi, việc thể tích tăng lên sẽ làm mật độ phân tử khí (số phân tử trên một đơn vị thể tích) giảm đi, chứ không phải tăng.
+c) Sai: Quá trình có nhiệt độ không đổi được gọi là quá trình đẳng nhiệt. Đối với quá trình đẳng nhiệt, ta phải áp dụng **định luật Boyle.** Định luật Charles được áp dụng cho quá trình đẳng áp (áp suất không đổi).
+d) Đúng: Trạng thái ban đầu của bóng khí (khi chưa có nước): Áp suất là $p_{o}$, thể tích là $V_{o}$.
+Trạng thái khi nước đạt thể tích $V_{n_{1}}$: Do tổng thể tích không đổi bằng $V_{o}$, thể tích của bóng khí lúc này là $V_{1} = V_{o} - V_{n_{1}}$. Áp suất tương ứng là cực đại $p_{1}$.
+Áp dụng định luật Boyle ($p_{o}V_{o} = p_{1}V_{1}$), ta có: $p_{o}V_{o} = p_{1}\left( V_{o} - V_{n_{1}} \right) \Rightarrow p_{1} = \frac{p_{o}V_{o}}{V_{o} - V_{n_{1}}}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Số phân tử khí chứa trong bình là x.10²⁵. Tìm x (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,45
+Lời giải: $n = \frac{pV}{RT} = \frac{3.10^{5}.0,2}{8,31.(27 + 273)} \approx 24mol$
+$N = nN_{A} = 24.6,02.10^{23} \approx 1,45.10^{25}$
+Trả lời ngắn: 1,45
+
+Câu 2. Động năng tịnh tiến trung bình của phân tử khí trong bình là a.10$^{-21}$ J. Tìm a (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 6,2
+Lời giải: $W_{d} = \frac{3}{2}kT = \frac{3}{2}.1,38.10^{- 23}.(27 + 273) \approx 6,2.10^{- 21}J$
+Trả lời ngắn: 6,2
+
+Câu 3. Biết nhiệt độ của khí trơ trong bóng đèn khi đèn tắt là 25°C và khi đèn sáng là 323°C. Áp suất khí trơ trong bóng đèn tăng bao nhiêu lần sau khi bật bóng đèn (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 2
+Lời giải: $\frac{p_{2}}{p_{1}} = \frac{T_{2}}{T_{1}} = \frac{323 + 273}{25 + 273} = 2$
+Trả lời ngắn: 2
+
+Câu 4. Một người hít thở đều, mỗi lần hít vào lượng không khí có thể tích không đổi và khối lượng không khí cần hít vào trong một đơn vị thời gian cũng không đổi. Ở chân núi, áp suất khí quyển là 76 cmHg và nhiệt độ là 27°C, người này phải hít vào 20 lần/phút. Cứ lên cao 12 m, áp suất khí quyển giảm 1 mmHg. Ở đỉnh núi có độ cao 1920 m và nhiệt độ là --1°C, người này phải hít vào bao nhiêu lần trong một phút (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 23
+Lời giải: $\frac{pV}{T} = const$ ⇒ $\frac{760.20V_{0}}{27 + 273} = \frac{\left( 760 - \frac{1920}{12} \right).{xV}_{0}}{- 1 + 273} \Rightarrow x \approx 23$
+Trả lời ngắn: 23
+Nội dung câu 5 và 6: Bóng thám không là một thiết bị sử dụng phổ biến trong ngành khí tượng để thu thập dữ liệu về các thông số thời tiết như nhiệt độ, độ ẩm, áp suất và hướng gió ở độ cao khác nhau của bầu khí quyển. Bóng thám không chứa khí hydrogen (xem như khí lí tưởng) sẽ bị nổ khi thể tích tăng đến $72,0$ m$^{3}$ ở áp suất trong bóng $1,82.10^{4}$ Pa. Tại mặt đất, một bóng thám không có thể tích $15,8$ m$^{3}$, ở nhiệt độ $27^{\circ}$C và áp suất $1,05.10^{5}$ Pa được thả vào không gian. Biết điều kiện tiêu chuẩn khối lượng riêng của hydrogen bằng $0,089$ kg/m$^{3}$.
+
+Câu 5. Khối lượng khí hydrogen đã được bơm vào bóng thám không trước khi thả là bao nhiêu kilogam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,33
+Lời giải: Trả lời ngắn: 1,33
+
+Câu 6. Càng lên cao nhiệt độ không khí càng giảm. Giả sử nhiệt độ giảm đều theo độ cao với tốc độ cứ lên cao $0,100$ km thì nhiệt độ giảm $0,65^{\circ}$C. Ở độ cao bao nhiêu kilomet so với mặt đất thì bóng bị nổ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 9,7
+Lời giải: $\frac{pV}{T} = const \Rightarrow \frac{1,82.10^{4}.72}{T} = \frac{1,05.10^{5}.15,8}{27 + 273} \Rightarrow T \approx 237K = - 36^{o}C$
+$h = \frac{27 - ( - 36)}{0,65}.0,1 = 9,7km$
+Trả lời ngắn: 9,7

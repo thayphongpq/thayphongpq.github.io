@@ -1,0 +1,230 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A03
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Động năng của các phân tử cấu tạo nên vật phụ thuộc chủ yếu vào đại lượng nào sau đây?
+A. Thể tích của vật.
+*B. Nhiệt độ của vật.
+C. Khối lượng của vật.
+D. Áp suất của vật.
+Lời giải: Động năng phân tử phụ thuộc vào nhiệt độ**. Chọn B**
+
+Câu 2. Hiện tượng chất rắn chuyển trực tiếp sang thể khí mà không qua thể lỏng được gọi là hiện tượng
+A. hóa hơi.
+B. ngưng kết.
+*C. thăng hoa.
+D. sôi.
+Lời giải: Theo định nghĩa về các quá trình chuyển thể, sự thăng hoa là quá trình chất chuyển trực tiếp từ thể rắn sang thể khí. **Chọn C**
+
+Câu 3. Hiện tượng hơi nước trong không khí chuyển thành thể lỏng khi gặp bề mặt lạnh gọi là hiện tượng gì?
+A. Ngưng kết.
+*B. Ngưng tụ.
+C. Nóng chảy.
+D. Thăng hoa.
+Lời giải: Quá trình một chất chuyển từ thể khí (hơi) sang thể lỏng được định nghĩa là sự ngưng tụ.
+**Chọn B**
+
+Câu 4. Khi khoảng cách giữa hai phân tử giảm từ một giá trị rất lớn về giá trị $r_{0}$ (vị trí cân bằng), thế năng của hệ phân tử sẽ
+A. luôn tăng.
+*B. luôn giảm.
+C. tăng rồi giảm.
+D. giảm rồi tăng.
+Lời giải: Khi các phân tử tiến lại gần nhau từ khoảng cách rất lớn đến $r_{0}$, lực hút sinh công dương làm thế năng giảm dần. **Chọn B**
+
+Câu 5. Khi cung cấp nhiệt lượng cho một khối đá khan (nước đá) đang nóng chảy ở đúng $0^{\circ}\text{C}$ để nó chuyển thành nước lỏng ở $0^{\circ}\text{C}$, nội năng và nhiệt độ của hệ thay đổi như thế nào?
+A. Nội năng tăng, nhiệt độ tăng.
+*B. Nội năng tăng, nhiệt độ không đổi.
+C. Nội năng không đổi, nhiệt độ tăng.
+D. Nội năng không đổi, nhiệt độ không đổi.
+Lời giải: Vì hệ nhận nhiệt lượng nên nội năng tăng. Tuy nhiên, trong quá trình chuyển thể (nóng chảy), nhiệt độ của chất chất tinh khiết giữ nguyên không đổi. **Chọn B**
+
+Câu 6. Khi khoảng cách giữa hai phân tử bằng khoảng cách cân bằng $r_{0}$, nhận định nào sau đây là đúng?
+A. Lực hút và lực đẩy giữa hai phân tử đều bằng không.
+*B. Hợp lực tương tác giữa hai phân tử bằng không và thế năng phân tử đạt cực tiểu.
+C. Hợp lực tương tác giữa hai phân tử bằng không và thế năng phân tử đạt cực đại.
+D. Lực tương tác giữa hai phân tử có độ lớn cực đại vì chúng đang ở trạng thái cân bằng.
+Lời giải: Tại vị trí cân bằng $r = r_{0}$, lực hút và lực đẩy có độ lớn bằng nhau nhưng ngược chiều nên hợp lực bằng không, đồng thời hệ ở trạng thái bền vững nhất nên thế năng đạt giá trị cực tiểu.
+**Chọn B**
+
+Câu 7. Phát biểu nào sau đây là đúng khi nói về nội năng của một vật?
+A. Nội năng là tổng động năng và thế năng của vật trong chuyển động cơ học.
+*B. Nội năng là tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+C. Nội năng của vật phụ thuộc vào vận tốc chuyển động vĩ mô của vật đó.
+D. Nội năng là nhiệt lượng mà vật nhận được từ môi trường xung quanh.
+Lời giải: Nội năng là tổng động năng và thế năng của các phân tử cấu tạo nên vật. **Chọn B**
+
+Câu 8. Lực tương tác giữa các phân tử cấu tạo nên vật chất bao gồm những lực nào?
+A. Chỉ có lực hút phân tử.
+B. Chỉ có lực đẩy phân tử.
+*C. Luôn luôn đồng thời có cả lực hút và lực đẩy phân tử.
+D. Không có lực hút cũng không có lực đẩy.
+Lời giải: Theo thuyết động học phân tử, giữa các phân tử cấu tạo nên vật chất luôn đồng thời tồn tại cả lực hút và lực đẩy phân tử. **Chọn C**
+
+Câu 9. Khi nhiệt độ của cốc nước tăng thêm $10^{\circ}\text{C}$, động năng của phân tử nước nào trong cốc sẽ thay đổi?
+A. Động năng của tất cả các phân tử đều tăng lên một lượng bằng nhau.
+B. Động năng của tất cả các phân tử đều tăng lên nhưng với các lượng khác nhau.
+*C. Có phân tử có động năng tăng, có phân tử có động năng giảm hoặc không đổi.
+D. Động năng của đa số phân tử giảm, chỉ một số ít phân tử có động năng tăng rất mạnh.
+Lời giải: Các phân tử chuyển động và va chạm liên tục, trao đổi năng lượng cho nhau. Nhiệt độ tăng chỉ làm **động năng trung bình** của cả hệ tăng, còn tại một thời điểm cụ thể, vẫn có những phân tử bị giảm tốc độ (giảm động năng) hoặc không đổi. **Chọn C**
+
+Câu 10. Khi khoảng cách giữa các phân tử bằng khoảng cách $r_{0}$ (vị trí thế năng phân tử cực tiểu), lực tương tác giữa các phân tử lúc này sẽ
+A. chỉ có lực hút, lực đẩy bằng không.
+*B. có cả lực hút và lực đẩy nhưng chúng cân bằng nhau.
+C. chỉ có lực đẩy, lực hút bằng không.
+D. có độ lớn cực đại.
+Lời giải: Ở khoảng cách $r_{0}$, lực hút và lực đẩy phân tử có độ lớn bằng nhau, triệt tiêu lẫn nhau khiến hợp lực bằng không. **Chọn B**
+
+Câu 11. Một viên bi sắt được đun nóng làm cho nhiệt độ của nó tăng thêm $50^{\circ}C$. Giả sử thể tích của viên bi tăng lên không đáng kể. Độ biến thiên nội năng của viên bi bằng:
+*A. Nhiệt lượng viên bi đã hấp thụ.
+B. Công mà viên bi thực hiện khi nở dài ra.
+C. Tổng nhiệt lượng hấp thụ và công do lực phân tử sinh ra.
+D. Bằng 0 vì thể tích biến đổi không đáng kể.
+Lời giải: Vì thể tích biến đổi không đáng kể nên công $A \approx 0$. Theo nguyên lí I: $\Delta U = Q + A = Q$. Độ biến thiên nội năng đúng bằng nhiệt lượng vật hấp thụ. **Chọn A**
+
+Câu 12. Hai khối đồng có khối lượng lần lượt là $m$ và $2m$ đang có cùng nhiệt độ, khẳng định nào sau đây là đúng?
+A. Hai khối đồng có nội năng bằng nhau.
+*B. Các phân tử đồng ở hai khối có động năng trung bình bằng nhau.
+C. Tổng động năng các phân tử của khối đồng $m$ lớn hơn của khối $2m$.
+D. Khối đồng $2m$ có nhiệt độ cao hơn vì chứa nhiều phân tử hơn.
+Lời giải: Vì hai khối đồng có cùng nhiệt độ nên động năng trung bình của các phân tử cấu tạo nên chúng phải bằng nhau, không phụ thuộc vào khối lượng của vật**. Chọn B**
+
+Câu 13. Khi tiến hành thí nghiệm quan sát chuyển động Brown của các hạt khói mịn trong không khí ở hai phòng có nhiệt độ khác nhau ($20^{\circ}C$ và $40^{\circ}C$), người ta thấy ở phòng $40^{\circ}C$ các hạt khói dịch chuyển hỗn loạn nhanh hơn rõ rệt. Chứng cứ thực nghiệm này chứng minh điều gì?
+A. Phân tử khí ở phòng $40^{\circ}C$ có kích thước lớn hơn phân tử khí ở phòng $20^{\circ}C$.
+*B. Các phân tử không khí chuyển động hỗn loạn càng nhanh khi nhiệt độ môi trường càng cao.
+C. Hạt khói tự phát ra năng lượng làm nó chuyển động nhanh hơn khi gặp nhiệt độ cao.
+D. Lực vạn vật hấp dẫn giữa các hạt khói giảm đi khi nhiệt độ tăng.
+Lời giải: Sự chuyển động hỗn loạn của hạt khói (chuyển động Brown) là do các phân tử khí va chạm không cân bằng vào nó. Ở nhiệt độ cao, phân tử khí có động năng trung bình lớn hơn, va chạm mạnh hơn làm hạt khói chuyển động nhanh hơn. **Chọn B**
+
+Câu 14. Một khối chất lỏng đang ở nhiệt độ phòng được đun nóng nhẹ khiến thể tích của nó tăng lên một chút (chưa xảy ra quá trình chuyển thể). Phát biểu nào sau đây mô tả đúng nhất về sự thay đổi lực tương tác giữa các phân tử chất lỏng?
+*A. Cả lực hút và lực đẩy giữa các phân tử đều giảm, nhưng lực đẩy giảm nhanh hơn.
+B. Lực hút giữa các phân tử tăng lên để giữ các phân tử không bị tách rời.
+C. Lực đẩy giữa các phân tử tăng lên để làm cho thể tích của khối chất lỏng tăng.
+D. Độ lớn lực tương tác tổng hợp giữa các phân tử chắc chắn giảm.
+Lời giải: Khi thể tích tăng, khoảng cách giữa các phân tử chất lỏng tăng ra xa khỏi vị trí cân bằng, lúc này cả lực hút và lực đẩy đều giảm, nhưng lực đẩy giảm nhanh hơn khiến lực tổng hợp biểu hiện là lực hút. **Chọn A**
+
+Câu 15. Khi tăng nhiệt độ của khối chất lỏng chứa các hạt phấn hoa trong thí nghiệm Brown, hiện tượng nào sau đây xảy ra?
+*A. Các hạt phấn hoa chuyển động hỗn loạn nhanh hơn do tốc độ chuyển động nhiệt của các phân tử chất lỏng tăng lên.
+B. Các hạt phấn hoa chuyển động nhanh hơn vì bản thân các hạt phấn hoa nhận nhiệt lượng và tự chuyển động nhiệt.
+C. Các hạt phấn hoa chuyển động chậm lại vì chất lỏng bị nở vì nhiệt làm tăng khoảng cách giữa các phân tử.
+D. Tốc độ chuyển động của các hạt phấn hoa không đổi vì kích thước của hạt phấn hoa lớn hơn rất nhiều so với phân tử.
+Lời giải: Nhiệt độ tăng làm các phân tử chất lỏng chuyển động nhanh hơn, va chạm vào hạt phấn hoa mạnh và bất cân đối hơn, khiến hạt chuyển động nhanh hơn. **Chọn A**
+
+Câu 16. Phát biểu nào sau đây là đúng khi nói về chuyển động Brown và chuyển động nhiệt của phân tử?
+*A. Nhiệt độ của chất lỏng (hoặc chất khí) càng cao thì các hạt lơ lửng chuyển động Brown càng nhanh.
+B. Chuyển động Brown chính là chuyển động nhiệt của các phân tử cấu tạo nên chất lỏng hoặc chất khí đó.
+C. Khi nhiệt độ hạ xuống đến $0^{\circ}\text{C}$, chuyển động nhiệt của các phân tử cấu tạo nên vật sẽ hoàn toàn dừng lại.
+D. Hạt lơ lửng trong chất lỏng có kích thước càng lớn thì chuyển động Brown của nó diễn ra càng hỗn loạn.
+Lời giải: Nhiệt độ càng cao thì các phân tử nền chuyển động nhiệt càng nhanh, đập vào hạt lơ lửng càng mạnh và không cân bằng, làm hạt Brown chuyển động càng nhanh. **Chọn A**
+
+Câu 17. Phát biểu nào sau đây là đúng khi nói về mối quan hệ giữa nội năng và nhiệt độ của hai vật?
+A. Một khối khí có nhiệt độ cao chắc chắn phải có nội năng lớn hơn khối khí có nhiệt độ thấp hơn.
+B. Khi hai vật tiếp xúc nhau, vật nào có nội năng lớn hơn sẽ luôn truyền nhiệt cho vật có nội năng nhỏ hơn.
+C. Nhiệt độ chỉ là đại lượng đo lường mức độ chuyển động nhiệt, không quyết định chiều truyền nhiệt.
+*D. Một vật có nhiệt độ thấp hơn vẫn có thể có nội năng lớn hơn một vật khác có nhiệt độ cao hơn.
+Lời giải: Nội năng phụ thuộc vào cả nhiệt độ, thể tích và lượng chất (số phân tử). Một đại dương ở $20^{\circ}\text{C}$ có nội năng lớn hơn rất nhiều so với một cốc nước sôi ở $100^{\circ}\text{C.}$ Chiều truyền nhiệt chỉ phụ thuộc vào nhiệt độ, không phụ thuộc vào nội năng. **Chọn D**
+
+Câu 18. Một viên đá lạnh đang nằm yên trên mặt bàn. Phát biểu nào sau đây về năng lượng của viên đá là đúng?
+A. Vì viên đá đang đứng yên nên tổng động năng của các phân tử cấu tạo nên nó bằng không.
+B. Vì viên đá có nhiệt độ thấp ($0^{\circ}\text{C}$) nên các phân tử của nó không có thế năng tương tác.
+C. Viên đá chỉ có cơ năng chứ hoàn toàn không có nội năng vì nó đang bị đông đá.
+*D. Nội năng của viên đá vẫn tồn tại và bằng tổng động năng, thế năng của các phân tử cấu tạo nên nó.
+Lời giải: Dù vật đứng yên hay ở nhiệt độ thấp, các phân tử vẫn luôn chuyển động hỗn loạn và tương tác với nhau, do đó vật luôn có nội năng. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nội năng của vật
+a) là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật. (Đ)
+b) là tổng động năng của các phân tử cấu tạo nên vật. (S)
+c) là tổng thế năng tương tác của các phân tử cấu tạo nên vật. (S)
+d) phụ thuộc vào nhiệt độ $T$ và thể tích $V$ của vật. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: 
+c) Sai: 
+d) Đúng: 
+
+Câu 2. Nồi áp suất điện là loại nồi sử dụng nhiệt từ điện năng để đun nóng và tạo áp suất làm chín thức ăn. Nhờ đó thức ăn được làm chính nhanh và đều, giữ trọn vẹn chất dinh dưỡng bên trong. Nguyên lí hoạt động của nồi là chuyển hóa điện năng thành nhiệt năng, mâm của nồi tạo ra lượng nhiệt lớn làm nồi nóng lên, đồng thời hơi nóng trong nồi cũng tăng cao nhưng không thể thoát ra ngoài giúp áp suất tăng lên làm thức ăn nhanh chín. Mặc dù áp suất trong nồi khá cao nhưng vẫn đảm bảo ăn toàn cho người dùng, vì nồi có thể tự điều chỉnh nhiệt và thời gian, nồi sẽ vẫn khóa khi chưa xả hết hơi nóng ra ngoài.
+Hình: de/hinh/thaythanh-a03-h2.png
+a) Nồi áp suất có nắp vung được đậy rất kín, giúp hạn chế thất thoát nhiệt lượng ra môi trường bên ngoài nên thức ăn nhanh chín hơn. (Đ)
+b) Áp suất trong nồi cao hơn bên ngoài nên nhiệt độ sôi của nước trong nồi cao hơn nhiệt độ sôi của nước khi đun bằng nồi thông thường. (Đ)
+c) Áp suất trong nồi tăng lên là vì số lượng phân tử hơi nước tăng lên do có sự chuyển từ thể lỏng sang thể hơi và các phân tử này chuyển động nhiệt nhanh va chạm vào thành và nắp nồi. (Đ)
+d) Trong quá trình nhận nhiệt từ mâm điện, hệ gồm nồi - nước - hơi nước liên tục sinh công làm chín thức ăn. (S)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Đúng: 
+d) Sai: Thức ăn chín là do nhận nhiệt
+
+Câu 3. Một nhóm học sinh tìm hiểu về sự truyền nhiệt. Các bạn có các dụng cụ và cách tiến hành như sau:
+Dụng cụ
+• Cốc nhôm đựng 200 ml nước ở nhiệt độ 36 °C (1).
+• Bình cách nhiệt đựng 500 ml nước ở nhiệt độ 41 °C (2).
+• Hai nhiệt kế thủy ngân (3).
+Tiến hành:
+Đặt cốc nhôm vào trong lòng bình cách nhiệt như hình bên và quan sát số chỉ nhiệt kế để tìm hiểu về sự truyền nhiệt của chúng.
+Hình: de/hinh/thaythanh-a03-h3.png
+a) Dụng cụ (3) là nhiệt kế thủy ngân (nhiệt kế y tế) hoạt động dựa trên tính chất giãn nở vì nhiệt của thủy ngân. (Đ)
+b) Nội năng của nước ở bình (2) tăng do thế năng của cột nước tăng vì nó được dâng cao hơn so với ban đầu. (S)
+c) Thang chia nhiệt độ của nhiệt kế thủy ngân ghi nhiệt độ từ 35 °C đến 42 °C nên việc lựa chọn nhiệt độ trong thí nghiệm của nhóm là một trong những cách chọn hợp lý. (Đ)
+d) Sau một thời gian cả hai nhiệt kế chỉ giá trị không đổi và hai giá trị này bằng nhau chứng tỏ không có sự truyền nhiệt lượng giữa hai vật có nhiệt độ bằng nhau. (Đ)
+Lời giải: a) Đúng: Nhiệt kế thủy ngân hoạt động dựa trên sự giãn nở vì nhiệt của thủy ngân. Khi nhiệt độ tăng, thủy ngân nở ra và dâng lên trong ống mao dẫn.
+b) Sai: Nước ở bình (2) ban đầu có nhiệt độ
+, cao hơn nước trong cốc nhôm
+, nên nước ở bình (2) truyền nhiệt cho cốc nhôm và nước trong cốc. Vì vậy nội năng của nước ở bình (2) giảm, không phải tăng. Việc thế năng cột nước tăng không phải nguyên nhân làm tăng nội năng.
+c) Đúng: Nhiệt độ ban đầu của hai phần nước là
+và
+, đều nằm trong khoảng đo
+đến
+của nhiệt kế y tế. Nhiệt độ cân bằng cũng nằm giữa
+và
+, nên chọn thang đo này là hợp lý.
+d) Đúng: Sau một thời gian, hai nhiệt kế chỉ giá trị không đổi và bằng nhau chứng tỏ hai vật đạt cân bằng nhiệt. Khi hai vật có cùng nhiệt độ thì không có sự truyền nhiệt lượng giữa chúng theo nghĩa truyền nhiệt ròng.
+Hình: de/hinh/thaythanh-a03-h5.png
+Hình: de/hinh/thaythanh-a03-h6.png
+Hình: de/hinh/thaythanh-a03-h7.png
+Hình: de/hinh/thaythanh-a03-h8.png
+Hình: de/hinh/thaythanh-a03-h9.png
+Hình: de/hinh/thaythanh-a03-h10.png
+Hình: de/hinh/thaythanh-a03-h11.png
+Hình: de/hinh/thaythanh-a03-h12.png
+
+Câu 4. Phân tử P được cố định tại O và phân tử Q bắt đầu chuyển động từ điểm A dưới tác dụng của hợp lực tương tác phân tử. Đồ thị biểu diễn sự phụ thuộc của hợp lực tương tác F giữa hai phân tử theo khoảng cách r như hình vẽ bên.
+Hình: de/hinh/thaythanh-a03-h4.png
+a) Phân tử Q có lực tương tác với phân tử P bằng 0 khi nó ở B. (S)
+b) Phân tử Q có thế năng nhỏ nhất khi ở C (Đ)
+c) Phân tử Q có gia tốc bằng 0 khi ở C (Đ)
+d) Phân tử Q có tốc độ tăng rồi giảm khi di chuyển từ A đến C (S)
+Lời giải: $F = 0$ khi ở C $\text{⇒}$ **a) Sai**
+Thế năng nhỏ nhất khi $F = 0$ $\text{⇒}$ **b) Đúng**
+$F = ma = 0\text{⇒}a = 0$ $\text{⇒}$ **c) Đúng**
+Từ A đến C thì lực tương tác hút chiếm ưu thế nên tốc độ luôn tăng $\text{⇒}$ **d) Sai**
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật có nhiệt độ ban đầu là $27^{\circ}\text{C}$, sau khi được nung nóng thì nhiệt độ của vật tăng thêm $50\text{ K}$. Nhiệt độ lúc sau của vật trong thang Celsius là bao nhiêu $\ ^{o}$C?
+Đáp án: 77
+Lời giải: Trả lời ngắn: 77
+Hình: de/hinh/thaythanh-a03-h13.png
+
+Câu 2. Một khối khí trong xi-lanh bị nén nhanh bởi một ngoại lực, làm thể tích của khối khí giảm và nội năng tăng thêm 50 J. Biết khối khí đã truyền ra môi trường một nhiệt lượng 20 J. Trong quá trình này, khối khí đã nhận một công bằng bao nhiêu J?
+Đáp án: 70
+Lời giải: Trả lời ngắn: 70
+Hình: de/hinh/thaythanh-a03-h14.png
+
+Câu 3. Một tấm kim loại được nung nóng khiến nhiệt độ của nó tăng thêm $45^{\circ}\text{F}$. Độ tăng nhiệt độ này tương ứng với thang Kelvin ($\Delta T$) là bao nhiêu K?
+Đáp án: 25
+Lời giải: Trả lời ngắn: 25
+Hình: de/hinh/thaythanh-a03-h15.png
+
+Câu 4. Nhiệt độ mà ở đó giá trị trên thang Fahrenheit gấp hai lần giá trị trên thang Celsius thì tương ứng với bao nhiêu Kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 433
+Lời giải: Trả lời ngắn: 433
+Hình: de/hinh/thaythanh-a03-h16.png
+
+Câu 5. Một khối khí trong xilanh hình trụ được nén từ thể tích $1,7{\text{ }m}^{3}$ về $1,2{\text{ }m}^{3}$ ở áp suất không đổi $1,{8.10}^{5}\text{ }Pa$, đồng thời nội năng của khối khí giảm 0,14 MJ. Quá trình này, khối khí đã tỏa nhiệt lượng bằng bao nhiêu MJ?
+Đáp án: 0,23
+Lời giải: Trả lời ngắn: 0,23
+Hình: de/hinh/thaythanh-a03-h17.png
+Hình: de/hinh/thaythanh-a03-h18.png
+
+Câu 6. Một mô hình đơn giản cho thế năng tương tác giữa hai phân tử được biểu diễn bằng hàm Lennard-Jones: $W_{t}(r) = 4\epsilon\left\lbrack \left( \frac{\sigma}{r} \right)^{12} - \left( \frac{\sigma}{r} \right)^{6} \right\rbrack$. Biết rằng vị trí cân bằng bền $r_{0}$ ứng với trạng thái thế năng cực tiểu. Tỉ số giữa khoảng cách cân bằng $r_{0}$ và hằng số $\sigma$ bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,12
+Lời giải: Đạo hàm
+Trả lời ngắn: 1,12
+Hình: de/hinh/thaythanh-a03-h19.png

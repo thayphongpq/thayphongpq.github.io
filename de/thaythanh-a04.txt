@@ -1,0 +1,210 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A04
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Quá trình chuyển thể nào sau đây của chất xảy ra đi kèm với sự thu nhiệt từ môi trường?
+A. Ngưng tụ.
+B. Đông đặc.
+C. Ngưng kết.
+*D. Hóa hơi.
+Lời giải: Quá trình hóa hơi (chuyển từ thể lỏng sang thể khí) cần hấp thụ nhiệt năng từ môi trường để phá vỡ các liên kết giữa các phân tử. **Chọn D**
+
+Câu 2. Thế năng tương tác giữa các phân tử của một vật phụ thuộc chủ yếu vào
+A. nhiệt độ của vật.
+*B. thể tích của vật.
+C. khối lượng của vật.
+D. tốc độ chuyển động của vật.
+Lời giải: Thế năng tương tác giữa các phân tử phụ thuộc vào khoảng cách giữa chúng, mà khoảng cách này quyết định thể tích của vật. **Chọn B**
+
+Câu 3. Khi hai vật trao đổi nhiệt với nhau và đạt đến trạng thái cân bằng nhiệt thì
+*A. nhiệt độ của hai vật bằng nhau.
+B. khối lượng của hai vật bằng nhau.
+C. nhiệt dung riêng của hai vật bằng nhau.
+D. nội năng của hai vật bằng nhau.
+Lời giải: Khi đạt trạng thái cân bằng nhiệt, hai vật có nhiệt độ bằng nhau và quá trình truyền nhiệt dừng lại. **Chọn A**
+
+Câu 4. Công thức nào sau đây xác định đúng lượng nhiệt $Q$ cần cung cấp để làm nóng một vật có khối lượng $m$, nhiệt dung riêng $c$ tăng từ nhiệt độ $t_{1}$ đến $t_{2}$?
+A. $Q = mc(t_{1} - t_{2})$
+*B. $Q = mc(t_{2} - t_{1})$
+C. $Q = mc(t_{2} + t_{1})$
+D. $Q = \frac{m \cdot c}{t_{2} - t_{1}}$
+Lời giải: Nhiệt lượng thu vào để tăng nhiệt độ tính theo công thức $Q = mc\Delta t = mc(t_{2} - t_{1})$ với $t_{2} > t_{1}$. **Chọn B**
+
+Câu 5. Trong quá trình rèn dao, thợ rèn nhúng lưỡi thép đang nóng đỏ vào chậu nước lạnh để làm nguội nhanh. Sự chuyển thể của nước khi tiếp xúc với lưỡi thép là quá trình
+A. đông đặc.
+*B. hóa hơi.
+C. nóng chảy.
+D. ngưng tụ.
+Lời giải: Nước lạnh nhận nhiệt từ thép nóng đỏ và chuyển từ thể lỏng sang thể hơi (sôi/bay hơi rất nhanh). **Chọn B**
+
+Câu 6. Nếu nhiệt độ của một căn phòng là $0^{\circ}\text{C}$, động năng chuyển động nhiệt của các phân tử không khí trong phòng sẽ
+A. bằng không.
+*B. có giá trị khác không.
+C. đạt giá trị nhỏ nhất có thể.
+D. bằng thế năng tương tác.
+Lời giải: Học sinh hay nhầm $0^{\circ}\text{C}$ với $0\text{ K}$ (độ không tuyệt đối). Tại $0^{\circ}\text{C}$ ($273\text{ K}$), các phân tử vẫn chuyển động nhiệt. **Chọn B**
+
+Câu 7. Phát biểu nào sau đây là đúng khi nói về nhiệt lượng?
+A. Nhiệt lượng là dạng năng lượng chứa bên trong vật khi vật đạt nhiệt độ cao.
+B. Nhiệt lượng là thước đo sự biến đổi nội năng của vật trong quá trình thực hiện công.
+C. Vật có khối lượng càng lớn thì chứa nhiệt lượng càng nhiều.
+*D. Nhiệt lượng là số đo phần nội năng tăng thêm hoặc giảm đi trong quá trình truyền nhiệt.
+Lời giải: Nhiệt lượng chỉ xuất hiện và là thước đo phần nội năng biến đổi trong quá trình truyền nhiệt. **Chọn D**
+
+Câu 8. Khi cho hai vật có nhiệt độ khác nhau tiếp xúc, nhiệt năng sẽ
+A. tự truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn.
+B. tự truyền từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn.
+*C. tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+D. tự truyền từ vật có nhiệt dung riêng lớn hơn sang vật có nhiệt dung riêng nhỏ hơn.
+Lời giải: Sự truyền nhiệt tự phát chỉ phụ thuộc vào sự chênh lệch nhiệt độ, không phụ thuộc vào giá trị nội năng tổng cộng của vật. **Chọn C**
+
+Câu 9. Trường hợp nào sau đây làm tăng nội năng của vật bằng hình thức truyền nhiệt?
+A. Cọ xát hai bàn tay vào nhau trong mùa đông.
+*B. Thả một thìa kim loại vào cốc nước nóng.
+C. Dùng búa đập nhiều lần vào một mẩu đòn gánh thép.
+D. Nén khí trong xilanh bằng cách đẩy pittông xuống.
+Lời giải: Thả thìa vào nước nóng có sự chênh lệch nhiệt độ giữa hai vật và nên nội năng biến đổi bằng truyền nhiệt. **Chọn B**
+
+Câu 10. Khi tăng nhiệt độ của một lượng khí trong bình kín, phát biểu nào sau đây là đúng?
+A. Số lượng phân tử khí trong bình tăng lên.
+B. Kích thước của mỗi phân tử khí nở to ra.
+*C. Tốc độ chuyển động trung bình của các phân tử khí tăng lên.
+D. Khoảng cách trung bình giữa các phân tử khí tăng lên đáng kể.
+Lời giải: Bản chất nhiệt độ chỉ đại diện cho động năng trung bình, khi $T$ tăng thì tốc độ chuyển động trung bình của phân tử tăng. **Chọn C**
+
+Câu 11. Phát biểu nào sau đây là đúng khi nói về sự chuyển động và sắp xếp của các phân tử chất lỏng?
+A. Các phân tử chất lỏng dao động quanh các vị trí cân bằng cố định.
+B. Các phân tử chất lỏng chuyển động hỗn loạn không ngừng về mọi phía, chiếm toàn bộ thể tích bình chứa.
+*C. Các phân tử chất lỏng dao động quanh vị trí cân bằng, vị trí này có thể di chuyển được.
+D. Các phân tử chất lỏng nằm sát nhau và hoàn toàn không thể di chuyển vị trí.
+Lời giải: Phân tử chất lỏng dao động xung quanh các vị trí cân bằng tạm thời, sau một thời gian vị trí cân bằng này lại dịch chuyển sang vị trí khác. **Chọn C**
+
+Câu 12. Khi quan sát hạt phấn hoa trong nước bằng kính hiển vi, ta thấy chúng chuyển động hỗn loạn. Chuyển động này chứng tỏ điều gì?
+A. Hạt phấn hoa là những sinh vật sống đang bơi.
+B. Các phân tử nước đứng yên nhưng hạt phấn hoa tự chuyển động.
+*C. Các phân tử nước chuyển động không ngừng.
+D. Có dòng nước chảy bên trong bình đựng.
+Lời giải: Thực tế, sự chuyển động của hạt phấn hoa là bằng chứng gián tiếp nhưng chắc chắn cho sự chuyển động không ngừng của các phân tử môi trường (nước). **Chọn C**
+
+Câu 13. Khi khoảng cách giữa hai phân tử $r = r_{0}$ (vị trí cân bằng phân tử), nhận xét nào sau đây về lực tương tác phân tử và thế năng phân tử là đúng?
+A. Lực đẩy phân tử có độ lớn bằng lực hút phân tử và thế năng phân tử bằng 0.
+*B. Hợp lực tương tác phân tử bằng 0 và thế năng phân tử đạt giá trị nhỏ nhất.
+C. Cả lực hút và lực đẩy phân tử đều bằng 0, thế năng phân tử bằng 0.
+D. Hợp lực tương tác phân tử đạt cực đại và thế năng phân tử đạt cực đại.
+Lời giải: Tại $r = r_{0}$, lực đẩy cân bằng với lực hút nên hợp lực tương tác phân tử bằng 0; đồng thời đây là vị trí cân bằng bền nên thế năng tương tác phân tử đạt giá trị cực tiểu (nhỏ nhất). **Chọn B**
+
+Câu 14. Một học sinh quan sát thấy khi dùng bơm tay để bơm xe đạp, sau một thời gian bơm thì phần đáy thân ống bơm nóng lên rõ rệt. Quá trình làm nóng đáy ống bơm diễn ra chủ yếu do
+A. ma sát giữa pít-tông và vách trong của ống bơm.
+*B. không khí bị nén nhanh thu công làm tăng nội năng.
+C. truyền nhiệt trực tiếp từ tay người sang vỏ ống bơm.
+D. nhiệt từ vòi bơm lan truyền ngược lại thân bơm.
+Lời giải: Khi ấn pít-tông nhanh, lực thực hiện công nén khí bên trong ống bơm. Công này chuyển hóa trực tiếp thành nội năng của khí, làm nhiệt độ của khí tăng vọt và truyền nhiệt làm nóng đáy ống bơm. **Chọn B**
+
+Câu 15. Một hòn đá khối lượng $m$ đang rơi tự do từ độ cao $h$ xuống đất. Trong quá trình rơi (khi chưa chạm đất và bỏ qua lực cản không khí), nội năng của hòn đá thay đổi như thế nào?
+A. Tăng dần do động năng của hòn đá tăng lên.
+B. Giảm dần do thế năng trọng trường của hòn đá giảm.
+C. Ban đầu tăng sau đó giảm do sự chuyển hóa giữa động năng và thế năng.
+*D. Không đổi vì không có sự trao đổi nhiệt hay thực hiện công lên các phân tử của hòn đá.
+Lời giải: Bỏ qua lực cản không khí, nhiệt độ và cấu trúc/thể tích của hòn đá không đổi, không có sự thực hiện công vi mô hay truyền nhiệt nên nội năng của hòn đá không thay đổi. **Chọn D**
+
+Câu 16. Một chất rắn ở nhiệt độ phòng có khoảng cách trung bình giữa các phân tử là $r_{0}$ (trạng thái cân bằng). Nếu đun nóng chất rắn này làm nó nở vì nhiệt, nhận xét nào sau đây mô tả đúng bản chất tương tác phân tử ở trạng thái mới?
+*A. Khoảng cách phân tử $r > r_{0}$, hợp lực tương tác giữa các phân tử có tác dụng hút.
+B. Khoảng cách phân tử $r < r_{0}$, hợp lực tương tác giữa các phân tử có tác dụng đẩy.
+C. Khoảng cách phân tử $r > r_{0}$, hợp lực tương tác giữa các phân tử có tác dụng đẩy.
+D. Khoảng cách phân tử $r < r_{0}$, hợp lực tương tác giữa các phân tử có tác dụng hút.
+Lời giải: Khi đun nóng, các phân tử dao động mạnh hơn và khoảng cách trung bình giữa chúng tăng lên ($r > r_{0}$). Do $r > r_{0}$, lực đẩy giảm nhanh hơn lực hút khiến hợp lực tương tác tổng cộng có tác dụng hút (xu hướng kéo các phân tử về vị trí cân bằng). **Chọn A**
+
+Câu 17. Biết nhiệt dung riêng của sắt lớn hơn của đồng ($c_{\text{sắt}} > c_{\text{đồng}}$). Thả một khối sắt nóng và một khối đồng nóng có cùng khối lượng và cùng nhiệt độ ban đầu vào hai cốc nước lạnh giống hệt nhau. Sau khi hệ đạt cân bằng nhiệt, phát biểu nào sau đây về nhiệt độ của nước trong hai cốc là đúng?
+A. Nhiệt độ nước ở hai cốc bằng nhau vì hai kim loại ban đầu có cùng nhiệt độ và cùng khối lượng.
+B. Nhiệt độ nước ở cốc chứa đồng lớn hơn vì đồng dẫn nhiệt tốt hơn sắt nên truyền nhiệt nhanh hơn.
+*C. Nhiệt độ nước ở cốc chứa sắt lớn hơn vì sắt tỏa ra nhiệt lượng lớn hơn cho nước.
+D. Nhiệt độ nước ở cốc chứa sắt nhỏ hơn vì sắt có nhiệt dung riêng lớn hơn nên khó tăng/giảm nhiệt độ hơn.
+Lời giải: Khối sắt tỏa nhiều nhiệt lượng hơn cho cốc nước tương ứng ($Q_{\text{sắt}} > Q_{\text{đồng}}$), dẫn đến cốc nước chứa sắt nhận được nhiều nhiệt năng hơn và nâng nhiệt độ cân bằng lên cao hơn. **Chọn C**
+
+Câu 18. Một quả cầu kim loại ở nhiệt độ $t_{2}$ được thả vào bình chứa chất lỏng ở nhiệt độ $t_{1}$ ($t_{1} > t_{2}$). Nhiệt lượng mà quả cầu thu vào đến khi cân bằng nhiệt là $Q$. Nếu tăng khối lượng của quả cầu lên gấp 2 lần nhưng vẫn giữ nguyên chất liệu và nhiệt độ ban đầu $t_{2}$, thì nhiệt lượng mà quả cầu thu vào đến khi đạt cân bằng nhiệt mới sẽ:
+A. Tăng gấp 2 lần.
+*B. Tăng nhưng ít hơn 2 lần.
+C. Không thay đổi.
+D. Giảm đi một nửa.
+Lời giải: Học sinh thường nghĩ $Q = mc\Delta t \propto m$ nên chọn A (gấp 2 lần). Tuy nhiên, khi tăng khối lượng quả cầu (tăng nhiệt dung $C_{2}$), nhiệt độ cân bằng $t^{'}$ sẽ bị kéo hạ thấp xuống gần $t_{2}$ hơn ($\Delta t^{'} < \Delta t$). Do đó, $\Delta t$ của quả cầu giảm đi, làm cho nhiệt lượng thu vào tăng ít hơn 2 lần. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Dưới đây là các phát biểu về nhiệt động lực học.
+a) Khi khoảng cách giữa các phân tử tăng thì thế năng phân tử giảm. (S)
+b) Khi nhiệt độ tăng thì động năng trung bình của các phân tử tăng. (Đ)
+c) Khi khoảng cách giữa các phân tử tăng thì cả lực hút và lực đẩy phân tử đều yếu đi. (Đ)
+d) Thế năng của phân tử phụ thuộc nhiệt độ của vật. (S)
+Lời giải: a) Sai: Có thể tăng hoặc giảm
+b) Đúng: 
+c) Đúng: 
+d) Sai: . Thế năng của phân tử phụ thuộc thể tích của vật.
+
+Câu 2. Động cơ nhiệt là một phát minh vĩ đại của nhân loại, nó mở đầu cho cuộc cách mạng công nghiệp trên thế giới. Động cơ nhiệt là một ứng dụng của định luật I của nhiệt động lực học. Hình bên là sơ đồ nguyên tắc hoạt động của động cơ nhiệt, bên trong động cơ có các tác nhân thực hiện quá trình sinh công (hơi nước, hỗn hợp nhiên liệu khí.).
+Hình: de/hinh/thaythanh-a04-h2.png
+a) Quá trình truyền nhiệt từ nguồn nóng cho tác nhân làm cho nội năng của tác nhân tăng lên. (Đ)
+b) Toàn bộ nhiệt lượng mà tác nhân nhận được từ nguồn nóng đều được biến thành công. (S)
+c) Nếu không có nguồn lạnh thì nhiệt độ của tác nhân sẽ tăng lên rất nhanh và dẫn đến hỏng động cơ. (Đ)
+d) Trong động cơ đốt trong, tác nhân là hỗn hợp khí trộn nhiên liệu trong xilanh. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: 
+c) Đúng: 
+d) Đúng: 
+
+Câu 3. Hình vẽ mô tả thí nghiệm của nhà vật lý Joule về mối liên hệ giữa công, nội năng và nhiệt lượng. Thí nghiệm này là cơ sở thực nghiệm hình thành định luật I của nhiệt động lực học.
+Hình: de/hinh/thaythanh-a04-h3.png
+a) Trong thí nghiệm này, công do vật nặng sinh ra đã làm quay cánh cản khiến nước nóng lên. (Đ)
+b) Định luật I của nhiệt động lực học được xây dựng dựa trên các thí nghiệm do Joule thực hiện trong giai đoạn 1844-1854. (Đ)
+c) Nội năng của nước chỉ tăng do nước nhận nhiệt lượng từ môi trường xung quanh. (S)
+d) Trong hệ kín lý tưởng, nếu không có trao đổi nhiệt với môi trường (Q $= 0$), độ biến thiên nội năng $\Delta U = A$ (Đ)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Sai: Do công vật nặng sinh ra làm quay cánh cản
+d) Đúng: 
+
+Câu 4. Một học sinh làm thí nghiệm để xác định nhiệt dung riêng của một chất khi ở thể rắn và thể lỏng. Học sinh đã chuẩn bị các vật tư và dụng cụ sau: Một lượng chất rắn tinh thể có khối lượng $m$; Một nhiệt lượng kế cách nhiệt có kèm theo nhiệt kế; Một nguồn điện điều chỉnh được công suất, có kèm theo oát kế để đo công suất phát điện; Một đồng hồ bấm giờ.
+Học sinh thực hiện thí nghiệm theo các bước như sau: (I) Cho lượng chất vào nhiệt lượng kế; (II) Bật nguồn và điều chỉnh công suất cấp nhiệt đến giá trị $P$, giữ nguyên công suất trong suốt quá trình thí nghiệm; (III) Cho đồng hồ chạy, ghi thời gian cấp nhiệt và nhiệt độ bên trong nhiệt lượng kế vào bảng; (IV) Dựa vào bảng số liệu thực nghiệm, học sinh vẽ được đồ thị ở hình bên:
+Giả sử toàn bộ nhiệt lượng cung cấp đều được chất hấp thụ, mọi thất thoát nhiệt là không đáng kể. Bỏ qua sự bay hơi và ngưng tụ của khối chất trong quá trình cấp nhiệt.
+Hình: de/hinh/thaythanh-a04-h4.png
+a) Trong khoảng thời gian từ $t_{3}$ đến $t_{4}$, chất tồn tại ở thể lỏng và thể khí. (Đ)
+b) Nhiệt độ sôi của chất là $T_{12}$ và nhiệt độ nóng chảy của chất là $T_{34}$. (S)
+c) Ở thể lỏng, nhiệt dung riêng của chất có thể tính bằng công thức $\frac{P.m.\left( t_{3} - t_{2} \right)}{T_{34} - T_{12}}$. (S)
+d) Nhiệt lượng mà chất nhận vào trong khoảng thời gian từ 0 đến $t_{1}$ lớn hơn nhiệt lượng mà chất nhận vào trong khoảng thời gian từ $t_{2}$ đến $t_{3}$. (S)
+Lời giải: a) Đúng: 
+b) Sai: Nhiệt độ sôi của chất là $T_{34}$ và nhiệt độ nóng chảy của chất là $T_{12}$.
+c) Sai: Không thỏa mãn thứ nguyên hay đơn vị của nhiệt dung riêng
+d) Sai: $Q_{\text{ran thu~}} = Pt_{1}$ và $Q_{\text{long thu~}} = P(t_{3} - t_{2})$ mà $t_{1} < t_{3} - t_{2}$ ⇒ ${Q_{\text{ran thu~}} < Q}_{\text{long thu~}}$, tức nhiệt lượng mà chất nhận vào khi ở thể rắn nhỏ hơn nhiệt lượng mà chất nhận vào khi ở thể lỏng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một mẫu hợp kim ở nhiệt độ $300\text{ K}$ được đun nóng đến $120\text{ }^{\circ}\text{C.}$ Độ biến thiên nhiệt độ của mẫu hợp kim này theo thang Celsius là bao nhiêu $\text{ }^{\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 93
+Lời giải: Trả lời ngắn: 93
+Hình: de/hinh/thaythanh-a04-h5.png
+
+Câu 2. Rót từ từ $0,5\text{ kg}$ nước ở $80^{\circ}\text{C}$ vào một bình chứa $2\text{ kg}$ chất liquid $X$ đang ở $20^{\circ}\text{C.}$ Khi có cân bằng nhiệt, nhiệt độ hệ là $40^{\circ}\text{C.}$ Bỏ qua hao phí nhiệt ra môi trường và nhiệt dung của bình. Cho nhiệt dung riêng của nước là $4200\text{ J/kgK}$. Nhiệt dung riêng của chất $X$ là bao nhiêu J/kgK?
+Đáp án: 2100
+Lời giải: Trả lời ngắn: 2100
+Hình: de/hinh/thaythanh-a04-h6.png
+
+Câu 3. Hai vật A và B có tỉ số khối lượng $m_{A}/m_{B} = 2/3$ và tỉ số nhiệt dung riêng $c_{A}/c_{B} = 3$. Khi cung cấp cho A nhiệt lượng $Q$ và B nhiệt lượng $2Q$ thì tỉ số độ tăng nhiệt độ của vật B so với độ tăng nhiệt độ của vật A là bao nhiêu?
+Đáp án: 4
+Lời giải: Trả lời ngắn: 4
+Hình: de/hinh/thaythanh-a04-h7.png
+
+Câu 4. Một bình đun bằng nhôm khối lượng $200\text{ g}$ chứa $0,5\text{ kg}$ nước ở $20^{\circ}\text{C.}$ Cung cấp một nhiệt lượng $Q = 18208\text{ J}$ cho bình nước. Cho nhiệt dung riêng của nhôm là $880\text{ J/kgK}$ và của nước là $4200\text{ J/kgK}$ (bỏ qua hao phí môi trường). Nhiệt độ sau cùng của nước là bao nhiêu độ C?
+Đáp án: 28
+Lời giải: Trả lời ngắn: 28
+Hình: de/hinh/thaythanh-a04-h8.png
+
+Câu 5. Một bình chứa $0,5\text{ kg}$ nước ở $20^{\circ}\text{C.}$ Người ta dùng một thiết bị đun có công suất $500\text{ W}$ để đun lượng nước trên đến khi bắt đầu sôi ($100^{\circ}\text{C}$). Biết nhiệt dung riêng của nước là $4200\text{ J/(kg.K)}$ và hiệu suất đun của thiết bị là $80\%$. Thời gian đun nước là bao nhiêu giây?
+Đáp án: 420
+Lời giải: Trả lời ngắn: 420
+Hình: de/hinh/thaythanh-a04-h9.png
+Hình: de/hinh/thaythanh-a04-h10.png
+Hình: de/hinh/thaythanh-a04-h11.png
+
+Câu 6. Một động cơ nhiệt có hiệu suất $H = 25\%$ tỏa ra cho nguồn lạnh nhiệt lượng $300\text{ J}$ trong mỗi chu trình. Nếu sử dụng toàn bộ công do động cơ này sinh ra để kéo một vật khối lượng $2\text{ kg}$ trượt đều trên mặt phẳng nằm ngang với hệ số ma sát $\mu = 0,2$ thì vật chuyển động được quãng đường bằng bao nhiêu m? Lấy $g = 10\text{ m/s}^{2}$.
+Đáp án: 25
+Lời giải: Trả lời ngắn: 25
+Hình: de/hinh/thaythanh-a04-h12.png
+Hình: de/hinh/thaythanh-a04-h13.png
+Hình: de/hinh/thaythanh-a04-h14.png

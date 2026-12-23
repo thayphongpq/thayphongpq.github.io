@@ -1,0 +1,236 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A09
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong quá trình sôi ở áp suất không đổi, nhiệt độ của chất lỏng tinh khiết
+A. tăng.
+B. thay đổi không đều.
+C. giảm.
+*D. không đổi.
+Lời giải: **Chọn D**
+
+Câu 2. Quá trình một chất chuyển từ thể lỏng sang thể khí của các chất được gọi là
+A. nóng chảy.
+*B. hoá hơi.
+C. đông đặc.
+D. ngưng tụ.
+Lời giải: **Chọn B**
+
+Câu 3. Hiện tượng hình thành bông tuyết trong không khí là kết quả trực tiếp của quá trình
+A. kết tinh
+*B. ngưng kết
+C. nóng chảy
+D. bay hơi
+Lời giải: Ngưng kết *(chuyển trực tiếp từ thể hơi sang thể rắn)*. **Chọn B**
+
+Câu 4. Khi bạn mở cửa tủ lạnh vào mùa hè, "hơi trắng" sẽ xuất hiện gần cửa tủ lạnh. Quá trình hình thành "hơi trắng" là
+A. sự nóng chảy.
+B. sự bay hơi.
+*C. sự ngưng tụ.
+D. sự thăng hoa.
+Lời giải: Sự ngưng tụ *(hơi nước trong không khí gặp lạnh tạo thành giọt nước li ti)*. **Chọn C**
+
+Câu 5. Theo mô hình động học phân tử chất khí, các phân tử khí
+A. chỉ dao động quanh vị trí cân bằng cố định.
+*B. chuyển động hỗn loạn không ngừng.
+C. luôn chuyển động cùng một hướng.
+D. không va chạm với thành bình.
+Lời giải: **Chọn B**
+
+Câu 6. Định luật Boyle được áp dụng cho một lượng khí xác định khi
+*A. nhiệt độ của khí không đổi.
+B. áp suất của khí không đổi.
+C. thể tích của khí không đổi.
+D. khối lượng riêng của khí không đổi.
+Lời giải: **Chọn A**
+
+Câu 7. Một lượng khí xác định được nén đẳng nhiệt sao cho thể tích giảm. Khi đó áp suất của khí
+A. giảm.
+*B. tăng.
+C. không đổi.
+D. lúc đầu tăng rồi giảm.
+Lời giải: tăng (theo định luật Boyle, áp suất tỉ lệ nghịch với thể tích). **Chọn B**
+
+Câu 8. Trong quá trình đằng nhiệt của một khối khí lí tưởng xác định, trạng thái của khí tuân theo định luật:
+*A. Boyle
+B. Charles
+C. Faraday
+D. Newton
+Lời giải: **Chọn A**
+
+Câu 9. Gọi p, V lần lượt là áp suất, thể tích của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Boyle?
+*A. pV = hằng số.
+B. p/V = hằng số.
+C. p²V = hằng số.
+D. pV² = hằng số.
+Lời giải: **Chọn A**
+
+Câu 10. Hệ thức nào sau đây cho biết mối liên hệ giữa khối lượng riêng D và áp suất p của một lượng khí xác định trong quá trình biến đổi đằng nhiệt
+A. p₁D₁ = p₂D₂
+*B. p₁D₂ = p₂D₁
+C. 2p₁D₁ = p₂D₂
+D. 2p₁D₂ = p₂D₁
+Lời giải: $p_{1}V_{1} = p_{2}V_{2}$ mà $V = \frac{m}{D} \Rightarrow \frac{p_{1}}{D_{1}} = \frac{p_{2}}{D_{2}}$ ⇒$\ p_{1}D_{2} = p_{2}D_{1}$. **Chọn B**
+
+Câu 11. Đường biểu diễn quá trình đằng nhiệt của một lượng khí xác định trong đồ thị khí p-T là một đường:
+A. Hyperbol
+B. Đường thẳng kéo dài qua góc tọa độ
+*C. Đường thẳng vuông góc với trục OT
+D. Đường thẳng vuông góc với trục Op
+Lời giải: **Chọn C**
+
+Câu 12. Trong một xi lanh kính được cách nhiệt với môi trường, một khối khí xác định bị nén làm thể tích của khí giảm thì nội năng của vật
+*A. tăng lên
+B. Giảm xuống
+C. Không đổi
+D. Có thể tăng hoặc giảm
+Lời giải: $Q = 0,A > 0 \Rightarrow \Delta U = Q + A > 0$. **Chọn A**
+
+Câu 13. Số Avogadro biểu thị:
+A. Số phân tử (hoặc nguyên tử) có trong một mol chất, có giá trị gần bằng 6,02.10²³mol$^{+1}$
+B. Số mol chất có trong một phân tử (hoặc nguyên tử) chất, có giá trị gần bằng 6,02.10²³mol$^{+1}$
+*C. Số phân tử (hoặc nguyên tử) có trong một mol chất, có giá trị gần bằng 6,02.10²³mol$^{-1}$
+D. Số mol chất có trong một phân tử (hoặc nguyên tử) chất, có giá trị gần bằng 6,02.10²³mol$^{-1}$
+Lời giải: **Chọn C**
+
+Câu 14. Khi một chất lỏng đang sôi ở áp suất chuẩn, nếu ta tiếp tục cung cấp thêm nhiệt lượng thì:
+A. Nhiệt độ của chất lỏng tiếp tục tăng lên
+*B. Nhiệt độ của chất lỏng không đổi
+C. Nhiệt độ của chất lỏng giảm xuống do sự bay hơi mang theo nhiệt.
+D. Các phân tử chất lỏng sẽ chuyển động chậm lại.
+Lời giải: Nhiệt độ của chất lỏng không đổi (nhiệt lượng cung cấp dùng để hóa hơi). **Chọn B**
+
+Câu 15. Áp suất của chất khí lên thành bình được gây ra chủ yếu bởi
+A. trọng lượng của các phân tử khí.
+B. lực hút giữa các phân tử khí.
+*C. sự va chạm của các phân tử khí với thành bình.
+D. sự chuyển động có hướng của toàn bộ khối khí.
+Lời giải: **Chọn C**
+
+Câu 16. Bình nhiệt lượng kế có lớp không khí giữa hai thành bình. Tác dụng chính của lớp không khí là
+A. làm nhiệt độ của chất lỏng trong bình luôn tăng.
+*B. hạn chế sự truyền nhiệt bằng dẫn nhiệt qua thành bình.
+C. làm nội năng của chất lỏng không đổi trong mọi điều kiện.
+D. ngăn hoàn toàn sự truyền năng lượng bằng bức xạ.
+Lời giải: không khí dẫn nhiệt kém**. Chọn B**
+
+Câu 17. Gọi p, V lần lượt là áp suất và thể tích của một lượng khí lí tưởng xác định. Trong hệ tọa độ (p,V) đồ thị biểu diễn quá trình đẳng nhiệt của lượng khí này có dạng
+A. đoạn thẳng song song trục OV.
+B. đoạn thẳng có đường kéo dài qua gốc tọa độ O.
+C. đoạn thẳng song song trục Op.
+*D. một phần của một nhánh đường hyperbol.
+Lời giải: **Chọn D**
+Hình: de/hinh/thaythanh-a09-h2.png
+
+Câu 18. Cho đồ thị khí như hình bên biểu diễn các đường đằng nhiệt của một khối khí lí tưởng xác định ở nhiệt độ T₁ và T₂. So sánh:
+A. T₁ > T₂
+*B. T₁ \< T₂
+C. T₁ = T₂
+D. Chưa đủ dữ kiện
+Lời giải: **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Quan sát một hạt khói rất nhỏ lơ lửng trong không khí bằng kính hiển vi, người ta thấy hạt chuyển động hỗn loạn liên tục, mặc dù không khí trong phòng không có dòng đối lưu đáng kể. Để khảo sát chuyển động này, học sinh đánh dấu vị trí của hạt tại những khoảng thời gian bằng nhau rồi nối các vị trí liên tiếp, thu được đường biểu diễn chuyển động như hình bên.
+Hình: de/hinh/thaythanh-a09-h3.png
+a) Hạt khói chuyển động hỗn loạn vì liên tục chịu tác dụng không cân bằng của các phân tử không khí va chạm vào nó từ nhiều phía. (Đ)
+b) Không khí đứng yên về mặt vĩ mô chứng tỏ các phân tử không khí bên trong cũng đứng yên. (S)
+c) Đường gấp khúc quan sát được không phải là quỹ đạo chuyển động của một phân tử không khí riêng lẻ. (Đ)
+d) Chuyển động Brown là một cơ sở thực nghiệm quan trọng để đề xuất giả thuyết "các phân tử khí chuyển động hỗn loạn không ngừng" (Đ)
+Lời giải: a) Đúng: Hạt khói có kích thước đủ nhỏ nên tại mỗi thời điểm, tổng hợp lực do các phân tử không khí xung quanh va chạm vào nó từ mọi phía không triệt tiêu (lực va chạm không cân bằng), làm hạt khói đổi hướng liên tục và chuyển động hỗn loạn.
+b) Sai: Ở cấp độ vĩ mô không khí có thể đứng yên, nhưng ở cấp độ vi mô, các phân tử khí luôn chuyển động nhiệt hỗn loạn không ngừng theo mọi hướng.
+c) Đúng: Đường gấp khúc này ghi lại vị trí của **hạt khói** tại các thời điểm rời rạc rồi nối lại, không phải là quỹ đạo của phân tử không khí (các phân tử khí có kích thước quá nhỏ, không thể quan sát trực tiếp bằng kính hiển vi quang học thông thường).
+d) Đúng: Hiện tượng chuyển động Brown là một trong những bằng chứng thực nghiệm trực quan và quan trọng nhất chứng minh các nguyên tử/phân tử cấu tạo nên vật chất luôn chuyển động hỗn loạn không ngừng.
+
+Câu 2. Là một học sinh yêu thích môn Khoa học tự nhiên, bạn Thành nhận thấy rằng nước biển hoặc dung dịch chứa chất tan thường khó đông đặc hơn nước tinh khiết khi ở nhiệt độ thấp. Thành quyết định thực hiện một nghiên cứu để tìm hiểu về ảnh hưởng của nồng độ đường glucose hòa tan trong nước đến nhiệt độ đông đặc (điểm đóng băng) của dung dịch.
+Thành chuẩn bị bộ dụng cụ thí nghiệm gồm: cân điện tử có độ chia nhỏ nhất $0,1\text{ g}$, nhiệt kế điện tử đo được nhiệt độ âm với độ chia nhỏ nhất $0,1^{\circ}\text{C}$, bình thủy tinh, đường glucose tinh khiết, nước cất và hệ thống làm lạnh cấp đông sâu.
+Bạn Thành đặt ra hai giả thuyết khoa học: - Giả thuyết (I): *Nhiệt độ đông đặc của dung dịch đường glucose luôn thấp hơn nhiệt độ đông đặc của nước tinh khiết*. - Giả thuyết (II): *Nhiệt độ đông đặc (*$^{\circ}\text{C}$*) của dung dịch giảm tuyến tính theo nồng độ phần trăm* $C(\%)$ *của dung dịch*.
+Tiến trình thí nghiệm được thực hiện theo các bước: - Bước 1: Lấy $m_{0}$ gam nước cất cho vào bình thủy tinh, đặt vào hệ thống làm lạnh và quan sát thời điểm xuất hiện tinh thể đá đầu tiên để xác định nhiệt độ đông đặc $t = 0,0^{\circ}\text{C}$, ghi vào bảng số liệu (lần đo 1). - Bước 2: Cân xấp xỉ $m_{0}$ gam nước cất và hòa tan thêm khoảng $m$ gam đường glucose vào bình. Đưa dung dịch vào hệ thống làm lạnh, theo dõi và ghi lại nhiệt độ đông đặc $t$ ($^{\circ}\text{C}$). - Bước 3: Lặp lại thí nghiệm thêm 4 lần với lượng nước cất ban đầu xấp xỉ $m_{0}$ gam và tăng dần lượng đường hòa tan.
+Kết quả thí nghiệm thu được thể hiện ở bảng dưới đây:
+Biết rằng nồng độ phần trăm của dung dịch được tính bằng công thức: $C(\%) = \frac{m}{m_{0} + m} \cdot 100\%$
+Hình: de/hinh/thaythanh-a09-h4.png
+a) Giả thuyết của bạn Thành bao gồm 2 nội dung khoa học độc lập cần kiểm chứng. (Đ)
+b) Lần đo 1 nhằm xác định nhiệt độ đông đặc của nước cất tinh khiết để làm giá trị đối chứng cho các lần đo tiếp theo. (Đ)
+c) Kết quả thực nghiệm là cơ sở để chấp nhận giả thuyết (I) trong phạm vi điều kiện thí nghiệm. (Đ)
+d) Kết quả thí nghiệm đã khẳng định giả thuyết (II) của bạn Thành là hoàn toàn đúng. (S)
+Lời giải: a) Đúng: Giả thuyết bao gồm 2 nội dung riêng biệt:
+Nội dung (I): Nhiệt độ đông đặc của dung dịch thấp hơn nước tinh khiết.
+Nội dung (II): Nhiệt độ đông đặc giảm tuyến tính theo nồng độ phần trăm $C(\%)$.
+b) Đúng: Lần đo 1 sử dụng nước cất tinh khiết ($m = 0\text{ g}$) nhằm tạo ra mẫu đối chứng (mốc so sánh) với nhiệt độ đông đặc $0,0^{\circ}\text{C}$ để so sánh với các dung dịch đường thu được ở các bước sau.
+c) Đúng: Quan sát bảng số liệu ta thấy, ở các lần đo từ 2 đến 6, khi hòa tan đường vào nước ($m > 0$), nhiệt độ đông đặc của dung dịch luôn nhỏ hơn $0,0^{\circ}\text{C}$ (giảm từ $- 0,5^{\circ}\text{C}$ xuống $- 2,5^{\circ}\text{C}$). Điều này chứng minh nhiệt độ đông đặc của dung dịch luôn thấp hơn nước tinh khiết, do đó giả thuyết (I) được chấp nhận.
+d) Sai: Nồng độ phần trăm $C(\%)$ được tính theo công thức $C(\%) = \frac{m}{m_{0} + m} \cdot 100\%$.
+Tính nồng độ phần trăm tại các lần đo:
+o Lần 2: $C_{2} = \frac{25}{498 + 25} \cdot 100\% \approx 4,78\%$
+o Lần 3: $C_{3} = \frac{50}{502 + 50} \cdot 100\% \approx 9,06\%$
+o Lần 4: $C_{4} = \frac{75}{499 + 75} \cdot 100\% \approx 13,07\%$
+o Lần 5: $C_{5} = \frac{100}{501 + 100} \cdot 100\% \approx 16,64\%$
+o Lần 6: $C_{6} = \frac{125}{500 + 125} \cdot 100\% = 20,00\%$
+Mặc dù nhiệt độ đông đặc $T$ giảm đều mỗi lần $0,5^{\circ}\text{C}$ khi khối lượng đường $m$ tăng đều khoảng $25\text{ g}$, nhưng nồng độ phần trăm $C(\%)$ tăng không đều ($\Delta C_{2} \approx 4,78\%$, $\Delta C_{3} \approx 4,28\%$, $\Delta C_{4} \approx 4,01\%$, $\Delta C_{5} \approx 3,57\%$, $\Delta C_{6} \approx 3,36\%$).
+Do đó, tỉ số giữa độ giảm nhiệt độ đông đặc và độ tăng nồng độ phần trăm $\frac{\Delta T}{\Delta C}$ không phải là một hằng số. Vì vậy, nhiệt độ đông đặc không giảm tuyến tính theo nồng độ phần trăm $C(\%)$. Giả thuyết (II) bị bác bỏ bởi kết quả thực nghiệm.
+
+Câu 3. Có thể sử dụng bộ thí nghiệm (hình bên) để tìm hiểu về mối liên hệ giữa áp suất và thể tích của một lượng khí xác định ở nhiệt độ không đổi.
+Hình: de/hinh/thaythanh-a09-h5.png
+a) Trình tự thí nghiệm: Nén cực nhanh khí trong xi lanh; Ghi giá trị thể tích và giá trị áp suất khí; Lặp lại các thao tác. (S)
+b) Với kết quả thu được ở bảng bên, công thức liên hệ áp suất theo thể tích là $p = \frac{23}{V}$; $p$ đo bằng bar ($1\text{ bar} = 10^{5}\text{ Pa}$), $V$ đo bằng $\text{cm}^{3}$. (Đ)
+c) Trong thực tế, khi làm thí nghiệm ta nên sử dụng xi lanh cách nhiệt để giúp nhiệt độ khí không đổi. (S)
+d) Thí nghiệm này đã chứng minh được định luật Boyle. (S)
+Lời giải: a) Sai: Trong quá trình khảo sát quá trình đẳng nhiệt, ta phải nén/dãn pít-tông **thật chậm** để khí kịp trao đổi nhiệt với môi trường nhằm giữ cho nhiệt độ của khối khí không đổi. Nếu nén "cực nhanh", nhiệt độ khối khí sẽ tăng lên làm sai lệch kết quả thí nghiệm.
+b) Đúng: Các lần đo đều có
+c) Sai: Nếu dùng xi lanh cách nhiệt, khi nén khí, công cơ học thực hiện sẽ làm tăng nội năng khiến nhiệt độ khí tăng lên mà không thể tỏa nhiệt ra môi trường. Xi lanh cần **dẫn nhiệt tốt** và dịch chuyển pít-tông chậm để nhiệt độ của khối khí luôn cân bằng với nhiệt độ phòng.
+d) Sai: Thí nghiệm này chỉ KIỂM CHỨNG được định luật Boyle.
+Hình: de/hinh/thaythanh-a09-h8.png
+
+Câu 4. Để xác định đồng thời nhiệt hóa hơi riêng $L$ và nhiệt dung riêng $c$ của một chất lỏng có khối lượng ban đầu $M$, một nhóm học sinh thiết lập phương án thí nghiệm hạn chế ảnh hưởng của sự trao đổi nhiệt với môi trường. Họ sử dụng các dụng cụ: ấm đun có thể điều chỉnh công suất, nhiệt kế, cân điện tử và đồng hồ bấm giờ.
+Giả thiết rằng khi chất lỏng sôi ở nhiệt độ $T_{2}$, tốc độ tỏa nhiệt ra môi trường là một hằng số $q$ không đổi. Trong giai đoạn đun chất lỏng từ nhiệt độ ban đầu $T_{1}$ (bằng nhiệt độ môi trường) đến nhiệt độ sôi $T_{2}$, tốc độ tỏa nhiệt trung bình ra môi trường bằng $\frac{q}{2}$. Bỏ qua sự hóa hơi của chất lỏng trước khi sôi và nhiệt dung của ấm đun.
+Nhóm học sinh tiến hành các bước thí nghiệm sau:
+- Bước 1: Đun khối lượng chất lỏng $M$ từ nhiệt độ $T_{1}$ đến $T_{2}$ bằng công suất cấp nhiệt $P_{0}$ không đổi trong thời gian $t_{0}$.
+- Bước 2: Khi chất lỏng bắt đầu sôi tại $T_{2}$, duy trì công suất cấp nhiệt $P_{1}$ không đổi trong khoảng thời gian $t_{1}$, xác định được khối lượng chất lỏng bị hóa hơi là $m_{1}$.
+- Bước 3: Điều chỉnh công suất cấp nhiệt đến giá trị $P_{2}$ ($P_{2} > P_{1}$), duy trì trong khoảng thời gian $t_{2}$, xác định được khối lượng chất lỏng bị hóa hơi thêm là $m_{2}$.
+a) Nhiệt lượng mà chất lỏng hấp thụ để hóa hơi ở Bước 2 là $P_{1}t_{1}$. (S)
+b) Tốc độ tỏa nhiệt ra môi trường khi chất lỏng sôi được xác định là $q = \frac{P_{2}m_{1}t_{2} - P_{1}m_{2}t_{1}}{m_{1}t_{2} - m_{2}t_{1}}$. (Đ)
+c) Nhiệt hóa hơi riêng của chất lỏng được xác định bởi công thức $L = \frac{\left( P_{2} - P_{1} \right)t_{1}t_{2}}{m_{2}t_{1} - m_{1}t_{2}}$. (Đ)
+d) Nhiệt dung riêng $c$ của chất lỏng được tính theo công thức $c = \frac{\left( 2P_{0} - q \right)t_{0}}{2M\left( T_{2} - T_{1} \right)}$. (Đ)
+Lời giải: **a)** **Sai.** Ở Bước 2, tổng năng lượng nhiệt mà ấm cung cấp là $Q_{cung\, cấp} = P_{1}t_{1}$. Tuy nhiên, trong thời gian $t_{1}$, có một phần nhiệt lượng $Q_{hao\, phí} = qt_{1}$ truyền ra môi trường. Do đó, nhiệt lượng mà chất lỏng thực sự hấp thụ để hóa hơi là $Q_{hấp\, thụ} = Lm_{1} = P_{1}t_{1} - qt_{1} < P_{1}t_{1}$.
+b) Đúng: Trong quá trình sôi ở Bước 2 và Bước 3, nhiệt độ của chất lỏng không đổi ($T_{2}$), do đó tốc độ tỏa nhiệt ra môi trường $q$ là hằng số không đổi.
+Phương trình cân bằng nhiệt cho Bước 2: $P_{1}t_{1} = Lm_{1} + qt_{1}$
+⇒ $P_{1}m_{2}t_{1} = Lm_{1}m_{2} + qm_{2}t_{1}$ (1) và $P_{1}t_{1}t_{2} = Lm_{1}t_{2} + qt_{1}t_{2}$ (2)
+Phương trình cân bằng nhiệt cho Bước 3: $P_{2}t_{2} = Lm_{2} + qt_{2}$
+⇒ $P_{2}m_{1}t_{2} = {Lm}_{1}m_{2} + qm_{1}t_{2}$ (3) và $P_{2}{t_{1}t}_{2} = Lm_{2}t_{1} + {qt}_{1}t_{2}$ (4)
+Lấy $(3) - (1)$ được ${P_{2}m_{1}t_{2} - P}_{1}m_{2}t_{1} = q({m_{1}t_{2} - m}_{2}t_{1})$ ⇒ $q = \frac{P_{2}m_{1}t_{2} - P_{1}m_{2}t_{1}}{m_{1}t_{2} - m_{2}t_{1}}$
+c) Đúng: Lấy $(4) - (2)$ được $\left( P_{2} - P_{1} \right)t_{1}t_{2} = L(m_{2}t_{1} - m_{1}t_{2}) \Rightarrow L = \frac{\left( P_{2} - P_{1} \right)t_{1}t_{2}}{m_{2}t_{1} - m_{1}t_{2}}$
+d) Đúng: Ở Bước 1, chất lỏng được đun nóng từ nhiệt độ $T_{1}$ đến $T_{2}$. Nhiệt lượng do nguồn cung cấp là $Q_{0} = P_{0}t_{0}$. Tốc độ tỏa nhiệt trung bình ra môi trường là $q_{tb} = \frac{q}{2}$, nên nhiệt lượng hao phí ra môi trường trong thời gian $t_{0}$ là $Q_{hp1} = \frac{q}{2}t_{0}$.
+Nhiệt lượng chất lỏng hấp thụ để tăng nhiệt độ từ $T_{1}$ đến $T_{2}$ là $Q_{tăng\, nhiệt} = Mc\left( T_{2} - T_{1} \right)$.
+Theo định luật bảo toàn năng lượng: $P_{0}t_{0} - \frac{q}{2}t_{0} = Mc\left( T_{2} - T_{1} \right) \Longrightarrow c = \frac{\left( 2P_{0} - q \right)t_{0}}{2M\left( T_{2} - T_{1} \right)}$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Nén khí còn 25 cm³, hỏi áp suất lúc sau lớn gấp bao nhiêu lần so với ban đầu?
+Đáp án: 4
+Lời giải: Đẳng nhiệt ⇒ $p_{1}V_{1} = p_{2}V_{2} \Rightarrow \frac{p_{2}}{p_{1}} = \frac{V_{1}}{V_{2}} = \frac{100}{25} = 4$
+Trả lời ngắn: 4
+
+Câu 2. Kéo giãn khí làm cho áp suất lúc sau chỉ còn một nửa ban đầu, thể tích khí lúc sau là bao nhiêu lít?
+Đáp án: 0,2
+Lời giải: Đẳng nhiệt ⇒ $p_{1}V_{1} = p_{3}V_{3} \Rightarrow 100 = 1/2.V_{3}$ ⇒ $V_{3} = 200cm^{3} = 0,2l$
+Trả lời ngắn: 0,2
+*Nội dung câu 3 và 4:* Một lượng khí lí tưởng được chứa kín trong xi-lanh. Ban đầu, khí có áp suất $1,{00.10}^{3}\text{ Pa}$ và thể tích $0,600\text{ dm}^{3}$. Ở giai đoạn 1, khí được nén chậm đẳng nhiệt không làm thay đổi nội năng của khối khí đến thể tích $0,400\text{ dm}^{3}$. Ở giai đoạn 2, xi-lanh được cách nhiệt và khí tiếp tục bị nén, nhận công 45 J. Ở giai đoạn 3, pít-tông được giữ cố định, lớp cách nhiệt được tháo ra và khí truyền 18 J năng lượng nhiệt ra môi trường.
+
+Câu 3. Áp suất của khí ở cuối giai đoạn 1 bằng bao nhiêu kilopascal?
+Đáp án: 1,5
+Lời giải: $p_{0}V_{0} = p_{1}V_{1}$ ⇒ $10^{3}.0,6 = p_{1}.0,4$ ⇒ $p_{1} = 1500Pa = 1,5kPa$
+Trả lời ngắn: 1,5
+
+Câu 4. Độ biến thiên nội năng của khối khí từ đầu giai đoạn 1 đến cuối giai đoạn 3 bằng bao nhiêu joule (kết quả lấy đến hàng đơn vị)?
+Đáp án: 27
+Lời giải: $\mathrm{\Delta}U = 45 - 18 = 27$ J
+Trả lời ngắn: 27
+
+Câu 5. Một lượng khí được nén đẳng nhiệt từ thể tích 6 lít đến 4 lít thì áp suất khí tăng thêm 0,75 atm. Áp suất ban đầu của khí là bao nhiêu atm (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,5
+Lời giải: $pV = const \Rightarrow p.6 = (p + 0,75).4 \Rightarrow p = 1,5atm$
+Trả lời ngắn: 1,5
+
+Câu 6. Như hình vẽ, một bình gồm hai ống hình trụ nối nhau, hai piston A và B có khối lượng, tiết diện tương ứng là $m_{A} = 8\text{ }kg$ và $m_{B} = 12\text{ }kg,{\text{ }S}_{A} = 8{\text{ }cm}^{2}$ và $S_{B} = 24{\text{ }cm}^{2}$. Hai piston được nối với nhau bởi một thanh cứng nhẹ có thể trượt không ma sát. Giữa hai piston có một lượng khí lí tưởng, phía trên $A$ là chân không, phía dưới $B$ là khí quyển. Hệ đang ở trạng thái cân bằng. Biết áp suất khí quyển là $10^{5}\text{ }Pa$ và gia tốc rơi tự do là $10\text{ }m/s^{2}$. Áp suất của khí giữa hai piston là bao nhiêu kPa?
+Hình: de/hinh/thaythanh-a09-h7.png
+Đáp án: 25
+Lời giải: Trả lời ngắn: 25
+Hình: de/hinh/thaythanh-a09-h9.png
+Hình: de/hinh/thaythanh-a09-h10.png

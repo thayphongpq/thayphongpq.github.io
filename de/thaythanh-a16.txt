@@ -1,0 +1,226 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A16
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Quá trình chất ở thể rắn chuyển sang thể khí được gọi là
+A. sự bay hơi.
+B. sự ngưng tụ.
+*C. sự thăng hoa.
+D. sự ngưng kết.
+Lời giải: Quá trình chuyển thể từ rắn trực tiếp sang khí (hơi) gọi là sự thăng hoa (ngược lại từ khí sang rắn là ngưng kết. **Chọn C**
+
+Câu 2. Một vật đang được làm lạnh sao cho thể tích của vật không thay đổi. Nội năng của vật
+A. tăng lên.
+*B. giảm đi.
+C. không thay đổi.
+D. tăng lên rồi giảm đi.
+Lời giải: Nhiệt độ của vật giảm thì động năng nhiệt của các phân tử cấu tạo nên vật giảm. Vì thể tích không đổi nên thế năng tương tác giữa các phân tử không đổi $\rightarrow$ Nội năng của vật giảm. **Chọn B**
+
+Câu 3. Trong quá trình tinh thể nóng chảy thì nó
+A. không hấp thụ nhiệt và nhiệt độ không đổi.
+*B. hấp thụ nhiệt và nhiệt độ không đổi.
+C. hấp thụ nhiệt và nhiệt độ tăng.
+D. có nhiệt độ và nội năng không thay đổi.
+Lời giải: Chất rắn kết tinh (tinh thể) có nhiệt độ nóng chảy xác định. Suốt quá trình nóng chảy, chất tiếp tục hấp thụ nhiệt lượng để phá vỡ mạng tinh thể nhưng nhiệt độ vẫn giữ nguyên. **Chọn B**
+
+Câu 4. Cảm ứng từ là đại lượng đặc trưng cho từ trường về
+A. năng lượng của từ trường.
+B. mặt sinh công của từ trường.
+C. chiều của từ trường.
+*D. mặt tác dụng lực của từ trường.
+Lời giải: Vectơ cảm ứng từ $\overrightarrow{B}$ đặc trưng cho từ trường về phương diện tác dụng lực từ lên dòng điện hoặc hạt mang điện chuyển động. **Chọn D**
+
+Câu 5. Khi nhiệt độ của một khối khí nhất định không đổi và áp suất tăng lên gấp 4 lần thì thể tích của khối khí sẽ
+A. tăng 4 lần.
+B. tăng 2 lần.
+C. giảm 2 lần.
+*D. giảm 4 lần.
+Lời giải: Theo định luật Boyle: Khi nhiệt độ không đổi ($T = \text{const}$), áp suất tỉ lệ nghịch với thể tích ($p \sim \frac{1}{V}$). Khi $p$ tăng 4 lần thì $V$ giảm 4 lần**. Chọn D**
+
+Câu 6. Một lượng khí lí tưởng xác định có nhiệt độ tuyệt đối là T. Hằng số Boltzmann là k. Động năng tịnh tiến trung bình của phân tử được xác định bằng hệ thức:
+*A. $\overline{E_{d}} = \frac{3}{2}kT$.
+B. $\overline{E_{d}} = 2kT$.
+C. $\overline{E_{d}} = \frac{1}{2}kT$.
+D. $\overline{E_{d}} = \frac{2}{3}kT$.
+Lời giải: Hệ thức động năng tịnh tiến trung bình của phân tử khí lí tưởng là ${\overline{E}}_{d} = \frac{3}{2}kT$. **Chọn A**
+
+Câu 7. Cho các hạt của một chất khí bên trong một bình kín có thể tích không đổi. Chất khí được đun nóng làm các hạt khí trong bình
+A. giãn nở.
+*B. chuyển động nhanh hơn.
+C. tiến lại gần nhau hơn.
+D. va chạm vào thành bình với lực nhỏ hơn.
+Lời giải: Nhiệt độ tăng làm tốc độ chuyển động nhiệt hỗn loạn của các phân tử/nguyên tử khí tăng lên. **Chọn B**
+
+Câu 8. Trong các nghiên cứu về địa vật lí, Trái Đất được xem như một nam châm khổng lồ. Trường lực bao quanh Trái Đất, có khả năng tác dụng lực lên kim nam châm để định hướng Nam Bắc được gọi là
+A. điện trường.
+B. trọng trường.
+*C. từ trường.
+D. trường hấp dẫn.
+Lời giải: Trường lực tương tác và định hướng kim nam châm chính là từ trường (ở đây là địa từ trường).
+**Chọn C**
+
+Câu 9. Phát biểu nào sau đây là đúng?
+A. Chuyển động Brown do các tác động bên ngoài chất lỏng gây nên.
+B. Chuyển động Brown là chuyển động của các phân tử chất lỏng.
+C. Các hạt lơ lửng trong chất lỏng càng lớn thì chuyển động Brown càng rõ ràng.
+*D. Nhiệt độ chất lỏng càng cao thì động năng trung bình của phân tử chất lỏng càng lớn.
+Lời giải: Nhiệt độ là số đo động năng chuyển động nhiệt trung bình của các phân tử. **Chọn D**
+
+Câu 10. Một lượng chất khí nhất định thì
+A. có thể tích riêng và hình dạng riêng.
+B. không có thể tích riêng nhưng có hình dạng riêng.
+*C. không có thể tích riêng và hình dạng riêng.
+D. có thể tích riêng nhưng không có hình dạng riêng.
+Lời giải: Chất khí có tính bành trướng, chiếm toàn bộ thể tích của bình chứa nên không có hình dạng riêng và thể tích riêng. **Chọn C**
+
+Câu 11. Đường sức từ xung quanh dây dẫn thẳng dài có dòng điện không đổi chạy qua là
+A. những đường thẳng song song với dòng điện.
+B. những đường thẳng vuông góc với dòng điện.
+*C. những vòng tròn có tâm thuộc dây dẫn, mặt phẳng chứa từng vòng tròn vuông góc với dây.
+D. đường xoắn ốc có trục là dây dẫn.
+Lời giải: Đường sức từ của dòng điện thẳng dài là những đường tròn nằm trong các mặt phẳng vuông góc với dòng điện, tâm nằm trên dây dẫn. **Chọn C**
+
+Câu 12. Gọi $p,T$ lần lượt là áp suất và nhiệt độ tuyệt đối của một lượng khí lí tưởng xác định. Trong hệ tọa độ $(p,T)$, đồ thị biểu diễn quá trình đẳng tích của lượng khí này có dạng
+A. đoạn thẳng song song với trục p.
+*B. đoạn thẳng có đường kéo dài qua gốc tọa độ.
+C. đoạn thẳng song song với trục T.
+D. một nhánh của hypebol tiệm cận với hai trục tọa độ.
+Lời giải: Trong quá trình đẳng tích, $p = \text{const} \cdot T$, đồ thị $p(T)$ là một đường thẳng đi qua gốc tọa độ (thực tế là đoạn thẳng với đường kéo dài qua gốc $O$). **Chọn B**
+
+Câu 13. Đồ thị hình bên mô tả hai đường đẳng nhiệt (dạng hypebol) ứng với nhiệt độ $T_{1}$ và $T_{2}$ của cùng một lượng khí xác định. Kết luận nào sau đây đúng?
+Hình: de/hinh/thaythanh-a16-h1.png
+A. $T_{1} > T_{2}$.
+B. $T_{1} = T_{2}$.
+*C. $T_{1} < T_{2}$.
+D. Chưa thể kết luận.
+Lời giải: **Chọn C**
+
+Câu 14. Hình bên cho biết một số đường sức từ của nam châm thẳng. Hãy xác định tên hai cực của nam châm bên
+Hình: de/hinh/thaythanh-a16-h2.png
+A. A là cực Bắc, B là cực Nam.
+*B. A là cực Nam, B là cực Bắc.
+C. Cả $A$ và $B$ đều là cực Bắc.
+D. Cả $A$ và $B$ đều là cực Nam.
+Lời giải: Vào nam ra bắc $\text{⇒}$ A là cực nam và B là cực bắc. **Chọn B**
+
+Câu 15. Một lượng khí chứa trong xilanh có pit-tông như hình bên. Cố định xilanh, ấn pittông xuống và giữ cho nhiệt độ của khí không đổi thì thể tích và áp suất của khối khí trong xilanh thay đổi như thế nào?
+Hình: de/hinh/thaythanh-a16-h3.jpeg
+A. Thể tích và áp suất giảm.
+*B. Thể tích giảm, áp suất tăng.
+C. Thể tích tăng, áp suất giảm.
+D. Thể tích và áp suất tăng.
+Lời giải: Khi ấn pit-tông xuống, thể tích $V$ của khối khí giảm đi. Do quá trình là đẳng nhiệt ($T = \text{const}$), theo định luật Boyle, áp suất $p$ tăng lên. **Chọn B**
+
+Câu 16. Câu nào dưới đây nói về lực từ là không đúng?
+A. Lực từ tương tác giữa hai thanh nam châm có các cực cùng tên đặt thẳng hàng đối diện sát nhau là các lực đẩy cùng phương ngược chiều.
+*B. Lực từ tương tác giữa hai dây dẫn thẳng song song đặt gần nhau có dòng điện không đổi cùng chiều chạy qua là các lực đẩy vuông góc với hai dây.
+C. Lực từ do nam châm tác dụng lên dây dẫn thẳng có dòng điện không đổi chạy qua có thể là lực đẩy hoặc hút tùy thuộc chiều dòng điện và chiều từ trường.
+D. Lực từ tác dụng lên hai dây dẫn thẳng song song đặt gần nhau có dòng điện không đổi ngược chiều chạy qua là các lực đẩy vuông góc với hai dây.
+Lời giải: Lực từ tương tác giữa hai dây dẫn thẳng song song đặt gần nhau có dòng điện không đổi cùng chiều chạy qua là các lực hút vuông góc với hai dây. **Chọn B**
+
+Câu 17. Bong bóng cá là một phần nội quan của con cá, có hình dạng giống chiếc túi chứa khí giúp cá điều chỉnh tỉ trọng và giữ thăng bằng khí bơi. Khi đánh bắt cá biển, các ngư dân thường kéo lưới cá lên khỏi mặt nước một cách chậm rãi. Cách làm này giúp
+A. bong bóng cá không bị vỡ do áp suất nước tăng theo độ cao.
+B. bong bóng cá không bị vỡ do nhiệt độ nước tăng theo độ cao.
+*C. bong bóng cá kịp thời phồng lên để áp suất khí trong bóng cân bằng với áp suất môi trường trong quá trình đi lên cao.
+D. bong bóng cá kịp thời xẹp lại để áp suất khí trong bóng cân bằng với áp suất môi trường trong quá trình đi lên cao.
+Lời giải: Khi cá ở dưới sâu, áp suất nước lớn nên bong bóng cá bị nén, thể tích khí bên trong nhỏ.
+Khi kéo cá lên cao, áp suất môi trường nước giảm dần theo độ cao. Khí trong bong bóng cá giãn nở, làm bong bóng phồng lên.
+Nếu kéo cá lên quá nhanh, khí không có đủ thời gian để thích nghi với sự thay đổi áp suất, gây tổn thương cho cá.
+Vì vậy, kéo lưới lên chậm rãi giúp khí trong bong bóng giãn nở dần theo sự giảm áp suất của môi trường. **Chọn C**
+
+Câu 18. Hình vẽ bên cho thấy một dây dẫn PQR, có dòng điện I chạy qua và được đặt trong một từ trường đều. Dây dẫn PQR chịu tác dụng gì từ từ trường này?
+Hình: de/hinh/thaythanh-a16-h5.png
+A. Hợp lực bằng 0 và không có momen lực tổng hợp.
+*B. Hợp lực bằng 0 nhưng xuất hiện một ngẫu lực.
+C. Hợp lực hướng ra ngoài trang giấy và xuất hiện một ngẫu lực.
+D. Hợp lực hướng vào trong trang giấy và không có momen lực tổng hợp.
+Lời giải: Áp dụng quy tắc bàn tay trái (hoặc tích vectơ):
+Đoạn $PQ$: Dòng điện đi chéo xuống từ $P \rightarrow Q$, từ trường hướng sang phải $\Rightarrow$ Lực từ ${\overrightarrow{F}}_{PQ}$ có phương vuông góc và hướng ra ngoài mặt phẳng trang giấy.
+Đoạn $QR$: Dòng điện đi chéo lên từ $Q \rightarrow R$, từ trường hướng sang phải $\Rightarrow$ Lực từ ${\overrightarrow{F}}_{QR}$ có phương vuông góc và hướng vào trong mặt phẳng trang giấy.
+Hai lực này có cùng độ lớn ($F_{PQ} = F_{QR}$), song song, ngược chiều và có giá cách nhau một khoảng $\Rightarrow$ Tạo thành một ngẫu lực làm quay dây dẫn. Vậy hợp lực bằng 0 nhưng xuất hiện một ngẫu lực.
+**Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Quan sát hình ảnh mô tả chuyển động Brown trong chất khí
+Hình: de/hinh/thaythanh-a16-h6.png
+a) Ánh sáng trong thí nghiệm có công dụng quan sát rõ hơn chuyển động của hạt khói (Đ)
+b) Ánh sáng chiếu vào làm các hạt khói di chuyển và chuyển động theo quỹ đạo gấp khúc. (S)
+c) Kính hiển vi được dùng để quan sát chuyển động của phân tử không khí. (S)
+d) Quỹ đạo của hạt khói là ngẫu nhiên. (Đ)
+Lời giải: a) Đúng: Ánh sáng trong thí nghiệm có công dụng quan sát rõ hơn chuyển động của hạt khói
+b) Sai: Ánh sáng chiếu vào không có tác dụng làm các hạt khói di chuyển và chuyển động theo quỹ đạo gấp khúc. Các hạt khói di chuyển do các phân tử khí chuyển động hỗn loạn va chạm với các hạt khói.
+c) Sai: Kính hiển vi dùng quan sát chuyển động của các hạt khói.
+d) Đúng: Quỹ đạo của hạt khói là ngẫu nhiên do quỹ đạo chuyển động của các phân tử khí đập vào hạt khói là ngẫu nhiên.
+
+Câu 2. Một ống nghiệm nhỏ được úp ngược vào một chậu nước rộng. Ống nghiệm tự nổi trên mặt nước như hình vẽ. Nếu nhiệt độ không đổi nhưng áp suất khí quyển tăng lên, thì đại lượng vật lí dưới đây không đổi.
+Hình: de/hinh/thaythanh-a16-h7.png
+a) Áp suất của khí bên trong ống. (S)
+b) Số phân tử khí trên một đơn vị thể tích (mật độ phân tử khí). (S)
+c) Độ cao chênh lệch của mặt nước bên trong và bên ngoài ống. (Đ)
+d) Độ cao của phần ống nghiệm nổi trên mặt nước trong chậu. (S)
+Lời giải: a) Sai:: Khi áp suất khí quyển $p_{0}$ tăng, áp suất khí bên trong ống $p = p_{0} + \rho gh$ cũng **tăng theo**.
+b) Sai:: Khi áp suất khí tăng (ở nhiệt độ không đổi), theo định luật Boyle, thể tích khí bên trong ống giảm, dẫn đến mật độ phân tử khí **tăng lên**.
+c) Đúng:: Xét điều kiện cân bằng lực tác dụng lên hệ ống nghiệm + khí được
+$F_{A} = P \Longleftrightarrow \left( p - p_{0} \right)S = mg \Longleftrightarrow \rho ghS = mg \Longrightarrow h = \frac{m}{\rho S} = \text{h}\text{ằ}\text{ng~s}\text{ố}$
+Do đó, độ chênh lệch mực nước bên trong và bên ngoài ống **không đổi**.
+d) Sai:: Do thể tích khối khí bên trong bị nén co lại trong khi độ chênh lệch mực nước $\Delta h$ không đổi, ống nghiệm sẽ bị chìm sâu hơn (tương tự nguyên lý thợ lặn Descartes), nên độ cao phần ống nổi trên mặt nước **giảm xuống**.
+
+Câu 3. Một nam châm được đặt trên cân. Một đoạn dây dẫn cứng được giữ cố định, nằm ngang, vuông góc với các đường sức từ của từ trường đều giữa hai cực của nam châm (hình vẽ bên dưới). Cảm ứng từ $\overrightarrow{B}$ của từ trường có phương nằm ngang và có độ lớn là $B$. Chiều dài của phần dây dẫn $PQ$ nằm trong vùng từ trường đều giữa hai cực của nam châm là ℓ. Ban đầu, chưa có dòng điện chạy trong dây dẫn, cân chỉ một giá trị xác định. Sau đó, cho dòng điện không đổi với cường độ $I$ chạy trong dây dẫn theo chiều từ $P$ đến $Q$.
+Bỏ qua ảnh hưởng của từ trường Trái Đất.
+Hình: de/hinh/thaythanh-a16-h8.png
+a) Cảm ứng từ $\overrightarrow{B}$ có hướng từ cực $N$ sang cực $S$ của nam châm. (Đ)
+b) Lực từ do từ trường tác dụng lên đoạn dây $PQ$ hướng thẳng đứng lên trên. (S)
+c) Cân chỉ giá trị nhỏ hơn giá trị ban đầu. (Đ)
+d) Lực từ do từ trường tác dụng lên đoạn dây $PQ$ có độ lớn là $BI\mathcal{l}$ (Đ)
+Lời giải: a) Đúng: Theo quy tắc ra bắc (N) vào nam (S).
+b) Sai: Theo quy tắc bàn tay trái ⇒ Lực từ do từ trường tác dụng lên đoạn dây $PQ$ hướng xuống
+c) Đúng: Lực từ tác dụng vào dây hướng xuống ⇒ tác dụng vào nam châm hướng lên ⇒ Cân chỉ giá trị nhỏ hơn giá trị ban đầu.
+d) Đúng: . $F = BI\mathcal{l}$
+
+Câu 4. Một nhóm học sinh thực hiện thí nghiệm khảo sát lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện. Sơ đồ thí nghiệm được bố trí như hình vẽ, đoạn dây dẫn PQ có trọng lượng P, được treo nằm ngang bởi hai sợi dây dẫn mảnh, nhẹ tại hai điểm M và N. Ban đầu khoá k ngắt, các dây treo có phương thẳng đứng. Đóng khóa k, dòng điện đi qua PQ, khi cân bằng một phần đoạn PQ nằm trong từ trường đều giữa hai cực của nam châm, vuông góc với các đường sức từ. Khi đó các dây treo hợp với phương ngang một góc $\theta$. Thay đổi cường độ dòng điện I qua đoạn PQ ghi lại giá trị của góc $\theta$ tương ứng.
+Hình: de/hinh/thaythanh-a16-h9.png
+a) Đường sức từ giữa hai cực nam châm có phương thẳng đứng, chiều hướng xuống. (S)
+b) Cực dương của nguồn điện nối với N và cực âm nối với M. (S)
+c) Lực từ tác dụng lên đoạn dây PQ có độ lớn $F = P\cot\theta.$ (Đ)
+d) Giá trị của $\cot\theta$ tỷ lệ thuận với cường độ dòng điện I qua đoạn PQ. (Đ)
+Lời giải: a) Sai: Sử dụng quy tắc ra bắc vào nam, ta thấy đường sức từ giữa hai cực nam châm có phương thẳng đứng, chiều hướng lên.
+b) Sai: Lực từ hướng sang phải. Vận dụng quy tắc bàn tay trái ta suy ra chiều dòng điện chạy qua thanh có chiều từ P đến Q. Dòng điện đi ra cực dương và đi vào cực âm. Do đó cực dương của nguồn điện nối với M và cực âm nối với N.
+c) Đúng: Lực từ: $cot\theta = \frac{F}{P} \Rightarrow F = Pcot\theta$
+d) Đúng: $F = Pcot\theta = IBL \Rightarrow cot\theta \sim I$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Ba chất lỏng A, B và C có nhiệt độ lần lượt là 48 °C, 32 °C và 24 °C. Nếu trộn A và B thì nhiệt độ cân bằng là 36 °C; nếu B và C thì nhiệt độ cân bằng là 30 °C. Nếu A và C được trộn lẫn thì nhiệt độ cân bằng là bao nhiêu °C?
+Đáp án: 36
+Lời giải: $C_{A}\left( t_{A} - t_{1} \right) = C_{B}\left( t_{1} - t_{B} \right) \Rightarrow C_{A}(48 - 36) = C_{B}(36 - 32) \Rightarrow C_{A} = \frac{1}{3}C_{B}$
+$C_{B}\left( t_{B} - t_{2} \right) = C_{C}\left( t_{2} - t_{C} \right) \Rightarrow C_{B}(32 - 30) = C_{C}(30 - 24) \Rightarrow C_{C} = \frac{1}{3}C_{B}$
+$C_{A}\left( t_{A} - t_{3} \right) = C_{C}\left( t_{3} - t_{C} \right) \Rightarrow 48 - t_{3} = t_{3} - 24 \Rightarrow t_{3} = 36^{o}C$
+Trả lời ngắn: 36
+
+Câu 2. Một bình chứa 8 g khí lí tưởng có áp suất ${2.10}^{5}\text{ }Pa$. Tốc độ căn quân phương của phân tử trong bình là 300 m/s. Thể tích của bình là bao nhiêu lít?
+Đáp án: 1,2
+Lời giải: $p = \frac{1}{3}Dv_{c}^{2} \Rightarrow 2.10^{5} = \frac{1}{3}D.300^{2} \Rightarrow D = \frac{20}{3}kg/m^{3}$
+$V = \frac{m}{D} = \frac{8.10^{- 3}}{20/3} = 1,2.10^{- 3}m^{3} = 1,2l$
+Trả lời ngắn: 1,2
+Nội dung câu 3 và 4: Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen ( $\left. \ O_{2} \right)$ và loại bỏ Carbon dioxide $\left( {CO}_{2} \right)$ để hàm lượng $O_{2}$ và ${CO}_{2}$ không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 555 lít $O_{2}$ và thải ra 455 lít ${CO}_{2}$ ở áp suất $1,{01.10}^{5}\text{ }Pa$ và nhiệt độ 27,0°C, khối lượng mol của ${CO}_{2}$ là 44,0 g/mol.
+
+Câu 3. Trung bình trong mỗi ngày một thuyền viên trên tàu tiêu thụ bao nhiêu mol khí $O_{2}$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 22,5
+Lời giải: $n_{O_{2}} = \frac{pV_{O_{2}}}{RT} = \frac{1,01.10^{5}.555.10^{- 3}}{8,31.(27 + 273)} \approx 22,5mol$
+Trả lời ngắn: 22,5
+
+Câu 4. Để loại bỏ ${CO}_{2}$, người ta sử dụng hệ thống lọc chứa hóa chất chuyên dụng. Biết rằng mỗi kilôgam hóa chất có khả năng hấp thụ tối đa 15 mol CO$_{2}$. Trong một ngày, khối lượng hóa chất tối thiểu cần để xử lý toàn bộ lượng CO$_{2}$ do 25 thuyền viên thải ra là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 30,7
+Lời giải: $n_{CO_{2}} = \frac{pV_{CO_{2}}}{RT} = \frac{1,01.10^{5}.455.10^{- 3}}{8,31.(27 + 273)} \approx 18,4mol$
+$m_{hc} = \frac{25n_{CO_{2}}}{15} = \frac{25.18,4}{15} \approx 30,7kg$
+Trả lời ngắn: 30,7
+
+Câu 5. Trong quá trình áp suất không đổi, nếu một lượng khí có nhiệt độ tăng thêm $\Delta t = 7$ °C thì thể tích của nó sẽ gấp 1,02 lần so với thể tích ban đầu. Nhiệt độ ban đầu của khí là bao nhiêu $\ ^{\circ}C$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 77
+Lời giải: Đẳng áp $\frac{V}{T} = const \Rightarrow \frac{V_{1}}{T_{1}} = \frac{1,02V_{1}}{T_{1} + 7} \Rightarrow T_{1} = 350K = 77^{o}C$
+Trả lời ngắn: 77
+
+Câu 6. Hình vẽ mô tả một dây cáp điện nằm ngang có chiều dài 2,0 m mang dòng điện không đổi $I = 3,0\text{ }A$ đi vào trong mặt phẳng giấy. Từ trường của Trái Đất ở xung quanh dòng điện tạo có cảm ứng từ $4,0.10^{- 5}\text{ }T$. Lực tác dụng lên dây cáp do từ trường Trái Đất gây ra là $x.10^{- 6}\text{ }N$. Giá trị x (kết quả làm tròn đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-a16-h10.png
+Đáp án: 240
+Lời giải: $F = BIL\sin\alpha = 4.10^{- 5}.3.2.sin90^{o} = 240.10^{- 6}N$
+Trả lời ngắn: 240

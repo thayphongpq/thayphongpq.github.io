@@ -1,0 +1,230 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A14
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phương trình trạng thái của khí lí tưởng là
+*A. $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$
+B. $\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}$
+C. $\frac{p_{1}V_{1}}{T_{2}} = \frac{p_{2}V_{2}}{T_{1}}$
+D. $\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$
+Lời giải: Phương trình trạng thái của khí lí tưởng biểu thị mối liên hệ giữa ba thông số trạng thái của một lượng khí xác định: $\frac{pV}{T} = \text{hằng số}$, hay $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$. **Chọn A**
+
+Câu 2. Một khối chất mà các phân tử tạo nên nó dao động quanh vị trí cân bằng thì khối chất đó
+A. ở thể lỏng hoặc khí
+*B. ở thể rắn hoặc lỏng
+C. ở thể rắn hoặc khí
+D. chỉ ở thể rắn
+Lời giải: Trong chất rắn, các phân tử dao động quanh các vị trí cân bằng cố định xác định.
+Trong chất lỏng, các phân tử dao động quanh các vị trí cân bằng tạm thời và các vị trí cân bằng này có thể di chuyển trượt lên nhau.
+Do đó, khối chất mà các phân tử dao động quanh vị trí cân bằng là ở thể rắn hoặc lỏng. **Chọn B**
+
+Câu 3. Những quá trình chuyển thể nào sau đây thu nhiệt lượng?
+A. Nóng chảy và ngưng tụ
+*B. Nóng chảy và sôi
+C. Đông đặc và ngưng tụ
+D. Đông đặc và sôi
+Lời giải: Các quá trình chuyển thể cần cung cấp nhiệt lượng (thu nhiệt) là: nóng chảy, sôi, thăng hoa.
+Các quá trình tỏa nhiệt là: đông đặc, ngưng tụ. **Chọn B**
+
+Câu 4. Mô hình động học phân tử để biết các chất được cấu tạo từ
+A. các electron, ion dương, ion âm
+B. các electron, proton và neutron
+*C. các hạt riêng biệt
+D. các hạt không riêng biệt
+Lời giải: Theo nội dung cơ bản của mô hình động học phân tử chất khí/chất: Các chất được cấu tạo từ các hạt riêng biệt (gọi là nguyên tử, phân tử). **Chọn C**
+
+Câu 5. Trong quá trình một hệ có nội năng tăng và thực hiện công thì hệ
+A. tỏa nhiệt
+B. cách nhiệt
+*C. thu nhiệt
+D. tỏa nhiệt rồi thu nhiệt
+Lời giải: Theo nguyên lí I nhiệt động lực học: $\Delta U = A + Q$. - Nội năng tăng nên $\Delta U > 0$. - Hệ thực hiện công nên $A < 0$. Suy ra $Q = \Delta U - A > 0$ (vì $\Delta U > 0$ và $- A > 0$). Do $Q > 0$ nên hệ phải thu nhiệt lượng. **Chọn C**
+
+Câu 6. Định luật Boyle cho biết sự biến đổi trạng thái của một lượng khí xác định khi thông số
+A. áp suất của khí không đổi
+B. khối lượng riêng khí không đổi
+*C. nhiệt độ của khí không đổi
+D. thể tích của khí không đổi
+Lời giải: Định luật Boyle mô tả quá trình đẳng nhiệt của một lượng khí xác định, tức là khi nhiệt độ của khí được giữ không đổi ($T = \text{const}$). **Chọn C**
+
+Câu 7. Một trong những thông số cần thiết để một chất được ứng dụng làm mát của động cơ nhiệt là
+A. có khối lượng riêng lớn
+B. có nhiệt nóng chảy riêng lớn
+*C. có nhiệt dung riêng lớn
+D. có nhiệt độ nóng chảy lớn
+Lời giải: Chất dùng làm mát động cơ cần có khả năng hấp thụ một lượng nhiệt lớn mà nhiệt độ của nó tăng lên ít, nghĩa là chất đó phải có nhiệt dung riêng lớn ($Q = mc\Delta T$). **Chọn C**
+
+Câu 8. Làm lạnh một lượng khí lí tưởng trong bình kín có thể tích không đổi. Nội năng của lượng khí
+A. không đổi vì thể tích khí không đổi
+B. tăng do nhận công
+C. giảm do sinh công
+*D. giảm do tỏa nhiệt lượng
+Lời giải: Vì bình kín có thể tích không đổi nên hệ không thực hiện công và không nhận công: $A = 0$.
+Quá trình làm lạnh khiến khí truyền bớt nhiệt ra môi trường, tức là khí tỏa nhiệt lượng ($Q < 0$).
+Theo nguyên lí I nhiệt động lực học: $\Delta U = Q < 0$, do đó nội năng của lượng khí giảm do tỏa nhiệt lượng. **Chọn D**
+
+Câu 9. Biểu hiện cụ thể của từ trường là sự xuất hiện của
+A. lực điện tác dụng lên thanh kim loại đứng yên đặt trong nó
+B. lực từ tác dụng lên điện tích đứng yên đặt trong nó
+*C. lực từ tác dụng lên nam châm hoặc dòng điện đặt trong nó
+D. lực điện tác dụng lên các điện tích đứng yên đặt trong nó
+Lời giải: Từ trường là một dạng vật chất tồn tại trong không gian mà biểu hiện cụ thể là tác dụng lực từ lên nam châm hoặc dòng điện đặt trong nó. **Chọn C**
+
+Câu 10. Phát biểu nào sau đây về sự bay hơi và sự sôi là sai?
+A. Sự bay hơi có thể xảy ra ở mọi nhiệt độ
+B. Sự sôi xảy ra ở nhiệt độ sôi
+*C. Sự bay hơi và sự sôi đều chỉ xảy ra ở mặt thoáng chất lỏng
+D. Nhiệt độ sôi phụ thuộc vào áp suất khí trên mặt thoáng chất lỏng
+Lời giải: Sự bay hơi là sự hóa hơi chỉ xảy ra trên bề mặt thoáng của chất lỏng và xảy ra ở mọi nhiệt độ.
+Sự sôi là sự hóa hơi đặc biệt xảy ra cả ở trên bề mặt thoáng lẫn trong lòng khối chất lỏng ở nhiệt độ sôi xác định. Do đó, khẳng định "sự sôi chỉ xảy ra ở mặt thoáng" là sai. **Chọn C**
+
+Câu 11. Một khối khí lí tưởng xác định được nén đẳng áp. Phát biểu nào sau đây là đúng?
+*A. Nhiệt độ của khối khí giảm
+B. Khoảng cách trung bình giữa các phân tử trong khối khí không đổi
+C. Động năng trung bình của các phân tử trong khối khí tăng
+D. Mật độ phân tử của khối khí giảm
+Lời giải: Khi khối khí bị nén, thể tích giảm: $V_{2} < V_{1}$.
+- Quá trình là đẳng áp ($p = \text{const}$), theo định luật Charles: $\frac{V}{T} = \text{const} \Rightarrow \frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$. Vì $V$ giảm nên nhiệt độ tuyệt đối $T$ giảm.
+- Khi thể tích giảm, khoảng cách trung bình giữa các phân tử giảm, mật độ phân tử tăng.
+- Do nhiệt độ giảm nên động năng chuyển động nhiệt trung bình của các phân tử giảm.
+Vậy chỉ có phát biểu "Nhiệt độ của khối khí giảm" là đúng. **Chọn A**
+
+Câu 12. La bàn là phát minh lớn của loài người. Phát biểu nào sau đây về la bàn là đúng?
+A. La bàn có thể có một cực từ
+*B. Việc la bàn có thể chỉ phương bắc - nam cho thấy Trái đất có từ tính
+C. Hướng của la bàn không bị ảnh hưởng bởi các nam châm ở gần đó
+D. Một sợi dây dẫn thẳng được đặt phía trên la bàn theo hướng kim la bàn; la bàn không bị lệch khi sợi dây được cấp điện
+Lời giải: Kim nam châm của la bàn luôn định hướng theo trục Bắc - Nam địa lí chứng tỏ Trái Đất có từ trường (Trái Đất là một nam châm khổng lồ). - Kim la bàn luôn có 2 cực từ (A sai); chịu ảnh hưởng của các vật có từ tính đặt gần (C sai); khi có dòng điện chạy qua dây dẫn thì từ trường của dòng điện làm lệch kim la bàn (thí nghiệm Oersted, D sai). **Chọn B**
+
+Câu 13. Hai vật X và Y tiếp xúc với nhau và nhiệt lượng tự truyền từ vật X sang vật Y. Phát biểu nào sau đây là đúng?
+A. Nội năng của vật X luôn lớn hơn vật Y
+B. Vật X chứa nhiều nhiệt lượng hơn vật Y
+*C. Nhiệt độ ban đầu của vật X cao hơn của vật Y
+D. Vật X chứa ít nhiệt lượng hơn vật Y
+Lời giải: Theo nguyên lí truyền nhiệt: Nhiệt lượng tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Do đó, nhiệt tự truyền từ X sang Y chứng tỏ nhiệt độ ban đầu của vật X cao hơn của vật Y. (Lưu ý: vật không "chứa nhiệt lượng", nhiệt lượng là số đo phần nội năng truyền đi). **Chọn C**
+
+Câu 14. Phát biểu nào sau đây là đúng về các phân tử của một lượng khí lí tưởng trong một bình kín có nhiệt độ không đổi?
+*A. Vận tốc trung bình của các phân tử bằng không
+B. Trong khoảng thời gian giữa hai lần va chạm liên tiếp, tốc độ của phân tử giảm dần
+C. Các phân tử đẩy nhau khi đến gần thành bình
+D. Sau mỗi va chạm vào thành bình, phân tử chuyển động nhanh dần
+Lời giải: Phân tử chuyển động hỗn loạn không có phương ưu tiên, nên vectơ vận tốc trung bình $\overline{\overrightarrow{v}} = \overrightarrow{0}$, tức là vận tốc trung bình của tập hợp các phân tử bằng không (A đúng). - Giữa hai va chạm, phân tử khí lí tưởng chuyển động thẳng đều với tốc độ không đổi (B sai). - Khí lí tưởng coi các phân tử là chất điểm chỉ tương tác khi va chạm (C sai, D sai). **Chọn A**
+
+Câu 15. Hai khối khí lí tưởng có cùng số mol, ở cùng nhiệt độ. Khối khí 1 có áp suất lớn hơn khối khí 2. Phát biểu nào sau đây là đúng?
+A. Thể tích của khối khí 1 lớn hơn của khối khí 2
+*B. Thể tích của khối khí 1 nhỏ hơn của khối khí 2
+C. Thể tích của hai khối khí bằng nhau
+D. Khối khí nào có khối lượng mol lớn hơn thì thể tích lớn hơn
+Lời giải: $pV = nRT \Rightarrow V = \frac{nRT}{p}\overset{\quad p_{1} > p_{2}\quad}{\rightarrow}V_{1} < V_{2}$. **Chọn B**
+
+Câu 16. Một ống dây dẫn (có lõi sắt) được nối với nguồn điện 1 chiều qua một khóa K, một kim nam châm được treo gần đầu ống dây như hình bên. Khi đóng K để dòng điện chạy qua ống dây thì kim nam châm sẽ
+Hình: de/hinh/thaythanh-a14-h2.png
+A. bị hút sang trái
+B. vẫn đứng yên
+*C. bị đẩy sang phải
+D. bị xoay tròn
+Lời giải: Dòng điện đi ra cực dương và đi vào cực âm. Áp dụng quy tắc nắm tay phải được cảm ứng từ trong lòng ống dây có chiều từ trái sang phải. Theo quy tắc vào nam ra bắc ⇒ bên phải ống dây là cực bắc (N) sẽ đẩy cực bắc (N) của kim nam châm sang phải**. Chọn C**
+
+Câu 17. Hai vật $M$ và $N$ được làm từ hai chất khác nhau, khối lượng của vật $M$ lớn hơn của vật $N$. Hai vật nhận được nhiệt lượng bằng nhau, không tỏa nhiệt lượng và không chuyển thể. Độ tăng nhiệt độ của hai vật bằng nhau. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ ban đầu của vật $M$ cao hơn nhiệt độ ban đầu của vật $N$
+B. Nhiệt độ ban đầu của hai vật bằng nhau
+*C. Nhiệt dung riêng của vật $M$ nhỏ hơn nhiệt dung riêng của vật $N$
+D. Nhiệt dung riêng của vật $M$ lớn hơn nhiệt dụng riêng của vật $N$
+Lời giải: Nhiệt lượng mỗi vật nhận được để tăng nhiệt độ là: $Q_{M} = m_{M}c_{M}\Delta T_{M},\quad Q_{N} = m_{N}c_{N}\Delta T_{N}$
+Nhận được nhiệt lượng bằng nhau: $Q_{M} = Q_{N}$. - Độ tăng nhiệt độ bằng nhau: $\Delta T_{M} = \Delta T_{N}$. Suy ra: $m_{M}c_{M} = m_{N}c_{N} \Rightarrow \frac{c_{M}}{c_{N}} = \frac{m_{N}}{m_{M}}$
+Vì $m_{M} > m_{N}$ nên $c_{M} < c_{N}$, tức là nhiệt dung riêng của vật M nhỏ hơn nhiệt dung riêng của vật N. **Chọn C**
+
+Câu 18. Biết nhiệt dung riêng của nước lớn hơn so với sắt. Sau khi một khối sắt và một lượng nước có cùng khối lượng và nhiệt độ ban đầu tỏa ra một lượng nhiệt như nhau, người ta thả khối sắt vào nước thì
+A. không có sự truyền nhiệt giữa sắt và nước
+B. nhiệt được truyền từ sắt sang nước
+*C. nhiệt được truyền từ nước sang sắt
+D. không thể xác định chiều truyền nhiệt
+Lời giải: Gọi khối lượng chung là $m$, nhiệt độ ban đầu chung là $t_{0}$, nhiệt lượng tỏa ra là $Q$.
+Nhiệt độ sau khi tỏa nhiệt của sắt và nước lần lượt là:
+$$t_{\text{sắt}} = t_{0} - \Delta t_{\text{sắt}} = t_{0} - \frac{Q}{m.c_{\text{sắt}}}$$
+$$t_{\text{nư}\text{ớ}\text{c}} = t_{0} - \Delta t_{\text{nư}\text{ớ}\text{c}} = t_{0} - \frac{Q}{m.c_{\text{nư}\text{ớ}\text{c}}}$$
+Vì $c_{\text{nước}} > c_{\text{sắt}}$ nên $\Delta t_{\text{sắt}} > \Delta t_{\text{nước}}$, suy ra $t_{\text{sắt}} < t_{\text{nước}}$. - Do nhiệt độ của nước lúc này cao hơn nhiệt độ của sắt, khi thả khối sắt vào nước thì nhiệt sẽ tự truyền từ nước sang sắt. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm xác định nhiệt dung riêng của chất lỏng A bằng cách cho chất A lạnh trao đổi nhiệt với nước nóng trong bình cách nhiệt.
+a) Trong mô hình lí tưởng chỉ có hai chất trao đổi nhiệt, độ lớn nhiệt lượng nước nóng tỏa ra bằng nhiệt lượng chất lỏng A thu vào. (Đ)
+b) Chỉ cần biết khối lượng các chất và nhiệt độ cân bằng cuối cùng; nhiệt độ ban đầu của từng chất không cần thiết. (S)
+c) Nếu hai chất có cùng khối lượng thì nhiệt độ cân bằng bằng trung bình cộng của hai nhiệt độ ban đầu. (S)
+d) Nếu bình nhiệt lượng kế hấp thụ một lượng năng lượng đáng kể thì có thể bỏ qua ảnh hưởng của bình. (S)
+Lời giải: a) Đúng: Trong hệ kín cách nhiệt lí tưởng, định luật bảo toàn năng lượng cho biết $Q_{\text{tỏa}} = Q_{\text{thu}}$.
+b) Sai: Muốn xác định $c_{A}$, bắt buộc phải đo nhiệt độ ban đầu của cả hai chất để tính độ biến thiên nhiệt độ.
+c) Sai: $t_{\text{cb}}$ chưa chắc bằng trung bình cộng nhiệt độ ban đầu.
+d) Sai: Nếu bình hấp thụ một lượng nhiệt đáng kể, việc bỏ qua sẽ gây sai số lớn trong kết quả đo.
+
+Câu 2. Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pit-tông cách nhiệt có thể dịch chuyển không ma sát. Trong mỗi ngăn có một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Giả sử làm nóng khí ở ngăn 1 và pit-tông dịch chuyển về phía ngăn 2.
+a) Nhiệt lượng mà khối khí ở ngăn 1 nhận được nhỏ hơn độ tăng nội năng của nó. (S)
+b) Khối khí ở ngăn 2 nhận công. (Đ)
+c) Khối khí ở ngăn 1 bị nén, khối khí ở ngăn 2 dãn. (S)
+d) Nhiệt độ của khối khí ở ngăn 2 tăng. (Đ)
+Lời giải: a) Sai: Khí ở ngăn 1 nhận nhiệt ($Q_{1} > 0$) và dãn nở đẩy pit-tông sinh công ($A'_{1} > 0$). Theo nguyên lí I Nhiệt động lực học: $Q_{1} = \Delta U_{1} + A'_{1} > \Delta U_{1}$. Do đó, nhiệt lượng nhận được lớn hơn độ tăng nội năng.
+b) Đúng: Pit-tông dịch chuyển sang ngăn 2 làm thể tích ngăn 2 giảm, tức là khối khí ở ngăn 2 bị nén lại nên nhận công ($A_{2} > 0$).
+c) Sai: Khi pit-tông dịch chuyển về phía ngăn 2, khối khí ở ngăn 1 dãn nở và khối khí ở ngăn 2 bị nén.
+d) Đúng: Ngăn 2 và pit-tông cách nhiệt nên $Q_{2} = 0$. Khí nhận công ($A_{2} > 0$) dẫn tới độ tăng nội năng $\Delta U_{2} = A_{2} > 0$. Với khí lí tưởng, nội năng tăng đồng nghĩa với nhiệt độ tăng.
+Hình: de/hinh/thaythanh-a14-h3.png
+
+Câu 3. Như hình bên, một bình chứa cách nhiệt được chia thành hai phần, $A$ và $B$, bởi một vách ngăn. Phần $A$ chứa khí lí tưởng, và phần $B$ là chân không. Bây giờ, vách ngăn được rút ra, cho phép khí từ $A$ đi vào $B$ và cuối cùng đạt trạng thái cân bằng. Trong quá trình này,
+a) khí thực hiện công. (S)
+b) mật độ phân tử khí giảm. (Đ)
+c) áp suất của khí giảm. (Đ)
+d) nội năng của khí không đổi. (Đ)
+Lời giải: a) Sai: Khí giãn nở vào chân không không sinh công chống ngoại lực, nên công thực hiện bằng 0 ($A = 0$).
+b) Đúng: Thể tích vùng chứa khí tăng lên trong khi số phân tử không đổi, do đó mật độ phân tử khí giảm.
+c) Đúng: Thể tích tăng và nhiệt độ khí không đổi, dẫn đến áp suất của khí giảm ($p_{2} < p_{1}$).
+d) Đúng: Vì hệ cách nhiệt ($Q = 0$) và không sinh công ($A = 0$), theo nguyên lí I nhiệt động lực học thì $\Delta U = 0$, tức nội năng của khí không đổi.
+
+Câu 4. Để có được hình ảnh trực quan về sự có mặt của từ trường trong không gian, có thể làm thí nghiệm sau đây.
+**Dụng cụ**
+Thanh nam châm, mạt sắt, hộp mica có thành và đáy bằng nhựa trong.
+**Tiến hành**
+Rải đều mạt sắt lên mặt trên của đáy hộp. Đặt hộp lên một thanh nam châm rổi gõ nhẹ vào thành hộp. Quan sát sự sắp xếp mạt sắt ở đáy hộp.
+**Kết quả**
+Sự sắp xếp mạt sắt trong một lần thí nghiệm được cho ở Hình bên.
+Hình: de/hinh/thaythanh-a14-h4.png
+a) Mạt sắt trong thí nghiệm được sắp xếp thành hình dạng nhất định vì mỗi mặt sắt trở thành một nam châm nhỏ nên sẽ định hướng theo hướng của từ trường ở mỗi điểm (Đ)
+b) Trong từ trường của thanh nam châm, mạt sắt được sắp xếp theo các đường thẳng song song với thanh nam châm, dày nhất ở các cực từ của nam châm. (S)
+c) Hình ảnh các đường mạt sắt xung quanh nam châm như hình được gọi là điện phổ. (S)
+d) Càng ra xa nam châm, các đường sức từ càng thưa dần. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: Mạt sắt được sắp xếp theo các đường cong nối từ cực này sang cực kia của nam châm, dày nhất ở các cực từ của nam châm.
+c) Sai: . Gọi là từ phổ
+d) Đúng: 
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Số mol khí oxygen có trong căn phòng (H) là $x.10^{2}\ \text{mol}$. Giá trị của $x$ bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 6,1
+Lời giải: $$n_{kk} = \frac{pV}{RT} = \frac{101325.6.4.3}{8,31.(27 + 273)} \approx 2,9.10^{3}mol$$
+$$n_{O_{2}} = \frac{20,95}{100}n_{kk} = \frac{20,95}{100}.2,9.10^{3} \approx 6,1.10^{2}mol$$
+Trả lời ngắn: 6,1
+
+Câu 2. Phòng (H) có một khe hở nhỏ để khí thoát ra. Khi ta thắp sáng căn phòng thì nhiệt độ tăng lên thành $28^{o}$C, số mol không khí trong phòng (H) thoát ra ngoài bằng bao nhiêu % số mol oxygen trong phòng (H) lúc đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,6
+Lời giải: $$\frac{n}{n_{0}} = \frac{T_{0}}{T} \Rightarrow 1 - \frac{20,95}{100}.\frac{n_{thoát}}{n_{O_{2}}} = \frac{27 + 273}{28 + 273} \Rightarrow \frac{n_{thoát}}{n_{O_{2}}} \approx 1,6\%$$
+Trả lời ngắn: 1,6
+Nội dung câu 3 và 4: Một xilanh nằm ngang, chứa một lượng khí lí tưởng xác định. Khí trong xilanh được ngăn cách với không khí bên ngoài bởi một pit-tông nhẹ có khối lượng không đáng kể có thể dịch chuyển không ma sát. Ban đầu, khí ở nhiệt độ $T_{1} = 303\ \text{K}$, pit-tông nằm cân bằng cách đáy xilanh $45,0\ \text{cm}$. Truyền nhiệt lượng cho khối khí sao cho pit-tông dịch chuyển đến vị trí cách đáy xilanh $55,0\ \text{cm}$ thì dừng lại. Lúc đó, nhiệt độ khối khí là $T_{2}$. Biết áp suất khí quyển là $p_{0} = 10^{5}\ \text{Pa}$.
+
+Câu 3. Nhiệt độ $T_{2}$ là bao nhiêu K (làm tròn kết quả đến chữ số hàng đơn vị)
+Đáp án: 370
+Lời giải: $\frac{V}{T} = const \Rightarrow \frac{Sl_{1}}{T_{1}} = \frac{Sl_{2}}{T_{2}} \Rightarrow \frac{45}{303} = \frac{55}{T_{2}} \Rightarrow T_{2} \approx 370K$
+Trả lời ngắn: 370
+
+Câu 4. Dịch chuyển pit-tông về vị trí ban đầu sao cho nhiệt độ của khối khí lúc này là $T_{2}$ và áp suất của khối khí là $y.10^{5}\ \text{Pa}$. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,22
+Lời giải: $p_{2}V_{2} = p_{3}V_{3} \Rightarrow 10^{5}.S.55 = p_{3}.S.45 \Rightarrow p_{3} \approx 1,22.10^{5}Pa$
+Trả lời ngắn: 1,22
+
+Câu 5. Một lượng khí lí tưởng ban đầu ở áp suất $1,2\text{ atm}$ và nhiệt độ $27\text{ }^{\circ}\text{C}$ thì có khối lượng riêng $1,32\text{ kg/m}^{3}$. Khi lượng khí này có áp suất $1,5\text{ atm}$ và nhiệt độ $57\text{ }^{\circ}\text{C}$ thì khối lượng riêng của nó là bao nhiêu $\text{kg/m}^{3}$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,5
+Lời giải: $\frac{p}{DT} = const \Rightarrow \frac{1,2}{1,32.(27 + 273)} = \frac{1,5}{D.(57 + 273)} \Rightarrow D = 1,5kg/m^{3}$
+Trả lời ngắn: 1,5
+
+Câu 6. Một quả khí cầu có một lỗ hở ở phía dưới để trao đổi khí với môi trường xung quanh, có thể tích không đổi là $51{\text{ }m}^{3}$. Vỏ khí cầu có thể tích không đáng kể và khối lượng 12 kg. Nhiệt độ của không khí là $27^{\circ}C$, áp suất khí quyển tại mặt đất là $p_{0} = 101325\text{ }Pa$, khối lượng riêng của không khí tại mặt đất là $\rho_{0} = 1,2\text{ }kg/m^{3}$. Biết khối lượng riêng của không khí phụ thuộc vào chiều cao theo công thức $\rho =$ $\rho_{0}.e^{- \frac{\rho_{0}gh}{p_{0}}}$ với $e = 2,718$. Lấy $g = 9,8\text{ }m/s^{2}$. Nung nóng khí bên trong khí cầu lên đến nhiệt độ $127^{\circ}C$, sau đó bịt kín khí cầu rồi thả để khí cầu bay lên đến độ cao 315 m so với mặt đất. Lực cần thiết để giữ khí cầu đứng yên ở vị trí này là bao nhiêu N (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 11
+Lời giải: $D = D_{0}.e^{- \frac{D_{0}gh}{p_{0}}} = 1,2.e^{- \frac{1,2.9,8.315}{101325}} \approx 1,157kg/m^{3}$
+$\frac{p}{DT} = \frac{R}{M}\overset{\quad p = p_{0}\quad}{\rightarrow}D_{0}T_{0} = D_{k}T_{k} \Rightarrow 1,2.(27 + 273) = D_{k}.(127 + 273) \Rightarrow D_{k} = 0,9kg/m^{3}$
+$F = F_{A} - P = DgV - m_{v}g - D_{k}gV = 1,157.9,8.51 - 12.9,8 - 0,9.9,8.51 \approx 11N$
+Trả lời ngắn: 11

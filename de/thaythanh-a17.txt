@@ -1,0 +1,234 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A17
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị đo của suất điện động là
+A. oát (W)
+B. culông (C)
+C. tesla (T)
+*D. vôn (V)
+Lời giải: Đơn vị đo của suất điện động trong hệ SI là vôn ($\text{V}$). (Oát là đơn vị công suất, culông là đơn vị điện tích, tesla là đơn vị cảm ứng từ). **Chọn D**
+
+Câu 2. Đơn vị của từ thông $(\Phi)$ trong hệ SI là
+A. Tesla (T).
+*B. Weber (Wb).
+C. Henry (H).
+D. Vôn (V).
+Lời giải: Đơn vị của từ thông ($\Phi$) trong hệ SI là Weber ($\text{Wb}$). **Chọn B**
+
+Câu 3. Đại lượng nào sau đây là đại lượng vecto?
+A. Từ thông
+*B. Cảm ứng từ
+C. Điện thế
+D. Cường độ dòng điện
+Lời giải: Cảm ứng từ ($\overrightarrow{B}$) là đại lượng vectơ, đặc trưng cho từ trường về phương diện tác dụng lực. Từ thông, điện thế và cường độ dòng điện đều là các đại lượng vô hướng. **Chọn B**
+
+Câu 4. Nhiệt độ sôi của nước ở áp suất khí quyển tiêu chuẩn là
+*A. $373\text{ K}$
+B. $- 173\text{ K}$
+C. $273\text{ K}$
+D. $173\text{ K}$
+Lời giải: Ở áp suất khí quyển tiêu chuẩn, nước sôi ở $100^{\circ}\text{C}$. Đổi sang thang nhiệt độ Kelvin:
+$T\left( \text{K} \right) = t\left( \ ^{o}\text{C} \right) + 273 = 100 + 273 = 373\text{~K}$. **Chọn A**
+
+Câu 5. Nước là nguồn gốc của sự sống. Trạng thái nào sau đây của nước là trạng thái rắn?
+A. Sương mù trên núi
+*B. Băng trên mặt sông
+C. Sương sớm trên cỏ
+D. Nước sôi
+Lời giải: **B đúng:** Băng trên mặt sông là nước ở thể rắn. **Chọn B**
+**A, C sai:** Sương mù và sương đọng trên lá cỏ là các giọt nước nhỏ ở thể lỏng.
+**D sai:** Nước đang sôi gồm thể lỏng và hơi nước (thể khí).
+
+Câu 6. Vào sáng sớm, ta thường nhìn thấy sương mù trên hồ. Hiện tượng này liên quan tới
+A. sự thăng hoa
+B. sự hóa hơi
+*C. sự ngưng tụ
+D. sự đông đặc
+Lời giải: Vào sáng sớm, nhiệt độ không khí giảm xuống khiến hơi nước trong không khí trên mặt hồ ngưng tụ thành các giọt nước nhỏ li ti lơ lửng tạo thành sương mù. **Chọn C**
+
+Câu 7. Nhiệt lượng cần cung cấp cho $1\text{ kg}$ chất để nhiệt độ của nó tăng thêm $1\ ^{\circ}C$ được gọi là
+A. nhiệt nóng chảy riêng
+B. nhiệt độ sôi
+*C. nhiệt dung riêng
+D. nhiệt hóa hơi riêng
+Lời giải: Theo định nghĩa, nhiệt lượng cần cung cấp cho $1\text{~kg}$ chất để nhiệt độ của nó tăng thêm $1^{\circ}\text{C}$ (hoặc $1\text{~K}$) là **nhiệt dung riêng** của chất đó. **Chọn C**
+
+Câu 8. Phát biểu nào sau đây là đúng về từ trường?
+A. Chỉ có nam châm mới có thể tạo ra từ trường
+B. Cực Bắc từ của Trái Đất là cực Bắc địa lí
+C. Nam châm chỉ có thể hút sắt
+*D. Hướng của từ trường là hướng của cực Bắc của kim nam châm khi nó ở trạng thái nghỉ
+Lời giải: **A sai:** Dòng điện và điện tích chuyển động cũng tạo ra từ trường.
+**B sai:** Cực Bắc từ của Trái Đất nằm gần cực Nam địa lí (và ngược lại).
+**C sai:** Nam châm còn hút được các chất sắt từ khác như niken, côban,...
+**D đúng:** Quy ước hướng của từ trường tại một điểm là hướng Nam -- Bắc của kim nam châm nhỏ nằm cân bằng tại điểm đó (hướng mà cực Bắc của kim nam châm chỉ). **Chọn D**
+
+Câu 9. Khi một lượng khí lí tưởng bị nén đẳng nhiệt thì
+A. nội năng khí tăng dần
+B. áp suất khí giảm dần
+*C. khí tỏa nhiệt
+D. số lần phân tử va chạm tới một đơn vị diện tích thành bình trong một đơn vị thời gian giảm dần
+Lời giải: Quá trình nén đẳng nhiệt khí lí tưởng:
+ Nhiệt độ $T = \text{const} \Rightarrow$ Nội năng không đổi ($\Delta U = 0$) $\Rightarrow$ **A sai**.
+ Thể tích $V$ giảm $\Rightarrow$ Áp suất $p$ tăng và mật độ phân tử tăng nên số lần va chạm lên một đơn vị diện tích thành bình trong một đơn vị thời gian tăng $\Rightarrow$ **B, D sai**.
+ Khí bị nén nên nhận công ($A > 0$). Theo nguyên lí I nhiệt động lực học: $\Delta U = A + Q = 0 \Rightarrow Q = - A < 0$, tức là chất khí tỏa nhiệt ra môi trường $\Rightarrow$ **C đúng**. **Chọn C**
+
+Câu 10. Phát biểu nào sau đây là đúng về khái niệm truyền nhiệt?
+*A. Truyền nhiệt là quá trình truyền nội năng
+B. Nhiệt luôn truyền từ vật có nhiệt độ thấp hơn sang vật có nhiệt độ cao hơn
+C. Khi quá trình truyền nhiệt xảy ra giữa hai vật, nhiệt độ của hai vật sẽ thay đổi
+D. Nhiệt độ của một vật chỉ có thể tăng lên thông qua quá trình truyền nhiệt
+Lời giải: **A đúng:** Bản chất của truyền nhiệt là quá trình truyền nội năng từ vật này sang vật khác (không kèm theo sự chuyển hóa năng lượng từ dạng khác sang nội năng). **Chọn A**
+**B sai:** Nhiệt chỉ tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+**C sai:** Khi vật chuyển thể (như nước đá đang nóng chảy hoặc nước đang sôi), vật nhận nhiệt nhưng nhiệt độ không thay đổi.
+**D sai:** Nhiệt độ của vật còn có thể tăng lên thông qua quá trình thực hiện công.
+
+Câu 11. Nếu từ thông qua một khung dây giảm đều với tốc độ $2\text{ Wb/s}$ thì
+A. suất điện động cảm ứng trên khung dây tăng với tốc độ $2\text{ V/s}$
+B. suất điện động cảm ứng trên khung dây giảm với tốc độ $2\text{ V/s}$
+*C. suất điện động cảm ứng trên khung dây không đổi
+D. cuộn dây không xuất hiện suất điện động cảm ứng
+Lời giải: Theo định luật Faraday, độ lớn suất điện động cảm ứng là: ${|e}_{c}| = \left| \frac{\Delta\Phi}{\Delta t} \right|$
+Vì từ thông giảm **đều** với tốc độ $2\text{~Wb/s}$ nên $\left| \frac{\Delta\Phi}{\Delta t} \right| = 2\text{~Wb/s} = \text{hằng~số}$. Do đó, suất điện động cảm ứng trên khung dây có giá trị không đổi. **Chọn C**
+
+Câu 12. Trong số các loại tương tác sau đây, tương tác không thông qua từ trường là
+*A. Tương tác giữa hai điện tích đứng yên
+B. Tương tác giữa hai dây dẫn mang dòng điện
+C. Tương tác giữa hai điện tích chuyển động
+D. Tương tác giữa nam châm và điện tích chuyển động
+Lời giải: Hai điện tích đứng yên tương tác với nhau bằng lực tĩnh điện thông qua **điện trường**, không tạo ra từ trường và không tương tác từ. Các trường hợp B, C, D đều có dòng điện hoặc điện tích chuyển động nên tương tác thông qua từ trường. **Chọn A**
+
+Câu 13. Đường sức từ xung quanh dây dẫn thẳng dài có dòng điện không đổi chạy qua là
+A. những đường thẳng song song với dòng điện
+B. những đường thẳng vuông góc với dòng điện
+*C. những vòng tròn có tâm thuộc dây dẫn, mặt phẳng chứa từng vòng tròn vuông góc với dây
+D. đường xoắn ốc có trục là dây dẫn
+Lời giải: Đường sức từ của dòng điện thẳng dài là những đường tròn đồng tâm nằm trong mặt phẳng vuông góc với dây dẫn, có tâm nằm trên dây dẫn. **Chọn C**
+
+Câu 14. Cho vòng dây dẫn kín dịch chuyển ra xa một nam châm thì trong vòng dây xuất hiện một suất điện động cảm ứng. Đây là hiện tượng cảm ứng điện từ. Bản chất của hiện tượng cảm ứng điện từ này là quá trình chuyển hóa
+*A. cơ năng thành điện năng
+B. điện năng thành quang năng
+C. điện năng thành hóa năng
+D. điện năng thành cơ năng
+Lời giải: Khi dịch chuyển vòng dây ra xa nam châm, dòng điện cảm ứng xuất hiện trong vòng dây tạo ra lực từ chống lại sự dịch chuyển đó (theo định luật Lenz). Ta phải tốn công cơ học để thắng lực cản này, tức là **cơ năng** đã chuyển hóa thành **điện năng**. **Chọn A**
+
+Câu 15. Phát biểu nào sau đây là đúng?
+A. Các đường sức từ xuất phát từ cực S và kết thúc ở cực N của nam châm
+*B. Mật độ đường sức từ biểu thị độ lớn cảm ứng từ trong từ trường
+C. Nếu đoạn dây mang dòng điện không chịu tác dụng của lực từ thì ở đó chắc chắn không có từ trường
+D. Khi mặt phẳng vòng dây phẳng vuông góc với từ trường đều thì từ thông đi qua nó bằng không
+Lời giải: **A sai:** Đường sức từ là những đường cong khép kín, ở bên ngoài nam châm chúng đi ra từ cực Bắc (N) và đi vào cực Nam (S).
+**B đúng:** Quy ước vẽ các đường sức từ sao cho chỗ nào từ trường mạnh thì đường sức từ dày (mật độ lớn), chỗ nào từ trường yếu thì đường sức từ thưa (mật độ nhỏ). **Chọn B**
+**C sai:** Nếu dây dẫn đặt song song với các đường sức từ ($\alpha = 0^{\circ}$ hoặc $180^{\circ}$) thì lực từ $F = BI\mathcal{l}\sin\alpha = 0$ dù tại đó có từ trường.
+**D sai:** Khi mặt phẳng vòng dây vuông góc với đường sức từ thì vectơ pháp tuyến song song với $\overrightarrow{B}$, từ thông qua vòng dây đạt độ lớn cực đại ($\Phi = BS$).
+
+Câu 16. Trong hiện tượng cảm ứng điện từ, định luật Lenz được sử dụng nhằm mục đích chính là để xác định:
+A. độ lớn của suất điện động cảm ứng xuất hiện trong mạch.
+*B. chiều của dòng điện cảm ứng xuất hiện trong mạch kín.
+C. thời gian duy trì dòng điện cảm ứng trong khung dây dẫn.
+D. cường độ trung bình của từ trường bao quanh khung dây.
+Lời giải: Định luật Lenz dùng để xác định **chiều của dòng điện cảm ứng** xuất hiện trong mạch kín (dòng điện cảm ứng có chiều sao cho từ trường của nó chống lại nguyên nhân sinh ra nó). **Chọn B**
+
+Câu 17. Phát biểu nào sau đây là đúng?
+A. Hai lượng khí lí tưởng có khối lượng bằng nhau nếu có cùng nội năng thì cũng có cùng nhiệt độ
+*B. Nhiệt độ của một vật càng cao thì động năng trung bình của các phân tử trong vật đó càng lớn
+C. Chuyển động Brown là chuyển động của các phân tử chất lỏng, cho thấy các phân tử luôn chuyển động
+D. Năng lượng có thể được chuyển hóa từ dạng này sang dạng khác, nhưng không thể truyền từ vật này sang vật khác
+Lời giải: **A sai:** Hai lượng khí lí tưởng có cùng khối lượng nhưng nếu là hai loại khí khác nhau (khác khối lượng mol $M$) thì khi có cùng nội năng, số mol của chúng khác nhau nên nhiệt độ sẽ khác nhau.
+**B đúng:** Động năng trung bình của phân tử tỉ lệ thuận với nhiệt độ tuyệt đối nên nhiệt độ càng cao thì động năng trung bình của các phân tử càng lớn. **Chọn B**
+**C sai:** Chuyển động Brown là chuyển động hỗn loạn của các hạt nhỏ (như hạt phấn hoa) lơ lửng trong chất lỏng hoặc chất khí, không phải là chuyển động của chính các phân tử chất lỏng.
+**D sai:** Năng lượng vừa có thể chuyển hóa từ dạng này sang dạng khác, vừa có thể truyền từ vật này sang vật khác (ví dụ qua truyền nhiệt).
+
+Câu 18. Có hai hộp nhựa kín giống hệt nhau (một chứa nam châm hình trụ, một chứa kim loại hình trụ cùng khối lượng) và một chiếc thước thẳng bằng nhôm. Chỉ sử dụng các vật dụng đã cho, thao tác nào sau đây giúp xác định hộp chứa nam châm dễ dàng nhất?
+A. Đưa thước nhôm lại gần mỗi hộp để kiểm tra lực hút.
+B. Lắc nhẹ từng hộp để lắng nghe âm thanh bên trong.
+C. Thả rơi hai hộp cùng lúc xuống thước nằm ngang trên bàn.
+*D. Giữ nghiêng thước nhôm và cho từng hộp trượt xuống.
+Lời giải: Nhôm là kim loại dẫn điện nhưng không phải chất sắt từ nên nam châm đứng yên không hút thước nhôm (A sai).
+Khi cho hai hộp trượt xuống trên mặt thước nhôm đặt nghiêng: Hộp chứa nam châm chuyển động tương đối so với thước nhôm làm từ thông qua mặt thước nhôm biến thiên, sinh ra **dòng điện Foucault (dòng điện xoáy)** trong thước nhôm. Theo định luật Lenz, dòng điện Foucault này gây ra lực từ cản trở chuyển động của nam châm, làm hộp chứa nam châm trượt xuống **chậm hơn rõ rệt** so với hộp chứa kim loại thường. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho các phát biểu sau về nhiệt động lực học.
+a) Thực hiện công trên một chất khí là cách duy nhất để thay đổi nội năng của nó. (S)
+b) Nhiệt có thể tự truyền từ vật lạnh hơn sang vật nóng hơn. (S)
+c) Nếu hai hệ đạt trạng thái cân bằng nhiệt với một hệ thứ ba, thì hai hệ đó cũng phải ở trạng thái cân bằng nhiệt với nhau. (Đ)
+d) Cả lực hút và lực đẩy giữa các phân tử đều yếu đi khi khoảng cách giữa chúng tăng lên, nhưng lực đẩy yếu nhanh hơn lực hút. (Đ)
+Lời giải: a) Sai: Theo nguyên lý I nhiệt động lực học ($\Delta U = A + Q$), có **hai cách** để làm thay đổi nội năng của một chất khí là **thực hiện công** hoặc **truyền nhiệt**. Do đó, thực hiện công không phải là cách duy nhất.
+b) Sai: Theo nguyên lý II nhiệt động lực học (cách phát biểu của Clausius), nhiệt **không thể** tự động truyền từ vật lạnh sang vật nóng mà chỉ có thể truyền từ vật nóng sang vật lạnh (quá trình ngược lại phải cần sự trợ giúp từ bên ngoài, ví dụ như trong tủ lạnh).
+c) Đúng: Đây chính là nội dung của **nguyên lý 0 nhiệt động lực học**, làm cơ sở cho việc đo nhiệt độ bằng nhiệt kế (nếu vật A và vật B cùng cân bằng nhiệt với nhiệt kế C, thì A và B cân bằng nhiệt với nhau).
+d) Đúng: Lực tương tác phân tử (lực hút và lực đẩy) đều yếu đi khi khoảng cách giữa các phân tử tăng lên. Tuy nhiên, lực đẩy phân tử thay đổi theo khoảng cách với số mũ lớn hơn nhiều so với lực hút (lực đẩy phụ thuộc vào khoảng cách mạnh hơn), nghĩa là **khi khoảng cách tăng, cả hai lực đều yếu đi nhưng lực đẩy yếu nhanh hơn lực hút**.
+
+Câu 2. Để quan sát chuyển động Brown trong chất khí, một nhóm học sinh đưa một ít khói vào ống thủy tinh kín, chiếu một chùm sáng mạnh ngang qua ống và quan sát vùng sáng bằng kính hiển vi. Trên màn quan sát, các hạt khói nhỏ hiện lên dưới dạng những chấm sáng chuyển động liên tục, không theo một hướng xác định. Khi ghi lại vị trí của một hạt khói sau những khoảng thời gian bằng nhau rồi nối các vị trí liên tiếp, học sinh thu được đường gấp khúc như hình bên. Sau đó, nhóm học sinh tăng nhiệt độ của khí trong ống và tiếp tục quan sát. Kết quả cho thấy các vị trí được ghi nhân liên tiếp của hạt khói có xu hướng tăng khoảng cách.
+Hình: de/hinh/thaythanh-a17-h2.png
+a) Chuyển động Brown của hạt khói xuất hiện do lực hút giữa các phân tử khí và hạt khói. (S)
+b) Đường gấp khúc nối các vị trí liên tiếp biểu diễn chính xác quỹ đạo thực của hạt khói trong toàn bộ thời gian khảo sát. (S)
+c) Khi nhiệt độ tăng, việc các vị trí được ghi nhận liên tiếp có xu hướng tăng khoảng cách là phù hợp với nhận định "Nhiệt độ càng cao, tốc độ trung bình của phân tử càng lớn". (Đ)
+d) Chuyển động Brown cho thấy các quá trình vi mô của phân tử có thể tạo nên các hiện tượng quan sát được ở quy mô vĩ mô; đây là một trong những cơ sở thực nghiệm góp phần hình thành thuyết động học phân tử chất khí. (Đ)
+Lời giải: a) Sai: Chuyển động Brown không phải do lực hút giữa phân tử khí và hạt khói, mà do các phân tử khí chuyển động hỗn loạn va chạm không đều vào hạt khói.
+b) Sai: Đường gấp khúc chỉ nối các vị trí được ghi nhận sau những khoảng thời gian bằng nhau. Nó không phải quỹ đạo thực chính xác của hạt khói.
+c) Đúng: Khi nhiệt độ tăng, các phân tử khí chuyển động nhanh hơn, va chạm mạnh hơn nên hạt khói dịch chuyển nhiều hơn giữa hai lần ghi vị trí.
+d) Đúng: Chuyển động Brown là bằng chứng thực nghiệm cho thấy phân tử chuyển động hỗn loạn không ngừng, góp phần hình thành thuyết động học phân tử.
+
+Câu 3. Khi cơ thể người ở môi trường áp suất tăng (như lặn xuống sâu), khí nitơ hít vào sẽ hòa tan nhiều hơn vào máu nhằm cân bằng với áp suất môi trường bên ngoài. Nếu áp suất giảm từ từ, nitơ sẽ thoát dần qua phổi và được đào thải an toàn. Tuy nhiên, khi giảm áp suất đột ngột, nitơ không kịp thoát ra, chuyển từ trạng thái hòa tan sang tạo bọt khí như hình vẽ. Sự hình thành của bọt khí làm cản trở tuần hoàn có thể gây tắc mạch máu (thuyên tắc khí), làm tổn thương các cơ quan.
+lần.
+Hình: de/hinh/thaythanh-a17-h3.png
+Hình: de/hinh/thaythanh-a17-h4.png
+a) Để tránh hiện tượng thuyên tắc khí, thợ lặn cần nổi lên với tốc độ chậm. (Đ)
+b) Nếu coi nhiệt độ không đổi, khi một bọt khí hình thành trong mạch máu, thể tích các bọt khí sẽ giảm nếu áp suất môi trường tiếp tục giảm. (S)
+c) Nếu áp suất trong các bọt khí giảm n lần thì đường kính của nó tăng (S)
+d) Để cấp cứu cho một thợ lặn bị thuyên tắc khí, các bác sĩ đã đưa bệnh nhân vào buồng tăng áp, cho thở oxygen nồng độ cao, giữ nằm yên và giữ ổn định thân nhiệt. Việc đưa bệnh nhân vào buồng tăng áp là để giảm kích thước bọt khí đã hình thành nhằm giảm nguy cơ chèn ép mạch máu. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: . T không đổi, V giảm thì p tăng;
+c) Sai: . p giảm n lần ⇒ V tăng n lần
+tăng n lần ⇒ d tăng $\sqrt[3]{n}$ lần
+d) Đúng: p tăng ⇒ V giảm
+Hình: de/hinh/thaythanh-a17-h6.png
+
+Câu 4. Một nhóm học sinh dùng ống dây nối với điện kế nhạy có vạch số 0 ở giữa và một nam châm thẳng để làm thí nghiệm về hiện tượng cảm ứng điện từ. Họ gắn nam châm và cuộn dây lên hai xe lăn nhỏ (1); (2) trên một đường ray nhẵn nằm ngang như hình vẽ và thực hiện các thí nghiệm như sau:
+Thí nghiệm I: Giữ cố định xe (2) chứa cuộn dây và đẩy xe (1) chứa nam châm chuyển động.
+Thí nghiệm II: Cho cả hai xe chuyển động.
+Hình: de/hinh/thaythanh-a17-h5.png
+a) Việc nhóm học sinh chọn loại điện kế có vạch số 0 ở giữa thay vì vạch 0 ở mép trái là nhằm mục đích tăng gấp đôi phạm vi đo giới hạn (thang đo) của thiết bị. (S)
+b) Ở thí nghiệm I, khi đẩy xe (1) lại gần xe (2), từ trường cảm ứng do dòng điện trong cuộn dây sinh ra sẽ có chiều từ phải sang trái để chống lại sự di chuyển của nam châm. (Đ)
+c) Nếu vì một lí do nào đó cuộn dây trên xe (2) bị đứt một vòng (mạch hở), thì khi đẩy xe (1) lại gần, hiện tượng cảm ứng điện từ sẽ không xảy ra và suất điện động cảm ứng trong cuộn dây bằng 0. (S)
+d) Trong thí nghiệm II, vì cả hai xe đều đang chuyển động nên từ thông qua cuộn dây chắc chắn bị biến thiên và kim điện kế luôn bị lệch. (S)
+Lời giải: a) Sai: Điện kế có vạch 0 ở giữa được sử dụng để xác định chiều của dòng điện cảm ứng (kim có thể lệch sang trái hoặc sang phải khi nam châm tiến vào hoặc lùi ra). Việc này không làm tăng phạm vi đo cường độ dòng điện.
+b) Đúng: Cực Bắc (N) đang tiến lại gần, từ trường ngoài có chiều từ trái sang phải và đang tăng. Theo định luật Lenz, từ trường cảm ứng phải ngược chiều từ trường ngoài để chống lại sự tăng, tức là từ trường cảm ứng phải có chiều từ phải sang trái (mặt đối diện nam châm trở thành cực Bắc để đẩy nam châm ra).
+c) Sai: Hiện tượng cảm ứng điện từ vẫn xảy ra. Từ thông biến thiên vẫn sinh ra Suất điện động cảm ứng ở hai đầu cuộn dây bị đứt. Chỉ có Dòng điện cảm ứng là bằng 0 do mạch không kín.
+d) Sai: Nếu hai xe chuyển động cùng chiều và cùng vận tốc (vận tốc tương đối bằng 0), khoảng cách giữa nam châm và ống dây không đổi. Từ thông qua cuộn dây sẽ không biến thiên, do đó không sinh ra dòng điện cảm ứng và kim điện kế vẫn chỉ số 0.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một lượng khí nhất định có thể tích $2,0$ lít ở $27\text{ }^{\circ}\text{C}$. Nếu áp suất được giữ không đổi thể tích khí tăng lên thành $2,3$ lít thì nhiệt độ của nó là bao nhiêu $^{\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 72
+Lời giải: Đẳng áp $\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{2}{27 + 273} = \frac{2,3}{t_{2} + 273} \Rightarrow t_{2} \approx 72^{o}C$
+Đáp án: 72
+
+Câu 2. Một bình kín chứa một lượng khí xác định. Khi nhiệt độ là $7\text{ }^{\circ}\text{C}$, áp suất của khí trong bình là $2\text{ atm}$. Khi áp suất của khí là $2,2\text{ atm}$ thì nhiệt độ của nó là bao nhiêu $^{\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 35
+Lời giải: Đẳng tích $\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}} \Rightarrow \frac{2}{7 + 273} = \frac{2,2}{t_{2} + 273} \Rightarrow t_{2} \approx 35^{o}C$
+Đáp án: 35
+
+Câu 3. Trong một từ trường đều, một đoạn dây dẫn dài $0,4\text{ m}$ đặt vuông góc với đường sức từ. Nếu dòng điện có cường độ $5\text{ A}$ chạy qua đoạn dây thì lực từ tác dụng lên đoạn dây có độ lớn là $0,28\text{ N}$. Độ lớn cảm ứng từ của từ trường là bao nhiêu $\text{T}$?
+Đáp án: 0,14
+Lời giải: $F = BIL \Rightarrow 0,28 = B.5.0,4 \Rightarrow B = 0,14T$
+Đáp án: 0,14
+
+Câu 4. Một cuộn dây gồm $100$ vòng dây có điện trở $20\text{ }\Omega$ được đặt trong từ trường. Nếu từ thông qua một vòng dây tăng từ $0,4\text{ Wb}$ lên $0,8\text{ Wb}$ trong $0,4\text{ s}$ thì cường độ dòng điện cảm ứng chạy qua cuộn dây có độ lớn là bao nhiêu ampe?
+Đáp án: 5
+Lời giải: $$e = \left| \frac{N\Delta\phi}{\Delta t} \right| = \frac{100.(0,8 - 0,4)}{0,4} = 100V$$
+$$i = \frac{e}{R} = \frac{100}{20} = 5A$$
+Đáp án: 5
+Nội dung câu 5 và 6: Do sơ suất của nhân viên kỹ thuật, một bệnh nhân đeo một chiếc vòng cổ bằng vàng có dạng vòng tròn với đường kính $d = 18\text{ }cm$ khi chụp cộng hưởng từ (MRI). Điện trở của vòng cổ là $R = 2,{26.10}^{- 4}\Omega$. Trong quá trình chụp, từ trường tạo ra bởi máy MRI có phương vuông góc với vòng cổ, độ lớn tăng đều từ 1,0T đến 1,8T trong thời gian 1,2 s.
+
+Câu 5. Từ thông qua vòng cổ tại thời điểm cảm ứng từ có độ lớn $B = 1,5\text{ }T$ là bao nhiêu mWb (kết quả được làm tròn đến hàng phần mười)?
+Đáp án: 38,2
+Lời giải: Đáp án: 38,2
+Hình: de/hinh/thaythanh-a17-h7.png
+Hình: de/hinh/thaythanh-a17-h8.png
+
+Câu 6. Công suất tỏa nhiệt trên vòng cổ do dòng điện cảm ứng gây ra trong suốt thời gian chụp MRI là bao nhiêu W (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,27
+Lời giải: Đáp án: 1,27
+Hình: de/hinh/thaythanh-a17-h9.png
+Hình: de/hinh/thaythanh-a17-h10.png

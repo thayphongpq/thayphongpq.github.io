@@ -1,0 +1,223 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A10
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. "Độ không tuyệt đối" là nhiệt độ ứng với
+A. 0°C
+*B. 0 K.
+C. 273 K.
+D. 273°C
+Lời giải: Độ không tuyệt đối theo thang Kelvin là $0\text{~K}$. **Chọn B**
+
+Câu 2. Công thức nào sau đây phù hợp với khí biến đổi theo định luật Charles:
+A. pV = hằng số
+B. p₁V₁ = p₂V₂
+*C. V₁T₂ = V₂T₁
+D. VT = hằng số
+Lời giải: Định luật Charles cho quá trình đẳng áp: $\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Leftrightarrow V_{1}T_{2} = V_{2}T_{1}$. **Chọn C**
+
+Câu 3. Một vật được làm nóng trong điều kiện thể tích không đổi thì nội năng của vật
+*A. tăng.
+B. giảm.
+C. giảm rồi tăng.
+D. không thay đổi.
+Lời giải: Khi làm nóng, nhiệt độ của vật tăng dẫn đến động năng chuyển động nhiệt của các hạt tăng mà thế năng phân tử không đổi (vì thể tích không đổi) $\rightarrow$ nội năng tăng. **Chọn A**
+
+Câu 4. Các quá trình chuyển thể nào sau đây đều là toả nhiệt?
+*A. Đông đặc và ngưng tụ.
+B. Hóa hơi và ngưng tụ.
+C. Đông đặc và nóng chảy.
+D. Nóng chảy và ngưng tụ.
+Lời giải: Chuyển từ thể có mức năng lượng cao sang thể thấp hơn (hơi $\rightarrow$ lỏng $\rightarrow$ rắn) là quá trình toả nhiệt: đông đặc và ngưng tụ. **Chọn A**
+
+Câu 5. Tại sao khi vừa rửa tay với cồn ở nhiệt độ phòng, sau một thời gian ta thấy tay mình lạnh đi.
+A. Cồn tỏa nhiệt vào tay ta khi bay hơi
+*B. Cồn hấp thụ nhiệt từ tay ta để bay hơi
+C. Cồn tỏa nhiệt vào tay ta để giảm nhiệt độ
+D. Cồn hấp thụ nhiệt từ tay ta để tăng nhiệt độ
+Lời giải: Cồn bay hơi rất nhanh; khi bay hơi, nó thu nhiệt lượng từ da tay làm tay ta bị giảm nhiệt độ và cảm thấy lạnh. **Chọn B**
+
+Câu 6. Quá trình biến đổi trạng thái của một lượng khí xác định trong đó áp suất được giữ không đổi gọi là
+*A. quá trình đẳng áp.
+B. quá trình đẳng nhiệt.
+C. quá trình đẳng tích.
+D. quá trình đoạn nhiệt.
+Lời giải: Quá trình biến đổi khi áp suất không đổi gọi là quá trình đẳng áp. **Chọn A**
+
+Câu 7. Vào ngày nắng nóng, người ta thường đặt một chậu nước trước quạt để cảm thấy mát hơn. Hiệu quả làm mát này chủ yếu là do
+A. Nước dẫn nhiệt tốt.
+*B. Nước hóa hơi thu nhiệt từ không khí.
+C. Nước có nhiệt dung riêng lớn.
+D. Nước phản xạ bức xạ nhiệt.
+Lời giải: Quạt giúp tăng tốc độ bay hơi của nước; quá trình hóa hơi này thu nhiệt từ không khí xung quanh, làm nhiệt độ hạ xuống. **Chọn B**
+
+Câu 8. Vào thời điểm trời lạnh, đôi khi ta thở ra sẽ xuất hiện làn khói màu trắng vì hơi thở của người chứa nhiều hơi nước, khi gặp lạnh sẽ
+A. bay hơi tạo thành khói
+*B. ngưng tụ tạo thành các giọt nước nhỏ li ti
+C. đông đặc tạo thành khói
+D. co lại khiến ta nhìn rõ được hơi nước
+Lời giải: Hơi nước ẩm và ấm từ phổi thở ra gặp không khí lạnh bên ngoài sẽ ngưng tụ thành vô số giọt nước li ti tán xạ ánh sáng, tạo thành làn khói trắng. **Chọn B**
+
+Câu 9. Một xi lanh kín chứa một khối khí lí tưởng xác định, khi ta làm lạnh đẳng áp khối khí sao cho thể tích giảm còn một nửa. Chọn đáp án đúng.
+*A. Nhiệt độ tuyệt đối của khí giảm còn một nửa
+B. Nhiệt độ tuyệt đối của khí sẽ tăng gấp đôi
+C. Nhiệt độ theo thang Celsius giảm một nửa
+D. Nhiệt độ theo thang Celsius sẽ tăng gấp đôi
+Lời giải: Theo định luật Charles: $\frac{V}{T} = \text{const} \Rightarrow \frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$. Do thể tích $V$ giảm một nửa nên nhiệt độ tuyệt đối $T$ cũng giảm một nửa. **Chọn A**
+
+Câu 10. Phát biểu nào sau đây đúng?
+A. Nội năng của một vật ở 0 °C bằng 0.
+*B. Sương đọng trên lá vào sáng sớm được hình thành do sự ngưng tụ của hơi nước.
+C. Khi chất rắn tinh thể nóng chảy thì nó hấp thụ nhiệt và có nhiệt độ tăng lên.
+D. Bụi bay lên chứng tỏ các phân tử chuyển động không ngừng.
+Lời giải: Hơi nước trong không khí gặp lạnh vào ban đêm/sáng sớm sẽ ngưng tụ thành các giọt sương trên bề mặt lá. **Chọn B**
+
+Câu 11. Phát biểu nào sau đây là sai khi nói về chất khí?
+*A. Khoảng cách giữa các phân tử khí xấp xỉ kích thước phân tử.
+B. Vật ở thể khí không có hình dạng và thể tích riêng.
+C. Vật ở thể khí luôn chiếm toàn bộ thể tích bình chứa và dễ bị nén.
+D. Lực liên kết giữa các phân tử ở thể khí rất yếu so với ở thể lỏng và thể rắn.
+Lời giải: Phát biểu A sai vì khoảng cách giữa các phân tử khí rất lớn so với kích thước của chính chúng. **Chọn A**
+
+Câu 12. Trong biểu thức của định luật I nhiệt động lực học, ΔU là độ biến thiên nội năng của khối khí, Q và A lần lượt là nhiệt lượng và công mà khối khí nhận được. Biểu thức nào sau đây mô tả đúng trường hợp khối khí vừa nhận nhiệt vừa nhận công?
+*A. ΔU = Q + A; Q > 0, A > 0.
+B. ΔU = Q + A; Q \< 0, A > 0.
+C. ΔU = Q - A; Q > 0, A > 0.
+D. ΔU = Q; Q > 0.
+Lời giải: Theo quy ước dấu: hệ nhận nhiệt lượng thì $Q > 0$, nhận công thì $A > 0$; biểu thức là $\Delta U = Q + A$. **Chọn A**
+
+Câu 13. Ý kiến nào sau đây sai khi nói về khí lí tưởng
+A. Khí lí tưởng là khí tuần theo đúng định luật Boyle và Charles
+B. Các phân tử khí lí tưởng được coi là các chất điểm, luôn không tương tác với nhau khi chưa va chạm
+C. Va chạm giữa các phân tử khí lí tưởng với nhau và với thành bình là hoàn toàn đàn hồi
+*D. Khối lượng các phân tử khí lí tưởng không đáng kể, có thể bỏ qua
+Lời giải: Phát biểu D sai vì các phân tử khí lí tưởng vẫn có khối lượng xác định (chỉ coi kích thước là chất điểm và bỏ qua thể tích riêng của chúng). **Chọn D**
+
+Câu 14. Khi một chất lỏng đang sôi ở áp suất không đổi thì năng lượng mà các phân tử chất lỏng nhận được từ nguồn nhiệt dùng để
+*A. Phá vỡ các liên kết với các phân tử xung quanh.
+B. Tăng động năng trung bình của các phân tử chất lỏng.
+C. Tăng lực liên kết với các phân tử xung quanh.
+D. Tăng nhiệt độ của chất lỏng.
+Lời giải: Trong suốt quá trình sôi, nhiệt độ không đổi; nhiệt lượng cung cấp dùng để phá vỡ liên kết nhằm chuyển thể sang hơi. **Chọn A**
+
+Câu 15. Khi rót nước đá vào một cốc thủy tinh ở nhiệt độ phòng, sau vài phút thấy xuất hiện các giọt nước bám ở mặt ngoài của cốc. Nguyên nhân của hiện tượng này là:
+A. Hơi nước phía ngoài cốc đã bay hơi
+B. Nước trong cốc thấm qua thủy tinh đi ra phía ngoài
+*C. Hơi nước ở phía ngoài cốc đã bị ngưng tụ và bám vào thành cốc
+D. Thủy tinh tan chảy
+Lời giải: Thành ngoài của cốc bị lạnh, khiến hơi nước trong không khí xung quanh gặp lạnh và ngưng tụ thành giọt nước. **Chọn C**
+
+Câu 16. Năm 1827, Robert Brown quan sát chuyển động của các hạt phấn hoa trong nước bằng kính hiển vi. Mô tả nào sau đây không đúng về chuyển động Brown của các hạt phấn hoa?
+A. Các hạt phấn hoa chuyển động không ngừng.
+*B. Nhiệt độ càng cao thì hạt phấn hoa chuyển động càng chậm.
+C. Các hạt phấn hoa chuyển động hỗn loạn về phương.
+D. Tốc độ chuyển động của các hạt phấn hoa luôn thay đổi.
+Lời giải: Phát biểu B sai vì nhiệt độ càng cao, các phân tử nước chuyển động nhiệt càng mạnh khiến hạt phấn hoa chuyển động càng nhanh. **Chọn B**
+
+Câu 17. Một học sinh tiến hành thí nghiệm nén nhanh một lượng khí trong xi-lanh. Học sinh này quan sát thấy nhiệt độ của khối khí tăng lên đáng kể. Chứng cứ thực nghiệm này chứng minh cho kết luận nào sau đây?
+A. Khi thể tích khí giảm, nhiệt lượng tự sinh ra bên trong khối khí làm tăng nội năng.
+*B. Công do ngoại lực thực hiện lên khối khí đã làm tăng nội năng của khối khí.
+C. Khối khí đã nhận nhiệt từ môi trường bên ngoài truyền qua thành xi-lanh.
+D. Nhiệt sinh ra từ lực ma sát giữa pít-tông và xi-lanh là nguyên nhân duy nhất làm khí nóng lên.
+Lời giải: Nén nhanh là quá trình truyền công (gần như đoạn nhiệt, chưa kịp truyền nhiệt ra ngoài), công của ngoại lực thực hiện làm tăng nội năng và nhiệt độ khối khí. **Chọn B**
+
+Câu 18. Hơ nóng một khối khí trong ống nghiệm có nút đậy kín (không quá chặt) như hình a, sau một thời gian thì nút bật ra khỏi ống nghiệm (Hình b). Xét trong khoảng thời gian từ khi bắt đầu hơ nóng đến ngay trước khi nút bắt đầu bật ra khỏi ống nghiệm, phát biểu nào sau đây **sai?**
+Hình: de/hinh/thaythanh-a10-h2.jpeg
+A. Khi được hơ nóng, nội năng của khối khí trong ống nghiệm tăng lên.
+*B. Nội năng của khối khí tăng do thế năng của các phân tử khí tăng.
+C. Khi nhiệt độ tăng, các phân tử khí va chạm với thành ống thường xuyên và mạnh hơn.
+D. Áp suất của khối khí trong ống tăng lên, tạo lực đẩy ngày càng lớn lên nút đẩy.
+Lời giải: Thế năng của các phân tử khí không đổi. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh dùng hai khối kim loại giống nhau. Khối A được làm nóng đến khoảng 50°C, khối B được giữ ở nhiệt độ phòng khoảng 25°C. Hai khối được đặt tiếp xúc trực tiếp với nhau, sau đó theo dõi sự thay đổi nhiệt độ của mỗi khối theo thời gian.
+a) Mục đích của thí nghiệm là kiểm tra xem sự chênh lệch nhiệt độ giữa hai vật tiếp xúc có cho biết chiều truyền năng lượng nhiệt giữa chúng hay không. (Đ)
+b) Nếu sau khi tiếp xúc, nhiệt độ của khối A giảm còn nhiệt độ của khối B tăng thì có thể kết luận năng lượng nhiệt truyền từ khối A sang khối B (Đ)
+c) Khi hai khối đạt cùng nhiệt độ thì không còn sự truyền năng lượng nhiệt giữa hai khối. (Đ)
+d) Khi hai khối đạt cùng nhiệt độ thì nội năng của mỗi khối không thay đổi. (S)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Đúng: 
+d) Sai: Thí nghiệm diễn ra trong môi trường phòng (nhiệt độ khoảng 25°C) và không có vỏ bọc cách nhiệt lý tưởng. Khi hai khối kim loại vừa đạt cùng nhiệt độ $T$ (với $25^{\circ}\text{C} < T < 50^{\circ}\text{C}$), cả hai khối lúc này có nhiệt độ cao hơn nhiệt độ môi trường. Do đó, chúng vẫn tiếp tục truyền nhiệt ra không khí xung quanh để hạ dần về 25°C, làm cho nhiệt độ và nội năng của mỗi khối vẫn tiếp tục giảm theo thời gian.
+
+Câu 2. Để xác định nhiệt hóa hơi riêng L của nước, một nhóm học sinh sử dụng ấm điện có thể điều chỉnh công suất, cân điện tử và đồng hồ bấm giờ. Nhóm nhận thấy trong quá trình nước sôi, một phần năng lượng do ấm cung cấp bị truyền ra môi trường nên nếu bỏ qua phần hao phí này thì kết quả đo L sẽ kém chính xác.
+Nhóm đưa ra giả thuyết: Trong cùng điều kiện thí nghiệm, khi nước đang sôi đều, công suất truyền nhiệt từ hệ ra môi trường gần như không đổi, không phụ thuộc đáng kể vào công suất điện của ấm.
+Nhóm tiến hành thí nghiệm như sau:
+Giai đoạn 1: Đun nước đến khi sôi đều. Ngay trước khi bắt đầu đo, cân cả ấm và nước được khối lượng M$_{0}$. Duy trì công suất P$_{1}$ trong thời gian t$_{1}$, sau đó cân cả ấm và nước được khối lượng M$_{1}$.
+Giai đoạn 2: Tiếp tục đun nước đang sôi với công suất P$_{2}$ > P$_{1}$ trong thời gian t$_{2}$, sau đó cân cả ấm và nước được khối lượng M$_{2}$.
+Biết rằng trong thời gian khảo sát, nước luôn sôi đều. Bỏ qua lượng hơi nước ngưng tụ trở lại và các ảnh hưởng phụ khác.
+Hình: de/hinh/thaythanh-a10-h4.png
+a) Việc chỉ bắt đầu đo thời gian khi nước đã sôi đều giúp loại bỏ phần năng lượng dùng để làm tăng nhiệt độ của nước từ nhiệt độ ban đầu đến nhiệt độ sôi. (Đ)
+b) Khối lượng nước đã hóa hơi trong giai đoạn 1 là M$_{1}$ - M$_{0}$. (S)
+c) Việc sử dụng hai giai đoạn đun với hai công suất khác nhau nhằm hiệu chỉnh ảnh hưởng của công suất hao phí ra môi trường khi xác định L. (Đ)
+d) Nếu bỏ qua công suất hao phí ra môi trường và chỉ sử dụng số liệu của giai đoạn 1 thì giá trị nhiệt hóa hơi riêng L xác định được sẽ nhỏ hơn giá trị thực. (S)
+Lời giải: a) Đúng: Khi nước đã sôi đều ở áp suất chuẩn, nhiệt độ của nước được duy trì ổn định (khoảng $100^{\circ}\text{C}$). Khi đó, nhiệt lượng mà ấm cung cấp chỉ phục vụ cho quá trình chuyển thể (hóa hơi) và bù đắp phần hao phí tỏa ra môi trường, không còn thành phần nhiệt lượng làm tăng nhiệt độ của nước ($Q = mc\Delta T$).
+b) Sai: Trong quá trình đun sôi, nước hóa hơi làm khối lượng của hệ giảm dần theo thời gian, tức là $M_{1} < M_{0}$. Do đó, khối lượng nước đã hóa hơi trong giai đoạn 1 phải là: $\Delta m_{1} = M_{0} - M_{1}$
+c) Đúng: . Phương trình cân bằng nhiệt cho hai giai đoạn: $\left{ \begin{matrix}
+\left( P_{1} - P_{\text{hp}} \right)t_{1} = \left( M_{0} - M_{1} \right)L
+\left( P_{2} - P_{\text{hp}} \right)t_{2} = \left( M_{1} - M_{2} \right)L
+\end{matrix} \right.\ $
+Với giả thuyết $P_{\text{hp}}$ không đổi giữa hai giai đoạn, hệ hai phương trình trên cho phép triệt tiêu ẩn số $P_{\text{hp}}$ để tính chính xác $L$, loại bỏ được sai số do nhiệt lượng truyền ra ngoài môi trường.
+d) Sai: Nhiệt lượng thực tế cung cấp để hóa hơi là $Q_{\text{thực}} = P_{1}t_{1} - Q_{\text{hp}} = \Delta m_{1}L_{\text{thực}}$.
+Suy ra giá trị thực: $L_{\text{thực}} = \frac{P_{1}t_{1} - Q_{\text{hp}}}{\Delta m_{1}}$
+Nếu bỏ qua hao phí ($Q_{\text{hp}} = 0$), giá trị tính được là: $L_{\text{đo}} = \frac{P_{1}t_{1}}{\Delta m_{1}}$
+Vì $Q_{\text{hp}} > 0$ nên $L_{\text{đo}} > L_{\text{thực}}$ (giá trị xác định được **lớn hơn** giá trị thực).
+
+Câu 3. Một học sinh tiến hành lại thí nghiệm của Boyle để kiểm nghiệm mối liên hệ giữa áp suất và thể tích của một lượng khí xác định khi nhiệt độ không đổi. Học sinh đó đã sử dụng một ống thủy tinh chữ J cùng với thủy ngân (hình vẽ) và thực hiện các nội dung sau.
+(I) Đặt ống thủy tinh chữ J trên phương thẳng đứng sao cho phần miệng ống hướng lên trên, rót thủy ngân vào ống để nhốt một lượng không khí xác định vào nhánh kín của ống thủy tinh.
+(II) Đọc và ghi lại các số liệu thể tích khí V (nhờ các vạch kẻ sẵn trên ống) và chênh lệch độ cao h của mực thủy ngân giữa hai nhánh.
+(III) Đổ thêm thêm thủy ngân vào ống, đọc và ghi lại các số liệu mới của V và h, lặp lại các thao tác thêm một số lần.
+(IV) Sau khi xử lí và phân tích số liệu thu từ thực nghiệm, học sinh rút ra kết luận định luật Boyle là đúng.
+Hình: de/hinh/thaythanh-a10-h5.png
+a) Trong quá trình thí nghiệm, mực thủy ngân ở nhánh hở luôn cao hơn mực thủy ngân ở nhánh kín, tính từ thời điểm khí được nhốt kín trong nhánh trái sau đó thêm thủy ngân vào. (Đ)
+b) Khi độ chênh lệch chiều cao cột thủy ngân tăng gấp đôi thì áp suất khí bị nhốt cũng tăng gấp đôi. (S)
+c) Ở bước (III), do h thay đổi dần theo thời gian nên cần phải ghi số liệu V và h càng nhanh càng tốt trước khi giá trị h ổn định. (S)
+d) Kết luận (IV) có thể được rút ra khi thấy tích số V.h không thay đổi đáng kể giữa các lần đo. (S)
+Lời giải: a) Đúng: Khi đổ thêm thủy ngân vào nhánh hở để nén lượng khí bị nhốt, áp suất của khối khí trong nhánh kín tăng lên và luôn lớn hơn áp suất khí quyển. Áp suất khí được xác định bằng $p = p_{0} + h$ (với $h$ là độ chênh lệch cột thủy ngân), do đó mực thủy ngân ở nhánh hở (chịu áp suất $p_{0}$) luôn phải cao hơn mực thủy ngân ở nhánh kín để tạo ra áp suất phụ thêm nén khí.
+b) Sai: Áp suất của lượng khí bị nhốt là $p = p_{0} + h$ (giả sử dùng đơn vị mmHg). Nếu độ chênh lệch chiều cao tăng gấp đôi thành $2h$, áp suất mới sẽ là $p' = p_{0} + 2h$. Giá trị này không bằng gấp đôi áp suất ban đầu. Áp suất chỉ tăng gấp đôi nếu tính cả $p_{0}$ tăng gấp đôi, điều này là vô lý.
+c) Sai: Khi đổ thêm thủy ngân vào ống, quá trình nén khí diễn ra có thể sinh nhiệt làm nhiệt độ của khối khí tăng nhẹ. Vì đây là thí nghiệm kiểm chứng định luật Boyle (đẳng nhiệt), cần phải đợi một thời gian ngắn để khối khí trao đổi nhiệt với môi trường, trở lại nhiệt độ ban đầu và cột thủy ngân hoàn toàn ổn định rồi mới tiến hành đọc và ghi số liệu.
+d) Sai: Định luật Boyle khẳng định tích của áp suất và thể tích là một hằng số ($p.V = \text{hằng~số}$). Áp suất khí trong ống là $p = p_{0} + h$, nên tích số không đổi phải là $\left( p_{0} + h \right).V$. Tích số $V.h$ thay đổi giữa các lần đo và không phải là cơ sở để rút ra kết luận của định luật.
+
+Câu 4. Một nhóm học sinh bố trí thí nghiệm như hình vẽ bên, nhằm khảo sát mối liên hệ giữa thể tích và nhiệt độ của một lượng khí xác định khi giữ áp suất khí không đổi. Trong quá trình thí nghiệm, nhóm học sinh đổ nước nóng vào hộp chứa cho ngập hoàn toàn cylinder, khi nhiệt độ ổn định, dùng tay quay điều chỉnh thể tích khí sao cho số chỉ áp kế không đổi, sau đó ghi lại giá trị thể tích khí và số chỉ của cảm biến nhiệt độ.
+Hình: de/hinh/thaythanh-a10-h6.png
+a) Thí nghiệm trên dùng để kiểm chứng mối quan hệ giữa thể tích và nhiệt độ của lượng khí xác định có tuân theo định luật Boyle hay không. (S)
+b) Thể tích khí trong xi lanh tỉ lệ thuận với số chỉ của cảm biến nhiệt độ. (S)
+c) Khi nhiệt độ nước trong hộp tăng lên, phải điều chỉnh piston dịch sang bên trái. (S)
+d) Sau khi làm thí nghiệm, nhóm học sinh cho rằng vẫn có thể kiểm chứng việc khí thực tuân theo định luật Boyle và Charles ở các điều kiện nhiệt độ quá thấp hoặc áp suất quá cao. (S)
+Lời giải: a) Sai: Thí nghiệm trên dùng để kiểm chứng mối quan hệ giữa thể tích và nhiệt độ của lượng khí xác định có tuân theo định luật Charles hay không.
+b) Sai: Thể tích khí trong xi lanh tỉ lệ thuận với nhiệt độ tuyệt đối T (K) nhưng số chỉ của cảm biến là nhiệt độ $t(\ ^{o}C$)
+c) Sai: $\frac{V}{T} = const$ ⇒ $T$ tăng thì V tăng ⇒ phải điều chỉnh piston dịch sang bên phải
+d) Sai: Khí thực không tuân theo định luật Boyle và Charles ở các điều kiện nhiệt độ quá thấp hoặc áp suất quá cao nên thí nghiệm này không kiểm chứng được
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Nhiệt độ của khí ở trạng thái 2 là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: -123
+Lời giải: (1) sang (2) là đẳng áp $\Rightarrow \frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{2}{27 + 273} = \frac{1}{T_{2}} \Rightarrow T_{2} = 150K = - 123^{o}C$
+Trả lời ngắn: -123
+
+Câu 2. Độ lớn công mà khối khí đã nhận trong quá trình biến đổi từ trạng thái (1) đến (2) là bao nhiêu Jun?
+Đáp án: 100
+Lời giải: $A = - p\left( V_{2} - V_{1} \right) = - 10^{5}.(1 - 2).10^{- 3} = 100$ J
+Trả lời ngắn: 100
+
+Câu 3. Một bình kín chứa một lượng khí xác định. Khi nhiệt độ là 7 °C, áp suất của khí trong bình là 2 atm. Khi áp suất của khí là 2,2 atm thì nhiệt độ của nó là bao nhiêu °C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 35
+Lời giải: Đẳng tích ⇒ $\frac{p}{T} = const \Rightarrow \frac{2}{7 + 273} = \frac{2,2}{T} \Rightarrow T = 308K = 35^{o}C$
+Trả lời ngắn: 35
+
+Câu 4. Một ống thủy tinh một đầu kín dài 80 cm chứa không khí ở áp suất bằng áp suất khí quyển $p_{0} = 75$ cmHg. Ấn ống vào chậu thủy ngân theo phương thẳng đứng tới khi miệng đầu hở của ống ở dưới mặt thủy ngân 45 cm. Coi nhiệt độ của không khí trong ống không đổi. Độ cao của cột thủy ngân đi vào trong ống là bao nhiêu cm?
+Đáp án: 20
+Lời giải: Trả lời ngắn: 20
+Nội dung câu 5 và câu 6: Một lượng khí lí tưởng được chứa trong một xi-lanh đặt thẳng đứng với piston đậy kín. Piston có khối lượng không đáng kể, tiết diện là $5,0\text{ cm}^{2}$ và có thể chuyển động không ma sát trong cylinder. Các khối trụ giống nhau có cùng khối lượng $m = 0,20\text{ kg}$, có thể đặt lên trên piston như Hình b. Biết nhiệt độ, áp suất khí quyển không đổi và có giá trị lần lượt là $27\text{ }^{\circ}\text{C}$ và $1,01.10^{5}\text{ Pa.}$ Cho gia tốc trọng trường $g = 9,8\text{ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a10-h9.png
+Hình: de/hinh/thaythanh-a10-h8.png
+
+Câu 5. Đặt lên piston một khối trụ, áp suất của khối khí trong cylinder khi piston cân bằng là $x.10^{5}\text{ Pa}$. Giá trị $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,05
+Lời giải: $p = p_{0} + \frac{mg}{S} = 1,01.10^{5} + \frac{0,2.9,8}{5.10^{- 4}} = 104920Pa \approx 1,05.10^{5}Pa$
+Trả lời ngắn: 1,05
+
+Câu 6. Một học sinh làm thí nghiệm đặt 10 khối trụ lên trên piston thì khi cân bằng thể tích giảm đi n lần. Giá trị $n$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,39
+Lời giải: Đẳng nhiệt ⇒ $pV = const \Rightarrow p_{0}V_{0} = \left( p_{0} + \frac{10mg}{S} \right)V \Rightarrow \frac{V_{0}}{V} = \frac{p_{0} + \frac{10mg}{S}}{p_{0}} = \frac{1,01.10^{5} + \frac{10.0,2.9,8}{5.10^{- 4}}}{1,01.10^{5}} \approx 1,39$
+Trả lời ngắn: 1,39

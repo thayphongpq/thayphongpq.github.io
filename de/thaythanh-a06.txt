@@ -1,0 +1,235 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A06
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nóng chảy là quá trình nào sau đây?
+*A. Chuyển từ thể rắn sang thể lỏng
+B. Chuyển từ thể lỏng sang thể rắn
+C. Chuyển từ thể khí sang thể lỏng
+D. Chuyển từ thể lỏng sang thể khí
+Lời giải: Nóng chảy là quá trình nước chuyển từ thể rắn sang thể lỏng. **Chọn A**
+
+Câu 2. Chất có thể tích xác định nhưng không có hình dạng xác định thuộc trạng thái nào?
+A. Trạng thái khí
+B. Trạng thái rắn
+*C. Trạng thái lỏng
+D. Cả trạng thái rắn và khí
+Lời giải: Chất lỏng có thể tích xác định nhưng không có hình dạng xác định. **Chọn C**
+
+Câu 3. Khi hai vật trao đổi nhiệt với nhau cho đến khi đạt trạng thái cân bằng nhiệt, đại lượng nào sau đây của hai vật chắc chắn bằng nhau?
+A. Nhiệt lượng.
+B. Nhiệt dung riêng.
+*C. Nhiệt độ.
+D. Nội năng.
+Lời giải: Theo nguyên lí truyền nhiệt, quá trình truyền nhiệt dừng lại khi hai vật đạt trạng thái cân bằng nhiệt, nghĩa là nhiệt độ của hai vật bằng nhau. **Chọn C**
+
+Câu 4. Thả một viên nước đá ở 0 °C vào cốc nước ở 40 °C, khi nước đá chưa tan hết thì nhiệt độ của viên đá là
+A. tăng dần theo thời gian.
+*B. 0°C
+C. 20°C
+D. giảm xuống dưới 0°C
+Lời giải: Trong suốt quá trình chuyển thể (nóng chảy), chất tinh khiết như nước đá luôn giữ nguyên nhiệt độ ở điểm nóng chảy là 0 °C cho đến khi tan hết. **Chọn B**
+
+Câu 5. Nước biển được Mặt Trời làm nóng rồi chuyển vào không khí ở thể khí. Câu mô tả nào dùng thuật ngữ đúng?
+A. Nước biển đang đông đặc.
+B. Nước biển đang ngưng tụ.
+C. Nước biển đang nóng chảy.
+*D. Nước biển đang bay hơi.
+Lời giải: Bay hơi là quá trình nước chuyển từ thể lỏng sang thể khí. Ví vậy, nước biển chuyển vào không khí ở thể khí là đã đang bay hơi. **Chọn D**
+
+Câu 6. Hãy phán đoán xem, trong thí nghiệm Brown, nếu ta tăng nhiệt độ của nước thì các hạt phấn hoa chuyển động như thế nào?
+A. Không đoán được
+B. Chuyển động chậm hơn.
+*C. Chuyển động nhanh hơn.
+D. Chuyển động không đổi.
+Lời giải: **Chọn C**
+
+Câu 7. Bỏ một viên đá lạnh ở $0^{\circ}\text{C}$ vào một ly nước ở $0^{\circ}\text{C}$ đặt trong môi trường cách nhiệt hoàn toàn. Trạng thái của hệ sau một thời gian là gì?
+A. Viên đá tan hết thành nước.
+B. Một phần nước đóng đá thêm.
+*C. Khối lượng đá và nước không thay đổi.
+D. Toàn bộ ly nước đông đặc thành đá.
+Lời giải: Do cả đá và nước đều ở $0^{\circ}\text{C}$ (cân bằng nhiệt) và hệ cách nhiệt nên không có sự truyền nhiệt, đá không thể nhận nhiệt để nóng chảy và nước không thể tỏa nhiệt để đông đặc. **Chọn C**
+
+Câu 8. Các phần tử chất khí:
+A. Ở rất gần nhau.
+*B. Ở xa nhau, gấp hàng chục lần kích thước của chúng.
+C. Ở khoảng cách vừa phải.
+D. Không có khoảng cách.
+Lời giải: Các phân tử chất khí ở xa nhau, gấp hàng chục lần kích thước của chúng. **Chọn B**
+
+Câu 9. Phát biểu nào sau đây về nhiệt năng là đúng?
+A. Nhiệt năng của một vật bằng đồng năng của vật đó.
+B. Khi vật nằm yên thì nhiệt năng của vật bằng không.
+C. Khi nhiệt độ của vật là 0°C thì nhiệt năng của vật bằng không.
+*D. Nhiệt năng của một vật là tổng động năng của các phân tử, và không bằng 0 ở 0°C
+Lời giải: **Chọn D**
+
+Câu 10. Khi nói về cấu tạo động cơ nhiệt, phát biểu nào sau đây là sai?
+A. Động cơ nhiệt có 3 bộ phận cơ bản: nguồn nóng, bộ phận phát động, nguồn lạnh.
+*B. Nguồn nóng có tác dụng duy trì nhiệt độ cho động cơ nhiệt.
+C. Trong bộ phận phát động, tác nhân giãn nở sinh công.
+D. Nguồn lạnh nhận nhiệt lượng do tác nhân toả ra, làm giảm nhiệt độ của động cơ nhiệt.
+Lời giải: **Chọn B**
+
+Câu 11. Phát biểu nào sau đây là đúng khi nói về nhiệt độ và thang đo nhiệt độ?
+A. 33 °C ứng với 300 K.
+*B. Nhiệt độ thay đổi 1°C cũng có nghĩa nhiệt độ thay đổi 1 K.
+C. Nhiệt độ theo thang đo nhiệt độ Celsius và Kelvin đều có thể nhận giá trị âm.
+D. Nhiệt độ tăng từ t (°C) lên 2t (°C) cũng có nghĩa nhiệt độ tăng từ T (K) lên 2T (K).
+Lời giải: **Chọn B**
+
+Câu 12. Làm muối từ nước biển là ứng dụng của phương pháp bay hơi vì lí do nào?
+*A. Nước bay hơi, còn muối ở dạng rắn.
+B. Muối bay hơi, chỉ còn lại nước.
+C. Nước và muối đều biến thành hạt tiêu.
+D. Nước biển được trộn thêm với lạc và đỗ.
+Lời giải: Khi nước trong nước biển bay hơi, muối không đi theo nước mà còn lại ở dang rắn. **Chọn A**
+
+Câu 13. Nhận xét nào sau đây là đúng khi nói về sự thay đổi nội năng của vật thông qua quá trình thực hiện công?
+*A. Có sự chuyển năng lượng từ các dạng khác sang nội năng.
+B. Không có sự chuyển hóa dạng năng lượng, chỉ có sự truyền nội năng từ vật này sang vật khác.
+C. Nếu vật được nhận công thì nội năng của vật giảm.
+D. Nếu vật thực hiện công lên vật khác thì nội năng của vật tăng.
+Lời giải: **Chọn A**
+
+Câu 14. Theo quy ước dấu của Nguyên lý I Nhiệt động lực học, trường hợp nào sau đây chắc chắn làm nội năng của hệ tăng ($\Delta U > 0$)?
+A. Hệ nhận nhiệt lượng và thực hiện công lên vật khác.
+B. Hệ truyền nhiệt lượng cho vật khác và nhận công.
+*C. Hệ nhận nhiệt lượng và nhận công từ vật khác.
+D. Hệ truyền nhiệt lượng cho vật khác và thực hiện công.
+Lời giải: Khi hệ nhận nhiệt lượng ($Q > 0$) và nhận công ($A > 0$), theo công thức $\Delta U = Q + A$ ta có $\Delta U > 0$, do đó nội năng của hệ chắc chắn tăng. **Chọn C**
+
+Câu 15. Nung nóng một miếng đồng bằng đèn cồn, sau đó cho miếng đồng vào một cốc nước lạnh thì nhiệt năng của miếng đồng và nước trong cốc thay đổi như thế nào?
+A. Nhiệt năng của miếng đồng tăng, của nước trong cốc giảm.
+*B. Nhiệt năng của miếng đồng giảm, nước trong cốc tăng.
+C. Nhiệt năng của miếng đồng và nước trong cốc đều giảm.
+D. Nhiệt năng của miếng đồng và nước trong cốc đều tăng.
+Lời giải: Miếng đồng có nhiệt độ cao hơn cốc nước lạnh nên nhiệt truyền từ miếng đồng sang nước
+**Chọn B**
+
+Câu 16. Một ấm điện có công suất không đổi đun nóng một khối lượng nước nhất định. Cho biết trong quá trình đun, hiệu suất đun nóng nước giảm khi nhiệt độ nước tăng lên. Nguyên nhân chính dẫn đến sự giảm hiệu suất này là gì?
+A. Do nhiệt dung riêng của nước giảm dần khi nhiệt độ tăng.
+B. Do điện trở của dây đốt nóng giảm làm giảm công suất nhiệt của ấm.
+C. Do khối lượng nước trong ấm bị giảm mạnh do bay hơi.
+*D. Do tốc độ tỏa nhiệt ra môi trường xung quanh tăng khi chênh lệch nhiệt độ lớn hơn.
+Lời giải: Theo định luật truyền nhiệt, tốc độ tỏa nhiệt (mất mát nhiệt) ra môi trường tỉ lệ thuận với độ chênh lệch nhiệt độ giữa nước và môi trường. Khi nước càng nóng, chênh lệch nhiệt độ càng lớn nên nhiệt thất thoát ra ngoài càng nhiều, làm giảm hiệu suất. **Chọn D**
+
+Câu 17. Đun một khối nước $m$ bằng ấm điện công suất không đổi $P$ (bỏ qua mọi hao phí). Ở giai đoạn tăng nhiệt độ từ $t_{1}$ đến $t_{2} = 100^{\circ}\text{C}$ mất khoảng thời gian $\Delta\tau_{1}$. Ngay sau đó, nước sôi và hóa hơi hoàn toàn trong khoảng thời gian $\Delta\tau_{2}$. Biết nhiệt dung riêng của nước là $c$, nhiệt hóa hơi riêng của nước là $L$. Tỉ số $\frac{\Delta\tau_{2}}{\Delta\tau_{1}}$ được tính bằng biểu thức nào?
+*A. $\frac{L}{c(t_{2} - t_{1})}$
+B. $\frac{c(t_{2} - t_{1})}{L}$
+C. $\frac{L.(t_{2} - t_{1})}{c}$
+D. $\frac{L + c(t_{2} - t_{1})}{c(t_{2} - t_{1})}$
+Lời giải: Do $P$ không đổi nên $Q_{1} = P.\Delta\tau_{1} = mc(t_{2} - t_{1})$ và $Q_{2} = P.\Delta\tau_{2} = mL$.
+Suy ra $\frac{\Delta\tau_{2}}{\Delta\tau_{1}} = \frac{L}{c(t_{2} - t_{1})}$. **Chọn A**
+
+Câu 18. Hai chất rắn A và B được làm nóng chảy trong cùng một lò nung. Đồ thị sự phụ thuộc của nhiệt độ vào thời gian của A và B được biểu diễn như hình vẽ. Nếu A và B có cùng khối lượng, phát biểu nào sau đây là đúng?
+Hình: de/hinh/thaythanh-a06-h2.png
+*A. Chất rắn A có nhiệt nóng chảy riêng và nhiệt dung riêng nhỏ hơn chất rắn B
+B. Chất rắn A có nhiệt nóng chảy riêng và nhiệt dung riêng lớn hơn chất rắn B
+C. Chất rắn A có nhiệt nóng chảy riêng lớn hơn B nhưng nhiệt dung riêng nhỏ hơn B
+D. Chất rắn A có nhiệt nóng chảy riêng nhỏ hơn B nhưng nhiệt dung riêng lớn hơn B
+Lời giải: **. Chọn A**
+Hình: de/hinh/thaythanh-a06-h6.png
+Hình: de/hinh/thaythanh-a06-h7.png
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho một lượng nước đá đang ở nhiệt độ $0^{\circ}C.$ Bỏ qua trao đổi nhiệt với môi trường và bỏ qua sự bay hơi. Giả sử có đầy đủ các dụng cụ đo nhiệt lượng đã cung cấp, đo nhiệt độ của nước đá và nước, đo được khối lượng nước đá còn lại và khối lượng hơi nước đã hoá hơi.
+a) Có thể xác định được nhiệt dung riêng của nước đá. (S)
+b) Có thể xác định được nhiệt nóng chảy riêng của nước đá. (Đ)
+c) Có thể xác định được nhiệt dung riêng của nước. (Đ)
+d) Có thể xác định được nhiệt hoá hơi riêng của nước. (Đ)
+Lời giải: a) Sai: Không thể xác định được nhiệt dung riêng của nước đá.
+b) Đúng: 
+c) Đúng: 
+d) Đúng: 
+Hình: de/hinh/thaythanh-a06-h8.png
+Hình: de/hinh/thaythanh-a06-h9.png
+Hình: de/hinh/thaythanh-a06-h10.png
+
+Câu 2. Cho bảng:
+a) Chất có nhiệt độ nóng chảy cao nhất là rượu (S)
+b) Chất có nhiệt độ nóng chảy thấp nhất thủy ngân (S)
+c) Có thể dùng nhiệt kế rượu để đo nhiệt độ thấp tới -50°C (Đ)
+d) Có thể dùng nhiệt kế thủy ngân để đo nhiệt độ thấp tới -50°C (S)
+Lời giải: a) Sai: Chất có nhiệt độ nóng chảy cao nhất là đồng
+b) Sai: Chất có nhiệt độ nóng chảy thấp nhất thủy rượu
+c) Đúng: 
+d) Sai: Dưới -39°C thì thủy ngân đã đông đặc
+
+Câu 3. Một học sinh thực hiện thí nghiệm xác định nhiệt nóng chảy riêng và nhiệt hóa hơi riêng của một chất.
+Học sinh đã chuẩn bị các vật tư và dụng cụ sau: Một lượng chất rắn tinh thể có khối lượng $m$; Một nhiệt lượng kế cách nhiệt có kèm theo nhiệt kế; Một nguồn điện điều chỉnh được công suất, có kèm theo oát kế để đo công suất phát điện; Một đồng hồ bấm giờ. Học sinh thực hiện thí nghiệm theo các bước như sau: (I) Cho lượng chất vào nhiệt lượng kế; (II) Bật nguồn và điều chỉnh công suất cấp nhiệt đến giá trị $P$, giữ nguyên công suất trong suốt quá trình thí nghiệm; (III) Cho đồng hồ chạy, ghi thời gian cấp nhiệt và nhiệt độ bên trong nhiệt lượng kế vào bảng; (IV) Dựa vào bảng số liệu thực nghiệm, học sinh vẽ được đồ thị như hình bên. Giả sử toàn bộ nhiệt lượng cung cấp đều được chất hấp thụ, mọi thất thoát nhiệt là không đáng kể.
+Hình: de/hinh/thaythanh-a06-h3.png
+a) Giai đoạn sôi của chất kéo dài trong khoảng thời gian $\left( t_{4} - t_{3} \right)$. (Đ)
+b) Nhiệt nóng chảy riêng của chất là $\frac{Pt_{2}}{m}$. (S)
+c) Nhiệt hóa hơi riêng của chất là $\frac{P\left( t_{4} - t_{3} \right)}{m}$. (Đ)
+d) Nhiệt dung riêng của chất đó ở thể lỏng là $\frac{P\left( t_{3} - t_{2} \right)}{m\left( T_{34} - T_{12} \right)}$. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: Nhiệt lượng nhận vào trong giai đoạn từ $t_{1}$ đến $t_{2}$ là: $Q_{\text{thu~}} = m\lambda$
+Nhiệt lượng mà sợi đốt tỏa ra là: $Q_{\text{toa~}} = P\left( t_{2} - t_{1} \right)$
+Phương trình cân bằng nhiệt: $Q_{\text{thu~}} = Q_{\text{toa~}} \rightarrow m\lambda = P\left( t_{2} - t_{1} \right) \rightarrow \lambda = \frac{P\left( t_{2} - t_{1} \right)}{m}$
+c) Đúng: Nhiệt lượng nhận vào trong giai đoạn từ $t_{3}$ đến $t_{4}$ là: $Q_{\text{thu~}} = mL$
+Nhiệt lượng mà sợi đốt tỏa ra là: $Q_{\text{toa~}} = P\left( t_{4} - t_{3} \right)$
+Phương trình cân bằng nhiệt: $Q_{\text{thu~}} = Q_{\text{toa~}} \rightarrow mL = P\left( t_{4} - t_{3} \right) \rightarrow L = \frac{P\left( t_{4} - t_{3} \right)}{m}$
+d) Đúng: Nhiệt lượng nhận vào trong giai đoạn từ $t_{2}$ đến $t_{3}$ là: $Q_{\text{thu~}} = mc(T_{34} - T_{12})$
+Nhiệt lượng mà sợi đốt tỏa ra là: $Q_{\text{toa~}} = P\left( t_{3} - t_{2} \right)$
+Phương trình cân bằng nhiệt: $Q_{\text{thu~}} = Q_{\text{toa~}} \rightarrow mc(T_{34} - T_{12}) = P\left( t_{3} - t_{2} \right) \rightarrow c = \frac{P\left( t_{3} - t_{2} \right)}{m(T_{34} - T_{12})}$
+
+Câu 4. Một học sinh dự định làm thí nghiệm để xác định nhiệt hóa hơi riêng của một chất lỏng bằng bộ dụng cụ gồm: Cân điện tử; Ấm đun bằng điện có kèm theo nhiệt kế và điều chỉnh được công suất cấp nhiệt; Đồng hồ bấm giờ.
+Học sinh đó cho rằng: Tại nhiệt độ sôi của chất lỏng, nếu tiến hành đun hai lần với thời gian đun bằng nhau, nhưng công suất đun khác nhau, thì số liệu thu được có thể giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường bên ngoài đến độ chính xác của kết quả đo nhiệt hóa hơi riêng.
+Thí nghiệm được tiến hành qua hai giai đoạn như sau:
+Giai đoạn 1: Đun sôi chất lỏng tại nhiệt độ sôi trong thời gian $t$, với công suất $P_{1}$, thì xác định được khối lượng chất lỏng bị giảm trong quá trình đun (do bị hóa hơi) là $m_{1}$.
+Giai đoạn 2: Đun sôi chất lỏng tại nhiệt độ sôi trong thời gian $t$ giống như trên, nhưng với công suất khác là $P_{2}$, thì xác định được khối lượng chất lỏng bị giảm trong quá trình đun là $m_{2}$.
+Biết rằng nhiệt độ sôi của chất lỏng cao hơn nhiệt độ môi trường, coi nhiệt lượng trao đổi giữa chất lỏng và môi trường bên ngoài trong hai giai đoạn là bằng nhau.
+Hình: de/hinh/thaythanh-a06-h4.png
+a) Trong cả hai giai đoạn, chất lỏng truyền nhiệt ra ngoài môi trường. (Đ)
+b) Nhiệt lượng mà dây điện trở của ấm đun tỏa ra trong giai đoạn 1 là $P_{1}t$. (Đ)
+c) Nhiệt lượng mà chất lỏng hấp thụ trong giai đoạn 2 lớn hơn $P_{2}t$. (S)
+d) Nhiệt hóa hơi riêng của chất lỏng đo được là $\frac{\left( P_{2} + P_{1} \right)t}{m_{2} - m_{1}}$. (S)
+Lời giải: a) Đúng: Do nhiệt độ sôi của chất lỏng cao hơn nhiệt độ môi trường nên chất lỏng tỏa nhiệt ra ngoài môi trường trong cả hai giai đoạn.
+b) Đúng: 
+c) Sai: Ở giai đoạn 2, chất lỏng đồng thời nhận nhiệt từ sợi đốt và tỏa nhiệt ra môi trường.
+Do đó nhiệt lượng mà chất lỏng nhận vào là: $Q_{\text{thu(2)~}} = Q_{\text{soi dot toa (2)~}} - Q_{mt2} = P_{2}t - Q_{mt2}$
+Như vậy nhiệt lượng mà chất lỏng hấp thụ trong giai đoạn 2 nhỏ hơn $P_{2}t$.
+d) Sai: Do nhiệt lượng trao đổi giữa chất lỏng với môi trường trong hai giai đoạn là bằng nhau nên ta có: $Q_{mt1} = Q_{mt2} = Q_{mt}$
+Phương trình cân bằng nhiệt trong giai đoạn 1 là: $m_{1}\text{ }L = P_{1}t - Q_{mt}$ (1)
+Phương trình cân bằng nhiệt trong giai đoạn 2 là: $m_{2}\text{ }L = P_{2}t - Q_{mt}$ (2)
+Lấy $(2) - (1)$ được $\left( m_{2} - m_{1} \right)L = \left( P_{2} - P_{1} \right)t$ ⇒ $L = \frac{\left( P_{2} - P_{1} \right)t}{m_{2} - m_{1}}$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khi làm lạnh một lượng khí từ $127\text{~}^{\circ}\text{C}$ xuống $27\text{~}^{\circ}\text{C}$, độ giảm nhiệt độ của khối khí tính theo thang Kelvin chiếm bao nhiêu % so với nhiệt độ ban đầu của nó tính trong thang Kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 25
+Lời giải: Trả lời ngắn: 25
+Hình: de/hinh/thaythanh-a06-h11.png
+
+Câu 2. Thả một miếng đồng khối lượng 600 g nhiệt dung riêng 400 J/(kg.K) ở nhiệt độ 120°C vào 500 g nước nhiệt dung riêng 4,2 J/(g.K) ở nhiệt độ 20°C. Nhiệt độ cân bằng là bao nhiêu °C (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 30,3
+Lời giải: Trả lời ngắn: 30,3
+Hình: de/hinh/thaythanh-a06-h12.png
+
+Câu 3. Một người có xát một miếng sắt dẹt có khối lượng 150 g trên một tấm đá mài. Sau một khoảng thời gian, miếng sắt nóng thêm 12°C. Biết nhiệt dung riêng của sắt là 460 J/kg.K. Công mà người này đã thực hiện bằng bao nhiêu J, giả sử rằng 40% công đó được dùng để làm nóng miếng sắt.
+Đáp án: 2070
+Lời giải: Trả lời ngắn: 2070
+Hình: de/hinh/thaythanh-a06-h13.png
+Hình: de/hinh/thaythanh-a06-h14.png
+Hình: de/hinh/thaythanh-a06-h5.png
+
+Câu 4. Một học sinh dùng một sợi dây buộc một vật có khối lượng $5,0.10^{2}$ kg đang rơi qua ròng rọc vào trục bánh guồng. Học sinh này đặt hệ thống vào một bể chứa 25,0 kg nước cách trục một khoảng cách bằng bán kính guồng quay và khuếch tán nước. Nếu vật rơi một quãng đường thẳng đứng 1,00.10$^{2}$ m với vận tốc không đổi thì nhiệt độ của nước tăng bao nhiêu $\ ^{o}C$ (làm tròn kết quả đến chữ số hàng phần trăm) ? Biết nhiệt dung riêng của nước là $4,2\ \text{kJ}/(\text{kgK}),$ $g = 9,81\text{m/}\text{s}^{2}.$
+Đáp án: 4,67
+Lời giải: Trả lời ngắn: 4,67
+Hình: de/hinh/thaythanh-a06-h15.png
+
+Câu 5. Dẫn $m\text{~(g)}$ hơi nước ở $100^{\circ}\text{C}$ vào bình cách nhiệt chứa nước ở $20^{\circ}\text{C.}$ Khi cân bằng nhiệt, khối lượng nước trong bình tăng thêm $12,5\%$ và nhiệt độ cân bằng là $t$. Biết $c = 4,2\text{~J/(g}.\text{K)}$ và $L = 2240\text{~J/g}$. Giá trị của $t$ bằng bao nhiêu$\text{~}^{\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 88,1
+Lời giải: Khối lượng nước trong bình tăng thêm $12,5\%$ nên ban đầu trong bình chứa $8m$ g nước
+Trả lời ngắn: 88,1
+Hình: de/hinh/thaythanh-a06-h16.png
+
+Câu 6. Hai viên đạn nhỏ bằng đồng có cùng khối lượng và nhiệt độ ban đầu đang chuyển động cùng phương với vận tốc là $2\overrightarrow{v}$ và $\overrightarrow{v}$ thì va chạm mềm với nhau. Sau va chạm, nhiệt độ của chúng tăng thêm $5^{\circ}C.$ Biết nhiệt dung riêng của đồng là $390\text{ }J/(kg.K)$. Giả sử hai viên đạn không trao đổi nhiệt với môi trường. Tốc độ ban đầu của viên đạn chậm hơn là bao nhiêu $m/s$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 125
+Lời giải: Vận tốc là $2\overrightarrow{v}$ và $\overrightarrow{v}$ nghĩa là cùng hướng và tốc độ gấp đôi nhau
+Bảo toàn động lượng ⇒
+Trả lời ngắn: 125
+Hình: de/hinh/thaythanh-a06-h17.png
+Hình: de/hinh/thaythanh-a06-h18.png
+Hình: de/hinh/thaythanh-a06-h19.png

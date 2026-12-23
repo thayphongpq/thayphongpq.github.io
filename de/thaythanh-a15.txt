@@ -1,0 +1,219 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A15
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phương trình trạng thái của khí lí tưởng là
+*A. $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$
+B. $\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}$
+C. $\frac{p_{1}V_{1}}{T_{2}} = \frac{p_{2}V_{2}}{T_{1}}$
+D. $\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$
+Lời giải: Đây là phương trình trạng thái của khí lí tưởng cho biết mối liên hệ giữa áp suất (p), thể tích (V) và nhiệt độ tuyệt đối (T). **Chọn A**
+
+Câu 2. Hai vật cho tiếp xúc sẽ không có sự truyền nhiệt nếu chúng có cùng
+A. nội năng
+B. thể tích
+C. nhiệt dung riêng
+*D. nhiệt độ
+Lời giải: Nhiệt chỉ tự truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp hơn. Nếu hai vật tiếp xúc nhau có cùng nhiệt độ (đạt trạng thái cân bằng nhiệt) thì sẽ không có sự truyền nhiệt xảy ra.
+**Chọn D**
+
+Câu 3. Cảm ứng từ là đại lượng đặc trưng cho từ trường về
+*A. mặt tác dụng lực của từ trường
+B. năng lượng của từ trường
+C. mặt sinh công của từ trường
+D. chiều của từ trường
+Lời giải: Cảm ứng từ là đại lượng vật lý đặc trưng cho từ trường về phương diện tác dụng lực từ.
+**Chọn A**
+
+Câu 4. Cho $T(K) = t\left( \ ^{o}C \right) + 273$. Phát biểu nào sau đây đúng?
+A. $0^{\circ}\text{C}$ và $0\text{ K}$ biểu thị cùng nhiệt độ
+B. $273\text{ }^{\circ}\text{C}$ và $0\text{ K}$ biểu thị cùng nhiệt độ
+*C. $27\text{ }^{\circ}\text{C}$ và $300\text{ K}$ biểu thị cùng nhiệt độ
+D. $- 27\text{ }^{\circ}\text{C}$ và $300\text{ K}$ biểu thị cùng nhiệt độ
+Lời giải: $T(K) = 27 + 273 = 300(K)$. **Chọn C**
+
+Câu 5. Mô hình động học phân tử cho biết các chất được cấu tạo từ
+A. các electron, ion dương, ion âm
+B. các electron, proton và neutron
+*C. các hạt riêng biệt
+D. các hạt không riêng biệt
+Lời giải: Nội dung đầu tiên của thuyết động học phân tử là: Các chất được cấu tạo từ các hạt riêng biệt (phân tử, nguyên tử). **Chọn C**
+
+Câu 6. Mô hình chuyển động Brown cho biết chuyển động của các hạt rất nhỏ trong
+*A. chất khí hoặc chất lỏng
+B. chỉ cho chất khí
+C. chất lỏng và rắn
+D. các chất rắn, lỏng và khí
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn không ngừng của các hạt rất nhỏ (như hạt phấn hoa, hạt bụi khói) lơ lửng trong chất lỏng hoặc chất khí, do sự va chạm không cân bằng của các phân tử chất lỏng/chất khí vào hạt đó. **Chọn A**
+
+Câu 7. Định luật Boyle cho biết sự biến đổi trạng thái của một lượng khí xác định khi thông số
+A. áp suất của khí không đổi
+B. khối lượng riêng khí không đổi
+*C. nhiệt độ của khí không đổi
+D. thể tích của khí không đổi
+Lời giải: Định luật Boyle (Bôi-lơ Ma-ri-ốt) áp dụng cho quá trình đẳng nhiệt, tức là khi nhiệt độ của một lượng khí xác định được giữ không đổi ($p.V = hằngsố$). **Chọn C**
+
+Câu 8. Một trong những thông số cần thiết để một chất được ứng dụng làm mát của động cơ nhiệt là
+A. có khối lượng riêng lớn
+B. có nhiệt nóng chảy riêng lớn
+*C. có nhiệt dung riêng lớn
+D. có nhiệt độ nóng chảy lớn
+Lời giải: Chất làm mát cần có khả năng hấp thụ một lượng nhiệt lớn từ động cơ nhưng nhiệt độ của chính nó lại tăng lên ít. Đại lượng đặc trưng cho tính chất này là nhiệt dung riêng. Nước thường được dùng làm mát vì có nhiệt dung riêng rất lớn. **Chọn C**
+
+Câu 9. Tăng đồng thời nhiệt độ tuyệt đối và áp suất của một khối khí lí tưởng xác định lên hai lần thì thể tích của khối khí khí thay đổi như thế nào?
+A. Tăng 2 lần
+*B. Không thay đổi
+C. Tăng 4 lần
+D. Giảm 4 lần
+Lời giải: Từ phương trình trạng thái khí lí tưởng $\frac{pV}{T} = const$. Nếu nhiệt độ tuyệt đối T tăng 2 lần và áp suất p cũng tăng 2 lần thì tỉ số $\frac{p}{T}$ không đổi, dẫn đến thể tích V không thay đổi. **Chọn B**
+
+Câu 10. Trong thời tiết mùa đông giá lạnh ở trong phòng học nếu sờ tay vào song sắt cửa sổ ta có cảm giác lạnh nhưng sờ tay vào bàn gỗ ta có cảm giác đỡ lạnh hơn. Gọi $T_{1}$, $T_{2}$ và $T_{3}$ lần lượt là nhiệt độ của bàn tay, song sắt cửa sổ và bàn gỗ. Phát biểu nào sau đây là đúng?
+A. $T_{1} < T_{2} = T_{3}$
+*B. $T_{1} > T_{2} = T_{3}$
+C. $T_{3} = T_{1} > T_{2}$
+D. $T_{3} = T_{1} < T_{2}$
+Lời giải: Song sắt và bàn gỗ đều ở trong cùng một phòng nên chúng đạt trạng thái cân bằng nhiệt với môi trường, do đó $T_{2} = T_{3}$ (nhiệt độ phòng). Vào mùa đông, nhiệt độ cơ thể người (bàn tay) cao hơn nhiệt độ phòng nên $T_{1} > T_{2} = T_{3}$. Sở dĩ ta sờ vào kim loại thấy lạnh hơn là do kim loại dẫn nhiệt tốt, lấy nhiệt từ tay ta đi nhanh hơn so với gỗ. **Chọn B**
+
+Câu 11. Đường sức từ của từ trường đều là
+A. các đường cong cắt nhau
+B. các đường tròn đồng tâm
+C. các đường thẳng cắt nhau
+*D. các đường thẳng song song và cách đều nhau
+Lời giải: Từ trường đều là từ trường có cảm ứng từ tại mọi điểm là như nhau. Đặc điểm đường sức của từ trường đều là các đường thẳng song song và cách đều nhau. **Chọn D**
+
+Câu 12. Phát biểu nào sau đây là đúng về nội năng?
+*A. Nội năng là tổng động năng và thế năng của các phân tử cấu tạo nên vật
+B. Khi nội năng của vật tăng thì nhiệt độ phải tăng
+C. Khi nước đóng băng, nội năng của nó bằng không
+D. Nhiệt luôn truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn
+Lời giải: Đây là định nghĩa chính xác của nội năng. Các đáp án khác sai vì: B (đang chuyển thể nhiệt độ không tăng nhưng nội năng vẫn tăng), C (ở $0^{\circ}C$ phân tử nước vẫn có động năng và thế năng), D (nhiệt truyền từ vật có nhiệt độ lớn hơn, không phải nội năng lớn hơn). **Chọn A**
+
+Câu 13. Kết luận nào sau đây là đúng về sự bay hơi
+A. Sự bay hơi chỉ xảy ra khi chất lỏng đạt nhiệt độ sôi
+B. Sự bay hơi chỉ xảy ra khi chất lỏng có nhiệt độ thấp hơn nhiệt độ môi trường
+*C. Sự bay hơi xảy ra ở nhiệt độ bất kì của chất lỏng
+D. Tốc độ bay hơi không phụ thuộc vào nhiệt độ
+Lời giải: Khác với sự sôi chỉ xảy ra ở một nhiệt độ xác định, sự bay hơi (diễn ra trên bề mặt chất lỏng) có thể xảy ra ở bất kì nhiệt độ nào. **Chọn C**
+
+Câu 14. Trường hợp nào sau đây nội năng của vật thay đổi không phải do cách thực hiện công?
+*A. Mặt trời làm nóng mặt đất
+B. Lốp xe nóng lên khi phanh
+C. Khí bên trong xilanh bị nén và nhiệt độ của khí tăng lên
+D. Khi mài dụng cụ bằng đá mài, nhiệt độ của dụng cụ tăng lên
+Lời giải: Mặt trời làm nóng mặt đất bằng hình thức bức xạ nhiệt (thuộc cách làm thay đổi nội năng bằng **truyền nhiệt**). Các đáp án B, C, D đều có sự cọ xát hoặc nén ép sinh công, tức là thực hiện công. **Chọn A**
+
+Câu 15. Cho một dây dẫn mang dòng điện đặt trong từ trường giữa hai cực của hai nam châm như hình. Lực từ tác dụng lên dây dẫn có chiều hướng về
+Hình: de/hinh/thaythanh-a15-h2.png
+A. điểm A
+B. điểm B
+*C. điểm C
+D. điểm D
+Lời giải: **Quy tắc bàn tay trái**: Đặt bàn tay trái sao cho các đường sức từ (đi từ cực Bắc N sang cực Nam S) xuyên vào lòng bàn tay, chiều từ cổ tay đến ngón tay giữa chỉ chiều dòng điện, lúc đó ngón cái choãi ra 90° chỉ chiều của lực từ. **Chọn C**
+
+Câu 16. Như hình vẽ, một đoạn dây dẫn thẳng mang dòng điện $I$ hướng ra ngoài mặt phẳng trang giấy nằm trong từ trường đều có đường sức từ hướng về bên phải. Hướng của lực từ tác dụng lên đoạn dây là
+Hình: de/hinh/thaythanh-a15-h3.png
+*A. lên trên
+B. xuống dưới
+C. sang phải
+D. sang trái
+Lời giải: Áp dụng Quy tắc bàn tay trái:
+ Chiều đường sức từ hướng sang phải $\rightarrow$ Đặt bàn tay trái hứng các đường sức từ (lòng bàn tay quay sang trái).
+ Dòng điện hướng ra ngoài mặt phẳng giấy $\rightarrow$ Chiều từ cổ tay đến ngón giữa hướng về phía mắt người quan sát.
+ Khi đó, ngón cái choãi ra 90° sẽ hướng thẳng **lên trên**. **Chọn A**
+
+Câu 17. Phát biểu nào sau đây sai?
+A. Từ trường là trường lực gây ra bởi dòng điện hoặc nam châm
+B. Đường sức từ là những đường vẽ trong không gian sao cho tiếp tuyến tại mỗi điểm trùng với hướng của cảm ứng từ tại điểm đó
+*C. Các đường sức từ của một từ trường có thể cắt nhau tại một điểm
+D. Từ trường tác dụng lực lên một dòng điện hay một nam châm đặt trong nó
+Lời giải: Câu C sai vì tính chất quan trọng của đường sức từ là qua mỗi điểm trong không gian chỉ vẽ được một và chỉ một đường sức từ, hay nói cách khác: các đường sức từ không bao giờ cắt nhau.
+**Chọn C**
+
+Câu 18. ![Top 8 Nồi Áp Suất Điện tốt nhất hiện nay [Tư Vấn Từ Chuyên Gia] | mybest](/tmp/tmpsnkuzrx1/media/image4.png){width="1.1701388888888888in" height="1.2659722222222223in"}Nồi áp suất là dụng cụ khá phổ biến trong mỗi gia đình. Khi nấu bằng nồi áp suất đồ ăn thường chín nhanh và nhừ hơn so với nấu bằng các nồi thông thường là do khi nước trong nồi áp suất sôi thì
+*A. áp suất và nhiệt độ trong nồi áp suất đều lớn hơn so với nồi thông thường
+B. áp suất trong nồi áp suất lớn hơn, nhiệt độ như nhau so với nồi thông thường
+C. áp suất trong nồi áp suất nhỏ hơn, nhiệt độ lớn hơn so với nồi thông thường
+D. áp suất trong nồi áp suất lớn hơn, nhiệt độ nhỏ hơn so với nồi thông thường
+Lời giải: Nồi áp suất đậy kín giúp hơi nước không thoát ra ngoài, làm áp suất trong nồi tăng cao (lớn hơn áp suất khí quyển ở nồi thường). Theo tính chất vật lý, áp suất mặt thoáng càng cao thì nhiệt độ sôi của chất lỏng càng cao. Do đó, nước trong nồi áp suất sẽ sôi ở nhiệt độ lớn hơn $100^{\circ}C$, giúp thức ăn nhanh nhừ. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các phát biểu sau đây về nội năng của một vật là đúng hay sai?
+a) Thế năng tương tác giữa các phân tử phụ thuộc vào khoảng cách giữa các phân tử. (Đ)
+b) Vì các phân tử cấu tạo nên vật chuyển động không ngừng nên tốc độ và khoảng cách giữa các phân tử luôn thay đổi làm cho động năng và thế năng của các phân tử cũng không ngừng thay đổi. (Đ)
+c) Nội năng của một vật bao gồm động năng và thế năng của các vật. (S)
+d) Trong vật lí, người ta chủ yếu quan tâm đến độ biến thiên nội năng của vật vì số phân tử trong một vật vô cùng lớn nên khó xác định được chính xác độ lớn nội năng của vật. (Đ)
+Lời giải: a) Đúng: Lực tương tác phân tử (hút hoặc đẩy) phụ thuộc trực tiếp vào khoảng cách giữa các phân tử, do đó thế năng tương tác giữa chúng cũng phụ thuộc vào khoảng cách phân tử.
+b) Đúng: Các phân tử chuyển động nhiệt hỗn loạn không ngừng nên vận tốc và khoảng cách giữa chúng liên tục thay đổi, dẫn đến động năng và thế năng tương tác giữa các phân tử cũng không ngừng biến đổi.
+c) Sai: Nội năng của một vật là tổng động năng và thế năng tương tác của các **phân tử** cấu tạo nên vật, không phải động năng và thế năng của "các vật" (cơ năng vĩ mô).
+d) Đúng: Do số lượng phân tử cấu tạo nên vật là cực kì lớn và chuyển động nhiệt phức tạp, việc tính toán giá trị tuyệt đối của nội năng là hầu như không khả thi và không cần thiết trong thực tế; trong nhiệt động lực học, các quá trình trao đổi nhiệt hay thực hiện công chủ yếu làm thay đổi nội năng, nên ta quan tâm đến độ biến thiên nội năng $\Delta U$.
+
+Câu 2. Cho các phát biểu sau về nhiệt học và khí lí tưởng.
+a) Lực liên kết phân tử mạnh lên khi khoảng cách giữa các phân tử giảm. (Đ)
+b) Khi khối khí lí tưởng nhận công thì nội năng của nó phải tăng lên. (S)
+c) Khi chất rắn kết tinh hấp thụ nhiệt trong quá trình nóng chảy thì thế năng phân tử của nó phải tăng lên. (Đ)
+d) Một khối khí lí tưởng xác định nếu động năng trung bình của phân tử khí giảm và mật độ phân tử khí tăng, thì áp suất khí có thể không đổi. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: Theo nguyên lí I Nhiệt động lực học: $\Delta U = A + Q$. Khi chất khí nhận công ($A > 0$), nếu khối khí đồng thời tỏa ra môi trường một nhiệt lượng $Q < 0$ có độ lớn $|Q| \geq A$ thì nội năng của khí có thể giảm hoặc không đổi ($\Delta U \leq 0$). Do đó, nội năng chưa chắc đã tăng lên.
+c) Đúng: Trong suốt quá trình nóng chảy của chất rắn kết tinh, nhiệt độ không đổi, nghĩa là động năng trung bình của các phân tử không thay đổi. Nhiệt lượng hấp thụ vào được dùng để phá vỡ mạng tinh thể, làm thế năng tương tác phân tử tăng lên.
+d) Đúng: $\overline{E_{d}} = \frac{3}{2}kT = \frac{3p}{2\mu} \Rightarrow p = \frac{2}{3}\mu\overline{E_{d}}$ (trong đó $\mu$ là mật độ phân tử, $\overline{E_{đ}}$ là động năng tịnh tiến trung bình của phân tử). Khi $\overline{E_{đ}}$ giảm và $\mu$ tăng theo tỉ lệ nghịch tương ứng, tích số $\mu\overline{E_{đ}}$ có thể giữ nguyên, dẫn đến áp suất $p$ **hoàn toàn có thể không đổi**.
+
+Câu 3. Xét một khối khí lí tưởng xác định được chứa trong một xi lanh kín có pit-tông di động.
+a) Ở cùng một nhiệt độ tuyệt đối, các phân tử khí của các chất khác nhau có động năng tịnh tiến trung bình của chuyển động nhiệt như nhau. (Đ)
+b) Nội năng của một lượng khí lí tưởng xác định chỉ phụ thuộc vào nhiệt độ, không phụ thuộc vào thể tích của khối khí. (Đ)
+c) Trong quá trình nén khí đẳng nhiệt, áp suất khí tăng lên là do tốc độ trung bình của các phân tử khí tăng lên. (S)
+d) Nếu một khối khí thực hiện công lên môi trường đồng thời nhận nhiệt lượng từ môi trường thì nhiệt độ của khối khí đó sẽ tăng lên. (S)
+Lời giải: a) Đúng: Theo thuyết động học phân tử chất khí, động năng tịnh tiến trung bình của phân tử khí tỉ lệ thuận với nhiệt độ tuyệt đối theo công thức: ${\overline{E}}_{d} = \frac{3}{2}kT$ (trong đó $k$ là hằng số Boltzmann, $T$ là nhiệt độ tuyệt đối). Công thức này không phụ thuộc vào bản chất hay khối lượng phân tử của chất khí. Do đó, ở cùng một nhiệt độ tuyệt đối $T$, mọi chất khí đều có động năng tịnh tiến trung bình như nhau.
+b) Đúng: Đối với khí lí tưởng, tương tác giữa các phân tử khi không va chạm được bỏ qua (thế năng tương tác phân tử bằng 0). Do đó, nội năng của khí lí tưởng chỉ gồm tổng động năng nhiệt của các phân tử. Vì vậy, đối với một lượng khí lí tưởng xác định ($n$ không đổi), nội năng $U$ **chỉ phụ thuộc vào nhiệt độ** $T$, hoàn toàn không phụ thuộc vào thể tích $V$.
+c) Sai: Trong quá trình đẳng nhiệt, nhiệt độ $T$ không đổi nên động năng trung bình và tốc độ trung bình của các phân tử khí không đổi. Áp suất khí tăng lên là do thể tích giảm, dẫn đến mật độ phân tử khí tăng lên, làm cho số lần va chạm của các phân tử lên một đơn vị diện tích thành bình trong một đơn vị thời gian tăng lên.
+d) Sai: Vì chưa biết độ lớn so sánh giữa công và nhiệt lượng, nên **chưa thể khẳng định** nhiệt độ của khối khí sẽ tăng lên.
+
+Câu 4. Hình dưới cho thấy một mô hình động cơ đơn giản chứa hai nam châm điện.
+Hình: de/hinh/thaythanh-a15-h4.png
+a) Đầu Q của nam châm điện đóng vai trò là cực bắc, đầu $R$ đóng vai trò là cực nam. (Đ)
+b) Theo hướng nhìn từ phía cổ góp vào cuộn dây, ban đầu khung dây quay cùng chiều kim đồng hồ (S)
+c) Cổ góp điện đóng vai trò giúp cuộn dây quay theo một chiều nhất định. (Đ)
+d) Khi cổ góp điện quay được nửa vòng thì các nam châm điện bị đảo cực. (S)
+Lời giải: a) Đúng: . Dòng điện đi ra cực dương và đi vào cực âm. Áp dụng quy tắc nắm tay phải được chiều đường sức từ trong mỗi nam châm điện là từ trái sang phải. Theo quy tắc vào nam ra bắc ⇒ Q là cực bắc và R là cực nam
+b) Sai: . Dòng điện chạy qua AB từ A đến B. Áp dụng quy tắc bàn tay trái được lực từ tác dụng vào AB hướng xuống ⇒ theo hướng nhìn từ phía cổ góp vào cuộn dây, ban đầu khung dây quay ngược chiều kim đồng hồ
+c) Đúng: 
+d) Sai: . Các nam châm điện không bị đảo cực khi cổ góp quay.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một đoạn dây dẫn thẳng dài $20\text{ cm}$ mang dòng điện $4\text{ A}$ được đặt vuông góc với đường sức từ của từ trường đều thì chịu tác dụng bởi lực có độ lớn $0,4\text{ N}$. Độ lớn cảm ứng từ của từ trường là bao nhiêu T?
+Đáp án: 0,5
+Lời giải: $F = BIL \Rightarrow 0,4 = B.4.0,2 \Rightarrow B = 0,5T$
+Trả lời ngắn: 0,5
+
+Câu 2. Áp suất ban đầu của một lượng khí lí tưởng là $4\text{ atm}$. Giữ nhiệt độ của khí không đổi, tăng áp suất của khí thêm $4\text{ atm}$ thì thể tích của khí thay đổi một lượng $3\text{ lít}$. Thể tích ban đầu của khí là bao nhiêu lít (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 6
+Lời giải: Trả lời ngắn: 6
+Nội dung câu 3 và 4: Pháo điện từ (Railgun) là một công nghệ vũ khí tiên tiến sử dụng lực điện từ để bắn đầu đạn với tốc độ siêu thanh, động năng lớn thu được giúp tăng tầm bắn và sức công phá của súng mà không cần thuốc nổ. Cấu tạo gồm hai thanh ray kim loại song song nằm ngang nối với nguồn điện mạnh và một thanh dẫn (đầu đạn) đặt vuông góc với hai ray. Khi dòng điện chạy qua hệ thống, từ trường mạnh xuất hiện, tạo lực từ đẩy thanh dẫn làm đầu đạn di chuyển với tốc độ rất cao (hình dưới). Giả sử một súng điện từ loại nhỏ dùng cho thí nghiệm có khoảng cách hai ray (chiều rộng đạn pháo MN) là 5 cm, cấp nguồn tạo dòng điện 10 kA, từ trường do hệ thống tạo ra xem như đều có độ lớn 0,16 T, vuông góc với mặt phẳng hai ray. Đạn pháo chuyển động không vận tốc đầu, trượt trên ray dài 1,5 m.
+Hình: de/hinh/thaythanh-a15-h7.png
+Hình: de/hinh/thaythanh-a15-h5.png
+
+Câu 3. Độ lớn lực từ tác dụng lên đạn pháo là bao nhiêu niutơn?
+Đáp án: 80
+Lời giải: Trả lời ngắn: 80
+Hình: de/hinh/thaythanh-a15-h8.png
+
+Câu 4. Động năng mà đạn pháo thu được ngay khi rời khỏi đường ray là bao nhiêu jun? Bỏ qua mọi mất mát năng lượng.
+Đáp án: 120
+Lời giải: Định lý động năng có
+Trả lời ngắn: 120
+Nội dung câu 5 và 6: Vào rạng sáng ngày $3/12/1984$, sự cố rò rỉ khí methyl isocyanate (MIC) tại nhà máy hóa chất Union Carbide ở Bhopal, Ấn Độ đã gây ra một trong những thảm họa công nghiệp tồi tệ nhất lịch sử, làm hàng trăm nghìn người tử vong và bị ảnh hưởng đến tận ngày nay. Giả sử trong một khoang chứa kín có thể tích $12,0{\text{ }m}^{3}$, ban đầu chứa MIC ở áp suấ t $1,50\text{ }atm$ và nhiệt độ $27^{\circ}C$. Khi van bị rò rỉ, khí trong khoang thoát ra ngoài làm áp suất giảm xuống $1,10\text{ }atm$ và nhiệt độ giảm còn $17^{\circ}C.$ Xem MIC như một khí lý tưởng và khối lượng mol của MIC là $57\text{ }g/mol$.
+Hình: de/hinh/thaythanh-a15-h9.png
+Hình: de/hinh/thaythanh-a15-h6.png
+
+Câu 5. Khối lượng khí MIC đã thoát ra ngoài sau sự cố rò rỉ bằng bao nhiêu kg? (Làm tròn đến chữ số hàng đơn vị)
+Đáp án: 10
+Lời giải: Trả lời ngắn: 10
+Hình: de/hinh/thaythanh-a15-h10.png
+Hình: de/hinh/thaythanh-a15-h11.png
+
+Câu 6. Ước tính rằng $2,{42.10}^{23}$ phân tử MIC tạo thành một liều lượng nguy hiểm cho con người, số lượng người tối đa có thể bị đe dọa bởi lượng MIC còn lại trong khoang chứa là bao nhiêu nghìn người (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,38
+Lời giải: Số người tối đa có thể bị đe dọa là
+nghìn người
+Trả lời ngắn: 1,38
+Hình: de/hinh/thaythanh-a15-h12.png
+Hình: de/hinh/thaythanh-a15-h13.png

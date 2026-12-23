@@ -1,0 +1,215 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A02
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị nào sau đây không phải là đơn vị của khối lượng riêng?
+A. $\text{kg/m}^{3}$.
+B. $\text{g/cm}^{3}$.
+*C. $\text{kg/m}^{2}$.
+D. $\text{g/mL}$.
+Lời giải: Khối lượng riêng được định nghĩa là khối lượng trên một đơn vị thể tích, do đó đơn vị của nó phải có dạng khối lượng chia cho thể tích. Vì $\text{m}^{2}$ là đơn vị diện tích nên $\text{kg/m}^{2}$ không phải đơn vị khối lượng riêng. **Chọn C**
+
+Câu 2. Công thức liên hệ giữa nhiệt độ Kelvin $T$ và nhiệt độ Celsius $t$ là
+*A. $T = t + 273,15$.
+B. $T = t - 273,15$.
+C. $t = T + 273,15$.
+D. $t = T \times 273,15$.
+Lời giải: Theo định nghĩa về thang nhiệt độ Kelvin trong SGK, nhiệt độ tuyệt đối $T$ (K) bằng nhiệt độ Celsius $t$ (°C) cộng với $273,15$ (thường làm tròn thành 273). **Chọn A**
+
+Câu 3. Phát biểu nào sau đây là sai khi nói về đặc điểm của chất khí?
+A. Chất khí có lực tương tác phân tử rất nhỏ.
+B. Các phân tử chất khí luôn chuyển động hỗn loạn không ngừng.
+*C. Chất khí có hình dạng và thể tích riêng xác định.
+D. Chất khí có thể nén được một cách dễ dàng.
+Lời giải: Chất khí không có hình dạng và thể tích riêng, nó luôn chiếm toàn bộ thể tích của bình chứa. **Chọn C**
+
+Câu 4. Phát biểu nào sau đây đúng khi nói về chuyển động của các phân tử chất khí?
+A. Chỉ chuyển động theo một chiều nhất định.
+B. Dao động tuần hoàn xung quanh vị trí cân bằng cố định.
+*C. Chuyển động hỗn loạn, không ngừng và về mọi phía.
+D. Chỉ chuyển động khi được nung nóng hoặc chịu tác dụng của ngoại lực.
+Lời giải: Theo thuyết động học phân tử, các phân tử chất khí luôn chuyển động hỗn loạn không ngừng về mọi phía. **Chọn C**
+
+Câu 5. Khi nhiệt độ của một vật tăng lên thì các phân tử cấu tạo nên vật chuyển động như thế nào?
+A. Ngừng chuyển động hẳn do các phân tử đạt trạng thái cân bằng lực.
+*B. Chuyển động nhanh lên, làm tăng động năng trung bình của các phân tử.
+C. Chuyển động chậm lại vì lực tương tác giữa các phân tử tăng lên.
+D. Giữ nguyên tốc độ cũ nhưng khoảng cách giữa các phân tử tăng lên.
+Lời giải: Nhiệt độ tăng thì phân tử chuyển động càng nhanh. **Chọn B**
+
+Câu 6. Một quả cầu nhôm nguyên chất có khối lượng $m$ và khối lượng riêng $\rho$. Nếu ta cắt quả cầu này thành hai nửa bằng nhau thì khối lượng riêng của mỗi nửa là bao nhiêu?
+A. $\frac{\rho}{2}$
+*B. $\rho$
+C. $2\rho$
+D. Không xác định được vì thể tích đã thay đổi.
+Lời giải: Khối lượng riêng là đại lượng đặc trưng cho chất (ở đây là nhôm), không thay đổi khi thay đổi hình dạng hay kích thước vật. **Chọn B**
+
+Câu 7. Phát biểu nào sau đây là đúng khi nói về thang nhiệt độ Celsius và thang nhiệt độ Kelvin?
+A. Khi nhiệt độ của vật tăng thêm $1^{\circ}\text{C}$ thì tương ứng tăng thêm $274\text{ K}$
+B. Nhiệt độ không tuyệt đối ($0\text{ K}$) tương ứng với $273,15^{\circ}\text{C}$
+*C. Độ lớn của 1 độ chia trên thang Celsius ($\Delta t = 1^{\circ}\text{C}$) bằng độ lớn của 1 độ chia trên thang Kelvin ($\Delta T = 1\text{ K}$).
+D. Thang nhiệt độ Kelvin có cả giá trị âm và giá trị dương tùy thuộc vào trạng thái của vật.
+Lời giải: Khoảng cách của một độ chia trên hai thang nhiệt độ này là bằng nhau, do đó độ biến thiên nhiệt độ trong hai thang là như nhau. **Chọn C**
+
+Câu 8. Quá trình hơi nước ngưng tụ thành giọt sương, khoảng cách giữa các phân tử nước thay đổi như thế nào?
+A. Khoảng cách tăng lên đáng kể.
+*B. Khoảng cách giảm đi đáng kể.
+C. Khoảng cách không thay đổi.
+D. Khoảng cách ban đầu tăng sau đó giảm nhanh.
+Lời giải: Ngưng tụ là quá trình chuyển từ thể khí sang thể lỏng, các phân tử tiến lại gần nhau nên khoảng cách giảm đi đáng kể. **Chọn B**
+
+Câu 9. Khi khoảng cách giữa các phân tử của một chất lớn hơn khoảng cách cân bằng ($r > r_{0}$), lực tương tác giữa các phân tử sẽ như thế nào?
+A. Chỉ có lực hút phân tử xuất hiện.
+B. Cả lực hút và lực đẩy đều tăng, nhưng lực hút tăng nhanh hơn.
+*C. Lực hút chiếm ưu thế hơn lực đẩy.
+D. Lực tương tác bằng 0 vì khoảng cách đã vượt quá bán kính tác dụng.
+Lời giải: Ở mọi khoảng cách, cả lực hút và lực đẩy phân tử đều tồn tại đồng thời; khi $r > r_{0}$, cả hai lực đều yếu đi nhưng độ lớn lực đẩy giảm nhanh hơn độ lớn lực hút, khiến lực hút chiếm ưu thế. **Chọn C**
+
+Câu 10. Khi khoảng cách giữa các phân tử rất nhỏ ($r < r_{0}$), giữa các phân tử sẽ có những lực nào xuất hiện?
+A. Chỉ có lực đẩy phân tử.
+B. Chỉ có lực hút phân tử.
+*C. Có cả lực hút và lực đẩy, nhưng lực đẩy có độ lớn lớn hơn lực hút.
+D. Có cả lực hút và lực đẩy, nhưng lực hút có độ lớn lớn hơn lực đẩy.
+Lời giải: Ở khoảng cách $r < r_{0}$, có cả lực hút và lực đẩy, nhưng lực đẩy có độ lớn lớn hơn lực hút.
+**Chọn C**
+
+Câu 11. Khi khoảng cách giữa hai phân tử rất lớn (lớn hơn nhiều lần kích thước phân tử), lực tương tác giữa chúng sẽ như thế nào?
+A. Lực đẩy bằng 0, lực hút đạt giá trị cực đại.
+B. Lực hút bằng 0, lực đẩy đạt giá trị cực đại.
+*C. Cả độ lớn lực hút và lực đẩy đều giảm đến mức không đáng kể.
+D. Lực hút và lực đẩy cân bằng nhau và khác 0.
+Lời giải: Khi khoảng cách giữa hai phân tử rất lớn (lớn hơn nhiều lần kích thước phân tử), cả độ lớn lực hút và lực đẩy thành phần đều coi như không đáng kể. **Chọn C**
+
+Câu 12. Khi một vật rắn bị dãn ra một chút so với khoảng cách cân bằng giữa các phân tử ($r > r_{0}$), phát biểu nào sau đây là đúng về độ lớn của lực hút và lực đẩy phân tử?
+A. Cả độ lớn lực hút và lực đẩy phân tử đều tăng.
+*B. Cả độ lớn lực hút và lực đẩy phân tử đều giảm, nhưng lực đẩy giảm nhanh hơn.
+C. Độ lớn lực hút phân tử tăng lên còn lực đẩy phân tử giảm đi.
+D. Cả độ lớn lực hút và lực đẩy phân tử đều giảm, nhưng lực hút giảm nhanh hơn.
+Lời giải: Khi khoảng cách giữa các phân tử tăng lên ($r > r_{0}$), cả độ lớn lực hút và lực đẩy đều giảm theo khoảng cách, nhưng độ lớn lực đẩy giảm nhanh hơn độ lớn lực hút. **Chọn B**
+
+Câu 13. Khi quan sát chuyển động Brown của các hạt phấn hoa trong nước bằng kính hiển vi, phát biểu nào sau đây là đúng về bản chất của chuyển động này?
+A. Đó là chuyển động tự thân của các hạt phấn hoa do chúng có sự sống.
+B. Đó là chuyển động của các phân tử nước va chạm vào hạt phấn hoa.
+*C. Đó là chuyển động của các hạt phấn hoa do bị các phân tử nước va chạm từ mọi phía.
+D. Đó là chuyển động hỗn loạn của các phân tử nước xung quanh hạt phấn hoa.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn không ngừng của các hạt hạt vô cơ hoặc hữu cơ rất nhỏ (như phấn hoa) dưới tác dụng của các phân tử chất lỏng hoặc chất khí va chạm vào chúng. **Chọn C**
+
+Câu 14. Phát biểu nào sau đây mô tả đúng nhất về chuyển động nhiệt ở thể lỏng?
+A. Các phân tử chỉ dao động quanh một vị trí cân bằng cố định xác định.
+B. Các phân tử chuyển động hoàn toàn tự do, hỗn loạn và không có vị trí cân bằng.
+*C. Các phân tử dao động quanh một vị trí cân bằng một thời gian, rồi nhảy sang vị trí cân bằng khác.
+D. Các phân tử chỉ chuyển động tịnh tiến từ đầu này đến đầu kia của bình chứa mà không dao động.
+Lời giải: Ở chất lỏng, các phân tử dao động quanh một vị trí cân bằng tạm thời, sau một khoảng thời gian (gọi là thời gian sụt lở) chúng sẽ nhảy sang một vị trí cân bằng mới. **Chọn C**
+
+Câu 15. Bơm đầy khí vào một quả bóng bay rồi buộc chặt, sau một vài ngày bóng vẫn bị xẹp dần. Nguyên nhân chính của hiện tượng này là do:
+A. Các phân tử khí chuyển động hỗn loạn va chạm làm giãn nở cấu trúc cao su của vỏ bóng.
+*B. Giữa các phân tử làm vỏ bóng có khoảng cách và các phân tử khí chuyển động hỗn loạn liên tục nên len lỏi thoát ra ngoài.
+C. Lực liên kết giữa các phân tử khí quá yếu không giữ được chúng ở lại bên trong bóng.
+D. Áp suất khí quyển bên ngoài lớn hơn áp suất bên trong quả bóng theo thời gian.
+Lời giải: Vỏ bóng cao su được cấu tạo từ các phân tử có khoảng cách, các phân tử khí ở trong bóng chuyển động hỗn loạn không ngừng nên có thể "luồn lách" qua các khe hở này để thoát ra (hiện tượng khuếch tán/thẩm thấu). **Chọn B**
+
+Câu 16. Khi nói về sự khác biệt trong chuyển động nhiệt của các phân tử ở thể rắn và thể lỏng, phát biểu nào sau đây là đúng?
+*A. Phân tử chất rắn dao động xung quanh vị trí cân bằng cố định, phân tử chất lỏng dao động xung quanh vị trí cân bằng có thể dịch chuyển.
+B. Phân tử chất rắn có thể tự do di chuyển hỗn loạn, còn phân tử chất lỏng chỉ có thể đứng yên.
+C. Phân tử chất rắn dao động xung quanh vị trí cân bằng dịch chuyển, phân tử chất lỏng dao động xung quanh vị trí cân bằng cố định.
+D. Cả phân tử chất rắn và chất lỏng đều dao động xung quanh các vị trí cân bằng cố định như nhau.
+Lời giải: Ở thể rắn, các phân tử dao động quanh các vị trí cân bằng cố định; còn ở thể lỏng, chúng dao động quanh các vị trí cân bằng nhưng các vị trí này không cố định mà luôn dịch chuyển.
+**Chọn A**
+
+Câu 17. Tiến hành quan sát hạt phấn hoa trong nước ở các điều kiện khác nhau, phát biểu nào sau đây là đúng?
+A. Dùng hạt phấn hoa càng to thì quỹ đạo chuyển động của nó càng ngoằn ngoèo, rõ rệt.
+B. Khi hạ nhiệt độ của nước xuống gần $0^{\circ}\text{C}$, chuyển động của hạt phấn hoa sẽ hoàn toàn dừng lại.
+*C. Hạt phấn hoa chuyển động càng nhanh khi ta tăng nhiệt độ của nước hoặc giảm kích thước của hạt phấn hoa.
+D. Khi hạt phấn hoa chuyển động, các phân tử nước xung quanh nó sẽ bị mất động năng và đứng yên.
+Lời giải: Khi tăng nhiệt độ, các phân tử nước chuyển động nhiệt càng nhanh, va chạm càng mạnh; khi giảm kích thước hạt phấn hoa, sự mất cân bằng lực va chạm càng lớn, khiến hạt chuyển động càng nhanh. **Chọn C**
+
+Câu 18. Trong thí nghiệm Brown, nếu thay các hạt phấn hoa bằng các hạt có kích thước và khối lượng lớn gấp hàng nghìn lần (như các viên bi kính nhỏ) vào nước thì phát biểu nào sau đây đúng?
+A. Các viên bi chuyển động hỗn loạn càng nhanh vì diện tích tiếp xúc lớn, chịu nhiều va chạm hơn.
+B. Các viên bi vẫn chuyển động hỗn loạn như hạt phấn hoa vì các phân tử nước vẫn chuyển động không ngừng.
+*C. Các viên bi hầu như không chuyển động do hợp lực của các phân tử nước va chạm vào viên bi từ mọi phía xấp xỉ bằng không.
+D. Các viên bi sẽ chuyển động theo một hướng xác định do các phân tử nước cùng đẩy chúng về một phía.
+Lời giải: Khi kích thước hạt quá lớn, số lượng phân tử nước va chạm vào hạt từ mọi phía là cực kỳ lớn và đồng đều, khiến hợp lực tác dụng lên hạt bị triệt tiêu (xấp xỉ bằng 0), kết hợp với quán tính lớn khiến hạt hầu như đứng yên. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để nghiên cứu về cấu tạo chất và thuyết động học phân tử, một nhóm học sinh đã tìm hiểu các tài liệu khoa học và tiến hành một số quan sát thực tế.
+a) Theo thuyết động học phân tử, vì các chất được cấu tạo từ các phân tử riêng biệt nên thể tích thực tế của một vật chính bằng tổng thể tích của tất cả các phân tử cấu tạo nên vật đó. (S)
+b) Khi một vật đứng yên trên bàn, các phân tử cấu tạo nên vật đó cũng chuyển động chậm dần rồi dừng hẳn để giữ cho vật có hình dạng cố định. (S)
+c) Khi khoảng cách giữa các phân tử rất lớn thì lực hút sẽ chiếm ưu thế và trở nên vô cùng lớn để giữ các phân tử không bị tách rời nhau. (S)
+d) Đối với cùng một chất, các phân tử ở thể khí sẽ có kích thước lớn hơn so với khi chất đó ở thể lỏng và thể rắn vì thể khí chiếm thể tích lớn nhất. (S)
+Lời giải: a) Sai: Học sinh dễ quên rằng giữa các phân tử luôn có **khoảng cách**. Thể tích thực tế của một vật (vĩ mô) bao gồm cả thể tích của các phân tử và khoảng không gian trống giữa chúng, do đó thể tích vật luôn lớn hơn tổng thể tích thực của các phân tử.
+b) Sai: Theo thuyết động học phân tử, các phân tử luôn chuyển động không ngừng, bất kể vật ở trạng thái vĩ mô nào.
+c) Sai: Khi khoảng cách giữa các phân tử rất lớn thì cả lực hút và lực đẩy đều rất yếu nên nói trở nên vô cùng lớn là sai.
+d) Sai: . Khi chuyển từ thể lỏng sang thể khí, chỉ có **khoảng cách giữa các phân tử** tăng lên đáng kể, còn kích thước và cấu tạo của bản thân từng phân tử không hề thay đổi.
+
+Câu 2. Liên quan tới độ không tuyệt đối thì trong các nhận xét dưới sau đây, nhận xét nào đúng, nhận xét nào sai?
+a) Nhiệt độ không tuyệt đối có giá trị xấp xỉ bằng $0^{\circ}C.$ (S)
+b) Có thể dùng nhiệt kế thuỷ ngân để đo độ không tuyệt đối. (S)
+c) Ở độ không tuyệt đối thì thế năng của các phân tử nguyên tử cấu tạo lên vật là tối thiểu. (Đ)
+d) Nhiệt độ không tuyệt đối là nhiệt độ mà tại đó tất cả các chất có động năng chuyển động nhiệt của các phân tử hoặc nguyên tử cấu tạo nên vật bằng 0. (Đ)
+Lời giải: a) Sai: . Nhiệt độ không tuyệt đối có giá trị bằng 0 K
+b) Sai: Thủy ngân đã hóa rắn từ trước
+c) Đúng: 
+d) Đúng: 
+
+Câu 3. Hai nhiệt kế thuỷ ngân (1) và (2) được nhúng vào hai cốc nước A và B như hình vẽ.
+Hình: de/hinh/thaythanh-a02-h2.png
+a) Nếu ban đầu cả hai nhiệt kế cùng nhúng vào trong một cốc thì nhiệt kế (1) có số chỉ nhỏ hơn nhiệt kế (2). (S)
+b) Nhiệt kế (1) và (2) đang đo nhiệt độ của nước trong mỗi cốc. (Đ)
+c) Cốc nước $B$ có nhiệt độ cao hơn so với cốc nước $A$. (Đ)
+d) Các phân tử nước trong cốc A chuyển động nhanh hơn so với trong cốc B (S)
+Lời giải: a) Sai: Nhiệt độ bằng nhau
+b) Đúng: 
+c) Đúng: Vì nhiệt kế (2) có số chỉ lớn hơn
+d) Sai: Các phân tử nước trong cốc A chuyển động chậm hơn so với trong cốc B vì nhiệt độ thấp hơn
+
+Câu 4. Công nghệ sấy thăng hoa là quá trình tách nước ra khỏi thực phẩm từ thể rắn sang thể hơi trong điều kiện môi trường nhiệt độ và áp suất thấp. Quá trình này luôn trải qua ba giai đoạn:
+Giai đoạn 1: cấp đông, chuyển nước bên trong thực phẩm từ thể lỏng sang thể rắn.
+Giai đoạn 2: sấy thăng hoa, chuyển nước từ thể rắn sang thể hơi, nâng dần nhiệt độ của thực phẩm. Kết thúc giai đoạn này khi nhiệt độ nguyên liệu tại $0^{\circ}C$ và nước chuyển thành hơi hoàn toàn.
+Giai đoạn 3: sấy chân không, kết thúc giai đoạn này nhiệt độ nguyên liệu đạt tới nhiệt độ môi trường sấy, độ ẩm cuối cùng của sản phẩm từ $2 - 4\%$.
+Biết rằng điều kiện áp suất và nhiệt độ của nước khi tồn tại ở thể rắn, lỏng và khí được mô tả như hình bên.
+Hình: de/hinh/thaythanh-a02-h3.png
+a) Nước bên trong thực phẩm sau khi kết thúc giai đoạn 1 có nhiệt độ nhỏ hơn $0^{\circ}C.$ (Đ)
+b) Theo đồ thị, đường cong ranh giới giữa vùng "Nước đá" và "Nước" cho thấy: khi áp suất càng tăng thì nhiệt độ nóng chảy của nước đá càng tăng. (S)
+c) Trong giai đoạn 2, áp suất trong buồng sấy có thể bằng $0,7kPa$. (S)
+d) Trong toàn bộ quá trình từ giai đoạn 1 đến giai đoạn 3, nước trong thực phẩm chỉ tồn tại ở hai trạng thái là rắn và khí (hơi). (S)
+Lời giải: a) Đúng: GĐ2 cho nâng dần nhiệt độ của thực phẩm để đạt tới $0^{o}$C nên kết thúc giai đoạn 1 nước phải có nhiệt độ nhỏ hơn $0^{\circ}C.$
+b) Sai: Khi áp suất càng tăng thì nhiệt độ nóng chảy của nước đá càng giảm
+c) Sai: Để chuyển từ nước đá sang hơi nước thì áp suất phải nhỏ hơn 611,73 Pa
+d) Sai: . Giai đoạn 1 nước có ở thể lỏng nữa
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một cảm biến nhiệt độ công nghiệp hiển thị giá trị nhiệt độ của lò hơi tăng thêm $180\text{ K}$ trong quá trình khởi động. Một kỹ sư cần cài đặt lại hệ thống điều khiển tự động vốn sử dụng thang Celsius. Giá trị độ tăng nhiệt độ cần nhập vào hệ thống theo thang Celsius phải là bao nhiêu $\ ^{o}$C?
+Đáp án: 180
+Lời giải: Trả lời ngắn: 180
+Hình: de/hinh/thaythanh-a02-h4.png
+
+Câu 2. Vào một ngày nhất định ở Thủ đô Hà Nội, nhiệt độ cao nhất là $36^{\circ}C$ và thấp nhất là $27^{\circ}C.$ Độ chênh lệch nhiệt độ ở Thủ đô Hà Nội trong ngày này theo thang Kelvin là bao nhiêu K?
+Đáp án: 9
+Lời giải: Trả lời ngắn: 9
+Hình: de/hinh/thaythanh-a02-h5.png
+
+Câu 3. Phòng thí nghiệm ban đầu ở nhiệt độ $10^{\circ}\text{C.}$ Nếu nhiệt độ của phòng tăng lên thành $30^{\circ}\text{C}$ thì nhiệt độ của phòng theo thang Kelvin đã tăng lên bao nhiêu lần (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,1
+Lời giải: Trả lời ngắn: 1,1
+Hình: de/hinh/thaythanh-a02-h6.png
+
+Câu 4. Khi nhiệt độ của một vật tăng thêm $15^{\circ}\text{C}$ thì nhiệt độ của vật đó theo thang Fahrenheit sẽ tăng thêm bao nhiêu$\ ^{\circ}\text{F}$?
+Đáp án: 27
+Lời giải: Trả lời ngắn: 27
+Hình: de/hinh/thaythanh-a02-h7.png
+
+Câu 5. Một mốc nhiệt độ mà giá trị biểu thị trên thang Fahrenheit gấp 5 lần giá trị trên thang Celsius. Biểu thị trên thang Kelvin thì mốc nhiệt độ này là bao nhiêu K (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 283
+Lời giải: Trả lời ngắn: 283
+Hình: de/hinh/thaythanh-a02-h8.png
+Hình: de/hinh/thaythanh-a02-h9.png
+
+Câu 6. Người ta pha trộn đồng (khối lượng riêng $\rho_{1} = 8,9\text{ g/cm}^{3}$) và kẽm (khối lượng riêng $\rho_{2} = 7,1\text{ g/cm}^{3}$) để tạo ra khối hợp kim đồng thau nặng $21,5\text{ g}$ có khối lượng riêng $8,6\text{ g/cm}^{3}$. Coi thể tích hợp kim bằng tổng thể tích các kim loại thành phần. Thể tích của lượng kẽm đã dùng trong khối hợp kim trên là bao nhiêu $cm^{3}$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,42
+Lời giải: (1)
+(2)
+Từ (1) và (2)
+Trả lời ngắn: 0,42
+Hình: de/hinh/thaythanh-a02-h10.png
+Hình: de/hinh/thaythanh-a02-h11.png
+Hình: de/hinh/thaythanh-a02-h12.png

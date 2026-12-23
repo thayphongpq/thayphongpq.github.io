@@ -1,0 +1,214 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A13
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị của nhiệt hóa hơi riêng là
+*A. $\text{J/kg}$
+B. $\text{J/K}$
+C. $\text{J/(kg.K)}$
+D. $\text{J}$
+Lời giải: $L = Q/m$ có đơn vị là J/kg. **Chọn A**
+
+Câu 2. Biểu thức mô tả đúng phương trình trạng thái khí lý tưởng là
+*A. $\frac{p_{1}\text{V}_{1}}{\text{T}_{1}} = \frac{p_{2}\text{V}_{2}}{\text{T}_{2}}.$
+B. $\frac{p_{1}}{\text{V}_{2}} = \frac{p_{2}}{\text{V}_{1}}.$
+C. $\frac{p_{1}}{\text{T}_{1}} = \frac{p_{2}}{\text{T}_{2}}.$
+D. $p_{1}\text{V}_{1} = p_{2}\text{V}_{2}.$
+Lời giải: Phương trình trạng thái: $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}} = \text{const}$. **Chọn A**
+
+Câu 3. Hai vật cho tiếp xúc sẽ không có sự truyền nhiệt nếu chúng có cùng
+A. nội năng
+B. thể tích
+C. nhiệt dung riêng
+*D. nhiệt độ
+Lời giải: Điều kiện cân bằng nhiệt giữa hai vật tiếp xúc là nhiệt độ của chúng bằng nhau ($T_{1} = T_{2}$).
+**Chọn D**
+
+Câu 4. Nhiệt độ sôi của nước tinh khiết ở điều kiện áp suất tiêu chuẩn trong thang Kelvin là
+A. $0\text{ K}$
+*B. $373\text{ K}$
+C. $100\text{ K}$
+D. $273\text{ K}$
+Lời giải: $T(K) = t\left( \ ^{o}C \right) + 273 = 100 + 273 = 373$ (K). **Chọn B**
+
+Câu 5. Biểu thức liên hệ giữa hằng số Boltzmann $\text{k}_{\text{B}}$ và hằng số khí lý tưởng $\text{R}$, số Avogadro $\text{N}_{\text{A}}$ là
+A. $\text{k}_{\text{B}} = \frac{\text{N}_{\text{A}}}{2\text{R}}.$
+*B. $\text{k}_{\text{B}} = \frac{\text{R}}{\text{N}_{\text{A}}}.$
+C. $\text{k}_{\text{B}} = \frac{\text{N}_{\text{A}}}{\text{R}}.$
+D. $\text{k}_{\text{B}} = \text{R}\text{N}_{\text{A}}.$
+Lời giải: Hằng số Boltzmann liên hệ theo công thức: $k_{B} = \frac{R}{N_{A}}$. **Chọn B**
+
+Câu 6. Trong hệ tọa độ $(p,\text{V})$, đường đẳng nhiệt là
+A. đường thẳng vuông góc với trục $\text{OV}$
+B. đường thẳng vuông góc với trục $\text{O}p$
+*C. một nhánh của đường hyperbol
+D. đường thẳng kéo dài đi qua $\text{O}$
+Lời giải: Trong hệ tọa độ $(p,V)$, đồ thị quá trình đẳng nhiệt ($pV = \text{const}$) là một nhánh hypebol.
+**Chọn C**
+
+Câu 7. Để kiểm chứng định luật Boyle, cần giữ không đổi
+A. áp suất và nhiệt độ
+B. thể tích và nhiệt độ
+*C. lượng khí và nhiệt độ
+D. lượng khí và áp suất
+Lời giải: Định luật Boyle áp dụng cho một lượng khí xác định (khối lượng không đổi) ở nhiệt độ không đổi ($T = \text{const}$). **Chọn C**
+
+Câu 8. Định luật Charles cho biết sự biến đổi trạng thái của một lượng khí xác định khi thông số
+A. nhiệt độ của khí không đổi
+B. khối lượng riêng khí không đổi
+C. thể tích của khí không đổi
+*D. áp suất của khí không đổi
+Lời giải: Định luật Charles là định luật thực nghiệm về quá trình đẳng áp (áp suất của khí không đổi).
+**Chọn D**
+
+Câu 9. Giữ nhiệt độ của một lượng khí lí tưởng nhất định không đổi, khi áp suất của khí tăng thì khối lượng riêng của khí
+*A. tăng lên
+B. giảm xuống
+C. không đổi
+D. giảm rồi tăng
+Lời giải: Theo định luật Boyle ($T = \text{const}$): $p \sim \frac{1}{V}$. Khối lượng riêng $\rho = \frac{m}{V} \sim p$. Do đó, áp suất $p$ tăng thì $\rho$ tăng. **Chọn A**
+
+Câu 10. Gọi $k$ là hằng số Boltzmann, $T$ là nhiệt độ tuyệt đối của khối khí lý tưởng. Động năng tịnh tiến trung bình của phân tử khi đó được xác định bởi công thức
+A. ${\overline{\text{E}}}_{\text{đ}} = \frac{3}{2}\text{kT}^{2}$.
+B. ${\overline{\text{E}}}_{\text{đ}} = \frac{2}{3}\text{kT}^{2}$.
+C. ${\overline{\text{E}}}_{\text{đ}} = \frac{2}{3}\text{kT}$.
+*D. ${\overline{\text{E}}}_{\text{đ}} = \frac{3}{2}\text{kT}$.
+Lời giải: Động năng tịnh tiến trung bình của phân tử khí lí tưởng: ${\overline{E}}_{đ} = \frac{3}{2}kT$. **Chọn D**
+
+Câu 11. Trong quá trình bay lên của một bóng thám không kín, có một giai đoạn mà nhiệt độ của khí bên trong giảm, trong khi thể tích của bóng không đổi. Trong giai đoạn này, khí bên trong bóng
+A. hấp thụ nhiệt
+B. có áp suất tăng
+*C. có nội năng giảm
+D. thực hiện công
+Lời giải: V không đổi và nhiệt độ $T$ giảm $\Rightarrow$ nội năng giảm. **Chọn C**
+
+Câu 12. Khi nung nóng đẳng áp một khối lượng khí xác định, khoảng cách trung bình giữa các phân tử khí
+A. không đổi.
+B. giảm đi.
+*C. tăng lên.
+D. giảm đến cực tiểu rồi tăng lên.
+Lời giải: Đẳng áp: khi $T$ tăng thì thể tích $V$ tăng ($\frac{V}{T} = \text{const}$). Thể tích tăng làm mật độ phân tử giảm, do đó khoảng cách trung bình giữa các phân tử tăng lên. **Chọn C**
+
+Câu 13. Nội năng một khối lượng khí lí tưởng xác định tăng lên khi khối khí đó biến đổi trạng thái theo quá trình
+A. đẳng nhiệt, áp suất khí tăng.
+B. đẳng áp, thể tích khí giảm.
+C. đẳng áp, nhiệt độ giảm.
+*D. đẳng tích, áp suất khí tăng.
+Lời giải: Nội năng khí lí tưởng tăng khi nhiệt độ $T$ tăng. Với quá trình đẳng tích: $\frac{p}{T} = \text{const} \Rightarrow$ áp suất $p$ tăng thì nhiệt độ $T$ tăng. **Chọn D**
+
+Câu 14. Trong quá trình biến đổi trạng thái một lượng khí lý tưởng xác định, điều nào sau đây không thể xảy ra?
+A. $p$ giảm, $V$ và $T$ tăng.
+B. $p$ và $T$ tăng, $V$ giảm.
+C. $p$, $V$ và $T$ đều tăng.
+*D. $p$ và $V$ giảm, $T$ tăng.
+Lời giải: Từ $T = \frac{pV}{nR}$, nếu cả $p$ và $V$ đều giảm thì tích $pV$ bắt buộc phải giảm, suy ra $T$ phải giảm (không thể tăng). **Chọn D**
+
+Câu 15. Giữ áp suất của một khối lượng khí nhất định không đổi và giảm nhiệt độ tuyệt đối thì khối lượng riêng của khí
+A. giảm tỉ lệ thuận với nhiệt độ tuyệt đối
+*B. tăng tỉ lệ nghịch với nhiệt độ tuyệt đối
+C. không thay đổi theo nhiệt độ tuyệt đối
+D. tăng đến cực đại rồi giảm đi
+Lời giải: Đẳng áp: $V \sim T \Rightarrow \rho = \frac{m}{V} \sim \frac{1}{T}$. Khối lượng riêng tỉ lệ nghịch với nhiệt độ tuyệt đối (nhiệt độ giảm thì khối lượng riêng tăng tỉ lệ nghịch). **Chọn B**
+
+Câu 16. Con người thường đổ mồ hôi nhiều khi trời nóng, đây là hiện tượng sinh lý tự vệ của cơ thể con người. Việc đổ mồ hôi giúp điều hòa nhiệt độ cơ thể. Điều này là do mồ hôi
+A. hấp thụ nhiệt để nóng chảy
+*B. hấp thụ nhiệt để bay hơi
+C. tỏa nhiệt để hóa lỏng
+D. tỏa nhiệt để bay hơi
+Lời giải: Nước trong mồ hôi hấp thụ nhiệt lượng từ bề mặt cơ thể để chuyển thể (bay hơi), giúp hạ nhiệt cơ thể. **Chọn B**
+
+Câu 17. Trong một buổi lễ, bóng bay được thả từ từ bay lên, thể tích tăng dần. Nếu khí bên trong bóng bay được coi là khí lí tưởng và bỏ qua sự thay đổi nhiệt độ môi trường xung quanh, thì khí bên trong bóng bay
+A. có áp suất không đổi
+*B. thực hiện công
+C. nội năng tăng
+D. tỏa nhiệt
+Lời giải: Thể tích bóng tăng dần ($\Delta V > 0$), chất khí nở ra sinh công chống lại áp suất khí quyển bên ngoài, tức là khí bên trong bóng thực hiện công. **Chọn B**
+
+Câu 18. Gọi $p$ là áp suất chất khí, $\mu$ là mật độ của phân tử khí, $m_{0}$ là khối lượng của phân tử khí, $\overline{v^{2}}$ là trung bình của các bình phương tốc độ phân tử khí. Hệ thức đúng của áp suất chất khí theo mô hình động học phân tử là
+A. $p = \frac{3}{2}\mu m_{0}\overline{v^{2}}$
+*B. $p = \frac{1}{3}\mu m_{0}\overline{v^{2}}$
+C. $p = \mu m_{0}\overline{v^{2}}$
+D. $p = \frac{2}{3}\mu m_{0}\overline{v^{2}}$
+Lời giải: Công thức căn bản của thuyết động học phân tử: $p = \frac{1}{3}\mu m_{0}\overline{v^{2}}$. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Mô hình động học phân tử về cấu tạo chất có những nội dung cơ bản như sau:
+a) Mô hình động học phân tử được xây dựng dựa trên quan điểm là các chất có cấu tạo gián đoạn. (Đ)
+b) Khi nhiệt độ cao các phân tử sẽ chuyển động, khi nhiệt độ thấp các phân tử sẽ đứng yên. (S)
+c) Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử. (Đ)
+d) Giữa các phân tử có lực hút và lực đẩy gọi chung là lực liên kết phân tử. (Đ)
+Lời giải: a) Đúng: Giữa các phân tử có khoảng cách
+b) Sai: Các phân tử chuyển động không ngừng
+c) Đúng: 
+d) Đúng: 
+
+Câu 2. Một nhóm học sinh thực hiện thí nghiệm đo nhiệt hóa hơi riêng của nước. Để giảm ảnh hưởng của hao phí nhiệt ra môi trường đến kết quả đo, nhóm thiết kế phương án: đun nước đang sôi ở hai mức công suất điện P khác nhau và đo tốc độ giảm khối lượng.
+a) Công suất lớn hơn có thể làm bay hơi nước nhanh hơn. (Đ)
+b) Nếu nhiệt độ sôi và điều kiện môi trường tương tự trong hai giai đoạn công suất khác nhau, ảnh hưởng của hao phí ra môi trường đến kết quả đo có thể được làm giảm. (Đ)
+c) Nếu bỏ qua mọi hao phí nhiệt ra môi trường, nhiệt hóa hơi riêng đo được có giá trị lớn hơn nhiệt hóa hơi riêng thực tế. (Đ)
+d) Công suất điện lớn hơn làm nhiệt độ sôi của nước trong cùng điều kiện áp suất tăng tương ứng. (S)
+Lời giải: a) Đúng: 
+b) Đúng: $\left{ \begin{aligned}
+& P_{1}t_{1} = m_{1}L + Q_{hp}
+& P_{2}t_{2} = m_{2}L + Q_{hp}
+\end{aligned} \right.\  \Rightarrow P_{1}t_{1} - P_{2}t_{2} = \left( m_{1} - m_{2} \right)L \Rightarrow L = \frac{P_{1}t_{1} - P_{2}t_{2}}{m_{1} - m_{2}}$
+c) Đúng: $Pt = mL_{thucte} + Q_{hp} \Rightarrow L_{thucte} = \frac{Pt - Q_{hp}}{m} < \frac{Pt}{m} = L_{đo}$
+d) Sai: Nhiệt độ sôi của một chất lỏng chỉ phụ thuộc vào bản chất của chất lỏng và áp suất tác dụng lên mặt thoáng của nó. Khi áp suất môi trường không đổi, nhiệt độ sôi của nước giữ nguyên (ở áp suất tiêu chuẩn $1\text{~atm}$ là $100^{\circ}\text{C}$), công suất điện lớn hơn chỉ làm tăng tốc độ sôi/hóa hơi chứ không làm thay đổi nhiệt độ sôi.
+Hình: de/hinh/thaythanh-a13-h2.png
+
+Câu 3. Một khối khí lí tưởng xác định biến đổi trạng thái theo trình tự $1 \rightarrow 2 \rightarrow$ $3 \rightarrow 1$ được mô tả như hình vẽ.
+a) Quá trình chuyển trạng thái từ $1 \rightarrow 2$ tuân theo định luật Charles. (Đ)
+b) Trong quá trình chuyển trạng thái từ $2 \rightarrow 3$, áp suất của khối khí giảm. (Đ)
+c) Trong quá trình biến đổi trạng thái trên, áp suất nhỏ nhất ở trạng thái 3 (Đ)
+d) Trong quá trình chuyển trạng thái từ $3 \rightarrow 1$, nhiệt độ không đổi nên khí không có sự trao đổi nhiệt (S)
+Lời giải: a) Đúng: . Đẳng áp
+b) Đúng: . Đẳng tích có T giảm ⇒ p giảm
+c) Đúng: $\frac{pV}{T} = const$ ⇒ $p$ nhỏ nhất khi V lớn nhất và T nhỏ nhất ⇒ trạng thái 3
+d) Sai: Từ (3) đến (1) thì nhiệt độ không đổi ⇒ nội năng không đổi mà thể tích giảm ⇒ khí nhận công ⇒ khí tỏa nhiệt
+
+Câu 4. Súng nước là đồ chơi phổ biến đối với trẻ em. Hình bên biểu diễn bình chứa nước của một khẩu súng nước dùng khí xem là lí tưởng. Khí được đưa vào bình qua cửa nạp khí $N$, và khi đạt đến một áp suất nhất định, cửa nạp khí $N$ sẽ được đóng lại. Bóp cò súng thì van $M$ mở, và nước sẽ phun ra. Nếu nhiệt độ của khí bên trong bình không đổi trong suốt quá trình phun, thì khí đó
+Hình: de/hinh/thaythanh-a13-h3.png
+a) có động năng trung bình của phân tử tăng lên. (S)
+b) có áp suất giảm. (Đ)
+c) thực hiện công. (Đ)
+d) tỏa nhiệt. (S)
+Lời giải: a) Sai: Nhiệt độ không đổi **⇒** động năng trung bình của phân tử không đổi
+b) Đúng: Nhiệt độ không đổi mà thể tích khí tăng ⇒ áp suất giảm
+c) Đúng: Thể tích khí tăng ⇒ khí thực hiện công
+d) Sai: Nhiệt độ không đổi **⇒** nội năng không đổi mà khí thực hiện công ⇒ nhận nhiệt
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khối lượng khí helium trong bình là bao nhiêu gam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,03
+Lời giải: Trả lời ngắn: 1,03
+Hình: de/hinh/thaythanh-a13-h4.png
+
+Câu 2. Độ lớn hợp lực của khí trong và ngoài bình tác dụng lên đĩa van bằng bao nhiêu niuton (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 15
+Lời giải: Trả lời ngắn: 15
+Hình: de/hinh/thaythanh-a13-h5.png
+
+Câu 3. Một bình chứa $8\text{ g}$ khí lí tưởng có áp suất ${2.10}^{5}\text{ Pa}$. Tốc độ căn quân phương của phân tử trong bình là $300\text{ m/s}$. Thể tích của bình là bao nhiêu lít (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,2
+Lời giải: $p = \frac{1}{3}Dv_{c}^{2} = 2.10^{5} = \frac{1}{3}D.300^{2} \Rightarrow D = \frac{20}{3}kg/m^{3}$
+$V = \frac{m}{D} = \frac{8.10^{- 3}}{20/3} = 1,2.10^{- 3}m^{3} = 1,2l$
+Trả lời ngắn: 1,2
+
+Câu 4. Một bóng đèn sợi đốt có thể tích $V = 2\text{ mL}$ và chứa khí nitơ. Khí nitơ có khối lượng riêng là $\rho = 1,25\text{ kg/m}^{3}$ và khối lượng mol là $M = 28\text{ g/mol}$. Tổng số phân tử khí nitơ có trong bóng đèn này là $N = x{.10}^{19}$. Giá trị của $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 5,4
+Lời giải: Trả lời ngắn: 5,4
+Nội dung câu 5 và 6: Thể tích khí lưu thông (thể tích khí hít vào hoặc thở ra khi hít thở bình thường) của một người là 0,50 l. Không khí hít vào có 78,06% thể tích là nitrogen, 20,95% thể tích là oxygen và một tỉ lệ nhỏ các loại khí khác. Khí thở ra có 16,00% thể tích là oxygen. Coi áp suất khí khi hít vào, thở ra đều bằng áp suất khí quyển, bằng 1,01.10$^{5}$Pa, nhiệt độ khí là 37$^{0}$C.
+Hình: de/hinh/thaythanh-a13-h6.png
+Hình: de/hinh/thaythanh-a13-h7.png
+Hình: de/hinh/thaythanh-a13-h8.png
+
+Câu 5. Số mol khí oxygen đã được máu hấp thụ trong mỗi lần trao đổi khí là x.10$^{-4}$ mol. Tìm x (làm tròn kết quả đến chữ số hàng phần mười).
+Đáp án: 9,7
+Lời giải: Trả lời ngắn: 9,7
+Hình: de/hinh/thaythanh-a13-h9.png
+
+Câu 6. Một người đang luyện tập thể thao cần hấp thụ tối thiểu 1,20 mol oxygen trong mỗi giờ tập luyện. Nếu thành phần khí hít vào và khí thở ra vẫn như trên, thể tích khí lưu thông là 0,50 l mỗi nhịp thở, nhiệt độ và áp suất khí như đã cho, người đó cần duy trì tần số hô hấp tối thiểu bao nhiêu lần trong một phút (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 21
+Lời giải: Số nhịp thở trong 1 phút:
+Trả lời ngắn: 21
+Hình: de/hinh/thaythanh-a13-h10.png
