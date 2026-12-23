@@ -1,0 +1,210 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B18
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phát biểu nào sau đây là đúng khi nói về hiệu điện thế xoay chiều?
+*A. Hiệu điện thế xoay chiều có giá trị biến thiên theo thời gian theo định luật dạng sin hay cosin.
+B. Hiệu điện thế xoay chiểu là hiệu điện thế có giá trị biến thiên theo hàm bậc nhất đối với thời gian.
+C. Hiệu điện thế xoay chiều là hiệu điện thế luôn luôn cùng pha với dòng điện.
+D. Hiệu điện thế xoay chiều là hiệu điện thế luôn luôn vuông pha với dòng điện.
+Lời giải: Hiệu điện thế xoay chiều là hiệu điện thế biến thiên điều hoà theo thời gian theo định luật dạng sin hoặc cosin (có dạng $u = U_{0}\cos(\omega t + \varphi)$). **Chọn A**
+
+Câu 2. Dòng điện xoay chiều trong một đoạn mạch có cường độ là
+(ω > 0). Đại lượng ω được gọi là
+Hình: de/hinh/thaythanh-b18-h1.png
+A. cường độ dòng điện cực đại
+B. chu kỳ của dòng điện
+*C. tần số góc của dòng điện
+D. pha của dòng điện
+Lời giải: Trong biểu thức cường độ dòng điện $i = I_{0}\cos(\omega t + \varphi)$, đại lượng $\omega$ ($\omega > 0$) được gọi là **tần số góc** của dòng điện (đơn vị là rad/s). **Chọn C**
+
+Câu 3. Dòng điện xoay chiều qua một đoạn mạch có cường độ
+(A), (với T > 0). Đại lượng T được gọi là
+Hình: de/hinh/thaythanh-b18-h2.png
+A. tần số góc của dòng điện.
+*B. chu kì của dòng điện.
+C. tần số của dòng điện.
+D. pha ban đầu của dòng điện.
+Lời giải: Đại lượng $T$ là **chu kì** của dòng điện xoay chiều (đơn vị là giây, $T = \frac{2\pi}{\omega}$). **Chọn B**
+
+Câu 4. Một dòng điện chạy trong một đoạn mạch có cường độ
+(A) (f > 0). Đại lượng f được gọi là
+Hình: de/hinh/thaythanh-b18-h3.png
+A. pha ban đầu của dòng điện.
+*B. tần số của dòng điện.
+C. tần số góc của dòng điện.
+D. chu kì của dòng điện.
+Lời giải: Đại lượng $f$ là **tần số** của dòng điện xoay chiều (đơn vị là Hz, $f = \frac{1}{T} = \frac{\omega}{2\pi}$). **Chọn B**
+
+Câu 5. Một dòng điện xoay chiều có cường độ $i = I_{0}cos(\omega t + \varphi)$ với $I_{0} > 0$. Đại lượng $I_{0}$ được gọi là
+A. cường độ dòng điện hiệu dụng.
+B. tần số góc của dòng điện.
+C. pha ban đầu của dòng điện.
+*D. cường độ dòng điện cực đại.
+Lời giải: Đại lượng $I_{0} > 0$ là **cường độ dòng điện cực đại** (biên độ của dòng điện). **Chọn D**
+
+Câu 6. Đặt vào hai đầu đoạn mạch điện áp $u = U_{0}\cos\left( \omega t + \varphi_{u} \right)$ thì cường độ dòng điện qua mạch $i = I_{0}\cos\left( \omega t + \varphi_{i} \right)$. Đại lượng $\mathrm{\Delta}\varphi = \varphi_{u} - \varphi_{i}$ được gọi là
+*A. độ lệch pha của điện áp so với dòng điện.
+B. độ lệch biên độ của điện áp so với dòng điện.
+C. độ lệch tần số của điện áp so với dòng điện.
+D. độ lệch chu kì của điện áp so với dòng điện.
+Lời giải: Độ lệch pha giữa điện áp và dòng điện được tính bằng hiệu số pha $\Delta\varphi = \varphi_{u} - \varphi_{i}$. **Chọn A**
+
+Câu 7. Trong mạch điện xoay chiều, điện áp giữa hai đầu đoạn mạch và cường độ dòng điện trong mạch biến thiên điều hoà theo thời gian. Liên hệ giữa pha điện áp và pha của dòng điện
+A. luôn luôn cùng pha với nhau.
+B. luôn luôn ngược pha với nhau.
+*C. hiệu số pha không đổi theo thời gian.
+D. luôn luôn vuông pha với nhau.
+Lời giải: Trong mạch điện xoay chiều, điện áp và cường độ dòng điện biến thiên điều hoà cùng tần số nên **hiệu số pha giữa chúng là hằng số** không đổi theo thời gian. **Chọn C**
+
+Câu 8. Cường độ hiệu dụng của dòng điện xoay chiều bằng cường độ của dòng điện không đổi, nếu cho hai dòng điện đó lần lượt đi qua cùng một điện trở trong những khoảng thời gian bằng nhau và đủ dài thì nhiệt lượng tỏa ra
+A. khác nhau
+*B. bằng nhau
+C. chênh lệch lớn
+D. không so sánh được.
+Lời giải: Giá trị hiệu dụng của dòng điện xoay chiều được định nghĩa sao cho khi cho dòng điện xoay chiều và dòng điện không đổi lần lượt đi qua cùng một điện trở trong những khoảng thời gian bằng nhau và đủ dài thì chúng tỏa ra **nhiệt lượng bằng nhau**. **Chọn B**
+
+Câu 9. Cho dòng điện xoay chiều đi qua điện trở $R$. Gọi i, I và $I_{0}$ lần lượt là cường độ tức thời, cường độ hiệu dụng và cường độ cực đại của dòng điện. Nhiệt lượng tỏa ra ở điện trở R trong thời gian t (đủ dài) là
+A. $Q = {Ri}^{2}t$
+B. $Q = {RI}_{0}^{2}t$
+*C. $Q = RI^{2}t$
+D. $Q = R^{2}It$
+Lời giải: Nhiệt lượng tỏa ra ở điện trở $R$ trong thời gian $t$ (đủ dài) tính theo cường độ hiệu dụng $I$ là $Q = RI^{2}t$. **Chọn C**
+
+Câu 10. Mối liên hệ giữa cường độ hiệu dụng $I\ \text{và cường độ cực đại~}I_{0}\text{~của dòng điện xoay chiều là~}$
+A. $I = \frac{I_{0}}{2}$.
+B. $I = I_{0}\sqrt{2}$.
+C. $I = 2I_{0}$.
+*D. $I = \frac{I_{0}}{\sqrt{2}}$.
+Lời giải: Mối liên hệ giữa giá trị hiệu dụng và giá trị cực đại là $I = \frac{I_{0}}{\sqrt{2}}$. **Chọn D**
+
+Câu 11. Điện áp hiệu dụng U và điện áp cực đại U$_{0}$ ở hai đầu một đoạn mạch xoay chiều liên hệ với nhau theo công thức:
+A. $U = {2U}_{0}$
+*B. $U = \frac{U_{0}}{\sqrt{2}}$
+C. $U = \frac{U_{0}}{2}$
+D. $U = U_{0}\sqrt{2}$
+Lời giải: Điện áp hiệu dụng và điện áp cực đại liên hệ theo công thức $U = \frac{U_{0}}{\sqrt{2}}$ (hay $U_{0} = U\sqrt{2}$). **Chọn B**
+
+Câu 12. Tốc độ toả nhiệt trên điện trở $R$ có cường độ dòng điện hiệu dụng $I$ được tính bằng công thức nào sau đây?
+A. $0,5.RI^{2}$.
+*B. $RI^{2}$.
+C. $2RI^{2}$.
+D. $4RI^{2}$.
+Lời giải: Tốc độ tỏa nhiệt (công suất tỏa nhiệt) trên điện trở $R$ là $P = I^{2}R = RI^{2}$. **Chọn B**
+
+Câu 13. Giá trị đo được của vôn kế và ampe kế xoay chiều chỉ:
+A. Giá trị tức thời của hiệu điện thế và cường độ dòng điện xoay chiều.
+B. Giá trị trung bình của hiệu điện thế và cường độ dòng điện xoay chiều.
+C. Giá trị cực đại của hiệu điện thế và cường độ dòng điện xoay chiều.
+*D. Giá trị hiệu dụng của điện áp và cường độ dòng điện xoay chiều.
+Lời giải: Các dụng cụ đo điện xoay chiều (vôn kế, ampe kế xoay chiều) đo và cho biết **giá trị hiệu dụng** của hiệu điện thế và cường độ dòng điện xoay chiều. **Chọn D**
+
+Câu 14. Ở Việt Nam, mạng điện dân dụng một pha có điện áp hiệu dụng là
+A. 220$\sqrt{2}$ V
+B. 100 V
+*C. 220 V
+D. 100$\sqrt{2}$ V.
+Lời giải: Mạng điện dân dụng một pha tại Việt Nam sử dụng điện áp hiệu dụng chuẩn là **220 V**. **Chọn C**
+
+Câu 15. Ở Việt Nam, mạng điện xoay chiều dân dụng có tần số là
+A. 50π Hz.
+B. 100π Hz.
+C. 100 Hz.
+*D. 50 Hz.
+Lời giải: Tần số của mạng điện xoay chiều dân dụng tại Việt Nam là **50 Hz** (tần số góc $\omega = 100\pi\text{~rad/s}$).
+**Chọn D**
+
+Câu 16. Trong bài thực hành khảo sát mạch điện xoay chiều, để đo điện áp hiệu đụng giữa hai đầu của một đoạn mạch nào đó, người ta dùng
+A. ampe kế xoay chiều mắc nối tiếp với đoạn mạch đó.
+B. ampe kế xoay chiều mắc song song với đoạn mạch đó.
+C. vôn kế xoay chiều mắc nối tiếp với đoạn mạch đó.
+*D. vôn kế xoay chiều mắc song song với đoạn mạch đó.
+Lời giải: Để đo điện áp hiệu dụng giữa hai đầu đoạn mạch, người ta mắc **vôn kế xoay chiều song song** với đoạn mạch đó. **Chọn D**
+
+Câu 17. Trong bài thực hành khảo sát mạch điện xoay chiều, để đo cường độ dòng điện hiệu dụng qua một đoạn mạch nào đó, người ta dùng
+*A. ampe kế xoay chiều mắc nối tiếp với đoạn mạch đó.
+B. ampe kế xoay chiều mắc song song với đoạn mạch đó.
+C. vôn kế xoay chiều mắc nối tiếp với đoạn mạch đó.
+D. vôn kế xoay chiều mắc song song với đoạn mạch đó.
+Lời giải: Để đo cường độ dòng điện hiệu dụng qua đoạn mạch, người ta mắc **ampe kế xoay chiều nối tiếp** với đoạn mạch đó. **Chọn A**
+
+Câu 18. Biển báo cho biết:
+Hình: de/hinh/thaythanh-b18-h4.png
+A. Biển cảnh báo sàn nhà trơn trượt.
+B. Biển cảnh báo vật sắc nhọn.
+C. Biển cảnh báo nguy cơ sét đánh.
+*D. Biển cảnh báo nguy cơ điện giật.
+Lời giải: Biển báo có hình tam giác đều, viền đen, nền vàng bên trong có hình tia chớp (hoặc ký hiệu điện) là biển cảnh báo **nguy cơ điện giật**. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cường độ hiệu dụng của dòng điện xoay chiều
+a) được xây dựng dựa trên tác dụng toả nhiệt của dòng điện. (Đ)
+b) có giá trị thay đổi theo thời gian. (S)
+c) cũng là cường độ trung bình của dòng điện xoay chiều. (S)
+d) được đo bằng Ampe kế nhiệt. (Đ)
+Lời giải: a) Đúng: Cường độ hiệu dụng của dòng điện xoay chiều được định nghĩa dựa trên tác dụng nhiệt: bằng cường độ của một dòng điện không đổi mà khi đi qua cùng một điện trở trong cùng khoảng thời gian thì toả ra cùng một nhiệt lượng.
+b) Sai: Cường độ hiệu dụng là một đại lượng không đổi theo thời gian ($I = \frac{I_{0}}{\sqrt{2}}$). Đại lượng biến thiên tuần hoàn theo thời gian là cường độ tức thời $i$.
+c) Sai: Cường độ trung bình của dòng điện xoay chiều hình sin trong một chu kì hoặc khoảng thời gian dài bằng $0$, không phải là cường độ hiệu dụng.
+d) Đúng: Các dụng cụ đo dòng điện xoay chiều (như ampe kế nhiệt) hoạt động dựa trên tác dụng nhiệt của dòng điện nên đo được giá trị hiệu dụng.
+
+Câu 2. Dòng điện xoay chiều
+a) được sử dụng phổ biến hơn dòng điện không đổi. (Đ)
+b) có thể chuyển đổi thành dòng điện một chiều. (Đ)
+c) có tác dụng sinh lí mạnh hơn dòng điện không đổi. (S)
+d) và dòng điện không đổi có tác dụng hoá học như nhau. (S)
+Lời giải: a) Đúng: Dòng điện xoay chiều được sử dụng rộng rãi trong hệ thống điện hiện nay.
+b) Đúng: Có thể dùng mạch chỉnh lưu để chuyển dòng điện xoay chiều thành dòng điện một chiều.
+c) Sai: Tác dụng sinh lí phụ thuộc vào cường độ, tần số, thời gian tiếp xúc và đường đi của dòng điện qua cơ thể; không thể khẳng định dòng điện xoay chiều luôn có tác dụng sinh lí mạnh hơn dòng điện một chiều.
+d) Sai: Dòng điện một chiều có thể gây ra tác dụng hóa học rõ rệt, chẳng hạn điện phân. Không thể khẳng định hai loại dòng điện có tác dụng hóa học như nhau trong mọi điều kiện.
+
+Câu 3. Khi nói về ứng dụng của dòng điện xoay chiều và dòng điện không đổi.
+a) Chỉ dòng điện xoay chiều được ứng dụng để chế tạo động cơ điện. (S)
+b) Chỉ dòng điện không đổi khi cuốn trên lõi sắt mới tạo ra nam châm điện. (S)
+c) Trong một số ngành người ta chỉ sử dụng được dòng điện một chiều. (Đ)
+d) Dòng điện một chiều không thể tải đi xa. (S)
+Lời giải: a) Sai: . Cả hai loại dòng điện đều được dùng để chế tạo động cơ điện (động cơ điện một chiều DC và động cơ xoay chiều AC).
+b) Sai: Dòng điện xoay chiều khi đi qua cuộn dây có lõi sắt vẫn tạo ra từ trường biến thiên và hoạt động như một nam châm điện xoay chiều (thường dùng trong rơ-le, phanh điện từ,...).
+c) Đúng: Một số ngành và thiết bị bắt buộc phải dùng dòng điện một chiều như: công nghệ mạ điện, tinh luyện kim loại bằng điện phân, nạp ắc-quy/pin, thiết bị điện tử.
+d) Sai: Dòng điện một chiều hoàn toàn có thể truyền tải đi xa nhờ công nghệ truyền tải điện một chiều cao áp (HVDC - High-Voltage Direct Current), giúp giảm tổn hao công suất trên những đường dây rất dài hoặc cáp ngầm dưới biển.
+
+Câu 4. Nội dung sau đề cập đến hệ thống lưới điện xoay chiều và hệ thống lưới điện một chiều.
+a) Hiện nay, hệ thống lưới điện xoay chiều được dùng phổ biến trên khắp thế giới. (Đ)
+b) Những phát triển mới trong công nghệ đang làm cho việc biến đổi hiệu điện thế một chiều ở hiệu điện thế thấp thành hiệu điện thế cao ngày càng trở nên dễ dàng hơn. (Đ)
+c) Trong tương lai, việc lấy năng lượng từ Mặt Trời để phát điện sẽ trở thành thông dụng. Khi đó, hệ thống lưới điện một chiều sẽ phát triển và có thể thay thế lưới điện xoay chiều. (S)
+d) Khai thác và sử dụng năng lượng tái tạo là hướng phát triển được ưu tiên hiện nay. (Đ)
+Lời giải: a) Đúng: . Lưới điện xoay chiều hiện được sử dụng phổ biến trên toàn thế giới.
+b) Đúng: . Các bộ biến đổi điện tử công suất giúp việc nâng điện áp một chiều lên mức cao ngày càng thuận tiện.
+c) Sai: Điện mặt trời tạo ra điện một chiều, nhưng cần bộ biến đổi để hòa vào lưới điện xoay chiều. Sự phát triển của năng lượng mặt trời không đồng nghĩa lưới điện một chiều chắc chắn sẽ thay thế lưới điện xoay chiều. Lưới điện một chiều có thể phát triển ở một số lĩnh vực, chẳng hạn truyền tải điện cao áp và kết nối các nguồn năng lượng tái tạo.
+d) Đúng: . Khai thác và sử dụng năng lượng tái tạo là một định hướng phát triển quan trọng hiện nay.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Điện áp $u = 110\sqrt{2}cos100\pi t\ (V)$ có giá trị hiệu dụng là bao nhiêu V?
+Đáp án: 110
+Lời giải: Trả lời ngắn: 110
+Hình: de/hinh/thaythanh-b18-h6.png
+
+Câu 2. Đặt điện áp xoay chiều có biểu thức $u = 220\sqrt{2}cos(100\pi t)(V)$ vào một đoạn mạch chứa các linh kiện điện tử. Biểu thức cường độ dòng điện $i = 5\sqrt{2}cos(100\pi t + \pi/12)\ (A)$. Độ lớn độ lệch pha giữa điện áp và cường độ dòng điện là bao nhiêu rad (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,26
+Lời giải: Trả lời ngắn: 0,26
+Hình: de/hinh/thaythanh-b18-h7.png
+
+Câu 3. Cường độ dòng điện xoay chiều qua một đoạn mạch có biểu thức $i = 2cos(200\pi t + \pi/5)(mA)$. Độ lớn cường độ dòng điện tại thời điểm ban đầu là bao nhiêu mA (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,62
+Lời giải: Trả lời ngắn: 1,62
+Hình: de/hinh/thaythanh-b18-h8.png
+
+Câu 4. Cường độ dòng điện xoay chiều qua một đoạn mạch có biểu thức $i = cos(100\pi t$). Trong một giây dòng điện bằng không bao nhiêu lần (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 100
+Lời giải: 100 lần
+Trả lời ngắn: 100
+Hình: de/hinh/thaythanh-b18-h9.png
+
+Câu 5. Một bếp điện có điện trở $R$ khi được mắc vào một nguồn điện xoay chiều có cường độ dòng điện cực đại là $6,4\text{ }A$ thì có công suất toả nhiệt trung bình của bếp là 1000 W. Giá trị điện trở của bếp điện là bao nhiêu ôm (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 48,8
+Lời giải: Trả lời ngắn: 48,8
+Hình: de/hinh/thaythanh-b18-h10.png
+
+Câu 6. Hai đầu của một đèn ống được mắc vào điện áp $u = 110\sqrt{2}\cos\left( 120\pi t - \frac{\pi}{3} \right)(V)$. Biết đèn sáng khi điện áp giữa hai đầu của đèn có độ lớn không nhỏ hơn $55\sqrt{2}\text{ }V$. Khoảng thời gian đèn tắt trong một chu kì là bao nhiêu ms (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 5,6
+Lời giải: Trả lời ngắn: 5,6
+Hình: de/hinh/thaythanh-b18-h11.png

@@ -1,0 +1,234 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B19
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nguyên tắc tạo ra dòng điện xoay chiều là
+*A. cho từ thông qua một khung dây dẫn biến thiên điều hoà.
+B. cho từ thông qua một khung dây dẫn biến đổi đều.
+C. cho từ thong qua một khung dây dẫn có giá trị tăng dần theo thời gian.
+D. đặt một khung dây dẫn trong một từ trường đều.
+Lời giải: **Chọn A**
+
+Câu 2. Khung dây kim loại phẳng có diện tích $S$, có $N$ vòng dây, quay đều với tốc độ góc $\omega$ quanh trục vuông góc với đường sức của một từ trường đều. Chọn gốc thời gian $t = 0s$ là lúc pháp tuyến của khung dây có chiều trùng với chiều của vectơ cảm ứng từ. Biểu thức xác định từ thông $\Phi$ qua khung dây là:
+A. $\Phi = \omega NBScos\omega t$.
+B. $\Phi =$ NBSsin$\omega t$
+*C. $\Phi =$ NBScos$\omega t$.
+D. $\Phi = \omega NBSsin\omega t$.
+Lời giải: Chọn gốc thời gian $t = 0$ lúc pháp tuyến $\overrightarrow{n}$ của khung dây trùng với hướng của vectơ cảm ứng từ $\overrightarrow{B}$ thì góc giữa chúng bằng $0^{\circ}$. Biểu thức từ thông là: $\Phi = NBS\cos(\omega t + \varphi) = NBS\cos\omega t$
+**Chọn C**
+
+Câu 3. Khi từ thông qua một khung dây dẫn có biểu thức $\phi = \phi_{0}\cos\left( \omega t + \frac{\pi}{2} \right)$ thì trong khung dây xuất hiện một suất điện động cảm ứng có biểu thức $e = E_{0}\cos(\omega t + \phi)$. Biết $\phi_{0},E_{0}$ và $\omega$ là các hằng số dương. Giá trị của ϕ là
+A. $- \frac{\pi}{2}$ rad.
+*B. 0 rad.
+C. $\frac{\pi}{2}$ rad.
+D. $\pi$ rad.
+Lời giải: Ta có biểu thức từ thông $\Phi = \Phi_{0}\cos\left( \omega t + \frac{\pi}{2} \right)$. Suất điện động cảm ứng xuất hiện trong khung dây là: $e = - \Phi' = \omega\Phi_{0}\sin\left( \omega t + \frac{\pi}{2} \right) = \omega\Phi_{0}\cos\left( \omega t + \frac{\pi}{2} - \frac{\pi}{2} \right) = \omega\Phi_{0}\cos(\omega t)$
+Do đó pha ban đầu của suất điện động là $\varphi = 0\text{~rad}$. **Chọn B**
+
+Câu 4. Một khung dây quay đều với tốc độ góc $\omega$ quanh trục nằm trong mặt phẳng khung, trong một từ trường đều có vectơ cảm ứng từ vuông góc với trục quay. Từ thông cực đại $\Phi_{0}$ qua khung và suất điện động cực đại $E_{0}$ trong khung liên hệ với nhau bởi công thức
+A. $E_{0} = \frac{\omega\Phi_{0}}{\sqrt{2}}$.
+B. $E_{0} = \frac{\Phi_{0}}{\omega\sqrt{2}}$.
+C. $E_{0} = \frac{\Phi_{0}}{\omega}$.
+*D. $E_{0} = \omega\Phi_{0}$.
+Lời giải: Suất điện động cực đại trong khung dây có độ lớn: $E_{0} = \omega\Phi_{0}$. **Chọn D**
+
+Câu 5. Khung dây kim loại phẳng có diện tích $S$, có $N$ vòng dây, quay đều với tốc độ góc $\omega$ quanh trục vuông góc với đường sức của một từ trường đều có cảm ứng từ B. Suất điện động cực đại xuất hiện trong khung dây có độ lớn là:
+A. $E_{0} = BS$
+*B. $E_{0} = \omega NBS$
+C. $E_{0} = \omega BS$
+D. $E_{0} = NBS$
+Lời giải: Suất điện động cực đại trong khung dây có độ lớn: $E_{0} = \omega NBS$. **Chọn B**
+
+Câu 6. Một khung dây dẫn phẳng gồm $N$ vòng dây, diện tích khung dây là $S$ trong một từ trường đều cảm ứng từ B. Cho khung dây quay đều với tốc độ góc $\omega$ quanh một trục nằm trong mặt phẳng của khung và vuông góc với các đường sức từ. Suất điện động cảm ứng trên khung dây có giá trị hiệu dụng là
+A. $\omega$NBS
+B. $NBS/\omega$
+*C. $\omega NBS/\sqrt{2}$
+D. $\omega$NBS.
+Lời giải: Giá trị hiệu dụng của suất điện động cảm ứng: $E = \frac{E_{0}}{\sqrt{2}} = \frac{\omega NBS}{\sqrt{2}}$. **Chọn C**
+
+Câu 7. Một khung dây dẫn phẳng quay với tốc độ không đổi quanh trục đối xứng của nó trong một từ trường đều. Tại thời điểm mặt phẳng của khung dây song song với đường sức từ thì
+A. Độ lớn từ thông đạt cực đại và độ lớn suất điện động cảm ứng đạt cực tiểu.
+B. Độ lớn từ thông đạt cực tiểu và độ lớn suất điện động cảm ứng đạt cực tiểu.
+C. Độ lớn từ thông đạt cực đại và độ lớn suất điện động cảm ứng đạt cực đại.
+*D. Độ lớn từ thông đạt cực tiểu và độ lớn suất điện động cảm ứng đạt cực đại.
+Lời giải: Khi mặt phẳng khung dây song song với đường sức từ thì pháp tuyến của khung vuông góc với đường sức từ ($\alpha = 90^{\circ}$). Khi đó:
+-   Từ thông $\Phi = NBScos\left( 90^{\circ} \right) = 0$ (đạt giá trị cực tiểu).
+-   Độ lớn suất điện động $e = \omega NBS\sin\left( 90^{\circ} \right) = \omega NBS$ (đạt giá trị cực đại). **Chọn D**
+
+Câu 8. Khi nói về máy phát điện xoay chiều, điều nào sau đây là không đúng?
+*A. Phần cảm gọi là stato; phần ứng gọi là roto
+B. Phần đứng yên gọi là stato, phần chuyển động gọi là roto.
+C. Cấu tạo bởi hai bộ phận chính: phần cảm và phần ứng
+D. Phần cảm tạo ra từ trường, phần ứng tạo ra suất điện động cảm ứng
+Lời giải: Phát biểu **không đúng** là A (vì tùy thuộc vào cấu tạo máy phát, phần cảm có thể là stato hoặc rôto chứ không cố định phần cảm luôn là stato). **Chọn A**
+
+Câu 9. Khi máy phát điện xoay chiều hoạt động thì rôto của máy
+A. chuyển động thẳng theo một chiều.
+B. dao động quanh một điểm cố định.
+C. quay quanh một điểm cố định.
+*D. quay quanh một trục cố định.
+Lời giải: **Chọn D**
+
+Câu 10. Kết luận nào đúng khi nói về cấu tạo và hoạt động của máy phát điện xoay chiều?
+A. Máy phát điện xoay chiều là có hai thành phần cơ bản: nam châm và cuộn dây dẫn.
+B. Nam châm là phần tạo ra từ trường, cuộn dây dẫn là phần trong đó xuất hiện suất điện động cảm ứng.
+C. Phần đứng yên gọi là stato, phần chuyển động gọi là rôto.
+*D. Tất cả các kết luận trên.
+Lời giải: **Chọn D**
+
+Câu 11. Nguyên tắc hoạt động của máy phát điện xoay chiều dựa trên hiện tượng
+A. quang điện trong.
+B. quang điện ngoài.
+C. cộng hưởng điện.
+*D. cảm ứng điện từ.
+Lời giải: **Chọn D**
+
+Câu 12. Hầu hết các máy phát điện hiện nay hoạt động theo nguyên tắc
+A. khung dây chuyển động tịnh tiến trước nam châm.
+B. nam châm chuyển động tịnh tiến trước khung dây.
+C. cả khung dây và nam châm chuyển động tịnh tiến với nhau.
+*D. khung dây quay trong từ trường của nam châm hoặc nam châm quay trong lòng khung dây.
+Lời giải: **Chọn D**
+
+Câu 13. Một điện trở được mắc vào hai cực của một máy phát điện xoay chiều một pha đang hoạt động. Gọi $I_{tb}$ là cường độ dòng điện trung bình trong một chu kì và $\mathcal{P}$ là công suất toả nhiệt ở điện trở. Hệ thức nào sau đây là đúng?
+A. $\mathcal{P} = 0$ và $I_{tb} = 0$.
+B. $\mathcal{P} = 0$ và $I_{\text{tb~}} > 0$.
+*C. $\mathcal{P} > 0$ và $I_{tb} = 0$.
+D. $\mathcal{P} > 0$ và $I_{tb} > 0$.
+Lời giải: Cường độ dòng điện xoay chiều biến thiên điều hoà quanh giá trị trung bình bằng $0$ trong một chu kì ($I_{tb} = 0$), nhưng công suất tỏa nhiệt trên điện trở hoàn toàn xác định bởi giá trị hiệu dụng: $P = I^{2}R > 0$. **Chọn C**
+
+Câu 14. Đối với máy phát điện xoay chiều có cuộn dây quay thì:
+*A. stato là nam châm.
+B. stato là cuộn dây dẫn.
+C. stato là thanh quét.
+D. stato là 2 vành khuyên.
+Lời giải: **Chọn A**
+
+Câu 15. Một học sinh đang tìm hiểu một máy phát điện xoay chiều đơn giản như minh hoạ trên hình bên. Kí hiệu X trên sơ đồ chỉ bộ phận nào?
+Hình: de/hinh/thaythanh-b19-h2.png
+*A. Hai vành khuyên.
+B. Hai chổi quét.
+C. Hai cực từ.
+D. Hai cuộn cảm.
+Lời giải: **Chọn A**
+
+Câu 16. Bộ góp điện (hai vành khuyên và thanh quét) trong máy phát điện xoay chiều có khung dây quay có tác dụng gì?
+A. Làm cho khung dây quay được chắc chắn.
+*B. Đưa dòng điện ra khỏi phần ứng và tránh cho các dây dẫn của phần ứng không bị xoắn.
+C. Dùng để xoắn các dây nối với mạch ngoài.
+D. Dùng để xoắn các dây của phần ứng.
+Lời giải: **Chọn B**
+
+Câu 17. Trong máy phát điện xoay chiều, vành khuyên và thanh quét quay theo khung dây dẫn hay đứng yên?
+A. Cả hai đều quay theo khung.
+B. Thanh quét quay, vành khuyên đứng yên.
+*C. Vành khuyên quay, thanh quét đứng yên.
+D. Cả hai đều đứng yên.
+Lời giải: **Chọn C**
+
+Câu 18. Đối với máy phát điện xoay chiều có nam châm quay thì:
+A. stato là nam châm.
+*B. stato là cuộn dây dẫn.
+C. stato là thanh quét.
+D. stato là 2 vành khuyên.
+Lời giải: **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho một khung dây quay đều quanh trục cố định (trục quay trùng với trục đối xứng của mặt phẳng khung) trong từ trường đều (vectơ cảm ứng từ B vuông góc với trục quay).
+a) Khi khung dây quay, từ thông qua khung dây biến đổi, tạo ra suất điện động cảm ứng. (Đ)
+b) Suất điện động cảm ứng đạt cực đại thì mặt phẳng khung dây song song với đường sức từ. (Đ)
+c) Suất điện động cảm ứng không phụ thuộc vào tốc độ quay của khung dây. (S)
+d) Khi khung dây quay với tốc độ không đổi, suất điện động cảm ứng sẽ có giá trị không đổi. (S)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Sai: 
+d) Sai: 
+
+Câu 2. Nội dung sau đề cập đến máy phát điện xoay chiều và pin.
+a) Cả máy phát điện xoay chiều và pin đều có thể dùng để thắp sáng bóng đèn. (Đ)
+b) Dòng điện do pin tạo ra là dòng điện 1 chiều. (Đ)
+c) Dòng điện xoay chiều do máy phát điện xoay chiều tạo ra có cường độ biến thiên theo thời gian, theo hàm số sin hay cosin và chiều biến thiên tuần hoàn theo thời gian. (Đ)
+d) Chỉ dòng điện xoay chiều mới dùng để chạy các động cơ điện còn pin thì không. (S)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Đúng: 
+d) Sai: 
+
+Câu 3. Một khung dây dẫn phẳng có N vòng, diện tích mỗi vòng là S, có thể quay đều với tần số góc $\omega$ quanh trục $\Delta$ như hình bên. Biết tại thời điểm $t = 0$ thì góc $\alpha = 0$ và khung dây được nối với điện trở R thành mạch điện kín.
+Hình: de/hinh/thaythanh-b19-h3.png
+a) Tần số dòng điện xoay chiều qua điện trở R là $f = \frac{\omega}{2\pi}\ Hz$. (Đ)
+b) Suất điện động cảm ứng ở hai đầu khung dây có dạng là $e_{c} =$ $\omega NBScos\left( \omega t + \frac{\pi}{2} \right)$. (S)
+c) Cường độ dòng điện cực đại qua điện trở R là $I_{0} = \frac{\omega NBS}{R}A.$ (Đ)
+d) Độ lệch pha giữa điện áp đặt vào hai đầu điện trở và cường độ dòng điện qua điện trở là 0 rad. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: 
+c) Đúng: 
+d) Đúng: 
+và i cùng pha
+Hình: de/hinh/thaythanh-b19-h6.png
+Hình: de/hinh/thaythanh-b19-h7.png
+Hình: de/hinh/thaythanh-b19-h8.png
+
+Câu 4. Hình bên mô tả cấu tạo một máy phát điện đơn giản. Khung dây được gắn vào cổ góp gồm hai nửa vành khuyên và chổi quét, khi khung dây quay đều, các vành khuyên tiếp xúc với chổi quét để dẫn dòng điện ra mạch ngoài
+Hình: de/hinh/thaythanh-b19-h4.png
+a) Dòng điện qua bóng đèn đổi chiều tuần hoàn. (S)
+b) Nam châm đóng vai trò là stator của máy phát điện. (Đ)
+c) Dòng điện trong khung dây là dòng điện xoay chiều. (Đ)
+d) Trong quá trình khung dây quay đều từ vị trí mặt phẳng khung dây song song với các đường sức từ đến vị trí vuông góc với các đường sức từ, độ sáng bóng đèn tăng dần. (S)
+Lời giải: a) Sai: Nhờ cấu tạo của bộ cổ góp gồm hai nửa vành khuyên, dòng điện đưa ra mạch ngoài (qua bóng đèn) luôn chạy theo một chiều duy nhất, không bị đổi chiều tuần hoàn
+b) Đúng: Trong cấu tạo này, nam châm đứng yên làm nhiệm vụ tạo ra từ trường nên đóng vai trò là phần tĩnh (stator)
+c) Đúng: Khi khung dây quay liên tục trong từ trường, từ thông biến thiên điều hoà làm xuất hiện suất điện động cảm ứng xoay chiều, nên bản thân dòng điện sinh ra trong khung dây (trước khi ra cổ góp) là dòng điện xoay chiều
+d) Sai: Vị trí mặt phẳng khung dây song song với các đường sức từ
+Vị trí vuông góc với các đường sức từ
+⇒ độ sáng bóng đèn giảm dần từ
+về $i = 0$
+Hình: de/hinh/thaythanh-b19-h9.png
+Hình: de/hinh/thaythanh-b19-h10.png
+Hình: de/hinh/thaythanh-b19-h11.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Suất điện động cảm ứng do một máy phát điện xoay chiều một pha tạo ra có biểu thức $e = 200\sqrt{2}\cos\left( 100\pi t + \frac{\pi}{3} \right)(V)$. Chu kì của suất điện động này là bao nhiêu s?
+Đáp án: 0,02
+Lời giải: Trả lời ngắn: 0,02
+Hình: de/hinh/thaythanh-b19-h12.png
+
+Câu 2. Một khung dây dẫn phẳng, có 100 vòng dây, quay trong từ trường đều, sao cho trục quay của nó luôn vuông góc với đường sức từ, với tốc độ 190 vòng/phút. Biết từ thông cực đại gửi qua một vòng dây có giá trị $0,01\text{ }Wb$. Suất điện động cực đại ở hai đầu khung bằng bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 19,9
+Lời giải: Trả lời ngắn: 19,9
+Hình: de/hinh/thaythanh-b19-h13.png
+Hình: de/hinh/thaythanh-b19-h14.png
+
+Câu 3. Một khung dây dẫn dẹt, phẳng, có diện tích $50{\text{ }cm}^{2}$ gồm 500 vòng dây quay đều với tốc độ 2000 vòng/phút trong một từ trường đều $\overrightarrow{B}$ có phương vuông góc với trục quay của khung và có độ lớn cảm ứng từ $0,02\text{ }T$. Giá trị cực đại của suất điện động cảm ứng trong khung dây là bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 10,5
+Lời giải: Trả lời ngắn: 10,5
+Hình: de/hinh/thaythanh-b19-h15.png
+Hình: de/hinh/thaythanh-b19-h16.png
+
+Câu 4. Một khung dây dẫn quay đều quanh trục xx' với tốc độ 120 vòng/phút trong một từ trường đều có véctơ cảm ứng từ vuông góc với trục xx'. Ở một thời điểm từ thông gửi qua khung là 7 Wb thì suất điện động cảm ứng trong khung có độ lớn là $96\pi\ (V)$. Giá trị hiệu dụng của suất điện động cảm ứng xuất hiện trên khung là bao nhiêu V (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 222
+Lời giải: (rad/s)
+Trả lời ngắn: 222
+Hình: de/hinh/thaythanh-b19-h17.png
+Hình: de/hinh/thaythanh-b19-h18.png
+Hình: de/hinh/thaythanh-b19-h19.png
+
+Câu 5. Một khung dây dẫn có diện tích $50cm^{2}$ gồm 500 vòng dây quay đều với tốc độ 2000 vòng/phút trong một từ trường đều
+có phương vuông góc với trục quay của khung và có độ lớn cảm ứng từ 0,02 T. Xem khung dây như một điện trở thuần có điện trở $50\Omega.$ Nhiệt lượng toả ra trên khung dây trong 10 phút bằng bao nhiêu J (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b19-h5.png
+Đáp án: 658
+Lời giải: Trả lời ngắn: 658
+Hình: de/hinh/thaythanh-b19-h15.png
+Hình: de/hinh/thaythanh-b19-h20.png
+Hình: de/hinh/thaythanh-b19-h21.png
+
+Câu 6. Biết biểu thức từ thông qua một khung dây dẫn là $\Phi = 4cos(100\pi t)(Wb)$. Biết khung có điện trở $R = 100\Omega$. Hỏi trong khoảng thời gian bằng 400 lần chu kì của từ thông thì nhiệt lượng toả ra trên khung bằng bao nhiêu kJ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 63,2
+Lời giải: (V)
+(V)
+(W)
+Trả lời ngắn: 63,2
+Hình: de/hinh/thaythanh-b19-h22.png
+Hình: de/hinh/thaythanh-b19-h23.png
+Hình: de/hinh/thaythanh-b19-h24.png
+Hình: de/hinh/thaythanh-b19-h25.png
+Hình: de/hinh/thaythanh-b19-h26.png

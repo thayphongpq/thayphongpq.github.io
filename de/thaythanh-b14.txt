@@ -1,0 +1,233 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B14
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi đưa cực bắc của thanh nam châm này lại gần cực nam của thanh nam châm kia thì
+*A. chúng hút nhau.
+B. chúng đẩy nhau.
+C. không tương tác.
+D. tạo ra dòng điện.
+Lời giải: - Hai cực khác tên (N và S) của các nam châm hút nhau.
+- Hai cực cùng tên (N -- N hoặc S -- S) đẩy nhau.
+- Giữa chúng có lực tương tác từ, chứ không tự tạo ra dòng điện. **Chọn A**
+
+Câu 2. Xung quanh vật nào sau đây không có từ trường?
+A. Dòng điện không đổi.
+B. Hạt mang điện chuyển động.
+*C. Hạt mang điện đứng yên.
+D. Nam châm hình chữ U.
+Lời giải: Hạt mang điện đứng yên → không tạo ra từ trường. **Chọn C**
+
+Câu 3. Tương tác nào sau đây không phải tương tác từ?
+A. Hai nam châm đẩy nhau
+B. Dòng điện tác dụng lên nam châm thử
+C. Hai dòng điện hút nhau
+*D. Hai điện tích trái dấu hút nhau
+Lời giải: Tương tác giữa hai điện tích đứng yên là **tương tác tĩnh điện** theo định luật Coulomb, không phải tương tác từ. **Chọn D**
+
+Câu 4. Đâu không phải đặc điểm chung của nam châm điện và nam châm vĩnh cửu?
+A. Có cực bắc và cực nam.
+B. Có thể hút các vật làm từ vật liệu từ.
+*C. Có thể bật hoặc tắt từ trường.
+D. Có từ phổ.
+Lời giải: Nam châm điện và nam châm vĩnh cửu đều có cực Bắc -- Nam → đúng.
+- Đều hút các vật liệu từ → đúng.
+- Đều có từ phổ (đường sức từ) → đúng.
+- Chỉ nam châm điện mới có thể bật/tắt từ trường → đây không phải đặc điểm chung. **Chọn C**
+
+Câu 5. Đặt một kim nam châm tại điểm M thì thấy khi nằm cân bằng tính từ cực bắc đến cực nam của kim nam châm này sẽ trùng với hướng Đông Tây. Vectơ cảm ứng từ tại điểm M
+*A. có hướng Tây Đông
+B. có hướng Đông Tây
+C. có hướng Bắc Nam
+D. có hướng Nam Bắc
+Lời giải: Theo quy ước, hướng của vectơ cảm ứng từ là hướng đi từ cực Nam sang cực Bắc của nam châm thử. Đề cho từ cực Bắc đến cực Nam là hướng Đông -- Tây $\Rightarrow$ từ cực Nam sang cực Bắc là hướng Tây -- Đông. **Chọn A**
+
+Câu 6. Từ phổ là
+*A. hình ảnh sự phân bố mạt sắt trong từ trường.
+B. các đường sức từ được vẽ trong từ trường.
+C. hình ảnh của các nam châm khi tương tác từ.
+D. hình ảnh của nam châm và dòng điện khi tương tác từ.
+Lời giải: Từ phổ là hình ảnh thể hiện sự phân bố của các mạt sắt trong từ trường, cho ta thấy hình dạng của các đường sức từ.
+- (B) "các đường sức từ được vẽ" → không phải là từ phổ, mà chỉ là biểu diễn lý thuyết.
+- (C) và (D) nói về tương tác từ, không phải định nghĩa của từ phổ. **Chọn A**
+
+Câu 7. Chọn phát biểu sai?
+A. Trong từ trường, tại mỗi điểm vectơ cảm ứng từ tiếp tuyến với đường sức từ
+*B. Trong từ trường, tại điểm có cảm ứng từ lớn có nhiều đường sức đi qua hơn
+C. Trong từ trường, chiều của đường sức có chiều từ cực nam tới cực bắc của nam châm thử
+D. Đường sức có hướng đi ra từ cực Bắc và có hướng đi vào cực Nam
+Lời giải: Đường sức từ là hình ảnh quy ước hình học; ta quy ước vẽ mau hay thưa, chứ tại một điểm toán học chỉ có đúng một đường sức đi qua. **Chọn B**
+
+Câu 8. Hãy chọn phát biểu đúng về từ trường?
+A. Từ trường là dạng vật chất có tương tác từ lên một điện tích đặt trong nó
+B. Từ trường là dạng vật chất tồn tại xung quanh các điện tích điểm
+C. Chỉ có xung quanh một nam châm mới có từ trường
+*D. Từ trường tồn tại xung quanh các nam châm và các dòng điện
+Lời giải: Từ trường tồn tại xung quanh nam châm và dòng điện. **Chọn D**
+
+Câu 9. Chọn phát biểu sai khi nói về sự tồn tại của từ trường?
+*A. Từ trường tồn tại ở gần một thanh thủy tinh được nhiễm điện do cọ xát
+B. Từ trường tồn tại ở gần một nam châm
+C. Từ trường tồn tại ở gần dây dẫn có dòng điện chạy qua
+D. Từ trường tồn tại ở gần chùm tia điện tử đang chuyển động
+Lời giải: Thanh thủy tinh nhiễm điện do cọ xát mang điện tích đứng yên nên chỉ có điện trường, không có từ trường. **Chọn A**
+
+Câu 10. Đường sức từ của dòng điện thẳng dài vô hạn
+A. có chiều tuân theo quy tắc nắm tay trái
+*B. là những đường tròn nằm trong mặt phẳng vuông góc với dòng điện
+C. là những đường thẳng song song với dòng điện
+D. là những đường hypebol quanh dòng điện
+Lời giải: Đường sức từ của dòng điện thẳng dài là các đường tròn đồng tâm có tâm trên dây dẫn và nằm trong mặt phẳng vuông góc với dòng điện; chiều xác định bằng quy tắc nắm tay phải. **Chọn B**
+
+Câu 11. Đường sức từ của dòng điện tròn có chiều
+*A. đi vào mặt Nam và đi ra từ mặt Bắc của dòng điện tròn ấy.
+B. đi vào mặt Bắc và đi ra từ mặt Nam của dòng điện tròn ấy.
+C. đi vào mặt Đông và đi ra từ mặt Tây của dòng điện tròn ấy.
+D. đi vào mặt Tây và đi ra từ mặt Đông của dòng điện tròn ấy.
+Lời giải: Theo quy tắc vào nam ra bắc. **Chọn A**
+
+Câu 12. Có hai thanh kim loại M, N bề ngoài giống hệt nhau. Khi đặt chúng gần nhau thì chúng hút nhau. Tình huống nào sau đây không thể xảy ra?
+A. Đó là hai thanh nam châm
+B. M là thanh sắt, N là thanh nam châm
+C. M là thanh nam châm, N là thanh sắt
+*D. Đó là hai thanh nam châm và hai đầu gần nhau là hai cực Nam
+Lời giải: Hai cực cùng tên như hai cực Nam sẽ **đẩy nhau**, không thể hút nhau. **Chọn D**
+
+Câu 13. Một học sinh đặt 4 nam châm thử tại 4 vị trí khác nhau trong từ trường gây ra bởi thanh nam châm thẳng. Một học sinh khác mô tả sự định hướng của các nam châm thử này như bên. Trong hình này có bao nhiêu nam châm thử được mô tả đúng sự định hướng?
+Hình: de/hinh/thaythanh-b14-h1.png
+A. 4.
+B. 3.
+C. 2.
+*D. 1.
+Lời giải: Chỉ có nam châm thứ 2 từ dưới lên là đúng**. Chọn D**
+
+Câu 14. Hình bên cho biết một số đường sức từ của nam châm thẳng. Hãy xác định tên hai cực của nam châm bên
+Hình: de/hinh/thaythanh-b14-h2.png
+A. A là cực Bắc, B là cực Nam.
+*B. A là cực Nam, B là cực Bắc.
+C. Cả $A$ và $B$ đều là cực Bắc.
+D. Cả $A$ và $B$ đều là cực Nam.
+Lời giải: Vào nam ra bắc $\text{⇒}$ A là cực nam và B là cực bắc. **Chọn B**
+
+Câu 15. Tại điểm nào có kí hiệu không đúng với chiều của từ trường tạo bởi dòng điện không đổi I chạy trong một vòng dây dẫn hình tròn nằm trên mặt phẳng (xem hình vẽ)?
+Hình: de/hinh/thaythanh-b14-h4.png
+A. Điểm 1
+B. Điểm 2
+*C. Điểm 3
+D. Điểm 4
+Lời giải: Bên trong vòng dây thì từ trường hướng vào trong, bên ngoài vòng dây thì từ trường hướng ra ngoài. **Chọn C**
+
+Câu 16. Cho sơ đồ mạch điện và kim nam châm được treo như hình. Khi đóng công tắc K thì kim nam châm sẽ
+Hình: de/hinh/thaythanh-b14-h5.png
+*A. Bị hút sang trái.
+B. Bị đẩy sang phải.
+C. vẫn đứng yên.
+D. bị đẩy sang trái rồi bị đẩy sang phải.
+Lời giải: Khi đóng công tắc K thì dòng điện sẽ đi ra cực dương và đi vào cực âm.
+Áp dụng quy tắc nắm tay phải xác định được chiều đường sức trong ống dây từ phải sang trái
+Theo quy tắc vào nam ra bắc $\text{⇒}$ bên phải ống dây là cực nam (S) hút cực N của kim nam châm
+**Chọn A**
+
+Câu 17. Trong không gian, một dây dẫn thẳng dài vô hạn được đặt dọc theo trục Oz (hệ trục tọa độ vuông góc Oxyz cho như hình bên). Trong dây dẫn, các êlectron chạy theo chiều dương của trục Oz tạo ra dòng điện không đổi. Vectơ cảm ứng từ tại điểm A nằm trên trục Oy (hình vẽ) hướng theo
+Hình: de/hinh/thaythanh-b14-h6.png
+*A. chiều dương trục Ox.
+B. chiều âm trục Ox.
+C. chiều dương trục Oy.
+D. chiều âm trục Oy.
+Lời giải: Electron chạy theo chiều dương của trục Oz ⇒ dòng điện theo chiều âm của Oz. Áp dụng quy tắc nắm tay phải được
+hướng theo chiều dương trục Ox. **Chọn A**
+Hình: de/hinh/thaythanh-b14-h16.png
+
+Câu 18. Một dòng điện thẳng, dài vô hạn được đặt cố định trong một từ trường đều $\overrightarrow{B}$ (các đường sức từ vuông góc với mặt phẳng hình vẽ, chiều hướng ra và vuông góc với dòng điện). Để tại $P$ cảm ứng từ có thể bằng 0 thì dòng điện chạy trong dây dẫn có chiều
+Hình: de/hinh/thaythanh-b14-h7.png
+A. từ $M$ tới $N$.
+*B. từ $N$ tới $M$.
+C. không thể có trường hợp cảm ứng từ tại $P$ bằng 0.
+D. phải đặt dòng điện nằm song song với các đường sức.
+Lời giải: B của từ trường đều hướng ra thì B do dòng điện gây ra tại P phải hướng vào
+Áp dụng quy tắc nắm tay phải được dòng điện có chiều từ N đếm M. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Ống dây trong hình có dòng điện chạy qua.
+Hình: de/hinh/thaythanh-b14-h8.png
+a) Đường sức từ trong ống dây đi từ phải qua trái (Đ)
+b) Tăng cường độ dòng điện sẽ làm tăng độ lớn từ trường (Đ)
+c) Thêm lõi sắt sẽ làm tăng độ lớn từ trường (Đ)
+d) Chiều của từ trường có thể bị đảo ngược nếu đảo chiều dòng điện (Đ)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Đúng: 
+d) Đúng: 
+
+Câu 2. Xét các điểm dọc theo trục của một vòng dây mang dòng điện, bắt đầu từ điểm $M$ ở bên trái vòng dây và kết thúc tại điểm $N$ ở bên phải vòng dây. Trong các phát biểu sau đây, phát biểu nào là đúng, phát biểu nào là sai?
+Hình: de/hinh/thaythanh-b14-h9.png
+a) Độ lớn của cảm ứng từ ở mọi điểm trên đường $MN$ đều như nhau. (S)
+b) Từ $M$ đến $N$, độ lớn của cảm ứng từ sẽ tăng rồi lại giảm. (Đ)
+c) Từ $M$ đến $N$, độ lớn của cảm ứng từ sẽ giảm rồi lại tăng. (S)
+d) Dọc theo $MN$, hướng của từ trường không thay đổi. (Đ)
+Lời giải: a) Sai: . Độ lớn của cảm úng từ ở các điểm trên đường $MN$ không như nhau
+b) Đúng: 
+c) Sai: 
+d) Đúng: 
+
+Câu 3. Một dây dẫn thẳng dài, mang dòng điện I được bố trí xuyên qua một tấm giấy bìa tại điểm X như hình bên.
+do dòng điện I gây ra tại điểm Y có chiều như hình vẽ
+cùng chiều với I thì vecto cảm ứng từ tại điểm Z có chiều như cũ nhưng độ lớn tăng lên
+Hình: de/hinh/thaythanh-b14-h10.png
+Hình: de/hinh/thaythanh-b14-h11.png
+Hình: de/hinh/thaythanh-b14-h12.png
+a) Vecto cảm ứng từ (Đ)
+b) Tại điểm Z, vecto cảm ứng từ do dòng điện I gây ra có chiều và độ lớn bằng với vecto cảm ứng từ tại điểm Y (S)
+c) Nếu tịnh tiến đoạn dây dẫn sang vị trí Y thì vecto cảm ứng từ tại điểm X do dòng điện I gây ra có chiều và độ lớn bằng với vecto cảm ứng từ tại điểm Y trước khi tịnh tiến. (S)
+d) Nếu bố trí thêm một dây dẫn thứ hai song song với dây dẫn đã cho, đi qua điểm Y và mang dòng điện (Đ)
+Lời giải: a) Đúng: Theo quy tắc nắm tay phải
+b) Sai: Khoảng cách khác nhau nên cảm ứng từ có độ lớn khác nhau
+c) Sai: Chiều ngược với lúc trước
+d) Đúng: Theo quy tắc nắm tay phải
+
+Câu 4. Hình 1: Mô tả Rơle có nguồn điện và khóa S để đóng, ngắt dòng điện từ A qua B. Khi đóng khóa S, cuộn dây là nam châm điện hút thanh sắt non làm thanh sắt quay đóng tiếp điểm, trong mạch $A,B$ có dòng điện chạy qua.
+Hình 2: Bỏ nguồn điện và khóa S rồi kết nối phần Rơ le với mạch điện có gắn chuông báo động (chuông kêu khi mạch $A,B$ đóng). Nguồn điện mới có hiệu điện thế U không đổi, X là điện trở nhiệt (có giá trị giảm khi nhiệt độ trên nó tăng).
+Hình: de/hinh/thaythanh-b14-h13.png
+a) Khi khóa $S$ đóng cực Bắc của nam châm điện hút thanh sắt non quay làm đóng tiếp điểm. (S)
+b) Thay thanh quay sắt non bằng thanh quay chất liệu bằng đồng thì Rơle hoạt động tốt hơn. (S)
+c) Ở Hình 2: Khi nhiệt độ qua $X$ tăng lên thì từ trường do nam châm điện tạo ra cũng tăng, tăng đến một giá trị nào đó có thể kích hoạt chuông kêu. (Đ)
+d) Trong thực tế hệ thống này dùng để báo cháy khi nhiệt độ môi trường đạt $80^{\circ}C.$ Để chuông kêu khi nhiệt độ môi trường đạt giá trị thấp hơn $80^{\circ}C$ ta ghép thêm một điện trở giống X nối tiếp với X. (S)
+Lời giải: a) Sai: . Dòng điện đi ra từ cực dương và đi vào cực âm, áp dụng quy tắc nắm tay phải được cảm ứng từ trong lòng nam châm điện hướng từ phải sang trái. Theo quy tắc vào Nam ra Bắc thì bên phải ống dây là cực Nam.
+b) Sai: . Thanh quay bằng sắt non thì nam châm điện mới hút mạnh nên hoạt động mới tốt hơn
+c) Đúng: . Khi nhiệt độ qua X tăng thì điện trở X giảm ⇒ dòng điện qua X và CD tăng ⇒ từ trường do nam châm điện CD tạo ra tăng nên hút thanh sắt non mạnh hơn làm đóng AB
+d) Sai: . Nếu ghép thêm điện trở giống X nối tiếp với X thì sẽ làm điện trở tăng. Do đó chuông kêu khi nhiệt độ môi trường đạt giá trị cao hơn $80^{\circ}C$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Độ lớn cảm ứng từ do dòng điện tròn có cường độ I gây ra tại tâm của nó được xác định theo công thức $B = 2\pi{.10}^{- 7}\frac{I}{R}$ (T), với R là bán kính. Xét một dòng điện tròn có cường độ 10A và bán kính bằng 20cm, độ lớn cảm ứng từ do dòng điện này gây ra tại tâm của nó là bao nhiêu $\mu T$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 31,4
+Lời giải: $B = 2\pi{.10}^{- 7}\frac{I}{R} = B = 2\pi{.10}^{- 7}\frac{10}{0,2} = {31,4.10}^{- 6}T = 31,4\mu T$
+Trả lời ngắn: 31,4
+
+Câu 2. Biết độ lớn cảm ứng từ do một dây dẫn thẳng dài mang dòng điện $I$ tạo ra ở vị trí cách trục dây dẫn một khoảng $r$ là $B = 2,0.10^{- 7}.\frac{I}{r}$, với $B$ tính bằng tesla (T), $r$ tính bằng mét (m) và $I$ tính bằng ampe (A). Một dây dẫn thẳng dài mang dòng điện $10\text{ ampe}$. Độ lớn cảm ứng từ do dòng điện gây ra ở vị trí cách nó $2\text{ cm}$ lớn gấp mấy lần so với ở khoảng cách $4\text{ cm}$?
+Đáp án: 2
+Lời giải: Trả lời ngắn: 2
+Nội dung câu 3, 4, 5 và 6: Trong vật lí và kĩ thuật, người ta thường sử dụng ống dây dẫn hình trụ tạo thành bởi một dây dẫn quấn đều quanh một lõi hình trụ (thường có chiều dài lớn hơn nhiều so với đường kính tiết diện). Khi cho dòng điện không đổi cường độ I đi vào dây dẫn, thực nghiệm chứng tỏ rằng, từ trường trong lòng ống dây là đều và cảm ứng từ trong lòng ống dây được cho bởi công thức: $B = 4\pi.10^{- 7}.\frac{N}{L}.I$, trong đó N là tổng số vòng dây, L là độ dài hình trụ.
+Hình: de/hinh/thaythanh-b14-h17.png
+Hình: de/hinh/thaythanh-b14-h14.png
+
+Câu 3. Một ống dây hình trụ được quấn bằng dây đường kính tiết diện 0,50 mm. Các vòng dây quấn sát nhau và che kín lõi của ống. Cường độ dòng điện không đổi chạy trong dây dẫn của ống là 1,5 A. Độ lớn cảm ứng từ bên trong ống dây bằng bao nhiêu mT (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,77
+Lời giải: Trả lời ngắn: 3,77
+Hình: de/hinh/thaythanh-b14-h18.png
+
+Câu 4. Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Số vòng dây bằng z.10$^{2}$.^ ^Giá trị z bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b14-h15.jpeg
+Đáp án: 167
+Lời giải: Trả lời ngắn: 167
+Hình: de/hinh/thaythanh-b14-h19.png
+
+Câu 5. Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m và có đường kính 2,5 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Cuộn dây được quấn một lớp từ dây dẫn tròn có đường kính tiết diện 6,54 mm làm bằng chất có điện trở suất 1,69.10$^{-8}$ Ωm.^ ^Điện trở của cuộn dây dẫn điện bằng bao nhiêu Ω (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 66
+Lời giải: Trả lời ngắn: 66
+Hình: de/hinh/thaythanh-b14-h20.png
+Hình: de/hinh/thaythanh-b14-h21.png
+
+Câu 6. Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m và có đường kính 2,5 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Cuộn dây được quấn một lớp từ dây dẫn tròn có đường kính tiết diện 6,54 mm làm bằng chất có điện trở suất 1,69.10$^{-8}$ Ωm.^ ^Công suất tỏa nhiệt của cuộn dây dẫn điện bằng bao nhiêu kW (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 660
+Lời giải: Trả lời ngắn: 660
+Hình: de/hinh/thaythanh-b14-h22.png

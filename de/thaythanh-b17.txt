@@ -1,0 +1,235 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B17
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị của từ thông là
+A. T.
+*B. Wb.
+C. N.
+D. C
+Lời giải: Đơn vị của từ thông là Wb (Weber). **Chọn B**
+
+Câu 2. Đơn vị của suất điện động cảm ứng là
+A. J.
+B. V/m.
+C. T.
+*D. $Wb/s$.
+Lời giải: **. Chọn D**
+Hình: de/hinh/thaythanh-b17-h11.png
+
+Câu 3. Người đầu tiên khám phá ra hiện tượng cảm ứng từ là
+A. Len-xơ.
+B. Am-pe.
+C. Lo-ren-xơ.
+*D. Fa-ra-đây.
+Lời giải: **Chọn D**
+
+Câu 4. Hiện tượng cảm ứng điện từ chỉ tồn tại trong khoảng thời gian từ thông qua mạch kín
+A. lớn nhất
+*B. biến thiên
+C. không đổi
+D. bằng 0
+Lời giải: **Chọn B**
+
+Câu 5. Định luật Len-xơ cho ta xác định được
+*A. chiều dòng điện cảm ứng.
+B. độ lớn dòng điện cảm ứng.
+C. chiều của lực từ.
+D. độ lớn của suất điện động.
+Lời giải: **Chọn A**
+
+Câu 6. Đại lượng vật lý nào sau đây là đại lượng vô hướng?
+A. Vận tốc của vật.
+B. Lực tác dụng lên vật.
+*C. Từ thông qua mặt giới hạn phẳng.
+D. Cảm ứng từ của từ trường.
+Lời giải: Đây là tích vô hướng giữa vectơ cảm ứng từ và vectơ pháp tuyến của mặt nên từ thông là đại lượng vô hướng (có thể dương, âm, bằng 0 nhưng không có hướng trong không gian). **Chọn C**
+Hình: de/hinh/thaythanh-b17-h12.png
+
+Câu 7. Trong từ trường đều có cường độ từ trường $B$, độ lớn từ thông đi qua một mặt hình chữ nhật có diện tích $S$ không thể là
+A. 0.
+B. $BS$.
+C. $\frac{1}{2}BS$.
+*D. $2BS$.
+Lời giải: . **Chọn D**
+Hình: de/hinh/thaythanh-b17-h13.png
+
+Câu 8. Một diện tích $S$ đặt trong từ trường đều có cảm ứng từ $B$, góc giữa vectơ cảm ứng từ và vectơ pháp tuyến là $\alpha$. Từ thông qua diện tích $S$ được tính theo công thức:
+A. $\Phi =$ BS.tan$\alpha$
+B. $\Phi = BS.sin\alpha$
+*C. $\Phi = BS.cos\alpha$
+D. $\Phi =$ BS.$tan\alpha$
+Lời giải: **Chọn C**
+
+Câu 9. Một vòng dây kín có diện tích $S$ đặt trong một từ trường đều sao cho mặt phẳng vòng dây song song vởi các đường sức từ. Góc hợp bởi vectơ cảm ứng từ $\overrightarrow{B}$ của từ trường và vectơ pháp tuyến $\overrightarrow{n}$ của mặt phẳng vòng dây bằng
+*A. $90^{o}$.
+B. $0^{o}$.
+C. $45^{o}$.
+D. $60^{o}$.
+Lời giải: **Chọn A**
+
+Câu 10. Cho một khung dây phẳng, kín, có diện tích S, đặt trong từ trường đều có độ lớn cảm ứng từ là B. Góc hợp giữa mặt phẳng khung dây và phương của đường sức từ là $\alpha$. Từ thông qua khung dây là
+A. $\Phi = BScos\alpha$.
+*B. $\Phi = BSsin\alpha$.
+C. $\Phi = BS\cos^{2}\alpha$.
+D. $\Phi = BS\sin^{2}\alpha$.
+Lời giải: **Chọn B**
+
+Câu 11. Một khung dây phẳng gồm N vòng dây, tiết diện hình tròn có bán kính r. Khung dây được đặt trong một từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ vuông góc với mặt phẳng tiết diện của nó. Từ thông qua khung dây được xác định bởi biểu thức nào sau đây?
+*A. $NB\pi r^{2}$.
+B. $\frac{1}{2}NB\pi r^{2}$.
+C. $B\pi r^{2}$.
+D. $\frac{1}{2}B\pi r^{2}$.
+Lời giải: . **Chọn A**
+Hình: de/hinh/thaythanh-b17-h14.png
+
+Câu 12. Một khung dây phẳng được đặt trong từ trường đều có từ thông qua khung dây khác không. Phương án nào sau đây không làm thay đổi từ thông qua khung dây?
+A. Thay đổi độ lớn cảm ứng từ của từ trường.
+B. Thay đổi diện tích khung dây.
+C. Thay đổi hướng của từ trường.
+*D. Tịnh tiến khung dây dọc theo đường sức từ.
+Lời giải: Công thức tính từ thông qua khung dây là $\Phi = BS\cos\alpha$ (với $B$ là cảm ứng từ, $S$ là diện tích khung, $\alpha$ là góc giữa pháp tuyến của khung và vectơ cảm ứng từ).
+**A, B, C** đều làm thay đổi trực tiếp các đại lượng $B$, $S$ hoặc góc $\alpha$, do đó làm thay đổi từ thông.
+**D** Khi tịnh tiến khung dây dọc theo đường sức từ trong một từ trường đều, độ lớn cảm ứng từ $B$, diện tích $S$ và góc hướng $\alpha$ giữa pháp tuyến khung dây với đường sức từ đều không thay đổi. Vì vậy, từ thông qua khung dây không đổi. **Chọn D**
+
+Câu 13. Cho một vòng dây dẫn kín dịch chuyển lại gần một nam châm thì trong vòng dây xuất hiện một suất điện động cảm ứng. Đây là hiện tượng cảm ứng điện từ. Bản chất của hiện tượng cảm ứng điện từ này là quá trình chuyển hóa
+A. điện năng thành hóa năng.
+B. cơ năng thành quang năng.
+C. điện năng thành quang năng.
+*D. cơ năng thành điện năng.
+Lời giải: Khi ta dịch chuyển vòng dây lại gần nam châm, ta phải thực hiện một công cơ học (cơ năng) để thắng lực tương tác từ trường. Công này được chuyển hóa thành dòng điện cảm ứng xuất hiện trong vòng dây (điện năng). Do đó, bản chất của hiện tượng cảm ứng điện từ là quá trình chuyển hóa từ cơ năng thành điện năng. **Chọn D**
+
+Câu 14. Phát biểu nào sau đây đúng khi nói về dòng điện cảm ứng?
+A. Nếu một mạch kín di chuyển trong từ trường thì sẽ xuất hiện dòng điện cảm ứng trong mạch.
+B. Nếu một mạch kín được đặt trong từ trường đều thì sẽ xuất hiện dòng điện cảm ứng trong mạch.
+C. Khi từ thông qua mạch kín bằng 0 thì sẽ không xuất hiện dòng điện cảm ứng trong mạch.
+*D. Khi số lượng đường sức từ qua mạch kín thay đổi thì sẽ xuất hiện dòng điện cảm ứng trong mạch.
+Lời giải: **Chọn D**
+
+Câu 15. Một cuộn dây kín chứa nhiều vòng được đặt trong một từ trường đều có đường sức vuông góc với mặt phẳng chứa cuộn dây. Phát biểu nào sau đây đúng?
+A. Độ lớn của suất điện động cảm ứng không phụ thuộc vào số vòng dây.
+B. Từ thông qua cuộn dây càng lớn thì suất điện động cảm ứng càng lớn.
+*C. Từ thông qua cuộn dây thay đổi càng nhanh thì độ lớn suất điện động cảm ứng càng lớn.
+D. Chiều từ trường do dòng điện cảm ứng tạo ra luôn cùng chiều với chiều của từ trường lúc đầu.
+Lời giải: **. Chọn C**
+Hình: de/hinh/thaythanh-b17-h15.png
+
+Câu 16. Một cuộn dây dẫn hình tròn khép kín đặt trong từ trường đều, mặt phẳng của cuộn dây vuông góc với đường sức từ. Để xuất hiện dòng điện cảm ứng trong cuộn dây thì cuộn dây phải
+A. di chuyển thẳng đều dọc theo một đường thẳng trong mặt phẳng chứa nó.
+B. di chuyển thẳng nhanh dần đều dọc theo một đường thẳng trong mặt phẳng chứa nó.
+*C. quay quanh trục là đường kính bất kì.
+D. di chuyển dọc theo hướng của đường sức từ.
+Lời giải: Khi quay quanh đường kính, góc giữa mặt phẳng cuộn dây và đường sức từ thay đổi theo thời gian ⇒ từ thông thay đổi ⇒ có dòng điện cảm ứng. **Chọn C**
+
+Câu 17. Như hình vẽ, một vòng dây tròn bán kính $r_{1}$ bao quanh các đường sức của từ trường đều nằm trong một hình tròn có bán kính $r_{2}$. Vectơ cảm ứng từ $\overrightarrow{B}$ của từ trường đều vuông góc vào mặt phẳng của vòng tròn. Từ thông đi qua vòng dây là
+Hình: de/hinh/thaythanh-b17-h2.png
+A. $B\pi r_{1}^{2}$.
+*B. $B\pi r_{2}^{2}$.
+C. $B\pi\left( r_{1}^{2} - r_{2}^{2} \right)$.
+D. $B\pi\left( r_{1}^{2} + r_{2}^{2} \right)$.
+Lời giải: . **Chọn B**
+Hình: de/hinh/thaythanh-b17-h16.png
+
+Câu 18. Cho hệ thống gồm một cuộn dây được quấn quanh lõi sắt, nối với nguồn điện không đổi. Mạch điện có thể được đóng ngắt bằng khoá K. Một vòng nhôm rất nhẹ được luồn vào phần trụ trên của lõi sắt (vòng nhôm có thể trượt không ma sát trên lõi sắt) như hình vẽ. Nếu đóng khóa $K$ thì vòng nhôm
+Hình: de/hinh/thaythanh-b17-h3.png
+A. quay tròn.
+B. đứng yên.
+*C. chuyển động ra xa ống dây.
+D. chuyển động lại gần ống dây.
+Lời giải: Khi đóng khóa K thì dòng điện chạy qua từng vòng dây của ống dây ⇒ cảm ứng từ qua ống dây biến thiên ⇒ từ thông qua vòng nhôm biến thiên nên vòng nhôm có xu hướng chuyển động ra xa ống dây để chống lại sự biến thiên. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh làm thí nghiệm về hiện tượng cảm ứng điện từ bằng cách dùng một nam châm thẳng cho chuyển động tịnh tiến đến một ống dây hình trụ có gắn với một điện kế như hình vẽ. Từ kết quả thu được trong thí nghiệm, nhóm học sinh đã đưa ra các phát biểu.
+Hình: de/hinh/thaythanh-b17-h4.png
+a) Mỗi khi từ thông qua mặt giới hạn bởi mạch điện kín biến thiên theo thời gian thì trong mạch xuất hiện dòng điện cảm ứng. (Đ)
+b) Khi dịch chuyển cực N của thanh nam châm lại gần phía đầu 1 của ống dây thì dòng điện trong ống dây có chiều từ đầu 2 tới đầu 1. (Đ)
+c) Độ lớn của suất điện động cảm ứng trong mạch kín tỉ lệ với tốc độ biến thiên của từ thông qua mạch kín đó. (Đ)
+d) Độ lớn của từ thông qua một mạch kín càng lớn thì suất điện động cảm ứng trong mạch kín đó càng lớn. (S)
+Lời giải: a) Đúng: 
+b) Đúng: Theo quy tắc vào nam ra bắc (vào S ra N) thì B ban đầu hướng từ trái sang phải. Khi nam châm lại gần ống dây thì từ thông tăng ⇒ $B_{cư}$ ngược chiều B ⇒ $B_{cư}$ hướng từ phải sang trái. Áp dụng quy tắc nắm tay phải được chiều dòng điện cảm ứng có chiều từ đầu 2 tới đầu 1.
+c) Đúng: 
+d) Sai: 
+Hình: de/hinh/thaythanh-b17-h17.png
+
+Câu 2. Chuẩn bị: Nam châm điện (1), cuộn dây (2), điện kế (3), khoá K (4), nguồn điện (5), biến trở (6) và các dây dẫn.
+Tiến hành:
++ Lắp mạch điện như Hình và điều chỉnh kim điện kế chỉ đúng vạch số 0.
+TN1: Quan sát kim điện kế khi đóng hoặc ngắt khoá K.
+TN2: Đóng khoá K rồi di chuyển con chạy trên biến trở sang trái hoặc sang phải. Quan sát kim điện kế.
+Hình: de/hinh/thaythanh-b17-h5.png
+a) Ở TN1 và TN2 thì kim điện kế đều lệch khỏi vạch 0. (Đ)
+b) Kim điện kế bị lệch khỏi vạch số 0 chứng tỏ không có dòng điện trong cuộn dây (S)
+c) Ở TN1 khi đóng hoặc ngắt khoá K, dòng điện qua nam châm điện làm cho từ trường đặt vào cuộn dây (2) biến thiên từ không thành có và ngược lại, nên cảm ứng từ qua cuộn dây (2) biến thiên gây ra từ thông qua cuộn dây (2) biến thiên và sinh ra dòng điện cảm ứng. (Đ)
+d) Ở TN2 khi di chuyển con chạy thì làm thay đổi dòng điện qua nam châm điện, nên cảm ứng từ của nam châm điện thay đổi, làm cho từ thông qua cuộn dây (2) thay đổi, làm kim điện kế lệch. (Đ)
+Lời giải: a) Đúng: 
+b) Sai: Có dòng điện trong cuộn dây
+c) Đúng: 
+d) Đúng: 
+
+Câu 3. Một học sinh sử dụng bộ thiết bị được bố trí như Hình 1 để nghiên cứu dòng điện cảm ứng trong một ống dây điện khi một nam châm vĩnh cửu rơi qua nó. Khi nam châm bắt đầu rơi xuống, xuất hiện dòng điện trong ống dây làm nó trở thành một nam châm điện. Quy ước: dòng điện chạy qua cảm biến dòng có chiều từ A đến B sẽ thu được giá trị đọc dương và ngược lại. Hình 2 cho thấy kết quả sau khi nam châm được thả ở một độ cao nhất định.
+Hình: de/hinh/thaythanh-b17-h6.png
+a) Đầu Y của nam châm vĩnh cửu là cực bắc (N). (Đ)
+b) Khi nam châm bắt đầu rơi xuống, xuất hiện dòng điện trong ống dây làm nó trở thành một nam châm điện, có đầu trên đóng vai trò cực nam (S). (S)
+c) Trong quá trình rơi, hai cực của nam châm điện bị đảo cực một lần. (Đ)
+d) Độ lớn của dòng điện, ở đỉnh "âm" cao hơn đỉnh "dương" là do tốc độ của nam châm càng về sau càng tăng dần, tốc độ biến thiên từ thông qua cuộn dây đạt độ lớn cực đại khi nam châm rơi ra đầu dưới của ống dây. (Đ)
+Lời giải: a) Đúng: . Dòng chạy qua cảm biến dòng có chiều từ A đến B. Áp dụng quy tắc nắm tay phải được
+hướng lên mà nam châm lại gần vòng dây
+hướng xuống. Theo quy tắc vào nam ra bắc thì X là cực nam (S) và Y là cực bắc (N)
+b) Sai: .
+hướng lên thì theo quy tắc vào nam ra bắc thì đầu trên ống dây là cực bắc (N)
+c) Đúng: Dòng điện đổi từ dương sang âm một lần (đi qua $i = 0$)
+d) Đúng: 
+Hình: de/hinh/thaythanh-b17-h18.png
+Hình: de/hinh/thaythanh-b17-h19.png
+Hình: de/hinh/thaythanh-b17-h18.png
+
+Câu 4. Hình bên biểu diễn một thanh dẫn điện thẳng đang được kéo theo chiều vuông góc với thanh và vuông góc với đường sức từ của một từ trường đều có độ lớn cảm ứng từ B. Thanh trượt đều trên hai thanh dẫn điện (được nối kín), các thanh này không nhiễm từ và cách nhau một khoảng L. Toàn bộ mạch có điện trở R. Bỏ qua ma sát.
+Hình: de/hinh/thaythanh-b17-h7.png
+a) Dòng điện trong mạch có chiều MNPQ. (S)
+b) Dòng điện trong mạch có cường độ biến thiên. (S)
+c) Công suất toả nhiệt trên điện trở $R$ là $B^{2}L^{2}v^{2}/R$. (Đ)
+d) Lực kéo thanh chuyển động đều với tốc độ đã cho là $B^{2}L^{2}v/R$. (Đ)
+Lời giải: Áp dụng quy tắc bàn tay phải ⇒ chiều dòng điện là từ N đến M ⇒ **a) Sai**
+**⇒ b) Sai**
+**⇒ c) Đúng**
+**⇒ d) Đúng**
+Hình: de/hinh/thaythanh-b17-h20.png
+Hình: de/hinh/thaythanh-b17-h21.png
+Hình: de/hinh/thaythanh-b17-h22.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một mặt hình tròn có diện tích $10{\text{ }cm}^{2}$ được đặt trong một từ trường đều. Góc giữa mặt tròn và các đường sức từ là $30^{\circ}$, như hình vẽ. Từ thông qua mặt tròn là $3.10^{- 5}\text{ }Wb$. Độ lớn cảm ứng từ của từ trường đều này là bao nhiêu T (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/thaythanh-b17-h8.png
+Đáp án: 0,06
+Lời giải: Trả lời ngắn: 0,06
+Hình: de/hinh/thaythanh-b17-h23.png
+
+Câu 2. Một khung dây cứng phẳng diện tích $25{\text{ }cm}^{2}$ gồm 10 vòng dây, đặt trong từ trường đều, mặt phẳng khung vuông góc với các đường cảm ứng từ. Cảm ứng từ biến thiên theo thời gian như đồ thị hình vẽ. Độ lớn suất điện động xuất hiện trên khung từ $t = 0$ đến $t = 0,04\text{ }s$ bằng bao nhiêu mV?
+Hình: de/hinh/thaythanh-b17-h9.png
+Đáp án: 1,5
+Lời giải: Trả lời ngắn: 1,5
+Nội dung câu 3 và 4: Một khung dây dẫn phẳng, kín có diện tích $2,83.10^{- 4}\text{~m}^{2}$, gồm 22 vòng dây đặt trong từ trường đều sao cho cảm ứng từ $\overrightarrow{B}$ vuông góc với mặt phẳng khung dây. Trong $0,750\text{~s}$, độ lớn cảm ứng từ của từ trường tăng đều từ $0,100\text{~T}$ đến $0,600\text{~T}$.
+Hình: de/hinh/thaythanh-b17-h24.png
+
+Câu 3. Độ lớn suất điện động cảm ứng trong khung dây là $x.10^{- 3}\text{~V}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 4,15
+Lời giải: $\left| e_{c} \right| = \frac{|\Delta\Phi|}{\Delta t} = \frac{N.|\Delta B|.S}{\Delta t} = \frac{22.(0,6 - 0,1).2,83.10^{- 4}}{0,75} \approx 4,15.10^{- 3}\text{~V}$
+Đáp số: $4,15$
+
+Câu 4. Biết điện trở của khung dây là $0,260\ \Omega$. Nhiệt lượng tỏa ra trên khung dây trong khoảng thời gian từ trường biến thiên là $x.10^{- 5}\text{~J}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 4,97
+Lời giải: $Q = \frac{e_{c}^{2}}{R} \cdot \Delta t = \frac{\left( 4,15.10^{- 3} \right)^{2}}{0,26} \cdot 0,75 \approx 4,97.10^{- 5}\text{~J}$
+Đáp số: $4,97$
+Nội dung câu 5 và 6: Một thanh kim loại có chiều dài $\mathcal{l =}25,0\text{~cm}$ chuyển động đều với tốc độ $v = 55,0\text{~cm/s}$ dọc theo hai thanh ray kim loại song song, được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống ở trong một từ trường đều có cảm ứng từ vuông góc, hướng ra khỏi mặt phẳng hình vẽ và có độ lớn $B = 0,350\text{~T}$. Thanh kim loại có điện trở là $18,0\ \Omega$, các thanh ray và dây nối có điện trở không đáng kể.
+Hình: de/hinh/thaythanh-b17-h10.png
+
+Câu 5. Cường độ dòng điện trong thanh kim loại là bao nhiêu miliampe ($\text{mA}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,67
+Lời giải: $\left| e_{c} \right| = B.v.\mathcal{l =}0,35.0,55.0,25 = 0,048125\text{~(V)}$
+$I_{c} = \frac{|e_{c}|}{R} = \frac{0,048125}{18} \approx {2,67.10}^{- 3}\text{~A} = 2,67\text{~mA}$
+Đáp án: $2,67\text{~mA}$
+
+Câu 6. Công suất tỏa nhiệt ở thanh kim loại là bao nhiêu milioát ($\text{mW}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,13
+Lời giải: $$P = \frac{e_{C}^{2}}{R} = \frac{0,048125^{2}}{18} \approx 0,13.10^{- 3}\text{~W} = 0,13\text{~mW}$$
+Đáp án: $0,13\text{~mW}$

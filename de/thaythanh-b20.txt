@@ -1,0 +1,227 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B20
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phanh điện từ sử dụng trong các xe có tải trọng lớn là ứng dụng của
+A. cộng hưởng điện từ.
+*B. dòng Fu-cô.
+C. dao động tắt dần.
+D. lực ma sát trượt.
+Lời giải: **Chọn B**
+
+Câu 2. Dòng Foucault không được ứng dụng ưu điểm trong đáp án nào dưới đây?
+A. Bếp từ.
+B. Phanh từ.
+C. Đồng hồ điện.
+*D. Máy biến áp.
+Lời giải: **Chọn D**
+
+Câu 3. Nguyên lí hoạt động của thiết bị nào sau đây khác so với các thiết bị còn lại?
+*A. Quạt sưởi điện.
+B. Máy hàn cao tần.
+C. Sạc không dây.
+D. Máy dò kim loại.
+Lời giải: **Chọn A**
+
+Câu 4. Đáp án nào không cho nguyên tắc hoạt động dựa trên hiện tượng cảm ứng điện từ?
+A. Máy biến áp.
+B. Đàn ghita điện.
+*C. Kính hiển vi.
+D. Bếp từ.
+Lời giải: **Chọn C**
+
+Câu 5. Dòng điện Foucault xuất hiện khi
+*A. cho khối vật dẫn chuyển động cắt các đường sức trong từ trường.
+B. đặt vật dẫn trong một từ trường đều.
+C. đặt vật dẫn dưới ánh sáng mặt trời.
+D. cho khối vật dẫn rơi tự do trong không khí.
+Lời giải: **Chọn A**
+
+Câu 6. Phát biểu nào sau đây về dòng điện xoáy là đúng?
+A. Dòng điện xoáy không có tác dụng nhiệt.
+B. Dòng điện xoáy không thể tạo ra trong thép pha silicon.
+C. Dòng điện xoáy có thể tạo ra trong gốm sứ.
+*D. Dòng điện xoáy có bản chất là dòng điện cảm ứng.
+Lời giải: **Chọn D**
+
+Câu 7. Trong bếp từ thì đáy nồi đặt trên bếp từ khi hoạt động sẽ nóng lên nhờ vào
+A. nhiệt truyền từ bếp đến đáy nồi.
+*B. sự toả nhiệt của dòng điện Foucault.
+C. ngọn lửa của bếp đốt nóng.
+D. chuyển động nhiệt của các electron ở đáy nồi.
+Lời giải: **Chọn B**
+
+Câu 8. Để giảm tác hại của dòng Foucault ta thường dùng biện pháp nào dưới đây?
+A. Giảm chuyển động của vật dẫn trong từ trường.
+B. Các vật dẫn có xuất hiện dòng Foucault thường làm bằng chất dẫn điện tốt hơn.
+*C. Các vật dẫn có xuất hiện dòng Foucault thường được ghép bằng các lá thép mảnh.
+D. Giảm độ lớn cảm ứng từ.
+Lời giải: **Chọn C**
+
+Câu 9. Khi cho tấm kim loại bằng đồng hay nhôm dao động trong từ trường của nam châm, ta thấy:
+A. Tấm kim loại dao động điều hòa
+B. Tấm kim loại dao động tuần hoàn
+*C. Tấm kim loại chỉ dao động trong khoảng thời gian ngắn rồi dừng lại
+D. Tấm kim loại không dao động
+Lời giải: **Chọn C**
+
+Câu 10. Máy dò kim loại được sử dụng ở những nơi cần kiểm tra an ninh. Phát biểu nào sau đây về máy dò kim loại là đúng?
+A. Máy dò có thể dùng trong sản xuất thực phẩm để loại cát, sỏi mịn trộn vào thực phẩm.
+*B. Khi máy dò phát hiện kim loại, dòng điện xoáy được tạo ra trong kim loại được phát hiện.
+C. Máy dò phải di chuyển nhanh khi sử dụng.
+D. Máy dò chỉ có thể phát hiện được sắt, thép.
+Lời giải: **Chọn B**
+
+Câu 11. Phát biểu nào sau đây là không đúng?
+A. Dòng điện cảm ứng được sinh ra trong khối vật dẫn khi vật dẫn chuyển động trong từ trường hay được đặt trong từ trường biến đổi theo thời gian gọi là dòng điện Fu-cô.
+B. Dòng điện xuất hiện khi có sự biến đổi từ thông qua mạch điện kín gọi là dòng điện cảm ứng.
+C. Dòng điện Fu-cô được sinh ra khi khối kim loại chuyển động trong từ trường, có tác dụng chống lại chuyển động của khối kim loại đó.
+*D. Một tấm kim loại nối với hai cực của một nguồn điện thì trong tấm kim loại xuất hiện dòng điện Fu-cô.
+Lời giải: **Chọn D**
+
+Câu 12. Một nam châm được gắn vào một động cơ và quay bên dưới một đĩa đồng được treo tự do như hình bên. Phát biểu nào sau đây là đúng?
+Hình: de/hinh/thaythanh-b20-h2.png
+A. Đĩa vẫn đứng yên vì đồng không có tính từ.
+B. Đĩa quay cùng chiều với nam châm vì đồng có tính từ.
+*C. Đĩa quay cùng chiều với nam châm do dòng điện Foucault (dòng điện xoáy) được cảm ứng trong đĩa.
+D. Đĩa quay ngược chiều với nam châm do dòng điện Foucault (dòng điện xoáy) được cảm ứng trong đĩa.
+Lời giải: **Chọn C**
+
+Câu 13. Để làm giảm tác hại của dòng Foucault thì các vật dẫn có xuất hiện dòng Foucault thường được làm bằng các lá thép mỏng. Đáp án nào dưới đây sẽ không dùng để thao tác lên các lá thép mỏng này?
+A. Các lá thép mỏng được sơn cách điện.
+B. Các lá thép mỏng được đặt sát nhau.
+C. Các lá thép mỏng thường được đặt song song với các đường sức từ.
+*D. Các lá thép mỏng được đặt vuông góc với các đường sức từ để hứng được nhiều từ trường.
+Lời giải: **Chọn D**
+
+Câu 14. Lò luyện điện cảm ứng thường được sử dụng trong công nghiệp để nấu chảy kim loại, thiết bị có dạng như hình vẽ. Khi cho dòng điện xoay chiều chạy qua cuộn dây, phát biểu nào sau đây là đúng?
+Hình: de/hinh/thaythanh-b20-h3.png
+A. Dòng điện cảm ứng trong kim loại là dòng điện không đổi.
+*B. Dòng điện cảm ứng trong kim loại là dòng điện xoay chiều.
+C. Nếu tăng số vòng dây thì dòng điện cảm ứng trong kim loại sẽ yếu đi.
+D. Nếu tăng số vòng dây thì dòng điện cảm ứng trong kim loại vẫn giữ nguyên.
+Lời giải: **Chọn B**
+
+Câu 15. Hình vẽ bên trình bày một sơ đồ phân loại đồng xu trong máy bán hàng tự động. Có một máng nghiêng cho đồng xu chuyển động từ khe thả đồng xu đến nam châm điện. Nếu không có lực nào cản chuyển động của đồng xu hoặc lực cản rất nhỏ thì đồng xu sẽ đập vào khối chắn, rơi theo hướng bị loại, không được chấp nhận để mua hàng. Đồng xu bằng kim loại đúng kích thước, được chấp nhận để mua hàng
+Phát biểu nào sau đây là đúng?
+Hình: de/hinh/thaythanh-b20-h4.png
+*A. Đồng xu làm bằng kim loại khi đi qua nam châm điện sẽ có hiện tượng cảm ứng điện từ, sinh ra dòng điện cảm ứng trong đồng xu.
+B. Chỉ cần đồng xu làm bằng kim loại với kích thước bất kỳ đều được chấp nhận để mua hàng.
+C. Đồng xu làm bằng nhựa có khối lượng bằng đồng xu kim loại khi qua nam châm điện đều có tốc độ như nhau.
+D. Không có dòng điện Foucault xuất hiện trong đồng xu kim loại khi đi qua nam châm điện.
+Lời giải: **Chọn A**
+Sử dụng đề bài để trả lời câu 16 và câu 17: Hình vẽ minh hoạ đàn ghi ta điện, gồm 6 dây đàn và 6 cuộn dây cảm ứng gắn bên dưới 6 dây đàn. Mỗi cuộn dây cảm ứng có lõi là một nam châm vĩnh cửu, cuộn dây được nối với máy tăng âm. Khi dây đàn dao động thì xuất hiện dòng điện cảm ứng trong cuộn dây và dòng điện này được đưa tới máy tăng âm, kích hoạt phát ra âm thanh.
+Hình: de/hinh/thaythanh-b20-h5.png
+
+Câu 16. Nam châm vĩnh cửu (2) có tác dụng chính là:
+*A. từ hoá dây đàn bằng thép.
+B. gây ra sự biến thiên của từ thông trong cuộn dây.
+C. để trang trí cho đẹp.
+D. để sinh ra dòng điện cảm ứng.
+Lời giải: **Chọn A**
+
+Câu 17. Âm của đàn được phát ra từ
+A. hộp cộng hưởng của đàn.
+B. dây đàn truyền qua không khí.
+*C. máy tăng âm.
+D. sự va chạm của hai nam châm.
+Lời giải: **Chọn C**
+
+Câu 18. Hình vẽ thể hiện sơ đồ nguyên lý của lưu lượng kế điện từ. Một chất lỏng dẫn điện chảy trong một đường ống tròn làm bằng vật liệu phi từ tính có đường kính $d$. Giả sử trong chất lỏng có rất nhiều hạt mang điện tích âm và một từ trường đều $B$ vuông góc với hướng dòng chảy. Nếu hiệu điện thế giữa điểm $a$ và $b$ trong thành ống là $U$ thì lưu lượng chất lỏng trong đường ống là
+Hình: de/hinh/thaythanh-b20-h6.png
+A. $\frac{\pi dB}{2U}$.
+B. $\frac{\pi dB}{4U}$.
+C. $\frac{\pi dU}{2B}$.
+*D. $\frac{\pi dU}{4B}$.
+Lời giải: **. Chọn D**
+Hình: de/hinh/thaythanh-b20-h13.png
+Hình: de/hinh/thaythanh-b20-h14.png
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi nhận xét về bếp từ thì các nhận định nào sau đây là đúng hay sai?
+a) Bếp từ hoạt động dựa trên hiện tượng cảm ứng điện từ (Đ)
+b) Nồi kim loại nóng lên được là do nhiệt sinh ra từ mặt bếp từ truyền đến nồi (S)
+c) Dòng điện cảm ứng xuất hiện ở nồi đun có tính chất xoáy (Đ)
+d) Nồi thường được làm bằng các lá thép mỏng sơn cách điện ghép sát nhau (S)
+Lời giải: a) Đúng: 
+b) Sai: 
+c) Đúng: 
+d) Sai: 
+
+Câu 2. Đàn guitar điện sử dụng P**ickup** để biến đổi dao động cơ của dây đàn thành tín hiệu điện. Pickup gồm một cuộn dây dẫn quấn quanh một nam châm, đặt ngay bên dưới dây đàn bằng thép. Cuộn dây nối với ampli (bộ khuếch đại). Tín hiệu điện sau khi khuếch đại được đưa đến loa và phát ra âm thanh.
+Hình: de/hinh/thaythanh-b20-h7.png
+a) Khi dây đàn dao động thì trong cuộn dây xuất hiện dòng điện cảm ứng. (Đ)
+b) Dây đàn dao động làm cho từ thông qua cuộn dây biến thiên với tần số nhỏ hơn tần số dao động của nó. (S)
+c) Đàn guitar điện hoạt động dựa trên hiện tượng cộng hưởng âm. (S)
+d) Khi người chơi bấm phím làm ngắn dây đàn, âm phát ra từ loa có tần số nhỏ hơn so với khi không bấm. (S)
+Lời giải: a) Đúng: 
+b) Sai: Dây đàn dao động làm cho từ thông qua cuộn dây biến thiên với tần số bằng tần số dao động của nó.
+c) Sai: Đàn guitar điện hoạt động dựa trên hiện tượng cảm ứng điện từ.
+d) Sai: $f = k\frac{v}{2l}$ ($l$ ngắn thì f tăng).
+
+Câu 3. Cấu tạo của dynamo (đi-na-mô) xe đạp được mô tả như hình. Nhận định nào sau đây là **đúng** hay **sai** về nguyên tắc hoạt động của dynamo?
+Hình: de/hinh/thaythanh-b20-h8.png
+a) Dòng điện được dẫn ra mạch ngoài là dòng điện một chiều. (S)
+b) Dynamo là máy phát điện hoạt động theo cách thứ 2, stato là cuộn dây đứng yên (Đ)
+c) Chiều quay của roto như trên hình chứng tỏ vành xe đạp đang quay ngược chiều kim đồng hồ. (S)
+d) Do nam châm đặt song song với trục cuộn dây nên từ thông qua các vòng dây không biến thiên. (S)
+Lời giải: a) Sai: Dòng điện được dẫn ra mạch ngoài là dòng điện xoay chiều.
+b) Đúng: 
+c) Sai: Vành xe đạp đang quay cùng chiều kim đồng hồ.
+d) Sai: Từ thông biến thiên mới sinh ra được dòng điện cảm ứng thì đèn mới sáng.
+
+Câu 4. Phanh điện từ có cấu tạo đơn giản gồm cuộn dây dẫn được quấn quanh lõi thép. Lõi thép được xẻ một rãnh nhỏ để đặt vào đĩa kim loại. Đĩa kim loại gắn đông trục với trục quay của bánh xe cần hãm phanh. Khi cần hãm phanh đĩa kim loại chỉ cần cho dòng điện chạy qua cuộn dây dẫn.
+Khi đó, lõi thép sẽ trở thành nam châm điện. Trên vùng đĩa kim loại đi vào $(C)\ $và đi ra (D) khỏi nam châm sẽ có từ thông biến thiên. Dòng điện cảm ứng xuất hiện ở hai vùng đĩa này được mô tả như Hình. Dòng điện này là dòng điện Foucault có tác dụng chống lại nguyên nhân đã sinh ra nó, nghĩa là làm giảm tốc độ quay của đĩa.
+Đĩa quay càng nhanh thì lực cản xuất hiện ở hai phần đĩa này càng lớn, giúp giảm nhanh tốc độ quay của đĩa.
+Hình: de/hinh/thaythanh-b20-h9.png
+a) Phanh điện từ hoạt động dựa trên tương tác không tiếp xúc giữa nam châm và dòng điện cảm ứng. Lực tác dụng lên đĩa kim loại trong phanh điện từ lớn hơn khi đĩa quay nhanh hơn. (Đ)
+b) Phanh điện từ chỉ hoạt động khi từ trường của nam châm thay đổi. (S)
+c) Khi có dòng điện không đổi trong cuộn dây, có xuất hiện dòng điện cảm ứng trên đĩa kim loại vì có sự biến thiên từ thông khi đĩa quay. Trong hình nếu đổi chiều quay của đĩa, chiểu của dòng điện cảm ứng trên đĩa cũng đổi chiều. (Đ)
+d) Trong Hình khi đĩa quay, dòng điện cảm ứng trong đĩa chạy thành vòng tròn quanh trục (S)
+Lời giải: a) Đúng: 
+b) Sai: Từ trường không cần thay đổi
+c) Đúng: 
+d) Sai: Dòng điện cảm ứng trong đĩa kim loại không chạy vòng quanh trục, mà chạy vòng quanh vùng có từ thông biến thiên, tức là tạo thành những vòng xoáy khép kín xung quanh rìa của vùng từ trường như hình vẽ.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Sử dụng các thông tin sau cho câu 1 và câu 2: Khi chụp cộng hưởng từ, để máy ghi nhận thông tin được chính xác và tránh nguy hiểm, ta phải bỏ trang sức kim loại khỏi cơ thể người bệnh. Giả sử do vô tình có một vòng trang sức kim loại phẳng kín vẫn còn đeo trên cơ thể người bệnh, sao cho vectơ pháp tuyến của vòng kim loại hợp với vectơ cảm ứng từ của từ trường do máy tạo ra khi chụp một góc bằng $60^{\circ}$. Biết diện tích vòng kim loại bằng $25{\text{ }cm}^{2}$ và có điện trở bằng $0,05\Omega$.
+Tại một thời điểm nào đó, cảm ứng từ do máy tạo ra có độ lớn bằng $1,8\text{ }T$ thì từ thông qua vòng kim loại tại thời điểm này bằng bao nhiêu mWb?
+Đáp án: 2,25
+Lời giải: Trả lời ngắn: 2,25
+Hình: de/hinh/thaythanh-b20-h15.png
+
+Câu 2. Sử dụng các thông tin sau cho câu 1 và câu 2: Khi chụp cộng hưởng từ, để máy ghi nhận thông tin được chính xác và tránh nguy hiểm, ta phải bỏ trang sức kim loại khỏi cơ thể người bệnh. Giả sử do vô tình có một vòng trang sức kim loại phẳng kín vẫn còn đeo trên cơ thể người bệnh, sao cho vectơ pháp tuyến của vòng kim loại hợp với vectơ cảm ứng từ của từ trường do máy tạo ra khi chụp một góc bằng $60^{\circ}$. Biết diện tích vòng kim loại bằng $25{\text{ }cm}^{2}$ và có điện trở bằng $0,05\Omega$.
+Giả sử trong khoảng thời gian $0,05\text{ }s$, độ lớn cảm ứng từ do máy tạo ra giảm đều từ $1,8\text{ }T$ đến $0,2\text{ }T$ thì cường độ dòng điện trong vòng kim loại bằng bao nhiêu mili Ampe?
+Đáp án: 800
+Lời giải: Trả lời ngắn: 800
+Hình: de/hinh/thaythanh-b20-h16.png
+Hình: de/hinh/thaythanh-b20-h17.png
+
+Câu 3. Sử dụng các thông tin sau cho câu 3 và câu 4: Hiện tượng lưu ảnh của mắt là hiện tượng mà cảm giác về ánh sáng của mắt vẫn được não ghi nhận dù ánh sáng không còn truyền vào mắt nữa. Thời gian lưu ảnh trung bình của mắt người vào khoảng $0,10\text{ }s$. Thông số này rất quan trọng để các kĩ sư thiết kế tần số của mạng điện xoay chiều dùng trong thắp sáng. Một đèn cần điện áp có độ lớn tối thiểu là 156 V để phát sáng. Đèn được mắc vào điện áp xoay chiều có giá trị cực đại là 311 V, tần số của điện áp thay đổi được.
+Điện áp hiệu dụng của mạng điện xoay chiều đó là bao nhiêu V (làm tròn kết quả đến chữ số hàng đon vị)?
+Đáp án: 220
+Lời giải: Trả lời ngắn: 220
+Hình: de/hinh/thaythanh-b20-h18.png
+
+Câu 4. Sử dụng các thông tin sau cho câu 3 và câu 4: Hiện tượng lưu ảnh của mắt là hiện tượng mà cảm giác về ánh sáng của mắt vẫn được não ghi nhận dù ánh sáng không còn truyền vào mắt nữa. Thời gian lưu ảnh trung bình của mắt người vào khoảng $0,10\text{ }s$. Thông số này rất quan trọng để các kĩ sư thiết kế tần số của mạng điện xoay chiều dùng trong thắp sáng. Một đèn cần điện áp có độ lớn tối thiểu là 156 V để phát sáng. Đèn được mắc vào điện áp xoay chiều có giá trị cực đại là 311 V, tần số của điện áp thay đổi được.
+Tần số tối thiểu của điện áp xoay chiều để mắt người không cảm thấy đèn chớp nháy liên tục là bao nhiêu Hz (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,67
+Lời giải: Đèn tắt trong khoảng từ $- 156V < u < 156V$
+Trả lời ngắn: 1,67
+Hình: de/hinh/thaythanh-b20-h19.png
+Hình: de/hinh/thaythanh-b20-h20.png
+
+Câu 5. Sử dụng các thông tin sau cho câu 5 và câu 6: Nhân viên lễ tân sử dụng thẻ sử dụng thang máy như Hình (a) khi đi thang máy ở khách sạn. Bên trong thẻ có một cuộn dây cảm ứng gồm 7 vòng. Nguyên lý quẹt thẻ có thể được đơn giản hóa như Hình (b), trong đó từ trường bên trong cuộn dây có thể được coi là một từ trường đều, cảm ứng từ là
+Độ lớn suất điện động cảm ứng được sinh ra trong cuộn dây trong 0,1 s đầu bằng bao nhiêu milivôn (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 5,6
+Lời giải: Trả lời ngắn: 5,6
+Hình: de/hinh/thaythanh-b20-h21.png
+
+Câu 6. Sử dụng các thông tin sau cho câu 5 và câu 6: Nhân viên lễ tân sử dụng thẻ sử dụng thang máy như Hình (a) khi đi thang máy ở khách sạn. Bên trong thẻ có một cuộn dây cảm ứng gồm 7 vòng. Nguyên lý quẹt thẻ có thể được đơn giản hóa như Hình (b), trong đó từ trường bên trong cuộn dây có thể được coi là một từ trường đều, cảm ứng từ là
+Nhiệt lượng tỏa ra trên điện trở R trong thời gian từ 0 đến 0,4 s bằng bao nhiêu microjun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 8
+Lời giải: Trả lời ngắn: 8
+Hình: de/hinh/thaythanh-b20-h22.png
+Hình: de/hinh/thaythanh-b20-h23.png
+Hình: de/hinh/thaythanh-b20-h24.png
+Hình: de/hinh/thaythanh-b20-h25.png

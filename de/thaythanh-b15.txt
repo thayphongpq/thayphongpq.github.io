@@ -1,0 +1,225 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B15
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong loa điện, lực nào đã làm cho màng loa dao động phát ra âm?
+Hình: de/hinh/thaythanh-b15-h1.png
+A. lực hút nam châm điện tác dụng vào màng loa làm bằng sắt non.
+*B. Lực từ của một nam châm vĩnh cửu tác dụng lên cuộn dây có dòng điện biến đổi chạy qua gắn vào màng loa.
+C. Lực từ của một nam châm vĩnh cửu tác dụng vào miếng sắt gắn với màng loa.
+D. Lực của một nam châm điện tác dụng vào một cuộn dây dẫn kín gắn vào màng loa.
+Lời giải: Lực từ của nam châm vĩnh cửu tác dụng lên cuộn dây (có dòng điện biến đổi chạy qua) làm cuộn dây và màng loa gắn liền rung động phát ra âm. **Chọn B**
+
+Câu 2. Phát biểu nào sau đây là không đúng? Lực từ tác dụng lên đoạn dây mang dòng điện đặt trong từ trường
+A. có phương vuông góc với mặt phẳng chứa đoạn dây và đường sức từ.
+B. có phương vuông góc với đoạn dây.
+C. có phương vuông góc với đường sức từ.
+*D. có phương tiếp tuyến với các đường sức từ.
+Lời giải: Phương của lực từ luôn vuông góc với mặt phẳng chứa đoạn dòng điện và đường sức từ (nên vuông góc với cả hai), không thể tiếp tuyến với đường sức từ. **Chọn D**
+
+Câu 3. Đặt bàn tay trái sao cho các đường cảm ứng từ xuyên vào lòng bàn tay, chiều từ cổ tay đến các ngón tay là chiều dòng điện, khi đó chiều của lực từ tác dụng lên dòng điện
+A. ngược chiều từ cổ tay đến ngón tay
+B. cùng chiều với đường sức từ
+C. ngược chiều của ngón cái choãi ra $90^{\circ}$
+*D. là chiều của ngón cái choãi ra $90^{\circ}$
+Lời giải: Theo quy tắc bàn tay trái, ngón tay cái choãi ra $90^{\circ}$ chỉ chiều của lực từ tác dụng lên đoạn dòng điện. **Chọn D**
+
+Câu 4. Xét một tia sét đánh, có dòng điện tích âm chuyển động từ đám mây xuống mặt đất theo phương thẳng đứng. Từ trường của Trái Đất hướng về phía Bắc. Tia sét bị từ trường Trái Đất làm chệch hướng theo hướng nào?
+A. Bắc.
+B. Nam.
+C. Đông.
+*D. Tây.
+Lời giải: Dòng electron chuyển động đi xuống $\Rightarrow$ chiều dòng điện $I$ hướng thẳng đứng từ dưới lên. Từ trường $\overrightarrow{B}$ hướng Bắc. Đặt bàn tay trái (hứng $\overrightarrow{B}$, ngón tay chỉ lên trên theo chiều dòng điện), ngón cái choãi ra chỉ về hướng Tây. **Chọn D**
+
+Câu 5. Phát biểu nào sau đây đúng?
+A. Hai dòng điện thẳng song song ngược chiều hút nhau, cùng chiều đẩy nhau.
+B. Dòng điện không tương tác với dòng điện.
+*C. Hai dòng điện thẳng song song cùng chiều hút nhau, ngược chiểu đẩy nhau.
+D. Dòng điện và nam châm không tương tác với nhau.
+Lời giải: Hai dòng điện thẳng song song cùng chiều thì hút nhau, ngược chiều thì đẩy nhau. **Chọn C**
+
+Câu 6. Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện I:
+A. luôn cùng hướng với $\overrightarrow{B}$.
+*B. luôn có điểm đặt tại trung điểm đoạn dây.
+C. có chiều tuân theo quy tắc nắm tay phải.
+D. tỉ lệ nghịch với cường độ dòng điện I.
+Lời giải: Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đồng đều có điểm đặt tại trung điểm của đoạn dây. **Chọn B**
+
+Câu 7. Một đoạn dây dẫn thẳng có chiều dài $\mathcal{l}$ được đặt trong từ trường đều có cảm ứng từ $B$ hợp với đoạn dây một góc $\alpha$. Khi cho dòng điện có cường độ I chạy trong đoạn dây thì độ lớn lực từ tác dụng lên đoạn dây là
+A. $F =$ I$\mathcal{l}$Bcot$\alpha$
+B. $F = I\mathcal{l}Btan\alpha$
+*C. $F = I\mathcal{l}Bsin\alpha$
+D. $F =$ I$\mathcal{l}$B$cos\alpha$
+Lời giải: Công thức Ampère tính độ lớn lực từ: $F = IlB\sin\alpha$. **Chọn C**
+
+Câu 8. Chọn nhận định sai. Lực từ tác dụng lên một đoạn dây dẫn mang dòng điện không đổi đặt trong từ trường đều tỉ lệ thuận với
+A. cường độ dòng điện chạy qua đoạn dây dẫn.
+B. chiều dài của đoạn dây dẫn.
+*C. cosin của góc hợp bởi đoạn dây dẫn và đường sức từ.
+D. cảm ứng từ tại điểm đặt đoạn dây dẫn.
+Lời giải: Vì $F = BIl\sin\alpha$ nên lực từ tỉ lệ thuận với $\sin\alpha$, không phải tỉ lệ thuận với $\cos\alpha$. **Chọn C**
+
+Câu 9. Trong không gian có từ trường đều, có một đoạn dây dẫn thẳng mang dòng điện không đổi đặt song song với đường sức từ, chiều của dòng điện ngược chiều với chiều của đường sức từ. Phát biểu nào sau đây là đúng?
+*A. Lực từ luôn bằng không khi tăng cường độ dòng điện.
+B. Lực từ tăng khi tăng cường độ dòng điện.
+C. Lực từ giảm khi tăng cường độ dòng điện.
+D. Lực từ đổi chiều khi ta đổi chiều dòng điện.
+Lời giải: Dòng điện đặt song song ngược chiều đường sức từ thì góc $\alpha = 180^{\circ} \Rightarrow \sin\alpha = 0 \Rightarrow F = 0$ với mọi giá trị cường độ dòng điện $I$. **Chọn A**
+
+Câu 10. Trong từ trường đều, đặt một đoạn dây dẫn thẳng có dòng điện không đổi chạy qua hợp với đường sức từ một góc $\alpha$. Khi $\alpha = 90^{\circ}$ thì lực từ tác dụng lên đoạn dây có giá trị là $0,4\text{ }N$. Nếu thay đổi góc $\alpha$ nhỏ dần đến $0^{\circ}$, thì độ lớn lực từ tác dụng lên dây thay đổi như thế nào?
+*A. Lực cũng giảm dần đến 0.
+B. Lực tăng lên đến $0,8\text{ }N$.
+C. Lực không đổi.
+D. Lực giảm xuống 0,2 N.
+Lời giải: Ta có $F = BIl\sin\alpha$. Khi $\alpha$ giảm dần từ $90^{\circ}$ về $0^{\circ}$ thì $\sin\alpha$ giảm dần từ $1$ về $0$, do đó lực từ cũng giảm dần từ $0,4\text{~N}$ về $0$. **Chọn A**
+
+Câu 11. Một khung dây dẫn hình vuông cạnh $L$ nằm trong mặt phẳng tờ giấy. Trong khung dây có dòng điện không đổi với cường độ I chạy qua. Nếu trong vùng khung dây thiết lập một từ trường đều có đường sức vuông góc với pháp tuyến của khung dây thì tổng lực từ tác dụng lên khung dây có độ lớn bằng
+A. 2BIL.
+B. ${BIL}^{2}$.
+C. BIL.
+*D. 0.
+Lời giải: Tổng hợp lực từ tác dụng lên một khung dây dẫn phẳng, kín mang dòng điện đặt hoàn toàn trong từ trường đều luôn luôn bằng 0. **Chọn D**
+
+Câu 12. Chọn câu sai. Cảm ứng từ của từ trường
+A. là đại lượng vecto.
+B. đo bằng đơn vị tesla.
+C. đặc trưng cho độ mạnh yếu của từ trường.
+*D. là đại lượng vô hướng.
+Lời giải: Cảm ứng từ $\overrightarrow{B}$ là một đại lượng vectơ (có hướng, độ lớn và điểm đặt), không phải đại lượng vô hướng. **Chọn D**
+
+Câu 13. Phát biểu nào sau đây đúng? Trong từ trường, cảm ứng từ tại một điểm
+A. nằm theo hướng của lực từ.
+B. ngược hướng với đường sức từ.
+*C. nằm theo hướng của đường sức từ.
+D. ngược hướng với lực từ.
+Lời giải: Tại một điểm trong từ trường, vectơ cảm ứng từ $\overrightarrow{B}$ tiếp tuyến và cùng chiều với đường sức từ đi qua điểm đó. **Chọn C**
+
+Câu 14. Cảm ứng từ tại một điểm không có đặc điểm
+A. có hướng trùng với hướng từ trường tại điểm đó
+*B. có độ lớn phụ thuộc vào lực từ tác dụng lên đoạn dây dẫn có độ dài đủ nhỏ đặt tại điểm đang xét
+C. có đơn vị là Tesla (T)
+D. có chiều từ cực nam sang cực bắc của nam châm thử đặt tại điểm đang xét
+Lời giải: Cảm ứng từ $B$ là đại lượng đặc trưng riêng cho từ trường tại điểm đang xét; độ lớn của nó không phụ thuộc vào lực từ $F$ hay dòng điện thử. **Chọn B**
+
+Câu 15. Đoạn dây dẫn thẳng dài $l$ mang dòng điện I đặt trong từ trường đều có cảm ứng từ $B$ thì chịu lực từ $F$ tác dụng. Cảm ứng từ của từ trường này
+A. tỉ lệ thuận với $F$.
+B. tỉ lệ nghịch với $l$.
+C. tỉ lệ nghịch với I.
+*D. chỉ phụ thuộc vào bản chất của từ trường.
+Lời giải: Cảm ứng từ $B$ chỉ phụ thuộc vào bản chất và nguồn tạo ra từ trường, không phụ thuộc vào các yếu tố của dây dẫn thử ($I,l,F$). **Chọn D**
+
+Câu 16. Chọn câu sai? Cảm ứng từ tại một điểm trong từ trường
+A. đặc trưng cho từ trường về mặt tác dụng lực từ lên dòng điện đặt trong nó.
+B. là một đại lượng véctơ.
+C. được xác định bằng công thức $B = \frac{F}{I.l.sin\alpha}$.
+*D. có đơn vị là Wb.
+Lời giải: Đơn vị của cảm ứng từ trong hệ SI là Tesla ($\text{T}$), còn Vơbe ($\text{Wb}$) là đơn vị của từ thông. **Chọn D**
+
+Câu 17. Một tesla bằng
+A. $50\text{ }N.A^{- 1}.m^{- 1}$.
+B. 100 N. $A^{- 1}.m^{- 1}$.
+*C. $1\text{ }N.A^{- 1}.m^{- 1}$.
+D. $1000\text{ }N.A^{- 1}.m^{- 1}$.
+Lời giải: Từ công thức $B = \frac{F}{Il\sin\alpha} \Rightarrow 1\text{~T} = \frac{1\text{~N}}{\text{A.m}} = 1\text{~N}.\text{A}^{- 1}.\text{m}^{- 1}$. **Chọn C**
+
+Câu 18. Cảm ứng từ có đơn vị trong hệ SI là T (tesla). Đơn vị này được biểu diễn theo các đơn vị cơ bản trong hệ SI như thế nào?
+A. $\frac{kg}{m.A.s^{2}}$.
+B. $\frac{kg.m}{A.s^{2}}$.
+C. $\frac{1}{kg.A.s^{2}}$.
+*D. $\frac{kg}{A.s^{2}}$.
+Lời giải: Ta có $F = BIl \Rightarrow B = \frac{F}{I.l} = \frac{ma}{Il}$ suy ra đơn vị của $B$ là $\frac{\text{kg}.\text{m}/s^{2}}{\text{A}.\text{m}} = \text{kg}.\text{A}^{- 1}.\text{s}^{- 2}$. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Ở một mặt phẳng nằm ngang cố định trong một từ trường đều có các đường sức từ nằm ngang, đặt một đoạn dây dẫn thẳng có dòng điện không đổi sao cho chiều của dòng điện hợp với chiều của đường sức một góc $\alpha$. Khi thay đổi góc $\alpha$, đoạn dây vẫn nằm trong mặt phẳng cố định nói trên.
+a) Khi thay đổi góc $\alpha$ thì phương của lực từ tác dụng lên đoạn dây cũng thay đổi. (S)
+b) Khi đặt đoạn dây song song với các đường sức từ, không có lực từ tác dụng lên đoạn dây. (Đ)
+c) Lực từ tác dụng lên đoạn dây có phương vuông góc với cả đoạn dây và đường sức từ. (Đ)
+d) Lực từ tác dụng lên đoạn dây có độ lớn cực đại khi đoạn dây vuông góc với đường sức từ. (Đ)
+Lời giải: Lực từ tác dụng lên đoạn dây dẫn chiều dài $\mathcal{l}$ mang dòng điện $I$ đặt trong từ trường có $\overrightarrow{B}$ hợp với dây dẫn một góc $\alpha$ có
+• Điểm đặt tại trung điểm đoạn dây.
+• Phương vuông góc mặt phẳng chứa $\overrightarrow{B}$ và đoạn dây.
+• Chiều tuân theo quy tắc bàn tay trái.
+• Độ lớn: $F = BI\mathcal{l}\sin\alpha$
+a) Sai: . Vì $\overrightarrow{F} \perp \text{mp}(\overrightarrow{B}\mathcal{,l)}$ kể cả khi thay đổi góc $\alpha$.
+b) Đúng: . Đoạn dây song song với đường sức từ thì $\alpha = 0^{\circ}$ hoặc $\alpha = 180^{\circ}$ đều sẽ cho $\sin(\alpha) = 0 \Rightarrow F = 0$
+c) Đúng: $\overrightarrow{F} \perp \text{mp}(\overrightarrow{B}\mathcal{,l)}$
+d) Đúng: . Vì $\alpha = 90^{\circ} \rightarrow F_{\max} = BI\mathcal{l}$.
+
+Câu 2. Một thanh kim loại thẳng có khối lượng $m$, chiều dài $\mathcal{l}$ và có thể trượt không ma sát trên hai ray dẫn điện song song (tạo với mặt phẳng ngang góc $\theta$). Hệ thống được đặt trong từ trường đều có cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng lên trên tại nơi có gia tốc trọng trường là $g$ (hình vẽ). Bỏ qua từ trường Trái Đất. Trong thanh có dòng điện không đổi $I$. Thanh đứng yên.
+Hình: de/hinh/thaythanh-b15-h3.png
+a) Lực từ tác dụng lên thanh kim loại có phương nằm ngang. (Đ)
+b) Độ lớn của lực từ tác dụng lên thanh kim loại là $F = BI\mathcal{l}sin\theta$. (S)
+c) Điều kiện để thanh cân bằng là $BI\mathcal{l =}mgtan\theta$. (Đ)
+d) Nếu tăng cường độ dòng điện, thanh sẽ trượt xuống. (S)
+Lời giải: a) Đúng: Theo quy tắc bàn tay trái, vectơ lực từ $\overrightarrow{F}$ vuông góc với cảm ứng từ $\overrightarrow{B}$ thẳng đứng, do đó nó có phương nằm ngang.
+b) Sai: Góc giữa vectơ cảm ứng từ $\overrightarrow{B}$ (thẳng đứng) và vectơ chiều dài $\mathcal{l}$ của thanh mang dòng điện (nằm ngang) luôn là $90^{\circ}$, không phụ thuộc vào góc nghiêng $\theta$ của đường ray. Do đó độ lớn lực từ phải là $F = BI\mathcal{l}\sin\left( 90^{\circ} \right) = BI\mathcal{l}$.
+c) Đúng: Chiếu lực lên phương mặt phẳng nghiêng ⇒ $Fcos\theta = Psin\theta$ ⇒ $BI\mathcal{l =}mg\tan\theta$.
+d) Sai: Nếu tăng cường độ dòng điện $I$, độ lớn lực từ $F$ sẽ tăng lên. Lúc này thành phần lực đẩy lên $F_{x} = BI\mathcal{l}\cos\theta$ sẽ lớn hơn thành phần trọng lực kéo xuống $P_{x} = mg\sin\theta$. Thanh sẽ mất cân bằng và **trượt lên** trên thay vì trượt xuống.
+Hình: de/hinh/thaythanh-b15-h8.png
+
+Câu 3. Một nhóm học sinh tìm hiểu tương tác từ của hai dòng điện thẳng song song bằng các dụng cụ:
+- Ba thanh đồng đường kính 2 mm dài 25 cm;
+- Hai thanh đồng đường kính 0,5 mm dài 25 cm được kéo thật thẳng;
+- Nguồn điện không đổi 12 V.
+- Bảng nhựa, băng dính, dây nối.
+Thực hiện (như Hình a):
+Bước 1: Cố định hai thanh đồng (1), (2) đường kính 2 mm lên bảng nhựa cách điện bằng băng dính.
+Bước 2: Đặt hai thanh đồng đường kính 0,5 mm lên hai thanh đồng (1), (2) (khoảng cách giữa chúng không quá 1 cm).
+Bước 3: Sau đó nối hai thanh đồng (1) và (2) vào nguồn điện. (Lưu ý: Đây là hiện tượng đoản mạch nên chỉ đóng mạch, quan sát trong thời gian ngắn 1 đến 2 giây).
+Hình: de/hinh/thaythanh-b15-h4.png
+a) Tương tác giữa hai dòng điện (4), (5) là tương tác từ. (Đ)
+b) Từ trường do dòng điện (4) gây ra tại A có phương vuông góc mặt phẳng chứa các dây dẫn, chiều hướng vào trong mặt phẳng hình vẽ. (Đ)
+c) Lực từ do dòng điện (4) tác dụng lên dòng điện (5) làm cho dòng điện (5) bị đẩy ra. (S)
+d) Bố trí thí nghiệm như Hình $b.$ Lực từ tác dụng làm cho hai dòng điện (4) và (5) bị hút vào. (S)
+Lời giải: a) Đúng: 
+b) Đúng: . Dòng điện đi ra cực dương và đi vào cực âm ⇒ dòng điện qua thanh (4) từ trái sang phải. Áp dụng quy tắc nắm tay phải được đường sức từ tại A có phương vuông góc mặt phẳng chứa các dây dẫn, chiều hướng vào trong mặt phẳng hình vẽ
+c) Sai: . Áp dụng quy tắc bàn tay trái cho thanh (5) có dòng điện từ trái sang phải và đường sức từ hướng vào trong ⇒ lực từ hướng về phía thanh (4), tức bị hút vào
+d) Sai: Hình b thì hai dòng điện đi qua (4) và (5) ngược chiều nên đẩy nhau
+
+Câu 4. Hiện nay, tàu đệm từ là một trong những phương tiện di chuyển với tốc độ cao ở các quốc gia phát triển. Ơ loại tàu này, thân tàu được nâng lơ lừng phía trên đường ray bằng hệ thống các nam châm điện. Ngoài ra, trên thẩn tàu và dọc theo đường ray còn được gắn các nam châm điện khác đóng vai trò tăng tốc và giảm tốc cho tàu trong. quá trình chuyền động.
+Hình: de/hinh/thaythanh-b15-h5.png
+a) Tàu có thể chuyền động mà không tiếp xúc với đường ray nhờ lực điện giữa các nam châm điện. (S)
+b) Khi tàu đang chuyển động, nếu dòng điện qua các nam châm điện đột ngột mất đi thì tàu vẫn tiếp tục chuyển động thẳng đều nếu bỏ qua lực cản của không khí. (S)
+c) Giả sử tại một thời điểm nào đó, cực từ của các nam châm được mô tả như hình vẽ trên, khi đó lực từ tổng hợp tác dụng lên tàu đóng vai trò là lực đẩy. (Đ)
+d) Khi tàu đi vào ga và cần giảm tốc, chiều dòng điện qua cuộn dây của một số nam châm điện phải đổi ngược lại để tạo lực từ ngược chiều chuyển động của tàu. (Đ)
+Lời giải: a) Sai: Tàu có thể chuyền động mà không tiếp xúc với đường ray nhờ lực từ giữa các nam châm điện.
+b) Sai: . Khi dòng điện qua các nam châm điện bị ngắt, lực từ nâng tàu mất đi, tàu sẽ bị hạ xuống và tiếp xúc với đường ray. Khi đó xuất hiện lực ma sát, làm tàu chuyền động chậm dần.
+c) Đúng: Xét bộ ba nam châm liên tiếp nhau từ trái sang phải. Nam châm thứ nhất và thứ hai hút nhau, nam châm thứ hai và thứ ba đẩy nhau. Kết quả làm tàu bị đầy vể phía trước (chuyển động sang trái). Đều tương tự cũng xảy ra cho các bộ ba nam châm liên tiếp nhau còn lại. Do đó, lực từ lúc này đóng vai trò là lực đẩy.
+d) Đúng: . Khi tàu đi vào ga-và cần giảm tốc, phải tạo lực từ ngược chiều chuyền động. Khi đó, ta cần đảo chiều dòng điện trong một số cuộn dây để đổi chiều lực từ.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 3. Một dây dẫn thẳng, cứng, dài 20 cm, có khối lượng 50 g được giữ nằm yên theo phương ngang trong một từ trường có độ lớn cảm ứng từ là $0,49\text{ }T$ và có hướng nằm ngang, hợp với dây một góc $48^{\circ}$. Bỏ qua ảnh hưởng của từ trường Trái Đất lên đoạn dây. Lấy $g = 9,8\text{ }m/s^{2}$. Cường độ dòng điện không đổi chạy trong dây là bao nhiêu ampe để khi dây được thả ra thì nó vẫn nằm yên (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 6,73
+Lời giải: Trả lời ngắn: 6,73
+Hình: de/hinh/thaythanh-b15-h11.png
+
+Câu 4. Để một đoạn dây đồng dài 30 cm, có khối lượng bằng 50 gam nằm cân bằng trong một từ trường đều có độ lớn cảm ứng từ bằng $0,25\text{ }T$ thì cường độ dòng điện chạy qua dây dẫn là $I$. Lấy gia tốc rơi tự do bằng $10\text{ }m/s^{2}$. Hãy xác định giá trị nhỏ nhất của $I$ theo đơn vị ampe (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 6,7
+Lời giải: Trả lời ngắn: 6,7
+Hình: de/hinh/thaythanh-b15-h12.png
+Hình: de/hinh/thaythanh-b15-h6.png
+
+Câu 5. Đặt một khung dây dẫn hình vuông có độ dài một cạnh bằng 20 cm trong một từ trường đều có các đường sức từ song song với một cạnh của khung dây và có độ lớn cảm ứng từ bằng $0,45\text{ }T$. Thiết lập dòng điện chạy trong khung dây như hình vẽ và có cường độ bằng 4 A. Hãy tính theo đơn vị N.m độ lớn moment ngẫu lực từ tác dụng lên khung dây (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,07
+Lời giải: Trả lời ngắn: 0,07
+Hình: de/hinh/thaythanh-b15-h13.png
+
+Câu 6. Dùng một dây kim loại đồng chất gập thành ba cạnh của một hình chữ nhật có kích thước $MN = PQ = 20\text{ }cm,NP = 30\text{ }cm$. Biết khối lượng của khung là $m = 210gam$ và lấy gia tốc trọng trường $g = 10\text{ }m/s^{2}$. Khung được đặt trong từ trường đều có vectơ cảm ứng từ hướng thẳng đứng từ dưới lên trên. Thiết lập một dòng điện có cường độ $I = 2A$ chạy trong khung như hình vẽ thì khung bị lệch khỏi phương thẳng đứng một góc bằng $10^{\circ}$. Hãy xác định độ lớn cảm ứng từ $B$ theo đơn vị mili tesla (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b15-h7.png
+Đáp án: 441
+Lời giải: Gọi trọng lượng của mỗi thanh MN và PQ là $P_{1}$ và trọng lượng thanh NP là $P_{2}$
+và
+(với
+và
+)
+Quy tắc cân bằng momen lực đối với trục quay MQ
+Trả lời ngắn: 441
+Hình: de/hinh/thaythanh-b15-h14.png
+Hình: de/hinh/thaythanh-b15-h15.png
+Hình: de/hinh/thaythanh-b15-h16.png
+Hình: de/hinh/thaythanh-b15-h17.png
+Hình: de/hinh/thaythanh-b15-h18.png
+Hình: de/hinh/thaythanh-b15-h19.png
+Hình: de/hinh/thaythanh-b15-h20.png
+Hình: de/hinh/thaythanh-b15-h21.png
+Hình: de/hinh/thaythanh-b15-h22.png

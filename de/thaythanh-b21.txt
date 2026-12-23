@@ -1,0 +1,212 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B21
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Vào thế kỷ XIX đã chứng kiến cuộc tranh luận lớn giữa hai nhà bác học nổi tiếng là Thomas Edison và Nikolas Tesla về sự lựa chọn dòng một chiều không đổi (giải pháp của Thomas Edison) hay dòng điện xoay chiều (giải pháp của Nikolas Tesla) để truyền tải đi xa. Mỗi giải pháp có cái ưu cái nhược và ngày nay chúng ta đã chọn giải pháp của Nikolas Tesla. "Chìa khóa" cho việc chọn giải pháp đó là
+*A. máy biến áp.
+B. máy phát điện.
+C. pin lưu trữ.
+D. bộ phận chỉnh lưu.
+Lời giải: Dòng điện xoay chiều dễ dàng tăng hoặc giảm điện áp nhờ máy biến áp, giúp tăng điện áp lên rất cao trước khi truyền tải đi xa để giảm tối đa hao phí điện năng do tỏa nhiệt ($\Delta P = \frac{RP^{2}}{U^{2}}$), sau đó hạ áp xuống mức phù hợp tại nơi tiêu thụ. **Chọn A.**
+
+Câu 2. Bộ phận chính của máy biến áp gồm hai cuộn dây có số vòng dây khác nhau quấn trên một
+*A. lõi sắt (hay thép).
+B. lõi nhôm.
+C. thanh nam châm.
+D. thanh kim loại.
+Lời giải: Cấu tạo chính của máy biến áp gồm hai cuộn dây dẫn có số vòng dây khác nhau được quấn cách điện trên một lõi sắt (hoặc thép kĩ thuật điện) khép kín để dẫn từ tốt. **Chọn A**
+
+Câu 3. Chọn câu sai. Trong cấu tạo hoạt động của máy biến áp thì
+A. cuộn dây nối với tải tiêu thụ gọi là cuộn thứ cấp
+B. máy biến áp gồm 2 cuộn dây quấn trên cùng lõi sắt
+C. cuộn dây nối với nguồn xoay chiều gọi là cuộn sơ cấp
+*D. 2 cuộn dây của máy biến áp có cùng số vòng
+Lời giải: Để làm biến đổi điện áp ($U_{1} \neq U_{2}$), hai cuộn dây của máy biến áp phải có số vòng dây khác nhau ($N_{1} \neq N_{2}$). Nếu có cùng số vòng thì điện áp không đổi (không phải chức năng của máy biến áp thông thường). **Chọn D**
+
+Câu 4. Máy biến áp là thiết bị làm thay đổi điện áp của dòng điện xoay chiều. Máy được cấu tạo bởi hai cuộn dây dẫn (cuộn sơ cấp và cuộn thứ cấp) có số vòng khác nhau quấn trên cùng một lõi thép như hình vẽ. Khi nối hai đầu cuộn sơ cấp vào một điện áp xoay chiều sẽ gây ra sự biến thiên từ thông ở bên trong hai cuộn dây. Từ thông này đi qua cuộn sơ cấp và thứ cấp, trong cuộn thứ cấp sẽ xuất hiện suất điện động cảm ứng và làm biến đổi điện áp ban đầu. Nguyên lí hoạt động của máy biến áp là dựa vào
+Hình: de/hinh/thaythanh-b21-h1.png
+A. tác dụng lực từ của từ trường.
+*B. hiện tượng cảm ứng điện từ.
+C. sự phóng điện giữa các cuộn dây
+D. sự nhiễm điện của lõi thép.
+Lời giải: Sự biến thiên từ thông qua cuộn thứ cấp làm xuất hiện suất điện động cảm ứng ở cuộn thứ cấp, đây chính là nguyên lí của hiện tượng cảm ứng điện từ. **Chọn B**
+
+Câu 5. Lõi máy biến áp nóng lên khi hoạt động chủ yếu là do
+A. tác dụng nhiệt của dòng điện xoay chiều chạy trong cuộn dây sơ cấp.
+B. tác dụng nhiệt của dòng điện xoay chiều chạy từ cuộn sơ cấp làm nóng cuộn dây, tỏa nhiệt làm nóng lõi thép.
+*C. tác dụng nhiệt của dòng điện cảm ứng xuất hiện trong lõi thép khi có mặt từ thông biến thiên qua lõi thép.
+D. tác dụng nhiệt của dòng điện xoay chiều chạy trong cuộn thứ cấp nối với mạch ngoài.
+Lời giải: Khi máy biến áp hoạt động, từ thông qua lõi thép biến thiên liên tục làm xuất hiện dòng điện cảm ứng (dòng điện Fu-cô) bên trong khối lõi thép. Dòng điện này gây ra tác dụng nhiệt làm nóng lõi máy biến áp. **Chọn C**
+
+Câu 6. Lõi thép của máy biến áp không dùng thép đúc thành khối mà phải làm bằng cách ghép cách điện từ nhiều lá thép mỏng lại với nhau nhằm mục đích
+*A. giảm dòng điện Fu-cô, từ đó làm giảm hao phí do tỏa nhiệt của lõi thép khi máy hoạt động.
+B. tăng dòng điện Fu-cô, từ đó làm giảm hao phí do tỏa nhiệt của lõi thép khi máy hoạt động.
+C. giảm khối lượng, từ đó làm giảm hao phí do tỏa nhiệt của lõi thép khi máy hoạt động.
+D. tăng khối lượng, từ đó làm giảm hao phí do tỏa nhiệt của lõi thép khi máy hoạt động.
+Lời giải: Việc ghép nhiều lá thép kĩ thuật điện mỏng sơn cách điện với nhau giúp tăng điện trở đối với dòng điện xoáy (dòng Fu-cô), làm giảm cường độ dòng điện Fu-cô và giảm hao phí điện năng do tỏa nhiệt. **Chọn A**
+
+Câu 7. Trong một máy tăng áp đang hoạt động ở chế độ không tải, mọi đường sức từ của từ trường do cuộn sơ cấp sinh ra đều đi qua cuộn thứ cấp. So sánh đúng giữa từ thông qua 1 vòng của cuộn sơ cấp $\Phi_{\text{sc}}$ và từ thông qua 1 vòng của cuộn thứ cấp $\Phi_{\text{tc}}$
+A. $\Phi_{\text{sc}} < \Phi_{\text{tc}}$
+*B. $\Phi_{\text{sc}} = \Phi_{\text{tc}}$
+C. $\Phi_{\text{sc}} \leq \Phi_{\text{tc}}$
+D. $\Phi_{\text{sc}} \geq \Phi_{\text{tc}}$
+Lời giải: Vì mọi đường sức từ do cuộn sơ cấp sinh ra đều đi qua cuộn thứ cấp (không có từ thông rò) và tiết diện lõi từ là chung nên từ thông gửi qua mỗi vòng dây của cuộn sơ cấp và cuộn thứ cấp là bằng nhau: $\Phi_{\text{sc}} = \Phi_{\text{tc}}$. **Chọn B**
+
+Câu 8. Đặt vào hai đầu cuộn sơ cấp của một máy biến áp một điện áp xoay chiều, khi đó điện áp xuất hiện ở hai đầu cuộn thứ cấp là
+A. điện áp không đổi.
+*B. điện áp xoay chiều.
+C. điện áp một chiều có độ lớn thay đổi.
+D. Cả $B$ và $C$ đều đúng.
+Lời giải: Điện áp xoay chiều ở cuộn sơ cấp sinh ra từ thông biến thiên điều hòa trong lõi thép, do đó làm xuất hiện ở hai đầu cuộn thứ cấp một điện áp xoay chiều có cùng tần số. **Chọn B.**
+
+Câu 9. Một máy tăng áp có cuộn thứ cấp mắc với điện trở thuần, cuộn sơ cấp mắc vào nguồn điện xoay chiều. Tần số dòng điện trong cuộn thứ cấp
+A. luôn lớn hơn tần số dòng điện trong cuộn sơ cấp.
+B. luôn nhỏ hơn tần số dòng điện trong cuộn sơ cấp.
+*C. bằng tần số dòng điện trong cuộn sơ cấp.
+D. có thể nhỏ hơn hoặc lớn hơn tần số dòng điện trong cuộn sơ cấp.
+Lời giải: Máy biến áp chỉ làm biến đổi giá trị hiệu dụng (và biên độ) của điện áp, cường độ dòng điện xoay chiều chứ không làm thay đổi tần số của dòng điện. **Chọn C**
+
+Câu 10. Một dao động kí điện tử hai chùm tia được nối với hai đầu cuộn sơ cấp và hai đầu cuộn thứ cấp của một máy biến áp thì thu được kết quả như hình vẽ bên. Biết đồ thị cao là tín hiệu điện áp giữa hai đầu cuộn thứ cấp và đồ thị thấp là tín hiệu điện áp ở hai đầu cuộn sơ cấp. Kết luận nào sau đây là đúng?
+Hình: de/hinh/thaythanh-b21-h2.png
+A. Điện áp giữa hai đầu cuộn sơ cấp và thứ cấp lệch pha nhau một góc.
+*B. Máy biến áp là máy tăng áp.
+C. Tần số dòng điện qua cuộn sơ cấp lớn hơn tần số dòng điện qua cuộn thứ cấp.
+D. Giá trị hiệu dụng của cuộn sơ cấp và thứ cấp đều thay đổi theo thời gian
+Lời giải: Đồ thị của điện áp thứ cấp cao hơn đồ thị của điện áp sơ cấp $\Rightarrow$ biên độ (và giá trị hiệu dụng) của điện áp thứ cấp lớn hơn điện áp sơ cấp ($U_{2} > U_{1}$). Do đó, máy biến áp này là máy tăng áp
+**Chọn B**
+
+Câu 11. Khảo sát thực nghiệm một máy biến áp có cuộn sơ cấp A và cuộn thứ cấp B. Cuộn A được nối với mạng điện xoay chiều có điện áp hiệu dụng không đổi. Cuộn B gồm các vòng dây quấn cùng chiều, một số điểm trên B được nối ra các chốt m, n, p, q (như hình bên). Số chỉ của vôn kế V có giá trị nhỏ nhất khi khóa K ở chốt nào sau đây?
+Hình: de/hinh/thaythanh-b21-h3.png
+A. Chốt m
+*B. Chốt q
+C. Chốt p
+D. Chốt n
+Lời giải: Chốt q thì cuộn thứ cấp ít vòng dây nhất. **Chọn B**
+
+Câu 12. Điện năng truyền tải đi xa thường bị tiêu hao, chủ yếu do tỏa nhiệt trên đường dây. Gọi R là điện trở đường dây, P là công suất điện được truyền đi, U là điện áp tại nơi phát (điện áp và cường độ dòng điện luôn cùng pha) thì công suất tỏa nhiệt trên dây là
+A. $\Delta P = R\frac{U^{2}}{P^{2}}$.
+*B. $\Delta P = R\frac{P^{2}}{U^{2}}$.
+C. $\Delta P = \frac{R^{2}P}{U^{2}}$.
+D. $\Delta P = \frac{R^{2}U^{2}}{P}$.
+Lời giải: Công suất truyền đi là $P = UI\cos\varphi = UI$ (do $u$ và $i$ cùng pha nên $\cos\varphi = 1$) $\Rightarrow I = \frac{P}{U}$. Công suất tỏa nhiệt hao phí trên đường dây có điện trở $R$ là: $\Delta P = RI^{2} = R\frac{P^{2}}{U^{2}}$. **Chọn B**
+
+Câu 13. Trong quá trình truyền tải điện năng đi xa từ nhà máy phát điện đến nơi tiêu thụ, để giảm công suất hao phí do tỏa nhiệt trên đường dây truyền tải thì người ta thường sử dụng biện pháp nào sau đây?
+*A. Tăng điện áp hiệu dụng ở nơi truyền đi.
+B. Giảm tiết diện dây truyền tải.
+C. Tăng chiều dài dây truyền tải.
+D. Giảm điện áp hiệu dụng ở nơi truyền đi.
+Lời giải: Từ công thức $\Delta P = \frac{RP^{2}}{U^{2}}$, khi tăng điện áp hiệu dụng $U$ ở nơi truyền đi lên $n$ lần thì công suất hao phí $\Delta P$ sẽ giảm đi $n^{2}$ lần. Đây là biện pháp hiệu quả và kinh tế nhất. **Chọn A**
+
+Câu 14. Tại sao biện pháp giảm điện trở của đường dây tải điện lại gây tốn kém?
+*A. Giảm R của dây tải điện thì phải tăng tiết diện dây dẫn tức là phải dùng dây có kích thước lớn dẫn đến trụ cột chống đỡ dây cũng phải lớn nên gây tốn kém
+B. Giảm R của dây tải điện thì phải giảm tiết diện dây dẫn tức là phải dùng dây có kích thước lớn dẫn đến trụ cột chống đỡ dây cũng phải lớn nên gây tốn kém
+C. Giảm R của dây tải điện thì phải tăng tiết diện dây dẫn tức là phải dùng dây có kích thước nhỏ dẫn đến trụ cột chống đỡ dây cũng phải lớn nên gây tốn kém
+D. Giảm R của dây tải điện thì phải giảm tiết diện dây dẫn tức là phải dùng dây có kích thước nhỏ dẫn đến trụ cột chống đỡ dây cũng phải nhỏ nên gây tốn kém
+Lời giải: Ta có $R = \rho\frac{\mathcal{l}}{S}$. Với khoảng cách truyền tải $\mathcal{l}$ cố định và vật liệu làm dây xác định ($\rho$ không đổi), muốn giảm $R$ thì phải tăng tiết diện $S$ của dây dẫn. Dây dẫn to hơn sẽ tốn nhiều kim loại hơn, nặng hơn nên đòi hỏi hệ thống cột điện, móng trụ phải xây dựng lớn và kiên cố hơn, gây tốn kém chi phí. **Chọn A.**
+
+Câu 15. Ứng dụng nào dưới đây không phải của máy biến áp?
+A. Giảm hao phí trong truyền tải điện năng.
+B. Nấu chảy kim loại.
+*C. Khuếch đại công suất.
+D. Hàn điện.
+Lời giải: Máy biến áp không làm tăng công suất điện (thực tế công suất đầu ra luôn nhỏ hơn hoặc bằng công suất đầu vào theo định luật bảo toàn năng lượng), nên không có chức năng khuếch đại công suất. Các ứng dụng như truyền tải điện năng, nấu chảy kim loại (lò cảm ứng), hàn điện đều sử dụng máy biến áp. **Chọn C**
+
+Câu 16. Chọn nhận định sai khi nói về vai trò của máy biến áp trong truyền tải điện năng.
+*A. Máy biến áp có vai trò quan trọng trong chuyển đổi dòng một chiều thành dòng xoay chiều giúp dòng điện xoay chiều được sử dụng rộng rãi hiện nay.
+B. Máy biến áp có vai trò lớn trong truyền tải điện năng đi xa, giúp giảm hao phí trên đường truyền.
+C. Máy biến áp có vai trò quan trọng trong truyền tải dòng điện xoay chiều giúp tăng điện áp trước khi truyền và giảm điện áp ở nơi sử dụng.
+D. Máy biến áp có vai trò lớn trong việc giảm chi phí truyền tải điện năng từ nhà máy đến nơi sử dụng.
+Lời giải: Máy biến áp chỉ hoạt động với dòng điện xoay chiều (hoặc dòng biến thiên) và chỉ làm thay đổi điện áp xoay chiều chứ **không** có chức năng chuyển đổi dòng điện một chiều thành dòng điện xoay chiều (thiết bị làm việc đó gọi là bộ nghịch lưu / inverter). **Chọn A**
+
+Câu 17. Khi truyền tải điện năng, ở nơi truyền đi người ta cần lắp
+*A. Biến thế tăng điện áp
+B. Biến thế giảm điện áp
+C. Biến thế ổn áp
+D. Cả biến thế tăng áp và biến thế hạ áp.
+Lời giải: Tại nhà máy phát điện (nơi truyền đi), người ta lắp máy biến thế tăng áp để nâng điện áp lên rất cao trước khi đưa lên đường dây truyền tải nhằm giảm hao phí điện năng. **Chọn A**
+
+Câu 18. Trong quá trình truyền tải điện năng đi xa, khi chuyển điện áp từ đường truyền cao áp xuống điện áp dân dụng thì cần phải dùng máy biến thế loại nào?
+A. Máy giữ cho điện áp của dòng điện ổn định.
+*B. Máy biến thế hạ áp.
+C. Cả máy biến thế tăng áp và máy biến thế hạ áp.
+D. Máy biến thế tăng áp.
+Lời giải: Điện áp trên đường dây truyền tải rất cao (hàng chục đến hàng trăm kV), trong khi điện áp dân dụng chỉ là $220\text{~V}$. Do đó tại nơi tiêu thụ phải dùng máy biến thế hạ áp để giảm điện áp xuống mức phù hợp. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Máy biến áp là thiết bị quan trọng trong hệ thống điện và các thiết bị điện tử dân dụng.
+a) Máy có chức năng biến đổi giá trị hiệu dụng của điện áp xoay chiều thông qua hiện tượng cảm ứng điện từ. (Đ)
+b) Để nâng cao hiệu suất của máy biến áp, phần lõi thép thường được chế tạo từ vật liệu có điện trở suất nhỏ nhằm tối ưu hóa khả năng dẫn điện, từ đó giảm thiểu hao phí năng lượng trong lõi. (S)
+c) Bộ sạc điện thoại di động thường bao gồm mạch hạ áp và mạch chỉnh lưu để biến đổi dòng điện xoay chiều thành dòng điện một chiều có điện áp phù hợp. (Đ)
+d) Trong quá trình truyền tải điện năng đi xa, người ta thường sử dụng máy hạ áp ở đầu nguồn nhằm giảm hao phí tỏa nhiệt trên đường dây truyền tải. (S)
+Lời giải: a) Đúng: Máy biến áp dùng hiện tượng cảm ứng điện từ để biến đổi giá trị hiệu dụng của điện áp xoay chiều.
+b) Sai: Để nâng cao hiệu suất, lõi thép của máy biến áp thường được ghép bằng các lá thép mỏng cách điện hoặc dùng vật liệu có điện trở suất lớn để giảm dòng điện Fu-cô. Không phải dùng vật liệu có điện trở suất nhỏ.
+c) Đúng: Bộ sạc điện thoại cần biến đổi điện áp xoay chiều của mạng điện thành điện áp một chiều phù hợp. Vì vậy thường có mạch hạ áp và mạch chỉnh lưu.
+d) Sai: Khi truyền tải điện năng đi xa, để giảm hao phí tỏa nhiệt trên đường dây, người ta tăng điện áp ở đầu nguồn để giảm cường độ dòng điện truyền tải. Vì vậy đầu nguồn dùng máy tăng áp, không phải máy hạ áp.
+
+Câu 2. Hình vẽ bên là sơ đồ cấu tạo của ba loại máy biến áp do một bạn học sinh tự chế.
+Hình: de/hinh/thaythanh-b21-h5.png
+a) Máy biến thế chữ $O$ hoạt động hiệu quả hơn máy biến thế chữ $I$ và chữ $U$. (Đ)
+b) Máy biến thế chữ $I$ không hoạt động. (S)
+c) Máy biến thế chữ U không hoạt động. (S)
+d) Cả ba máy biến thế đều hoạt động. (Đ)
+Lời giải: a) Đúng: Lõi từ khép kín tốt hơn, giảm tổn thất từ thông
+b) Sai: . Máy biến thế chữ $I$ vẫn có thể hoạt động.
+c) Sai: Máy biến thế chữ U vẫn có thể hoạt động.
+d) Đúng: 
+
+Câu 3. Máy hàn điện hoạt động theo nguyên tắc biến áp, còn gọi máy biến thế hàn. Máy biến áp này
+a) là máy hạ áp. (Đ)
+b) có tiết diện của dây dẫn ở cuộn sơ cấp lớn hơn so với cuộn thứ cấp. (S)
+c) có cuộn sơ cấp nhiều vòng dây hơn so với cuộn thứ cấp. (Đ)
+d) có thể sử dụng điện không đổi. (S)
+Lời giải: a) Đúng: Để tạo hồ quang hàn sinh nhiệt lượng rất lớn làm nóng chảy kim loại, mạch hàn cần cường độ dòng điện rất lớn ($I_{2}$ lớn). Vì $I_{2}$ lớn nên điện áp ở cuộn thứ cấp phải được hạ xuống mức an toàn và thích hợp (thường chỉ khoảng $40 - 70\text{~V}$), do đó máy biến thế hàn là **máy hạ áp** ($U_{2} < U_{1}$).
+b) Sai: Vì là máy hạ áp nên dòng điện ở cuộn thứ cấp lớn hơn rất nhiều so với cuộn sơ cấp ($I_{2} \gg I_{1}$). Để dây không bị quá nhiệt khi dòng điện chạy qua, dây dẫn ở **cuộn thứ cấp phải có tiết diện lớn hơn cuộn sơ cấp**.
+c) Đúng: Đối với máy biến áp lý tưởng: $\frac{U_{1}}{U_{2}} = \frac{N_{1}}{N_{2}}$. Vì đây là máy hạ áp ($U_{1} > U_{2}$) nên số vòng dây cuộn sơ cấp phải lớn hơn số vòng dây cuộn thứ cấp ($N_{1} > N_{2}$).
+d) Sai: Máy biến áp hàn hoạt động dựa trên hiện tượng cảm ứng điện từ, nên chỉ làm việc với dòng điện xoay chiều (hoặc dòng điện biến thiên), **không thể sử dụng dòng điện không đổi**.
+
+Câu 4. Sạc không dây hoạt động dựa trên hiện tượng cảm ứng điện từ như máy biến áp. Kết nối được thực hiện giữa hai cuộn cảm: dòng điện xoay chiều qua cuộn sơ cấp biến thiên sẽ sinh ra suất điện động cảm ứng trong cuộn thứ cấp để sạc pin điện thoại.
+Hình: de/hinh/thaythanh-b21-h6.png
+a) Cuộn dây trong sạc không dây (cuộn sơ cấp) được nối với dòng điện xoay chiều để tạo ra từ trường cảm ứng. (Đ)
+b) Từ trường cảm ứng tại cuộn sơ cấp và cuộn thứ cấp có cùng tần số. (Đ)
+c) Sạc không dây có thể sử dụng nguồn điện một chiều được chuyển đổi qua mạch dao động để tạo ra từ trường biến thiên. (Đ)
+d) Sạc không dây có thể hoạt động ngay cả khi điện thoại và sạc không tiếp xúc trực tiếp. (Đ)
+Lời giải: a) Đúng: Dòng điện xoay chiều chạy qua cuộn sơ cấp (đế sạc) sẽ sinh ra một từ trường biến thiên theo thời gian trong không gian xung quanh, từ đó gây ra hiện tượng cảm ứng điện từ ở cuộn dây thứ cấp.
+b) Đúng: Từ trường biến thiên trong không gian do dòng xoay chiều ở cuộn sơ cấp sinh ra có tần số bằng tần số của dòng điện sơ cấp. Khi từ thông này xuyên qua cuộn thứ cấp, suất điện động cảm ứng sinh ra cũng biến thiên cùng tần số đó.
+c) Đúng: Các đế sạc không dây thường lấy nguồn điện một chiều (DC) từ củ sạc USB (như $5\text{~V}$, $9\text{~V}$), sau đó dùng mạch dao động/nghịch lưu tần số cao để chuyển đổi thành dòng điện xoay chiều cao tần cấp cho cuộn sơ cấp, tạo ra từ trường biến thiên.
+d) Đúng: Bản chất của sạc không dây là truyền năng lượng qua từ trường biến thiên trong không gian. Do đó, điện thoại và đế sạc không cần tiếp xúc kim loại trực tiếp (vẫn sạc được qua ốp lưng hoặc cách một khoảng nhỏ vài milimét trong phạm vi liên kết từ).
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Cho một máy biến áp lí tưởng có số vòng dây cuộn sơ cấp và thứ cấp lần lượt là 200 vòng và 500 vòng. Đặt vào hai đầu cuộn sơ cấp một điện áp xoay chiều có giá trị hiệu dụng bằng 220 V thì điện áp xoay chiều ở cuộn thứ cấp có giá trị cực đại bằng bao nhiêu Vôn? (làm tròn kết quả đến chữ số hàng đơn vị)
+Đáp án: 778
+Lời giải: Trả lời ngắn: 778
+Hình: de/hinh/thaythanh-b21-h7.png
+Hình: de/hinh/thaythanh-b21-h8.png
+
+Câu 2. Cho một máy biến áp lí tưởng. Khi đặt vào hai đầu sơ cấp điện áp xoay chiều có giá trị hiệu dụng 200 V thì điện áp hiệu dụng hai đầu thứ cấp để hở là 300 V. Khi quấn thêm 30 vòng bên cuộn thứ cấp và vẫn giữ điện áp không đổi bên sơ cấp thì điện áp hiệu dụng bên thứ cấp để hở là 330 V. Số vòng dây cuộn sơ cấp bằng bao nhiêu vòng?
+Đáp án: 200
+Lời giải: Trả lời ngắn: 200
+Hình: de/hinh/thaythanh-b21-h9.png
+
+Câu 3. Một công suất điện xoay chiều một pha 20 kW được truyền đi bằng dây dẫn có tổng điện trở R. Coi dòng điện và điện áp luôn cùng pha. Khi điện áp hiệu dụng ở đầu đường dây truyền đi là 20 kV thì công suất tổn thất năng lượng điện trên đường dây là 20 W. Giá trị R bằng bao nhiêu ôm?
+Đáp án: 20
+Lời giải: Trả lời ngắn: 20
+Hình: de/hinh/thaythanh-b21-h10.png
+Hình: de/hinh/thaythanh-b21-h11.png
+
+Câu 4. Một công suất điện xoay chiều một pha 20 kW được truyền đi bằng dây dẫn có tổng điện trở $10\Omega$. Coi dòng điện và điện áp luôn cùng pha. Khi điện áp hiệu dụng ở đầu đường dây truyền đi là 5 kV thì công suất tổn thất năng lượng điện trên đường dây là bao nhiêu W?
+Đáp án: 160
+Lời giải: Trả lời ngắn: 160
+Hình: de/hinh/thaythanh-b21-h12.png
+Hình: de/hinh/thaythanh-b21-h13.png
+
+Câu 5. Truyền một công suất 100 kW từ một trạm phát điện đến nơi tiêu thụ bằng đường dây một pha. Hiệu số chỉ của công tơ điện ở trạm phát và ở nơi tiêu thụ sau 12 h chênh lệch nhau 180 kWh. Hiệu suất truyền tải điện năng là bao nhiêu %?
+Đáp án: 85
+Lời giải: Trả lời ngắn: 85
+Hình: de/hinh/thaythanh-b21-h14.png
+Hình: de/hinh/thaythanh-b21-h15.png
+Hình: de/hinh/thaythanh-b21-h16.png
+
+Câu 6. Cho một máy biến áp lí tưởng gồm 1 cuộn sơ cấp được nối với nguồn điện xoay chiều có giá trị hiệu dụng không đổi U thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là $U_{2} = 120\text{ }V$. Khi tăng số vòng dây của cuộn thứ cấp thêm $n$ vòng thì điện áp hiệu dụng hai đầu cuộn thứ cấp để hở là $2U_{3}$. Khi tiếp tục giảm số vòng dây cuộn thứ cấp đi $2n$ vòng thì điện áp hiệu dụng hai đầu cuộn thứ cấp để hở là $U_{3}$. Khi tiếp tục tăng số vòng dây của cuộn thứ cấp thêm $3n$ thì điện áp hai đầu cuộn thứ cấp để hở bằng bao nhiêu Vôn?
+Đáp án: 200
+Lời giải: Trả lời ngắn: 200
+Hình: de/hinh/thaythanh-b21-h17.png
