@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Động cơ điện một chiều – tách lớp từng bộ phận (3D) | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D động cơ điện một chiều: kéo thanh tách lớp để xem nam châm, khung dây, cổ góp, chổi quét, nguồn điện; đóng điện, đổi chiều dòng điện hoặc đổi cực nam châm để thấy lực từ F = NBIL và chiều quay thay đổi (Vật lí 12, Bài 15). Có nút xem 2D. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Động cơ điện một chiều – tách lớp từng bộ phận (3D)</span><span class="en">DC electric motor – exploded view (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 15: Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ (ứng dụng: động cơ điện)</span><span class="en dong">Physics 12 – Lesson 15: Magnetic force on a current-carrying wire. Magnetic flux density (application: electric motors)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hình 3D động cơ điện một chiều: hai cực nam châm trên dưới, khung dây đồng quay quanh trục, cổ góp hai nửa vành khuyên, hai chổi quét nối với nguồn điện"></canvas>
+      </div>
+      <div class="hop">
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="ket-qua" id="kq"><span class="vi">Kéo hình để xoay. Kéo thanh Tách lớp để xem từng bộ phận, rồi bấm Đóng điện.</span><span class="en">Drag the picture to turn it. Move the Explode slider to see each part, then press Switch on.</span></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="tach"><span><span class="vi">Tách lớp các bộ phận</span><span class="en">Explode the parts</span></span><output id="tach-ra">0 %</output></label>
+          <input type="range" id="tach" min="0" max="1" step="0.05" value="0">
+        </div>
+        <div class="dk-dong">
+          <label for="I"><span><span class="vi">Cường độ dòng điện</span><span class="en">Current</span>, I</span><output id="I-ra">2,0 A</output></label>
+          <input type="range" id="I" min="0" max="4" step="0.2" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="N"><span><span class="vi">Số vòng dây của khung</span><span class="en">Turns on the coil</span>, N</span><output id="N-ra">50 vòng</output></label>
+          <input type="range" id="N" min="10" max="100" step="10" value="50">
+        </div>
+        <div class="dk-dong">
+          <label for="B"><span><span class="vi">Cảm ứng từ</span><span class="en">Magnetic flux density</span>, B</span><output id="B-ra">0,30 T</output></label>
+          <input type="range" id="B" min="0.05" max="0.5" step="0.05" value="0.3">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="dd" checked> <span class="vi">Hiện chiều dòng điện (vàng)</span><span class="en">Show current direction (yellow)</span></label>
+        <label class="dk-chon"><input type="checkbox" id="luc" checked> <span class="vi">Hiện lực từ lên hai cạnh khung (xanh lá)</span><span class="en">Show magnetic forces on the two sides (green)</span></label>
+        <label class="dk-chon"><input type="checkbox" id="ds" checked> <span class="vi">Hiện đường sức từ</span><span class="en">Show field lines</span></label>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="1">1×</option><option value="0.25">0,25×</option><option value="0.1" selected>0,1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="bat"><span class="vi">Đóng điện</span><span class="en">Switch on</span></button>
+          <button type="button" class="nut nut--phu" id="doiI"><span class="vi">Đổi chiều dòng điện</span><span class="en">Reverse the current</span></button>
+          <button type="button" class="nut nut--phu" id="doiB"><span class="vi">Đổi cực nam châm</span><span class="en">Swap the magnet poles</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận ra các bộ phận chính của động cơ điện một chiều; giải thích vì sao khung dây quay bằng lực từ F = NBIL và quy tắc bàn tay trái; thấy vai trò của cổ góp.</span><span class="en dong">Identify the main parts of a DC motor; explain why the coil turns using the magnetic force F = NBIL and the left-hand rule; see what the commutator does.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Kéo thanh Tách lớp lên 100 %. Kể tên từng bộ phận và nói mỗi bộ phận làm gì.</span><span class="en dong">Move the Explode slider to 100 %. Name each part and say what it does.</span></li>
+          <li><span class="vi">Đưa thanh về 0 %, bấm Đóng điện. Dùng quy tắc bàn tay trái kiểm tra chiều lực từ (mũi tên xanh lá) trên hai cạnh khung.</span><span class="en dong">Move the slider back to 0 % and press Switch on. Use the left-hand rule to check the forces (green arrows) on the two sides.</span></li>
+          <li><span class="vi">Tăng gấp đôi I, rồi N, rồi B. Mỗi lần ghi lực từ F và tốc độ quay.</span><span class="en dong">Double I, then N, then B. Each time record the force F and the speed.</span></li>
+          <li><span class="vi">Bấm Đổi chiều dòng điện, rồi Đổi cực nam châm. Quan sát chiều quay.</span><span class="en dong">Press Reverse the current, then Swap the magnet poles. Watch the direction of rotation.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khi mặt khung vuông góc với đường sức từ, mômen lực bằng bao nhiêu? Vì sao khung vẫn quay qua vị trí đó?</span><span class="en dong">What is the torque when the plane of the coil is perpendicular to the field lines? Why does the coil still turn past this position?</span></li>
+          <li><span class="vi">Nếu không có cổ góp, khung dây sẽ chuyển động thế nào?</span><span class="en dong">How would the coil move without the commutator?</span></li>
+          <li><span class="vi">Đổi đồng thời chiều dòng điện và hai cực nam châm thì chiều quay thế nào? Giải thích.</span><span class="en dong">What happens to the direction of rotation if you reverse the current and swap the poles together? Explain.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, không chép mã hay hình từ trang khác. Khung dây dài L = 10 cm, rộng 8 cm, đặt trong từ trường đều B. Lực từ lên mỗi cạnh dài F = NBIL; mômen M = NBIL·w·|cos θ| nhờ cổ góp đảo chiều dòng mỗi nửa vòng; quay theo J·dω/dt = M − cω với J = 2·10⁻⁴ kg·m², c = 4·10⁻³ N·m·s, nên số liệu tốc độ quay chỉ để so sánh.</span><span class="en dong">Simulation written for Góc Lý - Tin, with no code or images copied from other sites. The coil is L = 10 cm long and 8 cm wide in a uniform field B. Force on each long side F = NBIL; torque M = NBIL·w·|cos θ| because the commutator reverses the current every half turn; rotation follows J·dω/dt = M − cω with J = 2·10⁻⁴ kg·m² and c = 4·10⁻³ N·m·s, so the speeds are for comparison only.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-dong-co-dien.js?v=1"></script>
+</body>
+</html>
