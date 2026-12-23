@@ -1,0 +1,217 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A19
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Chất rắn nào sau đây là chất rắn vô định hình?
+A. Bông tuyết.
+B. Vàng.
+*C. Thủy tinh.
+D. Muối ăn.
+Lời giải: Chất rắn vô định hình là chất rắn không có cấu trúc tinh thể, do đó không có dạng hình học xác định và không có nhiệt độ nóng chảy xác định (khi bị nung nóng thì mềm dần rồi chuyển sang thể lỏng). Các ví dụ tiêu biểu gồm: thủy tinh, nhựa đường, cao su, hắc ín. Bông tuyết, vàng và muối ăn ($NaCl$) là các chất rắn kết tinh có cấu trúc mạng tinh thể xác định. **Chọn C**
+
+Câu 2. Vật ở thể nào thì có thể tích riêng nhưng không có hình dạng riêng?
+A. Thể khí.
+B. Thể rắn.
+C. Thể lỏng và thể khí.
+*D. Thể lỏng.
+Lời giải: Vật ở thể lỏng có thể tích riêng xác định nhưng không có hình dạng riêng (mang hình dạng của phần bình chứa nó). Vật ở thể rắn có cả thể tích và hình dạng riêng xác định. Vật ở thể khí không có thể tích riêng và không có hình dạng riêng xác định. **Chọn D**
+
+Câu 3. Đại lượng nào sau đây là đại lượng vectơ?
+A. Suất điện động cảm ứng.
+B. Cường độ dòng điện.
+*C. Cảm ứng từ.
+D. Từ thông.
+Lời giải: Cảm ứng từ $\overrightarrow{B}$ là một đại lượng vectơ đặc trưng cho từ trường về mặt tác dụng lực từ lên dòng điện hoặc hạt mang điện đặt trong nó. Suất điện động cảm ứng, cường độ dòng điện và từ thông là các đại lượng vô hướng (đại số). **Chọn C**
+
+Câu 4. Trong mô hình khí lí tưởng, giữa hai va chạm liên tiếp, phân tử khí chuyển động
+A. thẳng chậm dần đều.
+*B. thẳng đều.
+C. tròn đều.
+D. thẳng nhanh dần đều.
+Lời giải: Trong mô hình khí lí tưởng: các phân tử được coi là chất điểm và chỉ tương tác khi va chạm. Giữa hai va chạm liên tiếp, các phân tử không chịu tác dụng của lực tương tác phân tử nên theo định luật I Newton, chúng chuyển động thẳng đều. **Chọn B**
+
+Câu 5. Độ lớn của suất điện động cảm ứng trong một mạch kín tỉ lệ thuận với
+A. từ thông qua mạch kín.
+B. cường độ dòng điện cảm ứng qua mạch kín.
+*C. tốc độ biến thiên của từ thông qua mạch kín.
+D. khoảng thời gian từ thông qua mạch kín.
+Lời giải: Theo định luật Faraday về cảm ứng điện từ: $|e_{c}| = |\frac{\Delta\Phi}{\Delta t}|$. Độ lớn của suất điện động cảm ứng xuất hiện trong mạch kín tỉ lệ thuận với tốc độ biến thiên của từ thông qua mạch kín đó.
+**Chọn C**
+
+Câu 6. Cho $N_{A}$ là hằng số Avogadro. Một khối khí có khối lượng mol $M$ và khối lượng riêng $\rho$ thì có mật độ phân tử khí là
+A. $\frac{N_{A}}{\rho}$.
+B. $\frac{N_{A}}{M}$.
+*C. $\frac{\rho N_{A}}{M}$.
+D. $\frac{N_{A}}{M\rho}$.
+Lời giải: Xét một khối khí có thể tích $V$ và khối lượng $m = \rho V$. Số mol khí là $n = \frac{m}{M} = \frac{\rho V}{M}$. Số phân tử khí chứa trong khối khí là $N = nN_{A} = \frac{\rho V}{M}N_{A}$. Mật độ phân tử khí (số phân tử trên một đơn vị thể tích) là: $n_{0} = \frac{N}{V} = \frac{\rho N_{A}}{M}$. **Chọn C**
+
+Câu 7. Định luật Lenz về chiều của dòng điện cảm ứng trong một mạch kín thực chất là một hệ quả trực tiếp bắt nguồn từ
+A. định luật bảo toàn điện tích trong một hệ kín cô lập.
+B. định luật vạn vật hấp dẫn của Newton về tương tác khối lượng.
+*C. định luật bảo toàn và chuyển hóa năng lượng.
+D. nguyên lí tương đối cổ điển Galilei trong các hệ quy chiếu quán tính.
+Lời giải: Định luật Lenz khẳng định dòng điện cảm ứng xuất hiện có chiều sao cho từ trường do nó sinh ra có tác dụng chống lại sự biến thiên của từ thông sinh ra nó. Để làm biến thiên từ thông (như dịch chuyển nam châm lại gần ống dây), ngoại lực phải thực hiện công cơ học thắng lực từ cản trở. Công cơ học này chuyển hóa thành điện năng và nhiệt năng tỏa ra trên mạch dẫn. Do đó định luật Lenz là hệ quả tất yếu của định luật bảo toàn và chuyển hóa năng lượng. **Chọn C**
+
+Câu 8. Giá trị hiệu dụng của cường độ dòng điện xoay chiều được xây dựng dựa trên cơ sở định lượng của tác dụng nào sau đây?
+A. Tác dụng quang học khi dòng điện kích thích các chất khí phát quang.
+B. Tác dụng hóa học khi dòng điện xoay chiều chạy qua các bình điện phân dung dịch muối.
+*C. Tác dụng nhiệt khi cho dòng điện chạy qua một điện trở thuần trong một khoảng thời gian.
+D. Tác dụng từ khi dòng điện xoay chiều hút đẩy các vật liệu thuận từ đặt xung quanh nó.
+Lời giải: Giá trị hiệu dụng của dòng điện xoay chiều được định nghĩa dựa trên tác dụng nhiệt của dòng điện: Cường độ hiệu dụng của dòng điện xoay chiều bằng cường độ của một dòng điện không đổi mà khi cho chạy qua cùng một điện trở $R$ trong cùng một khoảng thời gian thì tỏa ra một nhiệt lượng hoàn toàn bằng nhau: $Q = I^{2}Rt$. **Chọn C**
+
+Câu 9. Một khung dây dẫn phẳng quay đều với tốc độ góc $\omega$ quanh một trục đối xứng nằm trong mặt phẳng khung và vuông góc với đường sức từ của một từ trường đều. Chọn gốc thời gian sao cho từ thông qua khung có dạng $\Phi = \Phi_{0}cos(\omega t)$. Suất điện động cảm ứng tức thời xuất hiện trong khung dây có biểu thức là
+A. $e = \omega\Phi_{0}cos(\omega t)$.
+B. $e = \omega\Phi_{0}cos(\omega t + \pi)$.
+*C. $e = \omega\Phi_{0}cos(\omega t - \frac{\pi}{2})$.
+D. $e = \omega\Phi_{0}cos(\omega t + \frac{\pi}{2})$.
+Lời giải: $e = \omega\Phi_{0}sin(\omega t) = \omega\Phi_{0}cos(\omega t - \frac{\pi}{2})$. Như vậy suất điện động cảm ứng trễ pha $\frac{\pi}{2}$ so với từ thông qua khung dây. **Chọn C**
+
+Câu 10. Khi khảo sát thực nghiệm quá trình biến đổi đẳng áp của một khối lượng khí lí tưởng xác định, đường biểu diễn sự phụ thuộc của thể tích $V$ theo nhiệt độ Celsius $t$ (${^\circ}C$) là một đoạn thẳng mà khi ngoại suy kéo dài sẽ cắt trục hoành tại giá trị
+A. $0\hat{}{^\circ}C$, tại đó thể tích của khối khí lí tưởng về mặt lí thuyết triệt tiêu hoàn toàn.
+B. $100\hat{}{^\circ}C$, tương ứng với nhiệt độ sôi chuẩn của nước nguyên chất ở áp suất khí quyển.
+*C. $- 273,15{^\circ}C$, tương ứng với nhiệt độ không tuyệt đối ($0K$) trong nhiệt giai Kelvin.
+D. $273,15{^\circ}C$, tương ứng với nhiệt độ đóng băng của nước ở áp suất khí quyển chuẩn.
+Lời giải: Định luật Charles biểu diễn thể tích theo nhiệt độ Celsius có dạng: $V = V_{0}(1 + \beta t)$ khi ngoại suy kéo dài sẽ cắt trục hoành tại giá trị $- 273,15\hat{}{^\circ}C$. Đây chính là điểm không tuyệt đối ($0K$) trong nhiệt giai Kelvin. **Chọn C**
+
+Câu 11. Một bình kín bằng kim loại có hệ số nở nhiệt không đáng kể chứa một khối lượng khí lí tưởng nhất định. Người ta truyền nhiệt để nung nóng chậm khối khí bên trong bình. Trong suốt quá trình này, đại lượng nào sau đây của khối khí luôn không đổi?
+A. Áp suất của chất khí tác dụng lên thành bình và động năng tịnh tiến trung bình của phân tử.
+B. Tốc độ căn quân phương của các phân tử khí và tần số va chạm vào thành bình.
+*C. Mật độ phân tử khí và khối lượng riêng của khối khí bên trong bình.
+D. Nội năng của khối khí và số va chạm của các phân tử vào một đơn vị diện tích thành bình trong một giây.
+Lời giải: Bình kín có thể tích không đổi ($V = const$) và khối lượng khí không đổi ($m = const$), nên khối lượng riêng $\rho = \frac{m}{V}$ và mật độ phân tử khí $n_{0} = \frac{N}{V}$ luôn không đổi trong suốt quá trình. Khi nung nóng, nhiệt độ $T$ tăng nên tốc độ phân tử, động năng phân tử và áp suất đều tăng. **Chọn C**
+
+Câu 12. Nội năng của một khối khí lí tưởng xác định
+A. phụ thuộc đồng thời vào cả áp suất, thể tích và nhiệt độ tuyệt đối của khối khí.
+*B. chỉ phụ thuộc vào nhiệt độ tuyệt đối $T$ của khối khí, không phụ thuộc vào thể tích $V$.
+C. chỉ phụ thuộc vào thể tích của bình chứa do khoảng cách trung bình giữa các phân tử bị thay đổi.
+D. triệt tiêu hoàn toàn khi khối khí đạt trạng thái cân bằng nhiệt động với môi trường xung quanh.
+Lời giải: Đối với khí lí tưởng, do bỏ qua lực tương tác phân tử ở khoảng cách xa nên thế năng tương tác phân tử bằng không. Nội năng chỉ gồm tổng động năng chuyển động nhiệt của các phân tử: $U = N{\bar{E}}_{d} = Nleft(\frac{3}{2}kTright) = \frac{3}{2}nRT$. Do đó nội năng chỉ là hàm của nhiệt độ tuyệt đối $T$, không phụ thuộc vào thể tích $V$ hay áp suất $p$. **Chọn B**
+
+Câu 13. Từ trường là một trường xoáy. Thuộc tính vật lí cốt lõi này được thể hiện qua đặc trưng nào sau đây?
+*A. Các đường sức từ là những đường cong khép kín, không có điểm xuất phát hay kết thúc.
+B. Công của lực từ khi làm dịch chuyển một hạt điện tích theo một đường cong kín bất kì luôn luôn bằng không.
+C. Vectơ cảm ứng từ $\overrightarrow{B}$ luôn có phương, chiều và độ lớn không đổi tại mọi điểm trong không gian.
+D. Đường sức từ luôn xuất phát từ các cực từ Bắc cô lập và đi vào kết thúc tại các cực từ Nam cô lập.
+Lời giải: Từ trường là trường xoáy vì các đường sức từ luôn là những đường cong khép kín hoặc vô hạn ở hai đầu (không có điểm bắt đầu hay kết thúc). Điều này phản ánh thực tế trong tự nhiên không tồn tại các từ tích cô lập, phù hợp với định luật Gauss đối với từ trường: $oint\overrightarrow{B} \cdot d\overrightarrow{S} = 0$. B sai vì công của lực từ tác dụng lên hạt mang điện luôn bằng không do lực vuông góc với vận tốc, chứ không phải do từ trường là trường thế; C sai vì từ trường xoáy không nhất thiết đều; D sai vì không có từ tích cô lập. **Chọn A**
+
+Câu 14. Đặt hai dây dẫn thẳng dài song song, mang hai dòng điện không đổi cùng cường độ $I$ đặt trong không khí cách nhau một khoảng $d$. Nhận định nào sau đây là đúng về lực tương tác từ tác dụng lên một đơn vị chiều dài của mỗi dây?
+A. Nếu hai dòng điện cùng chiều thì hai dây đẩy nhau bằng hai lực trực đối.
+*B. Nếu hai dòng điện cùng chiều thì hai dây hút nhau bằng hai lực trực đối tuân theo định luật III Newton.
+C. Nếu hai dòng điện ngược chiều thì hai dây hút nhau với độ lớn lực tỉ lệ nghịch với $d^{2}$.
+D. Lực từ tác dụng lên mỗi dây luôn cùng hướng với vectơ cảm ứng từ do dây kia sinh ra.
+Lời giải: Dòng điện thứ nhất sinh ra từ trường tại vị trí dây thứ hai. Dùng quy tắc bàn tay phải xác định từ trường ${\overrightarrow{B}}_{1}$, sau đó dùng quy tắc bàn tay trái xác định lực từ ${\overrightarrow{F}}_{12}$ tác dụng lên dây thứ hai, ta thấy hai dòng điện cùng chiều sẽ hút nhau, ngược chiều sẽ đẩy nhau. Theo định luật III Newton, hai lực này có cùng độ lớn, ngược chiều và cùng tác dụng trên một đường nối hai dây. **Chọn B**
+
+Câu 15. Một khung dây dẫn phẳng kín diện tích $S$ được đặt trong một từ trường đều có cảm ứng từ $\overrightarrow{B}$. Gọi $\alpha$ là góc hợp bởi vectơ cảm ứng từ $\overrightarrow{B}$ và vectơ pháp tuyến dương $\overrightarrow{n}$ của mặt phẳng khung dây. Từ thông qua diện tích khung dây bằng không khi
+A. vectơ cảm ứng từ $\overrightarrow{B}$ có phương vuông góc với mặt phẳng khung dây.
+*B. vectơ cảm ứng từ $\overrightarrow{B}$ có phương song song với mặt phẳng khung dây.
+C. vectơ cảm ứng từ $\overrightarrow{B}$ có hướng trùng với hướng của vectơ pháp tuyến $\overrightarrow{n}$.
+D. vectơ cảm ứng từ $\overrightarrow{B}$ có hướng ngược với hướng của vectơ pháp tuyến $\overrightarrow{n}$.
+Lời giải: Từ thông qua khung dây diện tích $S$ được tính bởi $\Phi = BScos\alpha$, với $\alpha = (\overrightarrow{n},\overrightarrow{B})$. Khi vectơ cảm ứng từ $\overrightarrow{B}$ song song với mặt phẳng khung dây, $\overrightarrow{B}$ vuông góc với vectơ pháp tuyến $\overrightarrow{n}$, tức $\alpha = 90^{{^\circ}} \rightarrow cos\alpha = 0 \rightarrow \Phi = 0$. **Chọn B**
+
+Câu 16. Một bình kín có vỏ cách nhiệt hoàn hảo gồm hai ngăn ngăn cách bởi một van khóa: ngăn thứ nhất chứa khí lí tưởng, ngăn thứ hai là chân không tuyệt đối. Mở khóa nhẹ nhàng để khí tự do dãn nở tràn sang ngăn chân không cho đến khi phân bố đều. Quá trình dãn nở tự do này có đặc điểm là
+A. khối khí thực hiện công cơ học dương lên môi trường nên nội năng của khí giảm và nhiệt độ giảm.
+*B. khối khí không thực hiện công ($A = 0$) và không trao đổi nhiệt ($Q = 0$) nên nội năng và nhiệt độ của khí không đổi.
+C. khối khí nhận nhiệt lượng từ môi trường chân không làm nội năng tăng và nhiệt độ khối khí tăng lên.
+D. áp suất của khối khí tăng lên gấp đôi do thể tích phân bố của khí tăng lên gấp đôi.
+Lời giải: Trong quá trình dãn nở tự do vào chân không (thí nghiệm Joule), khí dãn nở mà không có ngoại lực cản trở nào nên khí không sinh công cơ học ($A = 0$). Vỏ bình cách nhiệt hoàn hảo nên khối khí không trao đổi nhiệt với môi trường bên ngoài ($Q = 0$). Áp dụng nguyên lí I nhiệt động lực học: $\Delta U = A + Q = 0$. Vì đối với khí lí tưởng, nội năng chỉ phụ thuộc vào nhiệt độ ($U = U(T)$), nên $\Delta U = 0 \rightarrow T = const$, nhiệt độ của khối khí không đổi. **Chọn B**
+
+Câu 17. Đồ thị hình bên biểu diễn sự phụ thuộc của thế năng tương tác $E_{t}$ giữa hai phân tử theo khoảng cách $r$ giữa tâm của chúng. Gọi $r_{0}$ là khoảng cách tại vị trí thế năng tương tác đạt giá trị cực tiểu. Nhận xét nào sau đây là chính xác về lực tương tác giữa hai phân tử?
+Hình: de/hinh/thaythanh-a19-h2.png
+A. Khi $r = r_{0}$, lực hút và lực đẩy giữa hai phân tử đều đồng thời băng 0.
+*B. Khi $r > r_{0}$, hợp lực tương tác giữa hai phân tử là lực hút; khi $r < r_{0}$, hợp lực tương tác là lực đẩy.
+C. Khi $r < r_{0}$, lực hút phân tử lớn hơn lực đẩy nên làm thế năng tương tác tăng vọt.
+D. Tại khoảng cách $r = r_{0}$, lực tương tác tổng hợp giữa hai phân tử đạt độ lớn cực đại.
+Lời giải: Khi $r = r_{0}$, lực hút và lực đẩy phân tử cân bằng nhau ($F_{hut} = F_{day}$), hợp lực tương tác triệt tiêu hoàn toàn nên thế năng tương tác đạt cực tiểu. Khi $r > r_{0}$, khoảng cách xa nên lực hút chiếm ưu thế ($F_{hut} > F_{day}$); khi $r < r_{0}$, các phân tử quá gần nhau nên lực đẩy chiếm ưu thế ($F_{day} > F_{hut}$). Do đó A, C, D đều sai. **Chọn B**
+
+Câu 18. Cho hai đường đẳng nhiệt của cùng một lượng khí lí tưởng xác định được biểu diễn trên giản đồ áp suất -- thể tích $(p - V)$ như hình vẽ bên, tương ứng với hai nhiệt độ tuyệt đối $T_{1}$ và $T_{2}$. Kết luận nào sau đây là đúng?
+Hình: de/hinh/thaythanh-a19-h3.png
+A. $T_{1} > T_{2}$, và tích số $pV$ tại mọi điểm trên đường (1) luôn lớn hơn trên đường (2).
+*B. $T_{2} > T_{1}$, và tích số $pV$ tại mọi điểm trên đường (2) luôn lớn hơn trên đường (1).
+C. $T_{1} = T_{2}$, vì cả hai đường đều có dạng hypebol tiệm cận với hai trục toạ độ $p$ và $V$.
+D. Tại cùng một giá trị thể tích $V$, áp suất của khối khí ở nhiệt độ $T_{1}$ luôn lớn hơn áp suất ở nhiệt độ $T_{2}$.
+Lời giải: Phương trình trạng thái khí lí tưởng cho ta $pV = nRT$. Trên giản đồ $(p - V)$, tại cùng một thể tích $V_{0}$, kẻ một đường thẳng đứng cắt hai đường đẳng nhiệt thì thấy điểm cắt trên đường (2) có áp suất $p_{2} > p_{1}$. Do $p = \frac{nRT}{V}$, áp suất lớn hơn ứng với nhiệt độ cao hơn, suy ra $T_{2} > T_{1}$. Tích số $pV = nRT$ trên đường (2) do đó luôn lớn hơn trên đường (1). **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Theo mô hình động học phân tử về cấu tạo chất thì
+a) Các chất được cấu tạo từ các hạt riêng biệt là phân tử (Đ)
+b) Các phân tử chuyển động không ngừng. Nhiệt độ của vật càng cao thì tốc độ chuyển động của các phân tử cấu tạo nên vật càng lớn. (Đ)
+c) Giữa các phân tử có lực hút và đẩy gọi chung là lực liên kết phân tử. (Đ)
+d) Giải thích được cấu trúc của các chất rắn, chất lỏng, chất khí và nhưng không giải thích được sự chuyển thể. (S)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Đúng: 
+d) Sai: . Giải thích được sự chuyển thể.
+
+Câu 2. Một nhóm học sinh tiến hành thí nghiệm kiểm chứng định luật Boyle (khảo sát quá trình biến đổi đẳng nhiệt của một lượng khí lí tưởng xác định) bằng bộ thiết bị gồm: một xilanh có thang chia độ đo thể tích, một piston kín có gioăng cao su được bôi trơn bằng dầu silicon chuyên dụng, và một áp kế kim nối thông với đáy xilanh qua một ống dẫn ngắn. Trong quá trình làm thí nghiệm, nhóm học sinh dịch chuyển piston để làm thay đổi thể tích khí và ghi lại các giá trị áp suất tương ứng.
+a) Người làm thí nghiệm cần dịch chuyển piston thật chậm và dừng lại một khoảng thời gian trước khi đọc số chỉ áp kế để nhiệt độ khối khí bên trong xilanh kịp trao đổi nhiệt và cân bằng nhiệt với môi trường xung quanh. (Đ)
+b) Nếu thể tích khí bên trong đoạn ống dẫn nối giữa đáy xilanh và áp kế (thể tích chết) không được tính đến trên thân xilanh, thì tích số giữa giá trị áp suất đọc trên áp kế và giá trị thể tích đọc trên thân xilanh sẽ không phải là một hằng số mà có xu hướng biến đổi khi piston bị nén sâu vào. (Đ)
+c) Nếu gioăng cao su của piston bị hở nhẹ khiến một lượng khí bị rò rỉ dần ra bên ngoài trong quá trình nén, thì đồ thị biểu diễn áp suất $p$ theo nghịch đảo thể tích $\frac{1}{V}$ sẽ bị uốn cong về phía trục hoành thay vì là một đoạn thẳng kéo dài đi qua gốc toạ độ. (Đ)
+d) Khi thể tích khí bên trong xilanh giảm đi một nửa thì áp suất khí tăng gấp đôi, chứng tỏ mật độ phân tử khí tăng gấp đôi và động năng tịnh tiến trung bình của các phân tử khí cũng tăng gấp đôi. (S)
+Lời giải: a) Đúng: Quá trình đẳng nhiệt đòi hỏi nhiệt độ khối khí phải không đổi. Khi nén hoặc dãn, chất khí sinh công hoặc nhận công làm nhiệt độ có xu hướng thay đổi. Dịch chuyển chậm và dừng lại giúp khí kịp trao đổi nhiệt với môi trường ngoài qua thành xilanh để đạt trạng thái cân bằng nhiệt.
+b) Đúng: Thể tích thực của khí là $V_{thuc} = V_{xilanh} + V_{ong}$, trong đó $V_{ong}$ là thể tích đoạn ống chết không đổi. Theo định luật Boyle: $p\left( V_{xilanh} + V_{ong} \right) = C \rightarrow pV_{xilanh} = C - pV_{ong}$. Khi nén sâu, áp suất $p$ tăng lên làm số hạng $pV_{ong}$ tăng, do đó tích $pV_{xilanh}$ đọc trên thân xilanh giảm dần chứ không giữ nguyên hằng số.
+c) Đúng: Nếu khí bị rò rỉ ra ngoài thì số mol khí $n$ giảm dần theo thời gian. Khi đó $pV = nRT$ giảm dần, tích $pV$ giảm khi $\frac{1}{V}$ tăng, khiến đồ thị biểu diễn $p$ theo $\frac{1}{V}$ bị uốn cong chúc xuống phía trục hoành thay vì là một đường thẳng đi qua gốc toạ độ.
+d) Sai: Động năng tịnh tiến trung bình của phân tử khí chỉ phụ thuộc vào nhiệt độ tuyệt đối $T$: ${\bar{E}}_{d} = \frac{3}{2}kT$. Vì đây là quá trình đẳng nhiệt ($T = const$), nên động năng tịnh tiến trung bình của phân tử khí không đổi.
+
+Câu 3. Để khảo sát hiện tượng cảm ứng điện từ và kiểm chứng định luật Lenz, học sinh bố trí một thí nghiệm gồm một ống dây hình trụ rỗng có nhiều vòng dây đồng nối kín với một điện kế chứng minh (loại điện kế nhạy có vạch số 0 nằm chính giữa thang đo) và một thanh nam châm thẳng hai cực Bắc (N) -- Nam (S). Học sinh lần lượt thực hiện các thao tác di chuyển nam châm hoặc ống dây và quan sát độ lệch cũng như chiều lệch của kim điện kế.
+a) Khi đưa cực Nam (S) của thanh nam châm lại gần một đầu của ống dây, từ trường cảm ứng do dòng điện sinh ra trong ống dây có tác dụng chống lại sự dịch chuyển đó, làm cho đầu ống dây đối diện trở thành một cực từ Nam. (Đ)
+b) Khi cho thanh nam châm dịch chuyển lại gần ống dây với tốc độ càng lớn thì kim điện kế lệch khỏi vị trí cân bằng một góc càng lớn, vì độ lớn của suất điện động cảm ứng tỉ lệ thuận với tốc độ biến thiên từ thông qua mạch. (Đ)
+c) Nếu giữ thanh nam châm đứng yên trên giá đỡ và cho ống dây chuyển động tịnh tiến lại gần thanh nam châm với cùng tốc độ như trước, thì góc lệch của kim điện kế hoàn toàn giống như khi giữ ống dây đứng yên và dịch chuyển nam châm lại gần. (Đ)
+d) Nếu thay ống dây bằng một vòng nhôm liền khối và một vòng nhôm bị xẻ rãnh (hở mạch), thì khi đưa cực Bắc của nam châm lại gần từng vòng nhôm với cùng tốc độ, cả hai vòng nhôm đều bị thanh nam châm đẩy dịch chuyển ra xa với cùng một lực đẩy như nhau. (S)
+Lời giải: a) Đúng: Theo định luật Lenz, dòng điện cảm ứng sinh ra từ trường chống lại sự tăng từ thông khi cực Nam lại gần. Để đẩy cực Nam của nam châm ra xa, đầu ống dây đối diện phải xuất hiện một cực từ Nam.
+b) Đúng: Theo định luật Faraday, độ lớn suất điện động cảm ứng $|e_{c}| = |\frac{\Delta\Phi}{\Delta t}|$. Tốc độ di chuyển nam châm càng nhanh thì từ thông biến thiên càng nhanh, suất điện động càng lớn, dòng điện qua điện kế càng mạnh làm kim lệch góc càng lớn.
+c) Đúng: Hiện tượng cảm ứng điện từ chỉ phụ thuộc vào chuyển động tương đối giữa nam châm và cuộn dây. Vận tốc tương đối giữa chúng là như nhau trong cả hai trường hợp nên tốc độ biến thiên từ thông và chiều biến thiên không đổi, kim điện kế lệch cùng góc.
+d) Sai: Vòng nhôm xẻ rãnh là mạch hở, khi từ thông biến thiên chỉ sinh ra suất điện động cảm ứng chứ không có dòng điện cảm ứng khép kín chạy trong vòng. Không có dòng điện thì không chịu tác dụng của lực từ, do đó vòng nhôm xẻ rãnh không bị đẩy ra xa.
+
+Câu 4. Mô hình máy phát điện xoay chiều bao gồm nam châm cố định để tạo ra một từ trường đều có cảm ứng từ $B$, khung dây dẫn ABCD có diện tích $S$ gồm $N$ vòng được cho quay đều với tốc độ góc $\omega$ trong từ trường, các vành khuyên $K,L$ và chổi quét $E,F$ dùng để nối máy với mạch ngoài. Mắc vào hai đầu $E$ và $F$ một đoạn mạch gồm điện trở $R$ nối tiếp với Ampe kế nhiệt có điện trở không đáng kể. Ba hình vẽ dưới đây mô tả vị trí của khung ở ba thời điểm khác nhau.
+Hình: de/hinh/thaythanh-a19-h4.png
+a) Khi khung dây quay, ở hai đầu $E,F$ xuất hiện suất điện động cảm ứng. (Đ)
+b) Khi khung dây quay đến vị trí trong hình 2 thì từ thông qua khung bằng $NBS$. (S)
+c) Khi khung dây quay đến vị trí trong hình 3 thì suất điện động cảm ứng trong khung có độ lớn cực đại. (S)
+d) Số chỉ Ampe kế có giá trị bằng $\frac{NBS\omega}{R}$. (S)
+Lời giải: a) Đúng: Khi khung dây quay, từ thông qua khung dây biến thiên, trong khung dây (ở hai đầu $E,F$) xuất hiện suất điện động cảm ứng.
+b) Sai: Quan sát hình 2, mặt phẳng khung dây đang nằm ngang, song song với các đường sức từ (hướng từ cực Bắc N sang cực Nam S) ⇒ Từ thông qua khung dây lúc này là $\Phi = 0$
+c) Sai: Quan sát hình 3, mặt phẳng khung dây đang thẳng đứng, vuông góc với các đường sức từ. Khi đó, vectơ pháp tuyến của mặt phẳng khung dây song song với vectơ cám ứng từ $\overrightarrow{B}$, tức là $\alpha = 0^{\circ}$ hoặc $180^{\circ}$. Từ thông qua khung có độ lớn cực đại nhưng suất điện động cảm úng $e = \omega NBSsin\alpha = 0$ ⇒ Độ lớn suất điện động bằng 0 chứ không phải cực đại.
+d) Sai: $I_{0} = \frac{E_{0}}{R} = \frac{NBS\omega}{R}$ ⇒ $I = \frac{I_{0}}{\sqrt{2}} = \frac{NBS\omega}{R\sqrt{2}}$.
+Biểu thức trong đề bài là giá trị của dòng điện cực đại $I_{0}$, không phải số chỉ ampe kế.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một lượng khí nhất định có thể tích $2,0\ \text{lít}$ ở $27^{{^\circ}}\text{C}$. Nếu áp suất được giữ không đổi và thể tích khí tăng lên thành $2,3\ \text{lít}$ thì nhiệt độ của nó là bao nhiêu $\ {^\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 72
+Lời giải: Áp suất không đổi, theo định luật Charles: $\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \rightarrow \frac{2}{27 + 273} = \frac{2,3}{T_{2}} \rightarrow T_{2} = 345\text{K}$.
+Nhiệt độ theo thang Celsius: $t_{2} = T_{2} - 273 = 345 - 273 = 72^{{^\circ}}\text{C}$.
+Đáp án: 72
+
+Câu 2. Một người sử dụng bếp gas di động dùng khí butan làm nhiên liệu để đun sôi $2\ \text{kg}$ nước từ nhiệt độ ban đầu $20^{{^\circ}}\text{C}$. Năng suất tỏa nhiệt của khí butan là $4,8.10^{7}\text{ }\text{J/kg}$ và nhiệt dung riêng của nước là $4200\ \text{J/(kgK)}$. Nếu hiệu suất đun nóng của bếp gas là $40\%$ trong quá trình thì nó sẽ tiêu thụ bao nhiêu gam khí butan?
+Đáp án: 35
+Lời giải: Nhiệt lượng có ích cần cung cấp để đưa $2\text{kg}$ nước từ $20^{{^\circ}}\text{C}$ đến sôi ở $100^{{^\circ}}\text{C}$ là:
+$Q_{\text{ích}} = m_{\text{nước}}c\Delta t = 2.4200.(100 - 20) = 672000\text{J}$.
+Với hiệu suất $H = 40\% = 0,4$, tổng nhiệt lượng toàn phần do khí butan cháy tỏa ra là:
+$Q_{\text{tp}} = \frac{Q_{\text{ích}}}{H} = \frac{672000}{0,4} = 1680000\text{J} = 1,68.10^{6}\text{J}$.
+Khối lượng khí butan tiêu thụ: $m = \frac{Q_{\text{tp}}}{q} = \frac{1,68.10^{6}}{4,8.10^{7}} = 0,035\text{kg} = 35\text{g}$.
+Đáp án: 35
+
+Câu 3. Một lượng khí lí tưởng thực hiện một chu trình biến đổi trạng thái nhiệt động lực học khép kín $1 \rightarrow 2 \rightarrow 3 \rightarrow 1$ được biểu diễn trên giản đồ áp suất -- thể tích $(p - V)$ như hình vẽ bên. Công toàn phần mà khối khí thực hiện sinh ra trong một chu trình bằng bao nhiêu Jun (J)?
+Hình: de/hinh/thaythanh-a19-h5.png
+Đáp án: 2000
+Lời giải: $$A = \frac{1}{2}\left( p_{3} - p_{1} \right)\left( V_{3} - V_{1} \right) = \frac{1}{2}.(3 - 1).10^{5}.(30 - 10).10^{- 3} = 2000J$$
+Đáp án: 2000
+
+Câu 4. Một học sinh muốn đo nhiệt độ của một cốc nước bằng một nhiệt kế mà vạch chia bị mờ. Bạn ấy nghĩ ra một phương pháp như sau: đầu tiên, nhúng bầu nhiệt kế vào hỗn hợp nước đá một lúc và đánh dấu kết quả đo bằng điểm A trên nhiệt kế; sau đó, nhúng bầu nhiệt kế vào nước sôi một lúc và đánh dấu kết quả đo bằng điểm B trên nhiệt kế. Dùng thước, đo được khoảng cách giữa hai điểm A và B là $40\text{cm}$. Sau đó, bạn ấy dùng nhiệt kế này để đo nhiệt độ của cốc nước và thu được kết quả đo cách điểm B $10\text{cm}$. Nhiệt độ của nước trong cốc là bao nhiêu ${^\circ}\text{C}$?
+Đáp án: 75
+Lời giải: $$\frac{t}{100} = \frac{40 - 10}{40} \Rightarrow t = 75^{o}C$$
+Đáp án: 75
+
+Câu 5. Hai thanh ray dẫn điện bằng kim loại song song, nằm ngang cách nhau một khoảng $L = 0,4m$, có điện trở không đáng kể. Hai đầu ray phía bên trái được nối kín qua một điện trở thuần $R = 1,6\Omega$. Toàn bộ hệ thống được đặt trong một từ trường đều có cảm ứng từ $B = 0,5T$ hướng thẳng đứng vuông góc với mặt phẳng chứa hai ray như hình vẽ bên. Một thanh kim loại thẳng có khối lượng $m = 80g$ đặt vuông góc tiếp xúc điện hoàn hảo với hai thanh ray. Tác dụng vào thanh một lực kéo không đổi $F = 0,25N$ hướng dọc theo phương hai ray sang phải. Bỏ qua ma sát giữa thanh và ray cũng như sức cản không khí. Tốc độ chuyển động ổn định cực đại của thanh kim loại bằng bao nhiêu m/s?
+Hình: de/hinh/thaythanh-a19-h6.png
+Đáp án: 10
+Lời giải: $$F = iLB \Rightarrow 0,25 = i.0,4.0,5 \Rightarrow i = 1,25A$$
+$$e = iR = 1,25.1,6 = 2V$$
+$$e = BLv \Rightarrow 2 = 0,5.0,4.v \Rightarrow v = 10m/s$$
+Đáp án: 10
+
+Câu 6. Một khung dây phẳng hình chữ nhật gồm $N = 600$ vòng dây quấn sít nhau, diện tích mỗi vòng là $S = 50{cm}^{2}$, điện trở thuần của cả cuộn dây khung là $r = 2\Omega$. Khung dây quay đều với tốc độ góc $\omega = 100\pi\ rad/s$ quanh một trục đối xứng cố định nằm trong mặt phẳng khung, trong một từ trường đều có vectơ cảm ứng từ vuông góc với trục quay và có độ lớn $B = 0,2T$. Hai đầu ra của khung dây được nối kín với một điện trở thuần $R = 28\Omega$ tạo thành mạch kín. Nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian $t = 2phút$ bằng bao nhiêu kJ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 66
+Lời giải: $$E_{0} = NBS\omega = 600.0,2.50.10^{- 4}.100\pi = 60\pi(V)$$
+$$I = \frac{E_{0}}{(R + r)\sqrt{2}} = \frac{60\pi}{(28 + 2)\sqrt{2}} = \pi\sqrt{2}(A)$$
+$$Q = I^{2}Rt = \left( \pi\sqrt{2} \right)^{2}.28.2.60 \approx 66,3.10^{3}J = 66,3kJ$$
+Đáp số: 66

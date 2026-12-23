@@ -1,0 +1,222 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A01
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thể nào của một chất có các phân tử chuyển động hỗn loạn không ngừng về mọi phía và lực tương tác giữa các phân tử là rất yếu?
+A. Thể rắn.
+B. Thể lỏng.
+*C. Thể khí.
+D. Thể lỏng và thể khí.
+Lời giải: Ở thể khí, các phân tử ở xa nhau nên lực tương tác giữa chúng rất yếu, khiến chúng chuyển động hoàn toàn hỗn loạn về mọi phía. **Chọn C**
+
+Câu 2. Phát biểu nào sau đây là đúng khi nói về sự chuyển thể của chất?
+A. Quá trình chất khí chuyển sang thể lỏng được gọi là sự ngưng kết.
+*B. Quá trình chất rắn chuyển trực tiếp sang thể khí gọi là sự thăng hoa.
+C. Quá trình chất lỏng chuyển sang thể rắn gọi là sự nóng chảy.
+D. Quá trình chất lỏng chuyển sang thể khí gọi là sự đông đặc.
+Lời giải: Sự thăng hoa là quá trình một chất chuyển trực tiếp từ thể rắn sang thể khí mà không qua thể lỏng. **Chọn B**
+
+Câu 3. Hiện tượng nào sau đây là kết quả của quá trình đông đặc?
+*A. Sự hình thành băng tuyết vào mùa đông.
+B. Sự xuất hiện của các giọt nước bám ngoài thành cốc đá.
+C. Sự biến mất của viên băng phiến (long não) sau một thời gian để trong tủ áo.
+D. Sự nóng chảy của nến khi bị đốt cháy.
+Lời giải: Sự hình thành băng tuyết là quá trình nước (thể lỏng) chuyển sang thể rắn khi nhiệt độ giảm xuống**. Chọn A**
+
+Câu 4. Khi một lượng nước đá đang tan ở áp suất tiêu chuẩn, nhiệt độ của hệ nước và đá sẽ
+A. tăng dần lên.
+*B. luôn không đổi ở $0^{\circ}\text{C.}$
+C. giảm xuống rồi mới tăng.
+D. thay đổi phụ thuộc vào tốc độ cung cấp nhiệt.
+Lời giải: Trong suốt quá trình chuyển thể (nóng chảy), nhiệt độ của chất tinh khiết giữ cố định không đổi ở một áp suất xác định. **Chọn B**
+
+Câu 5. Nhiệt độ sôi của một chất lỏng phụ thuộc vào yếu tố nào sau đây?
+A. Khối lượng của chất lỏng.
+*B. Áp suất chất khí trên bề mặt chất lỏng.
+C. Thể tích của chất lỏng.
+D. Hình dạng của bình chứa chất lỏng.
+Lời giải: Nhiệt độ sôi của chất lỏng phụ thuộc vào áp suất của chất khí trên bề mặt chất lỏng (áp suất trên bề mặt càng lớn, nhiệt độ sôi càng cao và ngược lại). **Chọn B**
+
+Câu 6. Quá trình chuyển thể nào sau đây của vật chất là quá trình thu nhiệt?
+A. Ngưng tụ.
+B. Đông đặc.
+*C. Nóng chảy.
+D. Ngưng kết.
+Lời giải: Để các liên kết giữa các phân tử bị phá vỡ hoặc nới lỏng khi chuyển từ thể rắn sang thể lỏng, chất cần hấp thụ năng lượng từ bên ngoài. **Chọn C**
+
+Câu 7. Một khối băng (nước đá) đang ở nhiệt độ $0^{\circ}\text{C.}$ Nếu ta tăng áp suất tác dụng lên khối băng này thì nhiệt độ nóng chảy của nó sẽ
+A. tăng lên.
+*B. giảm xuống dưới $0^{\circ}\text{C}$
+C. vẫn giữ nguyên ở $0^{\circ}\text{C}$
+D. tăng hoặc giảm tùy thuộc vào tốc độ tăng áp suất.
+Lời giải: Nước đá là trường hợp đặc biệt (chất dị thường), khi nóng chảy thì thể tích giảm, do đó khi tăng áp suất bên ngoài, quá trình nóng chảy diễn ra dễ dàng hơn, dẫn đến nhiệt độ nóng chảy giảm xuống dưới $0^{\circ}\text{C.}$ **Chọn B**
+
+Câu 8. Khi một lượng chất lỏng chuyển sang thể khí ở bề mặt chất lỏng, quá trình này được gọi là gì và đặc điểm nhiệt độ của chất lỏng lúc này thế nào?
+A. Sự sôi, nhiệt độ chất lỏng tăng lên.
+*B. Sự bay hơi, chất lỏng còn lại bị giảm nhiệt độ.
+C. Sự ngưng tụ, nhiệt độ chất lỏng không đổi.
+D. Sự bay hơi, chất lỏng còn lại bị tăng nhiệt độ.
+Lời giải: Sự bay hơi là quá trình chuyển từ thể lỏng sang thể khí xảy ra ở bề mặt chất lỏng, các phân tử có động năng lớn thoát ra ngoài khiến động năng trung bình của các phân tử còn lại giảm, dẫn đến nhiệt độ chất lỏng giảm. **Chọn B**
+
+Câu 9. Khi một lượng nước đá đang tan ở nhiệt độ $0^{o}$C, nhận định nào sau đây về quá trình này là đúng?
+A. Nước đá thu nhiệt lượng để phá vỡ cấu trúc tinh thể và nhiệt độ của nó tăng lên.
+B. Nước đá tỏa nhiệt lượng để chuyển thành nước lỏng và nhiệt độ không đổi.
+*C. Nước đá thu nhiệt lượng để chuyển thành nước lỏng và nhiệt độ không đổi.
+D. Nước đá tỏa nhiệt lượng để phá vỡ cấu trúc tinh thể và nhiệt độ của nó tăng lên.
+Lời giải: Trong suốt quá trình nóng chảy (nước đá đang tan), chất rắn thu nhiệt lượng từ môi trường để phá vỡ liên kết tinh thể nhưng nhiệt độ của hệ giữ nguyên không đổi. **Chọn C**
+
+Câu 10. Khi đưa một lượng nước từ chân núi lên đỉnh núi cao, nhiệt độ sôi của nước sẽ thay đổi như thế nào?
+A. Tăng lên vì càng lên cao không khí càng loãng.
+*B. Giảm đi vì áp suất khí quyển trên đỉnh núi nhỏ hơn ở chân núi.
+C. Không đổi vì nhiệt độ sôi của nước luôn cố định là $100^{o}$C
+D. Giảm đi vì nhiệt độ môi trường trên đỉnh núi lạnh hơn.
+Lời giải: Càng lên cao, áp suất khí quyển càng giảm, dẫn đến nhiệt độ sôi của chất lỏng giảm theo.
+**Chọn B**
+
+Câu 11. Theo mô hình động học phân tử, lực tương tác giữa các phân tử chất rắn có đặc điểm nào sau đây?
+A. Chỉ có lực hút.
+B. Chỉ có lực đẩy.
+C. Có cả lực hút và lực đẩy nhưng lực đẩy luôn mạnh hơn.
+*D. Có cả lực hút và lực đẩy.
+Lời giải: Theo nội dung cơ bản của mô hình động học phân tử, giữa các phân tử đồng thời luôn tồn tại cả lực hút và lực đẩy phân tử. **Chọn D**
+
+Câu 12. Trong suốt quá trình một chất lỏng nguyên chất đang sôi ở áp suất chuẩn, nhiệt độ của chất lỏng sẽ thay đổi như thế nào?
+A. Tăng liên tục vì liên tục nhận được nhiệt lượng từ nguồn nhiệt.
+B. Giảm xuống do quá trình hóa hơi mang nhiệt ra ngoài.
+*C. Không thay đổi và bằng nhiệt độ sôi của chất lỏng đó.
+D. Lúc đầu tăng lên, sau đó giữ nguyên không đổi.
+Lời giải: Trong suốt quá trình sôi, nhiệt lượng cung cấp chỉ dùng để chuyển thể từ lỏng sang khí (phá vỡ liên kết phân tử). **Chọn C**
+
+Câu 13. Nhận định nào sau đây là sai khi nói về cấu trúc của cùng một chất ở các thể khác nhau?
+A. Khoảng cách giữa các phân tử ở thể khí lớn hơn ở thể lỏng.
+*B. Kích thước của các phân tử ở thể rắn lớn hơn ở thể khí.
+C. Các phân tử ở thể lỏng dao động xung quanh các vị trí cân bằng dịch chuyển.
+D. Lực tương tác giữa các phân tử ở thể rắn mạnh hơn ở thể lỏng.
+Lời giải: Khi một chất chuyển thể, chỉ có khoảng cách, lực tương tác và trật tự sắp xếp của các phân tử thay đổi, còn kích thước bản thân từng phân tử là không đổi. **Chọn B**
+
+Câu 14. Khi một lượng nước đá (thể rắn) tan thành nước lỏng ở cùng một nhiệt độ, đại lượng nào sau đây của hệ không thay đổi?
+A. Khoảng cách trung bình giữa các phân tử.
+*B. Khối lượng của toàn bộ hệ chất.
+C. Lực tương tác giữa các phân tử.
+D. Cấu trúc trật tự của các phân tử.
+Lời giải: Sự chuyển thể chỉ làm thay đổi liên kết, khoảng cách và cách sắp xếp của các phân tử, còn tổng số lượng phân tử không đổi nên khối lượng của hệ được bảo toàn. **Chọn B**
+
+Câu 15. Theo mô hình động học phân tử, nhận định nào sau đây là sai khi nói về cấu trúc của chất rắn kết tinh?
+A. Các hạt cấu tạo nên chất rắn kết tinh sắp xếp một cách trật tự, tuần hoàn.
+B. Các hạt chỉ dao động nhiệt quanh các vị trí cân bằng cố định.
+*C. Lực tương tác giữa các phân tử chất rắn kết tinh là rất yếu so với chất khí.
+D. Chất rắn kết tinh có thể tích và hình dạng xác định.
+Lời giải: Theo mô hình động học phân tử, lực tương tác giữa các phân tử chất rắn là rất mạnh (chứ không phải rất yếu) giúp giữ các hạt ở các vị trí cân bằng cố định. **Chọn C**
+
+Câu 16. Trong quá trình nóng chảy của một chất rắn kết tinh, nhiệt độ của chất đó sẽ thay đổi như thế nào khi ta tiếp tục cung cấp nhiệt lượng?
+A. Tăng liên tục cho đến khi hóa hơi.
+B. Giảm đi do năng lượng được dùng để phá vỡ liên kết.
+*C. Không thay đổi cho đến khi chất rắn nóng chảy hoàn toàn.
+D. Tăng rồi giữ nguyên ngay sau khi vừa nóng chảy xong.
+Lời giải: Trong suốt quá trình nóng chảy của chất rắn kết tinh, nhiệt lượng cung cấp chỉ dùng để phá vỡ cấu trúc mạng tinh thể. Do đó, nhiệt độ của chất giữ cố định cho đến khi toàn bộ chất rắn chuyển sang thể lỏng. **Chọn C**
+
+Câu 17. Khi nhiệt độ Trái Đất tăng lên do biến đổi khí hậu, băng ở hai cực tan ra làm mực nước biển dâng cao. Hiện tượng băng chuyển từ thể rắn sang thể lỏng được gọi là gì?
+A. Sự đông đặc.
+B. Sự hóa hơi.
+*C. Sự nóng chảy.
+D. Sự ngưng tụ.
+Lời giải: Quá trình một chất chuyển từ thể rắn sang thể lỏng được định nghĩa là sự nóng chảy. **Chọn C**
+
+Câu 18. Người ta dùng một sợi dây thép mảnh có treo hai quả cân nặng ở hai đầu vắt ngang qua một khối nước đá ở $0^{\circ}\text{C}$ đang đặt trong không khí. Sau một thời gian, người ta thấy sợi dây thép xuyên hẳn qua khối nước đá và rơi xuống đất, nhưng khối nước đá vẫn nguyên vẹn không bị cắt làm đôi. Hiện tượng này được giải thích là do
+A. Sợi dây thép bị ma sát mạnh làm tỏa nhiệt cao, làm nóng chảy băng dọc theo đường đi của nó.
+*B. Áp suất dây thép lớn làm giảm nhiệt độ nóng chảy, băng dưới dây chảy ra; khi dây đi qua, áp suất giảm nên nước phía trên lại hóa đông.
+C. Áp suất dây thép lớn làm tăng nhiệt độ nóng chảy, làm băng hóa lỏng nhanh hơn dưới tác dụng của lực nén.
+D. Sợi dây thép đóng vai trò như một chất xúc tác hóa học làm phân hủy cấu trúc tinh thể của nước đá.
+Lời giải: Dưới áp lực của dây thép nặng, áp suất tăng làm nhiệt độ nóng chảy của băng giảm xuống dưới $0^{\circ}\text{C.}$ Băng dưới sợi dây lập tức nóng chảy thành nước và sợi dây lún xuống. Khi sợi dây đi qua, áp suất tại vùng nước phía trên trở lại bình thường (1 atm), nhiệt độ nóng chảy lại là $0^{\circ}\text{C}$, trong khi nhiệt độ xung quanh vẫn là $0^{\circ}\text{C}$ nên nước đóng băng trở lại. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Người ta tích trữ oxygen ($O_{2}$) trong các bình kín có vỏ bằng kim loại chắc chắn. Các bình oxygen này có thể được sử dụng trong y tế hoặc trong công nghiệp. Trong thực tế khi mở van bình thì khí oxygen thoát ra ngoài ở dạng thể khí.
+Hình: de/hinh/thaythanh-a01-h2.jpeg
+a) Khi các phân tử oxygen thoát ra ngoài, ngay lập tức nhận nhiệt nhiều từ bên ngoài, tăng nhiệt độ nhanh, hoá hơi tại chỗ van mở chuyển thành khí và thoát ra ngoài theo ống dẫn. (S)
+b) Khi xả khí liên tục, học sinh quan sát thấy thành bình bị ẩm và có giọt nước bám bên ngoài vỏ bình; điều này chứng tỏ một lượng nhỏ khí oxygen đã thẩm thấu xuyên qua lớp vỏ kim loại. (S)
+c) Khi mở van bình oxygen để sử dụng, dòng khí thoát ra đến khi khối lượng khí oxygen còn lại trong bình bằng 0. (S)
+d) Lực tương tác giữa các phân tử oxygen khi nằm trong bình kín lớn hơn so với khi chúng đã thoát ra ngoài không khí tự do. (Đ)
+Lời giải: a) Sai: Khí oxygen trong bình đã ở sẵn trạng thái khí (khí nén), do đó không có quá trình "hóa hơi" (chuyển từ thể lỏng sang thể khí) khi mở van. Hơn nữa, khi khí bị nén giãn nở nhanh ra ngoài qua van, nhiệt độ của khí ở quanh van có xu hướng giảm chứ không phải tăng lên nhanh chóng.
+b) Sai: Vỏ bình kim loại dẫn nhiệt tốt, khi khí lạnh đi làm vỏ bình lạnh theo, khiến hơi nước trong không khí xung quanh ngưng tụ mặt ngoài vỏ bình, không phải do oxygen lọt ra ngoài.
+c) Sai: Trong bình vẫn còn đầy khí oxygen nhưng ở áp suất bằng đúng áp suất khí quyển, khối lượng khí không bằng 0.
+d) Đúng: Trong bình kín, mật độ phân tử rất cao, khoảng cách giữa các phân tử nhỏ nên lực tương tác (hút và đẩy) giữa chúng lớn hơn so với khi ở ngoài không khí tự do (khoảng cách lớn).
+
+Câu 2. Để hàn những vết nứt gãy của các bộ phận bằng nhựa (như yếm xe máy, cản xe ô tô), người thợ thường sử dụng mỏ hàn nhiệt đưa vào vị trí nứt gãy nhằm gắn kết chúng lại với nhau. Quá trình này dựa trên các nguyên lí truyền nhiệt và sự chuyển thể của chất.
+Hình: de/hinh/thaythanh-a01-h3.jpeg
+a) Trong suốt quá trình nhựa hấp thụ nhiệt lượng từ mỏ hàn để nóng chảy, nhiệt độ của khối nhựa tại vị trí đó luôn giữ không đổi cho đến khi toàn bộ khối nhựa chuyển sang trạng thái lỏng. (S)
+b) Khối lượng riêng của phần nhựa tại vị trí vết nứt luôn được bảo toàn và không thay đổi trong suốt chu trình từ lúc nóng chảy đến khi đông đặc hoàn toàn. (S)
+c) Sau khi đông đặc, mối hàn liên kết rất chắc chắn; hiện tượng này chứng tỏ tại trạng thái ổn định mới, lực hút giữa các phân tử nhựa tại vị trí hàn có độ lớn vượt trội hoàn toàn so với lực đẩy phân tử. (S)
+d) Nhựa khi bị nung quá nhiệt sẽ cháy và sinh ra khí độc. Để hạn chế điều này, người thợ nên tăng công suất mỏ hàn lên tối đa nhằm đẩy nhanh tốc độ chảy của nhựa và rút ngắn thời gian hàn. (S)
+Lời giải: a) Sai: . Nhựa là chất vô định hình, không có nhiệt độ nóng chảy xác định. Khi nung nóng, nhựa mềm đi rồi hóa lỏng dần đồng thời nhiệt độ liên tục tăng lên.
+b) Sai: Khi nhựa nóng chảy, thể tích của nó thường tăng lên (giãn nở nhiệt và thay đổi cấu trúc khoảng cách phân tử), dẫn đến khối lượng riêng thay đổi mặc dù khối lượng được bảo toàn.
+c) Sai: Ở trạng thái cân bằng ổn định của chất rắn, lực hút và lực đẩy giữa các phân tử cân bằng nhau về độ lớn. Mối hàn chắc chắn là do các liên kết phân tử được thiết lập lại bền vững, không phải do lực hút thắng lực đẩy.
+d) Sai: Tăng công suất tối đa khiến nhiệt độ đầu mỏ hàn tăng cực cao, vượt ngưỡng chịu nhiệt càng làm nhựa bị phân hủy, cháy khét và sinh nhiều khí độc hơn.
+
+Câu 3. Năm 1827, khi làm thí nghiệm quan sát các hạt phấn hoa rất nhỏ trong nước bằng kính hiển vi, Brown thấy chúng chuyển động hỗn loạn, không ngừng. Chuyển động này được gọi là chuyển động Brown.
+Hình: de/hinh/thaythanh-a01-h4.png
+a) Các hạt phấn hoa trong nước chuyển động là do bị các phân tử nước chuyển động không ngừng va chạm vào. (Đ)
+b) Thí nghiệm này cho thấy một cách gián tiếp chuyển động không ngừng của các phân tử. (Đ)
+c) Khi tăng nhiệt độ của nước thì thấy các hạt phấn hoa chuyển động nhanh lên, điểu đó chứng tỏ các phân tử nước đã chuyển động nhanh hơn. (Đ)
+d) Nếu thay các hạt phấn hoa bằng viên bi sắt thì viên bi sắt sẽ chìm xuống và nằm yên dưới đáy. Điều này chứng tỏ không có sự va chạm giữa các phân tử nước và viên bi sắt. (S)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Đúng: 
+d) Sai: Viên bi sắt có **khối lượng và kích thước quá lớn** so với các phân tử nước. Các phân tử nước vẫn va chạm vào viên bi sắt từ mọi phía, nhưng do lực va chạm từ các phân tử siêu nhỏ này không đủ lớn để làm dịch chuyển một vật thể nặng như viên bi sắt, và các lực va chạm từ mọi hướng lúc này gần như tự triệt tiêu lẫn nhau (đạt trạng thái cân bằng lực). Vì vậy, viên bi sắt chìm xuống và nằm yên là do trọng lực, chứ không phải do không có sự va chạm.
+
+Câu 4. Hình bên là đồ thị biểu diễn sự phụ thuộc của hợp lực tương tác giữa hai phân tử F vào khoảng cách r giữa chúng.
+Hình: de/hinh/thaythanh-a01-h5.png
+a) Khi $r = r_{0}$ thì không còn lực đẩy và lực hút phân tử. (S)
+b) Khi $r = r_{1}$ thì không còn lực hút phân tử. (S)
+c) Khi $r = r_{1}$ thì hợp lực tương tác phân tử có tác dụng đẩy. (Đ)
+d) Khi $r = r_{2}$ thì lực hút phân tử mạnh hơn lực đẩy phân tử. (Đ)
+Lời giải: a) Sai: Khi $r = r_{0}$ thì lực đẩy và lực hút cân bằng
+b) Sai: Khi $r = r_{1}$ thì vẫn có lực đẩy và lực hút
+c) Đúng: Vì lực đẩy mạnh hơn lực hút
+d) Đúng: 
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một tinh thể bị nấu chảy thành chất lỏng nóng và sau đó nguội đi. Bảng bên dưới ghi lại nhiệt độ của chất lỏng nóng theo thời gian.
+| Thời gian (phút)                          | 0   | 5   | 10  | 15  | 20  | 25  | 30  |
+| Nhiệt độ $\left( \ ^{\circ}C \right.\ $ ) | 100 | 85  | 72  | 72  | 72  | 67  | 61  |
+Nhiệt độ nóng chảy của tinh thể là bao nhiêu $\ ^{\circ}C$?
+Đáp án: 72
+Lời giải: Trả lời ngắn: 72
+
+Câu 2. Một khối nước đá có nhiệt độ ${- 3,5}^{\circ}C.$ Nhiệt độ của khối nước đá đó phải tăng thêm bao nhiêu độ C để chuyển thành thể lỏng? (biết điểm nóng chảy của nước đá là $0^{\circ}C$)
+Đáp án: 3,5
+Lời giải: Từ $- {3,5}^{o}C$ lên $0^{o}C$ là tăng thêm ${3,5}^{o}C$
+Trả lời ngắn: 3,5
+
+Câu 3. Bảng dưới đây ghi nhiệt độ nóng chảy (đông đặc) của một số chất.
+| Chất                           | Đồng | Vàng | Bạc | Nước | Thủy ngân | Rượu      |
+| Nhiệt độ nóng chảy ($\ ^{o}$C) | 1083 | 1063 | 960 | 0    | $$- 39$$  | $$- 114$$ |
+Ở nhiệt độ 25°C, có bao nhiêu chất ở thể rắn?
+Đáp án: 3
+Lời giải: Đồng, Vàng, Bạc có nhiệt độ nóng chảy lớn hơn $25^{o}$C nên khi ở $25^{o}$C sẽ là thể rắn.
+Trả lời ngắn: 3
+
+Câu 4. Đồ thị hình bên dưới mô tả quá trình đun nóng một khối nước đá. Dựa vào đồ thị, hãy xác định thời gian diễn ra quá trình nóng chảy của khối nước đá theo đơn vị phút.
+Hình: de/hinh/thaythanh-a01-h6.png
+Đáp án: 1,5
+Lời giải: Thời gian diễn ra quá trình nóng chảy của khối nước đá là 1,5 phút
+Trả lời ngắn: 1,5
+
+Câu 5. Người ta đã chỉ ra được các nguyên tử của nguyên tố nhôm (Al) sắp xếp tuần hoàn tạo thành một mạng tinh thể (tâm mặt) gồm các ô hình lập phương giống hệt nhau có chung một mặt. Ở mỗi ô lập phương nhỏ nhất (còn gọi là ô mạng cơ sở) có 8 nguyên tử nằm ở 8 đỉnh và 6 nguyên tử nằm tại tâm của 6 mặt của hình lập phương cơ sở (như ở hình vẽ). Biết chiều dài cạnh của mỗi ô lập phương cơ sở là $a = 405pm$ và khối lượng của mỗi nguyên tử Al là $m = 4,483.10^{- 26}\text{ }kg$. Hãy xác định khối lượng riêng của Al theo đơn vị $kg/m^{3}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-a01-h7.jpeg
+Đáp án: 2699
+Lời giải: Một ô mạng có thể tích là $a^{3}$ gồm:
++ 8 nguyên tử ở đỉnh, mỗi nguyên tử ở đỉnh chỉ đóng góp 1/8 cho ô mạng (7/8 nguyên tử đó bị nằm ngoài ô mạng đang xét)
++ 6 nguyên tử nằm ở tâm của 6 mặt, mỗi nguyên tử chỉ đóng góp 1/2 cho ô mạng (1/2 nguyên tử đó bị nằm ngoài ô mạng đang xét)
+$\text{⇒}$ tổng đóng góp cho 1 ô mạng là $8.\frac{1}{8} + 6.\frac{1}{2} = 4$ nguyên tử
+Trả lời ngắn: 2699
+Hình: de/hinh/thaythanh-a01-h9.png
+
+Câu 6. Bằng các nghiên cứu, người ta phát hiện ra rằng các nguyên tử của nguyên tố X sắp xếp tuần hoàn tạo thành mạng tinh thể gồm các ô hình lập phương giống hệt nhau xếp chồng lên nhau (Hình a). Ở mỗi ô lập phương nhỏ nhất (gọi là ô mạng cơ sở) có một nguyên tử nằm tại tâm và ở mỗi đỉnh của nó đều có một nguyên tử (Hình b). Biết rằng chiều dài cạnh của mỗi ô lập phương cơ sở là $a = 2,87.10^{- 10}\text{ }m$. Biết khối lượng mỗi nguyên tử X là $9,3.10^{- 26}\text{ }kg$. Khối lượng riêng của nguyên tố X là bao nhiêu $kg/m^{3}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-a01-h8.png
+Đáp án: 7868
+Lời giải: Một ô mạng có thể tích là $a^{3}$ gồm:
++ 8 nguyên tử ở đỉnh, mỗi nguyên tử ở đỉnh chỉ đóng góp 1/8 cho ô mạng (7/8 nguyên tử đó bị nằm ngoài ô mạng đang xét)
++ 1 nguyên tử ở tâm của ô mạng
+$\text{⇒}$ tổng đóng góp cho 1 ô mạng là $8.\frac{1}{8} + 1 = 2$ nguyên tử
+Trả lời ngắn: 7868
+Hình: de/hinh/thaythanh-a01-h10.png

@@ -1,0 +1,219 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A20
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. $\text{Wb}$ là đơn vị của
+A. suất điện động.
+B. cảm ứng từ.
+*C. từ thông.
+D. điện năng.
+Lời giải: Weber ($\text{Wb}$) là đơn vị đo từ thông. **Chọn C**
+
+Câu 2. Một trong những thông số cần thiết của chất làm mát động cơ nhiệt là
+A. có khối lượng riêng lớn.
+*B. có nhiệt dung riêng lớn.
+C. có nhiệt nóng chảy riêng lớn.
+D. có nhiệt độ nóng chảy lớn.
+Lời giải: **Chọn B**
+
+Câu 3. Khi từ thông qua một khung dây là $\Phi = \Phi_{0}cos\left( \omega t + \frac{\pi}{2} \right)$ thì suất điện động cảm ứng trên khung dây là $e = E_{0}cos(\omega t + \varphi)$. Biết $\Phi_{0},E_{0}$ và $\omega$ là các hằng số dương. Giá trị của $\varphi$ là
+A. $- \frac{\pi}{2}$.
+*B. 0.
+C. $\frac{\pi}{2}$.
+D. $\pi$.
+Lời giải: $e$ trễ pha hơn $\Phi$ là $\frac{\pi}{2}$ ⇒ $\varphi = 0$. **Chọn B**
+
+Câu 4. Trong quá trình một lượng khí lí tưởng nhất định biến đổi đẳng nhiệt, đại lượng nào sau đây không thay đổi?
+A. Mật độ phân tử khí.
+B. Áp suất khí.
+*C. Động năng trung bình của các phân tử.
+D. Thể tích khí.
+Lời giải: Động năng tịnh tiến trung bình của phân tử khí lí tưởng là $\overline{E_{đ}} = \frac{3}{2}kT$, chỉ phụ thuộc vào nhiệt độ tuyệt đối $T$. Trong quá trình đẳng nhiệt, $T = \text{const}$ nên động năng trung bình không đổi. **Chọn C**
+
+Câu 5. Quá trình nào sau đây là sự chuyển thể?
+A. Làm nóng khối sắt đến $100^{\circ}\text{C}$.
+B. Quả bóng bay phồng lên dần khi được bơm hơi.
+C. Chia khối băng lớn thành các khối nhỏ hơn.
+*D. Sự tan chảy của băng và tuyết.
+Lời giải: Sự tan chảy của băng và tuyết là quá trình nóng chảy (chuyển từ thể rắn sang thể lỏng).
+**Chọn D**
+
+Câu 6. Sự chuyển động hỗn loạn của các hạt phấn hoa lơ lửng trong nước có thể minh họa cho điều nào dưới đây?
+A. Giữa các phân tử có lực đẩy.
+B. Giữa các phân tử có lực hút.
+C. Các phân tử phấn hoa chuyển động hỗn loạn.
+*D. Các phân tử nước chuyển động không ngừng.
+Lời giải: Chuyển động Brown của các hạt phấn hoa lơ lửng trong nước là do các phân tử nước chuyển động nhiệt không ngừng va chạm không cân bằng vào hạt phấn hoa từ mọi phía. **Chọn D**
+
+Câu 7. Trong hệ SI, đơn vị của từ thông là vêbe ($Wb$). Phát biểu nào sau đây phản ánh đúng bản chất vật lí của đại lượng này?
+A. Từ thông là đại lượng vectơ đặc trưng cho độ mạnh yếu của từ trường tại một điểm.
+B. Từ thông qua một diện tích kín luôn dương và tỉ lệ thuận với cảm ứng từ tại tâm diện tích đó.
+*C. Từ thông là đại lượng vô hướng có dấu, đặc trưng cho số đường sức từ xuyên qua diện tích đang xét.
+D. Đơn vị $Wb$ tương đương với $T/m^{2}$ và chỉ xác định khi khung dây có dòng điện chạy qua.
+Lời giải: Từ thông $\Phi = BScos\alpha$ là đại lượng vô hướng có dấu (phụ thuộc góc $\alpha$), đặc trưng cho số đường sức từ xuyên qua diện tích $S$. Đơn vị $Wb = T.m^{2}$. **Chọn C**
+
+Câu 8. Xét hai khối khí lí tưởng có cùng số mol ở cùng nhiệt độ tuyệt đối $T$: khối thứ nhất là khí đơn nguyên tử, khối thứ hai là khí thực ở áp suất rất cao. Phát biểu nào sau đây đúng về nội năng của chúng?
+A. Nội năng của cả hai khối khí chỉ phụ thuộc vào nhiệt độ $T$ và bằng nhau.
+*B. Nội năng của khối khí lí tưởng đơn nguyên tử chỉ gồm tổng động năng chuyển động nhiệt của các phân tử, còn nội năng của khối khí thực còn phụ thuộc vào thể tích.
+C. Nội năng của khối khí lí tưởng đơn nguyên tử phụ thuộc vào cả áp suất và thể tích ở nhiệt độ không đổi.
+D. Thế năng tương tác phân tử của khí lí tưởng đơn nguyên tử khác không và tăng khi khối khí giãn đẳng nhiệt.
+Lời giải: Khí lí tưởng bỏ qua thế năng tương tác phân tử nên nội năng chỉ gồm tổng động năng nhiệt (chỉ phụ thuộc $T$). Khí thực ở áp suất cao có lực tương tác phân tử đáng kể nên nội năng gồm cả động năng và thế năng tương tác (phụ thuộc vào $V$). **Chọn B**
+
+Câu 9. Trong suốt quá trình nóng chảy của một chất rắn kết tinh tinh khiết khi được đun nóng đều đặn ở áp suất không đổi, nguyên nhân khiến nhiệt độ của chất không tăng dù vẫn tiếp tục nhận nhiệt lượng từ bên ngoài là do
+A. nhiệt lượng cung cấp được dùng toàn bộ để thực hiện công đẩy khí quyển xung quanh.
+B. động năng trung bình của các phân tử giảm dần để bù trừ cho sự tăng thế năng.
+*C. nhiệt lượng nhận vào chủ yếu làm tăng thế năng tương tác giữa các phân tử nhằm phá vỡ cấu trúc mạng tinh thể.
+D. quá trình nóng chảy của tinh thể làm giảm nhiệt dung riêng của chất về giá trị bằng không.
+Lời giải: Khi tinh thể nóng chảy ở nhiệt độ không đổi, động năng trung bình của phân tử không đổi; nhiệt lượng nhận vào dùng để thắng lực liên kết tinh thể, làm tăng thế năng tương tác phân tử. **Chọn C**
+
+Câu 10. Một lượng khí lí tưởng xác định thực hiện quá trình giãn nở đẳng nhiệt. Trong quá trình này, đại lượng nào sau đây giảm?
+A. Động năng tịnh tiến trung bình của các phân tử khí.
+B. Nội năng của lượng khí.
+C. Tốc độ căn quân phương của các phân tử khí.
+*D. Mật độ phân tử khí và tần số va chạm lên một đơn vị diện tích thành bình.
+Lời giải: Trong quá trình giãn nở đẳng nhiệt ($T = const$): động năng trung bình, tốc độ căn quân phương và nội năng không đổi; thể tích tăng làm mật độ phân tử $n_{0} = N/V$ giảm và tần số va chạm lên thành bình giảm. **Chọn D**
+
+Câu 11. Quan sát chuyển động Brown của các hạt phấn hoa rất nhỏ lơ lửng trong nước bằng kính hiển vi. Kết luận nào sau đây phản ánh đúng cơ chế vật lí của hiện tượng này?
+A. Hạt phấn hoa tự chuyển động nhiệt hỗn loạn tương tự như một phân tử nước đơn lẻ.
+*B. Các va chạm không cân bằng từ các phân tử nước chuyển động nhiệt không ngừng lên bề mặt hạt phấn hoa làm hạt đổi hướng liên tục.
+C. Khi tăng kích thước hạt phấn hoa lên nhiều lần, chuyển động Brown trở nên mạnh mẽ hơn do diện tích nhận va chạm lớn hơn.
+D. Khi hạ nhiệt độ của nước xuống, lực đẩy giữa các phân tử nước tăng lên làm hạt phấn hoa chuyển động chậm lại.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn của các hạt lơ lửng (nhiều phân tử kết tụ) do chịu tác dụng va chạm không cân bằng từ các phân tử chất lỏng/khí chuyển động nhiệt hỗn loạn xung quanh. **Chọn B**
+
+Câu 12. Theo thuyết động học phân tử chất khí và mô hình lực tương tác phân tử, xét khoảng cách $r$ giữa hai phân tử và khoảng cách cân bằng $r_{0}$. Phát biểu nào sau đây đúng?
+A. Khi $r < r_{0}$, lực hút giữa hai phân tử triệt tiêu hoàn toàn và chỉ còn lực đẩy tác dụng.
+B. Tại $r = r_{0}$, lực hút và lực đẩy giữa hai phân tử đều bằng không.
+*C. Trong chất khí lí tưởng, kích thước phân tử được coi là rất nhỏ so với khoảng cách trung bình giữa chúng nên lực tương tác phân tử đáng kể chỉ xuất hiện khi va chạm.
+D. Bản chất của lực tương tác phân tử là lực hấp dẫn vạn vật giữa các khối lượng phân tử.
+Lời giải: Ở $r = r_{0}$ lực hút và lực đẩy cân bằng nhau (không phải bằng không). Bản chất lực tương tác phân tử là lực điện từ. Trong khí lí tưởng, phân tử chỉ tương tác đáng kể khi va chạm. **Chọn C**
+
+Câu 13. Xét một khối nước đá tinh khiết đang tan chảy hoàn toàn ở nhiệt độ $T_{0}$ (ứng với điểm nóng chảy chuẩn của nước) thành nước lỏng ở cùng nhiệt độ $T_{0}$. Nhận xét nào sau đây không chính xác?
+A. Quá trình này là quá trình thu nhiệt.
+B. Động năng trung bình chuyển động nhiệt của các phân tử nước ở trạng thái rắn và trạng thái lỏng bằng nhau.
+C. Tổng thế năng tương tác của các phân tử tăng lên khi chuyển từ thể rắn sang thể lỏng.
+*D. Vì nhiệt độ ở điểm nóng chảy chuẩn bằng không trên thang Celsius nên động năng trung bình của các phân tử bằng không.
+Lời giải: Nhiệt độ $0{^\circ}C$ tương ứng với nhiệt độ tuyệt đối $T = 273,15K > 0$, nên động năng trung bình của các phân tử khác không. **Chọn D**
+
+Câu 14. Một khung dây dẫn phẳng quay đều với tốc độ góc $\omega$ quanh một trục cố định nằm trong mặt phẳng khung dây và vuông góc với các đường sức của một từ trường đều $\overrightarrow{B}$. Tại thời điểm suất điện động cảm ứng trong khung đạt giá trị cực đại về độ lớn, góc hợp bởi vectơ pháp tuyến $\overrightarrow{n}$ của mặt phẳng khung dây và vectơ cảm ứng từ $\overrightarrow{B}$ có thể bằng
+A. $0$ hoặc $\pi$.
+*B. $\pi/2$.
+C. $\pi/4$.
+D. $\pi/3$.
+Lời giải: Suất điện động cảm ứng $e = - \Phi'(t)$ đạt độ lớn cực đại khi $\Phi = 0$, tức mặt phẳng khung dây song song với đường sức từ, hay vectơ pháp tuyến $\overrightarrow{n}$ vuông góc với $\overrightarrow{B}$ ($\alpha = \pi/2$). **Chọn B**
+
+Câu 15. Cung cấp nhiệt lượng đều đặn cho hai mẫu chất rắn kết tinh $A$ và $B$ có cùng khối lượng ban đầu từ cùng một nhiệt độ $T_{0}$. Đồ thị biểu diễn sự phụ thuộc của nhiệt độ $T$ theo nhiệt lượng $Q$ nhận được như hình vẽ. Kết luận nào sau đây là **đúng**?
+Hình: de/hinh/thaythanh-a20-h2.png
+A. Ở trạng thái rắn, nhiệt dung riêng của chất $A$ lớn hơn của chất $B$; nhiệt nóng chảy riêng của chất $A$ cũng lớn hơn của chất $B$.
+*B. Ở trạng thái rắn, nhiệt dung riêng của chất $A$ nhỏ hơn của chất $B$; nhiệt nóng chảy riêng của chất $A$ cũng nhỏ hơn của chất $B$.
+C. Ở trạng thái rắn, nhiệt dung riêng của chất $A$ nhỏ hơn của chất $B$, còn nhiệt nóng chảy riêng của chất $A$ lớn hơn của chất $B$.
+D. Ở trạng thái rắn, nhiệt dung riêng của chất $A$ lớn hơn của chất $B$, còn nhiệt nóng chảy riêng của chất $A$ nhỏ hơn của chất $B$.
+Lời giải: Từ $Q = mc\Delta T \Rightarrow c = Q/(m\Delta T)$, trên đồ thị $T - Q$ độ dốc tỉ lệ nghịch với $c$. Ở trạng thái rắn, đường biểu diễn của chất $A$ dốc hơn chất $B$ (cùng khối lượng $m$) nên $c_{A} < c_{B}$. Đoạn nằm ngang biểu diễn quá trình nóng chảy $Q = \lambda m$: đoạn nằm ngang của $A$ ngắn hơn của $B$ nên $\lambda_{A} < \lambda_{B}$. **Chọn B**
+
+Câu 16. Như hình vẽ, một piston chia xilanh thành hai khoang chứa khí lí tưởng $A$ và $B$. Toàn bộ xilanh, piston và thanh nối đều được bọc cách nhiệt tuyệt đối với môi trường bên ngoài. Ban đầu hệ cân bằng. Kéo thanh nối ra ngoài thật chậm (coi khí biến đổi chuẩn tĩnh, không rò rỉ khí). Khi đó, nội năng của khí trong hai khoang thay đổi như thế nào?
+Hình: de/hinh/thaythanh-a20-h3.png
+A. Nội năng của khí $A$ tăng và nội năng của khí $B$ giảm.
+*B. Nội năng của khí $A$ giảm và nội năng của khí $B$ tăng.
+C. Nội năng của cả hai khoang khí $A$ và $B$ đều tăng.
+D. Nội năng của khí $A$ giảm và nội năng của khí $B$ không đổi.
+Lời giải: Hệ cách nhiệt hoàn toàn ($Q = 0$). Khi kéo thanh nối ra ngoài (sang phải), piston dịch chuyển sang phải làm khoang $A$ giãn nở (khí $A$ thực hiện công ra ngoài $\Rightarrow$ nội năng khí $A$ giảm) và khoang $B$ bị nén (khí $B$ nhận công $\Rightarrow$ nội năng khí $B$ tăng). **Chọn B**
+
+Câu 17. Một lượng khí lí tưởng xác định chuyển từ trạng thái đầu sang trạng thái cuối sao cho tích $pV$ luôn giữ không đổi trong suốt quá trình biến đổi nhưng thể tích $V$ tăng lên. Theo nguyên lí I nhiệt động lực học, trong quá trình này lượng khí
+*A. nhận nhiệt lượng và thực hiện công, độ biến thiên nội năng bằng không.
+B. tỏa nhiệt lượng và nhận công, nội năng tăng.
+C. không trao đổi nhiệt với bên ngoài và thực hiện công.
+D. nhận nhiệt lượng và không thực hiện công, nội năng tăng.
+Lời giải: Tích $pV = nRT$ không đổi nên $T$ không đổi, suy ra $\Delta U = 0$. Thể tích $V$ tăng nên khí thực hiện công ($A < 0$). Theo nguyên lí I: $\Delta U = Q + A = 0 \Rightarrow Q = - A > 0$ (khí nhận nhiệt lượng). **Chọn A**
+
+Câu 18. Thả rơi tự do một thanh nam châm thẳng (cực Bắc hướng xuống) dọc theo trục thẳng đứng đi qua tâm của một vòng dây dẫn tròn bằng đồng nằm ngang. So sánh hai trường hợp: vòng dây kín hoàn toàn (trường hợp $1$) và vòng dây có một khe hở rất nhỏ (trường hợp $2$). Phát biểu nào sau đây là đúng?
+A. Ở cả hai trường hợp, nam châm luôn rơi với gia tốc bằng gia tốc trọng trường $g$.
+*B. Trong trường hợp $1$, dòng điện cảm ứng đổi chiều đúng tại thời điểm tâm nam châm đi qua mặt phẳng vòng dây và nam châm luôn chịu lực cản từ trường trong cả quá trình tiến lại gần lẫn rời xa vòng dây.
+C. Trong trường hợp $2$, suất điện động cảm ứng vẫn xuất hiện nhưng nam châm vẫn chịu lực cản từ trường tương đương trường hợp $1$.
+D. Trong trường hợp $1$, khi nam châm đi qua tâm vòng dây và rời ra xa bên dưới, từ trường cảm ứng hướng lên để đẩy nam châm xuống nhanh hơn.
+Lời giải: Theo định luật Lenz, khi vòng dây kín, dòng điện cảm ứng luôn sinh ra từ trường chống lại sự biến thiên từ thông: cản trở nam châm khi tiến lại gần và kéo giữ lại khi nam châm rời xa; dòng điện đổi chiều đúng lúc từ thông qua vòng dây đạt cực đại (tâm nam châm đi qua mặt phẳng vòng dây). Khi vòng dây hở, không có dòng điện cảm ứng nên không có lực cản từ trường. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh thực hiện thí nghiệm khảo sát mối liên hệ giữa áp suất $p$ và thể tích $V$ của một lượng khí xác định ở nhiệt độ không đổi (định luật Boyle) bằng bộ dụng cụ gồm: xilanh chia độ có piston di chuyển được, nối với một áp kế thông qua một ống dẫn khí như hình vẽ. Bỏ qua sự rò rỉ khí.
+Hình: de/hinh/thaythanh-a20-h4.png
+a) Trong quá trình thí nghiệm, cần dịch chuyển piston thật chậm và chờ một khoảng thời gian ngắn trước khi đọc số chỉ áp kế để nhiệt độ khối khí kịp cân bằng với môi trường xung quanh. (Đ)
+b) Nếu học sinh cầm tay trực tiếp vào phần thân xilanh chứa khí trong lúc nén khí làm nhiệt độ khí tăng lên thì đường biểu diễn trên đồ thị $p - V$ dịch chuyển ra xa gốc tọa độ hơn so với đường đẳng nhiệt chuẩn. (Đ)
+c) Khi học sinh chỉ đọc giá trị thể tích $V_{xilanh}$ trên vạch chia xilanh mà bỏ qua phần thể tích khí chết $V_{0}$ nằm trong ống dẫn nối tới áp kế, đồ thị thực nghiệm biểu diễn $p$ theo $1/V_{xilanh}$ vẫn là một đường thẳng đi qua gốc tọa độ. (S)
+d) Để kiểm chứng định luật Boyle một cách tin cậy nhất với sai số hệ thống $V_{0}$ chưa biết, có thể vẽ đồ thị sự phụ thuộc của $1/p$ theo $V_{xilanh}$; nếu thu được đường thẳng cắt trục hoành tại giá trị âm thì độ lớn giao điểm đó chính là $V_{0}$. (Đ)
+Lời giải: a) Đúng: Dịch chuyển chậm giúp quá trình gần với đẳng nhiệt chuẩn tĩnh, tránh làm khí nóng lên khi nén hoặc lạnh đi khi giãn.
+b) Đúng: Khi nhiệt độ $T$ tăng, tích $pV = nRT$ tăng lên, làm đường đẳng nhiệt dịch chuyển lên trên, ra xa gốc tọa độ.
+c) Sai: Khi đó thể tích thực của khí là $V = V_{xilanh} + V_{0}$. Phương trình là $p\left( V_{xilanh} + V_{0} \right) = const \Rightarrow p = \frac{const}{V_{xilanh} + V_{0}}$, nên đồ thị $p$ theo $1/V_{xilanh}$ không phải là đường thẳng.
+d) Đúng: Từ $p\left( V_{xilanh} + V_{0} \right) = C \Rightarrow \frac{1}{p} = \frac{1}{C}V_{xilanh} + \frac{V_{0}}{C}$. Đây là hàm bậc nhất của $1/p$ theo $V_{xilanh}$; tại $1/p = 0$ ta có $V_{xilanh} = - V_{0}$.
+
+Câu 2. Một chiếc ô tô được bơm căng lốp vào buổi sáng sớm khi trời mát mẻ, sau đó di chuyển liên tục với tốc độ cao trên đường cao tốc vào buổi trưa nắng gắt. Xe được trang bị hệ thống cảm biến áp suất lốp (TPMS) gắn bên trong lốp. Coi thể tích bên trong lốp xe thay đổi không đáng kể và lốp không bị rò rỉ khí.
+a) Khi xe chạy trên đường cao tốc, nhiệt độ khí trong lốp tăng lên do hấp thụ nhiệt từ mặt đường nóng và sự biến đổi cơ năng ma sát lăn thành nhiệt năng, làm tăng động năng trung bình của các phân tử khí và dẫn tới tăng áp suất lốp. (Đ)
+b) Vì thể tích lốp coi như không đổi nên trong quá trình lốp nóng lên, khối khí bên trong lốp đã thực hiện một công dương lớn lên thành lốp để đẩy áp suất tăng cao. (S)
+c) Nếu tài xế xả bớt một phần khí ra khỏi lốp ngay khi lốp đang nóng để đồng hồ TPMS hạ về đúng mức áp suất tiêu chuẩn lúc sáng, thì sau khi xe dừng qua đêm và lốp nguội hoàn toàn, lốp xe sẽ bị non hơi hơn so với mức tiêu chuẩn. (Đ)
+d) Việc bơm lốp bằng khí nitơ khô thay cho không khí ẩm thông thường giúp áp suất lốp ổn định hơn khi thay đổi nhiệt độ, chủ yếu vì hơi nước trong không khí ẩm có thể ngưng tụ hoặc bay hơi thêm làm thay đổi số mol khí trong lốp. (Đ)
+Lời giải: a) Đúng: Nhiệt độ tăng làm động năng trung bình của các phân tử khí tăng, dẫn đến áp suất khí trong lốp tăng.
+b) Sai: Thể tích lốp coi như không đổi ($\Delta V \approx 0$) nên công khí thực hiện bằng không ($A = 0$). Áp suất tăng hoàn toàn do nội năng và nhiệt độ tăng.
+c) Đúng: Xả bớt khí ở nhiệt độ cao làm giảm số mol $n$ trong lốp. Khi nguội về nhiệt độ ban đầu, do $p = nRT/V$ và $n$ đã giảm nên áp suất sẽ thấp hơn mức tiêu chuẩn.
+d) Đúng: Hơi nước trong không khí ẩm dễ chuyển pha (ngưng tụ/bay hơi) theo nhiệt độ làm thay đổi số mol khí trong lốp, khiến áp suất biến động mạnh hơn nitơ khô.
+
+Câu 3. Hệ thống phanh điện từ sử dụng dòng điện xoáy (dòng Foucault) là công nghệ phanh hiện đại được trang bị trên các đoàn tàu cao tốc (như Shinkansen, TGV) và xe cơ giới hạng nặng nhằm nâng cao độ an toàn. Hệ thống bao gồm các nam châm điện cực mạnh gắn cố định trên khung gầm đoàn tàu ngay phía trên bề mặt thanh ray kim loại (làm bằng thép hợp kim có độ dẫn điện tốt). Khi nhận tín hiệu phanh, dòng điện kích từ được đóng vào các cuộn dây nam châm điện để tạo ra từ trường mạnh hướng vuông góc với mặt ray.
+a) Khi tàu đang chuyển động và hệ thống phanh được kích hoạt, chuyển động tương đối giữa nam châm điện và thanh ray kim loại làm từ thông qua các vùng vật liệu trên ray biến thiên liên tục, làm xuất hiện các dòng điện xoáy Foucault khép kín bên trong lòng thanh ray. (Đ)
+b) Theo định luật Lenz, lực từ tương tác giữa từ trường của nam châm điện và các dòng điện xoáy Foucault trong ray luôn có xu hướng chống lại chuyển động tương đối của tàu, đóng vai trò là lực cản làm giảm tốc độ đoàn tàu. (Đ)
+c) Toàn bộ động năng của đoàn tàu bị tiêu hao trong quá trình phanh điện từ được chuyển hóa hoàn toàn thành cơ năng làm biến dạng đàn hồi thanh ray và một phần rất nhỏ tỏa nhiệt ra môi trường xung quanh. (S)
+d) Hệ thống phanh điện từ có ưu điểm là không gây mài mòn cơ học, và lực hãm phanh điện từ có thể giữ cố định đoàn tàu đứng yên lâu dài trên một đoạn đường ray dốc mà hoàn toàn không cần tới sự can thiệp của hệ thống phanh cơ học. (S)
+Lời giải: a) Đúng: Khi tàu chạy, các nam châm điện quét qua các vùng vật liệu khác nhau của ray. Tại mỗi vị trí trên thanh ray kim loại, từ thông biến thiên liên tục sinh ra điện trường xoáy làm xuất hiện các dòng điện Foucault khép kín trong lòng thanh ray.
+b) Đúng: Theo định luật Lenz, dòng điện xoáy sinh ra luôn có từ trường tương tác với từ trường ngoài để cản trở chuyển động tương đối của nguồn sinh ra nó, tạo nên lực từ ngược chiều chuyển động của tàu, chính là lực hãm phanh.
+c) Sai: Phanh điện từ hoạt động theo nguyên tắc cảm ứng điện từ không tiếp xúc, không gây biến dạng cơ học thanh ray. Toàn bộ động năng của đoàn tàu bị tiêu hao được chuyển hóa hoàn toàn thành nhiệt năng làm nóng thanh ray kim loại theo định luật Joule -- Lenz: $Q = I^{2}Rt$.
+d) Sai: Lực hãm phanh điện từ tỉ lệ thuận với cường độ dòng Foucault, mà dòng Foucault lại tỉ lệ với suất điện động cảm ứng. Khi tàu giảm tốc độ về $0$ ($v = 0$), suất điện động triệt tiêu, lực hãm điện từ bằng không. Do đó phanh điện từ không thể giữ tàu đứng yên trên dốc, bắt buộc phải có hệ thống phanh cơ học để cố định tàu.
+
+Câu 4. Một lượng khí lí tưởng xác định thực hiện chu trình biến đổi trạng thái khép kín $A \rightarrow B \rightarrow C \rightarrow D \rightarrow A$ trên hệ tọa độ $(p,T)$ như hình vẽ. Trong đó: đoạn $AB$ song song với trục $OT$; đoạn $BC$ có đường kéo dài đi qua gốc tọa độ $O$; đoạn $CD$ song song với trục $Op$; đoạn $DA$ có đường kéo dài cắt trục $OT$ tại giá trị dương $T_{0}$.
+Hình: de/hinh/thaythanh-a20-h5.png
+a) Trong quá trình $A \rightarrow B$, khí giãn nở đẳng áp, thực hiện công và thu nhiệt lượng từ môi trường ngoài. (Đ)
+b) Trong quá trình $B \rightarrow C$, thể tích của khối khí không đổi nên khí không thực hiện công (Đ)
+c) Trong quá trình $C \rightarrow D$, nhiệt độ khí không đổi nên nội năng không đổi; áp suất giảm chứng tỏ thể tích khí tăng, khí thực hiện công và thu nhiệt. (Đ)
+d) Trong quá trình $D \rightarrow A$, thể tích của khối khí tăng liên tục theo nhiệt độ. (S)
+Lời giải: a) Đúng:: Đoạn $AB$ song song trục $OT$ ($p = const$), $T$ tăng nên $V$ tăng (giãn nở sinh công $A < 0$, nội năng tăng $\Delta U > 0 \Rightarrow Q = \Delta U - A > 0$, thu nhiệt).
+b) Đúng:: Đoạn $BC$ đi qua gốc $O$ trên hệ $(p,T)$ là quá trình đẳng tích ($A = 0$)
+c) Đúng:: Đoạn $CD$ song song trục $Op$ ($T = const \Rightarrow \Delta U = 0$); $p$ giảm nên $V$ tăng, khí thực hiện công ($A < 0$) và thu nhiệt ($Q = - A > 0$).
+d) Sai:: Đường $DA$ có phương trình $p = k\left( T - T_{0} \right)$ với $T_{0} > 0$. Thay vào phương trình trạng thái: $V = \frac{nRT}{k\left( T - T_{0} \right)} = \frac{nR}{k\left( 1 - T_{0}/T \right)}$. Khi đi từ $D$ đến $A$, $T$ tăng nên $T_{0}/T$ giảm, suy ra $1 - T_{0}/T$ tăng và thể tích $V$ **giảm liên tục**.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một lượng khí biến đổi đẳng tích, nhiệt độ tăng thêm $8,4^{\circ}\text{C}$ và áp suất tăng thêm $3\%$. Nhiệt độ ban đầu của khí là bao nhiêu $_{}^{\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 7
+Lời giải: Quá trình đẳng tích: $\frac{\Delta p}{p_{1}} = \frac{\Delta T}{T_{1}} \Rightarrow 0,03 = \frac{8,4}{T_{1}} \Rightarrow T_{1} = 280\text{~K} \Rightarrow t_{1} = 280 - 273 = 7^{\circ}\text{C}.$
+Đáp án: 7
+
+Câu 2. Một chất khí có khối lượng riêng là $6.10^{- 2}\text{~kg/m}^{3}$ và tốc độ căn quân phương của phân tử là $400\text{~m/s}$. Áp suất của khối khí tác dụng lên thành bình là $x.10^{3}\text{~Pa}$. Giá trị của $x$ là bao nhiêu?
+Đáp án: 3,2
+Lời giải: Áp suất của chất khí tác dụng lên thành bình:
+$$p = \frac{1}{3}\rho v_{\text{rms}}^{2} = \frac{1}{3}.6.10^{- 2}.400^{2} = 3200\text{~Pa} = 3,2.10^{3}\text{~Pa}.$$
+Đáp án: 3,2
+
+Câu 3. Một đoạn dây thẳng dài $20\text{~cm}$ mang dòng điện có cường độ $1\text{~A}$ chạy qua được đặt trong từ trường đều với đường sức từ vuông góc với đoạn dây. Lực từ tác dụng lên đoạn dây có độ lớn $0,2\text{~N}$. Độ lớn cảm ứng từ của từ trường là bao nhiêu Tesla?
+Đáp án: 1
+Lời giải: Cảm ứng từ $B$ đặc trưng cho từ trường tại điểm xét, không phụ thuộc vào việc đặt hay rút đoạn dây mang dòng điện ra khỏi từ trường: $B = \frac{F}{Il} = \frac{0,2}{1 \cdot 0,2} = 1\text{~T}.$
+Đáp án: 1
+
+Câu 4. Hai bình kín có thể tích lần lượt là $V_{1} = 2lít$ và $V_{2} = 3lít$ được nối với nhau bằng một ống dẫn nhỏ có thể tích không đáng kể, trên ống có gắn một van khóa ban đầu đóng. Bình $1$ chứa khí lí tưởng ở áp suất $p_{1} = 2atm$ và nhiệt độ $T_{1} = 300K$; bình $2$ chứa cùng loại khí đó ở áp suất $p_{2} = 1atm$ và nhiệt độ $T_{2} = 400K$. Mở van để hai bình thông nhau, đồng thời giữ ổn định nhiệt độ của bình $1$ ở $300K$ và nung nóng bình $2$ giữ ổn định ở nhiệt độ $600K$. Khi hệ đạt trạng thái cân bằng mới, áp suất khí trong hệ bằng bao nhiêu $atm$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,79
+Lời giải: Tổng số mol khí trong hai bình được bảo toàn trước và sau khi mở van: $n_{1} + n_{2} = n_{1}' + n_{2}'$.
+Áp dụng phương trình Clapeyron: $\frac{p_{1}V_{1}}{RT_{1}} + \frac{p_{2}V_{2}}{RT_{2}} = \frac{pV_{1}}{RT_{1}'} + \frac{pV_{2}}{RT_{2}'}$.
+Thay số: $\frac{2.2}{300} + \frac{1.3}{400} = p\left( \frac{2}{300} + \frac{3}{600} \right)$ ⇒ $p = \frac{25}{14} \approx 1,79atm$.
+Đáp án: 1,79
+
+Câu 5. Một bình kín có thể tích không đổi $V = 10\ lít$ chứa khí lí tưởng đơn nguyên tử ở áp suất ban đầu $p = 1,2.10^{5}Pa$. Thực hiện quá trình truyền nhiệt lượng làm tốc độ căn quân phương của các phân tử khí trong bình tăng thêm $20\%$ so với giá trị ban đầu. Nhiệt lượng mà khối khí đã nhận được trong quá trình này là bao nhiêu $J$?
+Đáp án: 792
+Lời giải: Nội năng ban đầu của khối khí lí tưởng đơn nguyên tử:
+$U_{1} = \frac{3}{2}nRT_{1} = \frac{3}{2}pV = 1,5.1,2.10^{5}.10.10^{- 3} = 1800J$.
+Ta có tốc độ căn quân phương $v_{rms} = \sqrt{\frac{3RT}{M}}$. Khi $v_{rms}$ tăng $20\%$ ($v_{2} = 1,2v_{1}$) thì $T_{2} = 1,2^{2}T_{1} = 1,44T_{1}$, suy ra $U_{2} = 1,44U_{1}$.
+Vì quá trình xảy ra trong bình kín có thể tích không đổi ($A = 0$), theo nguyên lí I nhiệt động lực học: $Q = \Delta U = U_{2} - U_{1} = 0,44U_{1} = 0,44.1800 = 792J$.
+Đáp án: 792
+
+Câu 6. Như hình vẽ, hai ray dẫn cố định song song cách nhau $l = 0,5m$ nằm trong mặt phẳng nằm ngang. Đầu bên trái hai ray được nối với nguồn điện có suất điện động $E = 3V$ và điện trở trong $r = 0,5\Omega$. Thanh kim loại $ab$ có khối lượng $m = 0,2kg$, điện trở của phần thanh nối vào mạch là $R = 1\Omega$ (bỏ qua điện trở hai ray), được đặt vuông góc trên hai ray. Toàn bộ hệ nằm trong từ trường đều có cảm ứng từ $B = 1T$, đường sức từ vuông góc với thanh $ab$, hợp góc $\alpha = 60{^\circ}$ với mặt phẳng nằm ngang và có chiều sao cho lực từ tác dụng lên thanh hướng lên trên và sang phải. Lấy $g = 10{m/s}^{2}$. Để thanh $ab$ đứng yên không trượt trên hai ray, hệ số ma sát nghỉ giữa thanh và hai ray phải có giá trị tối thiểu bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/thaythanh-a20-h6.png
+Đáp án: 0,58
+Lời giải: Cường độ dòng điện chạy qua thanh $ab$: $I = \frac{E}{r + R} = \frac{3}{0,5 + 1} = 2A$.
+Độ lớn lực từ tác dụng lên thanh $ab$: $F = BIl = 1.2.0,5 = 1N$.
+Dòng điện đi ra cực dương và đi vào cực âm ⇒ dòng điện qua thanh từ a đến b
+Áp dụng quy tắc bàn tay trái được $\overrightarrow{F}$ hợp với mặt phẳng ngang góc $\theta = 90{^\circ} - 60{^\circ} = 30{^\circ}$
+Các thành phần của lực từ: $F_{x} = Fcos30{^\circ} = \frac{\sqrt{3}}{2}N$; $F_{y} = Fsin30{^\circ} = 0,5N$.
+Phản lực của hai ray lên thanh: $N = mg - F_{y} = 0,2.10 - 0,5 = 1,5N$.
+Điều kiện thanh đứng yên không trượt: $F_{x} \leq \mu N \Rightarrow \mu \geq \frac{F_{x}}{N} = \frac{\sqrt{3}/2}{1,5} = \frac{\sqrt{3}}{3} \approx 0,58$.
+Đáp án: 0,58

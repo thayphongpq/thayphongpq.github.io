@@ -1,0 +1,222 @@
+Đề thi thử thầy Thái Văn Thành – Đề chuẩn cấu trúc 2027 – Đề 01
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong phòng thí nghiệm Vật lí nhiệt, khi làm việc với bình chứa nitơ lỏng hoặc thiết bị làm lạnh sâu, biển báo nào dưới đây cảnh báo khu vực có nhiệt độ thấp nguy hiểm?
+Hình: de/hinh/thaythanh-01-h2.png
+A. Biển báo A
+B. Biển báo B
+*C. Biển báo C
+D. Biển báo D
+Lời giải: Biển báo A cảnh báo bề mặt nóng; biển báo B cảnh báo chất dễ cháy; biển báo C (hình bông tuyết) cảnh báo nhiệt độ thấp nguy hiểm; biển báo D cảnh báo chất phóng xạ. **Chọn C**
+
+Câu 2. Xét ba hạt nhân có số khối $A$ lần lượt ứng với: hạt nhân $X$ ($A = 2$), hạt nhân $Y$ ($A = 56$), và hạt nhân $Z$ ($A = 235$). Thứ tự sắp xếp tăng dần mức độ bền vững của ba hạt nhân này là
+*A. $X,Z,Y$.
+B. $Z,Y,X$.
+C. $X,Y,Z$.
+D. $Y,Z,X$.
+Lời giải: Hạt nhân có số khối trung bình $50 \leq A \leq 80$ (như $Y$) có năng lượng liên kết riêng lớn nhất nên bền vững nhất; hạt nhân rất nhẹ ($X$) kém bền nhất; hạt nhân nặng ($Z$) bền hơn $X$ nhưng kém bền hơn $Y$. **Chọn A**
+
+Câu 3. Nhiệt hóa hơi riêng của một chất lỏng nguyên chất phụ thuộc vào yếu tố nào sau đây?
+*A. Bản chất của chất lỏng và nhiệt độ (hoặc áp suất) tại đó chất lỏng hóa hơi.
+B. Khối lượng của khối chất lỏng và công suất của nguồn nhiệt cung cấp.
+C. Diện tích mặt thoáng của chất lỏng và tốc độ gió thổi trên bề mặt.
+D. Chỉ phụ thuộc vào bản chất của chất lỏng.
+Lời giải: Nhiệt hóa hơi riêng $L$ phụ thuộc vào bản chất của chất lỏng và giảm khi nhiệt độ hóa hơi tăng (tức phụ thuộc vào áp suất khí trên mặt thoáng vì nhiệt độ sôi thay đổi theo áp suất). $L$ không phụ thuộc vào khối lượng chất lỏng hay diện tích mặt thoáng. **Chọn A**
+
+Câu 4. Xét hai vật rắn đồng chất tiếp xúc nhiệt với nhau trong một hệ cô lập. Điều kiện cần và đủ để có sự truyền nhiệt tự phát từ vật (1) sang vật (2) là
+A. nội năng của vật (1) lớn hơn nội năng của vật (2).
+B. nhiệt dung riêng của vật (1) lớn hơn nhiệt dung riêng của vật (2).
+*C. động năng chuyển động nhiệt trung bình của phân tử vật (1) lớn hơn của vật (2).
+D. tổng động năng chuyển động nhiệt của toàn bộ phân tử vật (1) lớn hơn của vật (2).
+Lời giải: Chiều truyền nhiệt tự phát chỉ phụ thuộc vào sự chênh lệch nhiệt độ (từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn), không phụ thuộc vào nội năng tổng cộng hay nhiệt dung riêng. Theo thuyết động học phân tử, nhiệt độ tuyệt đối tỉ lệ thuận với động năng chuyển động nhiệt trung bình của mỗi phân tử. **Chọn C**
+
+Câu 5. Một lượng khí lí tưởng chuyển từ trạng thái $\left( p_{0},V_{0} \right)$ sang trạng thái $\left( p_{0},2V_{0} \right)$ theo hai cách: cách (1) là quá trình giãn nở đẳng áp; cách (2) gồm hai giai đoạn liên tiếp là làm nóng đẳng tích rồi giãn nở đẳng nhiệt đến trạng thái cuối. So sánh độ biến thiên nội năng $\Delta U$ và nhiệt lượng $Q$ mà khối khí nhận được trong hai cách?
+A. ${\Delta U}_{1} > {\Delta U}_{2}$ và $Q_{1} > Q_{2}$.
+B. ${\Delta U}_{1} = {\Delta U}_{2}$ và $Q_{1} > Q_{2}$.
+*C. ${\Delta U}_{1} = {\Delta U}_{2}$ và $Q_{1} < Q_{2}$.
+D. ${\Delta U}_{1} < {\Delta U}_{2}$ và $Q_{1} = Q_{2}$.
+Lời giải: Nội năng là hàm trạng thái nên cùng trạng thái đầu và cuối thì ${\Delta U}_{1} = {\Delta U}_{2}$. Trên đồ thị $p - V$, đường đẳng áp nằm phía dưới đường đẳng nhiệt nên công khí thực hiện ở cách (1) nhỏ hơn cách (2), suy ra $Q_{1} < Q_{2}$. **Chọn C**
+
+Câu 6. Trong quá trình truyền sóng điện từ tự do trong chân không, nhận định nào sau đây mô tả đúng mối liên hệ giữa vectơ cường độ điện trường $\overrightarrow{E}$, vectơ cảm ứng từ $\overrightarrow{B}$ và vectơ vận tốc truyền sóng $\overrightarrow{v}$ tại cùng một điểm?
+A. Dao động của $\overrightarrow{E}$ và $\overrightarrow{B}$ vuông pha nhau.
+*B. Dao động của $\overrightarrow{E}$ và $\overrightarrow{B}$ cùng pha nhau.
+C. Dao động của $\overrightarrow{E}$ và $\overrightarrow{B}$ ngược pha nhau.
+D. Phương của $\overrightarrow{E}$ và $\overrightarrow{B}$ song song với phương truyền sóng $\overrightarrow{v}$.
+Lời giải: Sóng điện từ luôn là sóng ngang; tại mọi điểm trên phương truyền sóng điện từ phẳng tự do trong chân không, $\overrightarrow{E}$ và $\overrightarrow{B}$ dao động điều hòa cùng tần số, luôn cùng pha nhau, và bộ ba $(\overrightarrow{E},\overrightarrow{B},\overrightarrow{v})$ đôi một vuông góc tạo thành một tam diện thuận. **Chọn B**
+
+Câu 7. Một khung dây dẫn phẳng kín quay đều với tốc độ góc $\omega$ quanh một trục cố định nằm trong mặt phẳng khung và vuông góc với các đường sức của một từ trường đều $\overrightarrow{B}$. Tại thời điểm mặt phẳng khung dây song song với các đường sức từ thì
+A. từ thông qua khung dây đạt giá trị cực đại, suất điện động cảm ứng bằng không.
+*B. từ thông qua khung dây bằng không, độ lớn suất điện động cảm ứng đạt giá trị cực đại.
+C. từ thông qua khung dây bằng không và suất điện động cảm ứng bằng không.
+D. từ thông qua khung dây đạt giá trị cực đại và suất điện động cảm ứng đạt giá trị cực đại.
+Lời giải: Khi mặt phẳng khung dây song song với đường sức từ, góc hợp bởi vector pháp tuyến và cảm ứng từ là $90{^\circ}$, nên từ thông bằng không và tốc độ biến thiên từ thông đạt cực đại (độ lớn suất điện động cảm ứng cực đại). **Chọn B**
+
+Câu 8. Xét một lượng khí lí tưởng xác định chuyển từ trạng thái (1) sang trạng thái (2) sao cho mật độ phân tử khí giảm đi nhưng tốc độ căn quân phương của các phân tử lại tăng lên. Nhận xét nào sau đây chắc chắn đúng về sự biến đổi áp suất $p$ của khối khí?
+A. Áp suất $p$ chắc chắn tăng.
+B. Áp suất $p$ chắc chắn giảm.
+C. Áp suất $p$ chắc chắn không đổi.
+*D. Chưa đủ cơ sở kết luận áp suất $p$ tăng, giảm hay không đổi.
+Lời giải: Theo công thức cơ bản của thuyết động học phân tử khí lí tưởng $p = \frac{1}{3}\mu m\overline{v^{2}}$. Khi mật độ phân tử $\mu$ giảm còn $\overline{v^{2}}$ tăng, tích $\mu\overline{v^{2}}$ có thể tăng, giảm hoặc không đổi tùy vào mức độ biến đổi tương đối của hai đại lượng này. **Chọn D**
+
+Câu 9. Xét một hạt nhân mẹ đứng yên thực hiện quá trình phóng xạ $\alpha$ tự phát (không kèm theo bức xạ $\gamma$). Phát biểu nào sau đây là sai?
+A. Hạt $\alpha$ và hạt nhân con bay ra theo hai hướng ngược nhau trên cùng một đường thẳng.
+B. Độ lớn động lượng của hạt $\alpha$ bằng độ lớn động lượng của hạt nhân con.
+C. Động năng của hạt $\alpha$ lớn hơn nhiều so với động năng của hạt nhân con.
+*D. Tổng khối lượng nghỉ của hạt $\alpha$ và hạt nhân con lớn hơn khối lượng nghỉ của hạt nhân mẹ ban đầu.
+Lời giải: Phóng xạ là phản ứng hạt nhân tỏa năng lượng, do đó tổng khối lượng nghỉ của các hạt sau phản ứng luôn nhỏ hơn khối lượng nghỉ của hạt nhân mẹ ban đầu ($m_{mẹ} > m_{\alpha} + m_{con}$), phần khối lượng hụt đi chuyển thành động năng của các sản phẩm. Theo bảo toàn động lượng ${\overrightarrow{p}}_{\alpha} + {\overrightarrow{p}}_{con} = \overrightarrow{0}$ nên $p_{\alpha} = p_{con}$, suy ra $\frac{K_{\alpha}}{K_{con}} = \frac{m_{con}}{m_{\alpha}}$. Vậy D sai. **Chọn D**
+
+Câu 10. Trong quá trình truyền tải điện năng đi xa bằng dòng điện xoay chiều, việc sử dụng máy biến áp lí tưởng để tăng điện áp trước khi truyền tải dựa trên hiện tượng vật lí nào và nhằm mục đích chính gì?
+A. Hiện tượng tự cảm; nhằm làm giảm điện trở của dây dẫn tải điện.
+*B. Hiện tượng cảm ứng điện từ; nhằm giảm cường độ dòng điện hiệu dụng trên đường dây để giảm công suất hao phí do tỏa nhiệt.
+C. Hiện tượng cộng hưởng điện; nhằm tăng tần số dòng điện để truyền tải điện năng nhanh hơn.
+D. Hiện tượng tác dụng nhiệt của dòng điện; nhằm tăng hiệu suất phát điện của máy phát điện.
+Lời giải: Máy biến áp hoạt động dựa trên hiện tượng cảm ứng điện từ. Tăng điện áp giúp giảm cường độ dòng điện hiệu dụng trên dây tải, từ đó giảm mạnh công suất hao phí do tỏa nhiệt $P_{hp} = I^{2}R = P^{2}R/U^{2}$. **Chọn B**
+
+Câu 11. Cho một chùm tia phóng xạ hẹp gồm các tia $\alpha,\beta^{-},\beta^{+}$ và $\gamma$ bay vào cùng một vùng điện trường đều theo phương vuông góc với các đường sức điện. Bỏ qua tác dụng của trọng lực, nhận định nào sau đây là đúng?
+A. Tia $\alpha$ và tia $\beta^{+}$ bị lệch về cùng một phía, nhưng độ lệch của tia $\alpha$ lớn hơn vì điện tích của hạt $\alpha$ gấp đôi hạt $\beta^{+}$.
+*B. Tia $\beta^{-}$ bị lệch về phía bản tích điện dương, tia $\alpha$ và $\beta^{+}$ bị lệch về phía bản tích điện âm, còn tia $\gamma$ truyền thẳng.
+C. Cả bốn loại tia đều bị lệch quỹ đạo.
+D. Tia $\gamma$ có bước sóng rất ngắn nên bị lệch mạnh nhất.
+Lời giải: Tia $\beta^{-}$ mang điện tích âm nên lệch về phía bản dương; tia $\alpha$ ($+ 2e$) và $\beta^{+}$ ($+ e$) mang điện tích dương nên lệch về phía bản âm (tuy nhiên $\beta^{+}$ có tỉ số $|q|/m$ lớn hơn $\alpha$ hàng nghìn lần nên có thể lệch mạnh hơn $\alpha$); tia $\gamma$ là sóng điện từ không mang điện nên truyền thẳng. **Chọn B**
+
+Câu 12. Hai dây dẫn thẳng dài song song đặt cố định trong không khí, mang hai dòng điện không đổi $I_{1}$ và $I_{2}$ ngược chiều nhau. Xét điểm $M$ nằm trong mặt phẳng chứa hai dây và cách đều hai dây. Nhận định nào sau đây về lực tương tác giữa hai dây và vector cảm ứng từ tại $M$ là đúng?
+A. Hai dây hút nhau và cảm ứng từ tổng hợp tại $M$ bằng không khi $I_{1} = I_{2}$.
+*B. Hai dây đẩy nhau và hai vector cảm ứng từ do hai dòng điện gây ra tại $M$ cùng hướng với nhau.
+C. Hai dây đẩy nhau và cảm ứng từ tổng hợp tại $M$ bằng không khi $I_{1} = I_{2}$.
+D. Hai dây hút nhau và hai vector cảm ứng từ do hai dòng điện gây ra tại $M$ ngược hướng với nhau.
+Lời giải: Hai dòng điện ngược chiều đẩy nhau. Theo quy tắc nắm tay phải, tại điểm chính giữa $M$, hai dòng điện ngược chiều gây ra hai vector cảm ứng từ cùng phương, cùng chiều. **Chọn B**
+
+Câu 13. Một khối khí lí tưởng chứa trong một xi-lanh kín có pít-tông di động. Nếu thực hiện nén đẳng nhiệt khối khí sao cho thể tích giảm đi một nửa, nguyên nhân vi mô trực tiếp làm áp suất khí tăng gấp đôi là do
+A. tốc độ căn quân phương của các phân tử khí tăng lên gấp đôi nên va chạm lên thành bình mạnh hơn.
+B. động năng tịnh tiến trung bình của mỗi phân tử khí tăng lên gấp đôi.
+*C. mật độ phân tử khí tăng gấp đôi trong khi tốc độ chuyển động nhiệt trung bình không đổi, làm số lần va chạm lên một đơn vị diện tích thành bình trong một giây tăng gấp đôi.
+D. lực đẩy tương tác giữa các phân tử khí tăng lên gấp đôi khi khoảng cách trung bình giữa chúng giảm đi.
+Lời giải: Trong quá trình nén đẳng nhiệt, nhiệt độ không đổi nên động năng trung bình và tốc độ căn quân phương của phân tử không đổi. Thể tích giảm một nửa làm mật độ phân tử tăng gấp đôi, kéo theo số va chạm lên một đơn vị diện tích thành bình trong một giây tăng gấp đôi nên áp suất tăng gấp đôi. **Chọn C**
+
+Câu 14. Khi so sánh phản ứng phân hạch hạt nhân $_{92}^{235}U$ và phản ứng tổng hợp hạt nhân (nhiệt hạch) của các đồng vị nhẹ như $_{1}^{2}H$ và $_{1}^{3}H$, phát biểu nào sau đây đúng?
+A. Xét trên cùng một đơn vị khối lượng nhiên liệu tham gia phản ứng, phản ứng phân hạch tỏa ra năng lượng lớn hơn nhiều so với phản ứng nhiệt hạch.
+*B. Phản ứng nhiệt hạch chỉ xảy ra ở nhiệt độ rất cao để các hạt nhân đủ động năng thắng lực đẩy tĩnh điện Coulomb, còn phản ứng phân hạch dây chuyền có thể xảy ra ở nhiệt độ thường nhờ neutron chậm.
+C. Cả hai phản ứng đều thu năng lượng ở giai đoạn đầu rồi mới tỏa năng lượng khi các hạt sản phẩm nguội đi.
+D. Sản phẩm của phản ứng nhiệt hạch chứa nhiều chất phóng xạ có chu kì bán rã rất dài hơn so với phản ứng phân hạch.
+Lời giải: Phản ứng nhiệt hạch đòi hỏi nhiệt độ cực cao để các hạt nhân thắng lực đẩy Coulomb, còn phản ứng phân hạch dây chuyền có thể xảy ra ở nhiệt độ thường nhờ neutron chậm. Tính trên cùng đơn vị khối lượng, phản ứng nhiệt hạch thường tỏa năng lượng lớn hơn và ít chất thải phóng xạ dài ngày hơn phân hạch. **Chọn B**
+
+Câu 15. Một khối chất lỏng tinh khiết đang sôi ở nhiệt độ không đổi dưới áp suất khí quyển bình thường. Trong suốt quá trình hóa hơi này, nhận định nào sau đây về sự biến đổi năng lượng của khối chất là đúng?
+A. Động năng chuyển động nhiệt trung bình của các phân tử tăng lên, còn thế năng tương tác phân tử không đổi.
+*B. Nội năng của khối chất tăng lên chủ yếu do thế năng tương tác giữa các phân tử tăng khi khoảng cách trung bình tăng mạnh.
+C. Toàn bộ nhiệt lượng cung cấp chỉ dùng để thực hiện công đẩy khí quyển, nội năng của khối chất không đổi.
+D. Thế năng tương tác giữa các phân tử giảm xuống vì lực liên kết giữa các phân tử bị phá vỡ hoàn toàn.
+Lời giải: Khi chất lỏng đang sôi ở nhiệt độ không đổi, động năng chuyển động nhiệt trung bình của các phân tử không đổi. Tuy nhiên, khi chuyển từ thể lỏng sang thể khí, khoảng cách trung bình giữa các phân tử tăng lên rất mạnh, thế năng tương tác giữa các phân tử tăng lên, dẫn đến nội năng tăng. **Chọn B**
+
+Câu 16. Một lượng khí lí tưởng xác định thực hiện chu trình khép kín $1 \rightarrow 2 \rightarrow 3 \rightarrow 1$ biểu diễn trên hệ trục tọa độ áp suất $p$ theo khối lượng riêng $\rho$ như hình vẽ (đoạn $1 \rightarrow 2$ có đường kéo dài đi qua gốc tọa độ $O$). Phát biểu nào sau đây đúng?
+Hình: de/hinh/thaythanh-01-h3.png
+A. Quá trình $1 \rightarrow 2$ là quá trình đẳng tích, nhiệt độ tuyệt đối của khối khí tăng lên.
+*B. Quá trình $2 \rightarrow 3$ là quá trình đẳng tích, khối khí tỏa nhiệt lượng và nội năng của khí giảm.
+C. Quá trình $3 \rightarrow 1$ là quá trình đẳng áp, khối khí nhận nhiệt lượng và nội năng của khí giảm.
+D. Trong cả chu trình, nhiệt độ của khối khí đạt giá trị cao nhất tại trạng thái (3).
+Lời giải: Ta có $p = \frac{\rho RT}{M}$. Đoạn $1 \rightarrow 2$ có $\frac{p}{\rho} = const$ nên là quá trình đẳng nhiệt. Đoạn $2 \rightarrow 3$ có khối lượng riêng $\rho = const$ nên thể tích không đổi (đẳng tích), áp suất giảm suy ra nhiệt độ giảm, nội năng giảm và khí tỏa nhiệt. **Chọn B**
+
+Câu 17. Cho hai nhiệt lượng kế giống hệt nhau chứa cùng một lượng nước ở cùng nhiệt độ ban đầu $t_{1}$. Thả vào nhiệt lượng kế thứ nhất một quả cầu bằng đồng và vào nhiệt lượng kế thứ hai một quả cầu bằng nhôm có cùng khối lượng và cùng nhiệt độ ban đầu $t_{0} > t_{1}$. Biết nhiệt dung riêng của nhôm lớn hơn của đồng ($c_{Al} > c_{Cu}$). Khi hai hệ đạt trạng thái cân bằng nhiệt (bỏ qua trao đổi nhiệt với vỏ bình và môi trường), nhận định nào sau đây đúng?
+A. Nhiệt độ cân bằng ở bình chứa nhôm thấp hơn bình chứa đồng.
+*B. Độ tăng nhiệt độ của nước ở bình chứa nhôm lớn hơn ở bình chứa đồng, còn độ giảm nhiệt độ của quả cầu nhôm nhỏ hơn của quả cầu đồng.
+C. Nhiệt lượng mà quả cầu đồng truyền cho nước lớn hơn nhiệt lượng quả cầu nhôm truyền cho nước.
+D. Tổng nhiệt lượng nước nhận được ở bình chứa đồng lớn hơn tổng nhiệt lượng nước nhận được ở bình chứa nhôm.
+Lời giải: Vì $c_{Al} > c_{Cu}$ nên nhiệt độ cân bằng bình nhôm cao hơn bình đồng, do đó nước bình nhôm tăng nhiệt độ nhiều hơn và quả cầu nhôm giảm nhiệt độ ít hơn. **Chọn B**
+
+Câu 18. Một vòng dây dẫn kín bằng đồng được giữ cố định trong mặt phẳng thẳng đứng. Đưa cực Bắc (N) của một thanh nam châm thẳng lại gần vòng dây dọc theo trục của vòng dây như hình vẽ. Nếu nhìn từ phía thanh nam châm hướng về vòng dây, dòng điện cảm ứng xuất hiện trong vòng dây có chiều như thế nào và vòng dây chịu tác dụng của lực từ hướng về đâu?
+Hình: de/hinh/thaythanh-01-h4.png
+A. Cùng chiều kim đồng hồ và vòng dây bị hút lại gần nam châm.
+*B. Ngược chiều kim đồng hồ và vòng dây bị đẩy ra xa nam châm.
+C. Ngược chiều kim đồng hồ và vòng dây bị hút lại gần nam châm.
+D. Cùng chiều kim đồng hồ và vòng dây bị đẩy ra xa nam châm.
+Lời giải: Theo quy tắc vào Nam (S) ra Bắc (N) thì ban đầu $\overrightarrow{B}$ hướng sang phải. Khi nam châm lại gần ⇒ từ thông tăng ⇒ $\overrightarrow{B_{cư}}$ ngược chiều $\overrightarrow{B}$ ⇒ $\overrightarrow{B_{cư}}$ hướng sang trái. Áp dụng quy tắc nắm tay phải ⇒ nhìn từ phía nam châm, dòng điện cảm ứng chạy ngược chiều kim đồng hồ và vòng dây bị đẩy ra xa để chống lại sự tăng từ thông. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các tàu thám hiểm không gian sâu hoạt động xa Mặt Trời (như tàu Voyager hay xe tự hành Perseverance trên Sao Hỏa) không thể dựa vào pin Mặt Trời mà sử dụng Pin nhiệt điện đồng vị phóng xạ (RTG). Nguồn năng lượng của RTG là lõi đồng vị phóng xạ $_{94}^{238}{Pu}$ (phóng xạ $\alpha$). Nhiệt lượng tỏa ra từ quá trình phân rã làm nóng một đầu của các cặp nhiệt điện bán dẫn (nguồn nóng $T_{1}$), đầu còn lại nối với hệ thống cánh tản nhiệt ra không gian vũ trụ lạnh giá (nguồn lạnh $T_{2}$), từ đó tạo ra dòng điện liên tục nuôi thiết bị tàu vũ trụ (hình vẽ).
+a) Mỗi hạt nhân $_{94}^{238}{Pu}$ sau khi phóng xạ $\alpha$ sẽ biến đổi thành hạt nhân con là đồng vị Uranium $_{92}^{234}U$. (Đ)
+b) Đồng vị phóng xạ $\alpha$ được ưu tiên chọn làm lõi RTG hơn nguồn phóng xạ $\gamma$ mạnh vì hạt $\alpha$ có khả năng đâm xuyên rất kém nên động năng của nó dễ dàng bị hấp thụ hoàn toàn ngay trong lớp vỏ bọc mỏng để chuyển thành nhiệt năng, đồng thời hạn chế bức xạ gây hỏng mạch điện tử của tàu. (Đ)
+c) Vì tàu vũ trụ hoạt động trong môi trường chân không ngoài không gian có nhiệt độ cực thấp nên hằng số phóng xạ của lõi $_{94}^{238}{Pu}$ giảm xuống, giúp kéo dài chu kì bán rã của pin RTG so với khi đặt trên Trái Đất. (S)
+d) Trong suốt hành trình dài hàng chục năm của tàu vũ trụ, công suất nhiệt do lõi $_{94}^{238}{Pu}$ tỏa ra giảm dần theo quy luật hàm số mũ theo thời gian. (Đ)
+Lời giải: a) Đúng: . Áp dụng định luật bảo toàn số khối và điện tích cho phương trình $_{94}^{238}{Pu} \rightarrow_{2}^{4}{He} +_{92}^{234}U$, hạt nhân con có $A = 234$ và $Z = 92$ (Uranium).
+b) Đúng: . Hạt $\alpha$ có khả năng ion hóa mạnh và quãng chạy rất ngắn trong chất rắn nên hầu như toàn bộ năng lượng phân rã bị giữ lại trong vỏ bọc mỏng sinh nhiệt, đồng thời không đòi hỏi lớp chì che chắn dày nặng như tia $\gamma$.
+c) Sai: Quá trình phóng xạ có bản chất hoàn toàn tự phát bên trong hạt nhân, hằng số phóng xạ $\lambda$ và chu kì bán rã $T$ không hề phụ thuộc vào nhiệt độ, áp suất hay môi trường chân không bên ngoài.
+d) Đúng: Vì $P = H\mathrm{\Delta}E$ ⇒ P tỉ lệ thuận với độ phóng xạ $H = H_{0}2^{- t/T} = H_{0}e^{- \lambda t}$, do đó giảm dần theo quy luật hàm số mũ theo thời gian.
+
+Câu 2. Một nhóm học sinh thiết kế thí nghiệm xác định nhiệt hóa hơi riêng $L$ của một chất lỏng nguyên chất ở áp suất khí quyển bằng bộ dụng cụ gồm: bình nhiệt lượng kế mở nắp chứa dây đốt, nguồn điện điều chỉnh được công suất kèm oát kế, đồng hồ bấm giờ và cân điện tử đặt ngay dưới bình (Hình a). Nhóm học sinh đưa ra giả thuyết: "Vì nhiệt lượng tỏa ra môi trường xung quanh phụ thuộc vào độ chênh lệch nhiệt độ giữa bình đang sôi và phòng thí nghiệm, nên nếu giữ chất lỏng sôi ổn định và tiến hành hai lần đo trong cùng khoảng thời gian $\Delta t$ với hai công suất cấp nhiệt khác nhau $P_{1} < P_{2}$, thì có thể loại trừ sai số hệ thống do thất thoát nhiệt ra môi trường bằng công thức $L = \frac{(P_{2} - P_{1})\Delta t}{\Delta m_{2} - \Delta m_{1}}$ (trong đó $\Delta m_{1},\Delta m_{2}$ là độ giảm số chỉ của cân trong mỗi lần đo, Hình b)."
+Hình: de/hinh/thaythanh-01-h6.png
+a) Nhóm học sinh phải đun cho chất lỏng sôi ổn định trước khi bắt đầu bấm đồng hồ và ghi số chỉ cân $m_{0}$ để đảm bảo toàn bộ nhiệt lượng có ích trong thời gian $\Delta t$ chỉ dùng cho quá trình hóa hơi, không dùng để làm tăng nhiệt độ của chất lỏng và bình chứa. (Đ)
+b) Trong điều kiện chất lỏng sôi ổn định ở nhiệt độ không đổi, nếu công suất thất thoát nhiệt ra môi trường $P_{hp}$ là như nhau ở cả hai lần đo thì biểu thức $L = \frac{(P_{2} - P_{1})\Delta t}{\Delta m_{2} - \Delta m_{1}}$ mà nhóm học sinh đề xuất khử được hoàn toàn $P_{hp}$. (Đ)
+c) Nếu trong lần đo với công suất lớn $P_{2}$, chất lỏng sôi quá mạnh làm một số giọt chất lỏng bắn ra khỏi miệng bình mà chưa kịp hóa hơi, thì giá trị nhiệt hóa hơi riêng $L$ tính theo công thức trên sẽ lớn hơn giá trị thực. (S)
+d) Phương án thí nghiệm này vẫn khử được sai số do thất thoát nhiệt ra môi trường nếu nhóm học sinh chọn hai mức công suất bằng nhau ($P_{1} = P_{2}$) nhưng cho thời gian đun khác nhau ($\Delta t_{1} \neq \Delta t_{2}$). (S)
+Lời giải: a) Đúng: Khi chất lỏng đã sôi ổn định, nhiệt độ của chất lỏng và thành bình không đổi nên không tiêu tốn nhiệt lượng làm nóng bình hay chất lỏng nữa; phần nhiệt lượng có ích chỉ dùng cho sự hóa hơi.
+b) Đúng: Với công suất thất thoát nhiệt ra môi trường không đổi là $P_{hp}$, phương trình cân bằng năng lượng cho hai lần đo là $(P_{1} - P_{hp})\Delta t = L\Delta m_{1}$ và $(P_{2} - P_{hp})\Delta t = L\Delta m_{2}$. Trừ vế theo vế ta khử được $P_{hp}$ và thu được $L = \frac{(P_{2} - P_{1})\Delta t}{\Delta m_{2} - \Delta m_{1}}$.
+c) Sai: Khi có giọt chất lỏng bắn ra ngoài mà chưa hóa hơi, độ giảm khối lượng đo được $\Delta m_{2}$ sẽ lớn hơn lượng hơi thực sự tạo thành. Vì $\Delta m_{2}$ nằm ở mẫu số của biểu thức $L = \frac{(P_{2} - P_{1})\Delta t}{\Delta m_{2} - \Delta m_{1}}$, giá trị $L$ tính được sẽ nhỏ hơn giá trị thực.
+d) Sai: Nếu chọn $P_{1} = P_{2}$ thì phương trình cho cả hai lần đo đều có cùng tỉ số $\frac{\Delta m}{\Delta t} = \frac{P_{1} - P_{hp}}{L}$, tức hai phương trình phụ thuộc tuyến tính nhau nên không thể khử ẩn $P_{hp}$.
+Hình: de/hinh/thaythanh-01-h7.png
+
+Câu 3. Trong một số hệ thống tàu cao tốc và xe tải trọng lớn, người ta sử dụng phanh điện từ (phanh dòng xoáy) hoạt động dựa trên nguyên lí cảm ứng điện từ. Mô hình đơn giản gồm một đĩa kim loại dẫn điện tốt (gắn đồng trục với bánh xe đang quay với tốc độ góc $\omega$) quay qua khe hở giữa hai cực của một nam châm điện tạo ra vùng từ trường đều $\overrightarrow{B}$ (hình vẽ).
+a) Khi đĩa kim loại quay qua vùng có từ trường của nam châm điện, các phần của đĩa lần lượt đi vào và đi ra khỏi vùng từ trường, làm xuất hiện các dòng điện cảm ứng khép kín (dòng điện Foucault) trong lòng đĩa. (Đ)
+b) Theo định luật Lenz, tương tác giữa từ trường và dòng điện Foucault tạo ra mô-men lực từ chống lại chuyển động quay của đĩa, làm giảm tốc độ xe mà không cần tiếp xúc cơ học. (Đ)
+c) Nếu cắt nhiều khe hở mỏng dọc theo phương bán kính trên đĩa đồng (làm gián đoạn các vòng dòng điện Foucault), lực hãm từ tác dụng lên đĩa sẽ giảm đi đáng kể. (Đ)
+d) Ưu điểm nổi bật của phanh điện từ là có thể giữ cho đoàn tàu đứng yên hoàn toàn trên đoạn đường dốc mà không cần kết hợp với hệ thống phanh giữ cơ khí. (S)
+Lời giải: a) Đúng: Sự chuyển động quay của đĩa qua vùng từ trường làm từ thông qua các phần đĩa biến thiên, sinh ra dòng điện xoáy Foucault.
+b) Đúng: Theo định luật Lenz, dòng điện cảm ứng có chiều sao cho lực từ tác dụng lên nó chống lại nguyên nhân sinh ra nó, tức chống lại chuyển động quay của đĩa, tạo ra mômen hãm.
+c) Đúng: Xẻ các khe hở hướng tâm làm tăng mạnh điện trở của đường đi dòng điện Foucault, khiến cường độ dòng Foucault giảm mạnh và lực hãm từ giảm theo rõ rệt.
+d) Sai: Khi đoàn tàu dừng lại ($\omega = 0$), không còn sự biến thiên từ thông nên lực hãm điện từ bằng không; do đó phanh điện từ không thể giữ tàu đứng yên trên dốc mà bắt buộc phải có phanh cơ khí hỗ trợ.
+
+Câu 4. Để kiểm chứng định luật Boyle và khảo sát sự truyền nhiệt trong quá trình nén khí, một nhóm học sinh dùng một xi-lanh thủy tinh kín có pít-tông dịch chuyển được, gắn với cảm biến áp suất và cảm biến đo thể tích khí. Ban đầu, khối khí lí tưởng trong xi-lanh ở trạng thái $A$ cân bằng nhiệt với phòng thí nghiệm (thể tích $V_{1}$). Nhóm tiến hành hai thí nghiệm nén khối khí tới cùng thể tích cuối $V_{2}$ ($V_{2} < V_{1}$) và vẽ đồ thị phụ thuộc của áp suất $p$ theo nghịch đảo thể tích $1/V$ như hình vẽ: đường (1) ứng với thao tác đẩy pít-tông rất chậm ($A \rightarrow B$), đường (2) ứng với thao tác đẩy pít-tông rất nhanh ($A \rightarrow C$).
+Hình: de/hinh/thaythanh-01-h8.png
+a) Đường (1) là đoạn thẳng có đường kéo dài đi qua gốc tọa độ $O$ chứng tỏ khi nén rất chậm, khối khí có đủ thời gian trao đổi nhiệt với môi trường nên nhiệt độ gần như không đổi, tuân theo định luật Boyle. (Đ)
+b) Đường (2) nằm phía trên đường (1) là do khi nén rất nhanh, khối khí nhận công nhưng chưa kịp truyền nhiệt lượng ra môi trường ngoài nên nội năng và nhiệt độ của khối khí tăng lên. (Đ)
+c) Ngay sau khi kết thúc quá trình nén nhanh tại trạng thái $C$, nếu giữ cố định pít-tông tại thể tích $V_{2}$ trong một thời gian đủ dài, điểm biểu diễn trạng thái khí sẽ dịch chuyển thẳng đứng từ $C$ xuống $B$. (Đ)
+d) Công mà ngoại lực cần thực hiện để nén khối khí từ thể tích $V_{1}$ xuống $V_{2}$ trong quá trình nén nhanh nhỏ hơn trong quá trình nén chậm vì thời gian thực hiện quá trình nén nhanh ngắn hơn. (S)
+Lời giải: a) Đúng: Khi nén rất chậm, nhiệt lượng sinh ra kịp tỏa ra phòng thí nghiệm giữ $T = hằng\ số$, nên $p = hằng\ số.\frac{1}{V}$, đồ thị $p$ theo $1/V$ là đường thẳng đi qua gốc tọa độ.
+b) Đúng: Khi nén rất nhanh (gần đoạn nhiệt, $Q \approx 0$), ngoại lực thực hiện công dương lên khí ($A > 0$) nên theo định luật I nhiệt động lực học $\Delta U = A + Q > 0$, nhiệt độ $T$ tăng làm áp suất tại cùng thể tích lớn hơn áp suất đẳng nhiệt.
+c) Đúng: Giữ cố định pít-tông tại $V_{2}$ là quá trình đẳng tích ($1/V_{2}$ không đổi). Khí nóng hơn môi trường sẽ truyền nhiệt dần ra ngoài cho đến khi cân bằng nhiệt trở lại ở nhiệt độ phòng, tức quay về đúng trạng thái đẳng nhiệt $B$.
+d) Sai: Công nén khí bằng diện tích dưới đường cong $p(V)$ từ $V_{1}$ đến $V_{2}$. Tại mọi thể tích trung gian, áp suất trên đường nén nhanh luôn lớn hơn trên đường nén chậm, do đó ngoại lực cần thực hiện công lớn hơn khi nén nhanh (không phụ thuộc trực tiếp vào thời gian nén).
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khối lượng khí $N_{2}$ ban đầu có trong bình thép là bao nhiêu gam (g)? (Làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 202
+Lời giải: Áp dụng phương trình Clapeyron: $n_{1} = \frac{p_{1}V}{RT_{1}} = \frac{4,50.10^{5}.40,0.10^{- 3}}{8,31.(27,0 + 273)} \approx 7,2\ mol$.
+Khối lượng khí ban đầu: $m_{1} = n_{1}M \approx 7,2.28,0 \approx 202\ g$.
+Đáp án: 202
+
+Câu 2. Người ta nung nóng cả hệ thống hai bình đến nhiệt độ $t_{2} = 127{^\circ}C$. Áp suất của khí trong hệ hai bình khi đạt trạng thái cân bằng ở nhiệt độ $t_{2}$ bằng bao nhiêu kilôpascan (kPa)? (Làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 480
+Lời giải: Nếu van chưa mở khi nung đến $T_{2} = 127 + 273 = 400K$, áp suất bình 1 là $p' = p_{1}\frac{T_{2}}{T_{1}} = 6.10^{5}Pa > p_{gh}$, chứng tỏ van đã mở.
+Khi hai bình thông nhau đạt cân bằng ở $T_{2}$, thể tích tổng cộng là $V + V_{2} = 50,0lít$.
+$$\frac{p_{1}V}{T_{1}} = \frac{p_{2}\left( V + V_{2} \right)}{T_{2}} \Rightarrow \frac{{4,5.10}^{5}.40}{27 + 273} = \frac{p_{2}.50}{400} \Rightarrow p_{2} = {4,8.10}^{5}Pa = 480kPa$$
+Đáp án: 480
+Nội dung câu 3 và 4: Hai thanh ray dẫn điện song song, điện trở không đáng kể, đặt cách nhau $\mathcal{l =}0,50\ m$ trên một mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với phương ngang. Hai đầu trên của hai thanh ray được nối với một điện trở thuần $R = 0,40\ \Omega$. Một thanh kim loại đồng chất $MN$ có khối lượng $m = 0,16\ kg$, điện trở $r = 0,10\ \Omega$ đặt vuông góc với hai thanh ray và có thể trượt không ma sát dọc theo hai thanh ray. Toàn bộ hệ đặt trong từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên với độ lớn $B = 0,80\ T$ (hình vẽ). Thả nhẹ cho thanh $MN$ trượt từ trạng thái nghỉ dọc theo hai thanh ray. Lấy $g = 9,8{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-01-h9.png
+
+Câu 3. Khi thanh $MN$ đạt đến trạng thái chuyển động đều với tốc độ giới hạn $v_{m}$, cường độ dòng điện cảm ứng chạy qua thanh $MN$ bằng bao nhiêu ampe (A)? (Làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 2,26
+Lời giải: Vì $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên còn thanh $MN$ nằm ngang vuông góc với ray, lực từ ${\overrightarrow{F}}_{từ}$ tác dụng lên thanh $MN$ có phương nằm ngang và có độ lớn $F_{từ} = BI\mathcal{l}$.
+Khi thanh $MN$ chuyển động đều xuống dốc, hợp lực dọc theo mặt phẳng nghiêng bằng không:
+$F_{từ}cos\alpha = Psin\alpha \Rightarrow BI\mathcal{l =}mgtan\alpha \Rightarrow I = \frac{mgtan\alpha}{B\mathcal{l}} = \frac{0,16.9,8.tan30^{{^\circ}}}{0,80.0,50} \approx 2,263\ A$.
+Đáp án: 2,26
+
+Câu 4. Tính tốc độ giới hạn $v_{m}$ của thanh $MN$ theo đơn vị m/s (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 3,27
+Lời giải: Thành phần cảm ứng từ vuông góc mặt phẳng chứa hai thanh ray là $B_{\bot} = Bcos\alpha$.
+Suất điện động cảm ứng xuất hiện trong thanh $MN$ là $e_{c} = B_{\bot}\mathcal{l}v_{m} = B\mathcal{l}v_{m}cos\alpha$.
+Áp dụng định luật Ohm cho mạch kín:
+$I = \frac{e_{c}}{R + r} = \frac{B\mathcal{l}v_{m}cos\alpha}{R + r} \Rightarrow v_{m} = \frac{I(R + r)}{B\mathcal{l}cos\alpha} = \frac{2,263.(0,40 + 0,10)}{0,80.0,50.cos30^{{^\circ}}} \approx 3,27\ m/s$.
+Đáp án: 3,27
+Nội dung câu 5 và 6: Trong kĩ thuật định tuổi địa chất bằng phương pháp Kali--Argon (K--Ar), đồng vị phóng xạ $_{19}^{40}K$ có chu kì bán rã là $T = 1,25.10^{9}\ năm$. Khi phân rã, mỗi hạt nhân $_{19}^{40}K$ có hai nhánh phân rã độc lập: xác suất $89,3\%$ biến đổi thành hạt nhân $_{20}^{40}{Ca}$ (qua phân rã $\beta^{-}$) và xác suất $10,7\%$ biến đổi thành hạt nhân khí hiếm $_{18}^{40}{Ar}$ (qua quá trình bắt electron). Giả sử tại thời điểm một mẫu đá núi lửa vừa đông đặc ($t = 0$), toàn bộ khí $_{18}^{40}{Ar}$ đã thoát ra ngoài nên lượng $_{18}^{40}{Ar}$ ban đầu bằng 0; sau khi đông đặc, mẫu đá kín hoàn toàn nên giữ lại toàn bộ lượng $_{18}^{40}{Ar}$ sinh ra từ phân rã của $_{19}^{40}K$. Hiện nay, phân tích một mẫu đá cổ cho thấy tỉ số giữa số nguyên tử $_{18}^{40}{Ar}$ và số nguyên tử $_{19}^{40}K$ còn lại trong mẫu là $\frac{N_{Ar}}{N_{K}} = 0,214$.
+
+Câu 5. Tính tuổi $t$ của mẫu đá cổ trên theo đơn vị tỉ năm ($10^{9}\ năm$) (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,98
+Lời giải: Tổng số hạt nhân $_{19}^{40}K$ đã phân rã sau thời gian $t$ là $\Delta N_{K} = N_{0} - N_{K} = N_{0}(1 - 2^{- t/T})$.
+Vì xác suất phân rã tạo thành $_{18}^{40}{Ar}$ là $10,7\% = 0,107$, ta có: $N_{Ar} = 0,107.\Delta N_{K}$
+Từ $\frac{N_{Ar}}{N_{K}} = \frac{0,107N_{0}\left( 1 - 2^{\frac{- t}{T}} \right)}{N_{0}.2^{\frac{- t}{T}}} = 0,107\left( 2^{\frac{t}{T}} - 1 \right)$ ⇒ $0,214 = 0,107.(2^{\frac{t}{1,25}} - 1) \Rightarrow t \approx 1,98\ tỉ\ năm$.
+Đáp án: 1,98
+
+Câu 6. Biết hiện nay khối lượng đồng vị $_{19}^{40}K$ còn lại trong mẫu đá là $m_{K} = 1,00\ mg$ và xem khối lượng mol của $_{19}^{40}K$ là $40\ g/mol$. Tính thể tích lượng khí $_{18}^{40}{Ar}$ đã tích tụ trong mẫu đá nếu đưa về điều kiện áp suất $1,00.10^{5}\ Pa$ và nhiệt độ $27{^\circ}C$ theo đơn vị ${cm}^{3}$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 0,13
+Lời giải: Số mol đồng vị $_{19}^{40}K$ còn lại hiện nay: $n_{K} = \frac{m_{K}}{M_{K}} = \frac{1,00.10^{- 3}}{40} = 2,50.10^{- 5}\ mol$.
+Số mol khí $_{18}^{40}{Ar}$ tích tụ trong mẫu đá: $n_{Ar} = 0,214.n_{K} = 0,214.2,50.10^{- 5} = 5,35.10^{- 6}\ mol$.
+$$V_{Ar} = \frac{n_{Ar}RT}{p} = \frac{5,35.10^{- 6}.8,31.(27 + 273)}{1,00.10^{5}} \approx 1,3.10^{- 7}{\ m}^{3} = 0,13{\ cm}^{3}$$
+Đáp án: 0,13

@@ -1,0 +1,213 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B22
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong thí nghiệm về nam châm rơi qua ống dây làm xuất hiện dòng điện cảm ứng, nhận xét nào sau đây là sai?
+*A. Trong khi từ thông biến thiên đã làm xuất hiện điện trường tĩnh
+B. Từ trường biến thiên theo thời gian làm xuất hiện điện trường xoáy
+C. Các electron trong dây dẫn chịu tác dụng một lực điện
+D. Ống dây chỉ để giúp ta nhận biết sự hiện diện của điện trường mà thôi
+Lời giải: Khi từ thông qua ống dây biến thiên (do từ trường biến thiên), nó sinh ra **điện trường xoáy** (không phải điện trường tĩnh --- điện trường tĩnh do các điện tích đứng yên gây ra). Điện trường xoáy tác dụng lực điện làm các electron tự do chuyển động có hướng tạo ra dòng điện cảm ứng. Do đó nhận xét ở A sai. **Chọn A**
+
+Câu 2. Chọn câu sai. Điện trường xoáy
+A. có các đường sức bao quanh các đường sức từ.
+*B. là điện trường do các điện tích điểm đứng yên gây ra.
+C. có các đường sức là những đường cong kín.
+D. là điện trường sinh ra do có từ trường biến thiên.
+Lời giải: Điện trường do các điện tích điểm đứng yên gây ra là **điện trường tĩnh**, có đường sức không khép kín (xuất phát từ điện tích dương, kết thúc ở điện tích âm). Điện trường xoáy sinh ra do từ trường biến thiên theo thời gian và có đường sức là các đường cong kín bao quanh các đường sức từ. **Chọn B**
+
+Câu 3. Khi điện trường biến thiên theo thời gian sẽ làm xuất hiện từ trường, các đường sức của từ trường này có đặc điểm là
+A. những đường tròn đồng tâm có cùng bán kính.
+B. song song với các đường sức của điện trường.
+C. những đường thẳng song song cách đều nhau.
+*D. những đường cong khép kín bao quanh các đường sức của điện trường.
+Lời giải: Theo thuyết điện từ Maxwell, từ trường do điện trường biến thiên sinh ra có các đường sức là những **đường cong khép kín bao quanh các đường sức của điện trường**. **Chọn D**
+
+Câu 4. Tìm phát biểu sai về điện từ trường.
+A. Một từ trường biến thiên theo thời gian sinh ra một điện trường xoáy ở các điểm lân cận.
+B. Một điện trường biến thiên theo thời gian sinh ra một từ trường ở các điểm lân cận.
+*C. Điện trường và từ trường không đổi theo thời gian cùng có các đường sức là những đường cong khép kín.
+D. Đường sức của điện trường xoáy là các đường cong kín bao quanh các đường sức từ của từ trường biến thiên.
+Lời giải: Điện trường tĩnh (không đổi theo thời gian) có các đường sức không khép kín; chỉ có đường sức từ mới luôn là những đường cong khép kín. Do đó phát biểu C sai. **Chọn C**
+
+Câu 5. Trường có hai thành phần là điện trường và từ trường biến thiên theo thời gian, liên quan mật thiết với nhau được gọi là
+*A. điện từ trường.
+B. điện trường xoáy.
+C. điện trường tĩnh.
+D. trường hấp dẫn.
+Lời giải: Hai thành phần điện trường và từ trường biến thiên theo thời gian có mối liên hệ chặt chẽ với nhau tạo thành một trường thống nhất gọi là **điện từ trường**. **Chọn A**
+
+Câu 6. Chỉ ra phát biểu sai. Xung quanh một điện tích dao động
+A. có điện trường.
+B. có từ trường.
+C. có điện từ trường.
+*D. không có trường nào cả.
+Lời giải: Điện tích dao động tạo ra điện trường biến thiên, điện trường biến thiên lại sinh ra từ trường biến thiên và cứ thế lan truyền dưới dạng điện từ trường. Vì vậy D sai. **Chọn D**
+
+Câu 7. Một dòng điện xoay chiều chạy qua một dây dẫn thẳng. Xung quanh dây dẫn đó
+A. chỉ có từ trường.
+*B. có điện từ trường.
+C. chỉ có điện trường.
+D. không xuất hiện điện trường, từ trường.
+Lời giải: Dòng điện xoay chiều biến thiên tuần hoàn theo thời gian nên sinh ra từ trường biến thiên và điện trường biến thiên liên quan mật thiết với nhau, tức là xung quanh dây dẫn có **điện từ trường**.
+**Chọn B**
+
+Câu 8. Tìm phát biểu sai.
+*A. Điện trường và từ trường đều tác dụng lực lên điện tích đứng yên.
+B. Điện trường và từ trường đều tác dụng lực lên điện tích chuyển động.
+C. Điện từ trường tác dụng lực lên điện tích đứng yên.
+D. Điện từ trường tác dụng lực lên điện tích chuyển động.
+Lời giải: Từ trường chỉ tác dụng lực từ lên **điện tích chuyển động** (với vận tốc không song song với đường sức từ), **không** tác dụng lực lên điện tích đứng yên (${\overrightarrow{F}}_{L} = q\overrightarrow{v} \times \overrightarrow{B} = \overrightarrow{0}$ khi $\overrightarrow{v} = \overrightarrow{0}$). Điện trường tác dụng lực điện lên cả điện tích đứng yên lẫn chuyển động. Do đó A sai. **Chọn A**
+
+Câu 9. Khi bầu trời có sét, ở loa của một số thiết bị như máy thu thanh có thể xuất hiện các tạp âm (tiếng sột soạt). Nguyên nhân chủ yếu của hiện tượng này là do
+A. tiếng sấm làm cho màng loa rung động theo.
+*B. điện từ trường do tia sét tạo ra gây ra dòng điện cảm ứng trong các mạch điện của thiết bị.
+C. ánh sáng của tia sét có cường độ lớn làm ảnh hưởng đến hoạt động của loa.
+D. sự giãn nở và nén liên tục của không khí tác động lên loa.
+Lời giải: Tia sét là sự phóng điện mạnh biến thiên nhanh nên phát ra điện từ trường; điện từ trường này cảm ứng dòng điện nhiễu trong mạch điện của máy thu thanh và gây ra tiếng sột soạt ở loa.
+**Chọn B**
+
+Câu 10. Trong điện từ trường, các vectơ cường độ điện trường và vectơ cảm ứng từ luôn
+A. cùng phương, ngược chiều.
+B. cùng phương, cùng chiều.
+*C. có phương vuông góc với nhau.
+D. có phương lệch nhau $45^{o}$.
+Lời giải: Trong điện từ trường (và sóng điện từ), tại mỗi điểm, vectơ cường độ điện trường $\overrightarrow{E}$ và vectơ cảm ứng từ $\overrightarrow{B}$ luôn có phương vuông góc với nhau ($\overrightarrow{E}\bot\overrightarrow{B}$). **Chọn C**
+
+Câu 11. Sóng điện từ là
+A. Điện trường lan truyền trong không gian.
+B. Từ trường lan truyền trong không gian.
+*C. Điện từ trường lan truyền trong không gian.
+D. Dao động cơ lan truyền trong không gian.
+Lời giải: Theo định nghĩa, sóng điện từ là **điện từ trường lan truyền trong không gian**. **Chọn C**
+
+Câu 12. Phát biểu nào sau đây là đúng khi nói về sóng điện từ?
+*A. Khi một điện tích điểm dao động thì sẽ có điện từ trường lan truyền trong không gian dưới dạng sóng.
+B. Điện tích dao động không thể bức xạ ra sóng điện từ.
+C. Tốc độ của sóng điện từ trong chân không nhỏ hơn nhiều lần so với tốc độ ánh sáng trong chân không.
+D. Tần số của sóng điện từ bằng nửa tần số của điện tích dao động.
+Lời giải: Điện tích dao động tạo ra điện từ trường biến thiên lan truyền trong không gian dưới dạng sóng điện từ, có cùng tần số với dao động của nguồn phát và truyền trong chân không với tốc độ bằng tốc độ ánh sáng $c \approx 3 \cdot 10^{8}\text{~m/s}$. Do đó A đúng. **Chọn A**
+
+Câu 13. Sóng điện từ
+A. là sóng dọc và truyền được trong chân không.
+*B. là sóng ngang và truyền được trong chân không.
+C. là sóng dọc và không truyền được trong chân không.
+D. là sóng ngang và không truyền được trong chân không.
+Lời giải: Sóng điện từ là **sóng ngang** (vì $\overrightarrow{E}$ và $\overrightarrow{B}$ đều vuông góc với phương truyền sóng) và **truyền được trong chân không** (cũng như trong các điện môi). **Chọn B**
+
+Câu 14. Một sóng điện từ có tần số f truyền trong chân không với tốc độ c. Bước sóng của sóng này là
+A. λ = $\frac{2\lambda f}{c}$.
+B. λ = $\frac{f}{c}$.
+*C. λ = $\frac{c}{f}$.
+D. λ = $\frac{c}{2\lambda f}$.
+Lời giải: Bước sóng của sóng điện từ truyền với tốc độ $c$ và tần số $f$ được tính bởi: $\lambda = \frac{v}{f} = \frac{c}{f}$. **Chọn C**
+
+Câu 15. Gọi c là tốc độ của sóng điện từ trong chân không và $T$ là chu kì của sóng. Bước sóng của sóng điện từ được xác định theo công thức nào sau đây?
+A. $\lambda = \frac{2\pi}{cT}$.
+B. $\lambda = \frac{c}{T}$.
+C. $\lambda = 2\pi cT$.
+*D. $\lambda = cT$.
+Lời giải: Trong một chu kỳ $T$, sóng truyền đi được quãng đường đúng bằng một bước sóng $\lambda$:
+$\lambda = cT$. **Chọn D**
+
+Câu 16. Trong quá trình lan truyền sóng điện từ, tại một điểm trên một phương truyền sóng thì vectơ $\overrightarrow{E}$ và vectơ $\overrightarrow{B}$ luôn luôn
+*A. vuông phương và cùng pha.
+B. vuông phương và vuông pha.
+C. cùng phương và vuông pha.
+D. cùng phương và cùng pha.
+Lời giải: Trong quá trình lan truyền sóng điện từ, tại mỗi điểm trên phương truyền sóng, hai vectơ $\overrightarrow{E}$ và $\overrightarrow{B}$ luôn **vuông góc với nhau** (đề ghi "vuông phương") và dao động **cùng pha** nhau. **Chọn A**
+
+Câu 17. Một sóng điện từ truyền trong không gian, tại một điểm $M$ trên phương truyền sóng, nếu cường độ điện trường là $E = E_{0}cos(\omega t + \varphi)$ thì cảm ứng từ là
+*A. $B = B_{0}cos(\omega t + \varphi)$.
+B. $B = B_{0}cos(\omega t + \varphi + \pi)$.
+C. $B = B_{0}cos(\omega t + \varphi + \pi/2)$.
+D. $B = B_{0}cos(\omega t + \varphi - \pi/2)$.
+Lời giải: Vì $\overrightarrow{E}$ và $\overrightarrow{B}$ luôn biến thiên **cùng pha** tại cùng một điểm trên phương truyền sóng nên pha dao động của cảm ứng từ $B$ cũng là $(\omega t + \varphi)$: $B = B_{0}\cos(\omega t + \varphi)$. **Chọn A**
+
+Câu 18. Ở trụ sở Ban chỉ huy quân sự huyện đảo Trường Sa có một máy đang phát sóng điện từ. Vào thời điểm t, tại điểm M trên phương truyền theo phương thẳng đứng hướng lên, vectơ cảm ứng từ đang có độ lớn cực đại và hướng về phía Nam. Khi đó, vectơ cường độ điện trường có độ lớn
+*A. cực đại và hướng về phía Tây.
+B. cực đại và hướng về phía Đông.
+C. cực đại và hướng về phía Bắc.
+D. bằng không.
+Lời giải: Theo quy tắc tam diện thuận. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hình vẽ bên mô tả một nguồn phát sóng điện từ làm bằng một đoạn kim loại thẳng. Ở một thời điểm xác định, vectơ cường độ điện truờng dọc theo đoạn kim loại và vectơ cảm ứng từ được biểu diễn bằng các đường tròn đồng tâm.
+Hình: de/hinh/thaythanh-b22-h2.png
+a) Vectơ cuờng độ điện trường trong đoạn kim loại ở các điểm khác nhau thì có thể khác nhau. (Đ)
+b) Cuờng độ điện trường $\overrightarrow{E}$ trên thanh kim loại biến thiên sinh ra từ trường có cảm ứng từ $\overrightarrow{B}$ biến thiên. (Đ)
+c) Xung quanh từ truờng $\overrightarrow{B}$ biến thiên lại tạo ra các điện trường xoáy ở điểm lân cận khác. (Đ)
+d) Sóng điện lan truyền ngày càng rộng dần ra không gian và phương truyền sóng song song với đoạn dây dẫn. (S)
+Lời giải: a) Đúng: Dọc theo đoạn dây kim loại (ăng-ten lưỡng cực), biên độ dao động của điện tích và cường độ điện trường thay đổi theo vị trí (lớn nhất ở giữa và bằng không ở hai đầu mút).
+b) Đúng: Cường độ điện trường $\overrightarrow{E}$ dọc theo thanh kim loại biến thiên theo thời gian sẽ sinh ra xung quanh thanh một từ trường biến thiên có các đường sức từ là những đường tròn đồng tâm nằm trong mặt phẳng vuông góc với thanh.
+c) Đúng: Từ trường biến thiên $\overrightarrow{B}$ lại tiếp tục sinh ra các điện trường xoáy biến thiên ở các điểm lân cận xung quanh.
+d) Sai: Phương truyền sóng vuông góc với đoạn dây dẫn
+
+Câu 2. Sóng điện từ có rất nhiều ứng dụng trong thực tiễn.
+a) Tại một điểm có sóng điện từ truyền qua, vector cường độ điện trường và vector cảm ứng từ vuông góc nhau. (Đ)
+b) Tại một điểm có sóng điện từ truyền qua, cường độ điện trường và cảm ứng từ dao động vuông pha nhau. (S)
+c) Tính chất và ứng dụng của sóng điện từ có phụ thuộc vào bước sóng của sóng điện từ. (Đ)
+d) Ánh sáng mà mắt người nhìn thấy có bản chất là sóng điện từ. (Đ)
+Lời giải: a) Đúng: Tại một điểm có sóng điện từ truyền qua, vector cường độ điện trường và vector cảm ứng từ vuông góc nhau.
+b) Sai: Tại một điểm có sóng điện từ truyền qua, cường độ điện trường và cảm ứng từ dao động cùng pha nhau.
+c) Đúng: Tính chất và ứng dụng của sóng điện từ có phụ thuộc vào bước sóng của sóng điện từ.
+d) Đúng: Ánh sáng nhìn thấy có bản chất là sóng điện từ có bước sóng trong khoảng 380 nm đến 760 nm.
+
+Câu 3. Sóng điện từ được ứng dụng rộng rãi trong đời sống và kĩ thuật như thông tin vô tuyến, wifi, chụp X -- quang y tế.
+a) Sóng wifi và sóng vô tuyến đều là sóng điện từ và có thể truyền được trong chân không. (Đ)
+b) Tia X có cùng bản chất với sóng wifi nhưng có tần số lớn hơn nhiều. (Đ)
+c) Khi truyền trong chân không, sóng wifi truyền chậm hơn ánh sáng nhìn thấy do có tần số nhỏ hơn. (S)
+d) Với E, B lần lượt là giá trị tức thời của cường độ điện trường và cảm ứng từ. E₀, B₀ lần lượt là giá trị cực đại tương ứng. Tại một điểm trên phương truyền sóng, ở một thời điểm bất kì, ta có: $\frac{E^{2}}{E_{0}^{2}} + \frac{B^{2}}{B_{0}^{2}} = 1$ (S)
+Lời giải: ### **a) Đúng.** Sóng wifi và sóng vô tuyến đều là sóng điện từ và có thể truyền được trong chân không.
+### **b) Đúng.** Tia X và sóng wifi có cùng bản chất là sóng điện từ khác nhau về tần số và bước sóng. Trong đó, tia X có tần số lớn hơn rất nhiều so với sóng wifi.
+### **c) Sai.** Trong chân không, mọi sóng điện từ đều truyền với cùng tốc độ là $c = {3.10}^{8}$ m/s.
+### **d) Sai.** Tại một điểm xác định trên phương truyền sóng, điện trường và từ trường của sóng điện từ biến thiên điều hòa theo thời gian và cùng pha. Nên ta có: $\frac{E}{E_{0}} = \frac{B}{B_{0}}$
+
+Câu 4. Sóng điện từ được ứng dụng nhiều trong thông tin liên lạc.
+a) Giả sử tại một điểm có sóng điện từ truyền qua theo phương thẳng đứng hướng lên trên, nếu cảm ứng từ có hướng nam - bắc thì cường độ điện trường có hướng đông - tây. (S)
+b) Không thể tạo ra hiện tượng giao thoa đối với sóng điện từ. (S)
+c) Tại một điểm có sóng điện từ truyền qua, cường độ điện trường và cảm ứng từ luôn dao động ngược pha. (S)
+d) Sóng điện từ là sóng ngang. (Đ)
+Lời giải: a) Sai: Áp dụng quy tắc tam diện thuận. Khi $\overrightarrow{v}$ hướng lên trên và $\overrightarrow{B}$ hướng Nam -- Bắc thì $\overrightarrow{E}$ phải hướng Tây -- Đông (không phải Đông -- Tây).
+b) Sai: Sóng điện từ vẫn có thể tạo ra hiện tượng giao thoa nếu thỏa mãn điều kiện giao thoa sóng (hai nguồn sóng là hai nguồn kết hợp, cùng phương, cùng tần số và có độ lệch pha không đổi theo thời gian). Ví dụ điển hình là hiện tượng giao thoa sóng ánh sáng (ánh sáng là sóng điện từ).
+c) Sai: Tại một điểm có sóng điện từ truyền qua, cường độ điện trường $\overrightarrow{E}$ và cảm ứng từ $\overrightarrow{B}$ luôn dao động cùng pha nhau.
+d) Đúng: Sóng điện từ là sóng ngang vì vectơ cường độ điện trường $\overrightarrow{E}$ và vectơ cảm ứng từ $\overrightarrow{B}$ luôn vuông góc với nhau và cùng vuông góc với phương truyền sóng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một sóng điện từ có chu kì 10 ns truyền với tốc độ ${3.10}^{8}\text{ }m/s$ có bước sóng là bao nhiêu mét?
+Đáp án: 3
+Lời giải: Trả lời ngắn: 3
+Hình: de/hinh/thaythanh-b22-h3.png
+
+Câu 2. Xét một sóng điện từ đang lan truyền trong chân không với tốc độ ${3.10}^{8}\text{ }m/s$, với thành phần điện trường tại một điểm A biến thiên điều hoà theo phương trình $E =$ $1,5sin(100000\pi t + \pi)(V/m)(t$ tính bằng s$)$. Bước sóng bằng bao nhiêu mét?
+Đáp án: 6000
+Lời giải: Trả lời ngắn: 6000
+Hình: de/hinh/thaythanh-b22-h4.png
+
+Câu 3. Từ Trái Đất, một ăngten phát ra những sóng điện từ đến Mặt Trăng. Thời gian từ lúc ăngten phát sóng đến lúc nhận sóng phản xạ trở lại là 2,56 (s). Biết tốc độ của sóng điện từ bằng ${3.10}^{8}(m/s)$. Khoảng cách từ Trái Đất đến Mặt Trăng bằng bao nhiêu nghìn km?
+Đáp án: 384
+Lời giải: Trả lời ngắn: 384
+Hình: de/hinh/thaythanh-b22-h5.png
+
+Câu 4. Tại một điểm có sóng điện từ truyền qua, cảm ứng từ biến thiên theo phương trình $B = B_{0}\cos\left( 2\pi.10^{8}t + \frac{\pi}{3} \right)$ ($B_{0} > 0$, t tính bằng s). Kể từ lúc $t = 0$, thời điểm đầu tiên để cường độ điện trường tại điểm đó bằng 0 là bao nhiêu ns (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,83
+Lời giải: lần đầu thì
+Trả lời ngắn: 0,83
+Hình: de/hinh/thaythanh-b22-h6.png
+Hình: de/hinh/thaythanh-b22-h7.png
+Hình: de/hinh/thaythanh-b22-h8.png
+
+Câu 5. Một sóng điện từ truyền trong một môi trường dọc trục Ox với phương trình cường độ điện trường là $E = 2cos\left( 5\pi.10^{8}t - 4\pi x \right)(V/m)$ (với x tính bằng m). Chiết suất của môi trường đối với sóng điện từ này là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 2,4
+Lời giải: Trả lời ngắn: 2,4
+Hình: de/hinh/thaythanh-b22-h9.png
+Hình: de/hinh/thaythanh-b22-h10.png
+Hình: de/hinh/thaythanh-b22-h11.png
+
+Câu 6. Một vệ tinh thông tin (vệ tinh địa tĩnh) chuyển động trên quỹ đạo tròn ngay phía trên xích đạo của Trái Đất, quay cùng hướng và cùng chu kì tự quay của Trái Đất ở độ cao 36600 km so với đài phát trên mặt đất. Đài phát nằm trên đường thẳng nối vệ tinh và tâm Trái Đất. Coi Trái Đất là một hình cầu có bán kính $R = 6400\text{ }km$. Vệ tinh nhận sóng truyền hình từ đài phát rồi phát lại tức thời tín hiệu đó về Trái Đất. Biết tốc độ truyền sóng $c = {3.10}^{8}\text{ }m/s$. Khoảng thời gian lớn nhất mà sóng truyền hình đi từ đài phát đến một điểm trên mặt Trái Đất là bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,26
+Lời giải: Quãng đường sóng truyền từ đài phát tới vệ tinh rồi quay trở lại Trái Đất khi đó là:
+Suy ra, khoảng thời gian lớn nhất mà sóng truyền hình đi từ đài phát tới vệ tinh rổi quay trở về Trái Đất là: $t = \frac{h + s}{c} = \frac{79121}{3.10^{5}} \approx 0,26\text{ }s$
+Trả lời ngắn: 0,26
+Hình: de/hinh/thaythanh-b22-h12.png
+Hình: de/hinh/thaythanh-b22-h13.png

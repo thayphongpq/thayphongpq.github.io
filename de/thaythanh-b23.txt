@@ -1,0 +1,207 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B23
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong hệ đơn vị SI, cảm ứng từ có đơn vị là tesla (T). Một tesla tương đương với đơn vị dẫn xuất nào sau đây?
+A. N.A/m.
+B. N.m/A.
+C. N/(A.m²).
+*D. N/(A.m).
+Lời giải: Từ công thức $F = BIl\text{sin}\theta \Rightarrow B = \frac{F}{Il\text{sin}\theta}$, suy ra $1\text{T} = \frac{1\text{N}}{1\text{A}.1\text{m}} = 1\text{N/(A.m)}$. **Chọn D**
+
+Câu 2. Một máy biến áp lí tưởng, cuộn sơ cấp có $N_{1}$ vòng dây, cuộn thứ cấp có $N_{2}$ vòng dây. Khi đặt vào hai đầu cuộn sơ cấp điện áp hiệu dụng $U_{1}$ thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp là
+A. $U_{2} = \frac{N_{1}}{U_{1}}.N_{2}$.
+*B. $U_{2} = \frac{N_{2}}{N_{1}}U_{1}$.
+C. $U_{2} = \frac{N_{1}}{N_{2}}U_{1}$.
+D. $U_{2} = \frac{N_{1}}{U_{1}N_{2}}$.
+Lời giải: Với máy biến áp lí tưởng, ta có hệ thức $\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}} \Rightarrow U_{2} = \frac{N_{2}}{N_{1}}U_{1}$. **Chọn B**
+
+Câu 3. Để tưởng nhớ nhà vật lí Nikola Tesla, đại lượng vật lí nào sau đây sử dụng "Tesla (T)" làm đơn vị đo?
+A. Cường độ điện trường.
+*B. Cảm ứng từ.
+C. Từ thông.
+D. Suất điện động cảm ứng.
+Lời giải: Trong hệ SI, đơn vị của cảm ứng từ $B$ là Tesla ($T$). (Cường độ điện trường có đơn vị $V/m$; từ thông có đơn vị $Wb$; suất điện động cảm ứng có đơn vị $V$.) **Chọn B**
+
+Câu 4. Một đoạn dây dẫn thẳng có chiều dài $l$, mang dòng điện cường độ $I$, đặt trong từ trường đều có cảm ứng từ $B$. Gọi $\theta$ là góc hợp bởi chiều dòng điện và vectơ cảm ứng từ. Biểu thức nào sau đây xác định độ lớn lực từ tác dụng lên đoạn dây dẫn?
+A. $F = BIl\text{cos}\theta$.
+*B. $F = BIl\text{sin}\theta$.
+C. $F = \frac{BIl}{\text{sin}\theta}$.
+D. $F = \frac{BIl}{\text{cos}\theta}$.
+Lời giải: Độ lớn lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều được xác định bởi $F = BIl\text{sin}\theta$. **Chọn B**
+
+Câu 5. Phát biểu nào sau đây là đúng?
+*A. Bếp từ làm nóng thức ăn bằng cách sử dụng dòng điện xoáy.
+B. Sạc không dây cho điện thoại di động sử dụng dòng điện xoáy.
+C. Maxwell đã chứng minh sự tồn tại của sóng điện từ thông qua các thí nghiệm.
+D. Đường sức từ tồn tại thật trong từ trường, và hai đường sức từ có thể giao nhau.
+Lời giải: Bếp từ tạo ra từ trường biến thiên xuyên qua đáy nồi kim loại, sinh ra dòng điện xoáy (dòng Foucault) làm nóng đáy nồi và thức ăn. (B sai vì sạc không dây dùng hiện tượng cảm ứng điện từ giữa cuộn phát và cuộn thu; C sai vì Hertz chứng minh bằng thực nghiệm; D sai vì đường sức từ không tồn tại thật và không cắt nhau.) **Chọn A**
+
+Câu 6. Phát biểu nào sau đây về sóng điện từ là đúng?
+A. Sóng điện từ có thể được tạo ra miễn là có điện trường.
+*B. Sóng điện từ có thể lan truyền trong chân không.
+C. Tia X không phải là sóng điện từ.
+D. Sóng điện từ có năng lượng nhưng không thể mang thông tin.
+Lời giải: Sóng điện từ lan truyền được trong các môi trường vật chất và cả trong chân không với tốc độ $c \approx 3.10^{8}m/s$. (A sai vì cần điện trường biến thiên/điện tích dao động; C sai vì tia X là sóng điện từ; D sai vì sóng điện từ mang cả năng lượng và thông tin.) **Chọn B**
+
+Câu 7. Hiện tượng nào sau đây là một ví dụ về cảm ứng điện từ?
+*A. Một cuộn dây kín sẽ tạo ra dòng điện khi được đưa lại gần nam châm.
+B. Một cuộn dây mang dòng điện quay dưới tác dụng của từ trường.
+C. Nam châm hút kim la bàn nhỏ.
+D. Kim la bàn nhỏ bị lệch khi ở gần dây dẫn có dòng điện chạy qua.
+Lời giải: Khi đưa cuộn dây kín lại gần nam châm, từ thông qua cuộn dây biến thiên nên xuất hiện dòng điện cảm ứng trong cuộn dây --- đây là hiện tượng cảm ứng điện từ. (B là tác dụng lực từ; C là tương tác giữa hai nam châm; D là tác dụng từ của dòng điện.) **Chọn A**
+
+Câu 8. Tại một điểm trong từ trường, chiều của cảm ứng từ được quy ước là chiều nào sau đây?
+*A. Chiều từ cực Nam đến cực Bắc của kim nam châm nhỏ nằm cân bằng tại điểm đó.
+B. Chiều từ cực Bắc đến cực Nam của kim nam châm nhỏ nằm cân bằng tại điểm đó.
+C. Chiều chuyển động của một điện tích dương bất kì đặt tại điểm đó.
+D. Chiều của lực từ tác dụng lên mọi đoạn dây dẫn có dòng điện đặt tại điểm đó.
+Lời giải: Theo quy ước, chiều của vectơ cảm ứng từ tại một điểm trùng với chiều từ cực Nam đến cực Bắc của kim nam châm nhỏ nằm cân bằng tại điểm đó. **Chọn A**
+
+Câu 9. Xét một diện tích phẳng $S$ đặt trong từ trường đều có cảm ứng từ $B$. Gọi $\alpha$ là góc hợp bởi vectơ cảm ứng từ và vectơ pháp tuyến của diện tích đó. Biểu thức từ thông qua diện tích $S$ và đơn vị SI tương ứng là
+A. $\Phi = BS\text{sin}\alpha$; đơn vị weber (Wb).
+B. $\Phi = BS\text{cos}\alpha$; đơn vị tesla (T).
+*C. $\Phi = BS\text{cos}\alpha$; đơn vị weber (Wb).
+D. $\Phi = BS\text{sin}\alpha$; đơn vị tesla (T).
+Lời giải: Từ thông qua diện tích phẳng $S$ là $\Phi = BS\text{cos}\alpha$, trong hệ SI có đơn vị là weber (Wb). **Chọn C**
+
+Câu 10. Đối với dòng điện xoay chiều hình sin, phát biểu nào sau đây đúng?
+A. Trong một chu kì, dòng điện luôn có cùng một chiều.
+B. Giá trị hiệu dụng của cường độ dòng điện bằng giá trị trung bình đại số của cường độ dòng điện trong một chu kì.
+C. Dòng điện luôn đổi chiều sau mỗi khoảng thời gian bằng một phần tư chu kì.
+*D. Tần số là số chu kì biến thiên hoàn chỉnh của dòng điện trong một giây.
+Lời giải: Tần số $f$ của dòng điện xoay chiều là số chu kì biến thiên hoàn chỉnh của dòng điện thực hiện được trong $1$ giây. Dòng điện đổi chiều sau mỗi nửa chu kì ($T/2$) và giá trị trung bình đại số trong một chu kì bằng $0$. **Chọn D**
+
+Câu 11. Một đài phát thanh truyền tín hiệu đến máy thu bằng sóng điện từ. Phát biểu nào sau đây đúng về sự lan truyền của sóng điện từ?
+A. Khi truyền từ môi trường này sang môi trường khác, tần số của sóng điện từ thay đổi.
+B. Sóng điện từ cần có môi trường vật chất đàn hồi để truyền đi như sóng âm.
+C. Tốc độ lan truyền của sóng điện từ không phụ thuộc vào môi trường truyền sóng.
+*D. Sóng điện từ là sự lan truyền của điện trường và từ trường biến thiên trong không gian.
+Lời giải: Sóng điện từ là điện từ trường lan truyền trong không gian (truyền được cả trong chân không); tần số không đổi khi truyền qua các môi trường khác nhau còn tốc độ truyền phụ thuộc vào môi trường. **Chọn D**
+
+Câu 12. Bếp từ làm nóng đáy nồi kim loại thích hợp mà không cần bộ phận đốt nóng tiếp xúc trực tiếp với nồi. Cơ chế chủ yếu gây ra hiện tượng này là
+A. từ trường tác dụng lực lên các electron trong đáy nồi, làm chúng chuyển động và tỏa nhiệt.
+B. các electron từ cuộn dây của bếp chuyển sang đáy nồi, tạo thành dòng điện gây tỏa nhiệt.
+*C. từ trường biến thiên tạo ra dòng điện cảm ứng trong đáy nồi, làm đáy nồi nóng lên.
+D. dòng điện trong cuộn dây làm cuộn dây nóng lên, nhiệt truyền qua không khí đến đáy nồi.
+Lời giải: Cuộn dây của bếp từ tạo ra từ trường biến thiên xuyên qua đáy nồi kim loại, làm xuất hiện dòng điện cảm ứng (dòng Foucault) trong đáy nồi và tỏa nhiệt theo định luật Joule--Lenz. **Chọn C**
+
+Câu 13. Theo định luật Faraday về cảm ứng điện từ, suất điện động cảm ứng xuất hiện trong một mạch điện khi đại lượng nào sau đây biến thiên theo thời gian?
+*A. Từ thông qua diện tích giới hạn bởi mạch điện.
+B. Điện trở của dây dẫn tạo thành mạch điện.
+C. Nhiệt độ của môi trường xung quanh mạch điện.
+D. Chiều dài toàn bộ dây dẫn tạo thành mạch điện.
+Lời giải: Suất điện động cảm ứng xuất hiện trong mạch kín khi từ thông qua diện tích giới hạn bởi mạch biến thiên theo thời gian. **Chọn A**
+
+Câu 14. Trong một thí nghiệm khảo sát từ trường của nam châm thẳng, học sinh đặt tấm bìa lên nam châm, rắc mạt sắt lên trên và gõ nhẹ. Hiện tượng nào sau đây có thể quan sát được?
+A. Các mạt sắt phân bố hoàn toàn đồng đều trên tấm bìa.
+B. Các mạt sắt chuyển động liên tục từ cực Bắc sang cực Nam của nam châm.
+*C. Các mạt sắt sắp xếp thành những đường cong thể hiện hình dạng của các đường sức từ.
+D. Các mạt sắt chỉ tập trung thành một đường thẳng nối hai cực của nam châm.
+Lời giải: Dưới tác dụng của từ trường, các mạt sắt bị nhiễm từ và sắp xếp dọc theo các đường sức từ tạo thành hình ảnh từ phổ, cho thấy hình dạng của các đường sức từ. **Chọn C**
+
+Câu 15. Phát biểu nào sau đây mô tả đúng bản chất của từ trường?
+A. Từ trường là môi trường chỉ tồn tại bên trong các vật liệu có tính chất từ.
+*B. Từ trường là trường lực tồn tại xung quanh dòng điện hoặc nam châm, có thể tác dụng lực từ lên dòng điện hoặc nam châm đặt trong nó.
+C. Từ trường là trường lực chỉ xuất hiện khi có hai nam châm tương tác với nhau.
+D. Từ trường là trường lực tác dụng lên mọi điện tích, bất kể điện tích đó đứng yên hay chuyển động.
+Lời giải: Từ trường tồn tại xung quanh dòng điện hoặc nam châm và biểu hiện ở chỗ tác dụng lực từ lên dòng điện hay nam châm khác đặt trong nó. Điện tích đứng yên không chịu tác dụng của lực từ. **Chọn B**
+
+Câu 16. Một đoạn dây dẫn thẳng mang dòng điện được đặt vuông góc với đường sức của một từ trường đều và chịu tác dụng của lực từ. Nếu đồng thời đảo chiều dòng điện trong dây dẫn và đảo chiều cảm ứng từ, trong khi giữ nguyên các yếu tố khác, lực từ tác dụng lên đoạn dây sẽ
+A. đổi chiều và giữ nguyên độ lớn.
+*B. không đổi cả chiều lẫn độ lớn.
+C. có độ lớn tăng gấp đôi và giữ nguyên chiều.
+D. bằng không do tác dụng của hai sự thay đổi triệt tiêu nhau.
+Lời giải: Theo quy tắc bàn tay trái, khi đồng thời đảo chiều dòng điện và đảo chiều cảm ứng từ thì chiều của lực từ không thay đổi; độ lớn $F = BIl$ cũng không đổi. **Chọn B**
+
+Câu 17. Một nhóm học sinh khảo sát sự phụ thuộc của độ lớn lực từ tác dụng lên đoạn dây dẫn vào cường độ dòng điện. Khi thay đổi cường độ dòng điện qua đoạn dây có chiều dài không đổi, nhóm cần thực hiện thao tác nào sau đây?
+A. Giữ nguyên cảm ứng từ, thay đổi góc giữa dây dẫn và đường sức từ.
+*B. Giữ nguyên cảm ứng từ và góc giữa dây dẫn với đường sức từ.
+C. Thay đổi cảm ứng từ, giữ nguyên góc giữa dây dẫn và đường sức từ.
+D. Thay đổi đồng thời cảm ứng từ và góc giữa dây dẫn với đường sức từ.
+Lời giải: Để khảo sát sự phụ thuộc của lực từ $F = BIl\text{sin}\theta$ vào cường độ dòng điện $I$, cần giữ cố định các biến kiểm soát là cảm ứng từ $B$, chiều dài $l$ và góc $\theta$. **Chọn B**
+
+Câu 18. Trong mô hình máy phát điện xoay chiều đơn giản, một khung dây dẫn kín quay đều quanh trục nằm trong mặt phẳng khung và vuông góc với các đường sức của từ trường đều. Phát biểu nào sau đây đúng về dòng điện cảm ứng trong khung?
+A. Dòng điện cảm ứng xuất hiện mỗi khi từ thông qua khung dây khác không.
+*B. Dòng điện cảm ứng đổi chiều khi từ thông qua khung đạt giá trị cực trị.
+C. Khi tốc độ quay của khung dây tăng, cường độ dòng điện cảm ứng cực đại giảm.
+D. Tần số dòng điện cảm ứng bằng hai lần tần số quay của khung dây.
+Lời giải: Khi từ thông $\Phi = \Phi_{0}\text{cos}(\omega t)$ đạt cực trị ($\pm \Phi_{0}$) thì tốc độ biến thiên từ thông bằng $0$, nên $e = - \frac{d\Phi}{dt} = \omega\Phi_{0}\text{sin}(\omega t)$ bằng $0$ và đổi dấu, do đó dòng điện cảm ứng đổi chiều. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trong một buổi thực hành, nhóm học sinh đặt nam châm thẳng dưới tấm bìa mỏng, rắc mạt sắt lên mặt bìa và gõ nhẹ. Sau đó, nhóm sử dụng một kim nam châm nhỏ để khảo sát hướng của từ trường tại những vị trí khác nhau xung quanh nam châm.
+a) Sự sắp xếp của các mạt sắt trên tấm bìa giúp hình dung được hình dạng các đường sức từ xung quanh nam châm. (Đ)
+b) Chỉ cần quan sát hình dạng sắp xếp của mạt sắt là có thể xác định trực tiếp chiều của các đường sức từ tại mọi vị trí. (S)
+c) Bên ngoài nam châm thẳng, các đường sức từ có chiều đi từ cực Nam sang cực Bắc của nam châm. (S)
+d) Tại một điểm trong từ trường, chiều của vectơ cảm ứng từ trùng với chiều từ cực Nam sang cực Bắc của kim nam châm nhỏ khi kim nằm cân bằng tại điểm đó. (Đ)
+Lời giải: a) Đúng: Hình ảnh sắp xếp của các mạt sắt (từ phổ) cho biết hình dạng các đường sức từ xung quanh nam châm.
+b) Sai: Mạt sắt chỉ cho biết hình dạng (phương) của đường sức từ, không cho biết chiều; muốn xác định chiều phải dùng kim nam châm.
+c) Sai: Bên ngoài nam châm thẳng, các đường sức từ có chiều đi ra từ cực Bắc và đi vào cực Nam.
+d) Đúng: Đây là quy ước về chiều của vectơ cảm ứng từ tại một điểm trong từ trường.
+
+Câu 2. Hiện tượng cảm ứng điện từ được ứng dụng nhiều trong đời sống và sản xuất.
+a) Trong hệ SI, đơn vị từ thông là vêbe (Wb). (Đ)
+b) Độ lớn của suất điện động cảm ứng trong mạch kín tỉ lệ thuận với tốc độ biến thiên của từ thông qua mạch. (Đ)
+c) Trong hiện tượng cảm ứng điện từ có sự chuyển hóa từ điện năng thành cơ năng. (S)
+d) Dòng điện cảm ứng xuất hiện trong mạch kín có chiều sao cho từ trường do nó sinh ra có tác dụng chống lại sự biến thiên của từ thông qua mạch kín đó. (Đ)
+Lời giải: a) Đúng: Trong hệ SI, đơn vị của từ thông là vêbe (Wb).
+b) Đúng: Theo định luật Faraday, độ lớn suất điện động cảm ứng tỉ lệ thuận với tốc độ biến thiên của từ thông qua mạch: $\left| e_{c} \right| = \left| \frac{\Delta\Phi}{\Delta t} \right|$.
+c) Sai: Trong hiện tượng cảm ứng điện từ thường có sự chuyển hóa từ cơ năng (hoặc dạng năng lượng khác) thành điện năng, không phải từ điện năng thành cơ năng.
+d) Đúng: Theo định luật Lenz, dòng điện cảm ứng có chiều sao cho từ trường do nó sinh ra chống lại sự biến thiên của từ thông ban đầu qua mạch kín.
+
+Câu 3. Bếp từ (hay bếp điện từ) là một thiết bị gia dụng hiện đại, ứng dụng trực tiếp hiện tượng cảm ứng điện từ để đun nấu. Cấu tạo cơ bản của bếp gồm một cuộn dây dẫn (thường bằng đồng) đặt dưới một tấm kính cách điện, cách nhiệt. Khi bếp hoạt động, một dòng điện xoay chiều có tần số cao chạy qua cuộn dây này.
+Hình: de/hinh/thaythanh-b23-h2.png
+a) Dòng điện xoay chiều chạy trong cuộn dây dưới mặt kính sinh ra một từ trường biến thiên theo thời gian ở khu vực phía trên mặt bếp. (Đ)
+b) Nhiệt lượng làm chín thức ăn được truyền trực tiếp từ cuộn dây, xuyên qua mặt kính và đi vào đáy nồi. (S)
+c) Từ trường biến thiên xuyên qua đáy nồi sinh ra các dòng điện cảm ứng (dòng điện Foucault) khép kín trong khối kim loại ở đáy nồi, làm đáy nồi tự nóng lên. (Đ)
+d) Bếp từ có thể đun nóng hiệu quả mọi loại nồi có đáy phẳng (như nồi thủy tinh, nồi đất sét) do từ thông luôn có thể xuyên qua các mặt phẳng này. (S)
+Lời giải: a) Đúng: Dòng điện xoay chiều tần số cao chạy trong cuộn dây tạo ra từ trường biến thiên nhanh theo thời gian ở phía trên mặt bếp.
+b) Sai: Mặt kính có tác dụng cách nhiệt; nhiệt lượng làm chín thức ăn được sinh ra trực tiếp ở đáy nồi nhờ dòng điện cảm ứng (Foucault) tỏa nhiệt chứ không truyền trực tiếp từ cuộn dây qua mặt kính.
+c) Đúng: Từ trường biến thiên xuyên qua đáy nồi kim loại nhiễm từ sinh ra dòng điện Foucault khép kín trong đáy nồi, làm đáy nồi nóng lên nhanh chóng.
+d) Sai: Nồi thủy tinh hay đất sét là chất cách điện, không dẫn điện và không có tính sắt từ nên dù từ thông xuyên qua vẫn không tạo được dòng điện Foucault để làm nóng nồi.
+
+Câu 4. Máy biến áp là thiết bị quan trọng trong hệ thống điện và các thiết bị điện tử dân dụng.
+a) Máy có chức năng biến đổi giá trị hiệu dụng của điện áp xoay chiều thông qua hiện tượng cảm ứng điện từ. (Đ)
+b) Để nâng cao hiệu suất của máy biến áp, phần lõi thép thường được chế tạo từ vật liệu có điện trở suất nhỏ nhằm tối ưu hóa khả năng dẫn điện, từ đó giảm thiểu hao phí năng lượng trong lõi. (S)
+c) Bộ sạc điện thoại di động thường bao gồm mạch hạ áp và mạch chỉnh lưu để biến đổi dòng điện xoay chiều thành dòng điện một chiều có điện áp phù hợp. (Đ)
+d) Trong quá trình truyền tải điện năng đi xa, người ta thường sử dụng máy hạ áp ở đầu nguồn nhằm giảm hao phí tỏa nhiệt trên đường dây truyền tải. (S)
+Lời giải: a) Đúng: Máy biến áp hoạt động dựa trên hiện tượng cảm ứng điện từ để tăng hoặc giảm điện áp xoay chiều hiệu dụng mà không làm thay đổi tần số.
+b) Sai: Để giảm hao phí do dòng điện xoáy (Foucault), lõi thép được ghép từ nhiều lá thép kĩ thuật điện mỏng cách điện với nhau và dùng vật liệu có điện trở suất lớn (như thép silic).
+c) Đúng: Bộ sạc điện thoại hạ điện áp lưới $220\text{V}$ xoay chiều xuống điện áp thấp rồi chỉnh lưu thành dòng điện một chiều.
+d) Sai: Ở đầu nguồn truyền tải điện đi xa, người ta dùng máy tăng áp để tăng điện áp, giảm cường độ dòng điện và giảm công suất hao phí $\Delta P = I^{2}R$ trên đường dây.p3
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Tốc độ của ion được chọn bằng bao nhiêu kilômét trên giây?
+Đáp án: 5,6
+Lời giải: Để ion đi thẳng không bị lệch hướng, lực điện và lực Lorentz tác dụng lên ion phải cân bằng nhau: $qE = qvB \Rightarrow v = \frac{E}{B} = \frac{{2,8.10}^{3}}{0,50} = {5,6.10}^{3}\text{m/s} = 5,6\ \text{km/s}$.
+Đáp án: 5,6
+
+Câu 2. Sau bộ lọc, ion đi vào vùng chỉ có từ trường đều $0,500\text{T}$, vuông góc với vận tốc. Bán kính quỹ đạo tròn của ion bằng bao nhiêu milimét (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,16
+Lời giải: Trong từ trường đều với $\overrightarrow{v}\bot\overrightarrow{B}$, lực Lorentz đóng vai trò lực hướng tâm: $qvB = \frac{mv^{2}}{r} \Rightarrow r = \frac{mv}{qB} = \frac{1,66.10^{- 26}.5600}{1,60.10^{- 19}.0,500} \approx 1,16.10^{- 3}\text{m} \approx 1,16\text{mm}$.
+Đáp án: 1,16
+**Nội dung câu 3 và 4:** Trong một bài thực hành, học sinh kiểm tra tín hiệu điện tạo ra khi đảo chiều từ trường xuyên qua cuộn dây. Cuộn dây gồm $125$ vòng, diện tích mỗi vòng $98\ \text{cm}^{2}$, đặt trong từ trường đều có cảm ứng từ $0,15\ \text{T}$ song song với trục cuộn dây. Cuộn dây nối với điện trở thành mạch kín có điện trở tổng cộng $2,40\Omega$. Cảm ứng từ được đảo chiều trong $0,105\text{s}$, độ lớn không đổi.
+
+Câu 3. Độ lớn suất điện động cảm ứng trung bình của cuộn dây bằng bao nhiêu vôn?
+Đáp án: 3,5
+Lời giải: Khi cảm ứng từ đảo chiều (từ $\alpha = 0^{{^\circ}}$ sang $\alpha = 180^{{^\circ}}$), độ biến thiên từ thông qua mỗi vòng dây có độ lớn $|\Delta\Phi| = 2BS$. Độ lớn suất điện động cảm ứng trung bình của cuộn dây là: $\left| e_{c} \right| = N\frac{|\Delta\Phi|}{\Delta t} = \frac{N.2BS}{\Delta t} = \frac{125.2.0,15.98.10^{- 4}}{0,105} = 3,5\ \text{V}$.
+Đáp án: 3,5
+
+Câu 4. Độ lớn cường độ dòng điện cảm ứng trung bình trong thời gian đảo chiều từ trường bằng bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,46
+Lời giải: Độ lớn cường độ dòng điện cảm ứng trung bình trong mạch kín là: $I_{c} = \frac{\left| e_{c} \right|}{R} = \frac{3,50}{2,40} \approx 1,46\text{A}$. **Đáp án:** 1,46
+**Nội dung Câu 5 và 6:** Cho sơ đồ mạch điện như hình vẽ bên, gồm bóng đèn có điện trở là $12,0\Omega$, thanh dẫn MN dài 1,20 m, được đặt trong vùng từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ vuông góc với mặt phẳng hình vẽ và có chiều từ trong hướng ra. Khi thanh MN chuyển động sang trái với vận tốc không đổi 3,00 m/s thì bóng đèn sáng, tiêu thụ công suất là 5,00 W. Bỏ qua điện trở của thanh dẫn và các dây nối.
+Hình: de/hinh/thaythanh-b23-h4.png
+
+Câu 5. Từ trường này có độ lớn bằng bao nhiêu Tesla (T)? (làm tròn kết quả đến chữ số hàng phần trăm)
+Đáp án: 2,15
+Lời giải: Suất điện động cảm ứng xuất hiện trên thanh dẫn MN có độ lớn:
+$E = \sqrt{PR} = \sqrt{5,00.12,0} = \sqrt{60}V$.
+Mặt khác $E = B\mathcal{l}v$, suy ra độ lớn cảm ứng từ: $B = \frac{E}{\mathcal{l}v} = \frac{\sqrt{60}}{1,20.3,00} \approx 2,15\ T$.
+Đáp án: 2,15
+
+Câu 6. Lực ngoài cần thiết để duy trì vận tốc không đổi của thanh dẫn là bao nhiêu newton (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,67
+Lời giải: Do thanh chuyển động đều và bỏ qua điện trở dây nối, toàn bộ công suất của ngoại lực cung cấp chuyển hóa thành công suất tỏa nhiệt trên bóng đèn:
+$P = F_{ng}v \Rightarrow F_{ng} = \frac{P}{v} = \frac{5,00}{3,00} \approx 1,67N$.
+Đáp án: 1,67

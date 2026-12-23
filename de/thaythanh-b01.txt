@@ -1,0 +1,218 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B01
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một xăm (ruột) xe đạp sau khi bơm căng, mặc dù van đã được đóng thật chặt và xăm không bị thủng, nhưng sau một vài tuần xăm xe vẫn bị xẹp dần. Dựa vào mô hình động học phân tử, hãy giải thích và tìm nguyên nhân của hiện tượng này.
+A. Do không khí bên trong tự phân hủy biến mất theo thời gian.
+B. Do cao su co lại dưới áp suất lớn ép không khí ra ngoài van.
+C. Do nhiệt độ môi trường giảm làm không khí ngưng tụ thành chất lỏng.
+*D. Giữa các phân tử cao su làm xăm có khoảng cách, các phân tử khí chuyển động nhiệt hỗn loạn và có thể luồn lách qua các khoảng cách này thoát ra ngoài.
+Lời giải: Thành xăm cao su được cấu tạo từ các phân tử và giữa chúng có khoảng cách. Do chuyển động nhiệt không ngừng, các phân tử khí sẽ lọt qua các khoảng cách nhỏ này (sự thấm khí) ra ngoài.
+**Chọn D**
+
+Câu 2. Vào những ngày hè nắng nóng, ta thường thấy những giọt nước đọng bên ngoài thành một ly nước đá. Hiện tượng này được giải thích là do quá trình nào dưới đây?
+A. Nước trong ly thấm qua thành ly ra ngoài.
+*B. Hơi nước trong không khí gặp lạnh quanh thành ly và ngưng tụ lại.
+C. Nước đá trong ly nóng chảy và tràn ra ngoài.
+D. Ly nước bị hiện tượng mao dẫn làm nước dâng lên.
+Lời giải: Không khí luôn chứa một lượng hơi nước nhất định. Khi gặp thành ly nước đá có nhiệt độ thấp, hơi nước trong không khí xung quanh sẽ bị mất nhiệt và ngưng tụ thành các giọt nước nhỏ bám ngoài thành ly. **Chọn B**
+
+Câu 3. Một nhóm học sinh thực hiện thí nghiệm đổ $50\text{ cm}^{3}$ rượu vào $50\text{ cm}^{3}$ nước và thu được thể tích hỗn hợp nhỏ hơn $100\text{ cm}^{3}$. Kết luận nào sau đây giải thích đúng bản chất hiện tượng?
+A. Một phần rượu đã biến thành nước trong quá trình hòa tan.
+B. Các phân tử rượu và nước có thể co lại khi gặp nhau.
+*C. Giữa các phân tử nước và phân tử rượu có khoảng cách, các phân tử của chất này đã xen kẽ vào khoảng cách của chất kia.
+D. Lực liên kết phân tử làm các phân tử dính chặt và làm mất đi một phần khối lượng.
+Lời giải: Thí nghiệm chứng minh vật chất được cấu tạo từ các hạt riêng biệt và giữa chúng có khoảng cách. **Chọn C**
+
+Câu 4. Để giải quyết tình trạng nứt vỡ chai thủy tinh chứa nước ngọt hoặc sữa khi người tiêu dùng vô tình để quên trong ngăn đá tủ lạnh quá lâu, các nhà sản xuất thường áp dụng giải pháp thiết kế nào sau đây?
+A. Làm vỏ chai bằng thủy tinh dày hơn gấp nhiều lần.
+*B. Luôn chừa một khoảng trống chứa khí (không đổ đầy) ở cổ chai trước khi đóng nắp.
+C. Sử dụng nắp chai kim loại vặn thật chặt để ép không cho nước dãn nở.
+D. Cho thêm muối vào nước ngọt để tăng nhiệt độ đông đặc.
+Lời giải: Việc chừa ra một khoảng trống chứa không khí ở cổ chai giúp cung cấp không gian cho lượng nước dãn nở thể tích khi đóng băng mà không tác dụng lực ép trực tiếp lên thành chai gây vỡ chai. **Chọn B**
+
+Câu 5. Để giữ cho bề mặt ngoài của một cốc chứa đồ uống lạnh không bị đọng nước gây ướt bàn làm việc, biện pháp nào sau đây dựa trên nguyên lí vật lí là hiệu quả nhất?
+A. Sử dụng cốc làm bằng kim loại một lớp.
+*B. Sử dụng cốc có thiết kế hai lớp cách nhiệt bằng chân không ở giữa.
+C. Bôi một lớp dầu ăn lên thành ngoài của cốc.
+D. Đặt một chiếc quạt thổi liên tục vào thành cốc.
+Lời giải: Cốc hai lớp cách nhiệt bằng chân không sẽ làm cho thành ngoài của cốc vẫn có nhiệt độ xấp xỉ nhiệt độ phòng và không xảy ra hiện tượng ngưng tụ. **Chọn B**
+
+Câu 6. Khi một chất chuyển thể từ thể lỏng sang thể hơi (quá trình hóa hơi), năng lượng mà chất đó nhận vào chủ yếu được dùng để làm gì theo góc độ động học phân tử?
+A. Để làm tăng kích thước vốn có của từng phân tử.
+B. Để làm tăng nhiệt độ của các phân tử lên mức tối đa.
+*C. Để phá vỡ liên kết và thắng lực hút giữa các phân tử, làm tăng khoảng cách giữa chúng.
+D. Để tiêu diệt hoàn toàn lực đẩy giữa các phân tử lỏng.
+Lời giải: Khi chuyển thể từ lỏng sang khí, nhiệt độ không đổi trong quá trình chuyển thể (ở áp suất chuẩn). Năng lượng nhận vào (nhiệt hóa hơi) được dùng để thắng lực hút phân tử ở thể lỏng, giải phóng các phân tử để chúng cách xa nhau ra tạo thành thể khí. **Chọn C**
+
+Câu 7. Một xilanh chứa một lượng khí xác định được đậy kín bằng một pit-tông dịch chuyển tự do. Người ta tiến hành đốt nóng khối khí này làm nhiệt độ của khí tăng lên, đồng thời quan sát thấy pit-tông bị đẩy dịch chuyển ra phía ngoài giúp thể tích khối khí tăng lên. Ở trạng thái mới, yếu tố nào sau đây đã thay đổi?
+A. Khối lượng của mỗi phân tử khí đã tăng lên đáng kể.
+*B. Tốc độ trung bình của các phân tử khí tăng và khoảng cách trung bình giữa các phân tử khí tăng.
+C. Lực tương tác giữa các phân tử khí khi không va chạm trở nên rất lớn.
+D. Tổng số phân tử khí trong xilanh tăng lên nhiều lần.
+Lời giải: Khi nhiệt độ tăng, tốc độ trung bình của các phân tử tăng. Khi thể tích tăng, khoảng cách trung bình giữa các phân tử khí cũng tăng lên. **Chọn B**
+
+Câu 8. Vào sáng sớm mùa đông, ta thường thấy có các giọt nước đọng lại trên lá cây dù ban đêm trời không mưa. Dưới góc độ vật lí, hiện tượng này được giải thích là do:
+*A. Hơi nước trong không khí gặp lạnh ngưng tụ thành nước lỏng.
+B. Nước từ trong lá cây tự thoát ra ngoài qua các lỗ khí.
+C. Sương mù từ trên cao rơi xuống đọng lại trên lá.
+D. Nhựa cây bị đông đặc lại do nhiệt độ ban đêm quá thấp.
+Lời giải: Ban đêm nhiệt độ giảm, hơi nước trong không khí tiếp xúc với lá cây lạnh nên tỏa nhiệt và ngưng tụ từ thể khí sang thể lỏng. **Chọn A**
+
+Câu 9. Một học sinh tiến hành nung nóng đều hai mẫu chất rắn $X$ và $Y$ rồi ghi lại đồ thị biểu diễn sự phụ thuộc của nhiệt độ vào thời gian. Đồ thị của chất $X$ có một đoạn nằm ngang trùng với quá trình chuyển thể, trong khi đồ thị của chất $Y$ là một đường đi lên liên tục. Học sinh này có thể rút ra kết luận nào sau đây?
+A. Mẫu $X$ là chất rắn vô định hình, mẫu $Y$ là chất rắn kết tinh.
+*B. Mẫu $X$ là chất rắn kết tinh, mẫu $Y$ là chất rắn vô định hình.
+C. Cả hai mẫu $X$ và $Y$ đều là chất rắn kết tinh.
+D. Cả hai mẫu $X$ và $Y$ đều là chất rắn vô định hình.
+Lời giải: Đoạn nằm ngang trên đồ thị của $X$ chứng tỏ trong suốt thời gian nóng chảy nhiệt độ của $X$ không đổi (có nhiệt độ nóng chảy xác định), đây là đặc tính của chất rắn kết tinh. Chất $Y$ hóa mềm liên tục chứng tỏ là chất vô định hình. **Chọn B**
+
+Câu 10. Trong công nghiệp chế tạo, người ta sản xuất "kim loại vô định hình" (hay còn gọi là thủy tinh kim loại) bằng cách làm nguội cực nhanh kim loại lỏng để các nguyên tử không kịp sắp xếp thành mạng tinh thể. Loại vật liệu này có đặc điểm ưu việt nào sau đây so với kim loại tinh thể thông thường?
+A. Dễ bị ăn mòn hóa học hơn do cấu trúc lỏng lẻo.
+B. Không có hình dạng xác định ở nhiệt độ phòng.
+*C. Có độ bền cơ học cao, chống mài mòn tốt và khó bị biến dạng dẻo hơn do không có các mặt trượt tinh thể.
+D. Có nhiệt độ nóng chảy cố định thấp hơn nhiều.
+Lời giải: Kim loại vô định hình loại bỏ được các khuyết tật mạng và các mặt trượt có trong kim loại tinh thể, giúp nó có độ cứng, độ bền vượt trội và khả năng chống ăn mòn rất cao, ứng dụng nhiều trong các thiết bị chính xác hoặc linh kiện cao cấp. **Chọn C**
+
+Câu 11. Trong các ngành công nghiệp nano và sinh học, chuyển động Brown gây ra hiện tượng tự khuếch tán của các phân tử thuốc trong mạch máu. Nếu độ nhớt của máu tăng lên (ví dụ do bệnh lý) nhưng nhiệt độ cơ thể không đổi, tốc độ khuếch tán do chuyển động Brown của các phân tử thuốc sẽ thay đổi ra sao?
+A. Tăng lên vì máu đậm đặc hơn.
+B. Không thay đổi vì nhiệt độ cơ thể giữ nguyên.
+*C. Giảm đi do lực cản (độ nhớt) của môi trường tăng lên làm hạn chế sự di chuyển ngẫu nhiên.
+D. Các phân tử thuốc sẽ chuyển động theo một hướng cố định duy nhất.
+Lời giải: Vận dụng kiến thức tổng hợp về lực cản môi trường và chuyển động nhiệt: Khi độ nhớt (lực cản) của chất lỏng tăng, nó sẽ làm tăng ma sát nội tại tác dụng lên các hạt chuyển động Brown, làm giảm quãng đường dịch chuyển tự do và giảm tốc độ khuếch tán của chúng. **Chọn C**
+
+Câu 12. Khi bị sốt cao mà chưa kịp uống thuốc, người ta thường dùng khăn ướt (nước ấm vừa phải) đắp lên trán hoặc lau người cho bệnh nhân. Việc làm này dựa trên nguyên lí vật lí nào?
+A. Nước ấm sẽ truyền nhiệt độ cao vào cơ thể để trung hòa cơn sốt.
+*B. Khi nước trên khăn bay hơi, nó lấy đi nhiệt lượng từ cơ thể người bệnh, giúp hạ sốt an toàn.
+C. Khăn ướt ngăn không cho nhiệt độ cơ thể phát tán ra môi trường bên ngoài.
+D. Nước thấm qua da làm loãng máu và giảm nhiệt độ bên trong cơ thể.
+Lời giải: Tương tự như cơ chế thoát mồ hôi của cơ thể, việc lau người bằng khăn ướt tạo ra một lớp nước mỏng trên da. Khi lớp nước này bay hơi, nó cần thu nhiệt và sẽ lấy trực tiếp từ bề mặt da của người bệnh, giúp cơ thể hạ nhiệt. **Chọn B**
+
+Câu 13. Trong một thí nghiệm khảo sát quá trình nóng chảy của một lượng băng phiến, học sinh ghi lại nhiệt độ theo thời gian và nhận thấy trong suốt thời gian băng phiến đang nóng chảy, dù vẫn tiếp tục đun nóng nhưng nhiệt độ của băng phiến không thay đổi. Học sinh có thể rút ra kết luận nào sau đây?
+A. Nhiệt lượng cung cấp lúc này đã biến mất hoàn toàn.
+B. Nhiệt lượng cung cấp trong giai đoạn này dùng để làm tăng động năng của các phân tử.
+*C. Nhiệt lượng cung cấp được dùng để phá vỡ liên kết giữa các phân tử trong mạng tinh thể nhằm chuyển trạng thái từ rắn sang lỏng.
+D. Dụng cụ đo nhiệt độ bị hỏng ngay tại thời điểm băng phiến bắt đầu nóng chảy.
+Lời giải: Trong quá trình chuyển thể (nóng chảy), nhiệt lượng hệ nhận vào không làm tăng động năng trung bình của các phân tử (nhiệt độ không tăng) mà dùng để làm tăng thế năng phân tử, phục vụ việc phá vỡ cấu trúc trật tự của thể rắn. **Chọn C**
+
+Câu 14. Trong một thí nghiệm, người ta đo được biên độ dao động nhiệt của các phân tử trong một mạng tinh thể tăng lên rõ rệt khi tăng nhiệt độ từ $20^{\circ}\text{C}$ lên $80^{\circ}\text{C}$, nhưng khối chất vẫn giữ nguyên hình dạng xác định. Phát biểu nào sau đây là đúng khi giải thích hành vi của khối chất rắn này?
+A. Khối chất đã chuyển hoàn toàn sang thể lỏng vì biên độ dao động tăng.
+*B. Dù biên độ dao động tăng, năng lượng này vẫn chưa đủ để phá vỡ các liên kết mạnh của mạng tinh thể nhằm giải phóng các phân tử khỏi vị trí cân bằng cố định.
+C. Áp suất bên ngoài đã làm biến mất lực đẩy giữa các phân tử.
+D. Lực tương tác giữa các phân tử đã giảm về bằng 0.
+Lời giải: Khi nhiệt độ tăng, biên độ dao động tăng nhưng khối chất vẫn giữ được hình dạng riêng xác định chứng tỏ nó vẫn ở thể rắn. Các phân tử vẫn bị ràng buộc xung quanh vị trí cân bằng cố định do năng lượng nhiệt chưa đủ để phá vỡ mạng tinh thể (chưa đạt tới điểm nóng chảy).
+**Chọn B**
+Hình: de/hinh/thaythanh-b01-h1.jpeg
+
+Câu 15. Dưới góc độ vật lí, tại sao việc lớp nước phun lên cành cây bị đóng băng lại có thể bảo vệ cây không bị "chết rét"?
+A. Lớp băng ngăn hoàn toàn không cho ánh sáng mặt trời chiếu vào làm cháy lá.
+B. Băng đá có nhiệt độ rất cao giúp truyền nhiệt trực tiếp sưởi ấm cho phần lõi bên trong của cây.
+C. Lớp băng làm cho nước bên trong tế bào cây bay hơi nhanh hơn để giảm áp suất.
+*D. Khi nước đông đặc thành băng, nó tỏa ra một nhiệt lượng giúp giữ ấm cho cành cây xung quanh $0^{\circ}\text{C.}$
+Lời giải: Khi nước lỏng phun trên cành đông đặc thành băng, nó liên tục tỏa nhiệt lượng (nhiệt đông đặc). Nhiệt lượng này bảo vệ các mô tế bào của cây không bị hạ xuống quá sâu dưới mức đóng băng của nhựa cây. **Chọn D**
+
+Câu 16. Một học sinh tiến hành quan sát hiện tượng một chai thủy tinh chứa đầy nước, đậy nắp kín, được đặt vào ngăn đá tủ lạnh (nhiệt độ khoảng $- 18^{\circ}\text{C}$). Sau một ngày, bạn ấy thấy chai bị nứt vỡ. Kết luận khoa học nào sau đây giải thích đúng nhất hiện tượng trên?
+A. Chai thủy tinh bị co lại quá mức do gặp lạnh làm ép vỡ chai.
+*B. Nước khi hóa đá từ $4^{\circ}\text{C}$ về dưới $0^{\circ}\text{C}$ đã tăng thể tích, tạo áp lực lớn làm vỡ chai.
+C. Áp suất không khí bên ngoài chai tăng cao ép vỡ chai.
+D. Nhiệt độ thấp làm thủy tinh trở nên giòn và tự vỡ.
+Lời giải: Khi nhiệt độ giảm từ $4^{\circ}\text{C}$ xuống $0^{\circ}\text{C}$ và hóa đá, thể tích của nước tăng lên rất nhiều. Vì chai đậy kín nên sự nở này tạo ra áp lực cực kỳ lớn gây vỡ vỏ chai. **Chọn B**
+
+Câu 17. Sương mù thường xuất hiện nhiều vào buổi sáng sớm mùa đông và tan dần khi mặt trời lên cao. Tiến trình tự nhiên này tuân theo chuỗi chuyển thể nào sau đây?
+*A. Ngưng tụ $\rightarrow$ Hóa hơi.
+B. Hóa hơi $\rightarrow$ Ngưng tụ.
+C. Nóng chảy $\rightarrow$ Đông đặc.
+D. Đông đặc $\rightarrow$ Nóng chảy.
+Lời giải: Đêm mùa đông nhiệt độ hạ thấp, hơi nước trong không khí gặp lạnh sinh ra hiện tượng ngưng tụ tạo thành các hạt nước nhỏ li ti (sương mù). Khi mặt trời lên, nhiệt độ tăng cao, các hạt nước này lại hóa hơi bay vào không khí làm sương mù tan đi. **Chọn A**
+
+Câu 18. Tại sao vào mùa hè, sau khi một trận mưa rào đột ngột kết thúc và mặt trời xuất hiện trở lại, chúng ta thường cảm thấy không khí trở nên oi bức và nóng hơn rất nhiều so với trước khi mưa?
+A. Do các giọt nước mưa hấp thụ nhiệt lượng từ mặt trời rồi truyền trực tiếp vào cơ thể người.
+*B. Do nước mưa trên mặt đường bay hơi mạnh, quá trình bay hơi này lấy nhiệt từ mặt đường nhưng làm tăng độ ẩm không khí, cản trở sự thoát mồ hôi của cơ thể.
+C. Do nước mưa đóng vai trò như một thấu kính hội tụ ánh sáng mặt trời đốt nóng không khí.
+D. Do quá trình bay hơi của nước là một quá trình tỏa nhiệt lượng lớn ra không khí xung quanh.
+Lời giải: Nước bay hơi thu nhiệt từ mặt đường làm mặt đường nguội đi, nhưng làm độ ẩm không khí tăng cao khiến cơ thể người khó thoát mồ hôi bằng cách bay hơi, tạo cảm giác oi bức cực kỳ khó chịu dưới góc độ sinh-vật lí. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để nghiên cứu cấu tạo chất và giải thích các hiện tượng nhiệt, một nhóm học sinh đã tìm hiểu về mô hình động học phân tử. Nhóm học sinh đã làm thí nghiệm quan sát hiện tượng khuếch tán của mực tím trong các cốc nước.
+a) Khoảng cách giữa các phân tử càng lớn thì lực hút giữa các phân tử càng mạnh vì chúng cố gắng hút nhau lại. (S)
+b) Trong thí nghiệm khuếch tán, các phân tử nước chuyển động hỗn loạn va chạm vào các phân tử mực tím, lực va chạm này chính là lực tương tác phân tử (lực hút và lực đẩy) giữa chúng. (S)
+c) Hiện tượng khuếch tán chỉ xảy ra đối với chất lỏng và chất khí, hoàn toàn không thể xảy ra đối với chất rắn do các phân tử chất rắn bị cố định tại nút mạng. (S)
+d) Khi bơm xe đạp, ta thấy pit-tông bị đẩy ngược trở lại khi ấn xuống, điều này chứng tỏ khoảng cách giữa các phân tử khí đã quá nhỏ khiến lực đẩy phân tử chiếm ưu thế. (S)
+Lời giải: a) Sai: Cả lực hút và lực đẩy phân tử đều yếu đi khi khoảng cách giữa các phân tử tăng
+b) Sai: Lực va chạm trong hiện tượng khuếch tán hay chuyển động Brown là do chuyển động nhiệt gây ra, không phải là lực liên kết phân tử định hình cấu trúc chất.
+c) Sai: . Hiện tượng khuếch tán ở chất rắn vẫn xảy ra nhưng tốc độ cực kỳ chậm và mất nhiều năm nên khó quan sát thấy bằng mắt thường.
+d) Sai: Do các phân tử va chạm vào pit-tông chứ không phải do tương tác giữa các phân tử với nhau
+
+Câu 2. Một nhóm học sinh tìm hiểu về cấu trúc của các thể rắn, lỏng, khí.
+a) Ở thể rắn, các phân tử ở rất gần nhau và hoàn toàn đứng yên tại các vị trí cố định gọi là nút mạng tinh thể. (S)
+b) Một chất ở thể lỏng có thể dễ dàng bị nén chặt lại giống như chất khí nếu ta tác dụng một áp suất đủ lớn. (S)
+c) Khi nhóm học sinh tiến hành quan sát chuyển động của các hạt phấn hoa trong nước dưới kính hiển vi (chuyển động Brown), họ đang trực tiếp quan sát thấy sự chuyển động hỗn loạn của các phân tử nước. (S)
+d) Để giải thích tại sao chất khí luôn chiếm toàn bộ thể tích của bình chứa, nhóm học sinh có thể dựa vào giả thuyết: "Lực tương tác giữa các phân tử khí rất yếu và khoảng cách giữa chúng rất lớn". (Đ)
+Lời giải: a) Sai: Thực chất, các phân tử chất rắn không đứng yên mà luôn dao động điều hòa quanh vị trí cân bằng cố định này.
+b) Sai: Chất lỏng có thể tích xác định nên rất khó bị nén, chứ không dễ dàng như chất khí
+c) Sai: Kính hiển vi quang học thông thường không nhìn thấy phân tử nước. Thứ học sinh nhìn thấy là các hạt phấn hoa (kích thước vĩ mô) chuyển động do bị các phân tử nước va chạm không cân bằng từ mọi phía.
+d) Đúng: Ý này kiểm tra khả năng dùng mô hình động học phân tử để giải thích hiện tượng tự nhiên. Giả thuyết này hoàn toàn chính xác khoa học.
+
+Câu 3. Hình bên là đồ thị phác họa sự thay đổi nhiệt độ theo thời gian trong quá trình chuyển từ thể rắn sang thể lỏng của chất rắn kết tinh và chất rắn vô định hình.
+Hình: de/hinh/thaythanh-b01-h3.png
+a) Đường nét liền mô tả quá trình chuyển thể của chất rắn vô định hình. (S)
+b) Đường nét đứt mô tả quá trình chuyển thể của chất rắn kết tinh. (S)
+c) Nhiệt độ nóng chảy của chất rắn kết tinh là $232^{\circ}$C (Đ)
+d) Chất rắn vô định hình có nhiệt độ nóng chảy cao hơn chất rắn kết tinh. (S)
+Lời giải: a) Sai: Đường nét liền mô tả quá trình chuyển thể của chất rắn kết tinh
+**b)** **Sai.** Đường nét đứt mô tả quá trình chuyển thể của chất rắn vô định hình
+c) Đúng: 
+d) Sai: vì chất rắn vô định hình không có nhiệt độ nóng chảy xác định
+
+Câu 4. Hình bên là đồ thị biểu diễn sự phụ thuộc của độ lớn của lực hút và lực đẩy giữa hai phân tử vào khoảng cách giữa chúng.
+Hình: de/hinh/thaythanh-b01-h4.png
+a) Đường cong 1 là đồ thị của lực đẩy. (Đ)
+b) Khi $r = r_{1}$ thì độ lớn của lực đẩy lớn hơn độ lớn của lực hút. (Đ)
+c) Khi $r = r_{2}$ thì hợp lực tương tác phân tử có tác dụng hút. (S)
+d) Khi $r = r_{3}$ thì độ lớn của lực đẩy nhỏ hơn độ lớn của lực hút. (Đ)
+Lời giải: Khi $r = r_{1}$ thì độ lớn của lực đẩy lớn hơn độ lớn của lực hút.
+Khi $r = r_{2}$ thì lực đẩy cân bằng lực hút ⇒ hợp lực tương tác phân tử bằng 0
+Khi $r = r_{3}$ thì độ lớn của lực đẩy nhỏ hơn độ lớn của lực hút.
+Đường cong 1 là đồ thị của lực đẩy, đường cong 2 là đồ thị của lực hút
+⇒ **a) Đúng; b) Đúng; c) Sai; d) Đúng**
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một bình thuỷ tinh dung tích 20 lít chứa 20 lít khí oxygen. Nếu ta thêm vào bình 2 lít khí oxygen nữa thì thể tích oxygen trong bình lúc này là bao nhiêu lít?
+Đáp án: 20
+Lời giải: Thể tích khí bằng thể tích bình chứa nên vẫn giữ nguyên 20 lít.
+Trả lời ngắn: 20
+
+Câu 2. Một khối đá tinh khiết có khối lượng $900$ g ở $0^{\circ}\text{C}$ được để tan chảy hoàn toàn thành nước lỏng ở $4^{\circ}\text{C.}$ Biết khối lượng riêng của đá là $920\text{ kg/m}^{3}$, khối lượng riêng của nước ở $4^{\circ}\text{C}$ là $1000\text{ kg/m}^{3}$. Thể tích của hệ đã giảm bao nhiêu $cm^{3}$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 78,3
+Lời giải: Trả lời ngắn: 78,3
+Hình: de/hinh/thaythanh-b01-h7.png
+
+Câu 3. Hình bên là đồ thị biểu diễn sự phụ thuộc của nhiệt độ vào thời gian đun một ấm nước ở áp suất tiêu chuẩn. Nếu nhiệt lượng mà bếp tỏa ra không thay đổi trong suốt thời gian đun thì sau bao nhiêu giây kể từ lúc bắt đầu đun nước sẽ sôi?
+Hình: de/hinh/thaythanh-b01-h5.png
+Đáp án: 340
+Lời giải: Khi nước sôi thì
+Trả lời ngắn: 340
+Hình: de/hinh/thaythanh-b01-h8.png
+Hình: de/hinh/thaythanh-b01-h9.png
+
+Câu 4. Ta thấy các hạt khói chuyển động chậm lơ lửng trong không khí với tốc độ khoảng $2\text{ }cm/s$. Khối lượng của hạt khói gấp $x.10^{6}$ lần khối lượng của phân tử không khí có cùng động năng nhưng có tốc độ $300\text{ }m/s$. Giá trị của x bằng bao nhiêu?
+Đáp án: 225
+Lời giải: Trả lời ngắn: 225
+Hình: de/hinh/thaythanh-b01-h10.png
+
+Câu 5. Một phân tử oxy đang chuyển động qua tâm một hình cầu có đường kính $0,2\text{ }m$. Tốc độ của phân tử là $400\text{ }m/s$. Cho rằng tốc độ của phân tử là không đổi. Ước tính phân tử này va chạm vào thành bình chứa trong mỗi giây là $y.10^{3}$ lần. Giá trị của y bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)
+Đáp án: 2
+Lời giải: Cứ 0,2 m thì va chạm 1 lần $\text{⇒}$ số va chạm ước tính là
+Trả lời ngắn: 2
+Hình: de/hinh/thaythanh-b01-h11.png
+
+Câu 6. Trong một tinh thể muối ăn như NaCl (muối bàn), các ion ${Na}^{+}$và ${Cl}^{-}$được sắp xếp theo một mô hình lưới tinh thể có dạng lập phương tâm mặt. Mỗi ion ${Na}^{+}$được bao quanh bởi các ion ${Cl}^{-}$ và ngược lại (như hình bên). Biết khoảng cách gần nhất giữa hai ion ${Na}^{+}$có trong mạng tinh thể là 399 pm, coi kích thước của các ion rất nhỏ so với khoảng cách giữa chúng. Khối lượng của mỗi ion ${Na}^{+}$ là ${3,8175.10}^{- 26}\text{ }kg$, của mỗi ion ${Cl}^{-}$ là $5,{887.10}^{- 26}\text{ }kg$. Khối lượng riêng của muối ăn bằng bao nhiêu $kg/m^{3}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b01-h6.png
+Đáp án: 2161
+Lời giải: Khoảng cách gần nhất giữa hai ion ${Na}^{+}$ là
+Một ô mạng có thể tích là $a^{3}$ gồm:
++ 4 ion ${Na}^{+}$, mỗi ion chỉ đóng góp 1/8 cho ô mạng (7/8 ion đó bị nằm ngoài ô mạng đang xét)
++ 4 ion ${Cl}^{-}$, mỗi ion chỉ đóng góp 1/8 cho ô mạng
+$\text{⇒}$ tổng đóng góp cho 1 ô mạng là $4.\frac{1}{8} = \frac{1}{2}$ ion ${Na}^{+}$ và $4.\frac{1}{8} = \frac{1}{2}$ ion ${Cl}^{-}$
+Trả lời ngắn: 2161
+Hình: de/hinh/thaythanh-b01-h12.png
+Hình: de/hinh/thaythanh-b01-h13.png

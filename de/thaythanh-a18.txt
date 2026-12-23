@@ -1,0 +1,225 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A18
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong hệ SI, từ thông có đơn vị là
+A. Ampe (A).
+B. Tesla (T).
+*C. Weber (Wb).
+D. Volt (V).
+Lời giải: Trong hệ SI, từ thông ($\Phi$) có đơn vị là Weber (Wb). **Chọn C**
+
+Câu 2. Từ trường không tác dụng lực lên
+A. nam châm.
+B. đoạn dây dẫn mang dòng điện.
+*C. hạt điện tích đứng yên.
+D. hạt điện tích chuyển động.
+Lời giải: Từ trường tác dụng lực từ lên nam châm, dòng điện và điện tích chuyển động. Nó không tác dụng lực lên hạt điện tích đứng yên ($v = 0$). **Chọn C**
+
+Câu 3. Nội năng của một khối khí phụ thuộc vào
+A. nhiệt độ và áp suất.
+B. nhiệt độ.
+*C. nhiệt độ và thể tích.
+D. nhiệt độ, áp suất và thể tích.
+Lời giải: Nội năng của một khối khí phụ thuộc vào nhiệt độ và thể tích của khối khí đó ($U = f(T,V)$).
+**Chọn C**
+
+Câu 4. Một trong những thông số cần thiết của chất làm mát động cơ nhiệt là
+A. có khối lượng riêng lớn.
+*B. có nhiệt dung riêng lớn.
+C. có nhiệt nóng chảy riêng lớn.
+D. có nhiệt độ nóng chảy lớn.
+Lời giải: Chất làm mát động cơ nhiệt cần hấp thụ nhiệt lượng lớn mà nhiệt độ ít thay đổi, do đó phải có nhiệt dung riêng lớn. **Chọn B**
+
+Câu 5. A, B, C là ba trạng thái của cùng một chất. Biết rằng: A chuyển thành B thì tỏa nhiệt, B chuyển thành C cũng tỏa nhiệt. Khi đó, quá trình C chuyển thành A được gọi là
+A. sự hóa hơi.
+*B. sự thăng hoa.
+C. sự nóng chảy.
+D. sự đông đặc.
+Lời giải: A chuyển thành B (tỏa nhiệt) $\rightarrow$ Khí chuyển thành Lỏng.
+B chuyển thành C (tỏa nhiệt) $\rightarrow$ Lỏng chuyển thành Rắn (C là thể rắn).
+Quá trình C chuyển thành A (Rắn chuyển thành Khí) được gọi là **sự thăng hoa**. $\rightarrow$ **Chọn B**
+
+Câu 6. Để tưởng nhớ nhà vật lí Nikola Tesla, đại lượng vật lí nào sau đây sử dụng "Tesla (T)" làm đơn vị đo?
+A. Cường độ điện trường.
+*B. Cảm ứng từ.
+C. Từ thông.
+D. Suất điện động cảm ứng.
+Lời giải: Đơn vị **Tesla (T)** là đơn vị đo của đại lượng **cảm ứng từ**. **Chọn B.**
+
+Câu 7. Từ trường đều có thể tồn tại
+A. xung quanh nam châm chữ U.
+B. xung quanh dây dẫn thẳng mang dòng điện.
+C. xung quanh nam châm thẳng.
+*D. trong lòng ống dây dẫn dài có dòng điện không đổi đi qua.
+Lời giải: Từ trường đều (các đường sức từ là các đường thẳng song song, cách đều nhau) tồn tại trong lòng ống dây dẫn dài có dòng điện không đổi đi qua. **Chọn D**
+
+Câu 8. Trong quá trình nước đá ở 0 °C tan chảy thành nước ở 0 °C thì
+A. cả tổng động năng phân tử và tổng thế năng phân tử đều tăng lên.
+*B. tổng động năng phân tử không đổi và tổng thế năng phân tử tăng lên.
+C. tổng động năng phân tử tăng lên và tổng thế năng phân tử giảm xuống.
+D. tổng động năng phân tử không đổi và tổng thế năng phân tử giảm xuống.
+Lời giải: Quá trình nước đá ở $0^{\circ}\text{C}$ tan chảy thành nước ở $0^{\circ}\text{C}$ thì nhiệt độ không đổi ($\Rightarrow$ tổng động năng phân tử không đổi), nhưng cần cung cấp nhiệt để phá vỡ liên kết tinh thể ($\Rightarrow$ thế năng phân tử tăng lên). **Chọn B**
+
+Câu 9. Giữa các phân tử có lực hút và lực đẩy. Phát biểu nào sau đây đúng?
+A. Lực hút giữa các phân tử trong chất rắn luôn lớn hơn lực đẩy.
+B. Khí có thể lấp đầy không gian bình chứa vì lực đẩy giữa các phân tử lớn hơn lực hút.
+*C. Khi khoảng cách giữa các phân tử tăng lên thì cả lực hút và lực đẩy đều yếu đi.
+D. Khi khoảng cách giữa các phân tử tăng lên thì lực hút mạnh lên, còn lực đẩy yếu đi.
+Lời giải: Khi khoảng cách giữa các phân tử tăng lên thì cả lực hút và lực đẩy phân tử **đều giảm (yếu đi)**, nhưng lực đẩy giảm nhanh hơn lực hút. **Chọn C**
+
+Câu 10. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây dẫn kín tỉ lệ với
+A. độ lớn cảm úng từ của từ trường nơi đặt khung dây.
+B. độ lớn của từ thông qua khung dây.
+C. khoảng thời gian xảy ra sự biến thiên từ thông qua khung dây.
+*D. tốc độ biến thiên của từ thông qua khung dây.
+Lời giải: Theo định luật cảm ứng điện từ Faraday, độ lớn suất điện động cảm ứng tỉ lệ với **tốc độ biến thiên từ thông** qua khung dây ($e_{c} = |\frac{\Delta\Phi}{\Delta t}|$). **Chọn D**
+
+Câu 11. Xét một lượng khí xác định trong một bình kín. Nhận định nào sau đây sai
+*A. Tốc độ chuyển động của các phân tử khí luôn bằng nhau.
+B. Các phân tử khí va chạm vào thành bình gây ra áp suất.
+C. Các phân tử khí chuyển động hỗn loạn, không ngừng.
+D. Lượng khí chiếm đầy thể tích trong bình chứa.
+Lời giải: Phát biểu sai là "Tốc độ chuyển động của các phân tử khí luôn bằng nhau". Thực tế các phân tử khí chuyển động với các tốc độ khác nhau (tuân theo phân bố vận tốc Maxwell). $\rightarrow$ **Chọn A.**
+
+Câu 12. Trong công thức của áp suất chất khí theo mô hình động học phân tử $p = \frac{1}{3}\mu m\overline{v^{2}}$ thì m là
+A. khối lượng của lượng khí.
+*B. khối lượng của một phân tử khí đang xét.
+C. khối lượng mol của khí đang xét.
+D. tổng khối lượng các phân tử khí chuyển động.
+Lời giải: Trong phương trình áp suất chất khí theo mô hình động học phân tử $p = \frac{1}{3}nm\overline{v^{2}}$, kí hiệu $m$ là khối lượng của một phân tử khí đang xét. **Chọn B**
+
+Câu 13. Đồ thị nào sau đây biểu diễn quá trình biến đổi trạng thái của khối khí lí tưởng khi áp suất không đổi?
+Hình: de/hinh/thaythanh-a18-h1.png
+*A. Hình 1.
+B. Hình 2.
+C. Hình 3.
+D. Hình 4.
+Lời giải: **Chọn A**
+
+Câu 14. Tốc độ bay hơi của nước biển trong ruộng muối không phụ thuộc vào yếu tố nào sau đây?
+Hình: de/hinh/thaythanh-a18-h2.png
+A. Diện tích mặt thoáng của ruộng muối.
+B. Nhiệt độ không khí và nước biển trong ruộng muối.
+C. Tốc độ gió thổi qua ruộng muối.
+*D. Thể tích lượng nưởc biển trong ruộng muối.
+Lời giải: **Chọn D**
+
+Câu 15. Trong hình vẽ bên, lực từ tác dụng vào thanh AB đang có xu hướng làm hai lò xo (3) bị giãn. Để lò xo có trạng thái tự nhiên không bị giãn thì
+Hình: de/hinh/thaythanh-a18-h3.png
+A. ta phải bỏ đi dòng điện chạy qua thanh AB.
+B. ta phải tăng cường độ dòng điện chạy trong thanh AB
+C. ta phải giảm cường độ dòng điện chạy trong thanh AB
+*D. ta phải đổi chiều và điều chỉnh cường độ dòng điện chạy trong thanh AB
+Lời giải: Lực từ phải hướng lên và có độ lớn $F = P$. **Chọn D**
+
+Câu 16. Sử dụng một đồng hồ bấm thời gian. Một bạn học sinh đo được thời gian khi thả nam châm rơi tự do là $t_{1}$ và thời gian khi thả nam châm rơi qua ống dây là $t_{2}$. Biết nam châm trong cả hai trường hợp được thả từ cùng một độ cao ban đầu. Bỏ qua lực cản không khí. Phát biểu nào sau đây đúng?
+Hình: de/hinh/thaythanh-a18-h4.png
+A. $t_{1} > t_{2}$.
+*B. $t_{1} < t_{2}$.
+C. $t_{1} = t_{2}$.
+D. $t_{1} \geq t_{2}$.
+Lời giải: Khi nam châm rơi qua ống dây, dòng điện cảm ứng sinh ra theo định luật Lenz tạo ra từ trường chống lại chuyển động của nam châm, làm nam châm rơi chậm hơn so với rơi tự do ($t_{2} > t_{1}$). Do đó $t_{1} < t_{2}$. **Chọn B**
+
+Câu 17. Hệ thức của nguyên lí I nhiệt động lực học có dạng $\Delta U = Q$ ứng với quá trình nào được vẽ ở đồ thị hình bên?
+Hình: de/hinh/thaythanh-a18-h5.png
+A. Quá trình $(1) \rightarrow (2)$.
+B. Quá trình $(2) \rightarrow (3)$.
+C. Quá trình $(3) \rightarrow (4)$.
+*D. Quá trình $(4) \rightarrow (1)$.
+Lời giải: $\Delta U = Q$ ứng với quá trình đẳng tích $(4) \rightarrow (1)$. **Chọn D**
+
+Câu 18. Cho hệ thống như hình vẽ bên. Khi nam châm đi lên thì dòng điện cảm ứng trong khung dây có chiều như thế nào (nhìn từ trên xuống)? Khi đó, vòng dây sẽ chuyển động như thế nào?
+Hình: de/hinh/thaythanh-a18-h6.png
+A. Dòng điện cảm ứng có chiều cùng chiều quay của kim đồng hồ và khung dây chuyển động đi xuống.
+B. Dòng điện cảm ứng có chiều ngược chiều quay của kim đồng hồ và khung dây chuyển động đi lên.
+*C. Dòng điện cảm ứng có chiều cùng chiều quay của kim đồng hồ và khung dây chuyển động đi lên.
+D. Dòng điện cảm ứng có chiều ngược chiều quay của kim đồng hồ và khung dây chuyển động đi xuống.
+Lời giải: Theo quy tắc vào nam (S) ra bắc (N) ⇒ $\overrightarrow{B}$ ban đầu hướng xuống
+Khi nam châm đi lên ra xa vòng dây thì từ thông giảm ⇒ $\overrightarrow{B_{cu}} \uparrow \uparrow \overrightarrow{B}$ hướng xuống
+Áp dụng quy tắc nắm tay phải được dòng điện cảm ứng cùng chiều quay của kim đồng hồ
+Khung dây chuyển động đi lên để chống lại sự giảm từ thông. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hình bên là các dụng cụ để đo nhiệt dung riêng của nước
+Hình: de/hinh/thaythanh-a18-h8.png
+a) Dụng cụ số (1) là biến thế nguồn (Đ)
+b) Dụng cụ số (2) là nhiệt lượng kế (S)
+c) Dụng cụ số (3) là nhiệt kế điện tử (Đ)
+d) Dụng cụ số (5) là cân điện tử (Đ)
+Lời giải: Dụng cụ số (1) là biến thế nguồn $\text{⇒}$ **a) Đúng**
+Dụng cụ số (2) là oát kế $\text{⇒}$ **b) Sai**
+Dụng cụ số (3) là nhiệt kế điện tử $\text{⇒}$ **c) Đúng**
+Dụng cụ số (5) là cân điện tử $\text{⇒}$ **d) Đúng**
+
+Câu 2. Khung dây dẫn hình chữ nhật MNOP có dòng điện chạy qua và có thể quay xung quanh trục trong vùng từ trường đều (như hình vẽ). Ở vị trí như hình vẽ, mặt phẳng khung dây nghiêng với các đường sức từ một góc xác định. Dòng điện chạy theo chiều MNOP.
+Hình: de/hinh/thaythanh-a18-h9.png
+a) Từ thông qua khung lớn nhất khi mặt phẳng khung nằm song song với đường sức từ. (S)
+b) Lực từ tác dụng lên MN và OP là hai lực cân bằng. (S)
+c) Cặp lực từ tác dụng lên NO và PM có tác dụng làm kéo giãn khung. (Đ)
+d) Cặp lực từ tác dụng lên MN và OP là một ngẫu lực. (Đ)
+Lời giải: a) Sai: Từ thông qua khung lớn nhất khi mặt phẳng khung nằm vuông góc với đường sức từ.
+b) Sai: Không cùng điểm đặt thì không phải là hai lực cân bằng
+c) Đúng: Áp dụng quy tắc bàn tay trái
+d) Đúng: Lực từ tác dụng vào MN và OP ngược chiều, cùng độ lớn tác dụng vào khung dây
+
+Câu 3. Hình dưới cho thấy một cuộn dây đi xuyên qua một miếng bìa cứng nằm ngang. Một dòng điện không đổi đi qua cuộn dây từ A đến B để tạo ra một từ trường.
+hình ảnh từ phổ của từ trường tạo bởi ống dây.
+Hình: de/hinh/thaythanh-a18-h10.png
+a) Ống dây gần đầu A đóng vai trò là cực nam của nam châm điện. (S)
+b) Rắc các vụn sắt nhỏ lên miếng bìa rồi dùng tay gõ nhẹ ta sẽ thu được (Đ)
+c) Từ trường bên ngoài ống dây là từ trường đều. (S)
+d) Nếu thay bằng dòng điện xoay chiều chạy qua ống dây thì hai cực của nam châm điện vẫn không đổi. (S)
+Lời giải: Áp dụng quy tắc nắm tay phải ⇒ đường sức từ trong lòng ống dây hướng từ phải sang trái
+Theo quy tắc vào nam ra bắc thì đầu bên trái ống dây là cực bắc ⇒ **a) Sai; b) Đúng**
+Từ trường bên ngoài ống dây không đều ⇒ **c) Sai**
+Nếu thay bằng dòng điện xoay chiều chạy qua ống dây thì chiều dòng điện thay đổi nên hai cực của nam châm điện đổi lại cho nhau ⇒ **d) Sai**
+
+Câu 4. Như hình vẽ, một xilanh cách nhiệt được cố định trên mặt bàn nằm ngang. Bên trong xilanh có một piston nhẹ (khối lượng không đáng kể) chia một lượng khí cùng loại thành hai phần $A$ và $B$. Ban đầu, áp suất, nhiệt độ và thể tích của khí trong cả hai phần $A$ và $B$ đều như nhau. Tiến hành nung nóng từ từ khí trong phần $A$, sau khi nhiệt độ tăng lên đến một mức nhất định thì dừng nung nóng, khi trạng thái ổn định piston dừng dịch chuyển. Biết piston giữ kín khí tốt, bỏ qua ma sát, và khí được coi là khí lí tưởng.
+Hình: de/hinh/thaythanh-a18-h11.png
+a) Nếu piston dẫn nhiệt tốt thì sau khi ổn định, nội năng khí trong $A$ lớn hơn so với $B$. (S)
+b) Nếu piston dẫn nhiệt tốt thì sau khi ổn định, thể tích khí trong $A$ lớn hơn so với $B$. (S)
+c) Nếu piston cách nhiệt thì sau khi ổn định, nội năng của khí trong $A$ lớn hơn $B$. (Đ)
+d) Nếu piston cách nhiệt thì sau khi ổn định, số lần phân tử khí trong $A$ va chạm với piston trong một đơn vị thời gian là nhiều hơn so với trong $B$. (S)
+Lời giải: Khi piston dẫn nhiệt tốt và hệ đạt trạng thái ổn định (cân bằng nhiệt và cân bằng cơ học):
+o Cân bằng cơ học (piston nhẹ, không ma sát): $p_{A} = p_{B}$.
+o Cân bằng nhiệt (piston dẫn nhiệt tốt, xilanh cách nhiệt): $T_{A} = T_{B}$.
+o Lượng khí hai phần giống nhau nên số mol bằng nhau ($n_{A} = n_{B}$).
+a) Sai: $U_{A} = U_{B}$.
+b) Sai: Từ phương trình trạng thái khí lý tưởng $pV = nRT \Longrightarrow V = \frac{nRT}{p}$. Do $n_{A} = n_{B}$, $T_{A} = T_{B}$ và $p_{A} = p_{B}$, ta suy ra $V_{A} = V_{B}$. Piston sẽ trở về vị trí đối xứng ban đầu.
+c) Đúng: $\frac{pV}{T} = \frac{p'V_{A}}{T_{A}} = \frac{p'V_{B}}{T_{B}}\overset{\quad V_{A} > V_{B}\quad}{\rightarrow}T_{A} > T_{B} \Rightarrow \Delta U_{A} > \Delta U_{B}$
+d) Sai: Vì nhiệt độ trong A lớn hơn trong B nên các phân tử trong A va chạm vào piston mạnh hơn trong B. Mà để áp suất 2 bên như nhau thì số lần phân tử khí trong $A$ va chạm với piston trong một đơn vị thời gian phải ít hơn so với trong $B$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một cục sắt có nhiệt dung riêng 460 J/(kg.K) sau khi nhận nhiệt lượng 5980 J thì nhiệt độ của nó tăng thêm 20 °C. Khối lượng của cục sắt này tính theo kg là bao nhiêu?
+Đáp án: 0,65
+Lời giải: Đáp án: 0,65
+Hình: de/hinh/thaythanh-a18-h12.png
+
+Câu 2. Một khối khí lí tưởng trong một xi lanh nhận nhiệt lượng 120 J, khí dãn nở thực hiện một công 80 J đẩy pit tông. Độ biến thiên nội năng của khí trong cả quá trình bao nhiêu J?
+Đáp án: 40
+Lời giải: Đáp án: 40
+Hình: de/hinh/thaythanh-a18-h13.png
+
+Câu 3. Một lượng khí lí tưởng có thể tích không đổi, khi nhiệt độ tăng từ -8°C lên 45°C thì áp suất của khí tăng lên bao nhiêu lần (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,2
+Lời giải: Đẳng tích
+Đáp án: 1,2
+Hình: de/hinh/thaythanh-a18-h14.png
+
+Câu 4. Khoảng thời gian giữa hai lần liên tiếp cường độ dòng điện xoay chiều trong gia đình Việt Nam bằng 0 là bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,01
+Lời giải: Tần số dòng điện xoay chiều trong gia đình Việt Nam là 50 Hz
+Trả lời ngắn: 0,01
+Nội dung câu 5 và 6: Một dây dẫn dài 50 cm mang dòng điện được đặt vuông góc với một từ trường có $B = 5mT$.
+Hình: de/hinh/thaythanh-a18-h15.png
+
+Câu 5. Nếu trong mỗi giây có $10^{18}$ electron đi qua tiết diện thẳng của dây dẫn thì cường độ dòng điện là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,16
+Lời giải: Đáp án: 0,16
+Hình: de/hinh/thaythanh-a18-h16.png
+
+Câu 6. Độ lớn lực từ tác dụng lên dây dẫn là bao nhiêu mN (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 0,4
+Lời giải: Đáp án: 0,4
+Hình: de/hinh/thaythanh-a18-h17.png

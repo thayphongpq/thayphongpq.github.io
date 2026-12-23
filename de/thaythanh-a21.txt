@@ -1,0 +1,221 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A21
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Suất điện động $e = 200\cos 100\pi t\text{~(V)}$ có giá trị cực đại là
+*A. $200\text{~V}$.
+B. $200\sqrt{2}\text{~V}$.
+C. $100\sqrt{2}\text{~V}$.
+D. $100\text{~V}$.
+Lời giải: Biểu thức suất điện động xoay chiều có dạng $e = E_{0}\cos(\omega t + \varphi)$, suy ra giá trị cực đại là $E_{0} = 200\text{~V}$. **Chọn A**
+
+Câu 2. Điện trường có đường sức là đường cong kín được gọi là điện trường
+*A. xoáy.
+B. tĩnh.
+C. không đổi.
+D. đều.
+Lời giải: Điện trường có các đường sức là những đường cong kín bao quanh các đường sức từ biến thiên được gọi là điện trường xoáy. **Chọn A**
+
+Câu 3. Sau khi các hạt nhựa nóng chảy, chúng được bơm vào khuôn và làm nguội trong khuôn để tạo thành đồ dùng bằng nhựa. Trong khuôn xảy ra quá trình
+A. nóng chảy.
+*B. đông đặc.
+C. ngưng tụ.
+D. ngưng kết.
+Lời giải: Nhựa ở thể lỏng (nóng chảy) được làm nguội để chuyển sang thể rắn bên trong khuôn, đây là quá trình đông đặc. **Chọn B**
+
+Câu 4. Xét một chất khí lí tưởng có khối lượng mol $M$, khối lượng một phân tử $m_{0}$, thể tích mol $V_{m}$, khối lượng riêng $\rho$ và số Avogadro $N_{A}$. Biểu thức nào sau đây không biểu diễn đúng mật độ phân tử $\mu$ (số phân tử trong một đơn vị thể tích) của chất khí này?
+A. $\mu = \frac{N_{A}}{V_{m}}$.
+B. $\mu = \frac{\rho}{m_{0}}$.
+C. $\mu = \frac{\rho N_{A}}{M}$.
+*D. $\mu = \frac{M}{V_{m}}$.
+Lời giải: Ta có mật độ phân tử $\mu = \frac{N}{V} = \frac{N_{A}}{V_{m}} = \frac{\rho N_{A}}{M} = \frac{\rho}{m_{0}}$. **Chọn D**
+
+Câu 5. Theo định luật Lenz, dòng điện cảm ứng xuất hiện trong một mạch kín luôn có chiều sao cho từ trường do nó sinh ra có tác dụng chống lại sự biến thiên của từ thông ban đầu qua mạch. Định luật Lenz là hệ quả trực tiếp của định luật vật lí cơ bản nào sau đây?
+A. Định luật bảo toàn điện tích.
+B. Định luật bảo toàn động lượng.
+*C. Định luật bảo toàn năng lượng.
+D. Định luật bảo toàn khối lượng.
+Lời giải: Nếu từ trường cảm ứng thúc đẩy sự biến thiên từ thông thì chuyển động tương đối giữa nam châm và mạch sẽ tự tăng tốc vô hạn đồng thời sinh ra điện năng vô hạn, vi phạm định luật bảo toàn năng lượng. Do đó định luật Lenz là hệ quả trực tiếp của định luật bảo toàn năng lượng. **Chọn C**
+
+Câu 6. Một máy biến áp có số vòng dây của cuộn sơ cấp lớn hơn số vòng dây của cuộn thứ cấp. Máy biến áp này có tác dụng:
+A. tăng điện áp và tăng tần số của dòng điện xoay chiều
+B. tăng điện áp mà không thay đổi tần số của dòng điện xoay chiều
+C. giảm điện áp và giảm tần số của dòng điện xoay chiều
+*D. giảm điện áp mà không thay đổi tần số của dòng điện xoay chiều
+Lời giải: $N_{1} > N_{2} \Rightarrow U_{1} > U_{2}$. **Chọn D**
+
+Câu 7. Một khối khí lí tưởng xác định thực hiện quá trình biến đổi trạng thái sao cho nhiệt độ tuyệt đối của khí luôn không đổi. Nếu thể tích của khối khí tăng lên thì
+A. nội năng của khối khí tăng lên tỉ lệ thuận với thể tích của nó.
+B. khối khí thực hiện công và tỏa một nhiệt lượng có độ lớn bằng công đó.
+C. khối khí nhận công từ bên ngoài và nội năng của khí không thay đổi.
+*D. khối khí thực hiện công đồng thời nhận nhiệt lượng để giữ nội năng không đổi.
+Lời giải: Khí lí tưởng đẳng nhiệt có $\Delta U = 0$. Khi thể tích tăng, khí thực hiện công ($A < 0$). Theo định luật I nhiệt động lực học $\Delta U = A + Q = 0 \Rightarrow Q = - A > 0$, tức là khí nhận nhiệt lượng.
+**Chọn D**
+
+Câu 8. Trong quá trình đúc kim loại, người ta rót kim loại nóng chảy ở nhiệt độ nóng chảy vào khuôn rồi để nguội cho đến khi kim loại đông đặc hoàn toàn ở cùng nhiệt độ đó. Trong suốt giai đoạn kim loại đang đông đặc trong khuôn,
+A. nhiệt độ của kim loại giảm dần còn nội năng của kim loại tăng lên.
+*B. kim loại tỏa nhiệt lượng ra môi trường xung quanh và nội năng của nó giảm.
+C. động năng trung bình của các nguyên tử kim loại giảm dần theo thời gian.
+D. thế năng tương tác giữa các nguyên tử kim loại tăng lên do liên kết bền chặt hơn.
+Lời giải: Trong giai đoạn đông đặc, nhiệt độ chất rắn kết tinh giữ không đổi nên động năng trung bình phân tử không đổi; kim loại tỏa nhiệt ra khuôn làm thế năng tương tác giảm (do các phân tử sắp xếp vào mạng tinh thể bền vững hơn) nên nội năng giảm. **Chọn B**
+
+Câu 9. Một vòng dây dẫn kín đặt cố định trong từ trường có cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng xuống dưới và độ lớn đang giảm dần theo thời gian. Theo định luật Lenz, cảm ứng từ ${\overrightarrow{B}}_{c}$ do dòng điện cảm ứng sinh ra bên trong vòng dây sẽ
+A. hướng thẳng đứng lên trên để chống lại sự tồn tại của từ trường ban đầu.
+*B. hướng thẳng đứng xuống dưới để chống lại sự giảm của từ thông ban đầu.
+C. luôn vuông góc với vectơ cảm ứng từ $\overrightarrow{B}$ tại mọi thời điểm.
+D. có độ lớn luôn bằng độ lớn của cảm ứng từ ban đầu $\overrightarrow{B}$.
+Lời giải: Khi từ thông hướng xuống dưới đang giảm, theo định luật Lenz, dòng điện cảm ứng sinh ra từ trường $\overrightarrow{B}\_ c$ cùng hướng xuống dưới để bù đắp lại sự giảm từ thông ban đầu. **Chọn B**
+
+Câu 10. Một bình kín có thể tích không đổi chứa khí lí tưởng ở nhiệt độ ban đầu $T_{1}$. Khi nung nóng bình để nhiệt độ tuyệt đối tăng lên thành $T_{2}$ thì áp suất khí trong bình tăng lên. Theo mô hình động học phân tử, nguyên nhân trực tiếp làm áp suất tăng là do
+A. mật độ phân tử khí trong bình tăng lên khi nhiệt độ tăng.
+B. kích thước của mỗi phân tử khí nở ra khi nhiệt độ tăng.
+*C. tốc độ chuyển động nhiệt trung bình và tần suất va chạm của phân tử lên thành bình tăng.
+D. lực hút giữa các phân tử khí tăng lên mạnh mẽ khi nhiệt độ tăng.
+Lời giải: Trong bình kín thể tích không đổi nên mật độ phân tử $\mu$ không đổi. Khi nhiệt độ tăng, tốc độ chuyển động nhiệt trung bình tăng làm động năng trung bình và tần suất va chạm lên thành bình tăng, dẫn đến áp suất tăng. **Chọn C**
+
+Câu 11. Hai vật rắn khác chất $A$ và $B$ được đặt tiếp xúc nhiệt với nhau trong một vỏ bọc cách nhiệt lí tưởng. Ban đầu nội năng của vật $A$ lớn hơn nội năng của vật $B$, nhưng nhiệt độ của vật $B$ lại cao hơn nhiệt độ của vật $A$. Khi quá trình truyền nhiệt diễn ra tự phát,
+A. nhiệt truyền từ vật $A$ sang vật $B$ cho đến khi nội năng hai vật bằng nhau.
+*B. nhiệt truyền từ vật $B$ sang vật $A$ cho đến khi nhiệt độ hai vật bằng nhau.
+C. không có sự truyền nhiệt vì tổng nội năng của hệ hai vật luôn được bảo toàn.
+D. nhiệt truyền từ vật $B$ sang vật $A$ cho đến khi nội năng hai vật bằng nhau.
+Lời giải: Nhiệt luôn tự truyền từ vật có nhiệt độ cao hơn ($B$) sang vật có nhiệt độ thấp hơn ($A$) cho đến khi hai vật đạt cân bằng nhiệt (nhiệt độ bằng nhau), không phụ thuộc vật nào có nội năng lớn hơn. **Chọn B**
+
+Câu 12. Một khung dây dẫn phẳng kín đặt trong từ trường đều. Nếu làm cho từ trường biến thiên đều theo thời gian (tốc độ biến thiên cảm ứng từ $\frac{\Delta B}{\Delta t}$ là hằng số khác $0$) đồng thời giữ khung dây đứng yên sao cho mặt phẳng khung vuông góc với đường sức từ thì
+A. trong khung dây xuất hiện dòng điện cảm ứng xoay chiều hình sin.
+B. từ thông qua khung dây không đổi nên trong khung không có dòng điện cảm ứng.
+*C. trong khung dây xuất hiện dòng điện cảm ứng có cường độ không đổi theo thời gian.
+D. suất điện động cảm ứng trong khung tăng tỉ lệ bậc nhất theo thời gian.
+Lời giải: Vì $\frac{\Delta B}{\Delta t} = hằngsố \neq 0$ nên suất điện động cảm ứng $e = - S\frac{\Delta B}{\Delta t}$ có độ lớn không đổi theo thời gian, tạo ra dòng điện cảm ứng có cường độ không đổi. **Chọn C**
+
+Câu 13. Một khung dây dẫn kín quay đều quanh trục cố định trong từ trường đều (trục quay vuông góc với đường sức từ), tạo ra suất điện động cảm ứng biến thiên điều hòa theo thời gian với biểu thức $e = E_{0}cos(\omega t + \varphi_{0})$. Tại thời điểm mà từ thông qua khung dây đạt giá trị cực đại thì
+A. suất điện động cảm ứng trong khung đạt độ lớn cực đại bằng $E_{0}$.
+B. tốc độ biến thiên từ thông qua khung dây đạt giá trị cực đại.
+*C. suất điện động cảm ứng tức thời trong khung dây bằng $0$.
+D. cường độ dòng điện cảm ứng trong khung đạt giá trị cực đại.
+Lời giải: Suất điện động cảm ứng $e = - \frac{\Delta\Phi}{\Delta t}$ tỉ lệ với tốc độ biến thiên từ thông (đạo hàm bậc nhất theo thời gian của $\Phi$). Khi từ thông đạt cực đại thì tốc độ biến thiên của nó bằng $0$, suy ra suất điện động tức thời $e = 0$. **Chọn C**
+
+Câu 14. So sánh đường sức của từ trường và đường sức của điện trường tĩnh, nhận định nào sau đây là chính xác?
+A. Cả hai loại đường sức đều là các đường cong kín không có điểm đầu và điểm cuối.
+B. Tại một điểm trong không gian, hai đường sức từ có thể cắt nhau nếu có hai nam châm đặt gần nhau.
+*C. Đường sức từ khép kín, còn đường sức điện tĩnh thì không khép kín.
+D. Độ mau thưa của đường sức từ không liên quan đến độ lớn cảm ứng từ tại vùng không gian đó.
+Lời giải: Đường sức từ là những đường cong kín (tồn tại cả bên trong và bên ngoài nam châm) và không bao giờ cắt nhau; đường sức điện tĩnh xuất phát từ điện tích dương và kết thúc ở điện tích âm (hoặc vô cực). **Chọn C**
+
+Câu 15. Khi nói về từ thông $\Phi$ gửi qua một mặt phẳng diện tích $S$ đặt trong từ trường đều có cảm ứng từ $\overrightarrow{B}$, phát biểu nào sau đây là đúng?
+A. Từ thông là một đại lượng vectơ có hướng trùng với hướng của vectơ pháp tuyến mặt phẳng.
+B. Từ thông luôn nhận giá trị không âm bất kể chiều chọn của vectơ pháp tuyến mặt phẳng.
+*C. Độ lớn của từ thông đạt giá trị cực đại khi vectơ cảm ứng từ vuông góc với mặt phẳng vòng dây.
+D. Khi mặt phẳng vòng dây song song với các đường sức từ thì độ lớn từ thông qua vòng dây đạt cực đại.
+Lời giải: Từ thông $\Phi = BScos\alpha$ là đại lượng đại số (vô hướng, có thể âm, dương hoặc bằng $0$ tùy chiều pháp tuyến). Độ lớn từ thông cực đại khi $\alpha = 0^{{^\circ}}$ hoặc $180^{{^\circ}}$, tức là vectơ $\overrightarrow{B}$ vuông góc với mặt phẳng vòng dây. **Chọn C**
+
+Câu 16. Chim bồ câu đưa thư có khả năng định hướng nhờ cảm nhận từ trường Trái Đất thông qua các thụ thể từ tính sinh học. Hiện tượng nào sau đây giải thích đúng nguyên nhân khiến chim bồ câu dễ bị mất phương hướng khi gắn một nam châm nhỏ lên đầu?
+*A. Nam châm nhỏ tạo ra từ trường tĩnh mạnh hơn nhiều lần từ trường Trái Đất tại vị trí thụ thể.
+B. Nam châm nhỏ làm triệt tiêu hoàn toàn thành phần thẳng đứng của trọng lực tác dụng lên chim.
+C. Nam châm nhỏ tạo ra điện trường xoáy làm nhiễu loạn tín hiệu thần kinh thị giác của chim.
+D. Từ trường của nam châm nhỏ chỉ ảnh hưởng khi chim bay qua vùng cực địa lí của Trái Đất.
+Lời giải: Nam châm gắn trên đầu chim tạo ra từ trường tĩnh cục bộ mạnh hơn rất nhiều so với từ trường Trái Đất, làm sai lệch cảm nhận từ trường tại các thụ thể sinh học của chim bồ câu. **Chọn A**
+
+Câu 17. Xét điện trường xoáy sinh ra trong không gian có từ trường biến thiên theo thời gian. Đặc điểm nào sau đây là đúng khi nói về điện trường xoáy?
+A. Đường sức của điện trường xoáy là những đường cong không khép kín, xuất phát từ điện tích dương.
+B. Công của lực điện trường xoáy làm dịch chuyển điện tích thử dọc theo một đường cong kín luôn bằng $0$.
+*C. Điện trường xoáy có các đường sức là những đường cong kín bao quanh các đường sức từ biến thiên.
+D. Điện trường xoáy luôn là điện trường đều nếu từ trường biến thiên đều theo thời gian.
+Lời giải: Điện trường xoáy sinh ra bởi từ trường biến thiên có các đường sức là những đường cong kín bao quanh các đường sức từ biến thiên; công trên đường cong kín khác $0$ (không phải trường thế). **Chọn C**
+
+Câu 18. Khi quan sát chuyển động Brown của các hạt phấn hoa lơ lửng trong nước bằng kính hiển vi, phát biểu nào sau đây mô tả đúng bản chất vật lí của hiện tượng?
+A. Chuyển động hỗn loạn của hạt phấn hoa chính là chuyển động nhiệt của các phân tử chất rắn.
+*B. Hạt phấn hoa chuyển động không ngừng vì các phân tử nước va chạm vào nó từ mọi phía không cân bằng.
+C. Nếu giữ nguyên nhiệt độ nước và tăng kích thước hạt phấn hoa lên rất lớn thì chuyển động Brown càng mạnh.
+D. Chuyển động của các hạt bụi lơ lửng trong luồng gió thổi qua phòng là ví dụ điển hình của chuyển động Brown.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn không ngừng của các hạt nhỏ lơ lửng trong chất lưu do các phân tử chất lưu chuyển động nhiệt va chạm vào hạt từ mọi phía không cân bằng. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh thực hiện thí nghiệm đo nhiệt nóng chảy riêng $\lambda$ của nước đá bằng bộ dụng cụ gồm: nhiệt lượng kế chứa nước đá có dây nung điện, nguồn điện, oát kế đo công suất $P$, cốc hứng nước tan đặt trên cân điện tử và đồng hồ bấm giây (như hình vẽ). Nhóm đặt ra giả thuyết: "Trong thời gian nước đá đang tan, toàn bộ điện năng tiêu thụ của dây nung chuyển hóa thành nhiệt lượng làm tan nước đá, do đó tỉ số giữa điện năng tiêu thụ và khối lượng nước đá tan chảy chính là nhiệt nóng chảy riêng $\lambda$ của nước đá".
+Hình: de/hinh/thaythanh-a21-h2.png
+a) Nếu vẽ đồ thị biểu diễn sự phụ thuộc của khối lượng nước hứng được ở cốc $m$ theo thời gian $t$ khi dây nung hoạt động ổn định với công suất $P$ (bỏ qua trao đổi nhiệt với môi trường), đồ thị thu được là một đường thẳng có hệ số góc bằng $\frac{P}{\lambda}$. (Đ)
+b) Để giảm sai số do nước đá chưa đạt tới nhiệt độ nóng chảy, trước khi bật công tắc cấp điện cần chờ cho nước đá bắt đầu tan và nhỏ giọt đều xuống cốc hứng rồi mới bắt đầu bấm giờ và đo khối lượng nước tan. (Đ)
+c) Ở nhiệt độ phòng cao hơn nhiệt độ nước đá thì giá trị $\lambda$ tính được theo giả thuyết sẽ lớn hơn giá trị thực. (S)
+d) Để kiểm tra và loại trừ sai số hệ thống do môi trường truyền nhiệt vào, nhóm học sinh có thể đo khối lượng nước đá tan tự nhiên khi chưa bật dây nung trong cùng khoảng thời gian, rồi lấy tổng khối lượng nước tan khi bật dây nung trừ đi lượng tan tự nhiên đó. (Đ)
+Lời giải: a) Đúng: $Pt = m\lambda$ ⇒ $m = \frac{P}{\lambda}.t$
+b) Đúng: Chờ nước đá bắt đầu tan và nhỏ giọt đều giúp đảm bảo khối nước đá đã đạt đúng nhiệt độ nóng chảy $0^{\text{°}}\text{C}$, tránh việc điện năng ban đầu bị tiêu tốn để nâng nhiệt độ nước đá từ nhiệt độ âm lên $0^{\text{°}}\text{C}$.
+c) Sai: Nhiệt lượng từ môi trường truyền vào làm tan thêm một lượng nước đá, khiến tổng khối lượng nước tan đo được $m_{\text{đo}}$ lớn hơn lượng do dây nung làm tan. Theo công thức $\lambda_{\text{tính}}\text{=}\frac{P\text{Δ}t}{m_{\text{đo}}}$, mẫu số tăng nên giá trị $\lambda$ tính được sẽ nhỏ hơn giá trị thực.
+d) Đúng: Trong cùng điều kiện nhiệt độ phòng và cùng khoảng thời gian, tốc độ hấp thụ nhiệt từ môi trường coi gần như không đổi. Trừ đi khối lượng nước tan tự nhiên cho phép tách riêng phần khối lượng nước đá tan do chính dây nung cung cấp nhiệt.
+
+Câu 2. Một lượng khí lí tưởng xác định thực hiện chu trình biến đổi trạng thái khép kín $A \rightarrow B \rightarrow C \rightarrow A$ được biểu diễn trên đồ thị áp suất $p$ -- nhiệt độ tuyệt đối $T$ như hình vẽ bên. Đường nét đứt nối $O$ với $A$ và $O$ với $B$ đi qua gốc tọa độ $O$. Gọi $V_{A},V_{B},V_{C}$ lần lượt là thể tích của khối khí tại các trạng thái $A,B,C$.
+Hình: de/hinh/thaythanh-a21-h3.png
+a) Thể tích của khối khí ở trạng thái $A$ lớn hơn thể tích ở trạng thái $B$ ($V_{A} > V_{B}$). (Đ)
+b) Trong quá trình biến đổi từ $B$ sang $C$, khối khí nhận công và truyền nhiệt ra bên ngoài. (Đ)
+c) Trong quá trình biến đổi từ $A$ sang $B$, nội năng của khối khí giảm đồng thời khối khí tỏa nhiệt. (Đ)
+d) Trong suốt quá trình biến đổi từ $C$ trở về $A$, thể tích của khối khí tăng liên tục. (Đ)
+Lời giải: a) Đúng: . Đường đẳng tích trên đồ thị $p - T$ là đường thẳng đi qua gốc tọa độ có hệ số góc $k = \frac{p}{T} = \frac{nR}{V}$. Từ đồ thị thấy đường $OB$ dốc hơn đường $OA$ ($k_{B} > k_{A}$), suy ra $V_{A} > V_{B}$.
+b) Đúng: . Quá trình $B \rightarrow C$ là quá trình đẳng nhiệt ($T = T_{0} = hằngsố$) có áp suất tăng nên thể tích giảm (khí nhận công $A > 0$). Vì $\Delta U = 0$ nên $Q = - A < 0$, tức là khí tỏa nhiệt ra bên ngoài.
+c) Đúng: . Quá trình $A \rightarrow B$ có nhiệt độ giảm nên nội năng giảm ($\Delta U < 0$); đồng thời độ dốc $\frac{p}{T}$ tăng nên thể tích giảm (khí nhận công $A > 0$). Từ $\Delta U = A + Q < 0$ với $A > 0$ suy ra $Q < 0$, tức khí tỏa nhiệt.
+d) Đúng: . Quá trình $C \rightarrow A$ có nhiệt độ tăng và áp suất giảm nên tỉ số $\frac{p}{T}$ giảm mạnh, suy ra thể tích $V = \frac{nRT}{p}$ tăng liên tục.
+
+Câu 3. Để kiểm tra giả thuyết về chiều dòng điện cảm ứng và sự bảo toàn năng lượng theo định luật Lenz, một học sinh bố trí thí nghiệm như hình vẽ: thả một thanh nam châm thẳng (cực Bắc $N$ hướng xuống dưới) rơi thẳng đứng dọc theo trục của một ống dây dẫn có hai đầu nối với điện kế nhạy $G$ (kim điện kế chỉ $0$ ở giữa bảng chia độ). Sau đó, học sinh thay ống dây bằng hai vòng nhôm giống hệt nhau về kích thước đặt nằm ngang: một vòng nhôm kín và một vòng nhôm bị cắt một khe hở nhỏ.
+Hình: de/hinh/thaythanh-a21-h4.png
+a) Khi nam châm đang lao xuống tiến vào đầu trên của ống dây, mặt trên của ống dây đóng vai trò như một cực Bắc từ để đẩy nam châm lại. (Đ)
+b) Trong quá trình nam châm đi xuyên qua ống dây, kim điện kế chỉ lệch về một phía duy nhất rồi trở về $0$. (S)
+c) Nếu thả cùng một nam châm từ cùng độ cao rơi qua tâm vòng nhôm kín và tâm vòng nhôm hở, nam châm rơi qua vòng nhôm kín có gia tốc nhỏ hơn gia tốc trọng trường $g$ khi đang tiến vào vòng. (Đ)
+d) Nếu thả nam châm rơi qua vòng nhôm bị cắt khe hở, trong vòng nhôm vẫn xuất hiện suất điện động cảm ứng nhưng không có dòng điện cảm ứng khép kín nên không có lực từ cản trở nam châm. (Đ)
+Lời giải: a) Đúng: Khi cực Bắc $N$ tiến lại gần mặt trên ống dây, từ thông hướng xuống tăng. Theo định luật Lenz, mặt trên ống dây sinh ra cực Bắc từ để đẩy nam châm, chống lại sự lại gần.
+b) Sai: Khi nam châm đi vào, từ thông tăng; khi nam châm đi ra ở đầu dưới, từ thông giảm. Do sự biến thiên từ thông đổi dấu nên dòng điện cảm ứng đổi chiều, kim điện kế sẽ lệch về một phía rồi đổi chiều lệch sang phía ngược lại.
+c) Đúng: Khi rơi qua vòng nhôm kín, dòng điện cảm ứng xuất hiện sinh ra lực từ cản trở chuyển động của nam châm, làm gia tốc rơi nhỏ hơn $g$.
+d) Đúng: Vòng nhôm bị cắt khe hở vẫn có biến thiên từ thông nên vẫn xuất hiện suất điện động cảm ứng giữa hai mép khe hở, nhưng mạch hở nên không có dòng điện cảm ứng khép kín và không có lực từ cản trở.
+
+Câu 4. Cho sơ đồ máy biến thế như hình bên.
+Hình: de/hinh/thaythanh-a21-h5.png
+a) Khi nối cuộn sơ cấp với điện áp xoay chiều có giá trị hiệu dụng $U_{1}$ thì điện áp ở cuộn thứ cấp khi để hở là $U_{2} = U_{1}/5$. (S)
+b) Nếu đặt vào cuộn dây 1 của máy biến áp một hiệu điện thế không đổi $U_{1} = 9\text{ }V$ thì hiệu điện thế hai đầu cuộn thứ cấp để hở $U_{2} = 0$. (Đ)
+c) Nếu đặt vào một trong hai cuộn dây một hiệu điện thế xoay chiều thì trong lõi sắt của máy biến thế sẽ có dòng điện không đổi. (S)
+d) Khi nối hai đầu cuộn $N_{2}$ với hiệu điện thế xoay chiều có giá trị hiệu dụng $U$ thì hiệu điện thế hiệu dụng hai đầu cuộn $N_{1}$ khi để hở là 5U. (S)
+Lời giải: a) Sai: . Khi nối cuộn sơ cấp với điện áp xoay chiều có giá trị hiệu dụng $U_{1}$ thì điện áp ở cuộn thứ cấp khi để hở là $U_{2} = {5U}_{1}.$
+b) Đúng: Vì không có sự biến thiên từ thông
+c) Sai: Dòng điện cảm ứng chứ không phải là dòng điện không đổi
+d) Sai: Khi nối hai đầu cuộn $N_{2}$ với hiệu điện thế xoay chiều có giá trị hiệu dụng $U$ thì hiệu điện thế hiệu dụng hai đầu cuộn $N_{1}$ khi để hở là U/5.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một khung dây hình chữ nhật có kích thước $3\text{~cm} \times 4\text{~cm}$, đặt trong từ trường đều có cảm ứng từ là $5.10^{- 4}\text{~T}$, đường sức từ hợp với mặt phẳng chứa khung dây một góc $30^{\circ}$. Từ thông qua khung có độ lớn là bao nhiêu $\mu\text{Wb}$?
+Đáp án: 0,3
+Lời giải: Diện tích khung dây: $S = 3.4 = 12\text{~cm}^{2} = 12.10^{- 4}\text{~m}^{2}$.
+Vì đường sức từ hợp với mặt phẳng khung dây góc $30^{\circ}$ nên góc hợp bởi vectơ pháp tuyến $\overrightarrow{n}$ và cảm ứng từ $\overrightarrow{B}$ là $\alpha = 90^{\circ} - 30^{\circ} = 60^{\circ}$.
+Độ lớn từ thông qua khung dây:
+$$|\Phi| = BS|{\cos 60}^{\circ}| = 5.10^{- 4}.12.10^{- 4}.0,5 = 3.10^{- 7}\text{~Wb} = 0,3\ \mu\text{Wb}$$
+Đáp án: 0,3
+
+Câu 2. Trong phòng thí nghiệm, một bạn hút chân không tạo ra một bình khí có nhiệt độ $273\text{~K}$ và áp suất $1,018.10^{- 13}\text{~Pa}$. Số phân tử khí trên một centimet khối trong bình chân không này là bao nhiêu (kết quả làm tròn đến chữ số hàng đơn vị)?
+Đáp án: 27
+Lời giải: $$\mu = \frac{p}{kT} = \frac{1,018.10^{- 13}}{{1,38.10}^{- 23}.273} \approx 2,7.10^{7}\text{~phân~tử/m}^{3} \approx 27\text{~phân~tử/cm}^{3}$$
+Đáp án: 27
+
+Câu 3. Một lượng khí lí tưởng ban đầu ở áp suất $1,2\text{~atm}$ và nhiệt độ $27^{\circ}\text{C}$ thì có khối lượng riêng $1,32\text{~kg/m}^{3}$. Khi lượng khí này có áp suất $1,5\text{~atm}$ và nhiệt độ $57^{\circ}\text{C}$ thì khối lượng riêng của nó là bao nhiêu $\text{kg/m}^{3}$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,5
+Lời giải: Từ phương trình Clapeyron $pV = \frac{m}{M}RT \Rightarrow \frac{p}{\rho T} = \frac{R}{M} = \text{hằng~số}$, ta có:
+$$\frac{p_{1}}{\rho_{1}T_{1}} = \frac{p_{2}}{\rho_{2}T_{2}} \Rightarrow \rho_{2} = \rho_{1}.\frac{p_{2}}{p_{1}}.\frac{T_{1}}{T_{2}}$$
+Với $T_{1} = 27 + 273 = 300\text{~K}$ và $T_{2} = 57 + 273 = 330\text{~K}$:
+$$\rho_{2} = 1,32.\frac{1,5}{1,2}.\frac{300}{330} = 1,5\text{~kg/m}^{3}$$
+Đáp án: 1,5
+
+Câu 4. Cho hai máy biến áp lí tưởng $A$ và $B$ có tỉ số vòng dây ở hai cuộn mỗi máy lần lượt là 2 và 3. Ghép nối tiếp hai máy biến áp này với nhau (nối hai đầu của một cuộn dây của máy này với hai đầu một cuộn dây của máy kia, các cuộn dây còn lại của hai máy thì một cuộn nối với nguồn một cuộn nối với tải). Hỏi ta có thể thu được bao nhiêu tỉ số biến đổi điện áp từ việc ghép này?
+Đáp án: 4
+Lời giải: **TH1:** Tăng 2 lần và tăng 3 lần
+**TH2:** Giảm 2 lần và giảm 3 lần
+**TH3:** Tăng 2 lần và giảm 3 lần
+**TH4:** Giảm 2 lần và tăng 3 lần
+Đáp án: 4
+Nội dung Câu 5 và 6: Hai thanh ray dẫn điện song song đặt thẳng đứng nằm trong mặt phẳng trang giấy (như Hình H1), cách nhau $l = 2m$, đầu trên nối với điện trở $R = 6\Omega$. Thanh kim loại $MN$ có khối lượng $m = 0,9kg$ và điện trở $r = 4\Omega$ trượt không ma sát, luôn tiếp xúc tốt với hai ray. Từ trường đều bên dưới đường $OO'$ hướng vuông góc với mặt phẳng trang giấy. Thả thanh từ trạng thái đứng yên phía trên $OO'$, đồ thị $v(t)$ thu được như Hình H2. Lấy $g = 10m/s^{2}$.
+Hình: de/hinh/thaythanh-a21-h6.png
+
+Câu 5. Độ lớn cảm ứng từ $B$ của từ trường đều bằng bao nhiêu tesla (T)?
+Đáp án: 1,5
+Lời giải: $F_{t} = iBl = \frac{eBl}{R + r} = B^{2}l^{2}v/(R + r)$
+Trong giai đoạn chuyển động đều với $v = 10m/s$, lực từ cân bằng với trọng lực:
+$F_{t} = P \Rightarrow \frac{B^{2}l^{2}v}{R + r} = mg \Rightarrow B = \sqrt{\frac{mg(R + r)}{l^{2}v}} = \sqrt{\frac{0,9.10.(6 + 4)}{2^{2}.10}} = 1,5T$.
+Đáp án: 1,5
+
+Câu 6. Từ thời điểm $t = 1s$ đến $t = 3s$, nhiệt lượng tỏa ra trên điện trở $R$ bằng bao nhiêu jun (J)?
+Đáp án: 108
+Lời giải: Cường độ dòng điện cảm ứng khi thanh chuyển động đều là $I = \frac{Blv}{R + r} = \frac{1,5.2.10}{6 + 4} = 3A$.
+Nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian $\Delta t = 3 - 1 = 2s$ là
+$Q_{R} = I^{2}R\Delta t = 3^{2}.6.2 = 108J$.
+Đáp án: 108
