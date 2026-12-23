@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Xi lanh – áp kế – đồ thị p-V (3D) | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D xi lanh chứa khí có pít-tông, áp kế kim, nhiệt kế và bếp điện: nén khí đẳng nhiệt, đun nóng đẳng tích hoặc đẳng áp, xem kim áp kế và đồ thị p-V vẽ trực tiếp cùng các đường đẳng nhiệt; tách lớp từng bộ phận (Vật lí 12, Bài 9–11). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Xi lanh – áp kế – đồ thị p-V (3D)</span><span class="en">Gas cylinder – pressure gauge – p-V graph (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 9: Định luật Boyle; Bài 10: Định luật Charles; Bài 11: Phương trình trạng thái của khí lí tưởng</span><span class="en dong">Physics 12 – Lesson 9: Boyle's law; Lesson 10: Charles's law; Lesson 11: The ideal gas equation of state</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hình 3D xi lanh thuỷ tinh chứa các phân tử khí, pít-tông có cán ở trên, áp kế kim nối bên phải, nhiệt kế bên trái, bếp điện dưới đáy"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị p-V</span><span class="en">p-V graph</span></h2>
+        <canvas id="dt" width="640" height="300" aria-label="Đồ thị áp suất theo thể tích, có các đường đẳng nhiệt và đường đi của trạng thái khí"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="qt"><span class="vi">Quá trình biến đổi</span><span class="en">Process</span></label>
+        <select id="qt">
+          <option value="nhiet">Đẳng nhiệt (T không đổi) – Isothermal</option>
+          <option value="tich">Đẳng tích (V không đổi) – Isochoric</option>
+          <option value="ap">Đẳng áp (p không đổi) – Isobaric</option>
+        </select>
+        <div class="dk-dong" id="dong-V">
+          <label for="V"><span><span class="vi">Thể tích khí (đẩy/kéo pít-tông)</span><span class="en">Gas volume (push/pull the piston)</span>, V</span><output id="V-ra">0,250 L</output></label>
+          <input type="range" id="V" min="0.06" max="0.6" step="0.005" value="0.25">
+        </div>
+        <div class="dk-dong" id="dong-T">
+          <label for="T"><span><span class="vi">Nhiệt độ khí (bếp điện)</span><span class="en">Gas temperature (heater)</span>, T</span><output id="T-ra">300 K</output></label>
+          <input type="range" id="T" min="200" max="600" step="5" value="300">
+        </div>
+        <div class="dk-dong">
+          <label for="tach"><span><span class="vi">Tách lớp các bộ phận</span><span class="en">Explode the parts</span></span><output id="tach-ra">0 %</output></label>
+          <input type="range" id="tach" min="0" max="1" step="0.05" value="0">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Quá trình</span><span class="en">Process</span></th><th>V (L)</th><th>p (kPa)</th><th>T (K)</th><th>pV (J)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm chứng định luật Boyle (pV không đổi khi T không đổi), định luật Charles (p tỉ lệ với T khi V không đổi) và phương trình trạng thái pV/T không đổi; đọc và vẽ đường đẳng nhiệt trên đồ thị p-V.</span><span class="en dong">Check Boyle's law (pV constant at constant T), Charles's law (p proportional to T at constant V) and the equation of state pV/T constant; read and draw isotherms on a p-V graph.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Kéo thanh Tách lớp lên 100 %. Kể tên từng bộ phận và nói mỗi bộ phận đo hay làm gì.</span><span class="en dong">Move the Explode slider to 100 %. Name each part and say what it measures or does.</span></li>
+          <li><span class="vi">Chọn Đẳng nhiệt, T = 300 K. Đặt V = 0,1; 0,2; 0,3; 0,4 L, mỗi lần bấm Ghi số đo. So sánh tích pV.</span><span class="en dong">Choose Isothermal, T = 300 K. Set V = 0.1, 0.2, 0.3 and 0.4 L, pressing Record each time. Compare the product pV.</span></li>
+          <li><span class="vi">Chọn Đẳng tích. Đổi T = 300, 400, 500 K và ghi số đo. Tỉ số p/T có thay đổi không?</span><span class="en dong">Choose Isochoric. Set T = 300, 400 and 500 K and record. Does the ratio p/T change?</span></li>
+          <li><span class="vi">Chọn Đẳng áp và tăng T. Quan sát pít-tông và đường đi trên đồ thị.</span><span class="en dong">Choose Isobaric and raise T. Watch the piston and the path on the graph.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao khi nén khí đẳng nhiệt, các phân tử va chạm vào thành xi lanh nhiều hơn và kim áp kế tăng?</span><span class="en dong">Why do the molecules hit the walls more often and the gauge reading rise when the gas is compressed at constant temperature?</span></li>
+          <li><span class="vi">Trên đồ thị p-V, đường đẳng nhiệt 500 K nằm trên hay dưới đường 300 K? Giải thích.</span><span class="en dong">On the p-V graph, is the 500 K isotherm above or below the 300 K one? Explain.</span></li>
+          <li><span class="vi">Đường biểu diễn quá trình đẳng tích và đẳng áp trên đồ thị p-V có dạng gì?</span><span class="en dong">What shape do the isochoric and isobaric processes have on the p-V graph?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, không chép mã hay hình từ trang khác. Khí lí tưởng n = 0,01 mol trong xi lanh bán kính 3 cm, tính theo pV = nRT với R = 8,31 J/(mol·K). Phân tử khí vẽ tượng trưng, tốc độ chuyển động tỉ lệ với √T.</span><span class="en dong">Simulation written for Góc Lý - Tin, with no code or images copied from other sites. An ideal gas of n = 0.01 mol in a cylinder of radius 3 cm, worked out from pV = nRT with R = 8.31 J/(mol·K). The molecules are drawn as symbols, moving at speeds proportional to √T.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-xi-lanh-pv.js?v=1"></script>
+</body>
+</html>
