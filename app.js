@@ -768,7 +768,9 @@
   function dinhKiHTML(mon, lop) {
     const ki = duyNhat(dsDinhKi, "ki").filter(function (k) { return k.mon === mon && k.lop === lop; });
     if (!ki.length) return '<div class="trong">Đề kiểm tra định kì đang được biên soạn, sắp có.</div>';
-    return '<p class="de-azota__gt">Đề ôn tập theo ma trận đề kiểm tra, mở trên Azota. Bấm <b>Bắt đầu thi</b>, ghi họ tên kèm lớp (ví dụ: Nguyễn Văn A - ' + esc(lop) + "A1) rồi làm bài; không cần tài khoản. " +
+    const coTrang = dsDinhKi.some(function (d) { return d.trang && ki.indexOf(d.ki) >= 0; });
+    return '<p class="de-azota__gt">Đề ôn tập theo ma trận đề kiểm tra' + (coTrang ? ". Một số đề làm ngay trên trang này (nộp xong xem điểm, đáp án và gợi ý từng bước); các đề còn lại mở trên Azota: " : ", mở trên Azota. ") +
+      'bấm <b>Bắt đầu thi</b>, ghi họ tên kèm lớp (ví dụ: Nguyễn Văn A - ' + esc(lop) + "A1) rồi làm bài; không cần tài khoản. " +
       'Nộp bài xong xem được điểm, đáp án và lời giải.</p><ul class="ds">' + ki.map(dongKi).join("") + "</ul>";
   }
   function trangThiThuLy() {
