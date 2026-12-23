@@ -773,7 +773,7 @@
   }
   function trangThiThuLy() {
     document.title = "Thi thử tốt nghiệp THPT môn Vật lý - " + THONG_TIN.tenTrang;
-    const tai = dsDe.filter(function (d) { return d.mon === "Vật lý" && d.lop === "12" && laThiThu(d); });
+    const tai = dsDe.filter(function (d) { return d.mon === "Vật lý" && d.lop === "12" && laThiThu(d) && !laDinhKi(d); });
     return '<a class="quay-lai" href="#/vat-ly/12">‹ Vật lý 12</a>' +
       dauMuc("Thi thử tốt nghiệp THPT môn Vật lý", "Mỗi đề 28 câu, 50 phút, theo cấu trúc đề thi tốt nghiệp THPT.") +
       deAzotaHTML() + (tai.length ? khoi("Đề làm ngay trên trang", dsDeHTML(tai)) : "");
@@ -953,7 +953,7 @@
       muc.push(["bai-giang", "Bài giảng", baiGiang]);
       tlLop = tlLop.filter(function (t) { return t.loai !== "Bài giảng song ngữ"; });
     }
-    if (lop === "12") muc.push(["thi-thu", "Thi thử tốt nghiệp THPT", dsDeHTML(de.filter(laThiThu), "Đề thi thử đang được biên soạn, sắp có.") + (mon === "Vật lý" ? deAzotaHTML() : "")]);
+    if (lop === "12") muc.push(["thi-thu", "Thi thử tốt nghiệp THPT", dsDeHTML(de.filter(function (x) { return laThiThu(x) && !laDinhKi(x); }), "Đề thi thử đang được biên soạn, sắp có.") + (mon === "Vật lý" ? deAzotaHTML() : "")]);
     muc.push(["kiem-tra-dinh-ki", "Kiểm tra định kì", dinhKiHTML(mon, lop)]);
     muc.push(["trac-nghiem", "Trắc nghiệm luyện tập", dsDeTheoBai(de.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }), "Đề luyện tập đang được biên soạn, sắp có.")]);
     muc.push(["tai-lieu", "Tài liệu bài giảng", baiLop.length || tlLop.length
