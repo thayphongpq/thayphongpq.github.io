@@ -114,8 +114,8 @@
     c.fillStyle = "#c8441b"; c.font = "bold 12px Arial"; c.textAlign = "center"; c.fillText(f(T, 0) + " K", nk.X, nk.Y + 4);
     if (tach > 0.35) {
       nhanChu(c, [0, yp + 10, 0], "Pít-tông và cán", "Piston and rod");
-      nhanChu(c, [-RC - 5, y0 + HC - 3, 0], "Xi lanh chứa khí", "Cylinder of gas");
-      nhanChu(c, [RC + 6 + dAk, y0 - 3, 0], "Áp kế", "Pressure gauge");
+      nhanChu(c, [-RC - 5, y0 + HC - 6, 0], "Xi lanh chứa khí", "Cylinder of gas");
+      nhanChu(c, [RC + 7 + dAk, y0 + 10, 0], "Áp kế", "Pressure gauge");
       nhanChu(c, [-RC - 4 - dAk, y0 + 9, 0], "Nhiệt kế", "Thermometer");
       nhanChu(c, [RC + 7, y0 - 1 - dBep, 0], "Bếp điện", "Heater");
     }
