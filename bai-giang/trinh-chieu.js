@@ -19,8 +19,8 @@
 
   function khoiDong() {
   var body = document.body;
-  // Chữ to cho học sinh ngồi xa: mặc định bật cho Tin 10; bài khác bật bằng chuTo: true trong tệp .js của bài.
-  if (BG.chuTo != null ? BG.chuTo : /^tin10-/.test(BG.ma)) body.classList.add("chu-to");
+  // Chữ to cho học sinh ngồi xa: mặc định bật cho Tin 10 và Tin 11; bài khác bật bằng chuTo: true trong tệp .js của bài.
+  if (BG.chuTo != null ? BG.chuTo : /^tin1[01]-/.test(BG.ma)) body.classList.add("chu-to");
   var PP = BG.pptx ? window.PPTX : null;
   var tuDien = {};
   if (BG.dich) Object.keys(BG.dich).forEach(function (k) { tuDien[window.PPTX.chuanChu(k)] = BG.dich[k]; });
