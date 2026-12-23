@@ -7,7 +7,7 @@
   const W = 640, H = 420, n = 0.01, Rk = 8.31, RC = 3, A = Math.PI * RC * RC, HC = 22;
   const cv = $("cv"), dt = $("dt");
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, W, 300);
-  const cam = BC.mayQuay(cv, { cx: 300, cy: 235, k: 11, yaw: 0.5, pitch: 0.28, f: 90 });
+  const cam = BC.mayQuay(cv, { cx: 300, cy: 225, k: 10.5, yaw: 0.5, pitch: 0.28, f: 90 });
   cam.tuXoay = false;
   let V = 0.25, T = 300, tach = 0, tachDich = 0, vet = [], diem = [];
   const f = function (q, k) { const r = MP.so(q, k); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
@@ -27,7 +27,11 @@
   }
   function capNhat() {
     const m = cheDo();
-    if (m === "nhiet") { V = +$("V").value; T = +$("T").value; p = pTinh(V, T); }
+    if (m === "nhiet") {
+      const V0 = V, V1 = +$("V").value; T = +$("T").value;
+      for (let k = 1; k < 12 && Math.abs(V1 - V0) > 0.01; k++) { const v = V0 + (V1 - V0) * k / 12; vet.push([v, pTinh(v, T) / 1000]); }
+      V = V1; p = pTinh(V, T);
+    }
     else if (m === "tich") { T = +$("T").value; p = pTinh(V, T); }
     else { T = +$("T").value; V = n * Rk * T / pDat * 1e3; V = Math.max(0.05, Math.min(0.6, V)); $("V").value = V; p = pTinh(V, T); }
     if (!vet.length || Math.abs(vet[vet.length - 1][0] - V) > 0.002 || Math.abs(vet[vet.length - 1][1] - p / 1000) > 0.5) vet.push([V, p / 1000]);
@@ -76,7 +80,7 @@
   function ve(d) {
     const c = ctx; tach += (tachDich - tach) * Math.min(1, d * 6);
     MP.nen(c, W, H);
-    const e = tach, y0 = -9, h = ht(), yPit = y0 + h, dPit = 7 * e, dBep = 5 * e, dAk = 6 * e;
+    const e = tach, y0 = -9, h = ht(), yPit = y0 + h, dPit = 7 * e, dBep = 3.5 * e, dAk = 6 * e;
     // bếp điện dưới đáy, sáng theo nhiệt độ
     const nong = Math.max(0, Math.min(1, (T - 250) / 350));
     dia(c, y0 - 1.6 - dBep, RC + 1.5, "rgb(" + Math.round(70 + 185 * nong) + "," + Math.round(70 + 40 * nong) + ",60)");
@@ -110,10 +114,10 @@
     c.fillStyle = "#c8441b"; c.font = "bold 12px Arial"; c.textAlign = "center"; c.fillText(f(T, 0) + " K", nk.X, nk.Y + 4);
     if (tach > 0.35) {
       nhanChu(c, [0, yp + 10, 0], "Pít-tông và cán", "Piston and rod");
-      nhanChu(c, [0, y0 + HC + 2.5, 0], "Xi lanh chứa khí", "Cylinder of gas");
+      nhanChu(c, [-RC - 5, y0 + HC - 3, 0], "Xi lanh chứa khí", "Cylinder of gas");
       nhanChu(c, [RC + 6 + dAk, y0 - 3, 0], "Áp kế", "Pressure gauge");
       nhanChu(c, [-RC - 4 - dAk, y0 + 9, 0], "Nhiệt kế", "Thermometer");
-      nhanChu(c, [0, y0 - 4.5 - dBep, 0], "Bếp điện", "Heater");
+      nhanChu(c, [RC + 7, y0 - 1 - dBep, 0], "Bếp điện", "Heater");
     }
     soLieu();
   }
