@@ -1,0 +1,233 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B03
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi một viên bi sắt đang lăn trên mặt bàn, nội năng của viên bi là
+*A. tổng động năng và thế năng của các phân tử cấu tạo nên viên bi.
+B. tổng động năng và thế năng của viên bi đối với mặt bàn.
+C. tổng cơ năng của viên bi và động năng các phân tử cấu tạo nên nó.
+D. phần năng lượng tương tác giữa viên bi với lực ma sát của mặt bàn.
+Lời giải: Theo định nghĩa nhiệt động lực học, nội năng của một vật là tổng động năng và thế năng của các phân tử cấu tạo nên vật. **Chọn A**
+
+Câu 2. Trong một quá trình nhiệt động lực học, hệ nhận nhiệt lượng và nhận công. Biểu thức đúng về sự thay đổi nội năng $\Delta U$ của hệ là:
+A. $\Delta U = Q + A$ với $Q > 0$ và $A < 0$.
+B. $\Delta U = Q + A$ với $Q < 0$ và $A > 0$.
+*C. $\Delta U = Q + A$ với $Q > 0$ và $A > 0$.
+D. $\Delta U = Q - A$ với $Q > 0$ và $A > 0$.
+Lời giải: Công thức tổng quát là $\Delta U = Q + A$.
+Theo quy ước, hệ nhận nhiệt lượng thì $Q > 0$, hệ nhận công thì $A > 0$. **Chọn C**
+
+Câu 3. Khi một khối lượng nước đá ở $0^{\circ}\text{C}$ hấp thụ nhiệt lượng để nóng chảy hoàn toàn thành nước lỏng ở cùng $0^{\circ}\text{C}$, đại lượng nào sau đây của hệ tăng lên?
+A. Động năng trung bình của các phân tử nước.
+*B. Thế năng tương tác giữa các phân tử nước.
+C. Nhiệt độ của hệ nước đá và nước lỏng.
+D. Tốc độ chuyển động nhiệt của các phân tử.
+Lời giải: Trong quá trình chuyển thể ở nhiệt độ không đổi ($0^{\circ}\text{C}$), động năng trung bình của các phân tử không đổi. Nhiệt lượng cung cấp chỉ dùng để phá vỡ liên kết tinh thể, làm tăng thế năng tương tác giữa các phân tử. **Chọn B**
+
+Câu 4. Khi nhiệt độ của một vật tăng lên thì phát biểu nào sau đây là đúng?
+A. Thế năng tương tác giữa các phân tử cấu tạo nên vật chắc chắn tăng.
+B. Nội năng của vật luôn tăng vì cả động năng và thế năng phân tử đều tăng.
+C. Tốc độ của mọi phân tử cấu tạo nên vật đều tăng lên cùng một tỉ lệ.
+*D. Động năng trung bình của các phân tử cấu tạo nên vật tăng.
+Lời giải: Theo định nghĩa, nhiệt độ là đại lượng đặc trưng cho động năng trung bình của chuyển động nhiệt của các phân tử cấu tạo nên vật. Nhiệt độ tăng thì động năng trung bình tăng. **Chọn D**
+
+Câu 5. Phát biểu nào sau đây là đúng khi nói về nội năng của một lượng nước đá đang tan ở $0^{\circ}\text{C}$?
+A. Nội năng của nước đá không đổi vì nhiệt độ của nó được giữ cố định ở $0^{\circ}\text{C}$
+B. Nội năng của nước đá giảm vì nó đang tỏa nhiệt ra môi trường xung quanh.
+*C. Nội năng của nước đá tăng vì nó nhận nhiệt lượng từ môi trường để phá vỡ liên kết tinh thể.
+D. Nội năng của nước đá tăng vì động năng trung bình của các phân tử nước tăng lên
+Lời giải: Trong quá trình nóng chảy, nước đá nhận nhiệt lượng ($Q > 0$) để chuyển trạng thái từ rắn sang lỏng mà không thay đổi nhiệt độ, do đó nội năng của hệ tăng lên ($\Delta U = Q > 0$). **Chọn C**
+
+Câu 6. Phát biểu nào sau đây là sai khi nói về nội năng của một vật?
+A. Nội năng của một vật là tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+B. Nội năng của một vật có thể thay đổi bằng hai cách là thực hiện công và truyền nhiệt.
+C. Nhiệt lượng là số đo phần nội năng tăng thêm hoặc giảm đi trong quá trình truyền nhiệt.
+*D. Khi thả rơi tự do một vật từ trên cao xuống, động năng của vật tăng nên nội năng của vật cũng tăng.
+Lời giải: Động năng của vật khi rơi tự do là động năng cơ học, không phải là động năng chuyển động nhiệt của các phân tử cấu tạo nên vật. Do đó, cơ năng tăng không làm thay đổi nội năng của vật (nếu bỏ qua lực cản không khí). **Chọn D**
+
+Câu 7. Thả một quả cầu kim loại có nhiệt độ $20^{\circ}\text{C}$ vào một cốc nước có nhiệt độ $80^{\circ}\text{C.}$ Phát biểu nào sau đây mô tả đúng về sự biến đổi nội năng của quả cầu và nước?
+A. Quả cầu nhận công từ nước nên nội năng của quả cầu tăng.
+B. Nước thực hiện công lên quả cầu nên nội năng của nước giảm.
+*C. Quả cầu nhận nhiệt lượng từ nước nên nội năng của quả cầu tăng.
+D. Quả cầu và nước trao đổi công cho nhau cho đến khi nhiệt độ bằng nhau.
+Lời giải: Đây là quá trình truyền nhiệt thuần túy từ vật có nhiệt độ cao (nước) sang vật có nhiệt độ thấp (quả cầu), nội năng quả cầu tăng do nhận nhiệt lượng. **Chọn C**
+
+Câu 8. Một học sinh cọ xát một đồng xu đồng trên mặt bàn gỗ phẳng. Sau một lát, đồng xu nóng lên. Phát biểu nào sau đây giải thích đúng bản chất vật lí của hiện tượng?
+A. Đồng xu nóng lên là do nhận được nhiệt lượng truyền từ mặt bàn gỗ sang.
+*B. Nội năng của đồng xu tăng lên là do lực ma sát đã thực hiện công lên đồng xu.
+C. Nhiệt độ đồng xu tăng hoàn toàn là do nội năng của mặt bàn truyền sang đồng xu.
+D. Đây là quá trình truyền nhiệt vì không có vật nào sinh công hay nhận công ở đây.
+Lời giải: Khi cọ xát, công của lực ma sát đã làm tăng động năng chuyển động nhiệt của các phân tử cấu tạo nên đồng xu, làm nội năng của nó tăng (nóng lên). Đây là quá trình thực hiện công. **Chọn B**
+
+Câu 9. Khi bơm xe đạp bằng ống bơm tay, ta thấy phần thân dưới của ống bơm (gần đầu vòi) nóng lên rất nhanh sau vài lần bơm. Nguyên nhân chủ yếu của hiện tượng này là do:
+A. Ma sát giữa pittông và thành ống bơm sinh nhiệt truyền ra vỏ.
+B. Nhiệt truyền từ cơ thể người bơm qua tay cầm vào thân ống bơm.
+C. Sự truyền nhiệt tự nhiên từ môi trường bên ngoài vào bên trong ống bơm.
+*D. Ta thực hiện công nén khí nhanh, khí bị nén nhận công làm tăng nội năng và nhiệt độ của nó.
+Lời giải: Quá trình ấn pittông diễn ra nhanh có thể coi gần đúng là quá trình truyền nhiệt không đáng kể ra ngoài trong thời gian ngắn. Khí nhận công ($A > 0$), làm nội năng tăng mạnh ($\Delta U \approx A > 0$), nhiệt độ khí tăng cao và truyền nhiệt làm nóng vỏ ống bơm ở vùng khí bị nén mạnh. **Chọn D**
+
+Câu 10. Hai vật $A$ và $B$ được áp sát vào nhau. Biết vật $A$ có nội năng lớn hơn vật $B$. Nhiệt lượng sẽ truyền như thế nào giữa hai vật?
+A. Chắc chắn truyền từ vật $A$ sang vật $B$ vì nội năng của $A$ lớn hơn.
+B. Chắc chắn truyền từ vật $B$ sang vật $A$ vì vật có nội năng nhỏ hơn sẽ hút nhiệt.
+C. Nhiệt lượng không thể truyền giữa hai vật vì đề bài chưa cho biết khối lượng của chúng.
+*D. Có thể truyền từ $A$ sang $B$, hoặc từ $B$ sang $A$, hoặc không truyền tùy thuộc vào nhiệt độ của hai vật.
+Lời giải: Chiều truyền nhiệt hoàn toàn phụ thuộc vào nhiệt độ, không phụ thuộc vào nội năng. Một vật có nội năng rất nhỏ (như một giọt nước sôi) vẫn truyền nhiệt sang một vật có nội năng rất lớn (như một bể nước đá). **Chọn D**
+
+Câu 11. Nếu coi một cơn bão nhiệt đới hoạt động giống như một động cơ nhiệt tự nhiên liên tục nhận nhiệt và sinh công, thì "nguồn nóng" và "nguồn lạnh" của động cơ này lần lượt là:
+A. Ánh sáng Mặt Trời chiếu trực tiếp; dòng nước biển sâu dưới đáy đại dương.
+B. Vùng tâm bão (mắt bão); vùng không khí có áp suất cao ở rìa ngoài cơn bão.
+C. Lực ma sát giữa gió và mặt biển; nước mưa rơi từ trên mây xuống đất.
+*D. Bề mặt nước biển ấm (cung cấp nhiệt và hơi ẩm); tầng khí quyển trên cao (nơi tỏa nhiệt ra vũ trụ).
+Lời giải: Chu trình nhiệt động của bão nhận nhiệt lượng chủ yếu từ bề mặt nước biển ấm thông qua sự bay hơi của nước (nguồn nóng), sau đó không khí nóng ẩm bốc lên cao, giãn nở sinh công và tỏa nhiệt ra môi trường ở tầng đối lưu trên cao có nhiệt độ rất thấp (nguồn lạnh). **Chọn D**
+
+Câu 12. Một học sinh tiến hành thí nghiệm nén nhanh một lượng khí trong xi-lanh cách nhiệt. Học sinh này quan sát thấy nhiệt độ của khối khí tăng lên đáng kể. Chứng cứ thực nghiệm này chứng minh cho kết luận nào sau đây?
+A. Khi thể tích khí giảm, nhiệt lượng tự sinh ra bên trong khối khí làm tăng nội năng.
+*B. Công do ngoại lực thực hiện lên khối khí đã chuyển hóa thành nội năng của khối khí.
+C. Khối khí đã nhận nhiệt từ môi trường bên ngoài truyền qua thành xi-lanh.
+D. Lực ma sát giữa pít-tông và xi-lanh là nguyên nhân duy nhất làm khí nóng lên.
+Lời giải: Do xi-lanh cách nhiệt nên $Q = 0$. Khi nén khí, ta thực hiện công lên hệ ($A > 0$). Theo nguyên lí I, $\Delta U = A > 0$, nội năng tăng dẫn đến nhiệt độ khí tăng. Thí nghiệm chứng tỏ công cơ học đã chuyển hóa thành nội năng của khí. **Chọn B**
+
+Câu 13. Một quả bóng rơi từ trên cao xuống, va chạm với mặt đất rồi nảy lên nhưng không đạt được độ cao ban đầu; nếu hệ quả bóng và mặt đất không trao đổi nhiệt với môi trường ngoài thì cơ năng hao hụt của quả bóng đã biến đổi thành
+A. nhiệt năng truyền hoàn toàn ra không khí xung quanh.
+*B. nội năng của quả bóng và mặt đất.
+C. thế năng đàn hồi lưu trữ vĩnh viễn trong mặt đất.
+D. phần cơ năng bị tiêu biến hoàn toàn mà không chuyển hóa thành dạng nào.
+Lời giải: Theo định luật bảo toàn và chuyển hóa năng lượng, do không có sự trao đổi nhiệt với môi trường ngoài nên toàn bộ phần cơ năng hao hụt do va chạm không đàn hồi đã chuyển hóa thành nội năng của các vật va chạm (quả bóng và mặt đất). **Chọn B**
+
+Câu 14. Người ta cung cấp nhiệt lượng $Q$ cho một khối khí đựng trong xi-lanh làm bằng vật liệu cách nhiệt hoàn hảo. Khối khí giãn nở đẩy pít-tông dịch chuyển một đoạn và sinh công có độ lớn đúng bằng $Q$. Độ biến thiên nội năng $\Delta U$ của khối khí là:
+A. $\Delta U = 2Q$.
+*B. $\Delta U = 0$.
+C. $\Delta U = - 2Q$.
+D. Không thể xác định vì thiếu thông tin về áp suất.
+Lời giải: Theo định luật I: $\Delta U = Q + A$. Vì khí nhận nhiệt $Q > 0$ và thực hiện công có độ lớn bằng $Q \Rightarrow A = - Q$. Do đó $\Delta U = Q + ( - Q) = 0$. **Chọn B**
+
+Câu 15. Để khảo sát sự thay đổi nội năng của một lượng khí khi thực hiện công, một nhóm học sinh bố trí thí nghiệm gồm một xi-lanh kín có pít-tông di động được, bên trong chứa khí. Bước tiếp theo nhóm cần thực hiện để kiểm chứng trực quan việc thực hiện công làm tăng nội năng của khí là gì?
+A. Đặt xi-lanh vào một chậu nước đá để đo lượng nước đá tan ra.
+B. Đo thể tích khí trước và sau khi ấn pít-tông bằng thước thẳng.
+C. Để xi-lanh tự do dưới ánh nắng mặt trời và đo áp suất khí.
+*D. Ấn nhanh pít-tông xuống và quan sát số chỉ của một nhiệt kế (hoặc cảm biến nhiệt độ) nhạy gắn bên trong xi-lanh.
+Lời giải: Khi ấn nhanh pít-tông (quá trình truyền nhiệt không kịp xảy ra), ta thực hiện công lên khí làm nội năng khí tăng, dẫn đến nhiệt độ tăng lên. Việc gắn cảm biến nhiệt độ bên trong sẽ giúp kiểm chứng trực tiếp sự tăng nhiệt độ này. **Chọn D**
+
+Câu 16. Ở các vùng núi cao, khi một khối không khí ẩm bị gió đẩy di chuyển lên cao theo sườn núi, do áp suất khí quyển giảm dần theo độ cao nên khối khí này dãn nở thể tích một cách nhanh chóng (gần như không kịp trao đổi nhiệt với môi trường xung quanh). Hiện tượng này dẫn đến kết quả nào sau đây?
+A. Nội năng của khối khí tăng lên làm nhiệt độ của nó tăng cao.
+B. Khối khí nhận công từ môi trường khiến nhiệt độ của nó giảm đột ngột.
+C. Nội năng khối khí không thay đổi do không có sự trao đổi nhiệt.
+*D. Khối khí thực hiện công, nội năng giảm làm nhiệt độ khối khí giảm xuống và dễ ngưng tụ thành mây/mưa.
+Lời giải: Quá trình dãn nở nhanh được coi là đoạn nhiệt ($Q \approx 0$). Khối khí dãn nở nên thực hiện công ($A < 0$). Do đó $\Delta U = A < 0$, nội năng giảm dẫn đến nhiệt độ giảm, hơi nước ngưng tụ tạo thành mây mưa ở đỉnh núi. **Chọn D**
+
+Câu 17. Một nhóm học sinh làm thí nghiệm nhỏ: Nhỏ một giọt nước vào ống nghiệm chứa đầy không khí, đậy kín bằng nút cao su có ống thủy tinh thông ra ngoài. Khi hơ nóng nhẹ đáy ống nghiệm, họ quan sát thấy giọt nước dịch chuyển ra phía đầu hở của ống thủy tinh. Tiến trình biến đổi năng lượng nào sau đây mô tả đúng thí nghiệm trên?
+A. Hệ nhận công từ ngọn lửa và thực hiện công đẩy giọt nước.
+B. Hệ tỏa nhiệt lượng ra ngoài và đồng thời nhận công từ giọt nước.
+C. Hệ nhận nhiệt lượng từ ngọn lửa và nhận công để làm giảm thể tích khí.
+*D. Hệ nhận nhiệt lượng từ ngọn lửa, nội năng tăng làm khí dãn nở và thực hiện công đẩy giọt nước dịch chuyển.
+Lời giải: Hơ nóng nhẹ nghĩa là cung cấp nhiệt lượng cho khối khí bên trong ($Q > 0$). Nội năng khối khí tăng lên, áp suất tăng làm khí dãn nở đẩy giọt nước dịch chuyển ra ngoài, tức là khối khí thực hiện công lên giọt nước ($A < 0$). **Chọn D**
+
+Câu 18. Khi mở vòi một bình chứa khí gas (khí hóa lỏng) đang chịu áp suất cao để khí thoát ra ngoài thật nhanh, ta quan sát thấy có một lớp sương mờ hoặc đá bám ngay ở vòi bình gas. Hiện tượng này được giải thích dựa trên nguyên lí I nhiệt động lực học như thế nào?
+A. Khí thoát ra ngoài nhận công từ môi trường nên nội năng của nó giảm mạnh, làm hạ nhiệt độ ở vòi.
+B. Vòi gas tỏa nhiệt mạnh ra môi trường làm khí gas bị hóa lỏng trở lại và bám vào vòi bình.
+C. Do áp suất khí gas bên ngoài quá cao làm cho nhiệt độ của khí giảm đột ngột theo quy luật đẳng áp.
+*D. Khí dãn nở nhanh tự thực hiện công rất lớn ($A < 0$), do quá trình xảy ra nhanh nên sự trao đổi nhiệt không đáng kể ($Q \approx 0$). Kết quả là nội năng khí giảm mạnh ($\Delta U < 0$), kéo theo nhiệt độ tại vòi giảm sâu gây ngưng tụ nước xung quanh.
+Lời giải: Quá trình dãn nở tự do diễn ra cực nhanh được coi gần đúng là quá trình đoạn nhiệt ($Q \approx 0$). Khí dãn nở sinh công ($A < 0$) nên $\Delta U = A < 0$. Nội năng của khí giảm làm nhiệt độ của hệ giảm mạnh, khiến hơi nước trong không khí xung quanh vòi ngưng tụ thành sương hoặc đóng băng. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh tìm hiểu về mối liên hệ giữa sự thay đổi nội năng của một khối khí xác định và nhiệt độ của nó. Họ đã thực hiện các nội dung sau: (I) Chuẩn bị các dụng cụ: Xilanh có pit-tông và cảm biến nhiệt độ (hình vẽ); (II) Họ cho rằng khi làm thay đổi nội năng của khối khí trong xilanh bằng cách tăng, giảm thể tích thì nhiệt độ của khối khí thay đổi; (III) Họ đã làm thí nghiệm nén khối khí trong xilanh và thu được kết quả là nhiệt độ khối khí tăng lên; (IV) Họ kết luận rằng thí nghiệm này đã chứng minh được nội dung ở (II).
+Hình: de/hinh/thaythanh-b03-h2.png
+a) Nội dung (I) thể hiện việc thực hiện một phần kế hoạch nghiên cứu. (Đ)
+b) Nội dung (II) là giả thuyết của nhóm học sinh. (Đ)
+c) Nội dung (III) là đủ để đưa ra kết luận (IV). (S)
+d) Trong thí nghiệm ở nội dung (III), nội năng của khối khí tăng lên là do khối khí đã nhận công. (Đ)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Sai: Phải có thí nghiệm tăng thể tích nữa mới kết luận được.
+d) Đúng: 
+
+Câu 2. Thí nghiệm sau đây cho thấy mối liên hệ giữa nội năng của vật với năng lượng của các phân tử khí.
+Chuẩn bị:
++ Ống nghiệm (1).
++ Nút bấc có kích thước vừa khít miệng ống nghiệm (2).
++ Đèn cồn (3).
++ Giá đỡ thí nghiệm (4).
+Tiến hành:
++ Bố trí thí nghiệm như Hình.
++ Dùng đèn cồn đun nóng ống nghiệm.
+Hình: de/hinh/thaythanh-b03-h3.png
+a) Khi đun nóng thì động năng trung bình của các phân tử khí trong ống nghiệm tăng. (Đ)
+b) Nội năng của không khí trong ống nghiệm tăng do thế năng phân tử khí tăng. (S)
+c) Khi đun nóng ống nghiệm tới một lúc nào đó thì thấy nút bấc bật ra. Nút bị bật ra chứng tỏ lực do các phân tử chuyển động tác dụng lên nút đã tăng lên. (Đ)
+d) Nếu thay nút bấc bằng một nút cao su được ấn quá chặt vào miệng ống nghiệm, tiến trình thí nghiệm có thể gặp rủi ro mất an toàn do áp suất khí tăng quá cao làm vỡ ống thủy tinh trước khi nút bị bật ra. (Đ)
+Lời giải: a) Đúng: Nhiệt độ tăng ⇒ động năng trung bình của các phân tử khí trong ống nghiệm tăng
+b) Sai: Nội năng của không khí trong ống nghiệm tăng do động năng của các phân tử khí trong ống nghiệm tăng. Còn thể tích không đổi ⇒ thế năng phân tử không thay đổi
+c) Đúng: Nhiệt độ tăng ⇒ áp suất tăng ⇒ $F = pS$ tăng
+d) Đúng: .
+
+Câu 3. Thí nghiệm sau đây khi một lượng khí trong xilanh nhận được năng lượng nhiệt thì nội năng của lượng khí đó thay đổi.
+Dụng cụ
++ Xilanh có pit-tông (1).
++ Cốc để đựng nước (2).
++ Cảm biến nhiệt độ (3).
++ Giá đỡ (4).
+Tiến hành
++ Lắp đặt các dụng cụ như Hình 2.3.
++ Giữ một lượng khí trong xilanh.
++ Đọc số chỉ của cảm biến nhiệt độ.
++ Đổ nước nóng vào cốc sao cho nước nóng tiếp xúc với phần xilanh có chứa khí. Giữ pit-tông cố định trong suốt quá trình thí nghiệm.
++ Khi nhiệt độ ổn định và không tăng nữa, đọc số chỉ của cảm biến nhiệt độ.
+Kết quả
+Hình: de/hinh/thaythanh-b03-h4.png
+a) Quá trình làm thay đổi nội năng như trên không có sự thực hiện công, chỉ có sự truyền năng lượng nhiệt và thường được gọi tắt là sự truyền nhiệt. (Đ)
+b) Yêu cầu "giữ pit-tông cố định trong suốt quá trình thí nghiệm" nhằm mục đích cô lập và loại bỏ yếu tố biến thiên nội năng do thực hiện công (Đ)
+c) Gọi $Q$ là nhiệt lượng mà khối khí nhận được từ nước nóng, theo nguyên lí I nhiệt động lực học, độ biến thiên nội năng của khối khí được tính bằng công thức $\Delta U = Q$. (Đ)
+d) Để đảm bảo tính chính xác khi đo nhiệt độ của khối khí, học sinh cần đọc số chỉ của cảm biến ngay lập tức ngay sau khi vừa đổ nước nóng vào cốc. (S)
+Lời giải: a) Đúng: 
+b) Đúng: . Đây là phương pháp kiểm soát biến số trong thực nghiệm, cố định thể tích để chỉ khảo sát sự phụ thuộc của nội năng vào nhiệt độ thông qua sự truyền nhiệt.
+c) Đúng: . Công thức tổng quát là $\Delta U = Q + A$. Vì thể tích khí không đổi nên $A = 0$, suy ra $\Delta U = Q$.
+d) Sai: . Theo tiến trình thí nghiệm: "Khi nhiệt độ ổn định và không tăng nữa, đọc số chỉ của cảm biến nhiệt độ". Việc đọc ngay lập tức khi hệ chưa đạt cân bằng nhiệt sẽ dẫn đến sai số lớn.
+
+Câu 4. Định luật I của nhiệt động lực học được hình thành từ những thí nghiệm mà nhà vật lí người Anh Joule đã tiến hành trong những năm từ 1844 đến 1854. Một trong những thí nghiệm này được mô tả ở hình bên, các quả nặng chuyển động dưới tác dụng của trọng lực làm cho các cánh quạt quay quanh trục. Cánh quạt quay đã khuấy động khối nước trong bình, làm nội năng của khối nước tăng lên, điểu này được xác nhận thông qua sự tăng nhiệt độ của nhiệt kế.
+Hình: de/hinh/thaythanh-b03-h5.png
+a) Thí nghiệm của Joule mô tả ở hình bên nhằm chứng minh rằng khi truyền nhiệt cho khối nước thì nhiệt độ của nước sẽ tăng lên. (S)
+b) Thí nghiệm của Joule có sự chuyển hóa năng lượng từ cơ năng sang nội năng của khối nước. (Đ)
+c) Lực cản (lực ma sát) của nước tác dụng lên cánh quạt đóng vai trò quan trọng trong việc chuyển hóa cơ năng của cánh quạt thành nội năng của nước. (Đ)
+d) Để giảm thiểu sai số hệ thống khi xác định mối quan hệ giữa công và biến thiên nội năng trong thí nghiệm này, bình chứa nước cần phải được bọc bằng vật liệu cách nhiệt tốt với môi trường. (Đ)
+Lời giải: a) Sai: Thực hiện công chứ không phải truyền nhiệt.
+b) Đúng: 
+c) Đúng: Nhờ có lực cản của chất lỏng, công cơ học của hệ mới bị tiêu hao và biến đổi thành năng lượng nhiệt (nội năng) làm nóng khối nước.
+d) Đúng: Bọc cách nhiệt để tránh thất thoát nhiệt ra môi trường, đảm bảo toàn bộ công thực hiện chỉ làm tăng nội năng của khối nước trong bình ($\Delta U = A$)
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một bao cát có khối lượng $1\text{ kg}$ trượt đều xuống hết một tấm ván dài $10\text{ m}$ nghiêng một góc $30^{\circ}$ so với phương ngang. Biết toàn bộ công của lực ma sát đều chuyển hóa thành nhiệt làm nóng bao cát và tấm ván. Lấy $g = 10\text{ m/s}^{2}$, độ tăng nội năng của hệ bao cát và tấm ván bằng bao nhiêu J?
+Đáp án: 50
+Lời giải: Trả lời ngắn: 50
+Hình: de/hinh/thaythanh-b03-h6.png
+Hình: de/hinh/thaythanh-b03-h7.png
+
+Câu 2. Một xi lanh chứa khí nhận nhiệt từ một bếp điện có công suất không đổi $150\text{ W}$ trong $2\text{ phút}$. Khí giãn nở đẩy pit-tông sinh công $6\text{ kJ}$. Hiệu suất chuyển hóa điện năng tiêu thụ của bếp thành công cơ học có ích của khối khí là bao nhiêu % (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 33
+Lời giải: Trả lời ngắn: 33
+Hình: de/hinh/thaythanh-b03-h8.png
+Hình: de/hinh/thaythanh-b03-h9.png
+
+Câu 3. Một máy nén khí sử dụng $2000\text{ J}$ điện năng để nén một lượng khí vào bình tích áp. Công cơ học trực tiếp thực hiện để nén lượng khí này là $1600\text{ J}$. Trong quá trình nén, khối khí tỏa ra môi trường nhiệt lượng $400\text{ J}$. Hiệu suất của máy nén khí trong việc chuyển hóa điện năng thành nội năng dự trữ của khối khí trong bình là bao nhiêu %?
+Đáp án: 60
+Lời giải: Trả lời ngắn: 60
+Hình: de/hinh/thaythanh-b03-h10.png
+Hình: de/hinh/thaythanh-b03-h11.png
+
+Câu 4. Dùng một bếp điện có công suất $800\text{ W}$, hiệu suất truyền nhiệt là $80\%$ để đun một lượng khí trong khoảng thời gian $5\text{ phút}$. Khí này giãn nở thực hiện một công bằng $120\text{ kJ}$. Giả sử hệ không truyền nhiệt ra môi trường xung quanh bên ngoài bếp. Độ tăng nội năng của lượng khí trong quá trình trên là bao nhiêu kJ?
+Đáp án: 72
+Lời giải: Trả lời ngắn: 72
+Hình: de/hinh/thaythanh-b03-h12.png
+Hình: de/hinh/thaythanh-b03-h13.png
+Hình: de/hinh/thaythanh-b03-h14.png
+
+Câu 5. Dùng một bếp điện có công suất $1000\text{ W}$ và hiệu suất $80\%$ để đun một lượng nước chứa trong bình kín có pit-tông. Sau $2$ phút đun, hơi nước nở ra đẩy pit-tông thực hiện một công $30\text{ kJ}$, đồng thời bình tỏa ra môi trường một nhiệt lượng là $15\text{ kJ}$. Độ biến thiên nội năng của hệ gồm bình và nước trong thời gian trên là bao nhiêu kJ?
+Đáp án: 51
+Lời giải: Trả lời ngắn: 51
+Hình: de/hinh/thaythanh-b03-h15.png
+Hình: de/hinh/thaythanh-b03-h16.png
+
+Câu 6. Một viên đạn có khối lượng $40\text{ g}$ bay xuyên qua một tấm gỗ, tốc độ giảm từ $200\text{ m/s}$ xuống $100\text{ m/s}$ (bỏ qua hao phí nhiệt ra môi trường). Nếu nội năng của viên đạn tăng thêm $250\text{ J}$ thì nội năng của tấm gỗ tăng thêm bao nhiêu J?
+Đáp án: 350
+Lời giải: Trả lời ngắn: 350
+Hình: de/hinh/thaythanh-b03-h17.png
+Hình: de/hinh/thaythanh-b03-h18.png

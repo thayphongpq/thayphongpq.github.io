@@ -1,0 +1,241 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B07
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị của nhiệt độ trong hệ SI là
+A. $\ ^{\circ}F$.
+B. °C.
+*C. K.
+D. A.
+Lời giải: **Chọn C**
+
+Câu 2. Sự nóng chảy là quá trình chuyển từ thể
+A. lỏng sang rắn.
+*B. rắn sang lỏng.
+C. khí sang lỏng.
+D. lỏng sang khí.
+Lời giải: **Chọn B**
+
+Câu 3. Hai vật cho tiếp xúc sẽ không có sự truyền nhiệt nếu chúng có cùng
+A. nội năng.
+B. thể tích.
+C. nhiệt dung riêng.
+*D. nhiệt độ.
+Lời giải: **Chọn D**
+
+Câu 4. Thiết bị nào sau đây không được sử dụng để đo nhiệt dung riêng của nước
+Hình: de/hinh/thaythanh-b07-h1.png
+Hình: de/hinh/thaythanh-b07-h2.png
+Hình: de/hinh/thaythanh-b07-h3.png
+Hình: de/hinh/thaythanh-b07-h4.jpeg
+A. Nhiệt lượng kế.
+B. Nhiệt kế.
+C. Cân điện tử.
+*D. Biến trở.
+Lời giải: **Chọn D**
+
+Câu 5. Ở độ không tuyệt đối, một vật có
+*A. nội năng là tối thiểu.
+B. động năng chuyển động phân tử đạt cực đại.
+C. thế năng tương tác phân tử đạt cực đại.
+D. nội năng đạt cực đại.
+Lời giải: **Chọn A**
+
+Câu 6. Chuyển động Brown của các hạt phấn hoa trong chất lỏng chứng tỏ
+A. có lực hút giữa các phân tử chất lỏng.
+B. có lực đẩy giữa các phân tử chất lỏng.
+C. các hạt phấn hoa chuyển động nhiệt.
+*D. các phân tử chất lỏng chuyển động nhiệt.
+Lời giải: **Chọn D**
+
+Câu 7. Chuyển động Brown có thể quan sát được trong các môi trường nào sau đây?
+A. Chất rắn và chất lỏng.
+B. Chất rắn và chất khí.
+*C. Chất lỏng và chất khí.
+D. Chân không và chất rắn.
+Lời giải: **Chọn C**
+
+Câu 8. Với cùng một chất, quá trình chuyển thể nào sẽ làm tăng độ lớn lực liên kết trung bình giữa các phân tử nhiều nhất?
+A. Nóng chảy.
+B. Đông đặc.
+C. Hoá hơi.
+*D. Ngưng kết.
+Lời giải: Lực liên kết trung bình giữa các phân tử chất nhỏ nhất khi ở thể khí, và lớn nhất khi ở thể rắn. Do đó quá trình chuyển từ thể khí sang rắn sẽ làm tăng lực tương tác nhiều nhất, quá trình này là quá trình ngưng kết. **Chọn D**
+
+Câu 9. Một chiếc cốc đựng đồ uống đá vào một ngày ấm áp và ẩm ướt. Nước bắt đầu hình thành bên ngoài cốc (hình bên). Tên của hiệu ứng tạo ra nước là gì?
+Hình: de/hinh/thaythanh-b07-h6.png
+*A. Sự ngưng tụ.
+B. Sự dẫn nhiệt.
+C. Sự đối lưu.
+D. Sự bay hơi.
+Lời giải: Hơi nước trong không khí ngưng tụ thành nước. **Chọn A**
+
+Câu 10. Gọi $Q$ là nhiệt lượng cần truyền cho một tảng nước đá khối lượng $m$ để làm nó nóng chảy hoàn toàn từ nhiệt độ $- t^{\circ}C$ (với $t > 0$) dưới áp suất tiêu chuẩn. Cho biết nước đá có nhiệt nóng chảy riêng là $\lambda$ và nhiệt dung riêng là $c$. Giá trị của Q là
+A. $m(ct - \lambda)$.
+*B. $m(ct + \lambda)$.
+C. $m(\lambda t - c)$.
+D. $m(\lambda t + c)$.
+Lời giải: Để nhiệt độ nước đá tăng lên đến $0^{\circ}C$, cần truyền: $Q_{1} = mc\Delta T = mc.(0 - ( - t)) = mct$
+Để làm nóng chảy toàn bộ nước đá ở $0^{\circ}C$, cần truyền: $Q_{2} = m\lambda$
+Tổng nhiệt lượng cần nhận vào là: $Q = Q_{1} + Q_{2} = mct + m\lambda = m(ct + \lambda)$. **Chọn B**
+
+Câu 11. Tính chất nào sau đây không phải là tính chất của chất ở thể khí?
+A. Không có hình dạng xác định.
+*B. Các phân tử dao động quanh vị trí cân bằng xác định.
+C. Có thể nén được dễ dàng.
+D. Có lực liên kết phân tử trung bình nhỏ hơn so với khi ở thể rắn và thể lỏng.
+Lời giải: Các phân tử chất ở thể khí chuyển động hỗn loạn không ngừng. **Chọn B**
+
+Câu 12. Phát biểu nào sau đây về chuyển động phân tử ở các thể khác nhau là đúng?
+A. Các phân tử chất rắn dao động xung quanh các vị trí cân bằng không cố định.
+B. Các phân tử chất lỏng dao động xung quanh các vị trí cân bằng cố định.
+*C. Các phân tử chất khí chuyển động hỗn loạn không ngừng.
+D. Các phân tử chất rắn, chất lỏng và chất khí đều chuyển động hỗn loạn như nhau.
+Lời giải: **Chọn C**
+
+Câu 13. Nhiệt hóa hơi riêng của nước dưới áp suất tiêu chuẩn là $2,{26.10}^{6}\text{ }J/kg$. Điều có có nghĩa là
+A. mỗi kilôgam nước sẽ tỏa ra nhiệt lượng $2,{26.10}^{6}\text{ }J$ khi hóa hơi hoàn toàn ở nhiệt độ sôi.
+*B. mỗi kilôgam nước cần thu nhiệt lượng $2,{26.10}^{6}\text{ }J$ để hóa hơi hoàn toàn ở nhiệt sôi.
+C. mỗi kilôgam nước sẽ tỏa ra nhiệt lượng $2,{26.10}^{6}\text{ }J$ khi hóa hơi hoàn toàn ở nhiệt độ bất kỳ.
+D. mỗi kilôgam nước cần thu nhiệt lượng $2,{26.10}^{6}\text{ }J$ để hóa hơi hoàn toàn ở nhiệt độ bất kỳ.
+Lời giải: **Chọn B**
+
+Câu 14. Kết luận nào sau đây là đúng về quá trình vật rắn tinh thể nóng chảy?
+A. Quá trình này vật tỏa nhiệt lượng và nội năng giảm.
+B. Quá trình này vật tỏa nhiệt lượng và nội năng không đổi.
+*C. Quá trình này vật thu nhiệt lượng và nội năng tăng.
+D. Quá trình này vật thu nhiệt lượng và nội năng không đổi.
+Lời giải: **Chọn C**
+
+Câu 15. Về cấu trúc vi mô của chất lỏng, phát biểu nào sau đây là đúng?
+*A. Các phân tử chất lỏng dao động nhưng không có vị trí cân bằng xác định.
+B. Khoảng cách giữa các phân tử chất lỏng rất lớn và lực tương tác giữa chúng rất yếu.
+C. Các phân tử chất lỏng sắp xếp có trật tự tạo thành mạng tinh thể.
+D. Các phân tử chất lỏng chuyển động hỗn loạn về mọi phía, chiếm không gian bình chứa.
+Lời giải: **Chọn A**
+
+Câu 16. Khi nước đá ở 0°C tan thành nước ở 0°C thì
+A. động năng trung bình của các phân tử tăng nhưng thế năng của các phân tử không đổi.
+*B. động năng trung bình của các phân tử không đổi và thế năng của các phân tử tăng lên.
+C. cả động năng trung bình và thế năng của các phân tử đều tăng.
+D. cả động năng trung bình và thế năng của các phân tử giảm đi.
+Lời giải: **Chọn B**
+
+Câu 17. Hình bên là một bảng thông tin dự báo thời tiết. Nhiệt độ trong bảng này tính theo thang nhiệt độ
+Hình: de/hinh/thaythanh-b07-h7.jpeg
+A. Rankine.
+*B. Celsius.
+C. Kelvin.
+D. Fahrenheit.
+Lời giải: **Chọn B**
+
+Câu 18. Bảng bên dưới là nhiệt nóng chảy riêng của một số chất
+|                                | Đồng             | Bạc               | Nhôm              | Chì               |
+| Nhiệt nóng chảy riêng $(J/kg)$ | $$1,{8.10}^{5}$$ | $$0,{88.10}^{5}$$ | $$3,{97.10}^{5}$$ | $$0,{25.10}^{5}$$ |
+Gọi $Q_{1},Q_{2},Q_{3}$ và $Q_{4}$ lần lượt là nhiệt lượng cần cung cấp để nóng chảy đồng, bạc, nhôm và chì ở nhiệt độ nóng chảy với cùng một khối lượng. Kết luận nào sau đây là đúng?
+A. $Q_{1} > Q_{2} > Q_{3} > Q_{4}$.
+B. $Q_{4} > Q_{3} > Q_{2} > Q_{1}$.
+*C. $Q_{3} > Q_{1} > Q_{2} > Q_{4}$.
+D. $Q_{1} > Q_{3} > Q_{2} > Q_{4}$.
+Lời giải: . **Chọn C**
+Hình: de/hinh/thaythanh-b07-h12.png
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh thực hiện "thí nghiệm khảo sát mối liên hệ giữa nội năng với năng lượng của các phân tử chất khí". Nhóm đã chuẩn bị các dụng cụ: Ông nghiệm chịu nhiệt (1) chứa nước, nút bấc mềm có kích thước vừa khít với miệng ống nghiệm (2), đèn cồn (3), giá đỡ thí nghiệm (4) và các điều kiện cần thiết khác để làm thí nghiệm. Bố trí thí nghiệm như hình bên, sau đó dùng đèn cồn hơ nóng ống nghiệm làm nước nóng lên đến nhiệt độ sôi, học sinh quan sát thấy nước bắt đầu hóa hơi. Sau một thời gian, hơi nước đẩy nút bật ra và một lớp nước trắng do các hạt nước rất nhỏ được tạo thành.
+Hình: de/hinh/thaythanh-b07-h8.png
+a) Khi nút bấc chưa bật ra, áp suất trong ống nghiệm tăng lên. (Đ)
+b) Một phần nội năng của khối hơi nước chuyển hóa thành nhiệt năng làm nút bậc bật ra. (S)
+c) Sự hình thành một lớp nước trắng chứng tỏ rằng hơi nước có nội năng giảm đi. (Đ)
+d) Trong giai đoạn nước sôi, học sinh rút ra được mối liên hệ giữa nội năng của cả khối khí và động năng của các phân tử khí (S)
+Lời giải: a) Đúng: Nhiệt độ tăng làm áp suất tăng
+b) Sai: Chuyển hóa thành cơ năng (công đẩy nút)
+c) Đúng: Ngưng tụ thì nội năng giảm
+d) Sai: Không rút ra được mối liên hệ
+
+Câu 2. Để tiến hành thí nghiệm về sự thay đổi nội năng. Nhóm học sinh sử dụng hai thí nghiệm như hình vẽ (a) và (b). Cả hai thí nghiệm đều sử dụng xylanh, pittong, cảm biến nhiệt độ và giá đỡ. Các thí nghiệm lần lượt được tiến hành như sau:
+Thí nghiệm 1 mô tả hình (a): Nén khí bằng cách đẩy mạnh pittong làm nhiệt độ tăng từ 22,2°C lên 22,8°C
+Thí nghiệm 2 mô tả hình (b): Giữ pittong cố định, đổ nước nóng tiếp xúc với xilanh làm nhiệt độ tăng từ 22,5°C lên 24,6°C
+Hình: de/hinh/thaythanh-b07-h9.png
+a) Thí nghiệm 1, nội năng của khí trong xilanh tăng do truyền nhiệt từ môi trường ngoài vào xylanh. (S)
+b) Thí nghiệm 2, do giữ pittong cố định nên khí không thực hiện công. (Đ)
+c) Trong cả hai thí nghiệm, nội năng của khí trong xilanh đều tăng. (Đ)
+d) Hai thí nghiệm trên cho thấy rằng nội năng của khí có thể thay đổi do thực hiện công hoặc truyền nhiệt. (Đ)
+Lời giải: a) Sai: Thí nghiệm 1 vì đẩy mạnh pittong nên khí nhận công, còn nhiệt trao đổi với môi trường là không đáng kể
+b) Đúng: Thể tích không đổi ⇒ khí không thực hiện công.
+c) Đúng: Thí nghiệm 1 khí nhận công ⇒ nội năng tăng
+Thí nghiệm 2 khí nhận nhiệt ⇒ nội năng tăng
+d) Đúng: 
+
+Câu 3. Sau khi xác định được nhiệt dung riêng của nước và nhiệt độ nóng chảy của nước đá, một học sinh thực hiện thí nghiệm đo nhiệt nóng chảy riêng của nước bằng phương pháp trao đổi nhiệt giữa nước và nước đá.
+Học sinh thực hiện thí nghiệm theo các bước sau: (I) Lấy một lượng nước có khối lượng $m_{1}$ cho vào bình nhiệt lượng kế (nước cân bằng nhiệt với nhiệt lượng kế) thì đo được nhiệt độ nước là $T_{1}$; (II) Lấy một lượng nước đá có khối lượng $m_{2}$ ở nhiệt độ 0 °C thả vào bình nhiệt lượng kế trên; (III) Chờ cho hệ cân bằng nhiệt thì đo được nhiệt độ trong bình là $T_{2}$, với $T_{2} > 0^{\circ}C$.
+Cho nhiệt dung riêng của nước là $c_{n}$ và nhiệt độ nóng chảy của nước đá là $0\ ^{\circ}C.$ Giả sử nhiệt lượng trao đổi với thành bình nhiệt lượng kế và với môi trường bên ngoài là không đáng kể.
+Hình: de/hinh/thaythanh-b07-h10.png
+a) Nhiệt lượng mà nước tỏa ra trong quá trình trao đổi nhiệt là $m_{1}c_{n}\left( T_{1} - T_{2} \right)$. (Đ)
+b) Nhiệt lượng mà nước đá nhận vào trong quá trình trao đổi nhiệt lớn hơn $m_{2}c_{n}T_{2}$. (Đ)
+c) Nhiệt nóng chảy riêng của nước đá đo được (gián tiếp) là $\frac{m_{1}c_{n}\left( T_{1} - T_{2} \right)}{m_{2}}$. (S)
+d) Trong thực tế, phần nhiệt truyền từ thành bình nhiệt lượng kế sang nước đá là đáng kể. Nhiệt nóng chảy riêng của nước đá đo được theo phương án trên sẽ cho giá trị lớn hơn nhiệt nóng chảy riêng thực tế của nước đá. (S)
+Lời giải: a) Đúng: Nhiệt lượng mà nước lỏng tỏa ra khi giảm nhiệt độ xuống nhiệt độ cân bằng là:
+$$Q_{\text{nư}\text{ớ}\text{c t}\text{ỏ}\text{a~}} = m_{1}c_{n}\Delta T = m_{1}c_{n}\left( T_{1} - T_{2} \right)$$
+b) Đúng: . Gọi $\lambda$ là nhiệt nóng chảy riêng của nước đá. Nhiệt lượng mà nước đá nhận vào để nóng chảy hoàn toàn và tăng nhiệt độ đến nhiệt độ cân bằng là: $Q_{đá\ thu} = m_{2}\lambda + m_{2}c_{n}T_{2}$
+Như vậy nhiệt lượng mà nước đá nhận vào trong quá trình trao đổi nhiệt lớn hơn $m_{2}c_{n}T_{2}$ do nước đá còn nhận vào phần nhiệt lượng $m_{2}\lambda$ trong quá trình nóng chảy.
+c) Sai: Theo phương trình cân bằng nhiệt, ta có:
+$$Q_{\text{nư}\text{ớ}\text{c t}\text{ỏ}\text{a~}} = Q_{\text{đá thu~}} \rightarrow m_{1}c_{n}\left( T_{1} - T_{2} \right) = m_{2}\lambda + m_{2}c_{n}T_{2}$$
+Từ đó ta tìm được nhiệt nóng chảy riêng là:
+$$\lambda = \frac{m_{1}c_{n}\left( T_{1} - T_{2} \right) - m_{2}c_{n}T_{2}}{{\text{ }m}_{2}} = \frac{\left\lbrack m_{1}T_{1} - \left( m_{1} + m_{2} \right)T_{2} \right\rbrack c_{n}}{{\text{ }m}_{2}}$$
+d) Sai: Gọi $\lambda_{tt}$ là nhiệt nóng chảy riêng của nước đá trong thực tế khi có tính đến sự truyền nhiệt từ thành bình NLK sang nước đá. Phương trình cân bằng nhiệt lúc này là:
+$Q_{\text{đá thu~}} = Q_{\text{nư}\text{ớ}\text{c t}\text{ỏ}\text{a~}} + Q_{NLK} \rightarrow m_{1}c_{n}\left( T_{1} - T_{2} \right) + Q_{NLK} = m_{2}\lambda_{tt} + m_{2}c_{n}T_{2}$
+⇒ $\lambda_{tt} = \frac{\left\lbrack m_{1}T_{1} - \left( m_{1} + m_{2} \right)T_{2} \right\rbrack c_{n} + Q_{NLK}}{m_{2}}$
+Như vậy ta thấy nhiệt nóng chảy riêng thực tế $\lambda_{tt}$ có giá trị lớn hơn nhiệt nóng chảy riêng $\lambda$ đo được theo phương án thí nghiệm trên.
+
+Câu 4. Khi đun một ấm nước, lúc nước đang sôi, dù tiếp tục được cung cấp nhiệt lượng thì nhiệt độ vẫn ở 100°C cho đến khi cạn nước. Biết rằng nắp ấm đun được mở trong suốt quá trình nước sôi.
+a) Việc đun nước với công suất cấp nhiệt lớn hơn sẽ làm cho nhiệt độ sôi của nước cao hơn $100^{\circ}C.$ (S)
+b) Nhiệt lượng cung cấp cho nước đang sôi làm tăng khoảng cách trung bình giữa các phân tử nước. (Đ)
+c) Động năng trung bình và thế năng tương tác trung bình của phân tử cùng tăng. (S)
+d) Do lượng nước bị hóa hơi sinh công nên nội năng của khối nước giảm. (S)
+Lời giải: a) Sai: Do mở nắp nên áp suất tác dụng lên bề mặt khối nước luôn không đổi và bằng áp suất khí quyển, do đó nhiệt độ sôi của nước vẫn giữ nguyên $100^{\circ}C$ dù cho có tăng công suất đun.
+b) Đúng: Trong quá trình sôi, nhiệt lượng khối nước nhận vào dùng để phá vỡ liên kết giữa các phân tử, từ đó làm tăng khoảng cách trung bình giữa các phân tử nước.
+c) Sai: Khoảng cách trung bình giữa các phân tử tăng lên do thế năng tương tác trung bình của các phân tử tăng. Tuy nhiên, động năng trung bình của các phân tử không thay đổi, biểu hiện là nhiệt độ khối nước không thay đổi trong quá trình sôi.
+d) Sai: Lượng nước bị hóa hơi sinh công không phải lí do vì khối nước vẫn nhận nhiệt
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Sử dụng thông tin sau cho câu 1 và câu 2: Đưa một khối sắt có khối lượng 14 kg và nhiệt độ 25 °C vào trong một lò nung điện có công suất 10 kW và nung đến khi khối sắt nóng chảy hoàn toàn. Cho nhiệt độ nóng chảy của sắt là $1535^{\circ}C$; nhiệt dung riêng và nhiệt nóng chảy riêng của sắt lần lượt là $440\text{ }J/(kg.K)$ và $2,{77.10}^{5}\text{ }J/kg$. Biết rằng 90% điện năng tiêu thụ của lò nung chuyển thành nhiệt năng của khối sắt.
+Nhiệt lượng mà khối sắt đã nhận vào bằng bao nhiêu mêgajun (MJ, làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 13,2
+Lời giải: Nhiệt lượng khối sắt cần nhận vào để nóng chảy hoàn toàn là:
+$Q = mc\mathrm{\Delta}t + m\lambda = 14.440.(1535 - 25) + 14.2,77.10^{5} = 13179600\text{ }J \approx 13,2MJ$
+Trả lời ngắn: 13,2
+
+Câu 2. Sử dụng thông tin sau cho câu 1 và câu 2: Đưa một khối sắt có khối lượng 14 kg và nhiệt độ 25 °C vào trong một lò nung điện có công suất 10 kW và nung đến khi khối sắt nóng chảy hoàn toàn. Cho nhiệt độ nóng chảy của sắt là $1535^{\circ}C$; nhiệt dung riêng và nhiệt nóng chảy riêng của sắt lần lượt là $440\text{ }J/(kg.K)$ và $2,{77.10}^{5}\text{ }J/kg$. Biết rằng 90% điện năng tiêu thụ của lò nung chuyển thành nhiệt năng của khối sắt.
+Thời gian sử dụng lò nung tối thiểu bằng bao nhiêu phút (làm tròn kết quả đến chữ số hàng mười)?
+Đáp án: 24,4
+Lời giải: Điện năng tiêu thụ của lò nung: $A = \frac{Q_{\text{thu~}}}{H} = \frac{13179600}{0,9} = 14644000$ J
+Thời gian tối thiểu cần nung là: $t = \frac{Q_{\text{thu~}}}{P.H} = \frac{14644000}{{10.10}^{3}} = 1464,4\text{ }s \approx 24,4$ phút
+Trả lời ngắn: 24,4
+Hình: de/hinh/thaythanh-b07-h11.jpeg
+
+Câu 3. Sử dụng thông tin sau cho câu 3 và câu 4: Một hệ làm nóng nước bằng năng lượng mặt trời có hiệu suất chuyển đổi 22%, cường độ bức xạ mặt trời lên bộ thu nhiệt là $980\text{ }W/m^{2}$, diện tích bộ thu là 20 $m^{2}$.
+Công suất bức xạ chiếu lên bộ thu nhiệt là bao nhiêu kW?
+Đáp án: 19,6
+Lời giải: Trả lời ngắn: 19,6
+Hình: de/hinh/thaythanh-b07-h13.png
+
+Câu 4. Sử dụng thông tin sau cho câu 3 và câu 4: Một hệ làm nóng nước bằng năng lượng mặt trời có hiệu suất chuyển đổi 22%, cường độ bức xạ mặt trời lên bộ thu nhiệt là $980\text{ }W/m^{2}$, diện tích bộ thu là 20 $m^{2}$.
+Cho nhiệt dung riêng của nước là 4180 J/kg.K, khối lượng riêng của nước là $1000\text{ }kg/m^{3}$. Nếu hệ thống đó làm nóng 40 lít nước thì trong khoảng thời gian 30 phút, nhiệt độ của nước tăng thêm bao nhiêu °C (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 46,4
+Lời giải: Trả lời ngắn: 46,4
+Hình: de/hinh/thaythanh-b07-h14.png
+Hình: de/hinh/thaythanh-b07-h15.png
+Hình: de/hinh/thaythanh-b07-h16.png
+
+Câu 5. Một bếp xăng có hiệu suất 30% khi sử dụng để đun nước. Biết năng suất tỏa nhiệt của xăng là 46 kJ/g; nước có nhiệt dung riêng là 4,2 J/(g.K) và nhiệt hóa hơi riêng là 2256 J/g. Để đun sôi 1 kg nước từ 20 °C đến 100 °C và hóa hơi 0,25 kg nước ở nhiệt độ sôi thì phải đốt bao nhiêu gam xăng (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 65,2
+Lời giải: Trả lời ngắn: 65,2
+Hình: de/hinh/thaythanh-b07-h17.png
+Hình: de/hinh/thaythanh-b07-h18.png
+
+Câu 6. Trong trận mưa đá, một viên nước đá ở 0°C rơi trong không khí xuống mặt đất từ trạng thái nghỉ. Trong quá trình rơi, viên nước đá tan chảy 1,0% khối lượng để chuyển thành nước ở 0°C do lực cản của không khí. Biết nhiệt nóng chảy riêng của nước đá là 334 kJ/kg, gia tốc trọng trường $g = 9,8$ m/s². Nếu viên nước đá rơi chạm đất có tốc độ là 320 m/s thì viên nước đá rơi ở độ cao bao nhiêu km (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 6
+Lời giải: thay số được
+Trả lời ngắn: 6
+Hình: de/hinh/thaythanh-b07-h19.png
+Hình: de/hinh/thaythanh-b07-h20.png

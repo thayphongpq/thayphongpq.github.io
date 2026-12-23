@@ -1,0 +1,207 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B08
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị đo áp suất là
+*A. Pa.
+B. N / m.
+C. kg.m.
+*A. m.
+Lời giải: **Chọn A**
+
+Câu 2. Phân tử khí lí tưởng có
+A. động năng bằng 0.
+B. động lượng bằng 0.
+*C. thế năng bằng 0.
+D. khối lượng bằng 0.
+Lời giải: **Chọn C**
+
+Câu 3. Cho số Avogadro là N$_{A}$. Một khối khí có số mol là n thì số phân tử có trong khối khí là
+*A. nN$_{A}$
+B. n/N$_{A}$
+C. N$_{A}$/n.
+D. n$^{2}$N$_{A}$
+Lời giải: Số phân tử: nN$_{A}$. **Chọn A**
+
+Câu 4. Đối với khí lí tưởng, ta có thể bỏ qua đại lượng nào sau đây?
+A. Khối lượng của phân tử khí.
+B. Tốc độ chuyển động của phân tử khí.
+C. Động lượng của phân tử khí.
+*D. Kích thước của phân tử khí.
+Lời giải: **Chọn D**
+
+Câu 5. Cho số Avogadro là N$_{A}$. Một khối khí tinh khiết có khối lượng m, khối lượng mol phân tử là M thì số phân tử có trong khối khí là
+A. $MN_{A}/m$
+*B. $mN_{A}/M$
+C. $mMN_{A}$
+D. $m^{2}MN_{A}$
+Lời giải: Số phân tử: $N = nN_{A} = \frac{m}{M}.N_{A}$. **Chọn B**
+
+Câu 6. Cho số Avogadro là N$_{A}$. Một khối khí tinh khiết có khối lượng mol phân tử là M thì khối lượng của một phân tử được xác định bởi biểu thức
+A. MN$_{A}$
+*B. M/N$_{A}$
+C. N$_{A}$/M.
+D. M$^{2}$N$_{A}$
+Lời giải: Do M là khối lượng của một mol phân tử nên khối lượng của 1 phân tử là: M/N$_{A}$. **Chọn B**
+
+Câu 7. Do các phân tử chất khí chuyển động hỗn loạn, không ngừng nên một lượng khí bất kì sẽ luôn chiếm...thể tích của bình kín. Hãy chọn trả lời ngắn vào chỗ trống (ba chấm)?
+A. một phần.
+B. một nửa.
+C. gần hết.
+*D. toàn bộ.
+Lời giải: **Chọn D**
+
+Câu 8. Một khối khí lí tưởng đựng trong một xi-lanh kín cách nhiệt. Đẩy pít-tông để nén khối khí trong xi-lanh, trong quá trình này,
+A. nhiệt độ khối khí không thay đổi.
+B. nội năng của khối khí giảm.
+*C. nhiệt độ khối khí tăng lên.
+D. nội năng của khối khí không thay đổi.
+Lời giải: Do xi-lanh cách nhiệt nên Q = 0, đồng thời khí được nén lại nên đang nhận công: A > 0. Theo định luật 1 của NĐLH, ta có:, tức nội năng của khối khí tăng lên. Mà với khí lí tưởng thì nội năng chỉ phụ thuộc nhiệt độ, tức nếu nội năng tăng thì nhiệt độ khối khí tăng. **Chọn C**
+
+Câu 9. Có thể dùng các định luật cơ học Newton ở lớp 10 vào việc mô tả và xác định các định luật của chất khí lí tưởng vì cơ học Newton ở lớp 10
+A. nghiên cứu về nhiệt.
+*B. là cơ học chất điểm.
+C. là cơ học vật rắn.
+D. nghiên cứu về cấu tạo chất.
+Lời giải: **Chọn B**
+
+Câu 10. Nội năng của một khối khí lí tưởng
+A. tăng khi thể tích khối khí tăng và nhiệt độ khối khí không thay đổi.
+B. tăng khi nhiệt độ khối khí giảm.
+*C. tăng khi nhiệt độ khối khí tăng.
+D. tăng khi thể tích khối khí tăng và nhiệt độ khối khí giảm.
+Lời giải: Do nội năng của khí lí tưởng chỉ phụ thuộc nhiệt độ nên nội năng tăng khi nhiệt độ tăng.
+**Chọn C**
+
+Câu 11. Khi các phân tử khí va chạm với nhau thì
+A. lực tương tác giữa các phân tử chỉ có lực đẩy.
+B. lực tương tác giữa các phân tử chỉ có lực hút.
+*C. lực đẩy mạnh hơn lực hút.
+D. lực đẩy yếu hơn lực hút.
+Lời giải: Khi các phân tử khí va chạm với nhau thì lực tương tác tổng hợp giữa hai phân tử có hướng làm các phân tử đẩy nhau, do đó lực đẩy giữa các phân tử đang lớn hơn lực hút giữa các phân tử.
+**Chọn C**
+
+Câu 12. Phát biểu nào sau đây là sai khi nói về tính chất của chất ở thể khí?
+A. Khối lượng riêng rất nhỏ so với khi ở thể lỏng và rắn.
+B. Hình dạng thay đổi theo bình chứa.
+C. Gây áp suất lên thành bình chứa theo mọi hướng.
+*D. Lực tương tác giữa các phân tử chỉ là lực đẩy.
+Lời giải: Lực tương tác giữa các phân tử gồm cả lực hút và lực đẩy. **Chọn D**
+
+Câu 13. Hai phân tử khí lí tưởng chuyển động va chạm vào nhau. Sau va chạm
+*A. hai phân tử khí này bật theo hai hướng và chuyển động thẳng đều.
+B. hai phân tử khí này dính vào nhau cùng chuyển động thẳng đều.
+C. hai phân tử khí này bị biến dạng và giảm tốc độ.
+D. hai phân tử khí này dính vào nhau và đứng yên.
+Lời giải: **Chọn A**
+
+Câu 14. Phát biểu nào sau đây là sai khi nói về tính chất của các phân tử chất khí?
+A. Các phân tử chuyển động hỗn loạn, không ngừng.
+B. Có lúc chuyển động nhanh, có lúc chuyển động chậm.
+C. Lực tương tác trung bình giữa các phân tử rất nhỏ.
+*D. Các phân tử sắp xếp một cách có trật tự.
+Lời giải: Các phân tử chuyển động hỗn loạn nên không có một cấu trúc trật tự. **Chọn D**
+
+Câu 15. Đáp án nào dưới đây không phải nội dung của mô hình động học phân tử chất khí?
+A. Chất khí được cấu tạo từ các phân tử có kích thước rất nhỏ so với khoảng cách giữa chúng.
+B. Lực liên kết giữa các phân tử ở thể khí rất yếu so với ở thể lỏng và thể rắn.
+*C. Nhiệt độ khí càng cao thì chuyển động hỗn loạn của chất khí càng yếu.
+D. Các phân tử khí chuyển động hỗn loạn, không ngừng.
+Lời giải: Nhiệt độ khí càng cao thì chuyển động hỗn loạn của chất khí càng mạnh. **Chọn C**
+
+Câu 16. Đáp án nào dưới đây không phải nội dung của mô hình động học phân tử chất khí?
+A. Các phân tử khí chuyển động hỗn loạn, không ngừng.
+B. Khí va chạm với thành bình các phân tử khí tác dụng lực, gây áp suất lên thành bình.
+*C. Các phân tử khí là rất nhẹ nên ta có thể bỏ qua khối lượng của chúng.
+D. Khí chuyển động hỗn loạn, các phân tử khí va chạm với nhau và với thành bình.
+Lời giải: Không bỏ qua khối lượng của chúng. **Chọn C**
+
+Câu 17. Quan sát các hạt khói chuyển động lơ lửng trong không khí thì
+*A. chuyển động của các hạt khói là chuyển động Brown.
+B. chuyển động của các phân tử không khí là chuyển động Brown.
+C. chuyển động chậm của các hạt khói là chuyển động Brown còn chuyển động nhanh thì không phải.
+D. chuyển động của cả các hạt khói và các phân tử khí đều là chuyển động Brown.
+Lời giải: **Chọn A**
+
+Câu 18. Một khối khí lí tưởng đựng trong một xi-lanh kín. Đẩy pít-tông để nén thật chậm khối khí sao cho nhiệt độ của khối khí không thay đổi, trong quá trình này,
+A. nội năng của khối khí tăng do khối khí nhận công.
+B. nội năng của khối khí giảm do khối khí tỏa nhiệt ra môi trường.
+*C. nội năng của khối khí không thay đổi do nhiệt độ khối khí không thay đổi.
+D. nội năng của khối khí giảm do khoảng cách trung bình giữa các phân tử khí giảm.
+Lời giải: Do nội năng của khí lí tưởng chỉ phụ thuộc vào nhiệt độ nên nếu nhiệt độ không thay đổi thì nội năng của khối khí không thay đổi. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi quan sát các hạt phấn hoa trong nước bằng kính hiển vi, Robert Brown đã ghi lại vị trí của hạt phấn hoa sau những khoảng thời gian xác định, rồi nối các điểm đó lại thì được một đường gấp khúc có hình dạng ngẫu nhiên như hình vẽ bên.
+Hình: de/hinh/thaythanh-b08-h6.png
+a) Chuyển động của các phân tử nước là chuyển động nhiệt và chuyển động của các hạt phấn hoa là chuyển động Brown. (Đ)
+b) Đường đi của hạt phấn hoa không có một trật tự xác định do các phân tử nước va đập không đều vào hạt phấn hoa theo mọi hướng. (Đ)
+c) Khi nhiệt độ nước càng cao thì các hạt phấn hoa chuyển động càng nhanh và hỗn loạn hơn. (Đ)
+d) Biết rằng chuyển động của các hạt khói trong không khí cũng tuân theo chuyển động Brown. Khi này các hạt khói đóng vai trò như các phân tử nước, còn các phân tử không khí đóng vai trò như các hạt phấn hoa. (S)
+Lời giải: a) Đúng: Chuyển động của các phân tử nước là chuyển động nhiệt, còn chuyển động của các hạt phấn hoa là chuyển động Brown.
+b) Đúng: . Đường đi của hạt phấn hoa không có một trật tự xác định do các phân tử nước va đập không đều, tức là trong cùng một khoảng thời gian, số phân tử nước va đập vào hạt phấn hoa theo hai hướng ngược nhau là khác nhau.
+c) Đúng: 
+d) Sai: Các hạt khói đóng vai trò như các hạt phấn hoa, còn các phân tử không khí đóng vai trò như các phân tử nước.
+
+Câu 2. Một chất khí có khối lượng mol là M, thể tích mol là $V_{m}$, khối lượng riêng $D$. Một phân tử chất khí có khối lượng $m_{0}$ và thể tích $V_{0}$. Gọi $N_{A}$ là hằng số Avogadro.
+a) $N_{A} = \frac{DV_{m}}{m_{0}}$. (Đ)
+b) $\ m_{0} = \frac{M}{N_{A}}$. (Đ)
+c) $V_{0} = \frac{V_{m}}{N_{A}}$. (S)
+d) $D = \frac{M}{N_{A}V_{0}}$. (S)
+Lời giải: $m_{0} = \frac{M}{N_{A}} = \frac{DV_{m}}{N_{A}}$ $\textbf{⇒}$ **a) Đúng; b) Đúng**
+$V_{0}$ là thể tích riêng của phân tử chứ không phải thể tích mà một phân tử chiếm chỗ (giữa các phân tử có khoảng cách) **⇒ c) Sai; d) Sai**
+
+Câu 3. Các tính chất đặc trưng của chất khí được giải thích dựa trên thuyết động học phân tử khí.
+a) Các phân tử chất khí dao động quanh các vị trí cân bằng xác định. (S)
+b) Các phân tử khí có tốc độ trung bình càng lớn thì nhiệt độ khối khí càng cao. (Đ)
+c) Giữa các phân tử chất khí có tồn tại cả lực đẩy và lực hút. (Đ)
+d) Các phân tử chất khí gây áp suất lên thành bình chứa do va chạm với thành bình. (Đ)
+Lời giải: a) Sai: Các phân tử khí chuyển động hỗn loạn không ngừng.
+b) Đúng: 
+c) Đúng: 
+d) Đúng: 
+
+Câu 4. Một khối khí lí tưởng đựng trong một xi-lanh kín cách nhiệt. Đẩy pít-tông để nén khối khí trong xi-lanh.
+a) Khối khí truyền nhiệt ra ngoài môi trường. (S)
+b) Nội năng của khối khí tăng lên do khối khí nhận công. (Đ)
+c) Thế năng tương tác trung bình giữa các phân tử khí giảm do khoảng cách trung bình giữa các phân tử giảm. (S)
+d) Động năng trung bình của các phân tử khí tăng lên. (Đ)
+Lời giải: a) Sai: Do xi-lanh cách nhiệt nên khối khí không truyền nhiệt ra ngoài môi trường.
+b) Đúng: Do xi-lanh cách nhiệt nên Q = 0, đồng thời khí được nén lại nên đang nhận công: A > 0. Theo định luật 1 của NĐLH, ta có tức nội năng của khối khí tăng lên.
+c) Sai: Đối với khí lí tưởng thì ta bỏ qua lực tương tác phân tử trung bình, do đó thế năng tương tác bằng không, tức không có sự thay đổi thế năng dù cho khoảng cách trung bình giữa các phân tử thay đổi.
+d) Đúng: Nội năng của khối khí tăng. Mà đối với khí lí tưởng nội năng chỉ phụ thuộc nhiệt độ, do đó nhiệt độ khối khí tăng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Thể tích của một khoang xe ô tô là $5{\text{ }m}^{3}$. Không khí có thể tích mol là 22,4 lít$/mol$. Số phân tử không khí trong khoang xe này là $x.10^{26}$. Giá trị của x là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,34
+Lời giải: $$n = \frac{V}{V_{m}} = \frac{5}{22,4.10^{- 3}} = \frac{3125}{14}mol$$
+$$N = nN_{A} = \frac{3125}{14}.6,02.10^{23} \approx 1,34.10^{26}$$
+Trả lời ngắn: 1,34
+
+Câu 2. Biết khối lượng mol của ${CO}_{2}$ là $44gam/mol$. Số phân tử ${CO}_{2}$ có trong 1,5 gam khí ${CO}_{2}$ là $x.10^{22}$. Giá trị của x bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,05
+Lời giải: $$n = \frac{m}{M} = \frac{1,5}{44}mol$$
+$$N = nN_{A} = \frac{1,5}{44}.6,02.10^{23} \approx 2,05.10^{22}$$
+Trả lời ngắn: 2,05
+
+Câu 3. Một phòng học có diện tích sàn $20{\text{ }m}^{2}$ và cao 3 m chứa không khí ở điều kiện tiêu chuẩn. Biết không khí có khối lượng mol $29\text{ }g/mol$ và thể tích mol 22,4 lít/mol. Khối lượng không khí trong phòng học là bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 77,7
+Lời giải: $$V = Sh = 20.3 = 60m^{3}$$
+$$n = \frac{V}{V_{m}} = \frac{60}{22,4.10^{- 3}} = \frac{18750}{7}mol$$
+$$m = nM = \frac{18750}{7}.29 \approx 77,7.10^{3}g = 77,7kg$$
+Trả lời ngắn: 77,7
+
+Câu 4. Một phân tử khí lý tưởng đang chuyển động qua tâm của một bình cầu có đường kính $0,12\text{ }m$. Số lần phân tử này va chạm vào thành bình chứa trong mỗi giây là 4000. Coi rằng, phân tử này chỉ va chạm với thành bình và tốc độ phân tử là không đổi sau mỗi va chạm. Tốc độ chuyển động của phân tử khí trong bình là khoảng bao nhiêu $m/s$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 480
+Lời giải: $$v = \frac{s}{t} = 4000.0,12 = 480m/s$$
+Trả lời ngắn: 480
+
+Câu 5. Cho một chậu thuỷ ngân đặt ở ngoài khí quyển. Biết áp suất khí quyển ở mặt thoáng của chậu thuỷ ngân là 1,1Bar. Hãy tính theo đơn vị mmHg áp suất của điểm A trong lòng thuỷ ngân cách mặt thoáng 20cm (lấy 1bar = 750mmHg và làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 1025
+Lời giải: $$p = p_{0} + Dgh = 1,1.750 + 200 = 1025mmHg$$
+Trả lời ngắn: 1025
+
+Câu 6. Một chậu thuỷ ngân đặt ở ngoài khí quyển. Biết áp suất khí quyển ở mặt thoáng của thuỷ ngân là $p_{0}$. Một ống nghiệm kín đầu trên có chứa lượng khí lí tưởng có áp suất bằng 1,3 Bar và mực thuỷ ngân trong ống hạ xuống thấp hơn mặt thoáng bên ngoài một đoạn bằng 22cm. Hãy tính theo đơn vị mmHg áp suất $p_{0}$ (lấy 1 Bar = 750mmHg, kết quả được làm tròn đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b08-h28.png
+Đáp án: 755
+Lời giải: $$p = p_{0} + h \Rightarrow 1,3.750 = p_{0} + 220 \Rightarrow p_{0} = 755mmHg$$
+Trả lời ngắn: 755

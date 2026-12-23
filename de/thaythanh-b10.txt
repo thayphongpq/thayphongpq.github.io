@@ -1,0 +1,232 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B10
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Quá trình biến đổi trạng thái của một khối lượng khí...(1)... khi giữ áp suất không đổi được gọi là quá trình...(2)... Điền các cụm từ thích hợp vào các chỗ trống.
+A. (1) thay đổi; (2) đẳng tích.
+B. (1) xác định; (2) đẳng tích.
+C. (1) thay đổi; (2) đẳng áp.
+*D. (1) xác định; (2) đẳng áp.
+Lời giải: **Chọn D**
+
+Câu 2. Quá trình biến đổi trạng thái của một lượng khí xác định, trong đó thể tích được giữ không thay đổi là
+*A. Quá trình đẳng tích
+B. Quá trình đẳng nhiệt
+C. Quá trình đoạn nhiệt
+D. Quá trình đẳng áp
+Lời giải: **Chọn A**
+
+Câu 3. Đối với một lượng khí lý tưởng xác định, liên hệ giữa thể tích và nhiệt độ tuyệt đối trong quá trình đẳng áp là:
+A. $pV = hằng\ số$
+B. $\frac{P}{T} = hằng\ số$
+C. $\frac{P}{V} = hằng\ số$
+*D. $\frac{V}{T} = hằng\ số$
+Lời giải: **Chọn D**
+
+Câu 4. Công thức nào sau đây không liên quan đến các đẳng quá trình?
+A. $\frac{p}{T} =$ hằng số.
+B. $p_{1}V_{1} = p_{2}V_{2}$.
+*C. $\frac{p}{V} =$ hằng số.
+D. $\frac{V}{T} =$ hằng số.
+Lời giải: **Chọn C**
+
+Câu 5. Hiện tượng quả bóng bàn bị bẹp được nhúng vào nước thì phồng lên như cũ liên quan đến đẳng quá trình nào của chất khí?
+A. Vì trong hiện tượng này, thể tích khí tăng theo nhiệt độ nên liên quan đến quá trình đẳng áp.
+B. Vì trong hiện tượng này, áp suất khí tăng theo nhiệt độ nên liên quan đến quá trình đẳng tích.
+C. Vì trong hiện tượng này có sự thay đổi thể tích và áp suất nên liên quan đến quá trình đẳng nhiệt.
+*D. Hiện tượng này không phải là một đẳng quá trình.
+Lời giải: Áp suất khí tăng lên thắng lực đàn hồi của vết bẹp và áp suất khí quyển bên ngoài để đẩy vỏ bóng bung ra. **Chọn D**
+
+Câu 6. Gọi $\rho$ là khối lượng riêng của một chất khí lí tưởng xác định trong quá trình biến đổi đẳng áp. Biểu thức nào sau đây biểu diễn đúng mối liên hệ giữa nhiệt độ tuyệt đối $T$ và khối lượng riêng $\rho$?
+*A. $\rho T =$ Const.
+B. $\rho T^{2} =$ Const.
+C. $\frac{\rho}{T} =$ Const.
+D. $\frac{T}{\rho} =$ Const.
+Lời giải: . **Chọn A**
+Hình: de/hinh/thaythanh-b10-h52.png
+
+Câu 7. Ở gần nhiệt độ ngưng tụ, chúng ta không thể coi các phân tử khí ...(1)... được nữa và chất khí...(2)... tuân theo định luật Boyle hay định luật Charles. Điền các cụm từ thích hợp vào các chỗ trống.
+A. (1) chuyển động hỗn loạn; (2) không còn.
+*B. (1) di chuyển tự do; (2) không còn.
+C. (1) di chuyển tự do; (2) vẫn còn.
+D. (1) chuyển động hỗn loạn; (2) vẫn còn.
+Lời giải: **Chọn B**
+
+Câu 8. Hình bên mô tả quá trình biến đồi trạng thái trong hệ tọa độ (trục tung thể tích của khối khí V - trục hoành nhiệt độ của khối khí T) của một lượng khí lí tưởng xác định. Đó là quá trình
+Hình: de/hinh/thaythanh-b10-h16.png
+*A. đẳng áp.
+B. đẳng nhiệt.
+C. đẳng tích.
+D. áp suất tăng đều theo thể tích.
+Lời giải: **Chọn A**
+Hình: de/hinh/thaythanh-b10-h17.png
+
+Câu 9. Sử dụng các thông tin sau cho các câu từ 9 đến 13: Một nhóm học sinh tiến hành thí nghiệm để minh họa mối liên hệ giữa nhiệt độ và thể tích của một lượng khí xác định khi giữ áp suất của khí không đổi. Bộ dụng cụ gồm: xilanh chứa khí, áp kế (có mức 0 ứng với áp suất khí quyển), cảm biến nhiệt độ, hộp chứa nước nóng, và một tay quay gắn với piston để dịch chuyển piston.
+Mục đích chính của thí nghiệm trên là để khảo sát định luật vật lí nào sau đây?
+A. Định luật Boyle.
+*B. Định luật Charles.
+C. Định luật Ohm.
+D. Định luật I Newton.
+Lời giải: Thí nghiệm khảo sát mối liên hệ giữa thể tích ($V$) và nhiệt độ ($T$) của một lượng khí xác định khi giữ áp suất không đổi (quá trình đẳng áp), đây chính là nội dung của định luật Charles. **Chọn B**
+
+Câu 10. Theo thiết kế của bộ dụng cụ, vạch số 0 trên mặt đồng hồ của áp kế có ý nghĩa gì?
+A. Áp suất của khối khí bên trong xilanh bằng 0 Pa.
+*B. Áp suất của khối khí bên trong xilanh bằng với áp suất khí quyển.
+C. Thể tích của khối khí bên trong xilanh đã đạt mức nhỏ nhất.
+D. Nhiệt độ của khối khí bên trong xilanh đang ở 0°C
+Lời giải: Đề bài nêu rõ áp kế có mức 0 ứng với áp suất khí quyển (áp kế đo áp suất tương đối / áp suất dư). Khi kim chỉ vạch số 0, áp suất khí trong xilanh bằng đúng áp suất khí quyển bên ngoài. **Chọn B**
+
+Câu 11. Để đảm bảo quá trình biến đổi của khối khí là quá trình đẳng áp (kim áp kế luôn chỉ số 0) trong giai đoạn "làm nguội tự nhiên", người làm thí nghiệm đã thực hiện thao tác nào sau đây?
+A. Kéo piston ra ngoài thật nhanh.
+B. Giữ cố định piston không cho dịch chuyển.
+C. Đổ thêm nước lạnh vào hộp chứa.
+*D. Từ từ đẩy piston vào trong.
+Lời giải: Theo phần mô tả giai đoạn làm nguội: "Trong quá trình đó, học sinh từ từ đẩy piston vào trong sao cho kim áp kế luôn giữ cố định ở vạch số 0." **Chọn D**
+
+Câu 12. Thiết bị nào trong bộ dụng cụ thí nghiệm có chức năng dùng để đo trực tiếp nhiệt độ của khối khí chứa trong xilanh?
+A. Áp kế.
+B. Tay quay.
+*C. Cảm biến nhiệt độ.
+D. Hộp chứa nước.
+Lời giải: Cảm biến nhiệt độ là thiết bị dùng để đo trực tiếp nhiệt độ của khối khí trong xilanh. **Chọn C**
+
+Câu 13. Sử dụng các thông tin sau cho các câu từ 9 đến 13: Một nhóm học sinh tiến hành thí nghiệm để minh họa mối liên hệ giữa nhiệt độ và thể tích của một lượng khí xác định khi giữ áp suất của khí không đổi. Bộ dụng cụ gồm: xilanh chứa khí, áp kế (có mức 0 ứng với áp suất khí quyển), cảm biến nhiệt độ, hộp chứa nước nóng, và một tay quay gắn với piston để dịch chuyển piston.
+Để kiểm chứng mục đích thí nghiệm, hai đại lượng vật lí nào của khối khí được học sinh ghi lại vào bảng?
+A. Áp suất và Thể tích.
+*B. Thể tích và Nhiệt độ.
+C. Áp suất và Nhiệt độ.
+D. Khối lượng và Thể tích.
+Lời giải: Thí nghiệm giữ áp suất không đổi và tiến hành: "Đọc và ghi lại các giá trị thể tích và nhiệt độ tương ứng sau mỗi phút khi nhiệt độ giảm dần". **Chọn B**
+Hình: de/hinh/thaythanh-b10-h18.png
+
+Câu 14. Sử dụng các thông tin sau cho các câu từ 14 đến 18: Một nhóm học sinh tiến hành thí nghiệm để khảo sát mối liên hệ giữa nhiệt độ và áp suất của một lượng khí xác định khi giữ thể tích của khí không đổi (Thí nghiệm kiểm chứng định luật Gay-Lussac). Bộ dụng cụ thí nghiệm bao gồm: Áp kế điện tử, xilanh chứa khí, piston gắn bên trong xilanh, tay quay, hộp chứa nước nóng và cảm biến nhiệt độ. Tiến trình thí nghiệm được thực hiện qua các bước cơ bản sau:
+Mục đích chính của thí nghiệm trên là kiểm chứng
+A. định luật Boyle.
+B. định luật Charles.
+*C. định luật Gay-Lussac.
+D. định luật vạn vật hấp dẫn.
+Lời giải: Đề bài nêu rõ mục đích là "khảo sát mối liên hệ giữa nhiệt độ và áp suất của một lượng khí xác định khi giữ thể tích không đổi" (quá trình đẳng tích) -- đây chính là định luật Gay-Lussac.
+**Chọn C**
+
+Câu 15. Thiết bị nào được sử dụng để đo trực tiếp áp suất của khối khí bên trong xilanh?
+A. Cảm biến nhiệt độ.
+*B. Áp kế điện tử.
+C. Tay quay.
+D. Hộp chứa nước nóng.
+Lời giải: Áp kế là dụng cụ dùng để đo áp suất của chất khí/chất lỏng. **Chọn B**
+
+Câu 16. Trong Bước 2 của tiến trình thí nghiệm, người ta làm tăng nhiệt độ của khối khí bên trong xilanh bằng cách nào?
+A. Hơ nóng xilanh trực tiếp trên ngọn lửa.
+*B. Rót nước nóng vào hộp chứa sao cho ngập xilanh.
+C. Dùng tay quay nén piston vào thật nhanh.
+D. Bơm thêm không khí nóng vào bên trong xilanh.
+Lời giải: Căn cứ vào mô tả ở Bước 2: "Rót nước nóng vào hộp chứa sao cho ngập phần xilanh." **Chọn B**
+
+Câu 17. Để đảm bảo quá trình biến đổi của khối khí là quá trình đẳng tích, học sinh cần phải thực hiện thao tác nào đối với piston trong suốt quá trình đo đạc?
+A. Liên tục vặn tay quay để dịch chuyển piston ra ngoài.
+B. Liên tục vặn tay quay để đẩy piston vào trong.
+C. Tháo rời piston ra khỏi xilanh.
+*D. Đảm bảo piston được chốt chặt, không bị dịch chuyển.
+Lời giải: Quá trình đẳng tích đòi hỏi thể tích khí không đổi ($V = \text{const}$). Vì vậy, vị trí piston phải cố định, không được dịch chuyển trong suốt quá trình tiến hành. **Chọn D**
+
+Câu 18. Sử dụng các thông tin sau cho các câu từ 14 đến 18: Một nhóm học sinh tiến hành thí nghiệm để khảo sát mối liên hệ giữa nhiệt độ và áp suất của một lượng khí xác định khi giữ thể tích của khí không đổi (Thí nghiệm kiểm chứng định luật Gay-Lussac). Bộ dụng cụ thí nghiệm bao gồm: Áp kế điện tử, xilanh chứa khí, piston gắn bên trong xilanh, tay quay, hộp chứa nước nóng và cảm biến nhiệt độ. Tiến trình thí nghiệm được thực hiện qua các bước cơ bản sau:
+Để kiểm chứng định luật Gay-Lussac, học sinh cần kiểm tra xem tỉ số của hai đại lượng nào sau đây của khối khí cho ra giá trị xấp xỉ bằng nhau (hằng số) ở các lần đo?
+A. Tỉ số giữa thể tích và nhiệt độ tuyệt đối (V/T).
+B. Tỉ số giữa áp suất và thể tích (p/V).
+*C. Tỉ số giữa áp suất và nhiệt độ tuyệt đối (p/T).
+D. Tích số giữa áp suất và thể tích (p.V).
+Lời giải: Theo định luật Gay-Lussac, trong quá trình đẳng tích của một lượng khí xác định, áp suất tỉ lệ thuận với nhiệt độ tuyệt đối: $\frac{p}{T} = \text{hằng~số}$. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm học sinh làm thí nghiệm, nhúng quả bóng bàn bị xẹp vào nước nóng thì nó phồng lên như khi chưa bị xẹp.
+a) Một số học sinh nhận định, quá trình biến đổi trạng thái của khí trong quả bóng bàn là quá trình đẳng áp. (S)
+b) Một số học sinh giải thích, muốn cho quả bóng phồng lên thì áp lực của không khí bên trong bóng tác dụng lên vỏ bóng phải nhỏ hơn áp lực của không khí bên ngoài và lực đàn hồi của vỏ bóng bị biến dạng. (S)
+c) Một số học sinh khác giải thích, áp suất của không khí bên trong bóng phải không đổi để tạo ra áp lực đủ mạnh thắng được áp lực không khí bên ngoài và thắng được lực đàn hồi của vỏ bóng. (S)
+d) Một số học sinh khác kết luận, quá trình này số mol khí trong quả bóng không thay đổi. (Đ)
+Lời giải: a) Sai: Áp suất có thay đổi
+b) Sai: Phải lớn hơn
+c) Sai: 
+d) Đúng: 
+
+Câu 2. Một học sinh tiến hành thí nghiệm khảo sát quá trình đẳng áp (kiểm nghiệm định luật Charles) đối với một lượng khí lí tưởng xác định. Bộ dụng cụ thí nghiệm được bố trí như hình vẽ. Dựa vào bộ dụng cụ và nguyên lý thí nghiệm, đánh giá tính đúng/sai của các phát biểu sau:
+Hình: de/hinh/thaythanh-b10-h20.png
+a) Quá trình biến đổi trạng thái của khối khí trong thí nghiệm là quá trình đẳng nhiệt. (S)
+b) Số chỉ của nhiệt kế cho biết nhiệt độ của khối khí bên trong xilanh khi đạt trạng thái cân bằng nhiệt. (Đ)
+c) Để giữ cho áp suất luôn không đổi, người làm thí nghiệm phải chốt chặt piston. (S)
+d) Mục đích của thí nghiệm là chứng minh định luật Charles. (S)
+Lời giải: a) Sai: Quá trình đẳng áp
+b) Đúng: 
+c) Sai: Nếu chột chặt piston thì không thay đổi thể tích được
+d) Sai: Chỉ kiểm chứng chứ không phải chứng minh
+
+Câu 3. Một nhóm học sinh làm thí nghiệm xác định mối liên hệ giữa áp suất và nhiệt độ của một khối lượng khí xác định khi thể tích không đổi. Họ đã thực hiện các nội dung sau: (I) Chuẩn bị các dụng cụ: Một áp kế nối với một bình khí kín có thể tích không đổi đặt trong một nồi nước, nhiệt kế, đèn và giá đỡ như hình vẽ bên; (II) Họ cho rằng áp suất của khối khí trong bình kín tỉ lệ thuận với nhiệt độ tuyệt đối của khối khí; (III) Họ dùng đèn để truyền nhiệt cho bình nước và thấy khi nhiệt độ của nước tăng thì áp suất của khối khí trong bình kín tăng; (IV) Họ kết luận rằng thí nghiệm này đã chứng minh được nội dung ở (II)
+Hình: de/hinh/thaythanh-b10-h21.png
+a) Nội dung (I) không phải là một phần kế hoạch nghiên cứu. (S)
+b) Nội dung (II) là giả thuyết của nhóm đưa ra. (Đ)
+c) Nội dung (III) là chưa đủ để đưa ra kết luận (IV). (Đ)
+d) Nhóm học sinh trên đã sử dụng phương pháp thực nghiệm trong nghiên cứu Vật lí. (Đ)
+Lời giải: a) Sai: Nội dung (I) là một phần kế hoạch nghiên cứu.
+b) Đúng: 
+c) Đúng: Chưa khẳng định được tỉ lệ thuận
+d) Đúng: 
+
+Câu 4. Trong thí nghiệm "nghiên cứu mối quan hệ giữa áp suất và nhiệt độ của một khối lượng khí xác định khi thể tích không đổi", nhóm học sinh đã tiến hành chuẩn bị các dụng cụ và bố trí như hình H1. Sau mỗi lần thêm một lượng nước nóng thích hợp, tiến hành đo số liệu áp suất và nhiệt độ rồi vẽ được đồ thị trên hệ tọa độ $p - t$ như hình H2. Xét tính đúng/sai của các phát biểu sau:
+Hình: de/hinh/thaythanh-b10-h22.png
+a) Cảm biến A trên hình H1 là cảm biến áp suất. (S)
+b) Mục đích của thí nghiệm là kiểm chứng định luật Charles. (S)
+c) Việc dùng que khuấy để khuấy đều nước trong bình trước mỗi lần đọc dữ liệu là không cần thiết. (S)
+d) Nhiệt độ tại giao điểm của đường thực nghiệm và trục hoành được gọi là nhiệt độ không tuyệt đối. (Đ)
+Lời giải: a) Sai: Cảm biến A trên hình H1 là cảm biến nhiệt độ
+b) Sai: Đây là quá trình đẳng tích, không phải đẳng áp
+c) Sai: Để nhiệt độ nước được đồng đều
+d) Đúng: 
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Thực hiện quá trình làm lạnh đẳng áp khối khí đến khi thể tích của nó giảm đi $30\%$ so với thể tích ban đầu. Nhiệt độ của khối khí khi đó bằng bao nhiêu $^{\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 7
+Lời giải: Khi làm lạnh đẳng áp, thể tích giảm $30\%$ so với ban đầu, nên thể tích ở trạng thái 2 là:
+$V_{2} = V_{1}.(1 - 0,3) = 8.0,7 = 5,6\text{ lít}$
+Áp dụng định luật cho quá trình đẳng áp từ trạng thái 1 sang trạng thái 2:
+$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$ ⇒ $\frac{8}{127 + 273} = \frac{5,6}{T_{2}}$ ⇒ $T_{2} = 280\text{ K }$⇒ $t_{2} = T_{2} - 273 = 280 - 273 = 7^{\circ}\text{C}$
+Trả lời ngắn: 7
+
+Câu 2. Sau đó, tiếp tục biến đổi đẳng áp khối khí trên đến khi khối lượng riêng của nó đạt giá trị $4,8\text{ g/lít}$. Nhiệt độ của khối khí ở trạng thái này bằng bao nhiêu $^{\circ}\text{C}$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: -23
+Lời giải: Thể tích của khối khí ở trạng thái 3 được tính theo công thức: $V_{3} = \frac{m}{\rho_{3}} = \frac{24}{4,8} = 5\text{ lít}$
+Vì quá trình biến đổi là đẳng áp, ta áp dụng định luật liên hệ giữa trạng thái 1 và trạng thái 3: $\frac{V_{1}}{T_{1}} = \frac{V_{3}}{T_{3}}$ ⇒ $\frac{8}{127 + 273} = \frac{5}{T_{2}}$ ⇒ $T_{3} = 250\text{ K }$⇒ $t_{3} = T_{3} - 273 = 250 - 273 = - 23^{\circ}\text{C}$
+Trả lời ngắn: -23
+Hình: de/hinh/thaythanh-b10-h31.jpeg
+
+Câu 3. Giác hơi là một liệu pháp sức khỏe truyền thống. Như hình bên, trư ớc tiên dùng một cục bông tẩm cồn đã được châm lửa để làm nóng không khí trong cốc, sau đó nhanh chóng úp ngược cốc xuống vùng cần điều trị, và cốc sẽ dính vào da. Giả sử thể tích khí trong cốc không đổi. Biết nhiệt độ khí trong cốc sau khi hơ nóng là $77^{\circ}C$, nhiệt độ phòng là $28^{\circ}C$, và áp suất khí quyển là $10^{5}\text{ }Pa$. Khi nhiệt độ khí trong cốc giảm xuống nhiệt độ phòng thì áp suất của khí trong cốc là bao nhiêu kPa (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 86
+Lời giải: Đẳng tích
+Trả lời ngắn: 86
+Hình: de/hinh/thaythanh-b10-h53.png
+
+Câu 4. Như trong hình, xi lanh được cố định trên mặt phẳng nằm ngang và một piston có tiết diện $20{\text{ }cm}^{2}$ được dùng để bịt một lượng khí nhất định. Bỏ qua ma sát. Áp suất khí quyển là $10^{5}\text{ }Pa$. Khi nhiệt độ của khí là $87^{\circ}C$ thì piston đứng yên dưới tác dụng của lực $F = 40\text{ }N$. Khi nhiệt độ khí giảm xuống $57^{\circ}C$ thì F bằng bao nhiêu N để piston không dịch chuyển (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b10-h35.png
+Đáp án: 20
+Lời giải: |
+|
+|
+|
+|------------------------|------------------------|------------------------|
+| $p_{0} + \frac{F_{1}}{S} = 10^{5} + \frac{40}{{20.10}^{- 4}}$    |                                         | $87 + 273 = 360$ K                      |
+| $p_{0} + \frac{F_{2}}{S} = 10^{5} + \frac{F_{2}}{{20.10}^{- 4}}$ |                                         | $57 + 273 = 330$ K                      |
+Trả lời ngắn: 20
+Hình: de/hinh/thaythanh-b10-h54.png
+Hình: de/hinh/thaythanh-b10-h55.png
+Hình: de/hinh/thaythanh-b10-h56.png
+Hình: de/hinh/thaythanh-b10-h57.png
+
+Câu 5. Một lượng khí lí tưởng có thể tích không đổi, khi tăng nhiệt độ từ $5^{\circ}C$ lên $10^{\circ}C$ thì áp suất tăng thêm $\Delta p_{1}$, khi tăng nhiệt độ từ $15^{\circ}C$ lên $20^{\circ}C$ thì áp suất tăng thêm $\Delta p_{2}$. Tỉ số $\frac{\Delta p_{1}}{\Delta p_{2}}$ bằng bao nhiêu?
+Đáp án: 1
+Lời giải: Theo tính chất dãy tỉ số bằng nhau
+Trả lời ngắn: 1
+Hình: de/hinh/thaythanh-b10-h58.png
+
+Câu 6. Một mô hình áp kế khí gồm một bình cầu thuỷ tinh có thể tích $270{\text{ }cm}^{3}$ gắn với một ống nhỏ AB nằm ngang có tiết diện $0,1{\text{ }cm}^{2}$. Trong ống có một giọt thuỷ ngân. Ở $0^{\circ}C$ giọt thuỷ ngân cách A một đoạn a. Khi hơ nóng bình cầu đến $10^{\circ}C$ giọt thuỷ ngân di chuyển một đoạn 1 m. Coi thể tích bình là không đổi. Giá trị a bằng bao nhiêu m (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 0,3
+Lời giải: Đẳng áp
+Trả lời ngắn: 0,3
+Hình: de/hinh/thaythanh-b10-h59.png

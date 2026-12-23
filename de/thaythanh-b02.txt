@@ -1,0 +1,231 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B02
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong hệ đo lường quốc tế (SI), đơn vị của nhiệt độ tuyệt đối là gì?
+A. Độ Celsius ($^{\circ}\text{C}$).
+*B. Kelvin ($\text{K}$).
+C. Độ Fahrenheit ($^{\circ}\text{F}$).
+D. Cả A và B đều đúng.
+Lời giải: Nhiệt độ tuyệt đối (nhiệt độ nhiệt động học) được đo bằng thang Kelvin, đơn vị kí hiệu là $\text{K}$. **Chọn B**
+
+Câu 2. Theo thang nhiệt độ Kelvin, nhiệt độ nào sau đây không thể tồn tại trong thực tế?
+*A. $- 10\text{ K}$
+B. $1\text{ K}$
+C. $10\text{ K}$
+D. $273\text{ K}$
+Lời giải: Theo lý thuyết thuyết động học phân tử, nhiệt độ tuyệt đối thấp nhất có thể đạt được là 0 K (độ không tuyệt đối), tại đó các phân tử ngừng chuyển động nhiệt. Do đó không tồn tại nhiệt độ âm trong thang Kelvin. **Chọn A**
+
+Câu 3. Thang nhiệt độ Kelvin còn được gọi là thang nhiệt độ gì?
+A. Thang nhiệt độ thông dụng.
+B. Thang nhiệt độ bách phân.
+*C. Thang nhiệt độ tuyệt đối.
+D. Thang nhiệt độ cơ thể.
+Lời giải: Thang Kelvin ($K$) có gốc bắt đầu từ nhiệt độ không tuyệt đối ($0\text{ K}$), do đó được gọi là thang nhiệt độ tuyệt đối. **Chọn C**
+
+Câu 4. Thang nhiệt độ Celsius chọn mốc nhiệt độ đóng băng của nước tinh khiết ở áp suất tiêu chuẩn là bao nhiêu?
+A. $100^{\circ}\text{C}$
+B. $273^{\circ}\text{C}$
+*C. $0^{\circ}\text{C}$
+D. $- 273^{\circ}\text{C}$
+Lời giải: Theo định nghĩa thang Celsius, điểm đóng băng của nước là $0^{\circ}\text{C}$ và điểm sôi của nước là $100^{\circ}\text{C}$. **Chọn C**
+
+Câu 5. Đại lượng vật lí nào đặc trưng cho động năng trung bình của chuyển động nhiệt của các phân tử cấu tạo nên vật?
+A. Nhiệt lượng.
+B. Nhiệt năng.
+*C. Nhiệt độ.
+D. Nội năng.
+Lời giải: Theo định nghĩa về bản chất động học phân tử, nhiệt độ là đại lượng đặc trưng cho động năng trung bình của chuyển động nhiệt của các phân tử. **Chọn C**
+
+Câu 6. Nếu nhiệt độ phòng của phòng thí nghiệm tăng thêm $1^{\circ}\text{C}$ thì nhiệt độ này trong thang Kelvin tăng thêm bao nhiêu Kelvin?
+A. $274\text{ K}$.
+*B. $1\text{ K}$.
+C. $1,8\text{ K}$.
+D. $0\text{ K}$.
+Lời giải: Độ chia của 1 độ C và 1 Kelvin là bằng nhau, nên $\Delta T(\text{K}) = \Delta t(^{\circ}\text{C}) = 1\text{ K}$. **Chọn B**
+
+Câu 7. Một vật có nhiệt độ không đổi, nếu độ biến thiên nhiệt độ của vật tính theo thang Celsius là $\Delta t$ và tính theo thang Kelvin là $\Delta T$ thì mối quan hệ đúng là
+A. $\Delta T = \Delta t + 273,15$.
+*B. $\Delta T = \Delta t$.
+C. $\Delta t = \Delta T + 273,15$.
+D. $\Delta T = 273,15 - \Delta t$.
+Lời giải: Do kích thước một độ chia trong thang Celsius và thang Kelvin bằng nhau, nên độ biến thiên nhiệt độ trong hai thang này là như nhau. **Chọn B**
+
+Câu 8. Theo nhiệt giai Kelvin, nhiệt độ của điểm mà tại đó động năng chuyển động nhiệt của các phân tử cấu tạo nên chất bằng không được gọi là
+A. Độ âm tuyệt đối.
+*B. Độ không tuyệt đối.
+C. Nhiệt độ không bách phân.
+D. Điểm đóng băng tuyệt đối.
+Lời giải: Theo định nghĩa, nhiệt độ $0\text{ K}$ được gọi là nhiệt độ không tuyệt đối, tại đó các phân tử ngừng chuyển động nhiệt. **Chọn B**
+
+Câu 9. Phát biểu nào sau đây là đúng khi nói về nhiệt độ không tuyệt đối ($0\text{ K}$)?
+A. Là nhiệt độ ứng với $0^{\circ}\text{C}$ trên thang Celsius.
+B. Là nhiệt độ mà tại đó áp suất của mọi khối khí đều đạt giá trị cực đại.
+*C. Là nhiệt độ thấp nhất trên lý thuyết mà vật chất có thể đạt được.
+D. Là nhiệt độ mà nước bắt đầu đóng băng ở điều kiện tiêu chuẩn.
+Lời giải: Theo định nghĩa về thang đo Kelvin, nhiệt độ không tuyệt đối ($0\text{ K}$) là giới hạn dưới của nhiệt độ, nơi động năng chuyển động nhiệt của các phân tử bằng 0. **Chọn C**
+
+Câu 10. Khi nói về mối liên hệ giữa thang nhiệt độ Celsius và thang Kelvin, phát biểu nào sau đây là sai?
+A. Nhiệt độ tuyệt đối không bao giờ có giá trị âm.
+B. Độ chia (kích thước 1 độ) trong thang Celsius bằng độ chia trong thang Kelvin.
+C. Khi nhiệt độ của vật tăng thêm $10\ ^{\circ}\text{C}$ thì tương ứng tăng thêm $10\text{ K}$.
+*D. Nếu nhiệt độ theo thang Celsius là $t = 0^{\circ}\text{C}$ thì theo thang Kelvin là $T = 0\text{ K}$.
+Lời giải: $0\ ^{\circ}\text{C}$ tương ứng với $273,15\text{ K}$. Còn $0\text{ K}$ (độ âm tuyệt đối) tương ứng với $- 273,15\ ^{\circ}\text{C.}$ **Chọn D**
+
+Câu 11. Đặt một khối đồng nhỏ có nhiệt độ $80^{\circ}\text{C}$ vào một bể nước lớn có nhiệt độ $20^{\circ}\text{C.}$ Phát biểu nào sau đây là đúng?
+A. Quá trình truyền nhiệt dừng lại khi nhiệt năng của khối đồng và của nước bằng nhau.
+B. Do bể nước có nhiệt năng lớn hơn rất nhiều nên nhiệt sẽ truyền từ nước sang khối đồng.
+*C. Quá trình truyền nhiệt dừng lại khi nhiệt độ của khối đồng và của nước bằng nhau.
+D. Nhiệt chỉ truyền từ khối đồng sang nước cho đến khi khối đồng tỏa hết toàn bộ nhiệt năng.
+Lời giải: Khi hai vật tiếp xúc nhiệt, quá trình truyền nhiệt sẽ diễn ra cho đến khi hệ đạt trạng thái cân bằng nhiệt, nghĩa là nhiệt độ hai vật bằng nhau. **Chọn C**
+
+Câu 12. Phát biểu nào sau đây là đúng khi nói về bản chất và đặc điểm của tia hồng ngoại được ứng dụng trong nhiệt kế hồng ngoại?
+A. Là sóng điện từ có bước sóng nhỏ hơn bước sóng của ánh sáng đỏ.
+B. Chỉ những vật có nhiệt độ cao hơn nhiệt độ môi trường mới phát ra tia hồng ngoại.
+*C. Cơ thể người ở nhiệt độ $37^{\circ}\text{C}$ liên tục phát ra bức xạ hồng ngoại ra môi trường.
+D. Lượng tia hồng ngoại mà cơ thể phát ra tỉ lệ nghịch với nhiệt độ tuyệt đối của cơ thể.
+Lời giải: Theo lý thuyết về bức xạ nhiệt, mọi vật có nhiệt độ cao hơn $0\text{ K}$ (độ tuyệt đối) đều phát ra tia hồng ngoại, cơ thể người ở $37^{\circ}\text{C}$ ($310\text{ K}$) luôn phát ra tia hồng ngoại. **Chọn C**
+
+Câu 13. Hai vật có khối lượng khác nhau, làm bằng cùng một chất và đang ở cùng một nhiệt độ. Khi cho chúng tiếp xúc với nhau trong một hệ cô lập về nhiệt thì điều gì sẽ xảy ra?
+A. Nhiệt lượng sẽ tự truyền từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn
+B. Nhiệt lượng sẽ tự truyền từ vật có khối lượng nhỏ hơn sang vật có khối lượng lớn hơn.
+*C. Không có sự truyền nhiệt năng giữa hai vật vì nhiệt độ của chúng bằng nhau.
+D. Có sự truyền nhiệt cho đến khi khối lượng của hai vật đạt trạng thái cân bằng.
+Lời giải: Điều kiện để xảy ra hiện tượng truyền nhiệt phụ thuộc vào sự chênh lệch nhiệt độ, không phụ thuộc vào nội năng hay khối lượng. Vì nhiệt độ bằng nhau nên hệ đã ở trạng thái cân bằng nhiệt. **Chọn C**
+
+Câu 14. Hai vật độc lập $X$ và $Y$ được để trong một phòng kín rất lâu. Biết vật $X$ bằng sắt và cảm giác sờ vào thấy rất lạnh, vật $Y$ bằng gỗ sờ vào thấy ấm hơn. So sánh nhiệt độ $T_{X}$ và $T_{Y}$ của hai vật:
+A. $T_{X} < T_{Y}$
+*B. $T_{X} = T_{Y}$
+C. $T_{X} > T_{Y}$
+D. Không so sánh được vì hai vật khác nhau về bản chất chất liệu
+Lời giải: Vì hai vật ở trong phòng rất lâu nên chúng đã đạt cân bằng nhiệt với không khí trong phòng, do đó nhiệt độ của chúng bằng nhau ($T_{X} = T_{Y}$). Sắt cho cảm giác lạnh hơn chỉ vì nó dẫn nhiệt từ tay ta tốt hơn gỗ. **Chọn B**
+
+Câu 15. Để kiểm tra độ chịu nhiệt của vật liệu mới ở nhiệt độ rất cao ($3271^{\circ}C$), các nhà khoa học không thể dùng nhiệt kế rượu hay nhiệt kế thủy ngân thông thường. Lý do khoa học nào sau đây là đúng nhất?
+*A. Thủy ngân và rượu đều có nhiệt độ sôi thấp hơn rất nhiều so với nhiệt độ cần đo.
+B. Rượu và thủy ngân sẽ hóa rắn ở nhiệt độ này.
+C. Thang đo Kelvin không áp dụng được cho nhiệt kế chất lỏng.
+D. Thủy ngân biến thành chất phóng xạ ở nhiệt độ cao.
+Lời giải: Thủy ngân sôi ở khoảng $357^{\circ}C$, rượu sôi ở khoảng $78^{\circ}C$. Ở nhiệt độ trên $3000^{\circ}C$, các chất lỏng này đều đã hóa hơi và làm nổ nhiệt kế, không thể thực hiện phép đo**. Chọn A**
+
+Câu 16. Một nhóm học sinh tiến hành đo nhiệt độ của một hỗn hợp nước muối đang đóng băng bằng một nhiệt kế Celsius. Họ thu được dãy số liệu: $- 2^{\circ}\text{C}$, $- 3^{\circ}\text{C}$, $- 4^{\circ}\text{C}$. Nhận xét nào sau đây là đúng về hiện tượng này?
+A. Phép đo bị sai vì nước luôn đóng băng cố định ở đúng $0^{\circ}\text{C}$
+B. Sự có mặt của muối đã làm tăng điểm đóng băng của nước.
+*C. Sự có mặt của muối đã làm hạ điểm đóng băng của nước xuống dưới $0^{\circ}\text{C}$
+D. Nhiệt kế đã tỏa nhiệt làm cho nước muối bị lạnh thêm.
+Lời giải: Trong tự nhiên, tạp chất (như muối) hòa tan trong nước làm giảm áp suất hơi bão hòa, dẫn đến hiện tượng hạ điểm đóng băng của dung dịch xuống dưới $0^{\circ}\text{C}$ (xuất hiện nhiệt độ âm). **Chọn C**
+
+Câu 17. Một học sinh tiến hành đo nhiệt độ sôi của nước ở các độ cao khác nhau so với mực nước biển và nhận thấy càng lên cao, nước sôi ở nhiệt độ càng thấp hơn $100^{\circ}\text{C.}$ Nguyên nhân khoa học nào giải thích cho hiện tượng này?
+A. Càng lên cao không khí càng lạnh làm nước bị mất nhiệt nhanh hơn.
+*B. Càng lên cao áp suất khí quyển càng giảm, khiến các bọt khí hơi nước dễ hình thành và thoát ra ở nhiệt độ thấp hơn.
+C. Càng lên cao gia tốc trọng trường giảm làm nước nhẹ đi và dễ bay hơi hơn.
+D. Càng lên cao nồng độ oxy giảm làm giảm tốc độ truyền nhiệt của nguồn nấu.
+Lời giải: Càng lên cao áp suất khí quyển càng giảm nên nước chỉ cần ở nhiệt độ thấp hơn $100^{\circ}\text{C}$ đã đủ áp suất hơi để sôi. **Chọn B**
+
+Câu 18. Khi cắm một nhiệt kế thủy ngân vào một cốc nước nóng, người ta quan sát thấy ban đầu cột thủy ngân trong ống tụt xuống một chút, sau đó ngay lập tức dâng lên cao. Hiện tượng này được giải thích như thế nào dưới góc độ vật lí?
+A. Thủy ngân bị sốc nhiệt nên co lại trước khi nở ra.
+*B. Vỏ thủy tinh tiếp xúc với nước nóng nên nở ra trước làm tăng thể tích bầu chứa, sau đó thủy ngân mới nóng lên và nở ra nhiều hơn thủy tinh.
+C. Thủy tinh truyền nhiệt kém nên ngăn không cho thủy ngân nhận nhiệt lượng từ nước.
+D. Trọng lực kéo thủy ngân xuống trước khi lực đẩy của sự nở vì nhiệt xuất hiện.
+Lời giải: : Đây là hiện tượng giãn nở vì nhiệt qua các lớp vật liệu theo thời gian. Vỏ thủy tinh nhận nhiệt trước nở ra làm tụt mực thủy ngân; sau đó thủy ngân nhận nhiệt, hệ số nở khối của thủy ngân lớn hơn thủy tinh nên nó dâng lên. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Các nội dung sau đây đề cập đến các thang nhiệt độ.
+a) Thang nhiệt độ Celsius có nhiệt độ dùng làm mốc là nhiệt độ tan chảy của nước tinh khiết đóng băng $\left( 0^{\circ}C \right)$ và nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn $\left( 100\ ^{0}C \right)$. (Đ)
+b) Thang nhiệt độ Kelvin có nhiệt độ dùng làm mốc là nhiệt độ thấp nhất mà các vật có thể đạt được $(0\text{ }K)$ và nhiệt độ mà nước tinh khiết có thể tồn tại đồng thời ở cả ba thể rắn, lỏng, và hơi $(273,16\text{ }K)$. (Đ)
+c) Khi nói: "nhiệt độ nhiệt động lực học" là đề cập đến nhiệt độ trong thang Celsius. (S)
+d) Số chỉ nhiệt độ của vật, theo thang nhiệt độ Celsius và theo thang nhiệt độ Kelvin luôn khác nhau (Đ)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Sai: . Khi nói: "nhiệt độ nhiệt động lực học" là đề cập đến nhiệt độ trong thang Kelvin
+d) Đúng: .
+Hình: de/hinh/thaythanh-b02-h6.png
+
+Câu 2. Giản đồ pha được sử dụng để mô tả những thay đổi trạng thái của một chất $X$ ở các nhiệt độ và áp suất khác nhau. Hình bên là một giản đồ pha của một chất xác định.
+Hình: de/hinh/thaythanh-b02-h2.png
+a) Điểm D là điểm sôi. (S)
+b) Vùng (3) thể hiện trạng thái rắn (S)
+c) Vùng (2) thể hiện trạng thái lỏng (Đ)
+d) Vùng (1) thể hiện trạng thái khí (S)
+Lời giải: Vẽ 1 đường nằm ngang đi qua 3 vùng. Bên trái có nhiệt độ thấp nhất là rắn, giữa là lỏng, bên phải có nhiệt độ cao nhất là khí
+a) Sai: Điểm D là điểm ba
+b) Sai: Vùng (3) thể hiện trạng thái khí
+c) Đúng: 
+d) Sai: Vùng (1) thể hiện trạng thái rắn
+Hình: de/hinh/thaythanh-b02-h7.png
+
+Câu 3. Nhiệt độ của A và B được đo bằng nhau bằng cách đặt chúng tiếp xúc nhiệt với nhiệt kế C như hình vẽ.
+Hình: de/hinh/thaythanh-b02-h3.png
+a) Nhiệt độ của hai vật $A$ và $B$ bằng nhau và bằng $22,5^{\circ}$C (Đ)
+b) Sẽ không có sự trao đổi năng lượng giữa $A$ và $B$ khi chúng tiếp xúc nhiệt với nhau. (Đ)
+c) Nhiệt độ của vật $B$ sẽ thấp hơn vật $A$ vì chỉ số trên nhiệt kế bằng nhau nhưng khối lượng và kích thước vật $B$ lớn hơn vật A (S)
+d) Nhiệt kế C là nhiệt kế hồng ngoại. (S)
+Lời giải: a) Đúng: 
+b) Đúng: Vì nhiệt độ bằng nhau
+c) Sai: Nhiệt độ của vật $B$ bằng nhiệt độ vật $A$
+d) Sai: Nhiệt kế hồng ngoại không cần chạm vào vật
+
+Câu 4. Một nhóm học sinh tìm hiểu về sự truyền năng lượng nhiệt từ vật có nhiệt độ cao sang vật có nhiệt độ thấp hơn hay ngược lại, có thể thực hiện thí nghiệm với bộ dụng cụ ở hình bên (cả hai cốc đều chưa chứa nước). Họ đã thực hiện các nội dung sau:
+(I) Chuẩn bị dụng cụ: Cốc thủy tinh (1), cốc kim loại (2) và nhiệt kế (3) như hình bên.
+(II) Họ cho rằng năng lượng nhiệt được truyền từ vật nóng hơn sang vật lạnh hơn.
+(III) Họ đã làm thí nghiệm như sau:
+Bước 1: Đổ nước từ trong cùng một bình chứa vào hai cốc (1) và (2). Đo nhiệt độ nước ở hai cốc (nhiệt độ ban đầu).
+Đặt cốc (2) và cốc (1). Sau hai phút, đo nhiệt độ của nước ở hai cốc (nhiệt độ sau). Kết quả thu được ở tất cả các lần đo nhiệt độ đều là $22,5^{\circ}C$
+Bước 2: Giữ nguyên nước trong cốc (1). Đưa cốc (2) ra khỏi cốc (1) và thay nước trong cốc này bằng nước nóng.
+Đo nhiệt độ nước ở hai cốc (nhiệt độ ban đầu).
+Đặt cốc (2) chứa nước nóng vào trong cốc (1). Sau hai phút, đo nhiệt độ của nước ở hai cốc (nhiệt độ sau).
+Kết quả thu được là nhiệt độ nước ở cốc (1) tăng và cốc (2) giảm.
+(IV) Họ kết luận rằng thí nghiệm này đã chứng minh được nội dung (II)
+Hình: de/hinh/thaythanh-b02-h4.jpeg
+a) Nội dung (I) nhóm học sinh không cần kiểm tra các thiết bị trước khi tiến hành thí nghiệm. (S)
+b) Nội dung (II) là kết luận của nhóm học sinh. (S)
+c) Nội dung (III) thể hiện việc thực hiện một phần kế hoạch nghiên cứu. (Đ)
+d) Trong thí nghiệm ở nội dung (III), nhiệt độ của cốc (1) tăng là do năng lượng nhiệt sẽ tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. (Đ)
+Lời giải: a) Sai: Có cần kiểm tra các thiết bị trước khi tiến hành thí nghiệm.
+b) Sai: Nội dung (II) là giả thuyết của nhóm học sinh.
+c) Đúng: 
+d) Đúng: .
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Ở nhiệt độ bao nhiêu độ C thì giá trị số của nhiệt độ trên thang Kelvin bằng đúng 2 lần giá trị số của nhiệt độ trên thang Celsius (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 273
+Lời giải: Trả lời ngắn: 273
+Hình: de/hinh/thaythanh-b02-h8.png
+
+Câu 2. Các nhà khoa học đã tìm ra mối liên hệ giữa $A$ là số tiếng kêu của một con dế trong một phút và $T_{F}$ là nhiệt độ cơ thể của nó bởi công thức $A = 5,6T_{F} - 275,$ trong đó nhiệt độ $T_{F}$ tính theo độ $F$. Nếu con dế kêu 106 tiếng trong một phút thì nhiệt độ của nó khoảng bao nhiêu độ C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b02-h5.png
+Đáp án: 20
+Lời giải: Trả lời ngắn: 20
+Hình: de/hinh/thaythanh-b02-h9.png
+Hình: de/hinh/thaythanh-b02-h10.png
+
+Câu 3. Thước đo centimet áp dọc một nhiệt kế thủy ngân chưa chia vạch cho biết: vạch $0^{\circ}\text{C}$ trùng với vạch 2 cm trên thước, vạch $100^{\circ}\text{C}$ trùng với vạch 22 cm trên thước. Khi nhiệt kế chỉ nhiệt độ phòng, mực thủy ngân dừng ở vạch 7 cm trên thước. Nhiệt độ phòng lúc này là bao nhiêu $\ ^{\circ}$C?
+Đáp án: 25
+Lời giải: Trả lời ngắn: 25
+Hình: de/hinh/thaythanh-b02-h11.png
+
+Câu 4. Tại một lò luyện kim, một cảm biến Celsius đo được nhiệt độ tăng từ $t_{1}$ lên $t_{2}$ với $t_{2} = 2t_{1}$. Nếu tính theo thang đo Kelvin, giá trị nhiệt độ chỉ tăng thêm $20\%$. Giá trị của $t_{1}$ bằng bao nhiêu $\ ^{o}C$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 68
+Lời giải: Trả lời ngắn: 68
+Hình: de/hinh/thaythanh-b02-h12.png
+
+Câu 5. Tìm nhiệt độ theo thang Celsius mà tại đó, nếu nhiệt độ của vật tăng thêm $10$% (tính theo độ C) thì giá trị nhiệt độ tương ứng của nó theo thang Fahrenheit sẽ tăng thêm đúng $5$% (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 17,8
+Lời giải: (1)
+(2)
+Từ (1) và (2)
+Trả lời ngắn: 17,8
+Hình: de/hinh/thaythanh-b02-h13.png
+Hình: de/hinh/thaythanh-b02-h14.png
+Hình: de/hinh/thaythanh-b02-h15.png
+
+Câu 6. Trên một nhiệt kế đặc biệt có hai hệ thống vạch: vạch Celsius từ $0^{\circ}\text{C}$ đến $50^{\circ}\text{C}$ (mỗi vạch cách nhau $1^{\circ}\text{C}$) và vạch Fahrenheit cũng được vạch trong khoảng nhiệt độ đó (mỗi vạch cách nhau $1^{\circ}\text{F}$). Không tính hai đầu mút $0^{\circ}\text{C}$ và $50^{\circ}\text{C}$, có bao nhiêu vạch của hệ thống Fahrenheit trùng khít với vạch của hệ thống Celsius?
+Đáp án: 9
+Lời giải: chia hết cho 5 thì
+nguyên
+từ 5 đến 45 có
+số chia hết cho 5
+Trả lời ngắn: 9
+Hình: de/hinh/thaythanh-b02-h16.png
+Hình: de/hinh/thaythanh-b02-h17.png
+Hình: de/hinh/thaythanh-b02-h18.png
+Hình: de/hinh/thaythanh-b02-h19.png
