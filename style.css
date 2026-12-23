@@ -213,6 +213,14 @@ pre.ma code { background: none; padding: 0; }
 .loi-giai { margin-top: 12px; background: var(--giay); border-radius: 8px; padding: 8px 12px; }
 .loi-giai summary { cursor: pointer; font-weight: 600; color: var(--tin); }
 .loi-giai div { margin-top: 8px; }
+.goi-y { margin-top: 12px; background: var(--giay); border-radius: 8px; padding: 10px 12px; }
+.goi-y__dau { margin: 0 0 6px; font-weight: 600; color: var(--tin); }
+.goi-y__dau span { font-weight: 400; color: var(--mo); font-size: 15px; }
+.goi-y__buoc { background: #fff; border-left: 4px solid var(--tin); border-radius: 6px; padding: 6px 10px; margin: 6px 0; }
+.goi-y__ket { border-left-color: #2f8f4e; }
+.goi-y__so { display: block; font-size: 14px; color: var(--tin); margin-bottom: 2px; }
+.goi-y__ket .goi-y__so { color: #1f6b38; }
+.goi-y__nut { margin-top: 6px; }
 .ghi-chu-diem { background: var(--tin-nhat); color: var(--muc); border-radius: 8px; padding: 8px 12px; margin: 0 0 8px; font-size: 15px; }
 .canh-bao-bd { color: var(--ly); font-weight: 600; margin: 0 0 8px; min-height: 0; }
 .canh-bao-bd:empty { display: none; }

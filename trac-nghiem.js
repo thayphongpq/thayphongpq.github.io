@@ -45,6 +45,46 @@
     return kq + dongChu(s.slice(cuoi));
   }
 
+  /* Chia lời giải thành các bước gợi ý; tách dòng kết luận (Chọn X, Trả lời ngắn, Đáp án) ra cuối. */
+  const R_KET_DONG = /^(\*\*)?\s*(ch[oọ]n\s+[A-D]\b|tr[ảa]\s*l[ờo]i\s*ng[ắa]n\s*:|[đĐ]áp\s*(án|số)\s*:)/i;
+  const R_KET_DUOI = /\s*(?:⇒|=>|→|\.)?\s*(\*\*\s*ch[oọ]n\s+[A-D]\s*\.?\s*\*\*|ch[oọ]n\s+[A-D]\s*\.?)\s*$/i;
+  function chiaCau(dong) {
+    const ra = [];
+    let dau = 0, trongMath = false;
+    for (let i = 0; i < dong.length; i++) {
+      const ch = dong[i];
+      if (ch === "$") { trongMath = !trongMath; continue; }
+      if (!trongMath && ch === "." && dong[i + 1] === " " && /[A-ZĐÀ-Ỹ]/.test(dong[i + 2] || "")) {
+        ra.push(dong.slice(dau, i + 1).trim());
+        dau = i + 2;
+      }
+    }
+    ra.push(dong.slice(dau).trim());
+    const gop = [];
+    ra.filter(Boolean).forEach(function (x) {
+      if (gop.length && (x.length < 25 || gop[gop.length - 1].length < 25)) gop[gop.length - 1] += " " + x;
+      else gop.push(x);
+    });
+    return gop;
+  }
+  function buocGiai(s) {
+    s = String(s || "").replace(/^\n+|\n+$/g, "");
+    if (!s) return { buoc: [], ket: "" };
+    if (s.indexOf("```") >= 0) return { buoc: [s], ket: "" };
+    const buoc = [], ket = [];
+    s.split("\n").forEach(function (d) {
+      d = d.trim();
+      if (!d) return;
+      if (R_KET_DONG.test(d)) { ket.push(d); return; }
+      const m = d.match(R_KET_DUOI);
+      if (m && m.index > 0) { buoc.push(d.slice(0, m.index).trim()); ket.push(m[1].trim()); return; }
+      if (d[0] === "|" && buoc.length && buoc[buoc.length - 1][0] === "|") { buoc[buoc.length - 1] += "\n" + d; return; }
+      buoc.push(d);
+    });
+    const kq = buoc.length === 1 ? chiaCau(buoc[0]) : buoc;
+    return { buoc: kq.filter(Boolean), ket: ket.join("\n") };
+  }
+
   const R_PHAN = /^ph[aầ]n\s+([ivx\d]+)\b/i;
   const R_CAU = /^c[aâ]u\s*(\d+)\s*[.:)]\s*(.*)$/i;
   const R_LUA_CHON = /^(\*?)\s*([A-D])\s*[.)]\s*(.*)$/;
@@ -227,5 +267,5 @@
     return { cau: cau, lc: lc };
   }
 
-  window.TracNghiem = { phanTich: phanTich, cham: cham, dinhDang: dinhDang, dongChu: dongChu, khoiMa: khoiMa, daLam: daLam, esc: esc, taoThuTu: taoThuTu };
+  window.TracNghiem = { phanTich: phanTich, buocGiai: buocGiai, cham: cham, dinhDang: dinhDang, dongChu: dongChu, khoiMa: khoiMa, daLam: daLam, esc: esc, taoThuTu: taoThuTu };
 })();

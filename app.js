@@ -1468,7 +1468,32 @@
     return '<article class="cau cau--' + ct.trangThai + '"><h3>Câu ' + esc(so) + ' <span class="nhan-kq">' + nhan + " · " + soDiem(ct.diem) + "/" + soDiem(ct.toiDa) + " điểm</span></h3>" +
       '<div class="cau__de">' + TN.dinhDang(c.deBai) + "</div>" +
       c.hinh.map(function (h) { return linkAnToan(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" alt="Hình minh họa" src="' + esc(h) + '">' : ""; }).join("") + o +
-      (c.loiGiai ? '<details class="loi-giai"><summary>Xem lời giải</summary><div>' + TN.dinhDang(c.loiGiai) + (c.hinhGiai || []).map(function (h) { return linkAnToan(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" alt="Hình minh họa lời giải" src="' + esc(h) + '">' : ""; }).join("") + "</div></details>" : "") + "</article>";
+      loiGiaiTungBuoc(c) + "</article>";
+  }
+  /* Gợi ý từng bước: mở lần lượt từng bước của lời giải, đáp án để cuối. */
+  function loiGiaiTungBuoc(c) {
+    if (!c.loiGiai) return "";
+    const hinh = (c.hinhGiai || []).map(function (h) { return linkAnToan(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" alt="Hình minh họa lời giải" src="' + esc(h) + '">' : ""; }).join("");
+    const g = TN.buocGiai(c.loiGiai);
+    if (!g.buoc.length) return '<details class="loi-giai"><summary>Xem lời giải</summary><div>' + TN.dinhDang(c.loiGiai) + hinh + "</div></details>";
+    const n = g.buoc.length + (g.ket || hinh ? 1 : 0);
+    return '<div class="goi-y" data-mo="0" data-n="' + n + '"><p class="goi-y__dau">Gợi ý từng bước · <span>Đọc một gợi ý rồi thử tự làm tiếp trước khi mở gợi ý sau.</span></p>' +
+      g.buoc.map(function (b, i) { return '<div class="goi-y__buoc" hidden><b class="goi-y__so">Gợi ý ' + (i + 1) + "</b>" + TN.dinhDang(b) + "</div>"; }).join("") +
+      (g.ket || hinh ? '<div class="goi-y__buoc goi-y__ket" hidden><b class="goi-y__so">Đáp án</b>' + TN.dinhDang(g.ket) + hinh + "</div>" : "") +
+      '<div class="hang-nut goi-y__nut"><button type="button" class="nut nut--nho" data-goiy="tiep">' + (g.buoc.length ? "Xem gợi ý 1" : "Xem đáp án") + '</button>' +
+      (n > 1 ? ' <button type="button" class="nut nut--nho nut--phu" data-goiy="het">Xem cả lời giải</button>' : "") + "</div></div>";
+  }
+  function moGoiY(hop, het) {
+    const cac = hop.querySelectorAll(".goi-y__buoc");
+    let mo = Number(hop.dataset.mo) || 0;
+    if (het) mo = cac.length; else mo = Math.min(cac.length, mo + 1);
+    for (let i = 0; i < mo; i++) cac[i].hidden = false;
+    hop.dataset.mo = mo;
+    const tiep = hop.querySelector('[data-goiy="tiep"]'), nutHet = hop.querySelector('[data-goiy="het"]');
+    if (mo >= cac.length) { const h = hop.querySelector(".goi-y__nut"); if (h) h.remove(); return; }
+    const sau = cac[mo];
+    tiep.textContent = sau.classList.contains("goi-y__ket") ? "Xem đáp án" : "Xem gợi ý " + (mo + 1);
+    if (nutHet && mo === cac.length - 1) nutHet.remove();
   }
   function manHinhKetQua(kq, luc) {
     const b = baiThi, d = b.d;
@@ -1842,6 +1867,12 @@
       else if (v === "dung") ketThucTroChoi("dung");
       else if (v === "choi-lai") moTroChoi(troChoi.d.slug);
       else troGiup(v);
+      return;
+    }
+    const gy = e.target.closest("[data-goiy]");
+    if (gy) {
+      const hopGy = gy.closest(".goi-y");
+      if (hopGy) moGoiY(hopGy, gy.dataset.goiy === "het");
       return;
     }
     const viec = e.target.closest("[data-bai]");
