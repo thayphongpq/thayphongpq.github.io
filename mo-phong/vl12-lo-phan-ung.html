@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Lò phản ứng hạt nhân – thanh điều khiển (3D) | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng 3D lò phản ứng hạt nhân: kéo thanh điều khiển để đổi hệ số nhân nơtron k, xem phản ứng dây chuyền dưới hạn, tới hạn, vượt hạn; công suất, nhiệt độ nước làm mát, bơm làm mát, dập lò khẩn cấp; tách lớp nắp lò, thanh điều khiển, thanh nhiên liệu (Vật lí 12, Bài 22). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Lò phản ứng hạt nhân – thanh điều khiển (3D)</span><span class="en">Nuclear reactor – control rods (3D)</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 22: Phản ứng hạt nhân và năng lượng liên kết (phản ứng phân hạch, phản ứng dây chuyền, lò phản ứng)</span><span class="en dong">Physics 12 – Lesson 22: Nuclear reactions and binding energy (fission, chain reactions, reactors)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hình 3D thùng lò phản ứng chứa nước, chín thanh nhiên liệu màu cam, bốn thanh điều khiển màu xám kéo lên xuống từ nắp lò, các nơtron bay ra từ thanh nhiên liệu, ống nước lạnh vào và nước nóng ra"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Công suất và nhiệt độ theo thời gian</span><span class="en">Power and temperature against time</span></h2>
+        <canvas id="dt" width="640" height="260" aria-label="Đồ thị công suất lò và nhiệt độ nước làm mát theo thời gian"></canvas>
+        <div class="ket-qua" id="kq"><span class="vi">Kéo thanh Độ cắm sâu xuống từng chút để rút thanh điều khiển lên. Khi k lớn hơn 1, công suất tăng rồi ổn định nhờ nước nóng lên.</span><span class="en">Lower the Insertion slider a little at a time to raise the control rods. When k is above 1 the power rises, then settles as the water heats up.</span></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="ins"><span><span class="vi">Độ cắm sâu của thanh điều khiển</span><span class="en">Control rod insertion</span></span><output id="ins-ra">50 %</output></label>
+          <input type="range" id="ins" min="0" max="1" step="0.01" value="0.5">
+        </div>
+        <div class="dk-dong">
+          <label for="bom"><span><span class="vi">Lưu lượng bơm nước làm mát</span><span class="en">Coolant pump flow</span></span><output id="bom-ra">100 %</output></label>
+          <input type="range" id="bom" min="0" max="100" step="5" value="100">
+        </div>
+        <div class="dk-dong">
+          <label for="tach"><span><span class="vi">Tách lớp các bộ phận</span><span class="en">Explode the parts</span></span><output id="tach-ra">0 %</output></label>
+          <input type="range" id="tach" min="0" max="1" step="0.05" value="0">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="dap"><span class="vi">Dập lò khẩn cấp</span><span class="en">Emergency shutdown</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Khởi động lại</span><span class="en">Restart</span></button>
+          <button type="button" class="nut nut--phu" id="xem2d"><span class="vi">Xem 2D (máy yếu)</span><span class="en">2D view (slow devices)</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích phản ứng phân hạch dây chuyền và hệ số nhân nơtron k; nêu vai trò của thanh nhiên liệu, thanh điều khiển và nước làm mát trong lò phản ứng; phân biệt dưới hạn (k &lt; 1), tới hạn (k = 1), vượt hạn (k &gt; 1).</span><span class="en dong">Explain the fission chain reaction and the neutron multiplication factor k; state what the fuel rods, control rods and coolant do in a reactor; tell subcritical (k &lt; 1), critical (k = 1) and supercritical (k &gt; 1) apart.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Kéo thanh Tách lớp lên 100 %. Kể tên từng bộ phận và vai trò của nó.</span><span class="en dong">Move the Explode slider to 100 %. Name each part and its job.</span></li>
+          <li><span class="vi">Giảm độ cắm sâu từ 50 % xuống 40 %. Theo dõi k, công suất và nhiệt độ cho đến khi ổn định. Ghi lại.</span><span class="en dong">Lower the insertion from 50 % to 40 %. Watch k, the power and the temperature until they settle. Write them down.</span></li>
+          <li><span class="vi">Giảm bơm làm mát còn 50 %. Nhiệt độ và công suất thay đổi thế nào?</span><span class="en dong">Cut the coolant pump to 50 %. How do the temperature and the power change?</span></li>
+          <li><span class="vi">Bấm Dập lò khẩn cấp. Quan sát số nơtron và công suất.</span><span class="en dong">Press Emergency shutdown. Watch the neutrons and the power.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao cắm thanh điều khiển sâu hơn thì công suất lò giảm?</span><span class="en dong">Why does pushing the control rods further in lower the reactor's power?</span></li>
+          <li><span class="vi">Trong lò đang chạy ổn định, hệ số k bằng bao nhiêu? Vì sao?</span><span class="en dong">What is k when the reactor runs steadily? Why?</span></li>
+          <li><span class="vi">Nếu mất bơm làm mát, điều gì có thể xảy ra? Lò cần những cơ chế an toàn nào?</span><span class="en dong">What could happen if the coolant pumps fail? What safety systems does a reactor need?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, không chép mã hay hình từ trang khác. Đây là mô hình rất đơn giản để học: k = 1,06 − 0,12·(độ cắm sâu) − 0,0003·(T − 290), số nơtron N tăng theo dN/dt = (k − 1)N/Λ với Λ = 0,1 s (đã làm chậm), công suất P = 100·N MW, nước nóng lên theo C·dT/dt = P − 5q(T − 280). Số liệu chỉ để so sánh, không phải thông số lò thật.</span><span class="en dong">Simulation written for Góc Lý - Tin, with no code or images copied from other sites. This is a very simple teaching model: k = 1.06 − 0.12·(insertion) − 0.0003·(T − 290), the neutron number grows as dN/dt = (k − 1)N/Λ with Λ = 0.1 s (slowed down), power P = 100·N MW, and the water heats as C·dT/dt = P − 5q(T − 280). The numbers are for comparison only, not real reactor data.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="ba-chieu.js?v=1"></script>
+<script src="vl12-lo-phan-ung.js?v=1"></script>
+</body>
+</html>

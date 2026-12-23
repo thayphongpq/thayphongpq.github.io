@@ -155,6 +155,7 @@
     { ten: "Mô hình sóng điện từ", lop: "12", bai: "Bài 19", tep: "vl12-song-dien-tu.html", anh: "song-dien-tu.svg" },
     { ten: "Cấu trúc hạt nhân (3D)", lop: "12", bai: "Bài 21", tep: "vl12-cau-truc-hat-nhan.html", anh: "cau-truc-hat-nhan.svg" },
     { ten: "Độ hụt khối – năng lượng liên kết hạt nhân", lop: "12", bai: "Bài 22", tep: "vl12-nang-luong-lien-ket.html", anh: "nang-luong-lien-ket.svg" },
+    { ten: "Lò phản ứng hạt nhân – thanh điều khiển (3D)", lop: "12", bai: "Bài 22", tep: "vl12-lo-phan-ung.html", anh: "lo-phan-ung.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
   ];
   function theMoPhong(t) {
