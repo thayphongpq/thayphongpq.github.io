@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mức độ câu hỏi theo đề | Góc Lý - Tin</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style.css?v=22">
+<style>
+.md { max-width: 900px; margin: 0 auto; padding: 16px; }
+.md-cau { background: #fff; border-radius: 10px; padding: 10px 14px; margin: 8px 0; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.md-cau h3 { margin: 0 0 4px; font-size: 16px; }
+.nhan-md { display: inline-block; font-size: 13px; font-weight: 700; padding: 1px 9px; border-radius: 999px; margin-left: 6px; }
+.nhan-md--NB { background: #e6f4ea; color: #1f6b38; }
+.nhan-md--TH { background: #fff3d6; color: #8a5a00; }
+.nhan-md--VD { background: #fde3e3; color: #a3302c; }
+.md-y { margin: 4px 0 0; padding-left: 18px; font-size: 15px; }
+.md-tk { background: var(--giay); border-radius: 8px; padding: 8px 12px; }
+.md-de { font-size: 15px; color: var(--mo); }
+</style>
+</head>
+<body>
+<main class="md" id="md"><p>Đang tải…</p></main>
+<script src="trac-nghiem.js?v=6"></script>
+<script>
+(function () {
+  const TN = window.TracNghiem, hop = document.getElementById("md");
+  const tep = "de/" + (new URLSearchParams(location.search).get("de") || "thaythanh-b10").replace(/[^\w-]/g, "") + ".txt";
+  const nhan = function (m) { return '<span class="nhan-md nhan-md--' + m + '">' + ({ NB: "Nhận biết", TH: "Thông hiểu", VD: "Vận dụng" }[m] || "?") + "</span>"; };
+  Promise.all([fetch("de/muc-do.json?t=" + Date.now()).then(function (r) { return r.json(); }), fetch(tep).then(function (r) { if (!r.ok) throw 0; return r.text(); })])
+    .then(function (kq) {
+      const md = kq[0][tep], de = TN.phanTich(kq[1]);
+      if (!md) { hop.innerHTML = "<p>Đề này chưa được gắn mức độ.</p>"; return; }
+      const dem = { NB: 0, TH: 0, VD: 0 }, khoa = ["P1", "P2", "P3"];
+      let html = "";
+      de.phan.forEach(function (p, pi) {
+        const ds = md[khoa[pi]] || [];
+        html += "<h2>" + TN.esc(p.ten || "Phần " + (pi + 1)) + "</h2>";
+        p.cau.forEach(function (c, ci) {
+          const m = ds[ci];
+          let dau = "", them = "";
+          if (Array.isArray(m)) {
+            m.forEach(function (x) { dem[x]++; });
+            them = '<ul class="md-y">' + c.y.map(function (y, yi) { return "<li>" + y.nhan + ") " + TN.dinhDang(y.noiDung) + " " + nhan(m[yi]) + "</li>"; }).join("") + "</ul>";
+          } else if (m) { dem[m]++; dau = nhan(m); }
+          html += '<div class="md-cau"><h3>Câu ' + TN.esc(c.so) + dau + '</h3><div class="md-de">' + TN.dinhDang(c.deBai) + "</div>" + them + "</div>";
+        });
+      });
+      hop.innerHTML = '<a class="quay-lai" href="./#/vat-ly/thi-thu">‹ Thi thử Vật lý</a><h1>Mức độ từng câu: ' + TN.esc(tep.replace(/^de\/|\.txt$/g, "")) + "</h1>" +
+        '<p class="md-tk">Tổng (câu nhiều lựa chọn, câu trả lời ngắn và từng ý đúng sai): ' + nhan("NB") + " " + dem.NB + " · " + nhan("TH") + " " + dem.TH + " · " + nhan("VD") + " " + dem.VD + "</p>" + html;
+      const ve = function () { if (window.renderMathInElement) renderMathInElement(hop, { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false }); else setTimeout(ve, 200); };
+      ve();
+    })
+    .catch(function () { hop.innerHTML = "<p>Không tải được đề.</p>"; });
+})();
+</script>
+</body>
+</html>
