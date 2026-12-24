@@ -8,6 +8,7 @@ A. Chất vấn người gọi một cách thận trọng về món quà tặng.
 B. Chia sẻ thông tin về cuộc gọi và xin tư vấn từ người thân.
 C. Liên lạc trực tiếp với cơ quan hải quan để xác minh thông tin.
 *D. Thanh toán thuế theo yêu cầu mà không xác minh thông tin.
+Lời giải: Đây là dấu hiệu lừa đảo qua điện thoại: cơ quan nhà nước không yêu cầu chuyển tiền vào tài khoản cá nhân qua cuộc gọi. Chị B không nên chuyển tiền khi chưa xác minh; các việc thận trọng hỏi lại, hỏi người thân hay liên hệ trực tiếp cơ quan hải quan đều nên làm. **Chọn D**
 
 Câu 2. Cho các bộ chọn CSS sau:
 ```
@@ -26,12 +27,14 @@ A. AI quyết định độ tuổi lao động của con người.
 B. Các công việc đòi hỏi sự thấu hiểu cảm xúc bị AI thay thế.
 *C. AI thúc đẩy tự động hóa các công việc có tính lặp lại.
 D. Lao động phổ thông bị AI thay thế hoàn toàn.
+Lời giải: AI làm tốt các công việc có tính lặp lại nên thúc đẩy tự động hóa chúng; AI không thay thế hoàn toàn lao động phổ thông, cũng không thay thế được các công việc cần thấu hiểu cảm xúc. **Chọn C**
 
 Câu 4. Phương án nào sau đây chỉ ra ưu điểm của giao tiếp trên không gian mạng?
 A. Luôn quan sát được thái độ của người nói.
 *B. Tạo cơ hội mở rộng các mối quan hệ xã hội.
 C. Không phụ thuộc vào thiết bị công nghệ.
 D. Đảm bảo tin cậy và bảo mật thông tin tuyệt đối.
+Lời giải: Giao tiếp trên mạng giúp kết nối với nhiều người ở xa, mở rộng các mối quan hệ xã hội; nhưng không luôn thấy thái độ người nói, phụ thuộc thiết bị và không bảo mật tuyệt đối. **Chọn B**
 
 Câu 5. Giao thức TCP **không** có vai trò nào sau đây?
 *A. Quy định cách thức định tuyến cho gói tin khi truyền.
@@ -45,6 +48,7 @@ A. h1
 B. th
 *C. title
 D. head
+Lời giải: Tiêu đề trang (hiện trên thanh tab của trình duyệt) khai báo bằng phần tử `title`, đặt trong phần `head`; `h1` là tiêu đề nội dung, `th` là ô tiêu đề của bảng. **Chọn C**
 
 Câu 7. Việc chia sẻ một thư mục trên máy tính với quyền đọc cho một hoặc một nhóm người dùng trên các máy tính khác trong cùng mạng LAN có các thao tác sau:
 (1) Thiết lập quyền đọc cho người dùng.
@@ -56,6 +60,7 @@ A. (3), (1), (2), (4).
 B. (1), (4), (2), (3).
 C. (1), (2), (3), (4).
 *D. (3), (2), (4), (1).
+Lời giải: Trình tự: mở ứng dụng quản lí tệp (3), tìm và chọn thư mục (2), chọn người dùng hoặc nhóm người dùng (4), rồi thiết lập quyền đọc cho họ (1). **Chọn D**
 
 Câu 8. Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:
 ```
@@ -81,6 +86,7 @@ Câu 9. Phương án nào sau đây mô tả đặc trưng của Trí tuệ nhâ
 B. Xác thực danh tính người dùng thông qua sinh trắc học.
 C. Phân tích dữ liệu để đưa ra dự đoán hoặc phân loại đối tượng.
 D. Tìm kiếm và trả về thông tin có sẵn từ cơ sở dữ liệu lớn.
+Lời giải: Trí tuệ nhân tạo sinh (Generative AI) tạo ra nội dung mới như văn bản, hình ảnh, âm thanh, mã nguồn; nhận dạng sinh trắc, dự đoán, phân loại hay tìm kiếm thông tin có sẵn không phải đặc trưng của AI sinh. **Chọn A**
 
 Câu 10. Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:
 ```
@@ -106,12 +112,14 @@ A. Terabyte, Megabyte, Gigabyte.
 B. Megabyte, Terabyte, Gigabyte.
 *C. Megabyte, Gigabyte, Terabyte.
 D. Gigabyte, Megabyte, Terabyte.
+Lời giải: 1 GB = 1024 MB và 1 TB = 1024 GB nên thứ tự tăng dần là Megabyte, Gigabyte, Terabyte. **Chọn C**
 
 Câu 12. Nếu thấy bài đăng trên mạng xã hội kêu gọi cộng đồng quyên góp để ủng hộ một hoàn cảnh khó khăn, hành động nào sau đây vừa đảm bảo an toàn vừa thể hiện có tính nhân văn?
 A. Xem qua và không quan tâm bài đăng.
 B. Bình luận không ủng hộ người đăng tin.
 C. Lập tức chia sẻ bài đăng lên trang cá nhân.
 *D. Tìm hiểu kĩ nguồn tin trước khi quyên góp.
+Lời giải: Thông tin kêu gọi quyên góp trên mạng có thể là lừa đảo; tìm hiểu kĩ nguồn tin trước khi quyên góp vừa an toàn vừa giúp được người thật sự cần. **Chọn D**
 
 Câu 13. Bảng dữ liệu lưu trữ thông tin nhập hàng của một cửa hàng có các cột sau: Mã hóa đơn, Mã hàng, Ngày nhập, Số lượng, Giá nhập. Cần cập nhật dữ liệu cho bảng này trong trường hợp nào sau đây?
 A. Thống kê số lượng mã hàng được nhập vào ngày 20/11/2025.
@@ -125,6 +133,7 @@ A. Thị giác máy tính.
 B. Điều khiển rô-bốt.
 *C. Xử lí ngôn ngữ tự nhiên.
 D. Học máy.
+Lời giải: Xử lí ngôn ngữ tự nhiên (NLP) là lĩnh vực của AI giúp máy tính hiểu và xử lí ngôn ngữ của con người; thị giác máy tính xử lí hình ảnh. **Chọn C**
 
 Câu 15. Lựa chọn ngôn ngữ lập trình Python hoặc C++ để tìm hiểu đoạn chương trình sau:
 ```
@@ -159,6 +168,7 @@ A. Kiểu số La Mã in hoa, bắt đầu từ V.
 B. Kiểu chữ cái in hoa, bắt đầu từ E.
 C. Kiểu số La Mã in thường, bắt đầu từ v.
 *D. Kiểu số nguyên, bắt đầu từ 5.
+Lời giải: Thẻ `ol` không có thuộc tính `type` nên dùng kiểu số mặc định (1, 2, 3…); thuộc tính `start="5"` cho danh sách bắt đầu từ 5, nên hai mục hiển thị là 5 và 6. **Chọn D**
 
 Câu 17. Cho đoạn mã HTML và CSS sau:
 ```
@@ -180,42 +190,49 @@ A. `<img href="anhtotnghiep.jpg" width="800px" height="300px">`
 *B. `<img src="anhtotnghiep.jpg" width="800" height="300">`
 C. `<img href="anhtotnghiep" width="800" height="300">`
 D. `<img src="anhtotnghiep" width="800px" height="300px">`
+Lời giải: Thẻ `img` dùng thuộc tính `src` (không phải `href`) để chỉ tệp ảnh, phải ghi đủ tên tệp kèm phần mở rộng `.jpg`; `width`, `height` ghi số pixel, không cần chữ px. **Chọn B**
 
 Câu 19. Phương án nào sau đây chỉ ra một thao tác khai thác cơ sở dữ liệu?
 A. Xóa bộ.
 *B. Tìm kiếm.
 C. Chỉnh sửa.
 D. Thêm mới.
+Lời giải: Khai thác cơ sở dữ liệu là truy xuất thông tin như tìm kiếm, sắp xếp, thống kê, kết xuất; thêm, sửa, xóa là cập nhật dữ liệu. **Chọn B**
 
 Câu 20. Ứng dụng nào sau đây là một Chatbot có sử dụng Trí tuệ nhân tạo?
 A. Notepad.
 B. Unikey.
 *C. Gemini.
 D. Calculator.
+Lời giải: Gemini là chatbot AI của Google; Notepad là trình soạn thảo, Unikey là bộ gõ tiếng Việt, Calculator là máy tính bỏ túi. **Chọn C**
 
 Câu 21. Người làm nghề lập trình thiết bị có khả năng nào sau đây?
 A. Phân tích số liệu thống kê.
 *B. Thiết kế và cài đặt thuật toán.
 C. Bảo trì mạng máy tính.
 D. Bảo trì cơ sở dữ liệu.
+Lời giải: Người lập trình thiết bị cần thiết kế và cài đặt thuật toán, viết chương trình điều khiển thiết bị; phân tích số liệu, bảo trì mạng hay cơ sở dữ liệu là công việc của nghề khác. **Chọn B**
 
 Câu 22. Người quản trị cơ sở dữ liệu cần làm công việc nào sau đây để xác định quyền truy cập đối với từng nhóm người dùng khác nhau?
 A. Sao lưu dự phòng dữ liệu.
 *B. Phân quyền truy cập dữ liệu.
 C. Điều chỉnh cấu trúc cơ sở dữ liệu.
 D. Tìm kiếm dữ liệu theo yêu cầu.
+Lời giải: Để xác định nhóm người dùng nào được xem, sửa dữ liệu nào, người quản trị cơ sở dữ liệu phân quyền truy cập. **Chọn B**
 
 Câu 23. Nghề nào sau đây thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin?
 A. Quản trị cơ sở dữ liệu.
 B. Bảo mật hệ thống thông tin.
 C. Quản trị mạng máy tính.
 *D. Sửa chữa và bảo trì máy tính.
+Lời giải: Theo SGK, sửa chữa và bảo trì máy tính thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin; quản trị cơ sở dữ liệu, bảo mật hệ thống thông tin, quản trị mạng thuộc nhóm nghề quản trị. **Chọn D**
 
 Câu 24. Phương án nào sau đây nêu đúng công việc chính của người làm nghề sửa chữa và bảo trì máy tính?
 *A. Lắp đặt, sửa chữa phần cứng máy tính.
 B. Quản lí và duy trì một hệ thống thông tin.
 C. Cải thiện hiệu suất hoạt động hệ thống mạng.
 D. Xây dựng, phát triển hệ thống mạng máy tính.
+Lời giải: Công việc chính của nghề sửa chữa và bảo trì máy tính là lắp đặt, sửa chữa, bảo trì phần cứng máy tính; các phương án còn lại là việc của quản trị hệ thống thông tin, quản trị mạng. **Chọn A**
 
 PHẦN II. Câu trắc nghiệm đúng sai - Phần chung
 Câu 1. Người quản trị trang web Đoàn thanh niên của một trường trung học phổ thông đã tạo biểu mẫu bằng đoạn mã HTML sau để các bạn học sinh đăng kí tham gia các hoạt động văn nghệ, thể thao trong trường:
