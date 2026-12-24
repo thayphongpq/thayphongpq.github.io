@@ -167,5 +167,117 @@
    "VD",
    "VD"
   ]
+ },
+ "de/thaythanh-b21.txt": {
+  "P1": [
+   "TH",
+   "NB",
+   "TH",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "TH",
+   "TH",
+   "TH",
+   "NB",
+   "NB",
+   "TH",
+   "NB",
+   "TH",
+   "NB",
+   "NB"
+  ],
+  "P2": [
+   [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   [
+    "TH",
+    "VD",
+    "TH",
+    "NB"
+   ],
+   [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ]
+  ],
+  "P3": [
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD"
+  ]
+ },
+ "de/thaythanh-b20.txt": {
+  "P1": [
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "VD"
+  ],
+  "P2": [
+   [
+    "NB",
+    "TH",
+    "NB",
+    "TH"
+   ],
+   [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   [
+    "TH",
+    "TH",
+    "VD",
+    "TH"
+   ],
+   [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ]
+  ],
+  "P3": [
+   "TH",
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD"
+  ]
  }
 }
