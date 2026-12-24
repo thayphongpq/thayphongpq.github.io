@@ -1005,5 +1005,173 @@
    "VD",
    "VD"
   ]
+ },
+ "de/thaythanh-a21.txt": {
+  "P1": [
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "NB",
+   "TH"
+  ],
+  "P2": [
+   [
+    "VD",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   [
+    "TH",
+    "TH",
+    "VD",
+    "TH"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ]
+  ],
+  "P3": [
+   "TH",
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD"
+  ]
+ },
+ "de/thaythanh-a20.txt": {
+  "P1": [
+   "NB",
+   "NB",
+   "TH",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "VD",
+   "TH",
+   "TH"
+  ],
+  "P2": [
+   [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "NB"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ]
+  ],
+  "P3": [
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD"
+  ]
+ },
+ "de/thaythanh-a19.txt": {
+  "P1": [
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "TH",
+   "NB",
+   "TH",
+   "NB",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH",
+   "TH"
+  ],
+  "P2": [
+   [
+    "NB",
+    "NB",
+    "NB",
+    "TH"
+   ],
+   [
+    "TH",
+    "TH",
+    "VD",
+    "TH"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ]
+  ],
+  "P3": [
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD"
+  ]
  }
 }
