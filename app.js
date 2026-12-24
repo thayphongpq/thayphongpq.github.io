@@ -745,6 +745,7 @@
     if (!dsAzota.length) return "";
     return '<p class="de-azota__gt">Đề có dấu <b>›</b> làm ngay trên trang này: ghi họ tên và lớp rồi bấm <b>Bắt đầu làm bài</b>. Nộp bài xong xem được điểm, đáp án và gợi ý từng bước. ' +
       "Đề có dấu <b>↗</b> mở trên Azota (không cần tài khoản). Ôn cách bấm máy: <a href=\"casio-580vnx.html\"><b>Bấm máy Casio fx-580VN X cho bài Vật lí ›</b></a></p>" +
+      "<p><a class=\"nut\" style=\"margin-top:0\" href=\"luyen-muc-do.html\">Luyện theo mức độ: nhận biết, thông hiểu, vận dụng ›</a></p>" +
       '<div class="muc-luc">' + AZ.nhom.map(function (n) {
         return '<button type="button" class="chip" data-cuon="' + esc(n.id) + '">' + esc(n.ten) + "</button>";
       }).join("") + "</div>" + AZ.nhom.map(nhomAzota).join("");

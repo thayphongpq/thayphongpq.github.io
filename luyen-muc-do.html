@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện Vật lí theo mức độ | Góc Lý - Tin</title>
+<meta name="description" content="Luyện câu hỏi Vật lí theo mức độ nhận biết, thông hiểu, vận dụng, lấy ngẫu nhiên từ các đề thi thử tốt nghiệp THPT, có lời giải ngay sau mỗi câu.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style.css?v=22">
+<style>
+.lm { max-width: 860px; margin: 0 auto; padding: 16px; }
+.lm h1 { font-size: 26px; margin: 4px 0 6px; }
+.lm-gt { color: var(--mo); margin: 0 0 14px; }
+.lm-chon { background: var(--trang); border: 1px solid var(--vien); border-radius: 12px; padding: 14px 16px; display: grid; gap: 12px; }
+.lm-nhom { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.lm-nhom > b { min-width: 92px; font-size: 15px; }
+.lm-nhom label { display: inline-flex; align-items: center; gap: 4px; padding: 5px 11px; border: 1px solid var(--vien); border-radius: 999px; cursor: pointer; font-size: 15px; background: var(--giay); }
+.lm-nhom input { accent-color: var(--ly); }
+.lm-nut { font: inherit; font-weight: 700; border: 0; border-radius: 10px; padding: 10px 18px; background: var(--ly); color: #fff; cursor: pointer; }
+.lm-nut--phu { background: var(--tin); }
+.lm-nut:disabled { opacity: .5; cursor: default; }
+.lm-diem { position: sticky; top: 0; z-index: 5; background: var(--giay); padding: 8px 0; font-weight: 700; border-bottom: 1px solid var(--vien); margin: 12px 0 4px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.lm-cau { background: var(--trang); border: 1px solid var(--vien); border-radius: 12px; padding: 12px 16px; margin: 12px 0; }
+.lm-cau h3 { margin: 0 0 2px; font-size: 17px; }
+.lm-nguon { font-size: 13px; color: var(--mo); margin-bottom: 6px; }
+.nhan-md { display: inline-block; font-size: 13px; font-weight: 700; padding: 1px 9px; border-radius: 999px; margin-left: 6px; vertical-align: 2px; }
+.nhan-md--NB { background: #e6f4ea; color: #1f6b38; }
+.nhan-md--TH { background: #fff3d6; color: #8a5a00; }
+.nhan-md--VD { background: #fde3e3; color: #a3302c; }
+.lm-lc { display: grid; gap: 6px; margin-top: 8px; }
+.lm-lc button, .lm-ds button { font: inherit; text-align: left; display: flex; gap: 8px; align-items: flex-start; padding: 8px 12px; border: 1px solid var(--vien); border-radius: 10px; background: var(--giay); cursor: pointer; color: inherit; }
+.lm-lc button:disabled, .lm-ds button:disabled { cursor: default; }
+.lm-lc .nhan { font-weight: 700; min-width: 1.4em; }
+.lm .dung { border-color: #2e8b57 !important; background: #e6f4ea !important; }
+.lm .sai { border-color: #c0392b !important; background: #fde3e3 !important; }
+.lm-y { background: var(--giay); border-left: 4px solid var(--tin); padding: 6px 10px; margin: 8px 0; border-radius: 6px; }
+.lm-ds { display: flex; gap: 8px; }
+.lm-tl { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.lm-tl input { font: inherit; padding: 8px 10px; border: 1px solid var(--vien); border-radius: 8px; width: 150px; }
+.lm-kq { margin-top: 10px; padding: 8px 12px; border-radius: 8px; background: var(--tin-nhat); font-size: 15px; }
+.lm-kq b.ok { color: #1f6b38; } .lm-kq b.ko { color: #a3302c; }
+.lm img.cau__hinh { max-width: 100%; height: auto; display: block; margin: 8px 0; }
+.lm-het { text-align: center; padding: 16px; background: var(--trang); border: 1px solid var(--vien); border-radius: 12px; }
+</style>
+</head>
+<body>
+<main class="lm" id="lm">
+  <a class="quay-lai" href="./#/vat-ly/thi-thu">‹ Thi thử Vật lý</a>
+  <h1>Luyện Vật lí theo mức độ</h1>
+  <p class="lm-gt">Câu hỏi lấy ngẫu nhiên từ các đề thi thử trên trang. Mỗi câu có lời giải ngay sau khi em trả lời. Trang chỉ để luyện, không gửi điểm cho thầy cô.</p>
+  <form class="lm-chon" id="chon">
+    <div class="lm-nhom"><b>Mức độ</b>
+      <label><input type="radio" name="md" value="NB"> Nhận biết</label>
+      <label><input type="radio" name="md" value="TH" checked> Thông hiểu</label>
+      <label><input type="radio" name="md" value="VD"> Vận dụng</label>
+      <label><input type="radio" name="md" value="*"> Trộn cả ba</label>
+    </div>
+    <div class="lm-nhom"><b>Dạng câu</b>
+      <label><input type="radio" name="dang" value="*" checked> Tất cả</label>
+      <label><input type="radio" name="dang" value="mc"> Nhiều lựa chọn</label>
+      <label><input type="radio" name="dang" value="ds"> Đúng/sai từng ý</label>
+      <label><input type="radio" name="dang" value="tl"> Trả lời ngắn</label>
+    </div>
+    <div class="lm-nhom"><b>Lớp</b>
+      <label><input type="radio" name="lop" value="12" checked> Lớp 12 (thi tốt nghiệp)</label>
+      <label><input type="radio" name="lop" value="11"> Lớp 11 (cuối kì 1)</label>
+    </div>
+    <div class="lm-nhom"><b>Số câu</b>
+      <label><input type="radio" name="so" value="10"> 10</label>
+      <label><input type="radio" name="so" value="20" checked> 20</label>
+      <label><input type="radio" name="so" value="30"> 30</label>
+    </div>
+    <div><button class="lm-nut" type="submit" id="batDau">Bắt đầu luyện</button></div>
+  </form>
+  <div id="vung"></div>
+</main>
+<script src="noi-dung.js"></script>
+<script src="trac-nghiem.js?v=7"></script>
+<script>
+(function () {
+  "use strict";
+  const TN = window.TracNghiem, vung = document.getElementById("vung"), form = document.getElementById("chon");
+  const TEN_MD = { NB: "Nhận biết", TH: "Thông hiểu", VD: "Vận dụng" };
+  const nhan = function (m) { return '<span class="nhan-md nhan-md--' + m + '">' + TEN_MD[m] + "</span>"; };
+  const tenDe = {};
+  try { DE_THI.forEach(function (d) { if (d.tep) tenDe[d.tep] = d.ten.replace(/^Thi thử TN THPT\s*[–-]\s*/, ""); }); } catch (e) {}
+  const boNho = {};
+  let mucDo = null;
+
+  function napTep(tep) {
+    if (!boNho[tep]) boNho[tep] = fetch(tep).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(TN.phanTich).catch(function () { return null; });
+    return boNho[tep];
+  }
+  function tron(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function anh(ds, alt) {
+    return (ds || []).map(function (h) { return /^https?:\/\//i.test(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" loading="lazy" alt="' + alt + '" src="' + TN.esc(h) + '">' : ""; }).join("");
+  }
+  function veToan(el) {
+    const ve = function () { if (window.renderMathInElement) renderMathInElement(el, { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false }); else setTimeout(ve, 200); };
+    ve();
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const f = new FormData(form), md = f.get("md"), dang = f.get("dang"), lop = f.get("lop"), so = +f.get("so");
+    const nut = document.getElementById("batDau");
+    nut.disabled = true; vung.innerHTML = "<p>Đang lấy câu hỏi…</p>";
+    (mucDo ? Promise.resolve(mucDo) : fetch("de/muc-do.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (j) { mucDo = j; return j; }))
+      .then(function (j) {
+        const tep = Object.keys(j).filter(function (k) { return k.indexOf("de/") === 0 && (/vl11-/.test(k) ? "11" : "12") === lop; });
+        return Promise.all(tep.map(function (t) { return napTep(t).then(function (de) { return { tep: t, de: de, md: j[t] }; }); }));
+      })
+      .then(function (ds) {
+        const kho = [], khoa = ["P1", "P2", "P3"];
+        ds.forEach(function (x) {
+          if (!x.de) return;
+          x.de.phan.forEach(function (p, pi) {
+            const m = x.md[khoa[pi]] || [];
+            p.cau.forEach(function (c, ci) {
+              const muc = m[ci];
+              if (c.loai === "ds" && Array.isArray(muc)) {
+                c.y.forEach(function (y, yi) { if (muc[yi] && (md === "*" || muc[yi] === md) && (dang === "*" || dang === "ds")) kho.push({ loai: "ds", c: c, yi: yi, md: muc[yi], tep: x.tep }); });
+              } else if (typeof muc === "string" && (c.loai === "mc" || c.loai === "tl") && (md === "*" || muc === md) && (dang === "*" || dang === c.loai)) {
+                kho.push({ loai: c.loai, c: c, md: muc, tep: x.tep });
+              }
+            });
+          });
+        });
+        nut.disabled = false;
+        if (!kho.length) { vung.innerHTML = "<p>Chưa có câu nào phù hợp. Em thử chọn mức độ hoặc dạng câu khác nhé.</p>"; return; }
+        veLuot(tron(kho).slice(0, so));
+      })
+      .catch(function () { nut.disabled = false; vung.innerHTML = "<p>Không tải được câu hỏi. Em kiểm tra mạng rồi thử lại.</p>"; });
+  });
+
+  function veLuot(ds) {
+    let html = '<div class="lm-diem" id="diem"></div>';
+    ds.forEach(function (u, i) {
+      const c = u.c;
+      let than = '<div class="lm-de">' + TN.dinhDang(c.deBai) + "</div>" + anh(c.hinh, "Hình minh họa");
+      if (u.loai === "mc") {
+        than += '<div class="lm-lc">' + c.luaChon.map(function (l, li) {
+          return '<button type="button" data-chon="' + li + '"><span class="nhan">' + TN.esc(l.nhan) + '.</span><span>' + TN.dinhDang(l.noiDung) + "</span></button>";
+        }).join("") + "</div>";
+      } else if (u.loai === "ds") {
+        const y = c.y[u.yi];
+        than += '<div class="lm-y"><b>' + TN.esc(y.nhan) + ")</b> " + TN.dinhDang(y.noiDung) + '</div><div class="lm-ds"><button type="button" data-ds="1">Đúng</button><button type="button" data-ds="0">Sai</button></div>';
+      } else {
+        than += '<div class="lm-tl"><input type="text" inputmode="decimal" aria-label="Câu trả lời" placeholder="Nhập đáp số"><button class="lm-nut lm-nut--phu" type="button" data-tl="1">Kiểm tra</button></div>';
+      }
+      html += '<article class="lm-cau" data-i="' + i + '"><h3>Câu ' + (i + 1) + nhan(u.md) + (u.loai === "ds" ? ' <small>(xét một ý đúng/sai)</small>' : "") + '</h3><div class="lm-nguon">' + TN.esc(tenDe[u.tep] || u.tep.replace(/^de\/|\.txt$/g, "")) + " · Câu " + TN.esc(c.so) + "</div>" + than + '<div class="lm-kq" hidden></div></article>';
+    });
+    html += '<div class="lm-het" id="het" hidden></div>';
+    const luot = document.createElement("div");
+    luot.innerHTML = html;
+    vung.innerHTML = "";
+    vung.appendChild(luot);
+    const kq = { dung: 0, lam: 0, tong: ds.length };
+    const capNhat = function () {
+      document.getElementById("diem").innerHTML = "Đúng " + kq.dung + " / đã làm " + kq.lam + " / " + kq.tong + ' câu <button class="lm-nut lm-nut--phu" type="button" id="moi" style="padding:4px 12px;font-size:14px">Lượt mới</button>';
+      document.getElementById("moi").onclick = function () { form.requestSubmit ? form.requestSubmit() : document.getElementById("batDau").click(); };
+      if (kq.lam === kq.tong) {
+        const h = document.getElementById("het"), pt = Math.round(kq.dung / kq.tong * 100);
+        h.hidden = false;
+        h.innerHTML = "<p><b>Em làm đúng " + kq.dung + "/" + kq.tong + " câu (" + pt + "%).</b> " + (pt >= 80 ? "Rất tốt, em thử mức độ cao hơn nhé." : pt >= 50 ? "Khá ổn, em xem lại lời giải những câu sai rồi luyện thêm lượt nữa." : "Em đọc kĩ lời giải các câu sai, ôn lại lí thuyết rồi luyện lại nhé.") + '</p><button class="lm-nut" type="button" id="moi2">Luyện lượt mới</button>';
+        document.getElementById("moi2").onclick = function () { window.scrollTo(0, 0); document.getElementById("batDau").click(); };
+      }
+    };
+    capNhat();
+    veToan(luot);
+
+    function hienKetQua(the, u, dung, them) {
+      kq.lam++; if (dung) kq.dung++;
+      const o = the.querySelector(".lm-kq");
+      const lg = u.c.loiGiai ? "<div>" + TN.dinhDang(u.c.loiGiai) + "</div>" + anh(u.c.hinhGiai, "Hình minh họa lời giải") : "<div>Câu này chưa có lời giải.</div>";
+      o.innerHTML = (dung ? '<b class="ok">Đúng rồi.</b> ' : '<b class="ko">Chưa đúng.</b> ') + (them || "") + lg;
+      o.hidden = false;
+      veToan(o);
+      capNhat();
+    }
+
+    luot.addEventListener("click", function (e) {
+      const b = e.target.closest("button"); if (!b) return;
+      const the = b.closest(".lm-cau"); if (!the) return;
+      const u = ds[+the.dataset.i];
+      if (b.dataset.chon != null) {
+        const nut = the.querySelectorAll("[data-chon]"), dungLi = u.c.luaChon.findIndex(function (l) { return l.dung; });
+        nut.forEach(function (n) { n.disabled = true; });
+        nut[dungLi].classList.add("dung");
+        const ok = +b.dataset.chon === dungLi;
+        if (!ok) b.classList.add("sai");
+        hienKetQua(the, u, ok, ok ? "" : "Đáp án đúng là " + TN.esc(u.c.luaChon[dungLi].nhan) + ". ");
+      } else if (b.dataset.ds != null) {
+        const nut = the.querySelectorAll("[data-ds]"), dapAn = !!u.c.y[u.yi].dung, chon = b.dataset.ds === "1";
+        nut.forEach(function (n) { n.disabled = true; if ((n.dataset.ds === "1") === dapAn) n.classList.add("dung"); });
+        if (chon !== dapAn) b.classList.add("sai");
+        hienKetQua(the, u, chon === dapAn, "Ý " + TN.esc(u.c.y[u.yi].nhan) + ") là <b>" + (dapAn ? "Đúng" : "Sai") + "</b>. ");
+      } else if (b.dataset.tl != null) {
+        const inp = the.querySelector("input"), v = inp.value.trim();
+        if (!v) { inp.focus(); return; }
+        inp.disabled = true; b.disabled = true;
+        const ok = TN.khop(v, u.c.dapAn);
+        inp.classList.add(ok ? "dung" : "sai");
+        hienKetQua(the, u, ok, "Đáp án: <b>" + TN.esc(String(u.c.dapAn).split(/[|;]/)[0]) + "</b>. ");
+      }
+    });
+    luot.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" && e.target.matches(".lm-tl input")) { e.preventDefault(); e.target.parentNode.querySelector("[data-tl]").click(); }
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -267,5 +267,5 @@
     return { cau: cau, lc: lc };
   }
 
-  window.TracNghiem = { phanTich: phanTich, buocGiai: buocGiai, cham: cham, dinhDang: dinhDang, dongChu: dongChu, khoiMa: khoiMa, daLam: daLam, esc: esc, taoThuTu: taoThuTu };
+  window.TracNghiem = { phanTich: phanTich, buocGiai: buocGiai, cham: cham, dinhDang: dinhDang, dongChu: dongChu, khoiMa: khoiMa, daLam: daLam, khop: khop, esc: esc, taoThuTu: taoThuTu };
 })();
