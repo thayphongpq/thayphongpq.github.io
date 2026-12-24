@@ -1,8 +1,171 @@
 {
-  "_ghiChu": "Mức độ từng câu theo ma trận đề tốt nghiệp THPT: NB nhận biết, TH thông hiểu, VD vận dụng. P1: 18 câu nhiều lựa chọn; P2: 4 câu đúng sai, mỗi câu ghi mức độ của ý a, b, c, d; P3: 6 câu trả lời ngắn.",
-  "de/thaythanh-b10.txt": {
-    "P1": ["NB","NB","NB","TH","TH","TH","NB","TH","NB","TH","TH","NB","NB","NB","NB","NB","TH","TH"],
-    "P2": [["TH","TH","TH","NB"],["NB","TH","TH","NB"],["TH","TH","VD","NB"],["NB","NB","TH","VD"]],
-    "P3": ["VD","VD","VD","VD","TH","VD"]
-  }
+ "_ghiChu": "Mức độ từng câu theo ma trận đề tốt nghiệp THPT: NB nhận biết, TH thông hiểu, VD vận dụng. P1: 18 câu nhiều lựa chọn; P2: 4 câu đúng sai, mỗi câu ghi mức độ của ý a, b, c, d; P3: 6 câu trả lời ngắn.",
+ "de/thaythanh-b10.txt": {
+  "P1": [
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "TH",
+   "NB",
+   "TH",
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH"
+  ],
+  "P2": [
+   [
+    "TH",
+    "TH",
+    "TH",
+    "NB"
+   ],
+   [
+    "NB",
+    "TH",
+    "TH",
+    "NB"
+   ],
+   [
+    "TH",
+    "TH",
+    "VD",
+    "NB"
+   ],
+   [
+    "NB",
+    "NB",
+    "TH",
+    "VD"
+   ]
+  ],
+  "P3": [
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "TH",
+   "VD"
+  ]
+ },
+ "de/thaythanh-b22.txt": {
+  "P1": [
+   "TH",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "TH",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH"
+  ],
+  "P2": [
+   [
+    "TH",
+    "TH",
+    "NB",
+    "TH"
+   ],
+   [
+    "NB",
+    "NB",
+    "TH",
+    "NB"
+   ],
+   [
+    "NB",
+    "TH",
+    "NB",
+    "TH"
+   ],
+   [
+    "VD",
+    "NB",
+    "NB",
+    "NB"
+   ]
+  ],
+  "P3": [
+   "TH",
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD"
+  ]
+ },
+ "de/thaythanh-b23.txt": {
+  "P1": [
+   "TH",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "NB",
+   "NB",
+   "NB",
+   "TH",
+   "TH",
+   "TH"
+  ],
+  "P2": [
+   [
+    "NB",
+    "TH",
+    "NB",
+    "NB"
+   ],
+   [
+    "NB",
+    "NB",
+    "TH",
+    "NB"
+   ],
+   [
+    "NB",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ]
+  ],
+  "P3": [
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD",
+   "VD"
+  ]
+ }
 }
