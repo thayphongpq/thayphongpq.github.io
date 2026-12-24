@@ -860,7 +860,7 @@
         return '<a class="lien-ket__muc" href="' + x[0] + '"><b>' + esc(x[1]) + ' ›</b><span class="phu">' + esc(x[2]) + "</span></a>";
       }).join("") + "</div>") +
       khoi("Thi thử tốt nghiệp THPT", '<div class="thi-thu-mon">' + (dsAzota.length ? '<a class="nut" href="#/vat-ly/thi-thu">' + dsAzota.length + " đề thi thử Vật lý ›</a>" : "") + '<a class="nut nut--phu" href="#/vat-ly/12">Vật lý 12 ›</a><a class="nut nut--phu" href="#/tin-hoc/12">Tin học 12 ›</a></div>' +
-        dsDeHTML(dsDe.filter(laThiThu).slice(0, 5), "Đề thi thử đang được biên soạn, sắp có."), "", "", "thi-thu") +
+        dsDeHTML(dsDe.filter(function (x) { return laThiThu(x) && !laDinhKi(x); }).slice(0, 5), "Đề thi thử đang được biên soạn, sắp có."), "", "", "thi-thu") +
       khoi("Video mới đăng", luoiVideo(dsVideo.slice(0, 4)), "#/video", "Xem tất cả") +
       (dsDe.some(function (d) { return !laThiThu(d) && !laDinhKi(d); }) ? khoi("Trắc nghiệm luyện tập mới", dsDeHTML(dsDe.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }).slice(0, 5))) : "") +
       (dsTaiLieu.length ? khoi("Tài liệu mới", dsTL(dsTaiLieu.slice(0, 6))) : "") +
@@ -1640,7 +1640,7 @@
       (bh.length ? khoi("Bài học", '<ul class="ds">' + bh.map(dongBai).join("") + "</ul>") : "") +
       (d.length ? khoi("Trắc nghiệm online", dsDeHTML(d)) : "") +
       (kt.length ? khoi("Kiểm tra định kì", '<ul class="ds">' + kt.map(dongKi).join("") + "</ul>") : "") +
-      (az.length ? khoi("Đề thi thử trên Azota", '<ul class="ds">' + az.slice(0, 40).map(function (x) {
+      (az.length ? khoi("Đề thi thử tốt nghiệp THPT", '<ul class="ds">' + az.slice(0, 40).map(function (x) {
         return dongAzota(Object.assign({}, x, { ten: x.ten || x.bo + " – " + x.tenNhom }));
       }).join("") + "</ul>", "#/vat-ly/thi-thu", "Xem tất cả ›") : "") +
       (v.length ? khoi("Video", luoiVideo(v)) : "") + (t.length ? khoi("Tài liệu", dsTL(t)) : "") +
