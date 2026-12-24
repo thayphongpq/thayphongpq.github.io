@@ -96,7 +96,7 @@
   }
   // Bỏ qua câu nhắc tới hình, bảng hay thông tin ở câu khác mà tệp đề không có kèm, để học sinh không gặp câu thiếu dữ kiện.
   const R_THIEU = /(như hình|hình (bên|vẽ|dưới|trên|sau)|đồ thị (bên|dưới|như|hình)|bảng (sau|bên|dưới|số liệu)|cho bảng|trạng thái \(?[12]\)?|thông tin (trên|ở trên|sau)|câu (trên|trước))/i;
-  function thieu(c, chu) { return !c.hinh.length && !/\|/.test(c.deBai) && R_THIEU.test(chu); }
+  function thieu(c, chu) { chu = chu.replace(/Dùng thông tin sau cho câu[^:]*:/i, ""); return !c.hinh.length && !/\|/.test(c.deBai) && R_THIEU.test(chu); }
   function tron(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function anh(ds, alt) {
     return (ds || []).map(function (h) { return /^https?:\/\//i.test(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" loading="lazy" alt="' + alt + '" src="' + TN.esc(h) + '">' : ""; }).join("");
