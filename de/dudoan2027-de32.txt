@@ -1,0 +1,279 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 32
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Khi nhiệt độ tuyệt đối của một khối khí lí tưởng tăng thì
+A. số phân tử của khối khí tăng.
+B. khối lượng của các phân tử tăng.
+*C. trung bình của bình phương tốc độ phân tử tăng.
+D. kích thước của các phân tử tăng.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+$\frac{1}{2}m\overline{v^{2}} = \frac{3}{2}kT$ nên T tăng thì $\overline{v^{2}}$ tăng. Các phân tử vẫn có tốc độ khác nhau. **Chọn C**
+
+Câu 2. Máy biến áp hạ áp lí tưởng có
+*A. số vòng dây cuộn thứ cấp ít hơn cuộn sơ cấp.
+B. số vòng dây cuộn thứ cấp nhiều hơn cuộn sơ cấp.
+C. tần số dòng điện ở thứ cấp lớn hơn ở sơ cấp.
+D. số vòng dây hai cuộn bằng nhau.
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$; tần số không đổi và công suất hai cuộn của máy lí tưởng bằng nhau. **Chọn A**
+
+Câu 3. Phát biểu nào sau đây về nội năng là đúng?
+A. Nội năng của vật bằng nhiệt lượng mà vật chứa.
+B. Nội năng của vật ở 0 °C bằng không.
+C. Nội năng của vật chỉ gồm động năng của các phân tử trong mọi trường hợp.
+*D. Hai vật có cùng nhiệt độ có thể có nội năng khác nhau.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nội năng còn phụ thuộc số phân tử, bản chất và thể tích của vật. **Chọn D**
+
+Câu 4. Nếu trong thí nghiệm kiểm chứng định luật Boyle, khí bị rò ra ngoài khi nén thì tích pV
+A. bằng không ở lần đo cuối.
+B. vẫn không đổi.
+*C. giảm dần theo các lần nén.
+D. tăng dần theo các lần nén.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Phương trình trạng thái: $pV = nRT$.
+Nhiệt độ không đổi, khí rò ra ngoài làm số mol $n$ giảm nên tích $pV$ giảm dần. **Chọn C**
+
+Câu 5. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+*A. Động năng trung bình của các phân tử không đổi.
+B. Khối khí nhận công từ môi trường.
+C. Khối khí không trao đổi nhiệt vì nhiệt độ không đổi.
+D. Mật độ phân tử của khối khí tăng.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên động năng trung bình của phân tử không đổi. **Chọn A**
+
+Câu 6. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+A. Dòng điện cảm ứng luôn làm giảm từ thông qua mạch.
+B. Từ trường của dòng điện cảm ứng luôn ngược chiều từ trường ban đầu.
+C. Đặt mạch kín đứng yên trong từ trường đều không đổi thì có dòng điện cảm ứng.
+*D. Từ thông qua mạch kín lớn nhưng không đổi thì không có dòng điện cảm ứng.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Dòng điện cảm ứng do sự biến thiên của từ thông, không do độ lớn của từ thông. **Chọn D**
+
+Câu 7. Phát biểu nào sau đây về nhiệt lượng là đúng?
+A. Mọi vật luôn có nhiệt lượng vì phân tử luôn chuyển động.
+B. Vật có nhiệt độ càng cao thì chứa càng nhiều nhiệt lượng.
+C. Nhiệt lượng và nhiệt độ là hai tên gọi của cùng một đại lượng.
+*D. Nhiệt lượng là phần năng lượng vật nhận được hay mất đi khi truyền nhiệt.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nhiệt lượng là số đo phần năng lượng trao đổi trong quá trình truyền nhiệt. Vật có nội năng chứ không "chứa" nhiệt lượng. **Chọn D**
+
+Câu 8. Khi nói về hiện tượng phóng xạ, phát biểu nào sau đây là đúng?
+*A. Chu kì bán rã không phụ thuộc khối lượng của mẫu.
+B. Phản ứng hoá học làm thay đổi chu kì bán rã.
+C. Mẫu có khối lượng lớn hơn có chu kì bán rã dài hơn.
+D. Hằng số phóng xạ giảm dần theo thời gian.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Chu kì bán rã chỉ phụ thuộc bản chất hạt nhân, không phụ thuộc khối lượng mẫu, nhiệt độ hay phản ứng hoá học.
+Hằng số phóng xạ $\lambda = ln\ 2/T$ cũng không đổi theo thời gian. **Chọn A**
+
+Câu 9. Phát biểu nào sau đây về đường sức từ là đúng?
+A. Nơi từ trường mạnh, các đường sức từ vẽ thưa.
+*B. Các đường sức từ là những đường cong khép kín hoặc vô hạn ở hai đầu.
+C. Các đường sức từ xuất phát từ điện tích dương.
+D. Qua mỗi điểm trong từ trường vẽ được nhiều đường sức từ.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Qua mỗi điểm chỉ vẽ được một đường sức từ, chúng không cắt nhau, là đường khép kín hoặc vô hạn ở hai đầu; nơi từ trường mạnh vẽ dày. **Chọn B**
+
+Câu 10. Phát biểu nào sau đây về phản ứng phân hạch và phản ứng tổng hợp hạt nhân là đúng?
+A. Phản ứng tổng hợp hạt nhân là phản ứng thu năng lượng.
+B. Nhà máy điện hạt nhân hiện nay dùng phản ứng tổng hợp hạt nhân.
+*C. Cả hai phản ứng đều toả năng lượng.
+D. Phân hạch luôn là quá trình không thể điều khiển.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Các hạt nhân sản phẩm bền vững hơn nên phản ứng toả năng lượng. **Chọn C**
+
+Câu 11. Người làm việc gần nguồn phóng xạ cần thực hiện nguyên tắc nào sau đây để giảm liều chiếu?
+A. Đặt nam châm gần nguồn để hút hết tia gamma.
+*B. Giảm thời gian tiếp xúc, tăng khoảng cách và dùng che chắn.
+C. Làm lạnh nguồn để nguồn ngừng phóng xạ.
+D. Chiếu sáng nguồn để giảm chu kì bán rã.
+Lời giải: **Kiến thức:** Giảm thời gian tiếp xúc, tăng khoảng cách và dùng che chắn.
+Ba nguyên tắc an toàn phóng xạ: giữ khoảng cách, giảm thời gian tiếp xúc, che chắn bằng vật liệu thích hợp. **Chọn B**
+
+Câu 12. Trong sóng điện từ, tại mỗi điểm, vectơ cường độ điện trường và vectơ cảm ứng từ
+A. dao động cùng pha và song song với nhau.
+*B. dao động cùng pha và vuông góc với nhau.
+C. không đổi theo thời gian.
+D. dao động ngược pha và vuông góc với nhau.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+E và B luôn dao động cùng pha, vuông góc với nhau và cùng vuông góc với phương truyền sóng. **Chọn B**
+
+Câu 13. Đưa một cực của thanh nam châm ra xa một vòng dây dẫn kín. Dòng điện cảm ứng trong vòng dây có chiều sao cho từ trường của nó
+*A. hút nam châm lại.
+B. không tác dụng lực lên nam châm.
+C. đẩy nam châm ra xa.
+D. làm từ thông qua vòng dây bằng không.
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+Theo định luật Lenz, dòng điện cảm ứng chống lại sự biến thiên từ thông, tức chống lại chuyển động của nam châm so với vòng dây. **Chọn A**
+
+Câu 14. Bọt khí nổi từ đáy hồ lên mặt nước thì to dần (coi nhiệt độ không đổi). Nguyên nhân là do trong khi bọt khí nổi lên
+*A. áp suất của nước tác dụng lên bọt khí giảm.
+B. áp suất của nước tác dụng lên bọt khí tăng.
+C. các phân tử khí trong bọt nở ra.
+D. số phân tử khí trong bọt tăng rất nhanh.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Càng lên cao áp suất của nước càng giảm; nhiệt độ không đổi nên theo định luật Boyle thể tích bọt khí tăng. **Chọn A**
+
+Câu 15. Đổ một cốc rượu vào một cốc nước thì thể tích hỗn hợp nhỏ hơn tổng thể tích ban đầu của hai chất lỏng. Hiện tượng này chứng tỏ
+A. các phân tử đứng yên.
+*B. giữa các phân tử có khoảng cách.
+C. một số phân tử bị mất đi.
+D. các phân tử có khối lượng.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Các phân tử rượu xen vào khoảng cách giữa các phân tử nước và ngược lại nên thể tích hỗn hợp giảm. **Chọn B**
+
+Câu 16. Một viên nước đá rơi từ trên cao xuống sàn cứng thì tan một phần. Trong quá trình va chạm, phần nước đá tan do
+A. sàn thực hiện công làm giảm nội năng của nước đá.
+B. viên nước đá truyền nhiệt lượng cho sàn.
+*C. cơ năng của viên nước đá chuyển hoá thành nội năng.
+D. nhiệt độ nóng chảy của nước đá giảm mạnh.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khi va chạm, cơ năng của viên nước đá giảm, chuyển hoá thành nội năng, làm một phần nước đá nóng chảy. **Chọn C**
+
+Câu 17. Vật X tiếp xúc nhiệt với vật Y và năng lượng nhiệt truyền từ X sang Y. Chắc chắn lúc đầu
+A. X chứa nhiều nhiệt lượng hơn Y.
+B. nội năng của X lớn hơn nội năng của Y.
+C. nhiệt dung riêng của X lớn hơn của Y.
+*D. nhiệt độ của X cao hơn nhiệt độ của Y.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Năng lượng nhiệt luôn tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn, không phụ thuộc nội năng hay khối lượng của hai vật. **Chọn D**
+
+Câu 18. Hoà một lượng nước nóng vào một lượng nước lạnh trong bình cách nhiệt. Bỏ qua sự trao đổi nhiệt với bình. Phát biểu nào sau đây là đúng?
+A. Khi cân bằng, hai lượng nước có nội năng bằng nhau.
+B. Nước nóng giảm bao nhiêu độ thì nước lạnh tăng bấy nhiêu độ.
+C. Nhiệt độ cân bằng không phụ thuộc khối lượng của hai lượng nước.
+*D. Nhiệt lượng nước nóng toả ra bằng nhiệt lượng nước lạnh thu vào.
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+Theo bảo toàn năng lượng, nhiệt lượng toả ra bằng nhiệt lượng thu vào. Độ biến thiên nhiệt độ của mỗi lượng nước còn phụ thuộc khối lượng của nó. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trước đây, người ta cho rằng nhiệt là một chất lỏng không nhìn thấy, gọi là "chất nhiệt", truyền từ vật nóng sang vật lạnh. Cuối thế kỉ XVIII, khi quan sát việc khoan nòng súng đại bác, Benjamin Thompson nhận thấy nòng súng và phoi kim loại nóng lên không ngừng chừng nào còn khoan. Sau này, thí nghiệm của Joule cho thấy có thể làm nóng nước bằng cách dùng vật rơi làm quay các cánh khuấy trong nước.
+a) Khi khoan, nòng súng nóng lên do lấy nhiệt lượng từ không khí lạnh xung quanh. (S)
+b) Trong thí nghiệm của Joule, nước nóng lên do nhận công từ cánh khuấy. (Đ)
+c) Ngày nay, nhiệt lượng được hiểu là một chất lỏng có trong mọi vật. (S)
+d) Hai thí nghiệm cho thấy có thể làm tăng nội năng của vật mà không cần truyền nhiệt. (Đ)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Sai.** Nòng súng nóng lên do nhận công của lực ma sát; năng lượng nhiệt không tự truyền từ vật lạnh sang vật nóng.
+**b) Đúng.** Vật rơi làm quay cánh khuấy, cánh khuấy thực hiện công lên nước, nội năng của nước tăng.
+**c) Sai.** Nhiệt lượng là phần năng lượng truyền từ vật này sang vật khác do chênh lệch nhiệt độ.
+**d) Đúng.** Cả hai trường hợp nội năng tăng do thực hiện công.
+
+Câu 2. Một nam châm được đặt trên cân điện tử. Một đoạn dây dẫn cứng, thẳng, nằm ngang được giữ cố định giữa hai cực của nam châm và vuông góc với các đường sức từ như hình vẽ. Khi chưa có dòng điện, cân chỉ một giá trị xác định. Khi có dòng điện không đổi chạy qua đoạn dây, số chỉ của cân tăng lên. Coi từ trường giữa hai cực là từ trường đều.
+Hình: de/hinh/dudoan2027-de32-h1.png
+a) Số chỉ của cân tăng là do dòng điện làm khối lượng nam châm tăng. (S)
+b) Nếu tăng cường độ dòng điện thì số chỉ của cân giảm. (S)
+c) Lực từ tác dụng lên đoạn dây hướng thẳng đứng lên trên. (Đ)
+d) Có thể dùng độ thay đổi số chỉ của cân để xác định độ lớn cảm ứng từ giữa hai cực nam châm. (Đ)
+Lời giải: **Kiến thức:** Lực dây tác dụng lên nam châm và lực nam châm tác dụng lên dây: cùng độ lớn, ngược chiều.
+**a) Sai.** Khối lượng nam châm không đổi, số chỉ tăng do lực tương tác từ.
+**b) Sai.** Lực từ tăng nên số chỉ của cân tăng thêm.
+**c) Đúng.** Cân chỉ giá trị lớn hơn nên dây tác dụng lên nam châm lực hướng xuống; theo định luật 3 Newton, lực từ lên dây hướng lên.
+**d) Đúng.** Từ độ thay đổi số chỉ tính được F, sau đó B = F/(Iℓ).
+
+Câu 3. Hai bình kín X và Y có thể tích bằng nhau, chứa hai khối khí lí tưởng có số mol bằng nhau. Bình X chứa khí helium, bình Y chứa khí neon. Hai bình đặt trong cùng một phòng và đã cân bằng nhiệt với không khí trong phòng. Biết khối lượng phân tử neon lớn hơn khối lượng phân tử helium.
+a) Khối lượng riêng của khí trong hai bình bằng nhau. (S)
+b) Nếu làm nóng cả hai bình đến cùng một nhiệt độ cao hơn thì áp suất khí trong hai bình vẫn bằng nhau. (Đ)
+c) Nếu làm nóng bình X thì áp suất khí trong bình X giảm. (S)
+d) Mật độ phân tử khí trong hai bình bằng nhau. (Đ)
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+**a) Sai.** Cùng số mol, cùng thể tích nhưng khối lượng mol khác nhau.
+**b) Đúng.** n, V như nhau và T như nhau nên p như nhau.
+**c) Sai.** Thể tích không đổi, nhiệt độ tăng thì áp suất tăng.
+**d) Đúng.** Cùng số phân tử và cùng thể tích.
+
+Câu 4. Từ các kết quả quan sát, các nhà khoa học cho rằng: Trong lõi Mặt Trời, các hạt nhân hydrogen kết hợp với nhau tạo thành hạt nhân helium và giải phóng năng lượng. Quá trình này xảy ra ở nhiệt độ rất cao và khối lượng của Mặt Trời giảm dần theo thời gian.
+a) Hạt nhân helium tạo thành kém bền vững hơn các hạt nhân hydrogen ban đầu. (S)
+b) Năng lượng giải phóng tương ứng với phần khối lượng giảm đi trong phản ứng. (Đ)
+c) Tổng số nucleon sau phản ứng nhỏ hơn trước phản ứng vì khối lượng giảm. (S)
+d) Nhiệt độ rất cao giúp các hạt nhân có đủ động năng để thắng lực đẩy tĩnh điện. (Đ)
+Lời giải: **Kiến thức:** Hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn ở nhiệt độ rất cao, toả năng lượng.
+**a) Sai.** Phản ứng toả năng lượng nên hạt nhân sản phẩm bền vững hơn.
+**b) Đúng.** Theo hệ thức E = Δmc².
+**c) Sai.** Số nucleon được bảo toàn; chỉ có khối lượng nghỉ giảm.
+**d) Đúng.** Các hạt nhân cùng mang điện dương nên đẩy nhau.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một khối khí lí tưởng được giữ trong xilanh có pít-tông dịch chuyển không ma sát. Ban đầu khối khí có thể tích 1,70 lít. Đun nóng chậm để khối khí dãn nở ở áp suất không đổi $1,{12.10}^{5}$ Pa đến thể tích 2,21 lít. Trong quá trình này khối khí nhận nhiệt lượng 186 J.
+Độ lớn công mà khối khí thực hiện là bao nhiêu jun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de32-h2.png
+Đáp án: 57
+Lời giải: **Tóm tắt:** $V_{1} = 1,70$ lít; $V_{2} = 2,21$ lít; $p = 1,12.10^{5}$ Pa (không đổi); Khí nhận nhiệt lượng $Q = 186$ J.
+**Phân tích:** Quá trình đẳng áp: công có độ lớn bằng áp suất nhân độ biến thiên thể tích.
+**Bước 1.** Độ tăng thể tích của khối khí:
+$$\Delta V = V_{2} - V_{1} = (2,21 - 1,70).10^{- 3} = 0,51.10^{- 3}\ m³$$
+**Bước 2.** Độ lớn công khối khí thực hiện (diện tích dưới đồ thị p--V):
+$$A\prime = p\Delta V = 1,12.10^{5} \cdot 0,51.10^{- 3} \approx 57\ J$$
+Hình: de/hinh/dudoan2027-de32-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một khối khí lí tưởng được giữ trong xilanh có pít-tông dịch chuyển không ma sát. Ban đầu khối khí có thể tích 1,70 lít. Đun nóng chậm để khối khí dãn nở ở áp suất không đổi $1,{12.10}^{5}$ Pa đến thể tích 2,21 lít. Trong quá trình này khối khí nhận nhiệt lượng 186 J.
+Độ tăng nội năng của khối khí là bao nhiêu jun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de32-h2.png
+Đáp án: 129
+Lời giải: **Tóm tắt:** $V_{1} = 1,70$ lít; $V_{2} = 2,21$ lít; $p = 1,12.10^{5}$ Pa (không đổi); Khí nhận nhiệt lượng $Q = 186$ J.
+**Phân tích:** Áp dụng định luật I: $\Delta U = A + Q$. Khí thực hiện công nên $A = - A\prime < 0$.
+**Bước 1.** Độ tăng thể tích của khối khí:
+$$\Delta V = V_{2} - V_{1} = (2,21 - 1,70).10^{- 3} = 0,51.10^{- 3}\ m³$$
+**Bước 2.** Độ lớn công khối khí thực hiện (diện tích dưới đồ thị p--V):
+$$A\prime = p\Delta V = 1,12.10^{5} \cdot 0,51.10^{- 3} \approx 57,1\ J$$
+**Bước 3.** Khí thực hiện công nên theo quy ước dấu:
+$$A = - A\prime \approx - 57,1\ J$$
+**Bước 4.** Độ tăng nội năng của khối khí:
+$$\Delta U = Q + A = 186 - 57,1 \approx 129\ J$$
+Hình: de/hinh/dudoan2027-de32-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Đặt điện áp xoay chiều có giá trị cực đại 321,0 V vào hai đầu một dây đốt nóng có điện trở 110,0 Ω.
+Cường độ hiệu dụng của dòng điện chạy qua dây là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,06
+Lời giải: **Tóm tắt:** $U_{0} = 321,0$ V; $R = 110,0$ Ω.
+**Phân tích:** Chuyển giá trị cực đại sang giá trị hiệu dụng rồi dùng định luật Ohm.
+**Bước 1.** Dây đốt nóng là điện trở thuần nên áp dụng được định luật Ohm cho các giá trị hiệu dụng.
+**Bước 2.** Điện áp hiệu dụng:
+$$U = \frac{U_{0}}{\sqrt{2}} = \frac{321,0}{\sqrt{2}} \approx 227,0\ V$$
+**Bước 3.** Cường độ hiệu dụng của dòng điện:
+$$I = \frac{U}{R} = \frac{227,0}{110,0} \approx 2,06\ A$$
+Hình: de/hinh/dudoan2027-de32-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Đặt điện áp xoay chiều có giá trị cực đại 321,0 V vào hai đầu một dây đốt nóng có điện trở 110,0 Ω.
+Nhiệt lượng toả ra trên dây trong 11 phút là bao nhiêu kilôjun (kJ) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 309
+Lời giải: **Tóm tắt:** $U_{0} = 321,0$ V; $R = 110,0$ Ω; $t = 11$ phút $= 660$ s.
+**Phân tích:** Nhiệt lượng tính theo cường độ hiệu dụng: $Q = I^{2}Rt$.
+**Bước 1.** Điện áp hiệu dụng:
+$$U = \frac{U_{0}}{\sqrt{2}} = \frac{321,0}{\sqrt{2}} \approx 227,0\ V$$
+**Bước 2.** Cường độ hiệu dụng của dòng điện:
+$$I = \frac{U}{R} = \frac{227,0}{110,0} \approx 2,063\ A$$
+**Bước 3.** Nhiệt lượng toả ra trên dây:
+$$Q = I^{2}Rt = \frac{U_{0}^{2}}{2R}t = \frac{321,0^{2}}{2 \cdot 110,0} \cdot 660 \approx 3,091.10^{5}\ J$$
+**Bước 4.** Đổi ra kilôjun:
+$$Q \approx 309\ kJ$$
+Hình: de/hinh/dudoan2027-de32-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Trong chẩn đoán y học hạt nhân, người bệnh được tiêm một liều đồng vị technetium 99m có độ phóng xạ 825 MBq. Technetium 99m có chu kì bán rã 6,00 giờ và khối lượng mol 99,0 g/mol. Bỏ qua lượng chất bị đào thải ra khỏi cơ thể.
+Khối lượng technetium 99m trong liều thuốc là bao nhiêu nanogam (ng) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 4,23
+Lời giải: **Tóm tắt:** $H_{0} = 825$ MBq $= 825.10^{6}$ Bq; $T = 6,00$ giờ; $M = 99,0$ g/mol.
+**Phân tích:** Từ độ phóng xạ suy ra số hạt nhân, rồi suy ra khối lượng.
+**Bước 1.** Hằng số phóng xạ:
+$$\lambda = \frac{ln\ 2}{T} = \frac{ln\ 2}{6,00 \cdot 3600} \approx 3,21.10^{- 5}\ s⁻¹$$
+**Bước 2.** Số hạt nhân technetium:
+$$N_{0} = \frac{H_{0}}{\lambda} = \frac{825.10^{6}}{3,21.10^{- 5}} \approx 2,57.10^{13}\ hạt$$
+**Bước 3.** Khối lượng technetium:
+$$m = \frac{N_{0}}{N_{A}}M = \frac{2,57.10^{13}}{6,02.10^{23}} \cdot 99,0 \approx 4,23.10^{- 9}\ g = 4,23\ ng$$
+Hình: de/hinh/dudoan2027-de32-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Trong chẩn đoán y học hạt nhân, người bệnh được tiêm một liều đồng vị technetium 99m có độ phóng xạ 825 MBq. Technetium 99m có chu kì bán rã 6,00 giờ và khối lượng mol 99,0 g/mol. Bỏ qua lượng chất bị đào thải ra khỏi cơ thể.
+Sau 8,5 giờ kể từ khi tiêm, độ phóng xạ của lượng thuốc trong cơ thể là bao nhiêu megabecơren (MBq) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 309
+Lời giải: **Tóm tắt:** $H_{0} = 825$ MBq $= 825.10^{6}$ Bq; $T = 6,00$ giờ; $t = 8,5$ giờ.
+**Phân tích:** Áp dụng quy luật giảm của độ phóng xạ.
+**Bước 1.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T}$$
+**Bước 2.** Số chu kì bán rã đã trôi qua:
+$$\frac{t}{T} = \frac{8,5}{6,00} \approx 1,417$$
+**Bước 3.** Độ phóng xạ còn lại:
+$$H = 825 \cdot 2^{- 8,5/6,00} \approx 309\ MBq$$
+Hình: de/hinh/dudoan2027-de32-h6.png

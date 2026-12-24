@@ -1,0 +1,281 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 36
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Mỗi độ chia trên thang nhiệt độ Kelvin
+A. lớn hơn một độ chia trên thang nhiệt độ Celsius.
+B. ứng với một phần trăm nhiệt độ tan của nước đá.
+*C. bằng một độ chia trên thang nhiệt độ Celsius.
+D. nhỏ hơn một độ chia trên thang nhiệt độ Celsius.
+Lời giải: **Kiến thức:** $T$ (K) = $t$ (°C) + 273; độ không tuyệt đối 0 K là nhiệt độ thấp nhất.
+Hai thang nhiệt độ có độ chia bằng nhau, chỉ khác mốc 0: T (K) = t (°C) + 273. **Chọn C**
+
+Câu 2. Trong lò phản ứng hạt nhân, các thanh điều khiển có tác dụng
+A. biến nhiệt năng thành điện năng.
+*B. hấp thụ bớt neutron.
+C. làm nhanh neutron.
+D. cung cấp nhiên liệu cho lò.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Thanh điều khiển làm từ vật liệu hấp thụ mạnh neutron (như boron, cadmium) để kiểm soát số neutron gây phân hạch. **Chọn B**
+
+Câu 3. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Vật có nhiệt độ càng cao thì chứa nhiệt lượng càng nhiều.
+B. Năng lượng nhiệt tự truyền từ vật lạnh hơn sang vật nóng hơn.
+*C. Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn.
+D. Vật có khối lượng lớn hơn luôn truyền nhiệt lượng cho vật có khối lượng nhỏ hơn.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Chiều truyền năng lượng nhiệt do chênh lệch nhiệt độ quyết định. **Chọn C**
+
+Câu 4. Sạc không dây cho điện thoại truyền năng lượng từ đế sạc sang điện thoại dựa trên
+A. lực hấp dẫn.
+B. hiện tượng truyền nhiệt.
+C. hiện tượng phóng xạ.
+*D. hiện tượng cảm ứng điện từ.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Dòng điện xoay chiều trong cuộn dây của đế sạc tạo từ trường biến thiên, sinh dòng điện cảm ứng trong cuộn dây của điện thoại. **Chọn D**
+
+Câu 5. Phát biểu nào sau đây về sự chuyển thể là đúng?
+*A. Trong khi nóng chảy, nhiệt độ của chất kết tinh không đổi.
+B. Khi hoá hơi, khoảng cách trung bình giữa các phân tử giảm.
+C. Sự bay hơi chỉ xảy ra ở nhiệt độ sôi.
+D. Khi nóng chảy, nội năng của chất không đổi vì nhiệt độ không đổi.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Nhiệt lượng nhận vào dùng để phá vỡ mạng tinh thể, không làm tăng nhiệt độ. **Chọn A**
+
+Câu 6. Trong kí hiệu hạt nhân có số khối A và số hiệu nguyên tử Z, số neutron của hạt nhân bằng
+A. Z.
+B. A + Z.
+*C. A − Z.
+D. A.
+Lời giải: **Kiến thức:** Hạt nhân gồm Z proton và $N = A - Z$ neutron, liên kết bởi lực hạt nhân.
+Hạt nhân gồm Z proton và N neutron; tổng số nucleon $A = Z + N$.
+Suy ra số neutron $N = A - Z$. **Chọn C**
+
+Câu 7. Độ phóng xạ của một lượng chất phóng xạ xác định
+A. phụ thuộc vào nhiệt độ môi trường.
+B. không đổi theo thời gian.
+*C. giảm dần theo thời gian.
+D. chỉ phụ thuộc vào hình dạng mẫu.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+H = λN, số hạt nhân chưa phân rã N giảm theo quy luật hàm số mũ nên H giảm theo thời gian. **Chọn C**
+
+Câu 8. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+*A. Ở thể khí, các phân tử ở xa nhau và chuyển động hỗn loạn.
+B. Lực tương tác giữa các phân tử mạnh nhất khi chất ở thể khí.
+C. Khi vật đứng yên thì các phân tử của vật đứng yên.
+D. Chất khí có thể tích xác định nhưng không có hình dạng xác định.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí lực tương tác rất yếu nên các phân tử chuyển động hỗn loạn về mọi phía. **Chọn A**
+
+Câu 9. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+*A. Dòng điện cảm ứng chỉ tồn tại trong thời gian từ thông biến thiên.
+B. Dòng điện cảm ứng luôn làm giảm từ thông qua mạch.
+C. Từ thông qua mạch càng lớn thì dòng điện cảm ứng càng lớn.
+D. Đặt mạch kín đứng yên trong từ trường đều không đổi thì có dòng điện cảm ứng.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Khi từ thông ngừng biến thiên thì suất điện động cảm ứng bằng không. **Chọn A**
+
+Câu 10. Một khối khí lí tưởng xác định được nén đẳng áp. Phát biểu nào sau đây là đúng?
+A. Khoảng cách trung bình giữa các phân tử không đổi.
+*B. Khối khí toả nhiệt lượng ra môi trường.
+C. Động năng trung bình của các phân tử tăng.
+D. Nội năng của khối khí tăng.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Khí nhận công (A > 0) nhưng nội năng giảm (ΔU \< 0) nên Q = ΔU − A \< 0. **Chọn B**
+
+Câu 11. Một chai nhựa rỗng được đậy kín nắp ở trên núi cao, khi mang xuống đồng bằng thì bị móp vào. Nguyên nhân chính là do ở đồng bằng
+A. nhựa làm chai bị nóng chảy.
+B. không khí trong chai thoát hết ra ngoài.
+C. các phân tử khí trong chai bị hút vào nhau.
+*D. áp suất khí quyển lớn hơn áp suất khí trong chai.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Khí trong chai có áp suất bằng áp suất ở trên núi (nhỏ hơn). Xuống đồng bằng, áp suất khí quyển lớn hơn nên ép móp chai. **Chọn D**
+
+Câu 12. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+A. Độ lớn lực từ không phụ thuộc chiều dài đoạn dây.
+B. Đổi chiều dòng điện thì lực từ không đổi chiều.
+C. Lực từ cùng chiều với dòng điện.
+*D. Lực từ có phương vuông góc với đoạn dây.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Lực từ vuông góc với mặt phẳng chứa đoạn dây và cảm ứng từ, nên vuông góc với đoạn dây.
+Lực từ cũng vuông góc với cảm ứng từ, và bằng không khi đoạn dây song song với cảm ứng từ. **Chọn D**
+
+Câu 13. Đặt một thanh nam châm trên một tấm bìa có rắc mạt sắt rồi gõ nhẹ. Các mạt sắt sắp xếp thành các đường cong cho ta hình ảnh về
+A. các đường đẳng nhiệt quanh nam châm.
+B. dòng điện chạy trong nam châm.
+*C. từ phổ của nam châm.
+D. quỹ đạo của các electron.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Các mạt sắt nhiễm từ và định hướng theo từ trường, tạo thành từ phổ, cho hình ảnh các đường sức từ. **Chọn C**
+
+Câu 14. Đun một ấm nước cho đến khi sôi rồi tiếp tục đun. Phát biểu nào sau đây về nước đang sôi là đúng?
+A. Sự hoá hơi chỉ xảy ra trên mặt thoáng của nước.
+*B. Sự hoá hơi xảy ra cả ở trong lòng và trên mặt thoáng của nước.
+C. Động năng trung bình của các phân tử nước tăng dần.
+D. Nhiệt độ của nước tăng đều theo thời gian.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Khi sôi, sự hoá hơi xảy ra đồng thời trong lòng chất lỏng và trên mặt thoáng, ở nhiệt độ xác định. **Chọn B**
+
+Câu 15. Loa điện động phát ra âm khi có dòng điện biến thiên chạy qua cuộn dây đặt trong từ trường của nam châm. Màng loa dao động là do
+A. không khí hút màng loa.
+*B. lực từ tác dụng lên cuộn dây biến thiên.
+C. trọng lực tác dụng lên cuộn dây biến thiên.
+D. nam châm bị mất từ tính.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Dòng điện biến thiên trong cuộn dây chịu lực từ biến thiên, làm cuộn dây và màng loa dao động, phát ra âm. **Chọn B**
+
+Câu 16. Với một khối khí lí tưởng xác định, định luật Boyle mô tả mối liên hệ giữa
+A. áp suất và khối lượng khi thể tích không đổi.
+B. áp suất và nhiệt độ tuyệt đối khi thể tích không đổi.
+C. thể tích và nhiệt độ tuyệt đối khi áp suất không đổi.
+*D. áp suất và thể tích khi nhiệt độ không đổi.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Định luật Boyle: pV = hằng số khi T không đổi. Định luật Charles: V/T = hằng số khi p không đổi. **Chọn D**
+
+Câu 17. Hơi nước từ vòi ấm đang sôi gặp không khí tạo thành "làn khói" trắng ở cách miệng vòi một đoạn. Làn khói trắng này là
+*A. các giọt nước nhỏ do hơi nước ngưng tụ.
+B. hơi nước ở thể khí có màu trắng.
+C. không khí bị đốt nóng.
+D. khói do nước bị cháy.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước không nhìn thấy được. Khi gặp không khí lạnh hơn, hơi nước ngưng tụ thành các giọt nước nhỏ li ti nhìn thấy như làn khói trắng. **Chọn A**
+
+Câu 18. Trên hệ toạ độ (V, T) với T là nhiệt độ tuyệt đối, đường biểu diễn quá trình đẳng áp của một khối khí lí tưởng xác định là đoạn thẳng
+*A. có đường kéo dài đi qua gốc toạ độ.
+B. song song với trục nhiệt độ.
+C. song song với trục thể tích.
+D. dốc xuống khi nhiệt độ tăng.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+V tỉ lệ thuận với T nên đường biểu diễn nằm trên đường thẳng đi qua gốc toạ độ. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hiện tượng thăng hoa được ứng dụng trong công nghệ sấy lạnh: thực phẩm được làm đông lạnh, sau đó đặt trong buồng có áp suất rất thấp và được cung cấp nhiệt để nước đá trong thực phẩm chuyển trực tiếp thành hơi rồi được hút ra ngoài.
+a) Hơi nước được hút ra liên tục giúp quá trình thăng hoa tiếp tục diễn ra. (Đ)
+b) Trong buồng sấy, nước đá chuyển trực tiếp từ thể rắn sang thể khí. (Đ)
+c) Khối lượng thực phẩm sau khi sấy tăng lên do nhận nhiệt lượng. (S)
+d) Khi thăng hoa, khoảng cách trung bình giữa các phân tử nước giảm. (S)
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+**a) Đúng.** Giữ áp suất hơi trong buồng thấp nên nước đá tiếp tục thăng hoa.
+**b) Đúng.** Đây là sự thăng hoa.
+**c) Sai.** Hơi nước bị hút ra ngoài nên khối lượng thực phẩm giảm.
+**d) Sai.** Chuyển sang thể khí nên khoảng cách trung bình tăng mạnh.
+
+Câu 2. Mô hình động học phân tử giải thích các tính chất của chất khí dựa trên chuyển động của các phân tử. Xét một khối khí lí tưởng ở trạng thái cân bằng trong một bình kín.
+a) Áp suất khí lên nắp bình nhỏ hơn nhiều so với lên đáy bình do các phân tử tập trung ở đáy. (S)
+b) Nếu nhiệt độ của khối khí tăng thì trung bình của bình phương tốc độ phân tử tăng. (Đ)
+c) Giữa hai va chạm liên tiếp, các phân tử chuyển động thẳng đều. (Đ)
+d) Tất cả các phân tử trong bình có cùng tốc độ. (S)
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+**a) Sai.** Các phân tử chuyển động hỗn loạn, phân bố đều nên áp suất lên các mặt gần như nhau.
+**b) Đúng.** $\overline{v^{2}}$ tỉ lệ thuận với nhiệt độ tuyệt đối.
+**c) Đúng.** Các phân tử không tương tác với nhau khi chưa va chạm.
+**d) Sai.** Các phân tử có tốc độ khác nhau, chỉ có giá trị trung bình là xác định.
+
+Câu 3. Trên một mặt phẳng nằm ngang cố định trong từ trường đều có đường sức từ nằm ngang, đặt một đoạn dây dẫn thẳng mang dòng điện không đổi. Chiều dòng điện hợp với chiều đường sức từ một góc α. Đoạn dây được quay trong mặt phẳng nằm ngang để thay đổi góc α.
+a) Khi quay đoạn dây, phương của lực từ quay theo đoạn dây. (S)
+b) Khi α tăng từ 0° đến 90°, độ lớn lực từ tăng. (Đ)
+c) Khi α khác 0° và 180°, lực từ tác dụng lên đoạn dây có phương thẳng đứng. (Đ)
+d) Đổi đồng thời chiều dòng điện và chiều từ trường thì lực từ đổi chiều. (S)
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+**a) Sai.** Phương của lực từ luôn thẳng đứng.
+**b) Đúng.** sinα tăng nên F tăng.
+**c) Đúng.** Lực từ vuông góc với mặt phẳng chứa dây và đường sức từ, mặt phẳng này nằm ngang.
+**d) Sai.** Đổi cả hai thì chiều của lực từ không đổi.
+
+Câu 4. Khi khai quật một di chỉ khảo cổ, người ta tìm thấy các mẩu than củi. Để ước tính tuổi của chúng, các nhà khoa học so sánh độ phóng xạ carbon 14 của mẩu than với độ phóng xạ của một mẫu gỗ mới chặt cùng loại và cùng khối lượng. Kết quả cho thấy mẩu than có độ phóng xạ nhỏ hơn.
+a) Trong khi cây còn sống, lượng carbon 14 trong cây giảm nhanh về không. (S)
+b) Hằng số phóng xạ của carbon 14 trong mẩu than nhỏ hơn trong mẫu gỗ mới. (S)
+c) Phương pháp này không dùng được cho đồ vật bằng đá không chứa carbon có nguồn gốc sinh vật. (Đ)
+d) Tuổi của mẩu than càng lớn thì độ phóng xạ của nó càng nhỏ. (Đ)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Sai.** Khi còn sống, cây liên tục trao đổi carbon với môi trường nên tỉ lệ carbon 14 gần như ổn định.
+**b) Sai.** Hằng số phóng xạ là đặc trưng của đồng vị, như nhau trong hai mẫu.
+**c) Đúng.** Cần có carbon 14 được tích luỹ khi sinh vật còn sống.
+**d) Đúng.** Độ phóng xạ giảm theo thời gian.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Trên trạm vũ trụ, một thiết bị tái tạo khí thở biến đổi carbon dioxide do nhà du hành thở ra thành oxygen: cứ 1,00 mol $\text{CO}_{2}$ tạo ra 1,00 mol $\text{O}_{2}$. Từ 0,540 kg $\text{CO}_{2}$, toàn bộ oxygen thu được được nạp vào một bình rỗng có dung tích 85 lít, giữ ở nhiệt độ 23,0 °C. Khối lượng mol của $\text{CO}_{2}$ và $\text{O}_{2}$ lần lượt là 44,0 g/mol và 32,0 g/mol. Coi oxygen là khí lí tưởng.
+Áp suất khí oxygen trong bình là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 3,55
+Lời giải: **Tóm tắt:** $m_{CO_{2}} = 0,540$ kg; $V = 85$ lít $= 85.10^{- 3}$ m³; $t = 23,0$ °C; $M_{CO_{2}} = 44,0$ g/mol; $M_{O_{2}} = 32,0$ g/mol; 1 mol CO₂ tạo ra 1 mol O₂.
+**Phân tích:** Tìm số mol oxygen theo tỉ lệ phản ứng rồi áp dụng phương trình trạng thái.
+**Bước 1.** Số mol O₂ bằng số mol CO₂:
+$$n = \frac{m}{M} = \frac{0,540}{44,0.10^{- 3}} \approx 12,27\ mol$$
+**Bước 2.** Nhiệt độ tuyệt đối của khí:
+$$T = 23,0 + 273 = 296\ K$$
+**Bước 3.** Áp suất khí oxygen trong bình:
+$$p = \frac{nRT}{V} = \frac{12,27 \cdot 8,31 \cdot 296}{85.10^{- 3}} \approx 3,55.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de36-h1.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Trên trạm vũ trụ, một thiết bị tái tạo khí thở biến đổi carbon dioxide do nhà du hành thở ra thành oxygen: cứ 1,00 mol $\text{CO}_{2}$ tạo ra 1,00 mol $\text{O}_{2}$. Từ 0,540 kg $\text{CO}_{2}$, toàn bộ oxygen thu được được nạp vào một bình rỗng có dung tích 85 lít, giữ ở nhiệt độ 23,0 °C. Khối lượng mol của $\text{CO}_{2}$ và $\text{O}_{2}$ lần lượt là 44,0 g/mol và 32,0 g/mol. Coi oxygen là khí lí tưởng.
+Sau khi rút ra một lượng khí để sử dụng, áp suất trong bình còn 57% áp suất ban đầu, nhiệt độ không đổi. Khối lượng oxygen đã rút ra là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,17
+Lời giải: **Tóm tắt:** $m_{CO_{2}} = 0,540$ kg; $V = 85$ lít $= 85.10^{- 3}$ m³; $t = 23,0$ °C; $M_{CO_{2}} = 44,0$ g/mol; $M_{O_{2}} = 32,0$ g/mol; 1 mol CO₂ tạo ra 1 mol O₂; Áp suất còn lại: $p\prime = \ 0,57p$.
+**Phân tích:** Khi V và T không đổi, khối lượng khí trong bình tỉ lệ thuận với áp suất.
+**Bước 1.** Số mol O₂ bằng số mol CO₂:
+$$n = \frac{m}{M} = \frac{0,540}{44,0.10^{- 3}} \approx 12,27\ mol$$
+**Bước 2.** Khối lượng oxygen ban đầu:
+$$m_{0} = nM_{O_{2}} = 12,27 \cdot 32,0.10^{- 3} \approx 0,393\ kg$$
+**Bước 3.** Do V, T không đổi nên khối lượng khí còn lại tỉ lệ với áp suất:
+$$\frac{m\prime}{m_{0}} = \frac{p\prime}{p} = 0,57$$
+**Bước 4.** Khối lượng oxygen đã rút ra:
+$$\Delta m = (1 - 0,57)m_{0} = 0,43 \cdot 0,393 \approx 0,17\ kg$$
+Hình: de/hinh/dudoan2027-de36-h1.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Trong bộ sạc không dây, cuộn dây nhận đặt trong điện thoại gồm 11 vòng, diện tích mỗi vòng 13,0 cm². Từ trường do đế sạc tạo ra vuông góc với mặt phẳng các vòng dây, có cảm ứng từ biến thiên điều hoà với tần số 120 kHz và giá trị cực đại 5,00 mT. Coi từ trường qua cuộn dây nhận là đều. Lấy $\pi = 3,14$.
+Từ thông cực đại qua cuộn dây nhận là $x{.10}^{- 5}$ Wb. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 7,15
+Lời giải: **Tóm tắt:** $N = 11$ vòng; $S = 13,0$ cm² $= 13,0.10^{- 4}$ m²; $f = 120$ kHz; $B_{0} = 5,00$ mT $= 5,00.10^{- 3}$ T.
+**Phân tích:** Từ trường vuông góc với mặt phẳng vòng dây nên $cos\ \alpha = 1$.
+**Bước 1.** Công thức từ thông qua N vòng dây:
+$$\Phi = NBS\, cos\ \alpha$$
+**Bước 2.** Từ trường vuông góc với mặt phẳng vòng dây nên $\alpha = 0$; $\Phi$ cực đại khi $B = B_{0}$:
+$$\Phi_{0} = NB_{0}S$$
+**Bước 3.** Thay số:
+$$\Phi_{0} = 11 \cdot 5,00.10^{- 3} \cdot 13,0.10^{- 4} \approx 7,15.10^{- 5}\ Wb$$
+Hình: de/hinh/dudoan2027-de36-h2.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Trong bộ sạc không dây, cuộn dây nhận đặt trong điện thoại gồm 11 vòng, diện tích mỗi vòng 13,0 cm². Từ trường do đế sạc tạo ra vuông góc với mặt phẳng các vòng dây, có cảm ứng từ biến thiên điều hoà với tần số 120 kHz và giá trị cực đại 5,00 mT. Coi từ trường qua cuộn dây nhận là đều. Lấy $\pi = 3,14$.
+Suất điện động hiệu dụng trong cuộn dây nhận là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 38,1
+Lời giải: **Tóm tắt:** $N = 11$ vòng; $S = 13,0$ cm² $= 13,0.10^{- 4}$ m²; $f = 120$ kHz; $B_{0} = 5,00$ mT $= 5,00.10^{- 3}$ T.
+**Phân tích:** Từ thông biến thiên điều hoà nên suất điện động cực đại $E_{0} = \omega\Phi_{0}$.
+**Bước 1.** Từ thông cực đại qua cuộn dây (đường sức vuông góc mặt phẳng vòng dây):
+$$\Phi_{0} = NB_{0}S = 11 \cdot 5,00.10^{- 3} \cdot 13,0.10^{- 4} \approx 7,15.10^{- 5}\ Wb$$
+**Bước 2.** Tần số góc:
+$$\omega = 2\pi f = 2 \cdot 3,14 \cdot 120.10^{3} = 7,536.10^{5}\ rad/s$$
+**Bước 3.** Suất điện động cực đại:
+$$E_{0} = \omega\Phi_{0} = 7,536.10^{5} \cdot 7,15.10^{- 5} \approx 53,9\ V$$
+**Bước 4.** Suất điện động hiệu dụng:
+$$E = \frac{E_{0}}{\sqrt{2}} = \frac{53,9}{\sqrt{2}} \approx 38,1\ V$$
+Hình: de/hinh/dudoan2027-de36-h2.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy điện hạt nhân có công suất phát điện 670 MW, hiệu suất 36,0%. Mỗi hạt nhân uranium 235 phân hạch toả năng lượng trung bình $3,{20.10}^{- 11}$ J. Khối lượng mol của uranium 235 là 235 g/mol. Coi nhà máy hoạt động liên tục.
+Trong mỗi giây có $x{.10}^{19}$ hạt nhân uranium 235 phân hạch. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 5,82
+Lời giải: **Tóm tắt:** $P = 670$ MW (điện); hiệu suất $H = 36,0\%$; Mỗi phân hạch toả $W = 3,20.10^{- 11}$ J.
+**Phân tích:** Chỉ một phần năng lượng phân hạch chuyển thành điện, nên công suất nhiệt lớn hơn công suất điện.
+**Bước 1.** Hiệu suất của nhà máy:
+$$H = \frac{P}{P_{n}}$$
+**Bước 2.** Công suất nhiệt (năng lượng phân hạch toả ra mỗi giây):
+$$P_{n} = \frac{P}{H} = \frac{670.10^{6}}{0,360} \approx 1,861.10^{9}\ W$$
+**Bước 3.** Số hạt nhân phân hạch trong mỗi giây:
+$$n = \frac{P_{n}}{W} = \frac{1,861.10^{9}}{3,20.10^{- 11}} \approx 5,82.10^{19}\ hạt/s$$
+Hình: de/hinh/dudoan2027-de36-h3.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy điện hạt nhân có công suất phát điện 670 MW, hiệu suất 36,0%. Mỗi hạt nhân uranium 235 phân hạch toả năng lượng trung bình $3,{20.10}^{- 11}$ J. Khối lượng mol của uranium 235 là 235 g/mol. Coi nhà máy hoạt động liên tục.
+Khối lượng uranium 235 bị phân hạch trong 16 ngày là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 31,4
+Lời giải: **Tóm tắt:** $P = 670$ MW (điện); hiệu suất $H = 36,0\%$; Mỗi phân hạch toả $W = 3,20.10^{- 11}$ J; $M = 235$ g/mol; $t = 16$ ngày.
+**Phân tích:** Tìm tổng số hạt nhân phân hạch trong thời gian t rồi đổi sang khối lượng.
+**Bước 1.** Công suất nhiệt (năng lượng phân hạch toả ra mỗi giây):
+$$P_{n} = \frac{P}{H} = \frac{670.10^{6}}{0,360} \approx 1,861.10^{9}\ W$$
+**Bước 2.** Số hạt nhân phân hạch trong mỗi giây:
+$$n = \frac{P_{n}}{W} = \frac{1,861.10^{9}}{3,20.10^{- 11}} \approx 5,82.10^{19}\ hạt/s$$
+**Bước 3.** Số hạt nhân phân hạch trong 16 ngày:
+$$N = n \cdot 16 \cdot 86400 \approx 8,04.10^{25}\ hạt$$
+**Bước 4.** Khối lượng uranium 235 bị phân hạch:
+$$m = \frac{N}{N_{A}}M = \frac{8,04.10^{25}}{6,02.10^{23}} \cdot 235.10^{- 3} \approx 31,4\ kg$$
+Hình: de/hinh/dudoan2027-de36-h3.png

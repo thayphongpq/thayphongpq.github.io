@@ -1,0 +1,289 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 13
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Từ trường tồn tại xung quanh
+A. mọi vật bằng nhựa.
+B. điện tích đứng yên.
+C. thanh sắt chưa nhiễm từ.
+*D. nam châm và dòng điện.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Từ trường tồn tại xung quanh nam châm, dòng điện và nói chung là quanh điện tích chuyển động. **Chọn D**
+
+Câu 2. Hiện tượng cảm ứng điện từ là cơ sở hoạt động của thiết bị nào sau đây?
+A. Bóng đèn sợi đốt.
+*B. Máy phát điện xoay chiều.
+C. La bàn.
+D. Nhiệt kế thuỷ ngân.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Máy phát điện, máy biến áp, bếp từ hoạt động dựa trên hiện tượng cảm ứng điện từ. **Chọn B**
+
+Câu 3. Những quá trình chuyển thể nào sau đây toả nhiệt lượng?
+A. Nóng chảy và hoá hơi.
+B. Thăng hoa và ngưng kết.
+C. Nóng chảy và ngưng tụ.
+*D. Ngưng kết và đông đặc.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Ngưng tụ, ngưng kết và đông đặc là các quá trình toả nhiệt lượng; nóng chảy, hoá hơi và thăng hoa là các quá trình thu nhiệt lượng. **Chọn D**
+
+Câu 4. Phát biểu nào sau đây về nội năng là đúng?
+A. Vật đứng yên thì không có nội năng.
+B. Nội năng của vật chỉ gồm động năng của các phân tử trong mọi trường hợp.
+*C. Nội năng của vật thay đổi khi vật chuyển thể.
+D. Chỉ có truyền nhiệt mới làm thay đổi nội năng của vật.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Khi chuyển thể, thế năng tương tác giữa các phân tử thay đổi nên nội năng thay đổi. **Chọn C**
+
+Câu 5. Dòng điện xoay chiều chạy qua một điện trở. Trong một chu kì, dòng điện
+A. có cường độ luôn bằng giá trị hiệu dụng.
+B. không toả nhiệt trên điện trở.
+*C. đổi chiều hai lần.
+D. đổi chiều một lần.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Trong một chu kì cường độ dòng điện đổi dấu hai lần nên dòng điện đổi chiều hai lần. **Chọn C**
+
+Câu 6. Khi leo lên núi cao, túi bánh kín chứa khí bị phồng căng hơn vì ở trên cao
+A. lực hấp dẫn lên khí trong túi bằng không.
+B. bánh trong túi thăng hoa.
+C. số phân tử khí trong túi nhiều hơn.
+*D. áp suất khí quyển bên ngoài túi nhỏ hơn.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Áp suất khí quyển giảm theo độ cao nên khí trong túi dãn nở, làm túi phồng lên. **Chọn D**
+
+Câu 7. Tại một điểm trong từ trường, kim nam châm nhỏ nằm cân bằng có trục nằm dọc theo hướng
+A. của trọng lực tại điểm đó.
+B. vuông góc với cảm ứng từ tại điểm đó.
+*C. của cảm ứng từ tại điểm đó.
+D. của cường độ điện trường tại điểm đó.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Hướng của từ trường tại một điểm là hướng Nam -- Bắc của kim nam châm nhỏ nằm cân bằng tại điểm đó. **Chọn C**
+
+Câu 8. Động năng tịnh tiến trung bình của phân tử khí lí tưởng
+A. phụ thuộc vào thể tích bình chứa.
+*B. tỉ lệ thuận với nhiệt độ tuyệt đối.
+C. tỉ lệ nghịch với nhiệt độ tuyệt đối.
+D. tỉ lệ thuận với khối lượng phân tử ở cùng nhiệt độ.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+$\overline{E_{\text{đ}}} = \frac{3}{2}kT$: chỉ phụ thuộc và tỉ lệ thuận với nhiệt độ tuyệt đối. **Chọn B**
+
+Câu 9. Khi nói về từ trường, phát biểu nào sau đây là đúng?
+A. Từ trường không tác dụng lực lên dòng điện.
+*B. Từ trường tác dụng lực từ lên nam châm đặt trong nó.
+C. Từ trường chỉ tồn tại trong lòng nam châm.
+D. Các đường sức từ có thể cắt nhau tại một điểm.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Biểu hiện của từ trường là tác dụng lực từ lên nam châm, dòng điện đặt trong nó. **Chọn B**
+
+Câu 10. Khí trong xilanh được nén nhanh, coi như không trao đổi nhiệt với bên ngoài. Áp suất khí tăng do
+*A. mật độ phân tử và động năng trung bình của phân tử đều tăng.
+B. mật độ phân tử tăng còn động năng trung bình không đổi.
+C. số phân tử khí tăng.
+D. động năng trung bình tăng còn mật độ phân tử không đổi.
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+Thể tích giảm nên mật độ phân tử tăng; khí nhận công mà không trao đổi nhiệt nên nhiệt độ tăng, động năng trung bình tăng. **Chọn A**
+
+Câu 11. Một khối khí trong xilanh nhận nhiệt lượng nhưng nội năng của nó không đổi. Khi đó khối khí
+A. không trao đổi công với môi trường.
+*B. thực hiện công lên môi trường.
+C. nhận công từ môi trường.
+D. có nhiệt độ tăng dần.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+ΔU = A + Q = 0 và Q > 0 nên A \< 0: khối khí thực hiện công lên môi trường. **Chọn B**
+
+Câu 12. Đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều không chịu tác dụng của lực từ khi đoạn dây
+*A. song song với các đường sức từ.
+B. đặt thẳng đứng.
+C. vuông góc với các đường sức từ.
+D. hợp với các đường sức từ góc nhọn.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+F = BIl sinα; khi dây song song với đường sức từ thì sinα = 0 nên F = 0. **Chọn A**
+
+Câu 13. Một khối khí lí tưởng xác định được nén đẳng áp. Phát biểu nào sau đây là đúng?
+A. Mật độ phân tử của khối khí giảm.
+B. Khoảng cách trung bình giữa các phân tử không đổi.
+*C. Mật độ phân tử của khối khí tăng.
+D. Nội năng của khối khí tăng.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Nén đẳng áp làm thể tích giảm, còn số phân tử không đổi.
+Mật độ phân tử $\mu = N/V$ tăng; nhiệt độ và nội năng của khối khí giảm. **Chọn C**
+
+Câu 14. Khi thổi hơi vào quả bóng bay rồi buộc kín, quả bóng căng về mọi phía. Hiện tượng này cho thấy các phân tử khí trong bóng
+A. bám đều vào vỏ bóng.
+*B. va chạm vào vỏ bóng theo mọi hướng.
+C. chỉ chuyển động từ dưới lên trên.
+D. có kích thước lớn dần theo thời gian.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Các phân tử khí chuyển động hỗn loạn, va chạm vào vỏ bóng theo mọi hướng, gây áp suất lên toàn bộ mặt trong của bóng. **Chọn B**
+
+Câu 15. Nhiệt nóng chảy riêng của một chất rắn kết tinh cho biết nhiệt lượng cần để
+*A. làm nóng chảy hoàn toàn 1 kg chất đó ở nhiệt độ nóng chảy.
+B. làm 1 kg chất đó tăng nhiệt độ đến nhiệt độ nóng chảy.
+C. làm hoá hơi hoàn toàn 1 kg chất đó ở nhiệt độ sôi.
+D. làm nóng chảy một khối chất bất kì ở nhiệt độ phòng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt nóng chảy riêng λ là nhiệt lượng cần để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy mà không thay đổi nhiệt độ. **Chọn A**
+
+Câu 16. Vào buổi sáng, mặt ngoài của cốc nước đá để trong phòng xuất hiện các giọt nước nhỏ. Các giọt nước này được tạo thành do
+A. nước đá trong cốc thăng hoa rồi bám vào mặt cốc.
+B. hơi nước trong không khí đông đặc trên mặt cốc lạnh.
+C. nước trong cốc bay hơi rồi bám vào mặt ngoài cốc.
+*D. hơi nước trong không khí ngưng tụ trên mặt cốc lạnh.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước trong không khí gặp mặt cốc lạnh, chuyển từ thể khí sang thể lỏng: sự ngưng tụ. **Chọn D**
+
+Câu 17. Hai vòng dây dẫn kín cùng kích thước, làm từ hai kim loại khác nhau, đặt trong cùng từ trường biến thiên như nhau. Vòng dây có điện trở lớn hơn có
+*A. cường độ dòng điện cảm ứng nhỏ hơn.
+B. cường độ dòng điện cảm ứng lớn hơn.
+C. suất điện động cảm ứng nhỏ hơn.
+D. suất điện động cảm ứng lớn hơn.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Suất điện động cảm ứng như nhau vì tốc độ biến thiên từ thông như nhau; $i = \frac{e}{R}$ nên điện trở lớn hơn thì dòng điện nhỏ hơn. **Chọn A**
+
+Câu 18. Trộn một lượng nước nóng có khối lượng lớn hơn vào một lượng nước lạnh trong bình cách nhiệt. Bỏ qua sự trao đổi nhiệt với bình. So với trung bình cộng của hai nhiệt độ ban đầu, nhiệt độ cân bằng
+A. bằng nhau.
+B. thấp hơn.
+C. có thể cao hơn hoặc thấp hơn.
+*D. cao hơn.
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+Nhiệt độ cân bằng gần nhiệt độ ban đầu của lượng nước có khối lượng lớn hơn. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhóm học sinh muốn kiểm tra ý kiến: Nhiệt hoá hơi riêng của nước phụ thuộc vào khối lượng nước đem đun. Nhóm dùng dây nung công suất $P$ đun sôi nước trong cốc đặt trên cân như hình vẽ. Khi nước đã sôi, đo khối lượng nước hoá hơi $m$ trong thời gian $\Delta t$ rồi tính nhiệt hoá hơi riêng. Lặp lại thí nghiệm với các lượng nước ban đầu khác nhau, giữ nguyên $P$ và $\Delta t$.
+Kết quả cho thấy giá trị nhiệt hoá hơi riêng tính được gần như không đổi.
+Hình: de/hinh/dudoan2027-de13-h1.png
+a) Kết quả thí nghiệm không phù hợp với ý kiến đang được kiểm tra. (Đ)
+b) Chỉ cần bắt đầu đo ngay khi vừa bật dây nung, không cần chờ nước sôi. (S)
+c) Hao phí nhiệt lượng ra môi trường làm giá trị tính được lớn hơn giá trị thực. (Đ)
+d) Nếu bỏ qua hao phí thì nhiệt hoá hơi riêng tính theo công thức $L = \frac{m}{P\Delta t}$. (S)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Đúng.** Nhiệt hoá hơi riêng không thay đổi khi khối lượng nước đem đun thay đổi.
+**b) Sai.** Trước khi sôi, nhiệt lượng dùng để làm nóng nước nên không tính được nhiệt hoá hơi riêng.
+**c) Đúng.** Điện năng PΔt lớn hơn nhiệt lượng thực dùng để hoá hơi nên L = PΔt/m lớn hơn giá trị thực.
+**d) Sai.** L = Q/m = PΔt/m.
+
+Câu 2. Năm 1662, Robert Boyle công bố kết quả nghiên cứu về tính đàn hồi của không khí. Ông dùng ống hình chữ U có một nhánh kín chứa không khí, đổ dần thuỷ ngân vào nhánh hở và đo thể tích không khí ở nhánh kín ứng với các áp suất khác nhau. Ông thấy khi áp suất tăng bao nhiêu lần thì thể tích giảm bấy nhiêu lần.
+a) Khi bị nén, các phân tử không khí có kích thước nhỏ lại. (S)
+b) Kết quả của Boyle chỉ đúng khi nhiệt độ của khối khí không đổi. (Đ)
+c) Nếu trong khi làm thí nghiệm không khí bị nóng lên thì tích $pV$ vẫn không đổi. (S)
+d) Khi đổ thêm thuỷ ngân vào nhánh hở, áp suất của không khí ở nhánh kín tăng. (Đ)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** Khoảng cách trung bình giữa các phân tử giảm, kích thước phân tử không đổi.
+**b) Đúng.** Định luật Boyle áp dụng cho khối khí xác định ở nhiệt độ không đổi.
+**c) Sai.** pV = nRT nên khi T tăng thì pV tăng.
+**d) Đúng.** Chênh lệch mực thuỷ ngân tăng nên áp suất tác dụng lên khối khí tăng.
+
+Câu 3. Một xilanh kín có pít-tông dịch chuyển không ma sát, chứa một khối khí lí tưởng ở nhiệt độ phòng. Từ cùng trạng thái ban đầu, khối khí được cho dãn nở đến cùng một thể tích theo hai cách:
+Cách 1: Dãn nở rất chậm, nhiệt độ của khí luôn bằng nhiệt độ phòng.
+Cách 2: Dãn nở rất nhanh, coi khí không trao đổi nhiệt với bên ngoài.
+Hình: de/hinh/dudoan2027-de13-h2.png
+a) Ở cách 1, nội năng của khối khí giảm vì khối khí thực hiện công. (S)
+b) Ở cách 2, nhiệt độ của khối khí giảm. (Đ)
+c) Ngay khi vừa dãn nở xong, áp suất khí ở cách 2 nhỏ hơn ở cách 1. (Đ)
+d) Ở cách 1, khối khí nhận nhiệt lượng từ bên ngoài. (Đ)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Sai.** Nhiệt độ không đổi nên nội năng không đổi.
+**b) Đúng.** Q = 0, khí thực hiện công nên nội năng giảm.
+**c) Đúng.** Cùng lượng khí, cùng thể tích nhưng nhiệt độ ở cách 2 thấp hơn.
+**d) Đúng.** ΔU = 0, khí thực hiện công nên phải nhận nhiệt lượng.
+
+Câu 4. Một hạt mang điện dương bay vào vùng có từ trường đều với vận tốc vuông góc với các đường sức từ. Trong từ trường, hạt chuyển động tròn đều. Bỏ qua trọng lực và lực cản.
+a) Lực từ tác dụng lên hạt luôn vuông góc với vận tốc của hạt. (Đ)
+b) Động năng của hạt không đổi. (Đ)
+c) Nếu thay hạt bằng một neutron có cùng vận tốc thì neutron cũng chuyển động tròn. (S)
+d) Gia tốc của hạt bằng không vì hạt chuyển động đều. (S)
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+**a) Đúng.** Lực từ đóng vai trò lực hướng tâm.
+**b) Đúng.** Lực từ không sinh công.
+**c) Sai.** Neutron không mang điện nên không chịu lực từ, chuyển động thẳng đều.
+**d) Sai.** Chuyển động tròn đều có gia tốc hướng tâm khác không.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một khối khí lí tưởng được giữ trong xilanh có pít-tông dịch chuyển không ma sát. Ban đầu khối khí có thể tích 3,00 lít. Đun nóng chậm để khối khí dãn nở ở áp suất không đổi $1,{12.10}^{5}$ Pa đến thể tích 4,20 lít. Trong quá trình này khối khí nhận nhiệt lượng 457 J.
+Độ lớn công mà khối khí thực hiện là bao nhiêu jun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de13-h2.png
+Đáp án: 134
+Lời giải: **Tóm tắt:** $V_{1} = 3,00$ lít; $V_{2} = 4,20$ lít; $p = 1,12.10^{5}$ Pa (không đổi); Khí nhận nhiệt lượng $Q = 457$ J.
+**Phân tích:** Quá trình đẳng áp: công có độ lớn bằng áp suất nhân độ biến thiên thể tích.
+**Bước 1.** Độ tăng thể tích của khối khí:
+$$\Delta V = V_{2} - V_{1} = (4,20 - 3,00).10^{- 3} = 1,20.10^{- 3}\ m³$$
+**Bước 2.** Độ lớn công khối khí thực hiện (diện tích dưới đồ thị p--V):
+$$A\prime = p\Delta V = 1,12.10^{5} \cdot 1,20.10^{- 3} \approx 134\ J$$
+Hình: de/hinh/dudoan2027-de13-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một khối khí lí tưởng được giữ trong xilanh có pít-tông dịch chuyển không ma sát. Ban đầu khối khí có thể tích 3,00 lít. Đun nóng chậm để khối khí dãn nở ở áp suất không đổi $1,{12.10}^{5}$ Pa đến thể tích 4,20 lít. Trong quá trình này khối khí nhận nhiệt lượng 457 J.
+Độ tăng nội năng của khối khí là bao nhiêu jun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de13-h2.png
+Đáp án: 323
+Lời giải: **Tóm tắt:** $V_{1} = 3,00$ lít; $V_{2} = 4,20$ lít; $p = 1,12.10^{5}$ Pa (không đổi); Khí nhận nhiệt lượng $Q = 457$ J.
+**Phân tích:** Áp dụng định luật I: $\Delta U = A + Q$. Khí thực hiện công nên $A = - A\prime < 0$.
+**Bước 1.** Độ tăng thể tích của khối khí:
+$$\Delta V = V_{2} - V_{1} = (4,20 - 3,00).10^{- 3} = 1,20.10^{- 3}\ m³$$
+**Bước 2.** Độ lớn công khối khí thực hiện (diện tích dưới đồ thị p--V):
+$$A\prime = p\Delta V = 1,12.10^{5} \cdot 1,20.10^{- 3} \approx 134,4\ J$$
+**Bước 3.** Khí thực hiện công nên theo quy ước dấu:
+$$A = - A\prime \approx - 134,4\ J$$
+**Bước 4.** Độ tăng nội năng của khối khí:
+$$\Delta U = Q + A = 457 - 134,4 \approx 323\ J$$
+Hình: de/hinh/dudoan2027-de13-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một bình oxygen y tế có dung tích 11,5 lít chứa khí oxygen ở áp suất $1,{40.10}^{7}$ Pa và nhiệt độ 29,0 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Khối lượng oxygen trong bình là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,05
+Lời giải: **Tóm tắt:** $V = 11,5$ lít $= 11,5.10^{- 3}$ m³; $p = 1,40.10^{7}$ Pa; $t = 29,0$ °C; $M = 32,0$ g/mol.
+**Phân tích:** Áp dụng phương trình trạng thái của khí lí tưởng.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 29,0 + 273 = 302\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,40.10^{7} \cdot 11,5.10^{- 3}}{8,31 \cdot 302} \approx 64,15\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 64,15 \cdot 32,0.10^{- 3} \approx 2,05\ kg$$
+Hình: de/hinh/dudoan2027-de13-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một bình oxygen y tế có dung tích 11,5 lít chứa khí oxygen ở áp suất $1,{40.10}^{7}$ Pa và nhiệt độ 29,0 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Sau một thời gian sử dụng, áp suất khí trong bình bằng 63% áp suất ban đầu. Khối lượng oxygen đã sử dụng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,76
+Lời giải: **Tóm tắt:** $V = 11,5$ lít $= 11,5.10^{- 3}$ m³; $p = 1,40.10^{7}$ Pa; $t = 29,0$ °C; $M = 32,0$ g/mol; Áp suất còn lại: $p\prime = 0,63p$.
+**Phân tích:** V và T không đổi nên khối lượng khí tỉ lệ thuận với áp suất.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 29,0 + 273 = 302\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,40.10^{7} \cdot 11,5.10^{- 3}}{8,31 \cdot 302} \approx 64,15\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 64,15 \cdot 32,0.10^{- 3} \approx 2,053\ kg$$
+**Bước 4.** V, T không đổi nên khối lượng còn lại tỉ lệ với áp suất:
+$$\frac{m\prime}{m} = \frac{p\prime}{p} = 0,63$$
+**Bước 5.** Khối lượng oxygen đã sử dụng:
+$$\Delta m = (1 - 0,63)m = 0,37 \cdot 2,053 \approx 0,76\ kg$$
+Hình: de/hinh/dudoan2027-de13-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một máy phát điện xoay chiều đơn giản có khung dây gồm 145 vòng, diện tích mỗi vòng 96,0 cm², quay đều với tốc độ 1200 vòng/phút trong từ trường đều có độ lớn cảm ứng từ 0,470 T. Trục quay nằm trong mặt phẳng khung và vuông góc với các đường sức từ. Lấy $\pi = 3,14$. Bỏ qua điện trở của khung dây.
+Suất điện động cực đại trong khung dây là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de13-h5.png
+Đáp án: 82,2
+Lời giải: **Tóm tắt:** $N = 145$ vòng; $S = 96,0$ cm² $= 96,0.10^{- 4}$ m²; Tốc độ quay $1200$ vòng/phút; $B = 0,470$ T.
+**Phân tích:** Khung quay đều trong từ trường đều, từ thông biến thiên điều hoà: $E_{0} = NBS\omega$.
+**Bước 1.** Từ thông qua khung dây biến thiên điều hoà:
+$$\Phi = NBS\, cos\ (\omega t + \varphi)$$
+**Bước 2.** Tốc độ góc của khung dây:
+$$\omega = 2\pi\frac{1200}{60} = 2 \cdot 3,14 \cdot 20 \approx 125,6\ rad/s$$
+**Bước 3.** Suất điện động cực đại:
+$$E_{0} = NBS\omega = 145 \cdot 0,470 \cdot 96,0.10^{- 4} \cdot 125,6 \approx 82,2\ V$$
+Hình: de/hinh/dudoan2027-de13-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một máy phát điện xoay chiều đơn giản có khung dây gồm 145 vòng, diện tích mỗi vòng 96,0 cm², quay đều với tốc độ 1200 vòng/phút trong từ trường đều có độ lớn cảm ứng từ 0,470 T. Trục quay nằm trong mặt phẳng khung và vuông góc với các đường sức từ. Lấy $\pi = 3,14$. Bỏ qua điện trở của khung dây.
+Nối hai đầu khung dây với một điện trở 72,0 Ω. Công suất toả nhiệt trung bình trên điện trở là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de13-h5.png
+Đáp án: 46,9
+Lời giải: **Tóm tắt:** $N = 145$ vòng; $S = 96,0$ cm² $= 96,0.10^{- 4}$ m²; Tốc độ quay $1200$ vòng/phút; $B = 0,470$ T; $R = 72,0$ Ω; bỏ qua điện trở khung dây.
+**Phân tích:** Công suất toả nhiệt trung bình tính theo giá trị hiệu dụng.
+**Bước 1.** Tốc độ góc của khung dây:
+$$\omega = 2\pi\frac{1200}{60} = 2 \cdot 3,14 \cdot 20 \approx 125,6\ rad/s$$
+**Bước 2.** Suất điện động cực đại:
+$$E_{0} = NBS\omega = 145 \cdot 0,470 \cdot 96,0.10^{- 4} \cdot 125,6 \approx 82,2\ V$$
+**Bước 3.** Điện áp hiệu dụng trên điện trở (bỏ qua điện trở khung):
+$$U = E = \frac{E_{0}}{\sqrt{2}} = \frac{82,2}{\sqrt{2}} \approx 58,1\ V$$
+**Bước 4.** Công suất toả nhiệt trung bình:
+$$P = \frac{U^{2}}{R} = \frac{E_{0}^{2}}{2R} = \frac{82,2^{2}}{2 \cdot 72,0} \approx 46,9\ W$$
+Hình: de/hinh/dudoan2027-de13-h6.png

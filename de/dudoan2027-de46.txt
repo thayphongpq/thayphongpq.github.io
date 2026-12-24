@@ -1,0 +1,282 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 46
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Chuông điện, cần cẩu điện dọn sắt vụn đều sử dụng
+*A. nam châm điện.
+B. nam châm vĩnh cửu.
+C. máy biến áp.
+D. tụ điện.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Nam châm điện có từ trường khi có dòng điện và mất từ trường khi ngắt dòng điện nên điều khiển được việc hút, nhả. **Chọn A**
+
+Câu 2. Phát biểu nào sau đây về sóng điện từ là đúng?
+A. Sóng điện từ không mang năng lượng.
+B. Cường độ điện trường và cảm ứng từ dao động ngược pha.
+*C. Trong chân không, sóng điện từ truyền với tốc độ ánh sáng.
+D. Cường độ điện trường song song với cảm ứng từ.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Ánh sáng cũng là sóng điện từ, tốc độ trong chân không xấp xỉ 3.10⁸ m/s. **Chọn C**
+
+Câu 3. Máy biến áp tăng áp lí tưởng có
+A. số vòng dây cuộn thứ cấp ít hơn cuộn sơ cấp.
+B. tần số dòng điện ở thứ cấp lớn hơn ở sơ cấp.
+C. công suất ở thứ cấp lớn hơn ở sơ cấp.
+*D. số vòng dây cuộn thứ cấp nhiều hơn cuộn sơ cấp.
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$; tần số không đổi và công suất hai cuộn của máy lí tưởng bằng nhau. **Chọn D**
+
+Câu 4. Khi nói về từ trường, phát biểu nào sau đây là đúng?
+*A. Từ trường đều có cảm ứng từ như nhau tại mọi điểm.
+B. Điện tích đứng yên tạo ra từ trường.
+C. Từ trường tác dụng lực từ lên điện tích đứng yên.
+D. Một dòng điện thẳng tạo ra từ trường đều xung quanh nó.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Đây là định nghĩa từ trường đều; đường sức từ song song, cách đều. **Chọn A**
+
+Câu 5. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+A. Các phân tử luôn hút nhau dù ở xa nhau.
+B. Sau mỗi va chạm vào thành bình, phân tử chuyển động chậm dần.
+C. Trong khoảng thời gian giữa hai va chạm, tốc độ của phân tử tăng dần.
+*D. Động năng trung bình của các phân tử không đổi.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+$\overline{E_{\text{đ}}} = \frac{3}{2}kT$, T không đổi nên động năng trung bình không đổi. **Chọn D**
+
+Câu 6. Nhiệt dung riêng của một chất là nhiệt lượng cần để làm
+A. 1 kg chất đó tăng nhiệt độ từ 0 K lên nhiệt độ phòng.
+B. một vật làm từ chất đó tăng nhiệt độ thêm 1 K.
+C. 1 kg chất đó hoá hơi hoàn toàn ở nhiệt độ sôi.
+*D. 1 kg chất đó tăng nhiệt độ thêm 1 K.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Nhiệt dung riêng c của một chất là nhiệt lượng cần cung cấp để 1 kg chất đó tăng nhiệt độ thêm 1 K. **Chọn D**
+
+Câu 7. Hút bớt không khí trong một hộp sữa giấy qua ống hút thì hộp bị móp. Hộp bị móp là do
+A. áp suất trong hộp lớn hơn áp suất khí quyển.
+*B. áp suất khí quyển bên ngoài lớn hơn áp suất trong hộp.
+C. trọng lượng của sữa giảm.
+D. các phân tử khí trong hộp hút vỏ hộp vào.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Hút bớt khí làm mật độ phân tử khí trong hộp giảm, áp suất trong hộp giảm, nhỏ hơn áp suất khí quyển bên ngoài. **Chọn B**
+
+Câu 8. Khi đặt gần nhau, hai dây dẫn thẳng song song mang hai dòng điện cùng chiều sẽ
+A. đẩy nhau.
+*B. hút nhau.
+C. lúc hút, lúc đẩy nhau.
+D. luôn quay vuông góc với nhau.
+Lời giải: **Kiến thức:** Hai dòng điện song song: cùng chiều hút nhau, ngược chiều đẩy nhau.
+Hai dòng điện song song cùng chiều hút nhau, ngược chiều đẩy nhau. **Chọn B**
+
+Câu 9. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Hai vật có cùng nhiệt độ vẫn truyền nhiệt lượng cho nhau.
+B. Khi cân bằng nhiệt, hai vật có nội năng bằng nhau.
+*C. Vật truyền nhiệt lượng cho vật khác có thể có nội năng nhỏ hơn vật nhận.
+D. Vật có khối lượng lớn hơn luôn truyền nhiệt lượng cho vật có khối lượng nhỏ hơn.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Chiều truyền nhiệt không phụ thuộc nội năng lớn hay nhỏ mà phụ thuộc nhiệt độ. **Chọn C**
+
+Câu 10. Phát biểu nào sau đây về mô hình động học phân tử về cấu tạo chất là đúng?
+A. Giữa các phân tử không có khoảng cách.
+B. Các phân tử chuyển động càng nhanh thì nhiệt độ càng thấp.
+*C. Giữa các phân tử có cả lực hút và lực đẩy.
+D. Các phân tử đứng yên khi vật đứng yên.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Các chất được cấu tạo từ các phân tử chuyển động không ngừng, giữa các phân tử có lực tương tác gồm lực hút và lực đẩy. **Chọn C**
+
+Câu 11. Phản ứng tổng hợp hạt nhân (nhiệt hạch) là phản ứng trong đó
+A. một hạt nhân nặng vỡ thành các hạt nhân nhẹ hơn.
+B. một hạt nhân phóng ra hạt alpha.
+C. các nguyên tử kết hợp thành phân tử.
+*D. các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn.
+Lời giải: **Kiến thức:** Hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn ở nhiệt độ rất cao, toả năng lượng.
+Nhiệt hạch là sự kết hợp các hạt nhân rất nhẹ thành hạt nhân nặng hơn, toả năng lượng. **Chọn D**
+
+Câu 12. Khi đo nhiệt hoá hơi riêng của nước bằng ấm điện đặt trên cân, số chỉ của cân giảm dần khi nước sôi vì
+A. lực hấp dẫn lên nước nóng giảm.
+*B. hơi nước thoát ra khỏi ấm.
+C. không khí nóng nâng ấm lên.
+D. khối lượng mỗi phân tử nước giảm.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nước hoá hơi và thoát ra ngoài nên khối lượng nước còn lại trong ấm giảm. **Chọn B**
+
+Câu 13. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+*A. Cùng khối lượng và nhiệt lượng nhận được, chất có nhiệt dung riêng nhỏ hơn nóng lên nhiều hơn.
+B. Các chất khác nhau có nhiệt hoá hơi riêng bằng nhau.
+C. Vật có khối lượng càng lớn thì nhiệt dung riêng càng lớn.
+D. Nhiệt hoá hơi riêng của nước tăng khi khối lượng nước tăng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Từ $Q = mc\Delta T$ suy ra $\Delta T = \frac{Q}{mc}$.
+Cùng $Q$ và $m$: chất có $c$ nhỏ hơn thì $\Delta T$ lớn hơn, tức nóng lên nhiều hơn. **Chọn A**
+
+Câu 14. Dùng tay bịt kín đầu một bơm tiêm có chứa không khí rồi ấn pít-tông từ từ. Khi đó, không khí trong bơm tiêm có
+A. áp suất tăng, số phân tử tăng.
+B. nhiệt độ giảm mạnh, thể tích giảm.
+*C. áp suất tăng, thể tích giảm.
+D. áp suất giảm, thể tích giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Ấn từ từ nên nhiệt độ coi như không đổi. Thể tích giảm thì áp suất tăng theo định luật Boyle. **Chọn C**
+
+Câu 15. Khi một hạt nhân phóng xạ alpha, hạt nhân con so với hạt nhân mẹ có
+*A. số khối giảm 4, số proton giảm 2.
+B. số khối giảm 4, số proton không đổi.
+C. số khối không đổi, số proton tăng 1.
+D. số khối tăng 4, số proton tăng 2.
+Lời giải: **Kiến thức:** Số nucleon và điện tích được bảo toàn trong mọi phóng xạ.
+Hạt alpha có 4 nucleon trong đó có 2 proton. Theo bảo toàn số nucleon và điện tích, hạt nhân con giảm 4 nucleon, giảm 2 proton. **Chọn A**
+
+Câu 16. Phóng xạ và phân hạch hạt nhân của các hạt nhân nặng có đặc điểm chung là
+A. đều cần neutron kích thích.
+B. đều tạo ra hạt nhân kém bền hơn.
+*C. đều toả năng lượng.
+D. đều chỉ xảy ra ở nhiệt độ rất cao.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Cả hai đều là phản ứng hạt nhân toả năng lượng; phóng xạ là tự phát, phân hạch thường do hấp thụ neutron. **Chọn C**
+
+Câu 17. So với ở thể khí, lực tương tác giữa các phân tử của cùng một chất ở thể lỏng
+A. không so sánh được vì lực này thay đổi ngẫu nhiên.
+B. yếu hơn vì các phân tử ở gần nhau hơn.
+C. bằng nhau vì các phân tử của cùng một chất giống nhau.
+*D. mạnh hơn vì các phân tử ở gần nhau hơn.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Khoảng cách trung bình giữa các phân tử càng nhỏ thì lực tương tác giữa chúng càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí. **Chọn D**
+
+Câu 18. Trong bình kín chứa khí ở trạng thái cân bằng, áp suất khí tác dụng lên các thành bình bằng nhau (bỏ qua trọng lực) vì
+A. các phân tử có khối lượng bằng không.
+*B. các phân tử chuyển động theo mọi hướng với khả năng như nhau.
+C. các phân tử đứng yên ở khắp nơi trong bình.
+D. các phân tử chỉ chuyển động về phía thành bình.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Chuyển động hỗn loạn nên không có hướng nào được ưu tiên, trung bình số va chạm lên các thành bình như nhau. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một bệnh viện dùng đồng vị phóng xạ technetium phát tia gamma, có chu kì bán rã khoảng vài giờ, để chẩn đoán bệnh. Chất này được tiêm vào cơ thể với lượng rất nhỏ, sau đó máy ghi tia gamma phát ra để tạo ảnh cơ quan cần khảo sát.
+a) Trong cơ thể, chu kì bán rã của technetium ngắn hơn do nhiệt độ cơ thể cao. (S)
+b) Tia gamma được dùng vì có khả năng đâm xuyên ra ngoài cơ thể. (Đ)
+c) Độ phóng xạ của chất đã tiêm giảm dần theo thời gian. (Đ)
+d) Sau hai chu kì bán rã, toàn bộ lượng technetium đã phân rã hết. (S)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Sai.** Chu kì bán rã không phụ thuộc nhiệt độ.
+**b) Đúng.** Tia alpha, beta bị mô hấp thụ gần hết, máy bên ngoài khó ghi nhận.
+**c) Đúng.** Số hạt nhân chưa phân rã giảm nên độ phóng xạ giảm.
+**d) Sai.** Sau hai chu kì còn một phần tư số hạt nhân.
+
+Câu 2. Một nam châm được đặt trên cân điện tử. Một đoạn dây dẫn cứng, thẳng, nằm ngang được giữ cố định giữa hai cực của nam châm và vuông góc với các đường sức từ như hình vẽ. Khi chưa có dòng điện, cân chỉ một giá trị xác định. Khi có dòng điện không đổi chạy qua đoạn dây, số chỉ của cân tăng lên. Coi từ trường giữa hai cực là từ trường đều.
+Hình: de/hinh/dudoan2027-de46-h1.png
+a) Có thể dùng độ thay đổi số chỉ của cân để xác định độ lớn cảm ứng từ giữa hai cực nam châm. (Đ)
+b) Nếu tăng cường độ dòng điện thì số chỉ của cân giảm. (S)
+c) Nếu đặt đoạn dây song song với các đường sức từ thì lực từ tác dụng lên dây có độ lớn cực đại. (S)
+d) Số chỉ của cân tăng là do dòng điện làm khối lượng nam châm tăng. (S)
+Lời giải: **Kiến thức:** Lực dây tác dụng lên nam châm và lực nam châm tác dụng lên dây: cùng độ lớn, ngược chiều.
+**a) Đúng.** Từ độ thay đổi số chỉ tính được F, sau đó B = F/(Iℓ).
+**b) Sai.** Lực từ tăng nên số chỉ của cân tăng thêm.
+**c) Sai.** Khi đó α = 0 nên lực từ bằng không.
+**d) Sai.** Khối lượng nam châm không đổi, số chỉ tăng do lực tương tác từ.
+
+Câu 3. Hai bình kín X và Y có thể tích bằng nhau, chứa hai khối khí lí tưởng có số mol bằng nhau. Bình X chứa khí helium, bình Y chứa khí neon. Hai bình đặt trong cùng một phòng và đã cân bằng nhiệt với không khí trong phòng. Biết khối lượng phân tử neon lớn hơn khối lượng phân tử helium.
+a) Nếu làm nóng cả hai bình đến cùng một nhiệt độ cao hơn thì áp suất khí trong hai bình vẫn bằng nhau. (Đ)
+b) Khối lượng riêng của khí trong hai bình bằng nhau. (S)
+c) Động năng tịnh tiến trung bình của phân tử khí trong hai bình bằng nhau. (Đ)
+d) Nếu làm nóng bình X thì áp suất khí trong bình X giảm. (S)
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+**a) Đúng.** n, V như nhau và T như nhau nên p như nhau.
+**b) Sai.** Cùng số mol, cùng thể tích nhưng khối lượng mol khác nhau.
+**c) Đúng.** Hai khí có cùng nhiệt độ.
+**d) Sai.** Thể tích không đổi, nhiệt độ tăng thì áp suất tăng.
+
+Câu 4. Ở vùng biển, vào ban ngày trời nắng, không khí trên đất liền nóng hơn trên mặt biển; vào ban đêm thì ngược lại. Hiện tượng này liên quan đến việc nhiệt dung riêng của nước lớn hơn nhiều so với nhiệt dung riêng của đất, cát. Xét những khối lượng đất và nước bằng nhau.
+a) Nhờ có biển, khí hậu vùng ven biển thường ôn hoà hơn vùng sa mạc. (Đ)
+b) Ban đêm, khi toả cùng nhiệt lượng, nước nguội đi nhiều hơn đất. (S)
+c) Ban đêm, nước biển giữ ấm lâu hơn đất liền. (Đ)
+d) Nước biển lâu nóng hơn vì nước không nhận năng lượng từ ánh sáng mặt trời. (S)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Đúng.** Nước có nhiệt dung riêng lớn nên hạn chế sự thay đổi nhiệt độ giữa ngày và đêm.
+**b) Sai.** Nước có c lớn hơn nên giảm nhiệt độ ít hơn.
+**c) Đúng.** Cùng nhiệt lượng toả ra, nước giảm nhiệt độ ít hơn đất.
+**d) Sai.** Nước vẫn nhận năng lượng, chỉ tăng nhiệt độ ít hơn do nhiệt dung riêng lớn.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 5,40 lít. Mỗi lần bơm đưa được 0,30 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Sau 20 lần bơm, áp suất khí trong bóng là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 2,11
+Lời giải: **Tóm tắt:** $V = 5,40$ lít (không đổi); mỗi lần bơm $v = 0,30$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; $N = 20$ lần.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Áp suất khí trong bóng:
+$$p = p_{0}(1 + \frac{Nv}{V})$$
+**Bước 3.** Thay số:
+$$p = 1,00.10^{5} \cdot (1 + \frac{20 \cdot 0,30}{5,40}) \approx 2,11.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de46-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 5,40 lít. Mỗi lần bơm đưa được 0,30 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Cần bơm ít nhất bao nhiêu lần để áp suất khí trong bóng đạt $2,{60.10}^{5}$ Pa?
+Đáp án: 29
+Lời giải: **Tóm tắt:** $V = 5,40$ lít (không đổi); mỗi lần bơm $v = 0,30$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; Áp suất cần đạt: $p = 2,60.10^{5}$ Pa.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Số lần bơm:
+$$N = \frac{(p - p_{0})V}{p_{0}v}$$
+**Bước 3.** Thay số:
+$$N = \frac{(2,60.10^{5} - 1,00.10^{5}) \cdot 5,40}{1,00.10^{5} \cdot 0,30} \approx 28,80$$
+**Bước 4.** Số lần bơm là số nguyên và phải đạt ít nhất áp suất trên nên cần ít nhất $29$ lần.
+Hình: de/hinh/dudoan2027-de46-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một khung dây dẫn phẳng, kín gồm 122 vòng, diện tích mỗi vòng 101,0 cm², đặt trong từ trường đều sao cho cảm ứng từ vuông góc với mặt phẳng khung dây. Trong 0,660 s, độ lớn cảm ứng từ tăng đều từ 0,095 T đến 0,460 T.
+Độ lớn suất điện động cảm ứng trong khung dây là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,68
+Lời giải: **Tóm tắt:** $N = 122$ vòng; $S = 101,0$ cm² $= 101,0.10^{- 4}$ m²; $B$ tăng đều từ $0,095$ T đến $0,460$ T trong $\Delta t = 0,660$ s.
+**Phân tích:** $B$ vuông góc mặt phẳng khung nên $\Phi = NBS$; $B$ biến thiên đều nên suất điện động không đổi.
+**Bước 1.** Độ biến thiên cảm ứng từ:
+$$\Delta B = 0,460 - 0,095 = 0,365\ T$$
+**Bước 2.** Suất điện động cảm ứng (định luật Faraday):
+$$|e_{c}| = N|\frac{\Delta\Phi}{\Delta t}| = NS\frac{\Delta B}{\Delta t}$$
+**Bước 3.** Thay số:
+$$|e_{c}| = 122 \cdot 101,0.10^{- 4} \cdot \frac{0,365}{0,660} \approx 0,68\ V$$
+Hình: de/hinh/dudoan2027-de46-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một khung dây dẫn phẳng, kín gồm 122 vòng, diện tích mỗi vòng 101,0 cm², đặt trong từ trường đều sao cho cảm ứng từ vuông góc với mặt phẳng khung dây. Trong 0,660 s, độ lớn cảm ứng từ tăng đều từ 0,095 T đến 0,460 T.
+Biết điện trở của khung dây là 2,35 Ω. Nhiệt lượng toả ra trên khung dây trong khoảng thời gian trên là bao nhiêu jun (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,13
+Lời giải: **Tóm tắt:** $N = 122$ vòng; $S = 101,0$ cm² $= 101,0.10^{- 4}$ m²; $B$ tăng đều từ $0,095$ T đến $0,460$ T trong $\Delta t = 0,660$ s; $R = 2,35$ Ω.
+**Phân tích:** Suất điện động không đổi trong thời gian $\Delta t$ nên dòng điện cảm ứng không đổi.
+**Bước 1.** Độ biến thiên cảm ứng từ:
+$$\Delta B = 0,460 - 0,095 = 0,365\ T$$
+**Bước 2.** Suất điện động cảm ứng (định luật Faraday):
+$$|e_{c}| = N|\frac{\Delta\Phi}{\Delta t}| = NS\frac{\Delta B}{\Delta t}$$
+**Bước 3.** Thay số:
+$$|e_{c}| = 122 \cdot 101,0.10^{- 4} \cdot \frac{0,365}{0,660} \approx 0,681\ V$$
+**Bước 4.** Cường độ dòng điện cảm ứng:
+$$i = \frac{|e_{c}|}{R} = \frac{0,681}{2,35} \approx 0,290\ A$$
+**Bước 5.** Nhiệt lượng toả ra trên khung:
+$$Q = Ri^{2}\Delta t = 2,35 \cdot 0,290^{2} \cdot 0,660 \approx 0,13\ J$$
+Hình: de/hinh/dudoan2027-de46-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy điện hạt nhân có công suất phát điện 680 MW, hiệu suất 34,0%. Mỗi hạt nhân uranium 235 phân hạch toả năng lượng trung bình $3,{20.10}^{- 11}$ J. Khối lượng mol của uranium 235 là 235 g/mol. Coi nhà máy hoạt động liên tục.
+Trong mỗi giây có $x{.10}^{19}$ hạt nhân uranium 235 phân hạch. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 6,25
+Lời giải: **Tóm tắt:** $P = 680$ MW (điện); hiệu suất $H = 34,0\%$; Mỗi phân hạch toả $W = 3,20.10^{- 11}$ J.
+**Phân tích:** Chỉ một phần năng lượng phân hạch chuyển thành điện, nên công suất nhiệt lớn hơn công suất điện.
+**Bước 1.** Hiệu suất của nhà máy:
+$$H = \frac{P}{P_{n}}$$
+**Bước 2.** Công suất nhiệt (năng lượng phân hạch toả ra mỗi giây):
+$$P_{n} = \frac{P}{H} = \frac{680.10^{6}}{0,340} \approx 2,000.10^{9}\ W$$
+**Bước 3.** Số hạt nhân phân hạch trong mỗi giây:
+$$n = \frac{P_{n}}{W} = \frac{2,000.10^{9}}{3,20.10^{- 11}} \approx 6,25.10^{19}\ hạt/s$$
+Hình: de/hinh/dudoan2027-de46-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy điện hạt nhân có công suất phát điện 680 MW, hiệu suất 34,0%. Mỗi hạt nhân uranium 235 phân hạch toả năng lượng trung bình $3,{20.10}^{- 11}$ J. Khối lượng mol của uranium 235 là 235 g/mol. Coi nhà máy hoạt động liên tục.
+Khối lượng uranium 235 bị phân hạch trong 34 ngày là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 71,7
+Lời giải: **Tóm tắt:** $P = 680$ MW (điện); hiệu suất $H = 34,0\%$; Mỗi phân hạch toả $W = 3,20.10^{- 11}$ J; $M = 235$ g/mol; $t = 34$ ngày.
+**Phân tích:** Tìm tổng số hạt nhân phân hạch trong thời gian t rồi đổi sang khối lượng.
+**Bước 1.** Công suất nhiệt (năng lượng phân hạch toả ra mỗi giây):
+$$P_{n} = \frac{P}{H} = \frac{680.10^{6}}{0,340} \approx 2,000.10^{9}\ W$$
+**Bước 2.** Số hạt nhân phân hạch trong mỗi giây:
+$$n = \frac{P_{n}}{W} = \frac{2,000.10^{9}}{3,20.10^{- 11}} \approx 6,25.10^{19}\ hạt/s$$
+**Bước 3.** Số hạt nhân phân hạch trong 34 ngày:
+$$N = n \cdot 34 \cdot 86400 \approx 1,84.10^{26}\ hạt$$
+**Bước 4.** Khối lượng uranium 235 bị phân hạch:
+$$m = \frac{N}{N_{A}}M = \frac{1,84.10^{26}}{6,02.10^{23}} \cdot 235.10^{- 3} \approx 71,7\ kg$$
+Hình: de/hinh/dudoan2027-de46-h5.png

@@ -1,0 +1,281 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 37
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Một mol khí lí tưởng bất kì chứa cùng một
+A. thể tích ở mọi điều kiện.
+B. khối lượng.
+C. nội năng ở mọi nhiệt độ.
+*D. số phân tử.
+Lời giải: **Kiến thức:** 1 mol chất bất kì chứa $N_{A} = 6,02.10^{23}$ phân tử; hằng số Boltzmann $k = R/N_{A}$.
+Một mol chất bất kì chứa số phân tử bằng số Avogadro; thể tích và áp suất còn phụ thuộc điều kiện. **Chọn D**
+
+Câu 2. Trong phóng xạ beta trừ, hạt nhân con so với hạt nhân mẹ có
+A. số khối tăng 1, số proton tăng 1.
+B. cùng số neutron, số proton tăng 1.
+*C. cùng số khối, số proton tăng 1.
+D. số khối giảm 1, số proton không đổi.
+Lời giải: **Kiến thức:** Số nucleon và điện tích được bảo toàn trong mọi phóng xạ.
+Trong phóng xạ beta trừ, một neutron biến thành proton và phát ra electron; số khối không đổi, số proton tăng 1. **Chọn C**
+
+Câu 3. Phát biểu nào sau đây về tương tác từ là đúng?
+A. Hai dòng điện song song cùng chiều đẩy nhau.
+*B. Nam châm tác dụng lực lên dòng điện đặt gần nó.
+C. Nam châm không tác dụng lực lên dòng điện.
+D. Dòng điện không tác dụng lực lên kim nam châm.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Cực cùng tên đẩy nhau, khác tên hút nhau; nam châm và dòng điện, dòng điện và dòng điện đều tương tác từ với nhau. **Chọn B**
+
+Câu 4. Theo mô hình động học phân tử, ở thể lỏng, các phân tử
+*A. dao động quanh các vị trí cân bằng không cố định.
+B. ở rất xa nhau so với kích thước của chúng.
+C. dao động quanh các vị trí cân bằng cố định.
+D. chuyển động hỗn loạn, hầu như không tương tác với nhau.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể lỏng, các phân tử dao động quanh vị trí cân bằng, các vị trí này di chuyển được nên chất lỏng có thể tích xác định nhưng không có hình dạng riêng. **Chọn A**
+
+Câu 5. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Ở thể rắn, các phân tử chuyển động tự do khắp vật.
+B. Chất lỏng có hình dạng xác định nhưng không có thể tích xác định.
+C. Khoảng cách trung bình giữa các phân tử ở thể rắn lớn hơn ở thể khí.
+*D. Chất khí không có hình dạng và thể tích xác định.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí, các phân tử ở xa nhau, lực tương tác rất yếu nên chuyển động hỗn loạn về mọi phía.
+Vì vậy chất khí luôn chiếm toàn bộ thể tích bình chứa, không có hình dạng và thể tích riêng. **Chọn D**
+
+Câu 6. Trong thí nghiệm của Rutherford, một số rất ít hạt alpha bị bật ngược trở lại do
+A. lực hút của các electron trong nguyên tử vàng.
+B. lực hấp dẫn của lá vàng.
+*C. lực đẩy tĩnh điện của hạt nhân vàng.
+D. va chạm với các electron.
+Lời giải: **Kiến thức:** Hầu hết hạt α đi thẳng, rất ít hạt bật ngược: hạt nhân rất nhỏ, mang điện dương.
+Hạt alpha và hạt nhân vàng cùng mang điện dương; khi đến rất gần hạt nhân, hạt alpha chịu lực đẩy tĩnh điện rất mạnh. **Chọn C**
+
+Câu 7. Các đường sức từ của nam châm thẳng ở bên ngoài nam châm có chiều
+A. đi vào ở cả hai cực.
+B. thay đổi liên tục theo thời gian.
+*C. đi ra từ cực Bắc, đi vào ở cực Nam.
+D. đi ra từ cả hai cực.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Quy ước: bên ngoài nam châm, đường sức từ đi ra từ cực Bắc và đi vào cực Nam. **Chọn C**
+
+Câu 8. Khối lượng riêng của một khối khí lí tưởng xác định tăng khi khối khí
+A. được nung nóng đẳng tích.
+B. dãn nở đẳng nhiệt.
+C. được nung nóng đẳng áp.
+*D. được nén đẳng nhiệt.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Khối lượng không đổi nên khối lượng riêng tăng khi thể tích giảm: nén đẳng nhiệt hoặc làm lạnh đẳng áp. **Chọn D**
+
+Câu 9. Đặt kim nam châm gần một dây dẫn thẳng. Khi cho dòng điện chạy qua dây dẫn, kim nam châm bị lệch. Hiện tượng này chứng tỏ
+*A. dòng điện gây ra từ trường xung quanh nó.
+B. dòng điện làm nóng kim nam châm.
+C. kim nam châm bị nhiễm điện.
+D. dây dẫn trở thành nam châm vĩnh cửu.
+Lời giải: **Kiến thức:** Đường sức là các đường tròn đồng tâm trong mặt phẳng vuông góc với dây.
+Đây là thí nghiệm Oersted: dòng điện sinh ra từ trường, từ trường tác dụng lực lên kim nam châm. **Chọn A**
+
+Câu 10. Trong một xilanh, khí lí tưởng nhận nhiệt lượng ở áp suất không đổi. Độ tăng nội năng của khí
+A. bằng công khí thực hiện trong mọi trường hợp.
+*B. nhỏ hơn nhiệt lượng khí nhận được.
+C. lớn hơn nhiệt lượng khí nhận được.
+D. bằng nhiệt lượng khí nhận được.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Khí dãn nở và thực hiện công nên chỉ một phần nhiệt lượng nhận được làm tăng nội năng. **Chọn B**
+
+Câu 11. Một khối khí nhận công nhưng nhiệt độ của nó không đổi (coi là khí lí tưởng). Phát biểu nào sau đây là đúng?
+A. Khối khí nhận nhiệt lượng từ môi trường.
+B. Khối khí dãn nở.
+*C. Khối khí toả nhiệt lượng ra môi trường.
+D. Khối khí không trao đổi nhiệt với môi trường.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nhiệt độ không đổi nên ΔU = 0. Vì A > 0 nên Q = −A \< 0: khối khí toả nhiệt lượng. **Chọn C**
+
+Câu 12. Với cùng một chất, nhiệt hoá hơi riêng thường lớn hơn nhiều so với nhiệt nóng chảy riêng. Lí do là khi hoá hơi, các phân tử
+A. có khối lượng lớn hơn khi nóng chảy.
+*B. phải tách hẳn ra xa nhau.
+C. phải giảm khoảng cách với nhau.
+D. phải sắp xếp trật tự hơn.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Khi nóng chảy chỉ phá vỡ trật tự của mạng tinh thể; khi hoá hơi phải phá vỡ gần như hoàn toàn liên kết giữa các phân tử nên cần nhiều năng lượng hơn. **Chọn B**
+
+Câu 13. Hai khối nước đá có khối lượng khác nhau đều đang ở 0 °C. Để làm nóng chảy hoàn toàn, khối có khối lượng lớn hơn cần
+*A. nhiều nhiệt lượng hơn, nhiệt nóng chảy riêng như nhau.
+B. nhiệt lượng như nhau, nhiệt nóng chảy riêng nhỏ hơn.
+C. nhiều nhiệt lượng hơn, nhiệt nóng chảy riêng lớn hơn.
+D. ít nhiệt lượng hơn, nhiệt nóng chảy riêng nhỏ hơn.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+λ là đặc trưng của chất nên như nhau; $Q = \lambda m$ nên khối lượng lớn hơn cần nhiệt lượng lớn hơn. **Chọn A**
+
+Câu 14. Nhỏ một giọt mực vào cốc nước nóng và một giọt mực giống hệt vào cốc nước lạnh. Mực trong cốc nước nóng loang nhanh hơn vì trong nước nóng
+*A. các phân tử chuyển động nhanh hơn.
+B. các phân tử có kích thước nhỏ hơn.
+C. lực tương tác giữa các phân tử bằng không.
+D. các phân tử có khối lượng nhỏ hơn.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Nhiệt độ cao thì các phân tử nước và mực chuyển động nhanh hơn nên hiện tượng khuếch tán xảy ra nhanh hơn. **Chọn A**
+
+Câu 15. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+A. Đổi chiều dòng điện thì lực từ không đổi chiều.
+B. Lực từ nằm trong mặt phẳng chứa đoạn dây và cảm ứng từ.
+*C. Độ lớn lực từ tăng khi cường độ dòng điện tăng.
+D. Lực từ cùng chiều với dòng điện.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+F = BIl sinα, các đại lượng khác không đổi thì F tỉ lệ thuận với I. **Chọn C**
+
+Câu 16. Hai hạt nhân X và Y có năng lượng liên kết bằng nhau. Số nucleon của X lớn hơn của Y. Phát biểu nào sau đây là đúng?
+A. Hai hạt nhân bền vững như nhau.
+B. Hạt nhân X bền vững hơn hạt nhân Y.
+C. Độ hụt khối của X lớn hơn của Y.
+*D. Hạt nhân Y bền vững hơn hạt nhân X.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Năng lượng liên kết bằng nhau nên độ hụt khối bằng nhau. Năng lượng liên kết riêng bằng năng lượng liên kết chia số nucleon: số nucleon nhỏ hơn thì bền hơn. **Chọn D**
+
+Câu 17. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+*A. Vận tốc của hạt thay đổi về hướng.
+B. Động lượng của hạt không đổi.
+C. Gia tốc của hạt không đổi.
+D. Tốc độ của hạt giảm dần.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ vuông góc với vận tốc nên không làm thay đổi tốc độ.
+Lực từ đóng vai trò lực hướng tâm, làm hướng của vận tốc thay đổi liên tục. **Chọn A**
+
+Câu 18. Một khối khí lí tưởng biến đổi từ trạng thái X sang trạng thái Y sao cho áp suất tăng còn thể tích giảm. Phát biểu nào sau đây chắc chắn đúng?
+A. Nhiệt độ của khối khí giảm.
+*B. Mật độ phân tử của khối khí tăng.
+C. Động năng trung bình của phân tử tăng.
+D. Nhiệt độ của khối khí tăng.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Nén đẳng áp làm thể tích giảm, còn số phân tử không đổi.
+Mật độ phân tử $\mu = N/V$ tăng; nhiệt độ và nội năng của khối khí giảm. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bếp từ có một cuộn dây đặt dưới mặt kính. Khi bếp hoạt động, dòng điện xoay chiều tần số cao chạy qua cuộn dây. Đặt nồi có đáy bằng thép lên mặt bếp thì đáy nồi nóng lên, còn mặt kính chỉ nóng do tiếp xúc với đáy nồi.
+a) Từ trường do cuộn dây tạo ra biến thiên theo thời gian. (Đ)
+b) Nước trong nồi nóng lên chủ yếu do từ trường tác dụng trực tiếp lên các phân tử nước. (S)
+c) Nếu cho dòng điện không đổi chạy qua cuộn dây thì bếp không làm nóng được nồi. (Đ)
+d) Dùng nồi đất nung trên bếp từ thì nồi nóng lên nhanh hơn. (S)
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+**a) Đúng.** Dòng điện xoay chiều tạo ra từ trường biến thiên.
+**b) Sai.** Nước nhận nhiệt lượng từ đáy nồi.
+**c) Đúng.** Từ trường không biến thiên nên không có dòng điện cảm ứng trong đáy nồi.
+**d) Sai.** Đất nung không dẫn điện nên không có dòng điện cảm ứng.
+
+Câu 2. Năm 1896, Henri Becquerel để quên một mẫu muối uranium cạnh tấm phim ảnh được bọc kín trong ngăn kéo tối. Khi rửa phim, ông thấy phim bị đen ở chỗ đặt mẫu. Thí nghiệm lặp lại nhiều lần trong bóng tối và ở các nhiệt độ khác nhau đều cho kết quả tương tự.
+a) Muối uranium phát ra bức xạ do hấp thụ ánh sáng mặt trời trước đó. (S)
+b) Khi làm lạnh mẫu, hiện tượng phát bức xạ dừng lại. (S)
+c) Muối uranium tự phát ra bức xạ mà không cần được chiếu sáng. (Đ)
+d) Hiện tượng này là do các hạt nhân uranium không bền tự phân rã. (Đ)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Sai.** Kết quả không thay đổi khi để mẫu trong tối lâu, chứng tỏ bức xạ tự phát.
+**b) Sai.** Phóng xạ không phụ thuộc nhiệt độ.
+**c) Đúng.** Phim bị đen cả khi mẫu để trong bóng tối.
+**d) Đúng.** Đó là hiện tượng phóng xạ tự nhiên.
+
+Câu 3. Một nhóm học sinh cho rằng: Nhiệt dung riêng của nước phụ thuộc vào công suất đun. Để kiểm tra, nhóm dùng nhiệt lượng kế có dây điện trở, nhiệt kế, cân, đồng hồ và làm thí nghiệm như sau:
+(1) Cho một lượng nước khối lượng $m$ ở nhiệt độ $T_{1}$ (nhiệt độ phòng) vào nhiệt lượng kế, cấp điện cho dây điện trở với công suất $P$ trong khoảng thời gian $\Delta t$, đo nhiệt độ $T_{2}$ của nước rồi tính nhiệt dung riêng.
+(2) Lặp lại bước (1) với các công suất khác nhau, giữ nguyên $m$ và $T_{1}$.
+Kết quả thí nghiệm cho thấy nhiệt dung riêng tính được ở các lần đo gần như bằng nhau.
+Hình: de/hinh/dudoan2027-de37-h1.png
+a) Kết quả thí nghiệm bác bỏ giả thuyết của nhóm học sinh. (Đ)
+b) Cần dùng nước đang sôi để phép đo chính xác hơn. (S)
+c) Do có hao phí nhiệt lượng nên giá trị nhiệt dung riêng tính theo điện năng tiêu thụ nhỏ hơn giá trị thực. (S)
+d) Nếu bỏ qua hao phí thì nhiệt dung riêng tính theo công thức $c = \frac{P\Delta t}{m\left( T_{2} - T_{1} \right)}$. (Đ)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Đúng.** Nhiệt dung riêng gần như không đổi khi công suất thay đổi, trái với giả thuyết.
+**b) Sai.** Khi nước sôi, nhiệt lượng dùng để hoá hơi nước, nhiệt độ không tăng nên không xác định được nhiệt dung riêng theo cách này.
+**c) Sai.** Điện năng lớn hơn nhiệt lượng nước thực nhận nên giá trị tính được lớn hơn giá trị thực.
+**d) Đúng.** Nhiệt lượng nước nhận Q = PΔt = mc(T₂ − T₁).
+
+Câu 4. Bình chữa cháy khí carbon dioxide chứa khí nén ở áp suất cao. Khi mở van, khí phun mạnh ra ngoài, dãn nở nhanh và rất lạnh, có thể làm xuất hiện lớp sương trắng quanh miệng vòi. Coi sự dãn nở nhanh của khí là quá trình không trao đổi nhiệt với bên ngoài.
+a) Khi dãn nở nhanh, khối khí thực hiện công nên nội năng của nó giảm. (Đ)
+b) Sau khi dãn nở, khoảng cách trung bình giữa các phân tử khí giảm. (S)
+c) Lớp sương trắng quanh miệng vòi có các giọt nước do hơi nước trong không khí ngưng tụ. (Đ)
+d) Để bình ở nơi có nhiệt độ rất cao thì an toàn hơn vì áp suất khí giảm. (S)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Đúng.** Q = 0, A \< 0 nên ΔU \< 0, khí lạnh đi.
+**b) Sai.** Khí dãn nở nên khoảng cách trung bình tăng.
+**c) Đúng.** Không khí quanh vòi bị lạnh đi nên hơi nước ngưng tụ.
+**d) Sai.** Nhiệt độ tăng thì áp suất khí trong bình tăng, có thể gây nổ.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 305$ K, pít-tông nằm cân bằng cách đáy xilanh 38,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 44,1 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Nhiệt độ $T_{2}$ là bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de37-h2.png
+Đáp án: 354
+Lời giải: **Tóm tắt:** $T_{1} = 305$ K; $\ell_{1} = 38,0$ cm; $\ell_{2} = 44,1$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Pít-tông nằm ngang, dịch chuyển chậm không ma sát nên áp suất khí luôn bằng áp suất khí quyển: quá trình đẳng áp.
+**Bước 1.** Áp suất khí không đổi (bằng $p_{0}$), theo định luật Charles:
+$$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$$
+**Bước 2.** Tiết diện xilanh không đổi, $V = S\ell$ nên:
+$$\frac{\ell_{1}}{T_{1}} = \frac{\ell_{2}}{T_{2}}$$
+**Bước 3.** Nhiệt độ của khí lúc sau:
+$$T_{2} = T_{1}\frac{\ell_{2}}{\ell_{1}} = 305 \cdot \frac{44,1}{38,0} \approx 354\ K$$
+Hình: de/hinh/dudoan2027-de37-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 305$ K, pít-tông nằm cân bằng cách đáy xilanh 38,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 44,1 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Giữ nhiệt độ khí ở $T_{2}$, đẩy pít-tông trở về vị trí ban đầu thì áp suất của khối khí là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de37-h2.png
+Đáp án: 1,16
+Lời giải: **Tóm tắt:** $T_{1} = 305$ K; $\ell_{1} = 38,0$ cm; $\ell_{2} = 44,1$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Giữ nhiệt độ không đổi ở $T_{2}$ rồi nén về thể tích ban đầu: quá trình đẳng nhiệt.
+**Bước 1.** Trạng thái đầu: áp suất $p_{0}$, cột khí dài $\ell_{2}$. Trạng thái sau: áp suất $p$, cột khí dài $\ell_{1}$.
+**Bước 2.** Định luật Boyle, với $V = S\ell$:
+$$p_{0}\ell_{2} = p\ell_{1}$$
+**Bước 3.** Áp suất của khối khí:
+$$p = p_{0}\frac{\ell_{2}}{\ell_{1}} = 1,00.10^{5} \cdot \frac{44,1}{38,0} \approx 1,16.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de37-h4.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 960 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 230 V, cuộn thứ cấp gồm 38 vòng nối với tải tiêu thụ công suất 24,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Điện áp hiệu dụng ở hai đầu cuộn thứ cấp là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de37-h5.png
+Đáp án: 9,1
+Lời giải: **Tóm tắt:** $N_{1} = 960$ vòng; $U_{1} = 230$ V; $N_{2} = 38$ vòng; $P = 24,0$ W.
+**Phân tích:** Máy biến áp lí tưởng: tỉ số điện áp bằng tỉ số vòng dây.
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 230 \cdot \frac{38}{960} \approx 9,1\ V$$
+Hình: de/hinh/dudoan2027-de37-h6.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 960 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 230 V, cuộn thứ cấp gồm 38 vòng nối với tải tiêu thụ công suất 24,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Cường độ hiệu dụng của dòng điện trong cuộn thứ cấp là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de37-h5.png
+Đáp án: 2,64
+Lời giải: **Tóm tắt:** $N_{1} = 960$ vòng; $U_{1} = 230$ V; $N_{2} = 38$ vòng; $P = 24,0$ W.
+**Phân tích:** Tìm $U_{2}$ rồi dùng $P = U_{2}I_{2}$ (dòng điện và điện áp cùng pha).
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 230 \cdot \frac{38}{960} \approx 9,10\ V$$
+**Bước 3.** Điện áp và dòng điện cùng pha nên $P = U_{2}I_{2}$, suy ra:
+$$I_{2} = \frac{P}{U_{2}} = \frac{24,0}{9,10} \approx 2,64\ A$$
+Hình: de/hinh/dudoan2027-de37-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Năng lượng của Mặt Trời do phản ứng tổng hợp hạt nhân tạo thành helium từ hydrogen. Công suất bức xạ của Mặt Trời là $3,{83.10}^{26}$ W. Coi mỗi hạt nhân helium tạo thành toả năng lượng 26,8 MeV. Lấy $1\text{ MeV} = 1,{60.10}^{- 13}$ J; $c = 3,{00.10}^{8}$ m/s.
+Trong mỗi giây có $x{.10}^{37}$ hạt nhân helium được tạo thành. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 8,93
+Lời giải: **Tóm tắt:** $P = 3,83.10^{26}$ W; Mỗi hạt helium tạo thành toả $W = 26,8$ MeV; $c = 3,00.10^{8}$ m/s.
+**Phân tích:** Năng lượng Mặt Trời bức xạ trong mỗi giây bằng tổng năng lượng của các phản ứng tổng hợp.
+**Bước 1.** Đổi năng lượng toả ra khi tạo một hạt helium:
+$$W = 26,8 \cdot 1,60.10^{- 13} = 4,29.10^{- 12}\ J$$
+**Bước 2.** Năng lượng bức xạ trong mỗi giây:
+$$E = P \cdot 1 = 3,83.10^{26}\ J$$
+**Bước 3.** Số hạt nhân helium tạo thành mỗi giây:
+$$n = \frac{E}{W} = \frac{3,83.10^{26}}{4,29.10^{- 12}} \approx 8,93.10^{37}\ hạt$$
+Hình: de/hinh/dudoan2027-de37-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Năng lượng của Mặt Trời do phản ứng tổng hợp hạt nhân tạo thành helium từ hydrogen. Công suất bức xạ của Mặt Trời là $3,{83.10}^{26}$ W. Coi mỗi hạt nhân helium tạo thành toả năng lượng 26,8 MeV. Lấy $1\text{ MeV} = 1,{60.10}^{- 13}$ J; $c = 3,{00.10}^{8}$ m/s.
+Trong 1,0 ngày, khối lượng Mặt Trời giảm $y{.10}^{14}$ kg do bức xạ. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 3,68
+Lời giải: **Tóm tắt:** $P = 3,83.10^{26}$ W; $c = 3,00.10^{8}$ m/s; $t = 1,0$ ngày $= 86400$ s.
+**Phân tích:** Năng lượng bức xạ có được do khối lượng giảm: $E = \Delta mc^{2}$.
+**Bước 1.** Năng lượng Mặt Trời bức xạ trong 1,0 ngày:
+$$E = Pt = 3,83.10^{26} \cdot 86400 \approx 3,309.10^{31}\ J$$
+**Bước 2.** Hệ thức Einstein:
+$$E = \Delta mc^{2} \Rightarrow \Delta m = \frac{E}{c^{2}}$$
+**Bước 3.** Thay số:
+$$\Delta m = \frac{3,309.10^{31}}{(3,00.10^{8})^{2}} \approx 3,68.10^{14}\ kg$$
+Hình: de/hinh/dudoan2027-de37-h7.png

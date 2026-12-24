@@ -1,0 +1,278 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 23
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Từ trường tồn tại xung quanh
+A. mọi vật bằng nhựa.
+*B. nam châm và dòng điện.
+C. vật có khối lượng bất kì.
+D. điện tích đứng yên.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Từ trường tồn tại xung quanh nam châm, dòng điện và nói chung là quanh điện tích chuyển động. **Chọn B**
+
+Câu 2. Động cơ điện hoạt động dựa trên
+A. hiện tượng phóng xạ.
+*B. lực từ tác dụng lên dây dẫn mang dòng điện.
+C. hiện tượng cảm ứng điện từ trong dây kín đứng yên.
+D. lực hấp dẫn giữa rôto và stato.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Khung dây mang dòng điện đặt trong từ trường chịu lực từ và quay, biến điện năng thành cơ năng. **Chọn B**
+
+Câu 3. Đơn vị của nhiệt dung riêng trong hệ SI là
+A. J/kg.
+B. J.
+*C. J/(kg.K).
+D. J/K.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $c = \frac{Q}{m\Delta T}$: đơn vị của $Q$ là J, của $m$ là kg, của $\Delta T$ là K.
+Vậy đơn vị của nhiệt dung riêng là J/(kg.K); còn J/kg là đơn vị của nhiệt nóng chảy riêng, nhiệt hoá hơi riêng. **Chọn C**
+
+Câu 4. Tia alpha là dòng các
+A. neutron.
+B. photon có năng lượng cao.
+*C. hạt nhân helium.
+D. electron.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Hạt alpha gồm 2 proton và 2 neutron, chính là hạt nhân helium 4, mang điện tích +2e.
+Electron là tia beta trừ; photon có năng lượng cao là tia gamma. **Chọn C**
+
+Câu 5. Một khối chất có hình dạng và thể tích xác định thì khối chất đó đang ở
+A. thể lỏng.
+*B. thể rắn.
+C. thể rắn hoặc thể khí.
+D. thể khí.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Chất khí không có hình dạng và thể tích xác định; chất lỏng có thể tích xác định nhưng không có hình dạng xác định.
+Chỉ chất rắn có cả hình dạng và thể tích xác định. **Chọn B**
+
+Câu 6. Tốc độ bay hơi của một chất lỏng không phụ thuộc vào
+A. diện tích mặt thoáng của chất lỏng.
+*B. khối lượng của toàn bộ chất lỏng.
+C. gió trên mặt thoáng của chất lỏng.
+D. nhiệt độ của chất lỏng.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi chỉ xảy ra ở mặt thoáng nên tốc độ bay hơi phụ thuộc nhiệt độ, diện tích mặt thoáng, gió, bản chất chất lỏng, không phụ thuộc tổng khối lượng. **Chọn B**
+
+Câu 7. Nội năng của một vật là
+A. nhiệt lượng mà vật chứa ở một nhiệt độ xác định.
+B. năng lượng mà vật nhận được khi bị nung nóng.
+C. tổng động năng và thế năng trọng trường của vật.
+*D. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nội năng là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật. **Chọn D**
+
+Câu 8. Khi nói về từ trường, phát biểu nào sau đây là đúng?
+*A. Điện tích chuyển động tạo ra từ trường.
+B. Từ trường chỉ tồn tại trong lòng nam châm.
+C. Các đường sức từ có thể cắt nhau tại một điểm.
+D. Một dòng điện thẳng tạo ra từ trường đều xung quanh nó.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Dòng điện là dòng điện tích chuyển động có hướng nên xung quanh có từ trường. **Chọn A**
+
+Câu 9. Trong thí nghiệm của Rutherford, một số rất ít hạt alpha bị bật ngược trở lại do
+A. va chạm với các electron.
+B. lá vàng quá dày.
+C. lực hút của các electron trong nguyên tử vàng.
+*D. lực đẩy tĩnh điện của hạt nhân vàng.
+Lời giải: **Kiến thức:** Hầu hết hạt α đi thẳng, rất ít hạt bật ngược: hạt nhân rất nhỏ, mang điện dương.
+Hạt alpha và hạt nhân vàng cùng mang điện dương; khi đến rất gần hạt nhân, hạt alpha chịu lực đẩy tĩnh điện rất mạnh. **Chọn D**
+
+Câu 10. Đi-ốt trong bộ sạc điện thoại có tác dụng
+A. làm tăng điện áp của dòng điện.
+B. tạo ra từ trường đều.
+*C. biến đổi dòng điện xoay chiều thành dòng điện một chiều.
+D. biến đổi dòng điện một chiều thành xoay chiều.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Đi-ốt chỉ cho dòng điện chạy theo một chiều nên dùng để chỉnh lưu dòng điện xoay chiều. **Chọn C**
+
+Câu 11. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+*A. Động năng trung bình của các phân tử không đổi.
+B. Các phân tử chỉ chuyển động về phía thành bình.
+C. Mọi phân tử có cùng tốc độ.
+D. Các phân tử đẩy nhau khi đến gần thành bình.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+$\overline{E_{\text{đ}}} = \frac{3}{2}kT$, T không đổi nên động năng trung bình không đổi. **Chọn A**
+
+Câu 12. Khi kiểm chứng định luật Boyle, kết quả thí nghiệm phù hợp với định luật nếu
+*A. tích pV ở các lần đo gần bằng nhau.
+B. hiệu p − V ở các lần đo gần bằng nhau.
+C. tổng p + V ở các lần đo gần bằng nhau.
+D. áp suất ở các lần đo gần bằng nhau.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Định luật Boyle: với khối khí xác định ở nhiệt độ không đổi, $pV$ = hằng số.
+Do có sai số phép đo nên chỉ cần các tích $pV$ gần bằng nhau là phù hợp với định luật. **Chọn A**
+
+Câu 13. Một khối khí lí tưởng được làm lạnh sao cho áp suất giảm còn thể tích không đổi. Đại lượng nào sau đây của khối khí không đổi?
+A. Số va chạm mỗi giây lên thành bình.
+B. Nội năng.
+C. Tốc độ trung bình của phân tử.
+*D. Mật độ phân tử.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Thể tích và số phân tử không đổi nên mật độ phân tử không đổi; nhiệt độ giảm nên các đại lượng còn lại giảm. **Chọn D**
+
+Câu 14. Máy đếm đặt trước một mẫu phóng xạ ghi được các xung ở những thời điểm không đều nhau dù mẫu được giữ cố định. Kết quả này thể hiện quá trình phóng xạ có tính
+A. phụ thuộc nhiệt độ.
+B. tuần hoàn.
+*C. ngẫu nhiên.
+D. điều khiển được.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Không thể biết trước hạt nhân nào sẽ phân rã và phân rã lúc nào, vì vậy các xung ghi được không đều nhau. **Chọn C**
+
+Câu 15. Trong hệ thức ΔU = A + Q của định luật I nhiệt động lực học, khối khí nhận nhiệt lượng và thực hiện công lên môi trường khi
+*A. Q > 0 và A \< 0.
+B. Q \< 0 và A \< 0.
+C. Q > 0 và A > 0.
+D. Q \< 0 và A > 0.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nhận nhiệt lượng thì Q > 0; thực hiện công lên môi trường thì A \< 0. **Chọn A**
+
+Câu 16. Máy phát điện xoay chiều một pha tạo ra suất điện động xoay chiều khi khung dây
+A. quay quanh trục song song với đường sức từ của từ trường đều.
+B. được nung nóng trong từ trường.
+C. đứng yên trong từ trường đều không đổi.
+*D. quay đều trong từ trường đều quanh trục vuông góc với đường sức từ.
+Lời giải: **Kiến thức:** Khung quay đều trong từ trường đều: $E_{0} = NBS\omega$.
+Khi khung dây quay quanh trục vuông góc với đường sức từ, từ thông biến thiên điều hoà, sinh ra suất điện động xoay chiều. **Chọn D**
+
+Câu 17. Một quả bóng cao su rơi xuống sàn, nảy lên thấp dần rồi dừng lại. Sau một thời gian nảy, bóng và sàn nóng lên một chút. Trong quá trình này
+A. nhiệt lượng của bóng chuyển hoá thành thế năng.
+B. nội năng của bóng chuyển hoá dần thành cơ năng.
+*C. cơ năng của bóng chuyển hoá dần thành nội năng.
+D. sàn truyền nhiệt lượng cho bóng để bóng nảy lên.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Ở mỗi lần va chạm, một phần cơ năng chuyển hoá thành nội năng của bóng và sàn; năng lượng toàn phần được bảo toàn. **Chọn C**
+
+Câu 18. Đặt một quả bóng bay đã buộc kín vào tủ lạnh thì quả bóng xẹp bớt. Nguyên nhân chính là do khí trong quả bóng
+A. có các phân tử co nhỏ lại.
+B. bị mất đi một số phân tử.
+C. đông đặc thành chất rắn.
+*D. có nhiệt độ giảm nên thể tích giảm.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất khí gần như không đổi; nhiệt độ giảm thì thể tích giảm (định luật Charles). **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trong lò phản ứng của nhà máy điện hạt nhân, các hạt nhân uranium 235 hấp thụ neutron và phân hạch, toả năng lượng và giải phóng thêm neutron. Năng lượng này làm nóng nước, tạo hơi nước quay tuabin của máy phát điện. Các thanh điều khiển được đưa vào hoặc rút ra khỏi lò để điều chỉnh công suất.
+a) Các neutron sinh ra có thể tiếp tục gây ra các phân hạch mới. (Đ)
+b) Tổng số proton và tổng số neutron đều được bảo toàn riêng trong mọi phản ứng hạt nhân. (S)
+c) Thanh điều khiển có tác dụng phát ra thêm neutron. (S)
+d) Máy phát điện của nhà máy hoạt động dựa trên hiện tượng cảm ứng điện từ. (Đ)
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+**a) Đúng.** Đây là phản ứng dây chuyền.
+**b) Sai.** Bảo toàn số nucleon và điện tích; số proton và số neutron có thể thay đổi riêng rẽ, ví dụ trong phóng xạ beta.
+**c) Sai.** Thanh điều khiển hấp thụ neutron.
+**d) Đúng.** Tuabin quay rôto của máy phát điện, tạo suất điện động cảm ứng.
+
+Câu 2. Bình chữa cháy khí carbon dioxide chứa khí nén ở áp suất cao. Khi mở van, khí phun mạnh ra ngoài, dãn nở nhanh và rất lạnh, có thể làm xuất hiện lớp sương trắng quanh miệng vòi. Coi sự dãn nở nhanh của khí là quá trình không trao đổi nhiệt với bên ngoài.
+a) Khi dãn nở nhanh, khối khí thực hiện công nên nội năng của nó giảm. (Đ)
+b) Sau khi dãn nở, khoảng cách trung bình giữa các phân tử khí giảm. (S)
+c) Khí lạnh đi vì đã truyền nhiệt lượng cho không khí bên ngoài. (S)
+d) Lớp sương trắng quanh miệng vòi có các giọt nước do hơi nước trong không khí ngưng tụ. (Đ)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Đúng.** Q = 0, A \< 0 nên ΔU \< 0, khí lạnh đi.
+**b) Sai.** Khí dãn nở nên khoảng cách trung bình tăng.
+**c) Sai.** Quá trình coi như không trao đổi nhiệt; khí lạnh đi do thực hiện công.
+**d) Đúng.** Không khí quanh vòi bị lạnh đi nên hơi nước ngưng tụ.
+
+Câu 3. Một nhóm học sinh cho rằng: Khi nhận cùng một nhiệt lượng, các chất lỏng khác nhau có cùng khối lượng sẽ nóng lên như nhau. Nhóm lần lượt cho nước và dầu ăn có cùng khối lượng, cùng nhiệt độ ban đầu vào nhiệt lượng kế có dây điện trở, cấp điện với cùng công suất trong cùng khoảng thời gian rồi đo nhiệt độ cuối.
+Kết quả cho thấy dầu ăn có nhiệt độ cuối cao hơn nước.
+Hình: de/hinh/dudoan2027-de23-h1.png
+a) Muốn dầu ăn và nước có độ tăng nhiệt độ bằng nhau thì phải cung cấp cho nước nhiệt lượng lớn hơn. (Đ)
+b) Dầu ăn nhận nhiệt lượng nhiều hơn nước vì nóng hơn. (S)
+c) Khi để nguội từ cùng một nhiệt độ về nhiệt độ phòng, dầu ăn toả nhiệt lượng nhiều hơn cùng khối lượng nước. (S)
+d) Nhiệt dung riêng của dầu ăn nhỏ hơn nhiệt dung riêng của nước. (Đ)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Đúng.** Cùng m và ΔT, nước có c lớn hơn nên cần nhiệt lượng lớn hơn.
+**b) Sai.** Hai lần đun có cùng công suất và thời gian nên nhiệt lượng cung cấp như nhau.
+**c) Sai.** Q = mcΔT; dầu có c nhỏ hơn nên toả ít nhiệt lượng hơn.
+**d) Đúng.** Cùng Q và m, chất có ΔT lớn hơn thì c nhỏ hơn.
+
+Câu 4. Bếp từ có một cuộn dây đặt dưới mặt kính. Khi bếp hoạt động, dòng điện xoay chiều tần số cao chạy qua cuộn dây. Đặt nồi có đáy bằng thép lên mặt bếp thì đáy nồi nóng lên, còn mặt kính chỉ nóng do tiếp xúc với đáy nồi.
+a) Nước trong nồi nóng lên chủ yếu do từ trường tác dụng trực tiếp lên các phân tử nước. (S)
+b) Từ trường do cuộn dây tạo ra biến thiên theo thời gian. (Đ)
+c) Mặt kính bếp nóng lên trước rồi truyền nhiệt cho đáy nồi. (S)
+d) Trong đáy nồi xuất hiện dòng điện cảm ứng làm đáy nồi nóng lên. (Đ)
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+**a) Sai.** Nước nhận nhiệt lượng từ đáy nồi.
+**b) Đúng.** Dòng điện xoay chiều tạo ra từ trường biến thiên.
+**c) Sai.** Đáy nồi nóng lên trực tiếp do dòng điện cảm ứng, sau đó truyền nhiệt cho mặt kính.
+**d) Đúng.** Đó là dòng điện Foucault, toả nhiệt trong đáy nồi.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Trong một trung tâm dữ liệu, một cụm máy chủ toả nhiệt với công suất không đổi 71,5 kW. Nước chảy liên tục qua hệ thống làm mát, đi vào ở nhiệt độ 22,0 °C và đi ra ở nhiệt độ 33,5 °C, sau đó được đưa đến tháp giải nhiệt. Coi toàn bộ nhiệt lượng do máy chủ toả ra được nước hấp thụ. Nhiệt dung riêng của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở điều kiện của tháp là $2,{40.10}^{6}$ J/kg.
+Trong mỗi phút, khối lượng nước chảy qua hệ thống làm mát là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 88,8
+Lời giải: **Tóm tắt:** Công suất toả nhiệt: $P = 71,5$ kW $= 71,5.10^{3}$ W; Nước vào $22,0$ °C, nước ra $33,5$ °C; $c = 4200$ J/(kg.K); $L = 2,40.10^{6}$ J/kg; Xét thời gian $t = 1$ phút $= 60$ s.
+**Phân tích:** Nhiệt lượng máy chủ toả ra trong một phút được nước hấp thụ hết để nóng lên.
+**Bước 1.** Nhiệt lượng máy chủ toả ra (nước hấp thụ) trong một phút:
+$$Q = Pt = 71,5.10^{3} \cdot 60 = 4,29.10^{6}\ J$$
+**Bước 2.** Độ tăng nhiệt độ của nước:
+$$\Delta t = 33,5 - 22,0 = 11,5\ {^\circ}C$$
+**Bước 3.** Từ $Q = mc\Delta t$ suy ra khối lượng nước chảy qua trong một phút:
+$$m = \frac{Q}{c\Delta t} = \frac{4,29.10^{6}}{4200 \cdot 11,5} \approx 88,8\ kg$$
+Hình: de/hinh/dudoan2027-de23-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Trong một trung tâm dữ liệu, một cụm máy chủ toả nhiệt với công suất không đổi 71,5 kW. Nước chảy liên tục qua hệ thống làm mát, đi vào ở nhiệt độ 22,0 °C và đi ra ở nhiệt độ 33,5 °C, sau đó được đưa đến tháp giải nhiệt. Coi toàn bộ nhiệt lượng do máy chủ toả ra được nước hấp thụ. Nhiệt dung riêng của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở điều kiện của tháp là $2,{40.10}^{6}$ J/kg.
+Biết 88% nhiệt lượng nước mang đến tháp được thải ra nhờ sự bay hơi của nước. Khối lượng nước bay hơi ở tháp trong một giờ là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 94,4
+Lời giải: **Tóm tắt:** Công suất toả nhiệt: $P = 71,5$ kW $= 71,5.10^{3}$ W; Nước vào $22,0$ °C, nước ra $33,5$ °C; $c = 4200$ J/(kg.K); $L = 2,40.10^{6}$ J/kg; Phần nhiệt thải nhờ bay hơi: $88\%$; $t = 1$ h $= 3600$ s.
+**Phân tích:** Phần nhiệt lượng thải ra nhờ bay hơi đúng bằng nhiệt hoá hơi của lượng nước bay hơi.
+**Bước 1.** Nhiệt lượng máy chủ toả ra trong một giờ:
+$$Q = Pt = 71,5.10^{3} \cdot 3600 \approx 2,574.10^{8}\ J$$
+**Bước 2.** Phần nhiệt lượng được thải ra nhờ nước bay hơi:
+$$Q\prime = 0,88Q = 0,88 \cdot 2,574.10^{8} \approx 2,265.10^{8}\ J$$
+**Bước 3.** Từ $Q\prime = mL$ suy ra khối lượng nước bay hơi:
+$$m = \frac{Q\prime}{L} = \frac{2,265.10^{8}}{2,40.10^{6}} \approx 94,4\ kg$$
+Hình: de/hinh/dudoan2027-de23-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 299$ K, pít-tông nằm cân bằng cách đáy xilanh 43,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 49,0 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Nhiệt độ $T_{2}$ là bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de23-h3.png
+Đáp án: 341
+Lời giải: **Tóm tắt:** $T_{1} = 299$ K; $\ell_{1} = 43,0$ cm; $\ell_{2} = 49,0$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Pít-tông nằm ngang, dịch chuyển chậm không ma sát nên áp suất khí luôn bằng áp suất khí quyển: quá trình đẳng áp.
+**Bước 1.** Áp suất khí không đổi (bằng $p_{0}$), theo định luật Charles:
+$$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$$
+**Bước 2.** Tiết diện xilanh không đổi, $V = S\ell$ nên:
+$$\frac{\ell_{1}}{T_{1}} = \frac{\ell_{2}}{T_{2}}$$
+**Bước 3.** Nhiệt độ của khí lúc sau:
+$$T_{2} = T_{1}\frac{\ell_{2}}{\ell_{1}} = 299 \cdot \frac{49,0}{43,0} \approx 341\ K$$
+Hình: de/hinh/dudoan2027-de23-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 299$ K, pít-tông nằm cân bằng cách đáy xilanh 43,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 49,0 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Giữ nhiệt độ khí ở $T_{2}$, đẩy pít-tông trở về vị trí ban đầu thì áp suất của khối khí là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de23-h3.png
+Đáp án: 1,14
+Lời giải: **Tóm tắt:** $T_{1} = 299$ K; $\ell_{1} = 43,0$ cm; $\ell_{2} = 49,0$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Giữ nhiệt độ không đổi ở $T_{2}$ rồi nén về thể tích ban đầu: quá trình đẳng nhiệt.
+**Bước 1.** Trạng thái đầu: áp suất $p_{0}$, cột khí dài $\ell_{2}$. Trạng thái sau: áp suất $p$, cột khí dài $\ell_{1}$.
+**Bước 2.** Định luật Boyle, với $V = S\ell$:
+$$p_{0}\ell_{2} = p\ell_{1}$$
+**Bước 3.** Áp suất của khối khí:
+$$p = p_{0}\frac{\ell_{2}}{\ell_{1}} = 1,00.10^{5} \cdot \frac{49,0}{43,0} \approx 1,14.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de23-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Để xác định tuổi của một mẫu gỗ cổ, người ta so sánh với gỗ mới chặt cùng loại. Trong gỗ mới chặt, mỗi gam carbon có 15,3 phân rã carbon 14 trong một phút. Mẫu gỗ cổ chứa 14,5 g carbon và có số phân rã trong một phút tính cho mỗi gam carbon bằng 0,885 lần so với gỗ mới. Chu kì bán rã của carbon 14 là 5730 năm.
+Trong mỗi phút, mẫu gỗ cổ có bao nhiêu phân rã carbon 14 (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 196
+Lời giải: **Tóm tắt:** Gỗ mới: $15,3$ phân rã/phút cho mỗi gam carbon; Gỗ cổ: $14,5$ g carbon; tỉ số độ phóng xạ $0,885$; $T = 5730$ năm.
+**Phân tích:** Tính độ phóng xạ của mỗi gam rồi nhân với khối lượng carbon.
+**Bước 1.** Số phân rã mỗi phút của 1 g carbon trong gỗ cổ:
+$$H_{1} = 0,885 \cdot 15,3 \approx 13,54\ phân\ rã/phút$$
+**Bước 2.** Số phân rã mỗi phút của cả mẫu 14,5 g:
+$$H = H_{1}m = 0,885 \cdot 15,3 \cdot 14,5 \approx 196\ phân\ rã/phút$$
+Hình: de/hinh/dudoan2027-de23-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Để xác định tuổi của một mẫu gỗ cổ, người ta so sánh với gỗ mới chặt cùng loại. Trong gỗ mới chặt, mỗi gam carbon có 15,3 phân rã carbon 14 trong một phút. Mẫu gỗ cổ chứa 14,5 g carbon và có số phân rã trong một phút tính cho mỗi gam carbon bằng 0,885 lần so với gỗ mới. Chu kì bán rã của carbon 14 là 5730 năm.
+Tuổi của mẫu gỗ cổ là $x{.10}^{3}$ năm. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,01
+Lời giải: **Tóm tắt:** Gỗ mới: $15,3$ phân rã/phút cho mỗi gam carbon; Gỗ cổ: $14,5$ g carbon; tỉ số độ phóng xạ $0,885$; $T = 5730$ năm.
+**Phân tích:** Tỉ số độ phóng xạ (tính cho cùng khối lượng carbon) cho biết thời gian từ khi cây chết.
+**Bước 1.** Tỉ số độ phóng xạ của cùng khối lượng carbon:
+$$\frac{H}{H_{0}} = 2^{- t/T} = 0,885$$
+**Bước 2.** Suy ra tuổi của mẫu gỗ:
+$$t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 5730 \cdot \log_{2}\frac{1}{0,885} \approx 1010 \approx 1,01.10^{3}\ năm$$
+Hình: de/hinh/dudoan2027-de23-h6.png

@@ -1,0 +1,292 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 20
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Đơn vị của cảm ứng từ trong hệ SI là
+A. ampe (A).
+B. henry (H).
+*C. tesla (T).
+D. volt (V).
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Từ $F = BI\ell$ suy ra $B = F/(I\ell)$: $1$ T = $1$ N/(A.m).
+Ampe là đơn vị của cường độ dòng điện, volt là đơn vị của điện áp, henry là đơn vị của độ tự cảm. **Chọn C**
+
+Câu 2. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Ở thể rắn, các phân tử chuyển động tự do khắp vật.
+*B. Chất khí không có hình dạng và thể tích xác định.
+C. Chất khí có thể tích xác định nhưng không có hình dạng xác định.
+D. Khi vật đứng yên thì các phân tử của vật đứng yên.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí, các phân tử ở xa nhau, lực tương tác rất yếu nên chuyển động hỗn loạn về mọi phía.
+Vì vậy chất khí luôn chiếm toàn bộ thể tích bình chứa, không có hình dạng và thể tích riêng. **Chọn B**
+
+Câu 3. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+A. Suất điện động cảm ứng tỉ lệ thuận với điện trở của mạch.
+*B. Từ trường của dòng điện cảm ứng chống lại sự biến thiên từ thông qua mạch.
+C. Dòng điện cảm ứng luôn làm giảm từ thông qua mạch.
+D. Đặt mạch kín đứng yên trong từ trường đều không đổi thì có dòng điện cảm ứng.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Theo định luật Lenz, từ trường cảm ứng chống lại sự biến thiên từ thông đã sinh ra nó.
+Từ thông tăng: ngược chiều từ trường ban đầu; từ thông giảm: cùng chiều từ trường ban đầu. **Chọn B**
+
+Câu 4. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Năng lượng nhiệt tự truyền từ vật có nội năng lớn sang vật có nội năng nhỏ.
+B. Khi cân bằng nhiệt, hai vật có nội năng bằng nhau.
+*C. Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn.
+D. Vật có khối lượng lớn hơn luôn truyền nhiệt lượng cho vật có khối lượng nhỏ hơn.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Chiều truyền năng lượng nhiệt do chênh lệch nhiệt độ quyết định. **Chọn C**
+
+Câu 5. Khối lượng riêng của một khối khí lí tưởng xác định tăng khi khối khí
+A. được nung nóng đẳng áp.
+B. được làm lạnh đẳng tích.
+C. được nung nóng đẳng tích.
+*D. được làm lạnh đẳng áp.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Khối lượng không đổi nên khối lượng riêng tăng khi thể tích giảm: nén đẳng nhiệt hoặc làm lạnh đẳng áp. **Chọn D**
+
+Câu 6. Không nên phơi bình ga mini hoặc bình xịt dưới trời nắng gắt vì khi nhiệt độ tăng, khí trong bình có
+*A. áp suất tăng, có thể làm nổ bình.
+B. số phân tử tăng, làm nổ bình.
+C. khối lượng tăng, làm vỡ bình.
+D. khối lượng riêng tăng, làm nặng bình.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Bình kín có thể tích gần như không đổi nên nhiệt độ tăng làm áp suất tăng, có thể vượt giới hạn chịu đựng của vỏ bình. **Chọn A**
+
+Câu 7. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Giá trị hiệu dụng bằng một nửa giá trị cực đại.
+*B. Dòng điện xoay chiều có tác dụng nhiệt.
+C. Giá trị hiệu dụng thay đổi liên tục theo thời gian.
+D. Giá trị tức thời luôn nhỏ hơn giá trị hiệu dụng.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Dòng điện chạy qua điện trở toả nhiệt không phụ thuộc chiều dòng điện. **Chọn B**
+
+Câu 8. Xung quanh nơi có từ trường biến thiên theo thời gian luôn xuất hiện
+*A. điện trường.
+B. dòng điện một chiều.
+C. trọng trường.
+D. hạt mang điện.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Từ trường biến thiên theo thời gian sinh ra điện trường xoáy trong vùng không gian xung quanh. **Chọn A**
+
+Câu 9. Một khối khí nhận công nhưng nhiệt độ của nó không đổi (coi là khí lí tưởng). Phát biểu nào sau đây là đúng?
+A. Nội năng của khối khí tăng.
+B. Khối khí nhận nhiệt lượng từ môi trường.
+*C. Khối khí toả nhiệt lượng ra môi trường.
+D. Khối khí dãn nở.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nhiệt độ không đổi nên ΔU = 0. Vì A > 0 nên Q = −A \< 0: khối khí toả nhiệt lượng. **Chọn C**
+
+Câu 10. Một chai nhựa rỗng được đậy kín nắp ở trên núi cao, khi mang xuống đồng bằng thì bị móp vào. Nguyên nhân chính là do ở đồng bằng
+*A. áp suất khí quyển lớn hơn áp suất khí trong chai.
+B. áp suất khí trong chai lớn hơn áp suất khí quyển.
+C. không khí trong chai thoát hết ra ngoài.
+D. các phân tử khí trong chai bị hút vào nhau.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Khí trong chai có áp suất bằng áp suất ở trên núi (nhỏ hơn). Xuống đồng bằng, áp suất khí quyển lớn hơn nên ép móp chai. **Chọn A**
+
+Câu 11. Công suất toả nhiệt trung bình của dòng điện xoay chiều trên một điện trở R
+*A. tỉ lệ thuận với bình phương cường độ hiệu dụng.
+B. tỉ lệ nghịch với cường độ cực đại.
+C. không phụ thuộc cường độ dòng điện.
+D. bằng không vì dòng điện đổi chiều liên tục.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Công suất toả nhiệt trung bình: $P = RI^{2}$ với $I$ là cường độ hiệu dụng.
+R không đổi nên $P$ tỉ lệ thuận với $I^{2}$; đổi chiều dòng điện không làm mất tác dụng nhiệt. **Chọn A**
+
+Câu 12. Đặt một thanh nam châm trên một tấm bìa có rắc mạt sắt rồi gõ nhẹ. Các mạt sắt sắp xếp thành các đường cong cho ta hình ảnh về
+A. dòng điện chạy trong nam châm.
+B. quỹ đạo của các electron.
+C. điện phổ của nam châm.
+*D. từ phổ của nam châm.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Các mạt sắt nhiễm từ và định hướng theo từ trường, tạo thành từ phổ, cho hình ảnh các đường sức từ. **Chọn D**
+
+Câu 13. Đoạn dây dẫn thẳng mang dòng điện nằm ngang trong từ trường đều có đường sức từ nằm ngang và vuông góc với dây. Lực từ tác dụng lên đoạn dây có phương
+A. nằm ngang, vuông góc với dây.
+B. nằm ngang, dọc theo dây.
+*C. thẳng đứng.
+D. không xác định được.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Lực từ vuông góc với cả dây và đường sức từ, hai phương này đều nằm ngang nên lực từ thẳng đứng. **Chọn C**
+
+Câu 14. Ba vật X, Y, Z được đặt tiếp xúc nhiệt lần lượt từng đôi. Nếu X cân bằng nhiệt với Y và Y cân bằng nhiệt với Z thì
+A. X và Z có cùng nội năng.
+*B. X cân bằng nhiệt với Z.
+C. Z truyền nhiệt lượng cho X.
+D. X truyền nhiệt lượng cho Z.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+X và Y cùng nhiệt độ, Y và Z cùng nhiệt độ nên X và Z có cùng nhiệt độ, tức cân bằng nhiệt với nhau. **Chọn B**
+
+Câu 15. Một khối khí lí tưởng biến đổi từ trạng thái X sang trạng thái Y sao cho áp suất tăng còn thể tích giảm. Phát biểu nào sau đây chắc chắn đúng?
+A. Nhiệt độ của khối khí tăng.
+B. Nội năng của khối khí không đổi.
+C. Nhiệt độ của khối khí giảm.
+*D. Mật độ phân tử của khối khí tăng.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Nén đẳng áp làm thể tích giảm, còn số phân tử không đổi.
+Mật độ phân tử $\mu = N/V$ tăng; nhiệt độ và nội năng của khối khí giảm. **Chọn D**
+
+Câu 16. Trộn hai khí lí tưởng ở cùng nhiệt độ vào một bình kín. Khi cân bằng nhiệt, phân tử của khí có khối lượng phân tử lớn hơn có
+A. tốc độ trung bình lớn hơn.
+B. động năng trung bình nhỏ hơn.
+C. động năng trung bình lớn hơn.
+*D. tốc độ trung bình nhỏ hơn.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Cùng nhiệt độ nên động năng tịnh tiến trung bình bằng nhau; phân tử nặng hơn có tốc độ trung bình nhỏ hơn. **Chọn D**
+
+Câu 17. Nhỏ một giọt mực vào cốc nước nóng và một giọt mực giống hệt vào cốc nước lạnh. Mực trong cốc nước nóng loang nhanh hơn vì trong nước nóng
+A. có nhiều phân tử nước hơn.
+B. các phân tử có khối lượng nhỏ hơn.
+*C. các phân tử chuyển động nhanh hơn.
+D. các phân tử có kích thước nhỏ hơn.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Nhiệt độ cao thì các phân tử nước và mực chuyển động nhanh hơn nên hiện tượng khuếch tán xảy ra nhanh hơn. **Chọn C**
+
+Câu 18. Hai vật làm từ hai chất khác nhau, có cùng khối lượng và cùng nhiệt độ ban đầu, được đặt vào tủ mát cho đến khi cả hai có nhiệt độ của tủ (không vật nào chuyển thể). Vật có nhiệt dung riêng nhỏ hơn
+A. không toả nhiệt lượng.
+B. thu nhiệt lượng từ vật kia.
+C. toả nhiệt lượng nhiều hơn.
+*D. toả nhiệt lượng ít hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Cùng khối lượng và cùng độ giảm nhiệt độ, Q = mcΔT tỉ lệ thuận với c. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Năm 1820, trong một buổi giảng bài, Hans Christian Oersted nhận thấy kim nam châm đặt gần dây dẫn bị lệch khi có dòng điện chạy qua dây. Trước đó, điện và từ được coi là hai hiện tượng không liên quan. Đến năm 1831, Michael Faraday phát hiện từ trường biến thiên có thể tạo ra dòng điện trong mạch kín.
+a) Theo phát hiện của Faraday, một nam châm đứng yên cạnh vòng dây đứng yên cũng tạo ra dòng điện trong vòng dây. (S)
+b) Thí nghiệm của Oersted chứng tỏ dòng điện sinh ra từ trường. (Đ)
+c) Nếu đổi chiều dòng điện trong thí nghiệm của Oersted thì kim nam châm lệch theo chiều ngược lại. (Đ)
+d) Hai phát hiện này cho thấy điện và từ là hai hiện tượng độc lập với nhau. (S)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Sai.** Cần có từ thông biến thiên qua vòng dây.
+**b) Đúng.** Kim nam châm bị lệch do từ trường của dòng điện tác dụng lực từ.
+**c) Đúng.** Chiều của từ trường phụ thuộc chiều dòng điện.
+**d) Sai.** Hai phát hiện chứng tỏ điện và từ có mối liên hệ chặt chẽ.
+
+Câu 2. Để truyền tải điện năng từ nhà máy đến nơi tiêu thụ ở xa, người ta dùng máy tăng áp ở đầu đường dây và máy hạ áp ở nơi tiêu thụ. Coi công suất điện truyền đi và điện trở đường dây không đổi, các máy biến áp là lí tưởng.
+a) Tăng điện áp truyền tải làm cường độ dòng điện trên dây giảm. (Đ)
+b) Máy hạ áp ở nơi tiêu thụ giúp điện áp phù hợp với thiết bị và an toàn hơn. (Đ)
+c) Ở máy tăng áp, số vòng dây của cuộn thứ cấp ít hơn cuộn sơ cấp. (S)
+d) Dùng dây có điện trở lớn hơn sẽ làm giảm hao phí trên đường dây. (S)
+Lời giải: **Kiến thức:** Hao phí $\Delta P = I^{2}R$ với $I = P/U$: tăng U n lần thì hao phí giảm $n^{2}$ lần.
+**a) Đúng.** Công suất không đổi, điện áp tăng thì cường độ dòng điện giảm.
+**b) Đúng.** Điện áp truyền tải rất cao, không dùng trực tiếp được.
+**c) Sai.** Máy tăng áp có số vòng thứ cấp nhiều hơn.
+**d) Sai.** Hao phí I²R tăng khi R tăng.
+
+Câu 3. Một nhóm học sinh khảo sát mối liên hệ giữa áp suất $p$ và thể tích $V$ của một khối khí ở nhiệt độ phòng bằng xilanh có vạch chia nối với cảm biến áp suất như hình vẽ. Nhóm dự đoán: Ở nhiệt độ không đổi, áp suất của khối khí tỉ lệ nghịch với thể tích của nó. Nhóm dịch chuyển pít-tông từ từ, đo $p$ ứng với các giá trị $V$ khác nhau.
+Kết quả cho thấy tích $pV$ ở các lần đo gần như bằng nhau.
+Hình: de/hinh/dudoan2027-de20-h1.png
+a) Nếu khí bị rò ra ngoài khi nén thì tích $pV$ tăng dần. (S)
+b) Nếu pít-tông được đẩy rất nhanh thì áp suất đo được ngay lúc đó lớn hơn so với khi đẩy từ từ đến cùng thể tích. (Đ)
+c) Nếu làm lại thí nghiệm ở phòng có nhiệt độ cao hơn với cùng lượng khí thì tích $pV$ vẫn có giá trị như cũ. (S)
+d) Dịch chuyển pít-tông từ từ để nhiệt độ của khí coi như không đổi. (Đ)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** Số mol giảm, nhiệt độ không đổi nên pV = nRT giảm.
+**b) Đúng.** Nén nhanh làm nhiệt độ khí tăng nên áp suất lớn hơn.
+**c) Sai.** pV = nRT, T lớn hơn thì tích pV lớn hơn.
+**d) Đúng.** Khí có thời gian trao đổi nhiệt với môi trường.
+
+Câu 4. Vào những ngày lạnh, người ta dùng túi sưởi chứa dung dịch muối ở thể lỏng. Khi bẻ miếng kim loại nhỏ trong túi, chất trong túi kết tinh nhanh, chuyển sang thể rắn và túi nóng lên. Muốn dùng lại, người ta ngâm túi trong nước sôi cho đến khi chất trong túi trở lại thể lỏng.
+a) Túi nóng lên là do chất trong túi nhận nhiệt lượng từ không khí. (S)
+b) Khối lượng chất trong túi càng lớn thì nhiệt lượng toả ra khi kết tinh hoàn toàn càng lớn. (Đ)
+c) Khi áp túi vào tay, năng lượng nhiệt truyền từ túi sang tay. (Đ)
+d) Khi chất trong túi chuyển từ thể rắn sang thể lỏng, nội năng của nó giảm. (S)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Sai.** Túi nóng hơn không khí nên truyền nhiệt cho không khí; năng lượng do quá trình kết tinh toả ra.
+**b) Đúng.** Q = λm nên tỉ lệ thuận với khối lượng.
+**c) Đúng.** Túi có nhiệt độ cao hơn tay nên năng lượng nhiệt truyền từ túi sang tay.
+**d) Sai.** Khi nóng chảy, chất nhận nhiệt lượng nên nội năng tăng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một tủ đông lấy nhiệt lượng từ 1,60 kg nước ở 27,0 °C với công suất không đổi 135 W để tạo thành nước đá ở −10,0 °C. Nhiệt dung riêng của nước và nước đá lần lượt là 4200 J/(kg.K) và 2100 J/(kg.K); nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg.
+Thời gian để nước hạ nhiệt độ xuống 0 °C là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 22,4
+Lời giải: **Tóm tắt:** $m = 1,60$ kg; nước ở $27,0$ °C → nước đá ở $- 10,0$ °C; $P = 135$ W; $\lambda = 3,34.10^{5}$ J/kg; $c_{1} = 4200$ J/(kg.K) (nước); $c_{2} = 2100$ J/(kg.K) (nước đá).
+**Phân tích:** Giai đoạn 1: nước hạ nhiệt độ từ ban đầu xuống 0 °C, chưa đông đặc.
+**Bước 1.** Nhiệt lượng nước toả ra khi hạ nhiệt độ xuống 0 °C:
+$$Q_{1} = mc_{1}\Delta t_{1} = 1,60 \cdot 4200 \cdot 27,0 = 1,814.10^{5}\ J$$
+**Bước 2.** Thời gian tủ đông lấy đi nhiệt lượng này:
+$$t_{1} = \frac{Q_{1}}{P} = \frac{1,814.10^{5}}{135} \approx 1344\ s$$
+**Bước 3.** Đổi ra phút:
+$$t_{1} = \frac{1344}{60} \approx 22,4\ phút$$
+Hình: de/hinh/dudoan2027-de20-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một tủ đông lấy nhiệt lượng từ 1,60 kg nước ở 27,0 °C với công suất không đổi 135 W để tạo thành nước đá ở −10,0 °C. Nhiệt dung riêng của nước và nước đá lần lượt là 4200 J/(kg.K) và 2100 J/(kg.K); nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg.
+Thời gian để toàn bộ lượng nước trên trở thành nước đá ở −10,0 °C là bao nhiêu giờ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,54
+Lời giải: **Tóm tắt:** $m = 1,60$ kg; nước ở $27,0$ °C → nước đá ở $- 10,0$ °C; $P = 135$ W; $\lambda = 3,34.10^{5}$ J/kg; $c_{1} = 4200$ J/(kg.K) (nước); $c_{2} = 2100$ J/(kg.K) (nước đá).
+**Phân tích:** Có 3 giai đoạn: nước hạ xuống 0 °C → nước đông đặc ở 0 °C → nước đá hạ nhiệt độ.
+**Bước 1.** Nước hạ nhiệt độ xuống 0 °C:
+$$Q_{1} = mc_{1}\Delta t_{1} = 1,60 \cdot 4200 \cdot 27,0 = 1,814.10^{5}\ J$$
+**Bước 2.** Nước đông đặc hoàn toàn ở 0 °C:
+$$Q_{2} = \lambda m = 3,34.10^{5} \cdot 1,60 = 5,344.10^{5}\ J$$
+**Bước 3.** Nước đá hạ nhiệt độ từ 0 °C xuống −10,0 °C:
+$$Q_{3} = mc_{2}\Delta t_{2} = 1,60 \cdot 2100 \cdot 10,0 = 3,360.10^{4}\ J$$
+**Bước 4.** Tổng nhiệt lượng cần lấy đi:
+$$Q = Q_{1} + Q_{2} + Q_{3} \approx 7,494.10^{5}\ J$$
+**Bước 5.** Thời gian cần thiết:
+$$t = \frac{Q}{P} = \frac{7,494.10^{5}}{135} \approx 5551\ s \approx 1,54\ giờ$$
+Hình: de/hinh/dudoan2027-de20-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một phòng học có thể tích 79,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 12,0 °C; đến trưa, nhiệt độ tăng lên 25,0 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong phòng vào buổi sáng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 97,7
+Lời giải: **Tóm tắt:** $V = 79,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 12,0$ °C; buổi trưa $t_{2} = 25,0$ °C.
+**Phân tích:** Áp dụng phương trình trạng thái cho không khí trong phòng.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 12,0 + 273 = 285\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 79,0}{8,31 \cdot 285} \approx 3369\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 3369 \cdot 29,0.10^{- 3} \approx 97,7\ kg$$
+Hình: de/hinh/dudoan2027-de20-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một phòng học có thể tích 79,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 12,0 °C; đến trưa, nhiệt độ tăng lên 25,0 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Từ sáng đến trưa, khối lượng không khí đã thoát ra khỏi phòng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 4,26
+Lời giải: **Tóm tắt:** $V = 79,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 12,0$ °C; buổi trưa $t_{2} = 25,0$ °C.
+**Phân tích:** p và V không đổi nên khối lượng không khí trong phòng tỉ lệ nghịch với nhiệt độ tuyệt đối.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 12,0 + 273 = 285\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 79,0}{8,31 \cdot 285} \approx 3369\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 3369 \cdot 29,0.10^{- 3} \approx 97,70\ kg$$
+**Bước 4.** p, V không đổi, từ $pV = nRT$ suy ra:
+$$\frac{m_{2}}{m_{1}} = \frac{T_{1}}{T_{2}} = \frac{285}{298}$$
+**Bước 5.** Khối lượng không khí thoát ra:
+$$\Delta m = m_{1}(1 - \frac{T_{1}}{T_{2}}) = 97,70 \cdot (1 - \frac{285}{298}) \approx 4,26\ kg$$
+Hình: de/hinh/dudoan2027-de20-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một khung dây dẫn phẳng, kín gồm 142 vòng, diện tích mỗi vòng 96,0 cm², đặt trong từ trường đều sao cho cảm ứng từ vuông góc với mặt phẳng khung dây. Trong 0,670 s, độ lớn cảm ứng từ tăng đều từ 0,050 T đến 0,620 T.
+Độ lớn suất điện động cảm ứng trong khung dây là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,16
+Lời giải: **Tóm tắt:** $N = 142$ vòng; $S = 96,0$ cm² $= 96,0.10^{- 4}$ m²; $B$ tăng đều từ $0,050$ T đến $0,620$ T trong $\Delta t = 0,670$ s.
+**Phân tích:** $B$ vuông góc mặt phẳng khung nên $\Phi = NBS$; $B$ biến thiên đều nên suất điện động không đổi.
+**Bước 1.** Độ biến thiên cảm ứng từ:
+$$\Delta B = 0,620 - 0,050 = 0,570\ T$$
+**Bước 2.** Suất điện động cảm ứng (định luật Faraday):
+$$|e_{c}| = N|\frac{\Delta\Phi}{\Delta t}| = NS\frac{\Delta B}{\Delta t}$$
+**Bước 3.** Thay số:
+$$|e_{c}| = 142 \cdot 96,0.10^{- 4} \cdot \frac{0,570}{0,670} \approx 1,16\ V$$
+Hình: de/hinh/dudoan2027-de20-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một khung dây dẫn phẳng, kín gồm 142 vòng, diện tích mỗi vòng 96,0 cm², đặt trong từ trường đều sao cho cảm ứng từ vuông góc với mặt phẳng khung dây. Trong 0,670 s, độ lớn cảm ứng từ tăng đều từ 0,050 T đến 0,620 T.
+Biết điện trở của khung dây là 2,10 Ω. Nhiệt lượng toả ra trên khung dây trong khoảng thời gian trên là bao nhiêu jun (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,43
+Lời giải: **Tóm tắt:** $N = 142$ vòng; $S = 96,0$ cm² $= 96,0.10^{- 4}$ m²; $B$ tăng đều từ $0,050$ T đến $0,620$ T trong $\Delta t = 0,670$ s; $R = 2,10$ Ω.
+**Phân tích:** Suất điện động không đổi trong thời gian $\Delta t$ nên dòng điện cảm ứng không đổi.
+**Bước 1.** Độ biến thiên cảm ứng từ:
+$$\Delta B = 0,620 - 0,050 = 0,570\ T$$
+**Bước 2.** Suất điện động cảm ứng (định luật Faraday):
+$$|e_{c}| = N|\frac{\Delta\Phi}{\Delta t}| = NS\frac{\Delta B}{\Delta t}$$
+**Bước 3.** Thay số:
+$$|e_{c}| = 142 \cdot 96,0.10^{- 4} \cdot \frac{0,570}{0,670} \approx 1,160\ V$$
+**Bước 4.** Cường độ dòng điện cảm ứng:
+$$i = \frac{|e_{c}|}{R} = \frac{1,160}{2,10} \approx 0,552\ A$$
+**Bước 5.** Nhiệt lượng toả ra trên khung:
+$$Q = Ri^{2}\Delta t = 2,10 \cdot 0,552^{2} \cdot 0,670 \approx 0,43\ J$$
+Hình: de/hinh/dudoan2027-de20-h5.png

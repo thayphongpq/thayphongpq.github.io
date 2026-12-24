@@ -1,0 +1,284 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 18
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Sóng điện từ là
+A. điện trường tĩnh lan truyền trong không gian.
+B. dòng các electron chuyển động trong chân không.
+*C. điện từ trường lan truyền trong không gian.
+D. từ trường của nam châm đứng yên.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Sóng điện từ là quá trình lan truyền điện từ trường trong không gian, truyền được cả trong chân không. **Chọn C**
+
+Câu 2. Khi nhiệt độ của một vật tăng lên thì
+A. khối lượng của các phân tử cấu tạo nên vật tăng.
+*B. động năng trung bình của các phân tử cấu tạo nên vật tăng.
+C. kích thước của các phân tử cấu tạo nên vật tăng.
+D. số phân tử cấu tạo nên vật tăng.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nhiệt độ càng cao thì chuyển động nhiệt của các phân tử càng nhanh, động năng trung bình của chúng càng lớn. **Chọn B**
+
+Câu 3. Nếu một electron đứng yên trong phòng thí nghiệm thì nó
+A. chỉ tạo ra từ trường.
+B. không tạo ra trường nào.
+C. tạo ra cả điện trường và từ trường.
+*D. chỉ tạo ra điện trường.
+Lời giải: **Kiến thức:** Điện tích đứng yên chỉ tạo ra điện trường; điện tích chuyển động tạo ra cả từ trường.
+Điện tích đứng yên chỉ tạo ra điện trường; điện tích chuyển động mới tạo ra từ trường. **Chọn D**
+
+Câu 4. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Khoảng cách trung bình giữa các phân tử ở thể rắn lớn hơn ở thể khí.
+B. Ở thể lỏng, các phân tử đứng yên tại chỗ.
+C. Ở thể khí, các phân tử sắp xếp có trật tự.
+*D. Ở thể khí, các phân tử ở xa nhau và chuyển động hỗn loạn.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí lực tương tác rất yếu nên các phân tử chuyển động hỗn loạn về mọi phía. **Chọn D**
+
+Câu 5. Khi một khối khí lí tưởng xác định dãn nở đẳng nhiệt thì
+A. động năng trung bình của các phân tử thay đổi.
+B. nội năng của khối khí giảm.
+*C. áp suất của khối khí giảm.
+D. áp suất của khối khí tăng.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên nội năng và động năng trung bình phân tử không đổi; pV không đổi nên p và V biến thiên ngược chiều. **Chọn C**
+
+Câu 6. Trong từ trường đều, các đường sức từ là những đường
+*A. thẳng song song và cách đều nhau.
+B. thẳng cắt nhau tại một điểm.
+C. cong khép kín bất kì.
+D. tròn đồng tâm.
+Lời giải: **Kiến thức:** Cảm ứng từ như nhau tại mọi điểm; đường sức thẳng, song song, cách đều.
+Từ trường đều có cảm ứng từ như nhau tại mọi điểm, đường sức từ là các đường thẳng song song, cùng chiều, cách đều. **Chọn A**
+
+Câu 7. Nồi áp suất giúp thức ăn nhanh chín hơn nồi thường vì khi đun, trong nồi áp suất
+A. nhiệt dung riêng của nước giảm.
+B. nước sôi ở nhiệt độ thấp hơn.
+C. thức ăn không cần nhận nhiệt lượng.
+*D. nước sôi ở nhiệt độ cao hơn.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Áp suất trong nồi lớn hơn áp suất khí quyển nên nhiệt độ sôi của nước cao hơn, thức ăn chín nhanh hơn. **Chọn D**
+
+Câu 8. Phát biểu nào sau đây về sự chuyển thể là đúng?
+A. Khi đông đặc, nhiệt độ của chất kết tinh tăng dần.
+B. Khi sôi, nhiệt độ của chất lỏng tăng dần.
+*C. Trong khi nóng chảy, nhiệt độ của chất kết tinh không đổi.
+D. Khi đông đặc, nội năng của khối chất tăng.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Nhiệt lượng nhận vào dùng để phá vỡ mạng tinh thể, không làm tăng nhiệt độ. **Chọn C**
+
+Câu 9. Máy biến áp tăng áp lí tưởng có
+A. công suất ở thứ cấp lớn hơn ở sơ cấp.
+B. số vòng dây hai cuộn bằng nhau.
+C. số vòng dây cuộn thứ cấp ít hơn cuộn sơ cấp.
+*D. số vòng dây cuộn thứ cấp nhiều hơn cuộn sơ cấp.
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$; tần số không đổi và công suất hai cuộn của máy lí tưởng bằng nhau. **Chọn D**
+
+Câu 10. Băng khô (carbon dioxide rắn) đặt trong phòng tạo ra "khói" trắng. Lớp khói trắng nhìn thấy là
+A. các hạt băng khô nóng chảy thành giọt lỏng.
+B. không khí bị băng khô đốt nóng.
+C. khí carbon dioxide có màu trắng.
+*D. các hạt nước nhỏ do hơi nước trong không khí ngưng tụ.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Băng khô thăng hoa thu nhiệt mạnh, làm lạnh không khí xung quanh nên hơi nước ngưng tụ thành các hạt nước nhỏ li ti. Khí carbon dioxide không màu. **Chọn D**
+
+Câu 11. Khi đặt gần nhau, hai dây dẫn thẳng song song mang hai dòng điện cùng chiều sẽ
+*A. hút nhau.
+B. luôn quay vuông góc với nhau.
+C. lúc hút, lúc đẩy nhau.
+D. không tương tác với nhau.
+Lời giải: **Kiến thức:** Hai dòng điện song song: cùng chiều hút nhau, ngược chiều đẩy nhau.
+Hai dòng điện song song cùng chiều hút nhau, ngược chiều đẩy nhau. **Chọn A**
+
+Câu 12. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+A. Từ trường của dòng điện cảm ứng luôn ngược chiều từ trường ban đầu.
+B. Suất điện động cảm ứng tỉ lệ thuận với điện trở của mạch.
+*C. Từ thông qua mạch kín lớn nhưng không đổi thì không có dòng điện cảm ứng.
+D. Từ thông qua mạch càng lớn thì dòng điện cảm ứng càng lớn.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Dòng điện cảm ứng do sự biến thiên của từ thông, không do độ lớn của từ thông. **Chọn C**
+
+Câu 13. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Tốc độ của hạt giảm dần.
+*B. Động năng của hạt không đổi.
+C. Gia tốc của hạt không đổi.
+D. Động lượng của hạt không đổi.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ vuông góc với vận tốc nên không sinh công.
+Do đó tốc độ và động năng của hạt không đổi, còn hướng của vận tốc, động lượng và gia tốc thay đổi. **Chọn B**
+
+Câu 14. Đúc một tượng đồng gồm nấu chảy đồng, rót vào khuôn và để nguội. Các quá trình chuyển thể của đồng lần lượt là
+*A. nóng chảy và đông đặc.
+B. đông đặc và nóng chảy.
+C. thăng hoa và ngưng kết.
+D. hoá hơi và ngưng tụ.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Nấu chảy: rắn sang lỏng (nóng chảy). Để nguội trong khuôn: lỏng sang rắn (đông đặc). **Chọn A**
+
+Câu 15. Một khối khí lí tưởng trong xilanh có pít-tông tự do được làm lạnh ở áp suất không đổi. Phát biểu nào sau đây là đúng?
+*A. Khối khí toả nhiệt lượng và nhận công.
+B. Mật độ phân tử của khối khí không đổi.
+C. Khối khí toả nhiệt lượng và thực hiện công.
+D. Nội năng của khối khí tăng.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Áp suất không đổi: nhiệt độ tăng thì khí dãn nở, thực hiện công; nhiệt độ giảm thì thể tích giảm, khí nhận công. **Chọn A**
+
+Câu 16. Phát biểu nào sau đây là đúng về quá trình biến đổi trạng thái của một lượng khí lí tưởng xác định?
+A. Áp suất không đổi, thể tích tăng thì nhiệt độ của lượng khí giảm.
+B. Áp suất và thể tích cùng giảm thì nhiệt độ của lượng khí tăng.
+*C. Thể tích không đổi, áp suất giảm thì nhiệt độ của lượng khí giảm.
+D. Nhiệt độ không đổi, thể tích tăng thì áp suất của lượng khí tăng.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Với lượng khí xác định, $\frac{pV}{T}$ không đổi. Xét đại lượng giữ không đổi rồi suy ra chiều biến thiên của các đại lượng còn lại. **Chọn C**
+
+Câu 17. Nắp hộp nhựa đựng thức ăn nóng được đậy kín, sau khi để nguội trong tủ lạnh rất khó mở. Nguyên nhân chính là do khi nguội đi, không khí trong hộp có
+A. các phân tử hút nắp hộp xuống.
+*B. áp suất giảm, nhỏ hơn áp suất khí quyển.
+C. số phân tử tăng lên.
+D. áp suất tăng, lớn hơn áp suất khí quyển.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ giảm ở thể tích gần như không đổi nên áp suất khí trong hộp giảm; áp suất khí quyển bên ngoài ép chặt nắp hộp. **Chọn B**
+
+Câu 18. Hai khối khí lí tưởng có cùng số mol và cùng thể tích. Khối khí 1 có áp suất lớn hơn khối khí 2. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ của khối khí 1 thấp hơn của khối khí 2.
+*B. Nhiệt độ của khối khí 1 cao hơn của khối khí 2.
+C. Nhiệt độ của hai khối khí bằng nhau.
+D. Khối khí có khối lượng mol lớn hơn thì có áp suất lớn hơn.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Từ pV = nRT với cùng n: cùng T thì p tỉ lệ nghịch với V; cùng V thì p tỉ lệ thuận với T. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một quả bóng thám không bơm khí helium được thả từ mặt đất. Khi bay lên cao, áp suất khí quyển giảm dần, bóng phồng to dần rồi vỡ. Coi khí trong bóng là khí lí tưởng, bóng không bị rò khí và áp suất khí trong bóng luôn xấp xỉ áp suất khí quyển bên ngoài.
+a) Ở cùng nhiệt độ, các phân tử helium có động năng trung bình nhỏ hơn các phân tử không khí vì nhẹ hơn. (S)
+b) Khi thả bóng, nên bơm bóng chưa thật căng để bóng lên được độ cao lớn hơn. (Đ)
+c) Bóng phồng to do số phân tử khí trong bóng tăng. (S)
+d) Khi bóng bay lên, mật độ phân tử khí trong bóng giảm. (Đ)
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+**a) Sai.** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau.
+**b) Đúng.** Bóng chưa căng còn dãn nở thêm được nhiều trước khi vỡ.
+**c) Sai.** Bóng kín nên số phân tử không đổi.
+**d) Đúng.** Thể tích bóng tăng, số phân tử không đổi.
+
+Câu 2. Một khối khí được giữ trong xilanh có pít-tông. Gọi $A$ là công khối khí nhận được, $Q$ là nhiệt lượng khối khí nhận được, $\Delta U$ là độ biến thiên nội năng của khối khí. Xét các quá trình khác nhau của khối khí này.
+Hình: de/hinh/dudoan2027-de18-h1.png
+a) Theo định luật I của nhiệt động lực học, $\Delta U = A + Q$. (Đ)
+b) Khi khối khí toả nhiệt lượng ra môi trường thì $Q < 0$. (Đ)
+c) Nếu pít-tông được giữ cố định và khối khí nhận nhiệt lượng thì $\Delta U = 0$. (S)
+d) Khi khối khí dãn nở đẩy pít-tông đi ra thì $A > 0$. (S)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Đúng.** Độ biến thiên nội năng bằng tổng công và nhiệt lượng mà hệ nhận được.
+**b) Đúng.** Theo quy ước, vật truyền nhiệt lượng cho vật khác thì Q \< 0.
+**c) Sai.** Pít-tông cố định nên A = 0, ΔU = Q > 0.
+**d) Sai.** Khí thực hiện công lên pít-tông nên A \< 0.
+
+Câu 3. Thả rơi cùng một nam châm từ cùng độ cao, qua lần lượt hai ống thẳng đứng có cùng kích thước: ống nhựa và ống đồng. Nam châm không chạm thành ống. Kết quả cho thấy thời gian nam châm rơi qua ống đồng lớn hơn nhiều so với ống nhựa. Biết đồng không bị nam châm hút.
+a) Nam châm rơi chậm trong ống đồng do đồng bị nhiễm từ và hút nam châm. (S)
+b) Nếu thay nam châm bằng thanh sắt chưa nhiễm từ cùng khối lượng, kết quả ở ống đồng không đổi. (S)
+c) Từ trường của dòng điện cảm ứng tác dụng lên nam châm lực cản trở chuyển động. (Đ)
+d) Ống đồng nóng lên một chút khi nam châm rơi qua. (Đ)
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+**a) Sai.** Đồng không bị nam châm hút; lực cản do dòng điện cảm ứng gây ra.
+**b) Sai.** Thanh sắt chưa nhiễm từ không gây từ thông biến thiên nên rơi như trong ống nhựa.
+**c) Đúng.** Theo định luật Lenz, dòng điện cảm ứng chống lại nguyên nhân sinh ra nó.
+**d) Đúng.** Dòng điện cảm ứng toả nhiệt trong thành ống.
+
+Câu 4. Trước đây, người ta cho rằng nhiệt là một chất lỏng không nhìn thấy, gọi là "chất nhiệt", truyền từ vật nóng sang vật lạnh. Cuối thế kỉ XVIII, khi quan sát việc khoan nòng súng đại bác, Benjamin Thompson nhận thấy nòng súng và phoi kim loại nóng lên không ngừng chừng nào còn khoan. Sau này, thí nghiệm của Joule cho thấy có thể làm nóng nước bằng cách dùng vật rơi làm quay các cánh khuấy trong nước.
+a) Khi khoan, nòng súng nóng lên do lấy nhiệt lượng từ không khí lạnh xung quanh. (S)
+b) Hai thí nghiệm cho thấy có thể làm tăng nội năng của vật mà không cần truyền nhiệt. (Đ)
+c) Trong thí nghiệm của Joule, nước nóng lên do nhận nhiệt lượng từ vật rơi. (S)
+d) Quan sát của Thompson không phù hợp với giả thuyết "chất nhiệt". (Đ)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Sai.** Nòng súng nóng lên do nhận công của lực ma sát; năng lượng nhiệt không tự truyền từ vật lạnh sang vật nóng.
+**b) Đúng.** Cả hai trường hợp nội năng tăng do thực hiện công.
+**c) Sai.** Vật rơi không truyền nhiệt cho nước, cơ năng của nó chuyển hoá thành nội năng của nước thông qua công.
+**d) Đúng.** Nếu nhiệt là một chất có sẵn trong kim loại thì lượng chất này phải hữu hạn, không thể toả ra không ngừng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Trong máy pha cà phê, người ta sục hơi nước ở 100 °C vào 0,30 kg sữa ở nhiệt độ 24,0 °C để làm nóng sữa. Hơi nước ngưng tụ hoàn toàn trong sữa. Nhiệt dung riêng của sữa là 3900 J/(kg.K), của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg. Bỏ qua hao phí nhiệt lượng.
+Nếu có 23,0 g hơi nước ngưng tụ trong sữa thì nhiệt độ của sữa khi cân bằng là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 70,8
+Lời giải: **Tóm tắt:** Sữa: $m = 0,30$ kg ở $24,0$ °C; $c = 3900$ J/(kg.K); Hơi nước 100 °C: $L = 2,26.10^{6}$ J/kg; nước: $c_{1} = 4200$ J/(kg.K); $m_{1} = 23,0$ g $= 0,0230$ kg.
+**Phân tích:** Hơi nước toả nhiệt hai lần: khi ngưng tụ ở 100 °C và khi nước ngưng nguội đi.
+**Bước 1.** Hơi nước ngưng tụ rồi nguội đến $T$; sữa nóng lên. Cân bằng nhiệt:
+$$m_{1}L + m_{1}c_{1}(100 - T) = mc(T - 24,0)$$
+**Bước 2.** Giải phương trình tìm $T$:
+$$T = \frac{m_{1}(L + 100c_{1}) + mc \cdot 24,0}{mc + m_{1}c_{1}}$$
+**Bước 3.** Tính tử số:
+$$0,0230 \cdot (2,26.10^{6} + 100 \cdot 4200) + 0,30 \cdot 3900 \cdot 24,0 \approx 8,9720.10^{4}\ J$$
+**Bước 4.** Tính mẫu số:
+$$0,30 \cdot 3900 + 0,0230 \cdot 4200 \approx 1266,6\ J/K$$
+**Bước 5.** Nhiệt độ cân bằng:
+$$T \approx 70,8\ {^\circ}C$$
+Hình: de/hinh/dudoan2027-de18-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Trong máy pha cà phê, người ta sục hơi nước ở 100 °C vào 0,30 kg sữa ở nhiệt độ 24,0 °C để làm nóng sữa. Hơi nước ngưng tụ hoàn toàn trong sữa. Nhiệt dung riêng của sữa là 3900 J/(kg.K), của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg. Bỏ qua hao phí nhiệt lượng.
+Để sữa có nhiệt độ 62,0 °C cần bao nhiêu gam hơi nước ngưng tụ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 18,4
+Lời giải: **Tóm tắt:** Sữa: $m = 0,30$ kg ở $24,0$ °C; $c = 3900$ J/(kg.K); Hơi nước 100 °C: $L = 2,26.10^{6}$ J/kg; nước: $c_{1} = 4200$ J/(kg.K); Nhiệt độ cuối: $T = 62,0$ °C.
+**Phân tích:** Hơi nước toả nhiệt hai lần: khi ngưng tụ ở 100 °C và khi nước ngưng nguội đi.
+**Bước 1.** Hơi nước ngưng tụ rồi nguội đến $T$; sữa nóng lên. Cân bằng nhiệt:
+$$m_{1}L + m_{1}c_{1}(100 - T) = mc(T - 24,0)$$
+**Bước 2.** Nhiệt lượng sữa cần nhận:
+$$Q = mc(T - 24,0) = 0,30 \cdot 3900 \cdot (62,0 - 24,0) = 4,446.10^{4}\ J$$
+**Bước 3.** Nhiệt lượng 1 kg hơi nước toả ra:
+$$q = L + c_{1}(100 - T) = 2,26.10^{6} + 4200 \cdot (100 - 62,0) \approx 2,420.10^{6}\ J/kg$$
+**Bước 4.** Khối lượng hơi nước cần dùng:
+$$m_{1} = \frac{Q}{q} \approx 1,84.10^{- 2}\ kg \approx 18,4\ g$$
+Hình: de/hinh/dudoan2027-de18-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 5,30 lít. Mỗi lần bơm đưa được 0,29 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Sau 19 lần bơm, áp suất khí trong bóng là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 2,04
+Lời giải: **Tóm tắt:** $V = 5,30$ lít (không đổi); mỗi lần bơm $v = 0,29$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; $N = 19$ lần.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Áp suất khí trong bóng:
+$$p = p_{0}(1 + \frac{Nv}{V})$$
+**Bước 3.** Thay số:
+$$p = 1,00.10^{5} \cdot (1 + \frac{19 \cdot 0,29}{5,30}) \approx 2,04.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de18-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 5,30 lít. Mỗi lần bơm đưa được 0,29 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Cần bơm ít nhất bao nhiêu lần để áp suất khí trong bóng đạt $2,{60.10}^{5}$ Pa?
+Đáp án: 30
+Lời giải: **Tóm tắt:** $V = 5,30$ lít (không đổi); mỗi lần bơm $v = 0,29$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; Áp suất cần đạt: $p = 2,60.10^{5}$ Pa.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Số lần bơm:
+$$N = \frac{(p - p_{0})V}{p_{0}v}$$
+**Bước 3.** Thay số:
+$$N = \frac{(2,60.10^{5} - 1,00.10^{5}) \cdot 5,30}{1,00.10^{5} \cdot 0,29} \approx 29,24$$
+**Bước 4.** Số lần bơm là số nguyên và phải đạt ít nhất áp suất trên nên cần ít nhất $30$ lần.
+Hình: de/hinh/dudoan2027-de18-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một đoạn dây dẫn thẳng khối lượng 26,5 g, dài 27,0 cm được treo nằm ngang bằng hai sợi dây mềm, nhẹ, dẫn điện trong từ trường đều có cảm ứng từ nằm ngang, vuông góc với đoạn dây, độ lớn 0,160 T. Cho dòng điện chạy qua đoạn dây sao cho lực từ hướng thẳng đứng lên trên. Lấy $g = 9,80$ m/s².
+Để lực căng của các dây treo bằng không, cường độ dòng điện phải là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 6,01
+Lời giải: **Tóm tắt:** $m = 26,5$ g $= 26,5.10^{- 3}$ kg; $\ell = 27,0$ cm $= 0,270$ m; $B = 0,160$ T; $g = 9,80$ m/s²; lực từ hướng lên.
+**Phân tích:** Lực căng bằng không khi lực từ hướng lên vừa cân bằng với trọng lực.
+**Bước 1.** Trọng lượng của đoạn dây:
+$$P = mg = 26,5.10^{- 3} \cdot 9,80 \approx 0,260\ N$$
+**Bước 2.** Lực căng dây bằng không khi lực từ cân bằng với trọng lực:
+$$BI\ell = mg$$
+**Bước 3.** Cường độ dòng điện:
+$$I = \frac{mg}{B\ell} = \frac{26,5.10^{- 3} \cdot 9,80}{0,160 \cdot 0,270} \approx 6,01\ A$$
+Hình: de/hinh/dudoan2027-de18-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một đoạn dây dẫn thẳng khối lượng 26,5 g, dài 27,0 cm được treo nằm ngang bằng hai sợi dây mềm, nhẹ, dẫn điện trong từ trường đều có cảm ứng từ nằm ngang, vuông góc với đoạn dây, độ lớn 0,160 T. Cho dòng điện chạy qua đoạn dây sao cho lực từ hướng thẳng đứng lên trên. Lấy $g = 9,80$ m/s².
+Khi cường độ dòng điện bằng 0,45 lần giá trị ở câu trên, lực căng của mỗi dây treo là bao nhiêu milinewton (mN) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 71,4
+Lời giải: **Tóm tắt:** $m = 26,5$ g $= 26,5.10^{- 3}$ kg; $\ell = 27,0$ cm $= 0,270$ m; $B = 0,160$ T; $g = 9,80$ m/s²; lực từ hướng lên; $I\prime = 0,45I$.
+**Phân tích:** Đoạn dây cân bằng dưới tác dụng của trọng lực, lực từ (hướng lên) và hai lực căng (hướng lên).
+**Bước 1.** Trọng lượng của đoạn dây:
+$$P = mg = 26,5.10^{- 3} \cdot 9,80 \approx 0,260\ N$$
+**Bước 2.** Lực từ tỉ lệ thuận với I; ở câu trước $F = mg$ nên khi $I\prime = 0,45I$:
+$$F\prime = 0,45mg$$
+**Bước 3.** Điều kiện cân bằng của đoạn dây:
+$$2T + F\prime = mg$$
+**Bước 4.** Lực căng của mỗi dây:
+$$T = \frac{(1 - 0,45)mg}{2} = \frac{0,55 \cdot 0,2597}{2} \approx 7,142.10^{- 2}\ N \approx 71,4\ mN$$
+Hình: de/hinh/dudoan2027-de18-h7.png

@@ -1,0 +1,277 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 30
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Lực giữ các nucleon trong hạt nhân với nhau là
+*A. lực hạt nhân (tương tác mạnh).
+B. lực ma sát.
+C. lực từ.
+D. lực tĩnh điện.
+Lời giải: **Kiến thức:** Hạt nhân gồm Z proton và $N = A - Z$ neutron, liên kết bởi lực hạt nhân.
+Lực hạt nhân là lực hút rất mạnh, có bán kính tác dụng rất ngắn, cỡ kích thước hạt nhân. **Chọn A**
+
+Câu 2. Động năng tịnh tiến trung bình của phân tử khí lí tưởng
+*A. tỉ lệ thuận với nhiệt độ tuyệt đối.
+B. tỉ lệ nghịch với nhiệt độ tuyệt đối.
+C. tỉ lệ thuận với khối lượng phân tử ở cùng nhiệt độ.
+D. tỉ lệ thuận với nhiệt độ Celsius.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+$\overline{E_{\text{đ}}} = \frac{3}{2}kT$: chỉ phụ thuộc và tỉ lệ thuận với nhiệt độ tuyệt đối. **Chọn A**
+
+Câu 3. Những quá trình chuyển thể nào sau đây toả nhiệt lượng?
+A. Thăng hoa và ngưng kết.
+B. Nóng chảy và ngưng tụ.
+C. Đông đặc và hoá hơi.
+*D. Ngưng tụ và đông đặc.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Ngưng tụ, ngưng kết và đông đặc là các quá trình toả nhiệt lượng; nóng chảy, hoá hơi và thăng hoa là các quá trình thu nhiệt lượng. **Chọn D**
+
+Câu 4. Đại lượng nào sau đây được bảo toàn trong mọi phản ứng hạt nhân?
+A. Số proton.
+*B. Số nucleon.
+C. Khối lượng nghỉ.
+D. Động năng.
+Lời giải: **Kiến thức:** Bảo toàn số nucleon, điện tích, năng lượng toàn phần, động lượng.
+Phản ứng hạt nhân tuân theo bảo toàn số nucleon, điện tích, năng lượng toàn phần và động lượng; không bảo toàn khối lượng nghỉ. **Chọn B**
+
+Câu 5. Khi nói về từ trường, phát biểu nào sau đây là đúng?
+A. Từ trường tác dụng lực từ lên điện tích đứng yên.
+*B. Từ trường đều có cảm ứng từ như nhau tại mọi điểm.
+C. Các đường sức từ có thể cắt nhau tại một điểm.
+D. Một dòng điện thẳng tạo ra từ trường đều xung quanh nó.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Đây là định nghĩa từ trường đều; đường sức từ song song, cách đều. **Chọn B**
+
+Câu 6. Trong thí nghiệm đo nhiệt dung riêng của nước, que khuấy được dùng để
+A. ngăn nước trao đổi nhiệt với vỏ bình.
+B. làm giảm nhiệt dung riêng của nước.
+*C. nhiệt độ của nước đồng đều trong toàn bình.
+D. cung cấp thêm nhiệt lượng cho nước.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Khuấy đều giúp nhiệt độ của nước đồng đều nên số chỉ nhiệt kế phản ánh đúng nhiệt độ của toàn khối nước. **Chọn C**
+
+Câu 7. Khi một khối khí lí tưởng xác định bị nén đẳng nhiệt thì
+*A. áp suất của khối khí tăng.
+B. nội năng của khối khí tăng.
+C. áp suất của khối khí giảm.
+D. nhiệt độ của khối khí giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên nội năng và động năng trung bình phân tử không đổi; pV không đổi nên p và V biến thiên ngược chiều. **Chọn A**
+
+Câu 8. Phát biểu nào sau đây về sóng điện từ là đúng?
+A. Sóng điện từ không truyền được trong chân không.
+B. Cường độ điện trường và cảm ứng từ dao động ngược pha.
+C. Cảm ứng từ dao động dọc theo phương truyền sóng.
+*D. Trong chân không, sóng điện từ truyền với tốc độ ánh sáng.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Ánh sáng cũng là sóng điện từ, tốc độ trong chân không xấp xỉ 3.10⁸ m/s. **Chọn D**
+
+Câu 9. Trong vòng dây dẫn kín xuất hiện dòng điện cảm ứng khi
+A. vòng dây được nối đất.
+*B. từ thông qua vòng dây biến thiên.
+C. vòng dây tịnh tiến trong từ trường đều.
+D. từ thông qua vòng dây có giá trị lớn.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Dòng điện cảm ứng chỉ xuất hiện khi từ thông qua mạch kín biến thiên theo thời gian. **Chọn B**
+
+Câu 10. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+*A. Vật truyền nhiệt lượng cho vật khác có thể có nội năng nhỏ hơn vật nhận.
+B. Khi cân bằng nhiệt, hai vật có nội năng bằng nhau.
+C. Năng lượng nhiệt tự truyền từ vật lạnh hơn sang vật nóng hơn.
+D. Hai vật có cùng nhiệt độ vẫn truyền nhiệt lượng cho nhau.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Chiều truyền nhiệt không phụ thuộc nội năng lớn hay nhỏ mà phụ thuộc nhiệt độ. **Chọn A**
+
+Câu 11. Nhiệt nóng chảy riêng của một chất rắn kết tinh cho biết nhiệt lượng cần để
+*A. làm nóng chảy hoàn toàn 1 kg chất đó ở nhiệt độ nóng chảy.
+B. giữ cho 1 kg chất đó không đông đặc.
+C. làm 1 kg chất đó tăng nhiệt độ đến nhiệt độ nóng chảy.
+D. làm nóng chảy một khối chất bất kì ở nhiệt độ phòng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt nóng chảy riêng λ là nhiệt lượng cần để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy mà không thay đổi nhiệt độ. **Chọn A**
+
+Câu 12. Trong thí nghiệm xác định nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở, không cần đo đại lượng nào sau đây?
+A. Khối lượng của nước.
+B. Công suất của dây điện trở.
+C. Độ tăng nhiệt độ của nước.
+*D. Áp suất khí quyển.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $c = \frac{Pt}{m\Delta T}$, cần đo công suất, thời gian, khối lượng nước và độ tăng nhiệt độ. **Chọn D**
+
+Câu 13. Bơm thêm không khí vào lốp xe đạp (coi thể tích và nhiệt độ khí trong lốp không đổi). Áp suất khí trong lốp tăng là do
+A. lực đẩy giữa các phân tử tăng.
+B. kích thước các phân tử tăng.
+*C. mật độ phân tử khí trong lốp tăng.
+D. tốc độ trung bình của các phân tử tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Số phân tử tăng trong cùng thể tích nên mật độ phân tử tăng, số va chạm lên thành lốp tăng, áp suất tăng. **Chọn C**
+
+Câu 14. Phản ứng tổng hợp hạt nhân (nhiệt hạch) là phản ứng trong đó
+A. một hạt nhân nặng vỡ thành các hạt nhân nhẹ hơn.
+B. hạt nhân hấp thụ neutron chậm rồi vỡ ra.
+C. các nguyên tử kết hợp thành phân tử.
+*D. các hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn.
+Lời giải: **Kiến thức:** Hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn ở nhiệt độ rất cao, toả năng lượng.
+Nhiệt hạch là sự kết hợp các hạt nhân rất nhẹ thành hạt nhân nặng hơn, toả năng lượng. **Chọn D**
+
+Câu 15. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+A. Các phân tử đẩy nhau khi đến gần thành bình.
+B. Các phân tử chỉ chuyển động về phía thành bình.
+*C. Va chạm của phân tử với thành bình là va chạm đàn hồi.
+D. Các phân tử luôn hút nhau dù ở xa nhau.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Đây là giả thiết của mô hình khí lí tưởng nên năng lượng của khối khí không giảm do va chạm. **Chọn C**
+
+Câu 16. Trong máy phát điện xoay chiều, nếu khung dây quay nhanh hơn (từ trường không đổi) thì suất điện động có
+A. tần số tăng, giá trị cực đại không đổi.
+*B. tần số và giá trị cực đại đều tăng.
+C. tần số không đổi, giá trị cực đại tăng.
+D. tần số và giá trị cực đại đều giảm.
+Lời giải: **Kiến thức:** Khung quay đều trong từ trường đều: $E_{0} = NBS\omega$.
+Tần số bằng tần số quay; E₀ = NBSω nên cả tần số và giá trị cực đại đều tăng. **Chọn B**
+
+Câu 17. Bếp từ chỉ làm nóng nồi có đáy làm bằng vật liệu dẫn điện (thường là vật liệu có từ tính) vì ở đáy nồi xuất hiện
+A. dòng điện một chiều từ lưới điện.
+B. bức xạ nhiệt từ mặt bếp thuỷ tinh.
+*C. dòng điện cảm ứng (dòng điện Foucault).
+D. phản ứng hạt nhân toả nhiệt.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Từ trường biến thiên của cuộn dây dưới mặt bếp tạo ra dòng điện Foucault trong đáy nồi, làm nóng nồi. **Chọn C**
+
+Câu 18. Trộn một lượng nước nóng có khối lượng nhỏ hơn vào một lượng nước lạnh trong bình cách nhiệt. Bỏ qua sự trao đổi nhiệt với bình. So với trung bình cộng của hai nhiệt độ ban đầu, nhiệt độ cân bằng
+A. có thể cao hơn hoặc thấp hơn.
+*B. thấp hơn.
+C. bằng nhau.
+D. cao hơn.
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+Nhiệt độ cân bằng gần nhiệt độ ban đầu của lượng nước có khối lượng lớn hơn. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trong nông nghiệp và công nghiệp, đồng vị phóng xạ được dùng để chiếu xạ khử khuẩn thực phẩm, kiểm tra khuyết tật mối hàn và đo độ dày tấm kim loại. Khi làm việc với nguồn phóng xạ, nhân viên phải tuân thủ quy tắc an toàn.
+a) Để che chắn tia gamma, dùng một tờ giấy là đủ. (S)
+b) Đứng xa nguồn hơn giúp giảm liều chiếu xạ. (Đ)
+c) Tia gamma có thể dùng để kiểm tra khuyết tật bên trong mối hàn. (Đ)
+d) Có thể tắt nguồn phóng xạ khi không sử dụng giống như tắt bóng đèn. (S)
+Lời giải: **Kiến thức:** Giảm thời gian tiếp xúc, tăng khoảng cách và dùng che chắn.
+**a) Sai.** Tia gamma đâm xuyên mạnh, cần tấm chì hoặc bê tông dày.
+**b) Đúng.** Cường độ bức xạ giảm khi khoảng cách tăng.
+**c) Đúng.** Tia gamma đâm xuyên kim loại; chỗ có khuyết tật cho tia đi qua khác với chỗ đặc.
+**d) Sai.** Phóng xạ tự phát, không tắt được; phải để nguồn trong bình che chắn.
+
+Câu 2. Để tìm hiểu chuyển động của các phân tử không khí, một học sinh cho một ít khói vào hộp kín trong suốt, chiếu sáng từ bên cạnh rồi quan sát bằng kính hiển vi. Học sinh thấy các chấm sáng nhỏ chuyển động hỗn loạn, không ngừng và đổi hướng liên tục.
+a) Hạt khói chuyển động hỗn loạn do bị các phân tử không khí va chạm từ nhiều phía. (Đ)
+b) Khi nhiệt độ không khí tăng, các hạt khói chuyển động hỗn loạn mạnh hơn. (Đ)
+c) Học sinh đã quan sát trực tiếp được các phân tử không khí. (S)
+d) Hạt khói càng lớn thì chuyển động hỗn loạn càng rõ. (S)
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+**a) Đúng.** Các va chạm không cân bằng làm hạt khói đổi hướng liên tục.
+**b) Đúng.** Các phân tử không khí chuyển động nhanh hơn, va chạm mạnh hơn.
+**c) Sai.** Phân tử không khí quá nhỏ, không nhìn thấy được bằng kính hiển vi quang học.
+**d) Sai.** Hạt càng nhỏ, tác dụng của va chạm không cân bằng càng rõ nên chuyển động càng rõ.
+
+Câu 3. Một nhóm học sinh đo nhiệt nóng chảy riêng của nước đá bằng phễu chứa nước đá đang tan, dây điện trở đặt trong phễu, cốc hứng nước và cân điện tử như hình vẽ. Thí nghiệm gồm hai giai đoạn có thời gian bằng nhau:
+Giai đoạn 1: chưa cấp điện, xác định khối lượng $m_{1}$ của nước chảy vào cốc.
+Giai đoạn 2: cấp điện cho dây điện trở với công suất $P$ trong khoảng thời gian $\Delta t$, xác định khối lượng $m_{2}$ của nước chảy vào cốc.
+Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai giai đoạn là như nhau.
+Hình: de/hinh/dudoan2027-de30-h1.png
+a) Nếu tăng công suất của dây điện trở thì nhiệt nóng chảy riêng của nước đá tăng. (S)
+b) Trong khi tan, nhiệt độ của nước đá trong phễu tăng dần. (S)
+c) Ở giai đoạn 1, nước đá tan do nhận nhiệt lượng từ môi trường. (Đ)
+d) Giai đoạn 1 giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả đo. (Đ)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Sai.** Nhiệt nóng chảy riêng là đặc trưng của chất, không phụ thuộc công suất.
+**b) Sai.** Nước đá đang tan có nhiệt độ không đổi 0 °C.
+**c) Đúng.** Chưa cấp điện nên nhiệt lượng làm tan nước đá là từ môi trường xung quanh.
+**d) Đúng.** Biết m₁ thì trừ được phần nước đá tan do môi trường.
+
+Câu 4. Micro điện động có một cuộn dây nhẹ gắn với màng rung, đặt trong từ trường của một nam châm. Khi nói trước micro, màng rung làm cuộn dây dao động và trong cuộn dây xuất hiện dòng điện. Loa điện động có cấu tạo tương tự nhưng hoạt động theo quá trình ngược lại.
+a) Nếu tháo nam châm ra, micro vẫn tạo ra dòng điện như cũ. (S)
+b) Micro điện động hoạt động dựa trên hiện tượng cảm ứng điện từ. (Đ)
+c) Khi nói to hơn, dòng điện cảm ứng trong cuộn dây của micro có biên độ lớn hơn. (Đ)
+d) Trong loa, điện năng được tạo ra từ dao động của màng loa. (S)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Sai.** Không có từ trường thì không có từ thông biến thiên.
+**b) Đúng.** Cuộn dây dao động trong từ trường làm từ thông qua nó biến thiên, sinh dòng điện cảm ứng.
+**c) Đúng.** Màng rung dao động mạnh hơn, từ thông biến thiên nhanh hơn.
+**d) Sai.** Loa biến đổi điện năng thành cơ năng dao động của màng loa.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 121,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 55,0 lít, nhiệt độ của khí là 48,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Số mol khí nitrogen tạo thành là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,79
+Lời giải: **Tóm tắt:** $m = 121,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 55,0$ lít $= 55,0.10^{- 3}$ m³; $t = 48,0$ °C.
+**Phân tích:** Dùng tỉ lệ số mol của phản ứng phân huỷ.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{121,0}{65,0} \approx 1,862\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 1,862 \approx 2,79\ mol$$
+Hình: de/hinh/dudoan2027-de30-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 121,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 55,0 lít, nhiệt độ của khí là 48,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Áp suất khí nitrogen trong túi khi phồng tối đa là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,35
+Lời giải: **Tóm tắt:** $m = 121,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 55,0$ lít $= 55,0.10^{- 3}$ m³; $t = 48,0$ °C.
+**Phân tích:** Có số mol khí, áp dụng phương trình trạng thái cho khí trong túi.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{121,0}{65,0} \approx 1,862\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 1,862 \approx 2,792\ mol$$
+**Bước 3.** Nhiệt độ tuyệt đối của khí:
+$$T = 48,0 + 273 = 321\ K$$
+**Bước 4.** Áp suất khí trong túi:
+$$p = \frac{nRT}{V} = \frac{2,792 \cdot 8,31 \cdot 321}{55,0.10^{- 3}} \approx 1,35.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de30-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một nhà máy truyền đi công suất điện 3,70 MW với điện áp hiệu dụng 25,0 kV trên đường dây có điện trở tổng cộng 9,0 Ω. Coi điện áp và cường độ dòng điện trên đường dây cùng pha.
+Công suất hao phí do toả nhiệt trên đường dây bằng bao nhiêu phần trăm công suất truyền đi (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 5,33
+Lời giải: **Tóm tắt:** $P = 3,70$ MW $= 3,70.10^{6}$ W; $U = 25,0$ kV $= 25,0.10^{3}$ V; $R = 9,0$ Ω.
+**Phân tích:** Hao phí toả nhiệt trên đường dây $\Delta P = I^{2}R$ với $I = P/U$.
+**Bước 1.** Cường độ hiệu dụng trên đường dây ($P = UI$):
+$$I = \frac{P}{U} = \frac{3,70.10^{6}}{25,0.10^{3}} \approx 148,0\ A$$
+**Bước 2.** Công suất hao phí do toả nhiệt:
+$$\Delta P = I^{2}R = 148,0^{2} \cdot 9,0 \approx 1,971.10^{5}\ W$$
+**Bước 3.** Phần trăm hao phí:
+$$\frac{\Delta P}{P} \cdot 100\% = \frac{1,971.10^{5}}{3,70.10^{6}} \cdot 100\% \approx 5,33\%$$
+Hình: de/hinh/dudoan2027-de30-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một nhà máy truyền đi công suất điện 3,70 MW với điện áp hiệu dụng 25,0 kV trên đường dây có điện trở tổng cộng 9,0 Ω. Coi điện áp và cường độ dòng điện trên đường dây cùng pha.
+Nếu tăng điện áp truyền đi lên 3,0 lần, giữ nguyên công suất truyền đi, thì công suất hao phí trên đường dây là bao nhiêu kilôwatt (kW) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 21,9
+Lời giải: **Tóm tắt:** $P = 3,70$ MW $= 3,70.10^{6}$ W; $U = 25,0$ kV $= 25,0.10^{3}$ V; $R = 9,0$ Ω; $U\prime = 3,0U$; P không đổi.
+**Phân tích:** P không đổi thì hao phí tỉ lệ nghịch với bình phương điện áp truyền đi.
+**Bước 1.** Cường độ hiệu dụng trên đường dây ($P = UI$):
+$$I = \frac{P}{U} = \frac{3,70.10^{6}}{25,0.10^{3}} \approx 148,0\ A$$
+**Bước 2.** Công suất hao phí do toả nhiệt:
+$$\Delta P = I^{2}R = 148,0^{2} \cdot 9,0 \approx 1,971.10^{5}\ W$$
+**Bước 3.** Vì công suất truyền đi không đổi nên hao phí tỉ lệ nghịch với $U^{2}$:
+$$\Delta P = \frac{P^{2}R}{U^{2}} \Rightarrow \frac{\Delta P\prime}{\Delta P} = \frac{1}{3,0^{2}}$$
+**Bước 4.** Công suất hao phí lúc sau:
+$$\Delta P\prime = \frac{1,971.10^{5}}{3,0^{2}} \approx 2,190.10^{4}\ W \approx 21,9\ kW$$
+Hình: de/hinh/dudoan2027-de30-h3.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một nguồn cobalt 60 dùng để chiếu xạ khử khuẩn dụng cụ y tế có độ phóng xạ ban đầu 250 TBq. Chu kì bán rã của cobalt 60 là 5,27 năm.
+Sau 12,0 năm, độ phóng xạ của nguồn đã giảm bao nhiêu phần trăm so với ban đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 79,4
+Lời giải: **Tóm tắt:** $T = 5,27$ năm; $t = 12,0$ năm.
+**Phân tích:** Tính phần còn lại trước, sau đó suy ra phần đã giảm.
+**Bước 1.** Tỉ số độ phóng xạ còn lại:
+$$\frac{H}{H_{0}} = 2^{- t/T} = 2^{- 12,0/5,27} \approx 0,2063$$
+**Bước 2.** Phần trăm độ phóng xạ đã giảm:
+$$\frac{H_{0} - H}{H_{0}} = (1 - 0,2063) \cdot 100\% \approx 79,4\%$$
+Hình: de/hinh/dudoan2027-de30-h4.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một nguồn cobalt 60 dùng để chiếu xạ khử khuẩn dụng cụ y tế có độ phóng xạ ban đầu 250 TBq. Chu kì bán rã của cobalt 60 là 5,27 năm.
+Phải thay nguồn khi độ phóng xạ chỉ còn 32% giá trị ban đầu. Thời gian sử dụng nguồn là bao nhiêu năm (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 8,7
+Lời giải: **Tóm tắt:** $T = 5,27$ năm; $H = 0,32H_{0}$.
+**Phân tích:** Từ quy luật giảm độ phóng xạ suy ra thời gian.
+**Bước 1.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T}$$
+**Bước 2.** Suy ra thời gian sử dụng:
+$$t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 5,27 \cdot \log_{2}\frac{100}{32} \approx 8,7\ năm$$
+Hình: de/hinh/dudoan2027-de30-h5.png

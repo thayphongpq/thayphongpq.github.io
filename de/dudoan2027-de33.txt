@@ -1,0 +1,283 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 33
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Đơn vị của cảm ứng từ trong hệ SI là
+A. weber (Wb).
+B. volt (V).
+*C. tesla (T).
+D. ampe (A).
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Từ $F = BI\ell$ suy ra $B = F/(I\ell)$: $1$ T = $1$ N/(A.m).
+Ampe là đơn vị của cường độ dòng điện, volt là đơn vị của điện áp, henry là đơn vị của độ tự cảm. **Chọn C**
+
+Câu 2. Các nhà máy điện hạt nhân hiện nay sử dụng năng lượng từ
+A. phản ứng phân hạch không điều khiển.
+B. phản ứng tổng hợp hạt nhân có điều khiển.
+C. hiện tượng phóng xạ tự nhiên của carbon.
+*D. phản ứng phân hạch có điều khiển.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Lò phản ứng của nhà máy điện hạt nhân duy trì phản ứng phân hạch dây chuyền có điều khiển. **Chọn D**
+
+Câu 3. Nếu một proton đứng yên trong phòng thí nghiệm thì nó
+*A. chỉ tạo ra điện trường.
+B. tạo ra cả điện trường và từ trường.
+C. tạo ra từ trường khi đặt gần nam châm.
+D. không tạo ra trường nào.
+Lời giải: **Kiến thức:** Điện tích đứng yên chỉ tạo ra điện trường; điện tích chuyển động tạo ra cả từ trường.
+Điện tích đứng yên chỉ tạo ra điện trường; điện tích chuyển động mới tạo ra từ trường. **Chọn A**
+
+Câu 4. Khi nhiệt độ của một vật tăng lên thì
+A. khối lượng của các phân tử cấu tạo nên vật tăng.
+B. số phân tử cấu tạo nên vật tăng.
+*C. động năng trung bình của các phân tử cấu tạo nên vật tăng.
+D. mọi phân tử cấu tạo nên vật có tốc độ như nhau.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nhiệt độ càng cao thì chuyển động nhiệt của các phân tử càng nhanh, động năng trung bình của chúng càng lớn. **Chọn C**
+
+Câu 5. Giữa hai lần va chạm liên tiếp, phân tử khí lí tưởng chuyển động
+*A. thẳng đều.
+B. theo đường tròn.
+C. theo đường cong bất kì.
+D. nhanh dần đều.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Các phân tử khí lí tưởng không tương tác với nhau khi chưa va chạm nên chuyển động thẳng đều giữa hai lần va chạm. **Chọn A**
+
+Câu 6. Trong từ trường đều, các đường sức từ là những đường
+A. thẳng song song nhưng không cách đều.
+*B. thẳng song song và cách đều nhau.
+C. cong khép kín bất kì.
+D. thẳng cắt nhau tại một điểm.
+Lời giải: **Kiến thức:** Cảm ứng từ như nhau tại mọi điểm; đường sức thẳng, song song, cách đều.
+Từ trường đều có cảm ứng từ như nhau tại mọi điểm, đường sức từ là các đường thẳng song song, cùng chiều, cách đều. **Chọn B**
+
+Câu 7. Khi nói về hiện tượng phóng xạ, phát biểu nào sau đây là đúng?
+A. Phóng xạ chỉ xảy ra khi hạt nhân bị bắn phá bởi neutron.
+B. Hằng số phóng xạ giảm dần theo thời gian.
+C. Phản ứng hoá học làm thay đổi chu kì bán rã.
+*D. Không thể biết trước một hạt nhân cụ thể sẽ phân rã lúc nào.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Phóng xạ là quá trình tự phát và ngẫu nhiên đối với từng hạt nhân.
+Quy luật hàm mũ chỉ đúng cho số lượng rất lớn hạt nhân. **Chọn D**
+
+Câu 8. Hai cốc giống nhau đựng cùng một lượng nước, một cốc ở 20 °C, một cốc ở 80 °C. So với cốc nước ở 20 °C, nước ở cốc 80 °C có
+A. động năng trung bình của phân tử nhỏ hơn.
+B. số phân tử nhiều hơn.
+*C. nội năng lớn hơn.
+D. nhiệt dung riêng lớn hơn nhiều lần.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Cùng lượng nước, nhiệt độ cao hơn thì động năng phân tử lớn hơn nên nội năng lớn hơn. Không nói vật "có nhiệt lượng". **Chọn C**
+
+Câu 9. Áp suất của khối khí lí tưởng lên thành bình càng lớn khi
+A. kích thước của các phân tử càng nhỏ.
+*B. mật độ phân tử và động năng trung bình của phân tử càng lớn.
+C. thể tích bình càng lớn và nhiệt độ càng thấp.
+D. lực hút giữa các phân tử càng mạnh.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Áp suất chất khí: $p = \frac{2}{3}\mu\overline{E_{đ}}$, với $\mu$ là mật độ phân tử.
+$p$ tỉ lệ thuận với $\mu$ và với động năng trung bình $\overline{E_{đ}}$ nên cả hai càng lớn thì áp suất càng lớn. **Chọn B**
+
+Câu 10. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+*A. Khi hai vật cân bằng nhiệt, chúng có cùng nhiệt độ.
+B. Hai vật có cùng nhiệt độ vẫn truyền nhiệt lượng cho nhau.
+C. Vật có khối lượng lớn hơn luôn truyền nhiệt lượng cho vật có khối lượng nhỏ hơn.
+D. Vật có nhiệt độ càng cao thì chứa nhiệt lượng càng nhiều.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Khi nhiệt độ bằng nhau, không còn sự truyền năng lượng nhiệt giữa hai vật. **Chọn A**
+
+Câu 11. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+A. Lực từ cùng chiều với dòng điện.
+B. Lực từ cùng chiều với cảm ứng từ.
+*C. Lực từ bằng không khi đoạn dây song song với cảm ứng từ.
+D. Lực từ lớn nhất khi đoạn dây song song với cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Độ lớn lực từ: $F = BI\ell\, sin\ \alpha$.
+Đoạn dây song song với cảm ứng từ thì $\alpha = 0$ nên $sin\ \alpha = 0$ và $F = 0$. **Chọn C**
+
+Câu 12. Đồng vị phóng xạ dùng để đưa vào cơ thể trong chẩn đoán nên có chu kì bán rã
+A. bằng tuổi của người bệnh.
+*B. ngắn để giảm thời gian cơ thể bị chiếu xạ.
+C. rất dài để dùng được nhiều lần.
+D. bất kì vì không ảnh hưởng đến cơ thể.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Chu kì bán rã ngắn làm độ phóng xạ trong cơ thể giảm nhanh sau khi chụp, giảm liều chiếu xạ cho người bệnh. **Chọn B**
+
+Câu 13. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+A. Tốc độ trung bình của các phân tử giảm.
+*B. Khối khí nhận nhiệt lượng từ môi trường.
+C. Áp suất của khối khí tăng.
+D. Khối khí không trao đổi nhiệt vì nhiệt độ không đổi.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+ΔU = 0, khí thực hiện công nên phải nhận nhiệt lượng có độ lớn bằng công. **Chọn B**
+
+Câu 14. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Vật có khối lượng càng lớn thì nhiệt dung riêng càng lớn.
+B. Các chất khác nhau có nhiệt hoá hơi riêng bằng nhau.
+C. Cùng khối lượng và nhiệt lượng nhận được, chất có nhiệt dung riêng lớn hơn nóng lên nhiều hơn.
+*D. Nhiệt nóng chảy riêng là đặc trưng của chất, không phụ thuộc khối lượng của vật.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+λ là nhiệt lượng tính cho 1 kg chất nên không phụ thuộc khối lượng vật. **Chọn D**
+
+Câu 15. Nắp hộp nhựa đựng thức ăn nóng được đậy kín, sau khi để nguội trong tủ lạnh rất khó mở. Nguyên nhân chính là do khi nguội đi, không khí trong hộp có
+A. khối lượng riêng giảm rất nhiều.
+B. số phân tử tăng lên.
+C. các phân tử hút nắp hộp xuống.
+*D. áp suất giảm, nhỏ hơn áp suất khí quyển.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ giảm ở thể tích gần như không đổi nên áp suất khí trong hộp giảm; áp suất khí quyển bên ngoài ép chặt nắp hộp. **Chọn D**
+
+Câu 16. Trong thí nghiệm đo nhiệt dung riêng của nước bằng dây điện trở, nếu bỏ qua nhiệt lượng truyền ra vỏ bình và môi trường thì giá trị nhiệt dung riêng tính được
+*A. lớn hơn giá trị thực.
+B. đúng bằng giá trị thực.
+C. không phụ thuộc phần nhiệt lượng hao phí.
+D. nhỏ hơn giá trị thực.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Phần nhiệt lượng nước nhận thực tế nhỏ hơn điện năng Pt. Dùng $c = \frac{Pt}{m\Delta T}$ thì tử số lớn hơn thực tế nên c tính được lớn hơn giá trị thực. **Chọn A**
+
+Câu 17. Nước thường được dùng làm chất làm mát trong động cơ ô tô vì nước có nhiệt dung riêng lớn. Điều này có nghĩa là, so với các chất lỏng khác có cùng khối lượng, nước
+*A. hấp thụ được nhiều nhiệt lượng hơn khi tăng cùng một độ tăng nhiệt độ.
+B. có khối lượng riêng lớn hơn nên chảy nhanh hơn.
+C. không thay đổi nhiệt độ khi nhận nhiệt lượng.
+D. sôi ở nhiệt độ thấp hơn nên bay hơi nhanh hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ Q = mcΔT, với cùng m và ΔT, chất có c lớn hơn hấp thụ nhiệt lượng lớn hơn. **Chọn A**
+
+Câu 18. Khi một dây dẫn thẳng mang dòng điện được giữ cố định giữa hai cực của nam châm đặt trên cân mà số chỉ của cân tăng lên so với lúc chưa có dòng điện thì lực từ tác dụng lên dây
+A. hướng thẳng đứng xuống dưới.
+B. dọc theo dây dẫn.
+*C. hướng thẳng đứng lên trên.
+D. bằng không.
+Lời giải: **Kiến thức:** Lực dây tác dụng lên nam châm và lực nam châm tác dụng lên dây: cùng độ lớn, ngược chiều.
+Số chỉ cân tăng nên dây tác dụng lên nam châm lực hướng xuống. Theo định luật 3 Newton, nam châm tác dụng lên dây lực từ hướng lên. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Năm 1904, Thomson đề xuất mô hình nguyên tử là khối cầu mang điện dương phân bố đều, các electron nằm rải rác bên trong. Năm 1909, nhóm của Rutherford bắn chùm hạt alpha vào lá vàng rất mỏng như hình vẽ và thấy: hầu hết hạt alpha đi thẳng, một số ít bị lệch, một số rất ít bị bật ngược trở lại.
+Hình: de/hinh/dudoan2027-de33-h1.png
+a) Nếu dùng neutron thay cho hạt alpha thì các neutron cũng bị hạt nhân đẩy bởi lực tĩnh điện. (S)
+b) Điện tích dương và hầu hết khối lượng nguyên tử tập trung ở hạt nhân rất nhỏ. (Đ)
+c) Thí nghiệm chứng tỏ hạt nhân được cấu tạo từ proton và neutron. (S)
+d) Hầu hết hạt alpha đi thẳng chứng tỏ phần lớn nguyên tử là khoảng trống. (Đ)
+Lời giải: **Kiến thức:** Hầu hết hạt α đi thẳng, rất ít hạt bật ngược: hạt nhân rất nhỏ, mang điện dương.
+**a) Sai.** Neutron không mang điện nên không chịu lực tĩnh điện.
+**b) Đúng.** Chỉ có như vậy lực đẩy mới đủ mạnh làm một số rất ít hạt alpha bật ngược lại.
+**c) Sai.** Thí nghiệm chỉ chứng tỏ có hạt nhân; neutron được phát hiện sau đó (năm 1932).
+**d) Đúng.** Đa số hạt alpha không gặp vật cản đáng kể khi đi qua lá vàng.
+
+Câu 2. Một khối khí được giữ trong xilanh có pít-tông. Gọi $A$ là công khối khí nhận được, $Q$ là nhiệt lượng khối khí nhận được, $\Delta U$ là độ biến thiên nội năng của khối khí. Xét các quá trình khác nhau của khối khí này.
+Hình: de/hinh/dudoan2027-de33-h2.png
+a) Theo định luật I của nhiệt động lực học, $\Delta U = A + Q$. (Đ)
+b) Khối khí không thể tăng nội năng nếu đang thực hiện công. (S)
+c) Khi khối khí dãn nở đẩy pít-tông đi ra thì $A > 0$. (S)
+d) Nếu xilanh và pít-tông cách nhiệt, nén khí thì nội năng của khối khí tăng. (Đ)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Đúng.** Độ biến thiên nội năng bằng tổng công và nhiệt lượng mà hệ nhận được.
+**b) Sai.** Nếu nhận nhiệt lượng lớn hơn công thực hiện thì nội năng vẫn tăng.
+**c) Sai.** Khí thực hiện công lên pít-tông nên A \< 0.
+**d) Đúng.** Q = 0, A > 0 nên ΔU > 0.
+
+Câu 3. Một xilanh nằm ngang dẫn nhiệt tốt được chia thành hai ngăn kín bởi một pít-tông có thể dịch chuyển không ma sát như hình vẽ. Mỗi ngăn chứa một lượng khí lí tưởng xác định, hệ ở nhiệt độ phòng. Dùng tay dịch chuyển pít-tông rất chậm về phía ngăn 1 rồi giữ lại.
+Hình: de/hinh/dudoan2027-de33-h3.png
+a) Khối khí ở ngăn 2 không trao đổi nhiệt với môi trường. (S)
+b) Khi thả tay ra, pít-tông đứng yên tại vị trí mới. (S)
+c) Nhiệt độ của khối khí ở mỗi ngăn coi như không đổi. (Đ)
+d) Áp suất khối khí ở ngăn 1 tăng, ở ngăn 2 giảm. (Đ)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** Khí ngăn 2 thực hiện công, ΔU = 0 nên phải nhận nhiệt lượng từ môi trường.
+**b) Sai.** Áp suất hai ngăn khác nhau nên pít-tông dịch chuyển về phía ngăn 2.
+**c) Đúng.** Xilanh dẫn nhiệt tốt và dịch chuyển rất chậm nên khí luôn cân bằng nhiệt với phòng.
+**d) Đúng.** Đẳng nhiệt: ngăn 1 giảm thể tích nên áp suất tăng, ngăn 2 tăng thể tích nên áp suất giảm.
+
+Câu 4. Năm 1820, trong một buổi giảng bài, Hans Christian Oersted nhận thấy kim nam châm đặt gần dây dẫn bị lệch khi có dòng điện chạy qua dây. Trước đó, điện và từ được coi là hai hiện tượng không liên quan. Đến năm 1831, Michael Faraday phát hiện từ trường biến thiên có thể tạo ra dòng điện trong mạch kín.
+a) Trong thí nghiệm của Oersted, kim nam châm lệch do lực tĩnh điện của dây dẫn. (S)
+b) Phát hiện của Faraday là cơ sở của máy phát điện. (Đ)
+c) Thí nghiệm của Oersted chứng tỏ dòng điện sinh ra từ trường. (Đ)
+d) Theo phát hiện của Faraday, một nam châm đứng yên cạnh vòng dây đứng yên cũng tạo ra dòng điện trong vòng dây. (S)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Sai.** Kim nam châm chịu lực từ, dây dẫn không nhiễm điện.
+**b) Đúng.** Máy phát điện hoạt động dựa trên hiện tượng cảm ứng điện từ.
+**c) Đúng.** Kim nam châm bị lệch do từ trường của dòng điện tác dụng lực từ.
+**d) Sai.** Cần có từ thông biến thiên qua vòng dây.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một bình khí helium có dung tích 24,0 lít, áp suất $1,{22.10}^{7}$ Pa ở nhiệt độ 25,0 °C được dùng để bơm bóng bay. Coi helium là khí lí tưởng, dung tích bình không đổi.
+Nếu để bình dưới trời nắng, nhiệt độ khí trong bình tăng đến 55,0 °C thì áp suất khí trong bình là $x{.10}^{7}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,34
+Lời giải: **Tóm tắt:** $p_{1} = 1,22.10^{7}$ Pa ở $t_{1} = 25,0$ °C; $t_{2} = 55,0$ °C; Dung tích bình không đổi.
+**Phân tích:** Bình kín, thể tích không đổi: quá trình đẳng tích.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 25,0 + 273 = 298\ K;\ T_{2} = 55,0 + 273 = 328\ K$$
+**Bước 2.** Quá trình đẳng tích:
+$$\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}$$
+**Bước 3.** Áp suất khí lúc sau:
+$$p_{2} = p_{1}\frac{T_{2}}{T_{1}} = 1,22.10^{7} \cdot \frac{328}{298} \approx 1,34.10^{7}\ Pa$$
+Hình: de/hinh/dudoan2027-de33-h4.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một bình khí helium có dung tích 24,0 lít, áp suất $1,{22.10}^{7}$ Pa ở nhiệt độ 25,0 °C được dùng để bơm bóng bay. Coi helium là khí lí tưởng, dung tích bình không đổi.
+Ở 25,0 °C, mỗi quả bóng sau khi bơm có thể tích 9,5 lít và áp suất $1,{25.10}^{5}$ Pa. Bình khí bơm được nhiều nhất bao nhiêu quả bóng? Coi nhiệt độ không đổi khi bơm.
+Đáp án: 244
+Lời giải: **Tóm tắt:** Bình: $V = 24,0$ lít, $p_{1} = 1,22.10^{7}$ Pa; Mỗi quả bóng: $v = 9,5$ lít, $p = 1,25.10^{5}$ Pa; nhiệt độ không đổi.
+**Phân tích:** Chỉ bơm được khi áp suất trong bình còn lớn hơn hoặc bằng áp suất trong bóng; phần khí ở áp suất $p$ còn lại trong bình không dùng được.
+**Bước 1.** Bảo toàn lượng khí ở nhiệt độ không đổi (N quả bóng, trong bình còn áp suất p):
+$$p_{1}V = pV + Npv$$
+**Bước 2.** Suy ra số quả bóng:
+$$N = \frac{(p_{1} - p)V}{pv}$$
+**Bước 3.** Thay số:
+$$N = \frac{(1,22.10^{7} - 1,25.10^{5}) \cdot 24,0}{1,25.10^{5} \cdot 9,5} \approx 244,0$$
+**Bước 4.** Số quả bóng là số nguyên nên bơm được nhiều nhất $244$ quả.
+Hình: de/hinh/dudoan2027-de33-h5.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một khung dây dẫn phẳng, kín gồm 184 vòng, diện tích mỗi vòng 87,0 cm², đặt trong từ trường đều sao cho cảm ứng từ vuông góc với mặt phẳng khung dây. Trong 0,420 s, độ lớn cảm ứng từ tăng đều từ 0,070 T đến 0,650 T.
+Độ lớn suất điện động cảm ứng trong khung dây là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,21
+Lời giải: **Tóm tắt:** $N = 184$ vòng; $S = 87,0$ cm² $= 87,0.10^{- 4}$ m²; $B$ tăng đều từ $0,070$ T đến $0,650$ T trong $\Delta t = 0,420$ s.
+**Phân tích:** $B$ vuông góc mặt phẳng khung nên $\Phi = NBS$; $B$ biến thiên đều nên suất điện động không đổi.
+**Bước 1.** Độ biến thiên cảm ứng từ:
+$$\Delta B = 0,650 - 0,070 = 0,580\ T$$
+**Bước 2.** Suất điện động cảm ứng (định luật Faraday):
+$$|e_{c}| = N|\frac{\Delta\Phi}{\Delta t}| = NS\frac{\Delta B}{\Delta t}$$
+**Bước 3.** Thay số:
+$$|e_{c}| = 184 \cdot 87,0.10^{- 4} \cdot \frac{0,580}{0,420} \approx 2,21\ V$$
+Hình: de/hinh/dudoan2027-de33-h6.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một khung dây dẫn phẳng, kín gồm 184 vòng, diện tích mỗi vòng 87,0 cm², đặt trong từ trường đều sao cho cảm ứng từ vuông góc với mặt phẳng khung dây. Trong 0,420 s, độ lớn cảm ứng từ tăng đều từ 0,070 T đến 0,650 T.
+Biết điện trở của khung dây là 1,50 Ω. Nhiệt lượng toả ra trên khung dây trong khoảng thời gian trên là bao nhiêu jun (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,37
+Lời giải: **Tóm tắt:** $N = 184$ vòng; $S = 87,0$ cm² $= 87,0.10^{- 4}$ m²; $B$ tăng đều từ $0,070$ T đến $0,650$ T trong $\Delta t = 0,420$ s; $R = 1,50$ Ω.
+**Phân tích:** Suất điện động không đổi trong thời gian $\Delta t$ nên dòng điện cảm ứng không đổi.
+**Bước 1.** Độ biến thiên cảm ứng từ:
+$$\Delta B = 0,650 - 0,070 = 0,580\ T$$
+**Bước 2.** Suất điện động cảm ứng (định luật Faraday):
+$$|e_{c}| = N|\frac{\Delta\Phi}{\Delta t}| = NS\frac{\Delta B}{\Delta t}$$
+**Bước 3.** Thay số:
+$$|e_{c}| = 184 \cdot 87,0.10^{- 4} \cdot \frac{0,580}{0,420} \approx 2,211\ V$$
+**Bước 4.** Cường độ dòng điện cảm ứng:
+$$i = \frac{|e_{c}|}{R} = \frac{2,211}{1,50} \approx 1,474\ A$$
+**Bước 5.** Nhiệt lượng toả ra trên khung:
+$$Q = Ri^{2}\Delta t = 1,50 \cdot 1,474^{2} \cdot 0,420 \approx 1,37\ J$$
+Hình: de/hinh/dudoan2027-de33-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Để xác định tuổi của một mẫu gỗ cổ, người ta so sánh với gỗ mới chặt cùng loại. Trong gỗ mới chặt, mỗi gam carbon có 15,3 phân rã carbon 14 trong một phút. Mẫu gỗ cổ chứa 27,0 g carbon và có số phân rã trong một phút tính cho mỗi gam carbon bằng 0,460 lần so với gỗ mới. Chu kì bán rã của carbon 14 là 5730 năm.
+Trong mỗi phút, mẫu gỗ cổ có bao nhiêu phân rã carbon 14 (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 190
+Lời giải: **Tóm tắt:** Gỗ mới: $15,3$ phân rã/phút cho mỗi gam carbon; Gỗ cổ: $27,0$ g carbon; tỉ số độ phóng xạ $0,460$; $T = 5730$ năm.
+**Phân tích:** Tính độ phóng xạ của mỗi gam rồi nhân với khối lượng carbon.
+**Bước 1.** Số phân rã mỗi phút của 1 g carbon trong gỗ cổ:
+$$H_{1} = 0,460 \cdot 15,3 \approx 7,04\ phân\ rã/phút$$
+**Bước 2.** Số phân rã mỗi phút của cả mẫu 27,0 g:
+$$H = H_{1}m = 0,460 \cdot 15,3 \cdot 27,0 \approx 190\ phân\ rã/phút$$
+Hình: de/hinh/dudoan2027-de33-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Để xác định tuổi của một mẫu gỗ cổ, người ta so sánh với gỗ mới chặt cùng loại. Trong gỗ mới chặt, mỗi gam carbon có 15,3 phân rã carbon 14 trong một phút. Mẫu gỗ cổ chứa 27,0 g carbon và có số phân rã trong một phút tính cho mỗi gam carbon bằng 0,460 lần so với gỗ mới. Chu kì bán rã của carbon 14 là 5730 năm.
+Tuổi của mẫu gỗ cổ là $x{.10}^{3}$ năm. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 6,42
+Lời giải: **Tóm tắt:** Gỗ mới: $15,3$ phân rã/phút cho mỗi gam carbon; Gỗ cổ: $27,0$ g carbon; tỉ số độ phóng xạ $0,460$; $T = 5730$ năm.
+**Phân tích:** Tỉ số độ phóng xạ (tính cho cùng khối lượng carbon) cho biết thời gian từ khi cây chết.
+**Bước 1.** Tỉ số độ phóng xạ của cùng khối lượng carbon:
+$$\frac{H}{H_{0}} = 2^{- t/T} = 0,460$$
+**Bước 2.** Suy ra tuổi của mẫu gỗ:
+$$t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 5730 \cdot \log_{2}\frac{1}{0,460} \approx 6419 \approx 6,42.10^{3}\ năm$$
+Hình: de/hinh/dudoan2027-de33-h7.png

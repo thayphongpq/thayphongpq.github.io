@@ -1,0 +1,290 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 05
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Nhiệt kế thuỷ ngân hoạt động dựa trên
+A. sự sôi của chất lỏng.
+B. sự thay đổi khối lượng theo nhiệt độ.
+*C. sự nở vì nhiệt của chất lỏng.
+D. sự thay đổi điện trở theo nhiệt độ.
+Lời giải: **Kiến thức:** Nhiệt kế dựa trên một tính chất vật lí thay đổi theo nhiệt độ.
+Khi nhiệt độ thay đổi, thể tích thuỷ ngân thay đổi làm chiều dài cột thuỷ ngân trong ống thay đổi. **Chọn C**
+
+Câu 2. Khi nhiệt độ của một vật tăng lên thì
+A. kích thước của các phân tử cấu tạo nên vật tăng.
+*B. động năng trung bình của các phân tử cấu tạo nên vật tăng.
+C. mọi phân tử cấu tạo nên vật có tốc độ như nhau.
+D. khối lượng của các phân tử cấu tạo nên vật tăng.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nhiệt độ càng cao thì chuyển động nhiệt của các phân tử càng nhanh, động năng trung bình của chúng càng lớn. **Chọn B**
+
+Câu 3. Khi nhiệt độ tuyệt đối của một khối khí lí tưởng tăng thì
+A. khối lượng của các phân tử tăng.
+B. mọi phân tử đều có cùng tốc độ lớn hơn.
+C. kích thước của các phân tử tăng.
+*D. trung bình của bình phương tốc độ phân tử tăng.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+$\frac{1}{2}m\overline{v^{2}} = \frac{3}{2}kT$ nên T tăng thì $\overline{v^{2}}$ tăng. Các phân tử vẫn có tốc độ khác nhau. **Chọn D**
+
+Câu 4. Mỗi độ chia trên thang nhiệt độ Kelvin
+A. nhỏ hơn một độ chia trên thang nhiệt độ Celsius.
+B. ứng với một phần trăm nhiệt độ sôi của nước.
+C. lớn hơn một độ chia trên thang nhiệt độ Celsius.
+*D. bằng một độ chia trên thang nhiệt độ Celsius.
+Lời giải: **Kiến thức:** $T$ (K) = $t$ (°C) + 273; độ không tuyệt đối 0 K là nhiệt độ thấp nhất.
+Hai thang nhiệt độ có độ chia bằng nhau, chỉ khác mốc 0: T (K) = t (°C) + 273. **Chọn D**
+
+Câu 5. Phát biểu nào sau đây về sự chuyển thể là đúng?
+A. Khi nóng chảy, chất rắn toả nhiệt lượng ra môi trường.
+*B. Trong khi nóng chảy, nhiệt độ của chất kết tinh không đổi.
+C. Khi ngưng tụ, chất thu nhiệt lượng từ môi trường.
+D. Sự bay hơi chỉ xảy ra ở nhiệt độ sôi.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Nhiệt lượng nhận vào dùng để phá vỡ mạng tinh thể, không làm tăng nhiệt độ. **Chọn B**
+
+Câu 6. Hai bình kín chứa hai khí lí tưởng khác nhau có cùng nhiệt độ. Phân tử của hai khí có cùng
+A. khối lượng.
+B. tốc độ trung bình.
+*C. động năng tịnh tiến trung bình.
+D. động lượng trung bình về độ lớn.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Động năng tịnh tiến trung bình $\frac{3}{2}kT$ chỉ phụ thuộc nhiệt độ. Khối lượng phân tử khác nhau nên tốc độ khác nhau. **Chọn C**
+
+Câu 7. Phát biểu nào sau đây về áp suất của khối khí lí tưởng trong bình kín là đúng?
+*A. Áp suất do các phân tử khí va chạm vào thành bình gây ra.
+B. Áp suất giảm khi nhiệt độ tăng ở thể tích không đổi.
+C. Áp suất bằng không khi khối khí ở trạng thái cân bằng nhiệt.
+D. Áp suất do trọng lượng của các phân tử khí gây ra.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Mỗi va chạm tác dụng một lực nhỏ lên thành bình; vô số va chạm tạo ra áp suất. **Chọn A**
+
+Câu 8. Khí thực có thể coi gần đúng là khí lí tưởng khi khí có
+A. áp suất rất lớn và nhiệt độ rất thấp.
+B. nhiệt độ gần nhiệt độ hoá lỏng.
+*C. áp suất thấp và nhiệt độ không quá thấp.
+D. thể tích rất nhỏ so với kích thước phân tử.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Khi áp suất thấp và nhiệt độ không quá thấp, các phân tử ở xa nhau, có thể bỏ qua kích thước và tương tác giữa chúng. **Chọn C**
+
+Câu 9. Quả bóng bay bơm khí nhẹ được thả lên cao thì phồng to dần rồi có thể bị vỡ. Nguyên nhân chính là do khi lên cao
+A. trọng lượng của bóng tăng.
+B. nhiệt độ khí quyển tăng nhanh.
+*C. áp suất khí quyển giảm.
+D. số phân tử khí trong bóng tăng.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Áp suất khí quyển bên ngoài giảm nên khí trong bóng dãn nở, thể tích bóng tăng. **Chọn C**
+
+Câu 10. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Ở thể khí, các phân tử sắp xếp có trật tự.
+*B. Chất khí không có hình dạng và thể tích xác định.
+C. Ở thể lỏng, các phân tử đứng yên tại chỗ.
+D. Lực tương tác giữa các phân tử mạnh nhất khi chất ở thể khí.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí, các phân tử ở xa nhau, lực tương tác rất yếu nên chuyển động hỗn loạn về mọi phía.
+Vì vậy chất khí luôn chiếm toàn bộ thể tích bình chứa, không có hình dạng và thể tích riêng. **Chọn B**
+
+Câu 11. Vật X tiếp xúc nhiệt với vật Y và năng lượng nhiệt truyền từ X sang Y. Chắc chắn lúc đầu
+A. X chứa nhiều nhiệt lượng hơn Y.
+B. nội năng của X lớn hơn nội năng của Y.
+C. khối lượng của X lớn hơn khối lượng của Y.
+*D. nhiệt độ của X cao hơn nhiệt độ của Y.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Năng lượng nhiệt luôn tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn, không phụ thuộc nội năng hay khối lượng của hai vật. **Chọn D**
+
+Câu 12. Ba vật X, Y, Z được đặt tiếp xúc nhiệt lần lượt từng đôi. Nếu X cân bằng nhiệt với Y và Y cân bằng nhiệt với Z thì
+A. chưa đủ cơ sở để so sánh nhiệt độ của X và Z.
+B. Z truyền nhiệt lượng cho X.
+*C. X cân bằng nhiệt với Z.
+D. X và Z có cùng nội năng.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+X và Y cùng nhiệt độ, Y và Z cùng nhiệt độ nên X và Z có cùng nhiệt độ, tức cân bằng nhiệt với nhau. **Chọn C**
+
+Câu 13. Đun một ấm nước cho đến khi sôi rồi tiếp tục đun. Phát biểu nào sau đây về nước đang sôi là đúng?
+A. Nhiệt độ của nước tăng đều theo thời gian.
+B. Động năng trung bình của các phân tử nước tăng dần.
+C. Nước không nhận thêm nhiệt lượng vì nhiệt độ không đổi.
+*D. Sự hoá hơi xảy ra cả ở trong lòng và trên mặt thoáng của nước.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Khi sôi, sự hoá hơi xảy ra đồng thời trong lòng chất lỏng và trên mặt thoáng, ở nhiệt độ xác định. **Chọn D**
+
+Câu 14. Khi thổi hơi vào quả bóng bay rồi buộc kín, quả bóng căng về mọi phía. Hiện tượng này cho thấy các phân tử khí trong bóng
+*A. va chạm vào vỏ bóng theo mọi hướng.
+B. có kích thước lớn dần theo thời gian.
+C. đứng yên và đẩy vỏ bóng ra.
+D. bám đều vào vỏ bóng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Các phân tử khí chuyển động hỗn loạn, va chạm vào vỏ bóng theo mọi hướng, gây áp suất lên toàn bộ mặt trong của bóng. **Chọn A**
+
+Câu 15. Nồi áp suất giúp thức ăn nhanh chín hơn nồi thường vì khi đun, trong nồi áp suất
+A. nước sôi ở nhiệt độ thấp hơn.
+*B. nước sôi ở nhiệt độ cao hơn.
+C. nước không thể hoá hơi.
+D. nhiệt dung riêng của nước giảm.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Áp suất trong nồi lớn hơn áp suất khí quyển nên nhiệt độ sôi của nước cao hơn, thức ăn chín nhanh hơn. **Chọn B**
+
+Câu 16. Một khối khí lí tưởng xác định được làm nóng ở thể tích không đổi. Phát biểu nào sau đây là đúng?
+A. Áp suất của khối khí giảm.
+B. Nội năng của khối khí không đổi vì không có công.
+C. Mật độ phân tử tăng.
+*D. Nội năng của khối khí tăng đúng bằng nhiệt lượng nhận được.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Thể tích không đổi nên khối khí không trao đổi công: $A = 0$.
+Theo định luật I: $\Delta U = A + Q = Q > 0$. Áp suất tăng, mật độ phân tử không đổi. **Chọn D**
+
+Câu 17. Hai khối nước đá có khối lượng khác nhau đều đang ở 0 °C. Để làm nóng chảy hoàn toàn, khối có khối lượng lớn hơn cần
+*A. nhiều nhiệt lượng hơn, nhiệt nóng chảy riêng như nhau.
+B. nhiệt lượng như nhau, nhiệt nóng chảy riêng như nhau.
+C. ít nhiệt lượng hơn, nhiệt nóng chảy riêng nhỏ hơn.
+D. nhiệt lượng như nhau, nhiệt nóng chảy riêng nhỏ hơn.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+λ là đặc trưng của chất nên như nhau; $Q = \lambda m$ nên khối lượng lớn hơn cần nhiệt lượng lớn hơn. **Chọn A**
+
+Câu 18. Một căn phòng thông với bên ngoài được sưởi ấm (áp suất không khí trong phòng không đổi). Khi nhiệt độ trong phòng tăng, số phân tử không khí trong phòng
+*A. giảm vì một phần không khí thoát ra ngoài.
+B. tăng vì các phân tử chuyển động nhanh hơn.
+C. không đổi vì thể tích phòng không đổi.
+D. không đổi vì áp suất không đổi.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+p, V không đổi, từ pV = nRT suy ra T tăng thì n giảm: một phần không khí thoát ra ngoài. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Đun hai cốc nước giống nhau bằng hai bếp giống nhau. Cốc X chứa lượng nước ít hơn cốc Y. Ban đầu nước trong hai cốc có cùng nhiệt độ. Bỏ qua nhiệt lượng hao phí và sự bay hơi trước khi sôi.
+a) Trong khi nước đang sôi, động năng trung bình của các phân tử nước tăng dần. (S)
+b) Trong cùng thời gian đun, nước trong hai cốc nhận nhiệt lượng bằng nhau. (Đ)
+c) Nhiệt độ sôi của nước trong cốc Y cao hơn trong cốc X. (S)
+d) Khi cùng đang sôi, trong cùng thời gian, khối lượng nước hoá hơi ở hai cốc bằng nhau. (Đ)
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+**a) Sai.** Nhiệt độ không đổi nên động năng trung bình của các phân tử không đổi.
+**b) Đúng.** Hai bếp giống nhau nên cung cấp nhiệt lượng như nhau trong cùng thời gian.
+**c) Sai.** Nhiệt độ sôi phụ thuộc áp suất, không phụ thuộc lượng nước.
+**d) Đúng.** Nhiệt lượng nhận như nhau, m = Q/L nên lượng nước hoá hơi như nhau.
+
+Câu 2. Một xilanh kín có pít-tông dịch chuyển không ma sát, chứa một khối khí lí tưởng ở nhiệt độ phòng. Từ cùng trạng thái ban đầu, khối khí được cho dãn nở đến cùng một thể tích theo hai cách:
+Cách 1: Dãn nở rất chậm, nhiệt độ của khí luôn bằng nhiệt độ phòng.
+Cách 2: Dãn nở rất nhanh, coi khí không trao đổi nhiệt với bên ngoài.
+Hình: de/hinh/dudoan2027-de05-h1.png
+a) Ở cách 2, khối khí nhận công từ bên ngoài. (S)
+b) Ở cách 2, nhiệt độ của khối khí giảm. (Đ)
+c) Ở cách 1, khối khí nhận nhiệt lượng từ bên ngoài. (Đ)
+d) Ngay khi vừa dãn nở xong, áp suất khí ở cách 2 nhỏ hơn ở cách 1. (Đ)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Sai.** Khí dãn nở nên thực hiện công lên bên ngoài.
+**b) Đúng.** Q = 0, khí thực hiện công nên nội năng giảm.
+**c) Đúng.** ΔU = 0, khí thực hiện công nên phải nhận nhiệt lượng.
+**d) Đúng.** Cùng lượng khí, cùng thể tích nhưng nhiệt độ ở cách 2 thấp hơn.
+
+Câu 3. Năm 1662, Robert Boyle công bố kết quả nghiên cứu về tính đàn hồi của không khí. Ông dùng ống hình chữ U có một nhánh kín chứa không khí, đổ dần thuỷ ngân vào nhánh hở và đo thể tích không khí ở nhánh kín ứng với các áp suất khác nhau. Ông thấy khi áp suất tăng bao nhiêu lần thì thể tích giảm bấy nhiêu lần.
+a) Kết quả của Boyle chỉ đúng khi nhiệt độ của khối khí không đổi. (Đ)
+b) Khi bị nén, các phân tử không khí có kích thước nhỏ lại. (S)
+c) Theo mô hình động học phân tử, áp suất tăng là do mật độ phân tử tăng. (Đ)
+d) Kết quả của Boyle cho thấy áp suất tỉ lệ thuận với thể tích của khối khí. (S)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Đúng.** Định luật Boyle áp dụng cho khối khí xác định ở nhiệt độ không đổi.
+**b) Sai.** Khoảng cách trung bình giữa các phân tử giảm, kích thước phân tử không đổi.
+**c) Đúng.** Thể tích giảm nên mật độ phân tử tăng, số va chạm lên thành bình tăng.
+**d) Sai.** Áp suất tỉ lệ nghịch với thể tích.
+
+Câu 4. Nhóm học sinh muốn kiểm tra ý kiến: Nhiệt hoá hơi riêng của nước phụ thuộc vào khối lượng nước đem đun. Nhóm dùng dây nung công suất $P$ đun sôi nước trong cốc đặt trên cân như hình vẽ. Khi nước đã sôi, đo khối lượng nước hoá hơi $m$ trong thời gian $\Delta t$ rồi tính nhiệt hoá hơi riêng. Lặp lại thí nghiệm với các lượng nước ban đầu khác nhau, giữ nguyên $P$ và $\Delta t$.
+Kết quả cho thấy giá trị nhiệt hoá hơi riêng tính được gần như không đổi.
+Hình: de/hinh/dudoan2027-de05-h2.png
+a) Trong khi nước sôi, nhiệt độ của nước tăng nên số chỉ nhiệt kế tăng. (S)
+b) Nếu bỏ qua hao phí thì nhiệt hoá hơi riêng tính theo công thức $L = \frac{m}{P\Delta t}$. (S)
+c) Hao phí nhiệt lượng ra môi trường làm giá trị tính được lớn hơn giá trị thực. (Đ)
+d) Độ giảm số chỉ của cân cho biết khối lượng nước đã hoá hơi. (Đ)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Sai.** Khi sôi ở áp suất không đổi, nhiệt độ của nước không đổi.
+**b) Sai.** L = Q/m = PΔt/m.
+**c) Đúng.** Điện năng PΔt lớn hơn nhiệt lượng thực dùng để hoá hơi nên L = PΔt/m lớn hơn giá trị thực.
+**d) Đúng.** Hơi nước thoát ra khỏi cốc nên khối lượng còn lại trên cân giảm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một khối khí lí tưởng được giữ trong xilanh có pít-tông dịch chuyển không ma sát. Ban đầu khối khí có thể tích 1,90 lít. Đun nóng chậm để khối khí dãn nở ở áp suất không đổi $1,{16.10}^{5}$ Pa đến thể tích 2,94 lít. Trong quá trình này khối khí nhận nhiệt lượng 436 J.
+Độ lớn công mà khối khí thực hiện là bao nhiêu jun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de05-h1.png
+Đáp án: 121
+Lời giải: **Tóm tắt:** $V_{1} = 1,90$ lít; $V_{2} = 2,94$ lít; $p = 1,16.10^{5}$ Pa (không đổi); Khí nhận nhiệt lượng $Q = 436$ J.
+**Phân tích:** Quá trình đẳng áp: công có độ lớn bằng áp suất nhân độ biến thiên thể tích.
+**Bước 1.** Độ tăng thể tích của khối khí:
+$$\Delta V = V_{2} - V_{1} = (2,94 - 1,90).10^{- 3} = 1,04.10^{- 3}\ m³$$
+**Bước 2.** Độ lớn công khối khí thực hiện (diện tích dưới đồ thị p--V):
+$$A\prime = p\Delta V = 1,16.10^{5} \cdot 1,04.10^{- 3} \approx 121\ J$$
+Hình: de/hinh/dudoan2027-de05-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một khối khí lí tưởng được giữ trong xilanh có pít-tông dịch chuyển không ma sát. Ban đầu khối khí có thể tích 1,90 lít. Đun nóng chậm để khối khí dãn nở ở áp suất không đổi $1,{16.10}^{5}$ Pa đến thể tích 2,94 lít. Trong quá trình này khối khí nhận nhiệt lượng 436 J.
+Độ tăng nội năng của khối khí là bao nhiêu jun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de05-h1.png
+Đáp án: 315
+Lời giải: **Tóm tắt:** $V_{1} = 1,90$ lít; $V_{2} = 2,94$ lít; $p = 1,16.10^{5}$ Pa (không đổi); Khí nhận nhiệt lượng $Q = 436$ J.
+**Phân tích:** Áp dụng định luật I: $\Delta U = A + Q$. Khí thực hiện công nên $A = - A\prime < 0$.
+**Bước 1.** Độ tăng thể tích của khối khí:
+$$\Delta V = V_{2} - V_{1} = (2,94 - 1,90).10^{- 3} = 1,04.10^{- 3}\ m³$$
+**Bước 2.** Độ lớn công khối khí thực hiện (diện tích dưới đồ thị p--V):
+$$A\prime = p\Delta V = 1,16.10^{5} \cdot 1,04.10^{- 3} \approx 120,6\ J$$
+**Bước 3.** Khí thực hiện công nên theo quy ước dấu:
+$$A = - A\prime \approx - 120,6\ J$$
+**Bước 4.** Độ tăng nội năng của khối khí:
+$$\Delta U = Q + A = 436 - 120,6 \approx 315\ J$$
+Hình: de/hinh/dudoan2027-de05-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một ống thuỷ tinh tiết diện đều, một đầu kín, chứa một cột không khí được ngăn với bên ngoài bởi cột thuỷ ngân dài 12,5 cm. Khi ống nằm ngang (vị trí 1), cột không khí dài 30,0 cm. Áp suất khí quyển là 76,0 cmHg, nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Khi ống thẳng đứng, miệng ống hướng lên trên (vị trí 2), cột không khí dài bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de05-h4.png
+Đáp án: 25,8
+Lời giải: **Tóm tắt:** Cột thuỷ ngân: $h = 12,5$ cm; cột khí nằm ngang: $\ell_{1} = 30,0$ cm; $p_{0} = 76,0$ cmHg; nhiệt độ không đổi.
+**Phân tích:** Tìm áp suất khí ở mỗi vị trí từ sự cân bằng của cột thuỷ ngân, rồi dùng định luật Boyle.
+**Bước 1.** Vị trí 1 (ống nằm ngang): khí cân bằng với khí quyển.
+$$p_{1} = p_{0} = 76,0\ cmHg$$
+**Bước 2.** Vị trí 2 (miệng hướng lên): khí đỡ thêm cột thuỷ ngân.
+$$p_{2} = p_{0} + h = 76,0 + 12,5 = 88,5\ cmHg$$
+**Bước 3.** Nhiệt độ không đổi, tiết diện ống đều nên:
+$$p_{1}\ell_{1} = p_{2}\ell_{2}$$
+**Bước 4.** Chiều dài cột không khí:
+$$\ell_{2} = \frac{p_{0}\ell_{1}}{p_{2}} = \frac{76,0 \cdot 30,0}{88,5} \approx 25,8\ cm$$
+Hình: de/hinh/dudoan2027-de05-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một ống thuỷ tinh tiết diện đều, một đầu kín, chứa một cột không khí được ngăn với bên ngoài bởi cột thuỷ ngân dài 12,5 cm. Khi ống nằm ngang (vị trí 1), cột không khí dài 30,0 cm. Áp suất khí quyển là 76,0 cmHg, nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Khi ống thẳng đứng, miệng ống hướng xuống dưới (vị trí 3), cột không khí dài bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de05-h4.png
+Đáp án: 35,9
+Lời giải: **Tóm tắt:** Cột thuỷ ngân: $h = 12,5$ cm; cột khí nằm ngang: $\ell_{1} = 30,0$ cm; $p_{0} = 76,0$ cmHg; nhiệt độ không đổi.
+**Phân tích:** Tìm áp suất khí ở mỗi vị trí từ sự cân bằng của cột thuỷ ngân, rồi dùng định luật Boyle.
+**Bước 1.** Vị trí 1 (ống nằm ngang): khí cân bằng với khí quyển.
+$$p_{1} = p_{0} = 76,0\ cmHg$$
+**Bước 2.** Vị trí 3 (miệng hướng xuống): khí quyển đỡ cả cột thuỷ ngân và áp suất khí trong ống.
+$$p_{3} = p_{0} - h = 76,0 - 12,5 = 63,5\ cmHg$$
+**Bước 3.** Nhiệt độ không đổi, tiết diện ống đều nên:
+$$p_{1}\ell_{1} = p_{3}\ell_{3}$$
+**Bước 4.** Chiều dài cột không khí:
+$$\ell_{3} = \frac{p_{0}\ell_{1}}{p_{3}} = \frac{76,0 \cdot 30,0}{63,5} \approx 35,9\ cm$$
+Hình: de/hinh/dudoan2027-de05-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một thợ lặn mang bình khí nén có dung tích 10,5 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $2,{70.10}^{5}$ Pa, không khí trong bình có áp suất $1,{90.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 23,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong bình khi bắt đầu làm việc là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,35
+Lời giải: **Tóm tắt:** Bình: $V = 10,5$ lít $= 10,5.10^{- 3}$ m³; $p_{1} = 1,90.10^{7}$ Pa; Nhiệt độ $23,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 2,70.10^{5}$ Pa.
+**Phân tích:** Áp dụng phương trình trạng thái $pV = nRT$ để tìm số mol, rồi đổi sang khối lượng.
+**Bước 1.** Nhiệt độ tuyệt đối của không khí trong bình:
+$$T = 23,0 + 273 = 296\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol không khí trong bình:
+$$n = \frac{p_{1}V}{RT} = \frac{1,90.10^{7} \cdot 10,5.10^{- 3}}{8,31 \cdot 296} \approx 81,11\ mol$$
+**Bước 3.** Khối lượng không khí trong bình:
+$$m = nM = 81,11 \cdot 29,0.10^{- 3} \approx 2,35\ kg$$
+Hình: de/hinh/dudoan2027-de05-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một thợ lặn mang bình khí nén có dung tích 10,5 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $2,{70.10}^{5}$ Pa, không khí trong bình có áp suất $1,{90.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 23,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Mỗi phút thợ lặn hít vào 21,0 lít không khí ở áp suất $2,{70.10}^{5}$ Pa. Để an toàn, thợ lặn phải bắt đầu nổi lên khi áp suất khí trong bình giảm còn $5,{00.10}^{6}$ Pa. Thời gian làm việc tối đa là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 25,9
+Lời giải: **Tóm tắt:** Bình: $V = 10,5$ lít $= 10,5.10^{- 3}$ m³; $p_{1} = 1,90.10^{7}$ Pa; Nhiệt độ $23,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 2,70.10^{5}$ Pa; Mỗi phút hít $21,0$ lít ở áp suất $p$; dừng khi $p_{2} = 5,00.10^{6}$ Pa.
+**Phân tích:** Nhiệt độ không đổi nên số mol khí tỉ lệ với tích $pV$: lượng khí đã dùng ứng với phần áp suất giảm $(p_{1} - p_{2})$ của bình.
+**Bước 1.** Độ giảm áp suất cho phép của khí trong bình:
+$$p_{1} - p_{2} = 1,90.10^{7} - 5,00.10^{6} = 1,400.10^{7}\ Pa$$
+**Bước 2.** Gọi $V\prime$ là thể tích lượng khí đã dùng ở áp suất $p$ của nước. Nhiệt độ không đổi nên:
+$$(p_{1} - p_{2})V = pV\prime$$
+**Bước 3.** Thể tích khí đã dùng:
+$$V\prime = \frac{(p_{1} - p_{2})V}{p} = \frac{1,400.10^{7} \cdot 10,5}{2,70.10^{5}} \approx 544,4\ lít$$
+**Bước 4.** Thời gian làm việc tối đa:
+$$t = \frac{V\prime}{21,0} = \frac{544,4}{21,0} \approx 25,9\ phút$$
+Hình: de/hinh/dudoan2027-de05-h8.png

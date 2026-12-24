@@ -1,0 +1,288 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 08
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Tốc độ bay hơi của một chất lỏng không phụ thuộc vào
+A. diện tích mặt thoáng của chất lỏng.
+B. bản chất của chất lỏng.
+C. nhiệt độ của chất lỏng.
+*D. khối lượng của toàn bộ chất lỏng.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi chỉ xảy ra ở mặt thoáng nên tốc độ bay hơi phụ thuộc nhiệt độ, diện tích mặt thoáng, gió, bản chất chất lỏng, không phụ thuộc tổng khối lượng. **Chọn D**
+
+Câu 2. Một khối chất có hình dạng và thể tích xác định thì khối chất đó đang ở
+A. thể khí.
+B. thể rắn hoặc thể khí.
+C. thể lỏng hoặc thể khí.
+*D. thể rắn.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Chất khí không có hình dạng và thể tích xác định; chất lỏng có thể tích xác định nhưng không có hình dạng xác định.
+Chỉ chất rắn có cả hình dạng và thể tích xác định. **Chọn D**
+
+Câu 3. Khó nén chất lỏng hơn nhiều so với chất khí vì ở chất lỏng, các phân tử
+A. đứng yên nên không thể lại gần nhau.
+B. có khối lượng lớn hơn ở chất khí.
+*C. ở gần nhau hơn nên đẩy nhau mạnh khi bị nén.
+D. ở xa nhau hơn nên khó lại gần nhau.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể lỏng các phân tử đã ở gần nhau, khi nén khoảng cách giảm thì lực đẩy giữa chúng rất mạnh. **Chọn C**
+
+Câu 4. Không nên phơi bình ga mini hoặc bình xịt dưới trời nắng gắt vì khi nhiệt độ tăng, khí trong bình có
+A. khối lượng tăng, làm vỡ bình.
+B. áp suất giảm, làm bình bị móp.
+C. số phân tử tăng, làm nổ bình.
+*D. áp suất tăng, có thể làm nổ bình.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Bình kín có thể tích gần như không đổi nên nhiệt độ tăng làm áp suất tăng, có thể vượt giới hạn chịu đựng của vỏ bình. **Chọn D**
+
+Câu 5. Khi trời rất lạnh, thở vào mặt kính cửa sổ thì mặt kính bị mờ đi vì
+*A. hơi nước trong hơi thở ngưng tụ trên mặt kính.
+B. không khí trong phòng bị đông đặc.
+C. hơi thở làm mặt kính bay hơi.
+D. hơi nước trong hơi thở thăng hoa trên mặt kính.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước trong hơi thở gặp mặt kính lạnh ngưng tụ thành các giọt nước nhỏ làm kính mờ. **Chọn A**
+
+Câu 6. Xét một khối khí lí tưởng xác định. Đại lượng nào sau đây luôn không đổi trong mọi quá trình biến đổi trạng thái?
+A. $\frac{V}{T}$.
+B. $pV$.
+*C. $\frac{pV}{T}$.
+D. $pVT$.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Với lượng khí xác định, $\frac{pV}{T} = nR$ không đổi trong mọi quá trình. **Chọn C**
+
+Câu 7. Người ra nhiều mồ hôi khi vận động mạnh. Mồ hôi giúp cơ thể hạ nhiệt vì khi bay hơi, mồ hôi
+A. ngăn cơ thể nhận nhiệt lượng từ mặt trời.
+*B. nhận nhiệt lượng từ cơ thể.
+C. toả nhiệt lượng cho cơ thể.
+D. có nhiệt độ bằng 0 °C.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi là quá trình thu nhiệt lượng.
+Mồ hôi bay hơi thu nhiệt lượng $Q = Lm$ từ da nên cơ thể mát đi. **Chọn B**
+
+Câu 8. Trong quá trình nước ở 100 °C hoá hơi hoàn toàn thành hơi nước ở 100 °C, đại lượng nào sau đây tăng?
+A. Lực liên kết giữa các phân tử.
+B. Nhiệt độ của khối nước.
+C. Khối lượng của mỗi phân tử.
+*D. Thế năng tương tác giữa các phân tử.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nhiệt lượng cung cấp dùng để phá vỡ liên kết, làm các phân tử ra xa nhau, thế năng tương tác tăng; nhiệt độ và động năng trung bình của phân tử không đổi. **Chọn D**
+
+Câu 9. Lò xo khí (xilanh kín chứa khí) được dùng để đỡ cốp xe ô tô. Khi đóng cốp từ từ, pít-tông đi vào làm khí trong xilanh
+A. có số phân tử tăng và áp suất tăng.
+*B. có thể tích giảm và áp suất tăng.
+C. có thể tích tăng và áp suất tăng.
+D. có thể tích giảm và áp suất giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Pít-tông đi vào làm thể tích khí giảm; nhiệt độ gần như không đổi nên áp suất tăng. **Chọn B**
+
+Câu 10. Khinh khí cầu bay lên được khi đốt nóng không khí bên trong vì không khí nóng trong khí cầu có
+*A. khối lượng riêng nhỏ hơn không khí bên ngoài.
+B. khối lượng riêng lớn hơn không khí bên ngoài.
+C. khối lượng mỗi phân tử nhỏ hơn bên ngoài.
+D. lực hút giữa các phân tử rất mạnh.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất trong và ngoài xấp xỉ nhau, nhiệt độ bên trong cao hơn nên khối lượng riêng nhỏ hơn, lực đẩy của không khí thắng trọng lượng. **Chọn A**
+
+Câu 11. Hai bình có cùng thể tích, chứa hai khí lí tưởng ở cùng nhiệt độ. Bình 1 chứa số mol khí nhiều hơn bình 2. So với bình 2, áp suất khí ở bình 1
+A. bằng nhau.
+*B. lớn hơn.
+C. nhỏ hơn.
+D. lớn hơn hay nhỏ hơn tuỳ loại khí.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+$p = \frac{nRT}{V}$: cùng V, T thì áp suất tỉ lệ thuận với số mol, không phụ thuộc loại khí. **Chọn B**
+
+Câu 12. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Cùng khối lượng và nhiệt lượng nhận được, chất có nhiệt dung riêng lớn hơn nóng lên nhiều hơn.
+B. Nhiệt dung riêng và nhiệt nóng chảy riêng có cùng đơn vị.
+*C. Nhiệt lượng làm hoá hơi hoàn toàn chất lỏng ở nhiệt độ sôi tỉ lệ thuận với khối lượng của nó.
+D. Nhiệt hoá hơi riêng của nước tăng khi khối lượng nước tăng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt lượng làm hoá hơi hoàn toàn chất lỏng ở nhiệt độ sôi: $Q = Lm$.
+$L$ là đặc trưng của chất (không phụ thuộc khối lượng) nên $Q$ tỉ lệ thuận với $m$. **Chọn C**
+
+Câu 13. Với một khối khí lí tưởng xác định, định luật Boyle mô tả mối liên hệ giữa
+A. áp suất và khối lượng khi thể tích không đổi.
+B. áp suất và nhiệt độ tuyệt đối khi thể tích không đổi.
+*C. áp suất và thể tích khi nhiệt độ không đổi.
+D. thể tích và khối lượng riêng khi áp suất không đổi.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Định luật Boyle: pV = hằng số khi T không đổi. Định luật Charles: V/T = hằng số khi p không đổi. **Chọn C**
+
+Câu 14. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+A. Sau mỗi va chạm vào thành bình, phân tử chuyển động chậm dần.
+*B. Va chạm của phân tử với thành bình là va chạm đàn hồi.
+C. Mọi phân tử có cùng tốc độ.
+D. Trong khoảng thời gian giữa hai va chạm, tốc độ của phân tử tăng dần.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Đây là giả thiết của mô hình khí lí tưởng nên năng lượng của khối khí không giảm do va chạm. **Chọn B**
+
+Câu 15. Trên hệ toạ độ (V, T) với T là nhiệt độ tuyệt đối, đường biểu diễn quá trình đẳng áp của một khối khí lí tưởng xác định là đoạn thẳng
+*A. có đường kéo dài đi qua gốc toạ độ.
+B. có đường kéo dài không đi qua gốc toạ độ.
+C. song song với trục nhiệt độ.
+D. dốc xuống khi nhiệt độ tăng.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+V tỉ lệ thuận với T nên đường biểu diễn nằm trên đường thẳng đi qua gốc toạ độ. **Chọn A**
+
+Câu 16. Một khối khí lí tưởng trong xilanh có pít-tông tự do được nung nóng ở áp suất không đổi. Phát biểu nào sau đây là đúng?
+*A. Khối khí nhận nhiệt lượng và thực hiện công.
+B. Khối khí nhận nhiệt lượng và nhận công.
+C. Khối khí không trao đổi công với bên ngoài.
+D. Nội năng của khối khí không đổi.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Áp suất không đổi: nhiệt độ tăng thì khí dãn nở, thực hiện công; nhiệt độ giảm thì thể tích giảm, khí nhận công. **Chọn A**
+
+Câu 17. Một quả bóng cao su rơi xuống sàn, nảy lên thấp dần rồi dừng lại. Sau một thời gian nảy, bóng và sàn nóng lên một chút. Trong quá trình này
+A. nội năng của bóng chuyển hoá dần thành cơ năng.
+B. năng lượng của bóng tự mất đi.
+C. nhiệt lượng của bóng chuyển hoá thành thế năng.
+*D. cơ năng của bóng chuyển hoá dần thành nội năng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Ở mỗi lần va chạm, một phần cơ năng chuyển hoá thành nội năng của bóng và sàn; năng lượng toàn phần được bảo toàn. **Chọn D**
+
+Câu 18. Hai vật X và Y làm từ cùng một chất, khối lượng của X lớn hơn của Y. Hai vật nhận nhiệt lượng bằng nhau và không chuyển thể. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ cuối của X chắc chắn thấp hơn của Y.
+*B. Độ tăng nhiệt độ của X nhỏ hơn của Y.
+C. Nhiệt dung riêng của X lớn hơn của Y.
+D. Độ tăng nhiệt độ của hai vật bằng nhau.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+$\Delta T = \frac{Q}{mc}$; cùng Q và c, vật có khối lượng lớn hơn có độ tăng nhiệt độ nhỏ hơn. Không biết nhiệt độ ban đầu nên không so sánh được nhiệt độ cuối. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để tìm hiểu chuyển động của các phân tử không khí, một học sinh cho một ít khói vào hộp kín trong suốt, chiếu sáng từ bên cạnh rồi quan sát bằng kính hiển vi. Học sinh thấy các chấm sáng nhỏ chuyển động hỗn loạn, không ngừng và đổi hướng liên tục.
+a) Hạt khói càng lớn thì chuyển động hỗn loạn càng rõ. (S)
+b) Hạt khói chuyển động hỗn loạn do bị các phân tử không khí va chạm từ nhiều phía. (Đ)
+c) Các chấm sáng quan sát được là các hạt khói tán xạ ánh sáng. (Đ)
+d) Các hạt khói chuyển động được là do chúng mang điện tích cùng dấu. (S)
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+**a) Sai.** Hạt càng nhỏ, tác dụng của va chạm không cân bằng càng rõ nên chuyển động càng rõ.
+**b) Đúng.** Các va chạm không cân bằng làm hạt khói đổi hướng liên tục.
+**c) Đúng.** Hạt khói đủ lớn để quan sát được, còn phân tử không khí thì không.
+**d) Sai.** Nguyên nhân là va chạm với các phân tử không khí, không phải lực điện.
+
+Câu 2. Một khối khí được giữ trong xilanh có pít-tông. Gọi $A$ là công khối khí nhận được, $Q$ là nhiệt lượng khối khí nhận được, $\Delta U$ là độ biến thiên nội năng của khối khí. Xét các quá trình khác nhau của khối khí này.
+Hình: de/hinh/dudoan2027-de08-h1.png
+a) Nếu pít-tông được giữ cố định và khối khí nhận nhiệt lượng thì $\Delta U = 0$. (S)
+b) Khi khối khí toả nhiệt lượng ra môi trường thì $Q < 0$. (Đ)
+c) Nếu xilanh và pít-tông cách nhiệt, nén khí thì nội năng của khối khí tăng. (Đ)
+d) Khối khí không thể tăng nội năng nếu đang thực hiện công. (S)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Sai.** Pít-tông cố định nên A = 0, ΔU = Q > 0.
+**b) Đúng.** Theo quy ước, vật truyền nhiệt lượng cho vật khác thì Q \< 0.
+**c) Đúng.** Q = 0, A > 0 nên ΔU > 0.
+**d) Sai.** Nếu nhận nhiệt lượng lớn hơn công thực hiện thì nội năng vẫn tăng.
+
+Câu 3. Trước đây, người ta cho rằng nhiệt là một chất lỏng không nhìn thấy, gọi là "chất nhiệt", truyền từ vật nóng sang vật lạnh. Cuối thế kỉ XVIII, khi quan sát việc khoan nòng súng đại bác, Benjamin Thompson nhận thấy nòng súng và phoi kim loại nóng lên không ngừng chừng nào còn khoan. Sau này, thí nghiệm của Joule cho thấy có thể làm nóng nước bằng cách dùng vật rơi làm quay các cánh khuấy trong nước.
+a) Khi khoan, nòng súng nóng lên do lấy nhiệt lượng từ không khí lạnh xung quanh. (S)
+b) Trong thí nghiệm của Joule, nước nóng lên do nhận công từ cánh khuấy. (Đ)
+c) Ngày nay, nhiệt lượng được hiểu là một chất lỏng có trong mọi vật. (S)
+d) Quan sát của Thompson không phù hợp với giả thuyết "chất nhiệt". (Đ)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Sai.** Nòng súng nóng lên do nhận công của lực ma sát; năng lượng nhiệt không tự truyền từ vật lạnh sang vật nóng.
+**b) Đúng.** Vật rơi làm quay cánh khuấy, cánh khuấy thực hiện công lên nước, nội năng của nước tăng.
+**c) Sai.** Nhiệt lượng là phần năng lượng truyền từ vật này sang vật khác do chênh lệch nhiệt độ.
+**d) Đúng.** Nếu nhiệt là một chất có sẵn trong kim loại thì lượng chất này phải hữu hạn, không thể toả ra không ngừng.
+
+Câu 4. Một quả bóng thám không bơm khí helium được thả từ mặt đất. Khi bay lên cao, áp suất khí quyển giảm dần, bóng phồng to dần rồi vỡ. Coi khí trong bóng là khí lí tưởng, bóng không bị rò khí và áp suất khí trong bóng luôn xấp xỉ áp suất khí quyển bên ngoài.
+a) Bóng phồng to do áp suất khí quyển bên ngoài giảm. (Đ)
+b) Ở cùng nhiệt độ, các phân tử helium có động năng trung bình nhỏ hơn các phân tử không khí vì nhẹ hơn. (S)
+c) Nếu nhiệt độ khí trong bóng giảm khi lên cao thì động năng trung bình của các phân tử helium tăng. (S)
+d) Khi bóng bay lên, mật độ phân tử khí trong bóng giảm. (Đ)
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+**a) Đúng.** Áp suất bên ngoài giảm nên khí trong bóng dãn nở.
+**b) Sai.** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau.
+**c) Sai.** Động năng trung bình tỉ lệ thuận với nhiệt độ tuyệt đối nên giảm.
+**d) Đúng.** Thể tích bóng tăng, số phân tử không đổi.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một lò điện công suất 20,0 kW dùng để nấu chảy 64,0 kg nhôm có nhiệt độ ban đầu 33,0 °C. Biết 71% điện năng tiêu thụ được dùng để làm nóng và nóng chảy nhôm. Nhôm có nhiệt độ nóng chảy 660 °C, nhiệt dung riêng 880 J/(kg.K), nhiệt nóng chảy riêng $3,{97.10}^{5}$ J/kg.
+Nhiệt lượng cần để làm nóng khối nhôm đến nhiệt độ nóng chảy là bao nhiêu megajun (MJ) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 35,3
+Lời giải: **Tóm tắt:** $P = 20,0$ kW; hiệu suất $H = 71\%$; $m = 64,0$ kg nhôm ở $33,0$ °C; $t_{nc} = 660$ °C; $c = 880$ J/(kg.K); $\lambda = 3,97.10^{5}$ J/kg.
+**Phân tích:** Chỉ tính giai đoạn nhôm nóng lên, chưa nóng chảy.
+**Bước 1.** Độ tăng nhiệt độ:
+$$\Delta t = 660 - 33,0 = 627,0\ {^\circ}C$$
+**Bước 2.** Làm nóng nhôm đến nhiệt độ nóng chảy:
+$$Q_{1} = mc\Delta t = 64,0 \cdot 880 \cdot (660 - 33,0) \approx 3,531.10^{7}\ J$$
+**Bước 3.** Đổi ra megajun:
+$$Q_{1} \approx 35,3\ MJ$$
+Hình: de/hinh/dudoan2027-de08-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một lò điện công suất 20,0 kW dùng để nấu chảy 64,0 kg nhôm có nhiệt độ ban đầu 33,0 °C. Biết 71% điện năng tiêu thụ được dùng để làm nóng và nóng chảy nhôm. Nhôm có nhiệt độ nóng chảy 660 °C, nhiệt dung riêng 880 J/(kg.K), nhiệt nóng chảy riêng $3,{97.10}^{5}$ J/kg.
+Thời gian để nấu chảy hoàn toàn khối nhôm là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 71,3
+Lời giải: **Tóm tắt:** $P = 20,0$ kW; hiệu suất $H = 71\%$; $m = 64,0$ kg nhôm ở $33,0$ °C; $t_{nc} = 660$ °C; $c = 880$ J/(kg.K); $\lambda = 3,97.10^{5}$ J/kg.
+**Phân tích:** Tổng nhiệt lượng gồm hai phần: làm nóng đến nhiệt độ nóng chảy và làm nóng chảy hoàn toàn.
+**Bước 1.** Làm nóng nhôm đến nhiệt độ nóng chảy:
+$$Q_{1} = mc\Delta t = 64,0 \cdot 880 \cdot (660 - 33,0) \approx 3,531.10^{7}\ J$$
+**Bước 2.** Làm nóng chảy hoàn toàn nhôm:
+$$Q_{2} = \lambda m = 3,97.10^{5} \cdot 64,0 \approx 2,541.10^{7}\ J$$
+**Bước 3.** Tổng nhiệt lượng:
+$$Q = Q_{1} + Q_{2} \approx 6,072.10^{7}\ J$$
+**Bước 4.** Công suất có ích của lò:
+$$P_{i} = HP = 0,71 \cdot 20,0.10^{3} = 14200\ W$$
+**Bước 5.** Thời gian nấu chảy:
+$$\tau = \frac{Q}{HP} = \frac{6,072.10^{7}}{14200} \approx 4276\ s \approx 71,3\ phút$$
+Hình: de/hinh/dudoan2027-de08-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Trong máy pha cà phê, người ta sục hơi nước ở 100 °C vào 0,50 kg sữa ở nhiệt độ 23,0 °C để làm nóng sữa. Hơi nước ngưng tụ hoàn toàn trong sữa. Nhiệt dung riêng của sữa là 3900 J/(kg.K), của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg. Bỏ qua hao phí nhiệt lượng.
+Nếu có 16,0 g hơi nước ngưng tụ trong sữa thì nhiệt độ của sữa khi cân bằng là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 43,5
+Lời giải: **Tóm tắt:** Sữa: $m = 0,50$ kg ở $23,0$ °C; $c = 3900$ J/(kg.K); Hơi nước 100 °C: $L = 2,26.10^{6}$ J/kg; nước: $c_{1} = 4200$ J/(kg.K); $m_{1} = 16,0$ g $= 0,0160$ kg.
+**Phân tích:** Hơi nước toả nhiệt hai lần: khi ngưng tụ ở 100 °C và khi nước ngưng nguội đi.
+**Bước 1.** Hơi nước ngưng tụ rồi nguội đến $T$; sữa nóng lên. Cân bằng nhiệt:
+$$m_{1}L + m_{1}c_{1}(100 - T) = mc(T - 23,0)$$
+**Bước 2.** Giải phương trình tìm $T$:
+$$T = \frac{m_{1}(L + 100c_{1}) + mc \cdot 23,0}{mc + m_{1}c_{1}}$$
+**Bước 3.** Tính tử số:
+$$0,0160 \cdot (2,26.10^{6} + 100 \cdot 4200) + 0,50 \cdot 3900 \cdot 23,0 \approx 8,7730.10^{4}\ J$$
+**Bước 4.** Tính mẫu số:
+$$0,50 \cdot 3900 + 0,0160 \cdot 4200 \approx 2017,2\ J/K$$
+**Bước 5.** Nhiệt độ cân bằng:
+$$T \approx 43,5\ {^\circ}C$$
+Hình: de/hinh/dudoan2027-de08-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Trong máy pha cà phê, người ta sục hơi nước ở 100 °C vào 0,50 kg sữa ở nhiệt độ 23,0 °C để làm nóng sữa. Hơi nước ngưng tụ hoàn toàn trong sữa. Nhiệt dung riêng của sữa là 3900 J/(kg.K), của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg. Bỏ qua hao phí nhiệt lượng.
+Để sữa có nhiệt độ 62,0 °C cần bao nhiêu gam hơi nước ngưng tụ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 31,4
+Lời giải: **Tóm tắt:** Sữa: $m = 0,50$ kg ở $23,0$ °C; $c = 3900$ J/(kg.K); Hơi nước 100 °C: $L = 2,26.10^{6}$ J/kg; nước: $c_{1} = 4200$ J/(kg.K); Nhiệt độ cuối: $T = 62,0$ °C.
+**Phân tích:** Hơi nước toả nhiệt hai lần: khi ngưng tụ ở 100 °C và khi nước ngưng nguội đi.
+**Bước 1.** Hơi nước ngưng tụ rồi nguội đến $T$; sữa nóng lên. Cân bằng nhiệt:
+$$m_{1}L + m_{1}c_{1}(100 - T) = mc(T - 23,0)$$
+**Bước 2.** Nhiệt lượng sữa cần nhận:
+$$Q = mc(T - 23,0) = 0,50 \cdot 3900 \cdot (62,0 - 23,0) = 7,605.10^{4}\ J$$
+**Bước 3.** Nhiệt lượng 1 kg hơi nước toả ra:
+$$q = L + c_{1}(100 - T) = 2,26.10^{6} + 4200 \cdot (100 - 62,0) \approx 2,420.10^{6}\ J/kg$$
+**Bước 4.** Khối lượng hơi nước cần dùng:
+$$m_{1} = \frac{Q}{q} \approx 3,14.10^{- 2}\ kg \approx 31,4\ g$$
+Hình: de/hinh/dudoan2027-de08-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một bình khí helium có dung tích 29,0 lít, áp suất $1,{52.10}^{7}$ Pa ở nhiệt độ 22,0 °C được dùng để bơm bóng bay. Coi helium là khí lí tưởng, dung tích bình không đổi.
+Nếu để bình dưới trời nắng, nhiệt độ khí trong bình tăng đến 62,0 °C thì áp suất khí trong bình là $x{.10}^{7}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,73
+Lời giải: **Tóm tắt:** $p_{1} = 1,52.10^{7}$ Pa ở $t_{1} = 22,0$ °C; $t_{2} = 62,0$ °C; Dung tích bình không đổi.
+**Phân tích:** Bình kín, thể tích không đổi: quá trình đẳng tích.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 22,0 + 273 = 295\ K;\ T_{2} = 62,0 + 273 = 335\ K$$
+**Bước 2.** Quá trình đẳng tích:
+$$\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}$$
+**Bước 3.** Áp suất khí lúc sau:
+$$p_{2} = p_{1}\frac{T_{2}}{T_{1}} = 1,52.10^{7} \cdot \frac{335}{295} \approx 1,73.10^{7}\ Pa$$
+Hình: de/hinh/dudoan2027-de08-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một bình khí helium có dung tích 29,0 lít, áp suất $1,{52.10}^{7}$ Pa ở nhiệt độ 22,0 °C được dùng để bơm bóng bay. Coi helium là khí lí tưởng, dung tích bình không đổi.
+Ở 22,0 °C, mỗi quả bóng sau khi bơm có thể tích 6,0 lít và áp suất $1,{40.10}^{5}$ Pa. Bình khí bơm được nhiều nhất bao nhiêu quả bóng? Coi nhiệt độ không đổi khi bơm.
+Đáp án: 519
+Lời giải: **Tóm tắt:** Bình: $V = 29,0$ lít, $p_{1} = 1,52.10^{7}$ Pa; Mỗi quả bóng: $v = 6,0$ lít, $p = 1,40.10^{5}$ Pa; nhiệt độ không đổi.
+**Phân tích:** Chỉ bơm được khi áp suất trong bình còn lớn hơn hoặc bằng áp suất trong bóng; phần khí ở áp suất $p$ còn lại trong bình không dùng được.
+**Bước 1.** Bảo toàn lượng khí ở nhiệt độ không đổi (N quả bóng, trong bình còn áp suất p):
+$$p_{1}V = pV + Npv$$
+**Bước 2.** Suy ra số quả bóng:
+$$N = \frac{(p_{1} - p)V}{pv}$$
+**Bước 3.** Thay số:
+$$N = \frac{(1,52.10^{7} - 1,40.10^{5}) \cdot 29,0}{1,40.10^{5} \cdot 6,0} \approx 519,9$$
+**Bước 4.** Số quả bóng là số nguyên nên bơm được nhiều nhất $519$ quả.
+Hình: de/hinh/dudoan2027-de08-h6.png

@@ -1,0 +1,288 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 03
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Đại lượng nào sau đây có đơn vị là J/kg?
+A. Công suất nhiệt.
+B. Nhiệt lượng.
+*C. Nhiệt nóng chảy riêng.
+D. Nhiệt dung riêng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt nóng chảy riêng $\lambda = \frac{Q}{m}$ và nhiệt hoá hơi riêng $L = \frac{Q}{m}$ có đơn vị J/kg. **Chọn C**
+
+Câu 2. Phương trình nào sau đây là phương trình trạng thái của khí lí tưởng?
+A. pV = nR/T.
+B. p/V = nRT.
+C. VT = nRp.
+*D. pV = nRT.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Phương trình trạng thái (Clapeyron): pV = nRT với T là nhiệt độ tuyệt đối. **Chọn D**
+
+Câu 3. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Chất khí có thể tích xác định nhưng không có hình dạng xác định.
+B. Chất lỏng có hình dạng xác định nhưng không có thể tích xác định.
+C. Ở thể rắn, các phân tử chuyển động tự do khắp vật.
+*D. Ở thể khí, các phân tử ở xa nhau và chuyển động hỗn loạn.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí lực tương tác rất yếu nên các phân tử chuyển động hỗn loạn về mọi phía. **Chọn D**
+
+Câu 4. Một khối khí trong xilanh nhận nhiệt lượng nhưng nội năng của nó không đổi. Khi đó khối khí
+A. không trao đổi công với môi trường.
+*B. thực hiện công lên môi trường.
+C. truyền lại toàn bộ nhiệt lượng cho nguồn nóng.
+D. có nhiệt độ tăng dần.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+ΔU = A + Q = 0 và Q > 0 nên A \< 0: khối khí thực hiện công lên môi trường. **Chọn B**
+
+Câu 5. Phát biểu nào sau đây về áp suất của khối khí lí tưởng trong bình kín là đúng?
+A. Áp suất chỉ phụ thuộc kích thước của phân tử khí.
+B. Áp suất tăng khi thể tích tăng ở nhiệt độ không đổi.
+*C. Áp suất tăng khi nhiệt độ tăng ở thể tích không đổi.
+D. Áp suất do trọng lượng của các phân tử khí gây ra.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Thể tích không đổi nên mật độ phân tử không đổi.
+Nhiệt độ tăng làm các phân tử chuyển động nhanh hơn, va chạm vào thành bình mạnh hơn và nhiều lần hơn nên áp suất tăng. **Chọn C**
+
+Câu 6. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Năng lượng nhiệt tự truyền từ vật có nội năng lớn sang vật có nội năng nhỏ.
+*B. Vật không chứa nhiệt lượng, vật chỉ nhận hoặc truyền nhiệt lượng.
+C. Khi cân bằng nhiệt, hai vật có nội năng bằng nhau.
+D. Vật có nhiệt độ càng cao thì chứa nhiệt lượng càng nhiều.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Vật có nội năng, không "chứa" nhiệt lượng.
+Nhiệt lượng là phần năng lượng trao đổi, chỉ xuất hiện trong quá trình truyền nhiệt. **Chọn B**
+
+Câu 7. Khi phân tử khí lí tưởng va chạm với thành bình đứng yên, đại lượng nào sau đây của phân tử không đổi?
+A. Vận tốc.
+*B. Động năng.
+C. Hướng chuyển động.
+D. Động lượng.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Va chạm hoàn toàn đàn hồi nên tốc độ và động năng không đổi, nhưng hướng chuyển động thay đổi nên vận tốc và động lượng thay đổi. **Chọn B**
+
+Câu 8. Khi một khối khí lí tưởng xác định dãn nở đẳng áp thì
+*A. nhiệt độ của khối khí tăng.
+B. nội năng của khối khí giảm.
+C. khoảng cách trung bình giữa các phân tử giảm.
+D. nhiệt độ của khối khí giảm.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất không đổi nên V tỉ lệ thuận với T. Thể tích và nhiệt độ cùng tăng hoặc cùng giảm. **Chọn A**
+
+Câu 9. Khi kiểm chứng định luật Boyle, kết quả thí nghiệm phù hợp với định luật nếu
+A. áp suất ở các lần đo gần bằng nhau.
+B. thương p/V ở các lần đo gần bằng nhau.
+*C. tích pV ở các lần đo gần bằng nhau.
+D. tổng p + V ở các lần đo gần bằng nhau.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Định luật Boyle: với khối khí xác định ở nhiệt độ không đổi, $pV$ = hằng số.
+Do có sai số phép đo nên chỉ cần các tích $pV$ gần bằng nhau là phù hợp với định luật. **Chọn C**
+
+Câu 10. Hơi nước từ vòi ấm đang sôi gặp không khí tạo thành "làn khói" trắng ở cách miệng vòi một đoạn. Làn khói trắng này là
+*A. các giọt nước nhỏ do hơi nước ngưng tụ.
+B. hơi nước ở thể khí có màu trắng.
+C. các tinh thể nước đá nhỏ.
+D. khói do nước bị cháy.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước không nhìn thấy được. Khi gặp không khí lạnh hơn, hơi nước ngưng tụ thành các giọt nước nhỏ li ti nhìn thấy như làn khói trắng. **Chọn A**
+
+Câu 11. Nhiệt nóng chảy riêng của một chất rắn kết tinh cho biết nhiệt lượng cần để
+A. làm 1 kg chất đó tăng nhiệt độ đến nhiệt độ nóng chảy.
+B. làm hoá hơi hoàn toàn 1 kg chất đó ở nhiệt độ sôi.
+*C. làm nóng chảy hoàn toàn 1 kg chất đó ở nhiệt độ nóng chảy.
+D. giữ cho 1 kg chất đó không đông đặc.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt nóng chảy riêng λ là nhiệt lượng cần để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy mà không thay đổi nhiệt độ. **Chọn C**
+
+Câu 12. Bơm thêm không khí vào lốp xe đạp (coi thể tích và nhiệt độ khí trong lốp không đổi). Áp suất khí trong lốp tăng là do
+A. kích thước các phân tử tăng.
+B. lực đẩy giữa các phân tử tăng.
+*C. mật độ phân tử khí trong lốp tăng.
+D. khối lượng mỗi phân tử tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Số phân tử tăng trong cùng thể tích nên mật độ phân tử tăng, số va chạm lên thành lốp tăng, áp suất tăng. **Chọn C**
+
+Câu 13. Lò xo khí (xilanh kín chứa khí) được dùng để đỡ cốp xe ô tô. Khi đóng cốp từ từ, pít-tông đi vào làm khí trong xilanh
+*A. có thể tích giảm và áp suất tăng.
+B. có số phân tử tăng và áp suất tăng.
+C. có thể tích giảm và áp suất giảm.
+D. có mật độ phân tử giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Pít-tông đi vào làm thể tích khí giảm; nhiệt độ gần như không đổi nên áp suất tăng. **Chọn A**
+
+Câu 14. Trong không khí ở nhiệt độ phòng có oxygen và hydrogen. Phân tử hydrogen có khối lượng nhỏ hơn phân tử oxygen. Các phân tử hydrogen có
+*A. tốc độ trung bình lớn hơn các phân tử oxygen.
+B. tốc độ trung bình nhỏ hơn các phân tử oxygen.
+C. nhiệt độ thấp hơn các phân tử oxygen.
+D. động năng trung bình nhỏ hơn các phân tử oxygen.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Cùng nhiệt độ nên động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ hơn có tốc độ trung bình lớn hơn. **Chọn A**
+
+Câu 15. Hoà một lượng nước nóng vào một lượng nước lạnh trong bình cách nhiệt. Bỏ qua sự trao đổi nhiệt với bình. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ cân bằng luôn bằng trung bình cộng hai nhiệt độ ban đầu.
+B. Nước nóng giảm bao nhiêu độ thì nước lạnh tăng bấy nhiêu độ.
+C. Nhiệt độ cân bằng không phụ thuộc khối lượng của hai lượng nước.
+*D. Nhiệt lượng nước nóng toả ra bằng nhiệt lượng nước lạnh thu vào.
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+Theo bảo toàn năng lượng, nhiệt lượng toả ra bằng nhiệt lượng thu vào. Độ biến thiên nhiệt độ của mỗi lượng nước còn phụ thuộc khối lượng của nó. **Chọn D**
+
+Câu 16. Trong thí nghiệm đo nhiệt dung riêng của nước bằng dây điện trở, nếu bỏ qua nhiệt lượng truyền ra vỏ bình và môi trường thì giá trị nhiệt dung riêng tính được
+A. không phụ thuộc phần nhiệt lượng hao phí.
+*B. lớn hơn giá trị thực.
+C. nhỏ hơn giá trị thực.
+D. đúng bằng giá trị thực.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Phần nhiệt lượng nước nhận thực tế nhỏ hơn điện năng Pt. Dùng $c = \frac{Pt}{m\Delta T}$ thì tử số lớn hơn thực tế nên c tính được lớn hơn giá trị thực. **Chọn B**
+
+Câu 17. Nước thường được dùng làm chất làm mát trong động cơ ô tô vì nước có nhiệt dung riêng lớn. Điều này có nghĩa là, so với các chất lỏng khác có cùng khối lượng, nước
+A. sôi ở nhiệt độ thấp hơn nên bay hơi nhanh hơn.
+B. tăng nhiệt độ nhanh hơn khi nhận cùng nhiệt lượng.
+C. không thay đổi nhiệt độ khi nhận nhiệt lượng.
+*D. hấp thụ được nhiều nhiệt lượng hơn khi tăng cùng một độ tăng nhiệt độ.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ Q = mcΔT, với cùng m và ΔT, chất có c lớn hơn hấp thụ nhiệt lượng lớn hơn. **Chọn D**
+
+Câu 18. Hai vật M và N có cùng khối lượng, nhận nhiệt lượng bằng nhau và không chuyển thể. Độ tăng nhiệt độ của M lớn hơn của N. Phát biểu nào sau đây là đúng?
+A. Hai vật làm từ cùng một chất.
+*B. Nhiệt dung riêng của M nhỏ hơn của N.
+C. Độ tăng nội năng của M lớn hơn của N.
+D. Nhiệt dung riêng của M lớn hơn của N.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $Q = mc\Delta T$ suy ra $c = \frac{Q}{m\Delta T}$.
+Cùng $Q$ và $m$, vật M có $\Delta T$ lớn hơn nên có nhiệt dung riêng nhỏ hơn. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hiện tượng thăng hoa được ứng dụng trong công nghệ sấy lạnh: thực phẩm được làm đông lạnh, sau đó đặt trong buồng có áp suất rất thấp và được cung cấp nhiệt để nước đá trong thực phẩm chuyển trực tiếp thành hơi rồi được hút ra ngoài.
+a) Trong quá trình này, nước đá phải nóng chảy thành nước lỏng rồi mới hoá hơi. (S)
+b) Trong buồng sấy, nước đá chuyển trực tiếp từ thể rắn sang thể khí. (Đ)
+c) Hơi nước được hút ra liên tục giúp quá trình thăng hoa tiếp tục diễn ra. (Đ)
+d) Khi thăng hoa, khoảng cách trung bình giữa các phân tử nước giảm. (S)
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+**a) Sai.** Thăng hoa không qua thể lỏng.
+**b) Đúng.** Đây là sự thăng hoa.
+**c) Đúng.** Giữ áp suất hơi trong buồng thấp nên nước đá tiếp tục thăng hoa.
+**d) Sai.** Chuyển sang thể khí nên khoảng cách trung bình tăng mạnh.
+
+Câu 2. Một nhóm học sinh khảo sát mối liên hệ giữa áp suất $p$ và thể tích $V$ của một khối khí ở nhiệt độ phòng bằng xilanh có vạch chia nối với cảm biến áp suất như hình vẽ. Nhóm dự đoán: Ở nhiệt độ không đổi, áp suất của khối khí tỉ lệ nghịch với thể tích của nó. Nhóm dịch chuyển pít-tông từ từ, đo $p$ ứng với các giá trị $V$ khác nhau.
+Kết quả cho thấy tích $pV$ ở các lần đo gần như bằng nhau.
+Hình: de/hinh/dudoan2027-de03-h1.png
+a) Đồ thị biểu diễn $p$ theo $\frac{1}{V}$ là đoạn thẳng có đường kéo dài đi qua gốc toạ độ. (Đ)
+b) Dịch chuyển pít-tông từ từ để nhiệt độ của khí coi như không đổi. (Đ)
+c) Nếu khí bị rò ra ngoài khi nén thì tích $pV$ tăng dần. (S)
+d) Khi thể tích giảm, áp suất tăng do các phân tử khí chuyển động nhanh hơn. (S)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Đúng.** p tỉ lệ thuận với 1/V.
+**b) Đúng.** Khí có thời gian trao đổi nhiệt với môi trường.
+**c) Sai.** Số mol giảm, nhiệt độ không đổi nên pV = nRT giảm.
+**d) Sai.** Nhiệt độ không đổi nên tốc độ trung bình không đổi; áp suất tăng do mật độ phân tử tăng.
+
+Câu 3. Một nhóm học sinh cho rằng: Khi nhận cùng một nhiệt lượng, các chất lỏng khác nhau có cùng khối lượng sẽ nóng lên như nhau. Nhóm lần lượt cho nước và dầu ăn có cùng khối lượng, cùng nhiệt độ ban đầu vào nhiệt lượng kế có dây điện trở, cấp điện với cùng công suất trong cùng khoảng thời gian rồi đo nhiệt độ cuối.
+Kết quả cho thấy dầu ăn có nhiệt độ cuối cao hơn nước.
+Hình: de/hinh/dudoan2027-de03-h2.png
+a) Nhiệt dung riêng của dầu ăn nhỏ hơn nhiệt dung riêng của nước. (Đ)
+b) Kết quả thí nghiệm bác bỏ ý kiến của nhóm học sinh. (Đ)
+c) Vật chứa dầu ăn có nhiệt lượng lớn hơn vật chứa nước vì có nhiệt độ cao hơn. (S)
+d) Khi để nguội từ cùng một nhiệt độ về nhiệt độ phòng, dầu ăn toả nhiệt lượng nhiều hơn cùng khối lượng nước. (S)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Đúng.** Cùng Q và m, chất có ΔT lớn hơn thì c nhỏ hơn.
+**b) Đúng.** Nhận cùng nhiệt lượng nhưng hai chất lỏng có độ tăng nhiệt độ khác nhau.
+**c) Sai.** Vật không chứa nhiệt lượng; nhiệt lượng chỉ là phần năng lượng trao đổi khi truyền nhiệt.
+**d) Sai.** Q = mcΔT; dầu có c nhỏ hơn nên toả ít nhiệt lượng hơn.
+
+Câu 4. Một khối khí lí tưởng xác định thực hiện hai quá trình liên tiếp: từ trạng thái X sang trạng thái Y là quá trình nung nóng đẳng tích; từ trạng thái Y sang trạng thái Z là quá trình dãn nở đẳng nhiệt đến khi áp suất trở lại bằng áp suất ở trạng thái X.
+a) Trong quá trình từ X sang Y, khối khí thực hiện công. (S)
+b) Nhiệt độ của khối khí ở trạng thái Z cao hơn ở trạng thái X. (Đ)
+c) Trong cả hai quá trình, khối khí đều nhận nhiệt lượng. (Đ)
+d) Trong quá trình từ Y sang Z, nội năng của khối khí tăng. (S)
+Lời giải: **Kiến thức:** Đẳng tích: $A = 0$. Đẳng nhiệt: $\Delta U = 0$. Luôn áp dụng $\Delta U = A + Q$.
+**a) Sai.** Thể tích không đổi nên công bằng không.
+**b) Đúng.** Nung nóng đẳng tích làm T tăng, sau đó đẳng nhiệt nên $T_{Z} = T_{Y} > T_{X}$.
+**c) Đúng.** X→Y: ΔU > 0, A = 0 nên Q > 0; Y→Z: ΔU = 0, A \< 0 nên Q > 0.
+**d) Sai.** Nhiệt độ không đổi nên nội năng không đổi.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một tủ đông lấy nhiệt lượng từ 2,50 kg nước ở 31,0 °C với công suất không đổi 150 W để tạo thành nước đá ở −12,0 °C. Nhiệt dung riêng của nước và nước đá lần lượt là 4200 J/(kg.K) và 2100 J/(kg.K); nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg.
+Thời gian để nước hạ nhiệt độ xuống 0 °C là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 36,2
+Lời giải: **Tóm tắt:** $m = 2,50$ kg; nước ở $31,0$ °C → nước đá ở $- 12,0$ °C; $P = 150$ W; $\lambda = 3,34.10^{5}$ J/kg; $c_{1} = 4200$ J/(kg.K) (nước); $c_{2} = 2100$ J/(kg.K) (nước đá).
+**Phân tích:** Giai đoạn 1: nước hạ nhiệt độ từ ban đầu xuống 0 °C, chưa đông đặc.
+**Bước 1.** Nhiệt lượng nước toả ra khi hạ nhiệt độ xuống 0 °C:
+$$Q_{1} = mc_{1}\Delta t_{1} = 2,50 \cdot 4200 \cdot 31,0 = 3,255.10^{5}\ J$$
+**Bước 2.** Thời gian tủ đông lấy đi nhiệt lượng này:
+$$t_{1} = \frac{Q_{1}}{P} = \frac{3,255.10^{5}}{150} \approx 2170\ s$$
+**Bước 3.** Đổi ra phút:
+$$t_{1} = \frac{2170}{60} \approx 36,2\ phút$$
+Hình: de/hinh/dudoan2027-de03-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một tủ đông lấy nhiệt lượng từ 2,50 kg nước ở 31,0 °C với công suất không đổi 150 W để tạo thành nước đá ở −12,0 °C. Nhiệt dung riêng của nước và nước đá lần lượt là 4200 J/(kg.K) và 2100 J/(kg.K); nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg.
+Thời gian để toàn bộ lượng nước trên trở thành nước đá ở −12,0 °C là bao nhiêu giờ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,27
+Lời giải: **Tóm tắt:** $m = 2,50$ kg; nước ở $31,0$ °C → nước đá ở $- 12,0$ °C; $P = 150$ W; $\lambda = 3,34.10^{5}$ J/kg; $c_{1} = 4200$ J/(kg.K) (nước); $c_{2} = 2100$ J/(kg.K) (nước đá).
+**Phân tích:** Có 3 giai đoạn: nước hạ xuống 0 °C → nước đông đặc ở 0 °C → nước đá hạ nhiệt độ.
+**Bước 1.** Nước hạ nhiệt độ xuống 0 °C:
+$$Q_{1} = mc_{1}\Delta t_{1} = 2,50 \cdot 4200 \cdot 31,0 = 3,255.10^{5}\ J$$
+**Bước 2.** Nước đông đặc hoàn toàn ở 0 °C:
+$$Q_{2} = \lambda m = 3,34.10^{5} \cdot 2,50 = 8,350.10^{5}\ J$$
+**Bước 3.** Nước đá hạ nhiệt độ từ 0 °C xuống −12,0 °C:
+$$Q_{3} = mc_{2}\Delta t_{2} = 2,50 \cdot 2100 \cdot 12,0 = 6,300.10^{4}\ J$$
+**Bước 4.** Tổng nhiệt lượng cần lấy đi:
+$$Q = Q_{1} + Q_{2} + Q_{3} \approx 1,224.10^{6}\ J$$
+**Bước 5.** Thời gian cần thiết:
+$$t = \frac{Q}{P} = \frac{1,224.10^{6}}{150} \approx 8157\ s \approx 2,27\ giờ$$
+Hình: de/hinh/dudoan2027-de03-h4.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 305$ K, pít-tông nằm cân bằng cách đáy xilanh 40,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 51,2 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Nhiệt độ $T_{2}$ là bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de03-h5.png
+Đáp án: 390
+Lời giải: **Tóm tắt:** $T_{1} = 305$ K; $\ell_{1} = 40,0$ cm; $\ell_{2} = 51,2$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Pít-tông nằm ngang, dịch chuyển chậm không ma sát nên áp suất khí luôn bằng áp suất khí quyển: quá trình đẳng áp.
+**Bước 1.** Áp suất khí không đổi (bằng $p_{0}$), theo định luật Charles:
+$$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$$
+**Bước 2.** Tiết diện xilanh không đổi, $V = S\ell$ nên:
+$$\frac{\ell_{1}}{T_{1}} = \frac{\ell_{2}}{T_{2}}$$
+**Bước 3.** Nhiệt độ của khí lúc sau:
+$$T_{2} = T_{1}\frac{\ell_{2}}{\ell_{1}} = 305 \cdot \frac{51,2}{40,0} \approx 390\ K$$
+Hình: de/hinh/dudoan2027-de03-h6.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 305$ K, pít-tông nằm cân bằng cách đáy xilanh 40,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 51,2 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Giữ nhiệt độ khí ở $T_{2}$, đẩy pít-tông trở về vị trí ban đầu thì áp suất của khối khí là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de03-h5.png
+Đáp án: 1,28
+Lời giải: **Tóm tắt:** $T_{1} = 305$ K; $\ell_{1} = 40,0$ cm; $\ell_{2} = 51,2$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Giữ nhiệt độ không đổi ở $T_{2}$ rồi nén về thể tích ban đầu: quá trình đẳng nhiệt.
+**Bước 1.** Trạng thái đầu: áp suất $p_{0}$, cột khí dài $\ell_{2}$. Trạng thái sau: áp suất $p$, cột khí dài $\ell_{1}$.
+**Bước 2.** Định luật Boyle, với $V = S\ell$:
+$$p_{0}\ell_{2} = p\ell_{1}$$
+**Bước 3.** Áp suất của khối khí:
+$$p = p_{0}\frac{\ell_{2}}{\ell_{1}} = 1,00.10^{5} \cdot \frac{51,2}{40,0} \approx 1,28.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de03-h7.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 20,5 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 59,5 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Áp suất khí trong lốp đã tăng thêm bao nhiêu phần trăm so với giá trị khuyến nghị (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 13,3
+Lời giải: **Tóm tắt:** $t_{1} = 20,5$ °C; $t_{2} = 59,5$ °C; Thể tích lốp không đổi.
+**Phân tích:** Thể tích và lượng khí không đổi: áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 20,5 + 273 = 293,5\ K;\ T_{2} = 59,5 + 273 = 332,5\ K$$
+**Bước 2.** Quá trình đẳng tích:
+$$\frac{p_{2}}{p_{1}} = \frac{T_{2}}{T_{1}} = \frac{332,5}{293,5} \approx 1,133$$
+**Bước 3.** Độ tăng tỉ đối của áp suất:
+$$\frac{p_{2} - p_{1}}{p_{1}} = (\frac{T_{2}}{T_{1}} - 1) \cdot 100\% \approx 13,3\%$$
+Hình: de/hinh/dudoan2027-de03-h8.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 20,5 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 59,5 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Để áp suất khí trong lốp trở về giá trị khuyến nghị khi nhiệt độ vẫn là 59,5 °C, phải xả ra bao nhiêu phần trăm khối lượng khí có trong lốp trước khi xả (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 11,7
+Lời giải: **Tóm tắt:** $t_{1} = 20,5$ °C; $t_{2} = 59,5$ °C; Thể tích lốp không đổi.
+**Phân tích:** Ở cùng thể tích và nhiệt độ $T_{2}$, khối lượng khí trong lốp tỉ lệ thuận với áp suất.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 20,5 + 273 = 293,5\ K;\ T_{2} = 59,5 + 273 = 332,5\ K$$
+**Bước 2.** Khi lốp nóng lên (đẳng tích), áp suất tăng từ $p_{1}$ đến $p_{2}$:
+$$\frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}}$$
+**Bước 3.** Xả khí ở $T_{2}$ để áp suất trở về $p_{1}$. Cùng V và $T_{2}$ nên khối lượng còn lại $m\prime$ thoả mãn:
+$$\frac{m\prime}{m} = \frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}} = \frac{293,5}{332,5} \approx 0,883$$
+**Bước 4.** Phần trăm khối lượng khí phải xả:
+$$\frac{m - m\prime}{m} = (1 - \frac{T_{1}}{T_{2}}) \cdot 100\% \approx 11,7\%$$
+Hình: de/hinh/dudoan2027-de03-h8.png

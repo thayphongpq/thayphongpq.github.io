@@ -1,0 +1,282 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 17
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Trong sóng điện từ, tại mỗi điểm, vectơ cường độ điện trường và vectơ cảm ứng từ
+A. không đổi theo thời gian.
+*B. dao động cùng pha và vuông góc với nhau.
+C. cùng song song với phương truyền sóng.
+D. dao động cùng pha và song song với nhau.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+E và B luôn dao động cùng pha, vuông góc với nhau và cùng vuông góc với phương truyền sóng. **Chọn B**
+
+Câu 2. Trong vòng dây dẫn kín xuất hiện dòng điện cảm ứng khi
+*A. từ thông qua vòng dây biến thiên.
+B. vòng dây tịnh tiến trong từ trường đều.
+C. từ thông qua vòng dây có giá trị lớn.
+D. vòng dây đứng yên trong từ trường đều không đổi.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Dòng điện cảm ứng chỉ xuất hiện khi từ thông qua mạch kín biến thiên theo thời gian. **Chọn A**
+
+Câu 3. Một mol khí lí tưởng bất kì chứa cùng một
+A. thể tích ở mọi điều kiện.
+*B. số phân tử.
+C. khối lượng.
+D. áp suất ở mọi điều kiện.
+Lời giải: **Kiến thức:** 1 mol chất bất kì chứa $N_{A} = 6,02.10^{23}$ phân tử; hằng số Boltzmann $k = R/N_{A}$.
+Một mol chất bất kì chứa số phân tử bằng số Avogadro; thể tích và áp suất còn phụ thuộc điều kiện. **Chọn B**
+
+Câu 4. Phát biểu nào sau đây về sự bay hơi và sự sôi của một chất lỏng là đúng?
+A. Sự bay hơi và sự sôi đều chỉ xảy ra ở mặt thoáng.
+*B. Sự bay hơi xảy ra ở nhiệt độ bất kì, sự sôi xảy ra ở nhiệt độ xác định.
+C. Sự sôi xảy ra ở nhiệt độ bất kì, sự bay hơi xảy ra ở nhiệt độ xác định.
+D. Sự bay hơi toả nhiệt lượng, sự sôi thu nhiệt lượng.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì; sôi xảy ra cả trong lòng chất lỏng, ở nhiệt độ sôi xác định (ở áp suất xác định). **Chọn B**
+
+Câu 5. Trong một xilanh, khí lí tưởng nhận nhiệt lượng ở áp suất không đổi. Độ tăng nội năng của khí
+A. lớn hơn nhiệt lượng khí nhận được.
+B. bằng không vì áp suất không đổi.
+C. bằng nhiệt lượng khí nhận được.
+*D. nhỏ hơn nhiệt lượng khí nhận được.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Khí dãn nở và thực hiện công nên chỉ một phần nhiệt lượng nhận được làm tăng nội năng. **Chọn D**
+
+Câu 6. Phát biểu nào sau đây về đường sức từ là đúng?
+A. Các đường sức từ có thể cắt nhau.
+B. Các đường sức từ xuất phát từ điện tích dương.
+*C. Các đường sức từ là những đường cong khép kín hoặc vô hạn ở hai đầu.
+D. Nơi từ trường mạnh, các đường sức từ vẽ thưa.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Qua mỗi điểm chỉ vẽ được một đường sức từ, chúng không cắt nhau, là đường khép kín hoặc vô hạn ở hai đầu; nơi từ trường mạnh vẽ dày. **Chọn C**
+
+Câu 7. Khi một khối khí lí tưởng xác định bị nén đẳng áp thì
+*A. mật độ phân tử của khối khí tăng.
+B. khoảng cách trung bình giữa các phân tử tăng.
+C. nội năng của khối khí tăng.
+D. động năng trung bình của các phân tử không đổi.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất không đổi nên V tỉ lệ thuận với T. Thể tích và nhiệt độ cùng tăng hoặc cùng giảm. **Chọn A**
+
+Câu 8. Hai cốc giống nhau đựng cùng một lượng nước, một cốc ở 20 °C, một cốc ở 80 °C. So với cốc nước ở 20 °C, nước ở cốc 80 °C có
+A. số phân tử nhiều hơn.
+*B. nội năng lớn hơn.
+C. nhiệt dung riêng lớn hơn nhiều lần.
+D. nhiệt lượng lớn hơn.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Cùng lượng nước, nhiệt độ cao hơn thì động năng phân tử lớn hơn nên nội năng lớn hơn. Không nói vật "có nhiệt lượng". **Chọn B**
+
+Câu 9. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Chất khí có thể tích xác định nhưng không có hình dạng xác định.
+*B. Ở thể rắn, các phân tử dao động quanh vị trí cân bằng cố định.
+C. Khi vật đứng yên thì các phân tử của vật đứng yên.
+D. Ở thể rắn, các phân tử chuyển động tự do khắp vật.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Lực tương tác mạnh giữ các phân tử chất rắn dao động quanh các vị trí cân bằng cố định. **Chọn B**
+
+Câu 10. Trên núi rất cao, nước sôi ở nhiệt độ thấp hơn so với ở mực nước biển. Nguyên nhân chính là do ở trên núi cao
+A. trọng lượng của nước nhỏ hơn.
+B. khối lượng riêng của nước lớn hơn.
+*C. áp suất khí quyển nhỏ hơn.
+D. nhiệt dung riêng của nước nhỏ hơn.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nhiệt độ sôi của chất lỏng phụ thuộc áp suất trên mặt thoáng. Càng lên cao áp suất khí quyển càng nhỏ nên nhiệt độ sôi càng thấp. **Chọn C**
+
+Câu 11. Từ thông qua một diện tích phẳng S đặt trong từ trường đều lớn nhất khi mặt phẳng diện tích
+A. nằm ngang trong mọi trường hợp.
+B. song song với các đường sức từ.
+C. hợp với các đường sức từ một góc nhọn.
+*D. vuông góc với các đường sức từ.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Φ = BS cosα với α là góc giữa pháp tuyến và cảm ứng từ. Mặt phẳng vuông góc với đường sức từ thì α = 0, Φ cực đại. **Chọn D**
+
+Câu 12. Vào ban ngày trời nắng, cát trên bãi biển nóng nhanh hơn nước biển. Một nguyên nhân là do so với nước, cát có
+A. nhiệt hoá hơi riêng lớn hơn.
+B. nhiệt nóng chảy riêng lớn hơn.
+C. nội năng luôn lớn hơn.
+*D. nhiệt dung riêng nhỏ hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Với cùng khối lượng và cùng nhiệt lượng nhận được, chất có nhiệt dung riêng nhỏ hơn tăng nhiệt độ nhiều hơn. **Chọn D**
+
+Câu 13. Phát biểu nào sau đây về dòng điện xoay chiều hình sin là đúng?
+A. Tần số của dòng điện thay đổi liên tục theo thời gian.
+B. Giá trị hiệu dụng bằng một nửa giá trị cực đại.
+*C. Giá trị hiệu dụng của cường độ dòng điện được xác định dựa trên tác dụng nhiệt.
+D. Chiều của dòng điện không đổi theo thời gian.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Cường độ tức thời biến thiên theo hàm sin hoặc cosin; giá trị hiệu dụng là hằng số, $I = \frac{I_{0}}{\sqrt{2}}$, định nghĩa theo tác dụng nhiệt. **Chọn C**
+
+Câu 14. Phát biểu nào sau đây về áp suất của khối khí lí tưởng trong bình kín là đúng?
+*A. Áp suất tăng khi mật độ phân tử tăng ở nhiệt độ không đổi.
+B. Áp suất chỉ phụ thuộc kích thước của phân tử khí.
+C. Áp suất tăng khi thể tích tăng ở nhiệt độ không đổi.
+D. Áp suất không phụ thuộc nhiệt độ của khí.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+$p = \frac{2}{3}\mu\overline{E_{\text{đ}}}$, nhiệt độ không đổi nên p tỉ lệ thuận với mật độ phân tử. **Chọn A**
+
+Câu 15. Khinh khí cầu bay lên được khi đốt nóng không khí bên trong vì không khí nóng trong khí cầu có
+A. lực hút giữa các phân tử rất mạnh.
+B. áp suất nhỏ hơn nhiều so với bên ngoài.
+C. khối lượng riêng lớn hơn không khí bên ngoài.
+*D. khối lượng riêng nhỏ hơn không khí bên ngoài.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất trong và ngoài xấp xỉ nhau, nhiệt độ bên trong cao hơn nên khối lượng riêng nhỏ hơn, lực đẩy của không khí thắng trọng lượng. **Chọn D**
+
+Câu 16. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+A. Độ lớn lực từ không phụ thuộc chiều dài đoạn dây.
+B. Lực từ nằm trong mặt phẳng chứa đoạn dây và cảm ứng từ.
+*C. Lực từ bằng không khi đoạn dây song song với cảm ứng từ.
+D. Đổi chiều dòng điện thì lực từ không đổi chiều.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Độ lớn lực từ: $F = BI\ell\, sin\ \alpha$.
+Đoạn dây song song với cảm ứng từ thì $\alpha = 0$ nên $sin\ \alpha = 0$ và $F = 0$. **Chọn C**
+
+Câu 17. Hơi nước từ vòi ấm đang sôi gặp không khí tạo thành "làn khói" trắng ở cách miệng vòi một đoạn. Làn khói trắng này là
+A. các tinh thể nước đá nhỏ.
+B. hơi nước ở thể khí có màu trắng.
+*C. các giọt nước nhỏ do hơi nước ngưng tụ.
+D. không khí bị đốt nóng.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước không nhìn thấy được. Khi gặp không khí lạnh hơn, hơi nước ngưng tụ thành các giọt nước nhỏ li ti nhìn thấy như làn khói trắng. **Chọn C**
+
+Câu 18. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+*A. Gia tốc của hạt luôn hướng vào tâm quỹ đạo.
+B. Lực từ sinh công làm hạt chuyển động nhanh dần.
+C. Động lượng của hạt không đổi.
+D. Vận tốc của hạt không đổi.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ vuông góc với vận tốc nên không sinh công; tốc độ không đổi, chỉ hướng của vận tốc và động lượng thay đổi.
+Lực từ đóng vai trò lực hướng tâm nên gia tốc của hạt luôn hướng vào tâm quỹ đạo. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Ở vùng biển, vào ban ngày trời nắng, không khí trên đất liền nóng hơn trên mặt biển; vào ban đêm thì ngược lại. Hiện tượng này liên quan đến việc nhiệt dung riêng của nước lớn hơn nhiều so với nhiệt dung riêng của đất, cát. Xét những khối lượng đất và nước bằng nhau.
+a) Ban đêm, khi toả cùng nhiệt lượng, nước nguội đi nhiều hơn đất. (S)
+b) Nhiệt dung riêng của nước vào ban ngày lớn hơn vào ban đêm nhiều lần. (S)
+c) Ban đêm, nước biển giữ ấm lâu hơn đất liền. (Đ)
+d) Nhờ có biển, khí hậu vùng ven biển thường ôn hoà hơn vùng sa mạc. (Đ)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Sai.** Nước có c lớn hơn nên giảm nhiệt độ ít hơn.
+**b) Sai.** Nhiệt dung riêng là đặc trưng của chất, gần như không đổi.
+**c) Đúng.** Cùng nhiệt lượng toả ra, nước giảm nhiệt độ ít hơn đất.
+**d) Đúng.** Nước có nhiệt dung riêng lớn nên hạn chế sự thay đổi nhiệt độ giữa ngày và đêm.
+
+Câu 2. Micro điện động có một cuộn dây nhẹ gắn với màng rung, đặt trong từ trường của một nam châm. Khi nói trước micro, màng rung làm cuộn dây dao động và trong cuộn dây xuất hiện dòng điện. Loa điện động có cấu tạo tương tự nhưng hoạt động theo quá trình ngược lại.
+a) Khi màng rung của micro đứng yên, trong cuộn dây vẫn có dòng điện cảm ứng. (S)
+b) Khi nói to hơn, dòng điện cảm ứng trong cuộn dây của micro có biên độ lớn hơn. (Đ)
+c) Loa điện động hoạt động dựa trên lực từ tác dụng lên cuộn dây có dòng điện. (Đ)
+d) Nếu tháo nam châm ra, micro vẫn tạo ra dòng điện như cũ. (S)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Sai.** Từ thông không biến thiên nên không có dòng điện cảm ứng.
+**b) Đúng.** Màng rung dao động mạnh hơn, từ thông biến thiên nhanh hơn.
+**c) Đúng.** Dòng điện biến thiên trong cuộn dây chịu lực từ biến thiên, làm màng loa dao động.
+**d) Sai.** Không có từ trường thì không có từ thông biến thiên.
+
+Câu 3. Một thanh kim loại MN đặt vuông góc với hai thanh ray kim loại song song nằm ngang, hai thanh ray được nối với nhau bằng một điện trở. Hệ thống đặt trong từ trường đều có đường sức từ vuông góc với mặt phẳng chứa hai ray như hình vẽ. Kéo thanh MN chuyển động đều trên hai ray, xa dần điện trở.
+Hình: de/hinh/dudoan2027-de17-h1.png
+a) Điện trở nóng lên do có dòng điện cảm ứng chạy qua. (Đ)
+b) Khi thanh dừng lại, dòng điện cảm ứng vẫn chạy trong mạch. (S)
+c) Từ trường của dòng điện cảm ứng luôn cùng chiều với từ trường ban đầu. (S)
+d) Trong mạch kín có dòng điện cảm ứng vì từ thông qua mạch thay đổi. (Đ)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Đúng.** Dòng điện chạy qua điện trở toả nhiệt.
+**b) Sai.** Từ thông không biến thiên nên không còn dòng điện cảm ứng.
+**c) Sai.** Khi từ thông tăng, từ trường của dòng điện cảm ứng ngược chiều với từ trường ban đầu.
+**d) Đúng.** Diện tích mạch kín tăng nên từ thông tăng.
+
+Câu 4. Để tìm hiểu chuyển động của các phân tử không khí, một học sinh cho một ít khói vào hộp kín trong suốt, chiếu sáng từ bên cạnh rồi quan sát bằng kính hiển vi. Học sinh thấy các chấm sáng nhỏ chuyển động hỗn loạn, không ngừng và đổi hướng liên tục.
+a) Khi nhiệt độ không khí tăng, các hạt khói chuyển động hỗn loạn mạnh hơn. (Đ)
+b) Học sinh đã quan sát trực tiếp được các phân tử không khí. (S)
+c) Các chấm sáng quan sát được là các hạt khói tán xạ ánh sáng. (Đ)
+d) Các hạt khói chuyển động được là do chúng mang điện tích cùng dấu. (S)
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+**a) Đúng.** Các phân tử không khí chuyển động nhanh hơn, va chạm mạnh hơn.
+**b) Sai.** Phân tử không khí quá nhỏ, không nhìn thấy được bằng kính hiển vi quang học.
+**c) Đúng.** Hạt khói đủ lớn để quan sát được, còn phân tử không khí thì không.
+**d) Sai.** Nguyên nhân là va chạm với các phân tử không khí, không phải lực điện.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một lò điện công suất 43,0 kW dùng để nấu chảy 25,0 kg nhôm có nhiệt độ ban đầu 30,0 °C. Biết 80% điện năng tiêu thụ được dùng để làm nóng và nóng chảy nhôm. Nhôm có nhiệt độ nóng chảy 660 °C, nhiệt dung riêng 880 J/(kg.K), nhiệt nóng chảy riêng $3,{97.10}^{5}$ J/kg.
+Nhiệt lượng cần để làm nóng khối nhôm đến nhiệt độ nóng chảy là bao nhiêu megajun (MJ) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 13,9
+Lời giải: **Tóm tắt:** $P = 43,0$ kW; hiệu suất $H = 80\%$; $m = 25,0$ kg nhôm ở $30,0$ °C; $t_{nc} = 660$ °C; $c = 880$ J/(kg.K); $\lambda = 3,97.10^{5}$ J/kg.
+**Phân tích:** Chỉ tính giai đoạn nhôm nóng lên, chưa nóng chảy.
+**Bước 1.** Độ tăng nhiệt độ:
+$$\Delta t = 660 - 30,0 = 630,0\ {^\circ}C$$
+**Bước 2.** Làm nóng nhôm đến nhiệt độ nóng chảy:
+$$Q_{1} = mc\Delta t = 25,0 \cdot 880 \cdot (660 - 30,0) \approx 1,386.10^{7}\ J$$
+**Bước 3.** Đổi ra megajun:
+$$Q_{1} \approx 13,9\ MJ$$
+Hình: de/hinh/dudoan2027-de17-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một lò điện công suất 43,0 kW dùng để nấu chảy 25,0 kg nhôm có nhiệt độ ban đầu 30,0 °C. Biết 80% điện năng tiêu thụ được dùng để làm nóng và nóng chảy nhôm. Nhôm có nhiệt độ nóng chảy 660 °C, nhiệt dung riêng 880 J/(kg.K), nhiệt nóng chảy riêng $3,{97.10}^{5}$ J/kg.
+Thời gian để nấu chảy hoàn toàn khối nhôm là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 11,5
+Lời giải: **Tóm tắt:** $P = 43,0$ kW; hiệu suất $H = 80\%$; $m = 25,0$ kg nhôm ở $30,0$ °C; $t_{nc} = 660$ °C; $c = 880$ J/(kg.K); $\lambda = 3,97.10^{5}$ J/kg.
+**Phân tích:** Tổng nhiệt lượng gồm hai phần: làm nóng đến nhiệt độ nóng chảy và làm nóng chảy hoàn toàn.
+**Bước 1.** Làm nóng nhôm đến nhiệt độ nóng chảy:
+$$Q_{1} = mc\Delta t = 25,0 \cdot 880 \cdot (660 - 30,0) \approx 1,386.10^{7}\ J$$
+**Bước 2.** Làm nóng chảy hoàn toàn nhôm:
+$$Q_{2} = \lambda m = 3,97.10^{5} \cdot 25,0 \approx 9,925.10^{6}\ J$$
+**Bước 3.** Tổng nhiệt lượng:
+$$Q = Q_{1} + Q_{2} \approx 2,379.10^{7}\ J$$
+**Bước 4.** Công suất có ích của lò:
+$$P_{i} = HP = 0,80 \cdot 43,0.10^{3} = 34400\ W$$
+**Bước 5.** Thời gian nấu chảy:
+$$\tau = \frac{Q}{HP} = \frac{2,379.10^{7}}{34400} \approx 691\ s \approx 11,5\ phút$$
+Hình: de/hinh/dudoan2027-de17-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 144,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 55,0 lít, nhiệt độ của khí là 54,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Số mol khí nitrogen tạo thành là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,32
+Lời giải: **Tóm tắt:** $m = 144,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 55,0$ lít $= 55,0.10^{- 3}$ m³; $t = 54,0$ °C.
+**Phân tích:** Dùng tỉ lệ số mol của phản ứng phân huỷ.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{144,0}{65,0} \approx 2,215\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 2,215 \approx 3,32\ mol$$
+Hình: de/hinh/dudoan2027-de17-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 144,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 55,0 lít, nhiệt độ của khí là 54,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Áp suất khí nitrogen trong túi khi phồng tối đa là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,64
+Lời giải: **Tóm tắt:** $m = 144,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 55,0$ lít $= 55,0.10^{- 3}$ m³; $t = 54,0$ °C.
+**Phân tích:** Có số mol khí, áp dụng phương trình trạng thái cho khí trong túi.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{144,0}{65,0} \approx 2,215\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 2,215 \approx 3,323\ mol$$
+**Bước 3.** Nhiệt độ tuyệt đối của khí:
+$$T = 54,0 + 273 = 327\ K$$
+**Bước 4.** Áp suất khí trong túi:
+$$p = \frac{nRT}{V} = \frac{3,323 \cdot 8,31 \cdot 327}{55,0.10^{- 3}} \approx 1,64.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de17-h3.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy truyền đi công suất điện 7,90 MW với điện áp hiệu dụng 29,5 kV trên đường dây có điện trở tổng cộng 5,5 Ω. Coi điện áp và cường độ dòng điện trên đường dây cùng pha.
+Công suất hao phí do toả nhiệt trên đường dây bằng bao nhiêu phần trăm công suất truyền đi (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 4,99
+Lời giải: **Tóm tắt:** $P = 7,90$ MW $= 7,90.10^{6}$ W; $U = 29,5$ kV $= 29,5.10^{3}$ V; $R = 5,5$ Ω.
+**Phân tích:** Hao phí toả nhiệt trên đường dây $\Delta P = I^{2}R$ với $I = P/U$.
+**Bước 1.** Cường độ hiệu dụng trên đường dây ($P = UI$):
+$$I = \frac{P}{U} = \frac{7,90.10^{6}}{29,5.10^{3}} \approx 267,8\ A$$
+**Bước 2.** Công suất hao phí do toả nhiệt:
+$$\Delta P = I^{2}R = 267,8^{2} \cdot 5,5 \approx 3,944.10^{5}\ W$$
+**Bước 3.** Phần trăm hao phí:
+$$\frac{\Delta P}{P} \cdot 100\% = \frac{3,944.10^{5}}{7,90.10^{6}} \cdot 100\% \approx 4,99\%$$
+Hình: de/hinh/dudoan2027-de17-h4.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy truyền đi công suất điện 7,90 MW với điện áp hiệu dụng 29,5 kV trên đường dây có điện trở tổng cộng 5,5 Ω. Coi điện áp và cường độ dòng điện trên đường dây cùng pha.
+Nếu tăng điện áp truyền đi lên 2,0 lần, giữ nguyên công suất truyền đi, thì công suất hao phí trên đường dây là bao nhiêu kilôwatt (kW) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 98,6
+Lời giải: **Tóm tắt:** $P = 7,90$ MW $= 7,90.10^{6}$ W; $U = 29,5$ kV $= 29,5.10^{3}$ V; $R = 5,5$ Ω; $U\prime = 2,0U$; P không đổi.
+**Phân tích:** P không đổi thì hao phí tỉ lệ nghịch với bình phương điện áp truyền đi.
+**Bước 1.** Cường độ hiệu dụng trên đường dây ($P = UI$):
+$$I = \frac{P}{U} = \frac{7,90.10^{6}}{29,5.10^{3}} \approx 267,8\ A$$
+**Bước 2.** Công suất hao phí do toả nhiệt:
+$$\Delta P = I^{2}R = 267,8^{2} \cdot 5,5 \approx 3,944.10^{5}\ W$$
+**Bước 3.** Vì công suất truyền đi không đổi nên hao phí tỉ lệ nghịch với $U^{2}$:
+$$\Delta P = \frac{P^{2}R}{U^{2}} \Rightarrow \frac{\Delta P\prime}{\Delta P} = \frac{1}{2,0^{2}}$$
+**Bước 4.** Công suất hao phí lúc sau:
+$$\Delta P\prime = \frac{3,944.10^{5}}{2,0^{2}} \approx 9,861.10^{4}\ W \approx 98,6\ kW$$
+Hình: de/hinh/dudoan2027-de17-h4.png

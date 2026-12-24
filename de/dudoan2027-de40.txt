@@ -1,0 +1,286 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 40
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Đơn vị của nhiệt dung riêng trong hệ SI là
+A. J.kg/K.
+B. J.
+C. J/K.
+*D. J/(kg.K).
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $c = \frac{Q}{m\Delta T}$: đơn vị của $Q$ là J, của $m$ là kg, của $\Delta T$ là K.
+Vậy đơn vị của nhiệt dung riêng là J/(kg.K); còn J/kg là đơn vị của nhiệt nóng chảy riêng, nhiệt hoá hơi riêng. **Chọn D**
+
+Câu 2. Độ lớn lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện trong từ trường đều
+A. lớn nhất khi đoạn dây song song với đường sức từ.
+*B. tỉ lệ thuận với cường độ dòng điện.
+C. tỉ lệ nghịch với chiều dài đoạn dây.
+D. tỉ lệ nghịch với cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Độ lớn lực từ: $F = BI\ell\, sin\ \alpha$.
+Khi $B$, $\ell$, $\alpha$ không đổi thì $F$ tỉ lệ thuận với $I$. **Chọn B**
+
+Câu 3. Khó nén chất lỏng hơn nhiều so với chất khí vì ở chất lỏng, các phân tử
+A. đứng yên nên không thể lại gần nhau.
+B. không tương tác với nhau.
+*C. ở gần nhau hơn nên đẩy nhau mạnh khi bị nén.
+D. ở xa nhau hơn nên khó lại gần nhau.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể lỏng các phân tử đã ở gần nhau, khi nén khoảng cách giảm thì lực đẩy giữa chúng rất mạnh. **Chọn C**
+
+Câu 4. Một mẫu chất phóng xạ được nung nóng mạnh. Chu kì bán rã của chất này
+A. tăng lên.
+*B. không đổi.
+C. bằng không.
+D. giảm đi.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Chu kì bán rã là đặc trưng của hạt nhân, không phụ thuộc nhiệt độ, áp suất hay trạng thái hoá học. **Chọn B**
+
+Câu 5. Trong quá trình nước ở 100 °C hoá hơi hoàn toàn thành hơi nước ở 100 °C, đại lượng nào sau đây tăng?
+A. Khối lượng của mỗi phân tử.
+B. Động năng trung bình của các phân tử.
+C. Nhiệt độ của khối nước.
+*D. Thế năng tương tác giữa các phân tử.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nhiệt lượng cung cấp dùng để phá vỡ liên kết, làm các phân tử ra xa nhau, thế năng tương tác tăng; nhiệt độ và động năng trung bình của phân tử không đổi. **Chọn D**
+
+Câu 6. Một phản ứng hạt nhân toả năng lượng khi tổng khối lượng các hạt trước phản ứng
+A. nhỏ hơn tổng khối lượng các hạt sau phản ứng.
+B. bằng tổng số nucleon sau phản ứng.
+*C. lớn hơn tổng khối lượng các hạt sau phản ứng.
+D. bằng tổng khối lượng các hạt sau phản ứng.
+Lời giải: **Kiến thức:** Bảo toàn số nucleon, điện tích, năng lượng toàn phần, động lượng.
+Phần khối lượng giảm đi chuyển thành năng lượng toả ra theo hệ thức E = mc². **Chọn C**
+
+Câu 7. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+A. Áp suất của khối khí tăng.
+*B. Khối lượng riêng của khối khí giảm.
+C. Khối khí nhận công từ môi trường.
+D. Mật độ phân tử của khối khí tăng.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Khối lượng không đổi, thể tích tăng nên khối lượng riêng giảm. **Chọn B**
+
+Câu 8. Dòng điện xoay chiều chạy qua một điện trở. Trong một chu kì, dòng điện
+A. không đổi chiều.
+B. đổi chiều một lần.
+*C. đổi chiều hai lần.
+D. không toả nhiệt trên điện trở.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Trong một chu kì cường độ dòng điện đổi dấu hai lần nên dòng điện đổi chiều hai lần. **Chọn C**
+
+Câu 9. Tính chất nào sau đây không phải là tính chất của các phân tử khí lí tưởng?
+A. Va chạm vào thành bình gây áp suất.
+B. Chuyển động hỗn loạn, không ngừng.
+C. Có kích thước rất nhỏ so với khoảng cách giữa chúng.
+*D. Hút nhau với lực đáng kể khi ở xa nhau.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Trong mô hình khí lí tưởng, lực tương tác giữa các phân tử được bỏ qua, trừ khi va chạm. **Chọn D**
+
+Câu 10. Khinh khí cầu bay lên được khi đốt nóng không khí bên trong vì không khí nóng trong khí cầu có
+*A. khối lượng riêng nhỏ hơn không khí bên ngoài.
+B. khối lượng riêng lớn hơn không khí bên ngoài.
+C. khối lượng mỗi phân tử nhỏ hơn bên ngoài.
+D. áp suất nhỏ hơn nhiều so với bên ngoài.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất trong và ngoài xấp xỉ nhau, nhiệt độ bên trong cao hơn nên khối lượng riêng nhỏ hơn, lực đẩy của không khí thắng trọng lượng. **Chọn A**
+
+Câu 11. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Lực từ sinh công làm hạt chuyển động nhanh dần.
+B. Lực từ cùng phương với vận tốc của hạt.
+*C. Lực từ không sinh công.
+D. Vận tốc của hạt không đổi.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ luôn vuông góc với vận tốc của hạt nên công của lực từ bằng không.
+Vận tốc và động lượng của hạt có độ lớn không đổi nhưng hướng thay đổi liên tục. **Chọn C**
+
+Câu 12. Rút nhanh một nam châm ra khỏi cuộn dây kín, so với khi rút chậm, dòng điện cảm ứng trong cuộn dây có cường độ
+*A. lớn hơn vì từ thông biến thiên nhanh hơn.
+B. như nhau vì độ biến thiên từ thông như nhau.
+C. lớn hơn vì điện trở cuộn dây giảm.
+D. bằng không vì nam châm không chạm cuộn dây.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Độ biến thiên từ thông như nhau nhưng xảy ra trong thời gian ngắn hơn nên suất điện động và dòng điện cảm ứng lớn hơn. **Chọn A**
+
+Câu 13. Để tăng từ thông cực đại qua một khung dây phẳng đặt trong từ trường đều, có thể
+A. tăng khối lượng khung dây.
+B. thay khung bằng dây dẫn điện kém hơn.
+*C. tăng diện tích khung dây.
+D. đặt mặt phẳng khung song song với đường sức từ.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Φ₀ = NBS nên tăng diện tích, số vòng dây hoặc cảm ứng từ thì từ thông cực đại tăng. **Chọn C**
+
+Câu 14. Không nên phơi bình ga mini hoặc bình xịt dưới trời nắng gắt vì khi nhiệt độ tăng, khí trong bình có
+A. áp suất giảm, làm bình bị móp.
+B. khối lượng riêng tăng, làm nặng bình.
+C. số phân tử tăng, làm nổ bình.
+*D. áp suất tăng, có thể làm nổ bình.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Bình kín có thể tích gần như không đổi nên nhiệt độ tăng làm áp suất tăng, có thể vượt giới hạn chịu đựng của vỏ bình. **Chọn D**
+
+Câu 15. Trong hệ thức ΔU = A + Q của định luật I nhiệt động lực học, khối khí nhận nhiệt lượng và thực hiện công lên môi trường khi
+A. Q \< 0 và A \< 0.
+*B. Q > 0 và A \< 0.
+C. Q \< 0 và A > 0.
+D. Q > 0 và A > 0.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nhận nhiệt lượng thì Q > 0; thực hiện công lên môi trường thì A \< 0. **Chọn B**
+
+Câu 16. Hai hạt nhân M và N có cùng số nucleon. Độ hụt khối của M lớn hơn của N. Phát biểu nào sau đây là đúng?
+*A. Hạt nhân M bền vững hơn hạt nhân N.
+B. Năng lượng liên kết riêng của hai hạt nhân bằng nhau.
+C. Hai hạt nhân có cùng khối lượng.
+D. Hạt nhân N bền vững hơn hạt nhân M.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Độ hụt khối lớn hơn thì năng lượng liên kết lớn hơn; cùng số nucleon nên năng lượng liên kết riêng của M lớn hơn, M bền hơn. **Chọn A**
+
+Câu 17. Đun cùng một lượng nước đến sôi bằng hai bếp có công suất khác nhau, trong cùng điều kiện. Khi nước đang sôi, với bếp có công suất lớn hơn thì
+A. nước hoá hơi chậm hơn, nhiệt độ sôi như nhau.
+*B. nước hoá hơi nhanh hơn, nhiệt độ sôi như nhau.
+C. nước hoá hơi như nhau, nhiệt độ sôi như nhau.
+D. nước hoá hơi như nhau, nhiệt độ sôi cao hơn.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nhiệt độ sôi phụ thuộc áp suất, không phụ thuộc công suất bếp. Công suất lớn hơn thì mỗi giây nước nhận nhiều nhiệt lượng hơn nên hoá hơi nhanh hơn. **Chọn B**
+
+Câu 18. Hai vật X và Y làm từ cùng một chất, khối lượng của X lớn hơn của Y. Hai vật nhận nhiệt lượng bằng nhau và không chuyển thể. Phát biểu nào sau đây là đúng?
+*A. Độ tăng nhiệt độ của X nhỏ hơn của Y.
+B. Nhiệt dung riêng của X lớn hơn của Y.
+C. Nhiệt độ cuối của X chắc chắn thấp hơn của Y.
+D. Độ tăng nhiệt độ của X lớn hơn của Y.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+$\Delta T = \frac{Q}{mc}$; cùng Q và c, vật có khối lượng lớn hơn có độ tăng nhiệt độ nhỏ hơn. Không biết nhiệt độ ban đầu nên không so sánh được nhiệt độ cuối. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pít-tông cách nhiệt có thể dịch chuyển không ma sát như hình vẽ. Mỗi ngăn chứa một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Dùng một dây điện trở nhỏ làm nóng khí ở ngăn 1, pít-tông dịch chuyển chậm về phía ngăn 2 rồi dừng lại.
+Hình: de/hinh/dudoan2027-de40-h1.png
+a) Mật độ phân tử khí ở ngăn 1 tăng. (S)
+b) Nhiệt lượng khối khí ở ngăn 1 nhận được lớn hơn độ tăng nội năng của nó. (Đ)
+c) Khi pít-tông dừng lại, áp suất khí ở ngăn 1 lớn hơn ở ngăn 2. (S)
+d) Nhiệt độ của khối khí ở ngăn 2 tăng. (Đ)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Sai.** Thể tích ngăn 1 tăng, số phân tử không đổi nên mật độ phân tử giảm.
+**b) Đúng.** Khí ngăn 1 vừa tăng nội năng vừa thực hiện công lên pít-tông.
+**c) Sai.** Pít-tông cân bằng, không ma sát nên áp suất hai ngăn bằng nhau.
+**d) Đúng.** Ngăn 2 cách nhiệt (Q = 0) và nhận công nên nội năng, nhiệt độ tăng.
+
+Câu 2. Thả một miếng đồng nóng vào cốc nước ở nhiệt độ phòng. Sau một thời gian, miếng đồng và nước cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt với cốc và môi trường. Biết nhiệt dung riêng của đồng nhỏ hơn nhiệt dung riêng của nước và khối lượng miếng đồng nhỏ hơn khối lượng nước.
+a) Miếng đồng ngừng truyền nhiệt lượng cho nước khi nội năng của hai vật bằng nhau. (S)
+b) Độ giảm nhiệt độ của miếng đồng lớn hơn độ tăng nhiệt độ của nước. (Đ)
+c) Khi cân bằng nhiệt, miếng đồng và nước chứa nhiệt lượng bằng nhau. (S)
+d) Nội năng của miếng đồng giảm, nội năng của nước tăng. (Đ)
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+**a) Sai.** Sự truyền nhiệt dừng khi nhiệt độ của hai vật bằng nhau.
+**b) Đúng.** Tích mc của đồng nhỏ hơn của nước và nhiệt lượng bằng nhau nên ΔT của đồng lớn hơn.
+**c) Sai.** Vật không chứa nhiệt lượng; khi cân bằng hai vật có cùng nhiệt độ.
+**d) Đúng.** Miếng đồng toả nhiệt lượng, nước thu nhiệt lượng.
+
+Câu 3. Sóng điện từ được ứng dụng rộng rãi trong thông tin liên lạc. Năm 1887, Heinrich Hertz đã làm thí nghiệm phát và thu sóng điện từ, xác nhận dự đoán lí thuyết trước đó của Maxwell.
+a) Tại một điểm có sóng điện từ truyền qua theo phương thẳng đứng, cường độ điện trường có thể hướng thẳng đứng. (S)
+b) Sóng điện từ là sóng dọc vì cảm ứng từ dao động dọc theo phương truyền sóng. (S)
+c) Ánh sáng nhìn thấy là sóng điện từ. (Đ)
+d) Sóng điện từ truyền được trong chân không. (Đ)
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+**a) Sai.** Cường độ điện trường luôn vuông góc với phương truyền nên phải nằm ngang.
+**b) Sai.** E và B đều vuông góc với phương truyền nên sóng điện từ là sóng ngang.
+**c) Đúng.** Ánh sáng nhìn thấy là một dải trong thang sóng điện từ.
+**d) Đúng.** Khác với sóng cơ, sóng điện từ không cần môi trường truyền.
+
+Câu 4. Cho chùm tia phóng xạ gồm ba loại tia alpha, beta trừ và gamma đi vào vùng không gian giữa hai bản kim loại phẳng tích điện trái dấu như hình vẽ. Thí nghiệm đặt trong chân không.
+Hình: de/hinh/dudoan2027-de40-h2.png
+a) Trong ba loại tia, tia alpha có khả năng đâm xuyên mạnh nhất. (S)
+b) Tia gamma truyền thẳng, không bị lệch. (Đ)
+c) Tia beta trừ là các electron ở lớp vỏ nguyên tử bị bứt ra. (S)
+d) Tia beta trừ bị lệch nhiều hơn tia alpha. (Đ)
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+**a) Sai.** Tia alpha đâm xuyên yếu nhất, một tờ giấy có thể chặn được.
+**b) Đúng.** Tia gamma là sóng điện từ, không mang điện.
+**c) Sai.** Electron được tạo ra trong hạt nhân khi một neutron biến thành proton.
+**d) Đúng.** Electron có khối lượng rất nhỏ so với hạt alpha nên bị lệch nhiều hơn.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một bình oxygen y tế có dung tích 12,0 lít chứa khí oxygen ở áp suất $1,{29.10}^{7}$ Pa và nhiệt độ 23,0 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Khối lượng oxygen trong bình là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,01
+Lời giải: **Tóm tắt:** $V = 12,0$ lít $= 12,0.10^{- 3}$ m³; $p = 1,29.10^{7}$ Pa; $t = 23,0$ °C; $M = 32,0$ g/mol.
+**Phân tích:** Áp dụng phương trình trạng thái của khí lí tưởng.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 23,0 + 273 = 296\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,29.10^{7} \cdot 12,0.10^{- 3}}{8,31 \cdot 296} \approx 62,93\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 62,93 \cdot 32,0.10^{- 3} \approx 2,01\ kg$$
+Hình: de/hinh/dudoan2027-de40-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một bình oxygen y tế có dung tích 12,0 lít chứa khí oxygen ở áp suất $1,{29.10}^{7}$ Pa và nhiệt độ 23,0 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Sau một thời gian sử dụng, áp suất khí trong bình bằng 69% áp suất ban đầu. Khối lượng oxygen đã sử dụng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,62
+Lời giải: **Tóm tắt:** $V = 12,0$ lít $= 12,0.10^{- 3}$ m³; $p = 1,29.10^{7}$ Pa; $t = 23,0$ °C; $M = 32,0$ g/mol; Áp suất còn lại: $p\prime = 0,69p$.
+**Phân tích:** V và T không đổi nên khối lượng khí tỉ lệ thuận với áp suất.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 23,0 + 273 = 296\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,29.10^{7} \cdot 12,0.10^{- 3}}{8,31 \cdot 296} \approx 62,93\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 62,93 \cdot 32,0.10^{- 3} \approx 2,014\ kg$$
+**Bước 4.** V, T không đổi nên khối lượng còn lại tỉ lệ với áp suất:
+$$\frac{m\prime}{m} = \frac{p\prime}{p} = 0,69$$
+**Bước 5.** Khối lượng oxygen đã sử dụng:
+$$\Delta m = (1 - 0,69)m = 0,31 \cdot 2,014 \approx 0,62\ kg$$
+Hình: de/hinh/dudoan2027-de40-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một thanh kim loại khối lượng 52,0 g, dài 19,0 cm đặt nằm ngang trên hai ray dẫn điện song song, vuông góc với hai ray. Hai ray nằm trên mặt phẳng nghiêng góc 21,0° so với phương ngang. Hệ thống đặt trong từ trường đều có cảm ứng từ thẳng đứng, độ lớn 0,530 T. Bỏ qua ma sát. Lấy $g = 9,80$ m/s².
+Để thanh nằm yên, cường độ dòng điện chạy qua thanh phải là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de40-h4.png
+Đáp án: 1,94
+Lời giải: **Tóm tắt:** $m = 52,0$ g $= 52,0.10^{- 3}$ kg; $\ell = 19,0$ cm $= 0,190$ m; $\theta = 21,0{^\circ}$; $B = 0,530$ T (thẳng đứng); $g = 9,80$ m/s².
+**Phân tích:** Phân tích lực: trọng lực, phản lực của ray (vuông góc ray) và lực từ (nằm ngang vì B thẳng đứng). Chiếu lên phương mặt phẳng nghiêng.
+**Bước 1.** $B$ thẳng đứng, thanh nằm ngang nên lực từ $F$ có phương nằm ngang:
+$$F = BI\ell$$
+**Bước 2.** Thanh nằm yên. Chiếu các lực lên phương mặt phẳng nghiêng:
+$$F\, cos\ \theta = mg\, sin\ \theta$$
+**Bước 3.** Suy ra cường độ dòng điện:
+$$I = \frac{mg\, tan\ \theta}{B\ell}$$
+**Bước 4.** Thay số:
+$$I = \frac{52,0.10^{- 3} \cdot 9,80 \cdot \, tan\ 21,0{^\circ}}{0,530 \cdot 0,190} \approx 1,94\ A$$
+Hình: de/hinh/dudoan2027-de40-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một thanh kim loại khối lượng 52,0 g, dài 19,0 cm đặt nằm ngang trên hai ray dẫn điện song song, vuông góc với hai ray. Hai ray nằm trên mặt phẳng nghiêng góc 21,0° so với phương ngang. Hệ thống đặt trong từ trường đều có cảm ứng từ thẳng đứng, độ lớn 0,530 T. Bỏ qua ma sát. Lấy $g = 9,80$ m/s².
+Nếu cường độ dòng điện gấp 1,5 lần giá trị ở câu trên (cùng chiều) thì ngay sau đó thanh có gia tốc bằng bao nhiêu m/s² (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de40-h4.png
+Đáp án: 1,76
+Lời giải: **Tóm tắt:** $m = 52,0$ g $= 52,0.10^{- 3}$ kg; $\ell = 19,0$ cm $= 0,190$ m; $\theta = 21,0{^\circ}$; $B = 0,530$ T (thẳng đứng); $g = 9,80$ m/s²; $I\prime = 1,5I$ (cùng chiều).
+**Phân tích:** Lực từ tăng nên thanh bị đẩy lên dốc; áp dụng định luật II Newton theo phương mặt phẳng nghiêng.
+**Bước 1.** Khi thanh nằm yên (câu trước):
+$$BI\ell\, cos\ \theta = mg\, sin\ \theta$$
+**Bước 2.** Khi dòng điện là $I\prime$, theo phương mặt phẳng nghiêng (chiều dương hướng lên):
+$$ma = BI\prime\ell\, cos\ \theta - mg\, sin\ \theta$$
+**Bước 3.** Vì $I\prime = 1,5I$ nên $BI\prime\ell\, cos\ \theta = 1,5mg\, sin\ \theta$, suy ra:
+$$a = (1,5 - 1)g\, sin\ \theta$$
+**Bước 4.** Thay số:
+$$a = 0,5 \cdot 9,80 \cdot \, sin\ 21,0{^\circ} \approx 1,76\ m/s²$$
+Hình: de/hinh/dudoan2027-de40-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một nguồn cobalt 60 dùng để chiếu xạ khử khuẩn dụng cụ y tế có độ phóng xạ ban đầu 170 TBq. Chu kì bán rã của cobalt 60 là 5,27 năm.
+Sau 3,5 năm, độ phóng xạ của nguồn đã giảm bao nhiêu phần trăm so với ban đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 36,9
+Lời giải: **Tóm tắt:** $T = 5,27$ năm; $t = 3,5$ năm.
+**Phân tích:** Tính phần còn lại trước, sau đó suy ra phần đã giảm.
+**Bước 1.** Tỉ số độ phóng xạ còn lại:
+$$\frac{H}{H_{0}} = 2^{- t/T} = 2^{- 3,5/5,27} \approx 0,6311$$
+**Bước 2.** Phần trăm độ phóng xạ đã giảm:
+$$\frac{H_{0} - H}{H_{0}} = (1 - 0,6311) \cdot 100\% \approx 36,9\%$$
+Hình: de/hinh/dudoan2027-de40-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một nguồn cobalt 60 dùng để chiếu xạ khử khuẩn dụng cụ y tế có độ phóng xạ ban đầu 170 TBq. Chu kì bán rã của cobalt 60 là 5,27 năm.
+Phải thay nguồn khi độ phóng xạ chỉ còn 42% giá trị ban đầu. Thời gian sử dụng nguồn là bao nhiêu năm (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 6,6
+Lời giải: **Tóm tắt:** $T = 5,27$ năm; $H = 0,42H_{0}$.
+**Phân tích:** Từ quy luật giảm độ phóng xạ suy ra thời gian.
+**Bước 1.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T}$$
+**Bước 2.** Suy ra thời gian sử dụng:
+$$t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 5,27 \cdot \log_{2}\frac{100}{42} \approx 6,6\ năm$$
+Hình: de/hinh/dudoan2027-de40-h8.png

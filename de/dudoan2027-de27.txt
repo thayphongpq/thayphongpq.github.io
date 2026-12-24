@@ -1,0 +1,288 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 27
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Nội năng của một vật phụ thuộc vào
+A. vận tốc và độ cao của vật.
+B. thể tích và độ cao của vật.
+*C. nhiệt độ và thể tích của vật.
+D. nhiệt độ và vận tốc của vật.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Động năng phân tử phụ thuộc nhiệt độ, thế năng phân tử phụ thuộc khoảng cách giữa các phân tử (thể tích), nên nội năng phụ thuộc nhiệt độ và thể tích. **Chọn C**
+
+Câu 2. Khi truyền tải điện năng đi xa, người ta tăng điện áp ở nơi phát nhằm
+A. tăng điện trở của đường dây.
+*B. giảm hao phí do toả nhiệt trên đường dây.
+C. tăng cường độ dòng điện trên đường dây.
+D. tăng tần số dòng điện.
+Lời giải: **Kiến thức:** Hao phí $\Delta P = I^{2}R$ với $I = P/U$: tăng U n lần thì hao phí giảm $n^{2}$ lần.
+Cùng công suất, điện áp cao hơn thì cường độ dòng điện nhỏ hơn nên hao phí toả nhiệt I²R giảm. **Chọn B**
+
+Câu 3. Trường hợp nào sau đây trong vòng dây dẫn kín không có dòng điện cảm ứng?
+*A. Nam châm và vòng dây đứng yên so với nhau.
+B. Quay vòng dây trong từ trường của nam châm.
+C. Đưa nam châm lại gần vòng dây.
+D. Bóp méo vòng dây đặt trong từ trường của nam châm.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Nam châm và vòng dây đứng yên so với nhau thì từ thông qua vòng dây không đổi nên không có dòng điện cảm ứng. **Chọn A**
+
+Câu 4. Khi nói về từ trường, phát biểu nào sau đây là đúng?
+A. Từ trường tác dụng lực từ lên điện tích đứng yên.
+*B. Từ trường tác dụng lực từ lên nam châm đặt trong nó.
+C. Điện tích đứng yên tạo ra từ trường.
+D. Một dòng điện thẳng tạo ra từ trường đều xung quanh nó.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Biểu hiện của từ trường là tác dụng lực từ lên nam châm, dòng điện đặt trong nó. **Chọn B**
+
+Câu 5. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+A. Đặt mạch kín đứng yên trong từ trường đều không đổi thì có dòng điện cảm ứng.
+B. Từ thông qua mạch càng lớn thì dòng điện cảm ứng càng lớn.
+*C. Từ thông biến thiên càng nhanh thì suất điện động cảm ứng càng lớn.
+D. Từ trường của dòng điện cảm ứng luôn ngược chiều từ trường ban đầu.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Theo định luật Faraday, độ lớn suất điện động tỉ lệ với tốc độ biến thiên từ thông. **Chọn C**
+
+Câu 6. Chu kì bán rã của một chất phóng xạ là khoảng thời gian để
+A. khối lượng mẫu bằng không.
+*B. một nửa số hạt nhân ban đầu phân rã.
+C. toàn bộ số hạt nhân ban đầu phân rã.
+D. một hạt nhân bất kì chắc chắn phân rã.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Sau một chu kì bán rã, số hạt nhân chưa phân rã còn một nửa so với ban đầu. **Chọn B**
+
+Câu 7. La bàn chỉ hướng Bắc -- Nam vì kim la bàn chịu tác dụng của
+A. lực ma sát với không khí.
+B. trọng trường Trái Đất.
+C. điện trường của khí quyển.
+*D. từ trường Trái Đất.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Kim la bàn là một nam châm nhỏ, định hướng theo từ trường Trái Đất. **Chọn D**
+
+Câu 8. Trường hợp nào sau đây nội năng của vật tăng chủ yếu do nhận công?
+A. Vải nóng lên khi bàn là nóng đặt lên trên.
+*B. Khí trong xilanh nóng lên khi bị nén nhanh.
+C. Viên đá ấm lên khi để ngoài không khí.
+D. Nước nóng lên khi được phơi dưới nắng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khi cọ xát hoặc nén khí, vật nhận công nên nội năng tăng. Các trường hợp còn lại vật nóng lên do nhận nhiệt lượng. **Chọn B**
+
+Câu 9. Phát biểu nào sau đây về nội năng là đúng?
+A. Nội năng của vật tăng khi vật được nâng lên cao mà nhiệt độ không đổi.
+B. Nội năng của vật bằng nhiệt lượng mà vật chứa.
+C. Chỉ có truyền nhiệt mới làm thay đổi nội năng của vật.
+*D. Có thể làm tăng nội năng của vật bằng cách thực hiện công lên vật.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Khi vật nhận công (và không toả nhiệt), nội năng của vật tăng. **Chọn D**
+
+Câu 10. Khi nước lỏng trong khay đông đặc thành nước đá ở 0 °C trong tủ lạnh, nội năng của khối nước
+A. tăng vì khối nước toả nhiệt lượng.
+B. không đổi vì nhiệt độ không đổi.
+*C. giảm vì khối nước toả nhiệt lượng.
+D. tăng vì các phân tử liên kết chặt hơn.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Khi đông đặc, khối nước toả nhiệt lượng, nhiệt độ không đổi nên động năng phân tử không đổi, thế năng phân tử giảm nên nội năng giảm. **Chọn C**
+
+Câu 11. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Chất lỏng có hình dạng xác định nhưng không có thể tích xác định.
+B. Chất khí có thể tích xác định nhưng không có hình dạng xác định.
+*C. Các phân tử cấu tạo nên vật chuyển động không ngừng.
+D. Ở thể khí, các phân tử sắp xếp có trật tự.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Đây là một nội dung của mô hình động học phân tử về cấu tạo chất. **Chọn C**
+
+Câu 12. Hai khối khí lí tưởng cùng loại, cùng khối lượng, cùng thể tích. Khối khí có nhiệt độ cao hơn có
+A. khối lượng riêng lớn hơn.
+B. mật độ phân tử lớn hơn.
+C. số phân tử nhiều hơn.
+*D. áp suất lớn hơn.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Cùng n, V nên mật độ, khối lượng riêng như nhau; p tỉ lệ thuận với T. **Chọn D**
+
+Câu 13. Quả bóng bay bơm khí nhẹ được thả lên cao thì phồng to dần rồi có thể bị vỡ. Nguyên nhân chính là do khi lên cao
+*A. áp suất khí quyển giảm.
+B. trọng lượng của bóng tăng.
+C. số phân tử khí trong bóng tăng.
+D. áp suất khí quyển tăng.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Áp suất khí quyển bên ngoài giảm nên khí trong bóng dãn nở, thể tích bóng tăng. **Chọn A**
+
+Câu 14. Dùng tay bịt kín đầu một bơm tiêm có chứa không khí rồi ấn pít-tông từ từ. Khi đó, không khí trong bơm tiêm có
+A. áp suất giảm, thể tích giảm.
+B. áp suất không đổi, thể tích giảm.
+C. nhiệt độ giảm mạnh, thể tích giảm.
+*D. áp suất tăng, thể tích giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Ấn từ từ nên nhiệt độ coi như không đổi. Thể tích giảm thì áp suất tăng theo định luật Boyle. **Chọn D**
+
+Câu 15. Một khối khí lí tưởng xác định được làm nóng ở thể tích không đổi. Phát biểu nào sau đây là đúng?
+*A. Khối khí không thực hiện công.
+B. Khoảng cách trung bình giữa các phân tử tăng.
+C. Áp suất của khối khí giảm.
+D. Mật độ phân tử tăng.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Khối khí chỉ thực hiện công khi thể tích thay đổi.
+Thể tích không đổi nên công bằng không; nội năng vẫn tăng do nhận nhiệt lượng. **Chọn A**
+
+Câu 16. Phát biểu nào sau đây về phản ứng phân hạch và phản ứng tổng hợp hạt nhân là đúng?
+A. Nhà máy điện hạt nhân hiện nay dùng phản ứng tổng hợp hạt nhân.
+*B. Trong phân hạch uranium 235, các neutron được giải phóng có thể gây phân hạch tiếp theo.
+C. Phân hạch không tuân theo bảo toàn số nucleon.
+D. Phân hạch luôn là quá trình không thể điều khiển.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Mỗi phân hạch uranium 235 giải phóng 2 đến 3 neutron.
+Các neutron này bị hạt nhân uranium 235 khác hấp thụ, gây phân hạch tiếp theo: đó là phản ứng dây chuyền. **Chọn B**
+
+Câu 17. Phát biểu nào sau đây về năng lượng liên kết và độ hụt khối của hạt nhân là đúng?
+A. Độ hụt khối của các hạt nhân đều bằng nhau.
+B. Khối lượng hạt nhân bằng tổng khối lượng các nucleon tạo thành nó.
+C. Hạt nhân có số khối càng lớn thì càng bền vững.
+*D. Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Năng lượng liên kết riêng là năng lượng liên kết tính cho một nucleon, đặc trưng cho độ bền vững. **Chọn D**
+
+Câu 18. So với ở thể rắn, lực tương tác giữa các phân tử của cùng một chất ở thể khí
+*A. yếu hơn vì các phân tử ở xa nhau hơn.
+B. mạnh hơn vì các phân tử ở xa nhau hơn.
+C. bằng nhau vì các phân tử của cùng một chất giống nhau.
+D. bằng không vì các phân tử không tương tác với nhau.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Khoảng cách trung bình giữa các phân tử càng nhỏ thì lực tương tác giữa chúng càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trước chuyến đi, người lái xe kiểm tra áp suất khí trong lốp ô tô khi lốp nguội. Sau khi xe chạy đường dài, lốp nóng lên và cảm biến cho thấy áp suất khí trong lốp tăng. Coi khí trong lốp là khí lí tưởng, thể tích lốp không đổi và lốp không bị rò khí.
+a) Áp suất tăng do các phân tử khí va chạm vào thành lốp mạnh hơn và nhiều lần hơn. (Đ)
+b) Áp suất khí trong lốp tỉ lệ thuận với nhiệt độ Celsius của khí. (S)
+c) Nếu xả bớt khí để áp suất trở về giá trị ban đầu khi lốp còn nóng thì khi nguội, áp suất trong lốp nhỏ hơn giá trị ban đầu. (Đ)
+d) Mật độ phân tử khí trong lốp tăng khi lốp nóng lên. (S)
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+**a) Đúng.** Nhiệt độ tăng làm tốc độ trung bình của phân tử tăng.
+**b) Sai.** Ở thể tích không đổi, áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
+**c) Đúng.** Lượng khí đã giảm; khi về nhiệt độ ban đầu, áp suất nhỏ hơn ban đầu.
+**d) Sai.** Số phân tử và thể tích không đổi nên mật độ phân tử không đổi.
+
+Câu 2. Hai mẫu chất phóng xạ X và Y ban đầu có số hạt nhân bằng nhau. Chu kì bán rã của X nhỏ hơn chu kì bán rã của Y.
+a) Có thể kéo dài chu kì bán rã của X bằng cách bảo quản lạnh. (S)
+b) Sau một khoảng thời gian đủ dài, độ phóng xạ của mẫu X có thể nhỏ hơn của mẫu Y. (Đ)
+c) Hằng số phóng xạ của X lớn hơn của Y. (Đ)
+d) Sau cùng một khoảng thời gian, số hạt nhân còn lại của hai mẫu bằng nhau. (S)
+Lời giải: **Kiến thức:** $H = \lambda N$, $\lambda = ln\ 2/T$: T càng nhỏ, phân rã càng nhanh.
+**a) Sai.** Chu kì bán rã không phụ thuộc nhiệt độ.
+**b) Đúng.** X phân rã nhanh nên số hạt nhân còn lại rất ít, độ phóng xạ giảm nhanh hơn.
+**c) Đúng.** λ = ln2/T, T nhỏ hơn thì λ lớn hơn.
+**d) Sai.** X phân rã nhanh hơn nên còn lại ít hơn.
+
+Câu 3. Một nhóm học sinh cho rằng: Dòng điện cảm ứng trong cuộn dây chỉ xuất hiện khi nam châm chuyển động, không xuất hiện khi cuộn dây chuyển động. Để kiểm tra, nhóm nối cuộn dây với điện kế nhạy như hình vẽ rồi thực hiện các bước:
+(1) Giữ cuộn dây đứng yên, đưa nam châm lại gần rồi ra xa cuộn dây.
+(2) Giữ nam châm đứng yên, đưa cuộn dây lại gần rồi ra xa nam châm.
+(3) Cho nam châm và cuộn dây cùng chuyển động với cùng vận tốc.
+Kết quả: kim điện kế lệch ở bước (1) và bước (2), không lệch ở bước (3).
+Hình: de/hinh/dudoan2027-de27-h1.png
+a) Kết quả thí nghiệm bác bỏ ý kiến của nhóm học sinh. (Đ)
+b) Ở bước (1), khi đưa nam châm lại gần và ra xa, kim điện kế lệch về cùng một phía. (S)
+c) Ở bước (3), từ thông qua cuộn dây không đổi. (Đ)
+d) Dòng điện cảm ứng còn tồn tại rất lâu sau khi nam châm dừng lại. (S)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Đúng.** Ở bước (2) cuộn dây chuyển động, nam châm đứng yên vẫn có dòng điện cảm ứng.
+**b) Sai.** Từ thông tăng rồi giảm nên dòng điện cảm ứng đổi chiều, kim lệch về hai phía ngược nhau.
+**c) Đúng.** Nam châm và cuộn dây đứng yên so với nhau nên từ thông không biến thiên.
+**d) Sai.** Khi nam châm dừng, từ thông không biến thiên nên dòng điện cảm ứng mất.
+
+Câu 4. Đun hai cốc nước giống nhau bằng hai bếp giống nhau. Cốc X chứa lượng nước ít hơn cốc Y. Ban đầu nước trong hai cốc có cùng nhiệt độ. Bỏ qua nhiệt lượng hao phí và sự bay hơi trước khi sôi.
+a) Nước trong cốc X sôi trước nước trong cốc Y. (Đ)
+b) Trong khi nước đang sôi, động năng trung bình của các phân tử nước tăng dần. (S)
+c) Khi nước ở cả hai cốc bắt đầu sôi, nước trong cốc Y đã nhận nhiệt lượng nhiều hơn. (Đ)
+d) Trong cùng thời gian đun, nước trong hai cốc nhận nhiệt lượng bằng nhau. (Đ)
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+**a) Đúng.** Cùng công suất, khối lượng nhỏ hơn thì nhiệt độ tăng nhanh hơn.
+**b) Sai.** Nhiệt độ không đổi nên động năng trung bình của các phân tử không đổi.
+**c) Đúng.** Q = mcΔT, cùng ΔT, cốc Y có khối lượng lớn hơn nên cần nhiệt lượng lớn hơn.
+**d) Đúng.** Hai bếp giống nhau nên cung cấp nhiệt lượng như nhau trong cùng thời gian.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một thợ lặn mang bình khí nén có dung tích 13,5 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $2,{20.10}^{5}$ Pa, không khí trong bình có áp suất $2,{15.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 29,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong bình khi bắt đầu làm việc là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,35
+Lời giải: **Tóm tắt:** Bình: $V = 13,5$ lít $= 13,5.10^{- 3}$ m³; $p_{1} = 2,15.10^{7}$ Pa; Nhiệt độ $29,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 2,20.10^{5}$ Pa.
+**Phân tích:** Áp dụng phương trình trạng thái $pV = nRT$ để tìm số mol, rồi đổi sang khối lượng.
+**Bước 1.** Nhiệt độ tuyệt đối của không khí trong bình:
+$$T = 29,0 + 273 = 302\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol không khí trong bình:
+$$n = \frac{p_{1}V}{RT} = \frac{2,15.10^{7} \cdot 13,5.10^{- 3}}{8,31 \cdot 302} \approx 115,65\ mol$$
+**Bước 3.** Khối lượng không khí trong bình:
+$$m = nM = 115,65 \cdot 29,0.10^{- 3} \approx 3,35\ kg$$
+Hình: de/hinh/dudoan2027-de27-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một thợ lặn mang bình khí nén có dung tích 13,5 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $2,{20.10}^{5}$ Pa, không khí trong bình có áp suất $2,{15.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 29,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Mỗi phút thợ lặn hít vào 19,5 lít không khí ở áp suất $2,{20.10}^{5}$ Pa. Để an toàn, thợ lặn phải bắt đầu nổi lên khi áp suất khí trong bình giảm còn $5,{00.10}^{6}$ Pa. Thời gian làm việc tối đa là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 51,9
+Lời giải: **Tóm tắt:** Bình: $V = 13,5$ lít $= 13,5.10^{- 3}$ m³; $p_{1} = 2,15.10^{7}$ Pa; Nhiệt độ $29,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 2,20.10^{5}$ Pa; Mỗi phút hít $19,5$ lít ở áp suất $p$; dừng khi $p_{2} = 5,00.10^{6}$ Pa.
+**Phân tích:** Nhiệt độ không đổi nên số mol khí tỉ lệ với tích $pV$: lượng khí đã dùng ứng với phần áp suất giảm $(p_{1} - p_{2})$ của bình.
+**Bước 1.** Độ giảm áp suất cho phép của khí trong bình:
+$$p_{1} - p_{2} = 2,15.10^{7} - 5,00.10^{6} = 1,650.10^{7}\ Pa$$
+**Bước 2.** Gọi $V\prime$ là thể tích lượng khí đã dùng ở áp suất $p$ của nước. Nhiệt độ không đổi nên:
+$$(p_{1} - p_{2})V = pV\prime$$
+**Bước 3.** Thể tích khí đã dùng:
+$$V\prime = \frac{(p_{1} - p_{2})V}{p} = \frac{1,650.10^{7} \cdot 13,5}{2,20.10^{5}} \approx 1012,5\ lít$$
+**Bước 4.** Thời gian làm việc tối đa:
+$$t = \frac{V\prime}{19,5} = \frac{1012,5}{19,5} \approx 51,9\ phút$$
+Hình: de/hinh/dudoan2027-de27-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một thanh kim loại khối lượng 33,0 g, dài 39,0 cm đặt nằm ngang trên hai ray dẫn điện song song, vuông góc với hai ray. Hai ray nằm trên mặt phẳng nghiêng góc 24,0° so với phương ngang. Hệ thống đặt trong từ trường đều có cảm ứng từ thẳng đứng, độ lớn 0,590 T. Bỏ qua ma sát. Lấy $g = 9,80$ m/s².
+Để thanh nằm yên, cường độ dòng điện chạy qua thanh phải là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de27-h4.png
+Đáp án: 0,63
+Lời giải: **Tóm tắt:** $m = 33,0$ g $= 33,0.10^{- 3}$ kg; $\ell = 39,0$ cm $= 0,390$ m; $\theta = 24,0{^\circ}$; $B = 0,590$ T (thẳng đứng); $g = 9,80$ m/s².
+**Phân tích:** Phân tích lực: trọng lực, phản lực của ray (vuông góc ray) và lực từ (nằm ngang vì B thẳng đứng). Chiếu lên phương mặt phẳng nghiêng.
+**Bước 1.** $B$ thẳng đứng, thanh nằm ngang nên lực từ $F$ có phương nằm ngang:
+$$F = BI\ell$$
+**Bước 2.** Thanh nằm yên. Chiếu các lực lên phương mặt phẳng nghiêng:
+$$F\, cos\ \theta = mg\, sin\ \theta$$
+**Bước 3.** Suy ra cường độ dòng điện:
+$$I = \frac{mg\, tan\ \theta}{B\ell}$$
+**Bước 4.** Thay số:
+$$I = \frac{33,0.10^{- 3} \cdot 9,80 \cdot \, tan\ 24,0{^\circ}}{0,590 \cdot 0,390} \approx 0,63\ A$$
+Hình: de/hinh/dudoan2027-de27-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một thanh kim loại khối lượng 33,0 g, dài 39,0 cm đặt nằm ngang trên hai ray dẫn điện song song, vuông góc với hai ray. Hai ray nằm trên mặt phẳng nghiêng góc 24,0° so với phương ngang. Hệ thống đặt trong từ trường đều có cảm ứng từ thẳng đứng, độ lớn 0,590 T. Bỏ qua ma sát. Lấy $g = 9,80$ m/s².
+Nếu cường độ dòng điện gấp 1,8 lần giá trị ở câu trên (cùng chiều) thì ngay sau đó thanh có gia tốc bằng bao nhiêu m/s² (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de27-h4.png
+Đáp án: 3,19
+Lời giải: **Tóm tắt:** $m = 33,0$ g $= 33,0.10^{- 3}$ kg; $\ell = 39,0$ cm $= 0,390$ m; $\theta = 24,0{^\circ}$; $B = 0,590$ T (thẳng đứng); $g = 9,80$ m/s²; $I\prime = 1,8I$ (cùng chiều).
+**Phân tích:** Lực từ tăng nên thanh bị đẩy lên dốc; áp dụng định luật II Newton theo phương mặt phẳng nghiêng.
+**Bước 1.** Khi thanh nằm yên (câu trước):
+$$BI\ell\, cos\ \theta = mg\, sin\ \theta$$
+**Bước 2.** Khi dòng điện là $I\prime$, theo phương mặt phẳng nghiêng (chiều dương hướng lên):
+$$ma = BI\prime\ell\, cos\ \theta - mg\, sin\ \theta$$
+**Bước 3.** Vì $I\prime = 1,8I$ nên $BI\prime\ell\, cos\ \theta = 1,8mg\, sin\ \theta$, suy ra:
+$$a = (1,8 - 1)g\, sin\ \theta$$
+**Bước 4.** Thay số:
+$$a = 0,8 \cdot 9,80 \cdot \, sin\ 24,0{^\circ} \approx 3,19\ m/s²$$
+Hình: de/hinh/dudoan2027-de27-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Năng lượng của Mặt Trời do phản ứng tổng hợp hạt nhân tạo thành helium từ hydrogen. Công suất bức xạ của Mặt Trời là $3,{83.10}^{26}$ W. Coi mỗi hạt nhân helium tạo thành toả năng lượng 26,0 MeV. Lấy $1\text{ MeV} = 1,{60.10}^{- 13}$ J; $c = 3,{00.10}^{8}$ m/s.
+Trong mỗi giây có $x{.10}^{37}$ hạt nhân helium được tạo thành. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 9,21
+Lời giải: **Tóm tắt:** $P = 3,83.10^{26}$ W; Mỗi hạt helium tạo thành toả $W = 26,0$ MeV; $c = 3,00.10^{8}$ m/s.
+**Phân tích:** Năng lượng Mặt Trời bức xạ trong mỗi giây bằng tổng năng lượng của các phản ứng tổng hợp.
+**Bước 1.** Đổi năng lượng toả ra khi tạo một hạt helium:
+$$W = 26,0 \cdot 1,60.10^{- 13} = 4,16.10^{- 12}\ J$$
+**Bước 2.** Năng lượng bức xạ trong mỗi giây:
+$$E = P \cdot 1 = 3,83.10^{26}\ J$$
+**Bước 3.** Số hạt nhân helium tạo thành mỗi giây:
+$$n = \frac{E}{W} = \frac{3,83.10^{26}}{4,16.10^{- 12}} \approx 9,21.10^{37}\ hạt$$
+Hình: de/hinh/dudoan2027-de27-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Năng lượng của Mặt Trời do phản ứng tổng hợp hạt nhân tạo thành helium từ hydrogen. Công suất bức xạ của Mặt Trời là $3,{83.10}^{26}$ W. Coi mỗi hạt nhân helium tạo thành toả năng lượng 26,0 MeV. Lấy $1\text{ MeV} = 1,{60.10}^{- 13}$ J; $c = 3,{00.10}^{8}$ m/s.
+Trong 1,0 ngày, khối lượng Mặt Trời giảm $y{.10}^{14}$ kg do bức xạ. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 3,68
+Lời giải: **Tóm tắt:** $P = 3,83.10^{26}$ W; $c = 3,00.10^{8}$ m/s; $t = 1,0$ ngày $= 86400$ s.
+**Phân tích:** Năng lượng bức xạ có được do khối lượng giảm: $E = \Delta mc^{2}$.
+**Bước 1.** Năng lượng Mặt Trời bức xạ trong 1,0 ngày:
+$$E = Pt = 3,83.10^{26} \cdot 86400 \approx 3,309.10^{31}\ J$$
+**Bước 2.** Hệ thức Einstein:
+$$E = \Delta mc^{2} \Rightarrow \Delta m = \frac{E}{c^{2}}$$
+**Bước 3.** Thay số:
+$$\Delta m = \frac{3,309.10^{31}}{(3,00.10^{8})^{2}} \approx 3,68.10^{14}\ kg$$
+Hình: de/hinh/dudoan2027-de27-h7.png

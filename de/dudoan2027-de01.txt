@@ -1,0 +1,286 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 01
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Vào những đêm rất lạnh ở vùng núi cao, hơi nước trong không khí chuyển trực tiếp thành các tinh thể băng (sương muối) bám trên lá cây. Quá trình chuyển thể này được gọi là
+A. sự thăng hoa.
+*B. sự ngưng kết.
+C. sự ngưng tụ.
+D. sự đông đặc.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước (thể khí) chuyển trực tiếp sang băng (thể rắn) là sự ngưng kết. Thăng hoa là quá trình ngược lại (rắn sang khí); ngưng tụ là khí sang lỏng; đông đặc là lỏng sang rắn. **Chọn B**
+
+Câu 2. Với một khối khí lí tưởng xác định được giữ ở nhiệt độ không đổi, đại lượng nào sau đây không đổi khi khối khí biến đổi trạng thái?
+*A. Tích của áp suất và thể tích.
+B. Thương của áp suất và thể tích.
+C. Tổng của áp suất và thể tích.
+D. Khối lượng riêng của khối khí.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Theo định luật Boyle, khi nhiệt độ của một khối khí xác định không đổi thì $pV$ = hằng số. Khối lượng riêng $\rho = m/V$ thay đổi vì thể tích thay đổi. **Chọn A**
+
+Câu 3. Khi nhiệt độ của một vật rắn kết tinh tăng (vật chưa nóng chảy), các phân tử cấu tạo nên vật
+A. có kích thước lớn hơn so với ban đầu.
+B. rời vị trí cân bằng và chuyển động tự do khắp vật.
+*C. dao động mạnh hơn quanh các vị trí cân bằng.
+D. không còn tương tác với các phân tử lân cận.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể rắn, các phân tử dao động quanh các vị trí cân bằng xác định. Nhiệt độ tăng thì các phân tử dao động mạnh hơn, còn kích thước phân tử không đổi và lực tương tác giữa các phân tử vẫn mạnh. **Chọn C**
+
+Câu 4. Phát biểu nào sau đây về nội năng của một vật là đúng?
+A. Nội năng của vật là nhiệt lượng mà vật nhận được khi truyền nhiệt.
+B. Nội năng của vật bằng không khi nhiệt độ của vật là 0 °C.
+C. Nội năng của vật chỉ thay đổi khi vật nhận hoặc toả nhiệt lượng.
+*D. Nội năng của vật có thể tăng mà vật không nhận nhiệt lượng.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nội năng có thể thay đổi bằng thực hiện công hoặc truyền nhiệt. Khi vật nhận công ($A > 0$) và không trao đổi nhiệt ($Q = 0$) thì $\Delta U = A > 0$, nội năng của vật vẫn tăng. **Chọn D**
+
+Câu 5. Thả một viên bi thép nhỏ đang rất nóng vào một thùng lớn chứa nước ở nhiệt độ phòng. Biết nội năng của nước trong thùng lớn hơn nội năng của viên bi. Khi đó, năng lượng nhiệt được truyền
+A. từ nước sang viên bi vì nước có nội năng lớn hơn.
+*B. từ viên bi sang nước vì viên bi có nhiệt độ cao hơn.
+C. từ nước sang viên bi cho đến khi nội năng của chúng bằng nhau.
+D. từ viên bi sang nước cho đến khi nội năng của chúng bằng nhau.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Chiều truyền năng lượng nhiệt do nhiệt độ quyết định, không do nội năng: năng lượng nhiệt truyền từ viên bi (nhiệt độ cao hơn) sang nước (nhiệt độ thấp hơn) và dừng lại khi hai vật có cùng nhiệt độ. **Chọn B**
+
+Câu 6. Theo mô hình động học phân tử, độ không tuyệt đối (0 K) là nhiệt độ mà tại đó
+A. nước tinh khiết đông đặc ở áp suất tiêu chuẩn.
+B. mọi chất khí bắt đầu chuyển sang thể lỏng.
+C. nước tồn tại đồng thời ở cả ba thể rắn, lỏng, khí.
+*D. động năng chuyển động nhiệt của các phân tử bằng không.
+Lời giải: **Kiến thức:** $T$ (K) = $t$ (°C) + 273; độ không tuyệt đối 0 K là nhiệt độ thấp nhất.
+Ở 0 K, động năng chuyển động nhiệt của các phân tử cấu tạo nên vật bằng không và thế năng tương tác của chúng là tối thiểu. Nước đông đặc ở 273 K; nước cùng tồn tại ở ba thể tại 273,16 K. **Chọn D**
+
+Câu 7. Cọ xát một miếng kim loại lên mặt bàn có cùng nhiệt độ với nó thì miếng kim loại nóng lên. Nội năng của miếng kim loại tăng là do miếng kim loại
+A. nhận nhiệt lượng từ không khí xung quanh.
+B. truyền nhiệt lượng cho mặt bàn.
+*C. nhận công trong quá trình cọ xát.
+D. chứa nhiều nhiệt lượng hơn mặt bàn.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Ban đầu miếng kim loại và mặt bàn có cùng nhiệt độ nên không có sự truyền nhiệt làm miếng kim loại nóng lên. Nội năng của nó tăng do thực hiện công khi cọ xát. Vật có nội năng, không "chứa" nhiệt lượng. **Chọn C**
+
+Câu 8. Một khối nước đá ở 0 °C đang nóng chảy. Trong quá trình này, phát biểu nào sau đây về hệ gồm nước đá và nước là đúng?
+*A. Nội năng của hệ tăng dù nhiệt độ của hệ không đổi.
+B. Nội năng của hệ không đổi vì nhiệt độ của hệ không đổi.
+C. Động năng trung bình của các phân tử tăng dần.
+D. Hệ không nhận nhiệt lượng vì nhiệt độ không đổi.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Khi nóng chảy, hệ nhận nhiệt lượng để phá vỡ dần cấu trúc tinh thể. Nhiệt độ không đổi nên động năng trung bình của các phân tử không đổi, nhưng thế năng tương tác giữa các phân tử tăng nên nội năng của hệ tăng. **Chọn A**
+
+Câu 9. Hai vật M và N có cùng khối lượng, cùng nhiệt độ ban đầu, được thả vào hai cốc nước giống hệt nhau (cùng lượng nước, cùng nhiệt độ ban đầu và nguội hơn hai vật). Khi cân bằng nhiệt, nước trong cốc chứa M nóng hơn nước trong cốc chứa N. Bỏ qua sự trao đổi nhiệt với cốc và môi trường. Phát biểu nào sau đây là đúng?
+A. Nhiệt lượng M toả ra nhỏ hơn nhiệt lượng N toả ra.
+*B. Nhiệt dung riêng của M lớn hơn nhiệt dung riêng của N.
+C. Độ giảm nhiệt độ của M lớn hơn độ giảm nhiệt độ của N.
+D. Nước trong cốc chứa N nhận nhiệt lượng lớn hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Nước trong cốc chứa M nóng lên nhiều hơn nên nhận nhiệt lượng lớn hơn, do đó $Q_{M} > Q_{N}$. Nhiệt độ cuối của M cao hơn nên M giảm nhiệt độ ít hơn: $\Delta t_{M} < \Delta t_{N}$. Vì $c = \frac{Q}{m\Delta t}$ và hai vật cùng khối lượng nên $c_{M} > c_{N}$. **Chọn B**
+
+Câu 10. Theo mô hình khí lí tưởng, các phân tử khí
+A. đứng yên khi khối khí ở trạng thái cân bằng nhiệt.
+B. luôn hút nhau với lực có độ lớn đáng kể.
+*C. chỉ tương tác với nhau khi va chạm.
+D. chuyển động chậm dần do va chạm với nhau.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Trong mô hình khí lí tưởng, các phân tử được coi là chất điểm, chuyển động hỗn loạn không ngừng, chỉ tương tác khi va chạm và các va chạm là hoàn toàn đàn hồi. **Chọn C**
+
+Câu 11. Nén đẳng nhiệt một khối khí lí tưởng xác định thì áp suất của khối khí tăng. Nguyên nhân là do
+A. tốc độ trung bình của các phân tử khí tăng.
+B. mỗi phân tử khí va chạm vào thành bình mạnh hơn.
+C. khối lượng của các phân tử khí tăng.
+*D. số va chạm trong một giây lên một đơn vị diện tích thành bình tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ không đổi nên tốc độ trung bình và lực va chạm trung bình của mỗi phân tử không đổi. Thể tích giảm làm mật độ phân tử tăng, số va chạm trong một giây lên một đơn vị diện tích thành bình tăng nên áp suất tăng. **Chọn D**
+
+Câu 12. Một quả bóng bàn bị móp nhưng không thủng được nhúng vào nước nóng thì phồng trở lại. Nguyên nhân chính là do khi nóng lên, khí trong quả bóng có
+*A. áp suất tăng.
+B. số phân tử tăng.
+C. khối lượng tăng.
+D. kích thước các phân tử tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Quả bóng không thủng nên số phân tử và khối lượng khí không đổi; kích thước phân tử cũng không đổi. Nhiệt độ tăng làm các phân tử khí va chạm vào vỏ bóng mạnh hơn và nhiều lần hơn, áp suất khí tăng và đẩy vỏ bóng phồng ra. **Chọn A**
+
+Câu 13. Một bình kín chứa hỗn hợp khí helium và argon ở trạng thái cân bằng nhiệt. Biết nguyên tử argon có khối lượng lớn hơn nguyên tử helium. So với các nguyên tử argon, các nguyên tử helium có
+A. động năng tịnh tiến trung bình lớn hơn.
+B. động năng tịnh tiến trung bình nhỏ hơn.
+*C. trung bình của bình phương tốc độ lớn hơn.
+D. trung bình của bình phương tốc độ nhỏ hơn.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Hai khí có cùng nhiệt độ nên động năng tịnh tiến trung bình của các nguyên tử bằng nhau: $\frac{1}{2}m\overline{v^{2}} = \frac{3}{2}kT$. Nguyên tử helium có khối lượng nhỏ hơn nên có $\overline{v^{2}}$ lớn hơn. **Chọn C**
+
+Câu 14. Một khối khí lí tưởng xác định nhận nhiệt lượng và dãn nở đẳng áp. Phát biểu nào sau đây là đúng?
+A. Toàn bộ nhiệt lượng khối khí nhận được chuyển thành công.
+*B. Nhiệt lượng khối khí nhận được lớn hơn công khối khí thực hiện.
+C. Nội năng của khối khí giảm vì khối khí thực hiện công.
+D. Nội năng của khối khí không đổi vì áp suất không đổi.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Dãn nở đẳng áp thì $V$ tăng nên $T$ tăng, nội năng của khối khí tăng. Gọi $A\prime$ là công khối khí thực hiện, ta có $Q = \Delta U + A\prime$ với $\Delta U > 0$ nên $Q > A\prime$. **Chọn B**
+
+Câu 15. Một bình kín có thể tích không đổi chứa khí lí tưởng được đưa từ trong phòng ra ngoài trời nắng. Khi nhiệt độ của khí trong bình tăng thì
+A. mật độ phân tử khí trong bình tăng.
+B. khoảng cách trung bình giữa các phân tử khí tăng.
+C. khối khí thực hiện công lên thành bình.
+*D. các phân tử khí va chạm vào thành bình mạnh hơn.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Bình kín, thể tích không đổi nên mật độ phân tử và khoảng cách trung bình giữa các phân tử không đổi, khối khí không thực hiện công. Nhiệt độ tăng làm tốc độ trung bình của các phân tử tăng nên chúng va chạm vào thành bình mạnh hơn, áp suất khí tăng. **Chọn D**
+
+Câu 16. Một cốc nước để trong phòng bay hơi làm phần nước còn lại lạnh đi. Nguyên nhân là do
+A. các phân tử thoát ra khỏi mặt nước có thế năng giảm.
+B. không khí truyền nhiệt lượng cho phần nước còn lại.
+C. khối lượng nước giảm nên nhiệt dung riêng của nước giảm.
+*D. các phân tử có động năng lớn thoát ra khỏi mặt nước.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Khi bay hơi, các phân tử ở mặt thoáng có động năng đủ lớn thắng được lực liên kết và thoát ra ngoài. Động năng trung bình của các phân tử còn lại giảm nên nhiệt độ của phần nước còn lại giảm. **Chọn D**
+
+Câu 17. Mở nắp một lọ nước hoa ở góc phòng kín gió, một lúc sau ở góc đối diện vẫn ngửi thấy mùi nước hoa. Hiện tượng này chủ yếu là do các phân tử nước hoa
+A. bị trọng lực kéo đi khắp phòng.
+*B. chuyển động hỗn loạn không ngừng.
+C. chỉ đẩy nhau mà không hút nhau.
+D. nở ra khi tiếp xúc với không khí.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Các phân tử nước hoa bay hơi và chuyển động hỗn loạn không ngừng, xen lẫn vào các phân tử không khí (hiện tượng khuếch tán) nên lan ra khắp phòng. **Chọn B**
+
+Câu 18. Một bình kín có thể tích không đổi chứa khí lí tưởng. Người ta hút bớt một phần khí ra khỏi bình, đồng thời đun nóng phần khí còn lại sao cho áp suất khí trong bình không đổi. So với ban đầu, khí còn lại trong bình có
+*A. mật độ phân tử nhỏ hơn và động năng trung bình của phân tử lớn hơn.
+B. mật độ phân tử lớn hơn và động năng trung bình của phân tử nhỏ hơn.
+C. mật độ phân tử không đổi và động năng trung bình của phân tử lớn hơn.
+D. mật độ phân tử nhỏ hơn và động năng trung bình của phân tử không đổi.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Áp suất khí $p = \frac{2}{3}\mu\overline{E_{\text{đ}}}$, với $\mu$ là mật độ phân tử. Hút bớt khí ở thể tích không đổi thì $\mu$ giảm; đun nóng thì $\overline{E_{\text{đ}}}$ tăng. Hai thay đổi này bù trừ nhau nên $p$ không đổi. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh cho rằng: Khi nước đang sôi, nếu tăng công suất đun thì nhiệt độ sôi của nước tăng. Để kiểm tra giả thuyết này, nhóm dùng dây nung nhúng trong cốc nước đặt trên cân điện tử, nhiệt kế và đồng hồ như hình vẽ. Dây nung và nhiệt kế được treo vào giá đỡ, không chạm cốc. Thí nghiệm được tiến hành theo các bước sau:
+(1) Đun nước đến khi sôi ổn định, ghi số chỉ của nhiệt kế và độ giảm số chỉ của cân trong một khoảng thời gian xác định.
+(2) Tăng công suất của dây nung, để nước sôi ổn định và lặp lại các phép đo trong khoảng thời gian như trên.
+Kết quả thí nghiệm cho thấy: số chỉ của nhiệt kế ở hai lần đo như nhau; số chỉ của cân ở lần đo sau giảm nhiều hơn.
+Hình: de/hinh/dudoan2027-de01-h1.png
+a) Nhiệt lượng mà nước nhận được khi đang sôi làm tăng động năng trung bình của các phân tử nước. (S)
+b) Kết quả thí nghiệm bác bỏ giả thuyết của nhóm học sinh. (Đ)
+c) Tất cả nhiệt lượng do dây nung toả ra đều được dùng để làm nước hoá hơi. (S)
+d) Khi tăng công suất đun, nước hoá hơi nhanh hơn. (Đ)
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+**a) Sai.** Khi nước sôi, nhiệt độ không đổi nên động năng trung bình của các phân tử không đổi. Nhiệt lượng nhận được dùng để phá vỡ liên kết giữa các phân tử, chuyển nước từ thể lỏng sang thể khí.
+**b) Đúng.** Công suất đun tăng nhưng nhiệt độ sôi không đổi, trái với giả thuyết.
+**c) Sai.** Một phần nhiệt lượng truyền ra cốc và môi trường xung quanh nên không phải tất cả nhiệt lượng do dây nung toả ra đều dùng để làm nước hoá hơi.
+**d) Đúng.** Số chỉ của cân giảm do nước hoá hơi và thoát ra khỏi cốc. Trong cùng khoảng thời gian, số chỉ ở lần sau giảm nhiều hơn chứng tỏ khối lượng nước hoá hơi nhiều hơn, tức nước hoá hơi nhanh hơn.
+
+Câu 2. Một xilanh kín có pít-tông dịch chuyển không ma sát, chứa một khối khí lí tưởng xác định như hình vẽ. Ban đầu khí có nhiệt độ bằng nhiệt độ phòng. Từ cùng trạng thái ban đầu này, người ta nén khí theo hai cách đến cùng một thể tích:
+Cách 1: Nén rất chậm để nhiệt độ của khí luôn bằng nhiệt độ phòng.
+Cách 2: Nén rất nhanh để có thể coi khí không trao đổi nhiệt với bên ngoài.
+Hình: de/hinh/dudoan2027-de01-h2.png
+a) Khi nén theo cách 1, khối khí không truyền nhiệt lượng ra bên ngoài vì nhiệt độ của khí không đổi. (S)
+b) Khi nén theo cách 1, nội năng của khối khí không đổi. (Đ)
+c) Khi nén theo cách 2, nhiệt độ của khối khí tăng dù khối khí không nhận nhiệt lượng. (Đ)
+d) Ngay khi vừa nén xong, áp suất của khối khí ở cách 2 nhỏ hơn áp suất của khối khí ở cách 1. (S)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Sai.** Nhiệt độ không đổi nên $\Delta U = 0$. Khí nhận công $A > 0$ nên $Q = - A < 0$: khối khí truyền nhiệt lượng ra bên ngoài.
+**b) Đúng.** Nội năng của một khối khí lí tưởng xác định chỉ phụ thuộc nhiệt độ. Nhiệt độ không đổi nên nội năng không đổi.
+**c) Đúng.** Vì $Q = 0$ và khí nhận công $A > 0$ nên $\Delta U = A > 0$. Nội năng tăng nên nhiệt độ của khí tăng.
+**d) Sai.** Hai cách có cùng lượng khí và cùng thể tích cuối nên mật độ phân tử như nhau, nhưng nhiệt độ cuối ở cách 2 cao hơn. Các phân tử va chạm vào thành xilanh mạnh hơn nên áp suất khí ở cách 2 lớn hơn.
+
+Câu 3. Năm 1827, nhà thực vật học Robert Brown quan sát qua kính hiển vi các hạt rất nhỏ từ phấn hoa lơ lửng trong nước và thấy chúng chuyển động hỗn loạn không ngừng. Lúc đầu, có ý kiến cho rằng các hạt chuyển động được vì chúng có nguồn gốc từ vật sống. Để kiểm tra, Brown lặp lại quan sát với các hạt bụi vô cơ có kích thước tương tự và thấy chúng cũng chuyển động hỗn loạn không ngừng. Về sau, hiện tượng này được giải thích bằng mô hình động học phân tử.
+a) Kết quả quan sát với các hạt bụi vô cơ bác bỏ ý kiến cho rằng các hạt chuyển động được vì chúng có nguồn gốc từ vật sống. (Đ)
+b) Qua kính hiển vi, Brown đã nhìn thấy các phân tử nước chuyển động. (S)
+c) Các hạt chuyển động hỗn loạn là do các phân tử nước va chạm không cân bằng vào hạt từ nhiều phía. (Đ)
+d) Khi nhiệt độ của nước tăng, các hạt chuyển động chậm hơn vì khoảng cách giữa các phân tử nước tăng. (S)
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+**a) Đúng.** Các hạt bụi vô cơ không có nguồn gốc từ vật sống nhưng vẫn chuyển động hỗn loạn không ngừng, nên ý kiến trên không đúng.
+**b) Sai.** Phân tử nước có kích thước rất nhỏ, không thể nhìn thấy bằng kính hiển vi quang học. Brown chỉ nhìn thấy chuyển động của các hạt lơ lửng trong nước.
+**c) Đúng.** Các phân tử nước chuyển động hỗn loạn, va chạm vào hạt từ nhiều phía. Tổng lực do các va chạm tác dụng lên hạt không cân bằng và luôn thay đổi nên hạt chuyển động hỗn loạn.
+**d) Sai.** Nhiệt độ tăng thì các phân tử nước chuyển động nhanh hơn, va chạm vào hạt mạnh hơn nên các hạt chuyển động nhanh hơn.
+
+Câu 4. Một loại áo làm mát dùng các túi chứa chất kết tinh X có nhiệt độ nóng chảy thấp hơn nhiệt độ cơ thể người. Trước khi sử dụng, áo được làm lạnh để toàn bộ chất X ở thể rắn. Khi mặc áo, chất X nhận nhiệt lượng từ cơ thể, nóng dần lên đến nhiệt độ nóng chảy rồi nóng chảy, nhờ đó người mặc cảm thấy mát.
+a) Trong khi chất X đang nóng chảy, nhiệt độ của nó không đổi. (Đ)
+b) Trong khi đang nóng chảy, chất X không nhận nhiệt lượng từ cơ thể vì nhiệt độ của nó không đổi. (S)
+c) Ngay khi chất X vừa nóng chảy hoàn toàn, nó không thể nhận thêm nhiệt lượng từ cơ thể. (S)
+d) Trong cùng điều kiện sử dụng, nếu thay chất X bằng cùng khối lượng một chất có cùng nhiệt độ nóng chảy nhưng có nhiệt nóng chảy riêng lớn hơn thì quá trình nóng chảy kéo dài hơn. (Đ)
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+**a) Đúng.** Chất X là chất kết tinh nên có nhiệt độ nóng chảy xác định, nhiệt độ không đổi trong suốt quá trình nóng chảy.
+**b) Sai.** Chất X vẫn nhận nhiệt lượng từ cơ thể. Nhiệt lượng này dùng để phá vỡ cấu trúc tinh thể, không làm tăng nhiệt độ.
+**c) Sai.** Khi vừa nóng chảy hoàn toàn, chất X vẫn ở nhiệt độ nóng chảy, thấp hơn nhiệt độ cơ thể, nên tiếp tục nhận nhiệt lượng từ cơ thể và nóng lên.
+**d) Đúng.** Nhiệt lượng cần để nóng chảy hoàn toàn là $Q = \lambda m$. Cùng khối lượng, $\lambda$ lớn hơn thì cần nhiệt lượng lớn hơn. Cơ thể truyền nhiệt với tốc độ như nhau nên quá trình nóng chảy kéo dài hơn.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Trong một trung tâm dữ liệu, một cụm máy chủ toả nhiệt với công suất không đổi 45,0 kW. Để giữ nhiệt độ của cụm máy chủ ổn định, người ta cho nước chảy liên tục qua hệ thống làm mát. Nước đi vào có nhiệt độ 24,0 °C và đi ra có nhiệt độ 32,5 °C. Nước nóng sau đó được đưa đến tháp giải nhiệt, tại đây một phần nước bay hơi làm phần nước còn lại nguội đi. Coi toàn bộ nhiệt lượng do cụm máy chủ toả ra được nước hấp thụ. Nhiệt dung riêng của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở điều kiện của tháp giải nhiệt là $2,{40.10}^{6}$ J/kg.
+Trong mỗi phút, khối lượng nước chảy qua hệ thống làm mát là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 75,6
+Lời giải: **Tóm tắt:** Công suất toả nhiệt: $P = 45,0$ kW $= 45,0.10^{3}$ W; Nước vào $24,0$ °C, nước ra $32,5$ °C; $c = 4200$ J/(kg.K); $L = 2,40.10^{6}$ J/kg; Xét thời gian $t = 1$ phút $= 60$ s.
+**Phân tích:** Nhiệt lượng máy chủ toả ra trong một phút được nước hấp thụ hết để nóng lên.
+**Bước 1.** Nhiệt lượng máy chủ toả ra (nước hấp thụ) trong một phút:
+$$Q = Pt = 45,0.10^{3} \cdot 60 = 2,70.10^{6}\ J$$
+**Bước 2.** Độ tăng nhiệt độ của nước:
+$$\Delta t = 32,5 - 24,0 = 8,5\ {^\circ}C$$
+**Bước 3.** Từ $Q = mc\Delta t$ suy ra khối lượng nước chảy qua trong một phút:
+$$m = \frac{Q}{c\Delta t} = \frac{2,70.10^{6}}{4200 \cdot 8,5} \approx 75,6\ kg$$
+Hình: de/hinh/dudoan2027-de01-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Trong một trung tâm dữ liệu, một cụm máy chủ toả nhiệt với công suất không đổi 45,0 kW. Để giữ nhiệt độ của cụm máy chủ ổn định, người ta cho nước chảy liên tục qua hệ thống làm mát. Nước đi vào có nhiệt độ 24,0 °C và đi ra có nhiệt độ 32,5 °C. Nước nóng sau đó được đưa đến tháp giải nhiệt, tại đây một phần nước bay hơi làm phần nước còn lại nguội đi. Coi toàn bộ nhiệt lượng do cụm máy chủ toả ra được nước hấp thụ. Nhiệt dung riêng của nước là 4200 J/(kg.K); nhiệt hoá hơi riêng của nước ở điều kiện của tháp giải nhiệt là $2,{40.10}^{6}$ J/kg.
+Biết 78,0% nhiệt lượng do nước mang đến tháp giải nhiệt được thải ra nhờ sự bay hơi của nước. Khối lượng nước bay hơi ở tháp trong 24,0 giờ là bao nhiêu tấn (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,26
+Lời giải: **Tóm tắt:** Công suất toả nhiệt: $P = 45,0$ kW $= 45,0.10^{3}$ W; Nước vào $24,0$ °C, nước ra $32,5$ °C; $c = 4200$ J/(kg.K); $L = 2,40.10^{6}$ J/kg; Phần nhiệt thải nhờ bay hơi: $78,0\%$; $t = 24,0$ h.
+**Phân tích:** Phần nhiệt lượng thải ra nhờ bay hơi đúng bằng nhiệt hoá hơi của lượng nước bay hơi.
+**Bước 1.** Nhiệt lượng cụm máy chủ toả ra trong $24,0$ giờ:
+$$Q = Pt = 45,0.10^{3} \cdot 24,0 \cdot 3600 = 3,888.10^{9}\ J$$
+**Bước 2.** Phần nhiệt lượng được thải ra nhờ nước bay hơi:
+$$Q\prime = 0,780Q = 0,780 \cdot 3,888.10^{9} \approx 3,033.10^{9}\ J$$
+**Bước 3.** Từ $Q\prime = mL$ suy ra khối lượng nước bay hơi:
+$$m = \frac{Q\prime}{L} = \frac{3,033.10^{9}}{2,40.10^{6}} \approx 1264\ kg \approx 1,26\ tấn$$
+Hình: de/hinh/dudoan2027-de01-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một thợ lặn mang bình khí nén có dung tích 12,0 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $3,{00.10}^{5}$ Pa, không khí trong bình có áp suất $2,{00.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 27,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong bình khi bắt đầu làm việc là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,79
+Lời giải: **Tóm tắt:** Bình: $V = 12,0$ lít $= 12,0.10^{- 3}$ m³; $p_{1} = 2,00.10^{7}$ Pa; Nhiệt độ $27,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 3,00.10^{5}$ Pa.
+**Phân tích:** Áp dụng phương trình trạng thái $pV = nRT$ để tìm số mol, rồi đổi sang khối lượng.
+**Bước 1.** Nhiệt độ tuyệt đối của không khí trong bình:
+$$T = 27,0 + 273 = 300\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol không khí trong bình:
+$$n = \frac{p_{1}V}{RT} = \frac{2,00.10^{7} \cdot 12,0.10^{- 3}}{8,31 \cdot 300} \approx 96,27\ mol$$
+**Bước 3.** Khối lượng không khí trong bình:
+$$m = nM = 96,27 \cdot 29,0.10^{- 3} \approx 2,79\ kg$$
+Hình: de/hinh/dudoan2027-de01-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một thợ lặn mang bình khí nén có dung tích 12,0 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $3,{00.10}^{5}$ Pa, không khí trong bình có áp suất $2,{00.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 27,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Mỗi phút thợ lặn hít vào 22,0 lít không khí ở áp suất $3,{00.10}^{5}$ Pa. Để an toàn, thợ lặn phải bắt đầu nổi lên khi áp suất khí trong bình giảm còn $5,{00.10}^{6}$ Pa. Thời gian tối đa thợ lặn có thể làm việc ở độ sâu này là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 27,3
+Lời giải: **Tóm tắt:** Bình: $V = 12,0$ lít $= 12,0.10^{- 3}$ m³; $p_{1} = 2,00.10^{7}$ Pa; Nhiệt độ $27,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 3,00.10^{5}$ Pa; Mỗi phút hít $22,0$ lít ở áp suất $p$; dừng khi $p_{2} = 5,00.10^{6}$ Pa.
+**Phân tích:** Nhiệt độ không đổi nên số mol khí tỉ lệ với tích $pV$: lượng khí đã dùng ứng với phần áp suất giảm $(p_{1} - p_{2})$ của bình.
+**Bước 1.** Độ giảm áp suất cho phép của khí trong bình:
+$$p_{1} - p_{2} = 2,00.10^{7} - 5,00.10^{6} = 1,500.10^{7}\ Pa$$
+**Bước 2.** Gọi $V\prime$ là thể tích lượng khí đã dùng ở áp suất $p$ của nước. Nhiệt độ không đổi nên:
+$$(p_{1} - p_{2})V = pV\prime$$
+**Bước 3.** Thể tích khí đã dùng:
+$$V\prime = \frac{(p_{1} - p_{2})V}{p} = \frac{1,500.10^{7} \cdot 12,0}{3,00.10^{5}} \approx 600,0\ lít$$
+**Bước 4.** Thời gian làm việc tối đa:
+$$t = \frac{V\prime}{22,0} = \frac{600,0}{22,0} \approx 27,3\ phút$$
+Hình: de/hinh/dudoan2027-de01-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một khối khí lí tưởng được giữ trong một xilanh đặt thẳng đứng nhờ một pít-tông có tiết diện 40,0 cm² như hình vẽ. Pít-tông có thể dịch chuyển không ma sát nên áp suất của khối khí luôn là $1,{07.10}^{5}$ Pa. Ban đầu khí có nhiệt độ 27,0 °C và cột khí cao 20,0 cm. Người ta đun nóng chậm khối khí bằng dây điện trở đến khi cột khí cao 26,0 cm. Bỏ qua thể tích của dây điện trở.
+Nhiệt độ của khối khí khi cột khí cao 26,0 cm là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de01-h6.png
+Đáp án: 117
+Lời giải: **Tóm tắt:** $S = 40,0$ cm² $= 40,0.10^{- 4}$ m²; $p = 1,07.10^{5}$ Pa (không đổi); $t_{1} = 27,0$ °C; $h_{1} = 20,0$ cm; $h_{2} = 26,0$ cm.
+**Phân tích:** Áp suất không đổi: dùng định luật Charles, với thể tích $V = Sh$.
+**Bước 1.** Nhiệt độ tuyệt đối ban đầu:
+$$T_{1} = 27,0 + 273 = 300\ K$$
+**Bước 2.** Quá trình đẳng áp, với $V = Sh$:
+$$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{h_{1}}{T_{1}} = \frac{h_{2}}{T_{2}}$$
+**Bước 3.** Nhiệt độ tuyệt đối lúc sau:
+$$T_{2} = T_{1}\frac{h_{2}}{h_{1}} = 300 \cdot \frac{26,0}{20,0} = 390\ K$$
+**Bước 4.** Đổi sang thang Celsius:
+$$t_{2} = 390 - 273 = 117\ {^\circ}C$$
+Hình: de/hinh/dudoan2027-de01-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một khối khí lí tưởng được giữ trong một xilanh đặt thẳng đứng nhờ một pít-tông có tiết diện 40,0 cm² như hình vẽ. Pít-tông có thể dịch chuyển không ma sát nên áp suất của khối khí luôn là $1,{07.10}^{5}$ Pa. Ban đầu khí có nhiệt độ 27,0 °C và cột khí cao 20,0 cm. Người ta đun nóng chậm khối khí bằng dây điện trở đến khi cột khí cao 26,0 cm. Bỏ qua thể tích của dây điện trở.
+Trong quá trình trên, khối khí nhận được nhiệt lượng 90,0 J. Độ tăng nội năng của khối khí là bao nhiêu jun (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de01-h6.png
+Đáp án: 64,3
+Lời giải: **Tóm tắt:** $S = 40,0$ cm² $= 40,0.10^{- 4}$ m²; $p = 1,07.10^{5}$ Pa (không đổi); $t_{1} = 27,0$ °C; $h_{1} = 20,0$ cm; $h_{2} = 26,0$ cm; Khí nhận nhiệt lượng $Q = 90,0$ J.
+**Phân tích:** Khí nhận nhiệt lượng và dãn nở: một phần thành công đẩy pít-tông, phần còn lại làm tăng nội năng.
+**Bước 1.** Độ tăng thể tích của khối khí:
+$$\Delta V = S(h_{2} - h_{1}) = 40,0.10^{- 4} \cdot (0,260 - 0,200) = 2,40.10^{- 4}\ m³$$
+**Bước 2.** Độ lớn công khối khí thực hiện:
+$$A\prime = p\Delta V = 1,07.10^{5} \cdot 2,40.10^{- 4} = 25,68\ J$$
+**Bước 3.** Định luật I nhiệt động lực học, với $A = - A\prime$ (khí thực hiện công):
+$$\Delta U = A + Q = Q - A\prime = 90,0 - 25,68 \approx 64,3\ J$$
+Hình: de/hinh/dudoan2027-de01-h7.png

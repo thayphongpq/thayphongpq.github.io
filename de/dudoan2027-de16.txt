@@ -1,0 +1,287 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 16
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Khi bôi cồn vào da, ta có cảm giác mát lạnh ở chỗ bôi vì cồn
+*A. bay hơi và nhận nhiệt lượng từ da.
+B. có nhiệt độ luôn thấp hơn nhiệt độ phòng.
+C. ngăn không cho máu đến chỗ bôi.
+D. bay hơi và toả nhiệt lượng cho da.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Cồn bay hơi nhanh, quá trình bay hơi thu nhiệt lượng từ da nên da bị lạnh đi. **Chọn A**
+
+Câu 2. Phát biểu nào sau đây về sóng điện từ là đúng?
+A. Sóng điện từ là sóng cơ học.
+B. Sóng điện từ không mang năng lượng.
+*C. Trong chân không, sóng điện từ truyền với tốc độ ánh sáng.
+D. Cường độ điện trường song song với cảm ứng từ.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Ánh sáng cũng là sóng điện từ, tốc độ trong chân không xấp xỉ 3.10⁸ m/s. **Chọn C**
+
+Câu 3. Phương trình nào sau đây là phương trình trạng thái của khí lí tưởng?
+*A. pV = nRT.
+B. VT = nRp.
+C. p/V = nRT.
+D. pT = nRV.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Phương trình trạng thái (Clapeyron): pV = nRT với T là nhiệt độ tuyệt đối. **Chọn A**
+
+Câu 4. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Hai vật có cùng nhiệt độ vẫn truyền nhiệt lượng cho nhau.
+B. Năng lượng nhiệt tự truyền từ vật lạnh hơn sang vật nóng hơn.
+C. Vật có khối lượng lớn hơn luôn truyền nhiệt lượng cho vật có khối lượng nhỏ hơn.
+*D. Vật không chứa nhiệt lượng, vật chỉ nhận hoặc truyền nhiệt lượng.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Vật có nội năng, không "chứa" nhiệt lượng.
+Nhiệt lượng là phần năng lượng trao đổi, chỉ xuất hiện trong quá trình truyền nhiệt. **Chọn D**
+
+Câu 5. Điện thoại di động liên lạc với trạm phát sóng bằng
+A. sóng âm.
+B. tia alpha.
+C. sóng siêu âm.
+*D. sóng vô tuyến.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Điện thoại di động truyền thông tin bằng sóng điện từ trong dải sóng vô tuyến. **Chọn D**
+
+Câu 6. Khi một khối khí lí tưởng xác định được nung nóng đẳng tích thì
+A. áp suất của khối khí giảm.
+*B. áp suất của khối khí tăng.
+C. mật độ phân tử của khối khí tăng.
+D. khối lượng riêng của khối khí tăng.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Thể tích không đổi nên mật độ, khoảng cách phân tử không đổi và không có công; áp suất tỉ lệ thuận với nhiệt độ tuyệt đối. **Chọn B**
+
+Câu 7. Trong thí nghiệm kiểm chứng định luật Boyle, cần dịch chuyển pít-tông từ từ để
+A. khối lượng khí trong xilanh thay đổi.
+*B. nhiệt độ của khí coi như không đổi.
+C. áp suất của khí không đổi.
+D. thể tích của khí không đổi.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Dịch chuyển từ từ giúp khí kịp trao đổi nhiệt với môi trường, giữ nhiệt độ bằng nhiệt độ phòng. **Chọn B**
+
+Câu 8. Trong quá trình dãn nở đẳng nhiệt của một khối khí lí tưởng, khối khí
+A. không trao đổi nhiệt vì nhiệt độ không đổi.
+B. có nội năng giảm vì thực hiện công.
+*C. nhận nhiệt lượng và thực hiện công có độ lớn bằng nhau.
+D. có nội năng tăng vì nhận nhiệt lượng.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên ΔU = 0, suy ra Q = −A. Khí dãn nở thực hiện công (A \< 0) nên Q > 0 và có độ lớn bằng công. **Chọn C**
+
+Câu 9. Khi nói về từ trường, phát biểu nào sau đây là đúng?
+A. Từ trường không tác dụng lực lên dòng điện.
+B. Điện tích đứng yên tạo ra từ trường.
+C. Từ trường chỉ tồn tại trong lòng nam châm.
+*D. Từ trường đều có cảm ứng từ như nhau tại mọi điểm.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Đây là định nghĩa từ trường đều; đường sức từ song song, cách đều. **Chọn D**
+
+Câu 10. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Nhiệt hoá hơi riêng của nước tăng khi khối lượng nước tăng.
+B. Vật có khối lượng càng lớn thì nhiệt dung riêng càng lớn.
+C. Nhiệt dung riêng và nhiệt nóng chảy riêng có cùng đơn vị.
+*D. Nhiệt nóng chảy riêng là đặc trưng của chất, không phụ thuộc khối lượng của vật.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+λ là nhiệt lượng tính cho 1 kg chất nên không phụ thuộc khối lượng vật. **Chọn D**
+
+Câu 11. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+A. Sau mỗi va chạm vào thành bình, phân tử chuyển động chậm dần.
+B. Các phân tử chỉ chuyển động về phía thành bình.
+*C. Giữa hai lần va chạm liên tiếp, phân tử chuyển động thẳng đều.
+D. Các phân tử luôn hút nhau dù ở xa nhau.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Bỏ qua lực tương tác khi chưa va chạm nên phân tử chuyển động thẳng đều. **Chọn C**
+
+Câu 12. Trong máy phát điện xoay chiều, nếu khung dây quay nhanh hơn (từ trường không đổi) thì suất điện động có
+A. tần số tăng, giá trị cực đại không đổi.
+*B. tần số và giá trị cực đại đều tăng.
+C. tần số và giá trị cực đại đều giảm.
+D. tần số và giá trị cực đại đều không đổi.
+Lời giải: **Kiến thức:** Khung quay đều trong từ trường đều: $E_{0} = NBS\omega$.
+Tần số bằng tần số quay; E₀ = NBSω nên cả tần số và giá trị cực đại đều tăng. **Chọn B**
+
+Câu 13. Vật X tiếp xúc nhiệt với vật Y và năng lượng nhiệt truyền từ Y sang X. Chắc chắn lúc đầu
+A. Y chứa nhiều nhiệt lượng hơn X.
+B. nhiệt dung riêng của X nhỏ hơn của Y.
+C. nội năng của X nhỏ hơn nội năng của Y.
+*D. nhiệt độ của X thấp hơn nhiệt độ của Y.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Năng lượng nhiệt luôn tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn, không phụ thuộc nội năng hay khối lượng của hai vật. **Chọn D**
+
+Câu 14. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+*A. Đổi chiều dòng điện thì lực từ đổi chiều.
+B. Đổi chiều dòng điện thì lực từ không đổi chiều.
+C. Độ lớn lực từ không phụ thuộc chiều dài đoạn dây.
+D. Lực từ nằm trong mặt phẳng chứa đoạn dây và cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Theo quy tắc bàn tay trái, đổi chiều dòng điện thì chiều lực từ ngược lại. **Chọn A**
+
+Câu 15. Bếp từ chỉ làm nóng nồi có đáy làm bằng vật liệu dẫn điện (thường là vật liệu có từ tính) vì ở đáy nồi xuất hiện
+A. ngọn lửa do dòng điện tạo ra.
+*B. dòng điện cảm ứng (dòng điện Foucault).
+C. bức xạ nhiệt từ mặt bếp thuỷ tinh.
+D. dòng điện một chiều từ lưới điện.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Từ trường biến thiên của cuộn dây dưới mặt bếp tạo ra dòng điện Foucault trong đáy nồi, làm nóng nồi. **Chọn B**
+
+Câu 16. Trong thí nghiệm đo nhiệt dung riêng của nước bằng dây điện trở, nếu bỏ qua nhiệt lượng truyền ra vỏ bình và môi trường thì giá trị nhiệt dung riêng tính được
+*A. lớn hơn giá trị thực.
+B. không phụ thuộc phần nhiệt lượng hao phí.
+C. đúng bằng giá trị thực.
+D. nhỏ hơn giá trị thực.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Phần nhiệt lượng nước nhận thực tế nhỏ hơn điện năng Pt. Dùng $c = \frac{Pt}{m\Delta T}$ thì tử số lớn hơn thực tế nên c tính được lớn hơn giá trị thực. **Chọn A**
+
+Câu 17. Hai vật M và N có cùng khối lượng, nhận nhiệt lượng bằng nhau và không chuyển thể. Độ tăng nhiệt độ của M nhỏ hơn của N. Phát biểu nào sau đây là đúng?
+*A. Nhiệt dung riêng của M lớn hơn của N.
+B. Độ tăng nội năng của M nhỏ hơn của N.
+C. Nhiệt dung riêng của M nhỏ hơn của N.
+D. Nhiệt độ ban đầu của M thấp hơn của N.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $Q = mc\Delta T$ suy ra $c = \frac{Q}{m\Delta T}$.
+Cùng $Q$ và $m$, vật M có $\Delta T$ nhỏ hơn nên có nhiệt dung riêng lớn hơn. **Chọn A**
+
+Câu 18. Hai nam châm giống nhau được thả rơi qua hai ống thẳng đứng cùng kích thước: ống (1) bằng đồng, ống (2) bằng nhựa. Nam châm rơi trong ống đồng chậm hơn vì trong ống đồng xuất hiện
+A. lực đẩy của không khí lớn hơn.
+B. từ trường của đồng vì đồng là nam châm.
+*C. dòng điện cảm ứng cản trở chuyển động của nam châm.
+D. dòng điện một chiều do nam châm nhiễm điện.
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+Nam châm rơi làm từ thông qua ống đồng biến thiên, sinh dòng điện cảm ứng chống lại chuyển động của nam châm (định luật Lenz). **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một ống thuỷ tinh tiết diện nhỏ, đều, một đầu kín, bên trong có một cột không khí được ngăn với bên ngoài bởi một giọt thuỷ ngân. Lần lượt đặt ống nằm ngang (vị trí 1), thẳng đứng miệng ống hướng lên (vị trí 2), thẳng đứng miệng ống hướng xuống (vị trí 3) như hình vẽ. Nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Hình: de/hinh/dudoan2027-de16-h1.png
+a) Chiều dài cột không khí ở vị trí 2 lớn hơn ở vị trí 1. (S)
+b) Ở vị trí 1, áp suất cột không khí trong ống bằng áp suất khí quyển. (Đ)
+c) Mật độ phân tử của không khí trong ống ở ba vị trí như nhau. (S)
+d) Khi chuyển từ vị trí 1 sang vị trí 2, động năng trung bình của các phân tử khí tăng. (S)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** Áp suất ở vị trí 2 lớn hơn nên thể tích, chiều dài nhỏ hơn.
+**b) Đúng.** Giọt thuỷ ngân nằm ngang cân bằng nên áp suất hai bên bằng nhau.
+**c) Sai.** Thể tích khác nhau, số phân tử không đổi nên mật độ khác nhau.
+**d) Sai.** Nhiệt độ không đổi nên động năng trung bình không đổi.
+
+Câu 2. Để kiểm tra dự đoán "Ở áp suất không đổi, thể tích của một khối khí tăng khi nhiệt độ tăng", một nhóm học sinh dùng xilanh có pít-tông nhẹ, dịch chuyển không ma sát, chứa một khối khí và nhúng xilanh vào các cốc nước có nhiệt độ khác nhau như hình vẽ. Ở mỗi nhiệt độ, chờ pít-tông đứng yên rồi đọc thể tích khí.
+Kết quả cho thấy thể tích khí càng lớn khi nhiệt độ nước càng cao.
+Hình: de/hinh/dudoan2027-de16-h2.png
+a) Khi chuyển từ cốc nước nóng sang cốc nước lạnh, khối khí nhận nhiệt lượng từ nước. (S)
+b) Kết quả thí nghiệm phù hợp với dự đoán của nhóm học sinh. (Đ)
+c) Khi pít-tông đứng yên, áp suất khí ở các lần đo bằng nhau. (Đ)
+d) Thể tích khí tỉ lệ thuận với nhiệt độ Celsius của khí. (S)
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+**a) Sai.** Khí nóng hơn nước lạnh nên toả nhiệt lượng cho nước.
+**b) Đúng.** Thể tích tăng khi nhiệt độ tăng, đúng như dự đoán.
+**c) Đúng.** Pít-tông cân bằng, không ma sát nên áp suất khí do khí quyển và pít-tông quyết định, không đổi.
+**d) Sai.** Thể tích tỉ lệ thuận với nhiệt độ tuyệt đối (kelvin).
+
+Câu 3. Một máy biến áp gồm hai cuộn dây có số vòng khác nhau quấn trên cùng một lõi thép kín ghép từ nhiều lá thép mỏng cách điện với nhau như hình vẽ. Cuộn sơ cấp nối với nguồn điện xoay chiều, cuộn thứ cấp nối với bóng đèn.
+Hình: de/hinh/dudoan2027-de16-h3.png
+a) Máy biến áp hoạt động dựa trên hiện tượng cảm ứng điện từ. (Đ)
+b) Dòng điện truyền từ cuộn sơ cấp sang cuộn thứ cấp qua lõi thép. (S)
+c) Nếu nối cuộn sơ cấp với acquy (dòng điện không đổi) thì đèn ở cuộn thứ cấp vẫn sáng bình thường. (S)
+d) Dòng điện xoay chiều ở cuộn sơ cấp tạo ra từ thông biến thiên trong lõi thép. (Đ)
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+**a) Đúng.** Từ thông biến thiên gây ra suất điện động cảm ứng ở cuộn thứ cấp.
+**b) Sai.** Hai cuộn dây cách điện với lõi; năng lượng truyền qua từ trường.
+**c) Sai.** Dòng điện không đổi không tạo ra từ thông biến thiên nên không có suất điện động cảm ứng ổn định.
+**d) Đúng.** Từ trường của dòng điện xoay chiều biến thiên theo thời gian.
+
+Câu 4. Một nhóm học sinh đo nhiệt nóng chảy riêng của nước đá bằng phễu chứa nước đá đang tan, dây điện trở đặt trong phễu, cốc hứng nước và cân điện tử như hình vẽ. Thí nghiệm gồm hai giai đoạn có thời gian bằng nhau:
+Giai đoạn 1: chưa cấp điện, xác định khối lượng $m_{1}$ của nước chảy vào cốc.
+Giai đoạn 2: cấp điện cho dây điện trở với công suất $P$ trong khoảng thời gian $\Delta t$, xác định khối lượng $m_{2}$ của nước chảy vào cốc.
+Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai giai đoạn là như nhau.
+Hình: de/hinh/dudoan2027-de16-h4.png
+a) Khối lượng nước đá tan do nhận nhiệt lượng từ dây điện trở là $m_{2} - m_{1}$. (Đ)
+b) Giai đoạn 1 giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả đo. (Đ)
+c) Trong khi tan, nhiệt độ của nước đá trong phễu tăng dần. (S)
+d) Nếu tăng công suất của dây điện trở thì nhiệt nóng chảy riêng của nước đá tăng. (S)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Đúng.** Phần m₁ là do môi trường, có ở cả hai giai đoạn, nên phần do dây điện trở là m₂ − m₁.
+**b) Đúng.** Biết m₁ thì trừ được phần nước đá tan do môi trường.
+**c) Sai.** Nước đá đang tan có nhiệt độ không đổi 0 °C.
+**d) Sai.** Nhiệt nóng chảy riêng là đặc trưng của chất, không phụ thuộc công suất.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một máy nước nóng năng lượng mặt trời có diện tích thu ánh sáng 3,50 m². Cường độ ánh sáng mặt trời chiếu vuông góc vào tấm thu là 810 W/m². Biết 54% năng lượng ánh sáng chiếu tới được dùng để làm nóng 235 kg nước trong bình. Nhiệt dung riêng của nước là 4200 J/(kg.K).
+Nhiệt lượng nước nhận được trong một giờ là bao nhiêu megajun (MJ) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 5,51
+Lời giải: **Tóm tắt:** $S = 3,50$ m²; $I = 810$ W/m²; hiệu suất $54\%$; $m = 235$ kg; $c = 4200$ J/(kg.K).
+**Phân tích:** Tính công suất có ích của tấm thu rồi nhân với thời gian.
+**Bước 1.** Công suất nhiệt nước nhận được:
+$$P = H \cdot I \cdot S = 0,54 \cdot 810 \cdot 3,50 \approx 1530,9\ W$$
+**Bước 2.** Nhiệt lượng nước nhận được trong $t = 1$ h $= 3600$ s:
+$$Q = Pt = 1530,9 \cdot 3600 \approx 5,511.10^{6}\ J$$
+**Bước 3.** Đổi ra megajun:
+$$Q \approx 5,51\ MJ$$
+Hình: de/hinh/dudoan2027-de16-h5.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một máy nước nóng năng lượng mặt trời có diện tích thu ánh sáng 3,50 m². Cường độ ánh sáng mặt trời chiếu vuông góc vào tấm thu là 810 W/m². Biết 54% năng lượng ánh sáng chiếu tới được dùng để làm nóng 235 kg nước trong bình. Nhiệt dung riêng của nước là 4200 J/(kg.K).
+Để nước trong bình tăng thêm 30,0 °C cần chiếu sáng trong bao nhiêu giờ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 5,37
+Lời giải: **Tóm tắt:** $S = 3,50$ m²; $I = 810$ W/m²; hiệu suất $54\%$; $m = 235$ kg; $c = 4200$ J/(kg.K); $\Delta t = 30,0$ °C.
+**Phân tích:** Nhiệt lượng cần để đun nước chia cho công suất có ích.
+**Bước 1.** Công suất nhiệt nước nhận được:
+$$P = H \cdot I \cdot S = 0,54 \cdot 810 \cdot 3,50 \approx 1530,9\ W$$
+**Bước 2.** Nhiệt lượng nước cần nhận:
+$$Q\prime = mc\Delta t = 235 \cdot 4200 \cdot 30,0 \approx 2,961.10^{7}\ J$$
+**Bước 3.** Thời gian chiếu sáng:
+$$t = \frac{Q\prime}{P} = \frac{2,961.10^{7}}{1530,9} \approx 19342\ s \approx 5,37\ giờ$$
+Hình: de/hinh/dudoan2027-de16-h5.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một bình kín chứa khí argon (khối lượng mol 39,9 g/mol) ở nhiệt độ 25,0 °C. Coi argon là khí lí tưởng. Hằng số Boltzmann $k = 1,{38.10}^{- 23}$ J/K.
+Động năng tịnh tiến trung bình của một phân tử khí là $x{.10}^{- 21}$ J. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 6,17
+Lời giải: **Tóm tắt:** $t = 25,0$ °C; $k = 1,38.10^{- 23}$ J/K.
+**Phân tích:** Động năng tịnh tiến trung bình chỉ phụ thuộc nhiệt độ tuyệt đối, không phụ thuộc loại khí.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 25,0 + 273 = 298\ K$$
+**Bước 2.** Công thức động năng tịnh tiến trung bình của phân tử:
+$$\overline{E_{đ}} = \frac{3}{2}kT$$
+**Bước 3.** Thay số:
+$$\overline{E_{đ}} = \frac{3}{2} \cdot 1,38.10^{- 23} \cdot 298 \approx 6,17.10^{- 21}\ J$$
+Hình: de/hinh/dudoan2027-de16-h6.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một bình kín chứa khí argon (khối lượng mol 39,9 g/mol) ở nhiệt độ 25,0 °C. Coi argon là khí lí tưởng. Hằng số Boltzmann $k = 1,{38.10}^{- 23}$ J/K.
+Khi nhiệt độ của khí tăng đến 250,0 °C, căn bậc hai của trung bình bình phương tốc độ phân tử là $y{.10}^{2}$ m/s. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 5,72
+Lời giải: **Tóm tắt:** $M = 39,9$ g/mol $= 39,9.10^{- 3}$ kg/mol; $t_{2} = 250,0$ °C.
+**Phân tích:** Liên hệ giữa động năng trung bình và nhiệt độ, kết hợp $k = R/N_{A}$ và $M = mN_{A}$.
+**Bước 1.** Nhiệt độ tuyệt đối lúc sau:
+$$T_{2} = 250,0 + 273 = 523\ K$$
+**Bước 2.** Từ biểu thức động năng tịnh tiến trung bình:
+$$\frac{1}{2}m\overline{v^{2}} = \frac{3}{2}kT \Rightarrow \overline{v^{2}} = \frac{3kT}{m} = \frac{3RT}{M}$$
+**Bước 3.** Căn bậc hai của trung bình bình phương tốc độ:
+$$\sqrt{\overline{v^{2}}} = \sqrt{\frac{3 \cdot 8,31 \cdot 523}{39,9.10^{- 3}}} \approx 5,72.10^{2}\ m/s$$
+Hình: de/hinh/dudoan2027-de16-h7.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một thanh kim loại dài 17,0 cm chuyển động đều với tốc độ 83,0 cm/s dọc theo hai thanh ray kim loại song song, hai thanh ray được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống đặt trong từ trường đều có cảm ứng từ vuông góc với mặt phẳng chứa hai ray, độ lớn 0,325 T. Suất điện động cảm ứng trong thanh có độ lớn $\left| e_{c} \right| = B\ell v$. Thanh kim loại có điện trở 17,0 Ω, các thanh ray và dây nối có điện trở không đáng kể.
+Cường độ dòng điện trong thanh kim loại là bao nhiêu miliampe (mA) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de16-h8.png
+Đáp án: 2,7
+Lời giải: **Tóm tắt:** $\ell = 17,0$ cm $= 0,170$ m; $v = 83,0$ cm/s $= 0,830$ m/s; $B = 0,325$ T; $R = 17,0$ Ω.
+**Phân tích:** Thanh chuyển động cắt các đường sức từ đóng vai trò nguồn điện, có điện trở trong là điện trở của thanh.
+**Bước 1.** Suất điện động cảm ứng trong thanh:
+$$|e_{c}| = B\ell v = 0,325 \cdot 0,170 \cdot 0,830 \approx 4,59.10^{- 2}\ V$$
+**Bước 2.** Cường độ dòng điện trong mạch kín:
+$$i = \frac{|e_{c}|}{R} = \frac{4,59.10^{- 2}}{17,0} \approx 2,70.10^{- 3}\ A$$
+**Bước 3.** Đổi ra miliampe:
+$$i \approx 2,7\ mA$$
+Hình: de/hinh/dudoan2027-de16-h9.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một thanh kim loại dài 17,0 cm chuyển động đều với tốc độ 83,0 cm/s dọc theo hai thanh ray kim loại song song, hai thanh ray được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống đặt trong từ trường đều có cảm ứng từ vuông góc với mặt phẳng chứa hai ray, độ lớn 0,325 T. Suất điện động cảm ứng trong thanh có độ lớn $\left| e_{c} \right| = B\ell v$. Thanh kim loại có điện trở 17,0 Ω, các thanh ray và dây nối có điện trở không đáng kể.
+Công suất toả nhiệt trên thanh kim loại là bao nhiêu miliwatt (mW) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de16-h8.png
+Đáp án: 0,12
+Lời giải: **Tóm tắt:** $\ell = 17,0$ cm $= 0,170$ m; $v = 83,0$ cm/s $= 0,830$ m/s; $B = 0,325$ T; $R = 17,0$ Ω.
+**Phân tích:** Công suất toả nhiệt trên thanh tính theo $P = Ri^{2}$.
+**Bước 1.** Suất điện động cảm ứng trong thanh:
+$$|e_{c}| = B\ell v = 0,325 \cdot 0,170 \cdot 0,830 \approx 4,59.10^{- 2}\ V$$
+**Bước 2.** Cường độ dòng điện trong mạch kín:
+$$i = \frac{|e_{c}|}{R} = \frac{4,59.10^{- 2}}{17,0} \approx 2,70.10^{- 3}\ A$$
+**Bước 3.** Công suất toả nhiệt trên thanh:
+$$P = Ri^{2} = \frac{e_{c}^{2}}{R} = \frac{(4,59.10^{- 2})^{2}}{17,0} \approx 1,24.10^{- 4}\ W$$
+**Bước 4.** Đổi ra miliwatt:
+$$P \approx 0,12\ mW$$
+Hình: de/hinh/dudoan2027-de16-h9.png

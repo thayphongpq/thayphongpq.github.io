@@ -1,0 +1,280 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 35
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Khi một khối khí lí tưởng xác định dãn nở đẳng áp thì
+A. động năng trung bình của các phân tử không đổi.
+B. nhiệt độ của khối khí giảm.
+C. khoảng cách trung bình giữa các phân tử giảm.
+*D. nhiệt độ của khối khí tăng.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất không đổi nên V tỉ lệ thuận với T. Thể tích và nhiệt độ cùng tăng hoặc cùng giảm. **Chọn D**
+
+Câu 2. Khi nhiệt độ của một khối nước đá tăng từ −10 °C đến −2 °C, nội năng của khối nước đá
+*A. tăng vì động năng trung bình của các phân tử tăng.
+B. không đổi vì nước đá chưa nóng chảy.
+C. không đổi vì khối lượng không đổi.
+D. bằng không vì nhiệt độ âm.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nhiệt độ tăng thì các phân tử dao động mạnh hơn, động năng trung bình tăng nên nội năng tăng. Nội năng không bằng không ở nhiệt độ Celsius âm. **Chọn A**
+
+Câu 3. Phương trình nào sau đây là phương trình trạng thái của khí lí tưởng?
+*A. pV = nRT.
+B. p/V = nRT.
+C. pT = nRV.
+D. pV = nR/T.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Phương trình trạng thái (Clapeyron): pV = nRT với T là nhiệt độ tuyệt đối. **Chọn A**
+
+Câu 4. Phát biểu nào sau đây về sự bay hơi và sự sôi của một chất lỏng là đúng?
+A. Sự bay hơi toả nhiệt lượng, sự sôi thu nhiệt lượng.
+*B. Sự bay hơi xảy ra ở nhiệt độ bất kì, sự sôi xảy ra ở nhiệt độ xác định.
+C. Khi sôi, nhiệt độ của chất lỏng tăng liên tục.
+D. Sự sôi xảy ra ở nhiệt độ bất kì, sự bay hơi xảy ra ở nhiệt độ xác định.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì; sôi xảy ra cả trong lòng chất lỏng, ở nhiệt độ sôi xác định (ở áp suất xác định). **Chọn B**
+
+Câu 5. Phát biểu nào sau đây về sóng điện từ là đúng?
+*A. Cường độ điện trường và cảm ứng từ dao động cùng pha tại mỗi điểm.
+B. Sóng điện từ là sóng cơ học.
+C. Sóng điện từ không truyền được trong chân không.
+D. Cảm ứng từ dao động dọc theo phương truyền sóng.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Tại mỗi điểm trên phương truyền sóng, E và B cùng đạt cực đại, cùng bằng không: dao động cùng pha.
+Hai vectơ này vuông góc với nhau và cùng vuông góc với phương truyền sóng. **Chọn A**
+
+Câu 6. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Giá trị hiệu dụng thay đổi liên tục theo thời gian.
+*B. Cường độ dòng điện có độ lớn thay đổi theo thời gian.
+C. Dòng điện xoay chiều không toả nhiệt trên điện trở.
+D. Giá trị hiệu dụng bằng một nửa giá trị cực đại.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Cường độ tức thời biến thiên theo quy luật hàm sin hoặc cosin. **Chọn B**
+
+Câu 7. Nồi áp suất giúp thức ăn nhanh chín hơn nồi thường vì khi đun, trong nồi áp suất
+A. thức ăn không cần nhận nhiệt lượng.
+B. nước sôi ở nhiệt độ thấp hơn.
+C. nước không thể hoá hơi.
+*D. nước sôi ở nhiệt độ cao hơn.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Áp suất trong nồi lớn hơn áp suất khí quyển nên nhiệt độ sôi của nước cao hơn, thức ăn chín nhanh hơn. **Chọn D**
+
+Câu 8. Độ lớn suất điện động cảm ứng trong một mạch kín phụ thuộc vào
+*A. tốc độ biến thiên của từ thông qua mạch.
+B. chiều dòng điện cảm ứng.
+C. độ lớn của từ thông qua mạch.
+D. điện trở của mạch.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Định luật Faraday: độ lớn suất điện động cảm ứng tỉ lệ với tốc độ biến thiên từ thông. **Chọn A**
+
+Câu 9. Phát biểu nào sau đây về năng lượng liên kết và độ hụt khối của hạt nhân là đúng?
+A. Hạt nhân có năng lượng liên kết càng lớn thì càng bền vững.
+*B. Hai hạt nhân có cùng độ hụt khối thì có cùng năng lượng liên kết.
+C. Độ hụt khối của các hạt nhân đều bằng nhau.
+D. Khối lượng hạt nhân bằng tổng khối lượng các nucleon tạo thành nó.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Năng lượng liên kết: $W_{lk} = \Delta mc^{2}$, chỉ phụ thuộc độ hụt khối.
+Cùng $\Delta m$ thì cùng $W_{lk}$; độ bền vững lại do năng lượng liên kết riêng $W_{lk}/A$ quyết định. **Chọn B**
+
+Câu 10. Băng khô (carbon dioxide rắn) đặt trong phòng tạo ra "khói" trắng. Lớp khói trắng nhìn thấy là
+A. các hạt băng khô nóng chảy thành giọt lỏng.
+B. khí carbon dioxide ngưng tụ thành chất lỏng.
+*C. các hạt nước nhỏ do hơi nước trong không khí ngưng tụ.
+D. không khí bị băng khô đốt nóng.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Băng khô thăng hoa thu nhiệt mạnh, làm lạnh không khí xung quanh nên hơi nước ngưng tụ thành các hạt nước nhỏ li ti. Khí carbon dioxide không màu. **Chọn C**
+
+Câu 11. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Lực từ cùng phương với vận tốc của hạt.
+B. Lực từ sinh công làm hạt chuyển động nhanh dần.
+*C. Động năng của hạt không đổi.
+D. Vận tốc của hạt không đổi.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ vuông góc với vận tốc nên không sinh công.
+Do đó tốc độ và động năng của hạt không đổi, còn hướng của vận tốc, động lượng và gia tốc thay đổi. **Chọn C**
+
+Câu 12. Phát biểu nào sau đây về phản ứng phân hạch và phản ứng tổng hợp hạt nhân là đúng?
+A. Phân hạch là sự kết hợp hai hạt nhân nhẹ.
+*B. Phản ứng tổng hợp hạt nhân xảy ra trong lõi các ngôi sao.
+C. Phân hạch luôn là quá trình không thể điều khiển.
+D. Phân hạch không tuân theo bảo toàn số nucleon.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Nhiệt độ và áp suất rất cao trong lõi sao tạo điều kiện cho phản ứng tổng hợp hạt nhân. **Chọn B**
+
+Câu 13. Trên núi rất cao, nước sôi ở nhiệt độ thấp hơn so với ở mực nước biển. Nguyên nhân chính là do ở trên núi cao
+A. trọng lượng của nước nhỏ hơn.
+*B. áp suất khí quyển nhỏ hơn.
+C. nhiệt dung riêng của nước nhỏ hơn.
+D. nhiệt độ không khí thấp hơn.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nhiệt độ sôi của chất lỏng phụ thuộc áp suất trên mặt thoáng. Càng lên cao áp suất khí quyển càng nhỏ nên nhiệt độ sôi càng thấp. **Chọn B**
+
+Câu 14. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+A. Mọi phân tử có cùng tốc độ.
+B. Trong khoảng thời gian giữa hai va chạm, tốc độ của phân tử tăng dần.
+C. Các phân tử đẩy nhau khi đến gần thành bình.
+*D. Giữa hai lần va chạm liên tiếp, phân tử chuyển động thẳng đều.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Bỏ qua lực tương tác khi chưa va chạm nên phân tử chuyển động thẳng đều. **Chọn D**
+
+Câu 15. Xác định tuổi của cổ vật bằng gỗ dựa trên đồng vị carbon 14 vì sau khi cây chết, lượng carbon 14 trong gỗ
+A. chuyển hết thành carbon 12.
+B. biến mất ngay lập tức.
+C. không đổi theo thời gian.
+*D. giảm dần do phóng xạ mà không được bổ sung.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Khi sống, cây trao đổi carbon với môi trường nên tỉ lệ carbon 14 ổn định; khi chết, carbon 14 chỉ phân rã nên giảm theo thời gian. **Chọn D**
+
+Câu 16. Hai bình có cùng thể tích, chứa hai khí lí tưởng ở cùng nhiệt độ. Bình 1 chứa số mol khí nhiều hơn bình 2. So với bình 2, áp suất khí ở bình 1
+*A. lớn hơn.
+B. nhỏ hơn.
+C. bằng nhau.
+D. lớn hơn hay nhỏ hơn tuỳ loại khí.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+$p = \frac{nRT}{V}$: cùng V, T thì áp suất tỉ lệ thuận với số mol, không phụ thuộc loại khí. **Chọn A**
+
+Câu 17. Hai vật M và N có cùng khối lượng, nhận nhiệt lượng bằng nhau và không chuyển thể. Độ tăng nhiệt độ của M lớn hơn của N. Phát biểu nào sau đây là đúng?
+A. Độ tăng nội năng của M lớn hơn của N.
+B. Nhiệt độ ban đầu của M cao hơn của N.
+*C. Nhiệt dung riêng của M nhỏ hơn của N.
+D. Hai vật làm từ cùng một chất.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $Q = mc\Delta T$ suy ra $c = \frac{Q}{m\Delta T}$.
+Cùng $Q$ và $m$, vật M có $\Delta T$ lớn hơn nên có nhiệt dung riêng nhỏ hơn. **Chọn C**
+
+Câu 18. Đoạn dây dẫn thẳng mang dòng điện nằm ngang trong từ trường đều có đường sức từ nằm ngang và vuông góc với dây. Lực từ tác dụng lên đoạn dây có phương
+A. hợp với phương ngang một góc nhọn.
+B. nằm ngang, vuông góc với dây.
+*C. thẳng đứng.
+D. nằm ngang, dọc theo dây.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Lực từ vuông góc với cả dây và đường sức từ, hai phương này đều nằm ngang nên lực từ thẳng đứng. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một bệnh viện dùng đồng vị phóng xạ technetium phát tia gamma, có chu kì bán rã khoảng vài giờ, để chẩn đoán bệnh. Chất này được tiêm vào cơ thể với lượng rất nhỏ, sau đó máy ghi tia gamma phát ra để tạo ảnh cơ quan cần khảo sát.
+a) Có thể dùng nam châm để điều khiển tia gamma đi đến cơ quan cần chụp. (S)
+b) Sau hai chu kì bán rã, toàn bộ lượng technetium đã phân rã hết. (S)
+c) Độ phóng xạ của chất đã tiêm giảm dần theo thời gian. (Đ)
+d) Chu kì bán rã ngắn giúp giảm thời gian người bệnh bị chiếu xạ. (Đ)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Sai.** Tia gamma không mang điện nên không bị lệch trong từ trường.
+**b) Sai.** Sau hai chu kì còn một phần tư số hạt nhân.
+**c) Đúng.** Số hạt nhân chưa phân rã giảm nên độ phóng xạ giảm.
+**d) Đúng.** Độ phóng xạ trong cơ thể giảm nhanh.
+
+Câu 2. Vào những ngày lạnh, người ta dùng túi sưởi chứa dung dịch muối ở thể lỏng. Khi bẻ miếng kim loại nhỏ trong túi, chất trong túi kết tinh nhanh, chuyển sang thể rắn và túi nóng lên. Muốn dùng lại, người ta ngâm túi trong nước sôi cho đến khi chất trong túi trở lại thể lỏng.
+a) Khi chất trong túi chuyển từ thể rắn sang thể lỏng, nội năng của nó giảm. (S)
+b) Khi ngâm túi trong nước sôi, chất trong túi nhận nhiệt lượng từ nước. (Đ)
+c) Khối lượng chất trong túi càng lớn thì nhiệt lượng toả ra khi kết tinh hoàn toàn càng lớn. (Đ)
+d) Khi chất trong túi kết tinh, nó toả nhiệt lượng ra môi trường. (Đ)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Sai.** Khi nóng chảy, chất nhận nhiệt lượng nên nội năng tăng.
+**b) Đúng.** Nước sôi có nhiệt độ cao hơn nên truyền nhiệt lượng cho túi, làm chất trong túi nóng chảy.
+**c) Đúng.** Q = λm nên tỉ lệ thuận với khối lượng.
+**d) Đúng.** Chuyển từ thể lỏng sang thể rắn là quá trình toả nhiệt lượng.
+
+Câu 3. Một khung dây dẫn phẳng quay đều quanh trục cố định nằm trong mặt phẳng khung, trong từ trường đều có đường sức từ vuông góc với trục quay như hình vẽ. Hai đầu khung dây được nối với một bóng đèn.
+Hình: de/hinh/dudoan2027-de35-h1.png
+a) Tần số của dòng điện không phụ thuộc tốc độ quay của khung. (S)
+b) Dòng điện qua bóng đèn là dòng điện xoay chiều. (Đ)
+c) Khi mặt phẳng khung vuông góc với đường sức từ, suất điện động trong khung có độ lớn cực đại. (S)
+d) Khi mặt phẳng khung song song với đường sức từ, từ thông qua khung bằng không. (Đ)
+Lời giải: **Kiến thức:** Khung quay đều trong từ trường đều: $E_{0} = NBS\omega$.
+**a) Sai.** Tần số dòng điện bằng số vòng khung quay trong một giây.
+**b) Đúng.** Suất điện động cảm ứng biến thiên điều hoà nên dòng điện là xoay chiều.
+**c) Sai.** Khi đó từ thông có độ lớn cực đại, suất điện động bằng không.
+**d) Đúng.** Pháp tuyến vuông góc với đường sức từ nên cosα = 0.
+
+Câu 4. Một khối khí lí tưởng xác định thực hiện hai quá trình liên tiếp: từ trạng thái X sang trạng thái Y là quá trình nung nóng đẳng tích; từ trạng thái Y sang trạng thái Z là quá trình dãn nở đẳng nhiệt đến khi áp suất trở lại bằng áp suất ở trạng thái X.
+a) Trong quá trình từ Y sang Z, nội năng của khối khí tăng. (S)
+b) Nhiệt độ của khối khí ở trạng thái Z cao hơn ở trạng thái X. (Đ)
+c) Trong quá trình từ X sang Y, khối khí thực hiện công. (S)
+d) Trong cả hai quá trình, khối khí đều nhận nhiệt lượng. (Đ)
+Lời giải: **Kiến thức:** Đẳng tích: $A = 0$. Đẳng nhiệt: $\Delta U = 0$. Luôn áp dụng $\Delta U = A + Q$.
+**a) Sai.** Nhiệt độ không đổi nên nội năng không đổi.
+**b) Đúng.** Nung nóng đẳng tích làm T tăng, sau đó đẳng nhiệt nên $T_{Z} = T_{Y} > T_{X}$.
+**c) Sai.** Thể tích không đổi nên công bằng không.
+**d) Đúng.** X→Y: ΔU > 0, A = 0 nên Q > 0; Y→Z: ΔU = 0, A \< 0 nên Q > 0.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một ấm điện có công suất 1400 W dùng để đun 1,75 kg nước ở nhiệt độ 23,0 °C. Biết 89% điện năng tiêu thụ chuyển thành nhiệt lượng cung cấp cho nước. Nước sôi ở 100 °C. Nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg.
+Thời gian đun từ lúc đầu đến khi nước bắt đầu sôi là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 7,57
+Lời giải: **Tóm tắt:** $P = 1400$ W; hiệu suất $H = 89\%$; $m = 1,75$ kg nước ở $23,0$ °C; $c = 4200$ J/(kg.K); $L = 2,26.10^{6}$ J/kg.
+**Phân tích:** Nhiệt lượng nước cần để nóng đến 100 °C do phần công suất có ích cung cấp.
+**Bước 1.** Nhiệt lượng cần để nước nóng đến 100 °C:
+$$Q = mc\Delta t = 1,75 \cdot 4200 \cdot (100 - 23,0) \approx 5,660.10^{5}\ J$$
+**Bước 2.** Công suất nhiệt nước nhận được:
+$$P_{i} = HP = 0,89 \cdot 1400 = 1246\ W$$
+**Bước 3.** Thời gian đun:
+$$\tau = \frac{Q}{HP} = \frac{5,660.10^{5}}{1246} \approx 454,2\ s \approx 7,57\ phút$$
+Hình: de/hinh/dudoan2027-de35-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một ấm điện có công suất 1400 W dùng để đun 1,75 kg nước ở nhiệt độ 23,0 °C. Biết 89% điện năng tiêu thụ chuyển thành nhiệt lượng cung cấp cho nước. Nước sôi ở 100 °C. Nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg.
+Do quên tắt ấm, nước tiếp tục sôi. Tính từ lúc nước bắt đầu sôi, sau bao nhiêu phút thì có 190 g nước hoá hơi (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 5,74
+Lời giải: **Tóm tắt:** $P = 1400$ W; hiệu suất $H = 89\%$; $m = 1,75$ kg nước ở $23,0$ °C; $c = 4200$ J/(kg.K); $L = 2,26.10^{6}$ J/kg; Khối lượng nước hoá hơi: $m\prime = 190$ g $= 0,190$ kg.
+**Phân tích:** Khi sôi, toàn bộ nhiệt lượng có ích dùng để nước hoá hơi ở 100 °C.
+**Bước 1.** Nhiệt lượng làm hoá hơi nước:
+$$Q\prime = m\prime L = 0,190 \cdot 2,26.10^{6} \approx 4,294.10^{5}\ J$$
+**Bước 2.** Công suất nhiệt nước nhận được:
+$$P_{i} = HP = 0,89 \cdot 1400 = 1246\ W$$
+**Bước 3.** Thời gian nước sôi:
+$$\tau\prime = \frac{Q\prime}{HP} = \frac{4,294.10^{5}}{1246} \approx 344,6\ s \approx 5,74\ phút$$
+Hình: de/hinh/dudoan2027-de35-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một bóng thám không hình cầu được bơm 6,80 m³ khí helium ở mặt đất, nơi có áp suất $1,{01.10}^{5}$ Pa và nhiệt độ 24,0 °C. Khi lên đến độ cao cần đo, áp suất và nhiệt độ của khí trong bóng là $2,{40.10}^{4}$ Pa và −43,0 °C. Coi helium là khí lí tưởng có khối lượng mol 4,00 g/mol và áp suất khí trong bóng bằng áp suất khí quyển bên ngoài.
+Khối lượng khí helium trong bóng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,11
+Lời giải: **Tóm tắt:** Mặt đất: $V_{1} = 6,80$ m³; $p_{1} = 1,01.10^{5}$ Pa; $t_{1} = 24,0$ °C; $M = 4,00$ g/mol.
+**Phân tích:** Áp dụng phương trình trạng thái cho khí ở mặt đất.
+**Bước 1.** Nhiệt độ tuyệt đối ở mặt đất:
+$$T_{1} = 24,0 + 273 = 297\ K$$
+**Bước 2.** Số mol khí helium:
+$$n = \frac{p_{1}V_{1}}{RT_{1}} = \frac{1,01.10^{5} \cdot 6,80}{8,31 \cdot 297} \approx 278,3\ mol$$
+**Bước 3.** Khối lượng khí helium:
+$$m = nM = 278,3 \cdot 4,00.10^{- 3} \approx 1,11\ kg$$
+Hình: de/hinh/dudoan2027-de35-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một bóng thám không hình cầu được bơm 6,80 m³ khí helium ở mặt đất, nơi có áp suất $1,{01.10}^{5}$ Pa và nhiệt độ 24,0 °C. Khi lên đến độ cao cần đo, áp suất và nhiệt độ của khí trong bóng là $2,{40.10}^{4}$ Pa và −43,0 °C. Coi helium là khí lí tưởng có khối lượng mol 4,00 g/mol và áp suất khí trong bóng bằng áp suất khí quyển bên ngoài.
+Ở độ cao đó, đường kính của bóng gấp bao nhiêu lần đường kính của bóng ở mặt đất (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,48
+Lời giải: **Tóm tắt:** Mặt đất: $V_{1} = 6,80$ m³; $p_{1} = 1,01.10^{5}$ Pa; $t_{1} = 24,0$ °C; Trên cao: $p_{2} = 2,40.10^{4}$ Pa; $t_{2} = - 43,0$ °C.
+**Phân tích:** Lượng khí không đổi nên $pV/T$ không đổi; thể tích hình cầu tỉ lệ với lập phương đường kính.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 297\ K;\ T_{2} = - 43,0 + 273 = 230\ K$$
+**Bước 2.** Phương trình trạng thái cho lượng khí xác định:
+$$\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$$
+**Bước 3.** Tỉ số thể tích:
+$$\frac{V_{2}}{V_{1}} = \frac{p_{1}T_{2}}{p_{2}T_{1}} = \frac{1,01.10^{5} \cdot 230}{2,40.10^{4} \cdot 297} \approx 3,26$$
+**Bước 4.** Vì $V$ tỉ lệ với $d^{3}$ nên tỉ số đường kính:
+$$\frac{d_{2}}{d_{1}} = \sqrt[3]{\frac{V_{2}}{V_{1}}} \approx \sqrt[3]{3,26} \approx 1,48$$
+Hình: de/hinh/dudoan2027-de35-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Trong một loại đầu báo khói có chứa 245 ng đồng vị americium 241 phát ra hạt alpha làm ion hoá không khí. Americium 241 có chu kì bán rã 432 năm và khối lượng mol 241 g/mol. Lấy một năm có 365 ngày.
+Độ phóng xạ của lượng americium 241 trên là bao nhiêu kilôbecơren (kBq) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 31,1
+Lời giải: **Tóm tắt:** $m = 245$ ng $= 245.10^{- 9}$ g; $M = 241$ g/mol; $T = 432$ năm.
+**Phân tích:** Tính số hạt nhân từ khối lượng, sau đó dùng $H = \lambda N$.
+**Bước 1.** Số hạt nhân americium:
+$$N = \frac{m}{M}N_{A} = \frac{245.10^{- 9}}{241} \cdot 6,02.10^{23} \approx 6,12.10^{14}\ hạt$$
+**Bước 2.** Hằng số phóng xạ:
+$$\lambda = \frac{ln\ 2}{T} = \frac{ln\ 2}{432 \cdot 365 \cdot 86400} \approx 5,09.10^{- 11}\ s⁻¹$$
+**Bước 3.** Độ phóng xạ:
+$$H = \lambda N = 5,09.10^{- 11} \cdot 6,12.10^{14} \approx 3,11.10^{4}\ Bq \approx 31,1\ kBq$$
+Hình: de/hinh/dudoan2027-de35-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Trong một loại đầu báo khói có chứa 245 ng đồng vị americium 241 phát ra hạt alpha làm ion hoá không khí. Americium 241 có chu kì bán rã 432 năm và khối lượng mol 241 g/mol. Lấy một năm có 365 ngày.
+Sau bao nhiêu năm thì độ phóng xạ của americium 241 trong đầu báo khói giảm 9% so với ban đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 58,8
+Lời giải: **Tóm tắt:** $m = 245$ ng $= 245.10^{- 9}$ g; $M = 241$ g/mol; $T = 432$ năm; Độ phóng xạ giảm $9\%$ nên còn $91\%$.
+**Phân tích:** Độ phóng xạ còn lại bằng (100% − phần đã giảm) so với ban đầu.
+**Bước 1.** Độ phóng xạ còn lại so với ban đầu:
+$$\frac{H}{H_{0}} = 1 - 0,09 = 0,91$$
+**Bước 2.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T} \Rightarrow t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 432 \cdot \log_{2}\frac{100}{91} \approx 58,8\ năm$$
+Hình: de/hinh/dudoan2027-de35-h6.png

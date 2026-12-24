@@ -1,0 +1,287 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 09
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Phát biểu nào sau đây về sự chuyển thể là đúng?
+A. Khi đông đặc, nhiệt độ của chất kết tinh tăng dần.
+B. Khi sôi, nhiệt độ của chất lỏng tăng dần.
+C. Khi hoá hơi, khoảng cách trung bình giữa các phân tử giảm.
+*D. Nội năng của khối chất tăng trong khi nó đang nóng chảy.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Khối chất nhận nhiệt lượng, thế năng phân tử tăng nên nội năng tăng. **Chọn D**
+
+Câu 2. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+*A. Các phân tử cấu tạo nên vật chuyển động không ngừng.
+B. Ở thể rắn, các phân tử chuyển động tự do khắp vật.
+C. Ở thể lỏng, các phân tử đứng yên tại chỗ.
+D. Khi vật đứng yên thì các phân tử của vật đứng yên.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Đây là một nội dung của mô hình động học phân tử về cấu tạo chất. **Chọn A**
+
+Câu 3. Đun nóng một khối thuỷ tinh (chất vô định hình) thì khối thuỷ tinh
+*A. mềm dần rồi chảy lỏng, nhiệt độ tăng liên tục.
+B. chảy lỏng ở một nhiệt độ xác định không đổi.
+C. cứng dần rồi vỡ vụn ở một nhiệt độ xác định.
+D. chuyển trực tiếp sang thể khí.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Chất rắn vô định hình không có nhiệt độ nóng chảy xác định; khi bị nung nóng nó mềm dần rồi chảy lỏng trong khi nhiệt độ tiếp tục tăng. **Chọn A**
+
+Câu 4. Một khối khí dãn nở trong một xilanh cách nhiệt, đẩy pít-tông đi ra. Nội năng của khối khí
+A. tăng do khối khí nhận nhiệt lượng.
+B. không đổi do xilanh cách nhiệt.
+*C. giảm do khối khí thực hiện công.
+D. giảm do khối khí toả nhiệt lượng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Xilanh cách nhiệt nên Q = 0. Khí đẩy pít-tông, thực hiện công nên A \< 0, suy ra ΔU = A \< 0. **Chọn C**
+
+Câu 5. Khối lượng riêng của một khối khí lí tưởng xác định tăng khi khối khí
+A. được làm lạnh đẳng tích.
+*B. được nén đẳng nhiệt.
+C. được nung nóng đẳng tích.
+D. dãn nở đẳng nhiệt.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Khối lượng không đổi nên khối lượng riêng tăng khi thể tích giảm: nén đẳng nhiệt hoặc làm lạnh đẳng áp. **Chọn B**
+
+Câu 6. Trường hợp nào sau đây nội năng của vật tăng chủ yếu do nhận công?
+A. Thìa nóng lên khi để trong bát canh nóng.
+B. Viên đá ấm lên khi để ngoài không khí.
+*C. Lưỡi khoan nóng lên khi đang khoan tường.
+D. Nước nóng lên khi được phơi dưới nắng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khi cọ xát hoặc nén khí, vật nhận công nên nội năng tăng. Các trường hợp còn lại vật nóng lên do nhận nhiệt lượng. **Chọn C**
+
+Câu 7. Tính chất nào sau đây không phải là tính chất của các phân tử khí lí tưởng?
+A. Va chạm vào thành bình gây áp suất.
+B. Va chạm hoàn toàn đàn hồi với nhau.
+C. Chuyển động hỗn loạn, không ngừng.
+*D. Hút nhau với lực đáng kể khi ở xa nhau.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Trong mô hình khí lí tưởng, lực tương tác giữa các phân tử được bỏ qua, trừ khi va chạm. **Chọn D**
+
+Câu 8. Khi kiểm chứng định luật Boyle, kết quả thí nghiệm phù hợp với định luật nếu
+*A. tích pV ở các lần đo gần bằng nhau.
+B. hiệu p − V ở các lần đo gần bằng nhau.
+C. áp suất ở các lần đo gần bằng nhau.
+D. thương p/V ở các lần đo gần bằng nhau.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Định luật Boyle: với khối khí xác định ở nhiệt độ không đổi, $pV$ = hằng số.
+Do có sai số phép đo nên chỉ cần các tích $pV$ gần bằng nhau là phù hợp với định luật. **Chọn A**
+
+Câu 9. Khi nung nóng một khối khí trong bình kín có thể tích không đổi, nội năng của khối khí
+A. giảm vì áp suất khí tăng.
+B. không đổi vì thể tích không đổi.
+C. không đổi vì khối khí không thực hiện công.
+*D. tăng do nhận nhiệt lượng.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Thể tích không đổi nên A = 0, ΔU = Q: nội năng thay đổi chỉ do trao đổi nhiệt lượng. **Chọn D**
+
+Câu 10. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Các chất khác nhau có nhiệt hoá hơi riêng bằng nhau.
+B. Cùng khối lượng và nhiệt lượng nhận được, chất có nhiệt dung riêng lớn hơn nóng lên nhiều hơn.
+C. Nhiệt dung riêng và nhiệt nóng chảy riêng có cùng đơn vị.
+*D. Nhiệt dung riêng của một chất không phụ thuộc khối lượng của vật làm từ chất đó.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt dung riêng $c = \frac{Q}{m\Delta T}$ tính cho 1 kg chất nên là đặc trưng của chất.
+Vật có khối lượng lớn hơn cần nhiệt lượng $Q$ lớn hơn tương ứng, nhưng $c$ không đổi. **Chọn D**
+
+Câu 11. Phát biểu nào sau đây về áp suất của khối khí lí tưởng trong bình kín là đúng?
+A. Áp suất tăng khi thể tích tăng ở nhiệt độ không đổi.
+*B. Áp suất giảm khi một phần khí thoát ra ở nhiệt độ không đổi.
+C. Áp suất giảm khi nhiệt độ tăng ở thể tích không đổi.
+D. Áp suất do trọng lượng của các phân tử khí gây ra.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Số phân tử giảm, thể tích không đổi nên mật độ phân tử giảm, áp suất giảm. **Chọn B**
+
+Câu 12. Đặt một quả bóng bay đã buộc kín vào tủ lạnh thì quả bóng xẹp bớt. Nguyên nhân chính là do khí trong quả bóng
+*A. có nhiệt độ giảm nên thể tích giảm.
+B. có khối lượng phân tử giảm.
+C. có các phân tử co nhỏ lại.
+D. bị mất đi một số phân tử.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất khí gần như không đổi; nhiệt độ giảm thì thể tích giảm (định luật Charles). **Chọn A**
+
+Câu 13. So với ở thể khí, lực tương tác giữa các phân tử của cùng một chất ở thể lỏng
+A. yếu hơn vì các phân tử ở gần nhau hơn.
+*B. mạnh hơn vì các phân tử ở gần nhau hơn.
+C. không so sánh được vì lực này thay đổi ngẫu nhiên.
+D. bằng không vì các phân tử không tương tác với nhau.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Khoảng cách trung bình giữa các phân tử càng nhỏ thì lực tương tác giữa chúng càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí. **Chọn B**
+
+Câu 14. Viên băng phiến (long não) để trong tủ quần áo nhỏ dần rồi hết mà không thấy chảy lỏng. Hiện tượng này là sự
+A. nóng chảy.
+B. đông đặc.
+*C. thăng hoa.
+D. ngưng kết.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Viên băng phiến nhỏ dần mà không có giai đoạn chảy lỏng.
+Chất rắn chuyển trực tiếp sang thể khí như vậy gọi là sự thăng hoa (ngưng kết là quá trình ngược lại). **Chọn C**
+
+Câu 15. Vào mùa đông ở vùng ôn đới, người ta đặt các thùng nước lớn trong hầm chứa rau để rau không bị đóng băng. Cách làm này dựa vào việc nước
+A. có nhiệt độ luôn cao hơn không khí.
+B. bay hơi làm ấm không khí.
+*C. toả nhiệt lượng khi đông đặc.
+D. ngăn không khí lạnh vào hầm.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Khi nước lạnh đi và đông đặc, nước toả ra nhiệt lượng làm nhiệt độ trong hầm giảm chậm. **Chọn C**
+
+Câu 16. Một khối khí lí tưởng được làm lạnh sao cho áp suất giảm còn thể tích không đổi. Đại lượng nào sau đây của khối khí không đổi?
+*A. Mật độ phân tử.
+B. Tốc độ trung bình của phân tử.
+C. Nội năng.
+D. Động năng trung bình của phân tử.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Thể tích và số phân tử không đổi nên mật độ phân tử không đổi; nhiệt độ giảm nên các đại lượng còn lại giảm. **Chọn A**
+
+Câu 17. Phát biểu nào sau đây là đúng về quá trình biến đổi trạng thái của một lượng khí lí tưởng xác định?
+A. Thể tích không đổi, nhiệt độ giảm thì áp suất của lượng khí tăng.
+B. Áp suất và thể tích cùng giảm thì nhiệt độ của lượng khí tăng.
+C. Nhiệt độ không đổi, thể tích tăng thì áp suất của lượng khí tăng.
+*D. Áp suất và thể tích cùng tăng thì nhiệt độ của lượng khí tăng.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Với lượng khí xác định, $\frac{pV}{T}$ không đổi. Xét đại lượng giữ không đổi rồi suy ra chiều biến thiên của các đại lượng còn lại. **Chọn D**
+
+Câu 18. Một chai nhựa rỗng được đậy kín nắp ở trên núi cao, khi mang xuống đồng bằng thì bị móp vào. Nguyên nhân chính là do ở đồng bằng
+A. các phân tử khí trong chai bị hút vào nhau.
+*B. áp suất khí quyển lớn hơn áp suất khí trong chai.
+C. nhựa làm chai bị nóng chảy.
+D. áp suất khí trong chai lớn hơn áp suất khí quyển.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Khí trong chai có áp suất bằng áp suất ở trên núi (nhỏ hơn). Xuống đồng bằng, áp suất khí quyển lớn hơn nên ép móp chai. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Vào những ngày lạnh, người ta dùng túi sưởi chứa dung dịch muối ở thể lỏng. Khi bẻ miếng kim loại nhỏ trong túi, chất trong túi kết tinh nhanh, chuyển sang thể rắn và túi nóng lên. Muốn dùng lại, người ta ngâm túi trong nước sôi cho đến khi chất trong túi trở lại thể lỏng.
+a) Khi áp túi vào tay, năng lượng nhiệt truyền từ túi sang tay. (Đ)
+b) Khi ngâm túi trong nước sôi, chất trong túi nhận nhiệt lượng từ nước. (Đ)
+c) Túi sưởi giữ ấm được là vì chất trong túi chứa sẵn nhiệt lượng. (S)
+d) Khi chất trong túi chuyển từ thể rắn sang thể lỏng, nội năng của nó giảm. (S)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Đúng.** Túi có nhiệt độ cao hơn tay nên năng lượng nhiệt truyền từ túi sang tay.
+**b) Đúng.** Nước sôi có nhiệt độ cao hơn nên truyền nhiệt lượng cho túi, làm chất trong túi nóng chảy.
+**c) Sai.** Vật có nội năng, không chứa nhiệt lượng; nhiệt lượng chỉ xuất hiện khi truyền nhiệt.
+**d) Sai.** Khi nóng chảy, chất nhận nhiệt lượng nên nội năng tăng.
+
+Câu 2. Một xilanh nằm ngang dẫn nhiệt tốt được chia thành hai ngăn kín bởi một pít-tông có thể dịch chuyển không ma sát như hình vẽ. Mỗi ngăn chứa một lượng khí lí tưởng xác định, hệ ở nhiệt độ phòng. Dùng tay dịch chuyển pít-tông rất chậm về phía ngăn 1 rồi giữ lại.
+Hình: de/hinh/dudoan2027-de09-h1.png
+a) Áp suất khối khí ở ngăn 1 tăng, ở ngăn 2 giảm. (Đ)
+b) Khi thả tay ra, pít-tông đứng yên tại vị trí mới. (S)
+c) Khối khí ở ngăn 1 toả nhiệt lượng ra môi trường. (Đ)
+d) Khối khí ở ngăn 2 không trao đổi nhiệt với môi trường. (S)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Đúng.** Đẳng nhiệt: ngăn 1 giảm thể tích nên áp suất tăng, ngăn 2 tăng thể tích nên áp suất giảm.
+**b) Sai.** Áp suất hai ngăn khác nhau nên pít-tông dịch chuyển về phía ngăn 2.
+**c) Đúng.** ΔU = 0, A > 0 nên Q \< 0.
+**d) Sai.** Khí ngăn 2 thực hiện công, ΔU = 0 nên phải nhận nhiệt lượng từ môi trường.
+
+Câu 3. Hai bình kín X và Y có thể tích bằng nhau, chứa hai khối khí lí tưởng có số mol bằng nhau. Bình X chứa khí helium, bình Y chứa khí neon. Hai bình đặt trong cùng một phòng và đã cân bằng nhiệt với không khí trong phòng. Biết khối lượng phân tử neon lớn hơn khối lượng phân tử helium.
+a) Nếu làm nóng cả hai bình đến cùng một nhiệt độ cao hơn thì áp suất khí trong hai bình vẫn bằng nhau. (Đ)
+b) Động năng tịnh tiến trung bình của phân tử khí trong hai bình bằng nhau. (Đ)
+c) Nếu làm nóng bình X thì áp suất khí trong bình X giảm. (S)
+d) Khối lượng riêng của khí trong hai bình bằng nhau. (S)
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+**a) Đúng.** n, V như nhau và T như nhau nên p như nhau.
+**b) Đúng.** Hai khí có cùng nhiệt độ.
+**c) Sai.** Thể tích không đổi, nhiệt độ tăng thì áp suất tăng.
+**d) Sai.** Cùng số mol, cùng thể tích nhưng khối lượng mol khác nhau.
+
+Câu 4. Máy điều hoà không khí làm lạnh phòng bằng cách cho một chất làm lạnh tuần hoàn. Ở dàn lạnh đặt trong phòng, chất làm lạnh hoá hơi. Ở dàn nóng đặt ngoài trời, chất làm lạnh ngưng tụ. Khi máy hoạt động, thường có nước chảy ra từ dàn lạnh.
+a) Năng lượng nhiệt tự truyền từ trong phòng lạnh ra ngoài trời nóng mà không cần máy hoạt động. (S)
+b) Ở dàn nóng, chất làm lạnh toả nhiệt lượng ra ngoài trời. (Đ)
+c) Nước chảy ra từ dàn lạnh là do chất làm lạnh bị rò ra ngoài. (S)
+d) Ở dàn lạnh, chất làm lạnh thu nhiệt lượng từ không khí trong phòng. (Đ)
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+**a) Sai.** Năng lượng nhiệt chỉ tự truyền từ nơi nóng sang nơi lạnh; máy phải tiêu thụ điện năng để thực hiện quá trình ngược lại.
+**b) Đúng.** Ngưng tụ là quá trình toả nhiệt lượng.
+**c) Sai.** Đó là nước do hơi nước trong không khí ngưng tụ trên bề mặt lạnh của dàn lạnh.
+**d) Đúng.** Hoá hơi là quá trình thu nhiệt lượng nên không khí trong phòng lạnh đi.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Cho 0,335 kg nước vào nhiệt lượng kế, cấp điện cho dây điện trở với công suất không đổi 18,1 W trong 240 s thì nhiệt độ của nước tăng thêm 2,9 °C.
+Nếu coi toàn bộ nhiệt lượng do dây điện trở toả ra được nước hấp thụ thì nhiệt dung riêng của nước tính được là $x{.10}^{3}$ J/(kg.K). Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de09-h2.png
+Đáp án: 4,47
+Lời giải: **Tóm tắt:** $m = 0,335$ kg; $P = 18,1$ W; $t = 240$ s; Độ tăng nhiệt độ: $\Delta T = 2,9$ °C $= 2,9$ K.
+**Phân tích:** Coi toàn bộ nhiệt lượng dây điện trở toả ra được nước hấp thụ.
+**Bước 1.** Nhiệt lượng do dây điện trở toả ra:
+$$Q = Pt = 18,1 \cdot 240 = 4344\ J$$
+**Bước 2.** Nước hấp thụ toàn bộ nhiệt lượng này:
+$$Pt = mc\Delta T$$
+**Bước 3.** Nhiệt dung riêng của nước:
+$$c = \frac{Pt}{m\Delta T} = \frac{18,1 \cdot 240}{0,335 \cdot 2,9} \approx 4,47.10^{3}\ J/(kg.K)$$
+Hình: de/hinh/dudoan2027-de09-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Cho 0,335 kg nước vào nhiệt lượng kế, cấp điện cho dây điện trở với công suất không đổi 18,1 W trong 240 s thì nhiệt độ của nước tăng thêm 2,9 °C.
+Thực tế, để nhiệt lượng kế (vỏ bình, que khuấy, nhiệt kế) tăng thêm 1 °C cần nhiệt lượng 75,0 J. Khi tính đến phần nhiệt lượng này, nhiệt dung riêng của nước là $y{.10}^{3}$ J/(kg.K). Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de09-h2.png
+Đáp án: 4,25
+Lời giải: **Tóm tắt:** $m = 0,335$ kg; $P = 18,1$ W; $t = 240$ s; Độ tăng nhiệt độ: $\Delta T = 2,9$ °C $= 2,9$ K; Nhiệt dung của nhiệt lượng kế: $C = 75,0$ J/K.
+**Phân tích:** Nhiệt lượng dây toả ra chia làm hai phần: làm nóng nước và làm nóng nhiệt lượng kế.
+**Bước 1.** Nhiệt lượng do dây điện trở toả ra:
+$$Q = Pt = 18,1 \cdot 240 = 4344\ J$$
+**Bước 2.** Nhiệt lượng nhiệt lượng kế hấp thụ:
+$$Q_{k} = C\Delta T = 75,0 \cdot 2,9 = 217,5\ J$$
+**Bước 3.** Phương trình cân bằng năng lượng:
+$$Pt = mc\Delta T + C\Delta T$$
+**Bước 4.** Nhiệt dung riêng của nước:
+$$c = \frac{Pt - C\Delta T}{m\Delta T} = \frac{4344 - 217,5}{0,335 \cdot 2,9} \approx 4,25.10^{3}\ J/(kg.K)$$
+Hình: de/hinh/dudoan2027-de09-h4.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một bóng thám không hình cầu được bơm 4,10 m³ khí helium ở mặt đất, nơi có áp suất $1,{01.10}^{5}$ Pa và nhiệt độ 22,0 °C. Khi lên đến độ cao cần đo, áp suất và nhiệt độ của khí trong bóng là $3,{30.10}^{4}$ Pa và −55,0 °C. Coi helium là khí lí tưởng có khối lượng mol 4,00 g/mol và áp suất khí trong bóng bằng áp suất khí quyển bên ngoài.
+Khối lượng khí helium trong bóng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,68
+Lời giải: **Tóm tắt:** Mặt đất: $V_{1} = 4,10$ m³; $p_{1} = 1,01.10^{5}$ Pa; $t_{1} = 22,0$ °C; $M = 4,00$ g/mol.
+**Phân tích:** Áp dụng phương trình trạng thái cho khí ở mặt đất.
+**Bước 1.** Nhiệt độ tuyệt đối ở mặt đất:
+$$T_{1} = 22,0 + 273 = 295\ K$$
+**Bước 2.** Số mol khí helium:
+$$n = \frac{p_{1}V_{1}}{RT_{1}} = \frac{1,01.10^{5} \cdot 4,10}{8,31 \cdot 295} \approx 168,9\ mol$$
+**Bước 3.** Khối lượng khí helium:
+$$m = nM = 168,9 \cdot 4,00.10^{- 3} \approx 0,68\ kg$$
+Hình: de/hinh/dudoan2027-de09-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một bóng thám không hình cầu được bơm 4,10 m³ khí helium ở mặt đất, nơi có áp suất $1,{01.10}^{5}$ Pa và nhiệt độ 22,0 °C. Khi lên đến độ cao cần đo, áp suất và nhiệt độ của khí trong bóng là $3,{30.10}^{4}$ Pa và −55,0 °C. Coi helium là khí lí tưởng có khối lượng mol 4,00 g/mol và áp suất khí trong bóng bằng áp suất khí quyển bên ngoài.
+Ở độ cao đó, đường kính của bóng gấp bao nhiêu lần đường kính của bóng ở mặt đất (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,31
+Lời giải: **Tóm tắt:** Mặt đất: $V_{1} = 4,10$ m³; $p_{1} = 1,01.10^{5}$ Pa; $t_{1} = 22,0$ °C; Trên cao: $p_{2} = 3,30.10^{4}$ Pa; $t_{2} = - 55,0$ °C.
+**Phân tích:** Lượng khí không đổi nên $pV/T$ không đổi; thể tích hình cầu tỉ lệ với lập phương đường kính.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 295\ K;\ T_{2} = - 55,0 + 273 = 218\ K$$
+**Bước 2.** Phương trình trạng thái cho lượng khí xác định:
+$$\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$$
+**Bước 3.** Tỉ số thể tích:
+$$\frac{V_{2}}{V_{1}} = \frac{p_{1}T_{2}}{p_{2}T_{1}} = \frac{1,01.10^{5} \cdot 218}{3,30.10^{4} \cdot 295} \approx 2,26$$
+**Bước 4.** Vì $V$ tỉ lệ với $d^{3}$ nên tỉ số đường kính:
+$$\frac{d_{2}}{d_{1}} = \sqrt[3]{\frac{V_{2}}{V_{1}}} \approx \sqrt[3]{2,26} \approx 1,31$$
+Hình: de/hinh/dudoan2027-de09-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một phòng học có thể tích 50,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 13,5 °C; đến trưa, nhiệt độ tăng lên 25,5 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong phòng vào buổi sáng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 61,5
+Lời giải: **Tóm tắt:** $V = 50,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 13,5$ °C; buổi trưa $t_{2} = 25,5$ °C.
+**Phân tích:** Áp dụng phương trình trạng thái cho không khí trong phòng.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 13,5 + 273 = 286,5\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 50,0}{8,31 \cdot 286,5} \approx 2121\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 2121 \cdot 29,0.10^{- 3} \approx 61,5\ kg$$
+Hình: de/hinh/dudoan2027-de09-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một phòng học có thể tích 50,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 13,5 °C; đến trưa, nhiệt độ tăng lên 25,5 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Từ sáng đến trưa, khối lượng không khí đã thoát ra khỏi phòng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,47
+Lời giải: **Tóm tắt:** $V = 50,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 13,5$ °C; buổi trưa $t_{2} = 25,5$ °C.
+**Phân tích:** p và V không đổi nên khối lượng không khí trong phòng tỉ lệ nghịch với nhiệt độ tuyệt đối.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 13,5 + 273 = 286,5\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 50,0}{8,31 \cdot 286,5} \approx 2121\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 2121 \cdot 29,0.10^{- 3} \approx 61,51\ kg$$
+**Bước 4.** p, V không đổi, từ $pV = nRT$ suy ra:
+$$\frac{m_{2}}{m_{1}} = \frac{T_{1}}{T_{2}} = \frac{286,5}{298,5}$$
+**Bước 5.** Khối lượng không khí thoát ra:
+$$\Delta m = m_{1}(1 - \frac{T_{1}}{T_{2}}) = 61,51 \cdot (1 - \frac{286,5}{298,5}) \approx 2,47\ kg$$
+Hình: de/hinh/dudoan2027-de09-h6.png

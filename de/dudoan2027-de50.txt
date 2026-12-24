@@ -1,0 +1,276 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 50
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Hạt nhân nguyên tử được cấu tạo từ
+A. các hạt alpha.
+B. proton và electron.
+*C. proton và neutron.
+D. proton, neutron và electron.
+Lời giải: **Kiến thức:** Hạt nhân gồm Z proton và $N = A - Z$ neutron, liên kết bởi lực hạt nhân.
+Hạt nhân gồm các nucleon: proton mang điện dương và neutron không mang điện. **Chọn C**
+
+Câu 2. Xung quanh nơi có từ trường biến thiên theo thời gian luôn xuất hiện
+*A. điện trường.
+B. từ trường đều.
+C. hạt mang điện.
+D. trọng trường.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Từ trường biến thiên theo thời gian sinh ra điện trường xoáy trong vùng không gian xung quanh. **Chọn A**
+
+Câu 3. Độ lớn suất điện động cảm ứng trong một mạch kín phụ thuộc vào
+A. điện trở của mạch.
+B. chiều dòng điện cảm ứng.
+C. khối lượng của mạch.
+*D. tốc độ biến thiên của từ thông qua mạch.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Định luật Faraday: độ lớn suất điện động cảm ứng tỉ lệ với tốc độ biến thiên từ thông. **Chọn D**
+
+Câu 4. Hai bình kín chứa hai khí lí tưởng khác nhau có cùng nhiệt độ. Phân tử của hai khí có cùng
+A. động lượng trung bình về độ lớn.
+B. khối lượng.
+*C. động năng tịnh tiến trung bình.
+D. trung bình của bình phương tốc độ.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Động năng tịnh tiến trung bình $\frac{3}{2}kT$ chỉ phụ thuộc nhiệt độ. Khối lượng phân tử khác nhau nên tốc độ khác nhau. **Chọn C**
+
+Câu 5. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+A. Dòng điện cảm ứng luôn làm giảm từ thông qua mạch.
+B. Từ trường của dòng điện cảm ứng luôn ngược chiều từ trường ban đầu.
+C. Từ thông qua mạch càng lớn thì dòng điện cảm ứng càng lớn.
+*D. Dòng điện cảm ứng chỉ tồn tại trong thời gian từ thông biến thiên.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Khi từ thông ngừng biến thiên thì suất điện động cảm ứng bằng không. **Chọn D**
+
+Câu 6. Nhiệt kế thuỷ ngân hoạt động dựa trên
+A. sự thay đổi khối lượng theo nhiệt độ.
+B. sự nóng chảy của chất rắn.
+*C. sự nở vì nhiệt của chất lỏng.
+D. sự thay đổi điện trở theo nhiệt độ.
+Lời giải: **Kiến thức:** Nhiệt kế dựa trên một tính chất vật lí thay đổi theo nhiệt độ.
+Khi nhiệt độ thay đổi, thể tích thuỷ ngân thay đổi làm chiều dài cột thuỷ ngân trong ống thay đổi. **Chọn C**
+
+Câu 7. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện trong từ trường đều đổi chiều khi
+A. tăng độ lớn cảm ứng từ.
+B. tăng chiều dài đoạn dây.
+C. tăng độ lớn cường độ dòng điện.
+*D. đổi chiều dòng điện, giữ nguyên chiều cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Đổi chiều một trong hai yếu tố I hoặc B thì lực đổi chiều; đổi cả hai thì chiều của lực không đổi. **Chọn D**
+
+Câu 8. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Tốc độ của hạt giảm dần.
+*B. Động năng của hạt không đổi.
+C. Gia tốc của hạt không đổi.
+D. Vận tốc của hạt không đổi.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ vuông góc với vận tốc nên không sinh công.
+Do đó tốc độ và động năng của hạt không đổi, còn hướng của vận tốc, động lượng và gia tốc thay đổi. **Chọn B**
+
+Câu 9. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+A. Các phân tử luôn hút nhau dù ở xa nhau.
+*B. Va chạm của phân tử với thành bình là va chạm đàn hồi.
+C. Các phân tử chỉ chuyển động về phía thành bình.
+D. Mọi phân tử có cùng tốc độ.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Đây là giả thiết của mô hình khí lí tưởng nên năng lượng của khối khí không giảm do va chạm. **Chọn B**
+
+Câu 10. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+*A. Ở thể rắn, các phân tử dao động quanh vị trí cân bằng cố định.
+B. Chất khí có thể tích xác định nhưng không có hình dạng xác định.
+C. Ở thể khí, các phân tử sắp xếp có trật tự.
+D. Khi vật đứng yên thì các phân tử của vật đứng yên.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Lực tương tác mạnh giữ các phân tử chất rắn dao động quanh các vị trí cân bằng cố định. **Chọn A**
+
+Câu 11. Hai vật tiếp xúc nhiệt với nhau nhưng không có năng lượng nhiệt truyền giữa chúng. Có thể kết luận hai vật này có cùng
+A. khối lượng.
+*B. nhiệt độ.
+C. nhiệt dung riêng.
+D. nhiệt lượng.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Khi hai vật ở trạng thái cân bằng nhiệt, chúng có cùng nhiệt độ và không có sự truyền năng lượng nhiệt giữa chúng. **Chọn B**
+
+Câu 12. Xét một khối khí lí tưởng xác định. Đại lượng nào sau đây luôn không đổi trong mọi quá trình biến đổi trạng thái?
+A. $\frac{p}{T}$.
+B. $pVT$.
+*C. $\frac{pV}{T}$.
+D. $\frac{V}{T}$.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Với lượng khí xác định, $\frac{pV}{T} = nR$ không đổi trong mọi quá trình. **Chọn C**
+
+Câu 13. Phát biểu nào sau đây về phản ứng phân hạch và phản ứng tổng hợp hạt nhân là đúng?
+*A. Cả hai phản ứng đều toả năng lượng.
+B. Phản ứng tổng hợp hạt nhân xảy ra dễ dàng ở nhiệt độ phòng.
+C. Phân hạch không tuân theo bảo toàn số nucleon.
+D. Phân hạch là sự kết hợp hai hạt nhân nhẹ.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Các hạt nhân sản phẩm bền vững hơn nên phản ứng toả năng lượng. **Chọn A**
+
+Câu 14. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Nhiệt nóng chảy riêng là nhiệt lượng làm vật tăng nhiệt độ thêm 1 K.
+B. Nhiệt dung riêng và nhiệt nóng chảy riêng có cùng đơn vị.
+C. Nhiệt hoá hơi riêng của nước tăng khi khối lượng nước tăng.
+*D. Nhiệt nóng chảy riêng là đặc trưng của chất, không phụ thuộc khối lượng của vật.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+λ là nhiệt lượng tính cho 1 kg chất nên không phụ thuộc khối lượng vật. **Chọn D**
+
+Câu 15. Vào ban ngày trời nắng, cát trên bãi biển nóng nhanh hơn nước biển. Một nguyên nhân là do so với nước, cát có
+A. nhiệt nóng chảy riêng lớn hơn.
+B. nhiệt dung riêng lớn hơn.
+C. nội năng luôn lớn hơn.
+*D. nhiệt dung riêng nhỏ hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Với cùng khối lượng và cùng nhiệt lượng nhận được, chất có nhiệt dung riêng nhỏ hơn tăng nhiệt độ nhiều hơn. **Chọn D**
+
+Câu 16. Xác định tuổi của cổ vật bằng gỗ dựa trên đồng vị carbon 14 vì sau khi cây chết, lượng carbon 14 trong gỗ
+A. tăng dần do hấp thụ từ không khí.
+*B. giảm dần do phóng xạ mà không được bổ sung.
+C. không đổi theo thời gian.
+D. biến mất ngay lập tức.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Khi sống, cây trao đổi carbon với môi trường nên tỉ lệ carbon 14 ổn định; khi chết, carbon 14 chỉ phân rã nên giảm theo thời gian. **Chọn B**
+
+Câu 17. Nắp hộp nhựa đựng thức ăn nóng được đậy kín, sau khi để nguội trong tủ lạnh rất khó mở. Nguyên nhân chính là do khi nguội đi, không khí trong hộp có
+A. khối lượng riêng giảm rất nhiều.
+B. áp suất tăng, lớn hơn áp suất khí quyển.
+*C. áp suất giảm, nhỏ hơn áp suất khí quyển.
+D. các phân tử hút nắp hộp xuống.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ giảm ở thể tích gần như không đổi nên áp suất khí trong hộp giảm; áp suất khí quyển bên ngoài ép chặt nắp hộp. **Chọn C**
+
+Câu 18. Trong thí nghiệm đo nhiệt dung riêng của nước bằng dây điện trở, nếu bỏ qua nhiệt lượng truyền ra vỏ bình và môi trường thì giá trị nhiệt dung riêng tính được
+*A. lớn hơn giá trị thực.
+B. đúng bằng giá trị thực.
+C. nhỏ hơn giá trị thực.
+D. không phụ thuộc phần nhiệt lượng hao phí.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Phần nhiệt lượng nước nhận thực tế nhỏ hơn điện năng Pt. Dùng $c = \frac{Pt}{m\Delta T}$ thì tử số lớn hơn thực tế nên c tính được lớn hơn giá trị thực. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trên một mặt phẳng nằm ngang cố định trong từ trường đều có đường sức từ nằm ngang, đặt một đoạn dây dẫn thẳng mang dòng điện không đổi. Chiều dòng điện hợp với chiều đường sức từ một góc α. Đoạn dây được quay trong mặt phẳng nằm ngang để thay đổi góc α.
+a) Đổi đồng thời chiều dòng điện và chiều từ trường thì lực từ đổi chiều. (S)
+b) Khi quay đoạn dây, phương của lực từ quay theo đoạn dây. (S)
+c) Khi α khác 0° và 180°, lực từ tác dụng lên đoạn dây có phương thẳng đứng. (Đ)
+d) Khi α = 90°, độ lớn lực từ lớn nhất. (Đ)
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+**a) Sai.** Đổi cả hai thì chiều của lực từ không đổi.
+**b) Sai.** Phương của lực từ luôn thẳng đứng.
+**c) Đúng.** Lực từ vuông góc với mặt phẳng chứa dây và đường sức từ, mặt phẳng này nằm ngang.
+**d) Đúng.** F = BIℓ sinα đạt cực đại khi sinα = 1.
+
+Câu 2. Mô hình động học phân tử giải thích các tính chất của chất khí dựa trên chuyển động của các phân tử. Xét một khối khí lí tưởng ở trạng thái cân bằng trong một bình kín.
+a) Khi phân tử va chạm vuông góc với thành bình rồi bật trở lại, động lượng của nó đổi chiều. (Đ)
+b) Giữa hai va chạm liên tiếp, các phân tử chuyển động thẳng đều. (Đ)
+c) Tất cả các phân tử trong bình có cùng tốc độ. (S)
+d) Sau nhiều va chạm, tốc độ trung bình của các phân tử giảm dần nên áp suất khí giảm dần. (S)
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+**a) Đúng.** Va chạm đàn hồi nên tốc độ không đổi, vận tốc đổi chiều, động lượng đổi chiều.
+**b) Đúng.** Các phân tử không tương tác với nhau khi chưa va chạm.
+**c) Sai.** Các phân tử có tốc độ khác nhau, chỉ có giá trị trung bình là xác định.
+**d) Sai.** Va chạm hoàn toàn đàn hồi nên năng lượng không giảm; áp suất không đổi khi cân bằng.
+
+Câu 3. Xét quá trình hạt nhân uranium 238 phóng xạ alpha tạo thành hạt nhân thorium 234 và quá trình thorium 234 phóng xạ beta trừ tạo thành hạt nhân con mới.
+a) Trong phóng xạ alpha của uranium 238, số proton của hạt nhân giảm 2. (Đ)
+b) Tổng khối lượng các hạt sau mỗi quá trình lớn hơn khối lượng hạt nhân ban đầu. (S)
+c) Hạt nhân con tạo thành từ phóng xạ beta trừ của thorium 234 có số khối 234. (Đ)
+d) Trong phóng xạ beta trừ, số neutron của hạt nhân tăng 1. (S)
+Lời giải: **Kiến thức:** Số nucleon và điện tích được bảo toàn trong mọi phóng xạ.
+**a) Đúng.** Hạt alpha mang đi 2 proton và 2 neutron.
+**b) Sai.** Quá trình toả năng lượng nên tổng khối lượng nghỉ sau nhỏ hơn trước.
+**c) Đúng.** Phóng xạ beta trừ không làm thay đổi số khối.
+**d) Sai.** Một neutron biến thành proton nên số neutron giảm 1.
+
+Câu 4. Vào những ngày lạnh, người ta dùng túi sưởi chứa dung dịch muối ở thể lỏng. Khi bẻ miếng kim loại nhỏ trong túi, chất trong túi kết tinh nhanh, chuyển sang thể rắn và túi nóng lên. Muốn dùng lại, người ta ngâm túi trong nước sôi cho đến khi chất trong túi trở lại thể lỏng.
+a) Túi nóng lên là do chất trong túi nhận nhiệt lượng từ không khí. (S)
+b) Khi chất trong túi kết tinh, nó toả nhiệt lượng ra môi trường. (Đ)
+c) Khi chất trong túi chuyển từ thể rắn sang thể lỏng, nội năng của nó giảm. (S)
+d) Khi áp túi vào tay, năng lượng nhiệt truyền từ túi sang tay. (Đ)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Sai.** Túi nóng hơn không khí nên truyền nhiệt cho không khí; năng lượng do quá trình kết tinh toả ra.
+**b) Đúng.** Chuyển từ thể lỏng sang thể rắn là quá trình toả nhiệt lượng.
+**c) Sai.** Khi nóng chảy, chất nhận nhiệt lượng nên nội năng tăng.
+**d) Đúng.** Túi có nhiệt độ cao hơn tay nên năng lượng nhiệt truyền từ túi sang tay.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Cho 0,305 kg nước vào nhiệt lượng kế, cấp điện cho dây điện trở với công suất không đổi 15,0 W trong 410 s thì nhiệt độ của nước tăng thêm 4,6 °C.
+Nếu coi toàn bộ nhiệt lượng do dây điện trở toả ra được nước hấp thụ thì nhiệt dung riêng của nước tính được là $x{.10}^{3}$ J/(kg.K). Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de50-h1.png
+Đáp án: 4,38
+Lời giải: **Tóm tắt:** $m = 0,305$ kg; $P = 15,0$ W; $t = 410$ s; Độ tăng nhiệt độ: $\Delta T = 4,6$ °C $= 4,6$ K.
+**Phân tích:** Coi toàn bộ nhiệt lượng dây điện trở toả ra được nước hấp thụ.
+**Bước 1.** Nhiệt lượng do dây điện trở toả ra:
+$$Q = Pt = 15,0 \cdot 410 = 6150\ J$$
+**Bước 2.** Nước hấp thụ toàn bộ nhiệt lượng này:
+$$Pt = mc\Delta T$$
+**Bước 3.** Nhiệt dung riêng của nước:
+$$c = \frac{Pt}{m\Delta T} = \frac{15,0 \cdot 410}{0,305 \cdot 4,6} \approx 4,38.10^{3}\ J/(kg.K)$$
+Hình: de/hinh/dudoan2027-de50-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Cho 0,305 kg nước vào nhiệt lượng kế, cấp điện cho dây điện trở với công suất không đổi 15,0 W trong 410 s thì nhiệt độ của nước tăng thêm 4,6 °C.
+Thực tế, để nhiệt lượng kế (vỏ bình, que khuấy, nhiệt kế) tăng thêm 1 °C cần nhiệt lượng 45,0 J. Khi tính đến phần nhiệt lượng này, nhiệt dung riêng của nước là $y{.10}^{3}$ J/(kg.K). Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de50-h1.png
+Đáp án: 4,24
+Lời giải: **Tóm tắt:** $m = 0,305$ kg; $P = 15,0$ W; $t = 410$ s; Độ tăng nhiệt độ: $\Delta T = 4,6$ °C $= 4,6$ K; Nhiệt dung của nhiệt lượng kế: $C = 45,0$ J/K.
+**Phân tích:** Nhiệt lượng dây toả ra chia làm hai phần: làm nóng nước và làm nóng nhiệt lượng kế.
+**Bước 1.** Nhiệt lượng do dây điện trở toả ra:
+$$Q = Pt = 15,0 \cdot 410 = 6150\ J$$
+**Bước 2.** Nhiệt lượng nhiệt lượng kế hấp thụ:
+$$Q_{k} = C\Delta T = 45,0 \cdot 4,6 = 207,0\ J$$
+**Bước 3.** Phương trình cân bằng năng lượng:
+$$Pt = mc\Delta T + C\Delta T$$
+**Bước 4.** Nhiệt dung riêng của nước:
+$$c = \frac{Pt - C\Delta T}{m\Delta T} = \frac{6150 - 207,0}{0,305 \cdot 4,6} \approx 4,24.10^{3}\ J/(kg.K)$$
+Hình: de/hinh/dudoan2027-de50-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 2040 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 230 V, cuộn thứ cấp gồm 146 vòng nối với tải tiêu thụ công suất 53,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Điện áp hiệu dụng ở hai đầu cuộn thứ cấp là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de50-h4.png
+Đáp án: 16,5
+Lời giải: **Tóm tắt:** $N_{1} = 2040$ vòng; $U_{1} = 230$ V; $N_{2} = 146$ vòng; $P = 53,0$ W.
+**Phân tích:** Máy biến áp lí tưởng: tỉ số điện áp bằng tỉ số vòng dây.
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 230 \cdot \frac{146}{2040} \approx 16,5\ V$$
+Hình: de/hinh/dudoan2027-de50-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 2040 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 230 V, cuộn thứ cấp gồm 146 vòng nối với tải tiêu thụ công suất 53,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Cường độ hiệu dụng của dòng điện trong cuộn thứ cấp là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de50-h4.png
+Đáp án: 3,22
+Lời giải: **Tóm tắt:** $N_{1} = 2040$ vòng; $U_{1} = 230$ V; $N_{2} = 146$ vòng; $P = 53,0$ W.
+**Phân tích:** Tìm $U_{2}$ rồi dùng $P = U_{2}I_{2}$ (dòng điện và điện áp cùng pha).
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 230 \cdot \frac{146}{2040} \approx 16,46\ V$$
+**Bước 3.** Điện áp và dòng điện cùng pha nên $P = U_{2}I_{2}$, suy ra:
+$$I_{2} = \frac{P}{U_{2}} = \frac{53,0}{16,46} \approx 3,22\ A$$
+Hình: de/hinh/dudoan2027-de50-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một nguồn cobalt 60 dùng để chiếu xạ khử khuẩn dụng cụ y tế có độ phóng xạ ban đầu 260 TBq. Chu kì bán rã của cobalt 60 là 5,27 năm.
+Sau 12,0 năm, độ phóng xạ của nguồn đã giảm bao nhiêu phần trăm so với ban đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 79,4
+Lời giải: **Tóm tắt:** $T = 5,27$ năm; $t = 12,0$ năm.
+**Phân tích:** Tính phần còn lại trước, sau đó suy ra phần đã giảm.
+**Bước 1.** Tỉ số độ phóng xạ còn lại:
+$$\frac{H}{H_{0}} = 2^{- t/T} = 2^{- 12,0/5,27} \approx 0,2063$$
+**Bước 2.** Phần trăm độ phóng xạ đã giảm:
+$$\frac{H_{0} - H}{H_{0}} = (1 - 0,2063) \cdot 100\% \approx 79,4\%$$
+Hình: de/hinh/dudoan2027-de50-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một nguồn cobalt 60 dùng để chiếu xạ khử khuẩn dụng cụ y tế có độ phóng xạ ban đầu 260 TBq. Chu kì bán rã của cobalt 60 là 5,27 năm.
+Phải thay nguồn khi độ phóng xạ chỉ còn 38% giá trị ban đầu. Thời gian sử dụng nguồn là bao nhiêu năm (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 7,4
+Lời giải: **Tóm tắt:** $T = 5,27$ năm; $H = 0,38H_{0}$.
+**Phân tích:** Từ quy luật giảm độ phóng xạ suy ra thời gian.
+**Bước 1.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T}$$
+**Bước 2.** Suy ra thời gian sử dụng:
+$$t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 5,27 \cdot \log_{2}\frac{100}{38} \approx 7,4\ năm$$
+Hình: de/hinh/dudoan2027-de50-h7.png

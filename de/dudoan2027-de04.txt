@@ -1,0 +1,281 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 04
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Động năng tịnh tiến trung bình của phân tử khí lí tưởng
+A. phụ thuộc vào thể tích bình chứa.
+B. tỉ lệ thuận với nhiệt độ Celsius.
+C. tỉ lệ nghịch với nhiệt độ tuyệt đối.
+*D. tỉ lệ thuận với nhiệt độ tuyệt đối.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+$\overline{E_{\text{đ}}} = \frac{3}{2}kT$: chỉ phụ thuộc và tỉ lệ thuận với nhiệt độ tuyệt đối. **Chọn D**
+
+Câu 2. Hằng số Boltzmann k được xác định bởi hệ thức
+A. $k = \frac{3}{2}RT$.
+*B. $k = \frac{R}{N_{A}}$.
+C. $k = \frac{R}{T}$.
+D. $k = RN_{A}$.
+Lời giải: **Kiến thức:** 1 mol chất bất kì chứa $N_{A} = 6,02.10^{23}$ phân tử; hằng số Boltzmann $k = R/N_{A}$.
+Hằng số Boltzmann bằng tỉ số giữa hằng số khí lí tưởng R và số Avogadro. **Chọn B**
+
+Câu 3. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+*A. Ở thể rắn, các phân tử dao động quanh vị trí cân bằng cố định.
+B. Lực tương tác giữa các phân tử mạnh nhất khi chất ở thể khí.
+C. Khoảng cách trung bình giữa các phân tử ở thể rắn lớn hơn ở thể khí.
+D. Ở thể lỏng, các phân tử đứng yên tại chỗ.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Lực tương tác mạnh giữ các phân tử chất rắn dao động quanh các vị trí cân bằng cố định. **Chọn A**
+
+Câu 4. Khí trong xilanh được nén nhanh, coi như không trao đổi nhiệt với bên ngoài. Áp suất khí tăng do
+A. khối lượng của các phân tử tăng.
+B. động năng trung bình tăng còn mật độ phân tử không đổi.
+*C. mật độ phân tử và động năng trung bình của phân tử đều tăng.
+D. mật độ phân tử tăng còn động năng trung bình không đổi.
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+Thể tích giảm nên mật độ phân tử tăng; khí nhận công mà không trao đổi nhiệt nên nhiệt độ tăng, động năng trung bình tăng. **Chọn C**
+
+Câu 5. Hai khối khí lí tưởng cùng loại, cùng khối lượng, cùng thể tích. Khối khí có nhiệt độ cao hơn có
+*A. áp suất lớn hơn.
+B. khoảng cách trung bình giữa các phân tử lớn hơn.
+C. mật độ phân tử lớn hơn.
+D. khối lượng riêng lớn hơn.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Cùng n, V nên mật độ, khối lượng riêng như nhau; p tỉ lệ thuận với T. **Chọn A**
+
+Câu 6. Một viên nước đá rơi từ trên cao xuống sàn cứng thì tan một phần. Trong quá trình va chạm, phần nước đá tan do
+A. nhiệt độ nóng chảy của nước đá giảm mạnh.
+B. viên nước đá chứa sẵn nhiệt lượng.
+*C. cơ năng của viên nước đá chuyển hoá thành nội năng.
+D. viên nước đá truyền nhiệt lượng cho sàn.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khi va chạm, cơ năng của viên nước đá giảm, chuyển hoá thành nội năng, làm một phần nước đá nóng chảy. **Chọn C**
+
+Câu 7. Phát biểu nào sau đây về sự bay hơi và sự sôi của một chất lỏng là đúng?
+A. Sự sôi xảy ra ở nhiệt độ bất kì, sự bay hơi xảy ra ở nhiệt độ xác định.
+B. Sự bay hơi và sự sôi đều chỉ xảy ra ở mặt thoáng.
+C. Khi sôi, nhiệt độ của chất lỏng tăng liên tục.
+*D. Sự bay hơi xảy ra ở nhiệt độ bất kì, sự sôi xảy ra ở nhiệt độ xác định.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì; sôi xảy ra cả trong lòng chất lỏng, ở nhiệt độ sôi xác định (ở áp suất xác định). **Chọn D**
+
+Câu 8. Trong bình kín chứa khí ở trạng thái cân bằng, áp suất khí tác dụng lên các thành bình bằng nhau (bỏ qua trọng lực) vì
+A. các phân tử chỉ chuyển động về phía thành bình.
+*B. các phân tử chuyển động theo mọi hướng với khả năng như nhau.
+C. các thành bình hút phân tử với lực bằng nhau.
+D. các phân tử có khối lượng bằng không.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Chuyển động hỗn loạn nên không có hướng nào được ưu tiên, trung bình số va chạm lên các thành bình như nhau. **Chọn B**
+
+Câu 9. Đúc một tượng đồng gồm nấu chảy đồng, rót vào khuôn và để nguội. Các quá trình chuyển thể của đồng lần lượt là
+A. nóng chảy và ngưng tụ.
+B. đông đặc và nóng chảy.
+C. hoá hơi và ngưng tụ.
+*D. nóng chảy và đông đặc.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Nấu chảy: rắn sang lỏng (nóng chảy). Để nguội trong khuôn: lỏng sang rắn (đông đặc). **Chọn D**
+
+Câu 10. Băng khô (carbon dioxide rắn) đặt trong phòng tạo ra "khói" trắng. Lớp khói trắng nhìn thấy là
+*A. các hạt nước nhỏ do hơi nước trong không khí ngưng tụ.
+B. khí carbon dioxide có màu trắng.
+C. khí carbon dioxide ngưng tụ thành chất lỏng.
+D. các hạt băng khô nóng chảy thành giọt lỏng.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Băng khô thăng hoa thu nhiệt mạnh, làm lạnh không khí xung quanh nên hơi nước ngưng tụ thành các hạt nước nhỏ li ti. Khí carbon dioxide không màu. **Chọn A**
+
+Câu 11. Một khối khí nhận công nhưng nhiệt độ của nó không đổi (coi là khí lí tưởng). Phát biểu nào sau đây là đúng?
+A. Khối khí dãn nở.
+B. Nội năng của khối khí tăng.
+C. Khối khí không trao đổi nhiệt với môi trường.
+*D. Khối khí toả nhiệt lượng ra môi trường.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nhiệt độ không đổi nên ΔU = 0. Vì A > 0 nên Q = −A \< 0: khối khí toả nhiệt lượng. **Chọn D**
+
+Câu 12. Trên núi rất cao, nước sôi ở nhiệt độ thấp hơn so với ở mực nước biển. Nguyên nhân chính là do ở trên núi cao
+A. khối lượng riêng của nước lớn hơn.
+B. trọng lượng của nước nhỏ hơn.
+*C. áp suất khí quyển nhỏ hơn.
+D. nhiệt độ không khí thấp hơn.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nhiệt độ sôi của chất lỏng phụ thuộc áp suất trên mặt thoáng. Càng lên cao áp suất khí quyển càng nhỏ nên nhiệt độ sôi càng thấp. **Chọn C**
+
+Câu 13. Đặt một quả bóng bay đã buộc kín vào tủ lạnh thì quả bóng xẹp bớt. Nguyên nhân chính là do khí trong quả bóng
+*A. có nhiệt độ giảm nên thể tích giảm.
+B. có khối lượng phân tử giảm.
+C. đông đặc thành chất rắn.
+D. bị mất đi một số phân tử.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất khí gần như không đổi; nhiệt độ giảm thì thể tích giảm (định luật Charles). **Chọn A**
+
+Câu 14. Hai cốc giống nhau đựng cùng một lượng nước, một cốc ở 20 °C, một cốc ở 80 °C. So với cốc nước ở 20 °C, nước ở cốc 80 °C có
+A. nhiệt lượng lớn hơn.
+*B. nội năng lớn hơn.
+C. động năng trung bình của phân tử nhỏ hơn.
+D. số phân tử nhiều hơn.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Cùng lượng nước, nhiệt độ cao hơn thì động năng phân tử lớn hơn nên nội năng lớn hơn. Không nói vật "có nhiệt lượng". **Chọn B**
+
+Câu 15. Dùng tay bịt kín đầu một bơm tiêm có chứa không khí rồi ấn pít-tông từ từ. Khi đó, không khí trong bơm tiêm có
+*A. áp suất tăng, thể tích giảm.
+B. áp suất tăng, số phân tử tăng.
+C. nhiệt độ giảm mạnh, thể tích giảm.
+D. áp suất không đổi, thể tích giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Ấn từ từ nên nhiệt độ coi như không đổi. Thể tích giảm thì áp suất tăng theo định luật Boyle. **Chọn A**
+
+Câu 16. Vào ban ngày trời nắng, cát trên bãi biển nóng nhanh hơn nước biển. Một nguyên nhân là do so với nước, cát có
+A. nội năng luôn lớn hơn.
+B. nhiệt dung riêng lớn hơn.
+*C. nhiệt dung riêng nhỏ hơn.
+D. nhiệt hoá hơi riêng lớn hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Với cùng khối lượng và cùng nhiệt lượng nhận được, chất có nhiệt dung riêng nhỏ hơn tăng nhiệt độ nhiều hơn. **Chọn C**
+
+Câu 17. Một khối khí lí tưởng biến đổi từ trạng thái X sang trạng thái Y sao cho áp suất tăng còn thể tích giảm. Phát biểu nào sau đây chắc chắn đúng?
+A. Động năng trung bình của phân tử tăng.
+*B. Mật độ phân tử của khối khí tăng.
+C. Nhiệt độ của khối khí tăng.
+D. Nội năng của khối khí không đổi.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Nén đẳng áp làm thể tích giảm, còn số phân tử không đổi.
+Mật độ phân tử $\mu = N/V$ tăng; nhiệt độ và nội năng của khối khí giảm. **Chọn B**
+
+Câu 18. Lốp xe ô tô được bơm căng vào buổi sáng, đến trưa nắng thì áp suất khí trong lốp tăng (coi thể tích lốp không đổi, không rò khí). Nguyên nhân là do
+A. số phân tử khí trong lốp tăng.
+B. khoảng cách trung bình giữa các phân tử khí tăng.
+*C. các phân tử khí va chạm vào thành lốp mạnh hơn và nhiều lần hơn.
+D. mật độ phân tử khí trong lốp tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ tăng làm tốc độ trung bình của phân tử tăng. Số phân tử, mật độ và khoảng cách trung bình không đổi. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bình chữa cháy khí carbon dioxide chứa khí nén ở áp suất cao. Khi mở van, khí phun mạnh ra ngoài, dãn nở nhanh và rất lạnh, có thể làm xuất hiện lớp sương trắng quanh miệng vòi. Coi sự dãn nở nhanh của khí là quá trình không trao đổi nhiệt với bên ngoài.
+a) Trong khi phun, mật độ phân tử khí còn lại trong bình giảm. (Đ)
+b) Khi dãn nở nhanh, khối khí thực hiện công nên nội năng của nó giảm. (Đ)
+c) Khí lạnh đi vì đã truyền nhiệt lượng cho không khí bên ngoài. (S)
+d) Để bình ở nơi có nhiệt độ rất cao thì an toàn hơn vì áp suất khí giảm. (S)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Đúng.** Số phân tử trong bình giảm, thể tích bình không đổi.
+**b) Đúng.** Q = 0, A \< 0 nên ΔU \< 0, khí lạnh đi.
+**c) Sai.** Quá trình coi như không trao đổi nhiệt; khí lạnh đi do thực hiện công.
+**d) Sai.** Nhiệt độ tăng thì áp suất khí trong bình tăng, có thể gây nổ.
+
+Câu 2. Thả một miếng đồng nóng vào cốc nước ở nhiệt độ phòng. Sau một thời gian, miếng đồng và nước cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt với cốc và môi trường. Biết nhiệt dung riêng của đồng nhỏ hơn nhiệt dung riêng của nước và khối lượng miếng đồng nhỏ hơn khối lượng nước.
+a) Nội năng của miếng đồng giảm, nội năng của nước tăng. (Đ)
+b) Miếng đồng ngừng truyền nhiệt lượng cho nước khi nội năng của hai vật bằng nhau. (S)
+c) Khi cân bằng nhiệt, miếng đồng và nước chứa nhiệt lượng bằng nhau. (S)
+d) Độ giảm nhiệt độ của miếng đồng lớn hơn độ tăng nhiệt độ của nước. (Đ)
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+**a) Đúng.** Miếng đồng toả nhiệt lượng, nước thu nhiệt lượng.
+**b) Sai.** Sự truyền nhiệt dừng khi nhiệt độ của hai vật bằng nhau.
+**c) Sai.** Vật không chứa nhiệt lượng; khi cân bằng hai vật có cùng nhiệt độ.
+**d) Đúng.** Tích mc của đồng nhỏ hơn của nước và nhiệt lượng bằng nhau nên ΔT của đồng lớn hơn.
+
+Câu 3. Mô hình động học phân tử giải thích các tính chất của chất khí dựa trên chuyển động của các phân tử. Xét một khối khí lí tưởng ở trạng thái cân bằng trong một bình kín.
+a) Giữa hai va chạm liên tiếp, các phân tử chuyển động thẳng đều. (Đ)
+b) Tất cả các phân tử trong bình có cùng tốc độ. (S)
+c) Khi phân tử va chạm vuông góc với thành bình rồi bật trở lại, động lượng của nó đổi chiều. (Đ)
+d) Áp suất khí lên nắp bình nhỏ hơn nhiều so với lên đáy bình do các phân tử tập trung ở đáy. (S)
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+**a) Đúng.** Các phân tử không tương tác với nhau khi chưa va chạm.
+**b) Sai.** Các phân tử có tốc độ khác nhau, chỉ có giá trị trung bình là xác định.
+**c) Đúng.** Va chạm đàn hồi nên tốc độ không đổi, vận tốc đổi chiều, động lượng đổi chiều.
+**d) Sai.** Các phân tử chuyển động hỗn loạn, phân bố đều nên áp suất lên các mặt gần như nhau.
+
+Câu 4. Khi hàn, người thợ dùng mỏ hàn điện làm nóng chảy một đoạn dây thiếc hàn rồi để nguội, thiếc đông đặc lại gắn chặt hai đầu dây đồng. Nhiệt độ của mỏ hàn cao hơn nhiệt độ nóng chảy của thiếc hàn nhưng thấp hơn nhiệt độ nóng chảy của đồng.
+a) Trong khi hàn, dây đồng nóng chảy cùng với thiếc hàn. (S)
+b) Khi chạm vào mỏ hàn, dây thiếc hàn nhận nhiệt lượng rồi nóng chảy. (Đ)
+c) Khi nguội đi và đông đặc, thiếc hàn toả nhiệt lượng ra xung quanh. (Đ)
+d) Khi thiếc hàn nóng chảy, các phân tử của nó đứng yên. (S)
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+**a) Sai.** Nhiệt độ mỏ hàn thấp hơn nhiệt độ nóng chảy của đồng nên đồng vẫn ở thể rắn.
+**b) Đúng.** Mỏ hàn có nhiệt độ cao hơn nên truyền nhiệt lượng cho thiếc hàn.
+**c) Đúng.** Đông đặc là quá trình toả nhiệt lượng.
+**d) Sai.** Các phân tử luôn chuyển động nhiệt không ngừng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Để làm nguội 0,200 kg trà nóng ở nhiệt độ 74,0 °C, người ta thả vào trà 0,110 kg nước đá ở 0 °C. Coi nhiệt dung riêng của trà bằng nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg. Bỏ qua sự trao đổi nhiệt với cốc và môi trường.
+Nhiệt lượng cần để làm nóng chảy hoàn toàn lượng nước đá trên là bao nhiêu kilôjun (kJ) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 36,7
+Lời giải: **Tóm tắt:** Trà: $m = 0,200$ kg, $t = 74,0$ °C; Nước đá: $m_{1} = 0,110$ kg ở 0 °C; $c = 4200$ J/(kg.K); $\lambda = 3,34.10^{5}$ J/kg.
+**Phân tích:** Nước đá đã ở nhiệt độ nóng chảy 0 °C nên nhiệt lượng nhận vào chỉ dùng để nóng chảy.
+**Bước 1.** Công thức tính nhiệt lượng làm nóng chảy hoàn toàn nước đá:
+$$Q_{1} = \lambda m_{1}$$
+**Bước 2.** Thay số:
+$$Q_{1} = 3,34.10^{5} \cdot 0,110 \approx 3,674.10^{4}\ J$$
+**Bước 3.** Đổi ra kilôjun:
+$$Q_{1} \approx 36,7\ kJ$$
+Hình: de/hinh/dudoan2027-de04-h1.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Để làm nguội 0,200 kg trà nóng ở nhiệt độ 74,0 °C, người ta thả vào trà 0,110 kg nước đá ở 0 °C. Coi nhiệt dung riêng của trà bằng nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg. Bỏ qua sự trao đổi nhiệt với cốc và môi trường.
+Nhiệt độ của trà khi cân bằng nhiệt là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 19,5
+Lời giải: **Tóm tắt:** Trà: $m = 0,200$ kg, $t = 74,0$ °C; Nước đá: $m_{1} = 0,110$ kg ở 0 °C; $c = 4200$ J/(kg.K); $\lambda = 3,34.10^{5}$ J/kg.
+**Phân tích:** Trà toả nhiệt; nước đá thu nhiệt để nóng chảy, sau đó lượng nước tạo thành nóng lên đến $t_{cb}$.
+**Bước 1.** Nhiệt lượng trà toả ra:
+$$Q_{toả} = mc(t - t_{cb})$$
+**Bước 2.** Nhiệt lượng nước đá thu vào (nóng chảy rồi nóng lên):
+$$Q_{thu} = \lambda m_{1} + m_{1}c(t_{cb} - 0)$$
+**Bước 3.** Cân bằng nhiệt $Q_{toả} = Q_{thu}$ suy ra:
+$$t_{cb} = \frac{mct - \lambda m_{1}}{(m + m_{1})c}$$
+**Bước 4.** Thay số:
+$$t_{cb} = \frac{0,200 \cdot 4200 \cdot 74,0 - 3,34.10^{5} \cdot 0,110}{(0,200 + 0,110) \cdot 4200} \approx 19,5\ {^\circ}C$$
+**Bước 5.** Kiểm tra: $t_{cb} > 0$ °C nên nước đá tan hết, kết quả phù hợp.
+Hình: de/hinh/dudoan2027-de04-h1.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Khi chạy bộ, cơ thể một người khối lượng 59,0 kg toả nhiệt với công suất 740 W. Biết 73% nhiệt lượng này được thải ra nhờ sự bay hơi của mồ hôi. Nhiệt hoá hơi riêng của mồ hôi ở nhiệt độ cơ thể là $2,{42.10}^{6}$ J/kg. Nhiệt dung riêng trung bình của cơ thể người là 3500 J/(kg.K).
+Khối lượng mồ hôi bay hơi trong 35 phút là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,47
+Lời giải: **Tóm tắt:** Người: $M = 59,0$ kg; $P = 740$ W; $c = 3500$ J/(kg.K); $73\%$ nhiệt lượng thải nhờ mồ hôi; $L = 2,42.10^{6}$ J/kg; $t = 35$ phút.
+**Phân tích:** Nhiệt lượng thải ra nhờ mồ hôi bằng nhiệt lượng làm hoá hơi mồ hôi.
+**Bước 1.** Nhiệt lượng cơ thể toả ra trong 35 phút:
+$$Q = Pt = 740 \cdot 35 \cdot 60 = 1,554.10^{6}\ J$$
+**Bước 2.** Phần nhiệt lượng thải ra nhờ mồ hôi bay hơi:
+$$Q\prime = 0,73Q = 0,73 \cdot 1,554.10^{6} \approx 1,134.10^{6}\ J$$
+**Bước 3.** Từ $Q\prime = mL$ suy ra khối lượng mồ hôi bay hơi:
+$$m = \frac{Q\prime}{L} = \frac{1,134.10^{6}}{2,42.10^{6}} \approx 0,47\ kg$$
+Hình: de/hinh/dudoan2027-de04-h2.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Khi chạy bộ, cơ thể một người khối lượng 59,0 kg toả nhiệt với công suất 740 W. Biết 73% nhiệt lượng này được thải ra nhờ sự bay hơi của mồ hôi. Nhiệt hoá hơi riêng của mồ hôi ở nhiệt độ cơ thể là $2,{42.10}^{6}$ J/kg. Nhiệt dung riêng trung bình của cơ thể người là 3500 J/(kg.K).
+Giả sử toàn bộ nhiệt lượng do cơ thể toả ra trong 10,0 phút không được thải ra ngoài mà làm nóng cơ thể. Nhiệt độ cơ thể tăng thêm bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,15
+Lời giải: **Tóm tắt:** Người: $M = 59,0$ kg; $P = 740$ W; $c = 3500$ J/(kg.K); $73\%$ nhiệt lượng thải nhờ mồ hôi; $L = 2,42.10^{6}$ J/kg; $t = 10,0$ phút $= 600$ s.
+**Phân tích:** Toàn bộ nhiệt lượng giữ lại làm nóng cơ thể.
+**Bước 1.** Nhiệt lượng cơ thể toả ra trong 10,0 phút:
+$$Q = Pt = 740 \cdot 600 = 4,440.10^{5}\ J$$
+**Bước 2.** Nhiệt lượng này làm nóng cơ thể:
+$$Q = Mc\Delta t$$
+**Bước 3.** Độ tăng nhiệt độ của cơ thể:
+$$\Delta t = \frac{Q}{Mc} = \frac{4,440.10^{5}}{59,0 \cdot 3500} \approx 2,15\ {^\circ}C$$
+Hình: de/hinh/dudoan2027-de04-h3.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một bình oxygen y tế có dung tích 16,0 lít chứa khí oxygen ở áp suất $1,{40.10}^{7}$ Pa và nhiệt độ 30,0 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Khối lượng oxygen trong bình là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,85
+Lời giải: **Tóm tắt:** $V = 16,0$ lít $= 16,0.10^{- 3}$ m³; $p = 1,40.10^{7}$ Pa; $t = 30,0$ °C; $M = 32,0$ g/mol.
+**Phân tích:** Áp dụng phương trình trạng thái của khí lí tưởng.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 30,0 + 273 = 303\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,40.10^{7} \cdot 16,0.10^{- 3}}{8,31 \cdot 303} \approx 88,96\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 88,96 \cdot 32,0.10^{- 3} \approx 2,85\ kg$$
+Hình: de/hinh/dudoan2027-de04-h4.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một bình oxygen y tế có dung tích 16,0 lít chứa khí oxygen ở áp suất $1,{40.10}^{7}$ Pa và nhiệt độ 30,0 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Sau một thời gian sử dụng, áp suất khí trong bình bằng 54% áp suất ban đầu. Khối lượng oxygen đã sử dụng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,31
+Lời giải: **Tóm tắt:** $V = 16,0$ lít $= 16,0.10^{- 3}$ m³; $p = 1,40.10^{7}$ Pa; $t = 30,0$ °C; $M = 32,0$ g/mol; Áp suất còn lại: $p\prime = 0,54p$.
+**Phân tích:** V và T không đổi nên khối lượng khí tỉ lệ thuận với áp suất.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 30,0 + 273 = 303\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,40.10^{7} \cdot 16,0.10^{- 3}}{8,31 \cdot 303} \approx 88,96\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 88,96 \cdot 32,0.10^{- 3} \approx 2,847\ kg$$
+**Bước 4.** V, T không đổi nên khối lượng còn lại tỉ lệ với áp suất:
+$$\frac{m\prime}{m} = \frac{p\prime}{p} = 0,54$$
+**Bước 5.** Khối lượng oxygen đã sử dụng:
+$$\Delta m = (1 - 0,54)m = 0,46 \cdot 2,847 \approx 1,31\ kg$$
+Hình: de/hinh/dudoan2027-de04-h4.png

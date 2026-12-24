@@ -1,0 +1,284 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 19
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Chuông điện, cần cẩu điện dọn sắt vụn đều sử dụng
+A. tụ điện.
+*B. nam châm điện.
+C. máy biến áp.
+D. pin mặt trời.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Nam châm điện có từ trường khi có dòng điện và mất từ trường khi ngắt dòng điện nên điều khiển được việc hút, nhả. **Chọn B**
+
+Câu 2. Mỗi độ chia trên thang nhiệt độ Kelvin
+A. ứng với một phần trăm nhiệt độ sôi của nước.
+B. ứng với một phần trăm nhiệt độ tan của nước đá.
+C. nhỏ hơn một độ chia trên thang nhiệt độ Celsius.
+*D. bằng một độ chia trên thang nhiệt độ Celsius.
+Lời giải: **Kiến thức:** $T$ (K) = $t$ (°C) + 273; độ không tuyệt đối 0 K là nhiệt độ thấp nhất.
+Hai thang nhiệt độ có độ chia bằng nhau, chỉ khác mốc 0: T (K) = t (°C) + 273. **Chọn D**
+
+Câu 3. Tính chất nào sau đây không phải là tính chất của các phân tử khí lí tưởng?
+A. Va chạm hoàn toàn đàn hồi với nhau.
+B. Chuyển động hỗn loạn, không ngừng.
+C. Có kích thước rất nhỏ so với khoảng cách giữa chúng.
+*D. Hút nhau với lực đáng kể khi ở xa nhau.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Trong mô hình khí lí tưởng, lực tương tác giữa các phân tử được bỏ qua, trừ khi va chạm. **Chọn D**
+
+Câu 4. Nhiệt kế thuỷ ngân hoạt động dựa trên
+A. sự thay đổi khối lượng theo nhiệt độ.
+*B. sự nở vì nhiệt của chất lỏng.
+C. sự nóng chảy của chất rắn.
+D. sự sôi của chất lỏng.
+Lời giải: **Kiến thức:** Nhiệt kế dựa trên một tính chất vật lí thay đổi theo nhiệt độ.
+Khi nhiệt độ thay đổi, thể tích thuỷ ngân thay đổi làm chiều dài cột thuỷ ngân trong ống thay đổi. **Chọn B**
+
+Câu 5. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+A. Nội năng của khối khí giảm.
+B. Khối khí không trao đổi nhiệt vì nhiệt độ không đổi.
+*C. Khối lượng riêng của khối khí giảm.
+D. Tốc độ trung bình của các phân tử giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Khối lượng không đổi, thể tích tăng nên khối lượng riêng giảm. **Chọn C**
+
+Câu 6. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Tần số của dòng điện tăng dần theo thời gian.
+B. Dòng điện xoay chiều không toả nhiệt trên điện trở.
+*C. Giá trị hiệu dụng nhỏ hơn giá trị cực đại.
+D. Giá trị tức thời luôn nhỏ hơn giá trị hiệu dụng.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Giá trị hiệu dụng: $I = \frac{I_{0}}{\sqrt{2}} \approx 0,707I_{0}$ nên $I < I_{0}$.
+Giá trị tức thời có lúc lớn hơn, có lúc nhỏ hơn giá trị hiệu dụng; tần số không đổi. **Chọn C**
+
+Câu 7. Phát biểu nào sau đây về sóng điện từ là đúng?
+A. Cường độ điện trường và cảm ứng từ dao động ngược pha.
+B. Cường độ điện trường song song với cảm ứng từ.
+C. Sóng điện từ không mang năng lượng.
+*D. Cường độ điện trường và cảm ứng từ dao động cùng pha tại mỗi điểm.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Tại mỗi điểm trên phương truyền sóng, E và B cùng đạt cực đại, cùng bằng không: dao động cùng pha.
+Hai vectơ này vuông góc với nhau và cùng vuông góc với phương truyền sóng. **Chọn D**
+
+Câu 8. Khi nhiệt độ của một khối nước đá tăng từ −10 °C đến −2 °C, nội năng của khối nước đá
+A. bằng không vì nhiệt độ âm.
+B. giảm vì nhiệt độ vẫn dưới 0 °C.
+*C. tăng vì động năng trung bình của các phân tử tăng.
+D. không đổi vì nước đá chưa nóng chảy.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nhiệt độ tăng thì các phân tử dao động mạnh hơn, động năng trung bình tăng nên nội năng tăng. Nội năng không bằng không ở nhiệt độ Celsius âm. **Chọn C**
+
+Câu 9. Đun một ấm nước cho đến khi sôi rồi tiếp tục đun. Phát biểu nào sau đây về nước đang sôi là đúng?
+A. Nước không nhận thêm nhiệt lượng vì nhiệt độ không đổi.
+B. Sự hoá hơi chỉ xảy ra trên mặt thoáng của nước.
+*C. Sự hoá hơi xảy ra cả ở trong lòng và trên mặt thoáng của nước.
+D. Động năng trung bình của các phân tử nước tăng dần.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Khi sôi, sự hoá hơi xảy ra đồng thời trong lòng chất lỏng và trên mặt thoáng, ở nhiệt độ xác định. **Chọn C**
+
+Câu 10. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+A. Lực từ cùng chiều với cảm ứng từ.
+*B. Lực từ có phương vuông góc với đoạn dây.
+C. Lực từ lớn nhất khi đoạn dây song song với cảm ứng từ.
+D. Lực từ nằm trong mặt phẳng chứa đoạn dây và cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Lực từ vuông góc với mặt phẳng chứa đoạn dây và cảm ứng từ, nên vuông góc với đoạn dây.
+Lực từ cũng vuông góc với cảm ứng từ, và bằng không khi đoạn dây song song với cảm ứng từ. **Chọn B**
+
+Câu 11. Với cùng một chất, nhiệt hoá hơi riêng thường lớn hơn nhiều so với nhiệt nóng chảy riêng. Lí do là khi hoá hơi, các phân tử
+*A. phải tách hẳn ra xa nhau.
+B. chuyển động chậm hơn khi nóng chảy.
+C. có khối lượng lớn hơn khi nóng chảy.
+D. phải giảm khoảng cách với nhau.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Khi nóng chảy chỉ phá vỡ trật tự của mạng tinh thể; khi hoá hơi phải phá vỡ gần như hoàn toàn liên kết giữa các phân tử nên cần nhiều năng lượng hơn. **Chọn A**
+
+Câu 12. Trên hệ toạ độ (V, T) với T là nhiệt độ tuyệt đối, đường biểu diễn quá trình đẳng áp của một khối khí lí tưởng xác định là đoạn thẳng
+A. có đường kéo dài không đi qua gốc toạ độ.
+*B. có đường kéo dài đi qua gốc toạ độ.
+C. dốc xuống khi nhiệt độ tăng.
+D. song song với trục thể tích.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+V tỉ lệ thuận với T nên đường biểu diễn nằm trên đường thẳng đi qua gốc toạ độ. **Chọn B**
+
+Câu 13. Hai khối nước đá có khối lượng khác nhau đều đang ở 0 °C. Để làm nóng chảy hoàn toàn, khối có khối lượng lớn hơn cần
+*A. nhiều nhiệt lượng hơn, nhiệt nóng chảy riêng như nhau.
+B. ít nhiệt lượng hơn, nhiệt nóng chảy riêng nhỏ hơn.
+C. nhiều nhiệt lượng hơn, nhiệt nóng chảy riêng lớn hơn.
+D. nhiệt lượng như nhau, nhiệt nóng chảy riêng như nhau.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+λ là đặc trưng của chất nên như nhau; $Q = \lambda m$ nên khối lượng lớn hơn cần nhiệt lượng lớn hơn. **Chọn A**
+
+Câu 14. Với một khối khí lí tưởng xác định, định luật Charles mô tả mối liên hệ giữa
+A. thể tích và khối lượng riêng khi áp suất không đổi.
+B. áp suất và thể tích khi nhiệt độ không đổi.
+*C. thể tích và nhiệt độ tuyệt đối khi áp suất không đổi.
+D. áp suất và khối lượng khi thể tích không đổi.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Định luật Boyle: pV = hằng số khi T không đổi. Định luật Charles: V/T = hằng số khi p không đổi. **Chọn C**
+
+Câu 15. Hai bình có cùng thể tích, chứa hai khí lí tưởng ở cùng nhiệt độ. Bình 1 chứa số mol khí ít hơn bình 2. So với bình 2, áp suất khí ở bình 1
+*A. nhỏ hơn.
+B. lớn hơn.
+C. lớn hơn hay nhỏ hơn tuỳ loại khí.
+D. bằng nhau.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+$p = \frac{nRT}{V}$: cùng V, T thì áp suất tỉ lệ thuận với số mol, không phụ thuộc loại khí. **Chọn A**
+
+Câu 16. Đưa một cực của thanh nam châm lại gần một vòng dây dẫn kín. Dòng điện cảm ứng trong vòng dây có chiều sao cho từ trường của nó
+A. luôn cùng chiều với từ trường của nam châm.
+B. không tác dụng lực lên nam châm.
+C. làm từ thông qua vòng dây bằng không.
+*D. đẩy nam châm ra xa.
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+Theo định luật Lenz, dòng điện cảm ứng chống lại sự biến thiên từ thông, tức chống lại chuyển động của nam châm so với vòng dây. **Chọn D**
+
+Câu 17. Khi một dây dẫn thẳng mang dòng điện được giữ cố định giữa hai cực của nam châm đặt trên cân mà số chỉ của cân tăng lên so với lúc chưa có dòng điện thì lực từ tác dụng lên dây
+*A. hướng thẳng đứng lên trên.
+B. dọc theo dây dẫn.
+C. có phương nằm ngang.
+D. bằng không.
+Lời giải: **Kiến thức:** Lực dây tác dụng lên nam châm và lực nam châm tác dụng lên dây: cùng độ lớn, ngược chiều.
+Số chỉ cân tăng nên dây tác dụng lên nam châm lực hướng xuống. Theo định luật 3 Newton, nam châm tác dụng lên dây lực từ hướng lên. **Chọn A**
+
+Câu 18. Cho đoạn dây dẫn mang dòng điện đặt vuông góc với đường sức từ. Quay đoạn dây trong mặt phẳng chứa các đường sức từ đến khi song song với đường sức từ thì độ lớn lực từ
+A. tăng rồi giảm.
+B. tăng dần đến cực đại.
+C. không đổi.
+*D. giảm dần đến không.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+F = BIl sinα; α thay đổi từ 90° đến 0° nên F giảm từ cực đại về 0. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một xilanh nằm ngang dẫn nhiệt tốt được chia thành hai ngăn kín bởi một pít-tông có thể dịch chuyển không ma sát như hình vẽ. Mỗi ngăn chứa một lượng khí lí tưởng xác định, hệ ở nhiệt độ phòng. Dùng tay dịch chuyển pít-tông rất chậm về phía ngăn 1 rồi giữ lại.
+Hình: de/hinh/dudoan2027-de19-h1.png
+a) Khối khí ở ngăn 1 toả nhiệt lượng ra môi trường. (Đ)
+b) Nhiệt độ của khối khí ở mỗi ngăn coi như không đổi. (Đ)
+c) Nội năng của khối khí ở ngăn 1 tăng do nhận công. (S)
+d) Khối khí ở ngăn 2 không trao đổi nhiệt với môi trường. (S)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Đúng.** ΔU = 0, A > 0 nên Q \< 0.
+**b) Đúng.** Xilanh dẫn nhiệt tốt và dịch chuyển rất chậm nên khí luôn cân bằng nhiệt với phòng.
+**c) Sai.** Nhiệt độ không đổi nên nội năng của khí lí tưởng không đổi.
+**d) Sai.** Khí ngăn 2 thực hiện công, ΔU = 0 nên phải nhận nhiệt lượng từ môi trường.
+
+Câu 2. Một nam châm được đặt trên cân điện tử. Một đoạn dây dẫn cứng, thẳng, nằm ngang được giữ cố định giữa hai cực của nam châm và vuông góc với các đường sức từ như hình vẽ. Khi chưa có dòng điện, cân chỉ một giá trị xác định. Khi có dòng điện không đổi chạy qua đoạn dây, số chỉ của cân tăng lên. Coi từ trường giữa hai cực là từ trường đều.
+Hình: de/hinh/dudoan2027-de19-h2.png
+a) Có thể dùng độ thay đổi số chỉ của cân để xác định độ lớn cảm ứng từ giữa hai cực nam châm. (Đ)
+b) Nếu đổi chiều dòng điện thì số chỉ của cân nhỏ hơn giá trị ban đầu. (Đ)
+c) Số chỉ của cân tăng là do dòng điện làm khối lượng nam châm tăng. (S)
+d) Nếu đặt đoạn dây song song với các đường sức từ thì lực từ tác dụng lên dây có độ lớn cực đại. (S)
+Lời giải: **Kiến thức:** Lực dây tác dụng lên nam châm và lực nam châm tác dụng lên dây: cùng độ lớn, ngược chiều.
+**a) Đúng.** Từ độ thay đổi số chỉ tính được F, sau đó B = F/(Iℓ).
+**b) Đúng.** Lực từ đổi chiều nên lực dây tác dụng lên nam châm hướng lên.
+**c) Sai.** Khối lượng nam châm không đổi, số chỉ tăng do lực tương tác từ.
+**d) Sai.** Khi đó α = 0 nên lực từ bằng không.
+
+Câu 3. Hai bình kín X và Y có thể tích bằng nhau, chứa hai khối khí lí tưởng có số mol bằng nhau. Bình X chứa khí helium, bình Y chứa khí neon. Hai bình đặt trong cùng một phòng và đã cân bằng nhiệt với không khí trong phòng. Biết khối lượng phân tử neon lớn hơn khối lượng phân tử helium.
+a) Nếu làm nóng bình X thì áp suất khí trong bình X giảm. (S)
+b) Khối lượng riêng của khí trong hai bình bằng nhau. (S)
+c) Trung bình của bình phương tốc độ phân tử khí trong hai bình bằng nhau. (S)
+d) Nếu làm nóng cả hai bình đến cùng một nhiệt độ cao hơn thì áp suất khí trong hai bình vẫn bằng nhau. (Đ)
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+**a) Sai.** Thể tích không đổi, nhiệt độ tăng thì áp suất tăng.
+**b) Sai.** Cùng số mol, cùng thể tích nhưng khối lượng mol khác nhau.
+**c) Sai.** Động năng như nhau nhưng khối lượng khác nhau nên phân tử helium có $\overline{v^{2}}$ lớn hơn.
+**d) Đúng.** n, V như nhau và T như nhau nên p như nhau.
+
+Câu 4. Máy điều hoà không khí làm lạnh phòng bằng cách cho một chất làm lạnh tuần hoàn. Ở dàn lạnh đặt trong phòng, chất làm lạnh hoá hơi. Ở dàn nóng đặt ngoài trời, chất làm lạnh ngưng tụ. Khi máy hoạt động, thường có nước chảy ra từ dàn lạnh.
+a) Năng lượng nhiệt tự truyền từ trong phòng lạnh ra ngoài trời nóng mà không cần máy hoạt động. (S)
+b) Ở dàn nóng, chất làm lạnh toả nhiệt lượng ra ngoài trời. (Đ)
+c) Khi chất làm lạnh hoá hơi, nội năng của nó giảm. (S)
+d) Nước chảy ra từ dàn lạnh là do hơi nước trong không khí ngưng tụ. (Đ)
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+**a) Sai.** Năng lượng nhiệt chỉ tự truyền từ nơi nóng sang nơi lạnh; máy phải tiêu thụ điện năng để thực hiện quá trình ngược lại.
+**b) Đúng.** Ngưng tụ là quá trình toả nhiệt lượng.
+**c) Sai.** Chất làm lạnh thu nhiệt lượng để hoá hơi nên nội năng tăng.
+**d) Đúng.** Không khí trong phòng gặp dàn lạnh có nhiệt độ thấp nên hơi nước ngưng tụ thành nước.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Cho 0,185 kg nước vào nhiệt lượng kế, cấp điện cho dây điện trở với công suất không đổi 18,4 W trong 400 s thì nhiệt độ của nước tăng thêm 9,0 °C.
+Nếu coi toàn bộ nhiệt lượng do dây điện trở toả ra được nước hấp thụ thì nhiệt dung riêng của nước tính được là $x{.10}^{3}$ J/(kg.K). Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de19-h3.png
+Đáp án: 4,42
+Lời giải: **Tóm tắt:** $m = 0,185$ kg; $P = 18,4$ W; $t = 400$ s; Độ tăng nhiệt độ: $\Delta T = 9,0$ °C $= 9,0$ K.
+**Phân tích:** Coi toàn bộ nhiệt lượng dây điện trở toả ra được nước hấp thụ.
+**Bước 1.** Nhiệt lượng do dây điện trở toả ra:
+$$Q = Pt = 18,4 \cdot 400 = 7360\ J$$
+**Bước 2.** Nước hấp thụ toàn bộ nhiệt lượng này:
+$$Pt = mc\Delta T$$
+**Bước 3.** Nhiệt dung riêng của nước:
+$$c = \frac{Pt}{m\Delta T} = \frac{18,4 \cdot 400}{0,185 \cdot 9,0} \approx 4,42.10^{3}\ J/(kg.K)$$
+Hình: de/hinh/dudoan2027-de19-h4.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một nhóm học sinh đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở. Cho 0,185 kg nước vào nhiệt lượng kế, cấp điện cho dây điện trở với công suất không đổi 18,4 W trong 400 s thì nhiệt độ của nước tăng thêm 9,0 °C.
+Thực tế, để nhiệt lượng kế (vỏ bình, que khuấy, nhiệt kế) tăng thêm 1 °C cần nhiệt lượng 45,0 J. Khi tính đến phần nhiệt lượng này, nhiệt dung riêng của nước là $y{.10}^{3}$ J/(kg.K). Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de19-h3.png
+Đáp án: 4,18
+Lời giải: **Tóm tắt:** $m = 0,185$ kg; $P = 18,4$ W; $t = 400$ s; Độ tăng nhiệt độ: $\Delta T = 9,0$ °C $= 9,0$ K; Nhiệt dung của nhiệt lượng kế: $C = 45,0$ J/K.
+**Phân tích:** Nhiệt lượng dây toả ra chia làm hai phần: làm nóng nước và làm nóng nhiệt lượng kế.
+**Bước 1.** Nhiệt lượng do dây điện trở toả ra:
+$$Q = Pt = 18,4 \cdot 400 = 7360\ J$$
+**Bước 2.** Nhiệt lượng nhiệt lượng kế hấp thụ:
+$$Q_{k} = C\Delta T = 45,0 \cdot 9,0 = 405,0\ J$$
+**Bước 3.** Phương trình cân bằng năng lượng:
+$$Pt = mc\Delta T + C\Delta T$$
+**Bước 4.** Nhiệt dung riêng của nước:
+$$c = \frac{Pt - C\Delta T}{m\Delta T} = \frac{7360 - 405,0}{0,185 \cdot 9,0} \approx 4,18.10^{3}\ J/(kg.K)$$
+Hình: de/hinh/dudoan2027-de19-h5.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một bình khí helium có dung tích 44,0 lít, áp suất $1,{40.10}^{7}$ Pa ở nhiệt độ 23,0 °C được dùng để bơm bóng bay. Coi helium là khí lí tưởng, dung tích bình không đổi.
+Nếu để bình dưới trời nắng, nhiệt độ khí trong bình tăng đến 55,0 °C thì áp suất khí trong bình là $x{.10}^{7}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,55
+Lời giải: **Tóm tắt:** $p_{1} = 1,40.10^{7}$ Pa ở $t_{1} = 23,0$ °C; $t_{2} = 55,0$ °C; Dung tích bình không đổi.
+**Phân tích:** Bình kín, thể tích không đổi: quá trình đẳng tích.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 23,0 + 273 = 296\ K;\ T_{2} = 55,0 + 273 = 328\ K$$
+**Bước 2.** Quá trình đẳng tích:
+$$\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}$$
+**Bước 3.** Áp suất khí lúc sau:
+$$p_{2} = p_{1}\frac{T_{2}}{T_{1}} = 1,40.10^{7} \cdot \frac{328}{296} \approx 1,55.10^{7}\ Pa$$
+Hình: de/hinh/dudoan2027-de19-h6.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một bình khí helium có dung tích 44,0 lít, áp suất $1,{40.10}^{7}$ Pa ở nhiệt độ 23,0 °C được dùng để bơm bóng bay. Coi helium là khí lí tưởng, dung tích bình không đổi.
+Ở 23,0 °C, mỗi quả bóng sau khi bơm có thể tích 4,5 lít và áp suất $1,{35.10}^{5}$ Pa. Bình khí bơm được nhiều nhất bao nhiêu quả bóng? Coi nhiệt độ không đổi khi bơm.
+Đáp án: 1004
+Lời giải: **Tóm tắt:** Bình: $V = 44,0$ lít, $p_{1} = 1,40.10^{7}$ Pa; Mỗi quả bóng: $v = 4,5$ lít, $p = 1,35.10^{5}$ Pa; nhiệt độ không đổi.
+**Phân tích:** Chỉ bơm được khi áp suất trong bình còn lớn hơn hoặc bằng áp suất trong bóng; phần khí ở áp suất $p$ còn lại trong bình không dùng được.
+**Bước 1.** Bảo toàn lượng khí ở nhiệt độ không đổi (N quả bóng, trong bình còn áp suất p):
+$$p_{1}V = pV + Npv$$
+**Bước 2.** Suy ra số quả bóng:
+$$N = \frac{(p_{1} - p)V}{pv}$$
+**Bước 3.** Thay số:
+$$N = \frac{(1,40.10^{7} - 1,35.10^{5}) \cdot 44,0}{1,35.10^{5} \cdot 4,5} \approx 1004,2$$
+**Bước 4.** Số quả bóng là số nguyên nên bơm được nhiều nhất $1004$ quả.
+Hình: de/hinh/dudoan2027-de19-h7.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Đặt điện áp xoay chiều có giá trị cực đại 171,0 V vào hai đầu một dây đốt nóng có điện trở 54,0 Ω.
+Cường độ hiệu dụng của dòng điện chạy qua dây là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,24
+Lời giải: **Tóm tắt:** $U_{0} = 171,0$ V; $R = 54,0$ Ω.
+**Phân tích:** Chuyển giá trị cực đại sang giá trị hiệu dụng rồi dùng định luật Ohm.
+**Bước 1.** Dây đốt nóng là điện trở thuần nên áp dụng được định luật Ohm cho các giá trị hiệu dụng.
+**Bước 2.** Điện áp hiệu dụng:
+$$U = \frac{U_{0}}{\sqrt{2}} = \frac{171,0}{\sqrt{2}} \approx 120,9\ V$$
+**Bước 3.** Cường độ hiệu dụng của dòng điện:
+$$I = \frac{U}{R} = \frac{120,9}{54,0} \approx 2,24\ A$$
+Hình: de/hinh/dudoan2027-de19-h8.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Đặt điện áp xoay chiều có giá trị cực đại 171,0 V vào hai đầu một dây đốt nóng có điện trở 54,0 Ω.
+Nhiệt lượng toả ra trên dây trong 22 phút là bao nhiêu kilôjun (kJ) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 357
+Lời giải: **Tóm tắt:** $U_{0} = 171,0$ V; $R = 54,0$ Ω; $t = 22$ phút $= 1320$ s.
+**Phân tích:** Nhiệt lượng tính theo cường độ hiệu dụng: $Q = I^{2}Rt$.
+**Bước 1.** Điện áp hiệu dụng:
+$$U = \frac{U_{0}}{\sqrt{2}} = \frac{171,0}{\sqrt{2}} \approx 120,9\ V$$
+**Bước 2.** Cường độ hiệu dụng của dòng điện:
+$$I = \frac{U}{R} = \frac{120,9}{54,0} \approx 2,239\ A$$
+**Bước 3.** Nhiệt lượng toả ra trên dây:
+$$Q = I^{2}Rt = \frac{U_{0}^{2}}{2R}t = \frac{171,0^{2}}{2 \cdot 54,0} \cdot 1320 \approx 3,574.10^{5}\ J$$
+**Bước 4.** Đổi ra kilôjun:
+$$Q \approx 357\ kJ$$
+Hình: de/hinh/dudoan2027-de19-h8.png

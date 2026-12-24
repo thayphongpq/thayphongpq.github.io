@@ -1,0 +1,290 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 39
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Tia alpha là dòng các
+A. neutron.
+B. positron.
+C. photon có năng lượng cao.
+*D. hạt nhân helium.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Hạt alpha gồm 2 proton và 2 neutron, chính là hạt nhân helium 4, mang điện tích +2e.
+Electron là tia beta trừ; photon có năng lượng cao là tia gamma. **Chọn D**
+
+Câu 2. Nội năng của một vật là
+A. động năng của vật khi vật chuyển động.
+*B. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+C. nhiệt lượng mà vật chứa ở một nhiệt độ xác định.
+D. tổng động năng và thế năng trọng trường của vật.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nội năng là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật. **Chọn B**
+
+Câu 3. Chiếu xạ thực phẩm bằng tia gamma nhằm mục đích
+A. làm tăng khối lượng thực phẩm.
+*B. tiêu diệt vi khuẩn, kéo dài thời gian bảo quản.
+C. làm thực phẩm chín nhanh hơn.
+D. làm thực phẩm có màu đẹp hơn.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Tia gamma tiêu diệt vi khuẩn, nấm mốc trong thực phẩm và không làm thực phẩm trở thành chất phóng xạ. **Chọn B**
+
+Câu 4. Động cơ điện hoạt động dựa trên
+*A. lực từ tác dụng lên dây dẫn mang dòng điện.
+B. lực điện giữa hai điện tích đứng yên.
+C. hiện tượng phóng xạ.
+D. lực hấp dẫn giữa rôto và stato.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Khung dây mang dòng điện đặt trong từ trường chịu lực từ và quay, biến điện năng thành cơ năng. **Chọn A**
+
+Câu 5. Một khối chất có hình dạng và thể tích xác định thì khối chất đó đang ở
+A. thể lỏng hoặc thể khí.
+B. thể khí.
+*C. thể rắn.
+D. thể lỏng.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Chất khí không có hình dạng và thể tích xác định; chất lỏng có thể tích xác định nhưng không có hình dạng xác định.
+Chỉ chất rắn có cả hình dạng và thể tích xác định. **Chọn C**
+
+Câu 6. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Tần số của dòng điện tăng dần theo thời gian.
+*B. Vôn kế xoay chiều chỉ giá trị hiệu dụng của điện áp.
+C. Giá trị hiệu dụng thay đổi liên tục theo thời gian.
+D. Giá trị tức thời luôn nhỏ hơn giá trị hiệu dụng.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Điện áp tức thời biến thiên rất nhanh nên kim không thể chỉ kịp.
+Các dụng cụ đo điện xoay chiều được chia độ theo giá trị hiệu dụng. **Chọn B**
+
+Câu 7. Khi chế tạo thiết bị cần nóng lên nhanh khi được cấp cùng nhiệt lượng, nên chọn vật liệu có
+A. khối lượng lớn và nhiệt dung riêng lớn.
+B. nhiệt nóng chảy riêng nhỏ.
+*C. khối lượng nhỏ và nhiệt dung riêng nhỏ.
+D. khối lượng nhỏ và nhiệt dung riêng lớn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Độ tăng nhiệt độ khi nhận nhiệt lượng $Q$: $\Delta T = \frac{Q}{mc}$.
+Tích $mc$ càng nhỏ thì $\Delta T$ càng lớn nên cần khối lượng nhỏ và nhiệt dung riêng nhỏ. **Chọn C**
+
+Câu 8. Hiện tượng cảm ứng điện từ là cơ sở hoạt động của thiết bị nào sau đây?
+A. La bàn.
+B. Ấm điện dùng dây nung.
+*C. Bếp từ.
+D. Nhiệt kế thuỷ ngân.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Máy phát điện, máy biến áp, bếp từ hoạt động dựa trên hiện tượng cảm ứng điện từ. **Chọn C**
+
+Câu 9. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+*A. Chất lỏng có thể tích xác định nhưng không có hình dạng xác định.
+B. Ở thể rắn, các phân tử chuyển động tự do khắp vật.
+C. Lực tương tác giữa các phân tử mạnh nhất khi chất ở thể khí.
+D. Khi vật đứng yên thì các phân tử của vật đứng yên.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Phân tử chất lỏng ở gần nhau nhưng vị trí cân bằng di chuyển được nên chất lỏng có hình dạng của phần bình chứa. **Chọn A**
+
+Câu 10. Phát biểu nào sau đây về áp suất của khối khí lí tưởng trong bình kín là đúng?
+A. Áp suất tăng khi thể tích tăng ở nhiệt độ không đổi.
+B. Áp suất do trọng lượng của các phân tử khí gây ra.
+C. Áp suất giảm khi nhiệt độ tăng ở thể tích không đổi.
+*D. Áp suất tăng khi nhiệt độ tăng ở thể tích không đổi.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Thể tích không đổi nên mật độ phân tử không đổi.
+Nhiệt độ tăng làm các phân tử chuyển động nhanh hơn, va chạm vào thành bình mạnh hơn và nhiều lần hơn nên áp suất tăng. **Chọn D**
+
+Câu 11. Đi-ốt trong bộ sạc điện thoại có tác dụng
+*A. biến đổi dòng điện xoay chiều thành dòng điện một chiều.
+B. làm tăng tần số của dòng điện.
+C. tạo ra từ trường đều.
+D. làm tăng điện áp của dòng điện.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Đi-ốt chỉ cho dòng điện chạy theo một chiều nên dùng để chỉnh lưu dòng điện xoay chiều. **Chọn A**
+
+Câu 12. Một khối khí lí tưởng xác định được nén đẳng áp. Phát biểu nào sau đây là đúng?
+*A. Động năng trung bình của các phân tử giảm.
+B. Khoảng cách trung bình giữa các phân tử không đổi.
+C. Khối khí thực hiện công lên môi trường.
+D. Nhiệt độ của khối khí không đổi.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Nén đẳng áp: $V$ giảm nên $T$ giảm (V tỉ lệ thuận với T).
+Nhiệt độ giảm nên động năng trung bình của phân tử và nội năng của khối khí đều giảm. **Chọn A**
+
+Câu 13. Phát biểu nào sau đây về sự chuyển thể là đúng?
+A. Khi nóng chảy, nội năng của chất không đổi vì nhiệt độ không đổi.
+B. Khi nóng chảy, chất rắn toả nhiệt lượng ra môi trường.
+*C. Khi ngưng tụ, chất toả nhiệt lượng ra môi trường.
+D. Khi đông đặc, nội năng của khối chất tăng.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Khi hoá hơi, chất thu nhiệt lượng để các phân tử tách ra xa nhau.
+Ngưng tụ là quá trình ngược với hoá hơi nên chất toả nhiệt lượng ra môi trường. **Chọn C**
+
+Câu 14. Trong quá trình đẳng tích, áp suất của một khối khí lí tưởng xác định
+*A. tỉ lệ thuận với nhiệt độ tuyệt đối.
+B. tỉ lệ nghịch với nhiệt độ tuyệt đối.
+C. tỉ lệ thuận với nhiệt độ Celsius.
+D. tỉ lệ nghịch với số mol khí.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Từ pV = nRT với n, V không đổi suy ra p tỉ lệ thuận với T (kelvin). **Chọn A**
+
+Câu 15. Hai khí lí tưởng khác loại có cùng nhiệt độ và cùng áp suất. Hai khí này có cùng
+A. khối lượng mol.
+*B. mật độ phân tử.
+C. khối lượng riêng.
+D. khối lượng phân tử.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+$p = \frac{2}{3}\mu\overline{E_{\text{đ}}}$; cùng nhiệt độ nên $\overline{E_{\text{đ}}}$ bằng nhau, cùng p nên mật độ phân tử μ bằng nhau. **Chọn B**
+
+Câu 16. Phanh điện từ trên tàu cao tốc dùng nam châm điện đặt gần đĩa kim loại đang quay. Đĩa bị hãm lại là do
+A. nam châm hút đĩa đứng yên bằng lực tĩnh điện.
+B. đĩa kim loại bị nóng chảy.
+*C. dòng điện Foucault trong đĩa chịu lực từ cản trở chuyển động.
+D. đĩa kim loại phát ra sóng điện từ.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Đĩa quay trong từ trường xuất hiện dòng điện Foucault; lực từ tác dụng lên dòng điện này chống lại chuyển động của đĩa. **Chọn C**
+
+Câu 17. Máy đếm đặt trước một mẫu phóng xạ ghi được các xung ở những thời điểm không đều nhau dù mẫu được giữ cố định. Kết quả này thể hiện quá trình phóng xạ có tính
+A. phụ thuộc ánh sáng.
+B. điều khiển được.
+C. phụ thuộc nhiệt độ.
+*D. ngẫu nhiên.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Không thể biết trước hạt nhân nào sẽ phân rã và phân rã lúc nào, vì vậy các xung ghi được không đều nhau. **Chọn D**
+
+Câu 18. Hai vật làm từ hai chất khác nhau, có cùng khối lượng và cùng nhiệt độ ban đầu, được đặt vào tủ mát cho đến khi cả hai có nhiệt độ của tủ (không vật nào chuyển thể). Vật có nhiệt dung riêng lớn hơn
+A. toả nhiệt lượng bằng vật kia.
+B. toả nhiệt lượng ít hơn.
+C. thu nhiệt lượng từ vật kia.
+*D. toả nhiệt lượng nhiều hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Cùng khối lượng và cùng độ giảm nhiệt độ, Q = mcΔT tỉ lệ thuận với c. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một xilanh kín có pít-tông dịch chuyển không ma sát, chứa một khối khí lí tưởng ở nhiệt độ phòng. Từ cùng trạng thái ban đầu, khối khí được cho dãn nở đến cùng một thể tích theo hai cách:
+Cách 1: Dãn nở rất chậm, nhiệt độ của khí luôn bằng nhiệt độ phòng.
+Cách 2: Dãn nở rất nhanh, coi khí không trao đổi nhiệt với bên ngoài.
+Hình: de/hinh/dudoan2027-de39-h1.png
+a) Ở cách 1, nội năng của khối khí giảm vì khối khí thực hiện công. (S)
+b) Ở cách 2, nhiệt độ của khối khí giảm. (Đ)
+c) Ở cách 1, khối khí nhận nhiệt lượng từ bên ngoài. (Đ)
+d) Ngay khi vừa dãn nở xong, áp suất khí ở cách 2 nhỏ hơn ở cách 1. (Đ)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Sai.** Nhiệt độ không đổi nên nội năng không đổi.
+**b) Đúng.** Q = 0, khí thực hiện công nên nội năng giảm.
+**c) Đúng.** ΔU = 0, khí thực hiện công nên phải nhận nhiệt lượng.
+**d) Đúng.** Cùng lượng khí, cùng thể tích nhưng nhiệt độ ở cách 2 thấp hơn.
+
+Câu 2. Xét quá trình hạt nhân uranium 238 phóng xạ alpha tạo thành hạt nhân thorium 234 và quá trình thorium 234 phóng xạ beta trừ tạo thành hạt nhân con mới.
+a) Hạt nhân con tạo thành từ phóng xạ beta trừ của thorium 234 có số khối 234. (Đ)
+b) Cả hai quá trình đều toả năng lượng. (Đ)
+c) Trong phóng xạ beta trừ, số neutron của hạt nhân tăng 1. (S)
+d) Tổng khối lượng các hạt sau mỗi quá trình lớn hơn khối lượng hạt nhân ban đầu. (S)
+Lời giải: **Kiến thức:** Số nucleon và điện tích được bảo toàn trong mọi phóng xạ.
+**a) Đúng.** Phóng xạ beta trừ không làm thay đổi số khối.
+**b) Đúng.** Phóng xạ là quá trình tự phát và toả năng lượng.
+**c) Sai.** Một neutron biến thành proton nên số neutron giảm 1.
+**d) Sai.** Quá trình toả năng lượng nên tổng khối lượng nghỉ sau nhỏ hơn trước.
+
+Câu 3. Hai thanh ray dẫn điện song song nằm trên mặt phẳng nghiêng góc θ so với phương ngang. Một thanh kim loại khối lượng $m$, chiều dài $\ell$ đặt nằm ngang, vuông góc với hai ray và có thể trượt không ma sát trên ray. Hệ thống đặt trong từ trường đều có cảm ứng từ $\overrightarrow{B}$ thẳng đứng, tại nơi có gia tốc trọng trường $g$ như hình vẽ. Khi trong thanh có dòng điện không đổi $I$ chạy qua, thanh đứng yên.
+Hình: de/hinh/dudoan2027-de39-h2.png
+a) Độ lớn lực từ tác dụng lên thanh là $BI\ell\sin\theta$. (S)
+b) Khi thanh cân bằng, $BI\ell = mg\tan\theta$. (Đ)
+c) Nếu ngắt dòng điện thì thanh vẫn đứng yên. (S)
+d) Nếu tăng cường độ dòng điện thì thanh trượt lên phía trên. (Đ)
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+**a) Sai.** Thanh vuông góc với cảm ứng từ nên F = BIℓ.
+**b) Đúng.** Chiếu lên phương mặt phẳng nghiêng: BIℓ cosθ = mg sinθ.
+**c) Sai.** Không còn lực từ, không có ma sát nên thanh trượt xuống.
+**d) Đúng.** Thành phần lực từ dọc theo mặt nghiêng lớn hơn thành phần trọng lực nên thanh trượt lên.
+
+Câu 4. Khi hàn, người thợ dùng mỏ hàn điện làm nóng chảy một đoạn dây thiếc hàn rồi để nguội, thiếc đông đặc lại gắn chặt hai đầu dây đồng. Nhiệt độ của mỏ hàn cao hơn nhiệt độ nóng chảy của thiếc hàn nhưng thấp hơn nhiệt độ nóng chảy của đồng.
+a) Khi đông đặc, thiếc hàn có nội năng tăng vì các phân tử liên kết chặt hơn. (S)
+b) Trong khi hàn, dây đồng cũng nóng lên. (Đ)
+c) Khi nguội đi và đông đặc, thiếc hàn toả nhiệt lượng ra xung quanh. (Đ)
+d) Khi thiếc hàn nóng chảy, các phân tử của nó đứng yên. (S)
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+**a) Sai.** Thiếc toả nhiệt lượng nên nội năng giảm.
+**b) Đúng.** Dây đồng nhận nhiệt lượng từ mỏ hàn và thiếc nóng nên nhiệt độ tăng.
+**c) Đúng.** Đông đặc là quá trình toả nhiệt lượng.
+**d) Sai.** Các phân tử luôn chuyển động nhiệt không ngừng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 25,5 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 53,0 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Áp suất khí trong lốp đã tăng thêm bao nhiêu phần trăm so với giá trị khuyến nghị (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 9,2
+Lời giải: **Tóm tắt:** $t_{1} = 25,5$ °C; $t_{2} = 53,0$ °C; Thể tích lốp không đổi.
+**Phân tích:** Thể tích và lượng khí không đổi: áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 25,5 + 273 = 298,5\ K;\ T_{2} = 53,0 + 273 = 326\ K$$
+**Bước 2.** Quá trình đẳng tích:
+$$\frac{p_{2}}{p_{1}} = \frac{T_{2}}{T_{1}} = \frac{326}{298,5} \approx 1,092$$
+**Bước 3.** Độ tăng tỉ đối của áp suất:
+$$\frac{p_{2} - p_{1}}{p_{1}} = (\frac{T_{2}}{T_{1}} - 1) \cdot 100\% \approx 9,2\%$$
+Hình: de/hinh/dudoan2027-de39-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 25,5 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 53,0 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Để áp suất khí trong lốp trở về giá trị khuyến nghị khi nhiệt độ vẫn là 53,0 °C, phải xả ra bao nhiêu phần trăm khối lượng khí có trong lốp trước khi xả (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 8,4
+Lời giải: **Tóm tắt:** $t_{1} = 25,5$ °C; $t_{2} = 53,0$ °C; Thể tích lốp không đổi.
+**Phân tích:** Ở cùng thể tích và nhiệt độ $T_{2}$, khối lượng khí trong lốp tỉ lệ thuận với áp suất.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 25,5 + 273 = 298,5\ K;\ T_{2} = 53,0 + 273 = 326\ K$$
+**Bước 2.** Khi lốp nóng lên (đẳng tích), áp suất tăng từ $p_{1}$ đến $p_{2}$:
+$$\frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}}$$
+**Bước 3.** Xả khí ở $T_{2}$ để áp suất trở về $p_{1}$. Cùng V và $T_{2}$ nên khối lượng còn lại $m\prime$ thoả mãn:
+$$\frac{m\prime}{m} = \frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}} = \frac{298,5}{326} \approx 0,916$$
+**Bước 4.** Phần trăm khối lượng khí phải xả:
+$$\frac{m - m\prime}{m} = (1 - \frac{T_{1}}{T_{2}}) \cdot 100\% \approx 8,4\%$$
+Hình: de/hinh/dudoan2027-de39-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Để đo từ trường Trái Đất, một nhóm học sinh dùng khung dây dẫn phẳng gồm 87 vòng, diện tích mỗi vòng 378 cm², quay đều với tốc độ góc 17,9 rad/s quanh trục thẳng đứng nằm trong mặt phẳng khung. Suất điện động cảm ứng trong khung có giá trị hiệu dụng 1,36 mV. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hợp với phương ngang góc 29,0°.
+Độ lớn cảm ứng từ của từ trường Trái Đất là bao nhiêu microtesla (μT) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 37,4
+Lời giải: **Tóm tắt:** $N = 87$ vòng; $S = 378$ cm² $= 378.10^{- 4}$ m²; $\omega = 17,9$ rad/s; $E = 1,36$ mV; góc giữa $B$ và phương ngang: $\beta = 29,0{^\circ}$.
+**Phân tích:** Trục quay thẳng đứng nên thành phần thẳng đứng của $B$ luôn song song mặt khung; chỉ thành phần nằm ngang $B_{n}$ gây ra từ thông biến thiên.
+**Bước 1.** Suất điện động cực đại:
+$$E_{0} = E\sqrt{2} = 1,36.10^{- 3} \cdot \sqrt{2} \approx 1,92.10^{- 3}\ V$$
+**Bước 2.** Chỉ thành phần nằm ngang $B_{n}$ gây ra suất điện động:
+$$E_{0} = NB_{n}S\omega$$
+**Bước 3.** Độ lớn thành phần nằm ngang:
+$$B_{n} = \frac{E_{0}}{NS\omega} = \frac{1,92.10^{- 3}}{87 \cdot 378.10^{- 4} \cdot 17,9} \approx 32,67.10^{- 6}\ T$$
+**Bước 4.** Độ lớn cảm ứng từ của Trái Đất ($B_{n} = B\, cos\ \beta$):
+$$B = \frac{B_{n}}{cos\ 29,0{^\circ}} = \frac{32,67.10^{- 6}}{cos\ 29,0{^\circ}} \approx 37,4.10^{- 6}\ T = 37,4\ \mu T$$
+Hình: de/hinh/dudoan2027-de39-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Để đo từ trường Trái Đất, một nhóm học sinh dùng khung dây dẫn phẳng gồm 87 vòng, diện tích mỗi vòng 378 cm², quay đều với tốc độ góc 17,9 rad/s quanh trục thẳng đứng nằm trong mặt phẳng khung. Suất điện động cảm ứng trong khung có giá trị hiệu dụng 1,36 mV. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hợp với phương ngang góc 29,0°.
+Từ thông cực đại qua khung dây (gồm 87 vòng) có độ lớn bao nhiêu miliweber (mWb) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,11
+Lời giải: **Tóm tắt:** $N = 87$ vòng; $S = 378$ cm² $= 378.10^{- 4}$ m²; $\omega = 17,9$ rad/s; $E = 1,36$ mV; góc giữa $B$ và phương ngang: $\beta = 29,0{^\circ}$.
+**Phân tích:** Suất điện động cực đại và từ thông cực đại liên hệ bởi $E_{0} = \omega\Phi_{0}$.
+**Bước 1.** Suất điện động cực đại:
+$$E_{0} = E\sqrt{2} = 1,36.10^{- 3} \cdot \sqrt{2} \approx 1,92.10^{- 3}\ V$$
+**Bước 2.** Liên hệ giữa suất điện động cực đại và từ thông cực đại:
+$$E_{0} = \omega\Phi_{0} \Rightarrow \Phi_{0} = \frac{E_{0}}{\omega}$$
+**Bước 3.** Thay số:
+$$\Phi_{0} = \frac{1,92.10^{- 3}}{17,9} \approx 1,07.10^{- 4}\ Wb$$
+**Bước 4.** Đổi ra miliweber:
+$$\Phi_{0} \approx 0,11\ mWb$$
+Hình: de/hinh/dudoan2027-de39-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Iodine 131 được dùng trong điều trị bệnh tuyến giáp. Một liều thuốc chứa 0,69 μg iodine 131. Iodine 131 có chu kì bán rã 8,02 ngày, khối lượng mol 131 g/mol.
+Độ phóng xạ ban đầu của liều thuốc là bao nhiêu gigabecơren (GBq) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,17
+Lời giải: **Tóm tắt:** $m = 0,69$ μg $= 0,69.10^{- 6}$ g; $M = 131$ g/mol; $T = 8,02$ ngày.
+**Phân tích:** Tính số hạt nhân từ khối lượng, sau đó dùng $H = \lambda N$.
+**Bước 1.** Số hạt nhân iodine 131 ban đầu:
+$$N_{0} = \frac{m}{M}N_{A} = \frac{0,69.10^{- 6}}{131} \cdot 6,02.10^{23} \approx 3,17.10^{15}\ hạt$$
+**Bước 2.** Hằng số phóng xạ:
+$$\lambda = \frac{ln\ 2}{T} = \frac{ln\ 2}{8,02 \cdot 86400} \approx 1,00.10^{- 6}\ s⁻¹$$
+**Bước 3.** Độ phóng xạ ban đầu:
+$$H_{0} = \lambda N_{0} = 1,00.10^{- 6} \cdot 3,17.10^{15} \approx 3,17.10^{9}\ Bq = 3,17\ GBq$$
+Hình: de/hinh/dudoan2027-de39-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Iodine 131 được dùng trong điều trị bệnh tuyến giáp. Một liều thuốc chứa 0,69 μg iodine 131. Iodine 131 có chu kì bán rã 8,02 ngày, khối lượng mol 131 g/mol.
+Sau 18 ngày, bao nhiêu phần trăm số hạt nhân iodine 131 ban đầu đã phân rã (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 78,9
+Lời giải: **Tóm tắt:** $T = 8,02$ ngày; $t = 18$ ngày.
+**Phân tích:** Số hạt đã phân rã bằng số hạt ban đầu trừ số hạt còn lại.
+**Bước 1.** Số hạt nhân còn lại:
+$$N = N_{0} \cdot 2^{- t/T}$$
+**Bước 2.** Tỉ lệ số hạt nhân đã phân rã:
+$$\frac{\Delta N}{N_{0}} = 1 - 2^{- t/T}$$
+**Bước 3.** Thay số:
+$$\frac{\Delta N}{N_{0}} = 1 - 2^{- 18/8,02} \approx 0,789 = 78,9\%$$
+Hình: de/hinh/dudoan2027-de39-h6.png

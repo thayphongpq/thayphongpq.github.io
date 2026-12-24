@@ -1,0 +1,280 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 29
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Nhiệt dung riêng của một chất là nhiệt lượng cần để làm
+*A. 1 kg chất đó tăng nhiệt độ thêm 1 K.
+B. 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+C. 1 kg chất đó tăng nhiệt độ từ 0 K lên nhiệt độ phòng.
+D. 1 kg chất đó hoá hơi hoàn toàn ở nhiệt độ sôi.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Nhiệt dung riêng c của một chất là nhiệt lượng cần cung cấp để 1 kg chất đó tăng nhiệt độ thêm 1 K. **Chọn A**
+
+Câu 2. Lõi của máy biến áp được ghép từ nhiều lá thép mỏng cách điện với nhau nhằm
+*A. giảm hao phí do dòng điện Foucault.
+B. tăng điện trở của các cuộn dây.
+C. giảm khối lượng của lõi thép.
+D. làm lõi dễ nóng lên.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Các lá thép mỏng cách điện làm tăng điện trở đối với dòng Foucault, giảm hao phí toả nhiệt trong lõi. **Chọn A**
+
+Câu 3. Nguồn năng lượng của Mặt Trời là do
+A. sự phóng xạ của uranium.
+B. phản ứng cháy của hydrogen với oxygen.
+*C. phản ứng tổng hợp hạt nhân.
+D. phản ứng phân hạch.
+Lời giải: **Kiến thức:** Hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn ở nhiệt độ rất cao, toả năng lượng.
+Trong lõi Mặt Trời, các hạt nhân hydrogen tổng hợp thành helium, toả năng lượng rất lớn. **Chọn C**
+
+Câu 4. Nội năng của một khối khí lí tưởng xác định chỉ phụ thuộc vào
+A. áp suất và thể tích của khối khí khi nhiệt độ không đổi.
+*B. nhiệt độ của khối khí.
+C. áp suất của khối khí.
+D. khoảng cách giữa các phân tử khí.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khí lí tưởng không có thế năng tương tác phân tử nên nội năng chỉ gồm động năng phân tử, phụ thuộc nhiệt độ. **Chọn B**
+
+Câu 5. Phát biểu nào sau đây về sự chuyển thể là đúng?
+A. Sự bay hơi chỉ xảy ra ở nhiệt độ sôi.
+B. Khi sôi, nhiệt độ của chất lỏng tăng dần.
+*C. Sự bay hơi xảy ra ở nhiệt độ bất kì.
+D. Khi nóng chảy, chất rắn toả nhiệt lượng ra môi trường.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Ở mọi nhiệt độ luôn có những phân tử ở mặt thoáng đủ động năng để thoát ra. **Chọn C**
+
+Câu 6. Điện thoại di động liên lạc với trạm phát sóng bằng
+A. tia gamma.
+B. tia alpha.
+C. sóng âm.
+*D. sóng vô tuyến.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Điện thoại di động truyền thông tin bằng sóng điện từ trong dải sóng vô tuyến. **Chọn D**
+
+Câu 7. Phát biểu nào sau đây về mô hình động học phân tử về cấu tạo chất là đúng?
+*A. Giữa các phân tử có cả lực hút và lực đẩy.
+B. Các phân tử đứng yên khi vật đứng yên.
+C. Giữa các phân tử không có khoảng cách.
+D. Giữa các phân tử chỉ có lực hút.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Các chất được cấu tạo từ các phân tử chuyển động không ngừng, giữa các phân tử có lực tương tác gồm lực hút và lực đẩy. **Chọn A**
+
+Câu 8. Số chỉ của ampe kế và vôn kế trong mạch điện xoay chiều là giá trị
+A. cực đại.
+B. trung bình trong một chu kì.
+*C. hiệu dụng.
+D. tức thời.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Các dụng cụ đo điện xoay chiều được chia độ theo giá trị hiệu dụng. **Chọn C**
+
+Câu 9. Từ thông qua một diện tích phẳng S đặt trong từ trường đều lớn nhất khi mặt phẳng diện tích
+*A. vuông góc với các đường sức từ.
+B. nằm ngang trong mọi trường hợp.
+C. hợp với các đường sức từ một góc nhọn.
+D. song song với các đường sức từ.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Φ = BS cosα với α là góc giữa pháp tuyến và cảm ứng từ. Mặt phẳng vuông góc với đường sức từ thì α = 0, Φ cực đại. **Chọn A**
+
+Câu 10. Theo mô hình động học phân tử chất khí, áp suất của khí lên thành bình là do các phân tử khí
+A. hút thành bình về phía mình.
+B. đẩy nhau khi ở xa nhau.
+C. va chạm với nhau.
+*D. va chạm vào thành bình.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Các phân tử khí chuyển động hỗn loạn, va chạm vào thành bình và tác dụng lực lên thành bình, tạo ra áp suất. **Chọn D**
+
+Câu 11. Khi đo nhiệt hoá hơi riêng của nước bằng ấm điện đặt trên cân, số chỉ của cân giảm dần khi nước sôi vì
+A. lực hấp dẫn lên nước nóng giảm.
+B. nước nóng nhẹ hơn nước lạnh.
+C. không khí nóng nâng ấm lên.
+*D. hơi nước thoát ra khỏi ấm.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nước hoá hơi và thoát ra ngoài nên khối lượng nước còn lại trong ấm giảm. **Chọn D**
+
+Câu 12. Khi nói về hiện tượng phóng xạ, phát biểu nào sau đây là đúng?
+A. Hằng số phóng xạ giảm dần theo thời gian.
+*B. Hằng số phóng xạ càng lớn thì chất phóng xạ phân rã càng nhanh.
+C. Phản ứng hoá học làm thay đổi chu kì bán rã.
+D. Mẫu có khối lượng lớn hơn có chu kì bán rã dài hơn.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Liên hệ: $T = \frac{ln\ 2}{\lambda}$.
+$\lambda$ càng lớn thì chu kì bán rã $T$ càng nhỏ, chất phân rã càng nhanh. $\lambda$ là hằng số, không giảm theo thời gian. **Chọn B**
+
+Câu 13. Hai khí lí tưởng khác loại có cùng nhiệt độ và cùng áp suất. Hai khí này có cùng
+A. khối lượng mol.
+B. trung bình của bình phương tốc độ phân tử.
+*C. mật độ phân tử.
+D. khối lượng phân tử.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+$p = \frac{2}{3}\mu\overline{E_{\text{đ}}}$; cùng nhiệt độ nên $\overline{E_{\text{đ}}}$ bằng nhau, cùng p nên mật độ phân tử μ bằng nhau. **Chọn C**
+
+Câu 14. Trong bình kín chứa khí ở trạng thái cân bằng, áp suất khí tác dụng lên các thành bình bằng nhau (bỏ qua trọng lực) vì
+*A. các phân tử chuyển động theo mọi hướng với khả năng như nhau.
+B. các phân tử đứng yên ở khắp nơi trong bình.
+C. các thành bình hút phân tử với lực bằng nhau.
+D. các phân tử có khối lượng bằng không.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Chuyển động hỗn loạn nên không có hướng nào được ưu tiên, trung bình số va chạm lên các thành bình như nhau. **Chọn A**
+
+Câu 15. Áp vào trán người bị sốt một chiếc khăn ấm ẩm thì sau một lúc trán mát đi. Nguyên nhân chính là do nước trong khăn
+A. truyền nhiệt lượng cho trán.
+*B. bay hơi và thu nhiệt lượng từ trán.
+C. ngưng tụ và thu nhiệt lượng từ trán.
+D. có nhiệt độ luôn bằng 0 °C.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Nước trong khăn bay hơi, thu nhiệt lượng từ da nên trán mát đi. **Chọn B**
+
+Câu 16. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+A. Lực từ lớn nhất khi đoạn dây song song với cảm ứng từ.
+*B. Đổi chiều dòng điện thì lực từ đổi chiều.
+C. Lực từ cùng chiều với dòng điện.
+D. Lực từ cùng chiều với cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Theo quy tắc bàn tay trái, đổi chiều dòng điện thì chiều lực từ ngược lại. **Chọn B**
+
+Câu 17. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Vật có khối lượng càng lớn thì nhiệt dung riêng càng lớn.
+B. Các chất khác nhau có nhiệt hoá hơi riêng bằng nhau.
+C. Cùng khối lượng và nhiệt lượng nhận được, chất có nhiệt dung riêng lớn hơn nóng lên nhiều hơn.
+*D. Cùng khối lượng và nhiệt lượng nhận được, chất có nhiệt dung riêng nhỏ hơn nóng lên nhiều hơn.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Từ $Q = mc\Delta T$ suy ra $\Delta T = \frac{Q}{mc}$.
+Cùng $Q$ và $m$: chất có $c$ nhỏ hơn thì $\Delta T$ lớn hơn, tức nóng lên nhiều hơn. **Chọn D**
+
+Câu 18. Để theo dõi hoạt động của một cơ quan trong cơ thể, bác sĩ đưa vào cơ thể đồng vị phóng xạ phát tia gamma. Chọn đồng vị phát tia gamma chủ yếu vì tia gamma
+A. có tốc độ nhỏ nên dễ quan sát.
+B. mang điện nên dễ điều khiển bằng nam châm.
+C. bị giữ lại hoàn toàn trong cơ thể.
+*D. đâm xuyên qua cơ thể và ghi nhận được ở bên ngoài.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Tia gamma có khả năng đâm xuyên mạnh, đi ra khỏi cơ thể và được máy ghi nhận để tạo ảnh. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho chùm tia phóng xạ gồm ba loại tia alpha, beta trừ và gamma đi vào vùng không gian giữa hai bản kim loại phẳng tích điện trái dấu như hình vẽ. Thí nghiệm đặt trong chân không.
+Hình: de/hinh/dudoan2027-de29-h1.png
+a) Trong ba loại tia, tia alpha có khả năng đâm xuyên mạnh nhất. (S)
+b) Tia gamma truyền thẳng, không bị lệch. (Đ)
+c) Tia alpha bị lệch về phía bản âm. (Đ)
+d) Tia beta trừ là các electron ở lớp vỏ nguyên tử bị bứt ra. (S)
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+**a) Sai.** Tia alpha đâm xuyên yếu nhất, một tờ giấy có thể chặn được.
+**b) Đúng.** Tia gamma là sóng điện từ, không mang điện.
+**c) Đúng.** Hạt alpha mang điện dương nên bị bản âm hút.
+**d) Sai.** Electron được tạo ra trong hạt nhân khi một neutron biến thành proton.
+
+Câu 2. Một nhóm học sinh tìm hiểu sự truyền nhiệt giữa hai lượng nước. Nhóm đưa ra giả thuyết: Nhiệt độ cân bằng của hỗn hợp luôn bằng trung bình cộng nhiệt độ ban đầu của hai lượng nước. Để kiểm tra, nhóm trộn nước nóng khối lượng $m_{1}$, nhiệt độ $T_{1}$ với nước lạnh khối lượng $m_{2}$, nhiệt độ $T_{2}$ trong bình cách nhiệt rồi đo nhiệt độ cân bằng $T$; lặp lại với các giá trị $m_{1}$, $m_{2}$ khác nhau, giữ nguyên $T_{1}$ và $T_{2}$.
+Kết quả cho thấy $T$ thay đổi khi tỉ số giữa hai khối lượng thay đổi.
+a) Nếu $m_{1}$ lớn hơn $m_{2}$ thì nhiệt độ cân bằng thấp hơn trung bình cộng của $T_{1}$ và $T_{2}$. (S)
+b) Nếu bỏ qua hao phí thì $m_{1}\left( T_{1} - T \right) = m_{2}\left( T - T_{2} \right)$. (Đ)
+c) Giả thuyết của nhóm học sinh là sai. (Đ)
+d) Nếu một phần nhiệt lượng truyền ra môi trường thì nhiệt độ cân bằng đo được cao hơn giá trị tính theo lí thuyết. (S)
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+**a) Sai.** Nước nóng nhiều hơn nên nhiệt độ cân bằng gần T₁, cao hơn trung bình cộng.
+**b) Đúng.** Nhiệt lượng nước nóng toả ra bằng nhiệt lượng nước lạnh thu vào, hai bên cùng nhiệt dung riêng.
+**c) Đúng.** T thay đổi theo khối lượng trong khi trung bình cộng của T₁ và T₂ không đổi, nên giả thuyết sai.
+**d) Sai.** Nước nóng mất thêm nhiệt lượng cho môi trường nên nhiệt độ cân bằng đo được thấp hơn.
+
+Câu 3. Để kiểm tra dự đoán "Ở áp suất không đổi, thể tích của một khối khí tăng khi nhiệt độ tăng", một nhóm học sinh dùng xilanh có pít-tông nhẹ, dịch chuyển không ma sát, chứa một khối khí và nhúng xilanh vào các cốc nước có nhiệt độ khác nhau như hình vẽ. Ở mỗi nhiệt độ, chờ pít-tông đứng yên rồi đọc thể tích khí.
+Kết quả cho thấy thể tích khí càng lớn khi nhiệt độ nước càng cao.
+Hình: de/hinh/dudoan2027-de29-h2.png
+a) Khi pít-tông đứng yên, áp suất khí ở các lần đo bằng nhau. (Đ)
+b) Thể tích khí tỉ lệ thuận với nhiệt độ Celsius của khí. (S)
+c) Khi nóng lên và dãn nở, khối khí thực hiện công đẩy pít-tông. (Đ)
+d) Khi nhiệt độ tăng, thể tích khí tăng do kích thước các phân tử khí tăng. (S)
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+**a) Đúng.** Pít-tông cân bằng, không ma sát nên áp suất khí do khí quyển và pít-tông quyết định, không đổi.
+**b) Sai.** Thể tích tỉ lệ thuận với nhiệt độ tuyệt đối (kelvin).
+**c) Đúng.** Thể tích tăng nên khí thực hiện công.
+**d) Sai.** Kích thước phân tử không đổi; khoảng cách trung bình giữa các phân tử tăng.
+
+Câu 4. Một thanh kim loại MN đặt vuông góc với hai thanh ray kim loại song song nằm ngang, hai thanh ray được nối với nhau bằng một điện trở. Hệ thống đặt trong từ trường đều có đường sức từ vuông góc với mặt phẳng chứa hai ray như hình vẽ. Kéo thanh MN chuyển động đều trên hai ray, xa dần điện trở.
+Hình: de/hinh/dudoan2027-de29-h3.png
+a) Lực từ tác dụng lên thanh MN ngược chiều chuyển động của thanh. (Đ)
+b) Nếu kéo thanh theo chiều ngược lại thì dòng điện cảm ứng đổi chiều. (Đ)
+c) Nếu kéo thanh nhanh hơn thì cường độ dòng điện cảm ứng giảm. (S)
+d) Từ trường của dòng điện cảm ứng luôn cùng chiều với từ trường ban đầu. (S)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Đúng.** Theo định luật Lenz, lực từ chống lại chuyển động gây ra nó.
+**b) Đúng.** Từ thông giảm thay vì tăng nên dòng điện cảm ứng đổi chiều.
+**c) Sai.** Tốc độ biến thiên từ thông tăng nên dòng điện cảm ứng tăng.
+**d) Sai.** Khi từ thông tăng, từ trường của dòng điện cảm ứng ngược chiều với từ trường ban đầu.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Khi chạy bộ, cơ thể một người khối lượng 50,0 kg toả nhiệt với công suất 680 W. Biết 80% nhiệt lượng này được thải ra nhờ sự bay hơi của mồ hôi. Nhiệt hoá hơi riêng của mồ hôi ở nhiệt độ cơ thể là $2,{42.10}^{6}$ J/kg. Nhiệt dung riêng trung bình của cơ thể người là 3500 J/(kg.K).
+Khối lượng mồ hôi bay hơi trong 40 phút là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,54
+Lời giải: **Tóm tắt:** Người: $M = 50,0$ kg; $P = 680$ W; $c = 3500$ J/(kg.K); $80\%$ nhiệt lượng thải nhờ mồ hôi; $L = 2,42.10^{6}$ J/kg; $t = 40$ phút.
+**Phân tích:** Nhiệt lượng thải ra nhờ mồ hôi bằng nhiệt lượng làm hoá hơi mồ hôi.
+**Bước 1.** Nhiệt lượng cơ thể toả ra trong 40 phút:
+$$Q = Pt = 680 \cdot 40 \cdot 60 = 1,632.10^{6}\ J$$
+**Bước 2.** Phần nhiệt lượng thải ra nhờ mồ hôi bay hơi:
+$$Q\prime = 0,80Q = 0,80 \cdot 1,632.10^{6} \approx 1,306.10^{6}\ J$$
+**Bước 3.** Từ $Q\prime = mL$ suy ra khối lượng mồ hôi bay hơi:
+$$m = \frac{Q\prime}{L} = \frac{1,306.10^{6}}{2,42.10^{6}} \approx 0,54\ kg$$
+Hình: de/hinh/dudoan2027-de29-h4.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Khi chạy bộ, cơ thể một người khối lượng 50,0 kg toả nhiệt với công suất 680 W. Biết 80% nhiệt lượng này được thải ra nhờ sự bay hơi của mồ hôi. Nhiệt hoá hơi riêng của mồ hôi ở nhiệt độ cơ thể là $2,{42.10}^{6}$ J/kg. Nhiệt dung riêng trung bình của cơ thể người là 3500 J/(kg.K).
+Giả sử toàn bộ nhiệt lượng do cơ thể toả ra trong 10,0 phút không được thải ra ngoài mà làm nóng cơ thể. Nhiệt độ cơ thể tăng thêm bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,33
+Lời giải: **Tóm tắt:** Người: $M = 50,0$ kg; $P = 680$ W; $c = 3500$ J/(kg.K); $80\%$ nhiệt lượng thải nhờ mồ hôi; $L = 2,42.10^{6}$ J/kg; $t = 10,0$ phút $= 600$ s.
+**Phân tích:** Toàn bộ nhiệt lượng giữ lại làm nóng cơ thể.
+**Bước 1.** Nhiệt lượng cơ thể toả ra trong 10,0 phút:
+$$Q = Pt = 680 \cdot 600 = 4,080.10^{5}\ J$$
+**Bước 2.** Nhiệt lượng này làm nóng cơ thể:
+$$Q = Mc\Delta t$$
+**Bước 3.** Độ tăng nhiệt độ của cơ thể:
+$$\Delta t = \frac{Q}{Mc} = \frac{4,080.10^{5}}{50,0 \cdot 3500} \approx 2,33\ {^\circ}C$$
+Hình: de/hinh/dudoan2027-de29-h5.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một bình kín chứa khí neon (khối lượng mol 20,2 g/mol) ở nhiệt độ 56,0 °C. Coi neon là khí lí tưởng. Hằng số Boltzmann $k = 1,{38.10}^{- 23}$ J/K.
+Động năng tịnh tiến trung bình của một phân tử khí là $x{.10}^{- 21}$ J. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 6,81
+Lời giải: **Tóm tắt:** $t = 56,0$ °C; $k = 1,38.10^{- 23}$ J/K.
+**Phân tích:** Động năng tịnh tiến trung bình chỉ phụ thuộc nhiệt độ tuyệt đối, không phụ thuộc loại khí.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 56,0 + 273 = 329\ K$$
+**Bước 2.** Công thức động năng tịnh tiến trung bình của phân tử:
+$$\overline{E_{đ}} = \frac{3}{2}kT$$
+**Bước 3.** Thay số:
+$$\overline{E_{đ}} = \frac{3}{2} \cdot 1,38.10^{- 23} \cdot 329 \approx 6,81.10^{- 21}\ J$$
+Hình: de/hinh/dudoan2027-de29-h6.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một bình kín chứa khí neon (khối lượng mol 20,2 g/mol) ở nhiệt độ 56,0 °C. Coi neon là khí lí tưởng. Hằng số Boltzmann $k = 1,{38.10}^{- 23}$ J/K.
+Khi nhiệt độ của khí tăng đến 270,0 °C, căn bậc hai của trung bình bình phương tốc độ phân tử là $y{.10}^{2}$ m/s. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 8,19
+Lời giải: **Tóm tắt:** $M = 20,2$ g/mol $= 20,2.10^{- 3}$ kg/mol; $t_{2} = 270,0$ °C.
+**Phân tích:** Liên hệ giữa động năng trung bình và nhiệt độ, kết hợp $k = R/N_{A}$ và $M = mN_{A}$.
+**Bước 1.** Nhiệt độ tuyệt đối lúc sau:
+$$T_{2} = 270,0 + 273 = 543\ K$$
+**Bước 2.** Từ biểu thức động năng tịnh tiến trung bình:
+$$\frac{1}{2}m\overline{v^{2}} = \frac{3}{2}kT \Rightarrow \overline{v^{2}} = \frac{3kT}{m} = \frac{3RT}{M}$$
+**Bước 3.** Căn bậc hai của trung bình bình phương tốc độ:
+$$\sqrt{\overline{v^{2}}} = \sqrt{\frac{3 \cdot 8,31 \cdot 543}{20,2.10^{- 3}}} \approx 8,19.10^{2}\ m/s$$
+Hình: de/hinh/dudoan2027-de29-h7.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Iodine 131 được dùng trong điều trị bệnh tuyến giáp. Một liều thuốc chứa 0,81 μg iodine 131. Iodine 131 có chu kì bán rã 8,02 ngày, khối lượng mol 131 g/mol.
+Độ phóng xạ ban đầu của liều thuốc là bao nhiêu gigabecơren (GBq) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,72
+Lời giải: **Tóm tắt:** $m = 0,81$ μg $= 0,81.10^{- 6}$ g; $M = 131$ g/mol; $T = 8,02$ ngày.
+**Phân tích:** Tính số hạt nhân từ khối lượng, sau đó dùng $H = \lambda N$.
+**Bước 1.** Số hạt nhân iodine 131 ban đầu:
+$$N_{0} = \frac{m}{M}N_{A} = \frac{0,81.10^{- 6}}{131} \cdot 6,02.10^{23} \approx 3,72.10^{15}\ hạt$$
+**Bước 2.** Hằng số phóng xạ:
+$$\lambda = \frac{ln\ 2}{T} = \frac{ln\ 2}{8,02 \cdot 86400} \approx 1,00.10^{- 6}\ s⁻¹$$
+**Bước 3.** Độ phóng xạ ban đầu:
+$$H_{0} = \lambda N_{0} = 1,00.10^{- 6} \cdot 3,72.10^{15} \approx 3,72.10^{9}\ Bq = 3,72\ GBq$$
+Hình: de/hinh/dudoan2027-de29-h8.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Iodine 131 được dùng trong điều trị bệnh tuyến giáp. Một liều thuốc chứa 0,81 μg iodine 131. Iodine 131 có chu kì bán rã 8,02 ngày, khối lượng mol 131 g/mol.
+Sau 6 ngày, bao nhiêu phần trăm số hạt nhân iodine 131 ban đầu đã phân rã (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 40,5
+Lời giải: **Tóm tắt:** $T = 8,02$ ngày; $t = 6$ ngày.
+**Phân tích:** Số hạt đã phân rã bằng số hạt ban đầu trừ số hạt còn lại.
+**Bước 1.** Số hạt nhân còn lại:
+$$N = N_{0} \cdot 2^{- t/T}$$
+**Bước 2.** Tỉ lệ số hạt nhân đã phân rã:
+$$\frac{\Delta N}{N_{0}} = 1 - 2^{- t/T}$$
+**Bước 3.** Thay số:
+$$\frac{\Delta N}{N_{0}} = 1 - 2^{- 6/8,02} \approx 0,405 = 40,5\%$$
+Hình: de/hinh/dudoan2027-de29-h9.png

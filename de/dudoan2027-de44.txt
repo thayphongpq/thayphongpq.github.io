@@ -1,0 +1,286 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 44
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Sóng điện từ là
+A. từ trường của nam châm đứng yên.
+B. điện trường tĩnh lan truyền trong không gian.
+*C. điện từ trường lan truyền trong không gian.
+D. dao động cơ lan truyền trong môi trường đàn hồi.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Sóng điện từ là quá trình lan truyền điện từ trường trong không gian, truyền được cả trong chân không. **Chọn C**
+
+Câu 2. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Khoảng cách trung bình giữa các phân tử ở thể rắn lớn hơn ở thể khí.
+*B. Các phân tử cấu tạo nên vật chuyển động không ngừng.
+C. Ở thể lỏng, các phân tử đứng yên tại chỗ.
+D. Lực tương tác giữa các phân tử mạnh nhất khi chất ở thể khí.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Đây là một nội dung của mô hình động học phân tử về cấu tạo chất. **Chọn B**
+
+Câu 3. Điện thoại di động liên lạc với trạm phát sóng bằng
+A. sóng âm.
+*B. sóng vô tuyến.
+C. tia gamma.
+D. sóng siêu âm.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Điện thoại di động truyền thông tin bằng sóng điện từ trong dải sóng vô tuyến. **Chọn B**
+
+Câu 4. Số chỉ của ampe kế và vôn kế trong mạch điện xoay chiều là giá trị
+A. trung bình trong một chu kì.
+B. cực đại.
+*C. hiệu dụng.
+D. cực tiểu.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Các dụng cụ đo điện xoay chiều được chia độ theo giá trị hiệu dụng. **Chọn C**
+
+Câu 5. Phát biểu nào sau đây về sự chuyển thể là đúng?
+*A. Khi sôi, chất lỏng vẫn nhận nhiệt lượng dù nhiệt độ không đổi.
+B. Khi nóng chảy, nội năng của chất không đổi vì nhiệt độ không đổi.
+C. Khi hoá hơi, khoảng cách trung bình giữa các phân tử giảm.
+D. Sự bay hơi chỉ xảy ra ở nhiệt độ sôi.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Khi sôi, nhiệt độ không đổi nên động năng trung bình của phân tử không đổi.
+Nhiệt lượng nhận vào dùng để phá vỡ liên kết phân tử, chuyển chất từ thể lỏng sang thể khí. **Chọn A**
+
+Câu 6. Hằng số Boltzmann k được xác định bởi hệ thức
+A. $k = \frac{N_{A}}{R}$.
+B. $k = \frac{R}{T}$.
+*C. $k = \frac{R}{N_{A}}$.
+D. $k = \frac{3}{2}RT$.
+Lời giải: **Kiến thức:** 1 mol chất bất kì chứa $N_{A} = 6,02.10^{23}$ phân tử; hằng số Boltzmann $k = R/N_{A}$.
+Hằng số Boltzmann bằng tỉ số giữa hằng số khí lí tưởng R và số Avogadro. **Chọn C**
+
+Câu 7. Phát biểu nào sau đây về phản ứng phân hạch và phản ứng tổng hợp hạt nhân là đúng?
+*A. Trong phân hạch uranium 235, các neutron được giải phóng có thể gây phân hạch tiếp theo.
+B. Phân hạch là sự kết hợp hai hạt nhân nhẹ.
+C. Phản ứng tổng hợp hạt nhân xảy ra dễ dàng ở nhiệt độ phòng.
+D. Phản ứng tổng hợp hạt nhân là phản ứng thu năng lượng.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Mỗi phân hạch uranium 235 giải phóng 2 đến 3 neutron.
+Các neutron này bị hạt nhân uranium 235 khác hấp thụ, gây phân hạch tiếp theo: đó là phản ứng dây chuyền. **Chọn A**
+
+Câu 8. Phát biểu nào sau đây về năng lượng liên kết và độ hụt khối của hạt nhân là đúng?
+*A. Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững.
+B. Hạt nhân có năng lượng liên kết càng lớn thì càng bền vững.
+C. Hạt nhân có số khối càng lớn thì càng bền vững.
+D. Tách hạt nhân thành các nucleon riêng lẻ thì toả năng lượng.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Năng lượng liên kết riêng là năng lượng liên kết tính cho một nucleon, đặc trưng cho độ bền vững. **Chọn A**
+
+Câu 9. Trường hợp nào sau đây nội năng của vật tăng chủ yếu do nhận công?
+A. Thìa nóng lên khi để trong bát canh nóng.
+B. Vải nóng lên khi bàn là nóng đặt lên trên.
+C. Nước nóng lên khi được phơi dưới nắng.
+*D. Lưỡi khoan nóng lên khi đang khoan tường.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khi cọ xát hoặc nén khí, vật nhận công nên nội năng tăng. Các trường hợp còn lại vật nóng lên do nhận nhiệt lượng. **Chọn D**
+
+Câu 10. Khi nói về hiện tượng phóng xạ, phát biểu nào sau đây là đúng?
+A. Hằng số phóng xạ giảm dần theo thời gian.
+*B. Phóng xạ là phản ứng hạt nhân toả năng lượng.
+C. Làm lạnh mẫu có thể làm hiện tượng phóng xạ ngừng lại.
+D. Mẫu có khối lượng lớn hơn có chu kì bán rã dài hơn.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Hạt nhân kém bền tự phân rã thành hạt nhân bền hơn và toả năng lượng. **Chọn B**
+
+Câu 11. Người ra nhiều mồ hôi khi vận động mạnh. Mồ hôi giúp cơ thể hạ nhiệt vì khi bay hơi, mồ hôi
+A. có nhiệt độ bằng 0 °C.
+B. ngăn cơ thể nhận nhiệt lượng từ mặt trời.
+*C. nhận nhiệt lượng từ cơ thể.
+D. làm giảm nhiệt dung riêng của da.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi là quá trình thu nhiệt lượng.
+Mồ hôi bay hơi thu nhiệt lượng $Q = Lm$ từ da nên cơ thể mát đi. **Chọn C**
+
+Câu 12. Bị bỏng do hơi nước ở 100 °C thường nặng hơn bị bỏng do cùng khối lượng nước lỏng ở 100 °C vì hơi nước
+A. thu nhiệt lượng khi ngưng tụ trên da.
+B. có nhiệt độ cao hơn nước lỏng.
+C. có khối lượng riêng lớn hơn nước lỏng.
+*D. toả thêm nhiệt lượng khi ngưng tụ trên da.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Hơi nước ngưng tụ thành nước toả nhiệt lượng Q = Lm rất lớn, sau đó nước nóng tiếp tục truyền nhiệt cho da. **Chọn D**
+
+Câu 13. Một khối khí lí tưởng được làm lạnh sao cho áp suất giảm còn thể tích không đổi. Đại lượng nào sau đây của khối khí không đổi?
+A. Tốc độ trung bình của phân tử.
+B. Số va chạm mỗi giây lên thành bình.
+C. Động năng trung bình của phân tử.
+*D. Mật độ phân tử.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Thể tích và số phân tử không đổi nên mật độ phân tử không đổi; nhiệt độ giảm nên các đại lượng còn lại giảm. **Chọn D**
+
+Câu 14. Khung dây dẫn kín phẳng tịnh tiến đều trong một từ trường đều rộng, luôn nằm hoàn toàn trong từ trường. Phát biểu nào sau đây là đúng?
+A. Trong khung có dòng điện cảm ứng vì từ thông khác không.
+*B. Trong khung không có dòng điện cảm ứng vì từ thông không đổi.
+C. Trong khung có dòng điện cảm ứng vì khung chuyển động.
+D. Dòng điện cảm ứng trong khung đổi chiều liên tục.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Từ trường đều, diện tích và hướng khung không đổi nên từ thông không đổi, không có dòng điện cảm ứng. **Chọn B**
+
+Câu 15. Lốp xe ô tô được bơm căng vào buổi sáng, đến trưa nắng thì áp suất khí trong lốp tăng (coi thể tích lốp không đổi, không rò khí). Nguyên nhân là do
+*A. các phân tử khí va chạm vào thành lốp mạnh hơn và nhiều lần hơn.
+B. khối lượng khí trong lốp tăng.
+C. mật độ phân tử khí trong lốp tăng.
+D. khoảng cách trung bình giữa các phân tử khí tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ tăng làm tốc độ trung bình của phân tử tăng. Số phân tử, mật độ và khoảng cách trung bình không đổi. **Chọn A**
+
+Câu 16. Hai khối khí lí tưởng có cùng số mol và cùng nhiệt độ. Khối khí 1 có áp suất lớn hơn khối khí 2. Phát biểu nào sau đây là đúng?
+A. Thể tích của khối khí 1 lớn hơn của khối khí 2.
+*B. Thể tích của khối khí 1 nhỏ hơn của khối khí 2.
+C. Số phân tử của khối khí 1 nhiều hơn của khối khí 2.
+D. Thể tích của hai khối khí bằng nhau.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Từ pV = nRT với cùng n: cùng T thì p tỉ lệ nghịch với V; cùng V thì p tỉ lệ thuận với T. **Chọn B**
+
+Câu 17. Hai nam châm giống nhau được thả rơi qua hai ống thẳng đứng cùng kích thước: ống (1) bằng đồng, ống (2) bằng nhựa. Nam châm rơi trong ống đồng chậm hơn vì trong ống đồng xuất hiện
+A. lực hút tĩnh điện giữ nam châm lại.
+B. lực đẩy của không khí lớn hơn.
+C. dòng điện một chiều do nam châm nhiễm điện.
+*D. dòng điện cảm ứng cản trở chuyển động của nam châm.
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+Nam châm rơi làm từ thông qua ống đồng biến thiên, sinh dòng điện cảm ứng chống lại chuyển động của nam châm (định luật Lenz). **Chọn D**
+
+Câu 18. Một khối khí lí tưởng xác định nhận những nhiệt lượng khác nhau trong hai quá trình: quá trình (1) có áp suất không đổi, quá trình (2) có thể tích không đổi. Độ tăng nhiệt độ ở hai quá trình bằng nhau. So với quá trình (2), ở quá trình (1)
+*A. khối khí nhận nhiệt lượng lớn hơn.
+B. khối khí nhận nhiệt lượng nhỏ hơn.
+C. độ tăng nội năng của khối khí lớn hơn.
+D. động năng trung bình của phân tử tăng nhiều hơn.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Độ tăng nhiệt độ như nhau nên ΔU như nhau. Ở quá trình đẳng áp, khí dãn nở và thực hiện công nên cần nhận nhiệt lượng lớn hơn. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh tìm hiểu sự truyền nhiệt giữa hai lượng nước. Nhóm đưa ra giả thuyết: Nhiệt độ cân bằng của hỗn hợp luôn bằng trung bình cộng nhiệt độ ban đầu của hai lượng nước. Để kiểm tra, nhóm trộn nước nóng khối lượng $m_{1}$, nhiệt độ $T_{1}$ với nước lạnh khối lượng $m_{2}$, nhiệt độ $T_{2}$ trong bình cách nhiệt rồi đo nhiệt độ cân bằng $T$; lặp lại với các giá trị $m_{1}$, $m_{2}$ khác nhau, giữ nguyên $T_{1}$ và $T_{2}$.
+Kết quả cho thấy $T$ thay đổi khi tỉ số giữa hai khối lượng thay đổi.
+a) Nếu $m_{1}$ lớn hơn $m_{2}$ thì nhiệt độ cân bằng thấp hơn trung bình cộng của $T_{1}$ và $T_{2}$. (S)
+b) Khi cân bằng nhiệt, hai lượng nước ban đầu có nội năng bằng nhau. (S)
+c) Trong quá trình trao đổi nhiệt, nội năng của lượng nước nóng giảm. (Đ)
+d) Giả thuyết của nhóm học sinh là sai. (Đ)
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+**a) Sai.** Nước nóng nhiều hơn nên nhiệt độ cân bằng gần T₁, cao hơn trung bình cộng.
+**b) Sai.** Cân bằng nhiệt là cùng nhiệt độ; nội năng còn phụ thuộc khối lượng.
+**c) Đúng.** Nước nóng toả nhiệt lượng nên nội năng giảm.
+**d) Đúng.** T thay đổi theo khối lượng trong khi trung bình cộng của T₁ và T₂ không đổi, nên giả thuyết sai.
+
+Câu 2. Năm 1904, Thomson đề xuất mô hình nguyên tử là khối cầu mang điện dương phân bố đều, các electron nằm rải rác bên trong. Năm 1909, nhóm của Rutherford bắn chùm hạt alpha vào lá vàng rất mỏng như hình vẽ và thấy: hầu hết hạt alpha đi thẳng, một số ít bị lệch, một số rất ít bị bật ngược trở lại.
+Hình: de/hinh/dudoan2027-de44-h1.png
+a) Các hạt alpha bị bật ngược lại do va chạm với electron. (S)
+b) Thí nghiệm chứng tỏ hạt nhân được cấu tạo từ proton và neutron. (S)
+c) Kết quả thí nghiệm không phù hợp với mô hình nguyên tử của Thomson. (Đ)
+d) Điện tích dương và hầu hết khối lượng nguyên tử tập trung ở hạt nhân rất nhỏ. (Đ)
+Lời giải: **Kiến thức:** Hầu hết hạt α đi thẳng, rất ít hạt bật ngược: hạt nhân rất nhỏ, mang điện dương.
+**a) Sai.** Electron có khối lượng rất nhỏ so với hạt alpha; hạt alpha bật lại do lực đẩy của hạt nhân.
+**b) Sai.** Thí nghiệm chỉ chứng tỏ có hạt nhân; neutron được phát hiện sau đó (năm 1932).
+**c) Đúng.** Nếu điện dương phân bố đều thì không có hạt alpha nào bị bật ngược lại.
+**d) Đúng.** Chỉ có như vậy lực đẩy mới đủ mạnh làm một số rất ít hạt alpha bật ngược lại.
+
+Câu 3. Micro điện động có một cuộn dây nhẹ gắn với màng rung, đặt trong từ trường của một nam châm. Khi nói trước micro, màng rung làm cuộn dây dao động và trong cuộn dây xuất hiện dòng điện. Loa điện động có cấu tạo tương tự nhưng hoạt động theo quá trình ngược lại.
+a) Loa điện động hoạt động dựa trên lực từ tác dụng lên cuộn dây có dòng điện. (Đ)
+b) Khi màng rung của micro đứng yên, trong cuộn dây vẫn có dòng điện cảm ứng. (S)
+c) Trong loa, điện năng được tạo ra từ dao động của màng loa. (S)
+d) Micro điện động hoạt động dựa trên hiện tượng cảm ứng điện từ. (Đ)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Đúng.** Dòng điện biến thiên trong cuộn dây chịu lực từ biến thiên, làm màng loa dao động.
+**b) Sai.** Từ thông không biến thiên nên không có dòng điện cảm ứng.
+**c) Sai.** Loa biến đổi điện năng thành cơ năng dao động của màng loa.
+**d) Đúng.** Cuộn dây dao động trong từ trường làm từ thông qua nó biến thiên, sinh dòng điện cảm ứng.
+
+Câu 4. Để tìm hiểu chuyển động của các phân tử không khí, một học sinh cho một ít khói vào hộp kín trong suốt, chiếu sáng từ bên cạnh rồi quan sát bằng kính hiển vi. Học sinh thấy các chấm sáng nhỏ chuyển động hỗn loạn, không ngừng và đổi hướng liên tục.
+a) Các chấm sáng quan sát được là các hạt khói tán xạ ánh sáng. (Đ)
+b) Hạt khói chuyển động hỗn loạn do bị các phân tử không khí va chạm từ nhiều phía. (Đ)
+c) Học sinh đã quan sát trực tiếp được các phân tử không khí. (S)
+d) Các hạt khói chuyển động được là do chúng mang điện tích cùng dấu. (S)
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+**a) Đúng.** Hạt khói đủ lớn để quan sát được, còn phân tử không khí thì không.
+**b) Đúng.** Các va chạm không cân bằng làm hạt khói đổi hướng liên tục.
+**c) Sai.** Phân tử không khí quá nhỏ, không nhìn thấy được bằng kính hiển vi quang học.
+**d) Sai.** Nguyên nhân là va chạm với các phân tử không khí, không phải lực điện.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một lò điện công suất 34,0 kW dùng để nấu chảy 88,0 kg nhôm có nhiệt độ ban đầu 25,0 °C. Biết 84% điện năng tiêu thụ được dùng để làm nóng và nóng chảy nhôm. Nhôm có nhiệt độ nóng chảy 660 °C, nhiệt dung riêng 880 J/(kg.K), nhiệt nóng chảy riêng $3,{97.10}^{5}$ J/kg.
+Nhiệt lượng cần để làm nóng khối nhôm đến nhiệt độ nóng chảy là bao nhiêu megajun (MJ) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 49,2
+Lời giải: **Tóm tắt:** $P = 34,0$ kW; hiệu suất $H = 84\%$; $m = 88,0$ kg nhôm ở $25,0$ °C; $t_{nc} = 660$ °C; $c = 880$ J/(kg.K); $\lambda = 3,97.10^{5}$ J/kg.
+**Phân tích:** Chỉ tính giai đoạn nhôm nóng lên, chưa nóng chảy.
+**Bước 1.** Độ tăng nhiệt độ:
+$$\Delta t = 660 - 25,0 = 635,0\ {^\circ}C$$
+**Bước 2.** Làm nóng nhôm đến nhiệt độ nóng chảy:
+$$Q_{1} = mc\Delta t = 88,0 \cdot 880 \cdot (660 - 25,0) \approx 4,917.10^{7}\ J$$
+**Bước 3.** Đổi ra megajun:
+$$Q_{1} \approx 49,2\ MJ$$
+Hình: de/hinh/dudoan2027-de44-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một lò điện công suất 34,0 kW dùng để nấu chảy 88,0 kg nhôm có nhiệt độ ban đầu 25,0 °C. Biết 84% điện năng tiêu thụ được dùng để làm nóng và nóng chảy nhôm. Nhôm có nhiệt độ nóng chảy 660 °C, nhiệt dung riêng 880 J/(kg.K), nhiệt nóng chảy riêng $3,{97.10}^{5}$ J/kg.
+Thời gian để nấu chảy hoàn toàn khối nhôm là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 49,1
+Lời giải: **Tóm tắt:** $P = 34,0$ kW; hiệu suất $H = 84\%$; $m = 88,0$ kg nhôm ở $25,0$ °C; $t_{nc} = 660$ °C; $c = 880$ J/(kg.K); $\lambda = 3,97.10^{5}$ J/kg.
+**Phân tích:** Tổng nhiệt lượng gồm hai phần: làm nóng đến nhiệt độ nóng chảy và làm nóng chảy hoàn toàn.
+**Bước 1.** Làm nóng nhôm đến nhiệt độ nóng chảy:
+$$Q_{1} = mc\Delta t = 88,0 \cdot 880 \cdot (660 - 25,0) \approx 4,917.10^{7}\ J$$
+**Bước 2.** Làm nóng chảy hoàn toàn nhôm:
+$$Q_{2} = \lambda m = 3,97.10^{5} \cdot 88,0 \approx 3,494.10^{7}\ J$$
+**Bước 3.** Tổng nhiệt lượng:
+$$Q = Q_{1} + Q_{2} \approx 8,411.10^{7}\ J$$
+**Bước 4.** Công suất có ích của lò:
+$$P_{i} = HP = 0,84 \cdot 34,0.10^{3} = 28560\ W$$
+**Bước 5.** Thời gian nấu chảy:
+$$\tau = \frac{Q}{HP} = \frac{8,411.10^{7}}{28560} \approx 2945\ s \approx 49,1\ phút$$
+Hình: de/hinh/dudoan2027-de44-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một đoạn dây dẫn thẳng khối lượng 28,0 g, dài 25,0 cm được treo nằm ngang bằng hai sợi dây mềm, nhẹ, dẫn điện trong từ trường đều có cảm ứng từ nằm ngang, vuông góc với đoạn dây, độ lớn 0,200 T. Cho dòng điện chạy qua đoạn dây sao cho lực từ hướng thẳng đứng lên trên. Lấy $g = 9,80$ m/s².
+Để lực căng của các dây treo bằng không, cường độ dòng điện phải là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 5,49
+Lời giải: **Tóm tắt:** $m = 28,0$ g $= 28,0.10^{- 3}$ kg; $\ell = 25,0$ cm $= 0,250$ m; $B = 0,200$ T; $g = 9,80$ m/s²; lực từ hướng lên.
+**Phân tích:** Lực căng bằng không khi lực từ hướng lên vừa cân bằng với trọng lực.
+**Bước 1.** Trọng lượng của đoạn dây:
+$$P = mg = 28,0.10^{- 3} \cdot 9,80 \approx 0,274\ N$$
+**Bước 2.** Lực căng dây bằng không khi lực từ cân bằng với trọng lực:
+$$BI\ell = mg$$
+**Bước 3.** Cường độ dòng điện:
+$$I = \frac{mg}{B\ell} = \frac{28,0.10^{- 3} \cdot 9,80}{0,200 \cdot 0,250} \approx 5,49\ A$$
+Hình: de/hinh/dudoan2027-de44-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một đoạn dây dẫn thẳng khối lượng 28,0 g, dài 25,0 cm được treo nằm ngang bằng hai sợi dây mềm, nhẹ, dẫn điện trong từ trường đều có cảm ứng từ nằm ngang, vuông góc với đoạn dây, độ lớn 0,200 T. Cho dòng điện chạy qua đoạn dây sao cho lực từ hướng thẳng đứng lên trên. Lấy $g = 9,80$ m/s².
+Khi cường độ dòng điện bằng 0,60 lần giá trị ở câu trên, lực căng của mỗi dây treo là bao nhiêu milinewton (mN) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 54,9
+Lời giải: **Tóm tắt:** $m = 28,0$ g $= 28,0.10^{- 3}$ kg; $\ell = 25,0$ cm $= 0,250$ m; $B = 0,200$ T; $g = 9,80$ m/s²; lực từ hướng lên; $I\prime = 0,60I$.
+**Phân tích:** Đoạn dây cân bằng dưới tác dụng của trọng lực, lực từ (hướng lên) và hai lực căng (hướng lên).
+**Bước 1.** Trọng lượng của đoạn dây:
+$$P = mg = 28,0.10^{- 3} \cdot 9,80 \approx 0,274\ N$$
+**Bước 2.** Lực từ tỉ lệ thuận với I; ở câu trước $F = mg$ nên khi $I\prime = 0,60I$:
+$$F\prime = 0,60mg$$
+**Bước 3.** Điều kiện cân bằng của đoạn dây:
+$$2T + F\prime = mg$$
+**Bước 4.** Lực căng của mỗi dây:
+$$T = \frac{(1 - 0,60)mg}{2} = \frac{0,40 \cdot 0,2744}{2} \approx 5,488.10^{- 2}\ N \approx 54,9\ mN$$
+Hình: de/hinh/dudoan2027-de44-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Hạt nhân $_{13}^{27}\text{Al}$ (nhôm 27) có khối lượng 26,9744 amu. Khối lượng của proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Lấy $1\text{ amu} = 931,5$ MeV/c²; $1\text{ MeV} = 1,{60.10}^{- 13}$ J.
+Năng lượng liên kết riêng của hạt nhân $_{13}^{27}\text{Al}$ là bao nhiêu MeV/nucleon (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 8,36
+Lời giải: **Tóm tắt:** Hạt nhân có $Z = 13$ proton, $A - Z = 14$ neutron; $m_{X} = 26,9744$ amu; $m_{p} = 1,0073$ amu; $m_{n} = 1,0087$ amu; 1 amu = 931,5 MeV/c².
+**Phân tích:** Tính độ hụt khối → năng lượng liên kết → chia cho số nucleon.
+**Bước 1.** Độ hụt khối của hạt nhân:
+$$\Delta m = Zm_{p} + (A - Z)m_{n} - m_{X} = 13 \cdot 1,0073 + 14 \cdot 1,0087 - 26,9744 = 0,2423\ amu$$
+**Bước 2.** Năng lượng liên kết của hạt nhân:
+$$W_{lk} = \Delta mc^{2} = 0,2423 \cdot 931,5 \approx 225,70\ MeV$$
+**Bước 3.** Năng lượng liên kết riêng:
+$$W_{lkr} = \frac{W_{lk}}{A} = \frac{225,70}{27} \approx 8,36\ MeV/nucleon$$
+Hình: de/hinh/dudoan2027-de44-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Hạt nhân $_{13}^{27}\text{Al}$ (nhôm 27) có khối lượng 26,9744 amu. Khối lượng của proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Lấy $1\text{ amu} = 931,5$ MeV/c²; $1\text{ MeV} = 1,{60.10}^{- 13}$ J.
+Năng lượng tối thiểu cần cung cấp để tách toàn bộ hạt nhân trong 5,00 g nhôm 27 thành các nucleon riêng lẻ là $x{.10}^{12}$ J. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm). Coi khối lượng mol của nhôm 27 là 27 g/mol.
+Đáp án: 4,03
+Lời giải: **Tóm tắt:** Hạt nhân có $Z = 13$ proton, $A - Z = 14$ neutron; $m_{X} = 26,9744$ amu; $m_{p} = 1,0073$ amu; $m_{n} = 1,0087$ amu; 1 amu = 931,5 MeV/c²; $m = 5,00$ g; $M = 27$ g/mol.
+**Phân tích:** Năng lượng để tách một hạt nhân bằng năng lượng liên kết của nó; nhân với số hạt nhân.
+**Bước 1.** Độ hụt khối của hạt nhân:
+$$\Delta m = Zm_{p} + (A - Z)m_{n} - m_{X} = 13 \cdot 1,0073 + 14 \cdot 1,0087 - 26,9744 = 0,2423\ amu$$
+**Bước 2.** Năng lượng liên kết của hạt nhân:
+$$W_{lk} = \Delta mc^{2} = 0,2423 \cdot 931,5 \approx 225,70\ MeV$$
+**Bước 3.** Số hạt nhân trong 5,00 g:
+$$N = \frac{m}{M}N_{A} = \frac{5,00}{27} \cdot 6,02.10^{23} \approx 1,11.10^{23}\ hạt$$
+**Bước 4.** Năng lượng cần cung cấp:
+$$W = NW_{lk} = 1,11.10^{23} \cdot 225,70 \cdot 1,60.10^{- 13} \approx 4,03.10^{12}\ J$$
+Hình: de/hinh/dudoan2027-de44-h5.png

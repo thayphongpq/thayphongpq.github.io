@@ -1,0 +1,297 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 15
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Phát biểu nào sau đây về nội năng là đúng?
+A. Vật đứng yên thì không có nội năng.
+*B. Hai vật có cùng nhiệt độ có thể có nội năng khác nhau.
+C. Chỉ có truyền nhiệt mới làm thay đổi nội năng của vật.
+D. Nội năng của vật ở 0 °C bằng không.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nội năng còn phụ thuộc số phân tử, bản chất và thể tích của vật. **Chọn B**
+
+Câu 2. Phát biểu nào sau đây về nhiệt lượng là đúng?
+A. Mọi vật luôn có nhiệt lượng vì phân tử luôn chuyển động.
+B. Nhiệt lượng là một dạng năng lượng có sẵn trong vật.
+C. Nhiệt lượng và nhiệt độ là hai tên gọi của cùng một đại lượng.
+*D. Nhiệt lượng là phần năng lượng vật nhận được hay mất đi khi truyền nhiệt.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nhiệt lượng là số đo phần năng lượng trao đổi trong quá trình truyền nhiệt. Vật có nội năng chứ không "chứa" nhiệt lượng. **Chọn D**
+
+Câu 3. Giữa hai lần va chạm liên tiếp, phân tử khí lí tưởng chuyển động
+*A. thẳng đều.
+B. chậm dần rồi dừng lại.
+C. theo đường tròn.
+D. theo đường cong bất kì.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Các phân tử khí lí tưởng không tương tác với nhau khi chưa va chạm nên chuyển động thẳng đều giữa hai lần va chạm. **Chọn A**
+
+Câu 4. Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều có phương
+A. song song với cảm ứng từ.
+*B. vuông góc với cả đoạn dây và cảm ứng từ.
+C. song song với đoạn dây.
+D. luôn thẳng đứng.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Lực từ vuông góc với mặt phẳng chứa đoạn dây và vectơ cảm ứng từ. **Chọn B**
+
+Câu 5. Số chỉ của ampe kế và vôn kế trong mạch điện xoay chiều là giá trị
+*A. hiệu dụng.
+B. cực tiểu.
+C. cực đại.
+D. tức thời.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Các dụng cụ đo điện xoay chiều được chia độ theo giá trị hiệu dụng. **Chọn A**
+
+Câu 6. Theo định luật I của nhiệt động lực học ΔU = A + Q, với quy ước Q > 0 thì vật
+*A. nhận nhiệt lượng.
+B. có nội năng không đổi.
+C. nhận công.
+D. thực hiện công.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Quy ước: Q > 0 khi vật nhận nhiệt lượng, Q \< 0 khi vật truyền nhiệt lượng cho vật khác; A > 0 khi vật nhận công, A \< 0 khi vật thực hiện công. **Chọn A**
+
+Câu 7. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+A. Dòng điện cảm ứng luôn làm giảm từ thông qua mạch.
+B. Suất điện động cảm ứng tỉ lệ thuận với điện trở của mạch.
+*C. Từ thông biến thiên càng nhanh thì suất điện động cảm ứng càng lớn.
+D. Từ thông qua mạch càng lớn thì dòng điện cảm ứng càng lớn.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Theo định luật Faraday, độ lớn suất điện động tỉ lệ với tốc độ biến thiên từ thông. **Chọn C**
+
+Câu 8. Khi truyền tải điện năng đi xa, người ta tăng điện áp ở nơi phát nhằm
+A. tăng cường độ dòng điện trên đường dây.
+B. tăng điện trở của đường dây.
+C. giảm công suất của nhà máy điện.
+*D. giảm hao phí do toả nhiệt trên đường dây.
+Lời giải: **Kiến thức:** Hao phí $\Delta P = I^{2}R$ với $I = P/U$: tăng U n lần thì hao phí giảm $n^{2}$ lần.
+Cùng công suất, điện áp cao hơn thì cường độ dòng điện nhỏ hơn nên hao phí toả nhiệt I²R giảm. **Chọn D**
+
+Câu 9. Áp suất của khối khí lí tưởng lên thành bình càng lớn khi
+A. mật độ phân tử càng nhỏ và nhiệt độ càng cao.
+B. lực hút giữa các phân tử càng mạnh.
+*C. mật độ phân tử và động năng trung bình của phân tử càng lớn.
+D. kích thước của các phân tử càng nhỏ.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Áp suất chất khí: $p = \frac{2}{3}\mu\overline{E_{đ}}$, với $\mu$ là mật độ phân tử.
+$p$ tỉ lệ thuận với $\mu$ và với động năng trung bình $\overline{E_{đ}}$ nên cả hai càng lớn thì áp suất càng lớn. **Chọn C**
+
+Câu 10. Một khối khí lí tưởng xác định được nén đẳng áp. Phát biểu nào sau đây là đúng?
+A. Khối khí thực hiện công lên môi trường.
+B. Nhiệt độ của khối khí không đổi.
+*C. Khối khí toả nhiệt lượng ra môi trường.
+D. Mật độ phân tử của khối khí giảm.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Khí nhận công (A > 0) nhưng nội năng giảm (ΔU \< 0) nên Q = ΔU − A \< 0. **Chọn C**
+
+Câu 11. Lõi của máy biến áp được ghép từ nhiều lá thép mỏng cách điện với nhau nhằm
+A. giảm khối lượng của lõi thép.
+*B. giảm hao phí do dòng điện Foucault.
+C. làm lõi dễ nóng lên.
+D. tăng dòng điện Foucault trong lõi.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Các lá thép mỏng cách điện làm tăng điện trở đối với dòng Foucault, giảm hao phí toả nhiệt trong lõi. **Chọn B**
+
+Câu 12. Nếu trong thí nghiệm kiểm chứng định luật Boyle, khí bị rò ra ngoài khi nén thì tích pV
+A. vẫn không đổi.
+B. bằng không ở lần đo cuối.
+*C. giảm dần theo các lần nén.
+D. tăng dần theo các lần nén.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Phương trình trạng thái: $pV = nRT$.
+Nhiệt độ không đổi, khí rò ra ngoài làm số mol $n$ giảm nên tích $pV$ giảm dần. **Chọn C**
+
+Câu 13. Đổ một cốc rượu vào một cốc nước thì thể tích hỗn hợp nhỏ hơn tổng thể tích ban đầu của hai chất lỏng. Hiện tượng này chứng tỏ
+A. các phân tử có khối lượng.
+B. các phân tử luôn đẩy nhau.
+C. một số phân tử bị mất đi.
+*D. giữa các phân tử có khoảng cách.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Các phân tử rượu xen vào khoảng cách giữa các phân tử nước và ngược lại nên thể tích hỗn hợp giảm. **Chọn D**
+
+Câu 14. Trong thí nghiệm xác định nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở, không cần đo đại lượng nào sau đây?
+A. Khối lượng của nước.
+*B. Áp suất khí quyển.
+C. Thời gian cấp điện.
+D. Độ tăng nhiệt độ của nước.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $c = \frac{Pt}{m\Delta T}$, cần đo công suất, thời gian, khối lượng nước và độ tăng nhiệt độ. **Chọn B**
+
+Câu 15. Khi từ thông qua một vòng dây dẫn kín đang tăng, từ trường của dòng điện cảm ứng
+*A. ngược chiều với từ trường ban đầu.
+B. bằng không.
+C. vuông góc với từ trường ban đầu.
+D. làm từ thông biến thiên nhanh hơn.
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+Từ trường cảm ứng chống lại sự biến thiên của từ thông: từ thông tăng thì ngược chiều, từ thông giảm thì cùng chiều với từ trường ban đầu. **Chọn A**
+
+Câu 16. Khung dây dẫn kín phẳng tịnh tiến đều trong một từ trường đều rộng, luôn nằm hoàn toàn trong từ trường. Phát biểu nào sau đây là đúng?
+A. Trong khung có dòng điện cảm ứng vì khung chuyển động.
+B. Suất điện động cảm ứng trong khung tăng dần.
+C. Trong khung có dòng điện cảm ứng vì từ thông khác không.
+*D. Trong khung không có dòng điện cảm ứng vì từ thông không đổi.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Từ trường đều, diện tích và hướng khung không đổi nên từ thông không đổi, không có dòng điện cảm ứng. **Chọn D**
+
+Câu 17. Nước thường được dùng làm chất làm mát trong động cơ ô tô vì nước có nhiệt dung riêng lớn. Điều này có nghĩa là, so với các chất lỏng khác có cùng khối lượng, nước
+A. không thay đổi nhiệt độ khi nhận nhiệt lượng.
+*B. hấp thụ được nhiều nhiệt lượng hơn khi tăng cùng một độ tăng nhiệt độ.
+C. có khối lượng riêng lớn hơn nên chảy nhanh hơn.
+D. tăng nhiệt độ nhanh hơn khi nhận cùng nhiệt lượng.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ Q = mcΔT, với cùng m và ΔT, chất có c lớn hơn hấp thụ nhiệt lượng lớn hơn. **Chọn B**
+
+Câu 18. Từ cùng một trạng thái, một khối khí lí tưởng dãn nở đến cùng một thể tích theo hai cách: (1) đẳng nhiệt; (2) không trao đổi nhiệt với bên ngoài. So với cách (1), ở cuối cách (2) khối khí có
+A. nhiệt độ thấp hơn và áp suất lớn hơn.
+B. nhiệt độ cao hơn và áp suất lớn hơn.
+C. nội năng lớn hơn và áp suất nhỏ hơn.
+*D. nhiệt độ thấp hơn và áp suất nhỏ hơn.
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+Ở cách (2), Q = 0 và khí thực hiện công nên nhiệt độ giảm. Cùng thể tích cuối, nhiệt độ thấp hơn nên áp suất nhỏ hơn. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh cho rằng: Dòng điện cảm ứng trong cuộn dây chỉ xuất hiện khi nam châm chuyển động, không xuất hiện khi cuộn dây chuyển động. Để kiểm tra, nhóm nối cuộn dây với điện kế nhạy như hình vẽ rồi thực hiện các bước:
+(1) Giữ cuộn dây đứng yên, đưa nam châm lại gần rồi ra xa cuộn dây.
+(2) Giữ nam châm đứng yên, đưa cuộn dây lại gần rồi ra xa nam châm.
+(3) Cho nam châm và cuộn dây cùng chuyển động với cùng vận tốc.
+Kết quả: kim điện kế lệch ở bước (1) và bước (2), không lệch ở bước (3).
+Hình: de/hinh/dudoan2027-de15-h1.png
+a) Ở bước (3), từ thông qua cuộn dây không đổi. (Đ)
+b) Khi đưa nam châm lại gần, dòng điện cảm ứng tạo ra từ trường hút nam châm. (S)
+c) Nếu đưa nam châm lại gần nhanh hơn thì kim điện kế lệch nhiều hơn. (Đ)
+d) Dòng điện cảm ứng còn tồn tại rất lâu sau khi nam châm dừng lại. (S)
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+**a) Đúng.** Nam châm và cuộn dây đứng yên so với nhau nên từ thông không biến thiên.
+**b) Sai.** Theo định luật Lenz, từ trường cảm ứng đẩy nam châm, chống lại sự lại gần.
+**c) Đúng.** Từ thông biến thiên nhanh hơn nên suất điện động cảm ứng lớn hơn.
+**d) Sai.** Khi nam châm dừng, từ thông không biến thiên nên dòng điện cảm ứng mất.
+
+Câu 2. Tủ lạnh và chum đất hai lớp (chum làm lạnh không dùng điện) đều có thể giữ thực phẩm mát. Chum hai lớp gồm một chum nhỏ đặt trong chum lớn, giữa hai chum là lớp cát ẩm. Để chum ở nơi khô ráo, thoáng gió, nước trong cát thấm qua thành chum ngoài và bay hơi.
+a) Trong quá trình bay hơi, các phân tử nước có động năng nhỏ nhất thoát ra trước. (S)
+b) Nơi có gió, chum làm lạnh tốt hơn vì nước bay hơi nhanh hơn. (Đ)
+c) Khi nước trong lớp cát bay hơi hết, tác dụng làm lạnh của chum không còn. (Đ)
+d) Nước trong lớp cát sôi ở nhiệt độ phòng nên hoá hơi. (S)
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+**a) Sai.** Các phân tử có động năng lớn mới thắng được lực liên kết để thoát ra.
+**b) Đúng.** Gió làm tăng tốc độ bay hơi nên nhiệt lượng lấy đi trong mỗi giây lớn hơn.
+**c) Đúng.** Không còn nước bay hơi để thu nhiệt lượng.
+**d) Sai.** Nước chỉ bay hơi ở mặt thoáng, không sôi ở nhiệt độ phòng dưới áp suất khí quyển.
+
+Câu 3. Một nhóm học sinh tìm hiểu sự truyền nhiệt giữa hai lượng nước. Nhóm đưa ra giả thuyết: Nhiệt độ cân bằng của hỗn hợp luôn bằng trung bình cộng nhiệt độ ban đầu của hai lượng nước. Để kiểm tra, nhóm trộn nước nóng khối lượng $m_{1}$, nhiệt độ $T_{1}$ với nước lạnh khối lượng $m_{2}$, nhiệt độ $T_{2}$ trong bình cách nhiệt rồi đo nhiệt độ cân bằng $T$; lặp lại với các giá trị $m_{1}$, $m_{2}$ khác nhau, giữ nguyên $T_{1}$ và $T_{2}$.
+Kết quả cho thấy $T$ thay đổi khi tỉ số giữa hai khối lượng thay đổi.
+a) Nếu $m_{1} = m_{2}$ thì nhiệt độ cân bằng bằng trung bình cộng của $T_{1}$ và $T_{2}$. (Đ)
+b) Khi cân bằng nhiệt, hai lượng nước ban đầu có nội năng bằng nhau. (S)
+c) Giả thuyết của nhóm học sinh là sai. (Đ)
+d) Nếu một phần nhiệt lượng truyền ra môi trường thì nhiệt độ cân bằng đo được cao hơn giá trị tính theo lí thuyết. (S)
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+**a) Đúng.** Thay m₁ = m₂ vào phương trình cân bằng nhiệt được T = (T₁ + T₂)/2.
+**b) Sai.** Cân bằng nhiệt là cùng nhiệt độ; nội năng còn phụ thuộc khối lượng.
+**c) Đúng.** T thay đổi theo khối lượng trong khi trung bình cộng của T₁ và T₂ không đổi, nên giả thuyết sai.
+**d) Sai.** Nước nóng mất thêm nhiệt lượng cho môi trường nên nhiệt độ cân bằng đo được thấp hơn.
+
+Câu 4. Trước chuyến đi, người lái xe kiểm tra áp suất khí trong lốp ô tô khi lốp nguội. Sau khi xe chạy đường dài, lốp nóng lên và cảm biến cho thấy áp suất khí trong lốp tăng. Coi khí trong lốp là khí lí tưởng, thể tích lốp không đổi và lốp không bị rò khí.
+a) Nội năng của khối khí trong lốp tăng. (Đ)
+b) Mật độ phân tử khí trong lốp tăng khi lốp nóng lên. (S)
+c) Khối khí trong lốp thực hiện công lên thành lốp khi nóng lên. (S)
+d) Áp suất tăng do các phân tử khí va chạm vào thành lốp mạnh hơn và nhiều lần hơn. (Đ)
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+**a) Đúng.** Nhiệt độ tăng nên nội năng của khí lí tưởng tăng.
+**b) Sai.** Số phân tử và thể tích không đổi nên mật độ phân tử không đổi.
+**c) Sai.** Thể tích không đổi nên không có công.
+**d) Đúng.** Nhiệt độ tăng làm tốc độ trung bình của phân tử tăng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Để đo nhiệt nóng chảy riêng của nước đá, một nhóm học sinh dùng phễu chứa nước đá đang tan ở 0 °C, trong phễu có dây điện trở. Khi chưa cấp điện, trong 220 s có 4,9 g nước chảy vào cốc. Khi cấp điện cho dây điện trở với công suất 20,5 W, cũng trong 220 s có 18,5 g nước chảy vào cốc. Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai lần là như nhau.
+Nhiệt nóng chảy riêng của nước đá thu được từ thí nghiệm là $x{.10}^{5}$ J/kg. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de15-h2.png
+Đáp án: 3,32
+Lời giải: **Tóm tắt:** Chưa cấp điện: trong $220$ s có $m_{1} = 4,9$ g nước chảy ra; Cấp điện $P = 20,5$ W: trong $220$ s có $m_{2} = 18,5$ g.
+**Phân tích:** Hiệu hai khối lượng cho biết phần nước đá tan do dây điện trở (đã loại phần tan do môi trường).
+**Bước 1.** Khối lượng nước đá tan nhờ nhiệt lượng của dây điện trở:
+$$m = m_{2} - m_{1} = 18,5 - 4,9 = 13,6\ g$$
+**Bước 2.** Nhiệt lượng dây điện trở toả ra trong thời gian đó:
+$$Q = Pt = 20,5 \cdot 220 = 4510\ J$$
+**Bước 3.** Từ $Q = \lambda m$ suy ra nhiệt nóng chảy riêng:
+$$\lambda = \frac{Pt}{m} = \frac{20,5 \cdot 220}{13,6.10^{- 3}} \approx 3,32.10^{5}\ J/kg$$
+Hình: de/hinh/dudoan2027-de15-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Để đo nhiệt nóng chảy riêng của nước đá, một nhóm học sinh dùng phễu chứa nước đá đang tan ở 0 °C, trong phễu có dây điện trở. Khi chưa cấp điện, trong 220 s có 4,9 g nước chảy vào cốc. Khi cấp điện cho dây điện trở với công suất 20,5 W, cũng trong 220 s có 18,5 g nước chảy vào cốc. Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai lần là như nhau.
+Trong lần đo có cấp điện, công suất nhiệt trung bình mà nước đá nhận từ môi trường là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de15-h2.png
+Đáp án: 7,39
+Lời giải: **Tóm tắt:** Chưa cấp điện: trong $220$ s có $m_{1} = 4,9$ g nước chảy ra; Cấp điện $P = 20,5$ W: trong $220$ s có $m_{2} = 18,5$ g.
+**Phân tích:** Trong cùng thời gian, lượng nước đá tan do môi trường luôn là $m_{1}$ (cả khi có hoặc không cấp điện).
+**Bước 1.** Khối lượng nước đá tan nhờ nhiệt lượng của dây điện trở:
+$$m = m_{2} - m_{1} = 18,5 - 4,9 = 13,6\ g$$
+**Bước 2.** Dây điện trở làm tan khối lượng m, môi trường làm tan $m_{1}$ trong cùng thời gian t:
+$$Pt = \lambda(m_{2} - m_{1});\ P_{mt}t = \lambda m_{1}$$
+**Bước 3.** Chia hai phương trình cho nhau:
+$$P_{mt} = P\frac{m_{1}}{m_{2} - m_{1}}$$
+**Bước 4.** Thay số:
+$$P_{mt} = 20,5 \cdot \frac{4,9}{13,6} \approx 7,39\ W$$
+Hình: de/hinh/dudoan2027-de15-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một ống thuỷ tinh tiết diện đều, một đầu kín, chứa một cột không khí được ngăn với bên ngoài bởi cột thuỷ ngân dài 10,5 cm. Khi ống nằm ngang (vị trí 1), cột không khí dài 40,0 cm. Áp suất khí quyển là 75,0 cmHg, nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Khi ống thẳng đứng, miệng ống hướng lên trên (vị trí 2), cột không khí dài bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de15-h4.png
+Đáp án: 35,1
+Lời giải: **Tóm tắt:** Cột thuỷ ngân: $h = 10,5$ cm; cột khí nằm ngang: $\ell_{1} = 40,0$ cm; $p_{0} = 75,0$ cmHg; nhiệt độ không đổi.
+**Phân tích:** Tìm áp suất khí ở mỗi vị trí từ sự cân bằng của cột thuỷ ngân, rồi dùng định luật Boyle.
+**Bước 1.** Vị trí 1 (ống nằm ngang): khí cân bằng với khí quyển.
+$$p_{1} = p_{0} = 75,0\ cmHg$$
+**Bước 2.** Vị trí 2 (miệng hướng lên): khí đỡ thêm cột thuỷ ngân.
+$$p_{2} = p_{0} + h = 75,0 + 10,5 = 85,5\ cmHg$$
+**Bước 3.** Nhiệt độ không đổi, tiết diện ống đều nên:
+$$p_{1}\ell_{1} = p_{2}\ell_{2}$$
+**Bước 4.** Chiều dài cột không khí:
+$$\ell_{2} = \frac{p_{0}\ell_{1}}{p_{2}} = \frac{75,0 \cdot 40,0}{85,5} \approx 35,1\ cm$$
+Hình: de/hinh/dudoan2027-de15-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một ống thuỷ tinh tiết diện đều, một đầu kín, chứa một cột không khí được ngăn với bên ngoài bởi cột thuỷ ngân dài 10,5 cm. Khi ống nằm ngang (vị trí 1), cột không khí dài 40,0 cm. Áp suất khí quyển là 75,0 cmHg, nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Khi ống thẳng đứng, miệng ống hướng xuống dưới (vị trí 3), cột không khí dài bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de15-h4.png
+Đáp án: 46,5
+Lời giải: **Tóm tắt:** Cột thuỷ ngân: $h = 10,5$ cm; cột khí nằm ngang: $\ell_{1} = 40,0$ cm; $p_{0} = 75,0$ cmHg; nhiệt độ không đổi.
+**Phân tích:** Tìm áp suất khí ở mỗi vị trí từ sự cân bằng của cột thuỷ ngân, rồi dùng định luật Boyle.
+**Bước 1.** Vị trí 1 (ống nằm ngang): khí cân bằng với khí quyển.
+$$p_{1} = p_{0} = 75,0\ cmHg$$
+**Bước 2.** Vị trí 3 (miệng hướng xuống): khí quyển đỡ cả cột thuỷ ngân và áp suất khí trong ống.
+$$p_{3} = p_{0} - h = 75,0 - 10,5 = 64,5\ cmHg$$
+**Bước 3.** Nhiệt độ không đổi, tiết diện ống đều nên:
+$$p_{1}\ell_{1} = p_{3}\ell_{3}$$
+**Bước 4.** Chiều dài cột không khí:
+$$\ell_{3} = \frac{p_{0}\ell_{1}}{p_{3}} = \frac{75,0 \cdot 40,0}{64,5} \approx 46,5\ cm$$
+Hình: de/hinh/dudoan2027-de15-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một thanh kim loại khối lượng 64,0 g, dài 29,5 cm đặt nằm ngang trên hai ray dẫn điện song song, vuông góc với hai ray. Hai ray nằm trên mặt phẳng nghiêng góc 20,0° so với phương ngang. Hệ thống đặt trong từ trường đều có cảm ứng từ thẳng đứng, độ lớn 0,220 T. Bỏ qua ma sát. Lấy $g = 9,80$ m/s².
+Để thanh nằm yên, cường độ dòng điện chạy qua thanh phải là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de15-h7.png
+Đáp án: 3,52
+Lời giải: **Tóm tắt:** $m = 64,0$ g $= 64,0.10^{- 3}$ kg; $\ell = 29,5$ cm $= 0,295$ m; $\theta = 20,0{^\circ}$; $B = 0,220$ T (thẳng đứng); $g = 9,80$ m/s².
+**Phân tích:** Phân tích lực: trọng lực, phản lực của ray (vuông góc ray) và lực từ (nằm ngang vì B thẳng đứng). Chiếu lên phương mặt phẳng nghiêng.
+**Bước 1.** $B$ thẳng đứng, thanh nằm ngang nên lực từ $F$ có phương nằm ngang:
+$$F = BI\ell$$
+**Bước 2.** Thanh nằm yên. Chiếu các lực lên phương mặt phẳng nghiêng:
+$$F\, cos\ \theta = mg\, sin\ \theta$$
+**Bước 3.** Suy ra cường độ dòng điện:
+$$I = \frac{mg\, tan\ \theta}{B\ell}$$
+**Bước 4.** Thay số:
+$$I = \frac{64,0.10^{- 3} \cdot 9,80 \cdot \, tan\ 20,0{^\circ}}{0,220 \cdot 0,295} \approx 3,52\ A$$
+Hình: de/hinh/dudoan2027-de15-h8.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một thanh kim loại khối lượng 64,0 g, dài 29,5 cm đặt nằm ngang trên hai ray dẫn điện song song, vuông góc với hai ray. Hai ray nằm trên mặt phẳng nghiêng góc 20,0° so với phương ngang. Hệ thống đặt trong từ trường đều có cảm ứng từ thẳng đứng, độ lớn 0,220 T. Bỏ qua ma sát. Lấy $g = 9,80$ m/s².
+Nếu cường độ dòng điện gấp 1,4 lần giá trị ở câu trên (cùng chiều) thì ngay sau đó thanh có gia tốc bằng bao nhiêu m/s² (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de15-h7.png
+Đáp án: 1,34
+Lời giải: **Tóm tắt:** $m = 64,0$ g $= 64,0.10^{- 3}$ kg; $\ell = 29,5$ cm $= 0,295$ m; $\theta = 20,0{^\circ}$; $B = 0,220$ T (thẳng đứng); $g = 9,80$ m/s²; $I\prime = 1,4I$ (cùng chiều).
+**Phân tích:** Lực từ tăng nên thanh bị đẩy lên dốc; áp dụng định luật II Newton theo phương mặt phẳng nghiêng.
+**Bước 1.** Khi thanh nằm yên (câu trước):
+$$BI\ell\, cos\ \theta = mg\, sin\ \theta$$
+**Bước 2.** Khi dòng điện là $I\prime$, theo phương mặt phẳng nghiêng (chiều dương hướng lên):
+$$ma = BI\prime\ell\, cos\ \theta - mg\, sin\ \theta$$
+**Bước 3.** Vì $I\prime = 1,4I$ nên $BI\prime\ell\, cos\ \theta = 1,4mg\, sin\ \theta$, suy ra:
+$$a = (1,4 - 1)g\, sin\ \theta$$
+**Bước 4.** Thay số:
+$$a = 0,4 \cdot 9,80 \cdot \, sin\ 20,0{^\circ} \approx 1,34\ m/s²$$
+Hình: de/hinh/dudoan2027-de15-h9.png

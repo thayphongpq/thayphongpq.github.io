@@ -1,0 +1,280 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 45
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Nội năng của một vật phụ thuộc vào
+*A. nhiệt độ và thể tích của vật.
+B. nhiệt độ và vận tốc của vật.
+C. vận tốc và độ cao của vật.
+D. nhiệt lượng mà vật đang chứa.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Động năng phân tử phụ thuộc nhiệt độ, thế năng phân tử phụ thuộc khoảng cách giữa các phân tử (thể tích), nên nội năng phụ thuộc nhiệt độ và thể tích. **Chọn A**
+
+Câu 2. Nguồn năng lượng của Mặt Trời là do
+A. sự phóng xạ của uranium.
+B. sự va chạm của các thiên thạch.
+C. phản ứng cháy của hydrogen với oxygen.
+*D. phản ứng tổng hợp hạt nhân.
+Lời giải: **Kiến thức:** Hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn ở nhiệt độ rất cao, toả năng lượng.
+Trong lõi Mặt Trời, các hạt nhân hydrogen tổng hợp thành helium, toả năng lượng rất lớn. **Chọn D**
+
+Câu 3. Đại lượng nào sau đây được bảo toàn trong mọi phản ứng hạt nhân?
+A. Động năng.
+B. Số neutron.
+C. Khối lượng nghỉ.
+*D. Điện tích.
+Lời giải: **Kiến thức:** Bảo toàn số nucleon, điện tích, năng lượng toàn phần, động lượng.
+Phản ứng hạt nhân tuân theo bảo toàn số nucleon, điện tích, năng lượng toàn phần và động lượng; không bảo toàn khối lượng nghỉ. **Chọn D**
+
+Câu 4. Quần áo ướt phơi ở nơi có gió sẽ khô nhanh hơn chủ yếu vì gió
+*A. đưa hơi nước ở gần mặt vải đi nơi khác.
+B. truyền thêm khối lượng cho hơi nước.
+C. làm tăng nhiệt hoá hơi riêng của nước.
+D. làm nước trên vải thăng hoa.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Gió mang hơi nước ở gần mặt thoáng đi, làm giảm số phân tử hơi quay trở lại chất lỏng nên sự bay hơi diễn ra nhanh hơn. **Chọn A**
+
+Câu 5. Phát biểu nào sau đây về nội năng là đúng?
+*A. Nội năng của vật giảm khi vật chỉ toả nhiệt lượng.
+B. Vật đứng yên thì không có nội năng.
+C. Vật có nhiệt độ cao hơn luôn có nội năng lớn hơn vật có nhiệt độ thấp hơn.
+D. Nội năng của vật bằng nhiệt lượng mà vật chứa.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Vật chỉ toả nhiệt lượng: $A = 0$ và $Q < 0$.
+Theo định luật I: $\Delta U = A + Q = Q < 0$ nên nội năng giảm. **Chọn A**
+
+Câu 6. Từ thông qua một diện tích phẳng S đặt trong từ trường đều lớn nhất khi mặt phẳng diện tích
+A. hợp với các đường sức từ một góc nhọn.
+B. song song với các đường sức từ.
+*C. vuông góc với các đường sức từ.
+D. nằm ngang trong mọi trường hợp.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Φ = BS cosα với α là góc giữa pháp tuyến và cảm ứng từ. Mặt phẳng vuông góc với đường sức từ thì α = 0, Φ cực đại. **Chọn C**
+
+Câu 7. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Giá trị tức thời luôn nhỏ hơn giá trị hiệu dụng.
+*B. Giá trị hiệu dụng nhỏ hơn giá trị cực đại.
+C. Công suất toả nhiệt trên điện trở tỉ lệ thuận với cường độ hiệu dụng.
+D. Giá trị hiệu dụng thay đổi liên tục theo thời gian.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Giá trị hiệu dụng: $I = \frac{I_{0}}{\sqrt{2}} \approx 0,707I_{0}$ nên $I < I_{0}$.
+Giá trị tức thời có lúc lớn hơn, có lúc nhỏ hơn giá trị hiệu dụng; tần số không đổi. **Chọn B**
+
+Câu 8. Trong vòng dây dẫn kín xuất hiện dòng điện cảm ứng khi
+A. vòng dây được nối đất.
+*B. từ thông qua vòng dây biến thiên.
+C. vòng dây tịnh tiến trong từ trường đều.
+D. vòng dây đứng yên trong từ trường đều không đổi.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Dòng điện cảm ứng chỉ xuất hiện khi từ thông qua mạch kín biến thiên theo thời gian. **Chọn B**
+
+Câu 9. Khi một khối khí lí tưởng xác định dãn nở đẳng nhiệt thì
+A. nội năng của khối khí giảm.
+B. nhiệt độ của khối khí tăng.
+C. động năng trung bình của các phân tử thay đổi.
+*D. áp suất của khối khí giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên nội năng và động năng trung bình phân tử không đổi; pV không đổi nên p và V biến thiên ngược chiều. **Chọn D**
+
+Câu 10. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, cần dùng nước đá đang tan (ở 0 °C) để
+A. nhiệt nóng chảy riêng của nước đá tăng lên.
+B. nước đá toả nhiệt lượng nhiều hơn.
+*C. nhiệt lượng cung cấp chỉ dùng để làm nóng chảy nước đá.
+D. khối lượng nước đá không đổi trong thí nghiệm.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nếu nước đá ở dưới 0 °C thì một phần nhiệt lượng dùng để tăng nhiệt độ của nước đá, gây sai lệch kết quả. **Chọn C**
+
+Câu 11. Phát biểu nào sau đây về lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều là đúng?
+A. Lực từ nằm trong mặt phẳng chứa đoạn dây và cảm ứng từ.
+*B. Đổi chiều dòng điện thì lực từ đổi chiều.
+C. Lực từ lớn nhất khi đoạn dây song song với cảm ứng từ.
+D. Lực từ cùng chiều với cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Theo quy tắc bàn tay trái, đổi chiều dòng điện thì chiều lực từ ngược lại. **Chọn B**
+
+Câu 12. Người làm việc gần nguồn phóng xạ cần thực hiện nguyên tắc nào sau đây để giảm liều chiếu?
+*A. Giảm thời gian tiếp xúc, tăng khoảng cách và dùng che chắn.
+B. Đặt nam châm gần nguồn để hút hết tia gamma.
+C. Làm lạnh nguồn để nguồn ngừng phóng xạ.
+D. Tăng thời gian tiếp xúc và đứng gần nguồn.
+Lời giải: **Kiến thức:** Giảm thời gian tiếp xúc, tăng khoảng cách và dùng che chắn.
+Ba nguyên tắc an toàn phóng xạ: giữ khoảng cách, giảm thời gian tiếp xúc, che chắn bằng vật liệu thích hợp. **Chọn A**
+
+Câu 13. Bếp từ chỉ làm nóng nồi có đáy làm bằng vật liệu dẫn điện (thường là vật liệu có từ tính) vì ở đáy nồi xuất hiện
+A. ngọn lửa do dòng điện tạo ra.
+B. phản ứng hạt nhân toả nhiệt.
+*C. dòng điện cảm ứng (dòng điện Foucault).
+D. dòng điện một chiều từ lưới điện.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Từ trường biến thiên của cuộn dây dưới mặt bếp tạo ra dòng điện Foucault trong đáy nồi, làm nóng nồi. **Chọn C**
+
+Câu 14. Áp vào trán người bị sốt một chiếc khăn ấm ẩm thì sau một lúc trán mát đi. Nguyên nhân chính là do nước trong khăn
+A. có nhiệt độ luôn bằng 0 °C.
+B. truyền nhiệt lượng cho trán.
+*C. bay hơi và thu nhiệt lượng từ trán.
+D. đông đặc và thu nhiệt lượng từ trán.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Nước trong khăn bay hơi, thu nhiệt lượng từ da nên trán mát đi. **Chọn C**
+
+Câu 15. Một khối khí lí tưởng trong xilanh có pít-tông tự do được nung nóng ở áp suất không đổi. Phát biểu nào sau đây là đúng?
+A. Khối khí không trao đổi công với bên ngoài.
+B. Khối khí nhận nhiệt lượng và nhận công.
+C. Nội năng của khối khí không đổi.
+*D. Khối khí nhận nhiệt lượng và thực hiện công.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Áp suất không đổi: nhiệt độ tăng thì khí dãn nở, thực hiện công; nhiệt độ giảm thì thể tích giảm, khí nhận công. **Chọn D**
+
+Câu 16. Trong không khí ở nhiệt độ phòng có oxygen và hydrogen. Phân tử hydrogen có khối lượng nhỏ hơn phân tử oxygen. Các phân tử hydrogen có
+A. động năng trung bình lớn hơn các phân tử oxygen.
+*B. tốc độ trung bình lớn hơn các phân tử oxygen.
+C. động năng trung bình nhỏ hơn các phân tử oxygen.
+D. tốc độ trung bình nhỏ hơn các phân tử oxygen.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Cùng nhiệt độ nên động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ hơn có tốc độ trung bình lớn hơn. **Chọn B**
+
+Câu 17. Phát biểu nào sau đây về tốc độ của các phân tử trong một khối khí ở nhiệt độ xác định là đúng?
+A. Tốc độ của các phân tử giảm dần theo thời gian.
+B. Các phân tử ở đáy bình luôn đứng yên.
+*C. Các phân tử có tốc độ khác nhau và tốc độ của mỗi phân tử luôn thay đổi do va chạm.
+D. Các phân tử ở gần thành bình luôn có tốc độ lớn hơn.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Ở nhiệt độ xác định chỉ có động năng trung bình là xác định; từng phân tử có tốc độ khác nhau và thay đổi sau mỗi va chạm. **Chọn C**
+
+Câu 18. Hai vật rắn có khối lượng khác nhau, làm từ hai chất khác nhau, nhận nhiệt lượng bằng nhau thì có độ tăng nhiệt độ bằng nhau và không chuyển thể. Vật có khối lượng lớn hơn có
+*A. nhiệt dung riêng nhỏ hơn.
+B. nhiệt độ ban đầu cao hơn.
+C. nhiệt độ ban đầu thấp hơn.
+D. nhiệt dung riêng lớn hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Q = mcΔT như nhau và ΔT như nhau nên tích mc như nhau; m lớn hơn thì c nhỏ hơn. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Thả rơi cùng một nam châm từ cùng độ cao, qua lần lượt hai ống thẳng đứng có cùng kích thước: ống nhựa và ống đồng. Nam châm không chạm thành ống. Kết quả cho thấy thời gian nam châm rơi qua ống đồng lớn hơn nhiều so với ống nhựa. Biết đồng không bị nam châm hút.
+a) Nếu thay nam châm bằng thanh sắt chưa nhiễm từ cùng khối lượng, kết quả ở ống đồng không đổi. (S)
+b) Nam châm rơi chậm trong ống đồng do đồng bị nhiễm từ và hút nam châm. (S)
+c) Khi nam châm rơi trong ống đồng, trong thành ống xuất hiện dòng điện cảm ứng. (Đ)
+d) Từ trường của dòng điện cảm ứng tác dụng lên nam châm lực cản trở chuyển động. (Đ)
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+**a) Sai.** Thanh sắt chưa nhiễm từ không gây từ thông biến thiên nên rơi như trong ống nhựa.
+**b) Sai.** Đồng không bị nam châm hút; lực cản do dòng điện cảm ứng gây ra.
+**c) Đúng.** Từ thông qua các phần của ống đồng biến thiên khi nam châm rơi.
+**d) Đúng.** Theo định luật Lenz, dòng điện cảm ứng chống lại nguyên nhân sinh ra nó.
+
+Câu 2. Một quả bóng thám không bơm khí helium được thả từ mặt đất. Khi bay lên cao, áp suất khí quyển giảm dần, bóng phồng to dần rồi vỡ. Coi khí trong bóng là khí lí tưởng, bóng không bị rò khí và áp suất khí trong bóng luôn xấp xỉ áp suất khí quyển bên ngoài.
+a) Bóng phồng to do áp suất khí quyển bên ngoài giảm. (Đ)
+b) Khi thả bóng, nên bơm bóng chưa thật căng để bóng lên được độ cao lớn hơn. (Đ)
+c) Ở cùng nhiệt độ, các phân tử helium có động năng trung bình nhỏ hơn các phân tử không khí vì nhẹ hơn. (S)
+d) Bóng phồng to do số phân tử khí trong bóng tăng. (S)
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+**a) Đúng.** Áp suất bên ngoài giảm nên khí trong bóng dãn nở.
+**b) Đúng.** Bóng chưa căng còn dãn nở thêm được nhiều trước khi vỡ.
+**c) Sai.** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau.
+**d) Sai.** Bóng kín nên số phân tử không đổi.
+
+Câu 3. Trong lò phản ứng của nhà máy điện hạt nhân, các hạt nhân uranium 235 hấp thụ neutron và phân hạch, toả năng lượng và giải phóng thêm neutron. Năng lượng này làm nóng nước, tạo hơi nước quay tuabin của máy phát điện. Các thanh điều khiển được đưa vào hoặc rút ra khỏi lò để điều chỉnh công suất.
+a) Thanh điều khiển có tác dụng phát ra thêm neutron. (S)
+b) Máy phát điện của nhà máy hoạt động dựa trên hiện tượng cảm ứng điện từ. (Đ)
+c) Đưa các thanh điều khiển vào sâu hơn thì công suất của lò giảm. (Đ)
+d) Phản ứng phân hạch uranium 235 là phản ứng thu năng lượng. (S)
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+**a) Sai.** Thanh điều khiển hấp thụ neutron.
+**b) Đúng.** Tuabin quay rôto của máy phát điện, tạo suất điện động cảm ứng.
+**c) Đúng.** Thanh điều khiển hấp thụ neutron nên số phân hạch trong mỗi giây giảm.
+**d) Sai.** Phân hạch uranium 235 toả năng lượng.
+
+Câu 4. Một nhóm học sinh đo nhiệt nóng chảy riêng của nước đá bằng phễu chứa nước đá đang tan, dây điện trở đặt trong phễu, cốc hứng nước và cân điện tử như hình vẽ. Thí nghiệm gồm hai giai đoạn có thời gian bằng nhau:
+Giai đoạn 1: chưa cấp điện, xác định khối lượng $m_{1}$ của nước chảy vào cốc.
+Giai đoạn 2: cấp điện cho dây điện trở với công suất $P$ trong khoảng thời gian $\Delta t$, xác định khối lượng $m_{2}$ của nước chảy vào cốc.
+Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai giai đoạn là như nhau.
+Hình: de/hinh/dudoan2027-de45-h1.png
+a) Giai đoạn 1 giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả đo. (Đ)
+b) Ở giai đoạn 1, nước đá tan do nhận nhiệt lượng từ môi trường. (Đ)
+c) Trong khi tan, nhiệt độ của nước đá trong phễu tăng dần. (S)
+d) Nhiệt nóng chảy riêng của nước đá được tính bằng $\lambda = \frac{P\Delta t}{m_{2}}$. (S)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Đúng.** Biết m₁ thì trừ được phần nước đá tan do môi trường.
+**b) Đúng.** Chưa cấp điện nên nhiệt lượng làm tan nước đá là từ môi trường xung quanh.
+**c) Sai.** Nước đá đang tan có nhiệt độ không đổi 0 °C.
+**d) Sai.** Phải loại phần nước đá tan do môi trường: λ = PΔt/(m₂ − m₁).
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 136,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 45,0 lít, nhiệt độ của khí là 51,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Số mol khí nitrogen tạo thành là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,14
+Lời giải: **Tóm tắt:** $m = 136,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 45,0$ lít $= 45,0.10^{- 3}$ m³; $t = 51,0$ °C.
+**Phân tích:** Dùng tỉ lệ số mol của phản ứng phân huỷ.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{136,0}{65,0} \approx 2,092\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 2,092 \approx 3,14\ mol$$
+Hình: de/hinh/dudoan2027-de45-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 136,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 45,0 lít, nhiệt độ của khí là 51,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Áp suất khí nitrogen trong túi khi phồng tối đa là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,88
+Lời giải: **Tóm tắt:** $m = 136,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 45,0$ lít $= 45,0.10^{- 3}$ m³; $t = 51,0$ °C.
+**Phân tích:** Có số mol khí, áp dụng phương trình trạng thái cho khí trong túi.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{136,0}{65,0} \approx 2,092\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 2,092 \approx 3,138\ mol$$
+**Bước 3.** Nhiệt độ tuyệt đối của khí:
+$$T = 51,0 + 273 = 324\ K$$
+**Bước 4.** Áp suất khí trong túi:
+$$p = \frac{nRT}{V} = \frac{3,138 \cdot 8,31 \cdot 324}{45,0.10^{- 3}} \approx 1,88.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de45-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Đặt điện áp xoay chiều có giá trị cực đại 326,0 V vào hai đầu một dây đốt nóng có điện trở 95,0 Ω.
+Cường độ hiệu dụng của dòng điện chạy qua dây là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,43
+Lời giải: **Tóm tắt:** $U_{0} = 326,0$ V; $R = 95,0$ Ω.
+**Phân tích:** Chuyển giá trị cực đại sang giá trị hiệu dụng rồi dùng định luật Ohm.
+**Bước 1.** Dây đốt nóng là điện trở thuần nên áp dụng được định luật Ohm cho các giá trị hiệu dụng.
+**Bước 2.** Điện áp hiệu dụng:
+$$U = \frac{U_{0}}{\sqrt{2}} = \frac{326,0}{\sqrt{2}} \approx 230,5\ V$$
+**Bước 3.** Cường độ hiệu dụng của dòng điện:
+$$I = \frac{U}{R} = \frac{230,5}{95,0} \approx 2,43\ A$$
+Hình: de/hinh/dudoan2027-de45-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Đặt điện áp xoay chiều có giá trị cực đại 326,0 V vào hai đầu một dây đốt nóng có điện trở 95,0 Ω.
+Nhiệt lượng toả ra trên dây trong 13 phút là bao nhiêu kilôjun (kJ) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 436
+Lời giải: **Tóm tắt:** $U_{0} = 326,0$ V; $R = 95,0$ Ω; $t = 13$ phút $= 780$ s.
+**Phân tích:** Nhiệt lượng tính theo cường độ hiệu dụng: $Q = I^{2}Rt$.
+**Bước 1.** Điện áp hiệu dụng:
+$$U = \frac{U_{0}}{\sqrt{2}} = \frac{326,0}{\sqrt{2}} \approx 230,5\ V$$
+**Bước 2.** Cường độ hiệu dụng của dòng điện:
+$$I = \frac{U}{R} = \frac{230,5}{95,0} \approx 2,426\ A$$
+**Bước 3.** Nhiệt lượng toả ra trên dây:
+$$Q = I^{2}Rt = \frac{U_{0}^{2}}{2R}t = \frac{326,0^{2}}{2 \cdot 95,0} \cdot 780 \approx 4,363.10^{5}\ J$$
+**Bước 4.** Đổi ra kilôjun:
+$$Q \approx 436\ kJ$$
+Hình: de/hinh/dudoan2027-de45-h3.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Trong một loại đầu báo khói có chứa 195 ng đồng vị americium 241 phát ra hạt alpha làm ion hoá không khí. Americium 241 có chu kì bán rã 432 năm và khối lượng mol 241 g/mol. Lấy một năm có 365 ngày.
+Độ phóng xạ của lượng americium 241 trên là bao nhiêu kilôbecơren (kBq) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 24,8
+Lời giải: **Tóm tắt:** $m = 195$ ng $= 195.10^{- 9}$ g; $M = 241$ g/mol; $T = 432$ năm.
+**Phân tích:** Tính số hạt nhân từ khối lượng, sau đó dùng $H = \lambda N$.
+**Bước 1.** Số hạt nhân americium:
+$$N = \frac{m}{M}N_{A} = \frac{195.10^{- 9}}{241} \cdot 6,02.10^{23} \approx 4,87.10^{14}\ hạt$$
+**Bước 2.** Hằng số phóng xạ:
+$$\lambda = \frac{ln\ 2}{T} = \frac{ln\ 2}{432 \cdot 365 \cdot 86400} \approx 5,09.10^{- 11}\ s⁻¹$$
+**Bước 3.** Độ phóng xạ:
+$$H = \lambda N = 5,09.10^{- 11} \cdot 4,87.10^{14} \approx 2,48.10^{4}\ Bq \approx 24,8\ kBq$$
+Hình: de/hinh/dudoan2027-de45-h4.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Trong một loại đầu báo khói có chứa 195 ng đồng vị americium 241 phát ra hạt alpha làm ion hoá không khí. Americium 241 có chu kì bán rã 432 năm và khối lượng mol 241 g/mol. Lấy một năm có 365 ngày.
+Sau bao nhiêu năm thì độ phóng xạ của americium 241 trong đầu báo khói giảm 13% so với ban đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 86,8
+Lời giải: **Tóm tắt:** $m = 195$ ng $= 195.10^{- 9}$ g; $M = 241$ g/mol; $T = 432$ năm; Độ phóng xạ giảm $13\%$ nên còn $87\%$.
+**Phân tích:** Độ phóng xạ còn lại bằng (100% − phần đã giảm) so với ban đầu.
+**Bước 1.** Độ phóng xạ còn lại so với ban đầu:
+$$\frac{H}{H_{0}} = 1 - 0,13 = 0,87$$
+**Bước 2.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T} \Rightarrow t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 432 \cdot \log_{2}\frac{100}{87} \approx 86,8\ năm$$
+Hình: de/hinh/dudoan2027-de45-h5.png

@@ -1,0 +1,279 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 12
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Máy biến áp có thể biến đổi điện áp của
+A. pin mặt trời nối trực tiếp.
+B. dòng điện một chiều không đổi.
+*C. dòng điện xoay chiều.
+D. acquy nối trực tiếp.
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+Cần từ thông biến thiên trong lõi máy biến áp nên chỉ dùng được với dòng điện biến thiên (xoay chiều). **Chọn C**
+
+Câu 2. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Vật có nhiệt độ càng cao thì chứa nhiệt lượng càng nhiều.
+*B. Vật truyền nhiệt lượng cho vật khác có thể có nội năng nhỏ hơn vật nhận.
+C. Vật có khối lượng lớn hơn luôn truyền nhiệt lượng cho vật có khối lượng nhỏ hơn.
+D. Năng lượng nhiệt tự truyền từ vật có nội năng lớn sang vật có nội năng nhỏ.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Chiều truyền nhiệt không phụ thuộc nội năng lớn hay nhỏ mà phụ thuộc nhiệt độ. **Chọn B**
+
+Câu 3. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+A. Nội năng của khối khí giảm.
+B. Áp suất của khối khí tăng.
+C. Tốc độ trung bình của các phân tử giảm.
+*D. Động năng trung bình của các phân tử không đổi.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên động năng trung bình của phân tử không đổi. **Chọn D**
+
+Câu 4. Quần áo ướt phơi ở nơi có gió sẽ khô nhanh hơn chủ yếu vì gió
+A. truyền thêm khối lượng cho hơi nước.
+B. làm nước trên vải sôi ở nhiệt độ thấp.
+C. làm nước trên vải thăng hoa.
+*D. đưa hơi nước ở gần mặt vải đi nơi khác.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Gió mang hơi nước ở gần mặt thoáng đi, làm giảm số phân tử hơi quay trở lại chất lỏng nên sự bay hơi diễn ra nhanh hơn. **Chọn D**
+
+Câu 5. Khi đo nhiệt hoá hơi riêng của nước bằng ấm điện đặt trên cân, số chỉ của cân giảm dần khi nước sôi vì
+A. khối lượng mỗi phân tử nước giảm.
+*B. hơi nước thoát ra khỏi ấm.
+C. nước nóng nhẹ hơn nước lạnh.
+D. lực hấp dẫn lên nước nóng giảm.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nước hoá hơi và thoát ra ngoài nên khối lượng nước còn lại trong ấm giảm. **Chọn B**
+
+Câu 6. Các đường sức từ của nam châm thẳng ở bên ngoài nam châm có chiều
+A. thay đổi liên tục theo thời gian.
+B. đi vào ở cả hai cực.
+C. đi ra từ cực Nam, đi vào ở cực Bắc.
+*D. đi ra từ cực Bắc, đi vào ở cực Nam.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Quy ước: bên ngoài nam châm, đường sức từ đi ra từ cực Bắc và đi vào cực Nam. **Chọn D**
+
+Câu 7. Dùng tay bịt kín đầu một bơm tiêm có chứa không khí rồi ấn pít-tông từ từ. Khi đó, không khí trong bơm tiêm có
+A. áp suất giảm, thể tích giảm.
+B. áp suất tăng, số phân tử tăng.
+*C. áp suất tăng, thể tích giảm.
+D. áp suất không đổi, thể tích giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Ấn từ từ nên nhiệt độ coi như không đổi. Thể tích giảm thì áp suất tăng theo định luật Boyle. **Chọn C**
+
+Câu 8. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Dòng điện xoay chiều không toả nhiệt trên điện trở.
+B. Công suất toả nhiệt trên điện trở tỉ lệ thuận với cường độ hiệu dụng.
+C. Tần số của dòng điện tăng dần theo thời gian.
+*D. Vôn kế xoay chiều chỉ giá trị hiệu dụng của điện áp.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Điện áp tức thời biến thiên rất nhanh nên kim không thể chỉ kịp.
+Các dụng cụ đo điện xoay chiều được chia độ theo giá trị hiệu dụng. **Chọn D**
+
+Câu 9. Độ lớn lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện trong từ trường đều
+*A. tỉ lệ thuận với cường độ dòng điện.
+B. lớn nhất khi đoạn dây song song với đường sức từ.
+C. không phụ thuộc góc giữa đoạn dây và đường sức từ.
+D. tỉ lệ nghịch với cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Độ lớn lực từ: $F = BI\ell\, sin\ \alpha$.
+Khi $B$, $\ell$, $\alpha$ không đổi thì $F$ tỉ lệ thuận với $I$. **Chọn A**
+
+Câu 10. Sạc không dây cho điện thoại truyền năng lượng từ đế sạc sang điện thoại dựa trên
+A. lực hấp dẫn.
+B. hiện tượng truyền nhiệt.
+*C. hiện tượng cảm ứng điện từ.
+D. hiện tượng nhiễm điện do cọ xát.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Dòng điện xoay chiều trong cuộn dây của đế sạc tạo từ trường biến thiên, sinh dòng điện cảm ứng trong cuộn dây của điện thoại. **Chọn C**
+
+Câu 11. Quả bóng bay bơm khí nhẹ được thả lên cao thì phồng to dần rồi có thể bị vỡ. Nguyên nhân chính là do khi lên cao
+*A. áp suất khí quyển giảm.
+B. nhiệt độ khí quyển tăng nhanh.
+C. trọng lượng của bóng tăng.
+D. áp suất khí quyển tăng.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Áp suất khí quyển bên ngoài giảm nên khí trong bóng dãn nở, thể tích bóng tăng. **Chọn A**
+
+Câu 12. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Lực từ cùng phương với vận tốc của hạt.
+*B. Vận tốc của hạt thay đổi về hướng.
+C. Gia tốc của hạt không đổi.
+D. Tốc độ của hạt giảm dần.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ vuông góc với vận tốc nên không làm thay đổi tốc độ.
+Lực từ đóng vai trò lực hướng tâm, làm hướng của vận tốc thay đổi liên tục. **Chọn B**
+
+Câu 13. Bơm thêm không khí vào lốp xe đạp (coi thể tích và nhiệt độ khí trong lốp không đổi). Áp suất khí trong lốp tăng là do
+A. khối lượng mỗi phân tử tăng.
+*B. mật độ phân tử khí trong lốp tăng.
+C. kích thước các phân tử tăng.
+D. tốc độ trung bình của các phân tử tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Số phân tử tăng trong cùng thể tích nên mật độ phân tử tăng, số va chạm lên thành lốp tăng, áp suất tăng. **Chọn B**
+
+Câu 14. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+*A. Cùng khối lượng và nhiệt lượng nhận được, chất có nhiệt dung riêng nhỏ hơn nóng lên nhiều hơn.
+B. Nhiệt dung riêng và nhiệt nóng chảy riêng có cùng đơn vị.
+C. Nhiệt nóng chảy riêng là nhiệt lượng làm vật tăng nhiệt độ thêm 1 K.
+D. Nhiệt hoá hơi riêng của nước tăng khi khối lượng nước tăng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Từ $Q = mc\Delta T$ suy ra $\Delta T = \frac{Q}{mc}$.
+Cùng $Q$ và $m$: chất có $c$ nhỏ hơn thì $\Delta T$ lớn hơn, tức nóng lên nhiều hơn. **Chọn A**
+
+Câu 15. Áp vào trán người bị sốt một chiếc khăn ấm ẩm thì sau một lúc trán mát đi. Nguyên nhân chính là do nước trong khăn
+A. ngưng tụ và thu nhiệt lượng từ trán.
+B. đông đặc và thu nhiệt lượng từ trán.
+*C. bay hơi và thu nhiệt lượng từ trán.
+D. truyền nhiệt lượng cho trán.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Nước trong khăn bay hơi, thu nhiệt lượng từ da nên trán mát đi. **Chọn C**
+
+Câu 16. Đặt kim nam châm gần một dây dẫn thẳng. Khi cho dòng điện chạy qua dây dẫn, kim nam châm bị lệch. Hiện tượng này chứng tỏ
+A. kim nam châm bị nhiễm điện.
+*B. dòng điện gây ra từ trường xung quanh nó.
+C. dây dẫn trở thành nam châm vĩnh cửu.
+D. từ trường Trái Đất biến mất.
+Lời giải: **Kiến thức:** Đường sức là các đường tròn đồng tâm trong mặt phẳng vuông góc với dây.
+Đây là thí nghiệm Oersted: dòng điện sinh ra từ trường, từ trường tác dụng lực lên kim nam châm. **Chọn B**
+
+Câu 17. Trong bình kín chứa khí ở trạng thái cân bằng, áp suất khí tác dụng lên các thành bình bằng nhau (bỏ qua trọng lực) vì
+*A. các phân tử chuyển động theo mọi hướng với khả năng như nhau.
+B. các phân tử chỉ chuyển động về phía thành bình.
+C. các phân tử đứng yên ở khắp nơi trong bình.
+D. các thành bình hút phân tử với lực bằng nhau.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Chuyển động hỗn loạn nên không có hướng nào được ưu tiên, trung bình số va chạm lên các thành bình như nhau. **Chọn A**
+
+Câu 18. Một khối khí lí tưởng xác định nhận những nhiệt lượng khác nhau trong hai quá trình: quá trình (1) có áp suất không đổi, quá trình (2) có thể tích không đổi. Độ tăng nhiệt độ ở hai quá trình bằng nhau. So với quá trình (2), ở quá trình (1)
+*A. khối khí nhận nhiệt lượng lớn hơn.
+B. độ tăng nội năng của khối khí lớn hơn.
+C. độ tăng nội năng của khối khí nhỏ hơn.
+D. động năng trung bình của phân tử tăng nhiều hơn.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Độ tăng nhiệt độ như nhau nên ΔU như nhau. Ở quá trình đẳng áp, khí dãn nở và thực hiện công nên cần nhận nhiệt lượng lớn hơn. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bình chữa cháy khí carbon dioxide chứa khí nén ở áp suất cao. Khi mở van, khí phun mạnh ra ngoài, dãn nở nhanh và rất lạnh, có thể làm xuất hiện lớp sương trắng quanh miệng vòi. Coi sự dãn nở nhanh của khí là quá trình không trao đổi nhiệt với bên ngoài.
+a) Để bình ở nơi có nhiệt độ rất cao thì an toàn hơn vì áp suất khí giảm. (S)
+b) Lớp sương trắng quanh miệng vòi có các giọt nước do hơi nước trong không khí ngưng tụ. (Đ)
+c) Sau khi dãn nở, khoảng cách trung bình giữa các phân tử khí giảm. (S)
+d) Trong khi phun, mật độ phân tử khí còn lại trong bình giảm. (Đ)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Sai.** Nhiệt độ tăng thì áp suất khí trong bình tăng, có thể gây nổ.
+**b) Đúng.** Không khí quanh vòi bị lạnh đi nên hơi nước ngưng tụ.
+**c) Sai.** Khí dãn nở nên khoảng cách trung bình tăng.
+**d) Đúng.** Số phân tử trong bình giảm, thể tích bình không đổi.
+
+Câu 2. Khi hàn, người thợ dùng mỏ hàn điện làm nóng chảy một đoạn dây thiếc hàn rồi để nguội, thiếc đông đặc lại gắn chặt hai đầu dây đồng. Nhiệt độ của mỏ hàn cao hơn nhiệt độ nóng chảy của thiếc hàn nhưng thấp hơn nhiệt độ nóng chảy của đồng.
+a) Trong khi hàn, dây đồng cũng nóng lên. (Đ)
+b) Khi chạm vào mỏ hàn, dây thiếc hàn nhận nhiệt lượng rồi nóng chảy. (Đ)
+c) Khi đông đặc, thiếc hàn có nội năng tăng vì các phân tử liên kết chặt hơn. (S)
+d) Khi thiếc hàn nóng chảy, các phân tử của nó đứng yên. (S)
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+**a) Đúng.** Dây đồng nhận nhiệt lượng từ mỏ hàn và thiếc nóng nên nhiệt độ tăng.
+**b) Đúng.** Mỏ hàn có nhiệt độ cao hơn nên truyền nhiệt lượng cho thiếc hàn.
+**c) Sai.** Thiếc toả nhiệt lượng nên nội năng giảm.
+**d) Sai.** Các phân tử luôn chuyển động nhiệt không ngừng.
+
+Câu 3. Bếp từ có một cuộn dây đặt dưới mặt kính. Khi bếp hoạt động, dòng điện xoay chiều tần số cao chạy qua cuộn dây. Đặt nồi có đáy bằng thép lên mặt bếp thì đáy nồi nóng lên, còn mặt kính chỉ nóng do tiếp xúc với đáy nồi.
+a) Trong đáy nồi xuất hiện dòng điện cảm ứng làm đáy nồi nóng lên. (Đ)
+b) Nếu cho dòng điện không đổi chạy qua cuộn dây thì bếp không làm nóng được nồi. (Đ)
+c) Mặt kính bếp nóng lên trước rồi truyền nhiệt cho đáy nồi. (S)
+d) Dùng nồi đất nung trên bếp từ thì nồi nóng lên nhanh hơn. (S)
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+**a) Đúng.** Đó là dòng điện Foucault, toả nhiệt trong đáy nồi.
+**b) Đúng.** Từ trường không biến thiên nên không có dòng điện cảm ứng trong đáy nồi.
+**c) Sai.** Đáy nồi nóng lên trực tiếp do dòng điện cảm ứng, sau đó truyền nhiệt cho mặt kính.
+**d) Sai.** Đất nung không dẫn điện nên không có dòng điện cảm ứng.
+
+Câu 4. Thả một miếng đồng nóng vào cốc nước ở nhiệt độ phòng. Sau một thời gian, miếng đồng và nước cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt với cốc và môi trường. Biết nhiệt dung riêng của đồng nhỏ hơn nhiệt dung riêng của nước và khối lượng miếng đồng nhỏ hơn khối lượng nước.
+a) Miếng đồng ngừng truyền nhiệt lượng cho nước khi nội năng của hai vật bằng nhau. (S)
+b) Nội năng của miếng đồng giảm, nội năng của nước tăng. (Đ)
+c) Khi cân bằng nhiệt, miếng đồng và nước chứa nhiệt lượng bằng nhau. (S)
+d) Độ giảm nhiệt độ của miếng đồng bằng độ tăng nhiệt độ của nước. (S)
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+**a) Sai.** Sự truyền nhiệt dừng khi nhiệt độ của hai vật bằng nhau.
+**b) Đúng.** Miếng đồng toả nhiệt lượng, nước thu nhiệt lượng.
+**c) Sai.** Vật không chứa nhiệt lượng; khi cân bằng hai vật có cùng nhiệt độ.
+**d) Sai.** Tích mc của đồng nhỏ hơn của nước nên độ giảm nhiệt độ của đồng lớn hơn.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Khi chạy bộ, cơ thể một người khối lượng 71,0 kg toả nhiệt với công suất 530 W. Biết 80% nhiệt lượng này được thải ra nhờ sự bay hơi của mồ hôi. Nhiệt hoá hơi riêng của mồ hôi ở nhiệt độ cơ thể là $2,{42.10}^{6}$ J/kg. Nhiệt dung riêng trung bình của cơ thể người là 3500 J/(kg.K).
+Khối lượng mồ hôi bay hơi trong 45 phút là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,47
+Lời giải: **Tóm tắt:** Người: $M = 71,0$ kg; $P = 530$ W; $c = 3500$ J/(kg.K); $80\%$ nhiệt lượng thải nhờ mồ hôi; $L = 2,42.10^{6}$ J/kg; $t = 45$ phút.
+**Phân tích:** Nhiệt lượng thải ra nhờ mồ hôi bằng nhiệt lượng làm hoá hơi mồ hôi.
+**Bước 1.** Nhiệt lượng cơ thể toả ra trong 45 phút:
+$$Q = Pt = 530 \cdot 45 \cdot 60 = 1,431.10^{6}\ J$$
+**Bước 2.** Phần nhiệt lượng thải ra nhờ mồ hôi bay hơi:
+$$Q\prime = 0,80Q = 0,80 \cdot 1,431.10^{6} \approx 1,145.10^{6}\ J$$
+**Bước 3.** Từ $Q\prime = mL$ suy ra khối lượng mồ hôi bay hơi:
+$$m = \frac{Q\prime}{L} = \frac{1,145.10^{6}}{2,42.10^{6}} \approx 0,47\ kg$$
+Hình: de/hinh/dudoan2027-de12-h1.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Khi chạy bộ, cơ thể một người khối lượng 71,0 kg toả nhiệt với công suất 530 W. Biết 80% nhiệt lượng này được thải ra nhờ sự bay hơi của mồ hôi. Nhiệt hoá hơi riêng của mồ hôi ở nhiệt độ cơ thể là $2,{42.10}^{6}$ J/kg. Nhiệt dung riêng trung bình của cơ thể người là 3500 J/(kg.K).
+Giả sử toàn bộ nhiệt lượng do cơ thể toả ra trong 10,0 phút không được thải ra ngoài mà làm nóng cơ thể. Nhiệt độ cơ thể tăng thêm bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,28
+Lời giải: **Tóm tắt:** Người: $M = 71,0$ kg; $P = 530$ W; $c = 3500$ J/(kg.K); $80\%$ nhiệt lượng thải nhờ mồ hôi; $L = 2,42.10^{6}$ J/kg; $t = 10,0$ phút $= 600$ s.
+**Phân tích:** Toàn bộ nhiệt lượng giữ lại làm nóng cơ thể.
+**Bước 1.** Nhiệt lượng cơ thể toả ra trong 10,0 phút:
+$$Q = Pt = 530 \cdot 600 = 3,180.10^{5}\ J$$
+**Bước 2.** Nhiệt lượng này làm nóng cơ thể:
+$$Q = Mc\Delta t$$
+**Bước 3.** Độ tăng nhiệt độ của cơ thể:
+$$\Delta t = \frac{Q}{Mc} = \frac{3,180.10^{5}}{71,0 \cdot 3500} \approx 1,28\ {^\circ}C$$
+Hình: de/hinh/dudoan2027-de12-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 18,0 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 66,5 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Áp suất khí trong lốp đã tăng thêm bao nhiêu phần trăm so với giá trị khuyến nghị (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 16,7
+Lời giải: **Tóm tắt:** $t_{1} = 18,0$ °C; $t_{2} = 66,5$ °C; Thể tích lốp không đổi.
+**Phân tích:** Thể tích và lượng khí không đổi: áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 18,0 + 273 = 291\ K;\ T_{2} = 66,5 + 273 = 339,5\ K$$
+**Bước 2.** Quá trình đẳng tích:
+$$\frac{p_{2}}{p_{1}} = \frac{T_{2}}{T_{1}} = \frac{339,5}{291} \approx 1,167$$
+**Bước 3.** Độ tăng tỉ đối của áp suất:
+$$\frac{p_{2} - p_{1}}{p_{1}} = (\frac{T_{2}}{T_{1}} - 1) \cdot 100\% \approx 16,7\%$$
+Hình: de/hinh/dudoan2027-de12-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 18,0 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 66,5 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Để áp suất khí trong lốp trở về giá trị khuyến nghị khi nhiệt độ vẫn là 66,5 °C, phải xả ra bao nhiêu phần trăm khối lượng khí có trong lốp trước khi xả (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 14,3
+Lời giải: **Tóm tắt:** $t_{1} = 18,0$ °C; $t_{2} = 66,5$ °C; Thể tích lốp không đổi.
+**Phân tích:** Ở cùng thể tích và nhiệt độ $T_{2}$, khối lượng khí trong lốp tỉ lệ thuận với áp suất.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 18,0 + 273 = 291\ K;\ T_{2} = 66,5 + 273 = 339,5\ K$$
+**Bước 2.** Khi lốp nóng lên (đẳng tích), áp suất tăng từ $p_{1}$ đến $p_{2}$:
+$$\frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}}$$
+**Bước 3.** Xả khí ở $T_{2}$ để áp suất trở về $p_{1}$. Cùng V và $T_{2}$ nên khối lượng còn lại $m\prime$ thoả mãn:
+$$\frac{m\prime}{m} = \frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}} = \frac{291}{339,5} \approx 0,857$$
+**Bước 4.** Phần trăm khối lượng khí phải xả:
+$$\frac{m - m\prime}{m} = (1 - \frac{T_{1}}{T_{2}}) \cdot 100\% \approx 14,3\%$$
+Hình: de/hinh/dudoan2027-de12-h3.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 1160 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 230 V, cuộn thứ cấp gồm 119 vòng nối với tải tiêu thụ công suất 71,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Điện áp hiệu dụng ở hai đầu cuộn thứ cấp là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de12-h4.png
+Đáp án: 23,6
+Lời giải: **Tóm tắt:** $N_{1} = 1160$ vòng; $U_{1} = 230$ V; $N_{2} = 119$ vòng; $P = 71,0$ W.
+**Phân tích:** Máy biến áp lí tưởng: tỉ số điện áp bằng tỉ số vòng dây.
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 230 \cdot \frac{119}{1160} \approx 23,6\ V$$
+Hình: de/hinh/dudoan2027-de12-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 1160 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 230 V, cuộn thứ cấp gồm 119 vòng nối với tải tiêu thụ công suất 71,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Cường độ hiệu dụng của dòng điện trong cuộn thứ cấp là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de12-h4.png
+Đáp án: 3,01
+Lời giải: **Tóm tắt:** $N_{1} = 1160$ vòng; $U_{1} = 230$ V; $N_{2} = 119$ vòng; $P = 71,0$ W.
+**Phân tích:** Tìm $U_{2}$ rồi dùng $P = U_{2}I_{2}$ (dòng điện và điện áp cùng pha).
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 230 \cdot \frac{119}{1160} \approx 23,59\ V$$
+**Bước 3.** Điện áp và dòng điện cùng pha nên $P = U_{2}I_{2}$, suy ra:
+$$I_{2} = \frac{P}{U_{2}} = \frac{71,0}{23,59} \approx 3,01\ A$$
+Hình: de/hinh/dudoan2027-de12-h5.png

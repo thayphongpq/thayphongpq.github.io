@@ -1,0 +1,284 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 48
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Phát biểu nào sau đây về nội năng là đúng?
+A. Nội năng của vật chỉ gồm động năng của các phân tử trong mọi trường hợp.
+*B. Nội năng của vật thay đổi khi vật chuyển thể.
+C. Nội năng của vật bằng nhiệt lượng mà vật chứa.
+D. Vật đứng yên thì không có nội năng.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Khi chuyển thể, thế năng tương tác giữa các phân tử thay đổi nên nội năng thay đổi. **Chọn B**
+
+Câu 2. Đơn vị của cảm ứng từ trong hệ SI là
+A. ampe (A).
+B. weber (Wb).
+*C. tesla (T).
+D. henry (H).
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Từ $F = BI\ell$ suy ra $B = F/(I\ell)$: $1$ T = $1$ N/(A.m).
+Ampe là đơn vị của cường độ dòng điện, volt là đơn vị của điện áp, henry là đơn vị của độ tự cảm. **Chọn C**
+
+Câu 3. Khi phân tử khí lí tưởng va chạm với thành bình đứng yên, đại lượng nào sau đây của phân tử không đổi?
+*A. Động năng.
+B. Hướng chuyển động.
+C. Vận tốc.
+D. Động lượng.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Va chạm hoàn toàn đàn hồi nên tốc độ và động năng không đổi, nhưng hướng chuyển động thay đổi nên vận tốc và động lượng thay đổi. **Chọn A**
+
+Câu 4. Nội năng của một khối khí lí tưởng xác định chỉ phụ thuộc vào
+A. khoảng cách giữa các phân tử khí.
+B. áp suất của khối khí.
+C. thể tích của khối khí.
+*D. nhiệt độ của khối khí.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khí lí tưởng không có thế năng tương tác phân tử nên nội năng chỉ gồm động năng phân tử, phụ thuộc nhiệt độ. **Chọn D**
+
+Câu 5. Bình đựng nguồn phóng xạ phát tia gamma thường được làm bằng chì vì chì
+A. có nhiệt độ nóng chảy cao nhất.
+*B. hấp thụ tia gamma tốt.
+C. phản xạ hoàn toàn tia gamma.
+D. làm nguồn ngừng phóng xạ.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Chì có khối lượng riêng và số hiệu nguyên tử lớn nên làm suy giảm mạnh tia gamma. **Chọn B**
+
+Câu 6. Các nhà máy điện hạt nhân hiện nay sử dụng năng lượng từ
+*A. phản ứng phân hạch có điều khiển.
+B. phản ứng phân hạch không điều khiển.
+C. phản ứng hoá học của uranium.
+D. phản ứng tổng hợp hạt nhân có điều khiển.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Lò phản ứng của nhà máy điện hạt nhân duy trì phản ứng phân hạch dây chuyền có điều khiển. **Chọn A**
+
+Câu 7. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Giá trị hiệu dụng bằng một nửa giá trị cực đại.
+*B. Dòng điện xoay chiều có tác dụng nhiệt.
+C. Dòng điện xoay chiều không toả nhiệt trên điện trở.
+D. Giá trị tức thời luôn nhỏ hơn giá trị hiệu dụng.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Dòng điện chạy qua điện trở toả nhiệt không phụ thuộc chiều dòng điện. **Chọn B**
+
+Câu 8. Công suất toả nhiệt trung bình của dòng điện xoay chiều trên một điện trở R
+A. không phụ thuộc cường độ dòng điện.
+B. tỉ lệ nghịch với cường độ cực đại.
+*C. tỉ lệ thuận với bình phương cường độ hiệu dụng.
+D. tỉ lệ thuận với cường độ hiệu dụng.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Công suất toả nhiệt trung bình: $P = RI^{2}$ với $I$ là cường độ hiệu dụng.
+R không đổi nên $P$ tỉ lệ thuận với $I^{2}$; đổi chiều dòng điện không làm mất tác dụng nhiệt. **Chọn C**
+
+Câu 9. Đồng vị phóng xạ dùng để đưa vào cơ thể trong chẩn đoán nên có chu kì bán rã
+A. rất dài để tia phóng xạ yếu dần.
+B. rất dài để dùng được nhiều lần.
+C. bằng tuổi của người bệnh.
+*D. ngắn để giảm thời gian cơ thể bị chiếu xạ.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Chu kì bán rã ngắn làm độ phóng xạ trong cơ thể giảm nhanh sau khi chụp, giảm liều chiếu xạ cho người bệnh. **Chọn D**
+
+Câu 10. Trong từ trường đều, các đường sức từ là những đường
+A. tròn đồng tâm.
+B. thẳng song song nhưng không cách đều.
+*C. thẳng song song và cách đều nhau.
+D. cong khép kín bất kì.
+Lời giải: **Kiến thức:** Cảm ứng từ như nhau tại mọi điểm; đường sức thẳng, song song, cách đều.
+Từ trường đều có cảm ứng từ như nhau tại mọi điểm, đường sức từ là các đường thẳng song song, cùng chiều, cách đều. **Chọn C**
+
+Câu 11. Quả bóng bay bơm khí nhẹ được thả lên cao thì phồng to dần rồi có thể bị vỡ. Nguyên nhân chính là do khi lên cao
+*A. áp suất khí quyển giảm.
+B. số phân tử khí trong bóng tăng.
+C. nhiệt độ khí quyển tăng nhanh.
+D. áp suất khí quyển tăng.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Áp suất khí quyển bên ngoài giảm nên khí trong bóng dãn nở, thể tích bóng tăng. **Chọn A**
+
+Câu 12. Theo mô hình động học phân tử chất khí, áp suất của khí lên thành bình là do các phân tử khí
+A. đẩy nhau khi ở xa nhau.
+*B. va chạm vào thành bình.
+C. có trọng lượng đè lên đáy bình.
+D. hút thành bình về phía mình.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Các phân tử khí chuyển động hỗn loạn, va chạm vào thành bình và tác dụng lực lên thành bình, tạo ra áp suất. **Chọn B**
+
+Câu 13. Một khối khí trong xilanh nhận nhiệt lượng nhưng nội năng của nó không đổi. Khi đó khối khí
+A. truyền lại toàn bộ nhiệt lượng cho nguồn nóng.
+B. không trao đổi công với môi trường.
+*C. thực hiện công lên môi trường.
+D. nhận công từ môi trường.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+ΔU = A + Q = 0 và Q > 0 nên A \< 0: khối khí thực hiện công lên môi trường. **Chọn C**
+
+Câu 14. Để đo nhiệt độ của nước trong cốc bằng nhiệt kế, cần chờ một thời gian rồi mới đọc số chỉ để
+A. nhiệt kế nóng hơn nước một chút.
+*B. nhiệt kế và nước cân bằng nhiệt với nhau.
+C. nhiệt độ của nước bằng nhiệt độ phòng.
+D. nước truyền hết nội năng cho nhiệt kế.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Nhiệt kế chỉ đúng nhiệt độ của nước khi hai vật ở trạng thái cân bằng nhiệt, tức có cùng nhiệt độ. **Chọn B**
+
+Câu 15. Vào buổi sáng, mặt ngoài của cốc nước đá để trong phòng xuất hiện các giọt nước nhỏ. Các giọt nước này được tạo thành do
+A. hơi nước trong không khí đông đặc trên mặt cốc lạnh.
+B. nước trong cốc bay hơi rồi bám vào mặt ngoài cốc.
+*C. hơi nước trong không khí ngưng tụ trên mặt cốc lạnh.
+D. nước trong cốc thấm qua thành cốc ra ngoài.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước trong không khí gặp mặt cốc lạnh, chuyển từ thể khí sang thể lỏng: sự ngưng tụ. **Chọn C**
+
+Câu 16. Một viên nước đá rơi từ trên cao xuống sàn cứng thì tan một phần. Trong quá trình va chạm, phần nước đá tan do
+A. viên nước đá chứa sẵn nhiệt lượng.
+B. sàn thực hiện công làm giảm nội năng của nước đá.
+C. viên nước đá truyền nhiệt lượng cho sàn.
+*D. cơ năng của viên nước đá chuyển hoá thành nội năng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khi va chạm, cơ năng của viên nước đá giảm, chuyển hoá thành nội năng, làm một phần nước đá nóng chảy. **Chọn D**
+
+Câu 17. Cho đoạn dây dẫn mang dòng điện đặt vuông góc với đường sức từ. Quay đoạn dây trong mặt phẳng chứa các đường sức từ đến khi song song với đường sức từ thì độ lớn lực từ
+*A. giảm dần đến không.
+B. tăng rồi giảm.
+C. tăng dần đến cực đại.
+D. giảm rồi tăng.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+F = BIl sinα; α thay đổi từ 90° đến 0° nên F giảm từ cực đại về 0. **Chọn A**
+
+Câu 18. Trộn một lượng nước nóng có khối lượng lớn hơn vào một lượng nước lạnh trong bình cách nhiệt. Bỏ qua sự trao đổi nhiệt với bình. So với trung bình cộng của hai nhiệt độ ban đầu, nhiệt độ cân bằng
+A. có thể cao hơn hoặc thấp hơn.
+B. bằng nhau.
+C. thấp hơn.
+*D. cao hơn.
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+Nhiệt độ cân bằng gần nhiệt độ ban đầu của lượng nước có khối lượng lớn hơn. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để truyền tải điện năng từ nhà máy đến nơi tiêu thụ ở xa, người ta dùng máy tăng áp ở đầu đường dây và máy hạ áp ở nơi tiêu thụ. Coi công suất điện truyền đi và điện trở đường dây không đổi, các máy biến áp là lí tưởng.
+a) Hao phí toả nhiệt trên đường dây giảm khi tăng điện áp truyền tải. (Đ)
+b) Có thể dùng trực tiếp máy biến áp để tăng điện áp của dòng điện không đổi. (S)
+c) Máy hạ áp ở nơi tiêu thụ giúp điện áp phù hợp với thiết bị và an toàn hơn. (Đ)
+d) Ở máy tăng áp, số vòng dây của cuộn thứ cấp ít hơn cuộn sơ cấp. (S)
+Lời giải: **Kiến thức:** Hao phí $\Delta P = I^{2}R$ với $I = P/U$: tăng U n lần thì hao phí giảm $n^{2}$ lần.
+**a) Đúng.** Công suất hao phí I²R giảm.
+**b) Sai.** Máy biến áp cần từ thông biến thiên.
+**c) Đúng.** Điện áp truyền tải rất cao, không dùng trực tiếp được.
+**d) Sai.** Máy tăng áp có số vòng thứ cấp nhiều hơn.
+
+Câu 2. Năm 1896, Henri Becquerel để quên một mẫu muối uranium cạnh tấm phim ảnh được bọc kín trong ngăn kéo tối. Khi rửa phim, ông thấy phim bị đen ở chỗ đặt mẫu. Thí nghiệm lặp lại nhiều lần trong bóng tối và ở các nhiệt độ khác nhau đều cho kết quả tương tự.
+a) Khi làm lạnh mẫu, hiện tượng phát bức xạ dừng lại. (S)
+b) Muối uranium tự phát ra bức xạ mà không cần được chiếu sáng. (Đ)
+c) Hiện tượng này là do phản ứng hoá học giữa muối uranium và giấy bọc phim. (S)
+d) Bức xạ phát ra từ muối uranium có thể xuyên qua lớp giấy bọc phim. (Đ)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Sai.** Phóng xạ không phụ thuộc nhiệt độ.
+**b) Đúng.** Phim bị đen cả khi mẫu để trong bóng tối.
+**c) Sai.** Phóng xạ xảy ra trong hạt nhân, không phải phản ứng hoá học.
+**d) Đúng.** Phim được bọc kín vẫn bị tác dụng.
+
+Câu 3. Một nhóm học sinh khảo sát mối liên hệ giữa áp suất $p$ và thể tích $V$ của một khối khí ở nhiệt độ phòng bằng xilanh có vạch chia nối với cảm biến áp suất như hình vẽ. Nhóm dự đoán: Ở nhiệt độ không đổi, áp suất của khối khí tỉ lệ nghịch với thể tích của nó. Nhóm dịch chuyển pít-tông từ từ, đo $p$ ứng với các giá trị $V$ khác nhau.
+Kết quả cho thấy tích $pV$ ở các lần đo gần như bằng nhau.
+Hình: de/hinh/dudoan2027-de48-h1.png
+a) Nếu làm lại thí nghiệm ở phòng có nhiệt độ cao hơn với cùng lượng khí thì tích $pV$ vẫn có giá trị như cũ. (S)
+b) Đồ thị biểu diễn $p$ theo $\frac{1}{V}$ là đoạn thẳng có đường kéo dài đi qua gốc toạ độ. (Đ)
+c) Dịch chuyển pít-tông từ từ để nhiệt độ của khí coi như không đổi. (Đ)
+d) Khi thể tích giảm, áp suất tăng do các phân tử khí chuyển động nhanh hơn. (S)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** pV = nRT, T lớn hơn thì tích pV lớn hơn.
+**b) Đúng.** p tỉ lệ thuận với 1/V.
+**c) Đúng.** Khí có thời gian trao đổi nhiệt với môi trường.
+**d) Sai.** Nhiệt độ không đổi nên tốc độ trung bình không đổi; áp suất tăng do mật độ phân tử tăng.
+
+Câu 4. Một khối khí được giữ trong xilanh có pít-tông. Gọi $A$ là công khối khí nhận được, $Q$ là nhiệt lượng khối khí nhận được, $\Delta U$ là độ biến thiên nội năng của khối khí. Xét các quá trình khác nhau của khối khí này.
+Hình: de/hinh/dudoan2027-de48-h2.png
+a) Khối khí không thể tăng nội năng nếu đang thực hiện công. (S)
+b) Khi khối khí toả nhiệt lượng ra môi trường thì $Q < 0$. (Đ)
+c) Theo định luật I của nhiệt động lực học, $\Delta U = A + Q$. (Đ)
+d) Khi khối khí dãn nở đẩy pít-tông đi ra thì $A > 0$. (S)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Sai.** Nếu nhận nhiệt lượng lớn hơn công thực hiện thì nội năng vẫn tăng.
+**b) Đúng.** Theo quy ước, vật truyền nhiệt lượng cho vật khác thì Q \< 0.
+**c) Đúng.** Độ biến thiên nội năng bằng tổng công và nhiệt lượng mà hệ nhận được.
+**d) Sai.** Khí thực hiện công lên pít-tông nên A \< 0.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một phòng học có thể tích 67,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 12,5 °C; đến trưa, nhiệt độ tăng lên 26,5 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong phòng vào buổi sáng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 82,7
+Lời giải: **Tóm tắt:** $V = 67,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 12,5$ °C; buổi trưa $t_{2} = 26,5$ °C.
+**Phân tích:** Áp dụng phương trình trạng thái cho không khí trong phòng.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 12,5 + 273 = 285,5\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 67,0}{8,31 \cdot 285,5} \approx 2852\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 2852 \cdot 29,0.10^{- 3} \approx 82,7\ kg$$
+Hình: de/hinh/dudoan2027-de48-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một phòng học có thể tích 67,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 12,5 °C; đến trưa, nhiệt độ tăng lên 26,5 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Từ sáng đến trưa, khối lượng không khí đã thoát ra khỏi phòng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,87
+Lời giải: **Tóm tắt:** $V = 67,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 12,5$ °C; buổi trưa $t_{2} = 26,5$ °C.
+**Phân tích:** p và V không đổi nên khối lượng không khí trong phòng tỉ lệ nghịch với nhiệt độ tuyệt đối.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 12,5 + 273 = 285,5\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 67,0}{8,31 \cdot 285,5} \approx 2852\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 2852 \cdot 29,0.10^{- 3} \approx 82,72\ kg$$
+**Bước 4.** p, V không đổi, từ $pV = nRT$ suy ra:
+$$\frac{m_{2}}{m_{1}} = \frac{T_{1}}{T_{2}} = \frac{285,5}{299,5}$$
+**Bước 5.** Khối lượng không khí thoát ra:
+$$\Delta m = m_{1}(1 - \frac{T_{1}}{T_{2}}) = 82,72 \cdot (1 - \frac{285,5}{299,5}) \approx 3,87\ kg$$
+Hình: de/hinh/dudoan2027-de48-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Để đo cảm ứng từ giữa hai cực của một nam châm, người ta đặt nam châm lên cân điện tử, một đoạn dây dẫn thẳng nằm ngang được giữ cố định giữa hai cực và vuông góc với các đường sức từ. Chiều dài phần dây nằm trong từ trường là 4,1 cm. Khi cho dòng điện 2,70 A chạy qua dây, số chỉ của cân tăng thêm 3,28 g. Lấy $g = 9,80$ m/s². Coi từ trường giữa hai cực là đều.
+Độ lớn cảm ứng từ giữa hai cực của nam châm là bao nhiêu tesla (T) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de48-h4.png
+Đáp án: 0,29
+Lời giải: **Tóm tắt:** $\ell = 4,1$ cm $= 0,041$ m; $I = 2,70$ A; Số chỉ cân tăng $\Delta m = 3,28$ g; $g = 9,80$ m/s².
+**Phân tích:** Nam châm đẩy dây lên bằng lực từ $F$; theo định luật III Newton, dây ép nam châm xuống với lực cùng độ lớn làm số chỉ cân tăng.
+**Bước 1.** Lực dây tác dụng lên nam châm (hướng xuống) có độ lớn bằng lực từ:
+$$F = \Delta m \cdot g = 3,28.10^{- 3} \cdot 9,80 \approx 3,21.10^{- 2}\ N$$
+**Bước 2.** Dây vuông góc với đường sức từ nên:
+$$F = BI\ell$$
+**Bước 3.** Cảm ứng từ giữa hai cực nam châm:
+$$B = \frac{F}{I\ell} = \frac{3,21.10^{- 2}}{2,70 \cdot 0,041} \approx 0,29\ T$$
+Hình: de/hinh/dudoan2027-de48-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Để đo cảm ứng từ giữa hai cực của một nam châm, người ta đặt nam châm lên cân điện tử, một đoạn dây dẫn thẳng nằm ngang được giữ cố định giữa hai cực và vuông góc với các đường sức từ. Chiều dài phần dây nằm trong từ trường là 4,1 cm. Khi cho dòng điện 2,70 A chạy qua dây, số chỉ của cân tăng thêm 3,28 g. Lấy $g = 9,80$ m/s². Coi từ trường giữa hai cực là đều.
+Nếu tăng cường độ dòng điện đến 6,80 A thì số chỉ của cân tăng thêm bao nhiêu gam so với khi chưa có dòng điện (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de48-h4.png
+Đáp án: 8,26
+Lời giải: **Tóm tắt:** $\ell = 4,1$ cm $= 0,041$ m; $I = 2,70$ A; Số chỉ cân tăng $\Delta m = 3,28$ g; $g = 9,80$ m/s²; $I\prime = 6,80$ A.
+**Phân tích:** Độ tăng số chỉ của cân tỉ lệ thuận với lực từ, tức là tỉ lệ thuận với cường độ dòng điện.
+**Bước 1.** Độ tăng số chỉ cân liên hệ với lực từ:
+$$\Delta m \cdot g = F = BI\ell$$
+**Bước 2.** B và ℓ không đổi nên $\Delta m$ tỉ lệ thuận với I:
+$$\frac{\Delta m\prime}{\Delta m} = \frac{I\prime}{I}$$
+**Bước 3.** Độ tăng số chỉ của cân:
+$$\Delta m\prime = 3,28 \cdot \frac{6,80}{2,70} \approx 8,26\ g$$
+Hình: de/hinh/dudoan2027-de48-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Pin hạt nhân dùng đồng vị plutonium 238 có hằng số phóng xạ $\lambda = 2,{50.10}^{- 10}$ s⁻¹ cung cấp điện cho tàu thăm dò vũ trụ. Lúc đầu, pin chứa $7,{60.10}^{24}$ hạt nhân plutonium 238. Mỗi phân rã toả năng lượng $8,{97.10}^{- 13}$ J và toàn bộ năng lượng này biến thành nhiệt, trong đó 5,40% được chuyển thành điện năng. Lấy một năm có 365 ngày.
+Công suất điện của pin lúc đầu là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 92
+Lời giải: **Tóm tắt:** $\lambda = 2,50.10^{- 10}$ s⁻¹; $N_{0} = 7,60.10^{24}$ hạt; Mỗi phân rã toả $8,97.10^{- 13}$ J; hiệu suất $5,40\%$.
+**Phân tích:** Công suất nhiệt bằng độ phóng xạ nhân năng lượng mỗi phân rã.
+**Bước 1.** Độ phóng xạ ban đầu:
+$$H_{0} = \lambda N_{0} = 2,50.10^{- 10} \cdot 7,60.10^{24} = 1,90.10^{15}\ Bq$$
+**Bước 2.** Công suất nhiệt lúc đầu:
+$$P_{n} = H_{0}W = 1,90.10^{15} \cdot 8,97.10^{- 13} \approx 1704\ W$$
+**Bước 3.** Công suất điện lúc đầu:
+$$P = 0,0540 \cdot P_{n} \approx 92\ W$$
+Hình: de/hinh/dudoan2027-de48-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Pin hạt nhân dùng đồng vị plutonium 238 có hằng số phóng xạ $\lambda = 2,{50.10}^{- 10}$ s⁻¹ cung cấp điện cho tàu thăm dò vũ trụ. Lúc đầu, pin chứa $7,{60.10}^{24}$ hạt nhân plutonium 238. Mỗi phân rã toả năng lượng $8,{97.10}^{- 13}$ J và toàn bộ năng lượng này biến thành nhiệt, trong đó 5,40% được chuyển thành điện năng. Lấy một năm có 365 ngày.
+Sau 14 năm hoạt động, số hạt nhân plutonium 238 chưa phân rã trong pin là $x{.10}^{24}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 6,81
+Lời giải: **Tóm tắt:** $\lambda = 2,50.10^{- 10}$ s⁻¹; $N_{0} = 7,60.10^{24}$ hạt; $t = 14$ năm; 1 năm = 365 ngày.
+**Phân tích:** Áp dụng định luật phóng xạ dạng hàm mũ cơ số e.
+**Bước 1.** Đổi thời gian ra giây:
+$$t = 14 \cdot 365 \cdot 86400 \approx 4,415.10^{8}\ s$$
+**Bước 2.** Tính tích $\lambda t$:
+$$\lambda t = 2,50.10^{- 10} \cdot 4,415.10^{8} \approx 0,1104$$
+**Bước 3.** Số hạt nhân chưa phân rã:
+$$N = N_{0}e^{- \lambda t} = 7,60.10^{24} \cdot e^{- 0,1104} \approx 6,81.10^{24}\ hạt$$
+Hình: de/hinh/dudoan2027-de48-h7.png

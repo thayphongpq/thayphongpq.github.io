@@ -1,0 +1,283 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 38
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Hiện tượng phóng xạ là quá trình
+A. phụ thuộc mạnh vào áp suất.
+*B. tự phát và ngẫu nhiên.
+C. phụ thuộc mạnh vào nhiệt độ.
+D. có thể dừng lại bằng cách làm lạnh.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Phóng xạ xảy ra trong hạt nhân, tự phát, ngẫu nhiên, không chịu ảnh hưởng của các yếu tố bên ngoài như nhiệt độ, áp suất. **Chọn B**
+
+Câu 2. Máy biến áp có thể biến đổi điện áp của
+A. dòng điện một chiều không đổi.
+B. mọi loại dòng điện.
+C. acquy nối trực tiếp.
+*D. dòng điện xoay chiều.
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+Cần từ thông biến thiên trong lõi máy biến áp nên chỉ dùng được với dòng điện biến thiên (xoay chiều). **Chọn D**
+
+Câu 3. Từ trường tồn tại xung quanh
+*A. nam châm và dòng điện.
+B. vật có khối lượng bất kì.
+C. thanh sắt chưa nhiễm từ.
+D. mọi vật bằng nhựa.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Từ trường tồn tại xung quanh nam châm, dòng điện và nói chung là quanh điện tích chuyển động. **Chọn A**
+
+Câu 4. Mức độ bền vững của hạt nhân được đặc trưng bởi
+A. số khối.
+B. độ hụt khối.
+C. năng lượng liên kết.
+*D. năng lượng liên kết riêng.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững. **Chọn D**
+
+Câu 5. Tốc độ bay hơi của một chất lỏng không phụ thuộc vào
+*A. khối lượng của toàn bộ chất lỏng.
+B. bản chất của chất lỏng.
+C. gió trên mặt thoáng của chất lỏng.
+D. diện tích mặt thoáng của chất lỏng.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi chỉ xảy ra ở mặt thoáng nên tốc độ bay hơi phụ thuộc nhiệt độ, diện tích mặt thoáng, gió, bản chất chất lỏng, không phụ thuộc tổng khối lượng. **Chọn A**
+
+Câu 6. Tia nào sau đây không bị lệch trong điện trường và từ trường?
+A. Tia beta trừ.
+*B. Tia gamma.
+C. Tia beta cộng.
+D. Tia alpha.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Tia gamma là sóng điện từ, không mang điện nên không bị lệch trong điện trường và từ trường. **Chọn B**
+
+Câu 7. Hai thanh kim loại được ép sát sau khi mài nhẵn có thể dính chặt vào nhau. Điều này chứng tỏ giữa các phân tử
+A. không có lực tương tác.
+B. có dòng điện chạy qua.
+*C. có lực hút khi chúng ở đủ gần nhau.
+D. có lực đẩy khi chúng ở xa nhau.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Mài nhẵn giúp các phân tử của hai thanh ở đủ gần nhau, lực hút phân tử giữ hai thanh dính vào nhau. **Chọn C**
+
+Câu 8. Bơm một lượng khí vào bình kín rỗng thì khí luôn chiếm toàn bộ thể tích của bình. Nguyên nhân là do các phân tử khí
+A. có kích thước tăng lên khi vào bình.
+B. bị thành bình hút về mọi phía.
+*C. chuyển động hỗn loạn và lực tương tác giữa chúng rất yếu.
+D. luôn đẩy nhau với lực rất mạnh.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí, các phân tử ở xa nhau, lực tương tác rất yếu nên chuyển động hỗn loạn về mọi phía và chiếm toàn bộ thể tích bình. **Chọn C**
+
+Câu 9. Tại một điểm trong từ trường, kim nam châm nhỏ nằm cân bằng có trục nằm dọc theo hướng
+A. bất kì, không phụ thuộc từ trường.
+B. của trọng lực tại điểm đó.
+C. của cường độ điện trường tại điểm đó.
+*D. của cảm ứng từ tại điểm đó.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Hướng của từ trường tại một điểm là hướng Nam -- Bắc của kim nam châm nhỏ nằm cân bằng tại điểm đó. **Chọn D**
+
+Câu 10. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+*A. Số va chạm của phân tử lên một đơn vị diện tích thành bình trong một giây giảm.
+B. Nội năng của khối khí giảm.
+C. Khối khí không trao đổi nhiệt vì nhiệt độ không đổi.
+D. Khối khí nhận công từ môi trường.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Mật độ phân tử giảm, tốc độ trung bình không đổi nên số va chạm giảm, áp suất giảm. **Chọn A**
+
+Câu 11. Phát biểu nào sau đây về áp suất của khối khí lí tưởng trong bình kín là đúng?
+A. Áp suất do trọng lượng của các phân tử khí gây ra.
+*B. Áp suất tăng khi mật độ phân tử tăng ở nhiệt độ không đổi.
+C. Áp suất giảm khi nhiệt độ tăng ở thể tích không đổi.
+D. Áp suất bằng không khi khối khí ở trạng thái cân bằng nhiệt.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+$p = \frac{2}{3}\mu\overline{E_{\text{đ}}}$, nhiệt độ không đổi nên p tỉ lệ thuận với mật độ phân tử. **Chọn B**
+
+Câu 12. Máy phát điện xoay chiều một pha tạo ra suất điện động xoay chiều khi khung dây
+A. quay quanh trục song song với đường sức từ của từ trường đều.
+*B. quay đều trong từ trường đều quanh trục vuông góc với đường sức từ.
+C. tịnh tiến đều trong từ trường đều.
+D. đứng yên trong từ trường đều không đổi.
+Lời giải: **Kiến thức:** Khung quay đều trong từ trường đều: $E_{0} = NBS\omega$.
+Khi khung dây quay quanh trục vuông góc với đường sức từ, từ thông biến thiên điều hoà, sinh ra suất điện động xoay chiều. **Chọn B**
+
+Câu 13. Đường biểu diễn quá trình đẳng nhiệt của một khối khí lí tưởng xác định trên hệ toạ độ (p, V) là
+*A. một nhánh của đường hypebol.
+B. một đường thẳng đi qua gốc toạ độ.
+C. một đường thẳng song song với trục OV.
+D. một đường thẳng song song với trục Op.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+pV = hằng số nên p tỉ lệ nghịch với V, đồ thị là một nhánh hypebol. **Chọn A**
+
+Câu 14. Bẻ đi bẻ lại nhiều lần một đoạn dây thép thì chỗ bẻ nóng lên. Nội năng của phần dây ở chỗ bẻ tăng là do phần dây này
+A. nhận nhiệt lượng từ tay.
+B. toả nhiệt lượng ra không khí.
+*C. nhận công.
+D. thực hiện công lên tay.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Lực bẻ làm dây biến dạng, thực hiện công lên dây, làm tăng nội năng của phần dây ở chỗ bẻ. **Chọn C**
+
+Câu 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện trong từ trường đều đổi chiều khi
+A. tăng độ lớn cảm ứng từ.
+B. tăng độ lớn cường độ dòng điện.
+C. đổi đồng thời chiều dòng điện và chiều cảm ứng từ.
+*D. đổi chiều cảm ứng từ, giữ nguyên chiều dòng điện.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Đổi chiều một trong hai yếu tố I hoặc B thì lực đổi chiều; đổi cả hai thì chiều của lực không đổi. **Chọn D**
+
+Câu 16. Ba vật X, Y, Z được đặt tiếp xúc nhiệt lần lượt từng đôi. Nếu X cân bằng nhiệt với Y và Y cân bằng nhiệt với Z thì
+*A. X cân bằng nhiệt với Z.
+B. chưa đủ cơ sở để so sánh nhiệt độ của X và Z.
+C. X và Z có cùng nội năng.
+D. X truyền nhiệt lượng cho Z.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+X và Y cùng nhiệt độ, Y và Z cùng nhiệt độ nên X và Z có cùng nhiệt độ, tức cân bằng nhiệt với nhau. **Chọn A**
+
+Câu 17. Phát biểu nào sau đây là đúng về quá trình biến đổi trạng thái của một lượng khí lí tưởng xác định?
+A. Thể tích không đổi, nhiệt độ giảm thì áp suất của lượng khí tăng.
+B. Áp suất không đổi, thể tích tăng thì nhiệt độ của lượng khí giảm.
+C. Áp suất và thể tích cùng giảm thì nhiệt độ của lượng khí tăng.
+*D. Nhiệt độ không đổi, áp suất tăng thì thể tích của lượng khí giảm.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Với lượng khí xác định, $\frac{pV}{T}$ không đổi. Xét đại lượng giữ không đổi rồi suy ra chiều biến thiên của các đại lượng còn lại. **Chọn D**
+
+Câu 18. Lấy hai thìa giống hệt nhau, một thìa ở nhiệt độ phòng nhúng vào cốc nước nóng, một thìa cọ xát lên vải. Cả hai thìa đều nóng lên. Phát biểu nào sau đây là đúng?
+A. Chỉ thìa nhúng nước nóng có nội năng tăng.
+B. Cả hai thìa đều nhận nhiệt lượng từ nước nóng hoặc vải.
+*C. Nội năng của cả hai thìa đều tăng.
+D. Thìa cọ xát chứa nhiều nhiệt lượng hơn.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nội năng tăng bằng hai cách khác nhau: truyền nhiệt (nhúng nước nóng) và thực hiện công (cọ xát). **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Năm 1662, Robert Boyle công bố kết quả nghiên cứu về tính đàn hồi của không khí. Ông dùng ống hình chữ U có một nhánh kín chứa không khí, đổ dần thuỷ ngân vào nhánh hở và đo thể tích không khí ở nhánh kín ứng với các áp suất khác nhau. Ông thấy khi áp suất tăng bao nhiêu lần thì thể tích giảm bấy nhiêu lần.
+a) Kết quả của Boyle chỉ đúng khi nhiệt độ của khối khí không đổi. (Đ)
+b) Kết quả của Boyle cho thấy áp suất tỉ lệ thuận với thể tích của khối khí. (S)
+c) Nếu trong khi làm thí nghiệm không khí bị nóng lên thì tích $pV$ vẫn không đổi. (S)
+d) Theo mô hình động học phân tử, áp suất tăng là do mật độ phân tử tăng. (Đ)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Đúng.** Định luật Boyle áp dụng cho khối khí xác định ở nhiệt độ không đổi.
+**b) Sai.** Áp suất tỉ lệ nghịch với thể tích.
+**c) Sai.** pV = nRT nên khi T tăng thì pV tăng.
+**d) Đúng.** Thể tích giảm nên mật độ phân tử tăng, số va chạm lên thành bình tăng.
+
+Câu 2. Một hạt mang điện dương bay vào vùng có từ trường đều với vận tốc vuông góc với các đường sức từ. Trong từ trường, hạt chuyển động tròn đều. Bỏ qua trọng lực và lực cản.
+a) Gia tốc của hạt bằng không vì hạt chuyển động đều. (S)
+b) Lực từ tác dụng lên hạt luôn vuông góc với vận tốc của hạt. (Đ)
+c) Nếu đổi chiều từ trường thì hạt bị lệch về phía ngược lại. (Đ)
+d) Nếu thay hạt bằng một neutron có cùng vận tốc thì neutron cũng chuyển động tròn. (S)
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+**a) Sai.** Chuyển động tròn đều có gia tốc hướng tâm khác không.
+**b) Đúng.** Lực từ đóng vai trò lực hướng tâm.
+**c) Đúng.** Lực từ đổi chiều khi đổi chiều cảm ứng từ.
+**d) Sai.** Neutron không mang điện nên không chịu lực từ, chuyển động thẳng đều.
+
+Câu 3. Hai mẫu chất phóng xạ X và Y ban đầu có số hạt nhân bằng nhau. Chu kì bán rã của X nhỏ hơn chu kì bán rã của Y.
+a) Nếu chia mẫu X thành hai phần bằng nhau thì chu kì bán rã của mỗi phần giảm một nửa. (S)
+b) Sau cùng một khoảng thời gian, số hạt nhân còn lại của hai mẫu bằng nhau. (S)
+c) Ban đầu, độ phóng xạ của mẫu X lớn hơn của mẫu Y. (Đ)
+d) Có thể kéo dài chu kì bán rã của X bằng cách bảo quản lạnh. (S)
+Lời giải: **Kiến thức:** $H = \lambda N$, $\lambda = ln\ 2/T$: T càng nhỏ, phân rã càng nhanh.
+**a) Sai.** Chu kì bán rã không phụ thuộc lượng chất.
+**b) Sai.** X phân rã nhanh hơn nên còn lại ít hơn.
+**c) Đúng.** H₀ = λN₀ với cùng N₀.
+**d) Sai.** Chu kì bán rã không phụ thuộc nhiệt độ.
+
+Câu 4. Một nhóm học sinh cho rằng: Khi nhận cùng một nhiệt lượng, các chất lỏng khác nhau có cùng khối lượng sẽ nóng lên như nhau. Nhóm lần lượt cho nước và dầu ăn có cùng khối lượng, cùng nhiệt độ ban đầu vào nhiệt lượng kế có dây điện trở, cấp điện với cùng công suất trong cùng khoảng thời gian rồi đo nhiệt độ cuối.
+Kết quả cho thấy dầu ăn có nhiệt độ cuối cao hơn nước.
+Hình: de/hinh/dudoan2027-de38-h1.png
+a) Kết quả thí nghiệm bác bỏ ý kiến của nhóm học sinh. (Đ)
+b) Dầu ăn nhận nhiệt lượng nhiều hơn nước vì nóng hơn. (S)
+c) Nhiệt dung riêng của dầu ăn nhỏ hơn nhiệt dung riêng của nước. (Đ)
+d) Vật chứa dầu ăn có nhiệt lượng lớn hơn vật chứa nước vì có nhiệt độ cao hơn. (S)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Đúng.** Nhận cùng nhiệt lượng nhưng hai chất lỏng có độ tăng nhiệt độ khác nhau.
+**b) Sai.** Hai lần đun có cùng công suất và thời gian nên nhiệt lượng cung cấp như nhau.
+**c) Đúng.** Cùng Q và m, chất có ΔT lớn hơn thì c nhỏ hơn.
+**d) Sai.** Vật không chứa nhiệt lượng; nhiệt lượng chỉ là phần năng lượng trao đổi khi truyền nhiệt.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Để đo nhiệt nóng chảy riêng của nước đá, một nhóm học sinh dùng phễu chứa nước đá đang tan ở 0 °C, trong phễu có dây điện trở. Khi chưa cấp điện, trong 260 s có 4,1 g nước chảy vào cốc. Khi cấp điện cho dây điện trở với công suất 23,0 W, cũng trong 260 s có 22,0 g nước chảy vào cốc. Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai lần là như nhau.
+Nhiệt nóng chảy riêng của nước đá thu được từ thí nghiệm là $x{.10}^{5}$ J/kg. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de38-h2.png
+Đáp án: 3,34
+Lời giải: **Tóm tắt:** Chưa cấp điện: trong $260$ s có $m_{1} = 4,1$ g nước chảy ra; Cấp điện $P = 23,0$ W: trong $260$ s có $m_{2} = 22,0$ g.
+**Phân tích:** Hiệu hai khối lượng cho biết phần nước đá tan do dây điện trở (đã loại phần tan do môi trường).
+**Bước 1.** Khối lượng nước đá tan nhờ nhiệt lượng của dây điện trở:
+$$m = m_{2} - m_{1} = 22,0 - 4,1 = 17,9\ g$$
+**Bước 2.** Nhiệt lượng dây điện trở toả ra trong thời gian đó:
+$$Q = Pt = 23,0 \cdot 260 = 5980\ J$$
+**Bước 3.** Từ $Q = \lambda m$ suy ra nhiệt nóng chảy riêng:
+$$\lambda = \frac{Pt}{m} = \frac{23,0 \cdot 260}{17,9.10^{- 3}} \approx 3,34.10^{5}\ J/kg$$
+Hình: de/hinh/dudoan2027-de38-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Để đo nhiệt nóng chảy riêng của nước đá, một nhóm học sinh dùng phễu chứa nước đá đang tan ở 0 °C, trong phễu có dây điện trở. Khi chưa cấp điện, trong 260 s có 4,1 g nước chảy vào cốc. Khi cấp điện cho dây điện trở với công suất 23,0 W, cũng trong 260 s có 22,0 g nước chảy vào cốc. Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai lần là như nhau.
+Trong lần đo có cấp điện, công suất nhiệt trung bình mà nước đá nhận từ môi trường là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de38-h2.png
+Đáp án: 5,27
+Lời giải: **Tóm tắt:** Chưa cấp điện: trong $260$ s có $m_{1} = 4,1$ g nước chảy ra; Cấp điện $P = 23,0$ W: trong $260$ s có $m_{2} = 22,0$ g.
+**Phân tích:** Trong cùng thời gian, lượng nước đá tan do môi trường luôn là $m_{1}$ (cả khi có hoặc không cấp điện).
+**Bước 1.** Khối lượng nước đá tan nhờ nhiệt lượng của dây điện trở:
+$$m = m_{2} - m_{1} = 22,0 - 4,1 = 17,9\ g$$
+**Bước 2.** Dây điện trở làm tan khối lượng m, môi trường làm tan $m_{1}$ trong cùng thời gian t:
+$$Pt = \lambda(m_{2} - m_{1});\ P_{mt}t = \lambda m_{1}$$
+**Bước 3.** Chia hai phương trình cho nhau:
+$$P_{mt} = P\frac{m_{1}}{m_{2} - m_{1}}$$
+**Bước 4.** Thay số:
+$$P_{mt} = 23,0 \cdot \frac{4,1}{17,9} \approx 5,27\ W$$
+Hình: de/hinh/dudoan2027-de38-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một máy phát điện xoay chiều đơn giản có khung dây gồm 50 vòng, diện tích mỗi vòng 163,0 cm², quay đều với tốc độ 1320 vòng/phút trong từ trường đều có độ lớn cảm ứng từ 0,450 T. Trục quay nằm trong mặt phẳng khung và vuông góc với các đường sức từ. Lấy $\pi = 3,14$. Bỏ qua điện trở của khung dây.
+Suất điện động cực đại trong khung dây là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de38-h4.png
+Đáp án: 50,7
+Lời giải: **Tóm tắt:** $N = 50$ vòng; $S = 163,0$ cm² $= 163,0.10^{- 4}$ m²; Tốc độ quay $1320$ vòng/phút; $B = 0,450$ T.
+**Phân tích:** Khung quay đều trong từ trường đều, từ thông biến thiên điều hoà: $E_{0} = NBS\omega$.
+**Bước 1.** Từ thông qua khung dây biến thiên điều hoà:
+$$\Phi = NBS\, cos\ (\omega t + \varphi)$$
+**Bước 2.** Tốc độ góc của khung dây:
+$$\omega = 2\pi\frac{1320}{60} = 2 \cdot 3,14 \cdot 22 \approx 138,2\ rad/s$$
+**Bước 3.** Suất điện động cực đại:
+$$E_{0} = NBS\omega = 50 \cdot 0,450 \cdot 163,0.10^{- 4} \cdot 138,2 \approx 50,7\ V$$
+Hình: de/hinh/dudoan2027-de38-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một máy phát điện xoay chiều đơn giản có khung dây gồm 50 vòng, diện tích mỗi vòng 163,0 cm², quay đều với tốc độ 1320 vòng/phút trong từ trường đều có độ lớn cảm ứng từ 0,450 T. Trục quay nằm trong mặt phẳng khung và vuông góc với các đường sức từ. Lấy $\pi = 3,14$. Bỏ qua điện trở của khung dây.
+Nối hai đầu khung dây với một điện trở 30,0 Ω. Công suất toả nhiệt trung bình trên điện trở là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de38-h4.png
+Đáp án: 42,8
+Lời giải: **Tóm tắt:** $N = 50$ vòng; $S = 163,0$ cm² $= 163,0.10^{- 4}$ m²; Tốc độ quay $1320$ vòng/phút; $B = 0,450$ T; $R = 30,0$ Ω; bỏ qua điện trở khung dây.
+**Phân tích:** Công suất toả nhiệt trung bình tính theo giá trị hiệu dụng.
+**Bước 1.** Tốc độ góc của khung dây:
+$$\omega = 2\pi\frac{1320}{60} = 2 \cdot 3,14 \cdot 22 \approx 138,2\ rad/s$$
+**Bước 2.** Suất điện động cực đại:
+$$E_{0} = NBS\omega = 50 \cdot 0,450 \cdot 163,0.10^{- 4} \cdot 138,2 \approx 50,7\ V$$
+**Bước 3.** Điện áp hiệu dụng trên điện trở (bỏ qua điện trở khung):
+$$U = E = \frac{E_{0}}{\sqrt{2}} = \frac{50,7}{\sqrt{2}} \approx 35,8\ V$$
+**Bước 4.** Công suất toả nhiệt trung bình:
+$$P = \frac{U^{2}}{R} = \frac{E_{0}^{2}}{2R} = \frac{50,7^{2}}{2 \cdot 30,0} \approx 42,8\ W$$
+Hình: de/hinh/dudoan2027-de38-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Pin hạt nhân dùng đồng vị plutonium 238 có hằng số phóng xạ $\lambda = 2,{50.10}^{- 10}$ s⁻¹ cung cấp điện cho tàu thăm dò vũ trụ. Lúc đầu, pin chứa $7,{70.10}^{24}$ hạt nhân plutonium 238. Mỗi phân rã toả năng lượng $8,{97.10}^{- 13}$ J và toàn bộ năng lượng này biến thành nhiệt, trong đó 7,20% được chuyển thành điện năng. Lấy một năm có 365 ngày.
+Công suất điện của pin lúc đầu là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 124
+Lời giải: **Tóm tắt:** $\lambda = 2,50.10^{- 10}$ s⁻¹; $N_{0} = 7,70.10^{24}$ hạt; Mỗi phân rã toả $8,97.10^{- 13}$ J; hiệu suất $7,20\%$.
+**Phân tích:** Công suất nhiệt bằng độ phóng xạ nhân năng lượng mỗi phân rã.
+**Bước 1.** Độ phóng xạ ban đầu:
+$$H_{0} = \lambda N_{0} = 2,50.10^{- 10} \cdot 7,70.10^{24} = 1,93.10^{15}\ Bq$$
+**Bước 2.** Công suất nhiệt lúc đầu:
+$$P_{n} = H_{0}W = 1,93.10^{15} \cdot 8,97.10^{- 13} \approx 1727\ W$$
+**Bước 3.** Công suất điện lúc đầu:
+$$P = 0,0720 \cdot P_{n} \approx 124\ W$$
+Hình: de/hinh/dudoan2027-de38-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Pin hạt nhân dùng đồng vị plutonium 238 có hằng số phóng xạ $\lambda = 2,{50.10}^{- 10}$ s⁻¹ cung cấp điện cho tàu thăm dò vũ trụ. Lúc đầu, pin chứa $7,{70.10}^{24}$ hạt nhân plutonium 238. Mỗi phân rã toả năng lượng $8,{97.10}^{- 13}$ J và toàn bộ năng lượng này biến thành nhiệt, trong đó 7,20% được chuyển thành điện năng. Lấy một năm có 365 ngày.
+Sau 16 năm hoạt động, số hạt nhân plutonium 238 chưa phân rã trong pin là $x{.10}^{24}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 6,79
+Lời giải: **Tóm tắt:** $\lambda = 2,50.10^{- 10}$ s⁻¹; $N_{0} = 7,70.10^{24}$ hạt; $t = 16$ năm; 1 năm = 365 ngày.
+**Phân tích:** Áp dụng định luật phóng xạ dạng hàm mũ cơ số e.
+**Bước 1.** Đổi thời gian ra giây:
+$$t = 16 \cdot 365 \cdot 86400 \approx 5,046.10^{8}\ s$$
+**Bước 2.** Tính tích $\lambda t$:
+$$\lambda t = 2,50.10^{- 10} \cdot 5,046.10^{8} \approx 0,1261$$
+**Bước 3.** Số hạt nhân chưa phân rã:
+$$N = N_{0}e^{- \lambda t} = 7,70.10^{24} \cdot e^{- 0,1261} \approx 6,79.10^{24}\ hạt$$
+Hình: de/hinh/dudoan2027-de38-h7.png

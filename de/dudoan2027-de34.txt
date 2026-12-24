@@ -1,0 +1,287 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 34
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Bình đựng nguồn phóng xạ phát tia gamma thường được làm bằng chì vì chì
+A. phản xạ hoàn toàn tia gamma.
+B. không bị nhiễm điện.
+C. làm nguồn ngừng phóng xạ.
+*D. hấp thụ tia gamma tốt.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Chì có khối lượng riêng và số hiệu nguyên tử lớn nên làm suy giảm mạnh tia gamma. **Chọn D**
+
+Câu 2. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Khi cân bằng nhiệt, hai vật có nội năng bằng nhau.
+*B. Vật không chứa nhiệt lượng, vật chỉ nhận hoặc truyền nhiệt lượng.
+C. Hai vật có cùng nhiệt độ vẫn truyền nhiệt lượng cho nhau.
+D. Năng lượng nhiệt tự truyền từ vật lạnh hơn sang vật nóng hơn.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Vật có nội năng, không "chứa" nhiệt lượng.
+Nhiệt lượng là phần năng lượng trao đổi, chỉ xuất hiện trong quá trình truyền nhiệt. **Chọn B**
+
+Câu 3. Nhiệt kế thuỷ ngân hoạt động dựa trên
+A. sự nóng chảy của chất rắn.
+B. sự thay đổi điện trở theo nhiệt độ.
+*C. sự nở vì nhiệt của chất lỏng.
+D. sự sôi của chất lỏng.
+Lời giải: **Kiến thức:** Nhiệt kế dựa trên một tính chất vật lí thay đổi theo nhiệt độ.
+Khi nhiệt độ thay đổi, thể tích thuỷ ngân thay đổi làm chiều dài cột thuỷ ngân trong ống thay đổi. **Chọn C**
+
+Câu 4. Xung quanh nơi có từ trường biến thiên theo thời gian luôn xuất hiện
+A. dòng điện một chiều.
+B. trọng trường.
+*C. điện trường.
+D. từ trường đều.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Từ trường biến thiên theo thời gian sinh ra điện trường xoáy trong vùng không gian xung quanh. **Chọn C**
+
+Câu 5. Phát biểu nào sau đây về cấu trúc của các chất là đúng?
+A. Chất lỏng có hình dạng xác định nhưng không có thể tích xác định.
+*B. Ở thể rắn, các phân tử dao động quanh vị trí cân bằng cố định.
+C. Ở thể lỏng, các phân tử đứng yên tại chỗ.
+D. Ở thể khí, các phân tử sắp xếp có trật tự.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Lực tương tác mạnh giữ các phân tử chất rắn dao động quanh các vị trí cân bằng cố định. **Chọn B**
+
+Câu 6. Hạt nhân nguyên tử được cấu tạo từ
+A. các hạt alpha.
+B. neutron và electron.
+C. proton, neutron và electron.
+*D. proton và neutron.
+Lời giải: **Kiến thức:** Hạt nhân gồm Z proton và $N = A - Z$ neutron, liên kết bởi lực hạt nhân.
+Hạt nhân gồm các nucleon: proton mang điện dương và neutron không mang điện. **Chọn D**
+
+Câu 7. Khi bôi cồn vào da, ta có cảm giác mát lạnh ở chỗ bôi vì cồn
+A. ngưng tụ và nhận nhiệt lượng từ da.
+B. ngăn không cho máu đến chỗ bôi.
+*C. bay hơi và nhận nhiệt lượng từ da.
+D. bay hơi và toả nhiệt lượng cho da.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Cồn bay hơi nhanh, quá trình bay hơi thu nhiệt lượng từ da nên da bị lạnh đi. **Chọn C**
+
+Câu 8. Trong thí nghiệm kiểm chứng định luật Boyle, cần dịch chuyển pít-tông từ từ để
+A. khối lượng khí trong xilanh thay đổi.
+*B. nhiệt độ của khí coi như không đổi.
+C. thể tích của khí không đổi.
+D. các phân tử khí không va chạm vào thành xilanh.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Dịch chuyển từ từ giúp khí kịp trao đổi nhiệt với môi trường, giữ nhiệt độ bằng nhiệt độ phòng. **Chọn B**
+
+Câu 9. Công suất toả nhiệt trung bình của dòng điện xoay chiều trên một điện trở R
+A. tỉ lệ nghịch với cường độ cực đại.
+B. bằng không vì dòng điện đổi chiều liên tục.
+*C. tỉ lệ thuận với bình phương cường độ hiệu dụng.
+D. tỉ lệ thuận với cường độ hiệu dụng.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Công suất toả nhiệt trung bình: $P = RI^{2}$ với $I$ là cường độ hiệu dụng.
+R không đổi nên $P$ tỉ lệ thuận với $I^{2}$; đổi chiều dòng điện không làm mất tác dụng nhiệt. **Chọn C**
+
+Câu 10. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+*A. Dòng điện xoay chiều có tác dụng nhiệt.
+B. Công suất toả nhiệt trên điện trở tỉ lệ thuận với cường độ hiệu dụng.
+C. Dòng điện xoay chiều không toả nhiệt trên điện trở.
+D. Tần số của dòng điện tăng dần theo thời gian.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Dòng điện chạy qua điện trở toả nhiệt không phụ thuộc chiều dòng điện. **Chọn A**
+
+Câu 11. Một khối khí lí tưởng xác định được nén đẳng áp. Phát biểu nào sau đây là đúng?
+*A. Mật độ phân tử của khối khí tăng.
+B. Khối khí thực hiện công lên môi trường.
+C. Nhiệt độ của khối khí không đổi.
+D. Động năng trung bình của các phân tử tăng.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Nén đẳng áp làm thể tích giảm, còn số phân tử không đổi.
+Mật độ phân tử $\mu = N/V$ tăng; nhiệt độ và nội năng của khối khí giảm. **Chọn A**
+
+Câu 12. Vào ban ngày trời nắng, cát trên bãi biển nóng nhanh hơn nước biển. Một nguyên nhân là do so với nước, cát có
+A. nhiệt hoá hơi riêng lớn hơn.
+*B. nhiệt dung riêng nhỏ hơn.
+C. nhiệt dung riêng lớn hơn.
+D. nhiệt nóng chảy riêng lớn hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Với cùng khối lượng và cùng nhiệt lượng nhận được, chất có nhiệt dung riêng nhỏ hơn tăng nhiệt độ nhiều hơn. **Chọn B**
+
+Câu 13. Phát biểu nào sau đây về hiện tượng cảm ứng điện từ là đúng?
+A. Từ thông qua mạch càng lớn thì dòng điện cảm ứng càng lớn.
+*B. Từ trường của dòng điện cảm ứng chống lại sự biến thiên từ thông qua mạch.
+C. Dòng điện cảm ứng luôn làm giảm từ thông qua mạch.
+D. Từ trường của dòng điện cảm ứng luôn ngược chiều từ trường ban đầu.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Theo định luật Lenz, từ trường cảm ứng chống lại sự biến thiên từ thông đã sinh ra nó.
+Từ thông tăng: ngược chiều từ trường ban đầu; từ thông giảm: cùng chiều từ trường ban đầu. **Chọn B**
+
+Câu 14. Đúc một tượng đồng gồm nấu chảy đồng, rót vào khuôn và để nguội. Các quá trình chuyển thể của đồng lần lượt là
+*A. nóng chảy và đông đặc.
+B. hoá hơi và ngưng tụ.
+C. thăng hoa và ngưng kết.
+D. nóng chảy và ngưng tụ.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Nấu chảy: rắn sang lỏng (nóng chảy). Để nguội trong khuôn: lỏng sang rắn (đông đặc). **Chọn A**
+
+Câu 15. Trong quá trình dãn nở đẳng nhiệt của một khối khí lí tưởng, khối khí
+A. có nội năng tăng vì nhận nhiệt lượng.
+B. có nội năng giảm vì thực hiện công.
+*C. nhận nhiệt lượng và thực hiện công có độ lớn bằng nhau.
+D. toả nhiệt lượng và nhận công có độ lớn bằng nhau.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên ΔU = 0, suy ra Q = −A. Khí dãn nở thực hiện công (A \< 0) nên Q > 0 và có độ lớn bằng công. **Chọn C**
+
+Câu 16. Trong thí nghiệm tán xạ hạt alpha của Rutherford, hầu hết các hạt alpha đi thẳng qua lá vàng mỏng. Kết quả này chứng tỏ
+A. hạt alpha không mang điện.
+B. electron có khối lượng rất lớn.
+C. nguyên tử là khối cầu đặc mang điện dương.
+*D. phần lớn không gian bên trong nguyên tử là rỗng.
+Lời giải: **Kiến thức:** Hầu hết hạt α đi thẳng, rất ít hạt bật ngược: hạt nhân rất nhỏ, mang điện dương.
+Hầu hết hạt alpha không bị lệch chứng tỏ khối lượng và điện tích dương không phân bố đều mà tập trung ở vùng rất nhỏ, phần còn lại rỗng. **Chọn D**
+
+Câu 17. Cho đoạn dây dẫn mang dòng điện đặt vuông góc với đường sức từ. Quay đoạn dây trong mặt phẳng chứa các đường sức từ đến khi song song với đường sức từ thì độ lớn lực từ
+A. không đổi.
+B. tăng rồi giảm.
+C. giảm rồi tăng.
+*D. giảm dần đến không.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+F = BIl sinα; α thay đổi từ 90° đến 0° nên F giảm từ cực đại về 0. **Chọn D**
+
+Câu 18. Từ cùng một trạng thái, một khối khí lí tưởng dãn nở đến cùng một thể tích theo hai cách: (1) đẳng nhiệt; (2) không trao đổi nhiệt với bên ngoài. So với cách (1), ở cuối cách (2) khối khí có
+*A. nhiệt độ thấp hơn và áp suất nhỏ hơn.
+B. nhiệt độ như nhau và áp suất như nhau.
+C. nhiệt độ cao hơn và áp suất lớn hơn.
+D. nội năng lớn hơn và áp suất nhỏ hơn.
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+Ở cách (2), Q = 0 và khí thực hiện công nên nhiệt độ giảm. Cùng thể tích cuối, nhiệt độ thấp hơn nên áp suất nhỏ hơn. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để truyền tải điện năng từ nhà máy đến nơi tiêu thụ ở xa, người ta dùng máy tăng áp ở đầu đường dây và máy hạ áp ở nơi tiêu thụ. Coi công suất điện truyền đi và điện trở đường dây không đổi, các máy biến áp là lí tưởng.
+a) Tăng điện áp truyền tải làm cường độ dòng điện trên dây giảm. (Đ)
+b) Hao phí toả nhiệt trên đường dây giảm khi tăng điện áp truyền tải. (Đ)
+c) Dùng dây có điện trở lớn hơn sẽ làm giảm hao phí trên đường dây. (S)
+d) Có thể dùng trực tiếp máy biến áp để tăng điện áp của dòng điện không đổi. (S)
+Lời giải: **Kiến thức:** Hao phí $\Delta P = I^{2}R$ với $I = P/U$: tăng U n lần thì hao phí giảm $n^{2}$ lần.
+**a) Đúng.** Công suất không đổi, điện áp tăng thì cường độ dòng điện giảm.
+**b) Đúng.** Công suất hao phí I²R giảm.
+**c) Sai.** Hao phí I²R tăng khi R tăng.
+**d) Sai.** Máy biến áp cần từ thông biến thiên.
+
+Câu 2. Trong lò phản ứng của nhà máy điện hạt nhân, các hạt nhân uranium 235 hấp thụ neutron và phân hạch, toả năng lượng và giải phóng thêm neutron. Năng lượng này làm nóng nước, tạo hơi nước quay tuabin của máy phát điện. Các thanh điều khiển được đưa vào hoặc rút ra khỏi lò để điều chỉnh công suất.
+a) Đưa các thanh điều khiển vào sâu hơn thì công suất của lò giảm. (Đ)
+b) Các neutron sinh ra có thể tiếp tục gây ra các phân hạch mới. (Đ)
+c) Phản ứng phân hạch uranium 235 là phản ứng thu năng lượng. (S)
+d) Tổng số proton và tổng số neutron đều được bảo toàn riêng trong mọi phản ứng hạt nhân. (S)
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+**a) Đúng.** Thanh điều khiển hấp thụ neutron nên số phân hạch trong mỗi giây giảm.
+**b) Đúng.** Đây là phản ứng dây chuyền.
+**c) Sai.** Phân hạch uranium 235 toả năng lượng.
+**d) Sai.** Bảo toàn số nucleon và điện tích; số proton và số neutron có thể thay đổi riêng rẽ, ví dụ trong phóng xạ beta.
+
+Câu 3. Một nhóm học sinh khảo sát mối liên hệ giữa áp suất $p$ và thể tích $V$ của một khối khí ở nhiệt độ phòng bằng xilanh có vạch chia nối với cảm biến áp suất như hình vẽ. Nhóm dự đoán: Ở nhiệt độ không đổi, áp suất của khối khí tỉ lệ nghịch với thể tích của nó. Nhóm dịch chuyển pít-tông từ từ, đo $p$ ứng với các giá trị $V$ khác nhau.
+Kết quả cho thấy tích $pV$ ở các lần đo gần như bằng nhau.
+Hình: de/hinh/dudoan2027-de34-h1.png
+a) Nếu khí bị rò ra ngoài khi nén thì tích $pV$ tăng dần. (S)
+b) Nếu làm lại thí nghiệm ở phòng có nhiệt độ cao hơn với cùng lượng khí thì tích $pV$ vẫn có giá trị như cũ. (S)
+c) Đồ thị biểu diễn $p$ theo $\frac{1}{V}$ là đoạn thẳng có đường kéo dài đi qua gốc toạ độ. (Đ)
+d) Kết quả thí nghiệm phù hợp với dự đoán của nhóm học sinh. (Đ)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** Số mol giảm, nhiệt độ không đổi nên pV = nRT giảm.
+**b) Sai.** pV = nRT, T lớn hơn thì tích pV lớn hơn.
+**c) Đúng.** p tỉ lệ thuận với 1/V.
+**d) Đúng.** pV không đổi nghĩa là p tỉ lệ nghịch với V.
+
+Câu 4. Máy điều hoà không khí làm lạnh phòng bằng cách cho một chất làm lạnh tuần hoàn. Ở dàn lạnh đặt trong phòng, chất làm lạnh hoá hơi. Ở dàn nóng đặt ngoài trời, chất làm lạnh ngưng tụ. Khi máy hoạt động, thường có nước chảy ra từ dàn lạnh.
+a) Năng lượng nhiệt tự truyền từ trong phòng lạnh ra ngoài trời nóng mà không cần máy hoạt động. (S)
+b) Nước chảy ra từ dàn lạnh là do hơi nước trong không khí ngưng tụ. (Đ)
+c) Khi chất làm lạnh hoá hơi, nội năng của nó giảm. (S)
+d) Ở dàn lạnh, chất làm lạnh thu nhiệt lượng từ không khí trong phòng. (Đ)
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+**a) Sai.** Năng lượng nhiệt chỉ tự truyền từ nơi nóng sang nơi lạnh; máy phải tiêu thụ điện năng để thực hiện quá trình ngược lại.
+**b) Đúng.** Không khí trong phòng gặp dàn lạnh có nhiệt độ thấp nên hơi nước ngưng tụ thành nước.
+**c) Sai.** Chất làm lạnh thu nhiệt lượng để hoá hơi nên nội năng tăng.
+**d) Đúng.** Hoá hơi là quá trình thu nhiệt lượng nên không khí trong phòng lạnh đi.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một phòng học có thể tích 47,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 12,0 °C; đến trưa, nhiệt độ tăng lên 24,5 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong phòng vào buổi sáng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 58,1
+Lời giải: **Tóm tắt:** $V = 47,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 12,0$ °C; buổi trưa $t_{2} = 24,5$ °C.
+**Phân tích:** Áp dụng phương trình trạng thái cho không khí trong phòng.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 12,0 + 273 = 285\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 47,0}{8,31 \cdot 285} \approx 2004\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 2004 \cdot 29,0.10^{- 3} \approx 58,1\ kg$$
+Hình: de/hinh/dudoan2027-de34-h2.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một phòng học có thể tích 47,0 m³. Buổi sáng, không khí trong phòng có nhiệt độ 12,0 °C; đến trưa, nhiệt độ tăng lên 24,5 °C. Phòng thông với bên ngoài nên áp suất không khí trong phòng luôn là $1,{01.10}^{5}$ Pa. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Từ sáng đến trưa, khối lượng không khí đã thoát ra khỏi phòng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,44
+Lời giải: **Tóm tắt:** $V = 47,0$ m³; $p = 1,01.10^{5}$ Pa (không đổi); $M = 29,0$ g/mol; Buổi sáng $t_{1} = 12,0$ °C; buổi trưa $t_{2} = 24,5$ °C.
+**Phân tích:** p và V không đổi nên khối lượng không khí trong phòng tỉ lệ nghịch với nhiệt độ tuyệt đối.
+**Bước 1.** Nhiệt độ tuyệt đối buổi sáng:
+$$T_{1} = 12,0 + 273 = 285\ K$$
+**Bước 2.** Số mol không khí trong phòng buổi sáng:
+$$n_{1} = \frac{pV}{RT_{1}} = \frac{1,01.10^{5} \cdot 47,0}{8,31 \cdot 285} \approx 2004\ mol$$
+**Bước 3.** Khối lượng không khí buổi sáng:
+$$m_{1} = n_{1}M = 2004 \cdot 29,0.10^{- 3} \approx 58,13\ kg$$
+**Bước 4.** p, V không đổi, từ $pV = nRT$ suy ra:
+$$\frac{m_{2}}{m_{1}} = \frac{T_{1}}{T_{2}} = \frac{285}{297,5}$$
+**Bước 5.** Khối lượng không khí thoát ra:
+$$\Delta m = m_{1}(1 - \frac{T_{1}}{T_{2}}) = 58,13 \cdot (1 - \frac{285}{297,5}) \approx 2,44\ kg$$
+Hình: de/hinh/dudoan2027-de34-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Để đo cảm ứng từ giữa hai cực của một nam châm, người ta đặt nam châm lên cân điện tử, một đoạn dây dẫn thẳng nằm ngang được giữ cố định giữa hai cực và vuông góc với các đường sức từ. Chiều dài phần dây nằm trong từ trường là 8,4 cm. Khi cho dòng điện 2,50 A chạy qua dây, số chỉ của cân tăng thêm 2,51 g. Lấy $g = 9,80$ m/s². Coi từ trường giữa hai cực là đều.
+Độ lớn cảm ứng từ giữa hai cực của nam châm là bao nhiêu tesla (T) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de34-h3.png
+Đáp án: 0,12
+Lời giải: **Tóm tắt:** $\ell = 8,4$ cm $= 0,084$ m; $I = 2,50$ A; Số chỉ cân tăng $\Delta m = 2,51$ g; $g = 9,80$ m/s².
+**Phân tích:** Nam châm đẩy dây lên bằng lực từ $F$; theo định luật III Newton, dây ép nam châm xuống với lực cùng độ lớn làm số chỉ cân tăng.
+**Bước 1.** Lực dây tác dụng lên nam châm (hướng xuống) có độ lớn bằng lực từ:
+$$F = \Delta m \cdot g = 2,51.10^{- 3} \cdot 9,80 \approx 2,46.10^{- 2}\ N$$
+**Bước 2.** Dây vuông góc với đường sức từ nên:
+$$F = BI\ell$$
+**Bước 3.** Cảm ứng từ giữa hai cực nam châm:
+$$B = \frac{F}{I\ell} = \frac{2,46.10^{- 2}}{2,50 \cdot 0,084} \approx 0,12\ T$$
+Hình: de/hinh/dudoan2027-de34-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Để đo cảm ứng từ giữa hai cực của một nam châm, người ta đặt nam châm lên cân điện tử, một đoạn dây dẫn thẳng nằm ngang được giữ cố định giữa hai cực và vuông góc với các đường sức từ. Chiều dài phần dây nằm trong từ trường là 8,4 cm. Khi cho dòng điện 2,50 A chạy qua dây, số chỉ của cân tăng thêm 2,51 g. Lấy $g = 9,80$ m/s². Coi từ trường giữa hai cực là đều.
+Nếu tăng cường độ dòng điện đến 6,90 A thì số chỉ của cân tăng thêm bao nhiêu gam so với khi chưa có dòng điện (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de34-h3.png
+Đáp án: 6,93
+Lời giải: **Tóm tắt:** $\ell = 8,4$ cm $= 0,084$ m; $I = 2,50$ A; Số chỉ cân tăng $\Delta m = 2,51$ g; $g = 9,80$ m/s²; $I\prime = 6,90$ A.
+**Phân tích:** Độ tăng số chỉ của cân tỉ lệ thuận với lực từ, tức là tỉ lệ thuận với cường độ dòng điện.
+**Bước 1.** Độ tăng số chỉ cân liên hệ với lực từ:
+$$\Delta m \cdot g = F = BI\ell$$
+**Bước 2.** B và ℓ không đổi nên $\Delta m$ tỉ lệ thuận với I:
+$$\frac{\Delta m\prime}{\Delta m} = \frac{I\prime}{I}$$
+**Bước 3.** Độ tăng số chỉ của cân:
+$$\Delta m\prime = 2,51 \cdot \frac{6,90}{2,50} \approx 6,93\ g$$
+Hình: de/hinh/dudoan2027-de34-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Hạt nhân $_{6}^{12}\text{C}$ (carbon 12) có khối lượng 11,9967 amu. Khối lượng của proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Lấy $1\text{ amu} = 931,5$ MeV/c²; $1\text{ MeV} = 1,{60.10}^{- 13}$ J.
+Năng lượng liên kết riêng của hạt nhân $_{6}^{12}\text{C}$ là bao nhiêu MeV/nucleon (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 7,71
+Lời giải: **Tóm tắt:** Hạt nhân có $Z = 6$ proton, $A - Z = 6$ neutron; $m_{X} = 11,9967$ amu; $m_{p} = 1,0073$ amu; $m_{n} = 1,0087$ amu; 1 amu = 931,5 MeV/c².
+**Phân tích:** Tính độ hụt khối → năng lượng liên kết → chia cho số nucleon.
+**Bước 1.** Độ hụt khối của hạt nhân:
+$$\Delta m = Zm_{p} + (A - Z)m_{n} - m_{X} = 6 \cdot 1,0073 + 6 \cdot 1,0087 - 11,9967 = 0,0993\ amu$$
+**Bước 2.** Năng lượng liên kết của hạt nhân:
+$$W_{lk} = \Delta mc^{2} = 0,0993 \cdot 931,5 \approx 92,50\ MeV$$
+**Bước 3.** Năng lượng liên kết riêng:
+$$W_{lkr} = \frac{W_{lk}}{A} = \frac{92,50}{12} \approx 7,71\ MeV/nucleon$$
+Hình: de/hinh/dudoan2027-de34-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Hạt nhân $_{6}^{12}\text{C}$ (carbon 12) có khối lượng 11,9967 amu. Khối lượng của proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Lấy $1\text{ amu} = 931,5$ MeV/c²; $1\text{ MeV} = 1,{60.10}^{- 13}$ J.
+Năng lượng tối thiểu cần cung cấp để tách toàn bộ hạt nhân trong 6,50 g carbon 12 thành các nucleon riêng lẻ là $x{.10}^{12}$ J. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm). Coi khối lượng mol của carbon 12 là 12 g/mol.
+Đáp án: 4,83
+Lời giải: **Tóm tắt:** Hạt nhân có $Z = 6$ proton, $A - Z = 6$ neutron; $m_{X} = 11,9967$ amu; $m_{p} = 1,0073$ amu; $m_{n} = 1,0087$ amu; 1 amu = 931,5 MeV/c²; $m = 6,50$ g; $M = 12$ g/mol.
+**Phân tích:** Năng lượng để tách một hạt nhân bằng năng lượng liên kết của nó; nhân với số hạt nhân.
+**Bước 1.** Độ hụt khối của hạt nhân:
+$$\Delta m = Zm_{p} + (A - Z)m_{n} - m_{X} = 6 \cdot 1,0073 + 6 \cdot 1,0087 - 11,9967 = 0,0993\ amu$$
+**Bước 2.** Năng lượng liên kết của hạt nhân:
+$$W_{lk} = \Delta mc^{2} = 0,0993 \cdot 931,5 \approx 92,50\ MeV$$
+**Bước 3.** Số hạt nhân trong 6,50 g:
+$$N = \frac{m}{M}N_{A} = \frac{6,50}{12} \cdot 6,02.10^{23} \approx 3,26.10^{23}\ hạt$$
+**Bước 4.** Năng lượng cần cung cấp:
+$$W = NW_{lk} = 3,26.10^{23} \cdot 92,50 \cdot 1,60.10^{- 13} \approx 4,83.10^{12}\ J$$
+Hình: de/hinh/dudoan2027-de34-h5.png

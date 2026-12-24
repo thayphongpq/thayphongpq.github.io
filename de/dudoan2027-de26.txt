@@ -1,0 +1,287 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 26
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Khi nói về hiện tượng phóng xạ, phát biểu nào sau đây là đúng?
+A. Phóng xạ chỉ xảy ra khi hạt nhân bị bắn phá bởi neutron.
+B. Sau hai chu kì bán rã, toàn bộ hạt nhân đã phân rã.
+C. Phản ứng hoá học làm thay đổi chu kì bán rã.
+*D. Phóng xạ là phản ứng hạt nhân toả năng lượng.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Hạt nhân kém bền tự phân rã thành hạt nhân bền hơn và toả năng lượng. **Chọn D**
+
+Câu 2. Một phản ứng hạt nhân toả năng lượng khi tổng khối lượng các hạt trước phản ứng
+A. bằng tổng số nucleon sau phản ứng.
+*B. lớn hơn tổng khối lượng các hạt sau phản ứng.
+C. nhỏ hơn tổng khối lượng các hạt sau phản ứng.
+D. bằng tổng khối lượng các hạt sau phản ứng.
+Lời giải: **Kiến thức:** Bảo toàn số nucleon, điện tích, năng lượng toàn phần, động lượng.
+Phần khối lượng giảm đi chuyển thành năng lượng toả ra theo hệ thức E = mc². **Chọn B**
+
+Câu 3. Phát biểu nào sau đây về sự chuyển thể là đúng?
+*A. Khi sôi, chất lỏng vẫn nhận nhiệt lượng dù nhiệt độ không đổi.
+B. Khi đông đặc, nội năng của khối chất tăng.
+C. Khi đông đặc, nhiệt độ của chất kết tinh tăng dần.
+D. Khi nóng chảy, chất rắn toả nhiệt lượng ra môi trường.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Khi sôi, nhiệt độ không đổi nên động năng trung bình của phân tử không đổi.
+Nhiệt lượng nhận vào dùng để phá vỡ liên kết phân tử, chuyển chất từ thể lỏng sang thể khí. **Chọn A**
+
+Câu 4. Các đồng vị của cùng một nguyên tố có hạt nhân
+A. cùng khối lượng, khác điện tích.
+B. cùng số nucleon, khác số proton.
+C. cùng số nucleon, cùng số proton.
+*D. cùng số proton, khác số neutron.
+Lời giải: **Kiến thức:** Hạt nhân gồm Z proton và $N = A - Z$ neutron, liên kết bởi lực hạt nhân.
+Đồng vị là các nguyên tử có hạt nhân cùng số proton Z nhưng khác số neutron N. **Chọn D**
+
+Câu 5. Hút bớt không khí trong một hộp sữa giấy qua ống hút thì hộp bị móp. Hộp bị móp là do
+A. các phân tử khí trong hộp hút vỏ hộp vào.
+B. trọng lượng của sữa giảm.
+*C. áp suất khí quyển bên ngoài lớn hơn áp suất trong hộp.
+D. vỏ hộp bị lạnh nên co lại.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Hút bớt khí làm mật độ phân tử khí trong hộp giảm, áp suất trong hộp giảm, nhỏ hơn áp suất khí quyển bên ngoài. **Chọn C**
+
+Câu 6. Dùng nước đá ở 0 °C làm lạnh đồ uống hiệu quả hơn dùng cùng khối lượng nước lỏng ở 0 °C vì nước đá
+A. toả nhiệt lượng khi nóng chảy.
+B. có nhiệt độ thấp hơn nước lỏng.
+C. chứa ít nhiệt lượng hơn nước lỏng.
+*D. thu thêm nhiệt lượng để nóng chảy.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Ngoài phần nhiệt lượng để tăng nhiệt độ, nước đá còn thu nhiệt lượng $Q = \lambda m$ để nóng chảy nên làm lạnh tốt hơn. **Chọn D**
+
+Câu 7. Đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều không chịu tác dụng của lực từ khi đoạn dây
+A. đặt nằm ngang.
+*B. song song với các đường sức từ.
+C. vuông góc với các đường sức từ.
+D. đặt thẳng đứng.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+F = BIl sinα; khi dây song song với đường sức từ thì sinα = 0 nên F = 0. **Chọn B**
+
+Câu 8. Bị bỏng do hơi nước ở 100 °C thường nặng hơn bị bỏng do cùng khối lượng nước lỏng ở 100 °C vì hơi nước
+A. có nhiệt độ cao hơn nước lỏng.
+*B. toả thêm nhiệt lượng khi ngưng tụ trên da.
+C. thu nhiệt lượng khi ngưng tụ trên da.
+D. có nhiệt dung riêng lớn hơn nước lỏng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Hơi nước ngưng tụ thành nước toả nhiệt lượng Q = Lm rất lớn, sau đó nước nóng tiếp tục truyền nhiệt cho da. **Chọn B**
+
+Câu 9. Một khối khí dãn nở trong một xilanh cách nhiệt, đẩy pít-tông đi ra. Nội năng của khối khí
+*A. giảm do khối khí thực hiện công.
+B. tăng do khối khí nhận nhiệt lượng.
+C. tăng do khối khí nhận công.
+D. giảm do khối khí toả nhiệt lượng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Xilanh cách nhiệt nên Q = 0. Khí đẩy pít-tông, thực hiện công nên A \< 0, suy ra ΔU = A \< 0. **Chọn A**
+
+Câu 10. Một khối khí lí tưởng xác định được làm nóng ở thể tích không đổi. Phát biểu nào sau đây là đúng?
+A. Khối lượng riêng của khối khí giảm.
+B. Áp suất của khối khí giảm.
+*C. Tốc độ trung bình của các phân tử tăng.
+D. Mật độ phân tử tăng.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Nhiệt độ tăng nên động năng và tốc độ trung bình của phân tử tăng. **Chọn C**
+
+Câu 11. Đường sức từ của dòng điện chạy trong dây dẫn thẳng dài có dạng
+*A. các đường tròn đồng tâm nằm trong mặt phẳng vuông góc với dây.
+B. các đường thẳng vuông góc với dây.
+C. các đường xoắn ốc quanh dây.
+D. các đường thẳng song song với dây.
+Lời giải: **Kiến thức:** Đường sức là các đường tròn đồng tâm trong mặt phẳng vuông góc với dây.
+Đường sức từ của dòng điện thẳng là các đường tròn đồng tâm có tâm nằm trên dây, trong mặt phẳng vuông góc với dây. **Chọn A**
+
+Câu 12. Hiện tượng cảm ứng điện từ là cơ sở hoạt động của thiết bị nào sau đây?
+A. Ấm điện dùng dây nung.
+*B. Máy biến áp.
+C. Nhiệt kế thuỷ ngân.
+D. Bóng đèn sợi đốt.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Máy phát điện, máy biến áp, bếp từ hoạt động dựa trên hiện tượng cảm ứng điện từ. **Chọn B**
+
+Câu 13. Trường hợp nào sau đây nội năng của vật tăng chủ yếu do truyền nhiệt?
+A. Lưỡi cưa nóng lên khi đang cưa gỗ.
+B. Đồng xu nóng lên khi cọ xát lên mặt bàn.
+*C. Miếng sắt nóng lên khi đặt trên bếp lửa.
+D. Bơm xe đạp nóng lên khi bơm nhanh nhiều lần.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Truyền nhiệt là truyền năng lượng giữa hai vật có nhiệt độ khác nhau mà không thực hiện công. Các trường hợp cọ xát, nén khí là thực hiện công. **Chọn C**
+
+Câu 14. Khi phân tử khí lí tưởng va chạm với thành bình đứng yên, đại lượng nào sau đây của phân tử không đổi?
+*A. Động năng.
+B. Vận tốc.
+C. Hướng chuyển động.
+D. Động lượng.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Va chạm hoàn toàn đàn hồi nên tốc độ và động năng không đổi, nhưng hướng chuyển động thay đổi nên vận tốc và động lượng thay đổi. **Chọn A**
+
+Câu 15. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Vật có khối lượng càng lớn thì nhiệt dung riêng càng lớn.
+B. Nhiệt nóng chảy riêng là nhiệt lượng làm vật tăng nhiệt độ thêm 1 K.
+*C. Nhiệt dung riêng của một chất không phụ thuộc khối lượng của vật làm từ chất đó.
+D. Nhiệt hoá hơi riêng của nước tăng khi khối lượng nước tăng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt dung riêng $c = \frac{Q}{m\Delta T}$ tính cho 1 kg chất nên là đặc trưng của chất.
+Vật có khối lượng lớn hơn cần nhiệt lượng $Q$ lớn hơn tương ứng, nhưng $c$ không đổi. **Chọn C**
+
+Câu 16. Lốp xe ô tô được bơm căng vào buổi sáng, đến trưa nắng thì áp suất khí trong lốp tăng (coi thể tích lốp không đổi, không rò khí). Nguyên nhân là do
+*A. các phân tử khí va chạm vào thành lốp mạnh hơn và nhiều lần hơn.
+B. mật độ phân tử khí trong lốp tăng.
+C. số phân tử khí trong lốp tăng.
+D. khối lượng khí trong lốp tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ tăng làm tốc độ trung bình của phân tử tăng. Số phân tử, mật độ và khoảng cách trung bình không đổi. **Chọn A**
+
+Câu 17. Rút nhanh một nam châm ra khỏi cuộn dây kín, so với khi rút chậm, dòng điện cảm ứng trong cuộn dây có cường độ
+A. bằng không vì nam châm không chạm cuộn dây.
+B. lớn hơn vì điện trở cuộn dây giảm.
+*C. lớn hơn vì từ thông biến thiên nhanh hơn.
+D. nhỏ hơn vì từ thông biến thiên nhanh hơn.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Độ biến thiên từ thông như nhau nhưng xảy ra trong thời gian ngắn hơn nên suất điện động và dòng điện cảm ứng lớn hơn. **Chọn C**
+
+Câu 18. Khi từ thông qua một vòng dây dẫn kín đang giảm, từ trường của dòng điện cảm ứng
+A. làm từ thông biến thiên nhanh hơn.
+B. ngược chiều với từ trường ban đầu.
+C. vuông góc với từ trường ban đầu.
+*D. cùng chiều với từ trường ban đầu.
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+Từ trường cảm ứng chống lại sự biến thiên của từ thông: từ thông tăng thì ngược chiều, từ thông giảm thì cùng chiều với từ trường ban đầu. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Sóng điện từ được ứng dụng rộng rãi trong thông tin liên lạc. Năm 1887, Heinrich Hertz đã làm thí nghiệm phát và thu sóng điện từ, xác nhận dự đoán lí thuyết trước đó của Maxwell.
+a) Tại một điểm có sóng điện từ truyền qua theo phương thẳng đứng, cường độ điện trường có thể hướng thẳng đứng. (S)
+b) Ánh sáng nhìn thấy là sóng điện từ. (Đ)
+c) Sóng điện từ truyền được trong chân không. (Đ)
+d) Sóng điện từ không bị phản xạ khi gặp vật cản kim loại. (S)
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+**a) Sai.** Cường độ điện trường luôn vuông góc với phương truyền nên phải nằm ngang.
+**b) Đúng.** Ánh sáng nhìn thấy là một dải trong thang sóng điện từ.
+**c) Đúng.** Khác với sóng cơ, sóng điện từ không cần môi trường truyền.
+**d) Sai.** Kim loại phản xạ tốt sóng điện từ.
+
+Câu 2. Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pít-tông cách nhiệt có thể dịch chuyển không ma sát như hình vẽ. Mỗi ngăn chứa một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Dùng một dây điện trở nhỏ làm nóng khí ở ngăn 1, pít-tông dịch chuyển chậm về phía ngăn 2 rồi dừng lại.
+Hình: de/hinh/dudoan2027-de26-h1.png
+a) Nhiệt lượng khối khí ở ngăn 1 nhận được lớn hơn độ tăng nội năng của nó. (Đ)
+b) Nhiệt độ của khối khí ở ngăn 2 tăng. (Đ)
+c) Khi pít-tông dừng lại, áp suất khí ở ngăn 1 lớn hơn ở ngăn 2. (S)
+d) Mật độ phân tử khí ở ngăn 1 tăng. (S)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Đúng.** Khí ngăn 1 vừa tăng nội năng vừa thực hiện công lên pít-tông.
+**b) Đúng.** Ngăn 2 cách nhiệt (Q = 0) và nhận công nên nội năng, nhiệt độ tăng.
+**c) Sai.** Pít-tông cân bằng, không ma sát nên áp suất hai ngăn bằng nhau.
+**d) Sai.** Thể tích ngăn 1 tăng, số phân tử không đổi nên mật độ phân tử giảm.
+
+Câu 3. Năm 1896, Henri Becquerel để quên một mẫu muối uranium cạnh tấm phim ảnh được bọc kín trong ngăn kéo tối. Khi rửa phim, ông thấy phim bị đen ở chỗ đặt mẫu. Thí nghiệm lặp lại nhiều lần trong bóng tối và ở các nhiệt độ khác nhau đều cho kết quả tương tự.
+a) Muối uranium phát ra bức xạ do hấp thụ ánh sáng mặt trời trước đó. (S)
+b) Bức xạ phát ra từ muối uranium có thể xuyên qua lớp giấy bọc phim. (Đ)
+c) Hiện tượng này là do các hạt nhân uranium không bền tự phân rã. (Đ)
+d) Hiện tượng này là do phản ứng hoá học giữa muối uranium và giấy bọc phim. (S)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Sai.** Kết quả không thay đổi khi để mẫu trong tối lâu, chứng tỏ bức xạ tự phát.
+**b) Đúng.** Phim được bọc kín vẫn bị tác dụng.
+**c) Đúng.** Đó là hiện tượng phóng xạ tự nhiên.
+**d) Sai.** Phóng xạ xảy ra trong hạt nhân, không phải phản ứng hoá học.
+
+Câu 4. Nhóm học sinh muốn kiểm tra ý kiến: Nhiệt hoá hơi riêng của nước phụ thuộc vào khối lượng nước đem đun. Nhóm dùng dây nung công suất $P$ đun sôi nước trong cốc đặt trên cân như hình vẽ. Khi nước đã sôi, đo khối lượng nước hoá hơi $m$ trong thời gian $\Delta t$ rồi tính nhiệt hoá hơi riêng. Lặp lại thí nghiệm với các lượng nước ban đầu khác nhau, giữ nguyên $P$ và $\Delta t$.
+Kết quả cho thấy giá trị nhiệt hoá hơi riêng tính được gần như không đổi.
+Hình: de/hinh/dudoan2027-de26-h2.png
+a) Trong khi nước sôi, nhiệt độ của nước tăng nên số chỉ nhiệt kế tăng. (S)
+b) Chỉ cần bắt đầu đo ngay khi vừa bật dây nung, không cần chờ nước sôi. (S)
+c) Kết quả thí nghiệm không phù hợp với ý kiến đang được kiểm tra. (Đ)
+d) Độ giảm số chỉ của cân cho biết khối lượng nước đã hoá hơi. (Đ)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Sai.** Khi sôi ở áp suất không đổi, nhiệt độ của nước không đổi.
+**b) Sai.** Trước khi sôi, nhiệt lượng dùng để làm nóng nước nên không tính được nhiệt hoá hơi riêng.
+**c) Đúng.** Nhiệt hoá hơi riêng không thay đổi khi khối lượng nước đem đun thay đổi.
+**d) Đúng.** Hơi nước thoát ra khỏi cốc nên khối lượng còn lại trên cân giảm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Để làm nguội 0,320 kg trà nóng ở nhiệt độ 86,0 °C, người ta thả vào trà 0,070 kg nước đá ở 0 °C. Coi nhiệt dung riêng của trà bằng nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg. Bỏ qua sự trao đổi nhiệt với cốc và môi trường.
+Nhiệt lượng cần để làm nóng chảy hoàn toàn lượng nước đá trên là bao nhiêu kilôjun (kJ) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 23,4
+Lời giải: **Tóm tắt:** Trà: $m = 0,320$ kg, $t = 86,0$ °C; Nước đá: $m_{1} = 0,070$ kg ở 0 °C; $c = 4200$ J/(kg.K); $\lambda = 3,34.10^{5}$ J/kg.
+**Phân tích:** Nước đá đã ở nhiệt độ nóng chảy 0 °C nên nhiệt lượng nhận vào chỉ dùng để nóng chảy.
+**Bước 1.** Công thức tính nhiệt lượng làm nóng chảy hoàn toàn nước đá:
+$$Q_{1} = \lambda m_{1}$$
+**Bước 2.** Thay số:
+$$Q_{1} = 3,34.10^{5} \cdot 0,070 \approx 2,338.10^{4}\ J$$
+**Bước 3.** Đổi ra kilôjun:
+$$Q_{1} \approx 23,4\ kJ$$
+Hình: de/hinh/dudoan2027-de26-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Để làm nguội 0,320 kg trà nóng ở nhiệt độ 86,0 °C, người ta thả vào trà 0,070 kg nước đá ở 0 °C. Coi nhiệt dung riêng của trà bằng nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg. Bỏ qua sự trao đổi nhiệt với cốc và môi trường.
+Nhiệt độ của trà khi cân bằng nhiệt là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 56,3
+Lời giải: **Tóm tắt:** Trà: $m = 0,320$ kg, $t = 86,0$ °C; Nước đá: $m_{1} = 0,070$ kg ở 0 °C; $c = 4200$ J/(kg.K); $\lambda = 3,34.10^{5}$ J/kg.
+**Phân tích:** Trà toả nhiệt; nước đá thu nhiệt để nóng chảy, sau đó lượng nước tạo thành nóng lên đến $t_{cb}$.
+**Bước 1.** Nhiệt lượng trà toả ra:
+$$Q_{toả} = mc(t - t_{cb})$$
+**Bước 2.** Nhiệt lượng nước đá thu vào (nóng chảy rồi nóng lên):
+$$Q_{thu} = \lambda m_{1} + m_{1}c(t_{cb} - 0)$$
+**Bước 3.** Cân bằng nhiệt $Q_{toả} = Q_{thu}$ suy ra:
+$$t_{cb} = \frac{mct - \lambda m_{1}}{(m + m_{1})c}$$
+**Bước 4.** Thay số:
+$$t_{cb} = \frac{0,320 \cdot 4200 \cdot 86,0 - 3,34.10^{5} \cdot 0,070}{(0,320 + 0,070) \cdot 4200} \approx 56,3\ {^\circ}C$$
+**Bước 5.** Kiểm tra: $t_{cb} > 0$ °C nên nước đá tan hết, kết quả phù hợp.
+Hình: de/hinh/dudoan2027-de26-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Để đo từ trường Trái Đất, một nhóm học sinh dùng khung dây dẫn phẳng gồm 115 vòng, diện tích mỗi vòng 489 cm², quay đều với tốc độ góc 11,1 rad/s quanh trục thẳng đứng nằm trong mặt phẳng khung. Suất điện động cảm ứng trong khung có giá trị hiệu dụng 1,30 mV. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hợp với phương ngang góc 31,0°.
+Độ lớn cảm ứng từ của từ trường Trái Đất là bao nhiêu microtesla (μT) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 34,4
+Lời giải: **Tóm tắt:** $N = 115$ vòng; $S = 489$ cm² $= 489.10^{- 4}$ m²; $\omega = 11,1$ rad/s; $E = 1,30$ mV; góc giữa $B$ và phương ngang: $\beta = 31,0{^\circ}$.
+**Phân tích:** Trục quay thẳng đứng nên thành phần thẳng đứng của $B$ luôn song song mặt khung; chỉ thành phần nằm ngang $B_{n}$ gây ra từ thông biến thiên.
+**Bước 1.** Suất điện động cực đại:
+$$E_{0} = E\sqrt{2} = 1,30.10^{- 3} \cdot \sqrt{2} \approx 1,84.10^{- 3}\ V$$
+**Bước 2.** Chỉ thành phần nằm ngang $B_{n}$ gây ra suất điện động:
+$$E_{0} = NB_{n}S\omega$$
+**Bước 3.** Độ lớn thành phần nằm ngang:
+$$B_{n} = \frac{E_{0}}{NS\omega} = \frac{1,84.10^{- 3}}{115 \cdot 489.10^{- 4} \cdot 11,1} \approx 29,45.10^{- 6}\ T$$
+**Bước 4.** Độ lớn cảm ứng từ của Trái Đất ($B_{n} = B\, cos\ \beta$):
+$$B = \frac{B_{n}}{cos\ 31,0{^\circ}} = \frac{29,45.10^{- 6}}{cos\ 31,0{^\circ}} \approx 34,4.10^{- 6}\ T = 34,4\ \mu T$$
+Hình: de/hinh/dudoan2027-de26-h4.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Để đo từ trường Trái Đất, một nhóm học sinh dùng khung dây dẫn phẳng gồm 115 vòng, diện tích mỗi vòng 489 cm², quay đều với tốc độ góc 11,1 rad/s quanh trục thẳng đứng nằm trong mặt phẳng khung. Suất điện động cảm ứng trong khung có giá trị hiệu dụng 1,30 mV. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hợp với phương ngang góc 31,0°.
+Từ thông cực đại qua khung dây (gồm 115 vòng) có độ lớn bao nhiêu miliweber (mWb) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,17
+Lời giải: **Tóm tắt:** $N = 115$ vòng; $S = 489$ cm² $= 489.10^{- 4}$ m²; $\omega = 11,1$ rad/s; $E = 1,30$ mV; góc giữa $B$ và phương ngang: $\beta = 31,0{^\circ}$.
+**Phân tích:** Suất điện động cực đại và từ thông cực đại liên hệ bởi $E_{0} = \omega\Phi_{0}$.
+**Bước 1.** Suất điện động cực đại:
+$$E_{0} = E\sqrt{2} = 1,30.10^{- 3} \cdot \sqrt{2} \approx 1,84.10^{- 3}\ V$$
+**Bước 2.** Liên hệ giữa suất điện động cực đại và từ thông cực đại:
+$$E_{0} = \omega\Phi_{0} \Rightarrow \Phi_{0} = \frac{E_{0}}{\omega}$$
+**Bước 3.** Thay số:
+$$\Phi_{0} = \frac{1,84.10^{- 3}}{11,1} \approx 1,66.10^{- 4}\ Wb$$
+**Bước 4.** Đổi ra miliweber:
+$$\Phi_{0} \approx 0,17\ mWb$$
+Hình: de/hinh/dudoan2027-de26-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy điện hạt nhân có công suất phát điện 1120 MW, hiệu suất 37,0%. Mỗi hạt nhân uranium 235 phân hạch toả năng lượng trung bình $3,{20.10}^{- 11}$ J. Khối lượng mol của uranium 235 là 235 g/mol. Coi nhà máy hoạt động liên tục.
+Trong mỗi giây có $x{.10}^{19}$ hạt nhân uranium 235 phân hạch. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 9,46
+Lời giải: **Tóm tắt:** $P = 1120$ MW (điện); hiệu suất $H = 37,0\%$; Mỗi phân hạch toả $W = 3,20.10^{- 11}$ J.
+**Phân tích:** Chỉ một phần năng lượng phân hạch chuyển thành điện, nên công suất nhiệt lớn hơn công suất điện.
+**Bước 1.** Hiệu suất của nhà máy:
+$$H = \frac{P}{P_{n}}$$
+**Bước 2.** Công suất nhiệt (năng lượng phân hạch toả ra mỗi giây):
+$$P_{n} = \frac{P}{H} = \frac{1120.10^{6}}{0,370} \approx 3,027.10^{9}\ W$$
+**Bước 3.** Số hạt nhân phân hạch trong mỗi giây:
+$$n = \frac{P_{n}}{W} = \frac{3,027.10^{9}}{3,20.10^{- 11}} \approx 9,46.10^{19}\ hạt/s$$
+Hình: de/hinh/dudoan2027-de26-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một nhà máy điện hạt nhân có công suất phát điện 1120 MW, hiệu suất 37,0%. Mỗi hạt nhân uranium 235 phân hạch toả năng lượng trung bình $3,{20.10}^{- 11}$ J. Khối lượng mol của uranium 235 là 235 g/mol. Coi nhà máy hoạt động liên tục.
+Khối lượng uranium 235 bị phân hạch trong 27 ngày là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 86,1
+Lời giải: **Tóm tắt:** $P = 1120$ MW (điện); hiệu suất $H = 37,0\%$; Mỗi phân hạch toả $W = 3,20.10^{- 11}$ J; $M = 235$ g/mol; $t = 27$ ngày.
+**Phân tích:** Tìm tổng số hạt nhân phân hạch trong thời gian t rồi đổi sang khối lượng.
+**Bước 1.** Công suất nhiệt (năng lượng phân hạch toả ra mỗi giây):
+$$P_{n} = \frac{P}{H} = \frac{1120.10^{6}}{0,370} \approx 3,027.10^{9}\ W$$
+**Bước 2.** Số hạt nhân phân hạch trong mỗi giây:
+$$n = \frac{P_{n}}{W} = \frac{3,027.10^{9}}{3,20.10^{- 11}} \approx 9,46.10^{19}\ hạt/s$$
+**Bước 3.** Số hạt nhân phân hạch trong 27 ngày:
+$$N = n \cdot 27 \cdot 86400 \approx 2,21.10^{26}\ hạt$$
+**Bước 4.** Khối lượng uranium 235 bị phân hạch:
+$$m = \frac{N}{N_{A}}M = \frac{2,21.10^{26}}{6,02.10^{23}} \cdot 235.10^{- 3} \approx 86,1\ kg$$
+Hình: de/hinh/dudoan2027-de26-h5.png

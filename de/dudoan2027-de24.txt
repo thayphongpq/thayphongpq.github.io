@@ -1,0 +1,281 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 24
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Máy biến áp có thể biến đổi điện áp của
+A. dòng điện một chiều không đổi.
+B. pin mặt trời nối trực tiếp.
+C. mọi loại dòng điện.
+*D. dòng điện xoay chiều.
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+Cần từ thông biến thiên trong lõi máy biến áp nên chỉ dùng được với dòng điện biến thiên (xoay chiều). **Chọn D**
+
+Câu 2. Hiện tượng phóng xạ là quá trình
+A. có thể dừng lại bằng cách làm lạnh.
+*B. tự phát và ngẫu nhiên.
+C. chỉ xảy ra khi bị chiếu sáng.
+D. phụ thuộc mạnh vào nhiệt độ.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Phóng xạ xảy ra trong hạt nhân, tự phát, ngẫu nhiên, không chịu ảnh hưởng của các yếu tố bên ngoài như nhiệt độ, áp suất. **Chọn B**
+
+Câu 3. Chiếu xạ thực phẩm bằng tia gamma nhằm mục đích
+A. làm tăng khối lượng thực phẩm.
+B. làm thực phẩm chín nhanh hơn.
+C. biến thực phẩm thành chất phóng xạ.
+*D. tiêu diệt vi khuẩn, kéo dài thời gian bảo quản.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Tia gamma tiêu diệt vi khuẩn, nấm mốc trong thực phẩm và không làm thực phẩm trở thành chất phóng xạ. **Chọn D**
+
+Câu 4. Tại một điểm trong từ trường, kim nam châm nhỏ nằm cân bằng có trục nằm dọc theo hướng
+A. của trọng lực tại điểm đó.
+B. bất kì, không phụ thuộc từ trường.
+C. vuông góc với cảm ứng từ tại điểm đó.
+*D. của cảm ứng từ tại điểm đó.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Hướng của từ trường tại một điểm là hướng Nam -- Bắc của kim nam châm nhỏ nằm cân bằng tại điểm đó. **Chọn D**
+
+Câu 5. Phát biểu nào sau đây về các phân tử của một khối khí lí tưởng ở nhiệt độ không đổi là đúng?
+A. Các phân tử chỉ chuyển động về phía thành bình.
+*B. Các phân tử có tốc độ khác nhau.
+C. Mọi phân tử có cùng tốc độ.
+D. Các phân tử đẩy nhau khi đến gần thành bình.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Ở nhiệt độ xác định, tốc độ các phân tử phân bố trong một khoảng rộng. **Chọn B**
+
+Câu 6. Hai hạt nhân M và N có cùng số nucleon. Độ hụt khối của M lớn hơn của N. Phát biểu nào sau đây là đúng?
+*A. Hạt nhân M bền vững hơn hạt nhân N.
+B. Năng lượng liên kết riêng của hai hạt nhân bằng nhau.
+C. Năng lượng liên kết của M nhỏ hơn của N.
+D. Hạt nhân N bền vững hơn hạt nhân M.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Độ hụt khối lớn hơn thì năng lượng liên kết lớn hơn; cùng số nucleon nên năng lượng liên kết riêng của M lớn hơn, M bền hơn. **Chọn A**
+
+Câu 7. Khi một khối khí lí tưởng xác định được làm lạnh đẳng tích thì
+*A. áp suất của khối khí giảm.
+B. khối lượng riêng của khối khí giảm.
+C. khối khí nhận công.
+D. áp suất của khối khí tăng.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Thể tích không đổi nên mật độ, khoảng cách phân tử không đổi và không có công; áp suất tỉ lệ thuận với nhiệt độ tuyệt đối. **Chọn A**
+
+Câu 8. Khí thực có thể coi gần đúng là khí lí tưởng khi khí có
+A. thể tích rất nhỏ so với kích thước phân tử.
+B. áp suất rất lớn và nhiệt độ rất thấp.
+*C. áp suất thấp và nhiệt độ không quá thấp.
+D. mật độ phân tử rất lớn.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Khi áp suất thấp và nhiệt độ không quá thấp, các phân tử ở xa nhau, có thể bỏ qua kích thước và tương tác giữa chúng. **Chọn C**
+
+Câu 9. Đun nóng một khối thuỷ tinh (chất vô định hình) thì khối thuỷ tinh
+*A. mềm dần rồi chảy lỏng, nhiệt độ tăng liên tục.
+B. có nhiệt độ không đổi cho đến khi chảy hết.
+C. chuyển trực tiếp sang thể khí.
+D. cứng dần rồi vỡ vụn ở một nhiệt độ xác định.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Chất rắn vô định hình không có nhiệt độ nóng chảy xác định; khi bị nung nóng nó mềm dần rồi chảy lỏng trong khi nhiệt độ tiếp tục tăng. **Chọn A**
+
+Câu 10. Người ra nhiều mồ hôi khi vận động mạnh. Mồ hôi giúp cơ thể hạ nhiệt vì khi bay hơi, mồ hôi
+A. làm giảm nhiệt dung riêng của da.
+B. toả nhiệt lượng cho cơ thể.
+*C. nhận nhiệt lượng từ cơ thể.
+D. ngăn cơ thể nhận nhiệt lượng từ mặt trời.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Bay hơi là quá trình thu nhiệt lượng.
+Mồ hôi bay hơi thu nhiệt lượng $Q = Lm$ từ da nên cơ thể mát đi. **Chọn C**
+
+Câu 11. Độ lớn lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện trong từ trường đều
+A. tỉ lệ nghịch với cảm ứng từ.
+*B. lớn nhất khi đoạn dây vuông góc với đường sức từ.
+C. tỉ lệ nghịch với chiều dài đoạn dây.
+D. không phụ thuộc góc giữa đoạn dây và đường sức từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Độ lớn lực từ: $F = BI\ell\, sin\ \alpha$.
+$F$ lớn nhất khi $sin\ \alpha = 1$, tức $\alpha = 90{^\circ}$: đoạn dây vuông góc với đường sức từ. **Chọn B**
+
+Câu 12. Viên băng phiến (long não) để trong tủ quần áo nhỏ dần rồi hết mà không thấy chảy lỏng. Hiện tượng này là sự
+A. ngưng kết.
+B. ngưng tụ.
+C. đông đặc.
+*D. thăng hoa.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Viên băng phiến nhỏ dần mà không có giai đoạn chảy lỏng.
+Chất rắn chuyển trực tiếp sang thể khí như vậy gọi là sự thăng hoa (ngưng kết là quá trình ngược lại). **Chọn D**
+
+Câu 13. Đặt kim nam châm gần một dây dẫn thẳng. Khi cho dòng điện chạy qua dây dẫn, kim nam châm bị lệch. Hiện tượng này chứng tỏ
+A. dòng điện làm nóng kim nam châm.
+B. từ trường Trái Đất biến mất.
+*C. dòng điện gây ra từ trường xung quanh nó.
+D. dây dẫn trở thành nam châm vĩnh cửu.
+Lời giải: **Kiến thức:** Đường sức là các đường tròn đồng tâm trong mặt phẳng vuông góc với dây.
+Đây là thí nghiệm Oersted: dòng điện sinh ra từ trường, từ trường tác dụng lực lên kim nam châm. **Chọn C**
+
+Câu 14. Khi làm lạnh một khối khí trong bình kín có thể tích không đổi, nội năng của khối khí
+*A. giảm do toả nhiệt lượng.
+B. không đổi vì thể tích không đổi.
+C. giảm do thực hiện công.
+D. tăng vì áp suất khí giảm.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Thể tích không đổi nên A = 0, ΔU = Q: nội năng thay đổi chỉ do trao đổi nhiệt lượng. **Chọn A**
+
+Câu 15. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Giá trị hiệu dụng bằng một nửa giá trị cực đại.
+B. Giá trị hiệu dụng thay đổi liên tục theo thời gian.
+*C. Vôn kế xoay chiều chỉ giá trị hiệu dụng của điện áp.
+D. Giá trị tức thời luôn nhỏ hơn giá trị hiệu dụng.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Điện áp tức thời biến thiên rất nhanh nên kim không thể chỉ kịp.
+Các dụng cụ đo điện xoay chiều được chia độ theo giá trị hiệu dụng. **Chọn C**
+
+Câu 16. Hai vật X và Y làm từ cùng một chất, khối lượng của X lớn hơn của Y. Hai vật nhận nhiệt lượng bằng nhau và không chuyển thể. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ cuối của X chắc chắn thấp hơn của Y.
+B. Độ tăng nhiệt độ của hai vật bằng nhau.
+C. Độ tăng nhiệt độ của X lớn hơn của Y.
+*D. Độ tăng nhiệt độ của X nhỏ hơn của Y.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+$\Delta T = \frac{Q}{mc}$; cùng Q và c, vật có khối lượng lớn hơn có độ tăng nhiệt độ nhỏ hơn. Không biết nhiệt độ ban đầu nên không so sánh được nhiệt độ cuối. **Chọn D**
+
+Câu 17. Vào mùa đông ở vùng ôn đới, người ta đặt các thùng nước lớn trong hầm chứa rau để rau không bị đóng băng. Cách làm này dựa vào việc nước
+A. thu nhiệt lượng khi đông đặc.
+*B. toả nhiệt lượng khi đông đặc.
+C. bay hơi làm ấm không khí.
+D. ngăn không khí lạnh vào hầm.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Khi nước lạnh đi và đông đặc, nước toả ra nhiệt lượng làm nhiệt độ trong hầm giảm chậm. **Chọn B**
+
+Câu 18. Một căn phòng thông với bên ngoài được sưởi ấm (áp suất không khí trong phòng không đổi). Khi nhiệt độ trong phòng tăng, số phân tử không khí trong phòng
+A. không đổi vì áp suất không đổi.
+B. tăng vì không khí nở ra.
+*C. giảm vì một phần không khí thoát ra ngoài.
+D. tăng vì các phân tử chuyển động nhanh hơn.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+p, V không đổi, từ pV = nRT suy ra T tăng thì n giảm: một phần không khí thoát ra ngoài. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một hạt mang điện dương bay vào vùng có từ trường đều với vận tốc vuông góc với các đường sức từ. Trong từ trường, hạt chuyển động tròn đều. Bỏ qua trọng lực và lực cản.
+a) Lực từ tác dụng lên hạt luôn vuông góc với vận tốc của hạt. (Đ)
+b) Vận tốc của hạt không đổi vì lực từ không sinh công. (S)
+c) Nếu đổi chiều từ trường thì hạt bị lệch về phía ngược lại. (Đ)
+d) Gia tốc của hạt bằng không vì hạt chuyển động đều. (S)
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+**a) Đúng.** Lực từ đóng vai trò lực hướng tâm.
+**b) Sai.** Độ lớn vận tốc không đổi nhưng hướng thay đổi liên tục.
+**c) Đúng.** Lực từ đổi chiều khi đổi chiều cảm ứng từ.
+**d) Sai.** Chuyển động tròn đều có gia tốc hướng tâm khác không.
+
+Câu 2. Một bệnh viện dùng đồng vị phóng xạ technetium phát tia gamma, có chu kì bán rã khoảng vài giờ, để chẩn đoán bệnh. Chất này được tiêm vào cơ thể với lượng rất nhỏ, sau đó máy ghi tia gamma phát ra để tạo ảnh cơ quan cần khảo sát.
+a) Có thể dùng nam châm để điều khiển tia gamma đi đến cơ quan cần chụp. (S)
+b) Tia gamma được dùng vì có khả năng đâm xuyên ra ngoài cơ thể. (Đ)
+c) Trong cơ thể, chu kì bán rã của technetium ngắn hơn do nhiệt độ cơ thể cao. (S)
+d) Chu kì bán rã ngắn giúp giảm thời gian người bệnh bị chiếu xạ. (Đ)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Sai.** Tia gamma không mang điện nên không bị lệch trong từ trường.
+**b) Đúng.** Tia alpha, beta bị mô hấp thụ gần hết, máy bên ngoài khó ghi nhận.
+**c) Sai.** Chu kì bán rã không phụ thuộc nhiệt độ.
+**d) Đúng.** Độ phóng xạ trong cơ thể giảm nhanh.
+
+Câu 3. Khi hàn, người thợ dùng mỏ hàn điện làm nóng chảy một đoạn dây thiếc hàn rồi để nguội, thiếc đông đặc lại gắn chặt hai đầu dây đồng. Nhiệt độ của mỏ hàn cao hơn nhiệt độ nóng chảy của thiếc hàn nhưng thấp hơn nhiệt độ nóng chảy của đồng.
+a) Khi nguội đi và đông đặc, thiếc hàn toả nhiệt lượng ra xung quanh. (Đ)
+b) Khi đông đặc, thiếc hàn có nội năng tăng vì các phân tử liên kết chặt hơn. (S)
+c) Khi chạm vào mỏ hàn, dây thiếc hàn nhận nhiệt lượng rồi nóng chảy. (Đ)
+d) Khi thiếc hàn nóng chảy, các phân tử của nó đứng yên. (S)
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+**a) Đúng.** Đông đặc là quá trình toả nhiệt lượng.
+**b) Sai.** Thiếc toả nhiệt lượng nên nội năng giảm.
+**c) Đúng.** Mỏ hàn có nhiệt độ cao hơn nên truyền nhiệt lượng cho thiếc hàn.
+**d) Sai.** Các phân tử luôn chuyển động nhiệt không ngừng.
+
+Câu 4. Năm 1662, Robert Boyle công bố kết quả nghiên cứu về tính đàn hồi của không khí. Ông dùng ống hình chữ U có một nhánh kín chứa không khí, đổ dần thuỷ ngân vào nhánh hở và đo thể tích không khí ở nhánh kín ứng với các áp suất khác nhau. Ông thấy khi áp suất tăng bao nhiêu lần thì thể tích giảm bấy nhiêu lần.
+a) Kết quả của Boyle cho thấy áp suất tỉ lệ thuận với thể tích của khối khí. (S)
+b) Khi đổ thêm thuỷ ngân vào nhánh hở, áp suất của không khí ở nhánh kín tăng. (Đ)
+c) Theo mô hình động học phân tử, áp suất tăng là do mật độ phân tử tăng. (Đ)
+d) Nếu trong khi làm thí nghiệm không khí bị nóng lên thì tích $pV$ vẫn không đổi. (S)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** Áp suất tỉ lệ nghịch với thể tích.
+**b) Đúng.** Chênh lệch mực thuỷ ngân tăng nên áp suất tác dụng lên khối khí tăng.
+**c) Đúng.** Thể tích giảm nên mật độ phân tử tăng, số va chạm lên thành bình tăng.
+**d) Sai.** pV = nRT nên khi T tăng thì pV tăng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 17,5 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 45,5 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Áp suất khí trong lốp đã tăng thêm bao nhiêu phần trăm so với giá trị khuyến nghị (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 9,6
+Lời giải: **Tóm tắt:** $t_{1} = 17,5$ °C; $t_{2} = 45,5$ °C; Thể tích lốp không đổi.
+**Phân tích:** Thể tích và lượng khí không đổi: áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 17,5 + 273 = 290,5\ K;\ T_{2} = 45,5 + 273 = 318,5\ K$$
+**Bước 2.** Quá trình đẳng tích:
+$$\frac{p_{2}}{p_{1}} = \frac{T_{2}}{T_{1}} = \frac{318,5}{290,5} \approx 1,096$$
+**Bước 3.** Độ tăng tỉ đối của áp suất:
+$$\frac{p_{2} - p_{1}}{p_{1}} = (\frac{T_{2}}{T_{1}} - 1) \cdot 100\% \approx 9,6\%$$
+Hình: de/hinh/dudoan2027-de24-h1.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Trước khi khởi hành, áp suất khí trong lốp ô tô được điều chỉnh về giá trị khuyến nghị, khi đó nhiệt độ khí trong lốp là 17,5 °C. Sau một quãng đường dài, nhiệt độ khí trong lốp là 45,5 °C. Coi khí trong lốp là khí lí tưởng và thể tích lốp không đổi.
+Để áp suất khí trong lốp trở về giá trị khuyến nghị khi nhiệt độ vẫn là 45,5 °C, phải xả ra bao nhiêu phần trăm khối lượng khí có trong lốp trước khi xả (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 8,8
+Lời giải: **Tóm tắt:** $t_{1} = 17,5$ °C; $t_{2} = 45,5$ °C; Thể tích lốp không đổi.
+**Phân tích:** Ở cùng thể tích và nhiệt độ $T_{2}$, khối lượng khí trong lốp tỉ lệ thuận với áp suất.
+**Bước 1.** Đổi nhiệt độ sang thang Kelvin:
+$$T_{1} = 17,5 + 273 = 290,5\ K;\ T_{2} = 45,5 + 273 = 318,5\ K$$
+**Bước 2.** Khi lốp nóng lên (đẳng tích), áp suất tăng từ $p_{1}$ đến $p_{2}$:
+$$\frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}}$$
+**Bước 3.** Xả khí ở $T_{2}$ để áp suất trở về $p_{1}$. Cùng V và $T_{2}$ nên khối lượng còn lại $m\prime$ thoả mãn:
+$$\frac{m\prime}{m} = \frac{p_{1}}{p_{2}} = \frac{T_{1}}{T_{2}} = \frac{290,5}{318,5} \approx 0,912$$
+**Bước 4.** Phần trăm khối lượng khí phải xả:
+$$\frac{m - m\prime}{m} = (1 - \frac{T_{1}}{T_{2}}) \cdot 100\% \approx 8,8\%$$
+Hình: de/hinh/dudoan2027-de24-h1.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 1200 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 110 V, cuộn thứ cấp gồm 235 vòng nối với tải tiêu thụ công suất 61,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Điện áp hiệu dụng ở hai đầu cuộn thứ cấp là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de24-h2.png
+Đáp án: 21,5
+Lời giải: **Tóm tắt:** $N_{1} = 1200$ vòng; $U_{1} = 110$ V; $N_{2} = 235$ vòng; $P = 61,0$ W.
+**Phân tích:** Máy biến áp lí tưởng: tỉ số điện áp bằng tỉ số vòng dây.
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 110 \cdot \frac{235}{1200} \approx 21,5\ V$$
+Hình: de/hinh/dudoan2027-de24-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một máy biến áp lí tưởng dùng trong bộ sạc có cuộn sơ cấp gồm 1200 vòng nối với điện áp xoay chiều có giá trị hiệu dụng 110 V, cuộn thứ cấp gồm 235 vòng nối với tải tiêu thụ công suất 61,0 W. Coi cường độ dòng điện và điện áp ở cuộn thứ cấp cùng pha.
+Cường độ hiệu dụng của dòng điện trong cuộn thứ cấp là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de24-h2.png
+Đáp án: 2,83
+Lời giải: **Tóm tắt:** $N_{1} = 1200$ vòng; $U_{1} = 110$ V; $N_{2} = 235$ vòng; $P = 61,0$ W.
+**Phân tích:** Tìm $U_{2}$ rồi dùng $P = U_{2}I_{2}$ (dòng điện và điện áp cùng pha).
+**Bước 1.** Hệ thức của máy biến áp lí tưởng:
+$$\frac{U_{2}}{U_{1}} = \frac{N_{2}}{N_{1}}$$
+**Bước 2.** Điện áp hiệu dụng ở cuộn thứ cấp:
+$$U_{2} = U_{1}\frac{N_{2}}{N_{1}} = 110 \cdot \frac{235}{1200} \approx 21,54\ V$$
+**Bước 3.** Điện áp và dòng điện cùng pha nên $P = U_{2}I_{2}$, suy ra:
+$$I_{2} = \frac{P}{U_{2}} = \frac{61,0}{21,54} \approx 2,83\ A$$
+Hình: de/hinh/dudoan2027-de24-h3.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Hạt nhân $_{13}^{27}\text{Al}$ (nhôm 27) có khối lượng 26,9744 amu. Khối lượng của proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Lấy $1\text{ amu} = 931,5$ MeV/c²; $1\text{ MeV} = 1,{60.10}^{- 13}$ J.
+Năng lượng liên kết riêng của hạt nhân $_{13}^{27}\text{Al}$ là bao nhiêu MeV/nucleon (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 8,36
+Lời giải: **Tóm tắt:** Hạt nhân có $Z = 13$ proton, $A - Z = 14$ neutron; $m_{X} = 26,9744$ amu; $m_{p} = 1,0073$ amu; $m_{n} = 1,0087$ amu; 1 amu = 931,5 MeV/c².
+**Phân tích:** Tính độ hụt khối → năng lượng liên kết → chia cho số nucleon.
+**Bước 1.** Độ hụt khối của hạt nhân:
+$$\Delta m = Zm_{p} + (A - Z)m_{n} - m_{X} = 13 \cdot 1,0073 + 14 \cdot 1,0087 - 26,9744 = 0,2423\ amu$$
+**Bước 2.** Năng lượng liên kết của hạt nhân:
+$$W_{lk} = \Delta mc^{2} = 0,2423 \cdot 931,5 \approx 225,70\ MeV$$
+**Bước 3.** Năng lượng liên kết riêng:
+$$W_{lkr} = \frac{W_{lk}}{A} = \frac{225,70}{27} \approx 8,36\ MeV/nucleon$$
+Hình: de/hinh/dudoan2027-de24-h4.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Hạt nhân $_{13}^{27}\text{Al}$ (nhôm 27) có khối lượng 26,9744 amu. Khối lượng của proton và neutron lần lượt là 1,0073 amu và 1,0087 amu. Lấy $1\text{ amu} = 931,5$ MeV/c²; $1\text{ MeV} = 1,{60.10}^{- 13}$ J.
+Năng lượng tối thiểu cần cung cấp để tách toàn bộ hạt nhân trong 9,00 g nhôm 27 thành các nucleon riêng lẻ là $x{.10}^{12}$ J. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm). Coi khối lượng mol của nhôm 27 là 27 g/mol.
+Đáp án: 7,25
+Lời giải: **Tóm tắt:** Hạt nhân có $Z = 13$ proton, $A - Z = 14$ neutron; $m_{X} = 26,9744$ amu; $m_{p} = 1,0073$ amu; $m_{n} = 1,0087$ amu; 1 amu = 931,5 MeV/c²; $m = 9,00$ g; $M = 27$ g/mol.
+**Phân tích:** Năng lượng để tách một hạt nhân bằng năng lượng liên kết của nó; nhân với số hạt nhân.
+**Bước 1.** Độ hụt khối của hạt nhân:
+$$\Delta m = Zm_{p} + (A - Z)m_{n} - m_{X} = 13 \cdot 1,0073 + 14 \cdot 1,0087 - 26,9744 = 0,2423\ amu$$
+**Bước 2.** Năng lượng liên kết của hạt nhân:
+$$W_{lk} = \Delta mc^{2} = 0,2423 \cdot 931,5 \approx 225,70\ MeV$$
+**Bước 3.** Số hạt nhân trong 9,00 g:
+$$N = \frac{m}{M}N_{A} = \frac{9,00}{27} \cdot 6,02.10^{23} \approx 2,01.10^{23}\ hạt$$
+**Bước 4.** Năng lượng cần cung cấp:
+$$W = NW_{lk} = 2,01.10^{23} \cdot 225,70 \cdot 1,60.10^{- 13} \approx 7,25.10^{12}\ J$$
+Hình: de/hinh/dudoan2027-de24-h4.png

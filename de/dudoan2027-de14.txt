@@ -1,0 +1,281 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 14
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Đường sức từ của dòng điện chạy trong dây dẫn thẳng dài có dạng
+A. các đường thẳng vuông góc với dây.
+*B. các đường tròn đồng tâm nằm trong mặt phẳng vuông góc với dây.
+C. các đường xoắn ốc quanh dây.
+D. các đường tròn nằm trong mặt phẳng chứa dây.
+Lời giải: **Kiến thức:** Đường sức là các đường tròn đồng tâm trong mặt phẳng vuông góc với dây.
+Đường sức từ của dòng điện thẳng là các đường tròn đồng tâm có tâm nằm trên dây, trong mặt phẳng vuông góc với dây. **Chọn B**
+
+Câu 2. Phát biểu nào sau đây về sự truyền nhiệt là đúng?
+A. Năng lượng nhiệt tự truyền từ vật lạnh hơn sang vật nóng hơn.
+B. Khi cân bằng nhiệt, hai vật có nội năng bằng nhau.
+*C. Khi hai vật cân bằng nhiệt, chúng có cùng nhiệt độ.
+D. Năng lượng nhiệt tự truyền từ vật có nội năng lớn sang vật có nội năng nhỏ.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Khi nhiệt độ bằng nhau, không còn sự truyền năng lượng nhiệt giữa hai vật. **Chọn C**
+
+Câu 3. Để tăng từ thông cực đại qua một khung dây phẳng đặt trong từ trường đều, có thể
+A. đặt mặt phẳng khung song song với đường sức từ.
+B. thay khung bằng dây dẫn điện kém hơn.
+C. tăng điện trở khung dây.
+*D. tăng diện tích khung dây.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Φ₀ = NBS nên tăng diện tích, số vòng dây hoặc cảm ứng từ thì từ thông cực đại tăng. **Chọn D**
+
+Câu 4. Đại lượng nào sau đây có đơn vị là J/kg?
+A. Nhiệt dung riêng.
+B. Nội năng.
+*C. Nhiệt hoá hơi riêng.
+D. Nhiệt lượng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt nóng chảy riêng $\lambda = \frac{Q}{m}$ và nhiệt hoá hơi riêng $L = \frac{Q}{m}$ có đơn vị J/kg. **Chọn C**
+
+Câu 5. Trường hợp nào sau đây trong vòng dây dẫn kín không có dòng điện cảm ứng?
+A. Bóp méo vòng dây đặt trong từ trường của nam châm.
+B. Quay vòng dây trong từ trường của nam châm.
+*C. Nam châm và vòng dây đứng yên so với nhau.
+D. Đưa vòng dây ra xa nam châm.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Nam châm và vòng dây đứng yên so với nhau thì từ thông qua vòng dây không đổi nên không có dòng điện cảm ứng. **Chọn C**
+
+Câu 6. Khi nhiệt độ tuyệt đối của một khối khí lí tưởng tăng thì
+*A. trung bình của bình phương tốc độ phân tử tăng.
+B. số phân tử của khối khí tăng.
+C. mọi phân tử đều có cùng tốc độ lớn hơn.
+D. khối lượng của các phân tử tăng.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+$\frac{1}{2}m\overline{v^{2}} = \frac{3}{2}kT$ nên T tăng thì $\overline{v^{2}}$ tăng. Các phân tử vẫn có tốc độ khác nhau. **Chọn A**
+
+Câu 7. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+A. Khối khí không trao đổi nhiệt vì nhiệt độ không đổi.
+*B. Số va chạm của phân tử lên một đơn vị diện tích thành bình trong một giây giảm.
+C. Nội năng của khối khí giảm.
+D. Tốc độ trung bình của các phân tử giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Mật độ phân tử giảm, tốc độ trung bình không đổi nên số va chạm giảm, áp suất giảm. **Chọn B**
+
+Câu 8. La bàn chỉ hướng Bắc -- Nam vì kim la bàn chịu tác dụng của
+*A. từ trường Trái Đất.
+B. ánh sáng mặt trời.
+C. điện trường của khí quyển.
+D. trọng trường Trái Đất.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Kim la bàn là một nam châm nhỏ, định hướng theo từ trường Trái Đất. **Chọn A**
+
+Câu 9. Theo mô hình động học phân tử chất khí, áp suất của khí lên thành bình là do các phân tử khí
+*A. va chạm vào thành bình.
+B. có trọng lượng đè lên đáy bình.
+C. va chạm với nhau.
+D. đẩy nhau khi ở xa nhau.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Các phân tử khí chuyển động hỗn loạn, va chạm vào thành bình và tác dụng lực lên thành bình, tạo ra áp suất. **Chọn A**
+
+Câu 10. Rút nhanh một nam châm ra khỏi cuộn dây kín, so với khi rút chậm, dòng điện cảm ứng trong cuộn dây có cường độ
+A. như nhau vì độ biến thiên từ thông như nhau.
+B. bằng không vì nam châm không chạm cuộn dây.
+C. nhỏ hơn vì từ thông biến thiên nhanh hơn.
+*D. lớn hơn vì từ thông biến thiên nhanh hơn.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Độ biến thiên từ thông như nhau nhưng xảy ra trong thời gian ngắn hơn nên suất điện động và dòng điện cảm ứng lớn hơn. **Chọn D**
+
+Câu 11. Trong thí nghiệm đo nhiệt dung riêng của nước, que khuấy được dùng để
+A. cung cấp thêm nhiệt lượng cho nước.
+*B. nhiệt độ của nước đồng đều trong toàn bình.
+C. làm giảm nhiệt dung riêng của nước.
+D. làm nước bay hơi nhanh hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Khuấy đều giúp nhiệt độ của nước đồng đều nên số chỉ nhiệt kế phản ánh đúng nhiệt độ của toàn khối nước. **Chọn B**
+
+Câu 12. Một viên nước đá rơi từ trên cao xuống sàn cứng thì tan một phần. Trong quá trình va chạm, phần nước đá tan do
+A. viên nước đá chứa sẵn nhiệt lượng.
+B. nhiệt độ nóng chảy của nước đá giảm mạnh.
+C. sàn thực hiện công làm giảm nội năng của nước đá.
+*D. cơ năng của viên nước đá chuyển hoá thành nội năng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khi va chạm, cơ năng của viên nước đá giảm, chuyển hoá thành nội năng, làm một phần nước đá nóng chảy. **Chọn D**
+
+Câu 13. Bọt khí nổi từ đáy hồ lên mặt nước thì to dần (coi nhiệt độ không đổi). Nguyên nhân là do trong khi bọt khí nổi lên
+A. khối lượng riêng của khí trong bọt tăng.
+*B. áp suất của nước tác dụng lên bọt khí giảm.
+C. áp suất của nước tác dụng lên bọt khí tăng.
+D. các phân tử khí trong bọt nở ra.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Càng lên cao áp suất của nước càng giảm; nhiệt độ không đổi nên theo định luật Boyle thể tích bọt khí tăng. **Chọn B**
+
+Câu 14. Hai bình kín chứa hai khí lí tưởng khác nhau có cùng nhiệt độ. Phân tử của hai khí có cùng
+A. động lượng trung bình về độ lớn.
+B. trung bình của bình phương tốc độ.
+*C. động năng tịnh tiến trung bình.
+D. tốc độ trung bình.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Động năng tịnh tiến trung bình $\frac{3}{2}kT$ chỉ phụ thuộc nhiệt độ. Khối lượng phân tử khác nhau nên tốc độ khác nhau. **Chọn C**
+
+Câu 15. Để đo nhiệt độ của nước trong cốc bằng nhiệt kế, cần chờ một thời gian rồi mới đọc số chỉ để
+A. nhiệt kế nóng hơn nước một chút.
+B. nước trong cốc ngừng bay hơi.
+*C. nhiệt kế và nước cân bằng nhiệt với nhau.
+D. nhiệt độ của nước bằng nhiệt độ phòng.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Nhiệt kế chỉ đúng nhiệt độ của nước khi hai vật ở trạng thái cân bằng nhiệt, tức có cùng nhiệt độ. **Chọn C**
+
+Câu 16. Phanh điện từ trên tàu cao tốc dùng nam châm điện đặt gần đĩa kim loại đang quay. Đĩa bị hãm lại là do
+A. lực ma sát giữa nam châm và đĩa.
+B. đĩa kim loại bị nóng chảy.
+C. nam châm hút đĩa đứng yên bằng lực tĩnh điện.
+*D. dòng điện Foucault trong đĩa chịu lực từ cản trở chuyển động.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Đĩa quay trong từ trường xuất hiện dòng điện Foucault; lực từ tác dụng lên dòng điện này chống lại chuyển động của đĩa. **Chọn D**
+
+Câu 17. Một hạt tích điện chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+*A. Lực từ làm thay đổi hướng vận tốc của hạt.
+B. Vận tốc của hạt không đổi.
+C. Động năng của hạt giảm dần.
+D. Lực từ sinh công dương.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ luôn vuông góc với vận tốc nên không sinh công: tốc độ, động năng không đổi; hướng của vận tốc và động lượng thay đổi liên tục. **Chọn A**
+
+Câu 18. Hoà một lượng nước nóng vào một lượng nước lạnh trong bình cách nhiệt. Bỏ qua sự trao đổi nhiệt với bình. Phát biểu nào sau đây là đúng?
+*A. Nhiệt lượng nước nóng toả ra bằng nhiệt lượng nước lạnh thu vào.
+B. Khi cân bằng, hai lượng nước có nội năng bằng nhau.
+C. Nhiệt độ cân bằng luôn bằng trung bình cộng hai nhiệt độ ban đầu.
+D. Nhiệt độ cân bằng không phụ thuộc khối lượng của hai lượng nước.
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+Theo bảo toàn năng lượng, nhiệt lượng toả ra bằng nhiệt lượng thu vào. Độ biến thiên nhiệt độ của mỗi lượng nước còn phụ thuộc khối lượng của nó. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hai thanh ray dẫn điện song song nằm trên mặt phẳng nghiêng góc θ so với phương ngang. Một thanh kim loại khối lượng $m$, chiều dài $\ell$ đặt nằm ngang, vuông góc với hai ray và có thể trượt không ma sát trên ray. Hệ thống đặt trong từ trường đều có cảm ứng từ $\overrightarrow{B}$ thẳng đứng, tại nơi có gia tốc trọng trường $g$ như hình vẽ. Khi trong thanh có dòng điện không đổi $I$ chạy qua, thanh đứng yên.
+Hình: de/hinh/dudoan2027-de14-h1.png
+a) Độ lớn lực từ tác dụng lên thanh là $BI\ell\sin\theta$. (S)
+b) Nếu đổi chiều dòng điện thì thanh vẫn đứng yên. (S)
+c) Nếu tăng cường độ dòng điện thì thanh trượt lên phía trên. (Đ)
+d) Khi thanh cân bằng, $BI\ell = mg\tan\theta$. (Đ)
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+**a) Sai.** Thanh vuông góc với cảm ứng từ nên F = BIℓ.
+**b) Sai.** Lực từ đổi chiều, cùng với trọng lực làm thanh trượt xuống.
+**c) Đúng.** Thành phần lực từ dọc theo mặt nghiêng lớn hơn thành phần trọng lực nên thanh trượt lên.
+**d) Đúng.** Chiếu lên phương mặt phẳng nghiêng: BIℓ cosθ = mg sinθ.
+
+Câu 2. Sóng điện từ được ứng dụng rộng rãi trong thông tin liên lạc. Năm 1887, Heinrich Hertz đã làm thí nghiệm phát và thu sóng điện từ, xác nhận dự đoán lí thuyết trước đó của Maxwell.
+a) Sóng điện từ truyền được trong chân không. (Đ)
+b) Sóng điện từ không bị phản xạ khi gặp vật cản kim loại. (S)
+c) Sóng điện từ là sóng dọc vì cảm ứng từ dao động dọc theo phương truyền sóng. (S)
+d) Tại một điểm có sóng điện từ truyền qua, cường độ điện trường và cảm ứng từ dao động cùng pha. (Đ)
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+**a) Đúng.** Khác với sóng cơ, sóng điện từ không cần môi trường truyền.
+**b) Sai.** Kim loại phản xạ tốt sóng điện từ.
+**c) Sai.** E và B đều vuông góc với phương truyền nên sóng điện từ là sóng ngang.
+**d) Đúng.** E và B tại một điểm luôn cùng pha.
+
+Câu 3. Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pít-tông cách nhiệt có thể dịch chuyển không ma sát như hình vẽ. Mỗi ngăn chứa một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Dùng một dây điện trở nhỏ làm nóng khí ở ngăn 1, pít-tông dịch chuyển chậm về phía ngăn 2 rồi dừng lại.
+Hình: de/hinh/dudoan2027-de14-h2.png
+a) Mật độ phân tử khí ở ngăn 1 tăng. (S)
+b) Nhiệt độ của khối khí ở ngăn 2 tăng. (Đ)
+c) Nhiệt lượng khối khí ở ngăn 1 nhận được lớn hơn độ tăng nội năng của nó. (Đ)
+d) Khi pít-tông dừng lại, áp suất khí ở cả hai ngăn đều lớn hơn ban đầu. (Đ)
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+**a) Sai.** Thể tích ngăn 1 tăng, số phân tử không đổi nên mật độ phân tử giảm.
+**b) Đúng.** Ngăn 2 cách nhiệt (Q = 0) và nhận công nên nội năng, nhiệt độ tăng.
+**c) Đúng.** Khí ngăn 1 vừa tăng nội năng vừa thực hiện công lên pít-tông.
+**d) Đúng.** Ngăn 2 bị nén, nóng lên nên áp suất tăng; áp suất ngăn 1 bằng áp suất ngăn 2.
+
+Câu 4. Đun hai cốc nước giống nhau bằng hai bếp giống nhau. Cốc X chứa lượng nước ít hơn cốc Y. Ban đầu nước trong hai cốc có cùng nhiệt độ. Bỏ qua nhiệt lượng hao phí và sự bay hơi trước khi sôi.
+a) Trong khi nước đang sôi, động năng trung bình của các phân tử nước tăng dần. (S)
+b) Khi cùng đang sôi, trong cùng thời gian, khối lượng nước hoá hơi ở hai cốc bằng nhau. (Đ)
+c) Nhiệt dung riêng của nước trong cốc Y lớn hơn trong cốc X. (S)
+d) Khi nước ở cả hai cốc bắt đầu sôi, nước trong cốc Y đã nhận nhiệt lượng nhiều hơn. (Đ)
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+**a) Sai.** Nhiệt độ không đổi nên động năng trung bình của các phân tử không đổi.
+**b) Đúng.** Nhiệt lượng nhận như nhau, m = Q/L nên lượng nước hoá hơi như nhau.
+**c) Sai.** Nhiệt dung riêng là đặc trưng của nước, không phụ thuộc khối lượng.
+**d) Đúng.** Q = mcΔT, cùng ΔT, cốc Y có khối lượng lớn hơn nên cần nhiệt lượng lớn hơn.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một ấm điện có công suất 1900 W dùng để đun 1,95 kg nước ở nhiệt độ 21,0 °C. Biết 81% điện năng tiêu thụ chuyển thành nhiệt lượng cung cấp cho nước. Nước sôi ở 100 °C. Nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg.
+Thời gian đun từ lúc đầu đến khi nước bắt đầu sôi là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 7,01
+Lời giải: **Tóm tắt:** $P = 1900$ W; hiệu suất $H = 81\%$; $m = 1,95$ kg nước ở $21,0$ °C; $c = 4200$ J/(kg.K); $L = 2,26.10^{6}$ J/kg.
+**Phân tích:** Nhiệt lượng nước cần để nóng đến 100 °C do phần công suất có ích cung cấp.
+**Bước 1.** Nhiệt lượng cần để nước nóng đến 100 °C:
+$$Q = mc\Delta t = 1,95 \cdot 4200 \cdot (100 - 21,0) \approx 6,470.10^{5}\ J$$
+**Bước 2.** Công suất nhiệt nước nhận được:
+$$P_{i} = HP = 0,81 \cdot 1900 = 1539\ W$$
+**Bước 3.** Thời gian đun:
+$$\tau = \frac{Q}{HP} = \frac{6,470.10^{5}}{1539} \approx 420,4\ s \approx 7,01\ phút$$
+Hình: de/hinh/dudoan2027-de14-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một ấm điện có công suất 1900 W dùng để đun 1,95 kg nước ở nhiệt độ 21,0 °C. Biết 81% điện năng tiêu thụ chuyển thành nhiệt lượng cung cấp cho nước. Nước sôi ở 100 °C. Nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt hoá hơi riêng của nước ở 100 °C là $2,{26.10}^{6}$ J/kg.
+Do quên tắt ấm, nước tiếp tục sôi. Tính từ lúc nước bắt đầu sôi, sau bao nhiêu phút thì có 120 g nước hoá hơi (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,94
+Lời giải: **Tóm tắt:** $P = 1900$ W; hiệu suất $H = 81\%$; $m = 1,95$ kg nước ở $21,0$ °C; $c = 4200$ J/(kg.K); $L = 2,26.10^{6}$ J/kg; Khối lượng nước hoá hơi: $m\prime = 120$ g $= 0,120$ kg.
+**Phân tích:** Khi sôi, toàn bộ nhiệt lượng có ích dùng để nước hoá hơi ở 100 °C.
+**Bước 1.** Nhiệt lượng làm hoá hơi nước:
+$$Q\prime = m\prime L = 0,120 \cdot 2,26.10^{6} \approx 2,712.10^{5}\ J$$
+**Bước 2.** Công suất nhiệt nước nhận được:
+$$P_{i} = HP = 0,81 \cdot 1900 = 1539\ W$$
+**Bước 3.** Thời gian nước sôi:
+$$\tau\prime = \frac{Q\prime}{HP} = \frac{2,712.10^{5}}{1539} \approx 176,2\ s \approx 2,94\ phút$$
+Hình: de/hinh/dudoan2027-de14-h4.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một thợ lặn mang bình khí nén có dung tích 11,5 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $3,{80.10}^{5}$ Pa, không khí trong bình có áp suất $1,{80.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 26,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Khối lượng không khí trong bình khi bắt đầu làm việc là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,42
+Lời giải: **Tóm tắt:** Bình: $V = 11,5$ lít $= 11,5.10^{- 3}$ m³; $p_{1} = 1,80.10^{7}$ Pa; Nhiệt độ $26,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 3,80.10^{5}$ Pa.
+**Phân tích:** Áp dụng phương trình trạng thái $pV = nRT$ để tìm số mol, rồi đổi sang khối lượng.
+**Bước 1.** Nhiệt độ tuyệt đối của không khí trong bình:
+$$T = 26,0 + 273 = 299\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol không khí trong bình:
+$$n = \frac{p_{1}V}{RT} = \frac{1,80.10^{7} \cdot 11,5.10^{- 3}}{8,31 \cdot 299} \approx 83,31\ mol$$
+**Bước 3.** Khối lượng không khí trong bình:
+$$m = nM = 83,31 \cdot 29,0.10^{- 3} \approx 2,42\ kg$$
+Hình: de/hinh/dudoan2027-de14-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một thợ lặn mang bình khí nén có dung tích 11,5 lít. Khi bắt đầu làm việc ở độ sâu mà nước có áp suất $3,{80.10}^{5}$ Pa, không khí trong bình có áp suất $1,{80.10}^{7}$ Pa. Nhiệt độ của không khí trong bình và của không khí thợ lặn hít vào luôn là 26,0 °C. Coi không khí là khí lí tưởng có khối lượng mol 29,0 g/mol.
+Mỗi phút thợ lặn hít vào 23,0 lít không khí ở áp suất $3,{80.10}^{5}$ Pa. Để an toàn, thợ lặn phải bắt đầu nổi lên khi áp suất khí trong bình giảm còn $5,{00.10}^{6}$ Pa. Thời gian làm việc tối đa là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 17,1
+Lời giải: **Tóm tắt:** Bình: $V = 11,5$ lít $= 11,5.10^{- 3}$ m³; $p_{1} = 1,80.10^{7}$ Pa; Nhiệt độ $26,0$ °C (không đổi); $M = 29,0$ g/mol; Áp suất nước ở độ sâu làm việc: $p = 3,80.10^{5}$ Pa; Mỗi phút hít $23,0$ lít ở áp suất $p$; dừng khi $p_{2} = 5,00.10^{6}$ Pa.
+**Phân tích:** Nhiệt độ không đổi nên số mol khí tỉ lệ với tích $pV$: lượng khí đã dùng ứng với phần áp suất giảm $(p_{1} - p_{2})$ của bình.
+**Bước 1.** Độ giảm áp suất cho phép của khí trong bình:
+$$p_{1} - p_{2} = 1,80.10^{7} - 5,00.10^{6} = 1,300.10^{7}\ Pa$$
+**Bước 2.** Gọi $V\prime$ là thể tích lượng khí đã dùng ở áp suất $p$ của nước. Nhiệt độ không đổi nên:
+$$(p_{1} - p_{2})V = pV\prime$$
+**Bước 3.** Thể tích khí đã dùng:
+$$V\prime = \frac{(p_{1} - p_{2})V}{p} = \frac{1,300.10^{7} \cdot 11,5}{3,80.10^{5}} \approx 393,4\ lít$$
+**Bước 4.** Thời gian làm việc tối đa:
+$$t = \frac{V\prime}{23,0} = \frac{393,4}{23,0} \approx 17,1\ phút$$
+Hình: de/hinh/dudoan2027-de14-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Để đo từ trường Trái Đất, một nhóm học sinh dùng khung dây dẫn phẳng gồm 142 vòng, diện tích mỗi vòng 314 cm², quay đều với tốc độ góc 25,4 rad/s quanh trục thẳng đứng nằm trong mặt phẳng khung. Suất điện động cảm ứng trong khung có giá trị hiệu dụng 2,55 mV. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hợp với phương ngang góc 29,0°.
+Độ lớn cảm ứng từ của từ trường Trái Đất là bao nhiêu microtesla (μT) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 36,4
+Lời giải: **Tóm tắt:** $N = 142$ vòng; $S = 314$ cm² $= 314.10^{- 4}$ m²; $\omega = 25,4$ rad/s; $E = 2,55$ mV; góc giữa $B$ và phương ngang: $\beta = 29,0{^\circ}$.
+**Phân tích:** Trục quay thẳng đứng nên thành phần thẳng đứng của $B$ luôn song song mặt khung; chỉ thành phần nằm ngang $B_{n}$ gây ra từ thông biến thiên.
+**Bước 1.** Suất điện động cực đại:
+$$E_{0} = E\sqrt{2} = 2,55.10^{- 3} \cdot \sqrt{2} \approx 3,61.10^{- 3}\ V$$
+**Bước 2.** Chỉ thành phần nằm ngang $B_{n}$ gây ra suất điện động:
+$$E_{0} = NB_{n}S\omega$$
+**Bước 3.** Độ lớn thành phần nằm ngang:
+$$B_{n} = \frac{E_{0}}{NS\omega} = \frac{3,61.10^{- 3}}{142 \cdot 314.10^{- 4} \cdot 25,4} \approx 31,84.10^{- 6}\ T$$
+**Bước 4.** Độ lớn cảm ứng từ của Trái Đất ($B_{n} = B\, cos\ \beta$):
+$$B = \frac{B_{n}}{cos\ 29,0{^\circ}} = \frac{31,84.10^{- 6}}{cos\ 29,0{^\circ}} \approx 36,4.10^{- 6}\ T = 36,4\ \mu T$$
+Hình: de/hinh/dudoan2027-de14-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Để đo từ trường Trái Đất, một nhóm học sinh dùng khung dây dẫn phẳng gồm 142 vòng, diện tích mỗi vòng 314 cm², quay đều với tốc độ góc 25,4 rad/s quanh trục thẳng đứng nằm trong mặt phẳng khung. Suất điện động cảm ứng trong khung có giá trị hiệu dụng 2,55 mV. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hợp với phương ngang góc 29,0°.
+Từ thông cực đại qua khung dây (gồm 142 vòng) có độ lớn bao nhiêu miliweber (mWb) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,14
+Lời giải: **Tóm tắt:** $N = 142$ vòng; $S = 314$ cm² $= 314.10^{- 4}$ m²; $\omega = 25,4$ rad/s; $E = 2,55$ mV; góc giữa $B$ và phương ngang: $\beta = 29,0{^\circ}$.
+**Phân tích:** Suất điện động cực đại và từ thông cực đại liên hệ bởi $E_{0} = \omega\Phi_{0}$.
+**Bước 1.** Suất điện động cực đại:
+$$E_{0} = E\sqrt{2} = 2,55.10^{- 3} \cdot \sqrt{2} \approx 3,61.10^{- 3}\ V$$
+**Bước 2.** Liên hệ giữa suất điện động cực đại và từ thông cực đại:
+$$E_{0} = \omega\Phi_{0} \Rightarrow \Phi_{0} = \frac{E_{0}}{\omega}$$
+**Bước 3.** Thay số:
+$$\Phi_{0} = \frac{3,61.10^{- 3}}{25,4} \approx 1,42.10^{- 4}\ Wb$$
+**Bước 4.** Đổi ra miliweber:
+$$\Phi_{0} \approx 0,14\ mWb$$
+Hình: de/hinh/dudoan2027-de14-h7.png

@@ -1,0 +1,284 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 07
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Đơn vị của nhiệt dung riêng trong hệ SI là
+*A. J/(kg.K).
+B. J/kg.
+C. J.kg/K.
+D. J.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Từ $c = \frac{Q}{m\Delta T}$: đơn vị của $Q$ là J, của $m$ là kg, của $\Delta T$ là K.
+Vậy đơn vị của nhiệt dung riêng là J/(kg.K); còn J/kg là đơn vị của nhiệt nóng chảy riêng, nhiệt hoá hơi riêng. **Chọn A**
+
+Câu 2. Một mol khí lí tưởng bất kì chứa cùng một
+A. thể tích ở mọi điều kiện.
+*B. số phân tử.
+C. áp suất ở mọi điều kiện.
+D. nội năng ở mọi nhiệt độ.
+Lời giải: **Kiến thức:** 1 mol chất bất kì chứa $N_{A} = 6,02.10^{23}$ phân tử; hằng số Boltzmann $k = R/N_{A}$.
+Một mol chất bất kì chứa số phân tử bằng số Avogadro; thể tích và áp suất còn phụ thuộc điều kiện. **Chọn B**
+
+Câu 3. Phát biểu nào sau đây về sự chuyển thể là đúng?
+A. Khi đông đặc, nhiệt độ của chất kết tinh tăng dần.
+B. Khi hoá hơi, khoảng cách trung bình giữa các phân tử giảm.
+C. Khi sôi, nhiệt độ của chất lỏng tăng dần.
+*D. Khi ngưng tụ, chất toả nhiệt lượng ra môi trường.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Khi hoá hơi, chất thu nhiệt lượng để các phân tử tách ra xa nhau.
+Ngưng tụ là quá trình ngược với hoá hơi nên chất toả nhiệt lượng ra môi trường. **Chọn D**
+
+Câu 4. Nội năng của một khối khí lí tưởng xác định chỉ phụ thuộc vào
+A. thể tích của khối khí.
+*B. nhiệt độ của khối khí.
+C. áp suất và thể tích của khối khí khi nhiệt độ không đổi.
+D. áp suất của khối khí.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Khí lí tưởng không có thế năng tương tác phân tử nên nội năng chỉ gồm động năng phân tử, phụ thuộc nhiệt độ. **Chọn B**
+
+Câu 5. Nội năng của một vật là
+A. năng lượng mà vật nhận được khi bị nung nóng.
+*B. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+C. tổng động năng và thế năng trọng trường của vật.
+D. động năng của vật khi vật chuyển động.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Nội năng là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật. **Chọn B**
+
+Câu 6. Theo mô hình động học phân tử, ở thể lỏng, các phân tử
+A. dao động quanh các vị trí cân bằng cố định.
+B. sắp xếp có trật tự và đứng yên tại chỗ.
+*C. dao động quanh các vị trí cân bằng không cố định.
+D. ở rất xa nhau so với kích thước của chúng.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể lỏng, các phân tử dao động quanh vị trí cân bằng, các vị trí này di chuyển được nên chất lỏng có thể tích xác định nhưng không có hình dạng riêng. **Chọn C**
+
+Câu 7. Phát biểu nào sau đây về thang nhiệt độ Kelvin là đúng?
+A. Nhiệt độ 0 K là nhiệt độ của nước đá đang tan.
+B. Nước sôi ở 100 K khi áp suất là áp suất tiêu chuẩn.
+C. Nhiệt độ trong thang này có thể có giá trị âm.
+*D. Nhiệt độ thấp nhất có thể có là 0 K.
+Lời giải: **Kiến thức:** $T$ (K) = $t$ (°C) + 273; độ không tuyệt đối 0 K là nhiệt độ thấp nhất.
+0 K là độ không tuyệt đối, nhiệt độ thấp nhất mà các vật có thể có; không có nhiệt độ âm trong thang Kelvin. **Chọn D**
+
+Câu 8. Trong một xilanh, khí lí tưởng nhận nhiệt lượng ở áp suất không đổi. Độ tăng nội năng của khí
+A. bằng không vì áp suất không đổi.
+B. bằng nhiệt lượng khí nhận được.
+*C. nhỏ hơn nhiệt lượng khí nhận được.
+D. bằng công khí thực hiện trong mọi trường hợp.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Khí dãn nở và thực hiện công nên chỉ một phần nhiệt lượng nhận được làm tăng nội năng. **Chọn C**
+
+Câu 9. Nếu trong thí nghiệm kiểm chứng định luật Boyle, khí bị rò ra ngoài khi nén thì tích pV
+A. tăng dần theo các lần nén.
+*B. giảm dần theo các lần nén.
+C. vẫn không đổi.
+D. bằng không ở lần đo cuối.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Phương trình trạng thái: $pV = nRT$.
+Nhiệt độ không đổi, khí rò ra ngoài làm số mol $n$ giảm nên tích $pV$ giảm dần. **Chọn B**
+
+Câu 10. Trong quá trình dãn nở đẳng nhiệt của một khối khí lí tưởng, khối khí
+A. toả nhiệt lượng và nhận công có độ lớn bằng nhau.
+B. có nội năng giảm vì thực hiện công.
+C. không trao đổi nhiệt vì nhiệt độ không đổi.
+*D. nhận nhiệt lượng và thực hiện công có độ lớn bằng nhau.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Nhiệt độ không đổi nên ΔU = 0, suy ra Q = −A. Khí dãn nở thực hiện công (A \< 0) nên Q > 0 và có độ lớn bằng công. **Chọn D**
+
+Câu 11. Khi leo lên núi cao, túi bánh kín chứa khí bị phồng căng hơn vì ở trên cao
+*A. áp suất khí quyển bên ngoài túi nhỏ hơn.
+B. nhiệt độ khí trong túi tăng rất nhiều.
+C. số phân tử khí trong túi nhiều hơn.
+D. bánh trong túi thăng hoa.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Áp suất khí quyển giảm theo độ cao nên khí trong túi dãn nở, làm túi phồng lên. **Chọn A**
+
+Câu 12. Nhỏ một giọt mực vào cốc nước nóng và một giọt mực giống hệt vào cốc nước lạnh. Mực trong cốc nước nóng loang nhanh hơn vì trong nước nóng
+A. lực tương tác giữa các phân tử bằng không.
+B. có nhiều phân tử nước hơn.
+*C. các phân tử chuyển động nhanh hơn.
+D. các phân tử có khối lượng nhỏ hơn.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Nhiệt độ cao thì các phân tử nước và mực chuyển động nhanh hơn nên hiện tượng khuếch tán xảy ra nhanh hơn. **Chọn C**
+
+Câu 13. Bơm một lượng khí vào bình kín rỗng thì khí luôn chiếm toàn bộ thể tích của bình. Nguyên nhân là do các phân tử khí
+*A. chuyển động hỗn loạn và lực tương tác giữa chúng rất yếu.
+B. bị thành bình hút về mọi phía.
+C. có khối lượng riêng nhỏ hơn thành bình.
+D. luôn đẩy nhau với lực rất mạnh.
+Lời giải: **Kiến thức:** Phân tử càng gần nhau thì lực tương tác càng mạnh: mạnh nhất ở thể rắn, yếu nhất ở thể khí.
+Ở thể khí, các phân tử ở xa nhau, lực tương tác rất yếu nên chuyển động hỗn loạn về mọi phía và chiếm toàn bộ thể tích bình. **Chọn A**
+
+Câu 14. Lấy hai thìa giống hệt nhau, một thìa ở nhiệt độ phòng nhúng vào cốc nước nóng, một thìa cọ xát lên vải. Cả hai thìa đều nóng lên. Phát biểu nào sau đây là đúng?
+A. Chỉ thìa nhúng nước nóng có nội năng tăng.
+B. Cả hai thìa đều nhận công.
+C. Cả hai thìa đều nhận nhiệt lượng từ nước nóng hoặc vải.
+*D. Nội năng của cả hai thìa đều tăng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Nội năng tăng bằng hai cách khác nhau: truyền nhiệt (nhúng nước nóng) và thực hiện công (cọ xát). **Chọn D**
+
+Câu 15. Một cục nước đá đang tan trong cốc nước, cả hai cùng ở 0 °C, đặt trong phòng ấm. Khi nước đá chưa tan hết, nhiệt độ của nước trong cốc
+A. tăng dần vì cốc nhận nhiệt lượng từ phòng.
+B. tăng rồi giảm cho đến khi nước đá tan hết.
+*C. không đổi vì nhiệt lượng nhận từ phòng dùng để làm tan nước đá.
+D. giảm dần vì nước đá thu nhiệt lượng của nước.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Khi còn nước đá, nhiệt lượng nhận từ phòng dùng để làm nóng chảy nước đá nên nhiệt độ hỗn hợp giữ ở 0 °C. **Chọn C**
+
+Câu 16. Đun cùng một lượng nước đến sôi bằng hai bếp có công suất khác nhau, trong cùng điều kiện. Khi nước đang sôi, với bếp có công suất lớn hơn thì
+*A. nước hoá hơi nhanh hơn, nhiệt độ sôi như nhau.
+B. nước hoá hơi như nhau, nhiệt độ sôi như nhau.
+C. nước hoá hơi như nhau, nhiệt độ sôi cao hơn.
+D. nước hoá hơi nhanh hơn, nhiệt độ sôi cao hơn.
+Lời giải: **Kiến thức:** Khi sôi nhiệt độ không đổi; nhiệt độ sôi phụ thuộc áp suất trên mặt thoáng.
+Nhiệt độ sôi phụ thuộc áp suất, không phụ thuộc công suất bếp. Công suất lớn hơn thì mỗi giây nước nhận nhiều nhiệt lượng hơn nên hoá hơi nhanh hơn. **Chọn A**
+
+Câu 17. Trộn hai khí lí tưởng ở cùng nhiệt độ vào một bình kín. Khi cân bằng nhiệt, phân tử của khí có khối lượng phân tử nhỏ hơn có
+A. tốc độ trung bình nhỏ hơn.
+B. nhiệt độ cao hơn.
+C. động năng trung bình nhỏ hơn.
+*D. tốc độ trung bình lớn hơn.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Cùng nhiệt độ nên động năng tịnh tiến trung bình bằng nhau; phân tử nặng hơn có tốc độ trung bình nhỏ hơn. **Chọn D**
+
+Câu 18. Hai khối khí lí tưởng có cùng số mol và cùng nhiệt độ. Khối khí 1 có áp suất lớn hơn khối khí 2. Phát biểu nào sau đây là đúng?
+A. Khối khí có khối lượng mol lớn hơn thì có áp suất lớn hơn.
+*B. Thể tích của khối khí 1 nhỏ hơn của khối khí 2.
+C. Thể tích của khối khí 1 lớn hơn của khối khí 2.
+D. Số phân tử của khối khí 1 nhiều hơn của khối khí 2.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Từ pV = nRT với cùng n: cùng T thì p tỉ lệ nghịch với V; cùng V thì p tỉ lệ thuận với T. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh đo nhiệt nóng chảy riêng của nước đá bằng phễu chứa nước đá đang tan, dây điện trở đặt trong phễu, cốc hứng nước và cân điện tử như hình vẽ. Thí nghiệm gồm hai giai đoạn có thời gian bằng nhau:
+Giai đoạn 1: chưa cấp điện, xác định khối lượng $m_{1}$ của nước chảy vào cốc.
+Giai đoạn 2: cấp điện cho dây điện trở với công suất $P$ trong khoảng thời gian $\Delta t$, xác định khối lượng $m_{2}$ của nước chảy vào cốc.
+Coi lượng nước đá tan do nhận nhiệt lượng từ môi trường trong hai giai đoạn là như nhau.
+Hình: de/hinh/dudoan2027-de07-h1.png
+a) Giai đoạn 1 giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả đo. (Đ)
+b) Nhiệt nóng chảy riêng của nước đá được tính bằng $\lambda = \frac{P\Delta t}{m_{2}}$. (S)
+c) Ở giai đoạn 1, nước đá tan do nhận nhiệt lượng từ môi trường. (Đ)
+d) Nếu tăng công suất của dây điện trở thì nhiệt nóng chảy riêng của nước đá tăng. (S)
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+**a) Đúng.** Biết m₁ thì trừ được phần nước đá tan do môi trường.
+**b) Sai.** Phải loại phần nước đá tan do môi trường: λ = PΔt/(m₂ − m₁).
+**c) Đúng.** Chưa cấp điện nên nhiệt lượng làm tan nước đá là từ môi trường xung quanh.
+**d) Sai.** Nhiệt nóng chảy riêng là đặc trưng của chất, không phụ thuộc công suất.
+
+Câu 2. Ở vùng biển, vào ban ngày trời nắng, không khí trên đất liền nóng hơn trên mặt biển; vào ban đêm thì ngược lại. Hiện tượng này liên quan đến việc nhiệt dung riêng của nước lớn hơn nhiều so với nhiệt dung riêng của đất, cát. Xét những khối lượng đất và nước bằng nhau.
+a) Nhiệt dung riêng của nước vào ban ngày lớn hơn vào ban đêm nhiều lần. (S)
+b) Khi nhận cùng nhiệt lượng, đất nóng lên nhiều hơn nước. (Đ)
+c) Nước biển lâu nóng hơn vì nước không nhận năng lượng từ ánh sáng mặt trời. (S)
+d) Ban đêm, nước biển giữ ấm lâu hơn đất liền. (Đ)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Sai.** Nhiệt dung riêng là đặc trưng của chất, gần như không đổi.
+**b) Đúng.** Cùng Q và m, chất có c nhỏ hơn có ΔT lớn hơn.
+**c) Sai.** Nước vẫn nhận năng lượng, chỉ tăng nhiệt độ ít hơn do nhiệt dung riêng lớn.
+**d) Đúng.** Cùng nhiệt lượng toả ra, nước giảm nhiệt độ ít hơn đất.
+
+Câu 3. Để kiểm tra dự đoán "Ở áp suất không đổi, thể tích của một khối khí tăng khi nhiệt độ tăng", một nhóm học sinh dùng xilanh có pít-tông nhẹ, dịch chuyển không ma sát, chứa một khối khí và nhúng xilanh vào các cốc nước có nhiệt độ khác nhau như hình vẽ. Ở mỗi nhiệt độ, chờ pít-tông đứng yên rồi đọc thể tích khí.
+Kết quả cho thấy thể tích khí càng lớn khi nhiệt độ nước càng cao.
+Hình: de/hinh/dudoan2027-de07-h2.png
+a) Khi nóng lên và dãn nở, khối khí thực hiện công đẩy pít-tông. (Đ)
+b) Khi nhiệt độ tăng, thể tích khí tăng do kích thước các phân tử khí tăng. (S)
+c) Cần chờ một thời gian để khí trong xilanh có nhiệt độ bằng nhiệt độ của nước. (Đ)
+d) Khi chuyển từ cốc nước nóng sang cốc nước lạnh, khối khí nhận nhiệt lượng từ nước. (S)
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+**a) Đúng.** Thể tích tăng nên khí thực hiện công.
+**b) Sai.** Kích thước phân tử không đổi; khoảng cách trung bình giữa các phân tử tăng.
+**c) Đúng.** Phải đạt cân bằng nhiệt thì nhiệt độ khí mới bằng nhiệt độ đọc trên nhiệt kế.
+**d) Sai.** Khí nóng hơn nước lạnh nên toả nhiệt lượng cho nước.
+
+Câu 4. Một ống thuỷ tinh tiết diện nhỏ, đều, một đầu kín, bên trong có một cột không khí được ngăn với bên ngoài bởi một giọt thuỷ ngân. Lần lượt đặt ống nằm ngang (vị trí 1), thẳng đứng miệng ống hướng lên (vị trí 2), thẳng đứng miệng ống hướng xuống (vị trí 3) như hình vẽ. Nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Hình: de/hinh/dudoan2027-de07-h3.png
+a) Chiều dài cột không khí ở vị trí 3 lớn hơn ở vị trí 1. (Đ)
+b) Khi chuyển từ vị trí 1 sang vị trí 2, động năng trung bình của các phân tử khí tăng. (S)
+c) Mật độ phân tử của không khí trong ống ở ba vị trí như nhau. (S)
+d) Ở vị trí 2, áp suất cột không khí trong ống lớn hơn áp suất khí quyển. (Đ)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Đúng.** Ở vị trí 3 áp suất khí nhỏ hơn áp suất khí quyển nên thể tích lớn hơn.
+**b) Sai.** Nhiệt độ không đổi nên động năng trung bình không đổi.
+**c) Sai.** Thể tích khác nhau, số phân tử không đổi nên mật độ khác nhau.
+**d) Đúng.** Khí ở dưới phải đỡ thêm trọng lượng giọt thuỷ ngân.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một máy nước nóng năng lượng mặt trời có diện tích thu ánh sáng 3,50 m². Cường độ ánh sáng mặt trời chiếu vuông góc vào tấm thu là 810 W/m². Biết 72% năng lượng ánh sáng chiếu tới được dùng để làm nóng 230 kg nước trong bình. Nhiệt dung riêng của nước là 4200 J/(kg.K).
+Nhiệt lượng nước nhận được trong một giờ là bao nhiêu megajun (MJ) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 7,35
+Lời giải: **Tóm tắt:** $S = 3,50$ m²; $I = 810$ W/m²; hiệu suất $72\%$; $m = 230$ kg; $c = 4200$ J/(kg.K).
+**Phân tích:** Tính công suất có ích của tấm thu rồi nhân với thời gian.
+**Bước 1.** Công suất nhiệt nước nhận được:
+$$P = H \cdot I \cdot S = 0,72 \cdot 810 \cdot 3,50 \approx 2041,2\ W$$
+**Bước 2.** Nhiệt lượng nước nhận được trong $t = 1$ h $= 3600$ s:
+$$Q = Pt = 2041,2 \cdot 3600 \approx 7,348.10^{6}\ J$$
+**Bước 3.** Đổi ra megajun:
+$$Q \approx 7,35\ MJ$$
+Hình: de/hinh/dudoan2027-de07-h4.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một máy nước nóng năng lượng mặt trời có diện tích thu ánh sáng 3,50 m². Cường độ ánh sáng mặt trời chiếu vuông góc vào tấm thu là 810 W/m². Biết 72% năng lượng ánh sáng chiếu tới được dùng để làm nóng 230 kg nước trong bình. Nhiệt dung riêng của nước là 4200 J/(kg.K).
+Để nước trong bình tăng thêm 29,0 °C cần chiếu sáng trong bao nhiêu giờ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,81
+Lời giải: **Tóm tắt:** $S = 3,50$ m²; $I = 810$ W/m²; hiệu suất $72\%$; $m = 230$ kg; $c = 4200$ J/(kg.K); $\Delta t = 29,0$ °C.
+**Phân tích:** Nhiệt lượng cần để đun nước chia cho công suất có ích.
+**Bước 1.** Công suất nhiệt nước nhận được:
+$$P = H \cdot I \cdot S = 0,72 \cdot 810 \cdot 3,50 \approx 2041,2\ W$$
+**Bước 2.** Nhiệt lượng nước cần nhận:
+$$Q\prime = mc\Delta t = 230 \cdot 4200 \cdot 29,0 \approx 2,801.10^{7}\ J$$
+**Bước 3.** Thời gian chiếu sáng:
+$$t = \frac{Q\prime}{P} = \frac{2,801.10^{7}}{2041,2} \approx 13724\ s \approx 3,81\ giờ$$
+Hình: de/hinh/dudoan2027-de07-h4.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 145,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 41,0 lít, nhiệt độ của khí là 54,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Số mol khí nitrogen tạo thành là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,35
+Lời giải: **Tóm tắt:** $m = 145,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 41,0$ lít $= 41,0.10^{- 3}$ m³; $t = 54,0$ °C.
+**Phân tích:** Dùng tỉ lệ số mol của phản ứng phân huỷ.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{145,0}{65,0} \approx 2,231\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 2,231 \approx 3,35\ mol$$
+Hình: de/hinh/dudoan2027-de07-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Túi khí trên ô tô được bơm căng nhờ phản ứng phân huỷ sodium azide $\text{NaN}_{3}$: cứ 2 mol $\text{NaN}_{3}$ tạo ra 3 mol khí nitrogen. Một túi khí chứa 145,0 g $\text{NaN}_{3}$ (khối lượng mol 65,0 g/mol). Khi túi phồng tối đa, thể tích của túi là 41,0 lít, nhiệt độ của khí là 54,0 °C. Coi nitrogen là khí lí tưởng, ban đầu trong túi không có khí và toàn bộ $\text{NaN}_{3}$ bị phân huỷ.
+Áp suất khí nitrogen trong túi khi phồng tối đa là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 2,22
+Lời giải: **Tóm tắt:** $m = 145,0$ g NaN₃; $M = 65,0$ g/mol; 2 mol NaN₃ tạo ra 3 mol N₂; $V = 41,0$ lít $= 41,0.10^{- 3}$ m³; $t = 54,0$ °C.
+**Phân tích:** Có số mol khí, áp dụng phương trình trạng thái cho khí trong túi.
+**Bước 1.** Số mol NaN₃ bị phân huỷ:
+$$n_{0} = \frac{m}{M} = \frac{145,0}{65,0} \approx 2,231\ mol$$
+**Bước 2.** Theo tỉ lệ 2 mol NaN₃ → 3 mol N₂, số mol khí nitrogen:
+$$n = \frac{3}{2}n_{0} = \frac{3}{2} \cdot 2,231 \approx 3,346\ mol$$
+**Bước 3.** Nhiệt độ tuyệt đối của khí:
+$$T = 54,0 + 273 = 327\ K$$
+**Bước 4.** Áp suất khí trong túi:
+$$p = \frac{nRT}{V} = \frac{3,346 \cdot 8,31 \cdot 327}{41,0.10^{- 3}} \approx 2,22.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de07-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 5,10 lít. Mỗi lần bơm đưa được 0,21 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Sau 10 lần bơm, áp suất khí trong bóng là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,41
+Lời giải: **Tóm tắt:** $V = 5,10$ lít (không đổi); mỗi lần bơm $v = 0,21$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; $N = 10$ lần.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Áp suất khí trong bóng:
+$$p = p_{0}(1 + \frac{Nv}{V})$$
+**Bước 3.** Thay số:
+$$p = 1,00.10^{5} \cdot (1 + \frac{10 \cdot 0,21}{5,10}) \approx 1,41.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de07-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 5,10 lít. Mỗi lần bơm đưa được 0,21 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Cần bơm ít nhất bao nhiêu lần để áp suất khí trong bóng đạt $2,{20.10}^{5}$ Pa?
+Đáp án: 30
+Lời giải: **Tóm tắt:** $V = 5,10$ lít (không đổi); mỗi lần bơm $v = 0,21$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; Áp suất cần đạt: $p = 2,20.10^{5}$ Pa.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Số lần bơm:
+$$N = \frac{(p - p_{0})V}{p_{0}v}$$
+**Bước 3.** Thay số:
+$$N = \frac{(2,20.10^{5} - 1,00.10^{5}) \cdot 5,10}{1,00.10^{5} \cdot 0,21} \approx 29,14$$
+**Bước 4.** Số lần bơm là số nguyên và phải đạt ít nhất áp suất trên nên cần ít nhất $30$ lần.
+Hình: de/hinh/dudoan2027-de07-h7.png

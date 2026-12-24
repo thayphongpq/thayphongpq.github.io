@@ -1,0 +1,289 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 25
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Hằng số Boltzmann k được xác định bởi hệ thức
+A. $k = RN_{A}$.
+B. $k = \frac{N_{A}}{R}$.
+C. $k = \frac{R}{T}$.
+*D. $k = \frac{R}{N_{A}}$.
+Lời giải: **Kiến thức:** 1 mol chất bất kì chứa $N_{A} = 6,02.10^{23}$ phân tử; hằng số Boltzmann $k = R/N_{A}$.
+Hằng số Boltzmann bằng tỉ số giữa hằng số khí lí tưởng R và số Avogadro. **Chọn D**
+
+Câu 2. Phản ứng tổng hợp hạt nhân cần nhiệt độ rất cao để các hạt nhân
+A. có khối lượng lớn hơn.
+B. chuyển động chậm lại.
+C. giảm lực hạt nhân giữa chúng.
+*D. có động năng đủ lớn thắng lực đẩy tĩnh điện.
+Lời giải: **Kiến thức:** Hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn ở nhiệt độ rất cao, toả năng lượng.
+Các hạt nhân mang điện dương đẩy nhau; ở nhiệt độ rất cao chúng có động năng lớn để đến gần nhau trong phạm vi tác dụng của lực hạt nhân. **Chọn D**
+
+Câu 3. Để tăng từ thông cực đại qua một khung dây phẳng đặt trong từ trường đều, có thể
+A. tăng khối lượng khung dây.
+B. tăng điện trở khung dây.
+*C. tăng diện tích khung dây.
+D. đặt mặt phẳng khung song song với đường sức từ.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Φ₀ = NBS nên tăng diện tích, số vòng dây hoặc cảm ứng từ thì từ thông cực đại tăng. **Chọn C**
+
+Câu 4. Đặc điểm nào sau đây chỉ có ở chất rắn kết tinh mà không có ở chất rắn vô định hình?
+*A. Có nhiệt độ nóng chảy xác định.
+B. Có các phân tử luôn dao động nhiệt.
+C. Có khối lượng riêng xác định.
+D. Có thể tích xác định.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Chất rắn kết tinh có nhiệt độ nóng chảy xác định ở một áp suất xác định, chất rắn vô định hình thì không. **Chọn A**
+
+Câu 5. Phát biểu nào sau đây về sự chuyển thể là đúng?
+*A. Nội năng của khối chất tăng trong khi nó đang nóng chảy.
+B. Khi ngưng tụ, chất thu nhiệt lượng từ môi trường.
+C. Khi nóng chảy, chất rắn toả nhiệt lượng ra môi trường.
+D. Sự bay hơi chỉ xảy ra ở nhiệt độ sôi.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Khối chất nhận nhiệt lượng, thế năng phân tử tăng nên nội năng tăng. **Chọn A**
+
+Câu 6. Trong phản ứng phân hạch dây chuyền, các hạt trực tiếp gây ra các phân hạch tiếp theo là
+A. proton.
+*B. neutron.
+C. photon.
+D. hạt alpha.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Mỗi phân hạch giải phóng một số neutron, các neutron này gây ra các phân hạch tiếp theo. **Chọn B**
+
+Câu 7. Dòng điện xoay chiều chạy qua một điện trở. Trong một chu kì, dòng điện
+A. không toả nhiệt trên điện trở.
+B. có cường độ luôn bằng giá trị hiệu dụng.
+*C. đổi chiều hai lần.
+D. không đổi chiều.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Trong một chu kì cường độ dòng điện đổi dấu hai lần nên dòng điện đổi chiều hai lần. **Chọn C**
+
+Câu 8. Phát biểu nào sau đây về nhiệt dung riêng, nhiệt nóng chảy riêng và nhiệt hoá hơi riêng là đúng?
+A. Các chất khác nhau có nhiệt hoá hơi riêng bằng nhau.
+B. Vật có khối lượng càng lớn thì nhiệt dung riêng càng lớn.
+*C. Nhiệt lượng làm hoá hơi hoàn toàn chất lỏng ở nhiệt độ sôi tỉ lệ thuận với khối lượng của nó.
+D. Nhiệt nóng chảy riêng là nhiệt lượng làm vật tăng nhiệt độ thêm 1 K.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt lượng làm hoá hơi hoàn toàn chất lỏng ở nhiệt độ sôi: $Q = Lm$.
+$L$ là đặc trưng của chất (không phụ thuộc khối lượng) nên $Q$ tỉ lệ thuận với $m$. **Chọn C**
+
+Câu 9. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Tốc độ của hạt giảm dần.
+*B. Lực từ không sinh công.
+C. Lực từ sinh công làm hạt chuyển động nhanh dần.
+D. Gia tốc của hạt không đổi.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ luôn vuông góc với vận tốc của hạt nên công của lực từ bằng không.
+Vận tốc và động lượng của hạt có độ lớn không đổi nhưng hướng thay đổi liên tục. **Chọn B**
+
+Câu 10. Phát biểu nào sau đây về áp suất của khối khí lí tưởng trong bình kín là đúng?
+A. Áp suất bằng không khi khối khí ở trạng thái cân bằng nhiệt.
+*B. Áp suất giảm khi một phần khí thoát ra ở nhiệt độ không đổi.
+C. Áp suất chỉ phụ thuộc kích thước của phân tử khí.
+D. Áp suất không phụ thuộc nhiệt độ của khí.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Số phân tử giảm, thể tích không đổi nên mật độ phân tử giảm, áp suất giảm. **Chọn B**
+
+Câu 11. Khi trời rất lạnh, thở vào mặt kính cửa sổ thì mặt kính bị mờ đi vì
+*A. hơi nước trong hơi thở ngưng tụ trên mặt kính.
+B. hơi thở làm mặt kính bay hơi.
+C. không khí trong phòng bị đông đặc.
+D. mặt kính nóng chảy một phần.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước trong hơi thở gặp mặt kính lạnh ngưng tụ thành các giọt nước nhỏ làm kính mờ. **Chọn A**
+
+Câu 12. Nung nóng một khối kim loại nhưng chưa đến nhiệt độ nóng chảy. Nhiệt lượng khối kim loại nhận được chủ yếu làm tăng
+*A. động năng của các phân tử.
+B. khối lượng của các phân tử.
+C. số phân tử.
+D. lực liên kết giữa các phân tử.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Ở thể rắn, khi chưa nóng chảy, nhiệt lượng nhận được làm nhiệt độ tăng, tức làm tăng động năng dao động của các phân tử. **Chọn A**
+
+Câu 13. Hai vòng dây dẫn kín cùng kích thước, làm từ hai kim loại khác nhau, đặt trong cùng từ trường biến thiên như nhau. Vòng dây có điện trở lớn hơn có
+A. từ thông qua vòng dây nhỏ hơn.
+*B. cường độ dòng điện cảm ứng nhỏ hơn.
+C. cường độ dòng điện cảm ứng lớn hơn.
+D. suất điện động cảm ứng lớn hơn.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Suất điện động cảm ứng như nhau vì tốc độ biến thiên từ thông như nhau; $i = \frac{e}{R}$ nên điện trở lớn hơn thì dòng điện nhỏ hơn. **Chọn B**
+
+Câu 14. Trong không khí ở nhiệt độ phòng có oxygen và hydrogen. Phân tử hydrogen có khối lượng nhỏ hơn phân tử oxygen. Các phân tử hydrogen có
+*A. tốc độ trung bình lớn hơn các phân tử oxygen.
+B. động năng trung bình lớn hơn các phân tử oxygen.
+C. động năng trung bình nhỏ hơn các phân tử oxygen.
+D. nhiệt độ thấp hơn các phân tử oxygen.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Cùng nhiệt độ nên động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ hơn có tốc độ trung bình lớn hơn. **Chọn A**
+
+Câu 15. Một khối khí lí tưởng xác định được làm nóng ở thể tích không đổi. Phát biểu nào sau đây là đúng?
+A. Áp suất của khối khí giảm.
+B. Khoảng cách trung bình giữa các phân tử tăng.
+*C. Khoảng cách trung bình giữa các phân tử không đổi.
+D. Khối lượng riêng của khối khí giảm.
+Lời giải: **Kiến thức:** Thể tích không đổi: $p/T$ = hằng số; $A = 0$ nên $\Delta U = Q$.
+Thể tích và số phân tử không đổi nên mật độ phân tử không đổi.
+Vì vậy khoảng cách trung bình giữa các phân tử không đổi; áp suất tăng do phân tử chuyển động nhanh hơn. **Chọn C**
+
+Câu 16. Trong các tia alpha, beta và gamma có trong phóng xạ tự nhiên, tia có khả năng đâm xuyên mạnh nhất là tia
+A. alpha và beta như nhau.
+B. beta.
+C. alpha.
+*D. gamma.
+Lời giải: **Kiến thức:** α: hạt nhân helium; β⁻: electron; γ: sóng điện từ, đâm xuyên mạnh nhất.
+Tia alpha bị chặn bởi một tờ giấy; tia beta bị chặn bởi lá nhôm vài milimét; tia gamma cần lớp chì dày.
+Khả năng đâm xuyên tăng dần: alpha, beta, gamma nên mạnh nhất là tia gamma. **Chọn D**
+
+Câu 17. Phanh điện từ trên tàu cao tốc dùng nam châm điện đặt gần đĩa kim loại đang quay. Đĩa bị hãm lại là do
+A. lực ma sát giữa nam châm và đĩa.
+*B. dòng điện Foucault trong đĩa chịu lực từ cản trở chuyển động.
+C. nam châm hút đĩa đứng yên bằng lực tĩnh điện.
+D. đĩa kim loại phát ra sóng điện từ.
+Lời giải: **Kiến thức:** Khối kim loại trong từ trường biến thiên xuất hiện dòng điện xoáy, gây toả nhiệt.
+Đĩa quay trong từ trường xuất hiện dòng điện Foucault; lực từ tác dụng lên dòng điện này chống lại chuyển động của đĩa. **Chọn B**
+
+Câu 18. Một cục nước đá đang tan trong cốc nước, cả hai cùng ở 0 °C, đặt trong phòng ấm. Khi nước đá chưa tan hết, nhiệt độ của nước trong cốc
+A. không đổi vì cốc không nhận nhiệt lượng từ phòng.
+B. tăng rồi giảm cho đến khi nước đá tan hết.
+C. giảm dần vì nước đá thu nhiệt lượng của nước.
+*D. không đổi vì nhiệt lượng nhận từ phòng dùng để làm tan nước đá.
+Lời giải: **Kiến thức:** Chất kết tinh nóng chảy ở nhiệt độ xác định: nhiệt độ không đổi nhưng nội năng tăng.
+Khi còn nước đá, nhiệt lượng nhận từ phòng dùng để làm nóng chảy nước đá nên nhiệt độ hỗn hợp giữ ở 0 °C. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hai thanh ray dẫn điện song song nằm trên mặt phẳng nghiêng góc θ so với phương ngang. Một thanh kim loại khối lượng $m$, chiều dài $\ell$ đặt nằm ngang, vuông góc với hai ray và có thể trượt không ma sát trên ray. Hệ thống đặt trong từ trường đều có cảm ứng từ $\overrightarrow{B}$ thẳng đứng, tại nơi có gia tốc trọng trường $g$ như hình vẽ. Khi trong thanh có dòng điện không đổi $I$ chạy qua, thanh đứng yên.
+Hình: de/hinh/dudoan2027-de25-h1.png
+a) Khi thanh cân bằng, $BI\ell = mg\tan\theta$. (Đ)
+b) Nếu tăng cường độ dòng điện thì thanh trượt lên phía trên. (Đ)
+c) Nếu ngắt dòng điện thì thanh vẫn đứng yên. (S)
+d) Lực từ tác dụng lên thanh có phương nằm ngang. (Đ)
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+**a) Đúng.** Chiếu lên phương mặt phẳng nghiêng: BIℓ cosθ = mg sinθ.
+**b) Đúng.** Thành phần lực từ dọc theo mặt nghiêng lớn hơn thành phần trọng lực nên thanh trượt lên.
+**c) Sai.** Không còn lực từ, không có ma sát nên thanh trượt xuống.
+**d) Đúng.** Lực từ vuông góc với cảm ứng từ thẳng đứng và vuông góc với thanh nên nằm ngang.
+
+Câu 2. Một xilanh kín có pít-tông dịch chuyển không ma sát, chứa một khối khí lí tưởng ở nhiệt độ phòng. Từ cùng trạng thái ban đầu, khối khí được cho dãn nở đến cùng một thể tích theo hai cách:
+Cách 1: Dãn nở rất chậm, nhiệt độ của khí luôn bằng nhiệt độ phòng.
+Cách 2: Dãn nở rất nhanh, coi khí không trao đổi nhiệt với bên ngoài.
+Hình: de/hinh/dudoan2027-de25-h2.png
+a) Ở cách 1, khối khí nhận nhiệt lượng từ bên ngoài. (Đ)
+b) Ở cách 1, nội năng của khối khí giảm vì khối khí thực hiện công. (S)
+c) Ở cách 2, nhiệt độ của khối khí giảm. (Đ)
+d) Ngay khi vừa dãn nở xong, mật độ phân tử khí ở cách 2 lớn hơn ở cách 1. (S)
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+**a) Đúng.** ΔU = 0, khí thực hiện công nên phải nhận nhiệt lượng.
+**b) Sai.** Nhiệt độ không đổi nên nội năng không đổi.
+**c) Đúng.** Q = 0, khí thực hiện công nên nội năng giảm.
+**d) Sai.** Cùng số phân tử và cùng thể tích nên mật độ như nhau.
+
+Câu 3. Khi khai quật một di chỉ khảo cổ, người ta tìm thấy các mẩu than củi. Để ước tính tuổi của chúng, các nhà khoa học so sánh độ phóng xạ carbon 14 của mẩu than với độ phóng xạ của một mẫu gỗ mới chặt cùng loại và cùng khối lượng. Kết quả cho thấy mẩu than có độ phóng xạ nhỏ hơn.
+a) Trong mẩu than, số hạt nhân carbon 14 còn lại ít hơn trong mẫu gỗ mới chặt. (Đ)
+b) Lửa đốt gỗ thành than làm carbon 14 phân rã nhanh hơn. (S)
+c) Tuổi của mẩu than càng lớn thì độ phóng xạ của nó càng nhỏ. (Đ)
+d) Trong khi cây còn sống, lượng carbon 14 trong cây giảm nhanh về không. (S)
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+**a) Đúng.** H = λN, cùng λ nên độ phóng xạ nhỏ hơn ứng với N nhỏ hơn.
+**b) Sai.** Nhiệt độ không ảnh hưởng đến tốc độ phân rã phóng xạ.
+**c) Đúng.** Độ phóng xạ giảm theo thời gian.
+**d) Sai.** Khi còn sống, cây liên tục trao đổi carbon với môi trường nên tỉ lệ carbon 14 gần như ổn định.
+
+Câu 4. Thả một miếng đồng nóng vào cốc nước ở nhiệt độ phòng. Sau một thời gian, miếng đồng và nước cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt với cốc và môi trường. Biết nhiệt dung riêng của đồng nhỏ hơn nhiệt dung riêng của nước và khối lượng miếng đồng nhỏ hơn khối lượng nước.
+a) Khi cân bằng nhiệt, miếng đồng và nước chứa nhiệt lượng bằng nhau. (S)
+b) Độ giảm nhiệt độ của miếng đồng lớn hơn độ tăng nhiệt độ của nước. (Đ)
+c) Nội năng của miếng đồng giảm, nội năng của nước tăng. (Đ)
+d) Miếng đồng ngừng truyền nhiệt lượng cho nước khi nội năng của hai vật bằng nhau. (S)
+Lời giải: **Kiến thức:** Nhiệt lượng toả ra bằng nhiệt lượng thu vào: $Q_{toả} = Q_{thu}$.
+**a) Sai.** Vật không chứa nhiệt lượng; khi cân bằng hai vật có cùng nhiệt độ.
+**b) Đúng.** Tích mc của đồng nhỏ hơn của nước và nhiệt lượng bằng nhau nên ΔT của đồng lớn hơn.
+**c) Đúng.** Miếng đồng toả nhiệt lượng, nước thu nhiệt lượng.
+**d) Sai.** Sự truyền nhiệt dừng khi nhiệt độ của hai vật bằng nhau.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một bình oxygen y tế có dung tích 27,5 lít chứa khí oxygen ở áp suất $1,{42.10}^{7}$ Pa và nhiệt độ 26,5 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Khối lượng oxygen trong bình là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 5,02
+Lời giải: **Tóm tắt:** $V = 27,5$ lít $= 27,5.10^{- 3}$ m³; $p = 1,42.10^{7}$ Pa; $t = 26,5$ °C; $M = 32,0$ g/mol.
+**Phân tích:** Áp dụng phương trình trạng thái của khí lí tưởng.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 26,5 + 273 = 299,5\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,42.10^{7} \cdot 27,5.10^{- 3}}{8,31 \cdot 299,5} \approx 156,90\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 156,90 \cdot 32,0.10^{- 3} \approx 5,02\ kg$$
+Hình: de/hinh/dudoan2027-de25-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một bình oxygen y tế có dung tích 27,5 lít chứa khí oxygen ở áp suất $1,{42.10}^{7}$ Pa và nhiệt độ 26,5 °C. Coi oxygen là khí lí tưởng có khối lượng mol 32,0 g/mol, dung tích bình và nhiệt độ khí không đổi.
+Sau một thời gian sử dụng, áp suất khí trong bình bằng 62% áp suất ban đầu. Khối lượng oxygen đã sử dụng là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,91
+Lời giải: **Tóm tắt:** $V = 27,5$ lít $= 27,5.10^{- 3}$ m³; $p = 1,42.10^{7}$ Pa; $t = 26,5$ °C; $M = 32,0$ g/mol; Áp suất còn lại: $p\prime = 0,62p$.
+**Phân tích:** V và T không đổi nên khối lượng khí tỉ lệ thuận với áp suất.
+**Bước 1.** Nhiệt độ tuyệt đối của khí:
+$$T = 26,5 + 273 = 299,5\ K$$
+**Bước 2.** Từ $pV = nRT$ suy ra số mol oxygen:
+$$n = \frac{pV}{RT} = \frac{1,42.10^{7} \cdot 27,5.10^{- 3}}{8,31 \cdot 299,5} \approx 156,90\ mol$$
+**Bước 3.** Khối lượng oxygen trong bình:
+$$m = nM = 156,90 \cdot 32,0.10^{- 3} \approx 5,021\ kg$$
+**Bước 4.** V, T không đổi nên khối lượng còn lại tỉ lệ với áp suất:
+$$\frac{m\prime}{m} = \frac{p\prime}{p} = 0,62$$
+**Bước 5.** Khối lượng oxygen đã sử dụng:
+$$\Delta m = (1 - 0,62)m = 0,38 \cdot 5,021 \approx 1,91\ kg$$
+Hình: de/hinh/dudoan2027-de25-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một máy phát điện xoay chiều đơn giản có khung dây gồm 100 vòng, diện tích mỗi vòng 179,0 cm², quay đều với tốc độ 720 vòng/phút trong từ trường đều có độ lớn cảm ứng từ 0,220 T. Trục quay nằm trong mặt phẳng khung và vuông góc với các đường sức từ. Lấy $\pi = 3,14$. Bỏ qua điện trở của khung dây.
+Suất điện động cực đại trong khung dây là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de25-h4.png
+Đáp án: 29,7
+Lời giải: **Tóm tắt:** $N = 100$ vòng; $S = 179,0$ cm² $= 179,0.10^{- 4}$ m²; Tốc độ quay $720$ vòng/phút; $B = 0,220$ T.
+**Phân tích:** Khung quay đều trong từ trường đều, từ thông biến thiên điều hoà: $E_{0} = NBS\omega$.
+**Bước 1.** Từ thông qua khung dây biến thiên điều hoà:
+$$\Phi = NBS\, cos\ (\omega t + \varphi)$$
+**Bước 2.** Tốc độ góc của khung dây:
+$$\omega = 2\pi\frac{720}{60} = 2 \cdot 3,14 \cdot 12 \approx 75,4\ rad/s$$
+**Bước 3.** Suất điện động cực đại:
+$$E_{0} = NBS\omega = 100 \cdot 0,220 \cdot 179,0.10^{- 4} \cdot 75,4 \approx 29,7\ V$$
+Hình: de/hinh/dudoan2027-de25-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một máy phát điện xoay chiều đơn giản có khung dây gồm 100 vòng, diện tích mỗi vòng 179,0 cm², quay đều với tốc độ 720 vòng/phút trong từ trường đều có độ lớn cảm ứng từ 0,220 T. Trục quay nằm trong mặt phẳng khung và vuông góc với các đường sức từ. Lấy $\pi = 3,14$. Bỏ qua điện trở của khung dây.
+Nối hai đầu khung dây với một điện trở 80,0 Ω. Công suất toả nhiệt trung bình trên điện trở là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de25-h4.png
+Đáp án: 5,5
+Lời giải: **Tóm tắt:** $N = 100$ vòng; $S = 179,0$ cm² $= 179,0.10^{- 4}$ m²; Tốc độ quay $720$ vòng/phút; $B = 0,220$ T; $R = 80,0$ Ω; bỏ qua điện trở khung dây.
+**Phân tích:** Công suất toả nhiệt trung bình tính theo giá trị hiệu dụng.
+**Bước 1.** Tốc độ góc của khung dây:
+$$\omega = 2\pi\frac{720}{60} = 2 \cdot 3,14 \cdot 12 \approx 75,4\ rad/s$$
+**Bước 2.** Suất điện động cực đại:
+$$E_{0} = NBS\omega = 100 \cdot 0,220 \cdot 179,0.10^{- 4} \cdot 75,4 \approx 29,7\ V$$
+**Bước 3.** Điện áp hiệu dụng trên điện trở (bỏ qua điện trở khung):
+$$U = E = \frac{E_{0}}{\sqrt{2}} = \frac{29,7}{\sqrt{2}} \approx 21,0\ V$$
+**Bước 4.** Công suất toả nhiệt trung bình:
+$$P = \frac{U^{2}}{R} = \frac{E_{0}^{2}}{2R} = \frac{29,7^{2}}{2 \cdot 80,0} \approx 5,5\ W$$
+Hình: de/hinh/dudoan2027-de25-h5.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Trong một loại đầu báo khói có chứa 80 ng đồng vị americium 241 phát ra hạt alpha làm ion hoá không khí. Americium 241 có chu kì bán rã 432 năm và khối lượng mol 241 g/mol. Lấy một năm có 365 ngày.
+Độ phóng xạ của lượng americium 241 trên là bao nhiêu kilôbecơren (kBq) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 10,2
+Lời giải: **Tóm tắt:** $m = 80$ ng $= 80.10^{- 9}$ g; $M = 241$ g/mol; $T = 432$ năm.
+**Phân tích:** Tính số hạt nhân từ khối lượng, sau đó dùng $H = \lambda N$.
+**Bước 1.** Số hạt nhân americium:
+$$N = \frac{m}{M}N_{A} = \frac{80.10^{- 9}}{241} \cdot 6,02.10^{23} \approx 2,00.10^{14}\ hạt$$
+**Bước 2.** Hằng số phóng xạ:
+$$\lambda = \frac{ln\ 2}{T} = \frac{ln\ 2}{432 \cdot 365 \cdot 86400} \approx 5,09.10^{- 11}\ s⁻¹$$
+**Bước 3.** Độ phóng xạ:
+$$H = \lambda N = 5,09.10^{- 11} \cdot 2,00.10^{14} \approx 1,02.10^{4}\ Bq \approx 10,2\ kBq$$
+Hình: de/hinh/dudoan2027-de25-h6.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Trong một loại đầu báo khói có chứa 80 ng đồng vị americium 241 phát ra hạt alpha làm ion hoá không khí. Americium 241 có chu kì bán rã 432 năm và khối lượng mol 241 g/mol. Lấy một năm có 365 ngày.
+Sau bao nhiêu năm thì độ phóng xạ của americium 241 trong đầu báo khói giảm 10% so với ban đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 65,7
+Lời giải: **Tóm tắt:** $m = 80$ ng $= 80.10^{- 9}$ g; $M = 241$ g/mol; $T = 432$ năm; Độ phóng xạ giảm $10\%$ nên còn $90\%$.
+**Phân tích:** Độ phóng xạ còn lại bằng (100% − phần đã giảm) so với ban đầu.
+**Bước 1.** Độ phóng xạ còn lại so với ban đầu:
+$$\frac{H}{H_{0}} = 1 - 0,10 = 0,90$$
+**Bước 2.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T} \Rightarrow t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 432 \cdot \log_{2}\frac{100}{90} \approx 65,7\ năm$$
+Hình: de/hinh/dudoan2027-de25-h7.png

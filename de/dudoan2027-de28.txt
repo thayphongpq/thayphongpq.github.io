@@ -1,0 +1,287 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 28
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Phát biểu nào sau đây về nội năng là đúng?
+A. Nội năng của vật chỉ gồm động năng của các phân tử trong mọi trường hợp.
+*B. Nội năng của vật giảm khi vật chỉ toả nhiệt lượng.
+C. Nội năng của vật tăng khi vật được nâng lên cao mà nhiệt độ không đổi.
+D. Vật đứng yên thì không có nội năng.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Vật chỉ toả nhiệt lượng: $A = 0$ và $Q < 0$.
+Theo định luật I: $\Delta U = A + Q = Q < 0$ nên nội năng giảm. **Chọn B**
+
+Câu 2. Phóng xạ và phân hạch hạt nhân của các hạt nhân nặng có đặc điểm chung là
+*A. đều toả năng lượng.
+B. đều tạo ra hạt nhân kém bền hơn.
+C. đều thu năng lượng.
+D. đều chỉ xảy ra ở nhiệt độ rất cao.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Cả hai đều là phản ứng hạt nhân toả năng lượng; phóng xạ là tự phát, phân hạch thường do hấp thụ neutron. **Chọn A**
+
+Câu 3. Phát biểu nào sau đây về dòng điện xoay chiều hình sin là đúng?
+A. Giá trị hiệu dụng của cường độ dòng điện biến thiên điều hoà theo thời gian.
+*B. Cường độ dòng điện biến thiên điều hoà theo thời gian.
+C. Giá trị hiệu dụng bằng một nửa giá trị cực đại.
+D. Chiều của dòng điện không đổi theo thời gian.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Cường độ tức thời biến thiên theo hàm sin hoặc cosin; giá trị hiệu dụng là hằng số, $I = \frac{I_{0}}{\sqrt{2}}$, định nghĩa theo tác dụng nhiệt. **Chọn B**
+
+Câu 4. Khi leo lên núi cao, túi bánh kín chứa khí bị phồng căng hơn vì ở trên cao
+*A. áp suất khí quyển bên ngoài túi nhỏ hơn.
+B. lực hấp dẫn lên khí trong túi bằng không.
+C. nhiệt độ khí trong túi tăng rất nhiều.
+D. số phân tử khí trong túi nhiều hơn.
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+Áp suất khí quyển giảm theo độ cao nên khí trong túi dãn nở, làm túi phồng lên. **Chọn A**
+
+Câu 5. Hai vật tiếp xúc nhiệt với nhau nhưng không có năng lượng nhiệt truyền giữa chúng. Có thể kết luận hai vật này có cùng
+A. nhiệt lượng.
+B. nhiệt dung riêng.
+C. nội năng.
+*D. nhiệt độ.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Khi hai vật ở trạng thái cân bằng nhiệt, chúng có cùng nhiệt độ và không có sự truyền năng lượng nhiệt giữa chúng. **Chọn D**
+
+Câu 6. Quần áo ướt phơi ở nơi có gió sẽ khô nhanh hơn chủ yếu vì gió
+A. làm nước trên vải thăng hoa.
+B. làm tăng nhiệt hoá hơi riêng của nước.
+*C. đưa hơi nước ở gần mặt vải đi nơi khác.
+D. làm nước trên vải sôi ở nhiệt độ thấp.
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+Gió mang hơi nước ở gần mặt thoáng đi, làm giảm số phân tử hơi quay trở lại chất lỏng nên sự bay hơi diễn ra nhanh hơn. **Chọn C**
+
+Câu 7. Phát biểu nào sau đây về năng lượng liên kết và độ hụt khối của hạt nhân là đúng?
+A. Hạt nhân có số khối càng lớn thì càng bền vững.
+B. Hạt nhân có năng lượng liên kết càng lớn thì càng bền vững.
+*C. Muốn tách hạt nhân thành các nucleon riêng lẻ phải cung cấp năng lượng.
+D. Độ hụt khối của các hạt nhân đều bằng nhau.
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+Lực hạt nhân liên kết chặt các nucleon nên phải cung cấp năng lượng mới tách được chúng.
+Năng lượng tối thiểu cần cung cấp bằng năng lượng liên kết $W_{lk} = \Delta mc^{2}$. **Chọn C**
+
+Câu 8. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, cần dùng nước đá đang tan (ở 0 °C) để
+*A. nhiệt lượng cung cấp chỉ dùng để làm nóng chảy nước đá.
+B. khối lượng nước đá không đổi trong thí nghiệm.
+C. nhiệt nóng chảy riêng của nước đá tăng lên.
+D. nước đá không trao đổi nhiệt với môi trường.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nếu nước đá ở dưới 0 °C thì một phần nhiệt lượng dùng để tăng nhiệt độ của nước đá, gây sai lệch kết quả. **Chọn A**
+
+Câu 9. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+A. Áp suất của khối khí tăng.
+B. Mật độ phân tử của khối khí tăng.
+C. Khối khí nhận công từ môi trường.
+*D. Số va chạm của phân tử lên một đơn vị diện tích thành bình trong một giây giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+Mật độ phân tử giảm, tốc độ trung bình không đổi nên số va chạm giảm, áp suất giảm. **Chọn D**
+
+Câu 10. Xét một khối khí lí tưởng xác định. Đại lượng nào sau đây luôn không đổi trong mọi quá trình biến đổi trạng thái?
+A. $pV$.
+*B. $\frac{pV}{T}$.
+C. $\frac{p}{T}$.
+D. $\frac{V}{T}$.
+Lời giải: **Kiến thức:** $pV = nRT$; với lượng khí xác định, $pV/T$ không đổi.
+Với lượng khí xác định, $\frac{pV}{T} = nR$ không đổi trong mọi quá trình. **Chọn B**
+
+Câu 11. Một hạt tích điện chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Động lượng của hạt không đổi.
+*B. Tốc độ của hạt không đổi.
+C. Vận tốc của hạt không đổi.
+D. Động năng của hạt giảm dần.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ luôn vuông góc với vận tốc nên không sinh công: tốc độ, động năng không đổi; hướng của vận tốc và động lượng thay đổi liên tục. **Chọn B**
+
+Câu 12. Phát biểu nào sau đây về tốc độ của các phân tử trong một khối khí ở nhiệt độ xác định là đúng?
+A. Tốc độ của các phân tử giảm dần theo thời gian.
+B. Các phân tử ở gần thành bình luôn có tốc độ lớn hơn.
+C. Mọi phân tử có cùng một tốc độ không đổi.
+*D. Các phân tử có tốc độ khác nhau và tốc độ của mỗi phân tử luôn thay đổi do va chạm.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Ở nhiệt độ xác định chỉ có động năng trung bình là xác định; từng phân tử có tốc độ khác nhau và thay đổi sau mỗi va chạm. **Chọn D**
+
+Câu 13. Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện đặt trong từ trường đều có phương
+A. nằm trong mặt phẳng chứa đoạn dây và cảm ứng từ.
+B. song song với cảm ứng từ.
+C. luôn thẳng đứng.
+*D. vuông góc với cả đoạn dây và cảm ứng từ.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Lực từ vuông góc với mặt phẳng chứa đoạn dây và vectơ cảm ứng từ. **Chọn D**
+
+Câu 14. Khung dây dẫn kín phẳng tịnh tiến đều trong một từ trường đều rộng, luôn nằm hoàn toàn trong từ trường. Phát biểu nào sau đây là đúng?
+A. Trong khung có dòng điện cảm ứng vì khung chuyển động.
+*B. Trong khung không có dòng điện cảm ứng vì từ thông không đổi.
+C. Suất điện động cảm ứng trong khung tăng dần.
+D. Dòng điện cảm ứng trong khung đổi chiều liên tục.
+Lời giải: **Kiến thức:** $\Phi = NBS\, cos\ \alpha$, α là góc giữa pháp tuyến mặt khung và cảm ứng từ.
+Từ trường đều, diện tích và hướng khung không đổi nên từ thông không đổi, không có dòng điện cảm ứng. **Chọn B**
+
+Câu 15. Hai mẫu chất phóng xạ X và Y có cùng số hạt nhân ở thời điểm ban đầu. Chu kì bán rã của X nhỏ hơn của Y. So với mẫu Y, mẫu X có
+A. độ phóng xạ ban đầu bằng nhau.
+B. số hạt nhân còn lại luôn bằng mẫu Y.
+*C. độ phóng xạ ban đầu lớn hơn.
+D. hằng số phóng xạ nhỏ hơn.
+Lời giải: **Kiến thức:** $H = \lambda N$, $\lambda = ln\ 2/T$: T càng nhỏ, phân rã càng nhanh.
+$H = \lambda N$ và $\lambda = \frac{\ln 2}{T}$: chu kì nhỏ hơn thì hằng số phóng xạ và độ phóng xạ lớn hơn. **Chọn C**
+
+Câu 16. Hai vật rắn có khối lượng khác nhau, làm từ hai chất khác nhau, nhận nhiệt lượng bằng nhau thì có độ tăng nhiệt độ bằng nhau và không chuyển thể. Vật có khối lượng lớn hơn có
+*A. nhiệt dung riêng nhỏ hơn.
+B. nhiệt dung riêng lớn hơn.
+C. độ tăng nội năng lớn hơn.
+D. nhiệt độ ban đầu cao hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Q = mcΔT như nhau và ΔT như nhau nên tích mc như nhau; m lớn hơn thì c nhỏ hơn. **Chọn A**
+
+Câu 17. Hai nam châm giống nhau được thả rơi qua hai ống thẳng đứng cùng kích thước: ống (1) bằng đồng, ống (2) bằng nhựa. Nam châm rơi trong ống đồng chậm hơn vì trong ống đồng xuất hiện
+A. từ trường của đồng vì đồng là nam châm.
+B. dòng điện một chiều do nam châm nhiễm điện.
+C. lực hút tĩnh điện giữ nam châm lại.
+*D. dòng điện cảm ứng cản trở chuyển động của nam châm.
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+Nam châm rơi làm từ thông qua ống đồng biến thiên, sinh dòng điện cảm ứng chống lại chuyển động của nam châm (định luật Lenz). **Chọn D**
+
+Câu 18. Một khối khí lí tưởng xác định nhận những nhiệt lượng khác nhau trong hai quá trình: quá trình (1) có áp suất không đổi, quá trình (2) có thể tích không đổi. Độ tăng nhiệt độ ở hai quá trình bằng nhau. So với quá trình (2), ở quá trình (1)
+A. khối khí nhận nhiệt lượng nhỏ hơn.
+B. độ tăng nội năng của khối khí nhỏ hơn.
+*C. khối khí nhận nhiệt lượng lớn hơn.
+D. động năng trung bình của phân tử tăng nhiều hơn.
+Lời giải: **Kiến thức:** Khí dãn nở đẳng áp thực hiện công $A\prime = p\Delta V$ và $Q = \Delta U + A\prime$.
+Độ tăng nhiệt độ như nhau nên ΔU như nhau. Ở quá trình đẳng áp, khí dãn nở và thực hiện công nên cần nhận nhiệt lượng lớn hơn. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét quá trình hạt nhân uranium 238 phóng xạ alpha tạo thành hạt nhân thorium 234 và quá trình thorium 234 phóng xạ beta trừ tạo thành hạt nhân con mới.
+a) Electron phát ra trong phóng xạ beta trừ có sẵn trong hạt nhân thorium. (S)
+b) Trong phóng xạ alpha của uranium 238, số proton của hạt nhân giảm 2. (Đ)
+c) Hạt nhân con tạo thành từ phóng xạ beta trừ của thorium 234 có số khối 234. (Đ)
+d) Tổng khối lượng các hạt sau mỗi quá trình lớn hơn khối lượng hạt nhân ban đầu. (S)
+Lời giải: **Kiến thức:** Số nucleon và điện tích được bảo toàn trong mọi phóng xạ.
+**a) Sai.** Trong hạt nhân không có electron; electron được tạo ra khi neutron biến thành proton.
+**b) Đúng.** Hạt alpha mang đi 2 proton và 2 neutron.
+**c) Đúng.** Phóng xạ beta trừ không làm thay đổi số khối.
+**d) Sai.** Quá trình toả năng lượng nên tổng khối lượng nghỉ sau nhỏ hơn trước.
+
+Câu 2. Một máy biến áp gồm hai cuộn dây có số vòng khác nhau quấn trên cùng một lõi thép kín ghép từ nhiều lá thép mỏng cách điện với nhau như hình vẽ. Cuộn sơ cấp nối với nguồn điện xoay chiều, cuộn thứ cấp nối với bóng đèn.
+Hình: de/hinh/dudoan2027-de28-h1.png
+a) Tần số dòng điện ở cuộn thứ cấp lớn hơn ở cuộn sơ cấp nếu số vòng cuộn thứ cấp nhiều hơn. (S)
+b) Ghép lõi từ các lá thép mỏng cách điện giúp giảm hao phí do dòng điện Foucault. (Đ)
+c) Dòng điện truyền từ cuộn sơ cấp sang cuộn thứ cấp qua lõi thép. (S)
+d) Dòng điện xoay chiều ở cuộn sơ cấp tạo ra từ thông biến thiên trong lõi thép. (Đ)
+Lời giải: **Kiến thức:** $U_{1}/U_{2} = N_{1}/N_{2}$; chỉ hoạt động với dòng điện xoay chiều.
+**a) Sai.** Tần số ở hai cuộn bằng nhau.
+**b) Đúng.** Điện trở của lõi đối với dòng Foucault tăng lên.
+**c) Sai.** Hai cuộn dây cách điện với lõi; năng lượng truyền qua từ trường.
+**d) Đúng.** Từ trường của dòng điện xoay chiều biến thiên theo thời gian.
+
+Câu 3. Tủ lạnh và chum đất hai lớp (chum làm lạnh không dùng điện) đều có thể giữ thực phẩm mát. Chum hai lớp gồm một chum nhỏ đặt trong chum lớn, giữa hai chum là lớp cát ẩm. Để chum ở nơi khô ráo, thoáng gió, nước trong cát thấm qua thành chum ngoài và bay hơi.
+a) Khi nước trong lớp cát bay hơi hết, tác dụng làm lạnh của chum không còn. (Đ)
+b) Trong quá trình bay hơi, các phân tử nước có động năng nhỏ nhất thoát ra trước. (S)
+c) Khi trời ẩm, chum làm lạnh tốt hơn vì nước bay hơi nhanh hơn. (S)
+d) Nước bay hơi thu nhiệt lượng từ chum nên bên trong chum mát đi. (Đ)
+Lời giải: **Kiến thức:** Bay hơi xảy ra ở mặt thoáng, ở nhiệt độ bất kì và thu nhiệt lượng.
+**a) Đúng.** Không còn nước bay hơi để thu nhiệt lượng.
+**b) Sai.** Các phân tử có động năng lớn mới thắng được lực liên kết để thoát ra.
+**c) Sai.** Không khí ẩm làm nước bay hơi chậm hơn nên chum làm lạnh kém hơn.
+**d) Đúng.** Bay hơi là quá trình thu nhiệt lượng.
+
+Câu 4. Một ống thuỷ tinh tiết diện nhỏ, đều, một đầu kín, bên trong có một cột không khí được ngăn với bên ngoài bởi một giọt thuỷ ngân. Lần lượt đặt ống nằm ngang (vị trí 1), thẳng đứng miệng ống hướng lên (vị trí 2), thẳng đứng miệng ống hướng xuống (vị trí 3) như hình vẽ. Nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Hình: de/hinh/dudoan2027-de28-h2.png
+a) Khi chuyển từ vị trí 1 sang vị trí 2, động năng trung bình của các phân tử khí tăng. (S)
+b) Mật độ phân tử của không khí trong ống ở ba vị trí như nhau. (S)
+c) Chiều dài cột không khí ở vị trí 3 lớn hơn ở vị trí 1. (Đ)
+d) Ở vị trí 1, áp suất cột không khí trong ống bằng áp suất khí quyển. (Đ)
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+**a) Sai.** Nhiệt độ không đổi nên động năng trung bình không đổi.
+**b) Sai.** Thể tích khác nhau, số phân tử không đổi nên mật độ khác nhau.
+**c) Đúng.** Ở vị trí 3 áp suất khí nhỏ hơn áp suất khí quyển nên thể tích lớn hơn.
+**d) Đúng.** Giọt thuỷ ngân nằm ngang cân bằng nên áp suất hai bên bằng nhau.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Một ống thuỷ tinh tiết diện đều, một đầu kín, chứa một cột không khí được ngăn với bên ngoài bởi cột thuỷ ngân dài 13,0 cm. Khi ống nằm ngang (vị trí 1), cột không khí dài 40,0 cm. Áp suất khí quyển là 75,5 cmHg, nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Khi ống thẳng đứng, miệng ống hướng lên trên (vị trí 2), cột không khí dài bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de28-h2.png
+Đáp án: 34,1
+Lời giải: **Tóm tắt:** Cột thuỷ ngân: $h = 13,0$ cm; cột khí nằm ngang: $\ell_{1} = 40,0$ cm; $p_{0} = 75,5$ cmHg; nhiệt độ không đổi.
+**Phân tích:** Tìm áp suất khí ở mỗi vị trí từ sự cân bằng của cột thuỷ ngân, rồi dùng định luật Boyle.
+**Bước 1.** Vị trí 1 (ống nằm ngang): khí cân bằng với khí quyển.
+$$p_{1} = p_{0} = 75,5\ cmHg$$
+**Bước 2.** Vị trí 2 (miệng hướng lên): khí đỡ thêm cột thuỷ ngân.
+$$p_{2} = p_{0} + h = 75,5 + 13,0 = 88,5\ cmHg$$
+**Bước 3.** Nhiệt độ không đổi, tiết diện ống đều nên:
+$$p_{1}\ell_{1} = p_{2}\ell_{2}$$
+**Bước 4.** Chiều dài cột không khí:
+$$\ell_{2} = \frac{p_{0}\ell_{1}}{p_{2}} = \frac{75,5 \cdot 40,0}{88,5} \approx 34,1\ cm$$
+Hình: de/hinh/dudoan2027-de28-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một ống thuỷ tinh tiết diện đều, một đầu kín, chứa một cột không khí được ngăn với bên ngoài bởi cột thuỷ ngân dài 13,0 cm. Khi ống nằm ngang (vị trí 1), cột không khí dài 40,0 cm. Áp suất khí quyển là 75,5 cmHg, nhiệt độ không đổi, thuỷ ngân không chảy ra ngoài. Coi không khí là khí lí tưởng.
+Khi ống thẳng đứng, miệng ống hướng xuống dưới (vị trí 3), cột không khí dài bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de28-h2.png
+Đáp án: 48,3
+Lời giải: **Tóm tắt:** Cột thuỷ ngân: $h = 13,0$ cm; cột khí nằm ngang: $\ell_{1} = 40,0$ cm; $p_{0} = 75,5$ cmHg; nhiệt độ không đổi.
+**Phân tích:** Tìm áp suất khí ở mỗi vị trí từ sự cân bằng của cột thuỷ ngân, rồi dùng định luật Boyle.
+**Bước 1.** Vị trí 1 (ống nằm ngang): khí cân bằng với khí quyển.
+$$p_{1} = p_{0} = 75,5\ cmHg$$
+**Bước 2.** Vị trí 3 (miệng hướng xuống): khí quyển đỡ cả cột thuỷ ngân và áp suất khí trong ống.
+$$p_{3} = p_{0} - h = 75,5 - 13,0 = 62,5\ cmHg$$
+**Bước 3.** Nhiệt độ không đổi, tiết diện ống đều nên:
+$$p_{1}\ell_{1} = p_{3}\ell_{3}$$
+**Bước 4.** Chiều dài cột không khí:
+$$\ell_{3} = \frac{p_{0}\ell_{1}}{p_{3}} = \frac{75,5 \cdot 40,0}{62,5} \approx 48,3\ cm$$
+Hình: de/hinh/dudoan2027-de28-h4.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một thanh kim loại dài 27,5 cm chuyển động đều với tốc độ 114,0 cm/s dọc theo hai thanh ray kim loại song song, hai thanh ray được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống đặt trong từ trường đều có cảm ứng từ vuông góc với mặt phẳng chứa hai ray, độ lớn 0,470 T. Suất điện động cảm ứng trong thanh có độ lớn $\left| e_{c} \right| = B\ell v$. Thanh kim loại có điện trở 7,6 Ω, các thanh ray và dây nối có điện trở không đáng kể.
+Cường độ dòng điện trong thanh kim loại là bao nhiêu miliampe (mA) (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/dudoan2027-de28-h5.png
+Đáp án: 19,4
+Lời giải: **Tóm tắt:** $\ell = 27,5$ cm $= 0,275$ m; $v = 114,0$ cm/s $= 1,140$ m/s; $B = 0,470$ T; $R = 7,6$ Ω.
+**Phân tích:** Thanh chuyển động cắt các đường sức từ đóng vai trò nguồn điện, có điện trở trong là điện trở của thanh.
+**Bước 1.** Suất điện động cảm ứng trong thanh:
+$$|e_{c}| = B\ell v = 0,470 \cdot 0,275 \cdot 1,140 \approx 1,47.10^{- 1}\ V$$
+**Bước 2.** Cường độ dòng điện trong mạch kín:
+$$i = \frac{|e_{c}|}{R} = \frac{1,47.10^{- 1}}{7,6} \approx 1,94.10^{- 2}\ A$$
+**Bước 3.** Đổi ra miliampe:
+$$i \approx 19,4\ mA$$
+Hình: de/hinh/dudoan2027-de28-h6.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một thanh kim loại dài 27,5 cm chuyển động đều với tốc độ 114,0 cm/s dọc theo hai thanh ray kim loại song song, hai thanh ray được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống đặt trong từ trường đều có cảm ứng từ vuông góc với mặt phẳng chứa hai ray, độ lớn 0,470 T. Suất điện động cảm ứng trong thanh có độ lớn $\left| e_{c} \right| = B\ell v$. Thanh kim loại có điện trở 7,6 Ω, các thanh ray và dây nối có điện trở không đáng kể.
+Công suất toả nhiệt trên thanh kim loại là bao nhiêu miliwatt (mW) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/dudoan2027-de28-h5.png
+Đáp án: 2,86
+Lời giải: **Tóm tắt:** $\ell = 27,5$ cm $= 0,275$ m; $v = 114,0$ cm/s $= 1,140$ m/s; $B = 0,470$ T; $R = 7,6$ Ω.
+**Phân tích:** Công suất toả nhiệt trên thanh tính theo $P = Ri^{2}$.
+**Bước 1.** Suất điện động cảm ứng trong thanh:
+$$|e_{c}| = B\ell v = 0,470 \cdot 0,275 \cdot 1,140 \approx 1,47.10^{- 1}\ V$$
+**Bước 2.** Cường độ dòng điện trong mạch kín:
+$$i = \frac{|e_{c}|}{R} = \frac{1,47.10^{- 1}}{7,6} \approx 1,94.10^{- 2}\ A$$
+**Bước 3.** Công suất toả nhiệt trên thanh:
+$$P = Ri^{2} = \frac{e_{c}^{2}}{R} = \frac{(1,47.10^{- 1})^{2}}{7,6} \approx 2,86.10^{- 3}\ W$$
+**Bước 4.** Đổi ra miliwatt:
+$$P \approx 2,86\ mW$$
+Hình: de/hinh/dudoan2027-de28-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Pin hạt nhân dùng đồng vị plutonium 238 có hằng số phóng xạ $\lambda = 2,{50.10}^{- 10}$ s⁻¹ cung cấp điện cho tàu thăm dò vũ trụ. Lúc đầu, pin chứa $5,{80.10}^{24}$ hạt nhân plutonium 238. Mỗi phân rã toả năng lượng $8,{97.10}^{- 13}$ J và toàn bộ năng lượng này biến thành nhiệt, trong đó 5,60% được chuyển thành điện năng. Lấy một năm có 365 ngày.
+Công suất điện của pin lúc đầu là bao nhiêu oát (W) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 73
+Lời giải: **Tóm tắt:** $\lambda = 2,50.10^{- 10}$ s⁻¹; $N_{0} = 5,80.10^{24}$ hạt; Mỗi phân rã toả $8,97.10^{- 13}$ J; hiệu suất $5,60\%$.
+**Phân tích:** Công suất nhiệt bằng độ phóng xạ nhân năng lượng mỗi phân rã.
+**Bước 1.** Độ phóng xạ ban đầu:
+$$H_{0} = \lambda N_{0} = 2,50.10^{- 10} \cdot 5,80.10^{24} = 1,45.10^{15}\ Bq$$
+**Bước 2.** Công suất nhiệt lúc đầu:
+$$P_{n} = H_{0}W = 1,45.10^{15} \cdot 8,97.10^{- 13} \approx 1301\ W$$
+**Bước 3.** Công suất điện lúc đầu:
+$$P = 0,0560 \cdot P_{n} \approx 73\ W$$
+Hình: de/hinh/dudoan2027-de28-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Pin hạt nhân dùng đồng vị plutonium 238 có hằng số phóng xạ $\lambda = 2,{50.10}^{- 10}$ s⁻¹ cung cấp điện cho tàu thăm dò vũ trụ. Lúc đầu, pin chứa $5,{80.10}^{24}$ hạt nhân plutonium 238. Mỗi phân rã toả năng lượng $8,{97.10}^{- 13}$ J và toàn bộ năng lượng này biến thành nhiệt, trong đó 5,60% được chuyển thành điện năng. Lấy một năm có 365 ngày.
+Sau 12 năm hoạt động, số hạt nhân plutonium 238 chưa phân rã trong pin là $x{.10}^{24}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 5,28
+Lời giải: **Tóm tắt:** $\lambda = 2,50.10^{- 10}$ s⁻¹; $N_{0} = 5,80.10^{24}$ hạt; $t = 12$ năm; 1 năm = 365 ngày.
+**Phân tích:** Áp dụng định luật phóng xạ dạng hàm mũ cơ số e.
+**Bước 1.** Đổi thời gian ra giây:
+$$t = 12 \cdot 365 \cdot 86400 \approx 3,784.10^{8}\ s$$
+**Bước 2.** Tính tích $\lambda t$:
+$$\lambda t = 2,50.10^{- 10} \cdot 3,784.10^{8} \approx 0,0946$$
+**Bước 3.** Số hạt nhân chưa phân rã:
+$$N = N_{0}e^{- \lambda t} = 5,80.10^{24} \cdot e^{- 0,0946} \approx 5,28.10^{24}\ hạt$$
+Hình: de/hinh/dudoan2027-de28-h8.png

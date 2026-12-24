@@ -1,0 +1,284 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 11
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Động cơ điện hoạt động dựa trên
+A. lực điện giữa hai điện tích đứng yên.
+*B. lực từ tác dụng lên dây dẫn mang dòng điện.
+C. hiện tượng phóng xạ.
+D. hiện tượng cảm ứng điện từ trong dây kín đứng yên.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Khung dây mang dòng điện đặt trong từ trường chịu lực từ và quay, biến điện năng thành cơ năng. **Chọn B**
+
+Câu 2. Phát biểu nào sau đây về sự chuyển thể là đúng?
+A. Khi ngưng tụ, chất thu nhiệt lượng từ môi trường.
+B. Khi đông đặc, nhiệt độ của chất kết tinh tăng dần.
+C. Khi hoá hơi, khoảng cách trung bình giữa các phân tử giảm.
+*D. Sự bay hơi xảy ra ở nhiệt độ bất kì.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Ở mọi nhiệt độ luôn có những phân tử ở mặt thoáng đủ động năng để thoát ra. **Chọn D**
+
+Câu 3. Phát biểu nào sau đây về nội năng là đúng?
+A. Vật có nhiệt độ cao hơn luôn có nội năng lớn hơn vật có nhiệt độ thấp hơn.
+B. Chỉ có truyền nhiệt mới làm thay đổi nội năng của vật.
+*C. Nội năng của vật giảm khi vật chỉ toả nhiệt lượng.
+D. Nội năng của vật ở 0 °C bằng không.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Vật chỉ toả nhiệt lượng: $A = 0$ và $Q < 0$.
+Theo định luật I: $\Delta U = A + Q = Q < 0$ nên nội năng giảm. **Chọn C**
+
+Câu 4. Đi-ốt trong bộ sạc điện thoại có tác dụng
+A. làm tăng tần số của dòng điện.
+*B. biến đổi dòng điện xoay chiều thành dòng điện một chiều.
+C. làm tăng điện áp của dòng điện.
+D. biến đổi dòng điện một chiều thành xoay chiều.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Đi-ốt chỉ cho dòng điện chạy theo một chiều nên dùng để chỉnh lưu dòng điện xoay chiều. **Chọn B**
+
+Câu 5. Khi phân tử khí lí tưởng va chạm với thành bình đứng yên, đại lượng nào sau đây của phân tử không đổi?
+*A. Động năng.
+B. Vận tốc.
+C. Hướng chuyển động.
+D. Động lượng.
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+Va chạm hoàn toàn đàn hồi nên tốc độ và động năng không đổi, nhưng hướng chuyển động thay đổi nên vận tốc và động lượng thay đổi. **Chọn A**
+
+Câu 6. Hai khối khí lí tưởng cùng loại, cùng khối lượng, cùng thể tích. Khối khí có nhiệt độ cao hơn có
+A. số phân tử nhiều hơn.
+B. khoảng cách trung bình giữa các phân tử lớn hơn.
+*C. áp suất lớn hơn.
+D. mật độ phân tử lớn hơn.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Cùng n, V nên mật độ, khối lượng riêng như nhau; p tỉ lệ thuận với T. **Chọn C**
+
+Câu 7. Nhiệt dung riêng của một chất là nhiệt lượng cần để làm
+*A. 1 kg chất đó tăng nhiệt độ thêm 1 K.
+B. 1 kg chất đó hoá hơi hoàn toàn ở nhiệt độ sôi.
+C. một vật làm từ chất đó tăng nhiệt độ thêm 1 K.
+D. 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Nhiệt dung riêng c của một chất là nhiệt lượng cần cung cấp để 1 kg chất đó tăng nhiệt độ thêm 1 K. **Chọn A**
+
+Câu 8. Đường biểu diễn quá trình đẳng nhiệt của một khối khí lí tưởng xác định trên hệ toạ độ (p, V) là
+*A. một nhánh của đường hypebol.
+B. một đường thẳng đi qua gốc toạ độ.
+C. một đường parabol.
+D. một đường thẳng song song với trục OV.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+pV = hằng số nên p tỉ lệ nghịch với V, đồ thị là một nhánh hypebol. **Chọn A**
+
+Câu 9. Độ lớn suất điện động cảm ứng trong một mạch kín phụ thuộc vào
+A. khối lượng của mạch.
+B. độ lớn của từ thông qua mạch.
+C. chiều dòng điện cảm ứng.
+*D. tốc độ biến thiên của từ thông qua mạch.
+Lời giải: **Kiến thức:** Từ thông qua mạch kín biến thiên thì có dòng điện cảm ứng; biến thiên càng nhanh, $e_{c}$ càng lớn.
+Định luật Faraday: độ lớn suất điện động cảm ứng tỉ lệ với tốc độ biến thiên từ thông. **Chọn D**
+
+Câu 10. Phát biểu nào sau đây về mô hình động học phân tử về cấu tạo chất là đúng?
+A. Các phân tử đứng yên khi vật đứng yên.
+B. Các phân tử chuyển động càng nhanh thì nhiệt độ càng thấp.
+*C. Giữa các phân tử có cả lực hút và lực đẩy.
+D. Giữa các phân tử chỉ có lực hút.
+Lời giải: **Kiến thức:** Các phân tử chuyển động hỗn loạn không ngừng; nhiệt độ càng cao, chuyển động càng nhanh.
+Các chất được cấu tạo từ các phân tử chuyển động không ngừng, giữa các phân tử có lực tương tác gồm lực hút và lực đẩy. **Chọn C**
+
+Câu 11. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Lực từ cùng phương với vận tốc của hạt.
+*B. Lực từ không sinh công.
+C. Vận tốc của hạt không đổi.
+D. Động lượng của hạt không đổi.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ luôn vuông góc với vận tốc của hạt nên công của lực từ bằng không.
+Vận tốc và động lượng của hạt có độ lớn không đổi nhưng hướng thay đổi liên tục. **Chọn B**
+
+Câu 12. Một khối khí lí tưởng xác định dãn nở đẳng nhiệt. Phát biểu nào sau đây là đúng?
+A. Mật độ phân tử của khối khí tăng.
+B. Khối khí nhận công từ môi trường.
+*C. Khối khí nhận nhiệt lượng từ môi trường.
+D. Nội năng của khối khí giảm.
+Lời giải: **Kiến thức:** Nhiệt độ không đổi: $pV$ = hằng số, p tỉ lệ nghịch với V.
+ΔU = 0, khí thực hiện công nên phải nhận nhiệt lượng có độ lớn bằng công. **Chọn C**
+
+Câu 13. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, cần dùng nước đá đang tan (ở 0 °C) để
+A. nước đá toả nhiệt lượng nhiều hơn.
+B. nước đá không trao đổi nhiệt với môi trường.
+C. nhiệt nóng chảy riêng của nước đá tăng lên.
+*D. nhiệt lượng cung cấp chỉ dùng để làm nóng chảy nước đá.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nếu nước đá ở dưới 0 °C thì một phần nhiệt lượng dùng để tăng nhiệt độ của nước đá, gây sai lệch kết quả. **Chọn D**
+
+Câu 14. Máy phát điện xoay chiều một pha tạo ra suất điện động xoay chiều khi khung dây
+A. đứng yên trong từ trường đều không đổi.
+B. được nung nóng trong từ trường.
+*C. quay đều trong từ trường đều quanh trục vuông góc với đường sức từ.
+D. tịnh tiến đều trong từ trường đều.
+Lời giải: **Kiến thức:** Khung quay đều trong từ trường đều: $E_{0} = NBS\omega$.
+Khi khung dây quay quanh trục vuông góc với đường sức từ, từ thông biến thiên điều hoà, sinh ra suất điện động xoay chiều. **Chọn C**
+
+Câu 15. Đặt một thanh nam châm trên một tấm bìa có rắc mạt sắt rồi gõ nhẹ. Các mạt sắt sắp xếp thành các đường cong cho ta hình ảnh về
+*A. từ phổ của nam châm.
+B. điện phổ của nam châm.
+C. dòng điện chạy trong nam châm.
+D. các đường đẳng nhiệt quanh nam châm.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Các mạt sắt nhiễm từ và định hướng theo từ trường, tạo thành từ phổ, cho hình ảnh các đường sức từ. **Chọn A**
+
+Câu 16. Loa điện động phát ra âm khi có dòng điện biến thiên chạy qua cuộn dây đặt trong từ trường của nam châm. Màng loa dao động là do
+A. nam châm bị mất từ tính.
+B. cuộn dây bị nóng lên rồi nguội đi.
+C. trọng lực tác dụng lên cuộn dây biến thiên.
+*D. lực từ tác dụng lên cuộn dây biến thiên.
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+Dòng điện biến thiên trong cuộn dây chịu lực từ biến thiên, làm cuộn dây và màng loa dao động, phát ra âm. **Chọn D**
+
+Câu 17. Lốp xe ô tô được bơm căng vào buổi sáng, đến trưa nắng thì áp suất khí trong lốp tăng (coi thể tích lốp không đổi, không rò khí). Nguyên nhân là do
+A. số phân tử khí trong lốp tăng.
+*B. các phân tử khí va chạm vào thành lốp mạnh hơn và nhiều lần hơn.
+C. khoảng cách trung bình giữa các phân tử khí tăng.
+D. khối lượng khí trong lốp tăng.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Nhiệt độ tăng làm tốc độ trung bình của phân tử tăng. Số phân tử, mật độ và khoảng cách trung bình không đổi. **Chọn B**
+
+Câu 18. Hai vật rắn có khối lượng khác nhau, làm từ hai chất khác nhau, nhận nhiệt lượng bằng nhau thì có độ tăng nhiệt độ bằng nhau và không chuyển thể. Vật có khối lượng lớn hơn có
+A. độ tăng nội năng lớn hơn.
+B. nhiệt độ ban đầu thấp hơn.
+C. nhiệt dung riêng lớn hơn.
+*D. nhiệt dung riêng nhỏ hơn.
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+Q = mcΔT như nhau và ΔT như nhau nên tích mc như nhau; m lớn hơn thì c nhỏ hơn. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một khung dây dẫn phẳng quay đều quanh trục cố định nằm trong mặt phẳng khung, trong từ trường đều có đường sức từ vuông góc với trục quay như hình vẽ. Hai đầu khung dây được nối với một bóng đèn.
+Hình: de/hinh/dudoan2027-de11-h1.png
+a) Nếu khung quay chậm lại thì đèn sáng hơn. (S)
+b) Từ thông qua khung dây biến thiên điều hoà theo thời gian. (Đ)
+c) Tần số của dòng điện không phụ thuộc tốc độ quay của khung. (S)
+d) Khi mặt phẳng khung song song với đường sức từ, từ thông qua khung bằng không. (Đ)
+Lời giải: **Kiến thức:** Khung quay đều trong từ trường đều: $E_{0} = NBS\omega$.
+**a) Sai.** E₀ = NBSω giảm nên đèn tối hơn.
+**b) Đúng.** Φ = NBS cos(ωt + φ).
+**c) Sai.** Tần số dòng điện bằng số vòng khung quay trong một giây.
+**d) Đúng.** Pháp tuyến vuông góc với đường sức từ nên cosα = 0.
+
+Câu 2. Mô hình động học phân tử giải thích các tính chất của chất khí dựa trên chuyển động của các phân tử. Xét một khối khí lí tưởng ở trạng thái cân bằng trong một bình kín.
+a) Sau nhiều va chạm, tốc độ trung bình của các phân tử giảm dần nên áp suất khí giảm dần. (S)
+b) Nếu nhiệt độ của khối khí tăng thì trung bình của bình phương tốc độ phân tử tăng. (Đ)
+c) Áp suất khí lên nắp bình nhỏ hơn nhiều so với lên đáy bình do các phân tử tập trung ở đáy. (S)
+d) Giữa hai va chạm liên tiếp, các phân tử chuyển động thẳng đều. (Đ)
+Lời giải: **Kiến thức:** Phân tử là chất điểm, chuyển động hỗn loạn, chỉ tương tác khi va chạm; va chạm đàn hồi.
+**a) Sai.** Va chạm hoàn toàn đàn hồi nên năng lượng không giảm; áp suất không đổi khi cân bằng.
+**b) Đúng.** $\overline{v^{2}}$ tỉ lệ thuận với nhiệt độ tuyệt đối.
+**c) Sai.** Các phân tử chuyển động hỗn loạn, phân bố đều nên áp suất lên các mặt gần như nhau.
+**d) Đúng.** Các phân tử không tương tác với nhau khi chưa va chạm.
+
+Câu 3. Một nhóm học sinh cho rằng: Khi nhận cùng một nhiệt lượng, các chất lỏng khác nhau có cùng khối lượng sẽ nóng lên như nhau. Nhóm lần lượt cho nước và dầu ăn có cùng khối lượng, cùng nhiệt độ ban đầu vào nhiệt lượng kế có dây điện trở, cấp điện với cùng công suất trong cùng khoảng thời gian rồi đo nhiệt độ cuối.
+Kết quả cho thấy dầu ăn có nhiệt độ cuối cao hơn nước.
+Hình: de/hinh/dudoan2027-de11-h2.png
+a) Muốn dầu ăn và nước có độ tăng nhiệt độ bằng nhau thì phải cung cấp cho nước nhiệt lượng lớn hơn. (Đ)
+b) Vật chứa dầu ăn có nhiệt lượng lớn hơn vật chứa nước vì có nhiệt độ cao hơn. (S)
+c) Dầu ăn nhận nhiệt lượng nhiều hơn nước vì nóng hơn. (S)
+d) Kết quả thí nghiệm bác bỏ ý kiến của nhóm học sinh. (Đ)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Đúng.** Cùng m và ΔT, nước có c lớn hơn nên cần nhiệt lượng lớn hơn.
+**b) Sai.** Vật không chứa nhiệt lượng; nhiệt lượng chỉ là phần năng lượng trao đổi khi truyền nhiệt.
+**c) Sai.** Hai lần đun có cùng công suất và thời gian nên nhiệt lượng cung cấp như nhau.
+**d) Đúng.** Nhận cùng nhiệt lượng nhưng hai chất lỏng có độ tăng nhiệt độ khác nhau.
+
+Câu 4. Trên một mặt phẳng nằm ngang cố định trong từ trường đều có đường sức từ nằm ngang, đặt một đoạn dây dẫn thẳng mang dòng điện không đổi. Chiều dòng điện hợp với chiều đường sức từ một góc α. Đoạn dây được quay trong mặt phẳng nằm ngang để thay đổi góc α.
+a) Khi quay đoạn dây, phương của lực từ quay theo đoạn dây. (S)
+b) Khi α khác 0° và 180°, lực từ tác dụng lên đoạn dây có phương thẳng đứng. (Đ)
+c) Khi đoạn dây song song với đường sức từ, lực từ hướng dọc theo đoạn dây. (S)
+d) Khi α tăng từ 0° đến 90°, độ lớn lực từ tăng. (Đ)
+Lời giải: **Kiến thức:** $F = BI\ell\, sin\ \alpha$; lực từ vuông góc với cả dây dẫn và cảm ứng từ.
+**a) Sai.** Phương của lực từ luôn thẳng đứng.
+**b) Đúng.** Lực từ vuông góc với mặt phẳng chứa dây và đường sức từ, mặt phẳng này nằm ngang.
+**c) Sai.** Khi đó lực từ bằng không.
+**d) Đúng.** sinα tăng nên F tăng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Để làm nguội 0,220 kg trà nóng ở nhiệt độ 80,0 °C, người ta thả vào trà 0,115 kg nước đá ở 0 °C. Coi nhiệt dung riêng của trà bằng nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg. Bỏ qua sự trao đổi nhiệt với cốc và môi trường.
+Nhiệt lượng cần để làm nóng chảy hoàn toàn lượng nước đá trên là bao nhiêu kilôjun (kJ) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 38,4
+Lời giải: **Tóm tắt:** Trà: $m = 0,220$ kg, $t = 80,0$ °C; Nước đá: $m_{1} = 0,115$ kg ở 0 °C; $c = 4200$ J/(kg.K); $\lambda = 3,34.10^{5}$ J/kg.
+**Phân tích:** Nước đá đã ở nhiệt độ nóng chảy 0 °C nên nhiệt lượng nhận vào chỉ dùng để nóng chảy.
+**Bước 1.** Công thức tính nhiệt lượng làm nóng chảy hoàn toàn nước đá:
+$$Q_{1} = \lambda m_{1}$$
+**Bước 2.** Thay số:
+$$Q_{1} = 3,34.10^{5} \cdot 0,115 \approx 3,841.10^{4}\ J$$
+**Bước 3.** Đổi ra kilôjun:
+$$Q_{1} \approx 38,4\ kJ$$
+Hình: de/hinh/dudoan2027-de11-h3.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Để làm nguội 0,220 kg trà nóng ở nhiệt độ 80,0 °C, người ta thả vào trà 0,115 kg nước đá ở 0 °C. Coi nhiệt dung riêng của trà bằng nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}$ J/kg. Bỏ qua sự trao đổi nhiệt với cốc và môi trường.
+Nhiệt độ của trà khi cân bằng nhiệt là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 25,2
+Lời giải: **Tóm tắt:** Trà: $m = 0,220$ kg, $t = 80,0$ °C; Nước đá: $m_{1} = 0,115$ kg ở 0 °C; $c = 4200$ J/(kg.K); $\lambda = 3,34.10^{5}$ J/kg.
+**Phân tích:** Trà toả nhiệt; nước đá thu nhiệt để nóng chảy, sau đó lượng nước tạo thành nóng lên đến $t_{cb}$.
+**Bước 1.** Nhiệt lượng trà toả ra:
+$$Q_{toả} = mc(t - t_{cb})$$
+**Bước 2.** Nhiệt lượng nước đá thu vào (nóng chảy rồi nóng lên):
+$$Q_{thu} = \lambda m_{1} + m_{1}c(t_{cb} - 0)$$
+**Bước 3.** Cân bằng nhiệt $Q_{toả} = Q_{thu}$ suy ra:
+$$t_{cb} = \frac{mct - \lambda m_{1}}{(m + m_{1})c}$$
+**Bước 4.** Thay số:
+$$t_{cb} = \frac{0,220 \cdot 4200 \cdot 80,0 - 3,34.10^{5} \cdot 0,115}{(0,220 + 0,115) \cdot 4200} \approx 25,2\ {^\circ}C$$
+**Bước 5.** Kiểm tra: $t_{cb} > 0$ °C nên nước đá tan hết, kết quả phù hợp.
+Hình: de/hinh/dudoan2027-de11-h3.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 308$ K, pít-tông nằm cân bằng cách đáy xilanh 56,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 63,8 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Nhiệt độ $T_{2}$ là bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/dudoan2027-de11-h4.png
+Đáp án: 351
+Lời giải: **Tóm tắt:** $T_{1} = 308$ K; $\ell_{1} = 56,0$ cm; $\ell_{2} = 63,8$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Pít-tông nằm ngang, dịch chuyển chậm không ma sát nên áp suất khí luôn bằng áp suất khí quyển: quá trình đẳng áp.
+**Bước 1.** Áp suất khí không đổi (bằng $p_{0}$), theo định luật Charles:
+$$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}}$$
+**Bước 2.** Tiết diện xilanh không đổi, $V = S\ell$ nên:
+$$\frac{\ell_{1}}{T_{1}} = \frac{\ell_{2}}{T_{2}}$$
+**Bước 3.** Nhiệt độ của khí lúc sau:
+$$T_{2} = T_{1}\frac{\ell_{2}}{\ell_{1}} = 308 \cdot \frac{63,8}{56,0} \approx 351\ K$$
+Hình: de/hinh/dudoan2027-de11-h5.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một xilanh nằm ngang chứa một lượng khí lí tưởng xác định, ngăn cách với không khí bên ngoài bởi một pít-tông có thể dịch chuyển không ma sát. Ban đầu khí có nhiệt độ $T_{1} = 308$ K, pít-tông nằm cân bằng cách đáy xilanh 56,0 cm. Truyền nhiệt lượng cho khối khí để pít-tông dịch chuyển chậm đến vị trí cách đáy xilanh 63,8 cm, khi đó nhiệt độ của khí là $T_{2}$. Áp suất khí quyển là $1,{00.10}^{5}$ Pa.
+Giữ nhiệt độ khí ở $T_{2}$, đẩy pít-tông trở về vị trí ban đầu thì áp suất của khối khí là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/dudoan2027-de11-h4.png
+Đáp án: 1,14
+Lời giải: **Tóm tắt:** $T_{1} = 308$ K; $\ell_{1} = 56,0$ cm; $\ell_{2} = 63,8$ cm; $p_{0} = 1,00.10^{5}$ Pa; pít-tông không ma sát.
+**Phân tích:** Giữ nhiệt độ không đổi ở $T_{2}$ rồi nén về thể tích ban đầu: quá trình đẳng nhiệt.
+**Bước 1.** Trạng thái đầu: áp suất $p_{0}$, cột khí dài $\ell_{2}$. Trạng thái sau: áp suất $p$, cột khí dài $\ell_{1}$.
+**Bước 2.** Định luật Boyle, với $V = S\ell$:
+$$p_{0}\ell_{2} = p\ell_{1}$$
+**Bước 3.** Áp suất của khối khí:
+$$p = p_{0}\frac{\ell_{2}}{\ell_{1}} = 1,00.10^{5} \cdot \frac{63,8}{56,0} \approx 1,14.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de11-h6.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Trong bộ sạc không dây, cuộn dây nhận đặt trong điện thoại gồm 11 vòng, diện tích mỗi vòng 16,0 cm². Từ trường do đế sạc tạo ra vuông góc với mặt phẳng các vòng dây, có cảm ứng từ biến thiên điều hoà với tần số 135 kHz và giá trị cực đại 5,20 mT. Coi từ trường qua cuộn dây nhận là đều. Lấy $\pi = 3,14$.
+Từ thông cực đại qua cuộn dây nhận là $x{.10}^{- 5}$ Wb. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 9,15
+Lời giải: **Tóm tắt:** $N = 11$ vòng; $S = 16,0$ cm² $= 16,0.10^{- 4}$ m²; $f = 135$ kHz; $B_{0} = 5,20$ mT $= 5,20.10^{- 3}$ T.
+**Phân tích:** Từ trường vuông góc với mặt phẳng vòng dây nên $cos\ \alpha = 1$.
+**Bước 1.** Công thức từ thông qua N vòng dây:
+$$\Phi = NBS\, cos\ \alpha$$
+**Bước 2.** Từ trường vuông góc với mặt phẳng vòng dây nên $\alpha = 0$; $\Phi$ cực đại khi $B = B_{0}$:
+$$\Phi_{0} = NB_{0}S$$
+**Bước 3.** Thay số:
+$$\Phi_{0} = 11 \cdot 5,20.10^{- 3} \cdot 16,0.10^{- 4} \approx 9,15.10^{- 5}\ Wb$$
+Hình: de/hinh/dudoan2027-de11-h7.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Trong bộ sạc không dây, cuộn dây nhận đặt trong điện thoại gồm 11 vòng, diện tích mỗi vòng 16,0 cm². Từ trường do đế sạc tạo ra vuông góc với mặt phẳng các vòng dây, có cảm ứng từ biến thiên điều hoà với tần số 135 kHz và giá trị cực đại 5,20 mT. Coi từ trường qua cuộn dây nhận là đều. Lấy $\pi = 3,14$.
+Suất điện động hiệu dụng trong cuộn dây nhận là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 54,9
+Lời giải: **Tóm tắt:** $N = 11$ vòng; $S = 16,0$ cm² $= 16,0.10^{- 4}$ m²; $f = 135$ kHz; $B_{0} = 5,20$ mT $= 5,20.10^{- 3}$ T.
+**Phân tích:** Từ thông biến thiên điều hoà nên suất điện động cực đại $E_{0} = \omega\Phi_{0}$.
+**Bước 1.** Từ thông cực đại qua cuộn dây (đường sức vuông góc mặt phẳng vòng dây):
+$$\Phi_{0} = NB_{0}S = 11 \cdot 5,20.10^{- 3} \cdot 16,0.10^{- 4} \approx 9,15.10^{- 5}\ Wb$$
+**Bước 2.** Tần số góc:
+$$\omega = 2\pi f = 2 \cdot 3,14 \cdot 135.10^{3} = 8,478.10^{5}\ rad/s$$
+**Bước 3.** Suất điện động cực đại:
+$$E_{0} = \omega\Phi_{0} = 8,478.10^{5} \cdot 9,15.10^{- 5} \approx 77,6\ V$$
+**Bước 4.** Suất điện động hiệu dụng:
+$$E = \frac{E_{0}}{\sqrt{2}} = \frac{77,6}{\sqrt{2}} \approx 54,9\ V$$
+Hình: de/hinh/dudoan2027-de11-h7.png

@@ -1,0 +1,279 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - VẬT LÍ - ĐỀ SỐ 31
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Sóng điện từ là
+A. dòng các electron chuyển động trong chân không.
+B. dao động cơ lan truyền trong môi trường đàn hồi.
+C. từ trường của nam châm đứng yên.
+*D. điện từ trường lan truyền trong không gian.
+Lời giải: **Kiến thức:** E và B dao động cùng pha, vuông góc nhau; truyền trong chân không với tốc độ ánh sáng.
+Sóng điện từ là quá trình lan truyền điện từ trường trong không gian, truyền được cả trong chân không. **Chọn D**
+
+Câu 2. Phát biểu nào sau đây về nội năng là đúng?
+*A. Nội năng của vật thay đổi khi vật chuyển thể.
+B. Vật có nhiệt độ cao hơn luôn có nội năng lớn hơn vật có nhiệt độ thấp hơn.
+C. Nội năng của vật ở 0 °C bằng không.
+D. Nội năng của vật tăng khi vật được nâng lên cao mà nhiệt độ không đổi.
+Lời giải: **Kiến thức:** Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+Khi chuyển thể, thế năng tương tác giữa các phân tử thay đổi nên nội năng thay đổi. **Chọn A**
+
+Câu 3. Đại lượng nào sau đây có đơn vị là J/kg?
+A. Nhiệt lượng.
+B. Công suất nhiệt.
+*C. Nhiệt nóng chảy riêng.
+D. Nội năng.
+Lời giải: **Kiến thức:** $Q = \lambda m$ (nóng chảy), $Q = Lm$ (hoá hơi); λ và L là đặc trưng của chất, đơn vị J/kg.
+Nhiệt nóng chảy riêng $\lambda = \frac{Q}{m}$ và nhiệt hoá hơi riêng $L = \frac{Q}{m}$ có đơn vị J/kg. **Chọn C**
+
+Câu 4. Chuông điện, cần cẩu điện dọn sắt vụn đều sử dụng
+*A. nam châm điện.
+B. pin mặt trời.
+C. máy biến áp.
+D. nam châm vĩnh cửu.
+Lời giải: **Kiến thức:** Từ trường có quanh nam châm và dòng điện; bên ngoài nam châm, đường sức ra N vào S.
+Nam châm điện có từ trường khi có dòng điện và mất từ trường khi ngắt dòng điện nên điều khiển được việc hút, nhả. **Chọn A**
+
+Câu 5. Khi một hạt nhân phóng xạ alpha, hạt nhân con so với hạt nhân mẹ có
+A. số khối tăng 4, số proton tăng 2.
+B. số khối giảm 2, số proton giảm 4.
+*C. số khối giảm 4, số proton giảm 2.
+D. số khối không đổi, số proton tăng 1.
+Lời giải: **Kiến thức:** Số nucleon và điện tích được bảo toàn trong mọi phóng xạ.
+Hạt alpha có 4 nucleon trong đó có 2 proton. Theo bảo toàn số nucleon và điện tích, hạt nhân con giảm 4 nucleon, giảm 2 proton. **Chọn C**
+
+Câu 6. Một khối khí lí tưởng xác định được nén đẳng áp. Phát biểu nào sau đây là đúng?
+*A. Nhiệt độ của khối khí giảm.
+B. Khoảng cách trung bình giữa các phân tử không đổi.
+C. Mật độ phân tử của khối khí giảm.
+D. Nhiệt độ của khối khí không đổi.
+Lời giải: **Kiến thức:** Áp suất không đổi: $V/T$ = hằng số, V tỉ lệ thuận với T.
+Áp suất không đổi nên $V$ tỉ lệ thuận với $T$.
+Nén làm thể tích giảm nên nhiệt độ giảm, nội năng và động năng phân tử giảm. **Chọn A**
+
+Câu 7. Khi đồng vị phóng xạ được đưa từ bình bảo quản vào cơ thể người, hằng số phóng xạ của nó
+A. thay đổi do phản ứng hoá học với máu.
+B. tăng do nhiệt độ cơ thể cao hơn.
+*C. không đổi.
+D. giảm do áp suất trong cơ thể khác.
+Lời giải: **Kiến thức:** Phóng xạ là tự phát, ngẫu nhiên, không phụ thuộc điều kiện bên ngoài.
+Hằng số phóng xạ chỉ phụ thuộc bản chất hạt nhân, không phụ thuộc nhiệt độ, áp suất, trạng thái hoá học. **Chọn C**
+
+Câu 8. Khi nói về dòng điện xoay chiều hình sin, phát biểu nào sau đây là đúng?
+A. Giá trị hiệu dụng thay đổi liên tục theo thời gian.
+B. Giá trị hiệu dụng bằng một nửa giá trị cực đại.
+C. Công suất toả nhiệt trên điện trở tỉ lệ thuận với cường độ hiệu dụng.
+*D. Giá trị hiệu dụng nhỏ hơn giá trị cực đại.
+Lời giải: **Kiến thức:** Giá trị hiệu dụng bằng giá trị cực đại chia √2, định nghĩa theo tác dụng nhiệt.
+Giá trị hiệu dụng: $I = \frac{I_{0}}{\sqrt{2}} \approx 0,707I_{0}$ nên $I < I_{0}$.
+Giá trị tức thời có lúc lớn hơn, có lúc nhỏ hơn giá trị hiệu dụng; tần số không đổi. **Chọn D**
+
+Câu 9. Phản ứng phân hạch là phản ứng trong đó
+A. một hạt nhân tự phát ra tia gamma.
+*B. một hạt nhân nặng vỡ thành các hạt nhân nhẹ hơn.
+C. electron bị tách khỏi nguyên tử.
+D. hai nguyên tử kết hợp thành phân tử.
+Lời giải: **Kiến thức:** Hạt nhân nặng hấp thụ neutron, vỡ thành hai mảnh, kèm neutron và toả năng lượng.
+Phân hạch: hạt nhân nặng (như uranium 235) hấp thụ neutron rồi vỡ thành hai mảnh có khối lượng trung bình, kèm neutron và toả năng lượng. **Chọn B**
+
+Câu 10. Để đo nhiệt độ của nước trong cốc bằng nhiệt kế, cần chờ một thời gian rồi mới đọc số chỉ để
+A. nhiệt kế nóng hơn nước một chút.
+B. nước truyền hết nội năng cho nhiệt kế.
+C. nước trong cốc ngừng bay hơi.
+*D. nhiệt kế và nước cân bằng nhiệt với nhau.
+Lời giải: **Kiến thức:** Năng lượng nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn đến khi nhiệt độ bằng nhau.
+Nhiệt kế chỉ đúng nhiệt độ của nước khi hai vật ở trạng thái cân bằng nhiệt, tức có cùng nhiệt độ. **Chọn D**
+
+Câu 11. Một khối khí trong xilanh nhận nhiệt lượng nhưng nội năng của nó không đổi. Khi đó khối khí
+A. truyền lại toàn bộ nhiệt lượng cho nguồn nóng.
+*B. thực hiện công lên môi trường.
+C. có nhiệt độ tăng dần.
+D. nhận công từ môi trường.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+ΔU = A + Q = 0 và Q > 0 nên A \< 0: khối khí thực hiện công lên môi trường. **Chọn B**
+
+Câu 12. Khi đặt gần nhau, hai dây dẫn thẳng song song mang hai dòng điện ngược chiều sẽ
+*A. đẩy nhau.
+B. lúc hút, lúc đẩy nhau.
+C. không tương tác với nhau.
+D. hút nhau.
+Lời giải: **Kiến thức:** Hai dòng điện song song: cùng chiều hút nhau, ngược chiều đẩy nhau.
+Hai dòng điện song song cùng chiều hút nhau, ngược chiều đẩy nhau. **Chọn A**
+
+Câu 13. Theo định luật I của nhiệt động lực học ΔU = A + Q, với quy ước Q \< 0 thì vật
+A. thực hiện công.
+B. nhận công.
+C. nhận nhiệt lượng.
+*D. toả nhiệt lượng.
+Lời giải: **Kiến thức:** $\Delta U = A + Q$, với $A > 0$: nhận công; $Q > 0$: nhận nhiệt lượng.
+Quy ước: Q > 0 khi vật nhận nhiệt lượng, Q \< 0 khi vật truyền nhiệt lượng cho vật khác; A > 0 khi vật nhận công, A \< 0 khi vật thực hiện công. **Chọn D**
+
+Câu 14. Một hạt electron chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Gia tốc của hạt không đổi.
+*B. Gia tốc của hạt luôn hướng vào tâm quỹ đạo.
+C. Tốc độ của hạt giảm dần.
+D. Lực từ cùng phương với vận tốc của hạt.
+Lời giải: **Kiến thức:** Lực từ luôn vuông góc với vận tốc: không sinh công, chỉ làm đổi hướng chuyển động.
+Lực từ vuông góc với vận tốc nên không sinh công; tốc độ không đổi, chỉ hướng của vận tốc và động lượng thay đổi.
+Lực từ đóng vai trò lực hướng tâm nên gia tốc của hạt luôn hướng vào tâm quỹ đạo. **Chọn B**
+
+Câu 15. Hai bình kín chứa hai khí lí tưởng khác nhau có cùng nhiệt độ. Phân tử của hai khí có cùng
+A. tốc độ trung bình.
+*B. động năng tịnh tiến trung bình.
+C. khối lượng.
+D. trung bình của bình phương tốc độ.
+Lời giải: **Kiến thức:** Cùng nhiệt độ thì động năng tịnh tiến trung bình bằng nhau; phân tử nhẹ chuyển động nhanh hơn.
+Động năng tịnh tiến trung bình $\frac{3}{2}kT$ chỉ phụ thuộc nhiệt độ. Khối lượng phân tử khác nhau nên tốc độ khác nhau. **Chọn B**
+
+Câu 16. Khí trong xilanh được nén nhanh, coi như không trao đổi nhiệt với bên ngoài. Áp suất khí tăng do
+A. khối lượng của các phân tử tăng.
+B. mật độ phân tử tăng còn động năng trung bình không đổi.
+*C. mật độ phân tử và động năng trung bình của phân tử đều tăng.
+D. số phân tử khí tăng.
+Lời giải: **Kiến thức:** Rất chậm: nhiệt độ không đổi. Rất nhanh: $Q = 0$ nên $\Delta U = A$.
+Thể tích giảm nên mật độ phân tử tăng; khí nhận công mà không trao đổi nhiệt nên nhiệt độ tăng, động năng trung bình tăng. **Chọn C**
+
+Câu 17. Vào buổi sáng, mặt ngoài của cốc nước đá để trong phòng xuất hiện các giọt nước nhỏ. Các giọt nước này được tạo thành do
+*A. hơi nước trong không khí ngưng tụ trên mặt cốc lạnh.
+B. nước đá trong cốc thăng hoa rồi bám vào mặt cốc.
+C. nước trong cốc bay hơi rồi bám vào mặt ngoài cốc.
+D. nước trong cốc thấm qua thành cốc ra ngoài.
+Lời giải: **Kiến thức:** Nóng chảy, hoá hơi, thăng hoa: thu nhiệt. Đông đặc, ngưng tụ, ngưng kết: toả nhiệt.
+Hơi nước trong không khí gặp mặt cốc lạnh, chuyển từ thể khí sang thể lỏng: sự ngưng tụ. **Chọn A**
+
+Câu 18. Khi thổi hơi vào quả bóng bay rồi buộc kín, quả bóng căng về mọi phía. Hiện tượng này cho thấy các phân tử khí trong bóng
+A. có kích thước lớn dần theo thời gian.
+B. chỉ chuyển động từ dưới lên trên.
+*C. va chạm vào vỏ bóng theo mọi hướng.
+D. đứng yên và đẩy vỏ bóng ra.
+Lời giải: **Kiến thức:** Áp suất tăng khi mật độ phân tử μ tăng hoặc động năng trung bình của phân tử tăng.
+Các phân tử khí chuyển động hỗn loạn, va chạm vào vỏ bóng theo mọi hướng, gây áp suất lên toàn bộ mặt trong của bóng. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hai hạt nhân X và Y có năng lượng liên kết khác nhau: năng lượng liên kết của X lớn hơn của Y, nhưng năng lượng liên kết riêng của X nhỏ hơn của Y.
+a) Hạt nhân X bền vững hơn vì có năng lượng liên kết lớn hơn. (S)
+b) Độ hụt khối của X lớn hơn của Y. (Đ)
+c) Khối lượng của mỗi hạt nhân bằng tổng khối lượng các nucleon tạo thành nó. (S)
+d) Số nucleon của X nhiều hơn của Y. (Đ)
+Lời giải: **Kiến thức:** $W_{lk} = \Delta mc^{2}$; năng lượng liên kết riêng càng lớn, hạt nhân càng bền.
+**a) Sai.** Độ bền vững do năng lượng liên kết riêng quyết định.
+**b) Đúng.** Độ hụt khối tỉ lệ thuận với năng lượng liên kết.
+**c) Sai.** Khối lượng hạt nhân nhỏ hơn tổng khối lượng các nucleon.
+**d) Đúng.** Số nucleon bằng năng lượng liên kết chia năng lượng liên kết riêng; X có tử số lớn hơn, mẫu số nhỏ hơn.
+
+Câu 2. Một quả bóng thám không bơm khí helium được thả từ mặt đất. Khi bay lên cao, áp suất khí quyển giảm dần, bóng phồng to dần rồi vỡ. Coi khí trong bóng là khí lí tưởng, bóng không bị rò khí và áp suất khí trong bóng luôn xấp xỉ áp suất khí quyển bên ngoài.
+a) Khi thả bóng, nên bơm bóng chưa thật căng để bóng lên được độ cao lớn hơn. (Đ)
+b) Nếu nhiệt độ khí trong bóng giảm khi lên cao thì động năng trung bình của các phân tử helium tăng. (S)
+c) Bóng phồng to do số phân tử khí trong bóng tăng. (S)
+d) Bóng phồng to do áp suất khí quyển bên ngoài giảm. (Đ)
+Lời giải: **Kiến thức:** Càng lên cao áp suất khí quyển càng giảm; khí trong vỏ mềm sẽ dãn nở.
+**a) Đúng.** Bóng chưa căng còn dãn nở thêm được nhiều trước khi vỡ.
+**b) Sai.** Động năng trung bình tỉ lệ thuận với nhiệt độ tuyệt đối nên giảm.
+**c) Sai.** Bóng kín nên số phân tử không đổi.
+**d) Đúng.** Áp suất bên ngoài giảm nên khí trong bóng dãn nở.
+
+Câu 3. Thả rơi cùng một nam châm từ cùng độ cao, qua lần lượt hai ống thẳng đứng có cùng kích thước: ống nhựa và ống đồng. Nam châm không chạm thành ống. Kết quả cho thấy thời gian nam châm rơi qua ống đồng lớn hơn nhiều so với ống nhựa. Biết đồng không bị nam châm hút.
+a) Từ trường của dòng điện cảm ứng tác dụng lên nam châm lực cản trở chuyển động. (Đ)
+b) Nam châm rơi chậm trong ống đồng do đồng bị nhiễm từ và hút nam châm. (S)
+c) Ống đồng nóng lên một chút khi nam châm rơi qua. (Đ)
+d) Trong ống nhựa cũng có dòng điện cảm ứng như trong ống đồng. (S)
+Lời giải: **Kiến thức:** Dòng điện cảm ứng có chiều chống lại sự biến thiên từ thông sinh ra nó.
+**a) Đúng.** Theo định luật Lenz, dòng điện cảm ứng chống lại nguyên nhân sinh ra nó.
+**b) Sai.** Đồng không bị nam châm hút; lực cản do dòng điện cảm ứng gây ra.
+**c) Đúng.** Dòng điện cảm ứng toả nhiệt trong thành ống.
+**d) Sai.** Nhựa không dẫn điện nên không có dòng điện cảm ứng.
+
+Câu 4. Ở vùng biển, vào ban ngày trời nắng, không khí trên đất liền nóng hơn trên mặt biển; vào ban đêm thì ngược lại. Hiện tượng này liên quan đến việc nhiệt dung riêng của nước lớn hơn nhiều so với nhiệt dung riêng của đất, cát. Xét những khối lượng đất và nước bằng nhau.
+a) Nhờ có biển, khí hậu vùng ven biển thường ôn hoà hơn vùng sa mạc. (Đ)
+b) Khi nhận cùng nhiệt lượng, đất nóng lên nhiều hơn nước. (Đ)
+c) Ban đêm, khi toả cùng nhiệt lượng, nước nguội đi nhiều hơn đất. (S)
+d) Nước biển lâu nóng hơn vì nước không nhận năng lượng từ ánh sáng mặt trời. (S)
+Lời giải: **Kiến thức:** $Q = mc\Delta T$; c là đặc trưng của chất, đơn vị J/(kg.K).
+**a) Đúng.** Nước có nhiệt dung riêng lớn nên hạn chế sự thay đổi nhiệt độ giữa ngày và đêm.
+**b) Đúng.** Cùng Q và m, chất có c nhỏ hơn có ΔT lớn hơn.
+**c) Sai.** Nước có c lớn hơn nên giảm nhiệt độ ít hơn.
+**d) Sai.** Nước vẫn nhận năng lượng, chỉ tăng nhiệt độ ít hơn do nhiệt dung riêng lớn.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. (Cho biết: $\pi = 3,14$; $T$(K) = $t$(°C) + 273; $R = 8,31$ J.mol$^{−1}$.K$^{−1}$; $N_{A} = 6,{02.10}^{23}$ hạt/mol.)
+Dùng thông tin sau cho câu 1 và câu 2: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 3,30 lít. Mỗi lần bơm đưa được 0,15 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Sau 24 lần bơm, áp suất khí trong bóng là $x{.10}^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 2,09
+Lời giải: **Tóm tắt:** $V = 3,30$ lít (không đổi); mỗi lần bơm $v = 0,15$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; $N = 24$ lần.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Áp suất khí trong bóng:
+$$p = p_{0}(1 + \frac{Nv}{V})$$
+**Bước 3.** Thay số:
+$$p = 1,00.10^{5} \cdot (1 + \frac{24 \cdot 0,15}{3,30}) \approx 2,09.10^{5}\ Pa$$
+Hình: de/hinh/dudoan2027-de31-h1.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Dùng một chiếc bơm tay để bơm không khí vào một quả bóng có dung tích không đổi 3,30 lít. Mỗi lần bơm đưa được 0,15 lít không khí ở áp suất khí quyển $1,{00.10}^{5}$ Pa vào bóng. Trước khi bơm, trong bóng đã có không khí ở áp suất khí quyển. Coi nhiệt độ không đổi và không khí là khí lí tưởng.
+Cần bơm ít nhất bao nhiêu lần để áp suất khí trong bóng đạt $2,{90.10}^{5}$ Pa?
+Đáp án: 42
+Lời giải: **Tóm tắt:** $V = 3,30$ lít (không đổi); mỗi lần bơm $v = 0,15$ lít ở $p_{0} = 1,00.10^{5}$ Pa; Ban đầu trong bóng có khí ở áp suất $p_{0}$; nhiệt độ không đổi; Áp suất cần đạt: $p = 2,90.10^{5}$ Pa.
+**Phân tích:** Gộp khí có sẵn và khí bơm thêm thành một lượng khí xác định, dùng định luật Boyle.
+**Bước 1.** Coi toàn bộ khí (có sẵn và bơm thêm) ban đầu ở áp suất $p_{0}$, thể tích $V + Nv$. Nhiệt độ không đổi nên:
+$$p_{0}(V + Nv) = pV$$
+**Bước 2.** Số lần bơm:
+$$N = \frac{(p - p_{0})V}{p_{0}v}$$
+**Bước 3.** Thay số:
+$$N = \frac{(2,90.10^{5} - 1,00.10^{5}) \cdot 3,30}{1,00.10^{5} \cdot 0,15} \approx 41,80$$
+**Bước 4.** Số lần bơm là số nguyên và phải đạt ít nhất áp suất trên nên cần ít nhất $42$ lần.
+Hình: de/hinh/dudoan2027-de31-h2.png
+
+Câu 3. Dùng thông tin sau cho câu 3 và câu 4: Một đoạn dây dẫn thẳng khối lượng 21,5 g, dài 47,0 cm được treo nằm ngang bằng hai sợi dây mềm, nhẹ, dẫn điện trong từ trường đều có cảm ứng từ nằm ngang, vuông góc với đoạn dây, độ lớn 0,120 T. Cho dòng điện chạy qua đoạn dây sao cho lực từ hướng thẳng đứng lên trên. Lấy $g = 9,80$ m/s².
+Để lực căng của các dây treo bằng không, cường độ dòng điện phải là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,74
+Lời giải: **Tóm tắt:** $m = 21,5$ g $= 21,5.10^{- 3}$ kg; $\ell = 47,0$ cm $= 0,470$ m; $B = 0,120$ T; $g = 9,80$ m/s²; lực từ hướng lên.
+**Phân tích:** Lực căng bằng không khi lực từ hướng lên vừa cân bằng với trọng lực.
+**Bước 1.** Trọng lượng của đoạn dây:
+$$P = mg = 21,5.10^{- 3} \cdot 9,80 \approx 0,211\ N$$
+**Bước 2.** Lực căng dây bằng không khi lực từ cân bằng với trọng lực:
+$$BI\ell = mg$$
+**Bước 3.** Cường độ dòng điện:
+$$I = \frac{mg}{B\ell} = \frac{21,5.10^{- 3} \cdot 9,80}{0,120 \cdot 0,470} \approx 3,74\ A$$
+Hình: de/hinh/dudoan2027-de31-h3.png
+
+Câu 4. Dùng thông tin sau cho câu 3 và câu 4: Một đoạn dây dẫn thẳng khối lượng 21,5 g, dài 47,0 cm được treo nằm ngang bằng hai sợi dây mềm, nhẹ, dẫn điện trong từ trường đều có cảm ứng từ nằm ngang, vuông góc với đoạn dây, độ lớn 0,120 T. Cho dòng điện chạy qua đoạn dây sao cho lực từ hướng thẳng đứng lên trên. Lấy $g = 9,80$ m/s².
+Khi cường độ dòng điện bằng 0,50 lần giá trị ở câu trên, lực căng của mỗi dây treo là bao nhiêu milinewton (mN) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 52,7
+Lời giải: **Tóm tắt:** $m = 21,5$ g $= 21,5.10^{- 3}$ kg; $\ell = 47,0$ cm $= 0,470$ m; $B = 0,120$ T; $g = 9,80$ m/s²; lực từ hướng lên; $I\prime = 0,50I$.
+**Phân tích:** Đoạn dây cân bằng dưới tác dụng của trọng lực, lực từ (hướng lên) và hai lực căng (hướng lên).
+**Bước 1.** Trọng lượng của đoạn dây:
+$$P = mg = 21,5.10^{- 3} \cdot 9,80 \approx 0,211\ N$$
+**Bước 2.** Lực từ tỉ lệ thuận với I; ở câu trước $F = mg$ nên khi $I\prime = 0,50I$:
+$$F\prime = 0,50mg$$
+**Bước 3.** Điều kiện cân bằng của đoạn dây:
+$$2T + F\prime = mg$$
+**Bước 4.** Lực căng của mỗi dây:
+$$T = \frac{(1 - 0,50)mg}{2} = \frac{0,50 \cdot 0,2107}{2} \approx 5,268.10^{- 2}\ N \approx 52,7\ mN$$
+Hình: de/hinh/dudoan2027-de31-h4.png
+
+Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Khí radon 222 là chất phóng xạ có thể tích tụ trong phòng kín. Trong một căn phòng thể tích 31,0 m³, độ phóng xạ của radon trong mỗi mét khối không khí là 385 Bq. Chu kì bán rã của radon 222 là 3,82 ngày.
+Số hạt nhân radon 222 có trong không khí của phòng là $x{.10}^{9}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 5,68
+Lời giải: **Tóm tắt:** $V = 31,0$ m³; độ phóng xạ mỗi m³: $385$ Bq; Chu kì bán rã $T = 3,82$ ngày.
+**Phân tích:** Từ $H = \lambda N$ suy ra số hạt nhân.
+**Bước 1.** Độ phóng xạ của radon trong cả phòng:
+$$H = 385 \cdot 31,0 = 11935\ Bq$$
+**Bước 2.** Hằng số phóng xạ:
+$$\lambda = \frac{ln\ 2}{T} = \frac{ln\ 2}{3,82 \cdot 86400} \approx 2,10.10^{- 6}\ s⁻¹$$
+**Bước 3.** Từ $H = \lambda N$ suy ra số hạt nhân radon:
+$$N = \frac{H}{\lambda} = \frac{11935 \cdot 3,82 \cdot 86400}{ln\ 2} \approx 5,68.10^{9}$$
+Hình: de/hinh/dudoan2027-de31-h5.png
+
+Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Khí radon 222 là chất phóng xạ có thể tích tụ trong phòng kín. Trong một căn phòng thể tích 31,0 m³, độ phóng xạ của radon trong mỗi mét khối không khí là 385 Bq. Chu kì bán rã của radon 222 là 3,82 ngày.
+Giả sử không có thêm radon vào phòng và không khí trong phòng không trao đổi với bên ngoài. Sau bao nhiêu ngày thì độ phóng xạ của radon trong mỗi mét khối không khí còn 100 Bq (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 7,43
+Lời giải: **Tóm tắt:** $V = 31,0$ m³; độ phóng xạ mỗi m³: $385$ Bq; Chu kì bán rã $T = 3,82$ ngày; Độ phóng xạ còn lại: $100$ Bq.
+**Phân tích:** Độ phóng xạ giảm theo quy luật hàm số mũ.
+**Bước 1.** Quy luật giảm của độ phóng xạ:
+$$H = H_{0} \cdot 2^{- t/T}$$
+**Bước 2.** Suy ra thời gian:
+$$t = T\log_{2}\frac{H_{0}}{H}$$
+**Bước 3.** Thay số:
+$$t = 3,82 \cdot \log_{2}\frac{385}{100} \approx 7,43\ ngày$$
+Hình: de/hinh/dudoan2027-de31-h6.png
