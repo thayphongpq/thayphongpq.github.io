@@ -131,7 +131,6 @@ Lời giải: Nhiệt kế thủy ngân dựa trên sự giãn nở vì nhiệt 
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một lượng khí chứa trong một xilanh có pít-tông di chuyển được. Ở trạng thái cân bằng, chất khí chiếm thể tích V ($m^{3}$) và tác dụng lên pít-tông một áp suất $4 \cdot 10^{5}$ N/$m^{2}.$ Truyền cho khí nhiệt lượng 1000 J, khí giãn nở đẩy pít-tông lên làm thể tích khí tăng thêm 0,0015 $m_{3}.$ Coi rằng áp suất chất khí không đổi.
-**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
 a) Theo quy ước dấu trong hệ thức định luật I nhiệt động lực học, khối khí nhận nhiệt và sinh công thì Q > 0, A > 0. (S)
 b) Lượng khí bên trong xilanh nhận nhiệt và sinh công làm biến đổi nội năng. (Đ)
 c) Công mà khối khí thực hiện có độ lớn bằng 600J. (Đ)
@@ -142,7 +141,6 @@ c) Đúng: Công khí sinh ra: $A^{\prime} = p\Delta V = 4 \cdot 10^{5} \cdot 0,
 d) Sai: $\Delta U = Q - A^{\prime} = 1000 - 600 = 400\, J$, không phải 1600 J.
 
 Câu 2. Một nhóm học sinh thực hiện thí nghiệm thực hành đo nhiệt hóa hơi riêng của nước ở nhiệt độ sôi. Họ lựa chọn phương án sử dụng ấm siêu tốc công suất P = 1200 W có vỏ cách nhiệt tốt để đun sôi nước. Họ tiến hành các bước như sau: Lấy một lượng nước vào ấm, đặt ấm lên cân điện tử và bắt đầu đun. Khi nước trong ấm sôi, thấy cân chỉ khối lượng $m_{0}$ = 528 g thì bắt đầu dùng đồng hồ đo thời gian. Sau thời gian 6 phút, ghi nhận số chỉ của cân điện tử là m = 358 g. Coi toàn bộ năng lượng cung cấp bởi dây đun đều dẫn đến sự bay hơi của nước.
-**Kết luận: a) Đúng; b) Sai; c) Đúng; d) Đúng.**
 a) Nhiệt hóa hơi riêng của nước được xác định bằng công thức: $L = \frac{P\tau}{\Delta m}$, $\Delta m$ là khối lượng nước bị bay hơi sau thời gian $\tau.$ (Đ)
 b) Khi nước trong ấm sôi, nhóm học sinh phải đóng kín nắp ấm để giảm hao phí ra môi trường. (S)
 c) Giá trị nhiệt hóa hơi riêng L của nước xấp xỉ là $2,54 \cdot 10^{6}$ J/kg. (Đ)
@@ -153,7 +151,6 @@ c) Đúng: $\Delta m = (528 - 358) \cdot 10^{- 3} = 0,170\, kg$; $\tau = 360\, s
 d) Đúng: Khi có hao phí, chỉ một phần điện năng làm nước hóa hơi. Dùng toàn bộ điện năng trong tử số sẽ làm L tính được lớn hơn L thực.
 
 Câu 3. Để xác định nhiệt dung riêng của nước, một học sinh tiến hành thí nghiệm theo sơ đồ nguyên lí như hình vẽ bên. Đổ một lượng nước vào bình nhiệt lượng kế, sao cho toàn bộ dây điện trở chìm trong nước. Dòng điện làm nóng dây điện trở trong một nhiệt lượng kế và làm nóng nước, bình nhiệt lượng kế cách nhiệt. Công suất tiêu thụ điện đo bằng Oát kế có chức năng đo thời gian. Bỏ qua sự trao đổi nhiệt với môi trường xung quanh.
-**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
 Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h2.png
 a) Độ lớn của nhiệt lượng cần cung cấp cho nước để làm tăng nhiệt độ của nước chỉ phụ thuộc vào khối lượng của nước, nhiệt dung riêng của nước. (S)
 b) Theo phương án này, để đo nhiệt dung riêng của nước cần đo công suất, thời gian, khối lượng nước và độ tăng nhiệt độ của nước. (Đ)
@@ -165,7 +162,6 @@ c) Đúng: Định nghĩa nhiệt dung riêng: nhiệt lượng cần cung cấp
 d) Sai: $c = \frac{18,5 \cdot (3 \cdot 60)}{0,2 \cdot 4} = 4162,5\, J/(kg \cdot K)$, không phải 4262. Giá trị này dùng phép gần đúng bỏ qua nhiệt dung dụng cụ trong cách đo của đề.
 
 Câu 4. Một học sinh thực hiện thí nghiệm khảo sát quá trình nóng chảy của một chậu nước đá. Cho nước đá và nước lạnh 0°C vào bình nhiệt lượng kế, sao cho toàn bộ điện trở chìm trong hỗn hợp nước và nước đá, tiến hành bật nguồn điện, ghi kết quả đo và vẽ đồ thị biểu diễn nhiệt độ của chậu nước đá theo thời gian như hình. Biết khối lượng nước đá m = 0,025 kg và bỏ qua sự truyền nhiệt giữa nhiệt lượng kế với môi trường. Công suất trung bình tiêu thụ được xác định bằng oát kế là 14,25 W.
-**Kết luận: a) Đúng; b) Đúng; c) Đúng; d) Sai.**
 Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h3.png
 Hình: de/hinh/thithu-nguyen-van-troi-khanhhoa-h4.png
 a) Thời gian để nước đá nóng chảy hoàn toàn là 10 phút. (Đ)

@@ -133,7 +133,6 @@ Câu 1. Khi tìm hiểu về quá trình tản nhiệt, một nhóm học sinh t
 Bước 1: Bố trí thí nghiệm theo sơ đồ như hình vẽ, điện trở chìm hoàn toàn trong nước. Ban đầu k ngắt, nhiệt kế chỉ $t_{0}.$
 Bước 2: Đóng khóa k, điều chỉnh công suất đủ nhỏ để nước không sôi, theo dõi nhiệt độ của nước thì nhóm nhận thấy, với một công suất điện P nhất định, nhiệt độ của nước tăng đến một giá trị rồi ổn định. Nhóm ghi lại công suất P và nhiệt độ ổn định t.
 Bước 3: Lặp lại thí nghiệm với các giá trị công suất khác nhau. Coi nhiệt độ môi trường không đổi, bỏ qua sự hóa hơi của nước.
-**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
 Hình: de/hinh/thithu-binh-minh-ninhbinh-h1.png
 a) Để kiểm chứng giả thuyết "Công suất tản nhiệt tỉ lệ thuận với độ chênh lệch nhiệt độ", nhóm học sinh cần vẽ đồ thị mối quan hệ giữa công suất điện P và căn bậc hai của độ chênh lệch nhiệt độ $\sqrt{t - t_{0}}.$ (S)
 b) Khi nhiệt độ của nước đạt đến giá trị ổn định t, công suất điện P cung cấp cho điện trở R đúng bằng công suất tản nhiệt từ cốc nước ra môi trường xung quanh. (Đ)
@@ -147,7 +146,6 @@ d) Sai: Ở trạng thái ổn định vẫn có $P = P_{tan}.$ Với mô hình 
 Câu 2. Năm 1827, khi làm thí nghiệm quan sát các hạt phấn hoa rất nhỏ trong nước bằng kính hiển vi, Brown thấy chúng chuyển động hỗn loạn, không ngừng. (Hình 1.1 và Hình 1.2). Chuyển động này được gọi là chuyển động Brown.
 Trong đó, ở hình 1.1, mũi tên màu đen (→) biểu diễn hướng chuyển động của các phân tử nước; mũi tên màu vàng (→) biểu diễn hướng chuyển động của hạt phấn hoa.
 Dựa vào hiện tượng chuyển động Brown của các hạt phấn hoa trong nước, hãy cho biết mỗi nhận định sau là đúng hay sai
-**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Đúng.**
 Hình: de/hinh/thithu-binh-minh-ninhbinh-h2.png
 Hình: de/hinh/thithu-binh-minh-ninhbinh-h3.png
 a) Hạt phấn hoa tự chuyển động vì chúng có năng lượng bên trong và không bị ảnh hưởng bởi môi trường xung quanh. (S)
@@ -162,7 +160,6 @@ d) Đúng: Chuyển động của hạt phấn hoa là bằng chứng gián ti�
 Câu 3. Một nhóm học sinh thảo luận phương án thí nghiệm làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường khi đo nhiệt nóng chảy riêng của nước đá. Họ dùng các dụng cụ: phễu chứa nước đá (1), dây điện trở (2), cốc (3), cân điện tử (4) như hình bên. Nhóm học sinh cho rằng: Trong thời gian cấp điện cho dây điện trở, nếu xác định được chính xác khối lượng nước đã tan chảy vào cốc do nhiệt lượng nhận từ dây điện trở thì sẽ giảm được càng nhiều ảnh hưởng của sự trao đổi nhiệt giữa nước đá với môi trường. Phương án thí nghiệm của họ gồm hai giai đoạn và được tóm tắt như sau:
 Giai đoạn 1: Chưa cấp điện cho dây điện trở: Xác định khối lượng $m_{1}$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $t_{1}.$
 Giai đoạn 2: Cấp điện cho dây điện trở: Xác định khối lượng $m_{2}$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $t_{2}.$ Ở cả hai giai đoạn, coi rằng khối lượng nước đá tan và đã chảy vào cốc do nhiệt lượng nhận từ môi trường trong khoảng thời gian bằng nhau là như nhau và bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ của nước,...)
-**Kết luận: a) Đúng; b) Đúng; c) Sai; d) Đúng.**
 Hình: de/hinh/thithu-binh-minh-ninhbinh-h4.png
 a) Ở giai đoạn 1, nước đá tan do nhận nhiệt lượng từ môi trường. (Đ)
 b) Ở giai đoạn 2, nước đá tan do nhận nhiệt lượng từ dây điện trở và từ môi trường. (Đ)
@@ -174,7 +171,6 @@ c) Sai: Khi $t_{2} = t_{1}$, khối lượng tan do môi trường bằng nhau �
 d) Đúng: Lấy hiệu khối lượng đã loại bớt phần nước đá tan do môi trường, nhờ đó giảm sai số khi xác định nhiệt nóng chảy riêng.
 
 Câu 4. Một lượng khí lý tưởng xác định được giữ trong một xilanh kín có pít-tông dịch chuyển tự do. Người ta đặt xilanh lên một bếp lò để cung cấp cho khối khí một nhiệt lượng có độ lớn Q = 600 J. Khối khí bên trong nóng lên, giãn nở đẩy pít-tông đi lên và thực hiện một công có độ lớn A′ = 200J lên môi trường ngoài.
-**Kết luận: a) Sai; b) Đúng; c) Đúng; d) Sai.**
 a) Theo quy ước dấu của định luật I nhiệt động lực học, giá trị công hệ nhận là A = +200 J do pít-tông dịch chuyển đi lên. (S)
 b) Khối khí trong xilanh đang thực hiện quá trình nhận nhiệt lượng và sinh công ra bên ngoài. (Đ)
 c) Độ biến thiên nội năng ΔU của khối khí lý tưởng trong xilanh sau quá trình này bằng 400 J. (Đ)

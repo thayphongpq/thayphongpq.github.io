@@ -131,7 +131,6 @@ Lời giải: Định luật I: $\Delta U = A + Q$, tổng đại số công và
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Năm 1848, nhà vật lí Lord Kelvin đề xuất một thang đo nhiệt độ tuyệt đối dựa trên khái niệm "độ không tuyệt đối" - giới hạn nhiệt độ thấp nhất trong vũ trụ. Thang nhiệt độ Kelvin là thang đo chuẩn của Hệ SI và là cơ sở cho các tính toán nhiệt động lực học.
-**Kết luận: a) Đúng; b) Đúng; c) Sai; d) Sai.**
 a) Công thức liên hệ giữa nhiệt độ T trong thang Kelvin và nhiệt độ t trong thang Celsius là T = t + 273,15. (Đ)
 b) Ở nhiệt độ không độ tuyệt đối, chuyển động nhiệt của các phân tử cấu tạo nên vật hầu như ngừng lại. (Đ)
 c) Nhiệt độ tại điểm ba của nước có giá trị là 273,15 K. (S)
@@ -145,7 +144,6 @@ Câu 2. Dựa trên cơ sở lý thuyết: Nhiệt lượng cung cấp làm tăn
 Để kiểm tra giả thuyết, họ dùng bình nhiệt lượng kế, dây điện trở nối với nguồn điện có công suất tiêu thụ điện P không đổi, cân, cảm biến nhiệt độ kết nối máy tính và làm thí nghiệm theo các bước sau:
 (1) Dùng cân lấy một lượng chất lỏng có khối lượng m cho vào bình nhiệt lượng kế.
 (2) Cấp điện cho dây điện trở để đun nóng chất lỏng, đồng thời dùng cảm biến và phần mềm máy tính để vẽ đồ thị sự phụ thuộc của nhiệt độ T vào thời gian đun t. Bỏ qua sự hao phí nhiệt và chất lỏng chưa sôi.
-**Kết luận: a) Sai; b) Sai; c) Đúng; d) Đúng.**
 a) Đồ thị T theo t là một đường thẳng luôn đi qua gốc tọa độ. (S)
 b) Với cùng P và m, chất lỏng có nhiệt dung riêng c càng lớn thì độ dốc tan α của đồ thị càng lớn. (S)
 c) Với $\tan\alpha$ là độ dốc của đồ thị, nhiệt dung riêng của chất lỏng được tính theo công thức $c = \frac{P}{m\tan\alpha}.$ (Đ)
@@ -156,7 +154,6 @@ c) Đúng: Từ $\tan\alpha = \frac{P}{mc}$ suy ra $c = \frac{P}{m\tan\alpha}$, 
 d) Đúng: Khi nhiệt độ tăng, hao phí ra môi trường thường tăng; công suất có ích làm nóng chất lỏng giảm dần nên độ dốc giảm, đồ thị cong xuống.
 
 Câu 3. Đun nóng liên tục một khối lượng nước đá ban đầu ở nhiệt độ âm bằng một nguồn nhiệt có công suất P không đổi. Sự phụ thuộc của nhiệt độ vào thời gian đun được biểu diễn bằng đồ thị như hình vẽ. Bỏ qua hao phí tỏa nhiệt ra môi trường.
-**Kết luận: a) Đúng; b) Sai; c) Đúng; d) Đúng.**
 Hình: de/hinh/thithu-cum-bac-ninh-h1.png
 a) Từ $t_{1}$ đến $t_{2}$, khối chất đang nóng chảy. (Đ)
 b) Từ $t_{3}$ đến $t_{4}$, nhiệt độ không đổi nên nội năng của khối chất không đổi. (S)
@@ -172,7 +169,6 @@ Câu 4. Quan sát một cốc nước đặt yên trên mặt bàn, ta thấy m�
 (1) Nhỏ một giọt nước cất lên lam kính và rắc một ít hạt phấn hoa vào giọt nước.
 (2) Đặt lam kính lên kính hiển vi và điều chỉnh tiêu cự để quan sát sự di chuyển của các hạt phấn hoa.
 (3) Ghi nhận vị trí của một hạt phấn hoa sau những khoảng thời gian bằng nhau liên tiếp.
-**Kết luận: a) Đúng; b) Đúng; c) Sai; d) Đúng.**
 a) Nếu giả thuyết đúng, hạt phấn hoa sẽ nằm yên hoặc chỉ chìm dần xuống theo đường thẳng. (Đ)
 b) Thực tế, đường nối các vị trí của hạt phấn hoa sau những khoảng thời gian bằng nhau là những đường gấp khúc ngẫu nhiên. (Đ)
 c) Hạt phấn hoa chuyển động là do nó là một thực thể sinh học. (S)

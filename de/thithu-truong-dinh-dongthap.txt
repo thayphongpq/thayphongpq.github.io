@@ -131,7 +131,6 @@ Lời giải: Nội năng là một dạng năng lượng của trạng thái v�
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Xét các phát biểu sau về cấu tạo chất và sự chuyển thể của chất:
-**Kết luận: a) Đúng; b) Đúng; c) Sai; d) Sai.**
 a) Các chất được cấu tạo từ các hạt riêng gọi là nguyên tử, phân tử. (Đ)
 b) Lực tương tác giữa các phân tử ở thể rắn lớn hơn lực tương tác giữa các phân tử ở thể lỏng và thể khí. (Đ)
 c) Các nguyên tử, phân tử đứng sát nhau và giữa chúng không có khoảng cách. (S)
@@ -142,7 +141,6 @@ c) Sai: Giữa các nguyên tử, phân tử luôn có khoảng cách, kể cả
 d) Sai: Áp suất trong nồi cao hơn áp suất khí quyển, làm nước sôi ở nhiệt độ lớn hơn 100 °C, nhờ đó thức ăn nhanh chín hơn.
 
 Câu 2. Một học sinh dùng nhiệt kế thủy ngân để đo nhiệt độ cơ thể. Ban đầu nhiệt kế ở nhiệt độ phòng 30°C; sau khi kẹp vào nách một thời gian, nhiệt kế chỉ ổn định ở 37°C (bằng nhiệt độ cơ thể).
-**Kết luận: a) Đúng; b) Sai; c) Đúng; d) Đúng.**
 Hình: de/hinh/thithu-truong-dinh-dongthap-h2.png
 a) Trong quá trình kẹp nhiệt kế, năng lượng nhiệt truyền từ cơ thể sang nhiệt kế. (Đ)
 b) Nếu đưa nhiệt kế đang chỉ 37°C vào cốc nước ở 20°C thì năng lượng nhiệt truyền từ nước sang nhiệt kế. (S)
@@ -160,7 +158,6 @@ Câu 3. Một nhóm học sinh làm thí nghiệm đo nhiệt dung riêng của 
 (4) Cắm đầu đo của nhiệt kế vào nhiệt lượng kế.
 (5) Bật nguồn điện.
 (6) Đổ nước vào nhiệt lượng kế sao cho dây điện trở chìm hoàn toàn trong nước và xác định khối lượng nước. Kết quả đo: khối lượng nước m = 0,50 kg; công suất trung bình của dây điện trở đo bằng oát kế P = 50 W; sau 5 phút (300 s) nhiệt độ nước tăng từ 25,0°C đến 32,0°C. Coi toàn bộ nhiệt lượng do dây điện trở tỏa ra đều được nước thu vào.
-**Kết luận: a) Đúng; b) Đúng; c) Đúng; d) Sai.**
 Hình: de/hinh/thithu-truong-dinh-dongthap-h3.png
 a) Để xác định nhiệt dung riêng của nước cần đo khối lượng nước bằng cân, đo độ tăng nhiệt độ bằng nhiệt kế, đo công suất và thời gian đun bằng oát kế. (Đ)
 b) Thứ tự hợp lí các thao tác là: (6) - (4) - (3) - (5) - (2) - (1). (Đ)
@@ -172,7 +169,6 @@ c) Đúng: Nhiệt lượng nước thu: $Q = P\tau = 50 \cdot 300 = 15000\, J.$
 d) Sai: $c = \frac{15000}{0,50(32,0 - 25,0)} = 4285,714\ldots\, J/(kg \cdot K)$, xấp xỉ 4286 J/(kg·K), không phải 2143.
 
 Câu 4. Dùng tay ấn mạnh và nhanh pit-tông để nén khối khí trong xilanh, đồng thời nung nóng khí bằng ngọn lửa đèn cồn như hình bên. Trong quá trình này khí nhận công 150 J và nhận nhiệt lượng 100 J.
-**Kết luận: a) Đúng; b) Sai; c) Đúng; d) Sai.**
 Hình: de/hinh/thithu-truong-dinh-dongthap-h4.png
 a) Công A > 0 vì khí bị nén (khí nhận công). (Đ)
 b) Nhiệt lượng Q \< 0 vì khí bị nung nóng (khí nhận nhiệt). (S)
