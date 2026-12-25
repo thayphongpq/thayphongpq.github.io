@@ -1,0 +1,218 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG NGUYỄN KHUYẾN - HCM
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Quá trình chuyển thể từ thể lỏng sang thể rắn được gọi là
+A. sự nóng chảy.
+*B. sự đông đặc.
+C. sự hóa hơi.
+D. sự sôi.
+Lời giải: Quá trình chuyển từ lỏng sang rắn là sự đông đặc. **Chọn B**
+
+Câu 2. J/(kg.K) là đơn vị của đại lượng nào dưới đây?
+A. Nội năng.
+B. Nhiệt lượng.
+*C. Nhiệt dung riêng.
+D. Nhiệt năng.
+Lời giải: $c = Q/(m\mathrm{\Delta}t)$ có đơn vị là $\text{J}/\left( \text{kg}.\text{K} \right)$. **Chọn C**
+
+Câu 3. Hệ thức $\Delta U = A + Q$ với $A > 0$, $Q < 0$ diễn tả đúng cho quá trình nào dưới đây?
+A. Nhận công và nội năng giảm.
+B. Nhận nhiệt và sinh công.
+*C. Nhận công và tỏa nhiệt.
+D. Nhận công và nhận nhiệt.
+Lời giải: $A > 0$: nhận công; $Q < 0$: truyền/tỏa nhiệt. **Chọn C**
+
+Câu 4. Chọn phát biểu sai. Một chất có khối lượng nhất định nhưng khi ở các thể khác nhau thì sẽ khác nhau về
+A. thể tích.
+B. khối lượng riêng.
+*C. kích thước phân tử (nguyên tử).
+D. trật tự sắp xếp phân tử (nguyên tử).
+Lời giải: Kích thước của từng phân tử không thay đổi khi chuyển thể. **Chọn C**
+
+Câu 5. Một khối chất lỏng có đặc điểm nào sau đây?
+*A. Có thể tích xác định nhưng không có hình dạng xác định.
+B. Không có thể tích và hình dạng xác định.
+C. Có hình dạng xác định nhưng không có thể tích xác định.
+D. Có thể tích và hình dạng xác định.
+Lời giải: Chất lỏng có thể tích xác định nhưng không có hình dạng riêng. **Chọn A**
+
+Câu 6. Định luật nào sau đây nói về mối liên hệ giữa thể tích và nhiệt độ của một khối khí nhất định khi áp suất không đổi?
+A. Định luật Dalton.
+*B. Định luật Charles.
+C. Định luật Boyle.
+D. Định luật Gay-luysac.
+Lời giải: Định luật Charles mô tả quá trình đẳng áp. **Chọn B**
+
+Câu 7. Chọn câu sai khi nói về chất khí. Chất khí là chất có
+*A. hình dạng và thể tích riêng.
+B. khối lượng riêng nhỏ so với chất rắn và lỏng.
+C. các phân tử chuyển động hỗn loạn không ngừng.
+D. thể nén được dễ dàng.
+Lời giải: Chất khí không có hình dạng và thể tích riêng. **Chọn A**
+
+Câu 8. Với một khối khí lí tưởng xác định, phương trình trạng thái biểu diễn mối liên hệ giữa các đại lượng nào sau đây?
+*A. Áp suất, thể tích và nhiệt độ tuyệt đối của khối khí.
+B. Áp suất, thể tích và khối lượng của khối khí.
+C. Thể tích, khối lượng và nhiệt độ tuyệt đối của khối khí.
+D. Áp suất, khối lượng và nhiệt độ tuyệt đối của khối khí.
+Lời giải: $\frac{pV}{T} = nR$. **Chọn A**
+
+Câu 9. Chuyển động hỗn loạn không ngừng của các hạt rất nhỏ dưới tác dụng của các phân tử chất lỏng, chất khí gọi là
+*A. chuyển động Brown.
+B. chuyển động Ampere.
+C. chuyển động Newton.
+D. chuyển động Volta.
+Lời giải: Hiện tượng này là chuyển động Brown. **Chọn A**
+
+Câu 10. Một lượng khí lí tưởng xác định dãn nở đẳng áp trong xilanh kín. Phát biểu nào sau đây đúng?
+*A. Khí thực hiện công và nội năng của khí tăng.
+B. Khí thực hiện công và nội năng của khí giảm.
+C. Khí nhận công và khoảng cách trung bình giữa các phân tử tăng.
+D. Khí nhận công và động năng trung bình của các phân tử giảm.
+Lời giải: Dãn nở $\rightarrow$ sinh công ($A' > 0$); đẳng áp $V$ tăng thì $T$ tăng $\rightarrow$ nội năng $U$ tăng. **Chọn A**
+
+Câu 11. Đẳng quá trình là quá trình biến đổi trạng thái của một khối khí xác định trong đó
+*A. chỉ có hai thông số biến đổi còn một thông số không đổi.
+B. chỉ có một thông số biến đổi còn hai thông số không đổi.
+C. cả ba thông số đều thay đổi.
+D. cả ba thông số đều không đổi.
+Lời giải: Đẳng quá trình biến đổi 2 thông số và giữ 1 thông số không đổi. **Chọn A**
+
+Câu 12. Chọn phát biểu sai. Biết nhiệt độ nóng chảy và nhiệt nóng chảy riêng của một kim loại có thể giúp người ta
+A. ước tính năng lượng cần cung cấp khi nung chảy một lượng kim loại xác định.
+B. lựa chọn chế độ nhiệt thích hợp trong quá trình nung chảy và đúc kim loại.
+*C. xác định nhiệt độ của kim loại sau khi nhận một nhiệt lượng bất kì.
+D. ước tính thời gian cần thiết để nung chảy kim loại khi biết công suất cung cấp nhiệt của lò nung.
+Lời giải: Muốn tính nhiệt độ sau khi nhận nhiệt lượng cần biết nhiệt dung riêng của kim loại.
+**Chọn C**
+
+Câu 13. Đường nào mô tả quá trình đẳng tích?
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h2.png
+A. Hình H₁.
+B. Hình H₂.
+*C. Hình H₃.
+D. Hình H₄.
+Lời giải: Hình biểu diễn đường đẳng tích vuông góc với trục $V$ trong hệ tọa độ $p - V$. **Chọn C**
+
+Câu 14. Một khối khí lí tưởng xác định biến đổi theo quá trình đẳng nhiệt từ trạng thái 1 sang trạng thái 2. Phát biểu nào sau đây là đúng?
+A. Khi thể tích của khối khí tăng thì mật độ phân tử của khí tăng.
+*B. Tích của áp suất và thể tích của khối khí không đổi.
+C. Khoảng cách trung bình giữa các phân tử khí luôn không đổi.
+D. Nội năng của khối khí thay đổi khi thể tích của khí thay đổi.
+Lời giải: Theo định luật Boyle: $pV = \text{const}$. **Chọn B**
+
+Câu 15. Khi đo nhiệt độ của cùng một vật bằng các thang nhiệt độ khác nhau, phát biểu nào sau đây là đúng?
+A. Số chỉ nhiệt độ luôn giống nhau.
+*B. Số chỉ nhiệt độ có thể khác nhau do cách quy ước của mỗi thang nhiệt độ.
+C. Nhiệt độ thực của vật thay đổi theo thang nhiệt độ được sử dụng.
+D. Chỉ có thang Celsius mới dùng để đo nhiệt độ.
+Lời giải: Các thang nhiệt độ khác nhau có gốc và độ chia quy ước khác nhau. **Chọn B**
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h3.png
+
+Câu 16. Một nhóm học sinh dùng dây điện trở để đun nước trong nhiệt lượng kế.
+Nhiệt dung riêng của nước được xác định theo công thức: $c = \frac{UIt}{m\Delta T}$, trong đó U là hiệu điện thế, I là cường độ dòng điện, t là thời gian đun, m là khối lượng nước và $\Delta T$ là độ tăng nhiệt độ của nước. Phát biểu nào sau đây là sai?
+A. Giá trị c đo được bằng công thức trên lớn hơn giá trị thực.
+B. Nhiệt độ nước càng lớn thì nhiệt lượng hao phí ra môi trường càng lớn.
+*C. Nhiệt dung riêng của nước tăng khi khối lượng nước giảm.
+D. Nhiệt lượng dây điện trở tỏa ra tỉ lệ thuận với thời gian đun t.
+Lời giải: Nhiệt dung riêng là thuộc tính của chất, không phụ thuộc vào khối lượng nước. **Chọn C**
+
+Câu 17. Khi đo nhiệt độ bằng nhiệt kế, cách làm nào sau đây cho kết quả đo đáng tin cậy nhất?
+A. Chọn nhiệt kế có giới hạn đo càng lớn càng tốt.
+B. Đọc kết quả ngay khi nhiệt kế vừa tiếp xúc với vật.
+*C. Đo nhiều lần trong cùng điều kiện và xử lí các kết quả đo.
+D. Chỉ cần sử dụng nhiệt kế có độ chia nhỏ nhất nhỏ là có thể loại bỏ sai số.
+Lời giải: Đo lặp lại nhiều lần và tính trung bình giúp giảm thiểu sai số ngẫu nhiên. **Chọn C**
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h4.png
+
+Câu 18. Học sinh sử dụng một xilanh chia độ và một áp kế như hình bên để nghiên cứu mối quan hệ giữa áp suất và thể tích của khí khi nhiệt độ không đổi. Học sinh thực hiện thao tác sau:
+a. Đẩy pit-tông và ghi lại nhiều cặp giá trị thể tích trên xilanh và áp suất tương ứng trên áp kế.
+b. Bôi đều dầu bôi trơn lên pit-tông và di chuyển pit-tông đến toàn bộ thang đo của xilanh.
+c. Kết nối xilanh với áp kế.
+Thứ tự đúng các thao tác là
+*A. b, c, a.
+B. b, a, c.
+C. c, a, b.
+D. c, b, a.
+Lời giải: Quy trình chuẩn: Bôi trơn $\rightarrow$ kết nối áp kế $\rightarrow$ nén/dãn pit-tông và ghi số liệu. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Năm 1827, Robert Brown khi quan sát các hạt phấn hoa trong nước bằng kính hiển vi đã nhận thấy rằng chúng chuyển động không ngừng.
+a) Chuyển động hỗn loạn của các hạt phấn hoa và phân tử nước được gọi là chuyển động Brown. (S)
+b) Các hạt phấn hoa chuyển động với quỹ đạo là đường gấp khúc không theo một trật tự nào. (Đ)
+c) Các phân tử nước có kích thước lớn hơn nhiều so với hạt phấn hoa nên khi va đập sẽ làm hạt phấn hoa chuyển động hỗn loạn. (S)
+d) Nhiệt độ nước càng cao thì phân tử nước chuyển động càng nhanh và hỗn loạn hơn nên hạt phấn hoa cũng sẽ chuyển động nhanh hơn và hỗn loạn hơn. (Đ)
+Lời giải: a) Sai: . Chỉ chuyển động hỗn loạn của hạt phấn hoa do va chạm với phân tử nước mới gọi là chuyển động Brown.
+**b)** **Đúng**. Quỹ đạo chuyển động của hạt phấn hoa là đường gấp khúc ngẫu nhiên.
+**c)** **Sai**. Phân tử nước có kích thước nhỏ hơn rất nhiều so với hạt phấn hoa).
+**d)** **Đúng**. Nhiệt độ càng cao, chuyển động nhiệt của phân tử nước càng mãnh liệt.
+
+Câu 2. Các nội dung sau đề cập đến khi lí tưởng, phát biểu nào là đúng, phát biểu nào là sai?
+a) Có thể xem các phân tử khí lí tưởng là những chất điểm vì kích thước của chúng rất nhỏ so với khoảng cách trung bình giữa các phân tử. (Đ)
+b) Giữa hai lần va chạm liên tiếp, các phân tử khi chuyển động gần như thẳng đều và có thể bỏ qua lực tương tác giữa chúng. (Đ)
+c) Khi các phân tử khi lí tưởng va chạm với thành bình gây nên áp suất chất khí, va chạm được coi là hoàn toàn đàn hồi nên động lượng của mỗi phân tử khi được bảo toàn. (S)
+d) Mô hình khí lí tưởng mô tả khí thực càng chính xác khi áp suất của khí càng lớn và nhiệt độ càng thấp. (S)
+Lời giải: **a)** **Đúng**. Kích thước phân tử rất nhỏ so với khoảng cách nên được coi là chất điểm.
+**b)** **Đúng**. Bỏ qua tương tác từ xa, phân tử chuyển động thẳng đều giữa hai va chạm.
+**c)** **Sai**. Động lượng của toàn hệ được bảo toàn, nhưng động lượng của từng phân tử thay đổi hướng sau va chạm.
+**d)** **Sai**. Khí thực tuân theo khí lí tưởng tốt nhất ở áp suất thấp và nhiệt độ cao.
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h5.jpeg
+
+Câu 3. Một thùng xốp có chứa nước và một lượng nước đá đang tan ở 0°C. Người ta dùng thùng xốp để ướp lạnh một số chai nước có nhiệt độ ban đầu t > 0°C. Sau một thời gian, hệ đạt trạng thái cân bằng nhiệt. Bỏ qua sự trao đổi nhiệt giữa hệ với môi trường và nhiệt dung của vỏ chai.
+a) Trong quá trình ướp lạnh, nước trong các chai truyền nhiệt lượng cho hỗn hợp nước và nước đá trong thùng. (Đ)
+b) Trong thời gian nước đá đang nóng chảy, nước đá nhận nhiệt nhưng nhiệt độ của nước đá không thay đổi. (Đ)
+c) Nếu khi cân bằng nhiệt vẫn còn nước đá thì khối lượng nước đá đã tan m được xác định từ phương trình: $M.c.t = m\lambda$. trong đó M là tổng khối lượng nước trong các chai, c là nhiệt dung riêng của nước và $\lambda$ là nhiệt nóng chảy riêng của nước đá. (Đ)
+d) Khi hệ đã đạt cân bằng nhiệt và vẫn còn nước đá, nếu lấy một số chai nước ra khỏi thùng thì nhiệt độ của các chai còn lại sẽ tiếp tục giảm xuống dưới 0°C (S)
+Lời giải: **a)** **Đúng**. Nhiệt truyền tự nhiên từ vật nóng hơn sang vật lạnh hơn.
+**b)** **Đúng**. Trong suốt quá trình nóng chảy của nước tinh khiết, nhiệt độ không đổi ở $0^{\circ}\text{C}$.
+**c)** **Đúng**. Phương trình cân bằng nhiệt: $Q_{\text{tỏa}} = Q_{\text{thu}} \Leftrightarrow Mct = m\lambda$.
+**d)** **Sai**. Hệ vẫn còn nước và nước đá nên nhiệt độ cân bằng vẫn giữ ở mức $0^{\circ}\text{C}$.
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h6.png
+
+Câu 4. Một học sinh tiến hành thí nghiệm khảo sát các định luật chất khí bằng cách sử dụng một xilanh trong suốt có vạch chia thể tích. Bên trong xilanh chứa một lượng không khí xác định, được nhốt kín bởi một pít-tông nhẹ, di chuyển không ma sát. Xilanh được kết nối đồng bộ với cảm biến áp suất và nhiệt kế điện tử. Thí nghiệm được tiến hành liên tục qua hai giai đoạn:
+**Giai đoạn 1:** Khối khí ban đầu có thể tích $V_{1}$, nhiệt độ $T_{1}$ và áp suất $p_{1}$. Học sinh ấn pít-tông thật chậm để thể tích khối khí giảm xuống còn $V_{2}$, trong khi vẫn duy trì nhiệt độ môi trường ổn định ở mức $T_{1}$.
+**Giai đoạn 2:** Chốt chặt pít-tông ở vị trí $V_{2}$. Những toàn bộ xilanh vào một chậu nước nóng để tăng nhiệt độ khối khí lên đến $T_{2}$ và đợi hệ đạt trạng thái cân bằng nhiệt.
+a) Trong giai đoạn 1, thao tác ấn pít-tông "thật chậm" giúp hệ có đủ thời gian trao đổi nhiệt với môi trường, do đó quá trình biến đổi trạng thái của lượng khí được xem là quá trình đằng nhiệt. (Đ)
+b) Ở giai đoạn (1), áp suất và thể tích khối khí liên hệ với nhau theo hệ thức: $p_{1}V_{1} = p_{2}V_{2}$. (Đ)
+c) Trong giai đoạn 2, khối khí trải qua quá trình đẳng tích. Áp suất của khối khí sẽ tăng tỉ lệ thuận với sự gia tăng của nhiệt độ đo bằng thang Celsius. (S)
+d) Giả sử trong lúc thực hiện giai đoạn 2, gioăng cao su bị hở khiến một lượng nhỏ không khí bị rò rỉ ra ngoài. Khi hệ đạt cân bằng ở nhiệt độ $T_{3}$, giá trị biểu thức $\frac{p_{3}V_{3}}{T_{3}}$ tính từ các số liệu cảm biến lúc này sẽ nhỏ hơn giá trị $\frac{p_{2}V_{2}}{T_{2}}$ ở đầu giai đoạn 2. (Đ)
+Lời giải: **a)** **Đúng**. Ấn thật chậm giúp nhiệt độ khí cân bằng liên tục với môi trường bên ngoài.
+**b)** **Đúng**. Biểu thức định luật Boyle cho quá trình đẳng nhiệt.
+**c)** **Sai**. Áp suất tỉ lệ thuận với nhiệt độ tuyệt đối $T$ (Kelvin), không tỉ lệ thuận với nhiệt độ Celsius $t$.
+**d)** **Đúng**. $\frac{pV}{T} = nR$; khi khí rò rỉ thì số mol $n$ giảm $\rightarrow \frac{p_{3}V_{3}}{T_{3}} < \frac{p_{2}V_{2}}{T_{2}}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khi nhiệt độ tăng thêm $1^{\circ}\text{C}$, chiều cao cột thủy ngân trong nhiệt kế tăng thêm bao nhiêu milimét?
+Đáp án: 2
+Lời giải: Độ tăng chiều cao trên $1^{\circ}\text{C}$: $\Delta h = \frac{22 - 2}{100} = 0,2\text{~cm} = 2\text{~mm}$.
+Trả lời ngắn: 2
+
+Câu 2. Khi sử dụng nhiệt kế này để đo nhiệt độ cơ thể của một em bé đang bị sốt thì thấy cột thủy ngân cao 9,9 cm. Trong thang nhiệt độ Kelvin, nhiệt độ cơ thể em bé khi đó là bao nhiêu? Làm tròn kết quả đến hàng đơn vị.
+Đáp án: 313
+Lời giải: Nhiệt độ Celsius: $t = \frac{9,9 - 2}{0,2} = 39,5^{\circ}\text{C} \approx 313\text{~K}$.
+Trả lời ngắn: 313
+**Nội dung câu 3 và 4:** Một khối khí lý tưởng ban đầu có thể tích 10 lít, áp suất 5 atm, nhiệt độ 300 K biến đổi trạng thái qua hai quá trình liên tiếp được biểu diễn bằng đồ thị hình bên.
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h7.png
+
+Câu 3. Thể tích của khối khí ở trạng thái (3) là bao nhiêu lít?
+Đáp án: 25
+Lời giải: $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{3}V_{3}}{T_{3}} \Rightarrow \frac{5.10}{300} = \frac{3.V_{3}}{450} \Rightarrow V_{3} = 25\ (l)$
+Trả lời ngắn: 25
+
+Câu 4. Tính số mol của khối khí. Kết quả làm tròn đến hàng phần trăm.
+Đáp án: 2,03
+Lời giải: Áp dụng phương trình Clapeyron tại trạng thái 1: $n = \frac{p_{1}V_{1}}{RT_{1}} = \frac{5.10}{0,082.300} \approx 2,03\text{~mol}$
+Trả lời ngắn: 2,03
+**Nội dung câu 5 và 6:** Một bình có dung tích 3 lít, ban đầu chứa một lượng khí lí tưởng ở áp suất 1,5 atm ở nhiệt độ T. Bình được nối với bình thứ hai có dung tích 6 lít, ban đầu được hút chân không. Bỏ qua thể tích ống nối. Coi nhiệt độ của khí không đổi trong quá trình hai bình thông nhau.
+
+Câu 5. Khi hệ đạt cân bằng, áp suất của khí bằng bao nhiêu atm?
+Đáp án: 0,5
+Lời giải: $p_{1}V_{1} = p\left( V_{1} + V_{2} \right)$ ⇒ $1,5.3 = p.(3 + 6)$ ⇒ $p = 0,5\text{~atm}$
+Trả lời ngắn: 0,5
+
+Câu 6. Sau khi hai bình thông nhau và đạt cân bằng, vẫn giữ chúng nối thông. Giữa ống nối thông có vách cách nhiệt. Giữ nhiệt độ khí trong bình thứ nhất không đổi ở T, đồng thời làm nóng khí trong bình thứ hai đến nhiệt độ 2T. Khi hệ đạt trạng thái cân bằng mới, áp suất chung của khí trong hai bình bằng bao nhiêu atm?
+Đáp án: 0,75
+Lời giải: Tổng số mol khí không đổi: $n_{\text{tổng}} = n_{1} + n_{2}$.
+Áp dụng $\frac{p_{1}V_{1}}{RT} = \frac{p_{\ }^{'}V_{1}}{RT} + \frac{p_{\ }^{'}V_{2}}{R.2T}$ ⇒$\ 1,5.3 = p^{'}.3 + \frac{p_{\ }^{'}.6}{2}$ ⇒ $p' = 0,75\text{~atm}$.
+Trả lời ngắn: 0,75

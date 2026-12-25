@@ -1,0 +1,215 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG LÊ THÁNH TÔNG - HCM
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo mô hình động học phân tử. Đặc điểm nào sau đây là của chất khí?
+A. Khoảng cách giữa các phân tử rất nhỏ.
+B. Các phân tử sắp xếp có trật tự rất chặt chẽ.
+*C. Lực liên kết giữa các phân tử rất yếu.
+D. Có hình dạng và thể tích riêng xác định.
+Lời giải: Các phân tử chất khí ở rất xa nhau nên lực liên kết giữa các phân tử rất yếu. **Chọn C**
+
+Câu 2. Đại lượng nào sau đây không phải là thông số trạng thái của một khối khí xác định?
+*A. Khối lượng khi.
+B. Áp suất khi.
+C. Thể tích khí.
+D. Nhiệt độ tuyệt đối.
+Lời giải: Ba thông số trạng thái của một lượng khí xác định gồm áp suất, thể tích và nhiệt độ tuyệt đối; khối lượng khí không phải là thông số trạng thái. **Chọn A**
+
+Câu 3. Chuyển động Brown là
+A. Chuyển động thẳng đều của các phân tử.
+*B. Chuyển động hỗn loạn, không ngừng của các hạt rất nhỏ dưới tác dụng của các phân tử chất lỏng hoặc chất khí.
+C. Chuyển động của các hạt phấn hoa theo một quỹ đạo xác định.
+D. Chuyển động dừng khi nhiệt độ hạ thấp.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn, không ngừng của các hạt rất nhỏ dưới tác dụng va chạm của các phân tử chất lỏng hoặc chất khí. **Chọn B**
+
+Câu 4. Trong quá trình nóng chảy của chất rắn kết tinh, nhiệt độ của vật
+A. Luôn tăng đều theo thời gian.
+B. Luôn giảm dần.
+*C. Không thay đổi dù vẫn tiếp tục nhận được phần nhiệt năng.
+D. Thay đổi liên tục không xác định.
+Lời giải: Chất rắn kết tinh trong suốt quá trình nóng chảy giữ nhiệt độ không đổi dù vẫn tiếp tục nhận nhiệt năng. **Chọn C**
+
+Câu 5. Đơn vị của nhiệt nóng chảy riêng trong hệ SI là
+A. J/(kg. K).
+*B. J/kg.
+C. J.
+D. W.
+Lời giải: Từ biểu thức $\lambda = \frac{Q}{m}$, đơn vị của nhiệt nóng chảy riêng trong hệ SI là $\text{J/kg}$. **Chọn B**
+
+Câu 6. Với $\Delta U$ là độ biến thiên nội năng, Q là nhiệt lượng. Hệ thức $\Delta U = Q$ (với $Q > 0$ ) mô tả quá trình nào?
+A. Vật nhận công từ vật khác.
+B. Vật thực hiện công lên vật khác.
+*C. Vật nhận nhiệt lượng từ vật khác và không thực hiện công.
+D. Vật truyền nhiệt lượng cho vật khác.
+Lời giải: Theo định luật I nhiệt động lực học $\Delta U = A + Q$, hệ thức $\Delta U = Q$ với $Q > 0$ (ứng với $A = 0$) mô tả quá trình vật nhận nhiệt lượng và không thực hiện công. **Chọn C**
+
+Câu 7. Nội năng của một khối khí lý tưởng tăng lên khi
+A. Khối khí thực hiện công và truyền nhiệt.
+*B. Khối khí nhận công và nhận nhiệt.
+C. Khối khí tỏa nhiệt và thực hiện công.
+D. Khối khí giữ nguyên thể tích và tỏa nhiệt.
+Lời giải: Khi khối khí vừa nhận công ($A > 0$) vừa nhận nhiệt ($Q > 0$) thì $\Delta U = A + Q > 0$, tức nội năng tăng. **Chọn B**
+
+Câu 8. Nhiệt dung riêng của một chất là gì?
+A. Nhiệt lượng cần để làm nóng 1 kg chất đó.
+B. Nhiệt lượng cần cung cấp để vật tăng thêm $1^{\circ}C$.
+*C. Nhiệt lượng cần truyền cho 1 kg chất đó để làm nhiệt độ của nó tăng thêm 1 °C (hoặc 1 K).
+D. Đại lượng đặc trưng cho khả năng giữ nhiệt của vật.
+Lời giải: Nhiệt dung riêng của một chất là nhiệt lượng cần truyền cho $1\text{~kg}$ chất đó để nhiệt độ của nó tăng thêm $1^{\circ}\text{C}$ (hoặc $1\text{~K}$). **Chọn C**
+
+Câu 9. Đại lượng vật lí nào dùng để mô tả sự khác biệt về nhiệt lượng cần cung cấp đề làm nóng các chất khác nhau có cùng khối lượng lên cùng một độ tăng nhiệt độ?
+A. Nhiệt độ.
+B. Khối lượng.
+C. Nội năng.
+*D. Nhiệt dung riêng.
+Lời giải: Nhiệt dung riêng đặc trưng cho sự khác biệt về nhiệt lượng cần cung cấp để làm nóng các chất khác nhau có cùng khối lượng lên cùng một độ tăng nhiệt độ. **Chọn D**
+Nội dung câu 10 và 11: Đường cong làm mát của naphthalene lỏng được thể hiện ở hình bên.
+Hình: de/hinh/thithu-le-thanh-tong-hcm-h2.png
+
+Câu 10. Nhiệt độ nóng chảy của naphthalene khoảng
+A. 90 °C.
+B. $80^{\circ}C$.
+*C. $70^{\circ}C$.
+D. 60 °C.
+Lời giải: Trên đồ thị làm mát, đoạn nằm ngang BC ứng với quá trình đông đặc diễn ra ở $70^{\circ}\text{C}$, do đó nhiệt độ nóng chảy của naphthalene là $70^{\circ}\text{C}$. **Chọn C**
+
+Câu 11. Chọn phát biểu đúng:
+A. Trong giai đoạn BC, chi có naphthalene dạng lỏng.
+B. Trong giai đoạn BC, naphthalene không cung cấp năng lượng cho môi trường xung quanh.
+C. Trong giai đoạn AB naphthalene tồn tại ở cà thể lỏng và rắn.
+*D. Naphthalene là chất rắn kết tinh.
+Lời giải: Naphthalene có nhiệt độ đông đặc (nóng chảy) xác định ở $70^{\circ}\text{C}$ (đoạn BC nằm ngang) nên là chất rắn kết tinh. **Chọn D**
+
+Câu 12. Áp suất của chất khí là kết quả của
+A. lực hút tĩnh điện giữa các phân tử khí và vò bình kim loại.
+B. trọng lượng của khối khí đè nặng lên đáy bình chứa.
+*C. sự va chạm hỗn loạn không ngừng của một lượng khổng lồ các phân tử khí vào thành bình.
+D. phản ửng hóa học giữa các phân từ khí và các nguyên từ cấu tạo nên thành bình.
+Lời giải: Áp suất chất khí lên thành bình là kết quả của sự va chạm hỗn loạn không ngừng của một lượng khổng lồ các phân tử khí vào thành bình. **Chọn C**
+
+Câu 13. Với V, p, T lần lượt là thể tích, áp suất, nhiệt độ tuyệt đối của một khối khí xác định. Độ lớn của hằng số trong biểu thức $\frac{pV}{T} =$ const (hằng số) phụ thuộc vào yếu tố nào sau đây?
+*A. Khối lượng và bản chất chất khí.
+B. Chỉ phụ thuộc vào áp suất khí.
+C. Chỉ phụ thuộc vào nhiệt độ khí.
+D. Không phụ thuộc vào bất kỳ yếu tố nào.
+Lời giải: Theo phương trình Clapeyron $\frac{pV}{T} = nR = \frac{m}{M}R$, hằng số này phụ thuộc vào khối lượng $m$ và bản chất chất khí (khối lượng mol $M$). **Chọn A**
+
+Câu 14. Khi đun nóng đẳng tích một khối khí lí tưởng trong bình kín, đại lượng nào sau đây của chất khí không thay đổi?
+A. Áp suất khí.
+*B. Mật độ phân tử khí.
+C. Động năng trung bình.
+D. Tốc độ căn quân phương.
+Lời giải: Khi đun nóng đẳng tích trong bình kín, cả số phân tử $N$ và thể tích $V$ đều không đổi nên mật độ phân tử $\mu = \frac{N}{V}$ không thay đổi. **Chọn B**
+
+Câu 15. Khi đun nóng đẳng áp một khối khí lí tưởng từ nhiệt độ tuyệt đối $T_{1}$ lên nhiệt độ tuyệt đối $T_{2}\left( {\text{ }T}_{2} > T_{1} \right)$, mật độ phân tử khí (số phân tử khí trong một đơn vị thể tích) sẽ
+A. tăng lên tỉ lệ thuận với nhiệt độ tuyệt đối.
+*B. giảm đi tỉ lệ nghịch với nhiệt độ tuyệt đối.
+C. không thay đổi.
+D. giảm đi ti lệ nghịch với căn bậc hai của nhiệt độ tuyệt đối.
+Lời giải: Trong quá trình đẳng áp, thể tích $V$ tỉ lệ thuận với nhiệt độ tuyệt đối $T$, nên mật độ phân tử $\mu = \frac{N}{V}$ giảm tỉ lệ nghịch với $T$. **Chọn B**
+
+Câu 16. Trong quá trình truyền nhiệt, phần nhiệt năng được truyền từ vật này sang vật khác gọi là
+A. Nội năng.
+B. Công.
+*C. Nhiệt lượng.
+D. Động năng.
+Lời giải: Phần nhiệt năng mà vật nhận thêm hay mất bớt trong quá trình truyền nhiệt được gọi là nhiệt lượng. **Chọn C**
+
+Câu 17. Phát biểu nào sau đây là sai khi nói về quá trình đẳng áp của một khối lượng khí xác định.
+A. Khi áp suất được giữ không đổi, thể tích của chất khí tỉ lệ thuận với nhiệt độ tuyệt đối của nó.
+*B. Thể tích của chất khí tỉ lệ thuận với nhiệt độ trong thang Celsius của nó.
+C. Khi nhiệt độ tuyệt đối tăng lên bao nhiêu lần thì thể tích khí tăng bấy nhiêu lần.
+D. Đường biểu diễn mối quan hệ giữa thể tích và nhiệt độ tuyệt đối là đường thẳng có đường kéo dài đi qua gốc tọa độ.
+Lời giải: Trong quá trình đẳng áp, thể tích của một lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối Kelvin $T$, không tỉ lệ thuận với nhiệt độ Celsius $t$. **Chọn B**
+
+Câu 18. Khi hai vật có cùng nhiệt độ tiếp xúc nhau thì
+A. Nhiệt năng truyền từ vật có nội năng lớn hơn.
+B. Nhiệt năng truyền từ vật có khối lượng lớn hơn.
+*C. Không có sự truyền nhiệt năng giữa chúng.
+D. Nhiệt năng truyền qua lại liên tục.
+Lời giải: Khi hai vật có cùng nhiệt độ tiếp xúc nhau, chúng ở trạng thái cân bằng nhiệt nên không có sự truyền nhiệt năng giữa chúng. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một lượng khí xác định (coi như khí lí tưởng) được đặt trong xi lanh như hình bên. Cung cấp một nhiệt lượng Q bằng cách hơ nóng khối khí bằng đèn cồn và nhận thấy nhiệt độ khối khí tăng lên, đẩy pít tông lên một đoạn. Không có mất mát nhiệt lượng từ khối khí ra môi trường.
+a) Các phân tử khí chuyển động hỗn loạn nhanh hơn. (Đ)
+b) Khi khối khí giãn nở đẩy pít tông đi lên ta nói khối khí thực hiện công. (Đ)
+c) Công của khối khí đẩy pít tông đi lên đúng bằng nhiệt lượng mà nó nhận được. Nội năng của khối khí không đổi. (S)
+d) Sau một thời gian hơ nóng xác định, nhiệt lượng đèn cồn cung cấp là 200 J. Trong đó 40% nhiệt lượng bị thất thoát ra bên ngoài. Công khí thực hiện là 40 J. Khi đó nội năng của khối khí tăng 80 J. (Đ)
+Lời giải: a) Đúng: Khi hơ nóng, nhiệt độ khối khí tăng lên nên các phân tử khí chuyển động hỗn loạn nhanh hơn.
+b) Đúng: Khối khí giãn nở đẩy pít tông đi lên làm thể tích tăng nên khối khí thực hiện công.
+c) Sai: Nhiệt độ của khí lí tưởng tăng nên nội năng tăng ($\Delta U > 0$), do đó công khối khí thực hiện nhỏ hơn nhiệt lượng mà nó nhận được.
+d) Đúng: Nhiệt lượng khí thực nhận là $Q = 200.(1 - 0,4) = 120\text{~J}$
+⇒ $\Delta U = Q + A = 120 - 40 = 80\text{~J}$.
+
+Câu 2. Một mẫu kim loại thiếc có khối lượng M và nhiệt độ nóng chảy 232 °C. Mẫu thiếc ban đầu có nhiệt độ 32 °C được cung cấp nhiệt lượng đù lớn và đang nóng chảy (một nửa khối lượng ban đầu chuyền sang thể lỏng). Biết nhiệt nóng chảy riêng của thiếc là $\lambda = 60\text{ }J/g$, nhiệt dung riêng của thiếc là $c = 0,23\text{ }J/(g.K)$.
+a) Trong quá trình nóng chảy, nhiệt độ của mẫu thiếc không đổi. (Đ)
+b) Ở quá trình đang nóng chảy nội năng của mẫu không tăng. (S)
+c) Nhiệt lượng mà thiểc thu vào được tính bằng công thức $Q = Mc\Delta t + \lambda M$. (S)
+d) Cho khối lượng mẫu thiếc trên là 400 g, nhiệt lượng thiếc thu vào là 30400 J. (Đ)
+Lời giải: a) Đúng: Thiếc là chất rắn kết tinh nên trong quá trình nóng chảy, nhiệt độ của mẫu giữ không đổi ở $232^{\circ}\text{C}$.
+b) Sai: Trong quá trình đang nóng chảy, mẫu thiếc tiếp tục thu nhiệt để phá vỡ cấu trúc tinh thể nên nội năng của mẫu tăng lên.
+c) Sai: Vì chỉ có một nửa khối lượng ban đầu chuyển sang thể lỏng nên nhiệt lượng thu vào là $Q = Mc\Delta t + 0,5\lambda M$.
+d) Đúng: Với $M = 400\text{~g}$ và $\Delta t = 232 - 32 = 200\text{~K}$, nhiệt lượng thu vào là $Q = 400.0,23.200 + 0,5.60.400 = 30400\text{~J}$.
+
+Câu 3. Một lượng khí lí tưởng xác định đựng trong bình kín được nung nóng làm nhiệt độ tuyệt đối tăng lên 1,5 lần ở thể tích không đổi.
+a) Áp suất chất khí lên thành bình tăng lên 1,5 lần. (Đ)
+b) Áp suất chất khí tỉ lệ thuận với độ lớn lực tác dụng trung bình của các phân tử khí lên một đơn vị diện tích thành bình chứa đặt vuông góc. (Đ)
+c) Do thể tích bình không đổi, mật độ phân tử khí vẫn giữ nguyên, nhưng áp suất tăng lên 1,5 lần là vì tốc độ chuyển động trung bình của các phân tử tăng lên làm tăng lực va chạm và tần suất va chạm vào thành bình. (Đ)
+d) Các phân tử khí có kích thước càng lớn thì khi va chạm vào thành bình ở cùng một nhiệt độ sẽ gây ra lực tác dụng lên thành bình lớn hơn so với phân tử có kích thước nhỏ. (S)
+Lời giải: a) Đúng: Quá trình đẳng tích có $\frac{p}{T} = \text{hằng~số}$, nên khi nhiệt độ tuyệt đối $T$ tăng 1,5 lần thì áp suất $p$ cũng tăng 1,5 lần.
+b) Đúng: Theo định nghĩa $p = \frac{F}{S}$, áp suất chất khí tỉ lệ thuận với độ lớn lực tác dụng trung bình lên một đơn vị diện tích thành bình đặt vuông góc.
+c) Đúng: Thể tích không đổi nên mật độ phân tử giữ nguyên; khi nhiệt độ tăng, tốc độ phân tử tăng làm tăng cả lực va chạm lẫn tần suất va chạm vào thành bình.
+d) Sai: Khí lí tưởng bỏ qua kích thước phân tử và ở cùng nhiệt độ $T$, động năng tịnh tiến trung bình của các phân tử bằng nhau ($\overline{E_{đ}} = \frac{3}{2}kT$) nên lực tác dụng không phụ thuộc kích thước phân tử.
+Hình: de/hinh/thithu-le-thanh-tong-hcm-h4.png
+
+Câu 4. Một nhóm học sinh thực hiện thí nghiệm khảo sát định luật Charles bằng cách sử dụng một xi lanh thủy tinh chứa một lượng khí (coi như khí lí tưởng) xác định, được đậy kín bởi pít tông (1), được ngâm trong một cốc thủy tinh đựng nước (3). Các em thay đổi nhiệt độ của nước bằng cách thêm nước đá ở cốc (4) vào, hoặc nước ấm ở cốc (5) vào và đo thể tích V(mL) của khí trong xi lanh tương ứng với mỗi nhiệt độ t(°C) ghi nhận trên nhiệt kế điện tử (2). Biết áp suất khí quyển không đổi trong quá trình thí nghiệm.
+a) Dầu bôi trơn được bôi vào pít tông để giảm tối đa lực ma sát trượt, giúp pít tông di chuyền trơn tru đi lên đều khi khối khí dãn nở để đảm bảo áp suất khí trong xi lanh không đổi. (Đ)
+b) Sau mỗi lần thay đổi nhiệt độ nước, học sinh cần đợi một khoảng thời gian rồi mới đọc giá trị thể tích khí để khối khí trong xi lanh kịp đạt trạng thái cân bằng nhiệt với môi trường nước bên ngoài cốc. (Đ)
+c) Trong trường hợp học sinh thực hiện thí nghiệm quá nhanh hoặc kéo thà pít tông đột ngột, thì kết quả khảo sát định luật Charles vẫn đúng. (S)
+d) Nhóm học sinh đo được số liệu từ thí nghiệm tương đối chuẩn, đồ thị thực nghiệm vẽ từ số liệu trong hệ tọa độ V-t là dạng một đường thẳng đi qua gốc tọa độ $O(0,0)$. (S)
+Lời giải: a) Đúng: Dầu bôi trơn giúp giảm ma sát trượt để pít tông di chuyển tự do, đảm bảo áp suất khí trong xi lanh luôn không đổi và bằng áp suất khí quyển.
+b) Đúng: Học sinh cần chờ một khoảng thời gian sau mỗi lần đổi nhiệt độ nước để khí trong xi lanh đạt cân bằng nhiệt với nước bên ngoài.
+c) Sai: Thao tác quá nhanh hoặc kéo thả pít tông đột ngột làm áp suất biến đổi và khí chưa cân bằng nhiệt, khiến kết quả khảo sát định luật Charles bị sai lệch.
+d) Sai: Trong hệ tọa độ $V - t$ (nhiệt độ Celsius), đường biểu diễn đẳng áp cắt trục tung tại $V_{0} > 0$ chứ không đi qua gốc tọa độ $O(0,0)$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Thể tích khí trong xi lanh tăng bao nhiêu mL?
+Đáp án: 6
+Lời giải: Độ tăng thể tích của khối khí trong xi lanh là $\Delta V = Sd = 1.6 = 6\text{~cm}^{3} = 6\text{~mL}$.
+Đáp án: 6
+
+Câu 2. Độ biến thiên nội năng của khối khí là bao nhiêu Joule(J) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 0,2
+Lời giải: Do pít tông chuyển động thẳng đều nên lực đẩy của khí cân bằng với lực cản của khí quyển và lực ma sát: $F = p_{0}S + F_{\text{ms}} = 10^{5}.10^{- 4} + 20 = 30\text{~N}$.
+Khối khí thực hiện công ⇒ $A = - Fd = - 30.0,06 = - 1,8\text{~J}$ và nhận nhiệt lượng $Q = 2\text{~J}$
+Suy ra độ biến thiên nội năng là $\Delta U = A + Q = - 1,8 + 2 = 0,2\text{~J}$.
+Đáp án: 0,2
+Nội dung câu 3 và 4: Đồ thị trên hệ tọa độ p-V mô tả một chu trình biến đổi của 1 mol khí lí tưởng. Trong đó, áp suất p tính bằng kPa và thể tích V tính bằng lít. Biết áp suất, thể tích của khối khí ở trạng thái (1) lần lượt là $p_{1} = 101kPa,V_{1} = 22,5\text{ }L$.
+Hình: de/hinh/thithu-le-thanh-tong-hcm-h5.png
+
+Câu 3. Nhiệt độ của khối khí ở trạng thái (1) bằng bao nhiêu Kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 273
+Lời giải: $$T_{1} = \frac{p_{1}V_{1}}{nR} = \frac{101.10^{3}.22,5.10^{- 3}}{1.8,31} \approx 273\text{~K}$$
+Đáp án: 273
+
+Câu 4. Biết nhiệt độ tuyệt đối của khối khí ở trạng thái (3) gấp 4 lần so với trạng thái (1). Áp suất khí ở trạng thái (3) bằng bao nhiêu kPa (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 202
+Lời giải: $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{3}V_{3}}{T_{3}} \Rightarrow p_{3} = p_{1} \cdot \frac{T_{3}}{T_{1}} \cdot \frac{V_{1}}{V_{3}} = 101.4.\frac{1}{2} = 202\text{~kPa}$.
+Đáp án: 202
+Nội dung câu 5 và 6: Một mẫu nước đá có khối lượng 100 g ở -40°C được cung cấp nhiệt bằng cách sử dụng một máy sưởi. Máy sưởi được bật tại thời điểm $t = 0$, công suất tăng tuyến tính trong 60 giây đầu tiên và sau đó nó trở nên không đổi như thể hiện trong đồ thị. Máy sưởi hoạt động liên tục trong 5 phút. Nhiệt dung riêng của nước đá và nước tương ứng là $2,1\text{ }J/(g.K)$ và $4,2\text{ }J/(g.K)$. Nhiệt nóng chảy riêng của nước đá là 336 J/g. Bỏ qua sự trao đổi nhiệt của nước với môi trường xung quanh.
+Hình: de/hinh/thithu-le-thanh-tong-hcm-h6.png
+
+Câu 5. Nhiệt lượng mẫu nước đá nhận được từ thời điểm $t_{1} = 60\text{ }s$ đến $t_{2} = 100\text{ }s$ là bao nhiêu Joule(J) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 6720
+Lời giải: Từ $t_{1} = 60\text{~s}$ đến $t_{2} = 100\text{~s}$, công suất máy sưởi không đổi ở mức $P = 168\text{~W}$ nên nhiệt lượng mẫu nhận được là $Q_{12} = P\left( t_{2} - t_{1} \right) = 168.(100 - 60) = 6720\text{~J}$.
+Đáp án: 6720
+
+Câu 6. Nhiệt độ cuối cùng của mẫu khi máy sưởi tắt bằng bao nhiêu C (làm tròn kết quà đến chữ số hàng đơn vị)?
+Đáp án: 14
+Lời giải: Tổng nhiệt lượng máy sưởi cung cấp trong $5\text{~phút}$ ($300\text{~s}$) bằng diện tích dưới đồ thị $P(t)$: $Q_{\text{tp}} = \frac{84 + 168}{2} \cdot 60 + 168.(300 - 60) = 47880\text{~J}$.
+Nhiệt lượng cần để $100\text{~g}$ nước đá tăng từ $- 40^{\circ}\text{C}$ lên $0^{\circ}\text{C}$ và nóng chảy hoàn toàn là
+$Q_{0} = mc_{\text{đá}}\Delta t_{\text{đá}} + m\lambda = 100.2,1.40 + 100.336 = 42000\text{~J}$.
+Phần nhiệt lượng còn lại làm nước tăng từ $0^{\circ}\text{C}$ lên nhiệt độ cuối cùng $t$:
+$t = \frac{Q_{\text{tp}} - Q_{0}}{mc_{\text{nước}}} = \frac{47880 - 42000}{100.4,2} = 14^{\circ}\text{C}$.
+Đáp án: 14

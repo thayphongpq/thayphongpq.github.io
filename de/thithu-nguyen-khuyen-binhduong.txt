@@ -1,0 +1,240 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG NGUYỄN KHUYẾN - BÌNH DƯƠNG
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong ba thang nhiệt độ: Celsius (°C), Fahrenheit (°F) hoặc Kelvin (K), thang nhiệt độ nào không có giá trị âm?
+A. Thang Fahrenheit.
+*B. Thang Kelvin.
+C. Thang Celsius.
+D. Cả ba thang trên.
+Lời giải: Thang nhiệt độ Kelvin ($\text{K}$) là thang nhiệt độ tuyệt đối nhận độ không tuyệt đối ($0\text{~K}$) làm giới hạn thấp nhất nên không có giá trị âm. **Chọn B**
+
+Câu 2. Nhiệt hóa hơi riêng của nước ở các nhiệt độ khác nhau
+A. luôn không đổi.
+B. phụ thuộc vào tốc độ hóa hơi của nước.
+*C. thường giảm khi nhiệt độ tăng.
+D. phụ thuộc vào khối lượng nước hóa hơi.
+Lời giải: Nhiệt hóa hơi riêng của nước phụ thuộc vào nhiệt độ mà tại đó nước hóa hơi và có giá trị giảm dần khi nhiệt độ tăng. **Chọn C**
+
+Câu 3. Các vật rắn giữ được hình dạng và thể tích của chúng là do loại lực nào sau đây?
+A. Lực hấp dẫn.
+B. Lực hạt nhân.
+C. Lực ma sát.
+*D. Lực tương tác phân tử.
+Lời giải: Các vật rắn giữ được hình dạng và thể tích riêng là nhờ lực tương tác phân tử giữa các hạt rất mạnh, giữ chúng dao động quanh các vị trí cân bằng xác định. **Chọn D**
+
+Câu 4. Đặc điểm nào sau đây là của phân tử chất khí?
+*A. Chuyển động hỗn loạn, không ngừng.
+B. Dao động quanh vị trí cân bằng cố định.
+C. Dao động quanh vị trí cân bằng thay đổi.
+D. Sắp xếp một cách rất trật tự, chặt chẽ.
+Lời giải: Các phân tử chất khí có khoảng cách lớn và lực tương tác rất yếu nên chuyển động hỗn loạn, không ngừng về mọi phía. **Chọn A**
+Nội dung câu 5 và 6: Trên vỏ các bình xịt, bình sơn nén khí thường có cảnh báo không để bình ở nơi có nhiệt độ cao. Xét khối khí lí tưởng còn lại trong bình kín có dung tích không đổi khi bình bị đốt nóng (giả sử bình chưa nổ).
+
+Câu 5. Ở góc độ vi mô, nguyên nhân chính khiến áp suất khí trong bình tăng khi bị đốt nóng là
+A. mật độ phân tử khí trong bình tăng nhanh chóng.
+B. kích thước của các phân tử khí tăng làm chúng va chạm với thành bình nhiều hơn.
+*C. các phân tử khí chuyển động nhanh hơn, làm tăng tốc độ truyền động lượng lên thành bình.
+D. lực đẩy giữa các phân tử khí tăng lên đột biến khi nhiệt độ tăng.
+Lời giải: Khi bình bị đốt nóng, nhiệt độ tăng làm các phân tử khí chuyển động nhanh hơn, khiến tần suất và độ mạnh của các va chạm vào thành bình tăng lên, tức làm tăng tốc độ truyền động lượng lên thành bình. **Chọn C**
+
+Câu 6. Xét về mặt năng lượng của khối khí trong bình trong quá trình bị đốt nóng (giả sử bình chưa nổ), phát biểu nào sau đây đúng?
+*A. Độ biến thiên nội năng của khối khí bằng nhiệt lượng mà khí nhận được.
+B. Nội năng của khối khí không thay đổi vì thể tích bình không đổi.
+C. Khối khí thực hiện công lên môi trường làm nóng vỏ bình.
+D. Khối khí vừa nhận nhiệt lượng vừa thực hiện công nên nội năng giảm.
+Lời giải: Bình kín có dung tích không đổi nên khí không thực hiện công ($A = 0$); theo định luật I nhiệt động lực học ($\Delta U = Q + A$), độ biến thiên nội năng của khối khí bằng nhiệt lượng mà khí nhận được ($\Delta U = Q$). **Chọn A**
+
+Câu 7. Khi chất rắn kết tinh nóng chảy ở áp suất xác định, nhiệt lượng nhận vào chủ yếu dùng để
+A. làm tăng nhiệt độ.
+B. làm tăng động năng chuyển động nhiệt.
+*C. phá vỡ cấu trúc mạng tinh thể.
+D. làm tăng nhiệt độ và khối lượng.
+Lời giải: Trong quá trình chất rắn kết tinh nóng chảy ở áp suất xác định, nhiệt độ của vật không đổi và nhiệt lượng nhận vào chủ yếu dùng để phá vỡ cấu trúc mạng tinh thể. **Chọn C**
+
+Câu 8. Một lượng khí xác định nhận nhiệt lượng và đồng thời thực hiện công lên môi trường. Nội năng của lượng khí này
+A. tăng.
+B. giảm.
+C. không đổi.
+*D. chưa thể xác định.
+Lời giải: Theo công thức $\Delta U = Q + A$, khối khí nhận nhiệt lượng ($Q > 0$) và thực hiện công ($A < 0$), nhưng chưa biết độ lớn tương đối giữa $Q$ và $|A|$ nên chưa thể xác định nội năng tăng, giảm hay không đổi. **Chọn D**
+
+Câu 9. Đường biểu diễn quá trình biến đổi đẳng áp của một khối khí xác định trong hệ trục tọa độ OVT là
+A. đường thẳng vuông góc với OT.
+B. đường thẳng vuông góc với OV.
+*C. đường thẳng kéo dài đi qua gốc tọa độ O.
+D. đường hyperbol.
+Lời giải: Theo định luật Charles, trong quá trình đẳng áp của một lượng khí xác định thì thể tích tỉ lệ thuận với nhiệt độ tuyệt đối ($V \sim T$), nên đường biểu diễn trong hệ trục tọa độ $OVT$ là đường thẳng kéo dài đi qua gốc tọa độ $O$. **Chọn C**
+
+Câu 10. Khi nhiệt độ của khối khí đựng trong bình kín giảm thì
+A. kích thước của từng phân tử khí giảm.
+*B. động năng trung bình của các phân tử khí giảm.
+C. số lượng phân tử khí trong bình giảm.
+D. khoảng cách giữa các phân tử khí giảm về 0.
+Lời giải: Động năng trung bình của các phân tử khí tỉ lệ thuận với nhiệt độ tuyệt đối, do đó khi nhiệt độ giảm thì động năng trung bình của các phân tử khí giảm. **Chọn B**
+
+Câu 11. Liên hệ giữa áp suất và thể tích của một lượng khí xác định khi nhiệt độ không đổi được mô tả bởi
+A. định luật Charles.
+*B. định luật Boyle.
+C. định luật I của nhiệt động lực học.
+D. định luật Lenz.
+Lời giải: Mối liên hệ giữa áp suất và thể tích của một lượng khí xác định khi nhiệt độ không đổi (quá trình đẳng nhiệt) được mô tả bởi định luật Boyle. **Chọn B**
+
+Câu 12. Hai vật A và B tiếp xúc nhiệt với nhau. Biết A có nội năng lớn hơn B. Kết luận đúng là:
+A. Nhiệt năng truyền từ A sang B
+B. Nhiệt năng truyền từ B sang A
+C. Không có sự truyền nhiệt năng giữa hai vật.
+*D. Chưa thể xác định chiều truyền nhiệt năng.
+Lời giải: Nhiệt năng tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn chứ không phụ thuộc vào vật nào có nội năng lớn hơn, nên khi chưa biết nhiệt độ của A và B thì chưa thể xác định chiều truyền nhiệt. **Chọn D**
+
+Câu 13. Khi nhiệt độ của lượng khí lí tưởng xác định tăng từ 27 °C lên 127 °C trong điều kiện áp suất không đổi, thể tích của khí tăng bao nhiêu phần trăm so với thể tích ban đầu?
+A. 25%.
+*B. 33,3%.
+C. 75%.
+D. 100%.
+Lời giải: Trong quá trình đẳng áp khi nhiệt độ tăng từ $T_{1} = 27 + 273 = 300\text{~K}$ lên $T_{2} = 127 + 273 = 400\text{~K}$, tỉ số thể tích là $\frac{V_{2}}{V_{1}} = \frac{T_{2}}{T_{1}} = \frac{400}{300} = \frac{4}{3}$, suy ra thể tích tăng thêm $\frac{V_{2} - V_{1}}{V_{1}} = \frac{1}{3} \approx 33,3\%$.
+**Chọn B**
+
+Câu 14. Như minh họa ở hình bên, một ống thủy tinh dài 57 cm đặt thẳng đứng, đầu trên để hở. Trong ống có một cột thủy ngân dài 4 cm, phía dưới là một cột không khí dài 51 cm bị nhốt kín. Bơm từ từ thủy ngân vào ống đến khi bề mặt thủy ngân ngang với miệng ống. Biết áp suất khí quyển là 76 cmHg và nhiệt độ cột không khí không đổi. Cột thủy ngân đã bơm thêm vào có chiều dài là
+Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h2.png
+*A. 5 cm.
+B. 4 cm.
+C. 9 cm.
+D. 2 cm.
+Lời giải: Trạng thái ban đầu của cột khí có áp suất $p_{1} = 76 + 4 = 80\text{~cmHg}$ và chiều dài $l_{1} = 51\text{~cm}$. Khi bơm thêm đoạn thủy ngân dài $x\text{~(cm)}$ đến ngang miệng ống dài $57\text{~cm}$, áp suất khí là $p_{2} = 80 + x\text{~(cmHg)}$ và chiều dài cột khí là $l_{2} = 57 - (4 + x) = 53 - x\text{~(cm)}$. Áp dụng định luật Boyle cho quá trình đẳng nhiệt: $p_{1}l_{1} = p_{2}l_{2}$
+$\Rightarrow 80.51 = (80 + x)(53 - x) \Rightarrow x = 5\text{~cm}$. **Chọn A**
+
+Câu 15. Hai vật A và B được làm từ hai chất khác nhau, cùng nhận một nhiệt lượng $Q$. Độ tăng nhiệt độ của vật A gấp 3 lần độ tăng nhiệt độ của vật B. Khi đó
+*A. nhiệt dung của B gấp 3 lần nhiệt dung của A
+B. nhiệt dung riêng của B gấp 3 lần nhiệt dung riêng của A
+C. khối lượng của B gấp 3 lần khối lượng của A
+D. tích giữa khối lượng và nhiệt dung riêng của vật A gấp 3 lần vật B
+Lời giải: Hai vật nhận cùng nhiệt lượng $Q = C_{A}\Delta T_{A} = C_{B}\Delta T_{B}$ (với $C = mc$ là nhiệt dung), mà $\Delta T_{A} = 3\Delta T_{B}$ nên $C_{B} = 3C_{A}$, tức nhiệt dung của B gấp $3$ lần nhiệt dung của A. **Chọn A**
+
+Câu 16. Đường cong (C) biểu diễn mối quan hệ $p - V$ của một lượng khí lí tưởng xác định ở cùng một nhiệt độ. Khí biến đổi theo chu trình $X \rightarrow Y \rightarrow Z \rightarrow X$ như hình.
+Phát biểu nào sau đây đúng?
+Nhiệt độ của khí không đổi khi chuyển từ X sang Y.
+Nhiệt độ của khí giảm khi chuyển từ Y sang Z.
+Nhiệt độ của khí không đổi khi chuyển từ Z sang X.
+Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h3.png
+A. Chỉ phát biểu (1).
+B. Chỉ phát biểu (3).
+C. Phát biểu (1) và (2).
+*D. Phát biểu (2) và (3).
+Lời giải: Quá trình $X \rightarrow Y$ là quá trình giãn đẳng áp ($V_{Y} > V_{X}$) nên nhiệt độ tăng, phát biểu (1) sai.
+Quá trình $Y \rightarrow Z$ là quá trình làm lạnh đẳng tích ($p_{Z} < p_{Y}$) nên nhiệt độ giảm, phát biểu (2) đúng.
+Đường cong $(C)$ là đường đẳng nhiệt nên quá trình $Z \rightarrow X$ có nhiệt độ không đổi, phát biểu (3) đúng. **Chọn D**
+Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h4.png
+
+Câu 17. Một lượng khí lí tưởng xác định thực hiện chu trình $m \rightarrow n \rightarrow p \rightarrow m$ như hình bên. Phát biểu nào sau đây đúng?
+A. Trong quá trình $m \rightarrow n$, khí sinh công.
+B. Trong quá trình $n \rightarrow p$, áp suất khí tăng tỉ lệ thuận với nhiệt độ.
+*C. Trong quá trình $p \rightarrow m$, khí nhận công và tỏa nhiệt.
+D. Trong cả chu trình, độ biến thiên nội năng của khí khác 0.
+Lời giải: Quá trình $m \rightarrow n$ đẳng tích nên khí không sinh công
+Quá trình $n \rightarrow p$ có đường kéo dài qua gốc $O$ trên hệ $T - V$ nên là quá trình đẳng áp.
+Quá trình $p \rightarrow m$ là quá trình nén đẳng nhiệt ($\Delta U = 0$, $V$ giảm nên khí nhận công $A > 0$), suy ra $Q = \Delta U - A < 0$ tức khí tỏa nhiệt. **Chọn C**
+
+Câu 18. Gọi p, V, T, N lần lượt là áp suất, thể tích, nhiệt độ tuyệt đối, số phân tử của một khối khí lí tưởng. Trong quá trình đẳng nhiệt của lượng khí lí tưởng xác định, biểu thức nào sau đây không thay đổi?
+A. $\frac{V}{T}$.
+B. N.p.
+C. $\frac{p}{T}$.
+*D. p.V.N.
+Lời giải: Với một lượng khí lí tưởng xác định (số phân tử $N$ không đổi) thực hiện quá trình đẳng nhiệt ($pV = \text{hằng~số}$), tích $p.V.N$ luôn không đổi. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét một khối nước tinh khiết đang sôi ở áp suất khí quyển tiêu chuẩn.
+a) Nhiệt độ của khối nước liên tục tăng lên trong suốt quá trình sôi vì nó liên tục nhận nhiệt lượng từ nguồn nhiệt. (S)
+b) Nhiệt lượng mà khối nước nhận được trong quá trình sôi chủ yếu dùng để làm tăng thế năng tương tác giữa các phân tử. (Đ)
+c) Nội năng của khối nước không đổi vì nhiệt độ của nước luôn giữ ổn định ở 100°C trong suốt quá trình sôi. (S)
+d) Khi giảm áp suất tác dụng lên mặt thoáng của nước đang sôi, nhiệt độ sôi của nước giảm. (Đ)
+Lời giải: Xét khối nước tinh khiết đang sôi ở áp suất tiêu chuẩn:
+a) Sai: Trong suốt quá trình đang sôi ở áp suất tiêu chuẩn, nhiệt độ của nước tinh khiết giữ không đổi ở $100^{\circ}\text{C}$.
+b) Đúng: Nhiệt lượng nước nhận vào khi sôi dùng để phá vỡ liên kết phân tử chuyển sang thể hơi, làm tăng thế năng tương tác phân tử.
+c) Sai: Dù nhiệt độ không đổi nhưng nước liên tục nhận nhiệt để tăng thế năng phân tử nên nội năng của khối nước tăng.
+d) Đúng: Nhiệt độ sôi của chất lỏng phụ thuộc vào áp suất trên mặt thoáng; khi áp suất giảm thì nhiệt độ sôi của nước giảm.
+
+Câu 2. Một lượng khí lí tưởng được chứa trong một xilanh nằm ngang, ngăn bởi pít-tông có thể di chuyển không ma sát. Ban đầu, khí có nhiệt độ $T_{0}$, áp suất $p_{0}$ và thể tích $V_{0}$. Người ta thực hiện hai thí nghiệm độc lập trên cùng lượng khí này.
+Thí nghiệm I: Giữ pít-tông cố định, truyền nhiệt từ từ cho khí đến khi đạt nhiệt độ $2T_{0}$
+Thí nghiệm II: Cho pít-tông chuyển động tự do, áp suất của khí được duy trì không đổi ở $p_{0}$, đồng thời truyền nhiệt từ từ cho khí đến khi nhiệt độ đạt $2T_{0}$.
+a) Ở thí nghiệm I, áp suất của khí ở trạng thái cuối bằng $2p_{0}$. (Đ)
+b) Độ tăng nội năng của khí ở thí nghiệm II lớn hơn ở thí nghiệm I vì khí thực hiện công lên pít-tông. (S)
+c) Ở thí nghiệm II, thể tích của khí ở trạng thái cuối bằng $2V_{0}$, và công do khí thực hiện trong quá trình này bằng $p_{0}V_{0}$. (Đ)
+d) Nhiệt lượng khí nhận được trong hai thí nghiệm bằng nhau vì độ tăng nhiệt độ của khí trong hai thí nghiệm như nhau. (S)
+Lời giải: Xét hai thí nghiệm làm nóng cùng một lượng khí lí tưởng từ $T_{0}$ lên $2T_{0}$:
+a) Đúng:: Thí nghiệm I giữ pít-tông cố định (đẳng tích) nên khi nhiệt độ tăng từ $T_{0}$ lên $2T_{0}$ thì áp suất tăng từ $p_{0}$ lên $2p_{0}$.
+b) Sai:: Nội năng khí lí tưởng chỉ phụ thuộc vào nhiệt độ; cả hai thí nghiệm có cùng độ tăng nhiệt độ $\Delta T = T_{0}$ nên độ tăng nội năng bằng nhau.
+c) Đúng:: Thí nghiệm II là quá trình đẳng áp nên khi nhiệt độ đạt $2T_{0}$ thì thể tích đạt $2V_{0}$, công khí thực hiện là $A' = p_{0}\left( 2V_{0} - V_{0} \right) = p_{0}V_{0}$.
+d) Sai:: $Q_{2} = \mathrm{\Delta}U + A^{'} > Q_{1} = \mathrm{\Delta}U$
+
+Câu 3. Nhiệt nóng chảy riêng $\lambda$ được xác định bằng công thức: $\lambda = \frac{Q}{m}$. Trong đó, $Q$ là nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn khối lượng $m$ của chất đó ở nhiệt độ nóng chảy.
+Nhìn vào công thức trên, một nhóm học sinh đưa ra giả thuyết: "Nhiệt nóng chảy riêng của nước đá phụ thuộc vào khối lượng nước đá bị tan chảy".
+Để kiểm tra giả thuyết này, nhóm học sinh lắp đặt bộ dụng cụ thí nghiệm như hình vẽ và tiến hành các bước như sau:
+(1) Cho nước đá đập nhỏ vào phễu. Chờ đến khi hỗn hợp nước - nước đá đạt $0^{\circ}C$ ổn định và nước chảy đều xuống cốc hứng.
+(2) Bật nguồn điện cấp cho dây điện trở, đồng thời bắt đầu bấm đồng hồ đo khoảng thời gian $\Delta t$.
+(3) Cân khối lượng nước $m$ chảy vào cốc trong khoảng thời gian $\Delta t$.
+(4) Tính giá trị đo được của nhiệt nóng chảy riêng theo biểu thức: $\lambda = \frac{UI\Delta t}{m}$.
+(5) Lặp lại thí nghiệm với các khoảng thời gian $\Delta t$ khác nhau để thu được các khối lượng nước tan $m$ tương ứng.
+Kết quả thực nghiệm thu được giá trị $\lambda$ ở các lần đo xấp xi như nhau.
+Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h5.png
+a) Nhiệt lượng tỏa ra trên dây điện trở trong thời gian $\Delta t$ được xác định bởi biểu thức $Q = UI\Delta t$. (Đ)
+b) Trong suốt quá trình nước đá đang tan chảy dưới tác dụng nhiệt của dây điện trở, nhiệt độ của hỗn hợp nước và nước đá tăng dần. (S)
+c) Nếu không trừ đi lượng nước đá bị tan tự nhiên do nhiệt lượng hấp thụ từ môi trường xung quanh, giá trị $\lambda$ đo được sẽ nhỏ hơn giá trị thực tế. (Đ)
+d) Kết quả thí nghiệm trên cho thấy giả thuyết ban đầu của nhóm học sinh không phù hợp với kết quả thực nghiệm trong phạm vi khảo sát. (Đ)
+Lời giải: Xét thí nghiệm đo nhiệt nóng chảy riêng của nước đá:
+a) Đúng:: Nhiệt lượng tỏa ra trên dây điện trở dùng nguồn một chiều trong thời gian $\Delta t$ được tính bằng $Q = UI\Delta t$.
+b) Sai:: Trong suốt quá trình nước đá đang tan, nhiệt độ của hỗn hợp nước và nước đá giữ ổn định ở $0^{\circ}\text{C}$.
+c) Đúng:: Nếu không trừ lượng nước tan tự nhiên do môi trường, khối lượng $m$ ở mẫu số bị lớn hơn thực tế làm giá trị $\lambda = \frac{UI\Delta t}{m}$ tính được nhỏ hơn thực tế.
+d) Đúng:: Kết quả $\lambda$ ở các lần đo xấp xỉ nhau chứng tỏ $\lambda$ không phụ thuộc vào khối lượng $m$, bác bỏ giả thuyết ban đầu của nhóm học sinh.
+
+Câu 4. Trong các phát biểu sau đây, phát biểu nào đúng, phát biểu nào sai?
+a) Trong mô hình khí lí tưởng, có thể bỏ qua kích thước của các phân tử. (Đ)
+b) Khi không va chạm, có thể bỏ qua lực tương tác giữa các phân tử khí lí tưởng. (Đ)
+c) Các phân tử khí lí tưởng luôn chuyển động thẳng đều. (S)
+d) Khi va chạm với thành bình chứa, phân tử khí lí tưởng truyền động lượng cho thành bình và dừng lại. (S)
+Lời giải: Xét mô hình động học phân tử chất khí lí tưởng:
+a) Đúng: Trong mô hình khí lí tưởng, các phân tử được coi là chất điểm nên bỏ qua kích thước của chúng.
+b) Đúng: Khi không va chạm, lực tương tác giữa các phân tử khí lí tưởng được bỏ qua.
+c) Sai: Phân tử khí lí tưởng chỉ chuyển động thẳng đều giữa hai lần va chạm liên tiếp và bị đổi hướng khi va chạm.
+d) Sai: Va chạm của phân tử khí lí tưởng với thành bình là va chạm đàn hồi, sau va chạm phân tử bật ngược lại chứ không dừng lại.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Nhiệt dung của nhiệt lượng kế bằng bao nhiêu $J^{'}C$? (làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 1320
+Lời giải: Từ đồ thị Hình b, khi nhiệt độ hệ tăng từ $298,0\text{~K}$ lên $298,4\text{~K}$ ($\Delta T = 0,4\text{~K} = 0,4^{\circ}\text{C}$), nhiệt lượng kế nhận nhiệt lượng $Q_{\text{nlk}} = 528\text{~J}$.
+Nhiệt dung của nhiệt lượng kế là: $C_{\text{nlk}} = \frac{Q_{\text{nlk}}}{\Delta T} = \frac{528}{0,4} = 1320\text{~J/}^{\circ}\text{C}$
+Đáp án: 1320
+
+Câu 2. Giá trị của n (số lần thả rơi) bằng bao nhiêu? (làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 20
+Lời giải: Tổng nhiệt lượng mà hệ (nhiệt lượng kế và nước) nhận được để tăng nhiệt độ lên $298,4\text{~K}$ là $Q_{\text{hệ}} = 528 + 672 = 1200\text{~J}$. Trong mỗi lần vật $m = 2\text{~kg}$ rơi qua quãng đường $h = 5\text{~m}$, có $60\%$ độ giảm thế năng chuyển thành nhiệt năng làm nóng hệ nên sau $n$ lần rơi ta có:
+$$Q_{\text{h}\text{ệ}} = n.0,6mgh \Rightarrow 1200 = n.0,6.2.10.5 \Rightarrow n = 20$$
+Đáp án: 20
+
+Câu 3. Một lượng khí lí tưởng xác định có áp suất 2 atm được làm tăng áp suất lên đến 8 atm ở nhiệt độ không đổi thì thể tích biến đổi một lượng là 3 lít. Thể tích ban đầu của khối khí là bao nhiêu lít?
+Đáp án: 4
+Lời giải: Khối khí biến đổi đẳng nhiệt từ $p_{1} = 2\text{~atm}$ lên $p_{2} = 8\text{~atm}$ nên thể tích giảm đi $3\text{~lít}$, tức $V_{2} = V_{1} - 3\text{~(lít)}$. Áp dụng định luật Boyle: $p_{1}V_{1} = p_{2}V_{2} \Rightarrow 2V_{1} = 8\left( V_{1} - 3 \right) \Rightarrow V_{1} = 4\text{~lít}$
+Đáp án: 4
+
+Câu 4. Có 12 g khí chiếm thể tích 4 lít ở 7°C. Sau khi nung nóng đẳng áp khối lượng riêng của khí là 1,2 g/lít. Nhiệt độ của khối khí sau khi nung là bao nhiêu $\ ^{o}C$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 427
+Lời giải: Khối khí có khối lượng $m = 12\text{~g}$, trạng thái đầu có $V_{1} = 4\text{~lít}$ và $T_{1} = 7 + 273 = 280\text{~K}$.
+Sau khi nung đẳng áp, khối lượng riêng là $\rho_{2} = 1,2\text{~g/lít}$ nên thể tích lúc sau là
+$V_{2} = \frac{m}{\rho_{2}} = \frac{12}{1,2} = 10\text{~lít}$.
+Áp dụng định luật Charles: $\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{4}{280} = \frac{10}{T_{2}} \Rightarrow T_{2} = 700\text{~K} \Rightarrow t_{2} = 700 - 273 = 427^{\circ}\text{C}$
+Đáp án: 427
+
+Câu 5. Một khối nước đá khối lượng 0,2 kg ở 0°C được cung cấp nhiệt lượng 83,6kJ. Biết nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}\text{ }J/kg$, nhiệt dung riêng của nước là $4200\text{ }J/(kg.K)$. Nhiệt độ cuối của nước bằng bao nhiêu °C? (làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 20
+Lời giải: Nhiệt lượng cần để làm nóng chảy hoàn toàn $m = 0,2\text{~kg}$ nước đá ở $0^{\circ}\text{C}$ là
+$Q_{1} = m\lambda = 0,2.3,34.10^{5} = 66800\text{~J}$.
+Nhiệt lượng còn lại dùng để đun nóng nước từ $0^{\circ}\text{C}$ lên nhiệt độ cuối $t$ là
+$Q_{2} = Q - Q_{1} = 83600 - 66800 = 16800\text{~J}$ ⇒ $t = \frac{Q_{2}}{mc} = \frac{16800}{0,2.4200} = 20^{\circ}\text{C}$
+Đáp án: 20
+
+Câu 6. Một ấm điện có công suất 1500 W dùng để đun nước. Khi nước trong ấm đang sôi ở $100^{o}$C, người ta bắt đầu tính thời gian. Sau 5 phút, có 0,15kg nước đã hóa hơi hoàn toàn thành hơi nước. Bỏ qua nhiệt lượng truyến cho ấm và nhiệt lượng trao đổi với môi trường, coi toàn bộ điện năng tiêu thụ dùng để hóa hơi nước. Nhiệt hóa hơi riêng của nước là bao nhiêu$\text{ }\text{M}J/kg$? (làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 3
+Lời giải: Nhiệt lượng ấm điện cung cấp trong thời gian $\tau = 5\text{~phút}$ là
+$Q = P\tau = 1500.5.60 = 0,45.10^{6}\text{~J}$.
+Nhiệt hóa hơi riêng của nước là: $L = \frac{Q}{m} = \frac{0,45 \cdot 10^{6}}{0,15} = 3.10^{6}\ J/kg = 3\ MJ/kg$
+Đáp án: 3

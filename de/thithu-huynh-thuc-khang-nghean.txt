@@ -1,0 +1,223 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG HUỲNH THÚC KHÁNG - NGHỆ AN
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nội dung nào sau đây không có trong mô hình động học phân tử về cấu tạo chất?
+A. Các phân tử chuyển động không ngừng.
+B. Các chất được cấu tạo từ các hạt riêng biệt là phân tử.
+*C. Các phân tử không tương tác với nhau.
+D. Nhiệt độ của vật càng cao thì tốc độ chuyển động của các phân tử cấu tạo nên vật càng lớn.
+Lời giải: Theo mô hình động học phân tử về cấu tạo chất: các chất được cấu tạo từ các hạt riêng biệt là phân tử; các phân tử chuyển động hỗn loạn không ngừng (nhiệt độ càng cao thì tốc độ chuyển động nhiệt càng lớn) và giữa các phân tử có lực tương tác (lực hút và lực đẩy phân tử). Do đó phát biểu "Các phân tử không tương tác với nhau" là nội dung không có trong mô hình động học phân tử. **Chọn C**
+
+Câu 2. Bác sĩ thường dùng cồn thoa lên da của bệnh nhân để sát khuẩn trước khi tiêm thuốc. Tại vùng da vừa được thoa cồn bệnh nhân sẽ có cảm giác mát lạnh là vì
+A. lớp da thực hiện công làm cồn bay hơi.
+B. bác sĩ thực hiện công làm nội năng của da giảm.
+C. lớp da hấp thụ hơi lạnh từ cồn.
+*D. cồn thu nhiệt từ lớp da và bay hơi.
+Lời giải: Khi thoa cồn lên da, cồn bay hơi rất nhanh ở nhiệt độ thường. Quá trình bay hơi này thu nhiệt lượng trực tiếp từ vùng da tiếp xúc làm nội năng và nhiệt độ của vùng da đó giảm xuống, tạo cảm giác mát lạnh. **Chọn D**
+
+Câu 3. Một vật được làm lạnh từ 25°C xuống 5°C. Nếu tính theo thang Kelvin thì nhiệt độ của vật giảm
+A. 310 K.
+B. 293 K.
+*C. 20 Κ.
+D. 15 Κ.
+Lời giải: Độ giảm nhiệt độ trong thang Kelvin bằng độ giảm nhiệt độ trong thang Celsius: $\Delta T = \Delta t = 25 - 5 = 20(K)$. **Chọn C**
+
+Câu 4. Biểu thức định luật I của nhiệt động lực học có dạng: $\Delta U = A + Q$. Nếu một vật nhận công từ vật khác và truyền nhiệt cho vật khác thì qui ước dấu nào sau đây của $A$ và $Q$ là đúng?
+*A. Q \< 0 và A > 0.
+B. Q > 0 và A > 0.
+C. Q \< 0 và A \< 0.
+D. Q > 0 và A \< 0.
+Lời giải: Theo quy ước dấu của định luật I nhiệt động lực học $\Delta U = A + Q$: vật nhận công từ vật khác nên $A > 0$; vật truyền nhiệt cho vật khác (tỏa nhiệt) nên $Q < 0$. **Chọn A**
+
+Câu 5. Nhiệt dung riêng của một chất cho ta biết
+*A. nhiệt lượng cần cung cấp để 1 kg chất đó tăng thêm 1$^{0}$C.
+B. nhiệt lượng cần cung cấp để 1 g chất đó tăng thêm 1$^{0}$C.
+C. nhiệt lượng cần cung cấp để chất đó tăng thêm 1$^{0}$C.
+D. nhiệt lượng cần cung cấp để chất đó nóng lên.
+Lời giải: Nhiệt dung riêng của một chất có giá trị bằng nhiệt lượng cần cung cấp cho $1(kg)$ chất đó để nhiệt độ của nó tăng thêm $1{^\circ}C$ (hay $1(K)$). **Chọn A**
+
+Câu 6. Gọi Q là nhiệt lượng cần thiết để làm một chất rắn kết tinh có khối lượng m nóng chảy hoàn toàn ở nhiệt độ nóng chảy. Công thức xác định nhiệt nóng chảy riêng của chất này ở nhiệt độ nóng chảy đó là
+A. $\lambda = Q.m.$
+B. $\lambda = \frac{m}{Q}.$
+*C. $\lambda = \frac{Q}{m}.$
+D. $\lambda = \frac{1}{m.Q}.$
+Lời giải: Công thức xác định nhiệt nóng chảy riêng của chất rắn kết tinh ở nhiệt độ nóng chảy là $\lambda = \frac{Q}{m}$. **Chọn C**
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h1.png
+
+Câu 7. Dự báo thời tiết ngày 13/9/2025 tại thành phố Hồ Chí Minh được thông báo như hình dưới đây. Hãy cho biết nhiệt độ thấp nhất vào ban đêm theo thang nhiệt độ kelvin là bao nhiêu?
+*A. 296 K.
+B. 305 K.
+C. 306 K.
+D. 297 K.
+Lời giải: Quan sát bảng dự báo thời tiết tại TP. Hồ Chí Minh, nhiệt độ thấp nhất vào ban đêm (biểu tượng mặt trăng) là $t = 23{^\circ}C$. Đổi sang thang nhiệt độ Kelvin: $T = t + 273 = 23 + 273 = 296(K)$. **Chọn A**
+
+Câu 8. Các nhiệt kế thường dùng như nhiệt kế rượu, nhiệt kế thủy ngân, được chế tạo dựa trên
+*A. sự nở dài của cột chất lỏng trong ống thủy tinh.
+B. sự nở dài của một thanh kim loại thẳng trong chất lỏng.
+C. sự nở vì nhiệt của thể tích một lượng khí xác định nằm trên mặt chất lỏng.
+D. sự nở vì nhiệt của ống thủy tinh chứa chất lỏng.
+Lời giải: Nhiệt kế chất lỏng (nhiệt kế rượu, nhiệt kế thủy ngân) hoạt động dựa trên sự dãn nở vì nhiệt của chất lỏng, biểu hiện qua sự nở dài (thay đổi chiều dài) của cột chất lỏng trong ống thủy tinh tiết diện nhỏ khi nhiệt độ thay đổi. **Chọn A**
+
+Câu 9. Nội năng của một vật là
+A. tổng nhiệt lượng và cơ năng mà vật nhận được trong quá trình truyền nhiệt và thực hiện công.
+B. tổng động năng và thế năng của vật.
+*C. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+D. nhiệt lượng vật nhận được trong quá trình truyền nhiệt.
+Lời giải: Trong nhiệt động lực học, nội năng của một vật là tổng động năng chuyển động nhiệt và thế năng tương tác của các phân tử cấu tạo nên vật: $U = W_{đ} + W_{t}$. **Chọn C**
+
+Câu 10. Nhiệt hóa hơi riêng là thông tin cần thiết trong việc thiết kế thiết bị nào dưới đây?
+A. Nhiệt kế.
+B. Máy sấy tóc.
+*C. Tủ lạnh.
+D. Bàn là.
+Lời giải: Trong thiết kế tủ lạnh (và máy điều hòa nhiệt độ), người ta cần lựa chọn môi chất làm lạnh có nhiệt hóa hơi riêng lớn để thu nhiệt hiệu quả khi bay hơi ở dàn lạnh và tỏa nhiệt khi ngưng tụ ở dàn nóng. **Chọn C**
+
+Câu 11. Quá trình chuyển từ thể rắn sang thể lỏng gọi là quá trình
+*A. nóng chảy.
+B. ngưng tụ.
+C. đông đặc.
+D. thăng hoa.
+Lời giải: Quá trình chuyển từ thể rắn sang thể lỏng được gọi là sự nóng chảy. **Chọn A**
+
+Câu 12. Sự sôi là sự hóa hơi
+A. chỉ xảy ra trên bề mặt chất lỏng.
+*B. xảy ra đồng thời ở bên trong và trên mặt thoáng của chất lỏng.
+C. chỉ xảy ra trong lòng chất lỏng.
+D. của chất lỏng ở bất kì nhiệt độ nào.
+Lời giải: Sự sôi là quá trình hóa hơi xảy ra đồng thời ở cả bên trong lòng chất lỏng (dưới dạng các bọt khí nổi lên) và trên mặt thoáng của chất lỏng ở nhiệt độ sôi xác định. **Chọn B**
+
+Câu 13. Nội năng của một vật xác định không đổi khi
+A. vật truyền năng lượng nhiệt cho vật khác.
+B. thể tích của vật thay đổi.
+*C. nhiệt độ và thể tích của vật không đổi.
+D. nhiệt độ của vật thay đổi.
+Lời giải: Nội năng của một vật xác định phụ thuộc vào nhiệt độ $T$ (quyết định động năng phân tử) và thể tích $V$ (quyết định thế năng phân tử). Khi cả nhiệt độ và thể tích của vật không đổi (và vật không chuyển thể) thì nội năng của vật không đổi. **Chọn C**
+
+Câu 14. Ứng dụng nào sau đây liên quan đến sự bay hơi?
+A. Thổi thủy tinh.
+B. Đúc đồng.
+C. Mạ huy chương.
+*D. Làm muối.
+Lời giải: Nghề làm muối dẫn nước biển vào ruộng muối rồi phơi nắng để nước bay hơi hết, thu được các hạt muối kết tinh. Các quá trình thổi thủy tinh, đúc đồng ứng dụng sự nóng chảy và đông đặc. **Chọn D**
+
+Câu 15. Nhiệt hóa hơi riêng của nước là 2,3.10$^{6}$ J/kg. Phát biểu nào sau đây đúng?
+A. Mỗi kilôgam nước sẽ tỏa ra một lượng nhiệt là 2,3.10$^{6}$ J khi bay hơi hoàn toàn ở nhiệt độ sôi.
+*B. Mỗi kilôgam nước cần thu một lượng nhiệt là 2,3.10$^{6}$ J để bay hơi hoàn toàn ở nhiệt độ sôi và áp suất chuẩn.
+C. Một lượng nước bất kỳ cần thu một nhiệt lượng là 2,3.10$^{6}$ J để bay hơi hoàn toàn.
+D. Mỗi kilôgam nước cần thu một lượng nhiệt là 2,3.10$^{6}$ J để bay hơi hoàn toàn.
+Lời giải: Nhiệt hóa hơi riêng của nước ở nhiệt độ sôi và áp suất chuẩn là $L = 2,3.10^{6}\ (J/kg)$ có nghĩa là mỗi kilôgam nước cần thu một lượng nhiệt là $2,3.10^{6}(J)$ để bay hơi hoàn toàn ở nhiệt độ sôi và áp suất chuẩn. **Chọn B**
+
+Câu 16. Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng của vật rắn?
+A. J (Jun).
+B. J/độ (Jun trên độ).
+*C. J/kg (Jun trên kilôgam).
+D. J/kg.độ (Jun trên kilôgam độ).
+Lời giải: Từ công thức $\lambda = \frac{Q}{m}$, với $Q$ tính bằng $J$ và $m$ tính bằng $kg$, đơn vị của nhiệt nóng chảy riêng là $J/kg$ (Jun trên kilôgam). **Chọn C**
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h3.jpeg
+
+Câu 17. Đá khô (dry ice) là tên gọi của carbon dioxide ở dạng đóng băng (thể rắn). Ở điều kiện áp suất khí quyển, đá khô gặp nước sẽ chuyển sang thể khí. Người ta ứng dụng hiện tượng này của đá khô để tạo khói trong tổ chức sự kiện, giải trí, ăn uống,... Hiện tượng tạo khói của đá khô liên quan đến sự chuyển thể nào sau đây?
+A. Sự nóng chảy.
+B. Sự hóa hơi.
+*C. Sự thăng hoa.
+D. Sự ngưng kết.
+Lời giải: Ở áp suất khí quyển, đá khô (${CO}_{2}$ rắn) chuyển trực tiếp từ thể rắn sang thể khí mà không qua thể lỏng; quá trình này gọi là sự thăng hoa. Khí ${CO}_{2}$ lạnh thoát ra làm hơi nước xung quanh ngưng tụ thành làn sương trắng giống như khói. **Chọn C**
+
+Câu 18. Trong quá trình một vật rắn kết tinh khi đang nóng chảy, thì nhiệt độ của nó
+A. giảm đều.
+*B. không thay đổi.
+C. lúc đầu tăng sau đó giảm.
+D. tăng đều.
+Lời giải: Vật rắn kết tinh có nhiệt độ nóng chảy xác định. Trong suốt quá trình đang nóng chảy, nhiệt độ của vật rắn kết tinh không thay đổi. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để có cốc nước giải khát mát lạnh trong những ngày hè thì người ta thường thêm nước đá vào cốc để hạ nhiệt độ của nước.
+a) Trong quá trình nước đá đang tan dần thì nó nhận nhiệt lượng từ nước làm nhiệt độ của nó tăng dần. (S)
+b) Khi cầm cốc nước mát thì tay người cầm có cảm giác mát lạnh là do cốc nước đã truyền nhiệt sang tay. (S)
+c) Cầm cốc nước mát trên tay thường thấy có một lớp nước mỏng dính ngoài cốc. Lớp nước này là do hơi nước trong không khí ngưng tụ thành. (Đ)
+d) Trong giai đoạn nước đá chưa tan hết thì sự mát lạnh của cốc nước không thay đổi. Nói cách khác là nhiệt độ của nước trong cốc không thay đổi. (S)
+Lời giải: a) Sai: Nước đá là chất rắn kết tinh nên trong suốt quá trình đang tan (nóng chảy), dù nhận nhiệt lượng từ nước nhưng nhiệt độ của nước đá vẫn giữ không đổi ở $0{^\circ}C$.
+b) Sai: Nhiệt độ của tay người cao hơn nhiệt độ của cốc nước mát nên nhiệt lượng truyền từ tay sang cốc nước.
+c) Đúng: Hơi nước trong không khí xung quanh khi tiếp xúc với thành ngoài lạnh của cốc bị hạ nhiệt độ và ngưng tụ thành các giọt nước bám ngoài thành cốc.
+d) Sai: Ngay khi mới bỏ đá vào nước, đá bắt đầu tan trong khi nhiệt độ nước đang hạ dần từ nhiệt độ phòng xuống 0 °C; chỉ khi hệ nước - đá đã đạt cân bằng nhiệt ở 0 °C thì nhiệt độ mới giữ không đổi.
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h4.png
+
+Câu 2. Một nhóm học sinh đã chuẩn bị các dụng cụ: Ống nghiệm (1), nút bấc có kích thước vừa khít với miệng ống nghiệm (2), đèn cồn (3), giá đỡ thí nghiệm (4) và các điều kiện cần thiết khác để làm thí nghiệm tìm hiểu về mối liên hệ giữa nội năng của một khối khí với năng lượng của các phân tử khí. Bố trí thí nghiệm như hình bên dưới, sau đó dùng đèn cồn hơ nóng ống nghiệm cho đến khi nút bấc bật ra khỏi miệng ống nghiệm.
+a) Động năng trung bình của các phân tử không khí trong ống nghiệm tăng lên khi được hơ nóng. (Đ)
+b) Nhiệt lượng không khí trong ống nghiệm nhận được từ ngọn lửa đèn cồn chuyển hoàn toàn thành công mà khí thực hiện để làm nút bấc bật ra ngoài. (S)
+c) Khi hơ nóng khí trong ống nghiệm mà nút bấc chưa bật ra thì thế năng tương tác giữa các phân tử khí không đổi. (Đ)
+d) Khi hơ nóng khí trong ống nghiệm mà nút bấc chưa bật ra thì nội năng của khí không thay đổi. (S)
+Lời giải: a) Đúng: Khi hơ nóng ống nghiệm, nhiệt độ tuyệt đối $T$ của khối không khí tăng lên nên động năng trung bình của các phân tử khí tăng.
+b) Sai: Theo định luật I nhiệt động lực học $Q = \Delta U + A'$, nhiệt lượng $Q$ mà khí nhận được một phần làm tăng nội năng $\Delta U$ của khối khí (tăng nhiệt độ) và một phần mới chuyển thành công $A'$ đẩy nút bấc bật ra ngoài.
+c) Đúng: Khi nút bấc chưa bật ra, thể tích khối khí trong ống nghiệm không đổi nên khoảng cách trung bình giữa các phân tử khí không đổi, do đó thế năng tương tác phân tử không đổi.
+d) Sai: Khi nút bấc chưa bật ra ($A = 0$), khối khí nhận nhiệt lượng $Q > 0$ nên độ biến thiên nội năng $\Delta U = Q > 0$, tức nội năng của khối khí tăng lên.
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h5.png
+
+Câu 3. Đun nóng một vật rắn và theo dõi quá trình chuyển thể của nó theo nhiệt độ. Từ số liệu thu được, người ta vẽ đồ thị biểu diễn nhiệt độ của vật theo thời gian như hình vẽ.
+a) Tại thời điểm t$_{1}$, vật ở thể rắn. (Đ)
+b) Nhiệt độ sôi của chất là 17 $^{o}$C. (S)
+c) Tại thời điểm t$_{2}$ vật đã nóng chảy hoàn toàn. (S)
+d) Tại thời điểm t$_{4}$, chất ở thể lỏng và thể khí. (Đ)
+Lời giải: a) Đúng: Từ đồ thị, nhiệt độ nóng chảy của vật là $17{^\circ}C$. Tại thời điểm $t_{1}$ (điểm A), nhiệt độ của vật nhỏ hơn $17{^\circ}C$ nên vật đang ở thể rắn.
+b) Sai: Nhiệt độ $17{^\circ}C$ là nhiệt độ nóng chảy của chất rắn; còn nhiệt độ sôi của chất là $115{^\circ}C$.
+c) Sai: Tại thời điểm $t_{2}$ (điểm B nằm giữa đoạn nằm ngang ở $17{^\circ}C$), vật đang trong quá trình nóng chảy (tồn tại cả thể rắn và thể lỏng), chưa nóng chảy hoàn toàn.
+d) Đúng: Tại thời điểm $t_{4}$ (điểm D nằm trên đoạn nằm ngang ở $115{^\circ}C$), chất đang sôi nên tồn tại đồng thời ở cả thể lỏng và thể khí (hơi).
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h6.png
+
+Câu 4. Một nhóm học sinh thảo luận phương án thí nghiệm xác định nhiệt hóa hơi riêng của nước. Họ dùng các dụng cụ: Biến thế nguồn (1); oát kế có tích hợp chức năng đo thời gian (2); nhiệt kế điện tử (3); nhiệt lượng kế kèm dây điện trở (4); cân điện tử (5) và các dây nối như hình bên. Phương án thí nghiệm của họ gồm hai giai đoạn và được tóm tắt như sau:
+**Giai đoạn 1.** Đặt nhiệt lượng kế (đã tháo nắp ra khỏi bình) lên cân điện tử, đổ một lượng nước ấm có nhiệt độ 50 $^{o}$C vào bình sao cho toàn bộ dây điện trở chìm trong nước. Xác định khối lượng nước m$_{0}$ có trong bình lúc này.
+**Giai đoạn 2.** Cấp điện cho dây điện trở. Khi nước trong bình bắt đầu sôi ổn định (100 $^{o}$C), tiến hành đo thời gian hoá hơi (đồng hồ thời gian bắt đầu chạy từ số 0) và xác định khối lượng của nước còn lại trong bình ở một số thời điểm.
+- Khi đồng hồ chỉ giá trị t$_{1}$, khối lượng của nước còn lại trong bình là m$_{1}$.
+- Khi đồng hồ chỉ giá trị t$_{2}$, khối lượng của nước còn lại trong bình là m$_{2}$ (m$_{2}$ \< m$_{1}$).
+Coi số đo công suất trên oát kế không đổi là P, trong quá trình làm thí nghiệm toàn bộ dây điện trở chìm trong nước. Bỏ qua sự trao đổi nhiệt với vỏ bình nhiệt lượng kế và môi trường.
+a) Trong quá trình sôi ổn định, nhiệt độ của nước không đổi. (Đ)
+b) Nhiệt hóa hơi riêng của nước được xác định theo công thức $L = \frac{P.(t_{2} - t_{1})}{m_{1} - m_{2}}.$ (Đ)
+c) Nếu mực nước hạ thấp làm một phần dây điện trở không chìm trong nước (trước thời điểm t$_{2}$) thì giá trị nhiệt hóa hơi riêng của nước xác định được sẽ lớn hơn so với khi dây luôn chìm hoàn toàn. (Đ)
+d) Trong quá trình đun từ thời điểm t$_{1}$ đến thời điểm t$_{2}$, toàn bộ nhiệt lượng mà nước nhận được từ dây điện trở dùng để làm nước hóa hơi. (Đ)
+Lời giải: a) Đúng: Trong quá trình nước sôi ổn định, nhiệt độ của nước giữ không đổi ở $100{^\circ}C$.
+b) Đúng: Trong khoảng thời gian từ $t_{1}$ đến $t_{2}$, nhiệt lượng dây điện trở cung cấp cho nước là $Q = P(t_{2} - t_{1})$ làm khối lượng nước hóa hơi là $\Delta m = m_{1} - m_{2}$.
+Suy ra nhiệt hóa hơi riêng của nước là $L = \frac{Q}{\Delta m} = \frac{P(t_{2} - t_{1})}{m_{1} - m_{2}}$.
+c) Đúng: Nếu một phần dây điện trở lộ ra ngoài không khí trước thời điểm $t_{2}$ thì một phần điện năng bị hao phí ra không khí, làm lượng nhiệt truyền cho nước thực tế nhỏ hơn $P(t_{2} - t_{1})$ và lượng nước hóa hơi $(m_{1} - m_{2})$ giảm đi. Do mẫu số $(m_{1} - m_{2})$ giảm nên giá trị $L$ tính theo công thức trên sẽ lớn hơn so với khi dây chìm hoàn toàn.
+d) Đúng: Từ $t_{1}$ đến $t_{2}$ nước đang sôi ổn định ở $100{^\circ}C$ nên toàn bộ nhiệt lượng nước nhận được dùng để làm nước hóa hơi (chuyển thể lỏng thành hơi).
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Sử dụng các thông tin sau cho câu 1 và câu 2: Một máy nước nóng nhận nước ở đầu vào có nhiệt độ là $17^{o}$C và cấp nước ở đầu ra là $37^{o}$C. Nhiệt dung riêng và khối lượng riêng của nước lần lượt là $4200\frac{J}{\text{Kg.K}}$ và 1 $\frac{kg}{l}$.
+Độ tăng nhiệt độ của nước sau khi đi qua máy, tính theo thang đo Kelvin là bao nhiêu?
+Đáp án: 20
+Lời giải: Độ tăng nhiệt độ của nước theo thang đo Kelvin bằng độ tăng nhiệt độ theo thang đo Celsius: $\Delta T = \Delta t = t_{2} - t_{1} = 37 - 17 = 20(K)$.
+Đáp án: 20
+
+Câu 2. Sử dụng các thông tin sau cho câu 1 và câu 2: Một máy nước nóng nhận nước ở đầu vào có nhiệt độ là $17^{o}$C và cấp nước ở đầu ra là $37^{o}$C. Nhiệt dung riêng và khối lượng riêng của nước lần lượt là $4200\frac{J}{\text{Kg.K}}$ và 1 $\frac{kg}{l}$.
+Nếu ở đầu ra nhận được 5 lít nước thì máy đã cung cấp cho lượng nước này một nhiệt lượng bằng bao nhiêu kJ?
+Đáp án: 420
+Lời giải: Khối lượng của $V = 5(l)$ nước là: $m = \rho V = 1.5 = 5(kg)$.
+Nhiệt lượng mà máy nước nóng đã cung cấp cho lượng nước này là:
+$Q = mc\Delta T = 5.4200.20 = 420000(J) = 420(kJ)$.
+Đáp án: 420
+
+Câu 3. Trộn 2 lít nước ở 90 $^{0}$C với 3 lít nước ở 30 $^{0}$C thì nhiệt độ của nước khi có cân bằng nhiệt là bao nhiêu $^{0}$C? Bỏ qua sự mất mát nhiệt do môi trường và bình chứa.
+Đáp án: 54
+Lời giải: Bỏ qua hao phí nhiệt, áp dụng phương trình cân bằng nhiệt khi đạt nhiệt độ cân bằng $t$:
+$t = \frac{m_{1}ct_{1} + m_{2}{ct}_{2}}{m_{1}c + m_{2}c} = \frac{V_{1}t_{1} + V_{2}t_{2}}{V_{1} + V_{2}} = \frac{2.90 + 3.30}{2 + 3} = 54({^\circ}C)$.
+Đáp án: 54
+
+Câu 4. Một khối khí nhận nhiệt lượng 50 kJ và thực hiện một công 30kJ thì nội năng của khối khí này tăng một lượng bao nhiêu kJ?
+Đáp án: 20
+Lời giải: Khối khí nhận nhiệt lượng nên $Q = 50(kJ)$; khối khí thực hiện công nên $A = - 30(kJ)$.
+Theo định luật I nhiệt động lực học, độ tăng nội năng của khối khí là:
+$\Delta U = Q + A = 50 + ( - 30) = 20(kJ)$.
+Đáp án: 20
+
+Câu 5. Một thỏi nhôm có khối lượng 1 kg ở 8°C. Cần cung cấp nhiệt lượng Q bằng bao nhiêu kJ để làm nóng chảy hoàn toàn thỏi nhôm này? Biết nhôm nóng chảy ở nhiệt độ 658°C, nhiệt nóng chảy riêng của nhôm là $3,9.10^{5}\frac{J}{\text{Kg}}$ và nhiệt dung riêng của nhôm là 880$\frac{J}{\text{Kg.K}}$.
+Đáp án: 962
+Lời giải: Nhiệt lượng cần cung cấp để thỏi nhôm $m = 1(kg)$ tăng nhiệt độ từ $t_{1} = 8{^\circ}C$ đến nhiệt độ nóng chảy $t_{nc} = 658{^\circ}C$ và nóng chảy hoàn toàn ở nhiệt độ đó là:
+$Q = mc(t_{nc} - t_{1}) + m\lambda = 1.880.(658 - 8) + 1.3,9.10^{5} = 962000(J) = 962(kJ)$.
+Đáp án: 962
+
+Câu 6. Thời gian cần bao nhiêu giây để làm nóng chảy hoàn toàn 2 kg đồng có nhiệt độ ban đầu 30$^{0}$ C trong một lò nung điện có công suất 20000 W. Biết chỉ có 50% năng lượng tiêu thụ của lò được dùng vào việc làm đồng nóng lên và nóng chảy hoàn toàn ở nhiệt độ không đổi. Biết nhiệt dung riêng của đồng là 385$\frac{J}{\text{Kg.K}}$, nhiệt nóng chảy riêng của đồng $1,80.10^{5}\frac{J}{\text{Kg}}$ và đồng nóng chảy ở 1084°C. (Lấy kết quả đến hàng đơn vị).
+Đáp án: 117
+Lời giải: Nhiệt lượng có ích cần cung cấp để làm $m = 2(kg)$ đồng tăng nhiệt độ từ $t_{1} = 30{^\circ}C$ đến $t_{nc} = 1084{^\circ}C$ và nóng chảy hoàn toàn là:
+$Q_{ích} = mc(t_{nc} - t_{1}) + m\lambda = 2.385.(1084 - 30) + 2.1,80.10^{5} = 1171580(J)$.
+Với công suất lò $P = 20000(W)$ và hiệu suất $H = 50\% = 0,5$, thời gian nung cần thiết là:
+$$t = \frac{Q_{ích}}{HP} = \frac{1171580}{0,5.20000} = 117,158(s)$$
+Đáp án: 117

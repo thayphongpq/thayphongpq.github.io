@@ -1,0 +1,261 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG NGUYỄN KHUYẾN - LÊ THÁNH TÔNG - HCM (ĐỀ 2)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nội năng của một khối khí lí tưởng nhất định không thay đổi trong quá trình nào sau đây?
+A. Đẳng tích.
+*B. Đẳng nhiệt.
+C. Đẳng áp.
+D. Đẳng tích và đẳng nhiệt.
+Lời giải: Nội năng của một khối khí lí tưởng chỉ phụ thuộc vào nhiệt độ tuyệt đối. Trong quá trình đẳng nhiệt ($T = const$), nhiệt độ không đổi nên độ biến thiên nội năng $\Delta U = 0$. **Chọn B**
+
+Câu 2. Đoạn dây dẫn thẳng mang dòng điện $I$ đặt trong từ trường đều $\overrightarrow{B}$ theo các trường hợp sau. Trường hợp nào đoạn dây dẫn không chịu tác dụng của lực từ?
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h1.png
+A. Hình c.
+B. Hình a.
+C. Hình d.
+*D. Hình b.
+Lời giải: Lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện có độ lớn $F = BI\mathcal{l}sin\alpha$, với $\alpha$ là góc hợp bởi dòng điện và vectơ cảm ứng từ $\overrightarrow{B}$. Lực từ bằng $0$ khi $sin\alpha = 0$, tức là dòng điện song song với đường sức từ ($\alpha = 0^{{^\circ}}$ hoặc $180^{{^\circ}}$). Quan sát hình vẽ, ở **Hình b** dòng điện song song với $\overrightarrow{B}$ nên không chịu tác dụng của lực từ. **Chọn D**
+
+Câu 3. Đại lượng nào sau đây đặc trưng cho độ mạnh yếu của từ trường trong tương tác từ?
+*A. Cảm ứng từ.
+B. Dòng điện cảm ứng.
+C. Từ thông.
+D. Suất điện động cảm ứng.
+Lời giải: Vectơ cảm ứng từ $\overrightarrow{B}$ là đại lượng đặc trưng cho từ trường về mặt tác dụng lực (độ mạnh yếu và hướng của từ trường tại một điểm). **Chọn A**
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h2.png
+
+Câu 4. Một lò xo mềm được làm từ nhiều vòng dây và được treo trên trần nhà như hình bên. Đầu trên của lò xo được nối với nguồn điện thông qua khoá K, đầu dưới được nối bằng một sợi dây mềm đủ dài. Chiều dài của lò xo sẽ thay đổi thế nào sau khi đóng khoá K?
+A. Chiều dài lò xo tăng, giảm liên tục.
+B. Chiều dài lò xo tăng.
+*C. Chiều dài lò xo giảm.
+D. Chiều dài lò xo không đổi.
+Lời giải: Khi đóng khóa K, dòng điện chạy qua các vòng dây của lò xo theo cùng một chiều. Hai vòng dây cạnh nhau mang dòng điện cùng chiều sẽ hút nhau, làm các vòng dây xích lại gần nhau nên chiều dài của lò xo giảm. **Chọn C**
+
+Câu 5. Nhiệt độ mà nước tinh khiết có thể tồn tại đồng thời ở cả ba thể rắn, lỏng và hơi trong trạng thái cân bằng nhiệt ở áp suất $0,006$ atm được gọi là
+A. nhiệt độ đóng băng của nước.
+*B. nhiệt độ điểm ba của nước.
+C. nhiệt độ điểm hai của nước.
+D. nhiệt độ sôi của nước.
+Lời giải: Trạng thái mà nước tinh khiết tồn tại đồng thời cả ba thể rắn, lỏng và hơi trong cân bằng nhiệt (ở áp suất $0,006\ atm$ và nhiệt độ ${0,01}^{{^\circ}}C$) gọi là điểm ba của nước; nhiệt độ ứng với trạng thái này là nhiệt độ điểm ba của nước. **Chọn B**
+
+Câu 6. Theo mô hình động học phân tử, sự khác biệt về cấu trúc của chất rắn, chất lỏng, chất khí là do sự khác biệt về
+A. thành phần các phân tử cấu tạo của mỗi chất.
+B. kích thước của các phân tử cấu tạo của mỗi chất.
+*C. độ lớn của lực tương tác giữa các phân tử trong mỗi chất.
+D. số lượng phân tử cấu tạo nên mỗi chất.
+Lời giải: Sự khác nhau về cấu trúc (khoảng cách, sự sắp xếp và chuyển động của các phân tử) ở ba thể rắn, lỏng, khí bắt nguồn từ sự khác biệt về độ lớn của lực tương tác giữa các phân tử cấu tạo nên mỗi chất. **Chọn C**
+
+Câu 7. Khí lí tưởng không tuân theo nội dung vắn tắt nào sau đây của mô hình động học phân tử chất khí?
+Nội dung 1: Chất được cấu tạo bởi các phân tử.
+Nội dung 2: Giữa các phân tử có lực liên kết gồm lực hút và lực đẩy.
+Nội dung 3: Nhiệt độ càng cao thì các phân tử chuyển động càng nhanh.
+A. Nội dung 1.
+B. Nội dung 1 và 2.
+*C. Nội dung 2.
+D. Nội dung 2 và 3.
+Lời giải: Trong mô hình khí lí tưởng, các phân tử được coi là chất điểm và bỏ qua lực tương tác (lực hút và lực đẩy) giữa chúng trừ lúc va chạm. Do đó, khí lí tưởng không tuân theo Nội dung 2.
+**Chọn C**
+
+Câu 8. Hai dây dẫn thẳng dài song song mang dòng điện cùng chiều, khi đặt gần nhau thì
+A. không tương tác.
+*B. hút nhau.
+C. vừa hút vừa đẩy.
+D. đẩy nhau.
+Lời giải: Hai dòng điện thẳng song song cùng chiều đặt gần nhau thì hút nhau; ngược chiều thì đẩy nhau.
+**Chọn B**
+
+Câu 9. Cho các phát biểu sau đây về chất rắn vô định hình:
+**a)** Không có cấu trúc tinh thể.
+**b)** Có nhiệt độ nóng chảy (hay đông đặc) xác định.
+**c)** Có hình dạng xác định.
+**d)** Khi bị nung nóng chúng mềm dần và chuyển sang thể lỏng.
+Số phát biểu đúng là
+A. 4.
+*B. 3.
+C. 1.
+D. 2.
+Lời giải: Xét từng phát biểu: (a) Đúng, chất rắn vô định hình không có cấu trúc tinh thể; (b) Sai, chất rắn vô định hình không có nhiệt độ nóng chảy xác định; (c) Đúng, chất rắn nói chung có hình dạng xác định; (d) Đúng, khi nung nóng chúng mềm dần rồi chuyển sang thể lỏng. Vậy có 3 phát biểu đúng. **Chọn B**
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h3.png
+
+Câu 10. Một mạch điện kín hình tròn được đặt trong từ trường đều như hình bên. Khi mạch điện ở vị trí nào thì độ lớn từ thông qua mạch lớn nhất?
+A. 2.
+B. 1.
+C. 4.
+*D. 3.
+Lời giải: Từ thông qua mạch là $\Phi = BScos\alpha$ (với $\alpha$ là góc giữa pháp tuyến $\overrightarrow{n}$ của mặt phẳng mạch và $\overrightarrow{B}$). Độ lớn $|\Phi|$ lớn nhất khi $\alpha = 0^{{^\circ}}$ hoặc $180^{{^\circ}}$, tức là mặt phẳng mạch vuông góc với đường sức từ $\overrightarrow{B}$. Quan sát hình vẽ, vị trí 3 có mặt phẳng vòng dây vuông góc với $\overrightarrow{B}$. **Chọn D**
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h4.png
+
+Câu 11. Hình bên mô tả sự phụ thuộc của áp suất $p$ vào thể tích $V$ của một khối khí lí tưởng không đổi trong quá trình biến đổi trạng thái. Ở trạng thái nào sau đây khối khí có nhiệt độ lớn nhất?
+A. 4.
+B. 3.
+C. 1.
+*D. 2.
+Lời giải: Theo phương trình trạng thái khí lí tưởng $\frac{pV}{T} = const \Rightarrow T \propto pV$. Trên đồ thị $(p,V)$, trạng thái 2 có cả áp suất $p$ và thể tích $V$ lớn nhất nên tích $pV$ lớn nhất, suy ra nhiệt độ $T_{2}$ lớn nhất. **Chọn D**
+
+Câu 12. Trong thí nghiệm của Robert Brown, khi quan sát chuyển động Brown của các hạt phấn hoa trong nước dưới kính hiển vi, phát biểu nào sau đây đúng?
+*A. Chuyển động của hạt phấn hoa là kết quả của các va chạm không ngừng từ các phân tử nước khi chúng chuyển động nhiệt.
+B. Chuyển động của hạt phấn hoa là do các phân tử nước không ngừng tạo thành các lực hút và đẩy lên hạt phấn hoa.
+C. Khi nhiệt độ của nước tăng, chuyển động của hạt phấn hoa trở nên chậm hơn.
+D. Chuyển động của hạt phấn hoa chứng tỏ giữa các phân tử nước không có khoảng cách.
+Lời giải: Chuyển động hỗn loạn không ngừng của các hạt phấn hoa (chuyển động Brown) là kết quả của các va chạm không ngừng, không cân bằng từ các phân tử nước đang chuyển động nhiệt lên hạt phấn hoa. **Chọn A**
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h6.png
+
+Câu 13. Ba chất A, B và C, có cùng khối lượng, được cung cấp nhiệt lượng như nhau, sự thay đổi nhiệt độ theo thời gian của ba chất được hiển thị trong đồ thị hình bên. Bỏ qua mọi hao phí nhiệt. So sánh nhiệt dung riêng của ba chất, ta có
+A. chất A có nhiệt dung riêng lớn nhất.
+*B. chất C có nhiệt dung riêng lớn nhất.
+C. chất B có nhiệt dung riêng lớn nhất.
+D. ba chất có nhiệt dung riêng bằng nhau.
+Lời giải: Ba chất có cùng khối lượng $m$ và nhận nhiệt lượng như nhau trong cùng khoảng thời gian $t$: $Q = P.t = mcT \Rightarrow T = \frac{P}{mc}t$. Đường biểu diễn nào có độ dốc càng nhỏ (nhiệt độ tăng chậm hơn) thì nhiệt dung riêng $c$ càng lớn. Trên đồ thị, đường C có độ dốc nhỏ nhất nên chất C có nhiệt dung riêng lớn nhất. **Chọn B**
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h7.png
+
+Câu 14. Trong ổ cứng máy tính, dữ liệu được lưu trữ trên bề mặt đĩa theo các vùng từ hóa bề mặt đĩa. Để đọc dữ liệu này, một cuộn dây trên một cánh tay di động được đặt cạnh đĩa đang quay. Khi đó trong cuộn dây sẽ sinh ra dòng điện cảm ứng có đặc tính phụ thuộc vào mô hình được mã hóa trên đĩa. Hiện tượng nào sau đây giải thích cơ chế sinh ra dòng điện cảm ứng này?
+A. Dòng điện tĩnh trong kim loại tạo từ trường quanh cuộn dây.
+*B. Thay đổi từ thông qua cuộn dây tạo ra dòng điện cảm ứng theo định luật Faraday.
+C. Điện áp giữa hai cực của cuộn dây do hiệu ứng nhiệt điện.
+D. Từ trường cố định trên đĩa trực tiếp truyền dòng điện vào cuộn dây mà không cần chuyển động.
+Lời giải: Khi đĩa từ quay qua cuộn dây của đầu đọc, các vùng từ hóa khác nhau làm từ thông qua cuộn dây biến thiên liên tục, từ đó sinh ra dòng điện cảm ứng theo định luật cảm ứng điện từ Faraday. **Chọn B**
+
+Câu 15. Một học sinh dùng một la bàn nhỏ đặt gần một dây dẫn thẳng dài mang dòng điện $I$ để tìm hiểu về chiều đường sức từ của dòng điện thẳng, sau đó biểu diễn bằng hình vẽ. Hình nào sau đây thể hiện đúng hướng của kim la bàn?
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h8.png
+A. Hình 4.
+B. Hình 3.
+C. Hình 2.
+*D. Hình 1.
+Lời giải: Dòng điện $I$ có chiều hướng ra ngoài mặt phẳng trang giấy ($\odot$). Áp dụng quy tắc nắm tay phải: ngón cái chỉ ra ngoài, các ngón tay khum lại chỉ chiều đường sức từ ngược chiều kim đồng hồ. Tại vị trí bên phải dây dẫn, vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng lên trên. Kim la bàn định hướng sao cho cực Bắc (N) chỉ cùng chiều với $\overrightarrow{B}$ (hướng lên trên), ứng với **Hình 1**.
+**Chọn D**
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h9.png
+
+Câu 16. Hình bên biểu diễn chiều của vectơ cảm ứng từ $\overrightarrow{B}$ tạo bởi dòng điện không đổi cường độ $I$ chạy trong một vòng dây dẫn tròn tại các điểm M, N, P, Q nằm trong mặt phẳng chứa dây dẫn. Trong bốn điểm M, N, P, Q, có mấy điểm kí hiệu sai chiều của $\overrightarrow{B}$?
+A. 4.
+B. 3.
+*C. 1.
+D. 2.
+Lời giải: Dòng điện chạy trong vòng dây tròn theo chiều kim đồng hồ. Áp dụng quy tắc nắm tay phải cho vòng dây tròn: bên trong vòng dây (tại N và Q), cảm ứng từ $\overrightarrow{B}$ hướng vào trong mặt phẳng hình vẽ ($\otimes$); bên ngoài vòng dây (tại M và P), $\overrightarrow{B}$ hướng ra ngoài ($\odot$). Đối chiếu hình vẽ, chỉ có điểm Q kí hiệu là $\odot$ nên sai (còn M, N, P đều đúng). Vậy có 1 điểm kí hiệu sai. **Chọn C**
+
+Câu 17. Trong hệ đơn vị SI, đại lượng nào sau đây không có cùng đơn vị với ba đại lượng còn lại?
+A. Điện thế.
+B. Suất điện động cảm ứng.
+*C. Từ thông.
+D. Hiệu điện thế.
+Lời giải: Điện thế, hiệu điện thế và suất điện động cảm ứng đều có đơn vị là vôn (V). Riêng từ thông có đơn vị là vêbe (Wb). **Chọn C**
+
+Câu 18. Một vòng dây dẫn phẳng có diện tích $S$, đặt trong từ trường đều có cảm ứng từ $B$. Góc hợp bởi vectơ cảm ứng từ $\overrightarrow{B}$ và mặt phẳng vòng dây là $\theta$. Từ thông $\Phi$ qua vòng dây được xác định bởi biểu thức
+A. $\Phi = BS\tan\theta$.
+*B. $\Phi = BS\sin\theta$.
+C. $\Phi = BS\cot\theta$.
+D. $\Phi = BS\cos\theta$.
+Lời giải: Góc hợp bởi vectơ cảm ứng từ $\overrightarrow{B}$ và pháp tuyến $\overrightarrow{n}$ của mặt phẳng vòng dây là $\alpha = 90^{{^\circ}} - \theta$. Khi đó từ thông qua vòng dây là $\Phi = BScos(90^{{^\circ}} - \theta) = BSsin\theta$. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một chiếc cốc được làm bằng kim loại đựng nước nguội, cốc không có nắp đậy. Người ta làm cho nước trong cốc chuyển từ thể lỏng thành thể khí qua 3 bước sau:
+**Bước 1:** Để cốc nước ở nơi có nắng và gió, lượng nước trong cốc giảm đi.
+**Bước 2:** Đặt cốc nước lên trên ngọn lửa đèn cồn để đun tới khi nước sôi.
+**Bước 3:** Tiếp tục đun sôi nước tới khi cạn hết thì dừng lại.
+a) Quá trình nước chuyển từ thể lỏng thành thể khí được gọi là sự hóa hơi. (Đ)
+b) Ở bước 2, sự hóa hơi của nước chỉ diễn ra ở trong lòng chất lỏng. (S)
+c) Ở bước 3, nhiệt độ của nước trong cốc tăng liên tục. (S)
+d) Ở bước 1, lượng nước trong cốc giảm đi do có sự bay hơi. (Đ)
+Lời giải: Quá trình chuyển thể của nước trong chiếc cốc kim loại qua 3 bước.
+a) Đúng: Quá trình chất chuyển từ thể lỏng sang thể khí (gồm cả sự bay hơi và sự sôi) được gọi là sự hóa hơi.
+b) Sai: Ở bước 2, trước khi đạt tới nhiệt độ sôi, nước bay hơi ở bề mặt thoáng; khi nước sôi, sự hóa hơi diễn ra đồng thời cả ở bên trong lòng chất lỏng và trên bề mặt thoáng.
+c) Sai: Ở bước 3, nước đang sôi (chuyển thể từ lỏng sang hơi) nên nhiệt độ của nước trong cốc giữ nguyên không đổi ở nhiệt độ sôi.
+d) Đúng: Ở bước 1, nước để nơi có nắng và gió bị giảm lượng nước là do sự bay hơi xảy ra ở mặt thoáng chất lỏng.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h10.png
+
+Câu 2. Một nhóm học sinh tiến hành thiết kế mô hình động cơ điện một chiều đơn giản (như sơ đồ hình bên) gồm: nam châm chữ U, khung dây dẫn, nguồn điện một chiều và giá đỡ.
+Nhóm học sinh dự định sẽ tiến hành thí nghiệm như sau:
+• Bước 1: Đặt khung dây giữa hai cực nam châm sao cho khung dây nằm hoàn toàn trong vùng từ trường của nam châm chữ U và có thể quay tự do.
+• Bước 2: Nối hai đầu khung dây với nguồn điện một chiều.
+• Bước 3: Quan sát hiện tượng khi đóng mạch để dòng điện chạy qua khung dây.
+• Bước 4: Đảo chiều dòng điện và tiếp tục quan sát.
+Với ý tưởng như vậy, nhóm học sinh đề xuất các giả thuyết sau:
+(1) Khi có dòng điện chạy qua khung dây trong từ trường, khung dây chịu tác dụng của lực từ.
+(2) Nếu không có nam châm thì khung dây vẫn quay do có dòng điện chạy qua.
+(3) Khi đảo chiều dòng điện, chiều quay của khung dây có thể thay đổi.
+(4) Hiện tượng khung dây quay chứng tỏ điện năng đã chuyển hóa thành cơ năng.
+a) Giả thuyết (2) và (3) là đúng vì dòng điện luôn gây ra chuyển động. (S)
+b) Việc đặt khung dây trong vùng từ trường ở bước 1 là điều kiện cần thiết để có thể xuất hiện lực từ tác dụng lên khung dây khi có dòng điện. (Đ)
+c) Ở bước 3, nếu không thấy khung dây quay thì nguyên nhân là không có lực từ tác dụng lên khung dây. (S)
+d) Giả thuyết (1) và (4) phù hợp với nguyên lí hoạt động của động cơ điện. (Đ)
+Lời giải: Thí nghiệm thiết kế mô hình động cơ điện một chiều đơn giản.
+a) Sai: Nếu không có nam châm (tức không có từ trường ngoài), dòng điện chạy qua khung dây không chịu tác dụng của lực từ nên khung dây không thể quay; do đó giả thuyết (2) sai.
+b) Đúng: Để xuất hiện lực từ tác dụng lên khung dây mang dòng điện thì khung dây phải được đặt trong từ trường của nam châm.
+c) Sai: Khi đóng mạch mà khung dây không quay, nguyên nhân có thể là do mặt phẳng khung dây đang nằm vuông góc với đường sức từ (lực từ vẫn có nhưng moment lực từ bằng $0$) chứ không nhất thiết là không có lực từ.
+d) Đúng: Động cơ điện hoạt động dựa trên tác dụng của lực từ lên khung dây có dòng điện đặt trong từ trường (giả thuyết 1) và thực hiện chuyển hóa điện năng thành cơ năng (giả thuyết 4).
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h11.png
+
+Câu 3. Cho $n$ mol khí lí tưởng thực hiện quá trình biến đổi trạng thái $A \rightarrow P \rightarrow B$ theo đồ thị $(p,V)$ như hình bên, với $p$ là áp suất khí và $V$ là thể tích khối khí, trong đó hai điểm A và B lần lượt nằm trên hai đường đẳng nhiệt (1) và (2). Nhiệt độ tuyệt đối của khí ở trạng thái đầu A là $T_{1}$, ở trạng thái cuối B là $T_{2} = 5T_{1}$. Đoạn thẳng AP song song với trục OV, đoạn thẳng BP có đường kéo dài đi qua gốc tọa độ và cắt đường (1) tại điểm C. Điểm P là trung điểm của đoạn BC. Cho $R$ là hằng số khí lí tưởng.
+a) Trong quá trình $A \rightarrow P$, áp suất của khí không đổi. (Đ)
+b) Trên đoạn PB, áp suất khí tỉ lệ thuận với thể tích. (Đ)
+c) Nhiệt độ tuyệt đối của khí ở trạng thái P là $3,0T_{1}$. (S)
+d) Công khối khí thực hiện trong toàn bộ quá trình $A \rightarrow P \rightarrow B$ là $3,0nRT_{1}$. (S)
+Lời giải: Quá trình biến đổi trạng thái $A \rightarrow P \rightarrow B$ của $n$ mol khí lí tưởng trên đồ thị $(p,V)$.
+a) Đúng: Đoạn thẳng AP song song với trục thể tích OV nên trong quá trình $A \rightarrow P$, áp suất $p$ của khối khí không đổi.
+b) Đúng: Đường thẳng BP có đường kéo dài đi qua gốc tọa độ O nên có dạng $p = aV$, tức áp suất $p$ tỉ lệ thuận với thể tích $V$.
+c) Sai: Điểm A và C cùng nằm trên đường đẳng nhiệt (1) nên $T_{C} = T_{A} = T_{1} \Rightarrow p_{C}V_{C} = nRT_{1}$. Điểm B nằm trên đường đẳng nhiệt (2) nên $T_{B} = 5T_{1} \Rightarrow p_{B}V_{B} = 5nRT_{1}$.
+Vì B và C cùng nằm trên đường thẳng $p = aV$ qua gốc O ⇒ đặt $V_{B} = kV_{C}$ và $p_{B} = kp_{C}$.
+Ta có $\frac{p_{B}V_{B}}{p_{C}V_{C}} = k^{2} = 5 \Rightarrow k = \sqrt{5}$.
+Do P là trung điểm đoạn BC nên $V_{P} = \frac{V_{B} + V_{C}}{2} = \frac{\sqrt{5} + 1}{2}V_{C}$ và $p_{P} = \frac{\sqrt{5} + 1}{2}p_{C}$.
+Suy ra $\frac{p_{P}V_{P}}{p_{C}V_{C}} = \frac{T_{p}}{T_{1}} = \left( \frac{\sqrt{5} + 1}{2} \right)^{2} \Rightarrow T_{P} = \frac{3 + \sqrt{5}}{2}T_{1} \neq 3,0T_{1}$.
+d) Sai: Công khối khí thực hiện trên đoạn $A \rightarrow P$ (đẳng áp) là $A_{AP}^{'} = p_{A}(V_{P} - V_{A}) = p_{P}V_{P} - p_{A}V_{A} = nRT_{P} - nRT_{1}$. Công thực hiện trên đoạn $P \rightarrow B$ là diện tích hình thang dưới đoạn PB: $A_{PB}^{'} = \frac{1}{2}(p_{B}V_{B} - p_{P}V_{P}) = \frac{1}{2}(5nRT_{1} - nRT_{P})$. Tổng công trong cả quá trình $A \rightarrow P \rightarrow B$ là $A' = A_{AP}^{'} + A_{PB}^{'} = \frac{1}{2}nRT_{P} + \frac{3}{2}nRT_{1} = \frac{9 + \sqrt{5}}{4}nRT_{1} \neq 3,0nRT_{1}$.
+
+Câu 4. Một đoạn dây dẫn thẳng MN có chiều dài $\mathcal{l}$, khối lượng $m$ được treo nằm ngang bằng hai sợi dây mảnh, nhẹ, cách điện, cùng chiều dài trong một từ trường đều có các đường sức từ thẳng đứng hướng xuống và có độ lớn $B$. Cho gia tốc rơi tự do là $g$.
+a) Khi cho dòng điện cường độ $I$ chạy qua MN, lực từ tác dụng lên đoạn dây MN có phương thẳng đứng và độ lớn bằng $BI\mathcal{l}$. (S)
+b) Để dây treo lệch một góc $45^{{^\circ}}$ so với phương thẳng đứng thì cường độ dòng điện $I$ chạy qua MN cần duy trì là $I = \frac{mg}{B\mathcal{l}}$. (Đ)
+c) Nếu từ trường triệt tiêu (giảm về 0) trong khoảng thời gian rất ngắn $\Delta t$ thì trong đoạn dây MN sẽ xuất hiện dòng điện cảm ứng. (S)
+d) Giả sử từ trường không đổi nhưng dây treo MN bị đứt và MN rơi tự do, trong quá trình rơi MN giữ nguyên phương ban đầu. Giữa hai đầu M, N xuất hiện một hiệu điện thế tăng dần theo thời gian. (S)
+Lời giải: a) Sai: Vì dây dẫn MN nằm ngang và $\overrightarrow{B}$ thẳng đứng hướng xuống ($\overrightarrow{I}\bot\overrightarrow{B}$), nên lực từ $\overrightarrow{F}$ có độ lớn $BI\mathcal{l}$ nhưng có phương nằm ngang (vuông góc với mặt phẳng chứa dây MN và $\overrightarrow{B}$), không phải phương thẳng đứng.
+b) Đúng: Khi dây treo cân bằng ở góc lệch $\alpha = 45^{{^\circ}}$ so với phương thẳng đứng, ta có $tan\alpha = \frac{F}{P} = \frac{BI\mathcal{l}}{mg}$.
+Với $\alpha = 45^{{^\circ}} \Rightarrow tan45^{{^\circ}} = 1 \Rightarrow I = \frac{mg}{B\mathcal{l}}$.
+c) Sai: Đoạn dây MN là một đoạn dây hở (không tạo thành mạch kín) nên khi từ trường biến thiên không thể xuất hiện dòng điện cảm ứng chạy qua dây.
+d) Sai: Khi dây treo bị đứt, thanh MN rơi tự do theo phương thẳng đứng. Lúc này vectơ vận tốc $\overrightarrow{v}$ song song với đường sức từ $\overrightarrow{B}$, thanh không cắt các đường sức từ nên suất điện động cảm ứng $e = B\mathcal{l}vsin0^{{^\circ}} = 0$. Do đó không xuất hiện hiệu điện thế giữa hai đầu M, N.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h14.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Giá trị nhiệt độ $T_{2}$ là bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 300
+Lời giải: Trong giai đoạn pit-tông dịch chuyển từ B lên đến đỉnh A ($p_{1} = p_{2}$), áp dụng định luật Charles:
+$$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{S.BC}{T_{1}} = \frac{S.AC}{T_{2}} \Rightarrow T_{2} = \frac{AC}{BC}T_{1} = \frac{1}{0,7}.210 = 300\ K$$
+Đáp án: 300
+
+Câu 2. Phản lực của thành trên xilanh tác dụng lên pit-tông ở cuối quá trình bằng bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 150
+Lời giải: Từ nhiệt độ $T_{2} = 300\ K$ đến $T_{3} = 360\ K$, pit-tông bị giữ cố định ở đỉnh A nên quá trình là đẳng tích: $\frac{p_{2}}{T_{2}} = \frac{p_{3}}{T_{3}} \Rightarrow p_{3} = p_{2}.\frac{T_{3}}{T_{2}} = 1,5.10^{5}.\frac{360}{300} = 1,8.10^{5}\ Pa$
+Ban đầu pit-tông cân bằng tự do nên tổng lực bên ngoài (áp suất khí quyển và trọng lực pit-tông) cân bằng với áp lực $p_{1}S$. Ở trạng thái cuối, pit-tông cân bằng dưới tác dụng của áp lực khí bên trong $p_{3}S$, lực bên ngoài $p_{1}S$ và phản lực $N$ của gờ trên xilanh:
+$$N = (p_{3} - p_{1})S = (1,8.10^{5} - 1,5.10^{5}).50.10^{- 4} = 150\ N$$
+Đáp án: 150
+**Nội dung câu 3 và 4:** Một khung dây hình chữ nhật ABCD có kích thước $AB = 30\mspace{6mu}\text{cm}$, $BC = 20\mspace{6mu}\text{cm}$, đặt trong từ trường đều của nam châm có độ lớn cảm ứng từ $B = 0,6\mspace{6mu} T$. Cho dòng điện không đổi có cường độ $I = 5\mspace{6mu} A$ chạy qua khung dây. Tại thời điểm đang xét, mặt phẳng khung dây song song với đường sức của từ trường, cạnh BC vuông góc với $\overrightarrow{B}$.
+
+Câu 3. Lực từ tác dụng lên cạnh AB có độ lớn là bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 0
+Lời giải: Vì mặt phẳng khung dây song song với $\overrightarrow{B}$ và cạnh BC vuông góc với $\overrightarrow{B}$ nên cạnh AB song song với đường sức từ $\overrightarrow{B}$.
+Do đó: $F_{AB} = BI.AB.sin0^{{^\circ}} = 0\ N$
+Đáp án: 0
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h15.png
+
+Câu 4. Moment ngẫu lực từ tác dụng lên khung dây ABCD có độ lớn là bao nhiêu N.m (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,18
+Lời giải: Diện tích khung dây là $S = AB.BC = 0,3.0,2 = 0,06{\ m}^{2}$.
+Vì mặt phẳng khung song song với $\overrightarrow{B}$ nên pháp tuyến $\overrightarrow{n}$ vuông góc với $\overrightarrow{B}$ ($\alpha = 90^{{^\circ}}$).
+Moment ngẫu lực từ là: $M = BISsin90^{{^\circ}} = 0,6.5.0,06.1 = 0,18\ N.m$
+Đáp án: 0,18
+**Nội dung câu 5 và 6:** Một bình chứa 2 kg nước ở nhiệt độ $5^{{^\circ}}C$, được đặt trên cân và hiệu chỉnh cân về số không. Một mẫu chì có khối lượng 30 g, bao xung quanh là nước đá có khối lượng $m$ (g) và tạo thành quả cầu băng ở nhiệt độ $0^{{^\circ}}C$. Treo quả cầu băng lên giá cố định như hình bên, sau đó nhúng quả cầu băng ngập hoàn toàn trong nước nhưng chưa chạm đáy thì số chỉ của cân là 225 g, sau quá trình trao đổi nhiệt thì hệ đạt trạng thái cân bằng. Cho khối lượng riêng của nước đá, nước và chì lần lượt là $D_{1} = 900\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{2} = 1000\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{3} = 11500\mspace{6mu}\text{kg/}\text{m}^{3}$. Biết nhiệt dung riêng của nước là $c = 4200\mspace{6mu}\text{J/}(\text{kg.K})$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 340000\mspace{6mu}\text{J/kg}$. Coi rằng chỉ có sự trao đổi nhiệt giữa nước và quả cầu băng, lấy gia tốc trọng trường $g = 10\mspace{6mu}\text{m/}\text{s}^{2}$.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h13.png
+
+Câu 5. Giá trị $m$ bằng bao nhiêu gam (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 200
+Lời giải: Khi nhúng ngập quả cầu băng trong nước (chưa chạm đáy), lực tác dụng xuống nước làm cân chỉ $m_{cân} = 225\ g = 0,225\ kg$ đúng bằng lực đẩy Archimedes $F_{A} = D_{2}gV_{cầu}$.
+Suy ra: $D_{2}\left( \frac{m}{D_{1}} + \frac{m_{chì}}{D_{3}} \right) = m_{cân} \Rightarrow 1000\left( \frac{m}{900} + \frac{0,03}{11500} \right) = 0,225 \Rightarrow m = \frac{9207}{46000}\ kg \approx 200\ g$
+Đáp án: 200
+
+Câu 6. Khi đạt đến nhiệt độ cân bằng thì số chỉ cân bằng bao nhiêu gam (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 211
+Lời giải: Nhiệt lượng tối đa $2\ kg$ nước tỏa ra để hạ từ $5^{{^\circ}}C$ về $0^{{^\circ}}C$ là
+$Q_{tỏa} = m_{nước}c\Delta t = 2.4200.5 = 42000\ J$.
+Nhiệt lượng để làm tan hoàn toàn $\frac{9207}{46000}\ kg$ nước đá ở $0^{{^\circ}}C$ là $Q_{\tan} = m\lambda = \frac{9207}{46000}.340000 \approx 68052\ J > Q_{tỏa}$, nên nước đá chỉ tan một phần và nhiệt độ cân bằng là $0^{{^\circ}}C$.
+Khối lượng nước đá đã tan thành nước: $\Delta m = \frac{Q_{tỏa}}{\lambda} = \frac{42000}{340000} = \frac{21}{170}\ kg = \frac{2100}{17}\ g$
+Phần nước đá còn lại ($m - \Delta m$) vẫn bám quanh mẫu chì và được giá cố định treo ngập trong nước. Khi đó, số chỉ của cân tính dựa vào trọng lượng phần nước đá đã tan hòa vào bình cộng với lực đẩy Archimedes lên phần quả cầu còn lại:
+$m_{cân}' = \Delta m + D_{2}\left( \frac{m - \Delta m}{D_{1}} + \frac{m_{chì}}{D_{3}} \right) = m_{cân} + \Delta m\left( 1 - \frac{D_{2}}{D_{1}} \right)$
+$m_{cân}^{'} = 225 + \frac{2100}{17}\left( 1 - \frac{1000}{900} \right) \approx 211\ g$
+Đáp án: 211

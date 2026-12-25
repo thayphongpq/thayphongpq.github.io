@@ -1,0 +1,209 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề B – Đề B24
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Vào đầu những năm 1900, các nhà khoa học đã khám phá ra rằng nguyên tử có dạng hình cầu và trung hòa về điện với điện tích âm là các hạt electron. Nhưng người ta chưa biết điện tích dương được phân bố thế nào trong hình cầu nguyên tử. Năm 1904, Joseph John Thomson đã đề xuất một mô hình nguyên tử được gọi là mô hình
+A. hành tinh nguyên tử.
+*B. nguyên tử bánh mận.
+C. nguyên tử tinh thể.
+D. nguyên tử đám mây.
+Lời giải: Năm 1904, Joseph John Thomson đề xuất mô hình nguyên tử có dạng khối cầu tích điện dương phân bố đều và các electron mang điện âm nằm rải rác bên trong như những quả mận khô trong chiếc bánh ngọt, được gọi là mô hình nguyên tử bánh mận (plum pudding model). **Chọn B**
+
+Câu 2. Thí nghiệm nào đã khám phá ra hạt nhân nguyên tử của Rutherford
+*A. Bắn phá 1 chùm hạt alpha lên 1 lá vàng siêu mỏng.
+B. Phóng điện trong một ống thủy tinh gần như chân không.
+C. Bắn phá hạt nhân nguyên tử Nitrogen bằng các hạt $\alpha$.
+D. Dùng hạt $\alpha$ để bắn phá hạt nhân nguyên tử Beryllium
+Lời giải: Năm 1911, Ernest Rutherford cùng các cộng sự đã tiến hành thí nghiệm bắn phá một chùm hạt alpha ($\alpha$) lên một lá vàng siêu mỏng và quan sát sự tán xạ của chúng, từ đó khám phá ra hạt nhân nguyên tử. **Chọn A**
+
+Câu 3. Lực nào sau đây đã làm thay đổi phương chuyển động của hạt alpha (⁴He) khi được bắn vào lá vàng mỏng trong thí nghiệm tán xạ?
+A. Lực hạt nhân giúp hạt nhân ¹⁹⁷Au đẩy ⁴He.
+B. Lực hạt nhân giúp hạt nhân ¹⁹⁷Au hút ⁴He.
+*C. Lực đẩy tĩnh điện giữa hạt nhân ¹⁹⁷Au và ⁴He.
+D. Lực hút tĩnh điện giữa các electron của phân tử vàng và ⁴He.
+Lời giải: Hạt nhân vàng ($_{}^{197}\text{Au}$) mang điện tích dương ($+ 79e$) và hạt alpha ($_{}^{4}\text{He}$) cũng mang điện tích dương ($+ 2e$). Khi hạt $\alpha$ bay lại gần hạt nhân vàng, lực đẩy tĩnh điện (lực Coulomb) giữa hai điện tích cùng dấu làm lệch hướng chuyển động của hạt $\alpha$. **Chọn C**
+
+Câu 4. Trong thí nghiệm bắn lá vàng của Rutherford, hiện tượng hầu hết tia $\alpha$ đều xuyên qua lá vàng, hiện tượng này chứng minh
+*A. nguyên tử có cấu trúc phần lớn là rỗng.
+B. nguyên tử có cấu trúc đặc khít.
+C. nguyên tử có hạt nhân đặc khít nhưng chiếm một thể tích rất nhỏ.
+D. nguyên tử trung hòa về điện.
+Lời giải: Trong thí nghiệm tán xạ hạt $\alpha$, hầu hết các hạt $\alpha$ đi xuyên thẳng qua lá vàng mà không bị lệch hướng, điều này chứng tỏ nguyên tử có cấu trúc phần lớn là không gian rỗng. **Chọn A**
+
+Câu 5. Đâu không phải là nội dung trong mô hình hạt nhân nguyên tử của Rutherford?
+A. Ở trung tâm của nguyên tử có một hạt rất nhỏ gọi là hạt nhân nguyên tử.
+*B. Hạt nhân nguyên tử được cấu tạo từ các proton và neutron.
+C. Toàn bộ điện tích dương và hầu hết khối lượng của nguyên tử đều tập trung ở hạt nhân.
+D. Các electron mang điện tích âm quay quanh hạt nhân trong không gian bên ngoài hạt nhân.
+Lời giải: Mô hình hành tinh nguyên tử của Rutherford (năm 1911) chưa đề cập đến cấu tạo bên trong của hạt nhân gồm proton và neutron (neutron mãi đến năm 1932 mới được James Chadwick phát hiện). **Chọn B**
+
+Câu 6. Điều nhận định nào sau đây là không đúng:
+A. Nguyên tử có cấu tạo rỗng, hạt nhân mang điện tích dương có kích thước rất nhỏ so với kích thước của nguyên tử và nằm ở tâm của nguyên tử
+B. Khối lượng của nguyên tử tập trung hầu hết ở hạt nhân, khối lượng của electron không đáng kể so với khối lượng của nguyên tử
+C. Tổng trị số điện tích âm của electron trong lớp vỏ nguyên tử bằng tổng trị số điện tích dương của proton nằm trong hạt nhân nguyên tử
+*D. Khối lượng tuyệt đối của nguyên tử bằng tổng số khối lượng của proton và neutron trong hạt nhân.
+Lời giải: Khối lượng tuyệt đối của nguyên tử bằng tổng khối lượng của các hạt proton, neutron trong hạt nhân và khối lượng của các electron ở lớp vỏ (dù khối lượng electron rất nhỏ nhưng xét về "khối lượng tuyệt đối" thì vẫn phải tính cả electron; ngoài ra còn độ hụt khối hạt nhân). Do đó nhận định D là không đúng. **Chọn D**
+
+Câu 7. Hạt nhân có hai loại nuclon, trong đó
+*A. proton mang điện tích +e, neutron không mang điện
+B. proton mang điện tích -e, neutron không mang điện
+C. proton mang điện tích +e, neutron mang điện tích -e
+D. proton mang điện tích -e, neutron mang điện tích -e
+Lời giải: Hạt nhân được cấu tạo từ hai loại nucleon là proton mang điện tích dương $+ e$ ($+ 1,6 \cdot 10^{- 19}\text{~C}$) và neutron không mang điện. **Chọn A**
+
+Câu 8. Chọn câu sai. Số proton trong hạt nhân
+A. bằng số hiệu nguyên tử.
+B. bằng số thứ tự của nguyên tố đang xét trong Bảng tuần hoàn các nguyên tố hoá học.
+C. bằng số electron trong nguyên tử của hạt nhân đó.
+*D. luôn lớn hơn số neutron có trong hạt nhân đó.
+Lời giải: Số proton ($Z$) không phải lúc nào cũng lớn hơn số neutron ($N$). Thực tế, ở các hạt nhân nhẹ thường $N \approx Z$ (ví dụ $_{2}^{4}\text{He}$ có $Z = N = 2$), còn ở các hạt nhân nặng thì $N > Z$ (ví dụ $_{92}^{238}\text{U}$ có $Z = 92 < N = 146$). **Chọn D**
+
+Câu 9. Chọn phát biểu sai khi nói về hạt nhân nguyên tử có nguyên tử số là Z và số khối A
+A. Số neutron N chính là hiệu $A - Z$.
+B. Hạt nhân có Z proton.
+C. Số khối $A$ chính là số nucleon tạo nên hạt nhân.
+*D. Hạt nhân trung hòa về điện.
+Lời giải: Hạt nhân nguyên tử được cấu tạo từ $Z$ proton mang điện dương và $N$ neutron không mang điện nên hạt nhân luôn mang điện tích dương ($+ Ze$), không trung hòa về điện (chỉ có nguyên tử mới trung hòa về điện). **Chọn D**
+
+Câu 10. Kí hiệu chung của mọi nguyên tử là $\ _{Z}^{A}X$, trong đó $A,Z$ và $X$ lần lượt là
+A. số khối, kí hiệu nguyên tố, số hiệu nguyên tử.
+*B. số khối, số hiệu nguyên tử, kí hiệu nguyên tố.
+C. số hiệu nguyên tử, kí hiệu nguyên tố, số khối.
+D. số hiệu nguyên tử, số khối, kí hiệu nguyên tố.
+Lời giải: Trong kí hiệu hạt nhân nguyên tử $_{Z}^{A}\text{X}$: $A$ là số khối, $Z$ là số hiệu nguyên tử (số proton), và $\text{X}$ là kí hiệu hóa học của nguyên tố. **Chọn B**
+
+Câu 11. Hạt nhân $\ _{6}^{14}C$ và hạt nhân $\ _{7}^{14}\text{ }N$ có cùng
+A. điện tích.
+*B. số nucleon.
+C. số proton.
+D. số neutron.
+Lời giải: Hạt nhân $_{6}^{14}\text{C}$ và $_{7}^{14}\text{N}$ đều có chỉ số trên bằng $14$, tức là có cùng số khối $A = 14$ (cùng số nucleon). **Chọn B**
+
+Câu 12. Số hạt nucleon mang điện tích trong hạt nhân bạc $\ _{47}^{107}Ag$ là
+*A. 47.
+B. 60.
+C. 107.
+D. 154.
+Lời giải: Trong hạt nhân $_{47}^{107}\text{Ag}$, số nucleon mang điện tích chính là số proton $Z = 47$.**Chọn A**
+
+Câu 13. Đồng vị là những nguyên tử mà hạt nhân
+A. có cùng khối lượng.
+*B. cùng số Z, khác số A
+C. cùng số Z, cùng số A
+D. cùng số A
+Lời giải: Đồng vị là các nguyên tử mà hạt nhân có cùng số proton ($Z$) nhưng khác số neutron ($N$), dẫn đến khác số khối ($A$). **Chọn B**
+
+Câu 14. Cặp nguyên tử của các hạt nhân nào sau đây không được gọi là đồng vị?
+A. $\ _{17}^{35}Cl;\ _{17}^{37}Cl$.
+B. $\ _{1}^{1}H;\ _{1}^{3}T$.
+*C. $\ _{1}^{3}H;\ _{2}^{3}He$.
+D. $\ _{29}^{63}Cu$; $\ _{29}^{65}Cu$.
+Lời giải: Các đồng vị phải có cùng số proton $Z$. Cặp $_{1}^{3}\text{H}$ và $_{2}^{3}\text{He}$ có số proton khác nhau ($Z = 1$ và $Z = 2$) nên không phải là đồng vị (chúng là hạt nhân đồng khối*.* **Chọn C**
+
+Câu 15. Phát biểu nào sau đây sai?
+*A. Đồng vị bền chỉ có nguồn gốc tự nhiên, đồng vị không bền chỉ có nguồn gốc nhân tạo.
+B. Các nguyên tử mà hạt nhân có cùng số proton nhưng có số neutron khác nhau gọi là đồng vị.
+C. Các đồng vị của cùng một nguyên tố có số neutron khác nhau nhưng tính chất hoá học giống nhau.
+D. Các đồng vị của cùng một nguyên tố có cùng vị trí trong bảng hệ thống tuần hoàn.
+Lời giải: Đồng vị bền hay không bền (đồng vị phóng xạ) đều có thể tồn tại trong tự nhiên hoặc được tạo ra nhân tạo (ví dụ $_{6}^{14}\text{C}$, $_{92}^{238}\text{U}$ là đồng vị không bền nhưng có sẵn trong tự nhiên). Do đó phát biểu A sai. **Chọn A**
+
+Câu 16. Gọi $R_{1}$ và $R_{2}$ lần lượt là bán kính hạt nhân của hai đồng vị của nguyên tố carbon: $\ _{6}^{12}C$ và $\ _{6}^{14}C$. Kết luận nào sau đây đúng?
+A. $R_{1} = R_{2}$.
+B. $6R_{1} = 7R_{2}$.
+*C. $R_{1} < R_{2}$.
+D. Không thể so sánh $R_{1}$ và $R_{2}$ vì còn phụ thuộc trạng thái liên kết.
+Lời giải: Bán kính hạt nhân được tính theo công thức $R = 1,2.10^{- 15}.A^{\frac{1}{3}}\text{~(m)}$.
+Vì số khối của $_{6}^{12}\text{C}$ ($A_{1} = 12$) nhỏ hơn số khối của $_{6}^{14}\text{C}$ ($A_{2} = 14$) nên $R_{1} < R_{2}$. **Chọn C**
+
+Câu 17. Để đo khối lượng nguyên tử, phân tử, thế giới sử dụng đơn vị khối lượng nguyên tử amu (Atomic mass unit) với quy ước 1 đơn vị amu bằng
+A. khối lượng của hạt nhân nguyên tử hiđrô.
+B. khối lượng của một nguyên tử hiđrô.
+C. $\frac{1}{12}$ lần khối lượng của hạt nhân nguyên tử $\ _{6}^{12}C.$
+*D. $\frac{1}{12}$ lần khối lượng của một nguyên tử cacbon $\ _{6}^{12}C.$
+Lời giải: Theo quy ước quốc tế, $1\text{~amu}$ (hay $1\text{~u}$) có giá trị bằng $\frac{1}{12}$ khối lượng của một nguyên tử đồng vị carbon $_{6}^{12}\text{C}$. **Chọn D**
+
+Câu 18. Chọn câu sai
+A. Mỗi nucleon có khối lượng xấp xỉ $1$ amu
+B. Hạt nhân có số khối A có khối lượng xấp xỉ là A amu.
+C. Hạt nhân có số khối A càng lớn thì thể tích càng lớn.
+*D. Chất nào có khối lượng riêng càng lớn thì khối lượng riêng hạt nhân của chất đó càng lớn.
+Lời giải: Khối lượng riêng của mọi hạt nhân nguyên tử đều xấp xỉ bằng nhau và vào khoảng $2,3.10^{17}\text{~kg/m}^{3}$, không phụ thuộc vào khối lượng riêng của chất (vốn phụ thuộc vào khoảng cách giữa các nguyên tử/phân tử trong mạng tinh thể hoặc trạng thái tồn tại). Do đó phát biểu D sai. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Năm 1911, Ernest Rutherford (Ê-nét Ru-gio-pho) tiến hành thí nghiệm khám phá cấu tạo nguyên tử vàng và đề xuất mô hình nguyên tử mới có tên mô hình hành tinh nguyên tử. Trong thí nghiệm này, Rutherford sử dụng chùm hạt alpha mang điện tích dương (kí hiệu $\alpha$, chính là hạt nhân nguyên tử He). Chùm hạt này được phát ra từ nguồn R bắn vào lá vàng D rất mỏng (độ dày chỉ khoảng ${4.10}^{- 7}\text{ }m$), được đặt trong hộp chân không G. Để phát hiện các hạt alpha sau khi đi qua lá vàng, ông dùng kính hiển vi $M$ để quan sát các đốm sáng phát ra khi các hạt này đập vào kính $S$ có phủ chất huỳnh quang.
+Khi di chuyển kính hiển vi từ vị trí (1) đến vị trí (2), tần suất đốm sáng xuất hiện trên màn $S$ giảm đi rất nhanh. Tại vị trí (2) vẫn thấy xuất hiện các đốm sáng nhưng tần suất ít hơn so với tại vị trí (1) cỡ $10^{4}$ lần. Kết quả thí nghiệm có thể được minh hoạ như Hình.
+Hiện tượng lệch hướng chuyển động của hạt alpha khi đến gần hạt nhân vàng gọi là hiện tượng tán xạ hạt alpha.
+a) Tần suất đốm sáng xuất hiện khi kính hiển vi ở vị trí (1) (vị trí đối diện với nguồn phát tia $\alpha$) là lớn nhất chứng tỏ nguyên tử có cấu trúc đặc hoàn toàn như mô hình của Thompson (S)
+b) Một số ít các hạt $\alpha$ bị tán xạ góc lớn hơn $90^{o}$, thậm chí bật ngược trở lại chứng tỏ những hạt $\alpha$ đó tương tác với một hạt mang điện tích dương và có khối lượng đáng kể (Đ)
+c) Số hạt $\alpha$ không đi qua lá vàng mà bật lại tới vị trí (2) với tần suất chỉ bằng $10^{- 4}$ lần tần suất hạt $\alpha$ đi qua lá vàng tới vị trí (1) chứng tỏ kích thước hạt nhân bé hơn kích thước nguyên tử cỡ $10^{4}$ lần (Đ)
+d) Để đảm bảo độ chính xác của phép đo, nguồn phát hạt alpha trong thí nghiệm phải được đặt trong buồng chứa được hút chân không (Đ)
+Hình: de/hinh/thaythanh-b24-h2.png
+Hình: de/hinh/thaythanh-b24-h3.png
+Lời giải: **a) Sai.** Phần lớn các hạt alpha xuyên thẳng qua lá vàng mỏng. Điều này chứng tỏ trong nguyên tử sẽ có những vùng trống để các hạt alpha có thể bay xuyên qua mà không xảy ra tương tác với nguyên tử vàng. Vì thế, nguyên tử không có cấu trúc đặc hoàn toàn như mô hình của Thomson mà phần lớn thể tích nguyên tử là không gian trống rỗng
+**b) Đúng.** Một số ít hạt alpha tương tác với các hạt khác mang điện dương nằm bên trong nguyên tử làm cho các hạt alpha đó bị lệch khỏi phương truyền thẳng. Ngoài ra, một tỉ lệ rất nhỏ các hạt bị chệch hướng với góc lớn hơn $90^{\circ}$ chứng tỏ hạt mang điện dương được tập trung tại một vùng rất nhỏ tại trung tâm của nguyên tử.
+**c) Đúng**
+**d) Đúng.** Nguồn phát xạ hạt alpha được đặt trong buồng chứa được hút chân không để hạn chế sự va chạm của hạt alpha với các phân tử không khí. Nếu buồng chứa không được hút chân không (còn chứa không khí) thì sẽ làm tăng khả năng hạt alpha bị va chạm với các phân tử không khí, làm hạt alpha mất năng lượng, lệch hướng bay. Từ đó ảnh hưởng tới kết quả đo góc lệch $\phi$ của hạt alpha, gây sai sót trong kết quả thí nghiệm.
+
+Câu 2. Vào cuối thế kỷ XIX, nguyên tử được quan niệm là một khối cầu trung hòa về điện nhưng chưa rõ cấu trúc bên trong. Năm 1904, Thomson đề xuất mô hình nguyên tử gồm các electron phân bố rải rác trong một khối cầu mang điện tích dương đồng đều. Để kiểm chứng mô hình này, Rutherford cùng các cộng sự đã tiến hành thí nghiệm dùng chùm hạt alpha bắn phá một lá vàng rất mỏng.
+a) Kết quả thí nghiệm cho thấy đa số hạt alpha xuyên thẳng qua lá vàng, chỉ có một tỉ lệ nhỏ bị lệch hướng (tán xạ) dưới nhiều góc độ khác nhau. (Đ)
+b) Kết quả thí nghiệm này chứng tỏ cấu tạo thực tế của nguyên tử không giống với mô hình của Thomson. (Đ)
+c) Nguyên nhân khiến các hạt alpha bị tán xạ ở các góc khác nhau là do lực tương tác điện giữa chúng với các electron. (S)
+d) Thí nghiệm này đã chứng minh rằng các electron chuyển động quanh hạt nhân trên những quỹ đạo dừng xác định. (S)
+Lời giải: **a) Đúng.** Trong thí nghiệm tán xạ hạt alpha của Rutherford, phần lớn không gian bên trong nguyên tử là rỗng nên hầu hết hạt alpha đi xuyên thẳng qua lá vàng; chỉ có một số ít hạt đi gần hạt nhân mới bị lệch hướng với các góc khác nhau (thậm chí bật ngược trở lại).
+**b) Đúng.** Nếu nguyên tử có cấu tạo đặc khít, điện tích dương phân bố đều như mô hình "bánh pudding mận" của Thomson thì các hạt alpha sẽ không thể đi xuyên thẳng dễ dàng hoặc bị bật ngược lại với góc lớn như thực tế quan sát được. Do đó, mô hình của Thomson không chính xác.
+**c) Sai.** Electron có khối lượng rất nhỏ (nhỏ hơn hạt alpha khoảng $7300$ lần) nên lực tương tác điện với electron không đủ làm lệch đáng kể quỹ đạo của hạt alpha. Các hạt alpha bị tán xạ mạnh là do lực đẩy tĩnh điện với hạt nhân mang điện tích dương có khối lượng rất lớn tập trung ở tâm nguyên tử.
+**d) Sai.** Thí nghiệm tán xạ hạt alpha giúp Rutherford phát hiện ra hạt nhân nguyên tử. Khái niệm về "quỹ đạo dừng" của electron là nội dung thuộc mẫu nguyên tử Bohr (đề xuất năm 1913), không phải kết quả của thí nghiệm này.
+
+Câu 3. Silic (Si) hay còn được gọi là silicon (nguyên tố phổ biến thứ hai trong vỏ Trái Đất sau oxygen) là vật liệu bán dẫn được sử dụng phổ biến trong ngành công nghiệp điện tử.
+a) Số electron nguyên tử silicon $_{14}^{28}Si$ là 14 (Đ)
+b) Số proton nguyên tử silicon $_{14}^{28}Si$ là 14 (Đ)
+c) Số neutron trong nguyên tử silicon $_{14}^{28}Si$ là 28 (S)
+d) Điện tích của hạt nhân $_{14}^{28}Si$ là $+ 14$e (Đ)
+Lời giải: $N = A - Z = 28 - 14 = 14\text{⇒}$ **a) Đúng; b) Đúng; c) Sai; d) Đúng**
+
+Câu 4. Hình dưới đây biểu diễn ba hạt nhân $A,B,C.$
+a) A là nitrogen $_{7}^{14}N$ (Đ)
+b) B là carbon $_{6}^{12}C$ (Đ)
+c) B và C là hai hạt nhân đồng vị (Đ)
+d) A và C có khối lượng và thể tích xấp xỉ bằng nhau (Đ)
+Hình: de/hinh/thaythanh-b24-h4.png
+Lời giải: A có 7 proton và 7 neutron $\text{⇒}A = 14$ $\text{⇒}$ **a) Đúng**
+B có 6 proton và 6 neutron $\text{⇒}A = 12$ $\text{⇒}$ **b) Đúng**
+C có 6 proton và 8 neutron $\text{⇒}A = 14$
+B và C có cùng số proton và 6 $\text{⇒}$ **c) Đúng**
+A và C có cùng số khối $\text{⇒}$ **d) Đúng**
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Giá trị bán kính của hạt nhân $\ _{2}^{4}He$ bằng bao nhiêu $fm$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 2
+Lời giải: Trả lời ngắn: 2
+Hình: de/hinh/thaythanh-b24-h5.png
+
+Câu 2. Thể tích hạt nhân $\ _{26}^{56}Fe$ nhân gấp bao nhiêu lần thể tích hạt nhân $\ _{1}^{3}T$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 19
+Lời giải: Trả lời ngắn: 19
+Hình: de/hinh/thaythanh-b24-h6.png
+
+Câu 3. Số proton có trong 3 g uranium $\ _{92}^{238}U$ bằng z.$10^{23}$. Giá trị z bằng bao nhiêu (Làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 7
+Lời giải: Trả lời ngắn: 7
+Hình: de/hinh/thaythanh-b24-h7.png
+Hình: de/hinh/thaythanh-b24-h8.png
+Hình: de/hinh/thaythanh-b24-h9.png
+
+Câu 4. Số neutron có trong 4 g carbon $\ _{6}^{14}C$ có giá trị bằng z.$10^{24}$. Giá trị z bằng bao nhiêu (Làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,4
+Lời giải: Trả lời ngắn: 1,4
+Hình: de/hinh/thaythanh-b24-h10.png
+Hình: de/hinh/thaythanh-b24-h11.png
+Hình: de/hinh/thaythanh-b24-h12.png
+
+Câu 5. Nguyên tố lithium có hai đồng vị bền là: $\ ^{6}Li$ có khối lượng nguyên tử là 6,01512 amu và chiếm $7,59\%$ lithium trong tự nhiên; $\ ^{7}Li$ có khối lượng nguyên tử là $7,01600am$ và chiếm $92,41\%$ lithium trong tự nhiên. Tính khối lượng nguyên tử trung bình của nguyên tố lithium theo đơn vị amu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 6,94
+Lời giải: Trả lời ngắn: 6,94
+Hình: de/hinh/thaythanh-b24-h13.png
+
+Câu 6. Xét va chạm xuyên tâm giữa hạt $\alpha$ (điện tích $q_{1}$) và hạt nhân $\ _{79}^{197}Au$ (điện tích $q_{2}$). Khi được phóng ra khỏi nguồn ở xa hạt nhân, hạt $\alpha$ có tốc độ $1,{9.10}^{7}\text{ }m/s$. Khi $\alpha$ đến gần hạt nhân $\ _{79}^{197}Au$ nhất, cách hạt nhân $\ _{79}^{197}Au$ một khoảng cách b, rồi dừng lại, toàn bộ động năng chuyển thành thế năng trong trường lực Coulomb tại vị trí đó. Rutherford sử dụng công thức $W = 9.10^{9}\frac{q_{1}q_{2}}{b}$ tính được $b = z.10^{- 14}\text{ }m$. Điện tích nguyên tố $1,6.10^{- 19}$ C, khối lượng hạt $\alpha$ bằng $6,6.10^{- 27}\text{ }kg$. Giá trị z bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 3
+Lời giải: Trả lời ngắn: 3
+Hình: de/hinh/thaythanh-b24-h14.png

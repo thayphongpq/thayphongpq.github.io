@@ -1,0 +1,222 @@
+Đề thi thử thầy Thái Văn Thành – Đề chuẩn cấu trúc 2027 – Đề 07
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi hiệu chuẩn một nhiệt kế thủy ngân có ống mao dẫn tiết diện không đều (phần trên hẹp hơn phần dưới), nếu người ta chỉ đánh dấu hai điểm cố định $0^{{^\circ}}C$ và $100^{{^\circ}}C$ rồi chia khoảng cách giữa chúng thành $100$ phần có chiều dài bằng nhau, thì khi dùng nhiệt kế này đo nước ấm ở đúng $50^{{^\circ}}C$ thật, số chỉ trên nhiệt kế sẽ
+*A. nhỏ hơn $50^{{^\circ}}C$
+B. lớn hơn $50^{{^\circ}}C$
+C. đúng bằng $50^{{^\circ}}C$
+D. luôn lớn hơn $100^{{^\circ}}C$.
+Lời giải: Thể tích thủy ngân giãn nở tăng đều theo nhiệt độ, nên ở $50^{{^\circ}}C$ thể tích tăng đúng bằng một nửa độ tăng thể tích từ $0^{{^\circ}}C$ đến $100^{{^\circ}}C$. Do phần ống phía dưới có tiết diện rộng hơn phần phía trên, nửa thể tích đầu chỉ chiếm một đoạn chiều dài ngắn hơn một nửa tổng chiều dài, dẫn tới số chỉ đọc được nhỏ hơn $50^{{^\circ}}C$. **Chọn A**
+
+Câu 2. Hình bên mô tả giản đồ pha $p - t$ của nước tinh khiết, trong đó đường ranh giới giữa pha rắn (băng) và pha lỏng (nước) có độ dốc âm. Hiện tượng thực tế nào sau đây là hệ quả trực tiếp của đặc điểm độ dốc âm này?
+Hình: de/hinh/thaythanh-07-h1.png
+A. Nước đá có khối lượng riêng nhỏ hơn nước lỏng ở $0^{{^\circ}}C$ nên nổi trên mặt nước.
+*B. Khi tăng áp suất lên khối băng ở $0^{{^\circ}}C$, nhiệt độ nóng chảy của băng giảm xuống.
+C. Nước sôi ở nhiệt độ thấp hơn $100^{{^\circ}}C$ khi lên đỉnh núi cao nơi có áp suất khí quyển thấp.
+D. Tại điểm ba của nước, nước chỉ có thể tồn tại ở thể hơi.
+Lời giải: Độ dốc âm của đường cân bằng rắn - lỏng trên giản đồ $p - t$ của nước có nghĩa là khi áp suất $p$ tăng, nhiệt độ nóng chảy $t_{nc}$ của nước đá giảm xuống. Do đó, việc nén áp suất cao lên băng ở $0^{{^\circ}}C$ làm băng chuyển sang vùng pha lỏng (tan chảy). **Chọn B**
+
+Câu 3. Khi so sánh sự bay hơi và sự sôi của cùng một chất lỏng tinh khiết, nhận định nào sau đây là sai?
+A. Sự bay hơi xảy ra ở mọi nhiệt độ trên bề mặt thoáng, còn sự sôi xảy ra ở một nhiệt độ xác định phụ thuộc áp suất trên mặt thoáng.
+B. Trong cả hai quá trình, các phân tử chất lỏng thoát ra ngoài đều phải thắng lực hút của các phân tử lớp bề mặt.
+C. Khi áp suất khí quyển giảm, nhiệt độ sôi của chất lỏng giảm nhưng tốc độ bay hơi ở cùng một nhiệt độ lại tăng.
+*D. Nhiệt hóa hơi riêng của chất lỏng chỉ phụ thuộc bản chất chất lỏng mà hoàn toàn không phụ thuộc vào nhiệt độ hóa hơi.
+Lời giải: Nhiệt hóa hơi riêng $L$ của một chất lỏng phụ thuộc vào bản chất chất lỏng và **nhiệt độ** hóa hơi (khi nhiệt độ tăng, lực liên kết phân tử yếu đi nên $L$ giảm dần và bằng $0$ tại nhiệt độ tới hạn). Các phát biểu A, B, C đều đúng về mặt bản chất vật lí. **Chọn D**
+
+Câu 4. Đồ thị hình bên biểu diễn sự phụ thuộc của khối lượng riêng $\rho$ của nước nguyên chất vào nhiệt độ $t$ từ $0^{{^\circ}}C$ đến $10^{{^\circ}}C$. Vào mùa đông ở vùng ôn đới, mặt hồ đóng băng trước trong khi nước ở đáy hồ vẫn duy trì ở khoảng $4^{{^\circ}}C$ giúp sinh vật thủy sinh tồn tại. Cơ chế vật lí nào giải thích hiện tượng này?
+Hình: de/hinh/thaythanh-07-h2.png
+*A. Nước có khối lượng riêng lớn nhất ở $4^{{^\circ}}C$ nên lớp nước $4^{{^\circ}}C$ chìm xuống đáy; khi nguội dưới $4^{{^\circ}}C$ nước nhẹ hơn lại nổi lên trên và đóng băng trước.
+B. Nước đông đặc ở $0^{{^\circ}}C$ nên lớp nước nào tiếp xúc trực tiếp với đáy hồ sẽ truyền nhiệt xuống đất và đóng băng sau.
+C. Khi nhiệt độ giảm từ $4^{{^\circ}}C$ xuống $0^{{^\circ}}C$, khối lượng riêng của nước tăng lên khiến nước lạnh chìm xuống đáy.
+D. Nước đá có nhiệt dung riêng lớn hơn nước lỏng nên giữ ấm cho phần nước ở đáy hồ.
+Lời giải: Từ đồ thị, nước đạt khối lượng riêng cực đại tại $4^{{^\circ}}C$. Khi không khí lạnh làm nguội mặt hồ xuống $4^{{^\circ}}C$, nước nặng nhất chìm xuống đáy. Khi tiếp tục lạnh dưới $4^{{^\circ}}C$, khối lượng riêng giảm nên lớp nước lạnh nổi lên bề mặt, tiếp tục hạ xuống $0^{{^\circ}}C$ và đóng băng trên mặt hồ, ngăn cản sự đối lưu làm lạnh phần đáy. **Chọn A**
+
+Câu 5. Trong một căn phòng có cửa sổ mở thông với khí quyển bên ngoài. Khi bật máy điều hòa làm nhiệt độ không khí trong phòng giảm xuống, tổng động năng tịnh tiến của toàn bộ phân tử không khí (coi là khí lí tưởng) nằm bên trong căn phòng lúc sau so với ban đầu sẽ
+A. giảm đi vì nhiệt độ không khí trong phòng giảm xuống.
+B. tăng lên.
+*C. không đổi.
+D. giảm tỉ lệ thuận với nhiệt độ của phòng.
+Lời giải: Một câu bẫy kinh điển! Tổng động năng tịnh tiến của khí trong phòng có $n$ mol là $\frac{3}{2}nRT = \frac{3}{2}pV$. Vì phòng thông với bên ngoài nên áp suất $p = p_{0}$ không đổi, thể tích phòng $V$ cố định. Khi $T$ giảm, không khí bên ngoài tràn thêm vào phòng sao cho $nT$ không đổi, nên tích $pV$ không đổi và tổng động năng tịnh tiến phân tử khí trong phòng **không đổi**. **Chọn C**
+
+Câu 6. Xét một bình kín dung tích cố định chứa khí lí tưởng. Nếu ta tăng khối lượng khí trong bình lên gấp đôi (bơm thêm cùng loại khí vào bình) và đồng thời làm lạnh bình sao cho nhiệt độ tuyệt đối giảm đi một nửa, thì đại lượng nào sau đây của khối khí sẽ tăng lên gấp đôi?
+A. Áp suất của khối khí tác dụng lên thành bình.
+B. Động năng tịnh tiến trung bình của mỗi phân tử khí.
+C. Tổng nội năng của toàn bộ khối khí trong bình.
+*D. Mật độ phân tử khí bên trong bình.
+Lời giải: Thể tích bình cố định, khi số phân tử $N$ tăng gấp đôi thì mật độ phân tử $\mu = N/V$ tăng gấp đôi! Trong khi đó, $T$ giảm một nửa nên áp suất $p = \mu kT$ không đổi; tổng nội năng $U = \frac{i}{2}NkT$ cũng không đổi; động năng trung bình mỗi phân tử giảm một nửa. **Chọn D**
+
+Câu 7. Một ống thủy tinh thẳng dài, một đầu kín, một đầu hở, bên trong có một cột thủy ngân ngắn giam một lượng không khí lí tưởng ở đáy ống. Khi đặt ống nằm ngang, rồi từ từ dựng ống thẳng đứng với đầu hở hướng lên trên (nhiệt độ không đổi), cột không khí bị giam trong ống sẽ
+A. dài ra vì áp suất khí quyển không còn ép vào cột thủy ngân nữa.
+*B. ngắn lại
+C. giữ nguyên chiều dài.
+D. dài ra nếu nhiệt độ phòng thấp hơn nhiệt độ đóng băng của thủy ngân.
+Lời giải: Khi đặt nằm ngang, áp suất khí trong ống bằng áp suất khí quyển $p_{0}$. Khi dựng thẳng đứng đầu hở hướng lên, trọng lượng cột thủy ngân tạo thêm áp suất $\rho gh$, nên áp suất khí trong ống tăng lên thành $p = p_{0} + \rho gh > p_{0}$. Do nhiệt độ không đổi, theo định luật Boyle thể tích khí giảm, tức cột khí ngắn lại. **Chọn B**
+
+Câu 8. Khi khảo sát sự phụ thuộc của nhiệt độ sôi vào áp suất hoặc khi sử dụng nồi áp suất trong đun nấu, phát biểu nào sau đây giải thích đúng nguyên lí hoạt động của nồi áp suất?
+*A. Van an toàn giữ áp suất hơi trong nồi cao hơn áp suất khí quyển, làm nhiệt độ sôi của nước tăng lên trên $100^{{^\circ}}C$ giúp thức ăn chín nhanh hơn.
+B. Nồi áp suất ngăn không cho nhiệt lượng thoát ra ngoài nên nước sôi ở dưới $100^{{^\circ}}C$.
+C. Áp suất cao làm giảm nhiệt hóa hơi riêng của nước về bằng không.
+D. Khí trong nồi giãn nở đẳng nhiệt đẩy nước thấm sâu vào thực phẩm.
+Lời giải: Trong nồi áp suất kín, hơi nước tích tụ làm áp suất trên mặt thoáng tăng cao hơn áp suất khí quyển, kéo theo nhiệt độ sôi của nước tăng lên (có thể đạt $120^{{^\circ}}C$), giúp quá trình làm chín thực phẩm diễn ra nhanh hơn. **Chọn A**
+
+Câu 9. Một bình A chứa khí lí tưởng được nối thông với bình B ban đầu là chân không qua một ống nhỏ có khóa K (như hình vẽ). Toàn bộ hệ thống có vỏ cách nhiệt tuyệt đối và thành cứng. Người ta mở nhanh khóa K để khí tràn sang chiếm cả hai bình. Sau khi khí đạt trạng thái cân bằng mới, phát biểu nào sau đây **đúng**?
+Hình: de/hinh/thaythanh-07-h4.png
+A. Khí dãn nở nên đã thực hiện công, làm nội năng và nhiệt độ của khí giảm.
+*B. Áp suất khí giảm, nội năng và nhiệt độ tuyệt đối của khí giữ nguyên không đổi.
+C. Tốc độ căn quân phương của các phân tử khí giảm đi do thể tích tăng lên.
+D. Khối khí nhận nhiệt từ thành bình để giữ nguyên nhiệt độ khi dãn nở.
+Lời giải: Đây là quá trình dãn nở tự do vào chân không (thí nghiệm Joule). Bình vỏ cách nhiệt nên $Q = 0$; khí tràn vào chân không không đẩy vật nào nên công $A = 0$. Theo nguyên lí I: $\Delta U = A + Q = 0$, nên nội năng $U$ và nhiệt độ $T$ của khí lí tưởng không đổi! Thể tích tăng nên áp suất giảm theo định luật Boyle. **Chọn B**
+
+Câu 10. Đặt một đoạn dây dẫn thẳng mang dòng điện không đổi $I$ trong một từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$. Nhận định nào sau đây về lực từ tác dụng lên đoạn dây dẫn là sai?
+A. Lực từ luôn vuông góc với mặt phẳng chứa đoạn dây dẫn và vectơ cảm ứng từ $\overrightarrow{B}$.
+B. Khi đoạn dây dẫn đặt song song với các đường sức từ thì lực từ tác dụng lên nó bằng không.
+C. Nếu đồng thời đổi chiều dòng điện và đổi chiều vectơ cảm ứng từ thì chiều của lực từ không thay đổi.
+*D. Lực từ đạt giá trị cực đại khi vectơ cảm ứng từ nằm trong mặt phẳng chứa dây và hợp với dây một góc $45^{{^\circ}}$.
+Lời giải: Độ lớn lực từ là $F = BIlsin\alpha$, với $\alpha$ là góc hợp bởi vectơ dòng điện và $\overrightarrow{B}$. Lực từ đạt cực đại khi $sin\alpha = 1 \Leftrightarrow \alpha = 90^{{^\circ}}$ (dây vuông góc với $\overrightarrow{B}$), không phải $45^{{^\circ}}$. **Chọn D**
+
+Câu 11. Một khung dây dẫn kín hình vuông chuyển động tịnh tiến đều với vận tốc $\overrightarrow{v}$ đi xuyên qua một vùng từ trường đều giới hạn trong khoảng không gian nhất định có $\overrightarrow{B}$ vuông góc mặt phẳng khung (như hình vẽ). Phát biểu nào sau đây mô tả **đúng** dòng điện cảm ứng và lực từ tác dụng lên khung trong suốt quá trình?
+Hình: de/hinh/thaythanh-07-h5.png
+A. Trong cả ba giai đoạn: đi vào, nằm hoàn toàn trong từ trường và đi ra khỏi từ trường, khung đều có dòng điện cảm ứng.
+B. Khi khung bắt đầu đi vào và khi bắt đầu đi ra khỏi vùng từ trường, dòng điện cảm ứng trong khung có chiều giống nhau.
+*C. Lực từ tổng hợp tác dụng lên khung khi khung đang đi vào và khi đang đi ra đều có chiều ngược chiều vận tốc $\overrightarrow{v}$ để cản trở chuyển động.
+D. Khi khung nằm hoàn toàn bên trong vùng từ trường đều, hai cạnh đối diện chịu hai lực từ cùng chiều nhau.
+Lời giải: Theo định luật Lenz, dòng điện cảm ứng xuất hiện khi từ thông biến thiên (lúc khung đi vào và đi ra) luôn có tác dụng chống lại nguyên nhân sinh ra nó --- tức lực từ tổng hợp luôn ngược chiều $\overrightarrow{v}$ (cản trở chuyển động) ở cả lúc đi vào và đi ra. Chiều dòng điện lúc đi vào (từ thông tăng) ngược với lúc đi ra (từ thông giảm). Khi nằm hoàn toàn trong từ trường đều, từ thông không đổi nên $I_{c} = 0$. **Chọn C**
+
+Câu 12. Một đĩa kim loại đồng chất dao động như con lắc qua khe hở giữa hai cực của một nam châm điện mạnh. Khi đóng khóa K cấp điện cho nam châm, đĩa kim loại nhanh chóng dừng lại. Nếu người ta xẻ các rãnh nhỏ xuyên tâm trên đĩa kim loại (giống hình răng lược) trước khi cho dao động lại, hiện tượng gì sẽ xảy ra?
+A. Đĩa dừng lại nhanh hơn trước
+*B. Đĩa dao động lâu tắt hơn hẳn so với đĩa nguyên khối.
+C. Đĩa sẽ dao động điều hòa vĩnh viễn.
+D. Đĩa bị nam châm hút chặt vào một cực và không thể quay lại vị trí cân bằng.
+Lời giải: Việc xẻ rãnh trên khối kim loại làm tăng điện trở đối với các dòng điện xoáy (dòng Foucault), cắt đứt các vòng dòng điện lớn và giảm mạnh cường độ dòng Foucault, từ đó giảm lực hãm điện từ nên đĩa dao động lâu tắt hơn (đây là nguyên lí ghép lá thép kĩ thuật điện trong lõi máy biến áp). **Chọn B**
+
+Câu 13. Trong hiện tượng cảm ứng điện từ, xét một vòng dây dẫn kín đặt cố định trong một từ trường có độ lớn cảm ứng từ tăng dần đều theo thời gian. Nếu giữ nguyên tốc độ tăng của cảm ứng từ nhưng tăng điện trở của vòng dây lên gấp đôi, phát biểu nào sau đây đúng?
+A. Suất điện động cảm ứng xuất hiện trong vòng dây giảm đi một nửa.
+B. Cường độ dòng điện cảm ứng trong vòng dây không đổi.
+*C. Công suất tỏa nhiệt trên vòng dây giảm đi một nửa.
+D. Từ thông qua vòng dây giảm đi một nửa.
+Lời giải: Suất điện động cảm ứng $|e| = \left| \frac{\Delta\Phi}{\Delta t} \right|$ chỉ phụ thuộc vào tốc độ biến thiên từ thông, không phụ thuộc vào điện trở $R$ của vòng dây nên $e$ không đổi. Công suất tỏa nhiệt $P = \frac{e^{2}}{R}$, khi $R$ tăng gấp đôi thì $P$ giảm đi một nửa. **Chọn C**
+
+Câu 14. Hình bên biểu diễn đồ thị phụ thuộc thời gian của từ thông $\Phi(t)$ qua một khung dây quay đều trong từ trường đều của máy phát điện xoay chiều và suất điện động cảm ứng $e(t)$ tương ứng trong khung. Nhận xét nào sau đây **đúng**?
+Hình: de/hinh/thaythanh-07-h6.png
+A. Suất điện động cảm ứng luôn cùng pha với từ thông qua khung dây.
+B. Tại thời điểm từ thông qua khung đạt giá trị cực đại, độ lớn suất điện động cảm ứng cũng đạt cực đại.
+*C. Suất điện động cảm ứng biến thiên điều hòa trễ pha $\frac{\pi}{2}$ so với từ thông qua khung.
+D. Tại thời điểm mặt phẳng khung song song với đường sức từ, từ thông cực đại và suất điện động bằng không.
+Lời giải: Từ đồ thị và lí thuyết $e = - \Phi'(t)$: nếu $\Phi = \Phi_{0}cos(\omega t)$ thì $e = \omega\Phi_{0}sin(\omega t) = \omega\Phi_{0}cos(\omega t - \frac{\pi}{2})$, tức suất điện động trễ pha $\frac{\pi}{2}$ so với từ thông. Khi từ thông bằng 0 (mặt phẳng khung song song $\overrightarrow{B}$) thì tốc độ biến thiên từ thông cực đại nên $|e|$ cực đại. **Chọn C**
+
+Câu 15. Trong thí nghiệm tán xạ hạt $\alpha$ trên lá vàng mỏng của Rutherford, kết quả thực nghiệm quan trọng nhất nào đã bác bỏ mô hình nguyên tử "bánh pudding mận" của Thomson và dẫn đến mô hình hành tinh nguyên tử?
+A. Phần lớn các hạt $\alpha$ truyền thẳng qua lá vàng mỏng mà hầu như không bị lệch hướng.
+B. Tất cả các hạt $\alpha$ đều bị bật ngược trở lại $180^{{^\circ}}$ ngay khi chạm vào bề mặt lá vàng.
+*C. Có một tỉ lệ rất nhỏ các hạt $\alpha$ bị lệch với góc lớn (lớn hơn $90^{{^\circ}}$), chứng tỏ điện tích dương và hầu hết khối lượng nguyên tử tập trung ở một hạt nhân rất nhỏ.
+D. Các hạt $\alpha$ mất toàn bộ động năng khi va chạm với các electron lớp vỏ của nguyên tử vàng.
+Lời giải: Theo mô hình Thomson (điện tích dương phân bố đều), điện trường yếu không thể làm lệch mạnh hạt $\alpha$ nặng và nhanh. Thực tế có một số ít hạt $\alpha$ bị tán xạ góc lớn ($> 90^{{^\circ}}$), chứng tỏ tồn tại một hạt nhân mang điện tích dương, kích thước rất nhỏ nhưng tập trung gần như toàn bộ khối lượng nguyên tử (**A** cũng là quan sát đúng, nhưng chỉ cho thấy nguyên tử có nhiều khoảng trống).
+**Chọn C**
+
+Câu 16. Khi so sánh khả năng đâm xuyên và khả năng ion hóa không khí của ba loại tia phóng xạ $\alpha$, $\beta$ và $\gamma$, thứ tự sắp xếp nào sau đây đúng?
+*A. Khả năng đâm xuyên tăng dần theo thứ tự: $\alpha < \beta < \gamma$; khả năng ion hóa giảm dần theo thứ tự: $\alpha > \beta > \gamma$.
+B. Tia $\gamma$ có khả năng ion hóa mạnh nhất.
+C. Tia $\alpha$ bị lệch mạnh nhất trong điện trường đều.
+D. Tia $\beta^{+}$ và tia $\beta^{-}$ đều không bị lệch trong từ trường.
+Lời giải: Tia $\alpha$ (hạt nhân $_{2}^{4}{He}$, điện tích $+ 2e$, khối lượng lớn, vận tốc nhỏ) gây ion hóa mạnh nhất nên mất năng lượng nhanh và đâm xuyên kém nhất (bị chặn bởi tờ giấy). Tia $\gamma$ là sóng điện từ không mang điện, ion hóa yếu nhất nhưng đâm xuyên mạnh nhất (cần lớp chì dày). **Chọn A**
+
+Câu 17. Trong kĩ thuật bảo quản nông sản và tiệt trùng dụng cụ y tế bằng chiếu xạ, người ta thường sử dụng chùm tia nào phát ra từ nguồn đồng vị $_{27}^{60}{Co}$?
+A. Dùng tia $\alpha$ vì nó làm thực phẩm trở nên có tính phóng xạ nhẹ để diệt khuẩn lâu dài.
+*B. Dùng tia $\gamma$ có năng lượng cao và khả năng đâm xuyên mạnh để tiêu diệt vi sinh vật
+C. Dùng dòng neutron chậm để biến đổi hạt nhân của vi khuẩn thành đồng vị bền.
+D. Dùng tia $\beta^{+}$ để đốt nóng thực phẩm lên $150^{{^\circ}}C$.
+Lời giải: Chiếu xạ thực phẩm và dụng cụ y tế sử dụng tia $\gamma$ (từ $_{}^{60}{Co}$) vì khả năng đâm xuyên sâu, diệt sạch vi khuẩn/nấm mốc mà không làm tăng nhiệt độ và không gây kích hoạt hạt nhân (thực phẩm không bị nhiễm chất phóng xạ). **Chọn B**
+
+Câu 18. Đồ thị hình bên biểu diễn sự phụ thuộc của $lnH$ ($H$ là độ phóng xạ) theo thời gian $t$ của hai mẫu chất phóng xạ riêng biệt (1) và (2). Dựa vào đồ thị, nhận xét nào sau đây **đúng**?
+Hình: de/hinh/thaythanh-07-h7.png
+A. Chất phóng xạ của mẫu (1) có hằng số phóng xạ lớn hơn mẫu (2).
+*B. Chất phóng xạ của mẫu (2) có chu kì bán rã ngắn hơn chất phóng xạ của mẫu (1).
+C. Tại thời điểm ban đầu $t = 0$, độ phóng xạ của mẫu (2) lớn hơn mẫu (1).
+D. Hai đường thẳng kéo dài cắt nhau chứng tỏ tại thời điểm đó hai mẫu biến đổi thành cùng một nguyên tố.
+Lời giải: Từ $H = H_{0}e^{- \lambda t} \Rightarrow lnH = lnH_{0} - \lambda t$. Trên đồ thị $lnH - t$, đường thẳng có độ dốc âm $- \lambda$. Đường của mẫu (2) dốc xuống mạnh hơn mẫu (1) nên $\lambda_{2} > \lambda_{1} \Rightarrow T_{2} = \frac{ln2}{\lambda_{2}} < T_{1}$. Giao điểm của hai đường chỉ có nghĩa tại thời điểm đó độ phóng xạ hai mẫu bằng nhau. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh thực hiện thí nghiệm đo nhiệt dung riêng $c$ của một chất lỏng bằng bình nhiệt lượng kế (như hình vẽ) gồm: dây điện trở đốt nóng, oát kế, nhiệt kế và đồng hồ bấm giây. Nhóm học sinh đưa ra giả thuyết: "Toàn bộ nhiệt lượng tỏa ra từ dây điện trở chỉ dùng để làm nóng khối chất lỏng trong bình, nên đồ thị biểu diễn nhiệt độ $t$ của chất lỏng theo thời gian đun $t_{đun}$ là một đường thẳng có độ dốc tỉ lệ nghịch với tích khối lượng và nhiệt dung riêng của chất lỏng".
+Hình: de/hinh/thaythanh-07-h8.png
+a) Nếu không tính phần nhiệt lượng do vỏ bình nhiệt lượng kế và que khuấy hấp thụ, giá trị nhiệt dung riêng $c$ tính được của chất lỏng sẽ lớn hơn giá trị thực tế. (Đ)
+b) Việc khuấy đều nhẹ nhàng chất lỏng trong suốt quá trình đun giúp nhiệt độ phân bố đồng đều trong bình, giảm sai số khi đọc nhiệt kế. (Đ)
+c) Nếu đun chất lỏng đến gần nhiệt độ sôi khiến một phần chất lỏng bay hơi mạnh ra ngoài, đường biểu diễn nhiệt độ theo thời gian sẽ bị cong xuống (tăng chậm dần). (Đ)
+d) Dùng chất lỏng có nhiệt dung riêng càng lớn thì với cùng công suất đun và cùng khối lượng, độ dốc của đường biểu diễn nhiệt độ theo thời gian càng lớn. (S)
+Lời giải: a) Đúng: Phương trình đúng là $P\Delta t = (mc_{thực} + C_{bình})\Delta T$. Nếu bỏ qua $C_{bình}$ và gán $P\Delta t = mc_{đo}\Delta T$, thì $c_{đo} = c_{thực} + \frac{C_{bình}}{m} > c_{thực}$.
+b) Đúng: Chất lỏng dẫn nhiệt kém; khuấy đều giúp truyền nhiệt đối lưu nhanh, tránh hiện tượng nước quanh dây đun quá nóng trong khi ở đầu nhiệt kế còn nguội.
+c) Đúng: Khi nhiệt độ tăng cao, sự bay hơi và tỏa nhiệt ra môi trường tăng mạnh (tiêu tốn nhiệt lượng), làm tốc độ tăng nhiệt độ giảm đi, đường đồ thị cong xuống dưới.
+d) Sai: Độ dốc $\frac{\Delta T}{\Delta t_{đun}} = \frac{P}{mc}$, tỉ lệ **nghịch** với nhiệt dung riêng $c$. Chất có $c$ càng lớn thì nhiệt độ tăng càng chậm (độ dốc càng nhỏ).
+
+Câu 2. Một học sinh lắp đặt thí nghiệm kiểm chứng định luật Charles ở áp suất khí quyển không đổi bằng cách nối một bình cầu chứa không khí khô với một ống thủy tinh chia độ đặt nằm ngang, bên trong ống có một giọt thủy ngân nhỏ ngăn cách khí trong bình với khí quyển bên ngoài (như hình vẽ). Bình khí được ngâm trong bể nước có nhiệt độ $T$ thay đổi chậm. Học sinh đặt giả thuyết: "Khi tăng nhiệt độ tuyệt đối $T$ của bình khí, giọt thủy ngân sẽ dịch chuyển sang phải".
+Hình: de/hinh/thaythanh-07-h9.png
+a) Khi nhiệt độ tăng chậm, ống thủy tinh hở đầu thông với khí quyển nên áp suất khí trong bình luôn cân bằng với áp suất khí quyển không đổi (Đ)
+b) Giả thuyết của học sinh là sai. (S)
+c) Nếu dùng nhiệt độ Celsius $t(^{{^\circ}}C)$ để vẽ đồ thị thể tích $V$ theo $t$, đường thẳng thu được vẫn đi qua gốc tọa độ $(0;0)$ (S)
+d) Nếu ống thủy tinh thẳng đứng với đầu hở hướng lên trên thay vì nằm ngang (giọt thủy ngân luôn nằm trong ống thủy tinh), quá trình trên không còn là đẳng áp. (S)
+Lời giải: a) Đúng: Vì giọt thủy ngân có thể trượt tự do không ma sát, nên khi nhiệt độ tăng chậm, áp suất khí trong bình luôn bằng áp suất khí quyển $p_{0}$ (quá trình đẳng áp).
+b) Sai: Theo định luật Charles ($p = const$), khi $T$ tăng thì $V$ tăng tỉ lệ thuận với $T$, đẩy giọt thủy ngân dịch sang phải nên giả thuyết của học sinh là đúng.
+c) Sai: Đồ thị $V - t$ trong thang Celsius là đường thẳng có phần kéo dài cắt trục hoành tại $t = - 273,15^{{^\circ}}C$, không đi qua gốc tọa độ $(0;0)$.
+d) Sai: Nếu dựng ống thẳng đứng đầu hở hướng lên trên, áp suất khí trong bình vẫn không đổi và bằng $p_{0} + p_{Hg}$, vẫn là quá trình đẳng áp!
+
+Câu 3. Trong hệ thống truyền tải và sử dụng điện năng xoay chiều cũng như công nghệ truyền thông không dây bằng sóng điện từ, xét các nhận định định tính sau đây:
+a) Để giảm công suất hao phí do tỏa nhiệt trên đường dây truyền tải điện đi xa, biện pháp hiệu quả nhất là tăng điện áp hiệu dụng ở nơi phát điện bằng máy biến áp. (Đ)
+b) Dòng điện xoay chiều không thể dùng để mạ điện hoặc nạp trực tiếp cho ắc-quy nếu không qua bộ chỉnh lưu thành dòng điện một chiều. (Đ)
+c) Sóng điện từ có tần số càng cao (như sóng cực ngắn) thì càng dễ bị tầng điện li phản xạ tốt để truyền đi vòng quanh Trái Đất. (S)
+d) Trong máy phát điện xoay chiều một pha, nếu tăng tốc độ quay của rô-to thì giá trị cực đại của suất điện động xoay chiều tăng lên. (Đ)
+Lời giải: a) Đúng: Công suất hao phí $\Delta P = \frac{P^{2}R_{d}}{U^{2}\cos^{2}\varphi}$, tăng điện áp $U$ lên $n$ lần làm giảm hao phí $n^{2}$ lần.
+b) Đúng: Quá trình điện phân mạ điện và nạp ắc-quy đòi hỏi dòng điện có chiều không đổi (một chiều) để các ion dịch chuyển về đúng điện cực.
+c) Sai: Sóng ngắn bị tầng điện li phản xạ tốt, còn sóng cực ngắn (tần số rất cao) xuyên qua tầng điện li nên được dùng trong thông tin vệ tinh hoặc truyền thẳng trong tầm nhìn.
+d) Đúng: Vì $E_{0} = \omega NBS = 2\pi fNBS$, khi tốc độ quay tăng thì tần số $f$ tăng ⇒ suất điện động cực đại tăng tỉ lệ thuận.
+
+Câu 4. Một nhóm học sinh dùng ống đếm phóng xạ để đo số xung đếm được (tỉ lệ với độ phóng xạ $H$) của một mẫu đồng vị phóng xạ đơn chất theo thời gian $t$, sau đó vẽ đồ thị $ln(số\ đếm/phút)$ theo $t$. Nhóm học sinh đặt giả thuyết: "Do mẫu phóng xạ tuân theo định luật phóng xạ hàm mũ $H = H_{0}e^{- \lambda t}$, nên đồ thị $ln(số\ đếm/phút)$ theo $t$ thu được trực tiếp từ máy đo phải luôn là một đường thẳng dốc xuống". Kết quả thực nghiệm cho thấy ở thời gian dài, đường cong đo trực tiếp bị uốn ngang nằm phía trên đường thẳng kì vọng.
+Hình: de/hinh/thaythanh-07-h10.png
+a) Nguyên nhân khiến đường cong đo trực tiếp bị uốn ngang ở thời gian dài là do sự tồn tại của phông phóng xạ môi trường. (Đ)
+b) Nếu nhóm học sinh đo số đếm phông nền (khi bỏ mẫu ra xa) rồi lấy số liệu đo trực tiếp trừ đi số đếm phông nền trước khi lấy logarit, đồ thị thu được sẽ trở thành đường thẳng. (Đ)
+c) Độ dốc của đường thẳng nét đứt cho phép xác định hằng số phóng xạ $\lambda$. (Đ)
+d) Nếu mẫu chất ban đầu chứa lẫn hai đồng vị phóng xạ có chu kì bán rã rất khác nhau thì sau khi đã trừ phông nền, đồ thị $lnH$ theo $t$ vẫn là một đường thẳng duy nhất. (S)
+Lời giải: a) Đúng: Số đếm đo được là $H_{đo} = H_{0}e^{- \lambda t} + H_{phông}$. Khi $t$ lớn, $H_{0}e^{- \lambda t} \rightarrow 0$ thì $H_{đo} \rightarrow H_{phông} > 0$, làm đường $\ln H_{đo}$ tiệm cận đường nằm ngang.
+b) Đúng: Sau khi trừ phông nền: $ln(H_{đo} - H_{phông}) = lnH_{0} - \lambda t$, là hàm bậc nhất theo $t$ (đường thẳng).
+c) Đúng: Hệ số góc của đường thẳng là $- \lambda$, từ đó xác định được $\lambda$
+d) Sai: Tổng của hai hàm mũ $H_{1}e^{- \lambda_{1}t} + H_{2}e^{- \lambda_{2}t}$ khi lấy logarit sẽ cho đường cong (giai đoạn đầu dốc theo chất phân rã nhanh, giai đoạn sau dốc theo chất phân rã chậm), không phải một đường thẳng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Áp suất chung của khí trong hai bình khi cân bằng bằng bao nhiêu $atm$?
+Đáp án: 2,2
+Lời giải: Áp dụng định luật bảo toàn số mol khí: $n_{A} + n_{B} = n'_{A} + n'_{B} \Leftrightarrow \frac{p_{A}V_{A}}{T_{A}} + \frac{p_{B}V_{B}}{T_{B}} = p\left( \frac{V_{A}}{T_{A}} + \frac{V_{B}}{T_{B}} \right)$. Thay số: $\frac{4.4}{300} + \frac{1.8}{400} = p\left( \frac{4}{300} + \frac{8}{400} \right) \Rightarrow p = \frac{22}{10} = 2,2\ atm$.
+Đáp án: 2,2
+
+Câu 2. Khối lượng khí $N_{2}$ đã chuyển từ bình A sang bình B bằng bao nhiêu phần trăm khối lượng khí ban đầu trong bình A?
+Đáp án: 45
+Lời giải: Vì thể tích $V_{A}$ và nhiệt độ $T_{A}$ của bình A không đổi, số mol (và khối lượng) khí trong bình A tỉ lệ thuận với áp suất của nó. Phần trăm khối lượng khí đã chuyển từ bình A sang bình B là: $\frac{\Delta m_{A}}{m_{A}} = \frac{p_{A} - p}{p_{A}} = \frac{4,0 - 2,2}{4,0} = 0,45 = 45\%$.
+Đáp án: 45
+Nội dung câu 3 và 4: Một nhà máy điện hạt nhân sử dụng lò phản ứng phân hạch nhiên liệu $_{92}^{235}U$ với công suất phát điện ổn định là $P_{điện} = 1000\ MW$, hiệu suất chuyển hóa từ nhiệt năng phân hạch thành điện năng là $\eta = 32\%$. Biết trung bình mỗi hạt nhân $_{92}^{235}U$ khi phân hạch tỏa ra năng lượng $\Delta E = 200\ MeV$. Lấy khối lượng mol của $_{92}^{235}U$ là $M = 235\ g/mol$.
+
+Câu 3. Số hạt nhân $_{92}^{235}U$ bị phân hạch trong mỗi giây tại vùng tâm lò phản ứng là $x.10^{19}$ hạt. Tìm giá trị của $x$ (làm tròn kết quả đến hàng phần mười)?
+Đáp án: 9,8
+Lời giải: Công suất nhiệt của lò phản ứng: $P_{nhiệt} = \frac{P_{điện}}{\eta} = \frac{10^{9}}{0,32} = 3,125.10^{9}\ W$.
+Số hạt nhân phân hạch trong mỗi giây: $N_{s} = \frac{P_{nhiệt}}{\Delta E} = \frac{3,125.10^{9}}{200.1,6.10^{- 13}} \approx 9,8.10^{19}\ hạt/s$
+Đáp án: 9,8
+
+Câu 4. Nếu nhà máy vận hành liên tục ở công suất trên trong 365 ngày, khối lượng nhiên liệu $_{92}^{235}U$ nguyên chất đã tiêu thụ bằng bao nhiêu tấn (làm tròn kết quả đến hàng phần mười)?
+Đáp án: 1,2
+Lời giải: Tổng số hạt nhân $_{92}^{235}U$ tiêu thụ trong $1\ năm$: $N = N_{s}.(365.86400) \approx 3,0797.10^{27}\ hạt$.
+Khối lượng $_{92}^{235}U$ tương ứng: $m = \frac{N}{N_{A}}.M = \frac{3,0797.10^{27}}{6,02.10^{23}}.0,235 \approx {1,2.10}^{3}\ kg \approx 1,2$ tấn.
+Đáp án: 1,2
+Nội dung câu 5 và 6: Điện năng từ một trạm phát điện xoay chiều được truyền đến nơi tiêu thụ bằng đường dây tải điện một pha có điện trở tổng cộng $R_{d} = 55\Omega$. Tại trạm phát đặt một máy biến áp lí tưởng tăng áp có tỉ số vòng dây cuộn thứ cấp và sơ cấp là $k_{1} = 10$. Điện áp hiệu dụng đặt vào cuộn sơ cấp của máy tăng áp luôn không đổi là $U_{1} = 2,2\ kV$. Tại nơi tiêu thụ đặt một máy biến áp lí tưởng hạ áp có tỉ số vòng dây không đổi. Ban đầu, công suất nơi tiêu thụ nhận được là $P_{tt} = 418\ kW$ và điện áp hiệu dụng ở đầu ra cuộn thứ cấp máy hạ áp là $U_{tt} = 220\ V$ (biết hiệu suất truyền tải luôn lớn hơn $50\%$, u và i luôn cùng pha).
+
+Câu 5. Hiệu suất truyền tải điện năng ban đầu bằng bao nhiêu phần trăm?
+Đáp án: 95
+Lời giải: Điện áp hiệu dụng đầu đường dây tải điện là $U = k_{1}U_{1} = 10.2,2 = 22\ kV = 22000\ V$.
+Công suất nơi tiêu thụ: $P_{tt} = UI_{1} - I_{1}^{2}R_{d} \Rightarrow {418.10}^{3} = 22000I_{1} - 55I_{1}^{2}$
+Giải ra $I_{1} = 20\ A$ hoặc $I_{1} = 380A$.$\ $Vì hiệu suất $H > 50\%$ nên chọn $I_{1} = 20A$.$\ $
+Hiệu suất $H = \frac{Ptt}{P_{1}} = \frac{P_{tt}}{UI_{1}} = \frac{{418.10}^{3}}{22000.20} = 0,95 = 95\%$.
+Đáp án: 95
+
+Câu 6. Giữ nguyên $U_{1}$ và hai máy biến áp. Khi công suất tiêu thụ ở nơi tiêu thụ tăng lên gấp đôi (lên mức $2P_{tt} = 836\ kW$, hiệu suất truyền tải vẫn lớn hơn $50\%$), điện áp hiệu dụng ở đầu ra cuộn thứ cấp của máy hạ áp bằng bao nhiêu $V$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 207
+Lời giải: Ban đầu, độ giảm thế trên dây $\Delta U_{1} = I_{1}R_{d} = 20.55 = 1100\ V$, nên điện áp sơ cấp máy hạ áp là $U'_{1,hạ} = 22000 - 1100 = 20900\ V$, suy ra tỉ số máy hạ áp $k_{2} = \frac{20900}{220} = 95$.
+Tương tự trên khi công suất tiêu thụ là $836\ kW$: ${836.10}^{3} = 22000I_{2} - 55I_{2}^{2}$
+Do $H > 50\%$, chọn $I_{2} \approx 42,52A$.$\mathbf{\ }$
+Điện áp sơ cấp máy hạ áp lúc sau: $U''_{1,hạ} = 22000 - 55.42,52 \approx 19661\ V$.
+Điện áp đầu ra máy hạ áp: $U'_{tt} = \frac{19661}{95} \approx 207\ V$.
+Đáp án: 207

@@ -1,0 +1,251 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - SỞ HUẾ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Người ta khảo sát sự phụ thuộc của khối lượng của vật bằng kim loại theo nhiệt lượng cung cấp thì thu được đồ thị như vẽ bên. Bỏ qua sự trao đổi nhiệt với môi trường xung quanh. Nhiệt nóng chảy riêng của kim loại có giá trị là
+Hình: de/hinh/thithu-so-hue-h1.png
+A. $131,4\text{ kJ/kg}$
+B. $25,0\text{ kJ/kg}$
+*C. $180,0\text{ kJ/kg}$
+D. $20,0\text{ kJ/kg}$
+Lời giải: Nhiệt lượng cung cấp làm nóng chảy một phần khối kim loại.
+Khối lượng kim loại bị nóng chảy là $\Delta m = 1,85 - 0,50 = 1,35$ kg.
+Nhiệt nóng chảy riêng của kim loại: $\lambda = \frac{Q}{\Delta m} = \frac{243}{1,35} = 180$ kJ/kg. **Chọn C**
+
+Câu 2. Một khối kim loại có khối lượng $2\text{ kg}$, nhận vào một nhiệt lượng $7\text{600 J}$ thì nhiệt độ của nó đã tăng thêm $10\text{ K}$. Nhiệt dung riêng của kim loại đó là
+A. $760\text{ J}/(\text{kgK})$
+*B. $380\text{ J}/(\text{kgK})$
+C. $7\text{600 J}/(\text{kgK})$
+D. $3\text{800 J}/(\text{kgK})$
+Lời giải: Nhiệt dung riêng của kim loại: $c = \frac{Q}{m\Delta T} = \frac{7600}{2.10} = 380$ J/(kg.K). **Chọn B**
+
+Câu 3. Cho 4 giản đồ mô tả chu trình biến đổi trạng thái của cùng một khối khí lí tưởng như trên hình vẽ. Biết rằng các quá trình bên trong chu trình đều là đẳng trình.
+Hai giản đồ nào mô tả cùng một chu trình?
+Hình: de/hinh/thithu-so-hue-h2.png
+A. Giản đồ 1 và giản đồ 2
+B. Giản đồ 3 và giản đồ 4
+*C. Giản đồ 1 và giản đồ 3
+D. Giản đồ 4 và giản đồ 2
+Lời giải: Phân tích các chu trình:
+**Giản đồ 3 (**$V - T$**):** Quá trình $(1) \rightarrow (2)$ và $(3) \rightarrow (4)$ là đẳng nhiệt (đường thẳng đứng, $T$ không đổi); quá trình $(2) \rightarrow (3)$ và $(4) \rightarrow (1)$ là đẳng tích (đường nằm ngang, $V$ không đổi).
+**Giản đồ 1 (**$p - V$**):** Gồm 2 quá trình (đường cong $(1) \rightarrow (2)$ và $(3) \rightarrow (4)$) và 2 quá trình đẳng tích (đường thẳng đứng $(2) \rightarrow (3)$ và $(4) \rightarrow (1)$) phù hợp với giản đồ 3. **Chọn C**
+
+Câu 4. Khi xe chạy qua các đoạn đường có gờ giảm tốc như hình bên thì xe sẽ
+Hình: de/hinh/thithu-so-hue-h3.png
+A. dao động tắt dần
+B. cộng hưởng
+*C. dao động cưỡng bức
+D. dao động tự do
+Lời giải: Khi xe đi qua gờ giảm tốc, các gờ này tạo ra ngoại lực tuần hoàn tác dụng lên hệ thống giảm xóc của xe, làm xe dao động cưỡng bức. **Chọn C**
+
+Câu 5. Cho mạch điện như Hình a ở bên, vôn kế và ampe kế lí tưởng, $R_{0} = 6\ \Omega$. Đóng khóa K, điều chỉnh con chạy biến trở R. Từ kết quả đo, vẽ được đồ thị biểu diễn sự phụ thuộc số chỉ $U_{V}$ của vôn kế và số chỉ $I$ của ampe kế như Hình b ở bên. Giá trị điện trở $R_{1}$ và hiệu điện thế $U$ của nguồn là
+Hình: de/hinh/thithu-so-hue-h4.png
+A. $44\ \Omega$ và $10\text{ V}$
+B. $5\ \Omega$ và $10\text{ V}$
+C. $12\ \Omega$ và $2\text{ V}$
+*D. $2\ \Omega$ và $12\text{ V}$
+Lời giải: $U = I\left( R_{0} + R_{1} \right) + U_{V} \Rightarrow U = 1.\left( 6 + R_{1} \right) + 4 = 0,25.\left( 6 + R_{1} \right) + 10 \Rightarrow \left{ \begin{aligned}
+& R_{1} = 2\Omega
+& U = 12V
+\end{aligned} \right.\ $. **Chọn D**
+
+Câu 6. Một lượng không khí có thể tích $300\text{ cm}^{3}$ bị giam trong một xi lanh có pít-tông kín như hình vẽ bên, diện tích tiết diện ngang của pít-tông là $30\text{ cm}^{2}$, áp suất khí trong xi lanh bằng áp suất ngoài là $100\text{ kPa}$. Bỏ qua mọi ma sát, coi quá trình trên là đẳng nhiệt. Để dịch chuyển pít-tông sang trái $4\text{ cm}$ phải cần tác dụng một lực bằng
+Hình: de/hinh/thithu-so-hue-h5.png
+A. $514\text{ N}$
+B. $450\text{ N}$
+C. $300\text{ N}$
+*D. $200\text{ N}$
+Lời giải: Thể tích mới $V_{2} = V_{1} - Sx = 300 - 30.4 = 180$ cm$^{3}$.
+Vì quá trình đẳng nhiệt: $p_{1}V_{1} = p_{2}V_{2} \Rightarrow 100.300 = p_{2}.180 \Rightarrow p_{2} = \frac{500}{3}$ kPa.
+Lực cần tác dụng để giữ pít-tông cân bằng bằng độ chênh lệch lực đẩy của áp suất trong và ngoài: $F = \left( p_{2} - p_{0} \right)S = \left( \frac{500}{3} - 100 \right).10^{3}.30.10^{- 4} = 200$ N. **Chọn D**
+
+Câu 7. Đặt một điện tích âm, khối lượng nhỏ vào một điện trường đều rồi thả nhẹ. Bỏ qua tác dụng của trọng lực. Điện tích sẽ chuyển động
+Hình: de/hinh/thithu-so-hue-h6.png
+A. vuông góc với đường sức điện trường
+B. theo một quỹ đạo bất kỳ
+C. dọc theo chiều của đường sức điện trường
+*D. ngược chiều đường sức điện trường
+Lời giải: Điện tích âm chịu tác dụng của lực điện trường $\overrightarrow{F} = q\overrightarrow{E}$, do $q < 0$ nên lực $\overrightarrow{F}$ ngược chiều với $\overrightarrow{E}$. Do thả nhẹ không vận tốc đầu, điện tích sẽ chuyển động thẳng dọc theo chiều ngược của đường sức điện trường. **Chọn D**
+
+Câu 8. Một học sinh sử dụng áp kế như hình vẽ để đo áp suất của khí. Độ chia nhỏ nhất của áp kế này là
+Hình: de/hinh/thithu-so-hue-h7.png
+A. $100\text{ mbar}$
+B. $20\text{ mbar}$
+*C. $10\text{ mbar}$
+D. $1\text{ mbar}$
+Lời giải: Trên mặt đồng hồ, từ khoảng 0 đến 100 mbar được chia thành 10 vạch nhỏ. Vậy độ chia nhỏ nhất là $\frac{100}{10} = 10$ mbar. **Chọn C**
+
+Câu 9. Nam và Tuấn chơi trò "điện thoại dây" bằng hai ống nghe nối với nhau bởi một sợi chỉ bông dài $268\text{ m}$. Khi Tuấn nói một từ, Nam nghe được âm thanh đó hai lần: lần thứ nhất do âm truyền qua sợi chỉ và một lúc sau nghe lại lần thứ hai do âm truyền qua không khí. Biết rằng tốc độ truyền âm trong không khí là $340\text{ m/s}$ và tốc độ truyền âm trong sợi chỉ là $2680\text{ m/s}$. Khoảng thời gian giữa hai lần Nam nghe được âm thanh có giá trị gần nhất với giá trị nào sau đây?
+A. $1,50\text{ s}$
+B. $0,79\text{ s}$
+C. $1,11\text{ s}$
+*D. $0,69\text{ s}$
+Lời giải: Thời gian âm truyền qua không khí: $t_{1} = \frac{s}{v_{1}} = \frac{268}{340}$ s.
+Thời gian âm truyền qua sợi chỉ: $t_{2} = \frac{s}{v_{2}} = \frac{268}{2680}$ s.
+Khoảng thời gian giữa hai lần nghe: $\Delta t = t_{1} - t_{2} = \frac{268}{340} - \frac{268}{2680} \approx 0,69$ s. **Chọn D**
+
+Câu 10. Tổng động năng tịnh tiến của các phân tử khí nitrogen ($\text{N}_{2}$) chứa trong một khí cầu bằng $5,7.10^{3}\text{ J}$ và căn bậc hai trung bình của các bình phương tốc độ phân tử khí đó là $2.10^{3}\text{ m/s}$. Khối lượng khí nitrogen trong khí cầu là
+*A. $2,85\text{ g}$
+B. $1,75\text{ g}$
+C. $4,28\text{ g}$
+D. $3,92\text{ g}$
+Lời giải: $W_{đ} = \frac{1}{2}m\overline{v^{2}}$ ⇒ $m = \frac{2W_{đ}}{\overline{v^{2}}} = \frac{2.5,7.10^{3}}{\left( 2.10^{3} \right)^{2}} = \frac{11400}{4.10^{6}} = 2,85.10^{- 3}$ kg = 2,85 g. **Chọn A**
+
+Câu 11. Một ấm đun nước siêu tốc được trưng bày ở một cửa hàng có công suất $1600\text{ W}$. Theo thông tin của nhà sản xuất thì ấm này có thể đun sôi $1\text{ lít nước}$ (ở nhiệt độ ban đầu $25^{\circ}\text{C}$ và áp suất ở điều kiện tiêu chuẩn) trong khoảng thời gian $4\text{ phút}$. Cho biết khối lượng riêng và nhiệt dung riêng của nước tương ứng là $1000\text{ kg/m}^{3}$ và $4200\text{ J/(kg} \cdot \text{K)}$. Hiệu suất của ấm này có giá trị gần nhất là
+A. $27,3\text{ \%}$
+B. $75,0\text{ \%}$
+C. $19,5\text{ \%}$
+*D. $82,0\text{ \%}$
+Lời giải: Khối lượng 1 lít nước là $m = VD = 10^{- 3}.1000 = 1$ kg.
+Nhiệt lượng nước thu vào để sôi: $Q = mc\Delta T = 1.4200.(100 - 25) = 315000$ J.
+Điện năng tiêu thụ của ấm: $A = Pt = 1600.(4 \times 60) = 384000$ J.
+Hiệu suất của ấm: $H = \frac{Q}{A} = \frac{315000}{384000} \approx 0,820 = 82,0\%$. **Chọn D**
+
+Câu 12. Một mol khí hydrogen (xem là khí lí tưởng) thực hiện quá trình biến đổi từ trạng thái (1) sang trạng thái (2), được biểu diễn trên đồ thị như hình vẽ. Quá trình biến đổi từ trạng thái (1) sang trạng thái (2) là quá trình
+Hình: de/hinh/thithu-so-hue-h8.png
+A. giãn nở đẳng áp.
+B. nén đẳng nhiệt.
+C. giãn nở đẳng nhiệt.
+*D. nén đẳng áp.
+Lời giải: Đồ thị biểu diễn thể tích $V$ theo nhiệt độ tuyệt đối $T$. Đường $(1) \rightarrow (2)$ là đường thẳng đi qua gốc tọa độ O, do đó $V$ tỉ lệ thuận với $T$. Đây là đặc điểm của quá trình đẳng áp. Thể tích V giảm chứng tỏ đây là quá trình nén đẳng áp. **Chọn D**
+
+Câu 13. Yên Tử là nơi tu hành của Vua Trần Nhân Tông. Chùa Đồng xưa khi Phật Hoàng Trần Nhân Tông tới Yên Tử và sau khi Ngài viên tịch đều chưa có. Sau này, qua nhiều năm, từ lúc quy mô nhỏ như một khán thờ, đến nay, chùa Đồng đã trở thành một địa điểm tâm linh nổi tiếng được nhiều người biết đến. Chùa Đồng còn có tên Thiên Trúc Tự (chùa Cõi Phật) là ngôi chùa tọa lạc ở đỉnh cao nhất dãy Yên Tử có độ cao $1068\text{~m}$ so với mực nước biển, chân núi Yên Tử cao $50\text{~m}$ so với mực nước biển. Đây là ngôi chùa trên đỉnh núi bằng đồng lớn nhất châu Á. Lấy $g = 9,8\text{~m/s}^{2}$. Một người có khối lượng $60\text{~kg}$, khi lên từ chân núi đến đỉnh chùa Đồng thì độ biến thiên thế năng có giá trị là
+A. $627\, 984\text{~J}$
+B. $638\, 568\text{~J}$
+C. $747\, 600\text{~J}$
+*D. $598\, 584\text{~J}$
+Lời giải: Độ biến thiên thế năng trọng trường:
+$\Delta W_{t} = mg\left( h_{2} - h_{1} \right) = 60.9,8.(1068 - 50) = 598584$ J. **Chọn D**
+
+Câu 14. Trong mô hình Bohr của nguyên tử hydrogen, electron chuyển động tròn đều quanh hạt nhân với chu kì là $1,5.10^{- 16}\text{~s}$. Biết điện tích electron $q_{e} = - 1,6.10^{- 19}\text{C. }$Cường độ dòng điện tương ứng với chuyển động này có độ lớn gần nhất với giá trị nào sau đây?
+A. $10,7\text{~mA}$
+B. $1,07\text{~A}$
+*C. $1,07\text{~mA}$
+D. $107\text{~mA}$
+Lời giải: Chuyển động quay của electron tạo ra dòng điện có cường độ:
+$I = \frac{|q_{e}|}{T} = \frac{1,6.10^{- 19}}{1,5.10^{- 16}} \approx 1,067 \times 10^{- 3}$ A $\approx 1,07$ mA. **Chọn C**
+
+Câu 15. Người ta thường đặt băng phiến (long não) trong tủ quần áo để xua đuổi côn trùng. Sau một thời gian, viên băng phiến nhỏ dần rồi biến mất, mặc dù không thấy có chất lỏng xuất hiện. Hiện tượng này xảy ra là do băng phiến
+A. ngưng tụ thành chất khí trong không khí.
+B. hóa hơi ở nhiệt độ phòng.
+*C. thăng hoa trực tiếp từ thể rắn sang thể khí.
+D. nóng chảy rồi bay hơi.
+Lời giải: Băng phiến chuyển trực tiếp từ thể rắn sang thể khí (không qua thể lỏng), hiện tượng này gọi là sự thăng hoa. **Chọn C**
+
+Câu 16. Một chiếc lò vi sóng có thể nấu chín thức ăn nhanh hơn lò nướng thông thường vì nó làm nóng cả bên trong và bên ngoài thực phẩm cùng một lúc. Sóng mà lò này sử dụng là
+A. tia tử ngoại.
+*B. sóng vô tuyến cực ngắn.
+C. sóng siêu âm.
+D. tia hồng ngoại.
+Lời giải: Lò vi sóng (microwave oven) sử dụng vi sóng, thuộc dải sóng vô tuyến cực ngắn (bước sóng cỡ cm). **Chọn B**
+
+Câu 17. Một mol khí lí tưởng biến đổi trạng thái theo chu trình khép kín trong hệ tọa độ áp suất - thể tích $(p,V)$ như hình vẽ bên. Biết các điểm (1) và (3) nằm trên đường thẳng đi qua gốc tọa độ; nhiệt độ ở trạng thái (1) là $27^{\circ}\text{C}$. Nhiệt độ của khối khí ở trạng thái (3) là
+Hình: de/hinh/thithu-so-hue-h10.png
+*A. $1200\text{~K}$
+B. $900\text{~K}$
+C. $300\text{~K}$
+D. $600\text{~K}$
+Lời giải: Hai điểm (1) và (3) nằm trên cùng một đường thẳng đi qua gốc tọa độ O trong hệ $p - V$, tức là $p$ tỉ lệ thuận với $V$.
+Từ hình vẽ, tung độ của trạng thái (3) là $2p_{1}$, suy ra $p_{3} = 2p_{1}$ và kéo theo $V_{3} = 2V_{1}$.
+Áp dụng phương trình trạng thái $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{3}V_{3}}{T_{3}} \Rightarrow T_{3} = T_{1}.\frac{p_{3}}{p_{1}}.\frac{V_{3}}{V_{1}} = 300.2.2 = 1200$ K. **Chọn A**
+
+Câu 18. Một vật dao động điều hòa trên trục Ox có đồ thị như hình vẽ. Chu kì dao động của vật là
+Hình: de/hinh/thithu-so-hue-h11.png
+*A. $628\text{ ms}$
+B. $732\text{ ms}$
+C. $104\text{ ms}$
+D. $314\text{ ms}$
+Lời giải: Đồ thị cắt trục hoành ($x = 0$) tại $t_{1} = 52$ ms (đi xuống) và một thời điểm ở nửa chu kì sau là $t_{2} = 366$ ms (đi lên).
+Khoảng thời gian nửa chu kì là: $\frac{T}{2} = 366 - 52 = 314$ ms $\Rightarrow T = 628$ ms. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hình vẽ bên là đồ thị li độ theo thời gian của một vật dao động điều hòa.
+Hình: de/hinh/thithu-so-hue-h12.png
+a) Biên độ của vật là $10\text{ cm}$. (S)
+b) Tại vị trí C vật có gia tốc cực đại. (Đ)
+c) Quãng đường vật đi được từ vị trí C đến vị trí E là $2\text{ cm}$. (Đ)
+d) Độ dịch chuyển vật đi từ lúc $t = 0$ đến vị trí E là $4\text{ cm}$. (S)
+Lời giải: a) Sai: Dựa vào trục li độ $x$ (cm), giá trị cực đại là 1 cm nên biên độ dao động $A = 1$ cm.
+b) Đúng: Tại vị trí C, vật đang ở biên âm ($x = - A$). Gia tốc $a = - \omega^{2}x = \omega^{2}A$ đạt giá trị dương cực đại.
+c) Đúng: Đi từ C (biên âm) đến E (biên dương), quãng đường vật đi được là $2A = 2.1 = 2$ cm.
+d) Sai: Tại $t = 0$, vật có li độ ban đầu $x_{0} = 1$ cm. Tại E, li độ $x_{E} = 1$ cm. Độ dịch chuyển là $\Delta x = x_{E} - x_{0} = 1 - 1 = 0$ cm.
+
+Câu 2. Một mol khí helium (xem là khí lí tưởng) được chứa trong một xi lanh kín có pít-tông có thể chuyển động không ma sát. Khối khí thực hiện quá trình biến đổi trạng thái được biểu diễn trên đồ thị $(V,T)$ như hình vẽ.
+Hình: de/hinh/thithu-so-hue-h13.png
+a) Từ trạng thái (1) sang trạng thái (2), khối khí thực hiện quá trình nén đẳng nhiệt. (Đ)
+b) Áp suất của khối khí ở trạng thái (2) bằng $2.10^{5}\text{ Pa}$. (S)
+c) Công do khối khí thực hiện trong quá trình biến đổi từ trạng thái (2) sang trạng thái (3) có độ lớn là $5\text{ kJ}$. (Đ)
+d) Động năng tịnh tiến trung bình của các phân tử khí ở trạng thái (4) xấp xỉ bằng $1,24.10^{- 20}\text{ J}$. (S)
+Lời giải: a) Đúng: Quá trình $(1) \rightarrow (2)$ có đồ thị là đường thẳng đứng, nhiệt độ giữ nguyên $T = 300$ K, trong khi đó thể tích giảm (điểm 1 ở cao hơn 2) nên đây là quá trình nén đẳng nhiệt.
+b) Sai: Áp suất tại (2): $p_{2} = \frac{nRT_{2}}{V_{2}} = \frac{1.8,31.300}{10^{- 3}} \approx {24,9.10}^{5}$ Pa
+c) Đúng: Quá trình $(2) \rightarrow (3)$ nằm trên đường thẳng kéo dài qua O, nên là quá trình đẳng áp. Công $A_{23} = p_{2}\left( V_{3} - V_{2} \right) = nR\left( T_{3} - T_{2} \right) = 1.8,31.(900 - 300) \approx {5.10}^{3}J = 5kJ$.
+d) Sai: $W_{đ} = \frac{3}{2}kT_{4} = \frac{3}{2}.1,38.10^{- 23}.900 = 1,86.10^{- 20}$ J.
+
+Câu 3. Cung cấp nhiệt lượng $1,5\text{ J}$ cho một khối khí trong một xilanh đặt nằm ngang. Chất khí nở ra đẩy pít-tông đi một đoạn $6,0\text{ cm}$. Biết lực ma sát giữa pít-tông và xilanh có độ lớn là $20\text{ N}$, diện tích tiết diện của pít-tông là $1,0\text{ cm}^{2}$. Coi pít-tông chuyển động thẳng đều. Bỏ qua áp suất khí quyển.
+a) Công của khối khí thực hiện là $1,2\text{ J}$. (Đ)
+b) Độ biến thiên nội năng của khối khí là $2,7\text{ J}$. (S)
+c) Trong quá trình giãn nở, áp suất của chất khí là $2.10^{5}\text{ Pa}$. (Đ)
+d) Thể tích khí trong xilanh tăng thêm $6,0\text{ lít}$. (S)
+Lời giải: a) Đúng: Công do khí thực hiện đẩy pít-tông là $|A| = F.s = 20.0,06 = 1,2$ J.
+b) Sai: Theo nguyên lí I: $\Delta U = Q + A = 1,5 - 1,2 = 0,3$ J.
+c) Đúng: Áp suất của khối khí: $p = \frac{F}{S} = \frac{20}{10^{- 4}} = 2.10^{5}$ Pa.
+d) Sai: Thể tích tăng thêm: $\Delta V = S.s = 1.6 = 6{cm}^{3} = 0,006$ lít.
+
+Câu 4. Một ô tô gia đình có trọng lượng $1,5.10^{4}\text{ N}$ chạy trên đoạn đường thẳng trong $01\text{ giờ}$ với tốc độ không đổi $72\text{ km/h}$, tiêu thụ hết $8\text{ lít}$ xăng. Biết ô tô chịu lực cản có độ lớn bằng $0,08\text{ lần}$ trọng lượng của nó, khối lượng riêng và năng suất tỏa nhiệt của xăng lần lượt là $700\text{ kg/m}^{3}$ và $q = 4,6.10^{7}\text{ J/kg}$.
+a) Quãng đường ô tô đã đi được là $72\text{ km}$. (Đ)
+b) Nhiệt lượng tỏa ra khi đốt cháy hoàn toàn xăng là $2,576.10^{7}\text{ J}$. (S)
+c) Công suất lực kéo của ô tô là $24\text{ kW}$. (Đ)
+d) Hiệu suất của động cơ ô tô là $33,54\%$ (làm tròn kết quả đến chữ số hàng phần trăm). (Đ)
+Lời giải: a) Đúng: Quãng đường $s = vt = 72.1 = 72$ km.
+b) Sai: Khối lượng xăng $m = DV = 700.\left( 8.10^{- 3} \right) = 5,6$ kg.
+Nhiệt lượng tỏa ra $Q = mq = 5,6.4,6.10^{7} = 25,76.10^{7}$ J
+c) Đúng: Lực kéo bằng lực cản $F = 0,08P = 0,08.1,5.10^{4} = 1200$ N.
+Công suất lực kéo $P = Fv = 1200.20 = 24000$ W $= 24$ kW.
+d) Đúng: Công hữu ích $A = Pt = 24000.60.60 = 8,64.10^{7}$ J.
+Hiệu suất $H = \frac{A}{Q} = \frac{8,64 \times 10^{7}}{25,76 \times 10^{7}} \approx 0,3354 = 33,54\%$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một mol khí helium được chứa trong bình kín, có nội năng bằng $3\text{739,5 J}$. Sau đó, khối khí helium được cung cấp một công $2\text{000 J}$, đồng thời truyền ra môi trường bên ngoài một nhiệt lượng $1\text{200 J}$. Nội năng của khối khí lúc này bằng bao nhiêu Joule (J) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 4540
+Lời giải: Độ biến thiên nội năng: $\Delta U = A + Q = 2000 - 1200 = 800$ J.
+Nội năng lúc sau: $U_{2} = U_{1} + \Delta U = 3739,5 + 800 = 4539,5$ J.
+Trả lời ngắn: 4540
+
+Câu 2. Cầu chì trong mạch điện có tiết diện $S = 0,1\text{ mm}^{2}$, ở nhiệt độ $27^{\circ}$C. Biết rằng khi xảy ra đoản mạch thì cường độ dòng điện chạy qua dây chì là $I = 10$ A. Bỏ qua sự tỏa nhiệt ra môi trường xung quanh và sự thay đổi điện trở, kích thước dây chì theo nhiệt độ. Cho biết nhiệt dung riêng, nhiệt nóng chảy riêng, điện trở suất, khối lượng riêng và nhiệt độ nóng chảy của chì lần lượt là $c = 120\text{ J}/(\text{kg}.\text{K})$, $\lambda = 25.10^{3}\text{ J/kg}$, $\rho = 22.10^{- 8}\ \Omega\text{m}$, $D = 11300\text{ kg/m}^{3}$ và $327\ ^{\circ}\text{C.}$ Biết khi đứt, cầu chì bị nóng chảy hoàn toàn. Dây chì sẽ đứt sau khoảng thời gian bằng bao nhiêu giây hoạt động (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,31
+Lời giải: ${Q_{tỏa} = Q}_{thu}$ ⇒ $I^{2}R\Delta t = m\left\lbrack c\left( t_{nc} - t_{1} \right) + \lambda \right\rbrack$ ⇒ $I^{2}\rho\frac{L}{S}\Delta t = DSL\left\lbrack c\left( t_{nc} - t_{1} \right) + \lambda \right\rbrack$
+$\Rightarrow \Delta t = \frac{{DS}^{2}\left\lbrack c\left( t_{nc} - t_{1} \right) + \lambda \right\rbrack}{I^{2}\rho} = \frac{11300.\left( {0,1.10}^{- 6} \right)^{2}.\lbrack 120.(327 - 27){+ 25.10}^{3}\rbrack}{10^{2}.22.10^{- 8}} \approx 0,31$ s.
+Trả lời ngắn: 0,31
+
+Câu 3. Một ấm điện khi hoạt động tiêu thụ điện năng với công suất $800\text{ W}$. Dùng ấm điện đun $1\text{ kg}$ nước từ $20\ ^{\circ}\text{C}$ lên $70\ ^{\circ}\text{C}$ mất $5\text{ phút}$. Biết nhiệt dung riêng của nước là $4200\text{ J}/(\text{kg} \times \text{K})$. Hiệu suất của ấm điện này bằng bao nhiêu $\%$?
+Đáp án: 87,5
+Lời giải: Nhiệt lượng có ích làm nóng nước: $Q = mc\Delta T = 1.4200.(70 - 20) = 210000$ J.
+Năng lượng ấm tiêu thụ: $A = Pt = 800.(5 \times 60) = 240000$ J.
+Hiệu suất $H = \frac{Q}{A} = \frac{210000}{240000} = 0,875 = 87,5\%$
+Trả lời ngắn: 87,5
+
+Câu 4. Gas là nhiên liệu phổ biến hiện nay có thành phần chính là propane ($\text{C}_{3}\text{H}_{8}$) và butane ($\text{C}_{4}\text{H}_{10}$). Khi vận chuyển, gas được hóa lỏng bằng cách nén ở nhiệt độ thấp. Khi sử dụng gas hóa hơi chuyển thành thể khí trước khi được đốt cháy. Trong quá trình hóa hơi trong bình gas, áp suất và thành phần mỗi loại phụ thuộc vào nhiệt độ. Ở $15^{\circ}\text{C}$, $1\text{ m}^{3}$ khí gas trong bình gas chứa $1,89\text{ kg}$ propane và $2,53\text{ kg}$ butane. Cho khối lượng mol M$_{C}$$\  = 12\text{ g/mol}$, M$_{H}$ $= 1\text{ g/mol}$. Tỉ số giữa trung bình của các bình phương tốc độ phân tử propane và trung bình của các bình phương tốc độ phân tử butane bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 1,32
+Lời giải: Khối lượng mol của propane ($C_{3}H_{8}$) là $M_{p} = 3.12 + 8 = 44$ g/mol.
+Khối lượng mol của butane ($C_{4}H_{10}$) là $M_{b} = 4.12 + 10 = 58$ g/mol.
+Ở cùng nhiệt độ thì $\overline{v^{2}} = \frac{3RT}{M}$ ⇒ $\frac{\overline{v_{p}^{2}}}{\overline{v_{b}^{2}}} = \frac{M_{b}}{M_{p}} = \frac{58}{44} \approx 1,32$
+Trả lời ngắn: 1,32
+
+Câu 5. Cho $20\text{ g}$ chất rắn $X$ ở nhiệt độ $70\ ^{\circ}\text{C}$ vào $100\text{ g}$ chất lỏng $Y$ ở $20\ ^{\circ}\text{C.}$ Nhiệt độ cân bằng của hệ là $30\ ^{\circ}\text{C.}$ Giả sử hệ chỉ có sự trao đổi nhiệt giữa chất rắn $X$ và chất lỏng $Y$ và không xảy ra sự chuyển thể. Tỉ số nhiệt dung riêng của chất rắn $X$ và chất lỏng $Y$ bằng bao nhiêu?
+Đáp án: 1,25
+Lời giải: Phương trình cân bằng nhiệt giữa X và Y: $m_{X}c_{X}\left( t_{X} - t_{cb} \right) = m_{Y}c_{Y}\left( t_{cb} - t_{Y} \right)$.
+⇒ $20.c_{X}.(70 - 30) = 100.c_{Y}.(30 - 20) \Rightarrow \frac{c_{X}}{c_{Y}} = \frac{1000}{800} = 1,25$
+Trả lời ngắn: 1,25
+
+Câu 6. Nguồn điện có hiệu điện thế không đổi $U = 15\text{ V}$. Điện trở $R = 8/3\ \Omega$. Đèn $Đ_{1}$ có ghi $6\text{ V} - 1,5\text{ W}$, đèn $Đ_{2}$ có ghi $3\text{ V} - 6\text{ W}$. Các linh kiện được mắc vào mạch điện như hình vẽ, khi đóng khóa $K$ thì cả hai đèn đều sáng bình thường. Tỉ số $R_{1}/R_{2}$ có giá trị bằng bao nhiêu?
+Hình: de/hinh/thithu-so-hue-h14.png
+Đáp án: 0,25
+Lời giải: Đèn $D_{1}$ (6V - 1.5W) $\Rightarrow I_{D1} = \frac{P_{D1}}{U_{D1}} = \frac{1,5}{6} = 0,25A$
+Đèn $D_{2}$ (3V - 6W) $\Rightarrow I_{D2} = \frac{P_{D2}}{U_{D2}} = \frac{6}{3} = 2A$
+Sơ đồ mạch gồm hai cụm nối tiếp với điện trở $R$: Cụm 1 ($D_{1} \parallel R_{1}$) nối tiếp Cụm 2 ($D_{2} \parallel R_{2}$). Đèn sáng bình thường $\Rightarrow U_{1} = 6$ V, $U_{2} = 3$ V.
+Điện áp trên $R$: $U_{R} = U - U_{1} - U_{2} = 15 - 6 - 3 = 6$ V.
+Cường độ mạch chính: $I = \frac{U_{R}}{R} = \frac{6}{8/3} = 2,25$ A.
+Tại cụm 1: $I_{R1} = I - I_{D1} = 2,25 - 0,25 = 2,0$ A $\Rightarrow R_{1} = \frac{U_{1}}{I_{R1}} = \frac{6}{2} = 3$ $\Omega$.
+Tại cụm 2: $I_{R2} = I - I_{D2} = 2,25 - 2,0 = 0,25$ A $\Rightarrow R_{2} = \frac{U_{2}}{I_{R2}} = \frac{3}{0,25} = 12$ $\Omega$.
+Tỉ số $\frac{R_{1}}{R_{2}} = \frac{3}{12} = 0,25$.
+Trả lời ngắn: 0,25

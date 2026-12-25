@@ -1,0 +1,216 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG THỰC HÀNH SƯ PHẠM - CẦN THƠ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Viên long não thường giảm kích thước theo thời gian mà không chảy thành chất lỏng. Hiện tượng này minh họa cho sự chuyển thể nào trong Vật lí?
+Hình: de/hinh/thithu-thsp-cantho-h1.png
+*A. Thăng hoa.
+B. Nóng chảy.
+C. Ngưng tụ.
+D. Bay hơi.
+Lời giải: Viên long não chuyển trực tiếp từ thể rắn sang thể khí (hơi) mà không qua thể lỏng, đây là hiện tượng thăng hoa. **Chọn A**
+
+Câu 2. Người ta phơi nắng một chậu chứa 5 lít nước. Sau một thời gian nhiệt độ của nước tăng từ 25 °C lên 30 °C. Biết nhiệt dung riêng của nước là 4200 J/kg.K, khối lượng riêng của nước là $1000\text{ }kg/m^{3}$. Nhiệt lượng mà nước thu được từ Mặt Trời bằng
+A. 1050 kJ.
+*B. 105 kJ.
+C. 1050 J.
+D. 105 J.
+Lời giải: Khối lượng của $5\text{~lít}$ nước là $m = \rho V = {1000.5.10}^{- 3} = 5\text{~kg}$.
+Nhiệt lượng nước thu vào là $Q = mc\Delta t = 5.4200.(30 - 25) = 105000\text{~J} = 105\text{~kJ}$. **Chọn B**
+
+Câu 3. Nhiệt lượng được truyền vào hỗn hợp nước đá để làm tan chảy một phần nước đá. Trong quá trình này, hỗn hợp nước đá
+A. thực hiện công.
+*B. có nội năng tăng lên.
+C. có nhiệt độ tăng lên.
+D. nhận công.
+Lời giải: Khi nước đá đang tan, nhiệt độ của hỗn hợp giữ không đổi nhưng hỗn hợp nhận nhiệt lượng nên nội năng của nó tăng lên. **Chọn B**
+
+Câu 4. Gọi x, y và z lần lượt là khoảng cách trung bình giữa các phân tử của một chất (không phải nước) ở thể rắn, lỏng và khí. Hệ thức đúng là
+A. $y < x < z$.
+B. $z < y < x$.
+C. $x < z < y$.
+*D. $x < y < z$.
+Lời giải: Khoảng cách trung bình giữa các phân tử tăng dần từ thể rắn ($x$) đến thể lỏng ($y$) và lớn nhất ở thể khí ($z$), do đó $x < y < z$. **Chọn D**
+
+Câu 5. Thể lỏng có đặc điểm nào sau đây?
+A. Các phân tử dao động xung quanh vị trí cân bằng xác định.
+B. Các phân tử ở gần nhau hơn so với các phân tử trong chất rắn.
+*C. Lực tương tác phân tử thường yếu hơn lực tương tác phân tử ở thể rắn.
+D. Không có thể tích và hình dạng riêng xác định.
+Lời giải: Lực tương tác giữa các phân tử ở thể lỏng thường yếu hơn so với ở thể rắn nhưng mạnh hơn so với ở thể khí. **Chọn C**
+
+Câu 6. Mỗi độ chia (1 K) trong thang Kelvin bằng... của khoảng cách giữa nhiệt độ không tuyệt đối và nhiệt độ mà nước tinh khiết tồn tại đồng thời ở thể rắn, lỏng và hơi (trong trạng thái cân bằng nhiệt). Nội dung ở dấu... là
+*A. $\frac{1}{273,16}$
+B. $\frac{1}{10}$
+C. $\frac{1}{100}$
+D. $\frac{1}{373}$
+Lời giải: Theo định nghĩa thang nhiệt độ Kelvin, mỗi độ chia ($1\text{~K}$) bằng $\frac{1}{273,16}$ khoảng cách từ nhiệt độ không tuyệt đối đến nhiệt độ điểm ba của nước ($273,16\text{~K}$). **Chọn A**
+
+Câu 7. Đơn vị của nhiệt nóng chảy riêng của vật rắn là
+A. J/(kg.K).
+*B. J/kg.
+C. J.
+D. J/K.
+Lời giải: Từ công thức $\lambda = \frac{Q}{m}$, đơn vị của nhiệt nóng chảy riêng là $\text{J/kg}$. **Chọn B**
+
+Câu 8. Khoảng 70% bề mặt của Trái Đất được bao phủ bởi nước. Vì có...(1)... nên lượng nước này có thể hấp thụ năng lượng nhiệt rất lớn từ Mặt Trời mà vẫn giữ cho...(2)... của bề mặt Trái Đất tăng không nhanh và không nhiều, tạo điều kiện thuận lợi cho sự sống con người và các sinh vật khác. Khoảng trống (1) và (2) lần lượt là
+A. "nhiệt độ sôi lớn"; "nhiệt độ".
+B. "nhiệt dung riêng lớn"; "áp suất".
+C. "nhiệt độ sôi lớn"; "áp suất".
+*D. "nhiệt dung riêng lớn"; "nhiệt độ".
+Lời giải: Nước có "nhiệt dung riêng lớn" nên có thể hấp thụ nhiệt lượng lớn từ Mặt Trời mà vẫn giữ cho "nhiệt độ" bề mặt Trái Đất không tăng quá nhanh. **Chọn D**
+
+Câu 9. Theo mô hình động học phân tử, các phân tử chuyển động không ngừng. Chuyển động đó được gọi là
+*A. chuyển động nhiệt.
+B. chuyển động từ.
+C. chuyển động cơ.
+D. chuyển động quang.
+Lời giải: Chuyển động không ngừng của các phân tử được gọi là chuyển động nhiệt. **Chọn A**
+
+Câu 10. Người ta cần làm nóng chảy hoàn toàn 200 g chì đang ở nhiệt độ nóng chảy 327 °C. Biết nhiệt nóng chảy riêng của chì là 25000 J/kg. Nhiệt lượng cần cung cấp cho khối chì nóng chảy hoàn toàn là
+A. 5000 kJ.
+B. 125 kJ.
+*C. 5 kJ.
+D. 25 kJ.
+Lời giải: Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn $200\text{~g}$ ($0,2\text{~kg}$) chì là
+$Q = \lambda m = 25000.0,2 = 5000\text{~J} = 5\text{~kJ}$. **Chọn C**
+
+Câu 11. Biết nhiệt hóa hơi riêng của nước ở 100 °C là 2,26.10° J/kg. Nhiệt lượng cần thiết để làm hóa hơi hoàn toàn 2 kg nước ở 100 °C là
+A. 2,26.10$^{6}$ J.
+B. $1,{13.10}^{6}\text{ }J$.
+C. $9,{04.10}^{6}\text{ }J$.
+*D. 4,52.$10^{6}\text{ }J$.
+Lời giải: Nhiệt lượng cần thiết để hóa hơi hoàn toàn $2\text{~kg}$ nước ở $100^{\circ}\text{C}$ là
+$Q = Lm = 2,26.10^{6}.2 = 4,52.10^{6}\text{~J}$. **Chọn D**
+
+Câu 12. Trong quá trình chất khí nhận nhiệt và sinh công thì Q và A trong hệ thức $\Delta U = A + Q$ có giá trị là
+A. $Q < 0,\text{ }A > 0$.
+B. $Q > 0,\text{ }A > 0$.
+C. $Q < 0,\text{ }A < 0$.
+*D. $Q > 0,\text{ }A < 0$.
+Lời giải: Theo quy ước dấu của hệ thức $\Delta U = A + Q$, khi chất khí nhận nhiệt và sinh công thì $Q > 0$ và $A < 0$. **Chọn D**
+
+Câu 13. Trường hợp nào sau đây làm biến đổi nội năng không do thực hiện công?
+A. Đóng đinh.
+*B. Nung sắt trong lò.
+C. Khuấy nước.
+D. Mài dao, kéo.
+Lời giải: Nung sắt trong lò làm biến đổi nội năng bằng hình thức truyền nhiệt, không phải do thực hiện công. **Chọn B**
+
+Câu 14. Cho hai vật tiếp xúc nhau, sự truyền nhiệt giữa hai vật xảy ra khi chúng khác nhau ở tính chất nào?
+*A. Nhiệt độ.
+B. Nhiệt dung riêng.
+C. Khối lượng riêng.
+D. Khối lượng.
+Lời giải: Sự truyền nhiệt giữa hai vật tiếp xúc chỉ xảy ra khi chúng có nhiệt độ khác nhau. **Chọn A**
+
+Câu 15. Một vật được làm lạnh từ 25 °C xuống 5 °C. Theo thang Kelvin, nhiệt độ của vật giảm đi?
+A. 293 K.
+*B. 20 K.
+C. 303 K.
+D. 15 K.
+Lời giải: Độ giảm nhiệt độ theo thang Kelvin bằng độ giảm nhiệt độ theo thang Celsius: $\Delta T = 25 - 5 = 20\text{~K}$. **Chọn B**
+
+Câu 16. Nhiệt lượng cần truyền cho 1 kg sắt để nó tăng thêm 1 K được gọi là
+*A. nhiệt dung riêng của sắt.
+B. điểm nóng chảy của sắt.
+C. nhiệt hoá hơi riêng của sắt.
+D. nhiệt nóng chảy riêng của sắt.
+Lời giải: Nhiệt lượng cần truyền cho $1\text{~kg}$ chất để làm nhiệt độ của nó tăng thêm $1\text{~K}$ được gọi là nhiệt dung riêng của chất đó. **Chọn A**
+
+Câu 17. Khi nói về chất rắn, nhận định nào sau đây sai?
+A. Chất rắn có thể tích xác định.
+*B. Chất rắn không có hình dạng riêng xác định.
+C. Các phân tử ở rất gần nhau.
+D. Lực tương tác giữa các phân tử rất mạnh.
+Lời giải: Chất rắn có cả thể tích và hình dạng riêng xác định, nên nhận định chất rắn không có hình dạng riêng là sai. **Chọn B**
+
+Câu 18. Nếu thực hiện công 100 J để nén khí trong một xilanh thì khí truyền ra môi trường xung quanh nhiệt lượng 30 J. Độ biến thiên nội năng của khí trong xilanh là
+A. 50 J.
+B. 130 J.
+*C. 70 J.
+D. 60 J.
+Lời giải: Khí nhận công ($A = 100\text{~J}$) và tỏa nhiệt ($Q = - 30\text{~J}$), nên độ biến thiên nội năng là $\Delta U = A + Q = 100 - 30 = 70\text{~J}$. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho nhiệt nóng chảy riêng của đồng là $1,{8.10}^{5}\text{ }J/kg$.
+a) Khối đồng sẽ tỏa ra nhiệt lượng $1,{8.10}^{5}\text{ }J$ khi nóng chảy hoàn toàn. (S)
+b) Mỗi kilogram đồng cần thu nhiệt lượng $1,{8.10}^{5}\text{ }J$ để hóa lỏng hoàn toàn ở nhiệt độ nóng chảy. (Đ)
+c) Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 2 kg đồng ở nhiệt độ nóng chảy của nó là $3,{6.10}^{5}\text{ }J$. (Đ)
+d) Dùng lò nung có công suất 2000 W và có hiệu suất 75% thì mất 135 s để làm nóng chảy hoàn toàn 2 kg đồng ở nhiệt độ nóng chảy của nó. (S)
+Lời giải: a) Sai: 1 kg đồng thu nhiệt
+b) Đúng: Nhiệt nóng chảy riêng của đồng là $1,8.10^{5}\text{~J/kg}$ nghĩa là mỗi kilôgam đồng cần thu nhiệt lượng $1,8.10^{5}\text{~J}$ để hóa lỏng hoàn toàn ở nhiệt độ nóng chảy.
+c) Đúng: Nhiệt lượng cần cung cấp cho $2\text{~kg}$ đồng nóng chảy hoàn toàn là
+$Q = \lambda m = 1,8.10^{5}.2 = 3,6.10^{5}\text{~J}$.
+d) Sai: Thời gian nung cần thiết là $t = \frac{Q}{H \cdot P} = \frac{3,6.10^{5}}{0,75.2000} = 240\text{~s}$.
+
+Câu 2. Cho các phát biểu sau về nhiệt độ, phát biểu nào đúng, phát biểu nào sai?.
+a) Nhiệt độ cho biết xu hướng truyền năng lượng nhiệt giữa các vật. (Đ)
+b) Người ta dùng nhiệt kế để đo nhiệt độ. (Đ)
+c) Đơn vị đo nhiệt độ thường dùng trong cuộc sống hằng ngày ở Việt Nam là Kelvin (kí hiệu K). (S)
+d) Đơn vị đo nhiệt độ trong hệ SI là Celsius (kí hiệu °C). (S)
+Lời giải: a) Đúng: Nhiệt độ cho biết xu hướng truyền năng lượng nhiệt từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+b) Đúng: Nhiệt kế là dụng cụ dùng để đo nhiệt độ.
+c) Sai: Đơn vị đo nhiệt độ thông dụng trong đời sống hằng ngày ở Việt Nam là độ Celsius ($_{}^{\circ}\text{C}$).
+d) Sai: Đơn vị đo nhiệt độ trong hệ đo lường quốc tế SI là Kelvin ($\text{K}$).
+
+Câu 3. Trong các phát biểu sau đây về sự bay hơi và sự sôi của chất lỏng, phát biểu nào đúng, phát biểu nào sai?
+a) Sự bay hơi là sự hoá hơi xảy ra ở mặt thoáng của khối chất lỏng. (Đ)
+b) Sự hoá hơi xảy ra ở cả mặt thoáng và trong lòng khối chất lỏng khi chất lỏng sôi. (Đ)
+c) Sự bay hơi diễn ra chỉ ở một nhiệt độ nhất định. (S)
+d) Sự sôi diễn ra ở nhiệt độ sôi. (Đ)
+Lời giải: a) Đúng: Sự bay hơi là quá trình hóa hơi xảy ra trên bề mặt thoáng của khối chất lỏng.
+b) Đúng: . Khi chất lỏng sôi, sự hóa hơi diễn ra đồng thời ở cả trong lòng và trên mặt thoáng của chất lỏng.
+c) Sai: Sự bay hơi xảy ra ở mọi nhiệt độ của chất lỏng.
+d) Đúng: Sự sôi của một chất lỏng chỉ diễn ra ở nhiệt độ sôi xác định.
+
+Câu 4. Cung cấp nhiệt lượng 1,5 J cho một khối khí trong một xilanh đặt nằm ngang. Chất khí nở ra đẩy pít-tông đi một đoạn 6 cm. Biết lực ma sát giữa pít-tông và xilanh có độ lớn là 20 N, diện tích tiết diện của pít- tông là $1{\text{ }cm}^{2}$. Coi pít-tông chuyển động thẳng đều, bỏ qua áp suất khí quyển.
+Hình: de/hinh/thithu-thsp-cantho-h3.jpeg
+a) Công của khối khí thực hiện là 1,2 J. (Đ)
+b) Độ biến thiên nội năng của khối khí là 0,5 J. (S)
+c) Trong quá trình dãn nở, áp suất của chất khí là $2,{0.10}^{5}\text{ }Pa$. (Đ)
+d) Thể tích khí trong xilanh tăng 6 lít. (S)
+Lời giải: a) Đúng: Pít-tông chuyển động thẳng đều nên lực đẩy của khí cân bằng với lực ma sát ($F = F_{\text{ms}} = 20\text{~N}$), công khối khí thực hiện là $A^{'} = F.s = 20.0,06 = 1,2\text{~J}$.
+b) Sai: Khí nhận nhiệt $Q = 1,5\text{~J}$ và thực hiện công $A = - 1,2\text{~J}$, nên độ biến thiên nội năng là $\Delta U = A + Q = - 1,2 + 1,5 = 0,3\text{~J}$.
+c) Đúng: Áp suất chất khí tác dụng lên pít-tông là $p = \frac{F}{S} = \frac{20}{10^{- 4}} = 2,0.10^{5}\text{~Pa}$.
+d) Sai: Thể tích khí trong xilanh tăng thêm một lượng $\Delta V = S.s = 1.6 = 6\text{~cm}^{3} = 0,006\text{~lít}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khi trời lạnh cơ thể chúng ta dễ bị mất nhiệt lượng vào môi trường. Sự mất nhiệt lượng này sẽ dẫn đến các hệ quả như cơ thể bị run rẩy, kiệt sức. Trong trận bóng đá ngoài trời vào ngày lạnh, cầu thủ sẽ bắt đầu cảm thấy kiệt sức sau khi tiêu hao khoảng ${9.10}^{5}\text{ }J$ nội năng. Biết nhiệt lượng do cơ thể một cầu thủ truyền cho môi trường là $6,{5.10}^{5}\text{ }J$. Công mà cầu thủ này đã thực hiện có độ lớn bằng bao nhiêu MJ? Làm tròn kết quả đến hàng phần trăm.
+Đáp án: 0,25
+Lời giải: Từ công thức $\Delta U = A + Q$ ⇒ $- {9.10}^{5} = A - {6,5.10}^{5}$ ⇒ $A = - 2,5.10^{5}\text{ J ≈ } - 0,25$ MJ
+Đáp án: 0,25
+
+Câu 2. Một lượng khí nhận nhiệt lượng 250 kJ do được đun nóng; đồng thời nhận công 300 kJ do bị nén. Tính độ biến thiên nội năng của lượng khí trên theo đơn vị kJ.
+Đáp án: 550
+Lời giải: Khí nhận nhiệt lượng ($Q = 250\text{~kJ}$) và nhận công ($A = 300\text{~kJ}$).
+Độ biến thiên nội năng của lượng khí là $\Delta U = A + Q = 300 + 250 = 550\text{~kJ}$.
+Đáp án: 550
+
+Câu 3. Một búa máy 10 tấn rơi từ độ cao 2,3 m xuống một cọc sắt. Biết cọc sắt có khối lượng 200 kg và nhiệt dung riêng là 0,46 kJ/kg.K. Biết rằng 40% động năng của búa biến thành nhiệt làm nóng cọc sắt. Bỏ qua lực cản của không khí và cho rằng cọc không tỏa nhiệt cho môi trường, lấy $g = 10\text{ }m/s^{2}$. Hỏi búa rơi bao nhiêu lần thì cọc tăng nhiệt độ thêm 20 °C.
+Đáp án: 20
+Lời giải: Mỗi lần rơi, nhiệt lượng cọc sắt hấp thụ là
+$q = 0,4m_{\text{búa}}gh = {0,4.10.10}^{3}.10.2,3 = 92000\text{~J} = 92\text{~kJ}$.
+Nhiệt lượng cần để cọc sắt tăng thêm $20^{\circ}\text{C}$ là
+$Q = m_{\text{cọc}}c\Delta t = 200.0,46.20 = 1840\text{~kJ}$, suy ra số lần búa rơi là $n = \frac{Q}{q} = \frac{1840}{92} = 20\text{~lần}$.
+Đáp án: 20
+
+Câu 4. Một học sinh thả một quả cầu bằng thép có khối lượng 500 g ở nhiệt độ 100 °C vào một bình chứa 200 g nước ở 20 °C. Bỏ qua sự truyền nhiệt cho bình chứa và môi trường xung quanh. Biết nhiệt dung riêng của thép là 460 J/(kg.K) và của nước là 4200 J/(kg.K). Nhiệt độ của hệ khi đạt trạng thái cân bằng nhiệt là bao nhiêu °C? Làm tròn kết quả đến hàng đơn vị.
+Đáp án: 37
+Lời giải: Áp dụng phương trình cân bằng nhiệt $m_{1}c_{1}\left( t_{1} - t \right) = m_{2}c_{2}\left( t - t_{2} \right)$
+⇒ $0,5.460.(100 - t) = 0,2.4200.(t - 20)$ ⇒ $t = \frac{3980}{107} \approx 37,2^{\circ}\text{C}$
+Đáp án: 37
+
+Câu 5. Có một số chai sữa giống nhau đều đang ở cùng nhiệt độ. Người ta làm nóng sữa trong chai bằng cách thả từng chai vào một bình cách nhiệt chứa nước, sau khi cân bằng nhiệt thì lấy ra rồi thả tiếp chai khác vào. Nhiệt độ nước ban đầu ở trong bình là 36°C. Chai thứ nhất khi lấy ra có nhiệt độ 33°C, chai thứ hai lấy ra có nhiệt độ là 30,5°C. Bỏ qua sự trao đổi nhiệt với bình cách nhiệt và môi trường bên ngoài. Hỏi nhiệt độ ban đầu của các chai sữa này là bao nhiêu °C?
+Đáp án: 18
+Lời giải: Gọi $C_{\text{n}},C_{\text{s}}$ lần lượt là nhiệt dung của nước và của mỗi chai sữa, $t_{0}$ là nhiệt độ ban đầu của sữa. Phương trình cân bằng nhiệt cho hai lần thả chai sữa là:
+Lần 1: $C_{\text{n}}(36 - 33) = C_{\text{s}}\left( 33 - t_{0} \right) \Leftrightarrow 3C_{\text{n}} = C_{\text{s}}\left( 33 - t_{0} \right)$.
+Lần 2: $C_{\text{n}}(33 - 30,5) = C_{\text{s}}\left( 30,5 - t_{0} \right) \Leftrightarrow 2,5C_{\text{n}} = C_{\text{s}}\left( 30,5 - t_{0} \right)$.
+Lập tỉ số hai phương trình: $\frac{3}{2,5} = \frac{33 - t_{0}}{30,5 - t_{0}} \Rightarrow t_{0} = 18^{\circ}\text{C}$.
+Đáp án: 18
+
+Câu 6. Cho 4 kg hơi nước ở 100 °C ngưng tụ thành nước ở 22 °C. Nước có nhiệt dung riêng $c = 4180$ J/kg.K và nhiệt hóa hơi riêng $L = 2,{3.10}^{6}\text{ }J/kg$. Tính nhiệt lượng tỏa ra của quá trình trên theo đơn vị MJ. Làm tròn kết quả đến hàng phần chục.
+Đáp án: 10,5
+Lời giải: Nhiệt lượng tỏa ra khi $4\text{~kg}$ hơi nước ngưng tụ hoàn toàn ở $100^{\circ}\text{C}$ và sau đó hạ nhiệt độ xuống $22^{\circ}\text{C}$ là:
+$Q = mL + mc\Delta t = 4.2,3.10^{6} + 4.4180.(100 - 22) = 10504160\text{~J} \approx 10,5\text{~MJ}$
+Đáp án: 10,5

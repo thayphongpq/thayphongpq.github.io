@@ -1,0 +1,231 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG VIỆT ĐỨC - HÀ NỘI (ĐỀ 2)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khẳng định nào sau đây là đúng khi nói về nội năng của khối khí lí tưởng?
+*A. Nội năng chỉ bao gồm động năng chuyển động nhiệt của các phân tử, chỉ phụ thuộc vào nhiệt độ.
+B. Nội năng của khí lí tưởng không thể thay đổi bằng cách thực hiện công.
+C. Khi thể tích của khối khí giảm thì nội năng của khối khí lí tưởng chắc chắn tăng.
+D. Nội năng là tổng động năng và thế năng tương tác của các phân tử, phụ thuộc vào cả nhiệt độ và thể tích.
+Lời giải: Các phân tử khí lí tưởng được coi là không tương tác với nhau (trừ lúc va chạm) nên thế năng tương tác bằng $0$. Do đó nội năng của khối khí lí tưởng chỉ bao gồm động năng chuyển động nhiệt của các phân tử và chỉ phụ thuộc vào nhiệt độ. **Chọn A**
+
+Câu 2. Đại lượng cho biết nhiệt lượng cần cung cấp để $1kg$ chất lỏng hóa hơi hoàn toàn ở nhiệt độ sôi không đổi được gọi là:
+*A. Nhiệt hóa hơi riêng của chất lỏng.
+B. Nhiệt nóng chảy riêng của chất lỏng.
+C. Nhiệt lượng hóa hơi.
+D. Nhiệt dung riêng của chất lỏng.
+Lời giải: Theo định nghĩa, nhiệt hóa hơi riêng của một chất lỏng là nhiệt lượng cần cung cấp để $1kg$ chất lỏng đó hóa hơi hoàn toàn ở nhiệt độ sôi không đổi. **Chọn A**
+
+Câu 3. Biểu thức liên hệ giữa áp suất $p$ của chất khí lí tưởng, mật độ phân tử $n$, khối lượng mỗi phân tử $m$ và trung bình bình phương tốc độ phân tử $\overline{v^{2}}$ là:
+A. $p = \frac{1}{2}nm\overline{v^{2}}$.
+B. $p = \frac{2}{3}nm\overline{v^{2}}$.
+C. $p = nm\overline{v^{2}}$.
+*D. $p = \frac{1}{3}nm\overline{v^{2}}$.
+Lời giải: Biểu thức áp suất chất khí theo mô hình động học phân tử là $p = \frac{1}{3}nm\overline{v^{2}}$. **Chọn D**
+
+Câu 4. Trong hệ SI, hằng số khí lí tưởng $R$ có giá trị gần bằng
+A. $0,028atm.lit/mol.K$.
+*B. $8,31J/mol.K$.
+C. $8,31J/Kg.mol$.
+D. $0,38atm.lit/mol.K$.
+Lời giải: Trong hệ đơn vị SI, hằng số khí lí tưởng có giá trị $R \approx 8,31J/mol.K$. **Chọn B**
+
+Câu 5. Cung cấp cho lượng khí một nhiệt lượng $200J$, khi đó khí thực hiện một công cơ học là $60J$. So với ban đầu, nội năng của khối khí đó sẽ:
+*A. tăng $140J$.
+B. giảm $260J$.
+C. giảm $140J$.
+D. tăng $260J$.
+Lời giải: Theo quy ước dấu của nguyên lí I nhiệt động lực học: khối khí nhận nhiệt lượng nên $Q = + 200J$; khối khí thực hiện công nên $A = - 60J$. Độ biến thiên nội năng là $\Delta U = Q + A = 200 + ( - 60) = + 140J > 0$. Vậy nội năng của khối khí tăng $140J$. **Chọn A**
+
+Câu 6. Một bình kín có thể tích $V = 10\ lít$ chứa khí Helium ($He$). Áp suất của khí trong bình là $p = 1,2.10^{5}Pa$. Biết khối lượng của một mol khí Helium là $M = 4g/mol$ và trung bình bình phương tốc độ của các phân tử khí là $\overline{v^{2}} = 9.10^{5}{\ (m/s)}^{2}$. Số phân tử khí Helium có trong bình gần nhất với giá trị nào sau đây? (Lấy số Avogadro $N_{A} \approx 6,02.10^{23}{mol}^{- 1}$)
+A. $2,40.10^{24}$ phân tử.
+B. $1,80.10^{24}$ phân tử.
+C. $1,20.10^{24}$ phân tử.
+*D. $6,02.10^{23}$ phân tử.
+Lời giải: Đổi đơn vị: $V = 10lít = 0,01m^{3}$; $M = 4g/mol = 4.10^{- 3}kg/mol$.
+Khối lượng một phân tử khí Helium là $m = \frac{M}{N_{A}}$.
+Áp dụng công thức áp suất chất khí:
+$p = \frac{1}{3}\mu m\overline{v^{2}} = \frac{1}{3}\frac{N}{V}\frac{M}{N_{A}}\overline{v^{2}} \Rightarrow N = \frac{3pVN_{A}}{M\overline{v^{2}}} = \frac{3.1,2.10^{5}.0,01.6,02.10^{23}}{4.10^{- 3}.9.10^{5}} = 6,02.10^{23}$ phân tử. **Chọn D**
+
+Câu 7. Một khối khí ban đầu có các thông số trạng thái là: $p_{0};V_{0};T_{0}$. Biến đổi đẳng áp đến $2V_{0}$ sau đó nén đẳng nhiệt về thể tích ban đầu. Đồ thị diễn tả đúng quá trình trên là (bốn hình dưới theo thứ tự A, B, C, D)
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h1.png
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h2.png
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h3.png
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h4.png
+*A. Hình A
+B. Hình B
+C. Hình C
+D. Hình D
+Lời giải: Giai đoạn 1 là quá trình biến đổi đẳng áp ($p = p_{0}$ không đổi) từ $V_{0}$ đến $2V_{0}$: theo định luật Charles $\frac{V}{T} = const$, khi $V$ tăng $2$ lần thì $T$ tăng $2$ lần (từ $T_{0}$ lên $2T_{0}$), đồ thị trong hệ $(V,T)$ là đoạn thẳng có đường kéo dài đi qua gốc tọa độ $O$. Giai đoạn 2 là quá trình nén đẳng nhiệt ở nhiệt độ $2T_{0}$ từ $2V_{0}$ về $V_{0}$: đồ thị trong hệ $(V,T)$ là đoạn thẳng đứng song song với trục $V$ hướng xuống. Hình A diễn tả đúng hai quá trình này. **Chọn A**
+
+Câu 8. Một xilanh cách nhiệt nằm ngang, được chia thành hai phần A và B bởi một vách ngăn mỏng có thể trượt không ma sát. Ban đầu, hai phần chứa cùng một loại khí lí tưởng, có cùng thể tích $V_{0}$, cùng áp suất $p_{0}$ và cùng nhiệt độ $T_{0}$. Sau đó, người ta nung nóng từ từ lượng khí ở phần A để nhiệt độ của nó tăng lên đến $T_{A} = 3T_{0}$, trong khi nhiệt độ khí ở phần B được giữ nguyên ($T_{B} = T_{0}$). Khi hệ đạt cân bằng mới, tỉ số thể tích giữa phần A và phần B ($V_{A}/V_{B}$) là:
+A. $2$.
+*B. $3$.
+C. $1/3$.
+D. $4$.
+Lời giải: Ban đầu, hai ngăn A và B có cùng thông số trạng thái $(p_{0},V_{0},T_{0})$ nên có cùng số mol khí $n_{A} = n_{B}$. Khi hệ đạt cân bằng mới, vách ngăn trượt không ma sát nên áp suất hai bên bằng nhau: $p_{A} = p_{B} = p$. Áp dụng phương trình Clapeyron cho hai phần khí: $p_{A}V_{A} = n_{A}RT_{A}$ và $p_{B}V_{B} = n_{B}RT_{B}$. Lập tỉ số ta được $\frac{V_{A}}{V_{B}} = \frac{T_{A}}{T_{B}} = \frac{3T_{0}}{T_{0}} = 3$. **Chọn B**
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h9.png
+
+Câu 9. Khi nhiệt độ của khí giảm, tốc độ trung bình của các phân tử khí sẽ
+A. tăng rồi giảm.
+*B. giảm đi.
+C. không đổi.
+D. tăng lên.
+Lời giải: Động năng trung bình của phân tử khí tỉ lệ thuận với nhiệt độ tuyệt đối. Khi nhiệt độ của khí giảm thì động năng trung bình giảm, do đó tốc độ trung bình của các phân tử khí giảm đi.
+**Chọn B**
+
+Câu 10. Phương trình nào sau đây không phải là phương trình của định luật Boyle?
+A. $\frac{p_{1}}{p_{2}} = \frac{V_{2}}{V_{1}}$.
+B. $p_{1}V_{1} = p_{2}V_{2}$.
+C. $pV = const$.
+*D. $\frac{p_{1}}{V_{1}} = \frac{p_{2}}{V_{2}}$.
+Lời giải: Định luật Boyle phát biểu rằng trong quá trình đẳng nhiệt của một lượng khí xác định, áp suất tỉ lệ nghịch với thể tích: $pV = const \Leftrightarrow p_{1}V_{1} = p_{2}V_{2} \Leftrightarrow \frac{p_{1}}{p_{2}} = \frac{V_{2}}{V_{1}}$. Biểu thức $\frac{p_{1}}{V_{1}} = \frac{p_{2}}{V_{2}}$ là sai.
+**Chọn D**
+
+Câu 11. Đồ thị biểu diễn quá trình đẳng áp của một khối khí lí tưởng xác định trong hệ tọa độ $(VOT)$ (với $T$ là nhiệt độ tuyệt đối) có dạng là:
+A. một đường thẳng cắt trục $T$.
+B. một đường hypebol.
+C. một đường thẳng song song với trục $T$.
+*D. một đường thẳng kéo dài đi qua gốc tọa độ.
+Lời giải: Theo định luật Charles, trong quá trình đẳng áp $\frac{V}{T} = const$, nên đường đẳng áp trong hệ tọa độ $(VOT)$ là một đường thẳng có đường kéo dài đi qua gốc tọa độ. **Chọn D**
+
+Câu 12. Một khối nước đá đang tan ở $0^{{^\circ}}C$ trong một bình nhiệt lượng kế. Người ta cung cấp nhiệt lượng liên tục cho khối nước đá này. Nhiệt lượng khối nước đá nhận được trong giai đoạn này có tác dụng chính là gì?
+A. Làm tăng động năng tịnh tiến trung bình của các phân tử nước.
+B. Vừa làm tăng động năng trung bình, vừa làm tăng thế năng tương tác phân tử.
+*C. Thắng các lực liên kết phân tử, làm tăng thế năng tương tác phân tử.
+D. Làm giảm thế năng tương tác giữa các phân tử nước.
+Lời giải: Khi nước đá đang tan ở $0^{{^\circ}}C$, nhiệt độ không đổi nên động năng trung bình của các phân tử nước không đổi. Nhiệt lượng cung cấp trong giai đoạn này dùng để thắng các lực liên kết phân tử, phá vỡ mạng tinh thể và làm tăng thế năng tương tác phân tử. **Chọn C**
+
+Câu 13. Nếu trong một bình kín chứa khí lí tưởng, mật độ phân tử khí giảm đi một nửa nhưng nhiệt độ tuyệt đối tăng lên gấp $4$ lần thì áp suất của khí trên thành bình sẽ:
+*A. tăng $2$ lần.
+B. giảm một nửa.
+C. tăng $8$ lần.
+D. không đổi.
+Lời giải: Áp suất khí lí tưởng liên hệ với mật độ phân tử và nhiệt độ tuyệt đối theo công thức $p = \mu kT$. Khi mật độ giảm một nửa ($\mu' = \frac{\mu}{2}$) và nhiệt độ tuyệt đối tăng $4$ lần ($T' = 4T$) thì áp suất mới là $p' = \mu'kT' = \frac{\mu}{2}k(4T) = 2\mu kT = 2p$. Vậy áp suất tăng $2$ lần. **Chọn A**
+
+Câu 14. Chất khí lí tưởng là chất khí trong đó các phân tử được coi là chất điểm và
+A. đẩy nhau khi gần nhau.
+B. không tương tác với nhau.
+*C. chỉ tương tác với nhau khi va chạm.
+D. hút nhau khi ở xa nhau.
+Lời giải: Theo mô hình khí lí tưởng, các phân tử khí được coi là chất điểm và chỉ tương tác với nhau khi va chạm. **Chọn C**
+
+Câu 15. Phát biểu nào sau đây là đúng khi nói về đặc điểm cấu trúc của chất rắn vô định hình?
+A. Có nhiệt độ nóng chảy xác định và không thay đổi trong suốt quá trình nóng chảy.
+B. Có tính dị hướng.
+C. Có cấu trúc mạng tinh thể tuần hoàn trong không gian.
+*D. Không có nhiệt độ nóng chảy xác định, tính chất vật lí là đẳng hướng.
+Lời giải: Chất rắn vô định hình không có cấu trúc mạng tinh thể, do đó không có nhiệt độ nóng chảy xác định và có tính chất vật lí đẳng hướng. **Chọn D**
+
+Câu 16. Người ta nén một khối lượng khí lí tưởng xác định sao cho thể tích của nó giảm đi một nửa, đồng thời nung nóng làm nhiệt độ tuyệt đối của khối khí tăng lên gấp đôi. Áp suất của khối khí lúc này sẽ:
+A. giảm $4$ lần.
+B. không thay đổi.
+*C. tăng $4$ lần.
+D. tăng $2$ lần.
+Lời giải: Áp dụng phương trình trạng thái khí lí tưởng: $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}} \Rightarrow p_{2} = p_{1}.\frac{V_{1}}{V_{2}}.\frac{T_{2}}{T_{1}} = p_{1}.2.2 = 4p_{1}$. Vậy áp suất tăng $4$ lần. **Chọn C**
+
+Câu 17. Theo nhiệt động lực học, "độ không tuyệt đối" ($0K$) là nhiệt độ mà tại đó:
+A. Thể tích của mọi chất khí đều bằng nhau.
+B. Các phân tử có động năng chuyển động nhiệt đạt giá trị cực đại.
+*C. Động năng chuyển động nhiệt của các phân tử cấu tạo nên vật đạt giá trị cực tiểu.
+D. Nước bắt đầu đóng băng dưới áp suất tiêu chuẩn.
+Lời giải: Theo nhiệt động lực học, độ không tuyệt đối ($0K$) là nhiệt độ mà tại đó động năng chuyển động nhiệt của các phân tử cấu tạo nên vật đạt giá trị cực tiểu. **Chọn C**
+
+Câu 18. Người ta truyền cùng một nhiệt lượng $Q$ cho $1kg$ nước và $1kg$ đồng. Biết nhiệt dung riêng của nước lớn hơn rất nhiều so với nhiệt dung riêng của đồng. Phát biểu nào sau đây là đúng?
+A. Nhiệt độ của nước tăng nhiều hơn đồng.
+*B. Nhiệt độ của đồng tăng nhiều hơn nước.
+C. Nhiệt độ của hai chất đều không thay đổi.
+D. Nhiệt độ của hai chất tăng lên như nhau.
+Lời giải: Từ công thức $Q = mc\Delta t \Rightarrow \Delta t = \frac{Q}{mc}$. Do cùng khối lượng $m = 1kg$ và cùng nhiệt lượng truyền vào $Q$, chất nào có nhiệt dung riêng nhỏ hơn thì độ tăng nhiệt độ lớn hơn. Vì $c_{nước} \gg c_{đồng}$ nên nhiệt độ của đồng tăng nhiều hơn nước. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một khối khí có thể tích $V_{1} = 4lít$, áp suất $p = 2.10^{5}Pa$ và nhiệt độ $t_{1} = 57^{{^\circ}}C$ bị nén đẳng áp. Biết nội năng khối khí đã giảm $20J$ và nhiệt lượng khối khí toả ra là $60J$. Phát biểu sau đúng hay sai?
+a) Khối khí thực hiện một công có độ lớn $40\ J$. (S)
+b) Sau khi nén, động năng trung bình của phân tử khí giảm. (Đ)
+c) Thể tích của khối khí sau khi nén bằng $3,9\ lít$. (S)
+d) Phần gạch chéo trong đồ thị $(p,V)$ trong hình vẽ có diện tích bằng độ lớn công mà khối khí nhận được. (Đ)
+Lời giải: a) Sai: $\Delta U = A + Q \Rightarrow - 20 = A - 60 \Rightarrow A = 40J > 0$. Khối khí **nhận** một công có độ lớn $40J$, không phải thực hiện công.
+b) Đúng: Quá trình là nén đẳng áp nên thể tích khí giảm ($V_{2} < V_{1}$). Theo định luật Charles $\frac{V}{T} = const$, nhiệt độ tuyệt đối $T$ giảm, kéo theo động năng trung bình của phân tử khí giảm.
+c) Sai: Trong quá trình nén đẳng áp, công khí nhận được là
+$A = p\left( V_{1} - V_{2} \right) \Rightarrow 40 = {2.10}^{5}({4.10}^{- 3} - V_{2})$ ⇒ $V_{2} = {3,8.10}^{- 3}m^{3} = 3,8lít$.
+d) Đúng: Phần gạch chéo là hình chữ nhật có chiều cao $p = 2.10^{5}Pa$ và chiều rộng $\Delta V = V_{1} - V_{2}$, nên diện tích phần gạch chéo là $S = p(V_{1} - V_{2}) = 40J$, đúng bằng độ lớn công khối khí nhận được.
+
+Câu 2. Một cốc thuỷ tinh đựng hỗn hợp nước và nước đá ở nhiệt độ $0^{{^\circ}}C$ đặt trên bàn của phòng thí nghiệm đang có nhiệt độ $25^{{^\circ}}C$.
+a) Xung quanh thành cốc xuất hiện những hạt nước nhỏ là do không khí xung quanh nhận được nhiệt lượng từ cốc đựng hỗn hợp ngưng tụ tạo thành. (S)
+b) Giữ nguyên chất liệu và hình dạng cốc, nếu chế tạo thành cốc có nhiều bọt khí thì nước trong cốc giữ nhiệt lâu hơn. (Đ)
+c) Nước đá chuyển thành nước là quá trình ngưng tụ. (S)
+d) Trong khoảng thời gian khi hỗn hợp nước và nước đá vẫn đang ở nhiệt độ $0^{{^\circ}}C$ thì nội năng của hỗn hợp này không thay đổi. (S)
+Lời giải: a) Sai: Các hạt nước nhỏ bám bên ngoài thành cốc được tạo thành do hơi nước trong không khí xung quanh **truyền nhiệt lượng cho cốc** lạnh, làm hơi nước hạ nhiệt độ và ngưng tụ thành giọt nước.
+b) Đúng: Không khí trong các bọt khí dẫn nhiệt kém hơn thủy tinh đặc, do đó thành cốc có nhiều bọt khí sẽ hạn chế sự truyền nhiệt từ môi trường bên ngoài vào trong cốc, giúp nước giữ nhiệt lâu hơn.
+c) Sai: Nước đá (thể rắn) chuyển thành nước (thể lỏng) là quá trình **nóng chảy**, không phải ngưng tụ.
+d) Sai: Trong suốt thời gian hỗn hợp vẫn ở $0^{{^\circ}}C$ trong phòng $25^{{^\circ}}C$, hỗn hợp liên tục nhận nhiệt lượng từ môi trường làm nước đá tan dần (thế năng tương tác giữa các phân tử tăng lên), do đó nội năng của hỗn hợp **tăng lên**.
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h7.png
+
+Câu 3. Khi học về chất khí, một học sinh quan sát quả bóng bay bị bóp nhẹ thì căng cứng hơn. Học sinh nêu giả thuyết: "Ở nhiệt độ không đổi, áp suất của một lượng khí xác định tỉ lệ nghịch với thể tích của nó". Để kiểm chứng, học sinh dùng một xilanh kín có pit-tông di chuyển được, trên thân xilanh có vạch chia thể tích, đầu xilanh nối với một áp kế. Học sinh đẩy pit-tông từ từ để giảm thể tích khí bên trong và ghi lại các cặp giá trị $(p,V)$ như bảng dưới:
+Xét tính đúng/sai của các nhận định sau:
+a) Từ bảng số liệu thực nghiệm, học sinh có thể kết luận giả thuyết ban đầu là đúng trong giới hạn cho phép. (Đ)
+b) Kết quả đo thể tích là trực tiếp, còn đo áp suất là gián tiếp. (S)
+c) Học sinh phải đẩy pit-tông từ từ nhằm mục đích giữ cho nhiệt độ của khối khí bên trong xilanh không thay đổi. (Đ)
+d) Tích số $p.V$ trong các lần đo có sự sai lệch nhỏ chủ yếu là do nhiệt độ phòng thay đổi đột ngột. (S)
+Lời giải: a) Đúng: Tính tích $p.V$ qua $4$ lần đo lần lượt là: $40,0$; $39,9$; $40,2$; $39,8bar.{cm}^{3}$. Giá trị tích $p.V \approx 40$ gần như không đổi đủ để kết luận giả thuyết đúng trong giới hạn sai số thực nghiệm cho phép.
+b) Sai: Thể tích đọc trực tiếp trên vạch chia của xilanh và áp suất đọc trực tiếp trên áp kế, nên cả hai đại lượng đều được đo **trực tiếp**.
+c) Đúng: Đẩy pit-tông từ từ giúp khối khí có đủ thời gian trao đổi nhiệt với môi trường bên ngoài, giữ cho nhiệt độ khối khí không đổi (đảm bảo quá trình đẳng nhiệt).
+d) Sai: Sự sai lệch nhỏ của tích $p.V$ chủ yếu do sai số dụng cụ (độ chia nhỏ nhất của vạch chia và áp kế) hoặc rò rỉ khí nhỏ, không phải do nhiệt độ phòng thay đổi đột ngột.
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h8.png
+
+Câu 4. Trong quá trình hàn thiếc, mỏ hàn làm thiếc nóng lên và nóng chảy, thiếc lỏng bám vào bề mặt kim loại cần nối, len vào khe hở giữa các mối nối, khi nguội đi, thiếc đông đặc.
+a) Trong quá trình đông đặc, nội năng của thiếc giảm. (Đ)
+b) Nhiệt độ nóng chảy của thiếc cao hơn nhiệt độ nóng chảy của vật cần nối. (S)
+c) Mối nối chắc chắn là nhờ lực liên kết phân tử chất rắn lớn hơn chất lỏng. (Đ)
+d) Trong quá trình nóng chảy, thiếc luôn nhận nhiệt lượng làm nhiệt độ tăng. (S)
+Lời giải: a) Đúng: Trong quá trình đông đặc, thiếc tỏa nhiệt lượng ra môi trường nên nội năng của thiếc giảm.
+b) Sai: Để hàn được mối nối mà không làm chảy vật cần nối, nhiệt độ nóng chảy của thiếc hàn phải **thấp hơn** nhiệt độ nóng chảy của vật cần nối.
+c) Đúng: Khi thiếc đông đặc thành chất rắn, lực liên kết giữa các phân tử chất rắn lớn hơn rất nhiều so với chất lỏng, giúp mối nối bám chặt và chắc chắn.
+d) Sai: Thiếc là chất rắn kết tinh; trong suốt quá trình nóng chảy, thiếc nhận nhiệt lượng để phá vỡ mạng tinh thể còn **nhiệt độ của thiếc không đổi**.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một bình kín chứa khí hydrogen ở nhiệt độ $25^{{^\circ}}C$. Căn bậc hai của trung bình bình phương tốc độ phân tử hydrogen trong bình $\sqrt{\overline{v^{2}}}$ có giá trị $x.10^{3}m/s$. Khối lượng mol của khí hydrogen là $2g/mol$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).
+Đáp án: 1,9
+Lời giải: Đổi đơn vị: $T = 25 + 273 = 298K$; $M = 2g/mol = 2.10^{- 3}kg/mol$; $R = 8,31J/(mol.K)$.
+Căn bậc hai của trung bình bình phương tốc độ phân tử là
+$\sqrt{\overline{v^{2}}} = \sqrt{\frac{3RT}{M}} = \sqrt{\frac{3.8,31.298}{2.10^{- 3}}} \approx 1927,3m/s \approx 1,9.10^{3}m/s$. Suy ra $x \approx 1,9$.
+Đáp án: 1,9
+
+Câu 2. Một bong bóng khí có thể tích $V$ nổi lên từ đáy hồ. Khi lên đến mặt nước, thể tích của bong bóng khí bằng $1,2V$. Cho áp suất khí quyển là $10^{5}Pa$, khối lượng riêng của nước là $10^{3}{kg/m}^{3}$, $g = 10{m/s}^{2}$. Coi nhiệt độ là như nhau tại mọi điểm. Độ sâu của đáy hồ là bao nhiêu mét (kết quả làm tròn đến hàng phần nguyên)?
+Đáp án: 2
+Lời giải: Tại đáy hồ có độ sâu $h$, áp suất là $p_{1} = p_{0} + \rho gh$ và thể tích $V_{1} = V$. Tại mặt nước, áp suất là $p_{2} = p_{0} = 10^{5}Pa$ và thể tích $V_{2} = 1,2V$.
+Do nhiệt độ không đổi, áp dụng định luật Boyle: $p_{1}V_{1} = p_{2}V_{2}$
+$\Rightarrow \left( p_{0} + \rho gh \right)V = 1,2p_{0}V \Rightarrow 10^{5} + 10^{3}.10.h = {1,2.10}^{5} \Rightarrow h = 2m$.
+Đáp án: 2
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h10.png
+
+Câu 3. Bỏ một cục nước đá đang tan vào một nhiệt lượng kế chứa $1,5kg$ nước ở $30^{{^\circ}}C$. Sau khi nó có cân bằng nhiệt người ta mang cục nước đá ra cân lại, khối lượng của nó chỉ còn lại $0,55kg$. Bỏ qua sự mất mát nhiệt ra môi trường. Biết $c_{nước} = 4200J/kg.độ$; $\lambda_{nướcđá} = 3,4.10^{5}J/kg$. Khối lượng của cục nước đá ban đầu là bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 1,1
+Lời giải: Vì sau khi cân bằng nhiệt vẫn còn lại $0,55kg$ nước đá chưa tan hết nên nhiệt độ cân bằng của hệ là $t = 0^{{^\circ}}C$. Nước đá ban đầu đang tan ở $0^{{^\circ}}C$.
+Nhiệt lượng do $1,5kg$ nước tỏa ra để hạ nhiệt độ từ $30^{{^\circ}}C$ xuống $0^{{^\circ}}C$ là
+$Q_{tỏa} = m_{nước}c_{nước}\Delta t = 1,5.4200.30 = 189000J$.
+Khối lượng nước đá đã tan là $\Delta m = \frac{Q_{tỏa}}{\lambda_{nướcđá}} = \frac{189000}{3,4.10^{5}} \approx 0,556kg$.
+Khối lượng cục nước đá ban đầu là $m_{0} = 0,55 + 0,556 = 1,106kg \approx 1,1kg$.
+Đáp án: 1,1
+
+Câu 4. Một bình kín chứa một chất khí được nén ở nhiệt độ $25^{{^\circ}}C$ và áp suất $30atm$. Nếu nhiệt độ trong bình giảm xuống còn $10^{{^\circ}}C$ và $\frac{1}{4}$ lượng khí thoát ra khỏi bình thì áp suất khí sẽ bằng bao nhiêu atm (kết quả làm tròn đến chữ số hàng phần mười)?
+Đáp án: 21,4
+Lời giải: Trạng thái ban đầu: $T_{1} = 25 + 273 = 298K$, $p_{1} = 30atm$, số mol $n_{1}$.
+Trạng thái sau: $T_{2} = 10 + 273 = 283K$, thoát ra $\frac{1}{4}$ lượng khí nên còn lại $n_{2} = \frac{3}{4}n_{1}$.
+Vì thể tích bình kín $V$ không đổi, từ phương trình Clapeyron $pV = nRT$ ta có
+$\frac{p_{2}}{p_{1}} = \frac{n_{2}}{n_{1}}.\frac{T_{2}}{T_{1}} \Rightarrow \frac{p_{2}}{30} = \frac{3}{4}.\frac{283}{298} \Rightarrow p_{2} \approx 21,4atm$.
+Đáp án: 21,4
+
+Câu 5. Sử dụng các thông tin sau cho câu 5 và câu 6: Túi khí của xe ô tô sẽ phồng lên nhanh chóng khi một va chạm đủ mạnh từ bên ngoài gây ra phản ứng hoá học và giải phóng một lượng lớn khí nitrogen. Trong một thử nghiệm, túi khí phồng lên đến thể tích $60.10^{- 3}m^{3}$ và áp suất $10^{3}kPa$ ở nhiệt độ là $27^{{^\circ}}C$.
+Số mol khí trong túi là bao nhiêu mol? (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 24
+Lời giải: Đổi đơn vị: $V = 60.10^{- 3}m^{3}$; $p = 10^{3}kPa = 10^{6}Pa$; $T = 27 + 273 = 300K$.
+Áp dụng phương trình Clapeyron: $n = \frac{pV}{RT} = \frac{10^{6}.60.10^{- 3}}{8,31.300} \approx 24\ mol$.
+Đáp án: 24
+
+Câu 6. Sử dụng các thông tin sau cho câu 5 và câu 6: Túi khí của xe ô tô sẽ phồng lên nhanh chóng khi một va chạm đủ mạnh từ bên ngoài gây ra phản ứng hoá học và giải phóng một lượng lớn khí nitrogen. Trong một thử nghiệm, túi khí phồng lên đến thể tích $60.10^{- 3}m^{3}$ và áp suất $10^{3}kPa$ ở nhiệt độ là $27^{{^\circ}}C$.
+Trước khi túi khí phồng lên do va chạm như mô tả trên, khí nằm trong ngăn chứa có áp suất ban đầu là $x.10^{7}Pa$, thể tích $7,6.10^{- 5}m^{3}$ ở cùng nhiệt độ $27^{{^\circ}}C$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 78,9
+Lời giải: Ở cùng nhiệt độ $27^{{^\circ}}C$, áp dụng định luật Boyle cho lượng khí trong túi khí:
+$p_{1}V_{1} = p_{2}V_{2} \Rightarrow p_{1} = \frac{p_{2}V_{2}}{V_{1}} = \frac{10^{6}.60.10^{- 3}}{7,6.10^{- 5}} \approx 78,9.10^{7}Pa$. Suy ra $x \approx 78,9$.
+Đáp án: 78,9

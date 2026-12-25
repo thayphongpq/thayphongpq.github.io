@@ -1,0 +1,231 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG CHÂU VĂN LIÊM - CẦN THƠ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi hai vật đạt trạng thái cân bằng nhiệt, chúng có cùng
+A. khối lượng.
+B. thể tích.
+C. nội năng.
+*D. nhiệt độ.
+Lời giải: Hai vật đạt trạng thái cân bằng nhiệt khi chúng có cùng nhiệt độ. **Chọn D**
+
+Câu 2. Khi rót nước từ chai vào một cốc có dung tích đủ lớn và nước không bị đổ ra ngoài, đặc điểm nào của nước gần như không đổi?
+A. Chiều cao của nước.
+B. Diện tích mặt thoáng.
+C. Hình dạng.
+*D. Thể tích.
+Lời giải: Nước ở thể lỏng có hình dạng phụ thuộc bình chứa nhưng có thể tích xác định, nên khi rót không bị đổ ra ngoài thì thể tích gần như không đổi. **Chọn D**
+
+Câu 3. Độ không tuyệt đối 0 K tương ứng với
+A. 100°C.
+B. 0°C.
+*C. -273,15°C.
+D. -237,15°C.
+Lời giải: Theo thang nhiệt độ Kelvin, $T\left( \text{K} \right) = t\left( \ ^{o}\text{C} \right) + 273,15$, nên $0\text{~K}$ tương ứng với $- 273,15^{\circ}\text{C}$.
+**Chọn C**
+
+Câu 4. Trong suốt quá trình sôi của một chất lỏng tinh khiết ở áp suất không đổi, nhiệt độ của chất lỏng
+A. tăng liên tục.
+B. tăng rồi giảm.
+*C. không đổi.
+D. giảm liên tục.
+Lời giải: Trong suốt quá trình sôi của chất lỏng tinh khiết ở áp suất không đổi, nhiệt độ của chất lỏng giữ không đổi. **Chọn C**
+
+Câu 5. Quá trình một chất chuyển từ thể rắn sang thể lỏng được gọi là
+A. hoá hơi.
+B. ngưng tụ.
+*C. nóng chảy.
+D. đông đặc.
+Lời giải: Quá trình chuyển từ thể rắn sang thể lỏng là quá trình nóng chảy. **Chọn C**
+
+Câu 6. Trong thí nghiệm xác định nhiệt dung riêng của nước, việc khuấy nước trong quá trình đun nhằm
+*A. giúp nhiệt độ của nước đồng đều hơn.
+B. ngăn sự truyền nhiệt ra môi trường.
+C. làm tăng khối lượng nước.
+D. làm giảm công suất dây nung.
+Lời giải: Khuấy nước liên tục trong quá trình đun giúp nhiệt độ của nước ở các vùng trong bình đồng đều hơn. **Chọn A**
+
+Câu 7. Vật A có nhiệt độ 30°C, vật B có nhiệt độ 300 K. Khi đặt hai vật tiếp xúc nhiệt thì
+*A. nhiệt sẽ truyền từ vật A sang vật B vì vật A có nhiệt độ cao hơn.
+B. nhiệt sẽ truyền từ vật B sang vật A vì vật B có nhiệt độ cao hơn.
+C. không có sự truyền nhiệt vì nhiệt độ hai vật bằng nhau.
+D. hệ hai vật đạt trạng thái cân bằng nhiệt và có cùng nhiệt độ 165 K.
+Lời giải: Đổi nhiệt độ vật A sang thang Kelvin: $T_{A} = 30 + 273,15 = 303,15\text{~K} > T_{B} = 300\text{~K}$, do đó nhiệt truyền từ vật A sang vật B. **Chọn A**
+
+Câu 8. Một khối khí có nội năng ban đầu 1200 J trải qua hai quá trình liên tiếp. Trong quá trình thứ nhất, khí nhận nhiệt lượng 600 J và thực hiện công 250 J. Trong quá trình thứ hai, khí tỏa nhiệt lượng 300 J và nhận công 150 J. Nội năng cuối cùng của khối khí là
+A. 1000 J.
+B. 2000 J.
+C. 1700 J.
+*D. 1400 J.
+Lời giải: Áp dụng định luật I nhiệt động lực học cho hai quá trình liên tiếp với nội năng đầu $U_{0}$.
+$U = U_{0} + \left( Q_{1} + A_{1} \right) + \left( Q_{2} + A_{2} \right) = 1200 + (600 - 250) + ( - 300 + 150) = 1400\text{~J}$.
+**Chọn D**
+
+Câu 9. Thế năng tương tác giữa các phân tử tồn tại do
+*A. giữa các phân tử có lực tương tác.
+B. vật chuyển động so với mặt đất.
+C. các phân tử có cùng khối lượng.
+D. các phân tử có tốc độ bằng nhau.
+Lời giải: Thế năng tương tác phân tử xuất hiện do giữa các phân tử có lực tương tác (hút và đẩy).
+**Chọn A**
+
+Câu 10. Trong thí nghiệm xác định nhiệt dung riêng của nước, học sinh tính nhiệt dung riêng bằng công thức $c = \frac{Q}{m.\Delta T} = \frac{\overline{P}.\Delta\tau}{m.\Delta T}$, trong đó $\overline{P}$ là giá trị trung bình của công suất dòng điện, $\Delta\tau$ là thời gian đun nước, $\Delta T$ là độ tăng nhiệt độ của nước trong thời gian $\Delta\tau,m$ là khối lượng nước. Thực tế, một phần điện năng làm nóng bình chứa và truyền ra môi trường. Kết quả tính được nhiệt dung riêng
+A. nhỏ hơn giá trị thực vì nhiệt lượng thực sự nước nhận nhỏ hơn.
+*B. lớn hơn giá trị thực vì nhiệt lượng thực sự nước nhận nhỏ hơn.
+C. bằng không vì có sự truyền nhiệt ra môi trường.
+D. bằng giá trị thực vì hao phí không ảnh hưởng kết quả.
+Lời giải: Do có hao phí nhiệt làm nóng bình và truyền ra môi trường nên nhiệt lượng thực tế nước nhận nhỏ hơn điện năng $\overline{P} \cdot \Delta\tau$ cung cấp, làm giá trị $c$ tính theo công thức lớn hơn giá trị thực.
+**Chọn B**
+
+Câu 11. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá bằng dây nung điện, dụng cụ dùng để đo khối lượng nước đá tan là
+A. đồng hồ bấm giây.
+B. oát kế.
+*C. cân điện tử.
+D. nhiệt kế.
+Lời giải: Khối lượng nước đá tan chảy được đo trực tiếp bằng cân điện tử. **Chọn C**
+
+Câu 12. Chuyển động Brown là bằng chứng cho thấy
+*A. các phân tử môi trường chuyển động không ngừng.
+B. các hạt nhỏ chỉ chuyển động khi có gió.
+C. giữa các phân tử không có khoảng cách.
+D. các phân tử môi trường đứng yên.
+Lời giải: Chuyển động Brown là bằng chứng thực nghiệm chứng tỏ các phân tử của môi trường chuyển động hỗn loạn không ngừng. **Chọn A**
+
+Câu 13. Nhiệt dung riêng của một chất tại áp suất không đổi cho biết nhiệt lượng cần cung cấp để
+*A. làm tăng nhiệt độ của 1 kg chất đó lên 1 K.
+B. làm hóa hơi hoàn toàn 1 kg chất đó.
+C. làm nóng chảy hoàn toàn 1 kg chất đó.
+D. làm tăng nhiệt độ của toàn bộ vật lên 1 K.
+Lời giải: Theo định nghĩa, nhiệt dung riêng cho biết nhiệt lượng cần cung cấp để làm tăng nhiệt độ của $1\text{~kg}$ chất đó lên $1\text{~K}$ (hoặc $1^{\circ}\text{C}$). **Chọn A**
+
+Câu 14. Khi nói về nhiệt độ nóng chảy và nhiệt nóng chảy riêng của một chất, phát biểu nào sai?
+A. Nhiệt nóng chảy riêng giúp tính nhiệt lượng làm nóng chảy hoàn toàn chất ở nhiệt độ nóng chảy.
+B. Nhiệt nóng chảy riêng của một chất tinh khiết ở áp suất xác định có giá trị xác định.
+*C. Nhiệt nóng chảy riêng của nước đá ở áp suất tiêu chuẩn có giá trị bằng 0°C.
+D. Nhiệt độ nóng chảy là thông tin giúp xác định điều kiện nhiệt độ để nấu chảy kim loại.
+Lời giải: $0^{\circ}\text{C}$ là nhiệt độ nóng chảy của nước đá ở áp suất tiêu chuẩn, không phải nhiệt nóng chảy riêng.
+**Chọn C**
+
+Câu 15. Độ biến thiên nội năng của một vật bằng -80 J. Điều này có nghĩa là
+A. nội năng lúc sau của vật bằng 80 J.
+B. nội năng của vật tăng 80 J.
+C. nội năng lúc đầu của vật bằng 80 J.
+*D. nội năng của vật giảm 80 J.
+Lời giải: Độ biến thiên nội năng $\Delta U = - 80\text{~J} < 0$ cho biết nội năng của vật đã giảm đi $80\text{~J}$. **Chọn D**
+
+Câu 16. Một ấm điện công suất 1000 W, hiệu suất 80%, được dùng để biến hoàn toàn 0,2 kg nước ở 20°C thành hơi ở 100°C. Biết nhiệt dung riêng của nước là 4200 J/(kg.K); nhiệt hóa hơi riêng của nước là 2,3.10$^{6}$ J/kg. Thời gian quá trình trên diễn ra là
+A. 824 s.
+B. 527 s.
+C. 575 s.
+*D. 659 s.
+Lời giải: Nhiệt lượng có ích cần cung cấp là
+$Q_{\text{ích}} = mc\Delta t + mL = 0,2.4200.(100 - 20) + 0,2.2,3.10^{6} = 527200\text{~J}$.
+Thời gian đun là $t = \frac{Q_{\text{ích}}}{H.P} = \frac{527200}{0,8 \cdot 1000} = 659\text{~s}$. **Chọn D**
+
+Câu 17. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước, khối lượng nước cân được giảm từ $m_{1}$ tới $m_{2}$, nếu không có nước bị đổ hoặc bắn ra ngoài, khối lượng nước đã hóa hơi là
+A. $m_{2} - m_{1}$.
+*B. $m_{1} - m_{2}$.
+C. $m_{1}$.
+D. $m_{2}$.
+Lời giải: Khối lượng nước giảm từ $m_{1}$ xuống $m_{2}$ nên lượng nước đã chuyển thành hơi là $m_{1} - m_{2}$.
+**Chọn B**
+
+Câu 18. Trường hợp nào sau đây làm thay đổi nội năng chủ yếu bằng cách truyền nhiệt?
+A. Dùng búa đập nhiều lần vào miếng kim loại.
+*B. Đun nước bằng ngọn lửa.
+C. Cọ xát một thanh kim loại lên mặt bàn.
+D. Nén nhanh không khí trong bơm xe.
+Lời giải: Đun nước bằng ngọn lửa làm thay đổi nội năng bằng cách truyền nhiệt; các phương án còn lại là thực hiện công. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Đổ 500 g nước ở 20°C vào nhiệt lượng kế chứa 200 g nước đá ở nhiệt độ -5°C. Biết nhiệt dung riêng của nước đá là 2100 J/(kg.K); nhiệt dung riêng của nước là 4200 J/(kg.K); nhiệt nóng chảy riêng của nước đá là $3,{4.10}^{5}\text{ }J/kg$. Bỏ qua nhiệt dung của nhiệt lượng kế và sự trao đổi nhiệt với môi trường.
+a) Quá trình nước đá tan dần trong nhiệt lượng kế gọi là quá trình nóng chảy. (Đ)
+b) Trong thang nhiệt độ Kelvin thì nhiệt độ ban đầu của nước là 373 K. (S)
+c) Nhiệt lượng mà 500 g nước đã truyền để giảm từ 20°C đến 0°C là 42 kJ. (Đ)
+d) Lượng nước đá còn lại trong nhiệt lượng kế khi cân bằng nhiệt là 133 g. (S)
+Lời giải: a) Đúng: Nước đá tan dần từ thể rắn sang thể lỏng là quá trình nóng chảy.
+b) Sai: Nhiệt độ ban đầu của nước trong thang Kelvin là $T = 20 + 273 = 293\text{~K}$
+c) Đúng: Nhiệt lượng $500\text{~g}$ nước tỏa ra khi hạ từ $20^{\circ}\text{C}$ xuống $0^{\circ}\text{C}$ là
+$Q_{\text{t}\text{ỏ}\text{a}} = mc\mathrm{\Delta}t = 0,5.4200.(20 - 0) = 42000\text{~J} = 42\text{~kJ}$.
+d) Sai:: Nhiệt lượng cần để $200\text{~g}$ nước đá tăng từ $- 5^{\circ}\text{C}$ lên $0^{\circ}\text{C}$ là
+$Q_{1} = m_{1}c_{1}\mathrm{\Delta}t_{1} = 0,2.2100.5 = 2100\text{~J}$.
+Phần nhiệt lượng còn lại làm tan đá là $\Delta Q = Q_{\text{tỏa}} - Q_{1} = 42000 - 2100 = 39900\text{~J}$
+Làm tan được $m_{\text{tan}} = \frac{\mathrm{\Delta}Q}{\lambda} = \frac{39900}{3,4.10^{5}} \approx 0,1174\text{~kg} = 117,4\text{~g}$.
+Khối lượng nước đá còn lại là $m_{1} - m_{\tan} = 200 - 117,4 = 82,6\text{~g}$ (khác $133\text{~g}$).
+
+Câu 2. Một ấm nước bằng nhôm có khối lượng 400 g, chứa 3 kg nước được đun trên bếp. Khi nhận được nhiệt lượng 740 kJ thì nhiệt độ của ấm nhôm và nước cùng đạt 80°C. Biết nhiệt dung riêng của nhôm là 880 J/(kg.K); nhiệt dung riêng của nước là 4200 J/(kg.K). Biết ban đầu ấm nhôm và nước có cùng nhiệt độ và bỏ qua trao đổi nhiệt của chúng với môi trường.
+a) Trong quá trình đun, ấm nhôm tỏa nhiệt lượng còn nước thu nhiệt lượng. (S)
+b) Nếu nhiệt độ 1 kg nhôm giảm đi 1°C thì nhôm tỏa nhiệt lượng là 880 J. (Đ)
+c) Nếu nhiệt độ 1 kg nước tăng thêm 1°C thì nước phải thu nhiệt lượng là 4200 J. (Đ)
+d) Nhiệt độ ban đầu của nước trong ấm nhôm là 25°C. (S)
+Lời giải: a) Sai: Trong quá trình đun trên bếp, cả ấm nhôm và nước đều thu nhiệt lượng để tăng nhiệt độ.
+b) Đúng: Nhiệt dung riêng của nhôm là $880\text{~J/(kg.K)}$ nên $1\text{~kg}$ nhôm giảm $1^{\circ}\text{C}$ sẽ tỏa ra nhiệt lượng $880\text{~J}$.
+c) Đúng: Nhiệt dung riêng của nước là $4200\text{~J/(kg.K)}$ nên $1\text{~kg}$ nước tăng $1^{\circ}\text{C}$ cần thu nhiệt lượng $4200\text{~J}$.
+d) Sai: Ta có $Q = \left( m_{\text{nhôm}}c_{\text{nhôm}} + m_{\text{nước}}c_{\text{nước}} \right)\left( t - t_{0} \right)$
+$\Rightarrow {740.10}^{3} = (0,4.880 + 3.4200)\left( 80 - t_{0} \right) \Rightarrow t_{0} \approx 22,87^{\circ}\text{C}$ (khác $25^{\circ}\text{C}$).
+
+Câu 3. Công do một khối khí thực hiện trong quá trình giãn nở được tính theo công thức là $A = p.\Delta V$, với p là áp suất của khối khí, $\Delta V$ là độ biến thiên thể tích của khối khí. Khi truyền nhiệt lượng 1800 J cho một khối khí trong xilanh hình trụ thì khí đẩy pit-tông và thực hiện một công có độ lớn 1300 J. Biết áp suất của khối khí được giữ không đổi là ${4.10}^{5}\text{ }Pa$.
+a) Khối khí truyền nhiệt lượng và thực hiện công. (S)
+b) Định luật I nhiệt động lực học được áp dụng trong trường hợp này là $\Delta U = A - Q$. (S)
+c) Nội năng của khối khí đã giảm đi 500 J. (S)
+d) Thể tích của khối khí tăng thêm 3,25 lít. (Đ)
+Lời giải: a) Sai: Khối khí nhận nhiệt lượng từ bên ngoài và thực hiện công đẩy pit-tông.
+b) Sai: $+ Q$
+c) Sai: Độ biến thiên nội năng là $\Delta U = 1800 - 1300 = 500\text{~J} > 0$, nghĩa là nội năng của khối khí tăng thêm $500\text{~J}$.
+d) Đúng: Độ tăng thể tích của khí là $\Delta V = \frac{A_{\text{thực~hiện}}}{p} = \frac{1300}{4.10^{5}} = 3,25.10^{- 3}\text{~m}^{3} = 3,25\text{~lít}$.
+Hình: de/hinh/thithu-chau-van-liem-cantho-h2.png
+
+Câu 4. Đồ thị biểu diễn nhiệt độ của một khối nước đá và nước tạo thành theo nhiệt lượng hệ nhận được khi đun nóng ở áp suất không đổi như hình vẽ. Biết nhiệt nóng chảy riêng của nước đá là $3,{4.10}^{5}\text{ }J/kg$; nhiệt dung riêng của nước 4200 J/(kg.K); nhiệt hóa hơi riêng của nước là $2,{3.10}^{6}\text{ }J/kg$.
+a) Trong giai đoạn OA của đồ thị, nhiệt độ của khối nước đá không tăng là vì nó không nhận được nhiệt lượng. (S)
+b) Sau khi khối nước đá tan chảy thành nước, nhiệt lượng khối nước nhận trong giai đoạn AB là 380 kJ. (S)
+c) Khối lượng của khối nước đá là 0,5 kg. (Đ)
+d) Trong giai đoạn BC của đồ thị đã có 0,1 kg nước bay hơi. (Đ)
+Lời giải: a) Sai: Trong giai đoạn OA, khối nước đá nhận nhiệt lượng $170\text{~kJ}$ để chuyển thể (nóng chảy) ở nhiệt độ không đổi $0^{\circ}\text{C}$.
+b) Sai: Nhiệt lượng nước nhận trong giai đoạn AB là $\Delta Q_{AB} = 380 - 170 = 210\text{~kJ}$ ($380\text{~kJ}$ là tổng nhiệt lượng tính từ lúc bắt đầu đun).
+c) Đúng: Khối lượng nước đá là $m = \frac{Q_{OA}}{\lambda} = \frac{170.10^{3}}{3,4.10^{5}} = 0,5\text{~kg}$.
+d) Đúng: Nhiệt lượng cung cấp trong giai đoạn BC là
+$\Delta Q_{BC} = 610 - 380 = 230\text{~kJ} = 230000\text{~J}$.
+Khối lượng nước đã hóa hơi là $m_{\text{hơi}} = \frac{\Delta Q_{BC}}{L} = \frac{230000}{2,3.10^{6}} = 0,1\text{~kg}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một khối nước đá nặng 0,2 kg ban đầu có nhiệt độ -5°C. Biết nhiệt dung riêng của nước đá, của nước và nhiệt nóng chảy riêng của nước đá lần lượt là 2100 J/(kg.K); 4200 J/(kg.K) và $3,{4.10}^{5}\text{ }J/kg$. Nhiệt lượng cần cung cấp để biến hoàn toàn khối nước đá trên thành nước ở 25°C bằng bao nhiêu kilôjun (làm tròn kết quả đến chữ số hàng đơn vị)?.
+Đáp án: 91
+Lời giải: Nhiệt lượng cần cung cấp cho $m = 0,2\text{~kg}$ nước đá từ $- 5^{\circ}\text{C}$ thành nước ở $25^{\circ}\text{C}$ gồm 3 quá trình: $Q = mc_{\text{đá}}\mathrm{\Delta}_{đá} + m\lambda + mc_{\text{nước}}\mathrm{\Delta}t_{nước}$
+⇒ $Q = 0,2.2100.5 + 0,2.3,4.10^{5} + 0,2.4200.25 = 91100\text{~J} = 91,1\text{~kJ}$
+Đáp án: 91
+
+Câu 2. Thả 0,3 kg nước đá ở -10°C vào bình cách nhiệt chứa 0,5 kg nước ở 20°C. Cho biết: nhiệt dung riêng của nước là 4200 J/(kg.K), của nước đá là 2100 J/(kg.K); nhiệt nóng chảy riêng của nước đá là $3,{4.10}^{5}\text{ }J/kg$. Khối lượng nước đá còn lại khi hệ đạt trạng thái cân bằng nhiệt bằng bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 0,2
+Lời giải: Nhiệt lượng tối đa $0,5\text{~kg}$ nước tỏa ra khi hạ từ $20^{\circ}\text{C}$ xuống $0^{\circ}\text{C}$ là
+$Q_{\text{t}\text{ỏ}\text{a~max}} = 0,5.4200.20 = 42000\text{~J}$.
+Nhiệt lượng cần để $0,3\text{~kg}$ nước đá tăng từ $- 10^{\circ}\text{C}$ lên $0^{\circ}\text{C}$ là
+$Q_{\text{thu1}} = 0,3.2100.10 = 6300\text{~J}$.
+Nhiệt lượng còn lại làm nóng chảy nước đá ở $0^{\circ}\text{C}$ là $\Delta Q = 42000 - 6300 = 35700\text{~J}$, làm tan được khối lượng đá $m_{\text{tan}} = \frac{35700}{3,4.10^{5}} = 0,105\text{~kg}$.
+Khối lượng nước đá còn lại là $m_{\text{còn}} = 0,3 - 0,105 = 0,195\text{~kg}$.
+Đáp án: 0,2
+
+Câu 3. Nhóm học sinh đun 1 kg nước từ 20°C. Khi đạt nhiệt độ 100°C thì bắt đầu sôi. Sau một thời gian, nhóm ngắt điện và rót lượng nước sôi còn lại vào bình có sẵn 200 g nước ở 60°C. Nhiệt độ cân bằng trong bình là 80°C. Biết nhiệt dung riêng và nhiệt hóa hơi riêng của nước lần lượt là 4200 J/(kg.K) và $2,{3.10}^{6}\text{ }J/kg$. Bỏ qua sự trao đổi nhiệt của nước với bình và môi trường. Nhiệt lượng đã cung cấp cho nước trong suốt quá trình đun bằng bao nhiêu kilôjun (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 2176
+Lời giải: Gọi $m_{1}$ là khối lượng nước sôi ($100^{\circ}\text{C}$) còn lại được rót vào bình chứa $m_{2} = 0,2\text{~kg}$ nước ở $60^{\circ}\text{C}$. Phương trình cân bằng nhiệt khi đạt $80^{\circ}\text{C}$:
+$m_{1}c\left( t_{1} - t \right) = m_{2}c\left( t - t_{2} \right)$ ⇒ $m_{1}.(100 - 80) = 0,2.(80 - 60) \Rightarrow m_{1} = 0,2\text{~kg}$.
+Khối lượng nước đã hóa hơi trong lúc đun sôi là $\Delta m = m_{0} - m_{1} = 1 - 0,2 = 0,8\text{~kg}$.
+Tổng nhiệt lượng đã cung cấp cho nước trong suốt quá trình đun là:
+$$Q = m_{0}c\left( t_{1} - t_{0} \right) + \Delta mL = 1.4200.(100 - 20) + 0,8.2,3.10^{6} = 2176000\text{~J} = 2176\text{~kJ}$$
+Đáp án: 2176
+
+Câu 4. Một khối khí tỏa nhiệt ra môi trường trong một khoảng thời gian thì nội năng giảm từ 700 J xuống 360 J. Độ biến thiên nội năng của khối khí có độ lớn bằng bao nhiêu jun?
+Đáp án: 340
+Lời giải: Độ lớn độ biến thiên nội năng của khối khí là $|\Delta U| = |360 - 700| = 340\text{~J}$.
+Đáp án: 340
+
+Câu 5. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước, dây nung công suất 500 W hoạt động trong 450 s khi nước đang sôi. Khối lượng nước giảm từ 350 g xuống 250 g. Bỏ qua trao đổi nhiệt với môi trường. Nhiệt hóa hơi riêng của nước đo được là x. $10^{6}\text{ }J/kg$. Tìm x (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 2,25
+Lời giải: Nhiệt lượng dây nung cung cấp là $Q = P.t = 500.450 = 225000\text{~J}$.
+Khối lượng nước hóa hơi là $\Delta m = 350 - 250 = 100\text{~g} = 0,1\text{~kg}$.
+Nhiệt hóa hơi riêng đo được là $L = \frac{Q}{\Delta m} = \frac{225000}{0,1} = 2,25.10^{6}\text{~J/kg} \Rightarrow x = 2,25$.
+Đáp án: 2,25
+
+Câu 6. Một miếng kim loại khối lượng 0,2 kg nhận nhiệt lượng 1800 J làm nhiệt độ tăng thêm 20°C. Nhiệt dung riêng của kim loại bằng bao nhiêu J/(kg.K)?
+Đáp án: 450
+Lời giải: Nhiệt dung riêng của kim loại là $c = \frac{Q}{m \cdot \Delta T} = \frac{1800}{0,2.20} = 450\text{~J/(kg.K)}$.
+Đáp án: 450

@@ -1,0 +1,238 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A23
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Xét một lượng nước đá đang tan đẳng áp ở $0\ ^{{^\circ}}C$ thành nước lỏng ở $0\ ^{{^\circ}}C$. Trong quá trình này, đại lượng nào sau đây của hệ không thay đổi?
+A. Thế năng tương tác trung bình giữa các phân tử nước.
+B. Nội năng của toàn bộ hệ nước và nước đá.
+*C. Động năng tịnh tiến trung bình của các phân tử nước.
+D. Mức độ trật tự trong cấu trúc sắp xếp các phân tử nước.
+Lời giải: Trong quá trình nóng chảy đẳng áp ở nhiệt độ không đổi ($0\ ^{{^\circ}}C$), động năng tịnh tiến trung bình của các phân tử chỉ phụ thuộc vào nhiệt độ tuyệt đối nên không đổi. Tuy nhiên, hệ nhận nhiệt lượng để phá vỡ liên kết tinh thể nên khoảng cách và thế năng tương tác trung bình tăng lên, dẫn đến nội năng tăng và trật tự tinh thể giảm. **Chọn C**
+
+Câu 2. Để làm nguội nhanh một đĩa kim loại nóng mà không làm biến dạng nó do sốc nhiệt quá mức, người ta có thể đặt đĩa tiếp xúc với một khối vật liệu có cùng khối lượng ở nhiệt độ phòng. Vật liệu nào là tối ưu nhất nếu chỉ xét khả năng hấp thụ nhiệt mà bản thân tăng nhiệt độ ít nhất?
+*A. Vật liệu có nhiệt dung riêng lớn nhất.
+B. Vật liệu có nhiệt dung riêng nhỏ nhất.
+C. Vật liệu có nhiệt nóng chảy riêng nhỏ nhất.
+D. Vật liệu có khối lượng riêng lớn nhất.
+Lời giải: Theo công thức $Q = mc\Delta T$, với cùng khối lượng $m$ và cùng độ tăng nhiệt độ nhỏ $\Delta T$, vật liệu có nhiệt dung riêng $c$ càng lớn thì hấp thụ được nhiệt lượng $Q$ càng nhiều mà nhiệt độ của bản thân nó tăng lên ít nhất, giúp duy trì chênh lệch nhiệt độ lớn hơn để làm nguội đĩa kim loại. **Chọn A**
+
+Câu 3. Trong các phát biểu sau đây về nhiệt hóa hơi riêng $L$ của một chất lỏng, phát biểu nào là đúng?
+*A. Nhiệt hóa hơi riêng của chất lỏng phụ thuộc vào nhiệt độ mà tại đó chất lỏng hóa hơi.
+B. Nhiệt hóa hơi riêng là nhiệt lượng cần thiết để $1\ kg$ chất lỏng tăng nhiệt độ lên đến nhiệt độ sôi.
+C. Đối với cùng một chất lỏng, nhiệt hóa hơi riêng luôn nhỏ hơn nhiệt nóng chảy riêng.
+D. Nhiệt hóa hơi riêng tỉ lệ thuận với khối lượng chất lỏng cần hóa hơi.
+Lời giải: Nhiệt hóa hơi riêng $L$ phụ thuộc vào bản chất chất lỏng và nhiệt độ hóa hơi (nhiệt độ càng cao, động năng phân tử càng lớn, lực liên kết giảm nhẹ nên $L$ giảm dần và tiến về $0$ tại nhiệt độ tới hạn). $L$ không phụ thuộc vào khối lượng $m$ và đối với nước thì $Lgg\lambda$. **Chọn A**
+
+Câu 4. Vì sao khi thổi nhẹ lên bề mặt cốc nước nóng ta thấy nước nguội nhanh hơn, còn khi hà hơi vào bàn tay vào mùa đông ta lại thấy ấm?
+A. Khí thở ra khi thổi có nhiệt độ thấp hơn nhiều so với khi hà hơi.
+*B. Khi thổi, dòng khí chuyển động nhanh làm tăng tốc độ bay hơi thu nhiệt trên mặt nước; khi hà hơi, hơi nước ấm trong miệng ngưng tụ nhẹ và truyền nhiệt cho da tay.
+C. Khi thổi làm giảm áp suất khí quyển trên mặt nước nên nhiệt dung riêng của nước giảm.
+D. Khi thổi, các phân tử không khí thực hiện công âm lên mặt nước làm nội năng nước giảm.
+Lời giải: Khi thổi, luồng khí cuốn theo hơi nước sát mặt thoáng đi, làm tăng tốc độ bay hơi (quá trình thu nhiệt) của nước nóng, giúp nước nguội nhanh. Khi hà hơi chậm vào tay, luồng khí ấm áp sát da tay truyền nhiệt trực tiếp cho tay và hạn chế sự bay hơi làm mát. **Chọn B**
+
+Câu 5. Trong thí nghiệm quan sát chuyển động Brown của các hạt phấn hoa lơ lửng trong nước, nếu tăng nhiệt độ của nước lên và giữ nguyên kích thước hạt phấn hoa thì hiện tượng quan sát được là
+A. các hạt phấn hoa chuyển động hỗn loạn nhanh hơn vì bản thân các hạt phấn hoa tự sinh ra lực đẩy lớn hơn.
+*B. các hạt phấn hoa chuyển động hỗn loạn nhanh hơn vì các phân tử nước chuyển động nhiệt nhanh hơn và va chạm mạnh hơn vào hạt phấn hoa.
+C. quỹ đạo của hạt phấn hoa trở nên thẳng và đều đặn hơn.
+D. chuyển động Brown yếu đi vì độ nhớt của nước giảm làm lực va chạm giảm.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn của các hạt rắn kích thước nhỏ do bị các phân tử chất lỏng (hoặc khí) va chạm không cân bằng từ mọi phía. Khi tăng nhiệt độ, phân tử nước chuyển động nhiệt nhanh hơn, va chạm mạnh và thường xuyên hơn làm hạt phấn hoa chuyển động hỗn loạn nhanh hơn. **Chọn B**
+
+Câu 6. Hai bình kín có thể tích bằng nhau chứa cùng một loại khí lí tưởng ở cùng một áp suất $p$, nhưng nhiệt độ tuyệt đối ở bình $1$ cao gấp đôi nhiệt độ tuyệt đối ở bình $2$ ($T_{1} = 2T_{2}$). So sánh mật độ phân tử $n$ và động năng tịnh tiến trung bình $\overline{E_{đ}}$ của phân tử khí trong hai bình:
+A. $n_{1} = 2n_{2}$ và $\overline{E_{đ1}} = 2\overline{E_{đ2}}$.
+*B. $n_{1} = \frac{1}{2}n_{2}$ và $\overline{E_{đ1}} = 2\overline{E_{đ2}}$.
+C. $n_{1} = \frac{1}{2}n_{2}$ và $\overline{E_{đ1}} = \overline{E_{đ2}}$.
+D. $n_{1} = 2n_{2}$ và $\overline{E_{đ1}} = \frac{1}{2}\overline{E_{đ2}}$.
+Lời giải: Động năng tịnh tiến trung bình $\overline{E_{đ}} = \frac{3}{2}kT \propto T$, nên $T_{1} = 2T_{2} \Rightarrow \overline{E_{đ1}} = 2\overline{E_{đ2}}$. Mặt khác, áp suất $p = nkT = const \Rightarrow n = \frac{p}{kT}$, nên khi $T_{1} = 2T_{2}$ thì $n_{1} = \frac{1}{2}n_{2}$. **Chọn B**
+
+Câu 7. Trên giản đồ $p - V$ của một lượng khí lí tưởng xác định, xét hai đường đẳng nhiệt ứng với các nhiệt độ $T_{1}$ và $T_{2}$ cùng ba trạng thái $A,B,C$ như hình vẽ. Phát biểu nào sau đây là **sai**?
+Hình: de/hinh/thaythanh-a23-h1.png
+A. Nhiệt độ $T_{2}$ lớn hơn nhiệt độ $T_{1}$.
+B. Động năng tịnh tiến trung bình của phân tử khí ở trạng thái $A$ bằng ở trạng thái $B$.
+*C. Mật độ phân tử khí ở trạng thái $C$ lớn hơn ở trạng thái $A$.
+D. Nội năng của khối khí ở trạng thái $C$ lớn hơn ở trạng thái $B$.
+Lời giải: Đường đẳng nhiệt nằm phía trên bên phải ứng với nhiệt độ cao hơn nên $T_{2} > T_{1}$, suy ra $U_{C} > U_{B}$. Trạng thái $A$ và $B$ cùng nằm trên đường đẳng nhiệt $T_{1}$ nên có cùng động năng tịnh tiến trung bình. Trạng thái $C$ và $A$ có cùng thể tích $V$ và cùng lượng khí (cùng số phân tử $N$), nên mật độ phân tử $n = N/V$ ở $C$ và $A$ bằng nhau. **Chọn C**
+
+Câu 8. Một lượng khí lí tưởng xác định thực hiện quá trình biến đổi trạng thái sao cho đồ thị biểu diễn sự phụ thuộc của áp suất $p$ theo nhiệt độ tuyệt đối $T$ là một đường thẳng có phần kéo dài đi qua gốc tọa độ $O$. Nếu cho khối khí chuyển sang một quá trình khác có đồ thị $p - T$ cũng là đường thẳng đi qua $O$ nhưng có hệ số góc lớn hơn thì
+A. thể tích của khối khí ở quá trình sau lớn hơn quá trình trước.
+*B. thể tích của khối khí ở quá trình sau nhỏ hơn quá trình trước.
+C. số mol khí đã tăng lên trong quá trình sau.
+D. áp suất khí ở quá trình sau luôn nhỏ hơn ở cùng nhiệt độ.
+Lời giải: Từ phương trình Clapeyron $pV = nRT \Rightarrow p = \left( \frac{nR}{V} \right)T$. Đường đẳng tích trên hệ $p - T$ là đường thẳng kéo dài qua gốc $O$ có hệ số góc $a = \frac{nR}{V}$. Với cùng một lượng khí ($n$ không đổi), hệ số góc lớn hơn chứng tỏ thể tích $V$ nhỏ hơn. **Chọn B**
+
+Câu 9. Trong một xi-lanh thẳng đứng đặt cố định, một piston nhẹ, nhẵn có thể trượt không ma sát bịt kín một lượng khí lí tưởng. Nếu đặt thêm một quả cân lên trên piston và giữ nhiệt độ khí không đổi, trạng thái mới của khí khi cân bằng sẽ có
+A. áp suất tăng, mật độ phân tử tăng và tốc độ trung bình của phân tử tăng.
+*B. áp suất tăng, mật độ phân tử tăng và động năng trung bình của phân tử không đổi.
+C. áp suất không đổi, thể tích giảm và nội năng giảm.
+D. áp suất tăng, mật độ phân tử không đổi và khí tỏa nhiệt ra môi trường.
+Lời giải: Đặt thêm quả cân làm áp suất bên ngoài tác dụng lên piston tăng, khi cân bằng áp suất khí tăng lên. Do nhiệt độ không đổi ($T = const$), động năng trung bình (và nội năng khí lí tưởng) không đổi. Theo định luật Boyle, thể tích giảm nên mật độ phân tử $n = N/V$ tăng. **Chọn B**
+
+Câu 10. Một lượng khí lí tưởng thực hiện quá trình biến đổi mà trên đồ thị $V - T$ (trục tung là $V$, trục hoành là $T$) là một đường thẳng có phần kéo dài cắt trục tung tại điểm $V_{0} > 0$. Khi nhiệt độ $T$ tăng dần dọc theo quá trình này, áp suất của khối khí sẽ
+*A. tăng dần.
+B. giảm dần.
+C. không đổi.
+D. tăng rồi giảm.
+Lời giải: Xét đường thẳng $V = aT + V_{0}$ với $V_{0} > 0$. Từ phương trình trạng thái $p = \frac{nRT}{V} = \frac{nRT}{aT + V_{0}} = \frac{nR}{a + V_{0}/T}$. Khi $T$ tăng dần, $V_{0}/T$ giảm dần nên mẫu số giảm, suy ra áp suất $p$ tăng dần (có thể kiểm tra nhanh bằng cách vẽ các tia đẳng áp từ gốc $O$ có hệ số góc $nR/p$: khi $T$ tăng dọc theo đường thẳng cắt trục tung dương, tia nối từ gốc $O$ tới điểm trạng thái có độ dốc $V/T$ giảm dần nên $p$ tăng dần). **Chọn A**
+
+Câu 11. Phát biểu nào sau đây về từ trường và đường sức từ là đúng?
+A. Đường sức từ luôn xuất phát từ cực Bắc (N) và kết thúc ở cực Nam (S) của nam châm.
+*B. Đường sức từ là những đường cong kín, không bao giờ cắt nhau.
+C. Tại bất kì điểm nào trong từ trường, vectơ cảm ứng từ $\overrightarrow{B}$ luôn vuông góc với đường sức từ đi qua điểm đó.
+D. Trong vùng không gian có từ trường đều, các đường sức từ là những đường thẳng song song nhưng có mật độ thay đổi.
+Lời giải: Đường sức từ là những đường cong kín (bên ngoài nam châm đi từ cực N sang S, bên trong nam châm đi tiếp từ cực S về N) hoặc vô hạn ở hai đầu, không cắt nhau. Tại mỗi điểm, $\overrightarrow{B}$ tiếp tuyến với đường sức từ. Trong từ trường đều, các đường sức là những đường thẳng song song và cách đều nhau. **Chọn B**
+
+Câu 12. Hình bên mô tả một phần đường sức từ của một thanh nam châm thẳng với ba điểm $a,b,c$ nằm trên trục đối xứng của nam châm ($c$ nằm ở tâm bên trong nam châm, $a$ và $b$ nằm bên ngoài gần cực N). Phát biểu nào sau đây đúng?
+Hình: de/hinh/thaythanh-a23-h2.png
+A. Cảm ứng từ tại $a$ hướng từ phải sang trái, còn tại $c$ hướng từ trái sang phải.
+*B. Cảm ứng từ tại $a,b,c$ đều cùng hướng từ trái sang phải.
+C. Độ lớn cảm ứng từ tại $b$ lớn hơn tại $a$ vì đường sức tại $b$ dài hơn.
+D. Cảm ứng từ tại $c$ bằng không vì nằm chính giữa hai cực.
+Lời giải: Bên ngoài nam châm, đường sức từ đi ra từ cực N (bên phải) nên tại $a,b$ cảm ứng từ hướng từ trái sang phải. Bên trong lòng nam châm, đường sức từ khép kín đi từ cực S sang cực N nên tại $c$ cảm ứng từ cũng hướng từ trái sang phải. Tại $a$ gần cực N hơn nên đường sức dày hơn và $B_{a} > B_{b}$. **Chọn B**
+
+Câu 13. Từ công thức định nghĩa độ lớn cảm ứng từ $B = \frac{F}{Ilsin\alpha}$, kết luận nào sau đây là chính xác?
+A. Cảm ứng từ $B$ tại một điểm tỉ lệ thuận với lực từ $F$ tác dụng lên đoạn dây đặt tại điểm đó.
+B. Nếu đặt đoạn dây mang dòng điện tại một điểm mà không có lực từ tác dụng lên nó thì cảm ứng từ tại điểm đó chắc chắn bằng không.
+*C. Với một từ trường xác định và góc $\alpha$ không đổi, tỉ số $\frac{F}{Il}$ không phụ thuộc vào cường độ dòng điện $I$ và chiều dài $l$ của đoạn dây thử.
+D. Vectơ cảm ứng từ $\overrightarrow{B}$ luôn cùng phương với vectơ lực từ $\overrightarrow{F}$.
+Lời giải: Cảm ứng từ $B$ là đại lượng đặc trưng cho từ trường tại điểm xét, không phụ thuộc vào dòng điện thử $I$ hay chiều dài $l$. Nếu đặt dây song song với $\overrightarrow{B}$ ($sin\alpha = 0$) thì $F = 0$ dù $B \neq 0$. Vectơ lực từ $\overrightarrow{F}$ luôn vuông góc với cả $\overrightarrow{I}$ và $\overrightarrow{B}$. **Chọn C**
+
+Câu 14. Đặt một đoạn dây dẫn thẳng mang dòng điện $I$ cố định trong từ trường đều $\overrightarrow{B}$. Khi quay dần đoạn dây dẫn trong mặt phẳng vuông góc với vectơ cảm ứng từ $\overrightarrow{B}$ thì lực từ tác dụng lên đoạn dây sẽ
+A. có độ lớn không đổi và hướng không đổi.
+*B. có độ lớn không đổi nhưng hướng thay đổi theo hướng của đoạn dây.
+C. có độ lớn thay đổi từ cực đại xuống bằng không.
+D. luôn bằng không.
+Lời giải: Khi quay đoạn dây trong mặt phẳng vuông góc với $\overrightarrow{B}$, góc hợp bởi $\overrightarrow{I}$ và $\overrightarrow{B}$ luôn bằng $90^{{^\circ}}$ nên độ lớn $F = BIlsin90^{{^\circ}} = BIl$ không đổi. Tuy nhiên, $\overrightarrow{F}$ luôn vuông góc với đoạn dây trong mặt phẳng đó nên hướng của $\overrightarrow{F}$ quay theo đoạn dây. **Chọn B**
+
+Câu 15. Xét một vòng dây dẫn kín hình tròn đặt trong từ trường đều $\overrightarrow{B}$. Trong trường hợp nào sau đây từ thông xuyên qua vòng dây bằng không nhưng có thể xuất hiện dòng điện cảm ứng ngay tại thời điểm đang xét nếu vòng dây đang chuyển động?
+A. Vòng dây tịnh tiến với vận tốc không đổi sao cho mặt phẳng vòng dây luôn song song với $\overrightarrow{B}$.
+*B. Vòng dây quay quanh một đường kính của nó, đúng tại thời điểm mặt phẳng vòng dây song song với $\overrightarrow{B}$.
+C. Vòng dây tịnh tiến với vận tốc không đổi sao cho mặt phẳng vòng dây luôn vuông góc với $\overrightarrow{B}$.
+D. Vòng dây đứng yên và cảm ứng từ $B$ có độ lớn tăng đều theo thời gian khi mặt phẳng vòng dây song song với $\overrightarrow{B}$.
+Lời giải: Khi mặt phẳng vòng dây song song với $\overrightarrow{B}$ ($cos90^{{^\circ}} = 0$), từ thông $\Phi = 0$. Nếu vòng dây đang quay quanh đường kính thì tốc độ biến thiên từ thông $|\frac{d\Phi}{dt}| = BS\omega|sin\omega t|$ đạt cực đại đúng lúc $\Phi = 0$, nên xuất hiện suất điện động và dòng điện cảm ứng cực đại tại thời điểm đó! Các trường hợp A, C, D đều có $\Phi$ không đổi theo thời gian. **Chọn B**
+
+Câu 16. Hai hạt tích điện có cùng điện tích $q$ và cùng khối lượng $m$ bay vuông góc vào cùng một từ trường đều $\overrightarrow{B}$ nhưng với tốc độ ban đầu $v_{1} = 2v_{2}$. Chu kì quay tròn $T_{1}$ và $T_{2}$ của hai hạt trong từ trường liên hệ với nhau như thế nào?
+A. $T_{1} = 2T_{2}$.
+B. $T_{1} = \frac{1}{2}T_{2}$.
+*C. $T_{1} = T_{2}$.
+D. $T_{1} = 4T_{2}$.
+Lời giải: Bán kính quỹ đạo tròn $R = \frac{mv}{|q|B}$, suy ra chu kì quay $T = \frac{2\pi R}{v} = \frac{2\pi m}{|q|B}$, hoàn toàn độc lập với tốc độ $v$ của hạt. Do đó $T_{1} = T_{2}$. **Chọn C**
+
+Câu 17. Phát biểu nào sau đây về mối liên hệ giữa điện trường biến thiên và từ trường biến thiên trong sự hình thành sóng điện từ là sai?
+A. Điện trường biến thiên theo thời gian sinh ra từ trường xoáy.
+B. Từ trường biến thiên theo thời gian sinh ra điện trường xoáy có đường sức là các đường cong kín.
+C. Sóng điện từ là sóng ngang, trong đó $\overrightarrow{E}$, $\overrightarrow{B}$ và phương truyền sóng đôi một vuông góc với nhau.
+*D. Sóng điện từ không thể truyền được trong chân không vì không có các phần tử môi trường để truyền dao động.
+Lời giải: Sóng điện từ là quá trình lan truyền của điện từ trường biến thiên (điện trường biến thiên và từ trường biến thiên liên tục sinh ra nhau), hoàn toàn không cần môi trường vật chất đàn hồi nên truyền được trong chân không với tốc độ $c \approx 3.10^{8}\ m/s$. **Chọn D**
+
+Câu 18. Xét về mặt đơn vị đo trong hệ SI, cặp đơn vị nào sau đây không tương đương với nhau?
+A. $N/C$ và $V/m$.
+B. $T$ và ${Wb/m}^{2}$.
+C. $J$ và $Pa.m^{3}$.
+*D. $Wb$ và $V/s$.
+Lời giải: Từ công thức suất điện động cảm ứng $|e_{c}| = \left| \frac{\Delta\Phi}{\Delta t} \right|$, suy ra đơn vị từ thông là $Wb = V.s$ (Vôn nhân giây), không phải $V/s$. Các cặp A (cường độ điện trường), B (cảm ứng từ), C (công/năng lượng) đều tương đương nhau. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh tiến hành thí nghiệm kiểm tra giả thuyết: "Với cùng một nhiệt lượng cung cấp, độ tăng nhiệt độ của nước tỉ lệ nghịch với khối lượng nước" bằng bộ dụng cụ gồm bình nhiệt lượng kế, dây điện trở đốt nóng, oát kế, nhiệt kế và que khuấy như hình vẽ. Bỏ qua sự bay hơi của nước trong quá trình đun.
+Hình: de/hinh/thaythanh-a23-h4.png
+a) Để kiểm tra giả thuyết trên, nhóm học sinh cần giữ cố định công suất trên oát kế và thời gian đun giữa các lần đo với những khối lượng nước khác nhau. (Đ)
+b) Trong quá trình đun, cần dùng que khuấy khuấy đều nhẹ nhàng để nhiệt độ phân bố đồng đều trong khối nước trước khi đọc số chỉ nhiệt kế. (Đ)
+c) Nếu bình nhiệt lượng kế hấp thụ một phần nhiệt lượng và có sự tỏa nhiệt ra môi trường xung quanh thì giá trị nhiệt dung riêng đo được của nước sẽ nhỏ hơn giá trị thực tế. (S)
+d) Trên đồ thị biểu diễn sự phụ thuộc của nhiệt độ nước $t$ theo thời gian đun $\tau$ (khi công suất đun không đổi), nếu thu được đường thẳng có độ dốc giảm khi khối lượng nước tăng thì giả thuyết được củng cố. (Đ)
+Lời giải: a) Đúng: Để nhiệt lượng cung cấp $Q = P\tau$ như nhau giữa các lần thử (biến kiểm soát), cần giữ cố định công suất $P$ và khoảng thời gian đun $\tau$, chỉ thay đổi khối lượng nước $m$ (biến độc lập) và đo độ tăng nhiệt độ $\Delta t$ (biến phụ thuộc).
+b) Đúng: Nước dẫn nhiệt kém nên vùng gần dây nung nóng hơn vùng xa; khuấy nhẹ giúp đối lưu đồng đều, đảm bảo số chỉ nhiệt kế phản ánh đúng nhiệt độ trung bình của toàn khối nước.
+c) Sai: Do một phần nhiệt lượng $Q = P\tau$ bị bình nhiệt lượng kế hấp thụ và tỏa ra môi trường nên nhiệt lượng thực sự làm nóng nước nhỏ hơn $P\tau$. Khi tính theo công thức $c_{đo} = \frac{P\tau}{m\Delta t}$, mẫu số $\Delta t$ nhỏ hơn thực tế lí tưởng nên $c_{đo}$ sẽ **lớn hơn** giá trị thực tế.
+d) Đúng: Độ dốc của đồ thị $t - \tau$ là $\frac{\Delta t}{\Delta\tau} = \frac{P}{mc}$. Khi $P$ và $c$ không đổi, độ dốc tỉ lệ nghịch với $m$; thấy độ dốc giảm khi $m$ tăng chứng tỏ $\Delta t$ tỉ lệ nghịch với $m$.
+
+Câu 2. Một lượng khí lí tưởng xác định thực hiện chu trình biến đổi trạng thái khép kín $A \rightarrow B \rightarrow C \rightarrow A$ được biểu diễn trên đồ thị $p - V$ như hình vẽ, trong đó $A \rightarrow B$ là quá trình đẳng áp, $B \rightarrow C$ là quá trình đẳng tích và $C \rightarrow A$ là quá trình đẳng nhiệt.
+Hình: de/hinh/thaythanh-a23-h5.png
+a) Trong quá trình $A \rightarrow B$, khí nhận nhiệt lượng để vừa tăng nội năng vừa thực hiện công giãn nở. (Đ)
+b) Trong quá trình $B \rightarrow C$, khí tỏa nhiệt lượng và độ biến thiên nội năng của khí bằng nhiệt lượng mà khí trao đổi. (Đ)
+c) Mật độ phân tử khí ở trạng thái $B$ lớn hơn mật độ phân tử khí ở trạng thái $A$. (S)
+d) Sau khi hoàn thành một chu trình $A \rightarrow B \rightarrow C \rightarrow A$, tổng nhiệt lượng khí nhận được nhỏ hơn không (khí tỏa nhiệt ròng ra môi trường). (S)
+Lời giải: a) Đúng: Quá trình $A \rightarrow B$ là giãn nở đẳng áp ($V$ tăng $\Rightarrow T$ tăng). Do $T$ tăng nên $\Delta U > 0$; do $V$ tăng nên khí thực hiện công ($A' < 0$). Từ $\Delta U = A' + Q \Rightarrow Q = \Delta U - A' > 0$, tức khí nhận nhiệt để vừa tăng nội năng vừa sinh công.
+b) Đúng: Quá trình $B \rightarrow C$ là làm lạnh đẳng tích ($V = const \Rightarrow A' = 0$, $p$ giảm $\Rightarrow T$ giảm $\Rightarrow \Delta U < 0$). Theo nguyên lí I, $Q = \Delta U < 0$, khí tỏa nhiệt và độ biến thiên nội năng bằng nhiệt lượng trao đổi.
+c) Sai: Cùng một lượng khí (số phân tử $N$ không đổi), thể tích tại $B$ lớn hơn tại $A$ ($V_{B} > V_{A}$) nên mật độ phân tử $n = N/V$ tại $B$ **nhỏ hơn** tại $A$.
+d) Sai: Trên đồ thị $p - V$, chu trình đi theo chiều kim đồng hồ nên công khí thực hiện trong quá trình giãn nở $A \rightarrow B$ lớn hơn công khí nhận trong quá trình nén đẳng nhiệt $C \rightarrow A$. Do đó sau cả chu trình, khí thực hiện công dương ra ngoài ($A_{chu\ trình} < 0$). Vì $\Delta U_{chu\ trình} = 0$, suy ra $Q_{chu\ trình} = - A_{chu\ trình} > 0$ (khí **nhận nhiệt ròng**).
+
+Câu 3. Một xilanh cách nhiệt bên ngoài, đặt nằm ngang cố định có hai đầu kín. Bên trong xilanh có một piston mỏng dẫn nhiệt tốt, trượt không ma sát chia xilanh thành hai ngăn $A$ và $B$ chứa cùng một loại khí lí tưởng. Trong ngăn $A$ có một lò xo nhẹ gắn giữa piston và thành trái của xilanh. Ban đầu hệ cân bằng nhiệt, lò xo đang bị nén.
+Hình: de/hinh/thaythanh-a23-h6.png
+a) Ở trạng thái cân bằng ban đầu, áp suất khí trong ngăn $B$ lớn hơn áp suất khí trong ngăn $A$. (Đ)
+b) Nếu bơm thêm từ từ một lượng khí cùng loại vào ngăn $B$ (giữ nhiệt độ cả hệ không đổi), piston sẽ dịch chuyển sang trái làm lò xo bị nén thêm và áp suất ở cả hai ngăn đều tăng lên. (Đ)
+c) Nếu giữ kín hai ngăn và nung nóng từ từ cả hệ đến một nhiệt độ cao hơn (xilanh lúc này tiếp xúc với nguồn nhiệt, bỏ qua giãn nở nhiệt của xilanh và lò xo), áp suất ở ngăn $A$ và ngăn $B$ tăng thêm một lượng bằng nhau. (S)
+d) Trong điều kiện ở ý b), nếu bơm khí vào ngăn $B$ đủ chậm để nhiệt độ không đổi thì tổng nội năng của khí trong ngăn $A$ không thay đổi. (Đ)
+Lời giải: a) Đúng: Lò xo ở ngăn $A$ đang bị nén nên đẩy piston sang phải. Điều kiện cân bằng của piston là $p_{A}S + F_{đh} = p_{B}S \Rightarrow p_{B} > p_{A}$.
+b) Đúng: Khi bơm thêm khí vào ngăn $B$, áp suất $p_{B}$ tăng lên đẩy piston dịch chuyển sang trái. Thể tích ngăn $A$ giảm (ở $T = const$) nên $p_{A}$ tăng, đồng thời lò xo nén thêm làm $F_{đh}$ tăng; khi cân bằng mới $p_{B} = p_{A} + F_{đh}/S$ cũng lớn hơn ban đầu.
+c) Sai: Giả sử piston đứng yên thì áp suất tỉ lệ với $T$, tức $\Delta p = p\frac{\Delta T}{T}$. Vì ban đầu $p_{B} > p_{A}$ nên $\Delta p_{B} > \Delta p_{A}$! Do đó piston sẽ dịch sang trái một chút để nén thêm lò xo và tăng $p_{A}$ cho tới khi cân bằng mới thiết lập, lúc này độ tăng áp suất ở hai ngăn không bằng nhau ($\Delta p_{B} = \Delta p_{A} + \Delta F_{đh}/S$).
+d) Đúng: Khí trong ngăn $A$ là khí lí tưởng có số mol không đổi và nhiệt độ không đổi, mà nội năng khí lí tưởng chỉ phụ thuộc vào số mol và nhiệt độ nên nội năng của khí trong ngăn $A$ không đổi.
+
+Câu 4. Trong những năm gần đây, tính năng sạc không dây cho điện thoại di động đã được ứng dụng rộng rãi, mang lại sự tiện lợi lớn cho người dùng. Hình a) là sơ đồ nguyên lý sạc không dây. Đế sạc được kết nối với nguồn điện xoay chiều, cung cấp điện cho cuộn dây phát bên trong đế sạc, tạo ra từ trường biến thiên, từ đó gây ra dòng điện cảm ứng trong cuộn dây nhận bên trong điện thoại. Khi dòng điện xoay chiều đi vào cuộn dây phát có đồ thị như hình b), với quy ước là dòng điện đi vào điểm a là hướng dương, hãy xét tính đúng, sai của các nhận định sau?
+Hình: de/hinh/thaythanh-a23-h7.png
+a) Đồ thị dao động ở hình b) là kết quả trực tiếp thu được khi nhóm học sinh mắc một ampe kế xoay chiều nối tiếp vào chốt a của đế sạc. (S)
+b) Khi người dùng nhấc điện thoại ra xa khỏi đế sạc, giữa cuộn nhận và cuộn phát sẽ lập tức xuất hiện một lực đẩy từ trường rất nhỏ (S)
+c) Tại thời điểm $t_{2}$, đồ thị cho thấy dòng điện đi vào điểm a giảm về 0, điều này đồng nghĩa với việc từ trường của cuộn phát hoàn toàn biến mất. Do đó, suất điện động cảm ứng trong cuộn nhận tại đúng khoảnh khắc này cũng triệt tiêu bằng 0. (S)
+d) Trong khoảng thời gian từ t₁ đến t₃, điện thế tại điểm c lớn hơn điện thế tại điểm d. (Đ)
+Lời giải: a) Sai: Để có đồ thị dòng điện tức thời phải dùng dao động kí điện tử, dùng ampe kế xoay chiều trực tiếp chỉ đo được dòng điện hiệu dụng
+b) Sai: Lực hút để chống lại sự biến thiên từ thông khi nhấc ra xa nhau
+c) Sai: 
+d) Đúng: Trong khoảng từ
+đến
+, dòng điện trong cuộn phát giảm từ cực đại dương xuống cực đại âm, nên từ thông qua cuộn nhận biến thiên ⇒
+hướng lên theo định luật Len-xơ.
+Áp dụng quy tắc nắm tay phải ⇒ điện thế tại điểm c lớn hơn điện thế tại điểm d
+(chú ý vẽ nguồn suất điện động cảm ứng nằm ở cuộn nhận để suy ra điểm c nối với cực dương của nguồn và điểm d nối với cực âm của nguồn)
+Hình: de/hinh/thaythanh-a23-h11.png
+Hình: de/hinh/thaythanh-a23-h12.png
+Hình: de/hinh/thaythanh-a23-h13.png
+Hình: de/hinh/thaythanh-a23-h14.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khi chưa bật điện trở sưởi, nhiệt độ của hệ trong bình khi đạt cân bằng nhiệt là bao nhiêu ${^\circ}C$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 4,3
+Lời giải: Nhiệt lượng cần thiết để $200\ g$ nước đá tăng từ $- 10\ ^{{^\circ}}C$ lên $0\ ^{{^\circ}}C$ và tan hoàn toàn thành nước ở $0\ ^{{^\circ}}C$:
+$Q_{thu1} = m_{1}c_{đ}(0 - ( - 10)) + m_{1}\lambda = 200.2,1.10 + 200.336 = 4200 + 67200 = 71400\ J$.
+Nhiệt lượng tối đa $500\ g$ nước tỏa ra khi hạ từ $40\ ^{{^\circ}}C$ về $0\ ^{{^\circ}}C$:
+$Q_{tỏa1} = m_{2}c_{n}(40 - 0) = 500.4,2.40 = 84000\ J > 71400\ J$. Vậy đá tan hết.
+Phương trình cân bằng nhiệt: $71400 + m_{1}c_{n}t_{cb} = m_{2}c_{n}\left( 40 - t_{cb} \right)$
+$\Rightarrow 71400 + 200.4,2.t_{cb} = 500.4,2.(40 - t_{cb})$ ⇒ $t_{cb} \approx 4,3\ ^{{^\circ}}C$.
+Đáp án: 4,3
+
+Câu 2. Sau khi hệ đã đạt cân bằng nhiệt ở câu trên, người ta bật điện trở sưởi $P = 420\ W$ (hiệu suất $75\%$) để làm nhiệt độ của toàn bộ lượng nước trong bình tăng thêm đúng $30\ ^{{^\circ}}C$. Thời gian cần bật điện trở sưởi là bao nhiêu giây?
+Đáp án: 280
+Lời giải: Tổng khối lượng nước sau khi đá tan hết là $m = m_{1} + m_{2} = 700\ g$.
+Nhiệt lượng có ích cần cung cấp để nước tăng thêm $\Delta t = 30\ ^{{^\circ}}C$:
+$Q_{ích} = mc_{n}\Delta t = 700.4,2.30 = 88200\ J$.
+Công suất nhiệt có ích của điện trở sưởi: $P_{ích} = H.P = 0,75.420 = 315\ W$.
+Thời gian đun cần thiết: $\tau = \frac{Q_{ích}}{P_{ích}} = \frac{88200}{315} = 280\ s$.
+Đáp án: 280
+Nội dung câu 3 và 4: Một bình dưỡng khí của thợ lặn có dung tích không đổi $V = 12\ lít$, ban đầu chứa không khí ở áp suất khí quyển $p_{0} = 1,0\ atm$ và nhiệt độ $27\ ^{{^\circ}}C$. Người ta dùng một máy bơm tay có dung tích mỗi lần bơm là $V_{0} = 0,4\ lít$ để hút không khí ở điều kiện $1,0\ atm$, $27\ ^{{^\circ}}C$ và nén vào bình (coi nhiệt độ khí trong bình luôn giữ ở $27\ ^{{^\circ}}C$ trong suốt quá trình bơm). Biết khối lượng riêng của nước biển là $\rho = 1000{\ kg/m}^{3}$ và $g = 10{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a23-h9.png
+
+Câu 3. Cần thực hiện tối thiểu bao nhiêu lần bơm để áp suất khí trong bình đạt $5,0\ atm$?
+Đáp án: 120
+Lời giải: Áp dụng định luật Boyle cho toàn bộ lượng khí trước và sau $N$ lần bơm ở cùng nhiệt độ $27\ ^{{^\circ}}C$:
+$p_{0}(V + NV_{0}) = p_{1}V \Rightarrow 12 + N.0,4 = 5,0.12 \Rightarrow 0,4N = 48 \Rightarrow N = 120$.
+Đáp án: 120
+
+Câu 4. Sau khi bơm xong đến $5,0\ atm$ ở $27\ ^{{^\circ}}C$, thợ lặn mang bình (van đang khóa kín) lặn xuống độ sâu $h = 30\ m$ dưới mặt biển, nơi nhiệt độ nước là $7\ ^{{^\circ}}C$. Khi khí trong bình cân bằng nhiệt với nước biển, độ chênh lệch áp suất giữa khí bên trong bình và nước biển bên ngoài bình là bao nhiêu $atm$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 0,7
+Lời giải: Khi lặn xuống độ sâu $h = 30\ m$ ($T_{2} = 7 + 273 = 280\ K$, $T_{1} = 27 + 273 = 300\ K$), thể tích bình không đổi nên: $p_{2} = p_{1}\frac{T_{2}}{T_{1}} = 5,0.\frac{280}{300} = \frac{14}{3}\ atm$.
+Áp suất thủy tĩnh của nước biển tại độ sâu $30\ m$:
+$p_{ngoài} = p_{0} + \frac{\rho gh}{101325} = 1,0 + \frac{1000.10.30}{101325} \approx 3,96\ atm$.
+Hiệu áp suất: $\Delta p = p_{2} - p_{ngoài} = \frac{14}{3} - 3,96 \approx 0,7\ atm$.
+Đáp án: 0,7
+Nội dung câu 5 và 6: Một hệ thống phanh điện từ thử nghiệm gồm khung chữ U đặt cố định trên mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với mặt phẳng nằm ngang. Hai thanh ray song song cách nhau $l = 0,8\ m$ có điện trở không đáng kể, hai đầu trên nối với một điện trở tải $R = 0,3\ \Omega$. Toàn bộ khung đặt trong từ trường đều $\overrightarrow{B}$ vuông góc với mặt phẳng khung, có độ lớn $B = 0,5\ T$. Thanh kim loại $MN$ khối lượng $m = 0,4\ kg$, điện trở $r = 0,1\ \Omega$ đặt ngang trên hai thanh ray và trượt không ma sát xuống dưới từ trạng thái nghỉ. Lấy $g = 10{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a23-h10.png
+
+Câu 5. Khi thanh $MN$ đạt đến trạng thái trượt đều ổn định, tốc độ của thanh là bao nhiêu $m/s$?
+Đáp án: 5
+Lời giải: Khi thanh $MN$ chuyển động với tốc độ $v$, suất điện động cảm ứng xuất hiện trên thanh là $|e_{c}| = Blv$, dòng điện cảm ứng chạy qua mạch kín là $I = \frac{Blv}{R + r}$.
+Thanh trượt đều khi lực từ cản trở chuyển động cân bằng với thành phần trọng lực dọc mặt phẳng nghiêng:
+$F_{từ} = mgsin\alpha \Rightarrow BIl = mgsin\alpha \Rightarrow \frac{B^{2}l^{2}v}{R + r} = mgsin\alpha$.
+Suy ra $v = \frac{mgsin30^{{^\circ}}(R + r)}{B^{2}l^{2}} = \frac{0,4.10.0,5.(0,3 + 0,1)}{0,5^{2}.0,8^{2}} = \frac{0,8}{0,16} = 5\ m/s$.
+Đáp án: 5
+Hình: de/hinh/thaythanh-a23-h15.png
+
+Câu 6. Khi thanh $MN$ đang trượt đều ở câu trên, công suất tỏa nhiệt trên điện trở tải $R$ là bao nhiêu $W$?
+Đáp án: 7,5
+Lời giải: $I = \frac{Blv}{R + r} = \frac{0,5.0,8.5}{0,3 + 0,1} = 5$ A
+Công suất tỏa nhiệt trên điện trở tải $R$ là: $P_{R} = I^{2}R = 5^{2}.0,3 = 7,5\ W$.
+Đáp án: 7,5

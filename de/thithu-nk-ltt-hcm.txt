@@ -1,0 +1,215 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG NGUYỄN KHUYẾN - LÊ THÁNH TÔNG - HCM
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi một lượng khí lí tưởng xác định dãn nở đẳng nhiệt thì mật độ phân tử khí sẽ
+A. tăng tỉ lệ nghịch với áp suất
+*B. giảm tỉ lệ thuận với áp suất
+C. không thay đổi
+D. tăng, không tỉ lệ với áp suất
+Lời giải: Quá trình đẳng nhiệt: $pV = \text{const} \Rightarrow V \sim \frac{1}{p}$. Mật độ phân tử $\mu = \frac{N}{V} \sim p$, do đó khi dãn nở thì $V$ tăng $\Rightarrow p$ giảm $\Rightarrow$ mật độ giảm tỉ lệ thuận với áp suất. **Chọn B**
+
+Câu 2. Đơn vị nào sau đây không phải là đơn vị đo áp suất?
+A. $\text{Bar}$
+B. $\text{mmHg}$
+*C. $\text{Nm}^{2}$
+D. $\text{Pa}$
+Lời giải: Đơn vị đo áp suất là $\text{N/m}^{2}$ (hoặc $\text{N}\text{m}^{- 2}$), không phải $\text{N}\text{m}^{2}$. **Chọn C**
+
+Câu 3. Một trong những thông số cần thiết để một chất lỏng được ứng dụng làm chất làm mát cho động cơ nhiệt là
+A. có nhiệt nóng chảy riêng lớn
+B. có khối lượng riêng lớn
+C. có nhiệt độ nóng chảy lớn
+*D. có nhiệt dung riêng lớn
+Lời giải: Chất làm mát cần có **nhiệt dung riêng lớn** để hấp thụ lượng nhiệt lớn từ động cơ mà nhiệt độ của nó tăng lên ít. **Chọn D**
+
+Câu 4. Tác dụng khử mùi của viên long não là nhờ sự chuyển thể nào sau đây?
+*A. Sự thăng hoa
+B. Sự ngưng kết
+C. Sự bay hơi
+D. Sự nóng chảy
+Lời giải: Long não chuyển trực tiếp từ thể rắn sang thể khí (sự thăng hoa). **Chọn A**
+
+Câu 5. Một xilanh cách nhiệt chứa một lượng khí lí tưởng, nén nhanh pit-tông để thể tích khí giảm. Phát biểu nào sau đây về quá trình biến đổi này là đúng?
+A. Khí nhận công, nội năng giảm và nhiệt độ giảm
+*B. Khí nhận công, nội năng tăng và nhiệt độ tăng
+C. Khí sinh công, nội năng tăng và nhiệt độ tăng
+D. Khí nhận công, nội năng không đổi do đây là chu trình khép kín
+Lời giải: Xilanh cách nhiệt ($Q = 0$); nén nhanh nên khí nhận công ($A > 0$). Theo nguyên lí I: $\Delta U = A > 0 \Rightarrow$ nội năng tăng ⇒ nhiệt độ khí tăng. **Chọn B**
+
+Câu 6. Nhiệt dung riêng của nước biển lớn hơn nhiều so với nhiệt dung riêng của đất đá. Sự chênh lệch này là nguyên nhân vật lý chủ yếu dẫn đến hiện tượng nào sau đây ở các vùng ven biển?
+*A. Ban đêm, gió thường thổi từ đất liền ra biển
+B. Ban ngày, gió thường thổi từ đất liền ra biển
+C. Dưới cùng bức xạ mặt trời, bề mặt đất liền tăng nhiệt độ chậm hơn nước biển
+D. Về ban đêm, bề mặt đất liền tỏa nhiệt và giảm nhiệt độ chậm hơn nước biển
+Lời giải: Ban đêm, đất liền tỏa nhiệt nhanh hơn nên nguội nhanh hơn biển $\Rightarrow$ áp suất không khí trên đất liền cao hơn trên biển $\Rightarrow$ gió thổi từ đất liền ra biển. **Chọn A**
+
+Câu 7. Nội năng của một vật
+A. phụ thuộc vào động năng của chuyển động của vật
+*B. phụ thuộc vào động năng chuyển động của các phân tử cấu tạo nên vật
+C. bằng không khi vật ở thể rắn
+D. tăng khi vật chuyển động
+Lời giải: Nội năng phụ thuộc vào động năng chuyển động của các phân tử và thế năng tương tác giữa chúng. **Chọn B**
+
+Câu 8. Một khối sắt và một khối chì có cùng khối lượng, ban đầu ở cùng nhiệt độ. Cung cấp nhiệt lượng để hai khối đạt đến cùng một nhiệt độ cao hơn. Biết trong toàn bộ quá trình này không xảy ra sự nóng chảy và nhiệt dung riêng của sắt lớn hơn của chì. Phát biểu nào sau đây đúng khi so sánh nhiệt lượng mà hai khối đã thu vào?
+*A. Khối sắt thu vào nhiệt lượng lớn hơn
+B. Khối chì thu vào nhiệt lượng lớn hơn
+C. Hai khối thu vào nhiệt lượng bằng nhau
+D. Chưa thể so sánh nếu không biết độ tăng nhiệt độ
+Lời giải: $Q = mc\Delta T$; vì cùng $m$ và cùng $\Delta T$, mà $c_{\text{sắt}} > c_{\text{chì}}$ nên $Q_{\text{sắt}} > Q_{\text{chì}}$. **Chọn A**
+
+Câu 9. Hai cốc thủy tinh giống hệt nhau chứa cùng một khối lượng nước nóng. Đặt hai cốc trong cùng một môi trường. Sau cùng một khoảng thời gian, người ta thấy nước ở cốc thứ nhất nguội đi $15\ ^{\circ}\text{C}$ trong khi nước ở cốc thứ hai nguội đi $10\ ^{\circ}\text{C.}$ Bỏ qua sự bay hơi của nước, có thể kết luận:
+A. Nhiệt độ ban đầu của nước trong cốc thứ hai bằng với cốc thứ nhất
+B. Nhiệt độ ban đầu của nước trong cốc thứ hai cao hơn cốc thứ nhất
+*C. Nhiệt độ ban đầu của nước trong cốc thứ hai thấp hơn cốc thứ nhất
+D. Nước ở cốc thứ hai có nhiệt dung riêng lớn hơn nước ở cốc thứ nhất
+Lời giải: Theo định luật làm nguội của Newton, cốc có độ giảm nhiệt độ lớn hơn trong cùng khoảng thời gian có tốc độ tỏa nhiệt nhanh hơn, do độ chênh lệch nhiệt độ ban đầu so với môi trường lớn hơn $\Rightarrow$ nhiệt độ ban đầu của cốc 1 cao hơn cốc 2 (tức là cốc 2 thấp hơn cốc 1). **Chọn C**
+
+Câu 10. Theo mô hình động học phân tử, lực tương tác giữa các phân tử khí lí tưởng
+A. luôn là lực hút mạnh, bất chấp khoảng cách giữa các phân tử
+B. có giá trị rất lớn khi ở gần và giảm nhanh về không khí ra xa
+*C. coi như bằng không, chỉ đáng kể khi các phân tử va chạm nhau
+D. hoàn toàn bằng không trong mọi trường hợp, kể cả khi va chạm
+Lời giải: Theo mô hình động học phân tử khí lí tưởng, tương tác giữa các phân tử coi như bằng không khi ở xa và chỉ đáng kể khi va chạm. **Chọn C**
+
+Câu 11. Khi ô tô di chuyển dưới trời nắng nóng, nhiệt độ khối khí trong lốp xe tăng cao. Bỏ qua sự thay đổi thể tích của lốp xe, hiện tượng này ảnh hưởng thế nào đến áp suất khí trong lốp và tài xế cần lưu ý điều gì?
+A. Áp suất khí giảm, cần bơm thêm khí để xe di chuyển êm ái hơn
+B. Áp suất khí không đổi, không cần can thiệp hay điều chỉnh gì thêm
+*C. Áp suất khí tăng, cần kiểm tra và có thể xì bớt khí để tránh nguy cơ nổ lốp
+D. Áp suất khí tăng, làm giảm ma sát lăn nên xe chạy an toàn và tiết kiệm nhiên liệu hơn
+Lời giải: Thể tích không đổi: nhiệt độ tăng làm áp suất tăng ($p \sim T$), cần kiểm tra và điều chỉnh tránh nổ lốp. **Chọn C**
+Hình: de/hinh/thithu-nk-ltt-hcm-h2.png
+
+Câu 12. Trong thí nghiệm khảo sát định luật Boyle, một lượng khí xác định được nhốt kín trong một xi lanh có pít-tông và kết nối với một áp kế như hình bên. Nếu ấn pít-tông nén khí quá nhanh, áp suất đo được trên áp kế thường lớn hơn giá trị tính theo lí thuyết. Nguyên nhân chủ yếu của hiện tượng này là do:
+A. ma sát giữa pít-tông và thành xi lanh sinh nhiệt làm nóng khối khí bên trong
+*B. khối khí chưa kịp truyền nhiệt ra môi trường xung quanh, dẫn đến nhiệt độ tăng
+C. một lượng khí trong xi lanh bị rò rỉ ra ngoài do áp suất tăng lên đột ngột
+D. màng cảm biến của áp kế không phản hồi kịp với sự thay đổi nhanh của thể tích
+Lời giải: Nén quá nhanh làm khí nhận công và chưa kịp truyền nhiệt ra ngoài nên nhiệt độ tăng, dẫn đến áp suất thực tế đo được cao hơn lý thuyết đẳng nhiệt. **Chọn B**
+
+Câu 13. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước, khi nước đang sôi ổn định, nhiệt lượng tiếp tục cung cấp không làm tăng nhiệt độ của nước mà chủ yếu được sử dụng để
+A. làm tăng động năng tịnh tiến trung bình của các phân tử
+*B. thắng lực tương tác giữa các phân tử, làm chúng tách xa nhau và chuyển sang thể hơi
+C. làm tăng thế năng trọng trường của các phân tử nước khi chúng bay lên
+D. phá vỡ liên kết giữa các nguyên tử hydrogen và oxygen, phân hủy nước thành khí
+Lời giải: Nhiệt lượng dùng để phá vỡ lực liên kết/thắng lực tương tác giữa các phân tử để chuyển từ thể lỏng sang thể hơi. **Chọn B**
+
+Câu 14. Trong thí nghiệm đo nhiệt dung riêng của nước, thao tác dùng khuấy khuấy liên tục và nhẹ nhàng khối nước trong bình nhiệt lượng kế có tác dụng chủ yếu là gì?
+A. Tạo ra ma sát sinh nhiệt, giúp nước nóng lên nhanh hơn và tiết kiệm thời gian đo
+*B. Đảm bảo nhiệt độ đồng đều tại mọi vị trí trong bình, giúp nhiệt kế đo được chính xác
+C. Tăng tốc độ bay hơi của lớp nước trên mặt, giúp hệ mau đạt đến trạng thái cân bằng
+D. Ngăn chặn dòng điện từ dây điện trở rò rỉ ra vỏ kim loại, đảm bảo an toàn thí nghiệm
+Lời giải: Khuấy đều nhằm san bằng nhiệt độ trong bình, đảm bảo số đo của nhiệt kế đại diện chính xác cho toàn bộ khối nước. **Chọn B**
+
+Câu 15. Đặt một vật kim loại $\text{A}$ có nội năng $U_{\text{A}}$ ở nhiệt độ $t_{\text{A}}$ tiếp xúc trực tiếp với một khối chất lỏng $\text{B}$ có nội năng rất lớn $U_{\text{B}}$ ở nhiệt độ $t_{\text{B}}$ trong một bình cách nhiệt. Biết $U_{\text{A}} < U_{\text{B}}$ và $t_{\text{A}} > t_{\text{B}}$. Chiều truyền nhiệt lượng tự phát giữa hai vật sẽ diễn ra như thế nào?
+A. Nhiệt truyền từ chất lỏng $\text{B}$ sang vật kim loại $\text{A}$ vì nội năng của khối chất lỏng $\text{B}$ lớn hơn rất nhiều so với vật $\text{A}$
+*B. Nhiệt lượng tự phát truyền từ vật kim loại $\text{A}$ sang chất lỏng $\text{B}$ vì nhiệt độ của vật $\text{A}$ cao hơn nhiệt độ của vật $\text{B}$
+C. Không có sự truyền nhiệt nào diễn ra vì hệ đã đạt trạng thái cân bằng nhiệt ngay từ đầu
+D. Nhiệt truyền qua lại đồng đều nhau làm cho nội năng của hai vật không có sự thay đổi ròng nào
+Lời giải: Nhiệt tự phát truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn ($t_{A} > t_{B}$), không phụ thuộc vào độ lớn nội năng. **Chọn B**
+
+Câu 16. Phát biểu nào sau đây so sánh đúng về chuyển động Brown của các hạt khói bụi và chuyển động của phân tử khí?
+A. Hạt bụi chuyển động do lực đẩy tĩnh điện, còn phân tử khí chuyển động do va chạm đàn hồi
+*B. Hạt bụi chuyển động do mất cân bằng lực va chạm từ môi trường, còn phân tử khí tự chuyển động động nhiệt hỗn loạn không ngừng
+C. Hạt bụi chuyển động chậm dần rồi dừng hẳn khi tắt ánh sáng, còn phân tử khí luôn chuyển động
+D. Hạt bụi chuyển động theo quỹ đạo tròn do trọng lực, còn phân tử khí chuyển động tự do theo đường thẳng.
+Lời giải: Hạt bụi chuyển động Brown do va chạm không cân bằng của các phân tử môi trường, còn phân tử môi trường tự chuyển động nhiệt hỗn loạn. **Chọn B**
+Hình: de/hinh/thithu-nk-ltt-hcm-h3.png
+
+Câu 17. Sự thay đổi trạng thái của một lượng khí lí tưởng nhất định được biểu diễn trên đồ thị $p - T$ như hình bên. Trong 4 trạng thái $a,b,c,d$ của khí thì trạng thái có thể tích lớn nhất là
+A. trạng thái $a$.
+B. trạng thái $b$.
+C. trạng thái $c$.
+*D. trạng thái $d$.
+Lời giải: Từ $pV = nRT \Rightarrow V = nR \cdot \frac{T}{p}$. Trạng thái $d$ có $T_{d}$ cực đại và $p_{d}$ cực tiểu nên thể tích $V_{d}$ lớn nhất.
+**Chọn D**
+
+Câu 18. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước, vì sao phải mở nắp bình đun trong suốt quá trình nước sôi?
+*A. Để áp suất trong bình cân bằng với khí quyển, đảm bảo nhiệt độ sôi luôn không đổi.
+B. Để tăng tốc độ thoát hơi của nước, giúp rút ngắn thời gian tiến hành thí nghiệm.
+C. Để ngăn chặn sự gia tăng áp suất đột ngột làm hỏng nhiệt kế và dây điện trở.
+D. Để tránh hơi nước ngưng tụ chảy ngược xuống làm chập mạch hệ thống cân điện tử
+Lời giải: Mục đích chính của mở nắp là để áp suất trên mặt thoáng luôn bằng áp suất khí quyển, giúp duy trì nhiệt độ sôi ổn định. **Chọn A**
+B sai vì mục đích không phải để rút ngắn thời gian tiến hành thí nghiệm
+C sai vì nhiệt kế không cần thiết và dây điện trở vẫn có thể chịu được
+D sai vì không làm chập mạch hệ thống cân điện tử được
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trong một buổi thảo luận về các đặc trưng vật chất, một nhóm học sinh đã đưa ra các nhận định sau đây về nhiệt dung và nhiệt dung riêng.
+a) Khi một chất có khối lượng $m$ nhận một nhiệt lượng $Q$ làm nhiệt độ tăng thêm một lượng $\Delta T$, dựa vào hệ thức tính nhiệt dung riêng $c = \frac{Q}{m\Delta T}$ thì nhiệt dung riêng của một chất tỉ lệ thuận với nhiệt lượng thu vào và tỉ lệ nghịch với khối lượng của khối chất. (S)
+b) Hai vật rắn được chế tạo từ cùng một loại vật liệu nguyên chất, nếu đang ở cùng một điều kiện nhiệt độ và áp suất thì có nhiệt dung bằng nhau. (S)
+c) Vì nhiệt dung riêng của kim loại là một đại lượng vật lí không phụ thuộc vào nhiệt độ, nên lượng nhiệt cần cung cấp để một khối đồng đặc tăng thêm $1\text{ K}$ khi nó đang ở $300\text{ K}$ và khi đang ở $1000\text{ K}$ là hoàn toàn bằng nhau. (S)
+d) Nước được dùng làm chất làm mát trong động cơ ô tô vì có nhiệt dung riêng rất lớn, vì khi nước hấp thụ cùng một lượng nhiệt thải ra từ động cơ, sẽ có độ tăng nhiệt độ lớn hơn so với hầu hết các chất lỏng khác có cùng khối lượng. (S)
+Lời giải: **a)** **Sai**. Nhiệt dung riêng là thuộc tính bản chất của chất, công thức $c = \frac{Q}{m\Delta T}$ chỉ là hệ thức định nghĩa để tính toán chứ $c$ không tỉ lệ thuận với $Q$ hay nghịch với $m$.
+**b)** **Sai**. Nhiệt dung $C = mc$, hai vật cùng chất nhưng có thể khác khối lượng $m$ nên nhiệt dung khác nhau.
+**c)** **Sai**. Nhiệt dung riêng của kim loại thực tế có phụ thuộc vào nhiệt độ.
+**d)** **Sai.** Vì nhiệt dung riêng $c$ rất lớn nên khi nhận cùng lượng nhiệt $Q$, độ tăng nhiệt độ $\Delta T = \frac{Q}{mc}$ sẽ **nhỏ hơn**, giúp hấp thụ nhiều nhiệt mà ít bị nóng lên.
+
+Câu 2. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, một học sinh tiến hành thả một viên nước đá đang ở nhiệt độ $0^{\circ}\text{C}$ vào nhiệt lượng kế chứa một lượng nước ấm. Giả sử bỏ qua sự bay hơi của nước trong suốt quá trình thí nghiệm. Khảo sát hệ từ lúc thả viên đá đến khi đá tan hết và hệ đạt trạng thái cân bằng nhiệt.
+a) Để giảm thiểu sai số, trước khi thả vào nước ấm, học sinh cần dùng giấy thấm khô bề mặt viên nước đá để đảm bảo khối lượng đem cân hoàn toàn là thể rắn thay vì để viên đá ướt. (Đ)
+b) Trong suốt quá trình nước đá đang tan, nhiệt độ của khối nước đá được giữ không đổi ở $0\ ^{\circ}\text{C}$ nên động năng chuyển động nhiệt trung bình của các phân tử không đổi và thế năng tương tác phân tử giảm. (S)
+c) Nếu trong suốt thời gian diễn ra thí nghiệm, nhiệt độ của nước trong nhiệt lượng kế luôn thấp hơn nhiệt độ phòng thì hệ đã thu thêm nhiệt từ môi trường nên giá trị nhiệt nóng chảy riêng $\lambda$ tính toán được lớn hơn giá trị thực tế. (S)
+d) Nếu học sinh bỏ qua sự tỏa nhiệt của bình nhiệt lượng kế và que khuấy trong quá trình tính toán, giá trị nhiệt nóng chảy riêng $\lambda$ thu được sẽ nhỏ hơn giá trị thực tế. (Đ)
+Lời giải: **a)** **Đúng**. Thấm khô nước bám ngoài bề mặt để khối lượng cân đúng là khối lượng đá ở 0 °C.
+**b)** **Sai**. Động năng không đổi do nhiệt độ không đổi, nhưng thế năng tương tác giữa các phân tử tăng lên khi nhận nhiệt nóng chảy.
+**c)** **Sai**. Hệ thu nhiệt từ môi trường làm nhiệt lượng thực tế cấp cho đá lớn hơn nên $\lambda_{\text{tính}} = \frac{Q_{\text{nước~tỏa}}}{m_{\text{đá}}}$ sẽ **nhỏ hơn** thực tế.
+**d)** **Đúng**. Bỏ qua nhiệt lượng do bình tỏa ra: $Q_{\text{tính}} = Q_{\text{nước}} < Q_{\text{thực}} = Q_{\text{nước}} + Q_{\text{bình}}$, dẫn đến $\lambda$ tính được nhỏ hơn thực tế.
+
+Câu 3. Để khảo sát quá trình biến đổi trạng thái của chất khí, một học sinh tiến hành thí nghiệm với một xilanh đặt thẳng đứng. Đầu dưới của xilanh được bịt kín, chứa một lượng khí lí tưởng xác định. Pittông có khối lượng $m$ và tiết diện ngang $S$, có thể trượt không ma sát dọc theo thành trong của xilanh. Học sinh giữ xilanh cố định và nhúng phần chứa khí vào một chậu nước, sau đó đun nóng nước từ từ. Giả sử áp suất khí quyển xung quanh là $p_{0}$ không đổi trong suốt quá trình thí nghiệm. Khi khối lượng khí trong xilanh nhận nhiệt và đẩy pít-tông đi lên.
+a) Quá trình biến đổi trạng thái của khối khí trong xilanh là quá trình đẳng áp, trong đó áp suất của khối khí luôn không đổi và bằng áp suất khí quyển $p_{0}$. (S)
+b) Theo nguyên lí I nhiệt động lực học, nhiệt lượng mà khối khí nhận được từ nước đun nóng một phần làm tăng nội năng của khối khí và phần còn lại làm tăng thế năng trọng trường của pít-tông. (S)
+c) Trong quá trình khối khí giãn nở, khối lượng riêng và mật độ phân tử của khối khí đều giảm. (Đ)
+d) Toàn bộ nhiệt lượng mà khối khí nhận được từ nước đun nóng được chuyển hóa hoàn toàn thành công cơ học để đẩy pit-tông đi lên. (S)
+Lời giải: **a)** **Sai**. $p > p_{0}$
+**b)** **Sai.** Theo nguyên lí I nhiệt động lực học, $Q = \Delta U + A$. Công $A$ do khí giãn nở sinh ra ($A = p\Delta V$) bao gồm hai phần: công thắng áp lực của khí quyển ($p_{0}\Delta V$) và công nâng pittông lên làm tăng thế năng trọng trường của pittông ($mg\Delta h$). Phát biểu này thiếu phần công sinh ra để đẩy lùi khí quyển.
+**c)** **Đúng**. Khối lượng và số hạt không đổi, khi khí giãn nở thể tích tăng nên khối lượng riêng $D = \frac{m}{V}$ và mật độ $\mu = \frac{N}{V}$ đều giảm.
+**d)** **Sai**. Một phần nhiệt lượng làm tăng nội năng/nhiệt độ của khí, không thể chuyển hóa hoàn toàn thành công.
+
+Câu 4. Một tàu ngầm khảo sát đang lặn từ xuống vùng nước sâu. Để hỗ trợ điều chỉnh lực nổi, bên ngoài vỏ tàu có gắn một hệ thống phao lặn phụ dạng túi khí có vách mềm, có giãn tốt, khả năng truyền nhiệt qua vách rất tốt. Khối lượng khí lí tưởng bên trong túi đã được bơm cố định và bịt kín. Do tàu lặn rất chậm, nhiệt độ của khối khí luôn cân bằng với nhiệt độ nước biển xung quanh. Giả sử nhiệt độ của nước biển là đồng đều, khối lượng riêng của nước biển và gia tốc trọng trường không thay đổi theo độ sâu.
+a) Do áp suất của khối khí trong túi tăng lên nên khoảng cách trung bình giữa các phân tử khí tăng theo. (S)
+b) Trong suốt quá trình lặn xuống, khối khí trong túi nhận công từ môi trường và đồng thời truyền nhiệt ra ngoài nước biển. (Đ)
+c) Lực đẩy Archimedes do nước tác dụng lên túi khí luôn giữ giá trị không đổi vì khối lượng và nhiệt độ của lượng khí bên trong túi không hề thay đổi. (S)
+d) Tích số giữa áp suất của khối khí và lực đẩy Archimedes tác dụng lên chính túi khí đó là một đại lượng không đổi ở mọi độ sâu. (Đ)
+Lời giải: **a)** **Sai**. Áp suất tăng thì thể tích giảm, khoảng cách trung bình giữa các phân tử phải giảm.
+**b)** **Đúng**. Nhiệt độ không đổi nên $\Delta U = 0$; thể tích giảm nên khí nhận công $A > 0 \Rightarrow Q = - A < 0$, khí tỏa nhiệt ra nước biển.
+c) Sai: . Túi khí bị nén co lại làm giảm thể tích chìm, do đó $F_{A} = \rho gV$ giảm.
+**d)** **Đúng**. $pV = \text{nRT}$ và $F_{A} = \rho gV \Rightarrow p.F_{A} = \frac{nRT}{V}.\rho gV = nRT.\rho g$ không đổi
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Nhiệt độ ban đầu của buồng sấy nếu biểu diễn theo thang nhiệt độ Fahrenheit là bao nhiêu $\ ^{\circ}\text{F}$?
+Đáp án: 77
+Lời giải: $t(\ ^{\circ}\text{F}) = 32 + 1,8.25 = {77(}^{\circ}\text{F)}$
+Trả lời ngắn: 77
+
+Câu 2. Độ tăng nhiệt độ của buồng sấy trong giai đoạn gia nhiệt trên nếu tính theo thang nhiệt độ Fahrenheit là bao nhiêu $\ ^{\circ}\text{F}$?
+Đáp án: 270
+Lời giải: $\mathrm{\Delta}t(\ ^{\circ}\text{F}) = 1,8.\mathrm{\Delta}t(\ ^{\circ}\text{C}) = 1,8.150 = 270^{\circ}\text{F}$
+Trả lời ngắn: 270
+Nội dung câu 3 và 4: Một học sinh muốn làm mát một chai nước uống có chứa $0,5\text{ kg}$ nước lỏng đang ở nhiệt độ ban đầu là $25\text{ }^{\circ}\text{C.}$ Học sinh này bỏ vào xô chứa chai nước một khối lượng nước đá là $m$ (trùng với khối lượng nước) đang ở nhiệt độ ban đầu là $- 10\text{ }^{\circ}\text{C.}$ Cho biết nhiệt dung riêng của nước lỏng là $c_{\text{nước}} = 4200\text{ J/kg.K}$, nhiệt dung riêng của nước đá là $c_{\text{đá}} = 2100\text{ J/kg.K}$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 3,{34.10}^{5}\text{ J/kg}$. Bỏ qua hoàn toàn sự trao đổi nhiệt của xô đựng và vỏ chai nước với môi trường bên ngoài. Nhiệt dung của chai nhựa đựng nước coi như không đáng kể.
+
+Câu 3. Nhiệt lượng tỏa ra của lượng nước trong chai khi nó hạ nhiệt độ từ $25\text{ }^{\circ}\text{C}$ xuống đến đúng $0\text{ }^{\circ}\text{C}$ bằng bao nhiêu kiloJoule ($\text{kJ}$)?
+Đáp án: 52,5
+Lời giải: $Q = m_{\text{nước}}c_{\text{nước}}\Delta t = 0,5.4200.(25 - 0) = 52500\text{~J} = 52,5\text{~kJ}$.
+Trả lời ngắn: 52,5
+
+Câu 4. Học sinh mong muốn sau khi hệ thống đạt trạng thái cân bằng nhiệt cuối cùng, toàn bộ nước lỏng và đá đều ở nhiệt độ $0\text{ }^{\circ}\text{C}$ và có đúng một nửa khối lượng nước đá ban đầu bị nóng chảy hoàn toàn. Khối lượng nước đá ban đầu cần dùng là bao nhiêu Kilogam ($\text{kg}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,28
+Lời giải: $Q = m.c_{\text{đá}}.\Delta t_{đá} + \frac{m}{2} \cdot \lambda$ ⇒ $52500 = m.2100.10 + \frac{m}{2}.{3,34.10}^{5} \Rightarrow m \approx 0,28\text{~kg}$
+Trả lời ngắn: 0,28
+Nội dung câu 5 và 6: Một nhóm kỹ sư hải dương học sử dụng một chuông lặn hình trụ, hai đáy phẳng, hở ở đáy dưới và kín ở đáy trên để thực hiện nghiên cứu dưới đáy hồ. Chuông có chiều cao $H = 4,4\text{ m}$ và diện tích tiết diện ngang $A = 0,5\text{ m}^{2}$. Ban đầu, chuông được đặt trên mặt nước, chứa đầy không khí ở áp suất khí quyển $p_{0} = 1,{0.10}^{5}\text{ Pa}$. Người ta dùng cần cẩu hạ thẳng đứng chuông xuống hồ nước. Quá trình hạ chuông diễn ra rất chậm nên luôn ở trong trạng thái cân bằng nhiệt, nhiệt độ của không khí trong chuông luôn bằng với nhiệt độ của nước hồ và không thay đổi. Biết khối lượng riêng của nước hồ là $\rho = 1000\text{ kg/m}^{3}$, gia tốc trọng trường $g = 10\text{ m/s}^{2}$. Bỏ qua sự hòa tan của không khí vào nước và áp suất hơi nước bão hòa.
+Hình: de/hinh/thithu-nk-ltt-hcm-h4.png
+
+Câu 5. Khi đỉnh của chuông ở độ sâu $h = 10,0\text{ m}$ so với mặt nước hồ, do áp suất tăng nên nước tràn vào một phần của chuông. Tính chiều cao của cột không khí còn lại bên trong chuông lúc này theo đơn vị $(\text{m})$.
+Đáp án: 2
+Lời giải: Gọi chiều cao cột khí còn lại là $x\text{~(m)}$.
+Độ sâu của mặt thoáng nước bên trong chuông so với mặt nước hồ là: $h + x$
+Áp suất khí trong chuông lúc này: $p = p_{0} + Dg(h + x) = 10^{5} + 1000.10.(10 + x)$
+$pV = const \Rightarrow p_{0}HA = pxA \Rightarrow 10^{5}.4,4 = \left\lbrack 10^{5} + 1000.10.(10 + x) \right\rbrack.x \Rightarrow x = 2m$
+Trả lời ngắn: 2
+
+Câu 6. Giữ nguyên vị trí đỉnh chuông vẫn ở độ sâu $10,0\text{ m}$. Người ta dùng một máy nén khí trên bờ bơm thêm không khí vào chuông thông qua một ống dẫn nhỏ (thể tích ống không đáng kể) nhằm mục đích đẩy hoàn toàn nước ra khỏi chuông (mặt nước bên trong vừa chạm tới mép hở của đáy dưới). Thể tích khí cần bơm thêm (quy về điều kiện áp suất $p_{0}$ và nhiệt độ hồ) là bao nhiêu lít?
+Đáp án: 3168
+Lời giải: $p' = p_{0} + Dg(h + H) = 10^{5} + 1000.10.(10 + 4,4) = {2,44.10}^{5}$
+$p{'V}_{0} = p_{0}\left( V_{0} + \Delta V \right) \Rightarrow pHA = p_{0}(HA + \Delta V) \Rightarrow 2,44.10^{5}.4,4.0,5 = 10^{5}.(4,4.0,5 + \Delta V)$
+$\Rightarrow \Delta V = 3,168m^{3} = 3168l$
+Trả lời ngắn: 3168

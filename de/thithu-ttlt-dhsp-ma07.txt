@@ -1,0 +1,232 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG TTLT ĐH SƯ PHẠM HÀ NỘI (MÃ 07)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Chất rắn nào dưới đây là chất rắn vô định hình?
+*A. Thủy tinh.
+B. Băng phiến.
+C. Hợp kim.
+D. Kim loại.
+Lời giải: Thủy tinh là chất rắn vô định hình (không có cấu trúc tinh thể, không có nhiệt độ nóng chảy xác định). Băng phiến, hợp kim và kim loại là chất rắn kết tinh. **Chọn A**
+
+Câu 2. Phát biểu nào sau đây không đúng khi nói về sự nóng chảy?
+A. Sự nóng chảy là sự chuyển từ thể rắn sang thể lỏng của một chất.
+B. Mỗi chất khác nhau thường có nhiệt độ nóng chảy khác nhau.
+C. Nhiệt độ mà tại đó chất rắn bắt đầu nóng chảy được gọi là nhiệt độ nóng chảy.
+*D. Trong suốt quá trình nóng chảy, nhiệt độ nóng chảy luôn luôn thay đổi.
+Lời giải: Đối với chất rắn kết tinh ở áp suất không đổi, trong suốt quá trình nóng chảy, nhiệt độ nóng chảy của chất không thay đổi cho đến khi nóng chảy hoàn toàn. **Chọn D**
+
+Câu 3. Phát biểu nào sau đây là sai khi nói về nhiệt lượng?
+*A. Một vật lúc nào cũng có nội năng do nó lúc nào cũng có nhiệt lượng.
+B. Đơn vị của nhiệt lượng cũng là đơn vị của công.
+C. Nhiệt lượng không phải là nội năng.
+D. Nhiệt lượng là phần nội năng mà vật nhận thêm được hay mất bớt đi trong quá trình truyền nhiệt.
+Lời giải: Nhiệt lượng là số đo phần nội năng mà vật nhận được hay mất bớt đi trong quá trình truyền nhiệt (không phải hàm trạng thái), nên không thể nói vật "lúc nào cũng có nhiệt lượng".
+**Chọn A**
+
+Câu 4. "Độ không tuyệt đối" là nhiệt độ ứng với
+*A. $0\ K$.
+B. $0^{{^\circ}}C$.
+C. $273^{{^\circ}}C$.
+D. $273\ K$.
+Lời giải: Trong thang nhiệt độ Kelvin, độ không tuyệt đối là nhiệt độ $0\ K$ (tương ứng $- 273,15^{{^\circ}}C$).
+**Chọn A**
+
+Câu 5. Khi vật rắn tinh thể đang nóng chảy thì đại lượng nào của vật không thay đổi?
+A. Thể tích của vật.
+B. Nội năng của vật.
+*C. Nhiệt độ của vật.
+D. Hình dạng của vật.
+Lời giải: Trong suốt quá trình nóng chảy của vật rắn tinh thể (ở áp suất không đổi), nhiệt độ của vật không thay đổi, còn nội năng tăng lên, thể tích và hình dạng thay đổi. **Chọn C**
+
+Câu 6. Theo mô hình động học phân tử, nhiệt độ của vật cao hay thấp là do
+*A. sự chuyển động nhanh hay chậm của các phân tử cấu tạo nên vật.
+B. số phân tử cấu tạo nên vật là nhiều hay ít.
+C. mật độ các phân tử trên một đơn vị thể tích là lớn hay nhỏ.
+D. khối lượng của các phân tử là nặng hay nhẹ.
+Lời giải: Theo thuyết động học phân tử, nhiệt độ của vật đặc trưng cho động năng trung bình của chuyển động nhiệt của các phân tử (tức là sự chuyển động nhanh hay chậm của các phân tử). **Chọn A**
+
+Câu 7. Cung cấp nhiệt lượng $Q_{1}$ cho băng, làm tăng nhiệt độ của khối băng từ $- 10^{{^\circ}}C$ lên $- 5^{{^\circ}}C$. Tuy nhiên ta phải cung cấp nhiệt lượng $Q_{2} > Q_{1}$ vào cùng một khối lượng nước ở dạng lỏng để làm tăng nhiệt độ của nó từ $15^{{^\circ}}C$ lên $20^{{^\circ}}C$. Từ những kết quả này, bạn có thể kết luận gì?
+A. Nhiệt dung riêng của băng lớn hơn của nước.
+B. Cần thêm thông tin để rút ra kết luận.
+*C. Nhiệt dung riêng của băng nhỏ hơn của nước.
+D. Nhiệt dung riêng của băng và nước như nhau.
+Lời giải: Áp dụng công thức $Q = m.c.\Delta t$. Hai trường hợp có cùng khối lượng $m$ và cùng độ tăng nhiệt độ $\Delta t_{1} = - 5 - ( - 10) = 5^{{^\circ}}C$, $\Delta t_{2} = 20 - 15 = 5^{{^\circ}}C$. Vì $Q_{2} > Q_{1}$ nên $m.c_{nước}.\Delta t > m.c_{băng}.\Delta t \Rightarrow c_{băng} < c_{nước}$. **Chọn C**
+
+Câu 8. Làng đúc đồng Ngũ Xã -- Hà Nội là một làng nghề nổi tiếng cả trong và ngoài nước về nghệ thuật đúc đồng. Nói đến Ngũ Xã, người ta nghĩ ngay đến nghề đúc tiền, đúc chuông và những sản phẩm thờ tự thiêng liêng. Trong quá trình tạo ra các sản phẩm, người thợ thủ công cần nấu chảy khối đồng thành đồng lỏng để đổ vào khuôn tạo hình. Quá trình đồng chuyển từ thể rắn thành thể lỏng là quá trình
+Hình: de/hinh/thithu-ttlt-dhsp-ma07-h2.png
+A. đông đặc.
+B. ngưng tụ.
+C. ngưng kết.
+*D. nóng chảy.
+Lời giải: Quá trình chất chuyển từ thể rắn sang thể lỏng là quá trình nóng chảy. **Chọn D**
+
+Câu 9. Công thức định luật 1 của nhiệt động lực học là $\Delta U = A + Q$, với $A$ là kí hiệu công và $Q$ là kí hiệu
+*A. nhiệt lượng.
+B. nhiệt độ.
+C. nội năng.
+D. cơ năng.
+Lời giải: Trong hệ thức $\Delta U = A + Q$, $\Delta U$ là độ biến thiên nội năng, $A$ là công và $Q$ là nhiệt lượng trao đổi. **Chọn A**
+
+Câu 10. Khi hai vật được đặt tiếp xúc với nhau, năng lượng nhiệt chỉ truyền từ vật này sang vật kia nếu chúng có
+A. khối lượng khác nhau.
+B. thể tích khác nhau.
+*C. nhiệt độ khác nhau.
+D. thế năng khác nhau.
+Lời giải: Sự truyền nhiệt tự phát giữa hai vật tiếp xúc chỉ xảy ra khi giữa chúng có sự chênh lệch về nhiệt độ. **Chọn C**
+
+Câu 11. Trong hệ đơn vị SI, đơn vị của nhiệt dung riêng là
+A. $J/^{{^\circ}}F$.
+*B. $J/(kg.K)$.
+C. $J/kg$.
+D. $J/K$.
+Lời giải: Từ công thức $c = \frac{Q}{m.\Delta T}$, trong hệ SI đơn vị của nhiệt dung riêng là $J/(kg.K)$. **Chọn B**
+
+Câu 12. Sự hóa hơi là quá trình chuyển từ thể
+A. rắn sang thể lỏng của chất.
+B. lỏng sang thể rắn của chất.
+C. khí sang thể lỏng của chất.
+*D. lỏng sang khí của chất.
+Lời giải: Sự hóa hơi là quá trình chuyển từ thể lỏng sang thể khí (hơi) của chất. **Chọn D**
+
+Câu 13. Nội năng của một vật phụ thuộc vào
+*A. nhiệt độ và thể tích của vật.
+B. nhiệt độ và khối lượng của vật.
+C. khối lượng và tốc độ của vật.
+D. khối lượng và thể tích của vật.
+Lời giải: Theo mô hình xét vật nói chung trong chương trình Vật lý 12, nội năng của vật phụ thuộc vào nhiệt độ và thể tích của vật. **Chọn A**
+
+Câu 14. Thả một chiếc thìa kim loại vào cốc nước nóng. Sau đó, nước nguội đi còn thìa nóng lên. Điều này cho thấy
+A. cả thìa và nước đều tỏa nhiệt ra không khí.
+B. không có sự truyền nhiệt giữa nước và thìa.
+*C. năng lượng nhiệt truyền từ nước sang thìa.
+D. năng lượng nhiệt truyền từ thìa sang nước.
+Lời giải: Nước có nhiệt độ cao hơn truyền năng lượng nhiệt sang chiếc thìa có nhiệt độ thấp hơn, làm nước nguội đi và thìa nóng lên. **Chọn C**
+
+Câu 15. Trường hợp nào dưới đây làm biến đổi nội năng của vật không do thực hiện công?
+*A. Nung sắt trong lò.
+B. Khuấy nước.
+C. Mài dao.
+D. Đóng đinh.
+Lời giải: Nung sắt trong lò làm biến đổi nội năng bằng hình thức truyền nhiệt; các trường hợp khuấy nước, mài dao, đóng đinh đều do thực hiện công. **Chọn A**
+
+Câu 16. Hệ thức định luật 1 của nhiệt động lực học $\Delta U = Q + A$ khi $Q < 0$ và $A > 0$ mô tả quá trình
+A. hệ truyền nhiệt cho vật khác và thực hiện công lên vật khác.
+*B. hệ truyền nhiệt cho vật khác và nhận công từ vật khác.
+C. hệ nhận nhiệt của vật khác và thực hiện công lên vật khác.
+D. hệ nhận nhiệt của vật khác và nhận công từ vật khác.
+Lời giải: Theo quy ước dấu: $Q < 0$ nghĩa là hệ truyền (tỏa) nhiệt cho vật khác; $A > 0$ nghĩa là hệ nhận công từ vật khác. **Chọn B**
+
+Câu 17. Hiện tượng hiệu ứng nhà kính làm Trái Đất nóng lên. Băng ở hai cực của Trái Đất tan ra. Băng tan là quá trình chuyển thể nào sau đây?
+Hình: de/hinh/thithu-ttlt-dhsp-ma07-h3.png
+A. Đông đặc.
+B. Thăng hoa.
+C. Hóa hơi.
+*D. Nóng chảy.
+Lời giải: Băng (thể rắn) tan thành nước (thể lỏng) là quá trình nóng chảy. **Chọn D**
+
+Câu 18. Mỗi kilôgam nước cần thu một lượng nhiệt $2,3.10^{6}\ J$ để bay hơi hoàn toàn ở nhiệt độ sôi và áp suất tiêu chuẩn. Nhận định nào sau đây là đúng?
+A. Nhiệt dung riêng của nước là $2,3.10^{6}\ J/(kg.K)$.
+B. Nhiệt nóng chảy riêng của nước đá là $2,3.10^{6}\ J/kg$.
+*C. Nhiệt hóa hơi riêng của nước là $2,3.10^{6}\ J/kg$.
+D. Nhiệt hóa hơi của một khối lượng nước bất kì là $2,3.10^{6}\ J$.
+Lời giải: Nhiệt hóa hơi riêng của nước là $L = \frac{Q}{m} = 2,3.10^{6}\ J/kg$. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét tính đúng/sai của các phát biểu sau khi nói về sự chuyển thể của các chất:
+a) Quá trình một chất chuyển từ thể rắn sang thể lỏng gọi là sự nóng chảy. (Đ)
+b) Quá trình một chất chuyển trực tiếp từ thể khí sang thể rắn gọi là sự ngưng tụ. (S)
+c) Để một khối chất rắn kết tinh bắt đầu bước vào quá trình nóng chảy, cần phải đun nóng nó đạt đến nhiệt độ nóng chảy xác định. (Đ)
+d) Lực liên kết giữa các phân tử cấu tạo nên chất giảm mạnh trong quá trình thăng hoa. (Đ)
+Lời giải: a) Đúng: Sự chuyển từ thể rắn sang thể lỏng là quá trình nóng chảy.
+b) Sai: Quá trình chuyển trực tiếp từ thể khí sang thể rắn gọi là sự ngưng kết (sự ngưng tụ là chuyển từ thể khí sang thể lỏng).
+c) Đúng: Chất rắn kết tinh chỉ bắt đầu nóng chảy khi được đun nóng đạt đến nhiệt độ nóng chảy xác định (ứng với áp suất cho trước).
+d) Đúng: Trong quá trình thăng hoa (từ thể rắn sang thể khí), khoảng cách giữa các phân tử tăng lên rất lớn nên lực liên kết giữa các phân tử giảm mạnh.
+
+Câu 2. Một nhóm học sinh tìm hiểu về mối liên hệ giữa sự thay đổi nội năng của một khối khí xác định và nhiệt độ của nó. Họ đã thực hiện các nội dung sau: (I) Chuẩn bị các dụng cụ: cylinder có piston và cảm biến nhiệt độ (hình vẽ); (II) Họ cho rằng khi làm thay đổi nội năng của khối khí trong cylinder bằng cách tăng, giảm thể tích thì nhiệt độ của khối khí thay đổi; (III) Họ đã làm thí nghiệm nén nhanh khối khí trong cylinder và thu được kết quả là nhiệt độ khối khí tăng lên; (IV) Họ kết luận rằng thí nghiệm này đã chứng minh được nội dung ở (II).
+Hình: de/hinh/thithu-ttlt-dhsp-ma07-h4.png
+a) Nội dung (I) thể hiện việc thực hiện không ảnh hưởng đến kế hoạch nghiên cứu. (S)
+b) Nội dung (II) là giả thuyết của nhóm học sinh. (Đ)
+c) Nội dung (III) là chưa đủ để đưa ra kết luận (IV). (Đ)
+d) Trong thí nghiệm ở nội dung (III), nội năng của khối khí tăng lên là do khối khí đã thực hiện công. (S)
+Lời giải: a) Sai: Việc chuẩn bị dụng cụ ở (I) là bước thiết yếu thuộc quá trình lập và thực hiện kế hoạch nghiên cứu, ảnh hưởng trực tiếp đến kết quả thí nghiệm.
+b) Đúng: Nội dung (II) nêu lên dự đoán cần kiểm chứng, đó chính là giả thuyết khoa học của nhóm học sinh.
+c) Đúng: Thí nghiệm (III) mới chỉ kiểm tra chiều nén nhanh (giảm thể tích), chưa kiểm tra chiều giãn nở (tăng thể tích) nên chưa đủ cơ sở khẳng định toàn bộ giả thuyết (II).
+d) Sai: Khi nén nhanh khối khí, khối khí nhận công từ bên ngoài ($A > 0$) nên nội năng và nhiệt độ của khối khí tăng lên (không phải do khối khí thực hiện công).
+
+Câu 3. Xét tính đúng/sai của các nhận định sau khi nói về quá trình truyền nhiệt và các thang đo nhiệt độ.
+a) Quá trình truyền nhiệt giữa hai vật tiếp xúc nhau chỉ xảy ra khi giữa chúng có sự chênh lệch về nhiệt độ. (Đ)
+b) Nhiệt năng luôn tự truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn cho đến khi hai vật đạt cân bằng nhiệt. (S)
+c) Trong thang Kelvin, nhiệt độ không tuyệt đối ($0\ K$) là nhiệt độ mà tại đó động năng chuyển động nhiệt của các phân tử đạt giá trị bằng $0$. (Đ)
+d) Trong hệ SI, đơn vị của nhiệt độ là $\ ^{{^\circ}}C$. (S)
+Lời giải: a) Đúng: Điều kiện để có sự truyền nhiệt ròng tự phát giữa hai vật tiếp xúc là phải có sự chênh lệch nhiệt độ giữa chúng.
+b) Sai: Nhiệt năng tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn, không phụ thuộc vào việc vật nào có tổng nội năng lớn hơn.
+c) Đúng: Theo mô hình động học phân tử cổ điển trong chương trình, ở $0\ K$ chuyển động nhiệt dừng lại và động năng chuyển động nhiệt bằng $0$.
+d) Sai: Trong hệ đơn vị SI, đơn vị cơ bản của nhiệt độ là kelvin ($K$).
+
+Câu 4. Để loại bỏ ảnh hưởng sự hao phí do tỏa nhiệt ra môi trường khi đo nhiệt hóa hơi riêng $L$ của nước, một nhóm học sinh tiến hành thí nghiệm như sau:
+Bước 1: Đặt một bình đun hở nắp chứa nước lên một cân điện tử;
+Bước 2: Tiến hành đun nước trong bình ở hai mức công suất điện khác nhau $P_{1}$ và $P_{2}$ ($P_{1} < P_{2}$);
+Bước 3: Khi nước đã sôi ổn định, dựa vào sự sụt giảm số chỉ trên cân điện tử, nhóm học sinh đo được khối lượng nước đã hóa hơi trong cùng một khoảng thời gian $t$ lần lượt là $\Delta m_{1}$ và $\Delta m_{2}$.
+Biết cả hai trường hợp đều diễn ra trong cùng một điều kiện môi trường.
+a) Nhiệt hóa hơi riêng của nước là nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn nước trong bình ở nhiệt độ sôi. (S)
+b) Khi đun nước với công suất điện $P_{2}$ sẽ làm nước sôi ở nhiệt độ cao hơn so với khi đun ở công suất điện $P_{1}$. (S)
+c) Khi nước sôi ổn định, công suất hao phí do tỏa nhiệt ra môi trường trong hai lần đun là như nhau. (Đ)
+d) Nhiệt hóa hơi riêng của nước trong thí nghiệm này được xác định bằng công thức $L = \frac{(P_{2} - P_{1})t}{\Delta m_{2} - \Delta m_{1}}$. (Đ)
+Lời giải: a) Sai: Nhiệt hóa hơi riêng của nước là nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn $1\ kg$ nước ở nhiệt độ sôi (không phải toàn bộ lượng nước bất kỳ trong bình).
+b) Sai: Khi áp suất ngoài không đổi, nhiệt độ sôi của nước không phụ thuộc vào công suất đun.
+c) Đúng: Cả hai lần đun đều ở cùng điều kiện môi trường và xét trong giai đoạn nước sôi ổn định (cùng nhiệt độ sôi) nên công suất hao phí tỏa nhiệt ra môi trường coi như nhau.
+d) Đúng: Ta có hệ phương trình cân bằng năng lượng: $P_{1}t = L\Delta m_{1} + P_{hp}t$ và $P_{2}t = L\Delta m_{2} + P_{hp}t$. Trừ vế theo vế hai phương trình thu được $(P_{2} - P_{1})t = L(\Delta m_{2} - \Delta m_{1}) \Rightarrow L = \frac{(P_{2} - P_{1})t}{\Delta m_{2} - \Delta m_{1}}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. **Sử dụng thông tin sau cho câu 1 và câu 2:** Một xilanh đặt thẳng đứng chứa một khối khí xác định, phía trên được đậy kín bằng một pit-tông có diện tích tiết diện $10{\ cm}^{2}$, di chuyển không ma sát. Áp suất khí quyển là $p_{0} = 1,0.10^{5}\ Pa$ và gia tốc trọng trường $g = 10\ m/s^{2}$. Cung cấp cho khối khí trong xilanh một nhiệt lượng $180\ J$, khối khí dãn nở đẩy pit-tông chuyển động thẳng đều lên trên một đoạn $15\ cm$.
+Biết rằng trong quá trình dãn nở trên, nội năng của khối khí đã tăng thêm một lượng là $163\ J$. Độ lớn công mà khối khí đã sinh ra để đẩy pit-tông dịch chuyển bằng bao nhiêu $J$? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 17
+Lời giải: Theo định luật 1 nhiệt động lực học: $\Delta U = Q + A$.
+Khí nhận nhiệt $Q = 180\ J$ và nội năng tăng $\Delta U = 163\ J$, suy ra $A = \Delta U - Q = 163 - 180 = - 17\ J$. Vậy độ lớn công mà khối khí đã sinh ra là $A_{\sinh} = |A| = 17\ J$.
+Đáp án: 17
+
+Câu 2. **Sử dụng thông tin sau cho câu 1 và câu 2:** Một xilanh đặt thẳng đứng chứa một khối khí xác định, phía trên được đậy kín bằng một pit-tông có diện tích tiết diện $10{\ cm}^{2}$, di chuyển không ma sát. Áp suất khí quyển là $p_{0} = 1,0.10^{5}\ Pa$ và gia tốc trọng trường $g = 10\ m/s^{2}$. Cung cấp cho khối khí trong xilanh một nhiệt lượng $180\ J$, khối khí dãn nở đẩy pit-tông chuyển động thẳng đều lên trên một đoạn $15\ cm$.
+Khối lượng của pit-tông đậy phía trên xilanh bằng bao nhiêu $kg$? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 1
+Lời giải: Đổi đơn vị: $S = 10{\ cm}^{2} = 10^{- 3}{\ m}^{2}$; $h = 15\ cm = 0,15\ m$. Do pit-tông đi lên thẳng đều nên lực đẩy của khí cân bằng với áp lực khí quyển và trọng lực: $F = p_{0}S + mg$.
+Ta có $A_{\sinh} = F.h = (p_{0}S + mg)h$ ⇒ $17 = \left( 10^{5}.{10.10}^{- 4} + m.10 \right).0,15$ ⇒ $m \approx 1,33\ kg$.
+Đáp án: 1
+
+Câu 3. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một bình chứa một lượng nước ở nhiệt độ $40^{{^\circ}}C$. Người ta thả vào bình một vật có nhiệt độ ban đầu $t_{0}$. Khi hệ đạt cân bằng nhiệt, nhiệt độ của nước là $36^{{^\circ}}C$ và người ta lấy vật ra. Ngay sau đó, thả tiếp một vật hoàn toàn giống hệt vật thứ nhất cũng có nhiệt độ ban đầu $t_{0}$ vào bình. Khi cân bằng nhiệt lần hai, nhiệt độ của nước trong bình là $33^{{^\circ}}C$. Bỏ qua nhiệt dung của bình và sự thất thoát nhiệt ra môi trường xung quanh.
+Giá trị nhiệt độ ban đầu $t_{0}$ của các vật bằng bao nhiêu $\ ^{{^\circ}}C$?
+Đáp án: 24
+Lời giải: Gọi $C$ là nhiệt dung của lượng nước trong bình và $C_{v}$ là nhiệt dung của mỗi vật.
+Phương trình cân bằng nhiệt lần 1: $C(40 - 36) = C_{v}(36 - t_{0}) \Leftrightarrow 4C = C_{v}(36 - t_{0})$.
+Phương trình cân bằng nhiệt lần 2: $C(36 - 33) = C_{v}(33 - t_{0}) \Leftrightarrow 3C = C_{v}(33 - t_{0})$.
+Chia hai phương trình vế theo vế: $\frac{4}{3} = \frac{36 - t_{0}}{33 - t_{0}} \Rightarrow t_{0} = 24^{{^\circ}}C$.
+Đáp án: 24
+
+Câu 4. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một bình chứa một lượng nước ở nhiệt độ $40^{{^\circ}}C$. Người ta thả vào bình một vật có nhiệt độ ban đầu $t_{0}$. Khi hệ đạt cân bằng nhiệt, nhiệt độ của nước là $36^{{^\circ}}C$ và người ta lấy vật ra. Ngay sau đó, thả tiếp một vật hoàn toàn giống hệt vật thứ nhất cũng có nhiệt độ ban đầu $t_{0}$ vào bình. Khi cân bằng nhiệt lần hai, nhiệt độ của nước trong bình là $33^{{^\circ}}C$. Bỏ qua nhiệt dung của bình và sự thất thoát nhiệt ra môi trường xung quanh.
+Nếu lấy vật thứ hai ra và tiếp tục thả vào bình một vật thứ ba hoàn toàn tương tự cũng có nhiệt độ ban đầu $t_{0}$, nhiệt độ của nước khi đạt trạng thái cân bằng nhiệt lần thứ ba bằng bao nhiêu $\ ^{{^\circ}}C$? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 30,8
+Lời giải: Từ cân bằng nhiệt lần 1 với $t_{0} = 24^{{^\circ}}C$ suy ra $4C = 12C_{v} \Rightarrow C_{v} = \frac{C}{3}$.
+Gọi $T$ là nhiệt độ cân bằng lần 3, ta có:
+$C(33 - T) = C_{v}(T - 24) \Rightarrow 33 - T = \frac{1}{3}(T - 24) \Rightarrow T = 30,75^{{^\circ}}C$.
+Đáp án: 30,8
+
+Câu 5. **Sử dụng thông tin sau cho câu 5 và câu 6:** Người ta thả một khối nước đá có khối lượng $0,50\ kg$ đang ở nhiệt độ $- 20^{{^\circ}}C$ vào một nhiệt lượng kế chứa $0,5\ kg$ nước ở nhiệt độ $30^{{^\circ}}C$. Bỏ qua nhiệt dung của nhiệt lượng kế và sự thất thoát nhiệt ra môi trường. Cho nhiệt dung riêng của nước đá và nước lần lượt là $2100\ J/(kg.K)$ và $4200\ J/(kg.K)$; nhiệt nóng chảy riêng của nước đá là $\lambda = 3,34.10^{5}\ J/kg$.
+Nhiệt độ của hệ trong nhiệt lượng kế khi đạt trạng thái cân bằng nhiệt bằng bao nhiêu $\ ^{{^\circ}}C$?
+Đáp án: 0
+Lời giải: Nhiệt lượng tối đa mà $0,5\ kg$ nước tỏa ra khi hạ từ $30^{{^\circ}}C$ xuống $0^{{^\circ}}C$ là:
+$Q_{tỏa} = 0,5.4200.30 = 63000\ J$.
+Nhiệt lượng cần để $0,50\ kg$ nước đá tăng từ $- 20^{{^\circ}}C$ lên $0^{{^\circ}}C$ là:
+$Q_{1} = 0,50.2100.20 = 21000\ J$.
+Nhiệt lượng cần để làm nóng chảy hoàn toàn $0,50\ kg$ nước đá ở $0^{{^\circ}}C$ là:
+$Q_{2} = 0,50.3,34.10^{5} = 167000\ J$.
+Vì $Q_{1} < Q_{tỏa} < Q_{1} + Q_{2}$ nên nước đá chỉ tan một phần, trong hệ còn đồng thời nước và nước đá, do đó nhiệt độ cân bằng của hệ là $0^{{^\circ}}C$.
+Đáp án: 0
+
+Câu 6. **Sử dụng thông tin sau cho câu 5 và câu 6:** Người ta thả một khối nước đá có khối lượng $0,50\ kg$ đang ở nhiệt độ $- 20^{{^\circ}}C$ vào một nhiệt lượng kế chứa $0,5\ kg$ nước ở nhiệt độ $30^{{^\circ}}C$. Bỏ qua nhiệt dung của nhiệt lượng kế và sự thất thoát nhiệt ra môi trường. Cho nhiệt dung riêng của nước đá và nước lần lượt là $2100\ J/(kg.K)$ và $4200\ J/(kg.K)$; nhiệt nóng chảy riêng của nước đá là $\lambda = 3,34.10^{5}\ J/kg$.
+Khối lượng nước đá còn lại trong hệ bằng bao nhiêu gam? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 374
+Lời giải: Nhiệt lượng còn lại dùng để làm nóng chảy một phần nước đá ở $0^{{^\circ}}C$ là:
+$Q_{nc} = Q_{tỏa} - Q_{1} = 63000 - 21000 = 42000\ J$.
+Khối lượng nước đá đã tan là: $m_{\tan} = \frac{Q_{nc}}{\lambda} = \frac{42000}{3,34.10^{5}} \approx 0,12575\ kg$.
+Khối lượng nước đá còn lại trong hệ là: $m_{còn} = 0,50 - 0,12575 = 0,37425\ kg = 374,25\ g$.
+Đáp án: 374

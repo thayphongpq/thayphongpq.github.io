@@ -1,0 +1,235 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG LÊ THÁNH TÔNG - HCM (ĐỀ 2)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phát biểu nào sau đây mô tả đúng đặc điểm của nội năng đối với một lượng khí lí tưởng xác định?
+A. Nội năng của khối khí phụ thuộc vào cả nhiệt độ và thể tích.
+*B. Nội năng của khối khí chỉ phụ thuộc vào nhiệt độ tuyệt đối.
+C. Khi khối khí giãn nở đẳng nhiệt, nội năng của khối khí tăng lên.
+D. Khi áp suất khối khí tăng, nội năng của khối khí chắc chắn tăng.
+Lời giải: Đối với một lượng khí lí tưởng xác định, bỏ qua thế năng tương tác giữa các phân tử nên nội năng $U$ chỉ bằng tổng động năng chuyển động nhiệt của các phân tử. Do đó, nội năng của khối khí lí tưởng chỉ phụ thuộc vào nhiệt độ tuyệt đối $T$. **Chọn B**
+
+Câu 2. Tại điểm ba của nước, nước tinh khiết tồn tại đồng thời ở cả ba thể rắn, lỏng, hơi cân bằng nhau ở áp suất 611,7 Pa. Nếu ta tăng áp suất của hệ lên 1 atm và giữ nhiệt độ ở $0,01\mspace{6mu}^{{^\circ}}C$ thì nước sẽ tồn tại ở
+*A. thể lỏng.
+B. thể hơi.
+C. thể rắn.
+D. hỗn hợp lỏng và hơi.
+Lời giải: Tại điểm ba của nước ($t = 0,01^{{^\circ}}C$, $p = 611,7\ Pa$), cả ba thể rắn, lỏng, hơi cùng tồn tại cân bằng. Do đường nóng chảy của nước trên giản đồ pha có độ dốc âm (khi áp suất tăng thì nhiệt độ nóng chảy giảm xuống dưới $0^{{^\circ}}C$), nên khi giữ nguyên nhiệt độ $0,01^{{^\circ}}C$ và tăng áp suất lên $1\ atm$ ($\approx 1,013.10^{5}\ Pa$), nước chuyển sang tồn tại ở thể lỏng. **Chọn A**
+
+Câu 3. Theo định luật I nhiệt động lực học. Quy ước dấu nào sau đây mô tả đúng quá trình hệ nhận công và tỏa nhiệt?
+A. $Q > 0$ và $A < 0$.
+*B. $Q < 0$ và $A > 0$.
+C. $Q < 0$ và $A < 0$.
+D. $Q > 0$ và $A > 0$.
+Lời giải: Theo quy ước dấu trong định luật I nhiệt động lực học ($\Delta U = A + Q$): hệ nhận công thì $A > 0$, hệ thực hiện công thì $A < 0$; hệ nhận nhiệt lượng thì $Q > 0$, hệ toả nhiệt lượng thì $Q < 0$. Vậy quá trình hệ nhận công và toả nhiệt tương ứng với $Q < 0$ và $A > 0$. **Chọn B**
+
+Câu 4. Một khối chất mà các phân tử tạo nên nó dao động quanh vị trí cân bằng thì khối chất đó
+A. ở thể lỏng hoặc khí.
+B. chỉ ở thể rắn.
+C. ở thể rắn hoặc khí.
+*D. ở thể rắn hoặc lỏng.
+Lời giải: Ở thể rắn, các phân tử dao động quanh vị trí cân bằng cố định. Ở thể lỏng, các phân tử dao động quanh vị trí cân bằng có thể di chuyển được. Ở thể khí, các phân tử chuyển động hỗn loạn không ngừng. Vậy khối chất đó ở thể rắn hoặc lỏng. **Chọn D**
+
+Câu 5. Những quá trình chuyển thể nào sau đây toả nhiệt lượng?
+A. Nóng chảy và ngưng tụ.
+B. Nóng chảy và sôi.
+*C. Đông đặc và ngưng tụ.
+D. Đông đặc và sôi.
+Lời giải: Đông đặc (lỏng $\rightarrow$ rắn) và ngưng tụ (hơi $\rightarrow$ lỏng) là hai quá trình chuyển thể toả nhiệt lượng ra môi trường. (Nóng chảy và sôi là các quá trình thu nhiệt). **Chọn C**
+
+Câu 6. Khi một lượng khí lí tưởng giãn nở đẳng nhiệt, áp suất của nó giảm xuống là do
+A. tốc độ trung bình của các phân tử giảm đi.
+*B. số lượng va chạm của các phân tử vào một đơn vị diện tích thành bình trong một đơn vị thời gian giảm đi.
+C. kích thước của mỗi phân tử khí bị thu nhỏ lại.
+D. lực hút giữa các phân tử khí chiếm ưu thế làm chúng ít va chạm vào thành bình hơn.
+Lời giải: Khi một lượng khí lí tưởng giãn nở đẳng nhiệt, nhiệt độ không đổi nên tốc độ trung bình của các phân tử không đổi. Thể tích bình tăng làm mật độ phân tử khí giảm, dẫn đến số lượng va chạm của các phân tử vào một đơn vị diện tích thành bình trong một đơn vị thời gian giảm đi, khiến áp suất giảm. **Chọn B**
+
+Câu 7. Định luật Charles mô tả mối quan hệ giữa các thông số trạng thái của một khối khí lí tưởng trong quá trình
+A. đẳng nhiệt.
+B. đẳng tích.
+*C. đẳng áp.
+D. biến đổi trạng thái bất kì.
+Lời giải: Định luật Charles mô tả mối quan hệ tỉ lệ thuận giữa thể tích và nhiệt độ tuyệt đối ($\frac{V}{T} = hằng\ số$) của một khối khí lí tưởng xác định trong quá trình đẳng áp. **Chọn C**
+
+Câu 8. Công nghệ "Sấy thăng hoa" hiện nay được ứng dụng rộng rãi để bảo quản các loại thực phẩm cao cấp như sầu riêng, dâu tây hay đông trùng hạ thảo,.... Quy trình này giúp thực phẩm giữ nguyên được hình dáng, màu sắc và chất dinh dưỡng bằng cách làm cho nước trong thực phẩm chuyển thể trực tiếp từ
+*A. thể rắn sang thể khí mà không qua thể lỏng.
+B. thể lỏng sang thể khí dưới áp suất thấp.
+C. thể khí sang thể lỏng ở nhiệt độ cao.
+D. thể rắn sang thể lỏng ở nhiệt độ phòng.
+Lời giải: Sự thăng hoa là quá trình chất chuyển trực tiếp từ thể rắn sang thể khí (hơi) mà không qua thể lỏng. **Chọn A**
+
+Câu 9. Áp suất chất khí tác dụng lên thành bình theo mô hình động học phân tử được xác định bởi biểu thức $p = \frac{1}{3}\mu m\overline{v^{2}}$. Trong công thức này, đại lượng $\mu$ được gọi là
+A. khối lượng riêng của chất khí.
+*B. mật độ phân tử chất khí.
+C. tổng số phân tử khí có trong bình chứa.
+D. tốc độ trung bình của các phân tử khí.
+Lời giải: Trong biểu thức áp suất chất khí theo mô hình động học phân tử $p = \frac{1}{3}\mu m\bar{v^{2}}$, đại lượng $\mu = \frac{N}{V}$ là mật độ phân tử chất khí (số phân tử khí trong một đơn vị thể tích). **Chọn B**
+
+Câu 10. Trong phương trình trạng thái của khí lí tưởng $pV = nRT$, hằng số khí lí tưởng $R$ đóng vai trò kết nối các thông số vĩ mô của khối khí. Trong hệ đo lường quốc tế (SI), hằng số $R$ có đơn vị là
+A. J/K.
+B. $\text{Pa.}\text{m}^{3}/K$.
+C. atm.L/(mol.K).
+*D. J/(mol.K).
+Lời giải: Từ phương trình Clapeyron $pV = nRT$, ta có $R = \frac{pV}{nT}$. Trong hệ SI: $p$ có đơn vị $Pa$, $V$ có đơn vị $m^{3}$ ($1\ Pa.m^{3} = 1\ J$), $n$ có đơn vị $mol$, $T$ có đơn vị $K$. Vậy đơn vị của $R$ là $J/(mol.K)$. **Chọn D**
+
+Câu 11. Khi đặt một dây dẫn thẳng dài mang dòng điện không đổi trong một từ trường đều, lực từ tác dụng lên dây dẫn có phương
+A. song song với các đường sức từ.
+*B. vuông góc với cả dây dẫn và đường sức từ.
+C. trùng với phương của dòng điện.
+D. luôn hướng về cực Bắc của Trái Đất.
+Lời giải: Khi đặt đoạn dây dẫn thẳng mang dòng điện không đổi trong từ trường đều (không song song với đường sức từ), lực từ tác dụng lên dây dẫn luôn có phương vuông góc với mặt phẳng chứa dây dẫn và đường sức từ, tức vuông góc với cả dây dẫn và đường sức từ. **Chọn B**
+
+Câu 12. Một khối khí lí tưởng biến đổi từ trạng thái (1) có thể tích $V_{1}$ sang trạng thái (2) có thể tích $V_{2}$. Đồ thị biểu diễn mối liên hệ giữa áp suất $p$ và nhiệt độ tuyệt đối $T$ được thể hiện trong hình vẽ bên. Biểu thức nào sau đây đúng khi so sánh giá trị của $V_{1}$ và $V_{2}$?
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h1.png
+*A. $V_{1} < V_{2}$.
+B. $V_{1} > V_{2}$.
+C. $V_{1} = V_{2}$.
+D. $V_{2} = 2V_{1}$
+Lời giải: Từ phương trình trạng thái $pV = nRT$, ta viết $p = \left( \frac{nR}{V} \right)T$.
+Trên đồ thị $p - T$, đường đẳng tích đi qua gốc toạ độ $O$ có hệ số góc $k = tan\alpha = \frac{nR}{V}$ tỉ lệ nghịch với thể tích $V$.
+Từ hình vẽ, đường qua trạng thái (1) có độ dốc lớn hơn đường qua trạng thái (2) ($\alpha_{1} > \alpha_{2} \Rightarrow tan\alpha_{1} > tan\alpha_{2}$), suy ra $V_{1} < V_{2}$.
+**Chọn A**
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h6.png
+
+Câu 13. Theo định luật Faraday, độ lớn suất điện động cảm ứng xuất hiện trong mạch kín tỉ lệ thuận với
+A. giá trị từ thông qua mạch.
+*B. tốc độ biến thiên từ thông qua mạch.
+C. điện trở của mạch.
+D. thời gian từ trường tồn tại quanh mạch.
+Lời giải: Theo định luật Faraday về cảm ứng điện từ, độ lớn suất điện động cảm ứng xuất hiện trong mạch kín ($\left| e_{c} \right| = \left| \frac{\Delta\Phi}{\Delta t} \right|$) tỉ lệ thuận với tốc độ biến thiên của từ thông qua mạch. **Chọn B**
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h2.png
+
+Câu 14. Như hình vẽ, hai vòng dây tròn được đặt ở giữa một thanh nam châm, mặt phẳng của hai vòng dây vuông góc với thanh nam châm, diện tích của vòng dây a lớn hơn diện tích của vòng dây b. Gọi $\Phi_{a}$ và $\Phi_{b}$ lần lượt là độ lớn từ thông xuyên qua vòng dây a và b. Khi so sánh $\Phi_{a}$ và $\Phi_{b}$ ta được
+A. $\Phi_{a} > \Phi_{b}$.
+B. $\Phi_{a} = \Phi_{b} \neq 0$.
+*C. $\Phi_{a} < \Phi_{b}$.
+D. $\Phi_{a} = \Phi_{b} = 0$.
+Lời giải: Các đường sức từ là những đường cong kín: đi xuyên từ cực S lên cực N ở bên trong thanh nam châm, rồi đi ra khỏi cực N vòng qua không gian bên ngoài để trở về cực S. Toàn bộ từ thông đi lên nằm gọn trong tiết diện lõi thanh nam châm (giống nhau cho cả hai vòng). Vòng dây $a$ có diện tích lớn hơn vòng dây $b$ nên hứng thêm nhiều đường sức từ đi xuống (ngược chiều) ở vùng bên ngoài thanh nam châm, làm cho từ thông tổng hợp qua vòng $a$ bị triệt tiêu nhiều hơn: $\Phi_{a} < \Phi_{b}$. **Chọn C**
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h7.png
+
+Câu 15. Trong các ứng dụng dưới đây, thiết bị nào có nguyên tắc hoạt động không dựa trên hiện tượng cảm ứng điện từ?
+A. Máy phát điện xoay chiều dùng trong các nhà máy thủy điện.
+B. Bếp từ sử dụng dòng điện Fu-cô để làm nóng đáy nồi.
+*C. Loa điện động dùng để biến đổi tín hiệu điện thành âm thanh.
+D. Sạc không dây của điện thoại thông minh.
+Lời giải: Máy phát điện xoay chiều, bếp từ (dòng điện Fu-cô) và sạc không dây đều hoạt động dựa trên hiện tượng cảm ứng điện từ. Riêng loa điện động hoạt động dựa trên tác dụng của lực từ lên cuộn dây có dòng điện biến thiên đặt trong từ trường của nam châm. **Chọn C**
+
+Câu 16. Từ trường không tồn tại xung quanh đối tượng nào sau đây?
+A. Một nam châm vĩnh cửu đứng yên.
+B. Một dây dẫn có dòng điện chạy qua.
+*C. Một điện tích đứng yên.
+D. Một điện tích chuyển động.
+Lời giải: Từ trường chỉ tồn tại xung quanh nam châm hoặc các điện tích chuyển động (dòng điện). Xung quanh một điện tích đứng yên chỉ có điện trường tĩnh, không có từ trường. **Chọn C**
+
+Câu 17. Định luật Lenz cho biết dòng điện cảm ứng xuất hiện trong mạch có chiều sao cho từ trường do nó sinh ra có tác dụng
+A. luôn làm tăng từ thông qua mạch.
+*B. chống lại sự biến thiên của từ thông qua mạch.
+C. triệt tiêu hoàn toàn từ trường bên ngoài.
+D. luôn làm giảm từ thông qua mạch.
+Lời giải: Theo định luật Lenz, dòng điện cảm ứng xuất hiện trong mạch kín có chiều sao cho từ trường do nó sinh ra có tác dụng chống lại sự biến thiên của từ thông ban đầu qua mạch. **Chọn B**
+
+Câu 18. Khi nén nhanh một khối khí lí tưởng trong một xilanh (còn gọi là nén đoạn nhiệt, khí không kịp trao đổi nhiệt với môi trường), nhiệt độ của khối khí tăng lên là do
+A. khối khí nhận nhiệt lượng từ môi trường bên ngoài.
+B. khối khí thực hiện công làm tăng động năng của pittông.
+C. khoảng cách phân tử giảm nên thế năng tương tác tăng làm nội năng tăng.
+*D. các phân tử khí va chạm với pittông đang chuyển động nên nhận thêm động năng.
+Lời giải: Khi nén nhanh (nén đoạn nhiệt) khối khí lí tưởng trong xilanh, khí không kịp trao đổi nhiệt với bên ngoài ($Q \approx 0$) nhưng nhận công từ pittông ($A > 0$). Ở cấp độ vi mô, các phân tử khí va chạm với pittông đang chuyển động lại gần nên nhận thêm động năng, làm động năng trung bình của các phân tử tăng lên, dẫn đến nhiệt độ khối khí tăng. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một xilanh cách nhiệt nằm ngang được chia thành hai ngăn kín bởi một pittông cách nhiệt có thể dịch chuyển không ma sát. Trong mỗi ngăn chứa một lượng khí lí tưởng xác định. Ban đầu hệ ở trạng thái cân bằng. Giả sử dùng ngoại lực kéo pittông dịch chuyển chậm về phía ngăn 2 (làm khối khí ở ngăn 2 bị nén lại và khối khí ở ngăn 1 giãn nở ra).
+a) Vì xilanh và pittông đều cách nhiệt nên nội năng của khối khí ở mỗi ngăn đều được bảo toàn và không thay đổi trong suốt quá trình dịch chuyển. (S)
+b) Khối khí ở ngăn 1 thực hiện công nên nội năng của nó giảm đi, dẫn đến nhiệt độ của khí ở ngăn 1 giảm xuống. (Đ)
+c) Khối khí ở ngăn 2 bị nén nên nó nhận công, kết quả là động năng nhiệt của các phân tử khí ở ngăn 2 tăng lên. (Đ)
+d) Trong quá trình này, độ lớn công mà khí ở ngăn 1 thực hiện đúng bằng độ lớn công mà khí ở ngăn 2 nhận được. (S)
+Lời giải: a) Sai: Vì xilanh và pittông đều cách nhiệt nên mỗi ngăn không trao đổi nhiệt với bên ngoài ($Q_{1} = Q_{2} = 0$). Khi pittông dịch chuyển về phía ngăn 2, khí ở ngăn 1 giãn nở thực hiện công ($A_{1} < 0 \Rightarrow \Delta U_{1} = A_{1} < 0$, nội năng giảm), còn khí ở ngăn 2 bị nén nhận công ($A_{2} > 0 \Rightarrow \Delta U_{2} = A_{2} > 0$, nội năng tăng). Vậy nội năng của khí ở mỗi ngăn không được bảo toàn.
+b) Đúng: Khối khí ở ngăn 1 giãn nở thực hiện công ($A_{1} < 0$) trong điều kiện cách nhiệt ($Q_{1} = 0$) nên nội năng giảm ($\Delta U_{1} < 0$). Vì là khí lí tưởng, nội năng tỉ lệ thuận với nhiệt độ tuyệt đối nên nhiệt độ của khí ở ngăn 1 giảm xuống.
+c) Đúng: Khối khí ở ngăn 2 bị nén nên nhận công ($A_{2} > 0$), đồng thời cách nhiệt ($Q_{2} = 0$) nên nội năng tăng ($\Delta U_{2} > 0$). Đối với khí lí tưởng, nội năng chính là tổng động năng chuyển động nhiệt của các phân tử, nên động năng nhiệt của các phân tử khí ở ngăn 2 tăng lên.
+d) Sai: Độ lớn công mà khí ở ngăn 2 nhận được lớn hơn độ lớn công mà khí ngăn 1 thực hiện vì khí ngăn 2 còn nhận được công từ ngoại lực
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h8.png
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h4.png
+
+Câu 2. Trong giờ thực hành Vật lí, hai bạn Hùng và Dũng cùng quan sát một thí nghiệm như hình dưới: Cốc A lớn đựng nước đặt trên bếp điện; cốc B nhỏ đựng nước được treo chìm trong cốc A (thành cốc B dẫn nhiệt rất tốt, nhiệt dung không đáng kể). Khi nước trong cốc A còn chưa sôi, hai bạn này sinh tranh luận:
+Hùng khẳng định: "Nước trong cốc B chắc chắn sẽ sôi vì nó đạt tới $100^{o}C$ và được bao quanh bởi nguồn nhiệt dồi dào là nước sôi ở cốc A".
+Dũng phản đối: "Tớ nghĩ nước trong cốc B chỉ nóng đến $100^{o}C$ chứ không bao giờ sôi được trong bố trí này".
+Bỏ qua mọi thất thoát nhiệt ra không khí.
+a) Trong giai đoạn nước ở cốc B nóng dần lên đến $100^{o}C$, nội năng của nó tăng lên chủ yếu do sự tăng thế năng tương tác giữa các phân tử nước. (S)
+b) Lập luận của Hùng chưa chính xác vì việc đạt đến nhiệt độ sôi chỉ là điều kiện cần; để sôi được, nước trong cốc B còn phải liên tục nhận thêm nhiệt lượng để hóa hơi. (Đ)
+c) Dự đoán của Dũng là có cơ sở vì khi cả hai cốc cùng đạt $100^{o}C$, sự truyền nhiệt bằng hình thức dẫn nhiệt giữa hai khối nước sẽ tạm dừng lại. (Đ)
+d) Để phân định thắng thua, hai bạn có thể hòa tan thêm muối vào nước ở cốc A, nếu nước ở cốc B bắt đầu sôi thì điều đó chứng tỏ dự đoán ban đầu của Dũng là sai. (S)
+Lời giải: a) Sai: Trong giai đoạn nước ở cốc B nóng dần lên đến $100^{{^\circ}}C$ (chưa chuyển thể), nhiệt độ tăng làm động năng chuyển động nhiệt trung bình của các phân tử nước tăng lên, đây là nguyên nhân chủ yếu làm tăng nội năng. (Thế năng tương tác phân tử chỉ tăng mạnh khi chuyển thể ở nhiệt độ không đổi).
+b) Đúng: Đạt tới nhiệt độ sôi $100^{{^\circ}}C$ mới chỉ là điều kiện cần. Để chuyển từ thể lỏng sang thể hơi (sôi), nước trong cốc B còn phải tiếp tục nhận thêm nhiệt lượng (nhiệt hoá hơi $Q = mL$).
+c) Đúng: Ở áp suất khí quyển bình thường, nước trong cốc A sôi ở nhiệt độ không đổi $100^{{^\circ}}C$. Khi nước trong cốc B nóng lên tới $100^{{^\circ}}C$, nhiệt độ hai cốc bằng nhau ($\Delta T = 0$) nên sự truyền nhiệt bằng hình thức dẫn nhiệt từ cốc A sang cốc B dừng lại; nước ở cốc B không nhận thêm nhiệt hoá hơi nên không thể sôi.
+d) Sai: Khi hoà tan thêm muối vào nước ở cốc A, nhiệt độ sôi của dung dịch nước muối tăng lên cao hơn $100^{{^\circ}}C$. Khi đó cốc A truyền nhiệt cho cốc B làm nước tinh khiết trong cốc B đạt $100^{{^\circ}}C$ và tiếp tục nhận nhiệt để sôi. Tuy nhiên, việc làm này đã thay đổi bản chất thí nghiệm ban đầu (lúc đầu cả hai cốc đều đựng nước tinh khiết, và Dũng chỉ dự đoán "không bao giờ sôi được trong bố trí này"), nên nếu cốc B sôi khi cốc A có muối thì cũng không chứng tỏ dự đoán ban đầu của Dũng là sai.
+
+Câu 3. Hình bên mô tả cấu tạo của một rơ-le điện từ đơn giản, bao gồm một cuộn dây quấn quanh lõi sắt, một thanh sắt gọi là "phần ứng" có thể quay quanh một trục, một lò xo đàn hồi và hệ thống các tiếp điểm. Khi nối hai đầu cuộn dây vào một nguồn điện, thiết bị này có khả năng đóng hoặc ngắt một mạch điện khác.
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h5.png
+a) Khi có dòng điện chạy qua cuộn dây, từ trường xuất hiện trong lòng cuộn dây sẽ từ hóa lõi sắt, biến nó thành một nam châm điện và hút phần ứng vào phía lõi sắt. (Đ)
+b) Nếu ta đổi chiều dòng điện chạy vào cuộn dây, lực từ do nam châm điện tạo ra sẽ đổi chiều từ lực hút thành lực đẩy, khiến phần ứng bị đẩy ra xa cuộn dây. (S)
+c) Lò xo trong thiết bị này đóng vai trò duy trì sự tiếp xúc giữa các tiếp điểm khi cuộn dây đang có dòng điện chạy qua. (S)
+d) Rơ-le điện từ là một ứng dụng thực tế cho phép sử dụng một dòng điện nhỏ để điều khiển việc đóng hoặc ngắt một mạch điện có dòng điện lớn hơn. (Đ)
+Lời giải: a) Đúng: Khi có dòng điện chạy qua cuộn dây, từ trường trong lòng cuộn dây từ hoá lõi sắt non, biến lõi sắt thành một nam châm điện và hút thanh sắt (phần ứng) về phía nó.
+b) Sai: Nếu đổi chiều dòng điện chạy vào cuộn dây, cực từ của nam châm điện bị đảo ngược, nhưng phần ứng bằng sắt non vẫn bị từ hoá theo chiều mới, luôn chịu lực hút về phía nam châm điện (không có lực đẩy).
+c) Sai: Theo hình vẽ, khi cuộn dây có dòng điện, nam châm điện hút phần ứng sang trái để đóng tiếp điểm và làm lò xo giãn ra. Khi ngắt dòng điện, lò xo đàn hồi kéo phần ứng quay trở về vị trí ban đầu để ngắt tiếp điểm (chứ không phải duy trì sự tiếp xúc khi có dòng điện).
+d) Đúng: Rơ-le điện từ là thiết bị đóng cắt gián tiếp, cho phép sử dụng một dòng điện nhỏ chạy qua cuộn dây điều khiển để đóng hoặc ngắt một mạch điện khác có dòng điện và công suất lớn hơn.
+
+Câu 4. Một đoạn dây dẫn thẳng có chiều dài $\mathcal{l}$, khối lượng $m$, được treo nằm ngang bằng hai sợi dây mảnh, nhẹ, không dẫn điện, có cùng chiều dài trong một từ trường đều. Cảm ứng từ $\overrightarrow{B}$ của từ trường này có phương thẳng đứng hướng từ dưới lên trên. Khi cho dòng điện không đổi cường độ $I$ chạy qua dây dẫn, đoạn dây bị lực từ đẩy lệch khỏi vị trí ban đầu và cân bằng ở vị trí mà các dây treo hợp với phương thẳng đứng một góc $\theta$. Bỏ qua từ trường Trái Đất và lực cản không khí.
+a) Lực từ tác dụng lên đoạn dây dẫn có phương thẳng đứng, cùng chiều với vectơ cảm ứng từ $\overrightarrow{B}$. (S)
+b) Nếu giữ nguyên các thông số khác và chỉ tăng cường độ dòng điện $I$ chạy qua dây, góc lệch $\theta$ của dây treo sẽ tăng lên. (Đ)
+c) Độ lớn của lực từ tác dụng lên đoạn dây dẫn trong trường hợp này được tính bằng công thức $F = BI\mathcal{l}\sin\theta$. (S)
+d) Tại vị trí cân bằng, cường độ cảm ứng từ $B$ được xác định bởi mối liên hệ $BI\mathcal{l =}mg\tan\theta$. (Đ)
+Lời giải: a) Sai: Lực từ $\overrightarrow{F}$ tác dụng lên đoạn dây dẫn mang dòng điện luôn vuông góc với cả dây dẫn và vectơ cảm ứng từ $\overrightarrow{B}$. Vì $\overrightarrow{B}$ có phương thẳng đứng hướng lên và dây dẫn nằm ngang, lực từ $\overrightarrow{F}$ phải có phương nằm ngang (vuông góc với $\overrightarrow{B}$).
+b) Đúng: Độ lớn lực từ là $F = BI\mathcal{l}$. Khi giữ nguyên các thông số khác và tăng cường độ dòng điện $I$, lực từ $F$ tăng lên làm $tan\theta = \frac{F}{mg}$ tăng, suy ra góc lệch $\theta$ của dây treo tăng lên.
+c) Sai: Dây dẫn nằm ngang còn vectơ cảm ứng từ $\overrightarrow{B}$ có phương thẳng đứng nên góc hợp bởi chiều dòng điện và $\overrightarrow{B}$ luôn là $90^{{^\circ}}$ (không phải góc $\theta$). Do đó độ lớn lực từ là $F = BI\mathcal{l}sin90^{{^\circ}} = BI\mathcal{l}$.
+d) Đúng: Tại vị trí cân bằng, đoạn dây chịu tác dụng của trọng lực $\overrightarrow{P}$ ($P = mg$ thẳng đứng hướng xuống), lực từ $\overrightarrow{F}$ ($F = BI\mathcal{l}$ nằm ngang) và tổng hợp lực căng dây $\overrightarrow{T}$ (dọc theo dây treo hợp với phương thẳng đứng góc $\theta$).
+Điều kiện cân bằng $\overrightarrow{P} + \overrightarrow{F} + \overrightarrow{T} = \overrightarrow{0}$ cho ta $tan\theta = \frac{F}{P} = \frac{BI\mathcal{l}}{mg} \Rightarrow BI\mathcal{l =}mgtan\theta$.
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h9.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Tìm $t$ để nhiệt lượng khối nước đá nhận vào tan vừa đủ hết hoàn toàn (làm tròn kết quả đến chữ số hàng phần mười).
+Đáp án: 79,5
+Lời giải: Để khối nước đá ở $0^{{^\circ}}C$ nhận nhiệt lượng và tan vừa đủ hết hoàn toàn thành nước lỏng ở $0^{{^\circ}}C$, nhiệt độ cân bằng của hệ là $t_{cb} = 0^{{^\circ}}C$.
+Áp dụng phương trình cân bằng nhiệt: $m\lambda = mc(t - 0) \Rightarrow t = \frac{\lambda}{c} = \frac{3,34.10^{5}}{4200} \approx 79,5^{{^\circ}}C$
+Đáp án: 79,5
+
+Câu 2. Nếu học sinh đó thay đổi thí nghiệm bằng cách sử dụng lượng nước lỏng ban đầu ở nhiệt độ $40\mspace{6mu}^{{^\circ}}C$ (khối lượng vẫn bằng $m$). Sau khi hệ đạt trạng thái cân bằng nhiệt, tỉ số giữa khối lượng nước và khối lượng nước đá còn lại bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 3
+Lời giải: Vì nhiệt độ ban đầu của nước lỏng là $40^{{^\circ}}C < 79,5^{{^\circ}}C$ nên nước đá chỉ tan một phần, nhiệt độ cân bằng của hệ bằng $0^{{^\circ}}C$.
+Gọi $\Delta m$ là khối lượng nước đá đã tan, ta có phương trình cân bằng nhiệt:
+$$\Delta m.\lambda = mc(40 - 0) \Rightarrow \Delta m = \frac{40c}{\lambda}m = \frac{40.4200}{3,34.10^{5}}m = \frac{84}{167}m$$
+Sau khi cân bằng nhiệt, khối lượng nước lỏng và khối lượng nước đá còn lại lần lượt là:
+$$m_{nước} = m + \Delta m = \frac{251}{167}m,\ m_{đá} = m - \Delta m = \frac{83}{167}m$$
+Tỉ số giữa khối lượng nước và khối lượng nước đá còn lại là: $\frac{m_{nước}}{m_{đá}} = \frac{251}{83} \approx 3,02$
+Đáp án: 3
+Nội dung câu 3 và 4: Một xilanh nằm ngang, bên trong chứa một lượng khí lí tưởng xác định. Ban đầu khí ở nhiệt độ $27^{o}C$, pittông nằm cân bằng ở vị trí cách đáy xilanh một khoảng 30,0 cm và áp suất khí lúc này bằng áp suất khí quyển $p_{0} = 1,00.10^{5}$ Pa. Cho $T(K) = t(\ ^{o}C) + 273$.
+
+Câu 3. Người ta nung nóng khối khí đến nhiệt độ $127^{o}C$ nhưng giữ pittông cố định ở vị trí ban đầu. Áp suất khí trong xilanh lúc này là $p_{1} = y.10^{5}$ Pa. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h10.png
+Đáp án: 1,33
+Lời giải: Nhiệt độ tuyệt đối ban đầu và lúc sau là $T_{0} = 27 + 273 = 300\ K$ và $T_{1} = 127 + 273 = 400\ K$.
+Vì pittông được giữ cố định nên quá trình là đẳng tích.
+Áp dụng định luật đẳng tích: $\frac{p_{1}}{T_{1}} = \frac{p_{0}}{T_{0}}$
+$\Rightarrow p_{1} = p_{0}\frac{T_{1}}{T_{0}} = 1,00.10^{5}.\frac{400}{300} = \frac{4}{3}.10^{5} \approx 1,33.10^{5}\ Pa$
+Đáp án: 1,33
+
+Câu 4. Sau đó, người ta vẫn giữ nhiệt độ ở mức $127^{o}C$ nhưng mở van xả bớt một lượng khí ra ngoài, đồng thời dịch chuyển pittông đến vị trí mới cách đáy 36,0 cm để áp suất khí trong xilanh trở về giá trị ban đầu. Khối lượng khí đã xả ra ngoài chiếm bao nhiêu phần trăm khối lượng khí ban đầu trong xilanh (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 10
+Lời giải: Gọi $S$ là tiết diện trong của xilanh.
+Ở trạng thái ban đầu: $p_{0} = 1,00.10^{5}\ Pa$, $V_{0} = S\mathcal{l}_{0}$ ($\mathcal{l}_{0} = 30,0\ cm$), $T_{0} = 300\ K$.
+Ở trạng thái cuối sau khi xả bớt khí: $p_{2} = p_{0}$, $V_{2} = S\mathcal{l}_{2}$ ($\mathcal{l}_{2} = 36,0\ cm$), $T_{2} = 400\ K$.
+Từ phương trình Clapeyron $pV = nRT \Rightarrow m \propto n = \frac{pV}{RT}$, tỉ số giữa khối lượng khí còn lại $m_{2}$ và khối lượng khí ban đầu $m_{0}$ là: $\frac{m_{2}}{m_{0}} = \frac{p_{2}V_{2}/T_{2}}{p_{0}V_{0}/T_{0}} = \frac{\mathcal{l}_{2}}{\mathcal{l}_{0}}.\frac{T_{0}}{T_{2}} = \frac{36,0}{30,0}.\frac{300}{400} = 0,9 = 90\%$
+Phần trăm khối lượng khí đã xả ra ngoài so với khối lượng khí ban đầu là $100\% - 90\% = 10\%$.
+Đáp án: 10
+Nội dung câu 5 và 6: Để xác định độ lớn cảm ứng từ của từ trường Trái Đất tại một địa phương, một nhóm học sinh sử dụng một khung dây dẫn phẳng hình chữ nhật gồm 100 vòng dây, diện tích mỗi vòng là $600\mspace{6mu}\text{c}\text{m}^{2}$. Cho khung dây quay đều với tốc độ góc 15,0 rad/s quanh một trục cố định nằm ngang, đi qua tâm và song song với hai cạnh đối diện của khung. Trong khung dây xuất hiện một suất điện động cảm ứng có giá trị hiệu dụng là 2,12 mV. Biết rằng ban đầu, mặt phẳng khung dây nằm ngang; trục khung dây trùng với thành phần nằm ngang của từ trường Trái Đất. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hướng chếch xuống dưới và hợp với phương ngang một góc $40,0^{{^\circ}}$.
+
+Câu 5. Từ thông cực đại gửi qua mỗi vòng dây có độ lớn bằng $x.10^{- 5}$ (Wb). Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).
+Đáp án: 0,2
+Lời giải: Vì trục quay nằm ngang của khung dây trùng với thành phần nằm ngang ${\overrightarrow{B}}_{x}$ của từ trường Trái Đất nên thành phần ${\overrightarrow{B}}_{x}$ luôn song song với mặt phẳng khung dây và không gây ra từ thông biến thiên. Chỉ có thành phần thẳng đứng ${\overrightarrow{B}}_{y} = Bsin40,0^{{^\circ}}$ vuông góc với trục quay mới tạo ra từ thông cực đại qua mỗi vòng dây là $\Phi_{01} = B_{y}S$. Suất điện động hiệu dụng trong khung dây gồm $N = 100$ vòng quay với tốc độ góc $\omega = 15,0\ rad/s$ là:
+$$E = \frac{E_{0}}{\sqrt{2}} = \frac{N\omega\Phi_{01}}{\sqrt{2}} \Rightarrow \Phi_{01} = \frac{E\sqrt{2}}{N\omega} = \frac{2,12.10^{- 3}.\sqrt{2}}{100.15,0} \approx 0,2.10^{- 5}\ Wb$$
+Đáp án: 0,2
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h11.png
+
+Câu 6. Độ lớn cảm ứng từ của từ trường Trái Đất tại nơi đó bằng bao nhiêu microtesla ($\mu T$) (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 51,8
+Lời giải: Với diện tích mỗi vòng dây $S = 600{\ cm}^{2} = 0,06{\ m}^{2}$, thành phần thẳng đứng của cảm ứng từ Trái Đất tại nơi làm thí nghiệm là: $B_{y} = \frac{\Phi_{01}}{S} = \frac{2,12.10^{- 3}.\sqrt{2}}{100.15,0.0,06} \approx 3,331.10^{- 5}\ T = 33,31\ \mu T$
+Do các đường sức từ hợp với phương ngang một góc $40,0^{{^\circ}}$ nên $B_{y} = Bsin40,0^{{^\circ}}$. Độ lớn cảm ứng từ của từ trường Trái Đất tại địa phương đó là: $B = \frac{B_{y}}{sin40,0^{{^\circ}}} = \frac{33,31}{sin40,0^{{^\circ}}} \approx 51,8\ \mu T$
+Đáp án: 51,8

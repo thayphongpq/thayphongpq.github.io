@@ -1,0 +1,244 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG TTLT ĐH SƯ PHẠM HÀ NỘI (MÃ 10)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Chất nào sau đây có thể tích xác định?
+*A. Chất rắn và chất lỏng.
+B. Chất khí.
+C. Chất rắn và chất khí.
+D. Chất lỏng và chất khí.
+Lời giải: Chất rắn và chất lỏng có thể tích xác định trong điều kiện thông thường; chất khí không có thể tích riêng xác định vì chiếm toàn bộ thể tích bình chứa. **Chọn A**
+
+Câu 2. Khi nhiệt độ của vật tăng thì
+*A. động năng trung bình của các phân tử tăng.
+B. thế năng trung bình của các phân tử tăng.
+C. động năng trung bình của các phân tử giảm.
+D. thế năng trung bình của các phân tử giảm.
+Lời giải: Nhiệt độ tuyệt đối $T$ đặc trưng cho mức độ chuyển động nhiệt của các phân tử (tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử). Khi nhiệt độ của vật tăng thì động năng trung bình của các phân tử tăng. **Chọn A**
+
+Câu 3. Nhiệt lượng cần truyền cho một kilogram chất lỏng để nó hóa hơi hoàn toàn ở nhiệt độ xác định gọi là
+A. nhiệt nóng chảy riêng.
+B. nhiệt hóa hơi.
+*C. nhiệt hóa hơi riêng.
+D. nhiệt dung riêng.
+Lời giải: Nhiệt lượng cần truyền cho $1\ kg$ chất lỏng để hóa hơi hoàn toàn ở nhiệt độ xác định được gọi là nhiệt hóa hơi riêng ($L = \frac{Q}{m}$, đơn vị $J/kg$). **Chọn C**
+
+Câu 4. Cách nào sau đây không làm chất lỏng bay hơi nhanh hơn?
+A. Tăng nhiệt độ môi trường.
+B. Tăng diện tích bề mặt chất lỏng.
+*C. Tăng độ ẩm không khí.
+D. Thổi không khí qua bề mặt chất lỏng.
+Lời giải: Khi tăng độ ẩm không khí, lượng hơi nước trong không khí tăng lên khiến khả năng tiếp nhận thêm hơi từ bề mặt chất lỏng giảm, do đó chất lỏng bay hơi chậm hơn (không nhanh hơn). **Chọn C**
+
+Câu 5. Hai cái ly có cùng khối lượng và ở cùng nhiệt độ phòng, một ly bằng inox và một ly bằng nhôm. Nhiệt dung riêng của inox nhỏ hơn của nhôm. Rót vào mỗi ly cùng một lượng nước sôi. Khi có cân bằng nhiệt giữa ly và nước trong ly thì
+A. nhiệt độ của hai ly bằng nhau.
+B. nhiệt độ của hai ly thấp hơn nhiệt độ phòng.
+*C. nhiệt độ của ly inox cao hơn ly nhôm.
+D. nhiệt độ của ly inox thấp hơn ly nhôm.
+Lời giải: Vì $c_{inox} < c_{nhôm}$ nên ly inox cần thu ít nhiệt lượng hơn khi tăng $1^{{^\circ}}C$, dẫn đến nhiệt độ cân bằng của ly inox cao hơn ly nhôm. **Chọn C**
+
+Câu 6. Dựa vào kết luận "Nội năng phụ thuộc vào hai yếu tố: nhiệt độ và thể tích của vật", một học sinh đưa ra hai nhận định như sau:
+Nhận định 1: Nhiệt độ của vật liên quan đến tốc độ chuyển động của các phân tử, điều này có nghĩa nhiệt độ liên quan đến động năng phân tử;
+Nhận định 2: Thể tích của vật liên quan đến khoảng cách giữa các phân tử, điều này liên quan đến lực tương tác phân tử và thế năng phân tử.
+Nhận định nào sau đây là đúng?
+A. Nhận định (1).
+B. Nhận định (2).
+*C. Cả hai nhận định đều đúng.
+D. Cả hai nhận định đều sai.
+Lời giải: Nội năng của vật bằng tổng động năng và thế năng của các phân tử cấu tạo nên vật. Nhiệt độ liên quan đến động năng chuyển động nhiệt của phân tử; thể tích liên quan đến khoảng cách giữa các phân tử và thế năng tương tác phân tử. Do đó cả hai nhận định đều đúng. **Chọn C**
+
+Câu 7. Viên long não khi sử dụng thì khối lượng giảm dần mà không chảy thành chất lỏng. Hiện tượng này minh họa cho sự chuyển thể nào trong vật lí?
+A. Nóng chảy.
+B. Ngưng tụ.
+*C. Thăng hoa.
+D. Bay hơi.
+Lời giải: Long não chuyển trực tiếp từ thể rắn sang thể khí mà không qua thể lỏng; đây là hiện tượng thăng hoa. **Chọn C**
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h1.png
+
+Câu 8. **Sử dụng các thông tin sau cho câu 8 và câu 9:** Đồ thị thực nghiệm ở hình bên dưới biểu diễn sự thay đổi của nhiệt độ theo thời gian trong quá trình chuyển thể của benzene. Cho biết ở $12^{{^\circ}}C$, benzene ở thể lỏng.
+Quá trình chuyển thể của benzene tương ứng với đồ thị thực nghiệm trên là quá trình nào?
+A. Quá trình ngưng tụ.
+B. Quá trình ngưng kết.
+*C. Quá trình đông đặc.
+D. Quá trình nóng chảy.
+Lời giải: Ban đầu ở $12^{{^\circ}}C$ benzene ở thể lỏng. Theo thời gian, nhiệt độ giảm xuống $6^{{^\circ}}C$, giữ không đổi trong giai đoạn chuyển thể rồi tiếp tục giảm xuống dưới $0^{{^\circ}}C$. Đây là quá trình đông đặc (chuyển từ thể lỏng sang thể rắn). **Chọn C**
+
+Câu 9. **Sử dụng các thông tin sau cho câu 8 và câu 9:** Đồ thị thực nghiệm ở hình bên dưới biểu diễn sự thay đổi của nhiệt độ theo thời gian trong quá trình chuyển thể của benzene. Cho biết ở $12^{{^\circ}}C$, benzene ở thể lỏng.
+Dựa vào đồ thị thực nghiệm biểu diễn sự thay đổi của nhiệt độ theo thời gian trong quá trình chuyển thể của benzene ở hình trên, cho biết nhận định nào sau đây là đúng?
+A. Benzene là chất rắn vô định hình.
+*B. Nhiệt độ nóng chảy của benzene là $6^{{^\circ}}C$.
+C. Sau thời điểm 2 phút 15 giây, benzen chỉ tồn tại ở thể rắn.
+D. Khoảng thời gian diễn ra sự chuyển thể là 4 phút 7 giây.
+Lời giải: Đoạn nằm ngang ở $6^{{^\circ}}C$ chứng tỏ benzene đông đặc ở nhiệt độ xác định nên là chất kết tinh (A sai).
+Nhiệt độ nóng chảy bằng nhiệt độ đông đặc ở cùng áp suất và bằng $6^{{^\circ}}C$ (B đúng).
+Từ $2\ phút\ 15\ giây$ đến $4\ phút\ 7\ giây$ benzene tồn tại ở cả thể lỏng và thể rắn (C sai).
+Thời gian chuyển thể là $\Delta t = (4\ phút\ 7\ giây) - (2\ phút\ 15\ giây) = 1\ phút\ 52\ giây$ (D sai).
+**Chọn B**
+
+Câu 10. Một vật đang được làm nóng sao cho thể tích của vật không thay đổi. Nội năng của vật
+*A. tăng lên.
+B. tăng rồi giảm.
+C. không thay đổi.
+D. giảm đi.
+Lời giải: Vật được làm nóng nên nhận nhiệt lượng ($Q > 0$). Thể tích không thay đổi nên vật không thực hiện công ($A = 0$). Theo định luật I nhiệt động lực học: $\Delta U = Q + A = Q > 0$, suy ra nội năng của vật tăng lên. **Chọn A**
+
+Câu 11. Đầu năm 2024, các quốc gia Bắc Âu đã chứng kiến thời tiết cực lạnh, với nhiệt độ thấp nhất trong 25 năm ở mức $- {44,3}^{{^\circ}}C$, người dân đã đun sôi nước, nhanh chóng mang ra ngoài và hất tung nó theo hình vòng cung trên không trung, ngay lập tức biến thành một đám mây băng giá. Đây là hiện tượng
+*A. ngưng kết.
+B. đông đặc.
+C. ngưng tụ.
+D. nóng chảy.
+Lời giải: Ở nhiệt độ không khí rất thấp ($- {44,3}^{{^\circ}}C$), một phần nước sôi nhanh chóng hóa hơi rồi hơi nước chuyển trực tiếp thành các tinh thể băng nhỏ tạo thành đám mây băng giá; đây là hiện tượng ngưng kết. **Chọn A**
+
+Câu 12. **Sử dụng các thông tin sau cho câu 8 và câu 9:** Đồ thị thực nghiệm ở hình bên dưới biểu diễn sự thay đổi của nhiệt độ theo thời gian trong quá trình chuyển thể của benzene. Cho biết ở $12^{{^\circ}}C$, benzene ở thể lỏng.
+Quá trình biến đổi trạng thái của một khối nước đá từ trạng thái rắn sang trạng thái lỏng được biểu diễn dưới dạng đồ thị phụ thuộc của nhiệt độ theo thời gian như hình vẽ. Đoạn đồ thị ứng với quá trình nóng chảy của khối nước đá là
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h3.png
+A. đoạn AB.
+*B. đoạn BC.
+C. đoạn CD.
+D. đoạn AB và CD.
+Lời giải: Đoạn $AB$ nước đá tăng nhiệt độ từ $- 20^{{^\circ}}C$ đến $0^{{^\circ}}C$; đoạn $BC$ nhiệt độ giữ không đổi ở $0^{{^\circ}}C$ ứng với quá trình nóng chảy của nước đá; đoạn $CD$ nước lỏng tiếp tục tăng nhiệt độ lên $25^{{^\circ}}C$.
+**Chọn B**
+
+Câu 13. Trong suốt thời gian sôi, nhiệt độ sôi của chất lỏng
+A. giảm dần.
+B. khi tăng, khi giảm.
+C. tăng dần.
+*D. không thay đổi.
+Lời giải: Ở áp suất không đổi, trong suốt thời gian sôi của chất lỏng tinh khiết, nhiệt độ sôi không thay đổi dù chất lỏng vẫn tiếp tục nhận nhiệt lượng. **Chọn D**
+
+Câu 14. Khi cho hai vật P và Q tiếp xúc nhau, nhiệt chỉ tự truyền từ vật P sang vật Q khi
+A. thể tích của vật P lớn hơn vật Q.
+B. khối lượng của vật P lớn hơn vật Q.
+*C. nhiệt độ của vật P lớn hơn vật Q.
+D. khối lượng riêng của vật P lớn hơn vật Q.
+Lời giải: Nhiệt năng chỉ tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Do đó nhiệt độ của vật P phải lớn hơn nhiệt độ của vật Q ($T_{P} > T_{Q}$). **Chọn C**
+
+Câu 15. Hình bên là đồ thị phác họa sự thay đổi nhiệt độ theo thời gian trong quá trình chuyển thể từ rắn sang lỏng của chất rắn kết tinh và chất rắn vô định hình tương ứng lần lượt là
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h4.png
+A. Đường (1) và đường (3).
+B. Đường (1) và đường (2).
+C. Đường (2) và đường (3).
+*D. Đường (3) và đường (2).
+Lời giải: Chất rắn kết tinh nóng chảy ở một nhiệt độ xác định $t_{c}$ (có đoạn nằm ngang trên đồ thị), tương ứng với đường (3). Chất rắn vô định hình không có nhiệt độ nóng chảy xác định mà mềm dần khi nhiệt độ tăng liên tục, tương ứng với đường (2). **Chọn D**
+
+Câu 16. Trong hệ đơn vị SI, đơn vị của nhiệt độ là
+*A. Kelvin (K).
+B. Celsius (${^\circ}C$).
+C. Fahrenheit (${^\circ}F$).
+D. Cả 3 đơn vị trên.
+Lời giải: Trong hệ đơn vị đo lường quốc tế SI, đơn vị cơ bản của nhiệt độ nhiệt động lực học là Kelvin ($K$). **Chọn A**
+
+Câu 17. Phát biểu nào sau đây là đúng khi nói về cách thay đổi nội năng của một vật?
+A. Chỉ có thể làm thay đổi nội năng của một vật bằng cách thực hiện công.
+B. Chỉ có thể làm thay đổi nội năng của một vật bằng cách truyền năng lượng nhiệt.
+*C. Có thể làm thay đổi nội năng của một vật: truyền năng lượng nhiệt và thực hiện công.
+D. Có thể làm thay đổi nội năng của một vật bằng cách đưa vật đó lên cao.
+Lời giải: Có hai cách làm thay đổi nội năng của một vật là thực hiện công và truyền năng lượng nhiệt (truyền nhiệt). **Chọn C**
+
+Câu 18. Một trong những thông số cần thiết để một chất được ứng dụng làm mát của động cơ nhiệt là
+A. có khối lượng riêng lớn.
+*B. có nhiệt dung riêng lớn.
+C. có nhiệt nóng chảy riêng lớn.
+D. có nhiệt độ nóng chảy lớn.
+Lời giải: Chất có nhiệt dung riêng $c$ lớn sẽ hấp thụ được nhiệt lượng $Q = mc\Delta t$ lớn mà độ tăng nhiệt độ $\Delta t$ không quá cao, rất thích hợp dùng làm chất làm mát động cơ. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Ba bình nhiệt lượng kế lí tưởng chứa ba lượng nước có khối lượng và nhiệt độ ban đầu lần lượt là:
+-- Bình 1: $m_{1} = 1\ kg$ ở $t_{1} = 80^{{^\circ}}C$;
+-- Bình 2: $m_{2} = 2\ kg$ ở $t_{2} = 50^{{^\circ}}C$;
+-- Bình 3: $m_{3} = 2\ kg$ ở $t_{3} = 20^{{^\circ}}C$.
+Một học sinh tiến hành thí nghiệm như sau: Rót một phần nước từ bình 1 sang bình 2, đợi cho bình 2 cân bằng nhiệt. Sau đó, tiếp tục rót một phần nước từ bình 2 sang bình 3 và đợi cho đến khi cân bằng nhiệt. Cuối cùng, học sinh này trút toàn bộ lượng nước còn lại ở bình 1 và bình 2 vào bình 3. Bỏ qua sự bay hơi của nước trong suốt quá trình thí nghiệm, nhiệt dung của các nhiệt lượng kế không đáng kể và bỏ qua sự truyền nhiệt ra môi trường bên ngoài.
+a) Trong lần rót nước đầu tiên, phần nước được rót từ bình 1 sang bình 2 sẽ tỏa nhiệt. (Đ)
+b) Nhiệt độ cân bằng của nước trong bình 2 sau khi rót lần thứ nhất lớn hơn $50^{o}$C (Đ)
+c) Tổng nội năng của hệ (gồm toàn bộ lượng nước trong ba bình) giảm dần sau mỗi lần rót do sự truyền nhiệt. (S)
+d) Nhiệt độ cân bằng cuối cùng của lượng nước trong bình 3 sau khi trút toàn bộ lượng nước còn lại ở bình 1 và bình 2 vào bình 3 là $44^{o}$C (Đ)
+Lời giải: a) Đúng: Phần nước rót từ bình 1 có nhiệt độ $t_{1} = 80^{{^\circ}}C$ cao hơn nhiệt độ nước ở bình 2 ($t_{2} = 50^{{^\circ}}C$) nên phần nước này sẽ tỏa nhiệt.
+b) Đúng: Nhiệt độ cân bằng của bình 2 sau lần rót thứ nhất lớn hơn nhiệt độ ban đầu
+c) Sai: Hệ gồm toàn bộ nước trong ba bình là hệ cô lập nhiệt (bỏ qua bay hơi, nhiệt dung nhiệt lượng kế không đáng kể, không trao đổi nhiệt với môi trường và không thực hiện công). Sự truyền nhiệt chỉ diễn ra bên trong hệ nên tổng nội năng của hệ được bảo toàn (không đổi).
+d) Đúng: Cuối cùng toàn bộ nước ở cả ba bình được trộn chung trong bình 3. Áp dụng phương trình cân bằng nhiệt cho toàn hệ: $\left( m_{1} + m_{2} + m_{3} \right)ct = m_{1}ct_{1} + m_{2}ct_{2} + m_{3}ct_{3}$
+$\Rightarrow t = \frac{m_{1}t_{1} + m_{2}t_{2} + m_{3}t_{3}}{m_{1} + m_{2} + m_{3}} = \frac{1.80 + 2.50 + 2.20}{1 + 2 + 2} = 44^{{^\circ}}C$.
+
+Câu 2. Người ta dùng một lò hồ quang điện để nấu chảy một khối kim loại nặng $20\ kg$. Biết lò hồ quang truyền nhiệt cho khối kim loại với công suất không đổi là $5000\ W$. Sự thay đổi nhiệt độ của khối kim loại được ghi lại theo thời gian như hình bên.
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h5.png
+a) Giai đoạn AB trên đồ thị tương ứng với quá trình nóng chảy của kim loại. (S)
+b) Trong giai đoạn BC, khối kim loại không nhận thêm nhiệt lượng từ lò nung. (S)
+c) Nhiệt dung riêng của khối kim loại là 500 J/kg.K. (Đ)
+d) Nhiệt nóng chảy riêng của khối kim loại là 3.10\^5 J/kg. (Đ)
+Lời giải: a) Sai: Giai đoạn $AB$ là quá trình đun nóng khối kim loại ở thể rắn từ $30^{{^\circ}}C$ lên đến nhiệt độ nóng chảy $1530^{{^\circ}}C$. Quá trình nóng chảy diễn ra ở giai đoạn $BC$.
+b) Sai: Trong giai đoạn $BC$, lò hồ quang vẫn truyền nhiệt với công suất $P = 5000\ W$ cho khối kim loại, nhưng nhiệt lượng này dùng để chuyển thể rắn sang thể lỏng nên nhiệt độ không đổi ở $1530^{{^\circ}}C$.
+c) Đúng: Giai đoạn $AB$ kéo dài $\Delta\tau_{1} = 50\ phút = 3000\ s$.
+Từ $Q_{1} = P\Delta\tau_{1} = mc\Delta t$, suy ra $c = \frac{P\Delta\tau_{1}}{m\Delta t} = \frac{5000.3000}{20.(1530 - 30)} = 500\ J/(kg.K)$.
+d) Đúng: Giai đoạn $BC$ kéo dài $\Delta\tau_{2} = 70 - 50 = 20\ phút = 1200\ s$.
+Từ $Q_{2} = P\Delta\tau_{2} = m\lambda$, suy ra $\lambda = \frac{P\Delta\tau_{2}}{m} = \frac{5000.1200}{20} = 3.10^{5}\ J/kg$.
+
+Câu 3. Xét một lượng chất rắn kết tinh đang nóng chảy dưới một áp suất nhất định.
+a) Trong quá trình nóng chảy, nhiệt độ của khối chất liên tục tăng. (S)
+b) Nội năng của khối chất không thay đổi. (S)
+c) Động năng trung bình của các phân tử chất không thay đổi. (Đ)
+d) Thế năng tương tác trung bình giữa các phân tử tăng lên. (Đ)
+Lời giải: a) Sai: Dưới một áp suất nhất định, chất rắn kết tinh nóng chảy ở một nhiệt độ xác định không đổi.
+b) Sai: Trong quá trình nóng chảy, chất rắn vẫn nhận nhiệt lượng ($Q > 0$) để chuyển thể nên nội năng tăng lên ($\Delta U > 0$).
+c) Đúng: Vì nhiệt độ không đổi trong suốt quá trình nóng chảy nên động năng trung bình của các phân tử không thay đổi.
+d) Đúng: Khi chuyển từ rắn sang lỏng, liên kết giữa các phân tử yếu đi, khoảng cách trung bình và thế năng tương tác trung bình giữa các phân tử tăng lên (làm nội năng tăng).
+
+Câu 4. Một nhóm học sinh thảo luận phương án thí nghiệm làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường khi đo nhiệt nóng chảy riêng của nước đá. Họ dùng các dụng cụ: phễu chứa nước đá (1), dây điện trở (2), cốc (3), cân điện tử (4) như hình bên.
+Nhóm học sinh cho rằng: Trong thời gian cấp điện cho dây điện trở, nếu xác định được càng chính xác khối lượng nước đá tan chảy vào cốc do nhiệt lượng nhận từ môi trường thì sẽ giảm được càng nhiều ảnh hưởng của sự trao đổi nhiệt giữa nước đá với môi trường đến kết quả. Phương án thí nghiệm của họ gồm hai giai đoạn và được tóm tắt như sau:
+**Giai đoạn 1.** Chưa cấp điện cho dây điện trở: Xác định khối lượng $m_{1}$ của nước đá tan và chảy từ phễu vào cốc trong khoảng thời gian $t_{1}$.
+**Giai đoạn 2.** Cấp điện cho dây điện trở: Xác định khối lượng $m_{2}$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $t_{2}$.
+Ở cả hai giai đoạn, coi rằng khối lượng nước đá tan và đã chảy vào cốc do nhiệt lượng nhận từ môi trường trong những khoảng thời gian bằng nhau là như nhau và bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ của nước,...)
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h6.png
+a) Ở giai đoạn 1, nước đá tan do nhận nhiệt lượng từ môi trường. (Đ)
+b) Ở giai đoạn 2, nước đá tan do nhận nhiệt lượng từ dây điện trở và từ môi trường. (Đ)
+c) Nếu $t_{1} = t_{2}$ thì có thể coi khối lượng nước đá tan do nhận nhiệt lượng từ dây điện trở là $m = m_{2} - m_{1}$. (Đ)
+d) Phương án thí nghiệm này có thể làm giảm được ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả thí nghiệm. (Đ)
+Lời giải: a) Đúng: Ở giai đoạn 1 chưa cấp điện cho dây điện trở nên nước đá tan hoàn toàn do nhận nhiệt lượng từ môi trường.
+b) Đúng: Ở giai đoạn 2, dây điện trở tỏa nhiệt đồng thời môi trường vẫn truyền nhiệt cho nước đá.
+c) Đúng: Khi $t_{1} = t_{2}$, lượng nước đá tan do môi trường ở hai giai đoạn là như nhau (bằng $m_{1}$), nên khối lượng nước đá tan do dây điện trở là $m = m_{2} - m_{1}$.
+d) Đúng: Việc lấy hiệu khối lượng $m_{2} - m_{1}$ giúp loại trừ gần đúng phần nước đá tan do nhiệt từ môi trường, làm giảm sai số hệ thống của thí nghiệm.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Trong nghệ thuật pha chế cà phê Latte, kĩ thuật đánh sữa đóng vai trò quyết định đến hương vị. Một barista (người pha chế) thực hiện làm nóng sữa bằng cách dùng vòi của máy pha cà phê để sục trực tiếp hơi nước ở $100^{{^\circ}}C$ vào một ca đánh sữa. Biết ca đánh sữa làm bằng inox có nhiệt dung $C_{k} = 214\ J/K$, bên trong đang chứa $250\ g$ sữa tươi. Ban đầu, cả ca inox và sữa đều ở nhiệt độ $10^{{^\circ}}C$. Người pha chế dừng sục hơi khi hệ đạt nhiệt độ $60^{{^\circ}}C$. Biết nhiệt dung riêng của sữa và nước lần lượt là $4000\ J/(kg.K)$ và $4200\ J/(kg.K)$; nhiệt hóa hơi riêng của nước ở $100^{{^\circ}}C$ là $L = 2,26.10^{6}\ J/kg$. Bỏ qua sự thất thoát nhiệt ra môi trường không khí xung quanh.
+Nhiệt lượng cần cung cấp cho hệ (sữa và ca inox) trong quá trình này bằng bao nhiêu kJ? (Làm tròn kết quả đến chữ số hàng phần mười)
+Đáp án: 60,7
+Lời giải: Đổi $m_{s} = 250\ g = 0,25\ kg$; độ tăng nhiệt độ của hệ là $\Delta t = 60 - 10 = 50^{{^\circ}}C = 50\ K$.
+Nhiệt lượng cần cung cấp cho hệ (sữa và ca inox) là
+$Q = (m_{s}c_{s} + C_{k})\Delta t = (0,25.4000 + 214).50 = 60700\ J = 60,7\ kJ$.
+Đáp án: 60,7
+
+Câu 2. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Trong nghệ thuật pha chế cà phê Latte, kĩ thuật đánh sữa đóng vai trò quyết định đến hương vị. Một barista (người pha chế) thực hiện làm nóng sữa bằng cách dùng vòi của máy pha cà phê để sục trực tiếp hơi nước ở $100^{{^\circ}}C$ vào một ca đánh sữa. Biết ca đánh sữa làm bằng inox có nhiệt dung $C_{k} = 214\ J/K$, bên trong đang chứa $250\ g$ sữa tươi. Ban đầu, cả ca inox và sữa đều ở nhiệt độ $10^{{^\circ}}C$. Người pha chế dừng sục hơi khi hệ đạt nhiệt độ $60^{{^\circ}}C$. Biết nhiệt dung riêng của sữa và nước lần lượt là $4000\ J/(kg.K)$ và $4200\ J/(kg.K)$; nhiệt hóa hơi riêng của nước ở $100^{{^\circ}}C$ là $L = 2,26.10^{6}\ J/kg$. Bỏ qua sự thất thoát nhiệt ra môi trường không khí xung quanh.
+Khối lượng hơi nước đã ngưng tụ vào trong ca sữa trong quá trình trên là bao nhiêu gam? (làm tròn kết quả đến chữ số hàng đơn vị)
+Đáp án: 25
+Lời giải: Hơi nước ở $100^{{^\circ}}C$ ngưng tụ thành nước ở $100^{{^\circ}}C$ rồi nguội xuống $60^{{^\circ}}C$.
+Áp dụng phương trình cân bằng nhiệt: $Q = m_{h}\left\lbrack L + c_{n}(100 - 60) \right\rbrack$
+$\Rightarrow m_{h} = \frac{Q}{L + c_{n}(100 - 60)} = \frac{60700}{2,26.10^{6} + 4200.(100 - 60)} = 0,025\ kg = 25\ g$.
+Đáp án: 25
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h8.png
+
+Câu 3. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một nhóm học sinh tiến hành thí nghiệm đổ một lượng chất lỏng có khối lượng $m = 40\ g$ vào một cốc kim loại không có nắp và bắt đầu đun nóng bằng đèn cồn. Các bạn liên tục đo nhiệt độ cốc kim loại và thu được đồ thị phụ thuộc của nhiệt độ $t(^{{^\circ}}C)$ vào thời gian $\tau(s)$ như hình bên. Biết mỗi giây đèn đốt hết $11\ mg$ cồn và nhiệt lượng tỏa ra khi đốt cháy $1\ g$ cồn là $27\ kJ$. Bỏ qua nhiệt lượng hao phí ra môi trường.
+Nhiệt lượng mà đèn cồn đã cung cấp từ khi bắt đầu đun cho đến khi hóa hơi hoàn toàn lượng chất lỏng đó là bao nhiêu kJ? (Làm tròn kết quả đến chữ số hàng phần mười)
+Đáp án: 53,5
+Lời giải: Công suất tỏa nhiệt của đèn cồn là $P = 0,011.27 = 0,297\ kJ/s$.
+Quan sát đồ thị, chất lỏng bắt đầu sôi ở $\tau_{1} = 60\ s$ và hóa hơi hoàn toàn tại thời điểm kết thúc đoạn nằm ngang $\tau_{2} = 180\ s$. Tổng nhiệt lượng đèn cồn cung cấp từ $\tau = 0$ đến $\tau_{2} = 180\ s$ là $Q = P\tau_{2} = 0,297.180 = 53,46\ kJ \approx 53,5\ kJ$.
+Đáp án: 53,5
+
+Câu 4. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một nhóm học sinh tiến hành thí nghiệm đổ một lượng chất lỏng có khối lượng $m = 40\ g$ vào một cốc kim loại không có nắp và bắt đầu đun nóng bằng đèn cồn. Các bạn liên tục đo nhiệt độ cốc kim loại và thu được đồ thị phụ thuộc của nhiệt độ $t(^{{^\circ}}C)$ vào thời gian $\tau(s)$ như hình bên. Biết mỗi giây đèn đốt hết $11\ mg$ cồn và nhiệt lượng tỏa ra khi đốt cháy $1\ g$ cồn là $27\ kJ$. Bỏ qua nhiệt lượng hao phí ra môi trường.
+Nhiệt hóa hơi riêng của chất lỏng này bằng bao nhiêu kJ/kg?
+Đáp án: 891
+Lời giải: Quá trình hóa hơi ở nhiệt độ không đổi $80^{{^\circ}}C$ diễn ra từ $\tau_{1} = 60\ s$ đến $\tau_{2} = 180\ s$, kéo dài $\Delta\tau = 180 - 60 = 120\ s$.
+Nhiệt lượng dùng để hóa hơi hoàn toàn lượng chất lỏng ($m = 40\ g = 0,04\ kg$) là
+$Q_{h} = P\Delta\tau = 0,297.120 = 35,64\ kJ$.
+Nhiệt hóa hơi riêng của chất lỏng là $L = \frac{Q_{h}}{m} = \frac{35,64}{0,04} = 891\ kJ/kg$.
+Đáp án: 891
+
+Câu 5. **Sử dụng thông tin sau cho câu 5 và câu 6:** Cung cấp một nhiệt lượng $3,5\ J$ cho chất khí đựng trong một cylinder đặt nằm ngang trong chân không. Khí nở ra đẩy piston đi một đoạn $8\ cm$. Biết lực ma sát giữa piston và cylinder có độ lớn $20\ N$, coi piston chuyển động thẳng đều.
+Độ lớn công của khối khí thực hiện bằng bao nhiêu J? (kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 1,6
+Lời giải: Do piston chuyển động thẳng đều (bỏ qua áp suất khí quyển bên ngoài tác dụng lên piston), lực đẩy của khí cân bằng với lực ma sát $F = F_{ms} = 20\ N$. Độ dời $s = 8\ cm = 0,08\ m$. Độ lớn công khối khí thực hiện là $A^{'} = F.s = 20.0,08 = 1,6\ J$.
+Đáp án: 1,6
+
+Câu 6. **Sử dụng thông tin sau cho câu 5 và câu 6:** Cung cấp một nhiệt lượng $3,5\ J$ cho chất khí đựng trong một cylinder đặt nằm ngang trong chân không. Khí nở ra đẩy piston đi một đoạn $8\ cm$. Biết lực ma sát giữa piston và cylinder có độ lớn $20\ N$, coi piston chuyển động thẳng đều.
+Độ biến thiên nội năng của khối khí bằng bao nhiêu J? (kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 1,9
+Lời giải: Khối khí nhận nhiệt lượng $Q = 3,5\ J$ và thực hiện công nên $A = - A^{'} = - 1,6\ J$.
+Theo nguyên lí I nhiệt động lực học: $\Delta U = Q + A = 3,5 - 1,6 = 1,9\ J$.
+Đáp án: 1,9

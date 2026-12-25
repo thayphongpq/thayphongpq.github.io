@@ -1,0 +1,241 @@
+Đề thi thử thầy Thái Văn Thành – Đề chuẩn cấu trúc 2027 – Đề 04
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đại lượng vật lí nào sau đây đặc trưng trực tiếp nhất cho mức độ bền vững của một hạt nhân nguyên tử?
+A. Độ hụt khối $\Delta m$ của hạt nhân.
+B. Năng lượng liên kết $E_{lk}$ của hạt nhân.
+*C. Năng lượng liên kết riêng $E_{lkr}$.
+D. Số khối $A$ của hạt nhân.
+Lời giải: Hạt nhân có năng lượng liên kết riêng $E_{lkr} = \frac{E_{lk}}{A}$ càng lớn thì càng bền vững. Một hạt nhân nặng có thể có độ hụt khối và năng lượng liên kết tổng rất lớn nhưng năng lượng liên kết riêng nhỏ hơn hạt nhân trung bình nên kém bền vững hơn. **Chọn C**
+
+Câu 2. Xét một khối khí lí tưởng nguyên chất có khối lượng riêng $\rho$ và áp suất $p$. Gọi $v_{rms} = \sqrt{\overline{v^{2}}}$ là tốc độ căn quân phương của các phân tử khí. Biểu thức nào sau đây xác định đúng tốc độ căn quân phương $v_{rms}$?
+*A. $v_{rms} = \sqrt{\frac{3p}{\rho}}$.
+B. $v_{rms} = \sqrt{\frac{2p}{3\rho}}$.
+C. $v_{rms} = \sqrt{\frac{3\rho}{p}}$.
+D. $v_{rms} = \frac{3p}{\rho}$.
+Lời giải: Áp suất khí lí tưởng theo thuyết động học phân tử là $p = \frac{1}{3}\mu m_{0}\overline{v^{2}} = \frac{1}{3}\rho v_{rms}^{2}$ (với khối lượng riêng $\rho = \mu m_{0}$). Suy ra $v_{rms} = \sqrt{\frac{3p}{\rho}}$. **Chọn A**
+
+Câu 3. Khi một sóng điện từ truyền từ chân không vào trong nước, nhận định nào sau đây là đúng?
+A. Tần số của sóng giảm, bước sóng không đổi.
+*B. Tần số của sóng không đổi, bước sóng giảm.
+C. Tốc độ truyền sóng tăng lên.
+D. Tần số và bước sóng đều giảm.
+Lời giải: Khi sóng điện từ truyền từ chân không vào nước, tần số $f$ của sóng luôn không đổi; tốc độ truyền sóng giảm ($v = c/n$) nên bước sóng giảm ($\lambda = v/f$). **Chọn B**
+
+Câu 4. Xét một khối khí lí tưởng đơn nguyên tử có thể tích $V$, gồm $N$ phân tử, mỗi phân tử có khối lượng $m_{0}$ và tốc độ căn quân phương là $v_{\text{rms}}$. Biểu thức nào sau đây xác định đúng mối liên hệ giữa nội năng $U$, áp suất $p$ và thể tích $V$ của khối khí đó?
+A. $U = \frac{2}{3}pV = \frac{1}{3}Nm_{0}v_{\text{rms}}^{2}$.
+*B. $U = \frac{3}{2}pV = \frac{1}{2}Nm_{0}v_{\text{rms}}^{2}$.
+C. $U = \frac{3}{2}pV = \frac{3}{2}Nm_{0}v_{\text{rms}}^{2}$.
+D. $U = pV = \frac{1}{2}Nm_{0}v_{\text{rms}}^{2}$.
+Lời giải: Theo mô hình động học phân tử chất khí, $p = \frac{1}{3}\frac{N}{V}m_{0}v_{\text{rms}}^{2} \Rightarrow pV = \frac{1}{3}Nm_{0}v_{\text{rms}}^{2}$.
+Đối với khí lí tưởng đơn nguyên tử, nội năng bằng tổng động năng tịnh tiến của các phân tử: $U = N.\frac{1}{2}m_{0}v_{\text{rms}}^{2} = \frac{3}{2}pV$. **Chọn B**
+
+Câu 5. Một đoạn dây dẫn thẳng mang dòng điện không đổi $I$ được đặt trong một từ trường đều có cảm ứng từ $\overrightarrow{B}$ (không song song với dây dẫn). Nếu đồng thời đảo ngược chiều dòng điện trong dây dẫn và đảo ngược chiều của vectơ cảm ứng từ $\overrightarrow{B}$ thì lực từ tác dụng lên đoạn dây dẫn sẽ
+A. đổi chiều ngược lại và giữ nguyên độ lớn.
+B. quay một góc vuông trong mặt phẳng chứa dây dẫn.
+*C. giữ nguyên cả phương, chiều và độ lớn.
+D. có độ lớn tăng gấp đôi so với ban đầu.
+Lời giải: Lực từ tác dụng lên đoạn dây dẫn mang dòng điện xác định theo quy tắc bàn tay trái (hoặc tích có hướng $\overrightarrow{F} = I\overrightarrow{L}.\overrightarrow{B}$). Khi đồng thời đổi chiều dòng điện ($I \rightarrow - I$) và đổi chiều cảm ứng từ ($\overrightarrow{B} \rightarrow - \overrightarrow{B}$), hai dấu trừ triệt tiêu nhau nên vectơ lực từ $\overrightarrow{F}$ giữ nguyên cả phương, chiều và độ lớn. **Chọn C**
+
+Câu 6. Một khung dây dẫn phẳng hình chữ nhật mang dòng điện không đổi $I$ được đặt trong từ trường đều $\overrightarrow{B}$ sao cho mặt phẳng khung dây song song với các đường sức từ. Khi đó, hợp lực từ và mômen ngẫu lực từ tác dụng lên khung dây có đặc điểm là
+A. hợp lực từ khác không làm khung dây tịnh tiến và mômen ngẫu lực từ bằng không.
+*B. hợp lực từ bằng không và mômen ngẫu lực từ đạt giá trị cực đại làm khung dây quay.
+C. cả hợp lực từ và mômen ngẫu lực từ đều bằng không nên khung dây nằm cân bằng bền.
+D. hợp lực từ khác không và mômen ngẫu lực từ đạt giá trị cực đại.
+Lời giải: Trong từ trường đều, các lực từ tác dụng lên các cặp cạnh đối diện của khung dây hình chữ nhật luôn cùng độ lớn, ngược chiều nên hợp lực từ bằng không. Khi mặt phẳng khung song song với $\overrightarrow{B}$ thì vectơ pháp tuyến $\overrightarrow{n}\bot\overrightarrow{B}$, góc giữa $\overrightarrow{n}$ và $\overrightarrow{B}$ bằng $90\text{°}$ nên mômen ngẫu lực từ $M = NIBS\text{sin}90\text{°} = NIBS$ đạt giá trị cực đại. **Chọn B**
+
+Câu 7. Xét hai mẫu chất phóng xạ nguyên chất (1) và (2) là hai đồng vị khác nhau, ban đầu có cùng số hạt nhân $N_{0}$, với chu kì bán rã lần lượt là $T_{1}$ và $T_{2}$ thỏa mãn $T_{1} < T_{2}$. Gọi $H_{1}$ và $H_{2}$ là độ phóng xạ ban đầu của hai mẫu chất. Nhận định nào sau đây là đúng?
+A. $H_{1} < H_{2}$
+B. $H_{1} = H_{2}$
+*C. $H_{1} > H_{2}$
+D. Tỉ số độ phóng xạ giữa mẫu (1) và mẫu (2) tăng dần theo thời gian
+Lời giải: Độ phóng xạ ban đầu là $H_{0} = \lambda N_{0} = \frac{\text{ln}2}{T}N_{0}$. Vì $T_{1} < T_{2}$ nên $\lambda_{1} > \lambda_{2} \Rightarrow H_{1} > H_{2}$. Mặt khác, tại thời điểm $t$, tỉ số $\frac{H_{1}(t)}{H_{2}(t)} = \frac{\lambda_{1}}{\lambda_{2}}e^{- (\lambda_{1} - \lambda_{2})t}$ giảm dần theo thời gian vì $\lambda_{1} - \lambda_{2} > 0$, nên D sai.
+**Chọn C**
+
+Câu 8. Một hạt proton bay vào vùng không gian có từ trường đều với vận tốc ban đầu $\overrightarrow{v}$ vuông góc với các đường sức từ $\overrightarrow{B}$ (bỏ qua tác dụng của trọng lực và lực cản). Trong suốt quá trình proton chuyển động trong từ trường đều này, đại lượng nào sau đây của hạt thay đổi?
+A. Tốc độ chuyển động của hạt proton.
+B. Động năng của hạt proton.
+*C. Vectơ động lượng của hạt proton.
+D. Chu kì quay của hạt proton trong từ trường.
+Lời giải: Lực Lorentz tác dụng lên hạt proton luôn vuông góc với vận tốc $\overrightarrow{v}$ nên không sinh công, do đó động năng và tốc độ của hạt không đổi, hạt chuyển động tròn đều với chu kì không đổi. Tuy nhiên hướng của vận tốc thay đổi liên tục nên vectơ động lượng $\overrightarrow{p} = m\overrightarrow{v}$ thay đổi. **Chọn C**
+
+Câu 9. Một nhiệt kế thủy ngân có thang chia đều nhưng bị sai lệch sao cho khi đặt vào nước đá đang tan ở áp suất tiêu chuẩn ($0^{{^\circ}}C$) nó chỉ $t_{1} < 0^{{^\circ}}C$ và khi đặt vào hơi nước đang sôi ở áp suất tiêu chuẩn ($100^{{^\circ}}C$) nó chỉ $t_{2} > 100^{{^\circ}}C$. Khi dùng nhiệt kế này để đo một quá trình tăng nhiệt độ từ $20^{{^\circ}}C$ lên $50^{{^\circ}}C$, độ biến thiên nhiệt độ đọc được trên nhiệt kế sai lệch so với độ biến thiên nhiệt độ thực tế là
+A. bằng nhau
+B. nhỏ hơn độ biến thiên nhiệt độ thực tế
+*C. lớn hơn độ biến thiên nhiệt độ thực tế
+D. không thể so sánh được
+Lời giải: Trên nhiệt kế đúng, khoảng nhiệt độ từ $0^{{^\circ}}C$ đến $100^{{^\circ}}C$ ứng với $100$ độ chia. Trên nhiệt kế sai lệch, khoảng nhiệt độ này ứng với $t_{2} - t_{1} > 100$ độ chia. Vì vậy mỗi độ C thực tế ứng với hơn $1$ độ chia trên nhiệt kế sai lệch, dẫn đến độ biến thiên nhiệt độ đọc được sẽ lớn hơn độ biến thiên thực tế. **Chọn C**
+
+Câu 10. Một ấm đun nước bằng điện có công suất tiêu thụ không đổi $P$ và hiệu suất truyền nhiệt cho nước là $H$ dùng để đun nóng một khối lượng nước $m$ (nhiệt dung riêng $c$) từ nhiệt độ ban đầu $t_{1}$ đến nhiệt độ sôi $t_{2}$, rồi tiếp tục đun cho đến khi một phần nước có khối lượng $\Delta m$ hóa hơi hoàn toàn ở nhiệt độ $t_{2}$ (nhiệt hóa hơi riêng của nước ở nhiệt độ sôi là $L$). Biểu thức nào sau đây xác định đúng tổng thời gian đun $\tau$?
+A. $\tau = \frac{H\lbrack mc(t_{2} - t_{1}) + \Delta mL\rbrack}{P}$.
+B. $\tau = \frac{mc(t_{2} - t_{1}) + mL}{HP}$.
+*C. $\tau = \frac{mc(t_{2} - t_{1}) + \Delta mL}{HP}$.
+D. $\tau = \frac{mc(t_{2} - t_{1}) + (m - \Delta m)L}{HP}$.
+Lời giải: Nhiệt lượng có ích mà nước nhận được để tăng nhiệt độ từ $t_{1}$ lên $t_{2}$ và làm hóa hơi phần khối lượng $\Delta m$ là $Q_{\text{ích}} = mc(t_{2} - t_{1}) + \Delta mL$.
+Mặt khác $Q_{\text{ích}} = H.Q_{\text{tp}} = HP\tau$, suy ra $\tau = \frac{mc(t_{2} - t_{1}) + \Delta mL}{HP}$. **Chọn C**
+
+Câu 11. Để phản ứng phân hạch dây chuyền trong lò phản ứng của nhà máy điện hạt nhân diễn ra ổn định ở công suất không đổi (chế độ tới hạn), hệ số nhân neutron $k$ phải thỏa mãn điều kiện nào và thanh điều khiển (chứa Bo hoặc Cadimi) đóng vai trò gì?
+A. $k > 1$; thanh điều khiển dùng để làm chậm các neutron nhanh thành neutron nhiệt.
+B. $k < 1$; thanh điều khiển dùng để cung cấp thêm neutron duy trì phản ứng.
+*C. $k = 1$; thanh điều khiển dùng để hấp thụ bớt các neutron dư thừa nhằm giữ cho hệ số nhân neutron ổn định bằng $1$.
+D. $k = 1$; thanh điều khiển dùng để ngăn không cho các tia $\gamma$ thoát ra khỏi vùng hoạt của lò.
+Lời giải: Để phản ứng phân hạch dây chuyền duy trì ổn định ở công suất không đổi, số neutron trung bình gây ra phân hạch ở mỗi thế hệ phải bằng $1$ ($k = 1$). Các thanh điều khiển chứa Bo hoặc Cadimi có khả năng hấp thụ mạnh neutron để điều chỉnh giữ $k = 1$. **Chọn C**
+
+Câu 12. Trong một xi lanh cách nhiệt đặt nằm ngang có pít-tông cách nhiệt chia xi lanh thành hai ngăn A và B chứa cùng một loại khí lí tưởng. Ban đầu pít-tông đứng yên cân bằng, nhiệt độ hai ngăn bằng nhau nhưng thể tích ngăn A lớn hơn ngăn B. Nhận định nào sau đây là đúng?
+A. Áp suất khí ở ngăn A lớn hơn ở ngăn B
+*B. Số mol khí ở ngăn A lớn hơn ở ngăn B, nhưng mật độ phân tử khí ở hai ngăn bằng nhau.
+C. Động năng trung bình của phân tử khí ở ngăn A lớn hơn ở ngăn B
+D. Số mol khí ở hai ngăn bằng nhau vì áp suất và nhiệt độ hai ngăn bằng nhau.
+Lời giải: Pít-tông cân bằng nên $p_{A} = p_{B}$; đề bài cho $T_{A} = T_{B}$. Từ $p = \mu kT$ suy ra mật độ phân tử $\mu_{A} = \mu_{B}$ và động năng trung bình như nhau. Từ $n = \frac{pV}{RT}$, vì $V_{A} > V_{B}$ nên số mol khí $n_{A} > n_{B}$. **Chọn B**
+
+Câu 13. Trong phân rã phóng xạ $\beta^{\text{-}}$ của một hạt nhân không bền, electron được phóng ra từ hạt nhân với tốc độ rất lớn. Nguồn gốc vật lí trực tiếp của hạt electron này là
+A. một electron ở lớp vỏ ngoài cùng của nguyên tử bị hạt nhân hút vào rồi bắn ngược trở ra.
+B. các electron có sẵn nằm xen kẽ giữa các proton trong hạt nhân bị lực đẩy tĩnh điện đẩy ra ngoài.
+C. sự chuyển hóa của một proton trong hạt nhân thành một neutron, một electron và một hạt neutrino.
+*D. sự chuyển hóa của một neutron trong hạt nhân thành một proton, một electron và một phản hạt neutrino.
+Lời giải: Trong hạt nhân không có sẵn electron. Bản chất của phóng xạ $\beta^{\text{-}}$ là tương tác yếu làm một neutron trong hạt nhân chuyển hóa thành một proton, một electron và một phản neutrino electron theo phương trình $_{0}^{1}\text{n} \rightarrow_{1}^{1}\text{p} +_{- 1}^{0}\text{e} + {\bar{\nu}}_{e}$. **Chọn D**
+
+Câu 14. Đồ thị ở hình bên biểu diễn hai đường đẳng tích của cùng một lượng khí lí tưởng xác định trong hệ tọa độ $(p,T)$ ứng với các giá trị thể tích $V_{1}$ và $V_{2}$. Xét tại cùng một giá trị nhiệt độ tuyệt đối $T_{0}$, nhận định nào sau đây là **đúng**?
+Hình: de/hinh/thaythanh-04-h2.png
+*A. $V_{1} < V_{2}$; mật độ phân tử khí ở trạng thái trên đường $V_{1}$ lớn hơn và khoảng cách trung bình giữa các phân tử nhỏ hơn so với trên đường $V_{2}$.
+B. $V_{1} > V_{2}$; mật độ phân tử khí ở trạng thái trên đường $V_{1}$ nhỏ hơn và khoảng cách trung bình giữa các phân tử lớn hơn so với trên đường $V_{2}$.
+C. $V_{1} < V_{2}$; động năng tịnh tiến trung bình của phân tử khí trên đường $V_{1}$ lớn hơn trên đường $V_{2}$.
+D. $V_{1} > V_{2}$; áp suất của khối khí trên đường $V_{1}$ lớn hơn vì các phân tử chuyển động nhanh hơn.
+Lời giải: Theo phương trình trạng thái $p = \frac{nR}{V}T$, trong hệ tọa độ $(p,T)$, đường đẳng tích có hệ số góc tỉ lệ nghịch với thể tích $V$. Đường $V_{1}$ dốc hơn đường $V_{2}$ nên $V_{1} < V_{2}$. Vì cùng một lượng khí ($N$ như nhau) nên mật độ phân tử $\mu = N/V$ trên đường $V_{1}$ lớn hơn và khoảng cách trung bình giữa các phân tử nhỏ hơn. **Chọn A**
+
+Câu 15. Hai vật dẫn nhiệt $X$ và $Y$ có khối lượng và nhiệt dung riêng khác nhau. Khi cho nhiệt kế tiếp xúc nhiệt với vật $X$ thì nhiệt kế chỉ $t_{1}$; tách ra rồi cho nhiệt kế tiếp xúc nhiệt với vật $Y$ thì nhiệt kế cũng chỉ $t_{1}$ (coi nhiệt dung của nhiệt kế là không đáng kể). Nếu đặt vật $X$ tiếp xúc nhiệt trực tiếp với vật $Y$ trong một bình cách nhiệt thì
+A. nhiệt lượng sẽ truyền từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn.
+B. nhiệt lượng sẽ truyền từ vật có nhiệt dung riêng lớn hơn sang vật có nhiệt dung riêng nhỏ hơn.
+*C. không có sự truyền nhiệt lượng ròng giữa hai vật vì chúng đang ở trạng thái cân bằng nhiệt.
+D. nhiệt lượng sẽ truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn cho đến khi nội năng hai vật bằng nhau.
+Lời giải: Theo nguyên lí thứ không của nhiệt động lực học, hai vật cùng cân bằng nhiệt với nhiệt kế ở nhiệt độ $t_{1}$ thì chúng có cùng nhiệt độ và cân bằng nhiệt với nhau. Quá trình truyền nhiệt tự phát chỉ xảy ra khi có sự chênh lệch nhiệt độ, không phụ thuộc vào sự chênh lệch nội năng, khối lượng hay nhiệt dung riêng. **Chọn C**
+Hình: de/hinh/thaythanh-04-h3.png
+
+Câu 16. Một vòng dây dẫn kín bằng đồng được treo thẳng đứng bằng một sợi dây mảnh không dẫn điện, mặt phẳng vòng dây vuông góc với trục của một thanh nam châm thẳng đặt gần đó. Đưa thanh nam châm chuyển động ra xa vòng dây theo phương dọc trục với vận tốc $\overrightarrow{v}$ như hình vẽ. Nhận định nào sau đây là đúng?
+A. Từ thông qua vòng dây giảm nên trong vòng dây xuất hiện dòng điện cảm ứng gây ra từ trường ngược chiều với từ trường của nam châm.
+*B. Trong vòng dây xuất hiện dòng điện cảm ứng gây ra từ trường cùng chiều với từ trường của nam châm để chống lại sự giảm của từ thông, nên vòng dây bị hút chuyển động đuổi theo thanh nam châm.
+C. Vòng dây chịu lực từ đẩy ra xa thanh nam châm để chống lại chuyển động của nam châm.
+D. Từ thông qua vòng dây không thay đổi vì nam châm chỉ dịch chuyển tịnh tiến dọc theo trục đối xứng.
+Lời giải: Khi đưa cực Bắc (N) của nam châm ra xa vòng dây, từ thông gửi qua vòng dây giảm dần. Theo định luật Lenz, dòng điện cảm ứng xuất hiện trong vòng dây phải sinh ra từ trường cảm ứng cùng chiều với từ trường của nam châm để chống lại sự giảm của từ thông (mặt vòng dây hướng về cực N đóng vai trò như cực S), tạo ra lực hút kéo vòng dây chuyển động đuổi theo thanh nam châm. **Chọn B**
+
+Câu 17. Khi leo lên đỉnh núi cao (nơi áp suất khí quyển thấp hơn đáng kể so với ở mực nước biển), người ta nhận thấy nấu chín thức ăn trong nồi nước mở nắp lâu hơn so với ở đồng bằng. Giải thích vật lí nào sau đây là đúng?
+A. Ở trên núi cao, nhiệt dung riêng của nước tăng mạnh nên cần thời gian đun rất lâu nước mới đạt đến nhiệt độ sôi.
+B. Ở trên núi cao, áp suất khí quyển giảm làm nhiệt độ sôi của nước tăng cao hơn nên nước khó sôi.
+C. Ở trên núi cao, gia tốc trọng trường nhỏ hơn nên sự đối lưu nhiệt trong lòng chất lỏng bị triệt tiêu hoàn toàn.
+*D. Ở trên núi cao, áp suất khí quyển giảm làm nhiệt độ sôi của nước giảm xuống thấp hơn so với ở đồng bằng.
+Lời giải: Chất lỏng sôi khi áp suất hơi bão hòa của nó bằng áp suất khí quyển bên ngoài. Trên núi cao, áp suất khí quyển giảm nên nước sôi ở nhiệt độ thấp hơn $100\text{°C}$, khiến quá trình làm chín thức ăn trong nồi mở nắp diễn ra chậm hơn. **Chọn D**
+Hình: de/hinh/thaythanh-04-h4.png
+
+Câu 18. Đồ thị ở hình bên biểu diễn sự phụ thuộc theo thời gian $t$ của từ thông $\Phi$ gửi qua một vòng dây dẫn kín có điện trở không đổi đặt cố định trong từ trường, gồm ba giai đoạn liên tiếp: (I) từ $0$ đến $t_{1}$, (II) từ $t_{1}$ đến $t_{2}$, và (III) từ $t_{2}$ đến $t_{3}$ (với $t_{3} - t_{2} < t_{1}$). Nhận định nào sau đây về dòng điện cảm ứng trong vòng dây là đúng?
+*A. Dòng điện cảm ứng trong giai đoạn (I) và giai đoạn (III) ngược chiều nhau, đồng thời cường độ dòng điện ở giai đoạn (III) lớn hơn ở giai đoạn (I).
+B. Dòng điện cảm ứng trong giai đoạn (I) và giai đoạn (III) cùng chiều nhau, còn trong giai đoạn (II) đạt giá trị lớn nhất không đổi.
+C. Cường độ dòng điện cảm ứng trong giai đoạn (I) lớn hơn trong giai đoạn (III) vì thời gian biến thiên của từ thông dài hơn.
+D. Trong cả ba giai đoạn đều xuất hiện dòng điện cảm ứng vì từ thông gửi qua vòng dây luôn dương.
+Lời giải: Suất điện động cảm ứng $e = - \frac{\Delta\Phi}{\Delta t}$ và $i = \frac{e}{R}$. Trong giai đoạn (I), $\Phi$ tăng đều từ $0$ đến $\Phi_{0}$; trong giai đoạn (III), $\Phi$ giảm đều từ $\Phi_{0}$ về $0$ nên dòng điện cảm ứng ở (I) và (III) ngược chiều nhau. Độ lớn $|i| = \frac{1}{R}|\frac{\Delta\Phi}{\Delta t}|$; vì cùng $|\Delta\Phi| = \Phi_{0}$ nhưng $t_{3} - t_{2} < t_{1}$ nên $|i_{\text{III}}| > |i_{\text{I}}|$. Trong giai đoạn (II), $\Phi$ không đổi nên $i_{\text{II}} = 0$. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh thực hiện thí nghiệm khảo sát các yếu tố ảnh hưởng đến nhiệt lượng cần thiết để làm nóng chất lỏng bằng bộ dụng cụ gồm: nhiệt lượng kế điện có dây nung công suất không đổi $P$, nguồn điện, cân điện tử, đồng hồ bấm giờ và cảm biến nhiệt độ.
+Nhóm học sinh đề xuất giả thuyết: "Với cùng một công suất đun, thời gian để làm tăng nhiệt độ của một chất lỏng thêm một lượng $\Delta T$ xác định chỉ phụ thuộc vào khối lượng chất lỏng mà không phụ thuộc vào bản chất của chất lỏng đó."
+Nhóm tiến hành hai thí nghiệm: (1) Đun các khối lượng nước khác nhau $m_{1} < m_{2}$ với cùng công suất $P$ để đạt cùng độ tăng nhiệt độ $\Delta T$; (2) Đun cùng một khối lượng $m$ nước và dầu thực vật với cùng công suất $P$ để đạt cùng độ tăng nhiệt độ $\Delta T$ (biết nhiệt dung riêng của nước lớn hơn nhiệt dung riêng của dầu thực vật).
+a) Trong thí nghiệm (2), việc giữ nguyên khối lượng $m$, công suất nguồn nhiệt $P$ và độ tăng nhiệt độ $\Delta T$ là thao tác kiểm soát biến số khi khảo sát sự phụ thuộc vào bản chất chất lỏng. (Đ)
+b) Ở thí nghiệm (2), thời gian đun nóng dầu thực vật để tăng cùng một độ tăng nhiệt độ $\Delta T$ sẽ lâu hơn thời gian đun nóng nước. (S)
+c) Kết quả thí nghiệm (2) cho thấy thời gian đun nóng nước và dầu thực vật khác nhau, chứng tỏ giả thuyết của nhóm học sinh là sai. (Đ)
+d) Nếu nhiệt lượng kế không cách nhiệt hoàn toàn với môi trường xung quanh, sai số tương đối do thất thoát nhiệt ra môi trường sẽ giảm đi khi ta giảm công suất đun để kéo dài thời gian đun. (S)
+Lời giải: a) Đúng: Khi khảo sát ảnh hưởng của bản chất chất lỏng (biến độc lập) đến thời gian đun (biến phụ thuộc), các đại lượng $m$, $P$, $\Delta T$ phải được giữ không đổi.
+b) Sai: Vì nhiệt dung riêng của dầu thực vật nhỏ hơn nhiệt dung riêng của nước nên thời gian đun nóng dầu thực vật ngắn hơn thời gian đun nóng nước.
+c) Đúng: Nhiệt lượng cần cung cấp để làm tăng nhiệt độ chất lỏng là $Q = mc\Delta T$. Với cùng $m$, $\Delta T$ và $P$, thời gian đun $t = \frac{mc\Delta T}{P}$ còn tỉ lệ thuận với nhiệt dung riêng $c$ đặc trưng cho bản chất từng chất lỏng.
+d) Sai: Khi giảm công suất đun, thời gian đun kéo dài hơn khiến lượng nhiệt hao phí tỏa ra môi trường càng lớn, làm sai số tương đối tăng lên.
+
+Câu 2. Một nhóm học sinh lắp đặt bộ thí nghiệm khảo sát hiện tượng cảm ứng điện từ gồm: cuộn dây sơ cấp $(1)$ mắc nối tiếp với nguồn điện một chiều không đổi, khóa $K$ và biến trở con chạy $R$; cuộn dây thứ cấp $(2)$ đặt đồng trục, lồng sát bên ngoài cuộn $(1)$ và nối kín với một điện kế nhạy $G$ có vạch số $0$ ở chính giữa như hình bên.
+(I) Giả thuyết ban đầu: Nhóm học sinh cho rằng: "Chỉ cần có từ trường mạnh do dòng điện chạy trong cuộn dây sơ cấp $(1)$ xuyên qua cuộn dây thứ cấp $(2)$ thì trong cuộn $(2)$ sẽ luôn duy trì một dòng điện cảm ứng ổn định làm kim điện kế $G$ lệch khỏi vạch số $0$".
+(II) Tiến hành thí nghiệm và quan sát:
+-- Thao tác 1: Đóng khóa $K$ (giữ cố định con chạy biến trở), thấy kim điện kế $G$ lệch mạnh sang một phía rồi nhanh chóng quay trở về đứng yên tại vạch số $0$ dù dòng điện không đổi vẫn đang chạy trong cuộn $(1)$.
+-- Thao tác 2: Giữ khóa $K$ đóng, đẩy con chạy biến trở $R$ di chuyển đều về phía làm giảm điện trở mạch sơ cấp, thấy kim điện kế $G$ lệch sang cùng phía với lúc mới đóng khóa $K$ trong suốt thời gian con chạy di chuyển; khi con chạy dừng lại, kim điện kế lại trở về vạch số $0$.
+-- Thao tác 3: Đưa thêm một lõi sắt non vào sâu bên trong lòng cuộn dây $(1)$ rồi lặp lại Thao tác 1 (đóng khóa $K$ từ trạng thái ngắt), thấy góc lệch cực đại của kim điện kế $G$ lớn hơn so với khi chưa có lõi sắt non.
+Hình: de/hinh/thaythanh-04-h5.png
+a) Kết quả ở Thao tác 1 đã bác bỏ giả thuyết ban đầu ở mục (I), vì dòng điện cảm ứng chỉ xuất hiện trong cuộn $(2)$ khi từ thông xuyên qua nó biến thiên chứ không phụ thuộc vào sự tồn tại của một từ trường không đổi. (Đ)
+b) Ở Thao tác 2, trong lúc dịch chuyển con chạy để giảm điện trở $R$, cường độ dòng điện trong cuộn $(1)$ tăng lên làm độ lớn từ thông qua cuộn $(2)$ tăng, tương tự chiều biến thiên từ thông khi mới đóng khóa $K$, nên kim điện kế $G$ lệch cùng phía. (Đ)
+c) Nếu đang giữ khóa $K$ đóng ổn định rồi bất ngờ ngắt khóa $K$, kim điện kế $G$ sẽ lệch sang cùng phía với Thao tác 1. (S)
+d) Ở Thao tác 3, việc đưa lõi sắt non vào lòng cuộn dây làm tăng độ biến thiên từ thông qua cuộn (2) khi đóng khóa K, dẫn đến điện lượng cảm ứng chuyển qua điện kế G lớn hơn. (Đ)
+Lời giải: a) Đúng: Khi khóa $K$ đã đóng ổn định, dòng điện trong cuộn $(1)$ không đổi tạo ra từ trường mạnh nhưng không đổi xuyên qua cuộn $(2)$ nên từ thông không biến thiên và kim điện kế chỉ số $0$; điều này bác bỏ giả thuyết ở mục (I).
+b) Đúng: Giảm điện trở $R$ làm cường độ dòng điện sơ cấp tăng, kéo theo từ thông gửi qua cuộn $(2)$ tăng lên (cùng chiều biến thiên với lúc đóng khóa $K$ từ $0$ lên giá trị ổn định), do đó dòng điện cảm ứng trong cuộn $(2)$ có cùng chiều và làm kim điện kế $G$ lệch cùng phía.
+c) Sai: Khi đang đóng ổn định rồi ngắt khóa $K$, dòng điện trong cuộn $(1)$ giảm đột ngột về $0$ làm từ thông qua cuộn $(2)$ giảm (ngược chiều biến thiên với lúc đóng khóa $K$), theo định luật Lenz dòng điện cảm ứng đổi chiều nên kim điện kế $G$ phải lệch sang phía ngược lại.
+d) Đúng: Lõi sắt non bị từ hóa mạnh giúp tăng đáng kể độ lớn cảm ứng từ $\overrightarrow{B}$ trong lòng cuộn dây, làm tăng độ biến thiên từ thông $\Delta\Phi$ qua cuộn $(2)$ khi đóng khóa $K$, kéo theo tổng điện lượng cảm ứng $q = \frac{\Delta\Phi_{2}}{R_{2}}$ phóng qua điện kế lớn hơn.
+
+Câu 3. Phương pháp định tuổi bằng đồng vị phóng xạ carbon $_{6}^{14}\text{C}$ được sử dụng rộng rãi trong khảo cổ học để xác định niên đại của các mẫu cổ vật có nguồn gốc sinh học (như gỗ, xương). Trong khí quyển, $_{6}^{14}\text{C}$ được tạo ra liên tục nhờ tia vũ trụ tác dụng lên hạt nhân $_{7}^{14}\text{N}$ và duy trì tỉ lệ gần như không đổi so với đồng vị bền $_{6}^{12}\text{C}$. Khi sinh vật còn sống, quá trình trao đổi chất giữ tỉ lệ $_{6}^{14}\text{C}/_{6}^{12}\text{C}$ trong cơ thể tương đương với khí quyển; khi sinh vật chết đi, sự trao đổi ngừng lại và $_{6}^{14}\text{C}$ giảm dần theo thời gian do phân rã $\beta^{\text{-}}$ biến đổi thành hạt nhân con bền $_{7}^{14}\text{N}$.
+a) Trong phản ứng phân rã $\beta^{\text{-}}$ của hạt nhân $_{6}^{14}\text{C}$, hạt nhân con $_{7}^{14}\text{N}$ có cùng số khối nhưng nhiều hơn hạt nhân mẹ một proton. (Đ)
+b) Nếu mẫu cổ vật gỗ bị chôn vùi lâu dài ở nơi có nhiệt độ và áp suất rất cao trong lòng đất thì chu kì bán rã của $_{6}^{14}\text{C}$ trong mẫu sẽ giảm đi, làm sai lệch kết quả định tuổi. (S)
+c) Sau những khoảng thời gian liên tiếp bằng nhau, tỉ số giữa số hạt nhân $_{6}^{14}\text{C}$ còn lại ở cuối mỗi khoảng thời gian và ở đầu khoảng thời gian đó luôn là một hằng số nhỏ hơn $1$. (Đ)
+d) Phương pháp định tuổi bằng $_{6}^{14}\text{C}$ có thể dùng để xác định chính xác tuổi của các mẫu đá núi lửa vô cơ có niên đại hàng tỉ năm. (S)
+Lời giải: a) Đúng: Phương trình phân rã là $_{6}^{14}\text{C} \rightarrow_{7}^{14}\text{N} +_{- 1}^{0}\text{e} + {\bar{\nu}}_{e}$; hạt nhân con $_{7}^{14}\text{N}$ có cùng số khối $A = 14$ và số proton $Z = 7$ nhiều hơn hạt nhân mẹ ($Z = 6$) đúng một proton.
+b) Sai: Chu kì bán rã $T$ là đại lượng đặc trưng nội tại của từng hạt nhân phóng xạ, hoàn toàn không phụ thuộc vào các yếu tố môi trường bên ngoài như nhiệt độ hay áp suất.
+c) Đúng: Theo định luật phóng xạ, với mọi khoảng thời gian $\Delta t > 0$, ta luôn có $\frac{N(t + \Delta t)}{N(t)} = 2^{- \frac{\Delta t}{T}} = \text{const} < 1$.
+d) Sai: Đá núi lửa vô cơ không có quá trình trao đổi carbon sinh học với khí quyển; đồng thời với niên đại hàng tỉ năm (lớn hơn rất nhiều so với chu kì bán rã của $_{6}^{14}\text{C}$ là khoảng vài nghìn năm), lượng $_{6}^{14}\text{C}$ còn lại gần như bằng không nên không thể đo đạc để định tuổi.
+Hình: de/hinh/thaythanh-04-h6.png
+
+Câu 4. Một nhóm học sinh thực hiện thí nghiệm khảo sát mối liên hệ giữa áp suất $p$ và nhiệt độ $t$ (°C) của một lượng khí xác định trong một bình thủy tinh kín có thể tích không đổi $V$ được nhúng hoàn toàn vào bình nước điều nhiệt (có nhiệt kế) và nối với áp kế qua ống dẫn rất ngắn có thể tích không đáng kể.
+Nhóm học sinh nêu giả thuyết: "Khi giữ thể tích bình khí không đổi, áp suất của khối khí tỉ lệ thuận với nhiệt độ Celsius $t$."
+Nhóm tiến hành đun nóng từ từ nước trong bình, chờ cân bằng nhiệt ở các mức nhiệt độ khác nhau rồi ghi lại các cặp giá trị $(p,t)$ và vẽ đồ thị $p$ theo $t$ (°C) như hình vẽ bên.
+a) Trong quá trình thí nghiệm, việc chờ cho số chỉ của nhiệt kế và áp kế ổn định trước khi ghi số liệu nhằm bảo đảm khối khí bên trong bình thủy tinh đã cân bằng nhiệt với nước bên ngoài. (Đ)
+b) Kết quả thí nghiệm khẳng định giả thuyết của nhóm học sinh là đúng vì đường biểu diễn thu được có dạng là một đường thẳng. (S)
+c) Trên đồ thị, giao điểm của đường thẳng kéo dài với trục hoành ứng với trạng thái giả định có áp suất bằng không, cho phép xác định nhiệt độ không tuyệt đối ($0\ K$) gần bằng $- 273^{{^\circ}}C$. (Đ)
+d) Nếu lặp lại thí nghiệm với cùng bình thủy tinh trên nhưng bơm thêm khí vào bình để tăng số mol khí thì đường thẳng biểu diễn $p$ theo $t$ sẽ có độ dốc lớn hơn và cắt trục hoành tại một điểm khác gần với $0^{{^\circ}}C$ hơn. (S)
+Lời giải: a) Đúng: Chờ số chỉ của nhiệt kế và áp kế ổn định giúp bảo đảm nhiệt độ của khối khí trong bình đã cân bằng với nhiệt độ nước đo được trên nhiệt kế.
+b) Sai: Đường biểu diễn $p$ theo $t$ (°C) tuy là đường thẳng nhưng không đi qua gốc tọa độ mà cắt trục tung tại $p_{0} > 0$, chứng tỏ áp suất $p$ không tỉ lệ thuận với nhiệt độ Celsius $t$, bác bỏ giả thuyết của nhóm học sinh.
+c) Đúng: Khi kéo dài đường thẳng cắt trục hoành tại điểm có $p = 0$, hoành độ giao điểm xấp xỉ $- 273^{{^\circ}}C$ chính là vị trí của độ không tuyệt đối ($0\ K$).
+d) Sai: Từ phương trình $p = \frac{nR}{V}(t + 273)$, khi tăng số mol khí $n$, độ dốc $\frac{nR}{V}$ tăng lên nhưng đường thẳng kéo dài vẫn luôn cắt trục hoành tại cùng một điểm $- 273^{{^\circ}}C$ ($0\ K$).
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khi hệ đạt trạng thái cân bằng mới, pít-tông đã dịch chuyển so với vị trí ban đầu một đoạn bằng bao nhiêu xentimét (cm, làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 15
+Lời giải: Ban đầu pít-tông nằm chính giữa nên chiều dài mỗi ngăn là $l_{0} = \frac{L}{2} = 45\ cm$, nhiệt độ $T_{0} = 27 + 273 = 300\ K$.
+Khi cân bằng mới, nhiệt độ hai ngăn lần lượt là $T_{1} = 177 + 273 = 450\ K$ và $T_{2} = - 48 + 273 = 225\ K$, áp suất hai ngăn bằng nhau.
+Vì số mol khí ở hai ngăn bằng nhau nên $\frac{p^{'}{Sl}_{1}}{T_{1}} = \frac{p'Sl_{2}}{T_{2}} \Rightarrow \frac{l_{1}}{l_{2}} = \frac{T_{1}}{T_{2}} = \frac{450}{225} = 2$.
+Mặt khác $l_{1} + l_{2} = 90\ cm \Rightarrow l_{1} = 60\ cm$, $l_{2} = 30\ cm$.
+Vậy pít-tông dịch chuyển sang phải một đoạn $\Delta x = l_{1} - l_{0} = 60 - 45 = 15\ cm$.
+Đáp án: 15
+
+Câu 2. Áp suất của khí trong mỗi ngăn khi hệ đạt trạng thái cân bằng mới là bao nhiêu kilôpascal (kPa, làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 135
+Lời giải: Áp dụng phương trình trạng thái cho lượng khí ở ngăn bên trái:
+$\frac{p_{0}Sl_{0}}{T_{0}} = \frac{p'Sl_{1}}{T_{1}} \Rightarrow p' = p_{0}.\frac{l_{0}}{l_{1}}.\frac{T_{1}}{T_{0}} = 120.\frac{45}{60}.\frac{450}{300} = 135\ kPa$.
+Đáp án: 135
+**Nội dung câu 3 và 4:** Một khung dây dẫn phẳng hình vuông cạnh $a = 20\ cm$, gồm $N = 100$ vòng dây quấn sát nhau, có điện trở toàn phần của khung là $r = 2,0\ \Omega$, được nối với điện trở ngoài $R = 8,0\ \Omega$ thành một mạch kín. Đặt khung dây cố định trong một từ trường đều sao cho mặt phẳng khung dây luôn hợp với vectơ cảm ứng từ $\overrightarrow{B}$ một góc $\alpha = 30^{{^\circ}}$. Cảm ứng từ $\overrightarrow{B}$ có hướng không đổi nhưng độ lớn $B$ biến thiên theo thời gian $t$ được biểu diễn như đồ thị hình bên.
+Hình: de/hinh/thaythanh-04-h8.png
+
+Câu 3. Tổng nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian từ $t = 0$ đến $t = 0,5\ s$ là bao nhiêu jun (J)?
+Đáp án: 1,2
+Lời giải: Diện tích một vòng dây: $S = a^{2} = 0,2^{2} = 0,04{\ m}^{2}$. Vì mặt phẳng khung hợp với $\overrightarrow{B}$ góc $30^{{^\circ}}$ nên góc giữa vectơ pháp tuyến $\overrightarrow{n}$ và $\overrightarrow{B}$ là $60^{{^\circ}}$
+Giai đoạn 1 ($0 \leq t \leq 0,2\ s$): $e_{1} = NScos60^{{^\circ}}.\frac{\Delta B_{1}}{\Delta t_{1}} = 100.0,04.0,5.\frac{0,5 - 0}{0,2} = 5\ V$
+$\Rightarrow I_{1} = \frac{e_{1}}{R + r} = \frac{5}{8,0 + 2,0} = 0,5$ A
+Giai đoạn 2 ($0,2\ s < t \leq 0,4\ s$): $B$ không đổi nên $e_{2} = 0 \Rightarrow I_{2} = 0$.
+Giai đoạn 3 ($0,4\ s < t \leq 0,5\ s$): $e_{3} = NScos60^{{^\circ}}.\frac{|\Delta B_{3}|}{\Delta t_{3}} = 100.0,04.0,5.\frac{0,5}{0,1} = 10\ V$
+$\Rightarrow I_{3} = \frac{e_{3}}{R + r} = \frac{10}{8,0 + 2,0} = 1,0$ A
+Nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian từ $t = 0$ đến $t = 0,5\ s$ là:
+$Q_{R} = (I_{1}^{2}\Delta t_{1} + I_{3}^{2}\Delta t_{3})R = (0,5^{2}.0,2 + 1,0^{2}.0,1).8,0 = 1,2\ J$.
+Đáp án: 1,2
+
+Câu 4. Nếu quá trình biến thiên trên lặp lại tuần hoàn với chu kì $T = 0,5\ s$ thì cường độ dòng điện hiệu dụng chạy qua điện trở $R$ bằng bao nhiêu ampe (A, làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,55
+Lời giải: $Q_{R} = I^{2}Rt \Rightarrow 1,2 = I^{2}.8.0,5 \Rightarrow I \approx 0,55A$
+Đáp án: 0,55
+**Nội dung câu 5 và 6:** Trong các thiết bị vũ trụ hoạt động ngắn ngày hoặc xe tự hành trên Mặt Trăng, người ta thường dùng các bộ nguồn sưởi đồng vị phóng xạ (RHU) chứa chất phóng xạ tinh khiết polonium $_{84}^{210}\text{Po}$ có chu kì bán rã $T = 138\text{~ngày}$ nhằm giữ ấm cho các linh kiện điện tử. Mỗi hạt nhân $_{84}^{210}\text{Po}$ phóng xạ $\alpha$ tạo thành hạt nhân con bền là chì $_{82}^{206}\text{Pb}$ và tỏa ra năng lượng $\Delta E = 5,40\text{~MeV}$. Ban đầu ($t = 0$), người ta nạp vào bộ nguồn một mẫu tinh khiết $_{84}^{210}\text{Po}$ có khối lượng $m_{0} = 21,0\text{~mg}$. Biết khối lượng mol của các hạt nhân xấp xỉ bằng số khối tính theo $\text{g/mol}$, toàn bộ năng lượng tỏa ra từ các phân rã đều chuyển hóa thành nhiệt năng trong khối nguồn.
+
+Câu 5. Tại thời điểm $t = 138$ ngày kể từ lúc nạp mẫu, công suất nhiệt tức thời của nguồn phóng xạ này bằng bao nhiêu oát (W)? (Làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,51
+Lời giải: Số hạt nhân $_{84}^{210}\text{Po}$ ban đầu là:
+$N_{0} = \frac{m_{0}}{M_{\text{Po}}}N_{A} = \frac{21,0.10^{- 3}}{210}.6,02.10^{23} = 6,02.10^{19}$ hạt.
+Tại thời điểm $t = 138\text{ ngày} = T$, số hạt nhân còn lại là $N = \frac{N_{0}}{2}$, do đó độ phóng xạ của mẫu là:
+$H = \lambda N = \frac{\text{ln }2}{T}.\frac{N_{0}}{2} = \frac{ln2}{138.24.60.60}.\frac{6,02.10^{19}}{2} \approx 1,75.10^{12}$ Bq.
+Công suất nhiệt tức thời của nguồn phóng xạ bằng tích của độ phóng xạ và năng lượng tỏa ra trong mỗi phân rã: $P = H.\Delta E = 1,74947.10^{12}.5,40.1,60.10^{- 13} \approx 1,51$ W.
+Đáp án: 1,51
+
+Câu 6. Giả sử toàn bộ hạt nhân chì $_{82}^{206}\text{Pb}$ sinh ra đều được giữ lại trong khối nguồn. Tại thời điểm $t_{1}$, tỉ số giữa khối lượng chì tạo thành và khối lượng polonium còn lại là $\frac{m_{\text{Pb}}}{m_{\text{Po}}} = \frac{103}{105}$. Hỏi tại thời điểm $t_{2} = t_{1} + 276$ ngày, tỉ số khối lượng $\frac{m_{\text{Pb}}}{m_{\text{Po}}}$ bằng bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 6,87
+Lời giải: Tại thời điểm $t$ bất kì, mỗi hạt nhân $_{84}^{210}\text{Po}$ phân rã tạo thành đúng một hạt nhân $_{82}^{206}\text{Pb}$, nên số hạt nhân chì tạo thành là $N_{\text{Pb}} = N_{0} - N_{\text{Po}} = N_{\text{Po}}\left( 2^{t/T} - 1 \right)$.
+Tỉ số khối lượng giữa chì tạo thành và polonium còn lại tại thời điểm $t$ là:
+$\frac{m_{\text{Pb}}}{m_{\text{Po}}} = \frac{N_{\text{Pb}}A_{\text{Pb}}}{N_{\text{Po}}A_{\text{Po}}} = \frac{206}{210}\left( 2^{t/T} - 1 \right) = \frac{103}{105}\left( 2^{t/T} - 1 \right)$.
+Tại $t_{1}$: $\frac{103}{105}\left( 2^{t_{1}/T} - 1 \right) = \frac{103}{105} \Rightarrow t_{1} = T = 138$ ngày.
+Tại $t_{2} = t_{1} + 276 = T + 2T = 3T$, tỉ số khối lượng là: $\frac{m_{\text{Pb}}}{m_{\text{Po}}} = \frac{103}{105}\left( 2^{3} - 1 \right) \approx 6,87$
+Đáp án: 6,87

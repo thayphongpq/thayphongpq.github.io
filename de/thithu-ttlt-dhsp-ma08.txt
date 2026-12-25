@@ -1,0 +1,222 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG TTLT ĐH SƯ PHẠM HÀ NỘI (MÃ 08)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phát biểu nào sau đây không đúng với mô hình động học phân tử?
+A. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử.
+B. Các phân tử chuyển động không ngừ ng.
+*C. Tốc độ chuyển động của các phân tử càng lớn thì thể tích của vật càng lớn.
+D. Giữa các phân tử có lực tương tác gọi là lực liên kết phân tử.
+Lời giải: Theo mô hình động học phân tử, tốc độ chuyển động nhiệt của các phân tử càng lớn thì **nhiệt độ** của vật càng cao, không phải thể tích của vật càng lớn. **Chọn C**
+
+Câu 2. Nhiệt độ không tuyệt đối là mức nhiệt độ tương ứng với ...... của các phân tử bằng 0 và ...... của chúng đạt mức tối thiểu. Các cụm từ phù hợp điền vào chỗ trống lần lượt là
+A. thế năng, động năng.
+*B. động năng, thế năng.
+C. nội năng, thế năng.
+D. nội năng, động năng.
+Lời giải: Ở nhiệt độ không tuyệt đối ($0K$), động năng chuyển động nhiệt của các phân tử bằng 0 và thế năng tương tác giữa chúng đạt mức tối thiểu. **Chọn B**
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h1.jpeg
+
+Câu 3. Khi bị sốt cao, người ta thường lau người bằng khăn thấm nước ấm. Việc làm này giúp hạ sốt vì
+A. nước làm giảm hoạt động của vi khuẩn gây sốt.
+*B. nước trên da bay hơi, lấy đi nhiệt lượng từ cơ thể.
+C. nước làm mát da ngay lập tức.
+D. nước có tính dẫn nhiệt cao hơn không khí.
+Lời giải: Khi lau người bằng khăn ấm, nước trên bề mặt da bay hơi nhanh và thu nhiệt lượng từ cơ thể, giúp hạ nhiệt độ cơ thể. **Chọn B**
+
+Câu 4. Tốc độ chuyển động nhiệt của các phân tử ảnh hưởng trực tiếp đến đại lượng nào sau đây?
+*A. Nhiệt độ của vật.
+B. Trọng lượng riêng của vật.
+C. Khối lượng của vật.
+D. Thể tích của vật.
+Lời giải: Nhiệt độ của vật là đại lượng đặc trưng cho mức độ chuyển động nhiệt (động năng trung bình) của các phân tử cấu tạo nên vật. **Chọn A**
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h2.jpeg
+
+Câu 5. Trong biểu diễn sân khấu điện ảnh, để tạo hiệu ứng khói mờ ảo huyền bí nhanh chóng và hiệu quả, các kĩ thuật viên thường dùng đ á khô (${CO}_{2}$ rắn) cho vào nước, lập tức tạo ra làn khói trắng dày bay là là trên mặt đất. Đây là hiện tượng
+A. hóa hơi của đá khô.
+B. ngưng tụ của đá khô.
+C. nóng chảy của đá khô.
+*D. thăng hoa của đá khô.
+Lời giải: Đá khô (${CO}_{2}$ rắn) chuyển trực tiếp từ thể rắn sang thể khí ở điều kiện thường, đó là hiện tượng thăng hoa. **Chọn D**
+
+Câu 6. Khi đun nóng kẽm, chúng nóng chảy dần, phát biểu nào sau đây là đúng? Trong thời gian nóng chảy, nhiệt độ của kẽm
+A. giảm dần.
+B. lúc tăng lúc giảm.
+*C. không đổi.
+D. liên tục tăng.
+Lời giải: Kẽm là chất rắn kết tinh nên trong suốt thời gian nóng chảy (ở áp suất xác định), nhiệt độ của kẽm không thay đổi. **Chọn C**
+
+Câu 7. Nguyên nhân gây ra chuyển động hoàn toàn hỗn loạn của các phân tử chất khí là do
+A. các phân tử luôn va chạm với nhau.
+*B. lực tương tác giữa các phân tử rất yếu.
+C. khoảng cách giữa các phân tử nhỏ.
+D. khoảng cách giữa các phân tử không giống nhau.
+Lời giải: Theo thuyết động học phân tử chất khí, ở thể khí khoảng cách giữa các phân tử rất lớn so với kích thước của chúng nên lực tương tác giữa các phân tử rất yếu (trừ lúc va chạm). Do không bị lực liên kết giữ lại quanh các vị trí cân bằng như ở thể rắn hay thể lỏng, các phân tử khí thoát khỏi sự ràng buộc và chuyển động về mọi phía --- tức là chuyển động hoàn toàn hỗn loạn. **Chọn B**
+
+Câu 8. Phát biểu nào sau đây nói về điều kiện truyền nhiệt giữa hai vật là đúng?
+A. Nhiệt không thể truyền từ vật có nhiệt năng nhỏ sang vật có nhiệt năng lớn hơn.
+B. Nhiệt không thể truyền giữa hai vật có nhiệt năng bằng nhau.
+C. Nhiệt chỉ có thể truyền từ vật có nhiệt năng lớn hơn sang vật có nhiệt năng nhỏ hơn.
+*D. Nhiệt không thể tự truyền được từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn.
+Lời giải: Sự truyền nhiệt phụ thuộc vào chênh lệch nhiệt độ (không phụ thuộc trực tiếp vào nhiệt năng). Nhiệt không thể tự truyền từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn. **Chọn D**
+
+Câu 9. Công thức định luật 1 của nhiệt động lực học là $\Delta U = A + Q$, với $Q$ là kí hiệu nhiệt lượng và $A$ là kí hiệu
+A. nhiệt lượng.
+B. nhiệt độ.
+C. nội năng.
+*D. công.
+Lời giải: Trong biểu thức $\Delta U = A + Q$, $\Delta U$ là độ biến thiên nội năng, $Q$ là nhiệt lượng và $A$ là công mà hệ nhận được. **Chọn D**
+
+Câu 10. Một số chất ở thể rắn như iodine (i-ốt), băng phiến, đá khô (${CO}_{2}$ ở thể rắn),... có thể chuyển trực tiếp thành...(1)... khi nó...(2).... Hiện tượng trên gọi là sự thăng hoa.
+A. (1) thể lỏng; (2) tỏa nhiệt.
+B. (1) thể khí; (2) tỏa nhiệt.
+C. (1) thể lỏng; (2) nhận nhiệt.
+*D. (1) thể khí; (2) nhận nhiệt.
+Lời giải: Thăng hoa là quá trình chất chuyển trực tiếp từ thể rắn sang (1) thể khí khi (2) nhận nhiệt (thu nhiệt). **Chọn D**
+
+Câu 11. Lực liên kết phân tử ở các chất giảm dần theo thứ tự
+A. chất lỏng, chất khí, chất rắn.
+B. chất khí, chất rắn, chất lỏng.
+C. chất khí, chất lỏng, chất rắn.
+*D. chất rắn, chất lỏng, chất khí.
+Lời giải: Lực liên kết phân tử mạnh nhất ở chất rắn, yếu hơn ở chất lỏng và rất yếu ở chất khí. **Chọn D**
+
+Câu 12. Giả sử một nhiệt kế thủy ngân bị mờ thông số tại vị trí vạch 0 °C nên cần xác định lại vạch chia độ. Ở áp suất tiêu chuẩn, để xác định vị trí của vạch $0{^\circ}C$ thì ta cần đưa nhiệt kế vào đối tượng nào dưới đây?
+A. Ngăn đông của tủ lạnh.
+B. Cốc nước nguội.
+*C. Nước đá đang tan chảy.
+D. Nồi nước đang sôi.
+Lời giải: Ở áp suất tiêu chuẩn, nước đá tinh khiết đang tan chảy có nhiệt độ cố định là $0{^\circ}C$, dùng để xác định mốc $0{^\circ}C$ trên nhiệt kế. **Chọn C**
+
+Câu 13. Nhiệt hóa hơi riêng của Benzene là $3,94.10^{5}J/kg$ ở nhiệt độ sôi có nghĩa là
+A. một lượng Benzene bất kì cần thu một lượng nhiệt là $3,94.10^{5}J$ để hóa hơi hoàn toàn.
+B. mỗi kilogam Benzene cần thu một lượng nhiệt là $3,94.10^{5}J$ để hóa hơi hoàn toàn.
+C. mỗi kilogam Benzene sẽ tỏa ra một lượng nhiệt là $3,94.10^{5}J$ khi hóa hơi hoàn toàn ở nhiệt độ sôi.
+*D. mỗi kilogam Benzene cần thu một lượng nhiệt là $3,94.10^{5}J$ để hóa hơi hoàn toàn ở nhiệt độ sôi.
+Lời giải: Theo định nghĩa nhiệt hóa hơi riêng, giá trị $3,94.10^{5}J/kg$ có nghĩa là mỗi kilogam Benzene cần thu một lượng nhiệt là $3,94.10^{5}J$ để hóa hơi hoàn toàn ở nhiệt độ sôi. **Chọn D**
+
+Câu 14. Theo mô hình động học phân tử về cấu tạo của chất, các phân tử không có tính chất nào sau đây?
+A. Chuyển động không ngừng.
+*B. Nở ra khi nhiệt độ tăng, co lại khi nhiệt độ giảm.
+C. Các phân tử tương tác với nhau.
+D. Chuyển động càng nhanh khi nhiệt độ càng cao.
+Lời giải: Khi nhiệt độ tăng, các phân tử chuyển động nhanh hơn và khoảng cách trung bình giữa chúng tăng lên làm vật nở ra, chứ bản thân từng phân tử không tự nở ra hay co lại. **Chọn B**
+
+Câu 15. Theo thang nhiệt độ Celsius, khoảng cách giữa nhiệt độ đóng băng đến nhiệt độ sôi của nước tinh khiết được chia thành
+*A. 100 phần bằng nhau, mỗi phần ứng với $1{^\circ}C.$
+B. 100 phần bằng nhau, mỗi phần ứng với $1K.$
+C. 100 phần bằng nhau, mỗi phần ứng với $1{^\circ}F.$
+D. 10 phần bằng nhau, mỗi phần ứng với $1{^\circ}C.$
+Lời giải: Trong thang nhiệt độ Celsius (ở áp suất tiêu chuẩn), khoảng giữa nhiệt độ đóng băng ($0{^\circ}C$) và nhiệt độ sôi ($100{^\circ}C$) của nước tinh khiết được chia thành 100 phần bằng nhau, mỗi phần ứng với $1{^\circ}C$. **Chọn A**
+
+Câu 16. Ở một áp suất xác định, nhiệt nóng chảy riêng của một chất rắn phụ thuộc chủ yếu vào yếu tố nào sau đây?
+A. nhiệt độ của vật rắn và áp suất ngoài.
+*B. bản chất của vật rắn.
+C. bản chất và nhiệt độ của vật rắn.
+D. bản chất và nhiệt độ của vật rắn, đồng thời phụ thuộc áp suất ngoài.
+Lời giải: Nhiệt nóng chảy riêng của chất rắn phụ thuộc vào bản chất của chất rắn đó. **Chọn B**
+
+Câu 17. Hai vật tiếp xúc nhau sẽ không có sự truyền nhiệt nếu chúng có cùng
+A. nội năng.
+B. thể tích.
+C. khối lượng.
+*D. nhiệt độ.
+Lời giải: Khi hai vật có cùng nhiệt độ, chúng ở trạng thái cân bằng nhiệt nên không có sự truyền nhiệt giữa chúng. **Chọn D**
+
+Câu 18. Một chất lỏng có khối lượng $m$, nhiệt hóa hơi riêng $L$ và nhiệt độ sôi là $t$. Hệ thức tính nhiệt lượng trong quá trình truyền nhiệt để làm chất đó hóa hơi hoàn toàn ở nhiệt độ sôi là
+A. $Q = \frac{1}{mL}$
+B. $Q = \frac{mL}{t}$
+C. $Q = m.L.t$
+*D. $Q = mL$
+Lời giải: Nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn khối lượng $m$ chất lỏng ở nhiệt độ sôi là $Q = mL$. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh tìm hiểu về mối liên hệ giữa sự thay đổi nội năng của một khối khí xác định và thể tích của nó.
+Họ đã thực hiện các nội dung sau: (I) Chuẩn bị các dụng cụ: cylinder có piston và cảm biến nhiệt độ (Sơ đồ thí nghiệm); (II) Họ cho rằng khi làm tăng, giảm thể tích của lượng khí trong cylinder thì nội năng của khối khí thay đổi; (III) Họ đã làm thí nghiệm nén khối khí trong cylinder, đọc số chỉ của cảm biến nhiệt độ trước và sau khi nén. Thu được kết quả theo Bảng kết quả thí nghiệm; (IV) Họ kết luận rằng thí nghiệm này đã chứng minh được nội dung ở (II).
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h4.png
+a) Nhiệt độ của chất khí thay đổi sau khi nén chứng tỏ nội năng của chất khí đã thay đổi. (Đ)
+b) Trong thí nghiệm trên, nội năng của khối khí đã thay đổi do khối khí đã thực hiện công. (S)
+c) Nội dung (II) là giả thuyết của nhóm học sinh. (Đ)
+d) Nội dung (III) là chưa đủ để đưa ra kết luận (IV). (Đ)
+Lời giải: a) Đúng: Sau khi nén khối khí xác định, nhiệt độ tăng từ 22,2 °C lên 22,8 °C chứng tỏ động năng trung bình của các phân tử tăng, do đó nội năng của chất khí đã thay đổi.
+b) Sai: Khi nén piston, người làm thí nghiệm tác dụng lực đẩy piston nén khí, tức là khối khí nhận công từ bên ngoài chứ không phải khối khí thực hiện công.
+c) Đúng: Nội dung (II) là dự đoán ban đầu của nhóm học sinh trước khi tiến hành thí nghiệm kiểm chứng, nên đó chính là giả thuyết.
+d) Đúng: Thí nghiệm (III) mới chỉ kiểm tra quá trình nén khí (giảm thể tích), chưa kiểm tra quá trình giãn khí (tăng thể tích) nên chưa đủ cơ sở để chứng minh hoàn toàn kết luận tổng quát ở (II).
+
+Câu 2. Đồ thị hình bên dưới mô tả quá trình chuyển thể của một viên nước đá có khối lượng $100g$. Cho nhiệt nóng chảy riêng của nước đá $3,4.10^{5}J/kg$, nhiệt dung riêng của nước là $4200J/(kg.K)$.
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h5.png
+a) Trên đoạn AB cho biết nước đá đang tỏa nhiệt. (S)
+b) Từ thời điểm t = 0 s đến thời điểm t = 300 s nước đá hấp thụ nhiệt và nóng chảy hoàn toàn ở thời điểm t = 300 s. (Đ)
+c) Nhiệt lượng cần cung cấp trên đoạn BC là 3,4 kJ. (S)
+d) Dùng một ấm nước có hiệu suất 80% để đun lượng nước trên đến khi bắt đầu sôi thì công suất của ấm là 525 W. (Đ)
+Lời giải: a) Sai: Trên đoạn AB, nhiệt độ của khối nước đá tăng dần lên đến $0{^\circ}C$, chứng tỏ nước đá đang thu nhiệt (nhận nhiệt).
+b) Đúng: Từ $t = 0s$ đến $t = 300s$ gồm quá trình nước đá tăng nhiệt độ lên $0{^\circ}C$ (AB) và quá trình nóng chảy ở $0{^\circ}C$ (BC); tại điểm C ($t = 300s$), nước đá nóng chảy hoàn toàn.
+c) Sai: Đổi $m = 100g = 0,1kg$. Nhiệt lượng cần cung cấp trên đoạn BC là: $Q_{BC} = m\lambda = 0,1.3,4.10^{5} = 34000J = 34kJ$ (không phải $3,4kJ$).
+d) Đúng: Trên đoạn CD ($\Delta t = 400 - 300 = 100s$), nhiệt lượng có ích để đun nước từ $0{^\circ}C$ đến $100{^\circ}C$ là $Q_{CD} = mc\Delta T = 0,1.4200.100 = 42000J$. Với hiệu suất $H = 80\% = 0,8$, công suất của ấm là: $P = \frac{Q_{CD}}{H.\Delta t} = \frac{42000}{0,8.100} = 525W$.
+
+Câu 3. Xác định tính đúng/sai của các phát biểu sau về thang đo nhiệt độ Kelvin.
+a) Thang Kelvin được gọi là thang nhiệt độ tuyệt đối. (Đ)
+b) Ở thang đo này, nhiệt độ nước đá tinh khiết tan ở điều kiện áp suất tiêu chuẩn có giá trị là −273 K. (S)
+c) 0 K là nhiệt độ thấp nhất có thể đạt được trong tự nhiên. (Đ)
+d) Nhiệt độ cơ thể người ở điều kiện bình thường vào khoảng 37 °C tương ứng với trên thang đo Kelvin là 300 K. (S)
+Lời giải: a) Đúng: Thang nhiệt độ Kelvin (thang nhiệt độ nhiệt động học) được gọi là thang nhiệt độ tuyệt đối.
+b) Sai: Ở áp suất tiêu chuẩn, nhiệt độ nước đá tinh khiết đang tan là $0{^\circ}C$, tương ứng với $273,15K$ (làm tròn $273K$), không phải $- 273K$.
+c) Đúng: Theo kiến thức vật lí phổ thông, $0K$ là giới hạn nhiệt độ thấp nhất có thể đạt được trong tự nhiên.
+d) Sai: Áp dụng công thức chuyển đổi: $T = t + 273 = 37 + 273 = 310K$, không phải $300K$.
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h6.png
+
+Câu 4. Một nhóm học sinh dùng bộ dụng cụ thí nghiệm ở hình bên dưới để đo nhiệt độ của hỗn hợp nước khi trộn hai lượng nước có khối lượng và nhiệt độ ban đầu khác nhau, đồng thời đối chiếu với kết quả tính toán theo công thức nhiệt lượng $Q = mc\Delta t$. Trình tự thí nghiệm: Đo các khối lượng $m_{b1}$ và $m_{b2}$ của bình thứ nhất và bình thứ hai bằng cân; Đổ một ít nước lạnh vào bình thứ nhất và đo khối lượng $m_{1}$ của bình đựng nước lạnh bằng cân, đo nhiệt độ $t_{1}$ của nước lạnh bằng nhiệt kế; Đun nóng một ít nước, đổ vào bình thứ hai, đo khối lượng $m_{2}$ của bình đựng nước nóng bằng cân, đo nhiệt độ $t_{2}$ của nước nóng bằng nhiệt kế; Đổ nước nóng từ bình thứ hai vào bình thứ nhất, khuấy nhẹ và đo nhiệt độ $t$ của hỗn hợp nước bằng nhiệt kế. Kết quả đo được:
+a) Khối lượng nước nóng đo được là 250 g. (Đ)
+b) Việc khuấy nhẹ hỗn hợp nước sau khi trộn làm cho nhiệt độ phân bố đều trong hỗn hợp nước. (Đ)
+c) Với kết quả đo ở bảng trên, có thể tính nhiệt độ hỗn hợp bằng 30,4 °C. (S)
+d) Nếu trộn hỗn hợp bằng cách đổ nước lạnh vào bình nước nóng thì độ chênh lệch nhiệt độ hỗn hợp đo được so với tính toán sẽ tăng lên. (S)
+Lời giải: a) Đúng: Khối lượng nước nóng đo được là: $m_{nóng} = m_{2} - m_{b2} = 550 - 300 = 250g$.
+b) Đúng: Khuấy nhẹ giúp nước nóng và nước lạnh hòa trộn nhanh, làm nhiệt độ phân bố đồng đều trong toàn bộ hỗn hợp trước khi đọc nhiệt kế.
+c) Sai: Khối lượng nước lạnh là $m_{lạnh} = m_{1} - m_{b1} = 700 - 300 = 400g$.
+Theo phương trình cân bằng nhiệt lí tưởng: $t_{lt} = \frac{m_{lạnh}t_{1} + m_{nóng}t_{2}}{m_{lạnh} + m_{nóng}} = \frac{400.16,9 + 250.52,5}{400 + 250} \approx 30,6{^\circ}C$ (không phải $30,4{^\circ}C$).
+d) Sai: Không khẳng định được độ chênh lệch nhiệt độ sẽ tăng lên.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Lò vi sóng hiện nay được sử dụng phổ biến trong nhà bếp để làm nóng nhanh thực phẩm. Nó bức xạ vi sóng có tần số $2500MHz$ được các phân tử nước hấp thụ. Các phân tử nước có sự phân bố điện tích không đối xứn g nên bị điện trường trong bức xạ lò vi sóng làm cho dao động mạnh lên, nhiệt độ thực phẩm tăng lên. Chùm vi sóng có công suất $750W$ rã đông hoàn toàn $0,25kg$ súp đông ở nhiệt độ $- 18{^\circ}C$. Coi rằng súp làm hoàn toàn bằng nước và toàn bộ năng lượng của chùm vi sóng dùng để rã đông súp. Nhiệt dung riêng của nước đá là $2100J/(kg.K)$, nhiệt lượng cần thiết để làm nóng chảy $1kg$ nước đá ở $0{^\circ}C$ thành nước ở $0{^\circ}C$ là $334kJ$.
+Nhiệt lượng để làm nước đá tăng từ $- 18{^\circ}C$ lên $0{^\circ}C$ bằng bao nhiêu J?
+Đáp án: 9450
+Lời giải: Nhiệt lượng cần thiết để làm nóng $0,25kg$ nước đá từ $- 18{^\circ}C$ lên $0{^\circ}C$ là:
+$Q_{1} = mc\Delta T = 0,25.2100.\left\lbrack 0 - ( - 18) \right\rbrack = 9450J$.
+Đáp án: 9450
+
+Câu 2. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Lò vi sóng hiện nay được sử dụng phổ biến trong nhà bếp để làm nóng nhanh thực phẩm. Nó bức xạ vi sóng có tần số $2500MHz$ được các phân tử nước hấp thụ. Các phân tử nước có sự phân bố điện tích không đối xứn g nên bị điện trường trong bức xạ lò vi sóng làm cho dao động mạnh lên, nhiệt độ thực phẩm tăng lên. Chùm vi sóng có công suất $750W$ rã đông hoàn toàn $0,25kg$ súp đông ở nhiệt độ $- 18{^\circ}C$. Coi rằng súp làm hoàn toàn bằng nước và toàn bộ năng lượng của chùm vi sóng dùng để rã đông súp. Nhiệt dung riêng của nước đá là $2100J/(kg.K)$, nhiệt lượng cần thiết để làm nóng chảy $1kg$ nước đá ở $0{^\circ}C$ thành nước ở $0{^\circ}C$ là $334kJ$.
+Thời gian để rã đông hoàn toàn súp là bao nhiêu giây? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 124
+Lời giải: Nhiệt lượng làm nóng chảy hoàn toàn $0,25kg$ nước đá ở $0{^\circ}C$ là $Q_{2} = m\lambda = 0,25.334000 = 83500J$.
+Tổng nhiệt lượng cần cung cấp: $Q = Q_{1} + Q_{2} = 9450 + 83500 = 92950J$.
+Thời gian rã đông: $t = \frac{Q}{P} = \frac{92950}{750} \approx 124s$.
+Đáp án: 124
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h8.jpeg
+
+Câu 3. **Sử dụng thông tin sau cho câu 3 và câu 4:** Ngành công nghiệp luyện kim đóng vai trò quan trọng trong sự phát triển cơ sở hạ tầng của một quốc gia. Tại một nhà máy luyện thép sử dụng lò nung để nấu chảy phế liệu và hợp kim. Hệ thống vận hành ghi nhận các thông số kỹ thuật đối với một mẻ luyện thép như sau:
+Tổng nhiệt lượng tối thiểu cần thiết để làm nóng chảy hoàn toàn mẻ thép nói trên ở nhiệt độ nóng chảy là bao nhiêu MJ?
+Đáp án: 5600
+Lời giải: Đổi $m = 20tấn = 20000kg$.
+Nhiệt lượng tối thiểu cần thiết: $Q = m\lambda = 20000.2,8.10^{5} = 5,6.10^{9}J = 5600MJ$.
+Đáp án: 5600
+
+Câu 4. **Sử dụng thông tin sau cho câu 3 và câu 4:** Ngành công nghiệp luyện kim đóng vai trò quan trọng trong sự phát triển cơ sở hạ tầng của một quốc gia. Tại một nhà máy luyện thép sử dụng lò nung để nấu chảy phế liệu và hợp kim. Hệ thống vận hành ghi nhận các thông số kỹ thuật đối với một mẻ luyện thép như sau:
+Khi đọc nhật ký vận hành của nhà máy, một kỹ sư phát hiện rằng để nấu chảy hoàn toàn $20tấn$ thép đó, lượng khí đốt thực tế hệ thống đã tiêu thụ lên đến $430kg$. Hiệu suất của lò nung là bao nhiêu phần trăm? (Làm tròn kết quả đến chữ số hàng phần mười)
+Đáp án: 32,6
+Lời giải: Nhiệt lượng tỏa ra khi đốt $430kg$ khí đốt: $Q_{tỏa} = 430.4,0.10^{7} = 1,72.10^{10}J$.
+Hiệu suất lò nung: $H = \frac{Q}{Q_{tỏa}}.100\% = \frac{5,6.10^{9}}{1,72.10^{10}}.100\% \approx 32,6\%$.
+Đáp án: 32,6
+
+Câu 5. Một vật được làm nóng từ $20{^\circ}C$ lên đến $43{^\circ}C$. Nhiệt độ của vật theo thang Kelvin tăng lên bao nhiêu Kelvin?
+Đáp án: 23
+Lời giải: Độ tăng nhiệt độ trong thang Kelvin bằng độ tăng nhiệt độ trong thang Celsius:
+$\Delta T = \Delta t = 43 - 20 = 23K$.
+Đáp án: 23
+
+Câu 6. Một khối khí được cung cấp nhiệt lượng $7,28kJ$, khí giãn nở làm tăng thể tích một lượng $\Delta V\left( {dm}^{3} \right)$. Trong quá trình này, nội năng của khối khí tăng $3,52kJ$ nhưng áp suất của khối khí không đổi và bằng $p = 4.10^{5}Pa$. Giá trị của $\Delta V$ là bao nhiêu ${dm}^{3}$? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 9,4
+Lời giải: Theo định luật 1 nhiệt động lực học:
+$\Delta U = A + Q \Rightarrow A = \Delta U - Q = 3,52 - 7,28 = - 3,76kJ = - 3760J$.
+Khối khí giãn nở thực hiện công $A' = |A| = 3760J$.
+Độ tăng thể tích: $\Delta V = \frac{A'}{p} = \frac{3760}{4.10^{5}} = 0,0094m^{3} = 9,4{dm}^{3}$.
+Đáp án: 9,4

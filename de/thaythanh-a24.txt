@@ -1,0 +1,230 @@
+Đề thi thử thầy Thái Văn Thành – Bộ đề A – Đề A24
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong các thông số sau về đại lượng đặc trưng của dòng điện xoay chiều và điện áp, thông số nào không gắn với giá trị hiệu dụng?
+A. Số chỉ của ampe kế nhiệt mắc nối tiếp trong mạch xoay chiều.
+B. Giá trị định mức ghi trên cầu chì bảo vệ mạch điện xoay chiều.
+*C. Điện áp giới hạn đánh thủng lớp điện môi của tụ điện.
+D. Điện áp $220V$ của mạng điện dân dụng xoay chiều.
+Lời giải: Ampe kế nhiệt, cầu chì (tác dụng nhiệt) và điện áp định mức mạng điện dân dụng ($220V$) đều gắn với tác dụng nhiệt hoặc quy ước giá trị hiệu dụng. Ngược lại, điện áp đánh thủng của tụ điện phụ thuộc vào cường độ điện trường cực đại tức thời mà lớp điện môi chịu được, do đó phải so sánh với giá trị cực đại (biên độ) của điện áp xoay chiều chứ không phải giá trị hiệu dụng.
+**Chọn C**
+
+Câu 2. Xét một lượng xác định chất rắn kết tinh đang nhận nhiệt lượng để thực hiện quá trình nóng chảy hoàn toàn ở áp suất không đổi. Phát biểu nào sau đây đúng về sự thay đổi năng lượng của khối chất trong giai đoạn đang nóng chảy?
+A. Động năng trung bình của các phân tử tăng đều, thế năng tương tác không đổi.
+*B. Động năng trung bình của các phân tử không đổi, thế năng tương tác tăng lên.
+C. Cả động năng trung bình và thế năng tương tác phân tử đều không đổi.
+D. Nội năng của khối chất không đổi vì nhiệt độ của nó giữ nguyên.
+Lời giải: Trong suốt quá trình nóng chảy của chất rắn kết tinh ở áp suất không đổi, nhiệt độ của vật không đổi nên động năng trung bình của chuyển động nhiệt phân tử không đổi. Nhiệt lượng cung cấp dùng để phá vỡ liên kết mạng tinh thể, làm khoảng cách trung bình thay đổi và thế năng tương tác giữa các phân tử tăng lên, dẫn đến nội năng tăng. **Chọn B**
+
+Câu 3. Trong các hiện tượng sau, trường hợp nào nội năng của vật biến đổi theo cơ chế khác biệt hoàn toàn so với ba trường hợp còn lại?
+*A. Thả một viên bi thép nung nóng vào bình nước lạnh đặt trong phòng kín.
+B. Mảnh thiên thạch bốc cháy khi lao vào tầng khí quyển của Trái Đất.
+C. Khí trong xi-lanh bị nén nhanh làm khối khí nóng lên rõ rệt.
+D. Dùng búa đập liên tiếp nhiều lần vào một thanh sắt đặt trên đe.
+Lời giải: Các trường hợp B (ma sát với không khí), C (nén khí) và D (va chạm cơ học) đều làm thay đổi nội năng bằng cách thực hiện công. Riêng trường hợp A làm thay đổi nội năng thông qua quá trình truyền nhiệt trực tiếp giữa viên bi thép và nước. **Chọn A**
+
+Câu 4. Trong vật lí, nhiều định nghĩa có dạng phân thức $x = \frac{y}{z}$. Có những đại lượng $x$ chỉ là tỉ số xác định bản chất của vật hoặc môi trường (không phụ thuộc vào $y$ và $z$), nhưng có đại lượng $x$ lại tỉ lệ thuận với $y$ và tỉ lệ nghịch với $z$. Công thức nào sau đây thuộc nhóm đại lượng $x$ phụ thuộc trực tiếp vào cả $y$ và $z$?
+A. Nhiệt dung riêng $c = \frac{Q}{m\Delta T}$.
+B. Cảm ứng từ $B = \frac{F}{Il}$.
+C. Khối lượng riêng $\rho = \frac{m}{V}$.
+*D. Áp suất do một vật rắn tác dụng lên mặt phẳng ngang $p = \frac{F}{S}$.
+Lời giải: Nhiệt dung riêng $c$ và khối lượng riêng $\rho$ chỉ phụ thuộc vào bản chất của chất (và trạng thái), không phụ thuộc vào khối lượng $m$ hay nhiệt lượng $Q$ cung cấp. Cảm ứng từ $B$ đặc trưng cho từ trường tại điểm xét, không phụ thuộc vào lực từ $F$ hay cường độ dòng điện $I$ đặt vào. Chỉ có áp suất $p = \frac{F}{S}$ phụ thuộc trực tiếp vào độ lớn áp lực $F$ và diện tích bị ép $S$. **Chọn D**
+
+Câu 5. Trong thí nghiệm tán xạ hạt $\alpha$ của Rutherford, chùm hạt $\alpha$ bắn vào lá vàng cực mỏng cho các quỹ đạo khả dĩ $(1)$, $(2)$, $(3)$, $(4)$ như hình vẽ. Kết quả thực nghiệm cho thấy phần lớn hạt $\alpha$ đi theo quỹ đạo dạng $(1)$ và $(4)$, ít hạt lệch góc như $(2)$ và cực hiếm hạt bật ngược trở lại như $(3)$. Điều này chứng tỏ
+Hình: de/hinh/thaythanh-a24-h2.png
+*A. điện tích dương và hầu hết khối lượng nguyên tử tập trung ở hạt nhân có kích thước rất nhỏ.
+B. nguyên tử là một khối cầu đặc mang điện tích dương phân bố đều chứa các electron bên trong.
+C. lực tác dụng làm hạt $\alpha$ bật ngược lại chủ yếu là lực hấp dẫn giữa hạt $\alpha$ và hạt nhân vàng.
+D. các electron trong nguyên tử vàng có khối lượng rất lớn đủ sức đẩy bật ngược hạt $\alpha$.
+Lời giải: Phần lớn hạt $\alpha$ đi thẳng chứng tỏ phần lớn không gian nguyên tử là rỗng. Một tỉ lệ cực nhỏ bị lệch góc lớn hoặc bật ngược trở lại chứng tỏ điện tích dương và gần như toàn bộ khối lượng của nguyên tử tập trung ở một lõi rất nhỏ ở tâm gọi là hạt nhân, gây ra lực đẩy tĩnh điện Coulomb rất mạnh khi hạt $\alpha$ tiến sát. **Chọn A**
+
+Câu 6. Trong các hiện tượng sau, hiện tượng nào không phải là bằng chứng trực tiếp chứng tỏ các phân tử cấu tạo nên vật chất đang chuyển động hỗn loạn không ngừng?
+A. Hạt phấn hoa lơ lửng trong nước yên lặng chuyển động hỗn loạn theo mọi hướng.
+B. Mùi thơm của tinh dầu lan tỏa khắp phòng kín dù không có gió lùa.
+*C. Các hạt bụi mịn trong không khí cuộn xoáy khi có luồng gió thổi qua cửa sổ.
+D. Lớp nước mỏng trên mặt sàn dần biến mất sau một thời gian dù nhiệt độ dưới $100{^\circ}C$.
+Lời giải: Chuyển động Brown của hạt phấn hoa (A), sự khuếch tán mùi hương (B) và sự bay hơi (D) đều bắt nguồn từ chuyển động nhiệt hỗn loạn không ngừng của các phân tử. Trong khi đó, bụi cuộn xoáy khi có gió thổi (C) là chuyển động cơ học vĩ mô của dòng khí đối lưu, không chứng tỏ chuyển động nhiệt phân tử. **Chọn C**
+
+Câu 7. Xét mô hình khí lí tưởng trong nhiệt động lực học và thuyết động học phân tử. Phát biểu nào sau đây là chính xác?
+*A. Thế năng tương tác giữa các phân tử khí lí tưởng bằng không.
+B. Các phân tử khí lí tưởng có kích thước hữu hạn nhưng không va chạm vào nhau.
+C. Chất khí thực có mật độ càng cao và nhiệt độ càng thấp thì càng gần với mô hình khí lí tưởng.
+D. Áp suất của khí lí tưởng tỉ lệ thuận với động năng trung bình và tỉ lệ nghịch với nhiệt độ tuyệt đối.
+Lời giải: Khí lí tưởng coi các phân tử là chất điểm (kích thước không đáng kể), bỏ qua lực tương tác trừ lúc va chạm đàn hồi. Do đó thế năng tương tác bằng không, nội năng chỉ gồm tổng động năng chuyển động nhiệt và chỉ phụ thuộc vào nhiệt độ (và số mol). Khí thực càng loãng (áp suất thấp) và nhiệt độ càng cao thì càng gần khí lí tưởng. **Chọn A**
+
+Câu 8. Một lượng khí lí tưởng xác định thực hiện hai quá trình biến đổi đẳng nhiệt ở hai nhiệt độ tuyệt đối khác nhau $T_{1}$ và $T_{2}$. Đồ thị biểu diễn sự phụ thuộc của áp suất $p$ vào nghịch đảo thể tích $\frac{1}{V}$ được cho như hình vẽ. Nhận xét nào sau đây đúng?
+Hình: de/hinh/thaythanh-a24-h3.png
+*A. Đường $(1)$ ứng với nhiệt độ $T_{1}$ lớn hơn nhiệt độ $T_{2}$ của đường $(2)$.
+B. Đường $(2)$ có hệ số góc nhỏ hơn nên ứng với khối lượng khí lớn hơn.
+C. Ở cùng một giá trị thể tích, động năng trung bình của phân tử ở trạng thái trên đường $(2)$ lớn hơn.
+D. Trên cả hai đường, khi tiến lại gần gốc tọa độ $O$ thì mật độ phân tử khí tăng lên.
+Lời giải: Theo phương trình Clapeyron $pV = nRT \Rightarrow p = (nRT).\frac{1}{V}$. Với cùng lượng khí $n$ không đổi, hệ số góc của đường thẳng $p - \frac{1}{V}$ là $nRT$. Đường $(1)$ dốc hơn đường $(2)$ nên $T_{1} > T_{2}$. Khi tiến gần gốc $O$, $\frac{1}{V} \rightarrow 0$ nghĩa là $V \rightarrow \infty$ nên mật độ phân tử giảm. **Chọn A**
+
+Câu 9. Đặt một khối chất rắn vô định hình và một khối chất rắn kết tinh trên cùng một bếp gia nhiệt đều đặn. Điểm khác biệt cốt lõi trong đường cong nhiệt độ theo thời gian khi hai khối chất này chuyển từ rắn sang lỏng là
+A. chất rắn vô định hình nóng chảy ở một nhiệt độ xác định còn chất rắn kết tinh thì không.
+*B. chất rắn kết tinh có đoạn nằm ngang trên đồ thị ứng với quá trình nóng chảy, chất vô định hình thì không.
+C. chất rắn vô định hình không cần thu nhiệt lượng trong suốt quá trình chuyển sang trạng thái lỏng.
+D. điểm nóng chảy của chất rắn kết tinh luôn cao hơn điểm đông đặc của chính chất đó.
+Lời giải: Chất rắn kết tinh có cấu trúc mạng tinh thể xác định nên nóng chảy ở nhiệt độ không đổi (đoạn nằm ngang trên đồ thị $T - t$). Chất rắn vô định hình không có cấu trúc tinh thể nên khi đun nóng sẽ mềm dần và chuyển sang lỏng trong một khoảng nhiệt độ tăng liên tục, không có đoạn nằm ngang. **Chọn B**
+Hình: de/hinh/thaythanh-a24-h4.png
+
+Câu 10. Hình vẽ bên mô tả khung dây dẫn kín $ABCD$ đang chuyển động tịnh tiến đều với vận tốc $\overrightarrow{v}$ từ ngoài đi vào vùng từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng vuông góc vào mặt phẳng trang giấy. Trong khoảng thời gian cạnh $BC$ đã vào trong từ trường nhưng cạnh $AD$ vẫn còn ở ngoài từ trường, nhận định nào sau đây đúng?
+A. Dòng điện cảm ứng chạy theo chiều $ABCDA$.
+*B. Dòng điện cảm ứng chạy theo chiều $ADCBA$.
+C. Không có dòng điện cảm ứng trong khung.
+D. Lực từ tác dụng lên cạnh $BC$ hướng lên trên làm khung bị lệch quỹ đạo.
+Lời giải: Khi khung đang đi vào vùng từ trường, từ thông hướng vào trong tăng lên. Theo định luật Lenz, dòng điện cảm ứng sinh ra từ trường hướng ra ngoài để chống lại sự tăng từ thông; áp dụng quy tắc nắm tay phải suy ra dòng điện cảm ứng chạy ngược chiều kim đồng hồ, tức là theo chiều $ADCBA$. Lực từ tác dụng lên cạnh $BC$ có chiều hướng sang trái, cản trở chuyển động của khung. **Chọn B**
+
+Câu 11. Trong quá trình truyền tải điện năng đi xa từ nhà máy phát điện đến nơi tiêu thụ với công suất phát không đổi, nếu sử dụng máy biến áp lí tưởng để tăng điện áp hiệu dụng ở nơi phát lên $k$ lần thì công suất hao phí do tỏa nhiệt trên đường dây truyền tải sẽ
+A. giảm đi $k$ lần.
+*B. giảm đi $k^{2}$ lần.
+C. tăng lên $k^{2}$ lần.
+D. không đổi.
+Lời giải: Công suất hao phí trên đường dây là $\Delta P = \frac{P^{2}R}{U^{2}}$. Khi công suất phát $P$ và điện trở đường dây $R$ không đổi, tăng điện áp truyền tải $U$ lên $k$ lần sẽ làm cường độ dòng điện trên dây giảm $k$ lần, dẫn đến công suất hao phí $\Delta P$ giảm đi $k^{2}$ lần. **Chọn B**
+
+Câu 12. Tại một điểm bất kỳ trong không gian có sóng điện từ truyền qua theo một phương xác định, dao động của vectơ cường độ điện trường $\overrightarrow{E}$ và vectơ cảm ứng từ $\overrightarrow{B}$ luôn
+A. cùng phương và cùng pha với nhau.
+B. vuông phương và vuông pha với nhau.
+*C. vuông phương và cùng pha với nhau.
+D. vuông phương và ngược pha với nhau.
+Lời giải: Trong sóng điện từ (là sóng ngang), tại mọi điểm trên phương truyền sóng, hai vectơ $\overrightarrow{E}$ và $\overrightarrow{B}$ luôn vuông góc với nhau, vuông góc với phương truyền sóng, và dao động điều hòa cùng pha với nhau. **Chọn C**
+
+Câu 13. Một nguyên tử trung hòa điện có hạt nhân kí hiệu là $_{Z}^{A}X$. Phát biểu nào sau đây mô tả đúng cấu tạo của nguyên tử và hạt nhân này?
+A. Hạt nhân chứa $Z$ proton và $A$ neutron.
+B. Lớp vỏ nguyên tử có $A - Z$ electron chuyển động xung quanh hạt nhân.
+*C. Tổng số nucleon trong hạt nhân bằng $A$ và điện tích hạt nhân bằng $+ Ze$.
+D. Các đồng vị khác nhau của nguyên tố $X$ có cùng số neutron $N$ nhưng khác số proton $Z$.
+Lời giải: Hạt nhân $_{Z}^{A}X$ gồm $Z$ proton (mang điện tích $+ Ze$) và $N = A - Z$ neutron, tổng số nucleon là $A = Z + N$. Lớp vỏ nguyên tử trung hòa có $Z$ electron. Các đồng vị có cùng $Z$ (cùng vị trí trong bảng tuần hoàn) nhưng khác số neutron $N$ (nên khác số khối $A$). **Chọn C**
+
+Câu 14. Hình vẽ bên biểu diễn đồ thị số neutron $N$ theo số proton $Z$ của ba hạt nhân đồng vị của nguyên tố Carbon: $_{6}^{12}C$, $_{6}^{13}C$ và $_{6}^{14}C$. Nếu vẽ đồ thị sự phụ thuộc của số khối $A$ theo số neutron $N$ cho các đồng vị của cùng một nguyên tố bất kỳ, đồ thị đó sẽ nằm trên
+Hình: de/hinh/thaythanh-a24-h5.png
+A. một đường thẳng đi qua gốc tọa độ $O$.
+*B. một đường thẳng cắt trục tung $OA$ tại điểm có tung độ dương bằng $Z$
+C. một đường thẳng song song với trục hoành $ON$.
+D. một nhánh parabol hướng bề lõm lên trên.
+Lời giải: Các đồng vị của cùng một nguyên tố có cùng số proton $Z = hằng\ số$. Do $A = N + Z$, nên trên hệ tọa độ $(N,A)$, đồ thị biểu diễn $A$ theo $N$ là một đoạn/đường thẳng có hệ số góc bằng $1$ và cắt trục tung $OA$ tại giá trị $A = Z > 0$ (không đi qua gốc tọa độ). **Chọn B**
+
+Câu 15. Theo mẫu nguyên tử Rutherford và các thí nghiệm tán xạ, bán kính của hạt nhân nguyên tử so với bán kính của cả nguyên tử có tỉ lệ vào cỡ nào?
+*A. Bán kính hạt nhân nhỏ hơn bán kính nguyên tử khoảng $10^{4}$ đến $10^{5}$ lần.
+B. Bán kính hạt nhân nhỏ hơn bán kính nguyên tử khoảng $10$ lần.
+C. Bán kính hạt nhân xấp xỉ bằng một nửa bán kính nguyên tử.
+D. Mọi hạt nhân đều có bán kính bằng nhau, không phụ thuộc số khối $A$.
+Lời giải: Kích thước nguyên tử vào cỡ $10^{- 10}m$ ($1\backslash AA$), trong khi kích thước hạt nhân vào cỡ $10^{- 15}m$ đến $10^{- 14}m$ theo công thức $R = R_{0}A^{1/3}$. Như vậy bán kính hạt nhân nhỏ hơn bán kính nguyên tử khoảng $10^{4}$ đến $10^{5}$ lần. **Chọn A**
+
+Câu 16. Nhận xét nào sau đây đúng về khối lượng riêng của vật chất bên trong các hạt nhân nguyên tử khác nhau (xem hạt nhân là hình cầu bán kính $R = R_{0}A^{1/3}$ và khối lượng tỉ lệ với số khối $A$)?
+A. Hạt nhân càng nặng (số khối $A$ càng lớn) thì khối lượng riêng càng lớn.
+B. Hạt nhân nhẹ có khối lượng riêng lớn hơn hạt nhân nặng.
+*C. Mọi hạt nhân đều có khối lượng riêng xấp xỉ như nhau.
+D. Khối lượng riêng hạt nhân tỉ lệ nghịch với bình phương bán kính $R^{2}$.
+Lời giải: Thể tích hạt nhân là $V = \frac{4}{3}\pi R^{3} = \frac{4}{3}\pi R_{0}^{3}A$, tỉ lệ thuận với số khối $A$. Khối lượng hạt nhân $m \approx A.1u$ cũng tỉ lệ thuận với $A$. Do đó khối lượng riêng $\rho = \frac{m}{V} \approx \frac{1u}{\frac{4}{3}\pi R_{0}^{3}}$ gần như không đổi đối với mọi hạt nhân (vào cỡ $2,3.10^{17}{kg/m}^{3}$). **Chọn C**
+
+Câu 17. Một khung dây dẫn phẳng quay đều quanh trục đối xứng trong từ trường đều $\overrightarrow{B}$ vuông góc với trục quay. Đồ thị cường độ dòng điện cảm ứng $i(t)$ chạy trong khung dây kín có dạng như hình vẽ. Tại thời điểm ban đầu $t = 0$, vị trí của mặt phẳng khung dây so với vectơ cảm ứng từ $\overrightarrow{B}$ là
+Hình: de/hinh/thaythanh-a24-h6.png
+A. mặt phẳng khung dây vuông góc với đường sức từ $\overrightarrow{B}$.
+*B. mặt phẳng khung dây song song với đường sức từ $\overrightarrow{B}$.
+C. mặt phẳng khung dây hợp với đường sức từ một góc $45{^\circ}$.
+D. từ thông gửi qua khung dây đạt giá trị cực đại.
+Lời giải: Tại $t = 0$, cường độ dòng điện $i$ đạt giá trị cực đại $I_{0}$, suy ra suất điện động cảm ứng tức thời đạt cực đại $E_{0}$. Vì $e = - \frac{\Delta\Phi}{\Delta t}$ đạt cực đại khi từ thông $\Phi = 0$ (lúc tốc độ biến thiên từ thông lớn nhất), tức là vectơ pháp tuyến vuông góc với $\overrightarrow{B}$, hay mặt phẳng khung dây đang song song với các đường sức từ $\overrightarrow{B}$. **Chọn B**
+
+Câu 18. Hai bình kín có cùng thể tích chứa hai loại khí lí tưởng khác nhau (bình 1 chứa khí Heli $_{2}^{4}{He}$, bình 2 chứa khí Nitơ) ở cùng nhiệt độ và áp suất. Kết luận nào sau đây là đúng?
+A. Khối lượng khí trong hai bình bằng nhau.
+*B. Động năng trung bình tịnh tiến của mỗi phân tử khí ở hai bình bằng nhau.
+C. Tốc độ căn quân phương của phân tử khí Nitơ lớn hơn phân tử khí Heli.
+D. Số phân tử khí trong bình Nitơ nhiều gấp $7$ lần trong bình Heli.
+Lời giải: Cùng thể tích, nhiệt độ và áp suất suy ra số mol $n = \frac{pV}{RT}$ và số phân tử $N$ ở hai bình bằng nhau (loại D). Khối lượng khác nhau vì khối lượng mol khác nhau (loại A). Động năng tịnh tiến trung bình $\overline{E_{đ}} = \frac{3}{2}kT$ chỉ phụ thuộc nhiệt độ tuyệt đối $T$ nên ở hai bình bằng nhau (chọn B).
+Do khối lượng phân tử $N_{2}$ lớn hơn $He$ nên tốc độ căn quân phương của $N_{2}$ nhỏ hơn (loại C). **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh làm thí nghiệm xác định nhiệt dung riêng của nước bằng nhiệt lượng kế điện có nhiệt kế và dây điện trở đun nóng nối với nguồn điện một chiều không đổi như hình vẽ. Giả thuyết ban đầu của nhóm là: "Toàn bộ điện năng tiêu thụ trên dây điện trở chuyển hoàn toàn thành nhiệt lượng làm tăng nhiệt độ của nước, nên đồ thị nhiệt độ $T$ theo thời gian đun $t$ phải là đường thẳng có độ dốc không đổi". Khi tiến hành đo thực tế, nhóm thu được đường thực nghiệm (nét đứt) nằm thấp hơn và cong dần xuống dưới so với đường lí thuyết (nét liền).
+Hình: de/hinh/thaythanh-a24-h7.png
+a) Biến độc lập được nhóm học sinh thay đổi và theo dõi trong thí nghiệm là thời gian đun $t$, còn biến phụ thuộc là nhiệt độ $T$ của nước. (Đ)
+b) Sự sai lệch giữa đường thực nghiệm và đường lí thuyết chứng tỏ giả thuyết ban đầu của nhóm là chính xác hoàn toàn. (S)
+c) Nguyên nhân chính làm đường thực nghiệm cong khi nhiệt độ tăng cao là do tốc độ truyền nhiệt (hao phí) ra môi trường tăng lên theo độ chênh lệch nhiệt độ giữa nước và phòng. (Đ)
+d) Nếu sử dụng kết quả thực nghiệm để tính nhiệt dung riêng của nước thì giá trị tính được sẽ nhỏ hơn giá trị thực tế. (S)
+Lời giải: a) Đúng: Nhóm học sinh chủ động theo dõi theo các mốc thời gian đun $t$ (biến độc lập) để đo sự thay đổi tương ứng của nhiệt độ $T$ (biến phụ thuộc).
+b) Sai: Đường thực nghiệm không trùng với đường thẳng lí thuyết (bị cong và nằm thấp hơn), điều này bác bỏ giả thuyết "toàn bộ điện năng chuyển hoàn toàn cho nước" --- thực tế có sự tỏa nhiệt hao phí ra vỏ bình và môi trường.
+c) Đúng: Theo định luật làm nguội Newton, tốc độ tỏa nhiệt ra môi trường tỉ lệ với độ chênh lệch nhiệt độ $\Delta T$ giữa nhiệt lượng kế và không khí xung quanh. Càng đun lâu, nước càng nóng hơn phòng nên nhiệt hao phí trên mỗi giây càng lớn, khiến nhiệt độ tăng chậm dần (độ dốc đồ thị giảm).
+d) Sai: Theo công thức $c = \frac{P.t}{m\Delta T_{thực}}$, do có hao phí nên độ tăng nhiệt độ thực tế $\Delta T_{thực}$ nhỏ hơn lí thuyết, dẫn đến mẫu số nhỏ hơn và giá trị nhiệt dung riêng $c$ tính được sẽ **lớn hơn** giá trị thực tế.
+
+Câu 2. Một lượng khí lí tưởng xác định thực hiện chu trình biến đổi trạng thái khép kín $A \rightarrow B \rightarrow C \rightarrow A$ được biểu diễn trên hệ tọa độ áp suất $p$ -- nhiệt độ tuyệt đối $T$ như hình vẽ, trong đó đoạn $AB$ có đường kéo dài đi qua gốc tọa độ $O$.
+Hình: de/hinh/thaythanh-a24-h8.png
+a) Quá trình $A \rightarrow B$ là quá trình giãn nở đẳng tích và khí nhận nhiệt lượng. (S)
+b) Trong quá trình $B \rightarrow C$, mật độ phân tử khí giảm đi khi chuyển từ trạng thái $B$ sang trạng thái $C$. (Đ)
+c) Trong quá trình $C \rightarrow A$, khối khí nhận công từ bên ngoài và tỏa nhiệt lượng ra môi trường. (Đ)
+d) Động năng trung bình của các phân tử khí ở trạng thái $B$ bằng động năng trung bình của chúng ở trạng thái $C$. (Đ)
+Lời giải: a) Sai: Đường kéo dài $AB$ đi qua gốc $O$ trên đồ thị $p - T$ là quá trình đẳng tích (thể tích không đổi, không có sự giãn nở).
+b) Đúng: Quá trình $B \rightarrow C$ là quá trình đẳng nhiệt ($T = hằng\ số$) có áp suất $p$ giảm nên thể tích $V$ tăng lên. Do số phân tử không đổi mà thể tích tăng, mật độ phân tử khí giảm đi.
+c) Đúng: Quá trình $C \rightarrow A$ là quá trình đẳng áp ($p = hằng\ số$) có nhiệt độ $T$ giảm nên thể tích $V$ giảm (khí bị nén, nhận công $A > 0$) và nội năng giảm ($\Delta U < 0$). Từ $\Delta U = A + Q \Rightarrow Q = \Delta U - A < 0$, khí tỏa nhiệt.
+d) Đúng: Trạng thái $B$ và trạng thái $C$ có cùng nhiệt độ tuyệt đối $T$, mà động năng trung bình của phân tử khí lí tưởng chỉ phụ thuộc vào $T$ nên chúng bằng nhau.
+Hình: de/hinh/thaythanh-a24-h9.png
+
+Câu 3. Để kiểm tra giả thuyết "Lực từ tác dụng lên đoạn dây dẫn mang dòng điện đặt vuông góc với đường sức từ tỉ lệ thuận với cường độ dòng điện chạy qua dây", một học sinh đặt một nam châm chữ U lên đĩa của cân điện tử (đã bấm nút trừ bì về số $0$) rồi đặt một đoạn dây dẫn thẳng nằm ngang cố định bằng giá đỡ cách điện xuyên qua khoảng giữa hai cực nam châm (hình vẽ). Khi đóng khóa K để dòng điện $I$ chạy qua dây theo chiều đi vào mặt phẳng hình vẽ, học sinh quan sát số chỉ của cân.
+a) Trong khoảng không gian giữa hai cực của nam châm, vectơ cảm ứng từ $\overrightarrow{B}$ hướng từ cực $N$ sang cực $S$ và lực từ tác dụng lên đoạn dây dẫn hướng thẳng đứng xuống dưới. (Đ)
+b) Theo định luật III Newton, lực từ do nam châm tác dụng lên dây dẫn hướng xuống sẽ kéo theo phản lực do dây dẫn tác dụng lên nam châm hướng thẳng đứng lên trên. (Đ)
+c) Khi dòng điện có chiều đi vào mặt phẳng hình vẽ như trên, số chỉ của cân điện tử sẽ hiển thị giá trị âm (hoặc giảm đi so với lúc chưa có dòng điện). (Đ)
+d) Nếu xoay giá đỡ sao cho đoạn dây dẫn hợp với vectơ cảm ứng từ $\overrightarrow{B}$ một góc nhọn (giữ nguyên cường độ dòng điện và chiều dài đoạn dây nằm trong từ trường), độ lớn số chỉ của cân sẽ tăng. (S)
+Lời giải: a) Đúng: Đường sức từ hướng từ cực $N$ sang cực $S$ (từ trái sang phải). Áp dụng quy tắc bàn tay trái (lòng bàn tay hướng sang trái đón đường sức từ, bốn ngón tay hướng vào trong mặt phẳng hình vẽ theo chiều dòng điện), ngón cái choãi ra chỉ chiều lực từ $\overrightarrow{F}$ hướng thẳng đứng xuống dưới.
+b) Đúng: Dây dẫn được giữ cố định bởi giá đỡ, lực từ tác dụng lên dây hướng xuống nên phản lực do dây tác dụng ngược lại lên nam châm (đặt trên cân) hướng thẳng đứng lên trên, làm giảm áp lực của nam châm lên đĩa cân.
+c) Đúng: Vì đã bấm trừ bì về $0$ trước khi đóng khóa K, khi có lực nâng nam châm hướng lên, đĩa cân chịu lực nén nhỏ hơn lúc đầu nên số chỉ cân giảm đi (hiển thị giá trị âm).
+d) Sai: Độ lớn lực từ tỉ lệ với $sin\alpha$, trong đó $\alpha$ là góc hợp bởi dây dẫn và vectơ cảm ứng từ $\overrightarrow{B}$. Khi giảm $\alpha$ từ $90{^\circ}$ xuống góc nhọn, $sin\alpha$ giảm làm lực từ giảm, do đó độ lớn số chỉ của cân sẽ **giảm đi**.
+Hình: de/hinh/thaythanh-a24-h10.png
+
+Câu 4. Hình vẽ bên mô phỏng bố trí thí nghiệm tán xạ hạt $\alpha$ của Geiger--Marsden dưới sự hướng dẫn của Rutherford nhằm kiểm tra giả thuyết về cấu trúc nguyên tử: chùm hạt $\alpha$ hẹp bắn vào lá vàng cực mỏng trong buồng chân không, một đầu dò phát hiện hạt $\alpha$ có thể quay quanh tâm lá vàng theo góc tán xạ $\theta$.
+a) Thí nghiệm bắt buộc phải thực hiện trong buồng chân không để tránh việc hạt $\alpha$ va chạm và bị hấp thụ hoặc tán xạ bởi các phân tử không khí trước khi tới lá vàng và đầu dò. (Đ)
+b) Lá vàng được dát cực mỏng nhằm mục đích đảm bảo mỗi hạt $\alpha$ trung bình chỉ tương tác đáng kể với tối đa một hạt nhân nguyên tử vàng khi đi qua. (Đ)
+c) Theo mô hình "bánh pudding mận" của Thomson (điện tích dương phân bố đều khắp nguyên tử), đầu dò đặt ở góc tán xạ lớn ($\theta > 90{^\circ}$) vẫn phải ghi nhận được rất nhiều hạt $\alpha$ bật ngược trở lại. (S)
+d) Thực tế đầu dò ghi nhận số hạt $\alpha$ đập vào giảm rất nhanh khi góc tán xạ $\theta$ tăng dần, phù hợp với giả thuyết lực đẩy tĩnh điện của một hạt nhân tích điện dương rất nhỏ. (Đ)
+Lời giải: a) Đúng: Hạt $\alpha$ có khả năng ion hóa mạnh và quãng chạy ngắn trong không khí, nên buồng chân không giúp loại bỏ nhiễu do va chạm với phân tử khí.
+b) Đúng: Lá vàng đủ mỏng để tránh hiện tượng tán xạ nhiều lần liên tiếp qua nhiều lớp nguyên tử, giúp phép đo phản ánh đúng tương tác đơn lẻ.
+c) Sai: Theo mô hình Thomson, điện tích dương trải đều trên toàn bộ kích thước nguyên tử nên điện trường cực đại bên trong nguyên tử quá yếu, không đủ sức làm hạt $\alpha$ năng lượng lớn lệch góc $\theta > 90{^\circ}$. Chính vì thực nghiệm ghi nhận được các hạt lệch góc lớn đã bác bỏ mô hình Thomson.
+d) Đúng: Phân bố góc tán xạ tuân theo công thức tán xạ Rutherford, giảm mạnh theo $\frac{1}{\sin^{4}(\theta/2)}$, khẳng định sự tồn tại của hạt nhân mang điện tích dương rất nhỏ ở tâm nguyên tử.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Khối lượng nước nóng ở $80{^\circ}C$ cần sử dụng để pha trộn là bao nhiêu kg?
+Đáp án: 200
+Lời giải: Gọi $m_{1}(kg)$ là khối lượng nước nóng cần dùng, khi đó khối lượng nước lạnh là $m_{2} = 560 - m_{1}(kg)$.
+Nhiệt lượng do nước nóng tỏa ra khi hạ từ $80{^\circ}C$ xuống $40{^\circ}C$: $Q_{tỏa} = m_{1}c(80 - 40) = 40cm_{1}$.
+Vì hao phí ra môi trường chiếm $10\%$ của $Q_{tỏa}$, nhiệt lượng nước lạnh thu vào để tăng từ $20{^\circ}C$ lên $40{^\circ}C$ là: $Q_{thu} = 0,9Q_{tỏa} \Rightarrow (560 - m_{1})c(40 - 20) = 0,9.40cm_{1}$
+$\Rightarrow 20(560 - m_{1}) = 36m_{1} \Rightarrow m_{1} = 200kg$.
+Đáp án: 200
+
+Câu 2. Lượng nước nóng $80{^\circ}C$ nói trên được đun từ nước lạnh ban đầu $20{^\circ}C$ bằng một nồi hơi điện có công suất $21kW$ với hiệu suất chuyển hóa điện năng thành nhiệt năng cho nước là $80\%$. Thời gian tối thiểu để nồi hơi điện đun nóng lượng nước nói trên từ $20{^\circ}C$ lên $80{^\circ}C$ là bao nhiêu phút?
+Đáp án: 50
+Lời giải: Nhiệt lượng có ích cần cung cấp để đun $200kg$ nước từ $20{^\circ}C$ lên $80{^\circ}C$ là:
+$Q_{ích} = m_{1}c(80 - 20) = 200.4200.60 = 5,04.10^{7}J$.
+Công suất nhiệt có ích của nồi hơi là: $P_{ích} = H.P = 0,8.21000 = 16800W$.
+Thời gian đun cần thiết: $t = \frac{Q_{ích}}{P_{ích}} = \frac{5,04.10^{7}}{16800} = 3000s = 50phút$.
+Đáp án: 50
+Nội dung câu 3 và 4: Một đoàn khảo sát địa chất tiến vào một khu mỏ quặng sắt và phát hiện cực Bắc ($N$) của chiếc la bàn đặt nằm ngang bị quay ngược chiều kim đồng hồ một góc $37{^\circ}$ so với hướng chính Bắc ban đầu (hình vẽ). Biết thành phần trong mặt phẳng nằm ngang của cảm ứng từ từ trường Trái Đất tại khu vực đó là $B_{0} = 40\mu T$.
+Hình: de/hinh/thaythanh-a24-h11.png
+
+Câu 3. Giá trị nhỏ nhất của cảm ứng từ do khu mỏ quặng sinh ra trong mặt phẳng nằm ngang là bao nhiêu $\mu T$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 24
+Lời giải: Cảm ứng từ tổng hợp tại vị trí đặt la bàn là ${\overrightarrow{B}}_{th} = {\overrightarrow{B}}_{0} + {\overrightarrow{B}}_{mỏ}$, có phương hợp với ${\overrightarrow{B}}_{0}$ góc $37{^\circ}$.
+Theo quy tắc tam giác vectơ (xem hình minh họa), độ lớn $B_{mỏ}$ đạt giá trị nhỏ nhất khi ${\overrightarrow{B}}_{mỏ}\bot{\overrightarrow{B}}_{th}$.
+Khi đó: $B_{mỏ,min} = B_{0}\sin 37{^\circ} = 40.sin37{^\circ} \approx 24\mu T$.
+Đáp án: 24
+Hình: de/hinh/thaythanh-a24-h12.png
+
+Câu 4. Để cấp điện liên tục cho thiết bị đo đặt tại khu mỏ, đoàn sử dụng máy phát điện xoay chiều công suất phát $P = 20kW$, truyền đi với điện áp hiệu dụng nơi phát $U = 2kV$ (u và i cùng pha) trên đường dây dẫn có tổng điện trở $R_{d} = 15\Omega$. Hiệu suất truyền tải điện năng trên đường dây cấp điện cho thiết bị đo của đoàn khảo sát bằng bao nhiêu phần trăm ($\%$)?
+Đáp án: 92,5
+Lời giải: Cường độ dòng điện hiệu dụng trên đường dây truyền tải: $I = \frac{P}{U} = \frac{20000}{2000} = 10A$.
+Công suất hao phí trên đường dây: $\Delta P = I^{2}R_{d} = 10^{2}.15 = 1500W = 1,5kW$.
+Công suất tiêu thụ $P_{tt} = P - \mathrm{\Delta}P = 20 - 1,5 = 18,5$ kW
+Hiệu suất truyền tải điện năng: $H = \frac{P_{tt}}{P} = \frac{18,5}{20} = 0,925 = 92,5\%$.
+Đáp án: 92,5
+Nội dung câu 5 và 6: Trong nghiên cứu cấu trúc hạt nhân và phổ khối lượng của nguyên tố đồng ($Z = 29$), người ta đo được đồng tự nhiên gồm hai đồng vị bền là$\ _{29}^{63}Cu$ (có khối lượng nguyên tử $62,93u$) và$\ _{29}^{65}Cu$ (có khối lượng nguyên tử $64,93u$), với khối lượng nguyên tử trung bình là $63,55u$.
+
+Câu 5. Phần trăm số nguyên tử của đồng vị $\ _{29}^{63}Cu$ trong đồng tự nhiên là bao nhiêu $\%$?
+Đáp án: 69
+Lời giải: Gọi $x$ là tỉ lệ số nguyên tử của đồng vị $\ _{29}^{63}Cu$ ($0 < x < 1$), tỉ lệ của $\ _{29}^{65}Cu$ là $1 - x$.
+Theo công thức khối lượng nguyên tử trung bình:
+$62,93x + 64,93(1 - x) = 63,55 \Rightarrow 2,00x = 1,38 \Rightarrow x = 0,69 = 69\%$.
+Đáp án: 69
+
+Câu 6. Khối lượng riêng của vật chất hạt nhân$\ _{29}^{64}Cu$ (coi khối lượng hạt nhân xấp xỉ bằng $64u$) có giá trị bằng $a.10^{17}{kg/m}^{3}$. Biết $R = R_{0}A^{1/3}$ với $R_{0} = 1,2.10^{- 15}\text{~m}$. Giá trị của $a$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 2,3
+Lời giải: Khối lượng riêng của hạt nhân là:
+$\rho = \frac{m}{V} = \frac{A.1u}{\frac{4}{3}\pi R_{0}^{3}A} = \frac{1,66.10^{- 27}}{\frac{4}{3}.\pi.\left( 1,2.10^{- 15} \right)^{3}} \approx 2,3.10^{17}{kg/m}^{3}$.
+Đáp án: 2,3

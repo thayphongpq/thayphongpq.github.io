@@ -1,0 +1,246 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG VIỆT YÊN SỐ 2 - BẮC NINH
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Biến đổi khí hậu là sự thay đổi lâu dài về nhiệt độ và các hình thái thời tiết kể từ năm 1800 tới nay, nguyên nhân chính gây ra biến đổi khí hậu là do các hoạt động của con người, đặc biệt liên quan đến việc đốt các nhiên liệu hóa thạch như than đá, dầu mỏ, khí đốt, làm tăng lượng khí nhà kính, từ đó làm tăng nhiệt độ Trái Đất. Với tốc độ như hiện nay, nhiều tỉnh ven biển của Việt Nam sẽ bị xâm nhập mặn, diện tích đất sẽ bị ngập mặn tăng lên. Hãy cho biết nguyên nhân chính tại sao khi nhiệt độ Trái Đất tăng lên, mực nước biển sẽ dâng cao.
+A. Nhiệt độ Trái Đất tăng lên làm cho mưa nhiều hơn nên làm mực nước biển dâng cao.
+B. Nhiệt độ Trái Đất tăng lên làm cho thủy triều dâng cao hơn.
+*C. Nhiệt độ Trái Đất tăng lên làm cho một lượng băng ở các vùng cực cũng sẽ tan chảy, làm mực nước biển dâng cao.
+D. Nhiệt độ Trái Đất tăng lên làm cho nước bay hơi chậm hơn nên mực nước biển dâng cao.
+Lời giải: Khi nhiệt độ Trái Đất tăng lên, băng ở các vùng cực tan chảy (kết hợp với sự giãn nở vì nhiệt của nước biển) làm mực nước biển dâng cao. **Chọn C**
+
+Câu 2. Hãy tìm câu sai trong các câu sau.
+A. Nhiệt độ của một vật phụ thuộc vào tốc độ chuyển động của các phân tử cấu tạo nên vật.
+B. Nhiệt độ cho biết trạng thái cân bằng nhiệt của các vật tiếp xúc nhau và chiều truyền nhiệt năng.
+*C. Nhiệt độ của một vật là số đo nội năng của vật đó.
+D. Nhiệt độ là đại lượng dùng để mô tả mức độ nóng, lạnh của vật.
+Lời giải: Phát biểu sai là "Nhiệt độ của một vật là số đo nội năng của vật đó" vì nhiệt độ chỉ là số đo động năng trung bình của chuyển động nhiệt của các phân tử, còn nội năng phụ thuộc vào cả nhiệt độ và thể tích của vật. **Chọn C**
+
+Câu 3. Lượng nước sôi có trong một chiếc ấm có khối lượng $m$. Đun nước tới nhiệt độ sôi, dưới áp suất khí quyển bằng 1 atm. Cho nhiệt hóa hơi riêng của nước là $2,{3.10}^{6}\text{ }J/kg$. Nhiệt lượng cần thiết để có $m^{'} =$ 100 g nước hóa thành hơi là
+A. 460 J.
+*B. 230 kJ.
+C. 690 J.
+D. 320 J.
+Lời giải: Nhiệt lượng cần thiết để $m' = 100\text{~g} = 0,1\text{~kg}$ nước sôi hóa thành hơi hoàn toàn là
+$Q = L.m^{'} = 2,3.10^{6}.0,1 = 2,3.10^{5}\text{~J} = 230\text{~kJ}$. **Chọn B**
+
+Câu 4. Khi dùng nhiệt kế thuỷ ngân để đo nhiệt độ của chính cơ thể mình, người ta phải thực hiện các thao tác sau (chưa được sắp xếp theo đúng thứ tự):
+**a)** Dùng bông lau sạch thân và bầu nhiệt kế
+**b)** Đặt nhiệt kế vào nách trái, rồi kẹp cánh tay lại để giữ nhiệt kế
+**c)** Lấy nhiệt kế ra khỏi nách để đọc nhiệt kế
+**d)** Kiểm tra xem thủy ngân đã tụt xuống bầu nhiệt kế chưa; Nếu chưa thì vẩy nhiệt kế cho thủy ngân tụt xuống
+Hãy sắp xếp các thao tác trên theo thứ tự hợp lí nhất:
+A. d, b, c, a
+B. a, b, c, d
+*C. d, a, b, c
+D. b, a, c, d
+Lời giải: Thứ tự thao tác hợp lí khi đo nhiệt độ cơ thể bằng nhiệt kế thủy ngân là: Kiểm tra và vẩy cho thủy ngân tụt xuống bầu (d) $\rightarrow$ Dùng bông lau sạch thân và bầu nhiệt kế (a) $\rightarrow$ Đặt nhiệt kế vào nách trái rồi kẹp cánh tay lại (b) $\rightarrow$ Lấy nhiệt kế ra khỏi nách để đọc kết quả (c). **Chọn C**
+
+Câu 5. Cho hai vật có nhiệt độ khác nhau tiếp xúc với nhau. Năng lượng nhiệt được truyền từ
+*A. Vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+B. Vật ở trên cao sang vật ở dưới thấp.
+C. Vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn.
+D. Vật ở dưới thấp sang vật ở trên cao.
+Lời giải: Khi hai vật có nhiệt độ khác nhau tiếp xúc nhau, năng lượng nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. **Chọn A**
+
+Câu 6. Điều nào sau đây không đúng khi nói về cấu tạo chất.
+A. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử.
+B. Giữa các phân tử có lực hút và lực đẩy gọi chung là lực liên kết phân tử.
+C. Các phân tử chuyển động không ngừng, các phân tử chuyển động càng nhanh thì nhiệt độ của vật càng cao.
+*D. Giữa các phân tử có lực hút và lực đẩy, lực hút luôn lớn hơn lực đẩy.
+Lời giải: Phát biểu không đúng là "Giữa các phân tử có lực hút và lực đẩy, lực hút luôn lớn hơn lực đẩy" vì khi khoảng cách giữa các phân tử rất nhỏ (nhỏ hơn $r_{0}$), lực đẩy có độ lớn lớn hơn lực hút. **Chọn D**
+
+Câu 7. Giả sử cung cấp cho vật một công 500 J nhưng nhiệt lượng bị thất thoát ra môi trường là 200 J. Nội năng của vật tăng hay giảm bao nhiêu?
+A. Giảm 200 J.
+*B. Tăng 300 J.
+C. Giảm 300 J.
+D. Tăng 200 J.
+Lời giải: Vật nhận công $A = 500\text{~J}$ và truyền nhiệt lượng ra môi trường $Q = - 200\text{~J}$. Độ biến thiên nội năng của vật là $\Delta U = A + Q = 500 - 200 = 300\text{~J} > 0$, tức nội năng tăng $300\text{~J}$. **Chọn B**
+
+Câu 8. Đơn vị đo nhiệt độ trong hệ đo lường SI là
+A. Celsius (°C).
+B. Fahrenheit ( $\ ^{0}\text{ }F$ ).
+*C. Kelvin (K).
+D. Jun(J).
+Lời giải: Đơn vị đo nhiệt độ trong hệ đo lường SI là Kelvin ($\text{K}$). **Chọn C**
+
+Câu 9. Trong thí nghiệm đo nhiệt hoá hơi riêng của nước như sách giáo khoa, việc sử dụng công thức $L_{H_{2}0} = \frac{P\left( \tau_{Q} - \tau_{P} \right)}{m_{P} - m_{Q}}$ làm cho giá trị của nhiệt hoá hơi riêng tính được sẽ
+*A. Lớn hơn thực tế vì chưa tính đến hao phí năng lượng.
+B. Nhỏ hơn thực tế vì chưa tính đến hao phí năng lượng.
+C. Lớn hơn thực tế vì khối lượng nước bị giảm trong quá trình hoá hơi.
+D. Nhỏ hơn thực tế vì mở nắp bình làm mất nhiệt lượng trong bình.
+Lời giải: Trong thí nghiệm đo nhiệt hóa hơi riêng của nước, một phần điện năng $\mathcal{P}\left( \tau_{Q} - \tau_{P} \right)$ bị hao phí ra môi trường xung quanh nên điện năng cung cấp lớn hơn nhiệt lượng thực tế làm nước hóa hơi, dẫn đến giá trị $L_{\text{H}_{2}\text{O}}$ tính theo công thức lớn hơn thực tế vì chưa tính đến hao phí năng lượng. **Chọn A**
+
+Câu 10. Hiện tượng vào mùa đông ở các nước vùng băng tuyết thường xảy ra sự cố vỡ đường ống nước là do
+*A. thể tích nước khi đông đặc tăng lên gây ra áp lực lớn lên thành ống.
+B. tuyết rơi nhiều đè nặng thành ống.
+C. trời lạnh làm đường ống bị cứng giòn và rạn nứt.
+D. các phương án đưa ra đều sai.
+Lời giải: Khi nước đông đặc thành băng, thể tích của nó tăng lên (khoảng $9\%$), gây áp lực rất lớn lên thành ống dẫn đến vỡ đường ống nước. **Chọn A**
+
+Câu 11. Một vật đang được làm lạnh sao cho thể tích của vật không thay đổi. Nội năng của vật
+A. tăng lên.
+B. tăng lên rồi giảm đi.
+*C. giảm đi.
+D. không thay đổi.
+Lời giải: Vật được làm lạnh mà thể tích không đổi ($A = 0$, $Q < 0$) nên nội năng của vật giảm đi.
+**Chọn C**
+
+Câu 12. Trong hệ thống làm mát của động cơ đốt trong (như ô tô), người ta thường dùng nước làm chất lỏng tuần hoàn để hấp thụ nhiệt lượng từ thân máy, sau đó mang tới két tản nhiệt để tỏa ra môi trường. Đặc tính vật lí nào sau đây của nước đóng vai trò quan trọng nhất trong ứng dụng này?
+A. Độ nhớt thấp.
+B. Nhiệt độ hóa hơi lớn.
+*C. Nhiệt dung riêng lớn.
+D. Khối lượng riêng nhỏ.
+Lời giải: Nước có nhiệt dung riêng lớn nên có khả năng hấp thụ một nhiệt lượng lớn từ động cơ mà nhiệt độ của nước không tăng lên quá cao. **Chọn C**
+
+Câu 13. Khi truyền cùng một nhiệt lượng cho hai vật có cùng khối lượng được làm từ hai chất khác nhau, trong điều kiện không xảy ra sự chuyển thể, phát biểu nào sau đây là đúng?
+*A. Vật được làm từ chất có nhiệt dung riêng nhỏ hơn có độ biến thiên nhiệt độ lớn hơn.
+B. Vật được làm từ chất có nhiệt dung riêng nhỏ hơn có độ biến thiên nhiệt độ nhỏ hơn.
+C. Hai vật không thay đổi nhiệt độ.
+D. Hai vật có độ biến thiên nhiệt độ bằng nhau.
+Lời giải: Ta có $Q = mc\Delta T \Rightarrow \Delta T = \frac{Q}{mc}$. Khi $Q$ và $m$ giống nhau, vật làm từ chất có nhiệt dung riêng $c$ nhỏ hơn sẽ có độ biến thiên nhiệt độ $\Delta T$ lớn hơn. **Chọn A**
+
+Câu 14. Khi đặt vật X tiếp xúc nhiệt với vật Y và có sự truyền nhiệt từ vật Y sang vật X, phát biểu nào sau đây là đúng?
+A. Vật Y chứa nhiều nhiệt lượng hơn vật X.
+*B. Vật X và vật Y đều không chứa nhiệt lượng.
+C. Vật X chứa rất ít nhiệt lượng.
+D. Vật X chứa rất nhiều nhiệt lượng.
+Lời giải: Nhiệt lượng chỉ là số đo phần năng lượng nhiệt được truyền từ vật này sang vật khác trong quá trình truyền nhiệt; một vật chỉ có nội năng chứ không "chứa" nhiệt lượng, nên cả vật X và vật Y đều không chứa nhiệt lượng. **Chọn B**
+
+Câu 15. Một động cơ hơi nước cần một nồi hơi "súp de" để đun nước sôi tạo hơi. Việc giãn nở của hơi tạo áp lực đẩy lên pit-tông hay các cánh turbine, khi đó chuyển động thẳng được chuyển thành chuyển động quay để quay bánh xe hay truyền động cho các bộ phận cơ khí khác. Động cơ này có nguyên tắc hoạt động dựa trên.
+A. Định luật Jun Len xơ.
+*B. Định luật I của nhiệt động lực học.
+C. Định luật II Newton.
+D. Mô hình động học phân tử về cấu tạo chất.
+Lời giải: Động cơ hơi nước chuyển hóa năng lượng nhiệt thành cơ năng, hoạt động dựa trên nguyên tắc của Định luật I nhiệt động lực học. **Chọn B**
+
+Câu 16. Nhiệt dung riêng của rượu là 2500 J/(kg.K). Điều đó có nghĩa là gì.
+A. 1 kg rượu bị đông đặc thì giải phóng nhiệt lượng là 2500 J.
+B. Nhiệt lượng có trong 1 kg chất ấy ở nhiệt độ bình thường.
+*C. Để nâng 1 kg rượu tăng lên 1 °C ta cần cung cấp cho nó nhiệt lượng là 2500 J
+D. Để nâng 1 kg rượu lên nhiệt độ bay hơi ta phải cung cấp cho nó một nhiệt lượng là 2500 J
+Lời giải: Nhiệt dung riêng của rượu là $2500\text{~J/(kg.K)}$ có nghĩa là để nâng $1\text{~kg}$ rượu tăng thêm $1\ ^{\circ}\text{C}$ (hoặc $1\text{~K}$) cần cung cấp nhiệt lượng là $2500\text{~J}$. Ch**ọn C**
+
+Câu 17. Tính nhiệt lượng Q cần cung cấp để làm nóng chảy 500 g nước đá ở 0°C. Biết nhiệt nóng chảy riêng của nước đá bằng ${3,34.10}^{5}\text{ }J/kg$.
+A. $Q =$ 167 J.
+B. $Q =$ 167.10$^{6}$ J.
+C. $Q =$ 127.10$^{8}$ J.
+*D. $Q =$ 167 kJ.
+Lời giải: Nhiệt lượng cần cung cấp để làm nóng chảy $m = 500\text{~g} = 0,5\text{~kg}$ nước đá ở $0\ ^{\circ}\text{C}$ là
+$Q = \lambda m = 3,34.10^{5}.0,5 = 167.10^{3}\text{~J} = 167\text{~kJ}$. **Chọn D**
+
+Câu 18. Nhiệt dung riêng của một chất đang không ở trạng thái chuyển thể phụ thuộc vào
+*A. Thể hiện tại của chất đó (rắn, lỏng, khí).
+B. Nhiệt độ hiện tại của chất đó.
+C. Khối lượng của chất đó.
+D. Nhiệt độ môi trường.
+Lời giải: Nhiệt dung riêng của một chất (khi không ở trạng thái chuyển thể) phụ thuộc vào thể hiện tại (rắn, lỏng, khí) của chất đó. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Thí nghiệm thực hành đo nhiệt nóng chảy riêng của nước đá. Cho nước đá có khối lượng 0,02 kg vào bình nhiệt lượng kế sao cho dây điện trở chìm trong nước đá. Bật biến thế nguồn ở 11,15 W. Kết quả đo được ở bảng:
+a) Sau 600 s từ lúc bắt đầu thí nghiệm nước đá tan hết. (S)
+b) Nhiệt độ ban đầu của nước đá là 0°C. (Đ)
+c) Nhiệt nóng chảy riêng của nước đá là ${3,345.10}^{5}\text{ }J/kg$. (S)
+d) Nhiệt dung riêng của nước là 4520 J/(kg.K). (Đ)
+Lời giải: a) Sai: Gọi thời gian nước đá tan hết là $\tau_{M}$
+$\left{ \begin{aligned}
+& P.\left( 720 - \tau_{M} \right) = mc.1,6
+& P.(840 - 720) = mc.(16,4 - 1,6)
+\end{aligned} \right.\  \Rightarrow \frac{720 - \tau_{M}}{840 - 720} = \frac{1,6}{16,4 - 1,6} \Rightarrow \tau_{M} \approx 707s$
+b) Đúng: Tại thời điểm ban đầu $\tau = 0\text{~s}$, nhiệt độ của nước đá là $0\ ^{\circ}\text{C}$.
+c) Sai: $P.\tau_{M} = m\lambda$ ⇒$\ 11,15.707 = 0,02.\lambda$ ⇒ $\lambda \approx {3,9.10}^{5}$ J/kg (hơi lệch so với thực tế)
+d) Đúng: $11,15.(840 - 720) = 0,02.c.(16,4 - 1,6)$ ⇒ $c \approx 4520$ J/(kg.K)
+Hình: de/hinh/thithu-viet-yen2-bacninh-h1.png
+
+Câu 2. Để tìm hiểu sự truyền năng lượng nhiệt giữa các vật, một nhóm học sinh đã chuẩn bị một số dụng cụ thí nghiệm gồm:
+01 cốc nhôm;
+01 cốc thủy tinh (loại lớn chứa được cốc nhôm);
+02 nhiệt kê điện tử;
+01 bình đựng nước nóng;
+01 bình đựng nước lạnh cùng nhiệt độ với môi trường nơi làm thí nghiệm.
+Nhóm đã tiến hành hai thí nghiệm như sau:
+Thí nghiệm 1: Đổ nước từ bình nước lạnh vào cốc nhôm và cốc thủy tinh rồi dùng hai nhiệt kế đồng thời đo nhiệt độ nước trong hai cốc (lúc $t = 0$). Sau đó, đặt cốc nhôm vào trong cốc thủy tinh sao cho nước của cốc thủy tinh không tràn vào cốc nhôm, đồng thời đo nhiệt độ nước trong hai cốc và ghi số liệu từ hai nhiệt kế vào các thời điểm cách nhau 2 phút.
+Thí nghiệm 2: Đưa cốc nhôm ra khỏi cốc thủy tinh và thay nước trong cốc thủy tinh bằng nước nóng còn nước trong cốc nhôm vẫn giữ nguyên. Đo đồng thời nhiệt độ nước trong hai cốc (lúc $t = 0$). Sau đó lại đặt cốc nhôm chứa nước lạnh vào cốc thủy tinh chứa nước nóng sao cho nước từ cốc thủy tinh không tràn vào cốc nhôm, đồng thời đo nhiệt độ nước trong hai cốc và ghi số liệu từ hai nhiệt kế vào các thời điểm cách nhau 2 phút.
+a) Kết quả thí nghiệm 1 cho thấy, khi nước ở hai cốc có cùng một nhiệt độ thì không có sự truyền năng lượng nhiệt giữa chúng. (Đ)
+b) Kết quả của hai thí nghiệm này khẳng định rằng khi cho hai vật tiếp xúc nhau thì năng lượng nhiệt chỉ truyền từ vật có nội năng cao sang vật có nội năng thấp hơn. (S)
+c) Kết quả thí nghiệm 2 cho thấy, có sự truyền năng lượng nhiệt từ nước ở cốc thủy tinh (nhiệt độ cao hơn) sang nước ở cốc nhôm (nhiệt độ thấp hơn) cho đến khi trạng thái cân bằng nhiệt được thiết lập. (Đ)
+d) Kết quả thí nghiệm 2 cho thấy, sau thời điểm $t = 6$ phút, nội năng của nước trong cốc nhôm tăng lên. (S)
+Lời giải: a) Đúng: Ở thí nghiệm 1, nước trong hai cốc có cùng nhiệt độ $20,0\ ^{\circ}\text{C}$ và giữ nguyên không đổi theo thời gian, chứng tỏ không có sự truyền năng lượng nhiệt giữa chúng.
+b) Sai: Khi hai vật tiếp xúc nhau, năng lượng nhiệt chỉ tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn (không phải từ vật có nội năng cao hơn sang vật có nội năng thấp hơn).
+c) Đúng: Ở thí nghiệm 2, từ $t = 0$ đến $t = 6\text{~phút}$, nhiệt độ nước ở cốc thủy tinh giảm từ $82,0\ ^{\circ}\text{C}$ xuống $36,5\ ^{\circ}\text{C}$, còn nhiệt độ nước ở cốc nhôm tăng từ $20,0\ ^{\circ}\text{C}$ lên $36,5\ ^{\circ}\text{C}$ cho đến khi hai cốc đạt trạng thái cân bằng nhiệt ở $36,5\ ^{\circ}\text{C}$.
+d) Sai: Từ $t = 6\text{~phút}$ đến $t = 8\text{~phút}$, nhiệt độ của nước trong cốc nhôm giảm từ $36,5\ ^{\circ}\text{C}$ xuống $33,5\ ^{\circ}\text{C}$ (do tỏa nhiệt ra môi trường phòng ở $20,0\ ^{\circ}\text{C}$), nên nội năng của nước trong cốc nhôm giảm đi.
+
+Câu 3. Xét tính đúng sai của các mệnh đề sau:
+a) Nhiệt năng là một dạng năng lượng và bằng tổng động năng các phân tử cấu tạo nên vật. (Đ)
+b) Nội năng của vật bằng tổng công và nhiệt lượng mà vật nhận được. (S)
+c) Nội năng là một dạng năng lượng. (Đ)
+d) Nhiệt độ của vật càng cao thì nhiệt lượng của vật càng lớn. (S)
+Lời giải: a) Đúng: Nhiệt năng của một vật là một dạng năng lượng và bằng tổng động năng chuyển động nhiệt của các phân tử cấu tạo nên vật.
+b) Sai: Tổng công và nhiệt lượng mà vật nhận được ($\Delta U = A + Q$) là độ biến thiên nội năng của vật chứ không phải là nội năng của vật.
+c) Đúng: Nội năng của vật là một dạng năng lượng (gồm tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật).
+d) Sai: Vật không có "nhiệt lượng" (nhiệt lượng chỉ xuất hiện trong quá trình truyền nhiệt); khi nhiệt độ của vật càng cao thì động năng trung bình của các phân tử (và nhiệt năng của vật) càng lớn.
+Hình: de/hinh/thithu-viet-yen2-bacninh-h2.png
+
+Câu 4. Ba vật rắn A, B, C có cùng khối lượng, ở cùng một nhiệt độ, được thả vào ba thùng cách nhiệt giống nhau, chứa cùng một lượng nước tinh khiết như nhau và có nhiệt độ ban đầu giống nhau. Hình bên biểu diễn sự thay đổi của nhiệt độ T của các vật rắn (đường liền nét) và của nước (đường nét đứt) trong các thùng theo thời gian t. Hình (a), (b), (c) tương ứng với các thùng nước đựng vật $A,B,C$
+a) Nhiệt độ ban đầu của nước trong ba thùng thấp hơn nhiệt độ của các vật rắn. (Đ)
+b) Nhiệt độ của vật chất trong ba thùng khi đã cân bằng nhiệt là như nhau. (S)
+c) Nhiệt lượng mà A trao đổi với nước lớn hơn nhiệt lượng mà C trao đổi với nước. (S)
+d) Nhiệt dung riêng của C gấp 3 lần nhiệt dung riêng của B (Đ)
+Lời giải: Quan sát các đồ thị (a), (b), (c) theo các ô chia trên trục tung $T$: nhiệt độ ban đầu của nước (đường nét đứt) ở vạch $1$ ô, nhiệt độ ban đầu của các vật rắn A, B, C (đường liền nét) ở vạch $5$ ô; nhiệt độ cân bằng của các thùng (a), (b), (c) lần lượt ở vạch $2$ ô, $3$ ô và $4$ ô.
+a) Đúng: Đường nét đứt (biểu diễn nhiệt độ của nước) xuất phát từ mức thấp ($1$ ô) đi lên, còn đường liền nét (biểu diễn nhiệt độ của vật rắn) xuất phát từ mức cao ($5$ ô) đi xuống, nên nhiệt độ ban đầu của nước thấp hơn nhiệt độ của các vật rắn.
+b) Sai: Nhiệt độ khi cân bằng nhiệt ở ba thùng lần lượt ứng với $2$ ô, $3$ ô và $4$ ô nên khác nhau.
+c) Sai: Nhiệt lượng vật trao đổi với nước bằng nhiệt lượng nước thu vào $Q = m_{n}c_{n}\Delta T_{\text{nước}}$. Vì $\Delta T_{\text{nước,~A}} = 2 - 1 = 1$ ô nhỏ hơn $\Delta T_{\text{nước,~C}} = 4 - 1 = 3$ ô nên nhiệt lượng A trao đổi với nước nhỏ hơn nhiệt lượng C trao đổi với nước.
+d) Đúng: Vì các vật A, B, C có cùng khối lượng $m$ và lượng nước trong ba thùng như nhau ($m_{n},c_{n}$ như nhau), áp dụng phương trình cân bằng nhiệt $mc\Delta T_{\text{vật}} = m_{n}c_{n}\Delta T_{\text{nước}}$:
+Với vật B (hình b): $mc_{B}(5 - 3) = m_{n}c_{n}(3 - 1) \Rightarrow mc_{B} = m_{n}c_{n}$.
+Với vật C (hình c): $mc_{C}(5 - 4) = m_{n}c_{n}(4 - 1) \Rightarrow mc_{C} = 3m_{n}c_{n}$.
+Suy ra $c_{C} = 3c_{B}$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Để kiểm tra thời gian ngắt mạch của một cầu chì khi đoản mạch, một học sinh mắc cầu chì vào nguồn điện như hình vẽ. Biết nguồn điện có suất điện động $E = 14\text{ }V$, điện trở trong $r = 0,25\Omega$, cầu chì được làm từ dây chì có điện trở $R = 11,25\Omega$ và có khối lượng 0,1g, nhiệt dung riêng của chì là 130 J/ kgK, nhiệt độ nóng chảy của chì là 327,5°C, nhiệt độ ban đầu của cầu chì khi chưa đóng mạch là 27°C. Cho rằng dây chì sẽ đứt ngay khi nó đạt nhiệt độ nóng chảy, bỏ qua nhiệt lượng toả ra môi trường bên ngoài của cầu chì. Thời gian từ thời điểm đóng mạch đến thời điểm dây chì bị đứt là bao nhiêu giây? (Kết quả làm tròn đến chữ số hàng phần trăm)
+Đáp án: 0,23
+Lời giải: Cường độ dòng điện chạy trong mạch khi đóng khóa K là: $I = \frac{E}{R + r} = \frac{14}{11,25 + 0,25} = \frac{28}{23}\text{~(A)}$
+Công suất tỏa nhiệt trên dây cầu chì là: $\mathcal{P =}I^{2}R = \left( \frac{28}{23} \right)^{2}.11,25 = \frac{8820}{529}\text{~(W)}$
+Vì dây chì đứt ngay khi đạt nhiệt độ nóng chảy $t_{\text{nc}} = 327,5\ ^{\circ}\text{C}$, nhiệt lượng cần cung cấp cho dây chì ($m = 0,1\text{~g} = 10^{- 4}\text{~kg}$) là: $Q = mc\left( t_{\text{nc}} - t_{0} \right) = 10^{- 4}.130.(327,5 - 27) = 3,9065\text{~(J)}$
+Thời gian từ lúc đóng mạch đến khi dây chì bị đứt là: $t = \frac{Q}{\mathcal{P}} = \frac{3,9065}{\frac{8820}{529}} \approx 0,23\text{~(s)}$
+Đáp án: 0,23
+
+Câu 2. Một vật khối lượng 2 kg trượt không vận tốc ban đầu từ đỉnh xuống chân một mặt phẳng dài 25 m, nghiêng $30^{\circ}$ so với mặt nằm ngang. Tốc độ của vật ở chân mặt phẳng là 5m/s. Tính độ biến thiên nội năng của vật trong quá trình chuyển động trên theo đơn vị J. Lấy $g = 9,8\text{ }m/s^{2}$. Bỏ qua sự trao đổi nhiệt với mặt phẳng nghiêng. (Kết quả làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 220
+Lời giải: Độ cao ban đầu của vật ở đỉnh mặt phẳng nghiêng là $h = \mathcal{l}{\sin 30}^{\circ} = 25.0,5 = 12,5\text{~m}$.
+Độ giảm cơ năng của vật khi trượt từ đỉnh xuống chân mặt phẳng nghiêng là:
+$$\Delta W = mgh - \frac{1}{2}mv^{2} = 2.9,8.12,5 - \frac{1}{2}.2.5^{2} = 245 - 25 = 220\text{~(J)}$$
+Do bỏ qua sự trao đổi nhiệt với mặt phẳng nghiêng nên toàn bộ độ giảm cơ năng chuyển hóa thành nội năng của vật: $\Delta U = 220\text{~J}$.
+Đáp án: 220
+
+Câu 3. Tại một trạm khí tượng, nhiệt độ không khí lúc 6 giờ sáng đo được là 18 °C và lúc 13 giờ trưa cùng ngày đo được là $34^{\circ}C$. Độ chênh lệch nhiệt độ giữa hai thời điểm trên tính theo thang nhiệt độ Kelvin bằng bao nhiêu Kelvin? (làm tròn kết quả đến chữ số hàng đơn vị)
+Đáp án: 16
+Lời giải: Độ chênh lệch nhiệt độ tính theo thang Kelvin bằng độ chênh lệch nhiệt độ tính theo thang Celsius: $\Delta T\text{~(K)} = \Delta t\ \left( \ ^{o}\text{C} \right) = 34 - 18 = 16\text{~(K)}$
+Đáp án: 16
+
+Câu 4. Vận động viên chạy Marathon mất rất nhiều nước trong khi thi đấu. Các vận động viên thường chỉ có thể chuyển hóa khoảng 20% năng lượng hóa học dự trữ trong cơ thể thành năng lượng dùng cho các hoạt động của cơ thể, đặc biệt là hoạt động chạy. Phần năng lượng còn lại chuyển thành nhiệt thải ra ngoài nhờ sự bay hơi của nước qua hô hấp và da để giữ cho nhiệt độ của cơ thể không đổi. Nếu vận động viên dùng hết 9 MJ trong cuộc thi thì có khoảng bao nhiêu lít nước đã thoát ra khỏi cơ thể? Coi nhiệt độ cơ thể của vận động viên hoàn toàn không đổi và nhiệt hóa hơi riêng của nước trong cơ thể vận động viên là $2,45.10^{6}\text{ }J/kg$. Lấy khối lượng riêng của mồ hôi là 1 kg/lít. (Kết quả làm tròn đến chữ số hàng phần mười).
+Đáp án: 2,9
+Lời giải: Phần năng lượng chuyển hóa thành nhiệt thải ra ngoài qua sự bay hơi của mồ hôi chiếm $100\% - 20\% = 80\%$ tổng năng lượng sử dụng: $Q = 0,8.9.10^{6} = 7,2.10^{6}\text{~(J)}$
+Khối lượng nước đã thoát ra khỏi cơ thể là: $m = \frac{Q}{L} = \frac{7,2.10^{6}}{2,45.10^{6}} \approx 2,94\text{~(kg)}$
+Thể tích nước thoát ra là $V = \frac{m}{D} = \frac{2,94}{1} = 2,94\text{~lít}$.
+Đáp án: 2,9
+
+Câu 5. Một bình chứa 2 kg nước ở nhiệt độ 1,5° C, người ta thả vào bình một cục nước đá gồm: một mẩu chì ở giữa có khối lượng 10 g và 200 g nước đá bao quanh mẩu chì ở 0°C. Cho nhiệt dung riêng của nước đá, nước lần lượt là $c_{1} = 2100\text{ }J/kgK,c_{2} = 4200\text{ }J/kgK$. Nhiệt nóng chảy riêng của nước đá là $\lambda = 340000\text{ }J/kg$. Khối lượng riêng của nước đá, nước và chì lần lượt là $D_{1} = 900\text{ }kg/m^{3},D_{2} = 1000\text{ }kg/m^{3},D_{3} = 11500\text{ }kg/m^{3}$. Bỏ qua sự trao đổi nhiệt với bình và môi trường. Cần rót vào bình bao nhiêu ml nước ở 27°C để cục nước đá bắt đầu chìm (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 242
+Lời giải: Cục nước đá (chứa mẩu chì $m_{\text{chì}} = 10\text{~g} = 0,01\text{~kg}$) bắt đầu chìm khi trọng lượng của nó bằng lực đẩy Archimedes khi ngập hoàn toàn trong nước:
+$$m_{\text{chì}} + m_{\text{đá~còn}} = D_{2}\left( V_{\text{chì}} + V_{\text{đá~còn}} \right) = D_{2}\left( \frac{m_{\text{chì}}}{D_{3}} + \frac{m_{\text{đá~còn}}}{D_{1}} \right)$$
+⇒ ${10.10}^{- 3} + m_{\text{đá~còn}} = 1000.\left( \frac{{10.10}^{- 3}}{11500} + \frac{m_{\text{đá~còn}}}{900} \right) \Longrightarrow m_{\text{đá~còn}} = \frac{189}{2300}\text{kg}$
+Khối lượng nước đá phải tan đi để cục đá bắt đầu chìm là: $\Delta m_{\text{đá}} = 0,2 - \frac{189}{2300} = \frac{271}{2300}\text{~(kg)}$
+Nhiệt lượng cần cung cấp để làm tan lượng nước đá này ở $0\ ^{\circ}\text{C}$ là:
+$$Q_{\text{thu}} = \lambda\Delta m_{\text{đá}} = 340000.\frac{2,71}{23} = \frac{921400}{23}\text{~(J)}$$
+Khi hạ nhiệt độ xuống $0\ ^{\circ}\text{C}$, $m_{0} = 2\text{~kg}$ nước ban đầu ở $1,5\ ^{\circ}\text{C}$ tỏa ra nhiệt lượng
+$Q_{1} = m_{0}c_{2}(1,5 - 0) = 2.4200.1,5 = 12600\text{~J}$.
+Gọi $m_{x}$ là khối lượng nước ở $t_{x} = 27\ ^{\circ}\text{C}$ cần rót thêm vào bình; lượng nước này tỏa nhiệt khi hạ xuống${\ 0}^{\circ}\text{C}$: $Q_{1} + m_{x}c_{2}t_{x} = Q_{\text{thu}} \Longrightarrow 12600 + m_{x}.4200.27 = \frac{921400}{23} \Longrightarrow m_{x} = \frac{3158}{13041}\text{~(kg}$)
+Thể tích nước ở $27\ ^{\circ}\text{C}$ cần rót vào là $V_{x} = \frac{m_{x}}{D_{2}} = \frac{\frac{3158}{13041}}{1000} \approx {242,16.10}^{- 6}m^{3} \approx 242\text{~ml}$.
+Đáp án: 242
+
+Câu 6. Để xử lí nấm mốc của thóc giống trước khi ngâm, người nông dân dùng nước ấm "nước 3 sôi 2 lạnh" được tạo ra bằng cách trộn 3 phần nước sôi với 2 phần nước lạnh (nước ở nhiệt độ thường). Coi rằng nước lạnh có nhiệt độ là 20°C, nước sôi có nhiệt độ 100°C và nhiệt tỏa ra xung quanh là không đáng kể. Nhiệt độ của nước sau khi pha là bao nhiêu $\ ^{0}C$? (Làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 68
+Lời giải: Gọi $m$ là khối lượng của 1 phần nước; ta có khối lượng nước sôi ($t_{1} = 100\ ^{\circ}\text{C}$) là $3m$ và khối lượng nước lạnh ($t_{2} = 20\ ^{\circ}\text{C}$) là $2m$.
+Áp dụng phương trình cân bằng nhiệt khi bỏ qua hao phí nhiệt ra môi trường:
+$3mc.\left( t_{1} - t \right) = 2mc.\left( t - t_{2} \right) \Longrightarrow 3(100 - t) = 2(t - 20) \Longrightarrow t = 68\ \left( \ ^{o}\text{C} \right)$
+Đáp án: 68

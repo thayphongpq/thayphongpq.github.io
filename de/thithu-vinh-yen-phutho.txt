@@ -1,0 +1,238 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG VĨNH YÊN - PHÚ THỌ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong chuyển động nhiệt, các phân tử lỏng
+A. Chuyển động hỗn loạn quanh vị trí cân bằng.
+B. Chuyển động hỗn loạn quanh vị trí cân bằng xác định.
+C. Chuyển động hỗn loạn.
+*D. Dao động quanh vị trí cân bằng nhưng những vị trí này không cố định mà di chuyển.
+Lời giải: Ở thể lỏng, các phân tử dao động quanh vị trí cân bằng, nhưng vị trí cân bằng này không cố định mà luôn dịch chuyển. **Chọn D**
+
+Câu 2. Trong sự dẫn nhiệt, nhiệt chỉ có thể tự truyền:
+A. từ vật có nhiệt năng lớn hơn sang vật có nhiệt năng nhỏ hơn.
+*B. từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+C. từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn.
+D. từ vật có thể tích lớn hơn sang vật có thể tích nhỏ hơn.
+Lời giải: Nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn (không phụ thuộc nhiệt năng, khối lượng hay thể tích). **Chọn B**
+
+Câu 3. Chọn câu sai khi nói về cấu tạo chất
+A. Các phân tử chuyển động càng nhanh thì nhiệt độ của vật càng cao và ngược lại
+B. Các chất được cấu tạo từ các hạt riêng biệt là phân tử.
+C. Các phân tử luôn chuyển động không ngừng
+*D. Các phân tử luôn luôn đứng yên và chỉ chuyển động khi nhiệt độ của vật càng cao
+Lời giải: Các phân tử luôn chuyển động hỗn loạn không ngừng, không bao giờ đứng yên; nhiệt độ càng cao thì chuyển động càng nhanh. Vậy phát biểu D sai. **Chọn D**
+
+Câu 4. Trường hợp nào dưới đây làm biến đổi nội năng không do thực hiện công?
+A. Đóng đinh.
+B. Khuấy nước.
+C. Mài dao.
+*D. Nung sắt trong lò.
+Lời giải: Đóng đinh, khuấy nước, mài dao là thực hiện công; nung sắt trong lò là truyền nhiệt (không thực hiện công). **Chọn D**
+
+Câu 5. Cho hiện tượng sau: Tơ nhện được hình thành từ một loại protein dạng lỏng trong cơ thể nhện. Khi làm tơ, nhện nhả protein đó ra khỏi cơ thể, protein đó sẽ chuyển thành tơ nhện. Hiện tượng trên thể hiện sự chuyển thể của protein là
+Hình: de/hinh/thithu-vinh-yen-phutho-h1.png
+A. Sự ngưng tụ
+B. Sự bay hơi
+C. Sự nóng chảy
+*D. Sự đông đặc
+Lời giải: Protein chuyển từ dạng lỏng sang dạng rắn (sợi tơ) nên đó là sự đông đặc. Chọn D
+
+Câu 6. $5g$ hơi nước ở $100^{{^\circ}}C$ được đưa vào $6g$ nước đá ở $0^{{^\circ}}C$. Biết nhiệt nóng chảy của nước đá là $\lambda = 80\frac{cal}{g}$, nhiệt hóa hơi và nhiệt dung riêng của nước là $L = 540\frac{cal}{g}$ và $c = 1\frac{cal}{g.K}$. Nhiệt độ cuối cùng của hỗn hợp này bằng
+A. $30^{{^\circ}}C$.
+B. $50^{{^\circ}}C$.
+*C. $100^{{^\circ}}C$.
+D. $0^{{^\circ}}C$.
+Lời giải: Nhiệt lượng cần để nước đá nóng chảy hết rồi nóng lên $100^{{^\circ}}C$:
+$Q = m_{đ}\lambda + m_{đ}c\mathrm{\Delta}t = 6.80 + 6.1.100 = 1080cal$.
+Nhiệt lượng tỏa ra khi toàn bộ hơi nước ngưng tụ ở $100^{{^\circ}}C$:
+$Q_{tỏa} = m_{h}L = 5.540 = 2700cal > 1080cal$.
+Do đó hơi nước chỉ ngưng tụ một phần (khoảng $2g$) và nhiệt độ cuối cùng của hỗn hợp đạt $100^{{^\circ}}C$. **Chọn C**
+
+Câu 7. Người ta thực hiện công $40J$ để nén khí trong một xi lanh. Khí truyền ra môi trường xung quanh một nhiệt lượng $10J$. Độ biến thiên nội năng của khí là
+A. $20J$
+B. $60J$
+*C. $30J$
+D. $50J$
+Lời giải: Hệ nhận công $A = 40J$ và truyền nhiệt ra ngoài $Q = - 10J$. Theo định luật I nhiệt động lực học: $\Delta U = A + Q = 40 + ( - 10) = 30J$. **Chọn C**
+
+Câu 8. Chọn câu đúng nhất.
+*A. Nội năng của một vật phụ thuộc thể tích và nhiệt độ của vật
+B. Nội năng của một vật không phụ thuộc thể tích và nhiệt độ của vật.
+C. Nội năng của một vật phụ thuộc thể tích của vật.
+D. Nội năng của một vật phụ thuộc vào nhiệt độ của vật.
+Lời giải: Nội năng gồm tổng động năng (phụ thuộc nhiệt độ) và thế năng tương tác giữa các phân tử (phụ thuộc thể tích), nên phụ thuộc vào cả thể tích và nhiệt độ của vật. **Chọn A**
+
+Câu 9. Ấm điện khi hoạt động bình thường có điện trở $R = 80\Omega$ và cường độ dòng điện qua ấm $I = 3A$. Dùng ấm này để đun sôi $2lít$ nước có nhiệt độ ban đầu là $20^{{^\circ}}C$ trong thời gian $20phút$. Biết nhiệt dung riêng của nước $c = 4200J/kg.K$. Hiệu suất của ấm là bao nhiêu?
+Hình: de/hinh/thithu-vinh-yen-phutho-h3.png
+A. $70\%$
+*B. $77,78\%$
+C. $85,5\%$
+D. $90\%$
+Lời giải: Nhiệt lượng có ích: $Q_{i} = mc\Delta t = 2.4200.(100 - 20) = 672000J$.
+Điện năng tiêu thụ: $A = I^{2}Rt = 3^{2}.80.1200 = 864000J$.
+Hiệu suất của ấm: $H = \frac{672000}{864000}.100\% \approx 77,78\%$. **Chọn B**
+
+Câu 10. Không thể dùng nhiệt kế rượu để đo nhiệt độ của hơi nước đang sôi vì
+A. Rượu sôi ở nhiệt độ cao hơn $100^{{^\circ}}C$
+*B. Rượu sôi ở nhiệt độ thấp hơn $100^{{^\circ}}C$
+C. Rượu đông đặc ở nhiệt độ cao hơn $100^{{^\circ}}C$
+D. Rượu đông đặc ở nhiệt độ thấp hơn $0^{{^\circ}}C$
+Lời giải: Rượu sôi ở khoảng $78^{{^\circ}}C$, thấp hơn $100^{{^\circ}}C$ nên rượu trong nhiệt kế sẽ sôi (bay hơi) trước khi đo được nhiệt độ hơi nước đang sôi. **Chọn B**
+
+Câu 11. Để hóa lỏng hoàn toàn một miếng nhôm ở nhiệt độ $659^{{^\circ}}C$ cần nhiệt lượng là $20.10^{5}J$ (biết nhiệt nóng chảy riêng $3,9.10^{5}J/kg$). Khối lượng của miếng nhôm là
+*A. $5,13kg$
+B. $0,195g$
+C. $0,195kg$
+D. $5,13g$
+Lời giải: $Q = m\lambda \Rightarrow m = \frac{Q}{\lambda} = \frac{20.10^{5}}{3,9.10^{5}} \approx 5,13kg$. **Chọn A**
+
+Câu 12. Xác định nhiệt lượng $Q$ cần cung cấp để làm nóng chảy cục nước đá khối lượng $100g$ và đang có nhiệt độ $- 25^{{^\circ}}C$. Cho biết nước đá có nhiệt nóng chảy riêng là $3,4.10^{5}J/kg$ và nhiệt dung riêng là $2,09.10^{3}J/kg.K$, nước đá nóng chảy ở $0^{{^\circ}}C$.
+A. $28775J$
+*B. $39225J$
+C. $5225J$
+D. $34000J$
+Lời giải: Nhiệt lượng đưa nước đá từ $- 25^{{^\circ}}C$ lên $0^{{^\circ}}C$: $Q_{1} = 0,1.2090.25 = 5225J$.
+Nhiệt lượng làm nóng chảy hoàn toàn ở $0^{{^\circ}}C$: $Q_{2} = 0,1.3,4.10^{5} = 34000J$.
+Tổng nhiệt lượng cần cung cấp: $Q = Q_{1} + Q_{2} = 5225 + 34000 = 39225J$. **Chọn B**
+
+Câu 13. Biết nhiệt dung riêng của gỗ là $c = 1240\frac{J}{kg.K}$. Khi $100g$ gỗ giảm nhiệt độ đi $1K$ thì nó
+A. cần nhận nhiệt lượng $124J$ từ môi trường bên ngoài.
+B. giải phóng một năng lượng bằng $12,4J$ ra môi trường bên ngoài.
+C. cần nhận nhiệt lượng $1240J$ từ môi trường bên ngoài.
+*D. giải phóng một năng lượng bằng $124J$ ra môi trường bên ngoài.
+Lời giải: $Q = mc\Delta t = 0,1.1240.1 = 124J$. Vật giảm nhiệt độ nên tỏa ra (giải phóng) $124J$ ra môi trường bên ngoài. **Chọn D**
+
+Câu 14. Nhiệt độ tại thủ đô Hà Nội vào một ngày hè được cho bởi biểu đồ bên. Nhiệt độ trung bình ở Hà Nội trong khoảng thời gian từ $12giờ$ đến $14giờ$ là:
+Hình: de/hinh/thithu-vinh-yen-phutho-h4.png
+A. ${38,5}^{{^\circ}}C$
+B. ${38,0}^{{^\circ}}C$
+*C. ${37,5}^{{^\circ}}C$
+D. ${37,0}^{{^\circ}}C$
+Lời giải: Từ đồ thị: lúc $12giờ$ là $37^{{^\circ}}C$, lúc $14giờ$ là $38^{{^\circ}}C$. Nhiệt độ trung bình: $t_{tb} = \frac{37 + 38}{2} = {37,5}^{{^\circ}}C$. **Chọn C**
+
+Câu 15. Nhiệt lượng cần cung cấp cho $525g$ bạc nóng chảy hoàn toàn ở nhiệt độ nóng chảy là bao nhiêu? Biết nhiệt nóng chảy riêng của bạc là $0,88.10^{5}J/kg$.
+A. $0,462J$.
+B. $1,68.10^{5}J$.
+C. $462.10^{5}J$.
+*D. $4,62.10^{4}J$.
+Lời giải: $Q = m\lambda = 0,525.0,88.10^{5} = 46200J = 4,62.10^{4}J$. **Chọn D**
+
+Câu 16. Nhiệt độ đầu và nhiệt độ cuối của một lượng nước được ghi bởi một người quan sát trên nhiệt kế là ${(42,4 \pm 0,2)}^{{^\circ}}C$ và ${(80,6 \pm 0,3)}^{{^\circ}}C$. Bỏ qua sai số dụng cụ, nhiệt độ của nước đã tăng
+A. ${(39,2 \pm 0,1)}^{{^\circ}}C$
+B. ${(38,2 \pm 0,1)}^{{^\circ}}C$
+*C. ${(38,2 \pm 0,5)}^{{^\circ}}C$
+D. ${(39,2 \pm 0,5)}^{{^\circ}}C$
+Lời giải: Độ tăng nhiệt độ: $\Delta t = 80,6 - 42,4 = {38,2}^{{^\circ}}C$; sai số tuyệt đối của hiệu bằng tổng các sai số: $\Delta(\Delta t) = 0,2 + 0,3 = {0,5}^{{^\circ}}C$. Vậy $\Delta t = {(38,2 \pm 0,5)}^{{^\circ}}C$. **Chọn C**
+
+Câu 17. Đặc điểm nào sau đây là đặc điểm của thể lỏng?
+A. Khoảng cách giữa các phân tử rất lớn so với kích thước của chúng.
+B. Các phân tử dao động xung quanh vị trí cân bằng xác định.
+C. Không có thể tích và hình dạng xác định.
+*D. Lực tương tác phân tử yếu hơn lực tương tác phân tử ở thể rắn.
+Lời giải: A, C là đặc điểm của thể khí; B là đặc điểm của thể rắn. Thể lỏng có lực tương tác phân tử yếu hơn thể rắn (nhưng mạnh hơn thể khí). **Chọn D**
+
+Câu 18. Quá trình nào sau đây là quá trình tỏa nhiệt?
+A. Nóng chảy - bay hơi.
+B. Bay hơi - thăng hoa.
+C. Nóng chảy - thăng hoa.
+*D. Ngưng kết - ngưng tụ.
+Lời giải: Nóng chảy, bay hơi, thăng hoa là các quá trình thu nhiệt; ngưng kết và ngưng tụ là các quá trình tỏa nhiệt. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một bình hình trụ có bán kính đáy là $R_{1} = 20cm$ chứa nước ở nhiệt độ $t_{1} = 20^{{^\circ}}C$ đặt trên mặt bàn nằm ngang. Người ta thả một quả cầu đặc bằng nhôm có bán kính $R_{2} = 10cm$ ở nhiệt độ $t_{2} = 40^{{^\circ}}C$ vào bình thì khi cân bằng mực nước trong bình ngập chính giữa quả cầu, nhiệt độ của nước khi đó là $t$ và độ lớn áp lực của quả cầu lên đáy bình là $F$. Đổ thêm dầu ở nhiệt độ $t_{3} = 15^{{^\circ}}C$ vào bình cho vừa đủ ngập quả cầu thì nhiệt độ của hệ khi cân bằng nhiệt là $t'$ và độ lớn áp lực của quả cầu lên đáy bình là $F'$. Bỏ qua sự trao đổi nhiệt giữa nước, quả cầu và dầu với bình và môi trường. Cho biết khối lượng riêng của nước, nhôm, dầu lần lượt là $D_{1} = 1000{kg/m}^{3}$, $D_{2} = 2700{kg/m}^{3}$ và $D_{3} = 800{kg/m}^{3}$; nhiệt dung riêng của nước, nhôm, dầu lần lượt là $c_{1} = 4200J/kgK$, $c_{2} = 880J/kgK$ và $c_{3} = 1800J/kgK$. Lấy $g = 10{m/s}^{2}$.
+a) $t \approx {23,7}^{{^\circ}}C$ (Đ)
+b) $F \approx 92N$ (Đ)
+c) $t' \approx {21,1}^{{^\circ}}C$ (S)
+d) $F' \approx 75,4N$ (Đ)
+Lời giải: Thể tích quả cầu là $V_{2} = \frac{4}{3}\pi R_{2}^{3} = \frac{4}{3}\pi.10^{3}cm^{3} = \frac{4}{3}\pi.10^{- 3}m^{3}$
+Khối lượng quả cầu là $m_{2} = D_{2}V_{2} = 2700.\frac{4}{3}\pi.10^{- 3} = 3,6\pi$ (kg)
+Thể tích nước là $V_{1} = \pi R_{1}^{2}R_{2} - \frac{1}{2}V_{2} = \pi.20^{2}.10 - \frac{1}{2}.\frac{4}{3}\pi.10^{3} = \frac{10}{3}\pi.10^{3}cm^{3} = \frac{10}{3}\pi.10^{- 3}m^{3}$
+Khối lượng nước là $m_{1} = D_{1}V_{1} = 1000.\frac{10}{3}\pi.10^{- 3} = \frac{10}{3}\pi$ (kg)
+Phương trình cân bằng nhiệt:
+$m_{2}c_{2}\left( t_{2} - t \right) = m_{1}c_{1}\left( t - t_{1} \right) \Rightarrow 3,6\pi.880.(40 - t) = \frac{10\pi}{3}.4200.(t - 20) \Rightarrow t \approx 23,7^{o}C$ $\text{⇒}$ **a) Đúng**
+$F = P - F_{a} = mg - D_{1}.\frac{1}{2}V_{2}.g = 3,6\pi.10 - 1000.\frac{1}{2}.\frac{4}{3}\pi.10^{- 3}.10 \approx 92N$ $\text{⇒}$ **b) Đúng**
+Khối lượng dầu là $m_{3} = D_{3}V_{3} = 800.\frac{10}{3}\pi.10^{- 3} = \frac{8}{3}\pi$ (kg)
+Phương trình cân bằng nhiệt: $3,6\pi.880.(40 - t') = \frac{10\pi}{3}.4200.(t' - 20) + \frac{8\pi}{3}.1800.(t' - 15)$
+$\Rightarrow t' \approx 21,8^{o}C$ $\text{⇒}$ **c) Sai**
+$$F' = P - F_{a}' = mg - \left( D_{1} + D_{3} \right).\frac{1}{2}V_{2}.g = 3,6\pi.10 - (1000 + 800).\frac{1}{2}.\frac{4}{3}\pi.10^{- 3}.10 \approx 75,4N$$
+$\text{⇒}$ **d) Đúng**
+
+Câu 2. Cho miếng nhôm khối lượng $100g$ ở nhiệt độ $20^{{^\circ}}C$, nó hóa lỏng ở nhiệt độ $660^{{^\circ}}C$. Nhôm có nhiệt dung riêng là $896J/(kg.K)$, nhiệt nóng chảy riêng là $3,9.10^{5}J/kg$.
+Hình: de/hinh/thithu-vinh-yen-phutho-h5.png
+a) Cần cung cấp nhiệt lượng $896J$ để nhiệt độ của $100g$ nhôm tăng thêm $1K$ (S)
+b) Cần cung cấp nhiệt lượng $57344J$ để tăng nhiệt độ của miếng nhôm từ $20^{{^\circ}}C$ lên $660^{{^\circ}}C$ (Đ)
+c) Cần cung cấp nhiệt lượng $3,9.10^{5}J$ để miếng nhôm ở $660^{{^\circ}}C$ hoá lỏng hoàn toàn. (S)
+d) Nhiệt lượng cần cung cấp cho miếng nhôm hóa lỏng hoàn toàn là $39.10^{3}J$ (S)
+Lời giải: a) Sai: $Q = mc\Delta T = 0,1.896.1 = 89,6J$ (không phải $896J$).
+b) Đúng: $Q_{1} = mc\Delta t = 0,1.896.(660 - 20) = 57344J$.
+c) Sai: Nhiệt lượng cần cung cấp ở $660^{{^\circ}}C$ là $Q_{nc} = m\lambda = 0,1.3,9.10^{5} = 3,9.10^{4}J$ (không phải $3,9.10^{5}J$).
+d) Sai: Miếng nhôm ban đầu ở $20^{{^\circ}}C$ nên phải nung lên $660^{{^\circ}}C$ rồi mới nóng chảy:
+$$Q = Q_{1} + Q_{nc} = 57344 + 3,9.10^{4} = 96344J$$
+
+Câu 3. Một viên bi có khối lượng $m_{1} = 300g$ đang chuyển động với vận tốc $8m/s$ đến va chạm với một viên bi khác có khối lượng $m_{2} = 500g$ đang đứng yên. Biết va chạm giữa hai viên bi là va chạm mềm.
+a) Động lượng viên bi thứ nhất trước va chạm là $2400N.s$ (S)
+b) Vận tốc của hai viên bi sau va chạm là $4,8m/s$ (S)
+c) Sau va chạm nhiệt độ của mỗi viên bi không thay đổi. (S)
+d) Mất mát năng lượng do va chạm bằng $6J$. (Đ)
+Lời giải: a) Sai: Động lượng viên bi thứ nhất trước va chạm là $p_{1} = m_{1}v_{1} = 0,3.8 = 2,4kg.m/s$ (hay $2,4N.s$, không phải $2400N.s$).
+b) Sai: Áp dụng bảo toàn động lượng cho va chạm mềm: $m_{1}v_{1} = (m_{1} + m_{2})v \Rightarrow v = \frac{0,3.8}{0,3 + 0,5} = 3m/s$.
+c) Sai: Phần động năng mất đi chuyển hóa thành nhiệt năng nên nhiệt độ của các viên bi tăng lên.
+d) Đúng: $W_{đtrước} = \frac{1}{2}.0,3.8^{2} = 9,6J$; $W_{đsau} = \frac{1}{2}.0,8.3^{2} = 3,6J \Rightarrow \Delta W = 9,6 - 3,6 = 6J$.
+Hình: de/hinh/thithu-vinh-yen-phutho-h6.png
+
+Câu 4. Một bếp điện có ghi $220V - 660W$ được sử dụng với hiệu điện thế $220V$. Mỗi ngày dùng bếp đun sôi $2lít$ nước từ nhiệt độ ban đầu $20^{{^\circ}}C$ trong thời gian $20phút$. Cho nhiệt dung riêng của nước là $4200J/kgK$.
+a) Bếp sử dụng có hiệu điện thế định mức là $220V$ và công suất khi đó là $660W$ (Đ)
+b) Điện năng bếp tiêu thụ trong thời gian trên là $672kJ$ (S)
+c) Hiệu suất của bếp xấp xỉ $84,8\%$ (Đ)
+d) Tiền điện phải trả cho việc đun nước trong $1\ tháng$ ($30ngày$) là $330đồng$ (biết $1kWh$ trả $1500đồng$) (S)
+Lời giải: a) Đúng: Bếp dùng đúng hiệu điện thế định mức $220V$ nên công suất tiêu thụ bằng công suất định mức $660W$.
+b) Sai: Điện năng tiêu thụ mỗi ngày: $A = Pt = 660.1200 = 792000J = 792kJ = 0,22kWh$.
+c) Đúng: Nhiệt lượng có ích: $Q_{i} = mc\mathrm{\Delta}t = 2.4200.80 = 672000J$.
+Hiệu suất: $H = \frac{Q_{i}}{A} = \frac{672000}{792000}.100\% \approx 84,8\%$.
+d) Sai: Trong 30 ngày: $A_{tháng} = 0,22.30 = 6,6kWh$
+Tiền điện phải trả là $6,6.1500 = 9900đồng$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một bóng đèn sợi đốt $60W$ hoạt động bình thường. Cho rằng $95\%$ điện năng biến thành nhiệt năng. Nếu nhiệt lượng do đèn tỏa ra khi đèn sáng trong thời gian $1h$ dùng để cung cấp cho $2kg$ nước thì nhiệt độ của nước tăng thêm bao nhiêu độ $C$ (làm tròn đến $1$ chữ số sau dấu phẩy thập phân)? Cho nhiệt dung riêng của nước là $4200J/kg.K$
+Đáp án: 24,4
+Lời giải: Nhiệt lượng đèn tỏa ra trong $1h = 3600s$: $Q = HPt = 0,95.60.3600 = 205200J$.
+Độ tăng nhiệt độ của nước: $\Delta t = \frac{Q}{mc} = \frac{205200}{2.4200} \approx {24,4}^{{^\circ}}C$.
+Đáp án: 24,4
+Hình: de/hinh/thithu-vinh-yen-phutho-h8.png
+
+Câu 2. Người ta truyền cho khí trong Cylinder một nhiệt lượng $9,6kJ$ khí nóng lên nở ra đẩy piston đi $18cm$ bằng một lực $45kN$. Độ biến thiên nội năng của khí bằng bao nhiêu $kJ$?
+Đáp án: 1,5
+Lời giải: Công khí thực hiện để đẩy piston: $A' = Fs = 45000.0,18 = 8100J = 8,1kJ$.
+Độ biến thiên nội năng của khí: $\Delta U = Q - A' = 9,6 - 8,1 = 1,5kJ$.
+Đáp án: 1,5
+Hình: de/hinh/thithu-vinh-yen-phutho-h9.png
+
+Câu 3. Một bình đựng $0,8lít$ nước ở $20^{{^\circ}}C$. Người ta thả nhẹ vào bình một thanh sắt đặc đồng chất, hình trụ có thể tích $V_{1} = 300{cm}^{3}$ ở $100^{{^\circ}}C$. Biết nhiệt dung riêng và khối lượng riêng của sắt và nước lần lượt là $c_{1} = 460J/kg.K$; $D_{1} = 7800{kg/m}^{3}$; $c_{2} = 4200J/kg.K$; $D_{2} = 1000{kg/m}^{3}$. Bỏ qua sự hóa hơi của nước và sự nở vì nhiệt của các vật. Cho biết hiệu suất của quá trình là $H = 80\%$ (với $H = \frac{Q_{2}}{Q_{1}}.100\%$, trong đó $Q_{2}$ là nhiệt lượng thu vào của nước và $Q_{1}$ là nhiệt lượng tỏa ra của thanh sắt). Nhiệt độ của hệ nước và thanh sắt khi có sự cân bằng nhiệt bằng bao nhiêu độ $C$ (làm tròn đến $1$ chữ số sau dấu phẩy thập phân)?
+Đáp án: 36,3
+Lời giải: Khối lượng thanh sắt: $m_{1} = D_{1}V_{1} = 7800.300.10^{- 6} = 2,34kg$
+khối lượng nước: $m_{2} = D_{2}V_{2} = {1000.0,8.10}^{- 3} = 0,8kg$
+Nhiệt lượng thu vào của nước: $Q_{2} = m_{2}c_{2}\left( t - t_{2} \right) = 0,8.4200(t - 20)$
+Nhiệt lượng tỏa ra của thanh sắt: $Q_{1} = m_{1}c_{1}\left( t_{1} - t \right) = 2,34.460.(100 - t)$
+Theo đề bài: $Q_{2} = 0,8Q_{1} \Rightarrow 0,8.4200(t - 20) = 0,8.2,34.460.(100 - t) \Rightarrow t \approx {36,3}^{{^\circ}}C$.
+Đáp án: 36,3
+
+Câu 4. Người ta cọ xát nhiều lần một miếng sắt dẹt có khối lượng $200g$ trên một tấm gỗ. Sau một lát thì thấy miếng sắt nóng lên thêm $20^{{^\circ}}C$. Cho biết nhiệt dung riêng của sắt là $460J/kgK$. Hỏi người ta đã tốn một công là bao nhiêu $J$ (làm tròn đến hàng đơn vị), giả sử rằng $65\%$ công đó được dùng để làm nóng miếng sắt.
+Đáp án: 2831
+Lời giải: Nhiệt lượng miếng sắt thu vào: $Q = mc\Delta t = 0,2.460.20 = 1840J$.
+Công đã tốn: $A = \frac{Q}{0,65} = \frac{1840}{0,65} \approx 2831J$.
+Đáp án: 2831
+
+Câu 5. Một bình nhôm khối lượng $0,5kg$ chứa $0,118kg$ nước ở nhiệt độ $20^{{^\circ}}C$. Người ta thả vào bình một miếng sắt khối lượng $0,2kg$ đã được nung nóng tới $75^{{^\circ}}C$. Bỏ qua sự truyền nhiệt ra môi trường bên ngoài, nhiệt dung riêng của nhôm là $0,9.10^{3}J/(kg.K)$; của nước là $4,18.10^{3}J/(kg.K)$; của sắt là $0,46.10^{3}J/(kg.K)$. Nhiệt độ của nước khi cân bằng nhiệt bằng bao nhiêu độ $C$ (làm tròn đến $1$ chữ số sau dấu phẩy thập phân)?
+Đáp án: 24,9
+Lời giải: Phương trình cân bằng nhiệt: $(0,5.900 + 0,118.4180)(t - 20) = 0,2.460.(75 - t)$.
+$\Rightarrow t = \frac{18864,8 + 6900}{1035,24} \approx {24,9}^{{^\circ}}C$.
+Đáp án: 24,9
+
+Câu 6. Một đứa trẻ bị sốt ở nhiệt độ $101^{{^\circ}}F$ được cho dùng thuốc hạ sốt. Giả sử cơ chế bay hơi của mồ hôi là cách duy nhất để làm giảm nhiệt độ cơ thể. Khối lượng của đứa trẻ là $30kg$. Nhiệt dung riêng của cơ thể con người bằng nhiệt dung riêng của nước là $1000cal/kgK$ và nhiệt hóa hơi của nước khoảng $580cal/g$. Nếu cơn sốt hạ xuống $98^{{^\circ}}F$ trong $20phút$ thì tốc độ bay hơi trung bình do thuốc gây ra được ước tính khoảng bao nhiêu $g/phút$ (làm tròn đến hàng đơn vị)?
+Đáp án: 4
+Lời giải: Độ giảm nhiệt độ: $\Delta T = 101 - 98 = 3^{{^\circ}}F = 3.\frac{5}{9} = \frac{5}{3}K$.
+Nhiệt lượng cơ thể tỏa ra: $Q = mc\Delta T = 30.1000.\frac{5}{3} = 50000cal$.
+Khối lượng mồ hôi bay hơi: $m' = \frac{Q}{L} = \frac{50000}{580} \approx 86,2g$.
+Tốc độ bay hơi trung bình: $v = \frac{86,2}{20} \approx 4,3 \approx 4g/phút$.
+Đáp án: 4

@@ -1,0 +1,233 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG QUANG TRUNG - HÀ NỘI
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Theo mô hình động học phân tử thì
+A. giữa các phân tử chỉ có lực hút
+*B. các phân tử chuyển động không ngừng
+C. giữa các phân tử không có khoảng cách
+D. giữa các phân tử chỉ có lực đẩy
+Lời giải: Theo mô hình động học phân tử, các phân tử cấu tạo nên chất chuyển động không ngừng.
+**Chọn B**
+Hình: de/hinh/thithu-quang-trung-hanoi-h1.jpeg
+
+Câu 2. Hơ nóng một khối khí trong ống nghiệm có nút đậy kín (Hình a) và kết quả (Hình b). Hiện tượng nút bị đẩy bật ra khỏi ống là do nội năng của chất khí
+A. không thay đổi
+*B. tăng lên
+C. bị mất đi
+D. giảm xuống
+Lời giải: Khi hơ nóng khối khí trong ống nghiệm đậy kín, khí nhận nhiệt lượng làm nội năng tăng lên, dẫn đến nhiệt độ và áp suất khí tăng đẩy nút bật ra. **Chọn B**
+
+Câu 3. Nhiệt độ cơ thể người bình thường là $37^{\circ}\text{C}$. Trong thang nhiệt giai Kelvin kết quả đo nào sau đây là đúng?
+A. $98,6\text{K}$
+B. $236\text{K}$
+*C. $310\text{K}$
+D. $37\text{K}$
+Lời giải: Đổi từ độ Celsius sang Kelvin: $T\left( \text{K} \right) = t\left( \ ^{o}\text{C} \right) + 273 = 37 + 273 = 310\text{~K}$. **Chọn C**
+
+Câu 4. Đơn vị của nhiệt dung riêng trong hệ SI là
+A. $\text{J/g}.\text{độ}$
+B. $\text{kJ/kg}.\text{độ}$
+*C. $\text{J/kg}.\text{độ}$
+D. $\text{cal/g}.\text{độ}$
+Lời giải: $c = Q/(m\mathrm{\Delta}t)$ có đơn vị là $\text{J/(kg}.\text{K)}$ hay $\text{J/kg.độ}$. **Chọn C**
+
+Câu 5. Một khối khí lí tưởng xác định có áp suất $1\text{atm}$ được làm tăng áp suất đến $4\text{atm}$ ở nhiệt độ không đổi thì thể tích biến đổi một lượng $12\text{lít}$. Thể tích ban đầu của khối khí đó là
+A. $48\text{lít}$
+*B. $16\text{lít}$
+C. $24\text{lít}$
+D. $36\text{lít}$
+Lời giải: Quá trình đẳng nhiệt (nhiệt độ không đổi) từ $p_{1} = 1\text{~atm}$ lên $p_{2} = 4\text{~atm}$ nên thể tích giảm $12\text{~lít}$ ($V_{2} = V_{1} - 12$).
+Áp dụng định luật Boyle: $p_{1}V_{1} = p_{2}V_{2} \Rightarrow 1.V_{1} = 4.\left( V_{1} - 12 \right) \Rightarrow V_{1} = 16\text{~lít}$. **Chọn B**
+
+Câu 6. Cylinder A chứa khí Oxygen ($O_{2}$) và cylinder B chứa khí Nitrogen ($N_{2}$). Nếu các phân tử trong hai cylinder có cùng vận tốc trung bình bình phương (RMS speed) thì nhận định nào sau đây là sai?
+A. Hai loại khí có nhiệt độ khác nhau
+B. Nhiệt độ của khí trong cylinder B thấp hơn nhiệt độ của cylinder A
+*C. Nhiệt độ của khí trong cylinder B cao hơn nhiệt độ của cylinder A
+D. Động năng trung bình của các phân tử nitơ nhỏ hơn động năng trung bình của các phân tử oxy
+Lời giải: $v^{2} \sim \frac{RT}{M}$ ⇒ $\frac{T_{A}}{M_{O_{2}}} = \frac{T_{B}}{M_{N_{2}}}$. Vì $M_{\text{N}_{2}} = 28\text{~g/mol} < M_{\text{O}_{2}} = 32\text{~g/mol}$ nên $T_{B} < T_{A}$ và động năng trung bình $\overline{E_{\text{đ}B}} < \overline{E_{\text{đ}A}}$. Do đó nhận định "Nhiệt độ của khí trong cylinder B cao hơn nhiệt độ của cylinder A" là sai. **Chọn C**
+
+Câu 7. Nén $10l$ khí ở nhiệt độ $27^{\circ}\text{C}$ để cho thể tích của nó chỉ còn là $4l$, vì nén nhanh khí bị nóng lên đến $60^{\circ}\text{C}$. Hỏi khi đó áp suất của khí tăng lên bao nhiêu lần?
+A. $2,24$
+B. $2,85$
+*C. $2,78$
+D. $3,20$
+Lời giải: Ta có $V_{1} = 10\text{~l},T_{1} = 27 + 273 = 300\text{~K}$ và $V_{2} = 4\text{~l},T_{2} = 60 + 273 = 333\text{~K}$.
+Áp dụng phương trình trạng thái khí lí tưởng:
+$\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}} \Rightarrow \frac{p_{2}}{p_{1}} = \frac{V_{1}}{V_{2}} \cdot \frac{T_{2}}{T_{1}} = \frac{10}{4} \cdot \frac{333}{300} = 2,775 \approx 2,78$. **Chọn C**
+
+Câu 8. Một lượng khí gồm N phân tử chứa trong một bình kín, đặt ${\overline{\text{E}}}_{d} = \frac{mv^{2}}{2}$ là động năng trung bình của các phân tử kí và $\mu = \frac{N}{V}$ là mật độ phân tử khí thì. Áp suất của lượng khí trên tác dụng lên thành bình là
+A. $p = \frac{4}{3}\mu{\overline{\text{E}}}_{d}$
+B. $p = \frac{2}{5}\mu{\overline{\text{E}}}_{d}$
+C. $p = \frac{1}{3}\mu{\overline{\text{E}}}_{d}$
+*D. $p = \frac{2}{3}\mu{\overline{\text{E}}}_{d}$
+Lời giải: ${\overline{\text{E}}}_{d} = \frac{3}{2}kT = \frac{3p}{2\mu}\ \ $⇒ $p = \frac{2}{3}\mu{\overline{\text{E}}}_{d}$. **Chọn D**
+
+Câu 9. Một khối lượng khí $6\text{g}$ đang ở trạng thái có thể tích $4\text{lít}$ ở nhiệt độ $7^{\circ}\text{C}$. Sau khi được đun nóng đẳng áp thì khối lượng riêng của khí là $0,8\text{g/lít}$. Xác định nhiệt độ của khí sau khi được đun nóng?
+*A. $252^{\circ}\text{C}$
+B. $247^{\circ}\text{C}$
+C. $427^{\circ}\text{C}$
+D. $525^{\circ}\text{C}$
+Lời giải: Trạng thái 1: $V_{1} = 4\text{~lít},T_{1} = 7 + 273 = 280\text{~K}$.
+Trạng thái 2 có thể tích $V_{2} = \frac{m}{\rho_{2}} = \frac{6}{0,8} = 7,5\text{~lít}$.
+Quá trình đun nóng đẳng áp: $\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \ \frac{4}{280} = \frac{7,5}{T_{2}}{\Rightarrow T}_{2} = 525\text{~K} \Rightarrow t_{2} = 525 - 273 = 252^{\circ}\text{C}$
+**Chọn A**
+Hình: de/hinh/thithu-quang-trung-hanoi-h3.jpeg
+
+Câu 10. Một em bé có khối lượng 23,2 kg bị sốt ở nhiệt độ $39,0^{\circ}\text{C}$ được cho dùng thuốc hạ sốt. Giả sử cơ chế bay hơi của mồ hôi (coi như $100\%$ thành phần là nước) là cách duy nhất để làm giảm nhiệt độ cơ thể. Nhiệt dung riêng của cơ thể con người bằng nhiệt dung riêng của nước là $1000\text{ cal/kg.K}$ và nhiệt hóa hơi riêng của nước khoảng $580\text{ cal/g}$. Nếu nhiệt độ cơ thể hạ xuống $37,5^{\circ}\text{C}$ sau 50 phút thì tốc độ bay hơi trung bình của mồ hôi do thuốc gây ra là bao nhiêu?
+A. $0,2\text{ kg/phút}$
+*B. $1,2\text{ g/phút}$
+C. $1,2\text{ mg/phút}$
+D. $0,2\text{ g/phút}$
+Lời giải: Nhiệt lượng cơ thể em bé tỏa ra để hạ nhiệt độ từ $39,0^{\circ}\text{C}$ xuống $37,5^{\circ}\text{C}$ là:
+$Q = mc\Delta t = 23,2.1000.(39,0 - 37,5) = 34800\text{~cal}$
+Khối lượng mồ hôi đã bay hơi trong $\Delta\tau = 50\text{~phút}$ là: $m_{\text{hơi}} = \frac{Q}{L} = \frac{34800}{580} = 60\text{~g}$
+Tốc độ bay hơi trung bình của mồ hôi: $v = \frac{60\text{~g}}{50\text{~phút}} = 1,2\text{~g/phút}$. **Chọn B**
+
+Câu 11. Chọn nhận định đúng. Khi ấn piston từ từ xuống để nén khí trong cylinder thì
+*A. áp suất khí tăng
+B. nhiệt độ khí tăng
+C. nhiệt độ khí giảm
+D. áp suất khí giảm
+Lời giải: $p = p_{0} + \frac{F}{S}$ ⇒ áp suất khí tăng. **Chọn A**
+
+Câu 12. Chuyển động của các hạt phấn hoa trong thí nghiệm của Brown chứng tỏ các
+A. hạt phấn hoa hút và đẩy các phân tử nước
+*B. phân tử nước không đứng yên mà chuyển động không ngừng
+C. phân tử nước hút và đẩy hạt phấn hoa
+D. phân tử nước lúc thì đứng yên, lúc thì chuyển động
+Lời giải: Chuyển động của các hạt phấn hoa trong thí nghiệm của Brown chứng tỏ các phân tử nước không đứng yên mà chuyển động không ngừng. **Chọn B**
+
+Câu 13. Đẳng quá trình là quá trình biến đổi trạng thái của một khối khí xác định trong đó
+A. hai thông số không đổi, một thông số thay đổi
+B. nhiệt độ thay đổi, khối lượng tăng
+*C. một thông số không đổi, hai thông số thay đổi
+D. khối lượng không đổi, áp suất giảm
+Lời giải: Đẳng quá trình là quá trình biến đổi trạng thái của một khối khí xác định trong đó một thông số trạng thái không đổi, hai thông số thay đổi. **Chọn C**
+
+Câu 14. Trong hệ trục tọa độ OVT, đường đẳng áp của một lượng khí xác định là một đường
+A. thẳng song song với trục OV
+*B. thẳng kéo dài đi qua gốc tọa độ
+C. thẳng song song với trục OT
+D. cong hypebol
+Lời giải: Trong hệ trục tọa độ $OVT$, đường đẳng áp của một lượng khí xác định là đường thẳng kéo dài đi qua gốc tọa độ. **Chọn B**
+
+Câu 15. Khi đúc một vật bằng đồng, quá trình đồng chuyển từ thể lỏng thành thể rắn là quá trình
+*A. đông đặc
+B. hoá hơi
+C. nóng chảy
+D. ngưng tụ
+Lời giải: Quá trình đồng chuyển từ thể lỏng thành thể rắn là quá trình đông đặc. **Chọn A**
+
+Câu 16. Khi hà hơi vào mặt kính cửa sổ sẽ xuất hiện những giọt nước li ti làm mờ kính. Đây là kết quả của hiện tượng
+A. ngưng kết
+B. bay hơi
+C. đông đặc
+*D. ngưng tụ
+Lời giải: Hơi nước trong hơi thở gặp mặt kính lạnh tạo thành các giọt nước li ti là hiện tượng ngưng tụ.
+**Chọn D**
+
+Câu 17. Động năng tịnh tiến trung bình của phân tử khí ở nhiệt độ T(K) được xác định bằng hệ thức
+A. $\overline{E_{\text{d}}} = \frac{1}{2}RT$
+*B. $\overline{E_{\text{d}}} = \frac{3}{2}kT$
+C. $\overline{E_{\text{d}}} = \frac{1}{2}kT$
+D. $\overline{E_{\text{d}}} = \frac{2}{3}RT$
+Lời giải: Động năng trung bình của phân tử khí ở nhiệt độ tuyệt đối $T\left( \text{K} \right)$ là $\overline{E_{đ}} = \frac{3}{2}kT$. **Chọn B**
+
+Câu 18. Hãy chọn câu đúng. Khi làm nóng một lượng khí xác định có thể tích không đổi thì
+A. số phân tử trong đơn vị thể tích giảm tỉ lệ nghịch với nhiệt độ
+B. số phân tử trong đơn vị thể tích tăng tỉ lệ thuận với nhiệt độ
+C. áp suất khí không đổi khi ta tăng nhiệt độ
+*D. số phân tử trong đơn vị thể tích không đổi
+Lời giải: Khi làm nóng một lượng khí xác định ($N$ không đổi) có thể tích $V$ không đổi thì mật độ phân tử $\mu = \frac{N}{V}$ (số phân tử trong một đơn vị thể tích) không đổi. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nhận định các phát biểu sau đây khi nói về cấu tạo chất?
+a) Các chất được cấu tạo từ các hạt riêng gọi là nguyên tử, phân tử. (Đ)
+b) Các nguyên tử, phân tử đứng sát nhau và giữa chúng không có khoảng cách. (S)
+c) Lực tương tác giữa các phân tử ở thể rắn lớn hơn lực tương tác giữa các phân tử ở thể lỏng và thể khí. (Đ)
+d) Các nguyên tử, phân tử chất rắn dao động xung quanh các vị trí cân bằng không cố định. (S)
+Lời giải: a) Đúng: Các chất được cấu tạo từ các hạt riêng biệt gọi là nguyên tử, phân tử.
+b) Sai: Giữa các nguyên tử, phân tử luôn có khoảng cách.
+c) Đúng: Lực tương tác giữa các phân tử ở thể rắn lớn hơn ở thể lỏng và thể khí.
+d) Sai: Các nguyên tử, phân tử chất rắn dao động xung quanh các vị trí cân bằng cố định (xác định).
+
+Câu 2. Nhận định các phát biểu sau đây khi nói về chuyển động Brown?
+a) Chuyển động Brown chỉ xảy ra trong chất khí. (S)
+b) Chuyển động Brown có thể xảy ra trong chất lỏng và chất khí. (Đ)
+c) Chuyển động Brown không thể xảy ra trong chất lỏng. (S)
+d) Chuyển động Brown là chuyển động hỗn loạn, không ngừng của các hạt nhẹ trong chất lỏng và chất khí. (Đ)
+Lời giải: a) Sai: Chuyển động Brown xảy ra trong cả chất lỏng và chất khí.
+b) Đúng: Chuyển động Brown có thể xảy ra trong chất lỏng và chất khí.
+c) Sai: Chuyển động Brown xảy ra được trong chất lỏng (thí nghiệm hạt phấn hoa trong nước).
+d) Đúng: Chuyển động Brown là chuyển động hỗn loạn, không ngừng của các hạt nhẹ trong chất lỏng và chất khí.
+
+Câu 3. Người ta cung cấp nhiệt lượng $Q$ để làm nóng chảy $200\text{ g}$ nước đá ở $- 20^{\circ}\text{C}$. Biết nhiệt nóng chảy riêng của nước đá là $3,{34.10}^{5}\text{ J/kg}$ và nhiệt dung riêng của nước đá là $2,{1.10}^{3}\text{ J/kg.K}$. Nhận định các phát biểu sau?
+a) Nhiệt dung riêng của nước đá là $2,{1.10}^{3}\text{ J/kg.K}$ có nghĩa ta cần cung cấp nhiệt lượng $2,{1.10}^{3}\text{ J}$ cho $1\text{ kg}$ nước đá thì nhiệt độ của nó tăng thêm $274\text{ K}$. (S)
+b) Trong quá trình nóng chảy, nước đá toả nhiệt ra môi trường ngoài. (S)
+c) Tính đến thời điểm nóng chảy, nhiệt độ khối nước đá giảm đi $20^{\circ}\text{C}$. (S)
+d) Nhiệt lượng cần cung cấp cho khối nước đá trên để nó nóng chảy hoàn toàn là $752\text{kJ}$. (S)
+Lời giải: a) Sai: Tăng thêm $1\text{~K}$ (hay $1^{\circ}\text{C}$), không phải $274\text{~K}$.
+b) Sai: Trong quá trình nóng chảy, nước đá thu nhiệt từ môi trường ngoài.
+c) Sai: Tính đến thời điểm nóng chảy ($0^{\circ}\text{C}$), nhiệt độ khối nước đá tăng thêm $20^{\circ}\text{C}$ (từ $- 20^{\circ}\text{C}$ lên $0^{\circ}\text{C}$).
+d) Sai: Nhiệt lượng cần cung cấp để $m = 200\text{~g} = 0,2\text{~kg}$ nước đá ở $- 20^{\circ}\text{C}$ nóng chảy hoàn toàn là: $Q = mc\Delta t + m\lambda = 0,2.2,1.10^{3}.20 + 0,2.3,34.10^{5} = 75200\text{~J} = 75,2\text{~kJ} \neq 752\text{~kJ}$
+Hình: de/hinh/thithu-quang-trung-hanoi-h4.png
+
+Câu 4. Đồ thị bên là quá trình biến đổi của một khối khí lý tưởng từ trạng thái (1) đến trạng thái (2). Nhận định các phát biểu sau?
+a) Đồ thị cho biết áp suất P được tính theo đơn vị atm tỉ lệ thuận với nhiệt độ Celsius. (S)
+b) Đồ thị biểu diễn quá trình nung nóng đẳng tích. (S)
+c) Nhiệt độ của khí ở trạng thái (2) là $27^{\circ}\text{C}$. (Đ)
+d) Khối lượng riêng của khối khí ở trạng thái (2) nhỏ hơn ở trạng thái (1) ba lần. (S)
+Lời giải: a) Sai: Áp suất $P$ trong quá trình đẳng tích tỉ lệ thuận với nhiệt độ tuyệt đối Kelvin $T\left( \text{K} \right)$, không tỉ lệ thuận với nhiệt độ Celsius.
+b) Sai: Từ trạng thái (1) đến trạng thái (2), nhiệt độ và áp suất giảm nên đây là quá trình làm lạnh đẳng tích, không phải nung nóng.
+c) Đúng: Đường biểu diễn đi qua gốc tọa độ trong hệ $P - T$ nên quá trình là đẳng tích:
+$$\frac{P_{1}}{T_{1}} = \frac{P_{2}}{T_{2}} \Rightarrow \frac{3}{900} = \frac{1}{T_{2}} \Rightarrow T_{2} = 300\text{~K} \Rightarrow t_{2} = 300 - 273 = 27^{\circ}\text{C}$$
+d) Sai: Vì thể tích $V$ và khối lượng khí $m$ không đổi nên khối lượng riêng $\rho = \frac{m}{V}$ ở hai trạng thái bằng nhau.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Phổi có tác dụng trao đổi khí cho quá trình hô hấp. Khi hít vào, cơ hoành co lại, hạ xuống và làm tăng dung tích phổi, gi úp không khí đi vào phổi để hấp thụ Oxygen ($O_{2}$) từ không khí vào máu. Khi thở ra, cơ hoành giãn ra, nâng lên và làm giảm dung tích phổi, đẩy không khí ra khỏi phổi để thải ra Carbon dioxide ($CO_{2}$) từ máu ra ngoài không khí. Trong quá trình hô hấp, thể tích phổi của một người trưởng thành trung bình tăng từ $3,0\text{ lít}$ lên $3,5\text{ lít}$. Giả sử rằng nhiệt độ và số mol không khí không đổi. Hãy tính độ lớn sự thay đổi áp suất bên trong phổi nếu áp suất ban đầu là $1,0\text{ atm}$? (Kết quả tính theo đơn vị $\text{atm}$ và làm tròn đến hàng phần trăm).
+Đáp án: 0,14
+Lời giải: Quá trình biến đổi đẳng nhiệt ($V_{1} = 3,0\text{~lít},p_{1} = 1,0\text{~atm},V_{2} = 3,5\text{~lít}$):
+$$p_{1}V_{1} = p_{2}V_{2} \Rightarrow 1.3 = p_{2}.3,5 \Rightarrow p_{2} = \frac{6}{7}\text{~atm}$$
+Độ biến thiên áp suất bên trong phổi: $\Delta p = p_{2} - p_{1} = \frac{6}{7} - 1 = - \frac{1}{7} \approx - 0,14\text{~atm}$
+Đáp án: 0,14
+
+Câu 2. Người ta thực hiện công $200\text{ J}$ để nén khí trong một cylinder. Biết khí truyền ra môi trường xung quanh nhiệt lượng $40\text{ J}$. Độ biến thiên nội năng của khí là bao nhiêu Joule?
+Đáp án: 160
+Lời giải: Khí nhận công nên $A = 200\text{~J}$; khí truyền nhiệt ra môi trường xung quanh nên $Q = - 40\text{~J}$.
+Độ biến thiên nội năng của khí theo Định luật I nhiệt động lực học:
+$\Delta U = A + Q = 200 + ( - 40) = 160\text{~J}$
+Đáp án: 160
+
+Câu 3. Trong bảng tin Dự báo thời tiết ngày 25-12-2025, nhiệt độ cao nhất và thấp nhất trong ngày lần lượt là $27^{\circ}\text{C}$ và $16^{\circ}\text{C}$. Độ chênh lệch nhiệt độ đó trong thang nhiệt giai Kelvin là bao nhiêu?
+Đáp án: 11
+Lời giải: Độ chênh lệch nhiệt độ trong thang Kelvin bằng độ chênh lệch nhiệt độ trong thang Celsius:
+$\Delta T\left( \text{K} \right) = \Delta t\left( \ ^{o}\text{C} \right) = 27 - 16 = 11\text{~K}$
+Đáp án: 11
+
+Câu 4. Thể tích của một lượng khí xác định tăng thêm $10\%$ khi nhiệt độ của khí được tăng tới $47^{\circ}\text{C}$. Xác định nhiệt độ ban đầu của lượng khí trong thang nhiệt giai Celsius? Biết trong quá trình trên áp suất khí được giữ không đổi. (Làm tròn kết quả đến chữ số hàng phần mười).
+Đáp án: 17,9
+Lời giải: Quá trình đẳng áp với $V_{2} = 1,1V_{1}$
+$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{1}{t_{1} + 273} = \frac{1,1}{47 + 273} \Rightarrow t_{1} \approx 17,9^{\circ}\text{C}$
+Đáp án: 17,9
+
+Câu 5. Tính tốc độ căn quân phương (theo đơn vị km/s) trong chuyển động nhiệt của phân tử khí Helium có khối lượng mol là $4.10^{- 3}\text{ kg/mol}$ ở nhiệt độ $320\text{K}$. Coi các phân tử khí là giống nhau. (Làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,41
+Lời giải: Tốc độ căn quân phương của phân tử khí Helium ($M = 4.10^{- 3}\text{~kg/mol},T = 320\text{~K}$):
+$v_{\text{c}} = \sqrt{\frac{3RT}{M}} = \sqrt{\frac{3.8,31.320}{4 \cdot 10^{- 3}}} \approx {1,41.10}^{3}\text{~m/s}\text{ = 1,41}$ km/s
+Đáp án: 1,41
+Hình: de/hinh/thithu-quang-trung-hanoi-h6.png
+
+Câu 6. Một ống thủy tinh một đầu kín, chứa một lượng khí. Ấn miệng ống thẳng đứng vào chậu thủy ngân sao cho chiều cao ống còn lại là $10\text{cm}$. Ở $25^{\circ}\text{C}$ mực thủy ngân trong ống cao hơn trong chậu $4\text{cm}$. Biết áp suất khí quyển khi đó là $p_{0} = 750\text{mmHg}$. Coi mực thủy ngân trong chậu dâng lên không đáng kể. Hỏi để mực thủy ngân trong ống bằng trong chậu thì phải tăng nhiệt độ thêm bao nhiêu độ C? (Kết quả làm tròn đến hàng đơn vị).
+Đáp án: 227
+Lời giải: Gọi $S$ là tiết diện ống thủy tinh.
+Trạng thái 1 ($T_{1} = 25 + 273 = 298\text{~K}$):
+Chiều cao cột khí: $l_{1} = 10 - 4 = 6\text{~cm} \Rightarrow V_{1} = 6S$.
+Áp suất khí trong ống: $p_{1} = p_{0} - h_{1} = 750 - 40 = 710\text{~mmHg}$.
+Trạng thái 2 (mực thủy ngân trong ống bằng trong chậu, $h_{2} = 0$):
+Chiều cao cột khí: $l_{2} = 10\text{~cm} \Rightarrow V_{2} = 10S$.
+Áp suất khí trong ống: $p_{2} = p_{0} = 750\text{~mmHg}$.
+Áp dụng phương trình trạng thái khí lí tưởng:
+$\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}} \Rightarrow \frac{710.6S}{298} = \frac{750.10S}{T_{2}} \Rightarrow T_{2} \approx 525\text{~K}$
+Độ tăng nhiệt độ cần thiết: $\Delta t = T_{2} - T_{1} = 525 - 298 = 227^{\circ}\text{C}$
+Đáp án: 227

@@ -1,0 +1,229 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG ĐOÀN THƯỢNG - HẢI PHÒNG
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhiệt kế thủy ngân thường dùng trong y tế để đo thân nhiệt hoạt động dựa trên nguyên tắc vật lí nào sau đây?
+A. Sự thay đổi áp suất của chất lỏng theo nhiệt độ.
+B. Sự thay đổi màu sắc của chất lỏng theo nhiệt độ.
+C. Sự thay đổi điện trở của kim loại theo nhiệt độ.
+*D. Sự nở vì nhiệt của chất lỏng.
+Lời giải: Nhiệt kế thủy ngân hoạt động dựa trên hiện tượng dãn nở vì nhiệt của chất lỏng (thủy ngân). **Chọn D**
+
+Câu 2. Biểu thức nào sau đây mô tả đúng định luật I Nhiệt động lực học?
+*A. $\Delta U = A + Q$
+B. $A = \Delta U + Q$
+C. $\Delta U = Q - A$
+D. $Q = \Delta U + A$
+Lời giải: Theo định luật I Nhiệt động lực học, độ biến thiên nội năng của vật bằng tổng công và nhiệt lượng mà vật nhận được: $\Delta U = A + Q$. **Chọn A**
+
+Câu 3. Đại lượng vật lí có độ lớn bằng nhiệt lượng cần cung cấp để $1\text{~kg}$ một chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định được gọi là
+A. nhiệt hóa hơi.
+*B. nhiệt hóa hơi riêng.
+C. nhiệt độ hóa hơi.
+D. nhiệt lượng hóa hơi.
+Lời giải: Theo định nghĩa, nhiệt lượng cần cung cấp để làm cho $1\text{~kg}$ chất lỏng hóa hơi hoàn toàn ở nhiệt độ xác định gọi là nhiệt hóa hơi riêng ($L$). **Chọn B**
+
+Câu 4. Cho biết nhiệt dung riêng của một số kim loại như sau:
+Biết rằng phải cung cấp cho $3\text{~kg}$ kim loại ở $20^{\circ}\text{C}$ một nhiệt lượng $34200\text{~J}$ để nóng lên đến $50^{\circ}\text{C}$. Kim loại đó là
+| Kim loại                   | Nhôm | Thép | Đồng | Chì |
+| Nhiệt dung riêng c (J/kgK) | 880  | 460  | 380  | 130 |
+*A. đồng.
+B. chì.
+C. nhôm.
+D. thép.
+Lời giải: Áp dụng công thức tính nhiệt lượng thu vào:
+$$Q = mc\Delta t \Rightarrow c = \frac{Q}{m.\left( t_{2} - t_{1} \right)} = \frac{34200}{3.(50 - 20)} = \frac{34200}{90} = 380\text{~J/(kg}.\text{K)}$$
+Đối chiếu bảng số liệu, kim loại đó là đồng. **Chọn A**
+
+Câu 5. Khi xoa hai bàn tay vào nhau, ta thấy tay nóng lên. Nội năng của hai bàn tay đã thay đổi chủ yếu bằng cách nào?
+A. Truyền nhiệt.
+*B. Thực hiện công.
+C. Hấp thụ nhiệt.
+D. Bức xạ nhiệt.
+Lời giải: Khi xoa hai bàn tay vào nhau, lực ma sát thực hiện công làm chuyển hóa cơ năng thành nội năng của hai bàn tay. **Chọn B**
+
+Câu 6. Bộ dụng cụ thí nghiệm thực hành đo nhiệt dung riêng của nước như hình vẽ bên. Dụng cụ số (2) là
+Hình: de/hinh/thithu-doan-thuong-haiphong-h2.jpeg
+A. cân điện tử
+*B. oát kế
+C. biến thế nguồn
+D. nhiệt lượng kế
+Lời giải: Trong bộ thí nghiệm thực hành đo nhiệt dung riêng của nước (SGK Vật lí 12): (1) Biến thế nguồn; (2) Oát kế; (3) Nhiệt kế điện tử; (4) Nhiệt lượng kế; (5) Cân điện tử. **Chọn B**
+
+Câu 7. Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng trong hệ SI?
+A. Jun ($\text{J}$).
+B. Jun trên kilôgam độ ($\text{J/kg.độ}$).
+C. Jun trên độ ($\text{J/độ}$).
+*D. Jun trên kilôgam ($\text{J/kg}$).
+Lời giải: Từ công thức $\lambda = \frac{Q}{m}$, trong hệ SI đơn vị của nhiệt nóng chảy riêng là Jun trên kilôgam ($\text{J/kg}$).
+**Chọn D**
+
+Câu 8. Khi cho hai vật có nhiệt độ khác nhau tiếp xúc với nhau, quá trình truyền nhiệt năng sẽ tự phát xảy ra theo chiều từ
+A. vật có nội năng lớn sang vật có nội năng nhỏ.
+*B. vật có nhiệt độ cao sang vật có nhiệt độ thấp.
+C. vật có nhiệt độ thấp sang vật có nhiệt độ cao.
+D. vật có thể tích lớn sang vật có thể tích nhỏ.
+Lời giải: \Nhiệt năng tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn cho đến khi cân bằng nhiệt. **Chọn B**
+
+Câu 9. Thang nhiệt độ Celsius được xây dựng dựa trên hai mốc nhiệt độ cơ bản nào sau đây?
+A. Nhiệt độ điểm ba của nước và nhiệt độ sôi của nước tinh khiết ở áp suất chuẩn.
+*B. Nhiệt độ đóng băng và nhiệt độ sôi của nước tinh khiết ở áp suất chuẩn.
+C. Nhiệt độ nước đá đang tan và nhiệt độ cơ thể người.
+D. Nhiệt độ điểm ba của nước và nhiệt độ đóng băng của nước tinh khiết ở áp suất chuẩn.
+Lời giải: Thang Celsius lấy mốc $0^{\circ}\text{C}$ là nhiệt độ đóng băng (nước đá đang tan) và mốc $100^{\circ}\text{C}$ là nhiệt độ sôi của nước tinh khiết ở áp suất chuẩn ($1\text{~atm}$). **Chọn B**
+
+Câu 10. Biết nhiệt nóng chảy riêng của đồng là $\lambda = 1,8.10^{5}\text{~J/kg}$. Để làm nóng chảy hoàn toàn $2\text{~kg}$ đồng đang ở nhiệt độ nóng chảy, cần cung cấp một nhiệt lượng là
+A. $3,6.10^{4}\text{~J}$
+B. $1,8.10^{5}\text{~J}$
+*C. $3,6.10^{5}\text{~J}$
+D. $0,9.10^{5}\text{~J}$
+Lời giải: $Q = \lambda.m = 1,8.10^{5}.2 = 3,6.10^{5}\text{~J}$. **Chọn C**
+
+Câu 11. Khi một chất lỏng bay hơi, nhiệt độ của lượng chất lỏng còn lại giảm đi. Nguyên nhân là do:
+A. Áp suất hơi trên mặt thoáng tăng lên làm chất lỏng lạnh đi.
+B. Thể tích của khối chất lỏng giảm nên nhiệt độ giảm theo.
+*C. Các phân tử có động năng lớn nhất đã thoát khỏi mặt thoáng, động năng trung bình của các phân tử còn lại giảm.
+D. Các phân tử bên trong chất lỏng liên kết chặt chẽ hơn làm nhiệt độ giảm.
+Lời giải: Chỉ những phân tử ở lớp mặt thoáng có động năng lớn nhất mới thắng được lực hút của các phân tử còn lại để thoát ra ngoài. Do đó, động năng trung bình của các phân tử còn lại giảm, kéo theo nhiệt độ chất lỏng giảm**. Chọn C**
+
+Câu 12. Sương muối là một hiện tượng thời tiết cực đoan, gây ảnh hưởng xấu đến quá trình sinh trưởng và phát triển của cây trồng. Hiện tượn g này xảy ra khi nhiệt độ môi trường giảm đột ngột xuống dưới $0^{\circ}\text{C}$, khiến hơi nước trong không khí chuyển trực tiếp từ thể khí sang thể rắn mà không trải qua trạng thái lỏng. Quá trình chuyển thể này được gọi là
+Hình: de/hinh/thithu-doan-thuong-haiphong-h3.jpeg
+A. sự thăng hoa.
+B. sự hóa hơi.
+C. sự nóng chảy.
+*D. sự ngưng kết.
+Lời giải: Quá trình chuyển trực tiếp từ thể khí sang thể rắn gọi là sự ngưng kết. **Chọn D**
+
+Câu 13. Theo mô hình động học phân tử, phát biểu nào sau đây về chất khí là đúng?
+*A. Các phân tử khí chuyển động hỗn loạn không ngừng.
+B. Lực tương tác giữa các phân tử khí rất lớn.
+C. Thể tích của chất khí không phụ thuộc vào thể tích bình chứa.
+D. Các phân tử khí sắp xếp trật tự và liên kết rất chặt chẽ.
+Lời giải: Các phân tử khí ở xa nhau, lực tương tác rất yếu (trừ lúc va chạm), chuyển động hỗn loạn không ngừng và chiếm toàn bộ thể tích bình chứa. **Chọn A**
+
+Câu 14. Biết nhiệt hóa hơi riêng của nước ở nhiệt độ sôi là $L = 2,3.10^{6}\text{~J/kg}$. Nhiệt lượng tỏa ra khi $0,2\text{~kg}$ hơi nước ngưng tụ hoàn toàn thành nước ở $100^{\circ}\text{C}$ là
+*A. $4,6.10^{5}\text{~J}$
+B. $1,8.10^{5}\text{~J}$
+C. $0,9.10^{5}\text{~J}$
+D. $4,6.10^{4}\text{~J}$
+Lời giải: $Q = Lm = 2,3.10^{6}.0,2 = 4,6.10^{5}\text{~J}$. **Chọn A**
+
+Câu 15. Nhiệt độ cơ thể của một người khỏe mạnh thường là $37^{\circ}\text{C}$. Giá trị nhiệt độ này trên thang Kelvin xấp xỉ
+A. $236\text{~K}$.
+*B. $310\text{~K}$.
+C. $273\text{~K}$.
+D. $37\text{~K}$.
+Lời giải: $T = t + 273 = 37 + 273 = 310\text{~K}$. **Chọn B**
+
+Câu 16. Em hãy tham khảo Bảng 4.1 (SGK Vật lí 12) và chọn phát biểu đúng. Nhiệt dung riêng của một chất
+Hình: de/hinh/thithu-doan-thuong-haiphong-h4.png
+A. chỉ phụ thuộc trạng thái tồn tại (rắn, lỏng, khí) của chất đó.
+*B. phụ thuộc bản chất và trạng thái tồn tại (rắn, lỏng, khí) của chất đó.
+C. phụ thuộc khối lượng và hình dạng của vật được làm từ chất đó.
+D. chỉ phụ thuộc bản chất của chất đó.
+Lời giải: Qua Bảng 4.1, các chất khác nhau có nhiệt dung riêng khác nhau (phụ thuộc bản chất), đồng thời cùng một chất ở thể khác nhau cũng có nhiệt dung riêng khác nhau (ví dụ nước lỏng là $4200\text{~J/(kg}.\text{K)}$, nước đá là $2100\text{~J/(kg}.\text{K)}$). **Chọn B**
+
+Câu 17. Nội năng của một vật là:
+*A. Tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+B. Nhiệt lượng vật nhận được trong quá trình truyền nhiệt.
+C. Tổng động năng và thế năng của vật.
+D. Động năng chuyển động có hướng của vật.
+Lời giải: Nội năng của vật là tổng động năng (chuyển động nhiệt) và thế năng tương tác của các phân tử cấu tạo nên vật. **Chọn A**
+
+Câu 18. Sapa nằm ở phía Tây Bắc, có độ cao khoảng $1600\text{~m}$ so với mực nước biển. Ở Sapa vào mùa hè rất mát mẻ, độ chênh lệch nhiệt độ giữa ngày và đêm khá cao, ban ngày nhiệt độ trung bình là $25^{\circ}\text{C}$, ban đêm nhiệt độ trung bình còn khoảng $15^{\circ}\text{C}$. Tính theo thang Kelvin độ chênh lệch nhiệt độ trung bình giữa ngày và đêm vào mùa hè ở Sapa có giá trị là
+A. $263\text{~K}$.
+B. $40\text{~K}$.
+C. $283\text{~K}$.
+*D. $10\text{~K}$.
+Lời giải: Độ biến thiên nhiệt độ trong thang Kelvin và thang Celsius có cùng độ lớn:
+$\Delta T = \Delta t = 25 - 15 = 10\text{~K}$. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nước có nhiệt dung riêng rất lớn, lớn hơn nhiều so với hầu hết các chất lỏng và chất rắn thông thường. Chính nhờ đặc điểm này, nước có tác động to lớn đến khí hậu, sinh lí con người và được ứng dụng rộng rãi trong kĩ thuật và đời sống.
+a) Vào những đợt rét đậm rét hại, người nông dân thường tháo thêm nước vào ruộng. Nhờ có nhiệt dung riêng lớn, lớp nước trên ruộng có tác dụng làm chậm quá trình giảm nhiệt độ về đêm, giúp bảo vệ rễ cây mạ không bị chết cóng. (Đ)
+b) Nước chiếm một tỉ lệ lớn trong khối lượng cơ thể người. Nhờ nhiệt dung riêng lớn, lượng nước này đóng vai trò như một "bộ đệm nhiệt", giúp thân nhiệt cơ thể ít bị thay đổi đột ngột khi môi trường bên ngoài có sự biến động lớn về nhiệt độ. (Đ)
+c) Vào mùa hè, khí hậu ở các vùng đảo hoặc ven biển thường khắc nghiệt hơn (chênh lệch nhiệt độ giữa ngày và đêm rất lớn) so với các vùng sâu trong đất liền, do đại dương hấp thụ một lượng nhiệt lớn từ bức xạ Mặt Trời. (S)
+d) Trong các hệ thống làm mát động cơ ô tô, nước thường được dùng làm chất tải nhiệt. Lí do là vì khi hấp thụ cùng một lượng nhiệt từ động cơ, nước sẽ tăng nhiệt độ nhanh và nhiều hơn so với các chất lỏng khác, giúp đẩy nhanh quá trình tản nhiệt ra ngoài. (S)
+Lời giải: a) Đúng: Do nước có nhiệt dung riêng lớn nên khi không khí lạnh đi về đêm, lớp nước trên ruộng tỏa ra lượng nhiệt lớn mà nhiệt độ hạ rất chậm, giữ ấm cho rễ cây mạ.
+b) Đúng: Nhiệt dung riêng lớn giúp nước trong cơ thể hấp thụ hoặc tỏa nhiệt mà nhiệt độ thay đổi rất ít, giữ thân nhiệt ổn định.
+c) Sai: Do nước biển có nhiệt dung riêng lớn hơn nhiều so với đất liền nên ban ngày nước nóng lên chậm, ban đêm nguội đi chậm. Vì vậy, khí hậu vùng đảo và ven biển ôn hòa hơn (chênh lệch nhiệt độ ngày và đêm nhỏ hơn) so với vùng sâu trong đất liền.
+d) Sai: Khi hấp thụ cùng một lượng nhiệt từ động cơ, do nhiệt dung riêng của nước lớn nên nhiệt độ của nước tăng lên chậm và ít hơn ($\Delta t = \frac{Q}{mc}$) so với các chất lỏng khác, giúp hấp thụ được nhiều nhiệt mà không bị quá nóng.
+
+Câu 2. Trong điều kiện áp suất chuẩn, người ta cung cấp nhiệt lượng liên tục để đun nóng một khối nước đá từ $- 10^{\circ}\text{C}$ cho đến khi hóa hơi hoàn toàn ở $100^{\circ}\text{C}$.
+a) Trong toàn bộ quá trình đun khối chất từ $- 10^{\circ}\text{C}$ đến khi hóa hơi hoàn toàn, nhiệt độ của khối chất tăng liên tục theo thời gian. (S)
+b) Quá trình nước lỏng chuyển sang thể hơi là quá trình nước phải tỏa nhiệt lượng ra môi trường. (S)
+c) Trong suốt quá trình khối nước đá đang nóng chảy thành nước lỏng, nhiệt độ của khối chất không thay đổi và luôn giữ ở $0^{\circ}\text{C}$. (Đ)
+d) Khi nhiệt độ của khối nước đá đang tăng từ $- 10^{\circ}\text{C}$ lên $0^{\circ}\text{C}$, động năng chuyển động nhiệt trung bình của các phân tử tăng dần. (Đ)
+Lời giải: a) Sai: Trong giai đoạn nóng chảy (ở $0^{\circ}\text{C}$) và giai đoạn sôi/hóa hơi (ở $100^{\circ}\text{C}$), nhiệt độ của khối chất không thay đổi theo thời gian dù vẫn nhận nhiệt lượng.
+b) Sai: Quá trình nước lỏng chuyển sang thể hơi (sự hóa hơi) là quá trình thu nhiệt lượng.
+c) Đúng: . Ở áp suất chuẩn, nước đá nóng chảy ở nhiệt độ không đổi là $0^{\circ}\text{C}$ trong suốt quá trình tan chảy.
+d) Đúng: Khi nhiệt độ tăng lên, các phân tử nước đá dao động nhiệt mạnh hơn nên động năng chuyển động nhiệt trung bình của các phân tử tăng dần.
+
+Câu 3. Các quá trình chuyển thể của các chất (nóng chảy, đông đặc, hóa hơi, ngưng tụ, thăng hoa) xảy ra rất phổ biến trong tự nhiên và được ứng dụng rộng rãi trong kĩ thuật, đời sống.
+a) Nước đá khô ($\text{CO}_{2}$ ở thể rắn) thường được dùng để bảo quản thực phẩm, vắc-xin hoặc tạo khói trên sân khấu vì nó thu một nhiệt lượng lớn để chuyển trực tiếp từ thể rắn sang thể khí (sự thăng hoa), giúp môi trường bảo quản luôn khô ráo. (Đ)
+b) Trong quy trình nấu rượu truyền thống, hỗn hợp bỗng rượu được đun nóng để hóa hơi, sau đó hơi được dẫn qua một đường ống ngâm trong bể nước mát. Tại đây, hơi rượu thu nhiệt từ nước mát để ngưng tụ thành rượu lỏng. (S)
+c) Trong công nghiệp đúc chi tiết máy, kim loại được nấu chảy lỏng rồi rót vào khuôn để đông đặc lại. Trong suốt thời gian diễn ra quá trình đông đặc trong khuôn, khối kim loại liên tục tỏa nhiệt ra môi trường xung quanh nhưng nhiệt độ của nó không thay đổi. (Đ)
+d) Cục sáp thơm dạng rắn đặt trong xe ô tô tỏa ra mùi thơm, lâu ngày bị teo nhỏ dần rồi biến mất hoàn toàn. Quá trình này chứng tỏ sáp thơm đã trải qua sự nóng chảy thành chất lỏng rồi tiếp tục bay hơi vào không khí. (S)
+Lời giải: a) Đúng: . Nước đá khô thăng hoa trực tiếp từ thể rắn sang thể khí ở $- 78,5^{\circ}\text{C}$ (áp suất thường), thu nhiệt lượng lớn làm lạnh môi trường mà không tạo ra chất lỏng.
+b) Sai: Khi đi qua đường ống ngâm trong bể nước mát, hơi rượu có nhiệt độ cao hơn nên tỏa nhiệt lượng cho nước mát để ngưng tụ thành rượu lỏng.
+c) Đúng: Trong quá trình đông đặc của chất rắn kết tinh (nguyên chất), khối kim loại liên tục tỏa nhiệt lượng ra môi trường xung quanh và nhiệt độ của nó không thay đổi.
+d) Sai: Cục sáp thơm từ thể rắn teo nhỏ dần rồi biến mất hoàn toàn trong không khí là hiện tượng thăng hoa (chuyển trực tiếp từ thể rắn sang thể khí), không trải qua sự nóng chảy thành chất lỏng.
+Hình: de/hinh/thithu-doan-thuong-haiphong-h5.png
+
+Câu 4. Thả một quả bóng bàn bị móp (nhưng chưa bị thủng) ở nhiệt độ phòng vào cốc nước nóng, một lúc sau bóng sẽ phồng tr ở lại. Xét khối khí bị giam bên trong quả bóng:
+a) Nhiệt độ của khối khí trong quả bóng tăng lên do có sự truyền nhiệt từ nước nóng. (Đ)
+b) Theo định luật I Nhiệt động lực học, độ biến thiên nội năng của khối khí đúng bằng nhiệt lượng mà nó thu vào. (S)
+c) Nội năng của khối khí trong quả bóng tăng lên. (Đ)
+d) Quá trình bóng phồng trở lại là quá trình khối khí nhận nhiệt và nhận công. (S)
+Lời giải: a) Đúng: Nước nóng có nhiệt độ cao hơn nên truyền nhiệt qua vỏ bóng làm nhiệt độ của khối khí bên trong tăng lên.
+b) Sai: Khi bóng phồng trở lại, khối khí giãn nở và thực hiện công ($A < 0$) đẩy vỏ bóng phồng lên. Theo định luật I Nhiệt động lực học ($\Delta U = Q + A$), độ biến thiên nội năng $\Delta U$ nhỏ hơn nhiệt lượng $Q$ mà khí thu vào.
+c) Đúng: Nhiệt độ khối khí tăng lên làm động năng chuyển động nhiệt trung bình của các phân tử khí tăng nên nội năng của khối khí tăng lên.
+d) Sai: Quá trình bóng phồng trở lại là quá trình khối khí nhận nhiệt ($Q > 0$) và thực hiện công ($A < 0$), không phải nhận công.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Người ta dùng một bộ đun điện có công suất tỏa nhiệt không đổi để đun nóng liên tục một khối chất rắn $X$ có khối lượng $200\text{~g}$. Đồ thị biểu diễn sự phụ thuộc nhiệt độ của khối chất $X$ theo thời gian đun được mô tả như hình vẽ. Bỏ qua mọi sự mất mát nhiệt ra môi trường và bình chứa. Biết nhiệt dung riêng của chất $X$ ở thể rắn là $500\text{~J/(kg.K)}$ và nhiệt nóng chảy riêng của chất $X$ là $10^{5}\text{~J/kg}$. Tốc độ nóng chảy trung bình của khối chất rắn này là bao nhiêu gam/giây ($\text{g/s}$)?
+Hình: de/hinh/thithu-doan-thuong-haiphong-h6.png
+Đáp án: 1
+Lời giải: Đổi đơn vị: $m = 200\text{~g} = 0,2\text{~kg}$.
+Từ đồ thị, trong khoảng thời gian $\tau_{1} = 100\text{~s}$ đầu tiên, khối chất rắn tăng nhiệt độ từ $20^{\circ}\text{C}$ lên đến nhiệt độ nóng chảy $120^{\circ}\text{C}$. Công suất của bộ đun điện là:
+$$P = \frac{Q_{1}}{\tau_{1}} = \frac{m.c.\Delta t}{\tau_{1}} = \frac{0,2.500.(120 - 20)}{100} = 100\text{~W}$$
+Trong giai đoạn nóng chảy ở $120^{\circ}\text{C}$, toàn bộ nhiệt lượng bộ đun cung cấp trong thời gian $\Delta\tau$ dùng để làm nóng chảy khối lượng $\Delta m$:
+$$P.\Delta\tau = \lambda.\Delta m \Rightarrow v_{\text{nc}} = \frac{\Delta m}{\Delta\tau} = \frac{P}{\lambda} = \frac{100}{10^{5}} = 10^{- 3}\text{~kg/s} = 1\text{~g/s}$$
+Đáp án: 1
+
+Câu 2. Một miếng đồng có khối lượng $0,2\text{~kg}$ được nung nóng đến nhiệt độ $100^{\circ}\text{C}$ sau đó để nguội, nhiệt độ giảm còn $30^{\circ}\text{C}$. Biết nhiệt dung riêng của đồng là $380\text{~J/kg.K}$. Nhiệt lượng miếng đồng tỏa ra trong quá trình nguội đi là bao nhiêu Jun ($\text{J}$)?
+Đáp án: 5320
+Lời giải: $Q_{\text{t}\text{ỏ}\text{a}} = mc\left( t_{1} - t_{2} \right) = 0,2.380.(100 - 30) = 5320\text{~J}$
+Đáp án: 5320
+
+Câu 3. Một ấm điện có công suất $1000\text{~W}$ đang đun $100\text{~g}$ nước ở nhiệt độ sôi. Biết nhiệt hóa hơi riêng của nước là $2,26.10^{6}\text{~J/kg}$. Bỏ qua mọi hao phí về nhiệt. Cần thời gian đun là bao nhiêu giây để lượng nước trong ấm hóa hơi hoàn toàn?
+Đáp án: 226
+Lời giải: Đổi đơn vị: $m = 100\text{~g} = 0,1\text{~kg}$.
+Thời gian đun để nước hóa hơi hoàn toàn: $t = \frac{Q}{P} = \frac{L.m}{P} = \frac{2,26.10^{6}.0,1}{1000} = 226\text{~s}$
+Đáp án: 226
+
+Câu 4. Người ta thả một cục nước đá khối lượng $200\text{~g}$ ở nhiệt độ $- 10^{\circ}\text{C}$ vào một bình chứa $300\text{~g}$ nước ở $10^{\circ}\text{C}$. Ngay lúc đó, người ta dẫn thêm $15\text{~g}$ hơi nước ở $100^{\circ}\text{C}$ vào bình. Bỏ qua sự trao đổi nhiệt với bình và môi trường xung quanh. Biết nhiệt dung riêng của nước đá là $2100\text{~J/kg.K}$; của nước lỏng là $4200\text{~J/kg.K}$; nhiệt nóng chảy riêng của nước đá là $3,4.10^{5}\text{~J/kg}$; nhiệt hóa hơi riêng của nước là $2,26.10^{6}\text{~J/kg}$. Khi hệ đạt trạng thái cân bằng nhiệt, khối lượng nước lỏng trong bình là bao nhiêu gam? (Làm tròn kết quả đến chữ số hàng đơn vị).
+Đáp án: 458
+Lời giải: Đổi đơn vị: $m_{1} = 0,2\text{~kg}$ (nước đá ở $- 10^{\circ}\text{C}$); $m_{2} = 0,3\text{~kg}$ (nước ở $10^{\circ}\text{C}$); $m_{3} = 0,015\text{~kg}$ (hơi nước ở $100^{\circ}\text{C}$).
+Nhiệt lượng cần để đưa toàn bộ nước đá lên $0^{\circ}\text{C}$ là $Q_{1} = m_{1}c_{\text{đá}}\Delta t_{1} = 0,2.2100.10 = 4200$ J
+Nhiệt lượng cần để đưa toàn bộ nước đá lên $0^{\circ}\text{C}$ và nóng chảy hoàn toàn:
+$$Q_{\text{thu,~max}} = Q_{1} + m_{1}\lambda = 4200 + 0,2.3,4.10^{5} = 4200 + 68000 = 72200\text{~J}$$
+Nhiệt lượng tối đa tỏa ra khi hơi nước ngưng tụ hoàn toàn và cùng nước lỏng hạ nhiệt độ xuống $0^{\circ}\text{C}$: $Q_{\text{tỏa,~max}} = m_{2}c_{\text{nước}}\Delta t_{2} + m_{3}L + m_{3}c_{\text{nước}}\Delta t_{3}$
+$$Q_{\text{t}\text{ỏ}\text{a,~max}} = 0,3.4200.10 + 0,015.2,26.10^{6} + 0,015.4200.100 = 52800\text{~J}$$
+Vì $4200\text{~J} < 52800\text{~J} < 72200\text{~J}$ nên nước đá chỉ tan chảy một phần, nhiệt độ cân bằng của hệ là $t_{\text{cb}} = 0^{\circ}\text{C}$.
+Khối lượng nước đá đã tan chảy: $Q_{1} + m_{\text{tan}}\lambda = Q_{\text{tỏa,~max}}$
+⇒ $4200 + m_{\text{tan}}.3,4.10^{5} = 52800 \Rightarrow m_{\text{tan}} \approx 0,143\text{~kg} = 143\text{~g}$
+Khối lượng nước lỏng trong bình khi cân bằng nhiệt: $m_{\text{nước~lỏng}} = 300 + 15 + 143 = 458\text{~g}$
+Đáp án: 458
+
+Câu 5. Trong một xilanh kín, một lượng khí được nung nóng và nhận nhiệt lượng $250\text{~J}$. Quá trình này làm lượng khí giãn nở, thực hiện công $120\text{~J}$ đẩy pit-tông dịch chuyển. Độ biến thiên nội năng của lượng khí này bằng bao nhiêu Jun ($\text{J}$)?
+Đáp án: 130
+Lời giải: Khí nhận nhiệt nên $Q = + 250\text{~J}$; khí thực hiện công nên $A = - 120\text{~J}$.
+Độ biến thiên nội năng của khí: $\Delta U = Q + A = 250 - 120 = 130\text{~J}$
+Đáp án: 130
+
+Câu 6. Người ta đổ $200\text{~g}$ nước nóng ở nhiệt độ $80^{\circ}\text{C}$ vào một bình chứa $300\text{~g}$ nước ở $20^{\circ}\text{C}$. Bỏ qua sự truyền nhiệt cho bình chứa và môi trường xung quanh. Khi hệ đạt trạng thái cân bằng nhiệt, nhiệt độ của nước trong bình là bao nhiêu $_{}^{\circ}\text{C}$?
+Đáp án: 44
+Lời giải: Phương trình cân bằng nhiệt:
+$$m_{1}c\left( t_{1} - t \right) = m_{2}c\left( t - t_{2} \right) \Leftrightarrow 200(80 - t) = 300(t - 20) \Rightarrow t = 44^{\circ}\text{C}$$
+Đáp án: 44
