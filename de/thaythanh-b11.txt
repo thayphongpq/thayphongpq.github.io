@@ -1,0 +1,239 @@
+Thầy Thái Văn Thành – Đề B11
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Phương trình trạng thái khí lí tưởng cho biết mối liên hệ nào sau đây:
+A. nhiệt độ và áp suất
+B. nhiệt độ và thể tích
+C. thể tích và áp suất
+*D. nhiệt độ, thể tích và áp suất
+Lời giải: Phương trình trạng thái của khí lí tưởng cho biết mối liên hệ giữa ba thông số trạng thái: áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$). **Chọn D**
+
+Câu 2. Hệ thức nào sau đây không phù hợp với phương trình trạng thái của khí lí tưởng?
+A. $\frac{pV}{T} =$ hằng số
+B. $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$
+C. $pV \sim T$
+*D. $\frac{pT}{V} =$ hằng số
+Lời giải: Phương trình trạng thái của khí lí tưởng có dạng $\frac{pV}{T} = \text{hằng số} \Rightarrow pV \sim T \Rightarrow \frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$.
+Hệ thức $\frac{pT}{V} = \text{hằng số}$ là sai. **Chọn D**
+
+Câu 3. Ở nhiệt độ $T_{1}$, áp suất $p_{1}$, khối lượng riêng chất khí là $\rho_{1}$. Ở nhiệt độ $T_{2}$, áp suất $p_{2}$ thì khối lượng riêng của chất khí là $\rho_{2}$. Chỉ ra biểu thức đúng.
+A. $\rho_{2} = \frac{p_{1}.T_{1}}{p_{2}.T_{2}}\rho_{1}$
+*B. $\rho_{2} = \frac{p_{2}.T_{1}}{p_{1}.T_{2}}\rho_{1}$
+C. $\rho_{2} = \frac{p_{2}.T_{2}}{p_{1}.T_{1}}\rho_{1}$
+D. $\rho_{\mathbf{2}}\mathbf{=}\frac{p_{2}.T_{2}.T_{1}}{p_{1}}\rho_{1}$
+Lời giải: Thể tích của khí liên hệ với khối lượng $m$ và khối lượng riêng $\rho$ qua $V = \frac{m}{\rho}$.
+Áp dụng phương trình trạng thái $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{2}V_{2}}{T_{2}}$:
+$\frac{p_{1}m}{\rho_{1}T_{1}} = \frac{p_{2}m}{\rho_{2}T_{2}} \Rightarrow \frac{p_{1}}{\rho_{1}T_{1}} = \frac{p_{2}}{\rho_{2}T_{2}} \Rightarrow \rho_{2} = \frac{p_{2}T_{1}}{p_{1}T_{2}}\rho_{1}$. **Chọn B**
+
+Câu 4. Khi một lượng khí lí tưởng nhất định thay đổi trạng thái thì sự thay đổi các đại lượng áp suất p, thể tích V và nhiệt độ T của nó không thể là
+A. $p,V$ và $T$ đều tăng.
+B. p giảm, V và T tăng.
+*C. p và V giảm, $T$ tăng.
+D. p và T tăng, V giảm.
+Lời giải: Vì $\frac{pV}{T} = C$ (hằng số), nên nếu cả $p$ và $V$ đều giảm thì tích $pV$ giảm, để giữ tỉ số không đổi thì $T$ phải giảm. Do đó $p$ và $V$ giảm mà $T$ tăng là không thể xảy ra. **Chọn C**
+
+Câu 5. Đối với một lượng khí lí tưởng nhất định, trạng thái khí có thể biến đổi như nào?
+A. Khi nhiệt độ tăng, áp suất giảm và thể tích giảm.
+B. Khi nhiệt độ tăng, áp suất giảm và thể tích không đổi.
+*C. Khi nhiệt độ giảm, áp suất giảm và thể tích tăng.
+D. Khi nhiệt độ giảm, áp suất tăng và thể tích tăng.
+Lời giải: Xét tỉ số $\frac{pV}{T} = C$:
+Nếu $T$ giảm 2 lần, $p$ giảm 4 lần và $V$ tăng 2 lần thì $\frac{(p/4) \times (2V)}{T/2} = \frac{pV}{T} = C$ (thỏa mãn). **Chọn C**
+
+Câu 6. Một lượng khí lí tưởng xác định khi nhiệt độ thay đổi thì
+A. áp suất phải thay đổi.
+B. thể tích phải thay đổi.
+C. áp suất và thể tích không đổi.
+*D. ít nhất một trong hai (áp suất và thể tích) thay đổi.
+Lời giải: Ta có $\frac{pV}{T} = C \Rightarrow pV = C \cdot T$. Khi $T$ thay đổi thì tích $pV$ bắt buộc phải thay đổi, suy ra áp suất $p$ và thể tích $V$ không thể đồng thời giữ nguyên. Tức là ít nhất một trong hai đại lượng $p$ hoặc $V$ phải thay đổi. **Chọn D**
+
+Câu 7. Hiện tượng quả bóng bàn bị bẹp được nhúng vào nước thì phồng lên như cũ liên quan đến đẳng quá trình nào của chất khí?
+A. Vì trong hiện tượng này, thể tích khí tăng theo nhiệt độ nên liên quan đến quá trình đẳng áp.
+B. Vì trong hiện tượng này, áp suất khí tăng theo nhiệt độ nên liên quan đến quá trình đẳng tích.
+C. Vì trong hiện tượng này có sự thay đổi thể tích và áp suất nên liên quan đến quá trình đẳng nhiệt.
+*D. Hiện tượng này không phải là một đẳng quá trình.
+Lời giải: Khi nhúng quả bóng bẹp vào nước nóng, không khí bên trong bóng bàn thay đổi cả nhiệt độ, thể tích và áp suất. Do đó, hiện tượng này không phải là một đẳng quá trình. **Chọn D**
+
+Câu 8. Một khối khí xác định ở trạng thái ban đầu xác định. Để đưa nhiệt độ của khí trở lại nhiệt độ ban đầu thông qua sự thay đổi trạng thái, các quá trình có thể được thực hiện là
+*A. Đầu tiên tăng thể tích đẳng áp, sau đó giảm áp suất đẳng tích.
+B. Đầu tiên giảm thể tích đẳng áp, sau đó giảm áp suất đẳng tích.
+C. Đầu tiên tăng áp suất đẳng tích, sau đó tăng thể tích đẳng áp.
+D. Đầu tiên giảm áp suất đẳng tích, sau đó giảm thể tích đẳng áp.
+Lời giải: Giả sử trạng thái ban đầu là $\left( p_{1},V_{1},T_{1} \right)$.
+- Đầu tiên, tăng thể tích đẳng áp ($p_{1}$ không đổi, $V_{2} > V_{1}$) $\Rightarrow T_{2} = T_{1}\frac{V_{2}}{V_{1}} > T_{1}$.
+- Sau đó, giảm áp suất đẳng tích ($V_{2}$ không đổi, $p_{2} < p_{1}$) $\Rightarrow T_{3} = T_{2}\frac{p_{2}}{p_{1}} = T_{1}\frac{V_{2}p_{2}}{V_{1}p_{1}}$. Chọn $p_{2} = p_{1}\frac{V_{1}}{V_{2}} < p_{1}$, ta thu được $T_{3} = T_{1}$. **Chọn A**
+
+Câu 9. Hãy dùng đồ thị $p - V$ để tìm xem dãy các quá trình nối tiếp nào có thể khép kín thành một chu trình?
+A. Dãn đẳng áp, dãn đẳng nhiệt, làm lạnh đẳng tích.
+B. Đun nóng đẳng tích, dãn đẳng nhiệt, dãn đẳng áp.
+*C. Dãn đẳng nhiệt, nén đẳng áp, đun nóng đẳng tích.
+D. Dãn đẳng áp, nén đẳng nhiệt, đun nóng đẳng tích.
+Lời giải: Xét chu trình ở đáp án C:
+- (1) $\rightarrow$ (2): Dãn đẳng nhiệt ($T$ không đổi, $V$ tăng từ $V_{1} \rightarrow V_{2}$, $p$ giảm từ $p_{1} \rightarrow p_{2} = p_{1}\frac{V_{1}}{V_{2}}$).
+- (2) $\rightarrow$ (3): Nén đẳng áp ($p_{2}$ không đổi, $V$ giảm từ $V_{2}$ về $V_{1}$).
+- (3) $\rightarrow$ (1): Đun nóng đẳng tích ($V_{1}$ không đổi, $p$ tăng từ $p_{2}$ về $p_{1}$).
+Chu trình này khép kín hoàn toàn trên đồ thị $p - V$. **Chọn C**
+
+Câu 10. Ở điều kiện tiêu chuẩn (nhiệt độ $0^{\circ}C$ và áp suất là $1\text{ }atm$) thì 1 mol của bất kì chất khí nào đều chiếm 1 thể tích là:
+A. 2,24 lít
+*B. 22,4 lít
+C. 2,4 lít
+D. 24 lít
+Lời giải: Ở điều kiện tiêu chuẩn ($0^{\circ}\text{C},1\text{ atm}$), $1\text{ mol}$ khí lý tưởng bất kỳ luôn chiếm thể tích $22,4\text{ lít}$.
+**Chọn B**
+
+Câu 11. Nếu áp suất khí đo bằng đơn vị $Pa\left( N/m^{2} \right)$, thể tích đo bằng đơn vị $m^{3}$, nhiệt độ tuyệt đối có đơn vị $K$ thì hằng số chất khí có giá trị:
+*A. $R = 8,31\text{ }J/mol$.K
+B. $R = 0,082\text{ }J/mol.K$
+C. $R = 6,02\text{ }J/mol$.K
+D. $R = 22,4\text{ }J/mol.K$.
+Lời giải: Trong hệ SI, khi $p$ tính theo $\text{Pa}$, $V$ tính theo $\text{m}^{3}$, $T$ tính theo $\text{K}$, hằng số khí lý tưởng có giá trị $R = 8,31\text{ J/(mol.K)}$. **Chọn A**
+
+Câu 12. Một khối khí lý tưởng xác định chứa $n$ mol khí trong bình có thể tích $V$, áp suất $p$ và nhiệt độ tuyệt đối $T$. Hằng số khí lý tưởng $R$ có giá trị bằng với
+A. $\frac{nT}{pV}$
+B. $\frac{pV}{T}$
+*C. $\frac{pV}{nT}$
+D. $\frac{npV}{T}$
+Lời giải: Phương trình Cla-pê-rôn: $pV = nRT \Rightarrow R = \frac{pV}{nT}$. **Chọn C**
+
+Câu 13. Gọi p, V, T là các thông số trạng thái, m là khối lượng khí, $M$ là khối lượng mol của khí và $R$ là hằng số của khí lí tưởng. Phương trình Cla-pê-rôn:
+A. $pVT = \frac{m}{M}R$
+*B. $\frac{pV}{T} = \frac{m}{M}R$
+C. $\frac{pV}{T} = \frac{M}{m}R$
+D. $\frac{pV}{T} = \frac{1}{Mm}R$
+Lời giải: Phương trình Cla-pê-rôn-Men-đê-lê-ép biến đổi thành: $pV = \frac{m}{M}RT \Rightarrow \frac{pV}{T} = \frac{m}{M}R$. **Chọn B**
+
+Câu 14. Một khối khí lí tưởng xác định ở trạng thái có các thông số áp suất, thể tích và nhiệt độ tuyệt đối lần lượt là p, V và T. $N_{A}$ và R lần lượt là hằng số Avogadro và hằng số khí lí tưởng. Số phân tử khí được xác định bằng biểu thức
+A. $N = \frac{p.V.R}{T.N_{A}}$.
+*B. $N = \frac{p.V}{R.T}.N_{A}$.
+C. $N = \frac{R.T}{p.V}.N_{A}$.
+D. $N = \frac{p.V.T}{R}.N_{A}$.
+Lời giải: Số mol khí $n = \frac{pV}{RT}$.
+Số phân tử khí $N = nN_{A} = \frac{pV}{RT}.N_{A}$. **Chọn B**
+
+Câu 15. Một khối khí lí tưởng xác định có áp suất $p_{1}$, nhiệt độ tuyệt đối $T_{1}$, số mol $n_{1}$ được chứa trong một bình kín có van xả khí. Sau khi mở van xả bớt một phần khí ra ngoài, khối khí còn lại trong bình có áp suất $p_{2}$, nhiệt độ tuyệt đối $T_{2}$, số mol $n_{2}$. Biết thể tích V của bình không thay đổi. Biểu thức nào sau đây là đúng?
+A. $\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}}$.
+B. $\frac{p_{1}}{T_{2}} = \frac{p_{2}}{T_{1}}$.
+*C. $\frac{p_{1}}{n_{1}T_{1}} = \frac{p_{2}}{n_{2}T_{2}}$.
+D. $\frac{p_{1}}{n_{1}T_{2}} = \frac{p_{2}}{n_{2}T_{1}}$.
+Lời giải: Phương trình Clapeyron-Mendeléev cho khối khí trước và sau khi xả:
+$p_{1}V = n_{1}RT_{1} \Rightarrow \frac{p_{1}}{n_{1}T_{1}} = \frac{R}{V}$ và $p_{2}V = n_{2}RT_{2} \Rightarrow \frac{p_{2}}{n_{2}T_{2}} = \frac{R}{V}$ ⇒ $\frac{p_{1}}{n_{1}T_{1}} = \frac{p_{2}}{n_{2}T_{2}}$. **Chọn C**
+
+Câu 16. Hai phòng kín có thể tích bằng nhau, thông với nhau bằng một cửa mở. Nhiệt độ không khí trong hai phòng khác nhau, thì số phân tử trong mỗi phòng so với nhau sẽ là
+A. bằng nhau.
+B. nhiều hơn ở phòng nóng.
+*C. nhiều hơn ở phòng lạnh.
+D. tuỳ theo kích thước của cửa.
+Lời giải: Do cửa mở nên áp suất không khí hai phòng như nhau ($p_{1} = p_{2} = p$). Thể tích hai phòng bằng nhau ($V_{1} = V_{2} = V$).
+Số phân tử khí $N = nN_{A} = \frac{pV}{RT}N_{A} \Rightarrow N \sim \frac{1}{T}$.
+Nhiệt độ $T$ phòng lạnh nhỏ hơn nên số phân tử phòng lạnh nhiều hơn. **Chọn C**
+
+Câu 17. Một bong bóng khí nổi lên từ đáy hồ. Biết nhiệt độ của nước hồ giảm khi độ sâu tăng. Lực đẩy Archimedes tác dụng lên bong bóng trong quá trình nó nổi lên là
+A. không đổi.
+*B. tăng dần.
+C. giảm dần.
+D. chưa xác định.
+Lời giải: Khi bong bóng nổi lên:
+- Độ sâu giảm làm áp suất nước tác dụng lên nó giảm ($p$ giảm).
+- Nhiệt độ nước tăng ($T$ tăng) vì đề bài cho nhiệt độ nước giảm khi độ sâu tăng.
+Từ $V = \frac{nRT}{p}$, do $p$ giảm và $T$ tăng nên thể tích $V$ của bóng tăng lên.
+Lực đẩy Archimedes $F_{A} = \rho gV$ sẽ tăng dần do $V$ tăng. **Chọn B**
+
+Câu 18. Hai bình có dung tích bằng nhau chứa cùng một loại khí. Khối lượng của khí lần lượt là $m$ và $m^{'}$. Ta có đồ thị như hình. Nhận xét nào sau đây là đúng?
+Hình: de/hinh/thaythanh-b11-h2.png
+A. $m = m'$.
+*B. $m' > m$.
+C. $m' < m$.
+D. $m' \leq m$.
+Lời giải: $\frac{pV}{T} = nR = \frac{m}{M}R \Rightarrow p = \frac{mR}{MV}.T \Rightarrow$hệ số góc là $\frac{mR}{MV}$ ⇒ $m^{'} > m$. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi nhận xét về loại bóng thám không (có tổng khối lượng vỏ bóng và khí trong bóng không đổi).
+Hình: de/hinh/thaythanh-b11-h3.png
+a) Người ta dùng cao su tự nhiên, ít dùng cao su tổng hợp để làm bóng mặc dù nó đắt hơn chỉ vì lí do bảo vệ môi trường. (S)
+b) Bóng thám không chỉ có thể bay lên được trong điều kiện khối lượng riêng của bóng nhỏ hơn khối lượng riêng của không khí bên ngoài. (Đ)
+c) Khi càng lên cao thì thể tích của bóng càng tăng. (Đ)
+d) Khi bóng thám không bay lên cao, khí trong bóng tuân theo định luật Boyle. (S)
+Lời giải: a) Sai: Người ta dùng cao su tự nhiên để làm bóng thám không chủ yếu vì tính đàn hồi cao và chịu được nhiệt độ thấp tốt hơn cao su tổng hợp (khi lên cao nhiệt độ giảm mạnh, cao su tổng hợp dễ bị cứng và nứt), chứ không phải chỉ vì lí do bảo vệ môi trường.
+b) Đúng: Để bóng có thể bay lên, lực đẩy Archimedes phải lớn hơn trọng lực. Điều kiện tương đương với khối lượng riêng trung bình của cả hệ (vỏ + khí) nhỏ hơn khối lượng riêng của không khí bên ngoài.
+c) Đúng: Khi càng lên cao, áp suất khí quyển giảm nhanh, trong khi nhiệt độ giảm chậm hơn. Theo phương trình trạng thái khí lý tưởng $\frac{pV}{T} = const$, thể tích $V$ sẽ tăng lên để cân bằng áp suất bên ngoài (vỏ bóng có tính đàn hồi, giãn nở theo).
+d) Sai: Định luật Boyle áp dụng cho quá trình **đẳng nhiệt** ($T = \text{const}$, $pV = \text{const}$). Khi bóng bay lên cao, nhiệt độ thay đổi (giảm dần), do đó khí trong bóng **không** tuân theo định luật Boyle mà phải tuân theo phương trình trạng thái của khí lý tưởng.
+
+Câu 2. Một lượng khí lí tưởng xác định biến đổi theo ba giai đoạn từ trạng thái 1 đến trạng thái 2 đến trạng thái 3 rồi về trạng thái 1 như Hình a
+Hình: de/hinh/thaythanh-b11-h4.png
+a) Quá trình biến đổi từ trạng thái 2 đến trạng thái 3 là quá trình đẳng nhiệt, thể tích tăng và áp suất giảm. (S)
+b) Trong hệ trục toạ độ OpT thì quá trình biến đổi trạng thái của lượng khí đã cho có dạng như Hình b. (Đ)
+c) Quá trình biến đổi từ trạng thái 1 đến trạng thái 2 là quá trình đẳng áp, thể tích tăng và nhiệt độ tăng. (Đ)
+d) Trong hệ trục toạ độ OpV thì quá trình biến đổi trạng thái của lượng khí đã cho có dạng như Hình c. (S)
+Lời giải: a) Sai: (2) → (3) Thể tích giảm ⇒ áp suất tăng
+b) Đúng: 
+(1) → (2): Đẳng áp
+$(2) \rightarrow (3)$: Đẳng nhiệt
+$(3) \rightarrow (1)$: Đẳng tích
+c) Đúng: . Trong quá trình đẳng áp, V và T tỉ lệ thuận.
+d) Sai: $.\ (1) \rightarrow (2)$: Đẳng áp
+
+Câu 3. Hình bên cho thấy một người đang bơm xe đạp, mỗi động tác đẩy pit-tông xuống ứng với một lượng không khí đang được đưa vào trong săm xe. Trong quá trình bơm, tất cả các thông số trạng thái: thể tích, áp suất, nhiệt độ và cả lượng không khí trong săm xe thay đổi. Xét tính đúng sai của các mệnh đề sau:
+Hình: de/hinh/thaythanh-b11-h5.jpg
+a) Khi pit-tông được đẩy xuống, thể tích của khí trong bơm giảm, dẫn đến áp suất khí tăng theo định luật Boyle. (S)
+b) Trong quá trình bơm xe, nếu thể tích không đổi mà nhiệt độ của khí tăng, áp suất của khí sẽ giảm. (S)
+c) Mỗi khi đẩy pit-tông xuống, lượng không khí trong săm xe tăng lên, làm cho tổng khối lượng không khí trong săm tăng. (Đ)
+d) Phương trình trạng thái khí lí tưởng $pV = nRT$ có thể áp dụng để tính toán sự thay đổi các thông số trạng thái của không khí trong quá trình bơm xe đạp một cách chính xác. (S)
+Lời giải: a) Sai: . Đề cho T thay đổi
+b) Sai: . Áp suất khí tăng
+c) Đúng: 
+d) Sai: Chỉ là một cách gần đúng
+
+Câu 4. $A$ và $B$ là hai cylinder ($xy$ lanh) giống hệt nhau được cố định trên mặt đất, chứa cùng một loại khí với khối lượng bằng nhau và ở cùng nhiệt độ. C và $D$ là hai quả cân với $m_{C} > m_{D}$, được nối với piston (pít tông) của A và B. Ở trạng thái cân bằng, hai vật C và D ở cùng một độ cao đủ lớn. Bỏ qua khối lượng piston và mọi ma sát. Cho áp suất khí quyển là $p_{0}$; gia tốc trọng trường là $g$; diện tích tiết diện mỗi cylinder là $S$, thành cylinder đủ cao. Biết rằng, sau khi thực hiện quá trình đun nóng, nhiệt độ ổn định của khí trong cả hai cylinder đều tăng thêm $10^{\circ}C.$
+Hình: de/hinh/thaythanh-b11-h6.png
+a) Áp suất khí trong mỗi cylinder tác dụng theo mọi hướng. (Đ)
+b) Áp suất khí ban đầu trong ngăn A là $p_{A} = p_{0} + \frac{m_{C}.g}{S}$. (S)
+c) Ở trạng thái cuối, áp suất của khí trong mỗi cylinder bằng áp suất ban đầu. (Đ)
+d) Ở trạng thái cuối, vật C ở vị trí thấp hơn vật D (Đ)
+Lời giải: a) Đúng: 
+b) Sai: 
+c) Đúng: Khi hệ đạt trạng thái cân bằng, áp suất của khí trong mỗi cylinder bằng $p = p_{0} - \frac{mg}{S}$
+Khối lượng của mỗi vật không đổi nên áp suất của khí trong mỗi cylinder bằng áp suất ban đầu.
+d) Đúng: 
+⇒ bên A thể tích tăng nhiều hơn bên B **⇒** vật C ở thấp hơn vật D
+Hình: de/hinh/thaythanh-b11-h7.png
+Hình: de/hinh/thaythanh-b11-h8.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Số phân tử oxygen có trong phổi là $x.10^{22}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).
+Đáp án: 2,8
+Lời giải: $$n_{kk} = \frac{pV}{RT} = \frac{101.10^{3}.5,7.10^{- 3}}{8,31.(37 + 273)} \approx 0,223mol$$
+$N_{kk} = nN_{A} = 0,223.6,02.10^{23} \approx 13,4.10^{22}$ phân tử
+$N_{O_{2}} = 0,21N_{kk} = 0,21.13,4.10^{22} \approx 2,8.10^{22}$ phân tử
+Trả lời ngắn: 2,8
+
+Câu 2. Khi người đó hít sâu, giả sử không khí trong phổi có ${1,4.10}^{23}$ phân tử. Dung tích phổi khi đó là bao nhiêu lít (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 5,9
+Lời giải: $$n_{kk} = \frac{N_{kk}}{N_{A}} = \frac{1,4.10^{23}}{6,02.10^{23}} = \frac{10}{43}mol$$
+$$n_{kk} = \frac{pV}{RT} \Rightarrow \frac{10}{43} = \frac{101.10^{3}.V}{8,31.(37 + 273)} \Rightarrow V \approx 5,9.10^{- 3}m^{3} = 5,9lít$$
+Trả lời ngắn: 5,9
+*Nội dung câu 3 và 4:* Trong các trạm không gian vũ trụ, cần thu hồi khí oxygen $O_{2}$ từ khí carbon dioxide $CO_{2}$ do các nhà du hành thở ra để tái sử dụng. Trong một phương pháp thu hồi, cứ 1,00 mol $CO_{2}$ tạo ra 1,00 mol $O_{2}$ và 1,00 mol methane $CH_{4}$. Sau một thời gian, lượng khí $CO_{2}$ thu được là 0,390 kg. Khí $CH_{4}$ và $O_{2}$ tạo thành từ lượng $CO_{2}$ nói trên được chứa trong hai bình khác nhau ban đầu đều chứa khí. Khối lượng mol của $CO_{2}$ và $O_{2}$ lần lượt là 44,0 g/mol và 32,0 g/mol. Coi các khí là khí lí tưởng.
+
+Câu 3. Bình chứa khí $CH_{4}$ có thể tích 115 lít và được duy trì ở nhiệt độ -45°C. Áp suất của khí $CH_{4}$ trong bình là $x.10^{5}$ Pa. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 1,46
+Lời giải: $n = \frac{m_{CO_{2}}}{M_{CO_{2}}} = \frac{0,39}{44.10^{- 3}} = \frac{195}{22}$ mol
+$\frac{pV}{T} = nR \Rightarrow \frac{p.115.10^{- 3}}{- 45 + 273} = \frac{195}{22}.8,31 \Rightarrow p \approx 1,46.10^{5}$ Pa
+Trả lời ngắn: 1,46
+
+Câu 4. Khi một lượng khí $O_{2}$ được rút ra để sử dụng thì áp suất khí trong bình chứa khí $O_{2}$ bằng 58% áp suất khí khi chưa rút, nhiệt độ của bình khí không đổi. Khối lượng khí $O_{2}$ đã được rút ra khỏi bình là bao nhiêu kilogram (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,12
+Lời giải: $n = \frac{pV}{RT} \Rightarrow \frac{n'}{n} = \frac{p'}{p} \Rightarrow \frac{n'}{195/22} = 0,58 \Rightarrow n' = \frac{1131}{220}mol$
+$\Delta m = m - m' = nM - n'M = \frac{195}{22}.32 - \frac{1131}{220}.32 \approx 119g \approx 0,12kg$
+Trả lời ngắn: 0,12
+*Nội dung câu 5 và 6*: Trước khi khởi hành, người lái xe điều chỉnh áp suất khí trong lốp xe ô tô về giá trị khuyến nghị của nhà sản xuất. Khi đó, nhiệt độ của khí trong lốp xe là 14,5°C. Sau khi lái xe được một quãng đường, cảm biển cho biết nhiệt độ của khí trong lốp là 48,5°C. Coi khí trong lốp xe là khí lí tưởng và thể tích lốp xe không thay đổi.
+
+Câu 5. Áp suất khí trong lốp xe đã tăng thêm bao nhiêu phần trăm so với giá trị khuyến nghị (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 11,8
+Lời giải: $\frac{p_{1}}{T_{1}} = \frac{p_{2}}{T_{2}} \Rightarrow \frac{p_{2}}{p_{1}} = \frac{T_{2}}{T_{1}} = \frac{48,5 + 273}{14,5 + 273} = 1,118 = 111,8\% = 100\% + 11,8\%$
+Trả lời ngắn: 11,8
+
+Câu 6. Người lái xe giảm áp suất khí trong lốp về giá trị khuyến nghị bằng cách xả bớt một lượng khí qua van. Nhiệt độ của khí trong lốp xe vẫn giữ ở mức 48,5°C. Khối lượng khí đã được xả ra ngoài bằng bao nhiêu phần trăm khối lượng khí trong lốp xe trước khi xả (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 10,6
+Lời giải: $\frac{pV}{T} = nR = \frac{m}{M}R \Rightarrow \frac{m_{3}}{m_{1}} = \frac{T_{1}}{T_{3}} = \frac{14,5 + 273}{48,5 + 273} \approx 0,894 = 89,4\% = 100\% - 10,6\%$
+Trả lời ngắn: 10,6
