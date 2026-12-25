@@ -1,0 +1,241 @@
+Thầy Thái Văn Thành – Đề B16
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đại lượng nào đặc trưng cho độ mạnh, yếu của từ trường tại một điểm?
+A. Lực từ
+*B. Cảm ứng từ
+C. Cường độ dòng điện
+D. Điện thế
+Lời giải: Cảm ứng từ (B) là đại lượng vật lý đặc trưng cho độ mạnh yếu của từ trường tại một điểm.
+Đơn vị của cảm ứng từ là Tesla (T).
+Càng lớn thì từ trường càng mạnh. **Chọn B**
+
+Câu 2. Trái Đất được xem như một nam châm khổng lồ vì:
+*A. Có từ trường bao quanh và có hai cực từ
+B. Có lực hút mọi vật về tâm Trái Đất
+C. Có khối lượng rất lớn nên tạo ra từ trường
+D. Có lớp không khí dày tạo ra lực hút
+Lời giải: Trái Đất được coi như một nam châm khổng lồ vì xung quanh Trái Đất tồn tại từ trường, gọi là từ trường Trái Đất.
+Từ trường này có hai cực từ: cực Bắc từ và cực Nam từ, tương tự như nam châm thẳng. **Chọn A**
+
+Câu 3. Nhận định nào sau đây là sai.
+A. Các đường mạt sắt của từ phổ cho biết dạng của đường sức từ.
+B. Các đường sức từ của từ trường đều là những đường thẳng song song, cách đều nhau.
+C. Các đường sức điện thì có thể không kín, nhưng các đường sức từ là những đường cong kín.
+*D. Trong từ trường, một điện tích điểm chuyển động theo quỹ đạo tròn thì quỹ đạo của nó là một đường sức từ của từ trường.
+Lời giải: Lực từ luôn vuông góc với vận tốc, nên hướng chuyển động của điện tích (quỹ đạo tròn) vuông góc với đường sức từ, chứ không trùng với nó. **Chọn D**
+
+Câu 4. Một dòng electron đang dịch chuyển theo chiều dương của trục $Ox$ trong từ trường có cảm ứng từ hướng theo chiều dương của trục $Oy$. Lực từ tác dụng lên các điện tích có hướng
+Hình: de/hinh/thaythanh-b16-h1.png
+A. theo chiều dương của $Ox$.
+B. theo chiều âm của $Ox$.
+C. theo chiều dương của $Oz$.
+*D. theo chiều âm của $Oz$.
+Lời giải: Dòng electron đang dịch chuyển theo chiều dương của trục $Ox$ ⇒ chiều dòng điện ngược chiều dương của trục Ox. Áp dụng quy tắc bàn tay trái được lực từ theo chiều âm của $Oz$. **Chọn D**
+
+Câu 5. Xét một tia sét đánh, có dòng điện tích âm chuyển động từ đám mây xuống mặt đất theo phương thẳng đứng. Từ trường của Trái Đất hướng về phía Bắc. Tia sét bị từ trường Trái Đất làm chệch hướng theo hướng nào?
+A. Bắc.
+B. Nam.
+C. Đông.
+*D. Tây.
+Lời giải: Dòng điện tích âm (electron) chuyển động từ mây xuống đất → hướng chuyển động của electron là thẳng đứng xuống dưới.
+Nhưng chiều dòng điện quy ước là ngược chiều chuyển động của electron, tức là từ đất lên trời (hướng thẳng đứng lên trên).
+Từ trường Trái Đất hướng về phía Bắc.
+Áp dụng quy tắc bàn tay trái được lực từ hướng về phía Tây. **Chọn D**
+
+Câu 6. Một dây dẫn được đặt nằm ngang theo hướng nam bắc trong một từ trường đều có cảm ứng từ nằm ngang hướng về phía đông. Trong dây dẫn có dòng electron chuyển động theo chiều về phía nam. Lực tác dụng lên dây
+A. có hướng là hướng đông.
+*B. có hướng thẳng đứng trên xuống.
+C. có hướng thẳng đứng dưới lên
+D. bằng không.
+Lời giải: Vì dòng điện quy ước ngược chiều chuyển động của electron nên dòng điện hướng về phía Bắc.
+Áp dụng quy tắc bàn tay trái được lực từ có hướng thẳng đứng trên xuống**. Chọn B**
+
+Câu 7. Một electron chuyển động thẳng đều, bay vào trong một từ trường đều theo phương của đường cảm ứng từ. Kết luận nào sau đây là đúng?
+A. Do tác dụng của từ trường electron chuyển động chậm dần đều.
+B. Do tác dụng của từ trường electron chuyển động nhanh dần đều.
+C. Do tác dụng của từ trường electron chuyển động tròn đều với tốc độ cũ.
+*D. electron vẫn chuyển động thẳng đều với vận tốc cũ.
+Lời giải: **. Chọn D**
+Hình: de/hinh/thaythanh-b16-h16.png
+
+Câu 8. Hạt electron bay vào trong một từ trường đều theo hướng của từ trường $\overrightarrow{B}$ thì
+A. Hướng chuyển động thay đổi
+B. Độ lớn của vận tốc thay đổi
+C. Động năng thay đổi
+*D. Chuyển động không thay đổi
+Lời giải: . **Chọn D**
+Hình: de/hinh/thaythanh-b16-h17.png
+
+Câu 9. Lực từ tác dụng lên điện tích chuyển động trong từ trường theo phương không song song với đường sức từ
+A. có phương song song với vectơ vận tốc.
+B. làm thay đổi tốc độ của điện tích.
+C. có phương song song với vectơ cảm ứng từ.
+*D. làm thay đổi hướng của vectơ vận tốc.
+Lời giải: Lực Lorentz $\vec{F} \perp \vec{v}$ nên công của lực từ bằng 0 ⇒ tốc độ không thay đổi mà chỉ làm thay đổi hướng của vectơ vận tốc. **Chọn D**
+
+Câu 10. Trong một từ trường đều, một electron chuyển động tròn đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Vận tốc của hạt không đổi.
+B. Động năng của hạt tăng.
+C. Gia tốc của hạt không đổi.
+*D. Lực từ không sinh công.
+Lời giải: Lực Lorentz $\vec{F} \perp \vec{v}$ nên công của lực từ bằng 0. **Chọn D**
+
+Câu 11. Một hạt tích điện chuyển động tròn đều trong từ trường đều chỉ do tác dụng của lực từ. Phát biểu nào sau đây là đúng?
+A. Gia tốc của hạt không đổi.
+B. Lực từ sinh công âm.
+*C. Lực từ làm thay đổi vận tốc của hạt.
+D. Động lượng của hạt không đổi.
+Lời giải: Vận tốc thay đổi hướng. **Chọn C**
+
+Câu 12. Bố trí một thí nghiệm như hình. Kết luận nào sau đây là **sai**?
+Hình: de/hinh/thaythanh-b16-h2.png
+A. Dòng điện chạy trong hai dây dẫn có chiều ngược nhau.
+B. Lực từ tác dụng lên hai dây dẫn mang dòng điện là lực đẩy có chiều ngược nhau và vuông góc với hai dây dẫn.
+*C. Lực từ tác dụng lên hai dây dẫn mang dòng điện là lực hút có chiều ngược nhau và vuông góc với hai dây dẫn.
+D. Độ lớn lực tương tác từ giữa hai dây dẫn thay đổi khi thay đổi giá trị của biến trở.
+Lời giải: **Chọn C**
+
+Câu 13. Để khảo sát lực từ tác dụng lên đoạn dây dẫn mang dòng điện người ta sử dụng thiết bị như Hình. Dụng cụ số (13) và (1) là gì?
+Hình: de/hinh/thaythanh-b16-h3.png
+*A. Nguồn điện, nam châm
+B. Vôn kế, nam châm
+C. Ampe kế, cuộn dây
+D. Máy biến áp, nam châm
+Lời giải: **Chọn A**
+
+Câu 14. Quan sát hình vẽ bố trí thí nghiệm để đo cảm ứng từ bằng cân "dòng điện", ý nào sau đây **không** đúng.
+Hình: de/hinh/thaythanh-b16-h4.png
+*A. Bộ phận số (4) là nam châm vĩnh cửu.
+B. Công tắc (5), (6) có tác dụng đảo chiều dòng điện qua nam châm và khung dây.
+C. Hai núm xoay (1), (2) dùng để điều chỉnh cường độ dòng điện qua khung dây và nam châm.
+D. Quả nặng (10) là đối trọng để điều chỉnh trạng thái cân bằng của đòn cân.
+Lời giải: Bộ phận số (4) là nam châm điện. **Chọn A**
+
+Câu 15. Hình vẽ bên dưới là mô hình thí nghiệm để đo độ lớn cảm ứng từ trong lòng một nam châm hình chữ U. Với: (1) là đoạn dây dẫn, (2) là nam châm, (3) là cân điện tử. Ban đầu không cho dòng điện chạy qua dây dẫn và điều chỉnh để cân chỉ số 0. Để số chỉ của cân tăng thì ta phải
+Hình: de/hinh/thaythanh-b16-h5.png
+*A. thiết lập dòng điện một chiều chạy trong dây dẫn (1) theo chiều từ trái sang phải.
+B. thiết lập dòng điện một chiều chạy trong dây dẫn (1) theo chiều từ phải sang trái.
+C. thiết lập dòng điện xoay chiều chạy trong dây dẫn (1) theo chiều từ phải sang trái.
+D. thiết lập dòng điện xoay chiều chạy trong dây dẫn (1) theo chiều từ trái sang phải.
+Lời giải: Số chỉ cân tăng ⇒ lực từ tác dụng vào nam châm hướng xuống ⇒ lực từ tác dụng vào dây dẫn hướng lên. Đường sức từ có chiều ra bắc vào nam (màu đỏ sang màu xanh). Áp dụng quy tắc bàn tay trái được dòng điện chạy trong dây dẫn (1) theo chiều từ trái sang phải. **Chọn A**
+*Nội dung câu 16 và 17:* Khi đo cảm ứng từ bằng phương pháp cân dòng điện, một học sinh bố trí thí nghiệm như hình bên. Sau khi hiệu chỉnh cân về số 0, thay đổi lần lượt thay đổi các giá trị cường độ dòng điện chạy qua dây dẫn và ghi lại số chỉ của cân.
+Hình: de/hinh/thaythanh-b16-h6.png
+
+Câu 16. Đồ thị biểu diễn sự thay đổi chỉ số của cân theo cường độ dòng điện được cho ở hình dưới.
+Biểu thức nào sau đây **đúng**?
+Hình: de/hinh/thaythanh-b16-h7.png
+A. $\tan\alpha = \frac{B.g}{\mathcal{l}}$
+B. $\tan\alpha = \frac{B.g}{m}$
+*C. $\tan\alpha = \frac{B.\mathcal{l}}{g}$
+D. $\tan\alpha = \frac{B.m}{g}$
+Lời giải: . **Chọn C**
+Hình: de/hinh/thaythanh-b16-h19.png
+
+Câu 17. Khi cho dòng điện có cường độ I(A) chạy qua đoạn dây dẫn có phần nằm trong từ trường của nam châm là $\mathcal{l}$, cân chỉ giá trị $m$. Lấy $g = 9,8m/s^{2}$. Độ lớn cảm ứng từ được xác định bằng công thức
+A. $B = \frac{I.\mathcal{l}}{mg}$
+B. $B = \frac{m.g.I}{\mathcal{l}}$
+*C. $B = \frac{m.g}{\mathcal{l.}I}$
+D. $B = \frac{I}{m.g.\mathcal{l}}$
+Lời giải: . **Chọn C**
+Hình: de/hinh/thaythanh-b16-h20.png
+
+Câu 18. Một học sinh thực hiện thí nghiệm để xác định độ lớn lực từ giữa hai nam châm như hình vẽ: đặt nam châm 1 trên cân thì số chỉ của cân là 80,0g; sau đó đặt nam châm 2 phía trên nam châm 1 thì số chỉ của cân là 83,1g. Gia tốc trong trường tại nơi làm thí nghiệm là $9,8{m/s}^{2}$. Thí nghiệm này cho biết
+Hình: de/hinh/thaythanh-b16-h9.png
+*A. Độ lớn lực từ tương tác giữa nam châm là $30,38mN$.
+B. Cực từ X của nam châm 2 là cực nam.
+C. Khối lượng của nam châm 2 là $3,1g$.
+D. Lực từ tương tác giữa hai nam châm là lực hút.
+Lời giải: Ta thấy khi đưa nam châm 2 lại gần nam châm 1, giá trị trên cân tăng lên chứng tỏ tương tác giữa hai nam châm là tương tác đẩy và cực từ X của nam châm 2 là cực Bắc (N). Độ lớn của lực từ này: $F_{t} = \Delta m.g = (83,1 - 80).10^{- 3}.9,8 = 0,03038\ N = 30,38\ mN.\ $**Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Dùng thông tin sau cho câu 1, 2 và 3: Một nhóm học sinh đo cảm ứng từ của từ trường đều giữa hai nhánh nam châm điện bằng bộ thí nghiệm như hình. Hai núm xoay (1) và (2) để thay đổi các giá trị cường độ dòng điện qua khung dây (3) và cuộn dây của nam châm điện hình chữ U (4). Hai công tắc (5) và (6) có tác dụng đảo chiều dòng điện qua khung dây và cuộn dây của nam châm điện. Đèn báo (7) cho biết chiều từ trường đều trong lòng cuộn dây của nam châm điện. Nguồn điện (8) nối với hai đầu mạch điện trong hộp gỗ để tạo ra các dòng điện. Bảng chia độ (9) gắn với khung dây (3) để xác định góc hợp bởi mặt phẳng khung dây này và đường sức từ. Quả nặng (10) làm đối trọng để điều chỉnh trạng thái cân bằng của đòn cân (11). Ampe kế (12) cho biết giá trị cường độ dòng điện I qua khung dây. Lực kế (13).
+Tiến hành thí nghiệm: Bước 1: Bố trí thí nghiệm như hình. Bước 2: Điều chỉnh để đòn cân nằm ngang, đọc số chỉ F₁ của lực kế. Bước 3: Bật công tắc để dòng điện chạy qua khung dây và nam châm điện, chọn chiều dòng điện sao cho lực từ tác dụng lên cạnh của khung dây hướng thẳng đứng từ trên xuống; đọc số chỉ ampe kế (12); điều chỉnh để đòn cân trở lại nằm ngang, đọc số chỉ F₂ của lực kế; lực từ F = F₂ − F₁. Bước 4: Lặp lại bước 3 với ít nhất hai giá trị I khác nhau.
+Hình: de/hinh/thaythanh-b16-h10.jpeg
+a) Cơ sở lí thuyết của thí nghiệm này dựa trên tác dụng lực của từ trường đều lên đoạn dây dẫn có dòng điện chạy qua. (Đ)
+b) Trước khi bật công tắc cho dòng điện chạy qua khung dây dẫn và nam châm điện, cần phải điều chỉnh sao cho đòn cân nằm ngang rồi đọc giá trị của lực kế. (Đ)
+c) Khi đóng công tắc cho dòng điện chạy qua khung dây dẫn và nam châm điện, từ trường tạo ra bởi nam châm luôn tác dụng lực đẩy khung dây đi lên. (S)
+d) Trong thí nghiệm, từ trường tạo bởi nam châm điện tác dụng lực từ không đáng kể lên các cạnh của khung dây nằm thẳng đứng. (Đ)
+Lời giải: **a)** **Đúng.** Cơ sở là lực từ tác dụng lên đoạn dây có dòng điện trong từ trường đều.
+**b)** **Đúng.** Phải đọc F$_{1}$​ khi chưa có dòng để lấy mốc (đòn cân nằm ngang) --- khi đóng dòng thay đổi lực sẽ so sánh với mốc này
+**c)** **Sai.** Khi đóng công tắc, lực từ có thể hướng lên hoặc xuống tùy chiều dòng I so với hướng từ của nam châm. Không thể khẳng định "luôn đẩy khung dây đi lên".
+**d)** **Đúng.** Các cạnh thẳng đứng của khung song song (hoặc gần song song) với đường sức từ nên $sin\alpha \approx 0$ ⇒ lực từ lên các cạnh đó gần bằng không. Vì vậy nói "không đáng kể" là hợp lý.
+
+Câu 2. Dùng thông tin sau cho câu 1, 2 và 3: Một nhóm học sinh đo cảm ứng từ của từ trường đều giữa hai nhánh nam châm điện bằng bộ thí nghiệm như hình. Hai núm xoay (1) và (2) để thay đổi các giá trị cường độ dòng điện qua khung dây (3) và cuộn dây của nam châm điện hình chữ U (4). Hai công tắc (5) và (6) có tác dụng đảo chiều dòng điện qua khung dây và cuộn dây của nam châm điện. Đèn báo (7) cho biết chiều từ trường đều trong lòng cuộn dây của nam châm điện. Nguồn điện (8) nối với hai đầu mạch điện trong hộp gỗ để tạo ra các dòng điện. Bảng chia độ (9) gắn với khung dây (3) để xác định góc hợp bởi mặt phẳng khung dây này và đường sức từ. Quả nặng (10) làm đối trọng để điều chỉnh trạng thái cân bằng của đòn cân (11). Ampe kế (12) cho biết giá trị cường độ dòng điện I qua khung dây. Lực kế (13).
+Tiến hành thí nghiệm: Bước 1: Bố trí thí nghiệm như hình. Bước 2: Điều chỉnh để đòn cân nằm ngang, đọc số chỉ F₁ của lực kế. Bước 3: Bật công tắc để dòng điện chạy qua khung dây và nam châm điện, chọn chiều dòng điện sao cho lực từ tác dụng lên cạnh của khung dây hướng thẳng đứng từ trên xuống; đọc số chỉ ampe kế (12); điều chỉnh để đòn cân trở lại nằm ngang, đọc số chỉ F₂ của lực kế; lực từ F = F₂ − F₁. Bước 4: Lặp lại bước 3 với ít nhất hai giá trị I khác nhau.
+Hình: de/hinh/thaythanh-b16-h10.jpeg
+a) Từ trường trong vùng không gian giữa hai nhánh của nam châm điện trong thí nghiệm được xem gần đúng là từ trường đều. Chiều và độ lớn của vectơ cảm ứng từ trong vùng từ trường này không phụ thuộc vào chiều và cường độ dòng điện chạy qua cuộn dây của nam châm. (S)
+b) Có thể lấy giá trị của lực kế khi đòn cân chưa nằm ngang ổn định. (S)
+c) Công dụng của các núm xoay (1) và (2) là điều chỉnh giá trị cường độ dòng điện chạy qua khung dây và cuộn dây của nam châm điện. (Đ)
+d) Có thể thay đổi chiều của lực từ tác dụng lên khung dây bằng việc sử dụng công tắc (5) hoặc (6). (Đ)
+Lời giải: **a)** **Sai.** Từ trường giữa hai nhánh nam châm điện phụ thuộc vào dòng qua cuộn dây: độ lớn tỉ lệ với cường độ dòng (I) và chiều của $\overrightarrow{B}$ đổi nếu đổi chiều dòng trong cuộn. Không đúng khi nói "không phụ thuộc".
+**b)** **Sai.** Khi đòn cân chưa nằm ngang ổn định, giá trị lực kế chưa có mốc tham chiếu cố định và có thể dao động --- không nên lấy trị số đó.
+**c)** **Đúng.** Hai núm xoay (1) và (2) dùng để thay đổi cường độ dòng qua khung dây và qua cuộn dây nam châm điện (tức tăng/giảm I).
+**d)** **Đúng.** Đóng/ngắt hoặc đảo chiều bằng công tắc (5) hoặc (6) sẽ đảo chiều dòng qua khung hoặc cuộn dây, do đó có thể thay đổi chiều lực từ tác dụng lên khung dây.
+
+Câu 3. Dùng thông tin sau cho câu 1, 2 và 3: Một nhóm học sinh đo cảm ứng từ của từ trường đều giữa hai nhánh nam châm điện bằng bộ thí nghiệm như hình. Hai núm xoay (1) và (2) để thay đổi các giá trị cường độ dòng điện qua khung dây (3) và cuộn dây của nam châm điện hình chữ U (4). Hai công tắc (5) và (6) có tác dụng đảo chiều dòng điện qua khung dây và cuộn dây của nam châm điện. Đèn báo (7) cho biết chiều từ trường đều trong lòng cuộn dây của nam châm điện. Nguồn điện (8) nối với hai đầu mạch điện trong hộp gỗ để tạo ra các dòng điện. Bảng chia độ (9) gắn với khung dây (3) để xác định góc hợp bởi mặt phẳng khung dây này và đường sức từ. Quả nặng (10) làm đối trọng để điều chỉnh trạng thái cân bằng của đòn cân (11). Ampe kế (12) cho biết giá trị cường độ dòng điện I qua khung dây. Lực kế (13).
+Tiến hành thí nghiệm: Bước 1: Bố trí thí nghiệm như hình. Bước 2: Điều chỉnh để đòn cân nằm ngang, đọc số chỉ F₁ của lực kế. Bước 3: Bật công tắc để dòng điện chạy qua khung dây và nam châm điện, chọn chiều dòng điện sao cho lực từ tác dụng lên cạnh của khung dây hướng thẳng đứng từ trên xuống; đọc số chỉ ampe kế (12); điều chỉnh để đòn cân trở lại nằm ngang, đọc số chỉ F₂ của lực kế; lực từ F = F₂ − F₁. Bước 4: Lặp lại bước 3 với ít nhất hai giá trị I khác nhau.
+Hình: de/hinh/thaythanh-b16-h10.jpeg
+a) Quay khung dây quanh trục thẳng đứng một góc nhỏ, rồi điều chỉnh để đòn cân nằm ngang thì số chỉ lực kế sẽ giảm đi. (Đ)
+b) Xoay ngang khung dây để cạnh bên dài hơn nằm trong từ trường, rồi điều chỉnh để đòn cân nằm ngang thì số chỉ lực kế sẽ giảm đi. (S)
+c) Điều chỉnh để cường độ dòng điện chạy qua khung dây tăng lên gấp 2 lần, rồi điều chỉnh để đòn cân nằm ngang thì số chỉ lực kế sẽ tăng 2 lần. (S)
+d) Các nguyên nhân gây ra sai số có thể là: trong quá trình thí nghiệm có gió thổi làm giá trị lực kế thu được không chính xác; đòn cân chưa hoàn toàn nằm ngang; người thực hiện thí nghiệm đặt mắt khi đọc giá trị của ampe kế, lực kế chưa chính xác; lực kế chưa hiệu chỉnh đúng về vạch 0 N trước khi sử dụng; sai số còn có thể đến từ các dụng cụ đo có độ chính xác chưa cao. (Đ)
+Lời giải: a) Đúng: . Quay khung dây quanh trục thẳng đứng làm góc giữa đoạn dây chịu lực và đường sức từ tăng/giảm nên lực $F = ILBsin\theta$ giảm. Vì vậy sau khi điều chỉnh cân ngang, số chỉ lực kế giảm so với trước.
+b) Sai: . Khi xoay ngang để phần cạnh dài hơn nằm trong vùng từ trường thì chiều dài đoạn dây chịu từ trường $L$ tăng, nên lực từ $F = ILBsin\theta$ tăng (không giảm). Do đó phát biểu nói "sẽ giảm" là sai.
+c) Sai: . Nếu tăng cường độ dòng qua khung dây gấp 2 lần và từ trường (B) giữ nguyên, lực từ tỉ lệ với I nên sẽ tăng gấp 2 lần chứ không phải số chỉ lực kế tăng gấp 2 lần
+d) Đúng: Các nguyên nhân nêu đều là nguồn sai số hợp lý: gió, đòn cân chưa thăng bằng hoàn toàn, góc nhìn đọc số không chính xác, lực kế/ampe kế chưa hiệu chuẩn, và dụng cụ có độ chia nhỏ/độ chính xác hạn chế. Có thể thêm: tiếp xúc điện kém, va chạm rung lắc trong lúc đo.
+
+Câu 4. Một bạn học sinh đã làm thí nghiệm và thu được bảng số liệu như bảng dưới đây. Biết rằng giới hạn đo và độ chia nhỏ nhất của các ampe kế lần lượt là 2 A và $0,1$ A
+a) Giá trị độ lớn cảm ứng từ thu được ở các lần đo có sự khác nhau là do có sai số trong quá trình đo đạc, thu thập và xử lí số liệu. (Đ)
+b) Giá trị trung bình của độ lớn cảm ứng từ thu được trong thí nghiệm này là $0,015\text{ }T$ (làm tròn đến 3 chữ số ở phần thập phân). (S)
+c) Trong quá trình điều chỉnh dòng điện, giá trị của cường độ dòng điện đọc được từ ampe kế có thể bằng $0,25$ A (S)
+d) Sai số trung bình của độ lớn cảm ứng từ bằng $0,0001\text{ }T$ (làm tròn đến 4 chữ số thập phân sau dấu phẩy). (S)
+Lời giải: (Phần tính toán do Góc Lý Tin trình bày lại từ bảng số liệu.)
+a) Đúng: Các lần đo cho giá trị B khác nhau do sai số trong quá trình đo đạc và xử lí số liệu.
+b) Sai: Với F = F₂ − F₁ và $B = \frac{F}{NIL}$ (N = 200 vòng, L = 0,08 m): lần 1: $B = \frac{0,06}{200.0,2.0,08} = 0,01875$ T; lần 2: $B = \frac{0,11}{200.0,4.0,08} \approx 0,01719$ T; lần 3: $B = \frac{0,17}{200.0,6.0,08} \approx 0,01771$ T. Giá trị trung bình $\bar{B} \approx 0,018$ T, không phải 0,015 T.
+c) Sai: Độ chia nhỏ nhất của ampe kế là 0,1 A nên giá trị đọc được phải là bội số của 0,1 A.
+d) Sai: Sai số trung bình $\overline{\Delta B} = \frac{0,00087 + 0,00069 + 0,00017}{3} \approx 0,0006$ T, không phải 0,0001 T.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một nhóm học sinh thực hiện thí nghiệm xác định độ lớn cảm ứng từ. Bộ dụng cụ bao gồm: dây dẫn CD mang dòng điện không đổi (1), nam chậm hình chữ U tạo từ trường đều (2), cân điện tử (3). Nhóm lắp đặt các dụng cụ như hình vẽ, dây CD được cố định theo phương ngang (vuông góc với đường sứ**c)** giữa hai cực của nam châm, dòng điện chạy qua đoạn dây có gắn ampe kế. Ban đầu nhóm ngắt công tắc điện, điều chỉnh cân về số chỉ 0. Sau đó đóng công tắc để có dòng điện chạy qua dây CD, đọc giá trị cường độ dòng điện và số chỉ của cân. Lặp lại thí nghiệm với 5 lần đo và ghi số liệu vào bảng. Lấy $g = 9,80\text{ }m/s^{2}$. Đo chiều dài phần dây trong từ trường là 10 cm. Từ bảng số liệu, tính giá trị trung bình của cảm ứng từ giữa hai nhánh của nam châm theo đơn vị Tesla T). (Làm tròn kết quả tới hàng phần trăm).
+Hình: de/hinh/thaythanh-b16-h11.png
+Đáp án: 0,16
+Lời giải: Trả lời ngắn: 0,16
+Hình: de/hinh/thaythanh-b16-h28.png
+
+Câu 2. Một học sinh bố trí thí nghiệm đo cảm ứng từ của nam châm như hình vẽ. Biết chiều dài đoạn dây dẫn nằm trong từ trường của nam châm là 4 cm. Kết quả vẽ được đồ thị sự phụ thuộc của m (kg) theo I (A) như hình bên. Lấy $g = 9,8m/s^{2}$. Độ lớn cảm ứng từ bằng bao nhiêu mT?
+Hình: de/hinh/thaythanh-b16-h12.png
+Hình: de/hinh/thaythanh-b16-h13.png
+Đáp án: 53,9
+Lời giải: Trả lời ngắn: 53,9
+Hình: de/hinh/thaythanh-b16-h29.png
+
+Câu 3. Nội dung câu 3 và 4: Đoạn dây dẫn PQ được căng ngang và giữ cố định trong từ trường đều giữa cực bắc (N) và cực nam (S) của một nam châm. Các đường sức từ của nam châm có phương ngang, vuông góc với PQ. Nam châm được đặt trên một cái cân, mặt cân nằm ngang như hình bên. Phần dây dẫn nằm trong từ trường có chiều dài là 10,0 cm. Khi không có dòng điện chạy trong đoạn dây dẫn, số chỉ của cân là 500,86 g. Khi có dòng điện cường độ 0,80 A chạy trong đoạn dây dẫn, số chỉ của cân là 499,67 g. Lấy g = 9,81 $m/s^{2}$.
+Lực từ tác dụng lên đoạn dây dẫn có giá trị bằng bao nhiêu miliniuton (làm tròn kết quả đến chữ số hàng phần mười)?
+Hình: de/hinh/thaythanh-b16-h14.png
+Đáp án: 11,7
+Lời giải: Trả lời ngắn: 11,7
+Hình: de/hinh/thaythanh-b16-h30.png
+
+Câu 4. Nội dung câu 3 và 4: Đoạn dây dẫn PQ được căng ngang và giữ cố định trong từ trường đều giữa cực bắc (N) và cực nam (S) của một nam châm. Các đường sức từ của nam châm có phương ngang, vuông góc với PQ. Nam châm được đặt trên một cái cân, mặt cân nằm ngang như hình bên. Phần dây dẫn nằm trong từ trường có chiều dài là 10,0 cm. Khi không có dòng điện chạy trong đoạn dây dẫn, số chỉ của cân là 500,86 g. Khi có dòng điện cường độ 0,80 A chạy trong đoạn dây dẫn, số chỉ của cân là 499,67 g. Lấy g = 9,81 $m/s^{2}$.
+Cảm ứng từ của từ trường giữa hai cực của nam châm trong thí nghiệm trên có độ lớn bằng bao nhiêu tesla (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/thaythanh-b16-h14.png
+Đáp án: 0,15
+Lời giải: Trả lời ngắn: 0,15
+Hình: de/hinh/thaythanh-b16-h31.png
+
+Câu 5. Nội dung câu 5 và 6: Một bộ thiết bị bao gồm một sợi dây dẫn điện đồng chất, tiết diện đều; một nam châm; một chiếc cân; một bộ nguồn điện có suất điện động $E = 16,0\text{ }V$, điện trở trong $r = 0,6\Omega$; một khóa K có điện trở không đáng kể. Sợi dây có tiết diện $S = 3,{5.10}^{- 9}{\text{ }m}^{2}$, chiều dài $L = 72,0\text{ }cm$ và điện trở của sợi dây được xác định bằng công thức $R = 1,7.10^{- 8}.\frac{L}{S}$, trong đó L tính bằng $m,S$ tính bằng $m^{2},R$ tính bằng $\Omega$. Nối sợi dây vào bộ nguồn điện qua công tắc $K$.
+Bật công tắc $K$, cường độ dòng điện chạy trong dây dẫn điện bằng bao nhiêu ampe?(làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/thaythanh-b16-h15.png
+Đáp án: 3,91
+Lời giải: Trả lời ngắn: 3,91
+Hình: de/hinh/thaythanh-b16-h32.png
+Hình: de/hinh/thaythanh-b16-h33.png
+
+Câu 6. Nội dung câu 5 và 6: Một bộ thiết bị bao gồm một sợi dây dẫn điện đồng chất, tiết diện đều; một nam châm; một chiếc cân; một bộ nguồn điện có suất điện động $E = 16,0\text{ }V$, điện trở trong $r = 0,6\Omega$; một khóa K có điện trở không đáng kể. Sợi dây có tiết diện $S = 3,{5.10}^{- 9}{\text{ }m}^{2}$, chiều dài $L = 72,0\text{ }cm$ và điện trở của sợi dây được xác định bằng công thức $R = 1,7.10^{- 8}.\frac{L}{S}$, trong đó L tính bằng $m,S$ tính bằng $m^{2},R$ tính bằng $\Omega$. Nối sợi dây vào bộ nguồn điện qua công tắc $K$.
+Để xác định cảm ứng từ giữa hai cực của nam châm, một học sinh đã uốn sợi dây dẫn điện thành khung dây và bố trí thí nghiệm như hình vẽ (khung dây được giữ bởi hai chốt A, B). Biết phần nằm ngang của sợi dây nằm giữa hai cực nam châm có chiều dài $12,0\text{ }cm$. Khi bật công tắc cho dòng điện chạy trong mạch thì thấy số chỉ của cân thay đổi $6,0\text{ }g$. Lấy gia tốc trọng trường $g = 9,8\text{ }m/s^{2}$. Từ thí nghiệm đó, hãy cho biết cảm ứng từ giữa hai cực của nam châm có độ lớn bằng bao nhiêu militesla (làm tròn kết quả đến chữ số hàng đơn vị)?
+Hình: de/hinh/thaythanh-b16-h15.png
+Đáp án: 125
+Lời giải: Trả lời ngắn: 125
+Hình: de/hinh/thaythanh-b16-h34.png
