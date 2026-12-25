@@ -1,0 +1,245 @@
+Thầy Thái Văn Thành – Đề A07
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Sự ngưng tụ là quá trình chuyển từ thể
+A. lỏng sang rắn.
+B. rắn sang lỏng.
+C. lỏng sang khí.
+*D. khí sang lỏng.
+Lời giải: **Chọn D**
+
+Câu 2. Trong hệ SI, nhiệt dung riêng của chất có đơn vị là
+A. J/kg.
+B. kg/(J.K).
+C. kg/J.
+*D. J/(kg.K).
+Lời giải: Nhiệt dung riêng $c = \frac{Q}{m\Delta T}$ nên đơn vị là J/(kg.K). **Chọn D**
+
+Câu 3. Ở nhiệt độ không tuyệt đối, các phân tử trong vật có
+*A. động năng bằng 0.
+B. động năng cực đại.
+C. thế năng bằng 0.
+D. thế năng cực đại.
+Lời giải: **Chọn A**
+
+Câu 4. Trong thời gian nóng chảy, nhiệt độ của một khối chất rắn kết tinh
+A. tăng dần.
+B. giảm dần.
+*C. không thay đổi.
+D. tăng rồi giảm.
+Lời giải: **Chọn C**
+
+Câu 5. Các phân tử chất dao động quanh vị trí cân bằng không cố định khi chất tồn tại ở thể
+A. rắn.
+*B. lỏng.
+C. khí.
+D. plasma.
+Lời giải: **Chọn B**
+
+Câu 6. Điều kiện để hai vật ở trạng thái cân bằng nhiệt với nhau là
+A. hai vật có cùng một khối lượng.
+B. hai vật chứa cùng một nhiệt lượng.
+*C. hai vật có cùng nhiệt độ.
+D. hai vật được cấu tạo từ cùng một chất.
+Lời giải: **Chọn C**
+
+Câu 7. Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để làm cho
+A. 1 m³ chất đó tăng thêm $1^{\circ}\text{C}$
+B. 1 kg chất đó tăng thêm $100^{\circ}\text{C}$
+*C. 1 kg chất đó tăng thêm $1^{\circ}\text{C}$
+D. 1 m³ chất đó tan chảy hoàn toàn.
+Lời giải: **Chọn C**
+
+Câu 8. Trường hợp nào sau đây nội năng thay đổi nhờ quá trình truyền nhiệt?
+*A. Đun nóng nước trên bếp.
+B. Lưỡi cưa nóng lên khi cắt gỗ.
+C. Lưỡi dao nóng lên khi mài.
+D. Ô tô phanh gấp làm lốp nóng lên.
+Lời giải: **Chọn A**
+
+Câu 9. Khi nhiệt độ một vật tăng $1^{\circ}\text{C }$trong thang nhiệt độ Celsius thì nhiệt độ của nó
+A. giảm 1 K trong thang nhiệt độ Kelvin
+B. giảm 274 K trong thang nhiệt độ Kelvin
+C. tăng 274 K trong thang nhiệt độ Kelvin
+*D. tăng 1 K trong thang nhiệt độ Kelvin.
+Lời giải: **Chọn D**
+
+Câu 10. Trong thí nghiệm về chuyển động Brown của hạt phấn hoa trong chất lỏng cho thấy
+A. có lực đẩy giữa các phân tử.
+B. các hạt phấn hoa chuyển động nhiệt.
+C. có lực hút giữa các phân tử.
+*D. các phân tử chất lỏng chuyển động nhiệt.
+Lời giải: **Chọn D**
+
+Câu 11. Quy trình sản xuất trà bao gồm các bước: hái, làm héo, vò và sấy. Sấy là quá trình làm khô lá trà. Biến đổi vật lí trong quá trình sấy là
+A. nóng chảy.
+*B. hóa hơi.
+C. thăng hoa.
+D. ngưng tụ.
+Lời giải: Nước từ lỏng sang khí. **Chọn B**
+
+Câu 12. Bỏ một đồng xu ở nhiệt độ phòng vào một cốc nước đá đang tan, trước khi trạng thái cân bằng nhiệt được thiết lập thì nội năng của đồng xu
+A. tăng lên
+B. tăng lên rồi giảm đi
+C. không thay đổi
+*D. giảm đi.
+Lời giải: Đồng xu tỏa nhiệt nên nội năng giảm đi. **Chọn D**
+
+Câu 13. Một khối chất rắn kết tinh khối lượng m nhận một nhiệt lượng Q làm nhiệt độ của nó tăng thêm ΔT. Nhiệt dung riêng của chất rắn này được xác định bởi công thức
+*A. $\frac{Q}{m\Delta T}$
+B. $\frac{mQ}{\Delta T}$
+C. $mQ\Delta T$
+D. $\frac{Q\Delta T}{m}$
+Lời giải: Từ $Q = mc\Delta T$ suy ra $c = \frac{Q}{m\Delta T}$. **Chọn A**
+
+Câu 14. Một vật có khối lượng m, nhiệt nóng chảy riêng $\lambda$. Hệ thức tính nhiệt lượng trong quá trình truyền nhiệt để làm vật nóng chảy hoàn toàn ở nhiệt độ nóng chảy là
+A. $Q = \frac{\lambda m}{\Delta T}$
+B. $Q = \frac{\lambda}{m}$
+C. $Q = \lambda m\Delta T$
+*D. $Q = \lambda m$
+Lời giải: **Chọn D**
+
+Câu 15. Trong các thí nghiệm xác định nhiệt dung riêng và nhiệt nóng chảy riêng, dụng cụ nào sau đây có chức năng hạn chế tối đa sự trao đổi nhiệt giữa hệ với môi trường bên ngoài?
+A. Nhiệt kế
+*B. Bình nhiệt lượng kế
+C. Cân điện tử
+D. Đồng hồ bấm giây.
+Lời giải: **Chọn B**
+
+Câu 16. Khi truyền cùng một nhiệt lượng cho hai vật được làm từ cùng một chất nhưng có khối lượng khác nhau, trong điều kiện không xảy ra sự chuyển thể, phát biểu nào sau đây là đúng?
+A. Hai vật không thay đổi nhiệt độ.
+*B. Vật có khối lượng lớn hơn có độ biến thiên nhiệt độ nhỏ hơn.
+C. Vật có khối lượng lớn hơn có độ biến thiên nhiệt độ lớn hơn.
+D. Hai vật có độ biến thiên nhiệt độ bằng nhau.
+Lời giải: Nhiệt lượng mà một vật nhận được để tăng nhiệt độ: Q = mcΔT
+Từ biểu thức trên ta thấy nếu hai vật nhận cùng nhiệt lượng Q và được làm từ cùng một chất (cùng c) thì vật nào có khối lượng m lớn hơn sẽ có độ tăng nhiệt độ ΔT nhỏ hơn. **Chọn B**
+
+Câu 17. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước bằng bình nhiệt lượng kế, ta phải mở nắp bình trong suốt quá trình nước sôi. Biết rằng nhiệt độ sôi của nước ở áp suất khí quyển chuẩn là 100°C. Nhận định nào dưới đây là sai khi nói về mục đích của việc mở nắp bình?
+A. Để nước bị hóa hơi thoát ra khỏi bình.
+B. Để giữ nhiệt độ sôi của nước không đổi.
+C. Để tránh hiện tượng hơi nước bị ngưng tụ ở nắp bình.
+*D. Để giảm áp suất xuống thấp hơn áp suất khí quyển chuẩn.
+Lời giải: Mục đích của việc mở nắp bình là để áp suất nước trong bình luôn cân bằng với áp suất khí quyển tiêu chuẩn bên ngoài, giúp cho nhiệt độ sôi luôn giữ ở mức 100°C
+Đồng thời, việc mở nắp bình giúp cho toàn bộ lượng hơi nước bị hóa hơi sẽ thoát ra ngoài, từ đó xác định được khối lượng của lượng nước hóa hơi này để tính nhiệt hóa hơi riêng. **Chọn D**
+
+Câu 18. Một khối khí chứa trong một xi-lanh kín. Ẩn mạnh pít-tông để nén thật nhanh khối khí thì thấy nhiệt độ khối khí tăng lên. Biết rằng quá trình nén diễn ra đủ nhanh sao cho nhiệt lượng khối khí truyền ra môi trường là không đáng kể.
+A. Do thể tích khối khí giảm nên động năng trung bình của các phân tử khí giảm.
+B. Khối khí không trao đổi nhiệt với môi trường nên tốc độ trung bình của các phân tử khí không thay đổi.
+C. Khối khí không trao đổi nhiệt với môi trường nên nội năng của khối khí không thay đổi.
+*D. Thế năng tương tác trung bình giữa các phân tử khí thay đổi.
+Lời giải: Do khối khí không trao đổi nhiệt với bên ngoài → Q = 0.
+Do khối khí bị nén làm thế tích giảm nên nhận công → A > 0.
+Theo định luật I của NĐLH, ta có: ΔU = A + Q = A > 0, tức nội năng của khối khí tăng lên.
+Nhiệt độ khối khí tăng → Tốc độ trung bình của các phân tử khí và động năng trung bình của các phân tử khí tăng.
+Thể tích khối khí thay đổi → Thế năng tương tác trung bình giữa các phân tử khí thay đổi.
+**Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh tìm hiểu về mối liên hệ giữa sự thay đổi nội năng của một khối khí xác định và nhiệt độ của nó. Họ đã tiến hành các nội dung sau:
+(I) Họ cho rằng khi làm thay đổi nội năng của khối khí trong xi-lanh bằng cách tăng, giảm thể tích thì nhiệt độ của khối khí thay đổi;
+(II) Họ chuẩn bị các dụng cụ: một xi-lanh cách nhiệt bên trong có chứa một lượng khí được nhốt kín bằng pít-tông cách nhiệt, pít-tông có thể dịch chuyển không ma sát dọc theo thân xi-lanh; một cảm biến nhiệt độ;
+(III) Họ đẩy mạnh pít-tông để nén nhanh khối khí trong xi-lanh, kết quả là nhiệt độ khí tăng lên;
+(IV) Họ kéo mạnh pít-tông để làm giãn nhanh khối khí trong xi-lanh, kết quả là nhiệt độ khí giảm đi;
+(V) Họ kết luận rằng thí nghiệm này chưa đủ để chứng minh được nội dung ở (I).
+Hình: de/hinh/thaythanh-a07-h17.png
+a) Nội dung (II) thể hiện việc thực hiện một phần của kế hoạch nghiên cứu. (Đ)
+b) Trong thí nghiệm ở nội dung (III), khối khí nhận công làm nội năng của khối khí tăng. (Đ)
+c) Trong thí nghiệm ở nội dung (IV), tổng thể năng tương tác của các phân tử khí tăng nên nội năng khối khí tăng. (S)
+d) Kết luận ở nội dung (V) là chưa chính xác. (Đ)
+Lời giải: a) Đúng: . Việc chuẩn bị dụng cụ thể hiện việc thực hiện một phần kế hoạch nghiên cứu.
+b) Đúng: Vì khối khí không trao đổi nhiệt với môi trường và khối khí đang nhận công nên nội năng tăng.
+c) Sai: Vì khối khí không trao đổi nhiệt với môi trường và khối khí đang sinh công nên nội năng giảm.
+d) Đúng: Nội dung (III) cho thấy nội năng của khối khí tăng thì nhiệt độ tăng. Còn nội dung (IV) cho thấy nội năng của khối khí giảm thì nhiệt độ giảm. Vì vậy (III) và (VI) đã đủ để chứng minh được giả thuyết nhóm học sinh đưa ra ở (I). Do đó, kết luận (V) cho rằng thí nghiệm chưa đủ để chứng minh là một kết luận sai.
+
+Câu 2. Một nhóm học sinh tìm hiểu sự truyền nhiệt giữa hai lượng nước có khối lượng khác nhau. Nhóm đưa ra giả thuyết: *Nhiệt độ cân bằng của hỗn hợp nước chỉ phụ thuộc vào nhiệt độ ban đầu của hai khối* *nước, không phụ thuộc vào khối lượng của chúng*.
+Họ dùng nhiệt lượng kế có que khuấy, nhiệt kế và làm thí nghiệm để kiểm tra giả thuyết. Phần thí nghiệm kiểm tra "nhiệt độ cân bằng của hỗn hợp nước không phụ thuộc vào khối lượng của chúng" gồm các bước chính sau:
+(1) Cho vào bình nhiệt lượng kế một lượng nước có khối lượng $m_{1}$ ở nhiệt độ $T_{1}$ (nhiệt độ phòng) và một lượng nước có khối lượng $m_{2}$ ở nhiệt độ $T_{2}$ cao hơn nhiệt độ phòng.
+Đo nhiệt độ cân bằng của hệ bằng nhiệt kế.
+(2) Lặp lại bước (1) với các giá trị $m_{1}$ và $m_{2}$ khác nhau, giữ nguyên các giá trị $T_{1}$ và $T_{2}$.
+Hình: de/hinh/thaythanh-a07-h18.png
+a) Độ giảm nội năng của khối nước nóng bằng độ tăng nội năng của khối nước lạnh. (S)
+b) Gọi $c$ là nhiệt dung riêng của nước, $T$ là nhiệt độ cân bằng của hệ, nếu bỏ qua hao phí nhiệt lượng thì phương trình cân bằng nhiệt là $m_{2}c(T_{2} - T) = m_{1}c(T - T_{1})\quad\quad(*)$ (Đ)
+c) Ở bước (1), nhiệt độ cân bằng đo bằng nhiệt kế lớn hơn giá trị $T$ tính theo công thức $(*)$. (S)
+d) Giả thuyết của nhóm học sinh cho rằng "*nhiệt độ cân bằng của hỗn hợp nước không phụ thuộc vào khối lượng của chúng*" là sai. (Đ)
+Lời giải: a) Sai: Độ giảm nội năng của khối nước nóng lớn hơn độ tăng nội năng của khối nước lạnh do có hao phí của nước nóng tỏa ra
+b) Đúng: 
+c) Sai: Ở bước (1), nhiệt độ cân bằng đo bằng nhiệt kế nhỏ hơn giá trị $T$ tính theo công thức $(*)$ do mất mát một phần nhiệt của nước nóng tỏa ra
+d) Đúng: Theo công thức thì nhiệt độ cân bằng của hỗn hợp nước có phụ thuộc vào khối lượng của chúng
+
+Câu 3. Khi tìm hiểu về quá trình nóng chảy, một nhóm học sinh thảo luận và cho rằng: "Kim loại nào có nhiệt độ nóng chảy cao hơn thì có nhiệt nóng chảy riêng của nó cao hơn". Để kiểm chứng nhận định đó, nhóm thực hiện thí nghiệm về quá trình nóng chảy của kim loại. Dụng cụ thí nghiệm gồm có: Hai khối kim loại khác nhau về bản chất, có dạng hình trụ, cùng khối lượng, được khoan lỗ dọc theo trục đối xứng đi qua tâm của hai đáy hình trụ để đặt thanh đốt và đặt nhiệt kế (trong quá trình đốt, hai thanh đốt và nhiệt kế luôn được giữ cố định); hai nhiệt lượng kế để đựng hai khối kim loại trên; hai thanh đốt giống nhau có cùng công suất; hai nguồn điện giống nhau, hai nhiệt lượng kế giống nhau và một đồng hồ đo thời gian.
+Các bước thí nghiệm như sau:
+Bước 1: Ghi số liệu nhiệt độ của từng khối kim loại trước khi đóng mạch điện cho sợi đốt hoạt động.
+Bước 2: Đóng mạch điện cho hai sợi đốt. Ghi lại nhiệt độ của từng khối kim loại sau mỗi phút.
+Bước 3: Từ bảng số liệu, nhóm học sinh vẽ được đồ thị biểu diễn sự phụ thuộc của nhiệt độ theo thời gian đốt nóng như hình vẽ.
+Bỏ qua sự tỏa nhiệt ra ngoài môi trường.
+Hình: de/hinh/thaythanh-a07-h32.png
+a) Nhiệt lượng sợi đốt cung cấp cho mỗi khối kim loại tỉ lệ thuận với thời gian đốt nóng với cùng một hệ số tỉ lệ. (Đ)
+b) Khi bắt đầu cung cấp nhiệt cho mỗi khối kim loại, nhiệt độ của chúng như nhau. (Đ)
+c) Nhiệt nóng chảy riêng của kim loại 1 gấp 2 lần nhiệt nóng chảy riêng của kim loại 2. (Đ)
+d) Thí nghiệm này đã bác bỏ giả thuyết của nhóm học sinh. (Đ)
+Lời giải: a) Đúng: . $Q = P\Delta t$ như nhau với cả hai khối kim loại.
+**b)** **Đúng.** Từ đồ thị, dễ thấy nhiệt độ ban đầu của hai khối kim loại giống nhau.
+**c)** **Đúng**. $\lambda = \frac{Q}{m}\overset{m_{1} = m_{2}}{\rightarrow}\frac{\lambda_{1}}{\lambda_{2}} = \frac{Q_{1}}{Q_{2}} = \frac{\Delta t_{1}}{\Delta t_{2}} = \frac{4}{2} = 2.$
+**d)** **Đúng.** Qua thí nghiệm thì: nhiệt nóng chảy riêng của kim loại 1 lớn hơn so với của kim loại 2 nhưng điểm nóng chảy của kim loại 2 lại cao hơn so với của kim loại 1.
+
+Câu 4. Cho một bình kính có thành cách nhiệt nằm ngang được chia thành hai ngăn A và B bằng một vách cách nhiệt như hình vẽ, hai ngăn được thông với nhau bởi một van có thể đóng mở dễ dàng. Lúc đầu van bị khóa, ngăn A chứa một lượng khí ở áp suất cao trong trạng thái cân bằng nhiệt, còn ngăn B là chân không.
+Mở van để khí từ ngăn A đi qua ngăn B, sau khi đạt trạng thái cân bằng nhiệt thì nhận thấy nhiệt độ khối khí bị giảm đáng kể so với trước.
+Hình: de/hinh/thaythanh-a07-h33.png
+a) Trước khi mở van, nhiệt độ ở ngăn B bằng 0 K. (S)
+b) Khi mở van, nhiệt độ khối khí giảm do khối khí truyền nhiệt ra ngoài môi trường. (S)
+c) Khi mở van, khối khí giãn nở và sinh công làm nội năng giảm. (S)
+d) Nhiệt độ của khối khí giảm do một phần động năng chuyển động nhiệt của các phân tử chuyển hóa thành thế năng tương tác giữa chúng. (Đ)
+Lời giải: a) Sai: Trước khi mở van ngăn B là chân không tức không có vật chất, do đó không tồn tại khái niệm nhiệt độ, chứ không thể đạt 0 K được
+b) Sai: Do thành bình và vách ngăn cách nhiệt nên khối khí không truyền nhiệt ra ngoài môi trường.
+c) Sai: Khối khí không trao đổi nhiệt với môi trường nên Q = 0. Đồng thời khối khí không sinh công lên bất cứ đối tượng nào nên A = 0 (ngăn B ban đầu là chân không; vách ngăn và thành cứng nên không dịch chuyển dưới lực tác dụng của khí). Do đó, nội năng của khối khí không thay đổi.
+d) Đúng: Nhiệt độ khối khí giảm chứng tỏ tổng động năng của các phân tử khí giảm.
+Vì nội năng khối khí không thay đổi nên việc tổng động năng của các phân tử khí giảm phải do tổng thể năng tương tác của các phân tử khí tăng lên trong quá trình giãn nở, tức có sự chuyển hóa từ động năng thành thể năng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Dùng thông tin sau cho câu 1 và câu 2: Một ấm điện có công suất 0,10 kW, dùng để đun 0,30 kg nước từ nhiệt độ ban đầu 25,0°C. Biết nhiệt dung riêng của nước $c = 4200\text{ J/}\text{kg.K}$, nhiệt hóa hơi riêng của nước $L = 2,26.10^{6}\text{ J/(kg)}$.
+Nhiệt lượng cần cung cấp trong giai đoạn chuyển thể để lượng nước trên hóa hơi hoàn toàn ở $100^{\circ}\text{C}$ là bao nhiêu kJ?
+Đáp án: 678
+Lời giải: Trả lời ngắn: 678
+Hình: de/hinh/thaythanh-a07-h48.png
+
+Câu 2. Dùng thông tin sau cho câu 1 và câu 2: Một ấm điện có công suất 0,10 kW, dùng để đun 0,30 kg nước từ nhiệt độ ban đầu 25,0°C. Biết nhiệt dung riêng của nước $c = 4200\text{ J/}\text{kg.K}$, nhiệt hóa hơi riêng của nước $L = 2,26.10^{6}\text{ J/(kg)}$.
+Thời gian cần thiết để đun lượng nước trên với hiệu suất 75% đạt đến nhiệt độ sôi là bao nhiêu giờ?
+Đáp án: 0,35
+Lời giải: Trả lời ngắn: 0,35
+Hình: de/hinh/thaythanh-a07-h49.png
+Hình: de/hinh/thaythanh-a07-h50.png
+Hình: de/hinh/thaythanh-a07-h51.png
+
+Câu 3. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một học sinh tạo ra một nhiệt kế sử dụng một thang nhiệt độ mới cho riêng mình, gọi là thang nhiệt độ Z, có đơn vị là °Z. Biết rằng tại mực nước biển (áp suất khí quyển 1 atm), học sinh chọn nhiệt độ của nước đá đang tan ở áp suất 1 atm là -10 °Z và nhiệt độ nước đang sôi là 75 °Z.
+Mỗi một độ chia (1 °C) trong thang nhiệt độ Celsius có độ lớn bằng bao nhiêu lần một độ chia (1 °Z) trong thang nhiệt độ Z (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 0,85
+Lời giải: Biến thiên $100^{o}$C tương đương $75 - ( - 10) = 85^{o}Z$
+⇒ Biến thiên $1^{o}$C tương đương ${0,85.1}^{o}Z$
+Trả lời ngắn: 0,85
+
+Câu 4. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một học sinh tạo ra một nhiệt kế sử dụng một thang nhiệt độ mới cho riêng mình, gọi là thang nhiệt độ Z, có đơn vị là °Z. Biết rằng tại mực nước biển (áp suất khí quyển 1 atm), học sinh chọn nhiệt độ của nước đá đang tan ở áp suất 1 atm là -10 °Z và nhiệt độ nước đang sôi là 75 °Z.
+Nếu nhiệt độ của một vật đọc được theo thang đo Z là -95 °Z thì số chỉ nhiệt độ tương ứng theo đơn vị °C bằng bao nhiêu?
+Đáp án: -100
+Lời giải: Ta có: $\frac{t(^{\circ}Z) - ( - 10)}{85} = \frac{t(^{\circ}C) - 0}{100} \rightarrow \frac{- 95 + 10}{85} = \frac{t(^{\circ}C)}{100} \rightarrow t(^{\circ}C) = - 100^{\circ}C$
+Trả lời ngắn: -100
+
+Câu 5. **Dùng thông tin sau cho câu 5 và câu 6:** Một chiếc xe tải có khối lượng 30 tấn di chuyển trên một đoạn dốc núi dài $2,5\text{ }km$. Con dốc này có độ dốc là $6\%$, được hiểu là cứ đi hết 100 m trên mặt dốc thì độ cao của xe giảm 6 m. Xe bắt đầu quá trình xuống dốc với vận tốc là $36\text{ }km/h$ và tăng tốc dần, đạt vận tốc $90\text{ }km/h$ ở cuối dốc. Trong suốt quá trình chuyển động, xe luôn chịu tác dụng của lực ma sát lăn và lực cản không khí không đổi là 8090 N. Hệ thống phanh của xe có tổng khối lượng 250 kg và được làm từ vật liệu có nhiệt dung riêng $450\text{ }J/(kg.K)$. Lấy gia tốc trọng trường là $g = 9,8\text{ }m/s^{2}$.
+Tổng nhiệt lượng do hệ thống phanh sinh ra khi xe đi hết đoạn dốc là bao nhiêu mêgajun (MJ)?
+Hình: de/hinh/thaythanh-a07-h37.jpeg
+Đáp án: 16
+Lời giải: Độ cao
+Bảo toàn năng lượng:
+Trả lời ngắn: 16
+Hình: de/hinh/thaythanh-a07-h52.png
+Hình: de/hinh/thaythanh-a07-h53.png
+Hình: de/hinh/thaythanh-a07-h54.png
+Hình: de/hinh/thaythanh-a07-h55.png
+
+Câu 6. **Dùng thông tin sau cho câu 5 và câu 6:** Một chiếc xe tải có khối lượng 30 tấn di chuyển trên một đoạn dốc núi dài $2,5\text{ }km$. Con dốc này có độ dốc là $6\%$, được hiểu là cứ đi hết 100 m trên mặt dốc thì độ cao của xe giảm 6 m. Xe bắt đầu quá trình xuống dốc với vận tốc là $36\text{ }km/h$ và tăng tốc dần, đạt vận tốc $90\text{ }km/h$ ở cuối dốc. Trong suốt quá trình chuyển động, xe luôn chịu tác dụng của lực ma sát lăn và lực cản không khí không đổi là 8090 N. Hệ thống phanh của xe có tổng khối lượng 250 kg và được làm từ vật liệu có nhiệt dung riêng $450\text{ }J/(kg.K)$. Lấy gia tốc trọng trường là $g = 9,8\text{ }m/s^{2}$.
+Biết rằng $85\%$ nhiệt lượng do phanh sinh ra làm tăng nhiệt độ của phanh, phần còn lại tỏa ra môi trường. Độ tăng nhiệt độ của hệ thống phanh sau khi xe đi hết dốc là bao nhiêu $\ ^{\circ}C$ (làm tròn kết quả đến hàng đơn vị)?
+Đáp án: 121
+Lời giải: Nhiệt lượng hấp thụ bởi phanh:
+Trả lời ngắn: 121
+Hình: de/hinh/thaythanh-a07-h56.png
+Hình: de/hinh/thaythanh-a07-h57.png
