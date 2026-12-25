@@ -42,7 +42,7 @@
     kTiLe = (dai || 110) / Math.max(Fmax, 1);
     let mot = buoc.find(function (b) { return b * kTiLe >= 40; }) || 500;
     c.fillStyle = "#17283b"; c.fillRect(W - 20 - mot * kTiLe, 22, mot * kTiLe, 3);
-    c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("Tỉ lệ", "Scale") + ": " + mot + " N", W - 20, 18);
+    c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("Tỉ lệ", "Scale") + " " + mot + " N", W - 20, 18);
   }
   function san(c, cuon) {
     MP.nen(c, W, H, YD);
@@ -105,14 +105,14 @@
       dk: [["m", "Khối lượng vật", "Mass", 1, 5, .5, 2, "kg"], ["th", "Góc nghiêng θ", "Angle θ", 10, 50, 1, 30, "°"], ["mu", "Hệ số ma sát μ (0 = nhẵn)", "Friction μ (0 = smooth)", 0, .6, .05, 0, ""]],
       tinh: function (v) { return L.mpNghieng(v.m, v.th, v.mu); }, dong: true,
       ve: function (c, v, s, t) {
-        MP.nen(c, W, H, YD); tiLe(c, s.P, 120);
+        MP.nen(c, W, H, YD); tiLe(c, s.P, 85);
         const r = v.th * Math.PI / 180, x0 = 90, dai = 470, xA = x0 + dai * Math.cos(r) > W - 30 ? (W - 30 - x0) / Math.cos(r) : dai;
         const xd = x0 + xA * Math.cos(r), yd = YD - xA * Math.sin(r);
         c.fillStyle = "#c99a63"; c.beginPath(); c.moveTo(x0, YD); c.lineTo(xd, YD); c.lineTo(xd, yd); c.closePath(); c.fill();
         c.strokeStyle = "#17283b"; c.beginPath(); c.arc(x0, YD, 40, -r, 0); c.stroke(); c.fillStyle = "#17283b"; c.font = "13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText("θ = " + v.th + "°", x0 + 46, YD - 8);
-        let d = s.a * t * t / 2 * 60; const dMax = xA - 120;
+        const p0 = xA * 0.7; let d = s.a * t * t / 2 * 60; const dMax = p0 - 70;
         const het = d >= dMax; d = Math.min(d, dMax);
-        const pos = xA - 70 - d; // khoảng cách từ chân dốc tới tâm đáy vật, theo mặt dốc
+        const pos = p0 - d; // khoảng cách từ chân dốc tới tâm đáy vật, theo mặt dốc
         const cx0 = x0 + pos * Math.cos(r), cy0 = YD - pos * Math.sin(r);
         c.save(); c.translate(cx0, cy0); c.rotate(-r); vat(c, -35, -40, 70, 40, XANH, so(v.m, 1) + " kg"); c.restore();
         const gx = cx0 - Math.sin(r) * 20, gy = cy0 - Math.cos(r) * 20; // tâm vật
@@ -155,7 +155,7 @@
         luc(c, x1 + w1, YD - h / 2 - 8, 0, s.T, MAU.T, nhanLuc("T", s.T), [0, -12]);
         luc(c, x2, YD - h / 2 + 8, 180, s.T, MAU.T, nhanLuc("T", s.T), [0, 30]);
         if (v.mu > 0) { luc(c, x1, YD - 4, 180, s.dungYen ? 0 : s.Fms1, MAU.ms, s.dungYen ? "" : nhanLuc("Fms₁", s.Fms1), [0, 30]); luc(c, x2, YD - 4, 180, s.dungYen ? 0 : s.Fms2, MAU.ms, "", null); }
-        chu(c, [MP.t("Hai vật cùng gia tốc: ", "Both blocks share a = ") + so(s.a) + " m/s²", "T = " + so(s.T) + " N"], 20, 40);
+        chu(c, [MP.t("Hai vật cùng gia tốc", "Shared acceleration") + ": a = " + so(s.a) + " m/s²", "T = " + so(s.T) + " N"], 20, 40);
         return t > 4;
       },
       giai: function (v, s) { return ["a = (F − μ(m₁ + m₂)g)/(m₁ + m₂) = " + so(s.a) + " m/s²",
@@ -204,11 +204,11 @@
         c.fillStyle = "#4f5b68"; c.fillRect(kx + kw / 2 - 2, 0, 4, ky);
         c.fillStyle = "#22364d"; c.fillRect(kx + 40, ky + kh - 22, 80, 14);
         c.fillStyle = "#ffd84d"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(so(st.N / g, 1) + " kg", kx + 80, ky + kh - 11);
-        const nx = kx + 80, ny = ky + kh - 22; vat(c, nx - 20, ny - 110, 40, 110, CAM);
+        const nx = kx + 80, ny = ky + kh - 22; vat(c, nx - 20, ny - 110, 40, 110, ["#8fb39a", "#4d7058"]);
         c.fillStyle = "#f0c9a8"; c.beginPath(); c.arc(nx, ny - 124, 15, 0, 7); c.fill();
-        luc(c, nx - 6, ny - 55, -90, st.P, MAU.P, nhanLuc("P", st.P), [-130, 0]);
-        luc(c, nx + 6, ny, 90, st.N, MAU.N, nhanLuc("N", st.N), [130, 20]);
-        chu(c, [pha, "a = " + (a > 0 ? "+" : "") + so(a, 1) + " m/s²", MP.t("Cân chỉ: ", "Scale reads: ") + so(st.N, 0) + " N"], 20, 40);
+        luc(c, nx - 34, ny - 55, -90, st.P, MAU.P, nhanLuc("P", st.P), [-56, 0]);
+        luc(c, nx + 34, ny, 90, st.N, MAU.N, nhanLuc("N", st.N), [56, 20]);
+        chu(c, [pha, "a = " + (a > 0 ? "+" : "") + so(a, 1) + " m/s²", MP.t("Cân chỉ", "Scale reads") + ": " + so(st.N, 0) + " N"], 20, 40);
         return false;
       },
       giai: function (v) { const u = L.thangMay(v.m, v.a), d = L.thangMay(v.m, -v.a);
@@ -219,16 +219,16 @@
       dk: [["m", "Khối lượng vật", "Mass", .5, 3, .25, 1.5, "kg"], ["F", "Lực ép F", "Push F", 0, 60, 1, 30, "N"], ["mu", "Hệ số ma sát μ", "Friction μ", .2, .8, .05, .6, ""]],
       tinh: function (v) { return L.epTuong(v.m, v.F, v.mu); }, dong: true,
       ve: function (c, v, s, t) {
-        MP.nen(c, W, H, 340); tiLe(c, Math.max(v.F, s.P, 10), 140);
+        MP.nen(c, W, H, 340); tiLe(c, Math.max(v.F, s.P, 10), 110);
         c.fillStyle = "#9aa7b4"; c.fillRect(120, 0, 40, 340); c.fillStyle = "#7d8996"; for (let y = 10; y < 340; y += 28) c.fillRect(120, y, 40, 2);
         let d = s.a * t * t / 2 * 60; const het = d >= 170; d = Math.min(d, 170);
-        const bw = 70, bh = 70, bx = 160, by = 90 + d;
+        const bw = 70, bh = 70, bx = 160, by = 120 + d;
         vat(c, bx, by, bw, bh, XANH, so(v.m, 2) + " kg");
-        luc(c, bx + bw + v.F * kTiLe, by + bh / 2, 180, v.F, MAU.F, nhanLuc("F", v.F), [0, -14]);
-        luc(c, bx, by + bh / 2 + 14, 0, s.N, MAU.N, nhanLuc("N", s.N), [0, 32]);
+        luc(c, bx + bw + v.F * kTiLe, by + 18, 180, v.F, MAU.F, nhanLuc("F", v.F), [0, -14]);
+        luc(c, bx + bw, by + bh - 16, 0, s.N, MAU.N, nhanLuc("N", s.N), [0, 34]);
         luc(c, bx + bw / 2, by + bh / 2, -90, s.P, MAU.P, nhanLuc("P", s.P), [52, 0]);
         luc(c, bx + 6, by, 90, s.Fms, MAU.ms, nhanLuc("Fms", s.Fms), [-44, 0]);
-        chu(c, [s.dungYen ? MP.t("Vật đứng yên (ma sát nghỉ = P)", "The block holds (static friction = P)") : MP.t("Vật trượt xuống: a = ", "The block slides down: a = ") + so(s.a) + " m/s²", MP.t("F tối thiểu = mg/μ = ", "Minimum F = mg/μ = ") + so(s.Fmin, 1) + " N"], 300, 40);
+        chu(c, [s.dungYen ? MP.t("Vật đứng yên", "The block holds") : MP.t("Vật trượt xuống", "Sliding down") + ": a = " + so(s.a) + " m/s²", MP.t("F tối thiểu", "Minimum F") + " = mg/μ = " + so(s.Fmin, 1) + " N"], 300, 40);
         return het;
       },
       giai: function (v, s) { return ["N = F = " + so(v.F, 1) + " N;  " + tt("ma sát lớn nhất μN = ", "largest friction μN = ") + so(v.mu * v.F) + " N;  P = " + so(s.P) + " N",
