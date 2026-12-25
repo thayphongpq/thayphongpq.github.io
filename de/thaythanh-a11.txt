@@ -1,0 +1,249 @@
+Thầy Thái Văn Thành – Đề A11
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị đo áp suất là
+*A. $\frac{N}{m^{2}}$.
+B. $\frac{N}{m}$.
+C. Pa.m.
+D. atn.
+Lời giải: Áp suất được định nghĩa là lực tác dụng vuông góc lên một đơn vị diện tích: $p = \frac{F}{S}$
+Đơn vị của lực $F$ là Newton ($\text{N}$), đơn vị của diện tích $S$ là $\text{m}^{2}$. Vậy đơn vị áp suất là $\text{N/m}^{2}$. **Chọn A**
+
+Câu 2. Đơn vị của nhiệt hoá hơi riêng là
+A. J/kg.K.
+*B. J/kg.
+C. J/K.
+D. J.K/Kg.
+Lời giải: Công thức tính nhiệt lượng hóa hơi: $Q = Lm \Rightarrow L = \frac{Q}{m}$
+Trong đó $Q$ tính bằng Joule ($\text{J}$) và $m$ tính bằng $\text{kg}$. Đơn vị của $L$ là $\text{J/kg}$. **Chọn B**
+
+Câu 3. Đơn vị của hằng số khí lí tưởng là:
+*A. $\frac{J}{mol.K}$
+B. $\frac{J \cdot mol}{K}$
+C. $\frac{mol.K}{J}$
+D. $\frac{J \cdot K}{mol}$
+Lời giải: Từ phương trình Clapeyron: $pV = nRT \Rightarrow R = \frac{pV}{nT}$
+Tích $pV$ mang đơn vị công ($\text{J}$), $n$ tính bằng $\text{mol}$, $T$ tính bằng $\text{K}$. Vậy đơn vị của $R$ là $\text{J/(mol.K)}$. **Chọn A**
+
+Câu 4. Quá trình chuyển thể nào dưới đây là quá trình toả nhiệt?
+A. Nóng chảy.
+B. Thăng hoa.
+*C. Ngưng tụ.
+D. Hoá hơi.
+Lời giải: Quá trình ngưng tụ là quá trình chất chuyển từ thể khí sang thể lỏng, quá trình này giải phóng (tỏa) nhiệt lượng ra môi trường. **Chọn C**
+
+Câu 5. Đâu không phải là một thông số trạng thái của một khối khí xác định?
+*A. Khối lượng
+B. Nhiệt độ tuyệt đối
+C. Thể tích
+D. Áp suất
+Lời giải: Các thông số trạng thái của khối khí gồm áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$). Khối lượng $m$ không phải là thông số trạng thái. **Chọn A**
+
+Câu 6. Quá trình một chất chuyển từ thể lỏng sang thể hơi được gọi là quá trình
+*A. hoá hơi.
+B. ngưng tụ.
+C. đông đặc.
+D. nóng chảy.
+Lời giải: Sự chuyển từ thể lỏng sang thể hơi (khí) gọi là quá trình hóa hơi. **Chọn A**
+
+Câu 7. Khi dùng pit-tông nén khí trong một xi-lanh kín thì
+A. kích thước mỗi phân tử khí giảm.
+*B. khoảng cách giữa các phân tử khí giảm.
+C. khối lượng mỗi phân tử khí giảm.
+D. số phân tử khí giảm.
+Lời giải: Nén khí làm thể tích bình chứa giảm trong khi số phân tử khí giữ nguyên, làm khoảng cách trung bình giữa các phân tử khí giảm đi. **Chọn B**
+
+Câu 8. Đại lượng nào sau đây không đổi theo định luật Charles:
+A. Khối lượng và nhiệt độ tuyệt đối
+B. Áp suất và nhiệt độ tuyệt đối
+C. Thể tích và khối lượng
+*D. Khối lượng và áp suất
+Lời giải: Định luật Charles mô tả quá trình đẳng áp của một khối khí xác định, tức khối lượng $m$ và áp suất $p$ không đổi. **Chọn D**
+
+Câu 9. Trong quá trình nung nóng đẳng tích một khối khí lí tưởng xác định,
+*A. áp suất của khối khí tăng.
+B. khối lượng riêng của khối khí giảm.
+C. áp suất của khối khí giảm.
+D. khối lượng riêng của khối khí tăng.
+Lời giải: Quá trình đẳng tích ($V = \text{const}$), nung nóng làm $T$ tăng.
+Theo định luật Gay-Lussac: $\frac{p}{T} = \text{const} \Rightarrow p \propto T$ ⇒ khi $T$ tăng thì áp suất $p$ tăng.
+Khối lượng riêng $\rho = \frac{m}{V}$ giữ nguyên vì $m$ và $V$ không đổi. **Chọn A**
+
+Câu 10. Xét n mol khí lí tưởng đang ở nhiệt độ T, áp suất p, thể tích V, phương trình trạng thái của lượng khí là
+A. pV = nR/T.
+B. pT = nR/V.
+*C. pV = nRT.
+D. pT = nRV
+Lời giải: Phương trình trạng thái của $n\text{ mol}$ khí lí tưởng là $pV = nRT$. **Chọn C**
+
+Câu 11. Xét một khối khí trong một xi lanh kín, nếu ta cung cấp nhiệt lượng cho khí đồng thời nén khí lại, nội năng của khí sẽ:
+*A. Tăng
+B. Giảm
+C. Bằng 0
+D. Không đổi
+Lời giải: Theo nguyên lý I nhiệt động lực học: $\Delta U = Q + A$
+Cung cấp nhiệt lượng nên $Q > 0$; nén khí (khí nhận công) nên $A > 0$. Do đó $\Delta U > 0$, làm nội năng tăng. **Chọn A**
+
+Câu 12. Một lượng khí lí tưởng xác định đang ở trạng thái cân bằng. Bây giờ, nếu đồng thời giảm nhiệt độ và tăng áp suất của khí thì thể tích của nó sẽ
+A. tăng lên.
+*B. giảm đi.
+C. không đổi.
+D. tăng rồi giảm.
+Lời giải: Từ phương trình trạng thái: $V = \frac{nRT}{p}$. Khi nhiệt độ $T$ giảm và áp suất $p$ tăng, tử số giảm và mẫu số tăng, làm thể tích $V$ chắc chắn giảm đi. **Chọn B**
+
+Câu 13. Gọi $p,V,T$ là các thông số trạng thái, $m$ là khối lượng khí, $M$ là khối lượng mol của khí và $R$ là hằng số của khí lí tưởng. Phương trình Claperon:
+A. $pVT = \frac{m}{M}R$
+*B. $\frac{pV}{T} = \frac{m}{M}R$
+C. $\frac{pV}{T} = \frac{M}{m}R$
+D. $\frac{pV}{T} = \frac{1}{Mm}R$
+Lời giải: Phương trình Clapeyron biến đổi từ $pV = nRT$ thành: $\frac{pV}{T} = \frac{m}{M}R$. **Chọn B**
+
+Câu 14. Khi một lượng khí lí tưởng nhất định thay đổi trạng thái thì sự thay đổi của các thông số áp suất p, thể tích V và nhiệt độ T của nó không thể là
+A. p, V và T đều tăng.
+B. p giảm, V và T tăng.
+*C. p và V giảm, T tăng.
+D. p và T tăng, V giảm.
+Lời giải: Ta có quan hệ $T = \frac{pV}{nR}$. Nếu cả $p$ và $V$ đều giảm thì tích $pV$ giảm, dẫn đến nhiệt độ $T$ bắt buộc phải giảm. Do đó trường hợp "$p$ và $V$ giảm, $T$ tăng" là vô lý. **Chọn C**
+
+Câu 15. Một lượng chất khí nhất định
+A. có thể tích riêng và hình dạng riêng.
+B. không có thể tích riêng nhưng có hình dạng riêng.
+*C. không có thể tích riêng và hình dạng riêng.
+D. có thể tích riêng nhưng không có hình dạng riêng.
+Lời giải: Các phân tử chất khí chuyển động tự do về mọi phía nên chất khí không có hình dạng riêng và không có thể tích riêng xác định. **Chọn C**
+
+Câu 16. Phát biểu nào sau đây là đúng?
+A. Chuyển động Brown của các hạt lơ lửng trong chất lỏng là chuyển động nhiệt.
+*B. Nhiệt độ của một vật càng cao thì động năng trung bình của các phân tử trong vật càng lớn.
+C. Tổng động năng của tất cả các phân tử trong một vật được gọi là nội năng của vật.
+D. Chỉ thực hiện công mới làm thay đổi nội năng của vật.
+Lời giải: **Chọn B**
+
+Câu 17. Quá trình nung nào sau đây mới có thể xem là đẳng tích?
+A. Đun nóng khí trong bình hở
+B. Không khí trong quả bóng bị phơi nắng, nóng lên làm bong bóng căng ra (to hơn)
+C. Đun nóng khí trong 1 xi lanh, khí nở ra đẩy pistoj di chuyển lên trên
+*D. Đun nóng khí trong 1 bình kín, không dãn.
+Lời giải: Quá trình đẳng tích yêu cầu thể tích của khối khí không đổi. Bình kín và không dãn đảm bảo điều kiện thể tích cố định. **Chọn D**
+
+Câu 18. Đối với một lượng khí lí tưởng nhất định, trạng thái khí có thể biến đổi như nào?
+A. Khi nhiệt độ tăng, áp suất giảm và thể tích giảm.
+B. Khi nhiệt độ tăng, áp suất giảm và thể tích không đổi.
+*C. Khi nhiệt độ giảm, áp suất giảm và thể tích tăng.
+D. Khi nhiệt độ giảm, áp suất tăng và thể tích tăng
+Lời giải: $\frac{pV}{T} = const$. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Nung nóng hai khối chất rắn A và B có khối lượng bằng nhau trong cùng điều kiện môi trường và sử dụng nguồn nhiệt giống nhau (nhiệt lượng hai khối nhận được theo thời gian là như nhau). Với số liệu thu được, vẽ đồ thị sự thay đổi nhiệt độ của hai khối vật theo thời gian truyền nhiệt như hình bên.
+Hình: de/hinh/thaythanh-a11-h2.png
+a) A và B đều là vật rắn tinh thể. (Đ)
+b) Ở thể rắn, nhiệt dung riêng của A nhỏ hơn nhiệt dung riêng của B (Đ)
+c) A có nhiệt độ nóng chảy cao hơn so với B (S)
+d) Đối với B, nhiệt dung riêng ở thể rắn nhỏ hơn nhiệt dung riêng ở thể lỏng. (S)
+Lời giải: a) Đúng: Vì đều có khoảng mà nhiệt độ không đổi
+b) Đúng: Vì cùng thời gian thì chất rắn A tăng nhiệt độ nhanh hơn nhiệt dung riêng nhỏ hơn
+c) Sai: A có nhiệt độ nóng chảy nhỏ hơn so với B
+d) Sai: Đối với B thì thể lỏng tăng nhiệt độ nhanh hơn nên nhiệt dung riêng ở thể lỏng nhỏ hơn
+
+Câu 2. Định luật I của nhiệt động lực học được hình thành từ những thí nghiệm mà nhà vật lí người Anh Joule đã tiến hành trong những năm từ 1844 đến 1854. Một trong những thí nghiệm này được mô tả ở hình bên. Các quả nặng chuyển động dưới tác dụng của trọng lực làm cho các cánh quạt quay quanh trục. Cánh quạt quay đã khuấy động khối nước trong bình, làm nội năng của khối nước tăng lên, điều này được xác nhận thông qua sự tăng nhiệt độ của nhiệt kế.
+Hình: de/hinh/thaythanh-a11-h3.jpeg
+a) Thí nghiệm của Joule mô tả ở hình bên nhằm chứng minh rằng khi truyền nhiệt cho khối nước thì nhiệt độ của nước sẽ tăng lên. (S)
+b) Thí nghiệm của Joule có sự chuyển hóa năng lượng từ cơ năng sang nội năng. (Đ)
+c) Lực cản của nước tác dụng lên cánh quạt đóng vai trò quan trọng trong việc chuyển hóa cơ năng của cánh quạt thành nội năng của nước. (Đ)
+d) Để giảm thiểu sai số hệ thống khí xác định mối quan hệ giữa công và biến thiên nội năng trong thí nghiệm này, bình chứa nước cần phải được bọc bằng vật liệu cách nhiệt tốt với môi trường. (Đ)
+Lời giải: a) Sai: Mục đích chính trong thí nghiệm nổi tiếng này của Joule là chứng minh nội năng có thể biến thiên bằng cách thực hiện công (chuyển hóa cơ năng thành nội năng) và xác định đương lượng cơ của nhiệt (mối liên hệ định lượng giữa công $A$ và nhiệt lượng $Q$), chứ không phải làm thí nghiệm về việc truyền nhiệt cho khối nước.
+b) Đúng: Thế năng của các quả nặng chuyển thành động năng của quả nặng và trục quay/cánh quạt (cơ năng), sau đó cánh quạt khuấy nước làm tăng nhiệt độ của nước, tức là cơ năng chuyển hóa thành nội năng.
+c) Đúng: Khi cánh quạt quay, lực cản và ma sát nhớt giữa cánh quạt với các phân tử nước làm tiêu tán cơ năng của hệ, chuyển hóa toàn bộ phần cơ năng cản trở này thành động năng chuyển động nhiệt hỗn loạn của các phân tử nước (tức làm tăng nội năng của nước).
+d) Đúng: Nếu bình chứa không cách nhiệt tốt, nhiệt lượng sẽ thất thoát ra môi trường xung quanh (hoặc môi trường truyền nhiệt vào nếu nhiệt độ phòng cao hơn), dẫn đến phần nhiệt năng đo được qua độ tăng nhiệt độ của nước không phản ánh chính xác công cơ học đã thực hiện, gây ra sai số hệ thống lớn.
+
+Câu 3. Để tìm hiểu mối liên hệ giữa áp suất và thể tích của một lượng khí xác định ở nhiệt độ không đổi, một nhóm học sinh thực hiện tiến trình sau:
+(I) Chuẩn bị bộ dụng cụ gồm áp kế cơ có độ chia nhỏ nhất (DCNN) là 0,2 bar (1); xilanh trong suốt (2) có pít-tông kín (3) gắn với tay quay (4) (Hình vẽ).
+(II) Nhóm đưa ra dự đoán: Nếu giữ nhiệt độ không đổi, khi nén pít-tông làm thể tích khí thay đổi thì áp suất khí sẽ thay đổi tỉ lệ nghịch với thể tích.
+(III) Thực hiện thao tác: Dịch chuyển pít-tông chậm từng đoạn nhỏ, sau mỗi lần dừng lại, chờ một khoảng thời gian rồi mới ghi nhận giá trị thể tích V và áp suất p tương ứng.
+(IV) Xử lí dữ liệu: Từ bảng số liệu đo được, học sinh lập bảng tính tích số pV và vẽ đồ thị biểu diễn p theo 1/V.
+Hình: de/hinh/thaythanh-a11-h4.png
+a) Nội dung ở bước (I) thể hiện việc lựa chọn phương pháp thực nghiệm và chuẩn bị thiết bị trong tiến trình triển khai tìm hiểu. (Đ)
+b) Nếu giả thuyết ở bước (II) của nhóm học sinh là đúng thì đường nối các điểm thực nghiệm trên hệ tọa độ (p,V) là đoạn thẳng có đường kéo dài đi qua gốc tọa độ. (S)
+c) Thể tích khí thí nghiệm bằng tổng thể tích phần khí trong xi lanh và phần khí trong ống nối xi lanh với áp kế. (Đ)
+d) Ở bước (IV), nếu số liệu đo đạc chính xác, học sinh sẽ tính toán được tích pV gần như không đổi và đồ thị thu được trong bước này có dạng hypebol. (S)
+Lời giải: a) Đúng: Bước (I) là giai đoạn lựa chọn phương pháp nghiên cứu (ở đây là phương pháp thực nghiệm) và chuẩn bị các trang thiết bị, dụng cụ đo lường cần thiết để triển khai tiến trình tìm hiểu khoa học.
+b) Sai: Nếu giả thuyết ở bước (II) đúng ($p$ tỉ lệ nghịch với $V$, tức $p \sim \frac{1}{V}$), thì trên hệ tọa độ $(p,V)$, đường biểu diễn là một nhánh hypebol. Đường thẳng có phần kéo dài đi qua gốc tọa độ chỉ xuất hiện khi biểu diễn trên hệ trục tọa độ $\left( p,\frac{1}{V} \right)$.
+c) Đúng: Lượng khí xác định bị giam kín trong hệ bao gồm cả phần khí bên trong xilanh và lượng khí nằm trong ống dẫn nối từ xilanh đến cảm biến/áp kế. Do đó, thể tích toàn phần của khối khí khảo sát bằng tổng thể tích khí trong xilanh và thể tích ống nối.
+d) Sai: Theo mô tả ở bước (IV), học sinh vẽ đồ thị biểu diễn $p$ theo $1/V$. Vì $p$ tỉ lệ thuận với $\frac{1}{V}$ ($p = \text{const} \cdot \frac{1}{V}$), đồ thị này có dạng là một đoạn thẳng (có đường kéo dài qua gốc tọa độ), chứ không phải dạng hypebol.
+
+Câu 4. A và B là hai cylinder (xy lanh) giống hệt nhau được cố định trên mặt đất, chứa cùng một loại khí lí tưởng với thể tích bằng nhau và ở cùng nhiệt độ. C và D là hai quả cân với $m_{C} > m_{D}$, được nối với piston (pít tông) của A và B. Ở trạng thái cân bằng, hai vật C và D ở cùng một độ cao đủ lớn. Bỏ qua khối lượng piston và mọi ma sát. Cho áp suất khí quyển là $p_{o}$; gia tốc trọng trường là $g$; diện tích tiết diện mỗi cylinder là $S$; thành cylinder đủ cao. Biết rằng, sau khi thực hiện quá trình đun nóng, nhiệt độ ổn định của khí trong cả hai cylinder đều tăng thêm $10^{\circ}$C
+Hình: de/hinh/thaythanh-a11-h5.png
+a) Ở trạng thái cuối, áp suất của khí trong mỗi cylinder bằng áp suất ban đầu. (Đ)
+b) Áp suất khí trong mỗi cylinder tác dụng theo mọi hướng. (Đ)
+c) Áp suất khí ban đầu trong ngăn A là $p_{A} = p_{o} + \frac{m_{c}g}{S}$ (S)
+d) Ở trạng thái cuối, vật C ở vị trí thấp hơn vật D (S)
+Lời giải: a) Đúng: $p = p_{0} - mg/S$
+b) Đúng: 
+c) Sai: $p_{A} = p_{o} - \frac{m_{c}g}{S}$
+d) Sai: $\frac{V}{T} = \frac{\Delta V}{\Delta T} \Rightarrow \Delta V = \frac{V\Delta T}{T}$ bằng nhau ⇒ ở trạng thái cuối, vật C ở vị trí ngang vật D
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Nội dung câu 1 và 2: Trong quá trình chuyển tuyến cho một bệnh nhân cấp cứu, các y bác sĩ sử dụng một bình khí oxygen có dung tích 10 lít, áp suất ${18.10}^{6}\ Pa$, nhiệt độ $25^{\circ}C$. Coi oxygen trong bình là khí lí tưởng.
+Trước khi khởi hành, do xe cứu thương đỗ dưới trời nắng nên nhiệt độ của bình khí tăng lên $38^{\circ}C$. Bỏ qua sự giãn nở nhiệt của vỏ bình. Áp suất của khí trong bình lúc này bằng $x.10^{6}Pa$. Hãy tính $x$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 18,8
+Lời giải: $\frac{p}{T} = const \Rightarrow \frac{1,8.10^{7}}{25 + 273} = \frac{p}{38 + 273} \Rightarrow p \approx 18,8.10^{6}Pa$
+Trả lời ngắn: 18,8
+
+Câu 2. Nội dung câu 1 và 2: Trong quá trình chuyển tuyến cho một bệnh nhân cấp cứu, các y bác sĩ sử dụng một bình khí oxygen có dung tích 10 lít, áp suất ${18.10}^{6}\ Pa$, nhiệt độ $25^{\circ}C$. Coi oxygen trong bình là khí lí tưởng.
+Khi xe di chuyển, hệ thống điều hòa của xe hoạt động giúp nhiệt độ của bình khí nhanh chóng giảm xuống và ổn định ở mức $20^{\circ}C$. Bệnh nhân được chỉ định thở oxygen qua ống thông mũi với mức tiêu thụ trung bình trong mỗi phút là $7,2.10^{22}$ phân tử oxygen. Hỏi sau bao nhiêu giờ (tính từ lúc bắt đầu sử dụng) thì áp suất khí trong bình còn lại bằng $6,2.10^{6}Pa$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 6,58
+Lời giải: $\frac{pV}{T} = nR = \frac{N}{N_{A}}R \Rightarrow N = \frac{pVN_{A}}{RT}$
+$\Rightarrow \Delta N = \frac{VN_{A}}{R}.\left( \frac{p}{T} - \frac{p^{'}}{T^{'}} \right) = \frac{{10.10}^{- 3}.6,{02.10}^{23}}{8,31}\left( \frac{{18.10}^{6}}{25 + 273} - \frac{{6,2.10}^{6}}{20 + 273} \right) \approx {2,84.10}^{25}$
+⇒ $t = \frac{{2,84.10}^{25}}{{7,2.10}^{22}} \approx 395$ phút $\approx 6,58$ giờ
+Trả lời ngắn: 6,58
+
+Câu 3. Một khinh khí cầu thông với khí quyển bên ngoài; bên trong khinh khí cầu có bộ điều nhiệt có thể điều chỉnh nhiệt độ của không khí bên trong để điều khiển sự lên xuống của khinh khí cầu. Tổng khối lượng của vỏ khinh khí cầu và giỏ treo là 4,5 tấn. Thể tích khinh khí cầu luôn là $2,1.10^{4}{\text{ }m}^{3}$ (bỏ qua độ dày của vỏ khinh khí cầu và thể tích giỏ treo). Không khí bên ngoài có nhiệt độ $20^{\circ}C$ và khối lượng riêng $1,29\text{ }kg/m^{3}$. Hỏi nhiệt độ bên trong khinh khí cầu cần phải nâng lên tới bao nhiêu $\ ^{\circ}C$ để khinh khí cầu bắt đầu bay lên (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 78,4
+Lời giải: $F_{A} = P \Rightarrow D_{kq}Vg = mg + DVg \Rightarrow 1,29.2,1.10^{4} = 4,5.10^{3} + D.2,1.10^{4} \Rightarrow D = \frac{753}{700}kg/m^{3}$
+$\frac{p}{DT} = \frac{R}{M} \Rightarrow DT = const \Rightarrow \frac{753}{700}.T = 1,29.(20 + 273) \Rightarrow T \approx 351,4K \approx 78,4^{o}C$
+Trả lời ngắn: 78,4
+
+Câu 4. Một lượng khí lí tưởng được bịt kín bởi một piston nhẵn trong xilanh đặt thẳng đứng. Ban đầu, piston cách đáy xi lanh 60 cm. Bây giờ, lấy một hộp cát nhỏ và đổ từ từ lên trên piston. Sau khi đổ hết cát, piston đi xuống một đoạn 15 cm. Tiếp tục, lấy một hộp cát nhỏ khác giống hộp trước và đổ từ từ lên trên piston. Biết nhiệt độ của khí không đổi. Sau khi đổ hết cát thì piston cách đáy xilanh một đoạn là bao nhiêu cm?
+Hình: de/hinh/thaythanh-a11-h7.png
+Đáp án: 36
+Lời giải: $pV = const \Rightarrow \left( p_{0} + \frac{m_{pt}g}{S} \right).Sh_{1} = \left( p_{0} + \frac{\left( m_{pt} + m_{c} \right)g}{S} \right).Sh_{2} = \left( p_{0} + \frac{\left( m_{pt} + 2m_{c} \right)g}{S} \right).Sh_{3}$
+$\Rightarrow \left( p_{0} + \frac{m_{pt}g}{S} \right).60 = \left( p_{0} + \frac{m_{pt}g}{S} + \frac{m_{c}g}{S} \right).45 = \left( p_{0} + \frac{m_{pt}g}{S} + \frac{2m_{c}g}{S} \right).h_{3}$
+$\Rightarrow p_{0} + \frac{m_{pt}g}{S} = \frac{3m_{c}g}{S} \rightarrow \frac{3m_{c}g}{S}.60 = \left( \frac{3m_{c}g}{S} + \frac{2m_{c}g}{S} \right).h_{3} \Rightarrow h_{3} = 36cm$
+Trả lời ngắn: 36
+
+Câu 5. Nội dung câu 5 và 6: Một bình kín hình trụ, đặt thẳng đứng có chiều dài L được chia thành hai phần nhờ pit-tông mỏng cách nhiệt có khối lượng $\text{m = 600 g.}$ Phần 1 chứa khí He, phần 2 chứa khí H$_{2}$ có cùng khối lượng và ở cùng nhiệt độ là $27^{o}C.$ Pit-tông cân bằng và cách đáy dưới một đoạn $0,6L.$ Tiết diện bình là $S = 1\ dm^{2}$; lấy $g = 10\text{ m/}\text{s}^{2}.$ Khối lượng mol của He và $H_{2}$ lần lượt là $4\text{ g/mol}$, $2\text{ g/mol}.$ Bỏ qua ma sát giữa pit-tông và xi lanh.
+Áp suất khí trong phần 2 khi nhiệt độ $27^{o}C$ bằng bao nhiêu kPa?
+Hình: de/hinh/thaythanh-a11-h8.png
+Đáp án: 2,4
+Lời giải: |                | p                                                                         | V                        | T                  |
+|--------------|----------------------|-------------------|-----------------|
+| Phần 1 ban đầu | $$p_{1}$$                                                                 | $$S(L - 0,6L) = S.0,4L$$ | $27 + 273 = 300$ K |
+| Phần 2 ban đầu | $p_{1} + \frac{mg}{S} = p_{1} + \frac{0,6.10}{10^{- 2}} = p_{1} + 600$ Pa | $$S.0,6L$$               | 300 K              |
+| Phần 1 lúc sau | $$p_{1}'$$                                                                | $$S.(L - h)$$            | 600 K              |
+| Phần 2 lúc sau | $p_{1}^{'} + 600$ Pa                                                      | $$S.h$$                  | 300 K              |
+$\frac{pV}{T} = nR = \frac{m}{MR} \Rightarrow \frac{pVM}{T} = const$
+$\Rightarrow \frac{p_{1}.S.0,4L.4}{300} = \frac{\left( p_{1} + 600 \right).S.0,6L.2}{300} = \frac{p_{1}'.S(L - h).4}{600} = \frac{\left( p_{1}' + 600 \right)Sh.2}{300}$
+$\Rightarrow \frac{p_{1}.0,4.4}{300} = \frac{\left( p_{1} + 600 \right).0,6.2}{300} = \frac{p_{1}'.\left( 1 - \frac{h}{L} \right).4}{600} = \frac{\left( p_{1}' + 600 \right).\frac{h}{L}.2}{300}$
+$\Rightarrow p_{1} = 1800Pa \Rightarrow p_{2} = 1800 + 600 = 2400Pa = 2,4kPa$
+**Trả lời ngắn câu 5:** 2,4
+$\Rightarrow 1440 = p_{1}'.\left( 1 - \frac{h}{L} \right) = \left( p_{1}' + 600 \right).\frac{h}{L} \Rightarrow \frac{h}{L} \approx 0,45$
+**Trả lời ngắn câu 6:** 0,45
+
+Câu 6. Nội dung câu 5 và 6: Một bình kín hình trụ, đặt thẳng đứng có chiều dài L được chia thành hai phần nhờ pit-tông mỏng cách nhiệt có khối lượng $\text{m = 600 g.}$ Phần 1 chứa khí He, phần 2 chứa khí H$_{2}$ có cùng khối lượng và ở cùng nhiệt độ là $27^{o}C.$ Pit-tông cân bằng và cách đáy dưới một đoạn $0,6L.$ Tiết diện bình là $S = 1\ dm^{2}$; lấy $g = 10\text{ m/}\text{s}^{2}.$ Khối lượng mol của He và $H_{2}$ lần lượt là $4\text{ g/mol}$, $2\text{ g/mol}.$ Bỏ qua ma sát giữa pit-tông và xi lanh.
+Giữ nhiệt độ ở phần 2 không đổi, nung nóng phần 1 đến nhiệt độ $600\ K$thì pit-tông cách đáy dưới khoảng là h. Tìm tỉ số $\frac{h}{L}$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Hình: de/hinh/thaythanh-a11-h8.png
+Đáp án: 0,45
+Lời giải: |                | p                                                                         | V                        | T                  |
+|--------------|----------------------|-------------------|-----------------|
+| Phần 1 ban đầu | $$p_{1}$$                                                                 | $$S(L - 0,6L) = S.0,4L$$ | $27 + 273 = 300$ K |
+| Phần 2 ban đầu | $p_{1} + \frac{mg}{S} = p_{1} + \frac{0,6.10}{10^{- 2}} = p_{1} + 600$ Pa | $$S.0,6L$$               | 300 K              |
+| Phần 1 lúc sau | $$p_{1}'$$                                                                | $$S.(L - h)$$            | 600 K              |
+| Phần 2 lúc sau | $p_{1}^{'} + 600$ Pa                                                      | $$S.h$$                  | 300 K              |
+$\frac{pV}{T} = nR = \frac{m}{MR} \Rightarrow \frac{pVM}{T} = const$
+$\Rightarrow \frac{p_{1}.S.0,4L.4}{300} = \frac{\left( p_{1} + 600 \right).S.0,6L.2}{300} = \frac{p_{1}'.S(L - h).4}{600} = \frac{\left( p_{1}' + 600 \right)Sh.2}{300}$
+$\Rightarrow \frac{p_{1}.0,4.4}{300} = \frac{\left( p_{1} + 600 \right).0,6.2}{300} = \frac{p_{1}'.\left( 1 - \frac{h}{L} \right).4}{600} = \frac{\left( p_{1}' + 600 \right).\frac{h}{L}.2}{300}$
+$\Rightarrow p_{1} = 1800Pa \Rightarrow p_{2} = 1800 + 600 = 2400Pa = 2,4kPa$
+**Trả lời ngắn câu 5:** 2,4
+$\Rightarrow 1440 = p_{1}'.\left( 1 - \frac{h}{L} \right) = \left( p_{1}' + 600 \right).\frac{h}{L} \Rightarrow \frac{h}{L} \approx 0,45$
+**Trả lời ngắn câu 6:** 0,45
