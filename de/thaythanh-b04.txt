@@ -1,0 +1,242 @@
+Thầy Thái Văn Thành – Đề B04
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Đơn vị của nhiệt dung riêng trong hệ SI là
+A. J/kg.
+B. J/K.
+*C. J/kgK.
+D. W/m.K.
+Lời giải: Theo định nghĩa $c = \frac{Q}{m.\Delta T}$, đơn vị của nhiệt lượng ($Q$) là J, khối lượng ($m$) là kg và độ biến thiên nhiệt độ ($\Delta T$) là K. Chọn C
+
+Câu 2. Công thức nào sau đây mô tả đúng mối liên hệ giữa nhiệt lượng $Q$ truyền cho một vật có khối lượng $m$, làm bằng chất có nhiệt dung riêng $c$ và độ biến thiên nhiệt độ $\Delta T$ của vật?
+*A. $Q = mc\Delta T$
+B. $Q = \frac{mc}{\Delta T}$
+C. $Q = \frac{m}{c\Delta T}$
+D. $Q = \frac{c}{m\Delta T}$
+Lời giải: $Q = mc\Delta T$. Chọn A
+
+Câu 3. Khi làm nóng một khối lượng $m$ của một chất từ nhiệt độ $t_1$ ($^{\circ}C$) đến nhiệt độ $t_2$ ($^{\circ}C$), biểu thức nào sau đây xác định đúng nhiệt lượng $Q$ cần cung cấp?
+A. $Q = mc\left[(t_2 + 273) - t_1\right]$
+*B. $Q = mc(t_2 - t_1)$
+C. $Q = mc(t_2 + t_1)$
+D. $Q = mc(t_1 - t_2)$
+Lời giải: Độ biến thiên nhiệt độ trong thang Kelvin bằng độ biến thiên nhiệt độ trong thang Celsius ($\Delta T = \Delta t = t_2 - t_1$). Do đó $Q = mc(t_2 - t_1)$. Chọn B
+
+Câu 4. Cho ba chất khác nhau có nhiệt dung riêng lần lượt là $c_1 < c_2 < c_3$. Nếu ba khối chất này có cùng khối lượng và nhận cùng một nhiệt lượng $Q$ thì độ tăng nhiệt độ $\Delta T$ của chúng được sắp xếp theo thứ tự giảm dần là
+*A. $\Delta T_1, \Delta T_2, \Delta T_3$.
+B. $\Delta T_3, \Delta T_2, \Delta T_1$.
+C. $\Delta T_1, \Delta T_3, \Delta T_2$.
+D. $\Delta T_2, \Delta T_1, \Delta T_3$
+Lời giải: Với cùng khối lượng $m$ và nhiệt lượng $Q$, độ tăng nhiệt độ $\Delta T = \frac{Q}{m.c}$ tỉ lệ nghịch với nhiệt dung riêng $c$. Do $c_1 < c_2 < c_3$ nên $\Delta T_1 > \Delta T_2 > \Delta T_3$. Chọn A
+
+Câu 5. Gọi $c$ là nhiệt dung riêng của một mẫu đồng tinh khiết khối lượng $m$. Nếu ta cắt mẫu đồng đó làm đôi để thu được khối lượng $m' = \frac{m}{2}$ rồi cung cấp một nhiệt lượng vừa đủ để nhiệt độ của nó vẫn tăng thêm $\Delta T$, thì nhiệt dung riêng của phần đồng này là
+A. $c' = \frac{c}{2}$
+B. $c' = 2c$
+*C. $c' = c$
+D. $c' = 4c$
+Lời giải: Nhiệt dung riêng là thuộc tính bản chất của chất làm nên vật, không phụ thuộc vào khối lượng hay kích thước của vật đó. Chọn C
+
+Câu 6. Cung cấp cùng một nhiệt lượng $Q$ cho bốn chiếc thìa có cùng khối lượng $m$ làm bằng bốn chất khác nhau. Biết nhiệt dung riêng của các chất xếp theo thứ tự giảm dần: $c_{\text{nhôm}} > c_{\text{sắt}} > c_{\text{đồng}} > c_{\text{chì}}$. Chiếc thìa có độ tăng nhiệt độ $\Delta t$ lớn nhất là chiếc thìa làm bằng
+A. nhôm.
+B. sắt.
+C. đồng.
+*D. chì.
+Lời giải: Từ $Q = mc\Delta t \Rightarrow \Delta t = \frac{Q}{mc}$. Vì $Q$ và $m$ như nhau nên $\Delta t$ tỉ lệ nghịch với $c$; chất nào có $c$ nhỏ nhất (chì) sẽ có độ tăng nhiệt độ $\Delta t$ lớn nhất. Chọn D
+
+Câu 7. Nhiệt dung riêng của một chất là đại lượng có giá trị bằng nhiệt lượng cần cung cấp để
+*A. 1 kg chất đó tăng thêm $1^{\circ}C$ (hoặc $1 K$).
+B. toàn bộ khối lượng chất đó tăng thêm $1^{\circ}$C
+C. 1 kg chất đó hóa hơi hoàn toàn ở nhiệt độ sôi.
+D. 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+Lời giải: Nhiệt dung riêng $c$ là nhiệt lượng cần thiết để làm cho 1 kg chất đó tăng thêm $1^{\circ}C$ (hoặc $1 K$). Chọn A
+
+Câu 8. Cho nhiệt dung riêng của gỗ là $1236 J/kgK$. Khi $100 g$ gỗ giảm nhiệt độ đi $1 K$ thì nó
+A. giải phóng một năng lượng bằng $1236 J$ ra môi trường bên ngoài.
+*B. giải phóng một năng lượng bằng $123,6 J$ ra môi trường bên ngoài.
+C. cần nhận một nhiệt lượng bằng $123,6 J$ từ môi trường bên ngoài.
+D. cần nhận một nhiệt lượng bằng $1236 J$ từ môi trường bên ngoài.
+Lời giải: Nhiệt độ giảm ⇒ Vật tỏa (giải phóng) nhiệt lượng ra môi trường
+$Q = mc\Delta T = 0,1.1236.1 = 123,6 J$. Chọn B
+
+Câu 9. Phát biểu nào sau đây là đúng về nhiệt dung riêng của một chất?
+A. Nhiệt dung riêng phụ thuộc vào khối lượng và độ tăng nhiệt độ của chất đó.
+*B. Chất có nhiệt dung riêng lớn hơn thì cần nhiều nhiệt lượng hơn để tăng thêm $1^{\circ}C$ trên mỗi kilôgam.
+C. Nhiệt dung riêng giảm khi khối lượng của chất tăng lên.
+D. Khi tăng gấp đôi nhiệt lượng cung cấp thì nhiệt dung riêng của chất cũng tăng gấp đôi.
+Lời giải: Định nghĩa nhiệt dung riêng $c$ là nhiệt lượng cần cung cấp cho $1 kg$ chất đó để nhiệt độ tăng thêm $1 K$ (hoặc $1^{\circ}C$). Nó đại diện cho bản chất của chất làm vật. Chọn B
+
+Câu 10. Cho biết nhiệt dung riêng của đồng là $380 J/(kgK)$. Phát biểu nào sau đây đúng về ý nghĩa của số liệu này?
+A. Để làm nóng chảy hoàn toàn $1 kg$ đồng, ta cần cung cấp một nhiệt lượng là $380 J$
+*B. Cung cấp nhiệt lượng $380 J$ cho $1 kg$ đồng thì nhiệt độ của nó sẽ tăng thêm $1^{\circ}$C
+C. Khi $1 kg$ đồng giảm nhiệt độ đi $1^{\circ}C$ thì nó thu vào một nhiệt lượng là $380 J$
+D. Nhiệt lượng tỏa ra khi $1 kg$ đồng tăng nhiệt độ thêm $1 K$ là $380 J$
+Lời giải: Nhiệt dung riêng là nhiệt lượng cần cung cấp cho $1 kg$ chất đó để nhiệt độ của nó tăng thêm $1 K$ (hoặc $1^{\circ}C$). Chọn B
+
+Câu 11. Một học sinh tính nhiệt dung riêng của một chất bằng công thức $c = \frac{Q}{m.\Delta T}$. Phát biểu nào sau đây là đúng về nhiệt dung riêng $c$?
+A. $c$ tỉ lệ thuận với nhiệt lượng $Q$ mà vật hấp thụ.
+B. $c$ tỉ lệ nghịch với khối lượng $m$ của vật.
+C. $c$ tỉ lệ nghịch với độ tăng nhiệt độ $\Delta T$.
+*D. $c$ là đặc tính của chất, không phụ thuộc vào $Q$, $m$ hay $\Delta T$.
+Lời giải: Nhiệt dung riêng $c$ là đại lượng đặc trưng cho bản chất của chất làm vật, chỉ phụ thuộc vào bản chất và thể của chất đó mà không phụ thuộc vào các đại lượng đo lường $Q$, $m$, $\Delta T$. Chọn D
+
+Câu 12. Một học sinh cho rằng: "Vì thời gian đun sôi nước trên núi ngắn hơn ở Hà Nội nên nhiệt dung riêng của nước trên núi đã bị giảm đi". Khẳng định này
+A. đúng, vì thời gian đun $t$ tỉ lệ thuận với nhiệt dung riêng $c$.
+*B. sai, vì nhiệt dung riêng của một chất là thuộc tính không phụ thuộc vào độ cao hay áp suất.
+C. đúng, vì áp suất giảm làm các liên kết phân tử nước yếu đi.
+D. sai, vì điện lưới trên núi yếu hơn nên nhiệt dung riêng phải tăng lên.
+Lời giải: Nhiệt dung riêng của nước nguyên chất là cố định, thời gian đun ngắn hơn là do độ biến thiên nhiệt độ $\Delta T$ nhỏ hơn, không phải do $c$ thay đổi. Chọn B
+
+Câu 13. Quan sát các vùng ven biển, tại sao vào ban ngày khi có nắng, nhiệt độ của cát ở bãi biển tăng lên rất nhanh và rất nóng, trong khi nước biển vẫn khá mát?
+A. Do cát phản xạ ánh sáng mặt trời tốt hơn nước.
+B. Do nước biển liên tục chuyển động nên không nóng lên.
+*C. Do nhiệt dung riêng của nước lớn hơn rất nhiều so với cát.
+D. Do nước biển bay hơi làm giảm nhiệt độ bề mặt.
+Lời giải: Cùng nhận bức xạ mặt trời, nhưng cát có nhiệt dung riêng nhỏ nên nóng lên nhanh, nước có nhiệt dung riêng lớn nên nóng lên chậm. Chọn C
+
+Câu 14. Hai thỏi kim loại đồng và nhôm có cùng khối lượng, khi nhận cùng một nhiệt lượng thì độ tăng nhiệt độ của thỏi nhôm nhỏ hơn thỏi đồng. Điều này chứng tỏ
+*A. nhiệt dung riêng của nhôm lớn hơn nhiệt dung riêng của đồng.
+B. nhiệt dung riêng của nhôm nhỏ hơn nhiệt dung riêng của đồng.
+C. nhiệt độ ban đầu của thỏi nhôm cao hơn thỏi đồng.
+D. khả năng dẫn nhiệt của nhôm kém hơn thỏi đồng.
+Lời giải: Từ công thức $Q = mc\Delta T \Rightarrow \Delta T = \frac{Q}{m.c}$. Vì $Q$ và $m$ như nhau nên $\Delta T$ tỉ lệ nghịch với $c$; thỏi nhôm tăng nhiệt độ ít hơn ($\Delta T$ nhỏ hơn) chứng tỏ nhiệt dung riêng $c$ của nhôm lớn hơn. Chọn A
+
+Câu 15. Trong thực tế, các dụng cụ đun nấu (như nồi, chảo) thường làm bằng kim loại có nhiệt dung riêng nhỏ hơn các chất lỏng cần đun (như nước). Ý nghĩa thực tiễn của việc này là gì?
+A. Giúp nồi đun không bị chảy khi gặp nhiệt độ cao.
+*B. Giúp nồi nóng lên nhanh hơn, truyền nhiệt hiệu quả hơn cho thực phẩm.
+C. Giúp giữ nhiệt cho nước bên trong không bị nguội đi.
+D. Làm giảm khối lượng tổng cộng của nồi.
+Lời giải: Chất có nhiệt dung riêng nhỏ cần ít nhiệt lượng hơn để tăng nhiệt độ, giúp vật nóng lên nhanh chóng khi thu nhiệt. Chọn B
+
+Câu 16. Để duy trì nhiệt độ cơ thể ổn định trong môi trường mùa đông lạnh giá, động vật xứ lạnh thường có xu hướng cuộn tròn người lại khi ngủ. Hành vi này dưới góc nhìn vật lí có mục đích chính là gì?
+A. Làm tăng khối lượng cơ thể để giữ nhiệt năng.
+B. Giảm bớt độ chênh lệch nhiệt độ giữa bề mặt da và môi trường.
+C. Làm thay đổi chất liệu cấu tạo lớp mỡ dưới da.
+*D. Giảm diện tích tiếp xúc với môi trường xung quanh, từ đó giảm tốc độ tỏa nhiệt tỏa ra ngoài.
+Lời giải: Cuộn tròn làm giảm tối đa diện tích bề mặt tiếp xúc với không khí lạnh, giúp hạn chế tốc độ truyền/tỏa nhiệt từ cơ thể ra môi trường bên ngoài theo định luật trao đổi nhiệt. Chọn D
+
+Câu 17. Hai vật A và B có cùng khối lượng, được làm từ cùng một chất, đang ở nhiệt độ $t_1$. Người ta truyền cho vật A nhiệt lượng $Q_1$, truyền cho vật B nhiệt lượng $Q_2 = 2Q_1$ (không xảy ra chuyển thể). Kết luận nào sau đây là đúng?
+A. Nhiệt dung riêng của vật B lớn gấp 2 lần nhiệt dung riêng của vật A
+B. Nhiệt dung của vật B lớn gấp 2 lần nhiệt dung của vật A
+*C. Độ tăng nhiệt độ của vật B lớn gấp 2 lần độ tăng nhiệt độ của vật A
+D. Nhiệt độ sau cùng của vật B cao gấp 2 lần nhiệt độ sau cùng của vật A
+Lời giải: Do hai vật cùng khối lượng và cùng chất nên có nhiệt dung riêng $C$ và nhiệt dung $C$ như nhau.
+Vì $Q = mc\Delta T = C\Delta T$, khi $Q_2 = 2Q_1$ thì độ tăng nhiệt độ $\Delta T_2 = 2\Delta T_1$. Chọn C
+
+Câu 18. Ba vật $A, B, C$ khối lượng bằng nhau được nung nóng. Mối liên hệ giữa nhiệt lượng $Q$ các vật hấp thụ và độ biến thiên nhiệt độ $\Delta T$ của chúng tương ứng được biểu diễn trên hình vẽ bên. Phát biểu nào sau đây là đúng?
+Hình: de/hinh/thaythanh-b04-h1.png
+*A. Nhiệt dung riêng của A là lớn nhất.
+B. Nhiệt dung riêng của $B$ là lớn nhất.
+C. Nhiệt dung riêng của C là lớn nhất.
+D. Nhiệt dung riêng của ba vật $A, B, C$ bằng nhau.
+Lời giải: Xét cùng một độ tăng nhiệt độ $\Delta T$, nhiệt lượng mà vật $A, B, C$ nhận vào được xác định lần lượt bởi: $Q_A = mc_A\Delta T; Q_B = mc_B\Delta T; Q_C = mc_C\Delta T$. Từ đồ thị ta thấy rằng $Q_A > Q_B > Q_C$, do đó $c_A > c_B > c_C$. Như vậy vật A có nhiệt dung riêng lớn nhất. Chọn A
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Khi nói về nhiệt dung riêng thì trong các nhận xét dưới đây, nhận xét nào đúng, nhận xét nào sai?
+a) Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để nhiệt độ của 1 kg chất đó tăng thêm 1°C mà không làm thay đổi thể của nó. (Đ)
+b) Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để nhiệt độ của 1 kg chất đó tăng thêm 1 K mà không làm thay đổi thể của nó. (Đ)
+c) Nhiệt dung riêng của một chất là nhiệt lượng toả ra khi 1kg chất đó giảm đi 1°C mà không làm thay đổi thể của nó. (Đ)
+d) Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để nhiệt độ của 1 kg chất đó tăng thêm $1^{\circ}C$ kể cả trong trường hợp việc tăng nhiệt độ có thể làm thay đổi thể của nó. (S)
+Lời giải: a)  Đúng
+b)  Đúng
+c)  Đúng
+d)  Sai.
+
+Câu 2. Người ta đặt một thỏi kim loại vào một lò điện và cung cấp nhiệt lượng với công suất không thay đổi theo thời gian cho lượng kim loại đó. Đồ thị phụ thuộc giữa nhiệt độ của kim loại theo thời gian như hình bên.
+Hình: de/hinh/thaythanh-b04-h2.png
+a) Nội năng của kim loại (bao gồm cả phần rắn và phần lỏng) trong khoảng thời gian từ 5 phút đến 10 phút không thay đổi. (S)
+b) Gọi nhiệt dung riêng của kim loại rắn là $c_1$, của kim loại lỏng là $c_2$, thì $c_1 < c_2$. (Đ)
+c) Nhiệt độ nóng chảy của kim loại bằng $100^{\circ}C$. (S)
+d) Trong khoảng thời gian từ 5 phút đến 10 phút có cả kim loại rắn lẫn kim loại lỏng. (Đ)
+Lời giải: a)  Sai. Từ phút thứ 5 đến phút thứ 10, nhiệt độ không đổi nhưng kim loại vẫn nhận nhiệt để nóng chảy. Nhiệt lượng nhận vào làm tăng nội năng của kim loại.
+b)  Đúng. $Q = Pt = mc\Delta t \Rightarrow \Delta t = \frac{P}{mc}.t \Rightarrow$ hệ số góc $\frac{P}{mc_1} > \frac{P}{mc_2} \Rightarrow c_1 < c_2$
+c)  Sai. Nhiệt độ nóng chảy ứng với đoạn nằm ngang của đồ thị. Đoạn nằm ngang ở mức $300^{\circ}C$, không phải $100^{\circ}C$.
+d)  Đúng. Trong khoảng từ phút thứ 5 đến phút thứ 10, kim loại đang nóng chảy nên tồn tại đồng thời kim loại rắn và kim loại lỏng.
+
+Câu 3. Để đo nhiệt dung riêng của một kim loại, một học sinh dùng phương pháp trao đổi nhiệt với nước bên trong một cốc thủy tinh. Học sinh đó sử dụng các dụng cụ sau: Cân điện tử; Cốc thủy tinh có nắp cách nhiệt; Nhiệt kế; Cục kim loại đồng chất.
+Thí nghiệm được tiến hành theo các bước như sau:
+(I) Hiệu chỉnh cân về 0. Đặt cốc thủy tinh lên cân thì thấy cân hiển thị khối lượng là $m$;
+(II) Rót một lượng nước lạnh vào cốc thủy tinh thì thấy cân hiển thị khối lượng là $m_1$. Đợi đến khi nước và cốc cân bằng nhiệt thì đo được nhiệt độ bên trong cốc là $T_1$.
+(III) Hơ nóng cục kim loại tới nhiệt độ $T_2\ (T_2$ lớn hơn $T_1)$ rồi thả cục kim loại vào cốc, sau đó đậy nắp cốc lại thì thấy cân hiển thị khối lượng là $m_2$.
+(IV) Đo nhiệt độ trong cốc thủy tinh, chờ đến khi nhiệt độ dừng thay đổi thì đọc được nhiệt độ là $T$.
+Cho nhiệt dung riêng của thủy tinh là $c_1$ và nhiệt dung riêng của nước là $c_2$. Coi sự truyền nhiệt từ trong cốc thủy tinh ra ngoài môi trường là không đáng kể. Bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ hơi nước,...)
+Hình: de/hinh/thaythanh-b04-h3.png
+a) Ở bước (III), khi thả cục kim loại vào cốc thủy tinh thì nước nhận toàn bộ nhiệt lượng do cục kim loại tỏa ra để làm tăng nhiệt độ (S)
+b) Nhiệt lượng cốc thủy tinh nhận vào trong quá trình trao đổi nhiệt là là $c_1.m.(T - T_1)$. (Đ)
+c) Nhiệt dung riêng của kim loại đo được là $\frac{\left[mc_1 + (m_1 - m)c_2\right].(T_2 - T)}{(m_2 - m_1).(T - T_1)}$. (S)
+d) Phương án thí nghiệm này đã làm giảm được ảnh hưởng của môi trường bên ngoài đến kết quả đo nhiệt dung riêng của kim loại. (Đ)
+Lời giải: a)  Sai. Vì còn sự hấp thụ nhiệt của cốc thủy tinh nên nước chỉ nhận một phần nhiệt lượng do cục kim loại tỏa ra để tăng nhiệt độ
+b)  Đúng. Khối lượng cốc thủy tinh là m. Nhiệt độ T chính là nhiệt độ cân bằng, do đó nhiệt lượng mà cốc thủy tinh nhận vào là: $Q_{\text{cốc thu}} = mc_1(T - T_1)$
+c)  Sai. Nhiệt lượng mà nước thu vào là: $Q_{\text{nước thu}} = m_nc_2(T - T_1) = (m_1 - m)c_2(T - T_1)$
+Nhiệt lượng mà cục kim loại tỏa ra là: $Q_{\text{kl tỏa}} = m_{kl}c_{kl}(T_2 - T) = (m_2 - m_1)c_{kl}(T_2 - T)$
+Ta có phương trình cân bằng nhiệt: $Q_{\text{nước thu}} = Q_{\text{kl tỏa}} - Q_{\text{cốc thu}}$
+⇒ $(m_1 - m)c_2(T - T_1) = (m_2 - m_1)c_{kl}(T_2 - T) - mc_1(T - T_1)$
+⇒ $c_{kl} = \frac{\left[mc_1 + (m_1 - m)c_2\right](T - T_1)}{(m_2 - m_1)(T_2 - T)}$
+d)  Đúng. Cốc thủy tinh có nắp cách nhiệt nên giảm được ảnh hưởng của môi trường. Nhưng chú ý vì ta chưa tính đến nhiệt lượng tỏa ra ngoài môi trường nên vẫn chưa loại bỏ hoàn toàn ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả đo nhiệt dung riêng của kim loại.
+
+Câu 4. Một học sinh dự định làm thí nghiệm để xác định nhiệt dung riêng của một chất lỏng tinh khiết. Học sinh đó sử dụng các dụng cụ: Cân điện tử; Nhiệt lượng kế (NLK) có kèm theo nhiệt kế và sợi đốt; Nguồn điện điều chỉnh được công suất, có kèm theo oát kế; Đồng hồ bấm giờ.
+Học sinh đó cho rằng: Nếu tiến hành đun hai lượng chất khác nhau, với cùng công suất, nhưng thời gian đun khác nhau, sao cho độ tăng nhiệt độ của chất trong hai trường hợp là bằng nhau, thì số liệu thu được cho phép loại trừ cơ bản ảnh hưởng của sự trao đổi nhiệt với phần bên trong của NLK đến độ chính xác kết quả đo nhiệt dung riêng.
+Học sinh đó tiến hành thí nghiệm qua hai giai đoạn được tóm tắt như sau:
+Giai đoạn 1: Đun lượng chất có khối lượng $m_1$ với công suất $P$ xác định, trong thời gian $t_1$, đo được độ tăng nhiệt độ của NLK trong thời gian đun là $\Delta T$.
+Giai đoạn 2: Đun lượng chất có khối lượng khác là $m_2$ với công suất $P$ giống trên, trong thời gian $t_2$ phù hợp sao cho độ tăng nhiệt độ của NLK trong thời gian đun cũng bằng $\Delta T$ như trên.
+Ở cả hai giai đoạn, coi nhiệt lượng do phần bên trong NLK hấp thụ là bằng nhau và nhiệt lượng từ trong NLK truyền ra ngoài môi trường là không đáng kể.
+Hình: de/hinh/thaythanh-b04-h4.png
+a) Nhiệt lượng mà sợi đốt tỏa ra trong giai đoạn 1 là $Pt_1$. (Đ)
+b) Nhiệt lượng mà chất lỏng hấp thụ trong giai đoạn 2 là $Pt_2$. (S)
+c) Nhiệt dung riêng của chất lỏng đo được (gián tiếp) là $\frac{P(t_2 + t_1)}{\Delta T(m_2 + m_1)}$. (S)
+d) Nhiệt lượng mà phần bên trong NLK hấp thụ trong mỗi giai đoạn là $\frac{P(m_2t_1 - m_1t_2)}{(m_2 - m_1)}$. (Đ)
+Lời giải: a)  Đúng. Nhiệt lượng mà sợi đốt tỏa ra trong giai đoạn 1 là $Pt_1$.
+b)  Sai. Nhiệt lượng mà chất lỏng hấp thụ trong giai đoạn 2 là: $Q_{\text{lỏng thu (2)}} = m_2c\Delta T$
+Nhiệt lượng do sợi đốt tỏa ra trong giai đoạn 2 là: $Q_{\text{sợi đốt tỏa (2)}} = Pt_2$
+Tuy nhiên phần bên trong NLK hấp thụ một phần nhiệt lượng, ta gọi là $Q_{NLK}$
+Như vậy nhiệt lượng do chất lỏng thu vào được xác định bởi phương trình cân bằng nhiệt sau:
+$Q_{\text{lỏng thu (2)}} = Q_{\text{sợi đốt tỏa (2)}} - Q_{NLK} = Pt_2 - Q_{NLK}$
+Do đó ta thấy nhiệt lượng chất lỏng thu vào trong giai đoạn 2 nhỏ hơn $Pt_2$.
+c)  Sai. Phương trình cân bằng nhiệt trong giai đoạn 1 là: $m_1c\Delta T = Pt_1 - Q_{NLK}$ (1)
+Phương trình cân bằng nhiệt trong giai đoạn 2 là: $m_2c\Delta T = Pt_2 - Q_{NLK}$ (2)
+Lấy $(2) - (1)$ được $(m_2 - m_1)c\Delta T = P(t_2 - t_1)$ ⇒ $c = \frac{P(t_2 - t_1)}{\Delta T(m_2 - m_1)}$
+d)  Đúng. Từ (1) và (2) $\Rightarrow \frac{Pt_1 - Q_{NLK}}{m_1} = \frac{Pt_2 - Q_{NLK}}{m_2} \Rightarrow Pm_2t_1 - Q_{NLK}m_2 = Pm_1t_2 - Q_{NLK}m_1$
+$\Rightarrow P(m_2t_1 - m_1t_2) = Q_{NLK}(m_2 - m_1) \Rightarrow Q_{NLK} = \frac{P(m_2t_1 - m_1t_2)}{m_2 - m_1}$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Sử dụng thông tin sau cho câu 1 và câu 2: Thả đồng thời 150 g sắt ở $25^{\circ}C$ và 400 g đồng ở $30^{\circ}C$ vào bình chứa 500 g nước ở nhiệt độ 80 °C. Bỏ qua sự trao đổi nhiệt của ba vật trên với môi trường và với bình chứa. Cho nhiệt dung riêng của sắt, đồng, và nước lần lượt là $460 J/(kg.K), 400 J/(kg.K)$, và $4200 J/(kg.K)$.
+Ngay khi hệ đạt trạng thái cân bằng nhiệt thì nhiệt độ của hệ bằng bao nhiêu $^{\circ}C$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 74,9
+Lời giải: $t = \frac{m_sc_st_s + m_dc_dt_d + m_nc_nt_n}{m_sc_s + m_dc_d + m_nc_n} = \frac{150.460.25 + 400.400.30 + 500.4200.80}{150.460 + 400.400 + 500.4200} \approx 74,9^{\circ}C$
+Trả lời ngắn: 74,9
+
+Câu 2. Sử dụng thông tin sau cho câu 1 và câu 2: Thả đồng thời 150 g sắt ở $25^{\circ}C$ và 400 g đồng ở $30^{\circ}C$ vào bình chứa 500 g nước ở nhiệt độ 80 °C. Bỏ qua sự trao đổi nhiệt của ba vật trên với môi trường và với bình chứa. Cho nhiệt dung riêng của sắt, đồng, và nước lần lượt là $460 J/(kg.K), 400 J/(kg.K)$, và $4200 J/(kg.K)$.
+Nhiệt lượng mà sắt thu vào quá trình trao đổi nhiệt bằng bao nhiêu kilôjun (kJ, làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 3,45
+Lời giải: $Q_s = m_sc_s\Delta t_s = 0,15.460.(74,9 - 25) \approx 3,45.10^3 J = 3,45 kJ$
+Trả lời ngắn: 3,45
+
+Câu 3. Sử dụng thông tin sau cho câu 3 và câu 4: Hình vẽ bên là sơ đồ nguyên lí hoạt động của một máy làm nóng nước. Nước lạnh ban đầu có nhiệt độ $t_1 = 16,7^{\circ}C$ được đưa vào máy từ ống dẫn nước lạnh với lưu lượng 1,5 kg/phút. Biết nhiệt dung riêng của nước là 4180 J/(kg. K). Máy tiêu thụ một công suất điện là 2500 W.
+Hình: de/hinh/thaythanh-b04-h5.png
+Nhiệt độ của nước khi đi qua máy tăng thêm bao nhiêu Kelvin?
+Đáp án: 20
+Lời giải: $\Delta T(K) = \Delta t(^{\circ}C) = 36,7 - 16,7 = 20$
+Trả lời ngắn: 20
+
+Câu 4. Sử dụng thông tin sau cho câu 3 và câu 4: Hình vẽ bên là sơ đồ nguyên lí hoạt động của một máy làm nóng nước. Nước lạnh ban đầu có nhiệt độ $t_1 = 16,7^{\circ}C$ được đưa vào máy từ ống dẫn nước lạnh với lưu lượng 1,5 kg/phút. Biết nhiệt dung riêng của nước là 4180 J/(kg. K). Máy tiêu thụ một công suất điện là 2500 W.
+Hình: de/hinh/thaythanh-b04-h5.png
+Hiệu suất của máy bằng bao nhiêu %?
+Đáp án: 83,6
+Lời giải: $HPt = mc\Delta T \Rightarrow H.2500.60 = 1,5.4180.20 \Rightarrow H = 0,836 = 83,6\%$
+Trả lời ngắn: 83,6
+
+Câu 5. Sử dụng thông tin sau cho câu 5 và câu 6: Ban đầu, đổ vào nhiệt lượng kế một ca nước nóng thì thấy nhiệt độ của nhiệt lượng kế tăng $5^{\circ}C.$ Tiếp theo đổ thêm một ca nước nóng có khối lượng và nhiệt độ giống hệt thì thấy nhiệt độ của nhiệt lượng kế tăng thêm 3°C.
+Gọi $t_1$ là nhiệt độ của nhiệt lượng kế trước khi rót nước nóng vào; $t_2$ là nhiệt độ của nước nóng. Giá trị của $(t_2 - t_1)$ bằng bao nhiêu °C?
+Đáp án: 20
+Lời giải: Gọi nhiệt dung của nhiệt lượng kế là C
+Sau lần 1 thì nhiệt độ nhiệt lượng kế là $t_1 + 5$ nên $C.5 = mc(t_2 - t_1 - 5)$ (1)
+Sau lần 2 thì nhiệt độ nhiệt lượng kế là $t_1 + 8$ nên $C.8 = 2mc(t_2 - t_1 - 8)$ (2)
+Từ (1) và (2) $\Rightarrow \frac{C}{mc} = \frac{t_2 - t_1 - 5}{5} = \frac{2(t_2 - t_1 - 8)}{8} \Rightarrow t_2 - t_1 = 20^{\circ}C \rightarrow \frac{C}{mc} = 3$
+Trả lời ngắn: 20
+
+Câu 6. Sử dụng thông tin sau cho câu 5 và câu 6: Ban đầu, đổ vào nhiệt lượng kế một ca nước nóng thì thấy nhiệt độ của nhiệt lượng kế tăng $5^{\circ}C.$ Tiếp theo đổ thêm một ca nước nóng có khối lượng và nhiệt độ giống hệt thì thấy nhiệt độ của nhiệt lượng kế tăng thêm 3°C.
+Nếu tiếp tục đổ thêm vào nhiệt lượng kế cùng một lúc 5 ca nước nóng giống trên thì nhiệt độ của nhiệt lượng kế tiếp tục tăng thêm bao nhiêu $^{\circ}C$?
+Đáp án: 6
+Lời giải: Sau lần 3 thì nhiệt độ nhiệt lượng kế là $t_1 + 8 + \Delta t$ nên $C.(8 + \Delta t) = 7mc(t_2 - t_1 - 8 - \Delta t)$
+$3.(8 + \Delta t) = 7(20 - 8 - \Delta t) \Rightarrow \Delta t = 6^{\circ}C$
+Trả lời ngắn: 6
