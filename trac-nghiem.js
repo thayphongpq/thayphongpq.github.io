@@ -163,6 +163,8 @@
           });
         } else if (c.dapAn !== null && c.dapAn !== "") {
           c.loai = "tl";
+        } else if (/t[ựu]\s*lu[ậa]n/i.test(p.ten)) {
+          c.loai = "tu"; // câu tự luận: không chấm, học sinh tự đối chiếu lời giải
         } else {
           de.loi.push(viTri + ": chưa có phương án hoặc dòng \"Đáp án: ...\".");
         }
@@ -201,6 +203,7 @@
       p.cau.forEach(function (c, ci) {
         const k = pi + "-" + ci, t = traLoi[k];
         let d = 0, td = 0, tt = "bo";
+        if (c.loai === "tu") { chiTiet[k] = { diem: 0, toiDa: 0, trangThai: "tu" }; return; }
         if (c.loai === "mc") {
           td = 0.25;
           const dung = c.luaChon.findIndex(function (o) { return o.dung; });
@@ -226,6 +229,7 @@
         pd += d; pt += td;
         if (tt === "dung") soDung++;
       });
+      if (p.cau.length && p.cau.every(function (c) { return c.loai === "tu"; })) return; // phần tự luận không tính điểm
       phan.push({ ten: p.ten, diem: pd, toiDa: pt, soDung: soDung, soCau: p.cau.length });
       tho += pd; toiDa += pt;
     });

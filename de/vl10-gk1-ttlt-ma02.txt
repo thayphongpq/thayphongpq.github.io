@@ -1,0 +1,164 @@
+VẬT LÝ 10 - ĐỀ THI THỬ GIỮA HỌC KÌ 1 - TRƯỜNG TTLT ĐH SƯ PHẠM HÀ NỘI (MÃ 02)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong hệ đơn vị đo lường quốc tế SI, đơn vị của gia tốc là
+A. $m/s$.
+*B. $m/s^{2}$.
+C. $m.s$.
+D. $N/{kg}^{2}$.
+Lời giải: Trong hệ SI, đơn vị của gia tốc là mét trên giây bình phương ($m/s^{2}$). **Chọn B**
+
+Câu 2. Đồ thị biểu diễn sự phụ thuộc của vận tốc $v$ theo thời gian $t$ trong chuyển động thẳng biến đổi đều với gia tốc $a \neq 0$ có dạng là
+A. một đường thẳng song song với trục thời gian Ot.
+*B. một đường thẳng xiên góc.
+C. một đường tròn tâm nằm tại gốc tọa độ O.
+D. một đường parabol có đỉnh nằm trên trục vận tốc Ov.
+Lời giải: Phương trình vận tốc trong chuyển động thẳng biến đổi đều là $v = v_{0} + at$ với $a \neq 0$. Đây là hàm bậc nhất theo $t$ nên đồ thị $(v - t)$ là một đường thẳng xiên góc. **Chọn B**
+
+Câu 3. Khi thả rơi một tờ giấy phẳng và một viên sỏi từ cùng một độ cao trong không khí, viên sỏi chạm đất trước tờ giấy. Nguyên nhân của hiện tượng này là do
+A. viên sỏi có khối lượng lớn nên luôn rơi nhanh hơn ngay cả trong chân không.
+B. gia tốc rơi tự do tại vị trí thả viên sỏi lớn hơn tại vị trí thả tờ giấy.
+C. Trái Đất không tác dụng lực hút hấp dẫn lên các vật nhẹ như tờ giấy.
+*D. sức cản không khí tác dụng lên tờ giấy có độ lớn đáng kể so với trọng lực của nó.
+Lời giải: Trong không khí, tờ giấy có diện tích bề mặt lớn nhưng trọng lượng nhỏ, nên sức cản không khí tác dụng lên tờ giấy có độ lớn đáng kể so với trọng lực của nó, làm tờ giấy rơi chậm hơn viên sỏi. **Chọn D**
+
+Câu 4. Từ cùng một độ cao $h$, một viên bi (1) được thả rơi tự do và đồng thời một viên bi (2) được ném theo phương nằm ngang với vận tốc ban đầu $v_{0}$, bỏ qua sức cản của không khí. Kết luận nào sau đây là đúng?
+A. Viên bi (1) chạm đất trước viên bi (2).
+B. Viên bi (2) chạm đất trước viên bi (1).
+*C. Hai viên bi chạm đất cùng một lúc.
+D. Viên bi nào nặng hơn sẽ chạm đất trước.
+Lời giải: Chuyển động theo phương thẳng đứng của cả hai viên bi đều là rơi tự do từ cùng độ cao $h$ với thời gian rơi $t = \sqrt{\frac{2h}{g}}$, nên hai viên bi chạm đất cùng một lúc. **Chọn C**
+
+Câu 5. Một chất điểm chịu tác dụng đồng thời của hai lực ${\overrightarrow{F}}_{1}$ và ${\overrightarrow{F}}_{2}$ và ở trạng thái cân bằng. Hai lực này phải có đặc điểm là
+A. cùng phương, cùng chiều và có độ lớn bằng nhau.
+*B. cùng phương, ngược chiều và có độ lớn bằng nhau.
+C. vuông góc với nhau và có độ lớn bằng nhau.
+D. hợp với nhau một góc 120° và cùng độ lớn.
+Lời giải: Điều kiện cân bằng của chất điểm chịu tác dụng của hai lực là ${\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2} = \overrightarrow{0}$, suy ra hai lực phải cùng phương (cùng giá), ngược chiều và có độ lớn bằng nhau. **Chọn B**
+
+Câu 6. Đại lượng vật lí nào sau đây đặc trưng cho mức quán tính của một vật?
+A. Vận tốc.
+*B. Khối lượng.
+C. Gia tốc.
+D. Trọng lượng.
+Lời giải: Khối lượng là đại lượng vật lí đặc trưng cho mức quán tính của một vật. **Chọn B**
+
+Câu 7. Nếu giữ nguyên độ lớn hợp lực tác dụng lên một vật nhưng tăng khối lượng của vật lên gấp đôi thì độ lớn gia tốc của vật sẽ
+A. tăng lên gấp đôi.
+B. tăng lên gấp bốn lần.
+C. không thay đổi.
+*D. giảm đi một nửa.
+Lời giải: Theo định luật II Newton, $a = \frac{F}{m}$. Khi giữ nguyên $F$ và tăng $m$ lên gấp đôi thì độ lớn gia tốc $a$ giảm đi một nửa. **Chọn D**
+
+Câu 8. Một vận động viên bơi lội dùng chân đạp mạnh vào thành bể bơi theo phương ngang để bắt đầu xuất phát. Lực đẩy người vận động viên lao về phía trước là
+A. lực do chân vận động viên tác dụng vào thành bể bơi.
+*B. lực do thành bể bơi tác dụng ngược lại vào chân vận động viên.
+C. trọng lực của Trái Đất tác dụng thẳng đứng lên vận động viên.
+D. lực căng bề mặt của lớp nước tiếp xúc với cơ thể vận động viên.
+Lời giải: Theo định luật III Newton, khi chân vận động viên đạp vào thành bể thì thành bể tác dụng ngược lại vào chân vận động viên một phản lực hướng về phía trước, đẩy người lao về phía trước. **Chọn B**
+
+Câu 9. Một đèn chùm trang trí được treo đứng yên vào trần nhà bằng một sợi dây cáp mảnh, không dãn. Lực căng của sợi dây cáp tác dụng lên đèn chùm có
+*A. phương thẳng đứng, chiều hướng từ dưới lên trên.
+B. phương thẳng đứng, chiều hướng từ trên xuống dưới.
+C. phương nằm ngang, chiều hướng từ trái sang phải.
+D. độ lớn bằng một nửa trọng lượng của chiếc đèn chùm.
+Lời giải: Đèn chùm đứng yên cân bằng dưới tác dụng của trọng lực hướng thẳng đứng xuống dưới và lực căng dây. Do đó lực căng dây tác dụng lên đèn chùm có phương thẳng đứng, chiều hướng từ dưới lên trên. **Chọn A**
+
+Câu 10. Trong thiết kế ô tô đua tốc độ cao hoặc máy bay phản lực, người ta thường tạo hình dáng phần đầu thuôn nhọn nhằm mục đích chính là
+A. làm tăng lực nâng của không khí để xe bám chặt mặt đường hơn.
+*B. làm giảm lực cản của không khí tác dụng lên phương tiện khi chuyển động.
+C. làm tăng khối lượng của phương tiện để tăng mức quán tính khi chạy.
+D. làm tăng diện tích tiếp xúc giữa phương tiện và luồng không khí đối diện.
+Lời giải: Thiết kế phần đầu thuôn nhọn (khí động học) giúp làm giảm lực cản của không khí tác dụng lên phương tiện khi chuyển động ở tốc độ cao. **Chọn B**
+
+Câu 11. Hai người cùng kéo một thùng hàng trên mặt băng nằm ngang bằng hai sợi dây hợp với nhau một góc $60{^\circ}$. Biết lực kéo của mỗi người đều có độ lớn bằng $50\ N$. Độ lớn hợp lực tác dụng lên thùng hàng là
+A. $50\ N$.
+B. $50\sqrt{2}\ N$.
+*C. $50\sqrt{3}\ N$.
+D. $100\ N$.
+Lời giải: Độ lớn hợp lực tác dụng lên thùng hàng là:
+$$F = \sqrt{{F_{1}}^{2} + {F_{2}}^{2} + 2F_{1}F_{2}cos\alpha} = \sqrt{50^{2} + 50^{2} + 2.50.50.cos60{^\circ}} = 50\sqrt{3}\ N$$
+**Chọn C**
+
+Câu 12. Một quả bóng đá có khối lượng $m = 0,45\ kg$ đang nằm yên trên sân cỏ thì được cầu thủ đá bằng một lực trung bình có độ lớn $F = 90\ N$ theo phương ngang. Độ lớn gia tốc của quả bóng trong khoảng thời gian chịu tác dụng lực là
+A. $40,5\ m/s^{2}$.
+B. $90,5\ m/s^{2}$.
+*C. $200\ m/s^{2}$.
+D. $400\ m/s^{2}$.
+Lời giải: Theo định luật II Newton, độ lớn gia tốc của quả bóng là $a = \frac{F}{m} = \frac{90}{0,45} = 200\ m/s^{2}$. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trong giờ thực hành đo gia tốc rơi tự do, một nhóm học sinh lắp đặt dụng cụ như hình vẽ bên. Nhóm cắm phích của nam châm điện và phích của cổng quang điện E vào đồng hồ đo thời gian hiện số, sau đó cố định cổng quang điện ở vị trí cách đầu dưới trụ thép một đoạn $h$ và nhấn nút công tắc kép để thả vật rơi, xem như lực cản không khí không đáng kể. Xét tính đúng/sai của các nhận định sau:
+Hình: de/hinh/vl10-gk1-ttlt-ma02-h2.png
+a) Trong thí nghiệm này, đại lượng trực tiếp đo được bằng thước gắn trên máng đứng là quãng đường rơi $h$ của trụ thép và đo bằng đồng hồ hiện số là thời gian rơi $t$. (Đ)
+b) Để khảo sát chuyển động rơi tự do ở nhiều độ cao khác nhau, nhóm học sinh giữ nguyên vị trí cổng quang điện E và dịch chuyển nam châm điện lên cao dần sau mỗi lần đo. (S)
+c) Đồng hồ đo thời gian hiện số được đặt ở chế độ đo khoảng thời gian tính từ lúc nhấn công tắc kép ngắt điện nam châm điện cho đến khi trụ thép bắt đầu chắn chùm tia hồng ngoại của cổng quang điện E. (Đ)
+d) Nếu giữ nguyên quãng đường rơi $h$ nhưng thay trụ thép bằng một khối thép nặng hơn có cùng kích thước và hình dạng thì thời gian rơi hiển thị trên đồng hồ sẽ giảm xuống. (S)
+Lời giải: a) Đúng: Thước gắn trên máng đứng dùng để đo trực tiếp quãng đường rơi $h$ của trụ thép, còn đồng hồ đo thời gian hiện số đo trực tiếp thời gian rơi $t$.
+b) Sai: Trong bộ thí nghiệm thực hành, nam châm điện được gắn cố định ở đỉnh máng đứng; để thay đổi độ cao $h$, học sinh dịch chuyển cổng quang điện E dọc theo máng đứng.
+c) Đúng: Đồng hồ hiện số đặt ở chế độ đo khoảng thời gian từ lúc nhấn công tắc kép (ngắt điện nam châm để vật bắt đầu rơi) đến khi trụ thép bắt đầu chắn chùm tia hồng ngoại tại cổng quang điện E.
+d) Sai: Khi bỏ qua sức cản của không khí, thời gian rơi tự do là $t = \sqrt{\frac{2h}{g}}$ không phụ thuộc vào khối lượng của vật, nên thời gian hiển thị trên đồng hồ không đổi.
+
+Câu 2. Một nhóm học sinh thực hiện các thí nghiệm khảo sát tương tác giữa các vật và các loại lực cơ học thường gặp trong tự nhiên. Xét tính đúng/sai của các nhận định sau:
+a) Trọng lực tác dụng lên một vật là lực hút của Trái Đất tác dụng vào vật, có điểm đặt tại trọng tâm của vật và hướng thẳng đứng từ trên xuống dưới. (Đ)
+b) Móc hai lực kế lò xo giống nhau vào nhau rồi dùng tay kéo hai đầu ra hai phía ngược chiều; khi hệ đứng yên, số chỉ trên hai lực kế luôn bằng nhau vì hai lực tương tác giữa chúng là cặp lực trực đối. (Đ)
+c) Khi một ô tô phanh gấp làm bánh xe ngừng quay và trượt lết trên mặt đường nhựa, lực ma sát xuất hiện giữa lốp xe và mặt đường khi đó là lực ma sát nghỉ. (S)
+d) Khi thả một viên bi thép rơi thẳng đứng trong một ống trụ cao chứa đầy dầu nhớt, lực cản của dầu tác dụng lên viên bi có độ lớn không đổi và không phụ thuộc vào tốc độ rơi của viên bi. (S)
+Lời giải: a) Đúng: Trọng lực là lực hút của Trái Đất tác dụng lên vật, có điểm đặt tại trọng tâm của vật và hướng thẳng đứng từ trên xuống dưới.
+b) Đúng: Theo định luật III Newton, hai lực tương tác giữa hai lực kế là cặp lực và phản lực (cặp lực trực đối), có cùng độ lớn nên số chỉ trên hai lực kế luôn bằng nhau.
+c) Sai: Khi bánh xe ngừng quay và trượt lết trên mặt đường, có chuyển động trượt tương đối giữa lốp xe và mặt đường nên lực ma sát xuất hiện là lực ma sát trượt.
+d) Sai: Lực cản của chất lưu (dầu nhớt) phụ thuộc vào tốc độ của vật: khi viên bi rơi càng nhanh thì lực cản của dầu tác dụng lên viên bi càng tăng.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Từ độ cao $h = 45\ m$ so với mặt đất, người ta thả rơi tự do một hòn đá nhỏ. Sau đó $1\ s$, tại cùng độ cao đó, người ta thả rơi tự do hòn đá thứ hai. Lấy $g = 10\ m/s^{2}$ và bỏ qua sức cản của không khí. Khi hòn đá thứ nhất vừa chạm đất thì hòn đá thứ hai còn cách mặt đất một khoảng bằng bao nhiêu mét? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 25
+Lời giải: Thời gian hòn đá thứ nhất rơi từ độ cao $h = 45\ m$ đến khi chạm đất là: $t_{1} = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2.45}{10}} = 3\ s$
+Khi hòn đá thứ nhất chạm đất, hòn đá thứ hai đã rơi được khoảng thời gian $t_{2} = t_{1} - 1 = 2\ s$. Quãng đường hòn đá thứ hai rơi được là: $s_{2} = \frac{1}{2}g{t_{2}}^{2} = \frac{1}{2}.10.2^{2} = 20\ m$
+Khoảng cách từ hòn đá thứ hai đến mặt đất lúc này là
+$\Delta h = h - s_{2} = 45 - 20 = 25\ m$.
+Đáp án: 25
+Hình: de/hinh/vl10-gk1-ttlt-ma02-h3.png
+
+Câu 2. Một kiện hàng có khối lượng $m = 50\ kg$ được treo vào trần một buồng thang máy bằng một sợi dây cáp nhẹ, không dãn. Khi thang máy bắt đầu đi lên thẳng đứng nhanh dần đều với gia tốc có độ lớn $a = 1,2\ m/s^{2}$, lấy $g = 9,8\ m/s^{2}$ và chọn chiều dương là chiều thẳng đứng hướng lên. Độ lớn lực căng của sợi dây cáp treo kiện hàng bằng bao nhiêu N? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 550
+Lời giải: Áp dụng định luật II Newton cho kiện hàng:
+$T - P = ma \Rightarrow T = m(g + a) = 50.(9,8 + 1,2) = 550\ N$.
+Đáp án: 550
+
+Câu 3. Một ô tô đang chạy thẳng đều trên đường nằm ngang với tốc độ $54\ km/h$ thì tài xế đạp phanh gấp làm các bánh xe ngừng quay và trượt trên mặt đường cho đến khi dừng hẳn. Biết hệ số ma sát trượt giữa lốp xe và mặt đường là $\mu = 0,75$. Lấy $g = 10\ m/s^{2}$, chọn chiều dương theo chiều chuyển động và xe đang chuyển động tịnh tiến. Quãng đường ô tô trượt thêm được kể từ lúc phanh gấp đến khi dừng lại bằng bao nhiêu mét? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 15
+Lời giải: Đổi $v_{0} = 54\ km/h = 15\ m/s$. Khi phanh gấp, lực ma sát trượt có độ lớn $F_{mst} = \mu N = \mu mg$. Gia tốc của xe theo chiều chuyển động là: $a = - \frac{F_{mst}}{m} = - \mu g = - 0,75.10 = - 7,5\ m/s^{2}$
+Quãng đường ô tô trượt thêm cho đến khi dừng lại ($v = 0$) là: $s = \frac{v^{2} - {v_{0}}^{2}}{2a} = \frac{0 - 15^{2}}{2.( - 7,5)} = 15\ m$
+Đáp án: 15
+
+Câu 4. Một tàu cao tốc trên sông có khối lượng $m = 4$ tấn đang chuyển động thẳng đều với vận tốc không đổi dưới tác dụng của lực đẩy động cơ có độ lớn $F = 3200\ N$. Khi người lái tắt máy đột ngột, tàu chuyển động thẳng chậm dần đều và đi thêm được quãng đường $50\ m$ nữa thì dừng hẳn. Xem lực cản của nước tác dụng lên tàu có độ lớn không đổi trong suốt quá trình trên. Tốc độ của tàu ngay trước khi tắt máy bằng bao nhiêu m/s? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 8,9
+Lời giải: Đổi $m = 4$ tấn = $4000\ kg$. Ban đầu tàu chuyển động thẳng đều nên lực cản có độ lớn $F_{c} = F = 3200\ N$. Khi tắt máy, gia tốc của tàu là $a = - \frac{F_{c}}{m} = - \frac{3200}{4000} = - 0,8\ m/s^{2}$. Áp dụng công thức liên hệ: $v^{2} - {v_{0}}^{2} = 2as \Rightarrow 0 - {v_{0}}^{2} = 2.( - 0,8).50 = - 80 \Rightarrow v_{0} = \sqrt{80} \approx 8,9\ m/s$
+Đáp án: 8,9
+**PHẦN IV. Câu tự luận**. Thí sinh trả lời từ câu 1 đến câu 2.
+
+PHẦN IV. Tự luận (không chấm điểm: em làm ra nháp, nộp bài xong đối chiếu lời giải)
+Câu 1. Trong một trận đấu quần vợt, một vận động viên thực hiện cú giao bóng từ độ cao $h = 2,45\ m$ so với mặt sân nằm ngang. Quả bóng rời mặt vợt theo phương nằm ngang với tốc độ ban đầu $v_{0} = 25\ m/s$ hướng vuông góc về phía lưới. Biết lưới cao $0,9\ m$ và đặt cách vị trí giao bóng một khoảng $12\ m$ theo phương ngang. Lấy $g = 10\ m/s^{2}$ và bỏ qua sức cản của không khí.
+**a)** Trong suốt quá trình quả bóng bay từ lúc rời mặt vợt đến khi chạm mặt sân, độ lớn gia tốc của quả bóng có thay đổi không? Nếu vận động viên giao bóng mạnh hơn thì thời gian bay của quả bóng trong không khí sẽ thay đổi như thế nào? Giải thích (0,5 điểm)
+**b)** Chứng minh rằng quả bóng bay qua được phía trên lưới và tính tầm bay xa của quả bóng kể từ vị trí giao bóng đến điểm chạm sân. (1,0 điểm)
+Lời giải: **a)** Khi bỏ qua sức cản của không khí, quả bóng chỉ chịu tác dụng của trọng lực nên độ lớn gia tốc của quả bóng **không thay đổi** (luôn bằng $g = 10\ m/s^{2}$). Nếu vận động viên giao bóng mạnh hơn (tăng $v_{0}$ theo phương ngang) thì **thời gian bay của quả bóng không thay đổi**, vì theo phương thẳng đứng quả bóng rơi tự do với thời gian $t = \sqrt{\frac{2h}{g}}$ chỉ phụ thuộc vào độ cao $h$ và $g$, không phụ thuộc vào $v_{0}$.
+**b)** Chọn hệ trục tọa độ $Oxy$ như hình vẽ (gốc $O$ tại vị trí giao bóng, $Ox$ nằm ngang, $Oy$ thẳng đứng hướng xuống).
+- Thời gian bóng bay tới vị trí lưới ($x_{L} = 12\ m$): $t_{L} = \frac{x_{L}}{v_{0}} = \frac{12}{25} = 0,48\ s$.
+- Độ cao bóng hạ xuống tại vị trí lưới: $y_{L} = \frac{1}{2}g{t_{L}}^{2} = 0,5.10.{0,48}^{2} = 1,152\ m$.
+- Độ cao của quả bóng so với mặt sân tại vị trí lưới: $h_{L} = h - y_{L} = 2,45 - 1,152 = 1,298\ m > 0,9\ m$. Vậy quả bóng bay qua được phía trên lưới.
+- Thời gian bóng bay từ lúc giao đến khi chạm sân: $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2.2,45}{10}} = 0,7\ s$.
+- Tầm bay xa của quả bóng: $L = v_{0}t = 25.0,7 = 17,5\ m$.
+Hình: de/hinh/vl10-gk1-ttlt-ma02-h4.png
+
+Câu 2. Một xe tải nhỏ có khối lượng $m = 2$ tấn đang chuyển động thẳng đều lên một con dốc nghiêng góc $\alpha$ với $sin\alpha = 0,05$ nhờ lực kéo của động cơ có độ lớn không đổi $F = 2600\ N$ song song với mặt dốc. Lấy $g = 10\ m/s^{2}$.
+**a)** Biểu diễn các lực tác dụng lên xe tải khi xe đang chạy lên dốc bằng hình vẽ và giải thích vì sao khi xe lên dốc, người lái xe thường phải chuyển về số thấp so với khi chạy cùng tốc độ trên đường bằng phẳng (0,5 điểm)
+**b)** Tính độ lớn lực cản tổng cộng tác dụng lên xe tải khi xe chuyển động thẳng đều lên dốc. Nếu sau khi lên hết dốc, xe chuyển sang chạy trên đoạn đường nằm ngang có cùng lực cản tổng cộng như trên và động cơ vẫn giữ nguyên lực kéo $2600\ N$ thì gia tốc của xe thu được bằng bao nhiêu? (1,0 điểm)
+Lời giải: **a)** Các lực tác dụng lên xe tải gồm: trọng lực $\overrightarrow{P}$, phản lực $\overrightarrow{N}$, lực kéo động cơ $\overrightarrow{F}$ và lực cản tổng cộng ${\overrightarrow{F}}_{c}$ được biểu diễn như Hình.
+Giải thích: Khi lên dốc, ngoài lực cản, động cơ phải thắng thêm thành phần trọng lực kéo xe xuống dọc theo mặt dốc ($Psin\alpha$), nên cần lực kéo lớn hơn so với trên đường bằng. Vì công suất động cơ có giới hạn ($P_{đc} = F.v$), chuyển về số thấp giúp giảm tốc độ $v$ để tăng lực kéo $F$ giúp xe leo dốc.
+**b)** Đổi $m = 2$ tấn = $2000\ kg$. Khi xe chuyển động thẳng đều lên dốc, chiếu phương trình cân bằng lực lên phương song song mặt dốc, hướng lên:
+$$F - Psin\alpha - F_{c} = 0 \Rightarrow F_{c} = F - mgsin\alpha = 2600 - 2000.10.0,05 = 1600\ N$$
+Khi xe chạy trên đoạn đường nằm ngang với $F = 2600\ N$ và $F_{c} = 1600\ N$, áp dụng định luật II Newton theo phương chuyển động:
+$$F - F_{c} = ma \Rightarrow a = \frac{F - F_{c}}{m} = \frac{2600 - 1600}{2000} = 0,5\ m/s^{2}$$
+Hình: de/hinh/vl10-gk1-ttlt-ma02-h5.png
+Hình: de/hinh/vl10-gk1-ttlt-ma02-h6.png

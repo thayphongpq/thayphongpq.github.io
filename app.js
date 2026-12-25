@@ -1355,6 +1355,8 @@
             '<td><input type="radio" name="q' + k + "-" + yi + '" data-k="' + k + '" data-y="' + yi + '" value="1"' + (v === true ? " checked" : "") + ' aria-label="Ý ' + y.nhan + ' đúng"></td>' +
             '<td><input type="radio" name="q' + k + "-" + yi + '" data-k="' + k + '" data-y="' + yi + '" value="0"' + (v === false ? " checked" : "") + ' aria-label="Ý ' + y.nhan + ' sai"></td></tr>';
         }).join("") + "</tbody></table>";
+    } else if (c.loai === "tu") {
+      o = '<label class="tra-loi-ngan tu-luan">Bài làm nháp của em (không chấm điểm; nộp bài xong em đối chiếu với lời giải)<textarea rows="5" data-k="' + k + '">' + esc(t || "") + "</textarea></label>";
     } else {
       o = '<label class="tra-loi-ngan">Đáp án của em <input type="text" autocomplete="off" spellcheck="false" data-k="' + k + '" value="' + esc(t || "") + '"></label>';
     }
@@ -1464,11 +1466,13 @@
           return '<tr class="' + (!coChon ? "" : v === y.dung ? "dong--dung" : "dong--sai") + '"><td>' + y.nhan + ")</td><td>" + TN.dinhDang(y.noiDung) + "</td>" +
             "<td>" + (coChon ? (v ? "Đúng" : "Sai") : "—") + "</td><td><b>" + (y.dung ? "Đúng" : "Sai") + "</b></td></tr>";
         }).join("") + "</tbody></table>";
+    } else if (c.loai === "tu") {
+      o = t && String(t).trim() ? '<div class="tl-ket-qua">Bài làm nháp của em:<div class="tu-luan__bai">' + esc(t).replace(/\n/g, "<br>") + "</div></div>" : "";
     } else {
       o = '<p class="tl-ket-qua">Em trả lời: <b>' + esc(t && String(t).trim() ? t : "—") + "</b> · Đáp án: <b>" + esc(String(c.dapAn).split(/[|;]/)[0]) + "</b></p>";
     }
-    const nhan = { dung: "Đúng", "mot-phan": "Đúng một phần", sai: "Sai", bo: "Chưa làm" }[ct.trangThai];
-    return '<article class="cau cau--' + ct.trangThai + '"><h3>Câu ' + esc(so) + ' <span class="nhan-kq">' + nhan + " · " + soDiem(ct.diem) + "/" + soDiem(ct.toiDa) + " điểm</span></h3>" +
+    const nhan = { dung: "Đúng", "mot-phan": "Đúng một phần", sai: "Sai", bo: "Chưa làm", tu: "Tự luận" }[ct.trangThai];
+    return '<article class="cau cau--' + ct.trangThai + '"><h3>Câu ' + esc(so) + ' <span class="nhan-kq">' + nhan + (ct.trangThai === "tu" ? " · tự đối chiếu với lời giải" : " · " + soDiem(ct.diem) + "/" + soDiem(ct.toiDa) + " điểm") + "</span></h3>" +
       '<div class="cau__de">' + TN.dinhDang(c.deBai) + "</div>" +
       c.hinh.map(function (h) { return linkAnToan(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" alt="Hình minh họa" src="' + esc(h) + '">' : ""; }).join("") + o +
       loiGiaiTungBuoc(c) + "</article>";
@@ -1776,7 +1780,7 @@
   });
   app.addEventListener("input", function (e) {
     if (e.target.id === "tim-tu") { locTuVung(e.target.value); return; }
-    if (e.target.type === "text") ghiTraLoi(e);
+    if (e.target.type === "text" || e.target.tagName === "TEXTAREA") ghiTraLoi(e);
   });
   // Tìm thuật ngữ theo cả cụm từ (không dấu), ví dụ "gia toc" khớp "gia tốc" nhưng không khớp "giao thức".
   function cumTu(q) { return boDau(q).trim().replace(/\s+/g, " "); }

@@ -540,3 +540,6 @@ a.gv-viec:hover { border-color: var(--tin); }
 /* Trang Xem điểm cả lớp */
 .bang-kq tr.duoi-5 td { background: #fdecea; }
 .buoc { padding-left: 22px; line-height: 1.7; }
+.tu-luan { flex-direction: column; align-items: stretch; font-weight: 400; }
+.tu-luan textarea { font: inherit; padding: 9px 11px; border: 1px solid var(--vien); border-radius: 8px; background: var(--giay); color: inherit; width: 100%; resize: vertical; }
+.tu-luan__bai { margin-top: 6px; padding: 8px 10px; border-left: 3px solid var(--vien); white-space: normal; }

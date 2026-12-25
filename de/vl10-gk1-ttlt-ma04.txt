@@ -1,0 +1,170 @@
+VẬT LÝ 10 - ĐỀ THI THỬ GIỮA HỌC KÌ 1 - TRƯỜNG TTLT ĐH SƯ PHẠM HÀ NỘI (MÃ 04)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tại cùng một nơi trên Trái Đất, nếu khối lượng của một vật tăng lên gấp ba lần thì trọng lượng của vật đó sẽ
+A. giảm đi 3 lần.
+B. không thay đổi.
+*C. tăng lên 3 lần.
+D. tăng lên 9 lần.
+Lời giải: Tại cùng một nơi trên Trái Đất, gia tốc rơi tự do $g$ không đổi. Trọng lượng $P = mg$ tỉ lệ thuận với khối lượng $m$. Khi khối lượng tăng lên 3 lần thì trọng lượng tăng lên 3 lần. **Chọn C**
+
+Câu 2. Một vận động viên nhảy dù sau khi bung dù đang rơi thẳng đứng xuống đất. Lực cản của không khí tác dụng lên chiếc dù có đặc điểm nào sau đây?
+A. Phương thẳng đứng, chiều từ trên xuống dưới.
+*B. Phương thẳng đứng, chiều từ dưới lên trên.
+C. Phương nằm ngang, chiều ngược hướng gió thổi.
+D. Có độ lớn không đổi bất kể vận tốc rơi của dù.
+Lời giải: Lực cản của không khí luôn cùng phương và ngược chiều với chuyển động tương đối của vật so với không khí. Khi dù rơi thẳng đứng từ trên xuống dưới, lực cản có phương thẳng đứng, chiều từ dưới lên trên. **Chọn B**
+
+Câu 3. Hai lực đồng quy có độ lớn bằng nhau và bằng $F_{0}$ tác dụng lên một chất điểm. Độ lớn của hợp lực đạt giá trị lớn nhất khi góc hợp bởi hai vectơ lực này bằng
+*A. $0{^\circ}$.
+B. $60{^\circ}$.
+C. $90{^\circ}$.
+D. $180{^\circ}$.
+Lời giải: Độ lớn hợp lực của hai lực bằng nhau $F_{1} = F_{2} = F_{0}$ là $F = \sqrt{{F_{0}}^{2} + {F_{0}}^{2} + 2{F_{0}}^{2}cos\alpha}$.
+Hợp lực đạt giá trị lớn nhất $F_{\max} = 2F_{0}$ khi $cos\alpha = 1 \Leftrightarrow \alpha = 0{^\circ}$. **Chọn A**
+
+Câu 4. Khi dùng tay gõ mạnh cán búa xuống nền cứng, đầu búa bằng sắt vốn hơi lỏng sẽ được tra chặt thêm vào cán gỗ. Hiện tượng này ứng dụng tính chất nào của vật thể?
+A. Tính nhiễm từ của đầu búa sắt.
+*B. Quán tính của đầu búa sắt.
+C. Lực đẩy Archimedes của không khí.
+D. Lực căng của sợi gỗ làm cán búa.
+Lời giải: Khi gõ cán búa xuống nền cứng, cán búa dừng lại đột ngột, còn đầu búa bằng sắt do có quán tính nên tiếp tục chuyển động đi xuống và lún chặt thêm vào cán gỗ. **Chọn B**
+
+Câu 5. Nếu đồng thời tăng độ lớn hợp lực tác dụng lên một vật lên gấp 4 lần và giảm khối lượng của vật đi một nửa thì độ lớn gia tốc của vật sẽ
+A. tăng lên gấp 2 lần.
+B. giảm đi 8 lần.
+C. giảm đi 2 lần.
+*D. tăng lên gấp 8 lần.
+Lời giải: Theo định luật II Newton: $a = \frac{F}{m}$. Khi tăng hợp lực lên 4 lần ($F' = 4F$) và giảm khối lượng đi một nửa ($m' = \frac{m}{2}$) thì $a' = \frac{4F}{m/2} = 8\frac{F}{m} = 8a$. Vậy gia tốc tăng lên gấp 8 lần. **Chọn D**
+
+Câu 6. Cặp lực và phản lực xuất hiện trong tương tác giữa hai vật A và B không có tính chất nào sau đây?
+A. Luôn xuất hiện và mất đi đồng thời.
+B. Có cùng giá, ngược chiều và có cùng độ lớn.
+C. Cùng bản chất.
+*D. Luôn cân bằng nhau và tác dụng vào cùng một vật.
+Lời giải: Theo định luật III Newton, cặp lực và phản lực luôn tác dụng lên hai vật khác nhau nên chúng không phải là hai lực cân bằng. **Chọn D**
+
+Câu 7. Trong chuyển động thẳng biến đổi, nếu vectơ gia tốc $\overrightarrow{a}$ cùng chiều với vectơ vận tốc $\overrightarrow{v}$ thì chuyển động của vật là chuyển động
+A. thẳng đều.
+*B. thẳng nhanh dần.
+C. thẳng chậm dần.
+D. tròn đều.
+Lời giải: Trong chuyển động thẳng biến đổi, nếu vectơ gia tốc $\overrightarrow{a}$ cùng chiều với vectơ vận tốc $\overrightarrow{v}$ thì tốc độ của vật tăng theo thời gian, đó là chuyển động thẳng nhanh dần. **Chọn B**
+
+Câu 8. Công thức nào sau đây mô tả đúng mối liên hệ giữa vận tốc tức thời $v$, vận tốc ban đầu $v_{0}$, gia tốc $a$ và thời gian $t$ trong chuyển động thẳng biến đổi đều?
+*A. $v = v_{0} + at$.
+B. $v = v_{0} + \frac{1}{2}at^{2}$.
+C. $v = v_{0}t + at^{2}$.
+D. $v^{2} = {v_{0}}^{2} + at$.
+Lời giải: Công thức liên hệ vận tốc tức thời theo thời gian trong chuyển động thẳng biến đổi đều là $v = v_{0} + at$. **Chọn A**
+
+Câu 9. Chuyển động của vật nào dưới đây được coi là chuyển động rơi tự do?
+A. Một chiếc lá khô đang rơi chao đảo từ trên cành cây xuống đất.
+B. Một vận động viên nhảy dù đã mở dù đang hạ cánh xuống mặt đất.
+*C. Một viên bi sắt thả rơi thẳng đứng từ độ cao $2\ m$ xuống sàn nhà.
+D. Một quả bóng được ném xiên góc lên cao trong không khí.
+Lời giải: Viên bi sắt nhỏ, đặc, thả rơi từ độ cao $2\ m$ chịu lực cản không khí rất nhỏ so với trọng lực nên chuyển động của nó được coi là rơi tự do. **Chọn C**
+
+Câu 10. Một vật được ném ngang từ độ cao $h$ với vận tốc ban đầu $v_{0}$, bỏ qua sức cản không khí. Nếu giữ nguyên độ cao $h$ nhưng tăng vận tốc ném ban đầu $v_{0}$ lên gấp đôi thì tầm bay xa của vật sẽ
+A. giảm đi một nửa.
+B. không thay đổi.
+*C. tăng lên gấp đôi.
+D. tăng lên gấp bốn lần.
+Lời giải: Tầm bay xa của vật ném ngang là $L = v_{0}t = v_{0}\sqrt{\frac{2h}{g}}$. Giữ nguyên $h$ và tăng $v_{0}$ lên gấp đôi thì tầm bay xa $L$ tăng lên gấp đôi. **Chọn C**
+
+Câu 11. Một vật chịu tác dụng đồng thời của hai lực vuông góc có độ lớn lần lượt là $F_{1} = 5\ N$ và $F_{2} = 12\ N$. Độ lớn hợp lực tác dụng lên vật bằng
+A. 7 N.
+*B. 13 N.
+C. 17 N.
+D. 60 N.
+Lời giải: Vì hai lực vuông góc nên độ lớn hợp lực là $F = \sqrt{{F_{1}}^{2} + {F_{2}}^{2}} = \sqrt{5^{2} + 12^{2}} = 13\ N$. **Chọn B**
+
+Câu 12. Một quả bóng bàn có khối lượng $m = 2,5\ g$ chịu tác dụng của một lực đánh theo phương ngang có độ lớn $F = 0,5\ N$. Độ lớn gia tốc của quả bóng thu được trong thời gian chịu lực là
+A. $0,2\ m/s^{2}$.
+B. $5\ m/s^{2}$.
+*C. $200\ m/s^{2}$.
+D. $1250\ m/s^{2}$.
+Lời giải: Đổi $m = 2,5\ g = 0,0025\ kg$. Độ lớn gia tốc thu được là $a = \frac{F}{m} = \frac{0,5}{0,0025} = 200\ m/s^{2}$. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh tiến hành thí nghiệm kiểm chứng tính chất của chuyển động rơi tự do và xác định gia tốc rơi tự do bằng bộ dụng cụ như hình vẽ gồm: (1) nam châm điện, (2) vật bằng thép hình trụ, (3) cổng quang điện, (4) công tắc kép, (5) đồng hồ đo thời gian hiện số, (6) máng đứng có đế ba chân và dây dọi. Nhóm thực hiện quy trình thí nghiệm như sau:
+(I). Căn chỉnh máng đứng thẳng đứng bằng dây dọi; nối nam châm điện với ổ A và cổng quang điện với ổ B ở mặt sau đồng hồ đo thời gian hiện số.
+(II). Đặt trụ thép tiếp xúc với nam châm điện ở đầu trên máng đứng, cố định cổng quang điện cách đầu dưới trụ thép một đoạn h = 0,20 m và đưa số chỉ đồng hồ về 0,000.
+(III). Nhấn nút công tắc kép để thả trụ thép rơi tự do qua cổng quang điện và ghi lại thời gian rơi t hiển thị trên đồng hồ.
+(IV). Tăng dần khoảng cách h bằng cách dịch chuyển cổng quang điện xuống phía dưới và lặp lại các bước (II), (III) để thu được bảng số liệu về quãng đường h và thời gian rơi t.
+Xét tính đúng/sai của các nhận định sau:
+a) Ở bước (I), việc nối nam châm điện vào ổ A và cổng quang điện vào ổ B nhằm giúp đồng hồ tự động bắt đầu đếm khi ngắt điện nam châm và dừng đếm khi trụ thép chắn tia hồng ngoại của cổng quang. (Đ)
+b) Vật thả rơi trong thí nghiệm bắt buộc phải được làm bằng vật liệu nhiễm từ (như thép) để nam châm điện có thể hút giữ được ở vị trí ban đầu. (Đ)
+c) Ở bước (IV), khi dịch chuyển cổng quang điện xuống phía dưới để tăng khoảng cách $h$, tốc độ của trụ thép ngay khi đi qua cổng quang điện sẽ giảm đi so với lần đo trước. (S)
+d) Tính chất chuyển động thẳng nhanh dần đều không vận tốc đầu của trụ thép được xác nhận nếu kết quả thí nghiệm ở các lần đo thỏa mãn tỉ số $\frac{h}{t^{2}}$ xấp xỉ không đổi. (Đ)
+Lời giải: a) Đúng: Khi ngắt điện nam châm ở ổ A, trụ thép bắt đầu rơi đồng thời đồng hồ bắt đầu đếm thời gian; khi trụ thép đi qua và chắn tia hồng ngoại ở cổng quang điện nối ổ B, đồng hồ tự động dừng đếm.
+b) Đúng: Vật thả rơi cần làm bằng vật liệu nhiễm từ (như thép) để nam châm điện có thể hút giữ được trước khi thả.
+c) Sai: Khi tăng khoảng cách $h$, trụ thép rơi được quãng đường dài hơn; do rơi tự do là chuyển động nhanh dần đều nên tốc độ khi qua cổng quang điện $v = \sqrt{2gh}$ tăng lên chứ không giảm đi.
+d) Đúng: Trong chuyển động thẳng nhanh dần đều không vận tốc đầu ($h = \frac{1}{2}gt^{2}$), tỉ số $\frac{h}{t^{2}} = \frac{1}{2}g$ là hằng số tại một nơi xác định.
+
+Câu 2. Khi thiết kế các công trình kĩ thuật và vận hành máy móc, việc phân tích đúng bản chất của trọng lực, lực căng dây, lực ma sát và lực nâng của chất lưu có vai trò quyết định đến độ an toàn và hiệu suất hoạt động. Xét tính đúng/sai của các nhận định sau:
+a) Khi dùng một sợi dây nhẹ, không dãn vắt qua một ròng rọc cố định lí tưởng để kéo một vật nặng đi lên thẳng đứng, độ lớn lực căng dây tại mọi điểm dọc theo sợi dây là như nhau. (Đ)
+b) Một chiếc ô tô con đang chạy nhanh va chạm trực diện với một xe tải hạng nặng đang đỗ bên lề đường; trong suốt thời gian va chạm, độ lớn lực mà xe tải tác dụng lên ô tô con lớn hơn độ lớn lực mà ô tô con tác dụng lên xe tải. (S)
+c) Khi người thợ đẩy một tủ gỗ trượt đều trên mặt sàn nằm ngang, nếu thay đổi diện tích mặt tiếp xúc giữa đáy tủ và mặt sàn bằng cách lật sang mặt bên có diện tích nhỏ hơn nhưng cùng độ nhám thì độ lớn lực ma sát trượt sẽ giảm đi đáng kể. (S)
+d) Một khinh khí cầu đang lơ lửng ở một độ cao xác định trong bầu khí quyển nhờ lực nâng của không khí xung quanh cân bằng với tổng trọng lượng của khinh khí cầu. (Đ)
+Lời giải: a) Đúng: Với sợi dây nhẹ, không dãn và ròng rọc lí tưởng, lực căng dây truyền nguyên vẹn dọc theo dây nên có độ lớn như nhau tại mọi điểm.
+b) Sai: Theo định luật III Newton, trong suốt thời gian va chạm, độ lớn lực mà xe tải tác dụng lên ô tô con luôn bằng độ lớn lực mà ô tô con tác dụng lên xe tải.
+c) Sai: Độ lớn lực ma sát trượt $F_{mst} = \mu N$ chỉ phụ thuộc vào vật liệu, tình trạng bề mặt tiếp xúc và độ lớn áp lực $N$, không phụ thuộc vào diện tích mặt tiếp xúc.
+d) Đúng: Khinh khí cầu lơ lửng đứng yên khi hợp lực tác dụng lên nó bằng không, tức lực nâng của không khí cân bằng với tổng trọng lượng của khinh khí cầu.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Tại cùng một địa điểm có gia tốc rơi tự do $g = 9,8\ m/s^{2}$, một viên bi thứ nhất được thả rơi tự do từ độ cao $h_{1} = 19,6\ m$ xuống mặt đất. Để viên bi thứ hai khi chạm đất có tốc độ lớn gấp 1,5 lần tốc độ chạm đất của viên bi thứ nhất thì phải thả rơi tự do viên bi thứ hai từ độ cao $h_{2}$ bằng bao nhiêu mét? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 44,1
+Lời giải: Tốc độ chạm đất của vật rơi tự do từ độ cao $h$ là $v = \sqrt{2gh}$ hay $v^{2} = 2gh$.
+Suy ra tỉ số độ cao: $\frac{h_{2}}{h_{1}} = \left( \frac{v_{2}}{v_{1}} \right)^{2} = {1,5}^{2} = 2,25 \Rightarrow h_{2} = 2,25.19,6 = 44,1\ m$.
+Đáp án: 44,1
+
+Câu 2. Hai vật nhỏ có khối lượng lần lượt là $m_{1} = 3\ kg$ và $m_{2} = 2\ kg$ được nối với nhau bằng một sợi dây mảnh, nhẹ, không dãn vắt qua một ròng rọc cố định lí tưởng. Thả cho hệ hai vật chuyển động tự do từ trạng thái đứng yên, lấy $g = 10\ m/s^{2}$. Độ lớn lực căng của sợi dây nối hai vật trong quá trình chuyển động bằng bao nhiêu N? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 24
+Lời giải: Vì $m_{1} > m_{2}$ nên vật $m_{1}$ đi xuống nhanh dần đều, vật $m_{2}$ đi lên nhanh dần đều với cùng độ lớn gia tốc $a$ và cùng độ lớn lực căng dây $T$.
+Áp dụng định luật II Newton theo chiều chuyển động của mỗi vật:
+• Vật $m_{1}$: $m_{1}g - T = m_{1}a$
+• Vật $m_{2}$: $T - m_{2}g = m_{2}a$
+Cộng hai phương trình theo vế: $a = \frac{m_{1} - m_{2}}{m_{1} + m_{2}}g = \frac{3 - 2}{3 + 2}.10 = 2\ m/s^{2}$.
+Lực căng dây: $T = m_{2}(g + a) = 2.(10 + 2) = 24\ N$.
+Đáp án: 24
+Hình: de/hinh/vl10-gk1-ttlt-ma04-h3.png
+
+Câu 3. Một khối gỗ có khối lượng $m = 5\ kg$ đang nằm yên trên mặt bàn nằm ngang thì chịu tác dụng của một lực kéo không đổi nằm ngang có độ lớn $F = 25\ N$ trong khoảng thời gian $2\ s$, sau đó lực kéo ngừng tác dụng. Biết hệ số ma sát trượt giữa khối gỗ và mặt bàn là $\mu = 0,3$, lấy $g = 10\ m/s^{2}$ và chọn chiều dương theo chiều chuyển động của vật. Tốc độ của khối gỗ ngay tại thời điểm lực kéo vừa ngừng tác dụng bằng bao nhiêu m/s? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 4
+Lời giải: Các lực tác dụng lên khối gỗ gồm trọng lực $\overrightarrow{P}$, phản lực $\overrightarrow{N}$, lực kéo $\overrightarrow{F}$ và lực ma sát trượt $\overrightarrow{F_{ms}}$.
+Theo phương thẳng đứng: $N = P = mg = 5.10 = 50\ N$. Độ lớn lực ma sát trượt: $F_{ms} = \mu N = 0,3.50 = 15\ N$.
+Gia tốc của khối gỗ khi chịu lực kéo:
+$a = \frac{F - F_{ms}}{m} = \frac{25 - 15}{5} = 2\ m/s^{2}$.
+Tốc độ ngay khi lực kéo vừa ngừng tác dụng ($t = 2\ s$): $v = v_{0} + at = 0 + 2.2 = 4\ m/s$.
+Đáp án: 4
+Hình: de/hinh/vl10-gk1-ttlt-ma04-h4.png
+
+Câu 4. Một vận động viên nhảy dù cùng bộ trang bị có tổng khối lượng $m = 80\ kg$ nhảy ra khỏi máy bay ở độ cao lớn. Sau khi mở dù được vài giây, hệ người và dù chuyển động thẳng chậm dần đều theo phương thẳng đứng hướng xuống với độ lớn gia tốc $a = 2,5\ m/s^{2}$. Lấy $g = 10\ m/s^{2}$. Độ lớn lực cản không khí tác dụng lên hệ người và dù trong giai đoạn này bằng bao nhiêu N? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 1000
+Lời giải: Ta có $P - F_{c} = m( - a) \Rightarrow F_{c} = m(g + a) = 80.(10 + 2,5) = 1000\ N$.
+Đáp án: 1000
+**PHẦN IV. Câu tự luận**. Thí sinh trả lời từ câu 1 đến câu 2.
+
+PHẦN IV. Tự luận (không chấm điểm: em làm ra nháp, nộp bài xong đối chiếu lời giải)
+Câu 1. Từ mép một vách đá dựng đứng cao $h = 45\ m$ so với mặt biển phẳng lặng, một người ném một hòn đá nhỏ theo phương nằm ngang hướng ra biển với tốc độ ban đầu $v_{0} = 15\ m/s$. Lấy $g = 10\ m/s^{2}$ và bỏ qua lực cản của không khí.
+**a)** Biểu diễn quỹ đạo chuyển động của hòn đá từ lúc ném đến khi chạm mặt biển và biểu diễn vectơ vận tốc cùng vectơ gia tốc của hòn đá tại một vị trí bất kì trên quỹ đạo đó. (0,5 điểm)
+**b)** Tính khoảng cách theo phương nằm ngang từ chân vách đá đến điểm hòn đá chạm mặt biển và xác định góc hợp bởi phương chuyển động của hòn đá với phương nằm ngang ngay trước khi chạm mặt biển. (1,0 điểm)
+Lời giải: **a)** Quỹ đạo chuyển động của hòn đá là một nhánh parabol có đỉnh tại điểm ném $O$, bề lõm hướng xuống dưới. Tại một vị trí bất kì $M$ trên quỹ đạo, vectơ vận tốc $\overrightarrow{v}$ tiếp tuyến với quỹ đạo và hướng theo chiều chuyển động; vectơ gia tốc $\overrightarrow{g}$ luôn hướng thẳng đứng xuống dưới.
+**b)** Thời gian hòn đá rơi từ lúc ném đến khi chạm mặt biển: $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2.45}{10}} = 3\ s$.
+Khoảng cách theo phương nằm ngang từ chân vách đá đến điểm chạm mặt biển:
+$L = v_{0}t = 15.3 = 45\ m$.
+Ngay trước khi chạm mặt biển, các thành phần vận tốc là
+$v_{x} = v_{0} = 15\ m/s$ và $v_{y} = gt = 10.3 = 30\ m/s$.
+Góc $\alpha$ hợp bởi phương chuyển động và phương nằm ngang: $tan\alpha = \frac{v_{y}}{v_{x}} = \frac{30}{15} = 2 \Rightarrow \alpha \approx 63,4{^\circ}$.
+Hình: de/hinh/vl10-gk1-ttlt-ma04-h5.png
+
+Câu 2. Một ô tô điện có khối lượng $m = 1,5\ tấn$ bắt đầu khởi hành từ trạng thái đứng yên trên một đoạn đường thẳng nằm ngang. Trong $10\ s$ đầu tiên, động cơ tạo ra lực kéo không đổi theo phương ngang có độ lớn $F = 3750\ N$ làm xe chuyển động thẳng nhanh dần đều. Biết lực cản tổng cộng của môi trường và mặt đường tác dụng lên xe luôn có độ lớn không đổi bằng $750\ N$.
+**a)** Sau khi đạt tốc độ ổn định trên đường cao tốc, người lái điều chỉnh để lực kéo của động cơ giảm xuống chỉ còn đúng bằng độ lớn lực cản. Khi đó ô tô sẽ chuyển động như thế nào? Giải thích. (0,5 điểm)
+**b)** Tính gia tốc chuyển động của ô tô trong $10\ s$ đầu tiên và quãng đường ô tô đi được trong khoảng thời gian đó. (1,0 điểm)
+Lời giải: **a)** Khi lực kéo của động cơ giảm xuống bằng đúng độ lớn lực cản ($F = F_{c} = 750\ N$), hai lực này cùng phương, ngược chiều nên cân bằng nhau (hợp lực tác dụng lên ô tô bằng không). Theo định luật I Newton, vì ô tô đang chuyển động nên nó sẽ tiếp tục chuyển động **thẳng đều** với tốc độ ổn định đó.
+**b)** Đổi $m = 1,5\ tấn = 1500\ kg$. Chọn chiều dương là chiều chuyển động của ô tô.
+Gia tốc chuyển động của ô tô trong $10\ s$ đầu tiên: $a = \frac{F - F_{c}}{m} = \frac{3750 - 750}{1500} = 2\ m/s^{2}$.
+Quãng đường ô tô đi được trong $10\ s$ đầu tiên ($v_{0} = 0$): $s = v_{0}t + \frac{1}{2}at^{2} = \frac{1}{2}.2.10^{2} = 100\ m$.
+Hình: de/hinh/vl10-gk1-ttlt-ma04-h6.png

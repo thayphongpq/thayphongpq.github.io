@@ -1,0 +1,180 @@
+VẬT LÝ 10 - ĐỀ THI THỬ GIỮA HỌC KÌ 1 - TRƯỜNG TTLT ĐH SƯ PHẠM HÀ NỘI (MÃ 03)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nếu một vật đang chuyển động và chịu tác dụng của các lực có hợp lực bằng không thì vật sẽ
+A. dừng lại ngay lập tức.
+B. chuyển động chậm dần đều rồi mới dừng lại hẳn.
+*C. tiếp tục chuyển động thẳng đều mãi mãi.
+D. chuyển động tròn đều với tốc độ không đổi.
+Lời giải: Theo định luật I Newton, nếu một vật đang chuyển động mà không chịu tác dụng của lực nào hoặc chịu tác dụng của các lực có hợp lực bằng không thì vật sẽ tiếp tục chuyển động thẳng đều mãi mãi. **Chọn C**
+
+Câu 2. Trong các chuyển động thẳng dưới đây, chuyển động nào có gia tốc bằng không?
+A. Xe máy đang khởi hành rời khỏi bến xe.
+B. Ô tô đang hãm phanh để dừng lại trước đèn đỏ.
+C. Viên bi thả rơi tự do từ tầng cao xuống mặt đất.
+*D. Một người đạp xe với vận tốc ổn định.
+Lời giải: Gia tốc đặc trưng cho sự biến thiên của vận tốc ($a = \frac{\Delta v}{\Delta t}$). Khi người đạp xe với vận tốc ổn định (chuyển động thẳng đều), vận tốc không đổi theo thời gian nên gia tốc bằng không. **Chọn D**
+
+Câu 3. Một quyển sách nằm yên trên mặt bàn nằm ngang. Phản lực của trọng lực do Trái Đất tác dụng lên quyển sách là
+A. lực nâng của mặt bàn tác dụng thẳng đứng lên quyển sách.
+B. lực nén của quyển sách tác dụng thẳng đứng xuống mặt bàn.
+*C. lực hấp dẫn do quyển sách tác dụng lên Trái Đất, hướng về phía quyển sách.
+D. lực ma sát nghỉ giữ cho quyển sách không trượt trên mặt bàn.
+Lời giải: Theo định luật III Newton, nếu Trái Đất tác dụng lên quyển sách một lực hấp dẫn (trọng lực) hướng về tâm Trái Đất thì quyển sách cũng tác dụng lại Trái Đất một lực hấp dẫn có cùng độ lớn, ngược chiều (hướng về phía quyển sách). Lực nâng của mặt bàn chỉ là lực cân bằng với trọng lực chứ không phải phản lực của trọng lực. **Chọn C**
+
+Câu 4. Từ đỉnh một tòa tháp cao, một vật nhỏ được ném theo phương nằm ngang với vận tốc ban đầu $v_{0}$, bỏ qua sức cản của không khí. Quỹ đạo chuyển động của vật có dạng là
+A. một đường thẳng nằm ngang.
+B. một đường thẳng xiên góc hướng xuống.
+*C. một nhánh của đường parabol.
+D. một cung tròn tâm ở chân tòa tháp.
+Lời giải: Chọn gốc tọa độ tại vị trí ném, trục $Ox$ nằm ngang theo chiều ném, trục $Oy$ thẳng đứng hướng xuống. Phương trình quỹ đạo của vật ném ngang là $y = \frac{g}{2{v_{0}}^{2}}x^{2}$, là một nhánh của đường parabol. **Chọn C**
+
+Câu 5. Một sợi dây mềm, nhẹ và không dãn được dùng để kéo một thùng gỗ trượt trên sàn nhà. Đặc điểm nào sau đây của lực căng dây tác dụng lên thùng gỗ là đúng?
+A. Có điểm đặt tại trọng tâm của thùng gỗ.
+*B. Có phương trùng với phương của sợi dây và chiều hướng vào trong dây.
+C. Có phương vuông góc với sợi dây và chiều hướng ra ngoài dây.
+D. Luôn có độ lớn bằng trọng lượng của thùng gỗ trong mọi trường hợp.
+Lời giải: Lực căng dây đặt tại điểm tiếp xúc giữa dây và vật, có phương trùng với phương sợi dây và có chiều luôn hướng về phía sợi dây (chống lại xu hướng bị kéo dãn của dây). **Chọn B**
+
+Câu 6. Trong chuyển động thẳng nhanh dần đều, đại lượng nào sau đây của vật luôn giữ nguyên không đổi theo thời gian?
+A. Tọa độ của vật.
+B. Vận tốc tức thời.
+*C. Vectơ gia tốc.
+D. Quãng đường đi được trong mỗi giây.
+Lời giải: Chuyển động thẳng biến đổi đều (nhanh dần đều hoặc chậm dần đều) là chuyển động thẳng có vectơ gia tốc $\overrightarrow{a}$ không đổi cả về hướng và độ lớn theo thời gian. **Chọn C**
+
+Câu 7. Khi thả tay, một quả bóng bay chứa khí helium tự bay vút lên cao trong không khí tĩnh lặng là do
+*A. lực nâng của không khí lớn hơn trọng lượng của quả bóng.
+B. lực hút tĩnh điện của tầng khí quyển kéo quả bóng lên trên.
+C. lực cản của không khí đẩy quả bóng chuyển động thẳng đứng lên.
+D. Trái Đất không tác dụng lực hấp dẫn lên các chất khí nhẹ như helium.
+Lời giải: Khí helium có khối lượng riêng nhỏ hơn không khí nên lực đẩy Archimedes (lực nâng) của không khí tác dụng lên quả bóng bay lớn hơn tổng trọng lượng của vỏ bóng và khí helium bên trong, làm hợp lực hướng lên trên khiến bóng bay lên. **Chọn A**
+
+Câu 8. Một học sinh thả một chiếc lông chim và một viên bi chì từ cùng một độ cao bên trong một ống thủy tinh đã hút hết không khí. Hiện tượng quan sát được là
+A. viên bi chì rơi chạm đáy ống trước chiếc lông chim.
+B. chiếc lông chim lơ lửng không rơi xuống đáy ống.
+*C. cả hai vật rơi nhanh như nhau và chạm đáy ống cùng lúc.
+D. chiếc lông chim rơi nhanh hơn do chịu lực đẩy ít hơn.
+Lời giải: Trong ống chân không không có lực cản không khí, mọi vật đều rơi tự do với cùng một gia tốc $g$ nên từ cùng một độ cao, cả hai vật rơi nhanh như nhau và chạm đáy ống cùng lúc. **Chọn C**
+
+Câu 9. Phép phân tích một lực $\overrightarrow{F}$ thành hai lực thành phần $\overrightarrow{F_{1}}$ và $\overrightarrow{F_{2}}$ đồng quy là phép tìm hai lực thành phần sao cho
+A. tổng độ lớn đại số $F_{1} + F_{2}$ luôn bằng độ lớn $F$.
+B. hai lực $\overrightarrow{F_{1}}$ và $\overrightarrow{F_{2}}$ luôn vuông góc với nhau.
+C. mỗi lực thành phần luôn có độ lớn nhỏ hơn một nửa độ lớn của $\overrightarrow{F}$.
+*D. hợp lực của $\overrightarrow{F_{1}}$ và $\overrightarrow{F_{2}}$ thay thế được hoàn toàn tác dụng của $\overrightarrow{F}$.
+Lời giải: Phân tích lực là phép thay thế một lực bằng hai hay nhiều lực thành phần có tác dụng giống hệt như lực ban đầu, tức là $\overrightarrow{F} = \overrightarrow{F_{1}} + \overrightarrow{F_{2}}$. **Chọn D**
+
+Câu 10. Biểu thức nào sau đây diễn tả đúng mối liên hệ giữa gia tốc $\overrightarrow{a}$, hợp lực tác dụng $\overrightarrow{F}$ và khối lượng $m$ của vật theo định luật II Newton?
+A. $\overrightarrow{a} = m.\overrightarrow{F}$.
+*B. $\overrightarrow{a} = \frac{\overrightarrow{F}}{m}$.
+C. $\overrightarrow{F} = \frac{\overrightarrow{a}}{m}$.
+D. $m = \overrightarrow{F}.\overrightarrow{a}$.
+Lời giải: Theo định luật II Newton: gia tốc của một vật cùng hướng với lực tác dụng lên vật, độ lớn tỉ lệ thuận với độ lớn của lực và tỉ lệ nghịch với khối lượng của vật: $\overrightarrow{a} = \frac{\overrightarrow{F}}{m}$. **Chọn B**
+
+Câu 11. Hai lực đồng quy có độ lớn lần lượt là $F_{1} = 15N$ và $F_{2} = 9N$ tác dụng vào một vật theo hai hướng ngược chiều nhau. Độ lớn hợp lực của hai lực này bằng
+*A. 6 N.
+B. 12 N.
+C. 24 N.
+D. 135 N.
+Lời giải: Vì hai lực ngược chiều nhau nên độ lớn hợp lực là: $F = |F_{1} - F_{2}| = |15 - 9| = 6N$. **Chọn A**
+
+Câu 12. Dưới tác dụng của một hợp lực không đổi có độ lớn $F = 20N$, một xe đẩy hàng thu được gia tốc có độ lớn $a = 0,8m/s^{2}$. Khối lượng của xe đẩy hàng bằng
+A. 16 kg.
+B. 60 kg.
+C. 19 kg.
+*D. 25 kg.
+Lời giải: Áp dụng định luật II Newton: $F = m.a \Rightarrow m = \frac{F}{a} = \frac{20}{0,8} = 25kg$. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để xác định gia tốc rơi tự do $g$ tại phòng thí nghiệm, một nhóm học sinh bố trí bộ dụng cụ gồm: (1) nam châm điện, (2) vật bằng thép hình trụ, (3) cổng quang điện, (4) công tắc kép, (5) đồng hồ đo thời gian hiện số, (6) máng đứng có đế ba chân và dây dọi như hình vẽ bên dưới. Thí nghiệm được tiến hành theo các bước sau:
+(I). Điều chỉnh các vít ở đế ba chân để máng đứng thẳng đứng theo phương dây dọi; cắm phích nam châm điện vào ổ A, phích cổng quang điện vào ổ B của đồng hồ đo thời gian hiện số và chọn chế độ đo thích hợp.
+(II). Cố định cổng quang điện ở vị trí cách đầu dưới trụ thép một khoảng $h$, đưa trụ thép tiếp xúc với nam châm điện để trụ thép được giữ đứng yên, sau đó nhấn nút RESET trên đồng hồ hiện số để đưa số chỉ về 0,000.
+(III). Nhấn nút trên hộp công tắc kép để ngắt dòng điện vào nam châm điện; trụ thép rơi xuống đi qua cổng quang điện và đồng hồ hiện số ghi lại thời gian rơi $t$.
+(IV). Lặp lại thao tác đo tại vị trí $h$ đó nhiều lần, sau đó dịch chuyển cổng quang điện ra xa nam châm điện hơn để thu thập các cặp giá trị $(h,t)$ tương ứng và xử lí số liệu.
+Xét tính đúng/sai của các nhận định sau về tiến trình thí nghiệm trên:
+Hình: de/hinh/vl10-gk1-ttlt-ma03-h2.png
+a) Việc điều chỉnh máng đứng theo phương dây dọi ở bước (I) nhằm đảm bảo trụ thép rơi thẳng đứng qua tâm cổng quang điện mà không bị va quệt vào máng đứng. (Đ)
+b) Ở bước (II), việc dùng nam châm điện để giữ và thả trụ thép nhằm giúp vật bắt đầu chuyển động rơi không vận tốc đầu và loại bỏ sai số phản xạ tay bấm của người đo. (Đ)
+c) Ở bước (IV), việc lặp lại nhiều lần phép đo tại cùng một khoảng cách $h$ nhằm mục đích làm giảm sai số ngẫu nhiên của phép đo thời gian rơi. (Đ)
+d) Nếu trong quá trình thực hiện bước (IV), học sinh giữ nguyên khoảng cách $h$ nhưng thay trụ thép bằng một trụ thép khác có khối lượng lớn hơn (cùng chiều dài) thì thời gian $t$ hiển thị trên đồng hồ sẽ giảm đi đáng kể. (S)
+Lời giải: a) Đúng: Chỉnh máng thẳng đứng theo dây dọi giúp trụ thép rơi tự do theo phương thẳng đứng qua đúng tâm cổng quang điện và không cọ xát vào thành máng.
+b) Đúng: Nam châm điện giữ trụ thép đứng yên trước khi thả ($v_{0} = 0$) và đồng hồ bắt đầu đếm ngay khi ngắt mạch điện qua công tắc kép nên loại bỏ được sai số phản xạ bấm đồng hồ bằng tay.
+c) Đúng: Lặp lại phép đo nhiều lần rồi lấy giá trị trung bình là phương pháp chuẩn để hạn chế sai số ngẫu nhiên.
+d) Sai: Thời gian rơi tự do $t = \sqrt{\frac{2h}{g}}$ không phụ thuộc vào khối lượng của vật. Khi giữ nguyên $h$ (cùng chiều dài trụ thép), thời gian rơi $t$ hầu như không đổi.
+
+Câu 2. Trong đời sống và thể thao, sự tương tác giữa các vật thể tuân theo các định luật Newton và chịu tác dụng nhiều loại lực cơ học như trọng lực, lực căng dây, lực ma sát và lực cản của môi trường. Xét tính đúng/sai của các nhận định sau:
+a) Khi một vận động viên leo núi đang treo mình đứng yên giữa không trung ở đầu một sợi dây thừng bảo hộ thẳng đứng thì trọng lực tác dụng lên người đó có điểm đặt tại trọng tâm của người và hướng thẳng đứng xuống dưới. (Đ)
+b) Khi người chèo thuyền dùng mái chèo đẩy nước về phía sau để thuyền tiến về phía trước, lực do mái chèo đẩy nước và lực do nước đẩy ngược lại mái chèo là hai lực cân bằng nên triệt tiêu lẫn nhau. (S)
+c) Khi một vận động viên điền kinh đang chạy tăng tốc về phía trước trên đường chạy, lực ma sát nghỉ do mặt đường tác dụng lên đế giày của vận động viên có hướng ngược chiều với chiều chuyển động của người đó. (S)
+d) Khi một vận động viên nhảy dù bung dù và đạt tới trạng thái rơi thẳng đứng đều với tốc độ ổn định trước khi chạm đất, độ lớn lực cản của không khí tác dụng lên hệ người và dù bằng đúng tổng trọng lượng của người và dù. (Đ)
+Lời giải: a) Đúng: Trọng lực tác dụng lên vật luôn có điểm đặt tại trọng tâm của vật, phương thẳng đứng và chiều hướng xuống dưới.
+b) Sai: Lực do mái chèo đẩy nước (tác dụng vào nước) và lực do nước đẩy mái chèo (tác dụng vào mái chèo) là hai lực trực đối (lực và phản lực) đặt vào hai vật khác nhau nên không phải hai lực cân bằng và không triệt tiêu lẫn nhau.
+c) Sai: Khi chạy tăng tốc, chân vận động viên đạp mặt đường về phía sau; theo định luật III Newton, lực ma sát nghỉ do mặt đường tác dụng lên đế giày hướng về phía trước (cùng chiều chuyển động), đóng vai trò là lực phát động.
+d) Đúng: Khi hệ người và dù rơi thẳng đứng đều (gia tốc $a = 0$), hợp lực bằng không nên độ lớn lực cản không khí hướng lên cân bằng với tổng trọng lượng hướng xuống ($F_{c} = P$).
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật nhỏ được thả rơi tự do không vận tốc đầu từ độ cao $h$ so với mặt đất tại nơi có gia tốc rơi tự do $g = 10m/s^{2}$. Biết trong 2 s cuối cùng trước khi chạm đất, vật rơi được quãng đường 60 m. Độ cao $h$ nơi thả vật bằng bao nhiêu mét? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 80
+Lời giải: Gọi $t$ (s) là tổng thời gian vật rơi chạm đất.
+Độ cao nơi thả vật là $h = \frac{1}{2}gt^{2} = \frac{1}{2}.10t^{2} = 5t^{2}$.
+Quãng đường vật rơi được trong 2 s cuối cùng là:
+$$\Delta s = \frac{1}{2}gt^{2} - \frac{1}{2}g(t - 2)^{2} = 5t^{2} - 5(t - 2)^{2} = 20t - 20 = 60 \Rightarrow t = 4s$$
+Suy ra độ cao ban đầu: $h = 5.4^{2} = 80m$.
+Đáp án: 80
+
+Câu 2. Một bức tranh trang trí có khối lượng $m = 3,4kg$ được treo đứng yên trên tường nhờ hai đoạn dây mảnh, không dãn nối từ một móc treo trên tường đến hai mép trên của khung tranh sao cho hai đoạn dây vuông góc với nhau và hợp với phương ngang các góc lần lượt là $30{^\circ}$ và $60{^\circ}$. Lấy $g = 10m/s^{2}$. Độ lớn lực căng dây của đoạn dây hợp với phương ngang góc $60{^\circ}$ bằng bao nhiêu N? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 29,4
+Lời giải: Trọng lượng của bức tranh: $P = mg = 3,4.10 = 34N$.
+Gọi $T_{1}$ là lực căng đoạn dây hợp với phương ngang góc $30{^\circ}$ và $T_{2}$ là lực căng đoạn dây hợp với phương ngang góc $60{^\circ}$. Vì bức tranh cân bằng nên $\overrightarrow{T_{1}} + \overrightarrow{T_{2}} + \overrightarrow{P} = \overrightarrow{0}$.
+Chiếu lên phương ngang và phương thẳng đứng:
+$$T_{1}cos30{^\circ} = T_{2}cos60{^\circ} \Rightarrow T_{1} = \frac{T_{2}}{\sqrt{3}}$$
+$T_{1}sin30{^\circ} + T_{2}sin60{^\circ} = P \Rightarrow \frac{T_{2}}{\sqrt{3}}.sin30{^\circ} + T_{2}sin60{^\circ} = 34$ ⇒ $T_{2} = 17\sqrt{3} \approx 29,4N$
+Đáp án: 29,4
+Hình: de/hinh/vl10-gk1-ttlt-ma03-h3.png
+
+Câu 3. Một thùng hàng bằng gỗ có khối lượng $m = 10kg$ bắt đầu trượt không vận tốc đầu từ đỉnh một tấm ván nghiêng dài 4 m, hợp với phương ngang một góc $\alpha = 30{^\circ}$. Biết hệ số ma sát trượt giữa thùng hàng và mặt ván là $\mu = 0,2\sqrt{3}$, lấy $g = 10m/s^{2}$. Tốc độ của thùng hàng khi trượt tới chân tấm ván nghiêng bằng bao nhiêu m/s? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Hình: de/hinh/vl10-gk1-ttlt-ma03-h4.png
+Đáp án: 4
+Lời giải: $$N = Pcos\alpha = mgcos\alpha$$
+$$F_{ms} = \mu N = \mu mgcos\alpha$$
+$$a = \frac{Psin\alpha - F_{ms}}{m} = \frac{mgsin\alpha - \mu mgcos\alpha}{m} = g(sin\alpha - \mu cos\alpha) = 10\left( 0,5 - 0,2\sqrt{3}.\frac{\sqrt{3}}{2} \right) = 2m/s^{2}$$
+Tốc độ của thùng hàng khi trượt tới chân tấm ván dài $s = 4m$ là: $v = \sqrt{2as} = \sqrt{2.2.4} = 4\frac{m}{s}$.
+Đáp án: 4
+
+Câu 4. Một viên bi thép nhỏ có khối lượng $m = 15g$ và thể tích $V = 2{cm}^{3}$ được thả rơi thẳng đứng trong một ống trụ cao chứa đầy dầu nhớt có khối lượng riêng $\rho = 900\frac{kg}{m^{3}}$. Khi chuyển động đủ lâu, viên bi đạt tới tốc độ giới hạn không đổi. Lấy $g = 10m/s^{2}$ và chọn chiều dương thẳng đứng hướng xuống. Độ lớn lực cản của dầu tác dụng lên viên bi khi nó chuyển động thẳng đều bằng bao nhiêu N? (Kết quả làm tròn đến chữ số hàng phần trăm)
+Đáp án: 0,13
+Lời giải: Đổi đơn vị: $m = 0,015kg$; $V = 2.10^{- 6}m^{3}$.
+Trọng lực và lực đẩy Archimedes tác dụng lên viên bi lần lượt là:
+$$P = mg = 0,015.10 = 0,15N;\ F_{A} = \rho gV = 900.10.2.10^{- 6} = 0,018N$$
+Khi viên bi đạt tốc độ giới hạn không đổi (chuyển động thẳng đều), hợp lực bằng không nên: $F_{c} = P - F_{A} = 0,15 - 0,018 = 0,132 \approx 0,13N$.
+Đáp án: 0,13
+**PHẦN IV. Câu tự luận**. Thí sinh trả lời từ câu 1 đến câu 2.
+Hình: de/hinh/vl10-gk1-ttlt-ma03-h5.png
+
+PHẦN IV. Tự luận (không chấm điểm: em làm ra nháp, nộp bài xong đối chiếu lời giải)
+Câu 1. Trong một buổi tập luyện cầu lông, một vận động viên thực hiện cú đập cầu theo phương nằm ngang từ độ cao $h = 2,45m$ so với mặt sân nằm ngang. Quả cầu rời mặt vợt với vận tốc ban đầu $v_{0} = 20\frac{m}{s}$ hướng vuông góc về phía lưới. Lấy $g = 10m/s^{2}$ và bỏ qua lực cản của không khí.
+**a)** Trong thực tế thi đấu, quỹ đạo bay của quả cầu lông thường ngắn hơn và cắm xuống sân dốc hơn nhiều so với đường parabol lí tưởng khi bỏ qua sức cản không khí. Giải thích nguyên nhân của sự khác biệt này. (0,5 điểm)
+**b)** Tính thời gian quả cầu bay từ lúc rời mặt vợt đến khi chạm mặt sân và xác định độ lớn vận tốc của quả cầu ngay trước khi chạm sân. (1,0 điểm)
+Lời giải: **a)** Trong thực tế, quả cầu lông có khối lượng nhỏ và cấu tạo lông vũ tạo diện tích cản lớn nên chịu lực cản rất mạnh của không khí ngược chiều chuyển động. Lực cản làm thành phần vận tốc theo phương ngang $v_{x}$ giảm nhanh chóng khiến tầm bay xa bị rút ngắn. Khi $v_{x}$ giảm mạnh trong khi trọng lực vẫn kéo quả cầu rơi xuống, vectơ vận tốc tổng hợp chúi xuống nhanh hơn nên quỹ đạo cắm xuống sân dốc hơn nhiều so với parabol lí tưởng.
+**b)** Thời gian quả cầu bay từ lúc rời mặt vợt đến khi chạm sân:
+$$t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2.2,45}{10}} = \sqrt{0,49} = 0,7s$$
+Thành phần vận tốc ngay trước khi chạm sân theo phương ngang và phương thẳng đứng:
+$$v_{x} = v_{0} = 20\frac{m}{s};\ v_{y} = gt = 10.0,7 = 7\frac{m}{s}$$
+Độ lớn vận tốc của quả cầu ngay trước khi chạm sân:
+$$v = \sqrt{{v_{x}}^{2} + {v_{y}}^{2}} = \sqrt{20^{2} + 7^{2}} = \sqrt{449} \approx 21,19\frac{m}{s}$$
+Hình: de/hinh/vl10-gk1-ttlt-ma03-h6.png
+
+Câu 2. Hai thùng hàng A và B có khối lượng lần lượt là $m_{A} = 30kg$ và $m_{B} = 20kg$ được đặt trên mặt sàn nhà kho nằm ngang và nối với nhau bằng một sợi dây cáp nhẹ, không dãn. Một công nhân kéo thùng hàng A theo phương nằm ngang bằng một lực không đổi có độ lớn $F = 160N$ làm cả hai thùng hàng chuyển động thẳng nhanh dần đều. Biết hệ số ma sát trượt giữa mỗi thùng hàng và mặt sàn đều bằng $\mu = 0,2$, lấy $g = 10m/s^{2}$.
+**a)** Trong quá trình hai thùng hàng đang trượt nhanh dần đều về phía trước, so sánh độ lớn của lực kéo do người công nhân tác dụng vào thùng A với độ lớn lực căng của sợi dây cáp nối giữa hai thùng. Giải thích dựa vào định luật II Newton. (0,5 điểm)
+**b)** Tính độ lớn gia tốc chuyển động của hệ hai thùng hàng và độ lớn lực căng của sợi dây cáp nối giữa chúng. (1,0 điểm)
+Lời giải: **a)** Xét riêng thùng hàng A theo phương chuyển động (chiều dương là chiều kéo): thùng A chịu tác dụng của lực kéo $\overrightarrow{F}$ cùng chiều dương, còn lực căng dây $\overrightarrow{T}$ và lực ma sát trượt $\overrightarrow{F_{msA}}$ ngược chiều dương. Áp dụng định luật II Newton cho thùng A:
+$F - T - F_{msA} = m_{A}a \Rightarrow F - T = m_{A}a + F_{msA} > 0 \Rightarrow F > T$.
+Vậy độ lớn lực kéo lớn hơn độ lớn lực căng dây cáp.
+**b)** Độ lớn lực ma sát trượt tác dụng lên từng thùng hàng:
+$$F_{msA} = \mu m_{A}g = 0,2.30.10 = 60N;\ F_{msB} = \mu m_{B}g = 0,2.20.10 = 40N$$
+Áp dụng định luật II Newton cho cả hệ (A + B) theo phương ngang:
+$$F - F_{msA} - F_{msB} = \left( m_{A} + m_{B} \right)a \Rightarrow a = \frac{160 - 60 - 40}{30 + 20} = 1,2m/s^{2}$$
+Áp dụng định luật II Newton cho riêng thùng B theo phương ngang:
+$$T - F_{msB} = m_{B}a \Rightarrow T = F_{msB} + m_{B}a = 40 + 20.1,2 = 64N$$
+Hình: de/hinh/vl10-gk1-ttlt-ma03-h7.png

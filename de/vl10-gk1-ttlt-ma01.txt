@@ -1,0 +1,172 @@
+VẬT LÝ 10 - ĐỀ THI THỬ GIỮA HỌC KÌ 1 - TRƯỜNG TTLT ĐH SƯ PHẠM HÀ NỘI (MÃ 01)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong chuyển động thẳng, gia tốc là đại lượng vật lí đặc trưng cho sự biến thiên nhanh hay chậm của
+A. quãng đường đi được theo thời gian.
+*B. vận tốc của vật theo thời gian.
+C. độ dịch chuyển của vật trong không gian.
+D. tốc độ trung bình trên cả đoạn đường.
+Lời giải: Gia tốc đặc trưng cho độ biến thiên nhanh hay chậm của vận tốc theo thời gian: $a = \frac{\Delta v}{\Delta t}$.
+**Chọn B**
+
+Câu 2. Một ô tô đang chuyển động thẳng chậm dần đều theo chiều dương của trục tọa độ. Nhận xét nào sau đây là phù hợp về dấu của vận tốc $v$ và gia tốc $a$ của ô tô?
+A. $v > 0$ và $a > 0$.
+*B. $v > 0$ và $a < 0$.
+C. $v < 0$ và $a < 0$.
+D. $v < 0$ và $a > 0$.
+Lời giải: Ô tô chuyển động theo chiều dương nên $v > 0$. Vì chuyển động chậm dần đều nên vectơ gia tốc ngược chiều vectơ vận tốc ($a.v < 0$), suy ra $a < 0$. **Chọn B**
+
+Câu 3. Xét hai viên bi bằng sắt và bằng gỗ có cùng kích thước nhưng khối lượng viên bi sắt lớn hơn. Tại một nơi trên Trái Đất, hai viên bi được thả rơi tự do từ cùng một độ cao xuống đất. Nhận định nào sau đây là đúng?
+*A. Hai viên bi chạm đất cùng lúc và cùng độ lớn vận tốc trước khi chạm đất.
+B. Hai viên bi chạm đất cùng lúc nhưng vận tốc viên bi sắt trước khi chạm đất lớn hơn.
+C. Viên bi sắt chạm đất trước nhưng vận tốc của cả hai viên bi trước khi chạm đất bằng nhau.
+D. Viên bi sắt chạm đất trước và vận tốc chạm đất của hai viên bi khác nhau.
+Lời giải: Khi rơi tự do tại cùng một nơi trên Trái Đất, mọi vật đều rơi với cùng gia tốc $g$ (không phụ thuộc khối lượng). Thả từ cùng độ cao $h$ nên thời gian rơi $t = \sqrt{\frac{2h}{g}}$ và độ lớn vận tốc chạm đất $v = \sqrt{2gh}$ của hai viên bi là như nhau. **Chọn A**
+
+Câu 4. Một vật nhỏ được ném theo phương nằm ngang từ độ cao $h$ so với mặt đất, bỏ qua sức cản của không khí. Chuyển động của vật có thể được phân tích thành hai chuyển động thành phần là
+A. thẳng đều theo cả phương nằm ngang và phương thẳng đứng.
+B. thẳng nhanh dần đều theo phương ngang và thẳng đều theo phương thẳng đứng.
+C. thẳng chậm dần đều theo phương ngang và rơi tự do theo phương thẳng đứng.
+*D. thẳng đều theo phương ngang và rơi tự do theo phương thẳng đứng.
+Lời giải: Bỏ qua sức cản không khí, theo phương ngang vật không chịu tác dụng lực nào nên chuyển động thẳng đều; theo phương thẳng đứng vật chỉ chịu trọng lực nên rơi tự do. **Chọn D**
+
+Câu 5. Khi tổng hợp hai lực đồng quy có độ lớn lần lượt là $F_{1}$ và $F_{2}$, độ lớn của hợp lực $F$ luôn thỏa mãn điều kiện nào sau đây?
+*A. $\left| F_{1} - F_{2} \right| \leq F \leq F_{1} + F_{2}$.
+B. $F_{1} + F_{2} \leq F \leq \left| F_{1} - F_{2} \right|$.
+C. $F = F_{1} + F_{2}$ trong mọi trường hợp.
+D. $F = \sqrt{F_{1}^{2} + F_{2}^{2}}$ với mọi góc hợp bởi hai lực.
+Lời giải: Theo quy tắc hình bình hành, độ lớn hợp lực $F = \sqrt{F_{1}^{2} + F_{2}^{2} + 2F_{1}F_{2}cos\alpha}$, với $- 1 \leq cos\alpha \leq 1$ nên $\left| F_{1} - F_{2} \right| \leq F \leq F_{1} + F_{2}$. **Chọn A**
+
+Câu 6. Khi một xe buýt đang chạy thẳng đều trên đường bỗng phanh gấp, hành khách đứng trên xe có xu hướng bị chúi người về phía trước. Hiện tượng này giải thích trực tiếp bằng
+*A. định luật I Newton về quán tính của vật.
+B. định luật III Newton về lực và phản lực.
+C. sự xuất hiện của lực nâng của không khí.
+D. sự tăng đột ngột của gia tốc rơi tự do.
+Lời giải: Khi xe phanh gấp, chân hành khách dừng lại theo sàn xe còn phần thân trên theo quán tính vẫn giữ nguyên vận tốc cũ hướng về phía trước nên bị chúi người về phía trước. **Chọn A**
+
+Câu 7. Theo định luật II Newton, gia tốc mà một vật thu được khi chịu tác dụng của một hợp lực không đổi có hướng
+A. ngược hướng với hợp lực tác dụng lên vật.
+B. vuông góc với hợp lực tác dụng lên vật.
+*C. cùng hướng với hợp lực tác dụng lên vật.
+D. luôn hướng thẳng đứng từ trên xuống dưới.
+Lời giải: Theo định luật II Newton: $\overrightarrow{a} = \frac{\overrightarrow{F}}{m}$. Vì $m > 0$ nên vectơ gia tốc $\overrightarrow{a}$ luôn cùng hướng với hợp lực $\overrightarrow{F}$. **Chọn C**
+
+Câu 8. Một người dùng búa đóng một chiếc đinh sắt thẳng đứng vào một tấm gỗ. Trong quá trình búa va chạm vào đầu đinh, phát biểu nào sau đây là đúng khi nói về cặp lực mà búa và đinh tương tác với nhau?
+A. Độ lớn lực của búa tác dụng lên đinh lớn hơn nhiều lần.
+B. Độ lớn lực của đinh tác dụng lên búa lớn hơn nhiều lần.
+*C. Hai lực này có độ lớn luôn bằng nhau ở mọi thời điểm.
+D. Lực của búa chỉ xuất hiện sau khi đinh đã lún sâu vào gỗ.
+Lời giải: Theo định luật III Newton, lực của búa tác dụng lên đinh và phản lực của đinh tác dụng lên búa là cặp lực trực đối, có độ lớn luôn bằng nhau ở mọi thời điểm: $\overrightarrow{F_{búa \rightarrow đinh}} = - \overrightarrow{F_{đinh \rightarrow búa}}$.
+**Chọn C**
+
+Câu 9. Một quả cầu kim loại đồng chất được treo đứng yên ở đầu một sợi dây mảnh, không dãn. Điểm đặt của trọng lực tác dụng lên quả cầu nằm tại
+A. điểm treo của sợi dây vào trần nhà.
+B. điểm buộc giữa sợi dây và mặt ngoài quả cầu.
+*C. trọng tâm của quả cầu kim loại.
+D. trung điểm của sợi dây mảnh treo quả cầu.
+Lời giải: Trọng lực tác dụng lên vật có điểm đặt tại trọng tâm của vật. **Chọn C**
+
+Câu 10. Một chiếc tàu ngầm đang lặn lơ lửng đứng yên ở một độ sâu xác định trong lòng đại dương. Lực nâng của nước biển tác dụng lên tàu ngầm có phương và chiều như thế nào?
+A. Phương nằm ngang, chiều hướng về phía đuôi tàu.
+B. Phương thẳng đứng, chiều từ trên xuống dưới.
+C. Phương nằm ngang, chiều hướng về phía mũi tàu.
+*D. Phương thẳng đứng, chiều từ dưới lên trên.
+Lời giải: Lực nâng của nước biển (lực đẩy Archimedes) luôn có phương thẳng đứng, chiều từ dưới lên trên. **Chọn D**
+
+Câu 11. Hai lực đồng quy có độ lớn lần lượt là $F_{1} = 6\ N$ và $F_{2} = 8\ N$ tác dụng vào một vật theo hai phương vuông góc với nhau. Độ lớn hợp lực của hai lực này bằng
+A. 2 N.
+*B. 10 N.
+C. 14 N.
+D. 48 N.
+Lời giải: Vì hai lực vuông góc nhau nên độ lớn hợp lực là: $F = \sqrt{F_{1}^{2} + F_{2}^{2}} = \sqrt{6^{2} + 8^{2}} = 10\ N$. **Chọn B**
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h3.png
+
+Câu 12. Một vật có khối lượng $m = 4\ kg$ đặt trên mặt sàn nằm ngang không ma sát. Tác dụng vào vật một lực kéo nằm ngang có độ lớn $F = 12\ N$. Độ lớn gia tốc của vật thu được là
+A. 0,3 m/s².
+*B. 3 m/s².
+C. 8 m/s².
+D. 48 m/s².
+Lời giải: Áp dụng định luật II Newton theo phương ngang:
+$a = \frac{F}{m} = \frac{12}{4} = 3\ m/s^{2}$.
+**Chọn B**
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h4.png
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh bố trí bộ thí nghiệm đo gia tốc rơi tự do như hình bên dưới gồm: nam châm điện (1), vật bằng thép hình trụ (2), cổng quang điện (3), công tắc kép (4), đồng hồ đo thời gian hiện số (5), máng đứng có đế ba chân và dây dọi (6). Nhóm tiến hành thả rơi trụ thép từ nam châm điện đi qua cổng quang điện ở các khoảng cách $h$ khác nhau để đo thời gian rơi $t$. Xét tính đúng/sai của các nhận định sau về thí nghiệm trên:
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h2.png
+a) Nam châm điện có tác dụng hút giữ trụ thép đứng yên ở vị trí ban đầu và thả rơi trụ thép không vận tốc đầu khi ngắt dòng điện qua nam châm. (Đ)
+b) Khi tiến hành đo lặp lại với cùng một quãng đường rơi $h$, trước mỗi lần thả vật học sinh cần nhấn nút RESET trên đồng hồ đo thời gian hiện số để đưa số hiển thị về giá trị 0,000. (Đ)
+c) Việc điều chỉnh các vít ở đế ba chân sao cho máng đứng song song với phương của dây dọi nhằm mục đích giúp trụ thép rơi thẳng đứng qua tâm cổng quang điện mà không bị va chạm vào máng đứng. (Đ)
+d) Nếu chọn vạch mốc ban đầu ở mép trên của trụ thép khi đọc khoảng cách từ vật đến cổng quang điện thì giá trị gia tốc $g$ tính được sẽ lớn hơn giá trị thực tế. (Đ)
+Lời giải: a) Đúng: Nam châm điện hút giữ trụ thép đứng yên; khi ngắt dòng điện qua nam châm bằng công tắc kép, từ trường mất đi nên trụ thép rơi tự do không vận tốc đầu ($v_{0} = 0$), đồng thời đồng hồ đo thời gian bắt đầu đếm.
+b) Đúng: Nhấn nút RESET đưa đồng hồ về 0,000 để xóa số liệu lần đo trước, đảm bảo phép đo lặp lại chính xác.
+c) Đúng: Dây dọi chỉ phương thẳng đứng; chỉnh máng đứng song song với dây dọi giúp trụ thép rơi thẳng đứng qua tâm cổng quang điện và không bị cọ xát vào máng.
+d) Đúng: Khi rơi, mép dưới của trụ thép chạm vào tia sáng của cổng quang điện trước và làm ngắt đồng hồ. Do đó quãng đường rơi thực tế $h_{thực}$ tính từ mép dưới của trụ thép đến cổng quang điện. Nếu đọc theo mép trên thì $h_{đọc} > h_{thực}$, dẫn đến $g_{tính} = \frac{2h_{đọc}}{t^{2}} > \frac{2h_{thực}}{t^{2}} = g_{thực}$.
+
+Câu 2. Trong thực tiễn đời sống và kĩ thuật, các vật thể luôn chịu tác dụng đồng thời của nhiều loại lực cơ học như trọng lực, lực căng dây, lực ma sát và lực cản của môi trường. Xét tính đúng/sai của các nhận định sau:
+a) Khi một thùng hàng được treo đứng yên ở đầu một sợi dây cáp mảnh, không dãn của cần cẩu thì trọng lực tác dụng lên thùng hàng và lực căng của sợi dây cáp tác dụng lên thùng hàng là cặp lực và phản lực. (S)
+b) Khi một đầu tàu hỏa kéo các toa tàu chuyển động nhanh dần đều trên đường ray thẳng, lực mà đầu tàu kéo toa tàu có độ lớn lớn hơn lực mà toa tàu kéo ngược lại đầu tàu. (S)
+c) Khi người công nhân đẩy một kiện hàng trượt đều trên sàn nhà nằm ngang, nếu đặt thêm một vật nặng lên phía trên kiện hàng thì độ lớn lực ma sát trượt tác dụng lên kiện hàng sẽ tăng lên. (Đ)
+d) Một chiếc tàu thủy chở hàng chạy trên biển chịu lực nâng của nước biển có độ lớn bằng trọng lượng phần nước biển bị tàu chiếm chỗ. (Đ)
+Lời giải: a) Sai: Trọng lực và lực căng dây cùng tác dụng lên một vật (thùng hàng) nên chúng là hai lực cân bằng, không phải cặp lực và phản lực (vì lực và phản lực luôn tác dụng lên hai vật khác nhau).
+b) Sai: Theo định luật III Newton, lực đầu tàu kéo toa tàu và lực toa tàu kéo ngược lại đầu tàu là cặp lực -- phản lực nên luôn có độ lớn bằng nhau ở mọi thời điểm.
+c) Đúng: Trên mặt sàn nằm ngang, lực ma sát trượt là $F_{ms} = \mu N = \mu mg$. Đặt thêm vật nặng làm khối lượng $m$ và áp lực $N$ tăng, nên lực ma sát trượt tăng lên.
+d) Đúng: Theo định luật Archimedes, lực nâng (lực đẩy Archimedes) của nước biển tác dụng lên tàu thủy có độ lớn bằng trọng lượng phần nước biển bị tàu chiếm chỗ.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một viên bi thép nhỏ được thả rơi tự do không vận tốc đầu từ độ cao $h$ so với mặt đất tại nơi có gia tốc rơi tự do $g = 10\ m/s^{2}$. Biết thời gian từ lúc thả đến lúc viên bi chạm đất là $4\ s$. Quãng đường viên bi rơi được trong giây cuối cùng trước khi chạm đất bằng bao nhiêu mét? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 35
+Lời giải: Quãng đường viên bi rơi trong cả $4\ s$ là: $h = \frac{1}{2}gt^{2} = \frac{1}{2}.10.4^{2} = 80\ m$.
+Quãng đường viên bi rơi trong $3\ s$ đầu tiên là: $h_{3} = \frac{1}{2}gt_{3}^{2} = \frac{1}{2}.10.3^{2} = 45\ m$.
+Quãng đường viên bi rơi trong giây cuối cùng: $\Delta h = h - h_{3} = 80 - 45 = 35\ m$.
+Đáp án: 35
+
+Câu 2. Một vật có khối lượng $m = 12\ kg$ được treo đứng yên tại chính giữa một sợi dây cáp bắc ngang qua đường sao cho hai nửa sợi dây hợp với phương ngang một góc bằng nhau là $\alpha = 30{^\circ}$, lấy $g = 10\ m/s^{2}$. Độ lớn lực căng dây của mỗi nửa sợi dây cáp bằng bao nhiêu N? (Kết quả làm tròn đến chữ số hàng đơn vị)
+Đáp án: 120
+Lời giải: Trọng lượng của vật: $P = mg = 12.10 = 120\ N$.
+Do tính đối xứng, hai nửa sợi dây có độ lớn lực căng bằng nhau: $T_{1} = T_{2} = T$. Khi vật cân bằng, chiếu phương trình $\overrightarrow{T_{1}} + \overrightarrow{T_{2}} + \overrightarrow{P} = \overrightarrow{0}$ lên phương thẳng đứng hướng lên:
+$$2Tsin\alpha = P \Rightarrow T = \frac{P}{2sin30{^\circ}} = \frac{120}{2.0,5} = 120\ N$$
+Đáp án: 120
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h5.png
+
+Câu 3. Một kiện hàng có khối lượng $m = 20\ kg$ đang đứng yên trên sàn kho nằm ngang thì được kéo bằng một lực không đổi theo phương ngang có độ lớn $F = 80\ N$. Sau khi kéo được $5\ s$, kiện hàng đi được quãng đường $12,5\ m$. Lấy $g = 10\ m/s^{2}$ và vật chuyển động tịnh tiến. Hệ số ma sát trượt giữa kiện hàng và mặt sàn bằng bao nhiêu? (Kết quả làm tròn đến chữ số hàng phần mười)
+Đáp án: 0,3
+Lời giải: Gia tốc của kiện hàng: $s = \frac{1}{2}at^{2} \Rightarrow a = \frac{2s}{t^{2}} = \frac{2.12,5}{5^{2}} = 1\ m/s^{2}$.
+Áp dụng định luật II Newton theo phương ngang:
+$F - F_{ms} = ma \Rightarrow F_{ms} = F - ma = 80 - 20.1 = 60\ N$.
+Hệ số ma sát trượt: $\mu = \frac{F_{ms}}{N} = \frac{F_{ms}}{mg} = \frac{60}{20.10} = 0,3$.
+Đáp án: 0,3
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h6.png
+
+Câu 4. Một phao nổi hình hộp chữ nhật có khối lượng $m = 120\ kg$ được thả nổi cân bằng trên mặt nước biển có khối lượng riêng $\rho = 1025\ kg/m^{3}$. Thể tích phần phao chìm dưới mặt nước biển bằng bao nhiêu $m^{3}$? (Kết quả làm tròn đến chữ số hàng phần trăm)
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h7.png
+Đáp án: 0,12
+Lời giải: Khi phao nổi cân bằng trên mặt nước biển, lực đẩy Archimedes cân bằng với trọng lực:
+$$F_{A} = P \Leftrightarrow \rho gV_{chìm} = mg \Rightarrow V_{chìm} = \frac{m}{\rho} = \frac{120}{1025} \approx 0,12\ m^{3}$$
+Đáp án: 0,12
+PHẦN IV. Tự luận (không chấm điểm: em làm ra nháp, nộp bài xong đối chiếu lời giải)
+
+Câu 1. Trong một đợt diễn tập cứu trợ thiên tai, một máy bay trực thăng bay ngang ở độ cao ổn định $h = 180\ m$ so với mặt đất bằng phẳng với tốc độ không đổi $v_{0} = 50\ m/s$ để thả một kiện hàng tiếp tế xuống một bãi đất trống. Lấy $g = 10\ m/s^{2}$ và bỏ qua sức cản của không khí.
+**a)** Để kiện hàng rơi trúng tâm bãi đất trống mục tiêu, phi công phải thả kiện hàng khi máy bay đang ở vị trí phía trước mục tiêu hay ngay khi máy bay vừa bay qua đỉnh đầu mục tiêu? Giải thích ngắn gọn dựa trên tính chất chuyển động của kiện hàng (0,5 điểm).
+**b)** Tính thời gian rơi của kiện hàng từ lúc thả đến khi chạm đất và khoảng cách theo phương nằm ngang tính từ vị trí thả kiện hàng đến điểm kiện hàng chạm đất (1,0 điểm).
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h8.png
+Lời giải: **a)** Phi công phải thả kiện hàng khi máy bay đang ở **vị trí phía trước mục tiêu** (trước khi bay qua đỉnh đầu mục tiêu).
+Giải thích: Do quán tính, ngay khi rời khỏi máy bay, kiện hàng vẫn có vận tốc ban đầu theo phương nằm ngang bằng vận tốc máy bay ($v_{0} = 50\ m/s$). Chuyển động của kiện hàng là chuyển động ném ngang: vừa rơi tự do theo phương thẳng đứng, vừa chuyển động thẳng đều về phía trước theo phương nằm ngang, nên kiện hàng sẽ chạm đất tại vị trí nằm phía trước điểm thả.
+**b)** Thời gian rơi của kiện hàng từ lúc thả đến khi chạm đất: $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2.180}{10}} = 6\ s$
+Khoảng cách theo phương nằm ngang (tầm xa) từ vị trí thả đến điểm chạm đất:
+$$L = v_{0}t = 50.6 = 300\ m$$
+
+Câu 2. Một kiện hàng có khối lượng $m = 50\ kg$ đang nằm yên trên mặt sàn kho nằm ngang. Một công nhân dùng dây kéo kiện hàng bằng một lực không đổi có độ lớn $F = 200\ N$ hướng lên trên và hợp với phương nằm ngang một góc $30{^\circ}$. Biết hệ số ma sát trượt giữa kiện hàng và mặt sàn là $\mu = 0,2$, lấy $g = 10\ m/s^{2}$.
+**a)** Nếu người công nhân đổi cách kéo từ kéo chếch lên góc $30{^\circ}$ sang đẩy chếch xuống một góc $30{^\circ}$ so với phương nằm ngang với cùng độ lớn lực $200\ N$ thì lực ma sát trượt tác dụng lên kiện hàng sẽ tăng lên hay giảm đi? Giải thích. (0,5 điểm)
+**b)** Tính độ lớn phản lực của mặt sàn tác dụng lên kiện hàng và gia tốc chuyển động của kiện hàng trong trường hợp kéo chếch lên góc $30{^\circ}$. (1,0 điểm)
+Lời giải: **a)** Lực ma sát trượt tác dụng lên kiện hàng sẽ **tăng lên**.
+Giải thích: Khi kéo chếch lên góc $30{^\circ}$, thành phần lực kéo thẳng đứng hướng lên làm giảm áp lực lên sàn: $N_{1} = P - Fsin30{^\circ}$. Khi đẩy chếch xuống góc $30{^\circ}$, thành phần lực đẩy thẳng đứng hướng xuống làm tăng áp lực lên sàn: $N_{2} = P + Fsin30{^\circ}$. Vì $N_{2} > N_{1}$ và $F_{ms} = \mu N$ nên lực ma sát trượt khi đẩy chếch xuống lớn hơn.
+**b)** Trong trường hợp kéo chếch lên góc $\alpha = 30{^\circ}$, phương trình định luật II Newton:
+$\overrightarrow{P} + \overrightarrow{N} + \overrightarrow{F} + \overrightarrow{F_{ms}} = m\overrightarrow{a}$.
+Chiếu lên phương thẳng đứng hướng lên ($a_{y} = 0$):
+$$N + Fsin30{^\circ} - P = 0 \Rightarrow N = mg - Fsin30{^\circ} = 50.10 - 200.0,5 = 400\ N$$
+Độ lớn lực ma sát trượt: $F_{ms} = \mu N = 0,2.400 = 80\ N$.
+Chiếu lên phương nằm ngang theo chiều chuyển động:
+$$Fcos30{^\circ} - F_{ms} = ma \Rightarrow a = \frac{Fcos30{^\circ} - F_{ms}}{m} = \frac{200.\frac{\sqrt{3}}{2} - 80}{50} \approx 1,86\ m/s^{2}$$
+Hình: de/hinh/vl10-gk1-ttlt-ma01-h9.png

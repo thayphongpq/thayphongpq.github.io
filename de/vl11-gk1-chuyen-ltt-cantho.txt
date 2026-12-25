@@ -1,0 +1,210 @@
+VẬT LÝ 11 - ĐỀ THI THỬ GIỮA HỌC KÌ 1 - TRƯỜNG CHUYÊN LÝ TỰ TRỌNG - CẦN THƠ
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một vật dao động điều hòa theo một trục cố định với biên độ $A$, mốc thế năng ở vị trí cân bằng. Phát biểu nào sau đây đúng?
+A. Động năng của vật cực đại khi gia tốc của vật có độ lớn cực đại.
+B. Khi vật đi từ vị trí cân bằng ra biên, động năng tăng và thế năng giảm.
+C. Khi vật ở vị trí cân bằng, thế năng của vật bằng cơ năng.
+*D. Thế năng của vật cực đại khi vật ở vị trí biên.
+Lời giải: Mốc thế năng ở vị trí cân bằng ($x = 0$), thế năng của vật dao động điều hòa là $W_{t} = \frac{1}{2}kx^{2}$. Khi vật ở vị trí biên ($x = \pm A$), $|x|$ đạt cực đại nên thế năng của vật đạt giá trị cực đại ($W_{t,max} = \frac{1}{2}kA^{2} = W$). **Chọn D**
+
+Câu 2. Con lắc lò xo dao động điều hòa theo phương ngang với biên độ $A = 10\text{~cm}$. Khi vật nặng qua vị trí có li độ $x = 5\text{~cm}$ thì vật có động năng bằng $0,3\text{~J}$. Độ cứng $k$ của lò xo là
+A. $100\text{~N/m}$.
+B. $50\text{~N/m}$.
+C. $40\text{~N/m}$.
+*D. $80\text{~N/m}$.
+Lời giải: Đổi đơn vị: $A = 10\text{~cm} = 0,1\text{~m}$; $x = 5\text{~cm} = 0,05\text{~m}$.
+Động năng của vật tại li độ $x$ là: $W_{đ} = W - W_{t} = \frac{1}{2}k\left( A^{2} - x^{2} \right)$
+Thay số vào biểu thức: $0,3 = \frac{1}{2}.k.\left( 0,1^{2} - 0,05^{2} \right) \Rightarrow k = \frac{0,3}{0,00375} = 80\text{~(N/m)}$. **Chọn D**
+
+Câu 3. Trong quá trình dao động điều hòa của một vật, ba đại lượng nào sau đây có giá trị không đổi?
+A. Tần số góc, gia tốc, li độ.
+B. Biên độ, tần số góc, gia tốc.
+C. Vận tốc, chu kì, tần số.
+*D. Cơ năng, biên độ, tần số góc.
+Lời giải: Trong dao động điều hòa lí tưởng, các đại lượng không đổi theo thời gian gồm: biên độ $A$, tần số góc $\omega$, chu kì $T$, tần số $f$ và cơ năng $W$. Các đại lượng li độ $x$, vận tốc $v$, gia tốc $a$ biến thiên điều hòa theo thời gian. **Chọn D**
+
+Câu 4. Bộ phận giảm xóc của xe máy là ứng dụng của
+A. dao động cưỡng bức.
+B. dao động điều hòa.
+*C. dao động tắt dần.
+D. hiện tượng cộng hưởng.
+Lời giải: Bộ phận giảm xóc của xe máy giúp dập tắt nhanh dao động khi xe đi qua chỗ mấp mô, là ứng dụng thực tế của dao động tắt dần. **Chọn C**
+
+Câu 5. Xét một vật dao động điều hòa, trong một phút vật thực hiện được $120$ dao động toàn phần và trong một chu kì vật đi được $24\text{~cm}$. Biết lúc $t = 0$, vật đi qua vị trí có li độ $x = - 3\text{~cm}$ theo chiều dương. Phương trình dao động của vật là
+*A. $x = 6\cos\left( 4\pi t - \frac{2\pi}{3} \right)\text{~cm}$.
+B. $x = 12\cos\left( 4\pi t - \frac{2\pi}{3} \right)\text{~cm}$.
+C. $x = 24\cos\left( 4\pi t - \frac{2\pi}{3} \right)\text{~cm}$.
+D. $x = 6\cos\left( 4\pi t + \frac{2\pi}{3} \right)\text{~cm}$.
+Lời giải: Tần số dao động của vật: $f = \frac{N}{t} = \frac{120}{60} = 2\text{~Hz} \Rightarrow \omega = 2\pi f = 4\pi\text{~(rad/s)}$
+Trong một chu kì, quãng đường vật đi được là $S = 4A = 24\text{~cm} \Rightarrow A = 6\text{~cm}$.
+Lúc $t = 0$: $\left{ \begin{matrix}
+x_{0} = A\cos\varphi = - 3 = - \frac{A}{2} \Rightarrow \cos\varphi = - \frac{1}{2}
+v_{0} = - \omega A\sin\varphi > 0 \Rightarrow \sin\varphi < 0
+\end{matrix} \right.\  \Rightarrow \varphi = - \frac{2\pi}{3}\ (\text{rad})$
+Phương trình dao động của vật là: $x = 6\cos\left( 4\pi t - \frac{2\pi}{3} \right)\text{~cm}$. **Chọn A**
+
+Câu 6. Một vật dao động điều hòa với biên độ $A$, tần số góc $\omega$. Cơ năng của vật
+A. biến thiên với tần số góc $\omega$.
+B. không phụ thuộc vào biên độ.
+*C. tỉ lệ với bình phương biên độ.
+D. biến thiên với tần số góc $2\omega$.
+Lời giải: Cơ năng của vật dao động điều hòa được xác định bởi công thức $W = \frac{1}{2}m\omega^{2}A^{2}$, không đổi theo thời gian và tỉ lệ thuận với bình phương biên độ $A^{2}$. **Chọn C**
+
+Câu 7. Một con lắc lò xo gồm lò xo có độ cứng $k = 25\text{~N/m}$, vật có khối lượng $m$ dao động dưới tác dụng của ngoại lực biến thiên điều hòa với tần số góc $\omega$. Ở giai đoạn ổn định, ta khảo sát được sự phụ thuộc của biên độ vào tần số góc $\omega$ của ngoại lực tác dụng lên hệ có đồ thị như hình vẽ. Lấy $\pi^{2} = 10$. Khối lượng $m$ của vật là
+Hình: de/hinh/vl11-gk1-chuyen-ltt-cantho-h1.png
+*A. $100\text{~g}$.
+B. $25\text{~g}$
+C. $200\text{~g}$.
+D. $50\text{~g}$.
+Lời giải: Từ đồ thị cộng hưởng, biên độ dao động cưỡng bức đạt cực đại ($A_{\max} = 9\text{~cm}$) khi tần số góc của ngoại lực bằng tần số góc riêng của hệ: $\omega = \omega_{0} = 5\pi\text{~(rad/s)}$
+Mặt khác: $\omega_{0} = \sqrt{\frac{k}{m}} \Rightarrow m = \frac{k}{\omega_{0}^{2}} = \frac{25}{(5\pi)^{2}} = \frac{25}{25.10} = 0,1\text{~kg} = 100\text{~g}$. **Chọn A**
+
+Câu 8. Khi nói về dao động cưỡng bức, phát biểu nào sau đây sai?
+A. Biên độ của dao động cưỡng bức phụ thuộc vào tần số của lực cưỡng bức.
+*B. Dao động cưỡng bức có tần số luôn bằng tần số riêng của hệ dao động.
+C. Dao động cưỡng bức có tần số luôn bằng tần số của lực cưỡng bức.
+D. Biên độ của dao động cưỡng bức phụ thuộc vào biên độ của lực cưỡng bức.
+Lời giải: Dao động cưỡng bức có tần số luôn bằng tần số của ngoại lực cưỡng bức, chỉ bằng tần số riêng của hệ khi xảy ra hiện tượng cộng hưởng. **Chọn B**
+
+Câu 9. Trong dao động điều hòa của một vật thì gia tốc, vận tốc biến thiên theo thời gian với cùng chu kì và
+A. lệch pha một góc $\frac{\pi}{4}$.
+*B. vuông pha với nhau.
+C. cùng pha với nhau.
+D. ngược pha với nhau.
+Lời giải: Trong dao động điều hòa, vận tốc sớm pha $\frac{\pi}{2}$ so với li độ, gia tốc sớm pha $\frac{\pi}{2}$ so với vận tốc nên gia tốc và vận tốc vuông pha với nhau. **Chọn B**
+
+Câu 10. Một chất điểm dao động điều hòa với phương trình dạng $x = 5\cos\left( \pi t + \frac{\pi}{6} \right)\text{~(cm)}$. Lấy $\pi^{2} = 10$, biểu thức gia tốc tức thời của chất điểm là
+A. $a = - 50\sin\left( \pi t + \frac{\pi}{6} \right)\text{~cm/s}^{2}$.
+*B. $a = - 50\cos\left( \pi t + \frac{\pi}{6} \right)\text{~cm/s}^{2}$.
+C. $a = 50\cos\left( \pi t + \frac{\pi}{6} \right)\text{~cm/s}^{2}$.
+D. $a = 5\pi\cos\left( \pi t + \frac{\pi}{6} \right)\text{~cm/s}^{2}$.
+Lời giải: $a = - \omega^{2}x = - \pi^{2}.5\cos\left( \pi t + \frac{\pi}{6} \right) = - 50\cos\left( \pi t + \frac{\pi}{6} \right)\text{~cm/s}^{2}$. **Chọn B**
+
+Câu 11. Một chất điểm dao động điều hòa với biên độ $5\text{~cm}$, cứ mỗi phút chất điểm thực hiện được $30$ dao động toàn phần. Tốc độ cực đại của chất điểm là
+A. $5\pi^{2}\text{~cm/s}$.
+B. $10\pi\text{~cm/s}$.
+C. $10\pi^{2}\text{~cm/s}$.
+*D. $5\pi\text{~cm/s}$.
+Lời giải: Tần số dao động: $f = \frac{N}{t} = \frac{30}{60} = 0,5\text{~Hz} \Rightarrow \omega = 2\pi f = \pi\text{~(rad/s)}$.
+Tốc độ cực đại của chất điểm: $v_{\max} = \omega A = \pi.5 = 5\pi\text{~(cm/s)}$. **Chọn D**
+
+Câu 12. Cho một vật dao động điều hòa với biên độ $A$ dọc theo trục $Ox$ và quanh vị trí cân bằng $O$. Một đại lượng $Y$ của vật phụ thuộc vào li độ $x$ được biểu diễn theo đồ thị hình vẽ bên. Đại lượng $Y$ là
+Hình: de/hinh/vl11-gk1-chuyen-ltt-cantho-h3.png
+*A. động năng.
+B. gia tốc.
+C. vận tốc.
+D. thế năng.
+Lời giải: Biểu thức động năng theo li độ $x$ là: $W_{đ} = W - W_{t} = \frac{1}{2}k\left( A^{2} - x^{2} \right) = - \frac{1}{2}kx^{2} + \frac{1}{2}kA^{2}$
+Đồ thị $W_{đ}(x)$ là một đường parabol có bề lõm hướng xuống, đạt giá trị cực đại tại vị trí cân bằng ($x = 0$) và bằng $0$ tại hai vị trí biên ($x = \pm A$), hoàn toàn trùng khớp với hình vẽ. **Chọn A**
+
+Câu 13. Một vật dao động điều hòa có đồ thị li độ $x$ theo thời gian $t$ được biểu diễn như hình vẽ. Gia tốc cực đại của vật xấp xỉ bằng
+Hình: de/hinh/vl11-gk1-chuyen-ltt-cantho-h4.png
+A. $137,1\text{~cm/s}^{2}$.
+*B. $137,1\text{~m/s}^{2}$.
+C. $261,8\text{~m/s}^{2}$.
+D. $261,8\text{~cm/s}^{2}$.
+Lời giải: Từ đồ thị, biên độ dao động của vật là $A = 5\text{~cm}$, chu kì dao động là $T = 120\text{~ms} = 0,12\text{~s}$.
+Tần số góc của dao động: $\omega = \frac{2\pi}{T} = \frac{2\pi}{0,12} = \frac{50\pi}{3}\text{~(rad/s)}$
+Gia tốc cực đại của vật: $a_{\max} = \omega^{2}A = \left( \frac{50\pi}{3} \right)^{2}.5 = \frac{12500\pi^{2}}{9} \approx 13707,8\text{~cm/s}^{2} \approx 137,1\text{~m/s}^{2}$
+**Chọn B**
+
+Câu 14. Một vật dao động tắt dần, các đại lượng của vật giảm liên tục theo thời gian là
+*A. biên độ và cơ năng.
+B. biên độ và tốc độ.
+C. biên độ và gia tốc.
+D. li độ và tốc độ.
+Lời giải: Trong dao động tắt dần, do lực cản môi trường sinh công âm nên biên độ và cơ năng của vật giảm liên tục theo thời gian. **Chọn A**
+
+Câu 15. Một vật dao động điều hòa với phương trình $x = A\cos(\omega t + \varphi)$. Pha của dao động ở thời điểm $t$ là
+A. $\omega$.
+B. $\varphi$.
+*C. $(\omega t + \varphi)$.
+D. $\cos(\omega t + \varphi)$.
+Lời giải: Trong phương trình $x = A\cos(\omega t + \varphi)$, đại lượng $(\omega t + \varphi)$ là pha của dao động ở thời điểm $t$.
+**Chọn C**
+
+Câu 16. Hai vật dao động điều hòa cùng tần số, có đồ thị li độ theo thời gian được mô tả như hình bên. Độ lệch pha giữa hai dao động là
+Hình: de/hinh/vl11-gk1-chuyen-ltt-cantho-h5.png
+A. $\pi\text{~rad}$.
+B. $\frac{\pi}{2}\text{~rad}$.
+*C. $\frac{\pi}{3}\text{~rad}$.
+D. $\frac{2\pi}{3}\text{~rad}$.
+Lời giải: Độ lệch pha giữa hai dao động là: $\Delta\varphi = \frac{\pi}{3}\text{~rad}$. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một vật dao động điều hòa theo trục $Ox$, gốc $O$ trùng với vị trí cân bằng của vật. Đồ thị biểu diễn sự phụ thuộc li độ $x$ của vật theo thời gian $t$ như hình vẽ.
+Hình: de/hinh/vl11-gk1-chuyen-ltt-cantho-h6.png
+a) Biên độ dao động của vật là $6\text{~cm}$. (Đ)
+b) Tần số dao động của vật là $0,2\text{~Hz}$. (S)
+c) Tại thời điểm $t = 0,1\text{~s}$, vật có vận tốc là $30\pi\sqrt{3}\text{~cm/s}$. (S)
+d) Phương trình dao động của vật là $x = 6\cos\left( 10\pi t + \frac{2\pi}{3} \right)\text{~cm}$. (S)
+Lời giải: a) Đúng: Từ đồ thị, li độ cực đại của vật là $A = 6\text{~cm}$.
+b) Sai: Lúc $t = 0$, vật ở li độ $x = - 3\text{~cm}$ và đang chuyển động theo chiều dương. Đến thời điểm $t = 0,2\text{~s}$, vật trở lại li độ $x = - 3\text{~cm}$ và tiếp tục đi theo chiều dương nên chu kì dao động là $T = 0,2\text{~s}$. Tần số dao động là: $f = \frac{1}{T} = \frac{1}{0,2} = 5\text{~Hz}$
+c) Sai: Tần số góc $\omega = \frac{2\pi}{T} = 10\pi\text{~(rad/s)}$. Tại thời điểm $t = 0,1\text{~s} = \frac{T}{2}$ (ứng với vạch đứt thứ $3$ trên đồ thị), vật đang chuyển động theo chiều âm ⇒ $v < 0$.
+d) Sai: Tại $t = 0$: $\left{ \begin{matrix}
+x_{0} = 6\cos\varphi = - 3 \Rightarrow \cos\varphi = - \frac{1}{2}
+v_{0} = - \omega A\sin\varphi > 0 \Rightarrow \sin\varphi < 0
+\end{matrix} \right.\  \Rightarrow \varphi = - \frac{2\pi}{3}\ (\text{rad})$
+Phương trình dao động của vật là $x = 6\cos\left( 10\pi t - \frac{2\pi}{3} \right)\text{~cm}$.
+
+Câu 2. Một vật dao động điều hòa với phương trình $x = 4\cos\left( 20\pi t - \frac{\pi}{6} \right)\text{~cm}$.
+a) Phương trình vận tốc của vật là $v = - 80\pi\cos\left( 20\pi t - \frac{\pi}{6} \right)\text{~cm/s}$. (S)
+b) Phương trình gia tốc của vật là $a = 16\pi^{2}\cos\left( 20\pi t + \frac{5\pi}{6} \right)\text{~m/s}^{2}$. (Đ)
+c) Vận tốc của vật tại thời điểm $t = \frac{1}{120}\text{~s}$ là $80\pi\text{~cm/s}$. (S)
+d) Gia tốc cực đại của vật là $16\pi^{2}\text{~cm/s}^{2}$. (S)
+Lời giải: a) Sai: Phương trình vận tốc của vật là đạo hàm bậc nhất của li độ theo thời gian:
+$v = - \omega A\sin(\omega t + \varphi) = - 80\pi\sin\left( 20\pi t - \frac{\pi}{6} \right)\text{~cm/s}$
+b) Đúng: Phương trình gia tốc của vật:
+$$a = - \omega^{2}x = - (20\pi)^{2}.4\cos\left( 20\pi t - \frac{\pi}{6} \right) = - 1600\pi^{2}\cos\left( 20\pi t - \frac{\pi}{6} \right)\text{~cm/s}^{2}$$
+Đổi đơn vị sang $\text{m/s}^{2}$ và đưa dấu trừ vào trong hàm $\cos$:
+$$a = 16\pi^{2}\cos\left( 20\pi t - \frac{\pi}{6} + \pi \right) = 16\pi^{2}\cos\left( 20\pi t + \frac{5\pi}{6} \right)\text{~m/s}^{2}$$
+c) Sai: Thay $t = \frac{1}{120}\text{~s}$ vào phương trình vận tốc: $v = - 80\pi\sin\left( 20\pi.\frac{1}{120} - \frac{\pi}{6} \right) = 0\text{~cm/s}$
+d) Sai: Gia tốc cực đại của vật là: $a_{\max} = \omega^{2}A = (20\pi)^{2}.4 = 1600\pi^{2}\text{~cm/s}^{2} = 16\pi^{2}\text{~m/s}^{2}$
+
+Câu 3. Một con lắc lò xo, gồm vật có khối lượng $m = 1\text{~kg}$, lò xo có độ cứng $k = 10\text{~N/m}$. Con lắc dao động dưới tác dụng của một ngoại lực biến thiên điều hòa $F = F_{0}\cos(2\pi ft + \varphi)\text{~(N)}$. Lấy $\pi^{2} = 10$.
+a) Dao động của con lắc lò xo lúc này là dao động tắt dần. (S)
+b) Chu kì dao động riêng của vật là $2\text{~s}$. (Đ)
+c) Khi $f = 0,5\text{~Hz}$ thì biên độ dao động của vật đạt cực đại. (Đ)
+d) Khi điều chỉnh tần số ngoại lực tăng từ $1\text{~Hz}$ đến $4\text{~Hz}$ thì biên độ dao động của vật tăng dần. (S)
+Lời giải: a) Sai: Vật dao động dưới tác dụng của ngoại lực tuần hoàn biến thiên điều hòa nên đây là dao động cưỡng bức.
+b) Đúng: Chu kì dao động riêng của con lắc lò xo là: $T_{0} = 2\pi\sqrt{\frac{m}{k}} = 2\pi\sqrt{\frac{1}{10}} = 2\pi\sqrt{\frac{1}{\pi^{2}}} = 2\text{~s}$
+c) Đúng: Tần số dao động riêng của con lắc là $f_{0} = \frac{1}{T_{0}} = \frac{1}{2} = 0,5\text{~Hz}$. Khi tần số ngoại lực $f = f_{0} = 0,5\text{~Hz}$ thì xảy ra hiện tượng cộng hưởng, biên độ dao động của vật đạt cực đại.
+d) Sai: Khi tần số ngoại lực $f$ tăng từ $1\text{~Hz}$ đến $4\text{~Hz}$ thì $f$ ngày càng lệch xa tần số riêng $f_{0} = 0,5\text{~Hz}$ nên biên độ dao động cưỡng bức giảm dần.
+
+PHẦN III. Tự luận (không chấm điểm: em làm ra nháp, nộp bài xong đối chiếu lời giải)
+Câu 1. Một vật dao động điều hòa có đồ thị li độ $x$ theo thời gian $t$ được biểu diễn như hình vẽ.
+**a)** Tìm biên độ và tần số dao động của vật.
+**b)** Viết phương trình dao động của vật.
+Hình: de/hinh/vl11-gk1-chuyen-ltt-cantho-h7.png
+Lời giải: **a)** Từ đồ thị:
+Biên độ dao động của vật là: $A = 4\text{~cm}$.
+Từ thời điểm $t = 0$ (vật qua vị trí cân bằng theo chiều âm) đến thời điểm $t = 0,2\text{~s}$ (vật qua vị trí cân bằng theo chiều dương), vật thực hiện được nửa chu kì: $\frac{T}{2} = 0,2\text{~s} \Rightarrow T = 0,4\text{~s}$
+Tần số dao động của vật: $f = \frac{1}{T} = \frac{1}{0,4} = 2,5\text{~Hz}$
+**b)** Ta có:
+Tần số góc của dao động: $\omega = \frac{2\pi}{T} = \frac{2\pi}{0,4} = 5\pi\text{~(rad/s)}$
+Tại thời điểm ban đầu $t = 0$, vật qua vị trí cân bằng ($x_{0} = 0$) theo chiều âm ($v_{0} < 0$):
+Phương trình dao động của vật là: $x = 4\cos\left( 5\pi t + \frac{\pi}{2} \right)\text{~cm}$
+
+Câu 2. Một vật dao động điều hòa có đồ thị vận tốc $v$ theo thời gian $t$ được biểu diễn như hình vẽ.
+**a)** Tìm biên độ dao động và gia tốc cực đại của vật.
+**b)** Khi vận tốc của vật là $- 10\pi\text{~cm/s}$ thì vật cách vị trí cân bằng một đoạn bằng bao nhiêu?
+Hình: de/hinh/vl11-gk1-chuyen-ltt-cantho-h8.png
+Lời giải: **a)** Từ đồ thị vận tốc -- thời gian:
+Tốc độ cực đại của vật: $v_{\max} = 20\pi\text{~cm/s}$.
+Chu kì dao động của vật: $T = 1,0\text{~s}$.
+Tần số góc của dao động: $\omega = \frac{2\pi}{T} = \frac{2\pi}{1,0} = 2\pi\text{~(rad/s)}$
+Biên độ dao động của vật: $A = \frac{v_{\max}}{\omega} = \frac{20\pi}{2\pi} = 10\text{~cm}$
+Gia tốc cực đại của vật: $a_{\max} = \omega^{2}A = (2\pi)^{2}.10 = 40\pi^{2}\text{~cm/s}^{2}$
+**b)** Áp dụng hệ thức độc lập với thời gian giữa li độ $x$ và vận tốc $v$:
+$$A^{2} = x^{2} + \frac{v^{2}}{\omega^{2}} \Rightarrow |x| = \sqrt{A^{2} - \frac{v^{2}}{\omega^{2}}}$$
+Thay $A = 10\text{~cm}$, $v = - 10\pi\text{~cm/s}$, $\omega = 2\pi\text{~rad/s}$: $|x| = \sqrt{10^{2} - \left( \frac{- 10\pi}{2\pi} \right)^{2}} = 5\sqrt{3}\text{~cm}$
+
+Câu 3. Vật có khối lượng $m = 1\text{~kg}$, dao động điều hòa với biên độ $A = 2\text{~cm}$ và chu kì $T = 0,2\pi\text{~(s)}$.
+**a)** Tìm cơ năng của vật.
+**b)** Động năng của vật biến thiên với tần số góc bằng bao nhiêu?
+Lời giải: Đổi đơn vị: $A = 2\text{~cm} = 0,02\text{~m}$.
+Tần số góc dao động điều hòa của vật: $\omega = \frac{2\pi}{T} = \frac{2\pi}{0,2\pi} = 10\text{~(rad/s)}$
+**a)** Cơ năng của vật là: $W = \frac{1}{2}m\omega^{2}A^{2} = \frac{1}{2}.1.10^{2}.(0,02)^{2} = 0,02\text{~J}$
+**b)** Trong dao động điều hòa với tần số góc $\omega$, động năng của vật biến thiên tuần hoàn với tần số góc $\omega' = 2\omega$: $\omega' = 2\omega = 2.10 = 20\text{~(rad/s)}$
