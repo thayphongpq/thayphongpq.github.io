@@ -177,14 +177,16 @@ c) Đúng: Trong phân rã beta trừ, năng lượng phân rã được chia s�
 d) Sai: Tờ giấy dày vài milimét chỉ chặn được tia $\alpha$ (khả năng đâm xuyên kém), trong khi tia $\beta^{-}$ có khả năng đâm xuyên mạnh hơn nên vẫn có thể xuyên qua (chỉ bị chặn hoàn toàn bởi tấm nhôm dày hơn tùy năng lượng hoặc tấm chì).
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Nhiệt độ của khối khí (theo thang Celsius, đơn vị ${^\circ}C$) tại thời điểm pit-tông vừa chạm tới gờ chặn bằng bao nhiêu? (làm tròn kết quả đến chữ số hàng đơn vị).
+Câu 1. Nội dung câu 1 và 2: Một xilanh hình trụ đặt thẳng đứng, đáy dẫn nhiệt tốt, thành xilanh và pit-tông cách nhiệt. Pit-tông mỏng có khối lượng $m = 8,00$ kg, diện tích tiết diện $S = 40,0\ {cm}^{2}$, trượt không ma sát bên trong xilanh và giam một lượng khí lí tưởng ở phía dưới. Phía trên đáy xilanh một khoảng $H = 45,0$ cm có gắn các gờ chặn cố định (như hình vẽ). Ban đầu, ở nhiệt độ $t_{1} = 27,0{^\circ}C$, pit-tông nằm cân bằng ở độ cao $h_{1} = 30,0$ cm so với đáy xilanh. Cho áp suất khí quyển là $p_{0} = 1,00.10^{5}$ Pa và gia tốc trọng trường $g = 10,0\ {m/s}^{2}$. Người ta nung nóng chậm khối khí trong xilanh cho đến khi nhiệt độ của khí đạt $t_{2} = 327,0{^\circ}C$.
+Nhiệt độ của khối khí (theo thang Celsius, đơn vị ${^\circ}C$) tại thời điểm pit-tông vừa chạm tới gờ chặn bằng bao nhiêu? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 177
 Lời giải: Trước khi pit-tông chạm gờ chặn, người ta nung nóng chậm khối khí làm pit-tông dịch chuyển chậm nên áp suất khối khí không đổi (quá trình đẳng áp): $p_{1} = p_{0} + \frac{mg}{S}$.
 Áp dụng định luật Charles cho quá trình đẳng áp từ độ cao $h_{1}$ lên $H$: $\frac{V_{1}}{T_{1}} = \frac{V_{chạm}}{T_{chạm}} \Rightarrow \frac{h_{1}}{T_{1}} = \frac{H}{T_{chạm}}$. Với $T_{1} = 27,0 + 273 = 300$ K, ta được $T_{chạm} = T_{1}\frac{H}{h_{1}} = 300.\frac{45,0}{30,0} = 450$ K.
 Suy ra nhiệt độ theo thang Celsius là $t_{chạm} = 450 - 273 = 177{^\circ}C$.
 Đáp án: 177
 
-Câu 2. Khi nhiệt độ khối khí đạt $t_{2} = 327,0{^\circ}C$, tổng độ lớn lực mà pit-tông tác dụng lên các gờ chặn bằng bao nhiêu niutơn ($N$)? (làm tròn kết quả đến chữ số hàng đơn vị).
+Câu 2. Nội dung câu 1 và 2: Một xilanh hình trụ đặt thẳng đứng, đáy dẫn nhiệt tốt, thành xilanh và pit-tông cách nhiệt. Pit-tông mỏng có khối lượng $m = 8,00$ kg, diện tích tiết diện $S = 40,0\ {cm}^{2}$, trượt không ma sát bên trong xilanh và giam một lượng khí lí tưởng ở phía dưới. Phía trên đáy xilanh một khoảng $H = 45,0$ cm có gắn các gờ chặn cố định (như hình vẽ). Ban đầu, ở nhiệt độ $t_{1} = 27,0{^\circ}C$, pit-tông nằm cân bằng ở độ cao $h_{1} = 30,0$ cm so với đáy xilanh. Cho áp suất khí quyển là $p_{0} = 1,00.10^{5}$ Pa và gia tốc trọng trường $g = 10,0\ {m/s}^{2}$. Người ta nung nóng chậm khối khí trong xilanh cho đến khi nhiệt độ của khí đạt $t_{2} = 327,0{^\circ}C$.
+Khi nhiệt độ khối khí đạt $t_{2} = 327,0{^\circ}C$, tổng độ lớn lực mà pit-tông tác dụng lên các gờ chặn bằng bao nhiêu niutơn ($N$)? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 160
 Lời giải: Áp suất ban đầu (khi chưa chạm gờ chặn) là
 $p_{1} = p_{0} + \frac{mg}{S} = 1,00.10^{5} + \frac{8,00.10,0}{40,0.10^{- 4}} = 1,20.10^{5}$ Pa.
@@ -194,10 +196,10 @@ Sau khi pit-tông chạm gờ chặn ở $T_{chạm} = 450$ K, thể tích khí 
 Do đó lực nén lên gờ chặn là:
 $F_{nén} = F_{gờ} = \left( p_{2} - p_{1} \right)S = \left( 1,60.10^{5} - 1,20.10^{5} \right).40,0.10^{- 4} = 160$ N.
 Đáp án: 160
-Nội dung câu 3 và 4: Để khảo sát nguyên lí hoạt động của máy phát điện xoay chiều một pha, một khung dây dẫn phẳng hình chữ nhật gồm $N = 200\ vòng$ dây, diện tích mỗi vòng $S = 200{\ cm}^{2}$, điện trở tổng cộng của toàn bộ cuộn dây là $r = 2,00\ \Omega$, được đặt trong một từ trường đều có độ lớn cảm ứng từ $B = 0,250\ T$. Trục quay đối xứng nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Hai đầu ra của khung dây được nối qua hệ thống vành khuyên và chổi quét (có điện trở tiếp xúc không đáng kể) với một điện trở tải thuần $R = 8,00\ \Omega$. Cho khung dây quay đều quanh trục với tốc độ $15,0\ vòng/giây$.
 Hình: de/hinh/thaythanh-02-h9.png
 
-Câu 3. Cường độ dòng điện hiệu dụng chạy qua điện trở tải $R$ bằng bao nhiêu ampe (A)? (làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 3. Nội dung câu 3 và 4: Để khảo sát nguyên lí hoạt động của máy phát điện xoay chiều một pha, một khung dây dẫn phẳng hình chữ nhật gồm $N = 200\ vòng$ dây, diện tích mỗi vòng $S = 200{\ cm}^{2}$, điện trở tổng cộng của toàn bộ cuộn dây là $r = 2,00\ \Omega$, được đặt trong một từ trường đều có độ lớn cảm ứng từ $B = 0,250\ T$. Trục quay đối xứng nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Hai đầu ra của khung dây được nối qua hệ thống vành khuyên và chổi quét (có điện trở tiếp xúc không đáng kể) với một điện trở tải thuần $R = 8,00\ \Omega$. Cho khung dây quay đều quanh trục với tốc độ $15,0\ vòng/giây$.
+Cường độ dòng điện hiệu dụng chạy qua điện trở tải $R$ bằng bao nhiêu ampe (A)? (làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 6,66
 Lời giải: Đổi đơn vị: $S = 200{\ cm}^{2} = 0,02{\ m}^{2}$.
 Tần số góc quay của khung dây: $\omega = 2\pi f = 2\pi.15,0 = 30\pi\ rad/s$.
@@ -207,16 +209,17 @@ Cường độ dòng điện hiệu dụng chạy qua điện trở tải $R$:
 $I = \frac{E_{0}}{\sqrt{2}(R + r)} = \frac{30\pi}{\sqrt{2}(8,00 + 2,00)} = \frac{3\pi}{\sqrt{2}} \approx 6,66$ A.
 Đáp án: 6,66
 
-Câu 4. Trong khoảng thời gian $\Delta t = 1,00\ phút$ khung dây quay đều liên tục, tổng nhiệt lượng tỏa ra trên điện trở tải ngoài $R$ bằng bao nhiêu kilôjun (kJ)? (làm tròn kết quả đến chữ số hàng phần mười).
+Câu 4. Nội dung câu 3 và 4: Để khảo sát nguyên lí hoạt động của máy phát điện xoay chiều một pha, một khung dây dẫn phẳng hình chữ nhật gồm $N = 200\ vòng$ dây, diện tích mỗi vòng $S = 200{\ cm}^{2}$, điện trở tổng cộng của toàn bộ cuộn dây là $r = 2,00\ \Omega$, được đặt trong một từ trường đều có độ lớn cảm ứng từ $B = 0,250\ T$. Trục quay đối xứng nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Hai đầu ra của khung dây được nối qua hệ thống vành khuyên và chổi quét (có điện trở tiếp xúc không đáng kể) với một điện trở tải thuần $R = 8,00\ \Omega$. Cho khung dây quay đều quanh trục với tốc độ $15,0\ vòng/giây$.
+Trong khoảng thời gian $\Delta t = 1,00\ phút$ khung dây quay đều liên tục, tổng nhiệt lượng tỏa ra trên điện trở tải ngoài $R$ bằng bao nhiêu kilôjun (kJ)? (làm tròn kết quả đến chữ số hàng phần mười).
 Đáp án: 21,3
 Lời giải: Công suất tỏa nhiệt trên điện trở tải ngoài $R$:
 $P_{R} = I^{2}R = \frac{(3\pi)^{2}}{2}.8,00 = 36\pi^{2}\ W$.
 Tổng nhiệt lượng tỏa ra trên điện trở tải $R$ trong $\Delta t = 1,00\ phút = 60\ s$:
 $Q_{R} = P_{R}\Delta t = 36\pi^{2}.60 = {21,3.10}^{3}\ J \approx 21,3\ kJ$.
 Đáp án: 21,3
-Nội dung câu 5 và 6: Trong y học hạt nhân, đồng vị phóng xạ Iodine-131 ($_{53}^{131}I$, chu kì bán rã $T = 8,00$ ngày, khối lượng mol nguyên tử $M = 131$ g/mol) được sử dụng rộng rãi để xạ trị ung thư tuyến giáp. Một cơ sở sản xuất dược chất phóng xạ điều chế một liều thuốc chứa $_{53}^{131}I$ rồi đóng gói vận chuyển đến bệnh viện; tổng thời gian từ lúc hoàn tất điều chế đến khi tiêm cho bệnh nhân là $t_{1} = 48,0$ giờ. Theo phác đồ điều trị, đúng tại thời điểm tiêm cho bệnh nhân, liều thuốc phải có độ phóng xạ là $H_{1} = 3,70.10^{9}$ Bq.
 
-Câu 5. Để đáp ứng đúng độ phóng xạ $H_{1}$ tại thời điểm tiêm, khối lượng đồng vị $_{53}^{131}I$ tối thiểu mà cơ sở sản xuất phải điều chế ban đầu bằng bao nhiêu $\mu g$ (biết $1$ $\mu$g $= 10^{- 6}$ g)? (làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 5. Nội dung câu 5 và 6: Trong y học hạt nhân, đồng vị phóng xạ Iodine-131 ($_{53}^{131}I$, chu kì bán rã $T = 8,00$ ngày, khối lượng mol nguyên tử $M = 131$ g/mol) được sử dụng rộng rãi để xạ trị ung thư tuyến giáp. Một cơ sở sản xuất dược chất phóng xạ điều chế một liều thuốc chứa $_{53}^{131}I$ rồi đóng gói vận chuyển đến bệnh viện; tổng thời gian từ lúc hoàn tất điều chế đến khi tiêm cho bệnh nhân là $t_{1} = 48,0$ giờ. Theo phác đồ điều trị, đúng tại thời điểm tiêm cho bệnh nhân, liều thuốc phải có độ phóng xạ là $H_{1} = 3,70.10^{9}$ Bq.
+Để đáp ứng đúng độ phóng xạ $H_{1}$ tại thời điểm tiêm, khối lượng đồng vị $_{53}^{131}I$ tối thiểu mà cơ sở sản xuất phải điều chế ban đầu bằng bao nhiêu $\mu g$ (biết $1$ $\mu$g $= 10^{- 6}$ g)? (làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 0,95
 Lời giải: $$H_{1} = \lambda N_{1} = \frac{\ln 2}{T}.N_{1} \Rightarrow 3,7.10^{9} = \frac{\ln 2}{8.24.60.60}.N_{1} \Rightarrow N_{1} \approx 3,69.10^{15}$$
 $$N_{1} = N_{0}.2^{\frac{- t_{1}}{T}} \Rightarrow 3,69.10^{15} = N_{0}.2^{\frac{- 48}{8.24}} \Rightarrow N_{0} \approx 4,388.10^{15}$$
@@ -224,7 +227,8 @@ $$n_{0} = \frac{N_{0}}{N_{A}} = \frac{4,388.10^{15}}{6,02.10^{23}} \approx 7,29.
 $$m_{0} = n_{0}M = 7,29.10^{- 9}.131 \approx 0,95.10^{- 6}g = 0,95\mu g$$
 Đáp án: 0,95
 
-Câu 6. Giả sử ngay sau khi tiêm, toàn bộ liều thuốc tập trung vào tuyến giáp của bệnh nhân (bỏ qua sự đào thải sinh học trong ngày đầu tiên) và mỗi hạt nhân $_{53}^{131}I$ phân rã truyền trung bình một năng lượng $E = 0,200$ MeV cho mô tuyến giáp. Tổng năng lượng bức xạ mà mô tuyến giáp hấp thụ trong $24,0$ giờ đầu tiên ngay sau khi tiêm bằng bao nhiêu jun ($J$)? (làm tròn kết quả đến chữ số hàng phần mười).
+Câu 6. Nội dung câu 5 và 6: Trong y học hạt nhân, đồng vị phóng xạ Iodine-131 ($_{53}^{131}I$, chu kì bán rã $T = 8,00$ ngày, khối lượng mol nguyên tử $M = 131$ g/mol) được sử dụng rộng rãi để xạ trị ung thư tuyến giáp. Một cơ sở sản xuất dược chất phóng xạ điều chế một liều thuốc chứa $_{53}^{131}I$ rồi đóng gói vận chuyển đến bệnh viện; tổng thời gian từ lúc hoàn tất điều chế đến khi tiêm cho bệnh nhân là $t_{1} = 48,0$ giờ. Theo phác đồ điều trị, đúng tại thời điểm tiêm cho bệnh nhân, liều thuốc phải có độ phóng xạ là $H_{1} = 3,70.10^{9}$ Bq.
+Giả sử ngay sau khi tiêm, toàn bộ liều thuốc tập trung vào tuyến giáp của bệnh nhân (bỏ qua sự đào thải sinh học trong ngày đầu tiên) và mỗi hạt nhân $_{53}^{131}I$ phân rã truyền trung bình một năng lượng $E = 0,200$ MeV cho mô tuyến giáp. Tổng năng lượng bức xạ mà mô tuyến giáp hấp thụ trong $24,0$ giờ đầu tiên ngay sau khi tiêm bằng bao nhiêu jun ($J$)? (làm tròn kết quả đến chữ số hàng phần mười).
 Đáp án: 9,8
 Lời giải: Trong $\Delta t = 24,0$ giờ $= 1,00$ ngày đầu tiên sau khi tiêm, số hạt nhân đã phân rã là
 $\Delta N = N_{1}\left( 1 - 2^{- \Delta t/T} \right) = 3,69.10^{15}.\left( 1 - 2^{- 1/8} \right) \approx 3,06.10^{14}$ hạt.

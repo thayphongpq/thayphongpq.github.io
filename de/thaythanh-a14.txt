@@ -195,24 +195,27 @@ c) Sai: . Gọi là từ phổ
 d) Đúng: 
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Số mol khí oxygen có trong căn phòng (H) là $x.10^{2}\ \text{mol}$. Giá trị của $x$ bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 1. Nội dung câu 1 và 2: Một căn phòng (H) có dạng hình hộp chữ nhật có kích thước $6,0 \times 4,0 \times 3,0\ (\text{m})$ chứa đầy không khí ở áp suất khí quyển $101325\ \text{Pa}$ và nhiệt độ $27^{\circ}\text{C.}$ Biết trong không khí có $20,95\ \%$ số phân tử là khí oxygen.
+Số mol khí oxygen có trong căn phòng (H) là $x.10^{2}\ \text{mol}$. Giá trị của $x$ bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 6,1
 Lời giải: $$n_{kk} = \frac{pV}{RT} = \frac{101325.6.4.3}{8,31.(27 + 273)} \approx 2,9.10^{3}mol$$
 $$n_{O_{2}} = \frac{20,95}{100}n_{kk} = \frac{20,95}{100}.2,9.10^{3} \approx 6,1.10^{2}mol$$
 Trả lời ngắn: 6,1
 
-Câu 2. Phòng (H) có một khe hở nhỏ để khí thoát ra. Khi ta thắp sáng căn phòng thì nhiệt độ tăng lên thành $28^{o}$C, số mol không khí trong phòng (H) thoát ra ngoài bằng bao nhiêu % số mol oxygen trong phòng (H) lúc đầu (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 2. Nội dung câu 1 và 2: Một căn phòng (H) có dạng hình hộp chữ nhật có kích thước $6,0 \times 4,0 \times 3,0\ (\text{m})$ chứa đầy không khí ở áp suất khí quyển $101325\ \text{Pa}$ và nhiệt độ $27^{\circ}\text{C.}$ Biết trong không khí có $20,95\ \%$ số phân tử là khí oxygen.
+Phòng (H) có một khe hở nhỏ để khí thoát ra. Khi ta thắp sáng căn phòng thì nhiệt độ tăng lên thành $28^{o}$C, số mol không khí trong phòng (H) thoát ra ngoài bằng bao nhiêu % số mol oxygen trong phòng (H) lúc đầu (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 1,6
 Lời giải: $$\frac{n}{n_{0}} = \frac{T_{0}}{T} \Rightarrow 1 - \frac{20,95}{100}.\frac{n_{thoát}}{n_{O_{2}}} = \frac{27 + 273}{28 + 273} \Rightarrow \frac{n_{thoát}}{n_{O_{2}}} \approx 1,6\%$$
 Trả lời ngắn: 1,6
-Nội dung câu 3 và 4: Một xilanh nằm ngang, chứa một lượng khí lí tưởng xác định. Khí trong xilanh được ngăn cách với không khí bên ngoài bởi một pit-tông nhẹ có khối lượng không đáng kể có thể dịch chuyển không ma sát. Ban đầu, khí ở nhiệt độ $T_{1} = 303\ \text{K}$, pit-tông nằm cân bằng cách đáy xilanh $45,0\ \text{cm}$. Truyền nhiệt lượng cho khối khí sao cho pit-tông dịch chuyển đến vị trí cách đáy xilanh $55,0\ \text{cm}$ thì dừng lại. Lúc đó, nhiệt độ khối khí là $T_{2}$. Biết áp suất khí quyển là $p_{0} = 10^{5}\ \text{Pa}$.
 
-Câu 3. Nhiệt độ $T_{2}$ là bao nhiêu K (làm tròn kết quả đến chữ số hàng đơn vị)
+Câu 3. Nội dung câu 3 và 4: Một xilanh nằm ngang, chứa một lượng khí lí tưởng xác định. Khí trong xilanh được ngăn cách với không khí bên ngoài bởi một pit-tông nhẹ có khối lượng không đáng kể có thể dịch chuyển không ma sát. Ban đầu, khí ở nhiệt độ $T_{1} = 303\ \text{K}$, pit-tông nằm cân bằng cách đáy xilanh $45,0\ \text{cm}$. Truyền nhiệt lượng cho khối khí sao cho pit-tông dịch chuyển đến vị trí cách đáy xilanh $55,0\ \text{cm}$ thì dừng lại. Lúc đó, nhiệt độ khối khí là $T_{2}$. Biết áp suất khí quyển là $p_{0} = 10^{5}\ \text{Pa}$.
+Nhiệt độ $T_{2}$ là bao nhiêu K (làm tròn kết quả đến chữ số hàng đơn vị)
 Đáp án: 370
 Lời giải: $\frac{V}{T} = const \Rightarrow \frac{Sl_{1}}{T_{1}} = \frac{Sl_{2}}{T_{2}} \Rightarrow \frac{45}{303} = \frac{55}{T_{2}} \Rightarrow T_{2} \approx 370K$
 Trả lời ngắn: 370
 
-Câu 4. Dịch chuyển pit-tông về vị trí ban đầu sao cho nhiệt độ của khối khí lúc này là $T_{2}$ và áp suất của khối khí là $y.10^{5}\ \text{Pa}$. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 4. Nội dung câu 3 và 4: Một xilanh nằm ngang, chứa một lượng khí lí tưởng xác định. Khí trong xilanh được ngăn cách với không khí bên ngoài bởi một pit-tông nhẹ có khối lượng không đáng kể có thể dịch chuyển không ma sát. Ban đầu, khí ở nhiệt độ $T_{1} = 303\ \text{K}$, pit-tông nằm cân bằng cách đáy xilanh $45,0\ \text{cm}$. Truyền nhiệt lượng cho khối khí sao cho pit-tông dịch chuyển đến vị trí cách đáy xilanh $55,0\ \text{cm}$ thì dừng lại. Lúc đó, nhiệt độ khối khí là $T_{2}$. Biết áp suất khí quyển là $p_{0} = 10^{5}\ \text{Pa}$.
+Dịch chuyển pit-tông về vị trí ban đầu sao cho nhiệt độ của khối khí lúc này là $T_{2}$ và áp suất của khối khí là $y.10^{5}\ \text{Pa}$. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,22
 Lời giải: $p_{2}V_{2} = p_{3}V_{3} \Rightarrow 10^{5}.S.55 = p_{3}.S.45 \Rightarrow p_{3} \approx 1,22.10^{5}Pa$
 Trả lời ngắn: 1,22

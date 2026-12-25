@@ -109,21 +109,24 @@ B. Thể tích và nhiệt độ khi áp suất được giữ không đổi.
 D. Khối lượng và thể tích khi áp suất được giữ không đổi.
 Lời giải: Định luật Boyle**. Chọn C**
 
-Câu 15. Để xác định thể tích của lượng khí chứa trong xilanh sau mỗi lần đo, học sinh cần đọc số chỉ trên dụng cụ nào sau đây?
+Câu 15. Sử dụng các thông tin sau cho các câu từ 14 đến 18: Trong bài thực hành khảo sát quá trình đẳng nhiệt (định luật Boyle), một nhóm học sinh tiến hành đo đạc sự biến đổi trạng thái của một lượng khí xác định chứa trong xilanh kín. Hệ thống thí nghiệm bao gồm: xilanh trong suốt, piston có thể di chuyển, thước đo gắn dọc thân xilanh và áp kế. Học sinh tiến hành thay đổi thể tích k hí bằng cách dịch chuyển piston thật chậm, chờ trạng thái khí ổn định, sau đó đọc và ghi nhận các giá trị áp suất $p$ cùng thể tích $V$ tương ứng.
+Để xác định thể tích của lượng khí chứa trong xilanh sau mỗi lần đo, học sinh cần đọc số chỉ trên dụng cụ nào sau đây?
 A. Áp kế gắn nối tiếp với xilanh.
 *B. Thước đo được gắn dọc theo thân xilanh.
 C. Mức vạch trên giá đỡ thí nghiệm.
 D. Trục của piston nằm ngoài xilanh.
 Lời giải: **Chọn B**
 
-Câu 16. Trong quá trình thay đổi trạng thái khí, tại sao phải thao tác đẩy hoặc kéo piston một cách thật chậm?
+Câu 16. Sử dụng các thông tin sau cho các câu từ 14 đến 18: Trong bài thực hành khảo sát quá trình đẳng nhiệt (định luật Boyle), một nhóm học sinh tiến hành đo đạc sự biến đổi trạng thái của một lượng khí xác định chứa trong xilanh kín. Hệ thống thí nghiệm bao gồm: xilanh trong suốt, piston có thể di chuyển, thước đo gắn dọc thân xilanh và áp kế. Học sinh tiến hành thay đổi thể tích k hí bằng cách dịch chuyển piston thật chậm, chờ trạng thái khí ổn định, sau đó đọc và ghi nhận các giá trị áp suất $p$ cùng thể tích $V$ tương ứng.
+Trong quá trình thay đổi trạng thái khí, tại sao phải thao tác đẩy hoặc kéo piston một cách thật chậm?
 A. Để tránh làm hỏng áp kế do áp suất thay đổi quá đột ngột.
 B. Để giảm thiểu ma sát giữa piston và thành xilanh gây sai số.
 C. Để dễ dàng dừng tay đúng tại các vạch chia chẵn trên thước đo.
 *D. Để khối khí có đủ thời gian đạt cân bằng nhiệt với môi trường, đảm bảo quá trình là đẳng nhiệt.
 Lời giải: **Chọn D**
 
-Câu 17. Khi học sinh nén khí làm thể tích V trong xilanh giảm dần, hiện tượng nào sau đây sẽ được quan sát thấy trên áp kế và bảng số liệu (nếu học sinh tuân thủ đúng nguyên tắc của tiến trình thí nghiệm)?
+Câu 17. Sử dụng các thông tin sau cho các câu từ 14 đến 18: Trong bài thực hành khảo sát quá trình đẳng nhiệt (định luật Boyle), một nhóm học sinh tiến hành đo đạc sự biến đổi trạng thái của một lượng khí xác định chứa trong xilanh kín. Hệ thống thí nghiệm bao gồm: xilanh trong suốt, piston có thể di chuyển, thước đo gắn dọc thân xilanh và áp kế. Học sinh tiến hành thay đổi thể tích k hí bằng cách dịch chuyển piston thật chậm, chờ trạng thái khí ổn định, sau đó đọc và ghi nhận các giá trị áp suất $p$ cùng thể tích $V$ tương ứng.
+Khi học sinh nén khí làm thể tích V trong xilanh giảm dần, hiện tượng nào sau đây sẽ được quan sát thấy trên áp kế và bảng số liệu (nếu học sinh tuân thủ đúng nguyên tắc của tiến trình thí nghiệm)?
 *A. Áp suất p tăng lên, tích số pV vẫn xấp xỉ một hằng số.
 B. Áp suất p giảm xuống, tích số pV cũng giảm theo tỉ lệ thuận.
 C. Áp suất p không đổi, tích số pV giảm theo sự thay đổi của thể tích.
@@ -200,6 +203,8 @@ Hình: de/hinh/thaythanh-b09-h95.png
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Sử dụng thông tin sau cho câu 1 và câu 2: Một xilanh chứa một lượng khí lí tưởng ở nhiệt độ không đổi, được đậy kín bởi một pít-tông di chuyển không ma sát.
+Lần 1: Nén pít-tông để thể tích khối khí giảm đi $25\%$ so với thể tích ban đầu $V_{0}$, khi đó áp suất của khối khí tăng thêm $\Delta p_{1} = 0,5.10^{5}\text{ Pa}$.
+Lần 2: Tiếp tục nén pít-tông sao cho thể tích khối khí giảm thêm $\Delta V_{2} = 3\text{ lít}$ (so với cuối Lần 1), khi đó áp suất khối khí tăng thêm $\Delta p_{2} = 1,0.10^{5}\text{ Pa}$ (so với cuối Lần 1).
 Thể tích ban đầu $V_{0}$ của khối khí bằng bao nhiêu lít?
 Đáp án: 12
 Lời giải: Gọi trạng thái ban đầu của khối khí là $\left( p_{0},V_{0} \right)$.
@@ -217,6 +222,8 @@ Hình: de/hinh/thaythanh-b09-h98.png
 Hình: de/hinh/thaythanh-b09-h99.png
 
 Câu 2. Sử dụng thông tin sau cho câu 1 và câu 2: Một xilanh chứa một lượng khí lí tưởng ở nhiệt độ không đổi, được đậy kín bởi một pít-tông di chuyển không ma sát.
+Lần 1: Nén pít-tông để thể tích khối khí giảm đi $25\%$ so với thể tích ban đầu $V_{0}$, khi đó áp suất của khối khí tăng thêm $\Delta p_{1} = 0,5.10^{5}\text{ Pa}$.
+Lần 2: Tiếp tục nén pít-tông sao cho thể tích khối khí giảm thêm $\Delta V_{2} = 3\text{ lít}$ (so với cuối Lần 1), khi đó áp suất khối khí tăng thêm $\Delta p_{2} = 1,0.10^{5}\text{ Pa}$ (so với cuối Lần 1).
 Để áp suất của khối khí đạt giá trị $p_{3} = 4,5.10^{5}\text{ Pa}$ thì thể tích của khối khí phải giảm bao nhiêu phần trăm (%) so với thể tích ban đầu $V_{0}$ (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 66,7
 Lời giải: Trả lời ngắn: 66,7

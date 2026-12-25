@@ -185,13 +185,15 @@ d) Đúng: Tại vị trí cân bằng, đoạn dây chịu tác dụng của tr
 Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h9.png
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Tìm $t$ để nhiệt lượng khối nước đá nhận vào tan vừa đủ hết hoàn toàn (làm tròn kết quả đến chữ số hàng phần mười).
+Câu 1. Nội dung câu 1 và 2: Một học sinh thả một khối nước đá có khối lượng $m$ đang ở nhiệt độ $0\mspace{6mu}^{{^\circ}}C$ vào một cốc cách nhiệt chứa một lượng nước lỏng cũng có khối lượng đúng bằng $m$ nhưng đang ở nhiệt độ $t\mspace{6mu}(^{{^\circ}}C)$. Biết nhiệt nóng chảy riêng của nước đá là $\lambda = 3,34.10^{5}$ J/kg và nhiệt dung riêng của nước là $c = 4200$ J/(kg.K). Bỏ qua mọi hao phí nhiệt ra môi trường và nhiệt dung của cốc.
+Tìm $t$ để nhiệt lượng khối nước đá nhận vào tan vừa đủ hết hoàn toàn (làm tròn kết quả đến chữ số hàng phần mười).
 Đáp án: 79,5
 Lời giải: Để khối nước đá ở $0^{{^\circ}}C$ nhận nhiệt lượng và tan vừa đủ hết hoàn toàn thành nước lỏng ở $0^{{^\circ}}C$, nhiệt độ cân bằng của hệ là $t_{cb} = 0^{{^\circ}}C$.
 Áp dụng phương trình cân bằng nhiệt: $m\lambda = mc(t - 0) \Rightarrow t = \frac{\lambda}{c} = \frac{3,34.10^{5}}{4200} \approx 79,5^{{^\circ}}C$
 Đáp án: 79,5
 
-Câu 2. Nếu học sinh đó thay đổi thí nghiệm bằng cách sử dụng lượng nước lỏng ban đầu ở nhiệt độ $40\mspace{6mu}^{{^\circ}}C$ (khối lượng vẫn bằng $m$). Sau khi hệ đạt trạng thái cân bằng nhiệt, tỉ số giữa khối lượng nước và khối lượng nước đá còn lại bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 2. Nội dung câu 1 và 2: Một học sinh thả một khối nước đá có khối lượng $m$ đang ở nhiệt độ $0\mspace{6mu}^{{^\circ}}C$ vào một cốc cách nhiệt chứa một lượng nước lỏng cũng có khối lượng đúng bằng $m$ nhưng đang ở nhiệt độ $t\mspace{6mu}(^{{^\circ}}C)$. Biết nhiệt nóng chảy riêng của nước đá là $\lambda = 3,34.10^{5}$ J/kg và nhiệt dung riêng của nước là $c = 4200$ J/(kg.K). Bỏ qua mọi hao phí nhiệt ra môi trường và nhiệt dung của cốc.
+Nếu học sinh đó thay đổi thí nghiệm bằng cách sử dụng lượng nước lỏng ban đầu ở nhiệt độ $40\mspace{6mu}^{{^\circ}}C$ (khối lượng vẫn bằng $m$). Sau khi hệ đạt trạng thái cân bằng nhiệt, tỉ số giữa khối lượng nước và khối lượng nước đá còn lại bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 3
 Lời giải: Vì nhiệt độ ban đầu của nước lỏng là $40^{{^\circ}}C < 79,5^{{^\circ}}C$ nên nước đá chỉ tan một phần, nhiệt độ cân bằng của hệ bằng $0^{{^\circ}}C$.
 Gọi $\Delta m$ là khối lượng nước đá đã tan, ta có phương trình cân bằng nhiệt:
@@ -200,9 +202,9 @@ Sau khi cân bằng nhiệt, khối lượng nước lỏng và khối lượng 
 $$m_{nước} = m + \Delta m = \frac{251}{167}m,\ m_{đá} = m - \Delta m = \frac{83}{167}m$$
 Tỉ số giữa khối lượng nước và khối lượng nước đá còn lại là: $\frac{m_{nước}}{m_{đá}} = \frac{251}{83} \approx 3,02$
 Đáp án: 3
-Nội dung câu 3 và 4: Một xilanh nằm ngang, bên trong chứa một lượng khí lí tưởng xác định. Ban đầu khí ở nhiệt độ $27^{o}C$, pittông nằm cân bằng ở vị trí cách đáy xilanh một khoảng 30,0 cm và áp suất khí lúc này bằng áp suất khí quyển $p_{0} = 1,00.10^{5}$ Pa. Cho $T(K) = t(\ ^{o}C) + 273$.
 
-Câu 3. Người ta nung nóng khối khí đến nhiệt độ $127^{o}C$ nhưng giữ pittông cố định ở vị trí ban đầu. Áp suất khí trong xilanh lúc này là $p_{1} = y.10^{5}$ Pa. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 3. Nội dung câu 3 và 4: Một xilanh nằm ngang, bên trong chứa một lượng khí lí tưởng xác định. Ban đầu khí ở nhiệt độ $27^{o}C$, pittông nằm cân bằng ở vị trí cách đáy xilanh một khoảng 30,0 cm và áp suất khí lúc này bằng áp suất khí quyển $p_{0} = 1,00.10^{5}$ Pa. Cho $T(K) = t(\ ^{o}C) + 273$.
+Người ta nung nóng khối khí đến nhiệt độ $127^{o}C$ nhưng giữ pittông cố định ở vị trí ban đầu. Áp suất khí trong xilanh lúc này là $p_{1} = y.10^{5}$ Pa. Tìm $y$ (làm tròn kết quả đến chữ số hàng phần trăm).
 Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h10.png
 Đáp án: 1,33
 Lời giải: Nhiệt độ tuyệt đối ban đầu và lúc sau là $T_{0} = 27 + 273 = 300\ K$ và $T_{1} = 127 + 273 = 400\ K$.
@@ -211,7 +213,8 @@ Vì pittông được giữ cố định nên quá trình là đẳng tích.
 $\Rightarrow p_{1} = p_{0}\frac{T_{1}}{T_{0}} = 1,00.10^{5}.\frac{400}{300} = \frac{4}{3}.10^{5} \approx 1,33.10^{5}\ Pa$
 Đáp án: 1,33
 
-Câu 4. Sau đó, người ta vẫn giữ nhiệt độ ở mức $127^{o}C$ nhưng mở van xả bớt một lượng khí ra ngoài, đồng thời dịch chuyển pittông đến vị trí mới cách đáy 36,0 cm để áp suất khí trong xilanh trở về giá trị ban đầu. Khối lượng khí đã xả ra ngoài chiếm bao nhiêu phần trăm khối lượng khí ban đầu trong xilanh (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 4. Nội dung câu 3 và 4: Một xilanh nằm ngang, bên trong chứa một lượng khí lí tưởng xác định. Ban đầu khí ở nhiệt độ $27^{o}C$, pittông nằm cân bằng ở vị trí cách đáy xilanh một khoảng 30,0 cm và áp suất khí lúc này bằng áp suất khí quyển $p_{0} = 1,00.10^{5}$ Pa. Cho $T(K) = t(\ ^{o}C) + 273$.
+Sau đó, người ta vẫn giữ nhiệt độ ở mức $127^{o}C$ nhưng mở van xả bớt một lượng khí ra ngoài, đồng thời dịch chuyển pittông đến vị trí mới cách đáy 36,0 cm để áp suất khí trong xilanh trở về giá trị ban đầu. Khối lượng khí đã xả ra ngoài chiếm bao nhiêu phần trăm khối lượng khí ban đầu trong xilanh (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 10
 Lời giải: Gọi $S$ là tiết diện trong của xilanh.
 Ở trạng thái ban đầu: $p_{0} = 1,00.10^{5}\ Pa$, $V_{0} = S\mathcal{l}_{0}$ ($\mathcal{l}_{0} = 30,0\ cm$), $T_{0} = 300\ K$.
@@ -219,16 +222,17 @@ Lời giải: Gọi $S$ là tiết diện trong của xilanh.
 Từ phương trình Clapeyron $pV = nRT \Rightarrow m \propto n = \frac{pV}{RT}$, tỉ số giữa khối lượng khí còn lại $m_{2}$ và khối lượng khí ban đầu $m_{0}$ là: $\frac{m_{2}}{m_{0}} = \frac{p_{2}V_{2}/T_{2}}{p_{0}V_{0}/T_{0}} = \frac{\mathcal{l}_{2}}{\mathcal{l}_{0}}.\frac{T_{0}}{T_{2}} = \frac{36,0}{30,0}.\frac{300}{400} = 0,9 = 90\%$
 Phần trăm khối lượng khí đã xả ra ngoài so với khối lượng khí ban đầu là $100\% - 90\% = 10\%$.
 Đáp án: 10
-Nội dung câu 5 và 6: Để xác định độ lớn cảm ứng từ của từ trường Trái Đất tại một địa phương, một nhóm học sinh sử dụng một khung dây dẫn phẳng hình chữ nhật gồm 100 vòng dây, diện tích mỗi vòng là $600\mspace{6mu}\text{c}\text{m}^{2}$. Cho khung dây quay đều với tốc độ góc 15,0 rad/s quanh một trục cố định nằm ngang, đi qua tâm và song song với hai cạnh đối diện của khung. Trong khung dây xuất hiện một suất điện động cảm ứng có giá trị hiệu dụng là 2,12 mV. Biết rằng ban đầu, mặt phẳng khung dây nằm ngang; trục khung dây trùng với thành phần nằm ngang của từ trường Trái Đất. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hướng chếch xuống dưới và hợp với phương ngang một góc $40,0^{{^\circ}}$.
 
-Câu 5. Từ thông cực đại gửi qua mỗi vòng dây có độ lớn bằng $x.10^{- 5}$ (Wb). Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).
+Câu 5. Nội dung câu 5 và 6: Để xác định độ lớn cảm ứng từ của từ trường Trái Đất tại một địa phương, một nhóm học sinh sử dụng một khung dây dẫn phẳng hình chữ nhật gồm 100 vòng dây, diện tích mỗi vòng là $600\mspace{6mu}\text{c}\text{m}^{2}$. Cho khung dây quay đều với tốc độ góc 15,0 rad/s quanh một trục cố định nằm ngang, đi qua tâm và song song với hai cạnh đối diện của khung. Trong khung dây xuất hiện một suất điện động cảm ứng có giá trị hiệu dụng là 2,12 mV. Biết rằng ban đầu, mặt phẳng khung dây nằm ngang; trục khung dây trùng với thành phần nằm ngang của từ trường Trái Đất. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hướng chếch xuống dưới và hợp với phương ngang một góc $40,0^{{^\circ}}$.
+Từ thông cực đại gửi qua mỗi vòng dây có độ lớn bằng $x.10^{- 5}$ (Wb). Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).
 Đáp án: 0,2
 Lời giải: Vì trục quay nằm ngang của khung dây trùng với thành phần nằm ngang ${\overrightarrow{B}}_{x}$ của từ trường Trái Đất nên thành phần ${\overrightarrow{B}}_{x}$ luôn song song với mặt phẳng khung dây và không gây ra từ thông biến thiên. Chỉ có thành phần thẳng đứng ${\overrightarrow{B}}_{y} = Bsin40,0^{{^\circ}}$ vuông góc với trục quay mới tạo ra từ thông cực đại qua mỗi vòng dây là $\Phi_{01} = B_{y}S$. Suất điện động hiệu dụng trong khung dây gồm $N = 100$ vòng quay với tốc độ góc $\omega = 15,0\ rad/s$ là:
 $$E = \frac{E_{0}}{\sqrt{2}} = \frac{N\omega\Phi_{01}}{\sqrt{2}} \Rightarrow \Phi_{01} = \frac{E\sqrt{2}}{N\omega} = \frac{2,12.10^{- 3}.\sqrt{2}}{100.15,0} \approx 0,2.10^{- 5}\ Wb$$
 Đáp án: 0,2
 Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h11.png
 
-Câu 6. Độ lớn cảm ứng từ của từ trường Trái Đất tại nơi đó bằng bao nhiêu microtesla ($\mu T$) (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 6. Nội dung câu 5 và 6: Để xác định độ lớn cảm ứng từ của từ trường Trái Đất tại một địa phương, một nhóm học sinh sử dụng một khung dây dẫn phẳng hình chữ nhật gồm 100 vòng dây, diện tích mỗi vòng là $600\mspace{6mu}\text{c}\text{m}^{2}$. Cho khung dây quay đều với tốc độ góc 15,0 rad/s quanh một trục cố định nằm ngang, đi qua tâm và song song với hai cạnh đối diện của khung. Trong khung dây xuất hiện một suất điện động cảm ứng có giá trị hiệu dụng là 2,12 mV. Biết rằng ban đầu, mặt phẳng khung dây nằm ngang; trục khung dây trùng với thành phần nằm ngang của từ trường Trái Đất. Tại nơi làm thí nghiệm, từ trường Trái Đất được coi là đều, các đường sức từ hướng chếch xuống dưới và hợp với phương ngang một góc $40,0^{{^\circ}}$.
+Độ lớn cảm ứng từ của từ trường Trái Đất tại nơi đó bằng bao nhiêu microtesla ($\mu T$) (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 51,8
 Lời giải: Với diện tích mỗi vòng dây $S = 600{\ cm}^{2} = 0,06{\ m}^{2}$, thành phần thẳng đứng của cảm ứng từ Trái Đất tại nơi làm thí nghiệm là: $B_{y} = \frac{\Phi_{01}}{S} = \frac{2,12.10^{- 3}.\sqrt{2}}{100.15,0.0,06} \approx 3,331.10^{- 5}\ T = 33,31\ \mu T$
 Do các đường sức từ hợp với phương ngang một góc $40,0^{{^\circ}}$ nên $B_{y} = Bsin40,0^{{^\circ}}$. Độ lớn cảm ứng từ của từ trường Trái Đất tại địa phương đó là: $B = \frac{B_{y}}{sin40,0^{{^\circ}}} = \frac{33,31}{sin40,0^{{^\circ}}} \approx 51,8\ \mu T$

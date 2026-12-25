@@ -203,26 +203,28 @@ $Q_{ích} = mc_{n}\Delta t = 700.4,2.30 = 88200\ J$.
 Công suất nhiệt có ích của điện trở sưởi: $P_{ích} = H.P = 0,75.420 = 315\ W$.
 Thời gian đun cần thiết: $\tau = \frac{Q_{ích}}{P_{ích}} = \frac{88200}{315} = 280\ s$.
 Đáp án: 280
-Nội dung câu 3 và 4: Một bình dưỡng khí của thợ lặn có dung tích không đổi $V = 12\ lít$, ban đầu chứa không khí ở áp suất khí quyển $p_{0} = 1,0\ atm$ và nhiệt độ $27\ ^{{^\circ}}C$. Người ta dùng một máy bơm tay có dung tích mỗi lần bơm là $V_{0} = 0,4\ lít$ để hút không khí ở điều kiện $1,0\ atm$, $27\ ^{{^\circ}}C$ và nén vào bình (coi nhiệt độ khí trong bình luôn giữ ở $27\ ^{{^\circ}}C$ trong suốt quá trình bơm). Biết khối lượng riêng của nước biển là $\rho = 1000{\ kg/m}^{3}$ và $g = 10{\ m/s}^{2}$.
-Hình: de/hinh/thaythanh-a23-h9.png
 
-Câu 3. Cần thực hiện tối thiểu bao nhiêu lần bơm để áp suất khí trong bình đạt $5,0\ atm$?
+Câu 3. Nội dung câu 3 và 4: Một bình dưỡng khí của thợ lặn có dung tích không đổi $V = 12\ lít$, ban đầu chứa không khí ở áp suất khí quyển $p_{0} = 1,0\ atm$ và nhiệt độ $27\ ^{{^\circ}}C$. Người ta dùng một máy bơm tay có dung tích mỗi lần bơm là $V_{0} = 0,4\ lít$ để hút không khí ở điều kiện $1,0\ atm$, $27\ ^{{^\circ}}C$ và nén vào bình (coi nhiệt độ khí trong bình luôn giữ ở $27\ ^{{^\circ}}C$ trong suốt quá trình bơm). Biết khối lượng riêng của nước biển là $\rho = 1000{\ kg/m}^{3}$ và $g = 10{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a23-h9.png
+Cần thực hiện tối thiểu bao nhiêu lần bơm để áp suất khí trong bình đạt $5,0\ atm$?
 Đáp án: 120
 Lời giải: Áp dụng định luật Boyle cho toàn bộ lượng khí trước và sau $N$ lần bơm ở cùng nhiệt độ $27\ ^{{^\circ}}C$:
 $p_{0}(V + NV_{0}) = p_{1}V \Rightarrow 12 + N.0,4 = 5,0.12 \Rightarrow 0,4N = 48 \Rightarrow N = 120$.
 Đáp án: 120
 
-Câu 4. Sau khi bơm xong đến $5,0\ atm$ ở $27\ ^{{^\circ}}C$, thợ lặn mang bình (van đang khóa kín) lặn xuống độ sâu $h = 30\ m$ dưới mặt biển, nơi nhiệt độ nước là $7\ ^{{^\circ}}C$. Khi khí trong bình cân bằng nhiệt với nước biển, độ chênh lệch áp suất giữa khí bên trong bình và nước biển bên ngoài bình là bao nhiêu $atm$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 4. Nội dung câu 3 và 4: Một bình dưỡng khí của thợ lặn có dung tích không đổi $V = 12\ lít$, ban đầu chứa không khí ở áp suất khí quyển $p_{0} = 1,0\ atm$ và nhiệt độ $27\ ^{{^\circ}}C$. Người ta dùng một máy bơm tay có dung tích mỗi lần bơm là $V_{0} = 0,4\ lít$ để hút không khí ở điều kiện $1,0\ atm$, $27\ ^{{^\circ}}C$ và nén vào bình (coi nhiệt độ khí trong bình luôn giữ ở $27\ ^{{^\circ}}C$ trong suốt quá trình bơm). Biết khối lượng riêng của nước biển là $\rho = 1000{\ kg/m}^{3}$ và $g = 10{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a23-h9.png
+Sau khi bơm xong đến $5,0\ atm$ ở $27\ ^{{^\circ}}C$, thợ lặn mang bình (van đang khóa kín) lặn xuống độ sâu $h = 30\ m$ dưới mặt biển, nơi nhiệt độ nước là $7\ ^{{^\circ}}C$. Khi khí trong bình cân bằng nhiệt với nước biển, độ chênh lệch áp suất giữa khí bên trong bình và nước biển bên ngoài bình là bao nhiêu $atm$ (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 0,7
 Lời giải: Khi lặn xuống độ sâu $h = 30\ m$ ($T_{2} = 7 + 273 = 280\ K$, $T_{1} = 27 + 273 = 300\ K$), thể tích bình không đổi nên: $p_{2} = p_{1}\frac{T_{2}}{T_{1}} = 5,0.\frac{280}{300} = \frac{14}{3}\ atm$.
 Áp suất thủy tĩnh của nước biển tại độ sâu $30\ m$:
 $p_{ngoài} = p_{0} + \frac{\rho gh}{101325} = 1,0 + \frac{1000.10.30}{101325} \approx 3,96\ atm$.
 Hiệu áp suất: $\Delta p = p_{2} - p_{ngoài} = \frac{14}{3} - 3,96 \approx 0,7\ atm$.
 Đáp án: 0,7
-Nội dung câu 5 và 6: Một hệ thống phanh điện từ thử nghiệm gồm khung chữ U đặt cố định trên mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với mặt phẳng nằm ngang. Hai thanh ray song song cách nhau $l = 0,8\ m$ có điện trở không đáng kể, hai đầu trên nối với một điện trở tải $R = 0,3\ \Omega$. Toàn bộ khung đặt trong từ trường đều $\overrightarrow{B}$ vuông góc với mặt phẳng khung, có độ lớn $B = 0,5\ T$. Thanh kim loại $MN$ khối lượng $m = 0,4\ kg$, điện trở $r = 0,1\ \Omega$ đặt ngang trên hai thanh ray và trượt không ma sát xuống dưới từ trạng thái nghỉ. Lấy $g = 10{\ m/s}^{2}$.
-Hình: de/hinh/thaythanh-a23-h10.png
 
-Câu 5. Khi thanh $MN$ đạt đến trạng thái trượt đều ổn định, tốc độ của thanh là bao nhiêu $m/s$?
+Câu 5. Nội dung câu 5 và 6: Một hệ thống phanh điện từ thử nghiệm gồm khung chữ U đặt cố định trên mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với mặt phẳng nằm ngang. Hai thanh ray song song cách nhau $l = 0,8\ m$ có điện trở không đáng kể, hai đầu trên nối với một điện trở tải $R = 0,3\ \Omega$. Toàn bộ khung đặt trong từ trường đều $\overrightarrow{B}$ vuông góc với mặt phẳng khung, có độ lớn $B = 0,5\ T$. Thanh kim loại $MN$ khối lượng $m = 0,4\ kg$, điện trở $r = 0,1\ \Omega$ đặt ngang trên hai thanh ray và trượt không ma sát xuống dưới từ trạng thái nghỉ. Lấy $g = 10{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a23-h10.png
+Khi thanh $MN$ đạt đến trạng thái trượt đều ổn định, tốc độ của thanh là bao nhiêu $m/s$?
 Đáp án: 5
 Lời giải: Khi thanh $MN$ chuyển động với tốc độ $v$, suất điện động cảm ứng xuất hiện trên thanh là $|e_{c}| = Blv$, dòng điện cảm ứng chạy qua mạch kín là $I = \frac{Blv}{R + r}$.
 Thanh trượt đều khi lực từ cản trở chuyển động cân bằng với thành phần trọng lực dọc mặt phẳng nghiêng:
@@ -231,7 +233,9 @@ Suy ra $v = \frac{mgsin30^{{^\circ}}(R + r)}{B^{2}l^{2}} = \frac{0,4.10.0,5.(0,3
 Đáp án: 5
 Hình: de/hinh/thaythanh-a23-h15.png
 
-Câu 6. Khi thanh $MN$ đang trượt đều ở câu trên, công suất tỏa nhiệt trên điện trở tải $R$ là bao nhiêu $W$?
+Câu 6. Nội dung câu 5 và 6: Một hệ thống phanh điện từ thử nghiệm gồm khung chữ U đặt cố định trên mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với mặt phẳng nằm ngang. Hai thanh ray song song cách nhau $l = 0,8\ m$ có điện trở không đáng kể, hai đầu trên nối với một điện trở tải $R = 0,3\ \Omega$. Toàn bộ khung đặt trong từ trường đều $\overrightarrow{B}$ vuông góc với mặt phẳng khung, có độ lớn $B = 0,5\ T$. Thanh kim loại $MN$ khối lượng $m = 0,4\ kg$, điện trở $r = 0,1\ \Omega$ đặt ngang trên hai thanh ray và trượt không ma sát xuống dưới từ trạng thái nghỉ. Lấy $g = 10{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a23-h10.png
+Khi thanh $MN$ đang trượt đều ở câu trên, công suất tỏa nhiệt trên điện trở tải $R$ là bao nhiêu $W$?
 Đáp án: 7,5
 Lời giải: $I = \frac{Blv}{R + r} = \frac{0,5.0,8.5}{0,3 + 0,1} = 5$ A
 Công suất tỏa nhiệt trên điện trở tải $R$ là: $P_{R} = I^{2}R = 5^{2}.0,3 = 7,5\ W$.

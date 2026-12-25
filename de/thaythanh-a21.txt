@@ -203,17 +203,19 @@ Lời giải: **TH1:** Tăng 2 lần và tăng 3 lần
 **TH3:** Tăng 2 lần và giảm 3 lần
 **TH4:** Giảm 2 lần và tăng 3 lần
 Đáp án: 4
-Nội dung Câu 5 và 6: Hai thanh ray dẫn điện song song đặt thẳng đứng nằm trong mặt phẳng trang giấy (như Hình H1), cách nhau $l = 2m$, đầu trên nối với điện trở $R = 6\Omega$. Thanh kim loại $MN$ có khối lượng $m = 0,9kg$ và điện trở $r = 4\Omega$ trượt không ma sát, luôn tiếp xúc tốt với hai ray. Từ trường đều bên dưới đường $OO'$ hướng vuông góc với mặt phẳng trang giấy. Thả thanh từ trạng thái đứng yên phía trên $OO'$, đồ thị $v(t)$ thu được như Hình H2. Lấy $g = 10m/s^{2}$.
-Hình: de/hinh/thaythanh-a21-h6.png
 
-Câu 5. Độ lớn cảm ứng từ $B$ của từ trường đều bằng bao nhiêu tesla (T)?
+Câu 5. Nội dung Câu 5 và 6: Hai thanh ray dẫn điện song song đặt thẳng đứng nằm trong mặt phẳng trang giấy (như Hình H1), cách nhau $l = 2m$, đầu trên nối với điện trở $R = 6\Omega$. Thanh kim loại $MN$ có khối lượng $m = 0,9kg$ và điện trở $r = 4\Omega$ trượt không ma sát, luôn tiếp xúc tốt với hai ray. Từ trường đều bên dưới đường $OO'$ hướng vuông góc với mặt phẳng trang giấy. Thả thanh từ trạng thái đứng yên phía trên $OO'$, đồ thị $v(t)$ thu được như Hình H2. Lấy $g = 10m/s^{2}$.
+Hình: de/hinh/thaythanh-a21-h6.png
+Độ lớn cảm ứng từ $B$ của từ trường đều bằng bao nhiêu tesla (T)?
 Đáp án: 1,5
 Lời giải: $F_{t} = iBl = \frac{eBl}{R + r} = B^{2}l^{2}v/(R + r)$
 Trong giai đoạn chuyển động đều với $v = 10m/s$, lực từ cân bằng với trọng lực:
 $F_{t} = P \Rightarrow \frac{B^{2}l^{2}v}{R + r} = mg \Rightarrow B = \sqrt{\frac{mg(R + r)}{l^{2}v}} = \sqrt{\frac{0,9.10.(6 + 4)}{2^{2}.10}} = 1,5T$.
 Đáp án: 1,5
 
-Câu 6. Từ thời điểm $t = 1s$ đến $t = 3s$, nhiệt lượng tỏa ra trên điện trở $R$ bằng bao nhiêu jun (J)?
+Câu 6. Nội dung Câu 5 và 6: Hai thanh ray dẫn điện song song đặt thẳng đứng nằm trong mặt phẳng trang giấy (như Hình H1), cách nhau $l = 2m$, đầu trên nối với điện trở $R = 6\Omega$. Thanh kim loại $MN$ có khối lượng $m = 0,9kg$ và điện trở $r = 4\Omega$ trượt không ma sát, luôn tiếp xúc tốt với hai ray. Từ trường đều bên dưới đường $OO'$ hướng vuông góc với mặt phẳng trang giấy. Thả thanh từ trạng thái đứng yên phía trên $OO'$, đồ thị $v(t)$ thu được như Hình H2. Lấy $g = 10m/s^{2}$.
+Hình: de/hinh/thaythanh-a21-h6.png
+Từ thời điểm $t = 1s$ đến $t = 3s$, nhiệt lượng tỏa ra trên điện trở $R$ bằng bao nhiêu jun (J)?
 Đáp án: 108
 Lời giải: Cường độ dòng điện cảm ứng khi thanh chuyển động đều là $I = \frac{Blv}{R + r} = \frac{1,5.2.10}{6 + 4} = 3A$.
 Nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian $\Delta t = 3 - 1 = 2s$ là

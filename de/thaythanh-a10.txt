@@ -208,16 +208,19 @@ Trả lời ngắn: 35
 Câu 4. Một ống thủy tinh một đầu kín dài 80 cm chứa không khí ở áp suất bằng áp suất khí quyển $p_{0} = 75$ cmHg. Ấn ống vào chậu thủy ngân theo phương thẳng đứng tới khi miệng đầu hở của ống ở dưới mặt thủy ngân 45 cm. Coi nhiệt độ của không khí trong ống không đổi. Độ cao của cột thủy ngân đi vào trong ống là bao nhiêu cm?
 Đáp án: 20
 Lời giải: Trả lời ngắn: 20
-Nội dung câu 5 và câu 6: Một lượng khí lí tưởng được chứa trong một xi-lanh đặt thẳng đứng với piston đậy kín. Piston có khối lượng không đáng kể, tiết diện là $5,0\text{ cm}^{2}$ và có thể chuyển động không ma sát trong cylinder. Các khối trụ giống nhau có cùng khối lượng $m = 0,20\text{ kg}$, có thể đặt lên trên piston như Hình b. Biết nhiệt độ, áp suất khí quyển không đổi và có giá trị lần lượt là $27\text{ }^{\circ}\text{C}$ và $1,01.10^{5}\text{ Pa.}$ Cho gia tốc trọng trường $g = 9,8\text{ m/s}^{2}$.
+
+Câu 5. Nội dung câu 5 và câu 6: Một lượng khí lí tưởng được chứa trong một xi-lanh đặt thẳng đứng với piston đậy kín. Piston có khối lượng không đáng kể, tiết diện là $5,0\text{ cm}^{2}$ và có thể chuyển động không ma sát trong cylinder. Các khối trụ giống nhau có cùng khối lượng $m = 0,20\text{ kg}$, có thể đặt lên trên piston như Hình b. Biết nhiệt độ, áp suất khí quyển không đổi và có giá trị lần lượt là $27\text{ }^{\circ}\text{C}$ và $1,01.10^{5}\text{ Pa.}$ Cho gia tốc trọng trường $g = 9,8\text{ m/s}^{2}$.
 Hình: de/hinh/thaythanh-a10-h9.png
 Hình: de/hinh/thaythanh-a10-h8.png
-
-Câu 5. Đặt lên piston một khối trụ, áp suất của khối khí trong cylinder khi piston cân bằng là $x.10^{5}\text{ Pa}$. Giá trị $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đặt lên piston một khối trụ, áp suất của khối khí trong cylinder khi piston cân bằng là $x.10^{5}\text{ Pa}$. Giá trị $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,05
 Lời giải: $p = p_{0} + \frac{mg}{S} = 1,01.10^{5} + \frac{0,2.9,8}{5.10^{- 4}} = 104920Pa \approx 1,05.10^{5}Pa$
 Trả lời ngắn: 1,05
 
-Câu 6. Một học sinh làm thí nghiệm đặt 10 khối trụ lên trên piston thì khi cân bằng thể tích giảm đi n lần. Giá trị $n$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 6. Nội dung câu 5 và câu 6: Một lượng khí lí tưởng được chứa trong một xi-lanh đặt thẳng đứng với piston đậy kín. Piston có khối lượng không đáng kể, tiết diện là $5,0\text{ cm}^{2}$ và có thể chuyển động không ma sát trong cylinder. Các khối trụ giống nhau có cùng khối lượng $m = 0,20\text{ kg}$, có thể đặt lên trên piston như Hình b. Biết nhiệt độ, áp suất khí quyển không đổi và có giá trị lần lượt là $27\text{ }^{\circ}\text{C}$ và $1,01.10^{5}\text{ Pa.}$ Cho gia tốc trọng trường $g = 9,8\text{ m/s}^{2}$.
+Hình: de/hinh/thaythanh-a10-h9.png
+Hình: de/hinh/thaythanh-a10-h8.png
+Một học sinh làm thí nghiệm đặt 10 khối trụ lên trên piston thì khi cân bằng thể tích giảm đi n lần. Giá trị $n$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,39
 Lời giải: Đẳng nhiệt ⇒ $pV = const \Rightarrow p_{0}V_{0} = \left( p_{0} + \frac{10mg}{S} \right)V \Rightarrow \frac{V_{0}}{V} = \frac{p_{0} + \frac{10mg}{S}}{p_{0}} = \frac{1,01.10^{5} + \frac{10.0,2.9,8}{5.10^{- 4}}}{1,01.10^{5}} \approx 1,39$
 Trả lời ngắn: 1,39

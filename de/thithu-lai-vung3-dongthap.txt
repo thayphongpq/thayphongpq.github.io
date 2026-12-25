@@ -1,0 +1,232 @@
+ĐỀ THI THỬ TN THPT 2027 - VẬT LÍ - TRƯỜNG LAI VUNG 3 - ĐỒNG THÁP
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Khi hai vật tiếp xúc nhau, sự truyền năng lượng nhiệt dừng lại khi
+A. hai vật có cùng thể tích.
+B. hai vật có cùng khối lượng.
+*C. hai vật có cùng nhiệt độ.
+D. hai vật có cùng nội năng.
+Lời giải: Khi hai vật tiếp xúc nhau, quá trình truyền nhiệt dừng lại khi hai vật đạt trạng thái cân bằng nhiệt, tức là có cùng nhiệt độ. **Chọn C**
+
+Câu 2. Nhiệt độ không tuyệt đối (0 K) tương ứng với nhiệt độ bao nhiêu trên thang Celsius?
+A. 0 °C.
+*B. -273 °C.
+C. 273 °C.
+D. -100 °C.
+Lời giải: Nhiệt độ không tuyệt đối ($0\text{~K}$) tương ứng với $- 273^{\circ}\text{C}$ (chính xác là $- 273,15^{\circ}\text{C}$) trên thang nhiệt độ Celsius. **Chọn B**
+
+Câu 3. Nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn là
+A. 0 °C.
+B. 37 °C.
+*C. 100 °C.
+D. 273 °C.
+Lời giải: Ở áp suất tiêu chuẩn, nước tinh khiết sôi ở nhiệt độ $100^{\circ}\text{C}$. **Chọn C**
+
+Câu 4. Để đổi giá trị nhiệt độ từ thang Celsius (°C) sang thang Kelvin (K), ta thực hiện phép tính nào?
+*A. Lấy nhiệt độ theo thang Celsius cộng thêm 273,15.
+B. Lấy nhiệt độ theo thang Celsius trừ đi 273,15.
+C. Lấy 273,15 trừ đi nhiệt độ theo thang Celsius.
+D. Nhân nhiệt độ theo thang Celsius với 273,15.
+Lời giải: Công thức chuyển đổi từ thang Celsius sang thang Kelvin là $T\left( \text{K} \right) = t\left( \ ^{o}\text{C} \right) + 273,15$. **Chọn A**
+
+Câu 5. Trong quá trình người ta thực hiện công để nén khí, đồng thời khí truyền nhiệt ra môi trường xung quanh, phát biểu nào sau đây về quy ước dấu của các đại lượng trong biểu thức $\Delta U = A + Q$ là đúng?
+*A. Công khí nhận mang giá trị dương $(A > 0)$, nhiệt lượng khí tỏa ra mang giá trị âm $(Q < 0)$.
+B. Công khí nhận mang giá trị âm $(A < 0)$, nhiệt lượng khí tỏa ra mang giá trị dương $(Q > 0)$.
+C. Cả công và nhiệt lượng đều mang giá trị dương $(A > 0,Q > 0)$.
+D. Cả công và nhiệt lượng đều mang giá trị âm $(A < 0,Q < 0)$.
+Lời giải: Theo biểu thức $\Delta U = A + Q$, người ta thực hiện công nén khí nên khí nhận công ($A > 0$) và khí truyền nhiệt ra môi trường nên khí tỏa nhiệt ($Q < 0$). **Chọn A**
+
+Câu 6. Biểu thức của Định luật I của nhiệt động lực học là
+*A. $\Delta U = Q + A$.
+B. $\Delta U = Q - A$.
+C. $Q = A + \Delta U$.
+D. $A = Q + \Delta U$.
+Lời giải: Biểu thức của Định luật I nhiệt động lực học là $\Delta U = Q + A$. **Chọn A**
+
+Câu 7. Quy ước về dấu nào sau đây đúng với biểu thức $\Delta U = Q + A$?
+A. $Q > 0$: Hệ nhận công.
+B. $Q < 0$: Hệ nhận nhiệt lượng.
+*C. $A > 0$: Hệ nhận công.
+D. $A < 0$: Hệ nhận nhiệt lượng.
+Lời giải: Trong biểu thức $\Delta U = Q + A$, quy ước $A > 0$ ứng với trường hợp hệ nhận công từ bên ngoài. **Chọn C**
+
+Câu 8. Trường hợp nào sau đây làm tăng nội năng của vật bằng hình thức thực hiện công?
+A. Hơ nóng thanh sắt trên bếp than.
+B. Phơi củi khô dưới ánh nắng mặt trời.
+*C. Cọ xát hai bàn tay vào nhau làm tay nóng lên.
+D. Thả miếng kim loại nóng vào cốc nước lạnh.
+Lời giải: Cọ xát hai bàn tay vào nhau làm tay nóng lên là cách làm tăng nội năng bằng thực hiện công, còn các phương án A, B, D là truyền nhiệt. **Chọn C**
+
+Câu 9. Thả một viên bi thép nóng đỏ vào một cốc nước lạnh. Phát biểu nào sau đây đúng?
+A. Nội năng của viên bi tăng, nội năng của nước giảm.
+*B. Nội năng của viên bi giảm, nội năng của nước tăng.
+C. Nội năng của cả viên bi và nước đều tăng.
+D. Nội năng của cả viên bi và nước đều giảm.
+Lời giải: Viên bi thép nóng đỏ truyền nhiệt cho cốc nước lạnh nên nội năng của viên bi giảm và nội năng của nước tăng. **Chọn B**
+
+Câu 10. Nhiệt độ là đại lượng đặc trưng cho
+A. năng lượng toàn phần của vật.
+*B. mức độ chuyển động nhiệt của các phân tử cấu tạo nên vật.
+C. tổng khối lượng của các phân tử trong vật.
+D. nhiệt lượng mà vật thu vào hoặc tỏa ra trong quá trình truyền nhiệt.
+Lời giải: Nhiệt độ là đại lượng vật lí đặc trưng cho mức độ chuyển động nhiệt của các phân tử cấu tạo nên vật. **Chọn B**
+
+Câu 11. Nội năng của một vật là
+A. tổng động lượng của các phân tử cấu tạo nên vật.
+B. nhiệt lượng mà vật nhận được từ vật khác trong quá trình truyền nhiệt.
+*C. tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+D. tổng thế năng tương tác giữa các phân tử cấu tạo nên vật.
+Lời giải: Nội năng của một vật là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật. **Chọn C**
+
+Câu 12. Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để làm cho
+*A. một đơn vị khối lượng chất đó tăng thêm 1 °C (hoặc 1 K).
+B. 1 kg chất đó tăng nhiệt độ lên 100 °C.
+C. toàn bộ vật đó tăng thêm 1 °C.
+D. 1 mol chất đó chuyển thể hoàn toàn.
+Lời giải: Nhiệt dung riêng của một chất là nhiệt lượng cần thiết để làm cho một đơn vị khối lượng ($1\text{~kg}$) chất đó tăng thêm $1^{\circ}\text{C}$ (hoặc $1\text{~K}$). **Chọn A**
+
+Câu 13. Hai cách làm thay đổi nội năng của một vật phổ biến là
+*A. thực hiện công và truyền nhiệt.
+B. gia nhiệt và làm lạnh.
+C. nén khí và dãn khí.
+D. thay đổi thể tích và thay đổi áp suất.
+Lời giải: Hai hình thức làm thay đổi nội năng của một vật là thực hiện công và truyền nhiệt. **Chọn A**
+
+Câu 14. Mô hình động học phân tử không bao gồm nội dung nào sau đây?
+A. Các chất được cấu tạo từ các hạt riêng biệt gọi là phân tử.
+B. Các phân tử chuyển động không ngừng.
+C. Nhiệt độ của vật càng cao thì các phân tử chuyển động càng nhanh.
+*D. Giữa các phân tử chỉ tồn tại lực hút, không có lực đẩy.
+Lời giải: Giữa các phân tử luôn tồn tại đồng thời cả lực hút và lực đẩy, do đó phát biểu chỉ tồn tại lực hút là sai. **Chọn D**
+
+Câu 15. Khi chất lỏng đang sôi ở áp suất tiêu chuẩn, nếu tiếp tục cung cấp nhiệt lượng thì nhiệt độ của chất lỏng sẽ
+A. tăng lên liên tục.
+B. giảm xuống.
+*C. không thay đổi.
+D. lúc tăng lúc giảm.
+Lời giải: Trong suốt quá trình chất lỏng đang sôi ở áp suất tiêu chuẩn, nhiệt độ của chất lỏng giữ không đổi dù tiếp tục được cung cấp nhiệt. **Chọn C**
+
+Câu 16. Hiện tượng nào sau đây là hiện tượng ngưng tụ?
+A. Tuyết tan vào mùa xuân.
+*B. Giọt sương đọng trên lá cây vào buổi sáng sớm.
+C. Nước trong ao hồ bị cạn dần vào mùa hè.
+D. Băng tan ở hai cực Trái Đất.
+Lời giải: Giọt sương đọng trên lá cây vào buổi sáng sớm là sự chuyển thể từ hơi nước sang nước lỏng (ngưng tụ). **Chọn B**
+
+Câu 17. Ở thể khí, các phân tử
+A. ở rất gần nhau và sắp xếp có trật tự.
+*B. ở rất xa nhau và chuyển động hoàn toàn hỗn loạn.
+C. chỉ dao động quanh vị trí cân bằng cố định.
+D. có lực liên kết rất mạnh.
+Lời giải: Ở thể khí, khoảng cách giữa các phân tử rất lớn và chúng chuyển động hoàn toàn hỗn loạn. **Chọn B**
+
+Câu 18. Khoảng cách giữa các phân tử trong chất rắn
+A. rất lớn so với kích thước phân tử.
+*B. nhỏ hơn rất nhiều so với trong chất khí.
+C. bằng khoảng cách giữa các phân tử trong chất khí.
+D. biến đổi liên tục và rất nhanh.
+Lời giải: Các phân tử chất rắn xếp sát nhau nên khoảng cách giữa chúng nhỏ hơn rất nhiều so với trong chất khí. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho các phát biểu về thang nhiệt độ và sự truyền nhiệt lượng:
+a) Nhiệt độ là đại lượng đặc trưng cho độ nóng, lạnh của một vật. (Đ)
+b) Nhiệt lượng truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn. (S)
+c) Ở nhiệt độ 0 K, động năng chuyển động nhiệt của các phân tử bằng 0. (Đ)
+d) Một vật có nhiệt độ 25 °C sẽ tương ứng với 298 K trong thang Kelvin. (Đ)
+Lời giải: a) Đúng: Nhiệt độ là đại lượng đặc trưng cho mức độ nóng, lạnh của một vật.
+b) Sai: Nhiệt lượng tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn, không phụ thuộc vào vật nào có nội năng lớn hơn.
+c) Đúng: Tại $0\text{~K}$, các phân tử ngừng chuyển động nhiệt nên động năng chuyển động nhiệt bằng 0.
+d) Đúng: Đổi sang thang Kelvin: $T = 25 + 273 = 298\text{~K}$.
+
+Câu 2. Xét cấu trúc và sự chuyển thể của chất rắn, chất lỏng và chất khí:
+a) Các phân tử trong chất rắn dao động quanh vị trí cân bằng cố định. (Đ)
+b) Khoảng cách giữa các phân tử trong chất lỏng nhỏ hơn nhiều so với trong chất khí. (Đ)
+c) Quá trình một chất chuyển từ thể lỏng sang thể khí chỉ xảy ra ở nhiệt độ sôi gọi là sự bay hơi. (S)
+d) Sự nóng chảy là quá trình chuyển từ thể rắn sang thể lỏng và quá trình này luôn cần cung cấp nhiệt lượng. (Đ)
+Lời giải: a) Đúng: Các hạt trong chất rắn liên kết chặt chẽ và chỉ dao động quanh vị trí cân bằng cố định.
+b) Đúng: Khoảng cách phân tử ở thể lỏng nhỏ hơn nhiều so với thể khí
+c) Sai: Sự chuyển từ thể lỏng sang thể khí chỉ xảy ra ở nhiệt độ sôi gọi là sự sôi, còn sự bay hơi xảy ra ở mọi nhiệt độ.
+d) Đúng: Quá trình nóng chảy chuyển từ thể rắn sang thể lỏng luôn là quá trình thu nhiệt lượng.
+
+Câu 3. Một nhóm học sinh tìm hiểu về sự thay đổi nội năng của một lượng khí lý tưởng chứa trong một xi lanh có piston di động và lập kế hoạch thực nghiệm như sau:
+(I) Vấn đề nghiên cứu: Mối liên hệ giữa công, nhiệt lượng và độ biến thiên nội năng của khí trong xi lanh theo Nguyên lý I Nhiệt động lực học $(\Delta U = A + Q)$.
+(II) Giả thuyết: Nội năng của chất khí có thể biến thiên thông qua hai hình thức là thực hiện công và truyền nhiệt.
+(III) Tiến trình thí nghiệm:
+Bước 1: Giữ cố định piston, cung cấp nhiệt lượng Q cho khối khí trong xi lanh (quá trình đẳng tích).
+Bước 2: Dùng tay ấn mạnh piston xuống để nén khí nhanh, đồng thời tiếp tục truyền nhiệt lượng $Q^{'}$ cho khối khí.
+Bước 3: Thả tay để khối khí tự dãn nở đẩy piston dịch chuyển ra ngoài và tỏa nhiệt ra môi trường xung quanh.
+Các phát biểu:
+a) Ở Bước 1, do thể tích của khối khí không đổi nên khí không thực hiện công và cũng không nhận công $(A = 0)$, độ biến thiên nội năng bằng nhiệt lượng mà khí nhận được $(\Delta U = Q)$. (Đ)
+b) Ở Bước 2, khí nhận công từ ngoại lực nén và nhận nhiệt lượng từ nguồn nhiệt nên theo quy ước dấu của Nguyên lý I Nhiệt động lực học thì $A > 0$ và $Q^{'} > 0$. (Đ)
+c) Ở Bước 3, khối khí dãn nở tự do làm piston dịch chuyển ra ngoài chứng tỏ khí đang nhận công từ môi trường $(A > 0)$. (S)
+d) Trong toàn bộ quá trình, nếu khí vừa thực hiện công lên bên ngoài vừa tỏa nhiệt ra môi trường thì nội năng của khối khí chắc chắn giảm $(\Delta U < 0)$. (Đ)
+Lời giải: a) Đúng: Ở Bước 1, giữ cố định piston nên quá trình đẳng tích ($A = 0$), suy ra $\Delta U = Q$.
+b) Đúng: Ở Bước 2, khối khí bị nén (nhận công, $A > 0$) và được truyền thêm nhiệt (nhận nhiệt, $Q' > 0$).
+c) Sai: Ở Bước 3, khối khí tự dãn nở đẩy piston ra ngoài nghĩa là khí thực hiện công ($A < 0$).
+d) Đúng: Khi khí vừa thực hiện công ($A < 0$) vừa tỏa nhiệt ($Q < 0$), ta có $\Delta U = A + Q < 0$ nên nội năng chắc chắn giảm.
+
+Câu 4. Một nhóm học sinh tìm hiểu về quá trình chuyển thể của nước (từ thể rắn sang thể lỏng rồi sang thể khí) và đo các đại lượng nhiệt của nước bằng bộ dụng cụ thực hành và thực hiện các nội dung sau:
+(I) Vấn đề nghiên cứu: Sự phụ thuộc của nhiệt độ khối nước theo thời gian đun và việc xác định nhiệt nóng chảy riêng, nhiệt hóa hơi riêng của nước.
+(II) Giả thuyết: Trong suốt thời gian diễn ra quá trình nóng chảy (ở 0 °C) và quá trình sôi/hóa hơi (ở 100 °C), dù tiếp tục cung cấp nhiệt lượng nhưng nhiệt độ của nước sẽ không thay đổi; nhiệt lượng cung cấp chỉ dùng để làm đứt gãy các liên kết giữa các phân tử để chuyển thể.
+(III) Tiến trình thí nghiệm: Cho một khối lượng nước đá xác định m ở 0 °C vào cốc đun. Dùng bếp điện có công suất P không đổi đun liên tục: ban đầu làm nước đá nóng chảy hoàn toàn thành nước lỏng ở 0 °C, sau đó đun cho nước tăng nhiệt độ lên 100 °C và tiếp tục đun cho nước hóa hơi hoàn toàn. Dùng cảm biến nhiệt độ và đồng hồ đo thời gian để ghi nhận đồ thị nhiệt độ theo thời gian T(t).
+(IV) Kết quả thí nghiệm: Trên đồ thị T(t) xuất hiện hai đoạn nằm ngang song song với trục thời gian: đoạn thứ nhất ứng với nhiệt độ 0 °C trong khoảng thời gian $\Delta t_{1}$ (nóng chảy) và đoạn thứ hai ứng với nhiệt độ 100 °C trong khoảng thời gian $\Delta t_{2}$ (hóa hơi), với $\Delta t_{2} > \Delta t_{1}$.
+Dựa vào tiến trình nghiên cứu và kiến thức đã học ở Chương 1 (Vật lí nhiệt), hãy xét tính ĐÚNG hoặc SAI của các mệnh đề sau:
+a) Trong các khoảng thời gian xảy ra quá trình nóng chảy và hóa hơi, nhiệt lượng mà khối nước nhận được từ bếp làm tăng động năng trung bình của các phân tử nước. (S)
+b) Nhiệt nóng chảy riêng $\lambda$ và nhiệt hóa hơi riêng L của nước được tính từ kết quả thí nghiệm theo các công thức lần lượt là $\lambda = P\Delta t_{1}/m$ và $L = P\Delta t_{2}/m$ (bỏ qua hao phí nhiệt ra môi trường). (Đ)
+c) Kết quả thí nghiệm ở bước (IV) hoàn toàn ủng hộ và xác nhận giả thuyết nghiên cứu ở bước (II). (Đ)
+d) Vì thời gian hóa hơi $\Delta t_{2}$ lớn hơn thời gian nóng chảy $\Delta t_{1}$, nên nhiệt hóa hơi riêng của nước lớn hơn nhiệt nóng chảy riêng của nước $(L > \lambda)$. (Đ)
+Lời giải: a) Sai: Trong lúc nóng chảy và hóa hơi, nhiệt độ không đổi nên động năng trung bình của phân tử không đổi; nhiệt lượng nhận vào chỉ làm tăng thế năng phân tử để bứt gãy liên kết.
+b) Đúng: Khi bỏ qua hao phí, nhiệt lượng bếp tỏa ra là $Q = P\Delta t$, suy ra $\lambda = \frac{P\Delta t_{1}}{m}$ và $L = \frac{P\Delta t_{2}}{m}$.
+c) Đúng: Hai đoạn thẳng nằm ngang trên đồ thị $T(t)$ ở $0^{\circ}\text{C}$ và $100^{\circ}\text{C}$ chứng minh nhiệt độ không đổi khi chuyển thể, xác nhận giả thuyết ở bước (II).
+d) Đúng: Với cùng công suất $P$ và khối lượng $m$, do $\Delta t_{2} > \Delta t_{1}$ nên $L > \lambda$.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Nội dung câu 1 và 2: Một lượng khí lý tưởng được đựng trong xi lanh có piston dịch chuyển được. Trong một quy trình thí nghiệm, người ta thực hiện truyền nhiệt và theo dõi sự thực hiện công của khối khí đối với môi trường bên ngoài:
+Giai đoạn 1: Cung cấp cho khối khí một nhiệt lượng 260 J, làm khí dãn nở và thực hiện một công 150 J đẩy piston.
+Giai đoạn 2: Tiếp tục truyền cho khối khí một nhiệt lượng 1000 J, làm khối khí dãn nở đẩy piston và ghi nhận nội năng của khí giai đoạn này tăng thêm 450 J.
+Độ biến thiên nội năng của khối khí trong Giai đoạn 1 bằng bao nhiêu kilôjun (kJ)? (kết quả làm tròn đến chữ số hàng phần trăm)
+Đáp án: 0,11
+Lời giải: Trong Giai đoạn 1, khối khí nhận nhiệt lượng $Q_{1} = 260\text{~J}$ và thực hiện công đẩy piston nên $A_{1} = - 150\text{~J}$.
+Độ biến thiên nội năng của khối khí là $\Delta U_{1} = A_{1} + Q_{1} = - 150 + 260 = 110\text{~J} = 0,11\text{~kJ}$.
+Đáp án: 0,11
+
+Câu 2. Nội dung câu 1 và 2: Một lượng khí lý tưởng được đựng trong xi lanh có piston dịch chuyển được. Trong một quy trình thí nghiệm, người ta thực hiện truyền nhiệt và theo dõi sự thực hiện công của khối khí đối với môi trường bên ngoài:
+Giai đoạn 1: Cung cấp cho khối khí một nhiệt lượng 260 J, làm khí dãn nở và thực hiện một công 150 J đẩy piston.
+Giai đoạn 2: Tiếp tục truyền cho khối khí một nhiệt lượng 1000 J, làm khối khí dãn nở đẩy piston và ghi nhận nội năng của khí giai đoạn này tăng thêm 450 J.
+Công mà khối khí đã thực hiện ra môi trường bên ngoài trong Giai đoạn 2 bằng bao nhiêu kilôjun (kJ)? (kết quả làm tròn đến chữ số hàng phần trăm)
+Đáp án: 0,55
+Lời giải: Trong Giai đoạn 2, khối khí nhận nhiệt lượng $Q_{2} = 1000\text{~J}$ và nội năng tăng $\Delta U_{2} = 450\text{~J}$.
+Từ hệ thức $\Delta U_{2} = A_{2} + Q_{2} \Rightarrow 450 = A_{2} + 1000 \Rightarrow A_{2} = - 550\text{~J = } - \text{0,55 k}$J
+Đáp án: 0,55
+
+Câu 3. Nội dung câu 3 và 4: Để phục vụ công tác thí nghiệm trong phòng học có nhiệt độ 28°C, một nhóm học sinh tiến hành đun nóng chảy hoàn toàn 2 kg đá (đã được đưa về đúng nhiệt độ nóng chảy của nó). Biết nhiệt nóng chảy riêng của loại đá này là 260 kJ/kg.
+Giá trị nhiệt độ của phòng học đo được ở trên tương ứng với $x.10^{2}$ Kelvin (K). Tìm $x?$ (kết quả làm tròn đến chữ số hàng phần trăm)
+Đáp án: 3,01
+Lời giải: Nhiệt độ của phòng học theo thang Kelvin là $T = t + 273 = 28 + 273 = 301\text{~K}$
+Đáp án: 3,01
+
+Câu 4. Nội dung câu 3 và 4: Để phục vụ công tác thí nghiệm trong phòng học có nhiệt độ 28°C, một nhóm học sinh tiến hành đun nóng chảy hoàn toàn 2 kg đá (đã được đưa về đúng nhiệt độ nóng chảy của nó). Biết nhiệt nóng chảy riêng của loại đá này là 260 kJ/kg.
+Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn lượng đá trên là bao nhiêu mêgajun (MJ)? (kết quả làm tròn đến chữ số hàng phần trăm)
+Đáp án: 0,52
+Lời giải: Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn $m = 2\text{~kg}$ đá ở nhiệt độ nóng chảy là $Q = m\lambda = 2.260 = 520\text{~kJ} = 0,52\text{~MJ}$.
+Đáp án: 0,52
+
+Câu 5. Nội dung câu 5 và 6: Để chuẩn bị bài thực hành đo nhiệt dung riêng và nhiệt nóng chảy, giáo viên giao cho học sinh hai nhiệm vụ thực nghiệm:
+Nhiệm vụ 1: Làm nóng chảy hoàn toàn 0,5 kg nước đá đang ở 0 °C thành nước ở 0 °C (biết nhiệt nóng chảy riêng của nước đá là $\lambda = 3,34.10^{5}\text{ }J/kg$ ).
+Nhiệm vụ 2: Dùng một bếp điện có công suất ghi 1000 W và hiệu suất đun 80% để đun 1 kg nước từ nhiệt độ 20 °C đến khi bắt đầu sôi (100 °C). Cho biết nhiệt dung riêng của nước là $c = 4200\text{ }J/(kg \cdot K)$.
+Nhiệt lượng cần cung cấp cho khối nước đá nóng chảy hoàn toàn ở Nhiệm vụ 1 bằng bao nhiêu mêgajun (MJ)? (kết quả làm tròn đến hàng phần trăm)
+Đáp án: 0,17
+Lời giải: Nhiệt lượng cần để làm nóng chảy hoàn toàn $0,5\text{~kg}$ nước đá ở $0^{\circ}\text{C}$ là
+$Q = m_{1}.\lambda = 0,5.3,34.10^{5} = 1,67.10^{5}\text{~J} = 0,167\text{~MJ} \approx 0,17\text{~MJ}$.
+Đáp án: 0,17
+
+Câu 6. Nội dung câu 5 và 6: Để chuẩn bị bài thực hành đo nhiệt dung riêng và nhiệt nóng chảy, giáo viên giao cho học sinh hai nhiệm vụ thực nghiệm:
+Nhiệm vụ 1: Làm nóng chảy hoàn toàn 0,5 kg nước đá đang ở 0 °C thành nước ở 0 °C (biết nhiệt nóng chảy riêng của nước đá là $\lambda = 3,34.10^{5}\text{ }J/kg$ ).
+Nhiệm vụ 2: Dùng một bếp điện có công suất ghi 1000 W và hiệu suất đun 80% để đun 1 kg nước từ nhiệt độ 20 °C đến khi bắt đầu sôi (100 °C). Cho biết nhiệt dung riêng của nước là $c = 4200\text{ }J/(kg \cdot K)$.
+Thời gian cần thiết để bếp điện đun khối nước trong Nhiệm vụ 2 đến khi bắt đầu sôi là $x.10^{3}$ giây (s). Tìm x?
+Đáp án: 0,42
+Lời giải: Nhiệt lượng có ích cần để đun $1\text{~kg}$ nước từ $20^{\circ}\text{C}$ lên $100^{\circ}\text{C}$ là
+$Q_{\text{ích}} = m_{2}c\Delta t = 1.4200.(100 - 20) = 336000\text{~J}$.
+Thời gian đun là $t = \frac{Q_{\text{ích}}}{P \cdot H} = \frac{336000}{1000.0,8} = 420\text{~s} = 0,42.10^{3}\text{~s}$, suy ra $x = 0,42$.
+Đáp án: 0,42

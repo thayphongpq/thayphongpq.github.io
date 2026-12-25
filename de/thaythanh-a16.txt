@@ -201,14 +201,15 @@ Câu 2. Một bình chứa 8 g khí lí tưởng có áp suất ${2.10}^{5}\text
 Lời giải: $p = \frac{1}{3}Dv_{c}^{2} \Rightarrow 2.10^{5} = \frac{1}{3}D.300^{2} \Rightarrow D = \frac{20}{3}kg/m^{3}$
 $V = \frac{m}{D} = \frac{8.10^{- 3}}{20/3} = 1,2.10^{- 3}m^{3} = 1,2l$
 Trả lời ngắn: 1,2
-Nội dung câu 3 và 4: Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen ( $\left. \ O_{2} \right)$ và loại bỏ Carbon dioxide $\left( {CO}_{2} \right)$ để hàm lượng $O_{2}$ và ${CO}_{2}$ không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 555 lít $O_{2}$ và thải ra 455 lít ${CO}_{2}$ ở áp suất $1,{01.10}^{5}\text{ }Pa$ và nhiệt độ 27,0°C, khối lượng mol của ${CO}_{2}$ là 44,0 g/mol.
 
-Câu 3. Trung bình trong mỗi ngày một thuyền viên trên tàu tiêu thụ bao nhiêu mol khí $O_{2}$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 3. Nội dung câu 3 và 4: Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen ( $\left. \ O_{2} \right)$ và loại bỏ Carbon dioxide $\left( {CO}_{2} \right)$ để hàm lượng $O_{2}$ và ${CO}_{2}$ không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 555 lít $O_{2}$ và thải ra 455 lít ${CO}_{2}$ ở áp suất $1,{01.10}^{5}\text{ }Pa$ và nhiệt độ 27,0°C, khối lượng mol của ${CO}_{2}$ là 44,0 g/mol.
+Trung bình trong mỗi ngày một thuyền viên trên tàu tiêu thụ bao nhiêu mol khí $O_{2}$ (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 22,5
 Lời giải: $n_{O_{2}} = \frac{pV_{O_{2}}}{RT} = \frac{1,01.10^{5}.555.10^{- 3}}{8,31.(27 + 273)} \approx 22,5mol$
 Trả lời ngắn: 22,5
 
-Câu 4. Để loại bỏ ${CO}_{2}$, người ta sử dụng hệ thống lọc chứa hóa chất chuyên dụng. Biết rằng mỗi kilôgam hóa chất có khả năng hấp thụ tối đa 15 mol CO$_{2}$. Trong một ngày, khối lượng hóa chất tối thiểu cần để xử lý toàn bộ lượng CO$_{2}$ do 25 thuyền viên thải ra là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 4. Nội dung câu 3 và 4: Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen ( $\left. \ O_{2} \right)$ và loại bỏ Carbon dioxide $\left( {CO}_{2} \right)$ để hàm lượng $O_{2}$ và ${CO}_{2}$ không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 555 lít $O_{2}$ và thải ra 455 lít ${CO}_{2}$ ở áp suất $1,{01.10}^{5}\text{ }Pa$ và nhiệt độ 27,0°C, khối lượng mol của ${CO}_{2}$ là 44,0 g/mol.
+Để loại bỏ ${CO}_{2}$, người ta sử dụng hệ thống lọc chứa hóa chất chuyên dụng. Biết rằng mỗi kilôgam hóa chất có khả năng hấp thụ tối đa 15 mol CO$_{2}$. Trong một ngày, khối lượng hóa chất tối thiểu cần để xử lý toàn bộ lượng CO$_{2}$ do 25 thuyền viên thải ra là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 30,7
 Lời giải: $n_{CO_{2}} = \frac{pV_{CO_{2}}}{RT} = \frac{1,01.10^{5}.455.10^{- 3}}{8,31.(27 + 273)} \approx 18,4mol$
 $m_{hc} = \frac{25n_{CO_{2}}}{15} = \frac{25.18,4}{15} \approx 30,7kg$

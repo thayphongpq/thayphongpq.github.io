@@ -211,15 +211,16 @@ Câu 4. Khoảng thời gian giữa hai lần liên tiếp cường độ dòng 
 Đáp án: 0,01
 Lời giải: Tần số dòng điện xoay chiều trong gia đình Việt Nam là 50 Hz
 Trả lời ngắn: 0,01
-Nội dung câu 5 và 6: Một dây dẫn dài 50 cm mang dòng điện được đặt vuông góc với một từ trường có $B = 5mT$.
 Hình: de/hinh/thaythanh-a18-h15.png
 
-Câu 5. Nếu trong mỗi giây có $10^{18}$ electron đi qua tiết diện thẳng của dây dẫn thì cường độ dòng điện là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 5. Nội dung câu 5 và 6: Một dây dẫn dài 50 cm mang dòng điện được đặt vuông góc với một từ trường có $B = 5mT$.
+Nếu trong mỗi giây có $10^{18}$ electron đi qua tiết diện thẳng của dây dẫn thì cường độ dòng điện là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,16
 Lời giải: Đáp án: 0,16
 Hình: de/hinh/thaythanh-a18-h16.png
 
-Câu 6. Độ lớn lực từ tác dụng lên dây dẫn là bao nhiêu mN (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 6. Nội dung câu 5 và 6: Một dây dẫn dài 50 cm mang dòng điện được đặt vuông góc với một từ trường có $B = 5mT$.
+Độ lớn lực từ tác dụng lên dây dẫn là bao nhiêu mN (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 0,4
 Lời giải: Đáp án: 0,4
 Hình: de/hinh/thaythanh-a18-h17.png

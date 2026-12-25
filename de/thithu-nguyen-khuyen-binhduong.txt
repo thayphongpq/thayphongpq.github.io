@@ -29,16 +29,17 @@ B. Dao động quanh vị trí cân bằng cố định.
 C. Dao động quanh vị trí cân bằng thay đổi.
 D. Sắp xếp một cách rất trật tự, chặt chẽ.
 Lời giải: Các phân tử chất khí có khoảng cách lớn và lực tương tác rất yếu nên chuyển động hỗn loạn, không ngừng về mọi phía. **Chọn A**
-Nội dung câu 5 và 6: Trên vỏ các bình xịt, bình sơn nén khí thường có cảnh báo không để bình ở nơi có nhiệt độ cao. Xét khối khí lí tưởng còn lại trong bình kín có dung tích không đổi khi bình bị đốt nóng (giả sử bình chưa nổ).
 
-Câu 5. Ở góc độ vi mô, nguyên nhân chính khiến áp suất khí trong bình tăng khi bị đốt nóng là
+Câu 5. Nội dung câu 5 và 6: Trên vỏ các bình xịt, bình sơn nén khí thường có cảnh báo không để bình ở nơi có nhiệt độ cao. Xét khối khí lí tưởng còn lại trong bình kín có dung tích không đổi khi bình bị đốt nóng (giả sử bình chưa nổ).
+Ở góc độ vi mô, nguyên nhân chính khiến áp suất khí trong bình tăng khi bị đốt nóng là
 A. mật độ phân tử khí trong bình tăng nhanh chóng.
 B. kích thước của các phân tử khí tăng làm chúng va chạm với thành bình nhiều hơn.
 *C. các phân tử khí chuyển động nhanh hơn, làm tăng tốc độ truyền động lượng lên thành bình.
 D. lực đẩy giữa các phân tử khí tăng lên đột biến khi nhiệt độ tăng.
 Lời giải: Khi bình bị đốt nóng, nhiệt độ tăng làm các phân tử khí chuyển động nhanh hơn, khiến tần suất và độ mạnh của các va chạm vào thành bình tăng lên, tức làm tăng tốc độ truyền động lượng lên thành bình. **Chọn C**
 
-Câu 6. Xét về mặt năng lượng của khối khí trong bình trong quá trình bị đốt nóng (giả sử bình chưa nổ), phát biểu nào sau đây đúng?
+Câu 6. Nội dung câu 5 và 6: Trên vỏ các bình xịt, bình sơn nén khí thường có cảnh báo không để bình ở nơi có nhiệt độ cao. Xét khối khí lí tưởng còn lại trong bình kín có dung tích không đổi khi bình bị đốt nóng (giả sử bình chưa nổ).
+Xét về mặt năng lượng của khối khí trong bình trong quá trình bị đốt nóng (giả sử bình chưa nổ), phát biểu nào sau đây đúng?
 *A. Độ biến thiên nội năng của khối khí bằng nhiệt lượng mà khí nhận được.
 B. Nội năng của khối khí không thay đổi vì thể tích bình không đổi.
 C. Khối khí thực hiện công lên môi trường làm nóng vỏ bình.
@@ -199,13 +200,15 @@ c) Sai: Phân tử khí lí tưởng chỉ chuyển động thẳng đều giữ
 d) Sai: Va chạm của phân tử khí lí tưởng với thành bình là va chạm đàn hồi, sau va chạm phân tử bật ngược lại chứ không dừng lại.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Nhiệt dung của nhiệt lượng kế bằng bao nhiêu $J^{'}C$? (làm tròn kết quả đến chữ số hàng đơn vị).
+Câu 1. Nội dung câu 1 và 2: Hình a mô tả thí nghiệm của Joule. Một vật khối lượng 2 kg được nối với một nhiệt lượng kế chứa 400 g nước ở 298K, được thả rơi qua quãng đường 5 m. Việc nâng vật về vị trí ban đầu và thả rơi được lặp lại n lần đến khi nhiệt độ của hệ đạt 298,4 K, như Hình b. Biết 60% độ giảm thế năng trọng trường của vật trong mỗi lần rơi được chuyển hóa thành nhiệt năng làm nóng hệ. Lấy $g = 10\text{ }m/s^{2}$. Coi nhiệt lượng kế bao gồm cả bình chứa, cánh khuấy và các chi tiết bên trong; bỏ qua sự trao đổi nhiệt với môi trường.
+Nhiệt dung của nhiệt lượng kế bằng bao nhiêu $J^{'}C$? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 1320
 Lời giải: Từ đồ thị Hình b, khi nhiệt độ hệ tăng từ $298,0\text{~K}$ lên $298,4\text{~K}$ ($\Delta T = 0,4\text{~K} = 0,4^{\circ}\text{C}$), nhiệt lượng kế nhận nhiệt lượng $Q_{\text{nlk}} = 528\text{~J}$.
 Nhiệt dung của nhiệt lượng kế là: $C_{\text{nlk}} = \frac{Q_{\text{nlk}}}{\Delta T} = \frac{528}{0,4} = 1320\text{~J/}^{\circ}\text{C}$
 Đáp án: 1320
 
-Câu 2. Giá trị của n (số lần thả rơi) bằng bao nhiêu? (làm tròn kết quả đến chữ số hàng đơn vị).
+Câu 2. Nội dung câu 1 và 2: Hình a mô tả thí nghiệm của Joule. Một vật khối lượng 2 kg được nối với một nhiệt lượng kế chứa 400 g nước ở 298K, được thả rơi qua quãng đường 5 m. Việc nâng vật về vị trí ban đầu và thả rơi được lặp lại n lần đến khi nhiệt độ của hệ đạt 298,4 K, như Hình b. Biết 60% độ giảm thế năng trọng trường của vật trong mỗi lần rơi được chuyển hóa thành nhiệt năng làm nóng hệ. Lấy $g = 10\text{ }m/s^{2}$. Coi nhiệt lượng kế bao gồm cả bình chứa, cánh khuấy và các chi tiết bên trong; bỏ qua sự trao đổi nhiệt với môi trường.
+Giá trị của n (số lần thả rơi) bằng bao nhiêu? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 20
 Lời giải: Tổng nhiệt lượng mà hệ (nhiệt lượng kế và nước) nhận được để tăng nhiệt độ lên $298,4\text{~K}$ là $Q_{\text{hệ}} = 528 + 672 = 1200\text{~J}$. Trong mỗi lần vật $m = 2\text{~kg}$ rơi qua quãng đường $h = 5\text{~m}$, có $60\%$ độ giảm thế năng chuyển thành nhiệt năng làm nóng hệ nên sau $n$ lần rơi ta có:
 $$Q_{\text{h}\text{ệ}} = n.0,6mgh \Rightarrow 1200 = n.0,6.2.10.5 \Rightarrow n = 20$$

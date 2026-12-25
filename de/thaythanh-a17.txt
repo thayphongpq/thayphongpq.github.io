@@ -219,15 +219,16 @@ Câu 4. Một cuộn dây gồm $100$ vòng dây có điện trở $20\text{ }\O
 Lời giải: $$e = \left| \frac{N\Delta\phi}{\Delta t} \right| = \frac{100.(0,8 - 0,4)}{0,4} = 100V$$
 $$i = \frac{e}{R} = \frac{100}{20} = 5A$$
 Đáp án: 5
-Nội dung câu 5 và 6: Do sơ suất của nhân viên kỹ thuật, một bệnh nhân đeo một chiếc vòng cổ bằng vàng có dạng vòng tròn với đường kính $d = 18\text{ }cm$ khi chụp cộng hưởng từ (MRI). Điện trở của vòng cổ là $R = 2,{26.10}^{- 4}\Omega$. Trong quá trình chụp, từ trường tạo ra bởi máy MRI có phương vuông góc với vòng cổ, độ lớn tăng đều từ 1,0T đến 1,8T trong thời gian 1,2 s.
 
-Câu 5. Từ thông qua vòng cổ tại thời điểm cảm ứng từ có độ lớn $B = 1,5\text{ }T$ là bao nhiêu mWb (kết quả được làm tròn đến hàng phần mười)?
+Câu 5. Nội dung câu 5 và 6: Do sơ suất của nhân viên kỹ thuật, một bệnh nhân đeo một chiếc vòng cổ bằng vàng có dạng vòng tròn với đường kính $d = 18\text{ }cm$ khi chụp cộng hưởng từ (MRI). Điện trở của vòng cổ là $R = 2,{26.10}^{- 4}\Omega$. Trong quá trình chụp, từ trường tạo ra bởi máy MRI có phương vuông góc với vòng cổ, độ lớn tăng đều từ 1,0T đến 1,8T trong thời gian 1,2 s.
+Từ thông qua vòng cổ tại thời điểm cảm ứng từ có độ lớn $B = 1,5\text{ }T$ là bao nhiêu mWb (kết quả được làm tròn đến hàng phần mười)?
 Đáp án: 38,2
 Lời giải: Đáp án: 38,2
 Hình: de/hinh/thaythanh-a17-h7.png
 Hình: de/hinh/thaythanh-a17-h8.png
 
-Câu 6. Công suất tỏa nhiệt trên vòng cổ do dòng điện cảm ứng gây ra trong suốt thời gian chụp MRI là bao nhiêu W (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 6. Nội dung câu 5 và 6: Do sơ suất của nhân viên kỹ thuật, một bệnh nhân đeo một chiếc vòng cổ bằng vàng có dạng vòng tròn với đường kính $d = 18\text{ }cm$ khi chụp cộng hưởng từ (MRI). Điện trở của vòng cổ là $R = 2,{26.10}^{- 4}\Omega$. Trong quá trình chụp, từ trường tạo ra bởi máy MRI có phương vuông góc với vòng cổ, độ lớn tăng đều từ 1,0T đến 1,8T trong thời gian 1,2 s.
+Công suất tỏa nhiệt trên vòng cổ do dòng điện cảm ứng gây ra trong suốt thời gian chụp MRI là bao nhiêu W (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,27
 Lời giải: Đáp án: 1,27
 Hình: de/hinh/thaythanh-a17-h9.png

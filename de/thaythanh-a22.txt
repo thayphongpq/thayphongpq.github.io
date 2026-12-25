@@ -207,11 +207,11 @@ Cường độ dòng điện cảm ứng chạy qua cuộn dây là: $I_{c} = \f
 Câu 4. Đặt điện áp xoay chiều có giá trị hiệu dụng U không đổi vào hai đầu cuộn sơ cấp của một máy biến áp lí tưởng thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là 100 V. Nếu giảm số vòng dây cuộn thứ cấp đi 100 vòng hoặc giảm số vòng dây của cuộn sơ cấp đi 100 vòng thì điện áp hiệu dụng hai đầu cuộn thứ cấp để hở tương ứng là 90 V hoặc 120 V. Giá trị của U bằng bao nhiêu V?
 Đáp án: 60
 Lời giải: Đáp án: 60
-Nội dung câu 5 và 6: Một bình nhiệt lượng kế cách nhiệt lí tưởng (bỏ qua nhiệt dung của vỏ bình) ban đầu chứa $m_{1} = 0,4\text{ kg}$ nước ở nhiệt độ $t_{1} = 25\text{°C}$. Người ta thả vào bình một cục nước đá có khối lượng $m_{2} = 0,2\text{ kg}$ ở nhiệt độ $t_{2} = - 20\text{°C}$ và chờ cho hệ đạt trạng thái cân bằng nhiệt lần thứ nhất. Sau đó, người ta bật một dây đốt nóng có công suất tỏa nhiệt không đổi $P = 420\text{ W}$ nhúng trong bình (hiệu suất truyền nhiệt cho hệ là $100\%$) trong khoảng thời gian $t = 230\text{ s}$ rồi tắt dây đốt. Cho nhiệt dung riêng của nước là $c_{\text{n}} = 4200\text{ J/(kg.K)}$, của nước đá là $c_{\text{đ}} = 2100\text{ J/(kg.K)}$, nhiệt nóng chảy riêng của nước đá là $\lambda = 3,36.10^{5}\text{ J/kg}$.
+
+Câu 5. Nội dung câu 5 và 6: Một bình nhiệt lượng kế cách nhiệt lí tưởng (bỏ qua nhiệt dung của vỏ bình) ban đầu chứa $m_{1} = 0,4\text{ kg}$ nước ở nhiệt độ $t_{1} = 25\text{°C}$. Người ta thả vào bình một cục nước đá có khối lượng $m_{2} = 0,2\text{ kg}$ ở nhiệt độ $t_{2} = - 20\text{°C}$ và chờ cho hệ đạt trạng thái cân bằng nhiệt lần thứ nhất. Sau đó, người ta bật một dây đốt nóng có công suất tỏa nhiệt không đổi $P = 420\text{ W}$ nhúng trong bình (hiệu suất truyền nhiệt cho hệ là $100\%$) trong khoảng thời gian $t = 230\text{ s}$ rồi tắt dây đốt. Cho nhiệt dung riêng của nước là $c_{\text{n}} = 4200\text{ J/(kg.K)}$, của nước đá là $c_{\text{đ}} = 2100\text{ J/(kg.K)}$, nhiệt nóng chảy riêng của nước đá là $\lambda = 3,36.10^{5}\text{ J/kg}$.
 Hình: de/hinh/thaythanh-a22-h9.png
 Hình: de/hinh/thaythanh-a22-h6.png
-
-Câu 5. Khi hệ đạt trạng thái cân bằng nhiệt lần thứ nhất (trước khi bật dây đốt), khối lượng nước lỏng có trong bình bằng bao nhiêu gam?
+Khi hệ đạt trạng thái cân bằng nhiệt lần thứ nhất (trước khi bật dây đốt), khối lượng nước lỏng có trong bình bằng bao nhiêu gam?
 Đáp án: 500
 Lời giải: Nhiệt lượng tối đa nước lỏng tỏa ra khi hạ từ $25\text{°C}$ xuống $0\text{°C}$ là
 $Q_{\text{t}\text{ỏ}\text{a}} = m_{1}c_{\text{n}}\Delta t_{1} = 0,4.4200.25 = 42000\text{ J}$.
@@ -223,7 +223,10 @@ Vậy khi cân bằng nhiệt lần thứ nhất ở $0\text{°C}$, khối lư�
 $m_{\text{l}\text{ỏ}\text{ng}} = m_{1} + \Delta m = 0,4 + 0,1 = 0,5\text{ kg} = 500\text{ g}$.
 Đáp án: 500
 
-Câu 6. Nhiệt độ cuối cùng của nước trong bình sau khi tắt dây đốt bằng bao nhiêu $\text{°C}$?
+Câu 6. Nội dung câu 5 và 6: Một bình nhiệt lượng kế cách nhiệt lí tưởng (bỏ qua nhiệt dung của vỏ bình) ban đầu chứa $m_{1} = 0,4\text{ kg}$ nước ở nhiệt độ $t_{1} = 25\text{°C}$. Người ta thả vào bình một cục nước đá có khối lượng $m_{2} = 0,2\text{ kg}$ ở nhiệt độ $t_{2} = - 20\text{°C}$ và chờ cho hệ đạt trạng thái cân bằng nhiệt lần thứ nhất. Sau đó, người ta bật một dây đốt nóng có công suất tỏa nhiệt không đổi $P = 420\text{ W}$ nhúng trong bình (hiệu suất truyền nhiệt cho hệ là $100\%$) trong khoảng thời gian $t = 230\text{ s}$ rồi tắt dây đốt. Cho nhiệt dung riêng của nước là $c_{\text{n}} = 4200\text{ J/(kg.K)}$, của nước đá là $c_{\text{đ}} = 2100\text{ J/(kg.K)}$, nhiệt nóng chảy riêng của nước đá là $\lambda = 3,36.10^{5}\text{ J/kg}$.
+Hình: de/hinh/thaythanh-a22-h9.png
+Hình: de/hinh/thaythanh-a22-h6.png
+Nhiệt độ cuối cùng của nước trong bình sau khi tắt dây đốt bằng bao nhiêu $\text{°C}$?
 Đáp án: 25
 Lời giải: Khi bật dây đốt trong $t = 230\text{ s}$, nhiệt lượng cung cấp cho hệ là $Q = Pt = 420.230 = 96600\text{ J}$. Nhiệt lượng dùng để làm tan hoàn toàn $0,1\text{ kg}$ nước đá còn lại ở $0\text{°C}$ là $Q_{\text{tan}} = 0,1.3,36.10^{5} = 33600\text{ J}$. Phần nhiệt lượng còn lại $Q_{\text{nóng}} = Q - Q_{\text{tan}} = 96600 - 33600 = 63000\text{ J}$ làm nóng toàn bộ $m = 0,4 + 0,2 = 0,6\text{ kg}$ nước từ $0\text{°C}$ lên nhiệt độ $t_{\text{cuối}} = \frac{Q_{\text{nóng}}}{mc_{\text{n}}} = \frac{63000}{0,6.4200} = 25\text{°C}$.
 Đáp án: 25

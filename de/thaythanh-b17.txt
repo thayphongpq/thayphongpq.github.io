@@ -208,28 +208,30 @@ Câu 2. Một khung dây cứng phẳng diện tích $25{\text{ }cm}^{2}$ gồm 
 Hình: de/hinh/thaythanh-b17-h9.png
 Đáp án: 1,5
 Lời giải: Trả lời ngắn: 1,5
-Nội dung câu 3 và 4: Một khung dây dẫn phẳng, kín có diện tích $2,83.10^{- 4}\text{~m}^{2}$, gồm 22 vòng dây đặt trong từ trường đều sao cho cảm ứng từ $\overrightarrow{B}$ vuông góc với mặt phẳng khung dây. Trong $0,750\text{~s}$, độ lớn cảm ứng từ của từ trường tăng đều từ $0,100\text{~T}$ đến $0,600\text{~T}$.
 Hình: de/hinh/thaythanh-b17-h24.png
 
-Câu 3. Độ lớn suất điện động cảm ứng trong khung dây là $x.10^{- 3}\text{~V}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 3. Nội dung câu 3 và 4: Một khung dây dẫn phẳng, kín có diện tích $2,83.10^{- 4}\text{~m}^{2}$, gồm 22 vòng dây đặt trong từ trường đều sao cho cảm ứng từ $\overrightarrow{B}$ vuông góc với mặt phẳng khung dây. Trong $0,750\text{~s}$, độ lớn cảm ứng từ của từ trường tăng đều từ $0,100\text{~T}$ đến $0,600\text{~T}$.
+Độ lớn suất điện động cảm ứng trong khung dây là $x.10^{- 3}\text{~V}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 4,15
 Lời giải: $\left| e_{c} \right| = \frac{|\Delta\Phi|}{\Delta t} = \frac{N.|\Delta B|.S}{\Delta t} = \frac{22.(0,6 - 0,1).2,83.10^{- 4}}{0,75} \approx 4,15.10^{- 3}\text{~V}$
 Đáp số: $4,15$
 
-Câu 4. Biết điện trở của khung dây là $0,260\ \Omega$. Nhiệt lượng tỏa ra trên khung dây trong khoảng thời gian từ trường biến thiên là $x.10^{- 5}\text{~J}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 4. Nội dung câu 3 và 4: Một khung dây dẫn phẳng, kín có diện tích $2,83.10^{- 4}\text{~m}^{2}$, gồm 22 vòng dây đặt trong từ trường đều sao cho cảm ứng từ $\overrightarrow{B}$ vuông góc với mặt phẳng khung dây. Trong $0,750\text{~s}$, độ lớn cảm ứng từ của từ trường tăng đều từ $0,100\text{~T}$ đến $0,600\text{~T}$.
+Biết điện trở của khung dây là $0,260\ \Omega$. Nhiệt lượng tỏa ra trên khung dây trong khoảng thời gian từ trường biến thiên là $x.10^{- 5}\text{~J}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 4,97
 Lời giải: $Q = \frac{e_{c}^{2}}{R} \cdot \Delta t = \frac{\left( 4,15.10^{- 3} \right)^{2}}{0,26} \cdot 0,75 \approx 4,97.10^{- 5}\text{~J}$
 Đáp số: $4,97$
-Nội dung câu 5 và 6: Một thanh kim loại có chiều dài $\mathcal{l =}25,0\text{~cm}$ chuyển động đều với tốc độ $v = 55,0\text{~cm/s}$ dọc theo hai thanh ray kim loại song song, được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống ở trong một từ trường đều có cảm ứng từ vuông góc, hướng ra khỏi mặt phẳng hình vẽ và có độ lớn $B = 0,350\text{~T}$. Thanh kim loại có điện trở là $18,0\ \Omega$, các thanh ray và dây nối có điện trở không đáng kể.
 Hình: de/hinh/thaythanh-b17-h10.png
 
-Câu 5. Cường độ dòng điện trong thanh kim loại là bao nhiêu miliampe ($\text{mA}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 5. Nội dung câu 5 và 6: Một thanh kim loại có chiều dài $\mathcal{l =}25,0\text{~cm}$ chuyển động đều với tốc độ $v = 55,0\text{~cm/s}$ dọc theo hai thanh ray kim loại song song, được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống ở trong một từ trường đều có cảm ứng từ vuông góc, hướng ra khỏi mặt phẳng hình vẽ và có độ lớn $B = 0,350\text{~T}$. Thanh kim loại có điện trở là $18,0\ \Omega$, các thanh ray và dây nối có điện trở không đáng kể.
+Cường độ dòng điện trong thanh kim loại là bao nhiêu miliampe ($\text{mA}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 2,67
 Lời giải: $\left| e_{c} \right| = B.v.\mathcal{l =}0,35.0,55.0,25 = 0,048125\text{~(V)}$
 $I_{c} = \frac{|e_{c}|}{R} = \frac{0,048125}{18} \approx {2,67.10}^{- 3}\text{~A} = 2,67\text{~mA}$
 Đáp án: $2,67\text{~mA}$
 
-Câu 6. Công suất tỏa nhiệt ở thanh kim loại là bao nhiêu milioát ($\text{mW}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 6. Nội dung câu 5 và 6: Một thanh kim loại có chiều dài $\mathcal{l =}25,0\text{~cm}$ chuyển động đều với tốc độ $v = 55,0\text{~cm/s}$ dọc theo hai thanh ray kim loại song song, được nối với nhau bằng một dây dẫn ở một đầu. Hệ thống ở trong một từ trường đều có cảm ứng từ vuông góc, hướng ra khỏi mặt phẳng hình vẽ và có độ lớn $B = 0,350\text{~T}$. Thanh kim loại có điện trở là $18,0\ \Omega$, các thanh ray và dây nối có điện trở không đáng kể.
+Công suất tỏa nhiệt ở thanh kim loại là bao nhiêu milioát ($\text{mW}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,13
 Lời giải: $$P = \frac{e_{C}^{2}}{R} = \frac{0,048125^{2}}{18} \approx 0,13.10^{- 3}\text{~W} = 0,13\text{~mW}$$
 Đáp án: $0,13\text{~mW}$

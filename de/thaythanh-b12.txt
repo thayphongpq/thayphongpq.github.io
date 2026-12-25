@@ -205,16 +205,18 @@ Câu 4. Một buồng cách nhiệt chia thành hai nửa bằng nhau. Nửa tr�
 Đáp án: 300
 Lời giải: Nội năng bảo toàn ⇒ nhiệt độ không đổi
 Trả lời ngắn: 300
-Nội dung câu 5 và 6: Hình vẽ bên dưới là đồ thị biểu diễn 4 quá trình biến đổi 4 trạng thái của một lượng khí lí tưởng xác định. Biết ở trạng thái (1) khí có nhiệt độ là 580 K và khối lượng mol là 29 gam/mol.
-Hình: de/hinh/thaythanh-b12-h6.png
 
-Câu 5. Động năng tịnh tiến trung bình của các phân tử khí ở trạng thái (3) bằng $x.10^{- 20}$ J. Hãy xác định $x$ (làm tròn kết quả đến hàng phần mười)?
+Câu 5. Nội dung câu 5 và 6: Hình vẽ bên dưới là đồ thị biểu diễn 4 quá trình biến đổi 4 trạng thái của một lượng khí lí tưởng xác định. Biết ở trạng thái (1) khí có nhiệt độ là 580 K và khối lượng mol là 29 gam/mol.
+Hình: de/hinh/thaythanh-b12-h6.png
+Động năng tịnh tiến trung bình của các phân tử khí ở trạng thái (3) bằng $x.10^{- 20}$ J. Hãy xác định $x$ (làm tròn kết quả đến hàng phần mười)?
 Đáp án: 1,2
 Lời giải: Trả lời ngắn: 1,2
 Hình: de/hinh/thaythanh-b12-h15.png
 Hình: de/hinh/thaythanh-b12-h16.png
 
-Câu 6. Trong bốn trạng thái cho trong hình vẽ thì trạng thái có tốc độ căn quân phương lớn nhất bằng bao nhiêu m/s (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 6. Nội dung câu 5 và 6: Hình vẽ bên dưới là đồ thị biểu diễn 4 quá trình biến đổi 4 trạng thái của một lượng khí lí tưởng xác định. Biết ở trạng thái (1) khí có nhiệt độ là 580 K và khối lượng mol là 29 gam/mol.
+Hình: de/hinh/thaythanh-b12-h6.png
+Trong bốn trạng thái cho trong hình vẽ thì trạng thái có tốc độ căn quân phương lớn nhất bằng bao nhiêu m/s (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 999
 Lời giải: Trả lời ngắn: 999
 Hình: de/hinh/thaythanh-b12-h17.png

@@ -176,45 +176,49 @@ c) Đúng: Giữ cố định pít-tông tại $V_{2}$ là quá trình đẳng t
 d) Sai: Công nén khí bằng diện tích dưới đường cong $p(V)$ từ $V_{1}$ đến $V_{2}$. Tại mọi thể tích trung gian, áp suất trên đường nén nhanh luôn lớn hơn trên đường nén chậm, do đó ngoại lực cần thực hiện công lớn hơn khi nén nhanh (không phụ thuộc trực tiếp vào thời gian nén).
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Khối lượng khí $N_{2}$ ban đầu có trong bình thép là bao nhiêu gam (g)? (Làm tròn kết quả đến chữ số hàng đơn vị).
+Câu 1. Nội dung câu 1 và 2: Một bình thép kín có thể tích không đổi $V = 40,0\ lít$ chứa khí lí tưởng Nitrogen ($N_{2}$, khối lượng mol $M = 28,0g/mol$) ở nhiệt độ $t_{1} = 27,0{^\circ}C$ và áp suất $p_{1} = 4,50.10^{5}Pa$. Bình được nối qua một van an toàn với một bình chân không có thể tích $V_{2} = 10,0lít$ (ban đầu van đóng). Van an toàn chỉ tự động mở cho khí tràn sang bình thứ hai khi áp suất trong bình thép vượt quá giá trị giới hạn $p_{gh} = 5,40.10^{5}Pa$ và giữ thông hai bình khi áp suất cân bằng.
+Khối lượng khí $N_{2}$ ban đầu có trong bình thép là bao nhiêu gam (g)? (Làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 202
 Lời giải: Áp dụng phương trình Clapeyron: $n_{1} = \frac{p_{1}V}{RT_{1}} = \frac{4,50.10^{5}.40,0.10^{- 3}}{8,31.(27,0 + 273)} \approx 7,2\ mol$.
 Khối lượng khí ban đầu: $m_{1} = n_{1}M \approx 7,2.28,0 \approx 202\ g$.
 Đáp án: 202
 
-Câu 2. Người ta nung nóng cả hệ thống hai bình đến nhiệt độ $t_{2} = 127{^\circ}C$. Áp suất của khí trong hệ hai bình khi đạt trạng thái cân bằng ở nhiệt độ $t_{2}$ bằng bao nhiêu kilôpascan (kPa)? (Làm tròn kết quả đến chữ số hàng đơn vị).
+Câu 2. Nội dung câu 1 và 2: Một bình thép kín có thể tích không đổi $V = 40,0\ lít$ chứa khí lí tưởng Nitrogen ($N_{2}$, khối lượng mol $M = 28,0g/mol$) ở nhiệt độ $t_{1} = 27,0{^\circ}C$ và áp suất $p_{1} = 4,50.10^{5}Pa$. Bình được nối qua một van an toàn với một bình chân không có thể tích $V_{2} = 10,0lít$ (ban đầu van đóng). Van an toàn chỉ tự động mở cho khí tràn sang bình thứ hai khi áp suất trong bình thép vượt quá giá trị giới hạn $p_{gh} = 5,40.10^{5}Pa$ và giữ thông hai bình khi áp suất cân bằng.
+Người ta nung nóng cả hệ thống hai bình đến nhiệt độ $t_{2} = 127{^\circ}C$. Áp suất của khí trong hệ hai bình khi đạt trạng thái cân bằng ở nhiệt độ $t_{2}$ bằng bao nhiêu kilôpascan (kPa)? (Làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 480
 Lời giải: Nếu van chưa mở khi nung đến $T_{2} = 127 + 273 = 400K$, áp suất bình 1 là $p' = p_{1}\frac{T_{2}}{T_{1}} = 6.10^{5}Pa > p_{gh}$, chứng tỏ van đã mở.
 Khi hai bình thông nhau đạt cân bằng ở $T_{2}$, thể tích tổng cộng là $V + V_{2} = 50,0lít$.
 $$\frac{p_{1}V}{T_{1}} = \frac{p_{2}\left( V + V_{2} \right)}{T_{2}} \Rightarrow \frac{{4,5.10}^{5}.40}{27 + 273} = \frac{p_{2}.50}{400} \Rightarrow p_{2} = {4,8.10}^{5}Pa = 480kPa$$
 Đáp án: 480
-Nội dung câu 3 và 4: Hai thanh ray dẫn điện song song, điện trở không đáng kể, đặt cách nhau $\mathcal{l =}0,50\ m$ trên một mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với phương ngang. Hai đầu trên của hai thanh ray được nối với một điện trở thuần $R = 0,40\ \Omega$. Một thanh kim loại đồng chất $MN$ có khối lượng $m = 0,16\ kg$, điện trở $r = 0,10\ \Omega$ đặt vuông góc với hai thanh ray và có thể trượt không ma sát dọc theo hai thanh ray. Toàn bộ hệ đặt trong từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên với độ lớn $B = 0,80\ T$ (hình vẽ). Thả nhẹ cho thanh $MN$ trượt từ trạng thái nghỉ dọc theo hai thanh ray. Lấy $g = 9,8{\ m/s}^{2}$.
 Hình: de/hinh/thaythanh-01-h9.png
 
-Câu 3. Khi thanh $MN$ đạt đến trạng thái chuyển động đều với tốc độ giới hạn $v_{m}$, cường độ dòng điện cảm ứng chạy qua thanh $MN$ bằng bao nhiêu ampe (A)? (Làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 3. Nội dung câu 3 và 4: Hai thanh ray dẫn điện song song, điện trở không đáng kể, đặt cách nhau $\mathcal{l =}0,50\ m$ trên một mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với phương ngang. Hai đầu trên của hai thanh ray được nối với một điện trở thuần $R = 0,40\ \Omega$. Một thanh kim loại đồng chất $MN$ có khối lượng $m = 0,16\ kg$, điện trở $r = 0,10\ \Omega$ đặt vuông góc với hai thanh ray và có thể trượt không ma sát dọc theo hai thanh ray. Toàn bộ hệ đặt trong từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên với độ lớn $B = 0,80\ T$ (hình vẽ). Thả nhẹ cho thanh $MN$ trượt từ trạng thái nghỉ dọc theo hai thanh ray. Lấy $g = 9,8{\ m/s}^{2}$.
+Khi thanh $MN$ đạt đến trạng thái chuyển động đều với tốc độ giới hạn $v_{m}$, cường độ dòng điện cảm ứng chạy qua thanh $MN$ bằng bao nhiêu ampe (A)? (Làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 2,26
 Lời giải: Vì $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên còn thanh $MN$ nằm ngang vuông góc với ray, lực từ ${\overrightarrow{F}}_{từ}$ tác dụng lên thanh $MN$ có phương nằm ngang và có độ lớn $F_{từ} = BI\mathcal{l}$.
 Khi thanh $MN$ chuyển động đều xuống dốc, hợp lực dọc theo mặt phẳng nghiêng bằng không:
 $F_{từ}cos\alpha = Psin\alpha \Rightarrow BI\mathcal{l =}mgtan\alpha \Rightarrow I = \frac{mgtan\alpha}{B\mathcal{l}} = \frac{0,16.9,8.tan30^{{^\circ}}}{0,80.0,50} \approx 2,263\ A$.
 Đáp án: 2,26
 
-Câu 4. Tính tốc độ giới hạn $v_{m}$ của thanh $MN$ theo đơn vị m/s (làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 4. Nội dung câu 3 và 4: Hai thanh ray dẫn điện song song, điện trở không đáng kể, đặt cách nhau $\mathcal{l =}0,50\ m$ trên một mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với phương ngang. Hai đầu trên của hai thanh ray được nối với một điện trở thuần $R = 0,40\ \Omega$. Một thanh kim loại đồng chất $MN$ có khối lượng $m = 0,16\ kg$, điện trở $r = 0,10\ \Omega$ đặt vuông góc với hai thanh ray và có thể trượt không ma sát dọc theo hai thanh ray. Toàn bộ hệ đặt trong từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên với độ lớn $B = 0,80\ T$ (hình vẽ). Thả nhẹ cho thanh $MN$ trượt từ trạng thái nghỉ dọc theo hai thanh ray. Lấy $g = 9,8{\ m/s}^{2}$.
+Tính tốc độ giới hạn $v_{m}$ của thanh $MN$ theo đơn vị m/s (làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 3,27
 Lời giải: Thành phần cảm ứng từ vuông góc mặt phẳng chứa hai thanh ray là $B_{\bot} = Bcos\alpha$.
 Suất điện động cảm ứng xuất hiện trong thanh $MN$ là $e_{c} = B_{\bot}\mathcal{l}v_{m} = B\mathcal{l}v_{m}cos\alpha$.
 Áp dụng định luật Ohm cho mạch kín:
 $I = \frac{e_{c}}{R + r} = \frac{B\mathcal{l}v_{m}cos\alpha}{R + r} \Rightarrow v_{m} = \frac{I(R + r)}{B\mathcal{l}cos\alpha} = \frac{2,263.(0,40 + 0,10)}{0,80.0,50.cos30^{{^\circ}}} \approx 3,27\ m/s$.
 Đáp án: 3,27
-Nội dung câu 5 và 6: Trong kĩ thuật định tuổi địa chất bằng phương pháp Kali--Argon (K--Ar), đồng vị phóng xạ $_{19}^{40}K$ có chu kì bán rã là $T = 1,25.10^{9}\ năm$. Khi phân rã, mỗi hạt nhân $_{19}^{40}K$ có hai nhánh phân rã độc lập: xác suất $89,3\%$ biến đổi thành hạt nhân $_{20}^{40}{Ca}$ (qua phân rã $\beta^{-}$) và xác suất $10,7\%$ biến đổi thành hạt nhân khí hiếm $_{18}^{40}{Ar}$ (qua quá trình bắt electron). Giả sử tại thời điểm một mẫu đá núi lửa vừa đông đặc ($t = 0$), toàn bộ khí $_{18}^{40}{Ar}$ đã thoát ra ngoài nên lượng $_{18}^{40}{Ar}$ ban đầu bằng 0; sau khi đông đặc, mẫu đá kín hoàn toàn nên giữ lại toàn bộ lượng $_{18}^{40}{Ar}$ sinh ra từ phân rã của $_{19}^{40}K$. Hiện nay, phân tích một mẫu đá cổ cho thấy tỉ số giữa số nguyên tử $_{18}^{40}{Ar}$ và số nguyên tử $_{19}^{40}K$ còn lại trong mẫu là $\frac{N_{Ar}}{N_{K}} = 0,214$.
 
-Câu 5. Tính tuổi $t$ của mẫu đá cổ trên theo đơn vị tỉ năm ($10^{9}\ năm$) (làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 5. Nội dung câu 5 và 6: Trong kĩ thuật định tuổi địa chất bằng phương pháp Kali--Argon (K--Ar), đồng vị phóng xạ $_{19}^{40}K$ có chu kì bán rã là $T = 1,25.10^{9}\ năm$. Khi phân rã, mỗi hạt nhân $_{19}^{40}K$ có hai nhánh phân rã độc lập: xác suất $89,3\%$ biến đổi thành hạt nhân $_{20}^{40}{Ca}$ (qua phân rã $\beta^{-}$) và xác suất $10,7\%$ biến đổi thành hạt nhân khí hiếm $_{18}^{40}{Ar}$ (qua quá trình bắt electron). Giả sử tại thời điểm một mẫu đá núi lửa vừa đông đặc ($t = 0$), toàn bộ khí $_{18}^{40}{Ar}$ đã thoát ra ngoài nên lượng $_{18}^{40}{Ar}$ ban đầu bằng 0; sau khi đông đặc, mẫu đá kín hoàn toàn nên giữ lại toàn bộ lượng $_{18}^{40}{Ar}$ sinh ra từ phân rã của $_{19}^{40}K$. Hiện nay, phân tích một mẫu đá cổ cho thấy tỉ số giữa số nguyên tử $_{18}^{40}{Ar}$ và số nguyên tử $_{19}^{40}K$ còn lại trong mẫu là $\frac{N_{Ar}}{N_{K}} = 0,214$.
+Tính tuổi $t$ của mẫu đá cổ trên theo đơn vị tỉ năm ($10^{9}\ năm$) (làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 1,98
 Lời giải: Tổng số hạt nhân $_{19}^{40}K$ đã phân rã sau thời gian $t$ là $\Delta N_{K} = N_{0} - N_{K} = N_{0}(1 - 2^{- t/T})$.
 Vì xác suất phân rã tạo thành $_{18}^{40}{Ar}$ là $10,7\% = 0,107$, ta có: $N_{Ar} = 0,107.\Delta N_{K}$
 Từ $\frac{N_{Ar}}{N_{K}} = \frac{0,107N_{0}\left( 1 - 2^{\frac{- t}{T}} \right)}{N_{0}.2^{\frac{- t}{T}}} = 0,107\left( 2^{\frac{t}{T}} - 1 \right)$ ⇒ $0,214 = 0,107.(2^{\frac{t}{1,25}} - 1) \Rightarrow t \approx 1,98\ tỉ\ năm$.
 Đáp án: 1,98
 
-Câu 6. Biết hiện nay khối lượng đồng vị $_{19}^{40}K$ còn lại trong mẫu đá là $m_{K} = 1,00\ mg$ và xem khối lượng mol của $_{19}^{40}K$ là $40\ g/mol$. Tính thể tích lượng khí $_{18}^{40}{Ar}$ đã tích tụ trong mẫu đá nếu đưa về điều kiện áp suất $1,00.10^{5}\ Pa$ và nhiệt độ $27{^\circ}C$ theo đơn vị ${cm}^{3}$ (làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 6. Nội dung câu 5 và 6: Trong kĩ thuật định tuổi địa chất bằng phương pháp Kali--Argon (K--Ar), đồng vị phóng xạ $_{19}^{40}K$ có chu kì bán rã là $T = 1,25.10^{9}\ năm$. Khi phân rã, mỗi hạt nhân $_{19}^{40}K$ có hai nhánh phân rã độc lập: xác suất $89,3\%$ biến đổi thành hạt nhân $_{20}^{40}{Ca}$ (qua phân rã $\beta^{-}$) và xác suất $10,7\%$ biến đổi thành hạt nhân khí hiếm $_{18}^{40}{Ar}$ (qua quá trình bắt electron). Giả sử tại thời điểm một mẫu đá núi lửa vừa đông đặc ($t = 0$), toàn bộ khí $_{18}^{40}{Ar}$ đã thoát ra ngoài nên lượng $_{18}^{40}{Ar}$ ban đầu bằng 0; sau khi đông đặc, mẫu đá kín hoàn toàn nên giữ lại toàn bộ lượng $_{18}^{40}{Ar}$ sinh ra từ phân rã của $_{19}^{40}K$. Hiện nay, phân tích một mẫu đá cổ cho thấy tỉ số giữa số nguyên tử $_{18}^{40}{Ar}$ và số nguyên tử $_{19}^{40}K$ còn lại trong mẫu là $\frac{N_{Ar}}{N_{K}} = 0,214$.
+Biết hiện nay khối lượng đồng vị $_{19}^{40}K$ còn lại trong mẫu đá là $m_{K} = 1,00\ mg$ và xem khối lượng mol của $_{19}^{40}K$ là $40\ g/mol$. Tính thể tích lượng khí $_{18}^{40}{Ar}$ đã tích tụ trong mẫu đá nếu đưa về điều kiện áp suất $1,00.10^{5}\ Pa$ và nhiệt độ $27{^\circ}C$ theo đơn vị ${cm}^{3}$ (làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 0,13
 Lời giải: Số mol đồng vị $_{19}^{40}K$ còn lại hiện nay: $n_{K} = \frac{m_{K}}{M_{K}} = \frac{1,00.10^{- 3}}{40} = 2,50.10^{- 5}\ mol$.
 Số mol khí $_{18}^{40}{Ar}$ tích tụ trong mẫu đá: $n_{Ar} = 0,214.n_{K} = 0,214.2,50.10^{- 5} = 5,35.10^{- 6}\ mol$.

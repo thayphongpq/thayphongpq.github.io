@@ -178,12 +178,14 @@ c) Đúng: Thể tích khí tăng ⇒ khí thực hiện công
 d) Sai: Nhiệt độ không đổi **⇒** nội năng không đổi mà khí thực hiện công ⇒ nhận nhiệt
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Khối lượng khí helium trong bình là bao nhiêu gam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 1. Nội dung câu 1 và 2: Một bình kín có dung tích $4.10^{- 4}\text{ m}^{3}$ chứa khí helium ở áp suất $16.10^{5}\text{ Pa}$ và nhiệt độ $27^{\circ}\text{C.}$ Khí helium trong bình ngăn cách với không khí bên ngoài bởi một đĩa van có diện tích hai mặt như nhau bằng $0,1\text{ cm}^{2}$. Biết áp suất khí quyển là $10^{5}\text{ Pa}$, khối lượng mol của khí helium là $4\text{ g/mol}$. Coi các khí là khí lí tưởng.
+Khối lượng khí helium trong bình là bao nhiêu gam (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,03
 Lời giải: Trả lời ngắn: 1,03
 Hình: de/hinh/thaythanh-a13-h4.png
 
-Câu 2. Độ lớn hợp lực của khí trong và ngoài bình tác dụng lên đĩa van bằng bao nhiêu niuton (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 2. Nội dung câu 1 và 2: Một bình kín có dung tích $4.10^{- 4}\text{ m}^{3}$ chứa khí helium ở áp suất $16.10^{5}\text{ Pa}$ và nhiệt độ $27^{\circ}\text{C.}$ Khí helium trong bình ngăn cách với không khí bên ngoài bởi một đĩa van có diện tích hai mặt như nhau bằng $0,1\text{ cm}^{2}$. Biết áp suất khí quyển là $10^{5}\text{ Pa}$, khối lượng mol của khí helium là $4\text{ g/mol}$. Coi các khí là khí lí tưởng.
+Độ lớn hợp lực của khí trong và ngoài bình tác dụng lên đĩa van bằng bao nhiêu niuton (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 15
 Lời giải: Trả lời ngắn: 15
 Hình: de/hinh/thaythanh-a13-h5.png
@@ -197,17 +199,18 @@ Trả lời ngắn: 1,2
 Câu 4. Một bóng đèn sợi đốt có thể tích $V = 2\text{ mL}$ và chứa khí nitơ. Khí nitơ có khối lượng riêng là $\rho = 1,25\text{ kg/m}^{3}$ và khối lượng mol là $M = 28\text{ g/mol}$. Tổng số phân tử khí nitơ có trong bóng đèn này là $N = x{.10}^{19}$. Giá trị của $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 5,4
 Lời giải: Trả lời ngắn: 5,4
-Nội dung câu 5 và 6: Thể tích khí lưu thông (thể tích khí hít vào hoặc thở ra khi hít thở bình thường) của một người là 0,50 l. Không khí hít vào có 78,06% thể tích là nitrogen, 20,95% thể tích là oxygen và một tỉ lệ nhỏ các loại khí khác. Khí thở ra có 16,00% thể tích là oxygen. Coi áp suất khí khi hít vào, thở ra đều bằng áp suất khí quyển, bằng 1,01.10$^{5}$Pa, nhiệt độ khí là 37$^{0}$C.
 Hình: de/hinh/thaythanh-a13-h6.png
 Hình: de/hinh/thaythanh-a13-h7.png
 Hình: de/hinh/thaythanh-a13-h8.png
 
-Câu 5. Số mol khí oxygen đã được máu hấp thụ trong mỗi lần trao đổi khí là x.10$^{-4}$ mol. Tìm x (làm tròn kết quả đến chữ số hàng phần mười).
+Câu 5. Nội dung câu 5 và 6: Thể tích khí lưu thông (thể tích khí hít vào hoặc thở ra khi hít thở bình thường) của một người là 0,50 l. Không khí hít vào có 78,06% thể tích là nitrogen, 20,95% thể tích là oxygen và một tỉ lệ nhỏ các loại khí khác. Khí thở ra có 16,00% thể tích là oxygen. Coi áp suất khí khi hít vào, thở ra đều bằng áp suất khí quyển, bằng 1,01.10$^{5}$Pa, nhiệt độ khí là 37$^{0}$C.
+Số mol khí oxygen đã được máu hấp thụ trong mỗi lần trao đổi khí là x.10$^{-4}$ mol. Tìm x (làm tròn kết quả đến chữ số hàng phần mười).
 Đáp án: 9,7
 Lời giải: Trả lời ngắn: 9,7
 Hình: de/hinh/thaythanh-a13-h9.png
 
-Câu 6. Một người đang luyện tập thể thao cần hấp thụ tối thiểu 1,20 mol oxygen trong mỗi giờ tập luyện. Nếu thành phần khí hít vào và khí thở ra vẫn như trên, thể tích khí lưu thông là 0,50 l mỗi nhịp thở, nhiệt độ và áp suất khí như đã cho, người đó cần duy trì tần số hô hấp tối thiểu bao nhiêu lần trong một phút (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 6. Nội dung câu 5 và 6: Thể tích khí lưu thông (thể tích khí hít vào hoặc thở ra khi hít thở bình thường) của một người là 0,50 l. Không khí hít vào có 78,06% thể tích là nitrogen, 20,95% thể tích là oxygen và một tỉ lệ nhỏ các loại khí khác. Khí thở ra có 16,00% thể tích là oxygen. Coi áp suất khí khi hít vào, thở ra đều bằng áp suất khí quyển, bằng 1,01.10$^{5}$Pa, nhiệt độ khí là 37$^{0}$C.
+Một người đang luyện tập thể thao cần hấp thụ tối thiểu 1,20 mol oxygen trong mỗi giờ tập luyện. Nếu thành phần khí hít vào và khí thở ra vẫn như trên, thể tích khí lưu thông là 0,50 l mỗi nhịp thở, nhiệt độ và áp suất khí như đã cho, người đó cần duy trì tần số hô hấp tối thiểu bao nhiêu lần trong một phút (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 21
 Lời giải: Số nhịp thở trong 1 phút:
 Trả lời ngắn: 21

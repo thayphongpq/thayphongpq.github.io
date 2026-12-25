@@ -64,17 +64,18 @@ B. Khối lượng.
 C. Nội năng.
 *D. Nhiệt dung riêng.
 Lời giải: Nhiệt dung riêng đặc trưng cho sự khác biệt về nhiệt lượng cần cung cấp để làm nóng các chất khác nhau có cùng khối lượng lên cùng một độ tăng nhiệt độ. **Chọn D**
-Nội dung câu 10 và 11: Đường cong làm mát của naphthalene lỏng được thể hiện ở hình bên.
 Hình: de/hinh/thithu-le-thanh-tong-hcm-h2.png
 
-Câu 10. Nhiệt độ nóng chảy của naphthalene khoảng
+Câu 10. Nội dung câu 10 và 11: Đường cong làm mát của naphthalene lỏng được thể hiện ở hình bên.
+Nhiệt độ nóng chảy của naphthalene khoảng
 A. 90 °C.
 B. $80^{\circ}C$.
 *C. $70^{\circ}C$.
 D. 60 °C.
 Lời giải: Trên đồ thị làm mát, đoạn nằm ngang BC ứng với quá trình đông đặc diễn ra ở $70^{\circ}\text{C}$, do đó nhiệt độ nóng chảy của naphthalene là $70^{\circ}\text{C}$. **Chọn C**
 
-Câu 11. Chọn phát biểu đúng:
+Câu 11. Nội dung câu 10 và 11: Đường cong làm mát của naphthalene lỏng được thể hiện ở hình bên.
+Chọn phát biểu đúng:
 A. Trong giai đoạn BC, chi có naphthalene dạng lỏng.
 B. Trong giai đoạn BC, naphthalene không cung cấp năng lượng cho môi trường xung quanh.
 C. Trong giai đoạn AB naphthalene tồn tại ở cà thể lỏng và rắn.
@@ -174,38 +175,42 @@ c) Sai: Thao tác quá nhanh hoặc kéo thả pít tông đột ngột làm áp
 d) Sai: Trong hệ tọa độ $V - t$ (nhiệt độ Celsius), đường biểu diễn đẳng áp cắt trục tung tại $V_{0} > 0$ chứ không đi qua gốc tọa độ $O(0,0)$.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Thể tích khí trong xi lanh tăng bao nhiêu mL?
+Câu 1. Nội dung câu 1 và 2: Cung cấp nhiệt lượng 2 J cho một khối khí trong một xi lanh đặt nằm ngang. Chất khí dãn nở ra đầy pít tông đi một đoạn 6 cm. Biết lực ma sát giữa pít tông và xi lanh có độ lớn là 20 N, diện tích tiết diện của pít tông là 1 cm$^{2}$. Coi pít tông chuyển động thẳng đều. Cho áp suất khí quyển $p_{o} = 10^{5}\text{ }Pa$.
+Thể tích khí trong xi lanh tăng bao nhiêu mL?
 Đáp án: 6
 Lời giải: Độ tăng thể tích của khối khí trong xi lanh là $\Delta V = Sd = 1.6 = 6\text{~cm}^{3} = 6\text{~mL}$.
 Đáp án: 6
 
-Câu 2. Độ biến thiên nội năng của khối khí là bao nhiêu Joule(J) (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 2. Nội dung câu 1 và 2: Cung cấp nhiệt lượng 2 J cho một khối khí trong một xi lanh đặt nằm ngang. Chất khí dãn nở ra đầy pít tông đi một đoạn 6 cm. Biết lực ma sát giữa pít tông và xi lanh có độ lớn là 20 N, diện tích tiết diện của pít tông là 1 cm$^{2}$. Coi pít tông chuyển động thẳng đều. Cho áp suất khí quyển $p_{o} = 10^{5}\text{ }Pa$.
+Độ biến thiên nội năng của khối khí là bao nhiêu Joule(J) (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 0,2
 Lời giải: Do pít tông chuyển động thẳng đều nên lực đẩy của khí cân bằng với lực cản của khí quyển và lực ma sát: $F = p_{0}S + F_{\text{ms}} = 10^{5}.10^{- 4} + 20 = 30\text{~N}$.
 Khối khí thực hiện công ⇒ $A = - Fd = - 30.0,06 = - 1,8\text{~J}$ và nhận nhiệt lượng $Q = 2\text{~J}$
 Suy ra độ biến thiên nội năng là $\Delta U = A + Q = - 1,8 + 2 = 0,2\text{~J}$.
 Đáp án: 0,2
-Nội dung câu 3 và 4: Đồ thị trên hệ tọa độ p-V mô tả một chu trình biến đổi của 1 mol khí lí tưởng. Trong đó, áp suất p tính bằng kPa và thể tích V tính bằng lít. Biết áp suất, thể tích của khối khí ở trạng thái (1) lần lượt là $p_{1} = 101kPa,V_{1} = 22,5\text{ }L$.
 Hình: de/hinh/thithu-le-thanh-tong-hcm-h5.png
 
-Câu 3. Nhiệt độ của khối khí ở trạng thái (1) bằng bao nhiêu Kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 3. Nội dung câu 3 và 4: Đồ thị trên hệ tọa độ p-V mô tả một chu trình biến đổi của 1 mol khí lí tưởng. Trong đó, áp suất p tính bằng kPa và thể tích V tính bằng lít. Biết áp suất, thể tích của khối khí ở trạng thái (1) lần lượt là $p_{1} = 101kPa,V_{1} = 22,5\text{ }L$.
+Nhiệt độ của khối khí ở trạng thái (1) bằng bao nhiêu Kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 273
 Lời giải: $$T_{1} = \frac{p_{1}V_{1}}{nR} = \frac{101.10^{3}.22,5.10^{- 3}}{1.8,31} \approx 273\text{~K}$$
 Đáp án: 273
 
-Câu 4. Biết nhiệt độ tuyệt đối của khối khí ở trạng thái (3) gấp 4 lần so với trạng thái (1). Áp suất khí ở trạng thái (3) bằng bao nhiêu kPa (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 4. Nội dung câu 3 và 4: Đồ thị trên hệ tọa độ p-V mô tả một chu trình biến đổi của 1 mol khí lí tưởng. Trong đó, áp suất p tính bằng kPa và thể tích V tính bằng lít. Biết áp suất, thể tích của khối khí ở trạng thái (1) lần lượt là $p_{1} = 101kPa,V_{1} = 22,5\text{ }L$.
+Biết nhiệt độ tuyệt đối của khối khí ở trạng thái (3) gấp 4 lần so với trạng thái (1). Áp suất khí ở trạng thái (3) bằng bao nhiêu kPa (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 202
 Lời giải: $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{3}V_{3}}{T_{3}} \Rightarrow p_{3} = p_{1} \cdot \frac{T_{3}}{T_{1}} \cdot \frac{V_{1}}{V_{3}} = 101.4.\frac{1}{2} = 202\text{~kPa}$.
 Đáp án: 202
-Nội dung câu 5 và 6: Một mẫu nước đá có khối lượng 100 g ở -40°C được cung cấp nhiệt bằng cách sử dụng một máy sưởi. Máy sưởi được bật tại thời điểm $t = 0$, công suất tăng tuyến tính trong 60 giây đầu tiên và sau đó nó trở nên không đổi như thể hiện trong đồ thị. Máy sưởi hoạt động liên tục trong 5 phút. Nhiệt dung riêng của nước đá và nước tương ứng là $2,1\text{ }J/(g.K)$ và $4,2\text{ }J/(g.K)$. Nhiệt nóng chảy riêng của nước đá là 336 J/g. Bỏ qua sự trao đổi nhiệt của nước với môi trường xung quanh.
 Hình: de/hinh/thithu-le-thanh-tong-hcm-h6.png
 
-Câu 5. Nhiệt lượng mẫu nước đá nhận được từ thời điểm $t_{1} = 60\text{ }s$ đến $t_{2} = 100\text{ }s$ là bao nhiêu Joule(J) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 5. Nội dung câu 5 và 6: Một mẫu nước đá có khối lượng 100 g ở -40°C được cung cấp nhiệt bằng cách sử dụng một máy sưởi. Máy sưởi được bật tại thời điểm $t = 0$, công suất tăng tuyến tính trong 60 giây đầu tiên và sau đó nó trở nên không đổi như thể hiện trong đồ thị. Máy sưởi hoạt động liên tục trong 5 phút. Nhiệt dung riêng của nước đá và nước tương ứng là $2,1\text{ }J/(g.K)$ và $4,2\text{ }J/(g.K)$. Nhiệt nóng chảy riêng của nước đá là 336 J/g. Bỏ qua sự trao đổi nhiệt của nước với môi trường xung quanh.
+Nhiệt lượng mẫu nước đá nhận được từ thời điểm $t_{1} = 60\text{ }s$ đến $t_{2} = 100\text{ }s$ là bao nhiêu Joule(J) (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 6720
 Lời giải: Từ $t_{1} = 60\text{~s}$ đến $t_{2} = 100\text{~s}$, công suất máy sưởi không đổi ở mức $P = 168\text{~W}$ nên nhiệt lượng mẫu nhận được là $Q_{12} = P\left( t_{2} - t_{1} \right) = 168.(100 - 60) = 6720\text{~J}$.
 Đáp án: 6720
 
-Câu 6. Nhiệt độ cuối cùng của mẫu khi máy sưởi tắt bằng bao nhiêu C (làm tròn kết quà đến chữ số hàng đơn vị)?
+Câu 6. Nội dung câu 5 và 6: Một mẫu nước đá có khối lượng 100 g ở -40°C được cung cấp nhiệt bằng cách sử dụng một máy sưởi. Máy sưởi được bật tại thời điểm $t = 0$, công suất tăng tuyến tính trong 60 giây đầu tiên và sau đó nó trở nên không đổi như thể hiện trong đồ thị. Máy sưởi hoạt động liên tục trong 5 phút. Nhiệt dung riêng của nước đá và nước tương ứng là $2,1\text{ }J/(g.K)$ và $4,2\text{ }J/(g.K)$. Nhiệt nóng chảy riêng của nước đá là 336 J/g. Bỏ qua sự trao đổi nhiệt của nước với môi trường xung quanh.
+Nhiệt độ cuối cùng của mẫu khi máy sưởi tắt bằng bao nhiêu C (làm tròn kết quà đến chữ số hàng đơn vị)?
 Đáp án: 14
 Lời giải: Tổng nhiệt lượng máy sưởi cung cấp trong $5\text{~phút}$ ($300\text{~s}$) bằng diện tích dưới đồ thị $P(t)$: $Q_{\text{tp}} = \frac{84 + 168}{2} \cdot 60 + 168.(300 - 60) = 47880\text{~J}$.
 Nhiệt lượng cần để $100\text{~g}$ nước đá tăng từ $- 40^{\circ}\text{C}$ lên $0^{\circ}\text{C}$ và nóng chảy hoàn toàn là

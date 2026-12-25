@@ -206,28 +206,37 @@ Trả lời ngắn: 31,4
 Câu 2. Biết độ lớn cảm ứng từ do một dây dẫn thẳng dài mang dòng điện $I$ tạo ra ở vị trí cách trục dây dẫn một khoảng $r$ là $B = 2,0.10^{- 7}.\frac{I}{r}$, với $B$ tính bằng tesla (T), $r$ tính bằng mét (m) và $I$ tính bằng ampe (A). Một dây dẫn thẳng dài mang dòng điện $10\text{ ampe}$. Độ lớn cảm ứng từ do dòng điện gây ra ở vị trí cách nó $2\text{ cm}$ lớn gấp mấy lần so với ở khoảng cách $4\text{ cm}$?
 Đáp án: 2
 Lời giải: Trả lời ngắn: 2
-Nội dung câu 3, 4, 5 và 6: Trong vật lí và kĩ thuật, người ta thường sử dụng ống dây dẫn hình trụ tạo thành bởi một dây dẫn quấn đều quanh một lõi hình trụ (thường có chiều dài lớn hơn nhiều so với đường kính tiết diện). Khi cho dòng điện không đổi cường độ I đi vào dây dẫn, thực nghiệm chứng tỏ rằng, từ trường trong lòng ống dây là đều và cảm ứng từ trong lòng ống dây được cho bởi công thức: $B = 4\pi.10^{- 7}.\frac{N}{L}.I$, trong đó N là tổng số vòng dây, L là độ dài hình trụ.
+
+Câu 3. Nội dung câu 3, 4, 5 và 6: Trong vật lí và kĩ thuật, người ta thường sử dụng ống dây dẫn hình trụ tạo thành bởi một dây dẫn quấn đều quanh một lõi hình trụ (thường có chiều dài lớn hơn nhiều so với đường kính tiết diện). Khi cho dòng điện không đổi cường độ I đi vào dây dẫn, thực nghiệm chứng tỏ rằng, từ trường trong lòng ống dây là đều và cảm ứng từ trong lòng ống dây được cho bởi công thức: $B = 4\pi.10^{- 7}.\frac{N}{L}.I$, trong đó N là tổng số vòng dây, L là độ dài hình trụ.
 Hình: de/hinh/thaythanh-b14-h17.png
 Hình: de/hinh/thaythanh-b14-h14.png
-
-Câu 3. Một ống dây hình trụ được quấn bằng dây đường kính tiết diện 0,50 mm. Các vòng dây quấn sát nhau và che kín lõi của ống. Cường độ dòng điện không đổi chạy trong dây dẫn của ống là 1,5 A. Độ lớn cảm ứng từ bên trong ống dây bằng bao nhiêu mT (làm tròn kết quả đến chữ số hàng phần trăm)?
+Một ống dây hình trụ được quấn bằng dây đường kính tiết diện 0,50 mm. Các vòng dây quấn sát nhau và che kín lõi của ống. Cường độ dòng điện không đổi chạy trong dây dẫn của ống là 1,5 A. Độ lớn cảm ứng từ bên trong ống dây bằng bao nhiêu mT (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 3,77
 Lời giải: Trả lời ngắn: 3,77
 Hình: de/hinh/thaythanh-b14-h18.png
 
-Câu 4. Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Số vòng dây bằng z.10$^{2}$.^ ^Giá trị z bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 4. Nội dung câu 3, 4, 5 và 6: Trong vật lí và kĩ thuật, người ta thường sử dụng ống dây dẫn hình trụ tạo thành bởi một dây dẫn quấn đều quanh một lõi hình trụ (thường có chiều dài lớn hơn nhiều so với đường kính tiết diện). Khi cho dòng điện không đổi cường độ I đi vào dây dẫn, thực nghiệm chứng tỏ rằng, từ trường trong lòng ống dây là đều và cảm ứng từ trong lòng ống dây được cho bởi công thức: $B = 4\pi.10^{- 7}.\frac{N}{L}.I$, trong đó N là tổng số vòng dây, L là độ dài hình trụ.
+Hình: de/hinh/thaythanh-b14-h17.png
+Hình: de/hinh/thaythanh-b14-h14.png
+Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Số vòng dây bằng z.10$^{2}$.^ ^Giá trị z bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?
 Hình: de/hinh/thaythanh-b14-h15.jpeg
 Đáp án: 167
 Lời giải: Trả lời ngắn: 167
 Hình: de/hinh/thaythanh-b14-h19.png
 
-Câu 5. Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m và có đường kính 2,5 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Cuộn dây được quấn một lớp từ dây dẫn tròn có đường kính tiết diện 6,54 mm làm bằng chất có điện trở suất 1,69.10$^{-8}$ Ωm.^ ^Điện trở của cuộn dây dẫn điện bằng bao nhiêu Ω (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 5. Nội dung câu 3, 4, 5 và 6: Trong vật lí và kĩ thuật, người ta thường sử dụng ống dây dẫn hình trụ tạo thành bởi một dây dẫn quấn đều quanh một lõi hình trụ (thường có chiều dài lớn hơn nhiều so với đường kính tiết diện). Khi cho dòng điện không đổi cường độ I đi vào dây dẫn, thực nghiệm chứng tỏ rằng, từ trường trong lòng ống dây là đều và cảm ứng từ trong lòng ống dây được cho bởi công thức: $B = 4\pi.10^{- 7}.\frac{N}{L}.I$, trong đó N là tổng số vòng dây, L là độ dài hình trụ.
+Hình: de/hinh/thaythanh-b14-h17.png
+Hình: de/hinh/thaythanh-b14-h14.png
+Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m và có đường kính 2,5 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Cuộn dây được quấn một lớp từ dây dẫn tròn có đường kính tiết diện 6,54 mm làm bằng chất có điện trở suất 1,69.10$^{-8}$ Ωm.^ ^Điện trở của cuộn dây dẫn điện bằng bao nhiêu Ω (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 66
 Lời giải: Trả lời ngắn: 66
 Hình: de/hinh/thaythanh-b14-h20.png
 Hình: de/hinh/thaythanh-b14-h21.png
 
-Câu 6. Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m và có đường kính 2,5 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Cuộn dây được quấn một lớp từ dây dẫn tròn có đường kính tiết diện 6,54 mm làm bằng chất có điện trở suất 1,69.10$^{-8}$ Ωm.^ ^Công suất tỏa nhiệt của cuộn dây dẫn điện bằng bao nhiêu kW (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 6. Nội dung câu 3, 4, 5 và 6: Trong vật lí và kĩ thuật, người ta thường sử dụng ống dây dẫn hình trụ tạo thành bởi một dây dẫn quấn đều quanh một lõi hình trụ (thường có chiều dài lớn hơn nhiều so với đường kính tiết diện). Khi cho dòng điện không đổi cường độ I đi vào dây dẫn, thực nghiệm chứng tỏ rằng, từ trường trong lòng ống dây là đều và cảm ứng từ trong lòng ống dây được cho bởi công thức: $B = 4\pi.10^{- 7}.\frac{N}{L}.I$, trong đó N là tổng số vòng dây, L là độ dài hình trụ.
+Hình: de/hinh/thaythanh-b14-h17.png
+Hình: de/hinh/thaythanh-b14-h14.png
+Máy chụp cộng hưởng từ MRI sử dụng từ trường có độ lớn cảm ứng từ là 1,5 T, có chiều dài khoảng 1,4 m và có đường kính 2,5 m. Giả sử ta mô hình hoá máy MRI hoạt động như một cuộn dây dẫn mang dòng điện. Cường độ dòng không đổi chạy qua cuộn dây là 100 A. Cuộn dây được quấn một lớp từ dây dẫn tròn có đường kính tiết diện 6,54 mm làm bằng chất có điện trở suất 1,69.10$^{-8}$ Ωm.^ ^Công suất tỏa nhiệt của cuộn dây dẫn điện bằng bao nhiêu kW (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 660
 Lời giải: Trả lời ngắn: 660
 Hình: de/hinh/thaythanh-b14-h22.png

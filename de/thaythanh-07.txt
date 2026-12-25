@@ -180,31 +180,34 @@ c) Đúng: Hệ số góc của đường thẳng là $- \lambda$, từ đó xá
 d) Sai: Tổng của hai hàm mũ $H_{1}e^{- \lambda_{1}t} + H_{2}e^{- \lambda_{2}t}$ khi lấy logarit sẽ cho đường cong (giai đoạn đầu dốc theo chất phân rã nhanh, giai đoạn sau dốc theo chất phân rã chậm), không phải một đường thẳng.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Áp suất chung của khí trong hai bình khi cân bằng bằng bao nhiêu $atm$?
+Câu 1. Nội dung câu 1 và 2: Hai bình kín A và B có thành cứng, thể tích lần lượt là $V_{A} = 4,0\ lít$ và $V_{B} = 8,0\ lít$, được nối với nhau qua một ống nhỏ có khóa K (thể tích ống nối không đáng kể, như hình vẽ). Ban đầu khóa K đóng. Bình A chứa khí $N_{2}$ ở áp suất $p_{A} = 4,0\ atm$ và nhiệt độ $T_{A} = 300\ K$. Bình B chứa cùng loại khí $N_{2}$ ở áp suất $p_{B} = 1,0\ atm$ và nhiệt độ $T_{B} = 400\ K$. Mở khóa K để khí hai bình thông nhau nhưng nhiệt độ bình A luôn được giữ không đổi ở $300\ K$ và bình B luôn được giữ không đổi ở $400\ K$.
+Áp suất chung của khí trong hai bình khi cân bằng bằng bao nhiêu $atm$?
 Đáp án: 2,2
 Lời giải: Áp dụng định luật bảo toàn số mol khí: $n_{A} + n_{B} = n'_{A} + n'_{B} \Leftrightarrow \frac{p_{A}V_{A}}{T_{A}} + \frac{p_{B}V_{B}}{T_{B}} = p\left( \frac{V_{A}}{T_{A}} + \frac{V_{B}}{T_{B}} \right)$. Thay số: $\frac{4.4}{300} + \frac{1.8}{400} = p\left( \frac{4}{300} + \frac{8}{400} \right) \Rightarrow p = \frac{22}{10} = 2,2\ atm$.
 Đáp án: 2,2
 
-Câu 2. Khối lượng khí $N_{2}$ đã chuyển từ bình A sang bình B bằng bao nhiêu phần trăm khối lượng khí ban đầu trong bình A?
+Câu 2. Nội dung câu 1 và 2: Hai bình kín A và B có thành cứng, thể tích lần lượt là $V_{A} = 4,0\ lít$ và $V_{B} = 8,0\ lít$, được nối với nhau qua một ống nhỏ có khóa K (thể tích ống nối không đáng kể, như hình vẽ). Ban đầu khóa K đóng. Bình A chứa khí $N_{2}$ ở áp suất $p_{A} = 4,0\ atm$ và nhiệt độ $T_{A} = 300\ K$. Bình B chứa cùng loại khí $N_{2}$ ở áp suất $p_{B} = 1,0\ atm$ và nhiệt độ $T_{B} = 400\ K$. Mở khóa K để khí hai bình thông nhau nhưng nhiệt độ bình A luôn được giữ không đổi ở $300\ K$ và bình B luôn được giữ không đổi ở $400\ K$.
+Khối lượng khí $N_{2}$ đã chuyển từ bình A sang bình B bằng bao nhiêu phần trăm khối lượng khí ban đầu trong bình A?
 Đáp án: 45
 Lời giải: Vì thể tích $V_{A}$ và nhiệt độ $T_{A}$ của bình A không đổi, số mol (và khối lượng) khí trong bình A tỉ lệ thuận với áp suất của nó. Phần trăm khối lượng khí đã chuyển từ bình A sang bình B là: $\frac{\Delta m_{A}}{m_{A}} = \frac{p_{A} - p}{p_{A}} = \frac{4,0 - 2,2}{4,0} = 0,45 = 45\%$.
 Đáp án: 45
-Nội dung câu 3 và 4: Một nhà máy điện hạt nhân sử dụng lò phản ứng phân hạch nhiên liệu $_{92}^{235}U$ với công suất phát điện ổn định là $P_{điện} = 1000\ MW$, hiệu suất chuyển hóa từ nhiệt năng phân hạch thành điện năng là $\eta = 32\%$. Biết trung bình mỗi hạt nhân $_{92}^{235}U$ khi phân hạch tỏa ra năng lượng $\Delta E = 200\ MeV$. Lấy khối lượng mol của $_{92}^{235}U$ là $M = 235\ g/mol$.
 
-Câu 3. Số hạt nhân $_{92}^{235}U$ bị phân hạch trong mỗi giây tại vùng tâm lò phản ứng là $x.10^{19}$ hạt. Tìm giá trị của $x$ (làm tròn kết quả đến hàng phần mười)?
+Câu 3. Nội dung câu 3 và 4: Một nhà máy điện hạt nhân sử dụng lò phản ứng phân hạch nhiên liệu $_{92}^{235}U$ với công suất phát điện ổn định là $P_{điện} = 1000\ MW$, hiệu suất chuyển hóa từ nhiệt năng phân hạch thành điện năng là $\eta = 32\%$. Biết trung bình mỗi hạt nhân $_{92}^{235}U$ khi phân hạch tỏa ra năng lượng $\Delta E = 200\ MeV$. Lấy khối lượng mol của $_{92}^{235}U$ là $M = 235\ g/mol$.
+Số hạt nhân $_{92}^{235}U$ bị phân hạch trong mỗi giây tại vùng tâm lò phản ứng là $x.10^{19}$ hạt. Tìm giá trị của $x$ (làm tròn kết quả đến hàng phần mười)?
 Đáp án: 9,8
 Lời giải: Công suất nhiệt của lò phản ứng: $P_{nhiệt} = \frac{P_{điện}}{\eta} = \frac{10^{9}}{0,32} = 3,125.10^{9}\ W$.
 Số hạt nhân phân hạch trong mỗi giây: $N_{s} = \frac{P_{nhiệt}}{\Delta E} = \frac{3,125.10^{9}}{200.1,6.10^{- 13}} \approx 9,8.10^{19}\ hạt/s$
 Đáp án: 9,8
 
-Câu 4. Nếu nhà máy vận hành liên tục ở công suất trên trong 365 ngày, khối lượng nhiên liệu $_{92}^{235}U$ nguyên chất đã tiêu thụ bằng bao nhiêu tấn (làm tròn kết quả đến hàng phần mười)?
+Câu 4. Nội dung câu 3 và 4: Một nhà máy điện hạt nhân sử dụng lò phản ứng phân hạch nhiên liệu $_{92}^{235}U$ với công suất phát điện ổn định là $P_{điện} = 1000\ MW$, hiệu suất chuyển hóa từ nhiệt năng phân hạch thành điện năng là $\eta = 32\%$. Biết trung bình mỗi hạt nhân $_{92}^{235}U$ khi phân hạch tỏa ra năng lượng $\Delta E = 200\ MeV$. Lấy khối lượng mol của $_{92}^{235}U$ là $M = 235\ g/mol$.
+Nếu nhà máy vận hành liên tục ở công suất trên trong 365 ngày, khối lượng nhiên liệu $_{92}^{235}U$ nguyên chất đã tiêu thụ bằng bao nhiêu tấn (làm tròn kết quả đến hàng phần mười)?
 Đáp án: 1,2
 Lời giải: Tổng số hạt nhân $_{92}^{235}U$ tiêu thụ trong $1\ năm$: $N = N_{s}.(365.86400) \approx 3,0797.10^{27}\ hạt$.
 Khối lượng $_{92}^{235}U$ tương ứng: $m = \frac{N}{N_{A}}.M = \frac{3,0797.10^{27}}{6,02.10^{23}}.0,235 \approx {1,2.10}^{3}\ kg \approx 1,2$ tấn.
 Đáp án: 1,2
-Nội dung câu 5 và 6: Điện năng từ một trạm phát điện xoay chiều được truyền đến nơi tiêu thụ bằng đường dây tải điện một pha có điện trở tổng cộng $R_{d} = 55\Omega$. Tại trạm phát đặt một máy biến áp lí tưởng tăng áp có tỉ số vòng dây cuộn thứ cấp và sơ cấp là $k_{1} = 10$. Điện áp hiệu dụng đặt vào cuộn sơ cấp của máy tăng áp luôn không đổi là $U_{1} = 2,2\ kV$. Tại nơi tiêu thụ đặt một máy biến áp lí tưởng hạ áp có tỉ số vòng dây không đổi. Ban đầu, công suất nơi tiêu thụ nhận được là $P_{tt} = 418\ kW$ và điện áp hiệu dụng ở đầu ra cuộn thứ cấp máy hạ áp là $U_{tt} = 220\ V$ (biết hiệu suất truyền tải luôn lớn hơn $50\%$, u và i luôn cùng pha).
 
-Câu 5. Hiệu suất truyền tải điện năng ban đầu bằng bao nhiêu phần trăm?
+Câu 5. Nội dung câu 5 và 6: Điện năng từ một trạm phát điện xoay chiều được truyền đến nơi tiêu thụ bằng đường dây tải điện một pha có điện trở tổng cộng $R_{d} = 55\Omega$. Tại trạm phát đặt một máy biến áp lí tưởng tăng áp có tỉ số vòng dây cuộn thứ cấp và sơ cấp là $k_{1} = 10$. Điện áp hiệu dụng đặt vào cuộn sơ cấp của máy tăng áp luôn không đổi là $U_{1} = 2,2\ kV$. Tại nơi tiêu thụ đặt một máy biến áp lí tưởng hạ áp có tỉ số vòng dây không đổi. Ban đầu, công suất nơi tiêu thụ nhận được là $P_{tt} = 418\ kW$ và điện áp hiệu dụng ở đầu ra cuộn thứ cấp máy hạ áp là $U_{tt} = 220\ V$ (biết hiệu suất truyền tải luôn lớn hơn $50\%$, u và i luôn cùng pha).
+Hiệu suất truyền tải điện năng ban đầu bằng bao nhiêu phần trăm?
 Đáp án: 95
 Lời giải: Điện áp hiệu dụng đầu đường dây tải điện là $U = k_{1}U_{1} = 10.2,2 = 22\ kV = 22000\ V$.
 Công suất nơi tiêu thụ: $P_{tt} = UI_{1} - I_{1}^{2}R_{d} \Rightarrow {418.10}^{3} = 22000I_{1} - 55I_{1}^{2}$
@@ -212,7 +215,8 @@ Giải ra $I_{1} = 20\ A$ hoặc $I_{1} = 380A$.$\ $Vì hiệu suất $H > 50\%$
 Hiệu suất $H = \frac{Ptt}{P_{1}} = \frac{P_{tt}}{UI_{1}} = \frac{{418.10}^{3}}{22000.20} = 0,95 = 95\%$.
 Đáp án: 95
 
-Câu 6. Giữ nguyên $U_{1}$ và hai máy biến áp. Khi công suất tiêu thụ ở nơi tiêu thụ tăng lên gấp đôi (lên mức $2P_{tt} = 836\ kW$, hiệu suất truyền tải vẫn lớn hơn $50\%$), điện áp hiệu dụng ở đầu ra cuộn thứ cấp của máy hạ áp bằng bao nhiêu $V$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 6. Nội dung câu 5 và 6: Điện năng từ một trạm phát điện xoay chiều được truyền đến nơi tiêu thụ bằng đường dây tải điện một pha có điện trở tổng cộng $R_{d} = 55\Omega$. Tại trạm phát đặt một máy biến áp lí tưởng tăng áp có tỉ số vòng dây cuộn thứ cấp và sơ cấp là $k_{1} = 10$. Điện áp hiệu dụng đặt vào cuộn sơ cấp của máy tăng áp luôn không đổi là $U_{1} = 2,2\ kV$. Tại nơi tiêu thụ đặt một máy biến áp lí tưởng hạ áp có tỉ số vòng dây không đổi. Ban đầu, công suất nơi tiêu thụ nhận được là $P_{tt} = 418\ kW$ và điện áp hiệu dụng ở đầu ra cuộn thứ cấp máy hạ áp là $U_{tt} = 220\ V$ (biết hiệu suất truyền tải luôn lớn hơn $50\%$, u và i luôn cùng pha).
+Giữ nguyên $U_{1}$ và hai máy biến áp. Khi công suất tiêu thụ ở nơi tiêu thụ tăng lên gấp đôi (lên mức $2P_{tt} = 836\ kW$, hiệu suất truyền tải vẫn lớn hơn $50\%$), điện áp hiệu dụng ở đầu ra cuộn thứ cấp của máy hạ áp bằng bao nhiêu $V$ (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 207
 Lời giải: Ban đầu, độ giảm thế trên dây $\Delta U_{1} = I_{1}R_{d} = 20.55 = 1100\ V$, nên điện áp sơ cấp máy hạ áp là $U'_{1,hạ} = 22000 - 1100 = 20900\ V$, suy ra tỉ số máy hạ áp $k_{2} = \frac{20900}{220} = 95$.
 Tương tự trên khi công suất tiêu thụ là $836\ kW$: ${836.10}^{3} = 22000I_{2} - 55I_{2}^{2}$

@@ -176,30 +176,33 @@ c) Sai: . Túi khí bị nén co lại làm giảm thể tích chìm, do đó $F
 **d)** **Đúng**. $pV = \text{nRT}$ và $F_{A} = \rho gV \Rightarrow p.F_{A} = \frac{nRT}{V}.\rho gV = nRT.\rho g$ không đổi
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Nhiệt độ ban đầu của buồng sấy nếu biểu diễn theo thang nhiệt độ Fahrenheit là bao nhiêu $\ ^{\circ}\text{F}$?
+Câu 1. Nội dung câu 1 và 2: Trong một dây chuyền sấy sơn tĩnh điện, hệ thống kiểm soát nhiệt độ ghi nhận nhiệt độ ban đầu của buồng sấy là $25^{\circ}\text{C.}$ Sau khi khởi động hệ thống gia nhiệt, nhiệt độ buồng sấy được duy trì tăng thêm một lượng $150^{\circ}\text{C}$ so với ban đầu để đạt đến mức nhiệt độ hoạt động ổn định. Biết công thức chuyển đổi giữa thang nhiệt độ Celsius ($\ ^{\circ}\text{C}$) và thang nhiệt độ Fahrenheit ($\ ^{\circ}\text{F}$) là: $t(\ ^{\circ}\text{F}) = 32 + 1,8t(\ ^{\circ}\text{C})$.
+Nhiệt độ ban đầu của buồng sấy nếu biểu diễn theo thang nhiệt độ Fahrenheit là bao nhiêu $\ ^{\circ}\text{F}$?
 Đáp án: 77
 Lời giải: $t(\ ^{\circ}\text{F}) = 32 + 1,8.25 = {77(}^{\circ}\text{F)}$
 Trả lời ngắn: 77
 
-Câu 2. Độ tăng nhiệt độ của buồng sấy trong giai đoạn gia nhiệt trên nếu tính theo thang nhiệt độ Fahrenheit là bao nhiêu $\ ^{\circ}\text{F}$?
+Câu 2. Nội dung câu 1 và 2: Trong một dây chuyền sấy sơn tĩnh điện, hệ thống kiểm soát nhiệt độ ghi nhận nhiệt độ ban đầu của buồng sấy là $25^{\circ}\text{C.}$ Sau khi khởi động hệ thống gia nhiệt, nhiệt độ buồng sấy được duy trì tăng thêm một lượng $150^{\circ}\text{C}$ so với ban đầu để đạt đến mức nhiệt độ hoạt động ổn định. Biết công thức chuyển đổi giữa thang nhiệt độ Celsius ($\ ^{\circ}\text{C}$) và thang nhiệt độ Fahrenheit ($\ ^{\circ}\text{F}$) là: $t(\ ^{\circ}\text{F}) = 32 + 1,8t(\ ^{\circ}\text{C})$.
+Độ tăng nhiệt độ của buồng sấy trong giai đoạn gia nhiệt trên nếu tính theo thang nhiệt độ Fahrenheit là bao nhiêu $\ ^{\circ}\text{F}$?
 Đáp án: 270
 Lời giải: $\mathrm{\Delta}t(\ ^{\circ}\text{F}) = 1,8.\mathrm{\Delta}t(\ ^{\circ}\text{C}) = 1,8.150 = 270^{\circ}\text{F}$
 Trả lời ngắn: 270
-Nội dung câu 3 và 4: Một học sinh muốn làm mát một chai nước uống có chứa $0,5\text{ kg}$ nước lỏng đang ở nhiệt độ ban đầu là $25\text{ }^{\circ}\text{C.}$ Học sinh này bỏ vào xô chứa chai nước một khối lượng nước đá là $m$ (trùng với khối lượng nước) đang ở nhiệt độ ban đầu là $- 10\text{ }^{\circ}\text{C.}$ Cho biết nhiệt dung riêng của nước lỏng là $c_{\text{nước}} = 4200\text{ J/kg.K}$, nhiệt dung riêng của nước đá là $c_{\text{đá}} = 2100\text{ J/kg.K}$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 3,{34.10}^{5}\text{ J/kg}$. Bỏ qua hoàn toàn sự trao đổi nhiệt của xô đựng và vỏ chai nước với môi trường bên ngoài. Nhiệt dung của chai nhựa đựng nước coi như không đáng kể.
 
-Câu 3. Nhiệt lượng tỏa ra của lượng nước trong chai khi nó hạ nhiệt độ từ $25\text{ }^{\circ}\text{C}$ xuống đến đúng $0\text{ }^{\circ}\text{C}$ bằng bao nhiêu kiloJoule ($\text{kJ}$)?
+Câu 3. Nội dung câu 3 và 4: Một học sinh muốn làm mát một chai nước uống có chứa $0,5\text{ kg}$ nước lỏng đang ở nhiệt độ ban đầu là $25\text{ }^{\circ}\text{C.}$ Học sinh này bỏ vào xô chứa chai nước một khối lượng nước đá là $m$ (trùng với khối lượng nước) đang ở nhiệt độ ban đầu là $- 10\text{ }^{\circ}\text{C.}$ Cho biết nhiệt dung riêng của nước lỏng là $c_{\text{nước}} = 4200\text{ J/kg.K}$, nhiệt dung riêng của nước đá là $c_{\text{đá}} = 2100\text{ J/kg.K}$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 3,{34.10}^{5}\text{ J/kg}$. Bỏ qua hoàn toàn sự trao đổi nhiệt của xô đựng và vỏ chai nước với môi trường bên ngoài. Nhiệt dung của chai nhựa đựng nước coi như không đáng kể.
+Nhiệt lượng tỏa ra của lượng nước trong chai khi nó hạ nhiệt độ từ $25\text{ }^{\circ}\text{C}$ xuống đến đúng $0\text{ }^{\circ}\text{C}$ bằng bao nhiêu kiloJoule ($\text{kJ}$)?
 Đáp án: 52,5
 Lời giải: $Q = m_{\text{nước}}c_{\text{nước}}\Delta t = 0,5.4200.(25 - 0) = 52500\text{~J} = 52,5\text{~kJ}$.
 Trả lời ngắn: 52,5
 
-Câu 4. Học sinh mong muốn sau khi hệ thống đạt trạng thái cân bằng nhiệt cuối cùng, toàn bộ nước lỏng và đá đều ở nhiệt độ $0\text{ }^{\circ}\text{C}$ và có đúng một nửa khối lượng nước đá ban đầu bị nóng chảy hoàn toàn. Khối lượng nước đá ban đầu cần dùng là bao nhiêu Kilogam ($\text{kg}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 4. Nội dung câu 3 và 4: Một học sinh muốn làm mát một chai nước uống có chứa $0,5\text{ kg}$ nước lỏng đang ở nhiệt độ ban đầu là $25\text{ }^{\circ}\text{C.}$ Học sinh này bỏ vào xô chứa chai nước một khối lượng nước đá là $m$ (trùng với khối lượng nước) đang ở nhiệt độ ban đầu là $- 10\text{ }^{\circ}\text{C.}$ Cho biết nhiệt dung riêng của nước lỏng là $c_{\text{nước}} = 4200\text{ J/kg.K}$, nhiệt dung riêng của nước đá là $c_{\text{đá}} = 2100\text{ J/kg.K}$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 3,{34.10}^{5}\text{ J/kg}$. Bỏ qua hoàn toàn sự trao đổi nhiệt của xô đựng và vỏ chai nước với môi trường bên ngoài. Nhiệt dung của chai nhựa đựng nước coi như không đáng kể.
+Học sinh mong muốn sau khi hệ thống đạt trạng thái cân bằng nhiệt cuối cùng, toàn bộ nước lỏng và đá đều ở nhiệt độ $0\text{ }^{\circ}\text{C}$ và có đúng một nửa khối lượng nước đá ban đầu bị nóng chảy hoàn toàn. Khối lượng nước đá ban đầu cần dùng là bao nhiêu Kilogam ($\text{kg}$) (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,28
 Lời giải: $Q = m.c_{\text{đá}}.\Delta t_{đá} + \frac{m}{2} \cdot \lambda$ ⇒ $52500 = m.2100.10 + \frac{m}{2}.{3,34.10}^{5} \Rightarrow m \approx 0,28\text{~kg}$
 Trả lời ngắn: 0,28
-Nội dung câu 5 và 6: Một nhóm kỹ sư hải dương học sử dụng một chuông lặn hình trụ, hai đáy phẳng, hở ở đáy dưới và kín ở đáy trên để thực hiện nghiên cứu dưới đáy hồ. Chuông có chiều cao $H = 4,4\text{ m}$ và diện tích tiết diện ngang $A = 0,5\text{ m}^{2}$. Ban đầu, chuông được đặt trên mặt nước, chứa đầy không khí ở áp suất khí quyển $p_{0} = 1,{0.10}^{5}\text{ Pa}$. Người ta dùng cần cẩu hạ thẳng đứng chuông xuống hồ nước. Quá trình hạ chuông diễn ra rất chậm nên luôn ở trong trạng thái cân bằng nhiệt, nhiệt độ của không khí trong chuông luôn bằng với nhiệt độ của nước hồ và không thay đổi. Biết khối lượng riêng của nước hồ là $\rho = 1000\text{ kg/m}^{3}$, gia tốc trọng trường $g = 10\text{ m/s}^{2}$. Bỏ qua sự hòa tan của không khí vào nước và áp suất hơi nước bão hòa.
 Hình: de/hinh/thithu-nk-ltt-hcm-h4.png
 
-Câu 5. Khi đỉnh của chuông ở độ sâu $h = 10,0\text{ m}$ so với mặt nước hồ, do áp suất tăng nên nước tràn vào một phần của chuông. Tính chiều cao của cột không khí còn lại bên trong chuông lúc này theo đơn vị $(\text{m})$.
+Câu 5. Nội dung câu 5 và 6: Một nhóm kỹ sư hải dương học sử dụng một chuông lặn hình trụ, hai đáy phẳng, hở ở đáy dưới và kín ở đáy trên để thực hiện nghiên cứu dưới đáy hồ. Chuông có chiều cao $H = 4,4\text{ m}$ và diện tích tiết diện ngang $A = 0,5\text{ m}^{2}$. Ban đầu, chuông được đặt trên mặt nước, chứa đầy không khí ở áp suất khí quyển $p_{0} = 1,{0.10}^{5}\text{ Pa}$. Người ta dùng cần cẩu hạ thẳng đứng chuông xuống hồ nước. Quá trình hạ chuông diễn ra rất chậm nên luôn ở trong trạng thái cân bằng nhiệt, nhiệt độ của không khí trong chuông luôn bằng với nhiệt độ của nước hồ và không thay đổi. Biết khối lượng riêng của nước hồ là $\rho = 1000\text{ kg/m}^{3}$, gia tốc trọng trường $g = 10\text{ m/s}^{2}$. Bỏ qua sự hòa tan của không khí vào nước và áp suất hơi nước bão hòa.
+Khi đỉnh của chuông ở độ sâu $h = 10,0\text{ m}$ so với mặt nước hồ, do áp suất tăng nên nước tràn vào một phần của chuông. Tính chiều cao của cột không khí còn lại bên trong chuông lúc này theo đơn vị $(\text{m})$.
 Đáp án: 2
 Lời giải: Gọi chiều cao cột khí còn lại là $x\text{~(m)}$.
 Độ sâu của mặt thoáng nước bên trong chuông so với mặt nước hồ là: $h + x$
@@ -207,7 +210,8 @@ Lời giải: Gọi chiều cao cột khí còn lại là $x\text{~(m)}$.
 $pV = const \Rightarrow p_{0}HA = pxA \Rightarrow 10^{5}.4,4 = \left\lbrack 10^{5} + 1000.10.(10 + x) \right\rbrack.x \Rightarrow x = 2m$
 Trả lời ngắn: 2
 
-Câu 6. Giữ nguyên vị trí đỉnh chuông vẫn ở độ sâu $10,0\text{ m}$. Người ta dùng một máy nén khí trên bờ bơm thêm không khí vào chuông thông qua một ống dẫn nhỏ (thể tích ống không đáng kể) nhằm mục đích đẩy hoàn toàn nước ra khỏi chuông (mặt nước bên trong vừa chạm tới mép hở của đáy dưới). Thể tích khí cần bơm thêm (quy về điều kiện áp suất $p_{0}$ và nhiệt độ hồ) là bao nhiêu lít?
+Câu 6. Nội dung câu 5 và 6: Một nhóm kỹ sư hải dương học sử dụng một chuông lặn hình trụ, hai đáy phẳng, hở ở đáy dưới và kín ở đáy trên để thực hiện nghiên cứu dưới đáy hồ. Chuông có chiều cao $H = 4,4\text{ m}$ và diện tích tiết diện ngang $A = 0,5\text{ m}^{2}$. Ban đầu, chuông được đặt trên mặt nước, chứa đầy không khí ở áp suất khí quyển $p_{0} = 1,{0.10}^{5}\text{ Pa}$. Người ta dùng cần cẩu hạ thẳng đứng chuông xuống hồ nước. Quá trình hạ chuông diễn ra rất chậm nên luôn ở trong trạng thái cân bằng nhiệt, nhiệt độ của không khí trong chuông luôn bằng với nhiệt độ của nước hồ và không thay đổi. Biết khối lượng riêng của nước hồ là $\rho = 1000\text{ kg/m}^{3}$, gia tốc trọng trường $g = 10\text{ m/s}^{2}$. Bỏ qua sự hòa tan của không khí vào nước và áp suất hơi nước bão hòa.
+Giữ nguyên vị trí đỉnh chuông vẫn ở độ sâu $10,0\text{ m}$. Người ta dùng một máy nén khí trên bờ bơm thêm không khí vào chuông thông qua một ống dẫn nhỏ (thể tích ống không đáng kể) nhằm mục đích đẩy hoàn toàn nước ra khỏi chuông (mặt nước bên trong vừa chạm tới mép hở của đáy dưới). Thể tích khí cần bơm thêm (quy về điều kiện áp suất $p_{0}$ và nhiệt độ hồ) là bao nhiêu lít?
 Đáp án: 3168
 Lời giải: $p' = p_{0} + Dg(h + H) = 10^{5} + 1000.10.(10 + 4,4) = {2,44.10}^{5}$
 $p{'V}_{0} = p_{0}\left( V_{0} + \Delta V \right) \Rightarrow pHA = p_{0}(HA + \Delta V) \Rightarrow 2,44.10^{5}.4,4.0,5 = 10^{5}.(4,4.0,5 + \Delta V)$

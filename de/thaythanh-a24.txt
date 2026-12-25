@@ -181,7 +181,8 @@ c) Sai: Theo mô hình Thomson, điện tích dương trải đều trên toàn 
 d) Đúng: Phân bố góc tán xạ tuân theo công thức tán xạ Rutherford, giảm mạnh theo $\frac{1}{\sin^{4}(\theta/2)}$, khẳng định sự tồn tại của hạt nhân mang điện tích dương rất nhỏ ở tâm nguyên tử.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Khối lượng nước nóng ở $80{^\circ}C$ cần sử dụng để pha trộn là bao nhiêu kg?
+Câu 1. Nội dung câu 1 và 2: Một nhà máy chế biến thực phẩm cần chuẩn bị $560kg$ nước ấm ở nhiệt độ $40{^\circ}C$ bằng cách pha trộn nước lạnh ở $20{^\circ}C$ với nước nóng ở $80{^\circ}C$ trong một bồn chứa hở. Do thành bồn không cách nhiệt hoàn toàn, trong quá trình pha trộn có một phần nhiệt lượng bị hao phí ra môi trường xung quanh chiếm $10\%$ tổng nhiệt lượng do nước nóng tỏa ra. Lấy nhiệt dung riêng của nước là $c = 4200J/(kg.K)$.
+Khối lượng nước nóng ở $80{^\circ}C$ cần sử dụng để pha trộn là bao nhiêu kg?
 Đáp án: 200
 Lời giải: Gọi $m_{1}(kg)$ là khối lượng nước nóng cần dùng, khi đó khối lượng nước lạnh là $m_{2} = 560 - m_{1}(kg)$.
 Nhiệt lượng do nước nóng tỏa ra khi hạ từ $80{^\circ}C$ xuống $40{^\circ}C$: $Q_{tỏa} = m_{1}c(80 - 40) = 40cm_{1}$.
@@ -189,17 +190,18 @@ Vì hao phí ra môi trường chiếm $10\%$ của $Q_{tỏa}$, nhiệt lượn
 $\Rightarrow 20(560 - m_{1}) = 36m_{1} \Rightarrow m_{1} = 200kg$.
 Đáp án: 200
 
-Câu 2. Lượng nước nóng $80{^\circ}C$ nói trên được đun từ nước lạnh ban đầu $20{^\circ}C$ bằng một nồi hơi điện có công suất $21kW$ với hiệu suất chuyển hóa điện năng thành nhiệt năng cho nước là $80\%$. Thời gian tối thiểu để nồi hơi điện đun nóng lượng nước nói trên từ $20{^\circ}C$ lên $80{^\circ}C$ là bao nhiêu phút?
+Câu 2. Nội dung câu 1 và 2: Một nhà máy chế biến thực phẩm cần chuẩn bị $560kg$ nước ấm ở nhiệt độ $40{^\circ}C$ bằng cách pha trộn nước lạnh ở $20{^\circ}C$ với nước nóng ở $80{^\circ}C$ trong một bồn chứa hở. Do thành bồn không cách nhiệt hoàn toàn, trong quá trình pha trộn có một phần nhiệt lượng bị hao phí ra môi trường xung quanh chiếm $10\%$ tổng nhiệt lượng do nước nóng tỏa ra. Lấy nhiệt dung riêng của nước là $c = 4200J/(kg.K)$.
+Lượng nước nóng $80{^\circ}C$ nói trên được đun từ nước lạnh ban đầu $20{^\circ}C$ bằng một nồi hơi điện có công suất $21kW$ với hiệu suất chuyển hóa điện năng thành nhiệt năng cho nước là $80\%$. Thời gian tối thiểu để nồi hơi điện đun nóng lượng nước nói trên từ $20{^\circ}C$ lên $80{^\circ}C$ là bao nhiêu phút?
 Đáp án: 50
 Lời giải: Nhiệt lượng có ích cần cung cấp để đun $200kg$ nước từ $20{^\circ}C$ lên $80{^\circ}C$ là:
 $Q_{ích} = m_{1}c(80 - 20) = 200.4200.60 = 5,04.10^{7}J$.
 Công suất nhiệt có ích của nồi hơi là: $P_{ích} = H.P = 0,8.21000 = 16800W$.
 Thời gian đun cần thiết: $t = \frac{Q_{ích}}{P_{ích}} = \frac{5,04.10^{7}}{16800} = 3000s = 50phút$.
 Đáp án: 50
-Nội dung câu 3 và 4: Một đoàn khảo sát địa chất tiến vào một khu mỏ quặng sắt và phát hiện cực Bắc ($N$) của chiếc la bàn đặt nằm ngang bị quay ngược chiều kim đồng hồ một góc $37{^\circ}$ so với hướng chính Bắc ban đầu (hình vẽ). Biết thành phần trong mặt phẳng nằm ngang của cảm ứng từ từ trường Trái Đất tại khu vực đó là $B_{0} = 40\mu T$.
 Hình: de/hinh/thaythanh-a24-h11.png
 
-Câu 3. Giá trị nhỏ nhất của cảm ứng từ do khu mỏ quặng sinh ra trong mặt phẳng nằm ngang là bao nhiêu $\mu T$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 3. Nội dung câu 3 và 4: Một đoàn khảo sát địa chất tiến vào một khu mỏ quặng sắt và phát hiện cực Bắc ($N$) của chiếc la bàn đặt nằm ngang bị quay ngược chiều kim đồng hồ một góc $37{^\circ}$ so với hướng chính Bắc ban đầu (hình vẽ). Biết thành phần trong mặt phẳng nằm ngang của cảm ứng từ từ trường Trái Đất tại khu vực đó là $B_{0} = 40\mu T$.
+Giá trị nhỏ nhất của cảm ứng từ do khu mỏ quặng sinh ra trong mặt phẳng nằm ngang là bao nhiêu $\mu T$ (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 24
 Lời giải: Cảm ứng từ tổng hợp tại vị trí đặt la bàn là ${\overrightarrow{B}}_{th} = {\overrightarrow{B}}_{0} + {\overrightarrow{B}}_{mỏ}$, có phương hợp với ${\overrightarrow{B}}_{0}$ góc $37{^\circ}$.
 Theo quy tắc tam giác vectơ (xem hình minh họa), độ lớn $B_{mỏ}$ đạt giá trị nhỏ nhất khi ${\overrightarrow{B}}_{mỏ}\bot{\overrightarrow{B}}_{th}$.
@@ -207,23 +209,25 @@ Khi đó: $B_{mỏ,min} = B_{0}\sin 37{^\circ} = 40.sin37{^\circ} \approx 24\mu 
 Đáp án: 24
 Hình: de/hinh/thaythanh-a24-h12.png
 
-Câu 4. Để cấp điện liên tục cho thiết bị đo đặt tại khu mỏ, đoàn sử dụng máy phát điện xoay chiều công suất phát $P = 20kW$, truyền đi với điện áp hiệu dụng nơi phát $U = 2kV$ (u và i cùng pha) trên đường dây dẫn có tổng điện trở $R_{d} = 15\Omega$. Hiệu suất truyền tải điện năng trên đường dây cấp điện cho thiết bị đo của đoàn khảo sát bằng bao nhiêu phần trăm ($\%$)?
+Câu 4. Nội dung câu 3 và 4: Một đoàn khảo sát địa chất tiến vào một khu mỏ quặng sắt và phát hiện cực Bắc ($N$) của chiếc la bàn đặt nằm ngang bị quay ngược chiều kim đồng hồ một góc $37{^\circ}$ so với hướng chính Bắc ban đầu (hình vẽ). Biết thành phần trong mặt phẳng nằm ngang của cảm ứng từ từ trường Trái Đất tại khu vực đó là $B_{0} = 40\mu T$.
+Để cấp điện liên tục cho thiết bị đo đặt tại khu mỏ, đoàn sử dụng máy phát điện xoay chiều công suất phát $P = 20kW$, truyền đi với điện áp hiệu dụng nơi phát $U = 2kV$ (u và i cùng pha) trên đường dây dẫn có tổng điện trở $R_{d} = 15\Omega$. Hiệu suất truyền tải điện năng trên đường dây cấp điện cho thiết bị đo của đoàn khảo sát bằng bao nhiêu phần trăm ($\%$)?
 Đáp án: 92,5
 Lời giải: Cường độ dòng điện hiệu dụng trên đường dây truyền tải: $I = \frac{P}{U} = \frac{20000}{2000} = 10A$.
 Công suất hao phí trên đường dây: $\Delta P = I^{2}R_{d} = 10^{2}.15 = 1500W = 1,5kW$.
 Công suất tiêu thụ $P_{tt} = P - \mathrm{\Delta}P = 20 - 1,5 = 18,5$ kW
 Hiệu suất truyền tải điện năng: $H = \frac{P_{tt}}{P} = \frac{18,5}{20} = 0,925 = 92,5\%$.
 Đáp án: 92,5
-Nội dung câu 5 và 6: Trong nghiên cứu cấu trúc hạt nhân và phổ khối lượng của nguyên tố đồng ($Z = 29$), người ta đo được đồng tự nhiên gồm hai đồng vị bền là$\ _{29}^{63}Cu$ (có khối lượng nguyên tử $62,93u$) và$\ _{29}^{65}Cu$ (có khối lượng nguyên tử $64,93u$), với khối lượng nguyên tử trung bình là $63,55u$.
 
-Câu 5. Phần trăm số nguyên tử của đồng vị $\ _{29}^{63}Cu$ trong đồng tự nhiên là bao nhiêu $\%$?
+Câu 5. Nội dung câu 5 và 6: Trong nghiên cứu cấu trúc hạt nhân và phổ khối lượng của nguyên tố đồng ($Z = 29$), người ta đo được đồng tự nhiên gồm hai đồng vị bền là$\ _{29}^{63}Cu$ (có khối lượng nguyên tử $62,93u$) và$\ _{29}^{65}Cu$ (có khối lượng nguyên tử $64,93u$), với khối lượng nguyên tử trung bình là $63,55u$.
+Phần trăm số nguyên tử của đồng vị $\ _{29}^{63}Cu$ trong đồng tự nhiên là bao nhiêu $\%$?
 Đáp án: 69
 Lời giải: Gọi $x$ là tỉ lệ số nguyên tử của đồng vị $\ _{29}^{63}Cu$ ($0 < x < 1$), tỉ lệ của $\ _{29}^{65}Cu$ là $1 - x$.
 Theo công thức khối lượng nguyên tử trung bình:
 $62,93x + 64,93(1 - x) = 63,55 \Rightarrow 2,00x = 1,38 \Rightarrow x = 0,69 = 69\%$.
 Đáp án: 69
 
-Câu 6. Khối lượng riêng của vật chất hạt nhân$\ _{29}^{64}Cu$ (coi khối lượng hạt nhân xấp xỉ bằng $64u$) có giá trị bằng $a.10^{17}{kg/m}^{3}$. Biết $R = R_{0}A^{1/3}$ với $R_{0} = 1,2.10^{- 15}\text{~m}$. Giá trị của $a$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 6. Nội dung câu 5 và 6: Trong nghiên cứu cấu trúc hạt nhân và phổ khối lượng của nguyên tố đồng ($Z = 29$), người ta đo được đồng tự nhiên gồm hai đồng vị bền là$\ _{29}^{63}Cu$ (có khối lượng nguyên tử $62,93u$) và$\ _{29}^{65}Cu$ (có khối lượng nguyên tử $64,93u$), với khối lượng nguyên tử trung bình là $63,55u$.
+Khối lượng riêng của vật chất hạt nhân$\ _{29}^{64}Cu$ (coi khối lượng hạt nhân xấp xỉ bằng $64u$) có giá trị bằng $a.10^{17}{kg/m}^{3}$. Biết $R = R_{0}A^{1/3}$ với $R_{0} = 1,2.10^{- 15}\text{~m}$. Giá trị của $a$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 2,3
 Lời giải: Khối lượng riêng của hạt nhân là:
 $\rho = \frac{m}{V} = \frac{A.1u}{\frac{4}{3}\pi R_{0}^{3}A} = \frac{1,66.10^{- 27}}{\frac{4}{3}.\pi.\left( 1,2.10^{- 15} \right)^{3}} \approx 2,3.10^{17}{kg/m}^{3}$.

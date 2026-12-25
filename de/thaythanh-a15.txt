@@ -187,30 +187,36 @@ Trả lời ngắn: 0,5
 Câu 2. Áp suất ban đầu của một lượng khí lí tưởng là $4\text{ atm}$. Giữ nhiệt độ của khí không đổi, tăng áp suất của khí thêm $4\text{ atm}$ thì thể tích của khí thay đổi một lượng $3\text{ lít}$. Thể tích ban đầu của khí là bao nhiêu lít (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 6
 Lời giải: Trả lời ngắn: 6
-Nội dung câu 3 và 4: Pháo điện từ (Railgun) là một công nghệ vũ khí tiên tiến sử dụng lực điện từ để bắn đầu đạn với tốc độ siêu thanh, động năng lớn thu được giúp tăng tầm bắn và sức công phá của súng mà không cần thuốc nổ. Cấu tạo gồm hai thanh ray kim loại song song nằm ngang nối với nguồn điện mạnh và một thanh dẫn (đầu đạn) đặt vuông góc với hai ray. Khi dòng điện chạy qua hệ thống, từ trường mạnh xuất hiện, tạo lực từ đẩy thanh dẫn làm đầu đạn di chuyển với tốc độ rất cao (hình dưới). Giả sử một súng điện từ loại nhỏ dùng cho thí nghiệm có khoảng cách hai ray (chiều rộng đạn pháo MN) là 5 cm, cấp nguồn tạo dòng điện 10 kA, từ trường do hệ thống tạo ra xem như đều có độ lớn 0,16 T, vuông góc với mặt phẳng hai ray. Đạn pháo chuyển động không vận tốc đầu, trượt trên ray dài 1,5 m.
+
+Câu 3. Nội dung câu 3 và 4: Pháo điện từ (Railgun) là một công nghệ vũ khí tiên tiến sử dụng lực điện từ để bắn đầu đạn với tốc độ siêu thanh, động năng lớn thu được giúp tăng tầm bắn và sức công phá của súng mà không cần thuốc nổ. Cấu tạo gồm hai thanh ray kim loại song song nằm ngang nối với nguồn điện mạnh và một thanh dẫn (đầu đạn) đặt vuông góc với hai ray. Khi dòng điện chạy qua hệ thống, từ trường mạnh xuất hiện, tạo lực từ đẩy thanh dẫn làm đầu đạn di chuyển với tốc độ rất cao (hình dưới). Giả sử một súng điện từ loại nhỏ dùng cho thí nghiệm có khoảng cách hai ray (chiều rộng đạn pháo MN) là 5 cm, cấp nguồn tạo dòng điện 10 kA, từ trường do hệ thống tạo ra xem như đều có độ lớn 0,16 T, vuông góc với mặt phẳng hai ray. Đạn pháo chuyển động không vận tốc đầu, trượt trên ray dài 1,5 m.
 Hình: de/hinh/thaythanh-a15-h7.png
 Hình: de/hinh/thaythanh-a15-h5.png
-
-Câu 3. Độ lớn lực từ tác dụng lên đạn pháo là bao nhiêu niutơn?
+Độ lớn lực từ tác dụng lên đạn pháo là bao nhiêu niutơn?
 Đáp án: 80
 Lời giải: Trả lời ngắn: 80
 Hình: de/hinh/thaythanh-a15-h8.png
 
-Câu 4. Động năng mà đạn pháo thu được ngay khi rời khỏi đường ray là bao nhiêu jun? Bỏ qua mọi mất mát năng lượng.
+Câu 4. Nội dung câu 3 và 4: Pháo điện từ (Railgun) là một công nghệ vũ khí tiên tiến sử dụng lực điện từ để bắn đầu đạn với tốc độ siêu thanh, động năng lớn thu được giúp tăng tầm bắn và sức công phá của súng mà không cần thuốc nổ. Cấu tạo gồm hai thanh ray kim loại song song nằm ngang nối với nguồn điện mạnh và một thanh dẫn (đầu đạn) đặt vuông góc với hai ray. Khi dòng điện chạy qua hệ thống, từ trường mạnh xuất hiện, tạo lực từ đẩy thanh dẫn làm đầu đạn di chuyển với tốc độ rất cao (hình dưới). Giả sử một súng điện từ loại nhỏ dùng cho thí nghiệm có khoảng cách hai ray (chiều rộng đạn pháo MN) là 5 cm, cấp nguồn tạo dòng điện 10 kA, từ trường do hệ thống tạo ra xem như đều có độ lớn 0,16 T, vuông góc với mặt phẳng hai ray. Đạn pháo chuyển động không vận tốc đầu, trượt trên ray dài 1,5 m.
+Hình: de/hinh/thaythanh-a15-h7.png
+Hình: de/hinh/thaythanh-a15-h5.png
+Động năng mà đạn pháo thu được ngay khi rời khỏi đường ray là bao nhiêu jun? Bỏ qua mọi mất mát năng lượng.
 Đáp án: 120
 Lời giải: Định lý động năng có
 Trả lời ngắn: 120
-Nội dung câu 5 và 6: Vào rạng sáng ngày $3/12/1984$, sự cố rò rỉ khí methyl isocyanate (MIC) tại nhà máy hóa chất Union Carbide ở Bhopal, Ấn Độ đã gây ra một trong những thảm họa công nghiệp tồi tệ nhất lịch sử, làm hàng trăm nghìn người tử vong và bị ảnh hưởng đến tận ngày nay. Giả sử trong một khoang chứa kín có thể tích $12,0{\text{ }m}^{3}$, ban đầu chứa MIC ở áp suấ t $1,50\text{ }atm$ và nhiệt độ $27^{\circ}C$. Khi van bị rò rỉ, khí trong khoang thoát ra ngoài làm áp suất giảm xuống $1,10\text{ }atm$ và nhiệt độ giảm còn $17^{\circ}C.$ Xem MIC như một khí lý tưởng và khối lượng mol của MIC là $57\text{ }g/mol$.
+
+Câu 5. Nội dung câu 5 và 6: Vào rạng sáng ngày $3/12/1984$, sự cố rò rỉ khí methyl isocyanate (MIC) tại nhà máy hóa chất Union Carbide ở Bhopal, Ấn Độ đã gây ra một trong những thảm họa công nghiệp tồi tệ nhất lịch sử, làm hàng trăm nghìn người tử vong và bị ảnh hưởng đến tận ngày nay. Giả sử trong một khoang chứa kín có thể tích $12,0{\text{ }m}^{3}$, ban đầu chứa MIC ở áp suấ t $1,50\text{ }atm$ và nhiệt độ $27^{\circ}C$. Khi van bị rò rỉ, khí trong khoang thoát ra ngoài làm áp suất giảm xuống $1,10\text{ }atm$ và nhiệt độ giảm còn $17^{\circ}C.$ Xem MIC như một khí lý tưởng và khối lượng mol của MIC là $57\text{ }g/mol$.
 Hình: de/hinh/thaythanh-a15-h9.png
 Hình: de/hinh/thaythanh-a15-h6.png
-
-Câu 5. Khối lượng khí MIC đã thoát ra ngoài sau sự cố rò rỉ bằng bao nhiêu kg? (Làm tròn đến chữ số hàng đơn vị)
+Khối lượng khí MIC đã thoát ra ngoài sau sự cố rò rỉ bằng bao nhiêu kg? (Làm tròn đến chữ số hàng đơn vị)
 Đáp án: 10
 Lời giải: Trả lời ngắn: 10
 Hình: de/hinh/thaythanh-a15-h10.png
 Hình: de/hinh/thaythanh-a15-h11.png
 
-Câu 6. Ước tính rằng $2,{42.10}^{23}$ phân tử MIC tạo thành một liều lượng nguy hiểm cho con người, số lượng người tối đa có thể bị đe dọa bởi lượng MIC còn lại trong khoang chứa là bao nhiêu nghìn người (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 6. Nội dung câu 5 và 6: Vào rạng sáng ngày $3/12/1984$, sự cố rò rỉ khí methyl isocyanate (MIC) tại nhà máy hóa chất Union Carbide ở Bhopal, Ấn Độ đã gây ra một trong những thảm họa công nghiệp tồi tệ nhất lịch sử, làm hàng trăm nghìn người tử vong và bị ảnh hưởng đến tận ngày nay. Giả sử trong một khoang chứa kín có thể tích $12,0{\text{ }m}^{3}$, ban đầu chứa MIC ở áp suấ t $1,50\text{ }atm$ và nhiệt độ $27^{\circ}C$. Khi van bị rò rỉ, khí trong khoang thoát ra ngoài làm áp suất giảm xuống $1,10\text{ }atm$ và nhiệt độ giảm còn $17^{\circ}C.$ Xem MIC như một khí lý tưởng và khối lượng mol của MIC là $57\text{ }g/mol$.
+Hình: de/hinh/thaythanh-a15-h9.png
+Hình: de/hinh/thaythanh-a15-h6.png
+Ước tính rằng $2,{42.10}^{23}$ phân tử MIC tạo thành một liều lượng nguy hiểm cho con người, số lượng người tối đa có thể bị đe dọa bởi lượng MIC còn lại trong khoang chứa là bao nhiêu nghìn người (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,38
 Lời giải: Số người tối đa có thể bị đe dọa là
 nghìn người
