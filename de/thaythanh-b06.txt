@@ -1,0 +1,245 @@
+Thầy Thái Văn Thành – Đề B06
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong hệ đơn vị SI, đơn vị của nhiệt hóa hơi riêng là
+A. J/(kg.K).
+*B. J/kg.
+C. J/K.
+D. J.kg/K.
+Lời giải: $L = \frac{Q}{m}$. Chọn B
+
+Câu 2. Nhiệt hóa hơi riêng là thông tin cần thiết trong việc thiết kế thiết bị nào dưới đây?
+*A. Tủ lạnh.
+B. Máy sấy tóc.
+C. Bàn là.
+D. Nhiệt kế.
+Lời giải: Chọn A
+
+Câu 3. Một khối chất lỏng tinh khiết có khối lượng $m$, nhiệt hóa hơi riêng của chất là $L$. Tại nhiệt độ sôi, nhiệt lượng mà chất cần nhận vào để chuyển hoàn toàn từ thể lỏng sang thể khí là
+A. $2mL$.
+B. $\frac{m}{L}$.
+C. $\frac{L}{m}$.
+*D. $mL$.
+Lời giải: $Q = mL$. Chọn D
+
+Câu 4. Nhiệt hóa hơi riêng của nước ở $100^{\circ}C$ là...(1)..., ở $50^{\circ}C$ là...(2).... Khoảng trống (1) và (2) lần lượt là
+*A. (1) $2,26.10^6$ J/kg; (2) $2,39.10^6$ J/kg.
+B. (1) $2,39.10^6$ J/kg; (2) $2,26.10^6$ J/kg.
+C. (1) 2,26 J/kg; (2) 2,39 J/kg.
+D. (1) 2,39 J/kg; (2) 2,26 J/kg.
+Lời giải: Nhiệt hóa hơi riêng của nước giảm khi nhiệt độ tăng: ở $100^{\circ}C$ là $2,26.10^6$ J/kg, ở $50^{\circ}C$ là $2,39.10^6$ J/kg. Chọn A
+
+Câu 5. Dưới một áp suất xác định, một khối chất lỏng tinh khiết khối lượng $m$ cần nhận một nhiệt lượng $Q$ làm nó chuyển hoàn toàn từ thể lỏng sang thể khí ở nhiệt độ sôi. Nhiệt hóa hơi riêng chất lỏng này được xác định bởi công thức
+A. $\frac{m}{Q}$.
+*B. $\frac{Q}{m}$.
+C. $\frac{m}{2Q}$.
+D. $\frac{2Q}{m}$.
+Lời giải: $L = \frac{Q}{m}$. Chọn B
+
+Câu 6. Phát biểu nào sau đây là đúng khi nói về sự hóa hơi?
+*A. Chất lỏng có thể hóa hơi ở các nhiệt độ khác nhau.
+B. Nhiệt hóa hơi riêng của chất lỏng không phụ thuộc vào nhiệt độ mà ở đó chất lỏng hóa hơi.
+C. Sự hóa hơi là quá trình chuyển từ thể lỏng sang thể khí chỉ xảy ra ở mặt thoáng chất lỏng.
+D. Với một chất lỏng nhất định, nhiệt độ sôi không phụ thuộc vào áp suất trên mặt thoáng.
+Lời giải: A --- ĐÚNG: Sự hóa hơi gồm hai quá trình là bay hơi (xảy ra ở mặt thoáng chất lỏng) và sôi (xảy ra cả ở mặt thoáng lẫn trong lòng chất lỏng). Trong đó, sự bay hơi có thể diễn ra ở bất kỳ nhiệt độ nào. Chọn A
+B --- SAI: Nhiệt hóa hơi riêng ($L$) của một chất phụ thuộc vào nhiệt độ mà ở đó chất lỏng hóa hơi (nhiệt độ càng cao thì nhiệt hóa hơi riêng càng giảm).
+C --- SAI: Quá trình chuyển từ thể lỏng sang thể khí chỉ xảy ra ở mặt thoáng là sự bay hơi, không phải khái niệm chung cho toàn bộ sự hóa hơi (vì sự sôi còn xảy ra trong lòng chất lỏng).
+D --- SAI: Đối với một chất lỏng nhất định, khi áp suất trên mặt thoáng tăng thì động năng trung bình của các phân tử chất lỏng cần tăng lên để các bọt hơi được tạo thành có áp suất đủ lớn. Điều đó nghĩa là nhiệt khi áp suất tăng thì nhiệt độ sôi cần tăng lên để hình thành được các bọt hơi.
+
+Câu 7. Cần đo đại lượng nào để xác định nhiệt hoá hơi riêng của nước
+A. khối lượng và thể tích của nước.
+*B. nhiệt lượng cần cung cấp cho nước hoá hơi và khối lượng của nước đã hoá hơi.
+C. nhiệt lượng cung cấp cho nước và khoảng thời gian xảy ra hoá hơi.
+D. nhiệt lượng cung cấp cho nước và khoảng thời gian cung cấp nhiệt lượng đó.
+Lời giải: $L = \frac{Q}{m}$. Chọn B
+
+Câu 8. Dưới áp suất tiêu chuẩn, nhiệt độ sôi của rượu và nước lần lượt là $78^{\circ}C$ và $100^{\circ}C$, còn nhiệt hóa hơi riêng của rượu và nước lần lượt là $L_1$ và $L_2$. Gọi $Q_1$ là nhiệt lượng cần thiết để làm hóa hơi hoàn toàn 1 kg rượu ở $78^{\circ}C$, và $Q_2$ là nhiệt lượng cần thiết để làm hóa hơi hoàn toàn 1 kg nước ở $100^{\circ}C.$ Tỉ số giữa $Q_1$ và $Q_2$ có giá trị là
+*A. $\frac{L_1}{L_2}$.
+B. $\frac{L_2}{L_1}$.
+C. $\frac{78L_1}{100L_2}$.
+D. $\frac{100L_1}{78L_2}$.
+Lời giải: Ta có $Q_1 = mL_1$ và $Q_2 = mL_2 \rightarrow \frac{Q_1}{Q_2} = \frac{L_1}{L_2}$. Chọn A
+
+Câu 9. Sau khi chúng ta tắm hay lau mặt bằng nước, thường có cảm giác mát lạnh
+*A. vì da của chúng ta đã cung cấp nhiệt lượng trong quá trình bay hơi của lớp nước bám trên da nên nhiệt độ trên da giảm.
+B. thì hiện tượng này không liên quan tới hiện tượng hoá hơi của nước.
+C. vì nhiệt hoá hơi riêng của nước khá lớn.
+D. vì da của chúng ta đã cung cấp nhiệt lượng để nước nóng rồi sôi hoá hơi làm nhiệt độ da giảm.
+Lời giải: Chọn A
+
+Câu 10. Người ta gọi nhiệt nóng chảy riêng và nhiệt hóa hơi riêng là "ẩn nhiệt riêng" vì sự truyền nhiệt trong các trường hợp này
+A. được biểu hiện bằng sự thay đổi nhiệt độ.
+*B. không được biểu hiện bằng sự thay đổi nhiệt độ.
+C. không được biểu hiện bằng sự thay đổi nhiệt lượng.
+D. được biểu hiện bằng sự thay đổi nhiệt lượng.
+Lời giải: Trong quá trình chuyển thể của một chất tinh khiết (như nóng chảy hoặc hóa hơi) ở áp suất chuẩn, chất đó hấp thụ hoặc tỏa ra nhiệt lượng nhưng nhiệt độ của nó vẫn giữ nguyên không đổi. Vì nhiệt lượng cung cấp không làm tăng hay giảm nhiệt độ (không đo được bằng sự thay đổi trên nhiệt kế trong suốt quá trình chuyển thể) nên người ta gọi đó là "ẩn nhiệt". Chọn B
+
+Câu 11. Phát biểu nào sau đây là đúng khi nói về tác dụng của nhiệt lượng mà nước nhận được từ nguồn nhiệt trong quá trình sôi dưới áp suất xác định?
+A. Nhiệt lượng mà nước nhận vào làm tăng tổng động năng của các phân tử nước.
+B. Nhiệt lượng mà nước nhận vào làm tăng nhiệt độ của nước.
+C. Nhiệt lượng mà nước nhận vào làm giảm tổng thế năng của các phân tử nước.
+*D. Nhiệt lượng mà nước nhận vào làm phá vỡ liên kết các phân tử nước.
+Lời giải: Chọn D
+
+Câu 12. Phát biểu nào sau đây là đúng khi nói về tác dụng của nhiệt lượng mà nước nhận được từ nguồn nhiệt trong quá trình sôi dưới áp suất xác định?
+A. Nhiệt lượng mà nước nhận vào làm tăng động năng trung bình của các phân tử nước.
+B. Nhiệt lượng mà nước nhận vào làm tăng nhiệt độ của nước.
+*C. Nhiệt lượng mà nước nhận vào làm tăng khoảng cách trung bình giữa các phân tử nước.
+D. Nhiệt lượng mà nước nhận vào để làm tăng lực liên kết trung bình giữa các phân tử nước.
+Lời giải: Chọn C
+
+Câu 13. Khi một chất đang ở nhiệt độ sôi
+A. ta có thể làm thí nghiệm để xác định nhiệt dung riêng của chất đó.
+*B. ta có thể làm thí nghiệm để xác định nhiệt hóa hơi riêng của chất đó.
+C. ta có thể làm thí nghiệm để xác định được cả nhiệt dung riêng và nhiệt hóa hơi riêng của chất đó.
+D. ta không thể làm thí nghiệm để xác định được nhiệt dung riêng hay nhiệt hóa hơi riêng của chất đó.
+Lời giải: Khi một chất đang ở nhiệt độ sôi ta có thể làm thí nghiệm để xác định nhiệt hóa hơi riêng của chất đó. Nhưng vì nhiệt độ không thay đổi trong quá trình sôi nên ta không thể xác định được nhiệt dung riêng. Chọn B
+
+Câu 14. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước bằng bình nhiệt lượng kế, ta phải mở nắp bình trong suốt quá trình nước sôi. Biết rằng nhiệt độ sôi của nước ở áp suất khí quyển chuẩn là $100^{\circ}C.$ Nhận định nào dưới đây là sai khi nói về mục đích của việc mở nắp bình?
+A. Để nước bị hóa hơi thoát ra khỏi bình.
+B. Để giữ nhiệt độ sôi của nước không đổi.
+C. Để tránh hiện tượng hơi nước bị ngưng tụ ở nắp bình.
+*D. Để giảm áp suất xuống thấp hơn áp suất khí quyển chuẩn.
+Lời giải: Mục đích của việc mở nắp bình là để áp suất nước trong bình luôn cân bằng với áp suất khí quyển tiêu chuẩn bên ngoài, giúp cho nhiệt độ sôi luôn giữ ở mức $100^{\circ}C.$
+Đồng thời, việc mở nắp bình giúp cho toàn bộ lượng hơi nước bị hóa hơi sẽ thoát ra ngoài, từ đó xác định được khối lượng của lượng nước hóa hơi này để tính nhiệt hóa hơi riêng. Chọn D
+
+Câu 15. Cho hai khối chất lỏng tinh khiết có được làm từ hai chất khác nhau. Khi mỗi khối chất đạt đến nhiệt độ sôi của nó, người ta cung cấp cùng một nhiệt lượng mỗi khối để làm chúng hóa hơi. Trong trường hợp hai khối chất lỏng chưa hóa hơi hoàn toàn, phát biểu nào sau đây là đúng?
+*A. Khối chất lỏng được làm từ chất có nhiệt hóa hơi riêng lớn thì khối lượng bị hóa hơi nhỏ hơn.
+B. Cả hai khối chất lỏng không bị hóa hơi.
+C. Khối chất lỏng được làm từ chất có nhiệt hóa hơi riêng lớn thì khối lượng bị hóa hơi lớn hơn.
+D. Cả hai khối chất lỏng có khối lượng bị hóa hơi bằng nhau.
+Lời giải: $m = \frac{Q}{L} \Rightarrow$ cùng Q mà L lớn thì m nhỏ. Chọn A
+
+Câu 16. Cho hai khối chất lỏng tinh khiết có được làm từ hai chất khác nhau. Khi mỗi khối chất đạt đến nhiệt độ sôi của nó, người ta cung cấp nhiệt lượng cho mỗi khối để làm chúng hóa hơi hoàn toàn. Phát biểu nào sau đây là đúng?
+A. Khối chất lỏng làm từ chất có nhiệt hóa hơi riêng lớn hơn cần nhận nhiều nhiệt lượng hơn.
+B. Cả hai khối chất lỏng không bị hóa hơi.
+*C. Nếu hai khối chất lỏng có cùng khối lượng thì khối làm từ chất có nhiệt hóa hơi riêng lớn hơn cần nhận nhiều nhiệt lượng hơn.
+D. Cả hai khối chất lỏng nhận cùng một nhiệt lượng.
+Lời giải: $Q = mL \Rightarrow$ cùng m là L lớn thì Q lớn. Chọn C
+
+Câu 17. Trong thí nghiệm đo nhiệt hóa hơi riêng của nước bằng bình nhiệt lượng kế, người ta tính nhiệt hóa hơi riêng của nước theo hệ thức $L = Pt/\Delta m$. Trong đó: P là công suất tỏa nhiệt của dây sợi đốt trong bình nhiệt lượng kế; t là thời gian dòng điện chạy trong sợi dây; $\Delta m$ là khối lượng nước bị hóa hơi. Giá trị L tính được theo công thức trên sẽ
+A. lớn hơn thực tế vì khối lượng nước bị giảm trong quá trình hóa hơi.
+B. nhỏ hơn thực tế vì chưa tính đến nhiệt lượng mà nước nhận từ môi trường.
+*C. lớn hơn thực tế vì chưa tính đến nhiệt lượng tỏa từ bình ra môi trường.
+D. nhỏ hơn thực tế vì nhiệt độ sôi của nước tăng trong quá trình hóa hơi.
+Lời giải: Trong thực tế thì nước sôi tỏa nhiệt lượng ra ngoài môi trường, phần nhiệt ấy gọi là $Q_{mt}$.
+Gọi $L_{tt}$ là nhiệt hóa hơi riêng trong thực tế, khi này nhiệt lượng mà nước thu vào là:
+$\Delta mL_{tt} = Pt - Q_{mt} \rightarrow L_{tt} = \frac{Pt - Q_{mt}}{\Delta m}$
+Từ biểu thức trên ta thấy nhiệt hóa hơi riêng đo được theo biểu thức của đề bài sẽ cho giá trị lớn hơn nhiệt hóa hơi riêng trong thực tế vì chưa tính đến phần nhiệt lượng mà nước tỏa ra ngoài môi trường. Chọn C
+
+Câu 18. Trong thí nghiệm đo nhiệt hóa hơi riêng của một chất lỏng tinh khiết bằng bình nhiệt lượng kế, người ta tính nhiệt hóa hơi riêng của chất lỏng theo công thức $L = P\Delta t/m$. Trong đó: P là công suất tỏa nhiệt của dây sợi đốt trong bình nhiệt lượng kế; $\Delta t$ là thời gian đun; và m là khối lượng chất lỏng bị hóa hơi. Nếu nhiệt độ sôi của chất lỏng thấp hơn nhiệt độ môi trường bên ngoài thì giá trị L tính được theo công thức trên sẽ
+*A. nhỏ hơn thực tế vì chưa tính đến nhiệt mà chất lỏng nhận từ môi trường.
+B. lớn hơn thực tế vì chưa tính đến nhiệt mà chất lỏng tỏa ra môi trường.
+C. lớn hơn thực tế vì khối lượng chất lỏng giảm dần khi hóa hơi.
+D. nhỏ hơn thực tế vì khối lượng chất lỏng tăng dần khi hóa hơi.
+Lời giải: Do nhiệt độ sôi của chất lỏng thấp hơn nhiệt độ môi trường bên ngoài nên trong thực tế chất lỏng hấp thụ nhiệt từ môi trường, phần nhiệt lượng ấy gọi là $Q_{mt}$. Gọi $L_{tt}$ là nhiệt hóa hơi riêng trong thực tế, khi này nhiệt lượng mà chất lỏng thu vào là: $mL_{tt} = P\Delta t + Q_{mt} \rightarrow L_{tt} = \frac{P\Delta t + Q_{mt}}{m}$
+Từ biểu thức trên ta thấy nhiệt hóa hơi riêng đo được theo biểu thức của đề bài sẽ cho giá trị nhỏ hơn nhiệt hóa hơi riêng trong thực tế vì chưa tính đến phần nhiệt lượng mà chất lỏng nhận từ môi trường. Chọn A
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét tính đúng, sai của các phát biểu sau về nhiệt hóa hơi riêng.
+a) Trong hệ SI, đơn vị của nhiệt hóa hơi riêng là J/(kg.K). (S)
+b) Nhiệt hóa hơi riêng của một chất lỏng tinh khiết phụ thuộc vào khối lượng của chất lỏng đó. (S)
+c) Nhiệt hóa hơi riêng của một chất lỏng tinh khiết phụ thuộc vào nhiệt độ sôi của khối chất đó. (Đ)
+d) Ở nhiệt độ sôi, nhiệt lượng khối chất cần nhận vào để hóa hơi hoàn toàn chỉ phụ thuộc vào khối lượng của lượng chất đó. (S)
+Lời giải: a)  Sai. Trong hệ SI, đơn vị của nhiệt hóa hơi riêng là J/kg.
+b)  Sai. Nhiệt hóa hơi riêng của một chất phụ thuộc vào bản chất của chất đó và nhiệt độ sôi, không phụ thuộc vào khối lượng chất.
+c)  Đúng.
+d)  Sai. Nhiệt lượng cần nhận vào để chất lỏng hóa hơi hoàn toàn trong quá trình sôi là: $Q = mL$. Như vậy nhiệt lượng cần nhận vào $Q$ phụ thuộc vào cả khối lượng $m$ và nhiệt hóa hơi riêng $L$ của chất đó.
+
+Câu 2. Một nhóm học sinh dự định sử dụng bình nhiệt lượng kế để xác định nhiệt hóa hơi riêng của nước theo công thức: $L = \frac{P\Delta t}{\Delta m} (1)$
+Trong đó $P$ công suất cấp điện cho dây sợi đốt, $\Delta m$ là khối lượng nước bị hóa hơi trong thời gian cấp điện $\Delta t$.
+Thảo luận về công thức trên, nhóm học sinh cho rằng: Nhiệt hóa hơi riêng của nước không phụ thuộc vào khối lượng nước bị hóa hơi.
+Để kiểm chứng giả thuyết này, nhóm học sinh đã thực hiện thí nghiệm theo hai giai đoạn sau:
+Giai đoạn 1: Cho một lượng nước vào bình nhiệt lượng kế. Bật nguồn và điều chỉnh công suất cấp điện cho dây sợi đốt đến ổn định $P_1$ và đun cho đến khi nước bắt đầu sôi. Sau thời gian $\Delta t$ kể từ lúc nước bắt đầu sôi, quan sát khối lượng nước bị hóa hơi là $\Delta m_1$. Tính nhiệt hóa hơi riêng của nước theo công thức (1).
+Giai đoạn 2: Vẫn cấp điện cho sợi đốt trong thời gian $\Delta t$ nhưng với công suất khác là $P_2$ thì cân được khối lượng nước bị hóa hơi là $\Delta m_2$, với $\Delta m_2$ khác với $\Delta m_1$. Tính lại nhiệt hóa hơi riêng của nước theo công thức (1). Kết quả thí nghiệm cho thấy rằng nhiệt hóa hơi riêng của nước tính được trong hai giai đoạn là khác nhau.
+Biết rằng dây sợi đốt luôn ngập hoàn toàn trong nước trong suốt quá trình đun. Bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ hơi nước...).
+Hình: de/hinh/thaythanh-b06-h1.png
+a) Khoảng thời gian cấp điện $\Delta t$ càng lớn thì nhiệt lượng do dây sợi đốt tỏa ra càng lớn. (Đ)
+b) Nhiệt lượng mà nước nhận vào trong thời gian cấp điện $\Delta t$ nhỏ hơn $P\Delta t$. (Đ)
+c) Nguyên nhân lớn nhất làm cho nhiệt hóa hơi riêng của nước tính được trong hai giai đoạn khác nhau là do chưa tính đến sự hấp thụ nhiệt của phần bên trong nhiệt lượng kế. (S)
+d) Kết quả thí nghiệm đã chứng minh được giả thuyết của nhóm học sinh. (S)
+Lời giải: a)  Đúng. Nhiệt lượng do dây sợi đốt tỏa ra là $Q = P\Delta t$, do đó nếu thời gian cấp điện $\Delta t$ càng lớn thì nhiệt lượng Q do dây sợi đốt tỏa ra càng lớn.
+b)  Đúng. Nước nhận nhiệt từ sợi đốt tỏa ra nhưng đồng thời cũng tỏa nhiệt ra ngoài môi trường. Do đó nhiệt lượng mà nước nước nhận vào là: $Q_{thu} = Q_{\text{sợi đốt tỏa}} - Q_{mt} = P\Delta t - Q_{mt}$
+Từ biểu thức trên ta thấy nhiệt lượng mà nước nhận vào nhỏ hơn $P\Delta t$.
+c)  Sai. Trong quá trình nước sôi nhiệt độ nước không thay đổi nên nhiệt độ của nhiệt lượng kế cũng gần như không thay đổi. Do đó phần bên trong nhiệt lượng kế gần như không hấp thụ nhiệt.
+Nhiệt hóa hơi riêng của nước tính được theo công thức (1) trong hai giai đoạn là khác nhau do công thức (1) chưa tính được phần nhiệt lượng mà nước tỏa ra ngoài môi trường.
+d)  Sai. Kết quả thí nghiệm cho thấy khi $\Delta m_2$ khác với $\Delta m_1$ thì nhiệt hóa hơi riêng của nước tính được trong hai giai đoạn là khác nhau, tức kết quả thí nghiệm này đã đi ngược lại giả thuyết của nhóm học sinh.
+
+Câu 3. Một học sinh dự định làm thí nghiệm để xác định nhiệt hóa hơi riêng của một chất lỏng bằng bộ dụng cụ gồm: Cân điện tử; Ấm đun bằng điện có kèm theo nhiệt kế và điều chỉnh được công suất cấp nhiệt; Đồng hồ bấm giờ.
+Học sinh đó cho rằng: Tại nhiệt độ sôi của chất lỏng, nếu tiến hành đun hai lần với thời gian đun bằng nhau, nhưng công suất đun khác nhau, thì số liệu thu được có thể giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường bên ngoài đến độ chính xác của kết quả đo nhiệt hóa hơi riêng.
+Thí nghiệm được tiến hành qua hai giai đoạn như sau:
+Giai đoạn 1: Đun sôi chất lỏng tại nhiệt độ sôi trong thời gian $t$, với công suất $P_1$, thì xác định được khối lượng chất lỏng bị giảm trong quá trình đun là $m_1$.
+Giai đoạn 2: Đun sôi chất lỏng tại nhiệt độ sôi trong thời gian $t$ giống như trên, nhưng với công suất khác là $P_2$, thì xác định được khối lượng chất lỏng bị giảm trong quá trình đun là $m_2$.
+Biết rằng nhiệt độ sôi của chất lỏng cao hơn nhiệt độ môi trường. Coi nhiệt lượng trao đổi giữa chất lỏng và môi trường bên ngoài trong hai giai đoạn là bằng nhau.
+Hình: de/hinh/thaythanh-b06-h2.png
+a) Trong giai đoạn 1, vỏ ấm đun không hấp thụ nhiệt. (Đ)
+b) Nhiệt lượng mà chất lỏng hấp thụ trong giai đoạn 2 nhỏ hơn $P_2t$. (Đ)
+c) Nhiệt hóa hơi riêng của chất lỏng đo được là $\frac{(P_2 - P_1)t}{m_2 - m_1}$. (Đ)
+d) Nhiệt lượng trao đổi giữa chất lỏng và môi trường trong mỗi giai đoạn là $\frac{(m_2P_1 - m_1P_2)t}{m_2 - m_1}$. (Đ)
+Lời giải: a)  Đúng. Trong giai đoạn 1 nhiệt độ của chất lỏng không thay đổi nên nhiệt độ của vỏ ấm đun cũng không thay đổi, do đó vỏ ấm đun không hấp thụ nhiệt.
+b)  Đúng. Ở giai đoạn 2, chất lỏng đồng thời nhận nhiệt từ sợi đốt và tỏa nhiệt ra môi trường. Do đó nhiệt lượng mà chất lỏng nhận vào là: $Q_{\text{thu(2)}} = Q_{\text{sợi đốt tỏa (2)}} - Q_{mt2} = P_2t - Q_{mt2}$
+Như vậy nhiệt lượng mà chất lỏng hấp thụ trong giai đoạn 2 nhỏ hơn $P_2t$.
+c)  Đúng. Do nhiệt lượng trao đổi giữa chất lỏng với môi trường trong hai giai đoạn là bằng nhau nên ta có: $Q_{mt1} = Q_{mt2} = Q_{mt}$
+Phương trình cân bằng nhiệt trong giai đoạn 1 là: $m_1L = P_1t - Q_{mt}$ (1)
+Phương trình cân bằng nhiệt trong giai đoạn 2 là: $m_2L = P_2t - Q_{mt}$ (2)
+Lấy $(2) - (1)$ được $(m_2 - m_1)L = (P_2 - P_1)t$ ⇒ $L = \frac{(P_2 - P_1)t}{m_2 - m_1}$
+d)  Đúng. Lấy $(1)/(2)$ ⇒ $\frac{m_1}{m_2} = \frac{P_1t - Q_{mt}}{P_2t - Q_{mt}}$ ⇒ $Q_{mt} = \frac{(m_2P_1 - m_1P_2)t}{m_2 - m_1}$
+
+Câu 4. Hình bên mô tả một xilanh kín với pit-tông bằng kim loại có khối lượng $M$ và tiết diện của pit-tông là $S$. Ban đầu, bên trong xilanh chỉ chứa hơi nước. Sau đó, do hơi nước truyền nhiệt ra khỏi xilanh nên pit-tông chuyển động đều xuống phía dưới, đồng thời hơi nước bị ngưng tụ dần và nhiệt độ hơi nước không thay đổi trong suốt quá trình ngưng tụ. Biết rằng trong mỗi giây pít-tông đi được quãng đường là $d$ và khối lượng hơi nước bị ngưng tụ trong mỗi giây là $\Delta m$. Cho nhiệt hóa hơi riêng của nước là $L$; áp suất khí quyển là $p_0$; gia tốc trọng trường là $g$.
+Hình: de/hinh/thaythanh-b06-h3.png
+a) Trong quá trình hơi nước ngưng tụ, thế năng tương tác trung bình giữa các phân tử tăng. (S)
+b) Nhiệt lượng mà khối hơi nước tỏa ra trong mỗi giây là $\Delta mL$. (Đ)
+c) Độ biến thiên nội năng của khối hơi nước trong mỗi giây là $(Mg + p_0S)d + \Delta mL$. (S)
+d) Trong quá trình ngưng tụ, nhiệt lượng mà khối hơi nước tỏa ra lớn hơn công mà khối hơi nước nhận vào. (Đ)
+Lời giải: a)  Sai. Trong quá trình hơi nước ngưng tụ, thế năng tương tác trung bình giữa các phân tử giảm.
+b)  Đúng. Nhiệt lượng mà khối hơi nước tỏa ra trong mỗi giây là: $|Q| = \Delta mL$
+c)  Sai. Do pít-tông chuyển động đều nên áp lực của hơi nước tác dụng lên pít-tông sẽ cân bằng với trọng lực của pít-tông và áp lực của khí quyển: $F = Mg + p_0S$
+Công nhận vào trong mỗi giây là: $A = F.d = (Mg + p_0S)d$
+Độ biến thiên nội năng trong mỗi giây là: $\Delta U = A - |Q| = (Mg + p_0S)d - \Delta mL$
+d)  Đúng. Quá trình hơi nước ngưng tụ là quá trình nội năng giảm, do đó nhiệt lượng tỏa ra phải lớn hơn so với công nhận vào.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Trong một ấm bằng đồng có 500 gam nước ở nhiệt độ ban đầu $30^{\circ}C$. Nước được đun sôi và sau khi sôi một thời gian, đã có 100 gam nước chuyển thành hơi. Biết khối lượng của ấm bằng đồng là 0,50 kg; nhiệt hoá hơi riêng của nước là 2,3.$10^6$ J/kg, nhiệt dung riêng của nước và của đồng tương ứng là $c_1 = 4200 J/kg.K, c_2 = 380 J/kg.K$. Hãy xác định nhiệt lượng đã cung cấp cho ấm và nước theo đơn vị kJ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 390
+Lời giải: $Q = (m_1c_1 + m_2c_2)\Delta t + m_hL = (0,5.4200 + 0,5.380).(100 - 30) + 0,1.2,3.10^6 = 390300 J = 390,3 kJ$
+Trả lời ngắn: 390
+
+Câu 2. Lượng năng lượng cần thiết bằng bao nhiêu J (làm tròn kết quả đến chữ số hàng đơn vị) để chuyển đổi một khối băng $1 g$ ở nhiệt độ $-30^{\circ}C$ thành hơi nước ở $120^{\circ}C.$ Biết nhiệt dung riêng của nước đá là $c_{\text{đá}} = 2090 J/kg.K$; nhiệt dung riêng của nước là $c_{H_2O} = 4190 J/kg.K$; nhiệt dung riêng của hơi nước ở $100^{\circ}C$ là $c_{\text{hơi}} = 2010 J/kg.K$; nhiệt nóng chảy riêng của nước $\lambda = 3,33.10^5 J/kg$ và nhiệt hoá hơi riêng của nước là $L = 2,26.10^6 J/kg$.
+Đáp án: 3115
+Lời giải: Nhiệt lượng để nước đá tăng nhiệt độ lên $0^{\circ}C$ là $Q_d = mc_d\Delta t_d = 10^{-3}.2090.30 = 62,7 J$
+Nhiệt nóng chảy là $Q_{nc} = \lambda m = 3,33.10^5.10^{-3} = 333 J$
+Nhiệt lượng để nước tăng nhiệt độ lên $100^{\circ}C$ là $Q_n = mc_n\Delta t_n = 10^{-3}.4190.100 = 419 J$
+Nhiệt hóa hơi là $Q_{hh} = Lm = 2,26.10^6.10^{-3} = 2260 J$
+Nhiệt lượng để hơi nước tăng nhiệt độ lên $120^{\circ}C$ là $Q_h = mc_h\Delta t_h = 10^{-3}.2010.20 = 40,2 J$
+Nhiệt lượng cần cung cấp là:
+$Q_d + Q_{nc} + Q_n + Q_{hh} + Q_h = 62,7 + 333 + 419 + 2260 + 40,2 = 3114,9 J$
+Trả lời ngắn: 3115
+
+Câu 3. Sử dụng thông tin sau cho câu 3 và câu 4: Để đo nhiệt hóa hơi riêng của nước, một học sinh sử dụng ấm điện có ghi thông số 220 V - 1650 W. Đầu tiên, học sinh đặt ấm đun lên một cân điện tử, rồi hiệu chỉnh cân về 0. Sau đó rót vào ấm một lượng nước rồi tiến hành đun ở điện áp xoay chiều có giá trị hiệu dụng 220 V. Ngay khi nước bắt đầu sôi, rút dây nguồn và đưa lên cân thì thấy số chỉ cân là 900 g. Tiếp tục đun thêm 4 phút nữa và cân lại thì thấy số chỉ của cân giảm còn 749 g. Biết rằng $90\%$ điện năng tiêu thụ của ấm đun chuyển hóa thành nhiệt năng của nước.
+Nhiệt lượng mà nước đã nhận vào trong quá trình đun thêm là $x.10^2 J$. Tìm x
+Đáp án: 3564
+Lời giải: $Q = HPt = 0,9.1650.4.60 = 356400 J$
+Trả lời ngắn: 3564
+
+Câu 4. Sử dụng thông tin sau cho câu 3 và câu 4: Để đo nhiệt hóa hơi riêng của nước, một học sinh sử dụng ấm điện có ghi thông số 220 V - 1650 W. Đầu tiên, học sinh đặt ấm đun lên một cân điện tử, rồi hiệu chỉnh cân về 0. Sau đó rót vào ấm một lượng nước rồi tiến hành đun ở điện áp xoay chiều có giá trị hiệu dụng 220 V. Ngay khi nước bắt đầu sôi, rút dây nguồn và đưa lên cân thì thấy số chỉ cân là 900 g. Tiếp tục đun thêm 4 phút nữa và cân lại thì thấy số chỉ của cân giảm còn 749 g. Biết rằng $90\%$ điện năng tiêu thụ của ấm đun chuyển hóa thành nhiệt năng của nước.
+Nhiệt hóa hơi riêng của nước bằng bao nhiêu MJ/kg (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,36
+Lời giải: Nhiệt hóa hơi riêng của nước là: $L = \frac{Q}{\Delta m} = \frac{356400}{(900 - 749).10^{-3}} \approx 2,36 MJ/kg$
+Trả lời ngắn: 2,36
+
+Câu 5. Sử dụng thông tin sau cho câu 5 và câu 6: Trong quá trình đo nhiệt hóa hơi riêng của nước, để loại bỏ sai số do sự thất thoát nhiệt ra môi trường, một học sinh thực hiện đun hai lần cùng một bình nước đang sôi trong cùng một khoảng thời gian giống nhau là 10 phút. Lần thứ nhất, đun nước với công suất 500 W thì lượng nước bay hơi là 109 g. Lần thứ hai, đun nước với công suất 300 W thì lượng nước bay hơi là 57 g. Biết nhiệt lượng thất thoát ra ngoài môi trường trong hai lần đun là băng nhau.
+Nhiệt hóa hơi riêng của nước bằng bao nhiêu MJ/kg (làm tròn kết quả đến chữ số hàng phần trăm)?
+Đáp án: 2,31
+Lời giải: Phương trình cân bằng nhiệt trong lần đun thứ nhất là:
+$Q_{\text{nước thu (1)}} = Q_{\text{sợi đốt tỏa (1)}} - Q_{mt1} \rightarrow \Delta m_1L = P_1t - Q_{mt}$ ⇒ $0,109.L = 500.10.60 - Q_{mt}$ (1)
+Phương trình cân bằng nhiệt trong lần đun thứ hai là:
+$Q_{\text{nước thu (2)}} = Q_{\text{sợi đốt tỏa (2)}} - Q_{mt2} \rightarrow \Delta m_2L = P_2t - Q_{mt}$ ⇒ $0,057.L = 300.10.60 - Q_{mt}$ (2)
+Từ (1) và (2) ⇒ $L \approx 2,31.10^6 J/kg = 2,31 MJ/kg$
+Trả lời ngắn: 2,31
+
+Câu 6. Sử dụng thông tin sau cho câu 5 và câu 6: Trong quá trình đo nhiệt hóa hơi riêng của nước, để loại bỏ sai số do sự thất thoát nhiệt ra môi trường, một học sinh thực hiện đun hai lần cùng một bình nước đang sôi trong cùng một khoảng thời gian giống nhau là 10 phút. Lần thứ nhất, đun nước với công suất 500 W thì lượng nước bay hơi là 109 g. Lần thứ hai, đun nước với công suất 300 W thì lượng nước bay hơi là 57 g. Biết nhiệt lượng thất thoát ra ngoài môi trường trong hai lần đun là băng nhau.
+Nhiệt lượng thất thoát ra ngoài môi trường trong mỗi lần đun bằng bao nhiêu kilôjun (kJ, làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 48,5
+Lời giải: Từ (1) và (2) ⇒ $Q_{mt} \approx 48462 J \approx 48,5 kJ$
+Trả lời ngắn: 48,5
