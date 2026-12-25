@@ -42,7 +42,7 @@
     kTiLe = (dai || 110) / Math.max(Fmax, 1);
     let mot = buoc.find(function (b) { return b * kTiLe >= 40; }) || 500;
     c.fillStyle = "#17283b"; c.fillRect(W - 20 - mot * kTiLe, 22, mot * kTiLe, 3);
-    c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("Tỉ lệ: ", "Scale: ") + mot + " N", W - 20, 18);
+    c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("Tỉ lệ", "Scale") + ": " + mot + " N", W - 20, 18);
   }
   function san(c, cuon) {
     MP.nen(c, W, H, YD);
@@ -61,13 +61,13 @@
       dk: [["m", "Khối lượng vật", "Mass of block", 1, 5, .5, 2, "kg"], ["n", "Số tấm 1 kg đặt thêm", "Number of 1 kg plates", 0, 5, 1, 0, ""]],
       tinh: function (v) { return L.apLuc(v.m, v.n); }, dong: false,
       ve: function (c, v, s) {
-        san(c); tiLe(c, L.apLuc(5, 5).P, 230);
+        san(c); tiLe(c, L.apLuc(5, 5).P, 200);
         const w = 120, h = 50, x = W / 2 - w / 2, y = YD - h;
         vat(c, x, y, w, h, XANH, so(v.m, 1) + " kg");
         for (let i = 0; i < v.n; i++) vat(c, x + 10, y - 12 * (i + 1), w - 20, 11, XAM);
         const yt = y - 12 * v.n, cx = W / 2;
         luc(c, cx - 30, (yt + YD) / 2, -90, s.P, MAU.P, nhanLuc("P", s.P), [-46, 0]);
-        luc(c, cx + 30, YD, 90, s.N, MAU.N, nhanLuc("N", s.N), [46, 0]);
+        luc(c, cx + 30, (yt + YD) / 2, 90, s.N, MAU.N, nhanLuc("N", s.N), [46, 0]);
         chu(c, [MP.t("Vật đứng yên: N = P = (m + n)g", "At rest: N = P = (m + n)g")], 20, 40);
       },
       giai: function (v, s) { return ["P = (m + n)g = (" + so(v.m, 1) + " + " + v.n + ")·9,8 = " + so(s.P) + " N",
@@ -89,7 +89,7 @@
         const fms = keo ? s.Fms : (vv > 1e-6 ? v.mu * v.m * g : 0);
         luc(c, bx, YD - 4, 180, fms, MAU.ms, nhanLuc("Fms", fms));
         luc(c, cx - 20, by + h / 2, -90, s.P, MAU.P, nhanLuc("P", s.P), [-46, 0]);
-        luc(c, cx + 20, YD, 90, s.N, MAU.N, nhanLuc("N", s.N), [46, 0]);
+        luc(c, cx + 20, by + h / 2, 90, s.N, MAU.N, nhanLuc("N", s.N), [46, 0]);
         const a = keo ? a1 : (vv > 1e-6 ? a2 : 0);
         chu(c, [MP.t(keo ? "Đang kéo" : "Đã thả lực kéo", keo ? "Pulling" : "Pull released") + "  ·  t = " + so(t, 1) + " s", "v = " + so(vv) + " m/s   a = " + so(a) + " m/s²"], 20, 40);
         return !keo && vv <= 1e-6 && t > T1 + .8;
@@ -136,7 +136,7 @@
         if (v.al > 0 && v.F > 0) { c.setLineDash([5, 4]); c.strokeStyle = MAU.F; c.beginPath(); c.moveTo(bx + w, by + 14); c.lineTo(bx + w + s.Fx * kTiLe, by + 14); c.stroke(); c.setLineDash([]); }
         luc(c, bx, YD - 4, 180, s.Fms, MAU.ms, nhanLuc("Fms", s.Fms));
         luc(c, cx - 20, by + h / 2, -90, s.P, MAU.P, nhanLuc("P", s.P), [-46, 0]);
-        luc(c, cx + 20, YD, 90, s.N, MAU.N, nhanLuc("N", s.N), [46, 0]);
+        luc(c, cx + 20, by + h / 2, 90, s.N, MAU.N, nhanLuc("N", s.N), [46, 0]);
         chu(c, [s.dungYen ? MP.t("F·cosα ≤ μN: vật đứng yên", "F·cosα ≤ μN: the block stays put") : "a = " + so(s.a) + " m/s²  ·  v = " + so(s.a * t) + " m/s"], 20, 40);
         return t > 4;
       },
