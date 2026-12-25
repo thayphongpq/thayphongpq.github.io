@@ -66,7 +66,8 @@
     </div>
     <div class="lm-nhom"><b>Lớp</b>
       <label><input type="radio" name="lop" value="12" checked> Lớp 12 (thi tốt nghiệp)</label>
-      <label><input type="radio" name="lop" value="11"> Lớp 11 (cuối kì 1)</label>
+      <label><input type="radio" name="lop" value="11"> Lớp 11 (học kì 1)</label>
+      <label><input type="radio" name="lop" value="10"> Lớp 10 (giữa kì 1)</label>
     </div>
     <div class="lm-nhom"><b>Số câu</b>
       <label><input type="radio" name="so" value="10"> 10</label>
@@ -113,7 +114,7 @@
     nut.disabled = true; vung.innerHTML = "<p>Đang lấy câu hỏi…</p>";
     (mucDo ? Promise.resolve(mucDo) : fetch("de/muc-do.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (j) { mucDo = j; return j; }))
       .then(function (j) {
-        const tep = Object.keys(j).filter(function (k) { return k.indexOf("de/") === 0 && (/vl11-/.test(k) ? "11" : "12") === lop; });
+        const tep = Object.keys(j).filter(function (k) { return k.indexOf("de/") === 0 && (/vl11-/.test(k) ? "11" : /vl10-/.test(k) ? "10" : "12") === lop; });
         // Mỗi lượt chỉ tải ngẫu nhiên tối đa 25 đề cho nhẹ máy.
         return Promise.all(tron(tep).slice(0, 25).map(function (t) { return napTep(t).then(function (de) { return { tep: t, de: de, md: j[t] }; }); }));
       })
