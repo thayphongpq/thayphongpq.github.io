@@ -117,7 +117,7 @@
         c.save(); c.translate(cx0, cy0); c.rotate(-r); vat(c, -35, -40, 70, 40, XANH, so(v.m, 1) + " kg"); c.restore();
         const gx = cx0 - Math.sin(r) * 20, gy = cy0 - Math.cos(r) * 20; // tâm vật
         luc(c, gx, gy, -90, s.P, MAU.P, nhanLuc("P", s.P), [-48, 4]);
-        luc(c, cx0, cy0, 90 - v.th, s.N, MAU.N, nhanLuc("N", s.N));
+        luc(c, gx + 8 * Math.cos(r), gy - 8 * Math.sin(r), 90 - v.th, s.N, MAU.N, nhanLuc("N", s.N));
         luc(c, cx0 + 30 * Math.cos(r), cy0 - 30 * Math.sin(r), v.th, s.Fms, MAU.ms, s.Fms > 0 ? nhanLuc("Fms", s.Fms) : "");
         chu(c, [s.dungYen ? MP.t("tanθ ≤ μ: vật đứng yên", "tanθ ≤ μ: the block stays put") : "a = " + so(s.a) + " m/s²  ·  v = " + so(s.a * Math.min(t, Math.sqrt(2 * dMax / 60 / Math.max(s.a, 1e-9)))) + " m/s"], 20, 40);
         return het && t > .1;
