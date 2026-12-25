@@ -1,0 +1,231 @@
+Thầy Thái Văn Thành – Đề A05
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Chất nào sau đây không có cấu trúc tinh thể?
+*A. Miếng nhựa thông
+B. Hạt đường
+C. Viên kim cương
+D. Khối thạch anh
+Lời giải: Nhựa thông là chất rắn vô định hình, không có cấu trúc tinh thể. Đường, kim cương, thạch anh đều là chất rắn tinh thể. **Chọn A**
+
+Câu 2. J/kg là đơn vị của đại lượng nào dưới đây:
+A. Nội năng
+B. Nhiệt dung riêng
+C. Nhiệt lượng
+*D. Nhiệt nóng chảy riêng
+Lời giải: Nhiệt dung riêng có đơn vị là $\text{J/(kgK)}$
+Nội năng và Nhiệt lượng có đơn vị là $\text{J}$).
+Đơn vị của nhiệt nóng chảy riêng ($\lambda$) là $\text{J/kg}$. **Chọn D**
+
+Câu 3. Trong các hiện tượng sau, hiện tượng liên quan đến sự nóng chảy là
+*A. thả cục nước đá vào cốc nước ấm.
+B. đốt ngọn đèn dầu.
+C. đun nóng một nồi nước.
+D. cho cốc nước vào tủ lạnh.
+Lời giải: Cục nước đá (thể rắn) nhận nhiệt từ cốc nước ấm và chuyển thành thể lỏng (nóng chảy).
+**Chọn A**
+
+Câu 4. Tình huống nào dưới đây làm biến đổi nội năng của vật do truyền nhiệt?
+A. Cọ xát vật vào mặt bàn.
+*B. Đặt vật lạnh vào bồn nước ấm.
+C. Nén một lô xo.
+D. Nén khí trong xilanh.
+Lời giải: Đặt vật vào nước ấm là quá trình **truyền nhiệt** do có chênh lệch nhiệt độ. Các đáp án A, C, D đều làm biến đổi nội năng bằng cách **thực hiện công**. **Chọn B**
+
+Câu 5. Khi làm nóng một vật, nhiệt độ của vật tăng thêm $25^{\circ}\text{C.}$ Độ tăng nhiệt độ của vật trong thang Kelvin là
+A. 298 K
+*B. 25 K
+C. 248 K
+D. −248 K
+Lời giải: Độ chia trong thang Celsius và thang Kelvin có độ lớn bằng nhau, do đó độ biến thiên nhiệt độ $\Delta T(\text{K}) = \Delta t(^{\circ}\text{C}) = 25\text{ K}$. **Chọn B**
+
+Câu 6. Mặt trời mọc lên, dưới ánh nắng mặt trời làm cho các hạt sương tan dần. Hiện tượng này thể hiện quá trình chuyển từ thể
+A. rắn sang lỏng.
+B. hơi sang lỏng.
+C. lỏng sang rắn.
+*D. lỏng sang hơi.
+Lời giải: Hạt sương là nước ở thể lỏng, dưới ánh nắng mặt trời bị bay hơi (tan dần) chuyển thành thể hơi (khí). **Chọn D**
+
+Câu 7. Một động cơ nhiệt nhận từ nguồn nóng nhiệt lượng $Q_{1}$ và thải ra nguồn lạnh nhiệt lượng$Q_{2}$. Hiệu suất của đồng cơ được tính bởi công thức
+A. $H = \frac{Q_{1}}{Q_{1} + Q_{2}}.100\%$.
+B. $H = \frac{Q_{2}}{Q_{1}}.100\%$.
+*C. $H = \frac{Q_{1} - Q_{2}}{Q_{1}}.100\%$.
+D. $H = \frac{Q_{1}}{Q_{2}}.100\%$.
+Lời giải: Hiệu suất động cơ nhiệt được tính bằng tỉ số giữa công có ích $A = Q_{1} - Q_{2}$ và nhiệt lượng nhận từ nguồn nóng $Q_{1}$. **Chọn C**
+
+Câu 8. Một lượng không khí nóng được chứa trong một xilanh cách nhiệt đặt nằm ngang có pit-tông có thể dịch chuyển được. Không khí nóng dẫn nó để pit-tông dịch chuyển. Nếu không khí nóng thực hiện một công có độ lớn là 4000 J, thì nội năng của nó biến thiên một lượng bằng
+*A. -4000 J.
+B. 4000 J.
+C. 0 J.
+D. 2000 J.
+Lời giải: Theo Nguyên lý I Nhiệt động lực học: $\Delta U = Q + A$. Xilanh cách nhiệt nên $Q = 0$. Khí giãn nở thực hiện công nên $A = - 4000\text{ J}$. Vậy $\Delta U = - 4000\text{ J}$ (nội năng giảm 4000 J). **Chọn A**
+
+Câu 9. Nhiệt độ không tuyệt đối (0 K) là nhiệt độ
+*A. mà tại đó các phân tử có động năng chuyển động nhiệt bằng không.
+B. tương ứng với $273,15^{\circ}C$ trong thang Celsius.
+C. mà thế năng tương tác giữa các phân tử là cực đại.
+D. mà tại đó các phân tử có động năng chuyển động nhiệt cực đại.
+Lời giải: $0\text{ K}$ (độ K tuyệt đối) là nhiệt độ lý thuyết mà tại đó mọi chuyển động nhiệt của các phân tử dừng lại (động năng bằng 0). **Chọn A**
+
+Câu 10. Vật rắn tinh thể có đặc tính nào sau đây?
+A. Không có cấu trúc tinh thể, có nhiệt độ nóng chảy xác định.
+*B. Có cấu trúc tinh thể, có nhiệt độ nóng chảy xác định.
+C. Có cấu trúc tinh thể, không có nhiệt độ nóng chảy xác định.
+D. Không cấu trúc màng tinh thể, không nhiệt độ nóng chảy xác định.
+Lời giải: Đây là hai đặc tính cơ bản quan trọng nhất của chất rắn tinh thể. **Chọn B**
+
+Câu 11. Khi hai vật có nhiệt độ bằng nhau tiếp xúc nhau thì:
+*A. không có sự truyền nhiệt năng giữa chúng
+B. nhiệt năng được truyền từ vật có nhiệt độ thấp sang vật có nhiệt độ cao
+C. nhiệt năng được truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp
+D. trạng thái cân bằng nhiệt không xảy ra ở hai vật.
+Lời giải: Khi hai vật có cùng nhiệt độ tiếp xúc, hệ đạt trạng thái cân bằng nhiệt, không có quá trình truyền nhiệt lượng thuần giữa chúng. **Chọn A**
+
+Câu 12. Trong quá trình một chất rắn kết tinh nóng chảy thì chất rắn này
+A. có nhiệt độ không đổi và nội năng cũng không đổi.
+B. có nhiệt độ thay đổi và nội năng không đổi.
+*C. có nhiệt độ không đổi và nội năng tăng lên do nhận nhiệt.
+D. có nhiệt độ thay đổi và nội năng tăng lên do nhận nhiệt.
+Lời giải: Trong suốt quá trình nóng chảy, nhiệt độ của chất rắn kết tinh giữ nguyên ở nhiệt độ nóng chảy, nhưng do liên tục nhận nhiệt lượng ($Q > 0$) nên nội năng $\Delta U$ của nó tăng lên. **Chọn C**
+
+Câu 13. Phát biểu nào sau đây là đúng khi nói về cấu trúc vi mô của chất lỏng?
+A. Trong chất lỏng các phân tử rời xa nhau và lực tương tác phân tử rất yếu.
+B. Trong chất lỏng các phân tử chuyển động hỗn loạn về mọi phía chiếm không gian bình chứa.
+*C. Trong chất lỏng các phân tử dao động quanh vị trí cân bằng có thể dịch chuyển.
+D. Trong chất lỏng các phân tử sắp xếp có trật tự và dao động quanh vị trí cân bằng xác định.
+Lời giải: Trong chất lỏng, các phân tử dao động quanh vị trí cân bằng, nhưng vị trí cân bằng này không cố định mà liên tục di chuyển. **Chọn C**
+
+Câu 14. Trường hợp nội năng của vật bị biến đổi không phải do truyền nhiệt là:
+A. Gió mùa đông bắc tràn về làm cho không khí lạnh đi
+B. Cho cơm nóng vào bát thi bát cũng thấy nóng.
+C. Chậu nước để ngoài nắng một lúc nóng lên.
+*D. Khi trời lạnh, ta xoa hai bàn tay vào nhau cho ấm lên.
+Lời giải: Xoa hai bàn tay vào nhau là biến đổi nội năng bằng cách **thực hiện công** (ma sát), không phải truyền nhiệt. **Chọn D**
+
+Câu 15. Phát biểu nào sau đây là sai?
+*A. Khi khoảng cách giữa các phân tử tăng lên thì lực đẩy phần tử yếu đi và lực hút phần tử mạnh lên.
+B. Chuyển động của hạt phân hóa trong chất lỏng được gọi là chuyển động Brown.
+C. Nội năng của một vật là tổng động năng và thế năng của các phân tử trong vật.
+D. Giữa các phân tử có lực hút và lực đẩy.
+Lời giải: Khi khoảng cách giữa các phân tử tăng lên, cả lực hút và lực đẩy đều yếu đi. **Chọn A**
+
+Câu 16. Trong quá trình nén một khối khí, nội năng của khối khí biến thiên một lượng $\Delta U$. Nội năng này là
+A. lượng nhiệt khí nhận vào từ môi trường.
+*B. tổng động năng và thế năng tương tác của các phân tử khí.
+C. lượng công mà khí đã thực hiện lên pít-tông.
+D. đại lượng chỉ phụ thuộc duy nhất vào áp suất của khối khí.
+Lời giải: Nội năng $U$ của một vật là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật. **Chọn B**
+
+Câu 17. Quan sát thao tác kẹp nhiệt kế nách cho bệnh nhân sốt, bác sĩ yêu cầu phải giữ nhiệt kế ở nách ít nhất $3 - 5$ phút trước khi đọc kết quả. Mục đích của việc làm này dưới góc độ vật lí là
+A. chờ cho thuỷ ngân đông đặc lại.
+B. chờ cho nhiệt lượng tự phát ra từ nhiệt kế truyền hết sang bệnh nhân.
+*C. đảm bảo đủ thời gian cho quá trình trao đổi nhiệt đạt trạng thái cân bằng nhiệt.
+D. để cơ thể người bệnh hạ nhiệt xuống đúng $37^{\circ}\text{C}$
+Lời giải: Quá trình truyền nhiệt cần thời gian để hai vật (cơ thể và nhiệt kế) đạt đến cùng một nhiệt độ (cân bằng nhiệt). **Chọn C**
+
+Câu 18. Người ta nhúng một khối sắt có khối lượng 1 kg vào trong 1 kg nước cùng ở nhiệt độ phòng rồi cung cấp cho chúng nhiệt lượng 100 J, rồi để cho đến khi sắt và nước cân bằng nhiệt. Cho nhiệt dung riêng của sắt 440J/(kg.K), nước 4180J/(kg.K)
+A. Chúng hấp thu cùng một nhiệt lượng.
+B. Sắt hấp thu nhiệt lượng nhiều hơn.
+*C. Nước hấp thu nhiệt lượng nhiều hơn.
+D. Chưa đủ thông tin về hai vật nên chưa xác định được.
+Lời giải: Nước có nhiệt dung riêng lớn hơn sắt rất nhiều, nghĩa là cùng khối lượng $1\text{~kg}$, để tăng cùng một độ nhiệt độ nước cần nhiều nhiệt lượng hơn. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho hai vật A và B tiếp xúc với nhau, một lúc sau ta thấy nhiệt độ của vật A tăng lên, nhiệt độ vật B giảm xuống (bỏ qua sự trao đổi nhiệt với môi trường bên ngoài).
+a) Nhiệt độ ban đầu của vật A cao hơn nhiệt độ ban đầu của vật B (S)
+b) Nhiệt đã được truyền từ vật B sang vật A (Đ)
+c) Khi xảy ra cân bằng nhiệt, độ tăng nhiệt độ của vật A đúng bằng độ giảm nhiệt độ của vật B (S)
+d) Nhiệt độ cuối cùng vật B đạt được có thể bằng nhiệt độ ban đầu của vật A (S)
+Lời giải: a) Sai: Nhiệt độ ban đầu của vật B cao hơn nhiệt độ ban đầu của vật A. Nên vật A nhận nhiệt lượng, tăng nhiệt độ, vật B tỏa nhiệt lượng và giảm nhiệt độ.
+b) Đúng: Nhiệt đã được truyền từ vật B sang vật A
+c) Sai: Khi xảy ra cân bằng nhiệt, nhiệt lượng của vật A nhận được bằng nhiệt lượng của vật B tỏa ra.
+d) Sai: Nhiệt độ cuối cùng vật B đạt được không thể bằng nhiệt độ ban đầu của vật A. Nhiệt độ này nhỏ hơn nhiệt độ ban đầu của vật B và lớn hơn nhiệt độ ban đầu của vật A
+
+Câu 2. Nhúng một vật rắn A có nhiệt độ t$_{A}$ vào một chậu nước ta thấy nhiệt độ của nước trong chậu tăng lên đến một giá trị t dừng lại. Nhấc vật A ra và tiếp tục nhúng vật rắn B có nhiệt độ t$_{B}$ vào nước thì thấy nhiệt độ của nước trong chậu giảm xuống đến nhiệt độ ban đầu của chậu nước rồi dừng lại (bỏ qua trao đổi nhiệt giữa các vật và môi trường).
+a) Đã có sự truyền nhiệt từ nước sang vật A (S)
+b) Nhiệt độ của vật A lớn hơn nhiệt độ của vật B (Đ)
+c) Nhiệt lượng của vật A truyền cho nước bằng nhiệt lượng của nước truyền cho vật B (Đ)
+d) Trong thí nghiệm trên nội năng vật A giảm, nội năng vật B tăng. (Đ)
+Lời giải: a) Sai: Nước tăng nhiệt độ ⇒ đã có sự truyền nhiệt từ vật A sang nước
+b) Đúng: . Ta có $t_{A} > t > t_{n} > t_{B}$
+c) Đúng: Vì nhiệt độ của nước trong chậu giảm xuống đến nhiệt độ ban đầu của chậu nước
+d) Đúng: Vật A tỏa nhiệt, vật B nhận nhiệt
+
+Câu 3. Một nhóm học sinh dự định sử dụng bình nhiệt lượng kế để xác định nhiệt nóng chảy riêng của nước đá theo công thức: $\lambda = \frac{P\Delta t}{\Delta m}\ (1)$
+Trong đó $P$ công suất cấp điện cho dây sợi đốt, $\Delta m$ là khối lượng nước đá bị nóng chảy trong thời gian cấp điện $\Delta t$.
+Thảo luận về công thức trên, nhóm học sinh cho rằng: *Nhiệt nóng chảy riêng của nước đá không phụ thuộc vào khối lượng nước đá bị nóng chảy.*
+Để kiểm chứng giả thuyết này, nhóm học sinh đã thực hiện thí nghiệm theo hai giai đoạn sau:
+Giai đoạn 1: Cho một lượng nước đá ở nhiệt độ $0\ ^{\circ}C$ vào bình nhiệt lượng kế. Bật nguồn và điều chỉnh công suất cấp điện cho dây sợi đốt đến ổn định $P$. Sau thời gian $\Delta t_{1}$ kể từ lúc cấp điện cho dây sợi đốt, cân được khối lượng nước đá bị nóng chảy là $\Delta m_{1}$. Tính nhiệt nóng chảy riêng của nước đá theo công thức (1).
+Giai đoạn 2: Vẫn cấp điện cho sợi đốt với công suất là $P$ nhưng trong thời gian khác là $\Delta t_{2}$ thì cân được khối lượng nước đá bị nóng chảy là $\Delta m_{2}$, trong đó $\Delta m_{2}$ khác với $\Delta m_{1}$. Tính lại nhiệt nóng chảy riêng của nước đá theo công thức (1).
+Kết quả thí nghiệm cho thấy rằng nhiệt nóng chảy riêng của nước đá tính được trong hai giai đoạn là khác nhau. Biết rằng trong bình NLK vẫn còn nước đá sau thời gian cấp điện. Bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ hơi nước...)
+Hình: de/hinh/thaythanh-a05-h17.png
+a) Khoảng thời gian cấp điện $\Delta t$ càng lớn thì nhiệt lượng do dây sợi đốt tỏa ra càng lớn. (Đ)
+b) Nhiệt lượng tổng cộng mà nước đá nhận vào trong thời gian cấp điện $\Delta t$ là $P\Delta t$. (S)
+c) Nhiệt nóng chảy riêng của nước đá tính được trong hai giai đoạn khác nhau do chưa tính đến phần nhiệt lượng mà nước đá nhận từ môi trường bên ngoài. (Đ)
+d) Kết quả thí nghiệm đã chứng minh được giả thuyết của nhóm học sinh. (S)
+Lời giải: a) Đúng: Nhiệt lượng do dây sợi đốt tỏa ra là $Q = P\Delta t$, do đó nếu thời gian cấp điện $\Delta t$ càng lớn thì nhiệt lượng Q do dây sợi đốt tỏa ra càng lớn.
+b) Sai: Nước đá nhận nhiệt từ hai nguồn, từ sợi đốt tỏa ra và từ môi trường. Do đó nhiệt lượng mà nước đá nhận vào là: $Q_{\text{thu~}} = Q_{\text{soi dot toa~}} + Q_{mt} = P\Delta t + Q_{mt}$
+Từ biểu thức trên ta thấy nhiệt lượng tổng cộng mà nước đá thu vào lớn hơn $P\Delta t$.
+c) Đúng: Nhiệt nóng chảy riêng mà nước đá tính được theo công thức (1) trong hai giai đoạn là khác nhau do công thức (1) chưa tính được phần nhiệt lượng mà nước đá nhận từ môi trường.
+d) Sai: Kết quả thí nghiệm cho thấy khi $\Delta m_{2}$ khác với $\Delta m_{1}$ thì nhiệt nóng chảy riêng của nước đá tính được trong hai giai đoạn là khác nhau, tức kết quả thí nghiệm này chưa chứng minh được giả thuyết của nhóm học sinh.
+
+Câu 4. Một nhóm học sinh dự định làm thí nghiệm để xác định nhiệt nóng chảy riêng của nước đá bằng bộ dụng cụ gồm: phễu chứa nước đá (1); dây điện trở (2); cốc (3); và cân điện tử (4) như hình bên.
+Nhóm học sinh cho rằng: *Tại nhiệt độ nóng chảy của nước đá, nếu xác định được càng chính xác nhiệt lượng mà nước đá nhận từ môi trường thì số liệu thu được có thể giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường bên ngoài đến độ chính xác của kết quả đo nhiệt nóng chảy riêng của nước đá.*
+Thí nghiệm được tiến hành qua hai giai đoạn như sau:
+Giai đoạn 1: Chưa cấp điện cho ấm đun. Xác định được khối lượng nước đá tan và chảy vào cốc trong thời gian $t_{1}$ là $m_{1}$.
+Giai đoạn 2: Đổ hết nước trong cốc ở giai đoạn 1. Cấp điện cho dây điện trở và tiến hành đun với công suất $P$ trong thời gian $t_{2}$ thì xác định được khối lượng nước đá tan và chảy vào cốc là $m_{2}$.
+Coi nhiệt lượng truyền từ môi trường vào nước đá tỉ lệ thuận với thời gian trao đổi nhiệt. Bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ...)
+Hình: de/hinh/thaythanh-a05-h34.png
+a) Ở giai đoạn 1, nước đá nóng chảy do nhận nhiệt từ dây sợi đốt. (S)
+b) Ở giai đoạn 2, nhiệt lượng mà nước đá nhận vào lớn hơn $Pt_{2}$. (Đ)
+c) Nhiệt nóng chảy riêng của nước đá đo được (gián tiếp) là $\frac{Pt_{1}t_{2}}{m_{2}t_{1} - m_{1}t_{2}}$. (Đ)
+d) Nếu $t_{1} = t_{2} = t$ thì nhiệt lượng mà nước đá nhận từ môi trường trong mỗi giai đoạn là $\frac{Pm_{2}t}{m_{2} - m_{1}}$. (S)
+Lời giải: a) Sai: Ở giai đoạn 1, nước đá nóng chảy chỉ do nhận nhiệt từ môi trường. Ta có: $Q_{mt1} = m_{1}\lambda$
+b) Đúng: Ở giai đoạn 2, nước đá nhận nhiệt từ sợi đốt và cả từ môi trường. Do đó nhiệt lượng mà nước đá nhận vào là: $Q_{\text{thu~}(2)} = Q_{\text{soi dot toa~}(2)} + Q_{mt2} = {Pt}_{2} + Q_{mt2}$
+Từ biểu thức trên ta thấy nhiệt lượng tổng cộng mà nước đá thu vào lớn hơn ${Pt}_{2}$.
+c) Đúng: 
+Do nhiệt lượng truyền từ môi trường vào nước đá tỉ lệ thuận với thời gian trao đổi nhiệt nên ta có: $Q_{mt} = Ct$, trong đó C là hệ số tỉ lệ.
+Từ đó ta xác định được nhiệt lượng mà nước đá nhận từ môi trường trong mỗi giai đoạn là: $Q_{mt1} = {Ct}_{1}$ và $Q_{mt2} = {Ct}_{2}$
+Phương trình cân bằng nhiệt trong giai đoạn 1 là: $m_{1}\lambda = Q_{mt1} = {Ct}_{1}$ (1)
+Phương trình cân bằng nhiệt trong giai đoạn 2 là: $m_{2}\lambda = {Pt}_{2} + Q_{mt2} = {Pt}_{2} + {Ct}_{2}(2)$
+Từ (1) và (2) ⇒ $\frac{m_{1}\lambda}{t_{1}} = \frac{m_{2}\lambda - Pt_{2}}{t_{2}}\ $ ⇒ $\lambda = \frac{{Pt}_{1}t_{2}}{{\text{ }m}_{2}t_{1} - m_{1}t_{2}}$
+d) Sai: Thay $t_{1} = t_{2} = t$ vào phương trình (1) ta được: $Q_{mtl} = m_{1}\lambda = \frac{{Pm}_{1}t}{m_{2} - m_{1}}$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một mẫu nước đá đang tan có nhiệt độ $0^{\circ}\text{C.}$ Nếu nhiệt độ mẫu nước đá này tăng thêm $20^{\circ}\text{C}$ thì độ tăng nhiệt độ tương ứng trong thang Fahrenheit là bao nhiêu $\ ^{o}F$?
+Đáp án: 36
+Lời giải: Trả lời ngắn: 36
+Hình: de/hinh/thaythanh-a05-h56.png
+
+Câu 2. Một bình cách nhiệt chứa 1,5 kg nước ở nhiệt độ 20°C. Người ta thả vào bình một cục đồng có khối lượng 0,5 kg đang ở nhiệt độ 300°C. Biết rằng nhiệt dung riêng của nước là 4200 J/kgK, của đồng là 380 J/kgK. Bỏ qua sự trao đổi nhiệt với môi trường. Hỏi nhiệt độ cuối cùng của hệ thống (bình nước và cục đồng) là bao nhiêu $\ ^{o}C$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 28,2
+Lời giải: Trả lời ngắn: 28,2
+Hình: de/hinh/thaythanh-a05-h57.png
+
+Câu 3. Một ấm điện được đun sôi được 1,5 lít nước từ nhiệt độ 20$^{0}$C trong 19 phút. Biết nhiệt dung riêng của nước là 4200 J/kgK, khối lượng riêng của nước là 1000 kg/m$^{3}$ và hiệu suất của ấm là 90%. Công suất của ấm điện xấp xỉ bao nhiêu W (làm tròn kết quả đến chữ số hàng đơn vị)?
+Đáp án: 491
+Lời giải: Trả lời ngắn: 491
+Hình: de/hinh/thaythanh-a05-h58.png
+Hình: de/hinh/thaythanh-a05-h59.png
+Hình: de/hinh/thaythanh-a05-h60.png
+Hình: de/hinh/thaythanh-a05-h61.png
+
+Câu 4. Cho $m(g)$ nước đá ở -20 °C vào 50 g nước ở 40 °C. Khi cân bằng nhiệt thì 20 g nước đá vẫn chưa tan. Biết nước đá có nhiệt dung riêng là 2,1 J/(g.K) và nhiệt nóng chảy riêng là 336 J/g; và nhiệt dung riêng của nước là $4,2\text{ }J/(g.K)$. Giá trị của $m$ bằng bao nhiêu gam?
+Đáp án: 40
+Lời giải: Trả lời ngắn: 40
+Hình: de/hinh/thaythanh-a05-h62.png
+
+Câu 5. Hai bình cách nhiệt A, B chứa cùng một lượng nước như nhau. Nước ở bình A có nhiệt độ 80°C và ở bình B có nhiệt độ 20°C. Đổ một nửa nước ở bình B sang bình A. Sau khi có sự cân bằng nhiệt ở bình A thì đổ ngược nước ở bình A sang bình B lại sao cho lượng nước ở hai bình như nhau. Khi có sự cân bằng nhiệt ở bình B thì hỏi nhiệt độ của nước trong bình B bằng bao nhiêu °C? Bỏ qua sự trao đổi nhiệt với môi trường.
+Hình: de/hinh/thaythanh-a05-h51.png
+Đáp án: 40
+Lời giải: Trả lời ngắn: 40
+Hình: de/hinh/thaythanh-a05-h63.png
+Hình: de/hinh/thaythanh-a05-h64.png
+
+Câu 6. Ba cốc chứa nước có nhiệt độ lần lượt là $10^{o}C;30^{o}C;45^{o}$C. Nếu rót một nửa lượng nước trong cốc 2 vào cốc 1 thì nhiệt độ cân bằng là $15^{o}$C. Nếu rót một nửa lượng nước trong cốc 2 vào cốc 3 thì nhiệt độ cân bằng là $35^{o}$C. Nếu rót một nửa lượng nước trong cốc 1 và một nửa lượng nước trong cốc 2 vào cốc 3 thì nhiệt độ cân bằng là bao nhiêu độ C? Bỏ qua nhiệt dung của cốc
+Hình: de/hinh/thaythanh-a05-h52.jpeg
+Đáp án: 22,5
+Lời giải: Trả lời ngắn: 22,5
+Hình: de/hinh/thaythanh-a05-h65.png
+Hình: de/hinh/thaythanh-a05-h66.png
