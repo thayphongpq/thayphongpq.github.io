@@ -61,7 +61,7 @@
       dk: [["m", "Khối lượng vật", "Mass of block", 1, 5, .5, 2, "kg"], ["n", "Số tấm 1 kg đặt thêm", "Number of 1 kg plates", 0, 5, 1, 0, ""]],
       tinh: function (v) { return L.apLuc(v.m, v.n); }, dong: false,
       ve: function (c, v, s) {
-        san(c); tiLe(c, L.apLuc(5, 5).P, 200);
+        san(c); tiLe(c, L.apLuc(5, 5).P, 110);
         const w = 120, h = 50, x = W / 2 - w / 2, y = YD - h;
         vat(c, x, y, w, h, XANH, so(v.m, 1) + " kg");
         for (let i = 0; i < v.n; i++) vat(c, x + 10, y - 12 * (i + 1), w - 20, 11, XAM);
@@ -82,7 +82,7 @@
         if (keo) { x = a1 * t * t / 2; vv = a1 * t; }
         else { const v1 = a1 * T1, tt = t - T1, tDung = a2 < 0 ? -v1 / a2 : Infinity, u = Math.min(tt, tDung); x = a1 * T1 * T1 / 2 + v1 * u + a2 * u * u / 2; vv = v1 + a2 * u; }
         if (s.dungYen) vv = 0;
-        san(c, x); tiLe(c, Math.max(v.F, v.m * g, 10), 120);
+        san(c, x); tiLe(c, Math.max(v.F, v.m * g, 10), 85);
         const w = 90 + v.m * 6, h = 50, bx = W / 2 - w / 2, by = YD - h, cx = W / 2;
         vat(c, bx, by, w, h, XANH, so(v.m, 1) + " kg");
         if (keo) luc(c, bx + w, by + h / 2, 0, v.F, MAU.F, nhanLuc("F", v.F));
@@ -129,7 +129,7 @@
       dk: [["m", "Khối lượng vật", "Mass", 1, 5, .5, 2, "kg"], ["F", "Lực kéo F", "Pull F", 0, 30, 1, 12, "N"], ["al", "Góc α so với phương ngang", "Angle α above horizontal", 0, 60, 5, 30, "°"], ["mu", "Hệ số ma sát μ", "Friction μ", 0, .6, .05, .3, ""]],
       tinh: function (v) { return L.keoXien(v.m, v.F, v.al, v.mu); }, dong: true,
       ve: function (c, v, s, t) {
-        const x = s.a * t * t / 2; san(c, x); tiLe(c, Math.max(s.P, v.F), 110);
+        const x = s.a * t * t / 2; san(c, x); tiLe(c, Math.max(s.P, v.F), 85);
         const w = 100, h = 50, bx = W / 2 - w / 2 - 40, by = YD - h, cx = bx + w / 2;
         vat(c, bx, by, w, h, XANH, so(v.m, 1) + " kg");
         luc(c, bx + w, by + 14, v.al, v.F, MAU.F, nhanLuc("F", v.F));
