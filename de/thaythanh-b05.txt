@@ -1,0 +1,236 @@
+Thầy Thái Văn Thành – Đề B05
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Nhiệt lượng tỏa ra khi làm lạnh m (kg) nước từ nhiệt độ $t^{\circ}C$ ($t > 0$) xuống $0^{\circ}C$ rồi đóng đông hoàn toàn thành đá ở $0^{\circ}C$ dưới áp suất tiêu chuẩn (biết nhiệt dung riêng của nước là $c$, nhiệt đông đặc riêng của nước là $\lambda$) được tính bằng công thức nào?
+A. $Q = m(ct - \lambda)$
+*B. $Q = m(ct + \lambda)$
+C. $Q = m(\lambda t + c)$
+D. $Q = m(\lambda - ct)$
+Lời giải: Quá trình gồm hai giai đoạn: hạ nhiệt độ từ $t^{\circ}C$ xuống $0^{\circ}C$ ($Q_1 = mct$) và chuyển thể hoàn toàn từ lỏng sang rắn ở $0^{\circ}C$ ($Q_2 = m\lambda$). Tổng nhiệt lượng tỏa ra là $Q = Q_1 + Q_2 = m(ct + \lambda)$. Chọn B
+
+Câu 2. Đồ thị nào dưới đây biểu diễn sự thay đổi nhiệt độ theo thời gian của viên nước đá từ $0^{\circ}C$ trong bình nhiệt lượng kế.
+Hình: de/hinh/thaythanh-b05-h1.png
+A. Đồ thị (2).
+B. Đồ thị (3)
+C. Đồ thị (4).
+*D. Đồ thị (1).
+Lời giải: Đồ thị (1). Chọn D
+
+Câu 3. Cho ba vật rắn tinh khiết X, Y, Z có cùng khối lượng, được làm từ ba chất khác nhau. Gọi $Q_X, Q_Y, Q_Z$ lần lượt là nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn từng vật tại nhiệt độ nóng chảy của chúng. Biết rằng $Q_X > Q_Y > Q_Z$. So sánh nhiệt nóng chảy riêng ($\lambda$) của ba chất cấu tạo nên các vật.
+*A. $\lambda_X > \lambda_Y > \lambda_Z$
+B. $\lambda_Z > \lambda_Y > \lambda_X$
+C. $\lambda_X = \lambda_Y = \lambda_Z$
+D. $\lambda_Y > \lambda_X > \lambda_Z$
+Lời giải: Công thức tính nhiệt lượng nóng chảy là $Q = \lambda.m$. Vì các vật có cùng khối lượng $m$, nhiệt lượng $Q$ tỉ lệ thuận với nhiệt nóng chảy riêng $\lambda$. Do $Q_X > Q_Y > Q_Z$ nên $\lambda_X > \lambda_Y > \lambda_Z$. Chọn A
+
+Câu 4. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, một học sinh bật công tắc đun công suất $P$ không đổi khi nước đá đã bắt đầu nóng chảy ($0^{\circ}C$). Học sinh đo thời gian đun $t$ cho đến khi nước đá vừa tan hết thành nước ở $0^{\circ}C$, thu được khối lượng nước tan ra là $m$. Bỏ qua hao phí, công thức tính nhiệt nóng chảy riêng nào sau đây là đúng?
+*A. $\lambda = \frac{P.t}{m}$
+B. $\lambda = \frac{P}{m.t}$
+C. $\lambda = \frac{P.m}{t}$
+D. $\lambda = P.t.m$
+Lời giải: Nhiệt lượng do bếp tỏa ra $Q = P.t$, cung cấp hoàn toàn để làm tan chảy khối lượng $m$ ở $0^{\circ}C$ ($Q = \lambda m$). Do đó $P.t = \lambda m \Rightarrow \lambda = \frac{P.t}{m}$. Chọn A
+
+Câu 5. Phát biểu nào sau đây về nhiệt nóng chảy riêng là đúng?
+A. Nhiệt nóng chảy riêng phụ thuộc vào khối lượng của chất nóng chảy.
+B. Nhiệt nóng chảy riêng có đơn vị là $J/(kg.K)$ trong hệ SI.
+C. Chất có khối lượng càng lớn thì nhiệt nóng chảy riêng của chất đó càng lớn.
+*D. Nhiệt nóng chảy riêng là nhiệt lượng cần cung cấp để $1 kg$ chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+Lời giải: Nhiệt nóng chảy riêng $\lambda = \frac{Q}{m}$ là đặc tính riêng của chất, biểu thị nhiệt lượng cần cho $1 kg$ chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy. Chọn D
+
+Câu 6. Nhận định nào sau đây là sai khi nói về nhiệt nóng chảy riêng ($\lambda$) của một chất?
+A. Nhiệt nóng chảy riêng phụ thuộc vào bản chất của chất rắn.
+B. Đơn vị của nhiệt nóng chảy riêng trong hệ SI là $J/kg$.
+C. Nhiệt nóng chảy riêng là nhiệt lượng cần cung cấp cho $1 kg$ chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
+*D. Nhiệt nóng chảy riêng của một chất tăng dần khi khối lượng của chất đó tăng lên.
+Lời giải: Nhiệt nóng chảy riêng ($\lambda$) là thuộc tính đặc trưng cho bản chất của chất, không phụ thuộc vào khối lượng $m$ của chất đó. Chọn D
+
+Câu 7. Cho một lượng nước đá (chất rắn kết tinh) ở $0^{\circ}C$ đang trong quá trình tan thành nước ở $0^{\circ}C$ dưới áp suất chuẩn. Phát biểu nào sau đây là đúng?
+A. Động năng trung bình của các phân tử tăng lên vì vật nhận thêm nhiệt lượng.
+*B. Thế năng tương tác giữa các phân tử tăng lên nên nội năng của vật tăng.
+C. Nội năng của vật không thay đổi vì nhiệt độ của vật được giữ ở $0^{\circ}$C
+D. Cả động năng và thế năng tương tác của các phân tử đều không thay đổi.
+Lời giải: Nhiệt độ không đổi nên động năng trung bình của các phân tử không đổi. Tuy nhiên, vật nhận nhiệt nóng chảy $Q$ làm phá vỡ liên kết tinh thể (tăng khoảng cách trung bình phân tử), dẫn đến thế năng tương tác tăng, do đó nội năng $U = E_d + E_t$ tăng. Chọn B
+
+Câu 8. Khi quan sát quá trình chuyển thể từ thể rắn sang thể lỏng của một chất rắn kết tinh ở áp suất chuẩn, trong suốt thời gian diễn ra sự nóng chảy, nhiệt độ của chất đó sẽ:
+A. Tăng dần do tiếp tục nhận nhiệt lượng từ môi trường.
+*B. Không đổi và bằng nhiệt độ nóng chảy của chất đó.
+C. Giảm dần do chất rắn đang tỏa nhiệt để phá vỡ liên kết.
+D. Thay đổi liên tục tùy thuộc vào tốc độ cấp nhiệt của nguồn nhiệt.
+Lời giải: Đối với chất rắn kết tinh, trong suốt quá trình nóng chảy, nhiệt lượng cung cấp chỉ dùng để phá vỡ liên kết mạng tinh thể chứ không làm tăng động năng trung bình của các hạt, do đó nhiệt độ giữ nguyên không đổi. Chọn B
+
+Câu 9. Khi quan sát quá trình nóng chảy của một thỏi đá vôi (băng) trong điều kiện áp suất khí quyển tiêu chuẩn, nhận định nào sau đây không đúng về bản chất nhiệt học của quá trình này?
+A. Nội năng của khối đá tăng lên trong suốt quá trình nóng chảy.
+B. Nhiệt lượng hấp thụ trong quá trình này gọi là nhiệt nóng chảy.
+C. Khoảng cách trung bình giữa các phân tử nước giảm đi khi chuyển từ đá sang nước lỏng.
+*D. Thế năng tương tác giữa các phân tử nước giảm khi khối đá tan ra hoàn toàn.
+Lời giải: Khi nóng chảy, các liên kết bị phá vỡ, thế năng tương tác giữa các phân tử tăng lên (chứ không giảm). Chọn D
+
+Câu 10. Một khối chất rắn kết tinh đang nóng chảy ở nhiệt độ nóng chảy $T_n$. Nếu ta tiếp tục cung cấp nhiệt lượng $Q$ cho khối chất này nhưng nó chưa tan hoàn toàn, nhận định nào sau đây là đúng?
+A. Nhiệt độ của phần chất rắn còn lại tăng lên, phần chất lỏng không đổi.
+*B. Nhiệt độ của toàn bộ hệ rắn - lỏng vẫn giữ nguyên ở $T_n$.
+C. Nội năng của hệ không đổi vì nhiệt độ của hệ không thay đổi.
+D. Nhiệt độ của hệ tăng dần theo lượng nhiệt lượng $Q$ nhận vào.
+Lời giải: Trong suốt quá trình nóng chảy của chất rắn kết tinh, nhiệt độ của hệ giữ nguyên không đổi tại nhiệt độ nóng chảy $T_n$ cho đến khi toàn bộ khối chất tan hết. Chọn B
+
+Câu 11. Cung cấp nhiệt lượng $Q$ cho một khối nước đá ở $0^{\circ}C$ làm nó tan thành nước ở $0^{\circ}$C. Trong quá trình này, nội năng của hệ tăng lên chủ yếu là do
+A. Động năng trung bình của các phân tử tăng do nhiệt độ không đổi.
+*B. Thế năng tương tác giữa các phân tử tăng do khoảng cách giữa chúng thay đổi khi chuyển thể.
+C. Cả động năng và thế năng phân tử đều tăng vì hệ nhận nhiệt lượng $Q$.
+D. Nội năng không thay đổi do nhiệt độ của hệ giữ nguyên ở $0^{\circ}$C
+Lời giải: Trong quá trình chuyển thể ở nhiệt độ không đổi ($0^{\circ}C$), động năng trung bình của các phân tử không đổi. Nhiệt lượng $Q$ nhận vào được dùng để phá vỡ liên kết tinh thể, làm thay đổi khoảng cách và cấu trúc liên kết giữa các phân tử, dẫn đến thế năng phân tử tăng. Chọn B
+
+Câu 12. Người ta dùng vảy hàn (thiếc hàn) để nối hai mảnh đồng lại với nhau. Để mối hàn thực hiện thành công mà không làm hỏng hay biến dạng vật hàn, vảy hàn cần có đặc điểm nào sau đây?
+A. Nhiệt độ nóng chảy lớn hơn của đồng để mối hàn chịu nhiệt tốt hơn.
+B. Nhiệt nóng chảy riêng lớn hơn của đồng để tránh cho vảy hàn bị chảy quá nhanh.
+*C. Nhiệt độ nóng chảy nhỏ hơn của đồng để vảy hàn chảy lỏng trước đồng.
+D. Nhiệt độ nóng chảy và nhiệt nóng chảy riêng đều bằng của đồng để kết dính đồng nhất.
+Lời giải: Để hàn, vảy hàn phải nóng chảy ra và khuếch tán vào vật hàn trước khi vật hàn bị nóng chảy, do đó nhiệt độ nóng chảy của vảy hàn phải nhỏ hơn vật hàn (đồng). Chọn C
+
+Câu 13. Trong các phát biểu về quá trình nóng chảy của một chất rắn kết tinh, phát biểu nào sau đây là đúng?
+A. Trong suốt quá trình nóng chảy, nhiệt lượng cung cấp làm tăng nhiệt độ của chất rắn.
+B. Nhiệt nóng chảy riêng phụ thuộc vào khối lượng của khối chất rắn đem đun.
+C. Nhiệt nóng chảy riêng của một chất thay đổi liên tục theo thời gian đun.
+*D. Nhiệt lượng cung cấp trong quá trình nóng chảy chỉ làm phá vỡ liên kết tinh thể chứ không làm tăng nhiệt độ.
+Lời giải: Đối với chất rắn kết tinh, trong suốt thời gian nóng chảy nhiệt độ không đổi; nhiệt lượng nhận vào chỉ dùng để làm suy yếu/phá vỡ các liên kết tinh thể và tăng thế năng tương tác giữa các hạt. Chọn D
+
+Câu 14. Nhận định nào sau đây là sai khi nói về quá trình nóng chảy của một chất rắn kết tinh tinh khiết ở áp suất chuẩn?
+A. Nhiệt nóng chảy riêng phụ thuộc vào bản chất của chất rắn.
+*B. Trong suốt quá trình nóng chảy, nhiệt độ của vật liên tục tăng lên do nhận thêm nhiệt lượng.
+C. Khi bắt đầu hóa lỏng hoàn toàn, nếu tiếp tục cung cấp nhiệt lượng thì nhiệt độ của chất lỏng mới bắt đầu tăng.
+D. Nhiệt lượng cung cấp cho vật nóng chảy dùng để làm phá vỡ liên kết tinh thể.
+Lời giải: Với chất rắn kết tinh, trong suốt quá trình nóng chảy, nhiệt độ không đổi (nhiệt lượng nhận vào chỉ dùng để làm đứt gãy các liên kết tinh thể). Chọn B
+
+Câu 15. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước đá, một học sinh thả khối nước đá ở $0^{\circ}C$ vào cốc nước lỏng ở $0^{\circ}C$ đặt trong môi trường cách nhiệt hoàn toàn. Sau một thời gian, khối nước đá sẽ
+A. tan ra hoàn toàn vì nước lỏng truyền nhiệt cho nước đá.
+B. đông đặc lại thành đá vì nước đá truyền lạnh cho nước.
+*C. không thay đổi khối lượng vì không có sự truyền nhiệt giữa hai vật cùng nhiệt độ.
+D. tan một phần rồi ngưng lại do nhiệt độ hệ giảm xuống dưới $0^{\circ}C.$
+Lời giải: Điều kiện để có sự truyền nhiệt là phải có sự chênh lệch nhiệt độ ($\Delta T > 0$). Vì cả nước đá và nước lỏng đều ở $0^{\circ}C$ nên hệ đạt cân bằng nhiệt ngay từ đầu, không có sự trao đổi nhiệt để làm tan đá hay đông đặc nước. Chọn C
+
+Câu 16. Vào mùa đông ở các vùng xứ lạnh, người ta nhận thấy khi tuyết bắt đầu tan (nóng chảy), nhiệt độ môi trường xung quanh thường hạ thấp và cảm giác rét buốt hơn cả lúc tuyết đang rơi. Nguyên nhân vật lí của hiện tượng này là gì?
+A. Tuyết tan giải phóng ra không khí các dòng khí lạnh từ bên trong khối băng.
+B. Khi tuyết tan làm tăng độ ẩm không khí làm giảm khả năng giữ nhiệt của Trái Đất.
+C. Tuyết rơi ngăn chặn tia tử ngoại, khi tuyết tan làm mất đi lớp bảo vệ này.
+*D. Quá trình nóng chảy của tuyết cần thu một ẩn nhiệt lớn từ môi trường không khí xung quanh.
+Lời giải: Nóng chảy là quá trình thu nhiệt. Để tuyết tan thành nước, nó phải thu một lượng năng lượng lớn (ẩn nhiệt nóng chảy) từ không khí xung quanh, khiến nhiệt độ không khí môi trường giảm xuống. Chọn D
+
+Câu 17. Một học sinh dùng nhiệt kế Celsius đo nhiệt độ của một cốc nước đá đang tan và một cốc nước xôi. Bạn đó nhận xét: "Vì cốc nước đá ở $0^{\circ}C$ nên các phân tử nước trong cốc hoàn toàn không có động năng (động năng trung bình của các phân tử bằng 0)". Nhận xét này đúng hay sai, vì sao?
+A. Đúng, vì $0^{\circ}C$ là mốc không tuyệt đối của nhiệt độ.
+B. Đúng, vì ở $0^{\circ}C$ nước đóng thành đá nên các phân tử đứng yên hoàn toàn.
+C. Sai, vì chỉ có thể khí mới có chuyển động nhiệt, còn chất lỏng và chất rắn thì không.
+*D. Sai, vì $0^{\circ}C$ chỉ là mốc quy ước theo thang Celsius; chuyển động nhiệt của các phân tử chỉ dừng lại ở $0 K$ (khoảng $-273,15^{\circ}C$).
+Lời giải: Thang Celsius chọn $0^{\circ}C$ làm mốc quy ước (nhiệt độ nước đá tan ở áp suất tiêu chuẩn), không phải mốc nhiệt độ tuyệt đối. Động năng trung bình của phân tử chỉ bằng 0 tại độ Kệt tuyệt đối ($0 K \approx -273,15^{\circ}C$). Chọn D
+
+Câu 18. Trong thí nghiệm đo nhiệt nóng chảy riêng của nước một chất rắn kết tinh bằng bình nhiệt lượng kế, người ta tính nhiệt nóng chảy riêng của chất rắn theo công thức $\lambda = P\Delta t/m$. Trong đó: P là công suất tỏa nhiệt của dây sợi đốt trong bình nhiệt lượng kế; $\Delta t$ là thời gian đun; và m là khối lượng chấn rắn bị nóng chảy. Nếu nhiệt độ nóng chảy của chất rắn lớn hơn nhiệt độ môi trường bên ngoài thì giá trị $\lambda$ tính được theo công thức trên sẽ
+A. nhỏ hơn thực tế vì chưa tính đến nhiệt mà chất rắn nhận từ môi trường.
+*B. lớn hơn thực tế vì chưa tính đến nhiệt mà chất rắn tỏa ra môi trường.
+C. lớn hơn thực tế vì khối lượng chất rắn giảm dần khi nóng chảy.
+D. nhỏ hơn thực tế vì khối lượng chất rắn tăng dần khi nóng chảy.
+Lời giải: $\lambda = \frac{P\Delta t}{m} > \lambda_{tt} = \frac{HP\Delta t}{m}$. Chọn B
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Xét tính đúng, sai của các phát biểu sau khi nói về nhiệt nóng chảy riêng của một chất rắn kết tinh.
+a) Nhiệt nóng chảy riêng của một chất rắn kết tinh là nhiệt lượng cần thiết để làm cho 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy. (Đ)
+b) Nhiệt nóng chảy riêng của một chất rắn kết tinh phụ thuộc vào áp suất môi trường. (Đ)
+c) Dưới một áp suất xác định, nhiệt nóng chảy riêng của một chất rắn kết tinh phụ thuộc vào nhiệt lượng mà khối chất nhận được trong quá trình nóng chảy. (S)
+d) Đơn vị của nhiệt nóng chảy riêng trong hệ SI là cal/kg. (S)
+Lời giải: a)  Đúng
+b)  Đúng. Nhiệt nóng chảy riêng của một chất rắn kết tinh có phụ thuộc vào áp suất môi trường.
+c)  Sai. Nhiệt nóng chảy riêng đặc trưng cho bản chất của chất rắn ở áp suất và nhiệt độ nóng chảy xác định, không phụ thuộc nhiệt lượng nhận vào.
+d)  Sai. Đơn vị của nhiệt nóng chảy riêng trong hệ SI là J/kg.
+
+Câu 2. Khi tiến hành đun nóng một lượng chất $X$ ở thể rắn, người ta đã vẽ được đồ thị biểu diễn sự thay đổi nhiệt độ của $X$ theo thời gian như hình.
+Hình: de/hinh/thaythanh-b05-h2.png
+a) Chất $X$ nóng chảy ở nhiệt độ $80^{\circ}C.$ (Đ)
+b) Trong khoảng thời gian từ thời điểm 3 phút đến thời điểm 6 phút, nhiệt độ của chất $X$ không tăng chứng tỏ trong thời gian này chất $X$ không nhận nhiệt lượng. (S)
+c) Chất rắn $X$ là chất rắn vô định hình. (S)
+d) Đoạn $AB$ trên đồ thị cho biết chất $X$ đang tan chảy. (S)
+Lời giải: a)  Đúng
+b)  Sai. Vẫn nhận nhiệt lượng để phá vỡ liên kết (tăng thế năng)
+c)  Sai. Chất rắn $X$ có nhiệt độ nóng chảy xác định nên là chất rắn kết tinh
+d)  Sai. Chất X đang ở thể rắn và tăng nhiệt độ
+
+Câu 3. Một nhóm học sinh thảo luận phương án thí nghiệm làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường khi đo nhiệt nóng chảy riêng của nước đá. Họ dùng các dụng cụ: phễu chứa nước đá (1), dây điện trở (2), cốc (3), cân điện tử (4) như hình bên.
+Nhóm học sinh cho rằng: Trong thời gian cấp điện cho dây điện trở, nếu xác định được chính xác khối lượng nước đả tan chảy vào cốc do nhiệt lượng nhận từ dây điện trở thì sẽ giảm được càng nhiều ảnh hưởng của sự trao đổi nhiệt giữa nước đá với môi trường.
+Phương án thí nghiệm của họ gồm hai giai đoạn và được tóm tắt như sau:
+Giai đoạn 1: Chưa cấp điện cho dây điện trở: Xác định khối lượng $m_1$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $t_1$.
+Giai đoạn 2: Cấp điện cho dây điện trở: Xác định khối lượng $m_2$ của nước đá tan và đã chảy từ phễu vào cốc trong khoảng thời gian $t_2$.
+Ở cả hai giai đoạn, coi rằng khối lượng nước đá tan và đã chảy vào cốc do nhiệt lượng nhận từ môi trường trong khoảng thời gian bằng nhau là như nhau và bỏ qua các ảnh hưởng khác (bay hơi, ngưng tụ của nước,...)
+Hình: de/hinh/thaythanh-b05-h3.jpeg
+a) Ở giai đoạn 1, nước đá tan do nhận nhiệt lượng từ môi trường. (Đ)
+b) Ở giai đoạn 2, nước đá tan do nhận nhiệt lượng từ dây điện trở và từ môi trường. (Đ)
+c) Nếu $t_2 = t_1$ thì có thể coi khối lượng của nước đá tan do nhận nhiệt lượng từ dây điện trở là $m = m_2 - m_1$. (Đ)
+d) Phương án thí nghiệm này là một trong những phương án có thể làm giảm được ảnh hưởng của sự trao đổi nhiệt với môi trường đến kết quả thí nghiệm. (Đ)
+Lời giải: a)  Đúng
+b)  Đúng
+c)  Đúng. Khối lượng nước đá nóng chảy do nhận nhiệt từ môi trường trong giai đoạn 1 là $m_1$.
+Khối lượng nước đá nóng chảy do nhận nhiệt từ môi trường và nguồn điện trong giai đoạn 2 là $m_2$. Vì $t_2 = t_1$, do đó khối lượng của nước đá tan do nhận nhiệt lượng từ nguồn điện là $m = m_2 - m_1$.
+d)  Đúng
+
+Câu 4. Một học sinh dự định làm thí nghiệm để xác định nhiệt nóng chảy riêng của một chất rắn bằng bộ dụng cụ gồm: Cân điện tử; Nồi đun bằng điện có kèm theo nhiệt kế và điều chỉnh được công suất cấp nhiệt; Đồng hồ bấm giờ.
+Học sinh đó cho rằng: Tại nhiệt độ nóng chảy của chất rắn, nếu tiến hành đun hai lần với thời gian đun bằng nhau, nhưng công suất đun khác nhau, thì số liệu thu được có thể giúp làm giảm ảnh hưởng của sự trao đổi nhiệt với môi trường bên ngoài đến độ chính xác của kết quả đo nhiệt nóng chảy riêng.
+Thí nghiệm được tiến hành qua hai giai đoạn như sau:
+Giai đoạn 1: Đun chất rắn tại nhiệt độ nóng chảy trong thời gian $t$, với công suất $P_1$, thì xác định được khối lượng chất rắn bị giảm trong quá trình đun (do bị nóng chảy) là $m_1$.
+Giai đoạn 2: Đun chất rắn tại nhiệt độ nóng chảy cũng trong thời gian $t$, nhưng với công suất khác là $P_2$, thì xác định được khối lượng chất rắn bị giảm trong quá trình đun là $m_2$.
+Biết rằng nhiệt độ nóng chảy của chất rắn thấp hơn nhiệt độ môi trường. Coi nhiệt lượng trao đổi với môi trường bên ngoài trong hai giai đoạn là bằng nhau. Giả sử nhiệt độ vỏ và thân nồi đun luôn bằng với nhiệt độ chất rắn.
+Hình: de/hinh/thaythanh-b05-h4.png
+a) Trong quá trình thí nghiệm, chất rắn tỏa nhiệt ra môi trường bên ngoài. (S)
+b) Nhiệt lượng mà chất rắn hấp thụ trong Giai đoạn 2 là $P_2t$. (S)
+c) Trong cả hai giai đoạn thí nghiệm, vỏ và thân nồi đun không hấp thụ nhiệt. (Đ)
+d) Nhiệt nóng chảy riêng của chất rắn có giá trị là $\frac{(P_2 - P_1)t}{m_2 + m_1}$. (S)
+Lời giải: a)  Sai. Do nhiệt độ nóng chảy của chất rắn thấp hơn nhiệt độ môi trường nên trong quá trình thí nghiệm chất rắn nhận nhiệt từ môi trường.
+b)  Sai. Ở giai đoạn 2, nước đá nhận nhiệt từ sợi đốt và cả từ môi trường. Do đó nhiệt lượng mà nước đá nhận vào là: $Q_{\text{thu(2)}} = Q_{\text{sợi đốt tỏa(2)}} + Q_{mt2} = P_2t + Q_{mt}$
+Từ biểu thức trên ta thấy nhiệt lượng mà chất rắn hấp thụ trong giai đoạn 2 lớn hơn $P_2t$
+c)  Đúng. Trong cả hai giai đoạn thí nghiệm, do nhiệt độ của chất rắn không thay đổi trong quá trình nóng chảy nên nhiệt độ của vỏ và thân nồi đun cũng không thay đổi $\rightarrow Q_{\text{nồi}} = C\Delta T = 0$, tức vỏ và thân nồi đun không hấp thụ nhiệt.
+d)  Sai. Phương trình cân bằng nhiệt trong giai đoạn 1 là: $m_1\lambda = P_1t + Q_{mt}$ (1)
+Phương trình cân bằng nhiệt trong giai đoạn 2 là: $m_2\lambda = P_2t + Q_{mt}$ (2)
+Lấy $(2) - (1)$ được $m_2\lambda - m_1\lambda = (P_2 - P_1)t$ ⇒ $\lambda = \frac{(P_2 - P_1)t}{m_2 - m_1}$
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Sử dụng thông tin sau cho câu 1 và câu 2: Một học sinh thực hiện thí nghiệm đo nhiệt nóng chảy riêng của nước đá bằng cách thả 40,5 g nước đá ở nhiệt độ 0°C vào một bình có chứa 152 g nước ở nhiệt độ 62,8°C. Đợi đến khi hệ cân bằng nhiệt thì thấy đá tan hết và nhiệt độ cân bằng của hệ khi đó là $32,5^{\circ}C.$ Giả sử nhiệt hấp thụ bởi thành bình và nhiệt tỏa ra môi trường bên ngoài là không đáng kể. Cho nhiệt dung riêng của nước bằng 4180 J/kgK.
+Nhiệt lượng mà nước đá đã nhận vào trong quá trình trao đổi nhiệt bằng bao nhiêu kilôjun (kJ, làm tròn kết quả đến chữ số hàng phần mười).
+Đáp án: 19,3
+Lời giải: Nhiệt lượng mà nước đá đã nhận vào bằng với nhiệt lượng mà nước lỏng tỏa ra, ta có:
+$Q = m_nc_n.(t_n - t) = 0,152.4180.(62,8 - 32,5) = 19251,408 J \approx 19,3 kJ$
+Trả lời ngắn: 19,3
+
+Câu 2. Sử dụng thông tin sau cho câu 1 và câu 2: Một học sinh thực hiện thí nghiệm đo nhiệt nóng chảy riêng của nước đá bằng cách thả 40,5 g nước đá ở nhiệt độ 0°C vào một bình có chứa 152 g nước ở nhiệt độ 62,8°C. Đợi đến khi hệ cân bằng nhiệt thì thấy đá tan hết và nhiệt độ cân bằng của hệ khi đó là $32,5^{\circ}C.$ Giả sử nhiệt hấp thụ bởi thành bình và nhiệt tỏa ra môi trường bên ngoài là không đáng kể. Cho nhiệt dung riêng của nước bằng 4180 J/kgK.
+Nhiệt nóng chảy riêng của nước đá đo được là $x.10^5 J/kg$. Tìm x (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 3,39
+Lời giải: $Q = m_d(\lambda + c\Delta t)$ ⇒ $19251,408 = 40,5.10^{-3}.(\lambda + 4180.32,5)$ ⇒ $\lambda \approx 3,39.10^5 J/kg$
+Trả lời ngắn: 3,39
+
+Câu 3. Sử dụng thông tin sau cho câu 3 và câu 4: Một học sinh tiến hành thí nghiệm xác định nhiệt nóng chảy riêng của nước đá với một nhiệt lượng kế có dây nung công suất 24 W cùng với cân và cốc hứng nước. Tiến hành như sau:
+Bước 1: Cho lượng nước đá đang tan vào nhiệt lượng kế. Dùng cốc hứng nước chảy ra từ nhiệt lượng kế trong thời gian 6 phút thì thu được khối lượng nước trong cốc là 4 gam.
+Bước 2: Bật biến áp nguồn để dây nung nóng lượng đá cũng trong thời gian 6 phút. Sau đó học sinh ghi nhận tổng lượng nước trong cốc là 34 gam.
+Hãy xác định khối lượng nước do dây nung của nhiệt lượng kế làm tan chảy theo đơn vị gam?
+Hình: de/hinh/thaythanh-b05-h5.png
+Đáp án: 26
+Lời giải: $\Delta m = 34 - 4 - 4 =$ 26 gam
+Trả lời ngắn: 26
+
+Câu 4. Sử dụng thông tin sau cho câu 3 và câu 4: Một học sinh tiến hành thí nghiệm xác định nhiệt nóng chảy riêng của nước đá với một nhiệt lượng kế có dây nung công suất 24 W cùng với cân và cốc hứng nước. Tiến hành như sau:
+Bước 1: Cho lượng nước đá đang tan vào nhiệt lượng kế. Dùng cốc hứng nước chảy ra từ nhiệt lượng kế trong thời gian 6 phút thì thu được khối lượng nước trong cốc là 4 gam.
+Bước 2: Bật biến áp nguồn để dây nung nóng lượng đá cũng trong thời gian 6 phút. Sau đó học sinh ghi nhận tổng lượng nước trong cốc là 34 gam.
+Tính toán theo thí nghiệm thì xác định được nhiệt nóng chảy riêng của nước đá là $a.10^5 J/kg$. Hãy xác định a (làm tròn kết quả đến hàng phần trăm)?
+Hình: de/hinh/thaythanh-b05-h5.png
+Đáp án: 3,32
+Lời giải: $\lambda = \frac{Pt}{\Delta m} = \frac{24.6.60}{26.10^{-3}} \approx 3,32.10^5 J/kg$
+Trả lời ngắn: 3,32
+
+Câu 5. Sử dụng thông tin sau cho câu 5 và câu 6: Thả một cục nước đá nặng 0,5 kg đang ở -10°C vào 4,2 kg nước lỏng ở $80^{\circ}C.$ Biết nhiệt dung riêng của nước đá là $2100 J/kg.K$, nhiệt dung riêng của nước là $4200 J/kg.K$, và nhiệt nóng chảy riêng của nước là 333000 J/kg.
+Nhiệt độ của hệ sau khi cân bằng nhiệt bằng bao nhiêu $^{\circ}C$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 62,5
+Lời giải: Nhiệt lượng để nước đá tăng lên $0^{\circ}$C là $Q_d = m_dc_d\Delta t_d = 0,5.2100.10 = 10500 J$
+Nhiệt nóng chảy hoàn toàn $Q_{nc} = m_d\lambda = 0,5.333000 = 166500 J$
+Nhiệt lượng nước tỏa ra nếu hạ xuống $0^{\circ}$C là $Q_n = m_nc_n\Delta t_n = 4,2.4200.80 = 1411200 J$
+Vì $Q_n > Q_d + Q_{nc}$ nên nước đá tan hoàn toàn và nhiệt độ cân bằng lớn hơn $0^{\circ}$C
+$Q_d + Q_{nc} + m_dc_nt = m_nc_n(t_n - t) \Rightarrow 10500 + 166500 + 0,5.4200.t = 4,2.4200.(80 - t) \Rightarrow t \approx 62,5^{\circ}C$
+Trả lời ngắn: 62,5
+
+Câu 6. Sử dụng thông tin sau cho câu 5 và câu 6: Thả một cục nước đá nặng 0,5 kg đang ở -10°C vào 4,2 kg nước lỏng ở $80^{\circ}C.$ Biết nhiệt dung riêng của nước đá là $2100 J/kg.K$, nhiệt dung riêng của nước là $4200 J/kg.K$, và nhiệt nóng chảy riêng của nước là 333000 J/kg.
+Nhiệt lượng mà 4,2 kg nước lỏng đã tỏa ra trong quá trình trao đổi nhiệt là x.$10^5$ J. Tìm x (làm tròn kết quả đến chữ số hàng phần trăm).
+Đáp án: 3,08
+Lời giải: $Q_{\text{tỏa}} = m_nc_n(t_n - t) = 4,2.4200.(80 - 62,5) \approx 3,08.10^5 J/kg$
+Trả lời ngắn: 3,08
