@@ -145,10 +145,11 @@ a) Quá trình truyền nhiệt từ nguồn nóng cho tác nhân làm cho nội
 b) Toàn bộ nhiệt lượng mà tác nhân nhận được từ nguồn nóng đều được biến thành công. (S)
 c) Nếu không có nguồn lạnh thì nhiệt độ của tác nhân sẽ tăng lên rất nhanh và dẫn đến hỏng động cơ. (Đ)
 d) Trong động cơ đốt trong, tác nhân là hỗn hợp khí trộn nhiên liệu trong xilanh. (Đ)
-Lời giải: a) Đúng: 
-b) Sai: 
-c) Đúng: 
-d) Đúng: 
+Lời giải: (Lời giải do Góc Lý Tin soạn.)
+a) Đúng: tác nhân nhận nhiệt lượng từ nguồn nóng nên nội năng của tác nhân tăng.
+b) Sai: theo nguyên lí II, động cơ nhiệt không thể biến toàn bộ nhiệt lượng nhận được thành công; một phần phải truyền cho nguồn lạnh.
+c) Đúng: không có nguồn lạnh thì tác nhân không thải được nhiệt, nhiệt độ tăng nhanh làm hỏng động cơ.
+d) Đúng: trong động cơ đốt trong, tác nhân là hỗn hợp khí và nhiên liệu cháy trong xilanh.
 
 Câu 3. Hình vẽ mô tả thí nghiệm của nhà vật lý Joule về mối liên hệ giữa công, nội năng và nhiệt lượng. Thí nghiệm này là cơ sở thực nghiệm hình thành định luật I của nhiệt động lực học.
 Hình: de/hinh/thaythanh-a04-h3.png

@@ -7,28 +7,28 @@ A. (1) thay đổi; (2) đẳng tích.
 B. (1) xác định; (2) đẳng tích.
 C. (1) thay đổi; (2) đẳng áp.
 *D. (1) xác định; (2) đẳng áp.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Quá trình biến đổi trạng thái của một khối lượng khí xác định khi giữ áp suất không đổi gọi là quá trình đẳng áp. **Chọn D**
 
 Câu 2. Quá trình biến đổi trạng thái của một lượng khí xác định, trong đó thể tích được giữ không thay đổi là
 *A. Quá trình đẳng tích
 B. Quá trình đẳng nhiệt
 C. Quá trình đoạn nhiệt
 D. Quá trình đẳng áp
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Quá trình biến đổi trạng thái trong đó thể tích giữ không đổi gọi là quá trình đẳng tích. **Chọn A**
 
 Câu 3. Đối với một lượng khí lý tưởng xác định, liên hệ giữa thể tích và nhiệt độ tuyệt đối trong quá trình đẳng áp là:
 A. $pV = hằng\ số$
 B. $\frac{P}{T} = hằng\ số$
 C. $\frac{P}{V} = hằng\ số$
 *D. $\frac{V}{T} = hằng\ số$
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Định luật Charles cho quá trình đẳng áp: thể tích tỉ lệ thuận với nhiệt độ tuyệt đối, $\frac{V}{T}$ = hằng số. **Chọn D**
 
 Câu 4. Công thức nào sau đây không liên quan đến các đẳng quá trình?
 A. $\frac{p}{T} =$ hằng số.
 B. $p_{1}V_{1} = p_{2}V_{2}$.
 *C. $\frac{p}{V} =$ hằng số.
 D. $\frac{V}{T} =$ hằng số.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) $\frac{p}{T}$ = hằng số (đẳng tích), $p_1V_1 = p_2V_2$ (đẳng nhiệt), $\frac{V}{T}$ = hằng số (đẳng áp). Hệ thức $\frac{p}{V}$ = hằng số không ứng với đẳng quá trình nào. **Chọn C**
 
 Câu 5. Hiện tượng quả bóng bàn bị bẹp được nhúng vào nước thì phồng lên như cũ liên quan đến đẳng quá trình nào của chất khí?
 A. Vì trong hiện tượng này, thể tích khí tăng theo nhiệt độ nên liên quan đến quá trình đẳng áp.
@@ -50,7 +50,7 @@ A. (1) chuyển động hỗn loạn; (2) không còn.
 *B. (1) di chuyển tự do; (2) không còn.
 C. (1) di chuyển tự do; (2) vẫn còn.
 D. (1) chuyển động hỗn loạn; (2) vẫn còn.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Gần nhiệt độ ngưng tụ, lực tương tác giữa các phân tử đáng kể nên không thể coi phân tử khí di chuyển tự do được nữa; chất khí không còn tuân theo định luật Boyle hay Charles. **Chọn B**
 
 Câu 8. Hình bên mô tả quá trình biến đồi trạng thái trong hệ tọa độ (trục tung thể tích của khối khí V - trục hoành nhiệt độ của khối khí T) của một lượng khí lí tưởng xác định. Đó là quá trình
 Hình: de/hinh/thaythanh-b10-h16.png

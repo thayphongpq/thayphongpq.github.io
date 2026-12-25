@@ -7,14 +7,14 @@ Câu 1. Đơn vị đo áp suất là
 B. N / m.
 C. kg.m.
 D. m.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Áp suất có đơn vị là pascal: 1 Pa = 1 N/m². **Chọn A**
 
 Câu 2. Phân tử khí lí tưởng có
 A. động năng bằng 0.
 B. động lượng bằng 0.
 *C. thế năng bằng 0.
 D. khối lượng bằng 0.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong mô hình khí lí tưởng, các phân tử chỉ tương tác khi va chạm nên thế năng tương tác giữa các phân tử bằng 0. **Chọn C**
 
 Câu 3. Cho số Avogadro là N$_{A}$. Một khối khí có số mol là n thì số phân tử có trong khối khí là
 *A. nN$_{A}$
@@ -28,7 +28,7 @@ A. Khối lượng của phân tử khí.
 B. Tốc độ chuyển động của phân tử khí.
 C. Động lượng của phân tử khí.
 *D. Kích thước của phân tử khí.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Khí lí tưởng coi phân tử là chất điểm, nên bỏ qua kích thước của phân tử. **Chọn D**
 
 Câu 5. Cho số Avogadro là N$_{A}$. Một khối khí tinh khiết có khối lượng m, khối lượng mol phân tử là M thì số phân tử có trong khối khí là
 A. $MN_{A}/m$
@@ -49,7 +49,7 @@ A. một phần.
 B. một nửa.
 C. gần hết.
 *D. toàn bộ.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Các phân tử khí chuyển động hỗn loạn về mọi phía nên một lượng khí luôn chiếm toàn bộ thể tích bình chứa. **Chọn D**
 
 Câu 8. Một khối khí lí tưởng đựng trong một xi-lanh kín cách nhiệt. Đẩy pít-tông để nén khối khí trong xi-lanh, trong quá trình này,
 A. nhiệt độ khối khí không thay đổi.
@@ -63,7 +63,7 @@ A. nghiên cứu về nhiệt.
 *B. là cơ học chất điểm.
 C. là cơ học vật rắn.
 D. nghiên cứu về cấu tạo chất.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong mô hình khí lí tưởng, mỗi phân tử được coi là một chất điểm, nên có thể áp dụng các định luật Newton của cơ học chất điểm. **Chọn B**
 
 Câu 10. Nội năng của một khối khí lí tưởng
 A. tăng khi thể tích khối khí tăng và nhiệt độ khối khí không thay đổi.
@@ -93,7 +93,7 @@ Câu 13. Hai phân tử khí lí tưởng chuyển động va chạm vào nhau. 
 B. hai phân tử khí này dính vào nhau cùng chuyển động thẳng đều.
 C. hai phân tử khí này bị biến dạng và giảm tốc độ.
 D. hai phân tử khí này dính vào nhau và đứng yên.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Va chạm giữa các phân tử khí lí tưởng là va chạm đàn hồi; sau va chạm hai phân tử bật ra theo hai hướng và chuyển động thẳng đều cho đến lần va chạm tiếp theo. **Chọn A**
 
 Câu 14. Phát biểu nào sau đây là sai khi nói về tính chất của các phân tử chất khí?
 A. Các phân tử chuyển động hỗn loạn, không ngừng.
@@ -121,7 +121,7 @@ Câu 17. Quan sát các hạt khói chuyển động lơ lửng trong không kh�
 B. chuyển động của các phân tử không khí là chuyển động Brown.
 C. chuyển động chậm của các hạt khói là chuyển động Brown còn chuyển động nhanh thì không phải.
 D. chuyển động của cả các hạt khói và các phân tử khí đều là chuyển động Brown.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Chuyển động Brown là chuyển động của các hạt nhỏ lơ lửng (hạt khói), do các phân tử không khí va chạm vào chúng. Chuyển động của chính các phân tử khí không gọi là chuyển động Brown. **Chọn A**
 
 Câu 18. Một khối khí lí tưởng đựng trong một xi-lanh kín. Đẩy pít-tông để nén thật chậm khối khí sao cho nhiệt độ của khối khí không thay đổi, trong quá trình này,
 A. nội năng của khối khí tăng do khối khí nhận công.

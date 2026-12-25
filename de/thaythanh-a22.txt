@@ -15,14 +15,14 @@ A. nhiệt nóng chảy riêng.
 B. nhiệt độ sôi.
 *C. nhiệt dung riêng.
 D. nhiệt hóa hơi riêng.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nhiệt lượng cần cung cấp cho 1 kg chất để nhiệt độ tăng thêm 1 °C (1 K) là nhiệt dung riêng của chất đó. **Chọn C**
 
 Câu 3. Với k là hằng số Boltzmann, một lượng khí có nhiệt độ nhiệt động $T$, động năng tịnh tiến trung bình của phân tử khí là
 A. ${\bar{E}}_{d} = \frac{3}{2}kT^{2}$.
 B. ${\bar{E}}_{d} = \frac{2}{3}kT$.
 *C. ${\bar{E}}_{d} = \frac{3}{2}kT$.
 D. ${\bar{E}}_{d} = \frac{2}{3}kT^{2}$.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Động năng tịnh tiến trung bình của phân tử khí: $\bar{E}_d = \frac{3}{2}kT$. **Chọn C**
 
 Câu 4. Trong từ trường đều có độ lớn cảm ứng từ $B$, độ lớn của từ thông qua khung dây dẫn hình vuông cạnh dài $a$ không thể là
 *A. $2Ba^{2}$.
@@ -206,7 +206,10 @@ Cường độ dòng điện cảm ứng chạy qua cuộn dây là: $I_{c} = \f
 
 Câu 4. Đặt điện áp xoay chiều có giá trị hiệu dụng U không đổi vào hai đầu cuộn sơ cấp của một máy biến áp lí tưởng thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là 100 V. Nếu giảm số vòng dây cuộn thứ cấp đi 100 vòng hoặc giảm số vòng dây của cuộn sơ cấp đi 100 vòng thì điện áp hiệu dụng hai đầu cuộn thứ cấp để hở tương ứng là 90 V hoặc 120 V. Giá trị của U bằng bao nhiêu V?
 Đáp án: 60
-Lời giải: Đáp án: 60
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Máy biến áp lí tưởng: $\frac{U}{100} = \frac{N_1}{N_2}$ (1); $\frac{U}{90} = \frac{N_1}{N_2 - 100}$ (2); $\frac{U}{120} = \frac{N_1 - 100}{N_2}$ (3).
+Chia (1) cho (2): $\frac{90}{100} = \frac{N_2 - 100}{N_2} \Rightarrow N_2 = 1000$ vòng, khi đó $N_1 = 10U$.
+Thay vào (3): $\frac{U}{120} = \frac{10U - 100}{1000} \Rightarrow 1000U = 1200U - 12000 \Rightarrow U = 60$ V.
+Đáp án: 60
 
 Câu 5. Nội dung câu 5 và 6: Một bình nhiệt lượng kế cách nhiệt lí tưởng (bỏ qua nhiệt dung của vỏ bình) ban đầu chứa $m_{1} = 0,4\text{ kg}$ nước ở nhiệt độ $t_{1} = 25\text{°C}$. Người ta thả vào bình một cục nước đá có khối lượng $m_{2} = 0,2\text{ kg}$ ở nhiệt độ $t_{2} = - 20\text{°C}$ và chờ cho hệ đạt trạng thái cân bằng nhiệt lần thứ nhất. Sau đó, người ta bật một dây đốt nóng có công suất tỏa nhiệt không đổi $P = 420\text{ W}$ nhúng trong bình (hiệu suất truyền nhiệt cho hệ là $100\%$) trong khoảng thời gian $t = 230\text{ s}$ rồi tắt dây đốt. Cho nhiệt dung riêng của nước là $c_{\text{n}} = 4200\text{ J/(kg.K)}$, của nước đá là $c_{\text{đ}} = 2100\text{ J/(kg.K)}$, nhiệt nóng chảy riêng của nước đá là $\lambda = 3,36.10^{5}\text{ J/kg}$.
 Hình: de/hinh/thaythanh-a22-h9.png

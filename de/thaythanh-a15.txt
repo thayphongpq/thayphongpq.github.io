@@ -186,7 +186,9 @@ Trả lời ngắn: 0,5
 
 Câu 2. Áp suất ban đầu của một lượng khí lí tưởng là $4\text{ atm}$. Giữ nhiệt độ của khí không đổi, tăng áp suất của khí thêm $4\text{ atm}$ thì thể tích của khí thay đổi một lượng $3\text{ lít}$. Thể tích ban đầu của khí là bao nhiêu lít (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 6
-Lời giải: Trả lời ngắn: 6
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nhiệt độ không đổi nên $p_1V_1 = p_2V_2$. Tăng áp suất thì thể tích giảm: $4V = (4 + 4)(V - 3)$.
+$\Rightarrow 4V = 8V - 24 \Rightarrow V = 6$ lít.
+Đáp án: 6
 
 Câu 3. Nội dung câu 3 và 4: Pháo điện từ (Railgun) là một công nghệ vũ khí tiên tiến sử dụng lực điện từ để bắn đầu đạn với tốc độ siêu thanh, động năng lớn thu được giúp tăng tầm bắn và sức công phá của súng mà không cần thuốc nổ. Cấu tạo gồm hai thanh ray kim loại song song nằm ngang nối với nguồn điện mạnh và một thanh dẫn (đầu đạn) đặt vuông góc với hai ray. Khi dòng điện chạy qua hệ thống, từ trường mạnh xuất hiện, tạo lực từ đẩy thanh dẫn làm đầu đạn di chuyển với tốc độ rất cao (hình dưới). Giả sử một súng điện từ loại nhỏ dùng cho thí nghiệm có khoảng cách hai ray (chiều rộng đạn pháo MN) là 5 cm, cấp nguồn tạo dòng điện 10 kA, từ trường do hệ thống tạo ra xem như đều có độ lớn 0,16 T, vuông góc với mặt phẳng hai ray. Đạn pháo chuyển động không vận tốc đầu, trượt trên ray dài 1,5 m.
 Hình: de/hinh/thaythanh-a15-h7.png

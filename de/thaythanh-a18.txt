@@ -95,7 +95,7 @@ Hình: de/hinh/thaythanh-a18-h1.png
 B. Hình 2.
 C. Hình 3.
 D. Hình 4.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Khi áp suất không đổi (quá trình đẳng áp), V tỉ lệ thuận với T: đồ thị V–T là đường thẳng kéo dài đi qua gốc tọa độ. Hình 1 biểu diễn đúng quá trình này. **Chọn A**
 
 Câu 14. Tốc độ bay hơi của nước biển trong ruộng muối không phụ thuộc vào yếu tố nào sau đây?
 Hình: de/hinh/thaythanh-a18-h2.png
@@ -103,7 +103,7 @@ A. Diện tích mặt thoáng của ruộng muối.
 B. Nhiệt độ không khí và nước biển trong ruộng muối.
 C. Tốc độ gió thổi qua ruộng muối.
 *D. Thể tích lượng nưởc biển trong ruộng muối.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Tốc độ bay hơi phụ thuộc diện tích mặt thoáng, nhiệt độ và gió, không phụ thuộc thể tích (lượng) nước trong ruộng. **Chọn D**
 
 Câu 15. Trong hình vẽ bên, lực từ tác dụng vào thanh AB đang có xu hướng làm hai lò xo (3) bị giãn. Để lò xo có trạng thái tự nhiên không bị giãn thì
 Hình: de/hinh/thaythanh-a18-h3.png

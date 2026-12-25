@@ -14,49 +14,49 @@ A. (1) nội năng; (2) tiến tới cân bằng.
 B. (1) áp suất; (2) tiến tới cân bằng.
 C. (1) nội năng; (2) cân bằng.
 *D. (1) áp suất; $(2)$ cân bằng.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Khi thể tích, nhiệt độ và áp suất của một lượng khí không đổi, ta nói lượng khí ở trạng thái cân bằng. **Chọn D**
 
 Câu 3. Tập hợp ba thông số nào sau đây xác định trạng thái của một lượng khí xác định?
 A. Áp suất, thể tích, khối lượng.
 *B. Áp suất, nhiệt độ, thể tích.
 C. Thể tích, trọng lượng, áp suất.
 D. Áp suất, nhiệt độ, khối lượng.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trạng thái của một lượng khí xác định được mô tả bởi ba thông số: áp suất p, thể tích V và nhiệt độ T. **Chọn B**
 
 Câu 4. ...(1)... trạng thái của một lượng khí...(2)... có thể đo hoặc xác định được bằng các dụng cụ đo lường. Điền các cụm từ thích hợp vào các chỗ trống.
 *A. (1) Các thông số; (2) đều là đại lượng.
 B. (1) Các thông số; (2) đa số đại lượng.
 C. (1) Các hàm; (2) đều là đại lượng.
 D. (1) Các hàm; (2) đa số đại lượng.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Các thông số trạng thái (p, V, T) của một lượng khí đều là đại lượng đo hoặc xác định được bằng dụng cụ đo. **Chọn A**
 
 Câu 5. Đơn vị đo áp suất, thể tích, nhiệt độ trong hệ $SI$ lần lượt là
 A. Pa, lít, K.
 *B. $Pa,m^{3},\text{ }K$.
 C. Bar, $m^{3},K$.
 D. $Pa,m^{3},\ ^{\circ}C.$
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong hệ SI: áp suất đo bằng Pa, thể tích bằng m³, nhiệt độ bằng K. **Chọn B**
 
 Câu 6. Đẳng quá trình là quá trình biến đổi trạng thái của một khối khí xác định trong đó
 *A. một thông số không đổi, hai thông số thay đổi.
 B. hai thông số không đổi, một thông số thay đổi.
 C. ba thông số thay đổi.
 D. khối lượng không đổi.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Đẳng quá trình là quá trình trong đó một thông số trạng thái giữ không đổi, hai thông số còn lại thay đổi. **Chọn A**
 
 Câu 7. Quá trình biến đổi trạng thái trong đó nhiệt độ được giữ không đổi gọi là quá trình
 *A. Đẳng nhiệt
 B. Đẳng tích
 C. Đẳng áp
 D. Đoạn nhiệt
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Quá trình giữ nhiệt độ không đổi gọi là quá trình đẳng nhiệt. **Chọn A**
 
 Câu 8. Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích V, áp suất p và nhiệt độ tuyệt đối T. Hệ thức nào sau đây diễn tả sai định luật Boyle?
 A. $pV =$hằng số.
 B. $p_{1}V_{1} = p_{2}V_{2}$.
 *C. $\frac{p_{1}}{V_{1}} = \frac{p_{2}}{V_{2}}$.
 D. $\frac{p_{1}}{V_{2}} = \frac{p_{2}}{V_{1}}$.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Định luật Boyle: $p_1V_1 = p_2V_2$, tương đương $\frac{p_1}{V_2} = \frac{p_2}{V_1}$. Hệ thức $\frac{p_1}{V_1} = \frac{p_2}{V_2}$ không đúng với định luật Boyle. **Chọn C**
 
 Câu 9. Đường biểu diễn nào sau đây biểu diễn mối liên hệ giữa thể tích và áp suất của một lượng khí xác định trong quá trình đẳng nhiệt?
 Hình: de/hinh/thaythanh-b09-h25.png
@@ -64,7 +64,7 @@ A. Chỉ đường (4).
 *B. Chỉ đường (1).
 C. Chỉ đường (1), (2) và (4).
 D. Cả (1), (2), (3) và (4).
-Lời giải: Hypebol. **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong quá trình đẳng nhiệt, p tỉ lệ nghịch với V nên đồ thị p–V là đường hypebol. Theo hình, chỉ đường (1) có dạng hypebol. **Chọn B**
 
 Câu 10. Đồ thị biểu diễn hai đường đẳng nhiệt của cùng một lượng khí lí tưởng biểu diễn như hình vẽ. Mối quan hệ về nhiệt độ của hai đường đẳng nhiệt này là
 Hình: de/hinh/thaythanh-b09-h26.png
@@ -72,7 +72,7 @@ A. $T_{2} < T_{1}$
 *B. $T_{2} > T_{1}$
 C. $T_{2} \leq T_{1}$
 D. $T_{2} = T_{1}$
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Với cùng thể tích, đường đẳng nhiệt nằm xa gốc tọa độ hơn có áp suất lớn hơn, ứng với nhiệt độ cao hơn. Theo hình, đường $T_2$ ở xa gốc hơn nên $T_2 > T_1$. **Chọn B**
 
 Câu 11. Hình bên mô tả quá trình biến đổi trạng thái trong hệ tọa độ (trục tung áp suất $p$ - trục hoành nghịch đảo thể tích của khối khí $1/V$) của một lượng khí lí tưởng xác định. Đó là quá trình
 Hình: de/hinh/thaythanh-b09-h31.png
@@ -115,7 +115,7 @@ A. Áp kế gắn nối tiếp với xilanh.
 *B. Thước đo được gắn dọc theo thân xilanh.
 C. Mức vạch trên giá đỡ thí nghiệm.
 D. Trục của piston nằm ngoài xilanh.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Thể tích khí trong xilanh được đọc trên thước đo (vạch chia) gắn dọc theo thân xilanh. **Chọn B**
 
 Câu 16. Sử dụng các thông tin sau cho các câu từ 14 đến 18: Trong bài thực hành khảo sát quá trình đẳng nhiệt (định luật Boyle), một nhóm học sinh tiến hành đo đạc sự biến đổi trạng thái của một lượng khí xác định chứa trong xilanh kín. Hệ thống thí nghiệm bao gồm: xilanh trong suốt, piston có thể di chuyển, thước đo gắn dọc thân xilanh và áp kế. Học sinh tiến hành thay đổi thể tích k hí bằng cách dịch chuyển piston thật chậm, chờ trạng thái khí ổn định, sau đó đọc và ghi nhận các giá trị áp suất $p$ cùng thể tích $V$ tương ứng.
 Trong quá trình thay đổi trạng thái khí, tại sao phải thao tác đẩy hoặc kéo piston một cách thật chậm?
@@ -123,7 +123,7 @@ A. Để tránh làm hỏng áp kế do áp suất thay đổi quá đột ngộ
 B. Để giảm thiểu ma sát giữa piston và thành xilanh gây sai số.
 C. Để dễ dàng dừng tay đúng tại các vạch chia chẵn trên thước đo.
 *D. Để khối khí có đủ thời gian đạt cân bằng nhiệt với môi trường, đảm bảo quá trình là đẳng nhiệt.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nén hoặc kéo piston thật chậm để khối khí kịp trao đổi nhiệt, cân bằng nhiệt với môi trường; nhờ vậy nhiệt độ khí không đổi, đúng điều kiện của định luật Boyle. **Chọn D**
 
 Câu 17. Sử dụng các thông tin sau cho các câu từ 14 đến 18: Trong bài thực hành khảo sát quá trình đẳng nhiệt (định luật Boyle), một nhóm học sinh tiến hành đo đạc sự biến đổi trạng thái của một lượng khí xác định chứa trong xilanh kín. Hệ thống thí nghiệm bao gồm: xilanh trong suốt, piston có thể di chuyển, thước đo gắn dọc thân xilanh và áp kế. Học sinh tiến hành thay đổi thể tích k hí bằng cách dịch chuyển piston thật chậm, chờ trạng thái khí ổn định, sau đó đọc và ghi nhận các giá trị áp suất $p$ cùng thể tích $V$ tương ứng.
 Khi học sinh nén khí làm thể tích V trong xilanh giảm dần, hiện tượng nào sau đây sẽ được quan sát thấy trên áp kế và bảng số liệu (nếu học sinh tuân thủ đúng nguyên tắc của tiến trình thí nghiệm)?

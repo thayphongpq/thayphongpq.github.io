@@ -7,7 +7,7 @@ Câu 1. Nguyên tắc tạo ra dòng điện xoay chiều là
 B. cho từ thông qua một khung dây dẫn biến đổi đều.
 C. cho từ thong qua một khung dây dẫn có giá trị tăng dần theo thời gian.
 D. đặt một khung dây dẫn trong một từ trường đều.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dòng điện xoay chiều được tạo ra khi từ thông qua khung dây biến thiên điều hòa, sinh ra suất điện động cảm ứng biến thiên điều hòa. **Chọn A**
 
 Câu 2. Khung dây kim loại phẳng có diện tích $S$, có $N$ vòng dây, quay đều với tốc độ góc $\omega$ quanh trục vuông góc với đường sức của một từ trường đều. Chọn gốc thời gian $t = 0s$ là lúc pháp tuyến của khung dây có chiều trùng với chiều của vectơ cảm ứng từ. Biểu thức xác định từ thông $\Phi$ qua khung dây là:
 A. $\Phi = \omega NBScos\omega t$.
@@ -67,28 +67,28 @@ A. chuyển động thẳng theo một chiều.
 B. dao động quanh một điểm cố định.
 C. quay quanh một điểm cố định.
 *D. quay quanh một trục cố định.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Rôto của máy phát điện xoay chiều quay quanh một trục cố định. **Chọn D**
 
 Câu 10. Kết luận nào đúng khi nói về cấu tạo và hoạt động của máy phát điện xoay chiều?
 A. Máy phát điện xoay chiều là có hai thành phần cơ bản: nam châm và cuộn dây dẫn.
 B. Nam châm là phần tạo ra từ trường, cuộn dây dẫn là phần trong đó xuất hiện suất điện động cảm ứng.
 C. Phần đứng yên gọi là stato, phần chuyển động gọi là rôto.
 *D. Tất cả các kết luận trên.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Máy phát điện xoay chiều gồm nam châm (tạo từ trường) và cuộn dây (nơi xuất hiện suất điện động cảm ứng); phần đứng yên là stato, phần quay là rôto. Cả ba kết luận đều đúng. **Chọn D**
 
 Câu 11. Nguyên tắc hoạt động của máy phát điện xoay chiều dựa trên hiện tượng
 A. quang điện trong.
 B. quang điện ngoài.
 C. cộng hưởng điện.
 *D. cảm ứng điện từ.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Máy phát điện xoay chiều hoạt động dựa trên hiện tượng cảm ứng điện từ. **Chọn D**
 
 Câu 12. Hầu hết các máy phát điện hiện nay hoạt động theo nguyên tắc
 A. khung dây chuyển động tịnh tiến trước nam châm.
 B. nam châm chuyển động tịnh tiến trước khung dây.
 C. cả khung dây và nam châm chuyển động tịnh tiến với nhau.
 *D. khung dây quay trong từ trường của nam châm hoặc nam châm quay trong lòng khung dây.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Hầu hết máy phát điện hiện nay cho khung dây quay trong từ trường của nam châm, hoặc cho nam châm quay trong lòng các cuộn dây, để từ thông biến thiên điều hòa. **Chọn D**
 
 Câu 13. Một điện trở được mắc vào hai cực của một máy phát điện xoay chiều một pha đang hoạt động. Gọi $I_{tb}$ là cường độ dòng điện trung bình trong một chu kì và $\mathcal{P}$ là công suất toả nhiệt ở điện trở. Hệ thức nào sau đây là đúng?
 A. $\mathcal{P} = 0$ và $I_{tb} = 0$.
@@ -102,7 +102,7 @@ Câu 14. Đối với máy phát điện xoay chiều có cuộn dây quay thì:
 B. stato là cuộn dây dẫn.
 C. stato là thanh quét.
 D. stato là 2 vành khuyên.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Ở máy có cuộn dây quay, cuộn dây là rôto nên phần đứng yên (stato) là nam châm. **Chọn A**
 
 Câu 15. Một học sinh đang tìm hiểu một máy phát điện xoay chiều đơn giản như minh hoạ trên hình bên. Kí hiệu X trên sơ đồ chỉ bộ phận nào?
 Hình: de/hinh/thaythanh-b19-h2.png
@@ -110,28 +110,28 @@ Hình: de/hinh/thaythanh-b19-h2.png
 B. Hai chổi quét.
 C. Hai cực từ.
 D. Hai cuộn cảm.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Bộ phận X gắn với trục quay của khung dây là hai vành khuyên, chúng tiếp xúc với hai chổi quét để đưa dòng điện ra mạch ngoài. **Chọn A**
 
 Câu 16. Bộ góp điện (hai vành khuyên và thanh quét) trong máy phát điện xoay chiều có khung dây quay có tác dụng gì?
 A. Làm cho khung dây quay được chắc chắn.
 *B. Đưa dòng điện ra khỏi phần ứng và tránh cho các dây dẫn của phần ứng không bị xoắn.
 C. Dùng để xoắn các dây nối với mạch ngoài.
 D. Dùng để xoắn các dây của phần ứng.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Bộ góp (vành khuyên và chổi quét) đưa dòng điện từ khung dây đang quay ra mạch ngoài mà dây nối không bị xoắn. **Chọn B**
 
 Câu 17. Trong máy phát điện xoay chiều, vành khuyên và thanh quét quay theo khung dây dẫn hay đứng yên?
 A. Cả hai đều quay theo khung.
 B. Thanh quét quay, vành khuyên đứng yên.
 *C. Vành khuyên quay, thanh quét đứng yên.
 D. Cả hai đều đứng yên.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Hai vành khuyên gắn vào trục và quay cùng khung dây; hai thanh quét đứng yên, tì sát vào vành khuyên. **Chọn C**
 
 Câu 18. Đối với máy phát điện xoay chiều có nam châm quay thì:
 A. stato là nam châm.
 *B. stato là cuộn dây dẫn.
 C. stato là thanh quét.
 D. stato là 2 vành khuyên.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Ở máy có nam châm quay, nam châm là rôto nên phần đứng yên (stato) là cuộn dây dẫn. **Chọn B**
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Cho một khung dây quay đều quanh trục cố định (trục quay trùng với trục đối xứng của mặt phẳng khung) trong từ trường đều (vectơ cảm ứng từ B vuông góc với trục quay).
@@ -139,20 +139,22 @@ a) Khi khung dây quay, từ thông qua khung dây biến đổi, tạo ra suấ
 b) Suất điện động cảm ứng đạt cực đại thì mặt phẳng khung dây song song với đường sức từ. (Đ)
 c) Suất điện động cảm ứng không phụ thuộc vào tốc độ quay của khung dây. (S)
 d) Khi khung dây quay với tốc độ không đổi, suất điện động cảm ứng sẽ có giá trị không đổi. (S)
-Lời giải: a) Đúng: 
-b) Đúng: 
-c) Sai: 
-d) Sai: 
+Lời giải: (Lời giải do Góc Lý Tin soạn.)
+a) Đúng: khung quay làm từ thông biến thiên nên xuất hiện suất điện động cảm ứng.
+b) Đúng: khi mặt phẳng khung song song với đường sức, từ thông bằng 0 nhưng tốc độ biến thiên từ thông lớn nhất, nên suất điện động cực đại.
+c) Sai: suất điện động cực đại $E_0 = NBS\omega$ tỉ lệ với tốc độ góc.
+d) Sai: suất điện động biến thiên điều hòa theo thời gian dù tốc độ quay không đổi.
 
 Câu 2. Nội dung sau đề cập đến máy phát điện xoay chiều và pin.
 a) Cả máy phát điện xoay chiều và pin đều có thể dùng để thắp sáng bóng đèn. (Đ)
 b) Dòng điện do pin tạo ra là dòng điện 1 chiều. (Đ)
 c) Dòng điện xoay chiều do máy phát điện xoay chiều tạo ra có cường độ biến thiên theo thời gian, theo hàm số sin hay cosin và chiều biến thiên tuần hoàn theo thời gian. (Đ)
 d) Chỉ dòng điện xoay chiều mới dùng để chạy các động cơ điện còn pin thì không. (S)
-Lời giải: a) Đúng: 
-b) Đúng: 
-c) Đúng: 
-d) Sai: 
+Lời giải: (Lời giải do Góc Lý Tin soạn.)
+a) Đúng: cả hai đều là nguồn điện, đều thắp sáng được bóng đèn.
+b) Đúng: pin tạo ra dòng điện một chiều.
+c) Đúng: dòng điện do máy phát điện xoay chiều tạo ra biến thiên điều hòa (theo hàm sin) theo thời gian.
+d) Sai: pin vẫn chạy được động cơ điện một chiều (ví dụ đồ chơi, quạt mini).
 
 Câu 3. Một khung dây dẫn phẳng có N vòng, diện tích mỗi vòng là S, có thể quay đều với tần số góc $\omega$ quanh trục $\Delta$ như hình bên. Biết tại thời điểm $t = 0$ thì góc $\alpha = 0$ và khung dây được nối với điện trở R thành mạch điện kín.
 Hình: de/hinh/thaythanh-b19-h3.png

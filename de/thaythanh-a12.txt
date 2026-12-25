@@ -206,7 +206,10 @@ Trả lời ngắn: 23
 Câu 5. Nội dung câu 5 và 6: Bóng thám không là một thiết bị sử dụng phổ biến trong ngành khí tượng để thu thập dữ liệu về các thông số thời tiết như nhiệt độ, độ ẩm, áp suất và hướng gió ở độ cao khác nhau của bầu khí quyển. Bóng thám không chứa khí hydrogen (xem như khí lí tưởng) sẽ bị nổ khi thể tích tăng đến $72,0$ m$^{3}$ ở áp suất trong bóng $1,82.10^{4}$ Pa. Tại mặt đất, một bóng thám không có thể tích $15,8$ m$^{3}$, ở nhiệt độ $27^{\circ}$C và áp suất $1,05.10^{5}$ Pa được thả vào không gian. Biết điều kiện tiêu chuẩn khối lượng riêng của hydrogen bằng $0,089$ kg/m$^{3}$.
 Khối lượng khí hydrogen đã được bơm vào bóng thám không trước khi thả là bao nhiêu kilogam (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,33
-Lời giải: Trả lời ngắn: 1,33
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Đưa lượng khí ở mặt đất về điều kiện tiêu chuẩn ($p_0 = 1,013.10^5$ Pa, $T_0 = 273$ K): $\frac{p_1V_1}{T_1} = \frac{p_0V_0}{T_0}$
+$\Rightarrow V_0 = \frac{1,05.10^5.15,8.273}{1,013.10^5.300} \approx 14,9$ m$^3$.
+Khối lượng hydrogen: $m = \rho_0V_0 = 0,089.14,9 \approx 1,33$ kg.
+Đáp án: 1,33
 
 Câu 6. Nội dung câu 5 và 6: Bóng thám không là một thiết bị sử dụng phổ biến trong ngành khí tượng để thu thập dữ liệu về các thông số thời tiết như nhiệt độ, độ ẩm, áp suất và hướng gió ở độ cao khác nhau của bầu khí quyển. Bóng thám không chứa khí hydrogen (xem như khí lí tưởng) sẽ bị nổ khi thể tích tăng đến $72,0$ m$^{3}$ ở áp suất trong bóng $1,82.10^{4}$ Pa. Tại mặt đất, một bóng thám không có thể tích $15,8$ m$^{3}$, ở nhiệt độ $27^{\circ}$C và áp suất $1,05.10^{5}$ Pa được thả vào không gian. Biết điều kiện tiêu chuẩn khối lượng riêng của hydrogen bằng $0,089$ kg/m$^{3}$.
 Càng lên cao nhiệt độ không khí càng giảm. Giả sử nhiệt độ giảm đều theo độ cao với tốc độ cứ lên cao $0,100$ km thì nhiệt độ giảm $0,65^{\circ}$C. Ở độ cao bao nhiêu kilomet so với mặt đất thì bóng bị nổ (làm tròn kết quả đến chữ số hàng phần mười)?

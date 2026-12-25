@@ -154,10 +154,11 @@ a) Đường sức từ trong ống dây đi từ phải qua trái (Đ)
 b) Tăng cường độ dòng điện sẽ làm tăng độ lớn từ trường (Đ)
 c) Thêm lõi sắt sẽ làm tăng độ lớn từ trường (Đ)
 d) Chiều của từ trường có thể bị đảo ngược nếu đảo chiều dòng điện (Đ)
-Lời giải: a) Đúng: 
-b) Đúng: 
-c) Đúng: 
-d) Đúng: 
+Lời giải: (Lời giải do Góc Lý Tin soạn.)
+a) Đúng: theo quy tắc nắm tay phải với chiều dòng điện trong hình, đường sức từ trong lòng ống dây đi từ phải sang trái.
+b) Đúng: cảm ứng từ trong ống dây tỉ lệ với cường độ dòng điện.
+c) Đúng: lõi sắt bị từ hóa, làm từ trường mạnh lên nhiều lần.
+d) Đúng: đảo chiều dòng điện thì chiều đường sức từ trong ống dây đảo ngược.
 
 Câu 2. Xét các điểm dọc theo trục của một vòng dây mang dòng điện, bắt đầu từ điểm $M$ ở bên trái vòng dây và kết thúc tại điểm $N$ ở bên phải vòng dây. Trong các phát biểu sau đây, phát biểu nào là đúng, phát biểu nào là sai?
 Hình: de/hinh/thaythanh-b14-h9.png
@@ -205,7 +206,9 @@ Trả lời ngắn: 31,4
 
 Câu 2. Biết độ lớn cảm ứng từ do một dây dẫn thẳng dài mang dòng điện $I$ tạo ra ở vị trí cách trục dây dẫn một khoảng $r$ là $B = 2,0.10^{- 7}.\frac{I}{r}$, với $B$ tính bằng tesla (T), $r$ tính bằng mét (m) và $I$ tính bằng ampe (A). Một dây dẫn thẳng dài mang dòng điện $10\text{ ampe}$. Độ lớn cảm ứng từ do dòng điện gây ra ở vị trí cách nó $2\text{ cm}$ lớn gấp mấy lần so với ở khoảng cách $4\text{ cm}$?
 Đáp án: 2
-Lời giải: Trả lời ngắn: 2
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Cảm ứng từ $B = 2.10^{-7}\frac{I}{r}$ tỉ lệ nghịch với khoảng cách r.
+$\frac{B_{2cm}}{B_{4cm}} = \frac{4}{2} = 2$.
+Đáp án: 2
 
 Câu 3. Nội dung câu 3, 4, 5 và 6: Trong vật lí và kĩ thuật, người ta thường sử dụng ống dây dẫn hình trụ tạo thành bởi một dây dẫn quấn đều quanh một lõi hình trụ (thường có chiều dài lớn hơn nhiều so với đường kính tiết diện). Khi cho dòng điện không đổi cường độ I đi vào dây dẫn, thực nghiệm chứng tỏ rằng, từ trường trong lòng ống dây là đều và cảm ứng từ trong lòng ống dây được cho bởi công thức: $B = 4\pi.10^{- 7}.\frac{N}{L}.I$, trong đó N là tổng số vòng dây, L là độ dài hình trụ.
 Hình: de/hinh/thaythanh-b14-h17.png

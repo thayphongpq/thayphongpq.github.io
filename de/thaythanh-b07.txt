@@ -7,21 +7,21 @@ A. $\ ^{\circ}F$.
 B. °C.
 *C. K.
 D. A.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong hệ SI, nhiệt độ đo bằng kelvin (K). **Chọn C**
 
 Câu 2. Sự nóng chảy là quá trình chuyển từ thể
 A. lỏng sang rắn.
 *B. rắn sang lỏng.
 C. khí sang lỏng.
 D. lỏng sang khí.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Sự nóng chảy là quá trình chất chuyển từ thể rắn sang thể lỏng. **Chọn B**
 
 Câu 3. Hai vật cho tiếp xúc sẽ không có sự truyền nhiệt nếu chúng có cùng
 A. nội năng.
 B. thể tích.
 C. nhiệt dung riêng.
 *D. nhiệt độ.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nhiệt chỉ truyền từ vật nóng hơn sang vật lạnh hơn; hai vật cùng nhiệt độ thì ở trạng thái cân bằng nhiệt, không truyền nhiệt cho nhau. **Chọn D**
 
 Câu 4. Thiết bị nào sau đây không được sử dụng để đo nhiệt dung riêng của nước
 Hình: de/hinh/thaythanh-b07-h1.png
@@ -32,28 +32,28 @@ A. Nhiệt lượng kế.
 B. Nhiệt kế.
 C. Cân điện tử.
 *D. Biến trở.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Đo nhiệt dung riêng của nước cần nhiệt lượng kế, nhiệt kế, cân, nguồn điện và oát kế (hoặc joulemeter). Biến trở không cần dùng trong thí nghiệm này. **Chọn D**
 
 Câu 5. Ở độ không tuyệt đối, một vật có
 *A. nội năng là tối thiểu.
 B. động năng chuyển động phân tử đạt cực đại.
 C. thế năng tương tác phân tử đạt cực đại.
 D. nội năng đạt cực đại.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Ở độ không tuyệt đối, chuyển động nhiệt của các phân tử là nhỏ nhất, nên nội năng của vật là tối thiểu. **Chọn A**
 
 Câu 6. Chuyển động Brown của các hạt phấn hoa trong chất lỏng chứng tỏ
 A. có lực hút giữa các phân tử chất lỏng.
 B. có lực đẩy giữa các phân tử chất lỏng.
 C. các hạt phấn hoa chuyển động nhiệt.
 *D. các phân tử chất lỏng chuyển động nhiệt.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Hạt phấn hoa chuyển động hỗn loạn vì bị các phân tử chất lỏng chuyển động nhiệt hỗn loạn va chạm từ mọi phía. Điều đó chứng tỏ các phân tử chất lỏng chuyển động nhiệt. **Chọn D**
 
 Câu 7. Chuyển động Brown có thể quan sát được trong các môi trường nào sau đây?
 A. Chất rắn và chất lỏng.
 B. Chất rắn và chất khí.
 *C. Chất lỏng và chất khí.
 D. Chân không và chất rắn.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Chuyển động Brown xảy ra với hạt nhỏ lơ lửng trong chất lỏng hoặc chất khí (ví dụ hạt khói trong không khí). **Chọn C**
 
 Câu 8. Với cùng một chất, quá trình chuyển thể nào sẽ làm tăng độ lớn lực liên kết trung bình giữa các phân tử nhiều nhất?
 A. Nóng chảy.
@@ -91,35 +91,35 @@ A. Các phân tử chất rắn dao động xung quanh các vị trí cân bằn
 B. Các phân tử chất lỏng dao động xung quanh các vị trí cân bằng cố định.
 *C. Các phân tử chất khí chuyển động hỗn loạn không ngừng.
 D. Các phân tử chất rắn, chất lỏng và chất khí đều chuyển động hỗn loạn như nhau.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Phân tử chất rắn dao động quanh vị trí cân bằng cố định; phân tử chất lỏng dao động quanh vị trí cân bằng không cố định; phân tử chất khí chuyển động hỗn loạn không ngừng. **Chọn C**
 
 Câu 13. Nhiệt hóa hơi riêng của nước dưới áp suất tiêu chuẩn là $2,{26.10}^{6}\text{ }J/kg$. Điều có có nghĩa là
 A. mỗi kilôgam nước sẽ tỏa ra nhiệt lượng $2,{26.10}^{6}\text{ }J$ khi hóa hơi hoàn toàn ở nhiệt độ sôi.
 *B. mỗi kilôgam nước cần thu nhiệt lượng $2,{26.10}^{6}\text{ }J$ để hóa hơi hoàn toàn ở nhiệt sôi.
 C. mỗi kilôgam nước sẽ tỏa ra nhiệt lượng $2,{26.10}^{6}\text{ }J$ khi hóa hơi hoàn toàn ở nhiệt độ bất kỳ.
 D. mỗi kilôgam nước cần thu nhiệt lượng $2,{26.10}^{6}\text{ }J$ để hóa hơi hoàn toàn ở nhiệt độ bất kỳ.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nhiệt hóa hơi riêng là nhiệt lượng mỗi kilôgam chất lỏng cần thu vào để hóa hơi hoàn toàn ở nhiệt độ sôi. **Chọn B**
 
 Câu 14. Kết luận nào sau đây là đúng về quá trình vật rắn tinh thể nóng chảy?
 A. Quá trình này vật tỏa nhiệt lượng và nội năng giảm.
 B. Quá trình này vật tỏa nhiệt lượng và nội năng không đổi.
 *C. Quá trình này vật thu nhiệt lượng và nội năng tăng.
 D. Quá trình này vật thu nhiệt lượng và nội năng không đổi.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Khi nóng chảy, vật rắn tinh thể thu nhiệt lượng; nhiệt độ không đổi nhưng thế năng tương tác phân tử tăng nên nội năng tăng. **Chọn C**
 
 Câu 15. Về cấu trúc vi mô của chất lỏng, phát biểu nào sau đây là đúng?
 *A. Các phân tử chất lỏng dao động nhưng không có vị trí cân bằng xác định.
 B. Khoảng cách giữa các phân tử chất lỏng rất lớn và lực tương tác giữa chúng rất yếu.
 C. Các phân tử chất lỏng sắp xếp có trật tự tạo thành mạng tinh thể.
 D. Các phân tử chất lỏng chuyển động hỗn loạn về mọi phía, chiếm không gian bình chứa.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Các phân tử chất lỏng dao động quanh vị trí cân bằng, nhưng các vị trí này không cố định mà luôn dịch chuyển. **Chọn A**
 
 Câu 16. Khi nước đá ở 0°C tan thành nước ở 0°C thì
 A. động năng trung bình của các phân tử tăng nhưng thế năng của các phân tử không đổi.
 *B. động năng trung bình của các phân tử không đổi và thế năng của các phân tử tăng lên.
 C. cả động năng trung bình và thế năng của các phân tử đều tăng.
 D. cả động năng trung bình và thế năng của các phân tử giảm đi.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nhiệt độ giữ ở 0 °C nên động năng trung bình của phân tử không đổi; nước đá thu nhiệt để tách liên kết, thế năng tương tác phân tử tăng. **Chọn B**
 
 Câu 17. Hình bên là một bảng thông tin dự báo thời tiết. Nhiệt độ trong bảng này tính theo thang nhiệt độ
 Hình: de/hinh/thaythanh-b07-h7.jpeg
@@ -127,7 +127,7 @@ A. Rankine.
 *B. Celsius.
 C. Kelvin.
 D. Fahrenheit.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dự báo thời tiết ở Việt Nam dùng thang nhiệt độ Celsius (°C). **Chọn B**
 
 Câu 18. Bảng bên dưới là nhiệt nóng chảy riêng của một số chất
 |                                | Đồng             | Bạc               | Nhôm              | Chì               |

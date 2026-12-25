@@ -14,7 +14,7 @@ A. có khối lượng riêng lớn.
 *B. có nhiệt dung riêng lớn.
 C. có nhiệt nóng chảy riêng lớn.
 D. có nhiệt độ nóng chảy lớn.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Chất làm mát cần hấp thụ được nhiều nhiệt mà nhiệt độ ít tăng, nên phải có nhiệt dung riêng lớn (như nước). **Chọn B**
 
 Câu 3. Khi từ thông qua một khung dây là $\Phi = \Phi_{0}cos\left( \omega t + \frac{\pi}{2} \right)$ thì suất điện động cảm ứng trên khung dây là $e = E_{0}cos(\omega t + \varphi)$. Biết $\Phi_{0},E_{0}$ và $\omega$ là các hằng số dương. Giá trị của $\varphi$ là
 A. $- \frac{\pi}{2}$.

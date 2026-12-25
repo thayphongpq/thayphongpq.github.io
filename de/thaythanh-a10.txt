@@ -207,7 +207,10 @@ Trả lời ngắn: 35
 
 Câu 4. Một ống thủy tinh một đầu kín dài 80 cm chứa không khí ở áp suất bằng áp suất khí quyển $p_{0} = 75$ cmHg. Ấn ống vào chậu thủy ngân theo phương thẳng đứng tới khi miệng đầu hở của ống ở dưới mặt thủy ngân 45 cm. Coi nhiệt độ của không khí trong ống không đổi. Độ cao của cột thủy ngân đi vào trong ống là bao nhiêu cm?
 Đáp án: 20
-Lời giải: Trả lời ngắn: 20
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Gọi h (cm) là chiều cao cột thủy ngân đi vào ống. Cột khí trong ống còn dài 80 − h, áp suất khí bằng $p_0 + (45 - h) = 120 - h$ (cmHg).
+Nhiệt độ không đổi: $75.80 = (120 - h)(80 - h) \Rightarrow h^2 - 200h + 3600 = 0$.
+Nghiệm phù hợp ($h < 45$): $h = \frac{200 - 160}{2} = 20$ cm.
+Đáp án: 20
 
 Câu 5. Nội dung câu 5 và câu 6: Một lượng khí lí tưởng được chứa trong một xi-lanh đặt thẳng đứng với piston đậy kín. Piston có khối lượng không đáng kể, tiết diện là $5,0\text{ cm}^{2}$ và có thể chuyển động không ma sát trong cylinder. Các khối trụ giống nhau có cùng khối lượng $m = 0,20\text{ kg}$, có thể đặt lên trên piston như Hình b. Biết nhiệt độ, áp suất khí quyển không đổi và có giá trị lần lượt là $27\text{ }^{\circ}\text{C}$ và $1,01.10^{5}\text{ Pa.}$ Cho gia tốc trọng trường $g = 9,8\text{ m/s}^{2}$.
 Hình: de/hinh/thaythanh-a10-h9.png

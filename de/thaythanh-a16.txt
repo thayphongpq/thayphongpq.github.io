@@ -93,7 +93,7 @@ A. $T_{1} > T_{2}$.
 B. $T_{1} = T_{2}$.
 *C. $T_{1} < T_{2}$.
 D. Chưa thể kết luận.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Với cùng một thể tích, đường đẳng nhiệt nằm xa gốc tọa độ hơn có áp suất lớn hơn, nên ứng với nhiệt độ cao hơn (pV = nRT). Theo hình, đường $T_2$ nằm xa gốc hơn nên $T_1 < T_2$. **Chọn C**
 
 Câu 14. Hình bên cho biết một số đường sức từ của nam châm thẳng. Hãy xác định tên hai cực của nam châm bên
 Hình: de/hinh/thaythanh-a16-h2.png

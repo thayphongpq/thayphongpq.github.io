@@ -7,77 +7,77 @@ A. cộng hưởng điện từ.
 *B. dòng Fu-cô.
 C. dao động tắt dần.
 D. lực ma sát trượt.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Phanh điện từ dùng dòng Foucault xuất hiện trong đĩa kim loại quay trong từ trường; lực từ tác dụng lên dòng này cản trở chuyển động. **Chọn B**
 
 Câu 2. Dòng Foucault không được ứng dụng ưu điểm trong đáp án nào dưới đây?
 A. Bếp từ.
 B. Phanh từ.
 C. Đồng hồ điện.
 *D. Máy biến áp.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong máy biến áp, dòng Foucault làm nóng lõi và hao phí năng lượng, nên đó là tác hại cần hạn chế (lõi ghép từ lá thép mỏng sơn cách điện). Bếp từ, phanh từ, đồng hồ điện đều ứng dụng dòng Foucault. **Chọn D**
 
 Câu 3. Nguyên lí hoạt động của thiết bị nào sau đây khác so với các thiết bị còn lại?
 *A. Quạt sưởi điện.
 B. Máy hàn cao tần.
 C. Sạc không dây.
 D. Máy dò kim loại.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Quạt sưởi điện hoạt động nhờ tác dụng nhiệt của dòng điện qua dây điện trở. Máy hàn cao tần, sạc không dây, máy dò kim loại đều dựa trên cảm ứng điện từ. **Chọn A**
 
 Câu 4. Đáp án nào không cho nguyên tắc hoạt động dựa trên hiện tượng cảm ứng điện từ?
 A. Máy biến áp.
 B. Đàn ghita điện.
 *C. Kính hiển vi.
 D. Bếp từ.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Kính hiển vi hoạt động dựa trên sự khúc xạ ánh sáng qua thấu kính, không dựa trên cảm ứng điện từ. **Chọn C**
 
 Câu 5. Dòng điện Foucault xuất hiện khi
 *A. cho khối vật dẫn chuyển động cắt các đường sức trong từ trường.
 B. đặt vật dẫn trong một từ trường đều.
 C. đặt vật dẫn dưới ánh sáng mặt trời.
 D. cho khối vật dẫn rơi tự do trong không khí.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dòng Foucault xuất hiện trong khối vật dẫn khi từ thông qua nó biến thiên, ví dụ khi khối vật dẫn chuyển động cắt các đường sức từ. **Chọn A**
 
 Câu 6. Phát biểu nào sau đây về dòng điện xoáy là đúng?
 A. Dòng điện xoáy không có tác dụng nhiệt.
 B. Dòng điện xoáy không thể tạo ra trong thép pha silicon.
 C. Dòng điện xoáy có thể tạo ra trong gốm sứ.
 *D. Dòng điện xoáy có bản chất là dòng điện cảm ứng.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dòng điện xoáy (Foucault) là dòng điện cảm ứng xuất hiện trong khối vật dẫn; nó có tác dụng nhiệt, không xuất hiện trong gốm sứ cách điện. **Chọn D**
 
 Câu 7. Trong bếp từ thì đáy nồi đặt trên bếp từ khi hoạt động sẽ nóng lên nhờ vào
 A. nhiệt truyền từ bếp đến đáy nồi.
 *B. sự toả nhiệt của dòng điện Foucault.
 C. ngọn lửa của bếp đốt nóng.
 D. chuyển động nhiệt của các electron ở đáy nồi.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Từ trường biến thiên của bếp từ sinh ra dòng Foucault trong đáy nồi kim loại; dòng này tỏa nhiệt làm đáy nồi nóng lên. **Chọn B**
 
 Câu 8. Để giảm tác hại của dòng Foucault ta thường dùng biện pháp nào dưới đây?
 A. Giảm chuyển động của vật dẫn trong từ trường.
 B. Các vật dẫn có xuất hiện dòng Foucault thường làm bằng chất dẫn điện tốt hơn.
 *C. Các vật dẫn có xuất hiện dòng Foucault thường được ghép bằng các lá thép mảnh.
 D. Giảm độ lớn cảm ứng từ.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Ghép vật dẫn từ các lá thép mỏng cách điện làm tăng điện trở trên đường đi của dòng xoáy, nhờ đó giảm dòng Foucault và hao phí. **Chọn C**
 
 Câu 9. Khi cho tấm kim loại bằng đồng hay nhôm dao động trong từ trường của nam châm, ta thấy:
 A. Tấm kim loại dao động điều hòa
 B. Tấm kim loại dao động tuần hoàn
 *C. Tấm kim loại chỉ dao động trong khoảng thời gian ngắn rồi dừng lại
 D. Tấm kim loại không dao động
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Khi tấm kim loại dao động trong từ trường, dòng Foucault xuất hiện và lực từ cản trở chuyển động, nên tấm chỉ dao động trong thời gian ngắn rồi dừng lại. **Chọn C**
 
 Câu 10. Máy dò kim loại được sử dụng ở những nơi cần kiểm tra an ninh. Phát biểu nào sau đây về máy dò kim loại là đúng?
 A. Máy dò có thể dùng trong sản xuất thực phẩm để loại cát, sỏi mịn trộn vào thực phẩm.
 *B. Khi máy dò phát hiện kim loại, dòng điện xoáy được tạo ra trong kim loại được phát hiện.
 C. Máy dò phải di chuyển nhanh khi sử dụng.
 D. Máy dò chỉ có thể phát hiện được sắt, thép.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Máy dò tạo từ trường biến thiên; khi gặp kim loại, dòng điện xoáy xuất hiện trong kim loại và sinh từ trường ngược lại mà máy phát hiện được. Máy dò phát hiện được nhiều kim loại, không chỉ sắt thép, và không dò được cát sỏi. **Chọn B**
 
 Câu 11. Phát biểu nào sau đây là không đúng?
 A. Dòng điện cảm ứng được sinh ra trong khối vật dẫn khi vật dẫn chuyển động trong từ trường hay được đặt trong từ trường biến đổi theo thời gian gọi là dòng điện Fu-cô.
 B. Dòng điện xuất hiện khi có sự biến đổi từ thông qua mạch điện kín gọi là dòng điện cảm ứng.
 C. Dòng điện Fu-cô được sinh ra khi khối kim loại chuyển động trong từ trường, có tác dụng chống lại chuyển động của khối kim loại đó.
 *D. Một tấm kim loại nối với hai cực của một nguồn điện thì trong tấm kim loại xuất hiện dòng điện Fu-cô.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nối tấm kim loại với hai cực nguồn điện thì có dòng điện dẫn thông thường, không phải dòng điện cảm ứng (dòng Foucault). Các phát biểu A, B, C đều đúng. **Chọn D**
 
 Câu 12. Một nam châm được gắn vào một động cơ và quay bên dưới một đĩa đồng được treo tự do như hình bên. Phát biểu nào sau đây là đúng?
 Hình: de/hinh/thaythanh-b20-h2.png
@@ -85,14 +85,14 @@ A. Đĩa vẫn đứng yên vì đồng không có tính từ.
 B. Đĩa quay cùng chiều với nam châm vì đồng có tính từ.
 *C. Đĩa quay cùng chiều với nam châm do dòng điện Foucault (dòng điện xoáy) được cảm ứng trong đĩa.
 D. Đĩa quay ngược chiều với nam châm do dòng điện Foucault (dòng điện xoáy) được cảm ứng trong đĩa.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nam châm quay làm từ thông qua đĩa đồng biến thiên, sinh ra dòng Foucault trong đĩa. Theo định luật Lenz, lực từ có xu hướng giảm chuyển động tương đối, nên đĩa bị kéo quay cùng chiều với nam châm. **Chọn C**
 
 Câu 13. Để làm giảm tác hại của dòng Foucault thì các vật dẫn có xuất hiện dòng Foucault thường được làm bằng các lá thép mỏng. Đáp án nào dưới đây sẽ không dùng để thao tác lên các lá thép mỏng này?
 A. Các lá thép mỏng được sơn cách điện.
 B. Các lá thép mỏng được đặt sát nhau.
 C. Các lá thép mỏng thường được đặt song song với các đường sức từ.
 *D. Các lá thép mỏng được đặt vuông góc với các đường sức từ để hứng được nhiều từ trường.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Các lá thép mỏng được sơn cách điện, ghép sát nhau và đặt song song với đường sức từ để giảm dòng Foucault. Đặt lá thép vuông góc với đường sức thì dòng xoáy lại lớn hơn, nên không dùng cách này. **Chọn D**
 
 Câu 14. Lò luyện điện cảm ứng thường được sử dụng trong công nghiệp để nấu chảy kim loại, thiết bị có dạng như hình vẽ. Khi cho dòng điện xoay chiều chạy qua cuộn dây, phát biểu nào sau đây là đúng?
 Hình: de/hinh/thaythanh-b20-h3.png
@@ -100,7 +100,7 @@ A. Dòng điện cảm ứng trong kim loại là dòng điện không đổi.
 *B. Dòng điện cảm ứng trong kim loại là dòng điện xoay chiều.
 C. Nếu tăng số vòng dây thì dòng điện cảm ứng trong kim loại sẽ yếu đi.
 D. Nếu tăng số vòng dây thì dòng điện cảm ứng trong kim loại vẫn giữ nguyên.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dòng điện xoay chiều trong cuộn dây tạo từ trường biến thiên điều hòa, nên dòng điện cảm ứng trong khối kim loại cũng là dòng điện xoay chiều; dòng này tỏa nhiệt làm nóng chảy kim loại. **Chọn B**
 
 Câu 15. Hình vẽ bên trình bày một sơ đồ phân loại đồng xu trong máy bán hàng tự động. Có một máng nghiêng cho đồng xu chuyển động từ khe thả đồng xu đến nam châm điện. Nếu không có lực nào cản chuyển động của đồng xu hoặc lực cản rất nhỏ thì đồng xu sẽ đập vào khối chắn, rơi theo hướng bị loại, không được chấp nhận để mua hàng. Đồng xu bằng kim loại đúng kích thước, được chấp nhận để mua hàng
 Phát biểu nào sau đây là đúng?
@@ -118,14 +118,14 @@ Câu 16. Nam châm vĩnh cửu (2) có tác dụng chính là:
 B. gây ra sự biến thiên của từ thông trong cuộn dây.
 C. để trang trí cho đẹp.
 D. để sinh ra dòng điện cảm ứng.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nam châm vĩnh cửu trong đàn ghita điện có tác dụng từ hóa dây đàn bằng thép; dây đàn dao động làm từ thông qua cuộn dây biến thiên. **Chọn A**
 
 Câu 17. Âm của đàn được phát ra từ
 A. hộp cộng hưởng của đàn.
 B. dây đàn truyền qua không khí.
 *C. máy tăng âm.
 D. sự va chạm của hai nam châm.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dao động của dây đàn tạo ra dòng điện cảm ứng yếu trong cuộn dây; dòng này được máy tăng âm khuếch đại và phát ra loa, nên âm phát ra từ máy tăng âm. **Chọn C**
 
 Câu 18. Hình vẽ thể hiện sơ đồ nguyên lý của lưu lượng kế điện từ. Một chất lỏng dẫn điện chảy trong một đường ống tròn làm bằng vật liệu phi từ tính có đường kính $d$. Giả sử trong chất lỏng có rất nhiều hạt mang điện tích âm và một từ trường đều $B$ vuông góc với hướng dòng chảy. Nếu hiệu điện thế giữa điểm $a$ và $b$ trong thành ống là $U$ thì lưu lượng chất lỏng trong đường ống là
 Hình: de/hinh/thaythanh-b20-h6.png
@@ -143,10 +143,11 @@ a) Bếp từ hoạt động dựa trên hiện tượng cảm ứng điện t�
 b) Nồi kim loại nóng lên được là do nhiệt sinh ra từ mặt bếp từ truyền đến nồi (S)
 c) Dòng điện cảm ứng xuất hiện ở nồi đun có tính chất xoáy (Đ)
 d) Nồi thường được làm bằng các lá thép mỏng sơn cách điện ghép sát nhau (S)
-Lời giải: a) Đúng: 
-b) Sai: 
-c) Đúng: 
-d) Sai: 
+Lời giải: (Lời giải do Góc Lý Tin soạn.)
+a) Đúng: bếp từ dựa trên hiện tượng cảm ứng điện từ.
+b) Sai: mặt bếp không nóng lên đáng kể; đáy nồi tự nóng nhờ dòng Foucault sinh ra trong nó.
+c) Đúng: dòng điện cảm ứng trong đáy nồi là dòng điện xoáy (Foucault).
+d) Sai: đáy nồi cần dòng Foucault lớn để tỏa nhiệt, nên làm bằng khối kim loại liền (thường có tính sắt từ), không ghép lá thép mỏng cách điện.
 
 Câu 2. Đàn guitar điện sử dụng P**ickup** để biến đổi dao động cơ của dây đàn thành tín hiệu điện. Pickup gồm một cuộn dây dẫn quấn quanh một nam châm, đặt ngay bên dưới dây đàn bằng thép. Cuộn dây nối với ampli (bộ khuếch đại). Tín hiệu điện sau khi khuếch đại được đưa đến loa và phát ra âm thanh.
 Hình: de/hinh/thaythanh-b20-h7.png

@@ -136,10 +136,11 @@ a) là tổng động năng và thế năng tương tác của các phân tử c
 b) là tổng động năng của các phân tử cấu tạo nên vật. (S)
 c) là tổng thế năng tương tác của các phân tử cấu tạo nên vật. (S)
 d) phụ thuộc vào nhiệt độ $T$ và thể tích $V$ của vật. (Đ)
-Lời giải: a) Đúng: 
-b) Sai: 
-c) Sai: 
-d) Đúng: 
+Lời giải: (Lời giải do Góc Lý Tin soạn.)
+a) Đúng: nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.
+b) Sai: thiếu phần thế năng tương tác giữa các phân tử.
+c) Sai: thiếu phần động năng của các phân tử.
+d) Đúng: động năng phân tử phụ thuộc nhiệt độ T, thế năng tương tác phụ thuộc khoảng cách giữa các phân tử, tức là phụ thuộc thể tích V.
 
 Câu 2. Nồi áp suất điện là loại nồi sử dụng nhiệt từ điện năng để đun nóng và tạo áp suất làm chín thức ăn. Nhờ đó thức ăn được làm chính nhanh và đều, giữ trọn vẹn chất dinh dưỡng bên trong. Nguyên lí hoạt động của nồi là chuyển hóa điện năng thành nhiệt năng, mâm của nồi tạo ra lượng nhiệt lớn làm nồi nóng lên, đồng thời hơi nóng trong nồi cũng tăng cao nhưng không thể thoát ra ngoài giúp áp suất tăng lên làm thức ăn nhanh chín. Mặc dù áp suất trong nồi khá cao nhưng vẫn đảm bảo ăn toàn cho người dùng, vì nồi có thể tự điều chỉnh nhiệt và thời gian, nồi sẽ vẫn khóa khi chưa xả hết hơi nóng ra ngoài.
 Hình: de/hinh/thaythanh-a03-h2.png

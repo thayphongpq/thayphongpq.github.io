@@ -42,7 +42,7 @@ A. Không đoán được
 B. Chuyển động chậm hơn.
 *C. Chuyển động nhanh hơn.
 D. Chuyển động không đổi.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nhiệt độ của nước càng cao thì các phân tử nước chuyển động càng nhanh, va chạm vào hạt phấn hoa càng mạnh, nên hạt phấn hoa chuyển động hỗn loạn nhanh hơn. **Chọn C**
 
 Câu 7. Bỏ một viên đá lạnh ở $0^{\circ}\text{C}$ vào một ly nước ở $0^{\circ}\text{C}$ đặt trong môi trường cách nhiệt hoàn toàn. Trạng thái của hệ sau một thời gian là gì?
 A. Viên đá tan hết thành nước.
@@ -63,21 +63,21 @@ A. Nhiệt năng của một vật bằng đồng năng của vật đó.
 B. Khi vật nằm yên thì nhiệt năng của vật bằng không.
 C. Khi nhiệt độ của vật là 0°C thì nhiệt năng của vật bằng không.
 *D. Nhiệt năng của một vật là tổng động năng của các phân tử, và không bằng 0 ở 0°C
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nhiệt năng (nội năng) của vật gắn với chuyển động của các phân tử, không phụ thuộc vật đứng yên hay chuyển động. Ở 0 °C (273 K) các phân tử vẫn chuyển động nên nhiệt năng khác 0. **Chọn D**
 
 Câu 10. Khi nói về cấu tạo động cơ nhiệt, phát biểu nào sau đây là sai?
 A. Động cơ nhiệt có 3 bộ phận cơ bản: nguồn nóng, bộ phận phát động, nguồn lạnh.
 *B. Nguồn nóng có tác dụng duy trì nhiệt độ cho động cơ nhiệt.
 C. Trong bộ phận phát động, tác nhân giãn nở sinh công.
 D. Nguồn lạnh nhận nhiệt lượng do tác nhân toả ra, làm giảm nhiệt độ của động cơ nhiệt.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Nguồn nóng có tác dụng cung cấp nhiệt lượng cho tác nhân, không phải duy trì nhiệt độ cho động cơ. Các phát biểu A, C, D đều đúng. **Chọn B**
 
 Câu 11. Phát biểu nào sau đây là đúng khi nói về nhiệt độ và thang đo nhiệt độ?
 A. 33 °C ứng với 300 K.
 *B. Nhiệt độ thay đổi 1°C cũng có nghĩa nhiệt độ thay đổi 1 K.
 C. Nhiệt độ theo thang đo nhiệt độ Celsius và Kelvin đều có thể nhận giá trị âm.
 D. Nhiệt độ tăng từ t (°C) lên 2t (°C) cũng có nghĩa nhiệt độ tăng từ T (K) lên 2T (K).
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Độ chia của thang Kelvin bằng độ chia của thang Celsius, nên nhiệt độ thay đổi 1 °C cũng là thay đổi 1 K. A sai vì 300 K ứng với khoảng 27 °C; C sai vì nhiệt độ Kelvin không âm; D sai vì T = t + 273. **Chọn B**
 
 Câu 12. Làm muối từ nước biển là ứng dụng của phương pháp bay hơi vì lí do nào?
 *A. Nước bay hơi, còn muối ở dạng rắn.
@@ -91,7 +91,7 @@ Câu 13. Nhận xét nào sau đây là đúng khi nói về sự thay đổi n�
 B. Không có sự chuyển hóa dạng năng lượng, chỉ có sự truyền nội năng từ vật này sang vật khác.
 C. Nếu vật được nhận công thì nội năng của vật giảm.
 D. Nếu vật thực hiện công lên vật khác thì nội năng của vật tăng.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Khi thực hiện công, có sự chuyển hóa năng lượng từ dạng khác (cơ năng) sang nội năng. Vật nhận công thì nội năng tăng, vật thực hiện công thì nội năng giảm. **Chọn A**
 
 Câu 14. Theo quy ước dấu của Nguyên lý I Nhiệt động lực học, trường hợp nào sau đây chắc chắn làm nội năng của hệ tăng ($\Delta U > 0$)?
 A. Hệ nhận nhiệt lượng và thực hiện công lên vật khác.

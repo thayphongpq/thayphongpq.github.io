@@ -7,14 +7,14 @@ A. tăng.
 B. thay đổi không đều.
 C. giảm.
 *D. không đổi.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong suốt quá trình sôi ở áp suất không đổi, chất lỏng tinh khiết nhận nhiệt để chuyển thể nên nhiệt độ giữ không đổi. **Chọn D**
 
 Câu 2. Quá trình một chất chuyển từ thể lỏng sang thể khí của các chất được gọi là
 A. nóng chảy.
 *B. hoá hơi.
 C. đông đặc.
 D. ngưng tụ.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Quá trình chuyển từ thể lỏng sang thể khí gọi là sự hóa hơi (gồm bay hơi và sôi). **Chọn B**
 
 Câu 3. Hiện tượng hình thành bông tuyết trong không khí là kết quả trực tiếp của quá trình
 A. kết tinh
@@ -35,14 +35,14 @@ A. chỉ dao động quanh vị trí cân bằng cố định.
 *B. chuyển động hỗn loạn không ngừng.
 C. luôn chuyển động cùng một hướng.
 D. không va chạm với thành bình.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Theo mô hình động học phân tử, các phân tử khí chuyển động hỗn loạn không ngừng và va chạm với nhau, với thành bình. **Chọn B**
 
 Câu 6. Định luật Boyle được áp dụng cho một lượng khí xác định khi
 *A. nhiệt độ của khí không đổi.
 B. áp suất của khí không đổi.
 C. thể tích của khí không đổi.
 D. khối lượng riêng của khí không đổi.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Định luật Boyle áp dụng cho một lượng khí xác định khi nhiệt độ không đổi (quá trình đẳng nhiệt). **Chọn A**
 
 Câu 7. Một lượng khí xác định được nén đẳng nhiệt sao cho thể tích giảm. Khi đó áp suất của khí
 A. giảm.
@@ -56,14 +56,14 @@ Câu 8. Trong quá trình đằng nhiệt của một khối khí lí tưởng x
 B. Charles
 C. Faraday
 D. Newton
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Quá trình đẳng nhiệt của một khối khí xác định tuân theo định luật Boyle: pV = hằng số. **Chọn A**
 
 Câu 9. Gọi p, V lần lượt là áp suất, thể tích của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Boyle?
 *A. pV = hằng số.
 B. p/V = hằng số.
 C. p²V = hằng số.
 D. pV² = hằng số.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Định luật Boyle: ở nhiệt độ không đổi, áp suất tỉ lệ nghịch với thể tích, tức là pV = hằng số. **Chọn A**
 
 Câu 10. Hệ thức nào sau đây cho biết mối liên hệ giữa khối lượng riêng D và áp suất p của một lượng khí xác định trong quá trình biến đổi đằng nhiệt
 A. p₁D₁ = p₂D₂
@@ -77,7 +77,7 @@ A. Hyperbol
 B. Đường thẳng kéo dài qua góc tọa độ
 *C. Đường thẳng vuông góc với trục OT
 D. Đường thẳng vuông góc với trục Op
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Trong quá trình đẳng nhiệt, T không đổi trong khi p thay đổi, nên trên đồ thị p–T đường biểu diễn là đoạn thẳng song song với trục Op, tức là vuông góc với trục OT. **Chọn C**
 
 Câu 12. Trong một xi lanh kính được cách nhiệt với môi trường, một khối khí xác định bị nén làm thể tích của khí giảm thì nội năng của vật
 *A. tăng lên
@@ -91,7 +91,7 @@ A. Số phân tử (hoặc nguyên tử) có trong một mol chất, có giá tr
 B. Số mol chất có trong một phân tử (hoặc nguyên tử) chất, có giá trị gần bằng 6,02.10²³mol$^{+1}$
 *C. Số phân tử (hoặc nguyên tử) có trong một mol chất, có giá trị gần bằng 6,02.10²³mol$^{-1}$
 D. Số mol chất có trong một phân tử (hoặc nguyên tử) chất, có giá trị gần bằng 6,02.10²³mol$^{-1}$
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Số Avogadro là số phân tử (hoặc nguyên tử) có trong 1 mol chất, $N_A \approx 6,02.10^{23}$ mol$^{-1}$. **Chọn C**
 
 Câu 14. Khi một chất lỏng đang sôi ở áp suất chuẩn, nếu ta tiếp tục cung cấp thêm nhiệt lượng thì:
 A. Nhiệt độ của chất lỏng tiếp tục tăng lên
@@ -105,7 +105,7 @@ A. trọng lượng của các phân tử khí.
 B. lực hút giữa các phân tử khí.
 *C. sự va chạm của các phân tử khí với thành bình.
 D. sự chuyển động có hướng của toàn bộ khối khí.
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Áp suất chất khí lên thành bình do các phân tử khí chuyển động hỗn loạn va chạm vào thành bình gây ra. **Chọn C**
 
 Câu 16. Bình nhiệt lượng kế có lớp không khí giữa hai thành bình. Tác dụng chính của lớp không khí là
 A. làm nhiệt độ của chất lỏng trong bình luôn tăng.
@@ -127,7 +127,7 @@ A. T₁ > T₂
 *B. T₁ \< T₂
 C. T₁ = T₂
 D. Chưa đủ dữ kiện
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Với cùng một thể tích V, đường đẳng nhiệt nằm xa gốc tọa độ hơn có áp suất lớn hơn. Theo pV = nRT, áp suất lớn hơn ứng với nhiệt độ cao hơn, nên đường ở xa gốc ứng với nhiệt độ lớn hơn; theo hình, $T_1 < T_2$. **Chọn B**
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Quan sát một hạt khói rất nhỏ lơ lửng trong không khí bằng kính hiển vi, người ta thấy hạt chuyển động hỗn loạn liên tục, mặc dù không khí trong phòng không có dòng đối lưu đáng kể. Để khảo sát chuyển động này, học sinh đánh dấu vị trí của hạt tại những khoảng thời gian bằng nhau rồi nối các vị trí liên tiếp, thu được đường biểu diễn chuyển động như hình bên.

@@ -22,21 +22,21 @@ A. Len-xơ.
 B. Am-pe.
 C. Lo-ren-xơ.
 *D. Fa-ra-đây.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Faraday (Fa-ra-đây) là người phát hiện hiện tượng cảm ứng điện từ (năm 1831). **Chọn D**
 
 Câu 4. Hiện tượng cảm ứng điện từ chỉ tồn tại trong khoảng thời gian từ thông qua mạch kín
 A. lớn nhất
 *B. biến thiên
 C. không đổi
 D. bằng 0
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dòng điện cảm ứng chỉ xuất hiện trong khoảng thời gian từ thông qua mạch kín biến thiên. **Chọn B**
 
 Câu 5. Định luật Len-xơ cho ta xác định được
 *A. chiều dòng điện cảm ứng.
 B. độ lớn dòng điện cảm ứng.
 C. chiều của lực từ.
 D. độ lớn của suất điện động.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Định luật Lenz dùng để xác định chiều của dòng điện cảm ứng: dòng điện cảm ứng có chiều sao cho từ trường của nó chống lại sự biến thiên từ thông. **Chọn A**
 
 Câu 6. Đại lượng vật lý nào sau đây là đại lượng vô hướng?
 A. Vận tốc của vật.
@@ -59,21 +59,21 @@ A. $\Phi =$ BS.tan$\alpha$
 B. $\Phi = BS.sin\alpha$
 *C. $\Phi = BS.cos\alpha$
 D. $\Phi =$ BS.$tan\alpha$
-Lời giải: **Chọn C**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Từ thông qua diện tích S: $\Phi = BS\cos\alpha$, với α là góc giữa vectơ cảm ứng từ và vectơ pháp tuyến. **Chọn C**
 
 Câu 9. Một vòng dây kín có diện tích $S$ đặt trong một từ trường đều sao cho mặt phẳng vòng dây song song vởi các đường sức từ. Góc hợp bởi vectơ cảm ứng từ $\overrightarrow{B}$ của từ trường và vectơ pháp tuyến $\overrightarrow{n}$ của mặt phẳng vòng dây bằng
 *A. $90^{o}$.
 B. $0^{o}$.
 C. $45^{o}$.
 D. $60^{o}$.
-Lời giải: **Chọn A**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Mặt phẳng vòng dây song song với đường sức từ thì vectơ pháp tuyến vuông góc với $\vec{B}$, nên góc giữa chúng bằng 90°. **Chọn A**
 
 Câu 10. Cho một khung dây phẳng, kín, có diện tích S, đặt trong từ trường đều có độ lớn cảm ứng từ là B. Góc hợp giữa mặt phẳng khung dây và phương của đường sức từ là $\alpha$. Từ thông qua khung dây là
 A. $\Phi = BScos\alpha$.
 *B. $\Phi = BSsin\alpha$.
 C. $\Phi = BS\cos^{2}\alpha$.
 D. $\Phi = BS\sin^{2}\alpha$.
-Lời giải: **Chọn B**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Góc giữa mặt phẳng khung và đường sức là α thì góc giữa pháp tuyến và $\vec{B}$ là 90° − α. Do đó $\Phi = BS\cos(90° - \alpha) = BS\sin\alpha$. **Chọn B**
 
 Câu 11. Một khung dây phẳng gồm N vòng dây, tiết diện hình tròn có bán kính r. Khung dây được đặt trong một từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ vuông góc với mặt phẳng tiết diện của nó. Từ thông qua khung dây được xác định bởi biểu thức nào sau đây?
 *A. $NB\pi r^{2}$.
@@ -104,7 +104,7 @@ A. Nếu một mạch kín di chuyển trong từ trường thì sẽ xuất hi�
 B. Nếu một mạch kín được đặt trong từ trường đều thì sẽ xuất hiện dòng điện cảm ứng trong mạch.
 C. Khi từ thông qua mạch kín bằng 0 thì sẽ không xuất hiện dòng điện cảm ứng trong mạch.
 *D. Khi số lượng đường sức từ qua mạch kín thay đổi thì sẽ xuất hiện dòng điện cảm ứng trong mạch.
-Lời giải: **Chọn D**
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Dòng điện cảm ứng xuất hiện khi từ thông (số đường sức từ) qua mạch kín biến thiên. Mạch chuyển động hay đặt trong từ trường mà từ thông không đổi thì không có dòng cảm ứng; từ thông bằng 0 nhưng đang biến thiên vẫn có dòng cảm ứng. **Chọn D**
 
 Câu 15. Một cuộn dây kín chứa nhiều vòng được đặt trong một từ trường đều có đường sức vuông góc với mặt phẳng chứa cuộn dây. Phát biểu nào sau đây đúng?
 A. Độ lớn của suất điện động cảm ứng không phụ thuộc vào số vòng dây.

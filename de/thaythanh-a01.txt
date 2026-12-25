@@ -180,7 +180,8 @@ Câu 1. Một tinh thể bị nấu chảy thành chất lỏng nóng và sau đ
 | Nhiệt độ $\left( \ ^{\circ}C \right.\ $ ) | 100 | 85  | 72  | 72  | 72  | 67  | 61  |
 Nhiệt độ nóng chảy của tinh thể là bao nhiêu $\ ^{\circ}C$?
 Đáp án: 72
-Lời giải: Trả lời ngắn: 72
+Lời giải: (Lời giải do Góc Lý Tin soạn.) Khi chất lỏng nguội và đông đặc, nhiệt độ giữ không đổi trong suốt quá trình chuyển thể. Bảng cho thấy nhiệt độ đứng yên ở 72 °C từ phút 10 đến phút 20, nên nhiệt độ nóng chảy (bằng nhiệt độ đông đặc) của tinh thể là 72 °C.
+Đáp án: 72
 
 Câu 2. Một khối nước đá có nhiệt độ ${- 3,5}^{\circ}C.$ Nhiệt độ của khối nước đá đó phải tăng thêm bao nhiêu độ C để chuyển thành thể lỏng? (biết điểm nóng chảy của nước đá là $0^{\circ}C$)
 Đáp án: 3,5
