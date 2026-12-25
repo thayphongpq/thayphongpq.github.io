@@ -768,7 +768,7 @@ window.BAI_GIANG = {
      "khối lượng"
     ]
    ],
-   "meo": "Bài 2 tiết (Phụ lục III: tuần 13, 14; phòng thực hành). Tiết 1: từ vựng (slide 4, bảng từ Lesson 10 của tài liệu Bộ GD&ĐT), khởi động ô chữ, hoạt động đẩy xe, I. Định luật 2 Newton, đơn vị lực, bài tập VD 1–3, II. Khối lượng và quán tính (slide 1–11). Tiết 2: đồ thị F – a, P = mg, III. Thí nghiệm minh hoạ và xử lí số liệu bằng bảng tính, mô phỏng PhET, AI, bài toán mặt phẳng nghiêng, trò chơi, vận dụng, củng cố (slide 12–25). Slide 15 (video thí nghiệm) và các slide “Phần thêm” có thể bỏ qua nếu thiếu giờ. Tiến trình bám theo PowerPoint của thầy."
+   "meo": "Theo kế hoạch bài dạy của tổ 2026–2027: Tiết 1 gồm HĐ1 Mở đầu (6 phút, slide 2–6), HĐ2.1 Gia tốc, lực, khối lượng (20 phút, slide 7–10), HĐ2.2 Định luật 2 Newton (19 phút, slide 11–14). Tiết 2 gồm HĐ2.3 Khối lượng và quán tính (12 phút, slide 15–16), HĐ3 Luyện tập (22 phút, slide 17–20), HĐ4 Vận dụng và nhiệm vụ về nhà 1.3.NC1b (11 phút, slide 21–23). Slide có dấu ➕ là phần thêm, bỏ qua khi thiếu giờ. Phương pháp, kĩ thuật của từng hoạt động ghi ở slide đầu hoạt động."
   },
   {
    "phut": 1,
@@ -1832,8 +1832,8 @@ window.BAI_GIANG = {
    ],
    "lenh": [
     [
-     "Work in pairs on one computer.",
-     "Hai bạn dùng chung một máy tính."
+     "Predict first, then watch the screen.",
+     "Dự đoán trước, rồi quan sát màn hình."
     ]
    ],
    "tu": [
@@ -1853,7 +1853,7 @@ window.BAI_GIANG = {
      "so sánh"
     ]
    ],
-   "meo": "Theo năng lực số 1.3.NC1b của Phụ lục I/III (dùng phần mềm mô phỏng như PhET). Liên kết mô phỏng đã gắn trong slide (rà soát 13/12/2026); nếu phòng thực hành mạng yếu, nên tải sẵn bản HTML5 về máy. Không có máy tính: giáo viên trình chiếu, học sinh ghi số và tính. Số liệu kiểm tra: 100/50 = 2 m/s²."
+   "meo": "Theo năng lực số 1.3.NC1b của Phụ lục I/III (dùng phần mềm mô phỏng như PhET). Liên kết mô phỏng đã gắn trong slide (rà soát 13/12/2026); nếu phòng thực hành mạng yếu, nên tải sẵn bản HTML5 về máy. Không có máy tính: giáo viên trình chiếu, học sinh ghi số và tính. Số liệu kiểm tra: 100/50 = 2 m/s². — GV trình chiếu mô phỏng của trang (bấm ▶ Mở ngay trên slide), HS dự đoán trước rồi đối chiếu với bảng số liệu ở slide 9. Số liệu kiểm tra: 100/50 = 2 m/s²."
   },
   {
    "phut": 7,
