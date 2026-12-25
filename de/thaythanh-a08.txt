@@ -1,0 +1,244 @@
+Thầy Thái Văn Thành – Đề A08
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Quá trình chuyển thể từ lỏng sang khí là:
+*A. Hoá hơi
+B. Ngưng tụ
+C. Nóng chảy
+D. Đông đặc
+Lời giải: Quá trình chuyển thể từ lỏng sang khí (hơi) được gọi là sự hóa hơi. **Chọn A**
+
+Câu 2. Trong thanh nhiệt độ F, nhiệt độ nước sôi ở áp suất tiêu chuẩn là?
+A. 0 độ F
+B. 32 độ F
+C. 100 độ F
+*D. 212 độ F
+Lời giải: Trong thang nhiệt độ Fahrenheit ($^{\circ}\text{F}$):
+- Nhiệt độ nước đá đang tan ở áp suất tiêu chuẩn là $32^{\circ}\text{F}$.
+- Nhiệt độ nước sôi ở áp suất tiêu chuẩn là $212^{\circ}\text{F}$. **Chọn D**
+
+Câu 3. Nội năng của một khối khí lí tưởng bằng
+*A. tổng động năng của tất cả các phân tử.
+B. tổng thế năng của tất cả các phân tử.
+C. động năng trung bình của các phân tử.
+D. thể năng trung bình của các phân tử.
+Lời giải: Đối với khí lý tưởng, lực tương tác giữa các phân tử được bỏ qua (trừ khi va chạm), do đó thế năng tương tác phân tử bằng $0$. Nội năng của khối khí lý tưởng bằng tổng động năng chuyển động nhiệt của tất cả các phân tử khí. **Chọn A**
+
+Câu 4. Hiện tượng hoá hơi không được ứng dụng trong các hoạt động nào sau đây?
+A. Các thiết bị làm lạnh (tủ lạnh, máy lạnh,...)
+B. Các thiết bị sấy thực phẩm
+C. Sản xuất muối của diêm dân
+*D. Rèn thép
+Lời giải: - Các thiết bị làm lạnh, sấy thực phẩm và sản xuất muối đều ứng dụng hiện tượng hóa hơi (bay hơi) của chất lỏng.
+- Rèn thép là quá trình nung nóng kim loại đến trạng thái mềm/nóng chảy để gia công cơ khí, không ứng dụng sự hóa hơi. **Chọn D**
+
+Câu 5. Trong quá trình chất khí nhận nhiệt lượng Q và sinh công, nội năng của một lượng khí biến thiên một lượng ΔU = Q + A. Khi đó, Q và A phải thỏa mãn điều kiện nào dưới đây?
+A. Q \< 0 và A > 0.
+B. Q \< 0 và A \< 0.
+*C. Q > 0 và A \< 0.
+D. Q > 0 và A > 0.
+Lời giải: Theo quy ước về dấu của nhiệt lượng $Q$ và công $A$ trong định luật I Nhiệt động lực học:
+- Chất khí nhận nhiệt lượng: $Q > 0$. - Chất khí sinh công (thực hiện công): $A < 0$. **Chọn C**
+
+Câu 6. Bị hơi nước ở 100 °C gây bỏng thường nặng hơn bị cùng khối lượng nước ở 100 °C gây bỏng. Nguyên nhân là hơi nước
+A. có nhiệt dung riêng bằng không.
+*B. khi ngưng tụ còn tỏa thêm nhiệt.
+C. luôn có nhiệt độ lớn hơn 100 °
+D. truyền nhiệt chậm hơn nước.
+Lời giải: Hơi nước ở $100^{\circ}\text{C}$ khi tiếp xúc với da sẽ ngưng tụ thành nước ở $100^{\circ}\text{C}$. Quá trình ngưng tụ này tỏa thêm một lượng nhiệt $Q = Lm$ rất lớn vào da trước khi lượng nước nóng này tiếp tục truyền nhiệt cooling, làm cho tổn thương nặng hơn so với bị nước sôi ở cùng nhiệt độ. **Chọn B**
+
+Câu 7. Đặt một li nước ở nhiệt độ phòng trên bàn, khi một lượng nước trong ly bay hơi, nhiệt độ lượng nước còn lại sẽ (bỏ qua trao đổi nhiệt với môi trường):
+*A. Giảm
+B. Tăng
+C. Không đổi
+D. Tăng ít và giữ nguyên
+Lời giải: Khi bay hơi, các phân tử nước ở mặt thoáng có động năng lớn hơn động năng trung bình sẽ bứt ra khỏi bề mặt chất lỏng. Kết quả là động năng trung bình của các phân tử còn lại giảm, khiến nhiệt độ của lượng nước còn lại giảm xuống. **Chọn A**
+
+Câu 8. Một chai kín chứa một ít nước và không khí. Sau thời gian đủ lâu ở nhiệt độ không đổi, lượng nước lỏng không đổi dù vẫn có các phân tử thoát khỏi mặt nước. Khi đó
+A. sự bay hơi đã dừng hoàn toàn.
+B. sự ngưng tụ đã dừng hoàn toàn.
+C. không còn phân tử nước ở thể khí.
+*D. tốc độ bay hơi bằng tốc độ ngưng tụ.
+Lời giải: Khi lượng nước lỏng không đổi dù vẫn có sự thoát phân tử khỏi mặt nước, hệ đã đạt trạng thái cân bằng động giữa bay hơi và ngưng tụ: tốc độ bay hơi bằng tốc độ ngưng tụ. **Chọn D**
+
+Câu 9. Phát biểu nào sau đây là đúng?
+A. Chuyển động Brown là chuyển động nhiệt của các phân tử chất lỏng.
+*B. Trong khí lí tưởng không có lực tương tác phân tử nên không tồn tại thế năng phân tử.
+C. Truyền nhiệt một lượng khí nhất định chắc chắn sẽ làm tăng nội năng của nó.
+D. Áp suất khí được tạo ra bởi lực đẩy giữa các phân tử khí.
+Lời giải: Trong mô hình khí lý tưởng, bỏ qua lực tương tác giữa các phân tử khi không va chạm, do đó thế năng tương tác giữa các phân tử bằng $0$ (không tồn tại thế năng phân tử). **Chọn B**
+
+Câu 10. Chuyển động Brown là chuyển động của
+*A. Các hạt rất nhỏ dưới tác dụng của các phân tử chất lỏng hoặc chất khí.
+B. Các hạt phân tử chất khí trong môi trường.
+C. Các hạt phân tử chất lỏng trong môi trường.
+D. Các hạt phân tử chất lỏng, chất khí và cả hạt nhẹ trong môi trường.
+Lời giải: Chuyển động Brown là chuyển động hỗn loạn, không ngừng của các hạt rất nhỏ (như hạt bụi, hạt phấn hoa...) treo trong chất lỏng hoặc chất khí dưới tác dụng va chạm không đều từ các phân tử chất lỏng hoặc chất khí. **Chọn A**
+
+Câu 11. Khi bơm nhanh lốp xe bằng bơm tay, thân bơm thường nóng lên. Lí do vì:
+A. khí trong bơm tự sinh nhiệt lượng.
+B. khí mất hết nội năng khi bị nén.
+*C. công của người bơm làm tăng nội năng của khí và của bơm.
+D. nhiệt độ tăng vì khối lượng khí giảm.
+Lời giải: Khi bơm nhanh, người thực hiện công nén khí ($A > 0$). Công này làm tăng nội năng của lượng khí trong ống bơm và truyền nhiệt làm thân bơm nóng lên. **Chọn C**
+
+Câu 12. Khi xịt một bình khí nén liên tục, vỏ bình thường lạnh đi. Nguyên nhân chủ yếu là
+A. khí bên trong bị nén thêm.
+*B. khí dãn nở và thực hiện công, làm nội năng của phần khí còn lại giảm.
+C. bình nhận công từ môi trường.
+D. nhiệt lượng tự chuyển từ khí lạnh sang môi trường nóng.
+Lời giải: Khi xịt bình khí nén liên tục, lượng khí bên trong giãn nở đẩy ra ngoài và thực hiện công ($A < 0$). Do quá trình xảy ra nhanh ($Q \approx 0$), theo định luật I Nhiệt động lực học: $\Delta U = Q + A \approx A < 0$
+Nội năng của phần khí còn lại giảm dẫn đến nhiệt độ giảm, làm vỏ bình lạnh đi. **Chọn B**
+
+Câu 13. Sau khi tắm nước nóng, mặt gương trong phòng tắm bị mờ. Hiện tượng này xảy ra vì
+A. hơi nước bám vào gương nhưng vẫn ở thế khí.
+B. mặt gương nóng lên làm nước sôi.
+*C. hơi nước gặp mặt gương lạnh hơn và ngưng tụ thành các giọt rất nhỏ.
+D. vật liệu gương bị nóng chảy một phần.
+Lời giải: Hơi nước ấm trong không khí phòng tắm khi va chạm với mặt gương lạnh hơn sẽ nhường nhiệt, hạ nhiệt độ và ngưng tụ thành các giọt nước rất nhỏ đọng trên gương làm gương bị mờ. **Chọn C**
+
+Câu 14. Trong thiết bị hút chân không, nước có thể sôi ở nhiệt độ thấp hơn nhiệt độ phòng. Nguyên nhân là
+A. nhiệt dung riêng của nước giảm về không.
+*B. áp suất trên mặt nước giảm làm nhiệt độ sôi giảm.
+C. nước nhận thêm nhiệt lượng từ máy hút.
+D. lực liên kết giữa các phân tử biến mất hoàn toàn.
+Lời giải: Nhiệt độ sôi của chất lỏng phụ thuộc vào áp suất trên mặt thoáng. Trong thiết bị hút chân không, áp suất trên mặt nước giảm mạnh làm nhiệt độ sôi của nước giảm xuống dưới nhiệt độ phòng. $\Rightarrow$ **Chọn B**
+
+Câu 15. Một cốc nước đã đặt trong phòng xuất hiện các giọt nước ở mặt ngoài thành cốc. Các giọt nước này chủ yếu hình thành do
+*A. hơi nước trong không khí ngưng tụ trên thành cốc lạnh.
+B. nước trong cốc thấm xuyên qua thành cốc.
+C. nước đã hóa hơi rồi xuyên qua thành cốc.
+D. không khí bên ngoài nóng chảy thành nước.
+Lời giải: Cốc nước lạnh làm cho lớp không khí sát thành cốc bị lạnh theo. Hơi nước có sẵn trong không khí khi gặp thành cốc lạnh sẽ ngưng tụ thành các giọt nước đọng ở mặt ngoài cốc. **Chọn A**
+
+Câu 16. Ở vùng núi cao, nước có thể sôi ở nhiệt độ thấp hơn 100°C. Khi luộc thực phẩm bằng nồi thường, thời gian chín thường dài hơn vì
+*A. nhiệt độ của nước sôi thấp hơn nên tốc độ truyền năng lượng vào thực phẩm giảm.
+B. nhiệt dung riêng của nước tăng rất lớn.
+C. nước không nhận được nhiệt lượng từ bếp.
+D. sự hóa hơi của nước bị ngừng lại.
+Lời giải: Ở vùng núi cao, áp suất khí quyển giảm làm nhiệt độ sôi của nước giảm dưới $100^{\circ}\text{C}$. Nhiệt độ nước sôi thấp khiến tốc độ truyền năng lượng vào thực phẩm giảm, làm thời gian luộc chín thực phẩm kéo dài hơn. **Chọn A**
+
+Câu 17. Hai chiếc khăn ướt giống nhau được phơi trong cùng điều kiện nhiệt độ. Một chiếc đặt trước quạt đang chạy, chiếc còn lại đặt ở nơi không có gió. Chiếc trước quạt khô nhanh hơn chủ yếu vì
+A. quạt làm nhiệt độ sôi của nước giảm mạnh.
+*B. lớp không khí chứa nhiều hơi nước sát mặt khăn được thay thế liên tục.
+C. quạt cung cấp nhiệt lượng trực tiếp cho nước trong khăn.
+D. nước trong khăn trước quạt có nhiệt dung riêng nhỏ hơn.
+Lời giải: Gió từ quạt liên tục đẩy lớp không khí chứa nhiều hơi nước sát mặt khăn ra xa và thay thế bằng lớp không khí khô hơn, giúp tốc độ bay hơi của nước trong khăn tăng lên đáng kể. **Chọn B**
+
+Câu 18. Một nhóm học sinh muốn kiểm tra ảnh hưởng của diện tích mặt thoáng đến tốc độ bay hơi của nước. Phương án phù hợp nhất là
+A. dùng hai chất lỏng khác nhau trong hai cốc giống nhau.
+B. dùng hai lượng nước khác nhau trong hai cốc có cùng diện tích mặt thoáng.
+C. dùng cùng lượng nước nhưng đặt một cốc ngoài nắng, một cốc trong bóng râm.
+*D. dùng cùng lượng nước, cùng nhiệt độ ban đầu, cùng điều kiện môi trường nhưng đựng trong hai khay có diện tích mặt thoáng khác nhau.
+Lời giải: Để kiểm tra ảnh hưởng của diện tích mặt thoáng đến tốc độ bay hơi, ta cần dùng phương pháp kiểm soát biến số: giữ nguyên bản chất chất lỏng, khối lượng, nhiệt độ ban đầu và điều kiện môi trường, chỉ thay đổi diện tích mặt thoáng của dụng cụ đựng (khay). **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một nhóm học sinh mong muốn đo được nhiệt dung riêng nên đã bố trí thí nghiệm như ảnh bên. Họ dùng một bình nhiệt lượng kế có dây điện trở hoạt động với công suất tỏa nhiệt P không đổi, cân, nhiệt kế, đồng hồ,... và thực hành theo các bước sau:
+(1) Cho một lượng nước có khối lượng m ở nhiệt độ T (nhiệt độ phòng) vào bình nhiệt lượng kế. Sau khoảng thời gian $\Delta T$ tính từ lúc cấp điện cho dây điện trở, nhiệt độ của nước trong bình là T$_{2}$.
+(2) Tính giá trị nhiệt dung riêng của nước.
+Hình: de/hinh/thaythanh-a08-h2.png
+a) Nhiệt dung riêng của nước xác định bằng công thức: $c = \frac{Q}{m(T - T_{2})}$ (S)
+b) Nhiệt dung riêng của nước được đo bằng đơn vị J/kgK (Đ)
+c) Thời gian đun càng lâu, năng lượng nhiệt mà dây điện trở tỏa ra càng lớn. (Đ)
+d) Trong quá trình đun, cần dùng đũa khuấy nhẹ nước để nhiệt phân tán đồng đều, tăng độ chính xác cho phép đo. (Đ)
+Lời giải: a) Sai: . Vì $T < T_{2}$ nên nếu lấy $T - T_{2}$ thì nhiệt dung riêng âm
+b) Đúng: . Trong hệ SI, đơn vị chuẩn của nhiệt dung riêng là $\text{J}/\left( \text{kgK} \right)$ (hoặc $\text{J}.\text{kg}^{- 1}.\text{K}^{- 1}$).
+c) Đúng: . Nhiệt lượng tỏa ra từ dây điện trở được tính theo công thức $Q = P\Delta t$. Vì công suất $P$ không đổi, nhiệt lượng tỏa ra tăng khi thời gian đun $\Delta t$ tăng
+d) Đúng: . Việc khuấy nhẹ và đều tay giúp nhiệt lượng lan tỏa đồng đều trong toàn bộ khối nước, tránh hiện tượng quá nhiệt cục bộ xung quanh dây nung và giúp nhiệt kế phản ánh chính xác nhiệt độ trung bình của nước.
+
+Câu 2. Hình dưới đây là bảng thể hiện điểm nóng chảy, khối lượng riêng và nhiệt dung riêng của một số chất kim loại:
+a) Có thể dùng một chiếc nồi làm bằng kẽm để nung chảy hoàn toàn một thỏi bạc và một thỏi chì. (S)
+b) Hai bức tượng có cùng thể tích, một bức làm bằng bạc và một bức làm bằng chì. Bức tượng bằng bạc có khối lượng lớn hơn bức tượng bằng chì. (S)
+c) Nếu cung cấp cùng một nhiệt lượng cho hai khối kẽm và bạc có cùng khối lượng thì khối bạc sẽ tăng nhiệt độ nhiều hơn khối kẽm (giả sử không có sự chuyển thể). (Đ)
+d) Khi đúc một khối chì lớn thành các viên đạn chì nhỏ, điểm nóng chảy của chì giảm đi, còn khối lượng riêng và nhiệt dung riêng của nó không thay đổi. (S)
+Lời giải: a) Sai: Điểm nóng chảy của kẽm là $420^{\circ}\text{C}$, trong khi của bạc là $962^{\circ}\text{C.}$ Để nung chảy hoàn toàn bạc, nhiệt độ phải đạt ít nhất $962^{\circ}\text{C.}$ Ở nhiệt độ này, chiếc nồi bằng kẽm đã bị nóng chảy trước (do vượt quá $420^{\circ}\text{C}$). Do đó không thể dùng nồi kẽm để nung chảy bạc.
+b) Sai: Khối lượng của vật được tính bằng công thức $m = D.V$. Với hai bức tượng có cùng thể tích $V$, vì khối lượng riêng của bạc ($10,5\text{ g/cm}^{3}$) nhỏ hơn khối lượng riêng của chì ($11,3\text{ g/cm}^{3}$) nên bức tượng bằng bạc phải nhẹ hơn (có khối lượng nhỏ hơn) bức tượng bằng chì.
+c) Đúng: Độ tăng nhiệt độ được tính bằng công thức $\Delta t = \frac{Q}{m \cdot c}$. Với cùng nhiệt lượng cung cấp $Q$ và cùng khối lượng $m$, độ tăng nhiệt độ $\Delta t$ tỉ lệ nghịch với nhiệt dung riêng $c$. Vì nhiệt dung riêng của bạc ($0,24\text{ J/(g.K)}$) nhỏ hơn của kẽm ($0,39\text{ J/(g.K)}$) nên khối bạc sẽ tăng nhiệt độ nhiều hơn khối kẽm.
+d) Sai: Điểm nóng chảy, khối lượng riêng và nhiệt dung riêng là các thuộc tính vật lý đặc trưng cho chất, không phụ thuộc vào kích thước hay khối lượng của vật. Khi chia nhỏ khối chì, các đại lượng này đều giữ nguyên không đổi.
+
+Câu 3. Một nhóm học sinh đang làm thí nghiệm như sau. Một xilanh kín nằm ngang được chặn bởi một pit-tông có thể dịch chuyển không ma sát. Trong xi-lanh chứa một lượng khí xác định. Ban đầu hệ ở trạng thái cân bằng. Giả sử làm dịch chuyển pit-tông để nén và dãn khí
+Hình: de/hinh/thaythanh-a08-h3.png
+a) Giả sử Xilanh và Piston cách nhiệt, do được cách nhiệt nên nhiệt độ của khí bên trong luôn không đổi trong quá trình dịch chuyển piston (S)
+b) Giả sử khí nhận công có độ lớn bằng E (Jun), đồng thời ta truyền cho khí nhiệt lượng có độ lớn bằng E (Jun), độ biến thiên nội năng của khí bằng 0. (S)
+c) Giả sử khí nhận công có độ lớn bằng E (Jun), đồng thời khí toả ra truyền nhiệt lượng ra môi trường có độ lớn bằng E (Jun), nội năng của khí bằng 0. (S)
+d) Xem xilanh, piston cách nhiệt, độ lớn công khí nhận được bằng độ lớn độ biến thiên nội năng của khí. (Đ)
+Lời giải: a) Sai: Cách nhiệt ⇒ $Q = 0$
+Khi nén khí ⇒ khí nhận công ⇒ nội năng tăng ⇒ nhiệt độ tăng
+Khi dãn khí ⇒ khí sinh công ⇒ nội năng giảm ⇒ nhiệt độ giảm
+b) Sai: Độ biến thiên nội năng của khí bằng $E + E = 2E$
+c) Sai: Độ biến thiên nội năng của khí bằng 0, còn nội năng của khí luôn khác 0.
+d) Đúng: $\mathrm{\Delta}U = A$
+
+Câu 4. Trong một thí nghiệm nghiên cứu sự ảnh hưởng của quá trình bay hơi đến sự truyền nhiệt và thay đổi nội năng, người ta sử dụng một bình chứa bằng kim loại được chia làm hai ngăn $A$ và $B$ đối xứng qua một tấm ngăn cách cách nhiệt.
+- Ngăn $A$ chứa một lượng nước tinh khiết, mặt thoáng tiếp xúc trực tiếp với không khí.
+- Ngăn $B$ chứa lượng nước tinh khiết đúng bằng ngăn $A$, nhưng trên bề mặt nước được phủ một lớp dầu mỏng (dầu nhẹ hơn nước, không tan trong nước và không bay hơi ở nhiệt độ thí nghiệm).
+Ban đầu, nước ở cả hai ngăn có cùng nhiệt độ phòng $T_{0}$. Cả hai ngăn được đun nóng từ bên dưới bằng hai bếp điện hoàn toàn giống nhau với cùng công suất tỏa nhiệt $P$ không đổi. Bỏ qua sự hấp thụ nhiệt của vỏ bình và của lớp dầu mỏng.
+Hình: de/hinh/thaythanh-a08-h4.png
+a) Trong cùng một khoảng thời gian đun $\Delta t$, tổng nhiệt lượng truyền từ bếp điện cho mỗi ngăn là bằng nhau. (Đ)
+b) Trong quá trình đun khi chưa ngăn nào sôi, tốc độ tăng nội năng của nước ở ngăn $B$ lớn hơn ngăn $A$ chủ yếu do lớp dầu ngăn cản sự bay hơi, làm giảm thất thoát năng lượng ra môi trường. (Đ)
+c) Khi nước ở ngăn $B$ đạt đến nhiệt độ sôi ($100^{\circ}\text{C}$ ở áp suất khí quyển chuẩn), nếu tiếp tục đun thì nhiệt độ nước trong ngăn $B$ vẫn tiếp tục tăng nhanh hơn ngăn $A$. (S)
+d) Quá trình bay hơi của nước trên mặt thoáng là quá trình thu nhiệt; do đó sự bay hơi liên tục có xu hướng làm giảm nhiệt độ của phần nước còn lại nếu không được cung cấp nhiệt. (Đ)
+Lời giải: a) Đúng: Hai bếp điện có công suất $P$ như nhau và thời gian đun $\Delta t$ giống nhau nên nhiệt lượng do mỗi bếp cung cấp trực tiếp cho mỗi ngăn là $Q = P.\Delta t$ bằng nhau.
+b) Đúng: Trong quá trình đun (chưa sôi), nước ở ngăn $A$ tiếp xúc với không khí nên diễn ra quá trình bay hơi mạnh. Quá trình bay hơi cần thu một lượng nhiệt năng lớn (nhiệt hóa hơi), mang nhiệt lượng ra ngoài không khí. Trong khi đó, lớp dầu ở ngăn $B$ đóng vai trò như một màng cản, ngăn không cho các phân tử nước thoát ra ngoài không khí. Do ít bị mất nhiệt năng do sự bay hơi, phần nhiệt lượng do bếp cung cấp được giữ lại ở ngăn $B$ nhiều hơn, làm nội năng và nhiệt độ của nước ở ngăn $B$ tăng nhanh hơn ngăn $A$.
+c) Sai: Khi nước (chất tinh khiết) bắt đầu sôi ở nhiệt độ sôi xác định ($100^{\circ}\text{C}$ dưới áp suất chuẩn), toàn bộ nhiệt lượng nhận được lúc này được dùng để phá vỡ liên kết giữa các phân tử chuyển nước từ thể lỏng sang thể khí (nhiệt hóa hơi), nhiệt độ của nước trong suốt quá trình sôi duy trì không đổi tại điểm sôi. Do đó, nhiệt độ ở ngăn $B$ không tiếp tục tăng lên khi đã sôi.
+d) Đúng: Quá trình bay hơi là sự thoát ra của các phân tử có động năng chuyển động nhiệt lớn hơn động năng trung bình trên bề mặt chất lỏng. Quá trình này đòi hỏi hấp thu nhiệt lượng từ chính chất lỏng đó. Kết quả là động năng trung bình của các phân tử còn lại giảm, dẫn đến nhiệt độ của phần chất lỏng còn lại giảm nếu không có nguồn nhiệt từ bên ngoài bù vào.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Dùng thông tin sau trả lời câu 1 và 2: Một xi lanh có pit -- tông nằm ngang, xilanh chứa 500 cm$^{3}$ không khí. Khi đốt nóng khí trong xi lanh, khí giãn nở đẩy pit -- tông làm thể tích khối khí tăng lên 750 cm$^{3}$, nội năng khối khí tăng thêm 0,1 kJ. Cho rằng áp suất của khối khí luôn bằng 6.10$^{5}$ Pa.
+Độ lớn công khí thực hiện bằng bao nhiêu Jun?
+Đáp án: 150
+Lời giải: Trả lời ngắn: 150
+Hình: de/hinh/thaythanh-a08-h7.png
+
+Câu 2. Dùng thông tin sau trả lời câu 1 và 2: Một xi lanh có pit -- tông nằm ngang, xilanh chứa 500 cm$^{3}$ không khí. Khi đốt nóng khí trong xi lanh, khí giãn nở đẩy pit -- tông làm thể tích khối khí tăng lên 750 cm$^{3}$, nội năng khối khí tăng thêm 0,1 kJ. Cho rằng áp suất của khối khí luôn bằng 6.10$^{5}$ Pa.
+Nhiệt lượng đã cung cấp cho khối khí bằng bao nhiêu kilôjun (kJ)?
+Đáp án: 0,25
+Lời giải: Trả lời ngắn: 0,25
+Hình: de/hinh/thaythanh-a08-h8.png
+
+Câu 3. Một chiếc chuông cổ bằng đồng thau (hợp kim đồng - kẽm) có khối lượng $250\text{ kg}$ với tỉ lệ khối lượng giữa đồng và kẽm là $3:2$. Biết nhiệt dung riêng của đồng và kẽm lần lượt là $0,{38.10}^{3}\text{ J/(kg.K)}$ và $0,{39.10}^{3}\text{ J/(kg.K)}$. Người ta dùng một lò nung có công suất nhiệt hữu ích không đổi là $2\text{ kW}$ để nung nóng chiếc chuông này. Giả sử không có sự thất thoát nhiệt ra môi trường xung quanh, thời gian cần thiết để nhiệt độ của chiếc chuông tăng thêm $80\text{ }^{\circ}\text{C}$ là bao nhiêu phút?
+Đáp án: 64
+Lời giải: Gọi khối lượng của đồng và kẽm trong chiếc chuông lần lượt là $m_{1}$ và $m_{2}$ (đơn vị: $\text{kg}$).
+Theo đề bài, ta có hệ phương trình: $\left{ \begin{matrix}
+m_{1} + m_{2} = 250
+\frac{m_{1}}{m_{2}} = \frac{3}{2}
+\end{matrix} \right.\ $
+Giải hệ phương trình trên, ta được: $m_{1} = 150\text{ kg}$ và $m_{2} = 100\text{ kg}$
+Nhiệt lượng cần cung cấp để chiếc chuông tăng thêm $\Delta t = 80\text{ }^{\circ}\text{C}$ là:
+$$Q = \left( m_{1}c_{1} + m_{2}c_{2} \right)\Delta t = \left( 150.0,{38.10}^{3} + 100.0,{39.10}^{3} \right).80 = 7,{68.10}^{6}\text{ J}$$
+Thời gian cần thiết để nung nóng chiếc chuông (tính theo giây) là:
+$\tau = \frac{Q}{P} = \frac{7,{68.10}^{6}}{2000} = 3840\text{ s} = 64\text{ phút}$
+Trả lời ngắn: 64
+
+Câu 4. Coi Trái Đất là một khối cầu bán kính 6400 km, nếu lấy toàn bộ số phân tử nước trong $1,0\text{ }g$ hơi nước trải đều trên bề mặt Trái Đất thì mỗi mét vuông trên bề mặt Trái Đất có N phân tử nước. Biết khối lượng mol của phân tử nước khoảng $18\text{ }g/mol$. Giá trị của $N/10^{7}$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 6,5
+Lời giải: Số mol nước là
+(mol)
+Diện tích mặt cầu là
+Trả lời ngắn: 6,5
+Hình: de/hinh/thaythanh-a08-h9.png
+Hình: de/hinh/thaythanh-a08-h10.png
+Hình: de/hinh/thaythanh-a08-h11.png
+
+Câu 5. Một khối khí lý tưởng được giam trong một ống thủy tinh đặt nghiêng một góc $45^{\circ}$ so với phương ngang, đầu hở của ống hướng lên trên. Khối khí được ngăn cách với bên ngoài bởi một cột thủy ngân có chiều dài $L = 20$ cm. Tính áp suất của khối khí này theo đơn vị kPa (làm tròn kết quả đến chữ số hàng đơn vị). Cho biết áp suất khí quyển $p_{0} = 1,013.10^{5}$ Pa, khối lượng riêng của thủy ngân là $\rho = 13600$ kg/m$^{3}$ và gia tốc trọng trường $g = 9,8$ m/s$^{2}$.
+Hình: de/hinh/thaythanh-a08-h5.png
+Đáp án: 120
+Lời giải: $h = L\sin 45^{o} = 20\sin 45^{o} = 10\sqrt{2}cm = 0,1\sqrt{2}m$
+$p = p_{0} + Dgh = 1,013.10^{5} + 13600.9,8.0,1\sqrt{2} \approx 120.10^{3}Pa = 120kPa$
+Trả lời ngắn: 120
+
+Câu 6. Hai xilanh cố định A và B nằm ngang có tiết diện lần lượt là $S_{A} = 20\text{ cm}^{2}$ và $S_{B} = 50\text{ cm}^{2}$. Hai piston phẳng 1 và 2 nằm trong hai xilanh được nối cứng với nhau bằng một thanh nhẹ không giãn truyền lực. Khoảng không gian giữa hai piston được mở thông với khí quyển có áp suất $p_{0} = 100\text{ kPa}$. Khí trong xilanh A có áp suất $p_{A} = 300\text{ kPa}$. Một lực cơ học bên ngoài $F = 50\text{ N}$ tác dụng lên thanh nối hướng sang trái. Tính áp suất $p_{B}$ của khí trong xilanh B khi hệ hai piston ở trạng thái cân bằng (đơn vị kPa).
+Hình: de/hinh/thaythanh-a08-h6.png
+Đáp án: 170
+Lời giải: Xét toàn bộ hệ gồm piston 1, piston 2 và thanh nối cứng làm một vật duy nhất. Các lực tác dụng lên hệ theo phương nằm ngang (chọn chiều dương từ trái sang phải):
+- Lực do áp suất khí A đẩy piston 1 sang phải: $F_{A} = p_{A}.S_{A}$
+- Lực do áp suất khí B đẩy piston 2 sang trái: $F_{B} = p_{B}.S_{B}$
+- Lực do khí quyển $p_{0}$ tác dụng lên mặt bên phải của piston 1 (đẩy sang trái): $F_{01} = p_{0}.S_{A}$
+- Lực do khí quyển $p_{0}$ tác dụng lên mặt bên trái của piston 2 (đẩy sang phải): $F_{02} = p_{0}.S_{B}$
+- Ngoại lực tác dụng lên thanh nối hướng sang trái: $F$
+Hợp lực tác dụng lên hệ bằng $0$ khi hệ cân bằng: $F_{A} + F_{02} = F_{B} + F_{01} + F$
+⇒ $p_{A}.S_{A} + p_{0}.S_{B} = p_{B}.S_{B} + p_{0}.S_{A} + F$
+⇒ ${{300.10}^{3}.20.10}^{- 4} + {{100.10}^{3}.50.10}^{- 4} = p_{B}.{50.10}^{- 4} + {{100.10}^{3}.20.10}^{- 4} + 50$
+⇒ $p_{B} = 170\, 000\text{ Pa} = 170\text{ kPa}$
+Trả lời ngắn: 170
