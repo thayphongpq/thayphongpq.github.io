@@ -127,5 +127,28 @@ for (const s of [0.1, 0.5, 0.9]) {
   kiem("Hoá hơi hết rồi hơi nước nóng lên", CT.trangThai(m, t0, k[3] + 0.1 * 2010 * 5).t === 105);
 }
 
+// Lực và chuyển động: 8 tình huống (loi/luc-chuyen-dong.js)
+{
+  const LC = require(path.join(goc, "luc-chuyen-dong.js")), g8 = 9.8;
+  kiem("Áp lực: 2 kg + 3 tấm 1 kg, N = 49 N", gan(LC.apLuc(2, 3, g8).N, 49, 1e-9));
+  const k2 = LC.keoNgang(2, 12, 0.3, g8);
+  kiem("Kéo ngang 12 N, m = 2 kg, μ = 0,3: a = 3,06 m/s²", gan(k2.a, 3.06, 1e-9), k2.a.toFixed(3));
+  kiem("Kéo ngang 5 N < μmg: đứng yên, ma sát nghỉ 5 N", LC.keoNgang(2, 5, 0.3, g8).dungYen && LC.keoNgang(2, 5, 0.3, g8).Fms === 5);
+  kiem("Mặt nghiêng nhẵn 30°: a = g sin30° = 4,9", gan(LC.mpNghieng(1, 30, 0, g8).a, 4.9, 1e-9));
+  kiem("Mặt nghiêng 20°, μ = 0,5 (tan20° < 0,5): đứng yên", LC.mpNghieng(1, 20, 0.5, g8).dungYen);
+  const k4 = LC.keoXien(2, 12, 30, 0.3, g8);
+  kiem("Kéo xiên 12 N, 30°: N giảm từ 19,6 N còn 13,6 N", gan(k4.N, 13.6, 1e-9), k4.N.toFixed(2));
+  const k5 = LC.haiVat(1, 2, 9, 0, g8);
+  kiem("Hai vật 1 kg, 2 kg, F = 9 N, nhẵn: a = 3, T = 3", gan(k5.a, 3, 1e-9) && gan(k5.T, 3, 1e-9));
+  const k5b = LC.haiVat(1, 2, 15, 0.2, g8);
+  kiem("Hai vật có ma sát: T = F·m1/(m1+m2) không phụ thuộc μ", gan(k5b.T, 5, 1e-9), k5b.T.toFixed(3));
+  const k6 = LC.atwood(2, 3, g8);
+  kiem("Atwood 2 kg, 3 kg: a = g/5 = 1,96; T = 23,52 N", gan(k6.a, 1.96, 1e-9) && gan(k6.T, 23.52, 1e-9));
+  kiem("Thang máy 60 kg: a = +2 → 708 N; a = −2 → 468 N", gan(LC.thangMay(60, 2, g8).N, 708, 1e-9) && gan(LC.thangMay(60, -2, g8).N, 468, 1e-9));
+  const k8 = LC.epTuong(1.5, 24.5, 0.6, g8);
+  kiem("Ép tường 1,5 kg, μ = 0,6: F tối thiểu 24,5 N, vừa đủ giữ", gan(k8.Fmin, 24.5, 1e-9) && k8.dungYen);
+  kiem("Ép tường 20 N: vật trượt xuống, a = g − μF/m", !LC.epTuong(1.5, 20, 0.6, g8).dungYen && gan(LC.epTuong(1.5, 20, 0.6, g8).a, 9.8 - 0.6 * 20 / 1.5, 1e-9));
+}
+
 console.log(loi ? "\nCó " + loi + " phép thử LỖI." : "\nTất cả phép thử ĐẠT.");
 process.exitCode = loi ? 1 : 0;

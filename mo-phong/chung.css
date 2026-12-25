@@ -113,3 +113,9 @@ tbody tr:nth-child(even) td { background: #fafcfd; }
 }
 @media (prefers-reduced-motion: reduce) { .nut, .ngu button { transition: none; } }
 .chu-hinh { margin: 8px 0 0; text-align: center; }
+/* Nút chọn tình huống (mô phỏng 8 tình huống lực) */
+.tinh-huong { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin-bottom: 12px; }
+.tinh-huong button { background: #fff; color: var(--sau); border: 1px solid #c9d6e2; border-radius: 10px; padding: 8px 10px; cursor: pointer; font-weight: 600; text-align: left; font-size: .9rem; }
+.tinh-huong button[aria-pressed="true"] { background: var(--sau); color: #fff; border-color: var(--sau); }
+.tinh-huong button small { display: block; font-weight: 400; opacity: .8; }
+.loi-giai-lc p { margin: 4px 0; font-variant-numeric: tabular-nums; }
