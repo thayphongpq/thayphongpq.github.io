@@ -176,7 +176,7 @@ def trang(doc):
         s.left_margin, s.right_margin, s.top_margin, s.bottom_margin = Cm(2.5), Cm(1.5), Cm(1.8), Cm(1.8)
 
 def phut_hd(S, h):
-    return sum((S[i].get('phut') or 0) for i in range(h['slide'][0] - 1, h['slide'][1]) if not S[i].get('them'))
+    return h.get('phut') or sum((S[i].get('phut') or 0) for i in range(h['slide'][0] - 1, h['slide'][1]) if not S[i].get('them'))
 
 def ban_hoc_sinh(B, C, thu):
     doc = Document(); trang(doc)
@@ -251,7 +251,7 @@ def tao(f):
     for n, h in enumerate(K['hoatDong'], 1):
         p = doc.add_heading(level=3); chu(p, 'Activity %d. %s' % (n, h['ten']['en']), XANH); chu(p, ' – ' + h['ten']['vi'])
         chu(doc.add_paragraph(), ('Period %d · ' % h['tiet'] if h.get('tiet') else '') + 'Slides %d–%d · about %d min (kịch bản từng slide: Appendix 1)' % (h['slide'][0], h['slide'][1], phut_hd(S, h)), nghieng=True, co=11)
-        for nhan, x in (('a. Objectives – Mục tiêu: ', h['mucTieu']), ('b. Content – Nội dung: ', h['noiDung'])):
+        for nhan, x in (('a. Objectives – Mục tiêu: ', h['mucTieu']), ('b. Content – Nội dung: ', h['noiDung'])) + ((('Teaching methods – Phương pháp, kĩ thuật dạy học: ', h['phuongPhap']),) if h.get('phuongPhap') else ()):
             p = doc.add_paragraph(); chu(p, nhan, dam=True); sn(p, x)
         chu(doc.add_paragraph(), 'c. Implementation – Tổ chức thực hiện:', dam=True)
         t = doc.add_table(rows=2, cols=2); t.style = 'Table Grid'

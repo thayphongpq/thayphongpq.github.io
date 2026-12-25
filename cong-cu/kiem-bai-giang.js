@@ -63,7 +63,7 @@ for (const f of process.argv.slice(2)) {
       Object.keys(t).forEach(x => { if (!["ten","url","yt","bd","kt","ds","nguon","dai","ghi","kiem"].includes(x)) loi.push(nn + ": khoá lạ '" + x + "'"); });
       cap(t.ten, nn + ".ten", true);
       if (t.yt) { if (!/^[A-Za-z0-9_-]{11}$/.test(t.yt)) loi.push(nn + ".yt phải là mã video YouTube 11 kí tự"); }
-      else if (!/^https:\/\/(phet\.colorado\.edu|ophysics\.com|www\.geogebra\.org|www\.walter-fendt\.de)\//.test(t.url || "") && !/^\.\.\/mo-phong\/[a-z0-9-]+\.html$/.test(t.url || "") && !/^\.\.\/tin-hoc\/tin1[0-2]-bai\d\d\.html$/.test(t.url || "")) loi.push(nn + ".url phải là https của phet.colorado.edu / ophysics.com / www.geogebra.org / www.walter-fendt.de hoặc mô phỏng của trang ../mo-phong/<tên>.html");
+      else if (!/^https:\/\/(phet\.colorado\.edu|ophysics\.com|www\.geogebra\.org|www\.walter-fendt\.de)\//.test(t.url || "") && !/^\.\.\/mo-phong\/[a-z0-9-]+\.html$/.test(t.url || "") && !/^\.\.\/tin-hoc\/tin1[0-2]-bai\d\d\.html$/.test(t.url || "") && !/^https:\/\/thayphongpq\.github\.io\/#\/thi-nghiem-thuc-te\/[A-Za-z0-9_-]{11}$/.test(t.url || "")) loi.push(nn + ".url phải là https của phet.colorado.edu / ophysics.com / www.geogebra.org / www.walter-fendt.de hoặc mô phỏng của trang ../mo-phong/<tên>.html");
       if (!t.nguon) loi.push(nn + ": thiếu nguon (tên nguồn)");
       if (!t.kiem) loi.push(nn + ": thiếu kiem (ngày + cách đã kiểm tra liên kết)");
       (t.ds || []).forEach((x, i) => cap(x, nn + ".ds[" + i + "]", true));

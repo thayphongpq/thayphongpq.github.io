@@ -227,7 +227,7 @@
   function dungThiNghiem(t, cha) {
     var video = !!t.yt, o = tao("div", "thi-nghiem" + (video ? " tn-video" : " tn-mo-phong"));
     var dau = tao("div", "tn-dau");
-    dau.appendChild(tao("span", "tn-loai", video ? "🎬 Video thí nghiệm · Real experiment" : /^\.\.\/tin-hoc\//.test(t.url || "") ? "💻 Thực hành chạy mã · Hands-on coding" : "🧪 Mô phỏng · Simulation"));
+    dau.appendChild(tao("span", "tn-loai", video ? "🎬 Video thí nghiệm · Real experiment" : /thi-nghiem-thuc-te/.test(t.url || "") ? "🔬 Thí nghiệm thật · Real experiment" : /^\.\.\/tin-hoc\//.test(t.url || "") ? "💻 Thực hành chạy mã · Hands-on coding" : "🧪 Mô phỏng · Simulation"));
     dau.appendChild(cap(t.ten, "b"));
     o.appendChild(dau);
     if (t.ds) { var ol = tao("ol", "tn-buoc"); t.ds.forEach(function (x) { ol.appendChild(cap(x, "li")); }); o.appendChild(ol); }

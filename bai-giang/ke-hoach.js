@@ -235,13 +235,13 @@
     main.appendChild(h("h2", "III. Procedures", "Tiến trình dạy học"));
     main.appendChild(h("h4", "Suggested time allocation", "Phân bổ thời gian gợi ý"));
     var tg = tao("table"), rg = tao("tr"); ["Period – Tiết", "Activity – Hoạt động", "Slides", "Time – Thời gian"].forEach(function (d) { rg.appendChild(tao("th", "", d)); }); tg.appendChild(rg);
-    (K.hoatDong || []).forEach(function (hd, n) { var r = tao("tr"); r.appendChild(tao("td", "", hd.tiet || "")); var a = tao("td"); a.appendChild(khoi2({ en: "Activity " + (n + 1) + ". " + hd.ten.en, vi: hd.ten.vi })); r.appendChild(a); r.appendChild(tao("td", "", hd.slide[0] + "–" + hd.slide[1])); r.appendChild(tao("td", "", phutHD(S, hd) + " min")); tg.appendChild(r); });
+    (K.hoatDong || []).forEach(function (hd, n) { var r = tao("tr"); r.appendChild(tao("td", "", hd.tiet || "")); var a = tao("td"); a.appendChild(khoi2({ en: "Activity " + (n + 1) + ". " + hd.ten.en, vi: hd.ten.vi })); r.appendChild(a); r.appendChild(tao("td", "", hd.slide[0] + "–" + hd.slide[1])); r.appendChild(tao("td", "", (hd.phut || phutHD(S, hd)) + " min")); tg.appendChild(r); });
     main.appendChild(tg);
     (K.hoatDong || []).forEach(function (hd, n) {
       var tt = tao("h3"); tt.appendChild(document.createTextNode((n + 1) + ". Activity " + (n + 1) + ". ")); tt.appendChild(chuGiau(hd.ten.en, tao("span", "en"))); tt.appendChild(document.createTextNode(" – ")); tt.appendChild(chuGiau(hd.ten.vi, tao("span", "vi")));
       main.appendChild(tt);
-      main.appendChild(tao("p", "chu-nho", (hd.tiet ? "Period " + hd.tiet + " · " : "") + "Slides " + hd.slide[0] + "–" + hd.slide[1] + " · about " + phutHD(S, hd) + " min (kịch bản từng slide: Phụ lục 1)"));
-      [["a. Objectives – Mục tiêu", hd.mucTieu], ["b. Content – Nội dung", hd.noiDung]].forEach(function (x) { var p = tao("div", "buoc"); p.appendChild(tao("b", "", x[0] + ": ")); p.appendChild(khoi2(x[1])); main.appendChild(p); });
+      main.appendChild(tao("p", "chu-nho", (hd.tiet ? "Period " + hd.tiet + " · " : "") + "Slides " + hd.slide[0] + "–" + hd.slide[1] + " · about " + (hd.phut || phutHD(S, hd)) + " min (kịch bản từng slide: Phụ lục 1)"));
+      [["a. Objectives – Mục tiêu", hd.mucTieu], ["b. Content – Nội dung", hd.noiDung]].concat(hd.phuongPhap ? [["Teaching methods – Phương pháp, kĩ thuật dạy học", hd.phuongPhap]] : []).forEach(function (x) { var p = tao("div", "buoc"); p.appendChild(tao("b", "", x[0] + ": ")); p.appendChild(khoi2(x[1])); main.appendChild(p); });
       var p = tao("div", "buoc"); p.appendChild(tao("b", "", "c. Implementation – Tổ chức thực hiện:")); main.appendChild(p);
       var t = tao("table", "to-chuc"), r1 = tao("tr"); ["Teacher and student activities – Hoạt động của GV và HS", "Expected student outputs – Sản phẩm dự kiến"].forEach(function (d) { r1.appendChild(tao("th", "", d)); }); t.appendChild(r1);
       var r2 = tao("tr"), c1 = tao("td"), c2 = tao("td"), tc = hd.toChuc || {};
