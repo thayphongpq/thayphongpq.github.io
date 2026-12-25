@@ -1,0 +1,242 @@
+VẬT LÝ 10 - KIỂM TRA GIỮA HỌC KÌ 1 - ĐỀ 2K11 SỐ 19
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Chất lưu là thuật ngữ dùng để chỉ?
+A. Chất lỏng.
+B. Chất khí.
+C. Chất rắn.
+*D. Chất lỏng và chất khí.
+Lời giải: Chất lưu là thuật ngữ dùng để chỉ chung các chất có thể chảy được, bao gồm chất lỏng và chất khí. **Chọn D**
+
+Câu 2. Lực cản của nước có đơn vị là
+*A. N.
+B. km
+C. m/s.
+D. kg.
+Lời giải: Mọi loại lực trong hệ SI (kể cả lực cản của nước) đều có đơn vị là Newton (kí hiệu: N). **Chọn A**
+
+Câu 3. Một ô tô chuyển động từ Đông sang Tây, lực cản tác dụng lên ô tô có hướng
+A. từ Đông sang Tây.
+*B. từ Tây sang Đông.
+C. từ Bắc đến Nam.
+D. từ Nam đến Bắc.
+Lời giải: Lực cản luôn có chiều ngược với chiều chuyển động của vật. Ô tô chuyển động từ Đông sang Tây nên lực cản tác dụng lên ô tô có hướng từ Tây sang Đông. **Chọn B**
+
+Câu 4. Chọn câu đúng. Sự rơi của vật trong chất lưu có lực cản
+*A. được chia làm ba giai đoạn: nhanh dần đều từ lúc bắt đầu rơi trong một thời gian ngắn. Nhanh dần không đều trong một khoảng thời gian tiếp theo, lúc này lực cản xuất hiện và tăng dần. Chuyển động đều với tốc độ giới hạn không đổi, khi đó tổng lực tác dụng lên vật rơi bị triệt tiêu.
+B. là chuyển động nhanh dần đều trong cả quá trình vật rơi.
+C. là chuyển động đều trong cả quá trình vật rơi.
+D. ban đầu nhanh dần đều, sau đó chậm dần đều.
+Lời giải: Sự rơi của vật trong chất lưu có lực cản gồm 3 giai đoạn:
+-   Giai đoạn 1: Nhanh dần đều trong một khoảng thời gian ngắn lúc bắt đầu rơi (khi vận tốc nhỏ, lực cản không đáng kể).
+-   Giai đoạn 2: Nhanh dần không đều trong khoảng thời gian tiếp theo (vận tốc tăng làm lực cản tăng dần).
+-   Giai đoạn 3: Chuyển động thẳng đều với tốc độ giới hạn không đổi khi độ lớn lực cản cân bằng với trọng lực (tổng hợp lực bằng 0). **Chọn A**
+
+Câu 5. Một vận động viên nhảy dù có khối lượng 60 kg đang chuyển động thẳng đều từ trên xuống. Khi đó, lực cản do không khí tác dụng lên người đó có
+A. phương thẳng đứng, chiều từ trên xuống, có độ lớn lớn hơn trọng lượng của người.
+*B. phương thẳng đứng, chiều từ dưới lên, có độ lớn bằng trọng lượng của người.
+C. phương thẳng đứng, chiều từ dưới lên, có độ lớn nhỏ hơn trọng lượng của người.
+D. phương thẳng đứng, chiều từ trên xuống, có độ lớn bằng trọng lượng của người.
+Lời giải: Vận động viên chuyển động thẳng đều từ trên xuống dưới nên hợp lực tác dụng lên người bằng không ($\overrightarrow{P} + {\overrightarrow{F}}_{c} = \overrightarrow{0}$). Vì trọng lực $\overrightarrow{P}$ hướng thẳng đứng từ trên xuống nên lực cản ${\overrightarrow{F}}_{c}$ phải có phương thẳng đứng, chiều từ dưới lên và độ lớn bằng trọng lượng của người. **Chọn B**
+
+Câu 6. Chọn phát biểu sai?
+A. Các chất lỏng khác nhau tác dụng lực cản khác nhau lên cùng một vật.
+B. Lực cản của nước muối lớn hơn lực cản của nước lọc.
+*C. Các chất lỏng khác nhau tác dụng lực cản như nhau lên cùng một vật.
+D. Lực cản của nước lớn hơn lực cản của không khí.
+Lời giải: Lực cản của chất lưu phụ thuộc vào bản chất của chất lưu (khối lượng riêng, độ nhớt...). Vì vậy, các chất lỏng khác nhau sẽ tác dụng lực cản khác nhau lên cùng một vật. Phát biểu C sai.
+**Chọn C**
+
+Câu 7. Lực cản của chất lưu (không khí, nước) phụ thuộc vào
+A. độ dịch chuyển của vật.
+*B. hình dạng và tốc độ của vật.
+C. trọng lượng của vật.
+D. khối lượng của vật.
+Lời giải: Lực cản của chất lưu phụ thuộc vào hình dạng (diện tích cản) và tốc độ chuyển động của vật trong chất lưu. **Chọn B**
+
+Câu 8. Khi thả rơi hai tờ giấy giống nhau, trong đó một tờ vo tròn và một tờ để phẳng thì
+A. tốc độ rơi của hai tờ giấy như nhau.
+*B. tờ giấy vo tròn rơi nhanh hơn vì lực cản của không khí tác dụng lên tờ giấy phẳng nhiều hơn.
+C. tờ giấy vo tròn rơi nhanh hơn vì trọng lực tác dụng lên tờ giấy phẳng có độ lớn lớn hơn.
+D. tờ giấy vo tròn rơi nhanh hơn vì lực cản của không khí tác dụng lên tờ giấy phẳng ít hơn.
+Lời giải: Hai tờ giấy giống nhau có cùng trọng lực tác dụng lên chúng, nhưng tờ giấy vo tròn có diện tích tiếp xúc với không khí nhỏ hơn nên chịu lực cản của không khí ít hơn (tức tờ giấy phẳng chịu lực cản nhiều hơn), do đó tờ giấy vo tròn rơi nhanh hơn. **Chọn B**
+
+Câu 9. Yên xe đạp đua thường cao hơn ghi -- đông vì vận động viên có thể cúi người xuống để
+Hình: de/hinh/vl10-gk1-2k11-so19-h1.png
+A. làm tăng diện tích cơ thể tiếp xúc với gió, nhờ đó làm giảm được lực cản của không khí.
+*B. làm giảm diện tích cơ thể tiếp xúc với gió, nhờ đó làm giảm được lực cản của không khí.
+C. làm giảm diện tích cơ thể tiếp xúc với gió, nhờ đó làm tăng được lực cản của không khí.
+D. làm tăng diện tích cơ thể tiếp xúc với gió, nhờ đó làm tăng được lực cản của không khí.
+Lời giải: Khi cúi người thấp xuống ngang ghi-đông, vận động viên làm giảm diện tích bề mặt cơ thể cản gió, từ đó làm giảm lực cản của không khí và giúp xe đạt tốc độ cao hơn. **Chọn B**
+
+Câu 10. Khi một máy bay chuyển động trong không khí thì không khí sẽ tác dụng lực nào lên máy bay?
+A. Lực cản.
+B. Lực nâng.
+C. Không tác dụng lực nào lên máy bay.
+*D. Tác dụng đồng thời cả lực cản và lực nâng lên máy bay.
+Lời giải: Khi máy bay chuyển động trong không khí, không khí tác dụng đồng thời hai lực chính lên máy bay: lực cản (ngược chiều chuyển động) và lực nâng (giúp máy bay bay lên). **Chọn D**
+
+Câu 11. Một vật khi được nhúng vào trong nước tĩnh chịu tác dụng của những lực nào?
+A. Lực đẩy Archimedes.
+B. Lực đẩy Archimedes và lực ma sát.
+C. Trọng lực.
+*D. Trọng lực và lực đẩy Archimedes.
+Lời giải: Khi một vật được nhúng vào trong nước tĩnh (không chuyển động), vật chịu tác dụng của trọng lực $\overrightarrow{P}$ hướng xuống và lực đẩy Archimedes ${\overrightarrow{F}}_{A}$ hướng lên. **Chọn D**
+
+Câu 12. Lực đẩy Acsimét phụ thuộc vào các yếu tố:
+A. Trọng lượng riêng của vật và thể tích của phần chất lỏng bị vật chiếm chỗ.
+B. Trọng lượng riêng của chất lỏng và thể tích của vật.
+C. Trọng lượng của chất lỏng và thể tích của phần chất lỏng bị vật chiếm chỗ.
+*D. Trọng lượng riêng của chất lỏng và thể tích của phần chất lỏng bị vật chiếm chỗ.
+Lời giải: Công thức tính độ lớn lực đẩy Archimedes: $F_{A} = dV$ (hoặc $F_{A} = \rho gV$), trong đó $d$ là trọng lượng riêng của chất lỏng và $V$ là thể tích phần chất lỏng bị vật chiếm chỗ. **Chọn D**
+
+Câu 13. Lực đẩy Archimedes có đặc điểm là
+*A. phương thẳng đứng, chiều từ dưới lên trên.
+B. phương thẳng đứng, chiều từ trên xuống dưới.
+C. phương nằm ngang, chiều từ dưới lên trên.
+D. phương nằm ngang, chiều từ trên xuống dưới.
+Lời giải: Lực đẩy Archimedes luôn có phương thẳng đứng và chiều hướng từ dưới lên trên. **Chọn A**
+
+Câu 14. Lực đẩy Archimedes tác dụng lên một vật nhúng trong chất lỏng bằng
+A. trọng lượng của vật.
+B. trọng lượng của chất lỏng.
+*C. trọng lượng phần chất lỏng bị vật chiếm chỗ.
+D. trọng lượng của phần vật nằm dưới mặt chất lỏng.
+Lời giải: Theo định luật Archimedes, mọi vật nhúng vào chất lỏng bị chất lỏng đẩy thẳng đứng từ dưới lên với lực có độ lớn bằng trọng lượng của phần chất lỏng bị vật chiếm chỗ. **Chọn C**
+Hình: de/hinh/vl10-gk1-2k11-so19-h3.png
+
+Câu 15. Ta biết công thức tính lực đẩy Archimedes là$F_{A}\text{= }\rho\text{gV.}$ Ở hình vẽ bên thì V là thể tích nào?
+A. Thể tích toàn bộ vật.
+B. Thể tích chất lỏng.
+*C. Thể tích phần chìm của vật.
+D. Thể tích phần nổi của vật
+Lời giải: Trong công thức $F_{A} = \rho gV$, $V$ là thể tích phần chất lỏng bị vật chiếm chỗ, tương ứng với thể tích phần chìm của vật trong chất lỏng. **Chọn C**
+
+Câu 16. Một thỏi nhôm và một thỏi thép có thể tích bằng nhau cùng được nhúng chìm trong nước. Nhận xét nào sau đây là đúng?
+A. Thỏi nào chìm sâu hơn thì lực đẩy Archimedes tác dụng lên thỏi đó lớn hơn.
+B. Thép có trọng lượng riêng lớn hơn nhôm nên thỏi thép chịu tác dụng của lực đẩy Archimedes lớn hơn.
+C. Hai thỏi nhôm và thép đều chịu tác dụng của lực đẩy Archimedes như nhau vì chúng cùng được nhúng trong nước như nhau.
+*D. Hai thỏi nhôm và thép đều chịu tác dụng của lực đẩy Archimedes như nhau vì chúng chiếm thể tích trong nước như nhau.
+Lời giải: Công thức lực đẩy Archimedes là $F_{A} = d \cdot V$. Hai thỏi nhôm và thép có thể tích bằng nhau và cùng được nhúng chìm hoàn toàn trong nước nên có cùng $d$ (trọng lượng riêng của nước) và cùng $V$ (thể tích phần nước bị chiếm chỗ). Do đó, lực đẩy Archimedes tác dụng lên hai thỏi là như nhau. **Chọn D**
+
+Câu 17. Hai thỏi đồng có thể tích bằng nhau, một thỏi được nhúng hoàn toàn vào trong nước, một thỏi được nhúng vào dầu. Thỏi nào chịu lực đẩy Archimedes lớn hơn? Vì sao?
+A. Thỏi đồng ở trong dầu chịu lực đẩy Archimedes lớn hơn vì khối lượng riêng của dầu lớn hơn khối lượng riêng của nước.
+B. Thỏi đồng ở trong nước chịu lực đẩy Archimedes nhỏ hơn vì khối lượng riêng của nước lớn hơn khối lượng riêng của dầu.
+*C. Thỏi đồng ở trong nước chịu lực đẩy Archimedes lớn hơn vì khối lượng riêng của nước lớn hơn khối lượng riêng của dầu.
+D. Lực đẩy Archimedes tác dụng lên hai thỏi như nhau vì cả hai thỏi cùng chiếm trong chất lỏng một thể tích như nhau.
+Lời giải: Hai thỏi đồng có thể tích bằng nhau và cùng nhúng hoàn toàn nên thể tích chất lỏng bị chiếm chỗ $V$ như nhau. Vì khối lượng riêng của nước lớn hơn khối lượng riêng của dầu ($\rho_{\text{nước}} > \rho_{\text{dầu}}$) nên theo công thức $F_{A} = \rho gV$, thỏi đồng ở trong nước chịu lực đẩy Archimedes lớn hơn. **Chọn C**
+
+Câu 18. Khi móc một vật vào lực kế trong không khí thì lực kế chỉ 50 N. Nếu nhúng chìm vật đó vào trong nước, số chỉ lực kế sẽ
+A. tăng lên.
+*B. giảm đi.
+C. không đổi.
+D. chỉ số 0.
+Lời giải: Trong không khí, số chỉ lực kế bằng trọng lượng của vật ($P = 50\text{~N}$). Khi nhúng chìm vật vào nước, vật chịu thêm lực đẩy Archimedes hướng thẳng đứng từ dưới lên nên số chỉ của lực kế lúc này là $F = P - F_{A} < 50\text{~N}$, tức là số chỉ lực kế giảm đi. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một hạt mưa rơi từ đám mây trên cao xuống mặt đất. Trong quá trình rơi, hạt mưa chỉ chịu tác dụng của trọng lực và lực cản không khí. Ban đầu, hạt mưa chuyển động nhanh dần. Sau một thời gian, hạt mưa chuyển động thẳng đều cho đến khi chạm đất.
+a) Trong quá trình chuyển động nhanh dần, gia tốc của hạt mưa có phương thẳng đứng và chiều hướng xuống. (Đ)
+b) Trong quá trình chuyển động nhanh dần, độ lớn lực cản không khí tác dụng lên hạt mưa lớn hơn so với trọng lượng của nó. (S)
+c) Trong quá trình chuyển động thẳng đều, không còn lực cản không khí tác dụng lên hạt mưa. (S)
+d) Trong quá trình chuyển động thẳng đều, gia tốc của hạt mưa bằng không. (Đ)
+Lời giải: a) Đúng: Vì hạt mưa rơi nhanh dần đều theo phương thẳng đứng hướng xuống, nên vectơ gia tốc $\overrightarrow{a}$ cùng hướng với vận tốc $\overrightarrow{v}$, tức là có phương thẳng đứng và chiều hướng xuống
+b) Sai: Ban đầu hạt mưa chuyển động nhanh dần đều theo chiều hướng xuống, do đó hợp lực ${\overrightarrow{F}}_{hl} = \overrightarrow{P} + {\overrightarrow{F}}_{c}$ hướng xuống dưới $\Longrightarrow P > F_{c}$. Độ lớn lực cản không khí lúc này **nhỏ hơn** trọng lượng của hạt mưa.
+c) Sai: Khi tốc độ tăng lên, lực cản $F_{c}$ tăng dần đến khi đạt giá trị cân bằng với trọng lượng: $F_{c} = P$. Lúc này hợp lực triệt tiêu ($F_{hl} = 0$), hạt mưa chuyển động thẳng đều.
+Do đó, trong giai đoạn này **vẫn có lực cản không khí tác dụng** và có độ lớn bằng đúng trọng lượng của hạt mưa ($F_{c} = P$).
+d) Đúng: Theo định nghĩa của chuyển động thẳng đều, vận tốc không đổi theo thời gian, do đó gia tốc của hạt mưa $a = \frac{\Delta v}{\Delta t} = 0$.
+
+Câu 2. Hình dưới biểu diễn quả tennis đang rơi thẳng đứng trong không khí. Trong quá trình rơi, quả tennis chỉ chịu tác dụng bởi hai lực như hình vẽ. Biết khối lượng quả tennis là 56 g. Biết lực
+có độ lớn là 0,2 N và gia tốc trọng trường
+cản trở chuyển động của quả tennis.
+có độ lớn nhỏ hơn trọng lực.
+Hình: de/hinh/vl10-gk1-2k11-so19-h4.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h5.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h6.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h5.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h5.png
+a) Lực (Đ)
+b) Lực (Đ)
+c) Chuyển động của quả tennis là chuyển động rơi tự do. (S)
+d) Gia tốc của quả tennis khoảng 6,23 m/s$^{2}$. (Đ)
+Lời giải: a) Đúng: 
+b) Đúng: 
+c) Sai: Quả tennis chịu tác dụng của lực cản
+nên chuyển động không phải là rơi tự do.
+d) Đúng: 
+Hình: de/hinh/vl10-gk1-2k11-so19-h8.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h5.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h9.png
+
+Câu 3. Một vật làm bằng sắt và một vật làm bằng hợp kim có cùng khối lượng được nhúng chìm vào cùng một chất lỏng. Biết khối lượng riêng của sắt, hợp kim lần lượt là 7874 kg/m$^{3}$, 6750 kg/m$^{3}$
+a) Trọng lực tác dụng lên hai vật là như nhau. (Đ)
+b) Cả hai vật đều chịu tác dụng của lực đẩy Archimedes đặt tại tâm mỗi vật và ngược chiều trọng lực. (Đ)
+c) Thể tích của vật làm bằng sắt lớn hơn thể tích của vật làm bằng hợp kim. (S)
+d) Lực đẩy Archimedes tác dụng lên vật làm bằng sắt gấp 2 lần lực đẩy Archimedes tác dụng lên vật làm bằng hợp kim. (S)
+Lời giải: a) Đúng: Do hai vật cùng khối lượng nên trọng lực tác dụng lên là như nhau.
+b) Đúng: 
+c) Sai: 
+d) Sai: 
+Hình: de/hinh/vl10-gk1-2k11-so19-h10.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h11.png
+
+Câu 4. Một vật được móc vào một lực kế như hình vẽ. Khi để ở ngoài không khí, lực kế chỉ 5 N. Khi nhúng chìm hoàn toàn vật trong nước thì thấy lực kế chỉ 3,2 N.
+Hình: de/hinh/vl10-gk1-2k11-so19-h7.png
+a) Lực đẩy Archimedes có chiều ngược với chiều của trọng lực. (Đ)
+b) Vật có trọng lực 3,2 N. (S)
+c) Khi nhúng vào nước vật chịu tác dụng của tổng hợp lực là 3,2 N. (S)
+d) Lực đẩy Archimedes tác dụng lên vật có độ lớn 1,8 N. (Đ)
+Lời giải: a) Đúng: . Khi nhúng chìm hoàn toàn vật trong nước, các lực tác dụng lên vật gồm có:
+Trọng lực
+phương thẳng đứng, chiều hướng xuống.
+Lực đẩy Archimedes
+phương thẳng đứng, chiều hướng lên.
+Độ lớn hợp lực của 2 lực này chính là giá trị hiển thị trên lực kế.
+b) Sai: . Khi để ở ngoài không khí, lực kế chỉ 5 N
+c) Sai: . Con số $3,2\text{~N}$ thực chất là độ lớn lực kéo của lực kế tác dụng lên vật (cũng bằng độ lớn hợp lực của riêng trọng lực và lực đẩy Archimedes: $5 - 1,8 = 3,2\text{~N}$), chứ không phải tổng hợp toàn bộ lực tác dụng lên vật.
+d) Đúng: . Hợp lực của trọng lực và lực đẩy Archimedes
+Vì
+nên
+Lực đẩy Archimedes tác dụng lên vật
+Hình: de/hinh/vl10-gk1-2k11-so19-h12.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h13.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h14.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h15.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h16.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h17.png
+Hình: de/hinh/vl10-gk1-2k11-so19-h18.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một tàu ngầm mini khối lượng $m = 1200kg$ chuyển động thẳng đều dưới nước nhờ lực đẩy động cơ không đổi $F = 3600N$. Ngay tại thời điểm tắt máy, tàu bắt đầu chuyển động chậm dần với gia tốc có độ lớn bằng bao nhiêu $m/s^{2}$?
+Đáp án: 3
+Lời giải: Khi chuyển động thẳng đều, lực cản cân bằng lực đẩy: $F_{c} = F = 3600N$. Ngay khi tắt máy, chỉ còn $F_{c}$ tác dụng theo phương ngang nên: $a = \frac{F_{c}}{m} = \frac{3600}{1200} = 3m/s^{2}$.
+Đáp án: 3
+
+Câu 2. Một ô tô khối lượng $1,5$ tấn chạy trên đường nằm ngang với lực kéo động cơ $2700N$, lực ma sát lăn $400N$ và lực cản không khí $F_{c} = 0,5v^{2}$ (với $v$ tính bằng $m/s$). Khi xe đạt tốc độ $20m/s$, gia tốc của xe có độ lớn bằng bao nhiêu $m/s^{2}$?
+Đáp án: 1,4
+Lời giải: Đổi $m = 1500kg$. Lực cản không khí: $F_{c} = 0,5.20^{2} = 200N$.
+Gia tốc của xe: $a = \frac{F - F_{ms} - F_{C}}{m} = \frac{2700 - 400 - 200}{1500} = \frac{2100}{1500} = 1,4m/s^{2}$.
+Đáp án: 1,4
+
+Câu 3. Một quả cầu được thả rơi trong không khí có gia tốc ban đầu tại $t = 0$ là $a_{0} = 10m/s^{2}$ và vận tốc giới hạn $v_{gh} = 40m/s$. Biết độ lớn lực cản tỉ lệ bậc nhất với tốc độ ($F_{c} = kv$). Khi vận tốc đạt $30m/s$, gia tốc của quả cầu bằng bao nhiêu $m/s^{2}$?
+Đáp án: 2,5
+Lời giải: $a = \frac{{P - F}_{c}}{m} = \frac{mg - \frac{mgv}{v_{gh}}}{m} = g\left( 1 - \frac{v}{v_{gh}} \right) = 10\left( 1 - \frac{30}{40} \right) = 2,5m/s^{2}$.
+Đáp án: 2,5
+
+Câu 4. Một vật đặc đồng chất có trọng lượng trong không khí là $39N$. Khi nhúng ngập hoàn toàn trong dầu ($\rho_{d} = 800{kg/m}^{3}$), lực kế chỉ $35N$. Tính khối lượng riêng của chất làm vật theo đơn vị ${g/cm}^{3}$.
+Đáp án: 7,8
+Lời giải: Lực đẩy Archimedes: $F_{A} = P - T = 39 - 35 = 4N$.
+$$\left\{ \begin{aligned} >  & P = \rho_{v}gV \\ >  & F_{A} = \rho_{d}gV > \end{aligned} \right.\  \Rightarrow \frac{P}{F_{A}} = \frac{\rho_{v}}{\rho_{d}} \Rightarrow \frac{39}{4} = \frac{\rho_{v}}{800} \Rightarrow \rho_{v} = 7800kg/m^{3} = 7,8g/cm^{3}$$
+Đáp án: 7,8
+
+Câu 5. Một khối gỗ hình hộp chữ nhật có khối lượng riêng $600{kg/m}^{3}$ thả nổi cân bằng trên mặt nước ($\rho_{n} = 1000{kg/m}^{3}$). Phần thể tích khối gỗ nổi trên mặt nước chiếm bao nhiêu phần trăm tổng thể tích của nó?
+Đáp án: 40
+Lời giải: $F_{A} = P$ ⇒ $\rho gV_{c} = \rho_{v}gV$ ⇒ $\frac{V_{c}}{V} = \frac{\rho_{v}}{\rho} = \frac{600}{1000} = 0,6$
+Tỉ lệ phần nổi: $\frac{V_{n}}{V} = \frac{V - V_{c}}{V} = 1 - \ \frac{V_{c}}{V} = 1 - 0,6 = 0,4 = 40\%$.
+Đáp án: 40
+
+Câu 6. Một khối trụ đặc đồng chất chiều cao $H = 20cm$ nổi thẳng đứng trong một chất lỏng có khối lượng riêng $\rho_{l} = 1250{kg/m}^{3}$. Biết phần khối trụ nhô lên khỏi mặt thoáng cao $4cm$. Tính khối lượng riêng của khối trụ theo đơn vị ${kg/m}^{3}$.
+Đáp án: 1000
+Lời giải: Chiều cao phần chìm: $h_{c} = H - h_{n} = 20 - 4 = 16cm$.
+$F_{A} = P$ ⇒ $\rho_{n}gV_{c} = \rho_{b}gV$ ⇒ $\rho_{l}h_{c} = \rho_{v}H$ ⇒ $1250.16 = \rho_{v}.20$ ⇒ $\rho_{v} = 1000{kg/m}^{3}$
+Đáp án: 1000

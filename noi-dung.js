@@ -518,6 +518,7 @@ const DE_THI = [
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Khoa học máy tính", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-cs.txt"], thoiGian: 50, ngay: "2026-06-12" },
   { ten: "Đề chính thức TN THPT 2026 - Tin học (mã đề 0504) - Định hướng Tin học ứng dụng", mon: "Tin học", lop: "12", loai: "Thi thử TN THPT", tep: ["de/tin2026-0504-p1.txt", "de/2026-tin-hoc-0504-ict.txt"], thoiGian: 50, ngay: "2026-06-12" },
   // ----- Đề kiểm tra định kì chuyển từ Azota về làm trên trang (loai "Kiểm tra định kì": không hiện ở danh sách luyện tập) -----
+  { ten: "Vật lý 10 – Kiểm tra giữa học kì 1 – Đề 2K11 số 19", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-gk1-2k11-so19.txt", thoiGian: 50, ngay: "2026-12-25" },
   { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 9", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de9.txt", thoiGian: 45, ngay: "2026-12-22" },
   { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 10", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de10.txt", thoiGian: 45, ngay: "2026-12-22" },
   { ten: "Thi thử TN THPT – Trường FPT - Đà Nẵng", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-fpt-danang.txt", thoiGian: 50, ngay: "2026-12-22" },
@@ -1143,7 +1144,7 @@ const DE_DINH_KI = [
   ] },
   { mon: "Vật lý", lop: "10", ten: "Đề thi thử giữa học kì 1 của các trường", nam: "2026 – 2027", ghiChu: "50 phút mỗi đề; đề TTLT có phần tự luận", de: [
     { so: "TTLT ĐHSP Hà Nội mã 01", ma: "xkslqa" }, { so: "TTLT ĐHSP Hà Nội mã 02", ma: "lkkf4n" }, { so: "TTLT ĐHSP Hà Nội mã 03", ma: "9bzxl4" },
-    { so: "TTLT ĐHSP Hà Nội mã 04", ma: "rvgo9p" }, { so: "kiểm tra 2K11 số 19", ma: "bkkrme" },
+    { so: "TTLT ĐHSP Hà Nội mã 04", ma: "rvgo9p" }, { so: "kiểm tra 2K11 số 19", ma: "bkkrme", tep: "de/vl10-gk1-2k11-so19.txt" },
   ] },
   { mon: "Vật lý", lop: "11", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề", de: [
     { so: "1", ma: "yos0g8" }, { so: "2", ma: "eo7bzi" }, { so: "3", ma: "yj5b2q" }, { so: "4", ma: "xeavjr" }, { so: "5", ma: "0ishma" },
