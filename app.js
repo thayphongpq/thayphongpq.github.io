@@ -929,7 +929,7 @@
     if (!so.some(function (k) { return bai[k].day; })) return "";
     return '<p class="bg-gt">Bấm <b>▶ Vào dạy</b> để mở ngay bài giảng trình chiếu song ngữ (có câu hỏi nhanh, trò chơi chia đội trong bài). ' +
       'Nút <b>✨ Bài giảng mới</b> mở bài soạn lại theo khung 6 bước (khởi động, khám phá, phân tích, kiến thức, AI, luyện tập); bài ▶ Vào dạy là bản cũ, vẫn giữ để thầy cô chọn. ' +
-      'Bên cạnh mỗi bài: ' + (mon === "Vật lý" ? '<b>📘 KHBD</b> (kế hoạch bài dạy song ngữ cho giáo viên), ' : "") + '<b>Tóm tắt</b>, <b>Trò chơi</b> Leo tháp kiến thức và các <b>Đề</b> trắc nghiệm cho học sinh.</p>' +
+      'Bên cạnh mỗi bài: ' + (mon === "Vật lý" ? '<b>📘 KHBD</b> (kế hoạch bài dạy song ngữ cho giáo viên), <b>📄 KHBD tổ</b> và <b>📊 PPT</b> (tài liệu của tổ năm học 2026–2027, tải về), ' : "") + '<b>Tóm tắt</b>, <b>Trò chơi</b> Leo tháp kiến thức và các <b>Đề</b> trắc nghiệm cho học sinh.</p>' +
       '<ul class="ds ds--bg">' + so.map(function (k) {
         const b = bai[k];
         b.de.sort(function (x, y) { return x.soDe - y.soDe; });
@@ -939,11 +939,27 @@
           (mon === "Vật lý" && /(^|\/)bai-giang\/vl1[0-2]-bai\d\d\.html$/.test(b.day) ? '<a class="nut-de" href="' + esc("bai-giang/ke-hoach.html?b=" + b.day.match(/(vl1[0-2]-bai\d\d)\.html$/)[1]) + '" title="Kế hoạch bài dạy song ngữ (in được, tải Word)">📘 KHBD</a>' : "") +
           (b.moi ? '<a class="nut-de nut-day" href="' + esc(b.moi) + '" title="' + (mon === "Vật lý" ? 'Bài giảng soạn lại theo khung 6 bước của Góc Lý Tin: thí nghiệm thật, mô phỏng, xử lí số liệu, AI' : 'Bài giảng soạn lại theo khung 6 bước của Góc Lý Tin: tình huống thực tế, chạy mã trên trang tự học, kiểm thử, AI') + '">✨ Bài giảng mới</a>' +
             (/((?:vl|tin)1[0-2]-bai\d\d-moi)\.html$/.test(b.moi) ? '<a class="nut-de" href="' + esc("bai-giang/ke-hoach.html?b=" + b.moi.match(/((?:vl|tin)1[0-2]-bai\d\d-moi)\.html$/)[1]) + '" title="Kế hoạch bài dạy của bài mới">📘 KHBD mới</a>' : "") : "") +
+          nutTaiLieuTo(mon === "Vật lý" ? "vl" + lop + "-bai" + (k < 10 ? "0" : "") + k : "") +
           (b.tomTat ? '<a class="nut-de" href="' + esc(b.tomTat) + '">Tóm tắt</a>' : "") +
           (b.de.length ? '<a class="nut-de" href="#/tro-choi/' + esc(b.de[0].d.slug) + '">Trò chơi</a>' : "") +
           b.de.map(function (x, i) { return '<a class="nut-de" href="#/lam-bai/' + esc(x.d.slug) + '">Đề ' + (x.soDe || i + 1) + "</a>"; }).join("") +
           "</span></li>";
-      }).join("") + "</ul>";
+      }).join("") + "</ul>" + (mon === "Vật lý" ? mucTaiLieuToKhac(lop) : "");
+  }
+  /* Tài liệu của tổ Vật lí 2026–2027 (tai-lieu/ds.js): nút KHBD Word và PPT cạnh mỗi bài; chuyên đề, ôn tập liệt kê riêng. */
+  function nutTaiLieuTo(khoa) {
+    const t = khoa && typeof TAI_LIEU_TO !== "undefined" ? TAI_LIEU_TO[khoa] : null;
+    if (!t) return "";
+    return (t.khbd ? '<a class="nut-de" href="' + esc(t.khbd) + '" download title="Kế hoạch bài dạy của tổ năm học 2026–2027 (Word), có phương pháp dạy học từng hoạt động">📄 KHBD tổ</a>' : "") +
+      (t.ppt ? '<a class="nut-de" href="' + esc(t.ppt) + '" download title="Bài giảng PowerPoint khớp KHBD của tổ">📊 PPT</a>' : "");
+  }
+  function mucTaiLieuToKhac(lop) {
+    if (typeof TAI_LIEU_TO === "undefined") return "";
+    const ds = Object.keys(TAI_LIEU_TO).filter(function (k) { return TAI_LIEU_TO[k].lop === lop && TAI_LIEU_TO[k].ten; });
+    if (!ds.length) return "";
+    return '<h3 class="bg-gt">Chuyên đề, ôn tập: kế hoạch bài dạy và PPT của tổ</h3><ul class="ds ds--bg">' + ds.map(function (k) {
+      return '<li class="' + mauMon("Vật lý", lop) + '"><span class="ds__ten"><b>' + esc(TAI_LIEU_TO[k].ten) + '</b></span><span class="ds__de">' + nutTaiLieuTo(k) + "</span></li>";
+    }).join("") + "</ul>";
   }
   function trangLop(mon, lop) {
     document.title = mon + " " + lop + " - " + THONG_TIN.tenTrang;
