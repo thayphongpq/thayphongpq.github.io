@@ -6,8 +6,9 @@
   const W = 640, H = 380, YD = 300, cv = $("cv");
   const ctx = MP.ve(cv, W, H);
   const MAU = { P: "#c8441b", N: "#2a64a0", ms: "#d98a00", F: "#0b7a75", T: "#7a4fb0" };
+  const tt = function (vi, en) { return nguGiai === "en" ? en : vi; };
   const so = function (x, n) { return MP.so(x, n == null ? 2 : n); };
-  let chon = 0, dangChay = false, xong = false, t0 = 0, tHien = 0, kTiLe = 4;
+  let nguGiai = "vi", chon = 0, dangChay = false, xong = false, t0 = 0, tHien = 0, kTiLe = 4;
 
   /* ---------- vẽ chung ---------- */
   function vat(c, x, y, w, h, mau, nhan) {
@@ -70,7 +71,7 @@
         chu(c, [MP.t("Vật đứng yên: N = P = (m + n)g", "At rest: N = P = (m + n)g")], 20, 40);
       },
       giai: function (v, s) { return ["P = (m + n)g = (" + so(v.m, 1) + " + " + v.n + ")·9,8 = " + so(s.P) + " N",
-        MP.t("Vật đứng yên nên ΣF = 0: N = P = ", "The block is at rest, so ΣF = 0: N = P = ") + so(s.N) + " N"]; } },
+        tt("Vật đứng yên nên ΣF = 0: N = P = ", "The block is at rest, so ΣF = 0: N = P = ") + so(s.N) + " N"]; } },
 
     { vi: "Kéo trên sàn", en: "Pull on a floor", sub: ["Có ma sát trượt", "With kinetic friction"],
       dk: [["m", "Khối lượng vật", "Mass", 1, 5, .5, 2, "kg"], ["F", "Lực kéo (1,5 s rồi thả)", "Pull (for 1.5 s, then released)", 0, 30, 1, 12, "N"], ["mu", "Hệ số ma sát μ", "Friction coefficient μ", 0, .6, .05, .3, ""]],
@@ -95,9 +96,9 @@
       },
       giai: function (v, s) {
         const r = ["N = P = mg = " + so(s.N) + " N;  Fms = μN = " + so(v.mu * s.N) + " N"];
-        if (s.dungYen) r.push(MP.t("F ≤ μN nên vật đứng yên: ma sát nghỉ cân bằng F = ", "F ≤ μN so the block stays put: static friction balances F = ") + so(v.F, 1) + " N");
-        else r.push(MP.t("Khi kéo: a = (F − μmg)/m = ", "While pulling: a = (F − μmg)/m = ") + so(s.a) + " m/s²");
-        r.push(MP.t("Sau khi thả: a = −μg = ", "After release: a = −μg = ") + so(-L.hamNgang(v.mu)) + MP.t(" m/s², vật chậm dần rồi dừng", " m/s², the block slows down and stops"));
+        if (s.dungYen) r.push(tt("F ≤ μN nên vật đứng yên: ma sát nghỉ cân bằng F = ", "F ≤ μN so the block stays put: static friction balances F = ") + so(v.F, 1) + " N");
+        else r.push(tt("Khi kéo: a = (F − μmg)/m = ", "While pulling: a = (F − μmg)/m = ") + so(s.a) + " m/s²");
+        r.push(tt("Sau khi thả: a = −μg = ", "After release: a = −μg = ") + so(-L.hamNgang(v.mu)) + tt(" m/s², vật chậm dần rồi dừng", " m/s², the block slows down and stops"));
         return r; } },
 
     { vi: "Mặt phẳng nghiêng", en: "Inclined plane", sub: ["a = g(sinθ − μcosθ)", "a = g(sinθ − μcosθ)"],
@@ -122,7 +123,7 @@
         return het && t > .1;
       },
       giai: function (v, s) { return ["N = mg·cosθ = " + so(s.N) + " N;  P·sinθ = " + so(s.Px) + " N",
-        s.dungYen ? MP.t("P·sinθ ≤ μN nên vật đứng yên, ma sát nghỉ = P·sinθ", "P·sinθ ≤ μN so the block stays put; static friction = P·sinθ") : "a = g(sinθ − μcosθ) = " + so(s.a) + " m/s²"]; } },
+        s.dungYen ? tt("P·sinθ ≤ μN nên vật đứng yên, ma sát nghỉ = P·sinθ", "P·sinθ ≤ μN so the block stays put; static friction = P·sinθ") : "a = g(sinθ − μcosθ) = " + so(s.a) + " m/s²"]; } },
 
     { vi: "Kéo xiên", en: "Angled pull", sub: ["N = mg − F·sinα", "N = mg − F·sinα"],
       dk: [["m", "Khối lượng vật", "Mass", 1, 5, .5, 2, "kg"], ["F", "Lực kéo F", "Pull F", 0, 30, 1, 12, "N"], ["al", "Góc α so với phương ngang", "Angle α above horizontal", 0, 60, 5, 30, "°"], ["mu", "Hệ số ma sát μ", "Friction μ", 0, .6, .05, .3, ""]],
@@ -140,7 +141,7 @@
         return t > 4;
       },
       giai: function (v, s) { return ["N = mg − F·sinα = " + so(s.P) + " − " + so(s.Fy) + " = " + so(s.N) + " N",
-        s.dungYen ? MP.t("F·cosα = ", "F·cosα = ") + so(s.Fx) + " N ≤ μN = " + so(v.mu * s.N) + MP.t(" N: đứng yên", " N: at rest") : "a = (F·cosα − μN)/m = (" + so(s.Fx) + " − " + so(s.Fms) + ")/" + so(v.m, 1) + " = " + so(s.a) + " m/s²"]; } },
+        s.dungYen ? tt("F·cosα = ", "F·cosα = ") + so(s.Fx) + " N ≤ μN = " + so(v.mu * s.N) + tt(" N: đứng yên", " N: at rest") : "a = (F·cosα − μN)/m = (" + so(s.Fx) + " − " + so(s.Fms) + ")/" + so(v.m, 1) + " = " + so(s.a) + " m/s²"]; } },
 
     { vi: "Hai vật nối dây", en: "Two blocks on a string", sub: ["Lực căng dây T", "String tension T"],
       dk: [["m1", "Khối lượng vật sau m₁", "Rear mass m₁", .5, 4, .5, 1, "kg"], ["m2", "Khối lượng vật trước m₂", "Front mass m₂", .5, 4, .5, 2, "kg"], ["F", "Lực kéo F (kéo vật trước)", "Pull F (on front block)", 0, 30, 1, 9, "N"], ["mu", "Hệ số ma sát μ", "Friction μ", 0, .4, .05, 0, ""]],
@@ -158,8 +159,8 @@
         return t > 4;
       },
       giai: function (v, s) { return ["a = (F − μ(m₁ + m₂)g)/(m₁ + m₂) = " + so(s.a) + " m/s²",
-        MP.t("Xét riêng m₁: T − μm₁g = m₁a ⇒ T = ", "Block m₁ alone: T − μm₁g = m₁a ⇒ T = ") + so(s.T) + " N",
-        MP.t("Để ý: T = F·m₁/(m₁ + m₂) không phụ thuộc μ (khi hai vật trượt).", "Note: T = F·m₁/(m₁ + m₂) does not depend on μ (while sliding).")]; } },
+        tt("Xét riêng m₁: T − μm₁g = m₁a ⇒ T = ", "Block m₁ alone: T − μm₁g = m₁a ⇒ T = ") + so(s.T) + " N",
+        tt("Để ý: T = F·m₁/(m₁ + m₂) không phụ thuộc μ (khi hai vật trượt).", "Note: T = F·m₁/(m₁ + m₂) does not depend on μ (while sliding).")]; } },
 
     { vi: "Máy Atwood", en: "Atwood machine", sub: ["Hai vật qua ròng rọc", "Two masses over a pulley"],
       dk: [["m1", "Khối lượng vật trái m₁", "Left mass m₁", .5, 5, .5, 2, "kg"], ["m2", "Khối lượng vật phải m₂", "Right mass m₂", .5, 5, .5, 3, "kg"]],
@@ -183,7 +184,7 @@
       },
       giai: function (v, s) { return ["a = |m₂ − m₁|·g/(m₁ + m₂) = " + so(Math.abs(s.a)) + " m/s²",
         "T = 2m₁m₂g/(m₁ + m₂) = " + so(s.T) + " N",
-        s.a > 0 ? MP.t("m₂ nặng hơn nên đi xuống.", "m₂ is heavier, so it goes down.") : s.a < 0 ? MP.t("m₁ nặng hơn nên đi xuống.", "m₁ is heavier, so it goes down.") : MP.t("Hai vật bằng nhau: cân bằng.", "Equal masses: balanced.")]; } },
+        s.a > 0 ? tt("m₂ nặng hơn nên đi xuống.", "m₂ is heavier, so it goes down.") : s.a < 0 ? tt("m₁ nặng hơn nên đi xuống.", "m₁ is heavier, so it goes down.") : tt("Hai vật bằng nhau: cân bằng.", "Equal masses: balanced.")]; } },
 
     { vi: "Thang máy", en: "Lift (elevator)", sub: ["Cân chỉ N = m(g + a)", "Scale reads N = m(g + a)"],
       dk: [["m", "Khối lượng người", "Rider's mass", 40, 80, 5, 60, "kg"], ["a", "Độ lớn gia tốc thang", "Lift acceleration (size)", 0, 3, .5, 2, "m/s²"]],
@@ -211,8 +212,8 @@
         return false;
       },
       giai: function (v) { const u = L.thangMay(v.m, v.a), d = L.thangMay(v.m, -v.a);
-        return [MP.t("Chọn chiều dương hướng lên: N − mg = ma ⇒ N = m(g + a)", "Take up as positive: N − mg = ma ⇒ N = m(g + a)"),
-          MP.t("Lên nhanh dần: N = ", "Speeding up upwards: N = ") + so(u.N, 0) + " N;  " + MP.t("đều: N = ", "steady: N = ") + so(u.P, 0) + " N;  " + MP.t("lên chậm dần: N = ", "slowing upwards: N = ") + so(d.N, 0) + " N"]; } },
+        return [tt("Chọn chiều dương hướng lên: N − mg = ma ⇒ N = m(g + a)", "Take up as positive: N − mg = ma ⇒ N = m(g + a)"),
+          tt("Lên nhanh dần: N = ", "Speeding up upwards: N = ") + so(u.N, 0) + " N;  " + tt("đều: N = ", "steady: N = ") + so(u.P, 0) + " N;  " + tt("lên chậm dần: N = ", "slowing upwards: N = ") + so(d.N, 0) + " N"]; } },
 
     { vi: "Ép vật vào tường", en: "Block against a wall", sub: ["F tối thiểu = mg/μ", "Minimum F = mg/μ"],
       dk: [["m", "Khối lượng vật", "Mass", .5, 3, .25, 1.5, "kg"], ["F", "Lực ép F", "Push F", 0, 60, 1, 30, "N"], ["mu", "Hệ số ma sát μ", "Friction μ", .2, .8, .05, .6, ""]],
@@ -230,9 +231,9 @@
         chu(c, [s.dungYen ? MP.t("Vật đứng yên (ma sát nghỉ = P)", "The block holds (static friction = P)") : MP.t("Vật trượt xuống: a = ", "The block slides down: a = ") + so(s.a) + " m/s²", MP.t("F tối thiểu = mg/μ = ", "Minimum F = mg/μ = ") + so(s.Fmin, 1) + " N"], 300, 40);
         return het;
       },
-      giai: function (v, s) { return ["N = F = " + so(v.F, 1) + " N;  " + MP.t("ma sát lớn nhất μN = ", "largest friction μN = ") + so(v.mu * v.F) + " N;  P = " + so(s.P) + " N",
-        s.dungYen ? MP.t("μN ≥ P nên vật đứng yên.", "μN ≥ P so the block holds.") : "a = g − μF/m = " + so(s.a) + " m/s²",
-        MP.t("Muốn giữ vật: F ≥ mg/μ = ", "To hold the block: F ≥ mg/μ = ") + so(s.Fmin, 1) + " N"]; } }
+      giai: function (v, s) { return ["N = F = " + so(v.F, 1) + " N;  " + tt("ma sát lớn nhất μN = ", "largest friction μN = ") + so(v.mu * v.F) + " N;  P = " + so(s.P) + " N",
+        s.dungYen ? tt("μN ≥ P nên vật đứng yên.", "μN ≥ P so the block holds.") : "a = g − μF/m = " + so(s.a) + " m/s²",
+        tt("Muốn giữ vật: F ≥ mg/μ = ", "To hold the block: F ≥ mg/μ = ") + so(s.Fmin, 1) + " N"]; } }
   ];
 
   /* ---------- giao diện ---------- */
@@ -260,7 +261,11 @@
     const th = TH[chon], v = gt(), s = th.tinh(v);
     th.dk.forEach(function (d) { $("ra-" + d[0]).textContent = ra(d, v[d[0]]); });
     const het = th.ve(ctx, v, s, tHien);
-    vungGiai.innerHTML = th.giai(v, s).map(function (d) { return "<p>" + d + "</p>"; }).join("");
+    const ng = MP.ngu(), dong = function (n) { nguGiai = n; const r = th.giai(v, s); nguGiai = "vi"; return r; };
+    const dv = dong("vi"), de = dong("en");
+    vungGiai.innerHTML = dv.map(function (d, i) {
+      return ng === "vi" ? "<p>" + d + "</p>" : ng === "en" ? "<p>" + de[i] + "</p>" : "<p>" + d + (de[i] !== d ? '<span class="en dong">' + de[i] + "</span>" : "") + "</p>";
+    }).join("");
     $("chay").querySelector(".vi").textContent = dangChay ? "Tạm dừng" : "Chạy"; $("chay").querySelector(".en").textContent = dangChay ? "Pause" : "Run";
     return het;
   }
