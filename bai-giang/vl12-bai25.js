@@ -39,7 +39,7 @@
    chỉnh thời lượng còn 90 phút (tiết 1: 43, tiết 2: 47). Đã tính lại mọi phép tính (bảng E_lkr, 2,67 MeV, 17,6 MeV, 6,66 tháng, 1,5 tấn,
    4,1·10⁹ kg, 206 phút, 1,46 lần, 4,886 MeV).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
-/* Căn theo kế hoạch bài dạy của tổ năm học 2026–2027 (26/12/2026): 6 hoạt động HĐ1. (10'), HĐ2.1. (30'), HĐ2.2. (17'), HĐ2.3. (23'), HĐ3. (39'), HĐ4. (6'); phương pháp, kĩ thuật dạy học từng hoạt động lấy từ KHBD; nhãn "Tiết · HĐ" trên slide. */
+/* Căn theo kế hoạch bài dạy của tổ năm học 2026–2027 (26/12/2026): 6 hoạt động HĐ1. (10'), HĐ2.1. (30'), HĐ2.2. (17'), HĐ2.3. (23'), HĐ3. (39'), HĐ4. (6'); phương pháp, kĩ thuật dạy học từng hoạt động lấy từ KHBD; nhãn "Tiết · HĐ" trên slide; sắp lại thứ tự slide theo tiến trình KHBD. */
 window.BAI_GIANG = {
  "chuTo": true,
  "hienTungPhan": true,
@@ -657,8 +657,8 @@ window.BAI_GIANG = {
       ]
      },
      "baoCao": {
-      "vi": "Học sinh đọc T ước lượng từ đồ thị; so sánh số liệu mô phỏng với dự đoán. Mỗi bài một nhóm trình bày (slide 16–19); nhóm khác đối chiếu kết quả.",
-      "en": "Ss read the estimated T from their graphs and compare the simulation data with their predictions. One group presents each problem (slides 16–19); the other groups compare their results.",
+      "vi": "Học sinh đọc T ước lượng từ đồ thị; so sánh số liệu mô phỏng với dự đoán. Mỗi bài một nhóm trình bày (slide 16–20); nhóm khác đối chiếu kết quả.",
+      "en": "Ss read the estimated T from their graphs and compare the simulation data with their predictions. One group presents each problem (slides 16–20); the other groups compare their results.",
       "noi": [
        [
         "From your graph, what is the half-life?",
@@ -693,7 +693,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      17,
-     19
+     17
     ],
     "tiet": 2,
     "phut": 23,
@@ -702,59 +702,75 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Vận dụng định luật phóng xạ xác định tuổi cổ vật; tính khối lượng nhiên liệu, lượng than tương đương; giải bài toán thực tiễn chiếu xạ và dược chất phóng xạ.",
-     "en": "Use the decay law to date old wood; calculate fuel and coal masses; solve real-life irradiation and radioactive drug problems."
+     "vi": "Dùng bảng tính mô phỏng N, H theo t và kiểm thử tham số N₀, λ (NLd); dùng công cụ tính số để xác định tuổi; trình bày quy trình dữ liệu của AI và kiểm chứng kết quả của chatbot (NLc). Kiểm tra nhanh mức độ hiểu bài; hệ thống công thức; giao nhiệm vụ ôn tập cuối năm.",
+     "en": "Simulate N and H against t in a spreadsheet and test N₀ and λ; find an age with a digital tool; describe how AI handles data and check a chatbot's answer. Quick check; sum up the formulas; give end-of-year review tasks."
     },
     "noiDung": {
-     "vi": "Bài 3–6 SGK tr.121–122: t ≈ 1,52·10³ năm; 1,5 tấn ²³⁵U, 4,1·10⁹ kg than; 206 phút; proton, nhiều hơn 46%.",
-     "en": "Problems 3–6: about 1,520 years; 1.5 t of ²³⁵U, 4.1 × 10⁹ kg of coal; 206 minutes; a proton, 46% more."
+     "vi": "Công thức `=$F$1*EXP(-$F$2*A2)`, đồ thị H theo t; tăng gấp đôi N₀, λ; `=5730*LOG(N0/N,2)`; so sánh lời giải chatbot với Bài 3. 8 câu đúng/sai (chiếu xạ trái cây bằng ⁶⁰Co, kiến thức chương và 2 câu từ khoá); phần Ghi nhớ; nhiệm vụ về nhà (sơ đồ tư duy Chương IV nộp Padlet, bảng số, tìm hiểu ảnh hưởng của bom nguyên tử).",
+     "en": "The EXP formula and graph; doubling N₀ and λ; the LOG formula; comparing a chatbot's answer with Problem 3. Eight true/false statements (including 2 on key words); the Remember box; homework."
     },
     "sanPham": {
-     "vi": "Lời giải Phiếu học tập 2, 3 của các nhóm; đáp án câu trắc nghiệm FDG.",
-     "en": "Group solutions to Worksheets 2 and 3; the FDG quiz answer."
+     "vi": "Bảng tính và nhận xét khi đổi tham số; kết quả kiểm chứng (đúng/sai, nguyên nhân). Kết quả giơ thẻ đúng/sai; phần tổng kết trong vở; học sinh ghi nhiệm vụ về nhà.",
+     "en": "The spreadsheet and notes on changing parameters; the checking result (right or wrong, and why). True/false results; the summary in notebooks; homework written down."
     },
     "toChuc": {
      "chuyenGiao": {
-      "vi": "GV chia lớp: nửa lớp Phiếu 2 (Bài 3, 4), nửa lớp Phiếu 3 (Bài 5, 6); thời gian 10 phút; nhắc đổi đơn vị (phút → giây, năm → giây) và chia cho hiệu suất.",
-      "en": "T divides the class: half the class does Worksheet 2 (Problems 3 and 4), the other half Worksheet 3 (Problems 5 and 6); they have 10 minutes; T reminds Ss to change units (minutes → seconds, years → seconds) and to divide by the efficiency.",
+      "vi": "GV hướng dẫn 4 bước (slide 17), yêu cầu “Work in pairs on one computer or phone.”; lớp không có máy thì GV chiếu bảng tính mẫu. GV đọc từng câu đúng/sai (slide 23, có 2 câu kiểm tra từ khoá của bảng từ vựng): “Hold up green for true, red for false.”; chiếu tổng kết (slide 24) và nhiệm vụ về nhà (slide 25).",
+      "en": "T explains the 4 steps (slide 17) and says “Work in pairs on one computer or phone.”; in classes without devices, T shows the sample spreadsheet. T reads out each true/false statement (slide 23, including 2 statements that check key words from the vocabulary list): “Hold up green for true, red for false.”; T shows the summary (slide 24) and the homework (slide 25).",
       "noi": [
        [
-        "This half does Worksheet 2, that half does Worksheet 3. You have ten minutes.",
-        "Nửa lớp này làm Phiếu 2, nửa lớp kia làm Phiếu 3. Các em có mười phút."
+        "Work in pairs on one computer or phone.",
+        "Làm theo cặp trên một máy tính hoặc điện thoại."
        ],
        [
-        "Remember to change years into seconds and to divide by the efficiency.",
-        "Nhớ đổi năm ra giây và chia cho hiệu suất."
+        "Change one parameter at a time and watch the graph.",
+        "Thay đổi từng tham số một và quan sát đồ thị."
+       ],
+       [
+        "Hold up green for true, red for false.",
+        "Giơ thẻ xanh nếu đúng, thẻ đỏ nếu sai."
        ]
       ]
      },
      "thucHien": {
-      "vi": "Nhóm giải vào phiếu, dùng máy tính cầm tay; GV đi quanh lớp, nhắc lỗi đếm tháng (29 tháng) và chiều tỉ lệ (nguồn yếu → chiếu lâu hơn).",
-      "en": "Groups solve the problems on the worksheets with calculators; T walks around and points out mistakes in counting months (29 months) and in the direction of the ratio (a weaker source → a longer exposure).",
+      "vi": "Cặp nhập công thức, đổi N₀ rồi λ, ghi nhận xét; nếu có điều kiện, hỏi chatbot Bài 3 và đối chiếu. Học sinh giơ thẻ, giải thích câu sai; chép tổng kết.",
+      "en": "Pairs enter the formulas, change N₀ and then λ, and write down what they see; if possible, they ask a chatbot to solve Problem 3 and compare. Ss hold up their cards and explain the false statements; they copy the summary.",
       "noi": [
        [
-        "Count the months again. Is it 29 or 30?",
-        "Đếm lại số tháng. Là 29 hay 30?"
+        "What happens to the graph when you double lambda?",
+        "Đồ thị thay đổi thế nào khi em tăng gấp đôi lambda?"
+       ],
+       [
+        "Why is this statement false?",
+        "Vì sao câu này sai?"
        ]
       ]
      },
      "baoCao": {
-      "vi": "Mỗi bài một nhóm trình bày (slide 16–19); nhóm khác đối chiếu kết quả.",
-      "en": "One group presents each problem (slides 16–19); the other groups compare their results.",
+      "vi": "Cặp đọc nhận xét: “λ gấp đôi thì T giảm một nửa”; chỉ ra chỗ chatbot làm tròn khác. Học sinh giải thích vì sao 12,5% ứng với 3T ≈ 16 năm, vì sao trái cây chiếu xạ không trở thành chất phóng xạ.",
+      "en": "Pairs read out their notes, e.g. “If λ doubles, T halves”; they point out where the chatbot rounded differently. Ss explain why 12.5% corresponds to 3T ≈ 16 years and why irradiated fruit does not become radioactive.",
       "noi": [
        [
-        "Compare your answer with this group. Are they the same?",
-        "So sánh đáp số của em với nhóm này. Có giống nhau không?"
+        "If lambda doubles, the half-life halves.",
+        "Nếu lambda tăng gấp đôi, chu kì bán rã giảm một nửa."
+       ],
+       [
+        "How many half-lives make 12.5 percent?",
+        "Bao nhiêu chu kì bán rã thì còn 12,5 phần trăm?"
        ]
       ]
      },
      "ketLuan": {
-      "vi": "GV chốt đáp số, nhấn mạnh kiểm tra độ hợp lí (tuổi gỗ ≈ 1 500 năm; 1,5 tấn urani thay 4 triệu tấn than; người tiêm sau cần nhiều thuốc hơn).",
-      "en": "T confirms the answers and stresses checking whether they are sensible (the wood is about 1,500 years old; 1.5 t of uranium replaces 4 million tonnes of coal; the patient injected later needs more of the drug).",
+      "vi": "GV chốt: AI và bảng tính hỗ trợ tính toán, nhưng dữ liệu vào sai thì kết quả sai – luôn kiểm chứng bằng kiến thức vật lí. Phần chatbot có thể làm ở nhà. GV tổng kết chương, nhắc ôn tập cuối năm; chào lớp (slide 26).",
+      "en": "T concludes: AI and spreadsheets help with calculations, but wrong input data give wrong results – always check with physics. The chatbot part can be done at home. T sums up the chapter, reminds Ss about the end-of-year review and says goodbye (slide 26).",
       "noi": [
        [
-        "Is your answer sensible? 1.5 tonnes of uranium replaces about 4 million tonnes of coal.",
-        "Đáp số có hợp lí không? 1,5 tấn urani thay cho khoảng 4 triệu tấn than."
+        "A chatbot can explain the steps, but you must check every number.",
+        "Chatbot có thể giải thích các bước, nhưng các em phải kiểm tra từng con số."
+       ],
+       [
+        "Please review the whole course for the end-of-year review. Goodbye, class!",
+        "Các em ôn toàn bộ chương trình để chuẩn bị ôn tập cuối năm. Chào cả lớp!"
        ]
       ]
      }
@@ -766,8 +782,8 @@ window.BAI_GIANG = {
      "en": "Activity 3. Practice (39 min)"
     },
     "slide": [
-     20,
-     21
+     18,
+     22
     ],
     "tiet": 2,
     "phut": 39,
@@ -776,22 +792,30 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Củng cố kiến thức cả chương ở mức nhận biết, thông hiểu; vận dụng bảo toàn động lượng trong phân rã α (nâng cao).",
-     "en": "Practise the whole chapter; use momentum conservation in alpha decay (extra)."
+     "vi": "Vận dụng định luật phóng xạ xác định tuổi cổ vật; tính khối lượng nhiên liệu, lượng than tương đương; giải bài toán thực tiễn chiếu xạ và dược chất phóng xạ. Củng cố kiến thức cả chương ở mức nhận biết, thông hiểu; vận dụng bảo toàn động lượng trong phân rã α (nâng cao).",
+     "en": "Use the decay law to date old wood; calculate fuel and coal masses; solve real-life irradiation and radioactive drug problems. Practise the whole chapter; use momentum conservation in alpha decay (extra)."
     },
     "noiDung": {
-     "vi": "7 câu trắc nghiệm trong hộp quà; bài phân rã α của ²²⁶Ra (4,89 MeV).",
-     "en": "Seven quiz questions; the alpha decay of ²²⁶Ra (4.89 MeV)."
+     "vi": "Bài 3–6 SGK tr.121–122: t ≈ 1,52·10³ năm; 1,5 tấn ²³⁵U, 4,1·10⁹ kg than; 206 phút; proton, nhiều hơn 46%. 7 câu trắc nghiệm trong hộp quà; bài phân rã α của ²²⁶Ra (4,89 MeV).",
+     "en": "Problems 3–6: about 1,520 years; 1.5 t of ²³⁵U, 4.1 × 10⁹ kg of coal; 206 minutes; a proton, 46% more. Seven quiz questions; the alpha decay of ²²⁶Ra (4.89 MeV)."
     },
     "sanPham": {
-     "vi": "Điểm các đội; lời giải bài nâng cao.",
-     "en": "Team scores; the solution of the extra problem."
+     "vi": "Lời giải Phiếu học tập 2, 3 của các nhóm; đáp án câu trắc nghiệm FDG. Điểm các đội; lời giải bài nâng cao.",
+     "en": "Group solutions to Worksheets 2 and 3; the FDG quiz answer. Team scores; the solution of the extra problem."
     },
     "toChuc": {
      "chuyenGiao": {
-      "vi": "GV tổ chức trò chơi 4 đội (slide 20), mỗi câu 15 giây; slide 21 dành cho học sinh khá giỏi hoặc giao về nhà.",
-      "en": "T runs the game with 4 teams (slide 20), 15 seconds per question; slide 21 is for stronger Ss or for homework.",
+      "vi": "GV chia lớp: nửa lớp Phiếu 2 (Bài 3, 4), nửa lớp Phiếu 3 (Bài 5, 6); thời gian 10 phút; nhắc đổi đơn vị (phút → giây, năm → giây) và chia cho hiệu suất. GV tổ chức trò chơi 4 đội (slide 21), mỗi câu 15 giây; slide 22 dành cho học sinh khá giỏi hoặc giao về nhà.",
+      "en": "T divides the class: half the class does Worksheet 2 (Problems 3 and 4), the other half Worksheet 3 (Problems 5 and 6); they have 10 minutes; T reminds Ss to change units (minutes → seconds, years → seconds) and to divide by the efficiency. T runs the game with 4 teams (slide 21), 15 seconds per question; slide 22 is for stronger Ss or for homework.",
       "noi": [
+       [
+        "This half does Worksheet 2, that half does Worksheet 3. You have ten minutes.",
+        "Nửa lớp này làm Phiếu 2, nửa lớp kia làm Phiếu 3. Các em có mười phút."
+       ],
+       [
+        "Remember to change years into seconds and to divide by the efficiency.",
+        "Nhớ đổi năm ra giây và chia cho hiệu suất."
+       ],
        [
         "Choose a box. You have fifteen seconds for each question.",
         "Chọn một hộp. Mỗi câu các em có mười lăm giây."
@@ -799,9 +823,13 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Đội chọn hộp, thảo luận, trả lời; học sinh khá giỏi làm bài nâng cao.",
-      "en": "Teams choose a box, discuss and answer; stronger Ss do the extra problem.",
+      "vi": "Nhóm giải vào phiếu, dùng máy tính cầm tay; GV đi quanh lớp, nhắc lỗi đếm tháng (29 tháng) và chiều tỉ lệ (nguồn yếu → chiếu lâu hơn). Đội chọn hộp, thảo luận, trả lời; học sinh khá giỏi làm bài nâng cao.",
+      "en": "Groups solve the problems on the worksheets with calculators; T walks around and points out mistakes in counting months (29 months) and in the direction of the ratio (a weaker source → a longer exposure). Teams choose a box, discuss and answer; stronger Ss do the extra problem.",
       "noi": [
+       [
+        "Count the months again. Is it 29 or 30?",
+        "Đếm lại số tháng. Là 29 hay 30?"
+       ],
        [
         "Discuss with your team, then give one answer.",
         "Thảo luận với đội, rồi đưa ra một đáp án."
@@ -809,9 +837,13 @@ window.BAI_GIANG = {
       ]
      },
      "baoCao": {
-      "vi": "Đội trả lời tiếng Anh được 2 điểm; một học sinh trình bày bài nâng cao.",
-      "en": "A team answering in English scores 2 points; one S presents the extra problem.",
+      "vi": "Mỗi bài một nhóm trình bày (slide 16–20); nhóm khác đối chiếu kết quả. Đội trả lời tiếng Anh được 2 điểm; một học sinh trình bày bài nâng cao.",
+      "en": "One group presents each problem (slides 16–20); the other groups compare their results. A team answering in English scores 2 points; one S presents the extra problem.",
       "noi": [
+       [
+        "Compare your answer with this group. Are they the same?",
+        "So sánh đáp số của em với nhóm này. Có giống nhau không?"
+       ],
        [
         "Answer in English to get two points.",
         "Trả lời bằng tiếng Anh được hai điểm."
@@ -819,9 +851,13 @@ window.BAI_GIANG = {
       ]
      },
      "ketLuan": {
-      "vi": "GV sửa lỗi hay gặp: nhầm đồng vị (cùng Z, khác số neutron); chọn 0,0865 MeV (chỉ là động năng hạt nhân con).",
-      "en": "T corrects common mistakes: confusing isotopes (same Z, different numbers of neutrons); choosing 0.0865 MeV (which is only the kinetic energy of the daughter nucleus).",
+      "vi": "GV chốt đáp số, nhấn mạnh kiểm tra độ hợp lí (tuổi gỗ ≈ 1 500 năm; 1,5 tấn urani thay 4 triệu tấn than; người tiêm sau cần nhiều thuốc hơn). GV sửa lỗi hay gặp: nhầm đồng vị (cùng Z, khác số neutron); chọn 0,0865 MeV (chỉ là động năng hạt nhân con).",
+      "en": "T confirms the answers and stresses checking whether they are sensible (the wood is about 1,500 years old; 1.5 t of uranium replaces 4 million tonnes of coal; the patient injected later needs more of the drug). T corrects common mistakes: confusing isotopes (same Z, different numbers of neutrons); choosing 0.0865 MeV (which is only the kinetic energy of the daughter nucleus).",
       "noi": [
+       [
+        "Is your answer sensible? 1.5 tonnes of uranium replaces about 4 million tonnes of coal.",
+        "Đáp số có hợp lí không? 1,5 tấn urani thay cho khoảng 4 triệu tấn than."
+       ],
        [
         "Isotopes have the same proton number but different neutron numbers.",
         "Đồng vị có cùng số proton nhưng khác số neutron."
@@ -836,7 +872,7 @@ window.BAI_GIANG = {
      "en": "Activity 4. Application (6 min)"
     },
     "slide": [
-     22,
+     23,
      26
     ],
     "tiet": 3,
@@ -859,8 +895,8 @@ window.BAI_GIANG = {
     },
     "toChuc": {
      "chuyenGiao": {
-      "vi": "GV hướng dẫn 4 bước (slide 22), yêu cầu “Work in pairs on one computer or phone.”; lớp không có máy thì GV chiếu bảng tính mẫu. GV đọc từng câu đúng/sai (slide 23, có 2 câu kiểm tra từ khoá của bảng từ vựng): “Hold up green for true, red for false.”; chiếu tổng kết (slide 24) và nhiệm vụ về nhà (slide 25).",
-      "en": "T explains the 4 steps (slide 22) and says “Work in pairs on one computer or phone.”; in classes without devices, T shows the sample spreadsheet. T reads out each true/false statement (slide 23, including 2 statements that check key words from the vocabulary list): “Hold up green for true, red for false.”; T shows the summary (slide 24) and the homework (slide 25).",
+      "vi": "GV hướng dẫn 4 bước (slide 17), yêu cầu “Work in pairs on one computer or phone.”; lớp không có máy thì GV chiếu bảng tính mẫu. GV đọc từng câu đúng/sai (slide 23, có 2 câu kiểm tra từ khoá của bảng từ vựng): “Hold up green for true, red for false.”; chiếu tổng kết (slide 24) và nhiệm vụ về nhà (slide 25).",
+      "en": "T explains the 4 steps (slide 17) and says “Work in pairs on one computer or phone.”; in classes without devices, T shows the sample spreadsheet. T reads out each true/false statement (slide 23, including 2 statements that check key words from the vocabulary list): “Hold up green for true, red for false.”; T shows the summary (slide 24) and the homework (slide 25).",
       "noi": [
        [
         "Work in pairs on one computer or phone.",
@@ -2603,7 +2639,7 @@ window.BAI_GIANG = {
      "tốc độ đếm"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026) cho năng lực số 6.3.NC1a và khung 3439 NLd (Phụ lục I/III: dùng phần mềm mô phỏng để quan sát quy luật phân rã), nối với Bài 2 (Bảng 25.1). Mô phỏng Walter Fendt: “↗ Mở tab mới”; T cố định 20 s, không đổi được N₀, λ → phần thay đổi tham số làm bằng bảng tính ở slide 22. Video: “▶ Mở ngay trên slide”; chỉ chiếu đoạn đếm và vẽ đồ thị nếu thiếu giờ. Giá trị T(²³⁴ᵐPa) ≈ 1,17 phút là số liệu tra cứu (không có trong SGK).",
+   "meo": "Slide thêm (13/12/2026) cho năng lực số 6.3.NC1a và khung 3439 NLd (Phụ lục I/III: dùng phần mềm mô phỏng để quan sát quy luật phân rã), nối với Bài 2 (Bảng 25.1). Mô phỏng Walter Fendt: “↗ Mở tab mới”; T cố định 20 s, không đổi được N₀, λ → phần thay đổi tham số làm bằng bảng tính ở slide 17. Video: “▶ Mở ngay trên slide”; chỉ chiếu đoạn đếm và vẽ đồ thị nếu thiếu giờ. Giá trị T(²³⁴ᵐPa) ≈ 1,17 phút là số liệu tra cứu (không có trong SGK).",
    "them": true
   },
   {
@@ -2688,10 +2724,96 @@ window.BAI_GIANG = {
    "meo": "Theo Phiếu học tập 2 bộ KGV (câu 3) và lời giải hai bộ PowerPoint; kết quả do người soạn tính lại: N ≈ 1,04·10¹², N₀ ≈ 1,25·10¹², t ≈ 1 520 năm (PPTVL 12 ghi 1 547 năm; loigiaihay.com, vietjack.com ghi 1 507 năm vì làm tròn N₀/N = 1,2; tính đủ 1,2546/1,0436 = 1,202 → 1 523 năm). SGK Bài 3 tr.121."
   },
   {
-   "phut": 5,
+   "phut": 4,
    "hd": {
     "vi": "Tiết 2 · HĐ2.3. Kiểm chứng một lời giải do công cụ AI tạo",
     "en": "Period 2 · Activity 2.3. Checking a solution made by an AI tool"
+   },
+   "tieu": {
+    "vi": "Mô phỏng phân rã và kiểm chứng tuổi cổ vật (AI – NLc, NLd)",
+    "en": "Simulating decay and checking an age (AI – NLc, NLd)"
+   },
+   "khoi": [
+    {
+     "ds": [
+      {
+       "vi": "**Mô phỏng bằng bảng tính:** ô F1 = N₀, F2 = λ (min⁻¹). Cột A: t = 0, 10, 20… phút. B2: `=$F$1*EXP(-$F$2*A2)` (N); C2: `=$F$2*B2` (H). Vẽ đồ thị H theo t.",
+       "en": "**Spreadsheet simulation:** cell F1 = N₀, F2 = λ (min⁻¹). Column A: t = 0, 10, 20… min. B2: `=$F$1*EXP(-$F$2*A2)` (N); C2: `=$F$2*B2` (H). Plot H against t."
+      },
+      {
+       "vi": "**Kiểm thử tham số (NLd):** tăng gấp đôi N₀ → H tăng gấp đôi ở mọi thời điểm; tăng gấp đôi λ → H₀ gấp đôi nhưng giảm nhanh gấp đôi (T giảm một nửa). Ghi nhận xét.",
+       "en": "**Test the parameters (NLd):** double N₀ → H doubles at every time; double λ → H₀ doubles but falls twice as fast (T halves). Write down what you see."
+      },
+      {
+       "vi": "**Tính tuổi (5.2):** `=5730*LOG(N0/N;2)` hoặc máy tính cầm tay: 5 730 × log₂(1,25 ÷ 1,04).",
+       "en": "**Age (5.2):** `=5730*LOG(N0/N,2)` or a calculator: 5 730 × log₂(1.25 ÷ 1.04)."
+      },
+      {
+       "vi": "**Kiểm chứng bằng chatbot (NLc):** nhập đề Bài 3, yêu cầu trình bày từng bước; so sánh với kết quả của em; kiểm tra đơn vị (số giây trong 1 năm), làm tròn. Nếu khác, tìm xem ai sai và vì sao.",
+       "en": "**Check with a chatbot (NLc):** enter Problem 3 and ask for every step; compare with your result; check units (seconds in a year) and rounding. If the answers differ, find who is wrong and why."
+      }
+     ],
+     "so": true
+    },
+    {
+     "p": {
+      "vi": "Quy trình dữ liệu của AI trong tính toán hạt nhân: thu thập dữ liệu (khối lượng hạt, số đếm phóng xạ) → thuật toán (công thức Δm, E_lk, định luật phóng xạ) → kết quả, đánh giá (độ bền vững, tuổi). Sai ở dữ liệu vào thì kết quả sai.",
+      "en": "How AI handles nuclear data: collect data (particle masses, decay counts) → algorithm (formulas for Δm, E_lk, the decay law) → results and judgement (stability, age). Wrong input data give wrong results."
+     }
+    }
+   ],
+   "giang": [
+    [
+     "Change one parameter at a time and watch the graph.",
+     "Thay đổi từng tham số một và quan sát đồ thị."
+    ],
+    [
+     "A chatbot can explain the steps, but you must check every number.",
+     "Chatbot có thể giải thích các bước, nhưng các em phải kiểm tra từng con số."
+    ]
+   ],
+   "hoiGV": [
+    [
+     "If λ doubles, what happens to the half-life?",
+     "Nếu λ tăng gấp đôi thì chu kì bán rã thế nào?",
+     "It halves, because T = ln2/λ (giảm một nửa)."
+    ],
+    [
+     "The chatbot used 365 days per year and you used 365.25. Does it matter much?",
+     "Chatbot lấy 365 ngày/năm, em lấy 365,25. Có ảnh hưởng nhiều không?",
+     "Very little, less than 0.1% (rất ít, dưới 0,1%)."
+    ]
+   ],
+   "lenh": [
+    [
+     "Work in pairs on one computer or phone.",
+     "Làm theo cặp trên một máy tính hoặc điện thoại."
+    ]
+   ],
+   "tu": [
+    [
+     "test",
+     "/test/",
+     "kiểm thử"
+    ],
+    [
+     "input data",
+     "/ˈɪnpʊt ˈdeɪtə/",
+     "dữ liệu đầu vào"
+    ],
+    [
+     "verify",
+     "/ˈverɪfaɪ/",
+     "kiểm chứng"
+    ]
+   ],
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, giao nhiệm vụ bằng phiếu học tập. — Năng lực số 6.3.NC1a và khung 3439 NLc, NLd theo Phụ lục I/III; không có trong PowerPoint. Không có máy tính trong lớp: chiếu bảng tính mẫu, HS dùng máy tính cầm tay; phần chatbot làm ở nhà (không bắt buộc tài khoản; có thể dùng chung máy của thầy). Bảng tính dùng dấu phẩy thập phân thì thay dấu, trong LOG bằng;. Mô phỏng Walter Fendt ở slide 15 có T cố định nên phần đổi N₀, λ (NLd) làm bằng bảng tính ở slide này."
+  },
+  {
+   "phut": 5,
+   "hd": {
+    "vi": "Tiết 2 · HĐ3. Luyện tập",
+    "en": "Period 2 · Activity 3. Practice"
    },
    "tieu": {
     "vi": "Bài 4: nhiên liệu của nhà máy điện hạt nhân",
@@ -2766,8 +2888,8 @@ window.BAI_GIANG = {
   {
    "phut": 5,
    "hd": {
-    "vi": "Tiết 2 · HĐ2.3. Kiểm chứng một lời giải do công cụ AI tạo",
-    "en": "Period 2 · Activity 2.3. Checking a solution made by an AI tool"
+    "vi": "Tiết 2 · HĐ3. Luyện tập",
+    "en": "Period 2 · Activity 3. Practice"
    },
    "tieu": {
     "vi": "Bài 5: thời gian chiếu xạ thuốc đông y",
@@ -2842,8 +2964,8 @@ window.BAI_GIANG = {
   {
    "phut": 5,
    "hd": {
-    "vi": "Tiết 2 · HĐ2.3. Kiểm chứng một lời giải do công cụ AI tạo",
-    "en": "Period 2 · Activity 2.3. Checking a solution made by an AI tool"
+    "vi": "Tiết 2 · HĐ3. Luyện tập",
+    "en": "Period 2 · Activity 3. Practice"
    },
    "tieu": {
     "vi": "Bài 6: dược chất phóng xạ FDG trong chụp PET",
@@ -3211,92 +3333,6 @@ window.BAI_GIANG = {
     "en": "Period 3 · Activity 4. Application"
    },
    "tieu": {
-    "vi": "Mô phỏng phân rã và kiểm chứng tuổi cổ vật (AI – NLc, NLd)",
-    "en": "Simulating decay and checking an age (AI – NLc, NLd)"
-   },
-   "khoi": [
-    {
-     "ds": [
-      {
-       "vi": "**Mô phỏng bằng bảng tính:** ô F1 = N₀, F2 = λ (min⁻¹). Cột A: t = 0, 10, 20… phút. B2: `=$F$1*EXP(-$F$2*A2)` (N); C2: `=$F$2*B2` (H). Vẽ đồ thị H theo t.",
-       "en": "**Spreadsheet simulation:** cell F1 = N₀, F2 = λ (min⁻¹). Column A: t = 0, 10, 20… min. B2: `=$F$1*EXP(-$F$2*A2)` (N); C2: `=$F$2*B2` (H). Plot H against t."
-      },
-      {
-       "vi": "**Kiểm thử tham số (NLd):** tăng gấp đôi N₀ → H tăng gấp đôi ở mọi thời điểm; tăng gấp đôi λ → H₀ gấp đôi nhưng giảm nhanh gấp đôi (T giảm một nửa). Ghi nhận xét.",
-       "en": "**Test the parameters (NLd):** double N₀ → H doubles at every time; double λ → H₀ doubles but falls twice as fast (T halves). Write down what you see."
-      },
-      {
-       "vi": "**Tính tuổi (5.2):** `=5730*LOG(N0/N;2)` hoặc máy tính cầm tay: 5 730 × log₂(1,25 ÷ 1,04).",
-       "en": "**Age (5.2):** `=5730*LOG(N0/N,2)` or a calculator: 5 730 × log₂(1.25 ÷ 1.04)."
-      },
-      {
-       "vi": "**Kiểm chứng bằng chatbot (NLc):** nhập đề Bài 3, yêu cầu trình bày từng bước; so sánh với kết quả của em; kiểm tra đơn vị (số giây trong 1 năm), làm tròn. Nếu khác, tìm xem ai sai và vì sao.",
-       "en": "**Check with a chatbot (NLc):** enter Problem 3 and ask for every step; compare with your result; check units (seconds in a year) and rounding. If the answers differ, find who is wrong and why."
-      }
-     ],
-     "so": true
-    },
-    {
-     "p": {
-      "vi": "Quy trình dữ liệu của AI trong tính toán hạt nhân: thu thập dữ liệu (khối lượng hạt, số đếm phóng xạ) → thuật toán (công thức Δm, E_lk, định luật phóng xạ) → kết quả, đánh giá (độ bền vững, tuổi). Sai ở dữ liệu vào thì kết quả sai.",
-      "en": "How AI handles nuclear data: collect data (particle masses, decay counts) → algorithm (formulas for Δm, E_lk, the decay law) → results and judgement (stability, age). Wrong input data give wrong results."
-     }
-    }
-   ],
-   "giang": [
-    [
-     "Change one parameter at a time and watch the graph.",
-     "Thay đổi từng tham số một và quan sát đồ thị."
-    ],
-    [
-     "A chatbot can explain the steps, but you must check every number.",
-     "Chatbot có thể giải thích các bước, nhưng các em phải kiểm tra từng con số."
-    ]
-   ],
-   "hoiGV": [
-    [
-     "If λ doubles, what happens to the half-life?",
-     "Nếu λ tăng gấp đôi thì chu kì bán rã thế nào?",
-     "It halves, because T = ln2/λ (giảm một nửa)."
-    ],
-    [
-     "The chatbot used 365 days per year and you used 365.25. Does it matter much?",
-     "Chatbot lấy 365 ngày/năm, em lấy 365,25. Có ảnh hưởng nhiều không?",
-     "Very little, less than 0.1% (rất ít, dưới 0,1%)."
-    ]
-   ],
-   "lenh": [
-    [
-     "Work in pairs on one computer or phone.",
-     "Làm theo cặp trên một máy tính hoặc điện thoại."
-    ]
-   ],
-   "tu": [
-    [
-     "test",
-     "/test/",
-     "kiểm thử"
-    ],
-    [
-     "input data",
-     "/ˈɪnpʊt ˈdeɪtə/",
-     "dữ liệu đầu vào"
-    ],
-    [
-     "verify",
-     "/ˈverɪfaɪ/",
-     "kiểm chứng"
-    ]
-   ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Năng lực số 6.3.NC1a và khung 3439 NLc, NLd theo Phụ lục I/III; không có trong PowerPoint. Không có máy tính trong lớp: chiếu bảng tính mẫu, HS dùng máy tính cầm tay; phần chatbot làm ở nhà (không bắt buộc tài khoản; có thể dùng chung máy của thầy). Bảng tính dùng dấu phẩy thập phân thì thay dấu, trong LOG bằng;. Mô phỏng Walter Fendt ở slide 15 có T cố định nên phần đổi N₀, λ (NLd) làm bằng bảng tính ở slide này."
-  },
-  {
-   "phut": 4,
-   "hd": {
-    "vi": "Tiết 3 · HĐ4. Vận dụng",
-    "en": "Period 3 · Activity 4. Application"
-   },
-   "tieu": {
     "vi": "Đúng hay sai? Chiếu xạ trái cây và kiến thức của chương",
     "en": "True or false? Irradiating fruit and the chapter"
    },
@@ -3428,7 +3464,7 @@ window.BAI_GIANG = {
      "thời hạn sử dụng"
     ]
    ],
-   "meo": "Ý 1, 2, 4 từ câu đúng/sai của bộ PPTVL 12 (bỏ ý c vì đồ thị bị mất; ý d dùng T = 5,3 năm thay cho 5,72 năm ghi trong PowerPoint – kết luận Sai không đổi). Ý 3, 5, 6 do người soạn thêm để củng cố cả chương. Rà soát theo tài liệu tập huấn (13/12/2026): thêm ý 7, 8 kiểm tra từ khoá của bảng từ vựng slide 4 (half-life, isotope, nucleon number); 8 ý × 20 giây kèm giải thích → tăng 3 → 4 phút (tiết 2 từ 39 lên 40 phút)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Ý 1, 2, 4 từ câu đúng/sai của bộ PPTVL 12 (bỏ ý c vì đồ thị bị mất; ý d dùng T = 5,3 năm thay cho 5,72 năm ghi trong PowerPoint – kết luận Sai không đổi). Ý 3, 5, 6 do người soạn thêm để củng cố cả chương. Rà soát theo tài liệu tập huấn (13/12/2026): thêm ý 7, 8 kiểm tra từ khoá của bảng từ vựng slide 4 (half-life, isotope, nucleon number); 8 ý × 20 giây kèm giải thích → tăng 3 → 4 phút (tiết 2 từ 39 lên 40 phút)."
   },
   {
    "phut": 1,
