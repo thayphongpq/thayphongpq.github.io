@@ -1183,7 +1183,7 @@ window.BAI_GIANG = {
      "ngưỡng"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 13 (g theo vị trí, trọng tâm vật không đối xứng), slide 21 (đo lực căng) và slide 22 (AI cảnh báo lực căng)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Thực hiện ở slide 13 (g theo vị trí, trọng tâm vật không đối xứng), slide 21 (đo lực căng) và slide 22 (AI cảnh báo lực căng)."
   },
   {
    "phut": 4,
@@ -2581,7 +2581,7 @@ window.BAI_GIANG = {
      "không đều, không đối xứng"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (3.1.NC1a: tìm thông tin g theo vị trí, 3.1.NC1a: tích hợp số liệu thí nghiệm vào hình đồ hoạ để tìm trọng tâm vật không đối xứng). Giá trị g là giá trị gần đúng thông dụng (xích đạo ≈ 9,78; cực ≈ 9,83; Mặt Trăng ≈ 1,6 m/s²). Không có mạng: giáo viên phát bảng g in sẵn; phần B làm bằng cách kẻ trực tiếp lên tấm bìa và chụp ảnh nộp sau. Thiếu giờ: giao nhóm làm ở nhà, nộp bảng + ảnh vào tiết sau."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Giá trị g là giá trị gần đúng thông dụng (xích đạo ≈ 9,78; cực ≈ 9,83; Mặt Trăng ≈ 1,6 m/s²). Không có mạng: giáo viên phát bảng g in sẵn; phần B làm bằng cách kẻ trực tiếp lên tấm bìa và chụp ảnh nộp sau. Thiếu giờ: giao nhóm làm ở nhà, nộp bảng + ảnh vào tiết sau."
   },
   {
    "phut": 4,
@@ -3507,7 +3507,7 @@ window.BAI_GIANG = {
      "thiết bị"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 3.1.NC1a của Phụ lục I/III (lựa chọn ứng dụng đo đạc, cảm biến lực để xác định lực căng dây). Đã tính lại: 0,2 · 9,8 = 1,96 N. phyphox là ứng dụng miễn phí đo gia tốc (dùng cảm biến gia tốc của điện thoại) – chỉ gợi ý; nếu trường không có cảm biến lực số thì dùng lực kế lò xo và làm phần đồ thị với số liệu do giáo viên cung cấp."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Đã tính lại: 0,2 · 9,8 = 1,96 N. phyphox là ứng dụng miễn phí đo gia tốc (dùng cảm biến gia tốc của điện thoại) – chỉ gợi ý; nếu trường không có cảm biến lực số thì dùng lực kế lò xo và làm phần đồ thị với số liệu do giáo viên cung cấp."
   },
   {
    "phut": 5,

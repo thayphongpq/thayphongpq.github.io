@@ -1144,7 +1144,7 @@ window.BAI_GIANG = {
      "camera cảm biến nhiệt"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng), slide 11, slide 17, slide 19 (NLd, NLb)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể ở slide 10 (mô phỏng), slide 11, slide 17, slide 19 (NLd, NLb)."
   },
   {
    "phut": 4,

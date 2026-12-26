@@ -1148,7 +1148,7 @@ window.BAI_GIANG = {
      "thuật toán"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Bài 10 trong Phụ lục III. Hoạt động cụ thể: slide 9, 15, slide 19, slide 20 (NLc, NLd – làm được trên giấy khi không có mạng). 1/440 s ≈ 2,27 ms."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 9, 15, slide 19, slide 20 (NLc, NLd – làm được trên giấy khi không có mạng). 1/440 s ≈ 2,27 ms."
   },
   {
    "phut": 4,

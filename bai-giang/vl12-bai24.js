@@ -1208,7 +1208,7 @@ window.BAI_GIANG = {
      "cộng đồng"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 16 (tìm kiếm – đánh giá – cộng tác), 16 (AI) và nhiệm vụ về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.2.NC1c (bảng chỉ ghi mã này). Hoạt động cụ thể ở slide 16 (tìm kiếm – đánh giá – cộng tác), 16 (AI) và nhiệm vụ về nhà."
   },
   {
    "phut": 4,
@@ -2773,7 +2773,7 @@ window.BAI_GIANG = {
      "tài liệu chung"
     ]
    ],
-   "meo": "Hoạt động năng lực số 2.2.NC1c (Phụ lục I/III), không có trong PowerPoint. Toán tử site:, filetype: dùng được trên Google. Học sinh không cần mở liên kết trong lớp."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.2.NC1c (bảng chỉ ghi mã này). Toán tử site:, filetype: dùng được trên Google. Học sinh không cần mở liên kết trong lớp."
   },
   {
    "phut": 6,

@@ -1189,7 +1189,7 @@ window.BAI_GIANG = {
      "khớp hàm (đường cong)"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, mục tiêu AI: nhận diện mẫu và dự báo xu hướng từ dữ liệu đồ thị, khung 3439 NLc, NLa). Thực hiện ở slide 10 (vẽ đồ thị bằng bảng tính, chia sẻ) và slide 17 (kiểm chứng kết luận của AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Thực hiện ở slide 10 (vẽ đồ thị bằng bảng tính, chia sẻ) và slide 17 (kiểm chứng kết luận của AI)."
   },
   {
    "phut": 4,
@@ -2189,7 +2189,7 @@ window.BAI_GIANG = {
      "góp ý"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 3.1.NC1a của Phụ lục I/III. Trên lớp: giáo viên làm mẫu 3 phút; học sinh làm theo nhóm nếu có máy, nếu không thì giao về nhà và nộp ảnh/tệp qua nhóm lớp. Hàm SLOPE có trong Excel và Google Trang tính (máy cài tiếng Việt dùng dấu;). Đã kiểm tra: SLOPE của 6 điểm đầu = 4 m/s. Hết Tiết 1."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Trên lớp: giáo viên làm mẫu 3 phút; học sinh làm theo nhóm nếu có máy, nếu không thì giao về nhà và nộp ảnh/tệp qua nhóm lớp. Hàm SLOPE có trong Excel và Google Trang tính (máy cài tiếng Việt dùng dấu;). Đã kiểm tra: SLOPE của 6 điểm đầu = 4 m/s. Hết Tiết 1."
   },
   {
    "phut": 7,

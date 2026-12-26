@@ -1146,7 +1146,7 @@ window.BAI_GIANG = {
      "tự hành, tự lái"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 13 (số liệu cảm biến, bảng tính nhóm, tự đánh giá) và slide 14 (AI trên xe thông minh)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 13 (số liệu cảm biến, bảng tính nhóm, tự đánh giá) và slide 14 (AI trên xe thông minh)."
   },
   {
    "phut": 4,

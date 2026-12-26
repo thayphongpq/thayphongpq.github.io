@@ -1137,7 +1137,7 @@ window.BAI_GIANG = {
      "tham số"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 15–16, mô phỏng PhET ở slide 11 (kiểm thử p, V, T – NLd) và nhiệm vụ về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 15–16, mô phỏng PhET ở slide 11 (kiểm thử p, V, T – NLd) và nhiệm vụ về nhà."
   },
   {
    "phut": 4,
@@ -2465,7 +2465,7 @@ window.BAI_GIANG = {
      "chia sẻ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Hoạt động đáp ứng năng lực số 1.1.NC1b (tích hợp dữ liệu Boyle, Charles vào mô hình số; phần mềm làm giải pháp công nghệ; chia sẻ qua nhóm lớp) theo Phụ lục I/III. Không có trong PowerPoint. Có thể giao làm ở nhà nếu phòng học không có máy tính."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Không có trong PowerPoint. Có thể giao làm ở nhà nếu phòng học không có máy tính."
   },
   {
    "phut": 4,

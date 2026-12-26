@@ -1228,7 +1228,7 @@ window.BAI_GIANG = {
      "lưới điện quốc gia"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng PhET, video dao động kí – 1.2.NC1a), slide 14 (mô phỏng, bảng tính), slide 19 (AI) và nhiệm vụ về nhà (slide 26 – slide trình bày 1.2.NC1a)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

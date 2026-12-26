@@ -1159,7 +1159,7 @@ window.BAI_GIANG = {
      "tư duy phản biện"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 12–13 và nhiệm vụ về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.2.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể ở slide 12–13 và nhiệm vụ về nhà."
   },
   {
    "phut": 4,

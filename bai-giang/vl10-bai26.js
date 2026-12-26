@@ -1178,7 +1178,7 @@ window.BAI_GIANG = {
      "mô hình lí tưởng"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.3.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLc). Thực hiện ở slide 15 (mô phỏng điều chỉnh tham số), slide 16 (thí nghiệm, dự án STEM) và slide 17 (bảng tính, mô hình lí tưởng, kiểm chứng AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Thực hiện ở slide 15 (mô phỏng điều chỉnh tham số), slide 16 (thí nghiệm, dự án STEM) và slide 17 (bảng tính, mô hình lí tưởng, kiểm chứng AI)."
   },
   {
    "phut": 4,
@@ -3154,7 +3154,7 @@ window.BAI_GIANG = {
      "tỉ lệ"
     ]
    ],
-   "meo": "Theo năng lực số (5.3.NC1a), mục tiêu tích hợp AI (thiết lập mô hình lí tưởng không ma sát, điều chỉnh tham số) và khung 3439 NLd, NLc của Phụ lục I/III. Câu trả lời “AI” là mẫu do giáo viên soạn, cài 2 lỗi – không cần mạng. Có mạng: dùng thêm mô phỏng trượt ván (ví dụ PhET “Energy Skate Park”) thay đổi độ cao thả, khối lượng, ma sát. Máy cài tiếng Việt dùng dấu; trong công thức bảng tính. Kiểm tra: √(2 · 9,8 · 0,2) = 1,9799 ≈ 1,98 m/s."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Câu trả lời “AI” là mẫu do giáo viên soạn, cài 2 lỗi – không cần mạng. Có mạng: dùng thêm mô phỏng trượt ván (ví dụ PhET “Energy Skate Park”) thay đổi độ cao thả, khối lượng, ma sát. Máy cài tiếng Việt dùng dấu; trong công thức bảng tính. Kiểm tra: √(2 · 9,8 · 0,2) = 1,9799 ≈ 1,98 m/s."
   },
   {
    "phut": 6,

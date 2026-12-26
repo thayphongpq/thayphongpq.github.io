@@ -1141,7 +1141,7 @@ window.BAI_GIANG = {
      "tự động"
     ]
    ],
-   "meo": "Mã 3.1.NC1b lấy đúng PPCT của trường (dòng Bài 26); 3.1.NC1b lấy theo giáo án AI của thầy (khởi động bằng video AI; nhập số liệu vào Excel/Google Sheets, dùng lệnh tính và vẽ biểu đồ ở HĐ3). Không có mạng: bảng tính offline (Excel, LibreOffice) hoặc kẻ bảng và vẽ đồ thị trên giấy kẻ ô li; bỏ video."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1b (bảng chỉ ghi mã này). Không có mạng: bảng tính offline (Excel, LibreOffice) hoặc kẻ bảng và vẽ đồ thị trên giấy kẻ ô li; bỏ video."
   },
   {
    "phut": 4,

@@ -1220,7 +1220,7 @@ window.BAI_GIANG = {
      "báo cáo chung"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 15 (bảng tính Δm, E_lkr – 5.2.NC1b, NLc), slide 20 (mô hình phân hạch – 5.2.NC1b, NLd), nhiệm vụ về nhà (báo cáo nhóm – 5.2.NC1b, slide 26)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.2.NC1b (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

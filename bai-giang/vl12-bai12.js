@@ -1164,7 +1164,7 @@ window.BAI_GIANG = {
      "trực quan hoá"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: thí nghiệm mô phỏng (slide 12), tiết 3 (slide 20–22) và nhiệm vụ về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.2.NC1b (bảng chỉ ghi mã này). Hoạt động cụ thể: thí nghiệm mô phỏng (slide 12), tiết 3 (slide 20–22) và nhiệm vụ về nhà."
   },
   {
    "phut": 4,

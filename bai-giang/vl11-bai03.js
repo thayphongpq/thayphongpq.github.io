@@ -1109,7 +1109,7 @@ window.BAI_GIANG = {
      "bảng tính"
     ]
    ],
-   "meo": "Bảng theo đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 3: 1.1.NC1c, NLc, NLd). Hoạt động cụ thể: slide 15 (thí nghiệm ảo – 5.1, 5.3) và slide 16 (bảng tính, đạo hàm gần đúng, sơ đồ khối – 1.3, NLc, NLd), làm được cả khi không có mạng."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1c (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 15 (thí nghiệm ảo – 5.1, 5.3) và slide 16 (bảng tính, đạo hàm gần đúng, sơ đồ khối – 1.3, NLc, NLd), làm được cả khi không có mạng."
   },
   {
    "phut": 4,

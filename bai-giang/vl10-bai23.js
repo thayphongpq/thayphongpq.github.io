@@ -1150,7 +1150,7 @@ window.BAI_GIANG = {
      "hiệu suất"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 13 (tìm dữ liệu, sản phẩm truyền thông), slide 20 (AI, bảng tính tính công) và slide 23 (dự án STEM xe thế năng); mô phỏng PhET ở slide 9."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 13 (tìm dữ liệu, sản phẩm truyền thông), slide 20 (AI, bảng tính tính công) và slide 23 (dự án STEM xe thế năng); mô phỏng PhET ở slide 9."
   },
   {
    "phut": 4,
@@ -2484,7 +2484,7 @@ window.BAI_GIANG = {
      "thiên lệch"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.1.NC1b của Phụ lục I/III; phẩm chất “trách nhiệm với môi trường”. Trên lớp chỉ giao nhiệm vụ và làm câu hỏi chọn nguồn (khoảng 5 phút); tìm kiếm và làm áp phích (Canva, PowerPoint…) làm ở nhà, nộp tuần sau. Không có mạng: dùng phần “Em có biết” trong SGK và tranh vẽ tay."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Trên lớp chỉ giao nhiệm vụ và làm câu hỏi chọn nguồn (khoảng 5 phút); tìm kiếm và làm áp phích (Canva, PowerPoint…) làm ở nhà, nộp tuần sau. Không có mạng: dùng phần “Em có biết” trong SGK và tranh vẽ tay."
   },
   {
    "phut": 6,

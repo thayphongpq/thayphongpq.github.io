@@ -1147,7 +1147,7 @@ window.BAI_GIANG = {
      "báo cáo"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 16 (2.4, 1.3, 3.2) và slide 17 (NLc, NLd)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 16 (2.4, 1.3, 3.2) và slide 17 (NLc, NLd)."
   },
   {
    "phut": 4,

@@ -1154,7 +1154,7 @@ window.BAI_GIANG = {
      "liêm chính học thuật"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 13 và 15 (xử lí số liệu, bảng tính, AI) và nhiệm vụ về nhà (sơ đồ tư duy số, slide 21)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.2.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 13 và 15 (xử lí số liệu, bảng tính, AI) và nhiệm vụ về nhà (sơ đồ tư duy số, slide 21)."
   },
   {
    "phut": 4,

@@ -1130,7 +1130,7 @@ window.BAI_GIANG = {
      "tư duy phản biện"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 7: 3.2.NC1a, NLc, NLa). Hoạt động cụ thể: slide 12 (3.2.NC1a – đọc số liệu năng lượng trong mô phỏng), slide 13–16 (3.2.NC1a – máy tính, phần mềm vẽ đồ thị kiểm tra), slide 19 (3.2.NC1a bảng dữ liệu và biểu đồ, NLc, NLa lời giải chatbot). Lớp không có mạng vẫn làm được slide 19 với giấy ô li và bản in."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.2.NC1a (bảng chỉ ghi mã này). Lớp không có mạng vẫn làm được slide 19 với giấy ô li và bản in."
   },
   {
    "phut": 4,

@@ -1129,7 +1129,7 @@ window.BAI_GIANG = {
      "cảm biến"
     ]
    ],
-   "meo": "Bảng theo đúng mã năng lực số, mục tiêu AI và khung 3439 (NLc, NLd) của Phụ lục III, Bài 13. Hoạt động cụ thể: slide 11 (1.3, 5.1 – mô phỏng, ghi bảng tần số – số bó), slide 19 (1.3, 3.2, NLc, NLd – bảng dữ liệu, AI nhận diện nút, ý tưởng cảnh báo), slide 25 (về nhà: báo cáo số từ video quay chậm)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1c (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 11 (1.3, 5.1 – mô phỏng, ghi bảng tần số – số bó), slide 19 (1.3, 3.2, NLc, NLd – bảng dữ liệu, AI nhận diện nút, ý tưởng cảnh báo), slide 25 (về nhà: báo cáo số từ video quay chậm)."
   },
   {
    "phut": 4,
@@ -3045,7 +3045,7 @@ window.BAI_GIANG = {
      "hệ thống cảnh báo"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp — Hoạt động năng lực số & AI theo Phụ lục III Bài 13: 1.1.NC1c (quản lí dữ liệu số bụng, số nút, so với lí thuyết; dữ liệu từ video quay chậm vào báo cáo số), mục tiêu AI và NLc (công cụ phân tích video nhận diện nút, bụng; đánh giá độ chính xác so với quan sát thủ công), NLd (hệ thống AI cảnh báo rung chấn/sóng dừng nguy hiểm dựa trên cảm biến tần số). Bảng số liệu là số liệu minh hoạ do bài giảng đặt (đã tính: f/n = 12,1; 12,0; 12,07; 11,98; trung bình ≈ 12,0 Hz; v ≈ 24 m/s). Làm được không cần mạng (bảng giấy); có mạng thì dùng Google Sheets và số liệu nhóm tự đo ở slide 11."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1c (bảng chỉ ghi mã này). Bảng số liệu là số liệu minh hoạ do bài giảng đặt (đã tính: f/n = 12,1; 12,0; 12,07; 11,98; trung bình ≈ 12,0 Hz; v ≈ 24 m/s). Làm được không cần mạng (bảng giấy); có mạng thì dùng Google Sheets và số liệu nhóm tự đo ở slide 11."
   },
   {
    "phut": 3,

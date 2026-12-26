@@ -1173,7 +1173,7 @@ window.BAI_GIANG = {
      "lực kế"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.3.NC1b, mục tiêu tích hợp AI, khung 3439 NLd, NLc). Các năng lực này được thực hiện ở slide 19 (bảng tính tìm độ cứng, sự cố thiết bị, báo cáo số) và slide 20 (hệ thống AI cảnh báo biến dạng công trình)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Các năng lực này được thực hiện ở slide 19 (bảng tính tìm độ cứng, sự cố thiết bị, báo cáo số) và slide 20 (hệ thống AI cảnh báo biến dạng công trình)."
   },
   {
    "phut": 4,
@@ -3290,7 +3290,7 @@ window.BAI_GIANG = {
      "sai số"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1b: tổ chức, lưu trữ dữ liệu, tính độ cứng trên bảng tính, 1.3.NC1b: sự cố lực kế bị kẹt, lò xo dãn quá giới hạn, 1.3.NC1b: slide/báo cáo số về mô hình biến dạng) và phẩm chất trung thực khi ghi số liệu. Số liệu minh hoạ đã tính lại: 0,49/0,010 = 49; 0,98/0,019 = 51,58; 1,47/0,030 = 49; 1,96/0,040 = 49; trung bình 49,6 N/m. Máy cài tiếng Việt dùng dấu; và dấu phẩy thập phân trong công thức (=A2*9,8). Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Báo cáo số giao về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Số liệu minh hoạ đã tính lại: 0,49/0,010 = 49; 0,98/0,019 = 51,58; 1,47/0,030 = 49; 1,96/0,040 = 49; trung bình 49,6 N/m. Máy cài tiếng Việt dùng dấu; và dấu phẩy thập phân trong công thức (=A2*9,8). Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Báo cáo số giao về nhà."
   },
   {
    "phut": 4,

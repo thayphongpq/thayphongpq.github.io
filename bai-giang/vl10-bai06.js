@@ -1150,7 +1150,7 @@ window.BAI_GIANG = {
      "chính xác"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (so sánh phương án), slide 13 (video thí nghiệm thật), slide 19 (sự cố kĩ thuật), slide 20 (lưu dữ liệu bảng tính) và slide 21 (hệ thống đo tự động, quy trình AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (so sánh phương án), slide 13 (video thí nghiệm thật), slide 19 (sự cố kĩ thuật), slide 20 (lưu dữ liệu bảng tính) và slide 21 (hệ thống đo tự động, quy trình AI)."
   },
   {
    "phut": 4,
@@ -3384,7 +3384,7 @@ window.BAI_GIANG = {
      "phiên bản"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.3.NC1b (tổ chức, lưu trữ, truy xuất dữ liệu từ đồng hồ hiện số) và 1.3.NC1b của Phụ lục I/III, gắn với phẩm chất trung thực khi ghi số liệu. Không có máy tính: kẻ bảng trên giấy, tính bằng máy tính cầm tay; nhập bảng tính ở nhà. Hàm AVERAGE, ABS có trong Excel và Google Trang tính; B5 là ô trung bình."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Không có máy tính: kẻ bảng trên giấy, tính bằng máy tính cầm tay; nhập bảng tính ở nhà. Hàm AVERAGE, ABS có trong Excel và Google Trang tính; B5 là ô trung bình."
   },
   {
    "phut": 4,

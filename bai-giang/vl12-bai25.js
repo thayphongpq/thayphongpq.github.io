@@ -1164,7 +1164,7 @@ window.BAI_GIANG = {
      "tham số"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 6.3.NC1a (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

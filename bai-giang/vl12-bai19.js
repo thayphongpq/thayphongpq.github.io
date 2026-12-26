@@ -1093,7 +1093,7 @@ window.BAI_GIANG = {
      "tín hiệu"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng 3D), slide 13 (mô phỏng sóng điện từ), slide 14–15 (thang sóng, thông tin vô tuyến, AI) và nhiệm vụ về nhà (slide 21, 3.1.NC1a)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

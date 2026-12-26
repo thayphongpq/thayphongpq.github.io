@@ -1072,7 +1072,7 @@ window.BAI_GIANG = {
      "đầu vào / đầu ra"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 8 (mô phỏng PhET tán xạ α), slide 13 (đánh giá hình ảnh), slide 14 (hệ thống AI nhận diện đồng vị) và nhiệm vụ về nhà (slide 19)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 8 (mô phỏng PhET tán xạ α), slide 13 (đánh giá hình ảnh), slide 14 (hệ thống AI nhận diện đồng vị) và nhiệm vụ về nhà (slide 19)."
   },
   {
    "phut": 4,

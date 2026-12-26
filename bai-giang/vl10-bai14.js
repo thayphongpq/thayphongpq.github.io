@@ -1080,7 +1080,7 @@ window.BAI_GIANG = {
      "trách nhiệm"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLb). Các năng lực này được thực hiện ở slide 16 (dự án nhóm: tìm video, Padlet/Google Docs, infographic) và slide 17 (phanh khẩn cấp tự động, trách nhiệm của con người)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLb). Các năng lực này được thực hiện ở slide 16 (dự án nhóm: tìm video, Padlet/Google Docs, infographic) và slide 17 (phanh khẩn cấp tự động, trách nhiệm của con người)."
   },
   {
    "phut": 4,
@@ -2706,7 +2706,7 @@ window.BAI_GIANG = {
      "cộng tác"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: thẻ A, B, C, D (trả lời nhanh). — Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b tìm kiếm video mô phỏng va chạm, 1.1.NC1b Padlet/Google Docs, 1.1.NC1b infographic/video tuyên truyền). Trên lớp chỉ giao nhiệm vụ và tiêu chí (4 phút); nhóm làm ở nhà, nộp trong 1 tuần. Lớp không có mạng: vẽ infographic trên giấy A3, chụp ảnh nộp sau. Nhắc học sinh: không đăng ảnh bạn bè khi chưa được đồng ý."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Trên lớp chỉ giao nhiệm vụ và tiêu chí (4 phút); nhóm làm ở nhà, nộp trong 1 tuần. Lớp không có mạng: vẽ infographic trên giấy A3, chụp ảnh nộp sau. Nhắc học sinh: không đăng ảnh bạn bè khi chưa được đồng ý."
   },
   {
    "phut": 5,

@@ -1121,7 +1121,7 @@ window.BAI_GIANG = {
      "chatbot, trợ lí trò chuyện"
     ]
    ],
-   "meo": "PPCT không ghi mã năng lực số cho Bài 25 → bảng ghi đúng các mã trong giáo án AI của thầy: 1.1.NC1a (video AI khởi động – slide 5; video, mô phỏng – slide 13; tra công suất thiết bị – slide 16, 23), 1.1.NC1a (Quizizz/trò chơi – slide 17; bảng tính so sánh chi phí – slide 12, 16). Dòng “AI”: video AI khởi động theo giáo án; phần kiểm tra lời giải của chatbot (slide 12) do bài giảng bổ sung. Không có mạng: dùng bản in bảng tính + máy tính cầm tay, chơi hộp quà trên lớp."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này). Dòng “AI”: video AI khởi động theo giáo án; phần kiểm tra lời giải của chatbot (slide 12) do bài giảng bổ sung. Không có mạng: dùng bản in bảng tính + máy tính cầm tay, chơi hộp quà trên lớp."
   },
   {
    "phut": 4,

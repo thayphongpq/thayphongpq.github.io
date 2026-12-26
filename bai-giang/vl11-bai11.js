@@ -1127,7 +1127,7 @@ window.BAI_GIANG = {
      "tin giả"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 11: 1.1.NC1a, NLa, NLc, NLb). Hoạt động cụ thể: slide 12–17 (tìm kiếm thông tin theo nhóm, 1.1), slide 8–9 và 11 (tính chất sóng, mô phỏng, 1.2), slide 19 (sơ đồ tư duy 3.1, NLa, NLc, NLb)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 12–17 (tìm kiếm thông tin theo nhóm, 1.1), slide 8–9 và 11 (tính chất sóng, mô phỏng, 1.2), slide 19 (sơ đồ tư duy 3.1, NLa, NLc, NLb)."
   },
   {
    "phut": 4,

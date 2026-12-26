@@ -1017,7 +1017,7 @@ window.BAI_GIANG = {
      "hiệu suất"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 14 và nhiệm vụ về nhà (slide 19)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.2.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể ở slide 14 và nhiệm vụ về nhà (slide 19)."
   },
   {
    "phut": 4,
@@ -2204,7 +2204,7 @@ window.BAI_GIANG = {
      "sự phát thải"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 2.2.NC1a, mục tiêu AI và khung 3439 NLa, NLb (Phụ lục I/III). Ví dụ AI nêu ở mức chức năng (không nêu tên hãng); nhiều bếp từ dùng cảm biến nhiệt và mạch tự động, không phải lúc nào cũng là AI – nhắc học sinh phân biệt. Không có mạng: giáo viên đọc tình huống, học sinh thảo luận."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.2.NC1a (bảng chỉ ghi mã này). Ví dụ AI nêu ở mức chức năng (không nêu tên hãng); nhiều bếp từ dùng cảm biến nhiệt và mạch tự động, không phải lúc nào cũng là AI – nhắc học sinh phân biệt. Không có mạng: giáo viên đọc tình huống, học sinh thảo luận."
   },
   {
    "phut": 4,

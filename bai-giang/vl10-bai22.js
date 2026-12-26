@@ -1251,7 +1251,7 @@ window.BAI_GIANG = {
      "giá trị trung bình"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (bảng tính), slide 17 (sự cố kĩ thuật, ảnh → phần mềm), slide 18 (hệ đo tự động, AI) và slide 19 (báo cáo); mô phỏng ở slide 9."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (bảng tính), slide 17 (sự cố kĩ thuật, ảnh → phần mềm), slide 18 (hệ đo tự động, AI) và slide 19 (báo cáo); mô phỏng ở slide 9."
   },
   {
    "phut": 4,
@@ -2382,7 +2382,7 @@ window.BAI_GIANG = {
      "trang tính dùng chung"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.3.NC1b (Phụ lục I/III). Đã kiểm tra: không dùng RADIANS thì cos(60) = −0,952 → F_lt = √(4 + 6,25 − 9,524) = √0,726 ≈ 0,85 N. Máy cài tiếng Việt dùng dấu; trong công thức. Không có máy tính: tính bằng máy tính cầm tay (chế độ độ D)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Đã kiểm tra: không dùng RADIANS thì cos(60) = −0,952 → F_lt = √(4 + 6,25 − 9,524) = √0,726 ≈ 0,85 N. Máy cài tiếng Việt dùng dấu; trong công thức. Không có máy tính: tính bằng máy tính cầm tay (chế độ độ D)."
   },
   {
    "phut": 5,
@@ -3107,7 +3107,7 @@ window.BAI_GIANG = {
      "kéo dãn quá mức"
     ]
    ],
-   "meo": "Theo năng lực số 1.3.NC1b (vấn đề kĩ thuật khi vận hành thiết bị đo: lỗi lực kế, sai lệch bảng từ) và 1.3.NC1b (tích hợp dữ liệu từ ảnh chụp thí nghiệm vào phần mềm để vẽ lại hình bình hành) – Phụ lục I/III. Phần vẽ GeoGebra có thể giao về nhà kèm báo cáo. Không có máy tính: vẽ hình bình hành theo tỉ lệ trên giấy kẻ ô."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Phần vẽ GeoGebra có thể giao về nhà kèm báo cáo. Không có máy tính: vẽ hình bình hành theo tỉ lệ trên giấy kẻ ô."
   },
   {
    "phut": 5,

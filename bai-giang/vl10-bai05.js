@@ -1175,7 +1175,7 @@ window.BAI_GIANG = {
      "độ chính xác"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 16 (đồ thị d–t), slide 22 (đo tốc độ bằng video/bảng tính) và slide 23 (đánh giá AI, hệ thống đo tự động)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 16 (đồ thị d–t), slide 22 (đo tốc độ bằng video/bảng tính) và slide 23 (đánh giá AI, hệ thống đo tự động)."
   },
   {
    "phut": 4,
@@ -3734,7 +3734,7 @@ window.BAI_GIANG = {
      "đồng hồ bấm giây"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1b) và yêu cầu “tự xác định được tốc độ chuyển động của bản thân”. Không có mạng/máy tính: dùng đồng hồ bấm giây đo thời gian qua 5 vạch, vẽ đồ thị trên giấy kẻ ô, tính độ dốc bằng máy tính cầm tay. Nếu thiếu giờ: làm mẫu 3 phút trên lớp với số liệu mẫu, giao nhóm làm ở nhà, nộp tệp bảng tính + ảnh đồ thị. Số liệu mẫu đã tính lại: hồi quy tuyến tính cho hệ số góc 1,3629 m/s. Hàm SLOPE có trong Excel và Google Trang tính (SLOPE(dữ liệu y, dữ liệu x))."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Không có mạng/máy tính: dùng đồng hồ bấm giây đo thời gian qua 5 vạch, vẽ đồ thị trên giấy kẻ ô, tính độ dốc bằng máy tính cầm tay. Nếu thiếu giờ: làm mẫu 3 phút trên lớp với số liệu mẫu, giao nhóm làm ở nhà, nộp tệp bảng tính + ảnh đồ thị. Số liệu mẫu đã tính lại: hồi quy tuyến tính cho hệ số góc 1,3629 m/s. Hàm SLOPE có trong Excel và Google Trang tính (SLOPE(dữ liệu y, dữ liệu x))."
   },
   {
    "phut": 5,

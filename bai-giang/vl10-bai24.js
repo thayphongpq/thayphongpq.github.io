@@ -1172,7 +1172,7 @@ window.BAI_GIANG = {
      "lưới điện thông minh"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLa). Thực hiện ở slide 11 (sơ đồ tư duy hộp số), slide 16–17 (bảng tính, chọn thiết bị) và slide 18 (AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLa). Thực hiện ở slide 11 (sơ đồ tư duy hộp số), slide 16–17 (bảng tính, chọn thiết bị) và slide 18 (AI)."
   },
   {
    "phut": 4,
@@ -2997,7 +2997,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.3.NC1b của Phụ lục I/III và phẩm chất “chăm chỉ tìm hiểu thông số kĩ thuật, chọn thiết bị có công suất phù hợp”. Số liệu đèn là minh hoạ (đã tính lại: 9 kWh và 1,35 kWh). Trên lớp làm mẫu 2 dòng; bảng tính của gia đình làm ở nhà. Không có mạng: đọc nhãn thiết bị thật, tính bằng máy tính cầm tay."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Số liệu đèn là minh hoạ (đã tính lại: 9 kWh và 1,35 kWh). Trên lớp làm mẫu 2 dòng; bảng tính của gia đình làm ở nhà. Không có mạng: đọc nhãn thiết bị thật, tính bằng máy tính cầm tay."
   },
   {
    "phut": 5,

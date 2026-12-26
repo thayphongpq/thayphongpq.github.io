@@ -1160,7 +1160,7 @@ window.BAI_GIANG = {
      "đồ hoạ thông tin"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 16 (bảng tính chi phí), slide 17 (tìm kiếm, sản phẩm tuyên truyền), slide 18 (AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Thực hiện ở slide 16 (bảng tính chi phí), slide 17 (tìm kiếm, sản phẩm tuyên truyền), slide 18 (AI)."
   },
   {
    "phut": 4,
@@ -2906,7 +2906,7 @@ window.BAI_GIANG = {
      "chi phí"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số 3.1.NC1a (tính hiệu suất, tối ưu chi phí năng lượng từ số liệu thực tế) và yêu cầu “giải các bài toán thực tế… tính toán chi phí năng lượng dựa trên hiệu suất” của Phụ lục I. Giá 2 000 đ/kWh là SỐ LIỆU MINH HOẠ (giá điện sinh hoạt thực tế theo bậc thang) – cho học sinh dùng giá trên hoá đơn nhà mình. “60 W sợi đốt ≈ 8 W LED” là so sánh gần đúng; hình mới vl10-bai27/den-soi-dot-led.svg giải thích bằng hiệu suất gần đúng của slide 11 (60 · 5% = 3 W; 8 · 40% = 3,2 W ánh sáng). Đã tính lại: 9 kWh, 18 000 đ; 1,2 kWh, 2 400 đ; tiết kiệm 15 600 đ/tháng. Không có máy tính: tính bằng máy tính cầm tay."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Giá 2 000 đ/kWh là SỐ LIỆU MINH HOẠ (giá điện sinh hoạt thực tế theo bậc thang) – cho học sinh dùng giá trên hoá đơn nhà mình. “60 W sợi đốt ≈ 8 W LED” là so sánh gần đúng; hình mới vl10-bai27/den-soi-dot-led.svg giải thích bằng hiệu suất gần đúng của slide 11 (60 · 5% = 3 W; 8 · 40% = 3,2 W ánh sáng). Đã tính lại: 9 kWh, 18 000 đ; 1,2 kWh, 2 400 đ; tiết kiệm 15 600 đ/tháng. Không có máy tính: tính bằng máy tính cầm tay."
   },
   {
    "phut": 4,
@@ -3017,7 +3017,7 @@ window.BAI_GIANG = {
      "biến tần (inverter)"
     ]
    ],
-   "meo": "Theo năng lực số 3.1.NC1a của Phụ lục I/III và phẩm chất trách nhiệm (bảo vệ môi trường, ứng phó biến đổi khí hậu), chăm chỉ tìm hiểu công nghệ hiệu suất cao. Trên lớp chỉ hướng dẫn 4 phút; sản phẩm làm ở nhà, nộp trước bài sau. Không có mạng: dùng nhãn năng lượng thật trên đồ điện trong nhà làm nguồn số liệu."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Trên lớp chỉ hướng dẫn 4 phút; sản phẩm làm ở nhà, nộp trước bài sau. Không có mạng: dùng nhãn năng lượng thật trên đồ điện trong nhà làm nguồn số liệu."
   },
   {
    "phut": 5,

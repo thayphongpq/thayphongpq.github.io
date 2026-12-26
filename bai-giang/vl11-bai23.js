@@ -1349,7 +1349,7 @@ window.BAI_GIANG = {
      "độ dốc"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số: 1.1.NC1b (phân phối chương trình, tuần 29) và 1.1.NC1b (giáo án của thầy). Hoạt động cụ thể: slide 5 (video khởi động – 1.1.NC1b), slide 7, 9, 17 (bảng tính, đồ thị – 1.1.NC1b), slide 17 (mô phỏng, video thí nghiệm), slide 18 (kiểm tra kết luận của AI), slide 19 (Quizizz – 1.1.NC1b)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

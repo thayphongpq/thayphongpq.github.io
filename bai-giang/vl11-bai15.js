@@ -1147,7 +1147,7 @@ window.BAI_GIANG = {
      "thuật toán"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Bài 15 trong Phụ lục III. Hoạt động cụ thể: slide 9 (3.1.NC1b – ứng dụng phát tần số), slide 14, 19, slide 20 (NLc, NLd – làm được trên giấy khi không có mạng). 3,4/340 = 0,01 s."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1b (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

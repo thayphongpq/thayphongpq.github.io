@@ -1223,7 +1223,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLa) của Phụ lục III, Bài 21. Hoạt động cụ thể: slide 11 (mô phỏng PhET – NLc), slide 15 (giải bài ghép tụ trên Padlet/Google Docs – 1.1.NC1a), slide 20 và 27 (tìm kiếm, lọc nguồn tin, làm slide/infographic báo cáo – 1.1.NC1a), slide 21 (kiểm tra dự đoán của AI – NLc; siêu tụ điện, ô tô điện – NLa)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

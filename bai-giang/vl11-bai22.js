@@ -1146,7 +1146,7 @@ window.BAI_GIANG = {
      "tin cậy"
     ]
    ],
-   "meo": "PPCT của trường ghi năng lực số 1.1.NC1a cho Bài 22; giáo án tích hợp AI + năng lực số của thầy ghi 1.1.NC1a (video AI khởi động; mạch ảo PhET; Quizizz) – bảng ghi cả bốn, có chú thích nguồn. Giáo án không ghi mã khung AI (NLa, NLb…) nên không tự đặt mã. Hoạt động kiểm chứng câu trả lời của AI (slide 16) do bài giảng thêm, làm được khi không có mạng."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này). Giáo án không ghi mã khung AI (NLa, NLb…) nên không tự đặt mã. Hoạt động kiểm chứng câu trả lời của AI (slide 16) do bài giảng thêm, làm được khi không có mạng."
   },
   {
    "phut": 4,

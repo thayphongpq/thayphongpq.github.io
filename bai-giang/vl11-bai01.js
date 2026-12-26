@@ -1140,7 +1140,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Bảng lấy đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 1: 1.1.NC1a, NLc, NLd). Hoạt động cụ thể: slide 9 (tìm ví dụ dao động tự do – 1.1), slide 18 (bảng số liệu cảm biến, sơ đồ hệ thống AI – 1.3, NLc, NLd), slide 24 (sơ đồ tư duy số – 3.1)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 9 (tìm ví dụ dao động tự do – 1.1), slide 18 (bảng số liệu cảm biến, sơ đồ hệ thống AI – 1.3, NLc, NLd), slide 24 (sơ đồ tư duy số – 3.1)."
   },
   {
    "phut": 4,

@@ -1171,7 +1171,7 @@ window.BAI_GIANG = {
      "thành phần"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI về robot và gimbal, khung 3439 NLc, NLd). Thực hiện ở slide 14 (vẽ sơ đồ, mô phỏng, chia sẻ) và slide 15 (AI giữ thăng bằng)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI về robot và gimbal, khung 3439 NLc, NLd). Thực hiện ở slide 14 (vẽ sơ đồ, mô phỏng, chia sẻ) và slide 15 (AI giữ thăng bằng)."
   },
   {
    "phut": 4,
@@ -2520,7 +2520,7 @@ window.BAI_GIANG = {
      "thành phần x"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Năng lực số 3.1.NC1a và khung 3439 NLc (Phụ lục I/III). Đã tính: 8·cos 60° = 4,00; 8·sin 60° ≈ 6,93; √(100 + 48) = √148 ≈ 12,17 N. Không có máy tính: giáo viên trình chiếu mô phỏng, học sinh làm bảng thành phần bằng tay; phần chia sẻ giao về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Đã tính: 8·cos 60° = 4,00; 8·sin 60° ≈ 6,93; √(100 + 48) = √148 ≈ 12,17 N. Không có máy tính: giáo viên trình chiếu mô phỏng, học sinh làm bảng thành phần bằng tay; phần chia sẻ giao về nhà."
   },
   {
    "phut": 2,

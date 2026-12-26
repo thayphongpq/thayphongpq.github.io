@@ -1303,7 +1303,7 @@ window.BAI_GIANG = {
      "kiểm thử"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLd, NLc) của Phụ lục III, Bài 18. Hoạt động cụ thể: slide 12 (mô phỏng – 5.2, tìm ứng dụng – 1.1), slide 16–17 (tìm hiểu ứng dụng – 1.1.NC1a), slide 18 (kiểm thử, điều chỉnh tham số mô hình AI – NLd; cải tiến prompt – NLc), slide 23 (sơ đồ tư duy/bài trình chiếu – 1.1.NC1a)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này)."
   },
   {
    "phut": 3,

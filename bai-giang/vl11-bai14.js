@@ -1124,7 +1124,7 @@ window.BAI_GIANG = {
      "sự chồng chất"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 14: 3.2.NC1a, NLb, NLc). Hoạt động cụ thể: slide 16 (3.2.NC1a – bảng tính dữ liệu đồ thị), slide 19 (NLb, NLc), slide 16 và 23 (3.2.NC1a – chia sẻ bài giải). Lớp không có mạng vẫn làm được slide 16 (bảng kẻ trên giấy + máy tính cầm tay) và slide 19 (bản in)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.2.NC1a (bảng chỉ ghi mã này). Lớp không có mạng vẫn làm được slide 16 (bảng kẻ trên giấy + máy tính cầm tay) và slide 19 (bản in)."
   },
   {
    "phut": 5,

@@ -1117,7 +1117,7 @@ window.BAI_GIANG = {
      "sự rung"
     ]
    ],
-   "meo": "Bảng lấy đúng mã năng lực số và khung 3439 (NLa, NLb, NLc) của Bài 6 trong Phụ lục III. Hoạt động cụ thể: slide 12 (1.1.NC1c – mô phỏng, video), slide 15 (1.1.NC1c – Padlet lợi/hại), slide 16 (NLa, NLb, NLc – làm được không cần mạng), slide 25 (1.1.NC1c – về nhà)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1c (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

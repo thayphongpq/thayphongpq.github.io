@@ -1253,7 +1253,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 16 (mô phỏng PhET kiểm chứng), slide 17 (bảng tính, vẽ sơ đồ lực, mô phỏng) và slide 18 (mô hình dự báo, đánh giá lời giải AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.2.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Các năng lực này được thực hiện ở slide 16 (mô phỏng PhET kiểm chứng), slide 17 (bảng tính, vẽ sơ đồ lực, mô phỏng) và slide 18 (mô hình dự báo, đánh giá lời giải AI)."
   },
   {
    "phut": 4,
@@ -3284,7 +3284,7 @@ window.BAI_GIANG = {
      "ma sát nghỉ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): giải quyết vấn đề thực tiễn · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Hoạt động theo năng lực số của Phụ lục I/III. Số liệu bảng đã tính lại (g = 9,8): 10° → −0,228; 20° → 1,510; 30° → 3,203; 40° → 4,798; 30°, μ = 0,3 → 2,354. Máy cài tiếng Việt dùng dấu; trong công thức. Không có máy tính/mạng: học sinh tính 2–3 dòng bằng máy tính cầm tay, vẽ sơ đồ lực trên giấy; mô phỏng PhET đã kiểm tra liên kết ngày 13/12/2026 (slide 16). Nếu thiếu giờ: giao nhóm làm ở nhà, nộp tệp bảng tính và ảnh sơ đồ lực."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.2.NC1a (bảng chỉ ghi mã này). Phương pháp, kĩ thuật dạy học (KHBD): giải quyết vấn đề thực tiễn · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Hoạt động theo năng lực số của Phụ lục I/III. Số liệu bảng đã tính lại (g = 9,8): 10° → −0,228; 20° → 1,510; 30° → 3,203; 40° → 4,798; 30°, μ = 0,3 → 2,354. Máy cài tiếng Việt dùng dấu; trong công thức. Không có máy tính/mạng: học sinh tính 2–3 dòng bằng máy tính cầm tay, vẽ sơ đồ lực trên giấy; mô phỏng PhET đã kiểm tra liên kết ngày 13/12/2026 (slide 16). Nếu thiếu giờ: giao nhóm làm ở nhà, nộp tệp bảng tính và ảnh sơ đồ lực."
   },
   {
    "phut": 5,

@@ -1204,7 +1204,7 @@ window.BAI_GIANG = {
      "tự động"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (ghi số liệu), slide 15 (bảng tính – 1.3.NC1b), slide 16 (sự cố kĩ thuật – 1.3.NC1b), slide 6 (so sánh phương án – 1.3.NC1b), slide 17 (hệ thống đo tự động và AI – NLc, NLd)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd)."
   },
   {
    "phut": 4,
@@ -2980,7 +2980,7 @@ window.BAI_GIANG = {
      "đường xu hướng"
     ]
    ],
-   "meo": "Hoạt động năng lực số 1.3.NC1b (Phụ lục I/III): tổ chức, lưu trữ, truy xuất số liệu để tính g. Dùng Excel hoặc Google Trang tính (hàm AVERAGE, AVEDEV dùng được trong cả hai). Không có máy tính: làm bảng trên giấy và tính bằng máy tính cầm tay; giao phần bảng tính về nhà. Lưu ý với đường xu hướng qua gốc s = k·t², hệ số k = g/2."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Dùng Excel hoặc Google Trang tính (hàm AVERAGE, AVEDEV dùng được trong cả hai). Không có máy tính: làm bảng trên giấy và tính bằng máy tính cầm tay; giao phần bảng tính về nhà. Lưu ý với đường xu hướng qua gốc s = k·t², hệ số k = g/2."
   },
   {
    "phut": 1,
@@ -3104,7 +3104,7 @@ window.BAI_GIANG = {
      "lỏng"
     ]
    ],
-   "meo": "Năng lực số 1.3.NC1b (Phụ lục I/III): “đánh giá các vấn đề kĩ thuật khi vận hành bộ thí nghiệm rơi tự do (lỗi kết nối cổng quang điện, nam châm điện không nhả vật) và tìm cách khắc phục”. Dùng trong lúc các nhóm đo (slide 11): nhóm gặp sự cố tự tra bảng trước khi hỏi giáo viên."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Dùng trong lúc các nhóm đo (slide 11): nhóm gặp sự cố tự tra bảng trước khi hỏi giáo viên."
   },
   {
    "phut": 2,

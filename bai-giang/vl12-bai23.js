@@ -1178,7 +1178,7 @@ window.BAI_GIANG = {
      "cảm biến"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 21 (bảng tính), 24 (đánh giá nội dung số, infographic), 25 (AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể ở slide 21 (bảng tính), 24 (đánh giá nội dung số, infographic), 25 (AI)."
   },
   {
    "phut": 4,
@@ -3408,7 +3408,7 @@ window.BAI_GIANG = {
      "kéo (sao chép) công thức xuống"
     ]
    ],
-   "meo": "Hoạt động năng lực số 1.2.NC1a (Phụ lục I/III): dùng bảng tính làm giải pháp công nghệ mô tả định luật phóng xạ, xác định chu kì bán rã. Không có trong PowerPoint. Đã kiểm tra: ln2/110 = 0,00630 phút⁻¹; bảng N làm tròn đến đơn vị. Excel tiếng Việt có thể dùng dấu “;” thay “,” trong hàm (ở đây không có dấu phẩy). Có thể làm trên Google Trang tính."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Không có trong PowerPoint. Đã kiểm tra: ln2/110 = 0,00630 phút⁻¹; bảng N làm tròn đến đơn vị. Excel tiếng Việt có thể dùng dấu “;” thay “,” trong hàm (ở đây không có dấu phẩy). Có thể làm trên Google Trang tính."
   },
   {
    "phut": 7,
@@ -3845,7 +3845,7 @@ window.BAI_GIANG = {
      "nhận định, lời khẳng định"
     ]
    ],
-   "meo": "Hoạt động năng lực số 1.2.NC1a (Phụ lục I/III), không có trong PowerPoint. Tiết 4 bắt đầu. Trên lớp chỉ làm phần 1 (3–4 phút) và giao phần 2 về nhà. Ý về chuối và ⁴⁰K là kiến thức phổ biến (kali tự nhiên có chứa ⁴⁰K)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Tiết 4 bắt đầu. Trên lớp chỉ làm phần 1 (3–4 phút) và giao phần 2 về nhà. Ý về chuối và ⁴⁰K là kiến thức phổ biến (kali tự nhiên có chứa ⁴⁰K)."
   },
   {
    "phut": 7,

@@ -1138,7 +1138,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 4: 3.2.NC1a, NLb, NLc). Hoạt động cụ thể: slide 7–9 (3.2.NC1a – máy tính chế độ rad), slide 21 (NLb, NLc), slide 26 (3.2.NC1a – chia sẻ lời giải). Lớp không có mạng vẫn làm được slide 21 với bản in."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.2.NC1a (bảng chỉ ghi mã này). Lớp không có mạng vẫn làm được slide 21 với bản in."
   },
   {
    "phut": 5,

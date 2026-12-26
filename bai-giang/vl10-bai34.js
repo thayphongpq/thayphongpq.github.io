@@ -1149,7 +1149,7 @@ window.BAI_GIANG = {
      "lũ lụt"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.3.NC1a, mục tiêu tích hợp AI, khung 3439 NLc, NLa). Các năng lực này được thực hiện ở slide 8 (infographic cấu trúc phân tử), slide 15 (thí nghiệm: mô phỏng PhET, video), slide 19 (tìm kiếm tư liệu, mô phỏng) và slide 20 (AI với cảm biến áp suất ở đập thuỷ điện)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Các năng lực này được thực hiện ở slide 8 (infographic cấu trúc phân tử), slide 15 (thí nghiệm: mô phỏng PhET, video), slide 19 (tìm kiếm tư liệu, mô phỏng) và slide 20 (AI với cảm biến áp suất ở đập thuỷ điện)."
   },
   {
    "phut": 4,
@@ -3125,7 +3125,7 @@ window.BAI_GIANG = {
      "nguồn"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (5.3.NC1a: tìm kiếm, lọc tư liệu máy nâng thuỷ lực, tàu ngầm, 5.3.NC1a: phần mềm mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng, kiểm chứng dự đoán). Liên kết mô phỏng PhET “Under Pressure” đặt ở slide 15 (thí nghiệm). Không có mạng: học sinh tính bảng lí thuyết và vẽ đồ thị p theo h trên giấy. Đã tính lại: 1 000·9,8·h và 1 400·9,8·h."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Liên kết mô phỏng PhET “Under Pressure” đặt ở slide 15 (thí nghiệm). Không có mạng: học sinh tính bảng lí thuyết và vẽ đồ thị p theo h trên giấy. Đã tính lại: 1 000·9,8·h và 1 400·9,8·h."
   },
   {
    "phut": 4,

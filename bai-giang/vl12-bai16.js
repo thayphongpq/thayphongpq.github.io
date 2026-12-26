@@ -1259,7 +1259,7 @@ window.BAI_GIANG = {
      "câu lệnh cho AI"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 13–14 (1.1.NC1b: tìm mô phỏng, rồi đối chiếu với mô phỏng PhET đã kiểm tra), 17, 22, 23 (NLa, NLc) và nhiệm vụ về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

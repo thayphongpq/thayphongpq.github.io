@@ -1112,7 +1112,7 @@ window.BAI_GIANG = {
      "cảm biến"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 (NLc, NLa) trong Phụ lục I/III. Hoạt động cụ thể: slide 18 (3.1, 5.2, 1.3) và slide 19 (NLc, NLa); mô phỏng PhET ở slide 10 cũng phục vụ NLc."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 18 (3.1, 5.2, 1.3) và slide 19 (NLc, NLa); mô phỏng PhET ở slide 10 cũng phục vụ NLc."
   },
   {
    "phut": 4,

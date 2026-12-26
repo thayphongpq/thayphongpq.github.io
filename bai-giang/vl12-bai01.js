@@ -1156,7 +1156,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 12 (mô phỏng), 21–22 và nhiệm vụ về nhà (slide 29)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này). Chỉ giới thiệu nhanh; hoạt động cụ thể ở slide 12 (mô phỏng), 21–22 và nhiệm vụ về nhà (slide 29)."
   },
   {
    "phut": 4,

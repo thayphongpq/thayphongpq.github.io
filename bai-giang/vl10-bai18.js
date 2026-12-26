@@ -1231,7 +1231,7 @@ window.BAI_GIANG = {
      "phanh chống bó cứng"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (mục tiêu tích hợp AI, khung 3439 NLc, NLa). Thực hiện ở slide 9–10 (bảng số liệu, đồ thị), slide 21 (tìm kiếm, infographic) và slide 22 (AI, ABS)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (mục tiêu tích hợp AI, khung 3439 NLc, NLa). Thực hiện ở slide 9–10 (bảng số liệu, đồ thị), slide 21 (tìm kiếm, infographic) và slide 22 (AI, ABS)."
   },
   {
    "phut": 4,
@@ -3523,7 +3523,7 @@ window.BAI_GIANG = {
      "ghi nguồn"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (1.2.NC1a: tìm kiếm vật liệu ma sát thấp, biện pháp tăng ma sát cho an toàn giao thông, 1.2.NC1a: thiết kế infographic, poster về ổ bi, phanh xe). Trên lớp: giao nhiệm vụ, hướng dẫn tiêu chí (4 phút); làm ở nhà, trình bày tiết sau. Không có máy tính: vẽ poster trên giấy A3. Ví dụ vật liệu chỉ để gợi ý, không đưa số liệu μ chưa kiểm chứng."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Trên lớp: giao nhiệm vụ, hướng dẫn tiêu chí (4 phút); làm ở nhà, trình bày tiết sau. Không có máy tính: vẽ poster trên giấy A3. Ví dụ vật liệu chỉ để gợi ý, không đưa số liệu μ chưa kiểm chứng."
   },
   {
    "phut": 5,

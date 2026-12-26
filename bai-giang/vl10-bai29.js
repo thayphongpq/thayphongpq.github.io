@@ -1162,7 +1162,7 @@ window.BAI_GIANG = {
      "tham số"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 2.4.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 16 (phản lực), slide 17 (PhET + bảng tính chung) và slide 18 (mô hình dự báo, hệ thống an toàn)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.4.NC1a (bảng chỉ ghi mã này). Thực hiện ở slide 16 (phản lực), slide 17 (PhET + bảng tính chung) và slide 18 (mô hình dự báo, hệ thống an toàn)."
   },
   {
    "phut": 4,
@@ -2916,7 +2916,7 @@ window.BAI_GIANG = {
      "quay chậm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (2.4.NC1a mô phỏng PhET, 2.4.NC1a thu thập số liệu phản lực, 2.4.NC1a cộng tác trực tuyến). Trang bài học Bài 29 đã nhúng mô phỏng collision-lab. Không có mạng: giáo viên trình chiếu mô phỏng tải sẵn hoặc dùng số liệu ở slide 12 và bảng giấy; thí nghiệm xe đồ chơi dùng thước và đồng hồ bấm giây. Nếu thiếu giờ: giao làm ở nhà, nộp đường dẫn bảng tính nhóm. Thí nghiệm đo động lượng thật làm ở Bài 30."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.4.NC1a (bảng chỉ ghi mã này). Trang bài học Bài 29 đã nhúng mô phỏng collision-lab. Không có mạng: giáo viên trình chiếu mô phỏng tải sẵn hoặc dùng số liệu ở slide 12 và bảng giấy; thí nghiệm xe đồ chơi dùng thước và đồng hồ bấm giây. Nếu thiếu giờ: giao làm ở nhà, nộp đường dẫn bảng tính nhóm. Thí nghiệm đo động lượng thật làm ở Bài 30."
   },
   {
    "phut": 5,

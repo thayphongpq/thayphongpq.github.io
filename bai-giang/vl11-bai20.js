@@ -1180,7 +1180,7 @@ window.BAI_GIANG = {
      "bảng tính"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLd) của Phụ lục III, Bài 20. Hoạt động cụ thể: slide 12 và 15 (mô phỏng PhET – 1.1, NLc), slide 17 (hệ thống tính điện thế, bảng dữ liệu V theo x, kiểm tra dự đoán của AI – 1.3, 5.2, NLc, NLd), slide 23 (bảng tính về nhà)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1c (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 12 và 15 (mô phỏng PhET – 1.1, NLc), slide 17 (hệ thống tính điện thế, bảng dữ liệu V theo x, kiểm tra dự đoán của AI – 1.3, 5.2, NLc, NLd), slide 23 (bảng tính về nhà)."
   },
   {
    "phut": 3,

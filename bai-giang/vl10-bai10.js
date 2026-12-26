@@ -1042,7 +1042,7 @@ window.BAI_GIANG = {
      "quay chậm"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 8 (mô phỏng, video – 1.2.NC1a), slide 12 (đo g, bảng số liệu, an toàn thiết bị) và slide 13 (mô hình lực cản, AI phân tích video)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb)."
   },
   {
    "phut": 4,
@@ -2291,7 +2291,7 @@ window.BAI_GIANG = {
      "sai số tuyệt đối"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: thẻ A, B, C, D (trả lời nhanh), cặp đôi kiểm tra chéo. — Theo Phụ lục I (“tính g và xác định sai số từ số liệu thực nghiệm”) và năng lực số 1.2.NC1a. Số liệu: Bảng 10.1 SGK (Câu hỏi 2 mục II: chứng tỏ rơi tự do nhanh dần đều, tính gia tốc) – đối chiếu lời giải SGK trên loigiaihay.com (13/12/2026). Đã tính lại: 2·0,049/0,01 = 9,80; 2·0,197/0,04 = 9,85; 2·0,441/0,09 = 9,80; 2·0,785/0,16 = 9,8125; 2·1,227/0,25 = 9,816; trung bình 9,816 ≈ 9,82; Δg trung bình (0,016 + 0,034 + 0,016 + 0,003 + 0,000)/5 ≈ 0,014 ≈ 0,01 m/s². Δs: 0,049; 0,148; 0,244; 0,344; 0,442 (hiệu 0,099; 0,096; 0,100; 0,098). Sơ đồ bộ đo g là minh hoạ thiết bị (Bài 11 thực hành đo thật). Thiếu giờ: chỉ tính g ở 2 hàng đầu (SGK) rồi giao phần bảng tính về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Số liệu: Bảng 10.1 SGK (Câu hỏi 2 mục II: chứng tỏ rơi tự do nhanh dần đều, tính gia tốc) – đối chiếu lời giải SGK trên loigiaihay.com (13/12/2026). Đã tính lại: 2·0,049/0,01 = 9,80; 2·0,197/0,04 = 9,85; 2·0,441/0,09 = 9,80; 2·0,785/0,16 = 9,8125; 2·1,227/0,25 = 9,816; trung bình 9,816 ≈ 9,82; Δg trung bình (0,016 + 0,034 + 0,016 + 0,003 + 0,000)/5 ≈ 0,014 ≈ 0,01 m/s². Δs: 0,049; 0,148; 0,244; 0,344; 0,442 (hiệu 0,099; 0,096; 0,100; 0,098). Sơ đồ bộ đo g là minh hoạ thiết bị (Bài 11 thực hành đo thật). Thiếu giờ: chỉ tính g ở 2 hàng đầu (SGK) rồi giao phần bảng tính về nhà."
   },
   {
    "phut": 3,

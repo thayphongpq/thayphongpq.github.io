@@ -1279,7 +1279,7 @@ window.BAI_GIANG = {
      "trí tuệ nhân tạo"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 10 (tìm kiếm, đánh giá nguồn), slide 14 (AI và nghề nghiệp) và sản phẩm nhóm ở nhà (slide 24: báo cáo số trên slide dùng chung)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 10 (tìm kiếm, đánh giá nguồn), slide 14 (AI và nghề nghiệp) và sản phẩm nhóm ở nhà (slide 24: báo cáo số trên slide dùng chung)."
   },
   {
    "phut": 4,
@@ -2314,7 +2314,7 @@ window.BAI_GIANG = {
      "chatbot, trợ lí trò chuyện"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.1.NC1b và mục tiêu AI (Phụ lục I/III). Câu trả lời “chatbot” là mẫu do giáo viên soạn, cài một lỗi (gán định luật hấp dẫn cho Galilei) – không cần mạng. Không có mạng: phát 3 phiếu “nguồn” in sẵn (đoạn SGK, đoạn bài báo khoa học phổ thông, một bài đăng mạng xã hội không tác giả) để học sinh xếp theo mức tin cậy. Nếu thiếu giờ: giao nhóm làm ở nhà, nộp bảng dùng chung."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Câu trả lời “chatbot” là mẫu do giáo viên soạn, cài một lỗi (gán định luật hấp dẫn cho Galilei) – không cần mạng. Không có mạng: phát 3 phiếu “nguồn” in sẵn (đoạn SGK, đoạn bài báo khoa học phổ thông, một bài đăng mạng xã hội không tác giả) để học sinh xếp theo mức tin cậy. Nếu thiếu giờ: giao nhóm làm ở nhà, nộp bảng dùng chung."
   },
   {
    "phut": 4,

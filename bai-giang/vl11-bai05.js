@@ -1081,7 +1081,7 @@ window.BAI_GIANG = {
      "tham số"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số, mục tiêu AI và khung 3439 (NLc, NLd) của Bài 5 trong Phụ lục III. Hoạt động cụ thể: slide 11 (thí nghiệm ảo – 1.1.NC1b, NLd) và slide 14 (bảng tính, biểu đồ – 1.1.NC1b, NLc, làm được không cần mạng); 1.1.NC1b ở nhiệm vụ về nhà (infographic)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

@@ -1106,7 +1106,7 @@ window.BAI_GIANG = {
      "đạo đức"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLb, NLa). Thực hiện ở slide 15 (thiết bị số, AI trong phòng thí nghiệm) và nhiệm vụ về nhà (slide 17)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLb, NLa). Thực hiện ở slide 15 (thiết bị số, AI trong phòng thí nghiệm) và nhiệm vụ về nhà (slide 17)."
   },
   {
    "phut": 4,
@@ -2804,7 +2804,7 @@ window.BAI_GIANG = {
      "giám sát"
     ]
    ],
-   "meo": "Theo năng lực số 3.1.NC1a, mục tiêu tích hợp AI (đạo đức, an toàn khi dùng thiết bị đo thông minh có AI, bảo vệ dữ liệu) và khung 3439 NLb, NLa (Phụ lục I/III). Tình huống “AI báo an toàn” là tình huống giả định do người soạn – không cần mạng. Nếu thiếu giờ: giao học sinh đọc bảng ở nhà, làm câu hỏi trắc nghiệm trên lớp."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Tình huống “AI báo an toàn” là tình huống giả định do người soạn – không cần mạng. Nếu thiếu giờ: giao học sinh đọc bảng ở nhà, làm câu hỏi trắc nghiệm trên lớp."
   },
   {
    "phut": 4,

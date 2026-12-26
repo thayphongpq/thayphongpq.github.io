@@ -1155,7 +1155,7 @@ window.BAI_GIANG = {
      "cảnh báo sớm"
     ]
    ],
-   "meo": "Bảng theo đúng mã năng lực số và khung 3439 (NLa, NLc) của Phụ lục III, Bài 9. Mô tả 1.1.NC1b trong phụ lục nói về “máy dao động kí, đo tần số sóng âm” (giống Bài 10) → bài giảng áp dụng ở hoạt động dao động kí (slide 17), góc thí nghiệm (slide 11) và làm việc nhóm. Hoạt động cụ thể: slide 11 (1.2, 5.1), slide 18 (NLa, NLc, 2.4)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Hoạt động cụ thể: slide 11 (1.2, 5.1), slide 18 (NLa, NLc, 2.4)."
   },
   {
    "phut": 4,
@@ -2969,7 +2969,7 @@ window.BAI_GIANG = {
      "quyền riêng tư"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp — Hoạt động năng lực số & AI theo Phụ lục III Bài 9: mục tiêu AI (hệ thống giám sát, cảnh báo sóng địa chấn, sóng thần), NLa (tính mạng con người, quyền riêng tư khi thu thập dữ liệu), NLc (AI xử lí dữ liệu trạm quan trắc phân biệt loại sóng, dự báo; đánh giá độ chính xác); 1.1.NC1b: chia sẻ kết quả nhóm trên Padlet/Google Docs (hoặc giấy A0 nếu không có mạng). Làm được không cần mạng. Tốc độ 6,0 và 3,5 km/s là giá trị tròn số minh hoạ; d = 20/(1/3,5 − 1/6,0) = 168,0 km (đã tính lại). Thêm ý mở rộng: sóng S (ngang) không truyền qua lõi ngoài lỏng của Trái Đất – phù hợp với bảng môi trường truyền ở slide 10."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Làm được không cần mạng. Tốc độ 6,0 và 3,5 km/s là giá trị tròn số minh hoạ; d = 20/(1/3,5 − 1/6,0) = 168,0 km (đã tính lại). Thêm ý mở rộng: sóng S (ngang) không truyền qua lõi ngoài lỏng của Trái Đất – phù hợp với bảng môi trường truyền ở slide 10."
   },
   {
    "phut": 4,

@@ -1287,7 +1287,7 @@ window.BAI_GIANG = {
      "cảm biến"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 18 (đánh giá video, vẽ sơ đồ, báo cáo nhóm) và slide 19 (hệ AI giữ cân bằng)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 18 (đánh giá video, vẽ sơ đồ, báo cáo nhóm) và slide 19 (hệ AI giữ cân bằng)."
   },
   {
    "phut": 4,
@@ -3020,7 +3020,7 @@ window.BAI_GIANG = {
      "bản lề"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo. — Hoạt động theo năng lực số của Phụ lục I/III. Trên lớp chỉ giao nhiệm vụ và làm mẫu 4 phút; nhóm hoàn thành báo cáo ở nhà (hạn 1 tuần). Không có mạng: học sinh vẽ sơ đồ trên giấy, chụp ảnh, nộp qua nhóm lớp; giáo viên tự chọn video để cả lớp đánh giá."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo. — Hoạt động theo năng lực số của Phụ lục I/III. Trên lớp chỉ giao nhiệm vụ và làm mẫu 4 phút; nhóm hoàn thành báo cáo ở nhà (hạn 1 tuần). Không có mạng: học sinh vẽ sơ đồ trên giấy, chụp ảnh, nộp qua nhóm lớp; giáo viên tự chọn video để cả lớp đánh giá."
   },
   {
    "phut": 5,

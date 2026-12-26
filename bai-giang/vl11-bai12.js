@@ -1136,7 +1136,7 @@ window.BAI_GIANG = {
      "dữ liệu đầu vào"
     ]
    ],
-   "meo": "Bảng theo đúng mã năng lực số và khung 3439 (NLc, NLd) của Phụ lục III, Bài 12. Hoạt động cụ thể: slide 12 (1.1.NC1b – mô phỏng PhET), slide 18 (NLc, NLd, 1.1.NC1b – dự đoán khoảng vân, sơ đồ hệ thống mô phỏng, chia sẻ bảng nhóm), slide 23 (về nhà: vẽ sơ đồ giao thoa bằng công cụ số)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,
@@ -3075,7 +3075,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Hoạt động năng lực số & AI theo Phụ lục III Bài 12: mục tiêu AI (khả năng của AI mô phỏng, dự báo mẫu hình phức tạp từ dữ liệu đầu vào), NLc (dự đoán khoảng vân khi đổi λ, khoảng cách khe; quy trình xử lí dữ liệu vào → hình hệ vân), NLd (cấu trúc: dữ liệu nguồn sóng – mô hình chồng chất – đồ hoạ); 1.1.NC1b (vẽ sơ đồ bằng công cụ đồ hoạ; chia sẻ trên Padlet/Google Docs). Số liệu theo Worksheet 12 câu 5 (đã tính lại: 3,276 mm ≈ 3,28 mm; 1,64 mm; λ = 650 nm → i = 650·10⁻⁹ × 1,5/0,25·10⁻³ = 3,9 mm). Có mạng: kiểm tra dự đoán bằng màn hình “Khe” của PhET Giao thoa sóng (chọn ánh sáng)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Số liệu theo Worksheet 12 câu 5 (đã tính lại: 3,276 mm ≈ 3,28 mm; 1,64 mm; λ = 650 nm → i = 650·10⁻⁹ × 1,5/0,25·10⁻³ = 3,9 mm). Có mạng: kiểm tra dự đoán bằng màn hình “Khe” của PhET Giao thoa sóng (chọn ánh sáng)."
   },
   {
    "phut": 3,

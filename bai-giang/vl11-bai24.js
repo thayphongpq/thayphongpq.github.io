@@ -1300,7 +1300,7 @@ window.BAI_GIANG = {
      "kiểm tra chéo"
     ]
    ],
-   "meo": "PPCT không ghi mã năng lực số cho Bài 24 → bảng ghi đúng các mã trong giáo án AI của thầy: 1.1.NC1c (khai thác PhET/video – slide 7, 15; Padlet/Miro – slide 17; AI/IoT trong BMS, aptomat thông minh – slide 5, 14, 18), 1.1.NC1c (so sánh giải thích của AI với SGK, phát hiện lỗi của AI – slide 9, 18), 1.1.NC1c (Quizizz – slide 19). Không có mạng: dùng bản in “lời giải của AI” ở slide 18 và chơi hộp quà trên lớp."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1c (bảng chỉ ghi mã này). Padlet/Miro – slide 17; Không có mạng: dùng bản in “lời giải của AI” ở slide 18 và chơi hộp quà trên lớp."
   },
   {
    "phut": 4,

@@ -1180,7 +1180,7 @@ window.BAI_GIANG = {
      "quyền riêng tư"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, mục tiêu AI: dùng ứng dụng có yếu tố AI như bản đồ số, GPS, khung 3439 NLc, NLb). Thực hiện ở slide 7 (toạ độ địa lí), slide 19 (mô phỏng cộng vectơ PhET), slide 20 (đo trên bản đồ số) và slide 21 (GPS, AI, quyền riêng tư)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.2.NC1b (bảng chỉ ghi mã này). Thực hiện ở slide 7 (toạ độ địa lí), slide 19 (mô phỏng cộng vectơ PhET), slide 20 (đo trên bản đồ số) và slide 21 (GPS, AI, quyền riêng tư)."
   },
   {
    "phut": 4,
@@ -3349,7 +3349,7 @@ window.BAI_GIANG = {
      "ảnh chụp màn hình"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (5.2.NC1b) và yêu cầu “xác định được vị trí của một địa điểm trên bản đồ dựa trên toạ độ và hướng”, “vẽ được sơ đồ chuyển động”. Trên lớp: giáo viên làm mẫu 3–5 phút trên máy chiếu; học sinh làm đầy đủ ở nhà với lộ trình nhà – trường (đúng nhiệm vụ về nhà trong PowerPoint). Cách đo trên Google Maps máy tính: nhấp chuột phải → “Đo khoảng cách”; điện thoại: chạm giữ để thả ghim → “Đo khoảng cách”. Số liệu trong bảng là số liệu minh hoạ."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.2.NC1b (bảng chỉ ghi mã này). Trên lớp: giáo viên làm mẫu 3–5 phút trên máy chiếu; học sinh làm đầy đủ ở nhà với lộ trình nhà – trường (đúng nhiệm vụ về nhà trong PowerPoint). Cách đo trên Google Maps máy tính: nhấp chuột phải → “Đo khoảng cách”; điện thoại: chạm giữ để thả ghim → “Đo khoảng cách”. Số liệu trong bảng là số liệu minh hoạ."
   },
   {
    "phut": 3,

@@ -1163,7 +1163,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.3.NC1b, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 17 (tìm kiếm, đánh giá video, sơ đồ tư duy) và slide 18 (AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Thực hiện ở slide 17 (tìm kiếm, đánh giá video, sơ đồ tư duy) và slide 18 (AI)."
   },
   {
    "phut": 4,
@@ -3101,7 +3101,7 @@ window.BAI_GIANG = {
      "thử nghiệm va chạm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số 1.3.NC1b của Phụ lục I/III. Trên lớp: giáo viên chiếu sẵn 1 video đã chọn (tải về trước nếu lớp không có mạng) để cả lớp điền bảng tiêu chí; sơ đồ tư duy làm ở nhà. Câu hỏi gợi ý cài sẵn một giải thích sai thường gặp để luyện đánh giá nội dung số."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Trên lớp: giáo viên chiếu sẵn 1 video đã chọn (tải về trước nếu lớp không có mạng) để cả lớp điền bảng tiêu chí; sơ đồ tư duy làm ở nhà. Câu hỏi gợi ý cài sẵn một giải thích sai thường gặp để luyện đánh giá nội dung số."
   },
   {
    "phut": 5,

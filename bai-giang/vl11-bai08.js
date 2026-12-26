@@ -1167,7 +1167,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 8: 1.1.NC1a, NLc, NLd). Hoạt động cụ thể: slide 13 (1.1.NC1a – chỉnh thông số mô phỏng) và slide 17 (NLc, NLd – làm được cả khi không có mạng)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1a (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,

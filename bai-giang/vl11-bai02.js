@@ -1120,7 +1120,7 @@ window.BAI_GIANG = {
      "dữ liệu"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 2: 1.1.NC1b, NLc, NLb). Hoạt động cụ thể ở slide 21 (làm được cả khi không có mạng); báo cáo nhóm trên Padlet/Google Docs giao ở slide 28."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Hoạt động cụ thể ở slide 21 (làm được cả khi không có mạng); báo cáo nhóm trên Padlet/Google Docs giao ở slide 28."
   },
   {
    "phut": 4,

@@ -1250,7 +1250,7 @@ window.BAI_GIANG = {
      "biểu đồ"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 16 (mô phỏng PhET, thí nghiệm thật), slide 17 (khảo sát bằng bảng tính, xử lí lỗi cảm biến) và slide 18 (mô phỏng, AI, đánh giá video)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 16 (mô phỏng PhET, thí nghiệm thật), slide 17 (khảo sát bằng bảng tính, xử lí lỗi cảm biến) và slide 18 (mô phỏng, AI, đánh giá video)."
   },
   {
    "phut": 4,
@@ -2997,7 +2997,7 @@ window.BAI_GIANG = {
      "giả thuyết"
     ]
    ],
-   "meo": "Theo Phụ lục I (năng lực: đề xuất vấn đề, lập kế hoạch tìm hiểu mối quan hệ giữa lượng tăng động năng và lượng giảm thế năng; phẩm chất trung thực, vẽ đồ thị biến thiên năng lượng) và năng lực số 5.3.NC1a. Bảng là số liệu minh hoạ (lí thuyết không cản: v = 3,13; 4,43; 5,42; 6,26 m/s), đã tính lại Wt = 0,5·9,8·h, Wđ = 0,25·v². Không có thiết bị: dùng bảng mẫu này vẽ đồ thị trên giấy. Bảo toàn cơ năng học kĩ ở Bài 26."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Bảng là số liệu minh hoạ (lí thuyết không cản: v = 3,13; 4,43; 5,42; 6,26 m/s), đã tính lại Wt = 0,5·9,8·h, Wđ = 0,25·v². Không có thiết bị: dùng bảng mẫu này vẽ đồ thị trên giấy. Bảo toàn cơ năng học kĩ ở Bài 26."
   },
   {
    "phut": 5,

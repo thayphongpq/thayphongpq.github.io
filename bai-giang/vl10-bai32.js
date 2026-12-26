@@ -1204,7 +1204,7 @@ window.BAI_GIANG = {
      "rủi ro"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.2.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLb). Các năng lực này được thực hiện ở slide 19 (bảng tính lực hướng tâm) và slide 20 (AI điều khiển xe tự hành vào cua); sản phẩm infographic giao về nhà (slide 25)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Các năng lực này được thực hiện ở slide 19 (bảng tính lực hướng tâm) và slide 20 (AI điều khiển xe tự hành vào cua); sản phẩm infographic giao về nhà (slide 25)."
   },
   {
    "phut": 4,
@@ -3322,7 +3322,7 @@ window.BAI_GIANG = {
      "biểu đồ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.2.NC1a: sắp xếp dữ liệu lực hướng tâm theo tốc độ và bán kính, 1.2.NC1a: công cụ số phân tích xe vào cua, 1.2.NC1a: chia sẻ infographic về an toàn ở đường cong). Không có máy tính: học sinh tính 5 hàng bằng máy tính cầm tay, vẽ đồ thị trên giấy. Trên lớp làm mẫu 4 phút; infographic giao nhóm làm ở nhà. Máy cài tiếng Việt dùng dấu; trong công thức bảng tính. Đã tính lại: 1000·v²/r cho 5 hàng."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.2.NC1a (bảng chỉ ghi mã này). Không có máy tính: học sinh tính 5 hàng bằng máy tính cầm tay, vẽ đồ thị trên giấy. Trên lớp làm mẫu 4 phút; infographic giao nhóm làm ở nhà. Máy cài tiếng Việt dùng dấu; trong công thức bảng tính. Đã tính lại: 1000·v²/r cho 5 hàng."
   },
   {
    "phut": 4,

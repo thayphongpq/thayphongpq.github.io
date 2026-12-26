@@ -1138,7 +1138,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Phụ lục gọi biểu thức lực từ là “định luật Ampere” (lực Ampère tác dụng lên dây dẫn). Hoạt động cụ thể: thí nghiệm mô phỏng (slide 13), slide 17–19 và nhiệm vụ về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1b (bảng chỉ ghi mã này). Phụ lục gọi biểu thức lực từ là “định luật Ampere” (lực Ampère tác dụng lên dây dẫn). Hoạt động cụ thể: thí nghiệm mô phỏng (slide 13), slide 17–19 và nhiệm vụ về nhà."
   },
   {
    "phut": 4,

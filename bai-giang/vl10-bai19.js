@@ -1128,7 +1128,7 @@ window.BAI_GIANG = {
      "bền vững"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 10 (mô phỏng PhET), slide 11 (mô phỏng dòng chảy), slide 22 (dự án STEM, tìm tư liệu) và slide 23 (AI). CFD = Computational Fluid Dynamics."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 10 (mô phỏng PhET), slide 11 (mô phỏng dòng chảy), slide 22 (dự án STEM, tìm tư liệu) và slide 23 (AI). CFD = Computational Fluid Dynamics."
   },
   {
    "phut": 4,
@@ -2181,7 +2181,7 @@ window.BAI_GIANG = {
      "ống khí động"
     ]
    ],
-   "meo": "Hoạt động năng lực số 3.1.NC1a (Phụ lục I/III). Hình là sơ đồ minh hoạ, không phải kết quả mô phỏng thật. Thầy/cô chọn phần mềm/ứng dụng mô phỏng dòng chảy phù hợp, kiểm tra trước trên máy của lớp. Không có máy tính: thổi máy sấy tóc (gió nhẹ) vào vật, đặt dải giấy mỏng hoặc sợi len phía sau để thấy vùng xoáy."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Hình là sơ đồ minh hoạ, không phải kết quả mô phỏng thật. Thầy/cô chọn phần mềm/ứng dụng mô phỏng dòng chảy phù hợp, kiểm tra trước trên máy của lớp. Không có máy tính: thổi máy sấy tóc (gió nhẹ) vào vật, đặt dải giấy mỏng hoặc sợi len phía sau để thấy vùng xoáy."
   },
   {
    "phut": 3,
@@ -3403,7 +3403,7 @@ window.BAI_GIANG = {
      "thử nghiệm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ. — Hoạt động theo năng lực số 3.1.NC1a (Phụ lục I/III). Trên lớp: giao nhiệm vụ (4 phút); làm ở nhà, trình bày tiết sau. Lớp dùng công cụ trực tuyến mà nhà trường cho phép (thư mục chung của lớp). Tàu ngầm chai nhựa: chai có lỗ nhỏ, ống dẫn khí để thổi/hút – nhắc an toàn, dùng nước sạch."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Trên lớp: giao nhiệm vụ (4 phút); làm ở nhà, trình bày tiết sau. Lớp dùng công cụ trực tuyến mà nhà trường cho phép (thư mục chung của lớp). Tàu ngầm chai nhựa: chai có lỗ nhỏ, ống dẫn khí để thổi/hút – nhắc an toàn, dùng nước sạch."
   },
   {
    "phut": 5,

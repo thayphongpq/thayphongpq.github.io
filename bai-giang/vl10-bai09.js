@@ -1236,7 +1236,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (tìm kiếm, mô phỏng), slide 18 (mô hình dự báo), slide 20 (sơ đồ tư duy số – giao về nhà); mô phỏng ở slide 15."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 5.3.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (tìm kiếm, mô phỏng), slide 18 (mô hình dự báo), slide 20 (sơ đồ tư duy số – giao về nhà); mô phỏng ở slide 15."
   },
   {
    "phut": 4,

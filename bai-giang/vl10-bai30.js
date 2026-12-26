@@ -1116,7 +1116,7 @@ window.BAI_GIANG = {
      "báo cáo số"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III. Phụ lục III của bài này bị lệch cột (năng lực số nằm ở ô “Địa điểm”), đã đọc theo nội dung. Thực hiện ở slide 15 (bảng tính, biểu đồ), slide 18 (sai số kĩ thuật) và slide 19 (quy trình dữ liệu như AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III. Phụ lục III của bài này bị lệch cột (năng lực số nằm ở ô “Địa điểm”), đã đọc theo nội dung. Thực hiện ở slide 15 (bảng tính, biểu đồ), slide 18 (sai số kĩ thuật) và slide 19 (quy trình dữ liệu như AI)."
   },
   {
    "phut": 4,
@@ -2562,7 +2562,7 @@ window.BAI_GIANG = {
      "ô (bảng tính)"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số Phụ lục I/III: 1.3.NC1b (tổ chức, lưu trữ dữ liệu đo) và 1.3.NC1b (báo cáo số kèm biểu đồ). Trong công thức, thay “p′”, “p” bằng địa chỉ ô thật (ví dụ `=ABS(H2−F2)/F2`); máy cài tiếng Việt dùng dấu; thay cho dấu,. Không có máy tính: tính bằng máy tính cầm tay, vẽ biểu đồ cột trên giấy kẻ ô."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.3.NC1b (bảng chỉ ghi mã này). Trong công thức, thay “p′”, “p” bằng địa chỉ ô thật (ví dụ `=ABS(H2−F2)/F2`); máy cài tiếng Việt dùng dấu; thay cho dấu,. Không có máy tính: tính bằng máy tính cầm tay, vẽ biểu đồ cột trên giấy kẻ ô."
   },
   {
    "phut": 4,

@@ -1028,7 +1028,7 @@ window.BAI_GIANG = {
      "thử nghiệm va chạm"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 2.2.NC1a, mục tiêu AI, khung 3439 NLc, NLb). Thực hiện ở slide 13 (thí nghiệm kiểm chứng ở slide 12); sơ đồ lực vẽ bằng công cụ số giao về nhà."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.2.NC1a (bảng chỉ ghi mã này). Thực hiện ở slide 13 (thí nghiệm kiểm chứng ở slide 12); sơ đồ lực vẽ bằng công cụ số giao về nhà."
   },
   {
    "phut": 4,
@@ -2377,7 +2377,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Theo năng lực số, mục tiêu AI và khung 3439 NLc, NLb của Phụ lục I/III. Bài 1 tiết nên trên lớp chỉ giới thiệu (3 phút) và làm câu đánh giá AI; phân tích video và Padlet giao về nhà. Không có mạng: giáo viên chiếu video tải sẵn, học sinh vẽ sơ đồ lực trên giấy. Câu trả lời “AI” trong câu hỏi là ví dụ do giáo viên soạn."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 2.2.NC1a (bảng chỉ ghi mã này). Theo năng lực số, mục tiêu AI và khung 3439 NLc, NLb của Phụ lục I/III. Bài 1 tiết nên trên lớp chỉ giới thiệu (3 phút) và làm câu đánh giá AI; phân tích video và Padlet giao về nhà. Không có mạng: giáo viên chiếu video tải sẵn, học sinh vẽ sơ đồ lực trên giấy. Câu trả lời “AI” trong câu hỏi là ví dụ do giáo viên soạn."
   },
   {
    "them": true,

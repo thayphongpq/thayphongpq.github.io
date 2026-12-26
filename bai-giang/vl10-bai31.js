@@ -1198,7 +1198,7 @@ window.BAI_GIANG = {
      "vệ tinh viễn thông"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (Phụ lục III lệch cột, đọc theo nội dung). Thực hiện ở slide 8 (bảng quy đổi), slide 17 (tìm dữ liệu vệ tinh, vẽ vectơ) và slide 18 (AI)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Mã và nội dung lấy từ Phụ lục I/III (Phụ lục III lệch cột, đọc theo nội dung). Thực hiện ở slide 8 (bảng quy đổi), slide 17 (tìm dữ liệu vệ tinh, vẽ vectơ) và slide 18 (AI)."
   },
   {
    "phut": 4,
@@ -2904,7 +2904,7 @@ window.BAI_GIANG = {
      "quỹ đạo"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số Phụ lục I/III: 3.1.NC1a (tìm dữ liệu vệ tinh địa tĩnh, cánh quạt; vẽ sơ đồ vectơ vận tốc; tuỳ chỉnh phần mềm vẽ đồ thị/mô phỏng). Số liệu vệ tinh làm tròn: bán kính quỹ đạo ≈ 42 164 km tính từ tâm Trái Đất (độ cao ≈ 35 800 km); với T = 24 h: v ≈ 3,07 km/s (đã tính: 3 066 m/s). Không có mạng: giáo viên đưa sẵn số liệu, học sinh vẽ vectơ trên giấy."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 3.1.NC1a (bảng chỉ ghi mã này). Số liệu vệ tinh làm tròn: bán kính quỹ đạo ≈ 42 164 km tính từ tâm Trái Đất (độ cao ≈ 35 800 km); với T = 24 h: v ≈ 3,07 km/s (đã tính: 3 066 m/s). Không có mạng: giáo viên đưa sẵn số liệu, học sinh vẽ vectơ trên giấy."
   },
   {
    "phut": 4,

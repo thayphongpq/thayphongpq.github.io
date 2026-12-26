@@ -1338,7 +1338,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLa) của Phụ lục III, Bài 17. Hoạt động cụ thể: slide 13 (mô phỏng – 1.1.NC1c, lưu, so sánh ảnh – 1.1.NC1c), slide 21 (ảnh AI vẽ đường sức – NLc, NLa, làm được khi không có mạng), slide 27 (infographic – 1.1.NC1c)."
+   "meo": "Mã năng lực số của bài theo Phụ lục I đã sửa của tổ: 1.1.NC1c (bảng chỉ ghi mã này)."
   },
   {
    "phut": 4,
