@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: Máy biến áp lí tưởng: U₂ = U₁N₂/N₁, I₂ = U₂/R, I₁ = I₂N₂/N₁, P₁ = P₂. U₁ = 220 V, N₁ = 1100: N₂ = 60 → U₂ = 12 V; R = 6 Ω → I₂ = 2 A, I₁ ≈ 0,109 A, P = 24 W. N₂ = 550 → U₂ = 110 V; N₂ = 2000 → U₂ = 400 V (tăng áp). AI sai: U₂ = U₁N₁/N₂ = 220·1100/60 ≈ 4033 V.
    Bài cũ vl12-bai18 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai18-moi",
  "tomTat": "../#/bai/bai-18-ung-dung-hien-tuong-cam-ung-dien-tu",

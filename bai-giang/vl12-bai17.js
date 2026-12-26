@@ -37,6 +37,8 @@
    Thầy xem lại: màn hình Generator của PhET (tên nút) – chạy thử trước; độ dài video.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai17",
   tomTat: "../#/bai/bai-17-may-phat-dien-xoay-chieu",
   tieuDe: { vi: "Bài 17. Máy phát điện xoay chiều", en: "Lesson 17. Alternating current generators" },

@@ -25,6 +25,8 @@
      (YouTube 0xheym1tmeM). Thêm khbd (8 hoạt động). Thầy xem lại: video chỉ kiểm tra được tiêu đề; PowerPoint 83 MB vẫn chưa đối chiếu.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai14",
   tomTat: "../#/bai/bai-14-dinh-luat-1-newton",
   tieuDe: { vi: "Bài 14. Định luật 1 Newton", en: "Lesson 14. Newton's first law" },

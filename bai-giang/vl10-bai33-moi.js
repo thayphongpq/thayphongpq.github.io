@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng Δl = mg/k: mỗi quả 50 g → F = 0,489 N; lò xo 1 (k = 25 N/m): Δl = 1,96; 3,91; 5,87; 7,82 cm với 1–4 quả (l = 11,96; 13,91; 15,87; 17,82 cm); lò xo 2 (k = 50 N/m): Δl = 0,98; 1,96; 2,93; 3,91 cm. AI dùng l thay Δl: k = 0,489/0,1196 ≈ 4,1 N/m (sai, đúng 25). Ví dụ k = 100 N/m, 0,50 kg, g = 9,8: Δl = 4,9 cm. Luyện: k = 200 N/m, F = 4,0 N → Δl = 2,0 cm.
    Bài cũ vl10-bai33 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai33-moi",
  "tomTat": "../#/bai/bai-33-bien-dang-cua-vat-ran",

@@ -34,6 +34,8 @@
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
      Thời lượng: tiết 1 42 → 44 phút (slide 3: 2 → 1, ô chữ slide 6: 4 → 3 phút); tiết 2 46 → 45 phút (hộp quà slide 22: 5 → 4 phút). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai03",
   tomTat: "../#/bai/bai-3-nhiet-do-thang-nhiet-do-nhiet-ke",
   tieuDe: { vi: "Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế", en: "Lesson 3. Temperature. Temperature scales – thermometers" },

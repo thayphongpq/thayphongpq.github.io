@@ -25,6 +25,8 @@
    Projectile Motion); đánh số lại các tham chiếu slide; thêm kế hoạch bài dạy (khbd, 8 hoạt động, 2 tiết).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai12",
   tomTat: "../#/bai/bai-12-chuyen-dong-nem",
   tieuDe: { vi: "Bài 12. Chuyển động ném", en: "Lesson 12. Projectile motion" },

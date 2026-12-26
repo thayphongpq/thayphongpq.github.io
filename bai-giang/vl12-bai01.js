@@ -32,6 +32,8 @@
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
      Thời lượng: tiết 1 39 → 43 phút; tiết 2 50 → 45 phút (hộp quà thành phần thêm, ghép thẻ vào đường chính – xem meo slide 5). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai01",
   tomTat: "../#/bai/bai-1-cau-truc-cua-chat-su-chuyen-the",
   tieuDe: { vi: "Bài 1. Cấu trúc của chất. Sự chuyển thể", en: "Lesson 1. The structure of matter. Changes of state" },

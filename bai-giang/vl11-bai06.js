@@ -39,6 +39,8 @@
    tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch. Tiếng Việt dấu phẩy thập phân, tiếng Anh dấu chấm.
    Soạn 14/12/2026 theo PowerPoint của thầy + SGK + Phụ lục III + tài liệu tập huấn Tập 2 (Lesson 6); mọi đáp số đã tính lại. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai06",
   tomTat: "../#/bai/bai-6-dao-dong-tat-dan-dao-dong-cuong-buc-hien-tuong-cong-huong",
   tieuDe: { vi: "Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng", en: "Lesson 6. Damped oscillation. Forced oscillation. Resonance" },

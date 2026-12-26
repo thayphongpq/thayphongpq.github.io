@@ -41,6 +41,8 @@
    tu: [thuật ngữ, IPA (Anh–Anh), nghĩa]; meo: gợi ý dạy học. Tiếng Việt dùng dấu phẩy thập phân, tiếng Anh dùng dấu chấm.
    Soạn 14/12/2026 theo hướng dẫn bài giảng song ngữ VL11 (cùng cấu trúc với VL10, VL12): 26 slide, 2 tiết, khbd + clil đầy đủ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai10",
   tomTat: "../#/bai/bai-10-thuc-hanh-do-tan-so-cua-song-am",
   tieuDe: { vi: "Bài 10. Thực hành: Đo tần số của sóng âm", en: "Lesson 10. Practical: measuring the frequency of a sound wave" },

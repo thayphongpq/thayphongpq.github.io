@@ -42,6 +42,8 @@
    tiếng Anh dùng dấu chấm.
    Soạn 14/12/2026 theo hướng dẫn chung bài giảng VL11 (PowerPoint của thầy + SGK + Phụ lục III + tài liệu tập huấn Tập 2). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai11",
   tomTat: "../#/bai/bai-11-song-dien-tu",
   tieuDe: { vi: "Bài 11. Sóng điện từ", en: "Lesson 11. Electromagnetic waves" },

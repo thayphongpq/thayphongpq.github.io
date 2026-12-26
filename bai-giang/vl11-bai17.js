@@ -42,6 +42,8 @@
    Soạn 14/12/2026 theo SGK + Phụ lục III + tài liệu tập huấn Tập 2 + trang tóm tắt (PPT của thầy không đọc được).
    Thí nghiệm: PhET Charges and Fields (slide 13), kiểm tra 14/12/2026 bằng trình duyệt (tiêu đề “Charges and Fields 1.0.69”). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai17",
   tomTat: "../#/bai/bai-17-khai-niem-dien-truong",
   tieuDe: { vi: "Bài 17. Khái niệm điện trường", en: "Lesson 17. The electric field" },

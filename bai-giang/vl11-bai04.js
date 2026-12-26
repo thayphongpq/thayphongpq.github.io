@@ -44,6 +44,8 @@
    tiếng Anh dùng dấu chấm (0.5). Mọi đáp số đã tính lại.
    Soạn 14/12/2026 theo hướng dẫn chung bài giảng VL11 (cấu trúc như VL10/VL12): 27 slide, 3 tiết (tiết 1: slide 1–10, tiết 2: 11–17, tiết 3: 18–27). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai04",
   tomTat: "../#/bai/bai-4-bai-tap-ve-dao-dong-dieu-hoa",
   tieuDe: { vi: "Bài 4. Bài tập về dao động điều hoà", en: "Lesson 4. Problems on simple harmonic motion" },

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng mỗi quả 0,49 N: n₁ = 2, d₁ = 15 cm → M₁ = 0,147 N·m; n₂ = 3, d₂ = 10 cm → M₂ = 0,147 N·m (cân bằng); n₁ = 4, d₁ = 5 cm và n₂ = 1, d₂ = 20 cm → 0,098 = 0,098 (cân bằng); n₁ = 2, d₁ = 15 cm và n₂ = 3, d₂ = 15 cm → 0,147 ≠ 0,2205 (quay phải). Lực kế: n₁ = 3, d₁ = 20 cm, d₂ = 10 cm → F₂ = 2,94 N. Bập bênh 30 kg ở 1,5 m cân với 45 kg ở 1,0 m. Cờ lê: 20 N·m với tay đòn 0,25 m cần 80 N.
    Bài cũ vl10-bai21 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai21-moi",
  "tomTat": "../#/bai/bai-21-moment-luc-can-bang-cua-vat-ran",

@@ -34,6 +34,8 @@
      không có số trong lời giải trên mạng; bảng vận tốc xe đạp ở slide 20 theo PowerPoint (không phải bài tập SGK trang 43).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai09",
   tomTat: "../#/bai/bai-9-chuyen-dong-thang-bien-doi-deu",
   tieuDe: { vi: "Bài 9. Chuyển động thẳng biến đổi đều", en: "Lesson 9. Uniformly accelerated linear motion" },

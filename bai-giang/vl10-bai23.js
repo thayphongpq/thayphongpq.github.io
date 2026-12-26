@@ -32,6 +32,8 @@
    Thầy cần xem lại: nội dung video (mới kiểm tra tiêu đề); thuật ngữ “motive work” (sách tiếng Anh thường nói “positive work”).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ; “motive work” đổi thành “driving work” theo bảng từ vựng Lesson 16. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai23",
   tomTat: "../#/bai/bai-23-nang-luong-cong-co-hoc",
   tieuDe: { vi: "Bài 23. Năng lượng. Công cơ học", en: "Lesson 23. Energy. Mechanical work" },

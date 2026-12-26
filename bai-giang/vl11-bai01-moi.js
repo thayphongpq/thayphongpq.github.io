@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: x = A·cos(ωt + φ), ω = 2π/T: A = 6 cm, T = 2 s, φ = 0 → x(0) = 6; x(0,5) = 0; x(1) = −6; x(1,5) = 0; x(2) = 6 cm; ω = π rad/s; v_max = Aω ≈ 18,8 cm/s; a_max = Aω² ≈ 59,2 cm/s². AI nhầm tần số góc với tần số: ω = 1/T = 0,5 rad/s (sai, đúng π ≈ 3,14). Ví dụ x = 5cos(4πt + π/3) cm: A = 5 cm, ω = 4π rad/s, T = 0,5 s, f = 2 Hz, x(0) = 2,5 cm.
    Bài cũ vl11-bai01 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai01-moi",
  "tomTat": "../#/bai/bai-1-dao-dong-dieu-hoa",

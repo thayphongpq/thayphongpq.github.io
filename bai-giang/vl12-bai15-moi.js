@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng F = B·I·L·sinθ: B = 0,10 T, L = 8 cm, θ = 90° → I = 1; 2; 3; 4 A cho F = 8; 16; 24; 32 mN; F/(IL) = 0,10 T. θ = 30°, I = 2 A → 8 mN. Ví dụ: L = 20 cm, I = 5,0 A, B = 0,040 T, θ = 90° → F = 0,040 N. AI: L = 10 cm, I = 4,0 A, B = 0,50 T, θ = 30° → đúng 0,50·4,0·0,10·0,5 = 0,10 N (AI dùng cos: 0,17 N). Luyện: F = 0,06 N, I = 3 A, L = 0,1 m vuông góc → B = 0,2 T. Loa: B = 1,0 T, dây cuộn 5 m, I = 0,4 A → F = 2,0 N.
    Bài cũ vl12-bai15 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai15-moi",
  "tomTat": "../#/bai/bai-15-luc-tu-tac-dung-len-day-dan-mang-dong-dien-cam-ung-tu",

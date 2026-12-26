@@ -39,6 +39,8 @@
    15 V; 7 Ω, 4 A, 2 A; 30 Ω, 0,60 A, 22,5 V; 16,7 Ω, 7,69 Ω; 4,0 Ω, 16 Ω; 5,0 Ω, 5,36 Ω, 6,90 Ω.
    Thí nghiệm (slide 16): PhET Ohm's Law; video YouTube fTy63edg5d8 (kiểm tra oEmbed 14/12/2026). Hình tự vẽ: vl11-bai23/*.svg. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai23",
   tomTat: "../#/bai/bai-23-dien-tro-dinh-luat-ohm",
   tieuDe: { vi: "Bài 23. Điện trở. Định luật Ohm", en: "Lesson 23. Resistance. Ohm's law" },

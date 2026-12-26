@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng a = g(sinα − μcosα), g = 9,78, s = 0,60 m: gỗ – gỗ α = 25° → a = 1,297 m/s², t = 0,962 s; 30° → 2,180, 0,742 s; 35° → 3,046, 0,628 s; gỗ – nhôm 25° → 2,272, 0,727 s; gỗ – nhựa 25° → 2,715, 0,665 s; μ = tanα − a/(g cosα) cho lại 0,32; 0,21; 0,16. Gỗ – gỗ đứng yên khi tanα ≤ 0,32 → α ≤ 17,7°. Ví dụ thùng 20 kg, μ = 0,30, g = 9,8: Fms = 58,8 N ≈ 59 N. Luyện: 4,0 kg, μ = 0,25 → 9,8 N.
    Bài cũ vl10-bai18 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai18-moi",
  "tomTat": "../#/bai/bai-18-luc-ma-sat",

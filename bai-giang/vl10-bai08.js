@@ -30,6 +30,8 @@
      Thầy xem lại: số liệu đo trong video cổng quang (chưa xem được nội dung video, giáo viên xem trước để có đáp số).
    - Số liệu cảm biến (slide 13) và phanh khẩn cấp AEB (slide 14) là SỐ LIỆU MINH HOẠ do giáo viên soạn. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai08",
   tomTat: "../#/bai/bai-8-chuyen-dong-bien-doi-gia-toc",
   tieuDe: { vi: "Bài 8. Chuyển động biến đổi. Gia tốc", en: "Lesson 8. Non-uniform motion. Acceleration" },

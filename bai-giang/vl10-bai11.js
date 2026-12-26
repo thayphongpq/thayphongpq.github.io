@@ -27,6 +27,8 @@
      Thầy xem lại: nội dung video tiếng Việt (chỉ kiểm tra được tiêu đề); MODE của đồng hồ (slide dùng A ↔ B).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai11",
   tomTat: "../#/bai/bai-11-thuc-hanh-do-gia-toc-roi-tu-do",
   tieuDe: { vi: "Bài 11. Thực hành: Đo gia tốc rơi tự do", en: "Lesson 11. Practical: measuring free-fall acceleration" },

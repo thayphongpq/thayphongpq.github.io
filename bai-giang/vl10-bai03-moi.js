@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: AB = 0,50 m, thả cách cổng A 5 cm, g = 9,78: t lí thuyết ≈ 0,234 s (AB = 0,30 m → 0,166 s; 0,70 m → 0,291 s). Số mẫu đồng hồ hiện số: 0,235; 0,233; 0,234; 0,236; 0,232 s → t̄ = 0,234 s, Δt̄ = 0,0012 s, Δt_dc = 0,001 s, Δt ≈ 0,002 s, t = 0,234 ± 0,002 s, δt ≈ 0,9 %. Bấm tay: số đo lệch vài phần trăm giây. AI sai: lấy sai số bằng hiệu số lớn nhất trừ nhỏ nhất rồi bỏ sai số dụng cụ.
    Bài cũ vl10-bai03 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai03-moi",
  "tomTat": "../#/bai/bai-3-thuc-hanh-tinh-sai-so-trong-phep-do-ghi-ket-qua-do",

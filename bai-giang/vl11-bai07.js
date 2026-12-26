@@ -40,6 +40,8 @@
    1,33 Hz; 0,168 m/s; 8,4·10⁻⁴ J; 9,8 mJ; 0,31 m/s; 0,05 J).
    Soạn 14/12/2026 theo hướng dẫn chung bài giảng VL11 (cấu trúc như VL10/VL12): 25 slide, 2 tiết (tiết 1: slide 1–12, tiết 2: slide 13–25). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai07",
   tomTat: "../#/bai/bai-7-bai-tap-ve-su-chuyen-hoa-nang-luong-trong-dao-dong-dieu-hoa",
   tieuDe: { vi: "Bài 7. Bài tập về sự chuyển hoá năng lượng trong dao động điều hoà", en: "Lesson 7. Problems on energy changes in simple harmonic motion" },

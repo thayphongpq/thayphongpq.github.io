@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: E = U/d; a = eE/m; t = L/v₀; y = aL²/(2v₀²), L = 8 cm. U = 100 V, d = 2 cm, v₀ = 3·10⁷ m/s: E = 5000 V/m, y ≈ 3,13 mm; U = 200 V → y ≈ 6,25 mm; U = 300 V → y ≈ 9,38 mm (chưa chạm bản, nửa khoảng cách là 10 mm); v₀ = 2·10⁷ m/s, U = 100 V → y ≈ 7,04 mm. AI sai: E = U·d = 100·0,02 = 2 V/m.
    Bài cũ vl11-bai18 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai18-moi",
  "tomTat": "../#/bai/bai-18-dien-truong-deu",

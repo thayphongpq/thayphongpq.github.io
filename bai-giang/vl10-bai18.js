@@ -31,6 +31,8 @@
      hiểu nhầm (cũng sai) → sửa thành “xuất hiện khi vật có xu hướng chuyển động nhưng chưa chuyển động”; đáp án C.
    - Bài mặt phẳng nghiêng (2 kg, 30°, μ = 0,2) thêm theo yêu cầu Phụ lục I, không có trong PowerPoint. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai18",
   tomTat: "../#/bai/bai-18-luc-ma-sat",
   tieuDe: { vi: "Bài 18. Lực ma sát", en: "Lesson 18. Friction" },

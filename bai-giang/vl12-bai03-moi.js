@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: T (K) = t (°C) + 273,15; t_F = 1,8t + 32. 0 °C = 273,15 K = 32 °F; 37 °C = 310,15 K = 98,6 °F; 100 °C = 373,15 K = 212 °F; −40 °C = −40 °F = 233,15 K; −196 °C = 77,15 K; 86 °F = 30 °C. Độ không tuyệt đối 0 K = −273,15 °C. Hiệu nhiệt độ: ΔT (K) = Δt (°C). AI sai: 20 °C = 20 + 273 = 293 °F.
    Bài cũ vl12-bai03 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai03-moi",
  "tomTat": "../#/bai/bai-3-nhiet-do-thang-nhiet-do-nhiet-ke",

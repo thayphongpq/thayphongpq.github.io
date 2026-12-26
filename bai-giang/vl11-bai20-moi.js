@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: V = U(1 − x/d), d = 10 cm. U = 100 V: x_M = 2 cm → V_M = 80 V; x_N = 8 cm → V_N = 20 V; U_MN = 60 V. q = 2 µC → A_MN = qU_MN = 120 µJ, như nhau với đường thẳng, gấp khúc, cong vòng. q = −2 µC → A = −120 µJ. E = U/d = 1000 V/m. AI sai: đi đường cong dài hơn nên công lớn hơn.
    Bài cũ vl11-bai20 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai20-moi",
  "tomTat": "../#/bai/bai-20-dien-the",

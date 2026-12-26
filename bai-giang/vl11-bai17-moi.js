@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng q₁ = 5 nC: E = 9·10⁹·5·10⁻⁹/r² = 45/r² (r tính bằng m) → r = 2 cm: 1,125·10⁵ V/m; 4 cm: 2,81·10⁴; 6 cm: 1,25·10⁴; 8 cm: 7,03·10³; E·r² = 45 V·m. Chồng chất: q₁ = 5 nC ở −4 cm, q₂ = −5 nC ở +4 cm, M ở gốc: mỗi E = 2,81·10⁴ V/m cùng chiều → 5,6·10⁴ V/m; q₂ = +5 nC → E = 0. Ví dụ: Q = 8 nC, r = 3 cm → E = 9·10⁹·8·10⁻⁹/(0,03)² = 8,0·10⁴ V/m; F lên q = 2 nC: 1,6·10⁻⁴ N (AI sai: r = 3 không đổi sang m → 8 V/m). Không khí bị đánh thủng ở khoảng 3·10⁶ V/m.
    Bài cũ vl11-bai17 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai17-moi",
  "tomTat": "../#/bai/bai-17-khai-niem-dien-truong",

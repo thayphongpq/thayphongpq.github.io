@@ -32,6 +32,8 @@
    Thầy xem lại: trang của Bài tập ví dụ (cái bơm) trong SGK in.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. Tiết 1: 39 → 43 phút (không cắt phút); thẻ ghép (slide 22) đổi “state variable”, “gas constant” → “state parameter”, “molar gas constant”. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai11",
   tomTat: "../#/bai/bai-11-phuong-trinh-trang-thai-cua-khi-li-tuong",
   tieuDe: { vi: "Bài 11. Phương trình trạng thái của khí lí tưởng", en: "Lesson 11. The equation of state of an ideal gas" },

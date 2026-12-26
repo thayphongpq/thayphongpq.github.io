@@ -51,6 +51,8 @@
    0,20 W; 1,41 V – 0,40 W; 0,15 A < 200 mA; r_max 2,10 Ω, r_min 1,87 Ω). Thí nghiệm (slide 13): video Physics Online (YouTube vSHGgmUy7Vc)
    + PhET Circuit Construction Kit: DC. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai26",
   tomTat: "../#/bai/bai-26-thuc-hanh-do-suat-dien-dong-va-dien-tro-trong-cua-pin-dien-hoa",
   tieuDe: { vi: "Bài 26. Thực hành: Đo suất điện động và điện trở trong của pin điện hoá", en: "Lesson 26. Practical: measuring the emf and internal resistance of an electrochemical cell" },

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng Q = C·U, W = CU²/2: C₁ = 2 μF: U = 2; 4; 6; 8 V → Q = 4; 8; 12; 16 μC, W = 4; 16; 36; 64 μJ. C₁ = 2, C₂ = 3 μF, U = 6 V: nối tiếp C_b = 1,2 μF, Q = 7,2 μC (U₁ = 3,6 V, U₂ = 2,4 V), W = 21,6 μJ; song song C_b = 5 μF, Q = 30 μC, W = 90 μJ. AI cộng tụ nối tiếp như điện trở: 5 μF (sai, đúng 1,2). Ví dụ C = 10 μF, U = 12 V: Q = 120 μC, W = 720 μJ. Máy khử rung: 32 μF ở 5000 V → W = 400 J.
    Bài cũ vl11-bai21 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai21-moi",
  "tomTat": "../#/bai/bai-21-tu-dien",

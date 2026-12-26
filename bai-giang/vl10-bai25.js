@@ -32,6 +32,8 @@
    Thầy xem lại: câu lướt sóng (slide 8); video tiếng Anh, nên tắt tiếng và tự giảng.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai25",
   tomTat: "../#/bai/bai-25-dong-nang-the-nang",
   tieuDe: { vi: "Bài 25. Động năng, thế năng", en: "Lesson 25. Kinetic energy and potential energy" },

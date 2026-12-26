@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: m = 100 g, P = 200 W: nước đá −20 → 0 °C: Q = 4200 J, 21 s; nóng chảy ở 0 °C: Q = 33 400 J, 167 s (đến giây 188); nước 0 → 100 °C: Q = 41 800 J, 209 s (đến giây 397); hoá hơi ở 100 °C: Q = 226 000 J, 1130 s. Nhiệt độ đứng yên trong lúc nóng chảy và sôi. AI sai: khi nước đá đang tan, nhiệt độ tăng dần vì vẫn được đun.
    Bài cũ vl12-bai01 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai01-moi",
  "tomTat": "../#/bai/bai-1-cau-truc-cua-chat-su-chuyen-the",

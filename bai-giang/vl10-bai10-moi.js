@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng không lực cản: t = √(2s/9,78): s = 0,20; 0,40; 0,60; 0,80 m → t = 0,202; 0,286; 0,350; 0,404 s, g = 2s/t² = 9,78. Có lực cản (s = 0,80 m): bi thép 0,405 s (g đo 9,77), bóng bàn 0,412 s (g đo 9,44). Ví dụ 20 m, g = 9,8: t ≈ 2,0 s, v ≈ 20 m/s. Thước bắt: d = 0,20 m → t ≈ 0,20 s. Giếng: 2,0 s → h ≈ 19,6 m.
    Bài cũ vl10-bai10 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai10-moi",
  "tomTat": "../#/bai/bai-10-su-roi-tu-do",

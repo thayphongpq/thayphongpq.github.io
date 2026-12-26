@@ -31,6 +31,8 @@
    Soạn 14/12/2026 theo hướng dẫn bài giảng VL11: 23 slide, 2 tiết; mọi đáp số đã tính lại (0,125 J; 0,045 J; 0,08 J; 3,54 cm; 0,018 J; 3,6·10⁻⁴ J; 3 cm;
    1,8·10⁻⁶ J; 11 N/m; 2,5 cm; 1,12 m/s; 0,031 J; 0,1 J; 0,036 J; 0,064 J; 3,46 cm; 0,6 m/s; 0,0225 J). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai05",
   tomTat: "../#/bai/bai-5-dong-nang-the-nang-su-chuyen-hoa-nang-luong-trong-dao-dong-dieu-hoa",
   tieuDe: { vi: "Bài 5. Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà", en: "Lesson 5. Kinetic energy. Potential energy. Energy transfer in simple harmonic motion" },

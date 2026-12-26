@@ -39,6 +39,8 @@
    Kí hiệu: năng lượng liên kết E_lk, năng lượng liên kết riêng E_lkr (en: binding energy, binding energy per nucleon); hạt nhân ᴬ_Z X viết
    ²³⁵₉₂U. Tiếng Việt dùng dấu phẩy thập phân (931,5), tiếng Anh dùng dấu chấm (931.5). Không liên kết ngoài trang trừ hai slide thí nghiệm (thêm 13/12/2026). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai22",
   tomTat: "../#/bai/bai-22-phan-ung-hat-nhan-va-nang-luong-lien-ket",
   tieuDe: { vi: "Bài 22. Phản ứng hạt nhân và năng lượng liên kết", en: "Lesson 22. Nuclear reactions and binding energy" },

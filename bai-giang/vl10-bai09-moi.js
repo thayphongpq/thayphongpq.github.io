@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: v = v₀ + at; d = v₀t + at²/2; v² − v₀² = 2ad. v₀ = 2 m/s, a = 1 m/s²: t = 1 → v = 3, d = 2,5; t = 2 → v = 4, d = 6; t = 4 → v = 6, d = 16 m (diện tích hình thang (2 + 6)·4/2 = 16); 6² − 2² = 32 = 2·1·16. Hãm phanh v₀ = 10 m/s, a = −2 m/s²: dừng sau 5 s, d = 25 m. Từ trạng thái nghỉ, quãng đường trong các giây liên tiếp tỉ lệ 1 : 3 : 5 : 7. AI sai: d = v·t = 6·4 = 24 m.
    Bài cũ vl10-bai09 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai09-moi",
  "tomTat": "../#/bai/bai-9-chuyen-dong-thang-bien-doi-deu",

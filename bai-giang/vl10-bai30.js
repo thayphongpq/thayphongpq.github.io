@@ -28,6 +28,8 @@
    (Số slide trong các ghi chú trên đã theo cách đánh số mới, sau khi thêm slide Từ vựng.)
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai30",
   tomTat: "../#/bai/bai-30-thuc-hanh-xac-dinh-dong-luong-cua-vat-truoc-va-sau-va-cham",
   tieuDe: { vi: "Bài 30. Thực hành: Xác định động lượng của vật trước và sau va chạm", en: "Lesson 30. Practical: determining the momentum of objects before and after a collision" },

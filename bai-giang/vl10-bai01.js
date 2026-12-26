@@ -31,6 +31,8 @@
      tên các bước "tiến trình tìm hiểu thế giới tự nhiên" (slide 19) so với SGK.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai01",
   tomTat: "../#/bai/bai-1-lam-quen-voi-vat-li",
   tieuDe: { vi: "Bài 1. Làm quen với Vật lí", en: "Lesson 1. Getting to know Physics" },

@@ -29,6 +29,8 @@
    số trang bài tập SGK (tr. 122) lấy theo PowerPoint. (Số slide trong ghi chú này đã theo cách đánh số mới, sau khi thêm slide Từ vựng.)
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai31",
   tomTat: "../#/bai/bai-31-dong-hoc-cua-chuyen-dong-tron-deu",
   tieuDe: { vi: "Bài 31. Động học của chuyển động tròn đều", en: "Lesson 31. Kinematics of uniform circular motion" },

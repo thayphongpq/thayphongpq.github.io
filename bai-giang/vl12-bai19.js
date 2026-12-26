@@ -31,6 +31,8 @@
    Thầy xem lại: số hình 19.5/19.6 theo PowerPoint KGV (chưa đối chiếu được SGK in); xem trước video để chọn đoạn chiếu.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai19",
   tomTat: "../#/bai/bai-19-dien-tu-truong-mo-hinh-song-dien-tu",
   tieuDe: { vi: "Bài 19. Điện từ trường. Mô hình sóng điện từ", en: "Lesson 19. The electromagnetic field. The electromagnetic wave model" },

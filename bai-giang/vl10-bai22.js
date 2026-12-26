@@ -31,6 +31,8 @@
    Thầy cần xem lại: nội dung video (mới kiểm tra tiêu đề); các thao tác trong mô phỏng PhET (màn Explore 2D, lưới toạ độ cực).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai22",
   tomTat: "../#/bai/bai-22-thuc-hanh-tong-hop-luc",
   tieuDe: { vi: "Bài 22. Thực hành: Tổng hợp lực", en: "Lesson 22. Practical: Adding forces" },

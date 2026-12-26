@@ -41,6 +41,8 @@
    0,8 N; 0,2 N; 0,4 N; 9,2·10⁻⁸ N; 4,1·10⁻⁴⁷ N; 2,3·10³⁹ lần; 0,344 m; 1,6 N; 0,40 N; 1,35 N; 21,6 N; 10 μC; 8,6 C; 1,5 μC; 5,76·10⁻⁷ N).
    Thí nghiệm: PhET Balloons and Static Electricity (slide 10) và PhET Coulomb's Law (slide 15), kiểm tra 14/12/2026 bằng trình duyệt. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai16",
   tomTat: "../#/bai/bai-16-luc-tuong-tac-giua-cac-dien-tich",
   tieuDe: { vi: "Bài 16. Lực tương tác giữa các điện tích", en: "Lesson 16. Forces between electric charges" },

@@ -41,6 +41,8 @@
    (0,5 s; 2 Hz; 4π rad/s; 2,5π rad; 0,2 s; 10π rad/s; 20 rad; 7π/3 rad; 2,5 cm; 0,25 s; 8π rad/s; 0,84 s; 71 nhịp/phút). Thí nghiệm: Walter Fendt
    “Spring pendulum” và PhET “Con lắc” (Pendulum Lab, tiếng Việt), kiểm tra 14/12/2026 bằng trình duyệt. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai02",
   tomTat: "../#/bai/bai-2-mo-ta-dao-dong-dieu-hoa",
   tieuDe: { vi: "Bài 2. Mô tả dao động điều hoà", en: "Lesson 2. Describing simple harmonic motion" },

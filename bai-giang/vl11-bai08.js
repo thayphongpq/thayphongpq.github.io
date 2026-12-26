@@ -42,6 +42,8 @@
    Tiếng Việt dùng dấu phẩy thập phân (0,77), tiếng Anh dùng dấu chấm (0.77).
    Soạn 14/12/2026 theo hướng dẫn chung bài giảng VL11 (cấu trúc như VL10/VL12): 24 slide, 2 tiết (tiết 1: slide 1–11, tiết 2: slide 12–24). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai08",
   tomTat: "../#/bai/bai-8-mo-ta-song",
   tieuDe: { vi: "Bài 8. Mô tả sóng", en: "Lesson 8. Describing waves" },

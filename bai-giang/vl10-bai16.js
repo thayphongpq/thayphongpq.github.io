@@ -32,6 +32,8 @@
      (mặt phẳng nghiêng) đã dùng ở Bài 15.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai16",
   tomTat: "../#/bai/bai-16-dinh-luat-3-newton",
   tieuDe: { vi: "Bài 16. Định luật 3 Newton", en: "Lesson 16. Newton's third law" },

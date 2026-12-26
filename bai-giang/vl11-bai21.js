@@ -45,6 +45,8 @@
    8,0 V; 96 μJ; 5, 20, 45 mJ; 50 μC; 2 mJ; 6 V; 4,5 J; 400 J).
    Thí nghiệm: PhET Capacitor Lab: Basics (slide 11), kiểm tra 14/12/2026 bằng trình duyệt. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai21",
   tomTat: "../#/bai/bai-21-tu-dien",
   tieuDe: { vi: "Bài 21. Tụ điện", en: "Lesson 21. Capacitors" },

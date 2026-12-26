@@ -35,6 +35,8 @@
    Anh, quay trên trạm vũ trụ) nên xem trước để chọn đoạn.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. Tiết 1: 45 → 44 phút (ô chữ slide 6 thành phần thêm); tiết 2: 46 → 45 phút (trắc nghiệm slide 18: 6 → 5 phút); thẻ ghép (slide 25) đổi “translational kinetic energy” → “average translational kinetic energy”, “số Avogadro” → “hằng số Avogadro”. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai12",
   tomTat: "../#/bai/bai-12-ap-suat-khi-theo-mo-hinh-dong-hoc-phan-tu-quan-he-giua-dong-nang-phan-tu-va-nhiet-do",
   tieuDe: { vi: "Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ", en: "Lesson 12. Gas pressure in the kinetic molecular model. Molecular kinetic energy and temperature" },

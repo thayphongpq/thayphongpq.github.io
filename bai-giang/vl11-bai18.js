@@ -43,6 +43,8 @@
    0,55 mm; 1,10 mm; 0,137 mm; 4000 V/m; Worksheet: 3,0·10⁴ V/m, 6,0·10⁻⁵ N; 5,0·10⁴ V/m, 0,10 N; 0,94 cm; 0,55 cm; 0,49 cm; 6,3 cm).
    Thí nghiệm: PhET Charges and Fields (slide 12), kiểm tra 14/12/2026 bằng trình duyệt. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai18",
   tomTat: "../#/bai/bai-18-dien-truong-deu",
   tieuDe: { vi: "Bài 18. Điện trường đều", en: "Lesson 18. Uniform electric fields" },

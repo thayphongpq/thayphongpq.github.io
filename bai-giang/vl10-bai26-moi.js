@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng W = mgL(1 − cosθ₀), v ở vị trí thấp nhất = √(2gL(1 − cosθ₀)); L = 1,00 m, m = 200 g: θ₀ = 10°: W = 29,7 mJ, v = 0,545 m/s; 20°: 118,0 mJ, 1,086; 30°: 262,1 mJ, 1,619; 40°: 457,6 mJ, 2,139. Ở θ = 20° khi θ₀ = 30°: Wt = 118 mJ, Wđ = 144 mJ. AI dùng h = L: v = √(2·9,78·1) = 4,42 m/s (sai, đúng 1,62). Ví dụ rơi 5,0 m, g = 9,8: v ≈ 9,9 m/s. Ném lên 10 m/s: h = 100/19,6 ≈ 5,1 m.
    Bài cũ vl10-bai26 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai26-moi",
  "tomTat": "../#/bai/bai-26-co-nang-va-dinh-luat-bao-toan-co-nang",

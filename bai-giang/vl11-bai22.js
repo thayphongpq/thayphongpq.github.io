@@ -43,6 +43,8 @@
    Thí nghiệm (slide 9): PhET Circuit Construction Kit: DC + video YouTube iXxlM9pS_lw; video giáo án BhxiQybFW70 (slide 16) – kiểm tra
    14/12/2026 (ghi trong trường kiem). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai22",
   tomTat: "../#/bai/bai-22-cuong-do-dong-dien",
   tieuDe: { vi: "Bài 22. Cường độ dòng điện", en: "Lesson 22. Electric current" },

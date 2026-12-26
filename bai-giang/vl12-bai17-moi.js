@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: ω = 2πn; E₀ = NBSω; E = E₀/√2. N = 200, B = 0,2 T, S = 200 cm² = 0,02 m², n = 1 vòng/s: ω ≈ 6,28 rad/s, E₀ ≈ 5,03 V, E ≈ 3,55 V; n = 2 → E₀ ≈ 10,1 V; N = 400 → E₀ ≈ 10,1 V. Lưới điện: U = 220 V, U₀ ≈ 311 V, f = 50 Hz, T = 0,02 s. AI sai: S = 200 cm² nhập là 200 m², E₀ ≈ 50 265 V.
    Bài cũ vl12-bai17 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai17-moi",
  "tomTat": "../#/bai/bai-17-may-phat-dien-xoay-chieu",

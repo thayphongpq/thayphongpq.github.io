@@ -40,6 +40,8 @@
    Tiếng Việt dùng dấu phẩy thập phân (0,5), tiếng Anh dùng dấu chấm (0.5).
    Soạn 14/12/2026 theo hướng dẫn chung bài giảng VL11 (cùng cấu trúc VL10/VL12): 25 slide, khbd 8 hoạt động, clil theo Lesson 1 Tập 2. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai01",
   tomTat: "../#/bai/bai-1-dao-dong-dieu-hoa",
   tieuDe: { vi: "Bài 1. Dao động điều hoà", en: "Lesson 1. Simple harmonic motion" },

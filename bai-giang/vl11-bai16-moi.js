@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng F = k|q₁q₂|/(εr²): q₁ = 2 μC, q₂ = −3 μC: r = 5; 10; 20; 30 cm → 21,6; 5,40; 1,35; 0,60 N; F·r² = 0,054 N·m². r = 10 cm: dầu hoả 2,57 N; nước 0,0667 N; q₂ = −6 μC → 10,8 N. AI quên bình phương r: 0,54 N (đúng 5,4 N). Ví dụ 4 nC, 4 nC, 3 cm: F = 1,6·10⁻⁴ N.
    Bài cũ vl11-bai16 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai16-moi",
  "tomTat": "../#/bai/bai-16-luc-tuong-tac-giua-cac-dien-tich",

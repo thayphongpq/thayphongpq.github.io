@@ -36,6 +36,8 @@
    (10 hoạt động). Thầy xem lại: nhãn p₁, p₂ trong Hình 10.2 SGK (bài giảng dùng hình riêng, p₁ ở trên → p₁ < p₂; vietjack cũng ra p₂ > p₁).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. Ô chữ (slide 6) 5 → 3 phút; thẻ ghép (slide 24) đổi “absolute temperature”, “real gas” → “thermodynamic temperature”, “ideal gas”. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai10",
   tomTat: "../#/bai/bai-10-dinh-luat-charles",
   tieuDe: { vi: "Bài 10. Định luật Charles", en: "Lesson 10. Charles's law" },

@@ -38,6 +38,8 @@
      để tiết 4 đủ 45 phút. Thầy xem lại: Bảng 23.1 vẫn là số liệu minh hoạ (không tìm được số SGK); nội dung video chưa xem được.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai23",
   tomTat: "../#/bai/bai-23-hien-tuong-phong-xa",
   tieuDe: { vi: "Bài 23. Hiện tượng phóng xạ", en: "Lesson 23. Radioactivity" },

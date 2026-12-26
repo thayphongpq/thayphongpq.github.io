@@ -33,6 +33,8 @@
      chiếu đoạn đi bộ); thứ tự câu người bơi theo PowerPoint (câu 6 = giây 45 – 60, câu 7 = cả quá trình) khác thứ tự SGK.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai07",
   tomTat: "../#/bai/bai-7-do-thi-do-dich-chuyen-thoi-gian",
   tieuDe: { vi: "Bài 7. Đồ thị độ dịch chuyển – thời gian", en: "Lesson 7. Displacement–time graphs" },

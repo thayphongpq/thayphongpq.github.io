@@ -30,6 +30,8 @@
      Thầy xem lại: video “Forces in Equilibrium Lab” chỉ kiểm tra được tiêu đề, là thí nghiệm tiếng Anh, không phải thí nghiệm SGK; PHT 2, 3, 4 vẫn dựng lại theo SGK.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai13",
   tomTat: "../#/bai/bai-13-tong-hop-va-phan-tich-luc-can-bang-luc",
   tieuDe: { vi: "Bài 13. Tổng hợp và phân tích lực. Cân bằng lực", en: "Lesson 13. Adding and resolving forces. Balanced forces" },

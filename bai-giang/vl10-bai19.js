@@ -34,6 +34,8 @@
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
      Chỉnh phut: slide 3 (2→1), 5 khởi động (4→3), 12 vận dụng (4→3) để tiết 1 đủ 45 phút; ghép thẻ (slide 22) dùng nghĩa theo bảng từ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai19",
   tomTat: "../#/bai/bai-19-luc-can-va-luc-nang",
   tieuDe: { vi: "Bài 19. Lực cản và lực nâng", en: "Lesson 19. Drag and lift" },

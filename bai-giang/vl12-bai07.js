@@ -24,6 +24,8 @@
    ghi chú slide 17); mô phỏng và video cần mạng (slide 18 là phần thêm).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai07",
   tomTat: "../#/bai/bai-7-bai-tap-ve-vat-li-nhiet",
   tieuDe: { vi: "Bài 7. Bài tập về vật lí nhiệt", en: "Lesson 7. Problems on thermal physics" },

@@ -31,6 +31,8 @@
    dùng Wđ, Wt / KE, PE – có thể thống nhất.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai26",
   tomTat: "../#/bai/bai-26-co-nang-va-dinh-luat-bao-toan-co-nang",
   tieuDe: { vi: "Bài 26. Cơ năng và định luật bảo toàn cơ năng", en: "Lesson 26. Mechanical energy and the law of conservation of mechanical energy" },

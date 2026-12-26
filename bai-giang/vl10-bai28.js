@@ -28,6 +28,8 @@
    là cách chia của người soạn (tóm tắt lí thuyết SGK không có mục III riêng).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai28",
   tomTat: "../#/bai/bai-28-dong-luong",
   tieuDe: { vi: "Bài 28. Động lượng", en: "Lesson 28. Momentum" },

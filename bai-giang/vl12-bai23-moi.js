@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: N = N₀·2^(−t/T); N₀ = 2500 I-131: sau 8,02; 16,04; 24,06 ngày còn khoảng 1250; 625; 312 hạt (dao động ngẫu nhiên cỡ √N, ví dụ ± 35 ở 1250). Ví dụ 100 mg I-131 sau 24 ngày (3T) còn 12,5 mg. AI: “sau 2T hết sạch” – sai, còn 1/4. C-14 còn 25 % → 2T = 11 460 năm. λ = ln2/T; I-131: λ = 0,0864 /ngày.
    Bài cũ vl12-bai23 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai23-moi",
  "tomTat": "../#/bai/bai-23-hien-tuong-phong-xa",

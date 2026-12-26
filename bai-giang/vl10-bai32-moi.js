@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: ω = 2π/T; a_ht = v²/r = ω²r; F_ht = m·a_ht. m = 0,1 kg, r = 0,40 m, T = 3 s: ω ≈ 2,09 rad/s, v ≈ 0,84 m/s, a ≈ 1,75 m/s², F ≈ 0,175 N; T = 1,5 s → a ≈ 7,02 m/s², F ≈ 0,70 N (gấp 4); r = 0,20 m, T = 3 s → a ≈ 0,88 m/s²; m = 0,2 kg → F ≈ 0,35 N. AI sai: lực hướng tâm hướng ra ngoài.
    Bài cũ vl10-bai32 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai32-moi",
  "tomTat": "../#/bai/bai-32-luc-huong-tam-va-gia-toc-huong-tam",

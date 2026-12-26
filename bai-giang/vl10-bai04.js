@@ -35,6 +35,8 @@
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
      Chỉnh phút: slide 2 (2→1), slide 3 (2→1), slide 5 khởi động (6→5) để Tiết 1 còn 44 phút. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai04",
   tomTat: "../#/bai/bai-4-do-dich-chuyen-va-quang-duong-di-duoc",
   tieuDe: { vi: "Bài 4. Độ dịch chuyển và quãng đường đi được", en: "Lesson 4. Displacement and distance travelled" },

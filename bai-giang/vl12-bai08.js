@@ -32,6 +32,8 @@
    các slide sau (lúc đó 12–21 → 13–22); thêm khbd (8 hoạt động). Thầy xem lại: đáp án đúng/sai câu a, d (KGV không có đáp án); ô 3 của Bảng 8.1.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai08",
   tomTat: "../#/bai/bai-8-mo-hinh-dong-hoc-phan-tu-chat-khi",
   tieuDe: { vi: "Bài 8. Mô hình động học phân tử chất khí", en: "Lesson 8. The kinetic molecular model of gases" },

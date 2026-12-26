@@ -27,6 +27,8 @@
      Chỉnh phút: Tiết 1 – slide 2 (2→1), 3 (2→1), 5 ô chữ (5→3); Tiết 2 đang 66 phút → 45 phút: slide 20 (Bài 2 máy bay), 24 (con kiến – người bơi),
      25 (xe A–B–C), 27 (vận dụng) chuyển thành phần thêm (them: true), slide 26 hộp quà (6→4). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai05",
   tomTat: "../#/bai/bai-5-toc-do-va-van-toc",
   tieuDe: { vi: "Bài 5. Tốc độ và vận tốc", en: "Lesson 5. Speed and velocity" },

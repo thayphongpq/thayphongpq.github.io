@@ -51,6 +51,8 @@
    tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch. Tiếng Việt dấu phẩy thập phân, tiếng Anh dấu chấm.
    Soạn 14/12/2026 theo PowerPoint của thầy + SGK + Phụ lục III + tài liệu tập huấn Tập 2 (Lesson 12); mọi đáp số đã tính lại. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai12",
   tomTat: "../#/bai/bai-12-giao-thoa-song",
   tieuDe: { vi: "Bài 12. Giao thoa sóng", en: "Lesson 12. Wave interference" },

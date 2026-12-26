@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: AB = 0,40 m. Glixerin, bi thép: r = 3 mm → Δt ≈ 4,45 s, v ≈ 0,090 m/s; r = 5 mm → Δt ≈ 1,65 s, v ≈ 0,24 m/s; r = 8 mm → Δt ≈ 0,72 s, v ≈ 0,56 m/s. Glixerin, bi nhôm r = 5 mm → v ≈ 0,055 m/s. Nước, bi thép r = 5 mm → v ≈ 1,37 m/s. Không khí → v ≈ 3,7 m/s (chưa đạt vận tốc giới hạn). AI sai: vật nặng hơn rơi nhanh hơn trong chân không.
    Bài cũ vl10-bai19 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai19-moi",
  "tomTat": "../#/bai/bai-19-luc-can-va-luc-nang",

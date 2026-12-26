@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: c = 3·10⁸ m/s; λ = c/f; B₀ = E₀/c. AM 1 MHz → λ = 300 m; FM 100 MHz → 3 m; vi sóng 2,45 GHz → ≈ 12,2 cm; hồng ngoại 30 THz → 10 µm; đỏ 450 THz → ≈ 667 nm; tím 750 THz → 400 nm; tia X 3·10¹⁸ Hz → 10⁻¹⁰ m. E₀ = 300 V/m → B₀ = 10⁻⁶ T. AI sai: điện trường và từ trường của sóng điện từ dao động lệch pha 90° và song song nhau.
    Bài cũ vl12-bai19 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai19-moi",
  "tomTat": "../#/bai/bai-19-dien-tu-truong-mo-hinh-song-dien-tu",

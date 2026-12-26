@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: 0,1 mol khí: T = 300 K, V = 2,5 L → p ≈ 99 700 Pa; T = 600 K → 199 400 Pa; V = 5 L, 300 K → 49 900 Pa. v_rms ở 300 K: He ≈ 1367, N₂ ≈ 517, O₂ ≈ 483 m/s; ở 600 K: N₂ ≈ 731 m/s (gấp √2). Wđ = (3/2)kT = 6,21·10⁻²¹ J ở 300 K, như nhau với mọi khí. AI sai: nhiệt độ gấp đôi thì tốc độ phân tử gấp đôi.
    Bài cũ vl12-bai12 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai12-moi",
  "tomTat": "../#/bai/bai-12-ap-suat-khi-theo-mo-hinh-dong-hoc-phan-tu-quan-he-giua-dong-nang-phan-tu-va-nhiet-do",

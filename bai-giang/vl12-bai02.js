@@ -35,6 +35,8 @@
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
      Thời lượng: tiết 1 giữ 45 phút (slide 3: 2 → 1 phút, ô chữ slide 6: 5 → 3 phút); tiết 2, 3 không đổi (41 và 45 phút). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai02",
   tomTat: "../#/bai/bai-2-noi-nang-dinh-luat-i-cua-nhiet-dong-luc-hoc",
   tieuDe: { vi: "Bài 2. Nội năng. Định luật I của nhiệt động lực học", en: "Lesson 2. Internal energy. The first law of thermodynamics" },

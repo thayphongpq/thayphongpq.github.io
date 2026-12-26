@@ -49,6 +49,8 @@
    tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch. Tiếng Việt dấu phẩy thập phân, tiếng Anh dấu chấm.
    Soạn 14/12/2026 theo PowerPoint của thầy + SGK + Phụ lục III + tài liệu tập huấn Tập 2 (Lesson 9); mọi đáp số đã tính lại. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai09",
   tomTat: "../#/bai/bai-9-song-ngang-song-doc-su-truyen-nang-luong-cua-song-co",
   tieuDe: { vi: "Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ", en: "Lesson 9. Transverse waves. Longitudinal waves. Energy transfer by mechanical waves" },

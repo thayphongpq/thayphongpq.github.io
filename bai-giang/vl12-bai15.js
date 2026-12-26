@@ -37,6 +37,8 @@
    Thầy xem lại: tiết 1 dài 49 phút nếu dạy cả slide 13 (thêm) – nay 50 phút sau khi thêm slide Từ vựng; video dùng cân điện tử (khác cân đòn SGK) – nên xem trước.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai15",
   tomTat: "../#/bai/bai-15-luc-tu-tac-dung-len-day-dan-mang-dong-dien-cam-ung-tu",
   tieuDe: { vi: "Bài 15. Lực từ tác dụng lên đoạn dây dẫn mang dòng điện. Cảm ứng từ", en: "Lesson 15. Magnetic force on a current-carrying wire. Magnetic flux density" },

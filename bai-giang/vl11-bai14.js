@@ -41,6 +41,8 @@
    tiếng Anh dùng dấu chấm (0.5). Mọi đáp số đã tính lại.
    Soạn 14/12/2026 theo hướng dẫn chung bài giảng VL11 (cấu trúc như VL10/VL12): 24 slide, 3 tiết (tiết 1: slide 1–10, tiết 2: 11–16, tiết 3: 17–24). */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai14",
   tomTat: "../#/bai/bai-14-bai-tap-ve-song",
   tieuDe: { vi: "Bài 14. Bài tập về sóng", en: "Lesson 14. Problems on waves" },

@@ -31,6 +31,8 @@
    Soạn 14/12/2026 theo hướng dẫn chung bài giảng VL11 (mẫu vl12-bai09, vl10-bai05; luật cong-cu/kiem-bai-giang.js). Chưa chạy được node trên máy
    để kiểm tra tự động – phiên điều phối chạy kiem-bai-giang.js trước khi tải lên. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai03",
   tomTat: "../#/bai/bai-3-van-toc-gia-toc-trong-dao-dong-dieu-hoa",
   tieuDe: { vi: "Bài 3. Vận tốc, gia tốc trong dao động điều hoà", en: "Lesson 3. Velocity and acceleration in simple harmonic motion" },

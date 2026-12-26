@@ -24,6 +24,8 @@
    Rà soát 13/12/2026: đối chiếu SGK (Hình 21.2: 2 N·m và ≈ 0,94 N·m) và tính lại toàn bộ – đúng; vẽ lại theo tỉ lệ độ dài vectơ ở hình đĩa moment, thước OA, thanh tựa tường, xà ngang; hình cờ lê chép về vl10-bai21/co-le.svg (cắt khoảng trống, thêm nhãn Anh); thêm slide 11 thí nghiệm (PhET Balancing Act + video YouTube R8A-R-fm7iY), đánh số lại tham chiếu slide; thêm lenh slide 3, 21; thêm khbd 8 hoạt động.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai21",
   tomTat: "../#/bai/bai-21-moment-luc-can-bang-cua-vat-ran",
   tieuDe: { vi: "Bài 21. Moment lực. Cân bằng của vật rắn", en: "Lesson 21. Moment of a force. Equilibrium of a rigid body" },

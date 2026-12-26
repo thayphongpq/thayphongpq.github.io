@@ -33,6 +33,8 @@
    Thầy cần xem lại: số liệu Bảng 4.1 (chưa đối chiếu được với SGK in, trang lời giải chỉ có ảnh); video dùng jun kế thay cho oát kế
    (xem trước để chọn đoạn bd/kt); tiết 2 có 50 phút nếu dạy cả slide thí nghiệm (phần thêm) → bỏ slide 15 khi thiếu giờ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai04",
   tomTat: "../#/bai/bai-4-nhiet-dung-rieng",
   tieuDe: { vi: "Bài 4. Nhiệt dung riêng", en: "Lesson 4. Specific heat capacity" },

@@ -49,6 +49,8 @@
    4 000 V/m, 80 V; 5 000 V/m, 150 V, 4,5·10⁻⁷ J; 300 V, 200 V, −3,2·10⁻¹⁷ J; 40, 80, 120, 160 V).
    Thí nghiệm: PhET Charges and Fields (slide 11) và PhET Capacitor Lab: Basics (slide 15), kiểm tra 14/12/2026 bằng trình duyệt. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai20",
   tomTat: "../#/bai/bai-20-dien-the",
   tieuDe: { vi: "Bài 20. Điện thế", en: "Lesson 20. Electric potential" },

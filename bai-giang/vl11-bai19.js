@@ -47,6 +47,8 @@
    1,5·10⁻⁶ J; 2,5·10⁻³ J; 6,0·10⁻⁶ J; 8,0·10⁻⁶ J; 1,6·10⁻¹⁷ J; 1,14·10⁻³ J; 8,55·10⁻⁴ J).
    Thí nghiệm: PhET Charges and Fields (slide 10), kiểm tra 14/12/2026 bằng trình duyệt. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai19",
   tomTat: "../#/bai/bai-19-the-nang-dien",
   tieuDe: { vi: "Bài 19. Thế năng điện", en: "Lesson 19. Electric potential energy" },

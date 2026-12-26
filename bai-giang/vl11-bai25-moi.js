@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: P = U²/R, A = Pt, Q = mcΔt = 0,9·A. U = 220 V, R = 48,4 Ω: P = 1000 W, I ≈ 4,55 A; 1 kg nước 25 → 100 °C: Q = 315 000 J, A = 350 000 J, t = 350 s ≈ 5,8 phút; A ≈ 0,097 kWh. U = 110 V cùng R: P = 250 W, t = 1400 s. AI sai: điện áp giảm một nửa thì công suất giảm một nửa.
    Bài cũ vl11-bai25 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai25-moi",
  "tomTat": "../#/bai/bai-25-nang-luong-va-cong-suat-dien",

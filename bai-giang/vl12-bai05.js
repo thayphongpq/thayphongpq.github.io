@@ -31,6 +31,8 @@
    Thầy cần xem lại: cách đọc τM (KGV 610 s; lời giải vietjack 600 s → 3,42·10⁵ J/kg); video theo chương trình Scotland có thể đo khối lượng
    đá tan thay cho đồ thị t – τ (xem trước, chọn đoạn); Bảng 5.1 lấy theo trang bài học, chưa đối chiếu SGK in. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai05",
   tomTat: "../#/bai/bai-5-nhiet-nong-chay-rieng",
   tieuDe: { vi: "Bài 5. Nhiệt nóng chảy riêng", en: "Lesson 5. Specific latent heat of fusion" },

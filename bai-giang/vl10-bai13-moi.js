@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: F = √(F₁² + F₂² + 2F₁F₂cosα). F₁ = 3 N, F₂ = 4 N: α = 0° → 7 N; 60° → ≈ 6,08 N; 90° → 5 N; 120° → ≈ 3,61 N; 180° → 1 N. Luôn |F₁ − F₂| ≤ F ≤ F₁ + F₂. AI sai: góc 90° thì F = 3 + 4 = 7 N.
    Bài cũ vl10-bai13 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai13-moi",
  "tomTat": "../#/bai/bai-13-tong-hop-va-phan-tich-luc-can-bang-luc",

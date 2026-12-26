@@ -30,6 +30,8 @@
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ.
      Tài liệu của Bộ không có bài thực hành này: bảng từ vựng và phiếu bài tập do tổ biên soạn theo mẫu. Chỉnh phút: slide 2 (2→1), 3 (2→1), 5 ô chữ (5→4) để Tiết 1 còn 44 phút. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai06",
   tomTat: "../#/bai/bai-6-thuc-hanh-do-toc-do-cua-vat-chuyen-dong",
   tieuDe: { vi: "Bài 6. Thực hành: Đo tốc độ của vật chuyển động", en: "Lesson 6. Practical: Measuring the speed of a moving object" },

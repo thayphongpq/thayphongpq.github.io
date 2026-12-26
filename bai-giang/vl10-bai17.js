@@ -31,6 +31,8 @@
    - Giá trị g ở xích đạo ≈ 9,78 m/s², ở hai cực ≈ 9,83 m/s², trên Mặt Trăng ≈ 1,6 m/s² (giá trị gần đúng thông dụng).
    - Phần vật chuyển động có gia tốc (gầu nước, thang máy) thêm theo yêu cầu cần đạt của Phụ lục I, không có trong PowerPoint. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai17",
   tomTat: "../#/bai/bai-17-trong-luc-va-luc-cang",
   tieuDe: { vi: "Bài 17. Trọng lực và lực căng", en: "Lesson 17. Weight and tension" },

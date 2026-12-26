@@ -29,6 +29,8 @@
      thao tác màn hình Acceleration của PhET.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl10-bai20",
   tomTat: "../#/bai/bai-20-mot-so-vi-du-ve-cach-giai-cac-bai-toan-thuoc-phan-dong-luc-hoc",
   tieuDe: { vi: "Bài 20. Một số ví dụ về cách giải các bài toán thuộc phần động lực học", en: "Lesson 20. Worked examples of solving dynamics problems" },

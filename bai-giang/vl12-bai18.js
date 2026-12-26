@@ -28,6 +28,8 @@
      thêm khbd 8 hoạt động (slide 1–20, 45 phút + 6 phút phần thêm); đánh lại số slide. Thầy xem lại: tên nút màn hình Transformer của PhET; đoạn video cần chiếu.
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai18",
   tomTat: "../#/bai/bai-18-ung-dung-hien-tuong-cam-ung-dien-tu",
   tieuDe: { vi: "Bài 18. Ứng dụng hiện tượng cảm ứng điện từ", en: "Lesson 18. Applications of electromagnetic induction" },

@@ -28,6 +28,8 @@
    động và bài tập vẫn tự soạn (chưa đối chiếu PowerPoint); tiết 1 tổng 42 phút (dư 3 phút cho thí nghiệm nhóm; nay 44 phút sau khi thêm slide Từ vựng).
    Rà soát theo tài liệu tập huấn dạy học Vật lí bằng tiếng Anh (13/12/2026): thêm slide Từ vựng (slide 4), khbd.clil (bảng từ vựng, phiếu bài tập, mục tiêu ngôn ngữ, 4C, đánh giá), tổ chức hoạt động song ngữ. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl12-bai14",
   tomTat: "../#/bai/bai-14-tu-truong",
   tieuDe: { vi: "Bài 14. Từ trường", en: "Lesson 14. Magnetic fields" },

@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: R = 1,2·A^(1/3) fm. ⁴He: Z = 2, N = 2, R ≈ 1,90 fm; ¹²C: 2,75 fm; ¹⁶O: 3,02 fm; ⁵⁶Fe: Z = 26, N = 30, R ≈ 4,59 fm; ²³⁸U: Z = 92, N = 146, R ≈ 7,44 fm. ρ ≈ u/(4πR₀³/3) ≈ 2,3·10¹⁷ kg/m³, như nhau với mọi hạt nhân. AI sai: ²³⁸U có A lớn gấp 60 lần ⁴He nên bán kính lớn gấp 60 lần (đúng ≈ 3,9 lần).
    Bài cũ vl12-bai21 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl12-bai21-moi",
  "tomTat": "../#/bai/bai-21-cau-truc-hat-nhan",

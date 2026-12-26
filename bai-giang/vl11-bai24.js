@@ -39,6 +39,8 @@
    0,30 Ω, 1,875 W, 1,76 W, 1,8 W; 0,5 A; 200/19 Ω ≈ 10,5 Ω; 0,95 A; 5,4 Ω; 2 A; 10,8 V; 6 V; 4,8 V; 1,2 A; 0,8 A; 28 800 C; 0,2 A; 6 V).
    Thí nghiệm (slide 15): video thật PASCO "Lemon Battery" (YouTube WXBMxeV2lOw) + PhET Circuit Construction Kit: DC. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai24",
   tomTat: "../#/bai/bai-24-nguon-dien",
   tieuDe: { vi: "Bài 24. Nguồn điện", en: "Lesson 24. Sources of electromotive force" },

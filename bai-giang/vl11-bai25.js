@@ -45,6 +45,8 @@
    361 000 đ, 48 kWh, 132 kWh, 255 400 đ, 105 600 đ; 6 kWh; R = 1 Ω hoặc 4 Ω, 4,5 W).
    Thí nghiệm (slide 13): video thật KQED QUEST "Light Bulb Lineup" (YouTube 8XvLc6VlpI8) + PhET Circuit Construction Kit: DC. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
   ma: "vl11-bai25",
   tomTat: "../#/bai/bai-25-nang-luong-va-cong-suat-dien",
   tieuDe: { vi: "Bài 25. Năng lượng và công suất điện", en: "Lesson 25. Electrical energy and power" },

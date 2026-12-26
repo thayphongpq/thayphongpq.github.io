@@ -4,6 +4,7 @@
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng: R1 = 20 Ω → U = 2; 4; 6; 8; 10 V cho I = 0,10; 0,20; 0,30; 0,40; 0,50 A; R2 = 40 Ω → 6 V: 0,15 A; đèn I = 0,5·(U/6)^0,6: 1,5 V → 0,218 A (6,9 Ω); 3 V → 0,330 A (9,1 Ω); 6 V → 0,500 A (12 Ω). Ví dụ R = 12 Ω, U = 6,0 V → 0,50 A. AI: đèn 6 V – 3 W ở 3 V, AI tính 0,25 A theo R = 12 Ω; mô phỏng (và đèn thật) cho khoảng 0,33 A. Luyện: R = 15 Ω, I = 0,4 A → U = 6,0 V.
    Bài cũ vl11-bai23 vẫn giữ nguyên để thầy so sánh. */
 window.BAI_GIANG = {
+ "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl11-bai23-moi",
  "tomTat": "../#/bai/bai-23-dien-tro-dinh-luat-ohm",
