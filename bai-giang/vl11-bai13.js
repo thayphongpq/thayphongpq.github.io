@@ -2082,12 +2082,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's make standing waves in the virtual lab.",
-     "Cùng tạo sóng dừng trong phòng thí nghiệm ảo."
-    ],
-    [
      "Set the damping to zero and change the frequency slowly.",
      "Đặt giảm chấn bằng không và thay đổi tần số từ từ."
+    ],
+    [
+     "Change the frequency slowly until the loops are biggest.",
+     "Đổi tần số chậm tới khi các múi to nhất."
     ],
     [
      "Now watch a real string. Count the loops each time.",
@@ -2133,7 +2133,7 @@ window.BAI_GIANG = {
      "ổn định"
     ]
    ],
-   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm). PhET Sóng trên một sợi dây trùng với gợi ý mô phỏng ở trang tóm tắt bai/vl11-b13. Video James Dann là thí nghiệm thật với bộ rung – thầy xem trước để chọn đoạn. Năng lực số 1.1.NC1c: ghi bảng tần số – số bó (dùng lại ở slide 19); 1.1.NC1c: xử lí hình không ổn định (giảm chấn, chỉnh tần số). Thiếu giờ: chỉ chiếu video 2 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm). mô phỏng Góc Lý Tin Sóng trên một sợi dây trùng với gợi ý mô phỏng ở trang tóm tắt bai/vl11-b13. Video James Dann là thí nghiệm thật với bộ rung – thầy xem trước để chọn đoạn. Năng lực số 1.1.NC1c: ghi bảng tần số – số bó (dùng lại ở slide 19); 1.1.NC1c: xử lí hình không ổn định (giảm chấn, chỉnh tần số). Thiếu giờ: chỉ chiếu video 2 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

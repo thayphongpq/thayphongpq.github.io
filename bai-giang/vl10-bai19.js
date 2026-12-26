@@ -2026,12 +2026,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's check our ideas with a simulation and a real experiment.",
-     "Cùng kiểm chứng ý tưởng của chúng ta bằng một mô phỏng và một thí nghiệm thật."
-    ],
-    [
      "First, turn air resistance on and off. Watch the range of the ball.",
      "Trước hết, bật và tắt lực cản không khí. Quan sát tầm xa của quả bóng."
+    ],
+    [
+     "Time the ball between marks A and B.",
+     "Bấm giờ bi đi từ vạch A tới vạch B."
     ],
     [
      "In the video, the scientists drop a bowling ball and some feathers in a huge vacuum chamber.",
@@ -2096,7 +2096,7 @@ window.BAI_GIANG = {
      "tầm xa"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực cản phụ thuộc hình dạng và lực cản là nguyên nhân làm vật rơi chậm (Phụ lục I: khảo sát sự rơi của các vật hình dạng khác nhau, năng lực số 3.1.NC1a – dùng mô phỏng để tạo kiến thức mới). Cần mạng: bấm “▶ Mở ngay trên slide” (PhET và video đều nhúng được) hoặc “↗ Mở tab mới”. Video BBC bằng tiếng Anh, có thể chiếu đoạn hai lần thả (có không khí, rồi chân không) nếu thiếu giờ. Không có mạng: thầy/cô làm lại thí nghiệm tờ giấy phẳng – vo tròn (SGK, Hoạt động trang 77) và nhắc Bài 10 (ống Newton). Liên hệ Bài 10: trong chân không mọi vật rơi như nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực cản phụ thuộc hình dạng và lực cản là nguyên nhân làm vật rơi chậm (Phụ lục I: khảo sát sự rơi của các vật hình dạng khác nhau, năng lực số 3.1.NC1a – dùng mô phỏng để tạo kiến thức mới). Cần mạng: bấm “▶ Mở ngay trên slide” (mô phỏng Góc Lý Tin và video đều nhúng được) hoặc “↗ Mở tab mới”. Video BBC bằng tiếng Anh, có thể chiếu đoạn hai lần thả (có không khí, rồi chân không) nếu thiếu giờ. Không có mạng: thầy/cô làm lại thí nghiệm tờ giấy phẳng – vo tròn (SGK, Hoạt động trang 77) và nhắc Bài 10 (ống Newton). Liên hệ Bài 10: trong chân không mọi vật rơi như nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

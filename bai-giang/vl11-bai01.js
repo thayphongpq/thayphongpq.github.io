@@ -1995,12 +1995,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "No spring in your group? Let's use a virtual lab.",
-     "Nhóm không có lò xo? Ta dùng phòng thí nghiệm ảo."
-    ],
-    [
      "Pull the mass down and let it go. It moves back and forth about the equilibrium position.",
      "Kéo vật xuống rồi thả. Vật chuyển động qua lại quanh vị trí cân bằng."
+    ],
+    [
+     "Pause the motion and read the displacement.",
+     "Dừng chuyển động và đọc li độ."
     ],
     [
      "In the video, watch the two shadows. Do they move together?",
@@ -2051,7 +2051,7 @@ window.BAI_GIANG = {
      "thả ra"
     ]
    ],
-   "meo": "Slide thêm: phương án khi trường không đủ con lắc (yêu cầu cần đạt: thí nghiệm đơn giản tạo ra dao động) và minh hoạ Hình 1.7 bằng thí nghiệm thật. Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide” (1 phút 18 giây, không lời). Thiếu giờ: chỉ chiếu video, để mô phỏng cho học sinh làm ở nhà. Video sẽ được nhắc lại ở slide 17. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm: phương án khi trường không đủ con lắc (yêu cầu cần đạt: thí nghiệm đơn giản tạo ra dao động) và minh hoạ Hình 1.7 bằng thí nghiệm thật. Cần mạng: mô phỏng Góc Lý Tin “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide” (1 phút 18 giây, không lời). Thiếu giờ: chỉ chiếu video, để mô phỏng cho học sinh làm ở nhà. Video sẽ được nhắc lại ở slide 17. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 3,

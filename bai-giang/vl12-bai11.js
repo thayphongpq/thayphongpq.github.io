@@ -1969,12 +1969,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Now let's test the equation of state with a simulation.",
-     "Bây giờ ta kiểm tra phương trình trạng thái bằng một mô phỏng."
-    ],
-    [
      "This time nothing is held constant. Pressure, volume and temperature all change.",
      "Lần này không giữ thông số nào. Áp suất, thể tích và nhiệt độ đều thay đổi."
+    ],
+    [
+     "Change both the volume and the temperature.",
+     "Đổi cả thể tích và nhiệt độ."
     ],
     [
      "Work out p times V over T for both states. Are the two numbers the same?",
@@ -1995,11 +1995,6 @@ window.BAI_GIANG = {
      "At constant volume, the absolute temperature doubles. What happens to the pressure?",
      "Thể tích không đổi, nhiệt độ tuyệt đối tăng gấp đôi. Áp suất thế nào?",
      "It doubles, because p/T is constant (tăng gấp đôi vì p/T không đổi)."
-    ],
-    [
-     "Why can we use the width instead of the volume?",
-     "Vì sao dùng bề rộng thay cho thể tích được?",
-     "The height and depth of the box do not change, so V is proportional to the width (chiều cao, chiều sâu không đổi nên V tỉ lệ với bề rộng)."
     ]
    ],
    "lenh": [
@@ -2031,14 +2026,9 @@ window.BAI_GIANG = {
      "hold constant",
      "/həʊld ˈkɒnstənt/",
      "giữ không đổi"
-    ],
-    [
-     "width",
-     "/wɪdθ/",
-     "bề rộng"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước thao tác kéo thành hộp và Hold Constant. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước thao tác kéo thành hộp và Hold Constant. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

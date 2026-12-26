@@ -2283,7 +2283,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đo trên hình, tính toán theo cặp — Theo SGK Ví dụ 4 tr.56 và PPT (giải: i₁ = 0,4 mm, i₂ = 0,33 mm, 6k₁ = 5k₂, OA = 6i₂ = 1,98 mm). PPT làm tròn i₁ thành 0,4 mm – nếu dùng 0,4 thì 5i₁ = 2,0 mm ≠ 1,98 mm; bài giảng giữ i₁ = 0,396 mm như SGK để hai cách tính khớp nhau. Phần đề trong PPT là hình (chỉ có lời giải) – đề lấy theo SGK."
   },
   {
-   "them": true,
    "phut": 8,
    "hd": {
     "vi": "Tiết 2 · HĐ3.2. Bài tập về giao thoa ánh sáng",
@@ -2300,24 +2299,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Giao thoa sóng (PhET, tiếng Việt)",
-          "en": "Wave Interference (PhET)"
+          "vi": "Sóng cơ trên dây (mô phỏng của Góc Lý Tin)",
+          "en": "Mechanical waves on a string (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/wave-interference/latest/wave-interference_all.html?locale=vi",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở trong trình duyệt, trang tải được, tiêu đề tiếng Việt “Giao thoa sóng”",
+         "url": "../mo-phong/vl11-song-co.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; v = 20 cm/s, f = 1 Hz cho λ = 20 cm",
          "ds": [
           {
-           "vi": "Màn hình “Sóng”: chọn nước, đặt tần số, dùng thước đo khoảng cách nhiều đỉnh sóng → λ; tăng tần số → λ giảm (Ví dụ 2).",
-           "en": "Waves screen: choose water, set a frequency and use the ruler across several crests → λ; raise the frequency → λ gets shorter (Example 2)."
+           "vi": "Chọn sóng ngang, v = 20 cm/s. Đổi f = 1; 2; 4 Hz, dừng hình và đo bước sóng λ (khoảng cách hai đỉnh liền kề).",
+           "en": "Choose transverse, v = 20 cm/s. Try f = 1, 2, 4 Hz; freeze and measure λ (the distance between neighbouring crests)."
           },
           {
-           "vi": "Màn hình “Khe”: chọn ánh sáng, hai khe; dự đoán rồi quan sát – tăng khoảng cách khe a thì vân sít lại; đổi màu đỏ → lục thì vân sít lại.",
-           "en": "Slits screen: choose light and two slits; predict, then observe – a larger slit separation a brings the fringes closer; changing red to green also brings them closer."
+           "vi": "Giữ f = 1 Hz, đổi v = 40 cm/s.",
+           "en": "Keep f = 1 Hz and set v = 40 cm/s."
           },
           {
-           "vi": "Kết luận: i tỉ lệ thuận với λ và D, tỉ lệ nghịch với a (i = λD/a) – cơ sở của Ví dụ 4 và Bài 3.",
-           "en": "Conclude: i is proportional to λ and D and inversely proportional to a (i = λD/a) – the basis of Example 4 and problem 3."
+           "vi": "Chuyển sang sóng dọc: chỗ nén và chỗ giãn nằm ở đâu?",
+           "en": "Switch to longitudinal: where are the compressions and rarefactions?"
           }
          ]
         }
@@ -2355,12 +2354,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's check our formulas with two simulations.",
-     "Cùng kiểm chứng các công thức bằng hai mô phỏng."
-    ],
-    [
      "Predict first, then watch. What happens to the fringes if the slits are closer together?",
      "Dự đoán trước rồi quan sát. Vân thay đổi thế nào nếu hai khe gần nhau hơn?"
+    ],
+    [
+     "Measure from one crest to the next.",
+     "Đo từ đỉnh này đến đỉnh kế tiếp."
     ],
     [
      "Count the antinodes on the string. Does L equal n lambda over two?",
@@ -2411,7 +2410,7 @@ window.BAI_GIANG = {
      "lực cản, sự tắt dần"
     ]
    ],
-   "meo": "Phần thêm (PPT không có thí nghiệm): bài bài tập nên dùng mô phỏng để kiểm chứng nhanh công thức, mỗi mô phỏng 3–4 phút. Hai liên kết PhET bản tiếng Việt (_all.html?locale=vi) đã mở thử 14/12/2026. Lớp không có mạng: bỏ qua slide này, GV vẽ hình vân trùng (slide 11) và sóng dừng (slide 13) lên bảng."
+   "meo": "Phần thêm (PPT không có thí nghiệm): bài bài tập nên dùng mô phỏng để kiểm chứng nhanh công thức, mỗi mô phỏng 3–4 phút. Hai liên kết mô phỏng Góc Lý Tin bản tiếng Việt (_all.html?locale=vi) đã mở thử 14/12/2026. Lớp không có mạng: bỏ qua slide này, GV vẽ hình vân trùng (slide 11) và sóng dừng (slide 13) lên bảng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide)."
   },
   {
    "phut": 7,

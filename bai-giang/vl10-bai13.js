@@ -2093,12 +2093,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Now let's test the parallelogram rule with a simulation.",
-     "Bây giờ chúng ta kiểm tra quy tắc hình bình hành bằng một mô phỏng."
-    ],
-    [
      "Six and eight at sixty degrees. Predict the sum before I turn it on.",
      "Sáu và tám hợp góc sáu mươi độ. Hãy dự đoán vectơ tổng trước khi thầy/cô bật lên."
+    ],
+    [
+     "Record the balancing force for each angle.",
+     "Ghi lực cân bằng ở mỗi góc."
     ],
     [
      "Then we watch a real lab. The point stays still, so the forces are balanced.",
@@ -2149,7 +2149,7 @@ window.BAI_GIANG = {
      "sợi dây"
     ]
    ],
-   "meo": "Slide thêm (năng lực số 3.1.NC1a, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (năng lực số 3.1.NC1a, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng mô phỏng Góc Lý Tin dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

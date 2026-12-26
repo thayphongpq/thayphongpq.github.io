@@ -2292,12 +2292,12 @@ window.BAI_GIANG = {
      "Trước hết, xem một bài thực hành thật ở một trường bên Anh."
     ],
     [
-     "Notice the order: change R, read the voltmeter and the ammeter, then plot.",
-     "Chú ý thứ tự: đổi R, đọc vôn kế và ampe kế, rồi vẽ đồ thị."
+     "Record at least five readings.",
+     "Ghi ít nhất năm lần đo."
     ],
     [
-     "In the simulation we know the true values, so we can test our method.",
-     "Trên mô phỏng ta biết trước giá trị thật nên có thể kiểm tra phương pháp."
+     "Notice the order: change R, read the voltmeter and the ammeter, then plot.",
+     "Chú ý thứ tự: đổi R, đọc vôn kế và ampe kế, rồi vẽ đồ thị."
     ]
    ],
    "hoiGV": [
@@ -2305,11 +2305,6 @@ window.BAI_GIANG = {
      "In the video, does the voltmeter reading go up or down as the current increases?",
      "Trong video, số chỉ vôn kế tăng hay giảm khi dòng điện tăng?",
      "Down (giảm), because U = ℰ − Ir."
-    ],
-    [
-     "In PhET you set r = 2 Ω. Your graph gives 1.9 Ω. Is that good?",
-     "Trên PhET đặt r = 2 Ω, đồ thị cho 1,9 Ω. Như vậy có tốt không?",
-     "Yes, it is close (5% difference) (khá tốt, lệch 5%)."
     ]
    ],
    "lenh": [
@@ -2325,17 +2320,12 @@ window.BAI_GIANG = {
      "mô phỏng"
     ],
     [
-     "slider",
-     "/ˈslaɪdə(r)/",
-     "thanh trượt"
-    ],
-    [
      "true value",
      "/truː ˈvæljuː/",
      "giá trị thật"
     ]
    ],
-   "meo": "Slide thêm (3.1.NC1b – khai thác video, 3.1.NC1b – dùng mô phỏng tạo số liệu). Video vSHGgmUy7Vc chỉ kiểm tra được tiêu đề và kênh qua oEmbed (14/12/2026); thầy xem trước để chọn đoạn, hoặc dùng video dự phòng c7DPdOZxv6Y (Captain Physics). Tên thanh điện trở trong của pin trên PhET có thể khác giữa các phiên bản (Battery Resistance/Internal Resistance). Không có mạng: bỏ slide, GV làm mẫu đo 1–2 lần trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (3.1.NC1b – khai thác video, 3.1.NC1b – dùng mô phỏng tạo số liệu). Video vSHGgmUy7Vc chỉ kiểm tra được tiêu đề và kênh qua oEmbed (14/12/2026); thầy xem trước để chọn đoạn, hoặc dùng video dự phòng c7DPdOZxv6Y (Captain Physics). Tên thanh điện trở trong của pin trên mô phỏng Góc Lý Tin có thể khác giữa các phiên bản (Battery Resistance/Internal Resistance). Không có mạng: bỏ slide, GV làm mẫu đo 1–2 lần trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 14,

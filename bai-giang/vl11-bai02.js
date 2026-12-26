@@ -3026,12 +3026,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's use a simulation. Press Start and look at the graph.",
-     "Cùng dùng mô phỏng. Bấm Start và nhìn đồ thị."
-    ],
-    [
      "Read the amplitude and the period. Does the period change when the amplitude changes?",
      "Đọc biên độ và chu kì. Chu kì có đổi khi biên độ đổi không?"
+    ],
+    [
+     "Change only one quantity at a time.",
+     "Mỗi lần chỉ đổi một đại lượng."
     ],
     [
      "Now look at two pendulums. Do they move together or one after the other?",
@@ -3073,7 +3073,7 @@ window.BAI_GIANG = {
      "chuyển động chậm"
     ]
    ],
-   "meo": "Phần thêm (cần mạng), có thể bỏ khi thiếu giờ hoặc giao học sinh tự làm ở nhà. Cả hai liên kết đã mở thử 14/12/2026. Walter Fendt có đồ thị li độ – thời gian để đọc A, T (bổ sung cho “đồ thị tạo ra bằng thí nghiệm” của yêu cầu cần đạt). PhET Con lắc có bản tiếng Việt, hai con lắc thả lệch nhau cho thấy độ lệch pha; con lắc đơn biên độ nhỏ mới gần đúng dao động điều hoà – dặn kéo góc nhỏ (≤ 10°). Không dùng video bài giảng của người khác. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (cần mạng), có thể bỏ khi thiếu giờ hoặc giao học sinh tự làm ở nhà. Cả hai liên kết đã mở thử 14/12/2026. Walter Fendt có đồ thị li độ – thời gian để đọc A, T (bổ sung cho “đồ thị tạo ra bằng thí nghiệm” của yêu cầu cần đạt). mô phỏng Góc Lý Tin Con lắc có bản tiếng Việt, hai con lắc thả lệch nhau cho thấy độ lệch pha; con lắc đơn biên độ nhỏ mới gần đúng dao động điều hoà – dặn kéo góc nhỏ (≤ 10°). Không dùng video bài giảng của người khác. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

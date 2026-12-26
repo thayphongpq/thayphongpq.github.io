@@ -2832,16 +2832,12 @@ window.BAI_GIANG = {
      "Trước hết là một thí nghiệm thật: pin chanh."
     ],
     [
+     "Open the simulation on the slide. Predict first, then change one quantity at a time.",
+     "Mở mô phỏng ngay trên slide. Dự đoán trước, rồi thay đổi từng đại lượng một."
+    ],
+    [
      "Copper and zinc in lemon juice make a cell. The sensor reads its voltage.",
      "Đồng và kẽm trong nước chanh tạo thành một pin. Cảm biến đo hiệu điện thế của nó."
-    ],
-    [
-     "Now in the simulation, turn on the internal resistance and make the current larger. Watch the voltmeter.",
-     "Giờ trên mô phỏng, bật điện trở trong và tăng dòng điện. Quan sát vôn kế."
-    ],
-    [
-     "Finally, join the terminals with one wire. That is a short circuit – only in the simulation!",
-     "Cuối cùng, nối hai cực bằng một dây. Đó là đoản mạch – chỉ làm trên mô phỏng!"
     ]
    ],
    "hoiGV": [
@@ -2879,7 +2875,7 @@ window.BAI_GIANG = {
      "tải (thiết bị tiêu thụ)"
     ]
    ],
-   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng PhET Circuit Construction Kit: DC theo giáo án (khai thác PhET – 1.1.NC1c, “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; tên thanh trượt điện trở trong có thể khác giữa các phiên bản PhET (Battery Resistance hoặc Internal Resistance ở màn hình Lab). Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng Góc Lý Tin Circuit Construction Kit: DC theo giáo án (khai thác mô phỏng Góc Lý Tin – 1.1.NC1c, “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; tên thanh trượt điện trở trong có thể khác giữa các phiên bản mô phỏng Góc Lý Tin (Battery Resistance hoặc Internal Resistance ở màn hình Lab). Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

@@ -2279,12 +2279,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "We cannot see real molecules, so we test the model with a simulation and a real model.",
-     "Ta không nhìn thấy phân tử thật, nên ta kiểm tra mô hình bằng một mô phỏng và một mô hình thật."
-    ],
-    [
      "Keep the volume constant and heat the gas. Watch the thermometer and the pressure gauge.",
      "Giữ thể tích không đổi và đun nóng khí. Quan sát nhiệt kế và áp kế."
+    ],
+    [
+     "Lighter molecules move faster at the same temperature.",
+     "Ở cùng nhiệt độ, phân tử nhẹ chuyển động nhanh hơn."
     ],
     [
      "Now double the number of particles at the same temperature. The pressure doubles.",
@@ -2344,7 +2344,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Slide thêm để kiểm chứng mô hình động học (Phụ lục I/III: năng lực số 5.2.NC1b – đánh giá dữ liệu từ mô phỏng va chạm phân tử). Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Số chỉ áp suất trong mô phỏng dao động – cho học sinh đọc giá trị trung bình; p tăng gấp đôi chỉ gần đúng. Video quay trên Trạm Vũ trụ Quốc tế (bi trong hộp mô phỏng phân tử khí); nếu thiếu giờ chỉ chiếu đoạn bi chuyển động khi lắc mạnh/nhẹ. Không có mạng: dùng hình slide 15 và bảng slide 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm để kiểm chứng mô hình động học (Phụ lục I/III: năng lực số 5.2.NC1b – đánh giá dữ liệu từ mô phỏng va chạm phân tử). Cần mạng: mô phỏng Góc Lý Tin bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Số chỉ áp suất trong mô phỏng dao động – cho học sinh đọc giá trị trung bình; p tăng gấp đôi chỉ gần đúng. Video quay trên Trạm Vũ trụ Quốc tế (bi trong hộp mô phỏng phân tử khí); nếu thiếu giờ chỉ chiếu đoạn bi chuyển động khi lắc mạnh/nhẹ. Không có mạng: dùng hình slide 15 và bảng slide 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

@@ -2092,12 +2092,12 @@ window.BAI_GIANG = {
      "Cùng xem các sóng điện từ khác nhau tác động lên phân tử thế nào."
     ],
     [
-     "Microwaves make water molecules rotate. Infrared makes molecules vibrate.",
-     "Vi ba làm phân tử nước quay. Hồng ngoại làm phân tử dao động."
+     "Longer wavelength means lower frequency.",
+     "Bước sóng dài hơn thì tần số thấp hơn."
     ],
     [
-     "Ultraviolet can break ozone molecules apart. That is how the ozone layer protects us.",
-     "Tử ngoại có thể tách phân tử ozone. Đó là cách tầng ozone bảo vệ chúng ta."
+     "Microwaves make water molecules rotate. Infrared makes molecules vibrate.",
+     "Vi ba làm phân tử nước quay. Hồng ngoại làm phân tử dao động."
     ],
     [
      "Now look at the remote control through your phone camera.",
@@ -2148,7 +2148,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Phần thêm (yêu cầu mới: mỗi bài một góc thí nghiệm). Liên kết kiểm 14/12/2026 bằng trình duyệt. PhET “Phân tử và ánh sáng” có giao diện tiếng Việt (locale=vi), nối trước với mục II (vi ba, hồng ngoại, tử ngoại, tầng ozone – câu hỏi SGK tr.46). Walter Fendt minh hoạ E⃗ ⊥ B⃗ ⊥ v⃗. Không có mạng: chỉ làm phần soi điều khiển bằng camera (một số camera trước của iPhone lọc hồng ngoại – dùng camera sau hoặc điện thoại Android). Thiếu giờ có thể bỏ slide này, chuyển phần camera sang slide 14. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (yêu cầu mới: mỗi bài một góc thí nghiệm). Liên kết kiểm 14/12/2026 bằng trình duyệt. mô phỏng Góc Lý Tin “Phân tử và ánh sáng” có giao diện tiếng Việt (locale=vi), nối trước với mục II (vi ba, hồng ngoại, tử ngoại, tầng ozone – câu hỏi SGK tr.46). Walter Fendt minh hoạ E⃗ ⊥ B⃗ ⊥ v⃗. Không có mạng: chỉ làm phần soi điều khiển bằng camera (một số camera trước của iPhone lọc hồng ngoại – dùng camera sau hoặc điện thoại Android). Thiếu giờ có thể bỏ slide này, chuyển phần camera sang slide 14. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

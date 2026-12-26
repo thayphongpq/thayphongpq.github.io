@@ -2347,16 +2347,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's check our model with a simulation and a real experiment.",
-     "Cùng kiểm chứng mô hình bằng một mô phỏng và một thí nghiệm thật."
-    ],
-    [
-     "In the simulation, click solid, liquid and gas. Watch how far apart the molecules are and how they move.",
-     "Trong mô phỏng, bấm rắn, lỏng, khí. Quan sát các phân tử cách nhau bao xa và chuyển động thế nào."
-    ],
-    [
      "Now heat the water. The molecules move faster, and the temperature goes up.",
      "Bây giờ đun nóng nước. Các phân tử chuyển động nhanh hơn và nhiệt độ tăng."
+    ],
+    [
+     "Watch how the particles move in each state.",
+     "Quan sát cách các hạt chuyển động ở mỗi thể."
     ],
     [
      "In the video, the bright dots are smoke particles. Air molecules are too small to see, but they push the smoke particles around.",
@@ -2412,7 +2408,7 @@ window.BAI_GIANG = {
      "nhiệt kế"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể, năng lực số 1.1.NC1a – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 21. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể, năng lực số 1.1.NC1a – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 21. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

@@ -2477,12 +2477,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Now let's check what we found with a simulation and a real video.",
-     "Bây giờ ta kiểm chứng điều đã tìm ra bằng một mô phỏng và một video thật."
-    ],
-    [
      "First, predict: what happens if the magnet moves faster?",
      "Trước hết, hãy dự đoán: nam châm chuyển động nhanh hơn thì sao?"
+    ],
+    [
+     "Double one thing at a time and record the peak e.m.f.",
+     "Mỗi lần gấp đôi một đại lượng và ghi suất điện động lớn nhất."
     ],
     [
      "Look at the voltmeter. When the magnet stops, the reading goes back to zero.",
@@ -2542,7 +2542,7 @@ window.BAI_GIANG = {
      "bóng đèn"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm) sau hoạt động tìm mô phỏng ở slide 13 – yêu cầu cần đạt “tiến hành thí nghiệm đơn giản minh hoạ hiện tượng cảm ứng điện từ” (Phụ lục I) và năng lực số 1.1.NC1b. Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Thí nghiệm thật với điện kế (slide 11) vẫn là chính; mô phỏng và video dùng khi thiếu dụng cụ hoặc để chiếu cho cả lớp. Không có mạng: bỏ qua slide này. Thầy xem trước video để chọn đoạn chiếu (khoảng 2–3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (góc thí nghiệm) sau hoạt động tìm mô phỏng ở slide 13 – yêu cầu cần đạt “tiến hành thí nghiệm đơn giản minh hoạ hiện tượng cảm ứng điện từ” (Phụ lục I) và năng lực số 1.1.NC1b. Cần mạng: “↗ Mở tab mới” (mô phỏng Góc Lý Tin) và “▶ Mở ngay trên slide” (video). Thí nghiệm thật với điện kế (slide 11) vẫn là chính; mô phỏng và video dùng khi thiếu dụng cụ hoặc để chiếu cho cả lớp. Không có mạng: bỏ qua slide này. Thầy xem trước video để chọn đoạn chiếu (khoảng 2–3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

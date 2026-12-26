@@ -1950,7 +1950,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; cá nhân rồi trao đổi cặp — Ví dụ 1, 2 lấy từ trang tóm tắt bai/vl11-b19-the-nang-dien.json (đã tính lại: 4·10⁻⁴ J; −1,6·10⁻¹⁸ J). Câu hỏi nhanh là Câu 1 luyện tập trong PowerPoint của thầy (đáp án D). Phương án B “qEd·cosα” là bẫy: d đã là hình chiếu nên không nhân thêm cosα."
   },
   {
-   "them": true,
    "phut": 7,
    "hd": {
     "vi": "Tiết 1 · HĐ3.1. Luyện tập về công của lực điện",
@@ -1964,28 +1963,24 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Điện tích và điện trường (PhET Charges and Fields)",
-       "en": "Charges and Fields (PhET)"
+       "vi": "Thế năng điện và điện thế (mô phỏng của Góc Lý Tin)",
+       "en": "Electric potential energy and potential (Góc Lý Tin simulation)"
       },
-      "url": "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html?locale=en",
-      "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-      "kiem": "14/12/2026: mở bằng trình duyệt, trang tải được, tiêu đề “Charges and Fields 1.0.69”",
+      "url": "../mo-phong/vl11-dien-the.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; U = 100 V, x_M = 2 cm, x_N = 8 cm, q = 2 µC cho A_MN = 120 µJ",
       "ds": [
        {
-        "vi": "Kéo một hàng điện tích +1 nC xếp sát nhau ở trên và một hàng −1 nC ở dưới (giống hai bản tụ). Bật “Electric Field”: giữa hai hàng, các mũi tên gần như song song, cùng chiều – điện trường gần đều.",
-        "en": "Drag a row of +1 nC charges close together at the top and a row of −1 nC charges at the bottom (like two plates). Turn on “Electric Field”: between the rows the arrows are almost parallel and in the same direction – a nearly uniform field."
+        "vi": "Đặt U = 100 V, x_M = 2 cm, x_N = 8 cm, q = 2 µC. Ghi V_M, V_N và A_MN với ba kiểu đường đi.",
+        "en": "Set U = 100 V, x_M = 2 cm, x_N = 8 cm, q = 2 µC. Record V_M, V_N and A_MN for the three paths."
        },
        {
-        "vi": "Kéo cảm biến điện thế (voltage sensor) tới một điểm M, bấm nút bút chì để vẽ đường đẳng thế qua M. Đưa cảm biến dọc đường này: số chỉ không đổi – điện tích đi dọc đường này thì lực điện không sinh công.",
-        "en": "Drag the voltage sensor to a point M and press the pencil button to draw the equipotential line through M. Move the sensor along this line: the reading stays the same – a charge moving along it gets no work from the electric force."
+        "vi": "Đổi q = −2 µC: dấu của công thay đổi thế nào?",
+        "en": "Set q = −2 µC: how does the sign of the work change?"
        },
        {
-        "vi": "Đưa cảm biến từ điểm M tới điểm N theo hai đường khác nhau: số chỉ tại N luôn như nhau – năng lượng của điện tích chỉ phụ thuộc vị trí (Bài 20 sẽ học: W = qV).",
-        "en": "Move the sensor from M to N along two different routes: the reading at N is always the same – the charge's energy depends only on its position (Lesson 20: W = qV)."
-       },
-       {
-        "vi": "Nhận xét: càng gần hàng điện tích dương, số chỉ càng lớn – điện tích dương ở đó có thế năng lớn hơn, giống vật ở cao.",
-        "en": "Notice: closer to the positive row the reading is larger – a positive charge there has more potential energy, like an object placed higher up."
+        "vi": "Đổi U = 200 V: V_M, V_N, A_MN thay đổi thế nào?",
+        "en": "Set U = 200 V: how do V_M, V_N and A_MN change?"
        }
       ]
      }
@@ -2024,12 +2019,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's use a virtual lab. We build two rows of charges like two plates.",
-     "Cùng dùng phòng thí nghiệm ảo. Ta xếp hai hàng điện tích giống hai bản."
-    ],
-    [
      "The sensor reading depends only on where it is, not on the route we take.",
      "Số chỉ cảm biến chỉ phụ thuộc vị trí, không phụ thuộc đường ta đưa tới."
+    ],
+    [
+     "The work is the same for every path.",
+     "Công như nhau với mọi đường đi."
     ],
     [
      "Energy that depends only on position is potential energy.",
@@ -2075,7 +2070,7 @@ window.BAI_GIANG = {
      "lộ trình, đường đi"
     ]
    ],
-   "meo": "Năng lực số 1.1.NC1b (Phụ lục III: đánh giá video/tài liệu mô phỏng sự dịch chuyển của điện tích để rút ra cách xác định thế năng). PhET Charges and Fields có cảm biến điện thế (V) và nút vẽ đường đẳng thế; điện thế là nội dung Bài 20 – ở đây chỉ dùng để thấy “năng lượng phụ thuộc vị trí”. Không có mạng: bỏ qua slide này, dùng hình slide 7. Liên kết đã kiểm tra 14/12/2026."
+   "meo": "Năng lực số 1.1.NC1b (Phụ lục III: đánh giá video/tài liệu mô phỏng sự dịch chuyển của điện tích để rút ra cách xác định thế năng). mô phỏng Góc Lý Tin Charges and Fields có cảm biến điện thế (V) và nút vẽ đường đẳng thế; điện thế là nội dung Bài 20 – ở đây chỉ dùng để thấy “năng lượng phụ thuộc vị trí”. Không có mạng: bỏ qua slide này, dùng hình slide 7. Liên kết đã kiểm tra 14/12/2026. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide)."
   },
   {
    "phut": 8,

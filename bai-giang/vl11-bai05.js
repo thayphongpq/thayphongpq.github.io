@@ -2090,12 +2090,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's watch the energy bars in a virtual lab.",
-     "Cùng quan sát các cột năng lượng trong phòng thí nghiệm ảo."
-    ],
-    [
      "The kinetic energy bar and the potential energy bar go up and down.",
      "Cột động năng và cột thế năng lên xuống."
+    ],
+    [
+     "Look at the total energy column.",
+     "Nhìn cột tổng năng lượng."
     ],
     [
      "But the total bar stays the same when there is no friction.",
@@ -2155,7 +2155,7 @@ window.BAI_GIANG = {
      "tổng"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu thí nghiệm (14/12/2026): PPT của thầy có câu “Từ thí nghiệm mô phỏng và đồ thị Hình 5.1…” nhưng không kèm mô phỏng. Hai mô phỏng PhET miễn phí, cần mạng (“▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”). Gắn năng lực số 1.1.NC1b (đánh giá dữ liệu mô phỏng so với lí thuyết) và AI – NLd (kiểm thử, điều chỉnh tham số). Không có mạng: dùng con lắc thật và hình slide 10–9. Bật lại ma sát là cầu nối sang Bài 6 (dao động tắt dần). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm theo yêu cầu thí nghiệm (14/12/2026): PPT của thầy có câu “Từ thí nghiệm mô phỏng và đồ thị Hình 5.1…” nhưng không kèm mô phỏng. Hai mô phỏng Góc Lý Tin miễn phí, cần mạng (“▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”). Gắn năng lực số 1.1.NC1b (đánh giá dữ liệu mô phỏng so với lí thuyết) và AI – NLd (kiểm thử, điều chỉnh tham số). Không có mạng: dùng con lắc thật và hình slide 10–9. Bật lại ma sát là cầu nối sang Bài 6 (dao động tắt dần). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

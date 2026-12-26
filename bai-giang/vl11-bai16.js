@@ -1835,12 +1835,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "No equipment? Let's use a virtual lab.",
-     "Không có dụng cụ? Ta dùng phòng thí nghiệm ảo."
-    ],
-    [
      "Rub the balloon on the sweater. Watch the little minus signs move.",
      "Cọ bóng lên áo len. Quan sát các dấu trừ nhỏ di chuyển."
+    ],
+    [
+     "Change one quantity at a time.",
+     "Mỗi lần đổi một đại lượng."
     ],
     [
      "Electrons move, protons stay. That is how objects become charged.",
@@ -1887,7 +1887,7 @@ window.BAI_GIANG = {
      "tĩnh điện"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng PhET thay thế khi thiếu dụng cụ hoặc trời ẩm; gắn năng lực số 1.1.NC1b (tìm kiếm, lọc hình ảnh/video/mô phỏng về hút – đẩy). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi trong đường dẫn. Thiếu giờ: GV chỉ biểu diễn bước 2 và 4 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (14/12/2026): mô phỏng Góc Lý Tin thay thế khi thiếu dụng cụ hoặc trời ẩm; gắn năng lực số 1.1.NC1b (tìm kiếm, lọc hình ảnh/video/mô phỏng về hút – đẩy). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi trong đường dẫn. Thiếu giờ: GV chỉ biểu diễn bước 2 và 4 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

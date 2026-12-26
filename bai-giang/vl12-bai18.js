@@ -1993,12 +1993,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's test our ideas: first a transformer in a simulation, then eddy currents in a real experiment.",
-     "Cùng kiểm tra: trước là máy biến áp trong mô phỏng, sau là dòng Foucault trong thí nghiệm thật."
-    ],
-    [
      "With a battery and nothing moving, the bulb stays off. With AC, the bulb lights.",
      "Với pin và không có gì chuyển động, đèn không sáng. Với dòng xoay chiều, đèn sáng."
+    ],
+    [
+     "Record the output voltage for each number of turns.",
+     "Ghi điện áp ra cho mỗi số vòng."
     ],
     [
      "The aluminium sheet is not magnetic, but it still stops quickly between the magnet poles.",
@@ -2049,7 +2049,7 @@ window.BAI_GIANG = {
      "rãnh, khe"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm, bài chỉ có 1 tiết) – minh hoạ HĐ2 tr78 (vì sao có u₂), máy biến áp chỉ hoạt động với dòng xoay chiều, sạc không dây và phanh điện từ của phụ lục. Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Thầy chạy thử trước màn hình Transformer (tên nút, thanh số vòng có thể khác chút) và xem trước video để chọn đoạn chiếu. Video chỉ có tấm nhôm liền; câu tấm có rãnh là câu dự đoán, đáp án theo lí thuyết (rãnh cản dòng Foucault). Có thể dùng thay khi thiếu giờ ở slide 11. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (góc thí nghiệm, bài chỉ có 1 tiết) – minh hoạ HĐ2 tr78 (vì sao có u₂), máy biến áp chỉ hoạt động với dòng xoay chiều, sạc không dây và phanh điện từ của phụ lục. Cần mạng: “↗ Mở tab mới” (mô phỏng Góc Lý Tin) và “▶ Mở ngay trên slide” (video). Thầy chạy thử trước màn hình Transformer (tên nút, thanh số vòng có thể khác chút) và xem trước video để chọn đoạn chiếu. Video chỉ có tấm nhôm liền; câu tấm có rãnh là câu dự đoán, đáp án theo lí thuyết (rãnh cản dòng Foucault). Có thể dùng thay khi thiếu giờ ở slide 11. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 2,

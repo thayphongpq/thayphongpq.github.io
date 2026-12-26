@@ -1854,12 +1854,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "No equipment? Let's use a virtual lab.",
-     "Không có dụng cụ? Ta dùng phòng thí nghiệm ảo."
-    ],
-    [
      "Put the ammeter in series, then change the resistance. Watch the bulb.",
      "Mắc ampe kế nối tiếp, rồi thay đổi điện trở. Quan sát bóng đèn."
+    ],
+    [
+     "The electrons drift very slowly.",
+     "Electron trôi rất chậm."
     ],
     [
      "Now watch a real ammeter in a real lab.",
@@ -1901,7 +1901,7 @@ window.BAI_GIANG = {
      "ảo"
     ]
    ],
-   "meo": "Slide thêm: mô phỏng PhET Circuit Construction Kit: DC theo giáo án (1.1.NC1a – lắp mạch ảo y như thí nghiệm khi không có điều kiện thực hành) và trang tóm tắt; có bản tiếng Việt (đổi locale=vi). Video iXxlM9pS_lw: chỉ kiểm tra được tiêu đề và kênh qua oEmbed, chưa xem nội dung – thầy xem trước để chọn đoạn đo dòng điện bằng ampe kế (video nói tiếng Anh, có cả vôn kế và mạch song song). Không có mạng: bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm: mô phỏng Góc Lý Tin Circuit Construction Kit: DC theo giáo án (1.1.NC1a – lắp mạch ảo y như thí nghiệm khi không có điều kiện thực hành) và trang tóm tắt; có bản tiếng Việt (đổi locale=vi). Video iXxlM9pS_lw: chỉ kiểm tra được tiêu đề và kênh qua oEmbed, chưa xem nội dung – thầy xem trước để chọn đoạn đo dòng điện bằng ampe kế (video nói tiếng Anh, có cả vôn kế và mạch song song). Không có mạng: bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

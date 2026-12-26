@@ -1688,12 +1688,12 @@ window.BAI_GIANG = {
      "Lần đầu, buồng còn không khí. Sau đó không khí được hút hết."
     ],
     [
-     "Predict what will happen before each drop.",
-     "Hãy dự đoán điều sẽ xảy ra trước mỗi lần thả."
+     "Drop the ball and read the timer.",
+     "Thả bi và đọc đồng hồ."
     ],
     [
-     "In the simulation, we switch air resistance off and on and compare the two paths.",
-     "Trong mô phỏng, chúng ta tắt rồi bật lực cản không khí và so sánh hai quỹ đạo."
+     "Predict what will happen before each drop.",
+     "Hãy dự đoán điều sẽ xảy ra trước mỗi lần thả."
     ]
    ],
    "hoiGV": [
@@ -1740,7 +1740,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm, đặt ngay sau phần ống Newton (SGK: sự rơi trong không khí và trong chân không, Phụ lục I: “qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”, năng lực số 1.2.NC1a – dùng mô phỏng, video). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc mở mô phỏng PhET. Không có mạng: dùng hình ống Newton (slide 7) và thí nghiệm tờ giấy (slide 6). Video quay tại buồng chân không của NASA (Mỹ). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm, đặt ngay sau phần ống Newton (SGK: sự rơi trong không khí và trong chân không, Phụ lục I: “qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”, năng lực số 1.2.NC1a – dùng mô phỏng, video). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc mở mô phỏng Góc Lý Tin. Không có mạng: dùng hình ống Newton (slide 7) và thí nghiệm tờ giấy (slide 6). Video quay tại buồng chân không của NASA (Mỹ). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

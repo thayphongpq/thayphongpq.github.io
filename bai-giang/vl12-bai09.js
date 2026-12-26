@@ -2638,16 +2638,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "No apparatus? We can use a virtual lab and a real video.",
-     "Không có dụng cụ? Ta dùng phòng thí nghiệm ảo và một video thật."
+     "Read the gauge carefully. Write the reading and its uncertainty.",
+     "Đọc áp kế cẩn thận. Ghi số đo kèm sai số."
     ],
     [
-     "Keep the temperature constant. Make the box narrower and read the pressure.",
-     "Giữ nhiệt độ không đổi. Thu hẹp hộp và đọc áp suất."
-    ],
-    [
-     "Multiply the pressure by the width each time. What do you notice?",
-     "Mỗi lần nhân áp suất với bề rộng. Em nhận thấy gì?"
+     "The smallest division is zero point one times ten to the five pascals.",
+     "Độ chia nhỏ nhất là 0,1·10⁵ Pa."
     ],
     [
      "In the video, pause at each reading and write down V and p.",
@@ -2655,11 +2651,6 @@ window.BAI_GIANG = {
     ]
    ],
    "hoiGV": [
-    [
-     "Why can we use the width instead of the volume in the simulation?",
-     "Vì sao trong mô phỏng có thể dùng bề rộng thay cho thể tích?",
-     "The height and depth of the box do not change, so V is proportional to the width (chiều cao, chiều sâu không đổi nên V tỉ lệ với bề rộng)."
-    ],
     [
      "Why do we wait before reading the pressure?",
      "Vì sao phải đợi rồi mới đọc áp suất?",
@@ -2688,22 +2679,12 @@ window.BAI_GIANG = {
      "phòng thí nghiệm ảo"
     ],
     [
-     "width",
-     "/wɪdθ/",
-     "bề rộng"
-    ],
-    [
-     "handle",
-     "/ˈhændl/",
-     "tay cầm"
-    ],
-    [
      "pause",
      "/pɔːz/",
      "tạm dừng"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 1.3.NC1b (môi trường thí nghiệm ảo). Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 17 và khớp hàm slide 18. Thiếu giờ: chỉ xem video, ghi 3 cặp số. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 1.3.NC1b (môi trường thí nghiệm ảo). Cần mạng: mô phỏng Góc Lý Tin “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 17 và khớp hàm slide 18. Thiếu giờ: chỉ xem video, ghi 3 cặp số. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

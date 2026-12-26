@@ -2417,12 +2417,12 @@ window.BAI_GIANG = {
      "Trước hết là một thử nghiệm thật: ba loại bóng đèn đặt cạnh nhau."
     ],
     [
-     "Read the watts on each bulb. Is the light the same?",
-     "Đọc số oát trên mỗi bóng. Ánh sáng có như nhau không?"
+     "Record the time when the water starts to boil.",
+     "Ghi thời gian khi nước bắt đầu sôi."
     ],
     [
-     "Now in the simulation, measure U and I. Then multiply: P equals U I.",
-     "Giờ trên mô phỏng, đo U và I. Rồi nhân lại: P = UI."
+     "Read the watts on each bulb. Is the light the same?",
+     "Đọc số oát trên mỗi bóng. Ánh sáng có như nhau không?"
     ],
     [
      "Two bulbs in series are dim. Two bulbs in parallel are bright. Why?",
@@ -2464,7 +2464,7 @@ window.BAI_GIANG = {
      "nối tiếp / song song"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng PhET Circuit Construction Kit: DC (1.1.NC1a – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần PhET chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng Góc Lý Tin Circuit Construction Kit: DC (1.1.NC1a – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần mô phỏng Góc Lý Tin chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

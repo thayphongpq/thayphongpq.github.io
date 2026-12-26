@@ -2114,12 +2114,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Now let's watch a generator at work: first a simulation, then a real one.",
-     "Bây giờ ta xem máy phát hoạt động: trước là mô phỏng, sau là máy thật."
-    ],
-    [
      "Predict first: what happens if the magnet spins faster?",
      "Dự đoán trước: nam châm quay nhanh hơn thì sao?"
+    ],
+    [
+     "A generator turns a coil in a magnetic field to make electricity.",
+     "Máy phát điện quay khung dây trong từ trường để tạo ra điện."
     ],
     [
      "The needle swings left and right. The current changes direction again and again.",
@@ -2132,6 +2132,11 @@ window.BAI_GIANG = {
    ],
    "hoiGV": [
     [
+     "Why does a clay pot not heat up?",
+     "Vì sao nồi đất không nóng?",
+     "Đất không dẫn điện nên không có dòng điện cảm ứng; nhôm mỏng dẫn điện quá tốt, không từ tính nên nóng rất kém."
+    ],
+    [
      "Why does the needle swing to both sides?",
      "Vì sao kim lắc về cả hai phía?",
      "The current changes direction twice in each turn (dòng điện đổi chiều hai lần trong mỗi vòng quay)."
@@ -2140,11 +2145,6 @@ window.BAI_GIANG = {
      "What happens to the frequency when the magnet spins faster?",
      "Tần số thay đổi thế nào khi nam châm quay nhanh hơn?",
      "It increases: f = ω/2π (tần số tăng)."
-    ],
-    [
-     "Which type of generator is the PhET model, first or second?",
-     "Mô hình PhET là máy phát cách thứ nhất hay thứ hai?",
-     "The second type: the magnet turns and the coil stays still (cách thứ hai)."
     ]
    ],
    "lenh": [
@@ -2179,7 +2179,7 @@ window.BAI_GIANG = {
      "bộ chỉ thị"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 1.2.NC1a (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Mô phỏng PhET có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 1.2.NC1a (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (mô phỏng Góc Lý Tin) và “▶ Mở ngay trên slide” (video). Mô phỏng mô phỏng Góc Lý Tin có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 8,

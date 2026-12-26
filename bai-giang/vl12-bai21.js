@@ -1737,12 +1737,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's test the two models of the atom in a simulation.",
-     "Cùng kiểm tra hai mô hình nguyên tử bằng mô phỏng."
-    ],
-    [
      "In the plum pudding model, the alpha particles hardly change direction.",
      "Với mô hình bánh pudding, các hạt alpha hầu như không đổi hướng."
+    ],
+    [
+     "Isotopes have the same number of protons.",
+     "Các đồng vị có cùng số proton."
     ],
     [
      "In Rutherford's model, a particle that comes very close to the nucleus bounces back.",
@@ -1788,7 +1788,7 @@ window.BAI_GIANG = {
      "buồng chân không"
     ]
    ],
-   "meo": "Slide thêm (5–8 phút) để kiểm chứng kết luận của mục I và đáp ứng năng lực số 1.1.NC1b, NLc (dùng phần mềm mô phỏng). PhET mở nhúng trong trang trình chiếu; video thật mở qua YouTube (bản nhúng không cookie). Không có mạng: dùng lại Hình ở slide 6–7 và mô tả kết quả bằng lời. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (5–8 phút) để kiểm chứng kết luận của mục I và đáp ứng năng lực số 1.1.NC1b, NLc (dùng phần mềm mô phỏng). mô phỏng Góc Lý Tin mở nhúng trong trang trình chiếu; video thật mở qua YouTube (bản nhúng không cookie). Không có mạng: dùng lại Hình ở slide 6–7 và mô tả kết quả bằng lời. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

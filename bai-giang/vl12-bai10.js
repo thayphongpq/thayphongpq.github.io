@@ -2170,16 +2170,16 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Now let's check Charles's law with a simulation and a real video.",
-     "Bây giờ ta kiểm chứng định luật Charles bằng một mô phỏng và một video thật."
-    ],
-    [
-     "In the simulation, we hold the pressure constant and let the volume change.",
-     "Trong mô phỏng, ta giữ áp suất không đổi và để thể tích thay đổi."
-    ],
-    [
      "Predict first: if the absolute temperature goes up by half, what happens to the volume?",
      "Dự đoán trước: nếu nhiệt độ tuyệt đối tăng thêm một nửa thì thể tích thế nào?"
+    ],
+    [
+     "Read the gauge carefully. Write the reading and its uncertainty.",
+     "Đọc áp kế cẩn thận. Ghi số đo kèm sai số."
+    ],
+    [
+     "The smallest division is zero point one times ten to the five pascals.",
+     "Độ chia nhỏ nhất là 0,1·10⁵ Pa."
     ],
     [
      "In the video, watch the piston when the syringe goes into hot water and then cold water.",
@@ -2232,14 +2232,9 @@ window.BAI_GIANG = {
      "hold constant",
      "/həʊld ˈkɒnstənt/",
      "giữ không đổi"
-    ],
-    [
-     "width",
-     "/wɪdθ/",
-     "bề rộng"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Trong PhET bề rộng hộp tỉ lệ với thể tích (chiều cao, chiều sâu không đổi), nên đọc bề rộng là đủ so sánh V; T đọc trên nhiệt kế của mô phỏng (K). Thầy nên thử trước thao tác Hold Constant → Pressure ↕V. Thầy xem trước video để chọn đoạn chiếu (mới kiểm tra tiêu đề và kênh qua oEmbed); nếu thiếu giờ chỉ chiếu đoạn nhúng nước nóng. Không có mạng: dùng Bảng kết quả slide 8. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật. Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Trong mô phỏng Góc Lý Tin bề rộng hộp tỉ lệ với thể tích (chiều cao, chiều sâu không đổi), nên đọc bề rộng là đủ so sánh V; T đọc trên nhiệt kế của mô phỏng (K). Thầy nên thử trước thao tác Hold Constant → Pressure ↕V. Thầy xem trước video để chọn đoạn chiếu (mới kiểm tra tiêu đề và kênh qua oEmbed); nếu thiếu giờ chỉ chiếu đoạn nhúng nước nóng. Không có mạng: dùng Bảng kết quả slide 8. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

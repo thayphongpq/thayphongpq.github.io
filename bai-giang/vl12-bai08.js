@@ -2303,12 +2303,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's test our model with a simulation and a real experiment.",
-     "Ta kiểm chứng mô hình bằng một mô phỏng và một thí nghiệm thật."
-    ],
-    [
      "Keep the temperature constant and halve the volume. Watch the pressure gauge.",
      "Giữ nhiệt độ không đổi và giảm thể tích một nửa. Quan sát đồng hồ áp suất."
+    ],
+    [
+     "Each particle wanders randomly.",
+     "Mỗi hạt đi lang thang ngẫu nhiên."
     ],
     [
      "The pressure about doubles, just as the model predicts.",
@@ -2363,7 +2363,7 @@ window.BAI_GIANG = {
      "giữ không đổi"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): mô phỏng kiểm chứng dự đoán slide 12 (giảm V một nửa, T không đổi → p tăng 2 lần – báo trước Bài 9) và video thật thay cho thí nghiệm Hình 8.1. Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Mô phỏng này cũng dùng cho hoạt động AI slide 15 (NLd). Không có mạng: dùng sơ đồ slide 7, 8, 10 và trò “học sinh đóng vai phân tử” (slide 14). Thiếu giờ: chỉ chạy mô phỏng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026): mô phỏng kiểm chứng dự đoán slide 12 (giảm V một nửa, T không đổi → p tăng 2 lần – báo trước Bài 9) và video thật thay cho thí nghiệm Hình 8.1. Cần mạng: mô phỏng Góc Lý Tin “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Mô phỏng này cũng dùng cho hoạt động AI slide 15 (NLd). Không có mạng: dùng sơ đồ slide 7, 8, 10 và trò “học sinh đóng vai phân tử” (slide 14). Thiếu giờ: chỉ chạy mô phỏng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

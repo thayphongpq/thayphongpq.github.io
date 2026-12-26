@@ -1636,12 +1636,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's test Galileo's idea with a simulation.",
-     "Chúng ta kiểm tra ý tưởng của Galilei bằng một mô phỏng."
-    ],
-    [
      "First, I set the friction to none. I push the crate, then I stop pushing.",
      "Trước tiên, thầy/cô đặt ma sát bằng không. Thầy/cô đẩy thùng hàng, rồi ngừng đẩy."
+    ],
+    [
+     "Open the simulation on the slide. Predict first, then change one quantity at a time.",
+     "Mở mô phỏng ngay trên slide. Dự đoán trước, rồi thay đổi từng đại lượng một."
     ],
     [
      "Look at the speed. It does not change. No force is needed to keep it moving.",
@@ -1696,7 +1696,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm: kiểm chứng thí nghiệm lí tưởng của Galilei (slide 7) trước khi phát biểu định luật 1. Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET nhúng được; video tiếng Anh, không phải video SGK – thầy/cô xem trước để chọn đoạn (chỉ kiểm tra được tiêu đề). Không có mạng: bỏ qua, làm thí nghiệm đẩy bút trên mặt bàn và mặt kính. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm: kiểm chứng thí nghiệm lí tưởng của Galilei (slide 7) trước khi phát biểu định luật 1. Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng mô phỏng Góc Lý Tin nhúng được; video tiếng Anh, không phải video SGK – thầy/cô xem trước để chọn đoạn (chỉ kiểm tra được tiêu đề). Không có mạng: bỏ qua, làm thí nghiệm đẩy bút trên mặt bàn và mặt kính. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

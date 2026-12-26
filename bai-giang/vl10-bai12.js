@@ -1986,16 +1986,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's test the two conclusions with a real video and a simulation.",
-     "Ta kiểm tra hai kết luận bằng một video thật và một mô phỏng."
-    ],
-    [
      "First, listen: one sound means both balls land together.",
      "Trước hết, lắng nghe: một tiếng nghĩa là hai bi chạm đất cùng lúc."
     ],
     [
-     "In the simulation, change only one quantity each time and compare with the formula.",
-     "Trong mô phỏng, mỗi lần chỉ thay đổi một đại lượng rồi so với công thức."
+     "Change only one quantity at a time.",
+     "Mỗi lần chỉ đổi một đại lượng."
     ]
    ],
    "hoiGV": [
@@ -2037,7 +2033,7 @@ window.BAI_GIANG = {
      "thước dây"
     ]
    ],
-   "meo": "Phần thêm (6 phút), dùng khi có mạng, đặt sau phần đề xuất thí nghiệm (slide 9). Video: bộ thí nghiệm rơi – ném ngang (tương ứng thí nghiệm hai viên bi ở slide 6); đã kiểm tra tiêu đề qua oEmbed, chưa xem được nội dung và thời lượng – nên xem trước. Mô phỏng PhET Projectile Motion: số dự đoán đã tính với g = 9,81 m/s² (t = √(2H/g): H = 10 m → 1,428 s; H = 5 m → 1,010 s; L = v₀t: 14,28; 21,42; 28,56; 15,14 m). Tên nút và vị trí điều khiển trong mô phỏng (Intro/Lab, thước dây, đổi khối lượng) nên mở thử trước khi dạy. Không có mạng: làm thí nghiệm HĐ 1, HĐ 2 trên bàn giáo viên như slide 9. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (6 phút), dùng khi có mạng, đặt sau phần đề xuất thí nghiệm (slide 9). Video: bộ thí nghiệm rơi – ném ngang (tương ứng thí nghiệm hai viên bi ở slide 6); đã kiểm tra tiêu đề qua oEmbed, chưa xem được nội dung và thời lượng – nên xem trước. Mô phỏng mô phỏng Góc Lý Tin Projectile Motion: số dự đoán đã tính với g = 9,81 m/s² (t = √(2H/g): H = 10 m → 1,428 s; H = 5 m → 1,010 s; L = v₀t: 14,28; 21,42; 28,56; 15,14 m). Tên nút và vị trí điều khiển trong mô phỏng (Intro/Lab, thước dây, đổi khối lượng) nên mở thử trước khi dạy. Không có mạng: làm thí nghiệm HĐ 1, HĐ 2 trên bàn giáo viên như slide 9. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

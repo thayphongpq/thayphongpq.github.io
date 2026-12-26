@@ -2387,12 +2387,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's see the two ways to change internal energy in a simulation and a real experiment.",
-     "Cùng xem hai cách làm thay đổi nội năng qua mô phỏng và thí nghiệm thật."
-    ],
-    [
      "Push the wall in quickly. The gas receives work, and its temperature goes up.",
      "Đẩy nhanh thành bình vào. Khí nhận công và nhiệt độ tăng lên."
+    ],
+    [
+     "Positive means energy goes into the gas.",
+     "Dấu dương nghĩa là năng lượng đi vào khí."
     ],
     [
      "Now keep the volume fixed and heat the gas. The temperature also goes up.",
@@ -2452,7 +2452,7 @@ window.BAI_GIANG = {
      "ống nghiệm"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng hai cách làm biến đổi nội năng (Phụ lục I: thực hiện được thí nghiệm, nêu mối liên hệ nội năng – năng lượng phân tử). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Hoạt động ống nghiệm – nút bấc là Hoạt động SGK tr.11 (câu 1, 2a–2c): nếu có dụng cụ, GV làm biểu diễn (đeo kính, hướng miệng ống ra chỗ trống, không đậy quá chặt). Không có mạng: dùng hai thí nghiệm slide 10, 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng hai cách làm biến đổi nội năng (Phụ lục I: thực hiện được thí nghiệm, nêu mối liên hệ nội năng – năng lượng phân tử). Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Hoạt động ống nghiệm – nút bấc là Hoạt động SGK tr.11 (câu 1, 2a–2c): nếu có dụng cụ, GV làm biểu diễn (đeo kính, hướng miệng ống ra chỗ trống, không đậy quá chặt). Không có mạng: dùng hai thí nghiệm slide 10, 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

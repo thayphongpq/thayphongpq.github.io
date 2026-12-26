@@ -1941,6 +1941,10 @@ window.BAI_GIANG = {
      "Công suất cho biết mỗi giây có bao nhiêu năng lượng được chuyển hoá."
     ],
     [
+     "Record the time and the work for each pull.",
+     "Ghi thời gian và công cho mỗi lần kéo."
+    ],
+    [
      "More water each second gives more energy each second, so the bulb is brighter.",
      "Mỗi giây nhiều nước hơn thì mỗi giây nhiều năng lượng hơn, nên đèn sáng hơn."
     ],
@@ -2002,7 +2006,7 @@ window.BAI_GIANG = {
      "đồng hồ bấm giây"
     ]
    ],
-   "meo": "Slide thêm, nối khái niệm công suất (công/năng lượng trong một đơn vị thời gian) với thí nghiệm. Mô phỏng: quan sát định tính, chưa đo số; tên nút theo giao diện PhET hiện tại, thầy/cô mở thử trước. Video chỉ kiểm tra được tiêu đề (oEmbed): thầy/cô xem trước. Video tiếng Anh: có thể tắt tiếng và tự thuyết minh. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Không có mạng: bỏ qua, dùng luôn hoạt động đo leo cầu thang ở slide 16. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm, nối khái niệm công suất (công/năng lượng trong một đơn vị thời gian) với thí nghiệm. Mô phỏng: quan sát định tính, chưa đo số; tên nút theo giao diện mô phỏng Góc Lý Tin hiện tại, thầy/cô mở thử trước. Video chỉ kiểm tra được tiêu đề (oEmbed): thầy/cô xem trước. Video tiếng Anh: có thể tắt tiếng và tự thuyết minh. Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Không có mạng: bỏ qua, dùng luôn hoạt động đo leo cầu thang ở slide 16. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

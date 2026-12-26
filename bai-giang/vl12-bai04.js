@@ -2690,12 +2690,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "First, let's heat water and olive oil in a simulation.",
-     "Trước hết, ta đun nước và dầu ô liu trong một mô phỏng."
-    ],
-    [
      "The two burners give the same heat. Watch the thermometers.",
      "Hai bếp cung cấp nhiệt như nhau. Quan sát các nhiệt kế."
+    ],
+    [
+     "Read the time at the start and end of each sloping part.",
+     "Đọc thời gian ở đầu và cuối mỗi đoạn dốc."
     ],
     [
      "Then we watch a real practical. Look at how they measure the energy and the temperature.",
@@ -2750,7 +2750,7 @@ window.BAI_GIANG = {
      "môi trường xung quanh"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để học sinh thấy hiện tượng trước rồi đối chiếu với thực hành SGK (Phụ lục I: đo được nhiệt dung riêng bằng dụng cụ thực hành). Cần mạng: mô phỏng PhET nhúng ngay trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video tiếng Anh, dùng jun kế (joulemeter) thay cho oát kế: nhắc học sinh năng lượng điện A = P·τ = U·I·τ. Thầy nên xem trước video để chọn đoạn (bd/kt) cho vừa giờ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để học sinh thấy hiện tượng trước rồi đối chiếu với thực hành SGK (Phụ lục I: đo được nhiệt dung riêng bằng dụng cụ thực hành). Cần mạng: mô phỏng Góc Lý Tin nhúng ngay trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video tiếng Anh, dùng jun kế (joulemeter) thay cho oát kế: nhắc học sinh năng lượng điện A = P·τ = U·I·τ. Thầy nên xem trước video để chọn đoạn (bd/kt) cho vừa giờ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 3,

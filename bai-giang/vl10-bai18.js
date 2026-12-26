@@ -2616,12 +2616,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's check what we learnt with a simulation and a real video.",
-     "Chúng ta kiểm chứng điều vừa học bằng một mô phỏng và một video thật."
-    ],
-    [
      "Push the crate a little harder each time. It does not move at first.",
      "Đẩy thùng mạnh dần. Lúc đầu thùng không chuyển động."
+    ],
+    [
+     "Below a certain angle, the block does not move. That is static friction.",
+     "Dưới một góc nhất định, khối gỗ không chuyển động. Đó là ma sát nghỉ."
     ],
     [
      "While it stays still, static friction is equal to the push.",
@@ -2675,7 +2675,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng PhET chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 8. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng mô phỏng Góc Lý Tin chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 8. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

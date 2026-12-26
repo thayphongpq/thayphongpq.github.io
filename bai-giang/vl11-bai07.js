@@ -2173,7 +2173,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc đồ thị từng bước; trao đổi cặp — Theo SGK Ví dụ 3 tr.29 (Hình 7.2, kí hiệu cơ năng W₀; đọc trang PDF 30: hai đường cắt nhau tại x = ±8 cm, mức W₀/2) và PPT (Hướng dẫn giải là ảnh). Đã tính lại 0,64 J; phần mở rộng A = 8√2 cm tự thêm. Gợi ý lớp khá trình bày bằng mẫu câu “From the graph, the two curves cross at …”."
   },
   {
-   "them": true,
    "phut": 4,
    "hd": {
     "vi": "Tiết 2 · HĐ3.2. Bài tập từ đồ thị",
@@ -2190,24 +2189,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Con lắc lò xo – màn hình Năng lượng (PhET, tiếng Việt)",
-          "en": "Masses and Springs – Energy screen (PhET)"
+          "vi": "Năng lượng trong dao động điều hoà (mô phỏng của Góc Lý Tin)",
+          "en": "Energy in SHM (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_all.html?locale=vi",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở trong trình duyệt, trang tải được, tiêu đề tiếng Việt “Con lắc lò xo”",
+         "url": "../mo-phong/vl11-nang-luong-dao-dong.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; k = 40 N/m, m = 0,4 kg, A = 5 cm cho W = 50 mJ",
          "ds": [
           {
-           "vi": "Chọn màn hình Năng lượng, treo vật, kéo xuống rồi thả; đặt ma sát bằng 0.",
-           "en": "Choose the Energy screen, hang a mass, pull it down and let go; set friction to zero."
+           "vi": "Đặt k = 40 N/m, m = 0,4 kg, A = 5 cm, tốc độ 0,1×. Bấm Ghi ở 5–6 thời điểm khác nhau, đọc x, v, Wđ, Wt.",
+           "en": "Set k = 40 N/m, m = 0.4 kg, A = 5 cm, speed 0.1×. Press Record at 5–6 moments; read x, v, Ek, Ep."
           },
           {
-           "vi": "Quan sát biểu đồ cột: động năng cao nhất khi vật qua VTCB, thế năng đàn hồi + trọng trường cao nhất ở biên; tổng (cơ năng) không đổi.",
-           "en": "Watch the bar chart: kinetic energy is greatest at equilibrium, elastic + gravitational potential energy is greatest at the extremes; the total (mechanical energy) stays the same."
+           "vi": "Quan sát cột Wđ + Wt.",
+           "en": "Look at the Ek + Ep column."
           },
           {
-           "vi": "Bật ma sát: cơ năng giảm dần, chuyển thành nhiệt (liên hệ Bài 6 – dao động tắt dần).",
-           "en": "Turn friction on: the mechanical energy decreases and becomes thermal energy (link to Lesson 6 – damped oscillations)."
+           "vi": "Đổi A = 10 cm: cơ năng thay đổi thế nào?",
+           "en": "Set A = 10 cm: how does the total change?"
           }
          ]
         }
@@ -2245,12 +2244,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's check our results with a simulation. Watch the energy bars.",
-     "Cùng kiểm chứng kết quả bằng mô phỏng. Quan sát các cột năng lượng."
-    ],
-    [
      "The kinetic energy bar grows as the mass moves towards equilibrium, but the total stays the same.",
      "Cột động năng cao dần khi vật về VTCB, nhưng tổng không đổi."
+    ],
+    [
+     "Look at the total energy column.",
+     "Nhìn cột tổng năng lượng."
     ],
     [
      "Now turn friction on. What happens to the total?",
@@ -2296,7 +2295,7 @@ window.BAI_GIANG = {
      "tổng"
     ]
    ],
-   "meo": "Phần thêm (PPT không có mô phỏng): hai mô phỏng PhET tiếng Việt, cần mạng. Năng lực số 3.2.NC1a: đọc số liệu năng lượng trên biểu đồ cột để kiểm tra kết quả Ví dụ 1b, Ví dụ 3. Thiếu giờ thì chỉ mở một mô phỏng (Con lắc lò xo) hoặc giao về nhà. Màn hình con lắc lò xo có cả thế năng trọng trường và thế năng đàn hồi – giải thích với học sinh: tổng thế năng so với vị trí cân bằng vẫn là ½kx²."
+   "meo": "Phần thêm (PPT không có mô phỏng): hai mô phỏng Góc Lý Tin tiếng Việt, cần mạng. Năng lực số 3.2.NC1a: đọc số liệu năng lượng trên biểu đồ cột để kiểm tra kết quả Ví dụ 1b, Ví dụ 3. Thiếu giờ thì chỉ mở một mô phỏng (Con lắc lò xo) hoặc giao về nhà. Màn hình con lắc lò xo có cả thế năng trọng trường và thế năng đàn hồi – giải thích với học sinh: tổng thế năng so với vị trí cân bằng vẫn là ½kx². — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide)."
   },
   {
    "phut": 4,

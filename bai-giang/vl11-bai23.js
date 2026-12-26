@@ -3105,12 +3105,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "This simulation lets us test Ohm's law quickly.",
-     "Mô phỏng này giúp ta kiểm chứng định luật Ohm nhanh chóng."
-    ],
-    [
      "Change the voltage and watch the current. Then change the resistance.",
      "Thay đổi hiệu điện thế và quan sát dòng điện. Sau đó thay đổi điện trở."
+    ],
+    [
+     "Change the voltage and read the current.",
+     "Đổi hiệu điện thế và đọc cường độ dòng điện."
     ],
     [
      "In the video, a real filament bulb gives a curved graph. Why?",
@@ -3118,11 +3118,6 @@ window.BAI_GIANG = {
     ]
    ],
    "hoiGV": [
-    [
-     "In the simulation, is the resistance changed by the voltage?",
-     "Trong mô phỏng, điện trở có thay đổi theo hiệu điện thế không?",
-     "No, R is set by its own slider (không, R chỉ đổi khi kéo thanh trượt R)."
-    ],
     [
      "In the video, does the bulb obey Ohm's law?",
      "Trong video, bóng đèn có tuân theo định luật Ohm không?",
@@ -3141,11 +3136,6 @@ window.BAI_GIANG = {
    ],
    "tu": [
     [
-     "slider",
-     "/ˈslaɪdə(r)/",
-     "thanh trượt"
-    ],
-    [
      "reading",
      "/ˈriːdɪŋ/",
      "số đo (đọc trên đồng hồ)"
@@ -3156,7 +3146,7 @@ window.BAI_GIANG = {
      "bóng đèn"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; trao đổi cặp — Slide thêm: mô phỏng PhET Ohm's Law (gợi ý của trang tóm tắt) và video thí nghiệm thật đường I – U của bóng đèn sợi đốt (1.1.NC1b). Mô phỏng có thanh trượt U (0,1–9,0 V) và R (10–1 000 Ω), số chỉ I theo mA. Có bản tiếng Việt: đổi locale=en thành locale=vi. Thay thế: PhET Resistance in a Wire (khảo sát R = ρL/A). Video tiếng Anh, nên xem trước để chọn đoạn chiếu (phần đọc số liệu và vẽ đồ thị). Video dự phòng về điện trở nhiệt: h6kLW5pWOGw (xem mẹo slide 16). Không có mạng: bỏ slide này, dùng hình slide 15. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; trao đổi cặp — Slide thêm: mô phỏng Góc Lý Tin Ohm's Law (gợi ý của trang tóm tắt) và video thí nghiệm thật đường I – U của bóng đèn sợi đốt (1.1.NC1b). Mô phỏng có thanh trượt U (0,1–9,0 V) và R (10–1 000 Ω), số chỉ I theo mA. Có bản tiếng Việt: đổi locale=en thành locale=vi. Thay thế: mô phỏng Góc Lý Tin Resistance in a Wire (khảo sát R = ρL/A). Video tiếng Anh, nên xem trước để chọn đoạn chiếu (phần đọc số liệu và vẽ đồ thị). Video dự phòng về điện trở nhiệt: h6kLW5pWOGw (xem mẹo slide 16). Không có mạng: bỏ slide này, dùng hình slide 15. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

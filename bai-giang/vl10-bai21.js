@@ -2278,6 +2278,10 @@ window.BAI_GIANG = {
      "Hãy tự kiểm chứng quy tắc moment lực."
     ],
     [
+     "Move the masses until the lever is level.",
+     "Dịch quả nặng tới khi thanh nằm ngang."
+    ],
+    [
      "First predict, then remove the supports and watch the plank.",
      "Dự đoán trước, rồi gỡ giá đỡ và quan sát tấm ván."
     ],
@@ -2287,11 +2291,6 @@ window.BAI_GIANG = {
     ]
    ],
    "hoiGV": [
-    [
-     "A 10 kg box is 1 m from the pivot. Where must a 20 kg box go?",
-     "Vật 10 kg cách trục 1 m. Vật 20 kg phải đặt ở đâu?",
-     "0.5 m on the other side: 10 × 1 = 20 × 0.5 (cách trục 0,5 m ở phía bên kia)."
-    ],
     [
      "Why do we remove the supports only after placing the masses?",
      "Vì sao chỉ gỡ giá đỡ sau khi đã đặt vật?",
@@ -2325,7 +2324,7 @@ window.BAI_GIANG = {
      "giá đỡ"
     ]
    ],
-   "meo": "Phần thêm, phục vụ yêu cầu “thiết lập giả thuyết và thực hiện thí nghiệm kiểm chứng quy tắc moment lực” (Phụ lục I). Mô phỏng PhET chạy trên trình duyệt; nút “Mở ngay trên slide” nhúng được PhET và YouTube, nút “Mở tab mới” dùng khi mạng chậm. Không có mạng: dùng thước, bút chì làm điểm tựa và các đồng xu giống nhau (số đồng xu thay cho khối lượng). Video là nguồn tham khảo bên ngoài – thầy/cô xem trước toàn bộ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm, phục vụ yêu cầu “thiết lập giả thuyết và thực hiện thí nghiệm kiểm chứng quy tắc moment lực” (Phụ lục I). Mô phỏng mô phỏng Góc Lý Tin chạy trên trình duyệt; nút “Mở ngay trên slide” nhúng được mô phỏng Góc Lý Tin và YouTube, nút “Mở tab mới” dùng khi mạng chậm. Không có mạng: dùng thước, bút chì làm điểm tựa và các đồng xu giống nhau (số đồng xu thay cho khối lượng). Video là nguồn tham khảo bên ngoài – thầy/cô xem trước toàn bộ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

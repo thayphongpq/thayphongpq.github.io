@@ -2391,12 +2391,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's see magnetic fields in a simulation and in a real experiment.",
-     "Cùng xem từ trường trong một mô phỏng và trong một thí nghiệm thật."
-    ],
-    [
      "Move the compass around the magnet. The needle follows the field lines.",
      "Di chuyển la bàn quanh nam châm. Kim đi theo các đường sức."
+    ],
+    [
+     "Move the compass slowly round the wire. Watch its north end.",
+     "Kéo kim từ từ quanh dây. Các em nhìn cực Bắc của kim."
     ],
     [
      "Before we switch on the coil, predict its north end with your right hand.",
@@ -2451,7 +2451,7 @@ window.BAI_GIANG = {
      "vòng dây"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026) kiểm chứng mục II.4–5 (dòng điện thẳng, ống dây) và Thí nghiệm 2 SGK – thí nghiệm này cần dòng điện lớn, khó làm ở lớp nên dùng video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Thầy thử trước giao diện PhET: màn hình Bar Magnet và Electromagnet, nút hiện đường sức/la bàn, thanh điện áp pin. Không có mạng: dùng hình ở slide 12–13 và cho học sinh làm động tác quy tắc nắm tay phải. Mô phỏng cũng là ví dụ cho hoạt động tìm nguồn đáng tin cậy (slide 15) và hệ thống mô phỏng (slide 16). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (13/12/2026) kiểm chứng mục II.4–5 (dòng điện thẳng, ống dây) và Thí nghiệm 2 SGK – thí nghiệm này cần dòng điện lớn, khó làm ở lớp nên dùng video thật. Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Thầy thử trước giao diện mô phỏng Góc Lý Tin: màn hình Bar Magnet và Electromagnet, nút hiện đường sức/la bàn, thanh điện áp pin. Không có mạng: dùng hình ở slide 12–13 và cho học sinh làm động tác quy tắc nắm tay phải. Mô phỏng cũng là ví dụ cho hoạt động tìm nguồn đáng tin cậy (slide 15) và hệ thống mô phỏng (slide 16). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

@@ -2712,12 +2712,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Now let's test the law of conservation of mechanical energy with a simulation and a real demonstration.",
-     "Bây giờ ta kiểm chứng định luật bảo toàn cơ năng bằng một mô phỏng và một thí nghiệm thật."
-    ],
-    [
      "With no friction, the total energy bar does not change. Kinetic energy and potential energy just swap.",
      "Khi không có ma sát, cột năng lượng tổng không đổi. Động năng và thế năng chỉ đổi chỗ cho nhau."
+    ],
+    [
+     "Watch the three energy bars as the bob swings.",
+     "Các em xem ba cột năng lượng khi quả nặng đung đưa."
     ],
     [
      "When we add friction, some energy becomes thermal energy, so the swings get smaller.",
@@ -2777,7 +2777,7 @@ window.BAI_GIANG = {
      "thí nghiệm biểu diễn"
     ]
    ],
-   "meo": "Slide thêm, đặt sau phần định luật và trường hợp có ma sát (Phụ lục I: con lắc đơn kiểm chứng định luật; khung 3439 NLd: kiểm thử, điều chỉnh tham số trong mô phỏng; mục tiêu AI: mô hình lí tưởng không ma sát). Cần mạng: “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng dùng lại số liệu Ví dụ 3 (0,8 m, 60° → v ≈ 2,83 m/s ở vị trí thấp nhất). Không có mạng: treo quả nặng 0,5–1 kg bằng dây 1 m, giáo viên tự làm con lắc thả sát mũi (tựa lưng vào tường, không đẩy). Nếu thiếu giờ, chỉ chiếu video. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm, đặt sau phần định luật và trường hợp có ma sát (Phụ lục I: con lắc đơn kiểm chứng định luật; khung 3439 NLd: kiểm thử, điều chỉnh tham số trong mô phỏng; mục tiêu AI: mô hình lí tưởng không ma sát). Cần mạng: “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng dùng lại số liệu Ví dụ 3 (0,8 m, 60° → v ≈ 2,83 m/s ở vị trí thấp nhất). Không có mạng: treo quả nặng 0,5–1 kg bằng dây 1 m, giáo viên tự làm con lắc thả sát mũi (tựa lưng vào tường, không đẩy). Nếu thiếu giờ, chỉ chiếu video. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

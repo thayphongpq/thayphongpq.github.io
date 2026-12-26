@@ -2551,12 +2551,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's test the law of conservation of momentum with a simulation.",
-     "Cùng kiểm chứng định luật bảo toàn động lượng bằng mô phỏng."
-    ],
-    [
      "Write your prediction first, then press Play and read the values.",
      "Ghi dự đoán trước, rồi bấm Play và đọc số liệu."
+    ],
+    [
+     "Read the velocities from the light gates.",
+     "Đọc vận tốc từ cổng quang."
     ],
     [
      "The total momentum is the same before and after, in both kinds of collision.",
@@ -2616,7 +2616,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 17 (năng lực số 2.4.NC1a). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 12–13. Bản PhET có thể làm tròn số hiển thị đến 0,01. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 17 (năng lực số 2.4.NC1a). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng Góc Lý Tin nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 12–13. Bản mô phỏng Góc Lý Tin có thể làm tròn số hiển thị đến 0,01. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

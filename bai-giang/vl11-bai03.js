@@ -2628,24 +2628,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Con lắc lò xo – PhET Masses and Springs (màn hình Intro/Vectors)",
-          "en": "Spring–mass system – PhET Masses and Springs (Intro/Vectors screen)"
+          "vi": "Dao động điều hoà – hình chiếu chuyển động tròn (mô phỏng của Góc Lý Tin)",
+          "en": "SHM – the projection of circular motion (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_all.html?locale=vi",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở bằng trình duyệt tích hợp, trang tải được, tiêu đề “Masses and Springs”",
+         "url": "../mo-phong/vl11-dao-dong-dieu-hoa.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; x = A·cos(2πt/T + φ): A = 6 cm, T = 2 s, φ = 0 cho x(0,5 s) = 0, x(1 s) = −6 cm",
          "ds": [
           {
-           "vi": "Treo quả nặng, kéo xuống rồi thả; chọn chuyển động chậm (Slow) nếu dao động quá nhanh.",
-           "en": "Hang a mass, pull it down and release it; choose Slow if it moves too fast."
+           "vi": "Đặt A = 6 cm, T = 2 s, φ = 0. Chạy rồi dừng ở t = 0; 0,5; 1; 1,5; 2 s, ghi li độ x.",
+           "en": "Set A = 6 cm, T = 2 s, φ = 0. Run and pause at t = 0, 0.5, 1, 1.5, 2 s; record x."
           },
           {
-           "vi": "Bật hiển thị vectơ Velocity (vận tốc) và Acceleration (gia tốc); tắt ma sát (Damping: None).",
-           "en": "Tick Velocity and Acceleration to show the vectors; set Damping to None."
+           "vi": "Quan sát mũi tên vận tốc: ở đâu dài nhất, ở đâu bằng 0?",
+           "en": "Watch the velocity arrow: where is it longest and where is it zero?"
           },
           {
-           "vi": "Quan sát: v⃗ dài nhất khi qua vị trí cân bằng, bằng 0 ở biên; a⃗ luôn hướng về vị trí cân bằng, dài nhất ở biên.",
-           "en": "Observe: v⃗ is longest at equilibrium and zero at the extremes; a⃗ always points towards equilibrium and is longest at the extremes."
+           "vi": "Đổi φ, A, T và xem đồ thị thay đổi.",
+           "en": "Change φ, A and T and watch the graph change."
+          },
+          {
+           "vi": "Bấm trò Đồ thị bí ẩn: tìm A, T, φ rồi bấm Kiểm tra.",
+           "en": "Start the mystery-graph game: find A, T and φ, then press Check."
           }
          ]
         }
@@ -2683,12 +2687,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "Let's check our results with a virtual lab.",
-     "Cùng kiểm tra kết quả bằng phòng thí nghiệm ảo."
-    ],
-    [
      "Turn on the velocity and acceleration vectors. Where is each arrow longest?",
      "Bật vectơ vận tốc và gia tốc. Mỗi mũi tên dài nhất ở đâu?"
+    ],
+    [
+     "Pause the motion and read the displacement.",
+     "Dừng chuyển động và đọc li độ."
     ],
     [
      "Now look at the graphs. Pause at an extreme position and read the velocity.",
@@ -2739,8 +2743,7 @@ window.BAI_GIANG = {
      "độ dời (li độ)"
     ]
    ],
-   "meo": "Slide thêm: góc thí nghiệm theo yêu cầu (mô phỏng miễn phí, không video bài giảng). Gắn năng lực số 1.1.NC1c (xử lí sự cố: quá nhanh, không thấy vectơ, mất mạng) và 1.1.NC1c (dùng thí nghiệm ảo minh hoạ a = −ω²x). Cần mạng: “▶ Mở ngay trên slide” với PhET, “↗ Mở tab mới” với Walter Fendt. Trang tóm tắt cũng gợi ý PhET masses-and-springs. Thiếu giờ: GV chiếu, chỉ dừng hai lần (ở biên và ở vị trí cân bằng). Không có mạng: dùng hình vectơ slide 12 và đồ thị slide 13.",
-   "them": true
+   "meo": "Slide thêm: góc thí nghiệm theo yêu cầu (mô phỏng miễn phí, không video bài giảng). Gắn năng lực số 1.1.NC1c (xử lí sự cố: quá nhanh, không thấy vectơ, mất mạng) và 1.1.NC1c (dùng thí nghiệm ảo minh hoạ a = −ω²x). Cần mạng: “▶ Mở ngay trên slide” với mô phỏng Góc Lý Tin, “↗ Mở tab mới” với Walter Fendt. Trang tóm tắt cũng gợi ý mô phỏng Góc Lý Tin masses-and-springs. Thiếu giờ: GV chiếu, chỉ dừng hai lần (ở biên và ở vị trí cân bằng). Không có mạng: dùng hình vectơ slide 12 và đồ thị slide 13. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide)."
   },
   {
    "phut": 5,

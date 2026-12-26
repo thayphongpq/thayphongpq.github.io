@@ -2145,12 +2145,12 @@ window.BAI_GIANG = {
    ],
    "giang": [
     [
-     "This simulation is our virtual capacitor lab.",
-     "Mô phỏng này là phòng thí nghiệm tụ điện ảo của chúng ta."
-    ],
-    [
      "First change the voltage. Watch the charge and the capacitance.",
      "Trước hết thay đổi hiệu điện thế. Quan sát điện tích và điện dung."
+    ],
+    [
+     "Read the charge on each plate.",
+     "Đọc điện tích trên mỗi bản tụ."
     ],
     [
      "Now change the plate area and the separation. What happens to the capacitance?",
@@ -2192,7 +2192,7 @@ window.BAI_GIANG = {
      "đồng hồ đo"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; cá nhân rồi trao đổi cặp — Slide thêm (14/12/2026): mô phỏng PhET Capacitor Lab: Basics – đúng gợi ý của trang tóm tắt và mục tiêu NLc của Phụ lục III (dùng phần mềm mô phỏng khảo sát sự thay đổi điện dung khi điều chỉnh cấu tạo tụ). SGK không có công thức điện dung tụ phẳng – chỉ dừng ở nhận xét định tính (S tăng → C tăng; d tăng → C giảm); học sinh khá có thể đọc giá trị trên đồng hồ đo. Có bản tiếng Việt (đổi locale=vi). Không có mạng: GV mô tả kết quả bằng bảng, hoặc bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; cá nhân rồi trao đổi cặp — Slide thêm (14/12/2026): mô phỏng Góc Lý Tin Capacitor Lab: Basics – đúng gợi ý của trang tóm tắt và mục tiêu NLc của Phụ lục III (dùng phần mềm mô phỏng khảo sát sự thay đổi điện dung khi điều chỉnh cấu tạo tụ). SGK không có công thức điện dung tụ phẳng – chỉ dừng ở nhận xét định tính (S tăng → C tăng; d tăng → C giảm); học sinh khá có thể đọc giá trị trên đồng hồ đo. Có bản tiếng Việt (đổi locale=vi). Không có mạng: GV mô tả kết quả bằng bảng, hoặc bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,
