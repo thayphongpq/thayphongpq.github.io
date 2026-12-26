@@ -747,7 +747,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Dùng mô phỏng PhET khảo sát va chạm, nhận diện điều kiện hệ kín (5.2.NC1b); thu thập, xử lí số liệu phản lực (5.3.NC1a); cộng tác qua bảng tính trực tuyến (2.4.NC1a); chỉnh tham số mô hình dự báo cho khớp lí thuyết (NLd); phân tích vai trò hệ thống AI an toàn (NLa). Vận dụng định luật vào bài toán va chạm, giật lùi; củng cố từ vựng tiếng Anh.",
+     "vi": "Dùng mô phỏng PhET khảo sát va chạm, nhận diện điều kiện hệ kín; thu thập, xử lí số liệu phản lực; cộng tác qua bảng tính trực tuyến (2.4.NC1a); chỉnh tham số mô hình dự báo cho khớp lí thuyết (NLd); phân tích vai trò hệ thống AI an toàn (NLa). Vận dụng định luật vào bài toán va chạm, giật lùi; củng cố từ vựng tiếng Anh.",
      "en": "Use PhET to study collisions; collect and process jet-propulsion data; work together in an online spreadsheet; adjust a prediction model's parameter; discuss AI safety systems. Use the law in collision and recoil problems; practise the English words."
     },
     "noiDung": {
@@ -1096,32 +1096,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng (PhET) khảo sát va chạm mềm và va chạm đàn hồi, nhận ra điều kiện hệ kín.",
-         "en": "Use a simulation (PhET) to study inelastic and elastic collisions and see when a system is closed."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng công nghệ số thu thập, xử lí số liệu về chuyển động bằng phản lực (súng giật, tên lửa).",
-         "en": "Use digital tools to collect and process data about jet propulsion (gun recoil, rockets)."
-        }
-       ],
-       [
-        {
          "vi": "2.4.NC1a",
          "en": "2.4.NC1a"
         },
         {
-         "vi": "Dùng công cụ cộng tác trực tuyến để cùng nhóm làm dự án về ứng dụng định luật bảo toàn động lượng.",
-         "en": "Use online tools to work with your group on a project about uses of momentum conservation."
+         "vi": "Đề xuất được các công cụ và công nghệ số khác nhau cho các quá trình hợp tác. Cụ thể trong bài: nhóm HS đề xuất 2 công cụ số khác nhau để cùng giải một bài toán va chạm, nêu lí do chọn và dùng một công cụ để hoàn thành (Hoạt động 4, làm tại nhà). Minh chứng: bảng so sánh công cụ, phân công và lời giải chung có dấu vết đóng góp của từng thành viên.",
+         "en": "Suggest different digital tools and technologies for working together."
         }
        ],
        [
@@ -1182,7 +1162,7 @@ window.BAI_GIANG = {
      "tham số"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, 5.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 16 (phản lực), slide 17 (PhET + bảng tính chung) và slide 18 (mô hình dự báo, hệ thống an toàn)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 2.4.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 16 (phản lực), slide 17 (PhET + bảng tính chung) và slide 18 (mô hình dự báo, hệ thống an toàn)."
   },
   {
    "phut": 4,
@@ -2636,7 +2616,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 17 (năng lực số 5.2.NC1b). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 12–13. Bản PhET có thể làm tròn số hiển thị đến 0,01. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 17 (năng lực số 2.4.NC1a). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 12–13. Bản PhET có thể làm tròn số hiển thị đến 0,01. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2797,16 +2777,16 @@ window.BAI_GIANG = {
           "en": "Open the PhET “Collision Lab” simulation on the Lesson 29 page. Choose Intro, turn on the momentum vectors and the data table."
          },
          {
-          "vi": "Đặt độ đàn hồi (Elasticity) 100% rồi 0%; mỗi trường hợp ghi m₁, v₁, m₂, v₂ trước và sau va chạm. **[5.2.NC1b]**",
-          "en": "Set Elasticity to 100%, then 0%. For each case, write m₁, v₁, m₂, v₂ before and after the collision. **[5.2.NC1b]**"
+          "vi": "Đặt độ đàn hồi (Elasticity) 100% rồi 0%; mỗi trường hợp ghi m₁, v₁, m₂, v₂ trước và sau va chạm. ****",
+          "en": "Set Elasticity to 100%, then 0%. For each case, write m₁, v₁, m₂, v₂ before and after the collision. ****"
          },
          {
           "vi": "Nhập số liệu vào một bảng tính chung của lớp (mỗi nhóm một trang), tính p trước, p sau, W_đ trước, W_đ sau. **[2.4.NC1a]**",
           "en": "Type the data into a class shared spreadsheet (one sheet per group). Calculate p before, p after, KE before and KE after. **[2.4.NC1a]**"
          },
          {
-          "vi": "Phản lực: quay chậm (slow motion) hai xe đồ chơi bị lò xo đẩy ra hai phía, đo quãng đường đi được trong cùng thời gian, so sánh m₁·s₁ với m₂·s₂. **[5.3.NC1a]**",
-          "en": "Jet propulsion: film in slow motion two toy carts pushed apart by a spring. Measure the distances in the same time and compare m₁·s₁ with m₂·s₂. **[5.3.NC1a]**"
+          "vi": "Phản lực: quay chậm (slow motion) hai xe đồ chơi bị lò xo đẩy ra hai phía, đo quãng đường đi được trong cùng thời gian, so sánh m₁·s₁ với m₂·s₂. ****",
+          "en": "Jet propulsion: film in slow motion two toy carts pushed apart by a spring. Measure the distances in the same time and compare m₁·s₁ with m₂·s₂. ****"
          }
         ],
         "so": true
@@ -2936,7 +2916,7 @@ window.BAI_GIANG = {
      "quay chậm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (5.2.NC1b mô phỏng PhET; 5.3.NC1a thu thập số liệu phản lực; 2.4.NC1a cộng tác trực tuyến). Trang bài học Bài 29 đã nhúng mô phỏng collision-lab. Không có mạng: giáo viên trình chiếu mô phỏng tải sẵn hoặc dùng số liệu ở slide 12 và bảng giấy; thí nghiệm xe đồ chơi dùng thước và đồng hồ bấm giây. Nếu thiếu giờ: giao làm ở nhà, nộp đường dẫn bảng tính nhóm. Thí nghiệm đo động lượng thật làm ở Bài 30."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (2.4.NC1a mô phỏng PhET, 2.4.NC1a thu thập số liệu phản lực, 2.4.NC1a cộng tác trực tuyến). Trang bài học Bài 29 đã nhúng mô phỏng collision-lab. Không có mạng: giáo viên trình chiếu mô phỏng tải sẵn hoặc dùng số liệu ở slide 12 và bảng giấy; thí nghiệm xe đồ chơi dùng thước và đồng hồ bấm giây. Nếu thiếu giờ: giao làm ở nhà, nộp đường dẫn bảng tính nhóm. Thí nghiệm đo động lượng thật làm ở Bài 30."
   },
   {
    "phut": 5,

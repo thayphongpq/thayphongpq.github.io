@@ -478,8 +478,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Hiểu mối quan hệ khăng khít giữa điện trường biến thiên và từ trường biến thiên (thuyết điện từ Maxwell); so sánh điện trường tĩnh và điện trường xoáy; nêu được khái niệm điện từ trường. Tìm và đánh giá một mô phỏng sóng điện từ, phân tích quan hệ E⃗ – B⃗ (1.2.NC1b); dùng mô phỏng để trực quan hoá E⃗, B⃗ lan truyền (NLc).",
-     "en": "Understand the close link between changing electric and magnetic fields (Maxwell); compare electrostatic and induced electric fields; state what an electromagnetic field is. Find and judge an electromagnetic wave simulation and analyse how E⃗ and B⃗ are linked (1.2.NC1b); use it to see E⃗ and B⃗ travel (NLc)."
+     "vi": "Hiểu mối quan hệ khăng khít giữa điện trường biến thiên và từ trường biến thiên (thuyết điện từ Maxwell); so sánh điện trường tĩnh và điện trường xoáy; nêu được khái niệm điện từ trường. Tìm và đánh giá một mô phỏng sóng điện từ, phân tích quan hệ E⃗ – B⃗; dùng mô phỏng để trực quan hoá E⃗, B⃗ lan truyền (NLc).",
+     "en": "Understand the close link between changing electric and magnetic fields (Maxwell); compare electrostatic and induced electric fields; state what an electromagnetic field is. Find and judge an electromagnetic wave simulation and analyse how E⃗ and B⃗ are linked; use it to see E⃗ and B⃗ travel (NLc)."
     },
     "noiDung": {
      "vi": "Thí nghiệm Hình 19.1 và điện trường xoáy; Hoạt động SGK tr.82 (bảng so sánh); tụ điện, dòng điện dịch (Hình 19.3); điện từ trường, Câu hỏi SGK tr.83; ví dụ tia lửa điện. Ba bước: tìm nguồn tin cậy – quan sát E⃗, B⃗ – điền bảng đánh giá (vuông góc? đồng pha? điểm nào khác thực tế?).",
@@ -650,7 +650,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Dùng mô hình giải thích các vùng của thang sóng điện từ chỉ khác tần số (5.2.NC1b); giải thích sơ lược sự phát – thu sóng vô tuyến; nhận biết AI lọc nhiễu, tối ưu anten, điều hướng chùm sóng (mục tiêu AI, NLc, NLd).",
+     "vi": "Dùng mô hình giải thích các vùng của thang sóng điện từ chỉ khác tần số; giải thích sơ lược sự phát – thu sóng vô tuyến; nhận biết AI lọc nhiễu, tối ưu anten, điều hướng chùm sóng (mục tiêu AI, NLc, NLd).",
      "en": "Use the model to explain that the spectrum differs only in frequency; explain sending and receiving radio waves; recognise how AI removes noise, designs antennas and steers beams."
     },
     "noiDung": {
@@ -1028,32 +1028,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
-        },
-        {
-         "vi": "Đánh giá dữ liệu từ mô hình mô phỏng 3D để phân tích quan hệ giữa điện trường biến thiên và từ trường biến thiên.",
-         "en": "Judge data from a 3D simulation to analyse the link between changing electric and magnetic fields."
-        }
-       ],
-       [
-        {
          "vi": "3.1.NC1a",
          "en": "3.1.NC1a"
         },
         {
-         "vi": "Tạo, chỉnh sửa sơ đồ số mô tả mô hình sóng điện từ và sự truyền thông tin vô tuyến.",
-         "en": "Make and edit a digital diagram of the electromagnetic wave model and of radio communication."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số để tìm hiểu, phân tích thang sóng điện từ.",
-         "en": "Use digital tools to explore and analyse the electromagnetic spectrum."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: ở nhà, học sinh tạo sơ đồ thang sóng điện từ, mỗi loại sóng có bước sóng và một ứng dụng; ghi nguồn. Minh chứng: sơ đồ (tệp hoặc bản in).",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1113,7 +1093,7 @@ window.BAI_GIANG = {
      "tín hiệu"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng 3D, 1.2.NC1b), slide 13 (mô phỏng sóng điện từ), slide 14–15 (thang sóng, thông tin vô tuyến, AI) và nhiệm vụ về nhà (slide 21, 3.1.NC1a)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng 3D), slide 13 (mô phỏng sóng điện từ), slide 14–15 (thang sóng, thông tin vô tuyến, AI) và nhiệm vụ về nhà (slide 21, 3.1.NC1a)."
   },
   {
    "phut": 4,
@@ -1870,8 +1850,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 (1.2.NC1b, NLc):** tìm mô phỏng “electromagnetic wave simulation” (ví dụ “Electromagnetic Wave” của Walter Fendt ở slide 13). Ghi rõ nguồn; ưu tiên trang của trường đại học, tổ chức giáo dục.",
-       "en": "**Step 1 (1.2.NC1b, NLc):** search for an “electromagnetic wave simulation” (for example Walter Fendt’s “Electromagnetic Wave”, slide 13). Note the source; choose sites of universities or education groups."
+       "vi": "**Bước 1 (NLc):** tìm mô phỏng “electromagnetic wave simulation” (ví dụ “Electromagnetic Wave” của Walter Fendt ở slide 13). Ghi rõ nguồn; ưu tiên trang của trường đại học, tổ chức giáo dục.",
+       "en": "**Step 1 (NLc):** search for an “electromagnetic wave simulation” (for example Walter Fendt’s “Electromagnetic Wave”, slide 13). Note the source; choose sites of universities or education groups."
       },
       {
        "vi": "**Bước 2:** cho điện tích ở anten phát dao động; quan sát E⃗ lan ra xa; bật hiển thị B⃗ (nếu có).",
@@ -1940,7 +1920,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.2.NC1b và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (rèn kĩ năng tìm, lọc nguồn); GV có sẵn liên kết mô phỏng ở slide 13. Mô phỏng PhET “Radio Waves & Electromagnetic Fields” là bản Java cũ, trình duyệt không chạy được → dùng mô phỏng HTML5 của Walter Fendt. Mô phỏng tính theo định luật vật lí, không phải AI. Hết tiết 1; nếu thiếu thời gian, làm bước 2–3 ở nhà."
+   "meo": "Hoạt động cho năng lực số 3.1.NC1a và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (rèn kĩ năng tìm, lọc nguồn); GV có sẵn liên kết mô phỏng ở slide 13. Mô phỏng PhET “Radio Waves & Electromagnetic Fields” là bản Java cũ, trình duyệt không chạy được → dùng mô phỏng HTML5 của Walter Fendt. Mô phỏng tính theo định luật vật lí, không phải AI. Hết tiết 1; nếu thiếu thời gian, làm bước 2–3 ở nhà."
   },
   {
    "phut": 7,
@@ -2318,7 +2298,7 @@ window.BAI_GIANG = {
      "chuyển động chậm"
     ]
    ],
-   "meo": "Slide thêm (phụ lục: mô tả mô hình sóng điện từ; năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng). Cần mạng: mô phỏng Walter Fendt mở ở tab mới (không nhúng được), video mở ngay trên slide. Không có mạng: dùng hình slide 12 và trò chơi “dây chuyền” ở slide 11. Mô phỏng chỉ là mô hình: tốc độ bị làm chậm, mũi tên chỉ biểu diễn độ lớn và hướng của trường (nối với bước 3 ở slide 10). Video là thí nghiệm biểu diễn của trường đại học; chưa xem được nội dung chi tiết, thầy/cô xem trước để chọn đoạn. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (phụ lục: mô tả mô hình sóng điện từ, năng lực số 3.1.NC1a – đánh giá dữ liệu từ mô phỏng). Cần mạng: mô phỏng Walter Fendt mở ở tab mới (không nhúng được), video mở ngay trên slide. Không có mạng: dùng hình slide 12 và trò chơi “dây chuyền” ở slide 11. Mô phỏng chỉ là mô hình: tốc độ bị làm chậm, mũi tên chỉ biểu diễn độ lớn và hướng của trường (nối với bước 3 ở slide 10). Video là thí nghiệm biểu diễn của trường đại học; chưa xem được nội dung chi tiết, thầy/cô xem trước để chọn đoạn. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2399,7 +2379,7 @@ window.BAI_GIANG = {
      "tia gamma"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Theo phụ lục: “vận dụng mô hình để giải thích sự tạo thành và lan truyền của các sóng điện từ trong thang sóng điện từ” (năng lực số 5.2.NC1b); ôn thang sóng ở Vật lí 11. Chỉ ghi số liệu chắc chắn (ánh sáng nhìn thấy khoảng 380–760 nm); thầy có thể bổ sung bảng bước sóng theo SGK Vật lí 11."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Theo phụ lục: “vận dụng mô hình để giải thích sự tạo thành và lan truyền của các sóng điện từ trong thang sóng điện từ” (năng lực số 3.1.NC1a); ôn thang sóng ở Vật lí 11. Chỉ ghi số liệu chắc chắn (ánh sáng nhìn thấy khoảng 380–760 nm); thầy có thể bổ sung bảng bước sóng theo SGK Vật lí 11."
   },
   {
    "phut": 6,

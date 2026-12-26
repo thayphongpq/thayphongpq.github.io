@@ -411,7 +411,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; raise the problem: why are there loud and quiet spots in turn in front of two speakers; review λ, in phase and out of phase."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 2.4.NC1a, 5.2.NC1b, 3.1.NC1a, AI NLc, NLd; bảng 7 từ vựng của Bộ; tình huống khởi động SGK tr.48 (hai loa, micro, dao động kí, điểm L và B); ô chữ 5 hàng, từ khoá PHASE.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1b, AI NLc, NLd; bảng 7 từ vựng của Bộ; tình huống khởi động SGK tr.48 (hai loa, micro, dao động kí, điểm L và B); ô chữ 5 hàng, từ khoá PHASE.",
      "en": "Objectives; digital skills and AI goals; the 7-word vocabulary list; the warm-up situation on page 48 (two speakers, a microphone, an oscilloscope, points L and B); a 5-row crossword with the keyword PHASE."
     },
     "sanPham": {
@@ -485,8 +485,8 @@ window.BAI_GIANG = {
      "en": "Demonstration experiment: predict – observe – explain"
     },
     "mucTieu": {
-     "vi": "Mô tả được thí nghiệm và hình ảnh giao thoa của hai sóng mặt nước; giải thích được điểm dao động cực đại, điểm đứng yên bằng sự gặp nhau đồng pha, ngược pha; phát biểu định nghĩa giao thoa, vân giao thoa. Viết được điều kiện cực đại, cực tiểu với hai nguồn cùng pha; nêu được điều kiện để xảy ra giao thoa (nguồn kết hợp); giải thích được tình huống khởi động. Dùng mô phỏng (5.2.NC1b) để thấy hệ vân thay đổi khi đổi tần số (bước sóng) và khoảng cách hai nguồn; đối chiếu với thí nghiệm thật.",
-     "en": "Describe the experiment and the interference pattern of two water waves; explain strong and still points by waves meeting in phase or out of phase; state the definitions of interference and interference fringes. Write the conditions for maxima and minima with in-phase sources; state the condition for interference (coherent sources); explain the warm-up situation. Use the simulation (5.2.NC1b) to see how the pattern changes when the frequency (wavelength) and the source separation change; compare with a real experiment."
+     "vi": "Mô tả được thí nghiệm và hình ảnh giao thoa của hai sóng mặt nước; giải thích được điểm dao động cực đại, điểm đứng yên bằng sự gặp nhau đồng pha, ngược pha; phát biểu định nghĩa giao thoa, vân giao thoa. Viết được điều kiện cực đại, cực tiểu với hai nguồn cùng pha; nêu được điều kiện để xảy ra giao thoa (nguồn kết hợp); giải thích được tình huống khởi động. Dùng mô phỏng để thấy hệ vân thay đổi khi đổi tần số (bước sóng) và khoảng cách hai nguồn; đối chiếu với thí nghiệm thật.",
+     "en": "Describe the experiment and the interference pattern of two water waves; explain strong and still points by waves meeting in phase or out of phase; state the definitions of interference and interference fringes. Write the conditions for maxima and minima with in-phase sources; state the condition for interference (coherent sources); explain the warm-up situation. Use the simulation to see how the pattern changes when the frequency (wavelength) and the source separation change; compare with a real experiment."
     },
     "noiDung": {
      "vi": "Thí nghiệm SGK tr.48 (Bước 1–3, Hình 12.1); Hình 12.2 vẽ lại (hypebol cực đại nét liền, cực tiểu nét đứt); giải thích a), b) SGK tr.49; hình chồng chất hai sóng cùng pha/ngược pha; định nghĩa. d2 − d1 = kλ (cực đại), d2 − d1 = (k + 1/2)λ (cực tiểu); khoảng cách hai cực đại liền kề trên S1S2 bằng λ/2; Ví dụ 1 trang tóm tắt; nguồn kết hợp, sóng kết hợp; giao thoa là hiện tượng đặc trưng của sóng; trả lời câu hỏi khởi động. PhET Giao thoa sóng (màn hình Giao thoa, nước, hai nguồn); video khay sóng thật của MIT.",
@@ -599,8 +599,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; true/false exercise"
     },
     "mucTieu": {
-     "vi": "Vận dụng λ = v/f, khoảng cách λ/2, λ = ia/D, f = c/λ; dự đoán khoảng vân khi đổi a, D, λ và mô tả cấu trúc hệ thống mô phỏng có AI (NLc, NLd); tạo sơ đồ giao thoa bằng công cụ số (3.1.NC1a), cộng tác số (2.4.NC1a); củng cố qua trò chơi.",
-     "en": "Apply λ = v/f, the λ/2 spacing, λ = ia/D and f = c/λ; predict the fringe spacing when a, D or λ changes and describe the structure of an AI-assisted simulation (NLc, NLd); draw an interference diagram with a digital tool (3.1.NC1a) and collaborate online (2.4.NC1a); review through games."
+     "vi": "Vận dụng λ = v/f, khoảng cách λ/2, λ = ia/D, f = c/λ; dự đoán khoảng vân khi đổi a, D, λ và mô tả cấu trúc hệ thống mô phỏng có AI (NLc, NLd); tạo sơ đồ giao thoa bằng công cụ số, cộng tác số; củng cố qua trò chơi.",
+     "en": "Apply λ = v/f, the λ/2 spacing, λ = ia/D and f = c/λ; predict the fringe spacing when a, D or λ changes and describe the structure of an AI-assisted simulation (NLc, NLd); draw an interference diagram with a digital tool and collaborate online; review through games."
     },
     "noiDung": {
      "vi": "3 câu luyện tập SGK tr.51 (0,25 cm; 0,6 μm và 5·10¹⁴ Hz; 0,59 μm); bảng dự đoán khoảng vân (3,28 mm; 1,64 mm; …); sơ đồ hệ AI mô phỏng: dữ liệu vào – mô hình chồng chất – hình hệ vân; hộp quà 8 ô; đúng/sai 6 câu.",
@@ -747,8 +747,8 @@ window.BAI_GIANG = {
      "en": "Teacher models – students work alone"
     },
     "mucTieu": {
-     "vi": "Vận dụng λ = v/f, khoảng cách λ/2, λ = ia/D, f = c/λ; dự đoán khoảng vân khi đổi a, D, λ và mô tả cấu trúc hệ thống mô phỏng có AI (NLc, NLd); tạo sơ đồ giao thoa bằng công cụ số (3.1.NC1a), cộng tác số (2.4.NC1a); củng cố qua trò chơi.",
-     "en": "Apply λ = v/f, the λ/2 spacing, λ = ia/D and f = c/λ; predict the fringe spacing when a, D or λ changes and describe the structure of an AI-assisted simulation (NLc, NLd); draw an interference diagram with a digital tool (3.1.NC1a) and collaborate online (2.4.NC1a); review through games."
+     "vi": "Vận dụng λ = v/f, khoảng cách λ/2, λ = ia/D, f = c/λ; dự đoán khoảng vân khi đổi a, D, λ và mô tả cấu trúc hệ thống mô phỏng có AI (NLc, NLd); tạo sơ đồ giao thoa bằng công cụ số, cộng tác số; củng cố qua trò chơi.",
+     "en": "Apply λ = v/f, the λ/2 spacing, λ = ia/D and f = c/λ; predict the fringe spacing when a, D or λ changes and describe the structure of an AI-assisted simulation (NLc, NLd); draw an interference diagram with a digital tool and collaborate online; review through games."
     },
     "noiDung": {
      "vi": "3 câu luyện tập SGK tr.51 (0,25 cm; 0,6 μm và 5·10¹⁴ Hz; 0,59 μm); bảng dự đoán khoảng vân (3,28 mm; 1,64 mm; …); sơ đồ hệ AI mô phỏng: dữ liệu vào – mô hình chồng chất – hình hệ vân; hộp quà 8 ô; đúng/sai 6 câu.",
@@ -1064,32 +1064,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Đề xuất công cụ cộng tác số (Google Docs, Padlet) để nhóm cùng thảo luận, viết báo cáo về điều kiện quan sát được hệ vân giao thoa.",
-         "en": "Suggest online tools (Google Docs, Padlet) for the group to discuss and write a report on the conditions for seeing an interference pattern."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng giao thoa (sóng nước, ánh sáng qua hai khe) để thấy hệ vân thay đổi khi đổi bước sóng hoặc khoảng cách hai nguồn.",
-         "en": "Use an interference simulation (water waves, light through two slits) to see how the pattern changes when the wavelength or the source separation changes."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Vẽ sơ đồ giao thoa, biểu diễn vị trí cực đại, cực tiểu bằng công cụ đồ hoạ trên máy tính (hoặc slide).",
-         "en": "Draw an interference diagram showing the maxima and minima with a computer graphics tool (or slides)."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS dùng ít nhất 2 cách tìm (từ khoá cụ thể, thêm từ khoá, đặt cụm từ trong ngoặc kép, lọc theo thời gian) để tìm được 2 nguồn về giao thoa sóng trong đời sống và ghi lại từ khoá nào cho kết quả tốt hơn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1156,7 +1136,7 @@ window.BAI_GIANG = {
      "dữ liệu đầu vào"
     ]
    ],
-   "meo": "Bảng theo đúng mã năng lực số và khung 3439 (NLc, NLd) của Phụ lục III, Bài 12. Hoạt động cụ thể: slide 12 (5.2.NC1b – mô phỏng PhET), slide 18 (NLc, NLd, 3.1.NC1a, 2.4.NC1a – dự đoán khoảng vân, sơ đồ hệ thống mô phỏng, chia sẻ bảng nhóm), slide 23 (về nhà: vẽ sơ đồ giao thoa bằng công cụ số)."
+   "meo": "Bảng theo đúng mã năng lực số và khung 3439 (NLc, NLd) của Phụ lục III, Bài 12. Hoạt động cụ thể: slide 12 (1.1.NC1b – mô phỏng PhET), slide 18 (NLc, NLd, 1.1.NC1b – dự đoán khoảng vân, sơ đồ hệ thống mô phỏng, chia sẻ bảng nhóm), slide 23 (về nhà: vẽ sơ đồ giao thoa bằng công cụ số)."
   },
   {
    "phut": 4,
@@ -2124,7 +2104,7 @@ window.BAI_GIANG = {
      "đặc trưng"
     ]
    ],
-   "meo": "Theo PPT slide “3. Điều kiện để xảy ra giao thoa” và SGK tr.49 (mục 3, câu hỏi “Giải thích hiện tượng nêu ở mục khởi động”). Năng lực số 2.4.NC1a: nếu có thời gian, cho nhóm ghi “điều kiện quan sát được hệ vân giao thoa” vào Google Docs/Padlet chung (hoặc giấy A0) – hoàn thiện ở slide 18."
+   "meo": "Theo PPT slide “3. Điều kiện để xảy ra giao thoa” và SGK tr.49 (mục 3, câu hỏi “Giải thích hiện tượng nêu ở mục khởi động”). Năng lực số 1.1.NC1b: nếu có thời gian, cho nhóm ghi “điều kiện quan sát được hệ vân giao thoa” vào Google Docs/Padlet chung (hoặc giấy A0) – hoàn thiện ở slide 18."
   },
   {
    "phut": 5,
@@ -2260,7 +2240,7 @@ window.BAI_GIANG = {
      "thông số cài đặt"
     ]
    ],
-   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm) – thay video/hình mượn trong PPT. Năng lực số 5.2.NC1b (dùng mô phỏng để thấy hệ vân thay đổi khi đổi bước sóng, khoảng cách nguồn). Video của phòng thí nghiệm trình diễn Vật lí MIT (thí nghiệm thật, không lời giảng dài) – thầy xem trước để chọn đoạn. Không có mạng: bỏ slide này, dùng hình slide 8. Kết quả mong đợi: f tăng → λ giảm → vân sít lại; S₁S₂ tăng → nhiều vân hơn (số cực đại trên S₁S₂ ≈ 2·S₁S₂/λ + 1). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm) – thay video/hình mượn trong PPT. Năng lực số 1.1.NC1b (dùng mô phỏng để thấy hệ vân thay đổi khi đổi bước sóng, khoảng cách nguồn). Video của phòng thí nghiệm trình diễn Vật lí MIT (thí nghiệm thật, không lời giảng dài) – thầy xem trước để chọn đoạn. Không có mạng: bỏ slide này, dùng hình slide 8. Kết quả mong đợi: f tăng → λ giảm → vân sít lại; S₁S₂ tăng → nhiều vân hơn (số cực đại trên S₁S₂ ≈ 2·S₁S₂/λ + 1). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -3032,8 +3012,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**Chia sẻ (2.4.NC1a, 3.1.NC1a):** nhóm vẽ sơ đồ ba khối và bảng dự đoán bằng công cụ đồ hoạ/slide (hoặc giấy A0), đăng lên Padlet/Google Docs của lớp.",
-      "en": "**Share (2.4.NC1a, 3.1.NC1a):** each group draws the three-block diagram and the prediction table with a graphics tool or slides (or on A0 paper) and posts it on the class Padlet or Google Docs."
+      "vi": "**Chia sẻ:** nhóm vẽ sơ đồ ba khối và bảng dự đoán bằng công cụ đồ hoạ/slide (hoặc giấy A0), đăng lên Padlet/Google Docs của lớp.",
+      "en": "**Share:** each group draws the three-block diagram and the prediction table with a graphics tool or slides (or on A0 paper) and posts it on the class Padlet or Google Docs."
      }
     }
    ],
@@ -3095,7 +3075,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Hoạt động năng lực số & AI theo Phụ lục III Bài 12: mục tiêu AI (khả năng của AI mô phỏng, dự báo mẫu hình phức tạp từ dữ liệu đầu vào), NLc (dự đoán khoảng vân khi đổi λ, khoảng cách khe; quy trình xử lí dữ liệu vào → hình hệ vân), NLd (cấu trúc: dữ liệu nguồn sóng – mô hình chồng chất – đồ hoạ); 3.1.NC1a (vẽ sơ đồ bằng công cụ đồ hoạ), 2.4.NC1a (chia sẻ trên Padlet/Google Docs). Số liệu theo Worksheet 12 câu 5 (đã tính lại: 3,276 mm ≈ 3,28 mm; 1,64 mm; λ = 650 nm → i = 650·10⁻⁹ × 1,5/0,25·10⁻³ = 3,9 mm). Có mạng: kiểm tra dự đoán bằng màn hình “Khe” của PhET Giao thoa sóng (chọn ánh sáng)."
+   "meo": "Hoạt động năng lực số & AI theo Phụ lục III Bài 12: mục tiêu AI (khả năng của AI mô phỏng, dự báo mẫu hình phức tạp từ dữ liệu đầu vào), NLc (dự đoán khoảng vân khi đổi λ, khoảng cách khe; quy trình xử lí dữ liệu vào → hình hệ vân), NLd (cấu trúc: dữ liệu nguồn sóng – mô hình chồng chất – đồ hoạ); 1.1.NC1b (vẽ sơ đồ bằng công cụ đồ hoạ; chia sẻ trên Padlet/Google Docs). Số liệu theo Worksheet 12 câu 5 (đã tính lại: 3,276 mm ≈ 3,28 mm; 1,64 mm; λ = 650 nm → i = 650·10⁻⁹ × 1,5/0,25·10⁻³ = 3,9 mm). Có mạng: kiểm tra dự đoán bằng màn hình “Khe” của PhET Giao thoa sóng (chọn ánh sáng)."
   },
   {
    "phut": 3,
@@ -3488,12 +3468,12 @@ window.BAI_GIANG = {
        "en": "Learn the theory of Lesson 12; do the Physics 11 workbook exercises and the Lesson 12 practice test on the website."
       },
       {
-       "vi": "**Tạo nội dung số (3.1.NC1a):** dùng phần mềm vẽ (hoặc slide) vẽ sơ đồ giao thoa hai nguồn S₁S₂ = 3λ, đánh dấu các vân cực đại, cực tiểu; ghi chú bằng tiếng Anh.",
-       "en": "**Create digital content (3.1.NC1a):** use a drawing tool (or slides) to draw the interference pattern of two sources with S₁S₂ = 3λ, marking the maxima and minima; label it in English."
+       "vi": "**Tạo nội dung số:** dùng phần mềm vẽ (hoặc slide) vẽ sơ đồ giao thoa hai nguồn S₁S₂ = 3λ, đánh dấu các vân cực đại, cực tiểu; ghi chú bằng tiếng Anh.",
+       "en": "**Create digital content:** use a drawing tool (or slides) to draw the interference pattern of two sources with S₁S₂ = 3λ, marking the maxima and minima; label it in English."
       },
       {
-       "vi": "**Cộng tác (2.4.NC1a):** nhóm hoàn thiện báo cáo “Điều kiện để quan sát được hệ vân giao thoa” trên Google Docs/Padlet chung của lớp.",
-       "en": "**Collaborate (2.4.NC1a):** each group finishes the report “Conditions for seeing an interference pattern” in the class Google Docs or Padlet."
+       "vi": "**Cộng tác:** nhóm hoàn thiện báo cáo “Điều kiện để quan sát được hệ vân giao thoa” trên Google Docs/Padlet chung của lớp.",
+       "en": "**Collaborate:** each group finishes the report “Conditions for seeing an interference pattern” in the class Google Docs or Padlet."
       },
       {
        "vi": "**AI (NLc, NLd):** dùng mô phỏng (PhET Giao thoa sóng, màn hình Khe) đổi bước sóng và khoảng cách khe, so với dự đoán bằng công thức; viết 3 câu: dữ liệu vào – mô hình – kết quả.",
@@ -3542,7 +3522,7 @@ window.BAI_GIANG = {
      "ghi chú, dán nhãn"
     ]
    ],
-   "meo": "PPT không có nhiệm vụ về nhà → bài giảng bổ sung theo Phụ lục III (3.1.NC1a, 2.4.NC1a, NLc, NLd). Đáp án câu hỏi: S₁S₂ = 3λ → |d₂ − d₁| < 3λ → k = 0, ±1, ±2: 5 cực đại (không tính hai nguồn)."
+   "meo": "PPT không có nhiệm vụ về nhà → bài giảng bổ sung theo Phụ lục III (NLc, NLd). Đáp án câu hỏi: S₁S₂ = 3λ → |d₂ − d₁| < 3λ → k = 0, ±1, ±2: 5 cực đại (không tính hai nguồn)."
   },
   {
    "tieu": {

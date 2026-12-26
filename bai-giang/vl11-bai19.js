@@ -402,7 +402,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; recall gravitational and elastic potential energy; predict that a charge in a field has potential energy."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.2.NC1b, 2.4.NC1a, 1.3.NC1a, AI NLc, NLb; bảng từ vựng Lesson 19; câu hỏi khởi động từ PPT (thế năng trọng trường, thế năng đàn hồi) và câu hỏi mở đầu SGK tr.76; ô chữ 6 hàng, từ khoá ENERGY.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1b, AI NLc, NLb; bảng từ vựng Lesson 19; câu hỏi khởi động từ PPT (thế năng trọng trường, thế năng đàn hồi) và câu hỏi mở đầu SGK tr.76; ô chữ 6 hàng, từ khoá ENERGY.",
      "en": "Objectives; digital skills and AI goals; the Lesson 19 vocabulary list; the warm-up questions from the teacher's slides (gravitational and elastic potential energy) and the opening question on p.76; a 6-row crossword with the keyword ENERGY."
     },
     "sanPham": {
@@ -542,8 +542,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Tính được công của lực điện khi điện tích di chuyển trong điện trường đều; nêu được công không phụ thuộc hình dạng đường đi, trường tĩnh điện là trường thế. Quan sát điện trường, đường đẳng thế; đánh giá thông tin từ mô phỏng (1.2.NC1b) để thấy năng lượng của điện tích chỉ phụ thuộc vị trí.",
-     "en": "Calculate the work done by the electric force when a charge moves in a uniform field; state that it does not depend on the path, and that the electrostatic field is conservative. Observe the field and equipotential lines; evaluate information from a simulation (1.2.NC1b) to see that a charge's energy depends only on its position."
+     "vi": "Tính được công của lực điện khi điện tích di chuyển trong điện trường đều; nêu được công không phụ thuộc hình dạng đường đi, trường tĩnh điện là trường thế. Quan sát điện trường, đường đẳng thế; đánh giá thông tin từ mô phỏng để thấy năng lượng của điện tích chỉ phụ thuộc vị trí.",
+     "en": "Calculate the work done by the electric force when a charge moves in a uniform field; state that it does not depend on the path, and that the electrostatic field is conservative. Observe the field and equipotential lines; evaluate information from a simulation to see that a charge's energy depends only on its position."
     },
     "noiDung": {
      "vi": "Hình 19.1 SGK tr.76 (đường đi MN, MPN trong điện trường đều); A_MN = qEd (19.1), d = MM' là độ dài đại số hình chiếu; ví dụ tính công cho điện tích dương và electron. PhET Charges and Fields: đặt điện tích, bật Electric Field, dùng cảm biến đo điện thế, vẽ đường đẳng thế; dịch chuyển dọc đường đẳng thế không tốn công.",
@@ -714,8 +714,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards"
     },
     "mucTieu": {
-     "vi": "Nêu được thế năng trong điện trường bất kì W_M = A_M∞ (19.3), W_M = V_M·q (19.4), tỉ lệ với q; vận dụng tính công, thế năng theo các bước. Củng cố biểu thức A = qEd và tính chất công trên đường cong kín. Vận dụng A = qEd, A_MN = W_M − W_N, định lí động năng giải bài tập; tổ chức trình bày lời giải có hệ thống (1.3.NC1a). Trình bày quy trình xử lí dữ liệu của AI (thu thập q, E, vị trí → mô hình A = qEd → đánh giá biến thiên năng lượng) – NLc; đánh giá tính xác thực của kết quả AI, có trách nhiệm khi dùng – NLb. Củng cố công của lực điện, thế năng điện, liên hệ công – thế năng qua trắc nghiệm nhanh.",
-     "en": "State the potential energy in any field W_M = A_M∞ (19.3), W_M = V_M q (19.4), proportional to q; calculate work and potential energy step by step. Consolidate A = qEd and the work along a closed path. Use A = qEd, A_MN = W_M − W_N and the work–energy theorem to solve problems; organise and present solutions clearly (1.3.NC1a). Describe how an AI processes data (collect q, E and positions → model A = qEd → judge the energy change) – NLc; judge whether AI results are correct and use them responsibly – NLb. Consolidate the work done by the electric force, electric potential energy and the work–energy link through quick quizzes."
+     "vi": "Nêu được thế năng trong điện trường bất kì W_M = A_M∞ (19.3), W_M = V_M·q (19.4), tỉ lệ với q; vận dụng tính công, thế năng theo các bước. Củng cố biểu thức A = qEd và tính chất công trên đường cong kín. Vận dụng A = qEd, A_MN = W_M − W_N, định lí động năng giải bài tập; tổ chức trình bày lời giải có hệ thống. Trình bày quy trình xử lí dữ liệu của AI (thu thập q, E, vị trí → mô hình A = qEd → đánh giá biến thiên năng lượng) – NLc; đánh giá tính xác thực của kết quả AI, có trách nhiệm khi dùng – NLb. Củng cố công của lực điện, thế năng điện, liên hệ công – thế năng qua trắc nghiệm nhanh.",
+     "en": "State the potential energy in any field W_M = A_M∞ (19.3), W_M = V_M q (19.4), proportional to q; calculate work and potential energy step by step. Consolidate A = qEd and the work along a closed path. Use A = qEd, A_MN = W_M − W_N and the work–energy theorem to solve problems; organise and present solutions clearly. Describe how an AI processes data (collect q, E and positions → model A = qEd → judge the energy change) – NLc; judge whether AI results are correct and use them responsibly – NLb. Consolidate the work done by the electric force, electric potential energy and the work–energy link through quick quizzes."
     },
     "noiDung": {
      "vi": "Thế năng đặc trưng cho khả năng sinh công của điện trường; mốc ở vô cực; (19.3), (19.4); câu hỏi 1–2 SGK tr.78 (công bằng độ giảm thế năng; thế năng âm); bài tập ví dụ Worksheet 19 (5,0 cm, 600 V, 3,0 cm). Câu 1, Câu 3 luyện tập trong PPT của thầy. PPT Câu 4 (4·10⁻⁴ J), Câu 5 (1,5 J), Câu 7 (2·10⁴ m/s), Câu 8 (tam giác đều, 1,0·10⁻⁴ J). Sơ đồ quy trình; bảng 4 trường hợp “trợ lý AI” đã tính, có 2 hàng sai (sai dấu với electron; dùng chiều dài đường đi). 8 hộp quà; 7 câu đúng/sai.",
@@ -1100,32 +1100,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Đánh giá thông tin từ video, mô phỏng sự dịch chuyển của điện tích để rút ra cách xác định thế năng tại một điểm.",
-         "en": "Evaluate information from videos and simulations of moving charges to work out how to find the potential energy at a point."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác (Google Docs, Padlet) để nhóm cùng thảo luận, viết báo cáo cách xây dựng công thức thế năng từ công cơ học.",
-         "en": "Suggest online tools (Google Docs, Padlet) for the group to discuss and write together how the potential energy formula comes from mechanical work."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Tổ chức, lưu trữ, trình bày dữ liệu về biến thiên năng lượng khi điện tích di chuyển để trình bày lời giải có hệ thống.",
-         "en": "Organise, store and present data on energy changes of a moving charge to lay out solutions clearly."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS dùng ít nhất 2 cách tìm (từ khoá cụ thể, thêm từ khoá, đặt cụm từ trong ngoặc kép, lọc theo thời gian) để tìm được 2 nguồn về sự biến đổi thế năng điện trong thực tế (sét, máy gia tốc hạt) và ghi lại từ khoá nào cho kết quả tốt hơn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1196,7 +1176,7 @@ window.BAI_GIANG = {
      "có trách nhiệm"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLb) của Phụ lục III, Bài 19. Hoạt động cụ thể: slide 10 (mô phỏng PhET – 1.2.NC1b), slide 12 và 25 (Google Docs/Padlet – 2.4.NC1a), slide 16–18 (trình bày dữ liệu – 1.3.NC1a), slide 19 (quy trình AI – NLc; kiểm tra kết quả AI – NLb)."
+   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLb) của Phụ lục III, Bài 19. Hoạt động cụ thể: slide 10 (mô phỏng PhET – 1.1.NC1b), slide 12 và 25 (Google Docs/Padlet – 1.1.NC1b), slide 16–18 (trình bày dữ liệu – 1.1.NC1b), slide 19 (quy trình AI – NLc; kiểm tra kết quả AI – NLb)."
   },
   {
    "phut": 4,
@@ -2095,7 +2075,7 @@ window.BAI_GIANG = {
      "lộ trình, đường đi"
     ]
    ],
-   "meo": "Năng lực số 1.2.NC1b (Phụ lục III: đánh giá video/tài liệu mô phỏng sự dịch chuyển của điện tích để rút ra cách xác định thế năng). PhET Charges and Fields có cảm biến điện thế (V) và nút vẽ đường đẳng thế; điện thế là nội dung Bài 20 – ở đây chỉ dùng để thấy “năng lượng phụ thuộc vị trí”. Không có mạng: bỏ qua slide này, dùng hình slide 7. Liên kết đã kiểm tra 14/12/2026."
+   "meo": "Năng lực số 1.1.NC1b (Phụ lục III: đánh giá video/tài liệu mô phỏng sự dịch chuyển của điện tích để rút ra cách xác định thế năng). PhET Charges and Fields có cảm biến điện thế (V) và nút vẽ đường đẳng thế; điện thế là nội dung Bài 20 – ở đây chỉ dùng để thấy “năng lượng phụ thuộc vị trí”. Không có mạng: bỏ qua slide này, dùng hình slide 7. Liên kết đã kiểm tra 14/12/2026."
   },
   {
    "phut": 8,
@@ -2421,7 +2401,7 @@ window.BAI_GIANG = {
      "tương tự"
     ]
    ],
-   "meo": "Liên hệ A_MN = W_M − W_N theo trang tóm tắt và tài liệu tập huấn (Summary). Năng lực số 2.4.NC1a: nhóm cùng điền bảng so sánh trên Google Docs/Padlet (“cách xây dựng công thức thế năng từ công cơ học”); không có mạng thì dùng bảng phụ. Lưu ý học sinh: electron (q < 0) thì “bản âm làm mốc” cho thế năng âm ở giữa hai bản."
+   "meo": "Liên hệ A_MN = W_M − W_N theo trang tóm tắt và tài liệu tập huấn (Summary). Năng lực số 1.1.NC1b: nhóm cùng điền bảng so sánh trên Google Docs/Padlet (“cách xây dựng công thức thế năng từ công cơ học”); không có mạng thì dùng bảng phụ. Lưu ý học sinh: electron (q < 0) thì “bản âm làm mốc” cho thế năng âm ở giữa hai bản."
   },
   {
    "phut": 8,
@@ -2913,7 +2893,7 @@ window.BAI_GIANG = {
      "kết quả"
     ]
    ],
-   "meo": "Câu 4, Câu 5 luyện tập trong PowerPoint của thầy (đáp án A, C – đã tính lại: 4·10⁻⁴ J; 1,5 J). Năng lực số 1.3.NC1a: yêu cầu học sinh trình bày theo khung “dữ kiện – công thức – kết quả” (có thể lập bảng tính q, E, d, A, W trên máy tính để lưu trữ các bài)."
+   "meo": "Câu 4, Câu 5 luyện tập trong PowerPoint của thầy (đáp án A, C – đã tính lại: 4·10⁻⁴ J; 1,5 J). Năng lực số 1.1.NC1b: yêu cầu học sinh trình bày theo khung “dữ kiện – công thức – kết quả” (có thể lập bảng tính q, E, d, A, W trên máy tính để lưu trữ các bài)."
   },
   {
    "phut": 5,
@@ -3940,12 +3920,12 @@ window.BAI_GIANG = {
        "en": "Study the lesson; do the Physics 11 workbook exercises for Lesson 19, the Lesson 19 practice test on the website and Worksheet 19."
       },
       {
-       "vi": "**Nhiệm vụ nhóm (2.4.NC1a, 1.2.NC1b):** trên Padlet/Google Docs, cùng viết báo cáo ngắn “Từ công cơ học đến công thức thế năng điện” (có bảng so sánh trọng trường – điện trường và 1 video/mô phỏng tin cậy đã kiểm tra nguồn).",
-       "en": "**Group task (2.4.NC1a, 1.2.NC1b):** on Padlet or Google Docs, write a short report together, “From mechanical work to the formula for electric potential energy” (with a gravity–electric comparison table and one reliable video or simulation whose source you have checked)."
+       "vi": "**Nhiệm vụ nhóm:** trên Padlet/Google Docs, cùng viết báo cáo ngắn “Từ công cơ học đến công thức thế năng điện” (có bảng so sánh trọng trường – điện trường và 1 video/mô phỏng tin cậy đã kiểm tra nguồn).",
+       "en": "**Group task:** on Padlet or Google Docs, write a short report together, “From mechanical work to the formula for electric potential energy” (with a gravity–electric comparison table and one reliable video or simulation whose source you have checked)."
       },
       {
-       "vi": "**Dữ liệu & AI (1.3.NC1a, NLc, NLb):** lập bảng tính các cột q, E, d, A, W cho các bài đã làm; hỏi một công cụ AI một bài tương tự rồi kiểm tra lại bằng A = qEd, ghi rõ chỗ AI đúng/sai.",
-       "en": "**Data & AI (1.3.NC1a, NLc, NLb):** make a spreadsheet with columns q, E, d, A, W for the problems you have solved; ask an AI tool a similar problem, check it with A = qEd and note where it was right or wrong."
+       "vi": "**Dữ liệu & AI (NLc, NLb):** lập bảng tính các cột q, E, d, A, W cho các bài đã làm; hỏi một công cụ AI một bài tương tự rồi kiểm tra lại bằng A = qEd, ghi rõ chỗ AI đúng/sai.",
+       "en": "**Data & AI (NLc, NLb):** make a spreadsheet with columns q, E, d, A, W for the problems you have solved; ask an AI tool a similar problem, check it with A = qEd and note where it was right or wrong."
       },
       {
        "vi": "Chuẩn bị Bài 20. Điện thế.",
@@ -3995,7 +3975,7 @@ window.BAI_GIANG = {
      "nguồn"
     ]
    ],
-   "meo": "Nhiệm vụ về nhà đáp ứng năng lực số 1.2.NC1b, 2.4.NC1a, 1.3.NC1a và NLc, NLb (Phụ lục III, Bài 19). Có thể giao đề luyện tập Bài 19 trên trang (nếu đã có)."
+   "meo": "Nhiệm vụ về nhà đáp ứng năng lực số 1.1.NC1b và NLc, NLb (Phụ lục III, Bài 19). Có thể giao đề luyện tập Bài 19 trên trang (nếu đã có)."
   },
   {
    "tieu": {

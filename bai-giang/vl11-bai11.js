@@ -420,8 +420,8 @@ window.BAI_GIANG = {
      "en": "Set the scene: phones and the Internet share information around the globe; review Lessons 8 and 9 (wavelength, frequency, transverse waves); meet the key words; know the objectives, digital skills and AI goals."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1b; khung AI NLa, NLc, NLb; bảng từ vựng Lesson 11; câu hỏi khởi động SGK tr.44; ô chữ 5 hàng, từ khoá LIGHT.",
-     "en": "Objectives; digital skills 1.1.NC1b, 1.2.NC1b, 3.1.NC1b; AI goals NLa, NLc, NLb; the Lesson 11 vocabulary list; the warm-up question on page 44; a 5-row crossword with the keyword LIGHT."
+     "vi": "Mục tiêu; năng lực số 1.1.NC1a; khung AI NLa, NLc, NLb; bảng từ vựng Lesson 11; câu hỏi khởi động SGK tr.44; ô chữ 5 hàng, từ khoá LIGHT.",
+     "en": "Objectives; digital skills 1.1.NC1a; AI goals NLa, NLc, NLb; the Lesson 11 vocabulary list; the warm-up question on page 44; a 5-row crossword with the keyword LIGHT."
     },
     "sanPham": {
      "vi": "Câu trả lời dự đoán “thông tin được mang bởi sóng (sóng điện từ)”; từ khoá LIGHT.",
@@ -595,8 +595,8 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Các nhóm đọc SGK tr.45–47, tìm kiếm thêm (nếu có mạng, theo 1.1.NC1b), ghi phiếu nhóm; cá nhân tính tần số bằng máy tính cầm tay.",
-      "en": "Groups read pages 45–47, search for more information (if online, 1.1.NC1b) and fill in their sheet; each student calculates frequencies with a calculator.",
+      "vi": "Các nhóm đọc SGK tr.45–47, tìm kiếm thêm (nếu có mạng, theo 1.1.NC1a), ghi phiếu nhóm; cá nhân tính tần số bằng máy tính cầm tay.",
+      "en": "Groups read pages 45–47, search for more information (if online) and fill in their sheet; each student calculates frequencies with a calculator.",
       "noi": [
        [
         "Use the sentence frame: Infrared radiation is used in …",
@@ -642,8 +642,8 @@ window.BAI_GIANG = {
      "en": "Expert groups: one type of radiation per group, cross-sharing"
     },
     "mucTieu": {
-     "vi": "Liệt kê được bậc độ lớn bước sóng của các bức xạ chủ yếu trong thang sóng điện từ; nêu nguồn phát, tính chất, ứng dụng; tính phạm vi tần số từ bước sóng. Hệ thống hoá thang sóng bằng sơ đồ tư duy (3.1.NC1b); đánh giá thông tin (1.2.NC1b); biết AI giúp tối ưu vùng phủ sóng, tiết kiệm điện trạm phát (NLa); cải tiến câu lệnh hỏi AI (NLc); phân biệt dữ liệu khoa học với tin giả (NLb).",
-     "en": "List the order of magnitude of the wavelengths of the main radiations in the spectrum; give their sources, properties and uses; calculate frequency ranges from wavelengths. Organise the spectrum in a mind map (3.1.NC1b); evaluate information (1.2.NC1b); see how AI can optimise coverage and save energy at base stations (NLa); improve prompts (NLc); tell scientific data from fake news (NLb)."
+     "vi": "Liệt kê được bậc độ lớn bước sóng của các bức xạ chủ yếu trong thang sóng điện từ; nêu nguồn phát, tính chất, ứng dụng; tính phạm vi tần số từ bước sóng. Hệ thống hoá thang sóng bằng sơ đồ tư duy; đánh giá thông tin; biết AI giúp tối ưu vùng phủ sóng, tiết kiệm điện trạm phát (NLa); cải tiến câu lệnh hỏi AI (NLc); phân biệt dữ liệu khoa học với tin giả (NLb).",
+     "en": "List the order of magnitude of the wavelengths of the main radiations in the spectrum; give their sources, properties and uses; calculate frequency ranges from wavelengths. Organise the spectrum in a mind map; evaluate information; see how AI can optimise coverage and save energy at base stations (NLa); improve prompts (NLc); tell scientific data from fake news (NLb)."
     },
     "noiDung": {
      "vi": "Hình 11.3; nhiệm vụ 4 nhóm theo PPT; 1. ánh sáng nhìn thấy (so sánh tần số đỏ – tím); 2. hồng ngoại; 3. tử ngoại (câu hỏi mặt nạ thợ hàn, Mặt Trời và tầng ozone); 4. sóng vô tuyến (Hình 11.4); 5. tia X; 6. tia gamma; Bảng 11.1 tính phạm vi tần số. Sắp 7 thẻ vùng sóng và thẻ ứng dụng thành sơ đồ (giấy hoặc số); so sánh câu lệnh hỏi AI “kém” và “tốt”; đánh giá 3 thông tin về tác hại của sóng điện từ (đúng / sai / cần kiểm chứng).",
@@ -673,8 +673,8 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Các nhóm đọc SGK tr.45–47, tìm kiếm thêm (nếu có mạng, theo 1.1.NC1b), ghi phiếu nhóm; cá nhân tính tần số bằng máy tính cầm tay. Nhóm sắp thẻ, nối ứng dụng; thảo luận 3 thông tin và câu lệnh AI.",
-      "en": "Groups read pages 45–47, search for more information (if online, 1.1.NC1b) and fill in their sheet; each student calculates frequencies with a calculator. Groups arrange the cards and link the uses; they discuss the 3 claims and the AI prompts.",
+      "vi": "Các nhóm đọc SGK tr.45–47, tìm kiếm thêm (nếu có mạng, theo 1.1.NC1a), ghi phiếu nhóm; cá nhân tính tần số bằng máy tính cầm tay. Nhóm sắp thẻ, nối ứng dụng; thảo luận 3 thông tin và câu lệnh AI.",
+      "en": "Groups read pages 45–47, search for more information (if online) and fill in their sheet; each student calculates frequencies with a calculator. Groups arrange the cards and link the uses; they discuss the 3 claims and the AI prompts.",
       "noi": [
        [
         "Use the sentence frame: Infrared radiation is used in …",
@@ -1036,32 +1036,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Tìm kiếm, lọc thông tin trên môi trường số về bậc độ lớn bước sóng của các bức xạ (từ sóng vô tuyến đến tia gamma) và ứng dụng của chúng.",
-         "en": "Search for and filter digital information on the wavelengths of the radiations (from radio waves to gamma rays) and their uses."
-        }
-       ],
-       [
-        {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
-        },
-        {
-         "vi": "Đánh giá dữ liệu, nội dung số về tính chất của sóng điện từ (phản xạ, khúc xạ, giao thoa) để hiểu bản chất sóng ngang.",
-         "en": "Judge digital data and content on the properties of electromagnetic waves (reflection, refraction, interference) to understand that they are transverse."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo sơ đồ tư duy số hoặc bài trình chiếu hệ thống hoá thang sóng điện từ và tốc độ truyền sóng trong chân không.",
-         "en": "Make a digital mind map or slideshow that organises the spectrum and the speed of the waves in a vacuum."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: HS viết được 1 câu hỏi muốn tìm hiểu về ứng dụng của sóng điện từ, chọn được 2 nguồn trả lời đúng câu hỏi đó và tự kiểm tra thông tin tìm được đã đủ hay còn thiếu; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1147,7 +1127,7 @@ window.BAI_GIANG = {
      "tin giả"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 11: 1.1.NC1b, 1.2.NC1b, 3.1.NC1b; NLa, NLc, NLb). Hoạt động cụ thể: slide 12–17 (tìm kiếm thông tin theo nhóm, 1.1), slide 8–9 và 11 (tính chất sóng, mô phỏng, 1.2), slide 19 (sơ đồ tư duy 3.1, NLa, NLc, NLb)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 11: 1.1.NC1a, NLa, NLc, NLb). Hoạt động cụ thể: slide 12–17 (tìm kiếm thông tin theo nhóm, 1.1), slide 8–9 và 11 (tính chất sóng, mô phỏng, 1.2), slide 19 (sơ đồ tư duy 3.1, NLa, NLc, NLb)."
   },
   {
    "phut": 4,
@@ -1726,7 +1706,7 @@ window.BAI_GIANG = {
      "dao động"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy, slide 4 (I. Sóng điện từ: định nghĩa, sóng ngang) và SGK tr.44. Hình vẽ lại (PPT không có hình E, B); ý “E⃗ ⊥ B⃗ ⊥ phương truyền” theo trang tóm tắt bai/vl11-b11 – SGK 11 chỉ nêu “sóng điện từ là sóng ngang”, chi tiết điện từ trường học ở Vật lí 12. Năng lực số 1.2.NC1b: học sinh đánh giá dữ liệu về phản xạ, khúc xạ, giao thoa để củng cố bản chất sóng ngang."
+   "meo": "Theo PowerPoint của thầy, slide 4 (I. Sóng điện từ: định nghĩa, sóng ngang) và SGK tr.44. Hình vẽ lại (PPT không có hình E, B); ý “E⃗ ⊥ B⃗ ⊥ phương truyền” theo trang tóm tắt bai/vl11-b11 – SGK 11 chỉ nêu “sóng điện từ là sóng ngang”, chi tiết điện từ trường học ở Vật lí 12. Năng lực số 1.1.NC1a: học sinh đánh giá dữ liệu về phản xạ, khúc xạ, giao thoa để củng cố bản chất sóng ngang."
   },
   {
    "phut": 5,
@@ -2311,7 +2291,7 @@ window.BAI_GIANG = {
      "chuyên gia"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Ghép thẻ theo nhóm — Theo PowerPoint của thầy, slide “II. Thang sóng điện từ” và “Nhiệm vụ” (4 nhóm đúng như PPT) và SGK tr.45, Hình 11.3 (vẽ lại). Năng lực số 1.1.NC1b: nhóm có mạng tìm thêm bậc độ lớn bước sóng và ứng dụng, ghi nguồn. Mẫu báo cáo song ngữ: Name – Wavelength – Source – Uses – Dangers. Hình tách “Vi ba” thành dải riêng như Hình 11.3 SGK; theo Bảng 11.1, vi ba (1 mm – 1 m) là một phần của sóng vô tuyến (1 mm – 100 km)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Ghép thẻ theo nhóm — Theo PowerPoint của thầy, slide “II. Thang sóng điện từ” và “Nhiệm vụ” (4 nhóm đúng như PPT) và SGK tr.45, Hình 11.3 (vẽ lại). Năng lực số 1.1.NC1a: nhóm có mạng tìm thêm bậc độ lớn bước sóng và ứng dụng, ghi nguồn. Mẫu báo cáo song ngữ: Name – Wavelength – Source – Uses – Dangers. Hình tách “Vi ba” thành dải riêng như Hình 11.3 SGK; theo Bảng 11.1, vi ba (1 mm – 1 m) là một phần của sóng vô tuyến (1 mm – 100 km)."
   },
   {
    "phut": 4,
@@ -3120,16 +3100,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**A. Sơ đồ tư duy (3.1.NC1b):** sắp 7 thẻ vùng sóng từ bước sóng dài nhất đến ngắn nhất, nối mỗi vùng với 1 thẻ ứng dụng (giấy A0 hoặc công cụ sơ đồ tư duy số).",
-       "en": "**A. Mind map (3.1.NC1b):** arrange the 7 region cards from the longest to the shortest wavelength and link each region to one use card (A0 paper or a digital mind-map tool)."
+       "vi": "**A. Sơ đồ tư duy:** sắp 7 thẻ vùng sóng từ bước sóng dài nhất đến ngắn nhất, nối mỗi vùng với 1 thẻ ứng dụng (giấy A0 hoặc công cụ sơ đồ tư duy số).",
+       "en": "**A. Mind map:** arrange the 7 region cards from the longest to the shortest wavelength and link each region to one use card (A0 paper or a digital mind-map tool)."
       },
       {
        "vi": "**B. Cải tiến câu lệnh (NLc):** câu lệnh kém: “Tia X là gì?”. Câu lệnh tốt: “Em là học sinh lớp 11. Lập bảng so sánh bước sóng, nguồn phát, một ứng dụng y tế và cách phòng tránh tác hại của tia X và tia gamma; ghi nguồn tham khảo.” Vì sao câu thứ hai tốt hơn?",
        "en": "**B. Improving a prompt (NLc):** weak prompt: “What are X-rays?”. Better prompt: “I am a grade 11 student. Make a table comparing the wavelength, source, one medical use and how to stay safe for X-rays and gamma rays; list your sources.” Why is the second one better?"
       },
       {
-       "vi": "**C. Đúng, sai hay cần kiểm chứng? (1.2.NC1b, NLb)** (1) “Sóng 5G làm lây lan virus.” (2) “Tia tử ngoại có thể làm bỏng da.” (3) Một bài viết do AI tạo nói “đứng gần lò vi sóng đang chạy sẽ bị nhiễm phóng xạ”.",
-       "en": "**C. True, false or needs checking? (1.2.NC1b, NLb)** (1) “5G waves spread viruses.” (2) “Ultraviolet can burn the skin.” (3) An AI-written post says “standing near a working microwave oven makes you radioactive”."
+       "vi": "**C. Đúng, sai hay cần kiểm chứng? (NLb)** (1) “Sóng 5G làm lây lan virus.” (2) “Tia tử ngoại có thể làm bỏng da.” (3) Một bài viết do AI tạo nói “đứng gần lò vi sóng đang chạy sẽ bị nhiễm phóng xạ”.",
+       "en": "**C. True, false or needs checking? (NLb)** (1) “5G waves spread viruses.” (2) “Ultraviolet can burn the skin.” (3) An AI-written post says “standing near a working microwave oven makes you radioactive”."
       },
       {
        "vi": "**D. AI vì cộng đồng (NLa):** trạm phát sóng tốn nhiều điện. AI có thể dự đoán lúc ít người dùng (ban đêm) để giảm công suất, điều chỉnh hướng anten để phủ sóng tốt hơn. Em đề xuất thêm một ý.",
@@ -3197,7 +3177,7 @@ window.BAI_GIANG = {
      "trạm phát sóng"
     ]
    ],
-   "meo": "Hoạt động năng lực số/AI theo Phụ lục III (3.1.NC1b, 1.2.NC1b; NLa, NLc, NLb), làm được khi không có mạng: thẻ giấy (in 7 thẻ vùng sóng + 7 thẻ ứng dụng), câu lệnh AI in sẵn để so sánh, 3 thông tin để thảo luận. Lớp có mạng: làm sơ đồ bằng công cụ số, thử 2 câu lệnh với một trợ lí AI và tra thông tin ở trang của WHO hoặc Bộ Y tế. Đáp án C: (1) sai; (2) đúng (SGK tr.46); (3) sai – vi ba không phải bức xạ ion hoá, không gây nhiễm phóng xạ; vẫn không nên nhìn sát lò hỏng cửa. Thiếu giờ: giao phần A cho về nhà."
+   "meo": "Hoạt động năng lực số/AI theo Phụ lục III (NLa, NLc, NLb), làm được khi không có mạng: thẻ giấy (in 7 thẻ vùng sóng + 7 thẻ ứng dụng), câu lệnh AI in sẵn để so sánh, 3 thông tin để thảo luận. Lớp có mạng: làm sơ đồ bằng công cụ số, thử 2 câu lệnh với một trợ lí AI và tra thông tin ở trang của WHO hoặc Bộ Y tế. Đáp án C: (1) sai; (2) đúng (SGK tr.46); (3) sai – vi ba không phải bức xạ ion hoá, không gây nhiễm phóng xạ; vẫn không nên nhìn sát lò hỏng cửa. Thiếu giờ: giao phần A cho về nhà."
   },
   {
    "phut": 4,
@@ -3738,8 +3718,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 11; do the Physics 11 workbook exercises and the Lesson 11 practice test on the website."
       },
       {
-       "vi": "**Sơ đồ tư duy số (3.1.NC1b):** hoàn thiện sơ đồ thang sóng điện từ của nhóm (tên Anh – Việt, bước sóng, nguồn, ứng dụng, tác hại, tốc độ c), nộp vào thư mục lớp.",
-       "en": "**Digital mind map (3.1.NC1b):** finish your group's spectrum mind map (English and Vietnamese names, wavelengths, sources, uses, dangers, speed c) and upload it to the class folder."
+       "vi": "**Sơ đồ tư duy số:** hoàn thiện sơ đồ thang sóng điện từ của nhóm (tên Anh – Việt, bước sóng, nguồn, ứng dụng, tác hại, tốc độ c), nộp vào thư mục lớp.",
+       "en": "**Digital mind map:** finish your group's spectrum mind map (English and Vietnamese names, wavelengths, sources, uses, dangers, speed c) and upload it to the class folder."
       },
       {
        "vi": "**AI (NLc, NLb):** viết 2 câu lệnh hỏi AI về một ứng dụng y tế của sóng điện từ, so sánh câu trả lời và kiểm chứng bằng một nguồn chính thống.",
@@ -3792,7 +3772,7 @@ window.BAI_GIANG = {
      "giao thoa"
     ]
    ],
-   "meo": "Sản phẩm đáp ứng năng lực số 3.1.NC1b, 1.1.NC1b và khung AI NLc, NLb (Phụ lục III). Phiếu ra lớp theo khbd.clil.danhGia.exit (đáp số FM: 3 m)."
+   "meo": "Sản phẩm đáp ứng năng lực số 1.1.NC1a và khung AI NLc, NLb (Phụ lục III). Phiếu ra lớp theo khbd.clil.danhGia.exit (đáp số FM: 3 m)."
   },
   {
    "tieu": {

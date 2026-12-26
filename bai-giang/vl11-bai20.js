@@ -400,7 +400,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; review electric potential energy; raise the question: what does “potential” in “high potential (voltage)” mean?"
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1b, 5.2.NC1b, 1.3.NC1b, AI NLc, NLd; bảng từ vựng Lesson 20; câu hỏi mở đầu SGK tr.79 (đường dây cao thế, trung thế, hạ thế – “thế” hiểu thế nào, có liên quan thế năng điện Bài 19?), trùng PPT của thầy; ôn thế năng điện (Bài 19); ô chữ 7 hàng, từ khoá VOLTAGE.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1c, AI NLc, NLd; bảng từ vựng Lesson 20; câu hỏi mở đầu SGK tr.79 (đường dây cao thế, trung thế, hạ thế – “thế” hiểu thế nào, có liên quan thế năng điện Bài 19?), trùng PPT của thầy; ôn thế năng điện (Bài 19); ô chữ 7 hàng, từ khoá VOLTAGE.",
      "en": "Objectives; digital skills and AI goals; the Lesson 20 vocabulary list; the opening question on p.79 (high-, medium- and low-voltage lines – what does “potential” mean, is it related to the potential energy of Lesson 19?), also in the teacher's slides; review electric potential energy (Lesson 19); a 7-row crossword with the keyword VOLTAGE."
     },
     "sanPham": {
@@ -750,8 +750,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Vận dụng A = qU và U = Ed giải bài tập theo 3 bước. Mô tả hệ thống mô phỏng điện thế (đầu vào – thuật toán – đầu ra); tổ chức dữ liệu V theo x thành bảng; dùng công thức đánh giá dự đoán của AI (NLc, NLd, 1.3.NC1b, 5.2.NC1b). Củng cố điện thế, hiệu điện thế, U = Ed, A = qU qua trắc nghiệm nhanh.",
-     "en": "Use A = qU and U = Ed to solve problems in 3 steps. Describe a potential simulator (input – algorithm – output); organise V–x data in a table; use a formula to judge an AI prediction (NLc, NLd, 1.3.NC1b, 5.2.NC1b). Consolidate potential, potential difference, U = Ed and A = qU through quick quizzes."
+     "vi": "Vận dụng A = qU và U = Ed giải bài tập theo 3 bước. Mô tả hệ thống mô phỏng điện thế (đầu vào – thuật toán – đầu ra); tổ chức dữ liệu V theo x thành bảng; dùng công thức đánh giá dự đoán của AI (NLc, NLd). Củng cố điện thế, hiệu điện thế, U = Ed, A = qU qua trắc nghiệm nhanh.",
+     "en": "Use A = qU and U = Ed to solve problems in 3 steps. Describe a potential simulator (input – algorithm – output); organise V–x data in a table; use a formula to judge an AI prediction (NLc, NLd). Consolidate potential, potential difference, U = Ed and A = qU through quick quizzes."
     },
     "noiDung": {
      "vi": "Ví dụ mẫu Worksheet 20 (2,0 μC từ 150 V đến 50 V: 2,0·10⁻⁴ J); hai bản cách 4 cm, E = 2 500 V/m: U = 100 V. Sơ đồ khối; bảng “trợ lý AI” với hai bản cách 5 cm, U = 200 V, x = 1; 2; 3; 4 cm; phát hiện hàng sai (80 V thay vì 120 V – AI lấy nhầm mốc bản dương). 8 hộp quà (7 câu + 1 hộp may mắn); 7 câu đúng/sai.",
@@ -1104,32 +1104,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1c",
+         "en": "1.1.NC1c"
         },
         {
-         "vi": "Dùng kĩ thuật tìm kiếm để tự khai thác học liệu số, bài giảng điện tử, mô phỏng giúp hiểu khái niệm điện thế, hiệu điện thế.",
-         "en": "Use search techniques to find digital resources, e-lessons and simulations that help you understand potential and potential difference."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Chọn công cụ số phù hợp (máy tính cầm tay, bảng tính, mô phỏng) để tính liên hệ giữa cường độ điện trường E và hiệu điện thế U.",
-         "en": "Choose suitable digital tools (calculator, spreadsheet, simulation) to calculate the link between field strength E and potential difference U."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
-        },
-        {
-         "vi": "Tổ chức, sắp xếp dữ liệu điện thế tại các điểm khác nhau thành bảng có cấu trúc để phân tích quan hệ giữa lực và năng lượng.",
-         "en": "Organise data on the potential at different points in a structured table to analyse the link between force and energy."
+         "vi": "Chỉ cho người khác cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng. Cụ thể trong bài: HS tìm được 2 nguồn về điện thế, hiệu điện thế trong đời sống (đường dây cao thế, điện tâm đồ) và viết được bản chỉ dẫn từng bước để bạn tìm lại đúng nội dung; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show others how to access this data, information and content and how to move between them."
         }
        ],
        [
@@ -2229,7 +2209,7 @@ window.BAI_GIANG = {
      "số chỉ"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – gắn năng lực số 1.1.NC1b (khai thác học liệu số) và 1.3.NC1b (ghi số đo vào bảng có cấu trúc), NLc (mô phỏng xuất điện thế từ dữ liệu điện tích, vị trí). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Điện thế quanh điện tích điểm (V = kQ/r) không bắt buộc trong bài – chỉ cần học sinh thấy V giảm khi ra xa điện tích dương. Thiếu giờ: GV biểu diễn bước 1–2 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – gắn năng lực số 1.1.NC1c (khai thác học liệu số) và 1.1.NC1c (ghi số đo vào bảng có cấu trúc), NLc (mô phỏng xuất điện thế từ dữ liệu điện tích, vị trí). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Điện thế quanh điện tích điểm (V = kQ/r) không bắt buộc trong bài – chỉ cần học sinh thấy V giảm khi ra xa điện tích dương. Thiếu giờ: GV biểu diễn bước 1–2 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,
@@ -2558,7 +2538,7 @@ window.BAI_GIANG = {
      "pin, ắc quy"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Capacitor Lab: Basics – năng lực số 5.2.NC1b (dùng công cụ số để tính liên hệ E – U). Cần mạng; có bản tiếng Việt (đổi locale=en thành locale=vi). Không cần nói về điện dung – sẽ học ở Bài 21 (Tụ điện); slide này còn là cầu nối sang bài sau. Đã tính: 1,5/0,005 = 300 V/m. Thiếu giờ: GV biểu diễn bước 3 (2 phút)."
+   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Capacitor Lab: Basics – năng lực số 1.1.NC1c (dùng công cụ số để tính liên hệ E – U). Cần mạng; có bản tiếng Việt (đổi locale=en thành locale=vi). Không cần nói về điện dung – sẽ học ở Bài 21 (Tụ điện); slide này còn là cầu nối sang bài sau. Đã tính: 1,5/0,005 = 300 V/m. Thiếu giờ: GV biểu diễn bước 3 (2 phút)."
   },
   {
    "phut": 5,
@@ -2864,7 +2844,7 @@ window.BAI_GIANG = {
      "đầu ra"
     ]
    ],
-   "meo": "Hoạt động năng lực số/AI làm được cả khi không có mạng (giấy + máy tính cầm tay), theo Phụ lục III Bài 20: mục tiêu AI “nhận thức cách hệ thống AI xử lí dữ liệu để mô phỏng và tính các đại lượng năng lượng trừu tượng trong điện trường”; NLc (quy trình thu thập điện tích, vị trí → mô hình toán học → xuất điện thế), NLd (cấu trúc hệ thống: dữ liệu đầu vào, thuật toán tính năng lượng, kết quả đồ hoạ); 1.3.NC1b (tổ chức dữ liệu điện thế tại các điểm thành bảng), 5.2.NC1b (dùng công cụ số tính E – U). Số liệu “AI dự đoán” do bài giảng đặt ra (một hàng sai có chủ ý). Có mạng: nhập vào bảng tính (cột x, V = E*x, W = q*V) và vẽ đồ thị V – x (đường thẳng qua gốc)."
+   "meo": "Hoạt động năng lực số/AI làm được cả khi không có mạng (giấy + máy tính cầm tay), theo Phụ lục III Bài 20: mục tiêu AI “nhận thức cách hệ thống AI xử lí dữ liệu để mô phỏng và tính các đại lượng năng lượng trừu tượng trong điện trường”; NLc (quy trình thu thập điện tích, vị trí → mô hình toán học → xuất điện thế), NLd (cấu trúc hệ thống: dữ liệu đầu vào, thuật toán tính năng lượng, kết quả đồ hoạ); 1.1.NC1c (tổ chức dữ liệu điện thế tại các điểm thành bảng; dùng công cụ số tính E – U). Số liệu “AI dự đoán” do bài giảng đặt ra (một hàng sai có chủ ý). Có mạng: nhập vào bảng tính (cột x, V = E*x, W = q*V) và vẽ đồ thị V – x (đường thẳng qua gốc)."
   },
   {
    "phut": 5,
@@ -3455,8 +3435,8 @@ window.BAI_GIANG = {
        "en": "Study the lesson; do the Physics 11 workbook exercises for Lesson 20, the Lesson 20 practice test on the website and Worksheet 20 (questions 2–4)."
       },
       {
-       "vi": "**Năng lực số (1.3.NC1b, 5.2.NC1b):** lập bảng tính cột x (0 → 5 cm), V = E·x, W = q·V cho hai bản cách 5 cm, U = 200 V, q = +1 nC; vẽ đồ thị V – x.",
-       "en": "**Digital skills (1.3.NC1b, 5.2.NC1b):** make a spreadsheet with columns x (0 → 5 cm), V = E·x and W = q·V for plates 5 cm apart, U = 200 V, q = +1 nC; plot the V–x graph."
+       "vi": "**Năng lực số:** lập bảng tính cột x (0 → 5 cm), V = E·x, W = q·V cho hai bản cách 5 cm, U = 200 V, q = +1 nC; vẽ đồ thị V – x.",
+       "en": "**Digital skills:** make a spreadsheet with columns x (0 → 5 cm), V = E·x and W = q·V for plates 5 cm apart, U = 200 V, q = +1 nC; plot the V–x graph."
       },
       {
        "vi": "**AI (NLc, NLd):** hỏi một trợ lý AI “Tính điện thế tại điểm cách bản âm 3 cm” (không nói mốc) – kiểm tra câu trả lời, ghi lại AI đã chọn mốc nào; vẽ sơ đồ đầu vào – thuật toán – đầu ra.",
@@ -3510,7 +3490,7 @@ window.BAI_GIANG = {
      "tụ điện"
     ]
    ],
-   "meo": "Nhiệm vụ về nhà đáp ứng năng lực số 1.3.NC1b, 5.2.NC1b và NLc, NLd (Phụ lục III). Đáp số bảng tính: E = 4 000 V/m; V = 0; 40; 80; 120; 160; 200 V tại x = 0 → 5 cm; W = q·V = 0 → 2,0·10⁻⁷ J. Học sinh không có máy: làm trên giấy kẻ ô."
+   "meo": "Nhiệm vụ về nhà đáp ứng năng lực số 1.1.NC1c và NLc, NLd (Phụ lục III). Đáp số bảng tính: E = 4 000 V/m; V = 0; 40; 80; 120; 160; 200 V tại x = 0 → 5 cm; W = q·V = 0 → 2,0·10⁻⁷ J. Học sinh không có máy: làm trên giấy kẻ ô."
   },
   {
    "tieu": {

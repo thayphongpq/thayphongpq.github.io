@@ -410,7 +410,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; recall Lesson 5 with a crossword; state the starting question of the lesson."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.3.NC1a, 3.2.NC1a, 5.2.NC1b, khung AI NLc, NLa; bảng 10 từ khoá; ô chữ từ khoá ENERGY; sơ đồ “Em đã biết – Em đã học” (PPT) và câu hỏi SGK: dùng định luật bảo toàn cơ năng để tìm li độ, vận tốc được không?",
+     "vi": "Mục tiêu; năng lực số 3.2.NC1a, khung AI NLc, NLa; bảng 10 từ khoá; ô chữ từ khoá ENERGY; sơ đồ “Em đã biết – Em đã học” (PPT) và câu hỏi SGK: dùng định luật bảo toàn cơ năng để tìm li độ, vận tốc được không?",
      "en": "Objectives; digital skills and AI goals; the 10 key words; a crossword with the keyword ENERGY; the “What you know – What you have learnt” map (PowerPoint) and the textbook question: can we use the conservation of mechanical energy to find displacement and velocity?"
     },
     "sanPham": {
@@ -554,8 +554,8 @@ window.BAI_GIANG = {
      "en": "Teacher models one question – students work alone; tiered exercises"
     },
     "mucTieu": {
-     "vi": "Hệ thống công thức động năng, thế năng, cơ năng của con lắc lò xo, con lắc đơn; tính được năng lượng của con lắc đơn tại biên, vị trí cân bằng, vị trí bất kì và tìm vị trí Wđ = Wt. Dùng định luật bảo toàn cơ năng để tính thế năng khi biết tốc độ; đọc đồ thị Wt, Wđ theo li độ; tìm vị trí Wđ = nWt; quan sát sự chuyển hoá năng lượng trong mô phỏng (1.3.NC1a).",
-     "en": "Organise the formulas for kinetic, potential and mechanical energy of the spring–mass system and the simple pendulum; calculate the pendulum's energy at the extremes, at equilibrium and at any position, and find where Wd = Wt. Use conservation of mechanical energy to find the potential energy from the speed; read the Wt and Wd graphs against displacement; find where Wd = nWt; observe energy changes in a simulation (1.3.NC1a)."
+     "vi": "Hệ thống công thức động năng, thế năng, cơ năng của con lắc lò xo, con lắc đơn; tính được năng lượng của con lắc đơn tại biên, vị trí cân bằng, vị trí bất kì và tìm vị trí Wđ = Wt. Dùng định luật bảo toàn cơ năng để tính thế năng khi biết tốc độ; đọc đồ thị Wt, Wđ theo li độ; tìm vị trí Wđ = nWt; quan sát sự chuyển hoá năng lượng trong mô phỏng.",
+     "en": "Organise the formulas for kinetic, potential and mechanical energy of the spring–mass system and the simple pendulum; calculate the pendulum's energy at the extremes, at equilibrium and at any position, and find where Wd = Wt. Use conservation of mechanical energy to find the potential energy from the speed; read the Wt and Wd graphs against displacement; find where Wd = nWt; observe energy changes in a simulation."
     },
     "noiDung": {
      "vi": "Bảng công thức (PPT “Em đã học”); Ví dụ 1 SGK tr.27–28 (Hình 7.1): Wt = mgl(1 − cos α) ≈ ½mglα²; Wđ = Wt khi α = ±α₀/√2. Ví dụ 2 (m = 200 g, ω = 2π rad/s, A = 10 cm, v = 10 cm/s → Wt ≈ 0,038 J); Ví dụ 3 (Hình 7.2, k = 100 N/m → W₀ = 0,64 J); “Em nên biết” (PPT): bảng li độ – tỉ số Wđ/Wt; mô phỏng PhET Con lắc lò xo (màn hình Năng lượng) và Con lắc.",
@@ -644,8 +644,8 @@ window.BAI_GIANG = {
      "en": "Reading graphs step by step; pair discussion"
     },
     "mucTieu": {
-     "vi": "Dùng định luật bảo toàn cơ năng để tính thế năng khi biết tốc độ; đọc đồ thị Wt, Wđ theo li độ; tìm vị trí Wđ = nWt; quan sát sự chuyển hoá năng lượng trong mô phỏng (1.3.NC1a).",
-     "en": "Use conservation of mechanical energy to find the potential energy from the speed; read the Wt and Wd graphs against displacement; find where Wd = nWt; observe energy changes in a simulation (1.3.NC1a)."
+     "vi": "Dùng định luật bảo toàn cơ năng để tính thế năng khi biết tốc độ; đọc đồ thị Wt, Wđ theo li độ; tìm vị trí Wđ = nWt; quan sát sự chuyển hoá năng lượng trong mô phỏng.",
+     "en": "Use conservation of mechanical energy to find the potential energy from the speed; read the Wt and Wd graphs against displacement; find where Wd = nWt; observe energy changes in a simulation."
     },
     "noiDung": {
      "vi": "Ví dụ 2 (m = 200 g, ω = 2π rad/s, A = 10 cm, v = 10 cm/s → Wt ≈ 0,038 J); Ví dụ 3 (Hình 7.2, k = 100 N/m → W₀ = 0,64 J); “Em nên biết” (PPT): bảng li độ – tỉ số Wđ/Wt; mô phỏng PhET Con lắc lò xo (màn hình Năng lượng) và Con lắc.",
@@ -714,8 +714,8 @@ window.BAI_GIANG = {
      "en": "Teacher guidance, Students work in pairs"
     },
     "mucTieu": {
-     "vi": "Giải thích vai trò tần số riêng trong máy địa chấn; dùng đồ thị a – x tìm tần số; dùng đồ thị Wđ – t viết phương trình dao động; tính tỉ lệ phần trăm năng lượng (5.2.NC1b). Củng cố các dạng bài năng lượng (cơ năng, biên độ, li độ và tốc độ khi biết tỉ số năng lượng); luyện đọc, giải bài tập bằng tiếng Anh. Tổ chức dữ liệu x – Wt – Wđ và vẽ biểu đồ số (1.3.NC1a, 3.2.NC1a); kiểm chứng lời giải đồ thị của chatbot (NLc), đánh giá giải pháp AI có tư duy phản biện, nhân văn (NLa); phân tích sự chuyển hoá năng lượng của quả lắc đồng hồ.",
-     "en": "Explain the role of the natural frequency in a seismometer; use an a–x graph to find the frequency; use a Wd–t graph to write the equation of motion; calculate energy percentages (5.2.NC1b). Consolidate the types of energy problems (mechanical energy, amplitude, displacement and speed for a given energy ratio); practise reading and solving problems in English. Organise x – Wt – Wd data and draw a digital chart (1.3.NC1a, 3.2.NC1a); check a chatbot's graph solution (NLc) and judge AI solutions critically and humanely (NLa); analyse the energy changes of a pendulum clock."
+     "vi": "Giải thích vai trò tần số riêng trong máy địa chấn; dùng đồ thị a – x tìm tần số; dùng đồ thị Wđ – t viết phương trình dao động; tính tỉ lệ phần trăm năng lượng. Củng cố các dạng bài năng lượng (cơ năng, biên độ, li độ và tốc độ khi biết tỉ số năng lượng); luyện đọc, giải bài tập bằng tiếng Anh. Tổ chức dữ liệu x – Wt – Wđ và vẽ biểu đồ số (3.2.NC1a); kiểm chứng lời giải đồ thị của chatbot (NLc), đánh giá giải pháp AI có tư duy phản biện, nhân văn (NLa); phân tích sự chuyển hoá năng lượng của quả lắc đồng hồ.",
+     "en": "Explain the role of the natural frequency in a seismometer; use an a–x graph to find the frequency; use a Wd–t graph to write the equation of motion; calculate energy percentages. Consolidate the types of energy problems (mechanical energy, amplitude, displacement and speed for a given energy ratio); practise reading and solving problems in English. Organise x – Wt – Wd data and draw a digital chart (3.2.NC1a); check a chatbot's graph solution (NLc) and judge AI solutions critically and humanely (NLa); analyse the energy changes of a pendulum clock."
     },
     "noiDung": {
      "vi": "Bài 1 (Hình 7.3, cộng hưởng); Bài 2 (Hình 7.4: ω² = 500, f ≈ 3,56 Hz); Bài 3 (Hình 7.5: x = 5cos(2πt − π/3) cm); Bài 4 (x = A/2: Wt = 25 %, Wđ = 75 %; Wt = Wđ khi x = ±A/√2). 7 câu trắc nghiệm của PPT trong trò hộp quà (thêm 1 hộp may mắn); Worksheet 7 câu 1 (con lắc 0,40 kg → 0,024 J) và câu 3 (vật 60 g → 1,33 Hz; 0,168 m/s; 8,4·10⁻⁴ J). Bảng dữ liệu (m = 0,4 kg, k = 16 N/m, A = 5 cm); lời giải chatbot sai (lấy chu kì động năng làm chu kì dao động); 8 câu đúng/sai; quả lắc đồng hồ (Em nên biết – PPT): dây cót bù năng lượng mỗi nửa chu kì, bài tính W, vmax.",
@@ -727,8 +727,8 @@ window.BAI_GIANG = {
     },
     "toChuc": {
      "chuyenGiao": {
-      "vi": "GV chia nhiệm vụ: nhóm 1, 2 làm Bài 1 và Bài 2; nhóm 3, 4 làm Bài 3; nhóm 5, 6 làm Bài 4 và Bài 2 (8 phút); khuyến khích dùng máy tính cầm tay hoặc phần mềm vẽ đồ thị để kiểm tra (5.2.NC1b). GV tổ chức hộp quà (các đội lần lượt chọn hộp, 30 giây mỗi câu), sau đó phát Worksheet 7 cho các cặp. GV chiếu bảng dữ liệu và lời giải chatbot (hoặc phát bản in), giao nhóm tìm lỗi, viết lại câu lệnh; tổ chức trò đúng/sai 20 giây mỗi câu; giao bài đồng hồ quả lắc.",
-      "en": "T assigns tasks: groups 1 and 2 do problems 1 and 2; groups 3 and 4 do problem 3; groups 5 and 6 do problems 4 and 2 (8 minutes); Ss may use a calculator or graphing software to check (5.2.NC1b). T runs the mystery boxes (teams take turns to choose, 30 seconds per question), then hands out Worksheet 7 to pairs. T shows the data table and the chatbot's solution (or hands out copies); groups find the mistake and rewrite the prompt; T runs the true/false game with 20 seconds per statement and sets the pendulum clock problem.",
+      "vi": "GV chia nhiệm vụ: nhóm 1, 2 làm Bài 1 và Bài 2; nhóm 3, 4 làm Bài 3; nhóm 5, 6 làm Bài 4 và Bài 2 (8 phút); khuyến khích dùng máy tính cầm tay hoặc phần mềm vẽ đồ thị để kiểm tra. GV tổ chức hộp quà (các đội lần lượt chọn hộp, 30 giây mỗi câu), sau đó phát Worksheet 7 cho các cặp. GV chiếu bảng dữ liệu và lời giải chatbot (hoặc phát bản in), giao nhóm tìm lỗi, viết lại câu lệnh; tổ chức trò đúng/sai 20 giây mỗi câu; giao bài đồng hồ quả lắc.",
+      "en": "T assigns tasks: groups 1 and 2 do problems 1 and 2; groups 3 and 4 do problem 3; groups 5 and 6 do problems 4 and 2 (8 minutes); Ss may use a calculator or graphing software to check. T runs the mystery boxes (teams take turns to choose, 30 seconds per question), then hands out Worksheet 7 to pairs. T shows the data table and the chatbot's solution (or hands out copies); groups find the mistake and rewrite the prompt; T runs the true/false game with 20 seconds per statement and sets the pendulum clock problem.",
       "noi": [
        [
         "Groups three and four, you have the hardest one: problem three.",
@@ -816,8 +816,8 @@ window.BAI_GIANG = {
      "en": "Swapping practice questions, feedback with a checklist"
     },
     "mucTieu": {
-     "vi": "Tổ chức dữ liệu x – Wt – Wđ và vẽ biểu đồ số (1.3.NC1a, 3.2.NC1a); kiểm chứng lời giải đồ thị của chatbot (NLc), đánh giá giải pháp AI có tư duy phản biện, nhân văn (NLa); phân tích sự chuyển hoá năng lượng của quả lắc đồng hồ. Củng cố từ vựng và các dạng bài năng lượng; tổng kết; nhận nhiệm vụ về nhà.",
-     "en": "Organise x – Wt – Wd data and draw a digital chart (1.3.NC1a, 3.2.NC1a); check a chatbot's graph solution (NLc) and judge AI solutions critically and humanely (NLa); analyse the energy changes of a pendulum clock. Consolidate the key words and the types of energy problems; sum up; receive homework."
+     "vi": "Tổ chức dữ liệu x – Wt – Wđ và vẽ biểu đồ số (3.2.NC1a); kiểm chứng lời giải đồ thị của chatbot (NLc), đánh giá giải pháp AI có tư duy phản biện, nhân văn (NLa); phân tích sự chuyển hoá năng lượng của quả lắc đồng hồ. Củng cố từ vựng và các dạng bài năng lượng; tổng kết; nhận nhiệm vụ về nhà.",
+     "en": "Organise x – Wt – Wd data and draw a digital chart (3.2.NC1a); check a chatbot's graph solution (NLc) and judge AI solutions critically and humanely (NLa); analyse the energy changes of a pendulum clock. Consolidate the key words and the types of energy problems; sum up; receive homework."
     },
     "noiDung": {
      "vi": "Bảng dữ liệu (m = 0,4 kg, k = 16 N/m, A = 5 cm); lời giải chatbot sai (lấy chu kì động năng làm chu kì dao động); 8 câu đúng/sai; quả lắc đồng hồ (Em nên biết – PPT): dây cót bù năng lượng mỗi nửa chu kì, bài tính W, vmax. Ghép thẻ 8 cặp từ; ghi nhớ; nhiệm vụ về nhà (bài hệ hai lò xo của PPT, sách bài tập, đề luyện tập Bài 7); phiếu ra lớp.",
@@ -1058,32 +1058,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Thao tác với tập dữ liệu số về động năng, thế năng (từ đồ thị, bảng) để tổ chức và tính các thông số dao động một cách có hệ thống.",
-         "en": "Work with digital data sets of kinetic and potential energy (from graphs and tables) to organise and calculate the oscillation quantities systematically."
-        }
-       ],
-       [
-        {
          "vi": "3.2.NC1a",
          "en": "3.2.NC1a"
         },
         {
-         "vi": "Sửa, tinh chỉnh và đưa dữ liệu vào biểu đồ số để minh hoạ sự chuyển hoá động năng – thế năng trong một chu kì.",
-         "en": "Edit, refine and put data into a digital chart to show how kinetic and potential energy change into each other during one cycle."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số, phần mềm giải toán để tìm cách giải đồ thị tối ưu cho bài toán năng lượng.",
-         "en": "Use digital tools and maths software to find the best way to solve energy graph problems."
+         "vi": "Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo. Cụ thể trong bài: HS chọn 2 bài tập từ hai nguồn về năng lượng trong dao động điều hoà, sửa đổi thành 3 câu tự luyện của mình, tự giải và ghi nguồn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Work with new items of content and information: modify, refine, improve and combine them to create new, original items."
         }
        ],
        [
@@ -1150,7 +1130,7 @@ window.BAI_GIANG = {
      "tư duy phản biện"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 7: 1.3.NC1a, 3.2.NC1a, 5.2.NC1b; NLc, NLa). Hoạt động cụ thể: slide 12 (1.3.NC1a – đọc số liệu năng lượng trong mô phỏng), slide 13–16 (5.2.NC1b – máy tính, phần mềm vẽ đồ thị kiểm tra), slide 19 (1.3.NC1a, 3.2.NC1a bảng dữ liệu và biểu đồ; NLc, NLa lời giải chatbot). Lớp không có mạng vẫn làm được slide 19 với giấy ô li và bản in."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 7: 3.2.NC1a, NLc, NLa). Hoạt động cụ thể: slide 12 (3.2.NC1a – đọc số liệu năng lượng trong mô phỏng), slide 13–16 (3.2.NC1a – máy tính, phần mềm vẽ đồ thị kiểm tra), slide 19 (3.2.NC1a bảng dữ liệu và biểu đồ, NLc, NLa lời giải chatbot). Lớp không có mạng vẫn làm được slide 19 với giấy ô li và bản in."
   },
   {
    "phut": 4,
@@ -2316,7 +2296,7 @@ window.BAI_GIANG = {
      "tổng"
     ]
    ],
-   "meo": "Phần thêm (PPT không có mô phỏng): hai mô phỏng PhET tiếng Việt, cần mạng. Năng lực số 1.3.NC1a: đọc số liệu năng lượng trên biểu đồ cột để kiểm tra kết quả Ví dụ 1b, Ví dụ 3. Thiếu giờ thì chỉ mở một mô phỏng (Con lắc lò xo) hoặc giao về nhà. Màn hình con lắc lò xo có cả thế năng trọng trường và thế năng đàn hồi – giải thích với học sinh: tổng thế năng so với vị trí cân bằng vẫn là ½kx²."
+   "meo": "Phần thêm (PPT không có mô phỏng): hai mô phỏng PhET tiếng Việt, cần mạng. Năng lực số 3.2.NC1a: đọc số liệu năng lượng trên biểu đồ cột để kiểm tra kết quả Ví dụ 1b, Ví dụ 3. Thiếu giờ thì chỉ mở một mô phỏng (Con lắc lò xo) hoặc giao về nhà. Màn hình con lắc lò xo có cả thế năng trọng trường và thế năng đàn hồi – giải thích với học sinh: tổng thế năng so với vị trí cân bằng vẫn là ½kx²."
   },
   {
    "phut": 4,
@@ -2573,7 +2553,7 @@ window.BAI_GIANG = {
      "dốc (xuống/lên)"
     ]
    ],
-   "meo": "Theo SGK Bài 2 tr.30 – số liệu đọc trên Hình 7.4 (trang PDF 31): đoạn thẳng từ (−8 cm; 40 m/s²) đến (8 cm; −40 m/s²). Đã tính: ω² = 500, f = √500/(2π) = 3,559 Hz. LƯU Ý: trang tóm tắt bai/vl11-b07-bai-tap-nang-luong.json ghi “x = 2 cm thì a = −8 m/s²” và f ≈ 3,18 Hz – KHÁC hình SGK (x = 2 cm thì a = −10 m/s²); bài giảng theo SGK. Hướng dẫn giải trong PPT là ảnh. Năng lực số 5.2.NC1b: có thể dùng phần mềm vẽ đồ thị (GeoGebra) vẽ a = −500x để kiểm tra."
+   "meo": "Theo SGK Bài 2 tr.30 – số liệu đọc trên Hình 7.4 (trang PDF 31): đoạn thẳng từ (−8 cm; 40 m/s²) đến (8 cm; −40 m/s²). Đã tính: ω² = 500, f = √500/(2π) = 3,559 Hz. LƯU Ý: trang tóm tắt bai/vl11-b07-bai-tap-nang-luong.json ghi “x = 2 cm thì a = −8 m/s²” và f ≈ 3,18 Hz – KHÁC hình SGK (x = 2 cm thì a = −10 m/s²); bài giảng theo SGK. Hướng dẫn giải trong PPT là ảnh. Năng lực số 3.2.NC1a: có thể dùng phần mềm vẽ đồ thị (GeoGebra) vẽ a = −500x để kiểm tra."
   },
   {
    "phut": 7,
@@ -3133,8 +3113,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**1.3.NC1a, 3.2.NC1a – Vật ở Bài 3:** m = 0,4 kg, A = 5 cm, ω = 2π rad/s ⇒ k = mω² = 16 N/m, W = 0,02 J. Hoàn thành bảng, vẽ Wt, Wđ, W theo x (giấy ô li hoặc bảng tính).",
-         "en": "**1.3.NC1a, 3.2.NC1a – The object in problem 3:** m = 0.4 kg, A = 5 cm, ω = 2π rad/s ⇒ k = mω² = 16 N/m, W = 0.02 J. Complete the table and plot Wt, Wd and W against x (graph paper or a spreadsheet)."
+         "vi": "**3.2.NC1a – Vật ở Bài 3:** m = 0,4 kg, A = 5 cm, ω = 2π rad/s ⇒ k = mω² = 16 N/m, W = 0,02 J. Hoàn thành bảng, vẽ Wt, Wđ, W theo x (giấy ô li hoặc bảng tính).",
+         "en": "**3.2.NC1a – The object in problem 3:** m = 0.4 kg, A = 5 cm, ω = 2π rad/s ⇒ k = mω² = 16 N/m, W = 0.02 J. Complete the table and plot Wt, Wd and W against x (graph paper or a spreadsheet)."
         }
        },
        {
@@ -3329,7 +3309,7 @@ window.BAI_GIANG = {
      "chịu trách nhiệm"
     ]
    ],
-   "meo": "Hoạt động năng lực số/AI theo Phụ lục III: 1.3.NC1a (tổ chức tập dữ liệu Wđ, Wt), 3.2.NC1a (đưa dữ liệu vào biểu đồ số – bảng tính: cột x, Wt, Wđ, W, biểu đồ đường; lớp không có máy thì vẽ trên giấy ô li), NLc (đánh giá độ chính xác kết quả AI khi khai thác đồ thị), NLa (phản biện, nhân văn). Lời giải chatbot là VÍ DỤ GIẢ ĐỊNH (lỗi lấy chu kì động năng T/2 làm chu kì dao động – lỗi học sinh hay gặp ở Bài 3), không phải kết quả của một công cụ cụ thể; số đã kiểm: với ω = 4π, A = √(0,04/(0,4·160)) = 0,025 m. Lớp có mạng: cho một nhóm thử câu lệnh cũ và mới với chatbot rồi so sánh. Bảng dữ liệu đã tính (π² = 10)."
+   "meo": "Hoạt động năng lực số/AI theo Phụ lục III: 3.2.NC1a (tổ chức tập dữ liệu Wđ, Wt), 3.2.NC1a (đưa dữ liệu vào biểu đồ số – bảng tính: cột x, Wt, Wđ, W, biểu đồ đường; lớp không có máy thì vẽ trên giấy ô li), NLc (đánh giá độ chính xác kết quả AI khi khai thác đồ thị), NLa (phản biện, nhân văn). Lời giải chatbot là VÍ DỤ GIẢ ĐỊNH (lỗi lấy chu kì động năng T/2 làm chu kì dao động – lỗi học sinh hay gặp ở Bài 3), không phải kết quả của một công cụ cụ thể; số đã kiểm: với ω = 4π, A = √(0,04/(0,4·160)) = 0,025 m. Lớp có mạng: cho một nhóm thử câu lệnh cũ và mới với chatbot rồi so sánh. Bảng dữ liệu đã tính (π² = 10)."
   },
   {
    "phut": 3,

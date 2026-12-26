@@ -499,8 +499,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu được đối tượng nghiên cứu của Vật lí (các dạng vận động của vật chất và năng lượng) và mục tiêu của môn Vật lí. Nắm được sơ lược ba giai đoạn phát triển của Vật lí; tìm kiếm, đánh giá độ tin cậy của nguồn tin số về lịch sử Vật lí (1.1.NC1a, 1.2.NC1a).",
-     "en": "State what physics studies (forms of motion of matter and energy) and the aims of the Physics subject. Outline the three stages of physics; search for and judge digital sources about its history (1.1.NC1a, 1.2.NC1a)."
+     "vi": "Nêu được đối tượng nghiên cứu của Vật lí (các dạng vận động của vật chất và năng lượng) và mục tiêu của môn Vật lí. Nắm được sơ lược ba giai đoạn phát triển của Vật lí; tìm kiếm, đánh giá độ tin cậy của nguồn tin số về lịch sử Vật lí.",
+     "en": "State what physics studies (forms of motion of matter and energy) and the aims of the Physics subject. Outline the three stages of physics; search for and judge digital sources about its history."
     },
     "noiDung": {
      "vi": "Vật chất (chất, trường), năng lượng; các lĩnh vực; từ vi mô đến vĩ mô (hình trục kích thước); ba biểu hiện của năng lực vật lí; ví dụ đòn bẩy, nam châm gom đinh, chọn nghề. Tiền vật lí – vật lí cổ điển – vật lí hiện đại (mốc thời gian, đặc điểm, nhà khoa học); quy trình tìm kiếm 4 bước; phát hiện lỗi trong câu trả lời mẫu của chatbot.",
@@ -941,8 +941,8 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, pair discussion."
     },
     "mucTieu": {
-     "vi": "Nêu ví dụ về phương pháp thực nghiệm và phương pháp mô hình; mô tả các bước của tiến trình tìm hiểu thế giới tự nhiên dưới góc độ vật lí (5 bước); các bước xây dựng mô hình. Hệ thống kiến thức; vận dụng hiểu biết về Vật lí và AI để tìm hiểu một nghề, tạo báo cáo số theo nhóm (3.1.NC1a, 2.4.NC1a, NLc); nhận ra ngành nghề phù hợp với bản thân.",
-     "en": "Give examples of the experimental and model methods; describe the 5 steps of investigating nature; the steps for building a model. Sum up; research a job and make a group digital report (3.1.NC1a, 2.4.NC1a, NLc); find jobs that suit you."
+     "vi": "Nêu ví dụ về phương pháp thực nghiệm và phương pháp mô hình; mô tả các bước của tiến trình tìm hiểu thế giới tự nhiên dưới góc độ vật lí (5 bước); các bước xây dựng mô hình. Hệ thống kiến thức; vận dụng hiểu biết về Vật lí và AI để tìm hiểu một nghề, tạo báo cáo số theo nhóm (NLc); nhận ra ngành nghề phù hợp với bản thân.",
+     "en": "Give examples of the experimental and model methods; describe the 5 steps of investigating nature; the steps for building a model. Sum up; research a job and make a group digital report (NLc); find jobs that suit you."
     },
     "noiDung": {
      "vi": "Aristotle – Galilei (thí nghiệm nhanh tờ giấy – hòn bi); 5 bước phương pháp thực nghiệm; 3 loại mô hình, 4 bước xây dựng mô hình, phạm vi đúng của mô hình; xếp thẻ tiến trình 5 bước; mô phỏng PhET và video buồng chân không của BBC. Phần Ghi nhớ; nhiệm vụ: báo cáo số 4–6 slide “Một nghề liên quan đến Vật lí và AI thay đổi nghề đó thế nào”, ghi nguồn và phần AI hỗ trợ; đọc trước Bài 2.",
@@ -1208,42 +1208,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1a",
-         "en": "1.1.NC1a"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Xác định nhu cầu thông tin về các giai đoạn phát triển của Vật lí; tìm kiếm, khai thác kết quả tìm kiếm trên mạng.",
-         "en": "Decide what information you need about the history of physics; search for it and use the results."
-        }
-       ],
-       [
-        {
-         "vi": "1.2.NC1a",
-         "en": "1.2.NC1a"
-        },
-        {
-         "vi": "Đánh giá độ tin cậy, tính xác thực của nguồn tài liệu số về lịch sử Vật lí và các thành tựu khoa học.",
-         "en": "Judge how reliable and true digital sources about the history of physics and its achievements are."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo, chỉnh sửa nội dung số (slide, báo cáo số) về các lĩnh vực nghiên cứu của Vật lí.",
-         "en": "Create and edit digital content (slides, a digital report) about the fields of physics."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Dùng công cụ số để cùng làm việc nhóm về các ngành nghề liên quan đến Vật lí.",
-         "en": "Use digital tools to work together in groups on jobs related to physics."
+         "vi": "Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS chọn từ khoá, tìm 2 nguồn (video, bài viết) về vai trò của Vật lí trong công nghệ, đời sống (Hoạt động 4, làm tại nhà). Minh chứng: sơ đồ tư duy có ghi từ khoá đã dùng và nguồn.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -2223,16 +2193,16 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Xác định câu hỏi cần tìm: “Newton công bố các định luật chuyển động năm nào? Faraday phát hiện cảm ứng điện từ năm nào?” **[1.1.NC1a]**",
-          "en": "Decide what you need: “When did Newton publish the laws of motion? When did Faraday discover electromagnetic induction?” **[1.1.NC1a]**"
+          "vi": "Xác định câu hỏi cần tìm: “Newton công bố các định luật chuyển động năm nào? Faraday phát hiện cảm ứng điện từ năm nào?” ****",
+          "en": "Decide what you need: “When did Newton publish the laws of motion? When did Faraday discover electromagnetic induction?” ****"
          },
          {
           "vi": "Dùng từ khoá ngắn, cụ thể (ví dụ: `Faraday electromagnetic induction year`); mở ít nhất 3 nguồn khác nhau.",
           "en": "Use short, exact keywords (for example `Faraday electromagnetic induction year`). Open at least 3 different sources."
          },
          {
-          "vi": "Đánh giá nguồn: ai viết? có ngày đăng, trích dẫn không? trang của trường, viện, bảo tàng, SGK? Các nguồn có khớp nhau không? **[1.2.NC1a]**",
-          "en": "Check each source: Who wrote it? Does it have a date and references? Is it from a university, a museum or a textbook? Do the sources agree? **[1.2.NC1a]**"
+          "vi": "Đánh giá nguồn: ai viết? có ngày đăng, trích dẫn không? trang của trường, viện, bảo tàng, SGK? Các nguồn có khớp nhau không? ****",
+          "en": "Check each source: Who wrote it? Does it have a date and references? Is it from a university, a museum or a textbook? Do the sources agree? ****"
          },
          {
           "vi": "Ghi kết quả vào bảng dùng chung của lớp (tên nguồn, năm tìm được, mức tin cậy).",
@@ -2344,7 +2314,7 @@ window.BAI_GIANG = {
      "chatbot, trợ lí trò chuyện"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.1.NC1a, 1.2.NC1a và mục tiêu AI (Phụ lục I/III). Câu trả lời “chatbot” là mẫu do giáo viên soạn, cài một lỗi (gán định luật hấp dẫn cho Galilei) – không cần mạng. Không có mạng: phát 3 phiếu “nguồn” in sẵn (đoạn SGK, đoạn bài báo khoa học phổ thông, một bài đăng mạng xã hội không tác giả) để học sinh xếp theo mức tin cậy. Nếu thiếu giờ: giao nhóm làm ở nhà, nộp bảng dùng chung."
+   "meo": "Hoạt động theo năng lực số 1.1.NC1b và mục tiêu AI (Phụ lục I/III). Câu trả lời “chatbot” là mẫu do giáo viên soạn, cài một lỗi (gán định luật hấp dẫn cho Galilei) – không cần mạng. Không có mạng: phát 3 phiếu “nguồn” in sẵn (đoạn SGK, đoạn bài báo khoa học phổ thông, một bài đăng mạng xã hội không tác giả) để học sinh xếp theo mức tin cậy. Nếu thiếu giờ: giao nhóm làm ở nhà, nộp bảng dùng chung."
   },
   {
    "phut": 4,
@@ -4050,8 +4020,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Làm báo cáo số 4–6 slide trên một tệp trình chiếu dùng chung (Google Trang trình bày hoặc PowerPoint trực tuyến): “Một nghề liên quan đến Vật lí và AI thay đổi nghề đó thế nào”. **[3.1.NC1a, 2.4.NC1a]**",
-       "en": "Make a 4–6 slide digital report in one shared file (Google Slides or PowerPoint online): “A job related to physics and how AI changes it”. **[3.1.NC1a, 2.4.NC1a]**"
+       "vi": "Làm báo cáo số 4–6 slide trên một tệp trình chiếu dùng chung (Google Trang trình bày hoặc PowerPoint trực tuyến): “Một nghề liên quan đến Vật lí và AI thay đổi nghề đó thế nào”. ****",
+       "en": "Make a 4–6 slide digital report in one shared file (Google Slides or PowerPoint online): “A job related to physics and how AI changes it”. ****"
       },
       {
        "vi": "Được dùng công cụ tìm kiếm thông minh / AI để tìm ý, nhưng phải ghi rõ nguồn và ghi chú phần nào AI hỗ trợ, đã kiểm chứng thế nào. **[NLc]**",
@@ -4117,7 +4087,7 @@ window.BAI_GIANG = {
      "bài tập về nhà"
     ]
    ],
-   "meo": "Sản phẩm nhóm thực hiện năng lực số 3.1.NC1a, 2.4.NC1a và khung 3439 NLc (Phụ lục I/III); gắn với yêu cầu “nhận ra các ngành nghề phù hợp với bản thân”. Tiêu chí chấm gợi ý: nội dung đúng (4 điểm), có nguồn tin cậy (2), ghi rõ phần AI hỗ trợ và cách kiểm chứng (2), trình bày song ngữ (2). Không có máy tính ở nhà: làm áp phích giấy A3."
+   "meo": "Sản phẩm nhóm thực hiện năng lực số 1.1.NC1b và khung 3439 NLc (Phụ lục I/III); gắn với yêu cầu “nhận ra các ngành nghề phù hợp với bản thân”. Tiêu chí chấm gợi ý: nội dung đúng (4 điểm), có nguồn tin cậy (2), ghi rõ phần AI hỗ trợ và cách kiểm chứng (2), trình bày song ngữ (2). Không có máy tính ở nhà: làm áp phích giấy A3."
   },
   {
    "tieu": {

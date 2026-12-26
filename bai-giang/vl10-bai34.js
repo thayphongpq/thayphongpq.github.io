@@ -481,8 +481,8 @@ window.BAI_GIANG = {
      "en": "Definition, formula, density table; the aluminium block question; Worksheet 1 (Q1: ρ and temperature; Q2: the copper–silver alloy). The solid–liquid–gas particle diagram; the 200 mL question; a prediction and a test with a heated flask and a thin tube; the infographic task."
     },
     "sanPham": {
-     "vi": "ρ nhôm = 2 700 kg/m³; câu trả lời câu 1; lời giải câu 2: m_đồng ≈ 5,76 g, m_bạc ≈ 94,24 g. Mô hình ba trạng thái vẽ trong vở; đáp án “thể tích không đổi”; phương án kiểm chứng; infographic “Rắn – lỏng – khí” của nhóm [3.1.NC1a].",
-     "en": "ρ of aluminium = 2 700 kg/m³; the answer to Q1; the solution to Q2: copper ≈ 5.76 g, silver ≈ 94.24 g. Three models drawn in notebooks; the answer “the volume stays the same”; a test plan; each group's “Solid – liquid – gas” infographic [3.1.NC1a]."
+     "vi": "ρ nhôm = 2 700 kg/m³; câu trả lời câu 1; lời giải câu 2: m_đồng ≈ 5,76 g, m_bạc ≈ 94,24 g. Mô hình ba trạng thái vẽ trong vở; đáp án “thể tích không đổi”; phương án kiểm chứng; infographic “Rắn – lỏng – khí” của nhóm.",
+     "en": "ρ of aluminium = 2 700 kg/m³; the answer to Q1; the solution to Q2: copper ≈ 5.76 g, silver ≈ 94.24 g. Three models drawn in notebooks; the answer “the volume stays the same”; a test plan; each group's “Solid – liquid – gas” infographic."
     },
     "toChuc": {
      "chuyenGiao": {
@@ -739,8 +739,8 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tìm kiếm, lọc tư liệu về ứng dụng áp suất [1.1.NC1b]; dùng mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng [5.2.NC1b]; trình bày quy trình AI dự báo lũ, tràn đập [NLc]; phân tích an toàn và yếu tố nhân văn khi AI điều tiết nước [NLa]. Giải được bài toán thuỷ tĩnh đơn giản; củng cố khối lượng riêng, áp suất, áp suất chất lỏng.",
-     "en": "Search and filter resources on uses of pressure [1.1.NC1b]; use a simulation to study pressure against depth and density [5.2.NC1b]; describe how an AI for flood forecasts is built [NLc]; discuss safety and care for people when AI helps release water [NLa]. Solve simple problems on liquids at rest; review density, pressure and liquid pressure."
+     "vi": "Tìm kiếm, lọc tư liệu về ứng dụng áp suất; dùng mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng; trình bày quy trình AI dự báo lũ, tràn đập [NLc]; phân tích an toàn và yếu tố nhân văn khi AI điều tiết nước [NLa]. Giải được bài toán thuỷ tĩnh đơn giản; củng cố khối lượng riêng, áp suất, áp suất chất lỏng.",
+     "en": "Search and filter resources on uses of pressure; use a simulation to study pressure against depth and density; describe how an AI for flood forecasts is built [NLc]; discuss safety and care for people when AI helps release water [NLa]. Solve simple problems on liquids at rest; review density, pressure and liquid pressure."
     },
     "noiDung": {
      "vi": "Từ khoá tìm kiếm, ghi nguồn; bảng p theo h với nước và chất lỏng ρ = 1 400 kg/m³; quy trình thu thập – xử lí – dự báo; ví dụ h = Δp/(ρg) = 50 m; thảo luận tình huống xả lũ, cảm biến báo bất thường. Bài 34.7 (áp suất ở đáy bình, có pít-tông), 34.8 (số chỉ lực kế trong chất lỏng) – phần thêm; trò chơi 8 hộp quà.",
@@ -1068,32 +1068,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "5.3.NC1a",
+         "en": "5.3.NC1a"
         },
         {
-         "vi": "Dùng kĩ thuật tìm kiếm để lấy tư liệu hình ảnh, video về ứng dụng áp suất chất lỏng (máy nâng thuỷ lực, tàu ngầm).",
-         "en": "Use search skills to find pictures and videos of uses of liquid pressure (hydraulic lifts, submarines)."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng chất lỏng, kiểm chứng dự đoán lí thuyết.",
-         "en": "Use a simulation to study how pressure changes with depth and density, and check your predictions."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Thiết kế sơ đồ số hoặc infographic về cấu trúc phân tử chất lỏng so với chất rắn, chất khí để trình bày trước lớp.",
-         "en": "Design a digital diagram or an infographic of particles in liquids, solids and gases to present to the class."
+         "vi": "Áp dụng được các công cụ và công nghệ số khác nhau để tạo ra kiến thức cũng như các quy trình và sản phẩm đổi mới. Cụ thể trong bài: HS dùng mô phỏng thay đổi độ sâu, khối lượng riêng của chất lỏng, lập bảng áp suất và tự rút ra quy luật (Hoạt động 4, làm tại nhà). Minh chứng: bảng kết quả hai lần khảo sát kèm ảnh màn hình và kết luận.",
+         "en": "Apply different digital tools and technologies to create knowledge and innovative processes and products."
         }
        ],
        [
@@ -1169,7 +1149,7 @@ window.BAI_GIANG = {
      "lũ lụt"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1a; mục tiêu tích hợp AI; khung 3439 NLc, NLa). Các năng lực này được thực hiện ở slide 8 (infographic cấu trúc phân tử), slide 15 (thí nghiệm: mô phỏng PhET, video), slide 19 (tìm kiếm tư liệu, mô phỏng) và slide 20 (AI với cảm biến áp suất ở đập thuỷ điện)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.3.NC1a, mục tiêu tích hợp AI, khung 3439 NLc, NLa). Các năng lực này được thực hiện ở slide 8 (infographic cấu trúc phân tử), slide 15 (thí nghiệm: mô phỏng PhET, video), slide 19 (tìm kiếm tư liệu, mô phỏng) và slide 20 (AI với cảm biến áp suất ở đập thuỷ điện)."
   },
   {
    "phut": 4,
@@ -1839,8 +1819,8 @@ window.BAI_GIANG = {
        },
        {
         "p": {
-         "vi": "Sản phẩm: infographic “Rắn – lỏng – khí” (sơ đồ số) trình bày trước lớp. **[3.1.NC1a]**",
-         "en": "Product: a “Solid – liquid – gas” infographic (a digital diagram) to present to the class. **[3.1.NC1a]**"
+         "vi": "Sản phẩm: infographic “Rắn – lỏng – khí” (sơ đồ số) trình bày trước lớp. ****",
+         "en": "Product: a “Solid – liquid – gas” infographic (a digital diagram) to present to the class. ****"
         }
        }
       ]
@@ -2677,7 +2657,7 @@ window.BAI_GIANG = {
      "kilôpaxcan (kPa)"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): minh hoạ p = p_a + ρgh của slide 14 và chuẩn bị hoạt động năng lực số 5.2.NC1b ở slide 19 (học sinh mở lại mô phỏng để ghi bảng p theo h). Mô phỏng: PhET “Under Pressure” (bản HTML5, ?locale=en). Video: kênh YouTube Physics Rox by Ms Hoo (đã kiểm tra tiêu đề bằng oEmbed). Không có mạng: làm trực tiếp bằng chai nhựa đục 3 lỗ ở 3 độ cao (slide 12). Đã tính: 9 800 Pa/m; 1 000·9,8·2 = 19 600 Pa. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026): minh hoạ p = p_a + ρgh của slide 14 và chuẩn bị hoạt động năng lực số 5.3.NC1a ở slide 19 (học sinh mở lại mô phỏng để ghi bảng p theo h). Mô phỏng: PhET “Under Pressure” (bản HTML5, ?locale=en). Video: kênh YouTube Physics Rox by Ms Hoo (đã kiểm tra tiêu đề bằng oEmbed). Không có mạng: làm trực tiếp bằng chai nhựa đục 3 lỗ ở 3 độ cao (slide 12). Đã tính: 9 800 Pa/m; 1 000·9,8·2 = 19 600 Pa. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -3003,12 +2983,12 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Tìm tư liệu về máy nâng thuỷ lực, tàu ngầm: dùng từ khoá cụ thể (“hydraulic lift how it works”, “tàu ngầm áp suất độ sâu”), lọc theo loại (hình ảnh, video), ưu tiên nguồn giáo dục, khoa học; ghi lại nguồn. **[1.1.NC1b]**",
-          "en": "Search for hydraulic lifts and submarines: use exact keywords (“hydraulic lift how it works”), filter by type (images, videos), prefer educational and science sources, and write down the source. **[1.1.NC1b]**"
+          "vi": "Tìm tư liệu về máy nâng thuỷ lực, tàu ngầm: dùng từ khoá cụ thể (“hydraulic lift how it works”, “tàu ngầm áp suất độ sâu”), lọc theo loại (hình ảnh, video), ưu tiên nguồn giáo dục, khoa học; ghi lại nguồn. ****",
+          "en": "Search for hydraulic lifts and submarines: use exact keywords (“hydraulic lift how it works”), filter by type (images, videos), prefer educational and science sources, and write down the source. ****"
          },
          {
-          "vi": "Mở lại mô phỏng PhET “Under Pressure” (slide 15): đặt áp kế ở độ sâu 1 m, 2 m, 3 m với nước, rồi đổi chất lỏng; ghi bảng p theo h. **[5.2.NC1b]**",
-          "en": "Open the PhET “Under Pressure” simulation again (slide 15): put the pressure gauge at 1 m, 2 m, 3 m in water, then change the liquid; record p against h. **[5.2.NC1b]**"
+          "vi": "Mở lại mô phỏng PhET “Under Pressure” (slide 15): đặt áp kế ở độ sâu 1 m, 2 m, 3 m với nước, rồi đổi chất lỏng; ghi bảng p theo h. ****",
+          "en": "Open the PhET “Under Pressure” simulation again (slide 15): put the pressure gauge at 1 m, 2 m, 3 m in water, then change the liquid; record p against h. ****"
          },
          {
           "vi": "So sánh Δp mỗi mét với ρ·g: nước ≈ 9 800 Pa/m. Dự đoán trước, rồi kiểm chứng bằng mô phỏng.",
@@ -3145,7 +3125,7 @@ window.BAI_GIANG = {
      "nguồn"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b: tìm kiếm, lọc tư liệu máy nâng thuỷ lực, tàu ngầm; 5.2.NC1b: phần mềm mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng, kiểm chứng dự đoán). Liên kết mô phỏng PhET “Under Pressure” đặt ở slide 15 (thí nghiệm). Không có mạng: học sinh tính bảng lí thuyết và vẽ đồ thị p theo h trên giấy. Đã tính lại: 1 000·9,8·h và 1 400·9,8·h."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (5.3.NC1a: tìm kiếm, lọc tư liệu máy nâng thuỷ lực, tàu ngầm, 5.3.NC1a: phần mềm mô phỏng khảo sát áp suất theo độ sâu và khối lượng riêng, kiểm chứng dự đoán). Liên kết mô phỏng PhET “Under Pressure” đặt ở slide 15 (thí nghiệm). Không có mạng: học sinh tính bảng lí thuyết và vẽ đồ thị p theo h trên giấy. Đã tính lại: 1 000·9,8·h và 1 400·9,8·h."
   },
   {
    "phut": 4,

@@ -397,7 +397,7 @@ window.BAI_GIANG = {
      "en": "Recall the main ideas of Chapter I; get interested; know the objectives, digital skills and AI goals."
     },
     "noiDung": {
-     "vi": "Mục tiêu, năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1b, khung AI NLc, NLa; nhóm vẽ sơ đồ tư duy chương; ô chữ 6 hàng, từ khoá ENERGY.",
+     "vi": "Mục tiêu, năng lực số 3.2.NC1a, khung AI NLc, NLa; nhóm vẽ sơ đồ tư duy chương; ô chữ 6 hàng, từ khoá ENERGY.",
      "en": "Objectives, digital skills and AI goals; groups draw a chapter mind map; a 6-row crossword with the keyword ENERGY."
     },
     "sanPham": {
@@ -475,8 +475,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: tasks on worksheets, questioning."
     },
     "mucTieu": {
-     "vi": "Hệ thống hoá được các cách làm biến đổi nội năng và công thức tương ứng; nắm quy ước dấu của A, Q; tổ chức bảng hệ thống hoá số (1.3.NC1b). Vận dụng định luật I, cân bằng nhiệt, nhiệt dung riêng để giải bài tập; làm việc nhóm trung thực, có trách nhiệm.",
-     "en": "Organise the ways internal energy changes and the matching formulas; know the sign rules for A and Q; build a digital summary table (1.3.NC1b). Use the first law, heat balance and specific heat capacity in problems; work honestly and responsibly in groups."
+     "vi": "Hệ thống hoá được các cách làm biến đổi nội năng và công thức tương ứng; nắm quy ước dấu của A, Q; tổ chức bảng hệ thống hoá số. Vận dụng định luật I, cân bằng nhiệt, nhiệt dung riêng để giải bài tập; làm việc nhóm trung thực, có trách nhiệm.",
+     "en": "Organise the ways internal energy changes and the matching formulas; know the sign rules for A and Q; build a digital summary table. Use the first law, heat balance and specific heat capacity in problems; work honestly and responsibly in groups."
     },
     "noiDung": {
      "vi": "Bảng: chỉ truyền nhiệt (Q = mcΔT; Q = λm, Q = Lm), cân bằng nhiệt |Q_toả| = |Q_thu|, cả công và nhiệt (ΔU = A + Q); quy ước dấu; tệp bảng tính “Ôn tập Chương I”. Bài 1 (ΔU = 110 kJ), Bài 2 (A = −2 J, ΔU = 23 J – hình xi-lanh), Bài 3 (10 lít nước sôi + 20 lít nước 10 °C), Bài 4 (quy ước dấu), Bài 5 (Q₁ = 2,10Q₂).",
@@ -655,8 +655,8 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Dùng bảng tính (phần mềm) để tính nhiệt lượng trong bài toán nhiều giai đoạn và thử “nếu… thì…” (5.2.NC1b).",
-     "en": "Use a spreadsheet to calculate heat in multi-stage problems and try “what if” (5.2.NC1b)."
+     "vi": "Dùng bảng tính (phần mềm) để tính nhiệt lượng trong bài toán nhiều giai đoạn và thử “nếu… thì…”.",
+     "en": "Use a spreadsheet to calculate heat in multi-stage problems and try “what if”."
     },
     "noiDung": {
      "vi": "Bảng 5 cột (giai đoạn, m, c/λ/L, ΔT, Q) với công thức =B2*C2*D2, =B3*C3, =SUM(E2:E3); thử thay m₁ ở Bài 3 đến khi Q₁ = Q₂.",
@@ -799,8 +799,8 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Vận dụng mô hình động học phân tử giải thích hiện tượng; giải bài toán nhiệt nhiều giai đoạn có hiệu suất; kiểm chứng bằng mô phỏng và video thật. Cải tiến câu lệnh để chatbot giải thích, kiểm chứng bài toán nhiệt; phản biện kết quả AI; phân tích ảnh hưởng của AI trong tối ưu hiệu suất nhiệt, tiết kiệm năng lượng; khởi tạo infographic (3.1.NC1b). Hệ thống lại từ vựng và phương pháp giải cả chương; giao nhiệm vụ về nhà.",
-     "en": "Explain a real event with the kinetic model; solve multi-stage heat problems with efficiency; check with a simulation and a real video. Improve prompts so a chatbot explains and checks heat problems; judge AI results; analyse AI in saving energy; start an infographic (3.1.NC1b). Sum up the vocabulary and problem-solving steps of the chapter; give homework."
+     "vi": "Vận dụng mô hình động học phân tử giải thích hiện tượng; giải bài toán nhiệt nhiều giai đoạn có hiệu suất; kiểm chứng bằng mô phỏng và video thật. Cải tiến câu lệnh để chatbot giải thích, kiểm chứng bài toán nhiệt; phản biện kết quả AI; phân tích ảnh hưởng của AI trong tối ưu hiệu suất nhiệt, tiết kiệm năng lượng; khởi tạo infographic. Hệ thống lại từ vựng và phương pháp giải cả chương; giao nhiệm vụ về nhà.",
+     "en": "Explain a real event with the kinetic model; solve multi-stage heat problems with efficiency; check with a simulation and a real video. Improve prompts so a chatbot explains and checks heat problems; judge AI results; analyse AI in saving energy; start an infographic. Sum up the vocabulary and problem-solving steps of the chapter; give homework."
     },
     "noiDung": {
      "vi": "Bài 3 (túi trà: nước nóng lan nhanh hơn); Bài 4 (100,8 s; còn 247 g – đồ thị nhiệt độ – thời gian); Bài 5 (1 224 240 J; 777 J/s); mô phỏng Energy Forms and Changes; video ISLE Physics. So sánh câu lệnh 1 (sơ sài) và câu lệnh 2 (đủ dữ kiện, yêu cầu từng bước, tự kiểm tra); bảng 3 kết quả sai giả định (583; 750; 46 640 J/s); hao phí 408 080 J; lợi ích – rủi ro của AI; infographic “5 cách tiết kiệm năng lượng khi đun nấu”. Trò chơi ghép thẻ Anh – Việt 10 thuật ngữ; phần Ghi nhớ; nhiệm vụ về nhà (bảng tính ôn tập, infographic, câu lệnh kiểm tra Bài 4, chuẩn bị Bài 8).",
@@ -1069,32 +1069,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
+         "vi": "3.2.NC1a",
+         "en": "3.2.NC1a"
         },
         {
-         "vi": "Tổ chức dữ liệu về cấu trúc chất, nội năng và các loại nhiệt riêng trong bảng hệ thống hoá số để dễ tra cứu, ôn tập.",
-         "en": "Organise the facts about matter, internal energy and the specific heats in a digital summary table that is easy to search and review."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số, phần mềm giải toán (bảng tính…) để tính nhiệt lượng trong các tình huống thực tế phức tạp.",
-         "en": "Use digital tools and maths software (spreadsheets…) to calculate heat in complex real situations."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo infographic hoặc sơ đồ tư duy số trình bày kết quả thảo luận nhóm về vấn đề thực tiễn.",
-         "en": "Make an infographic or digital mind map to present your group's ideas about a real-life problem."
+         "vi": "Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo. Cụ thể trong bài: ở nhà, học sinh chỉnh sửa, gộp lời giải của các bạn trong nhóm cho 2 bài tập thành một bản hoàn chỉnh. Minh chứng: bản lời giải chung, có ghi chỗ đã sửa.",
+         "en": "Work with new items of content and information: modify, refine, improve and combine them to create new, original items."
         }
        ],
        [
@@ -1161,7 +1141,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 7 (1.3.NC1b), slide 11 (5.2.NC1b), slide 19 (NLc), slide 20 (NLa, 3.1.NC1b); góc thí nghiệm slide 18."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 7, slide 11, slide 19 (NLc), slide 20 (NLa); góc thí nghiệm slide 18."
   },
   {
    "phut": 4,
@@ -1583,8 +1563,8 @@ window.BAI_GIANG = {
        "en": "The heat taken in to change from state a to state b equals the heat given out when changing back from b to a."
       },
       {
-       "vi": "**1.3.NC1b:** mỗi em chép bảng này vào một tệp bảng tính “Ôn tập Chương I”, thêm cột “ví dụ” và “đơn vị” để tra cứu khi ôn thi.",
-       "en": "**1.3.NC1b:** copy this table into a spreadsheet called “Chapter I review” and add columns for “example” and “unit” for revision."
+       "vi": "**3.2.NC1a:** mỗi em chép bảng này vào một tệp bảng tính “Ôn tập Chương I”, thêm cột “ví dụ” và “đơn vị” để tra cứu khi ôn thi.",
+       "en": "**3.2.NC1a:** copy this table into a spreadsheet called “Chapter I review” and add columns for “example” and “unit” for revision."
       }
      ]
     }
@@ -1634,7 +1614,7 @@ window.BAI_GIANG = {
      "thực hiện công"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan · Kĩ thuật: giao nhiệm vụ bằng phiếu học tập, đặt câu hỏi. — Theo PowerPoint KGV (“Các lưu ý khi giải bài tập vật lí nhiệt”) và trang bài học (bài tập định tính, định lượng, thí nghiệm; quy ước dấu). Bảng là sản phẩm năng lực số 1.3.NC1b (Phụ lục I/III)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan · Kĩ thuật: giao nhiệm vụ bằng phiếu học tập, đặt câu hỏi. — Theo PowerPoint KGV (“Các lưu ý khi giải bài tập vật lí nhiệt”) và trang bài học (bài tập định tính, định lượng, thí nghiệm; quy ước dấu). Bảng là sản phẩm năng lực số 3.2.NC1a (Phụ lục I/III)."
   },
   {
    "phut": 8,
@@ -2127,7 +2107,7 @@ window.BAI_GIANG = {
      "cột"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Hoạt động cho năng lực số 5.2.NC1b (Phụ lục I/III): dùng phần mềm tính nhiệt lượng trong bài toán nhiều giai đoạn. Bảng tính tiếng Việt có thể dùng dấu “;” trong hàm. Học sinh khá có thể dùng Goal Seek (Tìm mục tiêu) cho Bài 3."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Hoạt động cho năng lực số 3.2.NC1a (Phụ lục I/III): dùng phần mềm tính nhiệt lượng trong bài toán nhiều giai đoạn. Bảng tính tiếng Việt có thể dùng dấu “;” trong hàm. Học sinh khá có thể dùng Goal Seek (Tìm mục tiêu) cho Bài 3."
   },
   {
    "phut": 5,
@@ -3170,8 +3150,8 @@ window.BAI_GIANG = {
        "en": "**NLa – people first:** Benefits: save electricity, cut emissions, lower costs for the community. Think about: safety when AI controls heating equipment, who is responsible for mistakes, privacy of energy-use data, the operators' jobs."
       },
       {
-       "vi": "**3.1.NC1b – infographic:** mỗi nhóm làm một infographic hoặc sơ đồ tư duy số “5 cách tiết kiệm năng lượng khi đun nấu” (đậy nắp, chọn nồi vừa đáy bếp, không đun quá nhiều nước, tắt bếp sớm tận dụng nhiệt dư…), mỗi cách giải thích bằng một công thức của Chương I.",
-       "en": "**3.1.NC1b – infographic:** each group makes an infographic or digital mind map “5 ways to save energy when cooking” (use a lid, match the pot to the hob, do not boil too much water, switch off early and use the leftover heat…), explaining each with a Chapter I formula."
+       "vi": "**3.2.NC1a – infographic:** mỗi nhóm làm một infographic hoặc sơ đồ tư duy số “5 cách tiết kiệm năng lượng khi đun nấu” (đậy nắp, chọn nồi vừa đáy bếp, không đun quá nhiều nước, tắt bếp sớm tận dụng nhiệt dư…), mỗi cách giải thích bằng một công thức của Chương I.",
+       "en": "**3.2.NC1a – infographic:** each group makes an infographic or digital mind map “5 ways to save energy when cooking” (use a lid, match the pot to the hob, do not boil too much water, switch off early and use the leftover heat…), explaining each with a Chapter I formula."
       }
      ]
     }
@@ -3221,7 +3201,7 @@ window.BAI_GIANG = {
      "bền vững"
     ]
    ],
-   "meo": "Hoạt động cho khung 3439 NLa và năng lực số 3.1.NC1b (Phụ lục I/III). Đã tính: 1 632 320 − 1 224 240 = 408 080 J. Không nêu số liệu thống kê tiết kiệm năng lượng cụ thể của AI để tránh số liệu chưa kiểm chứng."
+   "meo": "Hoạt động cho khung 3439 NLa và năng lực số 3.2.NC1a (Phụ lục I/III). Đã tính: 1 632 320 − 1 224 240 = 408 080 J. Không nêu số liệu thống kê tiết kiệm năng lượng cụ thể của AI để tránh số liệu chưa kiểm chứng."
   },
   {
    "phut": 2,
@@ -3382,12 +3362,12 @@ window.BAI_GIANG = {
        "en": "Review the problem types from today; finish the workbook exercises and the Lesson 7 practice test on the website."
       },
       {
-       "vi": "**1.3.NC1b:** hoàn thiện tệp bảng tính “Ôn tập Chương I” (công thức, đơn vị, ví dụ, bảng giá trị c, λ, L).",
-       "en": "**1.3.NC1b:** finish your spreadsheet “Chapter I review” (formulas, units, examples, tables of c, λ, L)."
+       "vi": "**3.2.NC1a:** hoàn thiện tệp bảng tính “Ôn tập Chương I” (công thức, đơn vị, ví dụ, bảng giá trị c, λ, L).",
+       "en": "**3.2.NC1a:** finish your spreadsheet “Chapter I review” (formulas, units, examples, tables of c, λ, L)."
       },
       {
-       "vi": "**3.1.NC1b, NLa:** hoàn thiện infographic “5 cách tiết kiệm năng lượng khi đun nấu” và nộp lên thư mục chung của lớp.",
-       "en": "**3.1.NC1b, NLa:** finish the infographic “5 ways to save energy when cooking” and upload it to the class folder."
+       "vi": "**3.2.NC1a, NLa:** hoàn thiện infographic “5 cách tiết kiệm năng lượng khi đun nấu” và nộp lên thư mục chung của lớp.",
+       "en": "**3.2.NC1a, NLa:** finish the infographic “5 ways to save energy when cooking” and upload it to the class folder."
       },
       {
        "vi": "**NLc:** viết câu lệnh nhờ chatbot kiểm tra lời giải Bài 4 (SGK tr.32); ghi lại một chỗ chatbot làm đúng và một chỗ em phải sửa.",
@@ -3436,7 +3416,7 @@ window.BAI_GIANG = {
      "khí lí tưởng"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, “Hướng dẫn về nhà” (xem lại các dạng bài, SBT, chuẩn bị Chương II – Bài 8). Sản phẩm đáp ứng năng lực số 1.3, 3.1.NC1b và NLc, NLa (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, “Hướng dẫn về nhà” (xem lại các dạng bài, SBT, chuẩn bị Chương II – Bài 8). Sản phẩm đáp ứng năng lực số 1.3, 3.2.NC1a và NLc, NLa (Phụ lục I/III)."
   },
   {
    "tieu": {

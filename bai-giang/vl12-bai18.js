@@ -548,7 +548,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Giải thích được nguyên tắc hoạt động của đàn ghi ta điện; trả lời được câu hỏi tr79 (Hình 18.4) và ba câu hoạt động tr80. Giải thích được bếp từ, phanh từ tính và vì sao lõi máy biến áp ghép lá thép mỏng (yêu cầu cần đạt Phụ lục I); kiểm chứng máy biến áp chỉ hoạt động với dòng xoay chiều. Nhận thức được tầm quan trọng của quy tắc an toàn khi dùng dòng điện xoay chiều; tìm kiếm, lọc thông tin tin cậy (1.1.NC1b); phân tích vai trò của hệ thống quản lí năng lượng có AI (NLa) và đạo đức dữ liệu điện (NLb).",
+     "vi": "Giải thích được nguyên tắc hoạt động của đàn ghi ta điện; trả lời được câu hỏi tr79 (Hình 18.4) và ba câu hoạt động tr80. Giải thích được bếp từ, phanh từ tính và vì sao lõi máy biến áp ghép lá thép mỏng (yêu cầu cần đạt Phụ lục I); kiểm chứng máy biến áp chỉ hoạt động với dòng xoay chiều. Nhận thức được tầm quan trọng của quy tắc an toàn khi dùng dòng điện xoay chiều; tìm kiếm, lọc thông tin tin cậy; phân tích vai trò của hệ thống quản lí năng lượng có AI (NLa) và đạo đức dữ liệu điện (NLb).",
      "en": "Explain how an electric guitar works; answer the textbook questions on pages 79 and 80. Explain induction cookers, eddy-current brakes and laminated cores; check that a transformer works only with AC. Understand AC safety rules; search for and filter reliable information; analyse AI energy-management systems and data ethics in smart grids."
     },
     "noiDung": {
@@ -718,7 +718,7 @@ window.BAI_GIANG = {
      "en": "Methods: solving real-life problems. Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Nêu được một số ứng dụng khác của cảm ứng điện từ (câu hỏi SGK tr80) và phân biệt với thiết bị dựa trên hiện tượng khác; thảo luận ứng dụng của dòng điện xoay chiều trong đời sống, sản xuất. Hệ thống kiến thức, từ vựng tiếng Anh; quay lại câu hỏi “muốn biết” ở Phiếu số 1; giao sản phẩm số (1.1.NC1b, 2.2.NC1a, 3.1.NC1b).",
+     "vi": "Nêu được một số ứng dụng khác của cảm ứng điện từ (câu hỏi SGK tr80) và phân biệt với thiết bị dựa trên hiện tượng khác; thảo luận ứng dụng của dòng điện xoay chiều trong đời sống, sản xuất. Hệ thống kiến thức, từ vựng tiếng Anh; quay lại câu hỏi “muốn biết” ở Phiếu số 1; giao sản phẩm số (2.2.NC1a).",
      "en": "Name other applications of induction and tell them from devices that use other effects; discuss uses of AC in daily life and industry. Sum up knowledge and vocabulary; return to Worksheet 1; give the digital homework."
     },
     "noiDung": {
@@ -952,32 +952,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
-        },
-        {
-         "vi": "Tìm kiếm, lọc thông tin tin cậy về cơ chế hoạt động của bếp từ, máy biến áp.",
-         "en": "Search for and filter reliable information on how induction cookers and transformers work."
-        }
-       ],
-       [
-        {
          "vi": "2.2.NC1a",
          "en": "2.2.NC1a"
         },
         {
-         "vi": "Chia sẻ nội dung số về quy tắc an toàn điện qua nền tảng phù hợp để tuyên truyền.",
-         "en": "Share digital content about electrical safety rules on a suitable platform to inform the community."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo bài thuyết trình đa phương tiện giải thích ứng dụng của dòng điện Foucault.",
-         "en": "Make a multimedia presentation that explains uses of eddy (Foucault) currents."
+         "vi": "Chia sẻ được dữ liệu, thông tin và nội dung số thông qua nhiều công cụ số phù hợp. Cụ thể trong bài: ở nhà, học sinh chia sẻ báo cáo về một ứng dụng của cảm ứng điện từ qua kênh lớp do GV quy định, chỉ cho người trong lớp xem. Minh chứng: báo cáo 1 trang đã chia sẻ; phản hồi cho 1 nhóm khác.",
+         "en": "Share data, information and digital content through a range of suitable digital tools."
         }
        ],
        [
@@ -2160,8 +2140,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Tìm kiếm (1.1.NC1b):** từ khoá “how an induction cooker works”, “transformer eddy current”. Ưu tiên trang của trường đại học, nhà sản xuất, tổ chức khoa học; đối chiếu ít nhất 2 nguồn; ghi lại địa chỉ nguồn.",
-       "en": "**Search (1.1.NC1b):** keywords “how an induction cooker works”, “transformer eddy current”. Choose sites of universities, manufacturers, science groups; check at least 2 sources; write down the sources."
+       "vi": "**Tìm kiếm:** từ khoá “how an induction cooker works”, “transformer eddy current”. Ưu tiên trang của trường đại học, nhà sản xuất, tổ chức khoa học; đối chiếu ít nhất 2 nguồn; ghi lại địa chỉ nguồn.",
+       "en": "**Search:** keywords “how an induction cooker works”, “transformer eddy current”. Choose sites of universities, manufacturers, science groups; check at least 2 sources; write down the sources."
       },
       {
        "vi": "**AI trong thiết bị (NLa):** bếp từ thông minh tự giảm công suất khi nồi sôi, tự tắt khi nhấc nồi; trạm biến áp thông minh dự báo phụ tải, tránh quá tải → giảm hao phí, giảm phát thải.",
@@ -2224,7 +2204,7 @@ window.BAI_GIANG = {
      "sự phát thải"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.1.NC1b, mục tiêu AI và khung 3439 NLa, NLb (Phụ lục I/III). Ví dụ AI nêu ở mức chức năng (không nêu tên hãng); nhiều bếp từ dùng cảm biến nhiệt và mạch tự động, không phải lúc nào cũng là AI – nhắc học sinh phân biệt. Không có mạng: giáo viên đọc tình huống, học sinh thảo luận."
+   "meo": "Hoạt động cho năng lực số 2.2.NC1a, mục tiêu AI và khung 3439 NLa, NLb (Phụ lục I/III). Ví dụ AI nêu ở mức chức năng (không nêu tên hãng); nhiều bếp từ dùng cảm biến nhiệt và mạch tự động, không phải lúc nào cũng là AI – nhắc học sinh phân biệt. Không có mạng: giáo viên đọc tình huống, học sinh thảo luận."
   },
   {
    "phut": 4,
@@ -2659,8 +2639,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; finish the workbook exercises and the Lesson 18 practice test on the website."
       },
       {
-       "vi": "**Thuyết trình (3.1.NC1b):** làm bài trình chiếu đa phương tiện 3–5 slide giải thích một ứng dụng của dòng điện Foucault; ghi rõ nguồn tin (1.1.NC1b).",
-       "en": "**Presentation (3.1.NC1b):** make a 3–5 slide multimedia presentation explaining one use of eddy currents; list your sources (1.1.NC1b)."
+       "vi": "**Thuyết trình:** làm bài trình chiếu đa phương tiện 3–5 slide giải thích một ứng dụng của dòng điện Foucault; ghi rõ nguồn tin.",
+       "en": "**Presentation:** make a 3–5 slide multimedia presentation explaining one use of eddy currents; list your sources."
       },
       {
        "vi": "**Chia sẻ (2.2.NC1a):** làm áp phích số về an toàn điện, chia sẻ lên nhóm lớp hoặc trang của trường (có sự đồng ý của giáo viên).",
@@ -2709,7 +2689,7 @@ window.BAI_GIANG = {
      "sự cho phép"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn bài, SBT, xem trước Bài 19). Sản phẩm số đáp ứng 1.1.NC1b, 2.2.NC1a, 3.1.NC1b (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn bài, SBT, xem trước Bài 19). Sản phẩm số đáp ứng 2.2.NC1a (Phụ lục I/III)."
   },
   {
    "tieu": {

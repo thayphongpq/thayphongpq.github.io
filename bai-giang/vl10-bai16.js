@@ -543,7 +543,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu đặc điểm của lực và phản lực; chỉ ra điểm đặt; phân biệt cặp lực – phản lực với cặp lực cân bằng; giải thích đi bộ, bước từ thuyền lên bờ, súng giật, tàu phản lực; kết hợp định luật 3 và 2 giải bài toán hai vật tương tác. Đánh giá video/mô phỏng va chạm (1.2.NC1b); hợp tác trên Padlet (2.4.NC1a); vẽ sơ đồ lực bằng công cụ số (3.1.NC1a); đánh giá kết quả của công cụ AI theo dõi chuyển động và AI trong crash test (NLc, NLb).",
+     "vi": "Nêu đặc điểm của lực và phản lực; chỉ ra điểm đặt; phân biệt cặp lực – phản lực với cặp lực cân bằng; giải thích đi bộ, bước từ thuyền lên bờ, súng giật, tàu phản lực; kết hợp định luật 3 và 2 giải bài toán hai vật tương tác. Đánh giá video/mô phỏng va chạm; hợp tác trên Padlet; vẽ sơ đồ lực bằng công cụ số; đánh giá kết quả của công cụ AI theo dõi chuyển động và AI trong crash test (NLc, NLb).",
      "en": "Give the features of action and reaction; show the points of action; tell them from balanced forces; explain walking, stepping out of a boat, recoil and jet engines; use the third and second laws together. Judge collision videos and simulations; work together on Padlet; draw force diagrams digitally; judge AI tracking results and AI in crash tests."
     },
     "noiDung": {
@@ -962,32 +962,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "2.2.NC1a",
+         "en": "2.2.NC1a"
         },
         {
-         "vi": "Đánh giá video quay chậm hoặc mô phỏng va chạm: lực và phản lực có thật sự xuất hiện đồng thời, ngược chiều không?",
-         "en": "Judge slow-motion videos or collision simulations: do action and reaction really appear together and in opposite directions?"
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Dùng Padlet hoặc Google Docs để cùng nhóm giải thích súng giật khi bắn, cơ chế đi bộ.",
-         "en": "Use Padlet or Google Docs with your group to explain gun recoil and how we walk."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Vẽ sơ đồ lực tương tác bằng công cụ số, đúng điểm đặt và chiều của vectơ lực.",
-         "en": "Draw interaction force diagrams with a digital tool, with correct points of action and directions."
+         "vi": "Chia sẻ dữ liệu, thông tin và nội dung số thông qua nhiều công cụ số phù hợp. Cụ thể trong bài: HS chia sẻ hình ảnh hoặc clip về cặp lực – phản lực qua kênh học tập số của lớp, chỉ rõ hai vật tương tác, ghi nguồn (Hoạt động 4, làm tại nhà). Minh chứng: bài chia sẻ kèm giải thích và ít nhất 1 góp ý cho bạn.",
+         "en": "Share data, information and digital content through a range of suitable digital tools."
         }
        ],
        [
@@ -1048,7 +1028,7 @@ window.BAI_GIANG = {
      "thử nghiệm va chạm"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a; mục tiêu AI; khung 3439 NLc, NLb). Thực hiện ở slide 13 (thí nghiệm kiểm chứng ở slide 12); sơ đồ lực vẽ bằng công cụ số giao về nhà."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 2.2.NC1a, mục tiêu AI, khung 3439 NLc, NLb). Thực hiện ở slide 13 (thí nghiệm kiểm chứng ở slide 12); sơ đồ lực vẽ bằng công cụ số giao về nhà."
   },
   {
    "phut": 4,
@@ -2013,7 +1993,7 @@ window.BAI_GIANG = {
      "ma sát nghỉ"
     ]
    ],
-   "meo": "Theo Phụ lục I (giải thích: bước từ thuyền lên bờ, súng giật, tàu phản lực, đi bộ). Hình: bản song ngữ (sao từ hình của trang bài học, thêm nhãn tiếng Anh). Hoạt động nhóm này là đầu vào cho bài đăng Padlet ở slide 13 (2.4.NC1a)."
+   "meo": "Theo Phụ lục I (giải thích: bước từ thuyền lên bờ, súng giật, tàu phản lực, đi bộ). Hình: bản song ngữ (sao từ hình của trang bài học, thêm nhãn tiếng Anh). Hoạt động nhóm này là đầu vào cho bài đăng Padlet ở slide 13."
   },
   {
    "phut": 4,
@@ -2298,7 +2278,7 @@ window.BAI_GIANG = {
      "lơ lửng"
     ]
    ],
-   "meo": "Slide thêm để kiểm chứng định luật 3 (Phụ lục I: năng lực số 1.2.NC1b – đánh giá video, mô phỏng số về tương tác). Cần mạng: bấm “↗ Mở tab mới” hoặc mở ngay trên slide (mô phỏng PhET) và “▶ Mở ngay trên slide” (video). Bài 1 tiết nên chỉ chọn một: chiếu đoạn hai phi hành gia đẩy nhau (khoảng 1 phút) hoặc chạy mô phỏng 2 phút; phần còn lại giao về nhà. Không có mạng: cho hai học sinh móc hai lực kế vào nhau rồi kéo – hai lực kế luôn chỉ cùng số.",
+   "meo": "Slide thêm để kiểm chứng định luật 3 (Phụ lục I: năng lực số 2.2.NC1a – đánh giá video, mô phỏng số về tương tác). Cần mạng: bấm “↗ Mở tab mới” hoặc mở ngay trên slide (mô phỏng PhET) và “▶ Mở ngay trên slide” (video). Bài 1 tiết nên chỉ chọn một: chiếu đoạn hai phi hành gia đẩy nhau (khoảng 1 phút) hoặc chạy mô phỏng 2 phút; phần còn lại giao về nhà. Không có mạng: cho hai học sinh móc hai lực kế vào nhau rồi kéo – hai lực kế luôn chỉ cùng số.",
    "them": true
   },
   {
@@ -2315,8 +2295,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Đánh giá video:** xem video quay chậm hai xe đẩy va chạm (hoặc mô phỏng va chạm). Hai xe có bắt đầu biến dạng / đổi vận tốc **cùng lúc** không? Video từ nguồn nào, có bị chỉnh sửa không? **[1.2.NC1b]**",
-       "en": "**Judge a video:** watch a slow-motion collision of two carts (or a simulation). Do both carts start to change shape / velocity **at the same moment**? Who made the video, and was it edited? **[1.2.NC1b]**"
+       "vi": "**Đánh giá video:** xem video quay chậm hai xe đẩy va chạm (hoặc mô phỏng va chạm). Hai xe có bắt đầu biến dạng / đổi vận tốc **cùng lúc** không? Video từ nguồn nào, có bị chỉnh sửa không? ****",
+       "en": "**Judge a video:** watch a slow-motion collision of two carts (or a simulation). Do both carts start to change shape / velocity **at the same moment**? Who made the video, and was it edited? ****"
       },
       {
        "vi": "**Theo dõi tự động:** phần mềm phân tích video (ví dụ Tracker, chế độ autotracker) tự bám vị trí hai xe theo từng khung hình → đồ thị vận tốc → gia tốc; với khối lượng đã biết, F = ma của hai xe có bằng nhau, ngược chiều không? **[NLc]**",
@@ -2327,8 +2307,8 @@ window.BAI_GIANG = {
        "en": "**Crash tests:** carmakers use AI to process sensor data from dummies. AI results are reliable only when checked against real measurements; tracking can fail with blurry or hidden objects. **[NLb]**"
       },
       {
-       "vi": "**Padlet nhóm:** đăng lời giải thích súng giật / đi bộ kèm sơ đồ lực vẽ bằng công cụ số (đúng điểm đặt, chiều). **[2.4.NC1a, 3.1.NC1a]**",
-       "en": "**Group Padlet:** post your explanation of gun recoil / walking with a force diagram drawn with a digital tool (correct points of action and directions). **[2.4.NC1a, 3.1.NC1a]**"
+       "vi": "**Padlet nhóm:** đăng lời giải thích súng giật / đi bộ kèm sơ đồ lực vẽ bằng công cụ số (đúng điểm đặt, chiều). ****",
+       "en": "**Group Padlet:** post your explanation of gun recoil / walking with a force diagram drawn with a digital tool (correct points of action and directions). ****"
       }
      ],
      "so": true
@@ -2397,7 +2377,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Theo năng lực số (1.2.NC1b, 2.4.NC1a, 3.1.NC1a), mục tiêu AI và khung 3439 NLc, NLb của Phụ lục I/III. Bài 1 tiết nên trên lớp chỉ giới thiệu (3 phút) và làm câu đánh giá AI; phân tích video và Padlet giao về nhà. Không có mạng: giáo viên chiếu video tải sẵn, học sinh vẽ sơ đồ lực trên giấy. Câu trả lời “AI” trong câu hỏi là ví dụ do giáo viên soạn."
+   "meo": "Theo năng lực số, mục tiêu AI và khung 3439 NLc, NLb của Phụ lục I/III. Bài 1 tiết nên trên lớp chỉ giới thiệu (3 phút) và làm câu đánh giá AI; phân tích video và Padlet giao về nhà. Không có mạng: giáo viên chiếu video tải sẵn, học sinh vẽ sơ đồ lực trên giấy. Câu trả lời “AI” trong câu hỏi là ví dụ do giáo viên soạn."
   },
   {
    "them": true,
@@ -3162,7 +3142,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Sơ đồ tư duy ba định luật theo phẩm chất “chăm chỉ” của Phụ lục I; sơ đồ lực vẽ bằng công cụ số theo năng lực 3.1.NC1a. Tên Bài 17 theo SGK: “Trọng lực và lực căng” (trùng tên tệp PowerPoint Bài 17 của thầy)."
+   "meo": "Sơ đồ tư duy ba định luật theo phẩm chất “chăm chỉ” của Phụ lục I; sơ đồ lực vẽ bằng công cụ số theo năng lực 2.2.NC1a. Tên Bài 17 theo SGK: “Trọng lực và lực căng” (trùng tên tệp PowerPoint Bài 17 của thầy)."
   },
   {
    "tieu": {

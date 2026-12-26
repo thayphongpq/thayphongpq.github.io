@@ -562,7 +562,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning), cooperative group learning. Techniques: group work, think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Rút ra F tỉ lệ với I, L, sinα; định nghĩa cảm ứng từ B = F/(IL sinα); kiểm chứng chiều và độ lớn lực từ bằng mô phỏng và video (5.2.NC1b). Xác định được độ lớn lực từ F = BIL sinα; định nghĩa đơn vị tesla; nêu được đơn vị cơ bản và dẫn xuất của các đại lượng từ; vận dụng giải ví dụ.",
+     "vi": "Rút ra F tỉ lệ với I, L, sinα; định nghĩa cảm ứng từ B = F/(IL sinα); kiểm chứng chiều và độ lớn lực từ bằng mô phỏng và video. Xác định được độ lớn lực từ F = BIL sinα; định nghĩa đơn vị tesla; nêu được đơn vị cơ bản và dẫn xuất của các đại lượng từ; vận dụng giải ví dụ.",
      "en": "Find that F is proportional to I, L and sin α; define B = F/(IL sin α); check the direction and size of the force with a simulation and a video. Find the size of the force F = BIL sin α; define the tesla; state base and derived units of magnetic quantities; solve examples."
     },
     "noiDung": {
@@ -656,7 +656,7 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Thảo luận thiết kế phương án, lựa chọn và thực hiện (hoặc mô tả) phương án đo cảm ứng từ bằng cân dòng điện; xử lí số liệu, đánh giá sai số và cách khắc phục (5.1.NC1a). Tổ chức, lưu trữ dữ liệu F, I, L để xác định B (1.3.NC1a); đánh giá vấn đề kĩ thuật khi sai số lớn (5.1.NC1a); dùng công cụ số xác định lực từ (5.2.NC1b); trình bày quy trình dữ liệu – mô hình – đánh giá – điều chỉnh (NLc), kiểm thử tham số (NLd).",
+     "vi": "Thảo luận thiết kế phương án, lựa chọn và thực hiện (hoặc mô tả) phương án đo cảm ứng từ bằng cân dòng điện; xử lí số liệu, đánh giá sai số và cách khắc phục. Tổ chức, lưu trữ dữ liệu F, I, L để xác định B; đánh giá vấn đề kĩ thuật khi sai số lớn; dùng công cụ số xác định lực từ; trình bày quy trình dữ liệu – mô hình – đánh giá – điều chỉnh (NLc), kiểm thử tham số (NLd).",
      "en": "Design and carry out (or describe) a way to measure B with a current balance; process the data; evaluate errors and fixes. Organise and store F, I, L data to find B; judge technical problems; use digital tools; explain data – model – evaluate – adjust; test parameters."
     },
     "noiDung": {
@@ -1062,32 +1062,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Tổ chức, lưu trữ dữ liệu thực nghiệm F, I, L trong bảng tính để xác định cảm ứng từ B.",
-         "en": "Organise and store experimental data F, I, L in a spreadsheet to find B."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Đánh giá vấn đề kĩ thuật khi vận hành cân dòng điện hoặc cảm biến từ trường hiện số; tìm cách khắc phục khi sai số lớn.",
-         "en": "Judge technical problems with the current balance or a digital magnetic sensor; find fixes when the error is large."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng hoặc thiết bị đo chuyên dụng để xác định hướng và độ lớn lực từ theo F = BILsinα.",
-         "en": "Use simulation software or special measuring devices to find the direction and size of the force by F = BIL sinα."
+         "vi": "Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: ở nhà, học sinh dùng từ khoá, bộ lọc tìm 2 thiết bị hoạt động nhờ lực từ; nêu bộ phận chịu lực. Minh chứng: phiếu tìm kiếm thông tin.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -2348,7 +2328,7 @@ window.BAI_GIANG = {
      "số chỉ của cân"
     ]
    ],
-   "meo": "Slide thêm, đáp ứng yêu cầu “thực hiện thí nghiệm mô tả hướng lực từ” và năng lực số 5.2.NC1b (dùng phần mềm mô phỏng xác định hướng lực từ) của Phụ lục I/III. Cần mạng: mô phỏng Walter Fendt bấm “↗ Mở tab mới”; video bấm “▶ Mở ngay trên slide”. Video dùng cân điện tử thay cho cân đòn của SGK nhưng cùng nguyên tắc F = BIL; nếu trường có bộ “cân dòng điện” thì ưu tiên làm thật. Không có mạng: dùng hình slide 7 và slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm, đáp ứng yêu cầu “thực hiện thí nghiệm mô tả hướng lực từ” và năng lực số 1.1.NC1b (dùng phần mềm mô phỏng xác định hướng lực từ) của Phụ lục I/III. Cần mạng: mô phỏng Walter Fendt bấm “↗ Mở tab mới”; video bấm “▶ Mở ngay trên slide”. Video dùng cân điện tử thay cho cân đòn của SGK nhưng cùng nguyên tắc F = BIL; nếu trường có bộ “cân dòng điện” thì ưu tiên làm thật. Không có mạng: dùng hình slide 7 và slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2867,8 +2847,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**Nguyên nhân sai số (5.1.NC1a):** dụng cụ (độ chia lực kế, ampe kế), thao tác (khung chưa vuông góc, đọc lệch), môi trường (rung, từ trường bên ngoài). **Khắc phục:** dùng dụng cụ chính xác hơn, chỉnh α = 90° cẩn thận, đọc nhiều lần, làm xa nguồn từ trường khác.",
-      "en": "**Error sources (5.1.NC1a):** instruments (scale of the force meter, ammeter), method (coil not perpendicular, reading at an angle), surroundings (vibration, other fields). **Fixes:** better instruments, set α = 90° carefully, repeat readings, keep away from other magnetic fields."
+      "vi": "**Nguyên nhân sai số:** dụng cụ (độ chia lực kế, ampe kế), thao tác (khung chưa vuông góc, đọc lệch), môi trường (rung, từ trường bên ngoài). **Khắc phục:** dùng dụng cụ chính xác hơn, chỉnh α = 90° cẩn thận, đọc nhiều lần, làm xa nguồn từ trường khác.",
+      "en": "**Error sources:** instruments (scale of the force meter, ammeter), method (coil not perpendicular, reading at an angle), surroundings (vibration, other fields). **Fixes:** better instruments, set α = 90° carefully, repeat readings, keep away from other magnetic fields."
      }
     }
    ],
@@ -2942,16 +2922,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 – Tổ chức dữ liệu (1.3.NC1a):** tạo bảng tính có các cột Lần, I (A), F (N), L (m), B (T). Đặt tên tệp rõ ràng (ví dụ “Lop12A_Nhom2_DoB”), lưu trên thư mục chung của lớp.",
-       "en": "**Step 1 – Organise data (1.3.NC1a):** make a spreadsheet with columns Trial, I (A), F (N), L (m), B (T). Give the file a clear name (e.g. “Class12A_Group2_MeasureB”) and save it in the class shared folder."
+       "vi": "**Bước 1 – Tổ chức dữ liệu:** tạo bảng tính có các cột Lần, I (A), F (N), L (m), B (T). Đặt tên tệp rõ ràng (ví dụ “Lop12A_Nhom2_DoB”), lưu trên thư mục chung của lớp.",
+       "en": "**Step 1 – Organise data:** make a spreadsheet with columns Trial, I (A), F (N), L (m), B (T). Give the file a clear name (e.g. “Class12A_Group2_MeasureB”) and save it in the class shared folder."
       },
       {
        "vi": "**Bước 2 – Tính toán:** ô B nhập công thức `=C2/(B2*D2)`; tính trung bình bằng `=AVERAGE(E2:E5)`; vẽ biểu đồ phân tán F theo I, thêm đường xu hướng qua gốc.",
        "en": "**Step 2 – Calculate:** in the B column type `=C2/(B2*D2)`; find the mean with `=AVERAGE(E2:E5)`; draw a scatter chart of F against I and add a trend line through the origin."
       },
       {
-       "vi": "**Bước 3 – Kĩ thuật (5.1.NC1a, 5.2.NC1b):** nếu một giá trị B lệch xa, kiểm tra: khung có vuông góc với B⃗ không? lực kế đã chỉnh về 0 chưa? Nếu có cảm biến từ trường hiện số (hoặc ứng dụng cảm biến từ của điện thoại), đo B trực tiếp để so sánh.",
-       "en": "**Step 3 – Technical check (5.1.NC1a, 5.2.NC1b):** if one B value is far off, check: is the coil perpendicular to B⃗? was the force meter set to zero? If you have a digital magnetic sensor (or a phone magnetometer app), measure B directly and compare."
+       "vi": "**Bước 3 – Kĩ thuật:** nếu một giá trị B lệch xa, kiểm tra: khung có vuông góc với B⃗ không? lực kế đã chỉnh về 0 chưa? Nếu có cảm biến từ trường hiện số (hoặc ứng dụng cảm biến từ của điện thoại), đo B trực tiếp để so sánh.",
+       "en": "**Step 3 – Technical check:** if one B value is far off, check: is the coil perpendicular to B⃗? was the force meter set to zero? If you have a digital magnetic sensor (or a phone magnetometer app), measure B directly and compare."
       }
      ],
      "so": true
@@ -3012,7 +2992,7 @@ window.BAI_GIANG = {
      "cảm biến từ trường"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b (Phụ lục I/III). Cột A: Lần, B: I, C: F, D: L, E: B. Ứng dụng cảm biến từ của điện thoại đo từ trường tổng (gồm cả từ trường Trái Đất, khoảng vài chục microtesla) – chỉ dùng so sánh định tính với nam châm mạnh. Nếu thiếu thời gian, giao làm ở nhà."
+   "meo": "Hoạt động cho năng lực số 1.1.NC1b (Phụ lục I/III). Cột A: Lần, B: I, C: F, D: L, E: B. Ứng dụng cảm biến từ của điện thoại đo từ trường tổng (gồm cả từ trường Trái Đất, khoảng vài chục microtesla) – chỉ dùng so sánh định tính với nam châm mạnh. Nếu thiếu thời gian, giao làm ở nhà."
   },
   {
    "phut": 4,
@@ -3718,8 +3698,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do the workbook exercises, the Lesson 15 practice test on the website, and the copper-rod problem (slide 20)."
       },
       {
-       "vi": "**Sản phẩm số (1.3.NC1a):** hoàn thành bảng tính đo B (công thức, trung bình, đồ thị, ô “B thử” và F dự đoán); lưu vào thư mục chung với tên rõ ràng. Viết 3–4 câu: nguyên nhân sai số và cách khắc phục.",
-       "en": "**Digital product (1.3.NC1a):** finish the spreadsheet (formulas, mean, graph, a “trial B” cell and predicted F); save it in the shared folder with a clear name. Write 3–4 sentences about error sources and fixes."
+       "vi": "**Sản phẩm số:** hoàn thành bảng tính đo B (công thức, trung bình, đồ thị, ô “B thử” và F dự đoán); lưu vào thư mục chung với tên rõ ràng. Viết 3–4 câu: nguyên nhân sai số và cách khắc phục.",
+       "en": "**Digital product:** finish the spreadsheet (formulas, mean, graph, a “trial B” cell and predicted F); save it in the shared folder with a clear name. Write 3–4 sentences about error sources and fixes."
       },
       {
        "vi": "Tìm hiểu: nguyên tắc hoạt động của tàu đệm từ. Chuẩn bị Bài 16. Từ thông. Hiện tượng cảm ứng điện từ.",
@@ -3764,7 +3744,7 @@ window.BAI_GIANG = {
      "cảm ứng điện từ"
     ]
    ],
-   "meo": "Theo PowerPoint KGV (hướng dẫn về nhà) và PPTVL 12 (làm bài tập SGK, tàu đệm từ, ôn cảm ứng điện từ). Sản phẩm bảng tính đáp ứng năng lực số 1.3.NC1a và NLd."
+   "meo": "Theo PowerPoint KGV (hướng dẫn về nhà) và PPTVL 12 (làm bài tập SGK, tàu đệm từ, ôn cảm ứng điện từ). Sản phẩm bảng tính đáp ứng năng lực số 1.1.NC1b và NLd."
   },
   {
    "tieu": {

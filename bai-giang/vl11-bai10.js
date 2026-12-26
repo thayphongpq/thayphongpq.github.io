@@ -485,7 +485,7 @@ window.BAI_GIANG = {
      "en": "Group discussion, problem solving"
     },
     "mucTieu": {
-     "vi": "Nêu được công dụng, tính năng cơ bản và cách vận hành dao động kí; đọc được chu kì trên màn hình, tính tần số (5.2.NC1b). Liệt kê được dụng cụ; thiết kế được phương án đo tần số âm; giải thích vì sao tần số tín hiệu bằng tần số âm thoa; nêu cách giảm tiếng ồn.",
+     "vi": "Nêu được công dụng, tính năng cơ bản và cách vận hành dao động kí; đọc được chu kì trên màn hình, tính tần số. Liệt kê được dụng cụ; thiết kế được phương án đo tần số âm; giải thích vì sao tần số tín hiệu bằng tần số âm thoa; nêu cách giảm tiếng ồn.",
      "en": "State the uses and basic functions of the oscilloscope and how to operate it; read the period on the screen and calculate the frequency. List the apparatus; design a method to measure the frequency of a sound; explain why the signal has the same frequency as the fork; suggest ways to reduce noise."
     },
     "noiDung": {
@@ -579,7 +579,7 @@ window.BAI_GIANG = {
      "en": "Group practical or station rotation"
     },
     "mucTieu": {
-     "vi": "Nắm được 6 bước tiến hành, cách hiển thị tín hiệu micro và quy tắc an toàn, bảo quản thiết bị. Lắp ráp, vận hành bộ thí nghiệm, đo chu kì 3 lần, ghi số liệu trung thực (1.3.NC1a, 5.1.NC1a).",
+     "vi": "Nắm được 6 bước tiến hành, cách hiển thị tín hiệu micro và quy tắc an toàn, bảo quản thiết bị. Lắp ráp, vận hành bộ thí nghiệm, đo chu kì 3 lần, ghi số liệu trung thực.",
      "en": "Know the 6 steps, how to display the microphone signal, and the safety and care rules. Set up and run the apparatus, measure the period three times, record data honestly."
     },
     "noiDung": {
@@ -669,7 +669,7 @@ window.BAI_GIANG = {
      "en": "Calculating in groups, comparing results"
     },
     "mucTieu": {
-     "vi": "Tính được T̄, f̄, sai số; ghi f = f̄ ± Δf; so sánh với tần số ghi trên âm thoa; hoàn thành báo cáo. Tổ chức số liệu trên bảng tính (1.3.NC1a); xử lí sự cố kĩ thuật (5.1.NC1a); trình bày quy trình cảm biến → FFT → tần số, đề xuất hệ thống nhận diện âm (NLc, NLd).",
+     "vi": "Tính được T̄, f̄, sai số; ghi f = f̄ ± Δf; so sánh với tần số ghi trên âm thoa; hoàn thành báo cáo. Tổ chức số liệu trên bảng tính; xử lí sự cố kĩ thuật; trình bày quy trình cảm biến → FFT → tần số, đề xuất hệ thống nhận diện âm (NLc, NLd).",
      "en": "Calculate T̄, f̄ and the uncertainty; write f = f̄ ± Δf; compare with the value on the fork; complete the lab report. Organise data in a spreadsheet; fix technical problems; describe the process sensor → FFT → frequency and suggest a sound-recognition system (NLc, NLd)."
     },
     "noiDung": {
@@ -1076,32 +1076,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "3.1.NC1a",
+         "en": "3.1.NC1a"
         },
         {
-         "vi": "Tổ chức, lưu trữ số liệu chu kì đọc trên màn hình dao động kí (bảng tính hoặc bảng giấy) để tính tần số một cách hệ thống.",
-         "en": "Organise and save the periods read on the oscilloscope screen (in a spreadsheet or a paper table) to calculate the frequency step by step."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Nhận ra vấn đề kĩ thuật khi vận hành dao động kí, micro (nhiễu tín hiệu, lỗi kết nối) và tìm cách khắc phục để phép đo chính xác.",
-         "en": "Spot technical problems with the oscilloscope and microphone (noisy signal, bad connection) and fix them to get accurate data."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng thiết bị thực hành chuyên dụng (dao động kí, micro, khuếch đại) thay cho cách đo thủ công kém chính xác.",
-         "en": "Use specialised lab equipment (oscilloscope, microphone, amplifier) instead of less accurate manual methods."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS lập được bảng số liệu và đồ thị về mối liên hệ giữa chu kì và tần số của âm bằng phần mềm bảng tính, chỉnh sửa tên trục, đơn vị, chú thích rồi xuất ra bản in; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1168,7 +1148,7 @@ window.BAI_GIANG = {
      "thuật toán"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Bài 10 trong Phụ lục III. Hoạt động cụ thể: slide 9, 15 (5.2.NC1b, 1.3.NC1a), slide 19 (1.3.NC1a, 5.1.NC1a), slide 20 (NLc, NLd – làm được trên giấy khi không có mạng). 1/440 s ≈ 2,27 ms."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Bài 10 trong Phụ lục III. Hoạt động cụ thể: slide 9, 15, slide 19, slide 20 (NLc, NLd – làm được trên giấy khi không có mạng). 1/440 s ≈ 2,27 ms."
   },
   {
    "phut": 4,
@@ -1825,7 +1805,7 @@ window.BAI_GIANG = {
      "mili giây"
     ]
    ],
-   "meo": "Ứng với câu hỏi SGK trang 41 (“Quan sát màn hình … Hình 10.2, hãy xác định tần số dao động của tín hiệu”). Không đọc được số ô và SEC/DIV trong Hình 10.2 của SGK nên dùng màn hình tự vẽ (SEC/DIV = 0,5 ms, chu kì 5 ô → 400 Hz); thầy có thể cho học sinh làm thêm câu SGK với hình trong sách. Nhấn mạnh cách đo nhiều chu kì để giảm sai số đọc (5.2.NC1b)."
+   "meo": "Ứng với câu hỏi SGK trang 41 (“Quan sát màn hình … Hình 10.2, hãy xác định tần số dao động của tín hiệu”). Không đọc được số ô và SEC/DIV trong Hình 10.2 của SGK nên dùng màn hình tự vẽ (SEC/DIV = 0,5 ms, chu kì 5 ô → 400 Hz); thầy có thể cho học sinh làm thêm câu SGK với hình trong sách. Nhấn mạnh cách đo nhiều chu kì để giảm sai số đọc."
   },
   {
    "phut": 5,
@@ -2778,7 +2758,7 @@ window.BAI_GIANG = {
      "con trỏ đo"
     ]
    ],
-   "meo": "Theo Bảng 10.1 SGK và bảng trong PowerPoint của thầy (Chu kì T – Tần số; Lần 1, 2, 3; Giá trị trung bình); thêm hàng “Số ô của một chu kì” để học sinh ghi số đọc gốc rồi mới tính T (trung thực số liệu). Năng lực số 1.3.NC1a: khuyến khích nhóm nhập số liệu vào bảng tính ngay (slide 19); 5.1.NC1a: ghi sự cố. Các nhóm dùng âm thoa khác tần số thì kết quả khác nhau – so sánh với số ghi trên âm thoa của chính nhóm."
+   "meo": "Theo Bảng 10.1 SGK và bảng trong PowerPoint của thầy (Chu kì T – Tần số; Lần 1, 2, 3; Giá trị trung bình); thêm hàng “Số ô của một chu kì” để học sinh ghi số đọc gốc rồi mới tính T (trung thực số liệu). Năng lực số 3.1.NC1a: khuyến khích nhóm nhập số liệu vào bảng tính ngay (slide 19); 3.1.NC1a: ghi sự cố. Các nhóm dùng âm thoa khác tần số thì kết quả khác nhau – so sánh với số ghi trên âm thoa của chính nhóm."
   },
   {
    "phut": 4,
@@ -3190,8 +3170,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**1.3.NC1a – Bảng tính** (hoặc kẻ trên giấy nếu không có máy); hàng 2–4: lần 1–3, hàng 5: trung bình:",
-         "en": "**1.3.NC1a – Spreadsheet** (or a paper table if there is no computer); rows 2–4: readings 1–3, row 5: mean:"
+         "vi": "**3.1.NC1a – Bảng tính** (hoặc kẻ trên giấy nếu không có máy); hàng 2–4: lần 1–3, hàng 5: trung bình:",
+         "en": "**3.1.NC1a – Spreadsheet** (or a paper table if there is no computer); rows 2–4: readings 1–3, row 5: mean:"
         }
        },
        {
@@ -3270,8 +3250,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**5.1.NC1a – Sự cố thường gặp:**",
-         "en": "**5.1.NC1a – Common problems:**"
+         "vi": "**3.1.NC1a – Sự cố thường gặp:**",
+         "en": "**3.1.NC1a – Common problems:**"
         }
        },
        {
@@ -3347,7 +3327,7 @@ window.BAI_GIANG = {
      "xử lí sự cố"
     ]
    ],
-   "meo": "Hoạt động năng lực số theo Phụ lục III: 1.3.NC1a (tổ chức, lưu trữ số liệu chu kì đọc trên dao động kí), 5.1.NC1a (nhiễu tín hiệu, lỗi kết nối). Làm được khi không có mạng: bảng tính offline (Excel, LibreOffice, Google Sheets ngoại tuyến) hoặc kẻ bảng trên giấy với cùng cột. Chú ý: SEC/DIV nhập bằng giây (0,5 ms = 0,0005 s). Tệp bảng tính nộp kèm báo cáo, chia sẻ vào thư mục lớp."
+   "meo": "Hoạt động năng lực số theo Phụ lục III: 3.1.NC1a (tổ chức, lưu trữ số liệu chu kì đọc trên dao động kí; nhiễu tín hiệu, lỗi kết nối). Làm được khi không có mạng: bảng tính offline (Excel, LibreOffice, Google Sheets ngoại tuyến) hoặc kẻ bảng trên giấy với cùng cột. Chú ý: SEC/DIV nhập bằng giây (0,5 ms = 0,0005 s). Tệp bảng tính nộp kèm báo cáo, chia sẻ vào thư mục lớp."
   },
   {
    "phut": 3,

@@ -800,8 +800,8 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: group work."
     },
     "mucTieu": {
-     "vi": "Nhận dạng dạng bài; vận dụng ba bước cho mặt ngang, mặt nghiêng, lực kéo chếch và hệ vật nối bằng dây; nhận ra cặp lực tương tác (định luật III). Giải bài toán hệ vật qua ròng rọc; dùng phần mềm mô phỏng kiểm chứng kết quả (5.2.NC1b); trung thực khi đối chiếu kết quả với thực nghiệm.",
-     "en": "Recognise problem types; use the three steps on a flat surface, a slope, an angled pull and two connected blocks; spot action–reaction pairs. Solve a pulley problem; check results with a simulation (5.2.NC1b); compare results with experiments honestly."
+     "vi": "Nhận dạng dạng bài; vận dụng ba bước cho mặt ngang, mặt nghiêng, lực kéo chếch và hệ vật nối bằng dây; nhận ra cặp lực tương tác (định luật III). Giải bài toán hệ vật qua ròng rọc; dùng phần mềm mô phỏng kiểm chứng kết quả; trung thực khi đối chiếu kết quả với thực nghiệm.",
+     "en": "Recognise problem types; use the three steps on a flat surface, a slope, an angled pull and two connected blocks; spot action–reaction pairs. Solve a pulley problem; check results with a simulation; compare results with experiments honestly."
     },
     "noiDung": {
      "vi": "Bài 1: 55 kg, 220 N, μ = 0,35; Bài 2: sách trên bàn nghiêng 30°, μ = 0,3; Bài 3: kéo thùng sách 10 kg dây chếch 30°, μ = 0,2; Bài 4: m₁ = 5 kg, m₂ = 10 kg, F = 45 N, μ = 0,2; trò chơi hộp quà (thêm). m₁ = 4 kg trên bàn (μ = 0,1), m₂ = 1 kg treo; mô phỏng PhET “Forces and Motion: Basics”; video đo hệ số ma sát (Dot Physics).",
@@ -835,8 +835,8 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Nhóm làm trên bảng phụ (hoặc vẽ sơ đồ lực trên máy – 3.1.NC1a); nhóm xong sớm giải thêm bài của nhóm bên cạnh; GV hỗ trợ nhóm 3, 4 (bài khó). Học sinh giải cá nhân; quan sát GV thao tác mô phỏng (hoặc nhóm tự thao tác nếu có máy); xem đoạn video đo ma sát bằng mặt nghiêng.",
-      "en": "Groups work on boards (or draw the free-body diagrams on a computer – 3.1.NC1a); groups that finish early solve the next group's problem; T supports groups 3 and 4 (harder problems). Ss solve the problem individually; they watch T run the simulation (or groups run it themselves if computers are available); they watch the video clip that measures friction with an inclined plane.",
+      "vi": "Nhóm làm trên bảng phụ (hoặc vẽ sơ đồ lực trên máy – 3.2.NC1a); nhóm xong sớm giải thêm bài của nhóm bên cạnh; GV hỗ trợ nhóm 3, 4 (bài khó). Học sinh giải cá nhân; quan sát GV thao tác mô phỏng (hoặc nhóm tự thao tác nếu có máy); xem đoạn video đo ma sát bằng mặt nghiêng.",
+      "en": "Groups work on boards (or draw the free-body diagrams on a computer – 3.2.NC1a); groups that finish early solve the next group's problem; T supports groups 3 and 4 (harder problems). Ss solve the problem individually; they watch T run the simulation (or groups run it themselves if computers are available); they watch the video clip that measures friction with an inclined plane.",
       "noi": [
        [
         "Which forces act on the box? Is N equal to m g here?",
@@ -902,7 +902,7 @@ window.BAI_GIANG = {
      "en": "Methods: solving real-life problems. Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Tổ chức và tính toán dữ liệu số trên bảng tính (1.3.NC1a); vẽ sơ đồ lực bằng phần mềm (3.1.NC1a); mô tả quy trình dữ liệu – thuật toán – đánh giá (NLc); điều chỉnh tham số μ, α (NLd); đánh giá lời giải của AI. Vận dụng định luật II, III Newton giải thích số chỉ của cân trong thang máy; củng cố từ vựng và các công thức chính; giao nhiệm vụ về nhà.",
+     "vi": "Tổ chức và tính toán dữ liệu số trên bảng tính; vẽ sơ đồ lực bằng phần mềm; mô tả quy trình dữ liệu – thuật toán – đánh giá (NLc); điều chỉnh tham số μ, α (NLd); đánh giá lời giải của AI. Vận dụng định luật II, III Newton giải thích số chỉ của cân trong thang máy; củng cố từ vựng và các công thức chính; giao nhiệm vụ về nhà.",
      "en": "Organise and calculate data in a spreadsheet; draw force diagrams with software; describe data – algorithm – evaluation; adjust μ and α; judge an AI solution. Use Newton's second and third laws to explain the scale reading in a lift; review the words and key formulas; give homework."
     },
     "noiDung": {
@@ -1181,32 +1181,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "3.2.NC1a",
+         "en": "3.2.NC1a"
         },
         {
-         "vi": "Quản lí dữ liệu: nhập thông số lực, khối lượng vào bảng tính để tính gia tốc.",
-         "en": "Manage data: put forces and masses into a spreadsheet to calculate the acceleration."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Phát triển nội dung số: vẽ sơ đồ phân tích lực, biểu diễn vectơ bằng phần mềm đồ hoạ hoặc trình chiếu.",
-         "en": "Create digital content: draw force diagrams and vectors with drawing or presentation software."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số, phần mềm mô phỏng để kiểm chứng kết quả bài tập.",
-         "en": "Use digital tools and simulations to check the answers to problems."
+         "vi": "Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo. Cụ thể trong bài: từ 3 câu tự luyện do AI gợi ý, HS tự giải, chỉ ra và sửa điểm chưa đúng hoặc chưa rõ, tích hợp thành bộ 3 câu có lời giải của mình (Hoạt động 4, làm tại nhà). Minh chứng: bản trước và sau khi sửa.",
+         "en": "Work with new items of content and information: modify, refine, improve and combine them to create new, original items."
         }
        ],
        [
@@ -2328,7 +2308,7 @@ window.BAI_GIANG = {
      "trình bày"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm. — Theo PowerPoint của thầy, slide “Vận dụng – Thảo luận nhóm” (Bài tập 1/82 – 4/82). Cho nhóm làm 8 phút trên bảng phụ hoặc vẽ sơ đồ lực trên máy (năng lực số 3.1.NC1a), sau đó chiếu lần lượt lời giải ở các slide 11–13. Nhóm làm xong sớm giải thêm bài của nhóm bên cạnh."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm. — Theo PowerPoint của thầy, slide “Vận dụng – Thảo luận nhóm” (Bài tập 1/82 – 4/82). Cho nhóm làm 8 phút trên bảng phụ hoặc vẽ sơ đồ lực trên máy (năng lực số 3.2.NC1a), sau đó chiếu lần lượt lời giải ở các slide 11–13. Nhóm làm xong sớm giải thêm bài của nhóm bên cạnh."
   },
   {
    "phut": 6,
@@ -3111,7 +3091,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) theo năng lực số 5.2.NC1b (dùng phần mềm mô phỏng kiểm chứng kết quả bài tập) và phẩm chất trung thực (đối chiếu kết quả với thực nghiệm) của Phụ lục I. PhET “Forces and Motion: Basics” không cho đặt μ bằng số nên chỉ kiểm chứng a = (F − F_ms)/m bằng giá trị lực ma sát hiển thị. Muốn kiểm chứng mặt phẳng nghiêng (Ví dụ 2, Bài 2): có thể mở thêm oPhysics “Static and Kinetic Friction on an Inclined Plane” (ophysics.com/f2.html, đã kiểm tra tiêu đề 13/12/2026, chỉ mở tab mới). Hệ thức μ = tan α khi vật trượt đều: đã kiểm tra từ a = g(sin α − μ cos α) = 0. Cần mạng; không có mạng thì bỏ qua slide này.",
+   "meo": "Slide thêm (rà soát 13/12/2026) theo năng lực số 3.2.NC1a (dùng phần mềm mô phỏng kiểm chứng kết quả bài tập) và phẩm chất trung thực (đối chiếu kết quả với thực nghiệm) của Phụ lục I. PhET “Forces and Motion: Basics” không cho đặt μ bằng số nên chỉ kiểm chứng a = (F − F_ms)/m bằng giá trị lực ma sát hiển thị. Muốn kiểm chứng mặt phẳng nghiêng (Ví dụ 2, Bài 2): có thể mở thêm oPhysics “Static and Kinetic Friction on an Inclined Plane” (ophysics.com/f2.html, đã kiểm tra tiêu đề 13/12/2026, chỉ mở tab mới). Hệ thức μ = tan α khi vật trượt đều: đã kiểm tra từ a = g(sin α − μ cos α) = 0. Cần mạng; không có mạng thì bỏ qua slide này.",
    "them": true
   },
   {
@@ -3131,8 +3111,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Mở bảng tính. Cột A: góc α (°); cột B: μ; ô E1: g = 9,8. **[1.3.NC1a]**",
-          "en": "Open a spreadsheet. Column A: angle α (°); column B: μ; cell E1: g = 9.8. **[1.3.NC1a]**"
+          "vi": "Mở bảng tính. Cột A: góc α (°); cột B: μ; ô E1: g = 9,8. ****",
+          "en": "Open a spreadsheet. Column A: angle α (°); column B: μ; cell E1: g = 9.8. ****"
          },
          {
           "vi": "Cột C – gia tốc: `=$E$1*(SIN(RADIANS(A2))-B2*COS(RADIANS(A2)))` rồi kéo xuống.",
@@ -3143,12 +3123,12 @@ window.BAI_GIANG = {
           "en": "Check with Example 2 (30°, μ = 0.2 → 3.20 m/s²) and Problem 2 (30°, μ = 0.3 → 2.35 m/s²)."
          },
          {
-          "vi": "Vẽ sơ đồ lực của Bài 3 bằng phần mềm trình chiếu (hình khối, mũi tên, nhãn F⃗, P⃗, N⃗, F⃗_ms). **[3.1.NC1a]**",
-          "en": "Draw the forces for Problem 3 with presentation software (shapes, arrows, labels F⃗, P⃗, N⃗, F⃗_ms). **[3.1.NC1a]**"
+          "vi": "Vẽ sơ đồ lực của Bài 3 bằng phần mềm trình chiếu (hình khối, mũi tên, nhãn F⃗, P⃗, N⃗, F⃗_ms). ****",
+          "en": "Draw the forces for Problem 3 with presentation software (shapes, arrows, labels F⃗, P⃗, N⃗, F⃗_ms). ****"
          },
          {
-          "vi": "Kiểm chứng bằng phần mềm mô phỏng lực và chuyển động (PhET “Forces and Motion: Basics”, slide 16): đặt lực, khối lượng, đọc lực ma sát, so sánh gia tốc với công thức. **[5.2.NC1b]**",
-          "en": "Check with a forces-and-motion simulation (PhET “Forces and Motion: Basics”, slide 16): set the force and mass, read the friction force and compare the acceleration with the formula. **[5.2.NC1b]**"
+          "vi": "Kiểm chứng bằng phần mềm mô phỏng lực và chuyển động (PhET “Forces and Motion: Basics”, slide 16): đặt lực, khối lượng, đọc lực ma sát, so sánh gia tốc với công thức. ****",
+          "en": "Check with a forces-and-motion simulation (PhET “Forces and Motion: Basics”, slide 16): set the force and mass, read the friction force and compare the acceleration with the formula. ****"
          }
         ],
         "so": true
@@ -3304,7 +3284,7 @@ window.BAI_GIANG = {
      "ma sát nghỉ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): giải quyết vấn đề thực tiễn · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1a, 3.1.NC1a, 5.2.NC1b). Số liệu bảng đã tính lại (g = 9,8): 10° → −0,228; 20° → 1,510; 30° → 3,203; 40° → 4,798; 30°, μ = 0,3 → 2,354. Máy cài tiếng Việt dùng dấu ; trong công thức. Không có máy tính/mạng: học sinh tính 2–3 dòng bằng máy tính cầm tay, vẽ sơ đồ lực trên giấy; mô phỏng PhET đã kiểm tra liên kết ngày 13/12/2026 (slide 16). Nếu thiếu giờ: giao nhóm làm ở nhà, nộp tệp bảng tính và ảnh sơ đồ lực."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): giải quyết vấn đề thực tiễn · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Hoạt động theo năng lực số của Phụ lục I/III. Số liệu bảng đã tính lại (g = 9,8): 10° → −0,228; 20° → 1,510; 30° → 3,203; 40° → 4,798; 30°, μ = 0,3 → 2,354. Máy cài tiếng Việt dùng dấu; trong công thức. Không có máy tính/mạng: học sinh tính 2–3 dòng bằng máy tính cầm tay, vẽ sơ đồ lực trên giấy; mô phỏng PhET đã kiểm tra liên kết ngày 13/12/2026 (slide 16). Nếu thiếu giờ: giao nhóm làm ở nhà, nộp tệp bảng tính và ảnh sơ đồ lực."
   },
   {
    "phut": 5,

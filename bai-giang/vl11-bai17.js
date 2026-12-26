@@ -85,8 +85,8 @@ window.BAI_GIANG = {
   },
   "clil": {
    "mucDo": {
-    "vi": "Mức 2: dùng bảng từ vựng (slide 4) và một phần Worksheet 17 bằng tiếng Anh; lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ, mẫu câu “Field lines point away from a positive charge and towards a negative charge” và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – nhóm làm infographic tiếng Anh “How do charges interact without touching?” (năng lực số 3.1.NC1a) và trình bày 2 phút. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.",
-    "en": "Level 2: the vocabulary list (slide 4) and part of Worksheet 17 in English, with bilingual teacher talk. New classes: Level 1 – only the vocabulary list, the frame “Field lines point away from a positive charge and towards a negative charge” and a few English questions. Stronger classes: Level 3 – groups make an English infographic “How do charges interact without touching?” (digital skill 3.1.NC1a) and give a 2-minute talk. Advanced classes: Level 4 – teach the whole lesson in English, following the English column."
+    "vi": "Mức 2: dùng bảng từ vựng (slide 4) và một phần Worksheet 17 bằng tiếng Anh; lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ dùng bảng từ, mẫu câu “Field lines point away from a positive charge and towards a negative charge” và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – nhóm làm infographic tiếng Anh “How do charges interact without touching?” (năng lực số 1.1.NC1c) và trình bày 2 phút. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en.",
+    "en": "Level 2: the vocabulary list (slide 4) and part of Worksheet 17 in English, with bilingual teacher talk. New classes: Level 1 – only the vocabulary list, the frame “Field lines point away from a positive charge and towards a negative charge” and a few English questions. Stronger classes: Level 3 – groups make an English infographic “How do charges interact without touching?” (digital skill 1.1.NC1c) and give a 2-minute talk. Advanced classes: Level 4 – teach the whole lesson in English, following the English column."
    },
    "nguonTu": "Bốn từ khoá đầu (nghĩa và câu ví dụ) lấy đúng bảng từ vựng Lesson 17 – Electric fields, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 2 – Lớp 11); hai từ cuối (test charge, superposition principle) thêm theo trang tóm tắt của bài, câu ví dụ tự soạn.",
    "tuVung": [
@@ -398,7 +398,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; raise the question: why can two charges interact without touching?"
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 5.2.NC1b, 1.3.NC1a, 3.1.NC1a, AI NLc, NLa; bảng từ vựng Lesson 17; câu hỏi mở đầu SGK tr.65 (hai quả cầu tích điện cùng dấu treo bằng dây mảnh); ô chữ 5 hàng, từ khoá FIELD.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1c, AI NLc, NLa; bảng từ vựng Lesson 17; câu hỏi mở đầu SGK tr.65 (hai quả cầu tích điện cùng dấu treo bằng dây mảnh); ô chữ 5 hàng, từ khoá FIELD.",
      "en": "Objectives; digital skills and AI goals; the Lesson 17 vocabulary list; the opening question on p.65 (two like-charged balls on threads); a 5-row crossword with the keyword FIELD."
     },
     "sanPham": {
@@ -616,8 +616,8 @@ window.BAI_GIANG = {
      "en": "Equation (17.3), the direction for Q > 0 and Q < 0; the summary example (9,000 V/m); the questions on pp.66–67: drawing vectors (2.25 cm; 1 cm), Q = 6 × 10⁻¹³ C at 1, 2, 3 cm (54; 13.5; 6 V/m); the PhET Charges and Fields simulation."
     },
     "sanPham": {
-     "vi": "Hình vẽ vectơ E⃗ theo tỉ lệ trong vở; bảng E theo r; ảnh chụp/lưu mô phỏng của nhóm (1.3.NC1a).",
-     "en": "Field vectors drawn to scale in notebooks; a table of E against r; each group's saved simulation pictures (1.3.NC1a)."
+     "vi": "Hình vẽ vectơ E⃗ theo tỉ lệ trong vở; bảng E theo r; ảnh chụp/lưu mô phỏng của nhóm.",
+     "en": "Field vectors drawn to scale in notebooks; a table of E against r; each group's saved simulation pictures."
     },
     "toChuc": {
      "chuyenGiao": {
@@ -686,8 +686,8 @@ window.BAI_GIANG = {
      "en": "Equation (17.3), the direction for Q > 0 and Q < 0; the summary example (9,000 V/m); the questions on pp.66–67: drawing vectors (2.25 cm; 1 cm), Q = 6 × 10⁻¹³ C at 1, 2, 3 cm (54; 13.5; 6 V/m); the PhET Charges and Fields simulation."
     },
     "sanPham": {
-     "vi": "Hình vẽ vectơ E⃗ theo tỉ lệ trong vở; bảng E theo r; ảnh chụp/lưu mô phỏng của nhóm (1.3.NC1a).",
-     "en": "Field vectors drawn to scale in notebooks; a table of E against r; each group's saved simulation pictures (1.3.NC1a)."
+     "vi": "Hình vẽ vectơ E⃗ theo tỉ lệ trong vở; bảng E theo r; ảnh chụp/lưu mô phỏng của nhóm.",
+     "en": "Field vectors drawn to scale in notebooks; a table of E against r; each group's saved simulation pictures."
     },
     "toChuc": {
      "chuyenGiao": {
@@ -912,8 +912,8 @@ window.BAI_GIANG = {
      "en": "Sawdust in oil, Figure 17.6; the definition of field lines and the density rule, Figure 17.7; questions 1 and 2 on p.69 (describing the patterns; drawing the field lines of a negative charge and of two negative charges). Three “AI-drawn pictures” A, B, C; Ss find the mistakes (crossing lines; arrows from negative to positive) and the correct picture."
     },
     "sanPham": {
-     "vi": "Nhận xét điện phổ; hình vẽ đường sức điện tích âm và hai điện tích âm; bảng so sánh ảnh điện phổ các trường hợp (1.3.NC1a). Phiếu nhận xét ảnh AI; câu kết luận “AI giúp hình dung nhưng phải kiểm tra bằng vật lí”.",
-     "en": "A description of the patterns; drawings of the field lines for one and two negative charges; a table comparing the patterns (1.3.NC1a). The AI-picture check sheet; the conclusion “AI helps us visualise, but we must check with physics”."
+     "vi": "Nhận xét điện phổ; hình vẽ đường sức điện tích âm và hai điện tích âm; bảng so sánh ảnh điện phổ các trường hợp. Phiếu nhận xét ảnh AI; câu kết luận “AI giúp hình dung nhưng phải kiểm tra bằng vật lí”.",
+     "en": "A description of the patterns; drawings of the field lines for one and two negative charges; a table comparing the patterns. The AI-picture check sheet; the conclusion “AI helps us visualise, but we must check with physics”."
     },
     "toChuc": {
      "chuyenGiao": {
@@ -994,8 +994,8 @@ window.BAI_GIANG = {
      "en": "Consolidate the electric field, field strength and field lines through quick quizzes. Use field lines to explain why the field near the ground is vertical and points downwards; calculate the electric force on a fine dust particle. Review the key words; summarise the lesson; receive the infographic task and homework."
     },
     "noiDung": {
-     "vi": "8 hộp quà (1 hộp may mắn); 7 câu đúng/sai. Em có biết SGK tr.68 (100–200 V/m; PM2.5), câu hỏi bụi mịn 120 V/m: F = 1,92·10⁻¹⁷ N hướng xuống; Em có thể. Ghép thẻ 10 cặp; Em đã học; phiếu ra lớp; infographic “Điện tích tương tác qua điện trường” (3.1.NC1a); nhiệm vụ mô phỏng (5.2.NC1b, 1.3.NC1a).",
-     "en": "8 mystery boxes (1 lucky box); 7 true/false statements. Did you know on p.68 (100–200 V/m; PM2.5), the dust question at 120 V/m: F = 1.92 × 10⁻¹⁷ N downwards; You can. A 10-pair matching game; the summary; the exit ticket; the infographic “Charges interact through fields” (3.1.NC1a); the simulation task (5.2.NC1b, 1.3.NC1a)."
+     "vi": "8 hộp quà (1 hộp may mắn); 7 câu đúng/sai. Em có biết SGK tr.68 (100–200 V/m; PM2.5), câu hỏi bụi mịn 120 V/m: F = 1,92·10⁻¹⁷ N hướng xuống; Em có thể. Ghép thẻ 10 cặp; Em đã học; phiếu ra lớp; infographic “Điện tích tương tác qua điện trường”; nhiệm vụ mô phỏng.",
+     "en": "8 mystery boxes (1 lucky box); 7 true/false statements. Did you know on p.68 (100–200 V/m; PM2.5), the dust question at 120 V/m: F = 1.92 × 10⁻¹⁷ N downwards; You can. A 10-pair matching game; the summary; the exit ticket; the infographic “Charges interact through fields”; the simulation task."
     },
     "sanPham": {
      "vi": "Đáp án và giải thích ngắn; bảng điểm các đội. Lời giải câu bụi mịn; lời giải thích 1 phút về điện trường gần mặt đất. Kết quả ghép thẻ; phiếu ra lớp; kế hoạch infographic của nhóm.",
@@ -1262,32 +1262,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
+         "vi": "1.1.NC1c",
+         "en": "1.1.NC1c"
         },
         {
-         "vi": "Dùng phần mềm mô phỏng (PhET Charges and Fields) như một giải pháp công nghệ để “nhìn thấy” điện trường và đường sức điện – những thứ vô hình quanh điện tích.",
-         "en": "Use a simulation (PhET Charges and Fields) as a technology solution to “see” the electric field and field lines – invisible things around charges."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Lưu, sắp xếp và so sánh ảnh điện phổ, số đo cường độ điện trường của các trường hợp: một điện tích, hai điện tích cùng dấu, trái dấu.",
-         "en": "Save, organise and compare field-pattern pictures and field readings for one charge, two like charges and two unlike charges."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo infographic giải thích các vật nhiễm điện tương tác với nhau thông qua điện trường.",
-         "en": "Make an infographic explaining how charged objects interact through the electric field."
+         "vi": "Chỉ cho người khác cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng. Cụ thể trong bài: HS tìm được 2 nguồn về điện phổ hoặc ứng dụng của điện trường và viết được bản chỉ dẫn từng bước để bạn tìm lại đúng nội dung; qua đó mô tả được điện trường trong một tình huống thực tế; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show others how to access this data, information and content and how to move between them."
         }
        ],
        [
@@ -1358,7 +1338,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLa) của Phụ lục III, Bài 17. Hoạt động cụ thể: slide 13 (mô phỏng – 5.2.NC1b; lưu, so sánh ảnh – 1.3.NC1a), slide 21 (ảnh AI vẽ đường sức – NLc, NLa, làm được khi không có mạng), slide 27 (infographic – 3.1.NC1a)."
+   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLa) của Phụ lục III, Bài 17. Hoạt động cụ thể: slide 13 (mô phỏng – 1.1.NC1c, lưu, so sánh ảnh – 1.1.NC1c), slide 21 (ảnh AI vẽ đường sức – NLc, NLa, làm được khi không có mạng), slide 27 (infographic – 1.1.NC1c)."
   },
   {
    "phut": 4,
@@ -2485,7 +2465,7 @@ window.BAI_GIANG = {
      "mờ"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – đúng gợi ý mô phỏng của trang tóm tắt (charges-and-fields). Gắn năng lực số 5.2.NC1b (dùng phần mềm mô phỏng hình dung điện trường) và 1.3.NC1a (lưu, đặt tên, so sánh ảnh điện phổ). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi. Số đo cảm biến của PhET có thể lệch chút do làm tròn. Thiếu giờ: GV chỉ biểu diễn bước 1 và 3 (3 phút); bước 4 (hai điện tích) dùng lại ở slide 19. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – đúng gợi ý mô phỏng của trang tóm tắt (charges-and-fields). Gắn năng lực số 1.1.NC1c (dùng phần mềm mô phỏng hình dung điện trường) và 1.1.NC1c (lưu, đặt tên, so sánh ảnh điện phổ). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi. Số đo cảm biến của PhET có thể lệch chút do làm tròn. Thiếu giờ: GV chỉ biểu diễn bước 1 và 3 (3 phút); bước 4 (hai điện tích) dùng lại ở slide 19. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -3018,7 +2998,7 @@ window.BAI_GIANG = {
      "xếp hàng"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Quan sát trực quan; vẽ nhóm, trưng bày kiểu phòng tranh — Theo SGK tr.69 (mục III, Hình 17.6 – ảnh chụp điện phổ; bài giảng không dùng ảnh chụp, học sinh xem Hình 17.6 trong SGK hoặc ảnh lưu từ mô phỏng slide 13). Tài liệu tập huấn dùng bột semolina rắc trên dầu. Nếu trường có bộ thí nghiệm điện phổ (khay dầu, điện cực, máy phát tĩnh điện) thì GV làm biểu diễn – chú ý an toàn điện áp cao. Năng lực số 1.3.NC1a: các nhóm sắp xếp ảnh theo 3 trường hợp và so sánh."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Quan sát trực quan; vẽ nhóm, trưng bày kiểu phòng tranh — Theo SGK tr.69 (mục III, Hình 17.6 – ảnh chụp điện phổ; bài giảng không dùng ảnh chụp, học sinh xem Hình 17.6 trong SGK hoặc ảnh lưu từ mô phỏng slide 13). Tài liệu tập huấn dùng bột semolina rắc trên dầu. Nếu trường có bộ thí nghiệm điện phổ (khay dầu, điện cực, máy phát tĩnh điện) thì GV làm biểu diễn – chú ý an toàn điện áp cao. Năng lực số 1.1.NC1c: các nhóm sắp xếp ảnh theo 3 trường hợp và so sánh."
   },
   {
    "phut": 5,
@@ -3914,12 +3894,12 @@ window.BAI_GIANG = {
        "en": "Study the lesson; do the Physics 11 workbook exercises for Lesson 17, the Lesson 17 practice test on the website and Worksheet 17."
       },
       {
-       "vi": "**Infographic nhóm (3.1.NC1a):** “Các điện tích tương tác với nhau như thế nào khi không chạm nhau?” – có hình đường sức một và hai điện tích, công thức E, một ứng dụng (sét, bụi mịn…).",
-       "en": "**Group infographic (3.1.NC1a):** “How do charges interact without touching?” – include field-line diagrams for one and two charges, the formula for E and one application (lightning, fine dust…)."
+       "vi": "**Infographic nhóm:** “Các điện tích tương tác với nhau như thế nào khi không chạm nhau?” – có hình đường sức một và hai điện tích, công thức E, một ứng dụng (sét, bụi mịn…).",
+       "en": "**Group infographic:** “How do charges interact without touching?” – include field-line diagrams for one and two charges, the formula for E and one application (lightning, fine dust…)."
       },
       {
-       "vi": "**Mô phỏng (5.2.NC1b, 1.3.NC1a):** dùng PhET Charges and Fields lưu ảnh điện phổ của 3 trường hợp (một điện tích, hai cùng dấu, hai trái dấu), đặt tên tệp rõ ràng, lập bảng so sánh.",
-       "en": "**Simulation (5.2.NC1b, 1.3.NC1a):** use PhET Charges and Fields to save pictures of 3 cases (one charge, two like, two unlike), name the files clearly and make a comparison table."
+       "vi": "**Mô phỏng:** dùng PhET Charges and Fields lưu ảnh điện phổ của 3 trường hợp (một điện tích, hai cùng dấu, hai trái dấu), đặt tên tệp rõ ràng, lập bảng so sánh.",
+       "en": "**Simulation:** use PhET Charges and Fields to save pictures of 3 cases (one charge, two like, two unlike), name the files clearly and make a comparison table."
       },
       {
        "vi": "**AI (NLc, NLa):** nhờ một công cụ AI vẽ đường sức của hai điện tích trái dấu; kiểm tra hình bằng 3 quy tắc đã học, ghi lỗi (nếu có).",
@@ -3968,7 +3948,7 @@ window.BAI_GIANG = {
      "điện trường đều"
     ]
    ],
-   "meo": "Nhiệm vụ đáp ứng năng lực số 5.2.NC1b, 1.3.NC1a, 3.1.NC1a và NLc, NLa (Phụ lục III, Bài 17). Học sinh không có máy tính ở nhà: làm infographic trên giấy A3, ảnh điện phổ lấy từ SGK."
+   "meo": "Nhiệm vụ đáp ứng năng lực số 1.1.NC1c và NLc, NLa (Phụ lục III, Bài 17). Học sinh không có máy tính ở nhà: làm infographic trên giấy A3, ảnh điện phổ lấy từ SGK."
   },
   {
    "tieu": {

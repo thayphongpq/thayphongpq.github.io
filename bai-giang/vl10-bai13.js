@@ -572,7 +572,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Phân biệt lực cân bằng và không cân bằng; phát biểu điều kiện cân bằng của chất điểm ΣF⃗ = 0⃗; giải thích vì sao dây treo đèn không bị đứt; kiểm chứng bằng mô phỏng, video (5.2.NC1b, NLc).",
+     "vi": "Phân biệt lực cân bằng và không cân bằng; phát biểu điều kiện cân bằng của chất điểm ΣF⃗ = 0⃗; giải thích vì sao dây treo đèn không bị đứt; kiểm chứng bằng mô phỏng, video (NLc).",
      "en": "Tell balanced from unbalanced forces; state ΣF⃗ = 0⃗; explain the lamp wires; check with a simulation and a video."
     },
     "noiDung": {
@@ -720,7 +720,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Vẽ sơ đồ lực, cộng vectơ bằng phần mềm (3.1.NC1a); kiểm chứng điều kiện cân bằng bằng mô phỏng (5.2.NC1b, NLc); chia sẻ sơ đồ (2.2.NC1a); tìm hiểu AI giữ thăng bằng robot, gimbal, đề xuất hệ thống cảnh báo mất cân bằng (NLd). Vận dụng quy tắc hình bình hành, phân tích lực và điều kiện cân bằng giải bài tập trắc nghiệm. Hệ thống kiến thức và từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.",
+     "vi": "Vẽ sơ đồ lực, cộng vectơ bằng phần mềm (3.1.NC1a); kiểm chứng điều kiện cân bằng bằng mô phỏng (NLc); chia sẻ sơ đồ; tìm hiểu AI giữ thăng bằng robot, gimbal, đề xuất hệ thống cảnh báo mất cân bằng (NLd). Vận dụng quy tắc hình bình hành, phân tích lực và điều kiện cân bằng giải bài tập trắc nghiệm. Hệ thống kiến thức và từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.",
      "en": "Draw force diagrams and add vectors with software; check equilibrium with a simulation; share diagrams; learn how AI balances robots and gimbals, design a fall-warning system. Use the parallelogram rule, resolving and equilibrium in multiple-choice problems. Sum up knowledge and vocabulary; quick check; give homework."
     },
     "noiDung": {
@@ -887,8 +887,8 @@ window.BAI_GIANG = {
       ]
      },
      "baoCao": {
-      "vi": "Một số học sinh trả lời; nhóm chia sẻ sơ đồ lên nhóm lớp (2.2.NC1a). Học sinh trả lời câu hỏi “What is the condition for equilibrium?”.",
-      "en": "Some Ss answer; groups share their force diagrams in the class group (2.2.NC1a). Ss answer the question “What is the condition for equilibrium?”.",
+      "vi": "Một số học sinh trả lời; nhóm chia sẻ sơ đồ lên nhóm lớp. Học sinh trả lời câu hỏi “What is the condition for equilibrium?”.",
+      "en": "Some Ss answer; groups share their force diagrams in the class group. Ss answer the question “What is the condition for equilibrium?”.",
       "noi": [
        [
         "The angle is small, so the tension is large.",
@@ -1109,28 +1109,8 @@ window.BAI_GIANG = {
          "en": "3.1.NC1a"
         },
         {
-         "vi": "Vẽ sơ đồ lực, biểu diễn vectơ theo quy tắc hình bình hành bằng phần mềm vẽ hình hoặc mô phỏng.",
-         "en": "Draw force diagrams and add vectors with the parallelogram rule in drawing or simulation software."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng kiểm chứng điều kiện cân bằng của chất điểm chịu nhiều lực.",
-         "en": "Use simulation software to check the equilibrium condition of a particle acted on by several forces."
-        }
-       ],
-       [
-        {
-         "vi": "2.2.NC1a",
-         "en": "2.2.NC1a"
-        },
-        {
-         "vi": "Chia sẻ sơ đồ phân tích lực và lời giải thích (ví dụ cách đẩy xe sa lầy) cho nhóm qua nền tảng số.",
-         "en": "Share your force diagrams and explanations (for example, freeing a car from mud) with your group on a digital platform."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS vẽ hình tổng hợp, phân tích lực bằng phần mềm vẽ vectơ (GeoGebra…), chỉnh sửa nhãn, tỉ lệ (Hoạt động 4, làm tại nhà). Minh chứng: tệp hoặc bản in hình vẽ kèm lời giải.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -2169,7 +2149,7 @@ window.BAI_GIANG = {
      "sợi dây"
     ]
    ],
-   "meo": "Slide thêm (năng lực số 5.2.NC1b, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (năng lực số 3.1.NC1a, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -2421,12 +2401,12 @@ window.BAI_GIANG = {
        "en": "**3.1.NC1a:** open drawing software (for example GeoGebra) or a vector addition simulation; draw F⃗₁ = 6 N and F⃗₂ = 8 N at 60° to scale; use the vector tool to draw the resultant and read its size (≈ 12.2 N)."
       },
       {
-       "vi": "**5.2.NC1b, NLc:** thêm lực F⃗₃ = −(F⃗₁ + F⃗₂) và kiểm tra tổng ba lực bằng 0⃗. Quan sát: phần mềm lưu mỗi vectơ bằng hai thành phần (x, y) và cộng từng thành phần.",
-       "en": "**5.2.NC1b, NLc:** add F⃗₃ = −(F⃗₁ + F⃗₂) and check that the sum of the three forces is 0⃗. Notice: the software stores each vector as two components (x, y) and adds them component by component."
+       "vi": "**3.1.NC1a, NLc:** thêm lực F⃗₃ = −(F⃗₁ + F⃗₂) và kiểm tra tổng ba lực bằng 0⃗. Quan sát: phần mềm lưu mỗi vectơ bằng hai thành phần (x, y) và cộng từng thành phần.",
+       "en": "**3.1.NC1a, NLc:** add F⃗₃ = −(F⃗₁ + F⃗₂) and check that the sum of the three forces is 0⃗. Notice: the software stores each vector as two components (x, y) and adds them component by component."
       },
       {
-       "vi": "**2.2.NC1a:** chụp màn hình sơ đồ, viết 2–3 câu giải thích (ví dụ cách kéo xe sa lầy, slide 17) và chia sẻ vào nhóm lớp (Zalo, Google Classroom, Padlet…).",
-       "en": "**2.2.NC1a:** take a screenshot of your diagram, write 2–3 sentences of explanation (for example, freeing a car from mud, slide 17) and share it with your class group (Zalo, Google Classroom, Padlet…)."
+       "vi": "**3.1.NC1a:** chụp màn hình sơ đồ, viết 2–3 câu giải thích (ví dụ cách kéo xe sa lầy, slide 17) và chia sẻ vào nhóm lớp (Zalo, Google Classroom, Padlet…).",
+       "en": "**3.1.NC1a:** take a screenshot of your diagram, write 2–3 sentences of explanation (for example, freeing a car from mud, slide 17) and share it with your class group (Zalo, Google Classroom, Padlet…)."
       }
      ],
      "so": true
@@ -2540,7 +2520,7 @@ window.BAI_GIANG = {
      "thành phần x"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Năng lực số 3.1.NC1a, 5.2.NC1b, 2.2.NC1a và khung 3439 NLc (Phụ lục I/III). Đã tính: 8·cos 60° = 4,00; 8·sin 60° ≈ 6,93; √(100 + 48) = √148 ≈ 12,17 N. Không có máy tính: giáo viên trình chiếu mô phỏng, học sinh làm bảng thành phần bằng tay; phần chia sẻ giao về nhà."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Năng lực số 3.1.NC1a và khung 3439 NLc (Phụ lục I/III). Đã tính: 8·cos 60° = 4,00; 8·sin 60° ≈ 6,93; √(100 + 48) = √148 ≈ 12,17 N. Không có máy tính: giáo viên trình chiếu mô phỏng, học sinh làm bảng thành phần bằng tay; phần chia sẻ giao về nhà."
   },
   {
    "phut": 2,
@@ -3196,7 +3176,7 @@ window.BAI_GIANG = {
      "sang ngang"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, trao đổi cặp đôi. — Phần thêm theo Phụ lục I (“giải thích ứng dụng thực tế dựa trên quy tắc tổng hợp và phân tích lực, ví dụ cách đẩy xe sa lầy”); ví dụ số tự chọn, đã tính: 400/(2·sin 5°) ≈ 2 295 N. Có thể giao về nhà kèm nhiệm vụ chia sẻ sơ đồ (2.2.NC1a, slide 14)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, trao đổi cặp đôi. — Phần thêm theo Phụ lục I (“giải thích ứng dụng thực tế dựa trên quy tắc tổng hợp và phân tích lực, ví dụ cách đẩy xe sa lầy”); ví dụ số tự chọn, đã tính: 400/(2·sin 5°) ≈ 2 295 N. Có thể giao về nhà kèm nhiệm vụ chia sẻ sơ đồ (slide 14)."
   },
   {
    "phut": 3,

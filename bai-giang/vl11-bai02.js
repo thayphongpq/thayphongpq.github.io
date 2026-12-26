@@ -415,7 +415,7 @@ window.BAI_GIANG = {
      "en": "Review oscillation, periodic motion, SHM and phase; know the objectives, digital skills, AI goals and key words; feel the need for quantities that describe an oscillation."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.2.NC1b, 2.4.NC1a, 5.4.NC1a, AI NLc, NLb; bảng từ vựng Lesson 2; trò chơi hộp quà “Mảnh ghép” 8 câu (PPT); câu hỏi mở đầu SGK: cần những đại lượng nào để vẽ đồ thị, viết phương trình dao động?",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1b, AI NLc, NLb; bảng từ vựng Lesson 2; trò chơi hộp quà “Mảnh ghép” 8 câu (PPT); câu hỏi mở đầu SGK: cần những đại lượng nào để vẽ đồ thị, viết phương trình dao động?",
      "en": "Objectives; digital skills and AI goals; the Lesson 2 vocabulary list; the 8-question “Puzzle” box game (teacher's slides); the opening question: which quantities do we need to draw the graph and write the equation?"
     },
     "sanPham": {
@@ -739,8 +739,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Vận dụng đọc đồ thị, viết phương trình, tính pha, xác định độ lệch pha; đánh giá dữ liệu số và độ tin cậy của mô hình dự báo (1.2.NC1b, 2.4.NC1a, 5.4.NC1a, NLc, NLb). Củng cố định nghĩa và công thức; giải nhanh bài tập về A, T, f, ω, φ, Δφ.",
-     "en": "Read graphs, write equations, work out phases and phase differences; evaluate digital data and how reliable a prediction model is (1.2.NC1b, 2.4.NC1a, 5.4.NC1a, NLc, NLb). Consolidate definitions and formulas; solve quick problems on A, T, f, ω, φ and Δφ."
+     "vi": "Vận dụng đọc đồ thị, viết phương trình, tính pha, xác định độ lệch pha; đánh giá dữ liệu số và độ tin cậy của mô hình dự báo (NLc, NLb). Củng cố định nghĩa và công thức; giải nhanh bài tập về A, T, f, ω, φ, Δφ.",
+     "en": "Read graphs, write equations, work out phases and phase differences; evaluate digital data and how reliable a prediction model is (NLc, NLb). Consolidate definitions and formulas; solve quick problems on A, T, f, ω, φ and Δφ."
     },
     "noiDung": {
      "vi": "Ví dụ 1 (Hình 2.6): A = 20 cm, T = 2 s, f = 0,5 Hz, ω = π rad/s, φ = 0, x = 20cos(πt) cm, pha lúc 2,5 s là 2,5π rad; Ví dụ 2 (Hình 2.7): A sớm pha π/2 so với B; bảng dữ liệu cảm biến và hai mô hình AI. 6 câu đúng/sai tính giờ; hộp quà: quỹ đạo 12 cm, pha lúc t = 2 s, Luyện tập 1, 2 SGK, Phiếu học tập 4 câu 1, độ lệch pha π.",
@@ -1048,32 +1048,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Đánh giá dữ liệu số từ đồ thị li độ – thời gian, kiểm tra trạng thái dao động tại các thời điểm khác nhau có đúng không.",
-         "en": "Evaluate digital data from a displacement–time graph and check the state of the oscillation at different times."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ số (Google Docs, Padlet) để nhóm cùng thảo luận, viết báo cáo về độ lệch pha.",
-         "en": "Suggest digital tools (Google Docs, Padlet) for the group to discuss and write a report on phase difference together."
-        }
-       ],
-       [
-        {
-         "vi": "5.4.NC1a",
-         "en": "5.4.NC1a"
-        },
-        {
-         "vi": "Tự đánh giá năng lực số của mình cần cải thiện ở điểm nào (ví dụ: đọc đồ thị số hoá).",
-         "en": "Decide which digital skill you need to improve (for example, reading digital graphs)."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS dùng ít nhất 2 cách tìm (từ khoá cụ thể, thêm từ khoá, đặt cụm từ trong ngoặc kép, lọc theo thời gian) để tìm được 2 nguồn về chu kì, tần số của các dao động quen thuộc và ghi lại từ khoá nào cho kết quả tốt hơn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1140,7 +1120,7 @@ window.BAI_GIANG = {
      "dữ liệu"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 2: 1.2.NC1b, 2.4.NC1a, 5.4.NC1a; NLc, NLb). Hoạt động cụ thể ở slide 21 (làm được cả khi không có mạng); báo cáo nhóm trên Padlet/Google Docs giao ở slide 28."
+   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 2: 1.1.NC1b, NLc, NLb). Hoạt động cụ thể ở slide 21 (làm được cả khi không có mạng); báo cáo nhóm trên Padlet/Google Docs giao ở slide 28."
   },
   {
    "phut": 4,
@@ -3433,16 +3413,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**1.2.NC1b – NLc:** Mô hình nào khớp dữ liệu? Vì sao chỉ kiểm tra tại t = 0 và t = 0,4 s thì dễ bị “lừa”?",
-       "en": "**1.2.NC1b – NLc:** Which model fits the data? Why can checking only t = 0 and t = 0.4 s fool us?"
+       "vi": "**1.1.NC1b – NLc:** Mô hình nào khớp dữ liệu? Vì sao chỉ kiểm tra tại t = 0 và t = 0,4 s thì dễ bị “lừa”?",
+       "en": "**1.1.NC1b – NLc:** Which model fits the data? Why can checking only t = 0 and t = 0.4 s fool us?"
       },
       {
        "vi": "Từ mô hình đúng: tìm A, T, f, φ; dự báo li độ tại t = 0,65 s.",
        "en": "From the correct model: find A, T, f and φ; predict the displacement at t = 0.65 s."
       },
       {
-       "vi": "**2.4.NC1a – NLb:** Đăng kết luận của nhóm lên Padlet/Google Docs (hoặc giấy), ghi rõ “có dùng mô hình AI, đã kiểm tra bằng số đo”. **5.4.NC1a:** Em còn yếu ở khâu nào: đọc đồ thị, đọc bảng số, hay kiểm tra kết quả AI?",
-       "en": "**2.4.NC1a – NLb:** Post your group's conclusion on Padlet/Google Docs (or paper) and write “an AI model was used and checked against the measurements”. **5.4.NC1a:** Which step is still hard for you: reading graphs, reading data tables or checking AI results?"
+       "vi": "**1.1.NC1b – NLb:** Đăng kết luận của nhóm lên Padlet/Google Docs (hoặc giấy), ghi rõ “có dùng mô hình AI, đã kiểm tra bằng số đo”. **1.1.NC1b:** Em còn yếu ở khâu nào: đọc đồ thị, đọc bảng số, hay kiểm tra kết quả AI?",
+       "en": "**1.1.NC1b – NLb:** Post your group's conclusion on Padlet/Google Docs (or paper) and write “an AI model was used and checked against the measurements”. **1.1.NC1b:** Which step is still hard for you: reading graphs, reading data tables or checking AI results?"
       }
      ]
     }
@@ -3496,7 +3476,7 @@ window.BAI_GIANG = {
      "cảm biến"
     ]
    ],
-   "meo": "Hoạt động năng lực số và AI theo Phụ lục III (1.2.NC1b, 2.4.NC1a, 5.4.NC1a; NLc, NLb), làm được khi không có mạng: in bảng số liệu, học sinh tính bằng máy tính cầm tay, viết kết luận trên giấy. Số liệu “đo” là số tự soạn (gần x = 5cos(5πt) cm, có sai lệch nhỏ như phép đo thật). Mô hình B chỉ trùng số đo ở t = 0 và 0,4 s (tại t = 0,2 s B cho +5 cm còn số đo −4,9 cm). Bài học: chỉ kiểm vài điểm (nhất là các điểm cách nhau đúng một chu kì của mô hình) có thể bị đánh lừa – cần kiểm toàn bộ dữ liệu. Đáp số: mô hình A, A = 5 cm, T = 0,4 s, f = 2,5 Hz, φ = 0; x(0,65 s) ≈ −3,54 cm."
+   "meo": "Hoạt động năng lực số và AI theo Phụ lục III (NLc, NLb), làm được khi không có mạng: in bảng số liệu, học sinh tính bằng máy tính cầm tay, viết kết luận trên giấy. Số liệu “đo” là số tự soạn (gần x = 5cos(5πt) cm, có sai lệch nhỏ như phép đo thật). Mô hình B chỉ trùng số đo ở t = 0 và 0,4 s (tại t = 0,2 s B cho +5 cm còn số đo −4,9 cm). Bài học: chỉ kiểm vài điểm (nhất là các điểm cách nhau đúng một chu kì của mô hình) có thể bị đánh lừa – cần kiểm toàn bộ dữ liệu. Đáp số: mô hình A, A = 5 cm, T = 0,4 s, f = 2,5 Hz, φ = 0; x(0,65 s) ≈ −3,54 cm."
   },
   {
    "phut": 3,
@@ -4117,8 +4097,8 @@ window.BAI_GIANG = {
        "en": "Do Worksheet 2 (the English worksheet) – the “Worksheet for students” button on the lesson plan page."
       },
       {
-       "vi": "**Năng lực số (2.4.NC1a, NLb):** nhóm viết báo cáo ngắn trên Google Docs/Padlet: “So sánh pha của hai con lắc trong mô phỏng PhET”, ghi rõ công cụ đã dùng. **5.4.NC1a:** tự ghi một kĩ năng số em cần cải thiện.",
-       "en": "**Digital skills (2.4.NC1a, NLb):** each group writes a short report on Google Docs/Padlet, “Comparing the phases of two pendulums in the PhET simulation”, naming the tools used. **5.4.NC1a:** write down one digital skill you need to improve."
+       "vi": "**Năng lực số (NLb):** nhóm viết báo cáo ngắn trên Google Docs/Padlet: “So sánh pha của hai con lắc trong mô phỏng PhET”, ghi rõ công cụ đã dùng. **1.1.NC1b:** tự ghi một kĩ năng số em cần cải thiện.",
+       "en": "**Digital skills (NLb):** each group writes a short report on Google Docs/Padlet, “Comparing the phases of two pendulums in the PhET simulation”, naming the tools used. **1.1.NC1b:** write down one digital skill you need to improve."
       },
       {
        "vi": "Chuẩn bị Bài 3. Vận tốc, gia tốc trong dao động điều hoà.",
@@ -4168,7 +4148,7 @@ window.BAI_GIANG = {
      "gia tốc"
     ]
    ],
-   "meo": "Nhiệm vụ về nhà gắn với năng lực số theo Phụ lục III (2.4.NC1a – công cụ cộng tác; 5.4.NC1a – tự đánh giá; NLb – trung thực khi dùng AI). Lớp không có điều kiện: viết báo cáo trên giấy."
+   "meo": "Nhiệm vụ về nhà gắn với năng lực số theo Phụ lục III (1.1.NC1b – công cụ cộng tác, 1.1.NC1b – tự đánh giá, NLb – trung thực khi dùng AI). Lớp không có điều kiện: viết báo cáo trên giấy."
   },
   {
    "tieu": {

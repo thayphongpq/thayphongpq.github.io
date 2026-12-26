@@ -555,7 +555,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu được k = R/N_A; so sánh (12.2) với pV = nRT rút ra Ēđ = (3/2)kT, tức động năng tịnh tiến trung bình tỉ lệ thuận với T; nêu các hệ quả; kiểm chứng bằng mô phỏng và video (1.2.NC1b). Vận dụng Ēđ = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT, pV = (m/M)RT giải bài tập; củng cố kiến thức bằng trắc nghiệm, đúng/sai.",
+     "vi": "Nêu được k = R/N_A; so sánh (12.2) với pV = nRT rút ra Ēđ = (3/2)kT, tức động năng tịnh tiến trung bình tỉ lệ thuận với T; nêu các hệ quả; kiểm chứng bằng mô phỏng và video. Vận dụng Ēđ = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT, pV = (m/M)RT giải bài tập; củng cố kiến thức bằng trắc nghiệm, đúng/sai.",
      "en": "State k = R/N_A; compare (12.2) with pV = nRT to get Ēk = (3/2)kT, so the average translational kinetic energy is proportional to T; state the consequences; check them with a simulation and a video. Use Ēk = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT and pV = (m/M)RT in problems; check understanding with multiple choice and true/false."
     },
     "noiDung": {
@@ -645,7 +645,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning), visual (simulation), cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu được k = R/N_A; so sánh (12.2) với pV = nRT rút ra Ēđ = (3/2)kT, tức động năng tịnh tiến trung bình tỉ lệ thuận với T; nêu các hệ quả; kiểm chứng bằng mô phỏng và video (1.2.NC1b). Vận dụng Ēđ = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT, pV = (m/M)RT giải bài tập; củng cố kiến thức bằng trắc nghiệm, đúng/sai.",
+     "vi": "Nêu được k = R/N_A; so sánh (12.2) với pV = nRT rút ra Ēđ = (3/2)kT, tức động năng tịnh tiến trung bình tỉ lệ thuận với T; nêu các hệ quả; kiểm chứng bằng mô phỏng và video. Vận dụng Ēđ = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT, pV = (m/M)RT giải bài tập; củng cố kiến thức bằng trắc nghiệm, đúng/sai.",
      "en": "State k = R/N_A; compare (12.2) with pV = nRT to get Ēk = (3/2)kT, so the average translational kinetic energy is proportional to T; state the consequences; check them with a simulation and a video. Use Ēk = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT and pV = (m/M)RT in problems; check understanding with multiple choice and true/false."
     },
     "noiDung": {
@@ -735,7 +735,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Vận dụng Ēđ = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT, pV = (m/M)RT giải bài tập; củng cố kiến thức bằng trắc nghiệm, đúng/sai. Đánh giá dữ liệu từ mô phỏng va chạm phân tử (1.2.NC1b); dùng bảng tính/mô phỏng kiểm chứng hệ thức áp suất và quan hệ với T (5.3.NC1a); thiết kế infographic (3.1.NC1a); hiểu cách AI đi từ dữ liệu từng hạt đến đại lượng thống kê, phân tích hệ thống đầu vào – mô hình – đầu ra (NLc, NLd). Ôn tập các công thức và khái niệm của bài; luyện nói tiếng Anh.",
+     "vi": "Vận dụng Ēđ = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT, pV = (m/M)RT giải bài tập; củng cố kiến thức bằng trắc nghiệm, đúng/sai. Đánh giá dữ liệu từ mô phỏng va chạm phân tử; dùng bảng tính/mô phỏng kiểm chứng hệ thức áp suất và quan hệ với T; thiết kế infographic; hiểu cách AI đi từ dữ liệu từng hạt đến đại lượng thống kê, phân tích hệ thống đầu vào – mô hình – đầu ra (NLc, NLd). Ôn tập các công thức và khái niệm của bài; luyện nói tiếng Anh.",
      "en": "Use Ēk = (3/2)kT, √⟨v²⟩ = √(3kT/m), p = μkT and pV = (m/M)RT in problems; check understanding with multiple choice and true/false. Evaluate simulation data; use a spreadsheet to check the pressure formula and its link with T; design an infographic; understand how AI goes from particle data to statistics; analyse input – model – output. Review the formulas and ideas of the lesson; practise speaking English."
     },
     "noiDung": {
@@ -1088,32 +1088,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "5.2.NC1b",
+         "en": "5.2.NC1b"
         },
         {
-         "vi": "Đánh giá dữ liệu từ mô phỏng va chạm phân tử để phân tích chuyển động phân tử ảnh hưởng thế nào đến áp suất.",
-         "en": "Evaluate data from a molecular collision simulation to analyse how molecular motion affects pressure."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng công cụ số (bảng tính, mô phỏng) xây dựng hoặc sử dụng mô hình va chạm để kiểm chứng hệ thức áp suất và quan hệ với T.",
-         "en": "Use digital tools (spreadsheet, simulation) to build or use a collision model and check the pressure formula and its link with T."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Thiết kế sản phẩm số (infographic) mô tả va chạm phân tử và giải thích hằng số Boltzmann.",
-         "en": "Design a digital product (an infographic) that shows molecular collisions and explains the Boltzmann constant."
+         "vi": "Áp dụng được các công cụ số khác nhau và các giải pháp công nghệ có thể để giải quyết những nhu cầu đó. Cụ thể trong bài: ở nhà, học sinh dùng mô phỏng chất khí do GV đã kiểm tra; thay đổi T, V và ghi áp suất. Minh chứng: bảng quan sát, ghi rõ là số liệu mô phỏng.",
+         "en": "Apply different digital tools and possible technological solutions to meet those needs."
         }
        ],
        [
@@ -2364,7 +2344,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Slide thêm để kiểm chứng mô hình động học (Phụ lục I/III: năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng va chạm phân tử). Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Số chỉ áp suất trong mô phỏng dao động – cho học sinh đọc giá trị trung bình; p tăng gấp đôi chỉ gần đúng. Video quay trên Trạm Vũ trụ Quốc tế (bi trong hộp mô phỏng phân tử khí); nếu thiếu giờ chỉ chiếu đoạn bi chuyển động khi lắc mạnh/nhẹ. Không có mạng: dùng hình slide 15 và bảng slide 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm để kiểm chứng mô hình động học (Phụ lục I/III: năng lực số 5.2.NC1b – đánh giá dữ liệu từ mô phỏng va chạm phân tử). Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Số chỉ áp suất trong mô phỏng dao động – cho học sinh đọc giá trị trung bình; p tăng gấp đôi chỉ gần đúng. Video quay trên Trạm Vũ trụ Quốc tế (bi trong hộp mô phỏng phân tử khí); nếu thiếu giờ chỉ chiếu đoạn bi chuyển động khi lắc mạnh/nhẹ. Không có mạng: dùng hình slide 15 và bảng slide 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -3216,12 +3196,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Đánh giá dữ liệu (1.2.NC1b):** Vì sao √⟨v²⟩ khác tốc độ trung bình? Kết quả từ 5 phân tử có đáng tin không? Cần bao nhiêu phân tử?",
-       "en": "**Evaluate the data (1.2.NC1b):** Why is √⟨v²⟩ different from the mean speed? Can we trust a result from 5 molecules? How many molecules do we need?"
+       "vi": "**Đánh giá dữ liệu:** Vì sao √⟨v²⟩ khác tốc độ trung bình? Kết quả từ 5 phân tử có đáng tin không? Cần bao nhiêu phân tử?",
+       "en": "**Evaluate the data:** Why is √⟨v²⟩ different from the mean speed? Can we trust a result from 5 molecules? How many molecules do we need?"
       },
       {
-       "vi": "**Thử mô hình (5.3.NC1a):** nhân mọi tốc độ với √2 (≈ 1,41) ⇒ T và p tăng bao nhiêu lần?",
-       "en": "**Test the model (5.3.NC1a):** multiply every speed by √2 (≈ 1.41) ⇒ how many times bigger are T and p?"
+       "vi": "**Thử mô hình:** nhân mọi tốc độ với √2 (≈ 1,41) ⇒ T và p tăng bao nhiêu lần?",
+       "en": "**Test the model:** multiply every speed by √2 (≈ 1.41) ⇒ how many times bigger are T and p?"
       }
      ]
     }
@@ -3279,7 +3259,7 @@ window.BAI_GIANG = {
      "trung bình"
     ]
    ],
-   "meo": "Hoạt động đáp ứng năng lực số 1.2.NC1b và 5.3.NC1a (Phụ lục I/III). Số liệu minh hoạ, đã tính lại: ⟨v²⟩ = 2,7·10⁵; Ēđ = 6,28·10⁻²¹ J; T = 303 K; p = 1,05·10⁵ Pa (với μ = 2,5·10²⁵ m⁻³ chọn gần thực tế). Nếu phòng có mạng, mở lại mô phỏng PhET “Gas Properties” ở slide 12 (màn hình Energy có biểu đồ tốc độ, động năng của từng loại hạt) để so sánh với bảng tính; không có mạng thì làm trên giấy với máy tính cầm tay."
+   "meo": "Hoạt động đáp ứng năng lực số 5.2.NC1b (Phụ lục I/III). Số liệu minh hoạ, đã tính lại: ⟨v²⟩ = 2,7·10⁵; Ēđ = 6,28·10⁻²¹ J; T = 303 K; p = 1,05·10⁵ Pa (với μ = 2,5·10²⁵ m⁻³ chọn gần thực tế). Nếu phòng có mạng, mở lại mô phỏng PhET “Gas Properties” ở slide 12 (màn hình Energy có biểu đồ tốc độ, động năng của từng loại hạt) để so sánh với bảng tính; không có mạng thì làm trên giấy với máy tính cầm tay."
   },
   {
    "phut": 7,
@@ -3472,7 +3452,7 @@ window.BAI_GIANG = {
      "nguồn"
     ]
    ],
-   "meo": "Đáp ứng năng lực số 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ lập dàn ý; sản phẩm nộp ở buổi sau (xem slide nhiệm vụ về nhà)."
+   "meo": "Đáp ứng năng lực số 5.2.NC1b (Phụ lục I/III). Trên lớp chỉ lập dàn ý; sản phẩm nộp ở buổi sau (xem slide nhiệm vụ về nhà)."
   },
   {
    "phut": 6,
@@ -3876,8 +3856,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 12; do the workbook exercises and the practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (3.1.NC1a):** hoàn thành infographic “Vì sao chất khí có áp suất?” theo nhóm (đủ 4 nội dung ở slide 22), nộp bản số trước buổi sau.",
-       "en": "**Digital product (3.1.NC1a):** finish your group infographic “Why do gases have pressure?” (all 4 parts on slide 22) and hand in the digital copy before the next lesson."
+       "vi": "**Sản phẩm số:** hoàn thành infographic “Vì sao chất khí có áp suất?” theo nhóm (đủ 4 nội dung ở slide 22), nộp bản số trước buổi sau.",
+       "en": "**Digital product:** finish your group infographic “Why do gases have pressure?” (all 4 parts on slide 22) and hand in the digital copy before the next lesson."
       },
       {
        "vi": "Hoàn thiện bảng tính dữ liệu 5 phân tử (slide 20); thử thêm 10 tốc độ do em tự chọn và nhận xét kết quả.",

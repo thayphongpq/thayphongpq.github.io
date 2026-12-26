@@ -638,7 +638,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Tích hợp định luật Boyle, Charles vào một mô hình số (3.2.NC1a), dùng phần mềm làm giải pháp công nghệ (5.2.NC1b), chia sẻ học liệu số (2.2.NC1a); hiểu cách tích hợp nhiều thông số thành một mô hình, kiểm thử – điều chỉnh tham số, đánh giá giải pháp quản lí khí hoá lỏng (NLc, NLd). Vận dụng phương trình trạng thái và phương trình Clapeyron giải thích, tính toán hiện tượng thực tế khi cả ba thông số thay đổi.",
+     "vi": "Tích hợp định luật Boyle, Charles vào một mô hình số, dùng phần mềm làm giải pháp công nghệ, chia sẻ học liệu số; hiểu cách tích hợp nhiều thông số thành một mô hình, kiểm thử – điều chỉnh tham số, đánh giá giải pháp quản lí khí hoá lỏng (NLc, NLd). Vận dụng phương trình trạng thái và phương trình Clapeyron giải thích, tính toán hiện tượng thực tế khi cả ba thông số thay đổi.",
      "en": "Join Boyle's and Charles's laws in one digital model, use software as a technology solution, share digital materials; see how many variables join in one model, test and adjust parameters, judge solutions for liquefied gas (NLc, NLd). Use the equations to explain and calculate real situations where all three variables change."
     },
     "noiDung": {
@@ -1061,32 +1061,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Gộp hai mô hình Boyle và Charles vào một mô hình số (bảng tính) để tạo nội dung mới: phương trình trạng thái.",
-         "en": "Combine the Boyle and Charles models into one digital model (a spreadsheet) to make new content: the equation of state."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm tính toán hoặc mô phỏng làm giải pháp công nghệ để giải bài tập vận dụng.",
-         "en": "Use calculation or simulation software as a technology solution to solve application problems."
-        }
-       ],
-       [
-        {
-         "vi": "2.2.NC1a",
-         "en": "2.2.NC1a"
-        },
-        {
-         "vi": "Chia sẻ cách giải và học liệu số về khí lí tưởng với bạn qua nền tảng số phù hợp (nhóm lớp).",
-         "en": "Share solutions and digital materials about ideal gases with classmates on a suitable platform (class group)."
+         "vi": "Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: ở nhà, học sinh tìm 2 tình huống thực tế dùng phương trình trạng thái (bình khí, lốp xe, bóng thám không); ghi số liệu và nguồn. Minh chứng: phiếu tìm kiếm thông tin.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -2485,7 +2465,7 @@ window.BAI_GIANG = {
      "chia sẻ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Hoạt động đáp ứng năng lực số 3.2.NC1a (tích hợp dữ liệu Boyle, Charles vào mô hình số), 5.2.NC1b (phần mềm làm giải pháp công nghệ), 2.2.NC1a (chia sẻ qua nhóm lớp) theo Phụ lục I/III. Không có trong PowerPoint. Có thể giao làm ở nhà nếu phòng học không có máy tính."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Hoạt động đáp ứng năng lực số 1.1.NC1b (tích hợp dữ liệu Boyle, Charles vào mô hình số; phần mềm làm giải pháp công nghệ; chia sẻ qua nhóm lớp) theo Phụ lục I/III. Không có trong PowerPoint. Có thể giao làm ở nhà nếu phòng học không có máy tính."
   },
   {
    "phut": 4,
@@ -3339,8 +3319,8 @@ window.BAI_GIANG = {
        "en": "Finish the applications (weather balloon, car airbag) if you did not finish them in class."
       },
       {
-       "vi": "**Sản phẩm số (3.2.NC1a, 2.2.NC1a):** hoàn thiện bảng tính “máy giải bài tập khí” (có 3 trường hợp kiểm thử), tự ra 1 bài tập và lời giải, chia sẻ vào nhóm lớp. Nếu dùng AI, ghi rõ AI giúp phần nào và em đã kiểm tra lại thế nào.",
-       "en": "**Digital product (3.2.NC1a, 2.2.NC1a):** finish your “gas problem solver” spreadsheet (with 3 test cases), make one problem with its solution, and share it in the class group. If you use AI, say what it helped with and how you checked it."
+       "vi": "**Sản phẩm số:** hoàn thiện bảng tính “máy giải bài tập khí” (có 3 trường hợp kiểm thử), tự ra 1 bài tập và lời giải, chia sẻ vào nhóm lớp. Nếu dùng AI, ghi rõ AI giúp phần nào và em đã kiểm tra lại thế nào.",
+       "en": "**Digital product:** finish your “gas problem solver” spreadsheet (with 3 test cases), make one problem with its solution, and share it in the class group. If you use AI, say what it helped with and how you checked it."
       },
       {
        "vi": "Chuẩn bị Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ.",
@@ -3385,7 +3365,7 @@ window.BAI_GIANG = {
      "động năng"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (3 ý) và PPTVL 12, “Dặn dò”. Sản phẩm bảng tính đáp ứng năng lực số 3.2.NC1a và 2.2.NC1a. Tiêu chí gợi ý: công thức đúng (4 điểm), đủ 3 kiểm thử (3 điểm), bài tự ra có lời giải đúng (2 điểm), ghi rõ việc dùng AI (1 điểm)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (3 ý) và PPTVL 12, “Dặn dò”. Sản phẩm bảng tính đáp ứng năng lực số 1.1.NC1b. Tiêu chí gợi ý: công thức đúng (4 điểm), đủ 3 kiểm thử (3 điểm), bài tự ra có lời giải đúng (2 điểm), ghi rõ việc dùng AI (1 điểm)."
   },
   {
    "tieu": {

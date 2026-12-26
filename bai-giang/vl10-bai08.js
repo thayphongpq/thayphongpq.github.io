@@ -603,8 +603,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Lập luận từ sự biến đổi vận tốc để rút ra ý nghĩa của gia tốc; phát biểu định nghĩa, viết công thức, nêu đơn vị m/s²; phân biệt nhanh dần, chậm dần bằng dấu của a·v; giải bài toán gia tốc đơn giản. Dùng mô phỏng, thí nghiệm (hoặc số liệu cho trước) để khảo sát sự thay đổi vận tốc và tính gia tốc; đánh giá độ tin cậy của số liệu cảm biến (1.2.NC1b); hợp tác qua bảng tính, Google Docs (2.4.NC1a); tự đánh giá kĩ năng số (5.4.NC1a). Tìm hiểu ứng dụng AI giám sát, điều chỉnh gia tốc của phương tiện giao thông thông minh; hiểu quy trình huấn luyện AI nhận diện nhanh dần/chậm dần (NLc); đánh giá trách nhiệm giải trình khi AI quyết định (NLb).",
-     "en": "Reason from changing velocity to the meaning of acceleration; state its definition, formula and unit m/s²; tell speeding up from slowing down by a·v; solve simple problems. Use a simulation, an experiment or given data to study changing velocity and find acceleration; judge sensor data (1.2.NC1b); work together online (2.4.NC1a); assess your digital skills (5.4.NC1a). Learn how AI monitors and controls vehicle acceleration; understand how an AI is trained to recognise speeding up and slowing down (NLc); discuss accountability (NLb)."
+     "vi": "Lập luận từ sự biến đổi vận tốc để rút ra ý nghĩa của gia tốc; phát biểu định nghĩa, viết công thức, nêu đơn vị m/s²; phân biệt nhanh dần, chậm dần bằng dấu của a·v; giải bài toán gia tốc đơn giản. Dùng mô phỏng, thí nghiệm (hoặc số liệu cho trước) để khảo sát sự thay đổi vận tốc và tính gia tốc; đánh giá độ tin cậy của số liệu cảm biến; hợp tác qua bảng tính, Google Docs; tự đánh giá kĩ năng số. Tìm hiểu ứng dụng AI giám sát, điều chỉnh gia tốc của phương tiện giao thông thông minh; hiểu quy trình huấn luyện AI nhận diện nhanh dần/chậm dần (NLc); đánh giá trách nhiệm giải trình khi AI quyết định (NLb).",
+     "en": "Reason from changing velocity to the meaning of acceleration; state its definition, formula and unit m/s²; tell speeding up from slowing down by a·v; solve simple problems. Use a simulation, an experiment or given data to study changing velocity and find acceleration; judge sensor data; work together online; assess your digital skills. Learn how AI monitors and controls vehicle acceleration; understand how an AI is trained to recognise speeding up and slowing down (NLc); discuss accountability (NLb)."
     },
     "noiDung": {
      "vi": "Phiếu số 1 (Bảng 8.1: 0 – 9 – 19 – 30 – 45 km/h); a = Δv/Δt = (v − v₀)/(t − t₀); vectơ gia tốc, a·v > 0 nhanh dần, a·v < 0 chậm dần; mở rộng bóng đập tường (thêm); Phiếu số 3 (xe máy). Mô phỏng oPhysics (v₀ = 10 m/s, a = −2 m/s²; v₀ = −5 m/s, a = −2 m/s²); video xe lăn xuống máng nghiêng với cổng quang; bảng số liệu cảm biến có một số liệu bất thường, hàm SLOPE. Ga tự động thích ứng (ACC), phanh khẩn cấp tự động (AEB, ví dụ 20 m/s, −8 m/s² → 2,5 s); quy trình thu dữ liệu – gắn nhãn – huấn luyện – kiểm thử; đoạn chương trình Python tính a và nhận diện trạng thái.",
@@ -1065,32 +1065,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "5.3.NC1a",
+         "en": "5.3.NC1a"
         },
         {
-         "vi": "Đánh giá dữ liệu: kiểm tra số liệu vận tốc thu từ cảm biến, xác định độ tin cậy của giá trị gia tốc tính được.",
-         "en": "Evaluate data: check velocity data from a sensor and decide how reliable the calculated acceleration is."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Hợp tác qua công nghệ số: đề xuất công cụ (Google Docs, bảng tính trực tuyến) để nhóm cùng làm báo cáo về sự thay đổi vận tốc.",
-         "en": "Collaborate with digital tools: suggest tools (Google Docs, an online spreadsheet) so your group can write a report on changing velocity together."
-        }
-       ],
-       [
-        {
-         "vi": "5.4.NC1a",
-         "en": "5.4.NC1a"
-        },
-        {
-         "vi": "Tự đánh giá: chỉ ra kĩ năng số của bản thân cần cải thiện khi xử lí số liệu gia tốc.",
-         "en": "Self-assessment: show which digital skills you need to improve when you process acceleration data."
+         "vi": "Áp dụng được các công cụ và công nghệ số khác nhau để tạo ra kiến thức cũng như các quy trình và sản phẩm đổi mới. Cụ thể trong bài: HS dùng mô phỏng chuyển động biến đổi, thay đổi gia tốc, ghi lại đồ thị v – t và tự rút ra ý nghĩa của gia tốc (Hoạt động 4, làm tại nhà). Minh chứng: ảnh đồ thị của ít nhất 2 trường hợp kèm nhận xét.",
+         "en": "Apply different digital tools and technologies to create knowledge and innovative processes and products."
         }
        ],
        [
@@ -2380,24 +2360,24 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Số liệu vận tốc của một xe lăn thả trên máng nghiêng, đo bằng cảm biến (số liệu minh hoạ). Nhóm mở **một bảng tính trực tuyến chung**, mỗi bạn nhập/kiểm tra một cột. **[2.4.NC1a]**",
-          "en": "Velocity data of a trolley rolling down a ramp, measured by a sensor (illustrative data). Your group opens **one shared online spreadsheet**; each student types or checks one column. **[2.4.NC1a]**"
+          "vi": "Số liệu vận tốc của một xe lăn thả trên máng nghiêng, đo bằng cảm biến (số liệu minh hoạ). Nhóm mở **một bảng tính trực tuyến chung**, mỗi bạn nhập/kiểm tra một cột. ****",
+          "en": "Velocity data of a trolley rolling down a ramp, measured by a sensor (illustrative data). Your group opens **one shared online spreadsheet**; each student types or checks one column. ****"
          },
          {
           "vi": "Tính gia tốc giữa hai lần đo liên tiếp: ô C3 `=(B3-B2)/(A3-A2)`, kéo xuống.",
           "en": "Find the acceleration between two readings: cell C3 `=(B3-B2)/(A3-A2)`, then fill down."
          },
          {
-          "vi": "Có một số liệu “lạ” làm a nhảy lên 1,84 rồi xuống −0,62 m/s² → kiểm tra lại, loại bỏ (ghi rõ lí do trong báo cáo). **[1.2.NC1b]**",
-          "en": "One strange reading makes a jump to 1.84, then −0.62 m/s² → check it, remove it and write the reason in your report. **[1.2.NC1b]**"
+          "vi": "Có một số liệu “lạ” làm a nhảy lên 1,84 rồi xuống −0,62 m/s² → kiểm tra lại, loại bỏ (ghi rõ lí do trong báo cáo). ****",
+          "en": "One strange reading makes a jump to 1.84, then −0.62 m/s² → check it, remove it and write the reason in your report. ****"
          },
          {
           "vi": "Sau khi loại: a ≈ 1,49 / 2,5 ≈ **0,60 m/s²**; đường xu hướng `=SLOPE(...)` ≈ 0,60 m/s² (nếu giữ số liệu lạ: 0,63 m/s²).",
           "en": "After removing it: a ≈ 1.49 ÷ 2.5 ≈ **0.60 m/s²**; trendline `=SLOPE(...)` ≈ 0.60 m/s² (with the strange reading: 0.63 m/s²)."
          },
          {
-          "vi": "Mỗi bạn ghi 1 kĩ năng số mình còn yếu (ví dụ: viết công thức, vẽ đồ thị, chia sẻ tệp) và cách cải thiện. **[5.4.NC1a]**",
-          "en": "Each student writes one digital skill to improve (for example: writing formulas, drawing charts, sharing files) and how to improve it. **[5.4.NC1a]**"
+          "vi": "Mỗi bạn ghi 1 kĩ năng số mình còn yếu (ví dụ: viết công thức, vẽ đồ thị, chia sẻ tệp) và cách cải thiện. ****",
+          "en": "Each student writes one digital skill to improve (for example: writing formulas, drawing charts, sharing files) and how to improve it. ****"
          }
         ],
         "so": true
@@ -2597,7 +2577,7 @@ window.BAI_GIANG = {
      "xe lăn (thí nghiệm)"
     ]
    ],
-   "meo": "Hoạt động theo năng lực Phụ lục I (“thực hiện thí nghiệm hoặc sử dụng số liệu cho trước để khảo sát sự thay đổi vận tốc, tính gia tốc”) và năng lực số 1.2.NC1b, 2.4.NC1a, 5.4.NC1a. SỐ LIỆU MINH HOẠ do giáo viên soạn (có cài 1 số liệu sai). Đã tính lại: các a liên tiếp 0,62; 0,58; 1,84; −0,62; 0,56; hồi quy tuyến tính: có số liệu lạ 0,633, bỏ số liệu lạ 0,597 m/s². Không có mạng: chép bảng lên bảng phụ, tính bằng máy tính cầm tay. Nếu trường có bộ cảm biến/xe lăn hoặc điện thoại có ứng dụng đo gia tốc, cho nhóm đo thật. Sản phẩm: tệp bảng tính + báo cáo ngắn (Google Docs) nộp sau tiết."
+   "meo": "Hoạt động theo năng lực Phụ lục I (“thực hiện thí nghiệm hoặc sử dụng số liệu cho trước để khảo sát sự thay đổi vận tốc, tính gia tốc”) và năng lực số 5.3.NC1a. SỐ LIỆU MINH HOẠ do giáo viên soạn (có cài 1 số liệu sai). Đã tính lại: các a liên tiếp 0,62; 0,58; 1,84; −0,62; 0,56; hồi quy tuyến tính: có số liệu lạ 0,633, bỏ số liệu lạ 0,597 m/s². Không có mạng: chép bảng lên bảng phụ, tính bằng máy tính cầm tay. Nếu trường có bộ cảm biến/xe lăn hoặc điện thoại có ứng dụng đo gia tốc, cho nhóm đo thật. Sản phẩm: tệp bảng tính + báo cáo ngắn (Google Docs) nộp sau tiết."
   },
   {
    "phut": 7,

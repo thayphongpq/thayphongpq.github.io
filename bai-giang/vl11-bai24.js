@@ -413,8 +413,8 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; recall what Ss know about sources from Science 8 and ask “what is a source, and why can it keep a current flowing?”."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1a, 2.4.NC1a, 6.1.NC1a, 6.3.NC1a, 5.2.NC1b; bảng từ vựng Lesson 24; câu hỏi mở đầu SGK tr.102 (video AI khởi động của GV, nếu có); ô chữ 5 hàng, từ khoá VOLTA.",
-     "en": "Objectives; digital skills 1.1.NC1a, 2.4.NC1a, 6.1.NC1a, 6.3.NC1a, 5.2.NC1b; the Lesson 24 vocabulary list; the opening question on p.102 (T's AI-made warm-up video, if any); a 5-row crossword with the keyword VOLTA."
+     "vi": "Mục tiêu; năng lực số 1.1.NC1c; bảng từ vựng Lesson 24; câu hỏi mở đầu SGK tr.102 (video AI khởi động của GV, nếu có); ô chữ 5 hàng, từ khoá VOLTA.",
+     "en": "Objectives; digital skills 1.1.NC1c; the Lesson 24 vocabulary list; the opening question on p.102 (T's AI-made warm-up video, if any); a 5-row crossword with the keyword VOLTA."
     },
     "sanPham": {
      "vi": "Câu trả lời ban đầu (nguồn điện cung cấp năng lượng, có hai cực); câu trả lời tham khảo từ chatbot AI được ghi lại để đối chiếu sau; từ khoá VOLTA.",
@@ -483,8 +483,8 @@ window.BAI_GIANG = {
      "en": "Analogy with a water pump; pair discussion"
     },
     "mucTieu": {
-     "vi": "Nêu được điều kiện duy trì dòng điện, vai trò và cấu tạo chung của nguồn điện, lực lạ; định nghĩa được suất điện động; so sánh được suất điện động và hiệu điện thế (1.1.NC1a, 6.3.NC1a).",
-     "en": "State the condition for a steady current, the role and common structure of a source, and the non-electric forces; define e.m.f.; compare e.m.f. and potential difference (1.1.NC1a, 6.3.NC1a)."
+     "vi": "Nêu được điều kiện duy trì dòng điện, vai trò và cấu tạo chung của nguồn điện, lực lạ; định nghĩa được suất điện động; so sánh được suất điện động và hiệu điện thế.",
+     "en": "State the condition for a steady current, the role and common structure of a source, and the non-electric forces; define e.m.f.; compare e.m.f. and potential difference."
     },
     "noiDung": {
      "vi": "Hình 24.1 (hai quả cầu tích điện), câu hỏi SGK tr.102; nguồn điện, hai cực, lực lạ; ℰ = A/q, đơn vị vôn, số vôn ghi trên nguồn; bảng so sánh ℰ và U; ví dụ A = qℰ = 6 J, ℰ = 24 J/4 C = 6 V.",
@@ -553,8 +553,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; individual"
     },
     "mucTieu": {
-     "vi": "Nêu được điều kiện duy trì dòng điện, vai trò và cấu tạo chung của nguồn điện, lực lạ; định nghĩa được suất điện động; so sánh được suất điện động và hiệu điện thế (1.1.NC1a, 6.3.NC1a).",
-     "en": "State the condition for a steady current, the role and common structure of a source, and the non-electric forces; define e.m.f.; compare e.m.f. and potential difference (1.1.NC1a, 6.3.NC1a)."
+     "vi": "Nêu được điều kiện duy trì dòng điện, vai trò và cấu tạo chung của nguồn điện, lực lạ; định nghĩa được suất điện động; so sánh được suất điện động và hiệu điện thế.",
+     "en": "State the condition for a steady current, the role and common structure of a source, and the non-electric forces; define e.m.f.; compare e.m.f. and potential difference."
     },
     "noiDung": {
      "vi": "Hình 24.1 (hai quả cầu tích điện), câu hỏi SGK tr.102; nguồn điện, hai cực, lực lạ; ℰ = A/q, đơn vị vôn, số vôn ghi trên nguồn; bảng so sánh ℰ và U; ví dụ A = qℰ = 6 J, ℰ = 24 J/4 C = 6 V.",
@@ -693,8 +693,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Vận dụng I = ℰ/(R + r), U = ℰ − Ir giải bài tập mạch điện; dùng nền tảng Padlet/Miro trình bày và sửa lời giải cho nhau (2.4.NC1a).",
-     "en": "Use I = ℰ/(R + r) and U = ℰ − Ir to solve circuit problems; use Padlet/Miro to present and correct each other's solutions (2.4.NC1a)."
+     "vi": "Vận dụng I = ℰ/(R + r), U = ℰ − Ir giải bài tập mạch điện; dùng nền tảng Padlet/Miro trình bày và sửa lời giải cho nhau.",
+     "en": "Use I = ℰ/(R + r) and U = ℰ − Ir to solve circuit problems; use Padlet/Miro to present and correct each other's solutions."
     },
     "noiDung": {
      "vi": "Worked example của Bộ (9,0 V; 16,0 Ω; 0,50 A → 8,0 V; 2,0 Ω); bài tập 1 SGK tr.105 (ba điện trở song song, r = 0); bài tập 2 SGK tr.105 (R₁ nt (R₂ // R₃), ℰ = 12 V, r = 0,6 Ω).",
@@ -763,8 +763,8 @@ window.BAI_GIANG = {
      "en": "Group work to complete a comparison table; watching a video"
     },
     "mucTieu": {
-     "vi": "Từ U = ℰ − Ir suy ra dòng điện tới hạn I_c = ℰ/r khi đoản mạch; giải thích được nguy hiểm của đoản mạch; quan sát U giảm khi I tăng trên mô phỏng (1.1.NC1a); phân tích cách aptomat thông minh phát hiện, ngắt đoản mạch (6.1.NC1a).",
-     "en": "Derive the short-circuit current I_c = ℰ/r from U = ℰ − Ir; explain the danger of a short circuit; observe U falling as I rises in a simulation (1.1.NC1a); analyse how a smart circuit breaker detects and cuts a short circuit (6.1.NC1a)."
+     "vi": "Từ U = ℰ − Ir suy ra dòng điện tới hạn I_c = ℰ/r khi đoản mạch; giải thích được nguy hiểm của đoản mạch; quan sát U giảm khi I tăng trên mô phỏng; phân tích cách aptomat thông minh phát hiện, ngắt đoản mạch.",
+     "en": "Derive the short-circuit current I_c = ℰ/r from U = ℰ − Ir; explain the danger of a short circuit; observe U falling as I rises in a simulation; analyse how a smart circuit breaker detects and cuts a short circuit."
     },
     "noiDung": {
      "vi": "U = 0 → I_c = ℰ/r; Em có biết tr.105; câu hỏi tr.105; cầu chì, aptomat; video PASCO pin chanh; PhET Circuit Construction Kit: DC (điện trở trong, đoản mạch ảo).",
@@ -833,8 +833,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion; A–B–C–D answer cards"
     },
     "mucTieu": {
-     "vi": "Vận dụng I = ℰ/(R + r), U = ℰ − Ir giải bài tập mạch điện; dùng nền tảng Padlet/Miro trình bày và sửa lời giải cho nhau (2.4.NC1a).",
-     "en": "Use I = ℰ/(R + r) and U = ℰ − Ir to solve circuit problems; use Padlet/Miro to present and correct each other's solutions (2.4.NC1a)."
+     "vi": "Vận dụng I = ℰ/(R + r), U = ℰ − Ir giải bài tập mạch điện; dùng nền tảng Padlet/Miro trình bày và sửa lời giải cho nhau.",
+     "en": "Use I = ℰ/(R + r) and U = ℰ − Ir to solve circuit problems; use Padlet/Miro to present and correct each other's solutions."
     },
     "noiDung": {
      "vi": "Worked example của Bộ (9,0 V; 16,0 Ω; 0,50 A → 8,0 V; 2,0 Ω); bài tập 1 SGK tr.105 (ba điện trở song song, r = 0); bài tập 2 SGK tr.105 (R₁ nt (R₂ // R₃), ℰ = 12 V, r = 0,6 Ω).",
@@ -903,8 +903,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion; correcting work on the board"
     },
     "mucTieu": {
-     "vi": "Phân tích hiệu quả của AI khi giải bài vật lí, phát hiện lỗi suy luận (6.3.NC1a); phân tích vai trò của AI/IoT trong hệ thống quản lí pin (BMS) trên xe điện (6.1.NC1a). Củng cố điều kiện có dòng điện, suất điện động, định luật Ohm toàn mạch, đoản mạch qua trắc nghiệm nhanh (5.2.NC1b nếu dùng Quizizz).",
-     "en": "Analyse how well AI solves a physics problem and find its reasoning error (6.3.NC1a); analyse the role of AI/IoT in battery management systems (BMS) in electric vehicles (6.1.NC1a). Consolidate the condition for a current, e.m.f., Ohm's law for a complete circuit and short circuits through quick quizzes (5.2.NC1b if Quizizz is used)."
+     "vi": "Phân tích hiệu quả của AI khi giải bài vật lí, phát hiện lỗi suy luận; phân tích vai trò của AI/IoT trong hệ thống quản lí pin (BMS) trên xe điện. Củng cố điều kiện có dòng điện, suất điện động, định luật Ohm toàn mạch, đoản mạch qua trắc nghiệm nhanh (1.1.NC1c nếu dùng Quizizz).",
+     "en": "Analyse how well AI solves a physics problem and find its reasoning error; analyse the role of AI/IoT in battery management systems (BMS) in electric vehicles. Consolidate the condition for a current, e.m.f., Ohm's law for a complete circuit and short circuits through quick quizzes (1.1.NC1c if Quizizz is used)."
     },
     "noiDung": {
      "vi": "Lời giải 5 bước của “chatbot AI” cho bài tập 2 (bước 5 sai: I₂ = I₃ = 2 A); kiểm tra bằng I₂ + I₃ = I và U₂ = U₃; thảo luận BMS đo U, I, nhiệt độ từng cell pin. 8 hộp quà (7 câu hỏi, 1 hộp may mắn – có 4 câu theo quiz của giáo án); 6 câu đúng/sai.",
@@ -1244,52 +1244,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1a",
-         "en": "1.1.NC1a"
+         "vi": "1.1.NC1c",
+         "en": "1.1.NC1c"
         },
         {
-         "vi": "Tìm kiếm và khai thác mô phỏng PhET, video thí nghiệm về cơ chế của nguồn điện.",
-         "en": "Find and use PhET simulations and experiment videos about how a source works."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Chọn bảng trắng ảo (Padlet/Miro) để nhóm cùng giải bài toán mạch điện.",
-         "en": "Choose a virtual whiteboard (Padlet/Miro) for the group to solve circuit problems together."
-        }
-       ],
-       [
-        {
-         "vi": "6.1.NC1a",
-         "en": "6.1.NC1a"
-        },
-        {
-         "vi": "Phân tích cách AI/IoT hoạt động trong hệ thống quản lí pin (BMS) của xe điện và aptomat thông minh.",
-         "en": "Analyse how AI/IoT work in the battery management system (BMS) of electric vehicles and in smart circuit breakers."
-        }
-       ],
-       [
-        {
-         "vi": "6.3.NC1a",
-         "en": "6.3.NC1a"
-        },
-        {
-         "vi": "Dùng AI kiểm tra chéo lời giải bài tập và đánh giá khả năng suy luận của AI.",
-         "en": "Use AI to cross-check problem solutions and judge how well the AI reasons."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng thiết bị số tham gia trắc nghiệm (Quizizz) để tự đánh giá.",
-         "en": "Use digital devices to take a quiz (Quizizz) and assess yourself."
+         "vi": "Chỉ cho người khác cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng. Cụ thể trong bài: HS tìm được 2 nguồn về các loại nguồn điện, cách dùng và xử lí pin an toàn và viết được bản chỉ dẫn từng bước để bạn tìm lại đúng nội dung; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show others how to access this data, information and content and how to move between them."
         }
        ]
       ]
@@ -1340,7 +1300,7 @@ window.BAI_GIANG = {
      "kiểm tra chéo"
     ]
    ],
-   "meo": "PPCT không ghi mã năng lực số cho Bài 24 → bảng ghi đúng các mã trong giáo án AI của thầy: 1.1.NC1a (khai thác PhET/video – slide 7, 15), 2.4.NC1a (Padlet/Miro – slide 17), 6.1.NC1a (AI/IoT trong BMS, aptomat thông minh – slide 5, 14, 18), 6.3.NC1a (so sánh giải thích của AI với SGK, phát hiện lỗi của AI – slide 9, 18), 5.2.NC1b (Quizizz – slide 19). Không có mạng: dùng bản in “lời giải của AI” ở slide 18 và chơi hộp quà trên lớp."
+   "meo": "PPCT không ghi mã năng lực số cho Bài 24 → bảng ghi đúng các mã trong giáo án AI của thầy: 1.1.NC1c (khai thác PhET/video – slide 7, 15; Padlet/Miro – slide 17; AI/IoT trong BMS, aptomat thông minh – slide 5, 14, 18), 1.1.NC1c (so sánh giải thích của AI với SGK, phát hiện lỗi của AI – slide 9, 18), 1.1.NC1c (Quizizz – slide 19). Không có mạng: dùng bản in “lời giải của AI” ở slide 18 và chơi hộp quà trên lớp."
   },
   {
    "phut": 4,
@@ -1598,7 +1558,7 @@ window.BAI_GIANG = {
      "sạc dự phòng"
     ]
    ],
-   "meo": "Theo câu hỏi mở đầu SGK tr.102 và hoạt động khởi động trong giáo án (video AI do thầy tạo + học sinh dùng AI tìm kiếm, thảo luận – 6.1.NC1a). Nếu có video AI khởi động, chiếu trước câu hỏi. Lớp không có mạng: bỏ bước hỏi chatbot, cho học sinh nêu hiểu biết từ KHTN 8. Nhắc an toàn: không cắt, đập pin; acquy chì có axit."
+   "meo": "Theo câu hỏi mở đầu SGK tr.102 và hoạt động khởi động trong giáo án (video AI do thầy tạo + học sinh dùng AI tìm kiếm, thảo luận – 1.1.NC1c). Nếu có video AI khởi động, chiếu trước câu hỏi. Lớp không có mạng: bỏ bước hỏi chatbot, cho học sinh nêu hiểu biết từ KHTN 8. Nhắc an toàn: không cắt, đập pin; acquy chì có axit."
   },
   {
    "phut": 4,
@@ -1795,7 +1755,7 @@ window.BAI_GIANG = {
      "duy trì"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): So sánh với máy bơm nước; trao đổi cặp — Theo SGK tr.102 (Hình 24.1, câu hỏi) và giáo án HĐ1 (GV chiếu mô phỏng PhET hoặc video sự tạo thành dòng điện giữa hai quả cầu – 1.1.NC1a; học sinh thảo luận cặp, có thể hỏi chatbot AI). Đáp án theo giáo án. Liên hệ Bài 22: dòng điện là dòng chuyển dời có hướng của điện tích; chiều dòng điện quy ước ngược chiều electron."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): So sánh với máy bơm nước; trao đổi cặp — Theo SGK tr.102 (Hình 24.1, câu hỏi) và giáo án HĐ1 (GV chiếu mô phỏng PhET hoặc video sự tạo thành dòng điện giữa hai quả cầu – 1.1.NC1c, học sinh thảo luận cặp, có thể hỏi chatbot AI). Đáp án theo giáo án. Liên hệ Bài 22: dòng điện là dòng chuyển dời có hướng của điện tích; chiều dòng điện quy ước ngược chiều electron."
   },
   {
    "phut": 9,
@@ -2065,7 +2025,7 @@ window.BAI_GIANG = {
      "mạch hở"
     ]
    ],
-   "meo": "Theo giáo án HĐ1 mục 3 và SGK tr.103 (định nghĩa suất điện động; Hình 24.4 giá trị suất điện động một số nguồn). Bảng trên dùng giá trị thông dụng (không chép Hình 24.4) – thầy cho học sinh so với hình trong SGK. 6.3.NC1a: học sinh so lời giải thích của chatbot (ghi ở slide 5) với SGK để chọn cách hiểu tốt nhất. Giáo án gợi ý video o9Z_aQCB8AQ (0:00–2:00) – tên kênh không rõ nguồn nên bài giảng không nhúng; thầy xem trước nếu muốn dùng."
+   "meo": "Theo giáo án HĐ1 mục 3 và SGK tr.103 (định nghĩa suất điện động; Hình 24.4 giá trị suất điện động một số nguồn). Bảng trên dùng giá trị thông dụng (không chép Hình 24.4) – thầy cho học sinh so với hình trong SGK. 1.1.NC1c: học sinh so lời giải thích của chatbot (ghi ở slide 5) với SGK để chọn cách hiểu tốt nhất. Giáo án gợi ý video o9Z_aQCB8AQ (0:00–2:00) – tên kênh không rõ nguồn nên bài giảng không nhúng; thầy xem trước nếu muốn dùng."
   },
   {
    "phut": 4,
@@ -2783,7 +2743,7 @@ window.BAI_GIANG = {
      "aptomat, cầu dao tự động"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Hợp tác nhóm hoàn thành bảng so sánh; xem video — Theo giáo án HĐ3 (phân tích ℰ = U + Ir, cho U = 0 → dòng điện tới hạn I_c; Em có biết SGK tr.105 về đoản mạch; câu hỏi tr.105; đoản mạch ảo trên PhET ở slide 16; 6.1.NC1a: aptomat thông minh/IoT tự phát hiện và ngắt đoản mạch). Số liệu acquy 12 V – 0,05 Ω (240 A) là minh hoạ cỡ độ lớn. AN TOÀN: không cho học sinh nối tắt pin, acquy thật; pin Li-ion bị đoản mạch có thể cháy nổ."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Hợp tác nhóm hoàn thành bảng so sánh; xem video — Theo giáo án HĐ3 (phân tích ℰ = U + Ir, cho U = 0 → dòng điện tới hạn I_c, Em có biết SGK tr.105 về đoản mạch, câu hỏi tr.105, đoản mạch ảo trên PhET ở slide 16, 1.1.NC1c: aptomat thông minh/IoT tự phát hiện và ngắt đoản mạch). Số liệu acquy 12 V – 0,05 Ω (240 A) là minh hoạ cỡ độ lớn. AN TOÀN: không cho học sinh nối tắt pin, acquy thật; pin Li-ion bị đoản mạch có thể cháy nổ."
   },
   {
    "phut": 6,
@@ -2919,7 +2879,7 @@ window.BAI_GIANG = {
      "tải (thiết bị tiêu thụ)"
     ]
    ],
-   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng PhET Circuit Construction Kit: DC theo giáo án (khai thác PhET – 1.1.NC1a; “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; tên thanh trượt điện trở trong có thể khác giữa các phiên bản PhET (Battery Resistance hoặc Internal Resistance ở màn hình Lab). Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng PhET Circuit Construction Kit: DC theo giáo án (khai thác PhET – 1.1.NC1c, “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; tên thanh trượt điện trở trong có thể khác giữa các phiên bản PhET (Battery Resistance hoặc Internal Resistance ở màn hình Lab). Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,
@@ -3024,7 +2984,7 @@ window.BAI_GIANG = {
      "điện trở tương đương"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; thẻ A, B, C, D — Theo giáo án HĐ4 (chia 4 nhóm, giải trên Padlet/Miro – 2.4.NC1a; sau đó nhập đề vào chatbot AI và so sánh – xem slide 18). Đề và đáp án theo giáo án, SGK tr.105; đã tính lại: 0,5 A; 200/19 Ω; 0,95 A; 5,4 Ω; 2 A; 10,8 V; 6 V; 4,8 V; 1,2 A; 0,8 A. Bài 2 trùng câu 4 Worksheet 24 của Bộ. Giáo án đặt sơ đồ ở Hình 24.6, 24.7 (một trang lời giải đánh số khác) – thầy so với SGK."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; thẻ A, B, C, D — Theo giáo án HĐ4 (chia 4 nhóm, giải trên Padlet/Miro – 1.1.NC1c, sau đó nhập đề vào chatbot AI và so sánh – xem slide 18). Đề và đáp án theo giáo án, SGK tr.105; đã tính lại: 0,5 A; 200/19 Ω; 0,95 A; 5,4 Ω; 2 A; 10,8 V; 6 V; 4,8 V; 1,2 A; 0,8 A. Bài 2 trùng câu 4 Worksheet 24 của Bộ. Giáo án đặt sơ đồ ở Hình 24.6, 24.7 (một trang lời giải đánh số khác) – thầy so với SGK."
   },
   {
    "phut": 4,
@@ -3160,8 +3120,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**6.1.NC1a – thảo luận:** Xe điện có **hệ thống quản lí pin (BMS)**: cảm biến đo hiệu điện thế, dòng điện, nhiệt độ của từng cell pin; phần mềm (có thể dùng AI) ước tính dung lượng còn lại, phát hiện cell yếu (điện trở trong tăng), điều khiển sạc – xả để pin bền và an toàn. Theo em, vì sao BMS phải theo dõi cả U và I của từng cell?",
-      "en": "**6.1.NC1a – discussion:** Electric vehicles have a **battery management system (BMS)**: sensors measure the voltage, current and temperature of each cell; software (sometimes AI) estimates the remaining charge, finds weak cells (rising internal resistance) and controls charging and discharging so the battery lasts longer and stays safe. Why must a BMS watch both U and I of each cell?"
+      "vi": "**1.1.NC1c – thảo luận:** Xe điện có **hệ thống quản lí pin (BMS)**: cảm biến đo hiệu điện thế, dòng điện, nhiệt độ của từng cell pin; phần mềm (có thể dùng AI) ước tính dung lượng còn lại, phát hiện cell yếu (điện trở trong tăng), điều khiển sạc – xả để pin bền và an toàn. Theo em, vì sao BMS phải theo dõi cả U và I của từng cell?",
+      "en": "**1.1.NC1c – discussion:** Electric vehicles have a **battery management system (BMS)**: sensors measure the voltage, current and temperature of each cell; software (sometimes AI) estimates the remaining charge, finds weak cells (rising internal resistance) and controls charging and discharging so the battery lasts longer and stays safe. Why must a BMS watch both U and I of each cell?"
      }
     }
    ],
@@ -3218,7 +3178,7 @@ window.BAI_GIANG = {
      "trôi chảy"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; chữa bài trên bảng — Hoạt động năng lực số/AI làm được cả khi không có mạng (bản in + máy tính cầm tay), theo giáo án: 6.3.NC1a (học sinh nhập đề vào chatbot, so sánh kết quả với nhóm, chỉ ra lỗi sai của AI) và 6.1.NC1a (vai trò AI/IoT trong BMS xe điện). Bước sai “I₂ = I₃ = 2 A” là lỗi có thật đã gặp trên một trang lời giải trên mạng. Lớp có mạng: nhóm tự nhập đề vào ChatGPT/Gemini/Copilot, so với bảng này; nếu AI giải đúng, yêu cầu AI giải thích vì sao I₂ + I₃ = I."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; chữa bài trên bảng — Hoạt động năng lực số/AI làm được cả khi không có mạng (bản in + máy tính cầm tay), theo giáo án: 1.1.NC1c (học sinh nhập đề vào chatbot, so sánh kết quả với nhóm, chỉ ra lỗi sai của AI) và 1.1.NC1c (vai trò AI/IoT trong BMS xe điện). Bước sai “I₂ = I₃ = 2 A” là lỗi có thật đã gặp trên một trang lời giải trên mạng. Lớp có mạng: nhóm tự nhập đề vào ChatGPT/Gemini/Copilot, so với bảng này; nếu AI giải đúng, yêu cầu AI giải thích vì sao I₂ + I₃ = I."
   },
   {
    "phut": 4,
@@ -3412,7 +3372,7 @@ window.BAI_GIANG = {
      "may mắn"
     ]
    ],
-   "meo": "Hộp 1, 3, 5 và câu ℰ = 24 J/4 C (slide 10) là câu 1–4 quiz luyện tập của giáo án (đáp án C, C, A, B); có mạng thì chạy cùng câu hỏi trên Quizizz (5.2.NC1b). Bỏ câu 5 của giáo án (hai nguồn, “hình 10.11”) vì không thuộc nội dung Bài 24 và thiếu hình. Hộp 6–8 theo ví dụ trang tóm tắt. Đã tính lại: 18 J; 2,5 mA; 2 A; 0,5 Ω; 10 V."
+   "meo": "Hộp 1, 3, 5 và câu ℰ = 24 J/4 C (slide 10) là câu 1–4 quiz luyện tập của giáo án (đáp án C, C, A, B); có mạng thì chạy cùng câu hỏi trên Quizizz. Bỏ câu 5 của giáo án (hai nguồn, “hình 10.11”) vì không thuộc nội dung Bài 24 và thiếu hình. Hộp 6–8 theo ví dụ trang tóm tắt. Đã tính lại: 18 J; 2,5 mA; 2 A; 0,5 Ω; 10 V."
   },
   {
    "them": true,
@@ -3820,12 +3780,12 @@ window.BAI_GIANG = {
        "en": "Review Lesson 24; do the Physics 11 workbook exercises for Lesson 24 and Worksheet 24 (questions 2–4)."
       },
       {
-       "vi": "**PhET (1.1.NC1a):** dùng Circuit Construction Kit: DC đo U và I với 4 giá trị R; vẽ đồ thị U – I, đọc ℰ (giao điểm với trục U) – chuẩn bị cho Bài 26 (thực hành đo ℰ và r).",
-       "en": "**PhET (1.1.NC1a):** use Circuit Construction Kit: DC to measure U and I for 4 values of R; plot the U–I graph and read ℰ (where it meets the U-axis) – getting ready for Lesson 26 (measuring ℰ and r)."
+       "vi": "**PhET:** dùng Circuit Construction Kit: DC đo U và I với 4 giá trị R; vẽ đồ thị U – I, đọc ℰ (giao điểm với trục U) – chuẩn bị cho Bài 26 (thực hành đo ℰ và r).",
+       "en": "**PhET:** use Circuit Construction Kit: DC to measure U and I for 4 values of R; plot the U–I graph and read ℰ (where it meets the U-axis) – getting ready for Lesson 26 (measuring ℰ and r)."
       },
       {
-       "vi": "**AI (6.1.NC1a):** tìm hiểu và viết 3–4 câu về hệ thống quản lí pin (BMS) trên xe máy điện hoặc ô tô điện; ghi rõ nguồn tin.",
-       "en": "**AI (6.1.NC1a):** find out and write 3–4 sentences about the battery management system (BMS) of an electric motorbike or car; give your sources."
+       "vi": "**AI:** tìm hiểu và viết 3–4 câu về hệ thống quản lí pin (BMS) trên xe máy điện hoặc ô tô điện; ghi rõ nguồn tin.",
+       "en": "**AI:** find out and write 3–4 sentences about the battery management system (BMS) of an electric motorbike or car; give your sources."
       },
       {
        "vi": "Chuẩn bị Bài 25. Năng lượng và công suất điện.",
@@ -3870,7 +3830,7 @@ window.BAI_GIANG = {
      "sách bài tập"
     ]
    ],
-   "meo": "Theo hướng dẫn về nhà của giáo án (xem lại Bài 24, sách bài tập, xem trước Bài 25). Nhiệm vụ PhET, BMS gắn năng lực số 1.1.NC1a, 6.1.NC1a; đồ thị U – I là bước chuẩn bị cho Bài 26 (PPCT tuần 33)."
+   "meo": "Theo hướng dẫn về nhà của giáo án (xem lại Bài 24, sách bài tập, xem trước Bài 25). Nhiệm vụ PhET, BMS gắn năng lực số 1.1.NC1c; đồ thị U – I là bước chuẩn bị cho Bài 26 (PPCT tuần 33)."
   },
   {
    "tieu": {

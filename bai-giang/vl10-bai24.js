@@ -392,7 +392,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives; see that machines do not save work but can do it faster; feel the need to compare how fast work is done. State that power is the rate of doing work; write P = A/t; know the units W, kW, MW, HP; tell kWh (energy) from kW (power); use A = P·t."
     },
     "noiDung": {
-     "vi": "Mục tiêu, năng lực số 1.3.NC1a, 3.1.NC1b, 5.2.NC1b và AI (NLa, NLc); câu hỏi khởi động về động cơ điện, ròng rọc; câu trắc nghiệm “làm thế nào biết ai thực hiện công nhanh hơn”. Phiếu học tập 1 (hai công nhân: 200 J/s và 115,5 J/s); định nghĩa, công thức, đơn vị; so sánh hai máy (500 W, 400 W); câu hỏi trái tim 3 W và ô tô tải 3·10⁵ W; mô phỏng PhET và video đo công suất leo cầu thang (slide thêm).",
+     "vi": "Mục tiêu, năng lực số 1.3.NC1b và AI (NLa, NLc); câu hỏi khởi động về động cơ điện, ròng rọc; câu trắc nghiệm “làm thế nào biết ai thực hiện công nhanh hơn”. Phiếu học tập 1 (hai công nhân: 200 J/s và 115,5 J/s); định nghĩa, công thức, đơn vị; so sánh hai máy (500 W, 400 W); câu hỏi trái tim 3 W và ô tô tải 3·10⁵ W; mô phỏng PhET và video đo công suất leo cầu thang (slide thêm).",
      "en": "Objectives, digital skills and AI; the warm-up question about motors and pulleys; the quiz “how do we know who works faster?”. Worksheet 1 (two workers: 200 J/s and 115.5 J/s); definition, formula, units; two machines (500 W, 400 W); the heart (3 W) and the truck (3 × 10⁵ W); the PhET simulation and the staircase power video (extra slide)."
     },
     "sanPham": {
@@ -740,11 +740,11 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: group work, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Củng cố công thức P = A/t, A = mgh; đo và tính được công suất của bản thân; dùng bảng tính xử lí số liệu. Tính điện năng tiêu thụ từ công suất định mức; chọn thiết bị cùng chức năng có công suất nhỏ, hiệu suất cao [1.3.NC1a, 5.2.NC1b]; hiểu cách AI điều chỉnh công suất và kiểm chứng câu trả lời của AI [NLa, NLc]. Ôn tập kiến thức và thuật ngữ tiếng Anh của bài qua trò chơi.",
+     "vi": "Củng cố công thức P = A/t, A = mgh; đo và tính được công suất của bản thân; dùng bảng tính xử lí số liệu. Tính điện năng tiêu thụ từ công suất định mức; chọn thiết bị cùng chức năng có công suất nhỏ, hiệu suất cao; hiểu cách AI điều chỉnh công suất và kiểm chứng câu trả lời của AI [NLa, NLc]. Ôn tập kiến thức và thuật ngữ tiếng Anh của bài qua trò chơi.",
      "en": "Practise P = A/t and A = mgh; measure and work out your own power; use a spreadsheet for the data. Work out energy use from the power rating; choose devices with lower power and higher efficiency; understand how AI adjusts power and check an AI answer. Review the lesson and its English terms through games."
     },
     "noiDung": {
-     "vi": "Bài 1 (rơ moóc: 4,9 W), bài 2 (kWh không phải đơn vị công suất), bài 3 (cần cẩu: 3 000 W); đo m, h, t khi lên cầu thang, tính A, P trong bảng tính, vẽ biểu đồ cột [1.3.NC1a]. Bảng điện năng: đèn sợi đốt 60 W (9 kWh/tháng) và đèn LED 9 W (1,35 kWh/tháng); sơ đồ tư duy số về hộp số [3.1.NC1b]; AI trong điều hoà biến tần, lưới điện thông minh; câu trả lời mẫu sai “8 kW” → đúng 8 kWh = 2,88·10⁷ J. Hộp quà bí mật (đơn vị W, P = A/t, P = F·v, hộp số); ghép thẻ power, watt, horsepower, gearbox, driving force, useful power, efficiency, power rating; câu đúng/sai (slide thêm).",
+     "vi": "Bài 1 (rơ moóc: 4,9 W), bài 2 (kWh không phải đơn vị công suất), bài 3 (cần cẩu: 3 000 W); đo m, h, t khi lên cầu thang, tính A, P trong bảng tính, vẽ biểu đồ cột. Bảng điện năng: đèn sợi đốt 60 W (9 kWh/tháng) và đèn LED 9 W (1,35 kWh/tháng); sơ đồ tư duy số về hộp số; AI trong điều hoà biến tần, lưới điện thông minh; câu trả lời mẫu sai “8 kW” → đúng 8 kWh = 2,88·10⁷ J. Hộp quà bí mật (đơn vị W, P = A/t, P = F·v, hộp số); ghép thẻ power, watt, horsepower, gearbox, driving force, useful power, efficiency, power rating; câu đúng/sai (slide thêm).",
      "en": "Exercise 1 (4.9 W), Exercise 2 (kWh is not a unit of power), Exercise 3 (3 000 W); measure m, h, t on the stairs, work out A and P in a spreadsheet, draw a bar chart. Energy table: a 60 W bulb (9 kWh a month) and a 9 W LED (1.35 kWh a month); a digital mind map about gearboxes; AI in inverter air conditioners and smart grids; the wrong sample answer “8 kW” → 8 kWh = 2.88 × 10⁷ J. Mystery boxes; matching cards (power, watt, horsepower, gearbox, driving force, useful power, efficiency, power rating); true or false (extra slide)."
     },
     "sanPham": {
@@ -1096,32 +1096,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Quản lí dữ liệu: sắp xếp, lưu trữ thông số công suất của đồ điện gia dụng, máy móc vào bảng tính để tính toán, so sánh.",
-         "en": "Manage data: organise and store the power ratings of home appliances and machines in a spreadsheet to calculate and compare."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Phát triển nội dung số: làm bài trình chiếu hoặc sơ đồ tư duy số giải thích vì sao động cơ xe cần hộp số.",
-         "en": "Create digital content: make slides or a digital mind map that explains why engines need a gearbox."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số (trang so sánh sản phẩm, phần mềm tính toán) để chọn thiết bị có công suất phù hợp, tiết kiệm năng lượng.",
-         "en": "Use digital tools (product comparison websites, calculators) to choose devices with a suitable power that save energy."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS lập bảng tính công suất, thời gian dùng, điện năng tiêu thụ của các thiết bị trong nhà, sắp xếp và vẽ biểu đồ so sánh (Hoạt động 4, làm tại nhà). Minh chứng: tệp bảng tính có biểu đồ (hoặc bản in) kèm đề xuất tiết kiệm điện.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -2218,7 +2198,7 @@ window.BAI_GIANG = {
     [
      "Make a digital mind map: power – force – speed – gearbox.",
      "Làm sơ đồ tư duy số: công suất – lực – tốc độ – hộp số.",
-     "Homework product, 3.1.NC1b (sản phẩm về nhà)."
+     "Homework product, 1.3.NC1b (sản phẩm về nhà)."
     ]
    ],
    "lenh": [
@@ -2249,7 +2229,7 @@ window.BAI_GIANG = {
      "líp nhiều tầng"
     ]
    ],
-   "meo": "Theo kế hoạch bài dạy của thầy (câu hỏi 1 líp xe đạp thể thao, câu hỏi 2 hộp số xe máy – Hình 24.2 SGK) và Phụ lục I (giải thích vì sao động cơ xe cần hộp số). Kế hoạch bài dạy chiếu video líp xe đạp – ở đây thay bằng sơ đồ (không video). Năng lực số 3.1.NC1b: giao sơ đồ tư duy số về nhà."
+   "meo": "Theo kế hoạch bài dạy của thầy (câu hỏi 1 líp xe đạp thể thao, câu hỏi 2 hộp số xe máy – Hình 24.2 SGK) và Phụ lục I (giải thích vì sao động cơ xe cần hộp số). Kế hoạch bài dạy chiếu video líp xe đạp – ở đây thay bằng sơ đồ (không video). Năng lực số 1.3.NC1b: giao sơ đồ tư duy số về nhà."
   },
   {
    "phut": 4,
@@ -2668,7 +2648,7 @@ window.BAI_GIANG = {
      "kiện hàng, tải"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Bài 1 theo kế hoạch bài dạy của thầy (rơ moóc kéo bao cát, đáp số 4,9 W – đã tính lại). Bài 2, 3 do người soạn thêm. Có thể chơi trên Quizizz/PowerPoint tương tác như kế hoạch bài dạy (năng lực số 2.1.NC1a trong kế hoạch bài dạy)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Bài 1 theo kế hoạch bài dạy của thầy (rơ moóc kéo bao cát, đáp số 4,9 W – đã tính lại). Bài 2, 3 do người soạn thêm. Có thể chơi trên Quizizz/PowerPoint tương tác như kế hoạch bài dạy (năng lực số 1.3.NC1b trong kế hoạch bài dạy)."
   },
   {
    "phut": 8,
@@ -2699,8 +2679,8 @@ window.BAI_GIANG = {
           "en": "Time t for each student going up the stairs (safely!)."
          },
          {
-          "vi": "Tính A = mgh (g = 10 m/s²) và P = A / t trong bảng tính: `=B2*10*C2`, `=E2/D2`; vẽ biểu đồ cột so sánh P. **[1.3.NC1a]**",
-          "en": "Calculate A = mgh (g = 10 m/s²) and P = A / t in a spreadsheet: `=B2*10*C2`, `=E2/D2`; draw a bar chart to compare P. **[1.3.NC1a]**"
+          "vi": "Tính A = mgh (g = 10 m/s²) và P = A / t trong bảng tính: `=B2*10*C2`, `=E2/D2`; vẽ biểu đồ cột so sánh P. ****",
+          "en": "Calculate A = mgh (g = 10 m/s²) and P = A / t in a spreadsheet: `=B2*10*C2`, `=E2/D2`; draw a bar chart to compare P. ****"
          }
         ],
         "so": true
@@ -2895,8 +2875,8 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Lập bảng tính thông số các đồ điện trong nhà em: tên, công suất (W, đọc trên nhãn), số giờ dùng mỗi ngày → điện năng mỗi tháng (kWh) = P(kW) × giờ/ngày × 30. **[1.3.NC1a]**",
-      "en": "Make a spreadsheet of the electrical devices at home: name, power (W, from the label), hours of use per day → energy per month (kWh) = P (kW) × hours per day × 30. **[1.3.NC1a]**"
+      "vi": "Lập bảng tính thông số các đồ điện trong nhà em: tên, công suất (W, đọc trên nhãn), số giờ dùng mỗi ngày → điện năng mỗi tháng (kWh) = P(kW) × giờ/ngày × 30. ****",
+      "en": "Make a spreadsheet of the electrical devices at home: name, power (W, from the label), hours of use per day → energy per month (kWh) = P (kW) × hours per day × 30. ****"
      }
     },
     {
@@ -2962,12 +2942,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Dùng trang so sánh sản phẩm hoặc nhãn năng lượng để chọn thiết bị cùng chức năng nhưng công suất nhỏ hơn, hiệu suất cao hơn. **[5.2.NC1b]**",
-       "en": "Use product comparison websites or energy labels to choose devices that do the same job with less power and higher efficiency. **[5.2.NC1b]**"
+       "vi": "Dùng trang so sánh sản phẩm hoặc nhãn năng lượng để chọn thiết bị cùng chức năng nhưng công suất nhỏ hơn, hiệu suất cao hơn. ****",
+       "en": "Use product comparison websites or energy labels to choose devices that do the same job with less power and higher efficiency. ****"
       },
       {
-       "vi": "Làm sơ đồ tư duy số “Vì sao xe cần hộp số?” (slide 11). **[3.1.NC1b]**",
-       "en": "Make a digital mind map “Why do vehicles need a gearbox?” (slide 11). **[3.1.NC1b]**"
+       "vi": "Làm sơ đồ tư duy số “Vì sao xe cần hộp số?” (slide 11). ****",
+       "en": "Make a digital mind map “Why do vehicles need a gearbox?” (slide 11). ****"
       }
      ]
     }
@@ -3017,7 +2997,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.3.NC1a, 5.2.NC1b, 3.1.NC1b của Phụ lục I/III và phẩm chất “chăm chỉ tìm hiểu thông số kĩ thuật, chọn thiết bị có công suất phù hợp”. Số liệu đèn là minh hoạ (đã tính lại: 9 kWh và 1,35 kWh). Trên lớp làm mẫu 2 dòng; bảng tính của gia đình làm ở nhà. Không có mạng: đọc nhãn thiết bị thật, tính bằng máy tính cầm tay."
+   "meo": "Hoạt động theo năng lực số 1.3.NC1b của Phụ lục I/III và phẩm chất “chăm chỉ tìm hiểu thông số kĩ thuật, chọn thiết bị có công suất phù hợp”. Số liệu đèn là minh hoạ (đã tính lại: 9 kWh và 1,35 kWh). Trên lớp làm mẫu 2 dòng; bảng tính của gia đình làm ở nhà. Không có mạng: đọc nhãn thiết bị thật, tính bằng máy tính cầm tay."
   },
   {
    "phut": 5,

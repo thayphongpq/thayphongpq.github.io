@@ -530,8 +530,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, modelling (graphs), cooperative group learning. Techniques: group work, think – pair – share."
     },
     "mucTieu": {
-     "vi": "Rút ra a = Δv/Δt không đổi; nêu đặc điểm vectơ gia tốc trong nhanh dần đều, chậm dần đều; nêu định nghĩa vận tốc tức thời, công thức v = v₀ + at; lấy ví dụ thực tế. Vẽ và nhận dạng đồ thị v – t của chuyển động biến đổi đều; mô tả chuyển động từ đồ thị; tìm kiếm ví dụ thực tế (1.1.NC1b); chọn phần mềm mô phỏng nhận dạng vectơ gia tốc (5.2.NC1b).",
-     "en": "Derive constant a = Δv/Δt; describe the acceleration vector when speeding up or slowing down uniformly; define instantaneous velocity and v = v₀ + at; give real examples. Draw and recognise v–t graphs; describe motion from a graph; search for real examples (1.1.NC1b); choose a simulation to see the acceleration vector (5.2.NC1b)."
+     "vi": "Rút ra a = Δv/Δt không đổi; nêu đặc điểm vectơ gia tốc trong nhanh dần đều, chậm dần đều; nêu định nghĩa vận tốc tức thời, công thức v = v₀ + at; lấy ví dụ thực tế. Vẽ và nhận dạng đồ thị v – t của chuyển động biến đổi đều; mô tả chuyển động từ đồ thị; tìm kiếm ví dụ thực tế; chọn phần mềm mô phỏng nhận dạng vectơ gia tốc.",
+     "en": "Derive constant a = Δv/Δt; describe the acceleration vector when speeding up or slowing down uniformly; define instantaneous velocity and v = v₀ + at; give real examples. Draw and recognise v–t graphs; describe motion from a graph; search for real examples; choose a simulation to see the acceleration vector."
     },
     "noiDung": {
      "vi": "PHT số 1 (ô tô và vận động viên, số liệu minh hoạ, đồ thị v – t); định nghĩa chuyển động thẳng biến đổi đều, chiều của a⃗ so với v⃗; PHT số 2: v = v₀ + at, v = at. Hình 9.1 (ba dạng đồ thị), độ dốc = a; PHT số 4 (Hình 9.2, bạn đi trong siêu thị); tìm kiếm có chọn lọc, mô phỏng đặt v₀ > 0 với a > 0 và a < 0.",
@@ -902,8 +902,8 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, pair discussion."
     },
     "mucTieu": {
-     "vi": "Vẽ đồ thị v – t từ bảng số liệu thực tế, mô tả chuyển động; thể hiện hiểu biết bằng sơ đồ tư duy số hoặc slide (3.1.NC1b). Hệ thống công thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.",
-     "en": "Draw a v–t graph from real data and describe the motion; show understanding in a digital mind map or slides (3.1.NC1b). Sum up the equations and vocabulary; quick check; give homework."
+     "vi": "Vẽ đồ thị v – t từ bảng số liệu thực tế, mô tả chuyển động; thể hiện hiểu biết bằng sơ đồ tư duy số hoặc slide. Hệ thống công thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.",
+     "en": "Draw a v–t graph from real data and describe the motion; show understanding in a digital mind map or slides. Sum up the equations and vocabulary; quick check; give homework."
     },
     "noiDung": {
      "vi": "Bảng vận tốc vận động viên xe đạp 0 – 50 s; sơ đồ tư duy số 4 công thức và 3 dạng đồ thị v – t. Ghép thẻ Anh – Việt; Đúng hay sai (thêm); nội dung cần nắm; bài tập, sơ đồ tư duy, bảng tính dự báo; xem trước Bài 10.",
@@ -1155,32 +1155,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "5.3.NC1a",
+         "en": "5.3.NC1a"
         },
         {
-         "vi": "Tìm kiếm, lọc thông tin, hình ảnh, video về chuyển động nhanh dần đều thực tế (máy bay cất cánh, xe tăng tốc).",
-         "en": "Search for and filter information, pictures and videos of real uniform speeding up (a plane taking off, a car speeding up)."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Chọn và dùng phần mềm mô phỏng chuyển động để nhận ra chiều của vectơ gia tốc khi nhanh dần đều, chậm dần đều.",
-         "en": "Choose and use motion simulation software to see the direction of the acceleration vector when speeding up or slowing down uniformly."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Thiết kế sơ đồ tư duy số hoặc slide trình bày các công thức chuyển động thẳng biến đổi đều.",
-         "en": "Design a digital mind map or slides about the equations of uniformly accelerated motion."
+         "vi": "Áp dụng được các công cụ và công nghệ số khác nhau để tạo ra kiến thức cũng như các quy trình và sản phẩm đổi mới. Cụ thể trong bài: HS dùng mô phỏng khảo sát ảnh hưởng của gia tốc đến đồ thị v – t, d – t và tự rút ra kết luận (Hoạt động 4, làm tại nhà). Minh chứng: bảng so sánh ít nhất 2 trường hợp kèm ảnh đồ thị.",
+         "en": "Apply different digital tools and technologies to create knowledge and innovative processes and products."
         }
        ],
        [
@@ -2227,12 +2207,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Tìm kiếm [1.1.NC1b]:** dùng từ khoá chính xác, ví dụ `\"máy bay cất cánh\" gia tốc`, `airplane takeoff acceleration`; lọc theo nguồn tin cậy (trang giáo dục, nhà sản xuất); ghi lại nguồn.",
-       "en": "**Search [1.1.NC1b]:** use exact keywords, for example `\"airplane takeoff\" acceleration`; filter for reliable sources (education sites, makers); write down the source."
+       "vi": "**Tìm kiếm:** dùng từ khoá chính xác, ví dụ `\"máy bay cất cánh\" gia tốc`, `airplane takeoff acceleration`; lọc theo nguồn tin cậy (trang giáo dục, nhà sản xuất); ghi lại nguồn.",
+       "en": "**Search:** use exact keywords, for example `\"airplane takeoff\" acceleration`; filter for reliable sources (education sites, makers); write down the source."
       },
       {
-       "vi": "**Mô phỏng [5.2.NC1b]:** chọn một phần mềm mô phỏng chuyển động có hiện mũi tên vận tốc và gia tốc (ví dụ mô phỏng PhET); đặt v₀ > 0, a > 0 rồi v₀ > 0, a < 0; quan sát chiều hai mũi tên.",
-       "en": "**Simulation [5.2.NC1b]:** choose a motion simulation that shows velocity and acceleration arrows (for example a PhET simulation); set v₀ > 0, a > 0, then v₀ > 0, a < 0; watch the two arrows."
+       "vi": "**Mô phỏng:** chọn một phần mềm mô phỏng chuyển động có hiện mũi tên vận tốc và gia tốc (ví dụ mô phỏng PhET); đặt v₀ > 0, a > 0 rồi v₀ > 0, a < 0; quan sát chiều hai mũi tên.",
+       "en": "**Simulation:** choose a motion simulation that shows velocity and acceleration arrows (for example a PhET simulation); set v₀ > 0, a > 0, then v₀ > 0, a < 0; watch the two arrows."
       },
       {
        "vi": "Ghi kết quả vào bảng: tình huống – chiều v⃗ – chiều a⃗ – nhanh/chậm dần.",
@@ -2309,7 +2289,7 @@ window.BAI_GIANG = {
      "mũi tên"
     ]
    ],
-   "meo": "Theo năng lực số 1.1.NC1b và 5.2.NC1b của Phụ lục I/III. Không có mạng: giáo viên chuẩn bị sẵn 2–3 hình/đoạn mô tả máy bay cất cánh, xe tăng tốc; thay mô phỏng bằng trò “mũi tên tay” (học sinh giơ tay chỉ chiều v và a). Có thể giao phần tìm kiếm về nhà, nộp kèm sơ đồ tư duy (slide 20). Mô phỏng Walter Fendt ở slide 15 dùng được cho phần 5.2.NC1b. Đã tính lại: 5 + (−1)·5 = 0."
+   "meo": "Theo năng lực số 5.3.NC1a của Phụ lục I/III. Không có mạng: giáo viên chuẩn bị sẵn 2–3 hình/đoạn mô tả máy bay cất cánh, xe tăng tốc; thay mô phỏng bằng trò “mũi tên tay” (học sinh giơ tay chỉ chiều v và a). Có thể giao phần tìm kiếm về nhà, nộp kèm sơ đồ tư duy (slide 20). Mô phỏng Walter Fendt ở slide 15 dùng được cho phần 5.3.NC1a. Đã tính lại: 5 + (−1)·5 = 0."
   },
   {
    "phut": 7,
@@ -2798,7 +2778,7 @@ window.BAI_GIANG = {
      "tỉ lệ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Slide thêm (sau mục IV) để kiểm chứng v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad và đồ thị v – t (Phụ lục I), đồng thời thực hiện năng lực số 5.2.NC1b (chọn, dùng phần mềm mô phỏng nhận dạng nhanh dần/chậm dần). Đã tính: t² + 4t − 32 = 0 → t = 4 s (loại −8); v = 6 m/s; 6² − 2² = 32 = 2·1·16; tỉ lệ 1 : 4 : 9 : 16 = 1² : 2² : 3² : 4². Cần mạng: mô phỏng mở tab mới (nhập số rồi nhấn Enter); video bấm “▶ Mở ngay trên slide”. Không có mạng: thả bi trên máng nghiêng của bộ thí nghiệm, đánh dấu vị trí sau mỗi nhịp gõ thước. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Slide thêm (sau mục IV) để kiểm chứng v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad và đồ thị v – t (Phụ lục I), đồng thời thực hiện năng lực số 5.3.NC1a (chọn, dùng phần mềm mô phỏng nhận dạng nhanh dần/chậm dần). Đã tính: t² + 4t − 32 = 0 → t = 4 s (loại −8); v = 6 m/s; 6² − 2² = 32 = 2·1·16; tỉ lệ 1: 4: 9: 16 = 1²: 2²: 3²: 4². Cần mạng: mô phỏng mở tab mới (nhập số rồi nhấn Enter); video bấm “▶ Mở ngay trên slide”. Không có mạng: thả bi trên máng nghiêng của bộ thí nghiệm, đánh dấu vị trí sau mỗi nhịp gõ thước. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,
@@ -3596,8 +3576,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**Sản phẩm số [3.1.NC1b]:** thiết kế sơ đồ tư duy số (hoặc 3–4 slide) tóm tắt 4 công thức và 3 dạng đồ thị v – t của bài.",
-      "en": "**Digital product [3.1.NC1b]:** design a digital mind map (or 3–4 slides) that sums up the 4 equations and the 3 kinds of v–t graphs."
+      "vi": "**Sản phẩm số:** thiết kế sơ đồ tư duy số (hoặc 3–4 slide) tóm tắt 4 công thức và 3 dạng đồ thị v – t của bài.",
+      "en": "**Digital product:** design a digital mind map (or 3–4 slides) that sums up the 4 equations and the 3 kinds of v–t graphs."
      }
     }
    ],
@@ -3636,7 +3616,7 @@ window.BAI_GIANG = {
      "sản phẩm số"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, trao đổi cặp đôi. — Theo PowerPoint của thầy, phần “Vận dụng” (Bài 1: bảng vận tốc vận động viên xe đạp – vẽ đồ thị v – t, mô tả; Bài 2: xe máy theo đồ thị). Lưu ý: trang 43 SGK chỉ có Bài 1 (chó con) và Bài 2 (vận động viên xe đạp qua vạch đích, 10 m/s, 20 m) – đã dùng ở slide 16, 17; bảng vận tốc xe đạp ở đây theo PowerPoint, không phải bài tập trang 43 (đối chiếu lời giải SGK trên vietjack.com, 13/12/2026). Gợi ý đã tính lại: (8 − 5)/5 = 0,6; (10 − 8)/10 = 0,2; (16 − 10)/15 = 0,4 m/s². Ghi chú: 10–20 s vận tốc tăng 1 m/s mỗi 5 s (đoạn 5–10 s tăng 3 m/s) nên 5–20 s không phải một đoạn biến đổi đều. Sơ đồ tư duy số theo năng lực 3.1.NC1b."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, trao đổi cặp đôi. — Theo PowerPoint của thầy, phần “Vận dụng” (Bài 1: bảng vận tốc vận động viên xe đạp – vẽ đồ thị v – t, mô tả; Bài 2: xe máy theo đồ thị). Lưu ý: trang 43 SGK chỉ có Bài 1 (chó con) và Bài 2 (vận động viên xe đạp qua vạch đích, 10 m/s, 20 m) – đã dùng ở slide 16, 17; bảng vận tốc xe đạp ở đây theo PowerPoint, không phải bài tập trang 43 (đối chiếu lời giải SGK trên vietjack.com, 13/12/2026). Gợi ý đã tính lại: (8 − 5)/5 = 0,6; (10 − 8)/10 = 0,2; (16 − 10)/15 = 0,4 m/s². Ghi chú: 10–20 s vận tốc tăng 1 m/s mỗi 5 s (đoạn 5–10 s tăng 3 m/s) nên 5–20 s không phải một đoạn biến đổi đều. Sơ đồ tư duy số theo năng lực 5.3.NC1a."
   },
   {
    "phut": 3,

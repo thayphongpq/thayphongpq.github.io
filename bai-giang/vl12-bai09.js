@@ -414,7 +414,7 @@ window.BAI_GIANG = {
      "en": "Predict that pressure rises when volume falls; review Lesson 8 and key words; know the objectives, digital skills and AI goals."
     },
     "noiDung": {
-     "vi": "Mục tiêu (Phụ lục I); năng lực số 1.3.NC1a, 5.1.NC1a, 2.4.NC1a, khung AI NLc, NLd; câu hỏi khởi động SGK tr.37, bịt đầu xi lanh ấn – kéo pit-tông; Robert Boyle; ô chữ 5 hàng, từ khoá BOYLE.",
+     "vi": "Mục tiêu (Phụ lục I); năng lực số 1.3.NC1b, khung AI NLc, NLd; câu hỏi khởi động SGK tr.37, bịt đầu xi lanh ấn – kéo pit-tông; Robert Boyle; ô chữ 5 hàng, từ khoá BOYLE.",
      "en": "Objectives; digital skills and AI goals; the warm-up question on page 37 with a blocked syringe; Robert Boyle; a 5-row crossword with the keyword BOYLE."
     },
     "sanPham": {
@@ -672,8 +672,8 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning), visual aids, modelling (graphs), cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu được nội dung và biểu thức định luật Boyle; giải thích bằng mô hình động học phân tử; mô tả đường đẳng nhiệt trong các hệ toạ độ; vận dụng p₁V₁ = p₂V₂. Tổ chức, lưu số liệu trên bảng tính để vẽ đồ thị (1.3.NC1a); xử lí sự cố kĩ thuật khi đo (5.1.NC1a); cộng tác viết báo cáo trực tuyến (2.4.NC1a); trình bày quy trình khớp hàm của AI và mô tả hệ thống đo thông minh (NLc, NLd).",
-     "en": "State Boyle's law and its formula; explain it with the kinetic model; describe isotherms on different axes; use p₁V₁ = p₂V₂. Organise data in a spreadsheet (1.3.NC1a); fix measuring problems (5.1.NC1a); write a shared report (2.4.NC1a); explain AI curve fitting and describe a smart measuring system (NLc, NLd)."
+     "vi": "Nêu được nội dung và biểu thức định luật Boyle; giải thích bằng mô hình động học phân tử; mô tả đường đẳng nhiệt trong các hệ toạ độ; vận dụng p₁V₁ = p₂V₂. Tổ chức, lưu số liệu trên bảng tính để vẽ đồ thị; xử lí sự cố kĩ thuật khi đo; cộng tác viết báo cáo trực tuyến; trình bày quy trình khớp hàm của AI và mô tả hệ thống đo thông minh (NLc, NLd).",
+     "en": "State Boyle's law and its formula; explain it with the kinetic model; describe isotherms on different axes; use p₁V₁ = p₂V₂. Organise data in a spreadsheet; fix measuring problems; write a shared report; explain AI curve fitting and describe a smart measuring system (NLc, NLd)."
     },
     "noiDung": {
      "vi": "pV = hằng số, p₁V₁ = p₂V₂; giải thích phân tử; đường đẳng nhiệt (p, V) là hypebol, (p, 1/V) là đường thẳng qua O (đồ thị số liệu Bảng 9.1), (p, T) vuông góc trục OT; ví dụ SGK tr.39: V₂ = 8 L. Cột V, p, pV, 1/V; bảng sự cố – cách xử lí; tài liệu chung; khớp hàm số liệu Bảng 9.1: p = 2,93/V, R² ≈ 0,99, luỹ thừa b ≈ −0,93; sơ đồ khối cảm biến → xử lí → hiển thị.",
@@ -1087,32 +1087,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Tổ chức, lưu trữ số liệu p, V trên bảng tính để vẽ đồ thị đẳng nhiệt.",
-         "en": "Organise and save the p, V data in a spreadsheet to plot the isotherm."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Đánh giá các vấn đề kĩ thuật khi dùng áp kế số hoặc thí nghiệm ảo; tìm cách xử lí sự cố để số liệu chính xác.",
-         "en": "Judge technical problems with a digital pressure gauge or a virtual lab; fix them to get accurate data."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác trực tuyến (Google Docs, Padlet) để nhóm cùng phân tích và viết báo cáo thực hành.",
-         "en": "Suggest online tools (Google Docs, Padlet) for the group to analyse data and write the practical report together."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: ở nhà, học sinh nhập số liệu p, V đo được vào bảng tính; lập cột p·V và 1/V. Minh chứng: bảng số liệu và nhận xét.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -2723,7 +2703,7 @@ window.BAI_GIANG = {
      "tạm dừng"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 5.1.NC1a (môi trường thí nghiệm ảo). Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 17 và khớp hàm slide 18. Thiếu giờ: chỉ xem video, ghi 3 cặp số. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 1.3.NC1b (môi trường thí nghiệm ảo). Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 17 và khớp hàm slide 18. Thiếu giờ: chỉ xem video, ghi 3 cặp số. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,
@@ -3101,16 +3081,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**1.3.NC1a – Tổ chức dữ liệu:** nhập V, p vào cột A, B; cột C = A·B (pV), cột D = 1/A; đặt tên tệp “Boyle_Nhom…_ngày”; lưu vào thư mục lớp.",
-       "en": "**1.3.NC1a – Organise data:** type V and p in columns A and B; column C = A·B (pV), column D = 1/A; name the file “Boyle_Group…_date”; save it in the class folder."
+       "vi": "**1.3.NC1b – Tổ chức dữ liệu:** nhập V, p vào cột A, B; cột C = A·B (pV), cột D = 1/A; đặt tên tệp “Boyle_Nhom…_ngày”; lưu vào thư mục lớp.",
+       "en": "**1.3.NC1b – Organise data:** type V and p in columns A and B; column C = A·B (pV), column D = 1/A; name the file “Boyle_Group…_date”; save it in the class folder."
       },
       {
-       "vi": "**5.1.NC1a – Xử lí sự cố:** pV giảm dần qua các lần đo → kiểm tra chỗ nối bị hở; số đọc dao động → đợi khí trở về nhiệt độ phòng; áp kế số không về 0 → hiệu chỉnh trước khi đo; thí nghiệm ảo chạy chậm → giảm số hạt hoặc tải bản ngoại tuyến.",
-       "en": "**5.1.NC1a – Troubleshooting:** pV keeps falling → check for a leaking joint; readings jump → wait for the gas to cool back to room temperature; the digital gauge does not read zero → zero it before measuring; the virtual lab is slow → use fewer particles or the offline version."
+       "vi": "**1.3.NC1b – Xử lí sự cố:** pV giảm dần qua các lần đo → kiểm tra chỗ nối bị hở; số đọc dao động → đợi khí trở về nhiệt độ phòng; áp kế số không về 0 → hiệu chỉnh trước khi đo; thí nghiệm ảo chạy chậm → giảm số hạt hoặc tải bản ngoại tuyến.",
+       "en": "**1.3.NC1b – Troubleshooting:** pV keeps falling → check for a leaking joint; readings jump → wait for the gas to cool back to room temperature; the digital gauge does not read zero → zero it before measuring; the virtual lab is slow → use fewer particles or the offline version."
       },
       {
-       "vi": "**2.4.NC1a – Cộng tác:** dùng một tệp Google Docs (hoặc bảng Padlet) chung: mỗi bạn một phần – phương án, số liệu, đồ thị, kết luận, nguyên nhân sai số; bình luận góp ý cho nhau.",
-       "en": "**2.4.NC1a – Collaborate:** use one shared Google Doc (or Padlet board): each member writes one part – plan, data, graph, conclusion, causes of error; comment on each other's work."
+       "vi": "**1.3.NC1b – Cộng tác:** dùng một tệp Google Docs (hoặc bảng Padlet) chung: mỗi bạn một phần – phương án, số liệu, đồ thị, kết luận, nguyên nhân sai số; bình luận góp ý cho nhau.",
+       "en": "**1.3.NC1b – Collaborate:** use one shared Google Doc (or Padlet board): each member writes one part – plan, data, graph, conclusion, causes of error; comment on each other's work."
       }
      ]
     },
@@ -3175,7 +3155,7 @@ window.BAI_GIANG = {
      "bình luận, góp ý"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1a, 5.1.NC1a, 2.4.NC1a (Phụ lục I/III). Trong bảng tính tiếng Việt, công thức có thể dùng dấu “;” thay cho “,”."
+   "meo": "Hoạt động cho năng lực số 1.3.NC1b (Phụ lục I/III). Trong bảng tính tiếng Việt, công thức có thể dùng dấu “;” thay cho “,”."
   },
   {
    "phut": 8,
@@ -4010,8 +3990,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 9; finish the Physics 12 workbook exercises, the Application task and the Lesson 9 practice test on the website."
       },
       {
-       "vi": "**Báo cáo thực hành số (1.3, 5.1, 2.4.NC1a):** hoàn thiện báo cáo nhóm trên tài liệu chung: bảng số liệu, đồ thị p – V và p – 1/V, (pV)tb, sai số, sự cố gặp phải và cách xử lí.",
-       "en": "**Digital practical report (1.3, 5.1, 2.4.NC1a):** finish the group report in the shared document: data table, p – V and p – 1/V graphs, mean pV, error, problems met and how you fixed them."
+       "vi": "**Báo cáo thực hành số (1.3, 5.1):** hoàn thiện báo cáo nhóm trên tài liệu chung: bảng số liệu, đồ thị p – V và p – 1/V, (pV)tb, sai số, sự cố gặp phải và cách xử lí.",
+       "en": "**Digital practical report (1.3, 5.1):** finish the group report in the shared document: data table, p – V and p – 1/V graphs, mean pV, error, problems met and how you fixed them."
       },
       {
        "vi": "**AI (NLc, NLd):** khớp đường xu hướng luỹ thừa cho số liệu của nhóm; ghi phương trình, R², số mũ; vẽ sơ đồ khối hệ thống đo thông minh mà nhóm đề xuất.",
@@ -4060,7 +4040,7 @@ window.BAI_GIANG = {
      "định luật Charles"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (xem lại Bài 9, SBT, phần Vận dụng, xem trước Bài 10. Định luật Charles). Sản phẩm đáp ứng năng lực số 1.3, 5.1, 2.4.NC1a và NLc, NLd (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (xem lại Bài 9, SBT, phần Vận dụng, xem trước Bài 10. Định luật Charles). Sản phẩm đáp ứng năng lực số 1.3, 5.1, 1.3.NC1b và NLc, NLd (Phụ lục I/III)."
   },
   {
    "tieu": {

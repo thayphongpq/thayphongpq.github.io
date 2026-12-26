@@ -470,7 +470,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, guided questioning. Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Nêu được định nghĩa nhiệt hoá hơi riêng, hệ thức Q = Lm, đơn vị J/kg; vận dụng tính nhiệt lượng (kết hợp Q = mcΔT) và giải thích bỏng hơi nước. Biết các ứng dụng của sự hoá hơi; áp dụng kĩ thuật tìm kiếm, lọc thông tin, hình ảnh trên môi trường số và ghi nguồn (1.1.NC1b). Hiểu sơ lược cách AI dùng dữ liệu thực nghiệm để mô phỏng, đánh giá mô hình so với kết quả đo (NLc); mô tả cấu trúc đơn giản của hệ thống AI dự báo năng lượng hoá hơi (NLd).",
+     "vi": "Nêu được định nghĩa nhiệt hoá hơi riêng, hệ thức Q = Lm, đơn vị J/kg; vận dụng tính nhiệt lượng (kết hợp Q = mcΔT) và giải thích bỏng hơi nước. Biết các ứng dụng của sự hoá hơi; áp dụng kĩ thuật tìm kiếm, lọc thông tin, hình ảnh trên môi trường số và ghi nguồn. Hiểu sơ lược cách AI dùng dữ liệu thực nghiệm để mô phỏng, đánh giá mô hình so với kết quả đo (NLc); mô tả cấu trúc đơn giản của hệ thống AI dự báo năng lượng hoá hơi (NLd).",
      "en": "State the definition of specific latent heat of vaporization, Q = Lm and the unit J/kg; calculate heat (with Q = mcΔT) and explain steam burns. Know some uses of vaporization; use search and filtering techniques to find facts and pictures, and give sources. Understand roughly how AI uses experimental data, and judge a model against measurements; describe a simple AI system that predicts the energy for vaporization."
     },
     "noiDung": {
@@ -662,7 +662,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt hoá hơi riêng của nước; xử lí số liệu bằng đồ thị m – τ; nêu nguyên nhân sai số; trung thực khi thu thập số liệu. Dùng phần mềm thí nghiệm ảo để hình dung quá trình lỏng → hơi (5.2.NC1b); tích hợp số liệu đo vào báo cáo số có minh chứng (3.2.NC1a); so sánh mô phỏng với thí nghiệm thật (NLc).",
+     "vi": "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt hoá hơi riêng của nước; xử lí số liệu bằng đồ thị m – τ; nêu nguyên nhân sai số; trung thực khi thu thập số liệu. Dùng phần mềm thí nghiệm ảo để hình dung quá trình lỏng → hơi (5.2.NC1b); tích hợp số liệu đo vào báo cáo số có minh chứng; so sánh mô phỏng với thí nghiệm thật (NLc).",
      "en": "Choose a plan and measure L of water; use an m – τ graph; explain the errors; collect data honestly. Use virtual lab software to picture liquid → vapour; combine measured data into a digital report with evidence; compare the simulation with the real practical."
     },
     "noiDung": {
@@ -1064,32 +1064,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
-        },
-        {
-         "vi": "Dùng kĩ thuật tìm kiếm để khai thác thông tin, hình ảnh về ứng dụng của nhiệt hoá hơi (nồi hấp tiệt trùng…).",
-         "en": "Use search techniques to find information and pictures about uses of latent heat of vaporization (autoclaves…)."
-        }
-       ],
-       [
-        {
          "vi": "5.2.NC1b",
          "en": "5.2.NC1b"
         },
         {
-         "vi": "Dùng phần mềm thí nghiệm ảo để hình dung quá trình chuyển từ lỏng sang hơi.",
-         "en": "Use virtual lab software to picture the change from liquid to vapour."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Chỉnh sửa, tích hợp số liệu đo nhiệt hoá hơi vào kiến thức đã có để tạo báo cáo số giàu minh chứng.",
-         "en": "Edit and combine your measured data with what you know to make a digital report full of evidence."
+         "vi": "Áp dụng được các công cụ số khác nhau và các giải pháp công nghệ có thể để giải quyết những nhu cầu đó. Cụ thể trong bài: ở nhà, học sinh chọn và dùng bảng tính hoặc máy tính để xử lí số liệu đo nhiệt hoá hơi riêng; so sánh với giá trị trong SGK. Minh chứng: bảng tính và nhận xét sai số.",
+         "en": "Apply different digital tools and possible technological solutions to meet those needs."
         }
        ],
        [
@@ -1156,7 +1136,7 @@ window.BAI_GIANG = {
      "dự báo"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 10 (1.1.NC1b), slide 11 (NLc, NLd), slide 16 (5.2.NC1b, 3.2.NC1a); mô phỏng, video ở slide 15."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 10, slide 11 (NLc, NLd), slide 16 (5.2.NC1b); mô phỏng, video ở slide 15."
   },
   {
    "phut": 4,
@@ -1957,8 +1937,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**1.1.NC1b:** mỗi nhóm tìm 1 hình ảnh và 3 thông tin về nồi hấp tiệt trùng (nhiệt độ, áp suất, thời gian hấp). Kĩ thuật: từ khoá chính xác (“nồi hấp tiệt trùng” + “nguyên lí”), dùng dấu ngoặc kép, lọc theo hình ảnh, ưu tiên trang của bệnh viện, trường đại học; ghi nguồn.",
-      "en": "**1.1.NC1b:** each group finds 1 picture and 3 facts about autoclaves (temperature, pressure, time). Tips: exact keywords (“autoclave” + “how it works”), quotation marks, the image filter, prefer hospital and university sites; write the source."
+      "vi": "**5.2.NC1b:** mỗi nhóm tìm 1 hình ảnh và 3 thông tin về nồi hấp tiệt trùng (nhiệt độ, áp suất, thời gian hấp). Kĩ thuật: từ khoá chính xác (“nồi hấp tiệt trùng” + “nguyên lí”), dùng dấu ngoặc kép, lọc theo hình ảnh, ưu tiên trang của bệnh viện, trường đại học; ghi nguồn.",
+      "en": "**5.2.NC1b:** each group finds 1 picture and 3 facts about autoclaves (temperature, pressure, time). Tips: exact keywords (“autoclave” + “how it works”), quotation marks, the image filter, prefer hospital and university sites; write the source."
      }
     }
    ],
@@ -2012,7 +1992,7 @@ window.BAI_GIANG = {
      "từ khoá"
     ]
    ],
-   "meo": "Theo SGK (ứng dụng: điều hoà, dàn lạnh, nồi hấp tiệt trùng, xử lí rác thải) và phụ lục (bay hơi của nước biển, nồi hấp). Hoạt động cho năng lực số 1.1.NC1b. Không có mạng: giáo viên chuẩn bị sẵn 3 phiếu thông tin in, học sinh lọc và chọn thông tin đáng tin."
+   "meo": "Theo SGK (ứng dụng: điều hoà, dàn lạnh, nồi hấp tiệt trùng, xử lí rác thải) và phụ lục (bay hơi của nước biển, nồi hấp). Hoạt động cho năng lực số 5.2.NC1b. Không có mạng: giáo viên chuẩn bị sẵn 3 phiếu thông tin in, học sinh lọc và chọn thông tin đáng tin."
   },
   {
    "phut": 9,
@@ -2702,8 +2682,8 @@ window.BAI_GIANG = {
        "en": "**5.2.NC1b – Virtual lab:** open the PhET simulation “States of Matter: Basics” (offline copy), choose water and add heat: watch molecules leave the surface as it becomes a gas, and the temperature stop at the boiling point."
       },
       {
-       "vi": "**3.2.NC1a – Báo cáo số:** nhập bảng τ – P – m vào bảng tính, vẽ đồ thị m – τ và đường xu hướng; tích hợp kết quả L, sai số, ảnh chụp mô phỏng và thông tin nồi hấp (slide 10) thành báo cáo 4–5 trang chiếu có minh chứng.",
-       "en": "**3.2.NC1a – Digital report:** type the τ – P – m table into a spreadsheet, plot m – τ with a trendline; combine L, the error, a screenshot of the simulation and the autoclave facts (slide 10) into a 4–5 slide report with evidence."
+       "vi": "**5.2.NC1b – Báo cáo số:** nhập bảng τ – P – m vào bảng tính, vẽ đồ thị m – τ và đường xu hướng; tích hợp kết quả L, sai số, ảnh chụp mô phỏng và thông tin nồi hấp (slide 10) thành báo cáo 4–5 trang chiếu có minh chứng.",
+       "en": "**5.2.NC1b – Digital report:** type the τ – P – m table into a spreadsheet, plot m – τ with a trendline; combine L, the error, a screenshot of the simulation and the autoclave facts (slide 10) into a 4–5 slide report with evidence."
       }
      ],
      "so": true
@@ -2761,7 +2741,7 @@ window.BAI_GIANG = {
      "minh chứng"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 5.2.NC1b, 3.2.NC1a và một phần NLc (Phụ lục I/III). Mô phỏng PhET có thể tải về máy trước (bản HTML ngoại tuyến) để lớp không có mạng vẫn dùng được. Báo cáo hoàn thiện ở nhà (slide 24). Mô phỏng này có thể mở trực tiếp ở slide 15 nếu có mạng."
+   "meo": "Hoạt động cho năng lực số 5.2.NC1b và một phần NLc (Phụ lục I/III). Mô phỏng PhET có thể tải về máy trước (bản HTML ngoại tuyến) để lớp không có mạng vẫn dùng được. Báo cáo hoàn thiện ở nhà (slide 24). Mô phỏng này có thể mở trực tiếp ở slide 15 nếu có mạng."
   },
   {
    "phut": 5,
@@ -3546,8 +3526,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do the workbook exercises and the Lesson 6 practice test on the website."
       },
       {
-       "vi": "**Báo cáo số (3.2.NC1a, 5.2.NC1b, 1.1.NC1b):** hoàn thiện báo cáo nhóm: bảng số liệu, đồ thị m – τ, kết quả L và sai số, ảnh mô phỏng, thông tin nồi hấp có ghi nguồn.",
-       "en": "**Digital report (3.2.NC1a, 5.2.NC1b, 1.1.NC1b):** finish the group report: data table, m – τ graph, L and the error, a simulation screenshot, autoclave facts with sources."
+       "vi": "**Báo cáo số (5.2.NC1b):** hoàn thiện báo cáo nhóm: bảng số liệu, đồ thị m – τ, kết quả L và sai số, ảnh mô phỏng, thông tin nồi hấp có ghi nguồn.",
+       "en": "**Digital report (5.2.NC1b):** finish the group report: data table, m – τ graph, L and the error, a simulation screenshot, autoclave facts with sources."
       },
       {
        "vi": "**AI (NLc, NLd):** vẽ sơ đồ khối (đầu vào – mô hình – đầu ra – kiểm tra) của một hệ thống AI dự báo điện năng cho máy điều hoà hoặc nồi hấp; nêu cách kiểm tra kết quả.",
@@ -3596,7 +3576,7 @@ window.BAI_GIANG = {
      "công thức"
     ]
    ],
-   "meo": "Sản phẩm đáp ứng năng lực số 3.2.NC1a, 5.2.NC1b, 1.1.NC1b và NLc, NLd (Phụ lục I/III). Bảng hệ thống công thức là chuẩn bị cho năng lực số 1.3.NC1b của Bài 7."
+   "meo": "Sản phẩm đáp ứng năng lực số 5.2.NC1b và NLc, NLd (Phụ lục I/III). Bảng hệ thống công thức là chuẩn bị cho năng lực số 5.2.NC1b của Bài 7."
   },
   {
    "tieu": {

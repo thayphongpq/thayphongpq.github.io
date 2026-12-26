@@ -584,8 +584,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, modelling (graphs), cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Nêu đặc điểm lực hạt nhân; định nghĩa năng lượng liên kết, năng lượng liên kết riêng; nêu được: E_lkr càng lớn thì hạt nhân càng bền vững. Viết công thức độ hụt khối; thảo luận hệ thức E = mc², nêu mối liên hệ giữa khối lượng và năng lượng; tính Δm, E_lk, E_lkr và năng lượng toả ra/thu vào của phản ứng hạt nhân. Tổ chức, lưu trữ dữ liệu khối lượng hạt nhân để tính Δm, E_lkr (1.3.NC1a); dùng AI hỗ trợ tính và đánh giá độ chính xác (NLc).",
-     "en": "State the features of the nuclear force; define binding energy and binding energy per nucleon; state that a larger E_lkr means a more stable nucleus. Write the mass-defect formula; discuss E = mc² and the link between mass and energy; calculate Δm, E_lk, E_lkr and the energy released or absorbed in a reaction. Organise and store nuclear mass data to calculate Δm and E_lkr (1.3.NC1a); use AI to help and judge its accuracy (NLc)."
+     "vi": "Nêu đặc điểm lực hạt nhân; định nghĩa năng lượng liên kết, năng lượng liên kết riêng; nêu được: E_lkr càng lớn thì hạt nhân càng bền vững. Viết công thức độ hụt khối; thảo luận hệ thức E = mc², nêu mối liên hệ giữa khối lượng và năng lượng; tính Δm, E_lk, E_lkr và năng lượng toả ra/thu vào của phản ứng hạt nhân. Tổ chức, lưu trữ dữ liệu khối lượng hạt nhân để tính Δm, E_lkr; dùng AI hỗ trợ tính và đánh giá độ chính xác (NLc).",
+     "en": "State the features of the nuclear force; define binding energy and binding energy per nucleon; state that a larger E_lkr means a more stable nucleus. Write the mass-defect formula; discuss E = mc² and the link between mass and energy; calculate Δm, E_lk, E_lkr and the energy released or absorbed in a reaction. Organise and store nuclear mass data to calculate Δm and E_lkr; use AI to help and judge its accuracy (NLc)."
     },
     "noiDung": {
      "vi": "Lực hạt nhân; E_lk, E_lkr = E_lk/A; đồ thị E_lkr theo A (Hình 22.3, Hoạt động SGK tr.98). Δm = Z·m_p + (A − Z)·m_n − m_X; E₀ = m₀c²; E_lk = Δm·c²; 1 amu·c² ≈ 931,5 MeV (Hoạt động SGK tr.100); ví dụ He-4, O-16 (câu hỏi SGK tr.99); ΔE = (m_t − m_s)c², ví dụ D + T. Bảng 5 hạt nhân; công thức ô E2, F2; biểu đồ điểm E_lkr theo A; so sánh với câu trả lời của chatbot AI.",
@@ -886,8 +886,8 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Liên hệ phân hạch, nhiệt hạch với nhà máy điện hạt nhân, Mặt Trời, lò phản ứng Đà Lạt; thảo luận ưu điểm, thách thức của điện hạt nhân. Hệ thống kiến thức, từ vựng; giao báo cáo nhóm trực tuyến (2.4.NC1a) và bài tập.",
-     "en": "Link fission and fusion to power plants, the Sun and the Da Lat reactor; discuss nuclear power. Sum up the knowledge and vocabulary; set the online group report (2.4.NC1a) and exercises."
+     "vi": "Liên hệ phân hạch, nhiệt hạch với nhà máy điện hạt nhân, Mặt Trời, lò phản ứng Đà Lạt; thảo luận ưu điểm, thách thức của điện hạt nhân. Hệ thống kiến thức, từ vựng; giao báo cáo nhóm trực tuyến và bài tập.",
+     "en": "Link fission and fusion to power plants, the Sun and the Da Lat reactor; discuss nuclear power. Sum up the knowledge and vocabulary; set the online group report and exercises."
     },
     "noiDung": {
      "vi": "Bảng ứng dụng; câu hỏi thảo luận ưu điểm – thách thức. Trò đúng/sai 8 câu; ghép thẻ Anh – Việt (phần thêm); Ghi nhớ; nhiệm vụ về nhà.",
@@ -1144,32 +1144,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Tổ chức, lưu trữ bảng dữ liệu khối lượng hạt nhân để tính độ hụt khối, năng lượng liên kết.",
-         "en": "Organise and store a data table of nuclear masses to calculate mass defects and binding energies."
-        }
-       ],
-       [
-        {
          "vi": "5.2.NC1b",
          "en": "5.2.NC1b"
         },
         {
-         "vi": "Dùng công cụ tính toán số hoặc mô phỏng phân hạch, nhiệt hạch để giải bài tập năng lượng phản ứng.",
-         "en": "Use digital calculation tools or fission/fusion simulations to solve reaction-energy problems."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác trực tuyến để nhóm cùng viết báo cáo về năng lượng liên kết riêng và độ bền hạt nhân.",
-         "en": "Suggest online tools so that your group can write a shared report on binding energy per nucleon and stability."
+         "vi": "Áp dụng được các công cụ số khác nhau và các giải pháp công nghệ có thể để giải quyết những nhu cầu đó. Cụ thể trong bài: ở nhà, học sinh dùng bảng tính để tính độ hụt khối và năng lượng liên kết riêng của 5 hạt nhân; xếp theo độ bền. Minh chứng: bảng tính và nhận xét.",
+         "en": "Apply different digital tools and possible technological solutions to meet those needs."
         }
        ],
        [
@@ -1240,7 +1220,7 @@ window.BAI_GIANG = {
      "báo cáo chung"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 15 (bảng tính Δm, E_lkr – 1.3.NC1a, NLc), slide 20 (mô hình phân hạch – 5.2.NC1b, NLd), nhiệm vụ về nhà (báo cáo nhóm – 2.4.NC1a, slide 26)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 15 (bảng tính Δm, E_lkr – 5.2.NC1b, NLc), slide 20 (mô hình phân hạch – 5.2.NC1b, NLd), nhiệm vụ về nhà (báo cáo nhóm – 5.2.NC1b, slide 26)."
   },
   {
    "phut": 4,
@@ -2900,8 +2880,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**1.3.NC1a:** nhập 4 cột đầu; ô E2: `=B2*1.00728+(C2-B2)*1.00866-D2`; ô F2: `=E2*931.5/C2`; kéo xuống. Lưu tệp, đặt tên rõ ràng.",
-       "en": "**1.3.NC1a:** type the first 4 columns; cell E2: `=B2*1.00728+(C2-B2)*1.00866-D2`; cell F2: `=E2*931.5/C2`; fill down. Save the file with a clear name."
+       "vi": "**5.2.NC1b:** nhập 4 cột đầu; ô E2: `=B2*1.00728+(C2-B2)*1.00866-D2`; ô F2: `=E2*931.5/C2`; kéo xuống. Lưu tệp, đặt tên rõ ràng.",
+       "en": "**5.2.NC1b:** type the first 4 columns; cell E2: `=B2*1.00728+(C2-B2)*1.00866-D2`; cell F2: `=E2*931.5/C2`; fill down. Save the file with a clear name."
       },
       {
        "vi": "**AI – NLc:** nhờ chatbot AI tính cùng bảng (hoặc thêm 10 hạt nhân). So sánh với bảng tính: AI có dùng nhầm khối lượng nguyên tử không? Có làm tròn quá sớm không?",
@@ -2967,7 +2947,7 @@ window.BAI_GIANG = {
      "khối lượng hạt nhân"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1a và khung 3439 NLc (Phụ lục I/III). Khối lượng hạt nhân trong bảng tính từ khối lượng nguyên tử trừ Z·0,000549 amu, làm tròn 5 chữ số; kết quả E_lkr khớp giá trị chuẩn (7,07; 7,68; 7,98; 8,79; 7,59 MeV/nucleon). Kết quả “7,72 MeV/nucleon” là khi dùng 15,99492 amu (số của SGK tr.99 và PowerPoint, ≈ khối lượng nguyên tử) – dùng làm tình huống đánh giá độ chính xác, giải thích nhẹ nhàng rằng số trong sách là khối lượng nguyên tử. Bảng tính tiếng Việt có thể dùng dấu phẩy thập phân: 1,00728."
+   "meo": "Hoạt động cho năng lực số 5.2.NC1b và khung 3439 NLc (Phụ lục I/III). Khối lượng hạt nhân trong bảng tính từ khối lượng nguyên tử trừ Z·0,000549 amu, làm tròn 5 chữ số; kết quả E_lkr khớp giá trị chuẩn (7,07; 7,68; 7,98; 8,79; 7,59 MeV/nucleon). Kết quả “7,72 MeV/nucleon” là khi dùng 15,99492 amu (số của SGK tr.99 và PowerPoint, ≈ khối lượng nguyên tử) – dùng làm tình huống đánh giá độ chính xác, giải thích nhẹ nhàng rằng số trong sách là khối lượng nguyên tử. Bảng tính tiếng Việt có thể dùng dấu phẩy thập phân: 1,00728."
   },
   {
    "phut": 8,
@@ -4290,8 +4270,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Báo cáo nhóm (2.4.NC1a):** dùng một tài liệu chung trực tuyến (hoặc bảng cộng tác) để cùng viết báo cáo 1 trang: “Năng lượng liên kết riêng và độ bền của hạt nhân” – có bảng tính và biểu đồ ở slide 15, ghi rõ ai làm phần nào.",
-       "en": "**Group report (2.4.NC1a):** use a shared online document (or a collaborative board) to write a 1-page report: “Binding energy per nucleon and nuclear stability” – include the spreadsheet and chart from slide 15, and say who did each part."
+       "vi": "**Báo cáo nhóm:** dùng một tài liệu chung trực tuyến (hoặc bảng cộng tác) để cùng viết báo cáo 1 trang: “Năng lượng liên kết riêng và độ bền của hạt nhân” – có bảng tính và biểu đồ ở slide 15, ghi rõ ai làm phần nào.",
+       "en": "**Group report:** use a shared online document (or a collaborative board) to write a 1-page report: “Binding energy per nucleon and nuclear stability” – include the spreadsheet and chart from slide 15, and say who did each part."
       },
       {
        "vi": "Làm bài tập Bài 22 trong sách bài tập; làm đề luyện tập Bài 22 trên trang.",
@@ -4344,7 +4324,7 @@ window.BAI_GIANG = {
      "hiện tượng phóng xạ"
     ]
    ],
-   "meo": "Theo PowerPoint, hai slide “Ghi nhớ”. Báo cáo nhóm trực tuyến đáp ứng năng lực số 2.4.NC1a (Phụ lục I/III); tiêu chí gợi ý: số liệu, biểu đồ đúng (4 điểm), giải thích độ bền theo E_lkr (3 điểm), phân công rõ ràng (2 điểm), ghi nguồn số liệu (1 điểm)."
+   "meo": "Theo PowerPoint, hai slide “Ghi nhớ”. Báo cáo nhóm trực tuyến đáp ứng năng lực số 5.2.NC1b (Phụ lục I/III); tiêu chí gợi ý: số liệu, biểu đồ đúng (4 điểm), giải thích độ bền theo E_lkr (3 điểm), phân công rõ ràng (2 điểm), ghi nguồn số liệu (1 điểm)."
   },
   {
    "tieu": {

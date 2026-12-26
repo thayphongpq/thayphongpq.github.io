@@ -582,7 +582,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, modelling (graphs). Techniques: questioning."
     },
     "mucTieu": {
-     "vi": "Vẽ được đồ thị d – t từ bảng số liệu; nhận biết đồ thị chuyển động thẳng đều là đoạn thẳng; mô tả chuyển động từ hình dạng đồ thị; dùng bảng tính vẽ đồ thị, tính độ dốc và chia sẻ (3.1.NC1a, 3.2.NC1a, 2.2.NC1a).",
+     "vi": "Vẽ được đồ thị d – t từ bảng số liệu; nhận biết đồ thị chuyển động thẳng đều là đoạn thẳng; mô tả chuyển động từ hình dạng đồ thị; dùng bảng tính vẽ đồ thị, tính độ dốc và chia sẻ (3.1.NC1a).",
      "en": "Draw a d–t graph from data; recognise that uniform motion gives a straight line; describe motion from the shape; use a spreadsheet to plot, find the slope and share."
     },
     "noiDung": {
@@ -1127,28 +1127,8 @@ window.BAI_GIANG = {
          "en": "3.1.NC1a"
         },
         {
-         "vi": "Phát triển nội dung số: dùng bảng tính, phần mềm để vẽ, chỉnh sửa đồ thị d – t từ số liệu đo.",
-         "en": "Develop digital content: use a spreadsheet or software to draw and edit d–t graphs from measured data."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Tích hợp, tinh chỉnh dữ liệu thực nghiệm trong phần mềm phân tích video (Coach, Analise…) để có đồ thị chuyển động chính xác.",
-         "en": "Integrate and refine experimental data in video analysis software (Coach, Analise…) to get accurate motion graphs."
-        }
-       ],
-       [
-        {
-         "vi": "2.2.NC1a",
-         "en": "2.2.NC1a"
-        },
-        {
-         "vi": "Chia sẻ đồ thị, báo cáo số với giáo viên và bạn qua công cụ số phù hợp để thảo luận.",
-         "en": "Share graphs and digital reports with your teacher and classmates using suitable digital tools."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS vẽ đồ thị d – t bằng bảng tính hoặc GeoGebra, chỉnh sửa trục, đơn vị, tiêu đề và nhận xét dạng đồ thị (Hoạt động 4, làm tại nhà). Minh chứng: tệp hoặc bản in đồ thị kèm nhận xét.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1209,7 +1189,7 @@ window.BAI_GIANG = {
      "khớp hàm (đường cong)"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, 3.2.NC1a, 2.2.NC1a; mục tiêu AI: nhận diện mẫu và dự báo xu hướng từ dữ liệu đồ thị; khung 3439 NLc, NLa). Thực hiện ở slide 10 (vẽ đồ thị bằng bảng tính, chia sẻ) và slide 17 (kiểm chứng kết luận của AI)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, mục tiêu AI: nhận diện mẫu và dự báo xu hướng từ dữ liệu đồ thị, khung 3439 NLc, NLa). Thực hiện ở slide 10 (vẽ đồ thị bằng bảng tính, chia sẻ) và slide 17 (kiểm chứng kết luận của AI)."
   },
   {
    "phut": 4,
@@ -2103,12 +2083,12 @@ window.BAI_GIANG = {
           "en": "Find the velocity of each part: `=SLOPE(B2:B7, A2:A7)` for 0 – 250 s; `=(B8-B7)/(A8-A7)` for 250 – 300 s."
          },
          {
-          "vi": "Có video chuyển động (xe đồ chơi, viên bi): dùng phần mềm phân tích video (Coach, Analise…) lấy số liệu, chỉnh thang đo, xuất đồ thị. **[3.2.NC1a]**",
-          "en": "With a video of a motion (a toy car, a ball): use video analysis software (Coach, Analise…) to get data, set the scale and export the graph. **[3.2.NC1a]**"
+          "vi": "Có video chuyển động (xe đồ chơi, viên bi): dùng phần mềm phân tích video (Coach, Analise…) lấy số liệu, chỉnh thang đo, xuất đồ thị. ****",
+          "en": "With a video of a motion (a toy car, a ball): use video analysis software (Coach, Analise…) to get data, set the scale and export the graph. ****"
          },
          {
-          "vi": "Lưu ảnh đồ thị + tệp, chia sẻ vào thư mục/nhóm lớp; nhận xét đồ thị của một nhóm khác. **[2.2.NC1a]**",
-          "en": "Save the graph image and file, share them in the class folder or group; comment on another group's graph. **[2.2.NC1a]**"
+          "vi": "Lưu ảnh đồ thị + tệp, chia sẻ vào thư mục/nhóm lớp; nhận xét đồ thị của một nhóm khác. ****",
+          "en": "Save the graph image and file, share them in the class folder or group; comment on another group's graph. ****"
          }
         ],
         "so": true
@@ -2209,7 +2189,7 @@ window.BAI_GIANG = {
      "góp ý"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 3.1.NC1a, 3.2.NC1a, 2.2.NC1a của Phụ lục I/III. Trên lớp: giáo viên làm mẫu 3 phút; học sinh làm theo nhóm nếu có máy, nếu không thì giao về nhà và nộp ảnh/tệp qua nhóm lớp. Hàm SLOPE có trong Excel và Google Trang tính (máy cài tiếng Việt dùng dấu ;). Đã kiểm tra: SLOPE của 6 điểm đầu = 4 m/s. Hết Tiết 1."
+   "meo": "Hoạt động theo năng lực số 3.1.NC1a của Phụ lục I/III. Trên lớp: giáo viên làm mẫu 3 phút; học sinh làm theo nhóm nếu có máy, nếu không thì giao về nhà và nộp ảnh/tệp qua nhóm lớp. Hàm SLOPE có trong Excel và Google Trang tính (máy cài tiếng Việt dùng dấu;). Đã kiểm tra: SLOPE của 6 điểm đầu = 4 m/s. Hết Tiết 1."
   },
   {
    "phut": 7,

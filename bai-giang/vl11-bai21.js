@@ -407,7 +407,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; notice capacitors in familiar devices and ask how they are made."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1b, 3.1.NC1a, 2.4.NC1a, AI NLc, NLa; bảng từ vựng Lesson 21; tình huống quạt điện quay chậm (SGK tr.83); ô chữ 5 hàng, từ khoá FARAD.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1a, AI NLc, NLa; bảng từ vựng Lesson 21; tình huống quạt điện quay chậm (SGK tr.83); ô chữ 5 hàng, từ khoá FARAD.",
      "en": "Objectives; digital skills and AI goals; the Lesson 21 vocabulary list; the slow electric fan (p.83); a 5-row crossword with the keyword FARAD."
     },
     "sanPham": {
@@ -633,8 +633,8 @@ window.BAI_GIANG = {
      "en": "Teacher models – do together – do alone"
     },
     "mucTieu": {
-     "vi": "Vận dụng được công thức điện dung của bộ tụ ghép nối tiếp, ghép song song; dùng công cụ cộng tác trực tuyến giải bài toán ghép tụ (2.4.NC1a).",
-     "en": "Use the formulae for capacitors in series and in parallel; use online collaboration tools to solve combination problems (2.4.NC1a)."
+     "vi": "Vận dụng được công thức điện dung của bộ tụ ghép nối tiếp, ghép song song; dùng công cụ cộng tác trực tuyến giải bài toán ghép tụ.",
+     "en": "Use the formulae for capacitors in series and in parallel; use online collaboration tools to solve combination problems."
     },
     "noiDung": {
      "vi": "Ghép nối tiếp (21.3)–(21.5), Hình 21.7; ghép song song (21.6)–(21.8), Hình 21.8; bài tập ví dụ SGK (12/13 μF; 9 μF); bài luyện tập bộ tụ hỗn hợp.",
@@ -703,8 +703,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion; A–B–C–D answer cards"
     },
     "mucTieu": {
-     "vi": "Vận dụng được công thức điện dung của bộ tụ ghép nối tiếp, ghép song song; dùng công cụ cộng tác trực tuyến giải bài toán ghép tụ (2.4.NC1a).",
-     "en": "Use the formulae for capacitors in series and in parallel; use online collaboration tools to solve combination problems (2.4.NC1a)."
+     "vi": "Vận dụng được công thức điện dung của bộ tụ ghép nối tiếp, ghép song song; dùng công cụ cộng tác trực tuyến giải bài toán ghép tụ.",
+     "en": "Use the formulae for capacitors in series and in parallel; use online collaboration tools to solve combination problems."
     },
     "noiDung": {
      "vi": "Ghép nối tiếp (21.3)–(21.5), Hình 21.7; ghép song song (21.6)–(21.8), Hình 21.8; bài tập ví dụ SGK (12/13 μF; 9 μF); bài luyện tập bộ tụ hỗn hợp.",
@@ -843,8 +843,8 @@ window.BAI_GIANG = {
      "en": "Short student reports, feedback with a checklist"
     },
     "mucTieu": {
-     "vi": "Nêu được một số ứng dụng của tụ điện; tìm kiếm, lọc thông tin tin cậy (1.1.NC1b) và tạo slide/infographic báo cáo (3.1.NC1a). Dùng công thức năng lượng đánh giá dự đoán của một mô hình giả lập (NLc); phân tích ảnh hưởng của công nghệ lưu trữ năng lượng tới thiết bị di động, ô tô điện (NLa). Củng cố điện dung, ghép tụ, năng lượng của tụ qua trắc nghiệm nhanh. Vận dụng kiến thức về năng lượng của tụ điện giải thích nguyên lí máy hàn điện, tia sét giữa các đám mây tích điện trái dấu, tình huống quạt điện ở đầu bài. Ôn từ vựng; hệ thống kiến thức; nhận nhiệm vụ báo cáo nhóm và bài tập về nhà.",
-     "en": "Give some uses of capacitors; search for and filter reliable information (1.1.NC1b) and create slides or an infographic for a report (3.1.NC1a). Use the energy formula to judge a simulation model's prediction (NLc); analyse how energy-storage technology affects mobile devices and electric cars (NLa). Consolidate capacitance, combinations and energy through quick quizzes. Use the energy of a capacitor to explain stud welders, lightning between oppositely charged clouds and the fan problem from the warm-up. Review the key words; summarise the lesson; receive the group report and homework."
+     "vi": "Nêu được một số ứng dụng của tụ điện; tìm kiếm, lọc thông tin tin cậy và tạo slide/infographic báo cáo. Dùng công thức năng lượng đánh giá dự đoán của một mô hình giả lập (NLc); phân tích ảnh hưởng của công nghệ lưu trữ năng lượng tới thiết bị di động, ô tô điện (NLa). Củng cố điện dung, ghép tụ, năng lượng của tụ qua trắc nghiệm nhanh. Vận dụng kiến thức về năng lượng của tụ điện giải thích nguyên lí máy hàn điện, tia sét giữa các đám mây tích điện trái dấu, tình huống quạt điện ở đầu bài. Ôn từ vựng; hệ thống kiến thức; nhận nhiệm vụ báo cáo nhóm và bài tập về nhà.",
+     "en": "Give some uses of capacitors; search for and filter reliable information and create slides or an infographic for a report. Use the energy formula to judge a simulation model's prediction (NLc); analyse how energy-storage technology affects mobile devices and electric cars (NLa). Consolidate capacitance, combinations and energy through quick quizzes. Use the energy of a capacitor to explain stud welders, lightning between oppositely charged clouds and the fan problem from the warm-up. Review the key words; summarise the lesson; receive the group report and homework."
     },
     "noiDung": {
      "vi": "Tích trữ năng lượng (động cơ xe máy, máy hàn – Hình 21.10, đèn flash), lưu trữ điện tích, lọc dòng một chiều; mẫu báo cáo SGK tr.88; tiêu chí nguồn tin cậy. Bảng dự đoán của “trợ lý AI” cho tụ 100 μF ở 10, 20, 30 V; phát hiện hàng sai (10 mJ thay vì 20 mJ); thảo luận siêu tụ điện trong xe buýt điện, phanh tái sinh. 8 hộp quà (7 câu hỏi, 1 hộp may mắn); 7 câu đúng/sai. Em có biết (máy hàn bu-lông, Hình 21.10); Em có thể (tia sét); ước lượng năng lượng; quay lại tình huống quạt điện. Ghép thẻ 10 cặp; Em đã học; phiếu ra lớp; báo cáo “Một số ứng dụng của tụ điện trong cuộc sống”; nhiệm vụ AI.",
@@ -1147,32 +1147,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Tìm kiếm, lọc và chọn nguồn thông tin tin cậy về ứng dụng của tụ điện (mạch lọc, tích trữ năng lượng).",
-         "en": "Search for, filter and choose reliable information about uses of capacitors (filter circuits, energy storage)."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo và chỉnh sửa slide hoặc infographic báo cáo về ứng dụng và nguyên lí tích trữ năng lượng của tụ điện.",
-         "en": "Create and edit slides or an infographic reporting on the uses of capacitors and how they store energy."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác trực tuyến (Padlet, Google Docs) để nhóm cùng giải bài toán ghép tụ nối tiếp, song song.",
-         "en": "Suggest online collaboration tools (Padlet, Google Docs) for the group to solve series and parallel capacitor problems together."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: HS viết được 1 câu hỏi muốn tìm hiểu về ứng dụng của tụ điện trong cuộc sống, chọn được 2 nguồn trả lời đúng câu hỏi đó và tự kiểm tra thông tin tìm được đã đủ hay còn thiếu; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1243,7 +1223,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLa) của Phụ lục III, Bài 21. Hoạt động cụ thể: slide 11 (mô phỏng PhET – NLc), slide 15 (giải bài ghép tụ trên Padlet/Google Docs – 2.4.NC1a), slide 20 và 27 (tìm kiếm, lọc nguồn tin, làm slide/infographic báo cáo – 1.1.NC1b, 3.1.NC1a), slide 21 (kiểm tra dự đoán của AI – NLc; siêu tụ điện, ô tô điện – NLa)."
+   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLc, NLa) của Phụ lục III, Bài 21. Hoạt động cụ thể: slide 11 (mô phỏng PhET – NLc), slide 15 (giải bài ghép tụ trên Padlet/Google Docs – 1.1.NC1a), slide 20 và 27 (tìm kiếm, lọc nguồn tin, làm slide/infographic báo cáo – 1.1.NC1a), slide 21 (kiểm tra dự đoán của AI – NLc; siêu tụ điện, ô tô điện – NLa)."
   },
   {
    "phut": 4,
@@ -2758,7 +2738,7 @@ window.BAI_GIANG = {
      "kiểm tra"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; thẻ A, B, C, D — Slide thêm do bài giảng soạn (không có trong SGK), đáp ứng năng lực số 2.4.NC1a: các nhóm giải chung trên Google Docs/Padlet (không có mạng: bảng phụ). Đã tính: 6 μF; 2 μF; 24 μC; 8 V; 4 V; 8 μC; 16 μC. Câu hỏi nhanh: hai tụ 10 μF – 50 V nối tiếp → 5 μF – 100 V. Thiếu giờ: chuyển bài này thành bài tập về nhà."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; thẻ A, B, C, D — Slide thêm do bài giảng soạn (không có trong SGK), đáp ứng năng lực số 1.1.NC1a: các nhóm giải chung trên Google Docs/Padlet (không có mạng: bảng phụ). Đã tính: 6 μF; 2 μF; 24 μC; 8 V; 4 V; 8 μC; 16 μC. Câu hỏi nhanh: hai tụ 10 μF – 50 V nối tiếp → 5 μF – 100 V. Thiếu giờ: chuyển bài này thành bài tập về nhà."
   },
   {
    "phut": 5,
@@ -3325,12 +3305,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**1.1.NC1b – chọn nguồn tin cậy:** trang của nhà sản xuất, sách giáo khoa, trang giáo dục; ghi rõ nguồn; so sánh ít nhất 2 nguồn.",
-       "en": "**1.1.NC1b – choose reliable sources:** manufacturers' websites, textbooks, educational sites; note the source; compare at least 2 sources."
+       "vi": "**1.1.NC1a – chọn nguồn tin cậy:** trang của nhà sản xuất, sách giáo khoa, trang giáo dục; ghi rõ nguồn; so sánh ít nhất 2 nguồn.",
+       "en": "**1.1.NC1a – choose reliable sources:** manufacturers' websites, textbooks, educational sites; note the source; compare at least 2 sources."
       },
       {
-       "vi": "**3.1.NC1a – tạo nội dung số:** làm 3–5 slide hoặc 1 infographic gồm bảng trên và mục II. Kết luận về ứng dụng của tụ điện.",
-       "en": "**3.1.NC1a – create digital content:** make 3–5 slides or one infographic with the table above and part II. Conclusion about the uses of capacitors."
+       "vi": "**1.1.NC1a – tạo nội dung số:** làm 3–5 slide hoặc 1 infographic gồm bảng trên và mục II. Kết luận về ứng dụng của tụ điện.",
+       "en": "**1.1.NC1a – create digital content:** make 3–5 slides or one infographic with the table above and part II. Conclusion about the uses of capacitors."
       }
      ]
     }
@@ -3383,7 +3363,7 @@ window.BAI_GIANG = {
      "mục đích"
     ]
    ],
-   "meo": "Theo hoạt động và mẫu báo cáo SGK tr.88 (bảng gồm STT, Điện dung – điện áp, Hình dạng, Thiết bị sử dụng, Mục đích sử dụng, Ghi chú – bỏ cột Ghi chú cho gọn slide). Đáp ứng năng lực số 1.1.NC1b và 3.1.NC1a của Phụ lục III. Trên lớp chỉ điền 2 dòng với tụ thật, phần slide/infographic làm ở nhà (slide 27). Lớp khá: báo cáo bằng tiếng Anh (Mức 3 CLIL)."
+   "meo": "Theo hoạt động và mẫu báo cáo SGK tr.88 (bảng gồm STT, Điện dung – điện áp, Hình dạng, Thiết bị sử dụng, Mục đích sử dụng, Ghi chú – bỏ cột Ghi chú cho gọn slide). Đáp ứng năng lực số 1.1.NC1a của Phụ lục III. Trên lớp chỉ điền 2 dòng với tụ thật, phần slide/infographic làm ở nhà (slide 27). Lớp khá: báo cáo bằng tiếng Anh (Mức 3 CLIL)."
   },
   {
    "phut": 6,
@@ -4184,8 +4164,8 @@ window.BAI_GIANG = {
        "en": "Study the lesson; do the Physics 11 workbook exercises for Lesson 21, the Lesson 21 practice test on the website and Worksheet 21."
       },
       {
-       "vi": "**Báo cáo nhóm (1.1.NC1b, 3.1.NC1a, 2.4.NC1a):** hoàn thành báo cáo “Một số ứng dụng của tụ điện trong cuộc sống” (ít nhất 3 tụ, ghi nguồn tin cậy) bằng slide hoặc infographic; cùng soạn trên Google Docs/Canva; nộp lên Padlet của lớp.",
-       "en": "**Group report (1.1.NC1b, 3.1.NC1a, 2.4.NC1a):** finish the report “Some uses of capacitors in daily life” (at least 3 capacitors, with reliable sources) as slides or an infographic; work together on Google Docs/Canva; post it on the class Padlet."
+       "vi": "**Báo cáo nhóm:** hoàn thành báo cáo “Một số ứng dụng của tụ điện trong cuộc sống” (ít nhất 3 tụ, ghi nguồn tin cậy) bằng slide hoặc infographic; cùng soạn trên Google Docs/Canva; nộp lên Padlet của lớp.",
+       "en": "**Group report:** finish the report “Some uses of capacitors in daily life” (at least 3 capacitors, with reliable sources) as slides or an infographic; work together on Google Docs/Canva; post it on the class Padlet."
       },
       {
        "vi": "**AI (NLc, NLa):** dùng mô phỏng PhET Capacitor Lab: Basics ghi điện dung khi thay đổi diện tích bản, khoảng cách hai bản; viết 3–4 câu về vai trò của siêu tụ điện và pin trong ô tô điện.",
@@ -4239,7 +4219,7 @@ window.BAI_GIANG = {
      "ôn tập"
     ]
    ],
-   "meo": "Nhiệm vụ về nhà đáp ứng năng lực số 1.1.NC1b, 3.1.NC1a, 2.4.NC1a và NLc, NLa (Phụ lục III). Sau Bài 21 là đánh giá giữa kì II (theo Phụ lục III) – nhắc học sinh ôn Chương III."
+   "meo": "Nhiệm vụ về nhà đáp ứng năng lực số 1.1.NC1a và NLc, NLa (Phụ lục III). Sau Bài 21 là đánh giá giữa kì II (theo Phụ lục III) – nhắc học sinh ôn Chương III."
   },
   {
    "tieu": {

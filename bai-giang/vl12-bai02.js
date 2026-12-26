@@ -555,8 +555,8 @@ window.BAI_GIANG = {
      "en": "Methods: demonstration experiment (visual), visual aids, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Thực hiện được thí nghiệm và nêu được mối liên hệ giữa nội năng với năng lượng phân tử; phân biệt thực hiện công (có chuyển hoá năng lượng) và truyền nhiệt (truyền nội năng, số đo là nhiệt lượng Q). Giải thích sự thay đổi nội năng khi nén khí, lấy ví dụ thực tế (năng lực đặc thù); tổ chức, lưu trữ dữ liệu thí nghiệm (1.3.NC1a); phát hiện, xử lí trục trặc kĩ thuật (5.1.NC1a).",
-     "en": "Do the experiments and link internal energy with the energy of molecules; tell doing work (energy is converted) from heat transfer (internal energy is transferred, measured by Q). Explain the change in internal energy when a gas is compressed and give real examples; organise and save experimental data (1.3.NC1a); find and fix technical problems (5.1.NC1a)."
+     "vi": "Thực hiện được thí nghiệm và nêu được mối liên hệ giữa nội năng với năng lượng phân tử; phân biệt thực hiện công (có chuyển hoá năng lượng) và truyền nhiệt (truyền nội năng, số đo là nhiệt lượng Q). Giải thích sự thay đổi nội năng khi nén khí, lấy ví dụ thực tế (năng lực đặc thù); tổ chức, lưu trữ dữ liệu thí nghiệm; phát hiện, xử lí trục trặc kĩ thuật.",
+     "en": "Do the experiments and link internal energy with the energy of molecules; tell doing work (energy is converted) from heat transfer (internal energy is transferred, measured by Q). Explain the change in internal energy when a gas is compressed and give real examples; organise and save experimental data; find and fix technical problems."
     },
     "noiDung": {
      "vi": "Ví dụ hai cách; thí nghiệm 1 nén khí nhanh trong xilanh có cảm biến; thí nghiệm 2 đặt xilanh vào nước nóng, giữ pit-tông cố định; mô phỏng PhET Gas Properties, video ống nén đốt; Hoạt động SGK tr.11 (ống nghiệm – nút bấc). Câu hỏi 1, 2 SGK tr.11; bảng ví dụ thực hiện công – truyền nhiệt; bảng tính 3 lần đo với công thức Δt và trung bình; danh sách kiểm tra trục trặc.",
@@ -723,7 +723,7 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment."
     },
     "mucTieu": {
-     "vi": "Phát biểu và nêu được nội dung định luật I (ΔU = A + Q, quy ước dấu); vận dụng được trong một số trường hợp đơn giản. Dùng bảng tính/công cụ AI tính ΔU từ tập dữ liệu A, Q và kiểm tra quy ước dấu (NLc); chia sẻ kết quả qua công cụ số (2.2.NC1a); đề xuất ý tưởng AI tiết kiệm năng lượng lấy con người làm trung tâm (NLa).",
+     "vi": "Phát biểu và nêu được nội dung định luật I (ΔU = A + Q, quy ước dấu); vận dụng được trong một số trường hợp đơn giản. Dùng bảng tính/công cụ AI tính ΔU từ tập dữ liệu A, Q và kiểm tra quy ước dấu (NLc); chia sẻ kết quả qua công cụ số; đề xuất ý tưởng AI tiết kiệm năng lượng lấy con người làm trung tâm (NLa).",
      "en": "State the first law (ΔU = A + Q and the sign rules); use it in simple cases. Use a spreadsheet or AI tool to find ΔU from A and Q and check the signs; share results digitally; suggest a human-centred AI idea to save energy."
     },
     "noiDung": {
@@ -891,7 +891,7 @@ window.BAI_GIANG = {
      "en": "Methods: solving real-life problems. Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Giải thích các quá trình làm thay đổi nội năng trong thực tế (búa đập miếng sắt; nóng chảy, ngưng tụ – câu hỏi SGK tr.14). Hệ thống kiến thức và từ vựng; trả lời câu hỏi khởi động; giao sản phẩm số (1.3.NC1a, 2.2.NC1a) và ý tưởng AI (NLa).",
+     "vi": "Giải thích các quá trình làm thay đổi nội năng trong thực tế (búa đập miếng sắt; nóng chảy, ngưng tụ – câu hỏi SGK tr.14). Hệ thống kiến thức và từ vựng; trả lời câu hỏi khởi động; giao sản phẩm số và ý tưởng AI (NLa).",
      "en": "Explain real processes that change internal energy (hammering iron; melting and condensing – question on p.14). Sum up knowledge and vocabulary; answer the warm-up question; give the digital product and the AI idea task."
     },
     "noiDung": {
@@ -1150,32 +1150,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Nhập, sắp xếp, lưu trữ dữ liệu nhiệt độ từ thí nghiệm vào bảng tính để rút ra mối liên hệ giữa nội năng và năng lượng phân tử.",
-         "en": "Enter, organise and save temperature data from the experiments in a spreadsheet to find the link between internal energy and molecular energy."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Phát hiện và xử lí các trục trặc kĩ thuật khi dùng bộ thí nghiệm và cảm biến nhiệt độ nối máy tính để số liệu chính xác.",
-         "en": "Find and fix technical problems with the apparatus and the temperature sensor connected to a computer, so the data are accurate."
-        }
-       ],
-       [
-        {
-         "vi": "2.2.NC1a",
-         "en": "2.2.NC1a"
-        },
-        {
-         "vi": "Chia sẻ kết quả vận dụng định luật I qua công cụ số phù hợp để thảo luận nhóm.",
-         "en": "Share your results of using the first law with a suitable digital tool for group discussion."
+         "vi": "Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: ở nhà, học sinh dùng từ khoá, bộ lọc tìm 2 ví dụ thực tế về làm thay đổi nội năng; phân loại thực hiện công hay truyền nhiệt. Minh chứng: phiếu tìm kiếm thông tin.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -2601,16 +2581,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 – Nhập dữ liệu (1.3.NC1a):** mỗi nhóm làm thí nghiệm 1 ba lần, nhập vào bảng tính các cột: Lần đo – t trước – t sau – Δt. Ô Δt dùng công thức (ví dụ `=C2-B2`); dòng cuối tính trung bình (`=AVERAGE(D2:D4)`).",
-       "en": "**Step 1 – Enter data (1.3.NC1a):** each group does experiment 1 three times and enters the columns Trial – t before – t after – Δt in a spreadsheet. Use a formula for Δt (e.g. `=C2-B2`) and find the mean in the last row (`=AVERAGE(D2:D4)`)."
+       "vi": "**Bước 1 – Nhập dữ liệu:** mỗi nhóm làm thí nghiệm 1 ba lần, nhập vào bảng tính các cột: Lần đo – t trước – t sau – Δt. Ô Δt dùng công thức (ví dụ `=C2-B2`); dòng cuối tính trung bình (`=AVERAGE(D2:D4)`).",
+       "en": "**Step 1 – Enter data:** each group does experiment 1 three times and enters the columns Trial – t before – t after – Δt in a spreadsheet. Use a formula for Δt (e.g. `=C2-B2`) and find the mean in the last row (`=AVERAGE(D2:D4)`)."
       },
       {
        "vi": "**Bước 2 – Lưu và đặt tên tệp:** `Lop12A_Nhom1_NoiNang.xlsx`; lưu vào thư mục chung của lớp để dễ tìm lại.",
        "en": "**Step 2 – Save and name the file:** `Lop12A_Nhom1_NoiNang.xlsx`; save it in the class folder so it is easy to find later."
       },
       {
-       "vi": "**Bước 3 – Kiểm tra kĩ thuật (5.1.NC1a):** số liệu bất thường? Kiểm tra: cảm biến đã ổn định trước khi nén chưa; đầu đo có chạm thành xilanh không; pit-tông có bị hở khí không; nén có đủ nhanh không; cáp/pin của cảm biến; tay cầm làm nóng xilanh.",
-       "en": "**Step 3 – Check the equipment (5.1.NC1a):** strange data? Check: was the sensor steady before compressing; is the probe touching the wall; does air leak past the piston; was the push quick enough; the sensor's cable and battery; are your hands warming the syringe."
+       "vi": "**Bước 3 – Kiểm tra kĩ thuật:** số liệu bất thường? Kiểm tra: cảm biến đã ổn định trước khi nén chưa; đầu đo có chạm thành xilanh không; pit-tông có bị hở khí không; nén có đủ nhanh không; cáp/pin của cảm biến; tay cầm làm nóng xilanh.",
+       "en": "**Step 3 – Check the equipment:** strange data? Check: was the sensor steady before compressing; is the probe touching the wall; does air leak past the piston; was the push quick enough; the sensor's cable and battery; are your hands warming the syringe."
       }
      ],
      "so": true
@@ -2776,7 +2756,7 @@ window.BAI_GIANG = {
      "rò, hở"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1a và 5.1.NC1a (Phụ lục I/III). Bảng là SỐ LIỆU MINH HOẠ. Nếu lớp có cảm biến nối máy tính (bộ thí nghiệm của trường), cho học sinh xuất dữ liệu ra bảng tính; nếu không, dùng số liệu của nhóm ghi tay. Nhấn mạnh tính trung thực: không “sửa” số liệu cho đẹp."
+   "meo": "Hoạt động cho năng lực số 1.1.NC1b (Phụ lục I/III). Bảng là SỐ LIỆU MINH HOẠ. Nếu lớp có cảm biến nối máy tính (bộ thí nghiệm của trường), cho học sinh xuất dữ liệu ra bảng tính; nếu không, dùng số liệu của nhóm ghi tay. Nhấn mạnh tính trung thực: không “sửa” số liệu cho đẹp."
   },
   {
    "phut": 8,
@@ -3405,8 +3385,8 @@ window.BAI_GIANG = {
        "en": "**Step 2:** ask an AI assistant the question of process 3. Compare with the table. **Note:** many English sources write **ΔU = Q − W**, where W is the work **done by** the system (W = −A). If the AI mixes the two rules, the sign will be wrong!"
       },
       {
-       "vi": "**Bước 3 (2.2.NC1a):** chụp bảng và nhận xét về câu trả lời của AI, gửi lên nhóm học tập của lớp để thảo luận.",
-       "en": "**Step 3 (2.2.NC1a):** take a photo of your table and your comment on the AI answer, and post them in the class study group for discussion."
+       "vi": "**Bước 3:** chụp bảng và nhận xét về câu trả lời của AI, gửi lên nhóm học tập của lớp để thảo luận.",
+       "en": "**Step 3:** take a photo of your table and your comment on the AI answer, and post them in the class study group for discussion."
       }
      ],
      "so": true
@@ -3466,7 +3446,7 @@ window.BAI_GIANG = {
      "quy ước dấu"
     ]
    ],
-   "meo": "Đáp ứng NLc (khung 3439) và năng lực số 2.2.NC1a. Số liệu lấy từ các bài đã giải ở slide 16–17 (đã tính lại). Nói đúng mức: công thức bảng tính là mô hình toán học, chưa phải AI; AI (học máy) có thể học từ nhiều dữ liệu như vậy để dự báo. Không có mạng: giáo viên đọc sẵn một câu trả lời “AI” sai dấu (ví dụ ΔU = 250 + 100 = 350 kJ cho quá trình 3) để học sinh tìm lỗi."
+   "meo": "Đáp ứng NLc (khung 3439) và năng lực số 1.1.NC1b. Số liệu lấy từ các bài đã giải ở slide 16–17 (đã tính lại). Nói đúng mức: công thức bảng tính là mô hình toán học, chưa phải AI; AI (học máy) có thể học từ nhiều dữ liệu như vậy để dự báo. Không có mạng: giáo viên đọc sẵn một câu trả lời “AI” sai dấu (ví dụ ΔU = 250 + 100 = 350 kJ cho quá trình 3) để học sinh tìm lỗi."
   },
   {
    "phut": 6,
@@ -4394,8 +4374,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do the exercises in the workbook and the Lesson 2 practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (1.3.NC1a, 2.2.NC1a):** hoàn thiện bảng tính dữ liệu thí nghiệm của nhóm (3 lần đo, Δt trung bình, nhận xét trục trặc nếu có) và bảng tính ΔU; gửi lên thư mục/nhóm chung của lớp.",
-       "en": "**Digital product (1.3.NC1a, 2.2.NC1a):** finish your group's spreadsheet of experimental data (3 trials, mean Δt, notes on any problems) and the ΔU table; upload them to the class folder or group."
+       "vi": "**Sản phẩm số:** hoàn thiện bảng tính dữ liệu thí nghiệm của nhóm (3 lần đo, Δt trung bình, nhận xét trục trặc nếu có) và bảng tính ΔU; gửi lên thư mục/nhóm chung của lớp.",
+       "en": "**Digital product:** finish your group's spreadsheet of experimental data (3 trials, mean Δt, notes on any problems) and the ΔU table; upload them to the class folder or group."
       },
       {
        "vi": "**Ý tưởng AI (NLa):** hoàn thiện bảng thiết kế cho một thiết bị gia dụng tiết kiệm năng lượng (đầu vào – mô hình – đầu ra – vai trò con người). Nếu dùng AI để tìm ý tưởng, ghi rõ AI đã giúp phần nào.",
@@ -4444,7 +4424,7 @@ window.BAI_GIANG = {
      "tải lên"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn tập, bài tập SBT, chuẩn bị bài sau). Sản phẩm số đáp ứng 1.3.NC1a, 2.2.NC1a; ý tưởng AI đáp ứng NLa (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn tập, bài tập SBT, chuẩn bị bài sau). Sản phẩm số đáp ứng 1.1.NC1b; ý tưởng AI đáp ứng NLa (Phụ lục I/III)."
   },
   {
    "tieu": {

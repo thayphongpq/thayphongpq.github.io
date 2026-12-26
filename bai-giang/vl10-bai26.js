@@ -651,7 +651,7 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, pair discussion."
     },
     "mucTieu": {
-     "vi": "Thiết lập và phát biểu định luật bảo toàn cơ năng; nêu điều kiện áp dụng, hệ quả ΔW_đ = −ΔW_t; giải bài toán vật rơi tự do. Giải bài tập bảo toàn cơ năng cho vật ném lên, con lắc; tính công của lực ma sát từ độ giảm cơ năng. Kiểm chứng định luật bằng mô phỏng, video thật và thí nghiệm xe lăn – cổng quang; trung thực với số liệu; dựng mô hình lí tưởng trên bảng tính, viết báo cáo nhóm trực tuyến, đánh giá câu trả lời AI (3.1.NC1a, 5.3.NC1a, 2.4.NC1a, NLc, NLd).",
+     "vi": "Thiết lập và phát biểu định luật bảo toàn cơ năng; nêu điều kiện áp dụng, hệ quả ΔW_đ = −ΔW_t; giải bài toán vật rơi tự do. Giải bài tập bảo toàn cơ năng cho vật ném lên, con lắc; tính công của lực ma sát từ độ giảm cơ năng. Kiểm chứng định luật bằng mô phỏng, video thật và thí nghiệm xe lăn – cổng quang; trung thực với số liệu; dựng mô hình lí tưởng trên bảng tính, viết báo cáo nhóm trực tuyến, đánh giá câu trả lời AI (5.3.NC1a, NLc, NLd).",
      "en": "Derive and state the law; give its condition and the result ΔKE = −ΔPE; solve a free-fall problem. Solve conservation problems for a thrown ball and a pendulum; find the work done by friction from the loss in W. Test the law with a simulation, a real video and a cart experiment; be honest with data; build an ideal model in a spreadsheet, write an online group report, judge an AI answer."
     },
     "noiDung": {
@@ -1106,32 +1106,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Phát triển nội dung số: làm slide hoặc báo cáo số trình bày quy trình chế tạo mô hình STEM “Xe thế năng” hoặc con lắc đơn.",
-         "en": "Develop digital content: make slides or a digital report on how you build a STEM model (a gravity-powered car or a simple pendulum)."
-        }
-       ],
-       [
-        {
          "vi": "5.3.NC1a",
          "en": "5.3.NC1a"
         },
         {
-         "vi": "Sử dụng sáng tạo công nghệ số: dùng công cụ số dựng mô hình minh hoạ kiểm chứng định luật bảo toàn cơ năng khi không có ma sát.",
-         "en": "Use digital technology creatively: build a digital model that tests the conservation of mechanical energy with no friction."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Hợp tác qua công nghệ số: cùng nhóm viết báo cáo thí nghiệm “Xe thế năng” trên Google Docs hoặc Padlet.",
-         "en": "Work together with digital tools: write the group report on the gravity-powered car in Google Docs or on Padlet."
+         "vi": "Áp dụng được các công cụ và công nghệ số khác nhau để tạo ra kiến thức cũng như các quy trình và sản phẩm đổi mới. Cụ thể trong bài: HS dùng mô phỏng, lập bảng động năng, thế năng, cơ năng tại 3 vị trí khi không có và khi có ma sát, tự rút ra điều kiện bảo toàn cơ năng (Hoạt động 4, làm tại nhà). Minh chứng: bảng số liệu hai trường hợp kèm ảnh màn hình và kết luận.",
+         "en": "Apply different digital tools and technologies to create knowledge and innovative processes and products."
         }
        ],
        [
@@ -1198,7 +1178,7 @@ window.BAI_GIANG = {
      "mô hình lí tưởng"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, 5.3.NC1a, 2.4.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLc). Thực hiện ở slide 15 (mô phỏng điều chỉnh tham số), slide 16 (thí nghiệm, dự án STEM) và slide 17 (bảng tính, mô hình lí tưởng, kiểm chứng AI)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.3.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLc). Thực hiện ở slide 15 (mô phỏng điều chỉnh tham số), slide 16 (thí nghiệm, dự án STEM) và slide 17 (bảng tính, mô hình lí tưởng, kiểm chứng AI)."
   },
   {
    "phut": 4,
@@ -3049,8 +3029,8 @@ window.BAI_GIANG = {
           "en": "**Compare with real life:** type in the measured Δt, work out v = 0.02 / Δt; add a column `=E2/D2` (E_k/E_p) and draw a chart; comment on the difference from the model. **[NLc]**"
          },
          {
-          "vi": "**Báo cáo nhóm** trên Google Docs hoặc Padlet: mục đích, dụng cụ, quy trình chế tạo (ảnh, slide), bảng số liệu, kết luận; mỗi bạn viết một phần. **[2.4.NC1a, 3.1.NC1a]**",
-          "en": "**Group report** in Google Docs or on Padlet: aim, equipment, how you built the model (photos, slides), data table, conclusion; each member writes one part. **[2.4.NC1a, 3.1.NC1a]**"
+          "vi": "**Báo cáo nhóm** trên Google Docs hoặc Padlet: mục đích, dụng cụ, quy trình chế tạo (ảnh, slide), bảng số liệu, kết luận; mỗi bạn viết một phần. ****",
+          "en": "**Group report** in Google Docs or on Padlet: aim, equipment, how you built the model (photos, slides), data table, conclusion; each member writes one part. ****"
          }
         ],
         "so": true
@@ -3174,7 +3154,7 @@ window.BAI_GIANG = {
      "tỉ lệ"
     ]
    ],
-   "meo": "Theo năng lực số (3.1.NC1a, 5.3.NC1a, 2.4.NC1a), mục tiêu tích hợp AI (thiết lập mô hình lí tưởng không ma sát, điều chỉnh tham số) và khung 3439 NLd, NLc của Phụ lục I/III. Câu trả lời “AI” là mẫu do giáo viên soạn, cài 2 lỗi – không cần mạng. Có mạng: dùng thêm mô phỏng trượt ván (ví dụ PhET “Energy Skate Park”) thay đổi độ cao thả, khối lượng, ma sát. Máy cài tiếng Việt dùng dấu ; trong công thức bảng tính. Kiểm tra: √(2 · 9,8 · 0,2) = 1,9799 ≈ 1,98 m/s."
+   "meo": "Theo năng lực số (5.3.NC1a), mục tiêu tích hợp AI (thiết lập mô hình lí tưởng không ma sát, điều chỉnh tham số) và khung 3439 NLd, NLc của Phụ lục I/III. Câu trả lời “AI” là mẫu do giáo viên soạn, cài 2 lỗi – không cần mạng. Có mạng: dùng thêm mô phỏng trượt ván (ví dụ PhET “Energy Skate Park”) thay đổi độ cao thả, khối lượng, ma sát. Máy cài tiếng Việt dùng dấu; trong công thức bảng tính. Kiểm tra: √(2 · 9,8 · 0,2) = 1,9799 ≈ 1,98 m/s."
   },
   {
    "phut": 6,

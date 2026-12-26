@@ -397,7 +397,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives; raise questions about energy and work with a weightlifter; tell everyday work from mechanical work."
     },
     "noiDung": {
-     "vi": "Mục tiêu, năng lực số 1.1.NC1a, 5.3.NC1a, 4.4.NC1a, AI (NLa, NLc); Phiếu học tập 1: các quá trình truyền, chuyển hoá năng lượng; động tác nào thực hiện công.",
+     "vi": "Mục tiêu, năng lực số 1.1.NC1b, AI (NLa, NLc); Phiếu học tập 1: các quá trình truyền, chuyển hoá năng lượng; động tác nào thực hiện công.",
      "en": "Objectives, digital skills and AI; Worksheet 1: energy changes and which movements do work."
     },
     "sanPham": {
@@ -553,7 +553,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning), visual aids. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu được ví dụ truyền năng lượng bằng cách thực hiện công; nêu điều kiện có công cơ học; phân biệt thực hiện công với truyền nhiệt và với “công” thông thường. Xác định nhu cầu, tìm kiếm và lọc thông tin về năng lượng tái tạo (1.1.NC1a); làm sản phẩm truyền thông số về tiết kiệm năng lượng (4.4.NC1a).",
+     "vi": "Nêu được ví dụ truyền năng lượng bằng cách thực hiện công; nêu điều kiện có công cơ học; phân biệt thực hiện công với truyền nhiệt và với “công” thông thường. Xác định nhu cầu, tìm kiếm và lọc thông tin về năng lượng tái tạo; làm sản phẩm truyền thông số về tiết kiệm năng lượng.",
      "en": "Give examples of transferring energy by doing work; state when mechanical work is done; tell work from heating and from everyday work. Search for and filter information on renewable energy; make a digital poster about saving energy."
     },
     "noiDung": {
@@ -811,7 +811,7 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment."
     },
     "mucTieu": {
-     "vi": "Thiết kế, chế tạo mô hình minh hoạ định luật bảo toàn năng lượng bằng công cụ số (5.3.NC1a), vật liệu tái chế. Hệ thống kiến thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.",
+     "vi": "Thiết kế, chế tạo mô hình minh hoạ định luật bảo toàn năng lượng bằng công cụ số, vật liệu tái chế. Hệ thống kiến thức, từ vựng; kiểm tra nhanh mức độ hiểu bài; giao nhiệm vụ về nhà.",
      "en": "Design and build a model showing energy conservation with digital tools and recycled materials. Sum up knowledge and vocabulary; quick check; give homework."
     },
     "noiDung": {
@@ -1074,32 +1074,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1a",
-         "en": "1.1.NC1a"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Tìm kiếm, lọc dữ liệu về nguồn năng lượng tái tạo và ví dụ thực tế về thực hiện công trên môi trường số.",
-         "en": "Search for and filter data about renewable energy and real examples of doing work online."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng công cụ số để thiết kế mô hình, dự án STEM (xe thế năng) minh hoạ bảo toàn năng lượng.",
-         "en": "Use digital tools to design a model or a STEM project (a gravity-powered car) that shows energy conservation."
-        }
-       ],
-       [
-        {
-         "vi": "4.4.NC1a",
-         "en": "4.4.NC1a"
-        },
-        {
-         "vi": "Làm sản phẩm truyền thông số về cách dùng năng lượng tiết kiệm, hiệu quả; bảo vệ môi trường.",
-         "en": "Make a digital poster or post about saving energy and using it well, to protect the environment."
+         "vi": "Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS xác định từ khoá, tìm được 2 nguồn về máy cơ đơn giản hoặc máy công nghiệp và lấy số liệu để tính công (Hoạt động 4, làm tại nhà). Minh chứng: bảng ghi từ khoá, địa chỉ 2 nguồn và lời giải tính công.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -2395,8 +2375,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Xác định nhu cầu: mỗi nhóm chọn một nguồn (mặt trời, gió, thuỷ điện, sinh khối) – nó chuyển hoá năng lượng thế nào, có thực hiện công không? **[1.1.NC1a]**",
-          "en": "Decide what you need: each group chooses one source (solar, wind, hydro, biomass) – how does it change energy? Does it do work? **[1.1.NC1a]**"
+          "vi": "Xác định nhu cầu: mỗi nhóm chọn một nguồn (mặt trời, gió, thuỷ điện, sinh khối) – nó chuyển hoá năng lượng thế nào, có thực hiện công không? ****",
+          "en": "Decide what you need: each group chooses one source (solar, wind, hydro, biomass) – how does it change energy? Does it do work? ****"
          },
          {
           "vi": "Tìm kiếm bằng từ khoá tiếng Anh và tiếng Việt, ví dụ “how does a wind turbine work”.",
@@ -2407,8 +2387,8 @@ window.BAI_GIANG = {
           "en": "Filter your sources: choose government, university or science websites; write down the site name and date; compare at least two sources."
          },
          {
-          "vi": "Làm một áp phích số hoặc bài đăng ngắn: “3 cách tiết kiệm điện ở nhà” kèm giải thích bằng chuyển hoá năng lượng. **[4.4.NC1a]**",
-          "en": "Make a digital poster or a short post: “3 ways to save electricity at home”, explained with energy changes. **[4.4.NC1a]**"
+          "vi": "Làm một áp phích số hoặc bài đăng ngắn: “3 cách tiết kiệm điện ở nhà” kèm giải thích bằng chuyển hoá năng lượng. ****",
+          "en": "Make a digital poster or a short post: “3 ways to save electricity at home”, explained with energy changes. ****"
          }
         ],
         "so": true
@@ -2504,7 +2484,7 @@ window.BAI_GIANG = {
      "thiên lệch"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.1.NC1a và 4.4.NC1a của Phụ lục I/III; phẩm chất “trách nhiệm với môi trường”. Trên lớp chỉ giao nhiệm vụ và làm câu hỏi chọn nguồn (khoảng 5 phút); tìm kiếm và làm áp phích (Canva, PowerPoint…) làm ở nhà, nộp tuần sau. Không có mạng: dùng phần “Em có biết” trong SGK và tranh vẽ tay."
+   "meo": "Hoạt động theo năng lực số 1.1.NC1b của Phụ lục I/III; phẩm chất “trách nhiệm với môi trường”. Trên lớp chỉ giao nhiệm vụ và làm câu hỏi chọn nguồn (khoảng 5 phút); tìm kiếm và làm áp phích (Canva, PowerPoint…) làm ở nhà, nộp tuần sau. Không có mạng: dùng phần “Em có biết” trong SGK và tranh vẽ tay."
   },
   {
    "phut": 6,
@@ -3737,8 +3717,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Thiết kế bản vẽ bằng phần mềm (PowerPoint, Tinkercad…) hoặc giấy; ghi kích thước. **[5.3.NC1a]**",
-          "en": "Draw your design with software (PowerPoint, Tinkercad…) or on paper; write the sizes. **[5.3.NC1a]**"
+          "vi": "Thiết kế bản vẽ bằng phần mềm (PowerPoint, Tinkercad…) hoặc giấy; ghi kích thước. ****",
+          "en": "Draw your design with software (PowerPoint, Tinkercad…) or on paper; write the sizes. ****"
          },
          {
           "vi": "Chế tạo từ vật liệu tái chế: hộp sữa, ống hút, nắp chai, que xiên.",
@@ -3834,7 +3814,7 @@ window.BAI_GIANG = {
      "dự án"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ. — Theo Phụ lục I (năng lực: dự án STEM “Xe thế năng” minh hoạ bảo toàn năng lượng; năng lực số 5.3.NC1a). Trên lớp chỉ giao nhiệm vụ 3 phút; sản phẩm báo cáo sau Bài 27. Thế năng học kĩ ở Bài 25 – ở đây chỉ nêu ý. Nhắc an toàn khi dùng dao, keo nến."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ. — Theo Phụ lục I (năng lực: dự án STEM “Xe thế năng” minh hoạ bảo toàn năng lượng, năng lực số 1.1.NC1b). Trên lớp chỉ giao nhiệm vụ 3 phút; sản phẩm báo cáo sau Bài 27. Thế năng học kĩ ở Bài 25 – ở đây chỉ nêu ý. Nhắc an toàn khi dùng dao, keo nến."
   },
   {
    "phut": 3,

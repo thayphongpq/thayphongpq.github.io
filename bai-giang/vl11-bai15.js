@@ -487,7 +487,7 @@ window.BAI_GIANG = {
      "en": "Group discussion, problem solving"
     },
     "mucTieu": {
-     "vi": "Nhắc lại điều kiện có sóng dừng trong ống một đầu kín, một đầu hở; nhận ra d = λ/2 giữa hai vị trí cộng hưởng liên tiếp. Liệt kê được dụng cụ; biết cách dùng máy phát tần số; thiết kế được phương án đo tốc độ truyền âm; trả lời 3 câu hỏi SGK (5.2.NC1b). Nắm được 3 bước tiến hành, cách xác định vị trí âm to nhất và quy tắc an toàn, bảo quản thiết bị.",
+     "vi": "Nhắc lại điều kiện có sóng dừng trong ống một đầu kín, một đầu hở; nhận ra d = λ/2 giữa hai vị trí cộng hưởng liên tiếp. Liệt kê được dụng cụ; biết cách dùng máy phát tần số; thiết kế được phương án đo tốc độ truyền âm; trả lời 3 câu hỏi SGK. Nắm được 3 bước tiến hành, cách xác định vị trí âm to nhất và quy tắc an toàn, bảo quản thiết bị.",
      "en": "Recall the condition for a standing wave in a tube closed at one end; see that two successive resonance positions are λ/2 apart. List the apparatus; know how to use the signal generator; design a method to measure the speed of sound; answer the 3 textbook questions. Know the 3 steps, how to find the loudest position, and the safety and care rules."
     },
     "noiDung": {
@@ -593,7 +593,7 @@ window.BAI_GIANG = {
      "en": "Group practical or station rotation"
     },
     "mucTieu": {
-     "vi": "Lắp ráp, vận hành bộ thí nghiệm, đo l₁, l₂ mỗi vị trí 3 lần, ghi số liệu trung thực (1.3.NC1a, 5.1.NC1a).",
+     "vi": "Lắp ráp, vận hành bộ thí nghiệm, đo l₁, l₂ mỗi vị trí 3 lần, ghi số liệu trung thực.",
      "en": "Set up and run the apparatus, measure l₁ and l₂ three times each, record data honestly."
     },
     "noiDung": {
@@ -667,7 +667,7 @@ window.BAI_GIANG = {
      "en": "Calculating in groups, comparing results"
     },
     "mucTieu": {
-     "vi": "Tính được l̄₁, l̄₂, d, v̄ và sai số; ghi v = v̄ ± Δv; giải thích vì sao dùng l₂ − l₁; hoàn thành báo cáo. Tổ chức số liệu trên bảng tính (1.3.NC1a); xử lí sự cố kĩ thuật (5.1.NC1a); dùng ứng dụng phát tần số (5.2.NC1b); trình bày quy trình micro → thời gian trễ → vận tốc, kiểm thử tham số khoảng cách (NLc, NLd).",
+     "vi": "Tính được l̄₁, l̄₂, d, v̄ và sai số; ghi v = v̄ ± Δv; giải thích vì sao dùng l₂ − l₁; hoàn thành báo cáo. Tổ chức số liệu trên bảng tính; xử lí sự cố kĩ thuật; dùng ứng dụng phát tần số; trình bày quy trình micro → thời gian trễ → vận tốc, kiểm thử tham số khoảng cách (NLc, NLd).",
      "en": "Calculate l̄₁, l̄₂, d, v̄ and the uncertainty; write v = v̄ ± Δv; explain why l₂ − l₁ is used; complete the lab report. Organise data in a spreadsheet; fix technical problems; use tone-generator apps; describe the process microphone → time delay → speed and test the distance setting (NLc, NLd)."
     },
     "noiDung": {
@@ -1075,32 +1075,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "3.1.NC1b",
+         "en": "3.1.NC1b"
         },
         {
-         "vi": "Tổ chức, lưu trữ số liệu (tần số, chiều dài cột khí, bước sóng) trên bảng tính hoặc bảng giấy để tính tốc độ truyền âm một cách hệ thống.",
-         "en": "Organise and save the data (frequency, air-column lengths, wavelength) in a spreadsheet or a paper table to calculate the speed of sound step by step."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Nhận ra vấn đề kĩ thuật khi vận hành thiết bị (tiếng ồn, loa rè, máy phát tần số không ổn định, pit-tông kẹt) và tìm cách khắc phục.",
-         "en": "Spot technical problems with the equipment (noise, a buzzing loudspeaker, an unstable signal generator, a stuck piston) and fix them."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng thiết bị thực hành hiện đại, ứng dụng phát tần số và bảng tính để thu thập số liệu, tính sai số thay cho cách làm thủ công.",
-         "en": "Use modern lab equipment, tone-generator apps and spreadsheets to collect data and calculate errors instead of doing it by hand."
+         "vi": "Chỉ ra được những cách thể hiện bản thân thông qua việc tạo ra các phương tiện số. Cụ thể trong bài: HS tự chọn cách trình bày kết quả của mình (bảng số liệu, đồ thị, chú thích) để tạo 1 sản phẩm số về tốc độ truyền âm đo ở nhiều tần số và giải thích được vì sao chọn cách đó; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show ways to express yourself by creating digital media."
         }
        ],
        [
@@ -1167,7 +1147,7 @@ window.BAI_GIANG = {
      "thuật toán"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Bài 15 trong Phụ lục III. Hoạt động cụ thể: slide 9 (5.2.NC1b – ứng dụng phát tần số), slide 14, 19 (1.3.NC1a, 5.1.NC1a), slide 20 (NLc, NLd – làm được trên giấy khi không có mạng). 3,4/340 = 0,01 s."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Bài 15 trong Phụ lục III. Hoạt động cụ thể: slide 9 (3.1.NC1b – ứng dụng phát tần số), slide 14, 19, slide 20 (NLc, NLd – làm được trên giấy khi không có mạng). 3,4/340 = 0,01 s."
   },
   {
    "phut": 4,
@@ -1864,7 +1844,7 @@ window.BAI_GIANG = {
           "en": "A **tuning fork** of known frequency (e.g. 440 Hz, 512 Hz) and a rubber mallet: strike it gently and hold a prong close to the mouth of the tube."
          },
          {
-          "vi": "**Phần mềm phát tần số** trên điện thoại hoặc máy tính thay cho máy phát tần số (5.2.NC1b).",
+          "vi": "**Phần mềm phát tần số** trên điện thoại hoặc máy tính thay cho máy phát tần số.",
           "en": "A **tone-generator app** on a phone or computer instead of the signal generator."
          }
         ]
@@ -1957,7 +1937,7 @@ window.BAI_GIANG = {
      "ứng dụng phát tần số"
     ]
    ],
-   "meo": "PowerPoint của thầy (slide II): “Có thể sử dụng âm thoa thay cho loa”; SGK trang 59: “Có thể sử dụng một số phần mềm trên điện thoại hay máy tính để thay thế cho máy phát tần số” – năng lực số 5.2.NC1b. Thao tác vặn biên độ về nhỏ nhất là quy tắc an toàn chung với loa (soạn thêm); tên núm có thể khác theo máy của trường (AMPL/LEVEL, FREQ). Đã tính lại: 340/512 = 0,664 m → d ≈ 33,2 cm. Nếu dùng âm thoa 440 Hz: λ ≈ 0,773 m, l₂ ≈ 3λ/4 ≈ 58 cm < 66 cm – vẫn đo được 2 vị trí."
+   "meo": "PowerPoint của thầy (slide II): “Có thể sử dụng âm thoa thay cho loa”; SGK trang 59: “Có thể sử dụng một số phần mềm trên điện thoại hay máy tính để thay thế cho máy phát tần số” – năng lực số 3.1.NC1b. Thao tác vặn biên độ về nhỏ nhất là quy tắc an toàn chung với loa (soạn thêm); tên núm có thể khác theo máy của trường (AMPL/LEVEL, FREQ). Đã tính lại: 340/512 = 0,664 m → d ≈ 33,2 cm. Nếu dùng âm thoa 440 Hz: λ ≈ 0,773 m, l₂ ≈ 3λ/4 ≈ 58 cm < 66 cm – vẫn đo được 2 vị trí."
   },
   {
    "phut": 6,
@@ -2166,7 +2146,7 @@ window.BAI_GIANG = {
      "khoảng cách"
     ]
    ],
-   "meo": "Đáp án 3 câu hỏi SGK theo trang tóm tắt (mục II, câu hỏi tự kiểm tra 1, 2, 3). Câu hỏi nhanh theo câu tự kiểm tra 3 của trang tóm tắt: 2 · 0,39 · 440 = 343,2 m/s. Nhấn mạnh: phương pháp đo gián tiếp – đo độ dài và tần số thay cho đo thời gian (5.2.NC1b: chọn giải pháp đo chính xác hơn)."
+   "meo": "Đáp án 3 câu hỏi SGK theo trang tóm tắt (mục II, câu hỏi tự kiểm tra 1, 2, 3). Câu hỏi nhanh theo câu tự kiểm tra 3 của trang tóm tắt: 2 · 0,39 · 440 = 343,2 m/s. Nhấn mạnh: phương pháp đo gián tiếp – đo độ dài và tần số thay cho đo thời gian (3.1.NC1b: chọn giải pháp đo chính xác hơn)."
   },
   {
    "phut": 5,
@@ -2583,7 +2563,7 @@ window.BAI_GIANG = {
      "bảng số liệu"
     ]
    ],
-   "meo": "Theo Bảng 15.1 SGK (chiều dài cột không khí khi âm to nhất (mm); Lần 1, 2, 3; Giá trị trung bình; Sai số; dòng “Tần số nguồn âm f = … ± … Hz”) và slide “IV. Kết quả thí nghiệm” trong PowerPoint của thầy. Năng lực số 1.3.NC1a: khuyến khích nhập số liệu vào bảng tính ngay (slide 19); 5.1.NC1a: ghi sự cố. Ồn là khó khăn lớn nhất của bài: các nhóm thay nhau nghe, hoặc đo lần lượt từng nhóm; có thể áp tai gần miệng ống."
+   "meo": "Theo Bảng 15.1 SGK (chiều dài cột không khí khi âm to nhất (mm); Lần 1, 2, 3; Giá trị trung bình; Sai số; dòng “Tần số nguồn âm f = … ± … Hz”) và slide “IV. Kết quả thí nghiệm” trong PowerPoint của thầy. Năng lực số 3.1.NC1b: khuyến khích nhập số liệu vào bảng tính ngay (slide 19); 3.1.NC1b: ghi sự cố. Ồn là khó khăn lớn nhất của bài: các nhóm thay nhau nghe, hoặc đo lần lượt từng nhóm; có thể áp tai gần miệng ống."
   },
   {
    "phut": 4,
@@ -3095,8 +3075,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**1.3.NC1a – Bảng tính** (hoặc kẻ trên giấy nếu không có máy); hàng 2–4: lần 1–3, hàng 5: trung bình; f = 500 Hz:",
-         "en": "**1.3.NC1a – Spreadsheet** (or a paper table if there is no computer); rows 2–4: trials 1–3, row 5: mean; f = 500 Hz:"
+         "vi": "**3.1.NC1b – Bảng tính** (hoặc kẻ trên giấy nếu không có máy); hàng 2–4: lần 1–3, hàng 5: trung bình; f = 500 Hz:",
+         "en": "**3.1.NC1b – Spreadsheet** (or a paper table if there is no computer); rows 2–4: trials 1–3, row 5: mean; f = 500 Hz:"
         }
        },
        {
@@ -3175,8 +3155,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**5.1.NC1a – Sự cố thường gặp:**",
-         "en": "**5.1.NC1a – Common problems:**"
+         "vi": "**3.1.NC1b – Sự cố thường gặp:**",
+         "en": "**3.1.NC1b – Common problems:**"
         }
        },
        {
@@ -3256,7 +3236,7 @@ window.BAI_GIANG = {
      "xử lí sự cố"
     ]
    ],
-   "meo": "Hoạt động năng lực số theo Phụ lục III Bài 15: 1.3.NC1a (tổ chức, lưu trữ, truy xuất số liệu tần số, bước sóng), 5.1.NC1a (nhiễu âm, lỗi máy phát tần số). Làm được khi không có mạng: bảng tính offline (Excel, LibreOffice) hoặc kẻ bảng giấy cùng cột. Đã tính lại: điều kiện có 2 vị trí trong ống 0,66 m: 3λ/4 ≤ 0,66 m ⇒ λ ≤ 0,88 m ⇒ f ≥ 340/0,88 ≈ 386 Hz; ở 250 Hz: λ = 1,36 m, 3λ/4 = 1,02 m. Hàng 1 bảng tính dùng số liệu mẫu slide 16 (0,168 m; 0,510 m → d = 0,342 m, v = 342 m/s)."
+   "meo": "Hoạt động năng lực số theo Phụ lục III Bài 15: 3.1.NC1b (tổ chức, lưu trữ, truy xuất số liệu tần số, bước sóng; nhiễu âm, lỗi máy phát tần số). Làm được khi không có mạng: bảng tính offline (Excel, LibreOffice) hoặc kẻ bảng giấy cùng cột. Đã tính lại: điều kiện có 2 vị trí trong ống 0,66 m: 3λ/4 ≤ 0,66 m ⇒ λ ≤ 0,88 m ⇒ f ≥ 340/0,88 ≈ 386 Hz; ở 250 Hz: λ = 1,36 m, 3λ/4 = 1,02 m. Hàng 1 bảng tính dùng số liệu mẫu slide 16 (0,168 m; 0,510 m → d = 0,342 m, v = 342 m/s)."
   },
   {
    "phut": 3,

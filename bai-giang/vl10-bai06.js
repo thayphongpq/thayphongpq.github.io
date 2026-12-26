@@ -739,7 +739,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tính giá trị trung bình, sai số tuyệt đối, sai số tỉ đối, viết kết quả v = v̄ ± Δv; nêu nguyên nhân sai số và cách khắc phục sự cố. Tổ chức, lưu trữ, truy xuất số liệu bằng bảng tính (1.3.NC1a, 5.2.NC1b); mô tả hệ thống đo tự động đầu vào – xử lí – đầu ra và quy trình thu thập – xử lí – đánh giá như phát triển công cụ AI (NLc, NLd). Củng cố cách chọn MODE, công thức v = s/t, v = d/t, cách tính sai số; luyện nói tiếng Anh.",
+     "vi": "Tính giá trị trung bình, sai số tuyệt đối, sai số tỉ đối, viết kết quả v = v̄ ± Δv; nêu nguyên nhân sai số và cách khắc phục sự cố. Tổ chức, lưu trữ, truy xuất số liệu bằng bảng tính; mô tả hệ thống đo tự động đầu vào – xử lí – đầu ra và quy trình thu thập – xử lí – đánh giá như phát triển công cụ AI (NLc, NLd). Củng cố cách chọn MODE, công thức v = s/t, v = d/t, cách tính sai số; luyện nói tiếng Anh.",
      "en": "Find the mean, absolute and relative errors; write v = v̄ ± Δv; give causes of error and fixes. Organise and store data in a spreadsheet; describe an automatic measuring system and the collect–process–evaluate steps of AI. Practise choosing the MODE, v = s/t, v = d/t and errors; practise English."
     },
     "noiDung": {
@@ -1084,32 +1084,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Quản lí dữ liệu: tổ chức, lưu trữ, truy xuất có hệ thống số liệu đọc từ đồng hồ hiện số.",
-         "en": "Manage data: organise, store and find again the readings from the digital timer."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Giải quyết vấn đề kĩ thuật: phát hiện, xử lí sự cố khi vận hành cổng quang điện, thước cặp để đo chính xác.",
-         "en": "Solve technical problems: find and fix problems with photogates and calipers to measure accurately."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng đồng hồ hiện số thay cho bấm giây thủ công để giảm sai số.",
-         "en": "Use a digital timer instead of a hand stopwatch to reduce errors."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS nhập số liệu đo được trên lớp vào bảng tính, dùng công thức tính tốc độ và sai số (Hoạt động 4, làm tại nhà). Minh chứng: báo cáo thực hành kèm bảng tính (hoặc bản in).",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -2063,8 +2043,8 @@ window.BAI_GIANG = {
        "en": "**Method 1:** a straight track with a scale; time with a **stopwatch**."
       },
       {
-       "vi": "**Phương án 2:** dùng **đồng hồ đo thời gian hiện số** với cổng quang điện. **[5.2.NC1b]**",
-       "en": "**Method 2:** use a **digital timer** with photogates. **[5.2.NC1b]**"
+       "vi": "**Phương án 2:** dùng **đồng hồ đo thời gian hiện số** với cổng quang điện. ****",
+       "en": "**Method 2:** use a **digital timer** with photogates. ****"
       }
      ]
     },
@@ -2157,7 +2137,7 @@ window.BAI_GIANG = {
      "đắt"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy, slide “Thiết kế các phương án đo tốc độ và so sánh ưu, nhược điểm” (đáp án bảng giữ đúng PowerPoint; ý “thiết bị cồng kềnh” lấy từ phiếu học tập câu 2). Gắn năng lực số 5.2.NC1b: đồng hồ hiện số là giải pháp công nghệ thay bấm giây thủ công."
+   "meo": "Theo PowerPoint của thầy, slide “Thiết kế các phương án đo tốc độ và so sánh ưu, nhược điểm” (đáp án bảng giữ đúng PowerPoint; ý “thiết bị cồng kềnh” lấy từ phiếu học tập câu 2). Gắn năng lực số 1.3.NC1b: đồng hồ hiện số là giải pháp công nghệ thay bấm giây thủ công."
   },
   {
    "phut": 6,
@@ -3173,8 +3153,8 @@ window.BAI_GIANG = {
        },
        {
         "p": {
-         "vi": "**[5.1.NC1a]**",
-         "en": "**[5.1.NC1a]**"
+         "vi": "****",
+         "en": "****"
         }
        }
       ]
@@ -3221,7 +3201,7 @@ window.BAI_GIANG = {
      "dây nối"
     ]
    ],
-   "meo": "Câu 5, 6 theo PowerPoint của thầy (sai số do dụng cụ đo thời gian, đo quãng đường; giảm sai số: đo nhiều lần, cẩn thận, cải tiến bộ thí nghiệm; MODE A ↔ B và MODE B – ở đây ghi “A hoặc B” vì tuỳ cổng nối ổ nào). Bảng xử lí sự cố bổ sung theo năng lực số 5.1.NC1a của Phụ lục I/III."
+   "meo": "Câu 5, 6 theo PowerPoint của thầy (sai số do dụng cụ đo thời gian, đo quãng đường; giảm sai số: đo nhiều lần, cẩn thận, cải tiến bộ thí nghiệm; MODE A ↔ B và MODE B – ở đây ghi “A hoặc B” vì tuỳ cổng nối ổ nào). Bảng xử lí sự cố bổ sung theo năng lực số 1.3.NC1b của Phụ lục I/III."
   },
   {
    "phut": 4,
@@ -3240,8 +3220,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Tạo tệp bảng tính, đặt tên rõ ràng: `Lop10A1_Nhom2_Bai6_v1`. Mỗi trang tính một phương án (Bảng 6.1, Bảng 6.2). **[1.3.NC1a]**",
-          "en": "Make a spreadsheet file with a clear name: `Class10A1_Group2_L6_v1`. One sheet per method (Table 6.1, Table 6.2). **[1.3.NC1a]**"
+          "vi": "Tạo tệp bảng tính, đặt tên rõ ràng: `Lop10A1_Nhom2_Bai6_v1`. Mỗi trang tính một phương án (Bảng 6.1, Bảng 6.2). ****",
+          "en": "Make a spreadsheet file with a clear name: `Class10A1_Group2_L6_v1`. One sheet per method (Table 6.1, Table 6.2). ****"
          },
          {
           "vi": "Nhập t₁, t₂, t₃ vào B2:B4. Trung bình: `=AVERAGE(B2:B4)`; sai số từng lần: `=ABS($B$5-B2)`.",
@@ -3252,8 +3232,8 @@ window.BAI_GIANG = {
           "en": "Speed: `=0.5/B5`; put units in the column headings: t (s), v (m/s)."
          },
          {
-          "vi": "Lưu tệp vào thư mục chung của lớp; không sửa số liệu gốc, chỉ thêm phiên bản mới (v2, v3…). **[5.2.NC1b]**",
-          "en": "Save the file in the class folder; never change raw data – add a new version (v2, v3…). **[5.2.NC1b]**"
+          "vi": "Lưu tệp vào thư mục chung của lớp; không sửa số liệu gốc, chỉ thêm phiên bản mới (v2, v3…). ****",
+          "en": "Save the file in the class folder; never change raw data – add a new version (v2, v3…). ****"
          }
         ],
         "so": true
@@ -3404,7 +3384,7 @@ window.BAI_GIANG = {
      "phiên bản"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.3.NC1a (tổ chức, lưu trữ, truy xuất dữ liệu từ đồng hồ hiện số) và 5.2.NC1b của Phụ lục I/III, gắn với phẩm chất trung thực khi ghi số liệu. Không có máy tính: kẻ bảng trên giấy, tính bằng máy tính cầm tay; nhập bảng tính ở nhà. Hàm AVERAGE, ABS có trong Excel và Google Trang tính; B5 là ô trung bình."
+   "meo": "Hoạt động theo năng lực số 1.3.NC1b (tổ chức, lưu trữ, truy xuất dữ liệu từ đồng hồ hiện số) và 1.3.NC1b của Phụ lục I/III, gắn với phẩm chất trung thực khi ghi số liệu. Không có máy tính: kẻ bảng trên giấy, tính bằng máy tính cầm tay; nhập bảng tính ở nhà. Hàm AVERAGE, ABS có trong Excel và Google Trang tính; B5 là ô trung bình."
   },
   {
    "phut": 4,

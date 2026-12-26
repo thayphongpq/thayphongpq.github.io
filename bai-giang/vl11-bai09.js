@@ -406,7 +406,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; raise the question of how water waves and sound waves are alike and different; review λ, A and T from Lesson 8."
     },
     "noiDung": {
-     "vi": "Chia nhóm, luật chơi (đúng +2, chưa chính xác +1); mục tiêu; năng lực số 1.2.NC1b, 5.1.NC1a, 2.4.NC1a, AI NLa, NLc; bảng 8 từ vựng của Bộ; câu hỏi khởi động SGK tr.37; quan sát sóng trên dây, lò xo, nút bấc; ô chữ 4 hàng, từ khoá WAVE.",
+     "vi": "Chia nhóm, luật chơi (đúng +2, chưa chính xác +1); mục tiêu; năng lực số 1.1.NC1b, AI NLa, NLc; bảng 8 từ vựng của Bộ; câu hỏi khởi động SGK tr.37; quan sát sóng trên dây, lò xo, nút bấc; ô chữ 4 hàng, từ khoá WAVE.",
      "en": "Groups and game rules (correct +2, good try +1); objectives; digital skills and AI goals; the 8-word vocabulary list; the warm-up question on page 37; watching waves on a rope, a spring and a cork; a 4-row crossword with the keyword WAVE."
     },
     "sanPham": {
@@ -484,8 +484,8 @@ window.BAI_GIANG = {
      "en": "Observation, group comparison tables"
     },
     "mucTieu": {
-     "vi": "Nêu được định nghĩa sóng ngang; chỉ ra phương dao động, phương truyền trên hình; nêu ví dụ và môi trường truyền của sóng ngang. Nêu được định nghĩa sóng dọc, vùng nén – dãn; so sánh được sóng dọc và sóng ngang; biết sóng cơ không truyền trong chân không. Đánh giá dữ liệu đa phương tiện (1.2.NC1b) để phân biệt sóng ngang, sóng dọc; xử lí sự cố kĩ thuật khi dùng mô phỏng, video (5.1.NC1a).",
-     "en": "Define a transverse wave; point out the directions of oscillation and travel in a figure; give examples and the media of transverse waves. Define a longitudinal wave, compressions and rarefactions; compare longitudinal and transverse waves; know that mechanical waves cannot travel through a vacuum. Judge multimedia data (1.2.NC1b) to tell transverse and longitudinal waves apart; fix technical problems with the simulation or video (5.1.NC1a)."
+     "vi": "Nêu được định nghĩa sóng ngang; chỉ ra phương dao động, phương truyền trên hình; nêu ví dụ và môi trường truyền của sóng ngang. Nêu được định nghĩa sóng dọc, vùng nén – dãn; so sánh được sóng dọc và sóng ngang; biết sóng cơ không truyền trong chân không. Đánh giá dữ liệu đa phương tiện để phân biệt sóng ngang, sóng dọc; xử lí sự cố kĩ thuật khi dùng mô phỏng, video.",
+     "en": "Define a transverse wave; point out the directions of oscillation and travel in a figure; give examples and the media of transverse waves. Define a longitudinal wave, compressions and rarefactions; compare longitudinal and transverse waves; know that mechanical waves cannot travel through a vacuum. Judge multimedia data to tell transverse and longitudinal waves apart; fix technical problems with the simulation or video."
     },
     "noiDung": {
      "vi": "Thí nghiệm Hình 8.1; định nghĩa sóng ngang; Hình 9.1 vẽ lại và câu hỏi SGK tr.37; ví dụ; sóng ngang truyền trong chất rắn và trên bề mặt chất lỏng; làn sóng người. Thí nghiệm lò xo ống (SGK tr.38), Hình 9.2 vẽ lại; định nghĩa sóng dọc; bảng so sánh (phương dao động, hình dạng, môi trường, ví dụ, điểm giống); câu hỏi nhà du hành trên Mặt Trăng. PhET Waves Intro (màn hình Nước – nhìn từ bên; Âm thanh – hiển thị hạt); video thí nghiệm lò xo ống thật.",
@@ -594,8 +594,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; true/false exercise"
     },
     "mucTieu": {
-     "vi": "Vận dụng λ = v/f; xác định số bước sóng trên hình; hiểu quy trình AI cảnh báo động đất dựa vào sóng P (dọc), S (ngang), đánh giá rủi ro (NLa, NLc); cộng tác số (2.4.NC1a); củng cố kiến thức qua trò chơi.",
-     "en": "Apply λ = v/f; count wavelengths in a picture; understand how AI earthquake warnings use P (longitudinal) and S (transverse) waves and judge the risks (NLa, NLc); collaborate digitally (2.4.NC1a); review through games."
+     "vi": "Vận dụng λ = v/f; xác định số bước sóng trên hình; hiểu quy trình AI cảnh báo động đất dựa vào sóng P (dọc), S (ngang), đánh giá rủi ro (NLa, NLc); cộng tác số; củng cố kiến thức qua trò chơi.",
+     "en": "Apply λ = v/f; count wavelengths in a picture; understand how AI earthquake warnings use P (longitudinal) and S (transverse) waves and judge the risks (NLa, NLc); collaborate digitally; review through games."
     },
     "noiDung": {
      "vi": "Luyện tập 1, 2 SGK tr.40 (1,5λ, điểm Z; λmin ≈ 2,1 cm); bài toán động đất 168 km, thảo luận báo động nhầm và quyền riêng tư; hộp quà 8 ô (3 câu trắc nghiệm của PPT); đúng/sai 6 câu.",
@@ -762,8 +762,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Vận dụng λ = v/f; xác định số bước sóng trên hình; hiểu quy trình AI cảnh báo động đất dựa vào sóng P (dọc), S (ngang), đánh giá rủi ro (NLa, NLc); cộng tác số (2.4.NC1a); củng cố kiến thức qua trò chơi.",
-     "en": "Apply λ = v/f; count wavelengths in a picture; understand how AI earthquake warnings use P (longitudinal) and S (transverse) waves and judge the risks (NLa, NLc); collaborate digitally (2.4.NC1a); review through games."
+     "vi": "Vận dụng λ = v/f; xác định số bước sóng trên hình; hiểu quy trình AI cảnh báo động đất dựa vào sóng P (dọc), S (ngang), đánh giá rủi ro (NLa, NLc); cộng tác số; củng cố kiến thức qua trò chơi.",
+     "en": "Apply λ = v/f; count wavelengths in a picture; understand how AI earthquake warnings use P (longitudinal) and S (transverse) waves and judge the risks (NLa, NLc); collaborate digitally; review through games."
     },
     "noiDung": {
      "vi": "Luyện tập 1, 2 SGK tr.40 (1,5λ, điểm Z; λmin ≈ 2,1 cm); bài toán động đất 168 km, thảo luận báo động nhầm và quyền riêng tư; hộp quà 8 ô (3 câu trắc nghiệm của PPT); đúng/sai 6 câu.",
@@ -1083,32 +1083,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Đánh giá dữ liệu đa phương tiện (hình, mô phỏng, video) về chuyển động của phần tử môi trường để so sánh sóng dọc và sóng ngang.",
-         "en": "Judge multimedia data (pictures, a simulation, a video) about how particles move to compare longitudinal and transverse waves."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Xử lí sự cố kĩ thuật khi dùng mô phỏng, video, ứng dụng dao động kí (không tải được, tín hiệu nhiễu, sai thang đo).",
-         "en": "Fix technical problems with the simulation, the video or an oscilloscope app (not loading, noisy signal, wrong scale)."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác số (Google Docs, Padlet) để nhóm cùng lập bảng so sánh và sưu tầm ví dụ sóng.",
-         "en": "Suggest online tools (Google Docs, Padlet) for the group to build the comparison table and collect examples of waves together."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS dùng ít nhất 2 cách tìm (từ khoá cụ thể, thêm từ khoá, đặt cụm từ trong ngoặc kép, lọc theo thời gian) để tìm được 2 nguồn về năng lượng của sóng và ghi lại từ khoá nào cho kết quả tốt hơn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1175,7 +1155,7 @@ window.BAI_GIANG = {
      "cảnh báo sớm"
     ]
    ],
-   "meo": "Bảng theo đúng mã năng lực số và khung 3439 (NLa, NLc) của Phụ lục III, Bài 9. Mô tả 5.1.NC1a, 2.4.NC1a trong phụ lục nói về “máy dao động kí, đo tần số sóng âm” (giống Bài 10) → bài giảng áp dụng ở hoạt động dao động kí (slide 17), góc thí nghiệm (slide 11) và làm việc nhóm. Hoạt động cụ thể: slide 11 (1.2, 5.1), slide 18 (NLa, NLc, 2.4)."
+   "meo": "Bảng theo đúng mã năng lực số và khung 3439 (NLa, NLc) của Phụ lục III, Bài 9. Mô tả 1.1.NC1b trong phụ lục nói về “máy dao động kí, đo tần số sóng âm” (giống Bài 10) → bài giảng áp dụng ở hoạt động dao động kí (slide 17), góc thí nghiệm (slide 11) và làm việc nhóm. Hoạt động cụ thể: slide 11 (1.2, 5.1), slide 18 (NLa, NLc, 2.4)."
   },
   {
    "phut": 4,
@@ -2174,7 +2154,7 @@ window.BAI_GIANG = {
      "lò xo ống (đồ chơi)"
     ]
    ],
-   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm) – thay video khởi động không đọc được trong PPT. Năng lực số 1.2.NC1b: đánh giá dữ liệu đa phương tiện (mô phỏng có phải hình ảnh thật không? hạt được phóng to, chậm lại), 5.1.NC1a: xử lí sự cố tải mô phỏng/video. Video là kênh cá nhân – thầy xem trước để chọn đoạn chiếu. Thiếu giờ: chỉ chiếu video 1–2 phút."
+   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm) – thay video khởi động không đọc được trong PPT. Năng lực số 1.1.NC1b: đánh giá dữ liệu đa phương tiện (mô phỏng có phải hình ảnh thật không? hạt được phóng to, chậm lại), 1.1.NC1b: xử lí sự cố tải mô phỏng/video. Video là kênh cá nhân – thầy xem trước để chọn đoạn chiếu. Thiếu giờ: chỉ chiếu video 1–2 phút."
   },
   {
    "phut": 4,
@@ -2864,7 +2844,7 @@ window.BAI_GIANG = {
      "mi-li-giây"
     ]
    ],
-   "meo": "Theo hoạt động Hình 9.4 SGK tr.39 (5 đồ thị a–e; chữ OCR không lấy được hình) → bài giảng vẽ 4 đồ thị minh hoạ với số liệu riêng: a (T = 2 ms, f = 500 Hz), b (to hơn, cùng f), c (T = 4 ms, f = 250 Hz, cùng biên độ), d (nhỏ hơn, cùng f). Đáp án: a) T = 0,002 s; b; c; d. Thầy có thể chiếu thêm Hình 9.4 SGK để học sinh làm đúng câu hỏi trong sách. Năng lực số 5.1.NC1a: nếu dùng ứng dụng dao động kí trên điện thoại, cho học sinh chỉnh thang thời gian khi tín hiệu nhiễu hoặc quá dày."
+   "meo": "Theo hoạt động Hình 9.4 SGK tr.39 (5 đồ thị a–e; chữ OCR không lấy được hình) → bài giảng vẽ 4 đồ thị minh hoạ với số liệu riêng: a (T = 2 ms, f = 500 Hz), b (to hơn, cùng f), c (T = 4 ms, f = 250 Hz, cùng biên độ), d (nhỏ hơn, cùng f). Đáp án: a) T = 0,002 s; b; c; d. Thầy có thể chiếu thêm Hình 9.4 SGK để học sinh làm đúng câu hỏi trong sách. Năng lực số 1.1.NC1b: nếu dùng ứng dụng dao động kí trên điện thoại, cho học sinh chỉnh thang thời gian khi tín hiệu nhiễu hoặc quá dày."
   },
   {
    "phut": 5,
@@ -2989,7 +2969,7 @@ window.BAI_GIANG = {
      "quyền riêng tư"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp — Hoạt động năng lực số & AI theo Phụ lục III Bài 9: mục tiêu AI (hệ thống giám sát, cảnh báo sóng địa chấn, sóng thần), NLa (tính mạng con người, quyền riêng tư khi thu thập dữ liệu), NLc (AI xử lí dữ liệu trạm quan trắc phân biệt loại sóng, dự báo; đánh giá độ chính xác); 2.4.NC1a: chia sẻ kết quả nhóm trên Padlet/Google Docs (hoặc giấy A0 nếu không có mạng). Làm được không cần mạng. Tốc độ 6,0 và 3,5 km/s là giá trị tròn số minh hoạ; d = 20/(1/3,5 − 1/6,0) = 168,0 km (đã tính lại). Thêm ý mở rộng: sóng S (ngang) không truyền qua lõi ngoài lỏng của Trái Đất – phù hợp với bảng môi trường truyền ở slide 10."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp — Hoạt động năng lực số & AI theo Phụ lục III Bài 9: mục tiêu AI (hệ thống giám sát, cảnh báo sóng địa chấn, sóng thần), NLa (tính mạng con người, quyền riêng tư khi thu thập dữ liệu), NLc (AI xử lí dữ liệu trạm quan trắc phân biệt loại sóng, dự báo; đánh giá độ chính xác); 1.1.NC1b: chia sẻ kết quả nhóm trên Padlet/Google Docs (hoặc giấy A0 nếu không có mạng). Làm được không cần mạng. Tốc độ 6,0 và 3,5 km/s là giá trị tròn số minh hoạ; d = 20/(1/3,5 − 1/6,0) = 168,0 km (đã tính lại). Thêm ý mở rộng: sóng S (ngang) không truyền qua lõi ngoài lỏng của Trái Đất – phù hợp với bảng môi trường truyền ở slide 10."
   },
   {
    "phut": 4,
@@ -3542,8 +3522,8 @@ window.BAI_GIANG = {
        "en": "Learn the theory of Lesson 9; do the Physics 11 workbook exercises and the Lesson 9 practice test on the website (or the Quizizz quiz if your teacher sets one)."
       },
       {
-       "vi": "**Tìm kiếm (1.2.NC1b, 2.4.NC1a):** sưu tầm 1 video hoặc hình ảnh về sóng ngang, sóng dọc; đánh giá nguồn có tin cậy không; đăng lên tài liệu chung của lớp kèm 1 câu mô tả bằng tiếng Anh.",
-       "en": "**Search (1.2.NC1b, 2.4.NC1a):** find one video or picture of a transverse or longitudinal wave; judge whether the source is reliable; post it in the class shared document with one English sentence."
+       "vi": "**Tìm kiếm:** sưu tầm 1 video hoặc hình ảnh về sóng ngang, sóng dọc; đánh giá nguồn có tin cậy không; đăng lên tài liệu chung của lớp kèm 1 câu mô tả bằng tiếng Anh.",
+       "en": "**Search:** find one video or picture of a transverse or longitudinal wave; judge whether the source is reliable; post it in the class shared document with one English sentence."
       },
       {
        "vi": "**AI (NLa, NLc):** tìm hiểu một hệ thống cảnh báo động đất/sóng thần (ví dụ của Nhật Bản hoặc Việt Nam); viết 3 câu: dữ liệu vào – AI xử lí – cảnh báo ra, và một rủi ro của hệ thống.",

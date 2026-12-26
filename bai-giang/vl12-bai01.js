@@ -571,8 +571,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Dùng mô hình động học phân tử nêu sơ lược cấu trúc chất rắn, lỏng, khí; giải thích đặc điểm hình dạng, thể tích, tính nén được; dùng phần mềm mô phỏng để hình dung (5.2.NC1b).",
-     "en": "Use the kinetic molecular model to describe solids, liquids and gases; explain shape, volume and compressibility; use a simulation to picture the model (5.2.NC1b)."
+     "vi": "Dùng mô hình động học phân tử nêu sơ lược cấu trúc chất rắn, lỏng, khí; giải thích đặc điểm hình dạng, thể tích, tính nén được; dùng phần mềm mô phỏng để hình dung.",
+     "en": "Use the kinetic molecular model to describe solids, liquids and gases; explain shape, volume and compressibility; use a simulation to picture the model."
     },
     "noiDung": {
      "vi": "Hoạt động 1, 2 SGK tr.7 (bảng 5 cột, Hình 1.3); mô phỏng PhET “States of Matter: Basics” và video chuyển động Brown trong buồng khói; ví dụ bình oxygen 40 lít; (mở rộng) mol, số Avogadro.",
@@ -649,7 +649,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, modelling (graphs), cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Nêu được sáu hình thức chuyển thể; giải thích sơ lược sự bay hơi, sự sôi, sự nóng chảy bằng mô hình động học phân tử; phân biệt chất rắn kết tinh và vô định hình. Tìm kiếm, lọc mô phỏng đáng tin cậy (1.1.NC1b); dùng phần mềm mô phỏng (5.2.NC1b); trình bày cách mô phỏng dùng vị trí, vận tốc phân tử và đánh giá hình ảnh so với mô hình (NLc); mô tả cấu trúc hệ thống mô phỏng (NLd).",
+     "vi": "Nêu được sáu hình thức chuyển thể; giải thích sơ lược sự bay hơi, sự sôi, sự nóng chảy bằng mô hình động học phân tử; phân biệt chất rắn kết tinh và vô định hình. Tìm kiếm, lọc mô phỏng đáng tin cậy; dùng phần mềm mô phỏng; trình bày cách mô phỏng dùng vị trí, vận tốc phân tử và đánh giá hình ảnh so với mô hình (NLc); mô tả cấu trúc hệ thống mô phỏng (NLd).",
      "en": "Name the six changes of state; explain evaporation, boiling and melting with the kinetic molecular model; tell crystalline from amorphous solids. Search for and filter reliable simulations; use one; explain how it uses positions and velocities and judge it against the model; describe a simulation system."
     },
     "noiDung": {
@@ -821,8 +821,8 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Giải thích vai trò của sự chuyển thể trong đời sống và sản xuất (nhiệm vụ “Em có thể” SGK tr.9). Hệ thống kiến thức và từ vựng; trả lời câu hỏi khởi động; giao sản phẩm số (3.1.NC1b).",
-     "en": "Explain the role of changes of state in life and industry (the “You can” task, p.9). Sum up knowledge and vocabulary; answer the warm-up question; give the digital product task (3.1.NC1b)."
+     "vi": "Giải thích vai trò của sự chuyển thể trong đời sống và sản xuất (nhiệm vụ “Em có thể” SGK tr.9). Hệ thống kiến thức và từ vựng; trả lời câu hỏi khởi động; giao sản phẩm số.",
+     "en": "Explain the role of changes of state in life and industry (the “You can” task, p.9). Sum up knowledge and vocabulary; answer the warm-up question; give the digital product task."
     },
     "noiDung": {
      "vi": "Vòng tuần hoàn của nước, đúc kim loại – ép nhựa, làm muối, chum vại giữ nước mát. Trò chơi ghép thẻ Anh – Việt (kiểm tra nhanh từ khoá của bài); phần Em đã học; nhiệm vụ về nhà (sơ đồ tư duy về sự chuyển thể, ghi nguồn, ghi rõ phần AI hỗ trợ).",
@@ -1080,32 +1080,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Tìm kiếm, lọc hình ảnh, video mô phỏng về chuyển động nhiệt và cấu trúc chất rắn, lỏng, khí.",
-         "en": "Search for and filter pictures and simulations of thermal motion and of the structure of solids, liquids and gases."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo sản phẩm số (sơ đồ tư duy, bài trình chiếu) hệ thống hoá sự chuyển thể.",
-         "en": "Make a digital product (a mind map or slides) that sums up changes of state."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng để hình dung các giả thuyết của mô hình động học phân tử.",
-         "en": "Use simulation software to picture the ideas of the kinetic molecular model."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: ở nhà, học sinh tìm 1 hình ảnh hoặc video mô phỏng cấu trúc ba thể của chất, trả lời được câu hỏi của GV. Minh chứng: phiếu ghi địa chỉ trang, 3 đặc điểm quan sát được.",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -2432,7 +2412,7 @@ window.BAI_GIANG = {
      "nhiệt kế"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể; năng lực số 5.2.NC1b – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 21. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể, năng lực số 1.1.NC1a – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 21. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -3546,12 +3526,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 – Tìm kiếm (1.1.NC1b):** gõ từ khoá tiếng Anh “states of matter simulation”, “Brownian motion simulation”. Lọc nguồn: ưu tiên trang của trường đại học, tổ chức giáo dục (ví dụ mô phỏng PhET “States of Matter: Basics” của Đại học Colorado); xem ai làm, có quảng cáo hay đòi cài ứng dụng lạ không.",
-       "en": "**Step 1 – Search (1.1.NC1b):** type English keywords: “states of matter simulation”, “Brownian motion simulation”. Filter the results: choose sites of universities or education groups (e.g. the PhET simulation “States of Matter: Basics” from the University of Colorado); check who made it, and avoid ads or strange apps."
+       "vi": "**Bước 1 – Tìm kiếm:** gõ từ khoá tiếng Anh “states of matter simulation”, “Brownian motion simulation”. Lọc nguồn: ưu tiên trang của trường đại học, tổ chức giáo dục (ví dụ mô phỏng PhET “States of Matter: Basics” của Đại học Colorado); xem ai làm, có quảng cáo hay đòi cài ứng dụng lạ không.",
+       "en": "**Step 1 – Search:** type English keywords: “states of matter simulation”, “Brownian motion simulation”. Filter the results: choose sites of universities or education groups (e.g. the PhET simulation “States of Matter: Basics” from the University of Colorado); check who made it, and avoid ads or strange apps."
       },
       {
-       "vi": "**Bước 2 – Dùng mô phỏng (5.2.NC1b):** chọn nước; bắt đầu ở thể rắn, bấm đun nóng từ từ; quan sát khoảng cách, cách chuyển động, độ trật tự của phân tử khi chuyển sang lỏng, khí; rồi làm lạnh.",
-       "en": "**Step 2 – Use it (5.2.NC1b):** choose water; start with the solid and heat it slowly; watch the distance, the motion and the order of the molecules as it becomes a liquid and a gas; then cool it."
+       "vi": "**Bước 2 – Dùng mô phỏng:** chọn nước; bắt đầu ở thể rắn, bấm đun nóng từ từ; quan sát khoảng cách, cách chuyển động, độ trật tự của phân tử khi chuyển sang lỏng, khí; rồi làm lạnh.",
+       "en": "**Step 2 – Use it:** choose water; start with the solid and heat it slowly; watch the distance, the motion and the order of the molecules as it becomes a liquid and a gas; then cool it."
       },
       {
        "vi": "**Bước 3 – Đánh giá mô hình (NLc):** đối chiếu với ba nội dung của mô hình động học phân tử: phân tử luôn chuyển động? nóng hơn thì nhanh hơn? thể rắn chỉ dao động? thể khí tràn khắp bình? Ghi một điểm hình vẽ **chưa giống thực tế** (ví dụ: phân tử vẽ thành quả bóng, số phân tử rất ít, chuyển động bị làm chậm).",
@@ -3625,7 +3605,7 @@ window.BAI_GIANG = {
      "ảnh chụp màn hình"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.1.NC1b, 5.2.NC1b và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1); nếu không tìm được, dùng mô phỏng PhET đã giới thiệu ở slide 12 (thẻ “Phase Changes” để đun nóng, làm lạnh). Mô phỏng PhET là phần mềm tính theo định luật vật lí, không phải AI – nên nói rõ để học sinh phân biệt (xem slide sau). Nếu thiếu thời gian: làm bước 1–2 ở nhà, nộp ảnh chụp màn hình kèm nhận xét bước 3."
+   "meo": "Hoạt động cho năng lực số 1.1.NC1a và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1); nếu không tìm được, dùng mô phỏng PhET đã giới thiệu ở slide 12 (thẻ “Phase Changes” để đun nóng, làm lạnh). Mô phỏng PhET là phần mềm tính theo định luật vật lí, không phải AI – nên nói rõ để học sinh phân biệt (xem slide sau). Nếu thiếu thời gian: làm bước 1–2 ở nhà, nộp ảnh chụp màn hình kèm nhận xét bước 3."
   },
   {
    "phut": 3,
@@ -4560,8 +4540,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do the exercises in the workbook and the Lesson 1 practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (3.1.NC1b):** làm một sơ đồ tư duy (bằng phần mềm/ứng dụng vẽ sơ đồ hoặc bài trình chiếu 3–5 trang) hệ thống hoá **sự chuyển thể**: 6 quá trình, nhận nhiệt hay toả nhiệt, giải thích bằng mô hình phân tử, một ví dụ thực tế cho mỗi quá trình. Ghi rõ nguồn hình ảnh; nếu có dùng AI thì ghi rõ AI đã giúp phần nào.",
-       "en": "**Digital product (3.1.NC1b):** make a mind map (with a mind-map app or 3–5 slides) about **changes of state**: the 6 processes, whether each takes in or gives out heat, a molecular explanation, and one real example for each. Name the sources of your pictures; if you use AI, say what it helped with."
+       "vi": "**Sản phẩm số:** làm một sơ đồ tư duy (bằng phần mềm/ứng dụng vẽ sơ đồ hoặc bài trình chiếu 3–5 trang) hệ thống hoá **sự chuyển thể**: 6 quá trình, nhận nhiệt hay toả nhiệt, giải thích bằng mô hình phân tử, một ví dụ thực tế cho mỗi quá trình. Ghi rõ nguồn hình ảnh; nếu có dùng AI thì ghi rõ AI đã giúp phần nào.",
+       "en": "**Digital product:** make a mind map (with a mind-map app or 3–5 slides) about **changes of state**: the 6 processes, whether each takes in or gives out heat, a molecular explanation, and one real example for each. Name the sources of your pictures; if you use AI, say what it helped with."
       },
       {
        "vi": "Hoàn thành hoạt động “Em có thể” (SGK tr.9) và phần mô phỏng (slide 21) nếu chưa làm xong ở lớp.",
@@ -4614,7 +4594,7 @@ window.BAI_GIANG = {
      "nội năng"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà”. Sản phẩm sơ đồ tư duy đáp ứng năng lực số 3.1.NC1b (Phụ lục I/III). Tiêu chí gợi ý: đủ 6 quá trình (4 điểm), giải thích đúng bằng mô hình phân tử (3 điểm), ví dụ thực tế (2 điểm), ghi nguồn (1 điểm)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà”. Sản phẩm sơ đồ tư duy đáp ứng năng lực số 1.1.NC1a (Phụ lục I/III). Tiêu chí gợi ý: đủ 6 quá trình (4 điểm), giải thích đúng bằng mô hình phân tử (3 điểm), ví dụ thực tế (2 điểm), ghi nguồn (1 điểm)."
   },
   {
    "tieu": {

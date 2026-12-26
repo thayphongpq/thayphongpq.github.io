@@ -782,7 +782,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: group work, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tổ chức dữ liệu F_ht theo v và r trong bảng tính (1.3.NC1b); dùng công cụ số phân tích xe vào cua (5.2.NC1b); chia sẻ infographic an toàn (2.2.NC1a); tìm hiểu AI phân tích rủi ro, kiểm thử tham số, đánh giá câu trả lời AI, trách nhiệm của con người (NLd, NLb). Củng cố tính a_ht, F_ht, tốc độ an toàn; nhận diện lực hướng tâm; đọc công thức bằng tiếng Anh.",
+     "vi": "Tổ chức dữ liệu F_ht theo v và r trong bảng tính; dùng công cụ số phân tích xe vào cua; chia sẻ infographic an toàn; tìm hiểu AI phân tích rủi ro, kiểm thử tham số, đánh giá câu trả lời AI, trách nhiệm của con người (NLd, NLb). Củng cố tính a_ht, F_ht, tốc độ an toàn; nhận diện lực hướng tâm; đọc công thức bằng tiếng Anh.",
      "en": "Organise F_ht data against v and r in a spreadsheet; analyse cars on bends with digital tools; share a safety infographic; learn how AI judges risk on bends; test inputs; check an AI answer; discuss human responsibility. Practise a_ht, F_ht and the safe speed; identify centripetal forces; read formulas in English."
     },
     "noiDung": {
@@ -1123,32 +1123,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
+         "vi": "1.2.NC1a",
+         "en": "1.2.NC1a"
         },
         {
-         "vi": "Dùng công cụ số (bảng tính, mô phỏng) phân tích bài toán xe vào cua, hiện tượng li tâm; đề xuất giải pháp công nghệ bảo đảm an toàn.",
-         "en": "Use digital tools (spreadsheets, simulations) to analyse cars on bends and the centrifugal effect; suggest technical solutions for safety."
-        }
-       ],
-       [
-        {
-         "vi": "2.2.NC1a",
-         "en": "2.2.NC1a"
-        },
-        {
-         "vi": "Chia sẻ bài trình bày, infographic hoặc video ngắn về an toàn khi xe đi qua đoạn đường cong qua nền tảng số của lớp.",
-         "en": "Share a presentation, an infographic or a short video about safety on bends on the class's online platform."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
-        },
-        {
-         "vi": "Sắp xếp dữ liệu độ lớn lực hướng tâm theo tốc độ và bán kính quỹ đạo vào bảng tính có cấu trúc.",
-         "en": "Organise data on how the centripetal force depends on speed and radius in a structured spreadsheet."
+         "vi": "Thực hiện đánh giá được độ tin cậy của các nguồn dữ liệu, thông tin và nội dung số. Cụ thể trong bài: HS tìm 2 nguồn về an toàn khi vào cua, đánh giá độ tin cậy theo tác giả, cơ quan đăng, thời gian, số liệu có kiểm chứng được không (Hoạt động 4, làm tại nhà). Minh chứng: phiếu đánh giá 2 nguồn kèm khuyến nghị an toàn.",
+         "en": "Evaluate how reliable sources of data, information and digital content are."
         }
        ],
        [
@@ -1224,7 +1204,7 @@ window.BAI_GIANG = {
      "rủi ro"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, 2.2.NC1a, 1.3.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLb). Các năng lực này được thực hiện ở slide 19 (bảng tính lực hướng tâm) và slide 20 (AI điều khiển xe tự hành vào cua); sản phẩm infographic giao về nhà (slide 25)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.2.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLb). Các năng lực này được thực hiện ở slide 19 (bảng tính lực hướng tâm) và slide 20 (AI điều khiển xe tự hành vào cua); sản phẩm infographic giao về nhà (slide 25)."
   },
   {
    "phut": 4,
@@ -3145,20 +3125,20 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Mở bảng tính: cột A tốc độ v (m/s), cột B bán kính r (m), cột C lực hướng tâm cần có của xe 1 000 kg: `=1000*A2^2/B2`. **[1.3.NC1b]**",
-          "en": "Open a spreadsheet: column A speed v (m/s), column B radius r (m), column C the centripetal force a 1 000 kg car needs: `=1000*A2^2/B2`. **[1.3.NC1b]**"
+          "vi": "Mở bảng tính: cột A tốc độ v (m/s), cột B bán kính r (m), cột C lực hướng tâm cần có của xe 1 000 kg: `=1000*A2^2/B2`. ****",
+          "en": "Open a spreadsheet: column A speed v (m/s), column B radius r (m), column C the centripetal force a 1 000 kg car needs: `=1000*A2^2/B2`. ****"
          },
          {
           "vi": "Cột D so sánh với lực ma sát nghỉ lớn nhất μmg = 0,5 · 1 000 · 10 = 5 000 N: `=IF(C2<=5000,\"An toàn\",\"Trượt\")`.",
           "en": "Column D compares it with the maximum static friction μmg = 0.5 × 1 000 × 10 = 5 000 N: `=IF(C2<=5000,\"Safe\",\"Skid\")`."
          },
          {
-          "vi": "Vẽ biểu đồ F_ht theo v (giữ r) và F_ht theo r (giữ v); hoặc kiểm chứng bằng một phần mềm mô phỏng chuyển động tròn. Nhận xét: F_ht tỉ lệ với v², tỉ lệ nghịch với r. **[5.2.NC1b]**",
-          "en": "Draw charts of F_ht against v (fixed r) and F_ht against r (fixed v), or check with a circular-motion simulation. Conclusion: F_ht is proportional to v² and inversely proportional to r. **[5.2.NC1b]**"
+          "vi": "Vẽ biểu đồ F_ht theo v (giữ r) và F_ht theo r (giữ v); hoặc kiểm chứng bằng một phần mềm mô phỏng chuyển động tròn. Nhận xét: F_ht tỉ lệ với v², tỉ lệ nghịch với r. ****",
+          "en": "Draw charts of F_ht against v (fixed r) and F_ht against r (fixed v), or check with a circular-motion simulation. Conclusion: F_ht is proportional to v² and inversely proportional to r. ****"
          },
          {
-          "vi": "Làm infographic “Qua cua an toàn” (công thức, bảng, 3 lời khuyên), đăng lên nhóm lớp trên nền tảng số. **[2.2.NC1a]**",
-          "en": "Make an infographic “Safe on bends” (the formula, the table, three tips) and post it on the class's online group. **[2.2.NC1a]**"
+          "vi": "Làm infographic “Qua cua an toàn” (công thức, bảng, 3 lời khuyên), đăng lên nhóm lớp trên nền tảng số. ****",
+          "en": "Make an infographic “Safe on bends” (the formula, the table, three tips) and post it on the class's online group. ****"
          }
         ],
         "so": true
@@ -3342,7 +3322,7 @@ window.BAI_GIANG = {
      "biểu đồ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1b: sắp xếp dữ liệu lực hướng tâm theo tốc độ và bán kính; 5.2.NC1b: công cụ số phân tích xe vào cua; 2.2.NC1a: chia sẻ infographic về an toàn ở đường cong). Không có máy tính: học sinh tính 5 hàng bằng máy tính cầm tay, vẽ đồ thị trên giấy. Trên lớp làm mẫu 4 phút; infographic giao nhóm làm ở nhà. Máy cài tiếng Việt dùng dấu ; trong công thức bảng tính. Đã tính lại: 1000·v²/r cho 5 hàng."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.2.NC1a: sắp xếp dữ liệu lực hướng tâm theo tốc độ và bán kính, 1.2.NC1a: công cụ số phân tích xe vào cua, 1.2.NC1a: chia sẻ infographic về an toàn ở đường cong). Không có máy tính: học sinh tính 5 hàng bằng máy tính cầm tay, vẽ đồ thị trên giấy. Trên lớp làm mẫu 4 phút; infographic giao nhóm làm ở nhà. Máy cài tiếng Việt dùng dấu; trong công thức bảng tính. Đã tính lại: 1000·v²/r cho 5 hàng."
   },
   {
    "phut": 4,

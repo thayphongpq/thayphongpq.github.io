@@ -689,7 +689,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning. Techniques: tasks on worksheets, questioning."
     },
     "mucTieu": {
-     "vi": "Đánh giá ưu, nhược điểm của y học hạt nhân; nêu vai trò của phóng xạ trong tạo giống, đánh dấu đồng vị, bảo quản thực phẩm (và công nghiệp, nghiên cứu); phân tích thách thức về chất thải hạt nhân và an toàn vận hành. Áp dụng kĩ thuật tìm kiếm, đánh giá nguồn tin, đề xuất công cụ cộng tác trực tuyến, tạo infographic (1.1.NC1b, 1.2.NC1b, 2.4.NC1a, 3.1.NC1b); đánh giá ảnh hưởng của AI đối với vận hành an toàn và phát triển bền vững (NLa, NLc).",
+     "vi": "Đánh giá ưu, nhược điểm của y học hạt nhân; nêu vai trò của phóng xạ trong tạo giống, đánh dấu đồng vị, bảo quản thực phẩm (và công nghiệp, nghiên cứu); phân tích thách thức về chất thải hạt nhân và an toàn vận hành. Áp dụng kĩ thuật tìm kiếm, đánh giá nguồn tin, đề xuất công cụ cộng tác trực tuyến, tạo infographic; đánh giá ảnh hưởng của AI đối với vận hành an toàn và phát triển bền vững (NLa, NLc).",
      "en": "Judge nuclear medicine; explain uses of radiation in crop breeding, tracers and food preservation; analyse the challenges of waste and safe operation. Search, judge sources, suggest online collaboration tools and make an infographic; judge how AI affects safe operation and sustainable development."
     },
     "noiDung": {
@@ -1130,42 +1130,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "2.2.NC1c",
+         "en": "2.2.NC1c"
         },
         {
-         "vi": "Dùng kĩ thuật tìm kiếm để khai thác dữ liệu về ứng dụng năng lượng hạt nhân trong y tế, nông nghiệp, sản xuất điện.",
-         "en": "Use search techniques to find data on nuclear uses in medicine, farming and power."
-        }
-       ],
-       [
-        {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
-        },
-        {
-         "vi": "Đánh giá nội dung số để phân tích khách quan lợi ích kinh tế so với thách thức về an toàn, rác thải.",
-         "en": "Judge digital content to compare economic benefits fairly with safety and waste problems."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác trực tuyến (Google Docs, Padlet) để nhóm đồng sáng tạo báo cáo về năng lượng hạt nhân và biến đổi khí hậu.",
-         "en": "Suggest online tools (Google Docs, Padlet) for your group to write a report together on nuclear energy and climate change."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo bài trình chiếu đa phương tiện hoặc infographic về quy trình vận hành an toàn của nhà máy điện hạt nhân.",
-         "en": "Make multimedia slides or an infographic about how a nuclear power plant runs safely."
+         "vi": "Áp dụng được nhiều phương pháp tham chiếu và ghi nguồn khác nhau. Cụ thể trong bài: ở nhà, học sinh viết báo cáo ngắn về lợi ích, rủi ro của một ngành công nghiệp hạt nhân; trích dẫn ít nhất 3 nguồn. Minh chứng: báo cáo có danh mục nguồn.",
+         "en": "Show others how to share data, information and digital content."
         }
        ],
        [
@@ -2727,27 +2697,27 @@ window.BAI_GIANG = {
     "en": "Digital skills"
    },
    "tieu": {
-    "vi": "Tìm kiếm, đánh giá và cùng viết báo cáo (1.1, 1.2.NC1b; 2.4.NC1a; 3.1.NC1b)",
-    "en": "Search, judge and write a report together (1.1, 1.2.NC1b; 2.4.NC1a; 3.1.NC1b)"
+    "vi": "Tìm kiếm, đánh giá và cùng viết báo cáo (1.1)",
+    "en": "Search, judge and write a report together (1.1)"
    },
    "khoi": [
     {
      "ds": [
       {
-       "vi": "**Tìm kiếm (1.1.NC1b):** dùng từ khoá chính xác và toán tử: `\"y học hạt nhân\" ứng dụng`, `site:gov.vn điện hạt nhân`, `site:iaea.org food irradiation`, `filetype:pdf`. Lọc theo thời gian (tin mới).",
-       "en": "**Search (1.1.NC1b):** use exact keywords and operators: `\"nuclear medicine\" uses`, `site:gov.vn`, `site:iaea.org food irradiation`, `filetype:pdf`. Filter by date (recent news)."
+       "vi": "**Tìm kiếm:** dùng từ khoá chính xác và toán tử: `\"y học hạt nhân\" ứng dụng`, `site:gov.vn điện hạt nhân`, `site:iaea.org food irradiation`, `filetype:pdf`. Lọc theo thời gian (tin mới).",
+       "en": "**Search:** use exact keywords and operators: `\"nuclear medicine\" uses`, `site:gov.vn`, `site:iaea.org food irradiation`, `filetype:pdf`. Filter by date (recent news)."
       },
       {
-       "vi": "**Đánh giá (1.2.NC1b):** ai viết (cơ quan nhà nước, tổ chức khoa học, báo, mạng xã hội)? Có số liệu, nguồn, ngày? Bài chỉ nói lợi ích hay chỉ nói tác hại? So sánh ít nhất 2 nguồn.",
-       "en": "**Judge (1.2.NC1b):** who wrote it (government, science body, newspaper, social media)? Are there data, sources, a date? Does it show only benefits or only harm? Compare at least 2 sources."
+       "vi": "**Đánh giá:** ai viết (cơ quan nhà nước, tổ chức khoa học, báo, mạng xã hội)? Có số liệu, nguồn, ngày? Bài chỉ nói lợi ích hay chỉ nói tác hại? So sánh ít nhất 2 nguồn.",
+       "en": "**Judge:** who wrote it (government, science body, newspaper, social media)? Are there data, sources, a date? Does it show only benefits or only harm? Compare at least 2 sources."
       },
       {
-       "vi": "**Cộng tác (2.4.NC1a):** nhóm dùng một tệp Google Docs hoặc bảng Padlet chung: mỗi bạn một mục (điện năng, y tế, nông nghiệp, chất thải), ghi nguồn, góp ý bằng bình luận.",
-       "en": "**Collaborate (2.4.NC1a):** the group shares one Google Doc or Padlet board: each person writes one part (power, medicine, farming, waste), adds sources and comments on others' work."
+       "vi": "**Cộng tác:** nhóm dùng một tệp Google Docs hoặc bảng Padlet chung: mỗi bạn một mục (điện năng, y tế, nông nghiệp, chất thải), ghi nguồn, góp ý bằng bình luận.",
+       "en": "**Collaborate:** the group shares one Google Doc or Padlet board: each person writes one part (power, medicine, farming, waste), adds sources and comments on others' work."
       },
       {
-       "vi": "**Sản phẩm (3.1.NC1b):** infographic hoặc bài trình chiếu “Nhà máy điện hạt nhân vận hành an toàn như thế nào?” (theo sơ đồ slide 8 và các lớp bảo vệ).",
-       "en": "**Product (3.1.NC1b):** an infographic or slides: “How does a nuclear power plant run safely?” (use the diagram on slide 8 and the layers of protection)."
+       "vi": "**Sản phẩm:** infographic hoặc bài trình chiếu “Nhà máy điện hạt nhân vận hành an toàn như thế nào?” (theo sơ đồ slide 8 và các lớp bảo vệ).",
+       "en": "**Product:** an infographic or slides: “How does a nuclear power plant run safely?” (use the diagram on slide 8 and the layers of protection)."
       }
      ],
      "so": true
@@ -2803,7 +2773,7 @@ window.BAI_GIANG = {
      "tài liệu chung"
     ]
    ],
-   "meo": "Hoạt động năng lực số 1.1.NC1b, 1.2.NC1b, 2.4.NC1a, 3.1.NC1b (Phụ lục I/III), không có trong PowerPoint. Toán tử site:, filetype: dùng được trên Google. Học sinh không cần mở liên kết trong lớp."
+   "meo": "Hoạt động năng lực số 2.2.NC1c (Phụ lục I/III), không có trong PowerPoint. Toán tử site:, filetype: dùng được trên Google. Học sinh không cần mở liên kết trong lớp."
   },
   {
    "phut": 6,
@@ -3471,8 +3441,8 @@ window.BAI_GIANG = {
        "en": "Research one real nuclear accident: cause, effects and safety lessons (give at least 2 sources)."
       },
       {
-       "vi": "**Báo cáo nhóm (2.4.NC1a, 1.1, 1.2.NC1b):** hoàn thành tài liệu chung “Vai trò của năng lượng hạt nhân với biến đổi khí hậu”; **3.1.NC1b:** infographic vận hành an toàn.",
-       "en": "**Group report (2.4.NC1a, 1.1, 1.2.NC1b):** finish the shared document “Nuclear energy and climate change”; **3.1.NC1b:** the safe-operation infographic."
+       "vi": "**Báo cáo nhóm (1.1):** hoàn thành tài liệu chung “Vai trò của năng lượng hạt nhân với biến đổi khí hậu”; **2.2.NC1c:** infographic vận hành an toàn.",
+       "en": "**Group report (1.1):** finish the shared document “Nuclear energy and climate change”; **2.2.NC1c:** the safe-operation infographic."
       },
       {
        "vi": "Ôn tập Bài 21–24, chuẩn bị Bài 25. Bài tập về vật lí hạt nhân.",

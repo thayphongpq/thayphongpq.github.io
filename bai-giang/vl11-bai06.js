@@ -393,8 +393,8 @@ window.BAI_GIANG = {
      "en": "Recall SHM; see the problem: real oscillations die away and need a push to keep going; know the objectives, digital skills, AI goals and key words."
     },
     "noiDung": {
-     "vi": "Mục tiêu (yêu cầu cần đạt); năng lực số 1.1.NC1b, 1.2.NC1b, 2.4.NC1a, 5.3.NC1a, khung AI NLa, NLb, NLc; bảng từ vựng 6 từ của Bộ; câu hỏi kiểm tra bài cũ (PPT); tình huống xích đu (SGK tr.24, PPT); ô chữ 5 hàng, từ khoá FORCE.",
-     "en": "Objectives; digital skills 1.1.NC1b, 1.2.NC1b, 2.4.NC1a, 5.3.NC1a and AI goals NLa, NLb, NLc; the 6-word vocabulary list; review questions; the swing on page 24; a 5-row crossword with the keyword FORCE."
+     "vi": "Mục tiêu (yêu cầu cần đạt); năng lực số 1.1.NC1c, khung AI NLa, NLb, NLc; bảng từ vựng 6 từ của Bộ; câu hỏi kiểm tra bài cũ (PPT); tình huống xích đu (SGK tr.24, PPT); ô chữ 5 hàng, từ khoá FORCE.",
+     "en": "Objectives; digital skills 1.1.NC1c and AI goals NLa, NLb, NLc; the 6-word vocabulary list; review questions; the swing on page 24; a 5-row crossword with the keyword FORCE."
     },
     "sanPham": {
      "vi": "Câu trả lời kiểm tra bài cũ; dự đoán “không đẩy thì xích đu dừng dần vì ma sát, lực cản”; từ khoá FORCE.",
@@ -627,16 +627,16 @@ window.BAI_GIANG = {
      "en": "Demonstration experiment: predict – observe – explain"
     },
     "mucTieu": {
-     "vi": "Kiểm chứng dự đoán bằng thí nghiệm/mô phỏng; nêu được định nghĩa, điều kiện cộng hưởng, đặc điểm đồ thị theo lực cản; giải thích được bằng năng lượng; lấy được ví dụ có lợi, có hại. Đánh giá thông tin về cộng hưởng (1.2.NC1b); mô tả hệ thống AI cảnh báo sớm cộng hưởng ở cầu (NLa); thảo luận rủi ro khi để AI toàn quyền dừng hệ thống (NLb); nêu ý tưởng dùng dữ liệu tắt dần dự báo tuổi thọ giảm xóc (NLc). Hệ thống hoá các loại dao động; vận dụng W ∝ A² và điều kiện cộng hưởng để giải bài tập.",
-     "en": "Test the prediction with an experiment or simulation; state the definition and condition of resonance and how the curve depends on damping; explain it with energy; give useful and harmful examples. Evaluate information about resonance (1.2.NC1b); describe an AI early-warning system for bridge resonance (NLa); discuss the risks of letting AI fully decide to stop a system (NLb); suggest using damping data to predict shock absorber life (NLc). Organise the types of oscillation; use W ∝ A² and the resonance condition to solve problems."
+     "vi": "Kiểm chứng dự đoán bằng thí nghiệm/mô phỏng; nêu được định nghĩa, điều kiện cộng hưởng, đặc điểm đồ thị theo lực cản; giải thích được bằng năng lượng; lấy được ví dụ có lợi, có hại. Đánh giá thông tin về cộng hưởng; mô tả hệ thống AI cảnh báo sớm cộng hưởng ở cầu (NLa); thảo luận rủi ro khi để AI toàn quyền dừng hệ thống (NLb); nêu ý tưởng dùng dữ liệu tắt dần dự báo tuổi thọ giảm xóc (NLc). Hệ thống hoá các loại dao động; vận dụng W ∝ A² và điều kiện cộng hưởng để giải bài tập.",
+     "en": "Test the prediction with an experiment or simulation; state the definition and condition of resonance and how the curve depends on damping; explain it with energy; give useful and harmful examples. Evaluate information about resonance; describe an AI early-warning system for bridge resonance (NLa); discuss the risks of letting AI fully decide to stop a system (NLb); suggest using damping data to predict shock absorber life (NLc). Organise the types of oscillation; use W ∝ A² and the resonance condition to solve problems."
     },
     "noiDung": {
      "vi": "Thí nghiệm Hình 6.3 thật hoặc mô phỏng Walter Fendt, video con lắc Barton; định nghĩa cộng hưởng, điều kiện f = f₀, đồ thị Hình 6.4 (A: lực cản nhỏ – nhọn, B: lực cản lớn – tù); giải thích: cung cấp năng lượng nhịp nhàng, A cực đại khi tốc độ tiêu hao bằng tốc độ cung cấp; hộp đàn, lò vi sóng; cầu Fontanka, cầu Tacoma. Sơ đồ cảm biến rung → AI so sánh tần số đo với tần số riêng → cảnh báo/giảm rung; bảng số liệu giả định biên độ rung của cầu theo tần số gió; tranh luận 2 phe; làm được không cần mạng (phiếu in). Sơ đồ tổng hợp (PPT); câu hỏi 2 SGK (biên độ giảm 3% → mất ≈ 6% năng lượng) và PPT Câu 5 (0,5% → ≈ 1%); câu hỏi 3 SGK (con lắc 44 cm, ray 12,5 m → v ≈ 9,4 m/s); hộp quà theo PPT Vận dụng; đúng/sai tính giờ.",
      "en": "The Figure 6.3 experiment or the Walter Fendt simulation and the Barton's pendulums video; the definition, the condition f = f₀, the curve in Figure 6.4 (A: small damping – sharp; B: large damping – flat); explanation: energy is supplied in step, A is maximum when energy is lost as fast as it is supplied; guitar bodies, microwave ovens; the Fontanka bridge and the Tacoma Narrows Bridge. Diagram: vibration sensor → AI compares the measured frequency with the natural frequency → warning/damping; a made-up table of bridge amplitude against wind frequency; a two-side debate; can be done offline (printed sheet). The summary diagram; textbook Question 2 (3% of amplitude → about 6% of energy) and slideshow Question 5 (0.5% → about 1%); textbook Question 3 (44 cm pendulum, 12.5 m rails → v ≈ 9.4 m/s); mystery boxes from the slideshow questions; a timed true/false game."
     },
     "sanPham": {
-     "vi": "So sánh kết quả với dự đoán; định nghĩa, điều kiện, đồ thị trong vở; bảng có lợi – có hại. Câu trả lời phiếu: tần số nguy hiểm, mức cảnh báo; ý kiến tranh luận có lí do; đăng lên Padlet nhóm (2.4.NC1a) nếu có mạng. Lời giải trong vở; điểm của các đội.",
-     "en": "Results compared with predictions; the definition, condition and curve in notebooks; the useful/harmful table. Worksheet answers: the dangerous frequency and warning level; debate opinions with reasons; posted on the group Padlet (2.4.NC1a) if online. Solutions in notebooks; team scores."
+     "vi": "So sánh kết quả với dự đoán; định nghĩa, điều kiện, đồ thị trong vở; bảng có lợi – có hại. Câu trả lời phiếu: tần số nguy hiểm, mức cảnh báo; ý kiến tranh luận có lí do; đăng lên Padlet nhóm nếu có mạng. Lời giải trong vở; điểm của các đội.",
+     "en": "Results compared with predictions; the definition, condition and curve in notebooks; the useful/harmful table. Worksheet answers: the dangerous frequency and warning level; debate opinions with reasons; posted on the group Padlet if online. Solutions in notebooks; team scores."
     },
     "toChuc": {
      "chuyenGiao": {
@@ -1035,42 +1035,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1c",
+         "en": "1.1.NC1c"
         },
         {
-         "vi": "Tìm kiếm trên môi trường số video, hình ảnh về dao động tắt dần (bộ giảm xóc) và ví dụ cộng hưởng trong đời sống, kĩ thuật.",
-         "en": "Search online for videos and pictures of damped oscillations (shock absorbers) and examples of resonance in life and technology."
-        }
-       ],
-       [
-        {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
-        },
-        {
-         "vi": "Đánh giá dữ liệu từ mô phỏng, video để kiểm tra điều kiện xảy ra cộng hưởng và sự thay đổi biên độ theo tần số lực cưỡng bức.",
-         "en": "Evaluate data from simulations and videos to check the condition for resonance and how the amplitude changes with the driving frequency."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Dùng Padlet, Google Docs để cả nhóm thảo luận, đánh giá mặt lợi và hại của cộng hưởng.",
-         "en": "Use Padlet or Google Docs so the group can discuss and judge the useful and harmful sides of resonance."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng công cụ số thiết kế mô hình minh hoạ hoặc báo cáo đa phương tiện giải thích dao động cưỡng bức và cách kiểm soát cộng hưởng.",
-         "en": "Use digital tools to make a model or a multimedia report that explains forced oscillation and how to control resonance."
+         "vi": "Chỉ cho người khác cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng. Cụ thể trong bài: HS tìm được 2 nguồn về cộng hưởng có lợi và có hại và viết được bản chỉ dẫn từng bước để bạn tìm lại đúng nội dung; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show others how to access this data, information and content and how to move between them."
         }
        ],
        [
@@ -1147,7 +1117,7 @@ window.BAI_GIANG = {
      "sự rung"
     ]
    ],
-   "meo": "Bảng lấy đúng mã năng lực số và khung 3439 (NLa, NLb, NLc) của Bài 6 trong Phụ lục III. Hoạt động cụ thể: slide 12 (1.2.NC1b – mô phỏng, video), slide 15 (2.4.NC1a – Padlet lợi/hại), slide 16 (NLa, NLb, NLc – làm được không cần mạng), slide 25 (1.1.NC1b, 5.3.NC1a – về nhà)."
+   "meo": "Bảng lấy đúng mã năng lực số và khung 3439 (NLa, NLb, NLc) của Bài 6 trong Phụ lục III. Hoạt động cụ thể: slide 12 (1.1.NC1c – mô phỏng, video), slide 15 (1.1.NC1c – Padlet lợi/hại), slide 16 (NLa, NLb, NLc – làm được không cần mạng), slide 25 (1.1.NC1c – về nhà)."
   },
   {
    "phut": 4,
@@ -1916,7 +1886,7 @@ window.BAI_GIANG = {
      "dao động duy trì"
     ]
    ],
-   "meo": "Theo SGK tr.25 (mục I.3, câu hỏi “tìm ví dụ dao động tắt dần, có lợi hay có hại”) và PPT (slide “3. Ứng dụng”, “Trong thực tế các dao động tắt dần có lợi hay có hại?”, “làm thế nào để dao động không tắt dần?”, sơ đồ dao động tắt dần → dao động duy trì / dao động cưỡng bức). Dao động duy trì không có trong chữ OCR của SGK – để ở mức “mở rộng”, thầy có thể bỏ. Năng lực số 1.1.NC1b: nếu có mạng, nhóm tìm ảnh/video giảm xóc."
+   "meo": "Theo SGK tr.25 (mục I.3, câu hỏi “tìm ví dụ dao động tắt dần, có lợi hay có hại”) và PPT (slide “3. Ứng dụng”, “Trong thực tế các dao động tắt dần có lợi hay có hại?”, “làm thế nào để dao động không tắt dần?”, sơ đồ dao động tắt dần → dao động duy trì / dao động cưỡng bức). Dao động duy trì không có trong chữ OCR của SGK – để ở mức “mở rộng”, thầy có thể bỏ. Năng lực số 1.1.NC1c: nếu có mạng, nhóm tìm ảnh/video giảm xóc."
   },
   {
    "phut": 7,
@@ -2269,7 +2239,7 @@ window.BAI_GIANG = {
      "tần số góc"
     ]
    ],
-   "meo": "Phần thêm (năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng, video). Có bộ thí nghiệm Hình 6.3 thì làm thật trước, mô phỏng/video dùng khi không có dụng cụ hoặc để thấy đồ thị biên độ. Mô phỏng Walter Fendt: ω₀ = √(50/0,5) = 10 rad/s (đã tính lại); giá trị nhập có thể bị giới hạn trong phạm vi của applet – nếu không đặt được 50 N/m, chọn k và m sao cho tính được ω₀ rồi quét quanh ω₀. Video thuộc kênh cá nhân (không phải bài giảng): thầy xem trước để chọn đoạn chiếu. Nút ▶ Mở ngay trên slide cần mạng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (năng lực số 1.1.NC1c – đánh giá dữ liệu từ mô phỏng, video). Có bộ thí nghiệm Hình 6.3 thì làm thật trước, mô phỏng/video dùng khi không có dụng cụ hoặc để thấy đồ thị biên độ. Mô phỏng Walter Fendt: ω₀ = √(50/0,5) = 10 rad/s (đã tính lại); giá trị nhập có thể bị giới hạn trong phạm vi của applet – nếu không đặt được 50 N/m, chọn k và m sao cho tính được ω₀ rồi quét quanh ω₀. Video thuộc kênh cá nhân (không phải bài giảng): thầy xem trước để chọn đoạn chiếu. Nút ▶ Mở ngay trên slide cần mạng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2604,7 +2574,7 @@ window.BAI_GIANG = {
      "cây cầu"
     ]
    ],
-   "meo": "Theo SGK tr.26–27 (mục III.3: hộp đàn, lò vi sóng; toà nhà, cầu, bệ máy, khung xe; cầu Fontanka, cầu Tacoma; câu hỏi 1 “đánh giá có lợi hay có hại”) và PPT (slide “3. Hiện tượng cộng hưởng trong đời sống”). Năng lực số 2.4.NC1a: thảo luận trên Padlet. THẦY XEM LẠI: chữ OCR của SGK ghi cầu Fontanka sập “năm 1960”, tư liệu lịch sử ghi cầu Ai Cập trên sông Fontanka sập năm 1905 (đoàn kị binh) – slide không ghi năm. Cầu Tacoma sập ngày 7/11/1940; ngày nay các nhà khoa học giải thích chính xác hơn là dao động tự kích do gió (flutter), gần với cộng hưởng – có thể nói thêm với lớp khá. Liên hệ địa phương: cầu và nhà cao tầng ở Phú Quốc phải tính đến gió mùa."
+   "meo": "Theo SGK tr.26–27 (mục III.3: hộp đàn, lò vi sóng; toà nhà, cầu, bệ máy, khung xe; cầu Fontanka, cầu Tacoma; câu hỏi 1 “đánh giá có lợi hay có hại”) và PPT (slide “3. Hiện tượng cộng hưởng trong đời sống”). Năng lực số 1.1.NC1c: thảo luận trên Padlet. THẦY XEM LẠI: chữ OCR của SGK ghi cầu Fontanka sập “năm 1960”, tư liệu lịch sử ghi cầu Ai Cập trên sông Fontanka sập năm 1905 (đoàn kị binh) – slide không ghi năm. Cầu Tacoma sập ngày 7/11/1940; ngày nay các nhà khoa học giải thích chính xác hơn là dao động tự kích do gió (flutter), gần với cộng hưởng – có thể nói thêm với lớp khá. Liên hệ địa phương: cầu và nhà cao tầng ở Phú Quốc phải tính đến gió mùa."
   },
   {
    "phut": 4,
@@ -3522,8 +3492,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 6; do Questions 1–3 on page 27, the Physics 11 workbook exercises and the Lesson 6 practice test on the website."
       },
       {
-       "vi": "**Năng lực số (1.1.NC1b, 5.3.NC1a):** tìm một video thí nghiệm hoặc tư liệu tin cậy về cộng hưởng (ghi rõ nguồn), làm một sơ đồ hoặc 3–4 slide giải thích vì sao xảy ra cộng hưởng và cách kiểm soát.",
-       "en": "**Digital skills (1.1.NC1b, 5.3.NC1a):** find an experiment video or reliable source about resonance (give the source) and make a diagram or 3–4 slides explaining why resonance happens and how to control it."
+       "vi": "**Năng lực số:** tìm một video thí nghiệm hoặc tư liệu tin cậy về cộng hưởng (ghi rõ nguồn), làm một sơ đồ hoặc 3–4 slide giải thích vì sao xảy ra cộng hưởng và cách kiểm soát.",
+       "en": "**Digital skills:** find an experiment video or reliable source about resonance (give the source) and make a diagram or 3–4 slides explaining why resonance happens and how to control it."
       },
       {
        "vi": "**AI (NLc):** viết 3–4 câu: cần thu thập dữ liệu gì về dao động tắt dần của xe để AI dự báo khi nào cần thay giảm xóc?",
@@ -3572,7 +3542,7 @@ window.BAI_GIANG = {
      "nguồn"
     ]
    ],
-   "meo": "Sản phẩm đáp ứng năng lực số 1.1.NC1b, 5.3.NC1a và khung AI NLc (Phụ lục III). Phiếu ra lớp: xem khbd.clil.danhGia.exit (điều kiện cộng hưởng bằng tiếng Anh; biên độ giảm 1% → năng lượng giảm ≈ 2%; một ví dụ có lợi, một ví dụ có hại)."
+   "meo": "Sản phẩm đáp ứng năng lực số 1.1.NC1c và khung AI NLc (Phụ lục III). Phiếu ra lớp: xem khbd.clil.danhGia.exit (điều kiện cộng hưởng bằng tiếng Anh; biên độ giảm 1% → năng lượng giảm ≈ 2%; một ví dụ có lợi, một ví dụ có hại)."
   },
   {
    "tieu": {

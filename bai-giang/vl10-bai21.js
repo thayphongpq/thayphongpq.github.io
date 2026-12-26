@@ -378,8 +378,8 @@ window.BAI_GIANG = {
      "en": "Know the objectives; want to find out why a force far from the pivot turns things more easily."
     },
     "noiDung": {
-     "vi": "Mục tiêu theo Phụ lục I; bảng năng lực số 1.2.NC1b, 2.4.NC1a, 3.1.NC1a, mục tiêu AI, NLd, NLa; câu nói của Archimedes và câu hỏi đặt tay ở đâu trên gậy bẩy.",
-     "en": "Objectives from Appendix I; digital skills 1.2.NC1b, 2.4.NC1a, 3.1.NC1a, the AI goal, NLd and NLa; Archimedes' saying and the question of where to push on a lever."
+     "vi": "Mục tiêu theo Phụ lục I; bảng năng lực số 5.3.NC1a, mục tiêu AI, NLd, NLa; câu nói của Archimedes và câu hỏi đặt tay ở đâu trên gậy bẩy.",
+     "en": "Objectives from Appendix I; digital skills 5.3.NC1a, the AI goal, NLd and NLa; Archimedes' saying and the question of where to push on a lever."
     },
     "sanPham": {
      "vi": "Giả thuyết của học sinh: đặt tay ở đầu gậy xa điểm tựa nhất thì cần lực nhỏ nhất.",
@@ -858,8 +858,8 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking."
     },
     "mucTieu": {
-     "vi": "Đánh giá nội dung số bằng kiến thức vật lí (1.2.NC1b); cộng tác trực tuyến (2.4.NC1a); vẽ sơ đồ số (3.1.NC1a); đề xuất phương án gimbal (NLd) và phân tích an toàn của hệ AI cân bằng (NLa). Củng cố moment lực, quy tắc moment, ngẫu lực, điều kiện cân bằng; liên hệ thực tế; giao nhiệm vụ về nhà.",
-     "en": "Judge digital content with physics (1.2.NC1b); collaborate online (2.4.NC1a); make digital diagrams (3.1.NC1a); suggest a gimbal design (NLd) and discuss the safety of AI balancing systems (NLa). Consolidate moments, the principle of moments, couples and equilibrium; link to real life; set homework."
+     "vi": "Đánh giá nội dung số bằng kiến thức vật lí; cộng tác trực tuyến; vẽ sơ đồ số; đề xuất phương án gimbal (NLd) và phân tích an toàn của hệ AI cân bằng (NLa). Củng cố moment lực, quy tắc moment, ngẫu lực, điều kiện cân bằng; liên hệ thực tế; giao nhiệm vụ về nhà.",
+     "en": "Judge digital content with physics; collaborate online; make digital diagrams; suggest a gimbal design (NLd) and discuss the safety of AI balancing systems (NLa). Consolidate moments, the principle of moments, couples and equilibrium; link to real life; set homework."
     },
     "noiDung": {
      "vi": "Báo cáo nhóm “Moment lực và ngẫu lực quanh em” trên Google Docs/Padlet; câu hỏi video mở cửa sát bản lề; sơ đồ khối hệ tự cân bằng; gimbal 2 N lệch 2 cm → 0,04 N·m; chọn phương án A hay B; an toàn. Trò Fishing game 8 câu + ô may mắn (đáp án C, A, D, A, B, A, C, A); tay nắm cửa, cờ lê, kìm cắt dây; ghép thẻ thuật ngữ (phần thêm); sơ đồ tổng kết; bài về nhà bập bênh (1 m).",
@@ -1215,32 +1215,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "5.3.NC1a",
+         "en": "5.3.NC1a"
         },
         {
-         "vi": "Đánh giá nguồn nội dung số, video mô phỏng về tác dụng làm quay của lực: có đúng, có thật không?",
-         "en": "Judge digital sources and simulation videos about turning effects: are they correct and real?"
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Dùng công cụ cộng tác trực tuyến (Google Docs, Padlet) để cùng nhóm làm báo cáo về ví dụ ngẫu lực.",
-         "en": "Use online tools (Google Docs, Padlet) to write a group report on examples of couples."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo, chỉnh sửa sơ đồ số biểu diễn lực và cánh tay đòn tác dụng lên vật rắn.",
-         "en": "Create and edit digital diagrams of forces and moment arms on a rigid body."
+         "vi": "Áp dụng được các công cụ và công nghệ số khác nhau để tạo ra kiến thức cũng như các quy trình và sản phẩm đổi mới. Cụ thể trong bài: HS thay đổi vật nặng và vị trí trong mô phỏng đòn bẩy, tự ghi số liệu và rút ra điều kiện cân bằng (Hoạt động 4, làm tại nhà). Minh chứng: bảng ít nhất 4 trường hợp kèm ảnh màn hình và kết luận.",
+         "en": "Apply different digital tools and technologies to create knowledge and innovative processes and products."
         }
        ],
        [
@@ -2958,16 +2938,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Tìm 2 video hoặc mô phỏng về đòn bẩy, ngẫu lực. Đánh giá: ai đăng? có số liệu đo không? lực vẽ có đúng giá, đúng cánh tay đòn không? có phải video cắt ghép, “mẹo” không có thật? **[1.2.NC1b]**",
-       "en": "Find 2 videos or simulations about levers and couples. Judge them: Who posted it? Are there real measurements? Are the forces and moment arms drawn correctly? Is it edited or a fake “trick”? **[1.2.NC1b]**"
+       "vi": "Tìm 2 video hoặc mô phỏng về đòn bẩy, ngẫu lực. Đánh giá: ai đăng? có số liệu đo không? lực vẽ có đúng giá, đúng cánh tay đòn không? có phải video cắt ghép, “mẹo” không có thật? ****",
+       "en": "Find 2 videos or simulations about levers and couples. Judge them: Who posted it? Are there real measurements? Are the forces and moment arms drawn correctly? Is it edited or a fake “trick”? ****"
       },
       {
-       "vi": "Cả nhóm cùng soạn một tệp Google Docs (hoặc bảng Padlet): mỗi bạn thêm 1 ví dụ ngẫu lực thật (ảnh tự chụp + giải thích); bình luận, sửa cho nhau. **[2.4.NC1a]**",
-       "en": "Write one shared Google Doc (or a Padlet board): each student adds one real example of a couple (own photo + explanation); comment on and improve each other's work. **[2.4.NC1a]**"
+       "vi": "Cả nhóm cùng soạn một tệp Google Docs (hoặc bảng Padlet): mỗi bạn thêm 1 ví dụ ngẫu lực thật (ảnh tự chụp + giải thích); bình luận, sửa cho nhau. ****",
+       "en": "Write one shared Google Doc (or a Padlet board): each student adds one real example of a couple (own photo + explanation); comment on and improve each other's work. ****"
       },
       {
-       "vi": "Vẽ sơ đồ số: chèn ảnh cờ lê hoặc tay nắm cửa, vẽ trục quay, giá của lực (nét đứt) và cánh tay đòn d (vuông góc với giá) bằng công cụ vẽ hình. **[3.1.NC1a]**",
-       "en": "Make a digital diagram: insert a photo of a spanner or a door handle, then draw the axis, the line of action (dashed) and the moment arm d (perpendicular to the line) with drawing tools. **[3.1.NC1a]**"
+       "vi": "Vẽ sơ đồ số: chèn ảnh cờ lê hoặc tay nắm cửa, vẽ trục quay, giá của lực (nét đứt) và cánh tay đòn d (vuông góc với giá) bằng công cụ vẽ hình. ****",
+       "en": "Make a digital diagram: insert a photo of a spanner or a door handle, then draw the axis, the line of action (dashed) and the moment arm d (perpendicular to the line) with drawing tools. ****"
       }
      ],
      "so": true
@@ -3040,7 +3020,7 @@ window.BAI_GIANG = {
      "bản lề"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo. — Hoạt động theo năng lực số của Phụ lục I/III (1.2.NC1b, 2.4.NC1a, 3.1.NC1a). Trên lớp chỉ giao nhiệm vụ và làm mẫu 4 phút; nhóm hoàn thành báo cáo ở nhà (hạn 1 tuần). Không có mạng: học sinh vẽ sơ đồ trên giấy, chụp ảnh, nộp qua nhóm lớp; giáo viên tự chọn video để cả lớp đánh giá."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo. — Hoạt động theo năng lực số của Phụ lục I/III. Trên lớp chỉ giao nhiệm vụ và làm mẫu 4 phút; nhóm hoàn thành báo cáo ở nhà (hạn 1 tuần). Không có mạng: học sinh vẽ sơ đồ trên giấy, chụp ảnh, nộp qua nhóm lớp; giáo viên tự chọn video để cả lớp đánh giá."
   },
   {
    "phut": 5,

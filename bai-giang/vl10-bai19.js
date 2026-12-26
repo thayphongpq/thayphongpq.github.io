@@ -496,8 +496,8 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu được khái niệm lực cản của chất lưu; biểu diễn được vectơ lực cản; thảo luận được lực cản phụ thuộc hình dạng và tốc độ; giải thích vận tốc giới hạn. Thực hiện thí nghiệm khảo sát sự rơi của các vật hình dạng khác nhau; dùng mô phỏng để rút ra vai trò của hình dạng đối với lực cản (5.3.NC1a); giải thích vì sao dạng giọt nước giảm lực cản. Phân tích vai trò của hình dạng đối với lực cản trong đời sống; liên hệ bảo vệ môi trường; giải bài tập đơn giản về vận tốc giới hạn.",
-     "en": "State what fluid drag is; draw drag vectors; discuss how drag depends on shape and speed; explain terminal velocity. Do an experiment with falling objects of different shapes; use simulations to find the role of shape (5.3.NC1a); explain why a teardrop shape reduces drag. Analyse how shape affects drag in real life; link to the environment; solve a simple terminal-velocity problem."
+     "vi": "Nêu được khái niệm lực cản của chất lưu; biểu diễn được vectơ lực cản; thảo luận được lực cản phụ thuộc hình dạng và tốc độ; giải thích vận tốc giới hạn. Thực hiện thí nghiệm khảo sát sự rơi của các vật hình dạng khác nhau; dùng mô phỏng để rút ra vai trò của hình dạng đối với lực cản; giải thích vì sao dạng giọt nước giảm lực cản. Phân tích vai trò của hình dạng đối với lực cản trong đời sống; liên hệ bảo vệ môi trường; giải bài tập đơn giản về vận tốc giới hạn.",
+     "en": "State what fluid drag is; draw drag vectors; discuss how drag depends on shape and speed; explain terminal velocity. Do an experiment with falling objects of different shapes; use simulations to find the role of shape; explain why a teardrop shape reduces drag. Analyse how shape affects drag in real life; link to the environment; solve a simple terminal-velocity problem."
     },
     "noiDung": {
      "vi": "Chất lưu, lực cản F⃗_c ngược chiều chuyển động; sơ đồ lực cản (ô tô, viên bi trong nước); so sánh tấm phẳng – hình cầu – giọt nước; câu hỏi hai ô tô (SGK); đồ thị v–t của người nhảy dù. Thí nghiệm nhóm 4 hình dạng giấy A4, đo thời gian rơi 3 lần; mô phỏng PhET Projectile Motion (màn hình Drag), video BBC quả bóng bowling – lông vũ trong buồng chân không; sơ đồ đường dòng quanh tấm phẳng và giọt nước. Bảng ví dụ giảm/tăng lực cản; câu hỏi xe chạy nhanh tốn nhiên liệu; bài nhảy dù F_c = kv² (50 m/s; 5 m/s).",
@@ -790,7 +790,7 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment."
     },
     "mucTieu": {
-     "vi": "Hợp tác trực tuyến thiết kế dự án STEM (2.4.NC1a); tìm, lọc tư liệu đa phương tiện (1.1.NC1b); kiểm thử, điều chỉnh tham số hình dạng (NLd); phân tích vai trò AI trong thiết kế phương tiện xanh (NLa). Củng cố kiến thức lực cản, lực nâng, lực đẩy Archimedes và từ vựng tiếng Anh; giao nhiệm vụ về nhà.",
+     "vi": "Hợp tác trực tuyến thiết kế dự án STEM; tìm, lọc tư liệu đa phương tiện; kiểm thử, điều chỉnh tham số hình dạng (NLd); phân tích vai trò AI trong thiết kế phương tiện xanh (NLa). Củng cố kiến thức lực cản, lực nâng, lực đẩy Archimedes và từ vựng tiếng Anh; giao nhiệm vụ về nhà.",
      "en": "Work together online on a STEM project; search and filter media; test and adjust shape settings; analyse the role of AI in green vehicle design. Review drag, lift, upthrust and the English words; give homework."
     },
     "noiDung": {
@@ -1056,32 +1056,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
+         "vi": "3.1.NC1a",
+         "en": "3.1.NC1a"
         },
         {
-         "vi": "Dùng phần mềm mô phỏng dòng chảy để tự rút ra vì sao hình giọt nước giảm lực cản không khí.",
-         "en": "Use flow-simulation software to find out for yourself why a teardrop shape reduces air drag."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Hợp tác trực tuyến thiết kế dự án STEM nhỏ: mô hình máy bay hoặc tàu ngầm (lực nâng, lực đẩy Ác-si-mét).",
-         "en": "Work together online on a small STEM project: a model plane or submarine (lift, upthrust)."
-        }
-       ],
-       [
-        {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
-        },
-        {
-         "vi": "Tìm kiếm, lọc tư liệu đa phương tiện về lực nâng khi máy bay cất cánh hoặc lực cản lên vận động viên đua xe.",
-         "en": "Search for and filter media about lift at take-off or drag on racing cyclists."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS tạo và chỉnh sửa poster giải thích lực nâng, lực cản của xe, tàu, máy bay (Hoạt động 4, làm tại nhà). Minh chứng: tệp hoặc bản in poster, có ghi nguồn hình.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1148,7 +1128,7 @@ window.BAI_GIANG = {
      "bền vững"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (5.3.NC1a, 2.4.NC1a, 1.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 10 (mô phỏng PhET), slide 11 (mô phỏng dòng chảy), slide 22 (dự án STEM, tìm tư liệu) và slide 23 (AI). CFD = Computational Fluid Dynamics."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 10 (mô phỏng PhET), slide 11 (mô phỏng dòng chảy), slide 22 (dự án STEM, tìm tư liệu) và slide 23 (AI). CFD = Computational Fluid Dynamics."
   },
   {
    "phut": 4,
@@ -2116,7 +2096,7 @@ window.BAI_GIANG = {
      "tầm xa"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực cản phụ thuộc hình dạng và lực cản là nguyên nhân làm vật rơi chậm (Phụ lục I: khảo sát sự rơi của các vật hình dạng khác nhau; năng lực số 5.3.NC1a – dùng mô phỏng để tạo kiến thức mới). Cần mạng: bấm “▶ Mở ngay trên slide” (PhET và video đều nhúng được) hoặc “↗ Mở tab mới”. Video BBC bằng tiếng Anh, có thể chiếu đoạn hai lần thả (có không khí, rồi chân không) nếu thiếu giờ. Không có mạng: thầy/cô làm lại thí nghiệm tờ giấy phẳng – vo tròn (SGK, Hoạt động trang 77) và nhắc Bài 10 (ống Newton). Liên hệ Bài 10: trong chân không mọi vật rơi như nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực cản phụ thuộc hình dạng và lực cản là nguyên nhân làm vật rơi chậm (Phụ lục I: khảo sát sự rơi của các vật hình dạng khác nhau, năng lực số 3.1.NC1a – dùng mô phỏng để tạo kiến thức mới). Cần mạng: bấm “▶ Mở ngay trên slide” (PhET và video đều nhúng được) hoặc “↗ Mở tab mới”. Video BBC bằng tiếng Anh, có thể chiếu đoạn hai lần thả (có không khí, rồi chân không) nếu thiếu giờ. Không có mạng: thầy/cô làm lại thí nghiệm tờ giấy phẳng – vo tròn (SGK, Hoạt động trang 77) và nhắc Bài 10 (ống Newton). Liên hệ Bài 10: trong chân không mọi vật rơi như nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2142,8 +2122,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Mở phần mềm/ứng dụng mô phỏng ống khí động do giáo viên chuẩn bị; đặt lần lượt tấm phẳng, hình cầu, giọt nước vào dòng khí. **[5.3.NC1a]**",
-       "en": "Open the wind-tunnel simulation prepared by your teacher; put a flat plate, a sphere and a teardrop into the air flow one by one. **[5.3.NC1a]**"
+       "vi": "Mở phần mềm/ứng dụng mô phỏng ống khí động do giáo viên chuẩn bị; đặt lần lượt tấm phẳng, hình cầu, giọt nước vào dòng khí. ****",
+       "en": "Open the wind-tunnel simulation prepared by your teacher; put a flat plate, a sphere and a teardrop into the air flow one by one. ****"
       },
       {
        "vi": "Quan sát đường dòng, vùng xoáy; ghi lại lực cản mà phần mềm hiển thị; tự rút ra kết luận và chụp màn hình làm minh chứng.",
@@ -2201,7 +2181,7 @@ window.BAI_GIANG = {
      "ống khí động"
     ]
    ],
-   "meo": "Hoạt động năng lực số 5.3.NC1a (Phụ lục I/III). Hình là sơ đồ minh hoạ, không phải kết quả mô phỏng thật. Thầy/cô chọn phần mềm/ứng dụng mô phỏng dòng chảy phù hợp, kiểm tra trước trên máy của lớp. Không có máy tính: thổi máy sấy tóc (gió nhẹ) vào vật, đặt dải giấy mỏng hoặc sợi len phía sau để thấy vùng xoáy."
+   "meo": "Hoạt động năng lực số 3.1.NC1a (Phụ lục I/III). Hình là sơ đồ minh hoạ, không phải kết quả mô phỏng thật. Thầy/cô chọn phần mềm/ứng dụng mô phỏng dòng chảy phù hợp, kiểm tra trước trên máy của lớp. Không có máy tính: thổi máy sấy tóc (gió nhẹ) vào vật, đặt dải giấy mỏng hoặc sợi len phía sau để thấy vùng xoáy."
   },
   {
    "phut": 3,
@@ -3368,12 +3348,12 @@ window.BAI_GIANG = {
        "en": "Choose a topic: (A) the furthest-flying paper plane – change the wing shape and tilt; (B) a plastic-bottle submarine that dives and surfaces by taking in or pushing out water (upthrust)."
       },
       {
-       "vi": "Hợp tác trực tuyến: chia việc, lên kế hoạch, ghi kết quả đo trong một tài liệu/bảng tính dùng chung của nhóm; ghi rõ ai làm gì. **[2.4.NC1a]**",
-       "en": "Work together online: share jobs, make a plan and record results in a shared group document or spreadsheet; note who does what. **[2.4.NC1a]**"
+       "vi": "Hợp tác trực tuyến: chia việc, lên kế hoạch, ghi kết quả đo trong một tài liệu/bảng tính dùng chung của nhóm; ghi rõ ai làm gì. ****",
+       "en": "Work together online: share jobs, make a plan and record results in a shared group document or spreadsheet; note who does what. ****"
       },
       {
-       "vi": "Tìm tư liệu đa phương tiện (ảnh, video) minh hoạ lực nâng khi máy bay cất cánh hoặc lực cản lên vận động viên đua xe; dùng từ khoá phù hợp, chọn nguồn tin cậy, ghi nguồn. **[1.1.NC1b]**",
-       "en": "Find media (photos, videos) showing lift at take-off or drag on racing cyclists; use good keywords, choose reliable sources, give credit. **[1.1.NC1b]**"
+       "vi": "Tìm tư liệu đa phương tiện (ảnh, video) minh hoạ lực nâng khi máy bay cất cánh hoặc lực cản lên vận động viên đua xe; dùng từ khoá phù hợp, chọn nguồn tin cậy, ghi nguồn. ****",
+       "en": "Find media (photos, videos) showing lift at take-off or drag on racing cyclists; use good keywords, choose reliable sources, give credit. ****"
       },
       {
        "vi": "Sản phẩm: mô hình + báo cáo 3–5 slide (vẽ các lực, giải thích, số liệu thử nghiệm). Trình bày tuần sau.",
@@ -3423,7 +3403,7 @@ window.BAI_GIANG = {
      "thử nghiệm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ. — Hoạt động theo năng lực số 2.4.NC1a và 1.1.NC1b (Phụ lục I/III). Trên lớp: giao nhiệm vụ (4 phút); làm ở nhà, trình bày tiết sau. Lớp dùng công cụ trực tuyến mà nhà trường cho phép (thư mục chung của lớp). Tàu ngầm chai nhựa: chai có lỗ nhỏ, ống dẫn khí để thổi/hút – nhắc an toàn, dùng nước sạch."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ. — Hoạt động theo năng lực số 3.1.NC1a (Phụ lục I/III). Trên lớp: giao nhiệm vụ (4 phút); làm ở nhà, trình bày tiết sau. Lớp dùng công cụ trực tuyến mà nhà trường cho phép (thư mục chung của lớp). Tàu ngầm chai nhựa: chai có lỗ nhỏ, ống dẫn khí để thổi/hút – nhắc an toàn, dùng nước sạch."
   },
   {
    "phut": 5,

@@ -649,7 +649,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, think – pair – share."
     },
     "mucTieu": {
-     "vi": "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt dung riêng của nước bằng dụng cụ thực hành; xử lí số liệu bằng đồ thị t – τ; nêu nguyên nhân sai số; trung thực khi ghi số liệu. Hợp tác trên tệp chung, tổ chức – lưu trữ số liệu, tính sai số và tạo báo cáo số (1.3.NC1a, 2.4.NC1a, 3.2.NC1a); hiểu quy trình dữ liệu → xử lí → khớp hàm (huấn luyện mô hình), kiểm thử tham số đầu vào (NLc, NLd).",
+     "vi": "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt dung riêng của nước bằng dụng cụ thực hành; xử lí số liệu bằng đồ thị t – τ; nêu nguyên nhân sai số; trung thực khi ghi số liệu. Hợp tác trên tệp chung, tổ chức – lưu trữ số liệu, tính sai số và tạo báo cáo số; hiểu quy trình dữ liệu → xử lí → khớp hàm (huấn luyện mô hình), kiểm thử tham số đầu vào (NLc, NLd).",
      "en": "Choose a plan and measure c of water with practical apparatus; use a t – τ graph; explain the errors; record data honestly. Work in a shared file, organise data, calculate errors and make a digital report; understand data → processing → curve fitting (training a model) and test the inputs."
     },
     "noiDung": {
@@ -1075,32 +1075,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Tổ chức, lưu trữ dữ liệu thực hành đo nhiệt dung riêng và tính sai số trên thiết bị số.",
-         "en": "Organise and save the practical data and calculate the error on a digital device."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ số (Google Slides, Padlet…) để cùng nhóm thảo luận, thiết kế phương án và cùng viết báo cáo.",
-         "en": "Suggest digital tools (Google Slides, Padlet…) to discuss, plan the experiment and write the report together."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Chỉnh sửa, tích hợp dữ liệu thực nghiệm vào kiến thức đã có để tạo báo cáo số về nhiệt lượng và sự thay đổi nhiệt độ.",
-         "en": "Edit and combine experimental data with what you know to make a digital report on heat and temperature change."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: ở nhà, học sinh nhập số liệu đo nhiệt dung riêng của nhóm vào bảng tính có tên cột, đơn vị; tính giá trị trung bình. Minh chứng: bảng số liệu (tệp hoặc bản in).",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -2786,16 +2766,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**2.4.NC1a – Hợp tác:** mỗi nhóm mở một bảng Padlet hoặc một tệp Google Slides chung; mỗi bạn một việc: phương án, số liệu, đồ thị, nhận xét sai số.",
-       "en": "**2.4.NC1a – Collaborate:** each group opens a shared Padlet board or Google Slides file; each member has a job: plan, data, graph, error comment."
+       "vi": "**1.3.NC1b – Hợp tác:** mỗi nhóm mở một bảng Padlet hoặc một tệp Google Slides chung; mỗi bạn một việc: phương án, số liệu, đồ thị, nhận xét sai số.",
+       "en": "**1.3.NC1b – Collaborate:** each group opens a shared Padlet board or Google Slides file; each member has a job: plan, data, graph, error comment."
       },
       {
-       "vi": "**1.3.NC1a – Quản lí dữ liệu:** nhập bảng τ – t – P vào bảng tính; tính c và sai số tỉ đối δ = |c − 4 200| / 4 200 · 100%.",
-       "en": "**1.3.NC1a – Manage data:** enter the τ – t – P table in a spreadsheet; calculate c and the percentage error δ = |c − 4 200| / 4 200 × 100%."
+       "vi": "**1.3.NC1b – Quản lí dữ liệu:** nhập bảng τ – t – P vào bảng tính; tính c và sai số tỉ đối δ = |c − 4 200| / 4 200 · 100%.",
+       "en": "**1.3.NC1b – Manage data:** enter the τ – t – P table in a spreadsheet; calculate c and the percentage error δ = |c − 4 200| / 4 200 × 100%."
       },
       {
-       "vi": "**3.2.NC1a – Báo cáo số:** ghép đồ thị, kết quả, so sánh với Bảng 4.1 và giải thích nguyên nhân sai số thành báo cáo 4–5 trang chiếu của nhóm.",
-       "en": "**3.2.NC1a – Digital report:** put the graph, the result, the comparison with Table 4.1 and the reasons for the error into a 4–5 slide group report."
+       "vi": "**1.3.NC1b – Báo cáo số:** ghép đồ thị, kết quả, so sánh với Bảng 4.1 và giải thích nguyên nhân sai số thành báo cáo 4–5 trang chiếu của nhóm.",
+       "en": "**1.3.NC1b – Digital report:** put the graph, the result, the comparison with Table 4.1 and the reasons for the error into a 4–5 slide group report."
       }
      ],
      "so": true
@@ -2842,7 +2822,7 @@ window.BAI_GIANG = {
      "hợp tác"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 2.4.NC1a, 1.3.NC1a, 3.2.NC1a (Phụ lục I/III). Trên lớp chỉ giao việc và mở tệp; phần hoàn thiện báo cáo làm ở nhà (slide 24)."
+   "meo": "Hoạt động cho năng lực số 1.3.NC1b (Phụ lục I/III). Trên lớp chỉ giao việc và mở tệp; phần hoàn thiện báo cáo làm ở nhà (slide 24)."
   },
   {
    "phut": 6,
@@ -3717,8 +3697,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; finish the Application task, the workbook and the Lesson 4 practice test on the website."
       },
       {
-       "vi": "**Báo cáo thực hành số (2.4, 1.3, 3.2.NC1a):** hoàn thiện báo cáo nhóm trên tệp chung: phương án, bảng số liệu, đồ thị, kết quả c, sai số tỉ đối, nguyên nhân sai số.",
-       "en": "**Digital practical report (2.4, 1.3, 3.2.NC1a):** finish the group report in the shared file: plan, data table, graph, c, percentage error, reasons for the error."
+       "vi": "**Báo cáo thực hành số (2.4, 1.3):** hoàn thiện báo cáo nhóm trên tệp chung: phương án, bảng số liệu, đồ thị, kết quả c, sai số tỉ đối, nguyên nhân sai số.",
+       "en": "**Digital practical report (2.4, 1.3):** finish the group report in the shared file: plan, data table, graph, c, percentage error, reasons for the error."
       },
       {
        "vi": "**AI (NLc, NLd):** dùng bảng số liệu PPTVL 12, bỏ lần lượt từng điểm đo rồi khớp lại đường thẳng; nhận xét điểm nào ảnh hưởng nhiều nhất đến c.",
@@ -3767,7 +3747,7 @@ window.BAI_GIANG = {
      "nhiệt nóng chảy riêng"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (bài tập Vận dụng, SBT, xem trước Bài 5. Nhiệt nóng chảy riêng). Sản phẩm đáp ứng năng lực số 2.4, 1.3, 3.2.NC1a và NLc, NLd (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (bài tập Vận dụng, SBT, xem trước Bài 5. Nhiệt nóng chảy riêng). Sản phẩm đáp ứng năng lực số 2.4, 1.3, 1.3.NC1b và NLc, NLd (Phụ lục I/III)."
   },
   {
    "tieu": {

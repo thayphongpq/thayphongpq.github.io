@@ -514,7 +514,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Giải thích hiện tượng tĩnh điện kế mất điện tích; viết phương trình phân hạch bằng định luật bảo toàn số khối, điện tích; lập lịch bảo dưỡng máy xạ trị bằng định luật phóng xạ. Tính độ hụt khối, năng lượng liên kết riêng và so sánh độ bền bằng bảng tính (1.3.NC1a, NLc); xác định phản ứng toả hay thu năng lượng; xây dựng bảng so sánh phân hạch – nhiệt hạch dạng số (3.1.NC1a).",
+     "vi": "Giải thích hiện tượng tĩnh điện kế mất điện tích; viết phương trình phân hạch bằng định luật bảo toàn số khối, điện tích; lập lịch bảo dưỡng máy xạ trị bằng định luật phóng xạ. Tính độ hụt khối, năng lượng liên kết riêng và so sánh độ bền bằng bảng tính (NLc); xác định phản ứng toả hay thu năng lượng; xây dựng bảng so sánh phân hạch – nhiệt hạch dạng số.",
      "en": "Explain the electroscope; write a fission equation; make a service schedule with the decay law. Calculate mass defects and binding energy per nucleon in a spreadsheet; decide whether energy is released or absorbed; build a digital fission–fusion table."
     },
     "noiDung": {
@@ -608,7 +608,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, modelling (graphs). Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Giải thích sự lệch hướng hạt α bằng lực đẩy tĩnh điện; vẽ đồ thị H theo t và ước lượng chu kì bán rã từ Bảng 25.1; thấy tính ngẫu nhiên của phân rã qua mô phỏng và thí nghiệm thật (5.2.NC1b, NLd). Vận dụng định luật phóng xạ xác định tuổi cổ vật; tính khối lượng nhiên liệu, lượng than tương đương; giải bài toán thực tiễn chiếu xạ và dược chất phóng xạ.",
+     "vi": "Giải thích sự lệch hướng hạt α bằng lực đẩy tĩnh điện; vẽ đồ thị H theo t và ước lượng chu kì bán rã từ Bảng 25.1; thấy tính ngẫu nhiên của phân rã qua mô phỏng và thí nghiệm thật (NLd). Vận dụng định luật phóng xạ xác định tuổi cổ vật; tính khối lượng nhiên liệu, lượng than tương đương; giải bài toán thực tiễn chiếu xạ và dược chất phóng xạ.",
      "en": "Explain alpha scattering; plot H against t and estimate the half-life; see the randomness of decay in a simulation and a real experiment. Use the decay law to date old wood; calculate fuel and coal masses; solve real-life irradiation and radioactive drug problems."
     },
     "noiDung": {
@@ -846,7 +846,7 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Dùng bảng tính mô phỏng N, H theo t và kiểm thử tham số N₀, λ (NLd); dùng công cụ tính số để xác định tuổi (5.2.NC1b); trình bày quy trình dữ liệu của AI và kiểm chứng kết quả của chatbot (NLc). Kiểm tra nhanh mức độ hiểu bài; hệ thống công thức; giao nhiệm vụ ôn tập cuối năm.",
+     "vi": "Dùng bảng tính mô phỏng N, H theo t và kiểm thử tham số N₀, λ (NLd); dùng công cụ tính số để xác định tuổi; trình bày quy trình dữ liệu của AI và kiểm chứng kết quả của chatbot (NLc). Kiểm tra nhanh mức độ hiểu bài; hệ thống công thức; giao nhiệm vụ ôn tập cuối năm.",
      "en": "Simulate N and H against t in a spreadsheet and test N₀ and λ; find an age with a digital tool; describe how AI handles data and check a chatbot's answer. Quick check; sum up the formulas; give end-of-year review tasks."
     },
     "noiDung": {
@@ -1086,32 +1086,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "6.3.NC1a",
+         "en": "6.3.NC1a"
         },
         {
-         "vi": "Tổ chức bảng dữ liệu số về khối lượng hạt nhân, độ hụt khối để tính năng lượng một cách hệ thống (slide 11).",
-         "en": "Organise a digital data table of nuclear masses and mass defects to calculate energies step by step (slide 11)."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo, chỉnh sửa bảng hệ thống hoá phân hạch – nhiệt hạch dạng số (slide 13).",
-         "en": "Create and edit a digital summary table of fission and fusion (slide 13)."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ tính số hoặc mô phỏng để xác định tuổi cổ vật, thạch học (slide 15, 22).",
-         "en": "Use a digital calculator or a simulation to find the age of old objects and rocks (slides 15, 22)."
+         "vi": "Đánh giá được độ chính xác và tin cậy của các hệ thống AI. Cụ thể trong bài: trên lớp, với bản in, học sinh nhận lời giải in sẵn do công cụ AI tạo, tìm lỗi, sửa bằng công thức và đơn vị, nêu mức độ tin cậy của lời giải. Minh chứng: phiếu chỉ lỗi và lời giải đã sửa.",
+         "en": "Use AI tools responsibly in learning."
         }
        ],
        [
@@ -1923,8 +1903,8 @@ window.BAI_GIANG = {
     "en": "Period 1 · Activity 2.1. Problems on nuclear reactions and energy"
    },
    "tieu": {
-    "vi": "Bảng dữ liệu số: độ hụt khối và năng lượng liên kết riêng (1.3.NC1a)",
-    "en": "Digital data table: mass defect and binding energy per nucleon (1.3.NC1a)"
+    "vi": "Bảng dữ liệu số: độ hụt khối và năng lượng liên kết riêng ",
+    "en": "Digital data table: mass defect and binding energy per nucleon "
    },
    "khoi": [
     {
@@ -2123,7 +2103,7 @@ window.BAI_GIANG = {
      "kéo (sao chép) công thức xuống"
     ]
    ],
-   "meo": "Năng lực số 1.3.NC1a và AI – NLc (quy trình dữ liệu khối lượng → thuật toán tính năng lượng liên kết → đánh giá độ bền) theo Phụ lục I/III; không có trong PowerPoint. Khối lượng hạt nhân do người soạn tính (xem chú thích đầu tệp); m_p = 1,00728 amu, m_n = 1,00866 amu. Máy tính dùng dấu phẩy thập phân thì gõ 1,00728 và dấu ; trong công thức. Kí hiệu E_lk, E_lkr thống nhất với Bài 22. Hình nang-luong-lien-ket-rieng.svg tự vẽ: 4 điểm của bảng (xanh) và ²H, ¹²⁰Sn, ²⁰⁸Pb (giá trị tra cứu: 1,11; 8,51; 7,87 MeV/nucleon), đường xám chỉ là xu hướng."
+   "meo": "Năng lực số 6.3.NC1a và AI – NLc (quy trình dữ liệu khối lượng → thuật toán tính năng lượng liên kết → đánh giá độ bền) theo Phụ lục I/III; không có trong PowerPoint. Khối lượng hạt nhân do người soạn tính (xem chú thích đầu tệp); m_p = 1,00728 amu, m_n = 1,00866 amu. Máy tính dùng dấu phẩy thập phân thì gõ 1,00728 và dấu; trong công thức. Kí hiệu E_lk, E_lkr thống nhất với Bài 22. Hình nang-luong-lien-ket-rieng.svg tự vẽ: 4 điểm của bảng (xanh) và ²H, ¹²⁰Sn, ²⁰⁸Pb (giá trị tra cứu: 1,11; 8,51; 7,87 MeV/nucleon), đường xám chỉ là xu hướng."
   },
   {
    "phut": 5,
@@ -2235,8 +2215,8 @@ window.BAI_GIANG = {
     "en": "Period 1 · Activity 2.1. Problems on nuclear reactions and energy"
    },
    "tieu": {
-    "vi": "Bảng so sánh phân hạch và nhiệt hạch (3.1.NC1a)",
-    "en": "Comparing fission and fusion (3.1.NC1a)"
+    "vi": "Bảng so sánh phân hạch và nhiệt hạch ",
+    "en": "Comparing fission and fusion "
    },
    "khoi": [
     {
@@ -2372,7 +2352,7 @@ window.BAI_GIANG = {
      "nhiệt độ"
     ]
    ],
-   "meo": "Năng lực số 3.1.NC1a (Phụ lục I/III). Số liệu 0,85 và 3,5 MeV/nucleon do người soạn tính (200/236; 17,6/5). Hình phan-hach-nhiet-hach.svg tự vẽ (sản phẩm phân hạch lấy theo Ví dụ 2). Hết tiết 1."
+   "meo": "Năng lực số 6.3.NC1a (Phụ lục I/III). Số liệu 0,85 và 3,5 MeV/nucleon do người soạn tính (200/236; 17,6/5). Hình phan-hach-nhiet-hach.svg tự vẽ (sản phẩm phân hạch lấy theo Ví dụ 2). Hết tiết 1."
   },
   {
    "phut": 6,
@@ -2623,7 +2603,7 @@ window.BAI_GIANG = {
      "tốc độ đếm"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026) cho năng lực số 5.2.NC1b và khung 3439 NLd (Phụ lục I/III: dùng phần mềm mô phỏng để quan sát quy luật phân rã), nối với Bài 2 (Bảng 25.1). Mô phỏng Walter Fendt: “↗ Mở tab mới”; T cố định 20 s, không đổi được N₀, λ → phần thay đổi tham số làm bằng bảng tính ở slide 22. Video: “▶ Mở ngay trên slide”; chỉ chiếu đoạn đếm và vẽ đồ thị nếu thiếu giờ. Giá trị T(²³⁴ᵐPa) ≈ 1,17 phút là số liệu tra cứu (không có trong SGK).",
+   "meo": "Slide thêm (13/12/2026) cho năng lực số 6.3.NC1a và khung 3439 NLd (Phụ lục I/III: dùng phần mềm mô phỏng để quan sát quy luật phân rã), nối với Bài 2 (Bảng 25.1). Mô phỏng Walter Fendt: “↗ Mở tab mới”; T cố định 20 s, không đổi được N₀, λ → phần thay đổi tham số làm bằng bảng tính ở slide 22. Video: “▶ Mở ngay trên slide”; chỉ chiếu đoạn đếm và vẽ đồ thị nếu thiếu giờ. Giá trị T(²³⁴ᵐPa) ≈ 1,17 phút là số liệu tra cứu (không có trong SGK).",
    "them": true
   },
   {
@@ -3231,8 +3211,8 @@ window.BAI_GIANG = {
     "en": "Period 3 · Activity 4. Application"
    },
    "tieu": {
-    "vi": "Mô phỏng phân rã và kiểm chứng tuổi cổ vật (5.2.NC1b, AI – NLc, NLd)",
-    "en": "Simulating decay and checking an age (5.2.NC1b, AI – NLc, NLd)"
+    "vi": "Mô phỏng phân rã và kiểm chứng tuổi cổ vật (AI – NLc, NLd)",
+    "en": "Simulating decay and checking an age (AI – NLc, NLd)"
    },
    "khoi": [
     {
@@ -3308,7 +3288,7 @@ window.BAI_GIANG = {
      "kiểm chứng"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Năng lực số 5.2.NC1b và khung 3439 NLc, NLd theo Phụ lục I/III; không có trong PowerPoint. Không có máy tính trong lớp: chiếu bảng tính mẫu, HS dùng máy tính cầm tay; phần chatbot làm ở nhà (không bắt buộc tài khoản; có thể dùng chung máy của thầy). Bảng tính dùng dấu phẩy thập phân thì thay dấu , trong LOG bằng ;. Mô phỏng Walter Fendt ở slide 15 có T cố định nên phần đổi N₀, λ (NLd) làm bằng bảng tính ở slide này."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Năng lực số 6.3.NC1a và khung 3439 NLc, NLd theo Phụ lục I/III; không có trong PowerPoint. Không có máy tính trong lớp: chiếu bảng tính mẫu, HS dùng máy tính cầm tay; phần chatbot làm ở nhà (không bắt buộc tài khoản; có thể dùng chung máy của thầy). Bảng tính dùng dấu phẩy thập phân thì thay dấu, trong LOG bằng;. Mô phỏng Walter Fendt ở slide 15 có T cố định nên phần đổi N₀, λ (NLd) làm bằng bảng tính ở slide này."
   },
   {
    "phut": 4,
@@ -3532,8 +3512,8 @@ window.BAI_GIANG = {
        "en": "Draw a mind map of Chapter IV (on paper or with an app) and post it on the class Padlet."
       },
       {
-       "vi": "Hoàn thiện bảng phân hạch – nhiệt hạch dạng số (3.1.NC1a) và bảng tính mô phỏng phân rã (5.2.NC1b); ghi nhận xét khi đổi N₀, λ.",
-       "en": "Finish the digital fission–fusion table (3.1.NC1a) and the decay simulation spreadsheet (5.2.NC1b); write notes on changing N₀ and λ."
+       "vi": "Hoàn thiện bảng phân hạch – nhiệt hạch dạng số và bảng tính mô phỏng phân rã; ghi nhận xét khi đổi N₀, λ.",
+       "en": "Finish the digital fission–fusion table and the decay simulation spreadsheet; write notes on changing N₀ and λ."
       },
       {
        "vi": "Tìm hiểu một số ảnh hưởng của bom nguyên tử, chiến tranh hạt nhân đến con người (ghi ít nhất 2 nguồn); báo cáo ở tiết sau.",

@@ -736,7 +736,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Đọc đồ thị F – Δl để so sánh độ cứng, nhận ra lò xo không tuân theo định luật Hooke; giải thích ứng dụng lực đàn hồi trong đời sống. Tổ chức, lưu trữ số liệu và tính độ cứng trên bảng tính (1.3.NC1a); xử lí sự cố thiết bị đo (5.1.NC1a); tạo slide/báo cáo số mô hình biến dạng (3.1.NC1a); nhận thức vai trò AI và cảm biến biến dạng, đề xuất hệ thống cảnh báo, đánh giá dự báo của AI (NLd, NLc). Củng cố tính k, Δl, l; nhận biết biến dạng nén; chiều lực đàn hồi; đọc công thức bằng tiếng Anh.",
+     "vi": "Đọc đồ thị F – Δl để so sánh độ cứng, nhận ra lò xo không tuân theo định luật Hooke; giải thích ứng dụng lực đàn hồi trong đời sống. Tổ chức, lưu trữ số liệu và tính độ cứng trên bảng tính; xử lí sự cố thiết bị đo; tạo slide/báo cáo số mô hình biến dạng; nhận thức vai trò AI và cảm biến biến dạng, đề xuất hệ thống cảnh báo, đánh giá dự báo của AI (NLd, NLc). Củng cố tính k, Δl, l; nhận biết biến dạng nén; chiều lực đàn hồi; đọc công thức bằng tiếng Anh.",
      "en": "Read F–Δl graphs to compare spring constants and spot a spring that does not obey Hooke's law; explain uses of elastic force. Organise data and find k in a spreadsheet; deal with measuring problems; make slides or a digital report; learn how AI and strain sensors watch structures; plan a warning system; judge an AI forecast. Practise k, Δl and l; spot compression; the direction of elastic force; read formulas in English."
     },
     "noiDung": {
@@ -1097,32 +1097,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Tổ chức, lưu trữ số liệu thí nghiệm (lực đàn hồi, độ biến dạng) trên bảng tính và tính độ cứng lò xo.",
-         "en": "Organise and store experiment data (elastic force, deformation) in a spreadsheet and calculate the spring constant."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo nội dung số (slide, báo cáo số) trình bày mô hình minh hoạ các loại biến dạng trong thực tế.",
-         "en": "Create digital content (slides, a digital report) to present models of real deformations."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Đánh giá sự cố khi dùng thiết bị đo (lực kế bị kẹt, lò xo dãn quá giới hạn) và đề xuất cách khắc phục.",
-         "en": "Spot problems with measuring tools (a stuck force meter, an over-stretched spring) and suggest fixes."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS nhập số liệu lực – độ dãn vào bảng tính, sắp xếp, vẽ đồ thị và xác định độ cứng của lò xo (Hoạt động 4, làm tại nhà). Minh chứng: tệp bảng tính (hoặc bản in) có bảng số liệu, đồ thị và giá trị độ cứng.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -1193,7 +1173,7 @@ window.BAI_GIANG = {
      "lực kế"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.3.NC1a, 3.1.NC1a, 5.1.NC1a; mục tiêu tích hợp AI; khung 3439 NLd, NLc). Các năng lực này được thực hiện ở slide 19 (bảng tính tìm độ cứng, sự cố thiết bị, báo cáo số) và slide 20 (hệ thống AI cảnh báo biến dạng công trình)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.3.NC1b, mục tiêu tích hợp AI, khung 3439 NLd, NLc). Các năng lực này được thực hiện ở slide 19 (bảng tính tìm độ cứng, sự cố thiết bị, báo cáo số) và slide 20 (hệ thống AI cảnh báo biến dạng công trình)."
   },
   {
    "phut": 4,
@@ -3130,20 +3110,20 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Nhập số liệu đo được: cột A khối lượng m (kg), cột B độ dãn Δl (m). Cột C lực F = m·g: `=A2*9.8`; cột D: `=C2/B2`. **[1.3.NC1a]**",
-          "en": "Type your data: column A mass m (kg), column B extension Δl (m). Column C force F = m·g: `=A2*9.8`; column D: `=C2/B2`. **[1.3.NC1a]**"
+          "vi": "Nhập số liệu đo được: cột A khối lượng m (kg), cột B độ dãn Δl (m). Cột C lực F = m·g: `=A2*9.8`; cột D: `=C2/B2`. ****",
+          "en": "Type your data: column A mass m (kg), column B extension Δl (m). Column C force F = m·g: `=A2*9.8`; column D: `=C2/B2`. ****"
          },
          {
           "vi": "Vẽ biểu đồ phân tán F theo Δl, thêm đường xu hướng tuyến tính đi qua gốc; hệ số góc = k. Hoặc `=SLOPE(C2:C5,B2:B5)`.",
           "en": "Draw a scatter chart of F against Δl and add a linear trendline through the origin; its slope is k. Or use `=SLOPE(C2:C5,B2:B5)`."
          },
          {
-          "vi": "Gặp sự cố? Lực kế bị kẹt → gõ nhẹ, chỉnh vạch 0 trước khi đo; lò xo dãn quá giới hạn (không co lại như cũ) → loại số liệu đó, thay lò xo, treo vật nhẹ hơn. **[5.1.NC1a]**",
-          "en": "Problems? A stuck force meter → tap it gently and set it to zero first. An over-stretched spring (it does not go back) → remove that data, change the spring, use lighter masses. **[5.1.NC1a]**"
+          "vi": "Gặp sự cố? Lực kế bị kẹt → gõ nhẹ, chỉnh vạch 0 trước khi đo; lò xo dãn quá giới hạn (không co lại như cũ) → loại số liệu đó, thay lò xo, treo vật nhẹ hơn. ****",
+          "en": "Problems? A stuck force meter → tap it gently and set it to zero first. An over-stretched spring (it does not go back) → remove that data, change the spring, use lighter masses. ****"
          },
          {
-          "vi": "Nhóm làm slide/báo cáo số: ảnh thí nghiệm, bảng, đồ thị, mô hình minh hoạ các loại biến dạng (cầu, giảm xóc, nệm lò xo). **[3.1.NC1a]**",
-          "en": "Each group makes slides or a digital report: photos of the experiment, the table, the graph, and models of deformation (bridges, shock absorbers, mattresses). **[3.1.NC1a]**"
+          "vi": "Nhóm làm slide/báo cáo số: ảnh thí nghiệm, bảng, đồ thị, mô hình minh hoạ các loại biến dạng (cầu, giảm xóc, nệm lò xo). ****",
+          "en": "Each group makes slides or a digital report: photos of the experiment, the table, the graph, and models of deformation (bridges, shock absorbers, mattresses). ****"
          }
         ],
         "so": true
@@ -3310,7 +3290,7 @@ window.BAI_GIANG = {
      "sai số"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1a: tổ chức, lưu trữ dữ liệu, tính độ cứng trên bảng tính; 5.1.NC1a: sự cố lực kế bị kẹt, lò xo dãn quá giới hạn; 3.1.NC1a: slide/báo cáo số về mô hình biến dạng) và phẩm chất trung thực khi ghi số liệu. Số liệu minh hoạ đã tính lại: 0,49/0,010 = 49; 0,98/0,019 = 51,58; 1,47/0,030 = 49; 1,96/0,040 = 49; trung bình 49,6 N/m. Máy cài tiếng Việt dùng dấu ; và dấu phẩy thập phân trong công thức (=A2*9,8). Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Báo cáo số giao về nhà."
+   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1b: tổ chức, lưu trữ dữ liệu, tính độ cứng trên bảng tính, 1.3.NC1b: sự cố lực kế bị kẹt, lò xo dãn quá giới hạn, 1.3.NC1b: slide/báo cáo số về mô hình biến dạng) và phẩm chất trung thực khi ghi số liệu. Số liệu minh hoạ đã tính lại: 0,49/0,010 = 49; 0,98/0,019 = 51,58; 1,47/0,030 = 49; 1,96/0,040 = 49; trung bình 49,6 N/m. Máy cài tiếng Việt dùng dấu; và dấu phẩy thập phân trong công thức (=A2*9,8). Không có máy tính: tính bằng máy tính cầm tay, vẽ đồ thị trên giấy kẻ ô. Báo cáo số giao về nhà."
   },
   {
    "phut": 4,

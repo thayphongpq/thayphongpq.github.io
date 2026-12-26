@@ -671,8 +671,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Phát biểu và vận dụng được định luật Lenz để xác định chiều dòng điện cảm ứng; hợp tác trực tuyến viết báo cáo nhóm (2.4.NC1a).",
-     "en": "State and use Lenz's law to find the direction of the induced current; write a group report online together (2.4.NC1a)."
+     "vi": "Phát biểu và vận dụng được định luật Lenz để xác định chiều dòng điện cảm ứng; hợp tác trực tuyến viết báo cáo nhóm.",
+     "en": "State and use Lenz's law to find the direction of the induced current; write a group report online together."
     },
     "noiDung": {
      "vi": "Thí nghiệm 2 – Hoạt động 2 tr68 (Hình 16.7) và Hoạt động tr69; phát biểu định luật Lenz; 4 bước xác định chiều; câu hỏi cực Nam lại gần; báo cáo nhóm trên Google Docs/Padlet; thử thách vòng nhôm nhảy (phần thêm).",
@@ -741,8 +741,8 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning), visual aids. Techniques: questioning."
     },
     "mucTieu": {
-     "vi": "Vận dụng định luật Lenz xác định chiều dòng điện trong thanh trượt; nhận ra suất điện động cảm ứng phụ thuộc tốc độ biến thiên từ thông. Phát biểu được định luật Faraday; vận dụng e_c = −N·ΔΦ/Δt để tính suất điện động cảm ứng. Tổ chức, lưu trữ dữ liệu số để kiểm chứng định luật Faraday (1.3.NC1a); đề xuất mô hình AI tối ưu sản xuất điện tái tạo (NLa); cải tiến câu lệnh và đánh giá sạc không dây có AI (NLc). Giải thích được một số ứng dụng đơn giản của hiện tượng cảm ứng điện từ trong thực tế.",
-     "en": "Use Lenz's law for the sliding rod; see that the induced emf depends on the rate of change of flux. State Faraday's law; use e_c = −N·ΔΦ/Δt to calculate the induced emf. Organise and store data to check Faraday's law (1.3.NC1a); propose an AI model for renewable electricity (NLa); improve prompts and judge AI wireless chargers (NLc). Explain some simple real-life uses of electromagnetic induction."
+     "vi": "Vận dụng định luật Lenz xác định chiều dòng điện trong thanh trượt; nhận ra suất điện động cảm ứng phụ thuộc tốc độ biến thiên từ thông. Phát biểu được định luật Faraday; vận dụng e_c = −N·ΔΦ/Δt để tính suất điện động cảm ứng. Tổ chức, lưu trữ dữ liệu số để kiểm chứng định luật Faraday; đề xuất mô hình AI tối ưu sản xuất điện tái tạo (NLa); cải tiến câu lệnh và đánh giá sạc không dây có AI (NLc). Giải thích được một số ứng dụng đơn giản của hiện tượng cảm ứng điện từ trong thực tế.",
+     "en": "Use Lenz's law for the sliding rod; see that the induced emf depends on the rate of change of flux. State Faraday's law; use e_c = −N·ΔΦ/Δt to calculate the induced emf. Organise and store data to check Faraday's law; propose an AI model for renewable electricity (NLa); improve prompts and judge AI wireless chargers (NLc). Explain some simple real-life uses of electromagnetic induction."
     },
     "noiDung": {
      "vi": "Hoạt động SGK tr70 (Hình 16.9): diện tích mạch giảm, ΔS = −MN·vΔt, dòng cảm ứng từ M đến N; trượt nhanh → kim lệch nhiều. e_c = −ΔΦ/Δt, cuộn N vòng e_c = −N·ΔΦ/Δt; ý nghĩa dấu “−”; thanh trượt |e_c| = Bvℓ; Ví dụ 3 (1 V), Ví dụ 4 (3 V). Bảng số liệu giả định Φ(t), công thức bảng tính, đồ thị Φ–t; sơ đồ nguồn tái tạo → AI → lưới điện thông minh; so sánh hai câu lệnh cho chatbot. Máy phát điện, sạc không dây, bếp từ, micro điện động, cổng an ninh: tìm nguyên nhân từ thông biến thiên.",
@@ -1187,28 +1187,8 @@ window.BAI_GIANG = {
          "en": "1.1.NC1b"
         },
         {
-         "vi": "Tìm kiếm, lọc mô phỏng thí nghiệm (như PhET) về nam châm chuyển động qua cuộn dây làm xuất hiện dòng điện cảm ứng.",
-         "en": "Search for and filter simulations (such as PhET) of a magnet moving through a coil and making an induced current."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Tổ chức, lưu trữ dữ liệu số (từ thông, suất điện động) để tính toán và kiểm chứng định luật Faraday.",
-         "en": "Organise and store digital data (flux, emf) to calculate and check Faraday's law."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác trực tuyến (Padlet, Google Docs) để nhóm cùng viết báo cáo về chiều dòng điện cảm ứng theo định luật Lenz.",
-         "en": "Suggest online tools (Padlet, Google Docs) so the group can write a report together on the direction of the induced current (Lenz's law)."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: ở nhà, học sinh chọn từ khoá, dùng bộ lọc tìm kiếm để lấy được 2 nguồn về từ thông, hiện tượng cảm ứng điện từ; ghi đủ địa chỉ, đơn vị đăng, ngày truy cập và đối chiếu nội dung với SGK. Minh chứng: Phiếu tìm kiếm thông tin.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1279,7 +1259,7 @@ window.BAI_GIANG = {
      "câu lệnh cho AI"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 13–14 (1.1.NC1b: tìm mô phỏng, rồi đối chiếu với mô phỏng PhET đã kiểm tra), 17 (2.4.NC1a), 22 (1.3.NC1a), 23 (NLa, NLc) và nhiệm vụ về nhà."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể: slide 13–14 (1.1.NC1b: tìm mô phỏng, rồi đối chiếu với mô phỏng PhET đã kiểm tra), 17, 22, 23 (NLa, NLc) và nhiệm vụ về nhà."
   },
   {
    "phut": 4,
@@ -2840,8 +2820,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**Báo cáo nhóm (2.4.NC1a):** mỗi nhóm tạo một tệp Google Docs (hoặc một cột trên Padlet) chung; mỗi thành viên viết một trường hợp (N lại gần, N ra xa, S lại gần, S ra xa): vẽ B⃗, B⃗c, chiều dòng điện; cả nhóm góp ý bằng bình luận, thống nhất bản cuối.",
-      "en": "**Group report (2.4.NC1a):** each group makes one shared Google Docs file (or a Padlet column); each member writes one case (N in, N out, S in, S out): draw B⃗, B⃗c and the current; the group comments and agrees on a final version."
+      "vi": "**Báo cáo nhóm:** mỗi nhóm tạo một tệp Google Docs (hoặc một cột trên Padlet) chung; mỗi thành viên viết một trường hợp (N lại gần, N ra xa, S lại gần, S ra xa): vẽ B⃗, B⃗c, chiều dòng điện; cả nhóm góp ý bằng bình luận, thống nhất bản cuối.",
+      "en": "**Group report:** each group makes one shared Google Docs file (or a Padlet column); each member writes one case (N in, N out, S in, S out): draw B⃗, B⃗c and the current; the group comments and agrees on a final version."
      }
     }
    ],
@@ -2884,7 +2864,7 @@ window.BAI_GIANG = {
      "bình luận, góp ý"
     ]
    ],
-   "meo": "Câu hỏi tự soạn theo định luật Lenz. Hoạt động cho năng lực số 2.4.NC1a (Phụ lục I/III). Lớp không có máy: làm trên giấy A3, chụp ảnh tải lên Padlet ở nhà. Hoàn thiện báo cáo ở nhà (slide 30)."
+   "meo": "Câu hỏi tự soạn theo định luật Lenz. Hoạt động cho năng lực số 1.1.NC1b (Phụ lục I/III). Lớp không có máy: làm trên giấy A3, chụp ảnh tải lên Padlet ở nhà. Hoàn thiện báo cáo ở nhà (slide 30)."
   },
   {
    "them": true,
@@ -3305,8 +3285,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "**1.3.NC1a:** nhập t, Φ vào bảng tính; cột e: `=100*(B3-B2)/1000/(A3-A2)`; lưu tệp tên rõ ràng trong thư mục nhóm.",
-          "en": "**1.3.NC1a:** enter t and Φ in a spreadsheet; e column: `=100*(B3-B2)/1000/(A3-A2)`; save the file with a clear name in the group folder."
+          "vi": "**1.1.NC1b:** nhập t, Φ vào bảng tính; cột e: `=100*(B3-B2)/1000/(A3-A2)`; lưu tệp tên rõ ràng trong thư mục nhóm.",
+          "en": "**1.1.NC1b:** enter t and Φ in a spreadsheet; e column: `=100*(B3-B2)/1000/(A3-A2)`; save the file with a clear name in the group folder."
          },
          {
           "vi": "Vẽ đồ thị Φ theo t: đoạn dốc đều → e không đổi; đoạn dốc ít hơn → e nhỏ hơn.",
@@ -3363,7 +3343,7 @@ window.BAI_GIANG = {
      "dữ liệu"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1a (Phụ lục I/III). Số liệu là giả định (ghi rõ trên slide) – nếu có cảm biến từ trường/bộ thu dữ liệu thì thay bằng số liệu đo thật. Kiểm tra: (1,2·10⁻³ Wb)/0,02 s · 100 = 6 V; (0,4·10⁻³)/0,02 · 100 = 2 V. Công thức bảng tính chia 1000 để đổi mWb ra Wb (cột A: t, cột B: Φ)."
+   "meo": "Hoạt động cho năng lực số 1.1.NC1b (Phụ lục I/III). Số liệu là giả định (ghi rõ trên slide) – nếu có cảm biến từ trường/bộ thu dữ liệu thì thay bằng số liệu đo thật. Kiểm tra: (1,2·10⁻³ Wb)/0,02 s · 100 = 6 V; (0,4·10⁻³)/0,02 · 100 = 2 V. Công thức bảng tính chia 1000 để đổi mWb ra Wb (cột A: t, cột B: Φ)."
   },
   {
    "phut": 6,
@@ -4082,8 +4062,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do the workbook exercises and the Lesson 16 practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (2.4.NC1a, 1.3.NC1a):** hoàn thiện báo cáo nhóm về định luật Lenz trên tài liệu chung; nộp bảng tính kiểm chứng định luật Faraday.",
-       "en": "**Digital products (2.4.NC1a, 1.3.NC1a):** finish the group report on Lenz's law in the shared document; hand in the spreadsheet that checks Faraday's law."
+       "vi": "**Sản phẩm số:** hoàn thiện báo cáo nhóm về định luật Lenz trên tài liệu chung; nộp bảng tính kiểm chứng định luật Faraday.",
+       "en": "**Digital products:** finish the group report on Lenz's law in the shared document; hand in the spreadsheet that checks Faraday's law."
       },
       {
        "vi": "**AI (NLa):** viết 5–7 câu (hoặc sơ đồ) đề xuất một giải pháp AI giúp một nhà máy điện gió/thuỷ điện ở địa phương giảm lãng phí điện năng.",
@@ -4132,7 +4112,7 @@ window.BAI_GIANG = {
      "nhà máy điện"
     ]
    ],
-   "meo": "Theo PowerPoint KGV (hướng dẫn về nhà: xem trước Bài 17). Sản phẩm số và AI đáp ứng 2.4.NC1a, 1.3.NC1a, NLa."
+   "meo": "Theo PowerPoint KGV (hướng dẫn về nhà: xem trước Bài 17). Sản phẩm số và AI đáp ứng 1.1.NC1b, NLa."
   },
   {
    "tieu": {

@@ -394,7 +394,7 @@ window.BAI_GIANG = {
      "en": "Know the aims of the practical; review the parallelogram rule, moments and the principle of moments; raise the question of finding a resultant with lab equipment."
     },
     "noiDung": {
-     "vi": "Giới thiệu mục tiêu, năng lực số 1.3.NC1a, 3.2.NC1a, 5.1.NC1a và AI (NLc, NLd); trò chơi “Đào vàng” 6 câu + 1 ô may mắn.",
+     "vi": "Giới thiệu mục tiêu, năng lực số 1.3.NC1b và AI (NLc, NLd); trò chơi “Đào vàng” 6 câu + 1 ô may mắn.",
      "en": "Objectives, digital skills and AI; the Gold digging game with 6 questions and a lucky box."
     },
     "sanPham": {
@@ -558,8 +558,8 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), problem posing and solving (theoretical reasoning), visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Viết được công thức hợp lực hai lực đồng quy, phân tích lực thành hai thành phần vuông góc, quy tắc hợp lực song song; nêu được dụng cụ và các bước đo F_tn; dự đoán F_lt. Đo được F₁, F₂, α, F_tn; tính F_lt, sai số; dùng bảng tính tổ chức và so sánh số liệu (1.3.NC1a); nhận xét, chỉ ra nguyên nhân sai số và phương án khác.",
-     "en": "Write the formulas for adding concurrent and parallel forces and resolving a force; name the equipment and the steps to measure F_tn; predict F_lt. Measure F₁, F₂, α and F_tn; calculate F_lt and the error; use a spreadsheet (1.3.NC1a); evaluate, find causes of error, suggest another method."
+     "vi": "Viết được công thức hợp lực hai lực đồng quy, phân tích lực thành hai thành phần vuông góc, quy tắc hợp lực song song; nêu được dụng cụ và các bước đo F_tn; dự đoán F_lt. Đo được F₁, F₂, α, F_tn; tính F_lt, sai số; dùng bảng tính tổ chức và so sánh số liệu; nhận xét, chỉ ra nguyên nhân sai số và phương án khác.",
+     "en": "Write the formulas for adding concurrent and parallel forces and resolving a force; name the equipment and the steps to measure F_tn; predict F_lt. Measure F₁, F₂, α and F_tn; calculate F_lt and the error; use a spreadsheet; evaluate, find causes of error, suggest another method."
     },
     "noiDung": {
      "vi": "F = √(F₁² + F₂² + 2F₁F₂·cos α); F_x = F·cos θ, F_y = F·sin θ; F₁·OA = F₂·OB; dụng cụ phần I; thảo luận 3 câu; 7 bước tiến hành; mô phỏng PhET và video thí nghiệm thật (slide thêm). Đo với ba góc khoảng 60°, 90°, 120°; điền Bảng 22.1; công thức bảng tính =SQRT(…COS(RADIANS(…))); nhận xét; phương án ròng rọc – quả cân.",
@@ -668,8 +668,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Đo được F₁, F₂, α, F_tn; tính F_lt, sai số; dùng bảng tính tổ chức và so sánh số liệu (1.3.NC1a); nhận xét, chỉ ra nguyên nhân sai số và phương án khác.",
-     "en": "Measure F₁, F₂, α and F_tn; calculate F_lt and the error; use a spreadsheet (1.3.NC1a); evaluate, find causes of error, suggest another method."
+     "vi": "Đo được F₁, F₂, α, F_tn; tính F_lt, sai số; dùng bảng tính tổ chức và so sánh số liệu; nhận xét, chỉ ra nguyên nhân sai số và phương án khác.",
+     "en": "Measure F₁, F₂, α and F_tn; calculate F_lt and the error; use a spreadsheet; evaluate, find causes of error, suggest another method."
     },
     "noiDung": {
      "vi": "Đo với ba góc khoảng 60°, 90°, 120°; điền Bảng 22.1; công thức bảng tính =SQRT(…COS(RADIANS(…))); nhận xét; phương án ròng rọc – quả cân.",
@@ -746,7 +746,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Nêu được dụng cụ, phương án; đo được F, OA_tn; tính OA_lt = AB·F₂/(F₁ + F₂); so sánh và kết luận về quy tắc hợp lực song song cùng chiều. Đánh giá và khắc phục sự cố khi đo (5.1.NC1a); đưa ảnh thí nghiệm vào phần mềm vẽ lại hình bình hành (3.2.NC1a); mô tả hệ đo tự động, liên hệ quy trình “huấn luyện” AI (NLc, NLd).",
+     "vi": "Nêu được dụng cụ, phương án; đo được F, OA_tn; tính OA_lt = AB·F₂/(F₁ + F₂); so sánh và kết luận về quy tắc hợp lực song song cùng chiều. Đánh giá và khắc phục sự cố khi đo; đưa ảnh thí nghiệm vào phần mềm vẽ lại hình bình hành; mô tả hệ đo tự động, liên hệ quy trình “huấn luyện” AI (NLc, NLd).",
      "en": "Name the equipment and method; measure F and OA_tn; calculate OA_lt; compare and conclude about the rule for parallel forces. Find and fix measuring problems; redraw the parallelogram from a photo; describe an automatic measuring system and link it to AI training."
     },
     "noiDung": {
@@ -836,7 +836,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Đánh giá và khắc phục sự cố khi đo (5.1.NC1a); đưa ảnh thí nghiệm vào phần mềm vẽ lại hình bình hành (3.2.NC1a); mô tả hệ đo tự động, liên hệ quy trình “huấn luyện” AI (NLc, NLd). Biết cấu trúc bản báo cáo thực hành hoàn chỉnh; củng cố thuật ngữ tiếng Anh và kiến thức về hai quy tắc tổng hợp lực.",
+     "vi": "Đánh giá và khắc phục sự cố khi đo; đưa ảnh thí nghiệm vào phần mềm vẽ lại hình bình hành; mô tả hệ đo tự động, liên hệ quy trình “huấn luyện” AI (NLc, NLd). Biết cấu trúc bản báo cáo thực hành hoàn chỉnh; củng cố thuật ngữ tiếng Anh và kiến thức về hai quy tắc tổng hợp lực.",
      "en": "Find and fix measuring problems; redraw the parallelogram from a photo; describe an automatic measuring system and link it to AI training. Know the parts of a full lab report; practise the English terms and the two rules."
     },
     "noiDung": {
@@ -1185,32 +1185,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Nhập số liệu lực kế vào bảng tính để tổ chức, lưu trữ, so sánh lí thuyết với thực nghiệm.",
-         "en": "Put force-meter readings into a spreadsheet to organise, store and compare theory with experiment."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Đưa ảnh chụp thí nghiệm vào phần mềm (ví dụ GeoGebra) để vẽ lại chính xác hình bình hành lực.",
-         "en": "Put a photo of the experiment into software (for example GeoGebra) to redraw the force parallelogram accurately."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Nhận ra, khắc phục sự cố kĩ thuật khi đo (lực kế lệch số 0, bảng từ lệch…).",
-         "en": "Find and fix technical problems when measuring (zero error of a force meter, a tilted board…)."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS nhập số liệu đo trên lớp vào bảng tính, sắp xếp theo cột, dùng công thức để tính hợp lực lí thuyết, giá trị trung bình và sai số (Hoạt động 4, làm tại nhà). Minh chứng: tệp bảng tính (hoặc bản in) có công thức và nhận xét.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -2320,8 +2300,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Cột A: F₁; B: F₂; C: α (°); D: F_tn (số đo của nhóm). **[1.3.NC1a]**",
-       "en": "Column A: F₁; B: F₂; C: α (°); D: F_tn (your group's data). **[1.3.NC1a]**"
+       "vi": "Cột A: F₁; B: F₂; C: α (°); D: F_tn (số đo của nhóm). ****",
+       "en": "Column A: F₁; B: F₂; C: α (°); D: F_tn (your group's data). ****"
       },
       {
        "vi": "Cột E – F_lt: `=SQRT(A2^2+B2^2+2*A2*B2*COS(RADIANS(C2)))`",
@@ -2402,7 +2382,7 @@ window.BAI_GIANG = {
      "trang tính dùng chung"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 1.3.NC1a (Phụ lục I/III). Đã kiểm tra: không dùng RADIANS thì cos(60) = −0,952 → F_lt = √(4 + 6,25 − 9,524) = √0,726 ≈ 0,85 N. Máy cài tiếng Việt dùng dấu ; trong công thức. Không có máy tính: tính bằng máy tính cầm tay (chế độ độ D)."
+   "meo": "Hoạt động theo năng lực số 1.3.NC1b (Phụ lục I/III). Đã kiểm tra: không dùng RADIANS thì cos(60) = −0,952 → F_lt = √(4 + 6,25 − 9,524) = √0,726 ≈ 0,85 N. Máy cài tiếng Việt dùng dấu; trong công thức. Không có máy tính: tính bằng máy tính cầm tay (chế độ độ D)."
   },
   {
    "phut": 5,
@@ -3082,8 +3062,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**Ảnh → phần mềm [3.2.NC1a]:** chụp ảnh bảng thí nghiệm vuông góc với mặt bảng; đưa vào GeoGebra (hoặc phần mềm vẽ); đặt điểm O, vẽ F⃗₁, F⃗₂ theo tỉ lệ (ví dụ 1 N ↔ 2 cm) dọc theo phương đã đánh dấu; dựng hình bình hành, đo đường chéo, so sánh với F_tn. **[5.1.NC1a]** ở bảng trên.",
-      "en": "**Photo → software [3.2.NC1a]:** take a photo straight onto the board; put it into GeoGebra (or drawing software); place O, draw F⃗₁ and F⃗₂ to scale (for example 1 N ↔ 2 cm) along the marked lines; complete the parallelogram, measure the diagonal and compare it with F_tn. **[5.1.NC1a]** is in the table above."
+      "vi": "**Ảnh → phần mềm:** chụp ảnh bảng thí nghiệm vuông góc với mặt bảng; đưa vào GeoGebra (hoặc phần mềm vẽ); đặt điểm O, vẽ F⃗₁, F⃗₂ theo tỉ lệ (ví dụ 1 N ↔ 2 cm) dọc theo phương đã đánh dấu; dựng hình bình hành, đo đường chéo, so sánh với F_tn. **** ở bảng trên.",
+      "en": "**Photo → software:** take a photo straight onto the board; put it into GeoGebra (or drawing software); place O, draw F⃗₁ and F⃗₂ to scale (for example 1 N ↔ 2 cm) along the marked lines; complete the parallelogram, measure the diagonal and compare it with F_tn. **** is in the table above."
      }
     }
    ],
@@ -3127,7 +3107,7 @@ window.BAI_GIANG = {
      "kéo dãn quá mức"
     ]
    ],
-   "meo": "Theo năng lực số 5.1.NC1a (vấn đề kĩ thuật khi vận hành thiết bị đo: lỗi lực kế, sai lệch bảng từ) và 3.2.NC1a (tích hợp dữ liệu từ ảnh chụp thí nghiệm vào phần mềm để vẽ lại hình bình hành) – Phụ lục I/III. Phần vẽ GeoGebra có thể giao về nhà kèm báo cáo. Không có máy tính: vẽ hình bình hành theo tỉ lệ trên giấy kẻ ô."
+   "meo": "Theo năng lực số 1.3.NC1b (vấn đề kĩ thuật khi vận hành thiết bị đo: lỗi lực kế, sai lệch bảng từ) và 1.3.NC1b (tích hợp dữ liệu từ ảnh chụp thí nghiệm vào phần mềm để vẽ lại hình bình hành) – Phụ lục I/III. Phần vẽ GeoGebra có thể giao về nhà kèm báo cáo. Không có máy tính: vẽ hình bình hành theo tỉ lệ trên giấy kẻ ô."
   },
   {
    "phut": 5,

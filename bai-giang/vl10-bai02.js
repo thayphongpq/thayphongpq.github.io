@@ -641,7 +641,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning. Techniques: active reading, questioning."
     },
     "mucTieu": {
-     "vi": "Nắm hệ thống quy tắc an toàn chung trong phòng thực hành; hiểu ý nghĩa biển cảnh báo, kí hiệu; dùng đúng thiết bị bảo hộ; biết xử lí khi có người bị điện giật. Bảo vệ thiết bị số, dữ liệu (4.1.NC1a); bảo vệ sức khoẻ khi dùng công nghệ số (4.3.NC1a); ứng xử đúng mực trên mạng (2.5.NC1a); nhận ra vi phạm an toàn/đạo đức và trách nhiệm của con người khi vận hành hệ thống tự động, AI (NLb, NLa).",
+     "vi": "Nắm hệ thống quy tắc an toàn chung trong phòng thực hành; hiểu ý nghĩa biển cảnh báo, kí hiệu; dùng đúng thiết bị bảo hộ; biết xử lí khi có người bị điện giật. Bảo vệ thiết bị số, dữ liệu; bảo vệ sức khoẻ khi dùng công nghệ số; ứng xử đúng mực trên mạng; nhận ra vi phạm an toàn/đạo đức và trách nhiệm của con người khi vận hành hệ thống tự động, AI (NLb, NLa).",
      "en": "Know the general lab rules; understand signs and symbols; use protective equipment; know what to do in an electric-shock accident. Protect devices and data; protect health; behave well online; spot unsafe or unethical AI use and people's responsibility (NLb, NLa)."
     },
     "noiDung": {
@@ -1040,32 +1040,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "4.1.NC1a",
-         "en": "4.1.NC1a"
+         "vi": "3.1.NC1a",
+         "en": "3.1.NC1a"
         },
         {
-         "vi": "Bảo vệ thiết bị số và dữ liệu trong phòng thí nghiệm; hiểu rủi ro và biện pháp an toàn, bảo mật.",
-         "en": "Protect digital devices and data in the lab; know the risks and the safety and security measures."
-        }
-       ],
-       [
-        {
-         "vi": "4.3.NC1a",
-         "en": "4.3.NC1a"
-        },
-        {
-         "vi": "Tránh rủi ro cho sức khoẻ thể chất, tinh thần khi dùng công nghệ số và thiết bị đo.",
-         "en": "Avoid risks to your physical and mental health when you use digital technology and measuring devices."
-        }
-       ],
-       [
-        {
-         "vi": "2.5.NC1a",
-         "en": "2.5.NC1a"
-        },
-        {
-         "vi": "Ứng xử đúng mực khi trao đổi về an toàn trên môi trường số.",
-         "en": "Behave properly when you discuss safety online."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS tạo và chỉnh sửa poster hoặc infographic về quy tắc an toàn trong phòng thực hành (Hoạt động 4, làm tại nhà). Minh chứng: tệp hoặc bản in poster, có ghi nguồn hình.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -2725,32 +2705,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "Bảo vệ thiết bị, dữ liệu **[4.1.NC1a]**",
-         "en": "Protect devices and data **[4.1.NC1a]**"
+         "vi": "3.1.NC1a",
+         "en": "3.1.NC1a"
         },
         {
-         "vi": "Để máy tính, cảm biến xa nước, nguồn nhiệt; không cắm USB lạ; lưu dự phòng số liệu đo; đặt mật khẩu, đăng xuất sau khi dùng.",
-         "en": "Keep laptops and sensors away from water and heat; don't use unknown USB sticks; back up your data; use a password and log out after use."
-        }
-       ],
-       [
-        {
-         "vi": "Sức khoẻ **[4.3.NC1a]**",
-         "en": "Health **[4.3.NC1a]**"
-        },
-        {
-         "vi": "Ngồi đúng tư thế, nghỉ mắt khi nhìn màn hình lâu; không để sạc, pin quá nóng; dây sạc gọn gàng.",
-         "en": "Sit correctly and rest your eyes after long screen time; don't let chargers or batteries overheat; keep charging cables tidy."
-        }
-       ],
-       [
-        {
-         "vi": "Ứng xử trên mạng **[2.5.NC1a]**",
-         "en": "Behaviour online **[2.5.NC1a]**"
-        },
-        {
-         "vi": "Không đăng ảnh, video bạn bị tai nạn khi chưa được đồng ý; kiểm chứng thông tin an toàn trước khi chia sẻ; bình luận lịch sự.",
-         "en": "Don't post photos or videos of an accident without permission; check safety information before you share it; comment politely."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS tạo và chỉnh sửa poster hoặc infographic về quy tắc an toàn trong phòng thực hành (Hoạt động 4, làm tại nhà). Minh chứng: tệp hoặc bản in poster, có ghi nguồn hình.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -2844,7 +2804,7 @@ window.BAI_GIANG = {
      "giám sát"
     ]
    ],
-   "meo": "Theo năng lực số 4.1.NC1a, 4.3.NC1a, 2.5.NC1a, mục tiêu tích hợp AI (đạo đức, an toàn khi dùng thiết bị đo thông minh có AI, bảo vệ dữ liệu) và khung 3439 NLb, NLa (Phụ lục I/III). Tình huống “AI báo an toàn” là tình huống giả định do người soạn – không cần mạng. Nếu thiếu giờ: giao học sinh đọc bảng ở nhà, làm câu hỏi trắc nghiệm trên lớp."
+   "meo": "Theo năng lực số 3.1.NC1a, mục tiêu tích hợp AI (đạo đức, an toàn khi dùng thiết bị đo thông minh có AI, bảo vệ dữ liệu) và khung 3439 NLb, NLa (Phụ lục I/III). Tình huống “AI báo an toàn” là tình huống giả định do người soạn – không cần mạng. Nếu thiếu giờ: giao học sinh đọc bảng ở nhà, làm câu hỏi trắc nghiệm trên lớp."
   },
   {
    "phut": 4,
@@ -3044,8 +3004,8 @@ window.BAI_GIANG = {
        "en": "In groups: design a bilingual poster of safety rules for the physics lab (with signs), using design software or on A3 paper."
       },
       {
-       "vi": "Chia sẻ sản phẩm trong nhóm lớp trực tuyến; góp ý lịch sự, không đăng ảnh có mặt bạn khi chưa được đồng ý. **[2.5.NC1a]**",
-       "en": "Share it in the class online group; give polite feedback and don't post photos of classmates without permission. **[2.5.NC1a]**"
+       "vi": "Chia sẻ sản phẩm trong nhóm lớp trực tuyến; góp ý lịch sự, không đăng ảnh có mặt bạn khi chưa được đồng ý. ****",
+       "en": "Share it in the class online group; give polite feedback and don't post photos of classmates without permission. ****"
       },
       {
        "vi": "Đọc trước Bài 3. Thực hành tính sai số trong phép đo. Ghi kết quả đo; mang máy tính cầm tay.",
@@ -3102,7 +3062,7 @@ window.BAI_GIANG = {
      "bài tập về nhà"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Theo PowerPoint của thầy, slide “Nhiệm vụ về nhà: Thiết kế bảng hướng dẫn các quy tắc an toàn tại phòng thí nghiệm Vật lí”. Thêm yêu cầu song ngữ và ứng xử trên mạng (năng lực số 2.5.NC1a)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, đánh giá theo tiêu chí/bảng kiểm. — Theo PowerPoint của thầy, slide “Nhiệm vụ về nhà: Thiết kế bảng hướng dẫn các quy tắc an toàn tại phòng thí nghiệm Vật lí”. Thêm yêu cầu song ngữ và ứng xử trên mạng (năng lực số 3.1.NC1a)."
   },
   {
    "them": true,

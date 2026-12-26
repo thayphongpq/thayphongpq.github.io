@@ -691,7 +691,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tổ chức số liệu vào bảng tính có cấu trúc, nêu lợi ích của cảm biến, lập báo cáo số có đồ thị đẳng áp (1.3.NC1b, 5.2.NC1b, 3.1.NC1a); dùng mô hình dự báo, đánh giá dự báo so với kết quả quan sát; phân tích lợi ích, rủi ro của AI điều khiển nhiệt độ (NLc, NLa). Củng cố định luật Charles, đồ thị đẳng áp và kĩ năng giải bài tập; luyện từ vựng tiếng Anh.",
+     "vi": "Tổ chức số liệu vào bảng tính có cấu trúc, nêu lợi ích của cảm biến, lập báo cáo số có đồ thị đẳng áp (3.1.NC1a); dùng mô hình dự báo, đánh giá dự báo so với kết quả quan sát; phân tích lợi ích, rủi ro của AI điều khiển nhiệt độ (NLc, NLa). Củng cố định luật Charles, đồ thị đẳng áp và kĩ năng giải bài tập; luyện từ vựng tiếng Anh.",
      "en": "Organise data in a structured spreadsheet, explain the benefits of sensors, make a digital report with an isobar graph; use a predictive model and judge it against observations; analyse the benefits and risks of AI temperature control (NLc, NLa). Practise Charles's law, isobars and problem solving; practise the English words."
     },
     "noiDung": {
@@ -1044,28 +1044,8 @@ window.BAI_GIANG = {
          "en": "3.1.NC1a"
         },
         {
-         "vi": "Tạo, chỉnh sửa báo cáo thực hành số, có đồ thị đẳng áp vẽ từ số liệu thực nghiệm.",
-         "en": "Make and edit a digital practical report with an isobaric graph drawn from your data."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng cảm biến nhiệt độ/thể tích nối máy tính như giải pháp công nghệ nâng cao độ chính xác khi kiểm chứng định luật.",
-         "en": "Use temperature/volume sensors connected to a computer as a technology solution for more accurate testing of the law."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
-        },
-        {
-         "vi": "Sắp xếp dữ liệu thực nghiệm vào bảng có cấu trúc để phân tích quan hệ tỉ lệ thuận giữa V và T.",
-         "en": "Put the experimental data in a structured table to analyse the direct proportion between V and T."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: ở nhà, học sinh dùng bảng tính vẽ đồ thị V theo T từ số liệu thí nghiệm của lớp. Minh chứng: đồ thị có tên trục, đơn vị.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -3034,12 +3014,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**1.3.NC1b – Tổ chức dữ liệu:** bảng tính chung có các cột Nhóm | t (°C) | T (K) = t + 273 | V (mL) | V/T; dùng công thức cho cột T và V/T; lọc, sắp xếp theo T để so sánh các nhóm.",
-       "en": "**1.3.NC1b – Organise data:** a shared spreadsheet with columns Group | t (°C) | T (K) = t + 273 | V (mL) | V/T; use formulas for T and V/T; filter and sort by T to compare groups."
+       "vi": "**3.1.NC1a – Tổ chức dữ liệu:** bảng tính chung có các cột Nhóm | t (°C) | T (K) = t + 273 | V (mL) | V/T; dùng công thức cho cột T và V/T; lọc, sắp xếp theo T để so sánh các nhóm.",
+       "en": "**3.1.NC1a – Organise data:** a shared spreadsheet with columns Group | t (°C) | T (K) = t + 273 | V (mL) | V/T; use formulas for T and V/T; filter and sort by T to compare groups."
       },
       {
-       "vi": "**5.2.NC1b – Giải pháp công nghệ:** cảm biến nhiệt độ (và cảm biến áp suất/vị trí pit-tông) nối máy tính ghi số liệu liên tục mỗi giây → nhiều điểm hơn, không phải đọc vạch bằng mắt, giảm sai số.",
-       "en": "**5.2.NC1b – Technology solution:** a temperature sensor (and a pressure or piston-position sensor) connected to a computer logs data every second → more points, no reading by eye, smaller errors."
+       "vi": "**3.1.NC1a – Giải pháp công nghệ:** cảm biến nhiệt độ (và cảm biến áp suất/vị trí pit-tông) nối máy tính ghi số liệu liên tục mỗi giây → nhiều điểm hơn, không phải đọc vạch bằng mắt, giảm sai số.",
+       "en": "**3.1.NC1a – Technology solution:** a temperature sensor (and a pressure or piston-position sensor) connected to a computer logs data every second → more points, no reading by eye, smaller errors."
       },
       {
        "vi": "**3.1.NC1a – Báo cáo số:** tạo báo cáo (Google Docs/Slides) gồm mục đích, dụng cụ, bảng số liệu, đồ thị đẳng áp V – T chèn từ bảng tính, kết luận, nguyên nhân sai số.",
@@ -3094,7 +3074,7 @@ window.BAI_GIANG = {
      "công thức"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: làm việc cá nhân, chữa bài trước lớp. — Hoạt động cho năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1a (Phụ lục I/III)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: làm việc cá nhân, chữa bài trước lớp. — Hoạt động cho năng lực số 3.1.NC1a (Phụ lục I/III)."
   },
   {
    "phut": 8,
@@ -3841,8 +3821,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 10; finish the Physics 12 workbook exercises, the Application task and the Lesson 10 practice test on the website."
       },
       {
-       "vi": "**Báo cáo thực hành số (3.1.NC1a, 1.3.NC1b):** hoàn thiện báo cáo nhóm có bảng số liệu có cấu trúc, đồ thị V – T, tỉ số V/T trung bình và nguyên nhân sai số.",
-       "en": "**Digital practical report (3.1.NC1a, 1.3.NC1b):** finish the group report with a structured data table, the V – T graph, the mean V/T and the causes of error."
+       "vi": "**Báo cáo thực hành số (3.1.NC1a):** hoàn thiện báo cáo nhóm có bảng số liệu có cấu trúc, đồ thị V – T, tỉ số V/T trung bình và nguyên nhân sai số.",
+       "en": "**Digital practical report (3.1.NC1a):** finish the group report with a structured data table, the V – T graph, the mean V/T and the causes of error."
       },
       {
        "vi": "**AI (NLc, NLa):** dùng số liệu của nhóm, khớp đường V – t và tìm nhiệt độ ứng với V = 0; so sánh với −273 °C và giải thích. Viết 3–5 câu: lợi ích và rủi ro của AI điều khiển nhiệt độ tự động trong một nhà máy.",
@@ -3891,7 +3871,7 @@ window.BAI_GIANG = {
      "phương trình trạng thái"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (xem lại Bài 10, SBT, phần Vận dụng, xem trước Bài 11. Phương trình trạng thái của khí lí tưởng). Sản phẩm đáp ứng năng lực số 3.1.NC1a, 1.3.NC1b và NLc, NLa (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (xem lại Bài 10, SBT, phần Vận dụng, xem trước Bài 11. Phương trình trạng thái của khí lí tưởng). Sản phẩm đáp ứng năng lực số 3.1.NC1a và NLc, NLa (Phụ lục I/III)."
   },
   {
    "tieu": {

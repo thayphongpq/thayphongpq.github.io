@@ -649,7 +649,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: A–B–C–D answer cards (quick response)."
     },
     "mucTieu": {
-     "vi": "Tìm kiếm, lọc video tin cậy (1.1.NC1b); cộng tác trên Padlet/Google Docs (2.4.NC1a); thiết kế infographic/video tuyên truyền (3.1.NC1b); phân tích vai trò và giới hạn của AI trong phanh tự động, trách nhiệm của con người (NLa, NLb). Vận dụng định luật 1 Newton và khái niệm quán tính giải câu hỏi, bài tập. Hệ thống kiến thức và từ vựng; kiểm tra nhanh; giao nhiệm vụ về nhà.",
+     "vi": "Tìm kiếm, lọc video tin cậy (1.1.NC1b); cộng tác trên Padlet/Google Docs; thiết kế infographic/video tuyên truyền; phân tích vai trò và giới hạn của AI trong phanh tự động, trách nhiệm của con người (NLa, NLb). Vận dụng định luật 1 Newton và khái niệm quán tính giải câu hỏi, bài tập. Hệ thống kiến thức và từ vựng; kiểm tra nhanh; giao nhiệm vụ về nhà.",
      "en": "Search and filter trusted videos; collaborate on Padlet/Google Docs; design an infographic or video; analyse the role and limits of AI braking and human responsibility. Use Newton's first law and inertia in questions and problems. Sum up knowledge and vocabulary; quick check; give homework."
     },
     "noiDung": {
@@ -1018,28 +1018,8 @@ window.BAI_GIANG = {
          "en": "1.1.NC1b"
         },
         {
-         "vi": "Tìm kiếm, lọc thông tin: dùng kĩ thuật tìm kiếm để tìm video mô phỏng va chạm giao thông và vai trò của quán tính.",
-         "en": "Search and filter: use search skills to find simulation videos of road crashes and the role of inertia."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Hợp tác qua công nghệ số: dùng Google Docs hoặc Padlet để cùng nhóm xây dựng biện pháp phòng tránh tai nạn do quán tính.",
-         "en": "Work together online: use Google Docs or Padlet to build ways to prevent accidents caused by inertia."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Phát triển nội dung số: thiết kế infographic hoặc video ngắn tuyên truyền thắt dây an toàn, giữ khoảng cách.",
-         "en": "Create digital content: design an infographic or a short video about seat belts and safe distance."
+         "vi": "Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS chọn từ khoá, tìm 2 nguồn minh hoạ quán tính trong giao thông, thể thao (Hoạt động 4, làm tại nhà). Minh chứng: đoạn giải thích có ghi từ khoá, nguồn.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -2621,12 +2601,12 @@ window.BAI_GIANG = {
        "en": "**Search:** use exact English keywords, for example \"crash test seat belt\", \"inertia car crash simulation\"; add a trusted organisation or site:.edu, site:.gov; choose videos from schools or road safety agencies; write down the sources. **[1.1.NC1b]**"
       },
       {
-       "vi": "**Cộng tác:** giáo viên tạo một Padlet (hoặc Google Docs) chung; mỗi nhóm đăng 1 tình huống nguy hiểm + giải thích bằng quán tính + biện pháp phòng tránh; nhận xét bài của nhóm khác. **[2.4.NC1a]**",
-       "en": "**Collaborate:** the teacher makes one shared Padlet (or Google Doc); each group posts one dangerous situation + an explanation with inertia + a way to prevent it; comment on other groups' posts. **[2.4.NC1a]**"
+       "vi": "**Cộng tác:** giáo viên tạo một Padlet (hoặc Google Docs) chung; mỗi nhóm đăng 1 tình huống nguy hiểm + giải thích bằng quán tính + biện pháp phòng tránh; nhận xét bài của nhóm khác. ****",
+       "en": "**Collaborate:** the teacher makes one shared Padlet (or Google Doc); each group posts one dangerous situation + an explanation with inertia + a way to prevent it; comment on other groups' posts. ****"
       },
       {
-       "vi": "**Sáng tạo:** thiết kế một infographic (Canva, PowerPoint) hoặc video ngắn ≤ 60 s: “Thắt dây an toàn – giữ khoảng cách”, có câu giải thích bằng định luật 1 Newton. **[3.1.NC1b]**",
-       "en": "**Create:** design an infographic (Canva, PowerPoint) or a short video (60 s or less): “Wear your seat belt – keep a safe distance”, with one sentence that uses Newton's first law. **[3.1.NC1b]**"
+       "vi": "**Sáng tạo:** thiết kế một infographic (Canva, PowerPoint) hoặc video ngắn ≤ 60 s: “Thắt dây an toàn – giữ khoảng cách”, có câu giải thích bằng định luật 1 Newton. ****",
+       "en": "**Create:** design an infographic (Canva, PowerPoint) or a short video (60 s or less): “Wear your seat belt – keep a safe distance”, with one sentence that uses Newton's first law. ****"
       }
      ],
      "so": true
@@ -2726,7 +2706,7 @@ window.BAI_GIANG = {
      "cộng tác"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: thẻ A, B, C, D (trả lời nhanh). — Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b tìm kiếm video mô phỏng va chạm; 2.4.NC1a Padlet/Google Docs; 3.1.NC1b infographic/video tuyên truyền). Trên lớp chỉ giao nhiệm vụ và tiêu chí (4 phút); nhóm làm ở nhà, nộp trong 1 tuần. Lớp không có mạng: vẽ infographic trên giấy A3, chụp ảnh nộp sau. Nhắc học sinh: không đăng ảnh bạn bè khi chưa được đồng ý."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: thẻ A, B, C, D (trả lời nhanh). — Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b tìm kiếm video mô phỏng va chạm, 1.1.NC1b Padlet/Google Docs, 1.1.NC1b infographic/video tuyên truyền). Trên lớp chỉ giao nhiệm vụ và tiêu chí (4 phút); nhóm làm ở nhà, nộp trong 1 tuần. Lớp không có mạng: vẽ infographic trên giấy A3, chụp ảnh nộp sau. Nhắc học sinh: không đăng ảnh bạn bè khi chưa được đồng ý."
   },
   {
    "phut": 5,

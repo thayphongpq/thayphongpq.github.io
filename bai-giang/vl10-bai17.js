@@ -562,8 +562,8 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Giải thích vị trí trọng tâm vật đối xứng; làm thí nghiệm tìm trọng tâm vật mỏng, phẳng bằng dây dọi; trung thực khi ghi kết quả, cẩn trọng với đinh ghim, móc treo. Tìm kiếm, lọc thông tin về g ở các vị trí trên Trái Đất (1.1.NC1b); tích hợp ảnh thí nghiệm vào phần mềm vẽ để tìm trọng tâm (3.2.NC1a).",
-     "en": "Explain G of symmetrical objects; find G of a thin flat plate with a plumb line; record results honestly; handle pins and hooks safely. Search and filter information about g at different places (1.1.NC1b); put experiment photos into a drawing app to find G (3.2.NC1a)."
+     "vi": "Giải thích vị trí trọng tâm vật đối xứng; làm thí nghiệm tìm trọng tâm vật mỏng, phẳng bằng dây dọi; trung thực khi ghi kết quả, cẩn trọng với đinh ghim, móc treo. Tìm kiếm, lọc thông tin về g ở các vị trí trên Trái Đất; tích hợp ảnh thí nghiệm vào phần mềm vẽ để tìm trọng tâm.",
+     "en": "Explain G of symmetrical objects; find G of a thin flat plate with a plumb line; record results honestly; handle pins and hooks safely. Search and filter information about g at different places; put experiment photos into a drawing app to find G."
     },
     "noiDung": {
      "vi": "Con lật đật; Phiếu 5 (trọng tâm hình tròn, vuông, chữ nhật, tam giác); Phiếu 6: 3 bước treo tại A, tại C, tìm giao điểm; mô phỏng PhET Masses and Springs và video thí nghiệm dây dọi (phần thêm). Từ khoá, lọc nguồn, bảng g (xích đạo ≈ 9,78; cực ≈ 9,83; Mặt Trăng ≈ 1,6 m/s²); chụp ảnh bìa treo tại A, C, kẻ đường trên GeoGebra/PowerPoint.",
@@ -730,8 +730,8 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Xác định lực căng trong hệ dây treo vật đứng yên và có gia tốc; giải bài toán kết hợp trọng lực, lực căng và các định luật Newton. Lựa chọn công cụ đo (lực kế, cảm biến lực, ứng dụng điện thoại) để xác định lực căng (5.2.NC1b); đề xuất hệ thống AI cảnh báo lực căng vượt ngưỡng (NLd); phân tích ảnh hưởng của giám sát tự động tới an toàn con người, quyết định bảo trì (NLa). Củng cố trọng lượng, khối lượng, lực căng, trọng tâm; luyện nói tiếng Anh.",
-     "en": "Find the tension for objects at rest and accelerating; solve problems with weight, tension and Newton's laws. Choose a tool to measure tension (5.2.NC1b); design an AI warning system (NLd); discuss how automatic monitoring affects safety and repair decisions (NLa). Practise weight, mass, tension and centre of gravity; practise speaking English."
+     "vi": "Xác định lực căng trong hệ dây treo vật đứng yên và có gia tốc; giải bài toán kết hợp trọng lực, lực căng và các định luật Newton. Lựa chọn công cụ đo (lực kế, cảm biến lực, ứng dụng điện thoại) để xác định lực căng; đề xuất hệ thống AI cảnh báo lực căng vượt ngưỡng (NLd); phân tích ảnh hưởng của giám sát tự động tới an toàn con người, quyết định bảo trì (NLa). Củng cố trọng lượng, khối lượng, lực căng, trọng tâm; luyện nói tiếng Anh.",
+     "en": "Find the tension for objects at rest and accelerating; solve problems with weight, tension and Newton's laws. Choose a tool to measure tension; design an AI warning system (NLd); discuss how automatic monitoring affects safety and repair decisions (NLa). Practise weight, mass, tension and centre of gravity; practise speaking English."
     },
     "noiDung": {
      "vi": "Bài 1 (500 g, dây chịu 5,5 N); Bài 2 (con khỉ, 60° – 30°); mở rộng hai dây đối xứng (phần thêm); Bài 3 (gầu nước 5 kg, a = 0,5 m/s²) và bảng thang máy. Bảng so sánh công cụ đo; đo T của quả nặng 200 g (≈ 1,96 N) khi đứng yên và khi kéo nhanh; sơ đồ cảm biến – dữ liệu – mô hình AI – cảnh báo; câu hỏi báo động giả. 8 hộp: 490 N; 2 kg; khối lượng không đổi; 19,6 N; cách tìm trọng tâm; chiều lực căng; đọc P = mg.",
@@ -1112,32 +1112,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "3.1.NC1a",
+         "en": "3.1.NC1a"
         },
         {
-         "vi": "Tìm kiếm, lọc thông tin: g thay đổi thế nào ở các vị trí khác nhau trên Trái Đất.",
-         "en": "Search and filter information: how g changes at different places on the Earth."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Tích hợp số liệu thí nghiệm vào hình vẽ đồ hoạ để tìm trọng tâm vật phẳng không đối xứng.",
-         "en": "Put experimental data into a graphic to find the centre of gravity of a non-symmetrical plate."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Chọn công cụ đo (cảm biến lực, ứng dụng trên điện thoại) để xác định lực căng dây trong hệ treo vật đơn giản.",
-         "en": "Choose a measuring tool (a force sensor, a phone app) to find the tension in a simple hanging system."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS tạo và chỉnh sửa 1–2 trang slide so sánh trọng lượng – khối lượng và vẽ lực căng dây (Hoạt động 4, làm tại nhà). Minh chứng: tệp slide hoặc bản in.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1203,7 +1183,7 @@ window.BAI_GIANG = {
      "ngưỡng"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 3.2.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLd, NLa). Thực hiện ở slide 13 (g theo vị trí, trọng tâm vật không đối xứng), slide 21 (đo lực căng) và slide 22 (AI cảnh báo lực căng)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, mục tiêu tích hợp AI, khung 3439 NLd, NLa). Thực hiện ở slide 13 (g theo vị trí, trọng tâm vật không đối xứng), slide 21 (đo lực căng) và slide 22 (AI cảnh báo lực căng)."
   },
   {
    "phut": 4,
@@ -2503,8 +2483,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**A. Tìm kiếm thông tin về g [1.1.NC1b]**",
-         "en": "**A. Search for g [1.1.NC1b]**"
+         "vi": "**A. Tìm kiếm thông tin về g **",
+         "en": "**A. Search for g **"
         }
        },
        {
@@ -2527,8 +2507,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**B. Trọng tâm vật không đối xứng trên ảnh [3.2.NC1a]**",
-         "en": "**B. G of an irregular plate on a photo [3.2.NC1a]**"
+         "vi": "**B. Trọng tâm vật không đối xứng trên ảnh **",
+         "en": "**B. G of an irregular plate on a photo **"
         }
        },
        {
@@ -2601,7 +2581,7 @@ window.BAI_GIANG = {
      "không đều, không đối xứng"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b: tìm thông tin g theo vị trí; 3.2.NC1a: tích hợp số liệu thí nghiệm vào hình đồ hoạ để tìm trọng tâm vật không đối xứng). Giá trị g là giá trị gần đúng thông dụng (xích đạo ≈ 9,78; cực ≈ 9,83; Mặt Trăng ≈ 1,6 m/s²). Không có mạng: giáo viên phát bảng g in sẵn; phần B làm bằng cách kẻ trực tiếp lên tấm bìa và chụp ảnh nộp sau. Thiếu giờ: giao nhóm làm ở nhà, nộp bảng + ảnh vào tiết sau."
+   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (3.1.NC1a: tìm thông tin g theo vị trí, 3.1.NC1a: tích hợp số liệu thí nghiệm vào hình đồ hoạ để tìm trọng tâm vật không đối xứng). Giá trị g là giá trị gần đúng thông dụng (xích đạo ≈ 9,78; cực ≈ 9,83; Mặt Trăng ≈ 1,6 m/s²). Không có mạng: giáo viên phát bảng g in sẵn; phần B làm bằng cách kẻ trực tiếp lên tấm bìa và chụp ảnh nộp sau. Thiếu giờ: giao nhóm làm ở nhà, nộp bảng + ảnh vào tiết sau."
   },
   {
    "phut": 4,
@@ -3403,8 +3383,8 @@ window.BAI_GIANG = {
     "en": "Digital skills"
    },
    "tieu": {
-    "vi": "Hoạt động: Chọn công cụ đo lực căng dây [5.2.NC1b]",
-    "en": "Activity: Choose a tool to measure tension [5.2.NC1b]"
+    "vi": "Hoạt động: Chọn công cụ đo lực căng dây ",
+    "en": "Activity: Choose a tool to measure tension "
    },
    "khoi": [
     {
@@ -3527,7 +3507,7 @@ window.BAI_GIANG = {
      "thiết bị"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số 5.2.NC1b của Phụ lục I/III (lựa chọn ứng dụng đo đạc, cảm biến lực để xác định lực căng dây). Đã tính lại: 0,2 · 9,8 = 1,96 N. phyphox là ứng dụng miễn phí đo gia tốc (dùng cảm biến gia tốc của điện thoại) – chỉ gợi ý; nếu trường không có cảm biến lực số thì dùng lực kế lò xo và làm phần đồ thị với số liệu do giáo viên cung cấp."
+   "meo": "Hoạt động theo năng lực số 3.1.NC1a của Phụ lục I/III (lựa chọn ứng dụng đo đạc, cảm biến lực để xác định lực căng dây). Đã tính lại: 0,2 · 9,8 = 1,96 N. phyphox là ứng dụng miễn phí đo gia tốc (dùng cảm biến gia tốc của điện thoại) – chỉ gợi ý; nếu trường không có cảm biến lực số thì dùng lực kế lò xo và làm phần đồ thị với số liệu do giáo viên cung cấp."
   },
   {
    "phut": 5,

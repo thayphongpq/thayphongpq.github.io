@@ -411,8 +411,8 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; recall what Ss know about resistance and ask: what property of a conductor does resistance describe, and why does a conductor have resistance? (1.1.NC1b)"
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 3.1.NC1a, 1.1.NC1b, 5.3.NC1a, 2.1.NC1a; bảng từ vựng Lesson 23; video khởi động; câu hỏi mở đầu SGK tr.95; ô chữ 5 hàng, từ khoá SLOPE.",
-     "en": "Objectives; digital skills 3.1.NC1a, 1.1.NC1b, 5.3.NC1a, 2.1.NC1a; the Lesson 23 vocabulary list; the opening video; the opening question (p.95); a 5-row crossword with the keyword SLOPE."
+     "vi": "Mục tiêu; năng lực số 1.1.NC1b; bảng từ vựng Lesson 23; video khởi động; câu hỏi mở đầu SGK tr.95; ô chữ 5 hàng, từ khoá SLOPE.",
+     "en": "Objectives; digital skills 1.1.NC1b; the Lesson 23 vocabulary list; the opening video; the opening question (p.95); a 5-row crossword with the keyword SLOPE."
     },
     "sanPham": {
      "vi": "Câu trả lời ban đầu về điện trở; từ khoá SLOPE (độ dốc).",
@@ -481,8 +481,8 @@ window.BAI_GIANG = {
      "en": "Group experiment; finding patterns in data"
     },
     "mucTieu": {
-     "vi": "Qua thí nghiệm, xây dựng được khái niệm điện trở, đơn vị ôm; vẽ phác và thảo luận được đường đặc trưng I – U của vật dẫn kim loại ở nhiệt độ xác định (5.3.NC1a, 3.1.NC1a).",
-     "en": "Build the idea of resistance and the ohm from an experiment; sketch and discuss the I–U characteristic of a metal conductor at a fixed temperature (5.3.NC1a, 3.1.NC1a)."
+     "vi": "Qua thí nghiệm, xây dựng được khái niệm điện trở, đơn vị ôm; vẽ phác và thảo luận được đường đặc trưng I – U của vật dẫn kim loại ở nhiệt độ xác định.",
+     "en": "Build the idea of resistance and the ohm from an experiment; sketch and discuss the I–U characteristic of a metal conductor at a fixed temperature."
     },
     "noiDung": {
      "vi": "Thí nghiệm Hình 23.1, Bảng 23.1, câu hỏi SGK tr.95; định nghĩa điện trở R = U/I, đơn vị ôm, kΩ, MΩ; Em có biết tr.96; đường đặc trưng I – U, câu hỏi SGK tr.97; độ dẫn điện.",
@@ -625,8 +625,8 @@ window.BAI_GIANG = {
      "en": "Plotting graphs, group discussion; generalising into a law"
     },
     "mucTieu": {
-     "vi": "Qua thí nghiệm, xây dựng được khái niệm điện trở, đơn vị ôm; vẽ phác và thảo luận được đường đặc trưng I – U của vật dẫn kim loại ở nhiệt độ xác định (5.3.NC1a, 3.1.NC1a). Phát biểu được định luật Ohm cho vật dẫn kim loại; nêu được đơn vị các đại lượng; vận dụng tính U, I, R.",
-     "en": "Build the idea of resistance and the ohm from an experiment; sketch and discuss the I–U characteristic of a metal conductor at a fixed temperature (5.3.NC1a, 3.1.NC1a). State Ohm's law for a metal conductor; give the units of the quantities; use it to find U, I and R."
+     "vi": "Qua thí nghiệm, xây dựng được khái niệm điện trở, đơn vị ôm; vẽ phác và thảo luận được đường đặc trưng I – U của vật dẫn kim loại ở nhiệt độ xác định. Phát biểu được định luật Ohm cho vật dẫn kim loại; nêu được đơn vị các đại lượng; vận dụng tính U, I, R.",
+     "en": "Build the idea of resistance and the ohm from an experiment; sketch and discuss the I–U characteristic of a metal conductor at a fixed temperature. State Ohm's law for a metal conductor; give the units of the quantities; use it to find U, I and R."
     },
     "noiDung": {
      "vi": "Thí nghiệm Hình 23.1, Bảng 23.1, câu hỏi SGK tr.95; định nghĩa điện trở R = U/I, đơn vị ôm, kΩ, MΩ; Em có biết tr.96; đường đặc trưng I – U, câu hỏi SGK tr.97; độ dẫn điện. G. S. Ohm (1789–1854); I = U/R; điều kiện nhiệt độ không đổi; worked example Worksheet 23 (20 Ω; 24 V).",
@@ -715,8 +715,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Củng cố định nghĩa điện trở, định luật Ohm, đơn vị, ảnh hưởng của nhiệt độ qua trắc nghiệm trên phần mềm/màn hình (2.1.NC1a) và phiếu bài tập.",
-     "en": "Consolidate the definition of resistance, Ohm's law, units and the effect of temperature through an on-screen quiz (2.1.NC1a) and the worksheet."
+     "vi": "Củng cố định nghĩa điện trở, định luật Ohm, đơn vị, ảnh hưởng của nhiệt độ qua trắc nghiệm trên phần mềm/màn hình và phiếu bài tập.",
+     "en": "Consolidate the definition of resistance, Ohm's law, units and the effect of temperature through an on-screen quiz and the worksheet."
     },
     "noiDung": {
      "vi": "8 hộp quà (câu 1, 2, 3, 5 trắc nghiệm của giáo án + 3 câu thêm, 1 hộp may mắn); Worksheet 23 câu 1 và câu 4 (phần thêm).",
@@ -871,8 +871,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; pair discussion"
     },
     "mucTieu": {
-     "vi": "Kiểm chứng định luật Ohm bằng mô phỏng, quan sát thí nghiệm thật đèn sợi đốt (1.1.NC1b); dùng Excel/GeoGebra vẽ, phân tích đồ thị I – U (3.1.NC1a, 5.3.NC1a); đánh giá kết luận của trợ lý AI bằng số liệu.",
-     "en": "Check Ohm's law with a simulation and watch a real filament-lamp experiment (1.1.NC1b); use Excel or GeoGebra to plot and analyse I–U graphs (3.1.NC1a, 5.3.NC1a); judge an AI assistant's conclusion with data."
+     "vi": "Kiểm chứng định luật Ohm bằng mô phỏng, quan sát thí nghiệm thật đèn sợi đốt (1.1.NC1b); dùng Excel/GeoGebra vẽ, phân tích đồ thị I – U; đánh giá kết luận của trợ lý AI bằng số liệu.",
+     "en": "Check Ohm's law with a simulation and watch a real filament-lamp experiment (1.1.NC1b); use Excel or GeoGebra to plot and analyse I–U graphs; judge an AI assistant's conclusion with data."
     },
     "noiDung": {
      "vi": "PhET Ohm's Law; video thí nghiệm I – U của bóng đèn sợi đốt; số liệu R₁, R₂ (0–8 V) trong giáo án; đường xu hướng, độ dốc; kết luận sai của “trợ lý AI”.",
@@ -941,8 +941,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion; correcting work on the board"
     },
     "mucTieu": {
-     "vi": "Kiểm chứng định luật Ohm bằng mô phỏng, quan sát thí nghiệm thật đèn sợi đốt (1.1.NC1b); dùng Excel/GeoGebra vẽ, phân tích đồ thị I – U (3.1.NC1a, 5.3.NC1a); đánh giá kết luận của trợ lý AI bằng số liệu. Củng cố định nghĩa điện trở, định luật Ohm, đơn vị, ảnh hưởng của nhiệt độ qua trắc nghiệm trên phần mềm/màn hình (2.1.NC1a) và phiếu bài tập.",
-     "en": "Check Ohm's law with a simulation and watch a real filament-lamp experiment (1.1.NC1b); use Excel or GeoGebra to plot and analyse I–U graphs (3.1.NC1a, 5.3.NC1a); judge an AI assistant's conclusion with data. Consolidate the definition of resistance, Ohm's law, units and the effect of temperature through an on-screen quiz (2.1.NC1a) and the worksheet."
+     "vi": "Kiểm chứng định luật Ohm bằng mô phỏng, quan sát thí nghiệm thật đèn sợi đốt (1.1.NC1b); dùng Excel/GeoGebra vẽ, phân tích đồ thị I – U; đánh giá kết luận của trợ lý AI bằng số liệu. Củng cố định nghĩa điện trở, định luật Ohm, đơn vị, ảnh hưởng của nhiệt độ qua trắc nghiệm trên phần mềm/màn hình và phiếu bài tập.",
+     "en": "Check Ohm's law with a simulation and watch a real filament-lamp experiment (1.1.NC1b); use Excel or GeoGebra to plot and analyse I–U graphs; judge an AI assistant's conclusion with data. Consolidate the definition of resistance, Ohm's law, units and the effect of temperature through an on-screen quiz and the worksheet."
     },
     "noiDung": {
      "vi": "PhET Ohm's Law; video thí nghiệm I – U của bóng đèn sợi đốt; số liệu R₁, R₂ (0–8 V) trong giáo án; đường xu hướng, độ dốc; kết luận sai của “trợ lý AI”. 8 hộp quà (câu 1, 2, 3, 5 trắc nghiệm của giáo án + 3 câu thêm, 1 hộp may mắn); Worksheet 23 câu 1 và câu 4 (phần thêm).",
@@ -1031,8 +1031,8 @@ window.BAI_GIANG = {
      "en": "Use Ohm's law and the series/parallel rules (lower secondary) to find an equivalent resistance and currents; explain why an LED saves more energy than a filament lamp. Review the key words; summarise the lesson; receive the homework and prepare Lesson 24."
     },
     "noiDung": {
-     "vi": "Mạch R₁ nt ((R₂ nt R₃) // R₄), U_AB = 28 V (giáo án); Em có thể SGK tr.101; Em có biết: hiện tượng siêu dẫn. Ghép thẻ 10 cặp; Em đã học; phiếu ra lớp; Worksheet 23; nhiệm vụ đồ thị số (3.1.NC1a).",
-     "en": "The circuit R₁ in series with ((R₂ + R₃) in parallel with R₄), U_AB = 28 V (lesson plan); You can (p.101); Did you know: superconductivity. A 10-pair matching game; the summary; the exit ticket; Worksheet 23; the digital graph task (3.1.NC1a)."
+     "vi": "Mạch R₁ nt ((R₂ nt R₃) // R₄), U_AB = 28 V (giáo án); Em có thể SGK tr.101; Em có biết: hiện tượng siêu dẫn. Ghép thẻ 10 cặp; Em đã học; phiếu ra lớp; Worksheet 23; nhiệm vụ đồ thị số.",
+     "en": "The circuit R₁ in series with ((R₂ + R₃) in parallel with R₄), U_AB = 28 V (lesson plan); You can (p.101); Did you know: superconductivity. A 10-pair matching game; the summary; the exit ticket; Worksheet 23; the digital graph task."
     },
     "sanPham": {
      "vi": "R_AB = 7 Ω; I = 4 A; I₄ = I₂₃ = 2 A; câu giải thích về đèn LED. Kết quả ghép thẻ; phiếu ra lớp.",
@@ -1255,7 +1255,7 @@ window.BAI_GIANG = {
      "nhiệt độ"
     ]
    ],
-   "meo": "Mục tiêu bám đúng yêu cầu cần đạt ở dòng Bài 23 của phân phối chương trình (tuần 29) và năng lực số 3.1.NC1a; phẩm chất theo giáo án của thầy. Dòng Bài 23 trong PPCT còn ghi thêm suất điện động và đo suất điện động, điện trở trong của pin – đó là yêu cầu của Bài 24, 26 nên không đưa vào đây."
+   "meo": "Mục tiêu bám đúng yêu cầu cần đạt ở dòng Bài 23 của phân phối chương trình (tuần 29) và năng lực số 1.1.NC1b; phẩm chất theo giáo án của thầy. Dòng Bài 23 trong PPCT còn ghi thêm suất điện động và đo suất điện động, điện trở trong của pin – đó là yêu cầu của Bài 24, 26 nên không đưa vào đây."
   },
   {
    "phut": 2,
@@ -1283,42 +1283,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Dùng công cụ vẽ đồ thị (Excel/Google Sheets/GeoGebra) để vẽ phác và phân tích đường đặc trưng I – U của vật dẫn kim loại.",
-         "en": "Use graphing tools (Excel, Google Sheets, GeoGebra) to sketch and analyse the I–U characteristic of a metal conductor."
-        }
-       ],
-       [
-        {
          "vi": "1.1.NC1b",
          "en": "1.1.NC1b"
         },
         {
-         "vi": "Tìm thông tin qua quan sát, truy cập nội dung số trong video (video khởi động, video thí nghiệm thật).",
-         "en": "Find information by watching and exploring digital content in videos (the warm-up video, a real experiment video)."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Áp dụng công cụ số (bảng tính, mô phỏng) để tạo ra kiến thức: nhập U, I đo được, tìm điện trở.",
-         "en": "Apply digital tools (spreadsheets, simulations) to build knowledge: enter measured U and I, find the resistance."
-        }
-       ],
-       [
-        {
-         "vi": "2.1.NC1a",
-         "en": "2.1.NC1a"
-        },
-        {
-         "vi": "Dùng phần mềm trắc nghiệm/màn hình tương tác (Quizizz, PowerPoint) để trả lời câu hỏi.",
-         "en": "Use quiz software or interactive screens (Quizizz, PowerPoint) to answer questions."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS dùng ít nhất 2 cách tìm (từ khoá cụ thể, thêm từ khoá, đặt cụm từ trong ngoặc kép, lọc theo thời gian) để tìm được 2 nguồn về ứng dụng của điện trở nhiệt và ảnh hưởng của nhiệt độ lên điện trở và ghi lại từ khoá nào cho kết quả tốt hơn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1336,8 +1306,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "3.1.NC1a theo phân phối chương trình; 1.1.NC1b, 5.3.NC1a, 2.1.NC1a và hoạt động AI theo giáo án của thầy.",
-      "en": "3.1.NC1a from the school teaching plan; 1.1.NC1b, 5.3.NC1a, 2.1.NC1a and the AI activities from the teacher's lesson plan."
+      "vi": "1.1.NC1b theo phân phối chương trình; 1.1.NC1b và hoạt động AI theo giáo án của thầy.",
+      "en": "1.1.NC1b from the school teaching plan; 1.1.NC1b and the AI activities from the teacher's lesson plan."
      }
     }
    ],
@@ -1379,7 +1349,7 @@ window.BAI_GIANG = {
      "độ dốc"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số: 3.1.NC1a (phân phối chương trình, tuần 29) và 1.1.NC1b, 2.1.NC1a, 5.3.NC1a (giáo án của thầy). Hoạt động cụ thể: slide 5 (video khởi động – 1.1.NC1b), slide 7, 9, 17 (bảng tính, đồ thị – 5.3.NC1a, 3.1.NC1a), slide 17 (mô phỏng, video thí nghiệm), slide 18 (kiểm tra kết luận của AI), slide 19 (Quizizz – 2.1.NC1a)."
+   "meo": "Bảng ghi đúng mã năng lực số: 1.1.NC1b (phân phối chương trình, tuần 29) và 1.1.NC1b (giáo án của thầy). Hoạt động cụ thể: slide 5 (video khởi động – 1.1.NC1b), slide 7, 9, 17 (bảng tính, đồ thị – 1.1.NC1b), slide 17 (mô phỏng, video thí nghiệm), slide 18 (kiểm tra kết luận của AI), slide 19 (Quizizz – 1.1.NC1b)."
   },
   {
    "phut": 4,
@@ -1882,7 +1852,7 @@ window.BAI_GIANG = {
      "tỉ số"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thí nghiệm theo nhóm; tìm quy luật từ số liệu — Theo SGK tr.95 (Hình 23.1, Bảng 23.1, câu hỏi 1–3) và HĐ1 giáo án của thầy (chia 4–6 nhóm; điện trở bảo vệ R₀; nhập U, I vào Excel/Google Sheets – 5.3.NC1a). Đáp án: (1) mỗi vật dẫn có U/I không đổi; (2) khác nhau: X 200 Ω, Y 100 Ω (đổi mA ra A!); (3) X cho dòng nhỏ hơn. Bảng 23.1 dùng U đến 60 V – khi làm thật chỉ dùng nguồn ≤ 12 V và điện trở phù hợp. AN TOÀN: kiểm tra cực của ampe kế, vôn kế; không mắc ampe kế song song."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thí nghiệm theo nhóm; tìm quy luật từ số liệu — Theo SGK tr.95 (Hình 23.1, Bảng 23.1, câu hỏi 1–3) và HĐ1 giáo án của thầy (chia 4–6 nhóm, điện trở bảo vệ R₀, nhập U, I vào Excel/Google Sheets – 1.1.NC1b). Đáp án: (1) mỗi vật dẫn có U/I không đổi; (2) khác nhau: X 200 Ω, Y 100 Ω (đổi mA ra A!); (3) X cho dòng nhỏ hơn. Bảng 23.1 dùng U đến 60 V – khi làm thật chỉ dùng nguồn ≤ 12 V và điện trở phù hợp. AN TOÀN: kiểm tra cực của ampe kế, vôn kế; không mắc ampe kế song song."
   },
   {
    "phut": 5,
@@ -2236,7 +2206,7 @@ window.BAI_GIANG = {
      "độ dẫn điện"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Vẽ đồ thị, thảo luận nhóm; khái quát thành định luật — Theo SGK tr.96–97 (câu hỏi 1–3 tr.97) và giáo án (vẽ đường đặc trưng từ số liệu; 3.1.NC1a: vẽ bằng Excel/GeoGebra). Đáp án: (1) đường thẳng qua gốc toạ độ → I tỉ lệ thuận với U, U/I không đổi; (2) độ dốc càng lớn, điện trở càng nhỏ; (3) vật dẫn có đường thoải hơn (R₂ theo giáo án) có điện trở lớn hơn – thầy xem lại Hình 23.4 SGK. Giáo án giới thiệu thêm I = kU, k = 1/R gọi là độ dẫn điện – lưu ý học sinh không nhầm k với I."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Vẽ đồ thị, thảo luận nhóm; khái quát thành định luật — Theo SGK tr.96–97 (câu hỏi 1–3 tr.97) và giáo án (vẽ đường đặc trưng từ số liệu, 1.1.NC1b: vẽ bằng Excel/GeoGebra). Đáp án: (1) đường thẳng qua gốc toạ độ → I tỉ lệ thuận với U, U/I không đổi; (2) độ dốc càng lớn, điện trở càng nhỏ; (3) vật dẫn có đường thoải hơn (R₂ theo giáo án) có điện trở lớn hơn – thầy xem lại Hình 23.4 SGK. Giáo án giới thiệu thêm I = kU, k = 1/R gọi là độ dẫn điện – lưu ý học sinh không nhầm k với I."
   },
   {
    "phut": 8,
@@ -3286,8 +3256,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Có máy tính (3.1.NC1a, 5.3.NC1a):** nhập bảng vào Excel/Google Sheets hoặc GeoGebra; vẽ biểu đồ phân tán I theo U; thêm đường xu hướng tuyến tính qua gốc, hiện phương trình; R = 1/độ dốc.",
-       "en": "**With a computer (3.1.NC1a, 5.3.NC1a):** enter the table in Excel, Google Sheets or GeoGebra; draw a scatter graph of I against U; add a linear trend line through the origin and show its equation; R = 1/gradient."
+       "vi": "**Có máy tính:** nhập bảng vào Excel/Google Sheets hoặc GeoGebra; vẽ biểu đồ phân tán I theo U; thêm đường xu hướng tuyến tính qua gốc, hiện phương trình; R = 1/độ dốc.",
+       "en": "**With a computer:** enter the table in Excel, Google Sheets or GeoGebra; draw a scatter graph of I against U; add a linear trend line through the origin and show its equation; R = 1/gradient."
       },
       {
        "vi": "**Không có mạng/máy tính:** vẽ trên giấy kẻ ô, tính U/I bằng máy tính cầm tay.",
@@ -3578,7 +3548,7 @@ window.BAI_GIANG = {
      "lớn nhất"
     ]
    ],
-   "meo": "Hộp 1, 2, 3, 5 là câu 1, 2, 3, 5 phần luyện tập trong giáo án của thầy (đáp án giáo án: 1C, 2D, 3B, 5B – đã kiểm lại: 0,3·50 = 15 V). Câu 4 của giáo án cần hình mạch điện (R₁…R₅) nên không đưa vào. Hộp 6–8 do bài giảng thêm. Có thể chạy cùng bộ câu trên Quizizz/PowerPoint tương tác (2.1.NC1a) – học sinh trả lời trên điện thoại."
+   "meo": "Hộp 1, 2, 3, 5 là câu 1, 2, 3, 5 phần luyện tập trong giáo án của thầy (đáp án giáo án: 1C, 2D, 3B, 5B – đã kiểm lại: 0,3·50 = 15 V). Câu 4 của giáo án cần hình mạch điện (R₁…R₅) nên không đưa vào. Hộp 6–8 do bài giảng thêm. Có thể chạy cùng bộ câu trên Quizizz/PowerPoint tương tác – học sinh trả lời trên điện thoại."
   },
   {
    "phut": 4,
@@ -3879,8 +3849,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 23; do the Physics 11 workbook exercises for Lesson 23, the Lesson 23 practice test on the website and Worksheet 23 (questions 2, 3 and any unfinished questions)."
       },
       {
-       "vi": "**Năng lực số (3.1.NC1a):** dùng Excel/Google Sheets hoặc GeoGebra vẽ đồ thị I – U của số liệu câu 2 và câu 4 Worksheet 23; chụp màn hình, nộp lên Padlet của lớp kèm 2 câu nhận xét bằng tiếng Anh.",
-       "en": "**Digital skills (3.1.NC1a):** use Excel, Google Sheets or GeoGebra to plot the I–U graphs for questions 2 and 4 of Worksheet 23; post a screenshot on the class Padlet with two sentences of comment in English."
+       "vi": "**Năng lực số:** dùng Excel/Google Sheets hoặc GeoGebra vẽ đồ thị I – U của số liệu câu 2 và câu 4 Worksheet 23; chụp màn hình, nộp lên Padlet của lớp kèm 2 câu nhận xét bằng tiếng Anh.",
+       "en": "**Digital skills:** use Excel, Google Sheets or GeoGebra to plot the I–U graphs for questions 2 and 4 of Worksheet 23; post a screenshot on the class Padlet with two sentences of comment in English."
       },
       {
        "vi": "Tìm hiểu (nguồn tin cậy) một thiết bị trong nhà có dùng điện trở nhiệt; xem trước Bài 24. Nguồn điện.",
@@ -3925,7 +3895,7 @@ window.BAI_GIANG = {
      "ảnh chụp màn hình"
     ]
    ],
-   "meo": "Theo phần hướng dẫn về nhà của giáo án (xem lại Bài 23, Sách bài tập, xem trước Bài 24. Nguồn điện) và năng lực số 3.1.NC1a của PPCT. Đáp án Worksheet 23 ở khbd.clil.phieu (trang kế hoạch bài dạy)."
+   "meo": "Theo phần hướng dẫn về nhà của giáo án (xem lại Bài 23, Sách bài tập, xem trước Bài 24. Nguồn điện) và năng lực số 1.1.NC1b của PPCT. Đáp án Worksheet 23 ở khbd.clil.phieu (trang kế hoạch bài dạy)."
   },
   {
    "tieu": {

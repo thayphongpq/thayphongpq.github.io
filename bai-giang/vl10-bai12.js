@@ -703,7 +703,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking."
     },
     "mucTieu": {
-     "vi": "Vận dụng công thức ném ngang vào bài toán thực tế; biết cần thả hàng trước khi tới mục tiêu. Biết dùng phần mềm phân tích video theo dõi vật và khớp số liệu với mô hình (3.2.NC1a, NLc); dùng công cụ AI hỗ trợ chọn góc ném, tìm kiếm, lọc và kiểm chứng thông tin (NLa, 1.1.NC1b). Củng cố khái niệm, công thức ném ngang, ném xiên; rèn tính toán nhanh.",
+     "vi": "Vận dụng công thức ném ngang vào bài toán thực tế; biết cần thả hàng trước khi tới mục tiêu. Biết dùng phần mềm phân tích video theo dõi vật và khớp số liệu với mô hình (NLc); dùng công cụ AI hỗ trợ chọn góc ném, tìm kiếm, lọc và kiểm chứng thông tin (NLa). Củng cố khái niệm, công thức ném ngang, ném xiên; rèn tính toán nhanh.",
      "en": "Apply the horizontal-projection formulas to a real problem; see why the aid must be released before the target. Use video-analysis software to track an object and fit the data with a model; use an AI tool to help choose the launch angle, and search, filter and check information. Consolidate the ideas and formulas of horizontal and oblique projection; practise quick calculations."
     },
     "noiDung": {
@@ -1061,32 +1061,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
-        },
-        {
-         "vi": "Tìm kiếm, lọc thông tin, hình ảnh, video về ném tạ, ném lao, bóng rổ.",
-         "en": "Search and filter information, pictures and videos about the shot put, the javelin and basketball."
-        }
-       ],
-       [
-        {
          "vi": "3.1.NC1a",
          "en": "3.1.NC1a"
         },
         {
-         "vi": "Tạo slide, poster điện tử trình bày kết quả nghiên cứu điều kiện ném xa nhất, cao nhất.",
-         "en": "Make slides or a digital poster to show your results on how to throw farthest or highest."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Dùng phần mềm phân tích video (Coach, Analise…) đưa dữ liệu từ video vào mô hình toán học để xác định quỹ đạo.",
-         "en": "Use video analysis software (Coach, Analise…) to put data from a video into a mathematical model of the trajectory."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS vẽ quỹ đạo của vật ném bằng bảng tính từ số liệu toạ độ do GV cung cấp, chỉnh sửa trục, đơn vị, chú thích (Hoạt động 4, làm tại nhà). Minh chứng: tệp hoặc bản in đồ thị quỹ đạo có chú thích.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1147,7 +1127,7 @@ window.BAI_GIANG = {
      "mô hình"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI, khung 3439 NLc, NLa). Thực hiện ở slide 19 (phân tích video – 3.2.NC1a, NLc), slide 20 (AI và góc ném tối ưu – NLa, 1.1.NC1b) và slide 23 (dự án, poster – 3.1.NC1a)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu AI, khung 3439 NLc, NLa). Thực hiện ở slide 19 (phân tích video – 3.1.NC1a, NLc), slide 20 (AI và góc ném tối ưu – NLa) và slide 23 (dự án, poster – 3.1.NC1a)."
   },
   {
    "phut": 4,
@@ -2961,8 +2941,8 @@ window.BAI_GIANG = {
     "en": "Digital skills"
    },
    "tieu": {
-    "vi": "Phân tích video quỹ đạo ném (3.2.NC1a, NLc)",
-    "en": "Video analysis of a projectile (3.2.NC1a, NLc)"
+    "vi": "Phân tích video quỹ đạo ném (NLc)",
+    "en": "Video analysis of a projectile (NLc)"
    },
    "khoi": [
     {
@@ -3131,7 +3111,7 @@ window.BAI_GIANG = {
      "theo dõi tự động"
     ]
    ],
-   "meo": "Năng lực số 3.2.NC1a và khung 3439 NLc (Phụ lục I/III): phần mềm phân tích video (Coach, Analise) theo dõi vật và tích hợp dữ liệu vào mô hình toán học. Có thể dùng phần mềm miễn phí tương tự. Bảng là SỐ LIỆU MINH HOẠ (x = 2,0t; y = 4,9t²), dùng khi lớp không có máy tính. Video quay làm ở nhà, nộp vào thư mục lớp."
+   "meo": "Năng lực số 3.1.NC1a và khung 3439 NLc (Phụ lục I/III): phần mềm phân tích video (Coach, Analise) theo dõi vật và tích hợp dữ liệu vào mô hình toán học. Có thể dùng phần mềm miễn phí tương tự. Bảng là SỐ LIỆU MINH HOẠ (x = 2,0t; y = 4,9t²), dùng khi lớp không có máy tính. Video quay làm ở nhà, nộp vào thư mục lớp."
   },
   {
    "phut": 4,
@@ -3140,15 +3120,15 @@ window.BAI_GIANG = {
     "en": "Period 2 · Activity 3. Practice"
    },
    "tieu": {
-    "vi": "AI giúp chọn góc ném – em kiểm chứng (NLa, 1.1.NC1b)",
-    "en": "AI helps choose the launch angle – you check it (NLa, 1.1.NC1b)"
+    "vi": "AI giúp chọn góc ném – em kiểm chứng (NLa)",
+    "en": "AI helps choose the launch angle – you check it (NLa)"
    },
    "khoi": [
     {
      "ds": [
       {
-       "vi": "**Tìm kiếm (1.1.NC1b):** dùng từ khoá cụ thể, ví dụ “góc ném tối ưu ném tạ”, “optimal launch angle shot put”; lọc nguồn tin cậy (trang giáo dục, liên đoàn thể thao, bài báo khoa học); ghi lại nguồn.",
-       "en": "**Search (1.1.NC1b):** use exact keywords, for example “optimal launch angle shot put”; filter reliable sources (education sites, sports federations, science articles); write down your sources."
+       "vi": "**Tìm kiếm:** dùng từ khoá cụ thể, ví dụ “góc ném tối ưu ném tạ”, “optimal launch angle shot put”; lọc nguồn tin cậy (trang giáo dục, liên đoàn thể thao, bài báo khoa học); ghi lại nguồn.",
+       "en": "**Search:** use exact keywords, for example “optimal launch angle shot put”; filter reliable sources (education sites, sports federations, science articles); write down your sources."
       },
       {
        "vi": "**Hỏi trợ lí AI:** “Ném tạ từ độ cao 2 m với vận tốc 13 m/s thì góc nào cho tầm xa lớn nhất?”",
@@ -3226,7 +3206,7 @@ window.BAI_GIANG = {
      "nguồn tin cậy"
     ]
    ],
-   "meo": "Mục tiêu tích hợp AI và khung 3439 NLa (Phụ lục I/III): sự hỗ trợ của công cụ AI giúp quyết định góc ném, vận tốc đầu tối ưu; năng lực số 1.1.NC1b: tìm kiếm, lọc thông tin. Không có mạng: giáo viên đọc sẵn một câu trả lời mẫu “45°” để học sinh phản biện. Số liệu ≈ 42° đã tính (xem slide 17)."
+   "meo": "Mục tiêu tích hợp AI và khung 3439 NLa (Phụ lục I/III): sự hỗ trợ của công cụ AI giúp quyết định góc ném, vận tốc đầu tối ưu; năng lực số 3.1.NC1a: tìm kiếm, lọc thông tin. Không có mạng: giáo viên đọc sẵn một câu trả lời mẫu “45°” để học sinh phản biện. Số liệu ≈ 42° đã tính (xem slide 17)."
   },
   {
    "them": true,
@@ -3554,12 +3534,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Tìm thông tin, video tham khảo (1.1.NC1b); ghi nguồn.",
-       "en": "Find information and videos (1.1.NC1b); note the sources."
+       "vi": "Tìm thông tin, video tham khảo; ghi nguồn.",
+       "en": "Find information and videos; note the sources."
       },
       {
-       "vi": "Làm thí nghiệm: giữ nguyên v₀, thay đổi góc ném (ví dụ 30°, 40°, 45°, 50°, 60°), đo tầm xa; quay video và phân tích (3.2.NC1a).",
-       "en": "Experiment: keep v₀ the same, change the launch angle (for example 30°, 40°, 45°, 50°, 60°), measure the range; film and analyse it (3.2.NC1a)."
+       "vi": "Làm thí nghiệm: giữ nguyên v₀, thay đổi góc ném (ví dụ 30°, 40°, 45°, 50°, 60°), đo tầm xa; quay video và phân tích.",
+       "en": "Experiment: keep v₀ the same, change the launch angle (for example 30°, 40°, 45°, 50°, 60°), measure the range; film and analyse it."
       },
       {
        "vi": "So sánh với công thức; giải thích sai lệch (sức cản, độ cao điểm ném).",
@@ -3613,7 +3593,7 @@ window.BAI_GIANG = {
      "poster điện tử"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ. — Theo KHBD, hoạt động vận dụng: xác nhận lại đáp án phần mở đầu (thành tích nhảy xa phụ thuộc góc nhảy), giao hoạt động trải nghiệm cuối bài SGK, học sinh tự chọn nhóm, nộp báo cáo. Nội dung dự án theo Phụ lục I (năng lực: dự án tìm điều kiện ném vật đạt độ cao, tầm xa lớn nhất) và năng lực số 1.1.NC1b, 3.1.NC1a, 3.2.NC1a. KHBD dùng dụng cụ tự tạo để bắn vật theo phương ngang, phương xiên."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ. — Theo KHBD, hoạt động vận dụng: xác nhận lại đáp án phần mở đầu (thành tích nhảy xa phụ thuộc góc nhảy), giao hoạt động trải nghiệm cuối bài SGK, học sinh tự chọn nhóm, nộp báo cáo. Nội dung dự án theo Phụ lục I (năng lực: dự án tìm điều kiện ném vật đạt độ cao, tầm xa lớn nhất) và năng lực số 3.1.NC1a. KHBD dùng dụng cụ tự tạo để bắn vật theo phương ngang, phương xiên."
   },
   {
    "them": true,

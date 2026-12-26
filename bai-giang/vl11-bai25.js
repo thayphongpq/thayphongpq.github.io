@@ -398,12 +398,12 @@ window.BAI_GIANG = {
      "en": "Posing a problem from real life"
     },
     "mucTieu": {
-     "vi": "Nắm mục tiêu, năng lực số và AI của bài; làm quen từ vựng; qua video AI và hoá đơn tiền điện, nêu câu hỏi “điện năng tiêu thụ đo bằng gì, tính thế nào?” (1.1.NC1b).",
-     "en": "Know the objectives, digital skills and AI goals; meet the key words; through the AI video and an electricity bill, ask “how is the electrical energy we use measured and calculated?” (1.1.NC1b)."
+     "vi": "Nắm mục tiêu, năng lực số và AI của bài; làm quen từ vựng; qua video AI và hoá đơn tiền điện, nêu câu hỏi “điện năng tiêu thụ đo bằng gì, tính thế nào?”.",
+     "en": "Know the objectives, digital skills and AI goals; meet the key words; through the AI video and an electricity bill, ask “how is the electrical energy we use measured and calculated?”."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1b, 2.1.NC1a, 5.3.NC1a; bảng từ vựng Lesson 25; video AI khởi động (nếu có) và hoá đơn tiền điện minh hoạ; ô chữ 4 hàng, từ khoá WATT.",
-     "en": "Objectives; digital skills 1.1.NC1b, 2.1.NC1a, 5.3.NC1a; the Lesson 25 vocabulary list; the AI-made warm-up video (if any) and an illustrative electricity bill; a 4-row crossword with the keyword WATT."
+     "vi": "Mục tiêu; năng lực số 1.1.NC1a; bảng từ vựng Lesson 25; video AI khởi động (nếu có) và hoá đơn tiền điện minh hoạ; ô chữ 4 hàng, từ khoá WATT.",
+     "en": "Objectives; digital skills 1.1.NC1a; the Lesson 25 vocabulary list; the AI-made warm-up video (if any) and an illustrative electricity bill; a 4-row crossword with the keyword WATT."
     },
     "sanPham": {
      "vi": "Ý nghĩa ban đầu của các số trên hoá đơn (chỉ số cũ, chỉ số mới, số kWh, giá bậc thang); từ khoá WATT.",
@@ -558,8 +558,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; individual"
     },
     "mucTieu": {
-     "vi": "Giải thích ý nghĩa giá điện bậc thang; so sánh hiệu quả kinh tế của đèn LED và đèn sợi đốt bằng phần mềm bảng tính (5.3.NC1a); kiểm tra lời giải của AI; quan sát video thật và mô phỏng (1.1.NC1b).",
-     "en": "Explain why electricity prices are tiered; compare the cost of LED and filament lamps with a spreadsheet (5.3.NC1a); check an AI solution; watch a real video and use a simulation (1.1.NC1b)."
+     "vi": "Giải thích ý nghĩa giá điện bậc thang; so sánh hiệu quả kinh tế của đèn LED và đèn sợi đốt bằng phần mềm bảng tính; kiểm tra lời giải của AI; quan sát video thật và mô phỏng.",
+     "en": "Explain why electricity prices are tiered; compare the cost of LED and filament lamps with a spreadsheet; check an AI solution; watch a real video and use a simulation."
     },
     "noiDung": {
      "vi": "Hoạt động 1, 2 SGK tr.108; bảng tính so sánh chi phí (1 tháng và 30 000 h); hai nhận định của “chatbot AI” (4,84 lần; 6,53 W) cần kiểm tra; video so sánh bóng đèn và PhET Circuit Construction Kit: DC (slide thêm).",
@@ -628,8 +628,8 @@ window.BAI_GIANG = {
      "en": "Reading device labels; pair discussion"
     },
     "mucTieu": {
-     "vi": "Giải thích ý nghĩa giá điện bậc thang; so sánh hiệu quả kinh tế của đèn LED và đèn sợi đốt bằng phần mềm bảng tính (5.3.NC1a); kiểm tra lời giải của AI; quan sát video thật và mô phỏng (1.1.NC1b). Vận dụng W = UIt, P = UI = U²/R, Q = mcΔt và hiệu suất để giải bài toán ấm điện, bóng đèn, tiền điện lớp học.",
-     "en": "Explain why electricity prices are tiered; compare the cost of LED and filament lamps with a spreadsheet (5.3.NC1a); check an AI solution; watch a real video and use a simulation (1.1.NC1b). Use W = UIt, P = UI = U²/R, Q = mcΔT and efficiency to solve problems about a kettle, lamps and the classroom electricity bill."
+     "vi": "Giải thích ý nghĩa giá điện bậc thang; so sánh hiệu quả kinh tế của đèn LED và đèn sợi đốt bằng phần mềm bảng tính; kiểm tra lời giải của AI; quan sát video thật và mô phỏng. Vận dụng W = UIt, P = UI = U²/R, Q = mcΔt và hiệu suất để giải bài toán ấm điện, bóng đèn, tiền điện lớp học.",
+     "en": "Explain why electricity prices are tiered; compare the cost of LED and filament lamps with a spreadsheet; check an AI solution; watch a real video and use a simulation. Use W = UIt, P = UI = U²/R, Q = mcΔT and efficiency to solve problems about a kettle, lamps and the classroom electricity bill."
     },
     "noiDung": {
      "vi": "Hoạt động 1, 2 SGK tr.108; bảng tính so sánh chi phí (1 tháng và 30 000 h); hai nhận định của “chatbot AI” (4,84 lần; 6,53 W) cần kiểm tra; video so sánh bóng đèn và PhET Circuit Construction Kit: DC (slide thêm). Bài tập ví dụ SGK (ấm 220 V – 1 000 W dùng ở 200 V, H = 90%); worked example của Bộ (230 V – 15 W) và câu 1 (lò sưởi); bài tập 1 (hai đèn 20 W, 10 W), bài tập 2 (tiền điện lớp học, số liệu minh hoạ).",
@@ -714,8 +714,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Vận dụng W = UIt, P = UI = U²/R, Q = mcΔt và hiệu suất để giải bài toán ấm điện, bóng đèn, tiền điện lớp học. Củng cố W = UIt, P = UI, Q = I²Rt, đơn vị kWh qua trắc nghiệm (2.1.NC1a nếu dùng Quizizz).",
-     "en": "Use W = UIt, P = UI = U²/R, Q = mcΔT and efficiency to solve problems about a kettle, lamps and the classroom electricity bill. Consolidate W = UIt, P = UI, Q = I²Rt and the kWh through quick quizzes (2.1.NC1a if Quizizz is used)."
+     "vi": "Vận dụng W = UIt, P = UI = U²/R, Q = mcΔt và hiệu suất để giải bài toán ấm điện, bóng đèn, tiền điện lớp học. Củng cố W = UIt, P = UI, Q = I²Rt, đơn vị kWh qua trắc nghiệm (1.1.NC1a nếu dùng Quizizz).",
+     "en": "Use W = UIt, P = UI = U²/R, Q = mcΔT and efficiency to solve problems about a kettle, lamps and the classroom electricity bill. Consolidate W = UIt, P = UI, Q = I²Rt and the kWh through quick quizzes (1.1.NC1a if Quizizz is used)."
     },
     "noiDung": {
      "vi": "Bài tập ví dụ SGK (ấm 220 V – 1 000 W dùng ở 200 V, H = 90%); worked example của Bộ (230 V – 15 W) và câu 1 (lò sưởi); bài tập 1 (hai đèn 20 W, 10 W), bài tập 2 (tiền điện lớp học, số liệu minh hoạ). 8 hộp quà (7 câu hỏi, 1 hộp may mắn – có 5 câu quiz của giáo án); 6 câu đúng/sai.",
@@ -1055,32 +1055,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Quan sát, khai thác thông tin trong video (video AI khởi động, video so sánh bóng đèn); tìm kiếm công suất định mức của thiết bị trên mạng.",
-         "en": "Watch videos and take information from them (the AI warm-up video, a lamp comparison video); search online for the rated power of appliances."
-        }
-       ],
-       [
-        {
-         "vi": "2.1.NC1a",
-         "en": "2.1.NC1a"
-        },
-        {
-         "vi": "Dùng phần mềm trắc nghiệm (Quizizz) hoặc trò chơi trên màn hình để trả lời câu hỏi.",
-         "en": "Use quiz software (Quizizz) or on-screen games to answer questions."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng bảng tính (Excel/Google Sheets) lập bảng so sánh chi phí đèn LED – đèn sợi đốt và tính tiền điện của lớp học.",
-         "en": "Use a spreadsheet (Excel/Google Sheets) to compare the cost of LED and filament lamps and to work out the classroom electricity bill."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: HS viết được 1 câu hỏi muốn tìm hiểu về sử dụng điện an toàn, tiết kiệm, chọn được 2 nguồn trả lời đúng câu hỏi đó và tự kiểm tra thông tin tìm được đã đủ hay còn thiếu; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1141,7 +1121,7 @@ window.BAI_GIANG = {
      "chatbot, trợ lí trò chuyện"
     ]
    ],
-   "meo": "PPCT không ghi mã năng lực số cho Bài 25 → bảng ghi đúng các mã trong giáo án AI của thầy: 1.1.NC1b (video AI khởi động – slide 5; video, mô phỏng – slide 13; tra công suất thiết bị – slide 16, 23), 2.1.NC1a (Quizizz/trò chơi – slide 17), 5.3.NC1a (bảng tính so sánh chi phí – slide 12, 16). Dòng “AI”: video AI khởi động theo giáo án; phần kiểm tra lời giải của chatbot (slide 12) do bài giảng bổ sung. Không có mạng: dùng bản in bảng tính + máy tính cầm tay, chơi hộp quà trên lớp."
+   "meo": "PPCT không ghi mã năng lực số cho Bài 25 → bảng ghi đúng các mã trong giáo án AI của thầy: 1.1.NC1a (video AI khởi động – slide 5; video, mô phỏng – slide 13; tra công suất thiết bị – slide 16, 23), 1.1.NC1a (Quizizz/trò chơi – slide 17; bảng tính so sánh chi phí – slide 12, 16). Dòng “AI”: video AI khởi động theo giáo án; phần kiểm tra lời giải của chatbot (slide 12) do bài giảng bổ sung. Không có mạng: dùng bản in bảng tính + máy tính cầm tay, chơi hộp quà trên lớp."
   },
   {
    "phut": 4,
@@ -1393,7 +1373,7 @@ window.BAI_GIANG = {
      "thuế giá trị gia tăng (GTGT)"
     ]
    ],
-   "meo": "Theo hoạt động khởi động của giáo án: chiếu video AI do thầy tạo (1.1.NC1b – học sinh tìm thông tin qua quan sát video), rồi giới thiệu hoá đơn tiền điện, hỏi ý nghĩa các số liệu. Hoá đơn trong SGK là hình nên bài giảng dùng hoá đơn MINH HOẠ (giá bậc thang tự đặt, KHÔNG phải biểu giá EVN; bậc 1: 0–50 kWh, bậc 2: 51–100 kWh, bậc 3: 101–200 kWh); thầy có thể thay bằng hoá đơn thật của gia đình (che tên, địa chỉ, mã khách hàng). Bài vận dụng ở slide 19 dùng lại hoá đơn này."
+   "meo": "Theo hoạt động khởi động của giáo án: chiếu video AI do thầy tạo (1.1.NC1a – học sinh tìm thông tin qua quan sát video), rồi giới thiệu hoá đơn tiền điện, hỏi ý nghĩa các số liệu. Hoá đơn trong SGK là hình nên bài giảng dùng hoá đơn MINH HOẠ (giá bậc thang tự đặt, KHÔNG phải biểu giá EVN; bậc 1: 0–50 kWh, bậc 2: 51–100 kWh, bậc 3: 101–200 kWh); thầy có thể thay bằng hoá đơn thật của gia đình (che tên, địa chỉ, mã khách hàng). Bài vận dụng ở slide 19 dùng lại hoá đơn này."
   },
   {
    "phut": 4,
@@ -2234,8 +2214,8 @@ window.BAI_GIANG = {
      "h": 300,
      "alt": "Bảng tính: cột A loại đèn, B giá bóng, C công suất, D tuổi thọ, E số bóng = ROUNDUP(B5/D2), F tiền điện = C2/1000*B5*B6, G tổng = E2*B2+F2; đèn sợi đốt 8 000, 100 W, 1 000 h, 30 bóng, 6 000 000, tổng 6 240 000; đèn LED 48 000, 20 W, 30 000 h, 1 bóng, 1 200 000, tổng 1 248 000; B5 = 30 000 h, B6 = 2 000 đ/kWh; tỉ số 5,0",
      "chu": {
-      "vi": "Mẫu bảng tính Excel/Google Sheets cho Hoạt động 2 tr.108 (5.3.NC1a).",
-      "en": "A sample Excel/Google Sheets layout for Activity 2 on p.108 (5.3.NC1a)."
+      "vi": "Mẫu bảng tính Excel/Google Sheets cho Hoạt động 2 tr.108.",
+      "en": "A sample Excel/Google Sheets layout for Activity 2 on p.108."
      }
     },
     {
@@ -2344,7 +2324,7 @@ window.BAI_GIANG = {
      "chữ số có nghĩa"
     ]
    ],
-   "meo": "Theo giáo án HĐ2: học sinh dùng Excel/Google Sheets lập bảng so sánh chi phí, nhập tham số (giá đèn, công suất, tuổi thọ, giá điện) và thiết lập công thức (5.3.NC1a). Máy cài tiếng Việt dùng dấu chấm phẩy trong hàm: =ROUNDUP($B$5/D2;0). Phần “chatbot AI” do bài giảng dựng lại để luyện kiểm tra (không phải câu trả lời thật của một AI cụ thể): hai lỗi này trùng hai chỗ cần sửa trong bản giáo án (4,84 lần; 6,53 W). Không có mạng: phát bản in bảng tính, học sinh tính bằng máy tính cầm tay. Lớp có mạng: có thể nhập đề vào ChatGPT/Gemini/Copilot rồi so."
+   "meo": "Theo giáo án HĐ2: học sinh dùng Excel/Google Sheets lập bảng so sánh chi phí, nhập tham số (giá đèn, công suất, tuổi thọ, giá điện) và thiết lập công thức. Máy cài tiếng Việt dùng dấu chấm phẩy trong hàm: =ROUNDUP($B$5/D2;0). Phần “chatbot AI” do bài giảng dựng lại để luyện kiểm tra (không phải câu trả lời thật của một AI cụ thể): hai lỗi này trùng hai chỗ cần sửa trong bản giáo án (4,84 lần; 6,53 W). Không có mạng: phát bản in bảng tính, học sinh tính bằng máy tính cầm tay. Lớp có mạng: có thể nhập đề vào ChatGPT/Gemini/Copilot rồi so."
   },
   {
    "phut": 6,
@@ -2484,7 +2464,7 @@ window.BAI_GIANG = {
      "nối tiếp / song song"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng PhET Circuit Construction Kit: DC (1.1.NC1b – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần PhET chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng PhET Circuit Construction Kit: DC (1.1.NC1a – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần PhET chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2822,7 +2802,7 @@ window.BAI_GIANG = {
      "quạt trần"
     ]
    ],
-   "meo": "Theo giáo án HĐ3 (nhóm 1, 3 bài 1; nhóm 2, 4 bài 2; trùng câu 2, 3 Worksheet 25). Đã tính lại bài 1: 2 420 Ω; 4 840 Ω; 119 008 J; 59 504 J; 30 W; I = 0,0303 A; 6,67 W (P₁ = 2,22 W, P₂ = 4,44 W). Giáo án ghi 6,53 W (do làm tròn I = 0,03 A) – đúng là 6,67 W. Bài 2: giáo án lấy ví dụ “hai bóng đèn mắc nối tiếp” – bài giảng thay bằng lớp học minh hoạ, thiết bị mắc SONG SONG (đúng với lưới điện thật); số thiết bị, công suất, giờ dùng, 26 ngày học/tháng là giả định; giá theo hoá đơn minh hoạ (đề SGK yêu cầu dùng giá ở hoá đơn đầu bài). Nhóm 2, 4 có thể dùng bảng tính (5.3.NC1a) và tra công suất thiết bị trên mạng (1.1.NC1b)."
+   "meo": "Theo giáo án HĐ3 (nhóm 1, 3 bài 1; nhóm 2, 4 bài 2; trùng câu 2, 3 Worksheet 25). Đã tính lại bài 1: 2 420 Ω; 4 840 Ω; 119 008 J; 59 504 J; 30 W; I = 0,0303 A; 6,67 W (P₁ = 2,22 W, P₂ = 4,44 W). Giáo án ghi 6,53 W (do làm tròn I = 0,03 A) – đúng là 6,67 W. Bài 2: giáo án lấy ví dụ “hai bóng đèn mắc nối tiếp” – bài giảng thay bằng lớp học minh hoạ, thiết bị mắc SONG SONG (đúng với lưới điện thật); số thiết bị, công suất, giờ dùng, 26 ngày học/tháng là giả định; giá theo hoá đơn minh hoạ (đề SGK yêu cầu dùng giá ở hoá đơn đầu bài). Nhóm 2, 4 có thể dùng bảng tính và tra công suất thiết bị trên mạng."
   },
   {
    "phut": 5,
@@ -3016,7 +2996,7 @@ window.BAI_GIANG = {
      "dây nung"
     ]
    ],
-   "meo": "Hộp 1, 2, 3, 5, 6 là câu 1–5 quiz luyện tập của giáo án (đáp án C, A, D, C, C) – có mạng thì chạy cùng câu hỏi trên Quizizz (2.1.NC1a). Câu 2 giáo án in nhầm hai phương án “D” → sắp lại A. 48 kJ; B. 24 J; C. 24 000 kJ; D. 400 J. Hộp 7, 8 do bài giảng soạn. Đã tính lại: 48 kJ; R giảm 4 lần; 3,6·10⁶ J; 6 kWh."
+   "meo": "Hộp 1, 2, 3, 5, 6 là câu 1–5 quiz luyện tập của giáo án (đáp án C, A, D, C, C) – có mạng thì chạy cùng câu hỏi trên Quizizz. Câu 2 giáo án in nhầm hai phương án “D” → sắp lại A. 48 kJ; B. 24 J; C. 24 000 kJ; D. 400 J. Hộp 7, 8 do bài giảng soạn. Đã tính lại: 48 kJ; R giảm 4 lần; 3,6·10⁶ J; 6 kWh."
   },
   {
    "them": true,
@@ -3516,8 +3496,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 25; do the Physics 11 workbook exercises for Lesson 25 and Worksheet 25 (questions 2 and 4)."
       },
       {
-       "vi": "**Bảng tính (5.3.NC1a):** ghi công suất định mức và số giờ dùng của 5 thiết bị ở nhà (tra trên nhãn hoặc trên mạng – 1.1.NC1b); lập bảng tính điện năng mỗi tháng (kWh) và so với hoá đơn của gia đình.",
-       "en": "**Spreadsheet (5.3.NC1a):** record the rated power and hours of use of 5 appliances at home (from the labels or online – 1.1.NC1b); make a spreadsheet of the energy each uses per month (kWh) and compare with your family's bill."
+       "vi": "**Bảng tính:** ghi công suất định mức và số giờ dùng của 5 thiết bị ở nhà (tra trên nhãn hoặc trên mạng – 1.1.NC1a); lập bảng tính điện năng mỗi tháng (kWh) và so với hoá đơn của gia đình.",
+       "en": "**Spreadsheet:** record the rated power and hours of use of 5 appliances at home (from the labels or online – 1.1.NC1a); make a spreadsheet of the energy each uses per month (kWh) and compare with your family's bill."
       },
       {
        "vi": "Đề xuất 3 cách tiết kiệm điện cho gia đình hoặc lớp học, viết bằng tiếng Anh (mỗi cách một câu).",
@@ -3566,7 +3546,7 @@ window.BAI_GIANG = {
      "ước tính"
     ]
    ],
-   "meo": "Theo hướng dẫn về nhà của giáo án (xem lại Bài 25, sách bài tập, xem trước Bài 26) và Em có thể SGK tr.110 (ước tính tiền điện, tiết kiệm điện). Nhiệm vụ bảng tính gắn 5.3.NC1a. PPCT: tuần 32 là tiết bài tập, tuần 33 là Bài 26 (thực hành)."
+   "meo": "Theo hướng dẫn về nhà của giáo án (xem lại Bài 25, sách bài tập, xem trước Bài 26) và Em có thể SGK tr.110 (ước tính tiền điện, tiết kiệm điện). Nhiệm vụ bảng tính gắn 1.1.NC1a. PPCT: tuần 32 là tiết bài tập, tuần 33 là Bài 26 (thực hành)."
   },
   {
    "tieu": {

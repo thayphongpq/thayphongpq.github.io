@@ -399,8 +399,8 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; review the gradient of a graph (Grade 10) and the quantities of oscillation; raise the lesson question."
     },
     "noiDung": {
-     "vi": "Mục tiêu (Phụ lục I); năng lực số 1.3.NC1b, 5.1.NC1a, 5.3.NC1a, khung AI NLc, NLd; bảng 9 từ khoá của Bộ; câu hỏi mở đầu SGK tr.13; ô chữ 5 hàng, từ khoá SLOPE.",
-     "en": "Objectives; digital skills 1.3.NC1b, 5.1.NC1a, 5.3.NC1a and AI goals NLc, NLd; the 9 key words; the opening question (p.13); a 5-row crossword with the keyword SLOPE."
+     "vi": "Mục tiêu (Phụ lục I); năng lực số 1.1.NC1c, khung AI NLc, NLd; bảng 9 từ khoá của Bộ; câu hỏi mở đầu SGK tr.13; ô chữ 5 hàng, từ khoá SLOPE.",
+     "en": "Objectives; digital skills 1.1.NC1c and AI goals NLc, NLd; the 9 key words; the opening question (p.13); a 5-row crossword with the keyword SLOPE."
     },
     "sanPham": {
      "vi": "Câu trả lời dự đoán “vận tốc = độ dốc của đồ thị x – t”; từ khoá SLOPE.",
@@ -633,8 +633,8 @@ window.BAI_GIANG = {
      "en": "Comparing three graphs; pair discussion"
     },
     "mucTieu": {
-     "vi": "Viết được phương trình gia tốc (3.3), (3.4) a = −ω²x; nêu được gia tốc ngược pha với x, luôn hướng về vị trí cân bằng; đồ thị a – t hình sin; so sánh x, v, a ở biên và vị trí cân bằng; nhận biết chuyển động nhanh dần, chậm dần. Quan sát vectơ v⃗, a⃗ và đồ thị x, v, a trên mô phỏng, xử lí sự cố khi chạy mô phỏng (5.1.NC1a, 5.3.NC1a); tổ chức dữ liệu t – x – v – a trên bảng tính (1.3.NC1b); hiểu máy tính/AI tính gần đúng đạo hàm v ≈ Δx/Δt và mô tả hệ thống mô phỏng đầu vào – mô hình – đầu ra (NLc, NLd).",
-     "en": "Write the acceleration equations (3.3), (3.4) a = −ω²x; state that a is in antiphase with x and always points towards equilibrium; the sinusoidal a–t graph; compare x, v, a at the extreme and equilibrium positions; recognise speeding up and slowing down. Observe the v⃗ and a⃗ vectors and the x, v, a graphs in simulations and fix problems (5.1.NC1a, 5.3.NC1a); organise t–x–v–a data in a spreadsheet (1.3.NC1b); understand how a computer/AI estimates v ≈ Δx/Δt and describe the input–model–output simulation system (NLc, NLd)."
+     "vi": "Viết được phương trình gia tốc (3.3), (3.4) a = −ω²x; nêu được gia tốc ngược pha với x, luôn hướng về vị trí cân bằng; đồ thị a – t hình sin; so sánh x, v, a ở biên và vị trí cân bằng; nhận biết chuyển động nhanh dần, chậm dần. Quan sát vectơ v⃗, a⃗ và đồ thị x, v, a trên mô phỏng, xử lí sự cố khi chạy mô phỏng; tổ chức dữ liệu t – x – v – a trên bảng tính; hiểu máy tính/AI tính gần đúng đạo hàm v ≈ Δx/Δt và mô tả hệ thống mô phỏng đầu vào – mô hình – đầu ra (NLc, NLd).",
+     "en": "Write the acceleration equations (3.3), (3.4) a = −ω²x; state that a is in antiphase with x and always points towards equilibrium; the sinusoidal a–t graph; compare x, v, a at the extreme and equilibrium positions; recognise speeding up and slowing down. Observe the v⃗ and a⃗ vectors and the x, v, a graphs in simulations and fix problems; organise t–x–v–a data in a spreadsheet; understand how a computer/AI estimates v ≈ Δx/Δt and describe the input–model–output simulation system (NLc, NLd)."
     },
     "noiDung": {
      "vi": "Phiếu học tập số 3, 4 (PPT); độ dốc đồ thị v – t; a = −ω²A cos(ωt + φ) = −ω²x; hình vectơ v⃗, a⃗ tại −A, −A/2, O, A/2, A; Hình 3.3 (x, v, a); câu hỏi SGK tr.15; bảng tổng hợp. PhET Masses and Springs (bật vectơ vận tốc, gia tốc); Walter Fendt Spring Pendulum (đồ thị elongation, velocity, acceleration); bảng số liệu x = 4cos(πt) cm: v tính gần đúng ≈ −11,3 cm/s (Δt = 0,5 s) và ≈ −12,4 cm/s (Δt = 0,2 s) so với giá trị đúng −4π ≈ −12,6 cm/s tại t = 0,5 s; sơ đồ khối.",
@@ -1037,32 +1037,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
+         "vi": "1.1.NC1c",
+         "en": "1.1.NC1c"
         },
         {
-         "vi": "Tổ chức, sắp xếp dữ liệu t, x, v, a trên bảng tính có cấu trúc để theo dõi sự biến thiên theo thời gian.",
-         "en": "Organise t, x, v, a data in a structured spreadsheet to follow how they change with time."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Đánh giá các vấn đề kĩ thuật khi dùng mô phỏng (hoặc cảm biến) khảo sát vận tốc, gia tốc; tìm cách khắc phục.",
-         "en": "Judge technical problems when using a simulation (or a sensor) to study velocity and acceleration; find ways to fix them."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng phần mềm vẽ đồ thị hoặc thí nghiệm ảo tạo mô hình minh hoạ phương trình a = −ω²x.",
-         "en": "Use graphing software or a virtual lab to build a model that illustrates a = −ω²x."
+         "vi": "Chỉ cho người khác cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng. Cụ thể trong bài: HS tìm được 2 nguồn về vận tốc, gia tốc của vật dao động trong thực tế và viết được bản chỉ dẫn từng bước để bạn tìm lại đúng nội dung; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show others how to access this data, information and content and how to move between them."
         }
        ],
        [
@@ -1129,7 +1109,7 @@ window.BAI_GIANG = {
      "bảng tính"
     ]
    ],
-   "meo": "Bảng theo đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 3: 1.3.NC1b, 5.1.NC1a, 5.3.NC1a; NLc, NLd). Hoạt động cụ thể: slide 15 (thí nghiệm ảo – 5.1, 5.3) và slide 16 (bảng tính, đạo hàm gần đúng, sơ đồ khối – 1.3, NLc, NLd), làm được cả khi không có mạng."
+   "meo": "Bảng theo đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 3: 1.1.NC1c, NLc, NLd). Hoạt động cụ thể: slide 15 (thí nghiệm ảo – 5.1, 5.3) và slide 16 (bảng tính, đạo hàm gần đúng, sơ đồ khối – 1.3, NLc, NLd), làm được cả khi không có mạng."
   },
   {
    "phut": 4,
@@ -2759,7 +2739,7 @@ window.BAI_GIANG = {
      "độ dời (li độ)"
     ]
    ],
-   "meo": "Slide thêm: góc thí nghiệm theo yêu cầu (mô phỏng miễn phí, không video bài giảng). Gắn năng lực số 5.1.NC1a (xử lí sự cố: quá nhanh, không thấy vectơ, mất mạng) và 5.3.NC1a (dùng thí nghiệm ảo minh hoạ a = −ω²x). Cần mạng: “▶ Mở ngay trên slide” với PhET, “↗ Mở tab mới” với Walter Fendt. Trang tóm tắt cũng gợi ý PhET masses-and-springs. Thiếu giờ: GV chiếu, chỉ dừng hai lần (ở biên và ở vị trí cân bằng). Không có mạng: dùng hình vectơ slide 12 và đồ thị slide 13.",
+   "meo": "Slide thêm: góc thí nghiệm theo yêu cầu (mô phỏng miễn phí, không video bài giảng). Gắn năng lực số 1.1.NC1c (xử lí sự cố: quá nhanh, không thấy vectơ, mất mạng) và 1.1.NC1c (dùng thí nghiệm ảo minh hoạ a = −ω²x). Cần mạng: “▶ Mở ngay trên slide” với PhET, “↗ Mở tab mới” với Walter Fendt. Trang tóm tắt cũng gợi ý PhET masses-and-springs. Thiếu giờ: GV chiếu, chỉ dừng hai lần (ở biên và ở vị trí cân bằng). Không có mạng: dùng hình vectơ slide 12 và đồ thị slide 13.",
    "them": true
   },
   {
@@ -2859,8 +2839,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "**1.3.NC1b:** lập bảng tính cột t, x, v ≈ Δx/Δt, a ≈ Δv/Δt; đặt tên cột có đơn vị.",
-          "en": "**1.3.NC1b:** build a spreadsheet with columns t, x, v ≈ Δx/Δt, a ≈ Δv/Δt; name each column with its unit."
+          "vi": "**1.1.NC1c:** lập bảng tính cột t, x, v ≈ Δx/Δt, a ≈ Δv/Δt; đặt tên cột có đơn vị.",
+          "en": "**1.1.NC1c:** build a spreadsheet with columns t, x, v ≈ Δx/Δt, a ≈ Δv/Δt; name each column with its unit."
          },
          {
           "vi": "**NLc:** Δt càng nhỏ (dữ liệu càng dày), kết quả càng gần giá trị đúng – AI và phần mềm vẽ đồ thị v, a theo cách này.",
@@ -2934,7 +2914,7 @@ window.BAI_GIANG = {
      "đầu ra"
     ]
    ],
-   "meo": "Hoạt động năng lực số và AI theo Phụ lục III (1.3.NC1b; NLc “AI dùng thuật toán tính đạo hàm từ dữ liệu vị trí”; NLd “đầu vào li độ – mô hình a = −ω²x – đầu ra đồ thị gia tốc”), làm được khi không có mạng (bảng in sẵn + máy tính cầm tay). Số liệu đã tính lại: x(0,25) = 4cos(π/4) = 2,828; x(0,4) = 4cos(0,4π) = 1,236; ước lượng −11,31 và −12,36 cm/s; đúng −4π = −12,566 cm/s. Lớp có máy: cho cột t bước 0,05 s, công thức x = 4*COS(PI()*t), v = (x sau − x trước)/(2·0,05), rồi chèn biểu đồ đường cho x và v."
+   "meo": "Hoạt động năng lực số và AI theo Phụ lục III (NLc “AI dùng thuật toán tính đạo hàm từ dữ liệu vị trí”, NLd “đầu vào li độ – mô hình a = −ω²x – đầu ra đồ thị gia tốc”), làm được khi không có mạng (bảng in sẵn + máy tính cầm tay). Số liệu đã tính lại: x(0,25) = 4cos(π/4) = 2,828; x(0,4) = 4cos(0,4π) = 1,236; ước lượng −11,31 và −12,36 cm/s; đúng −4π = −12,566 cm/s. Lớp có máy: cho cột t bước 0,05 s, công thức x = 4*COS(PI()*t), v = (x sau − x trước)/(2·0,05), rồi chèn biểu đồ đường cho x và v."
   },
   {
    "phut": 5,
@@ -3695,8 +3675,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do question 2 on page 16 (Figure 3.4) and the Physics 11 workbook exercises for Lesson 3; do the Lesson 3 practice test on the website."
       },
       {
-       "vi": "**Năng lực số (1.3.NC1b, 5.3.NC1a):** lập bảng tính cho x = 5cos(2πt) cm, t từ 0 đến 1 s bước 0,05 s; thêm cột v, a theo công thức; vẽ ba đồ thị và chụp màn hình nộp vào thư mục lớp.",
-       "en": "**Digital task (1.3.NC1b, 5.3.NC1a):** make a spreadsheet for x = 5cos(2πt) cm, t from 0 to 1 s in steps of 0.05 s; add columns for v and a using the formulas; plot the three graphs and upload a screenshot to the class folder."
+       "vi": "**Năng lực số:** lập bảng tính cho x = 5cos(2πt) cm, t từ 0 đến 1 s bước 0,05 s; thêm cột v, a theo công thức; vẽ ba đồ thị và chụp màn hình nộp vào thư mục lớp.",
+       "en": "**Digital task:** make a spreadsheet for x = 5cos(2πt) cm, t from 0 to 1 s in steps of 0.05 s; add columns for v and a using the formulas; plot the three graphs and upload a screenshot to the class folder."
       },
       {
        "vi": "**AI (NLc, NLd):** vẽ sơ đồ khối một ứng dụng điện thoại dùng cảm biến gia tốc (đầu vào – xử lí – đầu ra).",
@@ -3745,7 +3725,7 @@ window.BAI_GIANG = {
      "tải lên"
     ]
    ],
-   "meo": "Nhiệm vụ năng lực số theo Phụ lục III (1.3.NC1b, 5.3.NC1a; NLc, NLd). Đề luyện tập Bài 3 chỉ giao nếu trang lớp đã có (thầy kiểm tra). Gợi ý công thức bảng tính: x = 5*COS(2*PI()*A2), v = −10*PI()*SIN(2*PI()*A2), a = −4*PI()^2*B2."
+   "meo": "Nhiệm vụ năng lực số theo Phụ lục III (NLc, NLd). Đề luyện tập Bài 3 chỉ giao nếu trang lớp đã có (thầy kiểm tra). Gợi ý công thức bảng tính: x = 5*COS(2*PI()*A2), v = −10*PI()*SIN(2*PI()*A2), a = −4*PI()^2*B2."
   },
   {
    "tieu": {

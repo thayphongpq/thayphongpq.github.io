@@ -667,7 +667,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: group work."
     },
     "mucTieu": {
-     "vi": "Thực hiện được phép đo trực tiếp s, t và phép đo gián tiếp v; xử lí số liệu, tính sai số, ghi kết quả; rèn tính trung thực khi ghi số liệu. Dùng bảng tính tính giá trị trung bình và sai số, lưu tệp (1.3.NC1a, 5.2.NC1b); xử lí sự cố thường gặp (5.1.NC1a); hiểu chất lượng dữ liệu đầu vào quyết định độ tin cậy của kết quả và của mô hình AI (NLc, NLd). Vận dụng quy tắc làm tròn và sai số của phép đo gián tiếp.",
+     "vi": "Thực hiện được phép đo trực tiếp s, t và phép đo gián tiếp v; xử lí số liệu, tính sai số, ghi kết quả; rèn tính trung thực khi ghi số liệu. Dùng bảng tính tính giá trị trung bình và sai số, lưu tệp; xử lí sự cố thường gặp; hiểu chất lượng dữ liệu đầu vào quyết định độ tin cậy của kết quả và của mô hình AI (NLc, NLd). Vận dụng quy tắc làm tròn và sai số của phép đo gián tiếp.",
      "en": "Carry out direct measurements of s and t and an indirect measurement of v; process data, find errors and write results honestly. Use a spreadsheet for means and errors and save the file; fix common problems; understand that input data quality decides how reliable results and AI models are (NLc, NLd). Apply the rounding rules and the errors of indirect measurements."
     },
     "noiDung": {
@@ -1006,32 +1006,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Tổ chức, lưu trữ, truy xuất số liệu đo trong bảng tính.",
-         "en": "Organise, store and find your measurement data in a spreadsheet."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Nhận ra và xử lí sự cố kĩ thuật khi dùng máy tính cầm tay, phần mềm tính toán.",
-         "en": "Find and fix technical problems with calculators and calculation software."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Chọn công cụ số phù hợp để tính sai số tuyệt đối, tỉ đối chính xác.",
-         "en": "Choose suitable digital tools to calculate absolute and relative errors accurately."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS nhập số liệu đo vào bảng tính, sắp xếp theo cột, dùng công thức tính giá trị trung bình và sai số (Hoạt động 4, làm tại nhà). Minh chứng: tệp bảng tính (hoặc bản in) có công thức và kết luận.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -2827,8 +2807,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Nhập số liệu: cột A lần đo, cột B giá trị s (B2:B6). Đặt tên trang tính, lưu tệp theo tên nhóm. **[1.3.NC1a]**",
-          "en": "Enter the data: column A for the trial, column B for s (B2:B6). Name the sheet and save the file with your group name. **[1.3.NC1a]**"
+          "vi": "Nhập số liệu: cột A lần đo, cột B giá trị s (B2:B6). Đặt tên trang tính, lưu tệp theo tên nhóm. ****",
+          "en": "Enter the data: column A for the trial, column B for s (B2:B6). Name the sheet and save the file with your group name. ****"
          },
          {
           "vi": "Giá trị trung bình: `=AVERAGE(B2:B6)` (ô B7).",
@@ -2839,8 +2819,8 @@ window.BAI_GIANG = {
           "en": "Each difference: `=ABS(B2-$B$7)`, then fill down; random error `=AVERAGE(C2:C6)` (or `=AVEDEV(B2:B6)`)."
          },
          {
-          "vi": "Sai số tuyệt đối: cộng sai số dụng cụ 0,0005; sai số tỉ đối = Δs / s̄ (định dạng %). **[5.2.NC1b]**",
-          "en": "Absolute error: add the instrument error 0.0005; relative error = Δs / s̄ (percentage format). **[5.2.NC1b]**"
+          "vi": "Sai số tuyệt đối: cộng sai số dụng cụ 0,0005; sai số tỉ đối = Δs / s̄ (định dạng %). ****",
+          "en": "Absolute error: add the instrument error 0.0005; relative error = Δs / s̄ (percentage format). ****"
          }
         ],
         "so": true
@@ -2849,8 +2829,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**Sự cố thường gặp** **[5.1.NC1a]**",
-         "en": "**Common problems** **[5.1.NC1a]**"
+         "vi": "**Sự cố thường gặp** ****",
+         "en": "**Common problems** ****"
         }
        },
        {
@@ -2927,7 +2907,7 @@ window.BAI_GIANG = {
      "cài đặt"
     ]
    ],
-   "meo": "Theo năng lực số 1.3.NC1a, 5.1.NC1a, 5.2.NC1b (Phụ lục I/III). Hàm AVERAGE, ABS, AVEDEV có trong Excel và Google Trang tính; AVEDEV trả về trung bình độ lệch tuyệt đối so với giá trị trung bình, đúng bằng ΔĀ. Không có máy tính: làm bằng máy tính cầm tay (chế độ thống kê nếu máy có), giáo viên chiếu bảng tính mẫu. Thiếu giờ: làm mẫu cột s, giao nhóm làm cột t ở nhà."
+   "meo": "Theo năng lực số 1.3.NC1b (Phụ lục I/III). Hàm AVERAGE, ABS, AVEDEV có trong Excel và Google Trang tính; AVEDEV trả về trung bình độ lệch tuyệt đối so với giá trị trung bình, đúng bằng ΔĀ. Không có máy tính: làm bằng máy tính cầm tay (chế độ thống kê nếu máy có), giáo viên chiếu bảng tính mẫu. Thiếu giờ: làm mẫu cột s, giao nhóm làm cột t ở nhà."
   },
   {
    "phut": 3,

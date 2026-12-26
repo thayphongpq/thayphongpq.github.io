@@ -427,8 +427,8 @@ window.BAI_GIANG = {
      "en": "Get interested and notice many objects moving back and forth; meet the key words; know the objectives, digital skills and AI goals."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1b, 1.3.NC1a, 3.1.NC1b, khung AI NLc, NLd; bảng 12 từ khoá Lesson 1; câu hỏi mở bài SGK tr.6 (dây đàn, chiếc đu, pit-tông); ô chữ 4 hàng, từ khoá SINE.",
-     "en": "Objectives; digital skills 1.1.NC1b, 1.3.NC1a, 3.1.NC1b and AI goals NLc, NLd; the 12 key words of Lesson 1; the opening question on page 6 (guitar string, swing, piston); a 4-row crossword with the keyword SINE."
+     "vi": "Mục tiêu; năng lực số 1.1.NC1a, khung AI NLc, NLd; bảng 12 từ khoá Lesson 1; câu hỏi mở bài SGK tr.6 (dây đàn, chiếc đu, pit-tông); ô chữ 4 hàng, từ khoá SINE.",
+     "en": "Objectives; digital skills 1.1.NC1a and AI goals NLc, NLd; the 12 key words of Lesson 1; the opening question on page 6 (guitar string, swing, piston); a 4-row crossword with the keyword SINE."
     },
     "sanPham": {
      "vi": "Câu trả lời “các vật chuyển động qua lại quanh một vị trí”; từ khoá SINE; câu hỏi “dao động có đặc điểm gì?”.",
@@ -528,8 +528,8 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Nhóm làm thí nghiệm, điền phiếu; thảo luận cặp phân loại ví dụ; tìm ví dụ dao động tự do (có thể tìm ảnh, video trên điện thoại – 1.1.NC1b).",
-      "en": "Groups do the experiment and fill in the worksheet; pairs sort the examples; they find examples of free oscillations (they may search for photos or videos on a phone – 1.1.NC1b).",
+      "vi": "Nhóm làm thí nghiệm, điền phiếu; thảo luận cặp phân loại ví dụ; tìm ví dụ dao động tự do (có thể tìm ảnh, video trên điện thoại – 1.1.NC1a).",
+      "en": "Groups do the experiment and fill in the worksheet; pairs sort the examples; they find examples of free oscillations (they may search for photos or videos on a phone – 1.1.NC1a).",
       "noi": [
        [
         "Is this motion periodic or not? Why?",
@@ -676,8 +676,8 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Học sinh quan sát, phác hoạ đồ thị, đánh dấu vị trí biên và vị trí cân bằng. Học sinh so sánh với dạng chuẩn, dùng máy tính chế độ rad, đọc toạ độ trên đồ thị, vẽ sơ đồ quỹ đạo pit-tông. Học sinh lập luận hình học (x = OQ = OM cos(ωt + φ)); nhóm đọc bảng số liệu (1.3.NC1a), nhận ra mẫu hình sin, vẽ sơ đồ khối (NLd).",
-      "en": "Ss observe, sketch the graph and mark the extreme positions and the equilibrium position. Ss compare with the standard form, use calculators in radian mode, read values from the graph and sketch the piston's path. Ss reason geometrically (x = OQ = OM cos(ωt + φ)); groups read the data table (1.3.NC1a), spot the sine pattern and draw the block diagram (NLd).",
+      "vi": "Học sinh quan sát, phác hoạ đồ thị, đánh dấu vị trí biên và vị trí cân bằng. Học sinh so sánh với dạng chuẩn, dùng máy tính chế độ rad, đọc toạ độ trên đồ thị, vẽ sơ đồ quỹ đạo pit-tông. Học sinh lập luận hình học (x = OQ = OM cos(ωt + φ)); nhóm đọc bảng số liệu, nhận ra mẫu hình sin, vẽ sơ đồ khối (NLd).",
+      "en": "Ss observe, sketch the graph and mark the extreme positions and the equilibrium position. Ss compare with the standard form, use calculators in radian mode, read values from the graph and sketch the piston's path. Ss reason geometrically (x = OQ = OM cos(ωt + φ)); groups read the data table, spot the sine pattern and draw the block diagram (NLd).",
       "noi": [
        [
         "Mark plus A, minus A and O on your sketch.",
@@ -821,8 +821,8 @@ window.BAI_GIANG = {
      "en": "Describe the oscillations of a clock pendulum, a piston and a boat on waves; recognise which ones are nearly simple harmonic. Sum up the knowledge and vocabulary; set the digital mind map and the preparation for Lesson 2."
     },
     "noiDung": {
-     "vi": "Em có thể (SGK tr.9): pit-tông, con lắc đồng hồ; ví dụ địa phương: thuyền ở cảng An Thới. Ghép thẻ 10 thuật ngữ; Em đã học; phiếu ra lớp; nhiệm vụ về nhà (SBT, sơ đồ tư duy số 3.1.NC1b, tìm video dao động tự do 1.1.NC1b, đọc trước Bài 2).",
-     "en": "“You can” box (page 9): the piston, the clock pendulum; a local example: boats in An Thoi harbour. Match 10 terms; What we have learnt; the exit ticket; homework (workbook, digital mind map 3.1.NC1b, find videos of free oscillations 1.1.NC1b, read Lesson 2)."
+     "vi": "Em có thể (SGK tr.9): pit-tông, con lắc đồng hồ; ví dụ địa phương: thuyền ở cảng An Thới. Ghép thẻ 10 thuật ngữ; Em đã học; phiếu ra lớp; nhiệm vụ về nhà (SBT, sơ đồ tư duy số 1.1.NC1a, tìm video dao động tự do 1.1.NC1a, đọc trước Bài 2).",
+     "en": "“You can” box (page 9): the piston, the clock pendulum; a local example: boats in An Thoi harbour. Match 10 terms; What we have learnt; the exit ticket; homework (workbook, digital mind map 1.1.NC1a, find videos of free oscillations 1.1.NC1a, read Lesson 2)."
     },
     "sanPham": {
      "vi": "Lời mô tả 1 phút của học sinh. Kết quả ghép thẻ; phiếu ra lớp; học sinh ghi nhiệm vụ về nhà.",
@@ -1068,32 +1068,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Tìm kiếm có chọn lọc dữ liệu, hình ảnh, video về các ví dụ dao động tự do trong thực tế.",
-         "en": "Search carefully for data, photos and videos of free oscillations in real life."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Tổ chức dữ liệu số thu được từ thí nghiệm (vị trí theo thời gian, biên độ, chu kì) thành bảng thông số dao động.",
-         "en": "Organise digital data from an experiment (position against time, amplitude, period) into a table of oscillation parameters."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo sản phẩm số: sơ đồ tư duy hệ thống hoá biên độ, pha dao động, pha ban đầu.",
-         "en": "Make a digital product: a mind map of amplitude, phase and initial phase."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: HS viết được 1 câu hỏi muốn tìm hiểu về dao động trong tự nhiên và kĩ thuật, chọn được 2 nguồn trả lời đúng câu hỏi đó và tự kiểm tra thông tin tìm được đã đủ hay còn thiếu; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1160,7 +1140,7 @@ window.BAI_GIANG = {
      "sơ đồ tư duy"
     ]
    ],
-   "meo": "Bảng lấy đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 1: 1.1.NC1b, 1.3.NC1a, 3.1.NC1b; NLc, NLd). Hoạt động cụ thể: slide 9 (tìm ví dụ dao động tự do – 1.1), slide 18 (bảng số liệu cảm biến, sơ đồ hệ thống AI – 1.3, NLc, NLd), slide 24 (sơ đồ tư duy số – 3.1)."
+   "meo": "Bảng lấy đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 1: 1.1.NC1a, NLc, NLd). Hoạt động cụ thể: slide 9 (tìm ví dụ dao động tự do – 1.1), slide 18 (bảng số liệu cảm biến, sơ đồ hệ thống AI – 1.3, NLc, NLd), slide 24 (sơ đồ tư duy số – 3.1)."
   },
   {
    "phut": 4,
@@ -1926,7 +1906,7 @@ window.BAI_GIANG = {
      "nội lực"
     ]
    ],
-   "meo": "Yêu cầu cần đạt: “mô tả được một số ví dụ đơn giản về dao động tự do” (SGK Bài 1 không có mục riêng, trang tóm tắt đã có). Hoạt động năng lực số 1.1.NC1b (Phụ lục III): nhóm có điện thoại tìm ảnh/video ví dụ dao động tự do bằng từ khoá có chọn lọc (ví dụ “free oscillation spring”, “dây đàn rung chậm”); lớp không có mạng: dùng ví dụ trên slide và trong lớp (thước thép, dây chun)."
+   "meo": "Yêu cầu cần đạt: “mô tả được một số ví dụ đơn giản về dao động tự do” (SGK Bài 1 không có mục riêng, trang tóm tắt đã có). Hoạt động năng lực số 1.1.NC1a (Phụ lục III): nhóm có điện thoại tìm ảnh/video ví dụ dao động tự do bằng từ khoá có chọn lọc (ví dụ “free oscillation spring”, “dây đàn rung chậm”); lớp không có mạng: dùng ví dụ trên slide và trong lớp (thước thép, dây chun)."
   },
   {
    "phut": 6,
@@ -3005,8 +2985,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "**Bước 1 (1.3.NC1a):** chép bảng vào bảng tính (hoặc vở), tìm x lớn nhất → A ≈ 30 mm.",
-          "en": "**Step 1 (1.3.NC1a):** copy the table into a spreadsheet (or your notebook) and find the largest x → A ≈ 30 mm."
+          "vi": "**Bước 1:** chép bảng vào bảng tính (hoặc vở), tìm x lớn nhất → A ≈ 30 mm.",
+          "en": "**Step 1:** copy the table into a spreadsheet (or your notebook) and find the largest x → A ≈ 30 mm."
          },
          {
           "vi": "**Bước 2:** sau bao lâu x lặp lại giá trị cũ? → một dao động toàn phần mất 2,0 s.",
@@ -3111,7 +3091,7 @@ window.BAI_GIANG = {
      "thuật toán khớp hàm"
     ]
    ],
-   "meo": "Hoạt động năng lực số và AI theo Phụ lục III (1.3.NC1a; NLc; NLd; mục tiêu AI nhận diện mẫu hình sin). **Số liệu là số liệu mẫu do bài giảng tạo** theo x = 30cos(πt) mm có sai số nhỏ (không phải số liệu SGK) – thầy có thể thay bằng số liệu đo thật (điện thoại có ứng dụng phyphox đo gia tốc/vị trí). Làm được khi không có mạng: in bảng, học sinh làm trên vở; có máy tính: dán vào bảng tính, vẽ biểu đồ điểm (scatter) để thấy hình sin. Không yêu cầu học sinh dùng công cụ AI trực tuyến."
+   "meo": "Hoạt động năng lực số và AI theo Phụ lục III (NLc, NLd, mục tiêu AI nhận diện mẫu hình sin). **Số liệu là số liệu mẫu do bài giảng tạo** theo x = 30cos(πt) mm có sai số nhỏ (không phải số liệu SGK) – thầy có thể thay bằng số liệu đo thật (điện thoại có ứng dụng phyphox đo gia tốc/vị trí). Làm được khi không có mạng: in bảng, học sinh làm trên vở; có máy tính: dán vào bảng tính, vẽ biểu đồ điểm (scatter) để thấy hình sin. Không yêu cầu học sinh dùng công cụ AI trực tuyến."
   },
   {
    "phut": 4,
@@ -3600,12 +3580,12 @@ window.BAI_GIANG = {
        "en": "Learn the summary; do the Physics 11 workbook exercises for Lesson 1 and the practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (3.1.NC1b):** vẽ sơ đồ tư duy (trên giấy hoặc phần mềm) hệ thống hoá: dao động cơ – tuần hoàn – điều hoà; li độ, biên độ, pha, pha ban đầu (có tên tiếng Anh).",
-       "en": "**Digital product (3.1.NC1b):** make a mind map (on paper or with software) of: mechanical – periodic – simple harmonic oscillation; displacement, amplitude, phase, initial phase (with English names)."
+       "vi": "**Sản phẩm số:** vẽ sơ đồ tư duy (trên giấy hoặc phần mềm) hệ thống hoá: dao động cơ – tuần hoàn – điều hoà; li độ, biên độ, pha, pha ban đầu (có tên tiếng Anh).",
+       "en": "**Digital product:** make a mind map (on paper or with software) of: mechanical – periodic – simple harmonic oscillation; displacement, amplitude, phase, initial phase (with English names)."
       },
       {
-       "vi": "**Tìm kiếm (1.1.NC1b):** tìm 1 video ngắn về một dao động tự do trong thực tế, ghi nguồn; mô tả vị trí cân bằng và vị trí biên.",
-       "en": "**Search (1.1.NC1b):** find a short video of a real free oscillation and note the source; describe its equilibrium and extreme positions."
+       "vi": "**Tìm kiếm:** tìm 1 video ngắn về một dao động tự do trong thực tế, ghi nguồn; mô tả vị trí cân bằng và vị trí biên.",
+       "en": "**Search:** find a short video of a real free oscillation and note the source; describe its equilibrium and extreme positions."
       },
       {
        "vi": "Chuẩn bị Bài 2. Mô tả dao động điều hoà (chu kì, tần số, tần số góc, độ lệch pha).",
@@ -3650,7 +3630,7 @@ window.BAI_GIANG = {
      "nguồn"
     ]
    ],
-   "meo": "Sản phẩm đáp ứng năng lực số 3.1.NC1b và 1.1.NC1b (Phụ lục III). Nhắc học sinh ghi nguồn video, không tải video không rõ nguồn."
+   "meo": "Sản phẩm đáp ứng năng lực số 1.1.NC1a (Phụ lục III). Nhắc học sinh ghi nguồn video, không tải video không rõ nguồn."
   },
   {
    "tieu": {

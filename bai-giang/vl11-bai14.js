@@ -428,7 +428,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; recall Lessons 8, 12 and 13 (wave quantities, v = λf, light interference, standing waves); get interested."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.3.NC1b, 5.2.NC1b, 2.2.NC1a, khung AI NLb, NLc; bảng 12 từ khoá; ô chữ từ khoá FRINGE; trò “Tìm ngôi sao may mắn” – 5 câu hỏi ôn tập + 1 ngôi sao may mắn (PPT).",
+     "vi": "Mục tiêu; năng lực số 3.2.NC1a, khung AI NLb, NLc; bảng 12 từ khoá; ô chữ từ khoá FRINGE; trò “Tìm ngôi sao may mắn” – 5 câu hỏi ôn tập + 1 ngôi sao may mắn (PPT).",
      "en": "Objectives; digital skills and AI goals; the 12 key words; a crossword with the keyword FRINGE; the “Lucky star” game – 5 review questions and 1 lucky star (PowerPoint)."
     },
     "sanPham": {
@@ -724,16 +724,16 @@ window.BAI_GIANG = {
      "en": "Draw then calculate; pair work"
     },
     "mucTieu": {
-     "vi": "Giải bài tập sóng dừng trên lò xo, đọc đồ thị u – x, bài toán dời màn trong thí nghiệm Young; sắp xếp dữ liệu đọc từ đồ thị vào bảng tính và tính nhanh T, f, λ, v (1.3.NC1b, 5.2.NC1b).",
-     "en": "Solve the standing-wave spring problem, read a u–x graph and solve the moving-screen Young's problem; organise data read from graphs in a spreadsheet and calculate T, f, λ, v quickly (1.3.NC1b, 5.2.NC1b)."
+     "vi": "Giải bài tập sóng dừng trên lò xo, đọc đồ thị u – x, bài toán dời màn trong thí nghiệm Young; sắp xếp dữ liệu đọc từ đồ thị vào bảng tính và tính nhanh T, f, λ, v.",
+     "en": "Solve the standing-wave spring problem, read a u–x graph and solve the moving-screen Young's problem; organise data read from graphs in a spreadsheet and calculate T, f, λ, v quickly."
     },
     "noiDung": {
      "vi": "Bài 1 (lò xo 1,2 m, 50 Hz, một bụng), Bài 2 (Hình 14.2, λ = 50 cm; T = 1 s; f′ = 5 Hz), Bài 3 (a = 0,6 mm, i = 1 mm, dời màn 25 cm, i′ = 0,8 mm) SGK tr.57; bảng tính dữ liệu đồ thị.",
      "en": "Problem 1 (a 1.2 m spring, 50 Hz, one antinode), problem 2 (Figure 14.2, λ = 50 cm; T = 1 s; f′ = 5 Hz) and problem 3 (a = 0.6 mm, i = 1 mm, screen moved 25 cm, i′ = 0.8 mm), textbook page 57; a spreadsheet of graph data."
     },
     "sanPham": {
-     "vi": "Lời giải: v = 120 m/s; λ = 50 cm, f = 1 Hz, v = 50 cm/s, λ′ = 10 cm (vẽ đồ thị); D = 1,25 m, λ = 0,48 μm; bảng tính của nhóm (chia sẻ lên nhóm lớp – 2.2.NC1a).",
-     "en": "Solutions: v = 120 m/s; λ = 50 cm, f = 1 Hz, v = 50 cm/s, λ′ = 10 cm (with a graph); D = 1.25 m, λ = 0.48 μm; each group's spreadsheet (shared in the class group – 2.2.NC1a)."
+     "vi": "Lời giải: v = 120 m/s; λ = 50 cm, f = 1 Hz, v = 50 cm/s, λ′ = 10 cm (vẽ đồ thị); D = 1,25 m, λ = 0,48 μm; bảng tính của nhóm (chia sẻ lên nhóm lớp – 3.2.NC1a).",
+     "en": "Solutions: v = 120 m/s; λ = 50 cm, f = 1 Hz, v = 50 cm/s, λ′ = 10 cm (with a graph); D = 1.25 m, λ = 0.48 μm; each group's spreadsheet (shared in the class group – 3.2.NC1a)."
     },
     "toChuc": {
      "chuyenGiao": {
@@ -1052,32 +1052,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
+         "vi": "3.2.NC1a",
+         "en": "3.2.NC1a"
         },
         {
-         "vi": "Sắp xếp dữ liệu đọc từ đồ thị u – t và u – x vào bảng tính để giải các yêu cầu định lượng.",
-         "en": "Organise data read from u–t and u–x graphs in a spreadsheet to solve quantitative tasks."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng bảng tính hoặc phần mềm giải toán để tính nhanh T, f, λ, v từ nhiều bộ dữ liệu.",
-         "en": "Use a spreadsheet or maths software to calculate T, f, λ and v quickly from many data sets."
-        }
-       ],
-       [
-        {
-         "vi": "2.2.NC1a",
-         "en": "2.2.NC1a"
-        },
-        {
-         "vi": "Chia sẻ bài giải và cách phân tích đồ thị với thầy cô, các bạn qua công cụ số để cùng phản biện.",
-         "en": "Share solutions and graph analyses with the teacher and classmates through digital tools to discuss and improve them."
+         "vi": "Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo. Cụ thể trong bài: HS chọn 2 bài tập từ hai nguồn về sóng, sửa đổi thành 3 câu tự luyện của mình, tự giải và ghi nguồn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Work with new items of content and information: modify, refine, improve and combine them to create new, original items."
         }
        ],
        [
@@ -1144,7 +1124,7 @@ window.BAI_GIANG = {
      "sự chồng chất"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 14: 1.3.NC1b, 5.2.NC1b, 2.2.NC1a; NLb, NLc). Hoạt động cụ thể: slide 16 (1.3.NC1b, 5.2.NC1b – bảng tính dữ liệu đồ thị), slide 19 (NLb, NLc), slide 16 và 23 (2.2.NC1a – chia sẻ bài giải). Lớp không có mạng vẫn làm được slide 16 (bảng kẻ trên giấy + máy tính cầm tay) và slide 19 (bản in)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 14: 3.2.NC1a, NLb, NLc). Hoạt động cụ thể: slide 16 (3.2.NC1a – bảng tính dữ liệu đồ thị), slide 19 (NLb, NLc), slide 16 và 23 (3.2.NC1a – chia sẻ bài giải). Lớp không có mạng vẫn làm được slide 16 (bảng kẻ trên giấy + máy tính cầm tay) và slide 19 (bản in)."
   },
   {
    "phut": 5,
@@ -1700,8 +1680,8 @@ window.BAI_GIANG = {
        "en": "**Opening question (textbook):** Which relation can we use to find λ, v, f and T? → v = λf = λ/T."
       },
       {
-       "vi": "**5.2.NC1b:** gõ công thức một lần vào bảng tính hoặc máy tính cầm tay để tính nhanh nhiều bộ số liệu (slide 16).",
-       "en": "**5.2.NC1b:** type a formula once into a spreadsheet or calculator to work out many data sets quickly (slide 16)."
+       "vi": "**3.2.NC1a:** gõ công thức một lần vào bảng tính hoặc máy tính cầm tay để tính nhanh nhiều bộ số liệu (slide 16).",
+       "en": "**3.2.NC1a:** type a formula once into a spreadsheet or calculator to work out many data sets quickly (slide 16)."
       }
      ]
     }
@@ -2158,7 +2138,7 @@ window.BAI_GIANG = {
      "lên trên"
     ]
    ],
-   "meo": "Theo SGK Ví dụ 3 tr.55–56 (Hình 14.1) và PPT (lời giải: sóng truyền tới R bắt đầu đi lên; Q cách R 1λ – cùng pha – đi lên; P cách R 1,5λ – ngược pha – đi xuống; O cách R 2λ – cùng pha – đi lên). Hình vẽ lại theo lời giải SGK: biên độ 4 cm chọn theo vạch trên trục (chữ OCR chỉ đọc được vạch 4, 2, −2, −4, −6) – thầy so với sách in. Gắn 1.3.NC1b: đây là đồ thị độ dịch chuyển – khoảng cách (u – x) sẽ nhập dữ liệu ở slide 16."
+   "meo": "Theo SGK Ví dụ 3 tr.55–56 (Hình 14.1) và PPT (lời giải: sóng truyền tới R bắt đầu đi lên; Q cách R 1λ – cùng pha – đi lên; P cách R 1,5λ – ngược pha – đi xuống; O cách R 2λ – cùng pha – đi lên). Hình vẽ lại theo lời giải SGK: biên độ 4 cm chọn theo vạch trên trục (chữ OCR chỉ đọc được vạch 4, 2, −2, −4, −6) – thầy so với sách in. Gắn 3.2.NC1a: đây là đồ thị độ dịch chuyển – khoảng cách (u – x) sẽ nhập dữ liệu ở slide 16."
   },
   {
    "phut": 7,
@@ -2935,8 +2915,8 @@ window.BAI_GIANG = {
        "en": "Sample formulas (row 1 holds the headings, data start in row 2): cell D2 **=1/C2**, cell E2 **=B2/C2**, then copy down; the sound row (row 5): λ = vT → cell B5 **=340*C5**."
       },
       {
-       "vi": "**2.2.NC1a:** chụp bảng tính kèm cách đọc đồ thị, gửi lên nhóm lớp; mỗi nhóm nhận xét bảng của một nhóm khác.",
-       "en": "**2.2.NC1a:** share a screenshot of the spreadsheet with how you read the graphs in the class group; each group comments on another group's table."
+       "vi": "**3.2.NC1a:** chụp bảng tính kèm cách đọc đồ thị, gửi lên nhóm lớp; mỗi nhóm nhận xét bảng của một nhóm khác.",
+       "en": "**3.2.NC1a:** share a screenshot of the spreadsheet with how you read the graphs in the class group; each group comments on another group's table."
       }
      ]
     }
@@ -2999,7 +2979,7 @@ window.BAI_GIANG = {
      "dữ liệu"
     ]
    ],
-   "meo": "Hoạt động năng lực số theo Phụ lục III Bài 14: 1.3.NC1b (sắp xếp dữ liệu từ đồ thị độ dịch chuyển – thời gian và độ dịch chuyển – khoảng cách vào bảng tính), 5.2.NC1b (bảng tính tính nhanh T, f, λ, v), 2.2.NC1a (chia sẻ để phản biện). Phần thêm, không có trong PPT. Hàng 4 là đồ thị u – t giả định (4 chu kì trong 10 ms → T = 2,5 ms; f = 400 Hz; λ = 340 · 0,0025 = 0,85 m). Ô tiêu đề cột chỉ là chữ, công thức bắt đầu ở hàng 2. Không có mạng vẫn làm được bằng bảng giấy + máy tính cầm tay."
+   "meo": "Hoạt động năng lực số theo Phụ lục III Bài 14: 3.2.NC1a (sắp xếp dữ liệu từ đồ thị độ dịch chuyển – thời gian và độ dịch chuyển – khoảng cách vào bảng tính), 3.2.NC1a (bảng tính tính nhanh T, f, λ, v; chia sẻ để phản biện). Phần thêm, không có trong PPT. Hàng 4 là đồ thị u – t giả định (4 chu kì trong 10 ms → T = 2,5 ms; f = 400 Hz; λ = 340 · 0,0025 = 0,85 m). Ô tiêu đề cột chỉ là chữ, công thức bắt đầu ở hàng 2. Không có mạng vẫn làm được bằng bảng giấy + máy tính cầm tay."
   },
   {
    "phut": 12,
@@ -3735,8 +3715,8 @@ window.BAI_GIANG = {
        "en": "Finish the Lesson 14 workbook exercises; do the Lesson 14 practice test on the class website; English classes: do Worksheet 14 (Revision – Waves)."
       },
       {
-       "vi": "**2.2.NC1a:** chụp lời giải Bài 2 SGK (có đồ thị câu c) kèm cách đọc đồ thị, chia sẻ lên nhóm lớp; nhận xét lời giải của một bạn khác.",
-       "en": "**2.2.NC1a:** share a photo of your solution to textbook problem 2 (with the graph for part c) and how you read the graph in the class group; comment on one classmate's solution."
+       "vi": "**3.2.NC1a:** chụp lời giải Bài 2 SGK (có đồ thị câu c) kèm cách đọc đồ thị, chia sẻ lên nhóm lớp; nhận xét lời giải của một bạn khác.",
+       "en": "**3.2.NC1a:** share a photo of your solution to textbook problem 2 (with the graph for part c) and how you read the graph in the class group; comment on one classmate's solution."
       },
       {
        "vi": "**NLc:** viết một câu lệnh nhờ chatbot giải thích vì sao vân trung tâm trong Ví dụ 4 có màu vàng; ghi lại một chỗ chatbot giải thích đúng và một chỗ em phải sửa.",
@@ -3790,7 +3770,7 @@ window.BAI_GIANG = {
      "tốc độ âm"
     ]
    ],
-   "meo": "Theo PPT phần IV. Bài tập về nhà (bài 1 dây đàn đã dùng ở slide 20; bài 2 đường ray giữ làm bài về nhà). Đáp số bài đường ray: t_kk = 1376/320 = 4,3 s; t_sắt = 4,3 − 3,5 = 0,8 s; v_sắt = 1376/0,8 = 1720 m/s. Lưu ý: tốc độ âm thật trong sắt/thép khoảng 5000 m/s – số liệu đề chỉ để luyện tính, thầy có thể nói thêm. Thêm nhiệm vụ năng lực số 2.2.NC1a và NLc theo Phụ lục III."
+   "meo": "Theo PPT phần IV. Bài tập về nhà (bài 1 dây đàn đã dùng ở slide 20; bài 2 đường ray giữ làm bài về nhà). Đáp số bài đường ray: t_kk = 1376/320 = 4,3 s; t_sắt = 4,3 − 3,5 = 0,8 s; v_sắt = 1376/0,8 = 1720 m/s. Lưu ý: tốc độ âm thật trong sắt/thép khoảng 5000 m/s – số liệu đề chỉ để luyện tính, thầy có thể nói thêm. Thêm nhiệm vụ năng lực số 3.2.NC1a và NLc theo Phụ lục III."
   },
   {
    "tieu": {

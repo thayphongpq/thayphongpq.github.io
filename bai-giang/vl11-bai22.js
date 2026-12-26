@@ -410,8 +410,8 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; starting from Natural Science 8, ask: what is electric current and which property of a current does it describe?"
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1a (PPCT), 1.1.NC1b, 2.1.NC1a, 5.3.NC1a (giáo án); bảng từ vựng Lesson 22; video tạo bằng AI và câu hỏi khởi động SGK tr.91; ô chữ 6 hàng, từ khoá AMPERE.",
-     "en": "Objectives; digital skills 1.1.NC1a (school plan), 1.1.NC1b, 2.1.NC1a, 5.3.NC1a (lesson plan); the Lesson 22 vocabulary list; the AI-made video and the opening question on p.91; a 6-row crossword with the keyword AMPERE."
+     "vi": "Mục tiêu; năng lực số 1.1.NC1a; bảng từ vựng Lesson 22; video tạo bằng AI và câu hỏi khởi động SGK tr.91; ô chữ 6 hàng, từ khoá AMPERE.",
+     "en": "Objectives; digital skills 1.1.NC1a; the Lesson 22 vocabulary list; the AI-made video and the opening question on p.91; a 6-row crossword with the keyword AMPERE."
     },
     "sanPham": {
      "vi": "Câu trả lời dự đoán về cường độ dòng điện; từ khoá AMPERE.",
@@ -433,8 +433,8 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Học sinh đọc bảng từ, nhắc lại theo GV; xem video, ghi câu trả lời (1.1.NC1b); các đội giải ô chữ.",
-      "en": "Ss read the list and repeat after T; they watch the video and note their answers (1.1.NC1b); teams solve the crossword.",
+      "vi": "Học sinh đọc bảng từ, nhắc lại theo GV; xem video, ghi câu trả lời; các đội giải ô chữ.",
+      "en": "Ss read the list and repeat after T; they watch the video and note their answers; teams solve the crossword.",
       "noi": [
        [
         "Listen and repeat: ammeter, electromagnet, drift speed.",
@@ -480,8 +480,8 @@ window.BAI_GIANG = {
      "en": "Demonstration experiment, observe and comment; pair discussion"
     },
     "mucTieu": {
-     "vi": "Thông qua thí nghiệm (hoặc mạch ảo PhET – 5.3.NC1a), phát hiện mối quan hệ giữa cường độ dòng điện và tác dụng mạnh, yếu của dòng điện. Hiểu được ý nghĩa của công thức I = Δq/Δt và ý nghĩa của đơn vị điện lượng culông; giải thích được thông số mAh.",
-     "en": "Through an experiment (or a PhET virtual circuit – 5.3.NC1a), find the link between the current and how strong its effects are. Understand I = Δq/Δt and the meaning of the coulomb; explain the mAh rating."
+     "vi": "Thông qua thí nghiệm (hoặc mạch ảo PhET – 1.1.NC1a), phát hiện mối quan hệ giữa cường độ dòng điện và tác dụng mạnh, yếu của dòng điện. Hiểu được ý nghĩa của công thức I = Δq/Δt và ý nghĩa của đơn vị điện lượng culông; giải thích được thông số mAh.",
+     "en": "Through an experiment (or a PhET virtual circuit – 1.1.NC1a), find the link between the current and how strong its effects are. Understand I = Δq/Δt and the meaning of the coulomb; explain the mAh rating."
     },
     "noiDung": {
      "vi": "Thí nghiệm 1 (Hình 22.1a): ampe kế, biến trở, R₀, đèn Đ, khoá K; thí nghiệm 2 (Hình 22.1b): thay đèn bằng nam châm điện N, ghim giấy sắt; câu hỏi 1, 2 SGK tr.91; mô phỏng PhET Circuit Construction Kit: DC; video thí nghiệm đo dòng điện bằng ampe kế. Định nghĩa cường độ dòng điện, I = Δq/Δt, ampe; định nghĩa culông; ví dụ 30 C trong 2 phút; câu hỏi tr.92: sạc dự phòng 10 000 mAh.",
@@ -722,8 +722,8 @@ window.BAI_GIANG = {
      "en": "Teacher models – students work alone"
     },
     "mucTieu": {
-     "vi": "Xây dựng được biểu thức liên hệ giữa cường độ dòng điện với mật độ và tốc độ của các hạt mang điện; vận dụng I = Snve. Khai thác tư liệu đa phương tiện trực tuyến mô phỏng sự dịch chuyển có hướng của các hạt mang điện (1.1.NC1a); đánh giá câu trả lời của AI bằng công thức vật lí. Củng cố kiến thức qua câu hỏi trắc nghiệm; dùng công nghệ số đơn giản (Quizizz/màn hình tương tác) để trả lời (2.1.NC1a).",
-     "en": "Derive the link between current, number density and drift speed; use I = Snve. Use online multimedia showing the drift of charge carriers (1.1.NC1a); judge an AI answer with a physics formula. Consolidate knowledge with a quiz; use simple digital tools (Quizizz or an interactive screen) to answer (2.1.NC1a)."
+     "vi": "Xây dựng được biểu thức liên hệ giữa cường độ dòng điện với mật độ và tốc độ của các hạt mang điện; vận dụng I = Snve. Khai thác tư liệu đa phương tiện trực tuyến mô phỏng sự dịch chuyển có hướng của các hạt mang điện (1.1.NC1a); đánh giá câu trả lời của AI bằng công thức vật lí. Củng cố kiến thức qua câu hỏi trắc nghiệm; dùng công nghệ số đơn giản (Quizizz/màn hình tương tác) để trả lời.",
+     "en": "Derive the link between current, number density and drift speed; use I = Snve. Use online multimedia showing the drift of charge carriers (1.1.NC1a); judge an AI answer with a physics formula. Consolidate knowledge with a quiz; use simple digital tools (Quizizz or an interactive screen) to answer."
     },
     "noiDung": {
      "vi": "Hình 22.4 (vẽ lại): đoạn dây dài vΔt, N = nSvΔt, Δq = Ne, I = Snve; ví dụ SGK tr.93 (d = 2 mm, I = 5 A, n = 8,45·10²⁸ m⁻³); Worksheet 22 (worked example, câu 2, câu 6). Video giáo án (2:22–3:05) về electron dịch chuyển trong dây dẫn; bảng ba câu trả lời của một “trợ lý AI” để học sinh kiểm chứng. 8 hộp quà: 5 câu của giáo án (đáp án 1A, 2C, 3A, 4B, 5B) + 2 câu thêm + 1 hộp may mắn; 7 câu đúng/sai.",
@@ -1080,42 +1080,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1a (PPCT)",
-         "en": "1.1.NC1a (school plan)"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Khai thác tư liệu đa phương tiện trực tuyến mô phỏng sự dịch chuyển có hướng của các hạt mang điện trong dây dẫn (slide 16, bài về nhà).",
-         "en": "Use online multimedia showing the drift of charge carriers in a wire (slide 16, homework)."
-        }
-       ],
-       [
-        {
-         "vi": "1.1.NC1b (giáo án)",
-         "en": "1.1.NC1b (lesson plan)"
-        },
-        {
-         "vi": "Quan sát video khởi động (tạo bằng AI), tìm thông tin để trả lời câu hỏi trong video (slide 5).",
-         "en": "Watch the AI-made warm-up video and find information to answer its question (slide 5)."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a (giáo án)",
-         "en": "5.3.NC1a (lesson plan)"
-        },
-        {
-         "vi": "Dùng mô phỏng PhET lắp mạch điện ảo giống thí nghiệm Hình 22.1 khi không có dụng cụ (slide 9).",
-         "en": "Use PhET to build a virtual circuit like Figure 22.1 when there is no equipment (slide 9)."
-        }
-       ],
-       [
-        {
-         "vi": "2.1.NC1a (giáo án)",
-         "en": "2.1.NC1a (lesson plan)"
-        },
-        {
-         "vi": "Dùng phần mềm trắc nghiệm (Quizizz/màn hình tương tác) để trả lời câu hỏi (slide 17).",
-         "en": "Use a quiz app (Quizizz or an interactive screen) to answer questions (slide 17)."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: HS viết được 1 câu hỏi muốn tìm hiểu về cường độ dòng điện trong các thiết bị quen thuộc, chọn được 2 nguồn trả lời đúng câu hỏi đó và tự kiểm tra thông tin tìm được đã đủ hay còn thiếu; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1176,7 +1146,7 @@ window.BAI_GIANG = {
      "tin cậy"
     ]
    ],
-   "meo": "PPCT của trường ghi năng lực số 1.1.NC1a cho Bài 22; giáo án tích hợp AI + năng lực số của thầy ghi 1.1.NC1b (video AI khởi động), 5.3.NC1a (mạch ảo PhET), 2.1.NC1a (Quizizz) – bảng ghi cả bốn, có chú thích nguồn. Giáo án không ghi mã khung AI (NLa, NLb…) nên không tự đặt mã. Hoạt động kiểm chứng câu trả lời của AI (slide 16) do bài giảng thêm, làm được khi không có mạng."
+   "meo": "PPCT của trường ghi năng lực số 1.1.NC1a cho Bài 22; giáo án tích hợp AI + năng lực số của thầy ghi 1.1.NC1a (video AI khởi động; mạch ảo PhET; Quizizz) – bảng ghi cả bốn, có chú thích nguồn. Giáo án không ghi mã khung AI (NLa, NLb…) nên không tự đặt mã. Hoạt động kiểm chứng câu trả lời của AI (slide 16) do bài giảng thêm, làm được khi không có mạng."
   },
   {
    "phut": 4,
@@ -1432,7 +1402,7 @@ window.BAI_GIANG = {
      "mờ, sáng yếu"
     ]
    ],
-   "meo": "Theo giáo án của thầy: GV chiếu video tạo bằng công cụ AI (1.1.NC1b), câu hỏi khởi động SGK tr.91; mời 1–2 học sinh ngẫu nhiên trả lời, học sinh khác bổ sung, GV dẫn vào bài. Video là của thầy (không có trong tệp bài giảng) – mở từ máy của thầy. Không có video: dùng câu hỏi gợi nhớ KHTN 8 trên slide và hai bóng đèn sáng khác nhau."
+   "meo": "Theo giáo án của thầy: GV chiếu video tạo bằng công cụ AI, câu hỏi khởi động SGK tr.91; mời 1–2 học sinh ngẫu nhiên trả lời, học sinh khác bổ sung, GV dẫn vào bài. Video là của thầy (không có trong tệp bài giảng) – mở từ máy của thầy. Không có video: dùng câu hỏi gợi nhớ KHTN 8 trên slide và hai bóng đèn sáng khác nhau."
   },
   {
    "phut": 5,
@@ -1636,7 +1606,7 @@ window.BAI_GIANG = {
      "điện trở bảo vệ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thí nghiệm biểu diễn, quan sát và nhận xét; trao đổi cặp — Theo giáo án (HĐ1, bước 1) và SGK tr.91, Hình 22.1a: dụng cụ ampe kế, biến trở, R₀, bóng đèn, nguồn, dây nối, khoá K. Đáp án câu 1: số chỉ ampe kế tăng thì đèn sáng hơn (giáo án viết ngược “đèn càng sáng thì số chỉ ampe kế càng tăng” – nên nói theo chiều nhân quả). Câu 2: cường độ dòng điện đặc trưng cho tác dụng mạnh, yếu của dòng điện. An toàn: dùng nguồn pin/acquy hạ áp, không chạm tay vào đèn nóng. Nhóm không có dụng cụ: làm mạch ảo PhET (slide 9, 5.3.NC1a)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thí nghiệm biểu diễn, quan sát và nhận xét; trao đổi cặp — Theo giáo án (HĐ1, bước 1) và SGK tr.91, Hình 22.1a: dụng cụ ampe kế, biến trở, R₀, bóng đèn, nguồn, dây nối, khoá K. Đáp án câu 1: số chỉ ampe kế tăng thì đèn sáng hơn (giáo án viết ngược “đèn càng sáng thì số chỉ ampe kế càng tăng” – nên nói theo chiều nhân quả). Câu 2: cường độ dòng điện đặc trưng cho tác dụng mạnh, yếu của dòng điện. An toàn: dùng nguồn pin/acquy hạ áp, không chạm tay vào đèn nóng. Nhóm không có dụng cụ: làm mạch ảo PhET (slide 9)."
   },
   {
    "phut": 5,
@@ -1931,7 +1901,7 @@ window.BAI_GIANG = {
      "ảo"
     ]
    ],
-   "meo": "Slide thêm: mô phỏng PhET Circuit Construction Kit: DC theo giáo án (5.3.NC1a – lắp mạch ảo y như thí nghiệm khi không có điều kiện thực hành) và trang tóm tắt; có bản tiếng Việt (đổi locale=vi). Video iXxlM9pS_lw: chỉ kiểm tra được tiêu đề và kênh qua oEmbed, chưa xem nội dung – thầy xem trước để chọn đoạn đo dòng điện bằng ampe kế (video nói tiếng Anh, có cả vôn kế và mạch song song). Không có mạng: bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm: mô phỏng PhET Circuit Construction Kit: DC theo giáo án (1.1.NC1a – lắp mạch ảo y như thí nghiệm khi không có điều kiện thực hành) và trang tóm tắt; có bản tiếng Việt (đổi locale=vi). Video iXxlM9pS_lw: chỉ kiểm tra được tiêu đề và kênh qua oEmbed, chưa xem nội dung – thầy xem trước để chọn đoạn đo dòng điện bằng ampe kế (video nói tiếng Anh, có cả vôn kế và mạch song song). Không có mạng: bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,
@@ -3019,7 +2989,7 @@ window.BAI_GIANG = {
      "hộp quà bí mật"
     ]
    ],
-   "meo": "Hộp 1, 2, 3, 5, 6 là 5 câu trắc nghiệm của giáo án (Quizizz/PowerPoint tương tác – 2.1.NC1a), đáp án giữ đúng giáo án 1A, 2C, 3A, 4B, 5B; đã tính lại: 9,375·10¹⁹; 10 h; 2,5 C. Hộp 7, 8 do bài giảng thêm (tăng 3 lần; culông). Có thể nhập 8 câu này vào Quizizz để học sinh trả lời trên điện thoại."
+   "meo": "Hộp 1, 2, 3, 5, 6 là 5 câu trắc nghiệm của giáo án (Quizizz/PowerPoint tương tác – 1.1.NC1a), đáp án giữ đúng giáo án 1A, 2C, 3A, 4B, 5B; đã tính lại: 9,375·10¹⁹; 10 h; 2,5 C. Hộp 7, 8 do bài giảng thêm (tăng 3 lần; culông). Có thể nhập 8 câu này vào Quizizz để học sinh trả lời trên điện thoại."
   },
   {
    "phut": 4,

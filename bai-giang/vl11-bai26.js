@@ -432,12 +432,12 @@ window.BAI_GIANG = {
      "en": "Posing a problem from real life"
     },
     "mucTieu": {
-     "vi": "Nắm mục tiêu, năng lực số và AI của bài; làm quen từ vựng; nhận ra vấn đề: pin dùng lâu thì ℰ giảm, r tăng – làm sao đo được hai đại lượng này (1.1.NC1b).",
-     "en": "Know the objectives, digital skills and AI goals; meet the key words; see the problem: an old cell has a smaller ℰ and a larger r – how can we measure them? (1.1.NC1b)."
+     "vi": "Nắm mục tiêu, năng lực số và AI của bài; làm quen từ vựng; nhận ra vấn đề: pin dùng lâu thì ℰ giảm, r tăng – làm sao đo được hai đại lượng này.",
+     "en": "Know the objectives, digital skills and AI goals; meet the key words; see the problem: an old cell has a smaller ℰ and a larger r – how can we measure them?."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.3.NC1a, 1.1.NC1b, 5.3.NC1a; bảng 10 từ vựng; video AI khởi động của GV (nếu có); câu hỏi mở đầu SGK tr.111; nhắc lại U = ℰ − Ir; ô chữ 5 hàng, từ khoá SLOPE.",
-     "en": "Objectives; digital skills 1.3.NC1a, 1.1.NC1b, 5.3.NC1a; the 10-word vocabulary list; T's AI-made warm-up video (if any); the opening question on p.111; recalling U = ℰ − Ir; a 5-row crossword with the keyword SLOPE."
+     "vi": "Mục tiêu; năng lực số 3.1.NC1b; bảng 10 từ vựng; video AI khởi động của GV (nếu có); câu hỏi mở đầu SGK tr.111; nhắc lại U = ℰ − Ir; ô chữ 5 hàng, từ khoá SLOPE.",
+     "en": "Objectives; digital skills 3.1.NC1b; the 10-word vocabulary list; T's AI-made warm-up video (if any); the opening question on p.111; recalling U = ℰ − Ir; a 5-row crossword with the keyword SLOPE."
     },
     "sanPham": {
      "vi": "Câu trả lời ban đầu (đo U và I, dùng U = ℰ − Ir); câu trả lời câu hỏi trong video; từ khoá SLOPE.",
@@ -592,8 +592,8 @@ window.BAI_GIANG = {
      "en": "Group practical, role play; station rotation"
     },
     "mucTieu": {
-     "vi": "Nắm được các bước tiến hành với pin cũ, pin mới và quy tắc an toàn trước khi đo. Lắp ráp được dụng cụ, tiến hành thí nghiệm nhanh, chính xác; ghi số liệu vào Bảng 26.1, 26.2; nhập số liệu vào bảng tính (5.3.NC1a, 1.3.NC1a).",
-     "en": "Know the steps for the old and the new cell and the safety rules before measuring. Assemble the apparatus and carry out the experiment quickly and accurately; record data in Tables 26.1 and 26.2; enter the data into a spreadsheet (5.3.NC1a, 1.3.NC1a)."
+     "vi": "Nắm được các bước tiến hành với pin cũ, pin mới và quy tắc an toàn trước khi đo. Lắp ráp được dụng cụ, tiến hành thí nghiệm nhanh, chính xác; ghi số liệu vào Bảng 26.1, 26.2; nhập số liệu vào bảng tính.",
+     "en": "Know the steps for the old and the new cell and the safety rules before measuring. Assemble the apparatus and carry out the experiment quickly and accurately; record data in Tables 26.1 and 26.2; enter the data into a spreadsheet."
     },
     "noiDung": {
      "vi": "Các bước 1–10 SGK tr.112 (câu lệnh tiếng Anh theo bản của Bộ); thay pin mới, lặp lại; lưu ý chỉ đóng K khi đọc số; đúng thang đo. Video thí nghiệm thật (Physics Online) và PhET Circuit Construction Kit: DC (phần thêm); các nhóm đo 5 cặp U, I với pin cũ, pin mới.",
@@ -678,8 +678,8 @@ window.BAI_GIANG = {
      "en": "Plotting graphs, group discussion; comparing results between groups"
     },
     "mucTieu": {
-     "vi": "Vẽ được đồ thị U – I, xác định ℰ, r và ước lượng sai số bằng đồ thị; dùng bảng tính số tự động tính ℰ, r và sai số (1.3.NC1a), vẽ biểu đồ (5.3.NC1a); kiểm tra câu trả lời của AI/bảng tính. Nhận xét dạng đồ thị, quan hệ U – I của pin cũ, pin mới; đề xuất phương án khác (Hoạt động tr.113); phát hiện thông tin sai trên mạng; biết viết báo cáo thực hành.",
-     "en": "Plot the U–I graph, find ℰ and r and estimate the uncertainties from the graph; use a spreadsheet to calculate ℰ, r and their uncertainties automatically (1.3.NC1a) and to draw the chart (5.3.NC1a); check AI/spreadsheet answers. Comment on the shape of the graphs and the U–I relationship for the old and new cells; suggest another method (Activity, p.113); spot wrong information online; know how to write the lab report."
+     "vi": "Vẽ được đồ thị U – I, xác định ℰ, r và ước lượng sai số bằng đồ thị; dùng bảng tính số tự động tính ℰ, r và sai số, vẽ biểu đồ; kiểm tra câu trả lời của AI/bảng tính. Nhận xét dạng đồ thị, quan hệ U – I của pin cũ, pin mới; đề xuất phương án khác (Hoạt động tr.113); phát hiện thông tin sai trên mạng; biết viết báo cáo thực hành.",
+     "en": "Plot the U–I graph, find ℰ and r and estimate the uncertainties from the graph; use a spreadsheet to calculate ℰ, r and their uncertainties automatically and to draw the chart; check AI/spreadsheet answers. Comment on the shape of the graphs and the U–I relationship for the old and new cells; suggest another method (Activity, p.113); spot wrong information online; know how to write the lab report."
     },
     "noiDung": {
      "vi": "ℰ = U₀; r = (U_M − U_N)/(I_N − I_M); đường dốc nhất/ít dốc nhất; ví dụ số liệu minh hoạ hai pin; hàm SLOPE, INTERCEPT, LINEST; biểu đồ phân tán có đường xu hướng. Hoạt động tr.113 (1, 2); lời giải trên mạng ghi “U và I tỉ lệ thuận”; phương án hệ hai phương trình; cấu trúc báo cáo thực hành.",
@@ -973,7 +973,7 @@ window.BAI_GIANG = {
      "đo"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đặt vấn đề từ thực tế — Bài 2 tiết (PPCT của trường: tuần 33, tiết 65–66, năng lực số 1.3.NC1a). Tiết 1: từ vựng, khởi động, cơ sở của phép đo, dụng cụ, đồng hồ đa năng, thiết kế phương án, các bước và an toàn (slide 1–12). Tiết 2: đo pin cũ, pin mới; xử lí số liệu, sai số, bảng tính; nhận xét, báo cáo; luyện tập, vận dụng, củng cố (slide 13–25). Slide 13 (thí nghiệm) và 22 (đúng/sai) là phần thêm. Chuẩn bị trước: mỗi nhóm 1 pin cũ (đã dùng gần hết) và 1 pin mới cùng loại 1,5 V; R₀ khoảng 10 Ω."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đặt vấn đề từ thực tế — Bài 2 tiết (PPCT của trường: tuần 33, tiết 65–66, năng lực số 3.1.NC1b). Tiết 1: từ vựng, khởi động, cơ sở của phép đo, dụng cụ, đồng hồ đa năng, thiết kế phương án, các bước và an toàn (slide 1–12). Tiết 2: đo pin cũ, pin mới; xử lí số liệu, sai số, bảng tính; nhận xét, báo cáo; luyện tập, vận dụng, củng cố (slide 13–25). Slide 13 (thí nghiệm) và 22 (đúng/sai) là phần thêm. Chuẩn bị trước: mỗi nhóm 1 pin cũ (đã dùng gần hết) và 1 pin mới cùng loại 1,5 V; R₀ khoảng 10 Ω."
   },
   {
    "phut": 2,
@@ -1089,32 +1089,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "3.1.NC1b",
+         "en": "3.1.NC1b"
         },
         {
-         "vi": "Dùng bảng tính số (Excel/Google Sheets) để nhập số liệu, tự động tính ℰ, r và sai số thực nghiệm (slide 17).",
-         "en": "Use a spreadsheet (Excel/Google Sheets) to enter the data and calculate ℰ, r and their uncertainties automatically (slide 17)."
-        }
-       ],
-       [
-        {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
-        },
-        {
-         "vi": "Quan sát video (video AI khởi động, video thí nghiệm thật), tìm và chọn lọc thông tin trong môi trường số (slide 5, 13, 18).",
-         "en": "Watch videos (the AI warm-up video, a real experiment video) and find and select information in a digital environment (slides 5, 13, 18)."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng công cụ số (bảng tính, biểu đồ, mô phỏng PhET) để tạo ra kết quả và sản phẩm: đồ thị U – I, báo cáo (slide 13, 17, 19).",
-         "en": "Use digital tools (spreadsheets, charts, the PhET simulation) to create results and products: the U–I graph and the report (slides 13, 17, 19)."
+         "vi": "Chỉ ra được những cách thể hiện bản thân thông qua việc tạo ra các phương tiện số. Cụ thể trong bài: HS tự chọn cách trình bày kết quả của mình (bảng số liệu, đồ thị, chú thích) để tạo 1 sản phẩm số về sự phụ thuộc của U vào I ở một viên pin đã dùng và giải thích được vì sao chọn cách đó; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show ways to express yourself by creating digital media."
         }
        ]
       ]
@@ -1161,7 +1141,7 @@ window.BAI_GIANG = {
      "tự động"
     ]
    ],
-   "meo": "Mã 1.3.NC1a lấy đúng PPCT của trường (dòng Bài 26); 1.1.NC1b và 5.3.NC1a lấy theo giáo án AI của thầy (khởi động bằng video AI; nhập số liệu vào Excel/Google Sheets, dùng lệnh tính và vẽ biểu đồ ở HĐ3). Không có mạng: bảng tính offline (Excel, LibreOffice) hoặc kẻ bảng và vẽ đồ thị trên giấy kẻ ô li; bỏ video."
+   "meo": "Mã 3.1.NC1b lấy đúng PPCT của trường (dòng Bài 26); 3.1.NC1b lấy theo giáo án AI của thầy (khởi động bằng video AI; nhập số liệu vào Excel/Google Sheets, dùng lệnh tính và vẽ biểu đồ ở HĐ3). Không có mạng: bảng tính offline (Excel, LibreOffice) hoặc kẻ bảng và vẽ đồ thị trên giấy kẻ ô li; bỏ video."
   },
   {
    "phut": 4,
@@ -1425,7 +1405,7 @@ window.BAI_GIANG = {
      "ẩn số"
     ]
    ],
-   "meo": "Theo khởi động của giáo án: chiếu video AI do thầy tạo, học sinh trả lời câu hỏi trong video (1.1.NC1b); nêu ví dụ pin cũ; gọi học sinh nhắc lại U = ℰ − Ir; đặt câu hỏi SGK tr.111. Câu mở đầu ghi theo giáo án (“suất điện động giảm, điện trở trong tăng”); trang lời giải vietjack chép là “suất điện động và điện trở trong giảm” – thầy so lại sách. Không có video: GV cầm pin cũ, pin mới, đo nhanh U khi hở mạch (gần bằng nhau) rồi hỏi “vậy pin cũ yếu ở đâu?”."
+   "meo": "Theo khởi động của giáo án: chiếu video AI do thầy tạo, học sinh trả lời câu hỏi trong video; nêu ví dụ pin cũ; gọi học sinh nhắc lại U = ℰ − Ir; đặt câu hỏi SGK tr.111. Câu mở đầu ghi theo giáo án (“suất điện động giảm, điện trở trong tăng”); trang lời giải vietjack chép là “suất điện động và điện trở trong giảm” – thầy so lại sách. Không có video: GV cầm pin cũ, pin mới, đo nhanh U khi hở mạch (gần bằng nhau) rồi hỏi “vậy pin cũ yếu ở đâu?”."
   },
   {
    "phut": 3,
@@ -2355,7 +2335,7 @@ window.BAI_GIANG = {
      "giá trị thật"
     ]
    ],
-   "meo": "Slide thêm (1.1.NC1b – khai thác video; 5.3.NC1a – dùng mô phỏng tạo số liệu). Video vSHGgmUy7Vc chỉ kiểm tra được tiêu đề và kênh qua oEmbed (14/12/2026); thầy xem trước để chọn đoạn, hoặc dùng video dự phòng c7DPdOZxv6Y (Captain Physics). Tên thanh điện trở trong của pin trên PhET có thể khác giữa các phiên bản (Battery Resistance/Internal Resistance). Không có mạng: bỏ slide, GV làm mẫu đo 1–2 lần trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (3.1.NC1b – khai thác video, 3.1.NC1b – dùng mô phỏng tạo số liệu). Video vSHGgmUy7Vc chỉ kiểm tra được tiêu đề và kênh qua oEmbed (14/12/2026); thầy xem trước để chọn đoạn, hoặc dùng video dự phòng c7DPdOZxv6Y (Captain Physics). Tên thanh điện trở trong của pin trên PhET có thể khác giữa các phiên bản (Battery Resistance/Internal Resistance). Không có mạng: bỏ slide, GV làm mẫu đo 1–2 lần trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 14,
@@ -2566,7 +2546,7 @@ window.BAI_GIANG = {
      "bảng số liệu"
     ]
    ],
-   "meo": "Bảng theo mẫu Bảng 26.1, 26.2 (giáo án ghi I (mA); bản của Bộ ghi I (A)) – ghi mA cho dễ đọc, đổi ra A khi tính. Năng lực số 5.3.NC1a, 1.3.NC1a: giáo án hướng dẫn nhập số liệu vào Excel/Google Sheets trên thiết bị cá nhân ngay khi đo. GV đi kiểm tra mạch từng nhóm trước khi đóng K. Phẩm chất trung thực: nộp bảng số liệu gốc cuối tiết. Pin cũ nên khác rõ pin mới; nếu hai pin cho số gần như nhau, GV cho nhóm đổi pin cũ khác."
+   "meo": "Bảng theo mẫu Bảng 26.1, 26.2 (giáo án ghi I (mA); bản của Bộ ghi I (A)) – ghi mA cho dễ đọc, đổi ra A khi tính. Năng lực số 3.1.NC1b: giáo án hướng dẫn nhập số liệu vào Excel/Google Sheets trên thiết bị cá nhân ngay khi đo. GV đi kiểm tra mạch từng nhóm trước khi đóng K. Phẩm chất trung thực: nộp bảng số liệu gốc cuối tiết. Pin cũ nên khác rõ pin mới; nếu hai pin cho số gần như nhau, GV cho nhóm đổi pin cũ khác."
   },
   {
    "phut": 4,
@@ -2951,8 +2931,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**1.3.NC1a – Bảng tính** (pin cũ; cột D = I đổi ra A):",
-         "en": "**1.3.NC1a – Spreadsheet** (old cell; column D = I in A):"
+         "vi": "**3.1.NC1b – Bảng tính** (pin cũ; cột D = I đổi ra A):",
+         "en": "**3.1.NC1b – Spreadsheet** (old cell; column D = I in A):"
         }
        },
        {
@@ -3048,8 +3028,8 @@ window.BAI_GIANG = {
           "en": "Δr: =INDEX(LINEST(C2:C6,D2:D6,TRUE,TRUE),2,1) → 0.04 Ω; Δℰ: change 2,1 into 2,2 → 0.002 V"
          },
          {
-          "vi": "**5.3.NC1a – Biểu đồ:** chọn cột D, C → biểu đồ phân tán → thêm đường xu hướng tuyến tính, hiện phương trình: y = −1,988x + 1,400.",
-          "en": "**5.3.NC1a – Chart:** select columns D and C → scatter chart → add a linear trendline and show its equation: y = −1.988x + 1.400."
+          "vi": "**3.1.NC1b – Biểu đồ:** chọn cột D, C → biểu đồ phân tán → thêm đường xu hướng tuyến tính, hiện phương trình: y = −1,988x + 1,400.",
+          "en": "**3.1.NC1b – Chart:** select columns D and C → scatter chart → add a linear trendline and show its equation: y = −1.988x + 1.400."
          }
         ]
        }
@@ -3138,7 +3118,7 @@ window.BAI_GIANG = {
      "biểu đồ phân tán"
     ]
    ],
-   "meo": "Hoạt động năng lực số theo PPCT (1.3.NC1a: “Sử dụng bảng tính số để nhập, tính toán tự động các giá trị trung bình và sai số thực nghiệm”) và giáo án (5.3.NC1a: nhập Excel/Google Sheets, dùng lệnh tính và tính năng vẽ biểu đồ). Đường hồi quy là “giá trị trung bình” của các điểm; sai số của bảng tính (LINEST) là sai số chuẩn thống kê, thường nhỏ hơn sai số ước lượng bằng đồ thị (slide 15) – lớp đại trà chỉ cần SLOPE, INTERCEPT. Đã tính lại với số liệu pin cũ: −SLOPE = 1,988 Ω; INTERCEPT = 1,4000 V; sai số chuẩn 0,040 Ω và 0,0015 V. Máy cài tiếng Việt có thể dùng dấu “;” thay “,” trong công thức. Làm được khi không có mạng: Excel/LibreOffice offline, hoặc máy tính cầm tay chế độ hồi quy (REG/STAT). Câu chatbot là tình huống giả định để luyện kiểm tra, không trích từ một chatbot cụ thể."
+   "meo": "Hoạt động năng lực số theo PPCT (3.1.NC1b: “Sử dụng bảng tính số để nhập, tính toán tự động các giá trị trung bình và sai số thực nghiệm”) và giáo án (3.1.NC1b: nhập Excel/Google Sheets, dùng lệnh tính và tính năng vẽ biểu đồ). Đường hồi quy là “giá trị trung bình” của các điểm; sai số của bảng tính (LINEST) là sai số chuẩn thống kê, thường nhỏ hơn sai số ước lượng bằng đồ thị (slide 15) – lớp đại trà chỉ cần SLOPE, INTERCEPT. Đã tính lại với số liệu pin cũ: −SLOPE = 1,988 Ω; INTERCEPT = 1,4000 V; sai số chuẩn 0,040 Ω và 0,0015 V. Máy cài tiếng Việt có thể dùng dấu “;” thay “,” trong công thức. Làm được khi không có mạng: Excel/LibreOffice offline, hoặc máy tính cầm tay chế độ hồi quy (REG/STAT). Câu chatbot là tình huống giả định để luyện kiểm tra, không trích từ một chatbot cụ thể."
   },
   {
    "phut": 4,
@@ -3244,7 +3224,7 @@ window.BAI_GIANG = {
      "chính xác"
     ]
    ],
-   "meo": "Hoạt động SGK tr.113 (giáo án HĐ4): 1. Nhận xét dạng đồ thị và mối quan hệ U, I với pin cũ, pin mới; 2. Phương án khác – theo giáo án: lập hệ U₁ = ξ − I₁r, U₂ = ξ − I₂r. Câu hỏi nhanh dùng lời giải của vietjack (ghi “U và I tỉ lệ thuận” – sai) để luyện đánh giá độ tin cậy của thông tin số (1.1.NC1b). Bài tập hai lần đo: phiếu bài tập (1,40 V – 0,20 A; 1,25 V – 0,50 A → 0,50 Ω; 1,50 V)."
+   "meo": "Hoạt động SGK tr.113 (giáo án HĐ4): 1. Nhận xét dạng đồ thị và mối quan hệ U, I với pin cũ, pin mới; 2. Phương án khác – theo giáo án: lập hệ U₁ = ξ − I₁r, U₂ = ξ − I₂r. Câu hỏi nhanh dùng lời giải của vietjack (ghi “U và I tỉ lệ thuận” – sai) để luyện đánh giá độ tin cậy của thông tin số. Bài tập hai lần đo: phiếu bài tập (1,40 V – 0,20 A; 1,25 V – 0,50 A → 0,50 Ω; 1,50 V)."
   },
   {
    "phut": 3,
@@ -3878,8 +3858,8 @@ window.BAI_GIANG = {
        "en": "Do the worksheet and the Physics 11 workbook exercises for Lesson 26."
       },
       {
-       "vi": "**PhET (5.3.NC1a):** đặt pin 1,5 V, r = 1 Ω; đo 5 cặp U, I; tìm ℰ, r bằng bảng tính và so với giá trị đã đặt.",
-       "en": "**PhET (5.3.NC1a):** set a 1.5 V battery with r = 1 Ω; measure five pairs of U and I; find ℰ and r with a spreadsheet and compare them with the set values."
+       "vi": "**PhET:** đặt pin 1,5 V, r = 1 Ω; đo 5 cặp U, I; tìm ℰ, r bằng bảng tính và so với giá trị đã đặt.",
+       "en": "**PhET:** set a 1.5 V battery with r = 1 Ω; measure five pairs of U and I; find ℰ and r with a spreadsheet and compare them with the set values."
       },
       {
        "vi": "Chuẩn bị ôn tập chương IV. Dòng điện. Mạch điện.",

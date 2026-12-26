@@ -396,7 +396,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; review charging; predict how the force depends on distance."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1b, 2.4.NC1a, 3.1.NC1a, AI NLc, NLd; bảng từ vựng Lesson 16; thử cọ xát thước nhựa hút giấy vụn; câu hỏi mở đầu SGK tr.61; ô chữ 6 hàng, từ khoá CHARGE.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1b, AI NLc, NLd; bảng từ vựng Lesson 16; thử cọ xát thước nhựa hút giấy vụn; câu hỏi mở đầu SGK tr.61; ô chữ 6 hàng, từ khoá CHARGE.",
      "en": "Objectives; digital skills and AI goals; the Lesson 16 vocabulary list; rubbing a ruler to pick up paper; the opening question on p.61; a 6-row crossword with the keyword CHARGE."
     },
     "sanPham": {
@@ -996,28 +996,8 @@ window.BAI_GIANG = {
          "en": "1.1.NC1b"
         },
         {
-         "vi": "Tìm kiếm, lọc hình ảnh, video, mô phỏng về sự hút – đẩy của các điện tích trong thực tế.",
-         "en": "Search for and filter images, videos and simulations of charges attracting and repelling in real life."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác (Padlet, Google Docs) để nhóm thảo luận, viết báo cáo phương án kiểm chứng định luật Coulomb.",
-         "en": "Suggest online tools (Padlet, Google Docs) for the group to discuss and write a report on how to test Coulomb's law."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo nội dung số: vẽ sơ đồ lực, vectơ lực tương tác giữa hai điện tích điểm bằng phần mềm đồ hoạ hoặc slide.",
-         "en": "Create digital content: draw force diagrams and force vectors between two point charges with drawing software or slides."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS dùng từ khoá phù hợp để tìm và lọc được 2 nguồn về lực tương tác giữa các điện tích và ứng dụng; qua đó mô tả, giải thích được vai trò của lực hút, đẩy trong sơn tĩnh điện, lọc bụi tĩnh điện; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, báo cáo ở HĐ4).",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1686,7 +1666,7 @@ window.BAI_GIANG = {
      "vectơ lực"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy (slide kết luận và CH4) và SGK tr.61–62. Đã sửa theo SGK: PPT ghi “thuỷ tinh cọ xát vào len … nhựa cọ xát vào vải”; SGK: thuỷ tinh – LỤA (dương), nhựa – LEN (âm). Nhấn mạnh hai lực là cặp lực – phản lực (Bài 16 VL10), cùng độ lớn kể cả khi hai điện tích khác độ lớn. Năng lực số 3.1.NC1a: lớp có máy tính cho học sinh vẽ mũi tên trên slide/phần mềm vẽ."
+   "meo": "Theo PowerPoint của thầy (slide kết luận và CH4) và SGK tr.61–62. Đã sửa theo SGK: PPT ghi “thuỷ tinh cọ xát vào len … nhựa cọ xát vào vải”; SGK: thuỷ tinh – LỤA (dương), nhựa – LEN (âm). Nhấn mạnh hai lực là cặp lực – phản lực (Bài 16 VL10), cùng độ lớn kể cả khi hai điện tích khác độ lớn. Năng lực số 1.1.NC1b: lớp có máy tính cho học sinh vẽ mũi tên trên slide/phần mềm vẽ."
   },
   {
    "phut": 5,
@@ -1783,7 +1763,7 @@ window.BAI_GIANG = {
      "quy tắc hình bình hành"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy (CH5) và SGK tr.61 (câu hỏi biểu diễn lực trên ba đỉnh tam giác đều). Hình PPT bị mất khi đọc – vẽ lại. Ôn tổng hợp lực (Bài 13 VL10): F₁ = 2F cos30° = F√3. Học sinh khá: yêu cầu vẽ trên phần mềm hình học/slide (năng lực số 3.1.NC1a)."
+   "meo": "Theo PowerPoint của thầy (CH5) và SGK tr.61 (câu hỏi biểu diễn lực trên ba đỉnh tam giác đều). Hình PPT bị mất khi đọc – vẽ lại. Ôn tổng hợp lực (Bài 13 VL10): F₁ = 2F cos30° = F√3. Học sinh khá: yêu cầu vẽ trên phần mềm hình học/slide (năng lực số 1.1.NC1b)."
   },
   {
    "phut": 8,
@@ -1993,7 +1973,7 @@ window.BAI_GIANG = {
      "góc"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Giải quyết vấn đề: phân tích bảng số liệu để tìm quy luật — Theo câu hỏi SGK tr.62. Năng lực số 2.4.NC1a (Phụ lục III): nhóm dùng Padlet/Google Docs để cùng viết phương án kiểm chứng định luật Coulomb; không có mạng thì viết trên giấy A3 dán bảng. Không cần chốt phương án đúng – dẫn sang cân xoắn của Coulomb (slide 13)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Giải quyết vấn đề: phân tích bảng số liệu để tìm quy luật — Theo câu hỏi SGK tr.62. Năng lực số 1.1.NC1b (Phụ lục III): nhóm dùng Padlet/Google Docs để cùng viết phương án kiểm chứng định luật Coulomb; không có mạng thì viết trên giấy A3 dán bảng. Không cần chốt phương án đúng – dẫn sang cân xoắn của Coulomb (slide 13)."
   },
   {
    "phut": 5,
@@ -2649,7 +2629,7 @@ window.BAI_GIANG = {
      "tăng gấp ba"
     ]
    ],
-   "meo": "Câu hỏi 1–3 SGK tr.63 (sau phần Em có biết). Đã tính lại: Câu 2 tăng 2,25 lần; Câu 3 F = 0,9 N, vectơ dài 2,25 cm, khoảng cách vẽ 5 cm. Năng lực số 3.1.NC1a: học sinh có thể vẽ Câu 3 trên slide/phần mềm vẽ với đúng tỉ lệ."
+   "meo": "Câu hỏi 1–3 SGK tr.63 (sau phần Em có biết). Đã tính lại: Câu 2 tăng 2,25 lần; Câu 3 F = 0,9 N, vectơ dài 2,25 cm, khoảng cách vẽ 5 cm. Năng lực số 1.1.NC1b: học sinh có thể vẽ Câu 3 trên slide/phần mềm vẽ với đúng tỉ lệ."
   },
   {
    "phut": 7,
@@ -3730,8 +3710,8 @@ window.BAI_GIANG = {
        "en": "Study the lesson; do the Physics 11 workbook exercises for Lesson 16, the Lesson 16 practice test on the website and Worksheet 16."
       },
       {
-       "vi": "**Dự án nhóm (2.4.NC1a, 1.1.NC1b, 3.1.NC1a):** chọn một chủ đề – Sơn tĩnh điện hoặc Lọc khí thải bụi nhờ tĩnh điện; tìm kiếm, lọc thông tin và hình ảnh tin cậy; cùng làm poster/Padlet có sơ đồ lực; trả lời các câu hỏi định hướng.",
-       "en": "**Group project (2.4.NC1a, 1.1.NC1b, 3.1.NC1a):** choose one topic – electrostatic painting or electrostatic dust filters; search for and filter reliable information and images; make a poster or Padlet together with a force diagram; answer the guiding questions."
+       "vi": "**Dự án nhóm (1.1.NC1b):** chọn một chủ đề – Sơn tĩnh điện hoặc Lọc khí thải bụi nhờ tĩnh điện; tìm kiếm, lọc thông tin và hình ảnh tin cậy; cùng làm poster/Padlet có sơ đồ lực; trả lời các câu hỏi định hướng.",
+       "en": "**Group project (1.1.NC1b):** choose one topic – electrostatic painting or electrostatic dust filters; search for and filter reliable information and images; make a poster or Padlet together with a force diagram; answer the guiding questions."
       },
       {
        "vi": "**AI (NLc, NLd):** dùng mô phỏng PhET hoặc bảng tính lập bảng F theo r (q không đổi), vẽ đồ thị F – r và F – 1/r²; vẽ sơ đồ khối đầu vào – mô hình – đầu ra.",
@@ -3785,7 +3765,7 @@ window.BAI_GIANG = {
      "điện trường"
     ]
    ],
-   "meo": "Câu hỏi định hướng chủ đề lấy từ slide cuối PowerPoint của thầy (Chủ đề 1: Sơn tĩnh điện – phun sơn hoạt động thế nào, nhược điểm, sơn tĩnh điện hoạt động thế nào, vật liệu vật cần sơn, ưu điểm; Chủ đề 2: Khí thải bụi gây hại gì, công nghệ lọc cũ và nhược điểm, lọc tĩnh điện hoạt động thế nào, ưu điểm). Sản phẩm đáp ứng năng lực số 1.1.NC1b, 2.4.NC1a, 3.1.NC1a và NLc, NLd (Phụ lục III)."
+   "meo": "Câu hỏi định hướng chủ đề lấy từ slide cuối PowerPoint của thầy (Chủ đề 1: Sơn tĩnh điện – phun sơn hoạt động thế nào, nhược điểm, sơn tĩnh điện hoạt động thế nào, vật liệu vật cần sơn, ưu điểm; Chủ đề 2: Khí thải bụi gây hại gì, công nghệ lọc cũ và nhược điểm, lọc tĩnh điện hoạt động thế nào, ưu điểm). Sản phẩm đáp ứng năng lực số 1.1.NC1b và NLc, NLd (Phụ lục III)."
   },
   {
    "tieu": {

@@ -581,8 +581,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Làm thí nghiệm, rút ra các yếu tố ảnh hưởng đến ma sát trượt; xử lí số liệu bằng bảng tính [1.3.NC1a]; viết được F_mst = μN; trung thực khi ghi số liệu.",
-     "en": "Do the experiments and find what sliding friction depends on; process data in a spreadsheet [1.3.NC1a]; write F = μN; record data honestly."
+     "vi": "Làm thí nghiệm, rút ra các yếu tố ảnh hưởng đến ma sát trượt; xử lí số liệu bằng bảng tính; viết được F_mst = μN; trung thực khi ghi số liệu.",
+     "en": "Do the experiments and find what sliding friction depends on; process data in a spreadsheet; write F = μN; record data honestly."
     },
     "noiDung": {
      "vi": "TN 1: kéo mặt tiếp xúc dưới khối gỗ, đổi vật liệu và diện tích (Bảng 18.1); TN 2: 1, 2, 3 khối gỗ, đồ thị F_mst theo N, hệ số góc = μ (Bảng 18.2); công thức, bảng hệ số ma sát.",
@@ -663,8 +663,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Làm thí nghiệm, rút ra các yếu tố ảnh hưởng đến ma sát trượt; xử lí số liệu bằng bảng tính [1.3.NC1a]; viết được F_mst = μN; trung thực khi ghi số liệu. Giải thích nguyên nhân gây ma sát dựa vào bề mặt tiếp xúc; vẽ được vectơ lực ma sát trượt; kiểm chứng kết luận bằng mô phỏng và video.",
-     "en": "Do the experiments and find what sliding friction depends on; process data in a spreadsheet [1.3.NC1a]; write F = μN; record data honestly. Explain the cause of friction from the surfaces; draw the friction vector; check the conclusions with a simulation and a video."
+     "vi": "Làm thí nghiệm, rút ra các yếu tố ảnh hưởng đến ma sát trượt; xử lí số liệu bằng bảng tính; viết được F_mst = μN; trung thực khi ghi số liệu. Giải thích nguyên nhân gây ma sát dựa vào bề mặt tiếp xúc; vẽ được vectơ lực ma sát trượt; kiểm chứng kết luận bằng mô phỏng và video.",
+     "en": "Do the experiments and find what sliding friction depends on; process data in a spreadsheet; write F = μN; record data honestly. Explain the cause of friction from the surfaces; draw the friction vector; check the conclusions with a simulation and a video."
     },
     "noiDung": {
      "vi": "TN 1: kéo mặt tiếp xúc dưới khối gỗ, đổi vật liệu và diện tích (Bảng 18.1); TN 2: 1, 2, 3 khối gỗ, đồ thị F_mst theo N, hệ số góc = μ (Bảng 18.2); công thức, bảng hệ số ma sát. Hình bề mặt phóng to; quy tắc vẽ F⃗_mst; mô phỏng PhET “Forces and Motion: Basics” (màn hình Ma sát) và video Flipping Physics vẽ đồ thị lực ma sát theo N.",
@@ -859,8 +859,8 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment."
     },
     "mucTieu": {
-     "vi": "Nhận diện ma sát lăn; nêu vai trò có ích, có hại của ma sát và cách làm tăng, giảm ma sát trong giao thông, máy móc. Tìm kiếm, lọc thông tin về vật liệu ma sát thấp hoặc biện pháp tăng ma sát [1.1.NC1a]; thiết kế infographic [3.1.NC1b]; kiểm chứng câu trả lời của AI bằng công thức [NLc, NLa]. Củng cố kiến thức và thuật ngữ tiếng Anh về lực ma sát; luyện tính nhanh μ, F_mst. Hệ thống lại kiến thức bài; biết nhiệm vụ về nhà.",
-     "en": "Recognise rolling friction; give useful and harmful effects of friction and ways to increase or reduce it in traffic and machines. Search and filter information on low-friction materials or ways to increase friction [1.1.NC1a]; design an infographic [3.1.NC1b]; check an AI answer with a formula [NLc, NLa]. Consolidate knowledge and English terms on friction; practise quick calculations of μ and friction. Sum up the lesson; know the homework."
+     "vi": "Nhận diện ma sát lăn; nêu vai trò có ích, có hại của ma sát và cách làm tăng, giảm ma sát trong giao thông, máy móc. Tìm kiếm, lọc thông tin về vật liệu ma sát thấp hoặc biện pháp tăng ma sát; thiết kế infographic; kiểm chứng câu trả lời của AI bằng công thức [NLc, NLa]. Củng cố kiến thức và thuật ngữ tiếng Anh về lực ma sát; luyện tính nhanh μ, F_mst. Hệ thống lại kiến thức bài; biết nhiệm vụ về nhà.",
+     "en": "Recognise rolling friction; give useful and harmful effects of friction and ways to increase or reduce it in traffic and machines. Search and filter information on low-friction materials or ways to increase friction; design an infographic; check an AI answer with a formula [NLc, NLa]. Consolidate knowledge and English terms on friction; practise quick calculations of μ and friction. Sum up the lesson; know the homework."
     },
     "noiDung": {
      "vi": "Ma sát lăn nhỏ hơn nhiều ma sát trượt (ổ bi, bánh xe, con lăn); trả lời câu hỏi cái tủ; bảng có ích – có hại; câu hỏi ô tô phanh trên đường ướt. Nhiệm vụ và tiêu chí infographic; sơ đồ AI dự báo μ và ABS; quãng đường trượt từ 72 km/h: 29 m, 41 m, 204 m; câu trả lời AI sai (“gấp 2 lần”) và cách kiểm chứng (gấp 7 lần). Trò chơi hộp quà (vật 4 kg kéo đều 12 N → μ = 0,3; ma sát không phụ thuộc diện tích; tủ 80 N…); ghép thẻ Anh – Việt; đúng hay sai (phần thêm). Ba loại ma sát, công thức F_mst = μN, cách tăng, giảm ma sát; hoàn thành infographic, tệp bảng tính TN 2, bài kéo xiên, bài tập SGK; chuẩn bị Bài 19.",
@@ -1165,32 +1165,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1a",
-         "en": "1.1.NC1a"
+         "vi": "1.2.NC1a",
+         "en": "1.2.NC1a"
         },
         {
-         "vi": "Tìm kiếm thông tin về vật liệu ma sát thấp trong công nghiệp, biện pháp tăng ma sát để an toàn giao thông.",
-         "en": "Search for low-friction materials in industry and for ways to increase friction for road safety."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Tổ chức, lưu bảng số liệu thí nghiệm ma sát trượt; rút ra nhận xét về bề mặt và áp lực.",
-         "en": "Organise and save the sliding-friction data table; draw conclusions about surfaces and normal force."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Thiết kế infographic, poster về vai trò có ích và tác hại của ma sát (ổ bi, phanh xe).",
-         "en": "Design an infographic or poster on useful and harmful friction (ball bearings, brakes)."
+         "vi": "Thực hiện đánh giá được độ tin cậy của các nguồn dữ liệu, thông tin và nội dung số. Cụ thể trong bài: HS tìm 2 nguồn về vai trò của ma sát trong an toàn giao thông, đánh giá độ tin cậy theo tác giả, nơi đăng, số liệu (Hoạt động 4, làm tại nhà). Minh chứng: phiếu học tập có nhận xét nguồn.",
+         "en": "Evaluate how reliable sources of data, information and digital content are."
         }
        ],
        [
@@ -1251,7 +1231,7 @@ window.BAI_GIANG = {
      "phanh chống bó cứng"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (1.1.NC1a, 1.3.NC1a, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLa). Thực hiện ở slide 9–10 (bảng số liệu, đồ thị), slide 21 (tìm kiếm, infographic) và slide 22 (AI, ABS)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (mục tiêu tích hợp AI, khung 3439 NLc, NLa). Thực hiện ở slide 9–10 (bảng số liệu, đồ thị), slide 21 (tìm kiếm, infographic) và slide 22 (AI, ABS)."
   },
   {
    "phut": 4,
@@ -2171,8 +2151,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Nhập bảng vào bảng tính; cột TB: `=AVERAGE(C2:E2)`. **[1.3.NC1a]**",
-          "en": "Type the table into a spreadsheet; mean column: `=AVERAGE(C2:E2)`. **[1.3.NC1a]**"
+          "vi": "Nhập bảng vào bảng tính; cột TB: `=AVERAGE(C2:E2)`. ****",
+          "en": "Type the table into a spreadsheet; mean column: `=AVERAGE(C2:E2)`. ****"
          },
          {
           "vi": "Vẽ biểu đồ phân tán F_mst theo N, thêm đường xu hướng qua gốc; hệ số góc = μ.",
@@ -2249,7 +2229,7 @@ window.BAI_GIANG = {
      "giá trị trung bình"
     ]
    ],
-   "meo": "Theo PowerPoint tham khảo, slide “TN 2” (đo trọng lượng khối gỗ, thêm 1, 2 khối, Bảng 18.2, vẽ đồ thị, kết luận). Số liệu minh hoạ (khối gỗ 0,80 N, μ = 0,25); tính lại: 0,20/0,80 = 0,40/1,60 = 0,60/2,40 = 0,25. Hoạt động năng lực số 1.3.NC1a. Không có máy tính: vẽ đồ thị trên giấy kẻ ô. Máy cài tiếng Việt dùng dấu ; trong hàm (=AVERAGE(C2;E2))."
+   "meo": "Theo PowerPoint tham khảo, slide “TN 2” (đo trọng lượng khối gỗ, thêm 1, 2 khối, Bảng 18.2, vẽ đồ thị, kết luận). Số liệu minh hoạ (khối gỗ 0,80 N, μ = 0,25); tính lại: 0,20/0,80 = 0,40/1,60 = 0,60/2,40 = 0,25. Hoạt động năng lực số 1.2.NC1a. Không có máy tính: vẽ đồ thị trên giấy kẻ ô. Máy cài tiếng Việt dùng dấu; trong hàm (=AVERAGE(C2;E2))."
   },
   {
    "phut": 4,
@@ -3477,12 +3457,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Xác định nhu cầu, tìm kiếm: vật liệu ma sát thấp trong công nghiệp (ví dụ lớp phủ chống dính, ổ bi gốm) hoặc biện pháp tăng ma sát cho an toàn giao thông (gai lốp, mặt đường chống trơn). Dùng từ khoá chính xác, lọc nguồn đáng tin, ghi nguồn. **[1.1.NC1a]**",
-       "en": "Decide what you need and search: low-friction materials in industry (e.g. non-stick coatings, ceramic bearings) or ways to increase friction for road safety (tyre treads, anti-skid road surfaces). Use exact keywords, filter reliable sources, write down the sources. **[1.1.NC1a]**"
+       "vi": "Xác định nhu cầu, tìm kiếm: vật liệu ma sát thấp trong công nghiệp (ví dụ lớp phủ chống dính, ổ bi gốm) hoặc biện pháp tăng ma sát cho an toàn giao thông (gai lốp, mặt đường chống trơn). Dùng từ khoá chính xác, lọc nguồn đáng tin, ghi nguồn. ****",
+       "en": "Decide what you need and search: low-friction materials in industry (e.g. non-stick coatings, ceramic bearings) or ways to increase friction for road safety (tyre treads, anti-skid road surfaces). Use exact keywords, filter reliable sources, write down the sources. ****"
       },
       {
-       "vi": "Thiết kế infographic/poster (Canva, PowerPoint): 1 ví dụ ma sát có ích (phanh xe), 1 ví dụ có hại (mòn trục) và cách xử lí (ổ bi, dầu mỡ); có công thức F = μN và một con số từ bảng μ. **[3.1.NC1b]**",
-       "en": "Design an infographic or poster (Canva, PowerPoint): one useful example (brakes), one harmful example (worn axles) and the solution (ball bearings, oil); include F = μN and one value from the μ table. **[3.1.NC1b]**"
+       "vi": "Thiết kế infographic/poster (Canva, PowerPoint): 1 ví dụ ma sát có ích (phanh xe), 1 ví dụ có hại (mòn trục) và cách xử lí (ổ bi, dầu mỡ); có công thức F = μN và một con số từ bảng μ. ****",
+       "en": "Design an infographic or poster (Canva, PowerPoint): one useful example (brakes), one harmful example (worn axles) and the solution (ball bearings, oil); include F = μN and one value from the μ table. ****"
       },
       {
        "vi": "Dùng ảnh tự chụp hoặc tự vẽ; ghi nguồn nếu dùng tư liệu của người khác.",
@@ -3543,7 +3523,7 @@ window.BAI_GIANG = {
      "ghi nguồn"
     ]
    ],
-   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1a: tìm kiếm vật liệu ma sát thấp, biện pháp tăng ma sát cho an toàn giao thông; 3.1.NC1b: thiết kế infographic, poster về ổ bi, phanh xe). Trên lớp: giao nhiệm vụ, hướng dẫn tiêu chí (4 phút); làm ở nhà, trình bày tiết sau. Không có máy tính: vẽ poster trên giấy A3. Ví dụ vật liệu chỉ để gợi ý, không đưa số liệu μ chưa kiểm chứng."
+   "meo": "Hoạt động theo năng lực số của Phụ lục I/III (1.2.NC1a: tìm kiếm vật liệu ma sát thấp, biện pháp tăng ma sát cho an toàn giao thông, 1.2.NC1a: thiết kế infographic, poster về ổ bi, phanh xe). Trên lớp: giao nhiệm vụ, hướng dẫn tiêu chí (4 phút); làm ở nhà, trình bày tiết sau. Không có máy tính: vẽ poster trên giấy A3. Ví dụ vật liệu chỉ để gợi ý, không đưa số liệu μ chưa kiểm chứng."
   },
   {
    "phut": 5,

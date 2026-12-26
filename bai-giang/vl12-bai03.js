@@ -481,8 +481,8 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), guided questioning, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Thực hiện thí nghiệm đơn giản và thảo luận để rút ra: chênh lệch nhiệt độ cho biết chiều truyền năng lượng nhiệt; ở cùng nhiệt độ không có sự truyền nhiệt (cân bằng nhiệt). Tổ chức dữ liệu truyền nhiệt giữa hai vật vào bảng tính có cấu trúc, vẽ biểu đồ để phân tích quy luật cân bằng nhiệt (1.3.NC1b).",
-     "en": "Do a simple experiment and discuss it to conclude: the temperature difference shows the direction of heat flow; at the same temperature no heat flows (thermal equilibrium). Organise heat-transfer data in a structured spreadsheet and draw a chart to study thermal equilibrium (1.3.NC1b)."
+     "vi": "Thực hiện thí nghiệm đơn giản và thảo luận để rút ra: chênh lệch nhiệt độ cho biết chiều truyền năng lượng nhiệt; ở cùng nhiệt độ không có sự truyền nhiệt (cân bằng nhiệt). Tổ chức dữ liệu truyền nhiệt giữa hai vật vào bảng tính có cấu trúc, vẽ biểu đồ để phân tích quy luật cân bằng nhiệt.",
+     "en": "Do a simple experiment and discuss it to conclude: the temperature difference shows the direction of heat flow; at the same temperature no heat flows (thermal equilibrium). Organise heat-transfer data in a structured spreadsheet and draw a chart to study thermal equilibrium."
     },
     "noiDung": {
      "vi": "Hoạt động SGK tr.15 (cốc nhôm trong bình cách nhiệt, câu 1, 2); thực hành bổ sung hai cốc nước (số liệu tham khảo); kết luận; Câu hỏi SGK tr.16 (nội năng và chiều truyền nhiệt); mô phỏng PhET “Energy Forms and Changes” và video trộn nước nóng – lạnh qua camera hồng ngoại (phần thêm). Nhập bảng thời gian – nhiệt độ (số đo của nhóm hoặc số liệu minh hoạ), cột chênh lệch =B2-C2, biểu đồ đường.",
@@ -575,8 +575,8 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, guided questioning. Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Định nghĩa được độ chia 1 °C và 1 K dựa trên các điểm chuẩn; nêu được 1 K có độ lớn bằng 1 °C. Nêu được khái niệm nhiệt độ không tuyệt đối; chuyển đổi thành thạo giữa thang Celsius và Kelvin; tra cứu thông tin và dùng công cụ số để chuyển đổi (1.1.NC1b, 5.2.NC1b).",
-     "en": "Define 1 °C and 1 K from the fixed points; state that 1 K is the same size as 1 °C. Describe absolute zero; convert fluently between Celsius and Kelvin; search for information and use a digital tool to convert (1.1.NC1b, 5.2.NC1b)."
+     "vi": "Định nghĩa được độ chia 1 °C và 1 K dựa trên các điểm chuẩn; nêu được 1 K có độ lớn bằng 1 °C. Nêu được khái niệm nhiệt độ không tuyệt đối; chuyển đổi thành thạo giữa thang Celsius và Kelvin; tra cứu thông tin và dùng công cụ số để chuyển đổi.",
+     "en": "Define 1 °C and 1 K from the fixed points; state that 1 K is the same size as 1 °C. Describe absolute zero; convert fluently between Celsius and Kelvin; search for information and use a digital tool to convert."
     },
     "noiDung": {
      "vi": "Thang Celsius: 0 °C, 100 °C, 100 khoảng; thang Kelvin: 0 K, điểm ba của nước 273,16 K, 1 K = 1/273,16 khoảng cách hai mốc; Hoạt động SGK tr.17 câu 1. Nhiệt độ không tuyệt đối (Hoạt động tr.17 câu 2); công thức T = t + 273,15, ΔT = Δt (Hoạt động tr.17 câu 3, 4); Câu hỏi 1–3 SGK tr.18; (thêm) thang Fahrenheit; tra cứu từ khoá và bộ chuyển đổi bảng tính.",
@@ -951,7 +951,7 @@ window.BAI_GIANG = {
      "nhiệt kế"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 2 tiết (Phụ lục III: tuần 3, 4, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Sự truyền năng lượng nhiệt (hoạt động cốc nhôm SGK tr.15, thực hành hai cốc nước), góc thí nghiệm mô phỏng – video (slide 10, phần thêm), hoạt động dữ liệu 1.3.NC1b, II.1 Thang Celsius, II.2 Thang Kelvin (slide 4–13, gồm slide Từ vựng 4). Tiết 2: nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ, hoạt động số 1.1/5.2, III. Nhiệt kế, hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 14–26; slide 16 là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập, vận dụng) và PPTVL 12 (phần nhiệt kế, câu hỏi trắc nghiệm, đúng/sai). Rà soát 13/12/2026: SGK Bài 3 ở tr.15–19; số trang, Bảng 3.1, Hình 3.1, Hình 3.3, “Vận dụng tr.20” trong PowerPoint KGV KHÔNG khớp SGK (có thể theo bộ sách khác) → đã đổi nhãn “SGK” cho khớp; phần không có trong ghi là thực hành/bài tập bổ sung."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 2 tiết (Phụ lục III: tuần 3, 4, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Sự truyền năng lượng nhiệt (hoạt động cốc nhôm SGK tr.15, thực hành hai cốc nước), góc thí nghiệm mô phỏng – video (slide 10, phần thêm), hoạt động dữ liệu 1.2.NC1a, II.1 Thang Celsius, II.2 Thang Kelvin (slide 4–13, gồm slide Từ vựng 4). Tiết 2: nhiệt độ không tuyệt đối, chuyển đổi nhiệt độ, hoạt động số 1.1/5.2, III. Nhiệt kế, hoạt động AI, luyện tập, vận dụng, củng cố, tổng kết (slide 14–26; slide 16 là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, luyện tập, vận dụng) và PPTVL 12 (phần nhiệt kế, câu hỏi trắc nghiệm, đúng/sai). Rà soát 13/12/2026: SGK Bài 3 ở tr.15–19; số trang, Bảng 3.1, Hình 3.1, Hình 3.3, “Vận dụng tr.20” trong PowerPoint KGV KHÔNG khớp SGK (có thể theo bộ sách khác) → đã đổi nhãn “SGK” cho khớp; phần không có trong ghi là thực hành/bài tập bổ sung."
   },
   {
    "phut": 2,
@@ -1068,32 +1068,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.2.NC1a",
+         "en": "1.2.NC1a"
         },
         {
-         "vi": "Dùng kĩ thuật tìm kiếm để tra cứu thông tin về nhiệt độ không tuyệt đối và các điểm chuẩn của các thang nhiệt độ.",
-         "en": "Use search skills to find information about absolute zero and the fixed points of temperature scales."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số (bảng tính, ứng dụng tính toán) để chuyển đổi nhiệt độ giữa thang Celsius và Kelvin.",
-         "en": "Use a digital tool (a spreadsheet or a calculator app) to convert temperatures between Celsius and Kelvin."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
-        },
-        {
-         "vi": "Tổ chức dữ liệu về sự truyền nhiệt giữa hai vật vào bảng tính có cấu trúc để phân tích quy luật cân bằng nhiệt.",
-         "en": "Organise data about heat transfer between two objects in a structured spreadsheet to study thermal equilibrium."
+         "vi": "Thực hiện đánh giá được độ tin cậy của các nguồn dữ liệu, thông tin và nội dung số. Cụ thể trong bài: ở nhà, học sinh so sánh độ tin cậy của 2 nguồn viết về nhiệt độ không tuyệt đối; đối chiếu với SGK. Minh chứng: phiếu đánh giá nguồn.",
+         "en": "Evaluate how reliable sources of data, information and digital content are."
         }
        ],
        [
@@ -1164,7 +1144,7 @@ window.BAI_GIANG = {
      "camera cảm biến nhiệt"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng), slide 11 (1.3.NC1b), slide 17 (1.1.NC1b, 5.2.NC1b), slide 19 (NLd, NLb)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng), slide 11, slide 17, slide 19 (NLd, NLb)."
   },
   {
    "phut": 4,
@@ -2214,8 +2194,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 (1.3.NC1b):** nhập bảng; cột “Chênh lệch” dùng công thức `=B2-C2`; đặt tên cột rõ ràng, có đơn vị.",
-       "en": "**Step 1 (1.3.NC1b):** enter the table; in the “Difference” column use `=B2-C2`; give every column a clear name with its unit."
+       "vi": "**Bước 1:** nhập bảng; cột “Chênh lệch” dùng công thức `=B2-C2`; đặt tên cột rõ ràng, có đơn vị.",
+       "en": "**Step 1:** enter the table; in the “Difference” column use `=B2-C2`; give every column a clear name with its unit."
       },
       {
        "vi": "**Bước 2:** chọn ba cột đầu, chèn biểu đồ đường (nhiệt độ – thời gian). Nhận xét: hai đường tiến lại gần nhau; chênh lệch nhiệt độ giảm dần → hệ tiến tới cân bằng nhiệt.",
@@ -2276,7 +2256,7 @@ window.BAI_GIANG = {
      "hiệu, chênh lệch"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1b (Phụ lục I/III). Bảng là SỐ LIỆU MINH HOẠ (chỉ số đầu và cuối lấy từ bảng kết quả hai cốc, slide 8). Không có máy tính: học sinh vẽ đồ thị trên giấy kẻ ô; có thể giao bước 2 về nhà."
+   "meo": "Hoạt động cho năng lực số 1.2.NC1a (Phụ lục I/III). Bảng là SỐ LIỆU MINH HOẠ (chỉ số đầu và cuối lấy từ bảng kết quả hai cốc, slide 8). Không có máy tính: học sinh vẽ đồ thị trên giấy kẻ ô; có thể giao bước 2 về nhà."
   },
   {
    "phut": 4,
@@ -2838,12 +2818,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 – Tìm kiếm (1.1.NC1b):** dùng từ khoá tiếng Anh có ngoặc kép: `\"absolute zero\" kelvin`, `\"triple point of water\"`. Lọc nguồn: ưu tiên trang của viện đo lường, trường đại học, từ điển bách khoa; ghi lại hai nguồn và đối chiếu số liệu (−273,15 °C; 273,16 K).",
-       "en": "**Step 1 – Search (1.1.NC1b):** use English keywords in quotes: `\"absolute zero\" kelvin`, `\"triple point of water\"`. Filter sources: prefer measurement institutes, universities, encyclopaedias; write down two sources and compare the numbers (−273.15 °C; 273.16 K)."
+       "vi": "**Bước 1 – Tìm kiếm:** dùng từ khoá tiếng Anh có ngoặc kép: `\"absolute zero\" kelvin`, `\"triple point of water\"`. Lọc nguồn: ưu tiên trang của viện đo lường, trường đại học, từ điển bách khoa; ghi lại hai nguồn và đối chiếu số liệu (−273,15 °C; 273,16 K).",
+       "en": "**Step 1 – Search:** use English keywords in quotes: `\"absolute zero\" kelvin`, `\"triple point of water\"`. Filter sources: prefer measurement institutes, universities, encyclopaedias; write down two sources and compare the numbers (−273.15 °C; 273.16 K)."
       },
       {
-       "vi": "**Bước 2 – Bộ chuyển đổi (5.2.NC1b):** trong bảng tính, cột A nhập t (°C), ô B2 gõ `=A2+273.15`, kéo xuống; thêm cột C đổi ngược `=B2-273.15` để kiểm tra.",
-       "en": "**Step 2 – Converter (5.2.NC1b):** in a spreadsheet, put t (°C) in column A, type `=A2+273.15` in B2 and fill down; add column C `=B2-273.15` to check backwards."
+       "vi": "**Bước 2 – Bộ chuyển đổi:** trong bảng tính, cột A nhập t (°C), ô B2 gõ `=A2+273.15`, kéo xuống; thêm cột C đổi ngược `=B2-273.15` để kiểm tra.",
+       "en": "**Step 2 – Converter:** in a spreadsheet, put t (°C) in column A, type `=A2+273.15` in B2 and fill down; add column C `=B2-273.15` to check backwards."
       },
       {
        "vi": "**Bước 3:** dùng bộ chuyển đổi cho các giá trị: thân nhiệt 37 °C, nhiệt độ phòng 25 °C, ngăn đá −18 °C, nước sôi 100 °C.",
@@ -2952,7 +2932,7 @@ window.BAI_GIANG = {
      "kéo (công thức) xuống"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.1.NC1b và 5.2.NC1b (Phụ lục I/III). Trang trình chiếu không nhúng liên kết ngoài – học sinh tự tìm theo từ khoá. Đã tính lại: 37 + 273,15 = 310,15; 25 → 298,15; −18 → 255,15; 100 → 373,15. Thiếu thời gian: làm bước 1 ở nhà."
+   "meo": "Hoạt động cho năng lực số 1.2.NC1a (Phụ lục I/III). Trang trình chiếu không nhúng liên kết ngoài – học sinh tự tìm theo từ khoá. Đã tính lại: 37 + 273,15 = 310,15; 25 → 298,15; −18 → 255,15; 100 → 373,15. Thiếu thời gian: làm bước 1 ở nhà."
   },
   {
    "phut": 5,
@@ -3919,8 +3899,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do the workbook exercises and the Lesson 3 practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số:** hoàn thiện bảng tính dữ liệu truyền nhiệt có biểu đồ (1.3.NC1b) và bộ chuyển đổi °C ↔ K (5.2.NC1b); ghi hai nguồn đã tra cứu về nhiệt độ không tuyệt đối (1.1.NC1b).",
-       "en": "**Digital product:** finish the heat-transfer spreadsheet with its chart (1.3.NC1b) and the °C ↔ K converter (5.2.NC1b); list two sources you used about absolute zero (1.1.NC1b)."
+       "vi": "**Sản phẩm số:** hoàn thiện bảng tính dữ liệu truyền nhiệt có biểu đồ và bộ chuyển đổi °C ↔ K; ghi hai nguồn đã tra cứu về nhiệt độ không tuyệt đối.",
+       "en": "**Digital product:** finish the heat-transfer spreadsheet with its chart and the °C ↔ K converter; list two sources you used about absolute zero."
       },
       {
        "vi": "**AI (NLd, NLb):** hoàn thiện sơ đồ ba khối của hệ thống cảnh báo của nhóm, kèm hai quy tắc bảo vệ dữ liệu riêng tư.",

@@ -403,7 +403,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; review field strength and field lines; raise the question: is there a region where E is the same everywhere?"
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1b, AI NLd, NLc; bảng từ vựng Lesson 18; hộp quà 5 ô (trò chơi khởi động trong PPT của thầy); câu hỏi mở đầu SGK tr.70.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1a, AI NLd, NLc; bảng từ vựng Lesson 18; hộp quà 5 ô (trò chơi khởi động trong PPT của thầy); câu hỏi mở đầu SGK tr.70.",
      "en": "Objectives; digital skills and AI goals; the Lesson 18 vocabulary list; 5 mystery boxes (the warm-up game in the teacher's slides); the opening question on p.70."
     },
     "sanPham": {
@@ -683,8 +683,8 @@ window.BAI_GIANG = {
      "en": "Teacher models – whole class together – students alone"
     },
     "mucTieu": {
-     "vi": "Dùng mô phỏng tạo và kiểm tra điện trường gần đều; đo E ở nhiều điểm; tìm kiếm thông tin ứng dụng (1.1.NC1b).",
-     "en": "Use a simulation to make and test a nearly uniform field; measure E at several points; search for applications (1.1.NC1b)."
+     "vi": "Dùng mô phỏng tạo và kiểm tra điện trường gần đều; đo E ở nhiều điểm; tìm kiếm thông tin ứng dụng.",
+     "en": "Use a simulation to make and test a nearly uniform field; measure E at several points; search for applications."
     },
     "noiDung": {
      "vi": "PhET Charges and Fields: hai hàng điện tích trái dấu song song; cảm biến đo E ở nhiều điểm; nhận xét vùng giữa và vùng mép.",
@@ -983,8 +983,8 @@ window.BAI_GIANG = {
      "en": "Consolidate the features of a uniform field, E = U/d, the electric force and the path of a charge. Review the key words; summarise the lesson; receive the homework (mind map, AI prompt)."
     },
     "noiDung": {
-     "vi": "8 câu đúng/sai; 3 câu trắc nghiệm (2 câu trong PPT của thầy: 7500 V; E tại M, N, P). Ghép thẻ 10 cặp; Em đã học; phiếu ra lớp; nhiệm vụ 3.1.NC1b, NLc.",
-     "en": "8 true/false statements; 3 multiple-choice questions (2 from the teacher's slides: 7500 V; E at M, N, P). A 10-pair matching game; the summary; the exit ticket; tasks for 3.1.NC1b and NLc."
+     "vi": "8 câu đúng/sai; 3 câu trắc nghiệm (2 câu trong PPT của thầy: 7500 V; E tại M, N, P). Ghép thẻ 10 cặp; Em đã học; phiếu ra lớp; nhiệm vụ 1.1.NC1a, NLc.",
+     "en": "8 true/false statements; 3 multiple-choice questions (2 from the teacher's slides: 7500 V; E at M, N, P). A 10-pair matching game; the summary; the exit ticket; tasks for 1.1.NC1a and NLc."
     },
     "sanPham": {
      "vi": "Đáp án và giải thích ngắn; bảng điểm các đội. Kết quả ghép thẻ; phiếu ra lớp.",
@@ -1231,32 +1231,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Dùng kĩ thuật tìm kiếm để khai thác thông tin, dữ liệu về ví dụ thực tế và ứng dụng của điện tích chuyển động trong điện trường đều.",
-         "en": "Use search techniques to find information and data about real examples and applications of charges moving in a uniform field."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số (phần mềm mô phỏng, máy tính cầm tay trực tuyến) để tính cường độ điện trường đều và giải bài tập về quỹ đạo của hạt mang điện.",
-         "en": "Use digital tools (simulations, online calculators) to calculate uniform field strengths and solve problems on the path of a charged particle."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo sản phẩm số (sơ đồ tư duy, bài trình chiếu) giải thích sự tương đồng giữa chuyển động của điện tích trong điện trường và vật ném ngang.",
-         "en": "Create digital content (a mind map, slides) explaining the similarity between a charge in a field and a horizontally thrown object."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: HS viết được 1 câu hỏi muốn tìm hiểu về ứng dụng của điện trường đều, chọn được 2 nguồn trả lời đúng câu hỏi đó và tự kiểm tra thông tin tìm được đã đủ hay còn thiếu; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1323,7 +1303,7 @@ window.BAI_GIANG = {
      "kiểm thử"
     ]
    ],
-   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLd, NLc) của Phụ lục III, Bài 18. Hoạt động cụ thể: slide 12 (mô phỏng – 5.2, tìm ứng dụng – 1.1), slide 16–17 (tìm hiểu ứng dụng – 1.1.NC1b), slide 18 (kiểm thử, điều chỉnh tham số mô hình AI – NLd; cải tiến prompt – NLc), slide 23 (sơ đồ tư duy/bài trình chiếu – 3.1.NC1b)."
+   "meo": "Bảng ghi đúng mã năng lực số và khung 3439 (NLd, NLc) của Phụ lục III, Bài 18. Hoạt động cụ thể: slide 12 (mô phỏng – 5.2, tìm ứng dụng – 1.1), slide 16–17 (tìm hiểu ứng dụng – 1.1.NC1a), slide 18 (kiểm thử, điều chỉnh tham số mô hình AI – NLd; cải tiến prompt – NLc), slide 23 (sơ đồ tư duy/bài trình chiếu – 1.1.NC1a)."
   },
   {
    "phut": 3,
@@ -2355,7 +2335,7 @@ window.BAI_GIANG = {
      "gần như đều"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu – cả lớp cùng làm – HS tự làm — Slide thêm (14/12/2026): mô phỏng gợi ý trong trang tóm tắt bài 18 (charges-and-fields), gắn năng lực số 5.2.NC1b (dùng phần mềm mô phỏng làm giải pháp tính E) và 1.1.NC1b (tìm thiết bị thực tế). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Thiếu giờ: GV biểu diễn sẵn (đã xếp điện tích) trong 3 phút. Đơn vị E trong mô phỏng là V/m; giá trị phụ thuộc số điện tích – chỉ cần so sánh các điểm với nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu – cả lớp cùng làm – HS tự làm — Slide thêm (14/12/2026): mô phỏng gợi ý trong trang tóm tắt bài 18 (charges-and-fields), gắn năng lực số 1.1.NC1a (dùng phần mềm mô phỏng làm giải pháp tính E) và 1.1.NC1a (tìm thiết bị thực tế). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Thiếu giờ: GV biểu diễn sẵn (đã xếp điện tích) trong 3 phút. Đơn vị E trong mô phỏng là V/m; giá trị phụ thuộc số điện tích – chỉ cần so sánh các điểm với nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2766,7 +2746,7 @@ window.BAI_GIANG = {
      "súng điện tử"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Giải quyết vấn đề theo nhóm trên sơ đồ — Theo SGK tr.74 mục IV.1 (Hình 18.6) và slide ỨNG DỤNG trong PowerPoint của thầy (lời giải thích lái tia theo phương y, x; điểm sáng; nhiều điểm sáng tổng hợp thành hình ảnh). PPT “eletron” → “electron”. Tài liệu tập huấn (giáo án mẫu LESSON 18) gợi ý video cấu tạo và hoạt động của ống phóng tia điện tử – bài giảng không nhúng video bài giảng của người khác; GV có thể cho học sinh tìm (1.1.NC1b). Lớp khá: giải thích bằng tiếng Anh (Mức 3)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Giải quyết vấn đề theo nhóm trên sơ đồ — Theo SGK tr.74 mục IV.1 (Hình 18.6) và slide ỨNG DỤNG trong PowerPoint của thầy (lời giải thích lái tia theo phương y, x; điểm sáng; nhiều điểm sáng tổng hợp thành hình ảnh). PPT “eletron” → “electron”. Tài liệu tập huấn (giáo án mẫu LESSON 18) gợi ý video cấu tạo và hoạt động của ống phóng tia điện tử – bài giảng không nhúng video bài giảng của người khác; GV có thể cho học sinh tìm. Lớp khá: giải thích bằng tiếng Anh (Mức 3)."
   },
   {
    "phut": 5,
@@ -2870,7 +2850,7 @@ window.BAI_GIANG = {
      "trung hoà"
     ]
    ],
-   "meo": "Theo SGK tr.74–75 (IV.2, Hình 18.7 máy hút ẩm, Em có biết, câu hỏi chùm ion âm) và 3 slide ỨNG DỤNG + bài toán chùm ion trong PowerPoint của thầy (cách tạo ion âm bằng điện áp cao hoặc vật liệu khoáng). PPT ghi các chất ô nhiễm “đều mang điện tích dương” – SGK ghi “thường nhiễm điện dương” → theo SGK. Lời giải trong PPT mất công thức – đã tính lại: a = 6,438·10⁸ m/s²; v₀ = 20 m/s: a/(2v₀²) = 8,05·10⁵ m⁻¹; v₀ = 40 m/s: 2,01·10⁵ m⁻¹. Năng lực số 1.1.NC1b: tìm, lọc thông tin sản phẩm – nhắc học sinh phân biệt quảng cáo với thông tin khoa học."
+   "meo": "Theo SGK tr.74–75 (IV.2, Hình 18.7 máy hút ẩm, Em có biết, câu hỏi chùm ion âm) và 3 slide ỨNG DỤNG + bài toán chùm ion trong PowerPoint của thầy (cách tạo ion âm bằng điện áp cao hoặc vật liệu khoáng). PPT ghi các chất ô nhiễm “đều mang điện tích dương” – SGK ghi “thường nhiễm điện dương” → theo SGK. Lời giải trong PPT mất công thức – đã tính lại: a = 6,438·10⁸ m/s²; v₀ = 20 m/s: a/(2v₀²) = 8,05·10⁵ m⁻¹; v₀ = 40 m/s: 2,01·10⁵ m⁻¹. Năng lực số 1.1.NC1a: tìm, lọc thông tin sản phẩm – nhắc học sinh phân biệt quảng cáo với thông tin khoa học."
   },
   {
    "phut": 5,
@@ -3518,8 +3498,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 18; do the Physics 11 workbook exercises for Lesson 18, the Lesson 18 practice test on the website and Worksheet 18."
       },
       {
-       "vi": "**Sản phẩm số (3.1.NC1b):** làm sơ đồ tư duy hoặc 3–4 slide giải thích sự tương đồng giữa chuyển động của điện tích trong điện trường đều và vật ném ngang.",
-       "en": "**Digital product (3.1.NC1b):** make a mind map or 3–4 slides explaining the similarity between a charge in a uniform field and a horizontally thrown object."
+       "vi": "**Sản phẩm số:** làm sơ đồ tư duy hoặc 3–4 slide giải thích sự tương đồng giữa chuyển động của điện tích trong điện trường đều và vật ném ngang.",
+       "en": "**Digital product:** make a mind map or 3–4 slides explaining the similarity between a charge in a uniform field and a horizontally thrown object."
       },
       {
        "vi": "**AI (NLc):** viết prompt cho chatbot giải bài chùm ion âm (slide 17); so sánh kết quả với lời giải trên lớp; sửa prompt nếu AI trả lời sai hoặc thiếu đơn vị.",
@@ -3573,7 +3553,7 @@ window.BAI_GIANG = {
      "thế năng điện"
     ]
    ],
-   "meo": "Theo slide “Hướng dẫn về nhà” trong PowerPoint của thầy (xem lại Bài 18, hoàn thành nhiệm vụ vận dụng, xem trước Bài 19) + nhiệm vụ năng lực số 3.1.NC1b và NLc theo Phụ lục III."
+   "meo": "Theo slide “Hướng dẫn về nhà” trong PowerPoint của thầy (xem lại Bài 18, hoàn thành nhiệm vụ vận dụng, xem trước Bài 19) + nhiệm vụ năng lực số 1.1.NC1a và NLc theo Phụ lục III."
   },
   {
    "tieu": {

@@ -628,7 +628,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids. Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Mô tả đường sức từ của dòng điện thẳng dài và ống dây; vận dụng quy tắc nắm tay phải xác định chiều đường sức, cực của ống dây. Tìm kiếm, lọc mô phỏng và hình ảnh từ phổ (1.1.NC1b); vẽ sơ đồ đường sức bằng phần mềm (3.1.NC1a); đề xuất công cụ cộng tác (2.4.NC1a); mô tả hệ thống mô phỏng từ trường, đánh giá hình ảnh do AI tạo ra (NLc, NLd).",
+     "vi": "Mô tả đường sức từ của dòng điện thẳng dài và ống dây; vận dụng quy tắc nắm tay phải xác định chiều đường sức, cực của ống dây. Tìm kiếm, lọc mô phỏng và hình ảnh từ phổ; vẽ sơ đồ đường sức bằng phần mềm; đề xuất công cụ cộng tác; mô tả hệ thống mô phỏng từ trường, đánh giá hình ảnh do AI tạo ra (NLc, NLd).",
      "en": "Describe the field lines of a long straight current and a solenoid; use the right-hand grip rule. Search and filter simulations and pictures; draw field lines with software; choose an online tool for teamwork; describe a field-simulation system and judge AI-made pictures."
     },
     "noiDung": {
@@ -786,7 +786,7 @@ window.BAI_GIANG = {
      "en": "Methods: STEM teaching (problem solving with the engineering design process). Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Giải thích một số vấn đề thực tế liên quan đến từ tính (Em có thể, SGK tr.60). Hệ thống kiến thức và từ vựng; giao báo cáo nhóm (2.4.NC1a, 3.1.NC1a).",
+     "vi": "Giải thích một số vấn đề thực tế liên quan đến từ tính (Em có thể, SGK tr.60). Hệ thống kiến thức và từ vựng; giao báo cáo nhóm.",
      "en": "Explain some real-life facts about magnetism (textbook page 60). Sum up knowledge and vocabulary; set the group report."
     },
     "noiDung": {
@@ -1049,32 +1049,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Tìm kiếm, lọc mô phỏng 3D và hình ảnh từ phổ của các loại nam châm và dòng điện.",
-         "en": "Search for and filter 3D simulations and pictures of the field patterns of magnets and currents."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Dùng phần mềm đồ hoạ vẽ sơ đồ đường sức từ, biểu diễn hướng của từ trường tại các điểm.",
-         "en": "Use graphics software to draw field-line diagrams and show the field direction at some points."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ cộng tác trực tuyến để nhóm cùng làm báo cáo thí nghiệm từ phổ bằng mạt sắt.",
-         "en": "Suggest online tools so your group can write the iron-filing experiment report together."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: ở nhà, học sinh tìm 1 hình ảnh từ phổ và 1 thông tin về từ trường Trái Đất. Minh chứng: phiếu ghi địa chỉ trang, mô tả đường sức từ.",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1897,7 +1877,7 @@ window.BAI_GIANG = {
      "bị nhiễm từ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, giao nhiệm vụ bằng phiếu học tập. — Thí nghiệm theo yêu cầu cần đạt của Phụ lục I và Thí nghiệm 1 SGK (Hình 14.4a–c: một nam châm thẳng, hai cực khác tên, hai cực cùng tên; Hình 14.5: nam châm chữ U). SGK dùng hộp nhựa nắp trong chứa dầu và mạt sắt – nếu trường có bộ này thì dùng thay tấm nhựa (không phải thu gom mạt sắt). Hai câu hỏi cuối trong hoiGV là câu hỏi của SGK. Thí nghiệm với dòng điện xem video ở slide 14. Mẹo: cho mạt sắt vào lọ có nắp rắc (lọ tiêu), hoặc để mạt sắt trong túi nhựa phẳng để không phải thu gom. Mỗi nhóm chụp ảnh từ phổ để dùng cho báo cáo (năng lực số 2.4.NC1a) và hoạt động AI (slide 16). Ghi kết quả trung thực, không lấy ảnh trên mạng thay ảnh của nhóm."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, giao nhiệm vụ bằng phiếu học tập. — Thí nghiệm theo yêu cầu cần đạt của Phụ lục I và Thí nghiệm 1 SGK (Hình 14.4a–c: một nam châm thẳng, hai cực khác tên, hai cực cùng tên; Hình 14.5: nam châm chữ U). SGK dùng hộp nhựa nắp trong chứa dầu và mạt sắt – nếu trường có bộ này thì dùng thay tấm nhựa (không phải thu gom mạt sắt). Hai câu hỏi cuối trong hoiGV là câu hỏi của SGK. Thí nghiệm với dòng điện xem video ở slide 14. Mẹo: cho mạt sắt vào lọ có nắp rắc (lọ tiêu), hoặc để mạt sắt trong túi nhựa phẳng để không phải thu gom. Mỗi nhóm chụp ảnh từ phổ để dùng cho báo cáo (năng lực số 1.1.NC1a) và hoạt động AI (slide 16). Ghi kết quả trung thực, không lấy ảnh trên mạng thay ảnh của nhóm."
   },
   {
    "phut": 4,
@@ -2487,16 +2467,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 – Tìm kiếm (1.1.NC1b):** dùng từ khoá tiếng Anh “bar magnet field lines simulation”, “solenoid magnetic field 3D”, “magnets and electromagnets simulation”. Lọc: ưu tiên trang của trường đại học, tổ chức giáo dục (ví dụ mô phỏng PhET của Đại học Colorado); so với SGK; tránh trang đòi cài ứng dụng lạ.",
-       "en": "**Step 1 – Search (1.1.NC1b):** use English keywords “bar magnet field lines simulation”, “solenoid magnetic field 3D”, “magnets and electromagnets simulation”. Filter: choose university or education sites (e.g. PhET simulations from the University of Colorado); compare with the textbook; avoid sites that ask you to install strange apps."
+       "vi": "**Bước 1 – Tìm kiếm:** dùng từ khoá tiếng Anh “bar magnet field lines simulation”, “solenoid magnetic field 3D”, “magnets and electromagnets simulation”. Lọc: ưu tiên trang của trường đại học, tổ chức giáo dục (ví dụ mô phỏng PhET của Đại học Colorado); so với SGK; tránh trang đòi cài ứng dụng lạ.",
+       "en": "**Step 1 – Search:** use English keywords “bar magnet field lines simulation”, “solenoid magnetic field 3D”, “magnets and electromagnets simulation”. Filter: choose university or education sites (e.g. PhET simulations from the University of Colorado); compare with the textbook; avoid sites that ask you to install strange apps."
       },
       {
-       "vi": "**Bước 2 – Vẽ sơ đồ (3.1.NC1a):** dùng phần mềm đồ hoạ (hình vẽ trong phần mềm trình chiếu, GeoGebra…) vẽ đường sức từ của nam châm thẳng hoặc ống dây: có mũi tên chỉ chiều, chỗ mau – chỗ thưa; vẽ kim nam châm thử tại ba điểm A, B, C chỉ đúng hướng của từ trường.",
-       "en": "**Step 2 – Draw (3.1.NC1a):** use graphics software (shapes in presentation software, GeoGebra…) to draw the field lines of a bar magnet or a solenoid: arrows for direction, close and far-apart lines; draw a test needle at three points A, B, C pointing along the field."
+       "vi": "**Bước 2 – Vẽ sơ đồ:** dùng phần mềm đồ hoạ (hình vẽ trong phần mềm trình chiếu, GeoGebra…) vẽ đường sức từ của nam châm thẳng hoặc ống dây: có mũi tên chỉ chiều, chỗ mau – chỗ thưa; vẽ kim nam châm thử tại ba điểm A, B, C chỉ đúng hướng của từ trường.",
+       "en": "**Step 2 – Draw:** use graphics software (shapes in presentation software, GeoGebra…) to draw the field lines of a bar magnet or a solenoid: arrows for direction, close and far-apart lines; draw a test needle at three points A, B, C pointing along the field."
       },
       {
-       "vi": "**Bước 3 – Cộng tác (2.4.NC1a):** nhóm đề xuất một công cụ cộng tác trực tuyến (tài liệu hoặc bài trình chiếu dùng chung, bảng ghi chú chung) để làm báo cáo thí nghiệm từ phổ: ảnh chụp mạt sắt của nhóm + sơ đồ vẽ + nhận xét. Phân công rõ, mỗi bạn ghi tên phần mình làm.",
-       "en": "**Step 3 – Collaborate (2.4.NC1a):** your group suggests an online tool (a shared document or slides, a shared notice board) for the field-pattern report: your iron-filing photo + your diagram + comments. Share the work and write your name on your part."
+       "vi": "**Bước 3 – Cộng tác:** nhóm đề xuất một công cụ cộng tác trực tuyến (tài liệu hoặc bài trình chiếu dùng chung, bảng ghi chú chung) để làm báo cáo thí nghiệm từ phổ: ảnh chụp mạt sắt của nhóm + sơ đồ vẽ + nhận xét. Phân công rõ, mỗi bạn ghi tên phần mình làm.",
+       "en": "**Step 3 – Collaborate:** your group suggests an online tool (a shared document or slides, a shared notice board) for the field-pattern report: your iron-filing photo + your diagram + comments. Share the work and write your name on your part."
       }
      ],
      "so": true
@@ -2566,7 +2546,7 @@ window.BAI_GIANG = {
      "cộng tác"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.1.NC1b, 3.1.NC1a, 2.4.NC1a (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1). Ở lớp làm bước 1 và phân công bước 3 (khoảng 7 phút); bước 2 và báo cáo hoàn thành ở nhà (slide 23). Mô phỏng PhET ở slide 14 là một ví dụ nguồn đáng tin cậy để học sinh so sánh. Nhắc trung thực: ảnh từ phổ phải là ảnh nhóm tự chụp."
+   "meo": "Hoạt động cho năng lực số 1.1.NC1a (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đây chính là kĩ năng 1.1). Ở lớp làm bước 1 và phân công bước 3 (khoảng 7 phút); bước 2 và báo cáo hoàn thành ở nhà (slide 23). Mô phỏng PhET ở slide 14 là một ví dụ nguồn đáng tin cậy để học sinh so sánh. Nhắc trung thực: ảnh từ phổ phải là ảnh nhóm tự chụp."
   },
   {
    "phut": 5,
@@ -3370,8 +3350,8 @@ window.BAI_GIANG = {
        "en": "Review the lesson; do the workbook exercises and the Lesson 14 practice test on the website."
       },
       {
-       "vi": "**Báo cáo nhóm (2.4.NC1a, 3.1.NC1a):** trên tài liệu dùng chung, nộp ảnh từ phổ mạt sắt của nhóm, sơ đồ đường sức vẽ bằng phần mềm (có kim nam châm thử tại 3 điểm), nhận xét so với mô phỏng. Ghi rõ ai làm phần nào; nếu dùng AI, ghi rõ AI giúp phần nào và em đã kiểm tra lại thế nào.",
-       "en": "**Group report (2.4.NC1a, 3.1.NC1a):** in a shared document, hand in your iron-filing photo, a field-line diagram drawn with software (with test needles at 3 points), and a comparison with a simulation. Write who did each part; if you used AI, say what it did and how you checked it."
+       "vi": "**Báo cáo nhóm:** trên tài liệu dùng chung, nộp ảnh từ phổ mạt sắt của nhóm, sơ đồ đường sức vẽ bằng phần mềm (có kim nam châm thử tại 3 điểm), nhận xét so với mô phỏng. Ghi rõ ai làm phần nào; nếu dùng AI, ghi rõ AI giúp phần nào và em đã kiểm tra lại thế nào.",
+       "en": "**Group report:** in a shared document, hand in your iron-filing photo, a field-line diagram drawn with software (with test needles at 3 points), and a comparison with a simulation. Write who did each part; if you used AI, say what it did and how you checked it."
       },
       {
        "vi": "Chuẩn bị Bài 15. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ: ôn quy tắc nắm tay phải.",
@@ -3416,7 +3396,7 @@ window.BAI_GIANG = {
      "báo cáo"
     ]
    ],
-   "meo": "Sản phẩm đáp ứng năng lực số 2.4.NC1a, 3.1.NC1a (Phụ lục I/III). Tiêu chí gợi ý: ảnh thật của nhóm (2 điểm), sơ đồ đúng tính chất đường sức (4 điểm), so sánh với mô phỏng (2 điểm), phân công và ghi nguồn rõ ràng (2 điểm)."
+   "meo": "Sản phẩm đáp ứng năng lực số 1.1.NC1a (Phụ lục I/III). Tiêu chí gợi ý: ảnh thật của nhóm (2 điểm), sơ đồ đúng tính chất đường sức (4 điểm), so sánh với mô phỏng (2 điểm), phân công và ghi nguồn rõ ràng (2 điểm)."
   },
   {
    "tieu": {

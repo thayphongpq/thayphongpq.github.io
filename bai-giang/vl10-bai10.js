@@ -641,7 +641,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: A–B–C–D answer cards (quick response), pair cross-checking."
     },
     "mucTieu": {
-     "vi": "Vận hành an toàn thiết bị đo (4.1.NC1a); tổ chức bảng số liệu, tính g trung bình và sai số (1.3.NC1a); phân biệt mô hình rơi tự do với thực tế có lực cản, hiểu cách AI phân tích video, trung thực với số liệu (5.3.NC1a, NLc, NLb). Vận dụng định nghĩa, công thức rơi tự do và đặc điểm của g vào câu hỏi ngắn; luyện nói thuật ngữ tiếng Anh.",
+     "vi": "Vận hành an toàn thiết bị đo; tổ chức bảng số liệu, tính g trung bình và sai số; phân biệt mô hình rơi tự do với thực tế có lực cản, hiểu cách AI phân tích video, trung thực với số liệu (NLc, NLb). Vận dụng định nghĩa, công thức rơi tự do và đặc điểm của g vào câu hỏi ngắn; luyện nói thuật ngữ tiếng Anh.",
      "en": "Use the measuring devices safely; organise data, find mean g and its error; compare the free-fall model with reality; understand AI video analysis; be honest with data. Use the definition, the equations and facts about g in short questions; practise the English terms."
     },
     "noiDung": {
@@ -966,32 +966,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "4.1.NC1a",
-         "en": "4.1.NC1a"
+         "vi": "1.2.NC1a",
+         "en": "1.2.NC1a"
         },
         {
-         "vi": "Bảo vệ thiết bị: vận hành an toàn nam châm điện, hộp công tắc, đồng hồ đo thời gian hiện số.",
-         "en": "Protect devices: use the electromagnet, the switch box and the digital timer safely."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Quản lí dữ liệu: tổ chức bảng số liệu quãng đường – thời gian rơi, tính giá trị trung bình của g.",
-         "en": "Manage data: organise a table of falling distance and time; calculate the mean value of g."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Sáng tạo với công nghệ số: dùng mô phỏng hoặc video quay chậm minh hoạ sự khác nhau giữa rơi tự do và rơi có lực cản.",
-         "en": "Be creative with technology: use a simulation or a slow-motion video to show free fall and falling with air resistance."
+         "vi": "Thực hiện đánh giá được độ tin cậy của các nguồn dữ liệu, thông tin và nội dung số. Cụ thể trong bài: HS tìm 2 video về rơi tự do, đánh giá độ tin cậy theo tác giả, nguồn đăng, nội dung có đúng kiến thức không (Hoạt động 4, làm tại nhà). Minh chứng: phiếu đánh giá nguồn.",
+         "en": "Evaluate how reliable sources of data, information and digital content are."
         }
        ],
        [
@@ -1062,7 +1042,7 @@ window.BAI_GIANG = {
      "quay chậm"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 8 (mô phỏng, video – 5.3.NC1a), slide 12 (đo g, bảng số liệu, an toàn thiết bị) và slide 13 (mô hình lực cản, AI phân tích video)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 8 (mô phỏng, video – 1.2.NC1a), slide 12 (đo g, bảng số liệu, an toàn thiết bị) và slide 13 (mô hình lực cản, AI phân tích video)."
   },
   {
    "phut": 4,
@@ -1760,7 +1740,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm, đặt ngay sau phần ống Newton (SGK: sự rơi trong không khí và trong chân không; Phụ lục I: “qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”; năng lực số 5.3.NC1a – dùng mô phỏng, video). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc mở mô phỏng PhET. Không có mạng: dùng hình ống Newton (slide 7) và thí nghiệm tờ giấy (slide 6). Video quay tại buồng chân không của NASA (Mỹ). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm, đặt ngay sau phần ống Newton (SGK: sự rơi trong không khí và trong chân không, Phụ lục I: “qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”, năng lực số 1.2.NC1a – dùng mô phỏng, video). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc mở mô phỏng PhET. Không có mạng: dùng hình ống Newton (slide 7) và thí nghiệm tờ giấy (slide 6). Video quay tại buồng chân không của NASA (Mỹ). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -2112,8 +2092,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "**An toàn thiết bị [4.1.NC1a]:** kiểm tra điện áp nguồn, cắm đúng cổng; không để bi rơi trúng cổng quang; tắt nguồn nam châm khi không dùng.",
-          "en": "**Device safety [4.1.NC1a]:** check the supply voltage and plug into the right socket; do not let the ball hit the light gate; switch off the magnet when not in use."
+          "vi": "**An toàn thiết bị:** kiểm tra điện áp nguồn, cắm đúng cổng; không để bi rơi trúng cổng quang; tắt nguồn nam châm khi không dùng.",
+          "en": "**Device safety:** check the supply voltage and plug into the right socket; do not let the ball hit the light gate; switch off the magnet when not in use."
          }
         ]
        }
@@ -2241,8 +2221,8 @@ window.BAI_GIANG = {
        },
        {
         "p": {
-         "vi": "Δs tăng đều thêm khoảng 0,1 m (≈ g·τ² = 9,8·0,1² = 0,098 m) → **nhanh dần đều**. **Bảng tính [1.3.NC1a]:** D2 `=2*B2/A2^2`; trung bình `=AVERAGE(D2:D6)` ≈ **9,82 m/s²**; sai số tuyệt đối trung bình Δg ≈ 0,014 ≈ 0,01 m/s² → **g = 9,82 ± 0,01 m/s²**.",
-         "en": "Δs grows by about 0.1 m each time (≈ g·τ² = 9.8 × 0.1² = 0.098 m) → **uniformly accelerated**. **Spreadsheet [1.3.NC1a]:** D2 `=2*B2/A2^2`; mean `=AVERAGE(D2:D6)` ≈ **9.82 m/s²**; mean absolute error Δg ≈ 0.014 ≈ 0.01 m/s² → **g = 9.82 ± 0.01 m/s²**."
+         "vi": "Δs tăng đều thêm khoảng 0,1 m (≈ g·τ² = 9,8·0,1² = 0,098 m) → **nhanh dần đều**. **Bảng tính:** D2 `=2*B2/A2^2`; trung bình `=AVERAGE(D2:D6)` ≈ **9,82 m/s²**; sai số tuyệt đối trung bình Δg ≈ 0,014 ≈ 0,01 m/s² → **g = 9,82 ± 0,01 m/s²**.",
+         "en": "Δs grows by about 0.1 m each time (≈ g·τ² = 9.8 × 0.1² = 0.098 m) → **uniformly accelerated**. **Spreadsheet:** D2 `=2*B2/A2^2`; mean `=AVERAGE(D2:D6)` ≈ **9.82 m/s²**; mean absolute error Δg ≈ 0.014 ≈ 0.01 m/s² → **g = 9.82 ± 0.01 m/s²**."
         }
        }
       ]
@@ -2311,7 +2291,7 @@ window.BAI_GIANG = {
      "sai số tuyệt đối"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: thẻ A, B, C, D (trả lời nhanh), cặp đôi kiểm tra chéo. — Theo Phụ lục I (“tính g và xác định sai số từ số liệu thực nghiệm”) và năng lực số 4.1.NC1a, 1.3.NC1a. Số liệu: Bảng 10.1 SGK (Câu hỏi 2 mục II: chứng tỏ rơi tự do nhanh dần đều, tính gia tốc) – đối chiếu lời giải SGK trên loigiaihay.com (13/12/2026). Đã tính lại: 2·0,049/0,01 = 9,80; 2·0,197/0,04 = 9,85; 2·0,441/0,09 = 9,80; 2·0,785/0,16 = 9,8125; 2·1,227/0,25 = 9,816; trung bình 9,816 ≈ 9,82; Δg trung bình (0,016 + 0,034 + 0,016 + 0,003 + 0,000)/5 ≈ 0,014 ≈ 0,01 m/s². Δs: 0,049; 0,148; 0,244; 0,344; 0,442 (hiệu 0,099; 0,096; 0,100; 0,098). Sơ đồ bộ đo g là minh hoạ thiết bị (Bài 11 thực hành đo thật). Thiếu giờ: chỉ tính g ở 2 hàng đầu (SGK) rồi giao phần bảng tính về nhà."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: thẻ A, B, C, D (trả lời nhanh), cặp đôi kiểm tra chéo. — Theo Phụ lục I (“tính g và xác định sai số từ số liệu thực nghiệm”) và năng lực số 1.2.NC1a. Số liệu: Bảng 10.1 SGK (Câu hỏi 2 mục II: chứng tỏ rơi tự do nhanh dần đều, tính gia tốc) – đối chiếu lời giải SGK trên loigiaihay.com (13/12/2026). Đã tính lại: 2·0,049/0,01 = 9,80; 2·0,197/0,04 = 9,85; 2·0,441/0,09 = 9,80; 2·0,785/0,16 = 9,8125; 2·1,227/0,25 = 9,816; trung bình 9,816 ≈ 9,82; Δg trung bình (0,016 + 0,034 + 0,016 + 0,003 + 0,000)/5 ≈ 0,014 ≈ 0,01 m/s². Δs: 0,049; 0,148; 0,244; 0,344; 0,442 (hiệu 0,099; 0,096; 0,100; 0,098). Sơ đồ bộ đo g là minh hoạ thiết bị (Bài 11 thực hành đo thật). Thiếu giờ: chỉ tính g ở 2 hàng đầu (SGK) rồi giao phần bảng tính về nhà."
   },
   {
    "phut": 3,
@@ -2346,8 +2326,8 @@ window.BAI_GIANG = {
           "en": "**AI video analysis [NLc]:** split the video into frames → find the object's position (pixels) → change to metres with a reference ruler → plot s against t → fit s = ½gt² to find g. If the data move away from the theory → there is air resistance."
          },
          {
-          "vi": "**Mô phỏng [5.3.NC1a]:** đổi hình dạng vật (bi sắt, quả cầu lông, tờ giấy) → so sánh với đường rơi tự do.",
-          "en": "**Simulation [5.3.NC1a]:** change the object (iron ball, shuttlecock, sheet of paper) → compare with the free-fall line."
+          "vi": "**Mô phỏng:** đổi hình dạng vật (bi sắt, quả cầu lông, tờ giấy) → so sánh với đường rơi tự do.",
+          "en": "**Simulation:** change the object (iron ball, shuttlecock, sheet of paper) → compare with the free-fall line."
          },
          {
           "vi": "**Trung thực [NLb]:** báo cáo đúng g đo được (kể cả khi “xấu”), ghi rõ phần nào do AI tính.",
@@ -2436,7 +2416,7 @@ window.BAI_GIANG = {
      "trung thực"
     ]
    ],
-   "meo": "Theo mục tiêu tích hợp AI (phân tích khác biệt lí thuyết – thực tế) và khung 3439 NLc, NLb; năng lực số 5.3.NC1a (Phụ lục I/III). Đồ thị là MÔ HÌNH MINH HOẠ a = g − k·v², k = 0,1 m⁻¹ (vận tốc giới hạn √(g/k) ≈ 9,9 m/s; tại 1 s: 7,5 m/s; 2 s: 9,5 m/s; 3 s: 9,85 m/s – đã tính lại). Có máy tính: dùng phần mềm phân tích video (ví dụ Tracker – có chế độ tự bám vật) với video điện thoại quay chậm; không có máy: chỉ phân tích đồ thị. Giá trị 9,1 m/s² ở câu hỏi là ví dụ."
+   "meo": "Theo mục tiêu tích hợp AI (phân tích khác biệt lí thuyết – thực tế) và khung 3439 NLc, NLb; năng lực số 1.2.NC1a (Phụ lục I/III). Đồ thị là MÔ HÌNH MINH HOẠ a = g − k·v², k = 0,1 m⁻¹ (vận tốc giới hạn √(g/k) ≈ 9,9 m/s; tại 1 s: 7,5 m/s; 2 s: 9,5 m/s; 3 s: 9,85 m/s – đã tính lại). Có máy tính: dùng phần mềm phân tích video (ví dụ Tracker – có chế độ tự bám vật) với video điện thoại quay chậm; không có máy: chỉ phân tích đồ thị. Giá trị 9,1 m/s² ở câu hỏi là ví dụ."
   },
   {
    "phut": 3,

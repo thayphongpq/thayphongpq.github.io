@@ -750,7 +750,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tổ chức số liệu đo vào bảng tính, vẽ đồ thị d–t, tìm vận tốc (1.3.NC1b, 3.2.NC1a, 5.1.NC1b); đánh giá độ chính xác câu trả lời của AI, mô tả hệ thống đo tốc độ tự động (NLc, NLd). Vận dụng công thức tốc độ, vận tốc, cộng vận tốc vào bài tập; củng cố từ vựng tiếng Anh.",
+     "vi": "Tổ chức số liệu đo vào bảng tính, vẽ đồ thị d–t, tìm vận tốc (1.3.NC1b); đánh giá độ chính xác câu trả lời của AI, mô tả hệ thống đo tốc độ tự động (NLc, NLd). Vận dụng công thức tốc độ, vận tốc, cộng vận tốc vào bài tập; củng cố từ vựng tiếng Anh.",
      "en": "Put data in a spreadsheet, draw a d–t graph, find velocity; judge an AI answer; describe an automatic speed-measuring system. Use the speed, velocity and addition formulas in problems; practise the English words."
     },
     "noiDung": {
@@ -1108,28 +1108,8 @@ window.BAI_GIANG = {
          "en": "1.3.NC1b"
         },
         {
-         "vi": "Quản lí dữ liệu: sắp xếp số liệu tốc độ, vận tốc đo được vào bảng tính có cấu trúc.",
-         "en": "Manage data: organise measured speed and velocity data in a structured spreadsheet."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Tích hợp nội dung số: đưa số liệu đo vào đồ thị độ dịch chuyển – thời gian, rút ra tính chất chuyển động.",
-         "en": "Integrate digital content: put measured data into a displacement–time graph and find out how the object moves."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1b",
-         "en": "5.1.NC1b"
-        },
-        {
-         "vi": "Giải quyết vấn đề kĩ thuật: xử lí sự cố khi dùng phần mềm phân tích video hoặc cảm biến đo tốc độ.",
-         "en": "Solve technical problems: fix problems with video analysis software or speed sensors."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS nhập dữ liệu chuyển động do GV cung cấp vào bảng tính, dùng công thức tính tốc độ trung bình, sắp xếp và nhận xét (Hoạt động 4, làm tại nhà). Minh chứng: tệp bảng tính (hoặc bản in) có công thức và nhận xét.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -3598,12 +3578,12 @@ window.BAI_GIANG = {
           "en": "Play the video frame by frame (or use video analysis software such as Tracker). Write the time t at each mark. Type t (s) and d (m) into a spreadsheet. **[1.3.NC1b]**"
          },
          {
-          "vi": "Vẽ biểu đồ phân tán d theo t, thêm đường xu hướng tuyến tính; hệ số góc = vận tốc, ví dụ `=SLOPE(B2:B7, A2:A7)` (máy cài tiếng Việt dùng dấu ;). **[3.2.NC1a]**",
-          "en": "Draw a scatter chart of d against t and add a linear trendline. The slope is the velocity, for example `=SLOPE(B2:B7, A2:A7)`. **[3.2.NC1a]**"
+          "vi": "Vẽ biểu đồ phân tán d theo t, thêm đường xu hướng tuyến tính; hệ số góc = vận tốc, ví dụ `=SLOPE(B2:B7, A2:A7)` (máy cài tiếng Việt dùng dấu;). ****",
+          "en": "Draw a scatter chart of d against t and add a linear trendline. The slope is the velocity, for example `=SLOPE(B2:B7, A2:A7)`. ****"
          },
          {
-          "vi": "Gặp sự cố? Video nhoè → thêm ánh sáng, quay 60 khung hình/s; hình rung → kê điện thoại cố định; phần mềm không mở được video → đổi sang MP4 hoặc dùng đồng hồ bấm giây. **[5.1.NC1b]**",
-          "en": "Problems? Blurry video → more light, film at 60 frames per second. Shaky video → keep the phone still. The software cannot open the video → change it to MP4, or use a stopwatch. **[5.1.NC1b]**"
+          "vi": "Gặp sự cố? Video nhoè → thêm ánh sáng, quay 60 khung hình/s; hình rung → kê điện thoại cố định; phần mềm không mở được video → đổi sang MP4 hoặc dùng đồng hồ bấm giây. ****",
+          "en": "Problems? Blurry video → more light, film at 60 frames per second. Shaky video → keep the phone still. The software cannot open the video → change it to MP4, or use a stopwatch. ****"
          }
         ],
         "so": true
@@ -3754,7 +3734,7 @@ window.BAI_GIANG = {
      "đồng hồ bấm giây"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1b, 3.2.NC1a, 5.1.NC1b) và yêu cầu “tự xác định được tốc độ chuyển động của bản thân”. Không có mạng/máy tính: dùng đồng hồ bấm giây đo thời gian qua 5 vạch, vẽ đồ thị trên giấy kẻ ô, tính độ dốc bằng máy tính cầm tay. Nếu thiếu giờ: làm mẫu 3 phút trên lớp với số liệu mẫu, giao nhóm làm ở nhà, nộp tệp bảng tính + ảnh đồ thị. Số liệu mẫu đã tính lại: hồi quy tuyến tính cho hệ số góc 1,3629 m/s. Hàm SLOPE có trong Excel và Google Trang tính (SLOPE(dữ liệu y, dữ liệu x))."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.3.NC1b) và yêu cầu “tự xác định được tốc độ chuyển động của bản thân”. Không có mạng/máy tính: dùng đồng hồ bấm giây đo thời gian qua 5 vạch, vẽ đồ thị trên giấy kẻ ô, tính độ dốc bằng máy tính cầm tay. Nếu thiếu giờ: làm mẫu 3 phút trên lớp với số liệu mẫu, giao nhóm làm ở nhà, nộp tệp bảng tính + ảnh đồ thị. Số liệu mẫu đã tính lại: hồi quy tuyến tính cho hệ số góc 1,3629 m/s. Hàm SLOPE có trong Excel và Google Trang tính (SLOPE(dữ liệu y, dữ liệu x))."
   },
   {
    "phut": 5,

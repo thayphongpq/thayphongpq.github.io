@@ -74,8 +74,8 @@ window.BAI_GIANG = {
   },
   "clil": {
    "mucDo": {
-    "vi": "Mức 2: dùng bảng từ vựng (slide 4) và một phần phiếu bài tập tiếng Anh; lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – nhóm làm infographic tiếng Anh “Energy in SHM” (năng lực số 3.1.NC1a) và trình bày 2 phút. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
-    "en": "Level 2: the vocabulary list (slide 4) and part of the English worksheet, with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – groups make an English infographic “Energy in SHM” (digital skill 3.1.NC1a) and give a 2-minute talk. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan."
+    "vi": "Mức 2: dùng bảng từ vựng (slide 4) và một phần phiếu bài tập tiếng Anh; lời giảng song ngữ. Lớp mới làm quen: Mức 1 – chỉ bảng từ và vài câu hỏi tiếng Anh. Lớp khá: Mức 3 – nhóm làm infographic tiếng Anh “Energy in SHM” (năng lực số 1.1.NC1b) và trình bày 2 phút. Lớp chuyên sâu: Mức 4 – dạy toàn bộ bằng tiếng Anh theo cột en của kế hoạch này.",
+    "en": "Level 2: the vocabulary list (slide 4) and part of the English worksheet, with bilingual teacher talk. New classes: Level 1 – only the vocabulary list and a few English questions. Stronger classes: Level 3 – groups make an English infographic “Energy in SHM” (digital skill 1.1.NC1b) and give a 2-minute talk. Advanced classes: Level 4 – teach the whole lesson in English, following the English column of this plan."
    },
    "nguonTu": "Từ khoá, nghĩa và câu ví dụ theo bảng từ vựng Lesson 5, tài liệu dạy học Vật lí bằng tiếng Anh của Bộ GD&ĐT (Tập 2 – Lớp 11), để cả tổ dùng thống nhất.",
    "tuVung": [
@@ -392,8 +392,8 @@ window.BAI_GIANG = {
      "en": "Recall kinetic, potential and mechanical energy (grade 10); predict the energy transfer in SHM; meet the key words, objectives, digital skills and AI goals."
     },
     "noiDung": {
-     "vi": "Mục tiêu (yêu cầu cần đạt); năng lực số 1.2.NC1a, 3.2.NC1a, 3.1.NC1a; AI NLc, NLd; bảng 8 từ vựng của Bộ; câu hỏi mở đầu SGK tr.19 (xích đu, con lắc); ô chữ 6 hàng, từ khoá ENERGY.",
-     "en": "Objectives; digital skills 1.2.NC1a, 3.2.NC1a, 3.1.NC1a; AI goals NLc, NLd; the 8-word vocabulary list; the opening question on page 19 (swing, pendulum); a 6-row crossword with the keyword ENERGY."
+     "vi": "Mục tiêu (yêu cầu cần đạt); năng lực số 1.1.NC1b; AI NLc, NLd; bảng 8 từ vựng của Bộ; câu hỏi mở đầu SGK tr.19 (xích đu, con lắc); ô chữ 6 hàng, từ khoá ENERGY.",
+     "en": "Objectives; digital skills 1.1.NC1b; AI goals NLc, NLd; the 8-word vocabulary list; the opening question on page 19 (swing, pendulum); a 6-row crossword with the keyword ENERGY."
     },
     "sanPham": {
      "vi": "Dự đoán “ở biên: thế năng lớn nhất, ở VTCB: động năng lớn nhất”; từ khoá ENERGY.",
@@ -602,8 +602,8 @@ window.BAI_GIANG = {
      "en": "Reading graphs; comparing two pendulums in a table"
     },
     "mucTieu": {
-     "vi": "Nêu được cơ năng được bảo toàn W = ½mω²A²; phân tích sự chuyển hoá Wđ ↔ Wt theo li độ và theo thời gian (chu kì T/2). Quan sát sự chuyển hoá năng lượng trên mô phỏng; viết được Wt, W, ω, T của con lắc lò xo và con lắc đơn (góc nhỏ); đo chu kì con lắc lò xo, so sánh với công thức. Tích hợp dữ liệu Wt, Wđ vào biểu đồ số (3.2.NC1a); đánh giá độ tin cậy của dữ liệu mô phỏng (1.2.NC1a); mô tả quy trình x, v → mô hình năng lượng → đồ thị và kiểm thử tham số (NLc, NLd).",
-     "en": "State that W = ½mω²A² is conserved; analyse the transfer between Wd and Wt against displacement and time (period T/2). Watch the energy transfer in a simulation; write Wt, W, ω and T for a spring–mass system and a simple pendulum (small angles); measure the period of a spring–mass system and compare it with the formula. Put Wt and Wd data into a digital chart (3.2.NC1a); judge how reliable simulation data are (1.2.NC1a); describe the process x, v → energy model → graph and test parameters (NLc, NLd)."
+     "vi": "Nêu được cơ năng được bảo toàn W = ½mω²A²; phân tích sự chuyển hoá Wđ ↔ Wt theo li độ và theo thời gian (chu kì T/2). Quan sát sự chuyển hoá năng lượng trên mô phỏng; viết được Wt, W, ω, T của con lắc lò xo và con lắc đơn (góc nhỏ); đo chu kì con lắc lò xo, so sánh với công thức. Tích hợp dữ liệu Wt, Wđ vào biểu đồ số; đánh giá độ tin cậy của dữ liệu mô phỏng; mô tả quy trình x, v → mô hình năng lượng → đồ thị và kiểm thử tham số (NLc, NLd).",
+     "en": "State that W = ½mω²A² is conserved; analyse the transfer between Wd and Wt against displacement and time (period T/2). Watch the energy transfer in a simulation; write Wt, W, ω and T for a spring–mass system and a simple pendulum (small angles); measure the period of a spring–mass system and compare it with the formula. Put Wt and Wd data into a digital chart; judge how reliable simulation data are; describe the process x, v → energy model → graph and test parameters (NLc, NLd)."
     },
     "noiDung": {
      "vi": "Công thức (5.3); câu hỏi 1 (Hình 5.3), câu hỏi 2 (Hình 5.4): các khoảng 0 → T/4 → T/2 → 3T/4 → T; giá trị tại t = 0, T/8, T/4, 3T/8. PhET Masses and Springs (Energy), Pendulum Lab (Energy); (5.4) Wt = ½kx², ω = √(k/m), T = 2π√(m/k) (5.5), W = ½kA²; (5.6) Wt = mgl(1 − cos α), (5.7) Wt ≈ ½(mg/l)s², T = 2π√(l/g) (5.8). Bảng x = 0…5 cm (k = 100 N/m, A = 5 cm): Wt, Wđ, W; vẽ biểu đồ (bảng tính hoặc giấy); câu hỏi kiểm thử: A tăng 2 lần → W?",
@@ -778,8 +778,8 @@ window.BAI_GIANG = {
      "en": "Analyse the transfer between kinetic and potential energy in everyday examples; review the key words; sum up the lesson."
     },
     "noiDung": {
-     "vi": "Xích đu, đồng hồ quả lắc, con lắc lò xo giảm xóc; ghép thẻ 10 cặp; ghi nhớ; nhiệm vụ về nhà (Vận dụng 3 dựng lại, infographic 3.1.NC1a).",
-     "en": "Swings, pendulum clocks, suspension springs; a 10-pair matching game; summary; homework (rebuilt problem 3, infographic 3.1.NC1a)."
+     "vi": "Xích đu, đồng hồ quả lắc, con lắc lò xo giảm xóc; ghép thẻ 10 cặp; ghi nhớ; nhiệm vụ về nhà (Vận dụng 3 dựng lại, infographic 1.1.NC1b).",
+     "en": "Swings, pendulum clocks, suspension springs; a 10-pair matching game; summary; homework (rebuilt problem 3, infographic 1.1.NC1b)."
     },
     "sanPham": {
      "vi": "Phần trình bày 1 phút; kết quả ghép thẻ; phiếu ra lớp.",
@@ -1009,32 +1009,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1a",
-         "en": "1.2.NC1a"
+         "vi": "1.1.NC1b",
+         "en": "1.1.NC1b"
         },
         {
-         "vi": "Đánh giá độ tin cậy của số liệu năng lượng từ thí nghiệm ảo so với lí thuyết bảo toàn cơ năng.",
-         "en": "Judge how reliable the energy data from a virtual lab are, compared with the theory of energy conservation."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Đưa số liệu động năng, thế năng vào biểu đồ số để minh hoạ sự chuyển hoá qua lại.",
-         "en": "Put kinetic and potential energy data into a digital chart to show how they change into each other."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo slide hoặc infographic mô tả sự biến đổi năng lượng của hệ dao động theo thời gian.",
-         "en": "Make slides or an infographic showing how the energy of an oscillator changes with time."
+         "vi": "Áp dụng được kĩ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: HS dùng ít nhất 2 cách tìm (từ khoá cụ thể, thêm từ khoá, đặt cụm từ trong ngoặc kép, lọc theo thời gian) để tìm được 2 nguồn về chuyển hoá năng lượng trong các hệ dao động và ghi lại từ khoá nào cho kết quả tốt hơn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -1101,7 +1081,7 @@ window.BAI_GIANG = {
      "tham số"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số, mục tiêu AI và khung 3439 (NLc, NLd) của Bài 5 trong Phụ lục III. Hoạt động cụ thể: slide 11 (thí nghiệm ảo – 1.2.NC1a, NLd) và slide 14 (bảng tính, biểu đồ – 3.2.NC1a, NLc; làm được không cần mạng); 3.1.NC1a ở nhiệm vụ về nhà (infographic)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số, mục tiêu AI và khung 3439 (NLc, NLd) của Bài 5 trong Phụ lục III. Hoạt động cụ thể: slide 11 (thí nghiệm ảo – 1.1.NC1b, NLd) và slide 14 (bảng tính, biểu đồ – 1.1.NC1b, NLc, làm được không cần mạng); 1.1.NC1b ở nhiệm vụ về nhà (infographic)."
   },
   {
    "phut": 4,
@@ -2098,8 +2078,8 @@ window.BAI_GIANG = {
            "en": "Notice: at the highest point the potential energy is maximum and the kinetic energy is zero; at the lowest point it is the opposite."
           },
           {
-           "vi": "Đánh giá độ tin cậy (1.2.NC1a): cột tổng có thật sự không đổi? So sánh với W = mgl(1 − cos α₀).",
-           "en": "Judge the reliability (1.2.NC1a): does the total bar really stay constant? Compare it with W = mgl(1 − cos α₀)."
+           "vi": "Đánh giá độ tin cậy: cột tổng có thật sự không đổi? So sánh với W = mgl(1 − cos α₀).",
+           "en": "Judge the reliability: does the total bar really stay constant? Compare it with W = mgl(1 − cos α₀)."
           }
          ]
         }
@@ -2175,7 +2155,7 @@ window.BAI_GIANG = {
      "tổng"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu thí nghiệm (14/12/2026): PPT của thầy có câu “Từ thí nghiệm mô phỏng và đồ thị Hình 5.1…” nhưng không kèm mô phỏng. Hai mô phỏng PhET miễn phí, cần mạng (“▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”). Gắn năng lực số 1.2.NC1a (đánh giá dữ liệu mô phỏng so với lí thuyết) và AI – NLd (kiểm thử, điều chỉnh tham số). Không có mạng: dùng con lắc thật và hình slide 10–9. Bật lại ma sát là cầu nối sang Bài 6 (dao động tắt dần). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm theo yêu cầu thí nghiệm (14/12/2026): PPT của thầy có câu “Từ thí nghiệm mô phỏng và đồ thị Hình 5.1…” nhưng không kèm mô phỏng. Hai mô phỏng PhET miễn phí, cần mạng (“▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”). Gắn năng lực số 1.1.NC1b (đánh giá dữ liệu mô phỏng so với lí thuyết) và AI – NLd (kiểm thử, điều chỉnh tham số). Không có mạng: dùng con lắc thật và hình slide 10–9. Bật lại ma sát là cầu nối sang Bài 6 (dao động tắt dần). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
@@ -2470,8 +2450,8 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "**Nhiệm vụ (3.2.NC1a, NLc):** Con lắc lò xo k = 100 N/m, A = 5 cm. Hoàn thành bảng (Wt = ½kx², Wđ = W − Wt) rồi vẽ Wt, Wđ, W theo x trên bảng tính (Excel/Google Trang tính) hoặc giấy kẻ ô li – **không cần mạng**.",
-      "en": "**Task (3.2.NC1a, NLc):** A spring–mass system has k = 100 N/m and A = 5 cm. Complete the table (Wt = ½kx², Wd = W − Wt), then plot Wt, Wd and W against x in a spreadsheet (Excel/Google Sheets) or on graph paper – **no Internet needed**."
+      "vi": "**Nhiệm vụ (NLc):** Con lắc lò xo k = 100 N/m, A = 5 cm. Hoàn thành bảng (Wt = ½kx², Wđ = W − Wt) rồi vẽ Wt, Wđ, W theo x trên bảng tính (Excel/Google Trang tính) hoặc giấy kẻ ô li – **không cần mạng**.",
+      "en": "**Task (NLc):** A spring–mass system has k = 100 N/m and A = 5 cm. Complete the table (Wt = ½kx², Wd = W − Wt), then plot Wt, Wd and W against x in a spreadsheet (Excel/Google Sheets) or on graph paper – **no Internet needed**."
      }
     },
     {
@@ -2682,7 +2662,7 @@ window.BAI_GIANG = {
      "mô hình dự báo"
     ]
    ],
-   "meo": "Hoạt động năng lực số/AI theo Phụ lục III (3.2.NC1a tích hợp dữ liệu vào biểu đồ số; AI – NLc quy trình x, v → mô hình → đồ thị; NLd kiểm thử tham số). Làm được cả khi không có mạng (bảng tính cài sẵn hoặc giấy). Đã tính: Wt = 50x² (x tính bằng m): 0; 0,005; 0,02; 0,045; 0,08; 0,125 J – Wđ = 0,125 − Wt. Gợi ý công thức Excel: B2 = 0,5*100*(A2/100)^2; C2 = 0,125 − B2. Liên hệ “AI điều chỉnh tham số”: muốn cơ năng 0,5 J thì mô hình đề xuất A = 10 cm – đó là bài toán ngược mà phần mềm/AI làm tự động."
+   "meo": "Hoạt động năng lực số/AI theo Phụ lục III (1.1.NC1b tích hợp dữ liệu vào biểu đồ số, AI – NLc quy trình x, v → mô hình → đồ thị, NLd kiểm thử tham số). Làm được cả khi không có mạng (bảng tính cài sẵn hoặc giấy). Đã tính: Wt = 50x² (x tính bằng m): 0; 0,005; 0,02; 0,045; 0,08; 0,125 J – Wđ = 0,125 − Wt. Gợi ý công thức Excel: B2 = 0,5*100*(A2/100)^2; C2 = 0,125 − B2. Liên hệ “AI điều chỉnh tham số”: muốn cơ năng 0,5 J thì mô hình đề xuất A = 10 cm – đó là bài toán ngược mà phần mềm/AI làm tự động."
   },
   {
    "phut": 5,
@@ -3425,8 +3405,8 @@ window.BAI_GIANG = {
        "en": "**Problem 3:** A spring–mass system with k = 40 N/m is in SHM; its potential energy is Wt = 0.2cos²(2πt) (J). Take π² = 10. Find: a) the mechanical energy; b) the amplitude; c) the frequency; d) the speed at equilibrium; e) the mass m."
       },
       {
-       "vi": "**Năng lực số (3.1.NC1a):** làm 1 infographic hoặc 3 slide “Năng lượng trong dao động điều hoà” (song ngữ) có đồ thị Wđ, Wt, W.",
-       "en": "**Digital skill (3.1.NC1a):** make an infographic or 3 slides “Energy in simple harmonic motion” (bilingual) with graphs of Wd, Wt and W."
+       "vi": "**Năng lực số:** làm 1 infographic hoặc 3 slide “Năng lượng trong dao động điều hoà” (song ngữ) có đồ thị Wđ, Wt, W.",
+       "en": "**Digital skill:** make an infographic or 3 slides “Energy in simple harmonic motion” (bilingual) with graphs of Wd, Wt and W."
       },
       {
        "vi": "Chuẩn bị Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng.",

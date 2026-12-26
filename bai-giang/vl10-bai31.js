@@ -815,7 +815,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tìm, lọc dữ liệu về vật chuyển động tròn thực tế (1.1.NC1b); vẽ sơ đồ vectơ vận tốc, tuỳ chỉnh phần mềm (3.1.NC1a, 5.2.NC1c); biết AI hỗ trợ giám sát, dự báo quỹ đạo, chu kì; đánh giá câu trả lời của AI; đề xuất ý tưởng AI cho vệ tinh viễn thông (NLc, NLa). Củng cố đổi độ – rad, chu kì, tốc độ góc, v = ωr, đặc điểm vectơ vận tốc; luyện đọc công thức bằng tiếng Anh.",
+     "vi": "Tìm, lọc dữ liệu về vật chuyển động tròn thực tế; vẽ sơ đồ vectơ vận tốc, tuỳ chỉnh phần mềm (3.1.NC1a); biết AI hỗ trợ giám sát, dự báo quỹ đạo, chu kì; đánh giá câu trả lời của AI; đề xuất ý tưởng AI cho vệ tinh viễn thông (NLc, NLa). Củng cố đổi độ – rad, chu kì, tốc độ góc, v = ωr, đặc điểm vectơ vận tốc; luyện đọc công thức bằng tiếng Anh.",
      "en": "Search and filter data on real circular motion; draw velocity vectors and set up software; learn how AI predicts orbits and periods; check an AI answer; suggest an AI idea for communication satellites. Practise degree–radian conversion, period, angular speed, v = ωr and the velocity vector; read formulas in English."
     },
     "noiDung": {
@@ -1137,32 +1137,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
-        },
-        {
-         "vi": "Tìm kiếm, lọc dữ liệu về vật chuyển động tròn thực tế (vệ tinh địa tĩnh, cánh quạt): chu kì, tần số.",
-         "en": "Search and filter data about real circular motion (geostationary satellites, fans): period and frequency."
-        }
-       ],
-       [
-        {
          "vi": "3.1.NC1a",
          "en": "3.1.NC1a"
         },
         {
-         "vi": "Tạo bảng quy đổi độ ↔ radian; vẽ sơ đồ vectơ vận tốc tại các điểm trên quỹ đạo tròn.",
-         "en": "Make a degree ↔ radian table; draw velocity vectors at points on a circular path."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1c",
-         "en": "5.2.NC1c"
-        },
-        {
-         "vi": "Tuỳ chỉnh phần mềm vẽ đồ thị hoặc mô phỏng 3D để thấy rõ hướng và độ lớn vận tốc.",
-         "en": "Set up graphing or 3D simulation software to see the direction and magnitude of the velocity."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS tạo đồ thị góc quay – thời gian của một chuyển động tròn đều bằng phần mềm, chỉnh sửa trục, đơn vị, tiêu đề cho rõ (Hoạt động 4, làm tại nhà). Minh chứng: tệp hoặc bản in đồ thị kèm cách tính tốc độ góc.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1964,7 +1944,7 @@ window.BAI_GIANG = {
      "chữ số thập phân"
     ]
    ],
-   "meo": "Theo năng lực số 3.1.NC1a của Phụ lục I (thiết kế bảng quy đổi độ – radian) và phẩm chất “tỉ mỉ, chính xác khi chuyển đổi đơn vị góc”. Hàm RADIANS, DEGREES, PI có trong Excel và Google Trang tính (máy cài tiếng Việt dùng dấu ;). Không có máy tính: học sinh tự lập bảng trên giấy bằng máy tính cầm tay. Đã kiểm tra các giá trị gần đúng."
+   "meo": "Theo năng lực số 3.1.NC1a của Phụ lục I (thiết kế bảng quy đổi độ – radian) và phẩm chất “tỉ mỉ, chính xác khi chuyển đổi đơn vị góc”. Hàm RADIANS, DEGREES, PI có trong Excel và Google Trang tính (máy cài tiếng Việt dùng dấu;). Không có máy tính: học sinh tự lập bảng trên giấy bằng máy tính cầm tay. Đã kiểm tra các giá trị gần đúng."
   },
   {
    "phut": 8,
@@ -2701,7 +2681,7 @@ window.BAI_GIANG = {
      "que pháo bông"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng đặc điểm vectơ vận tốc (Phụ lục I: phân tích hướng và đặc điểm của vectơ vận tốc; quan sát qua tài liệu đa phương tiện; năng lực số 5.2.NC1c – tuỳ chỉnh mô phỏng). Đã tính: 2π·2/4 = 3,1416 m/s. Mô phỏng Walter Fendt chỉ mở tab mới; video mở ngay trên slide. Không có mạng: dùng hình slide 14 và câu hỏi viên đá – dây đứt. Nếu thiếu giờ chỉ chiếu video (khoảng 1–2 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng đặc điểm vectơ vận tốc (Phụ lục I: phân tích hướng và đặc điểm của vectơ vận tốc, quan sát qua tài liệu đa phương tiện, năng lực số 3.1.NC1a – tuỳ chỉnh mô phỏng). Đã tính: 2π·2/4 = 3,1416 m/s. Mô phỏng Walter Fendt chỉ mở tab mới; video mở ngay trên slide. Không có mạng: dùng hình slide 14 và câu hỏi viên đá – dây đứt. Nếu thiếu giờ chỉ chiếu video (khoảng 1–2 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,
@@ -2845,16 +2825,16 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Tìm kiếm với từ khoá cụ thể, ví dụ “geostationary orbit radius period”, “quạt bàn tốc độ vòng/phút”; chọn nguồn tin cậy (cơ quan vũ trụ, nhà sản xuất), ghi lại nguồn. **[1.1.NC1b]**",
-          "en": "Search with exact keywords, e.g. “geostationary orbit radius period”, “desk fan rpm”; choose reliable sources (space agencies, makers) and write down the source. **[1.1.NC1b]**"
+          "vi": "Tìm kiếm với từ khoá cụ thể, ví dụ “geostationary orbit radius period”, “quạt bàn tốc độ vòng/phút”; chọn nguồn tin cậy (cơ quan vũ trụ, nhà sản xuất), ghi lại nguồn. ****",
+          "en": "Search with exact keywords, e.g. “geostationary orbit radius period”, “desk fan rpm”; choose reliable sources (space agencies, makers) and write down the source. ****"
          },
          {
           "vi": "Lập bảng: vật – r – T – f – ω – v; tính bằng công thức bảng tính.",
           "en": "Make a table: object – r – T – f – ω – v; calculate with spreadsheet formulas."
          },
          {
-          "vi": "Dùng phần mềm vẽ hình (ví dụ GeoGebra) vẽ đường tròn, cho điểm chuyển động, bật vectơ vận tốc tiếp tuyến; thay đổi r, ω để quan sát độ lớn vectơ. **[3.1.NC1a] [5.2.NC1c]**",
-          "en": "Use drawing software (e.g. GeoGebra): draw a circle, let a point move and show its tangent velocity vector; change r and ω and watch the length (magnitude) of the vector. **[3.1.NC1a] [5.2.NC1c]**"
+          "vi": "Dùng phần mềm vẽ hình (ví dụ GeoGebra) vẽ đường tròn, cho điểm chuyển động, bật vectơ vận tốc tiếp tuyến; thay đổi r, ω để quan sát độ lớn vectơ. **[3.1.NC1a] **",
+          "en": "Use drawing software (e.g. GeoGebra): draw a circle, let a point move and show its tangent velocity vector; change r and ω and watch the length (magnitude) of the vector. **[3.1.NC1a] **"
          }
         ],
         "so": true
@@ -2924,7 +2904,7 @@ window.BAI_GIANG = {
      "quỹ đạo"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số Phụ lục I/III: 1.1.NC1b (tìm dữ liệu vệ tinh địa tĩnh, cánh quạt), 3.1.NC1a (vẽ sơ đồ vectơ vận tốc), 5.2.NC1c (tuỳ chỉnh phần mềm vẽ đồ thị/mô phỏng). Số liệu vệ tinh làm tròn: bán kính quỹ đạo ≈ 42 164 km tính từ tâm Trái Đất (độ cao ≈ 35 800 km); với T = 24 h: v ≈ 3,07 km/s (đã tính: 3 066 m/s). Không có mạng: giáo viên đưa sẵn số liệu, học sinh vẽ vectơ trên giấy."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số Phụ lục I/III: 3.1.NC1a (tìm dữ liệu vệ tinh địa tĩnh, cánh quạt; vẽ sơ đồ vectơ vận tốc; tuỳ chỉnh phần mềm vẽ đồ thị/mô phỏng). Số liệu vệ tinh làm tròn: bán kính quỹ đạo ≈ 42 164 km tính từ tâm Trái Đất (độ cao ≈ 35 800 km); với T = 24 h: v ≈ 3,07 km/s (đã tính: 3 066 m/s). Không có mạng: giáo viên đưa sẵn số liệu, học sinh vẽ vectơ trên giấy."
   },
   {
    "phut": 4,

@@ -753,7 +753,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning), visual aids. Techniques: think – pair – share, questioning."
     },
     "mucTieu": {
-     "vi": "Phát biểu định nghĩa thế năng trọng trường, viết Wt = mgh; giải thích sự phụ thuộc vào mốc thế năng; nêu công của trọng lực không phụ thuộc đường đi; vận dụng cho cần cẩu, mặt phẳng nghiêng. Quan sát sự chuyển hoá thế năng – động năng (mô phỏng, thí nghiệm thật); lập kế hoạch và xử lí số liệu khảo sát vật rơi bằng bảng tính (3.2.NC1a, 5.1.NC1b); đánh giá nội dung số và câu trả lời AI (1.2.NC1b, NLc, NLd).",
+     "vi": "Phát biểu định nghĩa thế năng trọng trường, viết Wt = mgh; giải thích sự phụ thuộc vào mốc thế năng; nêu công của trọng lực không phụ thuộc đường đi; vận dụng cho cần cẩu, mặt phẳng nghiêng. Quan sát sự chuyển hoá thế năng – động năng (mô phỏng, thí nghiệm thật); lập kế hoạch và xử lí số liệu khảo sát vật rơi bằng bảng tính; đánh giá nội dung số và câu trả lời AI (NLc, NLd).",
      "en": "Define gravitational PE and write PE = mgh; explain the zero level; state that the work done by gravity does not depend on the path; apply it to a crane and a ramp. See PE change into KE (simulation, real experiment); plan a falling-ball investigation and process the data in a spreadsheet; judge digital content and an AI answer."
     },
     "noiDung": {
@@ -1168,32 +1168,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "5.3.NC1a",
+         "en": "5.3.NC1a"
         },
         {
-         "vi": "Đánh giá dữ liệu, nội dung số từ video mô phỏng (tàu lượn, xích đu): sự thay đổi động năng, thế năng có đúng thực tế không?",
-         "en": "Judge data and digital content from simulation videos (roller coasters, swings): are the changes in KE and PE realistic?"
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Tích hợp số liệu thực nghiệm vào biểu đồ số để thấy lượng tăng động năng bằng lượng giảm thế năng.",
-         "en": "Put experimental data into digital charts to show that the gain in KE equals the loss in PE."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1b",
-         "en": "5.1.NC1b"
-        },
-        {
-         "vi": "Xử lí lỗi kĩ thuật khi dùng cảm biến hoặc phần mềm thí nghiệm ảo khảo sát vật rơi.",
-         "en": "Fix technical problems with sensors or virtual lab software when you study a falling object."
+         "vi": "Áp dụng được các công cụ và công nghệ số khác nhau để tạo ra kiến thức cũng như các quy trình và sản phẩm đổi mới. Cụ thể trong bài: HS dùng mô phỏng con lắc hoặc đường trượt, thay đổi độ cao ban đầu, ghi động năng, thế năng tại các vị trí và tự rút ra quy luật chuyển hoá (Hoạt động 4, làm tại nhà). Minh chứng: ảnh màn hình ít nhất 3 vị trí có chú thích và câu kết luận.",
+         "en": "Apply different digital tools and technologies to create knowledge and innovative processes and products."
         }
        ],
        [
@@ -2804,12 +2784,12 @@ window.BAI_GIANG = {
           "en": "Plan: drop a 0.5 kg ball from 2.0 m; measure its speed at several heights with a sensor, light gates or video analysis."
          },
          {
-          "vi": "Nhập vào bảng tính: Wt = `=0.5*9.8*A2`, Wđ = `=0.5*0.5*B2^2`, W = Wt + Wđ; vẽ biểu đồ đường ba đại lượng theo h. **[3.2.NC1a]**",
-          "en": "Type into a spreadsheet: PE `=0.5*9.8*A2`, KE `=0.5*0.5*B2^2`, total = PE + KE; draw a line chart of the three against h. **[3.2.NC1a]**"
+          "vi": "Nhập vào bảng tính: Wt = `=0.5*9.8*A2`, Wđ = `=0.5*0.5*B2^2`, W = Wt + Wđ; vẽ biểu đồ đường ba đại lượng theo h. ****",
+          "en": "Type into a spreadsheet: PE `=0.5*9.8*A2`, KE `=0.5*0.5*B2^2`, total = PE + KE; draw a line chart of the three against h. ****"
          },
          {
-          "vi": "Sự cố: cảm biến không nhận → kiểm tra cáp, pin, cổng kết nối; số liệu nhảy bất thường → đo lại, lấy trung bình nhiều lần. **[5.1.NC1b]**",
-          "en": "Problems: the sensor is not detected → check the cable, battery and port; strange jumps in data → measure again and take the mean. **[5.1.NC1b]**"
+          "vi": "Sự cố: cảm biến không nhận → kiểm tra cáp, pin, cổng kết nối; số liệu nhảy bất thường → đo lại, lấy trung bình nhiều lần. ****",
+          "en": "Problems: the sensor is not detected → check the cable, battery and port; strange jumps in data → measure again and take the mean. ****"
          }
         ],
         "so": true
@@ -3017,7 +2997,7 @@ window.BAI_GIANG = {
      "giả thuyết"
     ]
    ],
-   "meo": "Theo Phụ lục I (năng lực: đề xuất vấn đề, lập kế hoạch tìm hiểu mối quan hệ giữa lượng tăng động năng và lượng giảm thế năng; phẩm chất trung thực, vẽ đồ thị biến thiên năng lượng) và năng lực số 3.2.NC1a, 5.1.NC1b. Bảng là số liệu minh hoạ (lí thuyết không cản: v = 3,13; 4,43; 5,42; 6,26 m/s), đã tính lại Wt = 0,5·9,8·h, Wđ = 0,25·v². Không có thiết bị: dùng bảng mẫu này vẽ đồ thị trên giấy. Bảo toàn cơ năng học kĩ ở Bài 26."
+   "meo": "Theo Phụ lục I (năng lực: đề xuất vấn đề, lập kế hoạch tìm hiểu mối quan hệ giữa lượng tăng động năng và lượng giảm thế năng; phẩm chất trung thực, vẽ đồ thị biến thiên năng lượng) và năng lực số 5.3.NC1a. Bảng là số liệu minh hoạ (lí thuyết không cản: v = 3,13; 4,43; 5,42; 6,26 m/s), đã tính lại Wt = 0,5·9,8·h, Wđ = 0,25·v². Không có thiết bị: dùng bảng mẫu này vẽ đồ thị trên giấy. Bảo toàn cơ năng học kĩ ở Bài 26."
   },
   {
    "phut": 5,
@@ -3035,8 +3015,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**Mô phỏng (ví dụ PhET “Energy Skate Park”) [NLc]:** thay khối lượng, độ cao, ma sát; quan sát cột Wđ, Wt thay đổi. Đánh giá video mô phỏng tàu lượn, xích đu: tàu có lên cao hơn điểm xuất phát không? Nếu có → video không đúng vật lí. **[1.2.NC1b]**",
-         "en": "**Simulation (for example PhET “Energy Skate Park”) [NLc]:** change the mass, height and friction; watch the KE and PE bars change. Judge simulation videos of roller coasters and swings: does the car go higher than its start? If yes → the video is not realistic. **[1.2.NC1b]**"
+         "vi": "**Mô phỏng (ví dụ PhET “Energy Skate Park”) [NLc]:** thay khối lượng, độ cao, ma sát; quan sát cột Wđ, Wt thay đổi. Đánh giá video mô phỏng tàu lượn, xích đu: tàu có lên cao hơn điểm xuất phát không? Nếu có → video không đúng vật lí. ****",
+         "en": "**Simulation (for example PhET “Energy Skate Park”) [NLc]:** change the mass, height and friction; watch the KE and PE bars change. Judge simulation videos of roller coasters and swings: does the car go higher than its start? If yes → the video is not realistic. ****"
         }
        },
        {
@@ -3148,7 +3128,7 @@ window.BAI_GIANG = {
      "đúng thực tế"
     ]
    ],
-   "meo": "Theo mục tiêu tích hợp AI (mô hình mô phỏng trực quan hoá năng lượng theo tốc độ, độ cao; dự đoán kết quả va chạm), khung 3439 NLc (PhET), NLd (cấu trúc hệ mô phỏng) và năng lực số 1.2.NC1b. Phụ lục ghi “PhET tích hợp AI” – PhET là mô phỏng dựa trên mô hình vật lí; phần AI ở đây là trợ lí AI dự đoán tốc độ chạm đất, có câu trả lời mẫu cài lỗi (không cần mạng). Đã tính lại: √(2·9,8·2) = 6,26 m/s; 39,2·3,6 = 141 km/h. Lớp có máy: mở PhET Energy Skate Park ở slide 16 (cần mạng hoặc bản tải sẵn)."
+   "meo": "Theo mục tiêu tích hợp AI (mô hình mô phỏng trực quan hoá năng lượng theo tốc độ, độ cao; dự đoán kết quả va chạm), khung 3439 NLc (PhET), NLd (cấu trúc hệ mô phỏng) và năng lực số 5.3.NC1a. Phụ lục ghi “PhET tích hợp AI” – PhET là mô phỏng dựa trên mô hình vật lí; phần AI ở đây là trợ lí AI dự đoán tốc độ chạm đất, có câu trả lời mẫu cài lỗi (không cần mạng). Đã tính lại: √(2·9,8·2) = 6,26 m/s; 39,2·3,6 = 141 km/h. Lớp có máy: mở PhET Energy Skate Park ở slide 16 (cần mạng hoặc bản tải sẵn)."
   },
   {
    "phut": 6,

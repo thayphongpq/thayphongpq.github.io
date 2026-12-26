@@ -72,8 +72,8 @@ window.BAI_GIANG = {
      "en": "Review Lesson 1 (structure of matter, Brownian motion in liquids); one phone or computer with Internet per pair."
     },
     {
-     "vi": "Ứng dụng sơ đồ tư duy số (hoặc giấy A3, bút màu) cho sản phẩm 3.1.NC1b.",
-     "en": "A digital mind-map app (or A3 paper and coloured pens) for the 3.1.NC1b product."
+     "vi": "Ứng dụng sơ đồ tư duy số (hoặc giấy A3, bút màu) cho sản phẩm 3.1.NC1a.",
+     "en": "A digital mind-map app (or A3 paper and coloured pens) for the 3.1.NC1a product."
     }
    ]
   },
@@ -400,7 +400,7 @@ window.BAI_GIANG = {
      "en": "Raise questions (why we smell perfume from far away; why a simple model can predict the gas laws); review Chapter I words; know the objectives, digital skills and AI goals."
     },
     "noiDung": {
-     "vi": "Mục tiêu (Phụ lục I), năng lực số 1.1.NC1b, 3.1.NC1b, 5.2.NC1b, khung AI NLc, NLd; thí nghiệm mở lọ nước hoa, câu hỏi trắc nghiệm; câu hỏi lớn; ô chữ 5 hàng, từ khoá BROWN.",
+     "vi": "Mục tiêu (Phụ lục I), năng lực số 3.1.NC1a, khung AI NLc, NLd; thí nghiệm mở lọ nước hoa, câu hỏi trắc nghiệm; câu hỏi lớn; ô chữ 5 hàng, từ khoá BROWN.",
      "en": "Objectives, digital skills and AI goals; the perfume demo and quick question; the big question; a 5-row crossword with the keyword BROWN."
     },
     "sanPham": {
@@ -599,8 +599,8 @@ window.BAI_GIANG = {
       ]
      },
      "ketLuan": {
-      "vi": "GV chốt ba ý của mô hình; áp suất do vô số va chạm của phân tử lên thành bình. Giao trước nhiệm vụ 3.1.NC1b (sơ đồ tư duy số, slide 14). Hết tiết 1.",
-      "en": "T sums up the three ideas of the model; pressure comes from a huge number of molecular collisions with the container walls. T sets the 3.1.NC1b task in advance (a digital mind map, slide 14). End of period 1.",
+      "vi": "GV chốt ba ý của mô hình; áp suất do vô số va chạm của phân tử lên thành bình. Giao trước nhiệm vụ 3.1.NC1a (sơ đồ tư duy số, slide 14). Hết tiết 1.",
+      "en": "T sums up the three ideas of the model; pressure comes from a huge number of molecular collisions with the container walls. T sets the 3.1.NC1a task in advance (a digital mind map, slide 14). End of period 1.",
       "noi": [
        [
         "Gas molecules colliding with the walls create pressure.",
@@ -626,8 +626,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Nêu được các giả thiết của mô hình khí lí tưởng, phân biệt khí lí tưởng – khí thực; vận dụng mô hình giải thích vì sao giảm thể tích (T không đổi) thì áp suất tăng; kiểm chứng bằng mô phỏng và video thật. Tìm kiếm, lọc nguồn mô phỏng tin cậy (1.1.NC1b); dùng phần mềm mô phỏng hình dung chuyển động phân tử (5.2.NC1b); hệ thống hoá bằng sơ đồ tư duy số (3.1.NC1b); hiểu cách máy tính/AI xử lí dữ liệu vi mô thành áp suất (NLc); kiểm thử, điều chỉnh tham số mô phỏng (NLd).",
-     "en": "State the ideal gas assumptions and compare ideal and real gases; use the model to explain why pressure rises when volume falls at constant T; check with a simulation and a real video. Search and filter reliable simulations (1.1.NC1b); use a simulation to picture molecules (5.2.NC1b); make a digital mind map (3.1.NC1b); see how a computer or AI turns micro data into pressure (NLc); test and change simulation inputs (NLd)."
+     "vi": "Nêu được các giả thiết của mô hình khí lí tưởng, phân biệt khí lí tưởng – khí thực; vận dụng mô hình giải thích vì sao giảm thể tích (T không đổi) thì áp suất tăng; kiểm chứng bằng mô phỏng và video thật. Tìm kiếm, lọc nguồn mô phỏng tin cậy; dùng phần mềm mô phỏng hình dung chuyển động phân tử; hệ thống hoá bằng sơ đồ tư duy số; hiểu cách máy tính/AI xử lí dữ liệu vi mô thành áp suất (NLc); kiểm thử, điều chỉnh tham số mô phỏng (NLd).",
+     "en": "State the ideal gas assumptions and compare ideal and real gases; use the model to explain why pressure rises when volume falls at constant T; check with a simulation and a real video. Search and filter reliable simulations; use a simulation to picture molecules; make a digital mind map; see how a computer or AI turns micro data into pressure (NLc); test and change simulation inputs (NLd)."
     },
     "noiDung": {
      "vi": "Mô hình khí lí tưởng (chất điểm, chỉ tương tác khi va chạm, va chạm hoàn toàn đàn hồi); bảng so sánh; Hoạt động SGK tr.36 (giảm V 2 lần → p tăng 2 lần); mô phỏng PhET Gas Properties; video hộp khói. Ba bước: tìm (từ khoá tiếng Anh, ngoặc kép, lọc nguồn) – dùng – hệ thống hoá; ví dụ trung bình 450 m/s; bảng thử đổi tham số (gấp đôi số hạt, tăng T, rất ít hạt) và câu hỏi vì sao số đo dao động.",
@@ -1045,32 +1045,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "3.1.NC1a",
+         "en": "3.1.NC1a"
         },
         {
-         "vi": "Dùng kĩ thuật tìm kiếm để khai thác mô phỏng về chuyển động Brown và chuyển động hỗn loạn của phân tử khí; lọc nguồn tin cậy.",
-         "en": "Use search skills to find simulations of Brownian motion and the random motion of gas molecules; filter for reliable sources."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo sơ đồ tư duy số hoặc bài trình chiếu hệ thống hoá các giả thuyết của thuyết động học phân tử chất khí.",
-         "en": "Make a digital mind map or slides that sum up the assumptions of the kinetic theory of gases."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng để hình dung chuyển động của phân tử mà mắt thường không thấy được.",
-         "en": "Use simulation software to picture the motion of molecules that we cannot see."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: ở nhà, học sinh tạo sơ đồ so sánh chuyển động và khoảng cách phân tử ở ba thể; ghi nguồn hình ảnh. Minh chứng: sơ đồ (tệp hoặc bản in).",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1973,7 +1953,7 @@ window.BAI_GIANG = {
      "thuyết động học"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, giao nhiệm vụ bằng phiếu học tập. — Theo PowerPoint KGV, Hoạt động SGK tr.35 (Bảng 8.1, đáp án hai ô trống) và slide “Kết luận” ba ý; PPTVL 12, CH6 và câu hỏi “Vì sao chất khí gây áp suất lên thành bình?”. Ô thứ 3 của Bảng 8.1 do bài giảng điền (áp suất lên mọi phía) – thầy đối chiếu SGV. Hết tiết 1: giao 3.1.NC1b – làm sơ đồ tư duy số về ba ý của mô hình (slide 14)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, giao nhiệm vụ bằng phiếu học tập. — Theo PowerPoint KGV, Hoạt động SGK tr.35 (Bảng 8.1, đáp án hai ô trống) và slide “Kết luận” ba ý; PPTVL 12, CH6 và câu hỏi “Vì sao chất khí gây áp suất lên thành bình?”. Ô thứ 3 của Bảng 8.1 do bài giảng điền (áp suất lên mọi phía) – thầy đối chiếu SGV. Hết tiết 1: giao 3.1.NC1a – làm sơ đồ tư duy số về ba ý của mô hình (slide 14)."
   },
   {
    "phut": 6,
@@ -2399,16 +2379,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 – Tìm kiếm (1.1.NC1b):** dùng từ khoá tiếng Anh “Brownian motion simulation”, “gas properties simulation”, thêm dấu ngoặc kép để tìm đúng cụm từ. Lọc nguồn: trang của trường đại học, tổ chức giáo dục (ví dụ PhET của Đại học Colorado); tránh trang đòi cài ứng dụng lạ.",
-       "en": "**Step 1 – Search (1.1.NC1b):** use English keywords “Brownian motion simulation”, “gas properties simulation”; put quotation marks around a phrase to find it exactly. Filter: choose sites of universities or education groups (e.g. PhET from the University of Colorado); avoid sites that ask you to install strange apps."
+       "vi": "**Bước 1 – Tìm kiếm:** dùng từ khoá tiếng Anh “Brownian motion simulation”, “gas properties simulation”, thêm dấu ngoặc kép để tìm đúng cụm từ. Lọc nguồn: trang của trường đại học, tổ chức giáo dục (ví dụ PhET của Đại học Colorado); tránh trang đòi cài ứng dụng lạ.",
+       "en": "**Step 1 – Search:** use English keywords “Brownian motion simulation”, “gas properties simulation”; put quotation marks around a phrase to find it exactly. Filter: choose sites of universities or education groups (e.g. PhET from the University of Colorado); avoid sites that ask you to install strange apps."
       },
       {
-       "vi": "**Bước 2 – Dùng mô phỏng (5.2.NC1b):** bơm khí vào hộp; quan sát phân tử chuyển động hỗn loạn, va chạm thành hộp; tăng nhiệt độ thấy phân tử chuyển động nhanh hơn.",
-       "en": "**Step 2 – Use it (5.2.NC1b):** pump gas into the box; watch the molecules move randomly and hit the walls; raise the temperature and see them move faster."
+       "vi": "**Bước 2 – Dùng mô phỏng:** bơm khí vào hộp; quan sát phân tử chuyển động hỗn loạn, va chạm thành hộp; tăng nhiệt độ thấy phân tử chuyển động nhanh hơn.",
+       "en": "**Step 2 – Use it:** pump gas into the box; watch the molecules move randomly and hit the walls; raise the temperature and see them move faster."
       },
       {
-       "vi": "**Bước 3 – Hệ thống hoá (3.1.NC1b):** làm sơ đồ tư duy số (hoặc 3 trang trình chiếu): nhánh 1 – chuyển động Brown; nhánh 2 – ba ý của mô hình; nhánh 3 – khí lí tưởng; chèn ảnh chụp màn hình mô phỏng và ghi nguồn.",
-       "en": "**Step 3 – Sum up (3.1.NC1b):** make a digital mind map (or 3 slides): branch 1 – Brownian motion; branch 2 – the three ideas of the model; branch 3 – the ideal gas; add screenshots of the simulation and write the source."
+       "vi": "**Bước 3 – Hệ thống hoá:** làm sơ đồ tư duy số (hoặc 3 trang trình chiếu): nhánh 1 – chuyển động Brown; nhánh 2 – ba ý của mô hình; nhánh 3 – khí lí tưởng; chèn ảnh chụp màn hình mô phỏng và ghi nguồn.",
+       "en": "**Step 3 – Sum up:** make a digital mind map (or 3 slides): branch 1 – Brownian motion; branch 2 – the three ideas of the model; branch 3 – the ideal gas; add screenshots of the simulation and write the source."
       }
      ],
      "so": true
@@ -2478,7 +2458,7 @@ window.BAI_GIANG = {
      "nhánh"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.1.NC1b, 5.2.NC1b, 3.1.NC1b (Phụ lục I/III). Ở hoạt động này học sinh tự tìm theo từ khoá (chính là kĩ năng 1.1); liên kết PhET đã kiểm tra có ở slide 13 để giáo viên đối chiếu. Bước 3 có thể giao về nhà nếu thiếu thời gian (xem slide Nhiệm vụ về nhà)."
+   "meo": "Hoạt động cho năng lực số 3.1.NC1a (Phụ lục I/III). Ở hoạt động này học sinh tự tìm theo từ khoá (chính là kĩ năng 1.1); liên kết PhET đã kiểm tra có ở slide 13 để giáo viên đối chiếu. Bước 3 có thể giao về nhà nếu thiếu thời gian (xem slide Nhiệm vụ về nhà)."
   },
   {
    "phut": 6,
@@ -3326,8 +3306,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 8; finish the exercises in the Physics 12 workbook and the Lesson 8 practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (3.1.NC1b, 1.1.NC1b):** hoàn thiện sơ đồ tư duy số về ba ý của mô hình động học phân tử và khí lí tưởng, có ảnh chụp mô phỏng và ghi nguồn.",
-       "en": "**Digital product (3.1.NC1b, 1.1.NC1b):** finish the digital mind map on the three ideas of the kinetic molecular model and the ideal gas, with simulation screenshots and sources."
+       "vi": "**Sản phẩm số:** hoàn thiện sơ đồ tư duy số về ba ý của mô hình động học phân tử và khí lí tưởng, có ảnh chụp mô phỏng và ghi nguồn.",
+       "en": "**Digital product:** finish the digital mind map on the three ideas of the kinetic molecular model and the ideal gas, with simulation screenshots and sources."
       },
       {
        "vi": "**AI (NLc, NLd):** trong mô phỏng, giữ nguyên số hạt và thể tích, tăng dần nhiệt độ; ghi 3 số đo áp suất và nhận xét xu hướng.",
@@ -3376,7 +3356,7 @@ window.BAI_GIANG = {
      "định luật Boyle"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (xem lại Bài 8, SBT, xem trước Bài 9. Định luật Boyle). Sản phẩm đáp ứng năng lực số 3.1, 1.1.NC1b và NLc, NLd (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (xem lại Bài 8, SBT, xem trước Bài 9. Định luật Boyle). Sản phẩm đáp ứng năng lực số 3.1, 3.1.NC1a và NLc, NLd (Phụ lục I/III)."
   },
   {
    "tieu": {

@@ -659,7 +659,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning). Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Viết biểu thức từ thông, suất điện động của khung dây quay; vận dụng công thức máy biến áp, máy phát, λ = c/f; xử lí số liệu Bảng 20.1 tính B và sai số. Tổ chức dữ liệu bài toán vào bảng tính (1.3.NC1b), dùng công cụ số tính nhanh (5.2.NC1b); cải tiến prompt cho chatbot (NLc); đánh giá độ tin cậy của lời giải AI, liêm chính học thuật (NLb).",
+     "vi": "Viết biểu thức từ thông, suất điện động của khung dây quay; vận dụng công thức máy biến áp, máy phát, λ = c/f; xử lí số liệu Bảng 20.1 tính B và sai số. Tổ chức dữ liệu bài toán vào bảng tính, dùng công cụ số tính nhanh; cải tiến prompt cho chatbot (NLc); đánh giá độ tin cậy của lời giải AI, liêm chính học thuật (NLb).",
      "en": "Write the flux and e.m.f. of a rotating coil; use the transformer, generator and λ = c/f formulas; process Table 20.1 to find B and its error. Organise data in a spreadsheet; calculate with digital tools; improve prompts; judge AI solutions and act with integrity."
     },
     "noiDung": {
@@ -819,8 +819,8 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Giải thích lực từ nén (hoặc làm dãn) khung dây; tính từ thông khi biết góc với mặt phẳng khung; giải thích phanh điện từ, bếp từ, sạc không dây. Củng cố kiến thức và thuật ngữ Chương III; giao sản phẩm số sơ đồ tư duy (3.1.NC1b).",
-     "en": "Explain why the forces squeeze (or stretch) a loop; find flux from the angle with the plane; explain magnetic brakes, induction cookers and wireless chargers. Review Chapter III ideas and words; give the digital mind-map task (3.1.NC1b)."
+     "vi": "Giải thích lực từ nén (hoặc làm dãn) khung dây; tính từ thông khi biết góc với mặt phẳng khung; giải thích phanh điện từ, bếp từ, sạc không dây. Củng cố kiến thức và thuật ngữ Chương III; giao sản phẩm số sơ đồ tư duy.",
+     "en": "Explain why the forces squeeze (or stretch) a loop; find flux from the angle with the plane; explain magnetic brakes, induction cookers and wireless chargers. Review Chapter III ideas and words; give the digital mind-map task."
     },
     "noiDung": {
      "vi": "Bài tập 1 (Hình 20.4): đáp án C – nén khung; Bài tập 3: Φ = 2·10⁻⁴ Wb (α = 60°); tìm tòi mở rộng. Trò chơi đúng/sai 8 câu; ghép thẻ Anh – Việt (phần thêm); Ghi nhớ công thức; nhiệm vụ về nhà.",
@@ -1078,32 +1078,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
+         "vi": "3.2.NC1a",
+         "en": "3.2.NC1a"
         },
         {
-         "vi": "Sắp xếp dữ liệu các bài toán (F, B, Φ) vào bảng tính có cấu trúc để tính toán.",
-         "en": "Organise the data of problems (F, B, Φ) in a structured spreadsheet to calculate."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số, phần mềm giải toán để tính nhanh, chính xác các đại lượng vật lí.",
-         "en": "Use digital tools and maths software to calculate physical quantities quickly and correctly."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tự thiết kế sơ đồ tư duy số tổng hợp các công thức trọng tâm của chương Từ trường.",
-         "en": "Design a digital mind map of the key formulas of the Magnetic fields chapter."
+         "vi": "Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo. Cụ thể trong bài: ở nhà, học sinh chỉnh sửa, gộp lời giải của các bạn trong nhóm cho 2 bài tập thành một bản hoàn chỉnh. Minh chứng: bản lời giải chung, có ghi chỗ đã sửa.",
+         "en": "Work with new items of content and information: modify, refine, improve and combine them to create new, original items."
         }
        ],
        [
@@ -1574,7 +1554,7 @@ window.BAI_GIANG = {
      "quy tắc bàn tay trái"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Khởi động: chia nhóm 2–3 HS, vẽ sơ đồ tư duy phần Từ trường” và sơ đồ ôn tập của PowerPoint PPTVL 12 (từ thông, lực từ, cảm ứng điện từ, định luật Lenz). Cho nhóm vẽ trên giấy trước rồi mới chiếu sơ đồ để so sánh. Sơ đồ số hoàn chỉnh giao về nhà (3.1.NC1b)."
+   "meo": "Theo PowerPoint KGV, slide “Khởi động: chia nhóm 2–3 HS, vẽ sơ đồ tư duy phần Từ trường” và sơ đồ ôn tập của PowerPoint PPTVL 12 (từ thông, lực từ, cảm ứng điện từ, định luật Lenz). Cho nhóm vẽ trên giấy trước rồi mới chiếu sơ đồ để so sánh. Sơ đồ số hoàn chỉnh giao về nhà."
   },
   {
    "phut": 3,
@@ -2689,8 +2669,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**1. Bảng tính (1.3.NC1b, 5.2.NC1b)**",
-         "en": "**1. Spreadsheet (1.3.NC1b, 5.2.NC1b)**"
+         "vi": "**1. Bảng tính **",
+         "en": "**1. Spreadsheet **"
         }
        },
        {
@@ -2807,7 +2787,7 @@ window.BAI_GIANG = {
      "kiểm tra, kiểm chứng"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1b, 5.2.NC1b và khung 3439 NLc, NLb (Phụ lục I/III). Bảng tính tiếng Việt có thể dùng “;” thay “,” trong hàm. Gợi ý lỗi thường gặp của AI với Ví dụ 3: dùng F = P sin 60°, quên hai dây, đổi g = 9,8 trong khi đề cho g = 10. Phụ lục nhắc “lực Lorentz” – SGK dùng lực từ F = BIL sinθ và định luật Faraday nên hoạt động bám hai nội dung này."
+   "meo": "Hoạt động cho năng lực số 3.2.NC1a và khung 3439 NLc, NLb (Phụ lục I/III). Bảng tính tiếng Việt có thể dùng “;” thay “,” trong hàm. Gợi ý lỗi thường gặp của AI với Ví dụ 3: dùng F = P sin 60°, quên hai dây, đổi g = 9,8 trong khi đề cho g = 10. Phụ lục nhắc “lực Lorentz” – SGK dùng lực từ F = BIL sinθ và định luật Faraday nên hoạt động bám hai nội dung này."
   },
   {
    "phut": 4,
@@ -3525,8 +3505,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Sản phẩm số (3.1.NC1b):** thiết kế sơ đồ tư duy số (phần mềm vẽ sơ đồ hoặc 3–5 trang chiếu) tổng hợp mọi công thức trọng tâm của chương Từ trường, mỗi công thức một ví dụ có số. Ghi rõ phần nào có AI hỗ trợ.",
-       "en": "**Digital product (3.1.NC1b):** design a digital mind map (a mind-map app or 3–5 slides) with all the key formulas of the Magnetic fields chapter, each with one worked example. Say which part AI helped with."
+       "vi": "**Sản phẩm số:** thiết kế sơ đồ tư duy số (phần mềm vẽ sơ đồ hoặc 3–5 trang chiếu) tổng hợp mọi công thức trọng tâm của chương Từ trường, mỗi công thức một ví dụ có số. Ghi rõ phần nào có AI hỗ trợ.",
+       "en": "**Digital product:** design a digital mind map (a mind-map app or 3–5 slides) with all the key formulas of the Magnetic fields chapter, each with one worked example. Say which part AI helped with."
       },
       {
        "vi": "Làm Bài tập 2 SGK tr.88 (Hình 20.5) và bài tập Chương III trong sách bài tập; làm đề luyện tập Bài 20 trên trang.",
@@ -3579,7 +3559,7 @@ window.BAI_GIANG = {
      "vật lí hạt nhân"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn kiến thức, Vận dụng và SBT, xem trước Bài 21) và PPTVL 12. Sơ đồ tư duy số đáp ứng năng lực số 3.1.NC1b. Tiêu chí gợi ý: đủ công thức (4 điểm), đơn vị và ý nghĩa góc đúng (3 điểm), ví dụ có số (2 điểm), trình bày, ghi nguồn (1 điểm)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn kiến thức, Vận dụng và SBT, xem trước Bài 21) và PPTVL 12. Sơ đồ tư duy số đáp ứng năng lực số 3.2.NC1a. Tiêu chí gợi ý: đủ công thức (4 điểm), đơn vị và ý nghĩa góc đúng (3 điểm), ví dụ có số (2 điểm), trình bày, ghi nguồn (1 điểm)."
   },
   {
    "tieu": {

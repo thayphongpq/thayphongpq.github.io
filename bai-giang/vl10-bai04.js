@@ -757,7 +757,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tìm toạ độ, đo độ dịch chuyển và quãng đường bằng Google Maps, vẽ sơ đồ chuyển động (1.1.NC1b, 5.2.NC1b, 5.3.NC1a); dùng ứng dụng có AI (bản đồ số, GPS) và tôn trọng quyền riêng tư dữ liệu vị trí (NLc, NLb). Vận dụng công thức d = x₂ − x₁, phép cộng vectơ vuông góc, phân biệt s và d; luyện nói tiếng Anh.",
+     "vi": "Tìm toạ độ, đo độ dịch chuyển và quãng đường bằng Google Maps, vẽ sơ đồ chuyển động (5.2.NC1b); dùng ứng dụng có AI (bản đồ số, GPS) và tôn trọng quyền riêng tư dữ liệu vị trí (NLc, NLb). Vận dụng công thức d = x₂ − x₁, phép cộng vectơ vuông góc, phân biệt s và d; luyện nói tiếng Anh.",
      "en": "Find coordinates, measure displacement and distance on Google Maps, draw a motion diagram; use AI map apps and respect location privacy. Use d = x₂ − x₁, add vectors at right angles, tell s from d; practise speaking English."
     },
     "noiDung": {
@@ -1114,32 +1114,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
-        },
-        {
-         "vi": "Tìm kiếm, lọc thông tin: tìm toạ độ, bản đồ và dữ liệu dịch chuyển trên môi trường số.",
-         "en": "Search and filter: find coordinates, maps and displacement data online."
-        }
-       ],
-       [
-        {
          "vi": "5.2.NC1b",
          "en": "5.2.NC1b"
         },
         {
-         "vi": "Chọn và dùng công cụ số (Google Maps, phần mềm mô phỏng) để xác định vị trí một địa điểm theo toạ độ.",
-         "en": "Choose and use digital tools (Google Maps, simulations) to locate a place from its coordinates."
-        }
-       ],
-       [
-        {
-         "vi": "5.3.NC1a",
-         "en": "5.3.NC1a"
-        },
-        {
-         "vi": "Dùng công nghệ số để vẽ sơ đồ chuyển động, mô hình minh hoạ độ dịch chuyển.",
-         "en": "Use digital technology to draw motion diagrams and models of displacement."
+         "vi": "Áp dụng được các công cụ số khác nhau và các giải pháp công nghệ có thể có để giải quyết những nhu cầu đó. Cụ thể trong bài: HS chọn và dùng bản đồ số để xác định quãng đường, độ dịch chuyển giữa hai địa điểm công cộng (Hoạt động 4, làm tại nhà). Minh chứng: ảnh bản đồ kèm lời giải, nêu công cụ đã chọn và lí do.",
+         "en": "Apply different digital tools and possible technological solutions to meet those needs."
         }
        ],
        [
@@ -1200,7 +1180,7 @@ window.BAI_GIANG = {
      "quyền riêng tư"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 5.2.NC1b, 5.3.NC1a; mục tiêu AI: dùng ứng dụng có yếu tố AI như bản đồ số, GPS; khung 3439 NLc, NLb). Thực hiện ở slide 7 (toạ độ địa lí), slide 19 (mô phỏng cộng vectơ PhET), slide 20 (đo trên bản đồ số) và slide 21 (GPS, AI, quyền riêng tư)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 5.2.NC1b, mục tiêu AI: dùng ứng dụng có yếu tố AI như bản đồ số, GPS, khung 3439 NLc, NLb). Thực hiện ở slide 7 (toạ độ địa lí), slide 19 (mô phỏng cộng vectơ PhET), slide 20 (đo trên bản đồ số) và slide 21 (GPS, AI, quyền riêng tư)."
   },
   {
    "phut": 4,
@@ -1770,7 +1750,7 @@ window.BAI_GIANG = {
      "kinh độ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Theo PowerPoint của thầy, slide “I. Vị trí của vật chuyển động tại các thời điểm” và ví dụ Hà Nội – Hải Phòng. PowerPoint ghi “phía Đông, cách khoảng 106 km”; toạ độ tính lại cho khoảng cách đường thẳng ≈ 89 km (106 km gần với đường bộ) – thầy/cô chọn số theo SGK. Năng lực số 1.1.NC1b: cho học sinh tra toạ độ hai thành phố bằng Google Maps (nhấp chuột phải vào địa điểm → hiện vĩ độ, kinh độ)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Theo PowerPoint của thầy, slide “I. Vị trí của vật chuyển động tại các thời điểm” và ví dụ Hà Nội – Hải Phòng. PowerPoint ghi “phía Đông, cách khoảng 106 km”; toạ độ tính lại cho khoảng cách đường thẳng ≈ 89 km (106 km gần với đường bộ) – thầy/cô chọn số theo SGK. Năng lực số 5.2.NC1b: cho học sinh tra toạ độ hai thành phố bằng Google Maps (nhấp chuột phải vào địa điểm → hiện vĩ độ, kinh độ)."
   },
   {
    "phut": 5,
@@ -2723,7 +2703,7 @@ window.BAI_GIANG = {
      "cả chuyến đi"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy, “Phiếu học tập số 5” (Bảng 4.1: s_TS = 400, d_TS = 400, s = 2 800, d = 1 200; kết luận: bằng nhau khi chuyển động thẳng, không đổi chiều). Vị trí trạm xăng 400 m, siêu thị 800 m, trường 1 200 m suy ra từ lời giải PowerPoint. Năng lực 5.3.NC1a: có thể cho học sinh vẽ lại sơ đồ này bằng phần mềm vẽ hoặc trang chiếu."
+   "meo": "Theo PowerPoint của thầy, “Phiếu học tập số 5” (Bảng 4.1: s_TS = 400, d_TS = 400, s = 2 800, d = 1 200; kết luận: bằng nhau khi chuyển động thẳng, không đổi chiều). Vị trí trạm xăng 400 m, siêu thị 800 m, trường 1 200 m suy ra từ lời giải PowerPoint. Năng lực 5.2.NC1b: có thể cho học sinh vẽ lại sơ đồ này bằng phần mềm vẽ hoặc trang chiếu."
   },
   {
    "phut": 4,
@@ -3229,7 +3209,7 @@ window.BAI_GIANG = {
      "kéo (chuột)"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026) để kiểm chứng phép cộng độ dịch chuyển (Phụ lục I: xác định độ dịch chuyển tổng hợp; năng lực số 5.2.NC1b – dùng phần mềm mô phỏng). Bài không có thí nghiệm SGK nên dùng mô phỏng PhET (nhúng được, bấm “Mở ngay trên slide”) và một video ví dụ thực tế trên Google Earth. Số liệu 6 – 8 – 10 trùng slide 16 để học sinh tự kiểm tra. Không có mạng: dùng giấy kẻ ô, vẽ 6 ô lên, 8 ô sang phải, đo đường chéo bằng thước (10 ô). Video là kênh luyện thi nhỏ: thầy/cô nên xem trước.",
+   "meo": "Slide thêm (13/12/2026) để kiểm chứng phép cộng độ dịch chuyển (Phụ lục I: xác định độ dịch chuyển tổng hợp, năng lực số 5.2.NC1b – dùng phần mềm mô phỏng). Bài không có thí nghiệm SGK nên dùng mô phỏng PhET (nhúng được, bấm “Mở ngay trên slide”) và một video ví dụ thực tế trên Google Earth. Số liệu 6 – 8 – 10 trùng slide 16 để học sinh tự kiểm tra. Không có mạng: dùng giấy kẻ ô, vẽ 6 ô lên, 8 ô sang phải, đo đường chéo bằng thước (10 ô). Video là kênh luyện thi nhỏ: thầy/cô nên xem trước.",
    "them": true
   },
   {
@@ -3249,8 +3229,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Mở Google Maps, tìm trường em. Nhấp chuột phải (hoặc chạm giữ) vào cổng trường → đọc **vĩ độ, kinh độ**. **[1.1.NC1b]**",
-          "en": "Open Google Maps and find your school. Right-click (or long-press) the gate → read its **latitude and longitude**. **[1.1.NC1b]**"
+          "vi": "Mở Google Maps, tìm trường em. Nhấp chuột phải (hoặc chạm giữ) vào cổng trường → đọc **vĩ độ, kinh độ**. ****",
+          "en": "Open Google Maps and find your school. Right-click (or long-press) the gate → read its **latitude and longitude**. ****"
          },
          {
           "vi": "Chọn điểm thứ hai là một nơi công cộng gần trường (chợ, bưu điện…). Dùng **“Đo khoảng cách”** để đo đoạn thẳng nối hai điểm → **độ lớn độ dịch chuyển d**; xem hướng trên la bàn bản đồ. **[5.2.NC1b]**",
@@ -3261,8 +3241,8 @@ window.BAI_GIANG = {
           "en": "Tap **“Directions”** (walking or cycling) → the map gives the **distance s** along the real route."
          },
          {
-          "vi": "Vẽ sơ đồ: chụp màn hình, vẽ mũi tên d⃗ và đường đi s bằng công cụ vẽ hoặc trang chiếu; ghi s, d, hướng. **[5.3.NC1a]**",
-          "en": "Make a diagram: take a screenshot, draw the arrow d⃗ and the route s with a drawing tool or slides; write s, d and the direction. **[5.3.NC1a]**"
+          "vi": "Vẽ sơ đồ: chụp màn hình, vẽ mũi tên d⃗ và đường đi s bằng công cụ vẽ hoặc trang chiếu; ghi s, d, hướng. ****",
+          "en": "Make a diagram: take a screenshot, draw the arrow d⃗ and the route s with a drawing tool or slides; write s, d and the direction. ****"
          }
         ],
         "so": true
@@ -3369,7 +3349,7 @@ window.BAI_GIANG = {
      "ảnh chụp màn hình"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (1.1.NC1b, 5.2.NC1b, 5.3.NC1a) và yêu cầu “xác định được vị trí của một địa điểm trên bản đồ dựa trên toạ độ và hướng”, “vẽ được sơ đồ chuyển động”. Trên lớp: giáo viên làm mẫu 3–5 phút trên máy chiếu; học sinh làm đầy đủ ở nhà với lộ trình nhà – trường (đúng nhiệm vụ về nhà trong PowerPoint). Cách đo trên Google Maps máy tính: nhấp chuột phải → “Đo khoảng cách”; điện thoại: chạm giữ để thả ghim → “Đo khoảng cách”. Số liệu trong bảng là số liệu minh hoạ."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Hoạt động theo năng lực số của Phụ lục I/III (5.2.NC1b) và yêu cầu “xác định được vị trí của một địa điểm trên bản đồ dựa trên toạ độ và hướng”, “vẽ được sơ đồ chuyển động”. Trên lớp: giáo viên làm mẫu 3–5 phút trên máy chiếu; học sinh làm đầy đủ ở nhà với lộ trình nhà – trường (đúng nhiệm vụ về nhà trong PowerPoint). Cách đo trên Google Maps máy tính: nhấp chuột phải → “Đo khoảng cách”; điện thoại: chạm giữ để thả ghim → “Đo khoảng cách”. Số liệu trong bảng là số liệu minh hoạ."
   },
   {
    "phut": 3,

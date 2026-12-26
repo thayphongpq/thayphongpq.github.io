@@ -735,7 +735,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: group work, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tính chi phí năng lượng bằng bảng tính (5.2.NC1b); tìm kiếm thông tin tin cậy, làm sản phẩm số tuyên truyền (1.1.NC1b, 4.4.NC1a); hiểu AI giúp phát hiện hao phí và đánh giá câu trả lời AI (NLa, NLc). Củng cố công thức hiệu suất, cách tính W_ci, W_tp, hiệu suất động cơ nhiệt; luyện đọc công thức bằng tiếng Anh.",
+     "vi": "Tính chi phí năng lượng bằng bảng tính; tìm kiếm thông tin tin cậy, làm sản phẩm số tuyên truyền; hiểu AI giúp phát hiện hao phí và đánh giá câu trả lời AI (NLa, NLc). Củng cố công thức hiệu suất, cách tính W_ci, W_tp, hiệu suất động cơ nhiệt; luyện đọc công thức bằng tiếng Anh.",
      "en": "Work out energy costs in a spreadsheet; search reliable sources and make a digital campaign product; see how AI finds waste and judge an AI answer. Practise the efficiency formulas, E_useful, E_total and heat engine efficiency; read a formula aloud in English."
     },
     "noiDung": {
@@ -1088,32 +1088,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "3.1.NC1a",
+         "en": "3.1.NC1a"
         },
         {
-         "vi": "Tìm kiếm, lọc thông tin số về công nghệ hiệu suất cao và biện pháp giảm hao phí năng lượng.",
-         "en": "Search for and filter digital information about high-efficiency technology and ways to reduce wasted energy."
-        }
-       ],
-       [
-        {
-         "vi": "4.4.NC1a",
-         "en": "4.4.NC1a"
-        },
-        {
-         "vi": "Bảo vệ môi trường: làm sản phẩm số (poster, infographic, video ngắn) tuyên truyền nâng cao hiệu suất, giảm lãng phí.",
-         "en": "Protect the environment: make a digital product (poster, infographic, short video) that promotes efficiency and less waste."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng giải pháp công nghệ (bảng tính) tính hiệu suất, tối ưu chi phí năng lượng từ số liệu thực tế.",
-         "en": "Use technology (a spreadsheet) to work out efficiency and cut energy costs from real data."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: HS tạo và chỉnh sửa một infographic về hiệu suất của một số thiết bị và cách sử dụng hiệu quả (Hoạt động 4, làm tại nhà). Minh chứng: bản infographic có số liệu, ghi nguồn và bản nháp trước khi sửa.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -1180,7 +1160,7 @@ window.BAI_GIANG = {
      "đồ hoạ thông tin"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 4.4.NC1a, 5.2.NC1b; mục tiêu tích hợp AI; khung 3439 NLa, NLc). Thực hiện ở slide 16 (bảng tính chi phí), slide 17 (tìm kiếm, sản phẩm tuyên truyền), slide 18 (AI)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 3.1.NC1a, mục tiêu tích hợp AI, khung 3439 NLa, NLc). Thực hiện ở slide 16 (bảng tính chi phí), slide 17 (tìm kiếm, sản phẩm tuyên truyền), slide 18 (AI)."
   },
   {
    "phut": 4,
@@ -2848,8 +2828,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Trong bảng tính: cột B là P; ô C2 `=B2*5*30/1000`; ô D2 `=C2*2000`. Đổi số giờ, giá điện để thấy chi phí thay đổi. **[5.2.NC1b]**",
-          "en": "In a spreadsheet: column B is P; cell C2 `=B2*5*30/1000`; cell D2 `=C2*2000`. Change the hours and the price and watch the cost change. **[5.2.NC1b]**"
+          "vi": "Trong bảng tính: cột B là P; ô C2 `=B2*5*30/1000`; ô D2 `=C2*2000`. Đổi số giờ, giá điện để thấy chi phí thay đổi. ****",
+          "en": "In a spreadsheet: column B is P; cell C2 `=B2*5*30/1000`; cell D2 `=C2*2000`. Change the hours and the price and watch the cost change. ****"
          },
          {
           "vi": "Tiết kiệm mỗi tháng: 18 000 − 2 400 = **15 600 đ** cho một bóng; điện năng tiết kiệm 7,8 kWh.",
@@ -2926,7 +2906,7 @@ window.BAI_GIANG = {
      "chi phí"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số 5.2.NC1b (tính hiệu suất, tối ưu chi phí năng lượng từ số liệu thực tế) và yêu cầu “giải các bài toán thực tế… tính toán chi phí năng lượng dựa trên hiệu suất” của Phụ lục I. Giá 2 000 đ/kWh là SỐ LIỆU MINH HOẠ (giá điện sinh hoạt thực tế theo bậc thang) – cho học sinh dùng giá trên hoá đơn nhà mình. “60 W sợi đốt ≈ 8 W LED” là so sánh gần đúng; hình mới vl10-bai27/den-soi-dot-led.svg giải thích bằng hiệu suất gần đúng của slide 11 (60 · 5% = 3 W; 8 · 40% = 3,2 W ánh sáng). Đã tính lại: 9 kWh, 18 000 đ; 1,2 kWh, 2 400 đ; tiết kiệm 15 600 đ/tháng. Không có máy tính: tính bằng máy tính cầm tay."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: chia nhóm, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số 3.1.NC1a (tính hiệu suất, tối ưu chi phí năng lượng từ số liệu thực tế) và yêu cầu “giải các bài toán thực tế… tính toán chi phí năng lượng dựa trên hiệu suất” của Phụ lục I. Giá 2 000 đ/kWh là SỐ LIỆU MINH HOẠ (giá điện sinh hoạt thực tế theo bậc thang) – cho học sinh dùng giá trên hoá đơn nhà mình. “60 W sợi đốt ≈ 8 W LED” là so sánh gần đúng; hình mới vl10-bai27/den-soi-dot-led.svg giải thích bằng hiệu suất gần đúng của slide 11 (60 · 5% = 3 W; 8 · 40% = 3,2 W ánh sáng). Đã tính lại: 9 kWh, 18 000 đ; 1,2 kWh, 2 400 đ; tiết kiệm 15 600 đ/tháng. Không có máy tính: tính bằng máy tính cầm tay."
   },
   {
    "phut": 4,
@@ -2944,8 +2924,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**Tìm kiếm thông minh [1.1.NC1b]**",
-         "en": "**Smart searching [1.1.NC1b]**"
+         "vi": "**Tìm kiếm thông minh **",
+         "en": "**Smart searching **"
         }
        },
        {
@@ -2968,8 +2948,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**Sản phẩm số bảo vệ môi trường [4.4.NC1a]**",
-         "en": "**A digital product for the environment [4.4.NC1a]**"
+         "vi": "**Sản phẩm số bảo vệ môi trường **",
+         "en": "**A digital product for the environment **"
         }
        },
        {
@@ -3037,7 +3017,7 @@ window.BAI_GIANG = {
      "biến tần (inverter)"
     ]
    ],
-   "meo": "Theo năng lực số 1.1.NC1b, 4.4.NC1a của Phụ lục I/III và phẩm chất trách nhiệm (bảo vệ môi trường, ứng phó biến đổi khí hậu), chăm chỉ tìm hiểu công nghệ hiệu suất cao. Trên lớp chỉ hướng dẫn 4 phút; sản phẩm làm ở nhà, nộp trước bài sau. Không có mạng: dùng nhãn năng lượng thật trên đồ điện trong nhà làm nguồn số liệu."
+   "meo": "Theo năng lực số 3.1.NC1a của Phụ lục I/III và phẩm chất trách nhiệm (bảo vệ môi trường, ứng phó biến đổi khí hậu), chăm chỉ tìm hiểu công nghệ hiệu suất cao. Trên lớp chỉ hướng dẫn 4 phút; sản phẩm làm ở nhà, nộp trước bài sau. Không có mạng: dùng nhãn năng lượng thật trên đồ điện trong nhà làm nguồn số liệu."
   },
   {
    "phut": 5,

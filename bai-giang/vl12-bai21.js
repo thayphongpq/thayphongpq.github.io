@@ -549,7 +549,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, guided questioning. Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Mô tả mô hình nguyên tử gồm proton, neutron, electron; biểu diễn kí hiệu hạt nhân ᴬ_Z X; tính số neutron N = A − Z. Tính số proton, neutron, điện tích hạt nhân và số hạt trong một lượng chất; nêu khái niệm đồng vị, đồng vị bền và phóng xạ. Tìm và dùng mô phỏng (1.1.NC1b); đánh giá thông tin đa phương tiện (1.2.NC1b); mô tả cấu trúc đơn giản của một hệ thống AI: đầu vào – mô hình – đầu ra (NLd).",
+     "vi": "Mô tả mô hình nguyên tử gồm proton, neutron, electron; biểu diễn kí hiệu hạt nhân ᴬ_Z X; tính số neutron N = A − Z. Tính số proton, neutron, điện tích hạt nhân và số hạt trong một lượng chất; nêu khái niệm đồng vị, đồng vị bền và phóng xạ. Tìm và dùng mô phỏng (1.1.NC1b); đánh giá thông tin đa phương tiện; mô tả cấu trúc đơn giản của một hệ thống AI: đầu vào – mô hình – đầu ra (NLd).",
      "en": "Describe the atom with protons, neutrons and electrons; write ᴬ_Z X; find N = A − Z. Count protons, neutrons, the nuclear charge and the particles in a sample; define isotopes, stable and radioactive isotopes. Find and use simulations; judge multimedia sources; describe a simple AI system: input – model – output."
     },
     "noiDung": {
@@ -733,7 +733,7 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Giải thích các đặc điểm của đồng vị trong thực tế (Phụ lục I). Ghi nhớ thuật ngữ tiếng Anh của bài; hệ thống hoá kiến thức; giao sản phẩm số 3.1.NC1a.",
+     "vi": "Giải thích các đặc điểm của đồng vị trong thực tế (Phụ lục I). Ghi nhớ thuật ngữ tiếng Anh của bài; hệ thống hoá kiến thức; giao sản phẩm số 1.1.NC1b.",
      "en": "Explain features of isotopes in real life. Remember the English words; sum up the lesson; set the digital product."
     },
     "noiDung": {
@@ -1000,28 +1000,8 @@ window.BAI_GIANG = {
          "en": "1.1.NC1b"
         },
         {
-         "vi": "Tìm kiếm mô phỏng 3D về thí nghiệm tán xạ hạt α để hình dung kích thước hạt nhân.",
-         "en": "Search for 3D simulations of alpha scattering to picture the size of the nucleus."
-        }
-       ],
-       [
-        {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
-        },
-        {
-         "vi": "Đánh giá dữ liệu từ tài liệu đa phương tiện: hình ảnh mô hình nguyên tử nào đúng, chỗ nào không theo tỉ lệ.",
-         "en": "Judge information from multimedia sources: which atom pictures are correct, and which are not to scale."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo nội dung số (slide) biểu diễn kí hiệu hạt nhân và các nucleon một cách trực quan.",
-         "en": "Make digital content (slides) that shows nuclear symbols and nucleons clearly."
+         "vi": "Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số. Cụ thể trong bài: ở nhà, học sinh tìm và lọc 2 nguồn về thí nghiệm tán xạ hạt α; đối chiếu số liệu kích thước hạt nhân với SGK. Minh chứng: phiếu tìm kiếm thông tin.",
+         "en": "Apply search techniques to get data, information and content in digital environments."
         }
        ],
        [
@@ -2526,8 +2506,8 @@ window.BAI_GIANG = {
       [
        {
         "p": {
-         "vi": "**2. Đánh giá thông tin đa phương tiện (1.2.NC1b)**",
-         "en": "**2. Judge multimedia information (1.2.NC1b)**"
+         "vi": "**2. Đánh giá thông tin đa phương tiện **",
+         "en": "**2. Judge multimedia information **"
         }
        },
        {
@@ -2606,7 +2586,7 @@ window.BAI_GIANG = {
      "bảng tiêu chí"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.1.NC1b, 1.2.NC1b và khung 3439 NLc (Phụ lục I/III). Phụ lục nói “video mô phỏng 3D”: trang không dùng video → dùng mô phỏng tương tác PhET (học sinh tự tìm để rèn kĩ năng tìm kiếm; liên kết chính thức đã gắn ở slide 8 để đối chiếu). Mô hình Thomson chỉ giới thiệu để so sánh."
+   "meo": "Hoạt động cho năng lực số 1.1.NC1b và khung 3439 NLc (Phụ lục I/III). Phụ lục nói “video mô phỏng 3D”: trang không dùng video → dùng mô phỏng tương tác PhET (học sinh tự tìm để rèn kĩ năng tìm kiếm; liên kết chính thức đã gắn ở slide 8 để đối chiếu). Mô hình Thomson chỉ giới thiệu để so sánh."
   },
   {
    "phut": 6,
@@ -3293,8 +3273,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Sản phẩm số (3.1.NC1a):** làm 3–5 slide trình bày kí hiệu và thành phần (p, n, e) của 3 hạt nhân em chọn, có hình vẽ minh hoạ và ghi nguồn hình.",
-       "en": "**Digital product (3.1.NC1a):** make 3–5 slides that show the symbol and the particles (p, n, e) of 3 nuclei you choose, with pictures and their sources."
+       "vi": "**Sản phẩm số:** làm 3–5 slide trình bày kí hiệu và thành phần (p, n, e) của 3 hạt nhân em chọn, có hình vẽ minh hoạ và ghi nguồn hình.",
+       "en": "**Digital product:** make 3–5 slides that show the symbol and the particles (p, n, e) of 3 nuclei you choose, with pictures and their sources."
       },
       {
        "vi": "Làm bài tập Bài 21 trong sách bài tập; làm đề luyện tập Bài 21 trên trang.",
@@ -3347,7 +3327,7 @@ window.BAI_GIANG = {
      "năng lượng liên kết"
     ]
    ],
-   "meo": "Sản phẩm slide đáp ứng năng lực số 3.1.NC1a (Phụ lục I/III). Tiêu chí gợi ý: kí hiệu và số hạt đúng (5 điểm), hình minh hoạ rõ, có ghi “không theo tỉ lệ” (3 điểm), ghi nguồn (2 điểm)."
+   "meo": "Sản phẩm slide đáp ứng năng lực số 1.1.NC1b (Phụ lục I/III). Tiêu chí gợi ý: kí hiệu và số hạt đúng (5 điểm), hình minh hoạ rõ, có ghi “không theo tỉ lệ” (3 điểm), ghi nguồn (2 điểm)."
   },
   {
    "tieu": {

@@ -659,7 +659,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Tổ chức số liệu p, V, T vào bảng tính và dùng công thức bảng tính (1.3.NC1b, 5.2.NC1b); cải tiến prompt, kiểm chứng lời giải AI, đề xuất quy tắc dùng AI liêm chính, đánh giá giải pháp kĩ thuật theo lợi ích cộng đồng (NLc, NLb, NLa).",
+     "vi": "Tổ chức số liệu p, V, T vào bảng tính và dùng công thức bảng tính; cải tiến prompt, kiểm chứng lời giải AI, đề xuất quy tắc dùng AI liêm chính, đánh giá giải pháp kĩ thuật theo lợi ích cộng đồng (NLc, NLb, NLa).",
      "en": "Organise p, V, T data in a spreadsheet; improve prompts, check AI solutions, write rules for honest AI use, judge technical ideas by community benefit."
     },
     "noiDung": {
@@ -733,7 +733,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: group work, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Giải bài tập tính toán và giải thích thực tiễn: nén đẳng nhiệt, bóng thám không, bình khí bị vỡ, lượng khí thoát ra, nhận biết quá trình trên đồ thị p–T. Kiểm chứng lời giải Vận dụng 4 bằng mô phỏng; giải thích hiện tượng quả bóng giãn nở khi áp suất ngoài giảm; vận dụng phương trình Clapeyron cho khí cầu thám không. Củng cố kĩ năng giải nhanh các dạng bài tập, từ vựng Anh – Việt; giao sản phẩm số (3.1.NC1b) và quy tắc dùng AI (NLb).",
+     "vi": "Giải bài tập tính toán và giải thích thực tiễn: nén đẳng nhiệt, bóng thám không, bình khí bị vỡ, lượng khí thoát ra, nhận biết quá trình trên đồ thị p–T. Kiểm chứng lời giải Vận dụng 4 bằng mô phỏng; giải thích hiện tượng quả bóng giãn nở khi áp suất ngoài giảm; vận dụng phương trình Clapeyron cho khí cầu thám không. Củng cố kĩ năng giải nhanh các dạng bài tập, từ vựng Anh – Việt; giao sản phẩm số và quy tắc dùng AI (NLb).",
      "en": "Solve calculation problems and explain real-life facts: isothermal compression, the weather balloon, a tank that may burst, gas escaping, processes on a p–T graph. Check Practice 4 with a simulation; explain why a balloon expands when the outside pressure falls; use the Clapeyron equation for a weather balloon. Practise quick problem solving and vocabulary; set the digital product and the AI rules for homework."
     },
     "noiDung": {
@@ -843,7 +843,7 @@ window.BAI_GIANG = {
      "en": "Methods: solving real-life problems. Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Củng cố kĩ năng giải nhanh các dạng bài tập, từ vựng Anh – Việt; giao sản phẩm số (3.1.NC1b) và quy tắc dùng AI (NLb).",
+     "vi": "Củng cố kĩ năng giải nhanh các dạng bài tập, từ vựng Anh – Việt; giao sản phẩm số và quy tắc dùng AI (NLb).",
      "en": "Practise quick problem solving and vocabulary; set the digital product and the AI rules for homework."
     },
     "noiDung": {
@@ -1077,32 +1077,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
+         "vi": "3.2.NC1a",
+         "en": "3.2.NC1a"
         },
         {
-         "vi": "Tổ chức, sắp xếp số liệu p, V, T vào bảng hệ thống trong môi trường số để phân tích quy luật biến đổi.",
-         "en": "Organise p, V, T data into summary tables in a digital tool to analyse how they change."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng công cụ số, phần mềm tính toán để tính nhanh, chính xác trong các tình huống nhiệt động phức hợp.",
-         "en": "Use digital tools and calculation software to work quickly and accurately in complex thermal problems."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tự thiết kế sơ đồ tư duy số hoặc slide trình bày để giải thích, chứng minh vấn đề thực tiễn về khí lí tưởng.",
-         "en": "Design a digital mind map or slides to explain and prove a real-life fact about ideal gases."
+         "vi": "Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo. Cụ thể trong bài: ở nhà, học sinh chỉnh sửa, gộp lời giải của các bạn trong nhóm cho 2 bài tập thành một bản hoàn chỉnh. Minh chứng: bản lời giải chung, có ghi chỗ đã sửa.",
+         "en": "Work with new items of content and information: modify, refine, improve and combine them to create new, original items."
         }
        ],
        [
@@ -2248,8 +2228,8 @@ window.BAI_GIANG = {
        "en": "Pattern: two rows with the same amount of gas have the same pV/T ⇒ use this cell to check your solution."
       },
       {
-       "vi": "Dùng công thức của bảng tính (5.2.NC1b) thay cho bấm tay; chia sẻ bảng vào nhóm lớp.",
-       "en": "Use spreadsheet formulas (5.2.NC1b) instead of pressing keys by hand; share the table in the class group."
+       "vi": "Dùng công thức của bảng tính thay cho bấm tay; chia sẻ bảng vào nhóm lớp.",
+       "en": "Use spreadsheet formulas instead of pressing keys by hand; share the table in the class group."
       }
      ]
     }
@@ -2294,7 +2274,7 @@ window.BAI_GIANG = {
      "quy luật"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Đáp ứng năng lực số 1.3.NC1b (tổ chức dữ liệu p, V, T trong bảng hệ thống) và 5.2.NC1b (Phụ lục I/III). Bảng mẫu dùng số liệu Vận dụng 4 (slide 16) – đã tính lại p₂ = 40 · 0,5 · 285/300 = 19 atm. Không có máy tính: kẻ bảng trên giấy."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Đáp ứng năng lực số 3.2.NC1a (tổ chức dữ liệu p, V, T trong bảng hệ thống) và 3.2.NC1a (Phụ lục I/III). Bảng mẫu dùng số liệu Vận dụng 4 (slide 16) – đã tính lại p₂ = 40 · 0,5 · 285/300 = 19 atm. Không có máy tính: kẻ bảng trên giấy."
   },
   {
    "phut": 6,
@@ -3402,8 +3382,8 @@ window.BAI_GIANG = {
        "en": "Review Lesson 13; finish the practice problems and the Physics 12 workbook exercises; do the Lesson 13 practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (3.1.NC1b):** thiết kế sơ đồ tư duy số hoặc 3–5 slide hệ thống chương Khí lí tưởng (mô hình động học, các định luật, phương trình trạng thái, áp suất – động năng phân tử) và giải thích một ứng dụng thực tế (lốp xe, bình gas, bóng thám không, nồi áp suất…).",
-       "en": "**Digital product (3.1.NC1b):** design a digital mind map or 3–5 slides that sum up the chapter on ideal gases (kinetic model, gas laws, equation of state, pressure and molecular energy) and explain one real use (tyres, gas cylinders, weather balloons, pressure cookers…)."
+       "vi": "**Sản phẩm số:** thiết kế sơ đồ tư duy số hoặc 3–5 slide hệ thống chương Khí lí tưởng (mô hình động học, các định luật, phương trình trạng thái, áp suất – động năng phân tử) và giải thích một ứng dụng thực tế (lốp xe, bình gas, bóng thám không, nồi áp suất…).",
+       "en": "**Digital product:** design a digital mind map or 3–5 slides that sum up the chapter on ideal gases (kinetic model, gas laws, equation of state, pressure and molecular energy) and explain one real use (tyres, gas cylinders, weather balloons, pressure cookers…)."
       },
       {
        "vi": "Viết 3 quy tắc dùng AI có trách nhiệm khi làm bài tập Vật lí (NLb) và nộp kèm sản phẩm.",

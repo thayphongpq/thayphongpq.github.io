@@ -441,7 +441,7 @@ window.BAI_GIANG = {
      "en": "Name common waves; review amplitude, period and frequency of oscillations; know the objectives, digital skills and AI goals; meet the key words."
     },
     "noiDung": {
-     "vi": "Mục tiêu (Phụ lục I); năng lực số 1.3.NC1b, 3.1.NC1a, 5.2.NC1c, khung AI NLc, NLd; bảng từ vựng Lesson 8; câu hỏi mở đầu SGK tr.32 (sóng nước, sóng âm, sóng vô tuyến, sóng địa chấn); ô chữ 4 hàng, từ khoá WAVE.",
+     "vi": "Mục tiêu (Phụ lục I); năng lực số 1.1.NC1a, khung AI NLc, NLd; bảng từ vựng Lesson 8; câu hỏi mở đầu SGK tr.32 (sóng nước, sóng âm, sóng vô tuyến, sóng địa chấn); ô chữ 4 hàng, từ khoá WAVE.",
      "en": "Objectives; digital skills and AI goals; the Lesson 8 vocabulary list; the opening question on page 32 (water, sound, radio and seismic waves); a 4-row crossword with the keyword WAVE."
     },
     "sanPham": {
@@ -687,8 +687,8 @@ window.BAI_GIANG = {
      "en": "Graph analysis, pair discussion"
     },
     "mucTieu": {
-     "vi": "Nêu được hai nguyên nhân tạo sóng; mô tả được quá trình truyền sóng qua các thời điểm T/4, T/2, 3T/4, T; xác định được các điểm cùng pha, ngược pha, vuông pha. Tổ chức số liệu (x, u) thành bảng, vẽ đồ thị hình sin (1.3.NC1b, 3.1.NC1a); đóng vai “thuật toán” tìm đỉnh để xác định λ, A; mô tả hệ thống AI đầu vào – xử lí – hiển thị (NLc, NLd).",
-     "en": "State the two causes of a wave; describe how the wave travels at T/4, T/2, 3T/4 and T; identify points in phase, in antiphase and with a phase difference of π/2. Organise (x, u) data in a table and plot a sine graph (1.3.NC1b, 3.1.NC1a); act as a peak-finding “algorithm” to find λ and A; describe an AI system input – processing – display (NLc, NLd)."
+     "vi": "Nêu được hai nguyên nhân tạo sóng; mô tả được quá trình truyền sóng qua các thời điểm T/4, T/2, 3T/4, T; xác định được các điểm cùng pha, ngược pha, vuông pha. Tổ chức số liệu (x, u) thành bảng, vẽ đồ thị hình sin; đóng vai “thuật toán” tìm đỉnh để xác định λ, A; mô tả hệ thống AI đầu vào – xử lí – hiển thị (NLc, NLd).",
+     "en": "State the two causes of a wave; describe how the wave travels at T/4, T/2, 3T/4 and T; identify points in phase, in antiphase and with a phase difference of π/2. Organise (x, u) data in a table and plot a sine graph; act as a peak-finding “algorithm” to find λ and A; describe an AI system input – processing – display (NLc, NLd)."
     },
     "noiDung": {
      "vi": "Lực liên kết giữa các phần tử nước; nguồn dao động bên ngoài; Hình 8.2: M cách O λ/4 trễ pha π/2, N cách O λ/2 trễ pha π; câu hỏi SGK tr.33 về Hình 8.2d. Bảng 11 số đo u theo x (có sai số nhỏ); quy tắc tìm đỉnh: điểm lớn hơn hai điểm bên cạnh; λ = khoảng cách hai đỉnh liền kề, A = trung bình (uₘₐₓ − uₘᵢₙ)/2; sơ đồ khối hệ thống AI; so sánh với đọc đồ thị thủ công.",
@@ -1095,32 +1095,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
+         "vi": "1.1.NC1a",
+         "en": "1.1.NC1a"
         },
         {
-         "vi": "Tổ chức, sắp xếp số liệu bước sóng, biên độ, tần số (từ mô phỏng, bảng đo) thành bảng có cấu trúc.",
-         "en": "Organise data on wavelength, amplitude and frequency (from simulations and tables) into a structured table."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Tạo nội dung số: vẽ đồ thị hình sin u – x trên bảng tính, sơ đồ sóng.",
-         "en": "Create digital content: plot a sine u–x graph in a spreadsheet and draw a wave diagram."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1c",
-         "en": "5.2.NC1c"
-        },
-        {
-         "vi": "Tuỳ chỉnh thông số trong phần mềm mô phỏng sóng (tần số, biên độ, độ căng) để thấy mối liên hệ giữa các đại lượng.",
-         "en": "Adjust settings in a wave simulation (frequency, amplitude, tension) to see how the quantities are related."
+         "vi": "Đáp ứng được nhu cầu thông tin. Cụ thể trong bài: HS viết được 1 câu hỏi muốn tìm hiểu về sóng trong đời sống, chọn được 2 nguồn trả lời đúng câu hỏi đó và tự kiểm tra thông tin tìm được đã đủ hay còn thiếu; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Meet information needs."
         }
        ],
        [
@@ -1187,7 +1167,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 8: 1.3.NC1b, 3.1.NC1a, 5.2.NC1c; NLc, NLd). Hoạt động cụ thể: slide 13 (5.2.NC1c – chỉnh thông số mô phỏng) và slide 17 (1.3.NC1b, 3.1.NC1a, NLc, NLd – làm được cả khi không có mạng)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục III (Bài 8: 1.1.NC1a, NLc, NLd). Hoạt động cụ thể: slide 13 (1.1.NC1a – chỉnh thông số mô phỏng) và slide 17 (NLc, NLd – làm được cả khi không có mạng)."
   },
   {
    "phut": 4,
@@ -2287,7 +2267,7 @@ window.BAI_GIANG = {
      "đồng hồ bấm giờ"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm): năng lực số 5.2.NC1c (tuỳ chỉnh thông số phần mềm mô phỏng sóng) theo Phụ lục III. Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Bản tiếng Việt: thay locale=en bằng locale=vi trong đường dẫn. Không có mạng: dùng sợi dây mềm 3–4 m cho học sinh rung thật, hoặc bỏ qua slide này (thiếu giờ). Số đo ghi vào bảng để dùng ở slide 17 (1.3.NC1b). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (góc thí nghiệm): năng lực số 1.1.NC1a (tuỳ chỉnh thông số phần mềm mô phỏng sóng) theo Phụ lục III. Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Bản tiếng Việt: thay locale=en bằng locale=vi trong đường dẫn. Không có mạng: dùng sợi dây mềm 3–4 m cho học sinh rung thật, hoặc bỏ qua slide này (thiếu giờ). Số đo ghi vào bảng để dùng ở slide 17. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -2760,8 +2740,8 @@ window.BAI_GIANG = {
        "en": "λ = the distance between neighbouring crests; A = (mean u at crests − mean u at troughs)/2."
       },
       {
-       "vi": "**Không có máy:** làm trên giấy. **Có máy:** nhập hai cột x, u vào bảng tính, vẽ biểu đồ đường (1.3.NC1b, 3.1.NC1a).",
-       "en": "**No computer:** do it on paper. **With a computer:** type columns x and u into a spreadsheet and draw a line chart (1.3.NC1b, 3.1.NC1a)."
+       "vi": "**Không có máy:** làm trên giấy. **Có máy:** nhập hai cột x, u vào bảng tính, vẽ biểu đồ đường.",
+       "en": "**No computer:** do it on paper. **With a computer:** type columns x and u into a spreadsheet and draw a line chart."
       }
      ]
     },
@@ -2865,7 +2845,7 @@ window.BAI_GIANG = {
      "kết quả, đầu ra"
     ]
    ],
-   "meo": "Hoạt động năng lực số/AI theo Phụ lục III (1.3.NC1b, 3.1.NC1a; mục tiêu AI nhận diện mẫu đồ thị hình sin; NLc so với đọc đồ thị thủ công; NLd sơ đồ đầu vào – mô hình – hiển thị), làm được cả khi không có mạng (bảng in). Số liệu do bài giảng tạo từ u = 3cos(2πx/40) cm cộng sai số ±0,1 cm. Liên hệ: hệ thống cảnh báo sóng thần dùng cảm biến và thuật toán phân tích sóng."
+   "meo": "Hoạt động năng lực số/AI theo Phụ lục III (mục tiêu AI nhận diện mẫu đồ thị hình sin, NLc so với đọc đồ thị thủ công, NLd sơ đồ đầu vào – mô hình – hiển thị), làm được cả khi không có mạng (bảng in). Số liệu do bài giảng tạo từ u = 3cos(2πx/40) cm cộng sai số ±0,1 cm. Liên hệ: hệ thống cảnh báo sóng thần dùng cảm biến và thuật toán phân tích sóng."
   },
   {
    "phut": 5,
@@ -3495,16 +3475,16 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Ôn:** học phần sóng cơ, các đặc trưng của sóng; vẽ sơ đồ tư duy bài 8 (có thể vẽ trên máy – 3.1.NC1a).",
-       "en": "**Review:** mechanical waves and their quantities; draw a mind map of Lesson 8 (you may draw it on a computer – 3.1.NC1a)."
+       "vi": "**Ôn:** học phần sóng cơ, các đặc trưng của sóng; vẽ sơ đồ tư duy bài 8 (có thể vẽ trên máy – 1.1.NC1a).",
+       "en": "**Review:** mechanical waves and their quantities; draw a mind map of Lesson 8 (you may draw it on a computer – 1.1.NC1a)."
       },
       {
        "vi": "**Luyện:** làm bài tập còn lại trong SGK; Worksheet 8 (phiếu tiếng Anh) và đề luyện tập Bài 8 trên trang.",
        "en": "**Practise:** finish the textbook exercises, Worksheet 8 (English) and the Lesson 8 practice test on the website."
       },
       {
-       "vi": "**Rèn (năng lực số, AI):** mở PhET Wave on a String, ghi bảng 5 lần đo (f, λ, T, v) vào bảng tính; nhận xét v khi đổi f (1.3.NC1b, 5.2.NC1c).",
-       "en": "**Train (digital, AI):** open PhET Wave on a String and record 5 sets of readings (f, λ, T, v) in a spreadsheet; comment on v when f changes (1.3.NC1b, 5.2.NC1c)."
+       "vi": "**Rèn (năng lực số, AI):** mở PhET Wave on a String, ghi bảng 5 lần đo (f, λ, T, v) vào bảng tính; nhận xét v khi đổi f.",
+       "en": "**Train (digital, AI):** open PhET Wave on a String and record 5 sets of readings (f, λ, T, v) in a spreadsheet; comment on v when f changes."
       },
       {
        "vi": "Chuẩn bị Bài 9. Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ: sóng ngang, sóng dọc là gì? Sóng truyền năng lượng thế nào? Sóng âm?",

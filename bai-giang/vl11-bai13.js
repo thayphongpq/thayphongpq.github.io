@@ -396,7 +396,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; raise the question: the sound wave in a klong put tube is not a travelling wave – so what is it? Review interference (Lesson 12)."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.3.NC1a, 3.2.NC1a, 5.1.NC1a, AI NLc, NLd; bảng 7 từ vựng của Bộ; video biểu diễn đàn Klông pút và 3 nhận xét của PPT; câu hỏi mở đầu SGK tr.51; ô chữ 4 hàng, từ khoá NODE.",
+     "vi": "Mục tiêu; năng lực số 1.1.NC1c, AI NLc, NLd; bảng 7 từ vựng của Bộ; video biểu diễn đàn Klông pút và 3 nhận xét của PPT; câu hỏi mở đầu SGK tr.51; ô chữ 4 hàng, từ khoá NODE.",
      "en": "Objectives; digital skills and AI goals; the 7-word vocabulary list; a klong put performance video and 3 observations; the opening question on page 51; a 4-row crossword with the keyword NODE."
     },
     "sanPham": {
@@ -474,8 +474,8 @@ window.BAI_GIANG = {
      "en": "Group experiment with a soft rope; analysing figures"
     },
     "mucTieu": {
-     "vi": "Nêu được dụng cụ, các bước thí nghiệm tạo sóng dừng; mô tả được kết quả: có điểm đứng yên, điểm dao động mạnh nhất, số bó thay đổi theo tần số. Giải thích được sự tạo thành sóng dừng do sóng tới và sóng phản xạ giao thoa; nêu được nút, bụng; xác định được khoảng cách λ/2, λ/4; đếm được số nút, số bụng. Quan sát sóng dừng trên mô phỏng và thí nghiệm thật; ghi dữ liệu tần số – số bó (1.3.NC1a); xử lí sự cố thiết bị/mô phỏng (5.1.NC1a).",
-     "en": "Name the equipment and the steps of the standing wave experiment; describe the results: some points stay at rest, some oscillate most strongly, the number of loops changes with frequency. Explain that a standing wave is formed by the interference of the incident and reflected waves; define nodes and antinodes; find the distances λ/2 and λ/4; count nodes and antinodes. Watch standing waves in a simulation and a real experiment; record frequency–loop data (1.3.NC1a); fix problems with the equipment or simulation (5.1.NC1a)."
+     "vi": "Nêu được dụng cụ, các bước thí nghiệm tạo sóng dừng; mô tả được kết quả: có điểm đứng yên, điểm dao động mạnh nhất, số bó thay đổi theo tần số. Giải thích được sự tạo thành sóng dừng do sóng tới và sóng phản xạ giao thoa; nêu được nút, bụng; xác định được khoảng cách λ/2, λ/4; đếm được số nút, số bụng. Quan sát sóng dừng trên mô phỏng và thí nghiệm thật; ghi dữ liệu tần số – số bó; xử lí sự cố thiết bị/mô phỏng.",
+     "en": "Name the equipment and the steps of the standing wave experiment; describe the results: some points stay at rest, some oscillate most strongly, the number of loops changes with frequency. Explain that a standing wave is formed by the interference of the incident and reflected waves; define nodes and antinodes; find the distances λ/2 and λ/4; count nodes and antinodes. Watch standing waves in a simulation and a real experiment; record frequency–loop data; fix problems with the equipment or simulation."
     },
     "noiDung": {
      "vi": "Phiếu học tập số 1; Hình 13.1 vẽ lại; 3 bước tiến hành; nhận xét của PPT; điều kiện để có sóng dừng (rút ra từ thí nghiệm). Phiếu học tập số 2; định nghĩa sóng dừng; nút (hai sóng ngược pha), bụng (đồng pha); Hình 13.2–13.3 vẽ lại; chú ý: trường hợp đặc biệt của giao thoa; câu hỏi số nút, số bụng; giải thích sóng dừng trên dây PQ. PhET Sóng trên một sợi dây (Dao động, Đầu cố định, Không giảm chấn); video “Standing Waves Part I: Demonstration”.",
@@ -580,8 +580,8 @@ window.BAI_GIANG = {
      "en": "A–B–C–D answer cards; individual"
     },
     "mucTieu": {
-     "vi": "Vận dụng L = nλ/2, v = λf; xử lí dữ liệu thực nghiệm, so sánh lí thuyết (1.3.NC1a, 3.2.NC1a); hiểu công cụ AI nhận diện nút, bụng và đánh giá độ chính xác (NLc), đề xuất hệ thống cảnh báo (NLd); củng cố qua trò chơi.",
-     "en": "Apply L = nλ/2 and v = λf; process experimental data and compare it with theory (1.3.NC1a, 3.2.NC1a); understand AI tools that find nodes and antinodes and judge their accuracy (NLc), propose a warning system (NLd); review through games."
+     "vi": "Vận dụng L = nλ/2, v = λf; xử lí dữ liệu thực nghiệm, so sánh lí thuyết; hiểu công cụ AI nhận diện nút, bụng và đánh giá độ chính xác (NLc), đề xuất hệ thống cảnh báo (NLd); củng cố qua trò chơi.",
+     "en": "Apply L = nλ/2 and v = λf; process experimental data and compare it with theory; understand AI tools that find nodes and antinodes and judge their accuracy (NLc), propose a warning system (NLd); review through games."
     },
     "noiDung": {
      "vi": "Luyện tập 1, 2 SGK tr.54 (1,2 m và 0,4 m; ≈ 10,6 m/s); bảng dữ liệu tần số – số bó (f₁ ≈ 12 Hz, v ≈ 24 m/s); AI nhận diện nút – bụng; hộp quà 8 ô (3 câu Củng cố của PPT); đúng/sai 6 câu.",
@@ -740,8 +740,8 @@ window.BAI_GIANG = {
      "en": "Individual work, then pair discussion"
     },
     "mucTieu": {
-     "vi": "Vận dụng L = nλ/2, v = λf; xử lí dữ liệu thực nghiệm, so sánh lí thuyết (1.3.NC1a, 3.2.NC1a); hiểu công cụ AI nhận diện nút, bụng và đánh giá độ chính xác (NLc), đề xuất hệ thống cảnh báo (NLd); củng cố qua trò chơi.",
-     "en": "Apply L = nλ/2 and v = λf; process experimental data and compare it with theory (1.3.NC1a, 3.2.NC1a); understand AI tools that find nodes and antinodes and judge their accuracy (NLc), propose a warning system (NLd); review through games."
+     "vi": "Vận dụng L = nλ/2, v = λf; xử lí dữ liệu thực nghiệm, so sánh lí thuyết; hiểu công cụ AI nhận diện nút, bụng và đánh giá độ chính xác (NLc), đề xuất hệ thống cảnh báo (NLd); củng cố qua trò chơi.",
+     "en": "Apply L = nλ/2 and v = λf; process experimental data and compare it with theory; understand AI tools that find nodes and antinodes and judge their accuracy (NLc), propose a warning system (NLd); review through games."
     },
     "noiDung": {
      "vi": "Luyện tập 1, 2 SGK tr.54 (1,2 m và 0,4 m; ≈ 10,6 m/s); bảng dữ liệu tần số – số bó (f₁ ≈ 12 Hz, v ≈ 24 m/s); AI nhận diện nút – bụng; hộp quà 8 ô (3 câu Củng cố của PPT); đúng/sai 6 câu.",
@@ -1057,32 +1057,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.1.NC1c",
+         "en": "1.1.NC1c"
         },
         {
-         "vi": "Ghi, lưu và sắp xếp dữ liệu thực nghiệm (tần số, số bụng, số nút) trong bảng tính để so sánh với điều kiện sóng dừng.",
-         "en": "Record, store and organise experimental data (frequency, number of antinodes and nodes) in a spreadsheet and compare it with the standing wave condition."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Cắt ảnh từ video quay chậm sóng dừng, đánh dấu nút – bụng, đưa vào báo cáo số của nhóm.",
-         "en": "Take frames from a slow-motion video of a standing wave, mark the nodes and antinodes and put them into the group's digital report."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Nhận ra sự cố khi tạo sóng dừng (tần số rung không ổn định, hình mờ, mô phỏng giảm chấn) và đề xuất cách điều chỉnh.",
-         "en": "Spot problems when making standing waves (unstable vibration frequency, blurry pattern, damping in the simulation) and suggest how to fix them."
+         "vi": "Chỉ cho người khác cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng. Cụ thể trong bài: HS tìm được 2 nguồn về sóng dừng trong nhạc cụ và viết được bản chỉ dẫn từng bước để bạn tìm lại đúng nội dung; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Show others how to access this data, information and content and how to move between them."
         }
        ],
        [
@@ -2068,8 +2048,8 @@ window.BAI_GIANG = {
            "en": "Pause the video and point to the nodes and antinodes. Say in English: “There are … loops, … nodes and … antinodes.”"
           },
           {
-           "vi": "Nhận xét: giữa hai tần số tạo sóng dừng, hình trên dây không ổn định (5.1.NC1a: phải chỉnh tần số thật chính xác).",
-           "en": "Notice that between two standing-wave frequencies the pattern is not steady (5.1.NC1a: the frequency must be set precisely)."
+           "vi": "Nhận xét: giữa hai tần số tạo sóng dừng, hình trên dây không ổn định (1.1.NC1c: phải chỉnh tần số thật chính xác).",
+           "en": "Notice that between two standing-wave frequencies the pattern is not steady (1.1.NC1c: the frequency must be set precisely)."
           }
          ]
         }
@@ -2153,7 +2133,7 @@ window.BAI_GIANG = {
      "ổn định"
     ]
    ],
-   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm). PhET Sóng trên một sợi dây trùng với gợi ý mô phỏng ở trang tóm tắt bai/vl11-b13. Video James Dann là thí nghiệm thật với bộ rung – thầy xem trước để chọn đoạn. Năng lực số 1.3.NC1a: ghi bảng tần số – số bó (dùng lại ở slide 19); 5.1.NC1a: xử lí hình không ổn định (giảm chấn, chỉnh tần số). Thiếu giờ: chỉ chiếu video 2 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm). PhET Sóng trên một sợi dây trùng với gợi ý mô phỏng ở trang tóm tắt bai/vl11-b13. Video James Dann là thí nghiệm thật với bộ rung – thầy xem trước để chọn đoạn. Năng lực số 1.1.NC1c: ghi bảng tần số – số bó (dùng lại ở slide 19); 1.1.NC1c: xử lí hình không ổn định (giảm chấn, chỉnh tần số). Thiếu giờ: chỉ chiếu video 2 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -2962,12 +2942,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**1.3.NC1a:** nhập bảng vào bảng tính chung, tính f/n, nhận xét có khớp f = n·v/(2L) không; tính v = 2L·f₁.",
-       "en": "**1.3.NC1a:** enter the table in the shared spreadsheet, calculate f/n, check whether it agrees with f = nv/(2L) and find v = 2L·f₁."
+       "vi": "**1.1.NC1c:** nhập bảng vào bảng tính chung, tính f/n, nhận xét có khớp f = n·v/(2L) không; tính v = 2L·f₁.",
+       "en": "**1.1.NC1c:** enter the table in the shared spreadsheet, calculate f/n, check whether it agrees with f = nv/(2L) and find v = 2L·f₁."
       },
       {
-       "vi": "**3.2.NC1a, AI – NLc:** cắt một khung hình từ video quay chậm; công cụ phân tích video có AI theo dõi chuyển động có thể tô các điểm đứng yên (nút) và điểm dao động mạnh (bụng). So kết quả của AI với vị trí em đo bằng thước: sai bao nhiêu cm? Khi nào AI dễ sai (video mờ, rung tay, ánh sáng yếu)?",
-       "en": "**3.2.NC1a, AI – NLc:** take one frame from the slow-motion video; a video analysis tool with AI motion tracking can mark the points at rest (nodes) and the points that move most (antinodes). Compare the AI result with your ruler measurements: how many cm off is it? When is the AI likely to be wrong (blurry video, shaky hands, poor light)?"
+       "vi": "**1.1.NC1c, AI – NLc:** cắt một khung hình từ video quay chậm; công cụ phân tích video có AI theo dõi chuyển động có thể tô các điểm đứng yên (nút) và điểm dao động mạnh (bụng). So kết quả của AI với vị trí em đo bằng thước: sai bao nhiêu cm? Khi nào AI dễ sai (video mờ, rung tay, ánh sáng yếu)?",
+       "en": "**1.1.NC1c, AI – NLc:** take one frame from the slow-motion video; a video analysis tool with AI motion tracking can mark the points at rest (nodes) and the points that move most (antinodes). Compare the AI result with your ruler measurements: how many cm off is it? When is the AI likely to be wrong (blurry video, shaky hands, poor light)?"
       },
       {
        "vi": "**AI – NLd:** phác thảo hệ thống cảnh báo cho một cây cầu: cảm biến đo tần số rung → AI so với các tần số sóng dừng nguy hiểm của cầu → cảnh báo, hạn chế xe.",
@@ -3065,7 +3045,7 @@ window.BAI_GIANG = {
      "hệ thống cảnh báo"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp — Hoạt động năng lực số & AI theo Phụ lục III Bài 13: 1.3.NC1a (quản lí dữ liệu số bụng, số nút, so với lí thuyết), 3.2.NC1a (dữ liệu từ video quay chậm vào báo cáo số), mục tiêu AI và NLc (công cụ phân tích video nhận diện nút, bụng; đánh giá độ chính xác so với quan sát thủ công), NLd (hệ thống AI cảnh báo rung chấn/sóng dừng nguy hiểm dựa trên cảm biến tần số). Bảng số liệu là số liệu minh hoạ do bài giảng đặt (đã tính: f/n = 12,1; 12,0; 12,07; 11,98; trung bình ≈ 12,0 Hz; v ≈ 24 m/s). Làm được không cần mạng (bảng giấy); có mạng thì dùng Google Sheets và số liệu nhóm tự đo ở slide 11."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp — Hoạt động năng lực số & AI theo Phụ lục III Bài 13: 1.1.NC1c (quản lí dữ liệu số bụng, số nút, so với lí thuyết; dữ liệu từ video quay chậm vào báo cáo số), mục tiêu AI và NLc (công cụ phân tích video nhận diện nút, bụng; đánh giá độ chính xác so với quan sát thủ công), NLd (hệ thống AI cảnh báo rung chấn/sóng dừng nguy hiểm dựa trên cảm biến tần số). Bảng số liệu là số liệu minh hoạ do bài giảng đặt (đã tính: f/n = 12,1; 12,0; 12,07; 11,98; trung bình ≈ 12,0 Hz; v ≈ 24 m/s). Làm được không cần mạng (bảng giấy); có mạng thì dùng Google Sheets và số liệu nhóm tự đo ở slide 11."
   },
   {
    "phut": 3,
@@ -3605,8 +3585,8 @@ window.BAI_GIANG = {
        "en": "Learn the theory of Lesson 13; do the Physics 11 workbook exercises and the Lesson 13 practice test on the website."
       },
       {
-       "vi": "**Thực hành số (1.3.NC1a, 3.2.NC1a):** buộc một sợi dây cao su, lắc đều tạo sóng dừng 1, 2, 3 bó; quay chậm bằng điện thoại; cắt ảnh, đánh dấu nút – bụng, làm báo cáo số 1 trang kèm 2 câu tiếng Anh.",
-       "en": "**Digital practice (1.3.NC1a, 3.2.NC1a):** tie a rubber cord, shake it steadily to make standing waves with 1, 2 and 3 loops; film them in slow motion; take frames, mark the nodes and antinodes and make a one-page digital report with 2 English sentences."
+       "vi": "**Thực hành số:** buộc một sợi dây cao su, lắc đều tạo sóng dừng 1, 2, 3 bó; quay chậm bằng điện thoại; cắt ảnh, đánh dấu nút – bụng, làm báo cáo số 1 trang kèm 2 câu tiếng Anh.",
+       "en": "**Digital practice:** tie a rubber cord, shake it steadily to make standing waves with 1, 2 and 3 loops; film them in slow motion; take frames, mark the nodes and antinodes and make a one-page digital report with 2 English sentences."
       },
       {
        "vi": "**AI (NLc, NLd):** nếu có, thử một ứng dụng theo dõi chuyển động trong video; ghi lại AI tìm nút đúng hay sai. Viết 3 câu mô tả ý tưởng hệ thống AI cảnh báo rung cho cầu: dữ liệu vào – AI xử lí – cảnh báo ra.",
@@ -3655,7 +3635,7 @@ window.BAI_GIANG = {
      "dây cao su"
     ]
    ],
-   "meo": "Nhiệm vụ về nhà bổ sung theo năng lực số và AI của Phụ lục III (1.3.NC1a, 3.2.NC1a, NLc, NLd). PPT không có slide nhiệm vụ về nhà."
+   "meo": "Nhiệm vụ về nhà bổ sung theo năng lực số và AI của Phụ lục III (NLc, NLd). PPT không có slide nhiệm vụ về nhà."
   },
   {
    "tieu": {

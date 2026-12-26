@@ -567,8 +567,8 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, modelling (graphs). Techniques: think – pair – share, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Nêu và phân biệt được chu kì T, tần số f, giá trị cực đại (I₀, U₀) và giá trị hiệu dụng (I, U); đọc được đồ thị i – t. Dùng phần mềm mô phỏng làm giải pháp công nghệ để hình dung sự biến thiên của dòng điện (5.2.NC1b, NLc); tổ chức dữ liệu I₀, I, U₀, U trong bảng tính có cấu trúc (1.3.NC1b).",
-     "en": "State and tell apart T, f, peak values (I₀, U₀) and r.m.s. values (I, U); read an i–t graph. Use a simulation to picture how the current changes (5.2.NC1b, NLc); organise I₀, I, U₀, U in a structured spreadsheet (1.3.NC1b)."
+     "vi": "Nêu và phân biệt được chu kì T, tần số f, giá trị cực đại (I₀, U₀) và giá trị hiệu dụng (I, U); đọc được đồ thị i – t. Dùng phần mềm mô phỏng làm giải pháp công nghệ để hình dung sự biến thiên của dòng điện (NLc); tổ chức dữ liệu I₀, I, U₀, U trong bảng tính có cấu trúc.",
+     "en": "State and tell apart T, f, peak values (I₀, U₀) and r.m.s. values (I, U); read an i–t graph. Use a simulation to picture how the current changes (NLc); organise I₀, I, U₀, U in a structured spreadsheet."
     },
     "noiDung": {
      "vi": "u = U₀cos(ωt + φᵤ), i = I₀cos(ωt + φᵢ); định nghĩa giá trị hiệu dụng theo tác dụng nhiệt, I = I₀/√2, U = U₀/√2; Hoạt động tr74 (Hình 17.3). Tìm và chạy mô phỏng máy phát; lập bảng Thiết bị – U – U₀ – I – I₀ bằng công thức =B2*SQRT(2).",
@@ -895,8 +895,8 @@ window.BAI_GIANG = {
      "en": "Methods: solving real-life problems. Techniques: task assignment, assessment with criteria/checklist."
     },
     "mucTieu": {
-     "vi": "Vận dụng nguyên tắc tạo dòng điện xoay chiều để thiết kế mô hình thực tế, liên hệ địa phương ven biển. Hệ thống kiến thức, từ vựng; giao sản phẩm số (3.1.NC1a, 1.3.NC1b).",
-     "en": "Use the principle of producing AC to design a real model linked to our coastal area. Sum up knowledge and vocabulary; give the digital products (3.1.NC1a, 1.3.NC1b)."
+     "vi": "Vận dụng nguyên tắc tạo dòng điện xoay chiều để thiết kế mô hình thực tế, liên hệ địa phương ven biển. Hệ thống kiến thức, từ vựng; giao sản phẩm số.",
+     "en": "Use the principle of producing AC to design a real model linked to our coastal area. Sum up knowledge and vocabulary; give the digital products."
     },
     "noiDung": {
      "vi": "Nhiệm vụ nhóm làm ở nhà: mô hình sóng làm nam châm chuyển động trong cuộn dây, đèn LED nhấp nháy. Ghép thẻ Anh – Việt; tổng kết 4 ý; nhiệm vụ về nhà: slide/sơ đồ động về máy phát, bảng tính 5 thiết bị, chuẩn bị Bài 18.",
@@ -1147,32 +1147,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
+         "vi": "1.2.NC1a",
+         "en": "1.2.NC1a"
         },
         {
-         "vi": "Tạo nội dung số (slide, sơ đồ động) mô tả cấu tạo máy phát và cách tạo ra dòng điện xoay chiều.",
-         "en": "Make digital content (slides, an animated diagram) that shows the parts of a generator and how it makes AC."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng phần mềm mô phỏng để thấy cường độ dòng điện, điện áp biến thiên hình sin theo thời gian.",
-         "en": "Use simulation software to see the current and the voltage change like a sine wave with time."
-        }
-       ],
-       [
-        {
-         "vi": "1.3.NC1b",
-         "en": "1.3.NC1b"
-        },
-        {
-         "vi": "Sắp xếp dữ liệu giá trị cực đại (I₀, U₀) và hiệu dụng (I, U) trong bảng tính có cấu trúc để phân biệt các đặc trưng.",
-         "en": "Organise data on peak values (I₀, U₀) and r.m.s. values (I, U) in a structured spreadsheet to tell them apart."
+         "vi": "Đánh giá được độ tin cậy của các nguồn dữ liệu, thông tin và nội dung số. Cụ thể trong bài: ở nhà, học sinh so sánh 2 nguồn viết về quy tắc an toàn khi dùng điện xoay chiều theo 4 tiêu chí (đơn vị đăng, thời điểm, căn cứ, mức khớp với SGK), xếp loại độ tin cậy và nêu lí do. Minh chứng: Phiếu đánh giá nguồn.",
+         "en": "Evaluate how reliable sources of data, information and digital content are."
         }
        ],
        [
@@ -1248,7 +1228,7 @@ window.BAI_GIANG = {
      "lưới điện quốc gia"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng PhET, video dao động kí – 5.2.NC1b), slide 14 (mô phỏng, bảng tính), slide 19 (AI) và nhiệm vụ về nhà (slide 26 – slide trình bày 3.1.NC1a)."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 trong Phụ lục I/III. Hoạt động cụ thể ở slide 10 (mô phỏng PhET, video dao động kí – 1.2.NC1a), slide 14 (mô phỏng, bảng tính), slide 19 (AI) và nhiệm vụ về nhà (slide 26 – slide trình bày 1.2.NC1a)."
   },
   {
    "phut": 4,
@@ -2199,7 +2179,7 @@ window.BAI_GIANG = {
      "bộ chỉ thị"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 5.2.NC1b (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Mô phỏng PhET có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 1.2.NC1a (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Mô phỏng PhET có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 8,
@@ -2650,12 +2630,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Bước 1 – Mô phỏng (5.2.NC1b, NLc):** tìm “PhET generator simulation” (Đại học Colorado) hoặc phần mềm mô phỏng máy phát; cho nam châm quay nhanh dần; quan sát đèn sáng mạnh dần, kim vôn kế lắc qua lại hai phía (dòng đổi chiều) mạnh hơn **và** nhanh hơn. Đối chiếu với đồ thị hình sin trên dao động kí (video slide 10).",
-       "en": "**Step 1 – Simulation (5.2.NC1b, NLc):** search “PhET generator simulation” (University of Colorado) or another generator simulation; make the magnet spin faster; see the bulb get brighter and the voltmeter needle swing from side to side (the current reverses) further **and** faster. Compare with the sine wave on the oscilloscope (video, slide 10)."
+       "vi": "**Bước 1 – Mô phỏng (NLc):** tìm “PhET generator simulation” (Đại học Colorado) hoặc phần mềm mô phỏng máy phát; cho nam châm quay nhanh dần; quan sát đèn sáng mạnh dần, kim vôn kế lắc qua lại hai phía (dòng đổi chiều) mạnh hơn **và** nhanh hơn. Đối chiếu với đồ thị hình sin trên dao động kí (video slide 10).",
+       "en": "**Step 1 – Simulation (NLc):** search “PhET generator simulation” (University of Colorado) or another generator simulation; make the magnet spin faster; see the bulb get brighter and the voltmeter needle swing from side to side (the current reverses) further **and** faster. Compare with the sine wave on the oscilloscope (video, slide 10)."
       },
       {
-       "vi": "**Bước 2 – Bảng tính (1.3.NC1b):** lập bảng có cấu trúc: Thiết bị | U ghi trên nhãn | U₀ = U·√2 | I | I₀ = I·√2. Dùng công thức trong bảng tính (ví dụ ô C2: =B2*SQRT(2)) để tính tự động.",
-       "en": "**Step 2 – Spreadsheet (1.3.NC1b):** make a structured table: Device | U on the label | U₀ = U·√2 | I | I₀ = I·√2. Use spreadsheet formulas (e.g. cell C2: =B2*SQRT(2)) to calculate automatically."
+       "vi": "**Bước 2 – Bảng tính:** lập bảng có cấu trúc: Thiết bị | U ghi trên nhãn | U₀ = U·√2 | I | I₀ = I·√2. Dùng công thức trong bảng tính (ví dụ ô C2: =B2*SQRT(2)) để tính tự động.",
+       "en": "**Step 2 – Spreadsheet:** make a structured table: Device | U on the label | U₀ = U·√2 | I | I₀ = I·√2. Use spreadsheet formulas (e.g. cell C2: =B2*SQRT(2)) to calculate automatically."
       }
      ],
      "so": true
@@ -2797,7 +2777,7 @@ window.BAI_GIANG = {
      "nhãn"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 5.2.NC1b, 1.3.NC1b và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đường dẫn đã kiểm tra có ở slide 10: PhET “Faraday's Electromagnetic Lab”, màn hình Generator – mô phỏng này có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem ở video dao động kí). Mô phỏng PhET tính theo định luật vật lí, không phải AI – nói rõ để học sinh phân biệt. Kiểm tra số: 1 100/220 = 5 A, 5√2 ≈ 7,07 A; 44/220 = 0,2 A, 0,2√2 ≈ 0,283 A; 220√2 ≈ 311 V. Nếu thiếu thời gian: làm bước 2 ở nhà."
+   "meo": "Hoạt động cho năng lực số 1.2.NC1a và NLc (Phụ lục I/III). Học sinh tự tìm theo từ khoá (đường dẫn đã kiểm tra có ở slide 10: PhET “Faraday's Electromagnetic Lab”, màn hình Generator – mô phỏng này có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem ở video dao động kí). Mô phỏng PhET tính theo định luật vật lí, không phải AI – nói rõ để học sinh phân biệt. Kiểm tra số: 1 100/220 = 5 A, 5√2 ≈ 7,07 A; 44/220 = 0,2 A, 0,2√2 ≈ 0,283 A; 220√2 ≈ 311 V. Nếu thiếu thời gian: làm bước 2 ở nhà."
   },
   {
    "phut": 8,
@@ -4102,12 +4082,12 @@ window.BAI_GIANG = {
        "en": "Review the lesson; finish the workbook exercises and the Lesson 17 practice test on the website."
       },
       {
-       "vi": "**Nội dung số (3.1.NC1a):** làm 3–5 slide (hoặc sơ đồ động) mô tả cấu tạo và nguyên tắc hoạt động của máy phát điện xoay chiều; ghi rõ nguồn hình ảnh.",
-       "en": "**Digital content (3.1.NC1a):** make 3–5 slides (or an animated diagram) showing the parts of an AC generator and how it works; give the sources of your pictures."
+       "vi": "**Nội dung số:** làm 3–5 slide (hoặc sơ đồ động) mô tả cấu tạo và nguyên tắc hoạt động của máy phát điện xoay chiều; ghi rõ nguồn hình ảnh.",
+       "en": "**Digital content:** make 3–5 slides (or an animated diagram) showing the parts of an AC generator and how it works; give the sources of your pictures."
       },
       {
-       "vi": "**Bảng dữ liệu (1.3.NC1b):** hoàn thiện bảng tính U, U₀, I, I₀ cho 5 thiết bị trong nhà em.",
-       "en": "**Data table (1.3.NC1b):** complete the spreadsheet of U, U₀, I, I₀ for 5 devices in your home."
+       "vi": "**Bảng dữ liệu:** hoàn thiện bảng tính U, U₀, I, I₀ cho 5 thiết bị trong nhà em.",
+       "en": "**Data table:** complete the spreadsheet of U, U₀, I, I₀ for 5 devices in your home."
       },
       {
        "vi": "Nhóm: chuẩn bị mô hình máy phát điện sóng biển. Xem trước Bài 18. Ứng dụng hiện tượng cảm ứng điện từ.",
@@ -4152,7 +4132,7 @@ window.BAI_GIANG = {
      "nguồn"
     ]
    ],
-   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn bài, SBT, xem trước Bài 18). Sản phẩm số đáp ứng 3.1.NC1a và 1.3.NC1b (Phụ lục I/III)."
+   "meo": "Theo PowerPoint KGV, slide “Hướng dẫn về nhà” (ôn bài, SBT, xem trước Bài 18). Sản phẩm số đáp ứng 1.2.NC1a (Phụ lục I/III)."
   },
   {
    "tieu": {

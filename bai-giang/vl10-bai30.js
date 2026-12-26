@@ -705,7 +705,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tổ chức, lưu trữ số liệu số (1.3.NC1a); tính v, p, p′, δp từ số liệu, vẽ biểu đồ cột (3.2.NC1a); so sánh động lượng trước và sau để kiểm chứng định luật. Nhận ra nguyên nhân sai số (ma sát, lỗi cổng quang…) và cách khắc phục (5.1.NC1a); hiểu quy trình thu thập dữ liệu cảm biến – thuật toán – đánh giá sai số (NLc), mô tả tín hiệu ngắt cổng quang (đầu vào) → kết quả động lượng (đầu ra) (NLd).",
+     "vi": "Tổ chức, lưu trữ số liệu số; tính v, p, p′, δp từ số liệu, vẽ biểu đồ cột; so sánh động lượng trước và sau để kiểm chứng định luật. Nhận ra nguyên nhân sai số (ma sát, lỗi cổng quang…) và cách khắc phục; hiểu quy trình thu thập dữ liệu cảm biến – thuật toán – đánh giá sai số (NLc), mô tả tín hiệu ngắt cổng quang (đầu vào) → kết quả động lượng (đầu ra) (NLd).",
      "en": "Organise and save digital data; work out v, p, p′ and δp, and draw a column chart; compare momentum before and after to test the law. Find causes of error (friction, light-gate faults…) and fixes; understand collect sensor data – algorithm – evaluate errors, and describe light-gate signal (input) → momentum result (output)."
     },
     "noiDung": {
@@ -795,7 +795,7 @@ window.BAI_GIANG = {
      "en": "Methods: task-based learning (learning product done at home). Techniques: task assignment, pair discussion."
     },
     "mucTieu": {
-     "vi": "Trình bày được kết quả thí nghiệm trong báo cáo 6 mục, kèm biểu đồ (3.2.NC1a). Hệ thống kiến thức, thuật ngữ dụng cụ; kiểm tra nhanh; thu dọn dụng cụ đúng cách.",
+     "vi": "Trình bày được kết quả thí nghiệm trong báo cáo 6 mục, kèm biểu đồ. Hệ thống kiến thức, thuật ngữ dụng cụ; kiểm tra nhanh; thu dọn dụng cụ đúng cách.",
      "en": "Present the results in a 6-part report with a chart. Sum up knowledge and equipment words; quick check; tidy up the equipment properly."
     },
     "noiDung": {
@@ -1050,32 +1050,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Quản lí dữ liệu: tổ chức, lưu trữ số liệu từ đồng hồ hiện số, cổng quang; so sánh động lượng trước và sau va chạm.",
-         "en": "Manage data: organise and save data from the digital timer and light gates; compare momentum before and after."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Giải quyết vấn đề kĩ thuật: nhận ra sai số do ma sát, lỗi cổng quang… và xử lí để số liệu chính xác hơn.",
-         "en": "Solve technical problems: find errors from friction, light gate faults… and fix them to get better data."
-        }
-       ],
-       [
-        {
-         "vi": "3.2.NC1a",
-         "en": "3.2.NC1a"
-        },
-        {
-         "vi": "Tích hợp nội dung số: đưa số liệu vào báo cáo số, kèm biểu đồ động lượng để đánh giá độ tin cậy của định luật.",
-         "en": "Integrate digital content: put your data into a digital report with a momentum chart to judge how reliable the law is."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS nhập số liệu trước và sau va chạm vào bảng tính, sắp xếp theo cột, dùng công thức để tính tốc độ, động lượng, độ chênh lệch (Hoạt động 4, làm tại nhà). Minh chứng: tệp bảng tính (hoặc bản in) có công thức và nhận xét.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -2504,8 +2484,8 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "Tạo tệp bảng tính tên “Nhom_…_Bai30”; mỗi thí nghiệm một trang tính. **[1.3.NC1a]**",
-          "en": "Make a spreadsheet file called “Group_…_Lesson30”, one sheet for each experiment. **[1.3.NC1a]**"
+          "vi": "Tạo tệp bảng tính tên “Nhom_…_Bai30”; mỗi thí nghiệm một trang tính. ****",
+          "en": "Make a spreadsheet file called “Group_…_Lesson30”, one sheet for each experiment. ****"
          },
          {
           "vi": "Cột A: m₁; B: m₂; C: t₁; D: t′. Ô d = 0,1 đặt ở H1.",
@@ -2516,8 +2496,8 @@ window.BAI_GIANG = {
           "en": "Formulas: v₁ `=$H$1/C2`; p `=A2*E2`; v′ `=$H$1/D2`; p′ `=(A2+B2)*G2`; difference `=ABS(p′−p)/p`."
          },
          {
-          "vi": "Vẽ biểu đồ cột p và p′ cho 3 lần đo; chèn biểu đồ vào báo cáo số. **[3.2.NC1a]**",
-          "en": "Draw a column chart of p and p′ for the 3 trials and put it in your digital report. **[3.2.NC1a]**"
+          "vi": "Vẽ biểu đồ cột p và p′ cho 3 lần đo; chèn biểu đồ vào báo cáo số. ****",
+          "en": "Draw a column chart of p and p′ for the 3 trials and put it in your digital report. ****"
          }
         ],
         "so": true
@@ -2582,7 +2562,7 @@ window.BAI_GIANG = {
      "ô (bảng tính)"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số Phụ lục I/III: 1.3.NC1a (tổ chức, lưu trữ dữ liệu đo) và 3.2.NC1a (báo cáo số kèm biểu đồ). Trong công thức, thay “p′”, “p” bằng địa chỉ ô thật (ví dụ `=ABS(H2−F2)/F2`); máy cài tiếng Việt dùng dấu ; thay cho dấu ,. Không có máy tính: tính bằng máy tính cầm tay, vẽ biểu đồ cột trên giấy kẻ ô."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số Phụ lục I/III: 1.3.NC1b (tổ chức, lưu trữ dữ liệu đo) và 1.3.NC1b (báo cáo số kèm biểu đồ). Trong công thức, thay “p′”, “p” bằng địa chỉ ô thật (ví dụ `=ABS(H2−F2)/F2`); máy cài tiếng Việt dùng dấu; thay cho dấu,. Không có máy tính: tính bằng máy tính cầm tay, vẽ biểu đồ cột trên giấy kẻ ô."
   },
   {
    "phut": 4,
@@ -3200,7 +3180,7 @@ window.BAI_GIANG = {
      "nằm ngang, cân bằng"
     ]
    ],
-   "meo": "Kết luận lấy đúng câu trả lời trong PowerPoint của thầy (“Động lượng trước và sau va chạm trong hai thí nghiệm gần bằng nhau. Nếu bỏ qua sai số của phép đo thì động lượng của 2 xe trước va chạm và sau va chạm bằng nhau.”). Bảng nguyên nhân – cách khắc phục là phần thêm theo năng lực số 5.1.NC1a (sai số do ma sát máng trượt, lỗi cổng quang) của Phụ lục I."
+   "meo": "Kết luận lấy đúng câu trả lời trong PowerPoint của thầy (“Động lượng trước và sau va chạm trong hai thí nghiệm gần bằng nhau. Nếu bỏ qua sai số của phép đo thì động lượng của 2 xe trước va chạm và sau va chạm bằng nhau.”). Bảng nguyên nhân – cách khắc phục là phần thêm theo năng lực số 1.3.NC1b (sai số do ma sát máng trượt, lỗi cổng quang) của Phụ lục I."
   },
   {
    "phut": 4,
@@ -3408,7 +3388,7 @@ window.BAI_GIANG = {
      "kết luận"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, trao đổi cặp đôi. — Mẫu báo cáo theo khung bài thực hành của hướng dẫn soạn; thầy/cô có thể thay bằng mẫu báo cáo in trong SGK. Báo cáo số (bảng tính + biểu đồ) thực hiện năng lực số 3.2.NC1a."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học dựa trên nhiệm vụ (sản phẩm học tập làm ở nhà) · Kĩ thuật: giao nhiệm vụ, trao đổi cặp đôi. — Mẫu báo cáo theo khung bài thực hành của hướng dẫn soạn; thầy/cô có thể thay bằng mẫu báo cáo in trong SGK. Báo cáo số (bảng tính + biểu đồ) thực hiện năng lực số 1.3.NC1b."
   },
   {
    "phut": 3,

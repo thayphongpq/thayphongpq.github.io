@@ -389,7 +389,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving, visual aids. Techniques: questioning, think – pair – share."
     },
     "mucTieu": {
-     "vi": "Ổn định nhóm thực hành; ôn kiến thức rơi tự do (Bài 10); nêu vấn đề “vật rơi rất nhanh, đo g bằng cách nào?”. Phân tích, chọn phương án đo g tối ưu; hiểu tính năng, nguyên tắc hoạt động của đồng hồ hiện số và cổng quang điện; nắm các bước tiến hành và quy tắc an toàn (5.2.NC1b).",
+     "vi": "Ổn định nhóm thực hành; ôn kiến thức rơi tự do (Bài 10); nêu vấn đề “vật rơi rất nhanh, đo g bằng cách nào?”. Phân tích, chọn phương án đo g tối ưu; hiểu tính năng, nguyên tắc hoạt động của đồng hồ hiện số và cổng quang điện; nắm các bước tiến hành và quy tắc an toàn.",
      "en": "Organise lab groups; review free fall; raise the question “objects fall very fast – how can we measure g?”. Compare methods and choose the best way to measure g; understand the digital timer and the photogate; learn the procedure and safety rules."
     },
     "noiDung": {
@@ -503,7 +503,7 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), visual aids, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Phân tích, chọn phương án đo g tối ưu; hiểu tính năng, nguyên tắc hoạt động của đồng hồ hiện số và cổng quang điện; nắm các bước tiến hành và quy tắc an toàn (5.2.NC1b).",
+     "vi": "Phân tích, chọn phương án đo g tối ưu; hiểu tính năng, nguyên tắc hoạt động của đồng hồ hiện số và cổng quang điện; nắm các bước tiến hành và quy tắc an toàn.",
      "en": "Compare methods and choose the best way to measure g; understand the digital timer and the photogate; learn the procedure and safety rules."
     },
     "noiDung": {
@@ -589,7 +589,7 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), visual aids, cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Phân tích, chọn phương án đo g tối ưu; hiểu tính năng, nguyên tắc hoạt động của đồng hồ hiện số và cổng quang điện; nắm các bước tiến hành và quy tắc an toàn (5.2.NC1b). Lắp ráp, vận hành bộ dụng cụ; thu thập số liệu s, t nhanh, chính xác; ghi số liệu trung thực (1.3.NC1a, 5.1.NC1a).",
+     "vi": "Phân tích, chọn phương án đo g tối ưu; hiểu tính năng, nguyên tắc hoạt động của đồng hồ hiện số và cổng quang điện; nắm các bước tiến hành và quy tắc an toàn. Lắp ráp, vận hành bộ dụng cụ; thu thập số liệu s, t nhanh, chính xác; ghi số liệu trung thực.",
      "en": "Compare methods and choose the best way to measure g; understand the digital timer and the photogate; learn the procedure and safety rules. Set up and run the equipment; collect s and t data quickly and accurately; record honestly."
     },
     "noiDung": {
@@ -699,7 +699,7 @@ window.BAI_GIANG = {
      "en": "Methods: problem posing and solving (theoretical reasoning), visual aids, modelling (graphs), cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Phân biệt sai số hệ thống, sai số ngẫu nhiên; tính g trung bình, sai số phép đo trực tiếp (t) và gián tiếp (g); ghi kết quả đúng chữ số có nghĩa; vẽ, đọc đồ thị s – t², v – t. Tổ chức, lưu trữ số liệu bằng bảng tính (1.3.NC1a); nhận ra và khắc phục sự cố kĩ thuật (5.1.NC1a); mô tả quy trình thu thập – xử lí – đánh giá dữ liệu như hệ thống AI, đầu vào – đầu ra của hệ thống đo tự động (NLc, NLd).",
+     "vi": "Phân biệt sai số hệ thống, sai số ngẫu nhiên; tính g trung bình, sai số phép đo trực tiếp (t) và gián tiếp (g); ghi kết quả đúng chữ số có nghĩa; vẽ, đọc đồ thị s – t², v – t. Tổ chức, lưu trữ số liệu bằng bảng tính; nhận ra và khắc phục sự cố kĩ thuật; mô tả quy trình thu thập – xử lí – đánh giá dữ liệu như hệ thống AI, đầu vào – đầu ra của hệ thống đo tự động (NLc, NLd).",
      "en": "Tell systematic from random errors; find mean g, the errors of t and g; write the result with the right significant figures; draw and read the s–t² and v–t graphs. Organise and store data in a spreadsheet; find and fix technical faults; describe data collection – processing – evaluation like an AI system, and the input and output of an automatic measuring system."
     },
     "noiDung": {
@@ -1138,32 +1138,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Quản lí dữ liệu: tổ chức, lưu trữ số liệu t, s từ đồng hồ hiện số (bảng tính) để tính g.",
-         "en": "Manage data: organise and store the t and s data from the digital timer (in a spreadsheet) to calculate g."
-        }
-       ],
-       [
-        {
-         "vi": "5.1.NC1a",
-         "en": "5.1.NC1a"
-        },
-        {
-         "vi": "Giải quyết vấn đề kĩ thuật: phát hiện, khắc phục lỗi kết nối cổng quang, nam châm điện không nhả vật…",
-         "en": "Solve technical problems: find and fix faults such as a bad photogate connection or an electromagnet that does not release the object."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Giải pháp công nghệ: dùng đồng hồ hiện số và cổng quang thay cách đo thủ công để giảm sai số ngẫu nhiên.",
-         "en": "Technology solutions: use a digital timer and a photogate instead of measuring by hand to reduce random errors."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS nhập số liệu đo trên lớp vào bảng tính, dùng công thức tính  và sai số, so sánh với giá trị chuẩn (Hoạt động 4, làm tại nhà). Minh chứng: báo cáo thực hành kèm bảng tính (hoặc bản in).",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -1224,7 +1204,7 @@ window.BAI_GIANG = {
      "tự động"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (ghi số liệu), slide 15 (bảng tính – 1.3.NC1a), slide 16 (sự cố kĩ thuật – 5.1.NC1a), slide 6 (so sánh phương án – 5.2.NC1b), slide 17 (hệ thống đo tự động và AI – NLc, NLd)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số, mục tiêu tích hợp AI, khung 3439 NLc, NLd). Thực hiện ở slide 11 (ghi số liệu), slide 15 (bảng tính – 1.3.NC1b), slide 16 (sự cố kĩ thuật – 1.3.NC1b), slide 6 (so sánh phương án – 1.3.NC1b), slide 17 (hệ thống đo tự động và AI – NLc, NLd)."
   },
   {
    "phut": 4,
@@ -1684,7 +1664,7 @@ window.BAI_GIANG = {
      "phương án, phương pháp"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy, mục “II. Phương án thí nghiệm”: 1. Công thức xác định gia tốc rơi tự do; 2. Các đại lượng cần xác định: quãng đường rơi của trụ thép, thời gian rơi (công thức bị mất khi đọc, viết lại theo SGK: g = 2s/t²). Bảng so sánh phương án thêm vào theo yêu cầu Phụ lục I “phân tích các phương án, lựa chọn phương án tối ưu” và năng lực số 5.2.NC1b. Các thời gian 0,2 s và 0,4 s là giá trị gần đúng để so sánh (√(2·0,8/9,8) ≈ 0,40 s). Câu hỏi “dùng bi thép được không?” theo hoạt động SGK trang 48; SGK mục “Em có thể” gợi ý dùng camera điện thoại và phần mềm phân tích video – ứng với hàng thứ hai của bảng."
+   "meo": "Theo PowerPoint của thầy, mục “II. Phương án thí nghiệm”: 1. Công thức xác định gia tốc rơi tự do; 2. Các đại lượng cần xác định: quãng đường rơi của trụ thép, thời gian rơi (công thức bị mất khi đọc, viết lại theo SGK: g = 2s/t²). Bảng so sánh phương án thêm vào theo yêu cầu Phụ lục I “phân tích các phương án, lựa chọn phương án tối ưu” và năng lực số 1.3.NC1b. Các thời gian 0,2 s và 0,4 s là giá trị gần đúng để so sánh (√(2·0,8/9,8) ≈ 0,40 s). Câu hỏi “dùng bi thép được không?” theo hoạt động SGK trang 48; SGK mục “Em có thể” gợi ý dùng camera điện thoại và phần mềm phân tích video – ứng với hàng thứ hai của bảng."
   },
   {
    "phut": 2,
@@ -2175,7 +2155,7 @@ window.BAI_GIANG = {
      "bộ dụng cụ"
     ]
    ],
-   "meo": "Slide thêm, đặt ngay sau các bước tiến hành (slide 9), trước khi các nhóm đo (slide 11). Bài thực hành dùng bộ thí nghiệm thật nên không cần mô phỏng; video giúp học sinh thấy thao tác trước khi tự làm (năng lực số 5.2.NC1b – thiết bị số thay đo thủ công). Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu một lần đo trên bộ dụng cụ thật. Chỉ chiếu 2–3 phút mỗi video."
+   "meo": "Slide thêm, đặt ngay sau các bước tiến hành (slide 9), trước khi các nhóm đo (slide 11). Bài thực hành dùng bộ thí nghiệm thật nên không cần mô phỏng; video giúp học sinh thấy thao tác trước khi tự làm (năng lực số 1.3.NC1b – thiết bị số thay đo thủ công). Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu một lần đo trên bộ dụng cụ thật. Chỉ chiếu 2–3 phút mỗi video."
   },
   {
    "phut": 10,
@@ -2468,7 +2448,7 @@ window.BAI_GIANG = {
      "giá trị trung bình"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy, bảng số liệu (Quãng đường – Lần đo thời gian: Lần 1 … Lần 5 – Thời gian trung bình – Gia tốc rơi tự do). PowerPoint ghi các quãng đường 0,400; 0,600; 0,800; 0,100; 0,120 m – hai số cuối là lỗi gõ của 1,000 và 1,200 m (rà soát 13/12/2026: dãy 0,4; 0,6; 0,8; 1,0; 1,2 m khớp bảng lời giải hoạt động SGK trang 48 trên vietjack.com) → đã điền 1,000 và 1,200 m; nếu máng của trường ngắn hơn, đổi theo chiều dài máng. Thời gian dự kiến: 1,000 m ≈ 0,45 s; 1,200 m ≈ 0,49 s. Năng lực số 1.3.NC1a: khuyến khích nhóm nhập ngay số liệu vào bảng tính trên máy tính/điện thoại (slide 15)."
+   "meo": "Theo PowerPoint của thầy, bảng số liệu (Quãng đường – Lần đo thời gian: Lần 1 … Lần 5 – Thời gian trung bình – Gia tốc rơi tự do). PowerPoint ghi các quãng đường 0,400; 0,600; 0,800; 0,100; 0,120 m – hai số cuối là lỗi gõ của 1,000 và 1,200 m (rà soát 13/12/2026: dãy 0,4; 0,6; 0,8; 1,0; 1,2 m khớp bảng lời giải hoạt động SGK trang 48 trên vietjack.com) → đã điền 1,000 và 1,200 m; nếu máng của trường ngắn hơn, đổi theo chiều dài máng. Thời gian dự kiến: 1,000 m ≈ 0,45 s; 1,200 m ≈ 0,49 s. Năng lực số 1.3.NC1b: khuyến khích nhóm nhập ngay số liệu vào bảng tính trên máy tính/điện thoại (slide 15)."
   },
   {
    "phut": 3,
@@ -2917,8 +2897,8 @@ window.BAI_GIANG = {
     "en": "Digital skills"
    },
    "tieu": {
-    "vi": "Xử lí số liệu bằng bảng tính (1.3.NC1a)",
-    "en": "Process the data in a spreadsheet (1.3.NC1a)"
+    "vi": "Xử lí số liệu bằng bảng tính ",
+    "en": "Process the data in a spreadsheet "
    },
    "khoi": [
     {
@@ -3000,7 +2980,7 @@ window.BAI_GIANG = {
      "đường xu hướng"
     ]
    ],
-   "meo": "Hoạt động năng lực số 1.3.NC1a (Phụ lục I/III): tổ chức, lưu trữ, truy xuất số liệu để tính g. Dùng Excel hoặc Google Trang tính (hàm AVERAGE, AVEDEV dùng được trong cả hai). Không có máy tính: làm bảng trên giấy và tính bằng máy tính cầm tay; giao phần bảng tính về nhà. Lưu ý với đường xu hướng qua gốc s = k·t², hệ số k = g/2."
+   "meo": "Hoạt động năng lực số 1.3.NC1b (Phụ lục I/III): tổ chức, lưu trữ, truy xuất số liệu để tính g. Dùng Excel hoặc Google Trang tính (hàm AVERAGE, AVEDEV dùng được trong cả hai). Không có máy tính: làm bảng trên giấy và tính bằng máy tính cầm tay; giao phần bảng tính về nhà. Lưu ý với đường xu hướng qua gốc s = k·t², hệ số k = g/2."
   },
   {
    "phut": 1,
@@ -3009,8 +2989,8 @@ window.BAI_GIANG = {
     "en": "Digital skills"
    },
    "tieu": {
-    "vi": "Xử lí sự cố kĩ thuật (5.1.NC1a)",
-    "en": "Troubleshooting (5.1.NC1a)"
+    "vi": "Xử lí sự cố kĩ thuật ",
+    "en": "Troubleshooting "
    },
    "khoi": [
     {
@@ -3124,7 +3104,7 @@ window.BAI_GIANG = {
      "lỏng"
     ]
    ],
-   "meo": "Năng lực số 5.1.NC1a (Phụ lục I/III): “đánh giá các vấn đề kĩ thuật khi vận hành bộ thí nghiệm rơi tự do (lỗi kết nối cổng quang điện, nam châm điện không nhả vật) và tìm cách khắc phục”. Dùng trong lúc các nhóm đo (slide 11): nhóm gặp sự cố tự tra bảng trước khi hỏi giáo viên."
+   "meo": "Năng lực số 1.3.NC1b (Phụ lục I/III): “đánh giá các vấn đề kĩ thuật khi vận hành bộ thí nghiệm rơi tự do (lỗi kết nối cổng quang điện, nam châm điện không nhả vật) và tìm cách khắc phục”. Dùng trong lúc các nhóm đo (slide 11): nhóm gặp sự cố tự tra bảng trước khi hỏi giáo viên."
   },
   {
    "phut": 2,
@@ -3817,7 +3797,7 @@ window.BAI_GIANG = {
      "dọn dẹp"
     ]
    ],
-   "meo": "Mẫu báo cáo theo hướng dẫn bài thực hành; các nhóm nộp bảng số liệu gốc ngay cuối tiết (trung thực), báo cáo hoàn chỉnh và tệp bảng tính nộp sau (năng lực số 1.3.NC1a – lưu trữ, chia sẻ dữ liệu). Kiểm tra lại dụng cụ trước khi học sinh rời phòng."
+   "meo": "Mẫu báo cáo theo hướng dẫn bài thực hành; các nhóm nộp bảng số liệu gốc ngay cuối tiết (trung thực), báo cáo hoàn chỉnh và tệp bảng tính nộp sau (năng lực số 1.3.NC1b – lưu trữ, chia sẻ dữ liệu). Kiểm tra lại dụng cụ trước khi học sinh rời phòng."
   },
   {
    "tieu": {

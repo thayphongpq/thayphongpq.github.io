@@ -658,7 +658,7 @@ window.BAI_GIANG = {
      "en": "Methods: guided questioning, visual aids, modelling (graphs), cooperative group learning. Techniques: group work, questioning."
     },
     "mucTieu": {
-     "vi": "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt nóng chảy riêng của nước đá; xử lí số liệu bằng đồ thị t – τ, xác định τM; nêu nguyên nhân sai số; trung thực khi ghi số liệu. Tổ chức, lưu trữ, truy xuất số liệu trên bảng tính (1.3.NC1a); đề xuất công cụ hợp tác (2.4.NC1a); tạo slide báo cáo số (3.1.NC1a).",
+     "vi": "Thảo luận, lựa chọn phương án và thực hiện đo được nhiệt nóng chảy riêng của nước đá; xử lí số liệu bằng đồ thị t – τ, xác định τM; nêu nguyên nhân sai số; trung thực khi ghi số liệu. Tổ chức, lưu trữ, truy xuất số liệu trên bảng tính; đề xuất công cụ hợp tác; tạo slide báo cáo số (3.1.NC1a).",
      "en": "Choose a plan and measure λ of ice; use a t – τ graph to find τM; explain the errors; record data honestly. Organise, save and find data in a spreadsheet; suggest a tool to work together; make a digital slide report."
     },
     "noiDung": {
@@ -1076,32 +1076,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.3.NC1a",
-         "en": "1.3.NC1a"
-        },
-        {
-         "vi": "Tổ chức, lưu trữ và truy xuất số liệu thí nghiệm đo nhiệt nóng chảy riêng trên bảng tính để tính kết quả.",
-         "en": "Organise, save and find the data from the ice practical in a spreadsheet to calculate the result."
-        }
-       ],
-       [
-        {
-         "vi": "2.4.NC1a",
-         "en": "2.4.NC1a"
-        },
-        {
-         "vi": "Đề xuất công cụ số (nhóm trò chuyện, bảng tính trực tuyến…) để cùng góp ý và đồng sáng tạo báo cáo thực hành.",
-         "en": "Suggest digital tools (group chat, online spreadsheet…) to share ideas and create the practical report together."
-        }
-       ],
-       [
-        {
          "vi": "3.1.NC1a",
          "en": "3.1.NC1a"
         },
         {
-         "vi": "Tạo và chỉnh sửa slide hoặc báo cáo số mô tả phương án thí nghiệm và kết quả đo.",
-         "en": "Create and edit slides or a digital report that describes the plan and the results."
+         "vi": "Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau. Cụ thể trong bài: ở nhà, học sinh dùng bảng tính vẽ đồ thị nhiệt độ – thời gian từ số liệu của thí nghiệm nước đá nóng chảy. Minh chứng: đồ thị có tên trục, đơn vị, chú thích.",
+         "en": "Create and edit content in different formats."
         }
        ],
        [
@@ -2687,12 +2667,12 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**1.3.NC1a – Quản lí dữ liệu:** nhập bảng τ – t – P vào bảng tính, đặt tên tệp rõ ràng (ví dụ Nhom2_Bai5_ThucHanh), lưu vào thư mục chung của lớp; tính P trung bình bằng `=AVERAGE(C2:C10)`, rồi tính λ = P·τM/m và sai số tỉ đối.",
-       "en": "**1.3.NC1a – Manage data:** type the τ – t – P table into a spreadsheet, give the file a clear name (e.g. Group2_Lesson5_Practical) and save it in the class folder; find the mean power with `=AVERAGE(C2:C10)`, then λ = P·τM/m and the percentage error."
+       "vi": "**3.1.NC1a – Quản lí dữ liệu:** nhập bảng τ – t – P vào bảng tính, đặt tên tệp rõ ràng (ví dụ Nhom2_Bai5_ThucHanh), lưu vào thư mục chung của lớp; tính P trung bình bằng `=AVERAGE(C2:C10)`, rồi tính λ = P·τM/m và sai số tỉ đối.",
+       "en": "**3.1.NC1a – Manage data:** type the τ – t – P table into a spreadsheet, give the file a clear name (e.g. Group2_Lesson5_Practical) and save it in the class folder; find the mean power with `=AVERAGE(C2:C10)`, then λ = P·τM/m and the percentage error."
       },
       {
-       "vi": "**2.4.NC1a – Hợp tác:** mỗi nhóm đề xuất và chọn một công cụ (nhóm trò chuyện, bảng tính trực tuyến, Padlet…) để cùng sửa số liệu và góp ý; nêu lí do chọn.",
-       "en": "**2.4.NC1a – Collaborate:** each group suggests and chooses a tool (group chat, online spreadsheet, Padlet…) to edit the data and comment together; explain why you chose it."
+       "vi": "**3.1.NC1a – Hợp tác:** mỗi nhóm đề xuất và chọn một công cụ (nhóm trò chuyện, bảng tính trực tuyến, Padlet…) để cùng sửa số liệu và góp ý; nêu lí do chọn.",
+       "en": "**3.1.NC1a – Collaborate:** each group suggests and chooses a tool (group chat, online spreadsheet, Padlet…) to edit the data and comment together; explain why you chose it."
       },
       {
        "vi": "**3.1.NC1a – Nội dung số:** làm 4 slide báo cáo: phương án – bảng số liệu – đồ thị (có điểm M) – kết quả λ, sai số và nguyên nhân.",
@@ -2748,7 +2728,7 @@ window.BAI_GIANG = {
      "hợp tác"
     ]
    ],
-   "meo": "Hoạt động cho năng lực số 1.3.NC1a, 2.4.NC1a, 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ nhập số liệu, giao việc; phần hoàn thiện báo cáo làm ở nhà (slide 24). Trong bảng tính tiếng Việt, dấu phân cách có thể là “;”."
+   "meo": "Hoạt động cho năng lực số 3.1.NC1a (Phụ lục I/III). Trên lớp chỉ nhập số liệu, giao việc; phần hoàn thiện báo cáo làm ở nhà (slide 24). Trong bảng tính tiếng Việt, dấu phân cách có thể là “;”."
   },
   {
    "phut": 5,

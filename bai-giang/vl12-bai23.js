@@ -608,8 +608,8 @@ window.BAI_GIANG = {
      "en": "Methods: experimental method (students do experiments in groups), problem posing and solving (theoretical reasoning), visual aids, modelling (graphs), cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Định nghĩa chu kì bán rã, hằng số phóng xạ, độ phóng xạ; vận dụng N = N₀e^(−λt), H = λN, λ = ln2/T. Kiểm chứng định luật phóng xạ bằng mô phỏng; vận dụng định luật để tính thời gian, số hạt nhân, độ phóng xạ; nêu ý tưởng định tuổi bằng ¹⁴C. Dùng bảng tính mô tả định luật phóng xạ dạng hàm mũ và xác định chu kì bán rã (5.2.NC1b).",
-     "en": "Define half-life, the decay constant and activity; use N = N₀e^(−λt), H = λN and λ = ln2/T. Test the decay law with a simulation; use it to find times, numbers of nuclei and activity; describe carbon-14 dating. Use a spreadsheet to model the exponential decay law and find the half-life (5.2.NC1b)."
+     "vi": "Định nghĩa chu kì bán rã, hằng số phóng xạ, độ phóng xạ; vận dụng N = N₀e^(−λt), H = λN, λ = ln2/T. Kiểm chứng định luật phóng xạ bằng mô phỏng; vận dụng định luật để tính thời gian, số hạt nhân, độ phóng xạ; nêu ý tưởng định tuổi bằng ¹⁴C. Dùng bảng tính mô tả định luật phóng xạ dạng hàm mũ và xác định chu kì bán rã.",
+     "en": "Define half-life, the decay constant and activity; use N = N₀e^(−λt), H = λN and λ = ln2/T. Test the decay law with a simulation; use it to find times, numbers of nuclei and activity; describe carbon-14 dating. Use a spreadsheet to model the exponential decay law and find the half-life."
     },
     "noiDung": {
      "vi": "Bảng N theo t = T, 2T, 3T, 4T; đồ thị hàm mũ; ví dụ ¹⁵₈O (SGK tr.108): 75% phân rã sau 244 s ⇒ T = 122 s; đơn vị Bq, Ci (1 Ci = 3,7·10¹⁰ Bq). Mô phỏng Walter Fendt (1 000 hạt nhân, T = 20 s); Phiếu học tập 3 = Câu hỏi SGK tr.109 (¹⁸F, T ≈ 110 phút); “Em có biết” Libby và ¹⁴C. Cột t, công thức =1000*2^(-A2/110) và =1000*EXP(-LN(2)/110*A2); biểu đồ tán xạ, đường xu hướng hàm mũ y = 1000e^(−0,0063x).",
@@ -714,8 +714,8 @@ window.BAI_GIANG = {
      "en": "Methods: problem solving through worked examples, guided questioning, cooperative group learning. Techniques: group work, tasks on worksheets."
     },
     "mucTieu": {
-     "vi": "Nêu tác hại của tia phóng xạ, các yếu tố ảnh hưởng; nhận biết biển cảnh báo phóng xạ; nêu và giải thích ba nguyên tắc an toàn. Đánh giá nội dung số về tia phóng xạ (1.2.NC1b); thiết kế infographic an toàn phóng xạ (3.1.NC1a); đề xuất hệ thống AI cảnh báo và đánh giá rủi ro, trách nhiệm của con người (NLd, NLb).",
-     "en": "State the harmful effects of radiation and what they depend on; recognise the warning sign; state and explain the three safety rules. Judge online claims about radiation (1.2.NC1b); design a safety infographic (3.1.NC1a); propose an AI warning system and judge its risks and human responsibility (NLd, NLb)."
+     "vi": "Nêu tác hại của tia phóng xạ, các yếu tố ảnh hưởng; nhận biết biển cảnh báo phóng xạ; nêu và giải thích ba nguyên tắc an toàn. Đánh giá nội dung số về tia phóng xạ; thiết kế infographic an toàn phóng xạ; đề xuất hệ thống AI cảnh báo và đánh giá rủi ro, trách nhiệm của con người (NLd, NLb).",
+     "en": "State the harmful effects of radiation and what they depend on; recognise the warning sign; state and explain the three safety rules. Judge online claims about radiation; design a safety infographic; propose an AI warning system and judge its risks and human responsibility (NLd, NLb)."
     },
     "noiDung": {
      "vi": "Trạm 1 (tác hại, chiếu xạ – nhiễm bẩn phóng xạ) và Trạm 2 (biển cảnh báo, Hình 23.9) – Hoạt động SGK tr.111; nguyên tắc khoảng cách – che chắn – thời gian, Phiếu học tập 4 – Hoạt động SGK tr.112. Bốn câu “tìm thấy trên mạng” cần nhận định; yêu cầu infographic; sơ đồ cảm biến → mô hình AI → đầu ra; ví dụ Therac-25.",
@@ -998,7 +998,7 @@ window.BAI_GIANG = {
      "tia"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 4 tiết (Phụ lục III: tuần 30–32, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 định nghĩa, I.2 tính ngẫu nhiên, I.3 tổng quan và phóng xạ α (slide 1–11; slide 4 là bảng từ vựng theo tài liệu tập huấn). Tiết 2: phóng xạ β, γ, phiếu 2, II.1 định luật phóng xạ, II.2 độ phóng xạ (slide 12–17, có slide thí nghiệm 15). Tiết 3: phiếu 3, Em có biết, hoạt động bảng tính (5.2.NC1b), III. Ảnh hưởng của tia phóng xạ, biển cảnh báo, IV. Nguyên tắc an toàn (slide 18–24, có slide thí nghiệm 18). Tiết 4: năng lực số 1.2/3.1, AI, luyện tập, vận dụng, củng cố, tổng kết (slide 25–35). Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản nên bài soạn theo một bộ, bổ sung theo SGK."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 4 tiết (Phụ lục III: tuần 30–32, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I.1 định nghĩa, I.2 tính ngẫu nhiên, I.3 tổng quan và phóng xạ α (slide 1–11; slide 4 là bảng từ vựng theo tài liệu tập huấn). Tiết 2: phóng xạ β, γ, phiếu 2, II.1 định luật phóng xạ, II.2 độ phóng xạ (slide 12–17, có slide thí nghiệm 15). Tiết 3: phiếu 3, Em có biết, hoạt động bảng tính, III. Ảnh hưởng của tia phóng xạ, biển cảnh báo, IV. Nguyên tắc an toàn (slide 18–24, có slide thí nghiệm 18). Tiết 4: năng lực số 1.2/3.1, AI, luyện tập, vận dụng, củng cố, tổng kết (slide 25–35). Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản nên bài soạn theo một bộ, bổ sung theo SGK."
   },
   {
    "phut": 2,
@@ -1102,32 +1102,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
+         "vi": "1.2.NC1a",
+         "en": "1.2.NC1a"
         },
         {
-         "vi": "Đánh giá nội dung số về tính chất các tia α, β, γ: khả năng đâm xuyên và tác hại đối với vật chất.",
-         "en": "Judge digital content about α, β and γ rays: how far they go through matter and how they harm it."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1a",
-         "en": "3.1.NC1a"
-        },
-        {
-         "vi": "Thiết kế sản phẩm số (infographic) về biển báo phóng xạ và nguyên tắc an toàn phóng xạ.",
-         "en": "Design a digital product (an infographic) about radiation signs and radiation safety rules."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng bảng tính / phần mềm vẽ đồ thị để mô tả định luật phóng xạ dạng hàm mũ và xác định chu kì bán rã.",
-         "en": "Use a spreadsheet or graphing software to show the exponential decay law and find the half-life."
+         "vi": "Thực hiện đánh giá được độ tin cậy của các nguồn dữ liệu, thông tin và nội dung số. Cụ thể trong bài: ở nhà, học sinh so sánh 2 bản tin giả định về phóng xạ do GV soạn: nguồn, đơn vị đo, thời điểm, bằng chứng. Minh chứng: phiếu đánh giá nguồn.",
+         "en": "Evaluate how reliable sources of data, information and digital content are."
         }
        ],
        [
@@ -3269,8 +3249,8 @@ window.BAI_GIANG = {
     "en": "Digital skills"
    },
    "tieu": {
-    "vi": "Vẽ đồ thị phân rã bằng bảng tính và tìm chu kì bán rã (5.2.NC1b)",
-    "en": "Plot a decay graph on a spreadsheet and find the half-life (5.2.NC1b)"
+    "vi": "Vẽ đồ thị phân rã bằng bảng tính và tìm chu kì bán rã ",
+    "en": "Plot a decay graph on a spreadsheet and find the half-life "
    },
    "khoi": [
     {
@@ -3428,7 +3408,7 @@ window.BAI_GIANG = {
      "kéo (sao chép) công thức xuống"
     ]
    ],
-   "meo": "Hoạt động năng lực số 5.2.NC1b (Phụ lục I/III): dùng bảng tính làm giải pháp công nghệ mô tả định luật phóng xạ, xác định chu kì bán rã. Không có trong PowerPoint. Đã kiểm tra: ln2/110 = 0,00630 phút⁻¹; bảng N làm tròn đến đơn vị. Excel tiếng Việt có thể dùng dấu “;” thay “,” trong hàm (ở đây không có dấu phẩy). Có thể làm trên Google Trang tính."
+   "meo": "Hoạt động năng lực số 1.2.NC1a (Phụ lục I/III): dùng bảng tính làm giải pháp công nghệ mô tả định luật phóng xạ, xác định chu kì bán rã. Không có trong PowerPoint. Đã kiểm tra: ln2/110 = 0,00630 phút⁻¹; bảng N làm tròn đến đơn vị. Excel tiếng Việt có thể dùng dấu “;” thay “,” trong hàm (ở đây không có dấu phẩy). Có thể làm trên Google Trang tính."
   },
   {
    "phut": 7,
@@ -3511,7 +3491,7 @@ window.BAI_GIANG = {
      "đột biến"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, đàm thoại gợi mở, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, giao nhiệm vụ bằng phiếu học tập. — Theo PowerPoint của thầy, “Trạm dừng thú vị” – phiếu Trạm 1 và kết quả (tác hại, các yếu tố, tác hại từng tia, loại hình phơi nhiễm, biểu hiện, cách phòng tránh). Tổ chức hai trạm song song, mỗi trạm 3 phút. Đây cũng là nội dung đánh giá 1.2.NC1b (tác hại của tia đối với vật chất). Đối chiếu SGK: Hoạt động tr.111."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, đàm thoại gợi mở, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, giao nhiệm vụ bằng phiếu học tập. — Theo PowerPoint của thầy, “Trạm dừng thú vị” – phiếu Trạm 1 và kết quả (tác hại, các yếu tố, tác hại từng tia, loại hình phơi nhiễm, biểu hiện, cách phòng tránh). Tổ chức hai trạm song song, mỗi trạm 3 phút. Đây cũng là nội dung đánh giá 1.2.NC1a (tác hại của tia đối với vật chất). Đối chiếu SGK: Hoạt động tr.111."
   },
   {
    "phut": 7,
@@ -3748,8 +3728,8 @@ window.BAI_GIANG = {
     "en": "Digital skills"
    },
    "tieu": {
-    "vi": "Kiểm chứng thông tin trên mạng và làm infographic (1.2.NC1b, 3.1.NC1a)",
-    "en": "Check online information and make an infographic (1.2.NC1b, 3.1.NC1a)"
+    "vi": "Kiểm chứng thông tin trên mạng và làm infographic ",
+    "en": "Check online information and make an infographic "
    },
    "khoi": [
     {
@@ -3816,8 +3796,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**2. Sản phẩm số (3.1.NC1a):** mỗi nhóm thiết kế một infographic (Canva, PowerPoint…) gồm: biển cảnh báo, nơi có nguy cơ, 3 nguyên tắc an toàn, nguồn tham khảo tin cậy. Không có máy tính: vẽ áp phích trên giấy A3.",
-      "en": "**2. Digital product (3.1.NC1a):** each group designs an infographic (Canva, PowerPoint…) with: the warning sign, risky places, the 3 safety rules and reliable sources. No computer: draw an A3 poster."
+      "vi": "**2. Sản phẩm số:** mỗi nhóm thiết kế một infographic (Canva, PowerPoint…) gồm: biển cảnh báo, nơi có nguy cơ, 3 nguyên tắc an toàn, nguồn tham khảo tin cậy. Không có máy tính: vẽ áp phích trên giấy A3.",
+      "en": "**2. Digital product:** each group designs an infographic (Canva, PowerPoint…) with: the warning sign, risky places, the 3 safety rules and reliable sources. No computer: draw an A3 poster."
      }
     }
    ],
@@ -3865,7 +3845,7 @@ window.BAI_GIANG = {
      "nhận định, lời khẳng định"
     ]
    ],
-   "meo": "Hoạt động năng lực số 1.2.NC1b và 3.1.NC1a (Phụ lục I/III), không có trong PowerPoint. Tiết 4 bắt đầu. Trên lớp chỉ làm phần 1 (3–4 phút) và giao phần 2 về nhà. Ý về chuối và ⁴⁰K là kiến thức phổ biến (kali tự nhiên có chứa ⁴⁰K)."
+   "meo": "Hoạt động năng lực số 1.2.NC1a (Phụ lục I/III), không có trong PowerPoint. Tiết 4 bắt đầu. Trên lớp chỉ làm phần 1 (3–4 phút) và giao phần 2 về nhà. Ý về chuối và ⁴⁰K là kiến thức phổ biến (kali tự nhiên có chứa ⁴⁰K)."
   },
   {
    "phut": 7,
@@ -4828,12 +4808,12 @@ window.BAI_GIANG = {
        "en": "Do the textbook and workbook exercises and the Lesson 23 practice test on the website."
       },
       {
-       "vi": "**Sản phẩm số (3.1.NC1a):** hoàn thành infographic “An toàn phóng xạ” của nhóm, ghi nguồn tham khảo.",
-       "en": "**Digital product (3.1.NC1a):** finish your group's “Radiation safety” infographic and list your sources."
+       "vi": "**Sản phẩm số:** hoàn thành infographic “An toàn phóng xạ” của nhóm, ghi nguồn tham khảo.",
+       "en": "**Digital product:** finish your group's “Radiation safety” infographic and list your sources."
       },
       {
-       "vi": "**Bảng tính (5.2.NC1b) và AI (NLd):** nộp tệp đồ thị phân rã; vẽ sơ đồ hệ thống AI cảnh báo phóng xạ của nhóm (đầu vào – thuật toán – đầu ra – vai trò con người).",
-       "en": "**Spreadsheet (5.2.NC1b) and AI (NLd):** hand in your decay-graph file; draw your group's AI radiation warning system (input – algorithm – output – people's role)."
+       "vi": "**Bảng tính và AI (NLd):** nộp tệp đồ thị phân rã; vẽ sơ đồ hệ thống AI cảnh báo phóng xạ của nhóm (đầu vào – thuật toán – đầu ra – vai trò con người).",
+       "en": "**Spreadsheet and AI (NLd):** hand in your decay-graph file; draw your group's AI radiation warning system (input – algorithm – output – people's role)."
       },
       {
        "vi": "Chuẩn bị Bài 24. Công nghiệp hạt nhân.",
@@ -4878,7 +4858,7 @@ window.BAI_GIANG = {
      "công nghiệp hạt nhân"
     ]
    ],
-   "meo": "Theo PowerPoint của thầy, slide “Nhiệm vụ về nhà” (sơ đồ tư duy, bài tập SGK, SBT, chuẩn bị bài sau); thêm sản phẩm năng lực số 3.1.NC1a, 5.2.NC1b và NLd theo Phụ lục I/III."
+   "meo": "Theo PowerPoint của thầy, slide “Nhiệm vụ về nhà” (sơ đồ tư duy, bài tập SGK, SBT, chuẩn bị bài sau); thêm sản phẩm năng lực số 1.2.NC1a và NLd theo Phụ lục I/III."
   },
   {
    "tieu": {

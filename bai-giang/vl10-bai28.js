@@ -740,7 +740,7 @@ window.BAI_GIANG = {
      "en": "Methods: practice. Techniques: pair cross-checking, individual work, correcting work in front of the class."
     },
     "mucTieu": {
-     "vi": "Tìm kiếm, lọc và đánh giá video về túi khí, thể thao (1.1.NC1b, 1.2.NC1b); tạo sơ đồ tư duy so sánh p⃗ và W_đ (3.1.NC1b); trình bày quy trình AI xử lí dữ liệu m, v và đánh giá độ chính xác dự báo (NLc, NLb). Vận dụng F⃗Δt = Δp⃗ và so sánh động lượng – động năng trong bài tập; củng cố từ vựng tiếng Anh.",
+     "vi": "Tìm kiếm, lọc và đánh giá video về túi khí, thể thao; tạo sơ đồ tư duy so sánh p⃗ và W_đ; trình bày quy trình AI xử lí dữ liệu m, v và đánh giá độ chính xác dự báo (NLc, NLb). Vận dụng F⃗Δt = Δp⃗ và so sánh động lượng – động năng trong bài tập; củng cố từ vựng tiếng Anh.",
      "en": "Search, filter and judge airbag and sport videos; make a mind map comparing p⃗ and E_k; describe how an AI processes m and v and judge its predictions. Use F⃗Δt = Δp⃗ and compare momentum and kinetic energy in problems; practise the English words."
     },
     "noiDung": {
@@ -1097,32 +1097,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1b",
-         "en": "1.1.NC1b"
+         "vi": "1.3.NC1b",
+         "en": "1.3.NC1b"
         },
         {
-         "vi": "Tìm kiếm thông tin, hình ảnh, video về động lượng trong thể thao (đá bóng, tennis) và va chạm trong đời sống.",
-         "en": "Search for information, pictures and videos about momentum in sport (football, tennis) and in everyday collisions."
-        }
-       ],
-       [
-        {
-         "vi": "1.2.NC1b",
-         "en": "1.2.NC1b"
-        },
-        {
-         "vi": "Đánh giá video mô phỏng cơ chế túi khí ô tô; giải thích giảm chấn thương bằng quan hệ lực – thời gian tác dụng.",
-         "en": "Judge simulation videos of car airbags; explain how injuries are reduced using the link between force and contact time."
-        }
-       ],
-       [
-        {
-         "vi": "3.1.NC1b",
-         "en": "3.1.NC1b"
-        },
-        {
-         "vi": "Tạo sơ đồ tư duy hoặc slide so sánh động lượng (vectơ) và động năng (vô hướng).",
-         "en": "Make a mind map or slides that compare momentum (a vector) and kinetic energy (a scalar)."
+         "vi": "Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc. Cụ thể trong bài: HS lập bảng tính khối lượng, tốc độ, động lượng của ít nhất 5 vật, dùng công thức để đổi đơn vị, tính và sắp xếp (Hoạt động 4, làm tại nhà). Minh chứng: tệp bảng tính (hoặc bản in) có công thức và nhận xét.",
+         "en": "Organise and arrange data, information and content in a structured environment."
         }
        ],
        [
@@ -1183,7 +1163,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLb). Thực hiện ở slide 17 (tìm kiếm, đánh giá video, sơ đồ tư duy) và slide 18 (AI)."
+   "meo": "Mã và nội dung lấy từ Phụ lục I/III (năng lực số 1.3.NC1b, mục tiêu tích hợp AI, khung 3439 NLc, NLb). Thực hiện ở slide 17 (tìm kiếm, đánh giá video, sơ đồ tư duy) và slide 18 (AI)."
   },
   {
    "phut": 4,
@@ -2997,16 +2977,16 @@ window.BAI_GIANG = {
        {
         "ds": [
          {
-          "vi": "**Tìm kiếm [1.1.NC1b]:** từ khoá tiếng Anh/Việt: `airbag slow motion`, `\"túi khí ô tô hoạt động\"`, `tennis ball impact slow motion`; lọc video từ nhà sản xuất, tổ chức thử nghiệm an toàn, kênh giáo dục.",
-          "en": "**Search [1.1.NC1b]:** keywords in English and Vietnamese: `airbag slow motion`, `tennis ball impact slow motion`; filter videos from car makers, crash-test organisations and education channels."
+          "vi": "**Tìm kiếm:** từ khoá tiếng Anh/Việt: `airbag slow motion`, `\"túi khí ô tô hoạt động\"`, `tennis ball impact slow motion`; lọc video từ nhà sản xuất, tổ chức thử nghiệm an toàn, kênh giáo dục.",
+          "en": "**Search:** keywords in English and Vietnamese: `airbag slow motion`, `tennis ball impact slow motion`; filter videos from car makers, crash-test organisations and education channels."
          },
          {
-          "vi": "**Đánh giá video [1.2.NC1b]:** Ai làm? Có số liệu (thời gian bung túi, tốc độ) không? Có phải mô phỏng hay quay thật? Giải thích có đúng F = Δp / Δt không?",
-          "en": "**Judge the video [1.2.NC1b]:** Who made it? Does it give data (inflation time, speed)? Is it a simulation or real film? Does its explanation agree with F = Δp / Δt?"
+          "vi": "**Đánh giá video:** Ai làm? Có số liệu (thời gian bung túi, tốc độ) không? Có phải mô phỏng hay quay thật? Giải thích có đúng F = Δp / Δt không?",
+          "en": "**Judge the video:** Who made it? Does it give data (inflation time, speed)? Is it a simulation or real film? Does its explanation agree with F = Δp / Δt?"
          },
          {
-          "vi": "**Sản phẩm số [3.1.NC1b]:** sơ đồ tư duy (giấy, Canva, MindMeister…) “Động lượng và động năng”: công thức, vectơ/vô hướng, đơn vị, phụ thuộc v, ví dụ.",
-          "en": "**Digital product [3.1.NC1b]:** a mind map (on paper, Canva, MindMeister…) “Momentum and kinetic energy”: formulas, vector/scalar, units, how they depend on v, examples."
+          "vi": "**Sản phẩm số:** sơ đồ tư duy (giấy, Canva, MindMeister…) “Động lượng và động năng”: công thức, vectơ/vô hướng, đơn vị, phụ thuộc v, ví dụ.",
+          "en": "**Digital product:** a mind map (on paper, Canva, MindMeister…) “Momentum and kinetic energy”: formulas, vector/scalar, units, how they depend on v, examples."
          }
         ],
         "so": true
@@ -3121,7 +3101,7 @@ window.BAI_GIANG = {
      "thử nghiệm va chạm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số 1.1.NC1b, 1.2.NC1b, 3.1.NC1b của Phụ lục I/III. Trên lớp: giáo viên chiếu sẵn 1 video đã chọn (tải về trước nếu lớp không có mạng) để cả lớp điền bảng tiêu chí; sơ đồ tư duy làm ở nhà. Câu hỏi gợi ý cài sẵn một giải thích sai thường gặp để luyện đánh giá nội dung số."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): luyện tập – thực hành · Kĩ thuật: cặp đôi kiểm tra chéo, làm việc cá nhân, chữa bài trước lớp. — Theo năng lực số 1.3.NC1b của Phụ lục I/III. Trên lớp: giáo viên chiếu sẵn 1 video đã chọn (tải về trước nếu lớp không có mạng) để cả lớp điền bảng tiêu chí; sơ đồ tư duy làm ở nhà. Câu hỏi gợi ý cài sẵn một giải thích sai thường gặp để luyện đánh giá nội dung số."
   },
   {
    "phut": 5,

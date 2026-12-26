@@ -414,7 +414,7 @@ window.BAI_GIANG = {
      "en": "Know the objectives, digital skills and AI goals; meet the key words; recall Lessons 1–3 (equation, period, frequency, phase, velocity, acceleration); get interested."
     },
     "noiDung": {
-     "vi": "Mục tiêu; năng lực số 1.1.NC1a, 5.2.NC1b, 2.2.NC1a, khung AI NLb, NLc; bảng 10 từ khoá; ô chữ từ khoá PHASE; trò “Những người nổi tiếng đặt câu hỏi” – 6 câu hỏi ôn tập (PPT Phần 1).",
+     "vi": "Mục tiêu; năng lực số 3.2.NC1a, khung AI NLb, NLc; bảng 10 từ khoá; ô chữ từ khoá PHASE; trò “Những người nổi tiếng đặt câu hỏi” – 6 câu hỏi ôn tập (PPT Phần 1).",
      "en": "Objectives; digital skills and AI goals; the 10 key words; a crossword with the keyword PHASE; the game “Famous scientists ask you” – 6 review questions (PowerPoint Part 1)."
     },
     "sanPham": {
@@ -492,8 +492,8 @@ window.BAI_GIANG = {
      "en": "Students fill in a table, checking in pairs"
     },
     "mucTieu": {
-     "vi": "Hệ thống hoá công thức dao động điều hoà; biết đọc các đại lượng từ phương trình, xác định biên độ và pha ban đầu từ điều kiện ban đầu, dùng đường tròn để tìm φ; dùng máy tính cầm tay đúng chế độ rad (5.2.NC1b).",
-     "en": "Organise the SHM formulas; read quantities from an equation, find the amplitude and initial phase from the initial conditions, use the circle to find φ; use a calculator in radian mode (5.2.NC1b)."
+     "vi": "Hệ thống hoá công thức dao động điều hoà; biết đọc các đại lượng từ phương trình, xác định biên độ và pha ban đầu từ điều kiện ban đầu, dùng đường tròn để tìm φ; dùng máy tính cầm tay đúng chế độ rad.",
+     "en": "Organise the SHM formulas; read quantities from an equation, find the amplitude and initial phase from the initial conditions, use the circle to find φ; use a calculator in radian mode."
     },
     "noiDung": {
      "vi": "Bảng công thức; Ví dụ 1 (x = 5cos(10πt + π/6) cm), Ví dụ 2 (f = 2 Hz, x₀ = 5 cm, v₀ = −30 cm/s) SGK tr.17–18; câu hỏi SGK: đưa phương trình về dạng cơ bản, dùng mối liên hệ với chuyển động tròn đều để tìm φ.",
@@ -722,8 +722,8 @@ window.BAI_GIANG = {
      "en": "Teacher modelling, Students do a similar problem"
     },
     "mucTieu": {
-     "vi": "Nhận dạng đồ thị li độ, vận tốc, gia tốc dựa vào độ lệch pha; quan sát mối liên hệ chuyển động tròn đều – dao động điều hoà; giải Bài 1, 2 SGK. Viết phương trình dao động từ mô hình bàn xoay và từ đồ thị li độ – thời gian; củng cố lí thuyết bằng trò chơi đúng/sai. Kiểm chứng lời giải của chatbot, cải tiến câu lệnh (NLc), đề xuất quy tắc dùng AI trung thực (NLb); tìm bài tập từ nguồn tin cậy (1.1.NC1a), chia sẻ lời giải (2.2.NC1a); vận dụng vào đồng hồ quả lắc.",
-     "en": "Identify displacement, velocity and acceleration graphs from their phase differences; observe the link between circular motion and SHM; solve textbook problems 1 and 2. Write the equation of motion from the turntable model and from a displacement–time graph; consolidate theory with a true/false game. Check a chatbot's solution and improve the prompt (NLc), suggest rules for honest AI use (NLb); find problems from reliable sources (1.1.NC1a) and share solutions (2.2.NC1a); apply SHM to a pendulum clock."
+     "vi": "Nhận dạng đồ thị li độ, vận tốc, gia tốc dựa vào độ lệch pha; quan sát mối liên hệ chuyển động tròn đều – dao động điều hoà; giải Bài 1, 2 SGK. Viết phương trình dao động từ mô hình bàn xoay và từ đồ thị li độ – thời gian; củng cố lí thuyết bằng trò chơi đúng/sai. Kiểm chứng lời giải của chatbot, cải tiến câu lệnh (NLc), đề xuất quy tắc dùng AI trung thực (NLb); tìm bài tập từ nguồn tin cậy, chia sẻ lời giải; vận dụng vào đồng hồ quả lắc.",
+     "en": "Identify displacement, velocity and acceleration graphs from their phase differences; observe the link between circular motion and SHM; solve textbook problems 1 and 2. Write the equation of motion from the turntable model and from a displacement–time graph; consolidate theory with a true/false game. Check a chatbot's solution and improve the prompt (NLc), suggest rules for honest AI use (NLb); find problems from reliable sources and share solutions; apply SHM to a pendulum clock."
     },
     "noiDung": {
      "vi": "PHT 3 = Ví dụ 3 SGK (Hình 4.1); video thí nghiệm Harvard “Circular Motion vs Mass on Spring”, mô phỏng PhET Con lắc lò xo; Bài 1, 2 SGK tr.18. Bài 3 SGK (Hình 4.2: A = 15 cm, ω = 2π rad/s → x = 15cos(2πt) cm; quay 60°: x = 7,5 cm, v ≈ 81,6 cm/s); Bài 4 SGK (Hình 4.3: A = 15 cm, T = 0,12 s, φ = −π/2); 8 câu đúng/sai (thay Blooket). Lời giải chatbot sai do để máy tính chế độ độ; viết lại câu lệnh; 3 quy tắc dùng AI khi học; bài đồng hồ quả lắc (30 dao động trong 60 s, cung lắc 8 cm) và nhiệm vụ đo chu kì thật.",
@@ -824,8 +824,8 @@ window.BAI_GIANG = {
      "en": "Swapping practice questions, feedback with a checklist"
     },
     "mucTieu": {
-     "vi": "Kiểm chứng lời giải của chatbot, cải tiến câu lệnh (NLc), đề xuất quy tắc dùng AI trung thực (NLb); tìm bài tập từ nguồn tin cậy (1.1.NC1a), chia sẻ lời giải (2.2.NC1a); vận dụng vào đồng hồ quả lắc. Củng cố cách giải bài tập dao động điều hoà và từ vựng; tổng kết; nhận nhiệm vụ về nhà.",
-     "en": "Check a chatbot's solution and improve the prompt (NLc), suggest rules for honest AI use (NLb); find problems from reliable sources (1.1.NC1a) and share solutions (2.2.NC1a); apply SHM to a pendulum clock. Consolidate the problem-solving steps and the key words; sum up; receive homework."
+     "vi": "Kiểm chứng lời giải của chatbot, cải tiến câu lệnh (NLc), đề xuất quy tắc dùng AI trung thực (NLb); tìm bài tập từ nguồn tin cậy, chia sẻ lời giải; vận dụng vào đồng hồ quả lắc. Củng cố cách giải bài tập dao động điều hoà và từ vựng; tổng kết; nhận nhiệm vụ về nhà.",
+     "en": "Check a chatbot's solution and improve the prompt (NLc), suggest rules for honest AI use (NLb); find problems from reliable sources and share solutions; apply SHM to a pendulum clock. Consolidate the problem-solving steps and the key words; sum up; receive homework."
     },
     "noiDung": {
      "vi": "Lời giải chatbot sai do để máy tính chế độ độ; viết lại câu lệnh; 3 quy tắc dùng AI khi học; bài đồng hồ quả lắc (30 dao động trong 60 s, cung lắc 8 cm) và nhiệm vụ đo chu kì thật. Hộp quà 4 câu trắc nghiệm; ghép thẻ 8 cặp từ; ghi nhớ; nhiệm vụ về nhà; phiếu ra lớp.",
@@ -1066,32 +1066,12 @@ window.BAI_GIANG = {
       "hang": [
        [
         {
-         "vi": "1.1.NC1a",
-         "en": "1.1.NC1a"
+         "vi": "3.2.NC1a",
+         "en": "3.2.NC1a"
         },
         {
-         "vi": "Tìm kiếm, chọn lọc bài tập vận dụng cao và học liệu số tin cậy để giải các bài toán dao động phức tạp.",
-         "en": "Search for and choose challenging problems and reliable digital materials for complex oscillation problems."
-        }
-       ],
-       [
-        {
-         "vi": "5.2.NC1b",
-         "en": "5.2.NC1b"
-        },
-        {
-         "vi": "Dùng máy tính cầm tay (trực tuyến), phần mềm giải toán để tính nhanh các đại lượng từ phương trình dao động.",
-         "en": "Use an (online) calculator or maths software to calculate the quantities from an equation of motion quickly."
-        }
-       ],
-       [
-        {
-         "vi": "2.2.NC1a",
-         "en": "2.2.NC1a"
-        },
-        {
-         "vi": "Chia sẻ lời giải và cách phân tích đồ thị với bạn qua nhóm lớp, mạng học tập.",
-         "en": "Share solutions and graph-reading methods with classmates through the class group or a learning network."
+         "vi": "Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo. Cụ thể trong bài: HS chọn 2 bài tập từ hai nguồn về dao động điều hoà, sửa đổi thành 3 câu tự luyện của mình, tự giải và ghi nguồn; đối chiếu với SGK và ghi nguồn (thực hiện tại nhà, trao đổi ở HĐ4).",
+         "en": "Work with new items of content and information: modify, refine, improve and combine them to create new, original items."
         }
        ],
        [
@@ -1158,7 +1138,7 @@ window.BAI_GIANG = {
      "đáng tin cậy"
     ]
    ],
-   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 4: 1.1.NC1a, 5.2.NC1b, 2.2.NC1a; NLb, NLc). Hoạt động cụ thể: slide 7–9 (5.2.NC1b – máy tính chế độ rad), slide 21 (NLb, NLc, 1.1.NC1a), slide 26 (2.2.NC1a – chia sẻ lời giải). Lớp không có mạng vẫn làm được slide 21 với bản in."
+   "meo": "Bảng tóm tắt đúng mã năng lực số và khung 3439 của Phụ lục III (Bài 4: 3.2.NC1a, NLb, NLc). Hoạt động cụ thể: slide 7–9 (3.2.NC1a – máy tính chế độ rad), slide 21 (NLb, NLc), slide 26 (3.2.NC1a – chia sẻ lời giải). Lớp không có mạng vẫn làm được slide 21 với bản in."
   },
   {
    "phut": 5,
@@ -1701,8 +1681,8 @@ window.BAI_GIANG = {
        "en": "**Not in standard form?** −cos α = cos(α + π); sin α = cos(α − π/2). Example: x = −3 cos(πt) cm = 3 cos(πt + π) cm → φ = π."
       },
       {
-       "vi": "**5.2.NC1b:** chuyển máy tính cầm tay (hoặc máy tính trực tuyến) sang chế độ **rad** trước khi tính cos, sin của pha.",
-       "en": "**5.2.NC1b:** switch your calculator (or online calculator) to **radian** mode before working out the cos or sin of a phase."
+       "vi": "**3.2.NC1a:** chuyển máy tính cầm tay (hoặc máy tính trực tuyến) sang chế độ **rad** trước khi tính cos, sin của pha.",
+       "en": "**3.2.NC1a:** switch your calculator (or online calculator) to **radian** mode before working out the cos or sin of a phase."
       }
      ]
     }
@@ -1760,7 +1740,7 @@ window.BAI_GIANG = {
      "bình phương"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): HS điền bảng, đối chiếu theo cặp — Tổng hợp từ trang tóm tắt (I. Kiến thức cần nhớ, Ghi nhớ khi giải bài tập) và câu hỏi 1 của SGK tr.17 (“Nếu đề bài cho phương trình không đúng dạng cơ bản thì xác định pha ban đầu thế nào?”). Gắn năng lực số 5.2.NC1b: kiểm tra chế độ rad của máy tính cầm tay – lỗi hay gặp nhất của học sinh."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): HS điền bảng, đối chiếu theo cặp — Tổng hợp từ trang tóm tắt (I. Kiến thức cần nhớ, Ghi nhớ khi giải bài tập) và câu hỏi 1 của SGK tr.17 (“Nếu đề bài cho phương trình không đúng dạng cơ bản thì xác định pha ban đầu thế nào?”). Gắn năng lực số 3.2.NC1a: kiểm tra chế độ rad của máy tính cầm tay – lỗi hay gặp nhất của học sinh."
   },
   {
    "phut": 5,
@@ -2824,7 +2804,7 @@ window.BAI_GIANG = {
      "đồng hồ bấm giây"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu, HS làm bài tương tự — Phần thêm (cần mạng): video thí nghiệm thật của Harvard (không phải bài giảng của người khác) – minh hoạ trực tiếp ý “bóng thanh nhỏ và quả nặng đồng pha” của Bài 3 SGK; mô phỏng PhET Con lắc lò xo bản tiếng Việt để học sinh tự đo T, viết phương trình (5.2.NC1b). Nên xem trước video (khoảng 1 phút 18 giây). Không có mạng: bỏ slide này, làm thí nghiệm nhanh bằng con lắc dây treo và đèn pin chiếu bóng lên tường."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu, HS làm bài tương tự — Phần thêm (cần mạng): video thí nghiệm thật của Harvard (không phải bài giảng của người khác) – minh hoạ trực tiếp ý “bóng thanh nhỏ và quả nặng đồng pha” của Bài 3 SGK; mô phỏng PhET Con lắc lò xo bản tiếng Việt để học sinh tự đo T, viết phương trình. Nên xem trước video (khoảng 1 phút 18 giây). Không có mạng: bỏ slide này, làm thí nghiệm nhanh bằng con lắc dây treo và đèn pin chiếu bóng lên tường."
   },
   {
    "phut": 5,
@@ -3283,8 +3263,8 @@ window.BAI_GIANG = {
        "en": "**NLb – Rules for honest AI use:** (1) solve it yourself first and use AI only to check; (2) no AI during tests; (3) say “AI was used” when you hand in your work."
       },
       {
-       "vi": "**1.1.NC1a:** tìm thêm 2 bài tập vận dụng ở nguồn tin cậy (SGK, sách bài tập, đề luyện tập Bài 4 trên trang Góc Lý – Tin) – không lấy lời giải trôi nổi chưa kiểm chứng.",
-       "en": "**1.1.NC1a:** find 2 more problems from reliable sources (the textbook, the workbook, the Lesson 4 practice test on the class website) – not unchecked solutions from random websites."
+       "vi": "**3.2.NC1a:** tìm thêm 2 bài tập vận dụng ở nguồn tin cậy (SGK, sách bài tập, đề luyện tập Bài 4 trên trang Góc Lý – Tin) – không lấy lời giải trôi nổi chưa kiểm chứng.",
+       "en": "**3.2.NC1a:** find 2 more problems from reliable sources (the textbook, the workbook, the Lesson 4 practice test on the class website) – not unchecked solutions from random websites."
       }
      ]
     }
@@ -3347,7 +3327,7 @@ window.BAI_GIANG = {
      "gian lận"
     ]
    ],
-   "meo": "Hoạt động năng lực số/AI theo Phụ lục III: NLc (cải tiến câu lệnh để nhận lời giải chính xác), NLb (liêm chính học thuật, đề xuất quy tắc dùng AI có trách nhiệm), 1.1.NC1a (tìm bài tập từ nguồn tin cậy). Lời giải chatbot là VÍ DỤ GIẢ ĐỊNH (lỗi để máy tính ở chế độ độ – lỗi học sinh hay gặp nhất của PHT 1), không phải kết quả của một công cụ cụ thể. Lớp không có mạng: in câu trả lời này ra giấy; lớp có mạng: cho một nhóm thử câu lệnh cũ và câu lệnh mới với chatbot rồi so sánh. 2.2.NC1a thực hiện ở nhiệm vụ về nhà (slide 26)."
+   "meo": "Hoạt động năng lực số/AI theo Phụ lục III: NLc (cải tiến câu lệnh để nhận lời giải chính xác), NLb (liêm chính học thuật, đề xuất quy tắc dùng AI có trách nhiệm), 3.2.NC1a (tìm bài tập từ nguồn tin cậy). Lời giải chatbot là VÍ DỤ GIẢ ĐỊNH (lỗi để máy tính ở chế độ độ – lỗi học sinh hay gặp nhất của PHT 1), không phải kết quả của một công cụ cụ thể. Lớp không có mạng: in câu trả lời này ra giấy; lớp có mạng: cho một nhóm thử câu lệnh cũ và câu lệnh mới với chatbot rồi so sánh. 3.2.NC1a thực hiện ở nhiệm vụ về nhà (slide 26)."
   },
   {
    "phut": 5,
@@ -3389,8 +3369,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "**Nhiệm vụ nhóm (5.2.NC1b):** dùng đồng hồ bấm giây của điện thoại đo thời gian 10 dao động của một đồng hồ quả lắc (hoặc con lắc tự làm bằng dây và vật nặng) → tính T, f, ω và viết phương trình.",
-       "en": "**Group task (5.2.NC1b):** use a phone stopwatch to time 10 oscillations of a pendulum clock (or a home-made pendulum of string and a small mass) → calculate T, f, ω and write the equation."
+       "vi": "**Nhiệm vụ nhóm:** dùng đồng hồ bấm giây của điện thoại đo thời gian 10 dao động của một đồng hồ quả lắc (hoặc con lắc tự làm bằng dây và vật nặng) → tính T, f, ω và viết phương trình.",
+       "en": "**Group task:** use a phone stopwatch to time 10 oscillations of a pendulum clock (or a home-made pendulum of string and a small mass) → calculate T, f, ω and write the equation."
       }
      ]
     }
@@ -3730,8 +3710,8 @@ window.BAI_GIANG = {
        "en": "**Group practical:** time 10 oscillations of a pendulum clock or a home-made pendulum → T, f, ω, and write the equation."
       },
       {
-       "vi": "**2.2.NC1a:** chụp lời giải Bài 4 SGK (đồ thị) kèm cách đọc đồ thị, chia sẻ lên nhóm lớp; nhận xét lời giải của một bạn khác.",
-       "en": "**2.2.NC1a:** share a photo of your solution to textbook problem 4 (the graph), with how you read the graph, in the class group; comment on one classmate's solution."
+       "vi": "**3.2.NC1a:** chụp lời giải Bài 4 SGK (đồ thị) kèm cách đọc đồ thị, chia sẻ lên nhóm lớp; nhận xét lời giải của một bạn khác.",
+       "en": "**3.2.NC1a:** share a photo of your solution to textbook problem 4 (the graph), with how you read the graph, in the class group; comment on one classmate's solution."
       },
       {
        "vi": "**NLc:** viết một câu lệnh nhờ chatbot kiểm tra lời giải Bài 3 SGK; ghi lại một chỗ chatbot làm đúng và một chỗ em phải sửa.",
@@ -3785,7 +3765,7 @@ window.BAI_GIANG = {
      "thế năng"
     ]
    ],
-   "meo": "Theo PPT Phần 2 (“Hoàn thành các bài tập trang 18, 19 SGK – Thực hành nhóm: xác định chu kì, tần số, tần số góc của đồng hồ quả lắc bất kì – Xem lại sự chuyển hóa năng lượng của vật ở Vật lí 10 – CHUẨN BỊ CHO TIẾT HỌC SAU”), thêm nhiệm vụ năng lực số 2.2.NC1a và NLc theo Phụ lục III."
+   "meo": "Theo PPT Phần 2 (“Hoàn thành các bài tập trang 18, 19 SGK – Thực hành nhóm: xác định chu kì, tần số, tần số góc của đồng hồ quả lắc bất kì – Xem lại sự chuyển hóa năng lượng của vật ở Vật lí 10 – CHUẨN BỊ CHO TIẾT HỌC SAU”), thêm nhiệm vụ năng lực số 3.2.NC1a và NLc theo Phụ lục III."
   },
   {
    "tieu": {
