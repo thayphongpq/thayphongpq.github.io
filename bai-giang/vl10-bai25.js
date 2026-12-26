@@ -2693,6 +2693,17 @@ window.BAI_GIANG = {
           "en": "Repeat it in class: a grooved ruler as a ramp, a marble and a paper cup with a slot; measure how far the cup slides."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Bóng lăn từ máng nghiêng đẩy cốc (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: A ball rolls down a ramp and pushes a cup (real experiment)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/Hqfg7eDzXt8",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video Hqfg7eDzXt8 có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

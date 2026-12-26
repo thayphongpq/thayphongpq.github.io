@@ -2785,6 +2785,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Ném quả trứng vào tấm ga trải giường",
+          "en": "Góc Lý Tin Real experiments: Throwing an egg into a bedsheet"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/7RSUjxiZnME",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 7RSUjxiZnME có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

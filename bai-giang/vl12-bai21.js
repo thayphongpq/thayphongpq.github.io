@@ -1671,7 +1671,6 @@ window.BAI_GIANG = {
    "meo": "Theo SGK mục I và tr.94 (mô hình hành tinh nguyên tử – Hoạt động tr.92 ý 2; công thức (21.1) R = 1,2·10⁻¹⁵·A^(1/3) m, SGK lưu ý dùng tốt hơn với A > 12; Câu hỏi tr.94 cho học sinh kiểm tra công thức với Bảng 21.1). Tính lại: Al-27 → 3,6·10⁻¹⁵ m; Au-197 → 7,0·10⁻¹⁵ m. Phép so sánh viên bi – sân bóng chỉ để hình dung bậc độ lớn (10⁴ – 10⁵ lần)."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Phân tích thí nghiệm tán xạ hạt α, rút ra sự tồn tại của hạt nhân",
@@ -1688,28 +1687,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Tán xạ Rutherford (PhET)",
-          "en": "Rutherford Scattering (PhET)"
+          "vi": "Cấu trúc hạt nhân (mô phỏng của Góc Lý Tin)",
+          "en": "Structure of the nucleus (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/rutherford-scattering/latest/rutherford-scattering_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Rutherford Scattering”",
+         "url": "../mo-phong/vl12-cau-truc-hat-nhan.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; ⁴He cho Z = 2, N = 2, R ≈ 1,90 fm; ²³⁸U cho R ≈ 7,44 fm",
          "ds": [
           {
-           "vi": "Màn hình Plum Pudding Atom (mô hình Thomson): bật súng α, quan sát – các hạt có bật ngược không?",
-           "en": "Plum Pudding Atom screen (Thomson's model): turn on the alpha gun and watch – do any particles bounce back?"
+           "vi": "Chọn lần lượt ⁴He, ¹²C, ¹⁶O, ⁵⁶Fe, ²³⁸U; ghi Z, N, A, R, ρ.",
+           "en": "Choose ⁴He, ¹²C, ¹⁶O, ⁵⁶Fe, ²³⁸U in turn; record Z, N, A, R, ρ."
           },
           {
-           "vi": "Màn hình Rutherford Atom: bật vết quỹ đạo (traces); hạt nào đi gần hạt nhân thì lệch mạnh, có hạt bật ngược.",
-           "en": "Rutherford Atom screen: turn on the traces; particles that pass close to the nucleus are deflected strongly, and some bounce back."
+           "vi": "So ¹H, ²H, ³H và ¹²C, ¹⁴C: giống và khác nhau ở đâu?",
+           "en": "Compare ¹H, ²H, ³H and ¹²C, ¹⁴C: what is the same and what differs?"
           },
           {
-           "vi": "Tăng số proton của hạt nhân hoặc năng lượng hạt α: góc lệch thay đổi thế nào?",
-           "en": "Increase the number of protons or the alpha energy: how does the deflection change?"
-          },
-          {
-           "vi": "Kết luận: chỉ mô hình có hạt nhân nhỏ, mang điện dương mới giải thích được hạt bật ngược.",
-           "en": "Conclude: only a model with a small, positive nucleus explains the particles that bounce back."
+           "vi": "Mật độ ρ có thay đổi giữa các hạt nhân không?",
+           "en": "Does ρ change from nucleus to nucleus?"
           }
          ]
         }
@@ -1743,6 +1738,17 @@ window.BAI_GIANG = {
            "en": "Conclude: the larger the angle, the lower the count – just like Rutherford's results."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm lá vàng thật (bản dựng lại)",
+          "en": "Góc Lý Tin Real experiments: The real gold-foil experiment (a re-creation)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/XBqHkraf8iE",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video XBqHkraf8iE có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -1802,7 +1808,7 @@ window.BAI_GIANG = {
      "buồng chân không"
     ]
    ],
-   "meo": "Slide thêm (5–8 phút) để kiểm chứng kết luận của mục I và đáp ứng năng lực số 1.1.NC1b, NLc (dùng phần mềm mô phỏng). PhET mở nhúng trong trang trình chiếu; video thật mở qua YouTube (bản nhúng không cookie). Không có mạng: dùng lại Hình ở slide 6–7 và mô tả kết quả bằng lời."
+   "meo": "Slide thêm (5–8 phút) để kiểm chứng kết luận của mục I và đáp ứng năng lực số 1.1.NC1b, NLc (dùng phần mềm mô phỏng). PhET mở nhúng trong trang trình chiếu; video thật mở qua YouTube (bản nhúng không cookie). Không có mạng: dùng lại Hình ở slide 6–7 và mô tả kết quả bằng lời. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

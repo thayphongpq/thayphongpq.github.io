@@ -45,7 +45,7 @@ window.BAI_GIANG = {
   "en": "Lesson 12. Gas pressure in the kinetic molecular model. Molecular kinetic energy and temperature"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 15–16 theo kế hoạch giáo dục",
+  "thoiLuong": "2 tiết (90 phút) · tuần 15–16 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -925,8 +925,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 15–16 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 15–16 (school teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 15–16 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Weeks 15–16 (school teaching plan)"
      }
     }
    ],
@@ -2233,28 +2233,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Tính chất chất khí (PhET)",
-          "en": "Gas Properties (PhET)"
+          "vi": "Áp suất khí theo mô hình động học phân tử (mô phỏng của Góc Lý Tin)",
+          "en": "Gas pressure in the kinetic model (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – Đại học Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+         "url": "../mo-phong/vl12-ap-suat-khi.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; 0,1 mol N₂, 300 K, 2,5 L cho p ≈ 99 700 Pa, v_rms ≈ 517 m/s",
          "ds": [
           {
-           "vi": "Màn hình Ideal: bơm 100 hạt nặng (heavy), giữ thể tích không đổi (Hold Constant: Volume). Đọc áp suất và nhiệt độ.",
-           "en": "Ideal screen: pump in 100 heavy particles and hold the volume constant. Read the pressure and the temperature."
+           "vi": "Chọn N₂, V = 2,5 L. Đổi T = 300; 600 K, ghi p và v_rms.",
+           "en": "Choose N₂, V = 2.5 L. Try T = 300 and 600 K; record p and v_rms."
           },
           {
-           "vi": "Dự đoán: đun nóng (Heat) thì hạt chạy nhanh hơn hay chậm hơn? Áp suất thay đổi thế nào? Đun và kiểm tra (p ~ T).",
-           "en": "Predict: when we heat the gas, do the particles move faster or slower? What happens to the pressure? Heat it and check (p ~ T)."
+           "vi": "Giữ T = 300 K, đổi V = 5 L.",
+           "en": "Keep T = 300 K and set V = 5 L."
           },
           {
-           "vi": "Bơm thêm 100 hạt nữa ở cùng nhiệt độ: áp suất tăng khoảng 2 lần (p = μkT).",
-           "en": "Add 100 more particles at the same temperature: the pressure roughly doubles (p = μkT)."
-          },
-          {
-           "vi": "Màn hình Energy: trộn hạt nặng và hạt nhẹ, mở biểu đồ động năng và tốc độ: cùng T thì động năng trung bình như nhau, hạt nhẹ nhanh hơn.",
-           "en": "Energy screen: mix heavy and light particles and open the kinetic energy and speed graphs: at the same T the average kinetic energy is the same, and light particles are faster."
+           "vi": "Giữ 300 K, 2,5 L, đổi sang He rồi O₂: v_rms và động năng trung bình thay đổi thế nào?",
+           "en": "Keep 300 K and 2.5 L, switch to He then O₂: how do v_rms and the average kinetic energy change?"
           }
          ]
         }
@@ -2284,6 +2280,17 @@ window.BAI_GIANG = {
            "en": "Conclusion: faster molecules (higher T) give a higher pressure on the walls."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Mô hình động học chất khí trên Trạm Vũ trụ Quốc tế (Astro Academy: Principia)",
+          "en": "Góc Lý Tin Real experiments: A kinetic model of a gas on the International Space Station (Astro Academy: Principia)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/OgVyABju3Vg",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video OgVyABju3Vg có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2357,8 +2364,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Slide thêm để kiểm chứng mô hình động học (Phụ lục I/III: năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng va chạm phân tử). Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Số chỉ áp suất trong mô phỏng dao động – cho học sinh đọc giá trị trung bình; p tăng gấp đôi chỉ gần đúng. Video quay trên Trạm Vũ trụ Quốc tế (bi trong hộp mô phỏng phân tử khí); nếu thiếu giờ chỉ chiếu đoạn bi chuyển động khi lắc mạnh/nhẹ. Không có mạng: dùng hình slide 15 và bảng slide 11.",
-   "them": true
+   "meo": "Slide thêm để kiểm chứng mô hình động học (Phụ lục I/III: năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng va chạm phân tử). Cần mạng: mô phỏng PhET bấm “↗ Mở tab mới” hoặc mở ngay trên slide; video bấm “▶ Mở ngay trên slide”. Số chỉ áp suất trong mô phỏng dao động – cho học sinh đọc giá trị trung bình; p tăng gấp đôi chỉ gần đúng. Video quay trên Trạm Vũ trụ Quốc tế (bi trong hộp mô phỏng phân tử khí); nếu thiếu giờ chỉ chiếu đoạn bi chuyển động khi lắc mạnh/nhẹ. Không có mạng: dùng hình slide 15 và bảng slide 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

@@ -3924,6 +3924,17 @@ window.BAI_GIANG = {
           "en": "The video is in English; turn on subtitles. If time is short, show only the second drop in the vacuum."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Bóng bowling và lông chim rơi trong buồng chân không (BBC, Brian Cox)",
+          "en": "Góc Lý Tin Real experiments: A bowling ball and feathers in a vacuum chamber (BBC, Brian Cox)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/E43-CfukEgs",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video E43-CfukEgs có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

@@ -1802,7 +1802,6 @@ window.BAI_GIANG = {
    "meo": "Theo giáo án (HĐ1, thí nghiệm 2) và câu hỏi tr.91 (thí nghiệm Hình 22.1b). Bảng định tính để các nhóm điền; số ghim cụ thể tuỳ nam châm. Kết luận đúng như giáo án: cường độ dòng điện là đại lượng đặc trưng cho tác dụng mạnh, yếu của dòng điện."
   },
   {
-   "them": true,
    "phut": 5,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Cường độ dòng điện",
@@ -1819,24 +1818,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Lắp mạch điện một chiều (PhET Circuit Construction Kit: DC)",
-          "en": "Circuit Construction Kit: DC (PhET)"
+          "vi": "Cường độ dòng điện – tốc độ trôi (mô phỏng của Góc Lý Tin)",
+          "en": "Electric current – drift speed (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở liên kết bằng công cụ đọc trang (WebFetch), trang tải được, tiêu đề “Circuit Construction Kit: DC”",
+         "url": "../mo-phong/vl11-cuong-do-dong-dien.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; dây đồng, I = 2 A, S = 1 mm² cho v ≈ 0,147 mm/s",
          "ds": [
           {
-           "vi": "Màn hình Lab: lắp pin – khoá – bóng đèn – điện trở, thêm ampe kế mắc nối tiếp (giống Hình 22.1a).",
-           "en": "Lab screen: build battery – switch – bulb – resistor, and add an ammeter in series (like Figure 22.1a)."
+           "vi": "Chọn dây đồng, S = 1 mm². Đổi I = 1; 2; 4 A, ghi tốc độ trôi v.",
+           "en": "Choose copper, S = 1 mm². Try I = 1, 2, 4 A; record the drift speed v."
           },
           {
-           "vi": "Giảm điện trở (hoặc tăng hiệu điện thế pin): số chỉ ampe kế tăng, đèn sáng hơn.",
-           "en": "Decrease the resistance (or increase the battery voltage): the ammeter reading increases and the bulb gets brighter."
+           "vi": "Giữ I = 2 A, đổi S = 2 mm²: v thay đổi thế nào?",
+           "en": "Keep I = 2 A and set S = 2 mm²: how does v change?"
           },
           {
-           "vi": "Chọn hiển thị “Electron”: quan sát electron chạy ngược chiều mũi tên dòng điện quy ước (“Conventional”).",
-           "en": "Choose to show “Electrons”: they move opposite to the arrows of the conventional current."
+           "vi": "Chuyển sang dây nhôm với I = 2 A, S = 1 mm².",
+           "en": "Switch to aluminium with I = 2 A, S = 1 mm²."
           }
          ]
         }
@@ -1866,6 +1865,17 @@ window.BAI_GIANG = {
            "en": "Are the ammeter readings at different points of a series circuit the same?"
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo dòng điện bằng ampe kế (video thí nghiệm, Physics Rox)",
+          "en": "Góc Lý Tin Real experiments: Ammeters and voltmeters in series and parallel circuits (lab video, Physics Rox)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/iXxlM9pS_lw",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video iXxlM9pS_lw có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -1921,7 +1931,7 @@ window.BAI_GIANG = {
      "ảo"
     ]
    ],
-   "meo": "Slide thêm: mô phỏng PhET Circuit Construction Kit: DC theo giáo án (5.3.NC1a – lắp mạch ảo y như thí nghiệm khi không có điều kiện thực hành) và trang tóm tắt; có bản tiếng Việt (đổi locale=vi). Video iXxlM9pS_lw: chỉ kiểm tra được tiêu đề và kênh qua oEmbed, chưa xem nội dung – thầy xem trước để chọn đoạn đo dòng điện bằng ampe kế (video nói tiếng Anh, có cả vôn kế và mạch song song). Không có mạng: bỏ slide này."
+   "meo": "Slide thêm: mô phỏng PhET Circuit Construction Kit: DC theo giáo án (5.3.NC1a – lắp mạch ảo y như thí nghiệm khi không có điều kiện thực hành) và trang tóm tắt; có bản tiếng Việt (đổi locale=vi). Video iXxlM9pS_lw: chỉ kiểm tra được tiêu đề và kênh qua oEmbed, chưa xem nội dung – thầy xem trước để chọn đoạn đo dòng điện bằng ampe kế (video nói tiếng Anh, có cả vôn kế và mạch song song). Không có mạng: bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,
@@ -2655,6 +2665,17 @@ window.BAI_GIANG = {
         "en": "How do the electrons move before and after the source is connected?"
        }
       ]
+     }
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Video: Dòng điện và electron di chuyển như thế nào (đoạn 2:22–3:05)",
+       "en": "Góc Lý Tin Real experiments: Video: How do current and electrons move? (2:22–3:05)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/BhxiQybFW70",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video BhxiQybFW70 có trong thi-nghiem-thuc-te.js"
      }
     },
     {

@@ -2325,7 +2325,6 @@ window.BAI_GIANG = {
    "meo": "Quy ước: ⊙ dòng điện hướng ra khỏi mặt phẳng hình, ⊗ hướng vào. Hình tính từ mô hình hai hàng dòng điện. Ống dây có trong Thí nghiệm 2 của SGK Bài 14 (trong lòng ống: mạt sắt xếp thành các đường song song; bên ngoài: giống nam châm thẳng) – đã đối chiếu qua loigiaihay.com 13/12/2026. Kiểm chứng bằng mô phỏng ở slide 14. Có thể cho học sinh nối ống dây với pin, rắc mạt sắt quanh ống."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.3. Xác định chiều đường sức từ của dòng điện",
@@ -2342,24 +2341,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Phòng thí nghiệm điện từ Faraday (PhET)",
-          "en": "Faraday's Electromagnetic Lab (PhET)"
+          "vi": "Từ trường của nam châm, dòng điện thẳng và ống dây (mô phỏng của Góc Lý Tin)",
+          "en": "Magnetic fields of a magnet, a straight wire and a solenoid (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Electromagnetic Lab”",
+         "url": "../mo-phong/vl12-tu-truong.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "22/12/2026: chạy thử; I = 5 A, r = 2 cm cho 50 μT, kim chỉ lên trên, khớp B = 2·10⁻⁷I/r và quy tắc nắm tay phải",
          "ds": [
           {
-           "vi": "Màn hình Bar Magnet: kéo la bàn đi quanh nam châm; quan sát cực Bắc của kim luôn chỉ theo đường sức (bên ngoài: từ N sang S).",
-           "en": "Bar Magnet screen: drag the compass around the magnet; its north pole always points along the field lines (outside: from N to S)."
+           "vi": "Chọn Nam châm thẳng, bật Hiện kim nam châm thử. Đường sức đi ra từ cực nào, vào cực nào?",
+           "en": "Choose Bar magnet and turn on the test compasses. Which pole do the lines leave, and which do they enter?"
           },
           {
-           "vi": "Màn hình Electromagnet: dùng quy tắc nắm tay phải dự đoán đầu nào của ống dây là cực Bắc, rồi đặt la bàn để kiểm tra.",
-           "en": "Electromagnet screen: use the right-hand grip rule to predict which end of the coil is north, then check with the compass."
+           "vi": "Chọn Dòng điện thẳng, kéo kim dò đi một vòng quanh dây. Kiểm tra dự đoán ở bước 1. Đổi chiều dòng điện.",
+           "en": "Choose Straight wire and drag the probe once round the wire. Check your prediction from step 1. Reverse the current."
           },
           {
-           "vi": "Đổi chiều dòng điện (kéo thanh điện áp của pin sang phía ngược lại): dự đoán và quan sát từ trường đổi chiều; tăng số vòng dây: từ trường mạnh hơn.",
-           "en": "Reverse the current (move the battery voltage slider to the other side): predict, then see the field reverse; add more loops: the field gets stronger."
+           "vi": "Giữ I = 5 A, đặt kim dò ở r = 1; 2; 4; 5 cm, bấm Ghi số đo. Rồi I = 10 A ở r = 2 cm.",
+           "en": "Keep I = 5 A, put the probe at r = 1, 2, 4 and 5 cm and press Record reading. Then I = 10 A at r = 2 cm."
+          },
+          {
+           "vi": "Chọn Ống dây: đầu nào là cực Bắc? Đổi chiều dòng điện thì sao?",
+           "en": "Choose Solenoid: which end is the north pole? What happens when you reverse the current?"
           }
          ]
         }
@@ -2389,6 +2392,17 @@ window.BAI_GIANG = {
            "en": "Conclude: a current produces a magnetic field; the direction of the lines follows the right-hand grip rule."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Từ phổ của dòng điện thẳng bằng mạt sắt",
+          "en": "Góc Lý Tin Real experiments: Iron filings around a current-carrying wire"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/eUdDIdnqTtE",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video eUdDIdnqTtE có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2457,7 +2471,7 @@ window.BAI_GIANG = {
      "vòng dây"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026) kiểm chứng mục II.4–5 (dòng điện thẳng, ống dây) và Thí nghiệm 2 SGK – thí nghiệm này cần dòng điện lớn, khó làm ở lớp nên dùng video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Thầy thử trước giao diện PhET: màn hình Bar Magnet và Electromagnet, nút hiện đường sức/la bàn, thanh điện áp pin. Không có mạng: dùng hình ở slide 12–13 và cho học sinh làm động tác quy tắc nắm tay phải. Mô phỏng cũng là ví dụ cho hoạt động tìm nguồn đáng tin cậy (slide 15) và hệ thống mô phỏng (slide 16)."
+   "meo": "Slide thêm (13/12/2026) kiểm chứng mục II.4–5 (dòng điện thẳng, ống dây) và Thí nghiệm 2 SGK – thí nghiệm này cần dòng điện lớn, khó làm ở lớp nên dùng video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Thầy thử trước giao diện PhET: màn hình Bar Magnet và Electromagnet, nút hiện đường sức/la bàn, thanh điện áp pin. Không có mạng: dùng hình ở slide 12–13 và cho học sinh làm động tác quy tắc nắm tay phải. Mô phỏng cũng là ví dụ cho hoạt động tìm nguồn đáng tin cậy (slide 15) và hệ thống mô phỏng (slide 16). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

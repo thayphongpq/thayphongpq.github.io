@@ -2635,6 +2635,17 @@ window.BAI_GIANG = {
       },
       "kiem": "13/12/2026: oEmbed YouTube – title “Alpha, Beta and Gamma Radiation demo - GCSE Physics”, author_name “Kit Betts-Masters” (chỉ kiểm được tiêu đề, chưa xem nội dung)."
      }
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Khả năng đâm xuyên của tia α, β, γ (video thí nghiệm có ống đếm)",
+       "en": "Góc Lý Tin Real experiments: Alpha, beta and gamma radiation demo (with a counter)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/PQRl2dZ_vWk",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video PQRl2dZ_vWk có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [
@@ -2990,7 +3001,6 @@ window.BAI_GIANG = {
    "meo": "Theo PowerPoint của thầy, mục II.2 (định nghĩa H, Bq, Ci, cách suy ra H = λN, λ = ln2/T, H = H₀e^(−λt)). Công thức bị mất khi đọc → viết lại theo SGK. Dạng x = x₀e^(−λt) lấy từ Phụ lục I. Hết tiết 2."
   },
   {
-   "them": true,
    "phut": 5,
    "hd": {
     "vi": "Tiết 1 · HĐ2.2. Rút ra định luật phóng xạ, chu kì bán rã và độ phóng xạ",
@@ -3004,34 +3014,26 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Định luật phóng xạ (Walter Fendt, HTML5)",
-       "en": "Law of radioactive decay (Walter Fendt, HTML5)"
+       "vi": "Hiện tượng phóng xạ – phân rã ngẫu nhiên (mô phỏng của Góc Lý Tin)",
+       "en": "Radioactivity – random decay (Góc Lý Tin simulation)"
       },
-      "url": "https://www.walter-fendt.de/html5/phen/lawdecay_en.htm",
+      "url": "../mo-phong/vl12-phong-xa.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; mỗi hạt nhân phân rã với xác suất 1 − e^(−λΔt), số hạt còn lại bám sát N₀·2^(−t/T)",
       "ds": [
        {
-        "vi": "Mô phỏng có 1 000 hạt nhân, chu kì bán rã T = 20 s. Dự đoán: sau 20 s, 40 s, 60 s còn bao nhiêu hạt nhân chưa phân rã?",
-        "en": "There are 1 000 nuclei with half-life T = 20 s. Predict: how many are left after 20 s, 40 s and 60 s?"
+        "vi": "Chọn I-131, N₀ = 2500. Bấm chạy, đọc N sau mỗi chu kì bán rã (8, 16, 24 ngày).",
+        "en": "Choose I-131, N₀ = 2500. Run it and read N after each half-life (8, 16, 24 days)."
        },
        {
-        "vi": "Bấm Start: hạt nhân nào phân rã trước là hoàn toàn ngẫu nhiên, không đoán được.",
-        "en": "Press Start: which nucleus decays next is completely random and cannot be predicted."
+        "vi": "Chạy lại với N₀ = 100: N có bám sát đường lí thuyết như khi N₀ = 2500 không?",
+        "en": "Run again with N₀ = 100: does N follow the theory curve as closely as with N₀ = 2500?"
        },
        {
-        "vi": "Bấm Pause ở khoảng 20 s, 40 s, 60 s và đọc N/N₀ trên đồ thị → gần 1/2, 1/4, 1/8 (≈ 500, 250, 125 hạt).",
-        "en": "Press Pause at about 20 s, 40 s and 60 s and read N/N₀ on the graph → close to 1/2, 1/4, 1/8 (≈ 500, 250, 125 nuclei)."
-       },
-       {
-        "vi": "Bấm Reset rồi chạy lại: số liệu hơi khác lần trước nhưng đồ thị vẫn bám đường N = N₀·2^(−t/T). Kết luận: phóng xạ tự phát, ngẫu nhiên, nhưng số lớn hạt nhân tuân theo định luật hàm mũ.",
-        "en": "Press Reset and run it again: the numbers differ a little, but the graph still follows N = N₀·2^(−t/T). Conclusion: decay is spontaneous and random, yet a large number of nuclei follows the exponential law."
+        "vi": "Chọn chất X bí ẩn. Đo thời gian để N còn một nửa, nhập T vào ô và bấm Kiểm tra.",
+        "en": "Choose the mystery substance X. Measure the time for N to halve, type T in the box and press Check."
        }
-      ],
-      "nguon": "Walter Fendt – HTML5 Physics Apps (walter-fendt.de), miễn phí",
-      "ghi": {
-       "vi": "Trang này mở ở thẻ mới, không nhúng được vào slide. Tên nút có thể hơi khác – thầy thử trước.",
-       "en": "This page opens in a new tab; it cannot be embedded in the slide. Button names may differ slightly – try it before class."
-      },
-      "kiem": "13/12/2026: WebFetch url – tiêu đề “Law of radioactive decay”, Walter Fendt; 1 000 hạt nhân, T = 20 s, có nút Start/Pause/Reset và đồ thị N/N₀."
+      ]
      }
     }
    ],
@@ -3093,7 +3095,7 @@ window.BAI_GIANG = {
      "đồ thị"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026), mở đầu tiết 3: ôn định luật phóng xạ (slide 16–17) bằng mô phỏng, nối với tính ngẫu nhiên ở slide 9. Đã tính: 1 000·(1/2)¹ = 500, (1/2)² = 250, (1/2)³ = 125. Cần mạng; trang mở ở thẻ mới. Tiết 3 vốn đủ 45 phút: nếu thiếu giờ, rút gọn slide 20 (Em có biết) hoặc giao HS tự chạy mô phỏng ở nhà."
+   "meo": "Slide thêm (rà soát 13/12/2026), mở đầu tiết 3: ôn định luật phóng xạ (slide 16–17) bằng mô phỏng, nối với tính ngẫu nhiên ở slide 9. Đã tính: 1 000·(1/2)¹ = 500, (1/2)² = 250, (1/2)³ = 125. Cần mạng; trang mở ở thẻ mới. Tiết 3 vốn đủ 45 phút: nếu thiếu giờ, rút gọn slide 20 (Em có biết) hoặc giao HS tự chạy mô phỏng ở nhà. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 10,

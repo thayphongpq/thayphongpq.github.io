@@ -35,7 +35,7 @@ window.BAI_GIANG = {
   "en": "Lesson 14. Newton's first law"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 12, 13 theo kế hoạch giáo dục",
+  "thoiLuong": "1 tiết (45 phút) · tuần 12, 13 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -847,8 +847,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 12, 13 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Weeks 12 and 13 (teaching plan)"
+      "vi": "Thời lượng: 1 tiết · Tuần 12, 13 (theo kế hoạch giáo dục)",
+      "en": "Time: 1 period · Weeks 12 and 13 (teaching plan)"
      }
     }
    ],
@@ -1598,24 +1598,20 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Lực và chuyển động (PhET Forces and Motion: Basics) – màn hình Friction",
-          "en": "Forces and Motion: Basics (PhET) – Friction screen"
+          "vi": "Lực và chuyển động: 8 tình huống ΣF = ma (Góc Lý Tin)",
+          "en": "Forces and motion: 8 situations with ΣF = ma (Góc Lý Tin)"
          },
-         "url": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html?locale=en",
-         "nguon": "PhET – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Forces and Motion: Basics”",
+         "url": "../mo-phong/vl10-luc-chuyen-dong.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "26/12/2026: tệp mo-phong/vl10-luc-chuyen-dong.html có trong kho, đã có trong mục Mô phỏng",
          "ds": [
           {
-           "vi": "Chọn màn hình Friction, bật hiển thị Forces, Speed; kéo thanh Friction về None (không ma sát).",
-           "en": "Open the Friction screen, turn on Forces and Speed; move the Friction slider to None."
+           "vi": "GV bấm ▶ Mở ngay trên slide, cho HS dự đoán trước khi thay đổi từng đại lượng.",
+           "en": "T opens the simulation on the slide; Ss predict before each change."
           },
           {
-           "vi": "Đẩy thùng hàng một lúc (lực đẩy khoảng 100 N) rồi đưa lực đẩy về 0. Dự đoán: thùng dừng lại hay tiếp tục chuyển động?",
-           "en": "Push the crate for a while (about 100 N), then set the applied force to 0. Predict: will the crate stop or keep moving?"
-          },
-          {
-           "vi": "Quan sát: không ma sát, hợp lực bằng 0 → tốc độ giữ nguyên. Đặt lại ma sát → thùng chậm dần rồi dừng.",
-           "en": "Observe: no friction, net force zero → the speed stays the same. Turn friction back on → the crate slows down and stops."
+           "vi": "HS nêu nhận xét và đối chiếu với kiến thức vừa học.",
+           "en": "Ss describe what they see and compare it with what they have just learnt."
           }
          ]
         }
@@ -1641,6 +1637,17 @@ window.BAI_GIANG = {
            "en": "Conclude: with no friction and a flat ramp, the ball would roll for ever – no force is needed to keep it moving."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm thật: máng nghiêng Galilei và quán tính",
+          "en": "Góc Lý Tin Real experiments: Real experiment: Galileo's ramp and inertia"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/0xheym1tmeM",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 0xheym1tmeM có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -1709,8 +1716,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm: kiểm chứng thí nghiệm lí tưởng của Galilei (slide 7) trước khi phát biểu định luật 1. Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET nhúng được; video tiếng Anh, không phải video SGK – thầy/cô xem trước để chọn đoạn (chỉ kiểm tra được tiêu đề). Không có mạng: bỏ qua, làm thí nghiệm đẩy bút trên mặt bàn và mặt kính.",
-   "them": true
+   "meo": "Slide thêm: kiểm chứng thí nghiệm lí tưởng của Galilei (slide 7) trước khi phát biểu định luật 1. Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET nhúng được; video tiếng Anh, không phải video SGK – thầy/cô xem trước để chọn đoạn (chỉ kiểm tra được tiêu đề). Không có mạng: bỏ qua, làm thí nghiệm đẩy bút trên mặt bàn và mặt kính. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

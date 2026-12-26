@@ -2040,7 +2040,6 @@ window.BAI_GIANG = {
   },
   {
    "phut": 5,
-   "them": true,
    "hd": {
     "vi": "Tiết 2 · HĐ2.2. Cơ năng. Con lắc lò xo, con lắc đơn",
     "en": "Period 2 · Activity 2.2. Mechanical energy. Spring and simple pendulums"
@@ -2056,24 +2055,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Lò xo và vật nặng – màn hình Energy (PhET Masses and Springs)",
-          "en": "Masses and Springs – the Energy screen (PhET)"
+          "vi": "Năng lượng trong dao động điều hoà (mô phỏng của Góc Lý Tin)",
+          "en": "Energy in SHM (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở trong trình duyệt, tiêu đề trang “Masses and Springs” (có màn hình Energy)",
+         "url": "../mo-phong/vl11-nang-luong-dao-dong.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; k = 40 N/m, m = 0,4 kg, A = 5 cm cho W = 50 mJ",
          "ds": [
           {
-           "vi": "Chọn màn hình Energy; treo vật nặng, đặt ma sát (Damping) bằng 0 (None); kéo vật xuống rồi thả.",
-           "en": "Choose the Energy screen. Hang a mass, set Damping to None, pull the mass down and release it."
+           "vi": "Đặt k = 40 N/m, m = 0,4 kg, A = 5 cm, tốc độ 0,1×. Bấm Ghi ở 5–6 thời điểm khác nhau, đọc x, v, Wđ, Wt.",
+           "en": "Set k = 40 N/m, m = 0.4 kg, A = 5 cm, speed 0.1×. Press Record at 5–6 moments; read x, v, Ek, Ep."
           },
           {
-           "vi": "Quan sát biểu đồ cột KE (động năng), PE (thế năng), Total (tổng): cột nào thay đổi, cột nào đứng yên?",
-           "en": "Watch the bar chart KE (kinetic), PE (potential) and Total: which bars change and which bar stays the same?"
+           "vi": "Quan sát cột Wđ + Wt.",
+           "en": "Look at the Ek + Ep column."
           },
           {
-           "vi": "Kiểm thử tham số (NLd): kéo vật xa hơn (biên độ lớn hơn) – cột Total thay đổi thế nào? Bật lại ma sát – điều gì xảy ra?",
-           "en": "Test a parameter (NLd): pull the mass further (larger amplitude) – how does the Total bar change? Turn damping back on – what happens?"
+           "vi": "Đổi A = 10 cm: cơ năng thay đổi thế nào?",
+           "en": "Set A = 10 cm: how does the total change?"
           }
          ]
         }
@@ -2176,7 +2175,7 @@ window.BAI_GIANG = {
      "tổng"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu thí nghiệm (14/12/2026): PPT của thầy có câu “Từ thí nghiệm mô phỏng và đồ thị Hình 5.1…” nhưng không kèm mô phỏng. Hai mô phỏng PhET miễn phí, cần mạng (“▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”). Gắn năng lực số 1.2.NC1a (đánh giá dữ liệu mô phỏng so với lí thuyết) và AI – NLd (kiểm thử, điều chỉnh tham số). Không có mạng: dùng con lắc thật và hình slide 10–9. Bật lại ma sát là cầu nối sang Bài 6 (dao động tắt dần)."
+   "meo": "Slide thêm theo yêu cầu thí nghiệm (14/12/2026): PPT của thầy có câu “Từ thí nghiệm mô phỏng và đồ thị Hình 5.1…” nhưng không kèm mô phỏng. Hai mô phỏng PhET miễn phí, cần mạng (“▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”). Gắn năng lực số 1.2.NC1a (đánh giá dữ liệu mô phỏng so với lí thuyết) và AI – NLd (kiểm thử, điều chỉnh tham số). Không có mạng: dùng con lắc thật và hình slide 10–9. Bật lại ma sát là cầu nối sang Bài 6 (dao động tắt dần). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

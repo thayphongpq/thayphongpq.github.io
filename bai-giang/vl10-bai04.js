@@ -3146,6 +3146,17 @@ window.BAI_GIANG = {
           "en": "Preview the video first; if it is not suitable, use Google Maps (slide 20) instead."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Quãng đường và độ dịch chuyển trên Google Earth",
+          "en": "Góc Lý Tin Real experiments: Distance and displacement in real life (Google Earth)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/i_2cG2mbb5Q",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video i_2cG2mbb5Q có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

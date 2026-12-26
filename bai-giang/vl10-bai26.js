@@ -2662,28 +2662,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Phòng thí nghiệm con lắc – màn hình Energy (PhET)",
-          "en": "Pendulum Lab – Energy screen (PhET)"
+          "vi": "Bảo toàn cơ năng – con lắc đơn (mô phỏng của Góc Lý Tin)",
+          "en": "Conservation of mechanical energy – simple pendulum (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Pendulum Lab”",
+         "url": "../mo-phong/vl10-co-nang.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; W = mgL(1 − cosθ₀) và v ở vị trí thấp nhất = √(2gL(1 − cosθ₀)), g = 9,78 m/s²",
          "ds": [
           {
-           "vi": "Mở màn hình Energy; đặt chiều dài 0,8 m, ma sát (Friction) bằng 0. Kéo quả nặng lệch 60° rồi thả.",
-           "en": "Open the Energy screen. Set the length to 0.8 m and the friction to zero. Pull the bob to 60° and let it go."
+           "vi": "Đặt L = 1,00 m, m = 200 g, tắt lực cản. Thả với θ₀ = 10°, 20°, 30°, 40°; ghi cơ năng W và tốc độ lớn nhất v.",
+           "en": "Set L = 1.00 m, m = 200 g, no drag. Release from θ₀ = 10°, 20°, 30°, 40°; record W and the top speed v."
           },
           {
-           "vi": "Quan sát biểu đồ năng lượng: cột động năng và thế năng đổi chỗ cho nhau, cột tổng (Total) không đổi; quả nặng lên đúng 60° ở phía bên kia.",
-           "en": "Watch the energy graph: the kinetic and potential bars swap, but the Total bar stays the same. The bob reaches 60° on the other side."
+           "vi": "Giữ θ₀ = 30°, đổi m = 400 g: v có đổi không?",
+           "en": "Keep θ₀ = 30° and change m to 400 g: does v change?"
           },
           {
-           "vi": "Kiểm thử tham số [NLd]: đổi khối lượng, chiều dài, góc thả – dự đoán trước điều gì thay đổi, điều gì không.",
-           "en": "Test the parameters [NLd]: change the mass, the length and the starting angle. Predict first what changes and what does not."
-          },
-          {
-           "vi": "Tăng ma sát: xuất hiện cột nhiệt năng (Thermal), động năng + thế năng giảm dần, biên độ nhỏ dần.",
-           "en": "Turn up the friction: a Thermal bar appears, KE + PE goes down and the swings get smaller."
+           "vi": "Xem ba cột Wđ, Wt, W khi con lắc đung đưa. Bật lực cản: đồ thị W thay đổi ra sao?",
+           "en": "Watch the KE, PE and W bars as it swings. Turn on drag: how does the W graph change?"
           }
          ]
         }
@@ -2717,6 +2713,17 @@ window.BAI_GIANG = {
           "vi": "An toàn: chỉ giáo viên làm thử ở lớp, đứng tựa lưng vào tường, chỉ thả – tuyệt đối không đẩy.",
           "en": "Safety: only the teacher tries it in class, with his or her back against a wall. Just let go – never push."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Con lắc quả bowling thả sát mũi (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: The bowling ball pendulum (real demonstration)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/zBcqS9mDifk",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video zBcqS9mDifk có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2790,8 +2797,7 @@ window.BAI_GIANG = {
      "thí nghiệm biểu diễn"
     ]
    ],
-   "meo": "Slide thêm, đặt sau phần định luật và trường hợp có ma sát (Phụ lục I: con lắc đơn kiểm chứng định luật; khung 3439 NLd: kiểm thử, điều chỉnh tham số trong mô phỏng; mục tiêu AI: mô hình lí tưởng không ma sát). Cần mạng: “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng dùng lại số liệu Ví dụ 3 (0,8 m, 60° → v ≈ 2,83 m/s ở vị trí thấp nhất). Không có mạng: treo quả nặng 0,5–1 kg bằng dây 1 m, giáo viên tự làm con lắc thả sát mũi (tựa lưng vào tường, không đẩy). Nếu thiếu giờ, chỉ chiếu video.",
-   "them": true
+   "meo": "Slide thêm, đặt sau phần định luật và trường hợp có ma sát (Phụ lục I: con lắc đơn kiểm chứng định luật; khung 3439 NLd: kiểm thử, điều chỉnh tham số trong mô phỏng; mục tiêu AI: mô hình lí tưởng không ma sát). Cần mạng: “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng dùng lại số liệu Ví dụ 3 (0,8 m, 60° → v ≈ 2,83 m/s ở vị trí thấp nhất). Không có mạng: treo quả nặng 0,5–1 kg bằng dây 1 m, giáo viên tự làm con lắc thả sát mũi (tựa lưng vào tường, không đẩy). Nếu thiếu giờ, chỉ chiếu video. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

@@ -2460,7 +2460,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thực hành theo nhóm hoặc luân phiên theo trạm — Theo SGK trang 42–43 (6 bước, cách hiển thị tín hiệu micro) và PowerPoint của thầy, mục “3. Tiến hành thí nghiệm”; bản tiếng Anh theo tài liệu tập huấn Lesson 10 (Procedure). Phân công: 1 bạn gõ âm thoa, 1 bạn chỉnh dao động kí, 1 bạn đọc số ô, 1 bạn ghi số liệu. Kết thúc tiết 1 tại đây; nếu còn thời gian cho các nhóm lắp thử và bật máy."
   },
   {
-   "them": true,
    "phut": 4,
    "hd": {
     "vi": "Tiết 1 · HĐ2.2. Tiến hành đo",
@@ -2502,30 +2501,41 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Âm thoa trên dao động kí (thí nghiệm biểu diễn, ĐH Wisconsin–Madison)",
+          "en": "Góc Lý Tin Real experiments: Tuning forks on an oscilloscope (UW-Madison lecture demonstration)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/rJBMtUGxqDg",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video rJBMtUGxqDg có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô phỏng PhET: Sóng âm (tiếng Việt)",
-          "en": "PhET simulation: Sound Waves (Vietnamese version)"
+          "vi": "Dao động kí – đo tần số sóng âm (mô phỏng của Góc Lý Tin)",
+          "en": "Oscilloscope – measuring sound frequency (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/sound-waves/latest/sound-waves_vi.html",
-         "nguon": "PhET Interactive Simulations, ĐH Colorado Boulder – miễn phí",
-         "ghi": {
-          "vi": "Dùng khi không có bộ thí nghiệm hoặc để học sinh thử trước ở nhà.",
-          "en": "Use it when there is no apparatus, or for students to try at home."
-         },
-         "kiem": "14/12/2026: mở trực tiếp liên kết trong trình duyệt, trang tải được, tiêu đề “Sóng âm” (PhET, bản tiếng Việt)",
+         "url": "../mo-phong/vl11-dao-dong-ki.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; âm thoa A cho T ≈ 3,9 ô ở núm 1 ms/ô",
          "ds": [
           {
-           "vi": "Đổi tần số của loa: khoảng cách giữa các vùng nén thay đổi thế nào?",
-           "en": "Change the frequency of the speaker: how does the distance between compressions change?"
+           "vi": "Chọn âm thoa A, đặt núm thời gian 1 ms/ô. Đếm số ô của 1 chu kì (hoặc của 4 chu kì rồi chia 4).",
+           "en": "Choose fork A and set the time base to 1 ms/div. Count the divisions for 1 period (or for 4 periods, then divide by 4)."
           },
           {
-           "vi": "Đổi biên độ: tần số có thay đổi không?",
-           "en": "Change the amplitude: does the frequency change?"
+           "vi": "Làm tương tự với âm thoa B và C, chọn núm 0,5 ms/ô.",
+           "en": "Do the same for forks B and C at 0.5 ms/div."
+          },
+          {
+           "vi": "Đổi biên độ tín hiệu: số ô của chu kì có đổi không?",
+           "en": "Change the signal amplitude: does the number of divisions per period change?"
           }
          ]
         }
@@ -2587,7 +2597,7 @@ window.BAI_GIANG = {
      "vùng nén"
     ]
    ],
-   "meo": "Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm biểu diễn thật (không phải bài giảng của người khác) – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng PhET “Sóng âm” bản tiếng Việt dùng thay khi thiếu thiết bị. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu một lần đo trên bộ dụng cụ thật."
+   "meo": "Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm biểu diễn thật (không phải bài giảng của người khác) – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng PhET “Sóng âm” bản tiếng Việt dùng thay khi thiếu thiết bị. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu một lần đo trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 14,

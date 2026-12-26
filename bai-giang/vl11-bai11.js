@@ -2035,7 +2035,6 @@ window.BAI_GIANG = {
    "meo": "Câu hỏi SGK tr.44 (PPT của thầy không có câu này – thêm theo SGK). Đã tính lại: SM = √(1,849.10⁹ − 4,096.10⁷) km ≈ 42 521 km; t_max ≈ 0,2637 s ≈ 0,264 s. Câu hỏi phụ (thời gian ngắn nhất 0,244 s) giúp học sinh khá. Lưu ý số 36 600 km là độ cao so với đài phát theo đề SGK (thực tế vệ tinh địa tĩnh ở khoảng 35 800 km)."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Sóng điện từ",
@@ -2052,28 +2051,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Phân tử và ánh sáng (PhET Molecules and Light)",
-          "en": "Molecules and Light (PhET)"
+          "vi": "Thang sóng điện từ (mô phỏng của Góc Lý Tin)",
+          "en": "The electromagnetic spectrum (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/molecules-and-light/latest/molecules-and-light_all.html?locale=vi",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí, có tiếng Việt",
-         "kiem": "14/12/2026: mở bằng trình duyệt, tải được, tiêu đề “Phân tử và ánh sáng”; có 4 nguồn Vi ba, Hồng ngoại, Ánh sáng khả kiến, Tử ngoại và phân tử O₃",
+         "url": "../mo-phong/vl11-thang-song-dien-tu.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; laser đỏ 650 nm cho f ≈ 4,6·10¹⁴ Hz",
          "ds": [
           {
-           "vi": "Chọn nguồn **Vi ba**, phân tử H₂O: phân tử quay (vì sao lò vi sóng làm nóng thức ăn có nước).",
-           "en": "Choose **Microwave** and H₂O: the molecule rotates (this is why a microwave oven heats food containing water)."
+           "vi": "Chọn lần lượt: X quang, đèn tử ngoại, laser đỏ, điều khiển ti vi, Wi-Fi, đài FM, đài AM. Ghi λ, f, miền sóng.",
+           "en": "Choose in turn: X-ray, UV lamp, red laser, TV remote, Wi-Fi, FM radio, AM radio. Record λ, f and band."
           },
           {
-           "vi": "Chọn **Hồng ngoại**, phân tử CO₂ hoặc CH₄: phân tử dao động mạnh (khí nhà kính hấp thụ hồng ngoại).",
-           "en": "Choose **Infrared** and CO₂ or CH₄: the molecule vibrates (greenhouse gases absorb infrared)."
+           "vi": "Kéo thanh trượt qua vùng ánh sáng nhìn thấy: từ màu nào đến màu nào?",
+           "en": "Drag the slider through visible light: from which colour to which?"
           },
           {
-           "vi": "Chọn **Tử ngoại**, phân tử O₃ (ozone): phân tử bị tách ra → tầng ozone hấp thụ tia tử ngoại của Mặt Trời.",
-           "en": "Choose **Ultraviolet** and O₃ (ozone): the molecule breaks apart, so the ozone layer absorbs the Sun's ultraviolet."
-          },
-          {
-           "vi": "Bật “Phổ ánh sáng” để xem thang sóng điện từ: bước sóng càng ngắn, năng lượng càng lớn.",
-           "en": "Open the light spectrum diagram: the shorter the wavelength, the higher the energy."
+           "vi": "Quan sát cột λ·f.",
+           "en": "Look at the λ·f column."
           }
          ]
         }
@@ -2173,7 +2168,7 @@ window.BAI_GIANG = {
      "mô phỏng"
     ]
    ],
-   "meo": "Phần thêm (yêu cầu mới: mỗi bài một góc thí nghiệm). Liên kết kiểm 14/12/2026 bằng trình duyệt. PhET “Phân tử và ánh sáng” có giao diện tiếng Việt (locale=vi), nối trước với mục II (vi ba, hồng ngoại, tử ngoại, tầng ozone – câu hỏi SGK tr.46). Walter Fendt minh hoạ E⃗ ⊥ B⃗ ⊥ v⃗. Không có mạng: chỉ làm phần soi điều khiển bằng camera (một số camera trước của iPhone lọc hồng ngoại – dùng camera sau hoặc điện thoại Android). Thiếu giờ có thể bỏ slide này, chuyển phần camera sang slide 14."
+   "meo": "Phần thêm (yêu cầu mới: mỗi bài một góc thí nghiệm). Liên kết kiểm 14/12/2026 bằng trình duyệt. PhET “Phân tử và ánh sáng” có giao diện tiếng Việt (locale=vi), nối trước với mục II (vi ba, hồng ngoại, tử ngoại, tầng ozone – câu hỏi SGK tr.46). Walter Fendt minh hoạ E⃗ ⊥ B⃗ ⊥ v⃗. Không có mạng: chỉ làm phần soi điều khiển bằng camera (một số camera trước của iPhone lọc hồng ngoại – dùng camera sau hoặc điện thoại Android). Thiếu giờ có thể bỏ slide này, chuyển phần camera sang slide 14. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

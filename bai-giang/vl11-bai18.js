@@ -53,7 +53,7 @@ window.BAI_GIANG = {
   "en": "Lesson 18. Uniform electric fields"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 22 theo kế hoạch giáo dục",
+  "thoiLuong": "4 tiết (180 phút) · tuần 22 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -1072,8 +1072,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 22 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Week 22 (school teaching plan)"
+      "vi": "Thời lượng: 4 tiết · Tuần 22 (theo kế hoạch giáo dục)",
+      "en": "Time: 4 periods · Week 22 (school teaching plan)"
      }
     }
    ],
@@ -2235,7 +2235,6 @@ window.BAI_GIANG = {
    "meo": "Theo câu hỏi SGK tr.71 (Hình 18.2 ống phóng tia X) – trong PowerPoint của thầy có lời giải “E = 6·10⁶ V/m; F = 9,6·10⁻¹³ N” (đã kiểm tra) và hai câu hỏi “Điện tích dương/âm sẽ di chuyển theo hướng nào trong điện trường?” (đáp án PPT: cùng chiều / ngược chiều) – đưa vào bảng. SGK Em có thể: “Giải thích được cơ chế gia tốc cho electron trong ống phóng tia X”. Hết tiết 1."
   },
   {
-   "them": true,
    "phut": 5,
    "hd": {
     "vi": "Tiết 2 · HĐ3.1. Luyện tập cơ bản",
@@ -2249,28 +2248,24 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Điện tích và điện trường (PhET Charges and Fields)",
-       "en": "Charges and Fields (PhET)"
+       "vi": "Điện trường đều – electron giữa hai bản (mô phỏng của Góc Lý Tin)",
+       "en": "Uniform field – an electron between two plates (Góc Lý Tin simulation)"
       },
-      "url": "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html?locale=en",
-      "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-      "kiem": "14/12/2026: mở bằng trình duyệt, trang tải được, tiêu đề “Charges and Fields 1.0.69”",
+      "url": "../mo-phong/vl11-dien-truong-deu.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; U = 100 V, d = 2 cm, v₀ = 3·10⁷ m/s cho E = 5000 V/m, y ≈ 3,13 mm",
       "ds": [
        {
-        "vi": "Bật “Electric Field”, “Values” và “Grid”. Kéo khoảng 10 điện tích +1 nC xếp thành một hàng ngang sát nhau ở phía trên (giống bản dương).",
-        "en": "Turn on “Electric Field”, “Values” and “Grid”. Drag about 10 charges of +1 nC into a close horizontal row near the top (like a positive plate)."
+        "vi": "Đặt d = 2 cm, v₀ = 3·10⁷ m/s. Đổi U = 100; 200; 300 V, ghi E và y.",
+        "en": "Set d = 2 cm, v₀ = 3 × 10⁷ m/s. Try U = 100, 200, 300 V; record E and y."
        },
        {
-        "vi": "Kéo 10 điện tích −1 nC xếp thành hàng song song ở phía dưới, cách hàng trên khoảng 1,5–2 m (giống bản âm).",
-        "en": "Drag 10 charges of −1 nC into a parallel row below, about 1.5–2 m from the top row (like a negative plate)."
+        "vi": "Giữ U = 100 V, đổi v₀ = 2·10⁷ m/s: y thay đổi thế nào?",
+        "en": "Keep U = 100 V and set v₀ = 2 × 10⁷ m/s: how does y change?"
        },
        {
-        "vi": "Kéo cảm biến (chấm vàng) đặt ở 3–4 điểm khác nhau ở **vùng giữa** hai hàng: ghi độ lớn và hướng E. Nhận xét.",
-        "en": "Drag a sensor (yellow dot) to 3–4 different points in the **middle** between the rows: record the size and direction of E. What do you notice?"
-       },
-       {
-        "vi": "Đặt cảm biến **gần mép** (ngoài đầu hai hàng): E có còn như cũ không? Rút ra kết luận về vùng điện trường đều.",
-        "en": "Put a sensor **near the ends** of the rows: is E still the same? Conclude where the field is uniform."
+        "vi": "Bật đảo cực: electron lệch về phía nào?",
+        "en": "Swap the polarity: which way does the electron bend?"
        }
       ]
      }
@@ -2360,7 +2355,7 @@ window.BAI_GIANG = {
      "gần như đều"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu – cả lớp cùng làm – HS tự làm — Slide thêm (14/12/2026): mô phỏng gợi ý trong trang tóm tắt bài 18 (charges-and-fields), gắn năng lực số 5.2.NC1b (dùng phần mềm mô phỏng làm giải pháp tính E) và 1.1.NC1b (tìm thiết bị thực tế). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Thiếu giờ: GV biểu diễn sẵn (đã xếp điện tích) trong 3 phút. Đơn vị E trong mô phỏng là V/m; giá trị phụ thuộc số điện tích – chỉ cần so sánh các điểm với nhau."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu – cả lớp cùng làm – HS tự làm — Slide thêm (14/12/2026): mô phỏng gợi ý trong trang tóm tắt bài 18 (charges-and-fields), gắn năng lực số 5.2.NC1b (dùng phần mềm mô phỏng làm giải pháp tính E) và 1.1.NC1b (tìm thiết bị thực tế). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Thiếu giờ: GV biểu diễn sẵn (đã xếp điện tích) trong 3 phút. Đơn vị E trong mô phỏng là V/m; giá trị phụ thuộc số điện tích – chỉ cần so sánh các điểm với nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

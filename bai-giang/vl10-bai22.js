@@ -1998,9 +1998,31 @@ window.BAI_GIANG = {
           "en": "The video is in Vietnamese; preview it and choose the part to show."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Video: Bài 22 – Thực hành tổng hợp lực (Học liệu số online)",
+          "en": "Góc Lý Tin Real experiments: Video: Lesson 22 – Practical: adding forces (Vietnamese channel)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/H9katVGy29o",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video H9katVGy29o có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thực hành tổng hợp, phân tích lực đồng quy (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Adding and resolving concurrent forces (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/b1OcWF2Q83g",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video b1OcWF2Q83g có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [

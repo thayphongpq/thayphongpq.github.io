@@ -1916,7 +1916,6 @@ window.BAI_GIANG = {
    "meo": "Theo KHBD: HD1 trang 51 (đề xuất phương án kiểm tra kết luận 1, 2 – cục tẩy, nắp chai, hố cát) và HD2 trang 51 (ba viên bi sắt, thuỷ tinh, gỗ; dự kiến: tầm xa như nhau). Phương án kiểm tra kết luận 2 diễn đạt lại cho gọn. Có thể làm nhanh trên bàn giáo viên."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Chuyển động ném ngang",
@@ -1962,40 +1961,43 @@ window.BAI_GIANG = {
          },
          "kiem": "13/12/2026: oEmbed YouTube trả về tiêu đề “Falling bodies apparatus - projectile motion”, kênh lscphysics; chưa xem được thời lượng."
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Video: bộ thí nghiệm thả rơi – ném ngang hai viên bi",
+          "en": "Góc Lý Tin Real experiments: Video: the falling bodies apparatus – drop one ball, project the other"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/FHTcCT2b7Ko",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video FHTcCT2b7Ko có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô phỏng PhET: Projectile Motion (màn hình Intro hoặc Lab)",
-          "en": "PhET simulation: Projectile Motion (Intro or Lab screen)"
+          "vi": "Chuyển động ném (mô phỏng của Góc Lý Tin)",
+          "en": "Projectile motion (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_all.html?locale=en",
+         "url": "../mo-phong/vl10-chuyen-dong-nem.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; g = 9,8 m/s²: h = 20 m, v₀ = 10 m/s, α = 0° cho t ≈ 2,02 s, L ≈ 20,2 m",
          "ds": [
           {
-           "vi": "Mục đích: kiểm tra kết luận 1, 2 và L = v₀√(2H/g). Tắt sức cản không khí, chỉnh góc nòng về 0°.",
-           "en": "Aim: check conclusions 1 and 2 and L = v₀√(2H/g). Turn air resistance off and set the cannon angle to 0°."
+           "vi": "Ném ngang: α = 0°, h = 20 m. Đổi v₀ = 5; 10; 15 m/s, ghi t và L.",
+           "en": "Horizontal: α = 0°, h = 20 m. Try v₀ = 5, 10, 15 m/s; record t and L."
           },
           {
-           "vi": "H = 10 m: bắn với v₀ = 10, 15, 20 m/s → dự đoán L ≈ 14,3; 21,4; 28,6 m, đo bằng thước dây trong mô phỏng.",
-           "en": "H = 10 m: fire at v₀ = 10, 15, 20 m/s → predict L ≈ 14.3, 21.4, 28.6 m; measure with the tape measure."
+           "vi": "Đặt v₀ nhỏ nhất: t có thay đổi không?",
+           "en": "Set v₀ to its smallest: does t change?"
           },
           {
-           "vi": "Giữ v₀ = 15 m/s, kéo nòng xuống H = 5 m → dự đoán L ≈ 15,1 m (t ≈ 1,01 s thay vì 1,43 s).",
-           "en": "Keep v₀ = 15 m/s, drag the cannon down to H = 5 m → predict L ≈ 15.1 m (t ≈ 1.01 s instead of 1.43 s)."
-          },
-          {
-           "vi": "Màn hình Lab: đổi khối lượng vật, giữ H và v₀ → tầm xa không đổi.",
-           "en": "Lab screen: change the mass, keep H and v₀ → the range does not change."
+           "vi": "Ném xiên: h = 0, v₀ = 10 m/s. Đổi α = 15°, 30°, 45°, 60°, 75°, ghi t, L, H.",
+           "en": "Oblique: h = 0, v₀ = 10 m/s. Try α = 15°, 30°, 45°, 60°, 75°; record t, L, H."
           }
-         ],
-         "nguon": "PhET Interactive Simulations, University of Colorado Boulder",
-         "ghi": {
-          "vi": "PhET dùng g = 9,81 m/s². Chạy trên trình duyệt, không cần cài đặt; cần mạng.",
-          "en": "PhET uses g = 9.81 m/s². Runs in a browser, no installation; needs the Internet."
-         },
-         "kiem": "13/12/2026: mở được trang mô phỏng, tiêu đề “Projectile Motion”."
+         ]
         }
        }
       ]
@@ -2055,7 +2057,7 @@ window.BAI_GIANG = {
      "thước dây"
     ]
    ],
-   "meo": "Phần thêm (6 phút), dùng khi có mạng, đặt sau phần đề xuất thí nghiệm (slide 9). Video: bộ thí nghiệm rơi – ném ngang (tương ứng thí nghiệm hai viên bi ở slide 6); đã kiểm tra tiêu đề qua oEmbed, chưa xem được nội dung và thời lượng – nên xem trước. Mô phỏng PhET Projectile Motion: số dự đoán đã tính với g = 9,81 m/s² (t = √(2H/g): H = 10 m → 1,428 s; H = 5 m → 1,010 s; L = v₀t: 14,28; 21,42; 28,56; 15,14 m). Tên nút và vị trí điều khiển trong mô phỏng (Intro/Lab, thước dây, đổi khối lượng) nên mở thử trước khi dạy. Không có mạng: làm thí nghiệm HĐ 1, HĐ 2 trên bàn giáo viên như slide 9."
+   "meo": "Phần thêm (6 phút), dùng khi có mạng, đặt sau phần đề xuất thí nghiệm (slide 9). Video: bộ thí nghiệm rơi – ném ngang (tương ứng thí nghiệm hai viên bi ở slide 6); đã kiểm tra tiêu đề qua oEmbed, chưa xem được nội dung và thời lượng – nên xem trước. Mô phỏng PhET Projectile Motion: số dự đoán đã tính với g = 9,81 m/s² (t = √(2H/g): H = 10 m → 1,428 s; H = 5 m → 1,010 s; L = v₀t: 14,28; 21,42; 28,56; 15,14 m). Tên nút và vị trí điều khiển trong mô phỏng (Intro/Lab, thước dây, đổi khối lượng) nên mở thử trước khi dạy. Không có mạng: làm thí nghiệm HĐ 1, HĐ 2 trên bàn giáo viên như slide 9. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

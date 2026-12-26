@@ -1887,31 +1887,26 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Các dạng và sự chuyển hoá năng lượng (PhET Energy Forms and Changes)",
-          "en": "Energy Forms and Changes (PhET)"
+          "vi": "Công suất – kéo thùng (mô phỏng của Góc Lý Tin)",
+          "en": "Power – pulling a crate (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "dai": "~3 phút",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Energy Forms and Changes”",
+         "url": "../mo-phong/vl10-cong-suat.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; F = 30 N, α = 30°, m = 8 kg, μ = 0,2, s = 2 m cho t ≈ 1,55 s, A ≈ 52 J",
          "ds": [
           {
-           "vi": "Màn Systems: chọn vòi nước → máy phát điện → bóng đèn sợi đốt; bật Energy Symbols để thấy các “gói” năng lượng.",
-           "en": "Systems screen: choose the faucet → generator → incandescent light bulb; tick Energy Symbols to see the energy chunks."
+           "vi": "Đặt α = 30°, m = 8 kg, μ = 0,2, s = 2 m. Đổi F = 30; 40; 50 N, kéo và ghi t, A.",
+           "en": "Set α = 30°, m = 8 kg, μ = 0.2, s = 2 m. Try F = 30, 40, 50 N; pull and record t and A."
           },
           {
-           "vi": "Tăng lưu lượng nước: mỗi giây có nhiều gói năng lượng hơn đi qua, đèn sáng hơn → công suất lớn hơn (P = A/t).",
-           "en": "Increase the water flow: more energy chunks pass each second and the bulb glows brighter → more power (P = A/t)."
+           "vi": "Bật hiện các lực: lực nào sinh công, lực nào không?",
+           "en": "Show the forces: which forces do work and which do not?"
           },
           {
-           "vi": "Đổi sang bóng đèn huỳnh quang: phần lớn năng lượng thành ánh sáng, ít thành nhiệt hơn → hiệu suất cao hơn (slide 14).",
-           "en": "Swap to the fluorescent bulb: more of the energy becomes light and less becomes heat → higher efficiency (slide 14)."
+           "vi": "Đổi α = 0° với F = 30 N, so A và t.",
+           "en": "Set α = 0° with F = 30 N; compare A and t."
           }
-         ],
-         "ghi": {
-          "vi": "Có thể thay vòi nước bằng người đạp xe: đạp nhanh hơn thì công suất lớn hơn.",
-          "en": "You can use the cyclist instead of the faucet: pedalling faster gives more power."
-         }
+         ]
         }
        }
       ],
@@ -1943,6 +1938,17 @@ window.BAI_GIANG = {
           "vi": "Đi cầu thang an toàn, không xô đẩy; không bắt buộc phải chạy.",
           "en": "Use the stairs safely, with no pushing; running is not required."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo công suất khi chạy lên cầu thang (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Measuring your power on a staircase (real experiment)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/lptgTLsZINA",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video lptgTLsZINA có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2016,8 +2022,7 @@ window.BAI_GIANG = {
      "đồng hồ bấm giây"
     ]
    ],
-   "meo": "Slide thêm, nối khái niệm công suất (công/năng lượng trong một đơn vị thời gian) với thí nghiệm. Mô phỏng: quan sát định tính, chưa đo số; tên nút theo giao diện PhET hiện tại, thầy/cô mở thử trước. Video chỉ kiểm tra được tiêu đề (oEmbed): thầy/cô xem trước. Video tiếng Anh: có thể tắt tiếng và tự thuyết minh. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Không có mạng: bỏ qua, dùng luôn hoạt động đo leo cầu thang ở slide 16.",
-   "them": true
+   "meo": "Slide thêm, nối khái niệm công suất (công/năng lượng trong một đơn vị thời gian) với thí nghiệm. Mô phỏng: quan sát định tính, chưa đo số; tên nút theo giao diện PhET hiện tại, thầy/cô mở thử trước. Video chỉ kiểm tra được tiêu đề (oEmbed): thầy/cô xem trước. Video tiếng Anh: có thể tắt tiếng và tự thuyết minh. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Không có mạng: bỏ qua, dùng luôn hoạt động đo leo cầu thang ở slide 16. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

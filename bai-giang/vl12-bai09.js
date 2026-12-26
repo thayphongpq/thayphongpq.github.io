@@ -46,7 +46,7 @@ window.BAI_GIANG = {
   "en": "Lesson 9. Boyle's law"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 11–12 theo kế hoạch giáo dục",
+  "thoiLuong": "2 tiết (90 phút) · tuần 11–12 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -928,8 +928,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 11–12 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 11–12 (school teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 11–12 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Weeks 11–12 (school teaching plan)"
      }
     }
    ],
@@ -2560,28 +2560,45 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Các định luật chất khí – màn hình Laws (PhET Gases Intro)",
-          "en": "Gases Intro – the Laws screen (PhET)"
+          "vi": "Định luật Boyle và định luật Charles (mô phỏng 3D của Góc Lý Tin)",
+          "en": "Boyle's law and Charles's law (Góc Lý Tin 3D simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/gases-intro/latest/gases-intro_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Gases Intro”",
+         "url": "../mo-phong/vl12-khi-li-tuong.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở trên trang thật, áp kế chỉ 1,0·10⁵ Pa ở 30 cm³, 27 °C (pV = 3,00 J)",
          "ds": [
           {
-           "vi": "Chọn màn hình Laws; bơm khoảng 100 hạt; bật thước đo bề rộng hộp (Width); chọn giữ không đổi nhiệt độ (Hold Constant: Temperature).",
-           "en": "Choose the Laws screen. Pump in about 100 particles, turn on the Width tool and choose Hold Constant: Temperature."
+           "vi": "Chọn Đẳng nhiệt, giữ t = 27 °C. Đặt V = 15, 20, 30, 40, 50 cm³.",
+           "en": "Choose Isothermal and keep t = 27 °C. Set V = 15, 20, 30, 40 and 50 cm³."
           },
           {
-           "vi": "Kéo tay cầm thành trái để đổi bề rộng (thể tích tỉ lệ với bề rộng); mỗi lần đợi số đo ổn định rồi ghi p.",
-           "en": "Drag the handle on the left wall to change the width (the volume is proportional to the width). Wait until the reading is steady, then record p."
+           "vi": "Mỗi lần đọc p trên áp kế (độ chia nhỏ nhất 0,1·10⁵ Pa) và V trên thước (độ chia 1 cm³); ghi kèm sai số bằng nửa độ chia.",
+           "en": "Each time read p on the gauge (smallest division 0.1×10⁵ Pa) and V on the scale (1 cm³); write each reading with an uncertainty of half a division."
           },
           {
-           "vi": "Dự đoán: bề rộng giảm một nửa thì p thế nào? Ghi 5 cặp (bề rộng, p) vào phiếu, tính tích p × bề rộng.",
-           "en": "Predict: what happens to p when the width is halved? Record 5 pairs (width, p) on the worksheet and work out p × width."
+           "vi": "Bấm Ghi số đo để lưu vào bảng của mô phỏng; nhập cùng số liệu vào bảng tính chung của nhóm.",
+           "en": "Press Record reading to save it in the simulation's table, and type the same data into your group's shared spreadsheet."
+          }
+         ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Xi lanh – áp kế – đồ thị p-V (3D) (Góc Lý Tin)",
+          "en": "Cylinder, pressure gauge and p–V graph (3D) (Góc Lý Tin)"
+         },
+         "url": "../mo-phong/vl12-xi-lanh-pv.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "26/12/2026: tệp mo-phong/vl12-xi-lanh-pv.html có trong kho, đã có trong mục Mô phỏng",
+         "ds": [
+          {
+           "vi": "GV bấm ▶ Mở ngay trên slide, cho HS dự đoán trước khi thay đổi từng đại lượng.",
+           "en": "T opens the simulation on the slide; Ss predict before each change."
           },
           {
-           "vi": "Kết luận: tích gần như không đổi → p tỉ lệ nghịch với V (định luật Boyle).",
-           "en": "Conclude: the product is almost constant, so p is inversely proportional to V (Boyle's law)."
+           "vi": "HS nêu nhận xét và đối chiếu với kiến thức vừa học.",
+           "en": "Ss describe what they see and compare it with what they have just learnt."
           }
          ]
         }
@@ -2612,9 +2629,31 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm định luật Boyle với xi lanh và áp kế (video thật)",
+          "en": "Góc Lý Tin Real experiments: Demonstrating Boyle's law with a syringe and a pressure gauge (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/Nn08kwmPbcQ",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video Nn08kwmPbcQ có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm kiểm tra định luật Boyle (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Testing Boyle's law (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/i4CcQQil00k",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video i4CcQQil00k có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [
@@ -2684,8 +2723,7 @@ window.BAI_GIANG = {
      "tạm dừng"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 5.1.NC1a (môi trường thí nghiệm ảo). Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 17 và khớp hàm slide 18. Thiếu giờ: chỉ xem video, ghi 3 cặp số.",
-   "them": true
+   "meo": "Slide thêm (rà soát 13/12/2026): phương án thay thế khi trường không đủ bộ thí nghiệm (Phụ lục I: thiết kế phương án, thu thập số liệu p – V) và gắn với năng lực số 5.1.NC1a (môi trường thí nghiệm ảo). Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Số liệu từ mô phỏng dùng tiếp cho bảng tính slide 17 và khớp hàm slide 18. Thiếu giờ: chỉ xem video, ghi 3 cặp số. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

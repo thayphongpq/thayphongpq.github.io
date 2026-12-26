@@ -1931,28 +1931,20 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Tính chất chất khí – màn hình Ideal (PhET Gas Properties)",
-          "en": "Gas Properties – Ideal screen (PhET)"
+          "vi": "Phương trình trạng thái khí lí tưởng (mô phỏng của Góc Lý Tin)",
+          "en": "The ideal gas equation of state (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+         "url": "../mo-phong/vl12-phuong-trinh-trang-thai.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; p = nRT/V với nR = 0,01 J/K: 30 cm³, 27 °C cho 1,00·10⁵ Pa",
          "ds": [
           {
-           "vi": "Chọn màn hình Ideal; bơm khoảng 100 phân tử; Hold Constant chọn Nothing; bật công cụ Width. Ghi trạng thái 1: p (kPa), bề rộng w (tỉ lệ với V), T (K).",
-           "en": "Choose the Ideal screen. Pump in about 100 particles. Set Hold Constant to Nothing. Turn on the Width tool. Record state 1: p (kPa), width w (proportional to V), T (K)."
+           "vi": "Đặt lần lượt năm trạng thái (V; t): (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Mỗi lần đọc áp kế và bấm Ghi số đo.",
+           "en": "Set five states (V; t) in turn: (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Read the gauge and press Record reading each time."
           },
           {
-           "vi": "Kéo thành hộp để giảm thể tích, rồi đun nóng (Heat). Ghi trạng thái 2: cả p, V, T đều thay đổi.",
-           "en": "Drag the wall to make the volume smaller, then heat the gas. Record state 2: p, V and T all change."
-          },
-          {
-           "vi": "Tính p·w/T ở hai trạng thái: hai số gần bằng nhau → p₁V₁/T₁ = p₂V₂/T₂.",
-           "en": "Work out p·w/T for both states. The two values are almost equal, so p₁V₁/T₁ = p₂V₂/T₂."
-          },
-          {
-           "vi": "Thử thêm: Hold Constant → Volume, đun nóng: p/T không đổi (quá trình đẳng tích).",
-           "en": "Extra: Hold Constant → Volume and heat the gas: p/T stays constant (isochoric process)."
+           "vi": "Quan sát chuyển động phân tử khi nhiệt độ tăng.",
+           "en": "Watch the molecules as the temperature rises."
           }
          ]
         }
@@ -1978,6 +1970,17 @@ window.BAI_GIANG = {
            "en": "Watch: as the temperature rises, the pressure rises steadily. The graph of p against T (K) is a straight line towards the origin, so p/T = constant (Activity 2, p.45)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Áp suất – nhiệt độ của khí ở thể tích không đổi (video thật)",
+          "en": "Góc Lý Tin Real experiments: Pressure and temperature of a gas at constant volume (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/2L_ncrFyBy4",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 2L_ncrFyBy4 có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2055,8 +2058,7 @@ window.BAI_GIANG = {
      "bề rộng"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước thao tác kéo thành hộp và Hold Constant. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 10.",
-   "them": true
+   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước thao tác kéo thành hộp và Hold Constant. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

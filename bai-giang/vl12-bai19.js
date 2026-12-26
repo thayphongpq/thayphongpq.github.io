@@ -2188,28 +2188,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Sóng điện từ (mô phỏng HTML5 của Walter Fendt)",
-          "en": "Electromagnetic Wave (Walter Fendt HTML5 simulation)"
+          "vi": "Mô hình sóng điện từ (mô phỏng của Góc Lý Tin)",
+          "en": "The EM wave model (Góc Lý Tin simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/electromagneticwave_en.htm",
-         "nguon": "walter-fendt.de – Walter Fendt, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề “Electromagnetic Wave”, tác giả Walter Fendt; trang mô tả vectơ điện trường màu đỏ song song trục y, vectơ từ trường màu xanh song song trục z",
+         "url": "../mo-phong/vl12-song-dien-tu.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; FM 100 MHz cho λ = 3 m; E₀ = 300 V/m cho B₀ = 10⁻⁶ T",
          "ds": [
           {
-           "vi": "Mở mô phỏng (tab mới), bấm Start; bật chế độ chậm (Slow motion) nếu có.",
-           "en": "Open the simulation (new tab) and press Start; turn on slow motion if it is offered."
+           "vi": "Chọn sóng FM 100 MHz. Quan sát hướng của E, B và phương truyền: chúng tạo với nhau góc bao nhiêu? E và B đạt cực đại cùng lúc không?",
+           "en": "Choose FM 100 MHz. Watch the directions of E, B and travel: what angles do they make? Do E and B peak together?"
           },
           {
-           "vi": "Dự đoán trước: E⃗ (đỏ) và B⃗ (xanh) có cùng đạt cực đại không? Chúng hợp với phương truyền (trục x) góc bao nhiêu?",
-           "en": "Predict first: do E⃗ (red) and B⃗ (blue) reach their maximum together? What angle do they make with the direction of travel (the x-axis)?"
+           "vi": "Chọn lần lượt AM, vi sóng, ánh sáng đỏ, ánh sáng tím, tia X; ghi f và λ.",
+           "en": "Choose AM, microwaves, red light, violet light and X-rays in turn; record f and λ."
           },
           {
-           "vi": "Quan sát: E⃗ theo trục y, B⃗ theo trục z, cùng cực đại, cùng bằng 0 → đồng pha, sóng ngang.",
-           "en": "Observe: E⃗ along y, B⃗ along z; they are maximum together and zero together → in phase, transverse."
-          },
-          {
-           "vi": "Kết luận: kiểm tra lại quy tắc bàn tay phải (E⃗ → B⃗, ngón cái chỉ phương truyền).",
-           "en": "Conclude: check the right-hand rule again (E⃗ → B⃗, thumb = direction of travel)."
+           "vi": "Đổi E₀ = 300 rồi 600 V/m: B₀ thay đổi thế nào?",
+           "en": "Set E₀ = 300 then 600 V/m: how does B₀ change?"
           }
          ]
         }
@@ -2243,6 +2239,17 @@ window.BAI_GIANG = {
            "en": "Conclude: electromagnetic waves carry energy through space (Hertz, late 1880s, confirming Maxwell's theory)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm Hertz: máy phát tia lửa điện và vòng thu",
+          "en": "Góc Lý Tin Real experiments: Hertz's spark-gap apparatus (real demonstration)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/fseY0rgSpWM",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video fseY0rgSpWM có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2311,8 +2318,7 @@ window.BAI_GIANG = {
      "chuyển động chậm"
     ]
    ],
-   "meo": "Slide thêm (phụ lục: mô tả mô hình sóng điện từ; năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng). Cần mạng: mô phỏng Walter Fendt mở ở tab mới (không nhúng được), video mở ngay trên slide. Không có mạng: dùng hình slide 12 và trò chơi “dây chuyền” ở slide 11. Mô phỏng chỉ là mô hình: tốc độ bị làm chậm, mũi tên chỉ biểu diễn độ lớn và hướng của trường (nối với bước 3 ở slide 10). Video là thí nghiệm biểu diễn của trường đại học; chưa xem được nội dung chi tiết, thầy/cô xem trước để chọn đoạn.",
-   "them": true
+   "meo": "Slide thêm (phụ lục: mô tả mô hình sóng điện từ; năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng). Cần mạng: mô phỏng Walter Fendt mở ở tab mới (không nhúng được), video mở ngay trên slide. Không có mạng: dùng hình slide 12 và trò chơi “dây chuyền” ở slide 11. Mô phỏng chỉ là mô hình: tốc độ bị làm chậm, mũi tên chỉ biểu diễn độ lớn và hướng của trường (nối với bước 3 ở slide 10). Video là thí nghiệm biểu diễn của trường đại học; chưa xem được nội dung chi tiết, thầy/cô xem trước để chọn đoạn. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

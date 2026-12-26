@@ -34,7 +34,7 @@ window.BAI_GIANG = {
   "en": "Lesson 21. Moment of a force. Equilibrium of a rigid body"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 20 theo kế hoạch giáo dục",
+  "thoiLuong": "3 tiết (135 phút) · tuần 20 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -1052,8 +1052,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 20 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Week 20 (teaching plan)"
+      "vi": "Thời lượng: 3 tiết · Tuần 20 (theo kế hoạch giáo dục)",
+      "en": "Time: 3 periods · Week 20 (teaching plan)"
      }
     }
    ],
@@ -2193,7 +2193,6 @@ window.BAI_GIANG = {
    "meo": "Theo PowerPoint của thầy, slide “2. Quy tắc moment lực (hay điều kiện cân bằng của một vật có trục quay cố định)” và ΣM = 0. Câu hỏi điền từ lấy từ trò Fishing game. Hình thanh cân bằng dùng lại từ trang bài học (g = 10 m/s²: 3 kg → 30 N)."
   },
   {
-   "them": true,
    "phut": 7,
    "hd": {
     "vi": "Tiết 2 · HĐ2.3. Quy tắc moment lực",
@@ -2210,28 +2209,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Cân bằng (PhET – màn hình Balance Lab)",
-          "en": "Balancing Act (PhET – Balance Lab screen)"
+          "vi": "Moment lực – đòn bẩy cân bằng (mô phỏng 3D của Góc Lý Tin)",
+          "en": "Moments – a balanced lever (Góc Lý Tin 3D simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/balancing-act/latest/balancing-act_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề “Balancing Act” (trang tiếng Việt: “Cân bằng”), bản HTML5",
+         "url": "../mo-phong/vl10-moment-luc.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; mỗi quả nặng 0,49 N, thanh cân bằng khi n₁d₁ = n₂d₂",
          "ds": [
           {
-           "vi": "Mở màn hình Balance Lab; bật thước đo (Rulers) và nhãn khối lượng. Ván đang được giá đỡ giữ.",
-           "en": "Open the Balance Lab screen; turn on the rulers and the mass labels. The plank is held by supports."
+           "vi": "Đặt n₁ = 2, d₁ = 15 cm; n₂ = 3. Đổi d₂ tới khi thanh nằm ngang. Ghi số đo.",
+           "en": "Set n₁ = 2, d₁ = 15 cm; n₂ = 3. Change d₂ until the lever is level. Record."
           },
           {
-           "vi": "Lập giả thuyết: đặt vật m₁ cách trục d₁ bên trái; vật m₂ = 2m₁ phải đặt cách trục d₂ = d₁/2 bên phải (m₁d₁ = m₂d₂).",
-           "en": "Make a hypothesis: put mass m₁ at d₁ on the left; mass m₂ = 2m₁ must go at d₂ = d₁/2 on the right (m₁d₁ = m₂d₂)."
+           "vi": "Thử n₁ = 4, d₁ = 5 cm; n₂ = 1: d₂ bằng bao nhiêu?",
+           "en": "Try n₁ = 4, d₁ = 5 cm; n₂ = 1: what is d₂?"
           },
           {
-           "vi": "Đặt vật theo dự đoán, gỡ giá đỡ: ván có nằm ngang không? Thử thêm 2 cặp vật khác, ghi m·d mỗi bên vào bảng.",
-           "en": "Place the masses as predicted and remove the supports: does the plank stay level? Try 2 more pairs and record m·d on each side."
+           "vi": "Chọn Lực kế bên phải: n₁ = 3, d₁ = 20 cm, d₂ = 10 cm. Lực kế chỉ bao nhiêu khi thanh cân bằng?",
+           "en": "Choose the spring balance on the right: n₁ = 3, d₁ = 20 cm, d₂ = 10 cm. What does it read when the lever is level?"
           },
           {
-           "vi": "Kết luận: ván cân bằng khi tổng moment hai bên bằng nhau (P₁d₁ = P₂d₂).",
-           "en": "Conclusion: the plank balances when the moments on the two sides are equal (P₁d₁ = P₂d₂)."
+           "vi": "Máy yếu: bấm Xem 2D.",
+           "en": "Slow device: press 2D view."
           }
          ]
         }
@@ -2266,9 +2265,31 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Quy tắc moment lực: định nghĩa và thí nghiệm (thí nghiệm thật, kênh Wedgwood Tutors)",
+          "en": "Góc Lý Tin Real experiments: Principle of Moments Physics Definition & Experiment (Wedgwood Tutors)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/R8A-R-fm7iY",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video R8A-R-fm7iY có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm moment lực, điều kiện cân bằng (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Moments of force and equilibrium experiment (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/f4wMIKPfjrA",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video f4wMIKPfjrA có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [
@@ -2324,7 +2345,7 @@ window.BAI_GIANG = {
      "giá đỡ"
     ]
    ],
-   "meo": "Phần thêm, phục vụ yêu cầu “thiết lập giả thuyết và thực hiện thí nghiệm kiểm chứng quy tắc moment lực” (Phụ lục I). Mô phỏng PhET chạy trên trình duyệt; nút “Mở ngay trên slide” nhúng được PhET và YouTube, nút “Mở tab mới” dùng khi mạng chậm. Không có mạng: dùng thước, bút chì làm điểm tựa và các đồng xu giống nhau (số đồng xu thay cho khối lượng). Video là nguồn tham khảo bên ngoài – thầy/cô xem trước toàn bộ."
+   "meo": "Phần thêm, phục vụ yêu cầu “thiết lập giả thuyết và thực hiện thí nghiệm kiểm chứng quy tắc moment lực” (Phụ lục I). Mô phỏng PhET chạy trên trình duyệt; nút “Mở ngay trên slide” nhúng được PhET và YouTube, nút “Mở tab mới” dùng khi mạng chậm. Không có mạng: dùng thước, bút chì làm điểm tựa và các đồng xu giống nhau (số đồng xu thay cho khối lượng). Video là nguồn tham khảo bên ngoài – thầy/cô xem trước toàn bộ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

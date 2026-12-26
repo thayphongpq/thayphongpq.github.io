@@ -2105,6 +2105,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Sóng dọc và sóng ngang trên lò xo ống (video thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Slinky demonstration of longitudinal and transverse waves (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/sRbSQ9wGA1I",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video sRbSQ9wGA1I có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

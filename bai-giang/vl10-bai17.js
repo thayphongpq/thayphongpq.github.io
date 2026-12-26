@@ -2410,6 +2410,17 @@ window.BAI_GIANG = {
           "en": "The video is in English; you can mute it and let students describe each step in English."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Tìm trọng tâm vật phẳng không đều bằng dây dọi (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Centre of mass and gravity: the plumb-line method (real practical)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/vDqcEIdhJ_8",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video vDqcEIdhJ_8 có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

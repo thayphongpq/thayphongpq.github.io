@@ -2535,7 +2535,6 @@ window.BAI_GIANG = {
    "meo": "Theo yêu cầu Phụ lục I: “giải thích được nguyên nhân gây ra lực ma sát dựa trên đặc điểm bề mặt tiếp xúc” và “biểu diễn bằng hình vẽ vectơ lực ma sát trượt”. Hình là sơ đồ minh hoạ mô hình đơn giản (lồi lõm, bám dính); không đi sâu cơ chế phân tử. Kết thúc tiết 1."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 2 · HĐ2.3. Công thức lực ma sát trượt",
@@ -2552,28 +2551,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Lực và chuyển động – màn hình Ma sát (PhET)",
-          "en": "Forces and Motion: Basics – Friction screen (PhET)"
+          "vi": "Lực ma sát – khối gỗ trên mặt phẳng nghiêng (mô phỏng của Góc Lý Tin)",
+          "en": "Friction – a block on a slope (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html?locale=en",
-         "nguon": "PhET – Đại học Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Forces and Motion: Basics”; trang giới thiệu PhET ghi mô phỏng cho thay đổi ma sát",
+         "url": "../mo-phong/vl10-ma-sat.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở thử trên trang; a = g(sinα − μcosα) với μ gỗ 0,32, nhôm 0,21, nhựa 0,16; dưới góc giới hạn khối gỗ đứng yên",
          "ds": [
           {
-           "vi": "Chọn màn hình Ma sát (Friction). Bật hiển thị lực (Forces) và giá trị (Values).",
-           "en": "Open the Friction screen. Turn on Forces and Values."
+           "vi": "Chọn mặt Gỗ trên gỗ, s = 0,60 m. Đặt α = 15°: khối gỗ có trượt không?",
+           "en": "Choose Wood on wood, s = 0.60 m. Set α = 15°: does the block slide?"
           },
           {
-           "vi": "Tăng lực đẩy từ từ: khi thùng còn đứng yên, lực ma sát nghỉ luôn bằng lực đẩy và ngược chiều.",
-           "en": "Push a little harder each time: while the crate stays still, static friction always equals the push and points the other way."
+           "vi": "Tăng α = 25°, 30°, 35°, mỗi lần thả và ghi thời gian t qua cổng quang.",
+           "en": "Increase α to 25°, 30° and 35°; release each time and record the light-gate time t."
           },
           {
-           "vi": "Ghi lại lực đẩy lúc thùng bắt đầu trượt (ma sát nghỉ cực đại), rồi số chỉ ma sát khi thùng đang trượt. So sánh với đồ thị ở slide 8.",
-           "en": "Note the push when the crate starts to slide (maximum static friction), then the friction while it slides. Compare with the graph on slide 8."
+           "vi": "Giữ α = 25°, đổi sang mặt nhôm, mặt nhựa, ghi t.",
+           "en": "Keep α = 25° and change to aluminium and plastic; record t."
           },
           {
-           "vi": "Chồng thêm một vật lên thùng (N tăng) hoặc kéo thanh ma sát: lực ma sát trượt thay đổi thế nào?",
-           "en": "Stack another object on the crate (bigger N) or move the friction slider: how does sliding friction change?"
+           "vi": "Bật Hiện các lực để xem trọng lực, phản lực, ma sát.",
+           "en": "Tick Show the forces to see weight, normal force and friction."
           }
          ]
         }
@@ -2608,9 +2607,31 @@ window.BAI_GIANG = {
           "en": "The video is in English with captions; preview it and pick the part to show."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo lực ma sát và vẽ đồ thị theo áp lực (Flipping Physics)",
+          "en": "Góc Lý Tin Real experiments: Experimentally Graphing the Force of Friction (Flipping Physics)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/zWaPU0V4OfY",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video zWaPU0V4OfY có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo lực ma sát bằng bộ thí nghiệm ma sát (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Measuring friction with a friction kit (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/5HJ9X3JAgKk",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video 5HJ9X3JAgKk có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [
@@ -2674,7 +2695,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng PhET chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 8. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị."
+   "meo": "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng PhET chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 8. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

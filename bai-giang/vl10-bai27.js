@@ -2427,6 +2427,17 @@ window.BAI_GIANG = {
           "en": "Do it in class if you can: a small 3–6 V motor, a power supply, a voltmeter, an ammeter, a string with a 50–100 g mass, a ruler, a stopwatch."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo hiệu suất động cơ điện nâng vật (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Measuring the efficiency of a motor that lifts a load (real experiment)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/rklgcBdHjTs",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video rklgcBdHjTs có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

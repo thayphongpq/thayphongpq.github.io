@@ -37,7 +37,7 @@ window.BAI_GIANG = {
   "en": "Lesson 11. Practical: measuring free-fall acceleration"
  },
  "khbd": {
-  "thoiLuong": "1 tiết (45 phút) · tuần 9 theo kế hoạch giáo dục · phòng thực hành",
+  "thoiLuong": "2 tiết (90 phút) · tuần 9 theo kế hoạch giáo dục · phòng thực hành",
   "thietBi": {
    "gv": [
     {
@@ -971,8 +971,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 1 tiết · Tuần 9 · Phòng thực hành (theo kế hoạch giáo dục)",
-      "en": "Time: 1 period · Week 9 · In the lab (teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 9 · Phòng thực hành (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Week 9 · In the lab (teaching plan)"
      }
     }
    ],
@@ -2057,6 +2057,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo g bằng phương pháp rơi tự do (Physics Online, tiếng Anh)",
+          "en": "Góc Lý Tin Real experiments: Determining g using a free-fall method (Physics Online)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/esfy8_u01KA",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video esfy8_u01KA có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
@@ -2084,9 +2095,31 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Bài 11. Thực hành: Đo gia tốc rơi tự do (Vật lí 10, tiếng Việt)",
+          "en": "Góc Lý Tin Real experiments: Lesson 11. Practical: measuring free-fall acceleration (Vietnamese)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/MlOjCh3YesI",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video MlOjCh3YesI có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo gia tốc rơi tự do bằng bộ thí nghiệm có cổng quang (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Measuring free-fall acceleration with a light-gate kit (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/yBqyKOhHGpw",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video yBqyKOhHGpw có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [

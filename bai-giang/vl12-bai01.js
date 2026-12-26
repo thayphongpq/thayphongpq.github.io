@@ -42,7 +42,7 @@ window.BAI_GIANG = {
   "en": "Lesson 1. The structure of matter. Changes of state"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 1 theo kế hoạch giáo dục",
+  "thoiLuong": "1 tiết (45 phút) · tuần 1 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -921,8 +921,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 1 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Week 1 (school teaching plan)"
+      "vi": "Thời lượng: 1 tiết · Tuần 1 (theo kế hoạch giáo dục)",
+      "en": "Time: 1 period · Week 1 (school teaching plan)"
      }
     }
    ],
@@ -2301,29 +2301,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Các thể của chất (PhET: States of Matter: Basics)",
-          "en": "States of Matter: Basics (PhET)"
+          "vi": "Cấu trúc của chất và sự chuyển thể (mô phỏng của Góc Lý Tin)",
+          "en": "Structure of matter and changes of state (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "dai": "~3 phút",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “States of Matter: Basics”",
+         "url": "../mo-phong/vl12-cau-truc-chat.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; m = 100 g, P = 200 W: nước đá tan hết ở khoảng giây 188",
          "ds": [
           {
-           "vi": "Chọn thẻ “States”, chọn nước (Water); bấm lần lượt Solid → Liquid → Gas.",
-           "en": "Open the “States” screen and choose Water; click Solid → Liquid → Gas."
+           "vi": "Đặt m = 100 g, P = 200 W, tốc độ ×20. Bật bếp, ghi nhiệt độ và thời gian ở đầu và cuối mỗi giai đoạn.",
+           "en": "Set m = 100 g, P = 200 W, speed ×20. Switch on and record time and temperature at the start and end of each stage."
           },
           {
-           "vi": "Dự đoán trước: ở thể nào phân tử xa nhau nhất, chuyển động mạnh nhất?",
-           "en": "Predict first: in which state are the molecules furthest apart and moving fastest?"
+           "vi": "Quan sát mô hình phân tử ở thể rắn, lỏng, khí: khoảng cách và chuyển động khác nhau thế nào?",
+           "en": "Watch the particle model in solid, liquid and gas: how do spacing and motion differ?"
           },
           {
-           "vi": "Quan sát khoảng cách, độ trật tự, cách chuyển động; kéo cần Heat/Cool và xem nhiệt kế.",
-           "en": "Watch the distance, the order and the motion; move the Heat/Cool lever and read the thermometer."
-          },
-          {
-           "vi": "Kết luận: so sánh với bảng ở slide 10 (rắn: dao động tại chỗ; lỏng: vị trí di chuyển; khí: hỗn loạn, xa nhau).",
-           "en": "Conclude: compare with the table on slide 10 (solid: vibrate in place; liquid: positions move; gas: random, far apart)."
+           "vi": "Đoạn nào nhiệt độ không đổi?",
+           "en": "When does the temperature stay the same?"
           }
          ]
         }
@@ -2353,6 +2348,17 @@ window.BAI_GIANG = {
            "en": "Conclude: invisible air molecules hit the smoke particles unevenly, just like Brown's pollen grains (slide 8)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Chuyển động Brown của hạt khói trong không khí (buồng khói)",
+          "en": "Góc Lý Tin Real experiments: Brownian motion of smoke particles in a smoke cell"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/2Lthk5K3z7A",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 2Lthk5K3z7A có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2426,8 +2432,7 @@ window.BAI_GIANG = {
      "nhiệt kế"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể; năng lực số 5.2.NC1b – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 21.",
-   "them": true
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể; năng lực số 5.2.NC1b – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 21. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

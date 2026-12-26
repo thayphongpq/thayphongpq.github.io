@@ -49,7 +49,7 @@ window.BAI_GIANG = {
   "en": "Lesson 24. Sources of electromotive force"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 30 (tiết 59–60) theo kế hoạch giáo dục",
+  "thoiLuong": "4 tiết (180 phút) · tuần 30 (tiết 59–60) theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -1082,8 +1082,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 30, tiết 59–60 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Week 30, periods 59–60 (school teaching plan)"
+      "vi": "Thời lượng: 4 tiết · Tuần 30, tiết 59–60 (theo kế hoạch giáo dục)",
+      "en": "Time: 4 periods · Week 30, periods 59–60 (school teaching plan)"
      }
     }
    ],
@@ -2786,7 +2786,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Hợp tác nhóm hoàn thành bảng so sánh; xem video — Theo giáo án HĐ3 (phân tích ℰ = U + Ir, cho U = 0 → dòng điện tới hạn I_c; Em có biết SGK tr.105 về đoản mạch; câu hỏi tr.105; đoản mạch ảo trên PhET ở slide 16; 6.1.NC1a: aptomat thông minh/IoT tự phát hiện và ngắt đoản mạch). Số liệu acquy 12 V – 0,05 Ω (240 A) là minh hoạ cỡ độ lớn. AN TOÀN: không cho học sinh nối tắt pin, acquy thật; pin Li-ion bị đoản mạch có thể cháy nổ."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 3 · HĐ2.3. So sánh suất điện động và hiệu điện thế. Đoản mạch",
@@ -2828,34 +2827,37 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Pin chanh: đo hiệu điện thế (PASCO, thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Lemon battery: measuring the voltage (PASCO, a real experiment)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/WXBMxeV2lOw",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video WXBMxeV2lOw có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô phỏng PhET: Bộ lắp mạch điện một chiều",
-          "en": "PhET simulation: Circuit Construction Kit: DC"
+          "vi": "Bàn lắp mạch điện một chiều (3D) (Góc Lý Tin)",
+          "en": "A d.c. circuit bench (3D) (Góc Lý Tin)"
          },
-         "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "ghi": {
-          "vi": "Đúng gợi ý của trang tóm tắt; có bản tiếng Việt (đổi locale=vi).",
-          "en": "As suggested on the summary page; a Vietnamese version is available (locale=vi)."
-         },
-         "kiem": "14/12/2026: tải trang bằng công cụ đọc web, tiêu đề “Circuit Construction Kit: DC”",
+         "url": "../mo-phong/vl11-mach-dien.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "26/12/2026: tệp mo-phong/vl11-mach-dien.html có trong kho, đã có trong mục Mô phỏng",
          "ds": [
           {
-           "vi": "Màn hình Lab: lắp pin, điện trở 10 Ω, công tắc; mắc ampe kế nối tiếp, vôn kế vào hai cực pin. Đặt điện trở trong của pin khoảng 1 Ω (thanh Battery Resistance / Internal Resistance).",
-           "en": "Lab screen: build a circuit with a battery, a 10 Ω resistor and a switch; put an ammeter in series and a voltmeter across the battery. Set the battery's internal resistance to about 1 Ω (the Battery Resistance / Internal Resistance slider)."
+           "vi": "GV bấm ▶ Mở ngay trên slide, cho HS dự đoán trước khi thay đổi từng đại lượng.",
+           "en": "T opens the simulation on the slide; Ss predict before each change."
           },
           {
-           "vi": "Mở công tắc: U = ℰ. Đóng công tắc, giảm dần R: ghi I và U → I tăng thì U giảm (U = ℰ − Ir).",
-           "en": "Switch open: U = ℰ. Close the switch and lower R step by step: record I and U → as I rises, U falls (U = ℰ − Ir)."
-          },
-          {
-           "vi": "“Đoản mạch ảo”: nối hai cực pin bằng một dây – quan sát dòng điện rất lớn, U ≈ 0, dây/pin bốc cháy trên mô phỏng.",
-           "en": "“Virtual short circuit”: join the battery terminals with a single wire – see a very large current, U ≈ 0 and the wire or battery catching fire in the simulation."
+           "vi": "HS nêu nhận xét và đối chiếu với kiến thức vừa học.",
+           "en": "Ss describe what they see and compare it with what they have just learnt."
           }
          ]
         }
@@ -2917,7 +2919,7 @@ window.BAI_GIANG = {
      "tải (thiết bị tiêu thụ)"
     ]
    ],
-   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng PhET Circuit Construction Kit: DC theo giáo án (khai thác PhET – 1.1.NC1a; “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; tên thanh trượt điện trở trong có thể khác giữa các phiên bản PhET (Battery Resistance hoặc Internal Resistance ở màn hình Lab). Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide."
+   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng PhET Circuit Construction Kit: DC theo giáo án (khai thác PhET – 1.1.NC1a; “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; tên thanh trượt điện trở trong có thể khác giữa các phiên bản PhET (Battery Resistance hoặc Internal Resistance ở màn hình Lab). Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

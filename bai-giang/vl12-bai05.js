@@ -2592,6 +2592,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm thật: đo nhiệt nóng chảy riêng của nước đá bằng dây đun",
+          "en": "Góc Lý Tin Real experiments: A real practical: measuring the specific latent heat of fusion of ice with a heater"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/yuIIiLO3G-Q",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video yuIIiLO3G-Q có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

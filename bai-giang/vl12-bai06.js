@@ -2603,6 +2603,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm thật: đo nhiệt hoá hơi riêng của nước bằng ấm điện đặt trên cân",
+          "en": "Góc Lý Tin Real experiments: A real practical: measuring the specific latent heat of vaporisation of water with a kettle on a balance"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/w5n8i5p4M7U",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video w5n8i5p4M7U có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

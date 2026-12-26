@@ -2285,6 +2285,31 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Đo tốc độ bằng cổng quang (mô phỏng của Góc Lý Tin)",
+       "en": "Measuring speed with light gates (Góc Lý Tin simulation)"
+      },
+      "url": "../mo-phong/vl10-do-toc-do.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; α = 10°, xA = 0,20 m, xB = 0,60 m cho t_AB ≈ 0,420 s",
+      "ds": [
+       {
+        "vi": "α = 10°, xA = 0,20 m, xB = 0,60 m. Mode A↔B: thả bi 3 lần, ghi t_AB.",
+        "en": "α = 10°, xA = 0.20 m, xB = 0.60 m. Mode A↔B: release 3 times and record t_AB."
+       },
+       {
+        "vi": "Mode B: thả 3 lần, ghi thời gian bi chắn cổng B (bi đường kính 2 cm).",
+        "en": "Mode B: release 3 times and record how long the ball blocks gate B (ball diameter 2 cm)."
+       },
+       {
+        "vi": "Lặp lại với α = 15° và 20°.",
+        "en": "Repeat at α = 15° and 20°."
+       }
+      ]
+     }
+    },
+    {
      "cot": [
       [
        {
@@ -2314,6 +2339,17 @@ window.BAI_GIANG = {
           "vi": "Video tiếng Việt: thầy/cô tắt tiếng, tự thuyết minh bằng các câu tiếng Anh ngắn ở phần lời giảng.",
           "en": "The video is in Vietnamese: mute it and describe the steps in short English sentences."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thực hành đo tốc độ của vật chuyển động – Bài 6, Vật lí 10",
+          "en": "Góc Lý Tin Real experiments: Measuring the speed of a moving object – Lesson 6, Physics 10 (real experiment)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/kKk7R-KNwKI",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video kKk7R-KNwKI có trong thi-nghiem-thuc-te.js"
         }
        }
       ],
@@ -2345,6 +2381,17 @@ window.BAI_GIANG = {
            "en": "Conclusion: an object rolling down a ramp speeds up."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Xe lăn xuống máng nghiêng qua hai cổng quang điện (tiếng Anh)",
+          "en": "Góc Lý Tin Real experiments: Acceleration of a trolley down a ramp with light gates"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/NiaoU2UX8mg",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video NiaoU2UX8mg có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2408,8 +2455,7 @@ window.BAI_GIANG = {
      "thời gian chắn cổng"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026), dùng cuối Tiết 1 hoặc giao xem ở nhà trước Tiết 2. Video 1 (tiếng Việt) đúng thí nghiệm SGK: máng nghiêng, nam châm điện, cổng quang điện, đồng hồ hiện số. Video 2 (tiếng Anh, GCSE – Anh) dùng xe lăn và hai light gates: cho thấy tốc độ ở cổng sau lớn hơn → bổ sung cho nhận xét ở slide 18 (bi lăn xuống máng thực ra nhanh dần). Bài là bài thực hành nên không dùng mô phỏng (không tìm được mô phỏng cổng quang điện trong các nguồn được phép: PhET, oPhysics, GeoGebra, walter-fendt). Đã tính lại câu hỏi: 0,020 / 0,040 = 0,50 m/s.",
-   "them": true
+   "meo": "Slide thêm (13/12/2026), dùng cuối Tiết 1 hoặc giao xem ở nhà trước Tiết 2. Video 1 (tiếng Việt) đúng thí nghiệm SGK: máng nghiêng, nam châm điện, cổng quang điện, đồng hồ hiện số. Video 2 (tiếng Anh, GCSE – Anh) dùng xe lăn và hai light gates: cho thấy tốc độ ở cổng sau lớn hơn → bổ sung cho nhận xét ở slide 18 (bi lăn xuống máng thực ra nhanh dần). Bài là bài thực hành nên không dùng mô phỏng (không tìm được mô phỏng cổng quang điện trong các nguồn được phép: PhET, oPhysics, GeoGebra, walter-fendt). Đã tính lại câu hỏi: 0,020 / 0,040 = 0,50 m/s. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

@@ -40,7 +40,7 @@ window.BAI_GIANG = {
   "en": "Lesson 8. Non-uniform motion. Acceleration"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 7 theo kế hoạch giáo dục",
+  "thoiLuong": "1 tiết (45 phút) · tuần 7 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -899,8 +899,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 7 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Week 7 (teaching plan)"
+      "vi": "Thời lượng: 1 tiết · Tuần 7 (theo kế hoạch giáo dục)",
+      "en": "Time: 1 period · Week 7 (teaching plan)"
      }
     }
    ],
@@ -2280,6 +2280,17 @@ window.BAI_GIANG = {
           "vi": "Video tiếng Anh (chương trình GCSE của Anh): bật phụ đề nếu cần.",
           "en": "The video is in English (UK GCSE course): turn on subtitles if needed."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo gia tốc xe lăn xuống máng nghiêng bằng cổng quang (Mr Simon Science)",
+          "en": "Góc Lý Tin Real experiments: Acceleration of a trolley down a ramp with light gates (Mr Simon Science)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/NiaoU2UX8mg",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video NiaoU2UX8mg có trong thi-nghiem-thuc-te.js"
         }
        }
       ]

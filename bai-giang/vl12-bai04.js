@@ -2644,28 +2644,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Năng lượng: dạng và sự chuyển hoá (PhET) – đun nước và dầu ô liu",
-          "en": "Energy Forms and Changes (PhET) – heating water and olive oil"
+          "vi": "Đun nước đá đến hoá hơi (mô phỏng của Góc Lý Tin)",
+          "en": "Heating ice until it boils (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Energy Forms and Changes”",
+         "url": "../mo-phong/vl12-chuyen-the.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; m = 200 g, P = 500 W: nước nóng từ 0 đến 100 °C mất 168 s",
          "ds": [
           {
-           "vi": "Chọn màn hình Intro; đặt một cốc nước và một cốc dầu ô liu lên hai bếp, gắn nhiệt kế vào mỗi cốc.",
-           "en": "Choose the Intro screen; put a beaker of water and a beaker of olive oil on the two burners and put a thermometer in each."
+           "vi": "Đặt m = 200 g, P = 500 W. Chạy và quan sát đồ thị t theo thời gian.",
+           "en": "Set m = 200 g, P = 500 W. Run it and watch the graph of t against time."
           },
           {
-           "vi": "Dự đoán: chất nào nóng lên nhanh hơn khi đun như nhau?",
-           "en": "Predict: which liquid warms up faster with the same heating?"
+           "vi": "Ở đoạn nước đá nóng lên (−20 → 0 °C) và đoạn nước nóng lên (0 → 100 °C), ghi thời gian đầu, cuối và nhiệt độ.",
+           "en": "For the ice warming (−20 → 0 °C) and the water warming (0 → 100 °C), record start and end times and temperatures."
           },
           {
-           "vi": "Kéo hai cần đun lên cùng mức, cùng lúc; quan sát hai nhiệt kế.",
-           "en": "Push both heater sliders to the same level at the same time; watch the two thermometers."
-          },
-          {
-           "vi": "Kết luận: dầu nóng nhanh hơn vì c của dầu nhỏ hơn c của nước (so sánh định tính).",
-           "en": "Conclude: the oil warms up faster because its c is smaller than that of water (a qualitative comparison)."
+           "vi": "Đoạn nào dốc hơn?",
+           "en": "Which stretch is steeper?"
           }
          ]
         }
@@ -2695,6 +2691,17 @@ window.BAI_GIANG = {
            "en": "After watching: find c = Q/(mΔT) from the readings; why is the result usually larger than 4 200 J/kg·K?"
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm thật: đo nhiệt dung riêng của nước bằng dây đun",
+          "en": "Góc Lý Tin Real experiments: A real practical: measuring the specific heat capacity of water with a heater"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/ia0QATYc5jk",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video ia0QATYc5jk có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2763,8 +2770,7 @@ window.BAI_GIANG = {
      "môi trường xung quanh"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để học sinh thấy hiện tượng trước rồi đối chiếu với thực hành SGK (Phụ lục I: đo được nhiệt dung riêng bằng dụng cụ thực hành). Cần mạng: mô phỏng PhET nhúng ngay trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video tiếng Anh, dùng jun kế (joulemeter) thay cho oát kế: nhắc học sinh năng lượng điện A = P·τ = U·I·τ. Thầy nên xem trước video để chọn đoạn (bd/kt) cho vừa giờ.",
-   "them": true
+   "meo": "Slide thêm (rà soát 13/12/2026) để học sinh thấy hiện tượng trước rồi đối chiếu với thực hành SGK (Phụ lục I: đo được nhiệt dung riêng bằng dụng cụ thực hành). Cần mạng: mô phỏng PhET nhúng ngay trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video tiếng Anh, dùng jun kế (joulemeter) thay cho oát kế: nhắc học sinh năng lượng điện A = P·τ = U·I·τ. Thầy nên xem trước video để chọn đoạn (bd/kt) cho vừa giờ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 3,

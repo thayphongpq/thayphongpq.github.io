@@ -1945,28 +1945,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Con lắc lò xo – Masses and Springs (PhET)",
-          "en": "Masses and Springs (PhET)"
+          "vi": "Dao động điều hoà – hình chiếu chuyển động tròn (mô phỏng của Góc Lý Tin)",
+          "en": "SHM – the projection of circular motion (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở trong trình duyệt, tiêu đề trang “Masses and Springs”; màn hình Intro có Natural Length, Equilibrium Position, thước, Damping = 0",
+         "url": "../mo-phong/vl11-dao-dong-dieu-hoa.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; x = A·cos(2πt/T + φ): A = 6 cm, T = 2 s, φ = 0 cho x(0,5 s) = 0, x(1 s) = −6 cm",
          "ds": [
           {
-           "vi": "Chọn màn hình Intro; treo một quả nặng vào lò xo; bật “Natural Length” và “Equilibrium Position” để thấy vị trí cân bằng.",
-           "en": "Choose the Intro screen. Hang a mass on a spring. Turn on Natural Length and Equilibrium Position to see the equilibrium position."
+           "vi": "Đặt A = 6 cm, T = 2 s, φ = 0. Chạy rồi dừng ở t = 0; 0,5; 1; 1,5; 2 s, ghi li độ x.",
+           "en": "Set A = 6 cm, T = 2 s, φ = 0. Run and pause at t = 0, 0.5, 1, 1.5, 2 s; record x."
           },
           {
-           "vi": "Kéo quả nặng xuống rồi thả: quan sát vật chuyển động qua lại quanh vị trí cân bằng (dao động tự do).",
-           "en": "Pull the mass down and release it. Watch it move back and forth about the equilibrium position (a free oscillation)."
+           "vi": "Quan sát mũi tên vận tốc: ở đâu dài nhất, ở đâu bằng 0?",
+           "en": "Watch the velocity arrow: where is it longest and where is it zero?"
           },
           {
-           "vi": "Màn hình Intro có “Damping = 0” (không có lực cản): dao động lặp lại mãi – dao động tuần hoàn. Dùng thước ảo đo khoảng cách hai vị trí biên.",
-           "en": "The Intro screen has Damping = 0 (no resistance): the motion repeats forever – it is periodic. Use the ruler to measure the distance between the two extreme positions."
+           "vi": "Đổi φ, A, T và xem đồ thị thay đổi.",
+           "en": "Change φ, A and T and watch the graph change."
           },
           {
-           "vi": "Nhận xét: khoảng cách hai vị trí biên bằng 2 lần biên độ.",
-           "en": "Notice: the distance between the two extreme positions is twice the amplitude."
+           "vi": "Bấm trò Đồ thị bí ẩn: tìm A, T, φ rồi bấm Kiểm tra.",
+           "en": "Start the mystery-graph game: find A, T and φ, then press Check."
           }
          ]
         }
@@ -1996,6 +1996,17 @@ window.BAI_GIANG = {
            "en": "Predict (explained on slide 16): the shadow of uniform circular motion is simple harmonic motion."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Chuyển động tròn đều và con lắc lò xo (video thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Circular motion vs mass on a spring (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/ZlleypTKfGY",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video ZlleypTKfGY có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2060,8 +2071,7 @@ window.BAI_GIANG = {
      "thả ra"
     ]
    ],
-   "meo": "Slide thêm: phương án khi trường không đủ con lắc (yêu cầu cần đạt: thí nghiệm đơn giản tạo ra dao động) và minh hoạ Hình 1.7 bằng thí nghiệm thật. Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide” (1 phút 18 giây, không lời). Thiếu giờ: chỉ chiếu video, để mô phỏng cho học sinh làm ở nhà. Video sẽ được nhắc lại ở slide 17.",
-   "them": true
+   "meo": "Slide thêm: phương án khi trường không đủ con lắc (yêu cầu cần đạt: thí nghiệm đơn giản tạo ra dao động) và minh hoạ Hình 1.7 bằng thí nghiệm thật. Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide” (1 phút 18 giây, không lời). Thiếu giờ: chỉ chiếu video, để mô phỏng cho học sinh làm ở nhà. Video sẽ được nhắc lại ở slide 17. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 3,

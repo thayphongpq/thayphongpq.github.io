@@ -2858,6 +2858,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Quả bóng trong chuông hút chân không",
+          "en": "Góc Lý Tin Real experiments: A balloon inside a bell jar being evacuated"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/B1UmK90s1fA",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video B1UmK90s1fA có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

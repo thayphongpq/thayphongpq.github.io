@@ -2273,7 +2273,6 @@ window.BAI_GIANG = {
    "meo": "Theo SGK trang 59 (3 bước) và PowerPoint của thầy, mục “III. Tiến hành thí nghiệm” (PowerPoint ghi “ổng thuỷ tinh”, “pít-tông” – đã sửa); bản tiếng Anh theo tài liệu tập huấn Lesson 15 (Procedure). Mẹo tìm vị trí to nhất và quy tắc an toàn soạn thêm. Phân công: 1 bạn chỉnh máy phát, 1 bạn kéo pit-tông, 1–2 bạn nghe và báo, 1 bạn đọc thước và ghi số liệu; nên đổi vai giữa các lần đo. Kết thúc tiết 1 tại đây; còn thời gian thì cho nhóm thử tìm vị trí to nhất lần 1."
   },
   {
-   "them": true,
    "phut": 4,
    "hd": {
     "vi": "Tiết 1 · HĐ2.2. Tiến hành đo",
@@ -2311,30 +2310,41 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Ống cộng hưởng âm – đo tốc độ âm (video thí nghiệm, UniServe Science)",
+          "en": "Góc Lý Tin Real experiments: Sound resonance tube – calculating the speed of sound (lab video, UniServe Science)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/cthCLX_9rRQ",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video cthCLX_9rRQ có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô phỏng: Sóng dừng dọc trong ống khí (Walter Fendt)",
-          "en": "Simulation: Standing longitudinal waves in a tube (Walter Fendt)"
+          "vi": "Đo tốc độ truyền âm bằng ống cộng hưởng (mô phỏng của Góc Lý Tin)",
+          "en": "Speed of sound with a resonance tube (Góc Lý Tin simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/standinglongitudinalwaves_en.htm",
-         "nguon": "Walter Fendt – HTML5 Physics Apps, miễn phí (bản tiếng Anh)",
-         "ghi": {
-          "vi": "Chọn “one side open”: đầu kín là nút N, đầu hở là bụng A; bấm “Higher” để chuyển sang hoạ âm tiếp theo. Dùng khi không có bộ thí nghiệm.",
-          "en": "Choose “one side open”: the closed end is a node N, the open end an antinode A; press “Higher” for the next harmonic. Use it when there is no apparatus."
-         },
-         "kiem": "14/12/2026: mở trực tiếp liên kết trong trình duyệt, trang tải được, tiêu đề “Standing longitudinal waves” (có lựa chọn both sides open / one side open / both sides closed)",
+         "url": "../mo-phong/vl11-toc-do-am.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; 25 °C, 500 Hz cho cộng hưởng ở l₁ ≈ 16,1 cm, l₂ ≈ 50,7 cm",
          "ds": [
           {
-           "vi": "Chọn “one side open”, nhập chiều dài ống 0,17 m: tần số hiện ra là bao nhiêu? So với 500 Hz.",
-           "en": "Choose “one side open” and enter a tube length of 0.17 m: what frequency is shown? Compare it with 500 Hz."
+           "vi": "Đặt t = 25 °C, f = 500 Hz. Kéo pit-tông từ 0 ra, tìm vị trí âm to nhất thứ nhất l₁ và thứ hai l₂.",
+           "en": "Set t = 25 °C, f = 500 Hz. Pull the piston out from 0; find the first loudest position l₁ and the second l₂."
           },
           {
-           "vi": "Bấm “Higher”: số nút, số bụng thay đổi thế nào?",
-           "en": "Press “Higher”: how do the numbers of nodes and antinodes change?"
+           "vi": "Lặp lại với f = 800 Hz.",
+           "en": "Repeat with f = 800 Hz."
+          },
+          {
+           "vi": "Đổi nhiệt độ phòng sang 10 °C và 40 °C với f = 500 Hz.",
+           "en": "Change the room temperature to 10 °C and 40 °C at f = 500 Hz."
           }
          ]
         }
@@ -2396,7 +2406,7 @@ window.BAI_GIANG = {
      "dọc"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thực hành theo nhóm hoặc luân phiên theo trạm — Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm trong phòng thí nghiệm (kênh UniServe Science – thư viện video thí nghiệm của các trường đại học Úc), không phải bài giảng của người khác – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng Walter Fendt (bản tiếng Anh, không có bản tiếng Việt) lấy v = 343,5 m/s ở 20 °C, bỏ qua đường kính ống: 343,5/(4 · 0,17) = 505 Hz. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu tìm vị trí to nhất lần 1 trên bộ dụng cụ thật."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thực hành theo nhóm hoặc luân phiên theo trạm — Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm trong phòng thí nghiệm (kênh UniServe Science – thư viện video thí nghiệm của các trường đại học Úc), không phải bài giảng của người khác – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng Walter Fendt (bản tiếng Anh, không có bản tiếng Việt) lấy v = 343,5 m/s ở 20 °C, bỏ qua đường kính ống: 343,5/(4 · 0,17) = 505 Hz. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu tìm vị trí to nhất lần 1 trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 14,

@@ -2553,34 +2553,26 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Đồ thị chuyển động thẳng (oPhysics), đặt gia tốc a = 0",
-          "en": "Motion graphs (oPhysics) with acceleration a = 0"
+          "vi": "Đồ thị độ dịch chuyển – thời gian (mô phỏng của Góc Lý Tin)",
+          "en": "Displacement–time graph (Góc Lý Tin simulation)"
          },
-         "url": "https://ophysics.com/k4.html",
-         "nguon": "oPhysics – Tom Walsh, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, mô phỏng “Uniform Acceleration in One Dimension: Motion Graphs” (thanh trượt vị trí đầu, vận tốc đầu, gia tốc; đồ thị x – t, v – t, a – t)",
+         "url": "../mo-phong/vl10-do-thi-dt.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; v₁ = 3, v₂ = 0, v₃ = −2 m/s cho d = 3 m, s = 15 m",
          "ds": [
           {
-           "vi": "Đặt vị trí đầu 0 m, gia tốc 0, vận tốc đầu 2 m/s (như người bơi đoạn OA).",
-           "en": "Set the initial position to 0 m, the acceleration to 0 and the initial velocity to 2 m/s (like the swimmer on OA)."
+           "vi": "Đặt v₁ = 3, v₂ = 0, v₃ = −2 m/s. Chạy, quan sát đồ thị ba đoạn, ghi d và s.",
+           "en": "Set v₁ = 3, v₂ = 0, v₃ = −2 m/s. Run it, watch the three sections and record d and s."
           },
           {
-           "vi": "Dự đoán: đồ thị vị trí – thời gian có dạng gì? Sau 5 s vật ở đâu? (d = v·t = 10 m).",
-           "en": "Predict: what shape is the position–time graph? Where is the object after 5 s? (d = v·t = 10 m)."
+           "vi": "Đặt cả ba vận tốc bằng 2 m/s: đồ thị có dạng gì?",
+           "en": "Set all three velocities to 2 m/s: what shape is the graph?"
           },
           {
-           "vi": "Chạy, quan sát đường thẳng; đổi vận tốc đầu thành −1 m/s và 0 → đường đi xuống, đường nằm ngang.",
-           "en": "Run it and see a straight line; change the initial velocity to −1 m/s and to 0 → a line going down, a flat line."
-          },
-          {
-           "vi": "Kết luận: độ dốc đồ thị x – t bằng vận tốc đã đặt.",
-           "en": "Conclude: the gradient of the x–t graph equals the velocity you set."
+           "vi": "Đổi v₁ = 1 và 4 m/s: đoạn đầu dốc thế nào?",
+           "en": "Try v₁ = 1 and 4 m/s: how steep is the first section?"
           }
-         ],
-         "ghi": {
-          "vi": "Trong mô phỏng, vị trí kí hiệu x (gốc toạ độ tại vị trí đầu thì x = d).",
-          "en": "The simulation uses x for position (with the origin at the start, x = d)."
-         }
+         ]
         }
        }
       ],
@@ -2608,6 +2600,17 @@ window.BAI_GIANG = {
           "vi": "Video tiếng Anh: dừng ở mỗi đồ thị để học sinh nói “walking away / standing still / walking back”.",
           "en": "The video is in English: pause at each graph so students can say “walking away / standing still / walking back”."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đi bộ trước cảm biến chuyển động để vẽ đồ thị vị trí – thời gian (Flipping Physics)",
+          "en": "Góc Lý Tin Real experiments: Walking in front of a motion sensor to make position–time graphs (Flipping Physics)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/Mjnu5ePzXDM",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video Mjnu5ePzXDM có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2681,8 +2684,7 @@ window.BAI_GIANG = {
      "đi ra xa"
     ]
    ],
-   "meo": "Slide thêm (sau mục III) để học sinh thấy đồ thị d – t “thật” (Phụ lục I: nhận biết hình dạng đồ thị, mô tả chuyển động đều/đứng yên/chiều dương – âm; vẽ đồ thị từ số liệu đo). Cần mạng: mô phỏng oPhysics mở ở tab mới; video bấm “▶ Mở ngay trên slide”. Mô phỏng có thêm đồ thị v – t và a – t: chỉ cho học sinh để ý đồ thị vị trí, giữ a = 0 (gia tốc học ở Bài 8). Đã tính: 2 m/s · 5 s = 10 m. Video Flipping Physics khá dài, chỉ chiếu đoạn đi bộ vẽ đồ thị. Không có mạng: cho một học sinh đi bộ trước lớp (đi đều – dừng – quay lại), cả lớp vẽ phác đồ thị d – t.",
-   "them": true
+   "meo": "Slide thêm (sau mục III) để học sinh thấy đồ thị d – t “thật” (Phụ lục I: nhận biết hình dạng đồ thị, mô tả chuyển động đều/đứng yên/chiều dương – âm; vẽ đồ thị từ số liệu đo). Cần mạng: mô phỏng oPhysics mở ở tab mới; video bấm “▶ Mở ngay trên slide”. Mô phỏng có thêm đồ thị v – t và a – t: chỉ cho học sinh để ý đồ thị vị trí, giữ a = 0 (gia tốc học ở Bài 8). Đã tính: 2 m/s · 5 s = 10 m. Video Flipping Physics khá dài, chỉ chiếu đoạn đi bộ vẽ đồ thị. Không có mạng: cho một học sinh đi bộ trước lớp (đi đều – dừng – quay lại), cả lớp vẽ phác đồ thị d – t. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

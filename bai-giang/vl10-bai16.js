@@ -2220,6 +2220,17 @@ window.BAI_GIANG = {
           "en": "The video is in English with captions; you can play it at 0.75 speed."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Định luật 3 Newton trên Trạm Vũ trụ Quốc tế (NASA)",
+          "en": "Góc Lý Tin Real experiments: STEMonstrations: Newton's third law of motion (NASA)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/dCF--YOjiOw",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video dCF--YOjiOw có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

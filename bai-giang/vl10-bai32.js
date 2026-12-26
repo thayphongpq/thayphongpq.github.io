@@ -2425,7 +2425,6 @@ window.BAI_GIANG = {
    "meo": "Theo PowerPoint của thầy, “Phiếu học tập 3, câu 2: Vẽ hợp lực của lực căng dây và trọng lực, từ đó xác định lực hướng tâm trong Hình 32.4”. Hình vẽ lại dạng con lắc nón (thầy/cô đối chiếu Hình 32.4 SGK). Ví dụ số do giáo viên thêm: 0,2·9,8·tan 30° = 1,1316 N ≈ 1,13 N."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 2 · HĐ2.3. Công thức độ lớn lực hướng tâm",
@@ -2442,28 +2441,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô hình đu quay dây văng – lực hướng tâm (Walter Fendt)",
-          "en": "Model of a carousel – centripetal force (Walter Fendt)"
+          "vi": "Chuyển động tròn đều – lực hướng tâm (mô phỏng của Góc Lý Tin)",
+          "en": "Uniform circular motion – centripetal force (Góc Lý Tin simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/carousel_en.htm",
-         "nguon": "walter-fendt.de – Walter Fendt, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề “Model of a Carousel (Centripetal Force)”; hiển thị trọng lực, lực căng dây và hợp lực (lực hướng tâm)",
+         "url": "../mo-phong/vl10-tron-deu.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; m = 0,1 kg, r = 0,40 m, T = 3 s cho a ≈ 1,75 m/s², F ≈ 0,175 N",
          "ds": [
           {
-           "vi": "Chọn hiển thị lực (force vectors), bấm Pause: trọng lực màu đen, lực căng dây màu xanh, hợp lực màu đỏ.",
-           "en": "Choose to show the force vectors and press Pause: the weight is black, the string force is blue, the net force is red."
+           "vi": "Đặt m = 100 g, r = 0,40 m. Đổi T = 3; 1,5 s, ghi a_ht, F_ht.",
+           "en": "Set m = 100 g, r = 0.40 m. Try T = 3 and 1.5 s; record a and F."
           },
           {
-           "vi": "Dự đoán: hợp lực hướng về đâu? → nằm ngang, hướng vào trục quay (giống con lắc nón slide 12).",
-           "en": "Predict: where does the net force point? → Horizontally, towards the axis (like the conical pendulum on slide 12)."
+           "vi": "Giữ T = 3 s, đổi r = 0,20 m.",
+           "en": "Keep T = 3 s and set r = 0.20 m."
           },
           {
-           "vi": "Đổi chu kì quay nhỏ hơn (quay nhanh hơn), nhấn Enter: dây lệch nhiều hơn, mũi tên hợp lực dài hơn.",
-           "en": "Make the period smaller (faster turning) and press Enter: the strings lean out more and the net force arrow gets longer."
+           "vi": "Giữ r, T ban đầu, đổi m = 200 g.",
+           "en": "Back to the first r and T, set m = 200 g."
           },
           {
-           "vi": "Kết luận: lực hướng tâm không phải lực mới, đó là hợp lực của trọng lực và lực căng; F_ht = m·ω²·r tăng khi quay nhanh.",
-           "en": "Conclude: the centripetal force is not a new force; it is the resultant of the weight and the tension; F_ht = m·ω²·r grows when it turns faster."
+           "vi": "Bật vectơ: gia tốc hướng về đâu?",
+           "en": "Show the vectors: which way does the acceleration point?"
           }
          ]
         }
@@ -2493,6 +2492,17 @@ window.BAI_GIANG = {
            "en": "Compare with Worksheet 1 (the eraser) and answer: if you let go, which way does the stopper fly?"
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Quay nút cao su bằng sợi dây (thomaspalmerphysics)",
+          "en": "Góc Lý Tin Real experiments: A stopper whirled on a string (thomaspalmerphysics)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/amVeCB7sJQI",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video amVeCB7sJQI có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2561,7 +2571,7 @@ window.BAI_GIANG = {
      "trục quay"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực hướng tâm là hợp lực (Phụ lục I: định nghĩa, đặc điểm lực hướng tâm; nhận diện lực hướng tâm khi vật quay tròn; tác phong khoa học khi xử lí số liệu mô phỏng). Mô hình đu quay Walter Fendt chỉ mở tab mới; nhập số vào ô rồi nhấn Enter. Video mở ngay trên slide. Không có mạng: dùng hình con lắc nón slide 12 và hoạt động quay cục tẩy slide 6. Nếu thiếu giờ, chỉ chạy mô phỏng 3 phút."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực hướng tâm là hợp lực (Phụ lục I: định nghĩa, đặc điểm lực hướng tâm; nhận diện lực hướng tâm khi vật quay tròn; tác phong khoa học khi xử lí số liệu mô phỏng). Mô hình đu quay Walter Fendt chỉ mở tab mới; nhập số vào ô rồi nhấn Enter. Video mở ngay trên slide. Không có mạng: dùng hình con lắc nón slide 12 và hoạt động quay cục tẩy slide 6. Nếu thiếu giờ, chỉ chạy mô phỏng 3 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 3,

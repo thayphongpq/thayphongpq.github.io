@@ -3028,6 +3028,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Ba cách đo hệ số ma sát (thí nghiệm thật, kênh Dot Physics)",
+          "en": "Góc Lý Tin Real experiments: Three physics methods to measure the coefficient of friction (Dot Physics)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/rKUv8me-pKo",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video rKUv8me-pKo có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

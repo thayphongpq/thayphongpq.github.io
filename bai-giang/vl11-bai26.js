@@ -2222,7 +2222,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thực hành theo nhóm, phân vai; làm việc theo trạm — Các bước theo SGK tr.112 (giáo án HĐ3) và câu lệnh tiếng Anh nguyên văn trong bản của Bộ (III. Procedure A, B; bản của Bộ đánh số 10–19 do lỗi định dạng – bài giảng đánh lại 1–5). Lưu ý không đóng mạch lâu theo trang tóm tắt và Em có thể tr.113. Gợi ý giá trị R: 100; 70; 40; 20; 10 Ω. Hết tiết 1: phân vai, dặn tiết 2 vào đo ngay."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.2. Tiến hành đo",
@@ -2264,30 +2263,41 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo điện trở trong của pin (Physics Online, thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Working out internal resistance (Physics Online, a real practical)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/vSHGgmUy7Vc",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video vSHGgmUy7Vc có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô phỏng PhET: Bộ lắp mạch điện một chiều",
-          "en": "PhET simulation: Circuit Construction Kit: DC"
+          "vi": "Đo suất điện động và điện trở trong (mô phỏng của Góc Lý Tin)",
+          "en": "Measuring e.m.f. and internal resistance (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "ghi": {
-          "vi": "Làm được trên điện thoại; có bản tiếng Việt (đổi locale=vi). Dùng để tập lắp mạch và kiểm tra cách xử lí số liệu (ℰ, r đã biết trước).",
-          "en": "Works on phones; a Vietnamese version is available (locale=vi). Use it to practise the circuit and test the data processing (ℰ and r are known in advance)."
-         },
-         "kiem": "14/12/2026: tải trang bằng công cụ đọc web, tiêu đề “Circuit Construction Kit: DC”",
+         "url": "../mo-phong/vl11-nguon-dien.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; pin 1, R = 10 Ω cho I ≈ 0,105 A, U ≈ 1,47 V",
          "ds": [
           {
-           "vi": "Màn hình Lab: pin, công tắc, ampe kế nối tiếp, điện trở 100 Ω (đổi giá trị được) và R₀ = 10 Ω; vôn kế vào hai cực pin. Đặt pin 1,5 V, điện trở trong khoảng 2 Ω (thanh điện trở của pin).",
-           "en": "Lab screen: a battery, a switch, an ammeter in series, a 100 Ω resistor (its value can be changed) and R₀ = 10 Ω; the voltmeter across the battery. Set the battery to 1.5 V and its internal resistance to about 2 Ω (the battery resistance slider)."
+           "vi": "Chọn pin 1, đóng khoá K. Đặt R = 0; 5; 10; 20; 50 Ω, bấm Ghi để lưu I, U.",
+           "en": "Choose cell 1, close switch K. Set R = 0, 5, 10, 20, 50 Ω; press Record to save I and U."
           },
           {
-           "vi": "Đổi R: 100; 70; 40; 20; 10 Ω, ghi U, I; vẽ đồ thị, tính ℰ, r rồi so với giá trị đã đặt.",
-           "en": "Change R: 100, 70, 40, 20, 10 Ω and record U and I; plot the graph, find ℰ and r and compare them with the values you set."
+           "vi": "Lặp lại với pin 2 (pin cũ).",
+           "en": "Repeat with cell 2 (the used cell)."
+          },
+          {
+           "vi": "Mở khoá K: vôn kế chỉ bao nhiêu?",
+           "en": "Open switch K: what does the voltmeter read?"
           }
          ]
         }
@@ -2345,7 +2355,7 @@ window.BAI_GIANG = {
      "giá trị thật"
     ]
    ],
-   "meo": "Slide thêm (1.1.NC1b – khai thác video; 5.3.NC1a – dùng mô phỏng tạo số liệu). Video vSHGgmUy7Vc chỉ kiểm tra được tiêu đề và kênh qua oEmbed (14/12/2026); thầy xem trước để chọn đoạn, hoặc dùng video dự phòng c7DPdOZxv6Y (Captain Physics). Tên thanh điện trở trong của pin trên PhET có thể khác giữa các phiên bản (Battery Resistance/Internal Resistance). Không có mạng: bỏ slide, GV làm mẫu đo 1–2 lần trên bộ dụng cụ thật."
+   "meo": "Slide thêm (1.1.NC1b – khai thác video; 5.3.NC1a – dùng mô phỏng tạo số liệu). Video vSHGgmUy7Vc chỉ kiểm tra được tiêu đề và kênh qua oEmbed (14/12/2026); thầy xem trước để chọn đoạn, hoặc dùng video dự phòng c7DPdOZxv6Y (Captain Physics). Tên thanh điện trở trong của pin trên PhET có thể khác giữa các phiên bản (Battery Resistance/Internal Resistance). Không có mạng: bỏ slide, GV làm mẫu đo 1–2 lần trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 14,

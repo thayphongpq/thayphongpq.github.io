@@ -1951,6 +1951,17 @@ window.BAI_GIANG = {
           "en": "Students must not try this at home."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Con lắc quả bóng bowling (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Bowling ball pendulum (real demonstration)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/zBcqS9mDifk",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video zBcqS9mDifk có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

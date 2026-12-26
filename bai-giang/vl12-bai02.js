@@ -2331,29 +2331,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Tính chất chất khí (PhET: Gas Properties)",
-          "en": "Gas Properties (PhET)"
+          "vi": "Định luật I của nhiệt động lực học (mô phỏng của Góc Lý Tin)",
+          "en": "The first law of thermodynamics (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "dai": "~4 phút",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+         "url": "../mo-phong/vl12-dinh-luat-1.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; Q = 600 J, A = −200 J cho ΔU = 400 J, T₂ ≈ 332 K",
          "ds": [
           {
-           "vi": "Chọn thẻ “Ideal”, bơm khoảng 100 phân tử vào bình; ghi nhiệt độ T ban đầu.",
-           "en": "Open the “Ideal” screen and pump about 100 molecules into the box; note the starting temperature T."
+           "vi": "Q = 600 J, A = −200 J: ghi ΔU và T₂.",
+           "en": "Q = 600 J, A = −200 J: record ΔU and T₂."
           },
           {
-           "vi": "Thực hiện công: để Hold Constant là Nothing, kéo nhanh tay cầm thành bên trái vào trong để nén khí → quan sát T và tốc độ phân tử.",
-           "en": "Doing work: set Hold Constant to Nothing, then quickly push the handle of the left wall in to compress the gas → watch T and the speed of the molecules."
+           "vi": "Q = 0, A = 400 J (nén nhanh, không trao đổi nhiệt).",
+           "en": "Q = 0, A = 400 J (fast compression, no heat exchange)."
           },
           {
-           "vi": "Truyền nhiệt: giữ thể tích không đổi (chọn Volume trong mục Hold Constant), kéo cần Heat → T tăng.",
-           "en": "Heat transfer: keep the volume fixed (Hold Constant: Volume), move the Heat lever → T rises."
+           "vi": "Q = −300 J, A = 0 (làm lạnh, thể tích không đổi).",
+           "en": "Q = −300 J, A = 0 (cooling at constant volume)."
           },
           {
-           "vi": "Kết luận: cả hai cách đều làm phân tử chuyển động nhanh hơn → nội năng tăng.",
-           "en": "Conclude: both ways make the molecules move faster → the internal energy increases."
+           "vi": "Q = 500 J, A = −500 J: nhiệt độ có đổi không?",
+           "en": "Q = 500 J, A = −500 J: does the temperature change?"
           }
          ]
         }
@@ -2383,6 +2382,17 @@ window.BAI_GIANG = {
            "en": "Conclude: the air receives work and has almost no time to lose heat (Q ≈ 0) → ΔU ≈ A > 0, hot enough to light the cotton."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Nén khí thật nhanh làm bông bốc cháy (ống nén đốt)",
+          "en": "Góc Lý Tin Real experiments: Fast compression sets cotton on fire (fire syringe)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/ElRq5v8GZEg",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video ElRq5v8GZEg có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2462,8 +2472,7 @@ window.BAI_GIANG = {
      "ống nghiệm"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng hai cách làm biến đổi nội năng (Phụ lục I: thực hiện được thí nghiệm, nêu mối liên hệ nội năng – năng lượng phân tử). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Hoạt động ống nghiệm – nút bấc là Hoạt động SGK tr.11 (câu 1, 2a–2c): nếu có dụng cụ, GV làm biểu diễn (đeo kính, hướng miệng ống ra chỗ trống, không đậy quá chặt). Không có mạng: dùng hai thí nghiệm slide 10, 11.",
-   "them": true
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng hai cách làm biến đổi nội năng (Phụ lục I: thực hiện được thí nghiệm, nêu mối liên hệ nội năng – năng lượng phân tử). Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Hoạt động ống nghiệm – nút bấc là Hoạt động SGK tr.11 (câu 1, 2a–2c): nếu có dụng cụ, GV làm biểu diễn (đeo kính, hướng miệng ống ra chỗ trống, không đậy quá chặt). Không có mạng: dùng hai thí nghiệm slide 10, 11. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

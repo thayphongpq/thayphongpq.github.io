@@ -2257,28 +2257,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Tính chất chất khí (PhET)",
-          "en": "Gas Properties (PhET)"
+          "vi": "Chuyển động Brown (mô phỏng của Góc Lý Tin)",
+          "en": "Brownian motion (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Gas Properties”",
+         "url": "../mo-phong/vl12-chuyen-dong-brown.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; 20 °C, d = 1 µm cho ⟨r²⟩ lí thuyết ≈ 51 µm² sau 30 s",
          "ds": [
           {
-           "vi": "Chọn màn hình Ideal; bơm khoảng 100 hạt khí (kéo cần bơm). Quan sát hạt chuyển động hỗn loạn, va chạm thành hộp; đồng hồ đo chỉ áp suất.",
-           "en": "Choose the Ideal screen. Pump in about 100 gas particles. Watch them move randomly and hit the walls; the gauge shows the pressure."
+           "vi": "Đặt d = 1 µm. Đổi t = 20; 60; 90 °C, chạy 30 s, ghi ⟨r²⟩ đo và 4Dt.",
+           "en": "Set d = 1 µm. Try t = 20, 60, 90 °C; run 30 s and record measured ⟨r²⟩ and 4Dt."
           },
           {
-           "vi": "Chọn giữ không đổi nhiệt độ (Hold Constant: Temperature). Dự đoán: kéo thành trái để thể tích còn một nửa thì áp suất thế nào?",
-           "en": "Choose Hold Constant: Temperature. Predict: if you move the left wall to halve the volume, what happens to the pressure?"
+           "vi": "Giữ 20 °C, đổi d = 2 µm.",
+           "en": "Keep 20 °C and set d = 2 µm."
           },
           {
-           "vi": "Quan sát: áp suất tăng khoảng 2 lần (khớp dự đoán slide 12); số đo dao động vì áp suất là giá trị trung bình.",
-           "en": "Observe: the pressure about doubles (as predicted on slide 12). The reading jumps a little because pressure is an average."
-          },
-          {
-           "vi": "Đun nóng khí (Heat) với thể tích không đổi: hạt chạy nhanh hơn, áp suất tăng.",
-           "en": "Heat the gas at constant volume: the particles move faster and the pressure rises."
+           "vi": "Quan sát quỹ đạo một hạt: có quy luật gì không?",
+           "en": "Follow one particle's path: is there any pattern?"
           }
          ]
         }
@@ -2308,6 +2304,17 @@ window.BAI_GIANG = {
            "en": "Conclude: invisible air molecules hit the smoke particles from all sides, so gas molecules move randomly."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Quan sát chuyển động Brown bằng hộp khói (video thật)",
+          "en": "Góc Lý Tin Real experiments: Observing Brownian motion with a smoke cell (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/2Lthk5K3z7A",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 2Lthk5K3z7A có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2376,8 +2383,7 @@ window.BAI_GIANG = {
      "giữ không đổi"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): mô phỏng kiểm chứng dự đoán slide 12 (giảm V một nửa, T không đổi → p tăng 2 lần – báo trước Bài 9) và video thật thay cho thí nghiệm Hình 8.1. Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Mô phỏng này cũng dùng cho hoạt động AI slide 15 (NLd). Không có mạng: dùng sơ đồ slide 7, 8, 10 và trò “học sinh đóng vai phân tử” (slide 14). Thiếu giờ: chỉ chạy mô phỏng.",
-   "them": true
+   "meo": "Slide thêm (rà soát 13/12/2026): mô phỏng kiểm chứng dự đoán slide 12 (giảm V một nửa, T không đổi → p tăng 2 lần – báo trước Bài 9) và video thật thay cho thí nghiệm Hình 8.1. Cần mạng: PhET “↗ Mở tab mới” hoặc mở trên slide; video “▶ Mở ngay trên slide”. Mô phỏng này cũng dùng cho hoạt động AI slide 15 (NLd). Không có mạng: dùng sơ đồ slide 7, 8, 10 và trò “học sinh đóng vai phân tử” (slide 14). Thiếu giờ: chỉ chạy mô phỏng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

@@ -1328,6 +1328,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Biểu diễn đàn Klông pút (video của PPT)",
+          "en": "Góc Lý Tin Real experiments: A klong put performance (video from the slides)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/mMjYmrmhZa8",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video mMjYmrmhZa8 có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
@@ -2002,7 +2013,6 @@ window.BAI_GIANG = {
    "meo": "Theo SGK tr.52–53 (Em đã học: hai nút liên tiếp cách nhau λ/2, xen giữa là một bụng; câu hỏi số nút, số bụng Hình 13.3; câu hỏi giải thích sóng dừng trên dây PQ) và trang tóm tắt (nút – bụng gần nhất λ/4; bó sóng). Câu hỏi Hình 13.3 hỏi theo hình vẽ lại nut-bung.svg (4 bó: 5 nút, 4 bụng) – nếu dùng hình SGK thì đếm lại theo hình sách. Câu hỏi GV theo câu tự kiểm tra 2 của trang tóm tắt (λ = 0,5 m)."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Sự hình thành sóng dừng. Nút và bụng",
@@ -2019,28 +2029,20 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Sóng trên một sợi dây (PhET, tiếng Việt)",
-          "en": "Wave on a String (PhET)"
+          "vi": "Sóng dừng trên dây (mô phỏng của Góc Lý Tin)",
+          "en": "Standing waves on a string (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html?locale=vi",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở bằng trình duyệt, tải được, tiêu đề trang “Sóng trên một sợi dây” (bản tiếng Việt)",
+         "url": "../mo-phong/vl11-song-dung.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; dây L = 1,0 m, μ = 4 g/m, v = √(mg/μ): m = 100 g cho f₁ ≈ 7,8 Hz",
          "ds": [
           {
-           "vi": "Chọn **Dao động** (Oscillate), **Đầu cố định** (Fixed End), kéo **Giảm chấn** (Damping) về 0; biên độ nhỏ (khoảng 0,2 cm).",
-           "en": "Choose **Oscillate** and **Fixed End**, set **Damping** to zero and use a small amplitude (about 0.2 cm)."
+           "vi": "Đặt m = 100 g. Tăng dần f từ 5 Hz, tìm tần số dây rung mạnh nhất với 1 bụng, rồi 2, 3, 4 bụng. Mỗi lần ghi số đo.",
+           "en": "Set m = 100 g. Raise f from 5 Hz and find where the string vibrates most strongly with 1 antinode, then 2, 3, 4. Record each one."
           },
           {
-           "vi": "Tăng dần tần số, chờ hình ổn định; tìm các tần số cho 1, 2, 3 bó sóng; ghi vào bảng tần số – số bó (1.3.NC1a).",
-           "en": "Slowly increase the frequency and wait for a steady pattern; find the frequencies for 1, 2 and 3 loops and record them in a frequency–loop table (1.3.NC1a)."
-          },
-          {
-           "vi": "Bật **Thước** (Rulers) đo khoảng cách hai nút liên tiếp → suy ra λ; kiểm tra L = nλ/2.",
-           "en": "Turn on the **Rulers**, measure the distance between two neighbouring nodes, work out λ and check L = nλ/2."
-          },
-          {
-           "vi": "Chuyển sang **Đầu tự do** (Loose End): đầu dây bên phải trở thành bụng.",
-           "en": "Switch to **Loose End**: the right end becomes an antinode."
+           "vi": "Đổi m = 200 g (lực căng lớn hơn): tần số cho 1 bụng thay đổi thế nào?",
+           "en": "Change m to 200 g (more tension): how does the one-antinode frequency change?"
           }
          ]
         }
@@ -2071,9 +2073,31 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Sóng dừng trên dây – thí nghiệm thật (video)",
+          "en": "Góc Lý Tin Real experiments: Standing Waves Part I: Demonstration (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/-gr7KmTOrx0",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video -gr7KmTOrx0 có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Bộ thí nghiệm sóng dừng trên dây (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Standing waves on a string kit (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/Bxb5h24p330",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video Bxb5h24p330 có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [
@@ -2129,7 +2153,7 @@ window.BAI_GIANG = {
      "ổn định"
     ]
    ],
-   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm). PhET Sóng trên một sợi dây trùng với gợi ý mô phỏng ở trang tóm tắt bai/vl11-b13. Video James Dann là thí nghiệm thật với bộ rung – thầy xem trước để chọn đoạn. Năng lực số 1.3.NC1a: ghi bảng tần số – số bó (dùng lại ở slide 19); 5.1.NC1a: xử lí hình không ổn định (giảm chấn, chỉnh tần số). Thiếu giờ: chỉ chiếu video 2 phút."
+   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm). PhET Sóng trên một sợi dây trùng với gợi ý mô phỏng ở trang tóm tắt bai/vl11-b13. Video James Dann là thí nghiệm thật với bộ rung – thầy xem trước để chọn đoạn. Năng lực số 1.3.NC1a: ghi bảng tần số – số bó (dùng lại ở slide 19); 5.1.NC1a: xử lí hình không ổn định (giảm chấn, chỉnh tần số). Thiếu giờ: chỉ chiếu video 2 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

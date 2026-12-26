@@ -2929,6 +2929,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Túi trà trong nước nóng và nước lạnh (video thật)",
+          "en": "Góc Lý Tin Real experiments: Tea bags in hot and cold water (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/DBRX9pu7Nhs",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video DBRX9pu7Nhs có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

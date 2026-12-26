@@ -2690,34 +2690,22 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Phòng thí nghiệm con lắc (PhET): đo thời gian 10 dao động",
-          "en": "Pendulum Lab (PhET): time 10 swings"
+          "vi": "Sai số trong phép đo (mô phỏng của Góc Lý Tin)",
+          "en": "Measurement errors (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Pendulum Lab”",
+         "url": "../mo-phong/vl10-sai-so.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; AB = 0,50 m cho t lí thuyết ≈ 0,234 s",
          "ds": [
           {
-           "vi": "Chọn màn hình **Lab**, đặt chiều dài dây **1,00 m**, kéo con lắc lệch góc nhỏ (khoảng 10°) rồi thả.",
-           "en": "Choose the **Lab** screen, set the length to **1.00 m**, pull the bob to a small angle (about 10°) and let go."
+           "vi": "Đặt AB = 0,50 m, chọn đồng hồ hiện số. Thả vật 5 lần, ghi t.",
+           "en": "Set AB = 0.50 m and choose the digital timer. Drop 5 times and record t."
           },
           {
-           "vi": "Bật **đồng hồ bấm giây** (Stopwatch), một bạn bấm giờ **10 dao động**; lặp lại **5 lần**, ghi vào bảng.",
-           "en": "Turn on the **Stopwatch**; one student times **10 swings**; repeat **5 times** and record the readings."
-          },
-          {
-           "vi": "Tính t̄, Δt̄, Δt (cộng sai số dụng cụ 0,005 s như slide 14); suy ra chu kì **T = t / 10** (phép đo gián tiếp, ΔT = Δt / 10).",
-           "en": "Find t̄, Δt̄ and Δt (add the 0.005 s instrument error, as on slide 14); then **T = t / 10** (an indirect measurement, ΔT = Δt / 10)."
-          },
-          {
-           "vi": "So sánh với **đồng hồ đo chu kì** (Period Timer) của mô phỏng: T ≈ 2,0 s. Vì sao bấm tay lệch nhiều hơn?",
-           "en": "Compare with the sim's **Period Timer**: T ≈ 2.0 s. Why do hand timings vary more?"
+           "vi": "Chuyển sang đồng hồ bấm tay, đo 5 lần nữa.",
+           "en": "Switch to the hand stopwatch and take 5 more readings."
           }
-         ],
-         "ghi": {
-          "vi": "Đo 10 dao động rồi chia 10 giúp giảm sai số do phản xạ bấm giờ đi khoảng 10 lần.",
-          "en": "Timing 10 swings and dividing by 10 makes the reaction-time error about 10 times smaller."
-         }
+         ]
         }
        }
       ],
@@ -2745,6 +2733,17 @@ window.BAI_GIANG = {
           "vi": "Video trình độ A-level (Anh), có thể bật phụ đề; thầy/cô xem trước, chỉ chiếu đoạn minh hoạ cách đặt mắt.",
           "en": "An A-level (UK) video; turn on subtitles. Preview it and show only the part about eye position."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Lỗi thị sai khi đọc thước (video tiếng Anh)",
+          "en": "Góc Lý Tin Real experiments: Parallax error when reading a scale (video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/C-vSdlJ-Fa8",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video C-vSdlJ-Fa8 có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2809,8 +2808,7 @@ window.BAI_GIANG = {
      "sai số thị sai"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) – luyện cách tính sai số phép đo trực tiếp (t) và gián tiếp (T = t/10) khi lớp không có xe đồ chơi hoặc muốn đo thêm. Với L = 1,00 m, g = 9,81 m/s²: T = 2π√(L/g) ≈ 2,01 s, 10 dao động ≈ 20,1 s (học sinh chưa học công thức này, chỉ dùng để thầy/cô đối chiếu). Cần mạng: mô phỏng mở trên slide hoặc tab mới; video bấm “▶ Mở ngay trên slide”. Không có mạng: treo vật nặng bằng sợi chỉ dài khoảng 1 m, đo 10 dao động bằng đồng hồ điện thoại.",
-   "them": true
+   "meo": "Slide thêm (rà soát 13/12/2026) – luyện cách tính sai số phép đo trực tiếp (t) và gián tiếp (T = t/10) khi lớp không có xe đồ chơi hoặc muốn đo thêm. Với L = 1,00 m, g = 9,81 m/s²: T = 2π√(L/g) ≈ 2,01 s, 10 dao động ≈ 20,1 s (học sinh chưa học công thức này, chỉ dùng để thầy/cô đối chiếu). Cần mạng: mô phỏng mở trên slide hoặc tab mới; video bấm “▶ Mở ngay trên slide”. Không có mạng: treo vật nặng bằng sợi chỉ dài khoảng 1 m, đo 10 dao động bằng đồng hồ điện thoại. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 3,

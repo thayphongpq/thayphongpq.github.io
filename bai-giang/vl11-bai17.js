@@ -52,7 +52,7 @@ window.BAI_GIANG = {
   "en": "Lesson 17. The electric field"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 20–21 theo kế hoạch giáo dục",
+  "thoiLuong": "4 tiết (180 phút) · tuần 20–21 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -1099,8 +1099,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 20–21 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 20–21 (school teaching plan)"
+      "vi": "Thời lượng: 4 tiết · Tuần 20–21 (theo kế hoạch giáo dục)",
+      "en": "Time: 4 periods · Weeks 20–21 (school teaching plan)"
      }
     }
    ],
@@ -2356,7 +2356,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Suy luận từ hai công thức đã biết; hoạt động cặp đôi — Theo câu hỏi SGK tr.66 (Q = 6·10⁻¹⁴ C, đoạn 1 cm biểu diễn E = 10⁻¹⁰/(6πε₀) V/m – đã xem ảnh trang sách: mẫu số là 6πε₀) và câu hỏi tr.67 (Q = 6·10⁻¹³ C ở 1, 2, 3 cm). Đã tính lại: E(3 cm) = 6·10⁻¹⁴/(4πε₀·9·10⁻⁴) = 10⁻¹⁰/(6πε₀) = 0,6 V/m → đúng 1 cm; E(2 cm) = 6·10⁻¹⁴/(4πε₀·4·10⁻⁴) = 2,25·10⁻¹⁰/(6πε₀) = 1,35 V/m → 2,25 cm. Câu 2: 9·10⁹·6·10⁻¹³ = 5,4·10⁻³; chia 10⁻⁴; 4·10⁻⁴; 9·10⁻⁴ → 54; 13,5; 6 V/m. Học sinh vẽ bằng thước trong vở, theo đúng tỉ lệ."
   },
   {
-   "them": true,
    "phut": 8,
    "hd": {
     "vi": "Tiết 2 · HĐ3.1. Luyện tập cơ bản",
@@ -2370,28 +2369,28 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Điện tích và điện trường (PhET Charges and Fields)",
-       "en": "Charges and Fields (PhET)"
+       "vi": "Điện trường của điện tích điểm (mô phỏng 3D của Góc Lý Tin)",
+       "en": "Field of point charges (Góc Lý Tin 3D simulation)"
       },
-      "url": "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html?locale=en",
-      "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-      "kiem": "14/12/2026: mở bằng trình duyệt, trang tải được, tiêu đề “Charges and Fields 1.0.69”",
+      "url": "../mo-phong/vl11-dien-truong.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "19/12/2026: mở thử trên trang; q₁ = 5 nC, r = 6 cm cho E = 1,25·10⁴ V/m, khớp k|q|/r²",
       "ds": [
        {
-        "vi": "Kéo một điện tích +1 nC vào giữa màn hình, bật “Electric Field”: các mũi tên hướng ra xa điện tích; càng xa, mũi tên càng mờ (điện trường càng yếu).",
-        "en": "Drag a +1 nC charge to the centre and turn on “Electric Field”: the arrows point away from the charge; further away they get fainter (the field is weaker)."
+        "vi": "Chỉ dùng q₁ = 5,0 nC (q₁ nằm ở x = −4 cm). Đặt M trên trục: y = 0.",
+        "en": "Use q₁ = 5.0 nC only (q₁ sits at x = −4 cm). Put M on the axis: y = 0."
        },
        {
-        "vi": "Kéo cảm biến E (E-field sensor) tới các điểm cách điện tích 1 m, 2 m: ghi số đo E. Khoảng cách tăng 2 lần thì E giảm mấy lần?",
-        "en": "Drag an E-field sensor to points 1 m and 2 m from the charge and record E. When the distance doubles, how many times smaller is E?"
+        "vi": "Đặt x = −2; 0; 2; 4 cm để r = 2; 4; 6; 8 cm. Mỗi lần bấm Ghi số đo.",
+        "en": "Set x = −2, 0, 2 and 4 cm so that r = 2, 4, 6 and 8 cm. Press Record reading each time."
        },
        {
-        "vi": "Thay bằng điện tích −1 nC: mũi tên đổi chiều, hướng về điện tích.",
-        "en": "Replace it with a −1 nC charge: the arrows reverse and point towards the charge."
+        "vi": "Xoay hình 3D: quan sát đường sức và vectơ E tại M.",
+        "en": "Rotate the 3D view: look at the field lines and the vector E at M."
        },
        {
-        "vi": "Đặt hai điện tích (cùng dấu, rồi trái dấu); chụp màn hình, lưu vào thư mục nhóm và so sánh hai hình (1.3.NC1a).",
-        "en": "Place two charges (like, then unlike); take screenshots, save them in the group folder and compare the two patterns (1.3.NC1a)."
+        "vi": "Máy yếu: bấm Xem 2D.",
+        "en": "Slow device: press 2D view."
        }
       ]
      }
@@ -2486,7 +2485,7 @@ window.BAI_GIANG = {
      "mờ"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – đúng gợi ý mô phỏng của trang tóm tắt (charges-and-fields). Gắn năng lực số 5.2.NC1b (dùng phần mềm mô phỏng hình dung điện trường) và 1.3.NC1a (lưu, đặt tên, so sánh ảnh điện phổ). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi. Số đo cảm biến của PhET có thể lệch chút do làm tròn. Thiếu giờ: GV chỉ biểu diễn bước 1 và 3 (3 phút); bước 4 (hai điện tích) dùng lại ở slide 19."
+   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – đúng gợi ý mô phỏng của trang tóm tắt (charges-and-fields). Gắn năng lực số 5.2.NC1b (dùng phần mềm mô phỏng hình dung điện trường) và 1.3.NC1a (lưu, đặt tên, so sánh ảnh điện phổ). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi. Số đo cảm biến của PhET có thể lệch chút do làm tròn. Thiếu giờ: GV chỉ biểu diễn bước 1 và 3 (3 phút); bước 4 (hai điện tích) dùng lại ở slide 19. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

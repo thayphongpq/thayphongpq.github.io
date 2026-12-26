@@ -2639,7 +2639,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan, mô hình hoá (đồ thị) · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Theo PowerPoint của thầy: “2. Định luật Hooke – quan sát đồ thị H33.3” (đoạn OA tuyến tính; ngoài OA vượt giới hạn đàn hồi) và phát biểu định luật, biểu thức F = k|Δl|, k phụ thuộc hình dạng, kích thước, vật liệu. Lưu ý: PowerPoint ghi “ngoài OA… lực đàn hồi không còn tỉ lệ thuận với độ cứng” – đã sửa thành “với độ biến dạng”. Hình dùng lại của trang bài học (thay cho H33.3)."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 2 · HĐ2.3. Định luật Hooke",
@@ -2656,28 +2655,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Định luật Hooke (PhET)",
-          "en": "Hooke's Law (PhET)"
+          "vi": "Định luật Hooke – lò xo và quả nặng (mô phỏng của Góc Lý Tin)",
+          "en": "Hooke's law – springs and masses (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Hooke's Law”",
+         "url": "../mo-phong/vl10-hooke.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; Δl = mg/k với k = 25 và 50 N/m, l₀ = 10,0 cm, quả nặng 50 g",
          "ds": [
           {
-           "vi": "Chọn màn hình Intro; đặt độ cứng k = 200 N/m, bật hiển thị lực (Applied Force, Spring Force) và độ dịch chuyển (Displacement).",
-           "en": "Choose the Intro screen; set the spring constant k = 200 N/m and show the forces (applied force, spring force) and the displacement."
+           "vi": "Chọn Lò xo 1. Đọc chiều dài tự nhiên l₀ trên thước.",
+           "en": "Choose spring 1. Read the natural length l₀ on the ruler."
           },
           {
-           "vi": "Dự đoán: lực kéo 20 N thì lò xo dãn |Δl| = F/k = 20/200 = 0,1 m. Kéo thanh trượt lực đến 20 N và kiểm tra.",
-           "en": "Predict: with a 20 N pull, |Δl| = F/k = 20/200 = 0.1 m. Move the force slider to 20 N and check."
+           "vi": "Bấm Treo thêm 1 quả, chờ lò xo đứng yên, đọc l và bấm Ghi số đo. Làm tới 4 quả.",
+           "en": "Press Add a mass, wait until the spring is still, read l and press Record reading. Go up to 4 masses."
           },
           {
-           "vi": "Tăng lực lên gấp đôi (40 N): độ dãn gấp đôi; lực đàn hồi luôn ngược chiều lực kéo, cùng độ lớn.",
-           "en": "Double the force (40 N): the extension doubles; the spring force is always opposite to the pull, with the same magnitude."
-          },
-          {
-           "vi": "Đổi sang nén (lực âm): Δl < 0, lò xo đẩy ra ngoài → lực đàn hồi chống lại biến dạng.",
-           "en": "Change to compression (a negative force): Δl < 0 and the spring pushes outwards → the elastic force opposes the deformation."
+           "vi": "Lặp lại với Lò xo 2.",
+           "en": "Repeat with spring 2."
           }
          ]
         }
@@ -2712,9 +2707,31 @@ window.BAI_GIANG = {
           "en": "The video is in English (UK GCSE course): pause it so that students can read and record the data."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm định luật Hooke: treo quả nặng, đo độ dãn (Malmesbury Education)",
+          "en": "Góc Lý Tin Real experiments: Hooke's law practical: hang masses, measure the extension (Malmesbury Education)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/QQCJeAqBumE",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video QQCJeAqBumE có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm lực đàn hồi của lò xo (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Spring force experiment (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/4G3KSFztImM",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video 4G3KSFztImM có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [
@@ -2784,7 +2801,7 @@ window.BAI_GIANG = {
      "bài thực hành"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng định luật Hooke (Phụ lục I: thiết kế phương án và tiến hành thí nghiệm tìm mối liên hệ giữa lực đàn hồi và độ biến dạng; trung thực khi ghi số liệu). Đã tính: 20/200 = 0,1 m; 40/200 = 0,2 m. Mô phỏng PhET nhúng được trên slide; video mở ngay trên slide. Không có mạng: dùng thí nghiệm thật slide 13 và đồ thị slide 14. Trong PhET “Displacement” là độ biến dạng Δl của lò xo."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng định luật Hooke (Phụ lục I: thiết kế phương án và tiến hành thí nghiệm tìm mối liên hệ giữa lực đàn hồi và độ biến dạng; trung thực khi ghi số liệu). Đã tính: 20/200 = 0,1 m; 40/200 = 0,2 m. Mô phỏng PhET nhúng được trên slide; video mở ngay trên slide. Không có mạng: dùng thí nghiệm thật slide 13 và đồ thị slide 14. Trong PhET “Displacement” là độ biến dạng Δl của lò xo. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

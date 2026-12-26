@@ -1951,7 +1951,6 @@ window.BAI_GIANG = {
    "meo": "Theo PowerPoint KGV, slide “Ghi nhớ” và “Luyện tập” nước đá (không có trong SGK, giữ làm vận dụng); câu hỏi SGK tr.16 về nội năng và chiều truyền nhiệt, ví dụ đinh sắt – xô nước (hình vẽ mới). Sửa quan niệm sai “truyền lạnh”: chỉ có năng lượng nhiệt truyền từ vật nóng sang vật lạnh."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Thí nghiệm về chiều truyền năng lượng nhiệt",
@@ -1968,25 +1967,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Các dạng năng lượng và sự chuyển hoá (PhET: Energy Forms and Changes)",
-          "en": "Energy Forms and Changes (PhET)"
+          "vi": "Thang nhiệt độ – nhiệt kế (mô phỏng của Góc Lý Tin)",
+          "en": "Temperature scales – thermometers (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "dai": "~4 phút",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Energy Forms and Changes”",
+         "url": "../mo-phong/vl12-thang-nhiet-do.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; 100 °C hiện 373,15 K và 212 °F",
          "ds": [
           {
-           "vi": "Chọn màn hình “Intro”; bật nhiệt kế; kéo khối sắt lên bếp và đun nóng đến khoảng 80 °C.",
-           "en": "Open the “Intro” screen; turn on the thermometers; put the iron block on the burner and heat it to about 80 °C."
+           "vi": "Chọn lần lượt các mốc: độ không tuyệt đối, nitơ lỏng sôi, nước đá tan, thân nhiệt, nước sôi. Ghi °C, K, °F.",
+           "en": "Choose each mark: absolute zero, liquid nitrogen boiling, ice melting, body temperature, water boiling. Record °C, K and °F."
           },
           {
-           "vi": "Thả khối sắt nóng vào cốc nước ở nhiệt độ phòng; bật “Energy Symbols” để thấy các khối năng lượng đi từ sắt sang nước.",
-           "en": "Drop the hot iron block into the beaker of room-temperature water; turn on “Energy Symbols” to see energy chunks move from the iron to the water."
+           "vi": "Kéo thanh trượt tìm nhiệt độ mà °C và °F bằng nhau.",
+           "en": "Drag the slider to find where °C and °F are equal."
           },
           {
-           "vi": "Theo dõi hai nhiệt kế: nhiệt độ sắt giảm, nước tăng, đến khi bằng nhau thì không đổi → cân bằng nhiệt.",
-           "en": "Watch both thermometers: the iron cools, the water warms, and when they are equal they stop changing → thermal equilibrium."
+           "vi": "Từ 20 °C lên 30 °C, nhiệt độ Kelvin tăng bao nhiêu?",
+           "en": "From 20 °C to 30 °C, how much does the Kelvin temperature rise?"
           }
          ]
         }
@@ -2016,6 +2014,17 @@ window.BAI_GIANG = {
            "en": "Conclude: heat flows from the hot water to the cold water until the whole tray reaches one temperature."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Trộn nước nóng và nước lạnh nhìn qua camera hồng ngoại",
+          "en": "Góc Lý Tin Real experiments: Mixing hot and cold water in infrared vision"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/xcyU8oXBn6k",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video xcyU8oXBn6k có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2075,7 +2084,7 @@ window.BAI_GIANG = {
      "bếp, đèn đun"
     ]
    ],
-   "meo": "Phần thêm (5–8 phút), dùng khi có mạng. Mô phỏng PhET chạy trên trình duyệt, không cần cài đặt; nếu không có mạng, bỏ slide này – hoạt động cốc nhôm (slide 7) đã đủ yêu cầu cần đạt. Video không lời (khoảng 1 phút), giáo viên tự dẫn. Có thể nối với slide 9: nhiệt truyền theo nhiệt độ, không theo nội năng."
+   "meo": "Phần thêm (5–8 phút), dùng khi có mạng. Mô phỏng PhET chạy trên trình duyệt, không cần cài đặt; nếu không có mạng, bỏ slide này – hoạt động cốc nhôm (slide 7) đã đủ yêu cầu cần đạt. Video không lời (khoảng 1 phút), giáo viên tự dẫn. Có thể nối với slide 9: nhiệt truyền theo nhiệt độ, không theo nội năng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

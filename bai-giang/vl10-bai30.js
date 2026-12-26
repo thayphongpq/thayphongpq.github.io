@@ -2415,6 +2415,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Kiểm chứng định luật bảo toàn động lượng bằng băng đệm khí",
+          "en": "Góc Lý Tin Real experiments: Verifying the conservation of momentum with an air track"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/DfixfBRZXMY",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video DfixfBRZXMY có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

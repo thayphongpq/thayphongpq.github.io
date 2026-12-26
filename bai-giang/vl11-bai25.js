@@ -2347,7 +2347,6 @@ window.BAI_GIANG = {
    "meo": "Theo giáo án HĐ2: học sinh dùng Excel/Google Sheets lập bảng so sánh chi phí, nhập tham số (giá đèn, công suất, tuổi thọ, giá điện) và thiết lập công thức (5.3.NC1a). Máy cài tiếng Việt dùng dấu chấm phẩy trong hàm: =ROUNDUP($B$5/D2;0). Phần “chatbot AI” do bài giảng dựng lại để luyện kiểm tra (không phải câu trả lời thật của một AI cụ thể): hai lỗi này trùng hai chỗ cần sửa trong bản giáo án (4,84 lần; 6,53 W). Không có mạng: phát bản in bảng tính, học sinh tính bằng máy tính cầm tay. Lớp có mạng: có thể nhập đề vào ChatGPT/Gemini/Copilot rồi so."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 2 · HĐ2.2. Giá trị định mức. Đo năng lượng điện",
@@ -2389,34 +2388,41 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: So sánh bóng đèn sợi đốt, compact và LED (KQED QUEST, thực tế)",
+          "en": "Góc Lý Tin Real experiments: Light bulb lineup: incandescent, CFL and LED (KQED QUEST, real bulbs)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/8XvLc6VlpI8",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 8XvLc6VlpI8 có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô phỏng PhET: Bộ lắp mạch điện một chiều",
-          "en": "PhET simulation: Circuit Construction Kit: DC"
+          "vi": "Năng lượng và công suất điện – ấm đun nước (mô phỏng của Góc Lý Tin)",
+          "en": "Electrical energy and power – a kettle (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "ghi": {
-          "vi": "Có bản tiếng Việt (đổi locale=vi).",
-          "en": "A Vietnamese version is available (locale=vi)."
-         },
-         "kiem": "14/12/2026: tải trang bằng công cụ đọc web, tiêu đề “Circuit Construction Kit: DC”",
+         "url": "../mo-phong/vl11-cong-suat-dien.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; U = 220 V, R = 48,4 Ω, m = 1 kg cho P = 1000 W, đun 25 → 100 °C mất 350 s",
          "ds": [
           {
-           "vi": "Lắp một pin và một bóng đèn; mắc ampe kế nối tiếp, vôn kế song song với đèn; tính P = UI.",
-           "en": "Build a circuit with one battery and one bulb; add an ammeter in series and a voltmeter across the bulb; calculate P = UI."
+           "vi": "Đặt U = 220 V, R = 48,4 Ω, m = 1 kg. Bật ấm, ghi P và thời gian đến khi nước sôi, ghi A.",
+           "en": "Set U = 220 V, R = 48.4 Ω, m = 1 kg. Switch on; record P, the time to boil and A."
           },
           {
-           "vi": "Thêm bóng thứ hai **nối tiếp**: hai đèn tối đi – đo lại U, I, tính P của mỗi đèn.",
-           "en": "Add a second bulb **in series**: both get dimmer – measure U and I again and find P for each bulb."
+           "vi": "Đổi U = 110 V: P và thời gian đun thay đổi thế nào?",
+           "en": "Set U = 110 V: how do P and the heating time change?"
           },
           {
-           "vi": "Chuyển hai bóng sang **song song**: mỗi đèn sáng như khi có một mình – vì sao? (mỗi đèn có đủ hiệu điện thế của nguồn).",
-           "en": "Put the two bulbs **in parallel**: each is as bright as one bulb alone – why? (each bulb gets the full voltage of the source)."
+           "vi": "Trở về 220 V, đổi m = 2 kg.",
+           "en": "Back to 220 V, try m = 2 kg."
           }
          ]
         }
@@ -2478,7 +2484,7 @@ window.BAI_GIANG = {
      "nối tiếp / song song"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng PhET Circuit Construction Kit: DC (1.1.NC1b – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần PhET chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng PhET Circuit Construction Kit: DC (1.1.NC1b – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần PhET chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

@@ -51,7 +51,7 @@ window.BAI_GIANG = {
   "en": "Lesson 16. Forces between electric charges"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 19–20 theo kế hoạch giáo dục",
+  "thoiLuong": "2 tiết (90 phút) · tuần 19–20 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -833,8 +833,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 19–20 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 19–20 (school teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 19–20 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Weeks 19–20 (school teaching plan)"
      }
     }
    ],
@@ -1799,28 +1799,24 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Quả bóng bay và tĩnh điện (PhET Balloons and Static Electricity)",
-       "en": "Balloons and Static Electricity (PhET)"
+       "vi": "Định luật Coulomb (mô phỏng của Góc Lý Tin)",
+       "en": "Coulomb's law (Góc Lý Tin simulation)"
       },
-      "url": "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity_all.html?locale=en",
-      "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-      "kiem": "14/12/2026: mở bằng trình duyệt, trang tải được, tiêu đề “Balloons and Static Electricity”",
+      "url": "../mo-phong/vl11-coulomb.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; F = k|q₁q₂|/(εr²) với k = 9·10⁹, q₁ = 2 μC, q₂ = −3 μC, r = 10 cm cho 5,4 N",
       "ds": [
        {
-        "vi": "Bật “Show all charges”. Đếm điện tích của bóng và áo len lúc đầu: mỗi vật trung hoà (số + bằng số −).",
-        "en": "Turn on “Show all charges”. Count the charges on the balloon and the sweater at the start: each is neutral (as many + as −)."
+        "vi": "Đặt q₁ = 2,0 μC, q₂ = −3,0 μC, môi trường chân không. Đổi r = 5; 10; 20; 30 cm, mỗi lần ghi số đo.",
+        "en": "Set q₁ = 2.0 μC, q₂ = −3.0 μC, vacuum. Change r to 5, 10, 20, 30 cm and record each time."
        },
        {
-        "vi": "Kéo bóng cọ xát lên áo len: electron (−) chuyển từ áo sang bóng. Bóng nhiễm điện gì? Áo nhiễm điện gì?",
-        "en": "Rub the balloon on the sweater: electrons (−) move from the sweater to the balloon. What is the charge on the balloon? On the sweater?"
+        "vi": "Giữ r = 10 cm, đổi q₂ = −6,0 μC: F thay đổi thế nào?",
+        "en": "Keep r = 10 cm and change q₂ to −6.0 μC: how does F change?"
        },
        {
-        "vi": "Thả bóng gần áo: bóng bị hút về áo (trái dấu hút nhau).",
-        "en": "Let go of the balloon near the sweater: it is pulled back (unlike charges attract)."
-       },
-       {
-        "vi": "Chọn “Two balloons”, cọ xát cả hai rồi thả gần nhau: hai bóng đẩy nhau (cùng dấu đẩy nhau).",
-        "en": "Choose “Two balloons”, rub both and let them go near each other: they repel (like charges repel)."
+        "vi": "Giữ q₂ = −3,0 μC, r = 10 cm, đổi môi trường sang dầu hoả, nước nguyên chất.",
+        "en": "Keep q₂ = −3.0 μC, r = 10 cm and change the medium to kerosene, then pure water."
        }
       ]
      }
@@ -1911,7 +1907,7 @@ window.BAI_GIANG = {
      "tĩnh điện"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng PhET thay thế khi thiếu dụng cụ hoặc trời ẩm; gắn năng lực số 1.1.NC1b (tìm kiếm, lọc hình ảnh/video/mô phỏng về hút – đẩy). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi trong đường dẫn. Thiếu giờ: GV chỉ biểu diễn bước 2 và 4 (3 phút)."
+   "meo": "Slide thêm (14/12/2026): mô phỏng PhET thay thế khi thiếu dụng cụ hoặc trời ẩm; gắn năng lực số 1.1.NC1b (tìm kiếm, lọc hình ảnh/video/mô phỏng về hút – đẩy). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi trong đường dẫn. Thiếu giờ: GV chỉ biểu diễn bước 2 và 4 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

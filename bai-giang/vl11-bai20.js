@@ -59,7 +59,7 @@ window.BAI_GIANG = {
   "en": "Lesson 20. Electric potential"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 24–25 theo kế hoạch giáo dục",
+  "thoiLuong": "3 tiết (135 phút) · tuần 24–25 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -945,8 +945,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 24–25 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Weeks 24–25 (school teaching plan)"
+      "vi": "Thời lượng: 3 tiết · Tuần 24–25 (theo kế hoạch giáo dục)",
+      "en": "Time: 3 periods · Weeks 24–25 (school teaching plan)"
      }
     }
    ],
@@ -2109,7 +2109,6 @@ window.BAI_GIANG = {
    "meo": "Hai ví dụ lấy từ trang tóm tắt (mục III), đã tính lại: 300 V; 1,6·10⁻¹⁷ J. Phần tốc độ và electron-vôn là MỞ RỘNG (5,9·10⁶ m/s, m = 9,1·10⁻³¹ kg) – chỉ dùng cho lớp khá; electron-vôn sẽ gặp lại ở Vật lí 12 (Vật lí hạt nhân)."
   },
   {
-   "them": true,
    "phut": 7,
    "hd": {
     "vi": "Tiết 2 · HĐ2.2. Hiệu điện thế và công của lực điện",
@@ -2123,28 +2122,24 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Điện tích và điện trường (PhET Charges and Fields)",
-       "en": "Charges and Fields (PhET)"
+       "vi": "Thế năng điện và điện thế (mô phỏng của Góc Lý Tin)",
+       "en": "Electric potential energy and potential (Góc Lý Tin simulation)"
       },
-      "url": "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html?locale=en",
-      "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-      "kiem": "14/12/2026: mở bằng trình duyệt, trang tải được, tiêu đề “Charges and Fields 1.0.69”",
+      "url": "../mo-phong/vl11-dien-the.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; U = 100 V, x_M = 2 cm, x_N = 8 cm, q = 2 µC cho A_MN = 120 µJ",
       "ds": [
        {
-        "vi": "Kéo một điện tích +1 nC vào giữa màn hình. Bật “Voltage” để thấy màu điện thế (đỏ: cao, xanh: thấp).",
-        "en": "Drag a +1 nC charge to the middle of the screen. Turn on “Voltage” to see the potential as colours (red: high, blue: low)."
+        "vi": "Đặt U = 100 V, x_M = 2 cm, x_N = 8 cm, q = 2 µC. Ghi V_M, V_N và A_MN với ba kiểu đường đi.",
+        "en": "Set U = 100 V, x_M = 2 cm, x_N = 8 cm, q = 2 µC. Record V_M, V_N and A_MN for the three paths."
        },
        {
-        "vi": "Kéo dụng cụ đo điện thế (voltmeter) tới các điểm cách điện tích 1 m, 2 m, 3 m; ghi điện thế vào bảng. Điện thế thay đổi thế nào khi ra xa?",
-        "en": "Drag the voltage sensor to points 1 m, 2 m and 3 m from the charge; record the potential in a table. How does it change further away?"
+        "vi": "Đổi q = −2 µC: dấu của công thay đổi thế nào?",
+        "en": "Set q = −2 µC: how does the sign of the work change?"
        },
        {
-        "vi": "Bấm nút bút chì để vẽ đường đẳng thế (các điểm cùng điện thế). Di chuyển dọc một đường đẳng thế: số chỉ có đổi không?",
-        "en": "Press the pencil button to draw an equipotential line (points with the same potential). Move along it: does the reading change?"
-       },
-       {
-        "vi": "Thay bằng điện tích −1 nC: điện thế mang dấu gì? Mốc điện thế của mô phỏng đặt ở đâu?",
-        "en": "Use a −1 nC charge instead: what is the sign of the potential? Where is the reference potential in the simulation?"
+        "vi": "Đổi U = 200 V: V_M, V_N, A_MN thay đổi thế nào?",
+        "en": "Set U = 200 V: how do V_M, V_N and A_MN change?"
        }
       ]
      }
@@ -2234,7 +2229,7 @@ window.BAI_GIANG = {
      "số chỉ"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – gắn năng lực số 1.1.NC1b (khai thác học liệu số) và 1.3.NC1b (ghi số đo vào bảng có cấu trúc), NLc (mô phỏng xuất điện thế từ dữ liệu điện tích, vị trí). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Điện thế quanh điện tích điểm (V = kQ/r) không bắt buộc trong bài – chỉ cần học sinh thấy V giảm khi ra xa điện tích dương. Thiếu giờ: GV biểu diễn bước 1–2 (3 phút)."
+   "meo": "Slide thêm (14/12/2026): mô phỏng PhET Charges and Fields – gắn năng lực số 1.1.NC1b (khai thác học liệu số) và 1.3.NC1b (ghi số đo vào bảng có cấu trúc), NLc (mô phỏng xuất điện thế từ dữ liệu điện tích, vị trí). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Điện thế quanh điện tích điểm (V = kQ/r) không bắt buộc trong bài – chỉ cần học sinh thấy V giảm khi ra xa điện tích dương. Thiếu giờ: GV biểu diễn bước 1–2 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

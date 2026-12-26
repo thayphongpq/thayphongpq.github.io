@@ -3488,6 +3488,17 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Bóng bắn ngược chiều từ xe tải đang chạy (MythBusters)",
+          "en": "Góc Lý Tin Real experiments: A ball fired backwards from a moving truck (MythBusters)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/BLuI118nhzc",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video BLuI118nhzc có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

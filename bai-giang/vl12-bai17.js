@@ -2068,28 +2068,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Máy phát điện – màn hình Generator (PhET Faraday's Electromagnetic Lab)",
-          "en": "The Generator screen (PhET Faraday's Electromagnetic Lab)"
+          "vi": "Máy phát điện xoay chiều (mô phỏng của Góc Lý Tin)",
+          "en": "AC generator (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Electromagnetic Lab”",
+         "url": "../mo-phong/vl12-may-phat-dien.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; N = 200, B = 0,2 T, S = 200 cm², n = 1 vòng/s cho E₀ ≈ 5,03 V",
          "ds": [
           {
-           "vi": "Chọn màn hình Generator: dòng nước làm bánh xe và nam châm quay cạnh cuộn dây; chọn chỉ thị là đèn hoặc vôn kế.",
-           "en": "Choose the Generator screen: water turns a wheel and a magnet next to a coil. Choose a bulb or a voltmeter as the indicator."
+           "vi": "Đặt N = 200, B = 0,2 T, S = 200 cm². Đổi n = 1; 2; 3 vòng/s, ghi E₀ và E.",
+           "en": "Set N = 200, B = 0.2 T, S = 200 cm². Try n = 1, 2, 3 rev/s; record E₀ and E."
           },
           {
-           "vi": "Dự đoán: tăng lưu lượng nước (nam châm quay nhanh hơn) thì đèn và kim vôn kế thay đổi thế nào?",
-           "en": "Predict: what happens to the bulb and the voltmeter needle when more water makes the magnet spin faster?"
+           "vi": "Giữ n = 1 vòng/s, đổi N = 400 rồi B = 0,4 T: E₀ thay đổi thế nào?",
+           "en": "Keep n = 1 rev/s, then set N = 400 and B = 0.4 T: how does E₀ change?"
           },
           {
-           "vi": "Quan sát: kim vôn kế lắc qua lại hai phía → dòng điện đổi chiều liên tục; tăng số vòng dây → kim lệch nhiều hơn.",
-           "en": "Observe: the needle swings to both sides, so the current keeps changing direction. More turns give a bigger swing."
-          },
-          {
-           "vi": "Kết luận: đây là máy phát cách thứ hai (rôto là nam châm, stato là cuộn dây); quay nhanh hơn → E₀ = NBSω và f đều tăng.",
-           "en": "Conclude: this is a second-type generator (the rotor is the magnet, the stator is the coil). Faster rotation → bigger E₀ = NBSω and higher f."
+           "vi": "Dừng hình khi mặt khung song song và vuông góc với đường sức: e bằng bao nhiêu?",
+           "en": "Freeze when the coil's face is parallel and perpendicular to the field lines: what is e?"
           }
          ]
         }
@@ -2119,6 +2115,17 @@ window.BAI_GIANG = {
            "en": "If the coil turns faster, the peaks get higher and closer together (E₀ increases, T decreases)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Máy phát điện xoay chiều nối với dao động kí (video thật)",
+          "en": "Góc Lý Tin Real experiments: An AC generator connected to an oscilloscope (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/x7fsqiwa78o",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video x7fsqiwa78o có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2192,8 +2199,7 @@ window.BAI_GIANG = {
      "bộ chỉ thị"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 5.2.NC1b (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Mô phỏng PhET có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này.",
-   "them": true
+   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 5.2.NC1b (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Mô phỏng PhET có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 8,

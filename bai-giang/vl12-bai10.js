@@ -46,7 +46,7 @@ window.BAI_GIANG = {
   "en": "Lesson 10. Charles's law"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 12–13 theo kế hoạch giáo dục",
+  "thoiLuong": "2 tiết (90 phút) · tuần 12–13 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -881,8 +881,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 12–13 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 12–13 (school teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 12–13 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Weeks 12–13 (school teaching plan)"
      }
     }
    ],
@@ -2120,28 +2120,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Chất khí – màn hình Laws (PhET Gases Intro)",
-          "en": "Gases Intro – Laws screen (PhET)"
+          "vi": "Định luật Boyle và định luật Charles (mô phỏng 3D của Góc Lý Tin)",
+          "en": "Boyle's law and Charles's law (Góc Lý Tin 3D simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/gases-intro/latest/gases-intro_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Gases Intro”",
+         "url": "../mo-phong/vl12-khi-li-tuong.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở thử trên trang; chế độ Đẳng áp cho V = 0,1·T cm³ khớp V = nRT/p với nR = 0,01 J/K, p = 1,0·10⁵ Pa",
          "ds": [
           {
-           "vi": "Chọn màn hình Laws; bơm khoảng 100 phân tử khí nặng; mục Hold Constant chọn Pressure ↕V (giữ áp suất, thể tích thay đổi); bật công cụ đo bề rộng (Width).",
-           "en": "Choose the Laws screen. Pump in about 100 heavy particles. Under Hold Constant, choose Pressure ↕V. Turn on the Width tool."
+           "vi": "Chọn Quá trình: Đẳng áp (Charles). Áp kế giữ 1,0·10⁵ Pa.",
+           "en": "Choose Process: Isobaric (Charles). The pressure gauge stays at 1.0·10⁵ Pa."
           },
           {
-           "vi": "Ghi T (K) và bề rộng hộp (tỉ lệ với V). Dự đoán: tăng T từ 300 K lên 450 K thì V tăng 1,5 lần.",
-           "en": "Record T (K) and the box width (proportional to V). Predict: if T goes from 300 K to 450 K, V becomes 1.5 times larger."
+           "vi": "Kéo thanh nhiệt độ: t = 0, 25, 50, 75, 100 °C. Mỗi lần đọc thang thể tích rồi bấm Ghi số đo.",
+           "en": "Move the temperature slider: t = 0, 25, 50, 75, 100 °C. Each time read the volume scale, then press Record reading."
           },
           {
-           "vi": "Dùng nút Heat để đun nóng tới khoảng 450 K; đọc bề rộng mới, tính tỉ số V/T trước và sau.",
-           "en": "Use Heat to warm the gas to about 450 K. Read the new width and compare V/T before and after."
+           "vi": "Ghi số đọc trên thang kèm sai số bằng nửa độ chia (± 0,5 cm³).",
+           "en": "Write the scale reading with an uncertainty of half a division (± 0.5 cm³)."
           },
           {
-           "vi": "Kết luận: V/T gần như không đổi → V tỉ lệ thuận với T khi p không đổi.",
-           "en": "Conclusion: V/T stays almost the same, so V is proportional to T at constant p."
+           "vi": "Máy yếu: bấm Xem 2D.",
+           "en": "Slow device: press 2D view."
           }
          ]
         }
@@ -2171,6 +2171,17 @@ window.BAI_GIANG = {
            "en": "Compare with the steps on slide 12 and the results on slide 13."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Xi lanh trong nước nóng và nước lạnh (video thật)",
+          "en": "Góc Lý Tin Real experiments: A syringe in hot and cold water (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/7f9c7BQgNR8",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 7f9c7BQgNR8 có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2248,8 +2259,7 @@ window.BAI_GIANG = {
      "bề rộng"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Trong PhET bề rộng hộp tỉ lệ với thể tích (chiều cao, chiều sâu không đổi), nên đọc bề rộng là đủ so sánh V; T đọc trên nhiệt kế của mô phỏng (K). Thầy nên thử trước thao tác Hold Constant → Pressure ↕V. Thầy xem trước video để chọn đoạn chiếu (mới kiểm tra tiêu đề và kênh qua oEmbed); nếu thiếu giờ chỉ chiếu đoạn nhúng nước nóng. Không có mạng: dùng Bảng kết quả slide 8.",
-   "them": true
+   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật. Cần mạng: bấm “↗ Mở tab mới” (PhET) hoặc “▶ Mở ngay trên slide” (video). Trong PhET bề rộng hộp tỉ lệ với thể tích (chiều cao, chiều sâu không đổi), nên đọc bề rộng là đủ so sánh V; T đọc trên nhiệt kế của mô phỏng (K). Thầy nên thử trước thao tác Hold Constant → Pressure ↕V. Thầy xem trước video để chọn đoạn chiếu (mới kiểm tra tiêu đề và kênh qua oEmbed); nếu thiếu giờ chỉ chiếu đoạn nhúng nước nóng. Không có mạng: dùng Bảng kết quả slide 8. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

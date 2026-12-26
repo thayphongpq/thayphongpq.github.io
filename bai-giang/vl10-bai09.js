@@ -2667,24 +2667,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Chuyển động với gia tốc không đổi (Walter Fendt)",
-          "en": "Motion with constant acceleration (Walter Fendt)"
+          "vi": "Chuyển động thẳng biến đổi đều (mô phỏng của Góc Lý Tin)",
+          "en": "Uniformly accelerated motion (Góc Lý Tin simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/acceleration_en.htm",
-         "nguon": "www.walter-fendt.de – Walter Fendt, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề “Motion with constant acceleration” (đặt vị trí đầu, vận tốc đầu, gia tốc; đồ thị x – t, v – t, a – t; hai vạch dừng đồng hồ)",
+         "url": "../mo-phong/vl10-bien-doi-deu.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; v₀ = 2 m/s, a = 1 m/s² cho v = 6 m/s, d = 16 m lúc t = 4 s",
          "ds": [
           {
-           "vi": "Đặt vị trí đầu 0 m, vận tốc đầu 2 m/s, gia tốc 1 m/s²; kéo vạch đỏ đến x = 16 m.",
-           "en": "Set the initial position to 0 m, the initial velocity to 2 m/s and the acceleration to 1 m/s²; drag the red barrier to x = 16 m."
+           "vi": "Đặt v₀ = 2 m/s, a = 1 m/s². Dừng ở t = 1; 2; 3; 4 s, ghi v và d.",
+           "en": "Set v₀ = 2 m/s, a = 1 m/s². Pause at t = 1, 2, 3, 4 s; record v and d."
           },
           {
-           "vi": "Dự đoán thời gian xe đến vạch: 16 = 2t + ½·1·t² → t = 4 s; vận tốc lúc đó v = 2 + 1·4 = 6 m/s (kiểm tra: 6² − 2² = 2·1·16 ✔).",
-           "en": "Predict the time to reach the barrier: 16 = 2t + ½ × 1 × t² → t = 4 s; then v = 2 + 1 × 4 = 6 m/s (check: 6² − 2² = 2 × 1 × 16 ✔)."
+           "vi": "Bật tô diện tích dưới đồ thị v – t: so diện tích với d.",
+           "en": "Shade the area under the v – t graph: compare it with d."
           },
           {
-           "vi": "Bấm Start, đọc đồng hồ và đồ thị v – t (đường thẳng, độ dốc 1 m/s²). Thử gia tốc âm để xe chậm dần.",
-           "en": "Press Start; read the clock and the v–t graph (a straight line, slope 1 m/s²). Try a negative acceleration so the car slows down."
+           "vi": "Đặt v₀ = 10 m/s, a = −2 m/s²: khi nào vật dừng, đi được bao xa?",
+           "en": "Set v₀ = 10 m/s, a = −2 m/s²: when does it stop and how far has it gone?"
           }
          ]
         }
@@ -2714,6 +2714,17 @@ window.BAI_GIANG = {
           "vi": "Video tiếng Anh: chiếu đoạn bi lăn qua các chuông, có thể tắt tiếng lời bình và để học sinh nghe nhịp chuông.",
           "en": "The video is in English: show the part where the marble passes the bells; you can let students just listen to the beat."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Máng lăn có chuông của Galilei: bi lăn nhanh dần đều (Bruce Yeany)",
+          "en": "Góc Lý Tin Real experiments: Galileo's marble acceleration track with bells (Bruce Yeany)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/kjx0vECLxgg",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video kjx0vECLxgg có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2787,8 +2798,7 @@ window.BAI_GIANG = {
      "tỉ lệ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Slide thêm (sau mục IV) để kiểm chứng v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad và đồ thị v – t (Phụ lục I), đồng thời thực hiện năng lực số 5.2.NC1b (chọn, dùng phần mềm mô phỏng nhận dạng nhanh dần/chậm dần). Đã tính: t² + 4t − 32 = 0 → t = 4 s (loại −8); v = 6 m/s; 6² − 2² = 32 = 2·1·16; tỉ lệ 1 : 4 : 9 : 16 = 1² : 2² : 3² : 4². Cần mạng: mô phỏng mở tab mới (nhập số rồi nhấn Enter); video bấm “▶ Mở ngay trên slide”. Không có mạng: thả bi trên máng nghiêng của bộ thí nghiệm, đánh dấu vị trí sau mỗi nhịp gõ thước.",
-   "them": true
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Slide thêm (sau mục IV) để kiểm chứng v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad và đồ thị v – t (Phụ lục I), đồng thời thực hiện năng lực số 5.2.NC1b (chọn, dùng phần mềm mô phỏng nhận dạng nhanh dần/chậm dần). Đã tính: t² + 4t − 32 = 0 → t = 4 s (loại −8); v = 6 m/s; 6² − 2² = 32 = 2·1·16; tỉ lệ 1 : 4 : 9 : 16 = 1² : 2² : 3² : 4². Cần mạng: mô phỏng mở tab mới (nhập số rồi nhấn Enter); video bấm “▶ Mở ngay trên slide”. Không có mạng: thả bi trên máng nghiêng của bộ thí nghiệm, đánh dấu vị trí sau mỗi nhịp gõ thước. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

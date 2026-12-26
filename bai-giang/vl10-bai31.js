@@ -2555,7 +2555,6 @@ window.BAI_GIANG = {
    "meo": "Phương pháp, kĩ thuật dạy học (KHBD): đàm thoại gợi mở, trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Theo PowerPoint của thầy, slide “III. Vận tốc trong chuyển động tròn đều” (độ lớn không đổi, hướng luôn thay đổi; phương trùng tiếp tuyến). Phụ lục I: phân tích hướng và đặc điểm của vectơ vận tốc. Nối lại câu 6 phần khởi động. Hình dùng lại của trang bài học."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 2 · HĐ2.4. Vận tốc trong chuyển động tròn đều",
@@ -2572,28 +2571,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Chuyển động tròn đều (Walter Fendt)",
-          "en": "Uniform circular motion (Walter Fendt)"
+          "vi": "Chuyển động tròn đều (mô phỏng của Góc Lý Tin)",
+          "en": "Uniform circular motion (Góc Lý Tin simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/circularmotion_en.htm",
-         "nguon": "walter-fendt.de – Walter Fendt, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề “Uniform circular motion”; có ô Radius, Period, Mass, nút Start/Stop, Slow motion",
+         "url": "../mo-phong/vl10-tron-deu.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; r = 0,40 m, T = 3 s cho ω ≈ 2,09 rad/s, v ≈ 0,84 m/s",
          "ds": [
           {
-           "vi": "Đặt bán kính r = 2 m, chu kì T = 4 s; chọn hiển thị vận tốc (velocity), bấm Start.",
-           "en": "Set the radius r = 2 m and the period T = 4 s; choose to show the velocity, then press Start."
+           "vi": "Đặt T = 3 s. Đổi r = 0,10; 0,20; 0,30; 0,40; 0,50 m, ghi ω và v.",
+           "en": "Set T = 3 s. Try r = 0.10, 0.20, 0.30, 0.40, 0.50 m; record ω and v."
           },
           {
-           "vi": "Dự đoán trước: v = 2πr / T = 2π·2 / 4 ≈ 3,14 m/s; đối chiếu với số liệu vận tốc mà ứng dụng hiển thị.",
-           "en": "Predict first: v = 2πr / T = 2π × 2 / 4 ≈ 3.14 m/s; compare with the velocity data the app shows."
+           "vi": "Giữ r = 0,40 m, đổi T = 1,5; 3; 6 s, ghi ω và v.",
+           "en": "Keep r = 0.40 m and try T = 1.5, 3, 6 s; record ω and v."
           },
           {
-           "vi": "Bật Slow motion: quan sát mũi tên vận tốc luôn tiếp tuyến, dài không đổi nhưng đổi hướng.",
-           "en": "Turn on Slow motion: the velocity arrow is always tangent; its length stays the same but its direction changes."
-          },
-          {
-           "vi": "Tăng r lên gấp đôi (giữ T): v tăng gấp đôi → kiểm chứng v = ωr.",
-           "en": "Double r (keep T): v doubles → this checks v = ωr."
+           "vi": "Bật hiện vectơ: quan sát mũi tên vận tốc (màu xanh dương) so với bán kính.",
+           "en": "Show the vectors: look at the velocity arrow (blue) compared with the radius."
           }
          ]
         }
@@ -2627,6 +2622,17 @@ window.BAI_GIANG = {
           "vi": "An toàn: không làm lại thí nghiệm pháo bông trong lớp.",
           "en": "Safety: do not repeat the sparkler experiment in class."
          }
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Que pháo bông quay tròn: tia lửa bay theo tiếp tuyến (Alom Shaha)",
+          "en": "Góc Lý Tin Real experiments: A spinning sparkler: sparks fly off along the tangent (Alom Shaha)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/ID0R43My4Co",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video ID0R43My4Co có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2695,7 +2701,7 @@ window.BAI_GIANG = {
      "que pháo bông"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng đặc điểm vectơ vận tốc (Phụ lục I: phân tích hướng và đặc điểm của vectơ vận tốc; quan sát qua tài liệu đa phương tiện; năng lực số 5.2.NC1c – tuỳ chỉnh mô phỏng). Đã tính: 2π·2/4 = 3,1416 m/s. Mô phỏng Walter Fendt chỉ mở tab mới; video mở ngay trên slide. Không có mạng: dùng hình slide 14 và câu hỏi viên đá – dây đứt. Nếu thiếu giờ chỉ chiếu video (khoảng 1–2 phút)."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng đặc điểm vectơ vận tốc (Phụ lục I: phân tích hướng và đặc điểm của vectơ vận tốc; quan sát qua tài liệu đa phương tiện; năng lực số 5.2.NC1c – tuỳ chỉnh mô phỏng). Đã tính: 2π·2/4 = 3,1416 m/s. Mô phỏng Walter Fendt chỉ mở tab mới; video mở ngay trên slide. Không có mạng: dùng hình slide 14 và câu hỏi viên đá – dây đứt. Nếu thiếu giờ chỉ chiếu video (khoảng 1–2 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

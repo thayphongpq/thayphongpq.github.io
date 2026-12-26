@@ -2975,7 +2975,6 @@ window.BAI_GIANG = {
    "meo": "Theo SGK (câu hỏi dưới Hình 2.5) và PPT Phiếu học tập 3 – Câu 5. Hình SGK không đọc được hướng mũi tên → bài giảng vẽ con lắc 2 đi về phía biên mà con lắc 1 đang ở, đáp án con lắc 1 sớm pha π/2. THẦY XEM LẠI hướng chuyển động trong Hình 2.5 SGK in; câu hỏi GV xét trường hợp ngược lại. Có thể minh hoạ bằng hai con lắc thật thả lệch nhau."
   },
   {
-   "them": true,
    "phut": 4,
    "hd": {
     "vi": "Tiết 2 · HĐ2.2. Pha ban đầu. Độ lệch pha",
@@ -2992,24 +2991,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Con lắc lò xo – đồ thị li độ theo thời gian (Walter Fendt)",
-          "en": "Spring pendulum – displacement–time graph (Walter Fendt)"
+          "vi": "Con lắc đơn (mô phỏng của Góc Lý Tin)",
+          "en": "Simple pendulum (Góc Lý Tin simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/springpendulum_en.htm",
-         "nguon": "Walter Fendt – Physics Apps (HTML5), miễn phí, giấy phép CC BY-NC-SA",
-         "kiem": "14/12/2026: mở bằng trình duyệt, tiêu đề trang “Spring pendulum”, có nút Start, Slow motion, chọn Elongation",
+         "url": "../mo-phong/vl11-con-lac-don.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; Trái Đất, l = 1 m, α₀ = 8° cho T ≈ 2,01 s",
          "ds": [
           {
-           "vi": "Chọn Elongation (li độ), bấm Start; quan sát đồ thị dạng cos.",
-           "en": "Choose Elongation and press Start; watch the cosine-shaped graph."
+           "vi": "Trái Đất, α₀ = 8°. Đổi l = 0,25; 0,5; 1; 2 m, đo thời gian 10 dao động, tính T.",
+           "en": "Earth, α₀ = 8°. Try l = 0.25, 0.5, 1, 2 m; time 10 swings and work out T."
           },
           {
-           "vi": "Đọc biên độ A và chu kì T trên đồ thị; tính f = 1/T và ω = 2π/T.",
-           "en": "Read the amplitude A and the period T on the graph; work out f = 1/T and ω = 2π/T."
+           "vi": "Giữ l = 1 m, đổi α₀ = 4° và 8°: T có đổi không?",
+           "en": "Keep l = 1 m and try α₀ = 4° and 8°: does T change?"
           },
           {
-           "vi": "Đổi Amplitude: T có đổi không? Đổi khối lượng (Mass): T thay đổi thế nào?",
-           "en": "Change the amplitude: does T change? Change the mass: how does T change?"
+           "vi": "Chuyển sang Mặt Trăng với l = 1 m: T bằng bao nhiêu?",
+           "en": "Switch to the Moon with l = 1 m: what is T?"
           }
          ]
         }
@@ -3094,7 +3093,7 @@ window.BAI_GIANG = {
      "chuyển động chậm"
     ]
    ],
-   "meo": "Phần thêm (cần mạng), có thể bỏ khi thiếu giờ hoặc giao học sinh tự làm ở nhà. Cả hai liên kết đã mở thử 14/12/2026. Walter Fendt có đồ thị li độ – thời gian để đọc A, T (bổ sung cho “đồ thị tạo ra bằng thí nghiệm” của yêu cầu cần đạt). PhET Con lắc có bản tiếng Việt, hai con lắc thả lệch nhau cho thấy độ lệch pha; con lắc đơn biên độ nhỏ mới gần đúng dao động điều hoà – dặn kéo góc nhỏ (≤ 10°). Không dùng video bài giảng của người khác."
+   "meo": "Phần thêm (cần mạng), có thể bỏ khi thiếu giờ hoặc giao học sinh tự làm ở nhà. Cả hai liên kết đã mở thử 14/12/2026. Walter Fendt có đồ thị li độ – thời gian để đọc A, T (bổ sung cho “đồ thị tạo ra bằng thí nghiệm” của yêu cầu cần đạt). PhET Con lắc có bản tiếng Việt, hai con lắc thả lệch nhau cho thấy độ lệch pha; con lắc đơn biên độ nhỏ mới gần đúng dao động điều hoà – dặn kéo góc nhỏ (≤ 10°). Không dùng video bài giảng của người khác. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

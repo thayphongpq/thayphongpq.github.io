@@ -2533,7 +2533,6 @@ window.BAI_GIANG = {
    "meo": "Theo PowerPoint của thầy: “III.2” (p_a là áp suất khí quyển) và “III.3. Phương trình cơ bản của chất lưu đứng yên” (công thức mất khi đọc, dựng lại theo SGK). Ví dụ thợ lặn theo trang bài học vl10-b34, đã tính lại: 1030·9,8·20 = 201 880 Pa; tổng 303 180 Pa."
   },
   {
-   "them": true,
    "phut": 5,
    "hd": {
     "vi": "Tiết 2 · HĐ2.3. Áp suất chất lỏng. Phương trình cơ bản của chất lưu đứng yên",
@@ -2550,28 +2549,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Áp suất chất lỏng – Under Pressure (PhET)",
-          "en": "Under Pressure (PhET)"
+          "vi": "Áp suất chất lỏng và lực đẩy Archimedes (mô phỏng 3D của Góc Lý Tin)",
+          "en": "Liquid pressure and upthrust (Góc Lý Tin 3D simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/under-pressure/latest/under-pressure_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Under Pressure 1.1.38”",
+         "url": "../mo-phong/vl10-ap-suat-chat-long.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; đầu dò cho p = pₐ + ρgh với pₐ = 1,013·10⁵ Pa, g = 9,8 m/s²",
          "ds": [
           {
-           "vi": "Chọn bể nước hình hộp, bật thước đo (Ruler), dùng đơn vị Metric (kPa). Kéo áp kế đặt ngay trên mặt nước, đọc số chỉ.",
-           "en": "Choose the box-shaped pool, show the ruler and use metric units (kPa). Put the pressure gauge just above the water and read it."
+           "vi": "Chọn Nước. Đặt đầu dò ở h = 5; 10; 15; 20 cm, mỗi lần bấm Ghi áp suất.",
+           "en": "Choose water. Put the probe at h = 5, 10, 15, 20 cm; press Record pressure each time."
           },
           {
-           "vi": "Đưa áp kế xuống 1 m, 2 m, 3 m: mỗi mét áp suất tăng khoảng 9,8 kPa (ρ·g = 1 000 · 9,8 = 9 800 Pa/m).",
-           "en": "Move the gauge down to 1 m, 2 m and 3 m: each metre adds about 9.8 kPa (ρ·g = 1 000 × 9.8 = 9 800 Pa/m)."
+           "vi": "Giữ h = 10 cm, đổi sang Dầu ăn, Nước biển: ghi áp suất.",
+           "en": "Keep h = 10 cm, change to cooking oil and seawater; record the pressure."
           },
           {
-           "vi": "Tắt khí quyển (Atmosphere: Off): ở mặt thoáng p = 0, số đọc chỉ còn ρgh; bật lại thì cộng thêm p_a ≈ 101 kPa → p = p_a + ρgh.",
-           "en": "Turn the atmosphere off: at the surface p = 0 and the reading is only ρgh; turn it on again and p_a ≈ 101 kPa is added → p = p_a + ρgh."
-          },
-          {
-           "vi": "Đổi chất lỏng (hoặc kéo thanh khối lượng riêng): cùng độ sâu, chất lỏng có ρ lớn hơn cho áp suất lớn hơn.",
-           "en": "Change the liquid (or move the density slider): at the same depth, a denser liquid gives a bigger pressure."
+           "vi": "Máy yếu: bấm Xem 2D.",
+           "en": "Slow device: press 2D view."
           }
          ]
         }
@@ -2606,9 +2601,31 @@ window.BAI_GIANG = {
           "en": "The video is in English. How far a jet lands also depends on how high the hole is above the table, so compare how strong each jet is at the hole. You can repeat it with a plastic bottle (slide 12)."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Chai nước đục lỗ: áp suất thay đổi theo độ sâu (Physics Rox by Ms Hoo)",
+          "en": "Góc Lý Tin Real experiments: A water bottle with holes: how water pressure changes with depth (Physics Rox by Ms Hoo)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/uXZi5Fw3Ytk",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video uXZi5Fw3Ytk có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm đo lực đẩy Archimedes (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Measuring the buoyant force (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/8MBV7PUvoUg",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video 8MBV7PUvoUg có trong thi-nghiem-thuc-te.js"
+     }
     }
    ],
    "giang": [
@@ -2660,7 +2677,7 @@ window.BAI_GIANG = {
      "kilôpaxcan (kPa)"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): minh hoạ p = p_a + ρgh của slide 14 và chuẩn bị hoạt động năng lực số 5.2.NC1b ở slide 19 (học sinh mở lại mô phỏng để ghi bảng p theo h). Mô phỏng: PhET “Under Pressure” (bản HTML5, ?locale=en). Video: kênh YouTube Physics Rox by Ms Hoo (đã kiểm tra tiêu đề bằng oEmbed). Không có mạng: làm trực tiếp bằng chai nhựa đục 3 lỗ ở 3 độ cao (slide 12). Đã tính: 9 800 Pa/m; 1 000·9,8·2 = 19 600 Pa."
+   "meo": "Slide thêm (rà soát 13/12/2026): minh hoạ p = p_a + ρgh của slide 14 và chuẩn bị hoạt động năng lực số 5.2.NC1b ở slide 19 (học sinh mở lại mô phỏng để ghi bảng p theo h). Mô phỏng: PhET “Under Pressure” (bản HTML5, ?locale=en). Video: kênh YouTube Physics Rox by Ms Hoo (đã kiểm tra tiêu đề bằng oEmbed). Không có mạng: làm trực tiếp bằng chai nhựa đục 3 lỗ ở 3 độ cao (slide 12). Đã tính: 9 800 Pa/m; 1 000·9,8·2 = 19 600 Pa. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

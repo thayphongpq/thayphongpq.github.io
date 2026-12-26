@@ -54,7 +54,7 @@ window.BAI_GIANG = {
   "en": "Lesson 4. Problems on simple harmonic motion"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 4–5 theo kế hoạch giáo dục",
+  "thoiLuong": "2 tiết (90 phút) · tuần 4–5 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -916,8 +916,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 4–5 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 4–5 (school teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 4–5 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Weeks 4–5 (school teaching plan)"
      }
     }
    ],
@@ -2727,6 +2727,17 @@ window.BAI_GIANG = {
            "en": "Conclude: the projection of uniform circular motion is SHM (like textbook problem 3 – the turntable and the pendulum)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Chuyển động tròn đều và vật nặng gắn lò xo (video thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Circular Motion vs Mass on Spring (real demonstration)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/ZlleypTKfGY",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video ZlleypTKfGY có trong thi-nghiem-thuc-te.js"
         }
        }
       ],

@@ -2172,28 +2172,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Sóng trên sợi dây (PhET Wave on a String)",
-          "en": "Wave on a String (PhET)"
+          "vi": "Sóng cơ trên dây (mô phỏng của Góc Lý Tin)",
+          "en": "Mechanical waves on a string (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở trong trình duyệt, tiêu đề trang “Wave on a String”",
+         "url": "../mo-phong/vl11-song-co.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; v = 20 cm/s, f = 1 Hz cho λ = 20 cm",
          "ds": [
           {
-           "vi": "Chọn Oscillate (dao động), No End (đầu dây tự do, không phản xạ); bật Rulers (thước) và Timer (đồng hồ).",
-           "en": "Choose Oscillate and No End; turn on the Rulers and the Timer."
+           "vi": "Chọn sóng ngang, v = 20 cm/s. Đổi f = 1; 2; 4 Hz, dừng hình và đo bước sóng λ (khoảng cách hai đỉnh liền kề).",
+           "en": "Choose transverse, v = 20 cm/s. Try f = 1, 2, 4 Hz; freeze and measure λ (the distance between neighbouring crests)."
           },
           {
-           "vi": "Bấm tạm dừng, dùng thước đo khoảng cách giữa hai đỉnh liền kề → λ.",
-           "en": "Pause, then use the ruler to measure the distance between two neighbouring crests: λ."
+           "vi": "Giữ f = 1 Hz, đổi v = 40 cm/s.",
+           "en": "Keep f = 1 Hz and set v = 40 cm/s."
           },
           {
-           "vi": "Dùng đồng hồ đo thời gian 10 dao động của một điểm trên dây → T; tính v = λ/T.",
-           "en": "Use the timer to measure 10 oscillations of a point on the string: T. Work out v = λ/T."
-          },
-          {
-           "vi": "Tăng tần số (Frequency): λ giảm, v không đổi. Giảm độ căng (Tension): v giảm (môi trường thay đổi).",
-           "en": "Increase the frequency: λ gets shorter, v stays the same. Reduce the tension: v falls (the medium has changed)."
+           "vi": "Chuyển sang sóng dọc: chỗ nén và chỗ giãn nằm ở đâu?",
+           "en": "Switch to longitudinal: where are the compressions and rarefactions?"
           }
          ]
         }
@@ -2291,7 +2287,7 @@ window.BAI_GIANG = {
      "đồng hồ bấm giờ"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm): năng lực số 5.2.NC1c (tuỳ chỉnh thông số phần mềm mô phỏng sóng) theo Phụ lục III. Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Bản tiếng Việt: thay locale=en bằng locale=vi trong đường dẫn. Không có mạng: dùng sợi dây mềm 3–4 m cho học sinh rung thật, hoặc bỏ qua slide này (thiếu giờ). Số đo ghi vào bảng để dùng ở slide 17 (1.3.NC1b)."
+   "meo": "Slide thêm (góc thí nghiệm): năng lực số 5.2.NC1c (tuỳ chỉnh thông số phần mềm mô phỏng sóng) theo Phụ lục III. Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Bản tiếng Việt: thay locale=en bằng locale=vi trong đường dẫn. Không có mạng: dùng sợi dây mềm 3–4 m cho học sinh rung thật, hoặc bỏ qua slide này (thiếu giờ). Số đo ghi vào bảng để dùng ở slide 17 (1.3.NC1b). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

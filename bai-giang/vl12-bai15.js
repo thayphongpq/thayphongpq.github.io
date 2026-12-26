@@ -47,7 +47,7 @@ window.BAI_GIANG = {
   "en": "Lesson 15. Magnetic force on a current-carrying wire. Magnetic flux density"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 20 theo kế hoạch giáo dục",
+  "thoiLuong": "3 tiết (135 phút) · tuần 20 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -904,8 +904,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 20 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Week 20 (school teaching plan)"
+      "vi": "Thời lượng: 3 tiết · Tuần 20 (theo kế hoạch giáo dục)",
+      "en": "Time: 3 periods · Week 20 (school teaching plan)"
      }
     }
    ],
@@ -2197,24 +2197,49 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Lực từ lên dây dẫn mang dòng điện (Walter Fendt)",
-          "en": "Lorentz force on a current-carrying wire (Walter Fendt)"
+          "vi": "Lực từ tác dụng lên dây dẫn mang dòng điện (mô phỏng 3D của Góc Lý Tin)",
+          "en": "Magnetic force on a current-carrying wire (Góc Lý Tin 3D simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/lorentzforce_en.htm",
-         "nguon": "walter-fendt.de – Walter Fendt, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Lorentz Force”; có nút On/Off, Reverse current, Turn magnet",
+         "url": "../mo-phong/vl12-luc-tu.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở thử trên trang; B = 0,10 T, L = 8 cm, θ = 90°, I = 2 A cho F = 16 mN, khớp BIL sinθ",
          "ds": [
           {
-           "vi": "Bật hiện chiều dòng điện, đường sức từ và lực. Trước khi bấm On: dùng quy tắc bàn tay trái dự đoán dây bị đẩy về phía nào.",
-           "en": "Show the current, the field lines and the force. Before pressing On, use the left-hand rule to predict which way the wire will move."
+           "vi": "Đặt B = 0,10 T, L = 8 cm, θ = 90°. Đổi I = 1; 2; 3; 4 A, mỗi lần đọc lực kế và bấm Ghi số đo.",
+           "en": "Set B = 0.10 T, L = 8 cm and θ = 90°. Change I to 1, 2, 3 and 4 A, read the spring balance each time and press Record reading."
           },
           {
-           "vi": "Bấm On, quan sát; bấm Reverse current (đổi chiều dòng điện) rồi Turn magnet (đổi chiều từ trường): lực từ đổi chiều mỗi lần.",
-           "en": "Press On and watch; press Reverse current, then Turn magnet: the force reverses each time."
+           "vi": "Giữ I = 2 A, đổi θ = 90°; 60°; 30°; 0°, ghi số đo.",
+           "en": "Keep I = 2 A and change θ to 90°, 60°, 30° and 0°; record."
           },
           {
-           "vi": "Đổi chiều cả hai: lực từ giữ nguyên chiều (khớp câu hỏi ở slide 8).",
-           "en": "Reverse both: the force keeps its direction (as in the question on slide 8)."
+           "vi": "Bấm Đổi chiều dòng điện: lực đổi chiều thế nào?",
+           "en": "Tick Reverse the current: how does the force change?"
+          },
+          {
+           "vi": "Máy yếu: bấm Xem 2D.",
+           "en": "Slow device: press 2D view."
+          }
+         ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Động cơ điện một chiều – tách lớp từng bộ phận (3D) (Góc Lý Tin)",
+          "en": "A d.c. motor, part by part (3D) (Góc Lý Tin)"
+         },
+         "url": "../mo-phong/vl12-dong-co-dien.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "26/12/2026: tệp mo-phong/vl12-dong-co-dien.html có trong kho, đã có trong mục Mô phỏng",
+         "ds": [
+          {
+           "vi": "GV bấm ▶ Mở ngay trên slide, cho HS dự đoán trước khi thay đổi từng đại lượng.",
+           "en": "T opens the simulation on the slide; Ss predict before each change."
+          },
+          {
+           "vi": "HS nêu nhận xét và đối chiếu với kiến thức vừa học.",
+           "en": "Ss describe what they see and compare it with what they have just learnt."
           }
          ]
         }
@@ -2244,6 +2269,17 @@ window.BAI_GIANG = {
            "en": "Conclusion: the F–I graph is a straight line through the origin with slope BL, so B = slope/L, as with the current balance in part III."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo lực từ F = BIL bằng cân điện tử (thực hành A-level)",
+          "en": "Góc Lý Tin Real experiments: Measuring the motor-effect force F = BIL with a balance (A-level practical)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/X31bjQpjb9s",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video X31bjQpjb9s có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2312,8 +2348,7 @@ window.BAI_GIANG = {
      "số chỉ của cân"
     ]
    ],
-   "meo": "Slide thêm, đáp ứng yêu cầu “thực hiện thí nghiệm mô tả hướng lực từ” và năng lực số 5.2.NC1b (dùng phần mềm mô phỏng xác định hướng lực từ) của Phụ lục I/III. Cần mạng: mô phỏng Walter Fendt bấm “↗ Mở tab mới”; video bấm “▶ Mở ngay trên slide”. Video dùng cân điện tử thay cho cân đòn của SGK nhưng cùng nguyên tắc F = BIL; nếu trường có bộ “cân dòng điện” thì ưu tiên làm thật. Không có mạng: dùng hình slide 7 và slide 10.",
-   "them": true
+   "meo": "Slide thêm, đáp ứng yêu cầu “thực hiện thí nghiệm mô tả hướng lực từ” và năng lực số 5.2.NC1b (dùng phần mềm mô phỏng xác định hướng lực từ) của Phụ lục I/III. Cần mạng: mô phỏng Walter Fendt bấm “↗ Mở tab mới”; video bấm “▶ Mở ngay trên slide”. Video dùng cân điện tử thay cho cân đòn của SGK nhưng cùng nguyên tắc F = BIL; nếu trường có bộ “cân dòng điện” thì ưu tiên làm thật. Không có mạng: dùng hình slide 7 và slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

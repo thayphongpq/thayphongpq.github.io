@@ -40,7 +40,7 @@ window.BAI_GIANG = {
   "en": "Lesson 13. Adding and resolving forces. Balanced forces"
  },
  "khbd": {
-  "thoiLuong": "1 tiết (45 phút) · tuần 12 theo kế hoạch giáo dục",
+  "thoiLuong": "2 tiết (90 phút) · tuần 12 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -938,8 +938,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 1 tiết · Tuần 12 (theo kế hoạch giáo dục)",
-      "en": "Time: 1 period · Week 12 (teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 12 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Week 12 (teaching plan)"
      }
     }
    ],
@@ -2055,24 +2055,20 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Cộng vectơ (PhET Vector Addition)",
-          "en": "Vector Addition (PhET)"
+          "vi": "Tổng hợp lực (mô phỏng của Góc Lý Tin)",
+          "en": "Adding forces (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_all.html?locale=en",
-         "nguon": "PhET – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Vector Addition”",
+         "url": "../mo-phong/vl10-tong-hop-luc.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; F₁ = 3 N, F₂ = 4 N, α = 90° cho hợp lực 5 N",
          "ds": [
           {
-           "vi": "Màn hình Explore 2D, chọn kiểu toạ độ cực (polar): kéo vectơ a dài 6 theo hướng 0°, vectơ b dài 8 theo hướng 60°.",
-           "en": "On the Explore 2D screen, choose polar mode: drag vector a, length 6 at 0°, and vector b, length 8 at 60°."
+           "vi": "Đặt F₁ = 3 N, F₂ = 4 N. Đổi α = 0°, 60°, 90°, 120°, 180°, ghi số chỉ lực kế F₃ cân bằng.",
+           "en": "Set F₁ = 3 N, F₂ = 4 N. Try α = 0°, 60°, 90°, 120°, 180°; record the balancing reading F₃."
           },
           {
-           "vi": "Dự đoán độ dài vectơ tổng: √(6² + 8² + 2·6·8·cos 60°) = √148 ≈ 12,2. Bật “Sum” và đọc kết quả.",
-           "en": "Predict the length of the sum: √(6² + 8² + 2·6·8·cos 60°) = √148 ≈ 12.2. Turn on “Sum” and read the result."
-          },
-          {
-           "vi": "Kiểm tra ΣF⃗ = 0⃗: chế độ Cartesian, đặt a = (3; 0), b = (0; 4) → tổng dài 5; thêm c = (−3; −4) → vectơ tổng bằng 0.",
-           "en": "Check ΣF⃗ = 0⃗: in Cartesian mode set a = (3, 0), b = (0, 4) → the sum is 5; add c = (−3, −4) → the sum is zero."
+           "vi": "Bật vẽ hình bình hành: hợp lực nằm ở đâu?",
+           "en": "Turn on the parallelogram: where is the resultant?"
           }
          ]
         }
@@ -2098,6 +2094,17 @@ window.BAI_GIANG = {
            "en": "Conclude: the resultant of two forces is equal in size and opposite in direction to the third force (ΣF⃗ = 0⃗)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Thí nghiệm thật: các lực cân bằng (Forces in Equilibrium Lab)",
+          "en": "Góc Lý Tin Real experiments: Real experiment: forces in equilibrium (lab video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/xWc0kd-MLac",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video xWc0kd-MLac có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2162,8 +2169,7 @@ window.BAI_GIANG = {
      "sợi dây"
     ]
    ],
-   "meo": "Slide thêm (năng lực số 5.2.NC1b, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay.",
-   "them": true
+   "meo": "Slide thêm (năng lực số 5.2.NC1b, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng PhET dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

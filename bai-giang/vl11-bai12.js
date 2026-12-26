@@ -2127,7 +2127,6 @@ window.BAI_GIANG = {
    "meo": "Theo PPT slide “3. Điều kiện để xảy ra giao thoa” và SGK tr.49 (mục 3, câu hỏi “Giải thích hiện tượng nêu ở mục khởi động”). Năng lực số 2.4.NC1a: nếu có thời gian, cho nhóm ghi “điều kiện quan sát được hệ vân giao thoa” vào Google Docs/Padlet chung (hoặc giấy A0) – hoàn thiện ở slide 18."
   },
   {
-   "them": true,
    "phut": 5,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Giao thoa của hai sóng mặt nước",
@@ -2144,24 +2143,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Giao thoa sóng (PhET Wave Interference, tiếng Việt)",
-          "en": "Wave Interference (PhET)"
+          "vi": "Giao thoa sóng nước (mô phỏng 3D của Góc Lý Tin)",
+          "en": "Water-wave interference (Góc Lý Tin 3D simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/wave-interference/latest/wave-interference_all.html?locale=vi",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở bằng trình duyệt, tải được, tiêu đề trang “Giao thoa sóng” (bản tiếng Việt)",
+         "url": "../mo-phong/vl11-giao-thoa.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở thử trên trang; v = 30 cm/s, f = 20 Hz cho λ = 1,5 cm; bảng tính (d₂ − d₁)/λ khớp tính tay",
          "ds": [
           {
-           "vi": "Chọn màn hình **Giao thoa**, môi trường nước, bật **hai nguồn**. Quan sát các đường đứng yên và các đường dao động mạnh.",
-           "en": "Choose the **Interference** screen, water, and turn on **two sources**. Look for the still lines and the strongly oscillating lines."
+           "vi": "Đặt S₁S₂ = 5,0 cm, f = 20 Hz. Bảng hiện λ = 1,5 cm.",
+           "en": "Set S₁S₂ = 5.0 cm and f = 20 Hz. The table shows λ = 1.5 cm."
           },
           {
-           "vi": "Tăng tần số (bước sóng giảm): các vân sít lại hay thưa ra?",
-           "en": "Increase the frequency (shorter wavelength): do the lines get closer or further apart?"
+           "vi": "Chạm vào một điểm trên đường dao động mạnh, bấm Ghi số đo. Làm với 3 đường khác nhau.",
+           "en": "Tap a point on a strongly vibrating line and press Record reading. Do this on 3 different lines."
           },
           {
-           "vi": "Tăng khoảng cách hai nguồn: số vân tăng hay giảm? Ghi hai nhận xét bằng tiếng Anh.",
-           "en": "Increase the source separation: are there more or fewer lines? Write two observations in English."
+           "vi": "Chạm vào 2 điểm trên đường đứng yên, ghi số đo.",
+           "en": "Tap 2 points on still lines and record."
+          },
+          {
+           "vi": "Máy yếu: bấm Xem 2D.",
+           "en": "Slow device: press 2D view."
           }
          ]
         }
@@ -2187,6 +2190,17 @@ window.BAI_GIANG = {
            "en": "Pause when the frequency or the source separation changes; compare with your predictions from the simulation."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Khay sóng: giao thoa của hai nguồn điểm (video thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Ripple tank: interference of two point sources (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/UMkAXvWIRY4",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video UMkAXvWIRY4 có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2246,7 +2260,7 @@ window.BAI_GIANG = {
      "thông số cài đặt"
     ]
    ],
-   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm) – thay video/hình mượn trong PPT. Năng lực số 5.2.NC1b (dùng mô phỏng để thấy hệ vân thay đổi khi đổi bước sóng, khoảng cách nguồn). Video của phòng thí nghiệm trình diễn Vật lí MIT (thí nghiệm thật, không lời giảng dài) – thầy xem trước để chọn đoạn. Không có mạng: bỏ slide này, dùng hình slide 8. Kết quả mong đợi: f tăng → λ giảm → vân sít lại; S₁S₂ tăng → nhiều vân hơn (số cực đại trên S₁S₂ ≈ 2·S₁S₂/λ + 1)."
+   "meo": "Phần thêm (theo yêu cầu có slide thí nghiệm) – thay video/hình mượn trong PPT. Năng lực số 5.2.NC1b (dùng mô phỏng để thấy hệ vân thay đổi khi đổi bước sóng, khoảng cách nguồn). Video của phòng thí nghiệm trình diễn Vật lí MIT (thí nghiệm thật, không lời giảng dài) – thầy xem trước để chọn đoạn. Không có mạng: bỏ slide này, dùng hình slide 8. Kết quả mong đợi: f tăng → λ giảm → vân sít lại; S₁S₂ tăng → nhiều vân hơn (số cực đại trên S₁S₂ ≈ 2·S₁S₂/λ + 1). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
@@ -2478,6 +2492,17 @@ window.BAI_GIANG = {
            "en": "Or do it for real: a laser pointer and a double-slit slide, onto a wall 2 m away. Never shine a laser into anyone's eyes."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Laze qua hai khe hẹp (video thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Laser through two slits (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/x_0TWhJ1nh4",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video x_0TWhJ1nh4 có trong thi-nghiem-thuc-te.js"
         }
        }
       ]

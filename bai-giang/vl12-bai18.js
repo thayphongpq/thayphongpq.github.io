@@ -38,7 +38,7 @@ window.BAI_GIANG = {
   "en": "Lesson 18. Applications of electromagnetic induction"
  },
  "khbd": {
-  "thoiLuong": "1 tiết (45 phút) · tuần 24 theo kế hoạch giáo dục (slide 6 ô chữ và slide 12 góc thí nghiệm là phần thêm, 3 + 6 phút)",
+  "thoiLuong": "2 tiết (90 phút) · tuần 24 theo kế hoạch giáo dục (slide 6 ô chữ và slide 12 góc thí nghiệm là phần thêm, 3 + 6 phút)",
   "thietBi": {
    "gv": [
     {
@@ -810,8 +810,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 1 tiết · Tuần 24 (theo kế hoạch giáo dục)",
-      "en": "Time: 1 period · Week 24 (school teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 24 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Week 24 (school teaching plan)"
      }
     }
    ],
@@ -1951,24 +1951,20 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Máy biến áp – màn hình Transformer (PhET Faraday's Electromagnetic Lab)",
-          "en": "The Transformer screen (PhET Faraday's Electromagnetic Lab)"
+          "vi": "Máy biến áp (mô phỏng của Góc Lý Tin)",
+          "en": "Transformer (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Electromagnetic Lab”",
+         "url": "../mo-phong/vl12-may-bien-ap.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; U₁ = 220 V, N₁ = 1100, N₂ = 60, R = 6 Ω cho U₂ = 12 V, I₂ = 2 A",
          "ds": [
           {
-           "vi": "Chọn màn hình Transformer: nam châm điện (cuộn sơ cấp) đặt cạnh cuộn dây có đèn (cuộn thứ cấp).",
-           "en": "Choose the Transformer screen: an electromagnet (the primary) next to a coil with a bulb (the secondary)."
+           "vi": "Đặt U₁ = 220 V, N₁ = 1100, R = 6 Ω. Đổi N₂ = 60; 550; 1100; 2000 vòng, ghi U₂, I₁, I₂ vào bảng.",
+           "en": "Set U₁ = 220 V, N₁ = 1100, R = 6 Ω. Try N₂ = 60, 550, 1100, 2000 turns; record U₂, I₁, I₂ in the table."
           },
           {
-           "vi": "Dự đoán rồi thử: nguồn pin (một chiều) để yên – đèn có sáng không? Đổi sang nguồn xoay chiều thì sao?",
-           "en": "Predict, then try: with a battery (DC) and nothing moving, does the bulb light? What about an AC supply?"
-          },
-          {
-           "vi": "Tăng số vòng của cuộn có đèn → đèn sáng hơn (U₂ tăng theo N₂); kéo hai cuộn ra xa → đèn mờ đi, giống sạc không dây đặt lệch.",
-           "en": "More turns on the bulb's coil → a brighter bulb (U₂ grows with N₂). Move the coils apart → the bulb gets dimmer, like a phone placed badly on a wireless charger."
+           "vi": "Đặt U₁ = 0: còn điện áp ra không?",
+           "en": "Set U₁ = 0: is there any output?"
           }
          ]
         }
@@ -1998,6 +1994,17 @@ window.BAI_GIANG = {
            "en": "Predict: if we cut many slots in the sheet, does it stop faster or more slowly? Link this to a transformer core."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Con lắc dòng Foucault: tấm nhôm đi qua nam châm (video thật)",
+          "en": "Góc Lý Tin Real experiments: An eddy-current pendulum: an aluminium sheet swings through a magnet (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/0b0V0impJ_E",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video 0b0V0impJ_E có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2062,8 +2069,7 @@ window.BAI_GIANG = {
      "rãnh, khe"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm, bài chỉ có 1 tiết) – minh hoạ HĐ2 tr78 (vì sao có u₂), máy biến áp chỉ hoạt động với dòng xoay chiều, sạc không dây và phanh điện từ của phụ lục. Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Thầy chạy thử trước màn hình Transformer (tên nút, thanh số vòng có thể khác chút) và xem trước video để chọn đoạn chiếu. Video chỉ có tấm nhôm liền; câu tấm có rãnh là câu dự đoán, đáp án theo lí thuyết (rãnh cản dòng Foucault). Có thể dùng thay khi thiếu giờ ở slide 11. Không có mạng: bỏ qua slide này.",
-   "them": true
+   "meo": "Slide thêm (góc thí nghiệm, bài chỉ có 1 tiết) – minh hoạ HĐ2 tr78 (vì sao có u₂), máy biến áp chỉ hoạt động với dòng xoay chiều, sạc không dây và phanh điện từ của phụ lục. Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Thầy chạy thử trước màn hình Transformer (tên nút, thanh số vòng có thể khác chút) và xem trước video để chọn đoạn chiếu. Video chỉ có tấm nhôm liền; câu tấm có rãnh là câu dự đoán, đáp án theo lí thuyết (rãnh cản dòng Foucault). Có thể dùng thay khi thiếu giờ ở slide 11. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 2,

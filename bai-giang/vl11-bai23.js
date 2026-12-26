@@ -49,7 +49,7 @@ window.BAI_GIANG = {
   "en": "Lesson 23. Resistance. Ohm's law"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 29, tiết 57–58 theo phân phối chương trình",
+  "thoiLuong": "4 tiết (180 phút) · tuần 29, tiết 57–58 theo phân phối chương trình",
   "thietBi": {
    "gv": [
     {
@@ -1120,8 +1120,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 29, tiết 57–58 (theo phân phối chương trình)",
-      "en": "Time: 2 periods · Week 29, periods 57–58 (school teaching plan)"
+      "vi": "Thời lượng: 4 tiết · Tuần 29, tiết 57–58 (theo phân phối chương trình)",
+      "en": "Time: 4 periods · Week 29, periods 57–58 (school teaching plan)"
      }
     }
    ],
@@ -3011,7 +3011,6 @@ window.BAI_GIANG = {
    "meo": "Theo giáo án (chiếu Hình 23.7, mô tả thí nghiệm Hình 23.8 với bình cách nhiệt, câu hỏi tr.100 về NTC, giới thiệu thêm PTC). Đáp án câu hỏi SGK: điện trở của điện trở nhiệt NTC giảm mạnh khi nhiệt độ tăng. Bảng bên là số liệu MINH HOẠ của một NTC 10 kΩ (B = 3950 K), không phải bảng SGK – thầy thay bằng bảng kết quả trong SGK nếu muốn. Video thật (dự phòng, kiểm tra oEmbed 14/12/2026): YouTube h6kLW5pWOGw “Variation of Resistance of a Thermistor with Temperature” – Science and Maths - Patrick Maye. Điện trở nhiệt, cảm biến sẽ học sâu ở Chuyên đề 3."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 3 · HĐ3.3. Luyện tập về ảnh hưởng của nhiệt độ",
@@ -3028,28 +3027,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Định luật Ohm (PhET Ohm's Law)",
-          "en": "Ohm's Law (PhET)"
+          "vi": "Điện trở – định luật Ohm (mô phỏng của Góc Lý Tin)",
+          "en": "Resistance – Ohm's law (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "14/12/2026: mở địa chỉ trên bằng công cụ đọc trang, trang tải được, tiêu đề “Ohm's Law”",
+         "url": "../mo-phong/vl11-dinh-luat-ohm.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở thử trên trang; R1 = 20 Ω cho I = U/20; đèn 6 V – 3 W cho 0,50 A ở 6 V và 0,33 A ở 3 V",
          "ds": [
           {
-           "vi": "Giữ R không đổi (ví dụ 500 Ω); tăng U từng bước 1 V; ghi I (mA) vào bảng.",
-           "en": "Keep R fixed (for example 500 Ω); increase U in steps of 1 V; record I (mA) in a table."
+           "vi": "Chọn Điện trở R1. Đặt U = 2; 4; 6; 8; 10 V, mỗi lần đọc ampe kế và bấm Ghi số đo.",
+           "en": "Choose Resistor R1. Set U = 2, 4, 6, 8, 10 V; read the ammeter and press Record reading each time."
           },
           {
-           "vi": "Nhận xét: U tăng gấp đôi thì I tăng gấp đôi – I tỉ lệ thuận với U.",
-           "en": "Notice: double U, double I – I is directly proportional to U."
+           "vi": "Chọn Điện trở R2, đo ở U = 6 V.",
+           "en": "Choose Resistor R2 and measure at U = 6 V."
           },
           {
-           "vi": "Giữ U không đổi, tăng R gấp đôi: I giảm một nửa – I tỉ lệ nghịch với R.",
-           "en": "Keep U fixed and double R: I halves – I is inversely proportional to R."
-          },
-          {
-           "vi": "Kiểm tra: I = U/R (đổi mA ra A).",
-           "en": "Check: I = U/R (change mA into A)."
+           "vi": "Chọn Đèn sợi đốt 6 V – 3 W. Đặt U = 1,5; 3; 6 V, ghi số đo. Quan sát độ sáng.",
+           "en": "Choose the 6 V 3 W filament lamp. Set U = 1.5, 3, 6 V and record. Watch the brightness."
           }
          ]
         }
@@ -3079,6 +3074,17 @@ window.BAI_GIANG = {
            "en": "Notice: the graph is a curve; U/I increases as the bulb gets brighter (the filament gets hotter)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đường đặc trưng I – U của bóng đèn sợi đốt (video thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: The I–V graph of a filament bulb (real experiment video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/fTy63edg5d8",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video fTy63edg5d8 có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -3113,6 +3119,17 @@ window.BAI_GIANG = {
        "vi": "I = U/R: 6/300 = 0,02 A = 20 mA; 6/600 = 0,01 A = 10 mA. R tăng gấp đôi thì I giảm một nửa.",
        "en": "I = U/R: 6/300 = 0.02 A = 20 mA; 6/600 = 0.01 A = 10 mA. Double R, half the current."
       }
+     }
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Điện trở, kiểm chứng định luật Ohm (tiếng Việt)",
+       "en": "Góc Lý Tin Real experiments: Resistance and testing Ohm's law (Vietnamese)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/Na84bIP8BE0",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video Na84bIP8BE0 có trong thi-nghiem-thuc-te.js"
      }
     }
    ],
@@ -3169,7 +3186,7 @@ window.BAI_GIANG = {
      "bóng đèn"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; trao đổi cặp — Slide thêm: mô phỏng PhET Ohm's Law (gợi ý của trang tóm tắt) và video thí nghiệm thật đường I – U của bóng đèn sợi đốt (1.1.NC1b). Mô phỏng có thanh trượt U (0,1–9,0 V) và R (10–1 000 Ω), số chỉ I theo mA. Có bản tiếng Việt: đổi locale=en thành locale=vi. Thay thế: PhET Resistance in a Wire (khảo sát R = ρL/A). Video tiếng Anh, nên xem trước để chọn đoạn chiếu (phần đọc số liệu và vẽ đồ thị). Video dự phòng về điện trở nhiệt: h6kLW5pWOGw (xem mẹo slide 16). Không có mạng: bỏ slide này, dùng hình slide 15."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; trao đổi cặp — Slide thêm: mô phỏng PhET Ohm's Law (gợi ý của trang tóm tắt) và video thí nghiệm thật đường I – U của bóng đèn sợi đốt (1.1.NC1b). Mô phỏng có thanh trượt U (0,1–9,0 V) và R (10–1 000 Ω), số chỉ I theo mA. Có bản tiếng Việt: đổi locale=en thành locale=vi. Thay thế: PhET Resistance in a Wire (khảo sát R = ρL/A). Video tiếng Anh, nên xem trước để chọn đoạn chiếu (phần đọc số liệu và vẽ đồ thị). Video dự phòng về điện trở nhiệt: h6kLW5pWOGw (xem mẹo slide 16). Không có mạng: bỏ slide này, dùng hình slide 15. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

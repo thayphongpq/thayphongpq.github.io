@@ -47,7 +47,7 @@ window.BAI_GIANG = {
   "en": "Lesson 20. Problems on magnetic fields"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 25–26 theo kế hoạch giáo dục",
+  "thoiLuong": "3 tiết (135 phút) · tuần 25–26 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -919,8 +919,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 25–26 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Weeks 25–26 (school teaching plan)"
+      "vi": "Thời lượng: 3 tiết · Tuần 25–26 (theo kế hoạch giáo dục)",
+      "en": "Time: 3 periods · Weeks 25–26 (school teaching plan)"
      }
     }
    ],
@@ -2591,6 +2591,17 @@ window.BAI_GIANG = {
            "en": "Conclude: F = Δm·g is proportional to I; the slope of the F–I graph is BL → we can find B (as in Table 20.1)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Đo lực từ F = BIL bằng cân điện tử (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Motor effect F = BIL with a top-pan balance (real practical)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/X31bjQpjb9s",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video X31bjQpjb9s có trong thi-nghiem-thuc-te.js"
         }
        }
       ]

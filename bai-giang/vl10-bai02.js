@@ -2328,6 +2328,17 @@ window.BAI_GIANG = {
           "en": "The video is in English; turn on subtitles. Pause each time the knob or the socket changes and ask the class."
          }
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Cách đo hiệu điện thế, cường độ dòng điện bằng đồng hồ đa năng (DigiKey)",
+          "en": "Góc Lý Tin Real experiments: How to measure voltage and current with a digital multimeter (DigiKey)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/vL2HUHuBrs0",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video vL2HUHuBrs0 có trong thi-nghiem-thuc-te.js"
+        }
        }
       ]
      ]

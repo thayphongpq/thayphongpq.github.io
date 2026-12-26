@@ -51,7 +51,7 @@ window.BAI_GIANG = {
   "en": "Lesson 14. Problems on waves"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 15–16 theo kế hoạch giáo dục",
+  "thoiLuong": "2 tiết (90 phút) · tuần 15–16 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -902,8 +902,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 15–16 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 15–16 (school teaching plan)"
+      "vi": "Thời lượng: 2 tiết · Tuần 15–16 (theo kế hoạch giáo dục)",
+      "en": "Time: 2 periods · Weeks 15–16 (school teaching plan)"
      }
     }
    ],

@@ -44,7 +44,7 @@ window.BAI_GIANG = {
   "en": "Lesson 19. Drag and lift"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 17 theo kế hoạch giáo dục",
+  "thoiLuong": "1 tiết (45 phút) · tuần 17 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -894,8 +894,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 17 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Week 17 (teaching plan)"
+      "vi": "Thời lượng: 1 tiết · Tuần 17 (theo kế hoạch giáo dục)",
+      "en": "Time: 1 period · Week 17 (teaching plan)"
      }
     }
    ],
@@ -1975,28 +1975,28 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Chuyển động ném có lực cản (PhET – màn hình Drag)",
-          "en": "Projectile Motion with air resistance (PhET – Drag screen)"
+          "vi": "Lực cản của chất lưu (mô phỏng của Góc Lý Tin)",
+          "en": "Drag in fluids (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Projectile Motion”",
+         "url": "../mo-phong/vl10-luc-can.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; glixerin, bi thép r = 5 mm cho Δt_AB ≈ 1,65 s",
          "ds": [
           {
-           "vi": "Chọn màn hình Drag. Tắt Air Resistance, bắn vật hình cầu; ghi tầm xa.",
-           "en": "Choose the Drag screen. Turn Air Resistance off and fire a sphere; note the range."
+           "vi": "Glixerin, bi thép. Đổi r = 3; 5; 8 mm, ghi Δt qua đoạn AB.",
+           "en": "Glycerol, steel ball. Try r = 3, 5, 8 mm; record Δt through AB."
           },
           {
-           "vi": "Bật Air Resistance, bắn lại với cùng tốc độ, cùng góc. Dự đoán trước: xa hơn hay gần hơn?",
-           "en": "Turn Air Resistance on and fire again at the same speed and angle. Predict first: further or shorter?"
+           "vi": "Giữ r = 5 mm, đổi sang bi nhôm.",
+           "en": "Keep r = 5 mm and switch to aluminium."
           },
           {
-           "vi": "Giữ khối lượng, đường kính; đổi hình dạng vật (hệ số cản khác nhau). Hình nào bay xa nhất?",
-           "en": "Keep the mass and diameter; change the shape (a different drag coefficient). Which shape goes furthest?"
+           "vi": "Bi thép r = 5 mm trong nước và trong không khí.",
+           "en": "A steel ball of r = 5 mm in water and in air."
           },
           {
-           "vi": "Kết luận: có lực cản thì tầm xa giảm; hình dạng càng thuôn, lực cản càng nhỏ.",
-           "en": "Conclusion: with drag the range is shorter; the more streamlined the shape, the smaller the drag."
+           "vi": "Bật hiện lực: khi bi rơi đều, các lực quan hệ thế nào?",
+           "en": "Show the forces: when the ball falls steadily, how do the forces compare?"
           }
          ]
         }
@@ -2027,6 +2027,17 @@ window.BAI_GIANG = {
            "en": "Conclusion: the difference comes from air drag; with no fluid there is no drag."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Quả bóng bowling và lông vũ rơi trong không khí và trong chân không (BBC)",
+          "en": "Góc Lý Tin Real experiments: A bowling ball and feathers falling in air and in a vacuum (BBC)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/E43-CfukEgs",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video E43-CfukEgs có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2105,8 +2116,7 @@ window.BAI_GIANG = {
      "tầm xa"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực cản phụ thuộc hình dạng và lực cản là nguyên nhân làm vật rơi chậm (Phụ lục I: khảo sát sự rơi của các vật hình dạng khác nhau; năng lực số 5.3.NC1a – dùng mô phỏng để tạo kiến thức mới). Cần mạng: bấm “▶ Mở ngay trên slide” (PhET và video đều nhúng được) hoặc “↗ Mở tab mới”. Video BBC bằng tiếng Anh, có thể chiếu đoạn hai lần thả (có không khí, rồi chân không) nếu thiếu giờ. Không có mạng: thầy/cô làm lại thí nghiệm tờ giấy phẳng – vo tròn (SGK, Hoạt động trang 77) và nhắc Bài 10 (ống Newton). Liên hệ Bài 10: trong chân không mọi vật rơi như nhau.",
-   "them": true
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực cản phụ thuộc hình dạng và lực cản là nguyên nhân làm vật rơi chậm (Phụ lục I: khảo sát sự rơi của các vật hình dạng khác nhau; năng lực số 5.3.NC1a – dùng mô phỏng để tạo kiến thức mới). Cần mạng: bấm “▶ Mở ngay trên slide” (PhET và video đều nhúng được) hoặc “↗ Mở tab mới”. Video BBC bằng tiếng Anh, có thể chiếu đoạn hai lần thả (có không khí, rồi chân không) nếu thiếu giờ. Không có mạng: thầy/cô làm lại thí nghiệm tờ giấy phẳng – vo tròn (SGK, Hoạt động trang 77) và nhắc Bài 10 (ống Newton). Liên hệ Bài 10: trong chân không mọi vật rơi như nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

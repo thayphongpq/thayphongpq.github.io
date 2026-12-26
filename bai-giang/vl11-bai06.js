@@ -2136,7 +2136,6 @@ window.BAI_GIANG = {
    "meo": "Theo SGK tr.26 (thí nghiệm Hình 6.3: chuẩn bị, tiến hành, câu hỏi dự đoán) và PPT (slide “Hãy quan sát thí nghiệm về hiện tượng cộng hưởng…”). Hình tự vẽ: thứ tự 1 ngắn – 2 bằng Đ – 3 dài do bài giảng đặt, có thể khác SGK in – thầy nói theo hình trên slide. Ghi các dự đoán lên góc bảng để đối chiếu ở đầu tiết 2. Hết tiết 1 ở đây."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.2. Dao động cưỡng bức",
@@ -2153,28 +2152,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Dao động cưỡng bức – cộng hưởng (mô phỏng Walter Fendt)",
-          "en": "Forced oscillations – resonance (Walter Fendt simulation)"
+          "vi": "Dao động cưỡng bức và cộng hưởng (mô phỏng của Góc Lý Tin)",
+          "en": "Forced oscillation and resonance (Góc Lý Tin simulation)"
          },
-         "url": "https://www.walter-fendt.de/html5/phen/resonance_en.htm",
-         "nguon": "Walter Fendt – HTML5 Physics Applets, miễn phí (bản tiếng Anh)",
-         "kiem": "14/12/2026: mở bằng trình duyệt, trang tải được, tiêu đề “Forced oscillations (resonance)”, có các ô Spring constant, Mass, Attenuation, Angular frequency và đồ thị Amplitude",
+         "url": "../mo-phong/vl11-cong-huong.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; tần số riêng 1 Hz; b = 0,6 kg/s, f = 1,0 Hz cho A ≈ 10,5 cm",
          "ds": [
           {
-           "vi": "Đặt độ cứng 50 N/m, khối lượng 0,5 kg → tần số góc riêng ω₀ = √(k/m) = 10 rad/s. Chọn đồ thị “Amplitude” (biên độ theo tần số góc kích thích).",
-           "en": "Set the spring constant to 50 N/m and the mass to 0.5 kg → natural angular frequency ω₀ = √(k/m) = 10 rad/s. Choose the “Amplitude” diagram."
+           "vi": "Tắt lực cưỡng bức, kéo con lắc rồi thả: biên độ thay đổi thế nào?",
+           "en": "Turn the driving off, pull and release: how does the amplitude change?"
           },
           {
-           "vi": "Lần lượt đặt tần số góc kích thích 5, 8, 10, 12, 15 rad/s; mỗi lần đợi dao động ổn định rồi ghi biên độ.",
-           "en": "Set the exciter's angular frequency to 5, 8, 10, 12 and 15 rad/s in turn; wait until the motion is steady each time and record the amplitude."
+           "vi": "Bật lực cưỡng bức, b = 0,6 kg/s. Đặt f = 0,6; 0,8; 1,0; 1,2; 1,5 Hz, chờ ổn định rồi ghi A.",
+           "en": "Turn the driving on, b = 0.6 kg/s. Set f = 0.6, 0.8, 1.0, 1.2, 1.5 Hz, wait until steady and record A."
           },
           {
-           "vi": "Tăng hệ số tắt dần (Attenuation) rồi lặp lại: đỉnh đồ thị thấp hơn, tù hơn.",
-           "en": "Increase the attenuation (damping) and repeat: the peak becomes lower and flatter."
-          },
-          {
-           "vi": "Kết luận: biên độ lớn nhất khi tần số kích thích bằng tần số riêng.",
-           "en": "Conclude: the amplitude is largest when the driving frequency equals the natural frequency."
+           "vi": "Lặp lại với b = 1,5 kg/s.",
+           "en": "Repeat with b = 1.5 kg/s."
           }
          ]
         }
@@ -2204,6 +2199,17 @@ window.BAI_GIANG = {
            "en": "Notice: all the pendulums swing at the driver's frequency; the one with the same length as the driver swings most (resonance)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Con lắc Barton – cộng hưởng của các con lắc (video thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Driven mechanical resonance: Barton's pendula (real experiment video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/EyUxpkdAt00",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video EyUxpkdAt00 có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2263,7 +2269,7 @@ window.BAI_GIANG = {
      "tần số góc"
     ]
    ],
-   "meo": "Phần thêm (năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng, video). Có bộ thí nghiệm Hình 6.3 thì làm thật trước, mô phỏng/video dùng khi không có dụng cụ hoặc để thấy đồ thị biên độ. Mô phỏng Walter Fendt: ω₀ = √(50/0,5) = 10 rad/s (đã tính lại); giá trị nhập có thể bị giới hạn trong phạm vi của applet – nếu không đặt được 50 N/m, chọn k và m sao cho tính được ω₀ rồi quét quanh ω₀. Video thuộc kênh cá nhân (không phải bài giảng): thầy xem trước để chọn đoạn chiếu. Nút ▶ Mở ngay trên slide cần mạng."
+   "meo": "Phần thêm (năng lực số 1.2.NC1b – đánh giá dữ liệu từ mô phỏng, video). Có bộ thí nghiệm Hình 6.3 thì làm thật trước, mô phỏng/video dùng khi không có dụng cụ hoặc để thấy đồ thị biên độ. Mô phỏng Walter Fendt: ω₀ = √(50/0,5) = 10 rad/s (đã tính lại); giá trị nhập có thể bị giới hạn trong phạm vi của applet – nếu không đặt được 50 N/m, chọn k và m sao cho tính được ω₀ rồi quét quanh ω₀. Video thuộc kênh cá nhân (không phải bài giảng): thầy xem trước để chọn đoạn chiếu. Nút ▶ Mở ngay trên slide cần mạng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

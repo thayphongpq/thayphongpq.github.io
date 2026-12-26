@@ -49,7 +49,7 @@ window.BAI_GIANG = {
   "en": "Lesson 22. Nuclear reactions and binding energy"
  },
  "khbd": {
-  "thoiLuong": "3 tiết (135 phút) · tuần 29–30 theo kế hoạch giáo dục",
+  "thoiLuong": "4 tiết (180 phút) · tuần 29–30 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -982,8 +982,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 3 tiết · Tuần 29–30 (theo kế hoạch giáo dục)",
-      "en": "Time: 3 periods · Weeks 29–30 (school teaching plan)"
+      "vi": "Thời lượng: 4 tiết · Tuần 29–30 (theo kế hoạch giáo dục)",
+      "en": "Time: 4 periods · Weeks 29–30 (school teaching plan)"
      }
     }
    ],
@@ -1952,7 +1952,6 @@ window.BAI_GIANG = {
    "meo": "Theo PowerPoint, Phiếu học tập số 3 (định luật bảo toàn số nucleon, điện tích) và số 4 = SGK tr.97, Hoạt động 2 (U-235 + n → X → Mo-99 + 3n + Y; đáp án X = U-236, Y = Sn-134 – rà soát 13/12/2026 đã dựng lại theo SGK, thay ví dụ U-238 vì U-238 đã có ở slide 7). Ví dụ 1 theo trang bài học; ví dụ 3 (và U-238 ở slide 7) đáp ứng yêu cầu “viết phương trình phân rã hạt nhân đơn giản” (Phụ lục I); phóng xạ chi tiết học ở Bài 23. Thực hành viết phương trình phân rã bằng mô phỏng: slide 9."
   },
   {
-   "them": true,
    "phut": 5,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Viết phương trình phản ứng hạt nhân bằng các định luật bảo toàn",
@@ -1966,34 +1965,47 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Dựng hạt nhân (PhET, màn hình Decay)",
-       "en": "Build a Nucleus (PhET, Decay screen)"
+       "vi": "Năng lượng liên kết hạt nhân (mô phỏng của Góc Lý Tin)",
+       "en": "Nuclear binding energy (Góc Lý Tin simulation)"
       },
-      "url": "https://phet.colorado.edu/sims/html/build-a-nucleus/latest/build-a-nucleus_all.html?locale=en",
+      "url": "../mo-phong/vl12-nang-luong-lien-ket.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; ⁴He cho Δm ≈ 0,0304 u, W ≈ 28,3 MeV, W/A ≈ 7,07 MeV",
       "ds": [
        {
-        "vi": "Mở màn hình Decay. Thêm 2 proton và 2 neutron → helium-4: hạt nhân bền (stable).",
-        "en": "Open the Decay screen. Add 2 protons and 2 neutrons → helium-4: a stable nucleus."
+        "vi": "Chọn lần lượt ²H, ⁴He, ¹²C, ⁵⁶Fe, ²³⁵U; ghi Δm, W_lk, W_lk/A vào bảng.",
+        "en": "Choose ²H, ⁴He, ¹²C, ⁵⁶Fe, ²³⁵U in turn; record Δm, W, W/A in the table."
        },
        {
-        "vi": "Dựng carbon-14 (6 proton, 8 neutron) → không bền. Dự đoán và viết phương trình: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e.",
-        "en": "Build carbon-14 (6 protons, 8 neutrons) → unstable. Predict and write the equation: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e."
+        "vi": "Xem điểm của từng hạt nhân trên đường năng lượng liên kết riêng.",
+        "en": "Find each nucleus on the binding-energy-per-nucleon curve."
        },
        {
-        "vi": "Bấm phân rã beta trừ (β⁻) → quan sát hạt nhân mới là nitrogen-14; kiểm tra: A 14 = 14 + 0; Z 6 = 7 + (−1).",
-        "en": "Press beta-minus decay (β⁻) → the new nucleus is nitrogen-14; check: A 14 = 14 + 0; Z 6 = 7 + (−1)."
-       },
-       {
-        "vi": "Dựng beryllium-8 (4 proton, 4 neutron), bấm phân rã alpha → ⁸₄Be → ⁴₂He + ⁴₂He. Kết luận: mọi phân rã đều bảo toàn A và Z.",
-        "en": "Build beryllium-8 (4 protons, 4 neutrons) and press alpha decay → ⁸₄Be → ⁴₂He + ⁴₂He. Conclusion: every decay conserves A and Z."
+        "vi": "Hạt nhân nào có W/A lớn nhất?",
+        "en": "Which nucleus has the largest W/A?"
        }
-      ],
-      "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-      "ghi": {
-       "vi": "Mô phỏng chỉ dựng được hạt nhân nhẹ; tên nút có thể hơi khác – thầy thử trước.",
-       "en": "The simulation only builds light nuclei; button names may differ slightly – try it before class."
+      ]
+     }
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Lò phản ứng hạt nhân – thanh điều khiển (3D) (Góc Lý Tin)",
+       "en": "A nuclear reactor and its control rods (3D) (Góc Lý Tin)"
       },
-      "kiem": "13/12/2026: WebFetch url PhET (?locale=en) – tiêu đề trang trả về “Build a Nucleus”."
+      "url": "../mo-phong/vl12-lo-phan-ung.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "26/12/2026: tệp mo-phong/vl12-lo-phan-ung.html có trong kho, đã có trong mục Mô phỏng",
+      "ds": [
+       {
+        "vi": "GV bấm ▶ Mở ngay trên slide, cho HS dự đoán trước khi thay đổi từng đại lượng.",
+        "en": "T opens the simulation on the slide; Ss predict before each change."
+       },
+       {
+        "vi": "HS nêu nhận xét và đối chiếu với kiến thức vừa học.",
+        "en": "Ss describe what they see and compare it with what they have just learnt."
+       }
+      ]
      }
     }
    ],
@@ -2059,7 +2071,7 @@ window.BAI_GIANG = {
      "phân rã beta trừ"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để HS tự kiểm chứng định luật bảo toàn số nucleon và điện tích, luyện viết phương trình phân rã đơn giản (Phụ lục I) và thấy hạt nhân bền/không bền (dẫn vào II.1). Cần mạng: bấm “▶ Mở ngay trên slide”. Tiết 1 đã đủ 41 phút: nếu thiếu giờ, dùng slide này đầu tiết 2 hoặc giao HS làm ở nhà trên điện thoại. Không có mạng: HS viết phương trình trên giấy theo slide 8."
+   "meo": "Slide thêm (rà soát 13/12/2026) để HS tự kiểm chứng định luật bảo toàn số nucleon và điện tích, luyện viết phương trình phân rã đơn giản (Phụ lục I) và thấy hạt nhân bền/không bền (dẫn vào II.1). Cần mạng: bấm “▶ Mở ngay trên slide”. Tiết 1 đã đủ 41 phút: nếu thiếu giờ, dùng slide này đầu tiết 2 hoặc giao HS làm ở nhà trên điện thoại. Không có mạng: HS viết phương trình trên giấy theo slide 8. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 8,
@@ -3141,6 +3153,17 @@ window.BAI_GIANG = {
        "en": "This is a mechanical model with no radioactivity; balls that fly out of the tray are like lost neutrons."
       },
       "kiem": "13/12/2026: oEmbed YouTube – title “Mousetrap Fission”, author_name “Harvard Natural Sciences Lecture Demonstrations”."
+     }
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Mô hình phân hạch dây chuyền bằng bẫy chuột (Harvard)",
+       "en": "Góc Lý Tin Real experiments: Mousetrap fission (Harvard)"
+      },
+      "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/vjqIJW_Qr3c",
+      "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+      "kiem": "26/12/2026: video vjqIJW_Qr3c có trong thi-nghiem-thuc-te.js"
      }
     }
    ],

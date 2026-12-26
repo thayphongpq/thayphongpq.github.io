@@ -2406,28 +2406,49 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Định luật Faraday – nam châm và cuộn dây (PhET Faraday's Law)",
-          "en": "Faraday's Law – a magnet and a coil (PhET)"
+          "vi": "Cảm ứng điện từ (mô phỏng 3D của Góc Lý Tin)",
+          "en": "Electromagnetic induction (Góc Lý Tin 3D simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Faraday's Law”",
+         "url": "../mo-phong/vl12-cam-ung-dien-tu.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở thử trên trang; N = 500, nam châm 1,0 A·m², v = 0,50 m/s cho |e|max ≈ 337 mV, gấp đôi khi gấp đôi N, v hoặc độ mạnh nam châm",
          "ds": [
           {
-           "vi": "Chọn 1 cuộn dây; bật vôn kế (Voltmeter) và đường sức từ (Field lines).",
-           "en": "Choose one coil. Turn on the voltmeter and the field lines."
+           "vi": "Đặt N = 500 vòng, độ mạnh nam châm 1,0 A·m², v = 0,50 m/s. Bấm Đẩy nam châm qua cuộn dây, rồi Ghi số đo.",
+           "en": "Set N = 500 turns, magnet strength 1.0 A·m², v = 0.50 m/s. Press Push the magnet through, then Record reading."
           },
           {
-           "vi": "Dự đoán: đưa nam châm vào cuộn dây chậm rồi nhanh, đèn và kim vôn kế thay đổi thế nào?",
-           "en": "Predict: what happens to the bulb and the voltmeter when the magnet moves into the coil slowly, then quickly?"
+           "vi": "Lần lượt gấp đôi một đại lượng: v = 1,0 m/s; rồi N = 1000; rồi độ mạnh 2,0 A·m². Mỗi lần ghi |e|max.",
+           "en": "Double one quantity at a time: v = 1.0 m/s, then N = 1000, then strength 2.0 A·m². Record |e|max each time."
           },
           {
-           "vi": "Quan sát: giữ nam châm đứng yên trong cuộn dây; kéo ra; đổi cực nam châm (Flip magnet); thử 2 cuộn dây (2 vòng và 4 vòng).",
-           "en": "Observe: hold the magnet still inside the coil, pull it out, flip the magnet, then try two coils (2 turns and 4 turns)."
+           "vi": "Bấm Kéo ngược lại: chiều dòng điện đổi thế nào? Bật kim nam châm thử để xem đường sức.",
+           "en": "Press Pull it back: how does the current's direction change? Tick test compasses to see the field lines."
           },
           {
-           "vi": "Kết luận: chỉ có dòng điện khi từ thông biến thiên; biến thiên càng nhanh, càng nhiều vòng thì suất điện động càng lớn.",
-           "en": "Conclude: there is a current only while the flux changes. A faster change and more turns give a bigger emf."
+           "vi": "Chọn tốc độ chạy 0,1× để quan sát kĩ. Máy yếu: bấm Xem 2D.",
+           "en": "Choose 0.1× playback to watch closely. Slow device: press 2D view."
+          }
+         ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Máy phát điện xoay chiều (mô phỏng 3D của Góc Lý Tin)",
+          "en": "AC generator (Góc Lý Tin 3D simulation)"
+         },
+         "url": "../mo-phong/vl12-may-phat-dien.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "19/12/2026: mở thử trên trang; khung quay làm góc α đổi liên tục, đèn sáng theo suất điện động",
+         "ds": [
+          {
+           "vi": "Quan sát khung dây quay trong từ trường: góc α giữa pháp tuyến và B thay đổi nên từ thông biến thiên.",
+           "en": "Watch the coil turn in the field: the angle α between its normal and B keeps changing, so the flux changes."
+          },
+          {
+           "vi": "Quay nhanh hơn thì đèn sáng thế nào? Giải thích bằng định luật Faraday.",
+           "en": "How does the lamp change when the coil turns faster? Explain with Faraday's law."
           }
          ]
         }
@@ -2457,6 +2478,17 @@ window.BAI_GIANG = {
            "en": "Compare with the conclusion on slide 12."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Nam châm, cuộn dây và điện kế – thí nghiệm quan sát (video thật)",
+          "en": "Góc Lý Tin Real experiments: Magnet, coil and galvanometer – an observational experiment (real video)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/AAD_aHLrbFQ",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video AAD_aHLrbFQ có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2530,8 +2562,7 @@ window.BAI_GIANG = {
      "bóng đèn"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm) sau hoạt động tìm mô phỏng ở slide 13 – yêu cầu cần đạt “tiến hành thí nghiệm đơn giản minh hoạ hiện tượng cảm ứng điện từ” (Phụ lục I) và năng lực số 1.1.NC1b. Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Thí nghiệm thật với điện kế (slide 11) vẫn là chính; mô phỏng và video dùng khi thiếu dụng cụ hoặc để chiếu cho cả lớp. Không có mạng: bỏ qua slide này. Thầy xem trước video để chọn đoạn chiếu (khoảng 2–3 phút).",
-   "them": true
+   "meo": "Slide thêm (góc thí nghiệm) sau hoạt động tìm mô phỏng ở slide 13 – yêu cầu cần đạt “tiến hành thí nghiệm đơn giản minh hoạ hiện tượng cảm ứng điện từ” (Phụ lục I) và năng lực số 1.1.NC1b. Cần mạng: “↗ Mở tab mới” (PhET) và “▶ Mở ngay trên slide” (video). Thí nghiệm thật với điện kế (slide 11) vẫn là chính; mô phỏng và video dùng khi thiếu dụng cụ hoặc để chiếu cho cả lớp. Không có mạng: bỏ qua slide này. Thầy xem trước video để chọn đoạn chiếu (khoảng 2–3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

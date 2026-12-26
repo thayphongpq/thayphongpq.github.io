@@ -1613,7 +1613,6 @@ window.BAI_GIANG = {
    "meo": "Theo SGK, II.1 (định nghĩa) và thí nghiệm ống Newton. Hình: bản song ngữ của hình trang bài học. Nếu trường có ống Newton và bơm chân không: làm thí nghiệm thật; nếu không, chiếu video buồng chân không ở slide 8."
   },
   {
-   "them": true,
    "phut": 6,
    "hd": {
     "vi": "Tiết 1 · HĐ2.1. Sự rơi trong không khí. Sự rơi tự do",
@@ -1656,34 +1655,41 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Bóng bowling và lông vũ rơi trong buồng chân không lớn nhất thế giới (BBC)",
+          "en": "Góc Lý Tin Real experiments: A bowling ball and feathers in the world's biggest vacuum chamber (BBC)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/E43-CfukEgs",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video E43-CfukEgs có trong thi-nghiem-thuc-te.js"
+        }
        }
       ],
       [
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Mô phỏng: có và không có lực cản không khí (PhET, màn hình Drag)",
-          "en": "Simulation: with and without air resistance (PhET, Drag screen)"
+          "vi": "Rơi tự do – đo gia tốc rơi tự do (mô phỏng của Góc Lý Tin)",
+          "en": "Free fall – measuring g (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "ghi": {
-          "vi": "Mô phỏng chuyển động ném; ở bài này chỉ dùng để so sánh mô hình lí thuyết và thực tế (Bài 12 dùng lại).",
-          "en": "A projectile simulation; here we only use it to compare the theory with reality (we use it again in Lesson 12)."
-         },
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Projectile Motion”",
+         "url": "../mo-phong/vl10-roi-tu-do.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; không lực cản cho t = √(2s/g) với g = 9,78 m/s², sai số đồng hồ ± 0,002 s",
          "ds": [
           {
-           "vi": "Chọn màn hình Drag. Tắt Air Resistance, bắn một quả đạn: đây là mô hình lí thuyết (chỉ có trọng lực).",
-           "en": "Choose the Drag screen. Turn Air Resistance off and fire a cannonball: this is the theory (gravity only)."
+           "vi": "Chọn Viên bi thép, tắt lực cản. Đặt s = 0,20; 0,40; 0,60; 0,80 m, mỗi lần thả và ghi t.",
+           "en": "Choose the steel ball with no air resistance. Set s = 0.20, 0.40, 0.60, 0.80 m; drop and record t each time."
           },
           {
-           "vi": "Bật Air Resistance, bắn lại với cùng góc và tốc độ. Dự đoán: quỹ đạo thay đổi thế nào?",
-           "en": "Turn Air Resistance on and fire again at the same angle and speed. Predict: how does the path change?"
+           "vi": "Bật lực cản, đặt s = 0,80 m, thả bi thép rồi quả bóng bàn. So sánh t.",
+           "en": "Turn on air resistance, set s = 0.80 m and drop the steel ball, then the table-tennis ball. Compare t."
           },
           {
-           "vi": "Tăng đường kính (diameter) hoặc giảm khối lượng (mass) rồi bắn lại: lực cản ảnh hưởng càng nhiều – giống tờ giấy so với hòn sỏi.",
-           "en": "Make the diameter bigger or the mass smaller and fire again: air resistance matters more – like a sheet of paper compared with a stone."
+           "vi": "Bật chế độ chậm để quan sát.",
+           "en": "Use slow motion to watch."
           }
          ]
         }
@@ -1754,7 +1760,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm, đặt ngay sau phần ống Newton (SGK: sự rơi trong không khí và trong chân không; Phụ lục I: “qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”; năng lực số 5.3.NC1a – dùng mô phỏng, video). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc mở mô phỏng PhET. Không có mạng: dùng hình ống Newton (slide 7) và thí nghiệm tờ giấy (slide 6). Video quay tại buồng chân không của NASA (Mỹ)."
+   "meo": "Slide thêm, đặt ngay sau phần ống Newton (SGK: sự rơi trong không khí và trong chân không; Phụ lục I: “qua thí nghiệm nhận biết ảnh hưởng của sức cản không khí”; năng lực số 5.3.NC1a – dùng mô phỏng, video). Cần mạng: bấm “▶ Mở ngay trên slide” (video) hoặc mở mô phỏng PhET. Không có mạng: dùng hình ống Newton (slide 7) và thí nghiệm tờ giấy (slide 6). Video quay tại buồng chân không của NASA (Mỹ). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

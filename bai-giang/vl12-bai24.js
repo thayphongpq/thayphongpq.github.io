@@ -47,7 +47,7 @@ window.BAI_GIANG = {
   "en": "Lesson 24. The nuclear industry"
  },
  "khbd": {
-  "thoiLuong": "2 tiết (90 phút) · tuần 32, 33 theo kế hoạch giáo dục",
+  "thoiLuong": "3 tiết (135 phút) · tuần 32, 33 theo kế hoạch giáo dục",
   "thietBi": {
    "gv": [
     {
@@ -973,8 +973,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Thời lượng: 2 tiết · Tuần 32, 33 (theo kế hoạch giáo dục)",
-      "en": "Time: 2 periods · Weeks 32, 33 (school teaching plan)"
+      "vi": "Thời lượng: 3 tiết · Tuần 32, 33 (theo kế hoạch giáo dục)",
+      "en": "Time: 3 periods · Weeks 32, 33 (school teaching plan)"
      }
     }
    ],
@@ -1793,6 +1793,27 @@ window.BAI_GIANG = {
    },
    "khoi": [
     {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Lò phản ứng hạt nhân – thanh điều khiển (3D) (Góc Lý Tin)",
+       "en": "A nuclear reactor and its control rods (3D) (Góc Lý Tin)"
+      },
+      "url": "../mo-phong/vl12-lo-phan-ung.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "26/12/2026: tệp mo-phong/vl12-lo-phan-ung.html có trong kho, đã có trong mục Mô phỏng",
+      "ds": [
+       {
+        "vi": "GV bấm ▶ Mở ngay trên slide, cho HS dự đoán trước khi thay đổi từng đại lượng.",
+        "en": "T opens the simulation on the slide; Ss predict before each change."
+       },
+       {
+        "vi": "HS nêu nhận xét và đối chiếu với kiến thức vừa học.",
+        "en": "Ss describe what they see and compare it with what they have just learnt."
+       }
+      ]
+     }
+    },
+    {
      "cot": [
       [
        {
@@ -1818,6 +1839,17 @@ window.BAI_GIANG = {
            "en": "Watch the very short blue flash (Cherenkov light): the power jumps and then falls by itself. Conclusion: control rods absorb neutrons and keep the reaction rate under control."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Lò phản ứng nghiên cứu TRIGA (Slovenia): rút nhanh thanh điều khiển",
+          "en": "Góc Lý Tin Real experiments: A research reactor (JSI TRIGA): a control rod pulled out quickly"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/hDN9n9S7_OU",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video hDN9n9S7_OU có trong thi-nghiem-thuc-te.js"
         }
        }
       ],
@@ -1845,6 +1877,17 @@ window.BAI_GIANG = {
            "en": "Conclusion: each fission gives 2–3 neutrons → a chain reaction; in a reactor, on average exactly one neutron must cause the next fission."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Mô hình phản ứng dây chuyền bằng bẫy chuột và bóng bàn (Harvard)",
+          "en": "Góc Lý Tin Real experiments: Mousetrap fission: a model of a chain reaction (Harvard)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/vjqIJW_Qr3c",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video vjqIJW_Qr3c có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -1918,8 +1961,7 @@ window.BAI_GIANG = {
      "vượt tầm kiểm soát"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026) minh hoạ bộ phận chính của nhà máy điện hạt nhân (Phụ lục I: vai trò, an toàn vận hành; SGK tr.114–115). Không có mô phỏng phân hạch miễn phí trên các nền tảng được phép (PhET “Nuclear Fission” chỉ còn bản Java cũ) → dùng 2 video thật: mô hình bẫy chuột (Harvard) và lò nghiên cứu TRIGA thật. Bấm “▶ Mở ngay trên slide”. Video TRIGA chỉ vài giây chớp sáng: chiếu 2 lần. Ánh sáng xanh là bức xạ Cherenkov (electron rất nhanh trong nước) – chỉ giới thiệu, không phải nội dung SGK. Lò TRIGA là lò nghiên cứu, an toàn nhờ thiết kế tự giảm công suất khi nóng lên. Hệ số nhân neutron k chỉ nêu miệng (Bài 22). Không có mạng: dùng sơ đồ slide 8 và hỏi miệng.",
-   "them": true
+   "meo": "Slide thêm (13/12/2026) minh hoạ bộ phận chính của nhà máy điện hạt nhân (Phụ lục I: vai trò, an toàn vận hành; SGK tr.114–115). Không có mô phỏng phân hạch miễn phí trên các nền tảng được phép (PhET “Nuclear Fission” chỉ còn bản Java cũ) → dùng 2 video thật: mô hình bẫy chuột (Harvard) và lò nghiên cứu TRIGA thật. Bấm “▶ Mở ngay trên slide”. Video TRIGA chỉ vài giây chớp sáng: chiếu 2 lần. Ánh sáng xanh là bức xạ Cherenkov (electron rất nhanh trong nước) – chỉ giới thiệu, không phải nội dung SGK. Lò TRIGA là lò nghiên cứu, an toàn nhờ thiết kế tự giảm công suất khi nóng lên. Hệ số nhân neutron k chỉ nêu miệng (Bài 22). Không có mạng: dùng sơ đồ slide 8 và hỏi miệng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

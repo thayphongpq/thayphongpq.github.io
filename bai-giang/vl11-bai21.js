@@ -2096,7 +2096,6 @@ window.BAI_GIANG = {
    "meo": "Câu hỏi 1, 2 trong khung “?” SGK tr.85 – đã tính lại: 72 μC; 400 μC; 2a tụ B; 2b Q_A = 700 μC > Q_B = 690 μC. Câu 2 cho thấy hai thông số đều quan trọng: điện dung (khả năng tích điện) và hiệu điện thế tối đa (giới hạn an toàn). Câu hỏi thêm 320 V: chỉ tụ A dùng được."
   },
   {
-   "them": true,
    "phut": 5,
    "hd": {
     "vi": "Tiết 1 · HĐ3.1. Luyện tập về điện dung",
@@ -2110,28 +2109,24 @@ window.BAI_GIANG = {
     {
      "thiNghiem": {
       "ten": {
-       "vi": "Phòng thí nghiệm tụ điện (PhET Capacitor Lab: Basics)",
-       "en": "Capacitor Lab: Basics (PhET)"
+       "vi": "Tụ điện – nạp điện và ghép tụ (mô phỏng của Góc Lý Tin)",
+       "en": "Capacitors – charging and combining (Góc Lý Tin simulation)"
       },
-      "url": "https://phet.colorado.edu/sims/html/capacitor-lab-basics/latest/capacitor-lab-basics_all.html?locale=en",
-      "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-      "kiem": "14/12/2026: mở bằng trình duyệt, trang tải được, tiêu đề “Capacitor Lab: Basics”",
+      "url": "../mo-phong/vl11-tu-dien.html",
+      "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+      "kiem": "20/12/2026: mở thử trên trang; Q = C·U, W = CU²/2; nối tiếp 2 μF và 3 μF cho 1,2 μF",
       "ds": [
        {
-        "vi": "Màn hình Capacitance: nối pin, đặt hiệu điện thế 1,5 V; bật đồng hồ đo điện dung (Capacitance) và điện tích trên bản (Plate Charge).",
-        "en": "Capacitance screen: connect the battery, set 1.5 V; turn on the Capacitance meter and Plate Charge."
+        "vi": "Chọn Một tụ C₁ = 2,0 μF. Đổi U = 2; 4; 6; 8 V, mỗi lần ghi Q và W.",
+        "en": "Choose C₁ only, 2.0 μF. Change U to 2, 4, 6, 8 V and record Q and W each time."
        },
        {
-        "vi": "Tăng hiệu điện thế của pin: Q tăng, C **không đổi** → C = Q/U là đặc trưng của tụ.",
-        "en": "Increase the battery voltage: Q increases, C **does not change** → C = Q/U belongs to the capacitor."
+        "vi": "Đặt C₂ = 3,0 μF, U = 6 V. Chọn nối tiếp, rồi song song: ghi C_b, Q, W.",
+        "en": "Set C₂ = 3.0 μF, U = 6 V. Choose series, then parallel: record C_b, Q and W."
        },
        {
-        "vi": "Kéo tăng diện tích bản (Plate Area): C tăng. Kéo tăng khoảng cách hai bản (Separation): C giảm.",
-        "en": "Increase the plate area: C increases. Increase the plate separation: C decreases."
-       },
-       {
-        "vi": "Tháo pin rồi nối bóng đèn (màn hình Light Bulb): tụ phóng điện, đèn sáng rồi tắt dần.",
-        "en": "Disconnect the battery and connect the bulb (Light Bulb screen): the capacitor discharges, the bulb lights and then fades."
+        "vi": "Ở cách nối tiếp, đọc hiệu điện thế trên từng tụ.",
+        "en": "In series, read the voltage across each capacitor."
        }
       ]
      }
@@ -2217,7 +2212,7 @@ window.BAI_GIANG = {
      "đồng hồ đo"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; cá nhân rồi trao đổi cặp — Slide thêm (14/12/2026): mô phỏng PhET Capacitor Lab: Basics – đúng gợi ý của trang tóm tắt và mục tiêu NLc của Phụ lục III (dùng phần mềm mô phỏng khảo sát sự thay đổi điện dung khi điều chỉnh cấu tạo tụ). SGK không có công thức điện dung tụ phẳng – chỉ dừng ở nhận xét định tính (S tăng → C tăng; d tăng → C giảm); học sinh khá có thể đọc giá trị trên đồng hồ đo. Có bản tiếng Việt (đổi locale=vi). Không có mạng: GV mô tả kết quả bằng bảng, hoặc bỏ slide này."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thẻ A, B, C, D; cá nhân rồi trao đổi cặp — Slide thêm (14/12/2026): mô phỏng PhET Capacitor Lab: Basics – đúng gợi ý của trang tóm tắt và mục tiêu NLc của Phụ lục III (dùng phần mềm mô phỏng khảo sát sự thay đổi điện dung khi điều chỉnh cấu tạo tụ). SGK không có công thức điện dung tụ phẳng – chỉ dừng ở nhận xét định tính (S tăng → C tăng; d tăng → C giảm); học sinh khá có thể đọc giá trị trên đồng hồ đo. Có bản tiếng Việt (đổi locale=vi). Không có mạng: GV mô tả kết quả bằng bảng, hoặc bỏ slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 7,

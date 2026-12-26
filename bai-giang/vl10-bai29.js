@@ -2501,29 +2501,24 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Phòng thí nghiệm va chạm – màn hình Explore 1D (PhET)",
-          "en": "Collision Lab – Explore 1D screen (PhET)"
+          "vi": "Va chạm trên đệm khí – bảo toàn động lượng (mô phỏng của Góc Lý Tin)",
+          "en": "Collisions on an air track – conservation of momentum (Góc Lý Tin simulation)"
          },
-         "url": "https://phet.colorado.edu/sims/html/collision-lab/latest/collision-lab_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "dai": "~4 phút",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Collision Lab”",
+         "url": "../mo-phong/vl10-va-cham.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "20/12/2026: mở thử trên trang; đệm khí không ma sát, đàn hồi (e = 1) và mềm (e = 0) khớp công thức bảo toàn động lượng",
          "ds": [
           {
-           "vi": "Chọn Explore 1D, bật Momentum, Values và Kinetic Energy. Bi 1: 1 kg, 3 m/s; bi 2: 2 kg, đứng yên (như bài toán slide 13).",
-           "en": "Choose Explore 1D. Turn on Momentum, Values and Kinetic Energy. Ball 1: 1 kg, 3 m/s; ball 2: 2 kg, at rest (as in the problem on slide 13)."
+           "vi": "Chọn Đàn hồi, m₁ = m₂ = 250 g, v₁ = 0,50 m/s. Cho chạy, ghi v₁', v₂'.",
+           "en": "Choose elastic, m₁ = m₂ = 250 g, v₁ = 0.50 m/s. Run and record v₁' and v₂'."
           },
           {
-           "vi": "Elasticity 100%: dự đoán v₁′ = −1 m/s, v₂′ = 2 m/s; tổng p = 3 kg·m/s, W_đ = 4,5 J không đổi. Bấm Play, đọc số liệu.",
-           "en": "Elasticity 100%: predict v₁′ = −1 m/s, v₂′ = 2 m/s; total p = 3 kg m/s and KE = 4.5 J stay the same. Press Play and read the values."
+           "vi": "Đổi m₂ = 500 g, rồi m₁ = 500 g, m₂ = 250 g. Ghi số đo.",
+           "en": "Change m₂ to 500 g, then m₁ = 500 g, m₂ = 250 g. Record."
           },
           {
-           "vi": "Bấm Restart, đặt Elasticity 0% (Stick): dự đoán v = 3/3 = 1 m/s; W_đ: 4,5 J → 1,5 J.",
-           "en": "Press Restart and set Elasticity to 0% (Stick): predict v = 3/3 = 1 m/s; KE: 4.5 J → 1.5 J."
-          },
-          {
-           "vi": "Kết luận: tổng động lượng luôn bảo toàn; động năng chỉ bảo toàn khi va chạm đàn hồi.",
-           "en": "Conclude: total momentum is always conserved; kinetic energy is conserved only in an elastic collision."
+           "vi": "Chọn Mềm và lặp lại ba lần đo trên.",
+           "en": "Choose inelastic and repeat the three trials."
           }
          ]
         }
@@ -2557,6 +2552,17 @@ window.BAI_GIANG = {
            "en": "Explain with m₁v₁ = m₁v₁′ + m₂v₂′ (elastic: they swap velocities) and v = m₁v₁/(m₁ + m₂) = v₁/2 (inelastic)."
           }
          ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Mục Thí nghiệm thật của Góc Lý Tin: Va chạm của hai xe lăn (thí nghiệm thật)",
+          "en": "Góc Lý Tin Real experiments: Collisions of two carts (a real demo)"
+         },
+         "url": "https://thayphongpq.github.io/#/thi-nghiem-thuc-te/jRliH0jVilM",
+         "nguon": "Trang Thí nghiệm thật của Góc Lý Tin",
+         "kiem": "26/12/2026: video jRliH0jVilM có trong thi-nghiem-thuc-te.js"
         }
        }
       ]
@@ -2630,8 +2636,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 17 (năng lực số 5.2.NC1b). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 12–13. Bản PhET có thể làm tròn số hiển thị đến 0,01.",
-   "them": true
+   "meo": "Slide thêm (13/12/2026), GV làm mẫu trên máy chiếu; nhóm học sinh tự khảo sát và nhập số liệu ở slide 17 (năng lực số 5.2.NC1b). Đã tính lại: đàn hồi 1·3 = 1·(−1) + 2·2 = 3; W_đ 4,5 = 0,5 + 4; mềm v = 3/3 = 1 m/s, W_đ sau ½·3·1² = 1,5 J. Cần mạng: mô phỏng PhET nhúng được trên slide (bản tiếng Anh); video bấm “▶ Mở ngay trên slide”. Không có mạng: dùng bảng ở slide 12–13. Bản PhET có thể làm tròn số hiển thị đến 0,01. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
