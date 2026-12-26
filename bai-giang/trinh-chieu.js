@@ -531,13 +531,17 @@
   }
   function donVi(e) { // mỗi ý là một nhóm phần tử (khối mã hai thứ tiếng tính là một ý)
     var ra = [];
-    thanCon(e).forEach(function (c) {
+    function xet(c) {
       if (c.classList.contains("an-trang")) return;
       if (c.classList.contains("ma-vi") && ra.length) { ra[ra.length - 1].push(c); return; }
       if (/^(UL|OL)$/.test(c.tagName)) Array.prototype.forEach.call(c.children, function (li) { ra.push([li]); });
       else if (c.classList.contains("ghi-nho") && c.querySelector("ul")) Array.prototype.forEach.call(c.querySelector("ul").children, function (li) { ra.push([li]); });
+      // Hai cột (hoặc một cột đã tách khi chia phần): hiện lần lượt từng ý trong cột, không hiện cả cột một lần
+      else if (c.classList.contains("cot")) Array.prototype.forEach.call(c.children, function (o) { Array.prototype.forEach.call(o.children, xet); });
+      else if (c.classList.contains("cot-don")) Array.prototype.forEach.call(c.children, xet);
       else ra.push([c]);
-    });
+    }
+    thanCon(e).forEach(xet);
     return ra;
   }
   function datMo(e, n) {
