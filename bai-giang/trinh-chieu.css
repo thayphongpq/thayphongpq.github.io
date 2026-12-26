@@ -420,4 +420,4 @@ body.chu-to .slide.py-ngang .py:not(.cot > * > .py) > .py__kq { grid-row: 4; }
 
 /* Kí hiệu vectơ: chữ + mũi tên vẽ phía trên (thay dấu kết hợp U+20D7 dễ hiện thành ô vuông) */
 .vec { position: relative; display: inline-block; }
-.vec::before { content: "\2192"; position: absolute; left: 50%; top: -.62em; transform: translateX(-50%); font-size: .62em; line-height: 1; font-style: normal; font-weight: 700; }
+.vec::before { content: "\2192"; position: absolute; left: 50%; top: -.5em; transform: translateX(-50%); font-size: .62em; line-height: 1; font-style: normal; font-weight: 700; }
