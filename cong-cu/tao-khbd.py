@@ -247,9 +247,9 @@ def tao(f):
 
     tieu_de(doc, 'III. PROCEDURES', 'TIẾN TRÌNH DẠY HỌC', 2)
     chu(doc.add_paragraph(), 'Suggested time allocation – Phân bổ thời gian gợi ý', dam=True)
-    bang(doc, ['Period – Tiết', 'Activity – Hoạt động', 'Slides', 'Time'], [[str(h.get('tiet') or ''), 'Activity %d. %s\n%s' % (n, h['ten']['en'], h['ten']['vi']), '%d–%d' % tuple(h['slide']), '%d min' % phut_hd(S, h)] for n, h in enumerate(K['hoatDong'], 1)], mau_cot0=False)
+    bang(doc, ['Period – Tiết', 'Activity – Hoạt động', 'Slides', 'Time'], [[str(h.get('tiet') or ''), (('' if h['ten']['en'].startswith('Activity ') else 'Activity %d. ' % n) + '%s\n%s' % (h['ten']['en'], h['ten']['vi'])), '%d–%d' % tuple(h['slide']), '%d min' % phut_hd(S, h)] for n, h in enumerate(K['hoatDong'], 1)], mau_cot0=False)
     for n, h in enumerate(K['hoatDong'], 1):
-        p = doc.add_heading(level=3); chu(p, 'Activity %d. %s' % (n, h['ten']['en']), XANH); chu(p, ' – ' + h['ten']['vi'])
+        p = doc.add_heading(level=3); chu(p, ('' if h['ten']['en'].startswith('Activity ') else 'Activity %d. ' % n) + h['ten']['en'], XANH); chu(p, ' – ' + h['ten']['vi'])
         chu(doc.add_paragraph(), ('Period %d · ' % h['tiet'] if h.get('tiet') else '') + 'Slides %d–%d · about %d min (kịch bản từng slide: Appendix 1)' % (h['slide'][0], h['slide'][1], phut_hd(S, h)), nghieng=True, co=11)
         for nhan, x in (('a. Objectives – Mục tiêu: ', h['mucTieu']), ('b. Content – Nội dung: ', h['noiDung'])) + ((('Teaching methods – Phương pháp, kĩ thuật dạy học: ', h['phuongPhap']),) if h.get('phuongPhap') else ()):
             p = doc.add_paragraph(); chu(p, nhan, dam=True); sn(p, x)
