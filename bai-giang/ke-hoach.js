@@ -22,12 +22,22 @@
   document.head.appendChild(sc);
 
   function tao(the, lop, chu) { var e = document.createElement(the); if (lop) e.className = lop; if (chu != null) e.textContent = chu; return e; }
+  // Vectơ viết bằng dấu kết hợp U+20D7 hay hiện thành ô vuông: vẽ mũi tên bằng CSS (.vec)
+  function themChu(cha, s) {
+    var re = /(\S)\u20D7/g, cuoi = 0, r;
+    while ((r = re.exec(s))) {
+      if (r.index > cuoi) cha.appendChild(document.createTextNode(s.slice(cuoi, r.index)));
+      cha.appendChild(tao("span", "vec", r[1])); cuoi = re.lastIndex;
+    }
+    if (cuoi < s.length) cha.appendChild(document.createTextNode(s.slice(cuoi)));
+    return cha;
+  }
   function chuGiau(chu, cha) {
     String(chu).split(/(`[^`]+`|\*\*[^*]+\*\*)/).forEach(function (m) {
       if (!m) return;
       if (m[0] === "`") cha.appendChild(tao("code", "", m.slice(1, -1)));
-      else if (m.slice(0, 2) === "**") cha.appendChild(tao("b", "", m.slice(2, -2)));
-      else cha.appendChild(document.createTextNode(m));
+      else if (m.slice(0, 2) === "**") themChu(cha.appendChild(tao("b")), m.slice(2, -2));
+      else themChu(cha, m);
     });
     return cha;
   }

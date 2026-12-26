@@ -57,3 +57,7 @@ body.ban-hs .loa { display: none; }
 body.chi-anh div.vi, body.chi-anh .noi .vi { color: transparent; }
 body.chi-anh div.vi:hover { color: #14263a; }
 @media print { body.chi-anh div.vi { color: #14263a; } }
+
+/* Kí hiệu vectơ: mũi tên vẽ phía trên chữ */
+.vec { position: relative; display: inline-block; }
+.vec::before { content: "\2192"; position: absolute; left: 50%; top: -.62em; transform: translateX(-50%); font-size: .62em; line-height: 1; font-style: normal; font-weight: 700; }

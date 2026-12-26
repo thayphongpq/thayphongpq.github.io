@@ -462,7 +462,7 @@ window.BAI_GIANG = {
     "tiet": 1,
     "phut": 20,
     "mucTieu": {
-     "vi": "Từ số liệu cho trước, rút ra được a ~ F (m không đổi) và a ~ 1/m (F không đổi).",
+     "vi": "Từ số liệu cho trước, rút ra được a tỉ lệ thuận với F (m không đổi) và a tỉ lệ nghịch với m (F không đổi).",
      "en": "From given data, find a ∝ F (constant m) and a ∝ 1/m (constant F)."
     },
     "noiDung": {
@@ -470,7 +470,7 @@ window.BAI_GIANG = {
      "en": "Air-track experiment (slide 14; the real video on slide 15 is optional), textbook Table 15.1 (slide 16). Q1: m = 0.5 kg, F doubled and tripled – how does a change, what does the a–F graph look like? Q2: F = 1 N, work out a·m in the three cases. T demonstrates with the site simulation (slide 17)."
     },
     "sanPham": {
-     "vi": "Câu 1: a tăng khoảng 2 lần, 2,85 lần; đồ thị gần đường thẳng qua gốc ⇒ a ~ F. Câu 2: a·m ≈ 0,99; 0,98; 1,00 ⇒ a ~ 1/m.",
+     "vi": "Câu 1: a tăng khoảng 2 lần, 2,85 lần; đồ thị gần đường thẳng qua gốc ⇒ a tỉ lệ thuận với F. Câu 2: a·m ≈ 0,99; 0,98; 1,00 ⇒ a tỉ lệ nghịch với m.",
      "en": "Q1: a increases about 2 and 2.85 times; the graph is nearly a straight line through the origin ⇒ a ∝ F. Q2: a·m ≈ 0.99, 0.98, 1.00 ⇒ a ∝ 1/m."
     },
     "phuongPhap": {
@@ -808,7 +808,7 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "**Năng lực**: làm thí nghiệm hoặc dùng số liệu cho trước để rút ra a ∼ F và a ∼ 1/m; giải bài toán động lực học cơ bản (mặt phẳng ngang, mặt phẳng nghiêng); bước đầu thiết kế phương án thí nghiệm kiểm chứng.",
+      "vi": "**Năng lực**: làm thí nghiệm hoặc dùng số liệu cho trước để rút ra a tỉ lệ thuận với F và tỉ lệ nghịch với m; giải bài toán động lực học cơ bản (mặt phẳng ngang, mặt phẳng nghiêng); bước đầu thiết kế phương án thí nghiệm kiểm chứng.",
       "en": "**Skills**: do an experiment or use given data to show a ∝ F and a ∝ 1/m; solve basic dynamics problems (horizontal surface, incline); start to design an experiment to test the law."
      }
     },
@@ -1709,12 +1709,12 @@ window.BAI_GIANG = {
           "en": "In class: Ss work on graph paper in groups. At home: type the table into a spreadsheet; column a: `=2*0.5/C2^2` **[1.3.NC1b]**."
          },
          {
-          "vi": "**Nhóm 1 + 3** (M + m = 0,5 kg): F/a = 1/1,99 ≈ 0,50; 2/4,03 ≈ 0,50; 3/5,67 ≈ 0,53 ≈ không đổi ⇒ **a ∼ F**.",
-          "en": "**Groups 1 + 3** (M + m = 0.5 kg): F/a = 1/1.99 ≈ 0.50; 2/4.03 ≈ 0.50; 3/5.67 ≈ 0.53 ≈ constant ⇒ **a ∝ F**."
+          "vi": "**Nhóm 1 + 3** (M + m = 0,5 kg): F/a = 1/1,99 ≈ 0,50; 2/4,03 ≈ 0,50; 3/5,67 ≈ 0,53 ≈ không đổi ⇒ **a tỉ lệ thuận với F**.",
+          "en": "**Groups 1 + 3** (M + m = 0.5 kg): F/a = 1/1.99 ≈ 0.50; 2/4.03 ≈ 0.50; 3/5.67 ≈ 0.53 ≈ constant ⇒ **a is directly proportional to F (a ∝ F)**."
          },
          {
-          "vi": "**Nhóm 2 + 4** (F = 1 N): a·(M + m) = 3,31·0,3 ≈ 0,99; 2,44·0,4 ≈ 0,98; 1,99·0,5 ≈ 1,00 ≈ 1 ⇒ **a ∼ 1/m**.",
-          "en": "**Groups 2 + 4** (F = 1 N): a(M + m) = 3.31 × 0.3 ≈ 0.99; 2.44 × 0.4 ≈ 0.98; 1.99 × 0.5 ≈ 1.00 ≈ 1 ⇒ **a ∝ 1/m**."
+          "vi": "**Nhóm 2 + 4** (F = 1 N): a·(M + m) = 3,31·0,3 ≈ 0,99; 2,44·0,4 ≈ 0,98; 1,99·0,5 ≈ 1,00 ≈ 1 ⇒ **a tỉ lệ nghịch với m**.",
+          "en": "**Groups 2 + 4** (F = 1 N): a(M + m) = 3.31 × 0.3 ≈ 0.99; 2.44 × 0.4 ≈ 0.98; 1.99 × 0.5 ≈ 1.00 ≈ 1 ⇒ **a is inversely proportional to m (a ∝ 1/m)**."
          }
         ]
        }
@@ -1901,8 +1901,8 @@ window.BAI_GIANG = {
        },
        {
         "p": {
-         "vi": "a⃗ ↑↑ F⃗ ; a ∼ F ; a ∼ 1/m",
-         "en": "a⃗ ↑↑ F⃗ ; a ∝ F ; a ∝ 1/m"
+         "vi": "a⃗ cùng hướng F⃗ · a tỉ lệ thuận với F · a tỉ lệ nghịch với m",
+         "en": "a⃗ in the direction of F⃗ · a ∝ F (directly proportional) · a ∝ 1/m (inversely proportional)"
         }
        }
       ]
@@ -1989,7 +1989,7 @@ window.BAI_GIANG = {
      "vectơ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan, mô hình hoá (đồ thị). · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Theo PowerPoint của thầy, slide “Nhận xét mối liên hệ về hướng và độ lớn của vectơ gia tốc so với lực tác dụng” (a⃗ ↑↑ F⃗ và a ~ F; a ~ 1/m) và “I. Định luật II Newton” (phát biểu, a⃗ = F⃗/m, suy ra F⃗ = m.a⃗; nhiều lực: F⃗ = F⃗₁ + F⃗₂ + F⃗₃ + …). Câu trắc nghiệm là “Câu 1” trong PowerPoint (đổi thứ tự phương án)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan, mô hình hoá (đồ thị). · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Theo PowerPoint của thầy, slide “Nhận xét mối liên hệ về hướng và độ lớn của vectơ gia tốc so với lực tác dụng” (a⃗ ↑↑ F⃗, a tỉ lệ thuận với F, tỉ lệ nghịch với m) và “I. Định luật II Newton” (phát biểu, a⃗ = F⃗/m, suy ra F⃗ = m.a⃗; nhiều lực: F⃗ = F⃗₁ + F⃗₂ + F⃗₃ + …). Câu trắc nghiệm là “Câu 1” trong PowerPoint (đổi thứ tự phương án)."
   },
   {
    "phut": 5,
@@ -3026,8 +3026,8 @@ window.BAI_GIANG = {
         ],
         "dung": 1,
         "dap": {
-         "vi": "a ∼ 1/m nên gia tốc giảm 2 lần.",
-         "en": "a ∝ 1/m, so the acceleration halves."
+         "vi": "Gia tốc tỉ lệ nghịch với khối lượng nên gia tốc giảm 2 lần.",
+         "en": "a is inversely proportional to m (a ∝ 1/m), so the acceleration halves."
         }
        },
        {
@@ -3424,8 +3424,8 @@ window.BAI_GIANG = {
     {
      "ghiNho": [
       {
-       "vi": "**Định luật 2 Newton:** a⃗ = F⃗ / m hay **F⃗ = m·a⃗**; a⃗ cùng hướng hợp lực F⃗; a ∼ F, a ∼ 1/m.",
-       "en": "**Newton's second law:** a⃗ = F⃗ / m or **F⃗ = m·a⃗**; a⃗ is in the direction of the net force; a ∝ F, a ∝ 1/m."
+       "vi": "**Định luật 2 Newton:** a⃗ = F⃗ / m hay **F⃗ = m·a⃗**; a⃗ cùng hướng hợp lực F⃗; a tỉ lệ thuận với F, tỉ lệ nghịch với m.",
+       "en": "**Newton's second law:** a⃗ = F⃗ / m or **F⃗ = m·a⃗**; a⃗ is in the direction of the net force; a is directly proportional to F and inversely proportional to m."
       },
       {
        "vi": "**1 N = 1 kg·m/s²** (đơn vị dẫn xuất từ kg, m, s).",
