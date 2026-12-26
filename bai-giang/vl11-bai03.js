@@ -2618,8 +2618,8 @@ window.BAI_GIANG = {
     "en": "Period 2 · Activity 2.2. Acceleration in simple harmonic motion"
    },
    "tieu": {
-    "vi": "Thí nghiệm ảo: quan sát vectơ vận tốc, gia tốc và đồ thị x, v, a của con lắc lò xo",
-    "en": "Virtual lab: watch the velocity and acceleration vectors and the x, v, a graphs of a spring pendulum"
+    "vi": "Thí nghiệm ảo: quan sát vectơ vận tốc, gia tốc và đồ thị x, v, a trong dao động điều hoà",
+    "en": "Virtual lab: watch the velocity and acceleration vectors and the x, v, a graphs in SHM"
    },
    "khoi": [
     {
@@ -2743,7 +2743,7 @@ window.BAI_GIANG = {
      "độ dời (li độ)"
     ]
    ],
-   "meo": "Slide thêm: góc thí nghiệm theo yêu cầu (mô phỏng miễn phí, không video bài giảng). Gắn năng lực số 1.1.NC1c (xử lí sự cố: quá nhanh, không thấy vectơ, mất mạng) và 1.1.NC1c (dùng thí nghiệm ảo minh hoạ a = −ω²x). Cần mạng: “▶ Mở ngay trên slide” với mô phỏng Góc Lý Tin, “↗ Mở tab mới” với Walter Fendt. Trang tóm tắt cũng gợi ý mô phỏng Góc Lý Tin masses-and-springs. Thiếu giờ: GV chiếu, chỉ dừng hai lần (ở biên và ở vị trí cân bằng). Không có mạng: dùng hình vectơ slide 12 và đồ thị slide 13. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide)."
+   "meo": "Slide thêm: góc thí nghiệm theo yêu cầu (mô phỏng miễn phí, không video bài giảng). Gắn năng lực số 1.1.NC1c (xử lí sự cố: quá nhanh, không thấy vectơ, mất mạng; dùng thí nghiệm ảo minh hoạ a = −ω²x). Cần mạng: “▶ Mở ngay trên slide” với mô phỏng Góc Lý Tin, “↗ Mở tab mới” với Walter Fendt. Thiếu giờ: GV chiếu, chỉ dừng hai lần (ở biên và ở vị trí cân bằng). Không có mạng: dùng hình vectơ slide 12 và đồ thị slide 13. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide)."
   },
   {
    "phut": 5,

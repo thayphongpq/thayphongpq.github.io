@@ -2335,7 +2335,7 @@ window.BAI_GIANG = {
      "gần như đều"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu – cả lớp cùng làm – HS tự làm — Slide thêm (14/12/2026): mô phỏng gợi ý trong trang tóm tắt bài 18 (charges-and-fields), gắn năng lực số 1.1.NC1a (dùng phần mềm mô phỏng làm giải pháp tính E) và 1.1.NC1a (tìm thiết bị thực tế). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Thiếu giờ: GV biểu diễn sẵn (đã xếp điện tích) trong 3 phút. Đơn vị E trong mô phỏng là V/m; giá trị phụ thuộc số điện tích – chỉ cần so sánh các điểm với nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): GV làm mẫu – cả lớp cùng làm – HS tự làm — Slide thêm (14/12/2026): mô phỏng gợi ý trong trang tóm tắt bài 18 (charges-and-fields), gắn năng lực số 1.1.NC1a (dùng phần mềm mô phỏng làm giải pháp tính E; tìm thiết bị thực tế). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Thiếu giờ: GV biểu diễn sẵn (đã xếp điện tích) trong 3 phút. Đơn vị E trong mô phỏng là V/m; giá trị phụ thuộc số điện tích – chỉ cần so sánh các điểm với nhau. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

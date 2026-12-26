@@ -3174,7 +3174,7 @@ window.BAI_GIANG = {
      "trôi chảy"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; chữa bài trên bảng — Hoạt động năng lực số/AI làm được cả khi không có mạng (bản in + máy tính cầm tay), theo giáo án: 1.1.NC1c (học sinh nhập đề vào chatbot, so sánh kết quả với nhóm, chỉ ra lỗi sai của AI) và 1.1.NC1c (vai trò AI/IoT trong BMS xe điện). Bước sai “I₂ = I₃ = 2 A” là lỗi có thật đã gặp trên một trang lời giải trên mạng. Lớp có mạng: nhóm tự nhập đề vào ChatGPT/Gemini/Copilot, so với bảng này; nếu AI giải đúng, yêu cầu AI giải thích vì sao I₂ + I₃ = I."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Cá nhân rồi trao đổi cặp; chữa bài trên bảng — Hoạt động năng lực số/AI làm được cả khi không có mạng (bản in + máy tính cầm tay), theo giáo án: 1.1.NC1c (học sinh nhập đề vào chatbot, so sánh kết quả với nhóm, chỉ ra lỗi sai của AI; vai trò AI/IoT trong BMS xe điện). Bước sai “I₂ = I₃ = 2 A” là lỗi có thật đã gặp trên một trang lời giải trên mạng. Lớp có mạng: nhóm tự nhập đề vào ChatGPT/Gemini/Copilot, so với bảng này; nếu AI giải đúng, yêu cầu AI giải thích vì sao I₂ + I₃ = I."
   },
   {
    "phut": 4,

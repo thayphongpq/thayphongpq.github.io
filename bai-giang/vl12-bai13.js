@@ -2274,7 +2274,7 @@ window.BAI_GIANG = {
      "quy luật"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Đáp ứng năng lực số 3.2.NC1a (tổ chức dữ liệu p, V, T trong bảng hệ thống) và 3.2.NC1a (Phụ lục I/III). Bảng mẫu dùng số liệu Vận dụng 4 (slide 16) – đã tính lại p₂ = 40 · 0,5 · 285/300 = 19 atm. Không có máy tính: kẻ bảng trên giấy."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): dạy học giải quyết vấn đề qua bài tập mẫu, dạy học hợp tác theo nhóm · Kĩ thuật: chia nhóm, đặt câu hỏi. — Đáp ứng năng lực số 3.2.NC1a (tổ chức dữ liệu p, V, T trong bảng hệ thống; Phụ lục I/III). Bảng mẫu dùng số liệu Vận dụng 4 (slide 16) – đã tính lại p₂ = 40 · 0,5 · 285/300 = 19 atm. Không có máy tính: kẻ bảng trên giấy."
   },
   {
    "phut": 6,

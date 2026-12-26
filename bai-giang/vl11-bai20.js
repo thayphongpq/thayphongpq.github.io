@@ -2209,7 +2209,7 @@ window.BAI_GIANG = {
      "số chỉ"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng Góc Lý Tin Charges and Fields – gắn năng lực số 1.1.NC1c (khai thác học liệu số) và 1.1.NC1c (ghi số đo vào bảng có cấu trúc), NLc (mô phỏng xuất điện thế từ dữ liệu điện tích, vị trí). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Điện thế quanh điện tích điểm (V = kQ/r) không bắt buộc trong bài – chỉ cần học sinh thấy V giảm khi ra xa điện tích dương. Thiếu giờ: GV biểu diễn bước 1–2 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (14/12/2026): mô phỏng Góc Lý Tin Charges and Fields – gắn năng lực số 1.1.NC1c (khai thác học liệu số; ghi số đo vào bảng có cấu trúc), NLc (mô phỏng xuất điện thế từ dữ liệu điện tích, vị trí). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”; có bản tiếng Việt: đổi locale=en thành locale=vi. Điện thế quanh điện tích điểm (V = kQ/r) không bắt buộc trong bài – chỉ cần học sinh thấy V giảm khi ra xa điện tích dương. Thiếu giờ: GV biểu diễn bước 1–2 (3 phút). — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

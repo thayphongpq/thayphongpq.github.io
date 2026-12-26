@@ -2465,7 +2465,7 @@ window.BAI_GIANG = {
      "mờ"
     ]
    ],
-   "meo": "Slide thêm (14/12/2026): mô phỏng Góc Lý Tin Charges and Fields – đúng gợi ý mô phỏng của trang tóm tắt (charges-and-fields). Gắn năng lực số 1.1.NC1c (dùng phần mềm mô phỏng hình dung điện trường) và 1.1.NC1c (lưu, đặt tên, so sánh ảnh điện phổ). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi. Số đo cảm biến của mô phỏng Góc Lý Tin có thể lệch chút do làm tròn. Thiếu giờ: GV chỉ biểu diễn bước 1 và 3 (3 phút); bước 4 (hai điện tích) dùng lại ở slide 19. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (14/12/2026): mô phỏng Góc Lý Tin Charges and Fields – đúng gợi ý mô phỏng của trang tóm tắt (charges-and-fields). Gắn năng lực số 1.1.NC1c (dùng phần mềm mô phỏng hình dung điện trường; lưu, đặt tên, so sánh ảnh điện phổ). Cần mạng: “▶ Mở ngay trên slide” hoặc “↗ Mở tab mới”. Có bản tiếng Việt: đổi locale=en thành locale=vi. Số đo cảm biến của mô phỏng Góc Lý Tin có thể lệch chút do làm tròn. Thiếu giờ: GV chỉ biểu diễn bước 1 và 3 (3 phút); bước 4 (hai điện tích) dùng lại ở slide 19. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,
