@@ -879,7 +879,7 @@ window.BAI_GIANG = {
      "lực"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Dự đoán – quan sát – giải thích; trao đổi cặp đôi — Bài 3 tiết (Phụ lục III: tuần 19–20, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Lực hút và lực đẩy giữa các điện tích, mô phỏng quả bóng bay (slide 1–10). Tiết 2: II. Định luật Coulomb, mô phỏng Coulomb, câu hỏi SGK, bài tập ví dụ (slide 11–17). Tiết 3: luyện tập, năng lực số/AI, trò chơi, vận dụng, củng cố (slide 18–27). Tên tệp PPT của thầy là “Lực tương tác giữa hai điện tích”; tên bài theo SGK là “giữa các điện tích”."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Dự đoán – quan sát – giải thích; trao đổi cặp đôi — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Tên tệp PPT của thầy là “Lực tương tác giữa hai điện tích”; tên bài theo SGK là “giữa các điện tích”."
   },
   {
    "phut": 2,

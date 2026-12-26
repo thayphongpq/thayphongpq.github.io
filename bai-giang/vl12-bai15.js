@@ -945,7 +945,7 @@ window.BAI_GIANG = {
      "dây dẫn mang dòng điện"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 2 tiết (Phụ lục III: tuần 20, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Thí nghiệm về lực từ, quy tắc bàn tay trái, II. Độ lớn cảm ứng từ – thí nghiệm (slide 4–12; slide 13 thí nghiệm – phần thêm). Tiết 2: F = BILsinα, đơn vị, ví dụ, III. Thực hành đo cảm ứng từ, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 14–26). SGK Bài 15 tr.61–64 (đã đối chiếu qua lời giải SGK). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, bài tập) và PPTVL 12 (trò chơi khởi động, phiếu học tập, bảng số liệu, 7 câu luyện tập)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 3 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). SGK Bài 15 tr.61–64 (đã đối chiếu qua lời giải SGK). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, thực hành, bài tập) và PPTVL 12 (trò chơi khởi động, phiếu học tập, bảng số liệu, 7 câu luyện tập)."
   },
   {
    "phut": 2,

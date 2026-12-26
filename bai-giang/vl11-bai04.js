@@ -962,7 +962,7 @@ window.BAI_GIANG = {
      "chế độ rad (máy tính)"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Hỏi – đáp nhanh — Bài 3 tiết (Phụ lục III: tuần 4, 5, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính). Gộp 2 tệp PowerPoint của thầy: Phần 1 (ôn tập lí thuyết bằng trò chơi 6 câu hỏi) và Phần 2 (khăn trải bàn PHT 1, 2; PHT 3 đồ thị; Blooket; luyện tập SGK; đồng hồ quả lắc). Tiết 1: slide 1–10 (mở đầu, ôn tập, công thức, Ví dụ 1, 2 SGK, đường tròn tìm φ). Tiết 2: slide 11–17 (khăn trải bàn PHT 1, 2; PHT 3; thí nghiệm; Bài 1, 2 SGK). Tiết 3: slide 18–27 (Bài 3, 4 SGK; đúng/sai; AI; đồng hồ quả lắc; củng cố). Chuẩn bị 6 tờ A0, giấy note, hộp thăm và quà nhỏ."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Hỏi – đáp nhanh — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Gộp 2 tệp PowerPoint của thầy: Phần 1 (ôn tập lí thuyết bằng trò chơi 6 câu hỏi) và Phần 2 (khăn trải bàn PHT 1, 2; PHT 3 đồ thị; Blooket; luyện tập SGK; đồng hồ quả lắc). Tiết 1: slide 1–10 (mở đầu, ôn tập, công thức, Ví dụ 1, 2 SGK, đường tròn tìm φ). Tiết 2: slide 11–17 (khăn trải bàn PHT 1, 2; PHT 3; thí nghiệm; Bài 1, 2 SGK). Tiết 3: slide 18–27 (Bài 3, 4 SGK; đúng/sai; AI; đồng hồ quả lắc; củng cố). Chuẩn bị 6 tờ A0, giấy note, hộp thăm và quà nhỏ."
   },
   {
    "phut": 2,

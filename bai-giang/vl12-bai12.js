@@ -971,7 +971,7 @@ window.BAI_GIANG = {
      "phân tử"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 3 tiết (Phụ lục III: tuần 15–16, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động (ô chữ là phần thêm), I. Áp suất khí theo mô hình động học phân tử (slide 2–10). Tiết 2: II. Quan hệ giữa động năng phân tử và nhiệt độ, thí nghiệm (slide 12, phần thêm), ví dụ, luyện tập (slide 14–19). Tiết 3: hoạt động năng lực số/AI, trò chơi, vận dụng, củng cố, tổng kết (slide 20–28). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập 1, 2; câu hỏi; trắc nghiệm) và PPTVL 12 (.ppt cũ – đã tự trích chữ: hoạt động 1–3, bình lập phương ABCD, bài tập vận dụng). Trang SGK đã đối chiếu: Bài 12 SGK tr.48–50 (câu hỏi mục I tr.49, mục II tr.50)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Bài soạn gộp hai bộ PowerPoint: KGV (phiếu học tập 1, 2; câu hỏi; trắc nghiệm) và PPTVL 12 (.ppt cũ – đã tự trích chữ: hoạt động 1–3, bình lập phương ABCD, bài tập vận dụng). Trang SGK đã đối chiếu: Bài 12 SGK tr.48–50 (câu hỏi mục I tr.49, mục II tr.50)."
   },
   {
    "phut": 2,

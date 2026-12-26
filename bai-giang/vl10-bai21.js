@@ -1094,7 +1094,7 @@ window.BAI_GIANG = {
      "vật rắn"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết (Phụ lục III: tuần 20). Tiết 1: từ vựng (slide 4), khởi động Archimedes, I. Moment lực (cánh tay đòn, búa nhổ đinh, M = F·d, thước OA), II. Quy tắc moment lực (thí nghiệm đĩa moment, mô phỏng PhET và video, bập bênh) (slide 1–13). Tiết 2: III. Ngẫu lực, IV. Điều kiện cân bằng tổng quát, xà ngang, hoạt động năng lực số và AI, trò chơi Fishing game, vận dụng, tổng kết (slide 14–23; slide 11, 13 và 22 là phần thêm). Tiến trình bám theo PowerPoint của thầy."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 3 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Tiến trình bám theo PowerPoint của thầy."
   },
   {
    "phut": 2,

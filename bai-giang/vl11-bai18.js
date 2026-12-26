@@ -1118,7 +1118,7 @@ window.BAI_GIANG = {
      "bản, tấm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Trả lời nhanh bằng thẻ A, B, C, D; nêu vấn đề — Bài 2 tiết (Phụ lục III: tuần 22, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác). Tiết 1: từ vựng, khởi động, I. Khái niệm, II. Điện trường giữa hai bản phẳng, bài tập ví dụ, ống tia X (slide 1–11). Tiết 2: thí nghiệm ảo, III. Tác dụng lên chuyển động của điện tích, IV. Ứng dụng, năng lực số/AI, luyện tập, củng cố (slide 12–24)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Trả lời nhanh bằng thẻ A, B, C, D; nêu vấn đề — Bài 4 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…)."
   },
   {
    "phut": 2,

@@ -987,7 +987,7 @@ window.BAI_GIANG = {
      "điện trường đều"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): So sánh tương tự; hỏi – đáp nhanh — Bài 3 tiết (Phụ lục III: tuần 23–24, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác). Tiết 1: từ vựng, khởi động, I. Công của lực điện, mô phỏng PhET (slide 1–10). Tiết 2: II. Thế năng của điện tích trong điện trường, bài tập ví dụ, trắc nghiệm nhanh (slide 11–15). Tiết 3: luyện tập, năng lực số/AI, trò chơi, vận dụng, củng cố (slide 16–26). Bài 19 trong SGK chỉ có 3 trang (tr.76–78), không có bài tập ví dụ – phần luyện tập lấy từ PPT của thầy và Worksheet 19."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): So sánh tương tự; hỏi – đáp nhanh — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Bài 19 trong SGK chỉ có 3 trang (tr.76–78), không có bài tập ví dụ – phần luyện tập lấy từ PPT của thầy và Worksheet 19."
   },
   {
    "phut": 2,

@@ -940,7 +940,7 @@ window.BAI_GIANG = {
      "chuyển động biến đổi"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 2 tiết (Phụ lục III: tuần 7). Tiết 1: khởi động (hộp quà ôn Bài 5), I. Chuyển động biến đổi, II. Gia tốc (Phiếu số 1, khái niệm, đơn vị, nhanh dần – chậm dần, Phiếu số 3) (slide 1–11). Tiết 2: hoạt động năng lực số (số liệu cảm biến, bảng tính nhóm), tích hợp AI (xe thông minh), luyện tập Phiếu số 4, hộp quà, vận dụng, củng cố (slide 12–22; slide 12 là góc thí nghiệm, phần thêm). Slide bóng đập tường và Đúng/Sai là phần thêm. Tiến trình bám theo PowerPoint của thầy (I. Chuyển động biến đổi – II. Gia tốc – III. Luyện tập, vận dụng)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 1 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Slide bóng đập tường và Đúng/Sai là phần thêm. Tiến trình bám theo PowerPoint của thầy (I. Chuyển động biến đổi – II. Gia tốc – III. Luyện tập, vận dụng)."
   },
   {
    "phut": 2,

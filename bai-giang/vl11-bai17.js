@@ -1145,7 +1145,7 @@ window.BAI_GIANG = {
      "đường sức"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Dự đoán – quan sát – giải thích — Bài 3 tiết (Phụ lục III: tuần 20–21, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác). Tiết 1: từ vựng, khởi động, I. Khái niệm điện trường, II. Cường độ điện trường – định nghĩa, vectơ E⃗ (slide 1–10). Tiết 2: điện trường của điện tích điểm, vẽ vectơ, mô phỏng PhET, nguyên lí chồng chất, luyện tập câu 1 (slide 11–16). Tiết 3: luyện tập câu 2, III. Điện phổ – đường sức điện, năng lực số/AI, trò chơi, vận dụng, củng cố (slide 17–28). PowerPoint của thầy (90 MB) không đọc được bằng công cụ Drive – bài giảng soạn theo SGK, thầy đối chiếu PPT của mình."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Dự đoán – quan sát – giải thích — Bài 4 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). PowerPoint của thầy (90 MB) không đọc được bằng công cụ Drive – bài giảng soạn theo SGK, thầy đối chiếu PPT của mình."
   },
   {
    "phut": 2,

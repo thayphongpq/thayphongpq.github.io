@@ -1023,7 +1023,7 @@ window.BAI_GIANG = {
      "năng lượng liên kết"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 3 tiết (Phụ lục III: tuần 29, 30; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Phản ứng hạt nhân (thí nghiệm, phân loại, định luật bảo toàn), II.1 Lực hạt nhân – năng lượng liên kết riêng, mô phỏng dựng hạt nhân – phần thêm (slide 1–10; slide 4 là bảng từ vựng theo tài liệu tập huấn). Tiết 2: II.2 Độ hụt khối, II.3 E = mc², ví dụ, năng lượng phản ứng, hoạt động bảng tính (slide 11–15). Tiết 3: III. Phân hạch, IV. Tổng hợp hạt nhân, hoạt động mô phỏng/AI, luyện tập, vận dụng, củng cố, tổng kết; video phản ứng dây chuyền – phần thêm ở slide 17 (slide 16–27). Hai bộ PowerPoint (KGV, PPTVL 12) của bài này là cùng một tệp → dùng phiếu học tập, trò chơi của tệp đó."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 4 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Hai bộ PowerPoint (KGV, PPTVL 12) của bài này là cùng một tệp → dùng phiếu học tập, trò chơi của tệp đó."
   },
   {
    "phut": 2,

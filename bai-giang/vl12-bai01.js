@@ -967,7 +967,7 @@ window.BAI_GIANG = {
      "sự chuyển thể"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 2 tiết (Phụ lục III: tuần 1, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, I. Mô hình động học phân tử, II. Cấu trúc chất rắn, lỏng, khí (slide 4–14, gồm slide Từ vựng 4 và slide thí nghiệm 12). Tiết 2: III. Sự chuyển thể, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố (slide 15–29). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, trò chơi) và PPTVL 12 (bảng so sánh, chất rắn kết tinh – vô định hình, câu hỏi trắc nghiệm)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 1 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK, trò chơi) và PPTVL 12 (bảng so sánh, chất rắn kết tinh – vô định hình, câu hỏi trắc nghiệm)."
   },
   {
    "phut": 2,

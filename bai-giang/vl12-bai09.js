@@ -974,7 +974,7 @@ window.BAI_GIANG = {
      "xi lanh, ống tiêm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 3 tiết (Phụ lục III: tuần 11–12, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I. Thông số trạng thái, II.1 Quá trình đẳng nhiệt, II.2 dụng cụ và cách tiến hành thí nghiệm (slide 4–10). Tiết 2: xử lí Bảng 9.1, các nhóm làm thí nghiệm theo phiếu học tập, II.3 Định luật Boyle, đường đẳng nhiệt, ví dụ (slide 11–16, trong đó slide 13 là góc thí nghiệm thêm). Tiết 3: năng lực số/AI, luyện tập, vận dụng, củng cố (slide 17–26). Bài soạn gộp hai bộ PowerPoint: KGV (câu hỏi SGK có trả lời, phiếu học tập, bài tập SGK) và PPTVL 12 (bảng đơn vị, Bảng 9.1 có số liệu, trắc nghiệm, trả lời ngắn)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Bài soạn gộp hai bộ PowerPoint: KGV (câu hỏi SGK có trả lời, phiếu học tập, bài tập SGK) và PPTVL 12 (bảng đơn vị, Bảng 9.1 có số liệu, trắc nghiệm, trả lời ngắn)."
   },
   {
    "phut": 2,

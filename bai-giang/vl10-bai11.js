@@ -1017,7 +1017,7 @@ window.BAI_GIANG = {
      "phòng thí nghiệm"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 1 tiết (Phụ lục III: tuần 9, phòng thực hành). Gợi ý phân bố 45 phút: mục tiêu, từ vựng, khởi động, phương án, dụng cụ, các bước (khoảng 19 phút, slide 2–9, trong đó 4 phút cho bảng từ vựng ở slide 4; slide 10 video là phần thêm, chiếu nếu có mạng); các nhóm đo và ghi số liệu (10 phút, slide 11); xử lí số liệu, sai số, đồ thị, bảng tính, sự cố kĩ thuật, AI, đánh giá (khoảng 15 phút, slide 12–18); giao báo cáo (slide 22). Trò chơi slide 19–21 là phần thêm, dùng khi còn giờ hoặc ở tiết ôn tập. Nên chia nhóm và kiểm tra bộ dụng cụ trước giờ học. Tiến trình bám theo PowerPoint của thầy (Dụng cụ – Phương án – Tiến hành – Bảng số liệu – Đồ thị s theo t²)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…)."
   },
   {
    "phut": 1,

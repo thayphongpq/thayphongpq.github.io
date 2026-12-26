@@ -984,7 +984,7 @@ window.BAI_GIANG = {
      "hợp lực"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 1 tiết (Phụ lục III: tuần 12). Phân bố 45 phút: mục tiêu, từ vựng, khởi động, lực là vectơ (slide 2–6, 10 phút, trong đó 4 phút cho bảng từ vựng ở slide 4); I. Tổng hợp lực (slide 7–8, 8 phút); II. Cân bằng lực, điều kiện cân bằng (slide 9–10, 8 phút); III. Phân tích lực (slide 12–13, 7 phút); năng lực số, AI (slide 14–15, 5 phút); trò chơi Tảng băng trôi (slide 16, 4 phút); tổng kết (slide 21, 3 phút). Slide 11 (thí nghiệm: mô phỏng PhET + video, 6 phút) và slide 20–19 là phần thêm (vận dụng xe sa lầy, hộp quà, đúng sai, ghép thẻ); nếu dùng slide 11 thì rút gọn phần mô phỏng ở slide 14 – dùng ở tiết bài tập hoặc giao về nhà. Tiến trình bám theo PowerPoint của thầy."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…)."
   },
   {
    "phut": 1,

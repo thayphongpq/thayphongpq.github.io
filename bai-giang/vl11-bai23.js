@@ -1166,7 +1166,7 @@ window.BAI_GIANG = {
      "thiết bị"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đặt vấn đề từ thực tế — Bài 2 tiết (PPCT: tuần 29, tiết 57–58). Tiết 1: từ vựng, khởi động, I. Điện trở (thí nghiệm, định nghĩa, đường đặc trưng I – U), II. Định luật Ohm (slide 1–11, 43 phút). Tiết 2: III. Nguyên nhân gây ra điện trở, ảnh hưởng của nhiệt độ; năng lực số/AI; luyện tập; vận dụng; củng cố (slide 13–24, 45 phút). Slide 17 (thí nghiệm ảo, video) và 19 (Worksheet 23) là phần thêm. Tiến trình bám giáo án tích hợp AI – năng lực số của thầy."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đặt vấn đề từ thực tế — Bài 4 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Slide 17 (thí nghiệm ảo, video) và 19 (Worksheet 23) là phần thêm. Tiến trình bám giáo án tích hợp AI – năng lực số của thầy."
   },
   {
    "phut": 2,

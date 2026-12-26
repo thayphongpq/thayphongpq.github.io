@@ -893,7 +893,7 @@ window.BAI_GIANG = {
      "lực"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết (Phụ lục III: tuần 12, 13). Tiết 1: từ vựng (slide 4, bảng từ Lesson 9 của tài liệu Bộ GD&ĐT), khởi động (tàu Voyager), I. Lực và chuyển động (Aristotle, thí nghiệm Galilei; slide 8 thí nghiệm mô phỏng/video là phần thêm), II. Định luật 1 Newton và ý nghĩa, ví dụ lực cân bằng (slide 1–11). Tiết 2: III. Quán tính (khái niệm, thí nghiệm xe lăn, hành khách trên xe, khối lượng và mức quán tính), ứng dụng, an toàn giao thông, hoạt động năng lực số/AI, trò chơi, củng cố (slide 12–24). PowerPoint 83 MB trong danh sách chưa đọc được; tiến trình theo tệp “Bai 14 - Dinh luat I Newton.pptx” của thầy và SGK."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 1 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). PowerPoint 83 MB trong danh sách chưa đọc được; tiến trình theo tệp “Bai 14 - Dinh luat I Newton.pptx” của thầy và SGK."
   },
   {
    "phut": 2,

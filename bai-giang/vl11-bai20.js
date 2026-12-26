@@ -991,7 +991,7 @@ window.BAI_GIANG = {
      "điện áp, hiệu điện thế"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đặt vấn đề từ thực tế; hỏi – đáp — Bài 2 tiết (Phụ lục III: tuần 24–25, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác). Tiết 1: từ vựng, khởi động, I. Điện thế, hiệu điện thế, ví dụ, mô phỏng PhET Charges and Fields (slide 1–12). Tiết 2: luyện tập nhanh, II. Liên hệ giữa điện thế và cường độ điện trường, bài tập ví dụ, năng lực số/AI, trò chơi, vận dụng, củng cố (slide 9–24). Giáo án mẫu của tài liệu tập huấn dạy bài này trong 1 tiết (Warm-up 5', điện thế 15', liên hệ E – V 15', vận dụng 10') – lớp chuyên sâu có thể rút gọn theo giáo án đó."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đặt vấn đề từ thực tế; hỏi – đáp — Bài 3 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Giáo án mẫu của tài liệu tập huấn dạy bài này trong 1 tiết (Warm-up 5', điện thế 15', liên hệ E – V 15', vận dụng 10') – lớp chuyên sâu có thể rút gọn theo giáo án đó."
   },
   {
    "phut": 2,

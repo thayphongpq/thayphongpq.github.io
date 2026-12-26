@@ -948,7 +948,7 @@ window.BAI_GIANG = {
      "bảng tính"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Hỏi – đáp nhanh — Bài 3 tiết (Phụ lục III: tuần 15, 16, dạy tại lớp học; thiết bị: kế hoạch bài dạy, bảng phấn, ti vi, máy tính, thiết bị hỗ trợ khác). Theo PPT của thầy: trò “Tìm ngôi sao may mắn” → I. Các ví dụ (Ví dụ 1–4) → II. Bài tập luyện tập (Bài 1–3 SGK) → III. Luyện tập trắc nghiệm → IV. Bài tập về nhà. Tiết 1: slide 1–10 (mở đầu, ôn tập, kiến thức cần nhớ, Ví dụ 1–3). Tiết 2: slide 11–16 (Ví dụ 4, mô phỏng, Bài 1–3 SGK, bảng tính dữ liệu đồ thị). Tiết 3: slide 17–24 (trắc nghiệm, đúng/sai, AI, dây đàn, củng cố). PPT chia 4 nhóm – giữ 4 nhóm."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Hỏi – đáp nhanh — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Theo PPT của thầy: trò “Tìm ngôi sao may mắn” → I. Các ví dụ (Ví dụ 1–4) → II. Bài tập luyện tập (Bài 1–3 SGK) → III. Luyện tập trắc nghiệm → IV. Bài tập về nhà. Tiết 1: slide 1–10 (mở đầu, ôn tập, kiến thức cần nhớ, Ví dụ 1–3). Tiết 2: slide 11–16 (Ví dụ 4, mô phỏng, Bài 1–3 SGK, bảng tính dữ liệu đồ thị). Tiết 3: slide 17–24 (trắc nghiệm, đúng/sai, AI, dây đàn, củng cố). PPT chia 4 nhóm – giữ 4 nhóm."
   },
   {
    "phut": 2,

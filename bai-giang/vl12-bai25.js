@@ -984,7 +984,7 @@ window.BAI_GIANG = {
      "ôn tập"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 2 tiết (Phụ lục III: tuần 33–34, tại lớp học; ti vi, máy tính, bảng phấn). Tiết 1 (slide 1–13): khởi động, hệ thống hoá, lưu ý, 3 bài tập ví dụ, dạng độ hụt khối – năng lượng liên kết – năng lượng phản ứng, bảng phân hạch/nhiệt hạch. Tiết 2 (slide 14–26): Phiếu học tập 1–3 (6 bài vận dụng SGK tr.121–122), thí nghiệm mô phỏng/video (slide 15), trắc nghiệm, vận dụng số và AI, củng cố, tổng kết. Slide 15 và 21 là phần thêm. SGK Vật lí 12 Bài 25 tr.119–122."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 3 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…)."
   },
   {
    "phut": 2,

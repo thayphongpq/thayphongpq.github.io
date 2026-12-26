@@ -935,7 +935,7 @@ window.BAI_GIANG = {
      "lực nâng"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết (Phụ lục III: tuần 17). Tiết 1: từ vựng (slide 4, theo tài liệu tập huấn), khởi động (tờ giấy), I. Lực cản của chất lưu – hình dạng, tốc độ, vận tốc giới hạn; thí nghiệm rơi các vật hình dạng khác nhau; mô phỏng dòng chảy; bài tập nhảy dù; slide thí nghiệm thêm (mô phỏng PhET, video BBC) (slide 1–13). Tiết 2: II. Lực nâng – cánh máy bay, lực đẩy Ác-si-mét, phân biệt hai loại lực; bài tập; dự án STEM trực tuyến; AI trong thiết kế khí động học; trò chơi; củng cố (slide 14–24). Nếu thiếu giờ ở tiết 1: slide 10 (thí nghiệm thêm) chỉ chiếu đoạn video, bài nhảy dù (slide 13) giao về nhà. Không có PowerPoint trong thư mục LÝ 10 – tham khảo bộ “Bai 19 - Lực cản và lực nâng.pptx” trên Drive của thầy và SGK."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 1 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Nếu thiếu giờ ở tiết 1: slide 10 (thí nghiệm thêm) chỉ chiếu đoạn video, bài nhảy dù (slide 13) giao về nhà. Không có PowerPoint trong thư mục LÝ 10 – tham khảo bộ “Bai 19 - Lực cản và lực nâng.pptx” trên Drive của thầy và SGK."
   },
   {
    "phut": 2,

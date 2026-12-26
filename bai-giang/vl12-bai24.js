@@ -1019,7 +1019,7 @@ window.BAI_GIANG = {
      "y học hạt nhân"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ, KWL. — Bài 2 tiết (Phụ lục III: tuần 32–33, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, tổ chức “Trạm dừng thú vị”, I. Nhà máy điện hạt nhân (có slide thí nghiệm 9), II. Y học hạt nhân (slide 1–12). Tiết 2: đánh giá y học hạt nhân, III. Ứng dụng phóng xạ trong công nghệ sinh học và bảo quản thực phẩm, thách thức, hoạt động năng lực số và AI, luyện tập, vận dụng, củng cố (slide 13–24). SGK Vật lí 12 Bài 24 tr.114–118. Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ, KWL. — Bài 3 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). SGK Vật lí 12 Bài 24 tr.114–118. Hai bộ PowerPoint của thầy (KGV và PPTVL 12) là cùng một bản."
   },
   {
    "phut": 2,

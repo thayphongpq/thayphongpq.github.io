@@ -927,7 +927,7 @@ window.BAI_GIANG = {
      "nhiệt độ tuyệt đối"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 3 tiết (Phụ lục III: tuần 12–13, dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: từ vựng, khởi động, I.1 Quá trình đẳng áp, I.2 Nghiên cứu của Charles, I.3 Định luật Charles (slide 4–15). Tiết 2: đường đẳng áp và độ không tuyệt đối, II. Thí nghiệm minh hoạ, góc thí nghiệm mô phỏng – video, III. Bài tập ví dụ (slide 16–11). Tiết 3: IV. Định luật gần đúng, năng lực số/AI, luyện tập, vận dụng, củng cố (slide 17–26). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK có trả lời, trò chơi “Về đích”, bài vận dụng) và PPTVL 12 (lời giải cách vẽ đồ thị, bảng kết quả thí nghiệm, trắc nghiệm)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Bài soạn gộp hai bộ PowerPoint: KGV (hoạt động SGK có trả lời, trò chơi “Về đích”, bài vận dụng) và PPTVL 12 (lời giải cách vẽ đồ thị, bảng kết quả thí nghiệm, trắc nghiệm)."
   },
   {
    "phut": 2,

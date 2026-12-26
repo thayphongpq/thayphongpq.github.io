@@ -16,7 +16,7 @@
    - KGV câu 4 (máy biến áp có các chốt m, n, p, q) mất hình → bỏ. KGV câu 5 tính lại: N₁ = 1 170 vòng (khớp đáp án B).
    - Phụ lục ghi “nhận thức tầm quan trọng của quy tắc an toàn khi sử dụng dòng điện xoay chiều” (nội dung SGK ở Bài 17, mục IV) → nhắc lại
      ngắn ở 1 slide gắn với bếp từ, sạc không dây (theo phụ lục). Dòng điện Foucault, bếp từ, phanh điện từ: theo phụ lục và PPTVL 12.
-   - Bài 1 tiết nên phần trò chơi ô chữ, hộp quà được rút gọn; luyện tập thêm giao về nhà.
+   - Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…).
    - Bỏ tên/số điện thoại tác giả, quảng cáo bản quyền trong các tệp PowerPoint; không dùng video (KGV, PPTVL dùng video ghi ta điện).
    QUY ƯỚC DỮ LIỆU (như bài mẫu vl12-bai01.js): giang = [câu tiếng Anh, nghĩa]; hoiGV = [câu hỏi, nghĩa, gợi ý trả lời];
    lenh = câu lệnh lớp học; tu = [thuật ngữ, IPA Anh–Anh, nghĩa]; meo = gợi ý dạy học; them: true = phần thêm ngoài kế hoạch.
@@ -848,7 +848,7 @@ window.BAI_GIANG = {
      "bếp từ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 1 tiết (Phụ lục III: tuần 24, lớp học; thiết bị: ti vi, máy tính). Phân bố 45 phút: mục tiêu, từ vựng, khởi động (8 phút) · I. Máy biến áp, sạc không dây (13 phút) · II. Đàn ghi ta điện (4 phút) · III. Dòng điện Foucault, an toàn (6 phút) · năng lực số/AI (3 phút) · luyện tập, vận dụng, củng cố, tổng kết (11 phút); slide 6 (ô chữ, 3 phút) và slide 12 (góc thí nghiệm, 6 phút) là phần thêm. Bài gộp hai bộ PowerPoint: KGV (PHT 1–3, luyện tập, vận dụng phanh điện từ) và PPTVL 12 (sạc không dây, một số ứng dụng, ô chữ FARADAY)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi, suy nghĩ – cặp đôi – chia sẻ. — Bài 2 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…)."
   },
   {
    "phut": 1,

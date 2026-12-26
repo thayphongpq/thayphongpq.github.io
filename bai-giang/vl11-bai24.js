@@ -1128,7 +1128,7 @@ window.BAI_GIANG = {
      "dòng điện"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thí nghiệm nhỏ, đặt vấn đề — Bài 2 tiết (PPCT của trường: tuần 30, tiết 59–60; cột năng lực số của PPCT để trống – năng lực số lấy theo giáo án AI của thầy). Tiết 1: từ vựng, khởi động, I. Nguồn điện. Suất điện động (slide 1–10). Tiết 2: II. Điện trở trong, định luật Ohm toàn mạch, đoản mạch, bài tập, AI, luyện tập, vận dụng, củng cố (slide 11–25). Slide 16 (thí nghiệm) và 20 (đúng/sai) là phần thêm."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thí nghiệm nhỏ, đặt vấn đề — Bài 4 tiết theo KHBD của tổ; tiết và hoạt động của từng slide ghi ở dòng đầu slide (Tiết k · HĐ…). Slide 16 (thí nghiệm) và 20 (đúng/sai) là phần thêm."
   },
   {
    "phut": 2,
