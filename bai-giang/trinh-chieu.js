@@ -61,11 +61,13 @@
   }
   // Kí hiệu vectơ viết bằng dấu kết hợp U+20D7 (a⃗, F⃗₁): nhiều phông (Segoe UI, Arial) hiện thành ô vuông,
   // nên tách chữ cái đứng trước thành <span class="vec"> và vẽ mũi tên phía trên bằng CSS.
+  // Bài Vật lí: chỉ số viết kiểu F_ms, v_0, a_x (1–3 kí tự sau dấu _) hiện thành chỉ số dưới.
+  var CHI_SO = /^vl/.test(BG.ma || "");
   function themChu(cha, s) {
-    var re = /(\S)\u20D7/g, cuoi = 0, r;
+    var re = CHI_SO ? /(\S)\u20D7|(?<=[A-Za-z0-9\u0370-\u03FF\u20D7])_([A-Za-z0-9]{1,3})(?![A-Za-z0-9_])/g : /(\S)\u20D7/g, cuoi = 0, r;
     while ((r = re.exec(s))) {
       if (r.index > cuoi) cha.appendChild(document.createTextNode(s.slice(cuoi, r.index)));
-      cha.appendChild(tao("span", "vec", r[1])); cuoi = re.lastIndex;
+      cha.appendChild(r[1] != null ? tao("span", "vec", r[1]) : tao("sub", "", r[2])); cuoi = re.lastIndex;
     }
     if (cuoi < s.length) cha.appendChild(document.createTextNode(s.slice(cuoi)));
     return cha;
