@@ -52,11 +52,22 @@
       var re = /(^|[^\w*])\*\*(?=\S)([^*\n]*?\S)\*\*(?![\w*])/g, cuoi = 0, r;
       while ((r = re.exec(m))) {
         var dau = r.index + r[1].length;
-        if (dau > cuoi) cha.appendChild(document.createTextNode(m.slice(cuoi, dau)));
-        cha.appendChild(tao("b", "", r[2])); cuoi = re.lastIndex;
+        if (dau > cuoi) themChu(cha, m.slice(cuoi, dau));
+        themChu(cha.appendChild(tao("b")), r[2]); cuoi = re.lastIndex;
       }
-      if (cuoi < m.length) cha.appendChild(document.createTextNode(m.slice(cuoi)));
+      if (cuoi < m.length) themChu(cha, m.slice(cuoi));
     });
+    return cha;
+  }
+  // Kí hiệu vectơ viết bằng dấu kết hợp U+20D7 (a⃗, F⃗₁): nhiều phông (Segoe UI, Arial) hiện thành ô vuông,
+  // nên tách chữ cái đứng trước thành <span class="vec"> và vẽ mũi tên phía trên bằng CSS.
+  function themChu(cha, s) {
+    var re = /(\S)\u20D7/g, cuoi = 0, r;
+    while ((r = re.exec(s))) {
+      if (r.index > cuoi) cha.appendChild(document.createTextNode(s.slice(cuoi, r.index)));
+      cha.appendChild(tao("span", "vec", r[1])); cuoi = re.lastIndex;
+    }
+    if (cuoi < s.length) cha.appendChild(document.createTextNode(s.slice(cuoi)));
     return cha;
   }
   // Cặp song ngữ {vi, en} (hoặc chuỗi dùng chung) -> phần tử có .vi và .en

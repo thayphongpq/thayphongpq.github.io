@@ -32,6 +32,8 @@
    phương pháp, kĩ thuật dạy học từng hoạt động; năng lực số theo Phụ lục I bản sửa: 1.3.NC1b (bảng tính, làm ở nhà);
    slide 17 dùng mô phỏng của trang (mo-phong/vl10-newton-2.html); slide video có liên kết sang mục Thí nghiệm thật. */
 window.BAI_GIANG = {
+ "chuTo": true,
+ "hienTungPhan": true,
  "ma": "vl10-bai15",
  "tomTat": "../#/bai/bai-15-dinh-luat-2-newton",
  "tieuDe": {
