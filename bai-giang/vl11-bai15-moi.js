@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "The school resonance tube kit (tube with piston, loudspeaker, signal generator) or a plastic pipe in a bucket of water with a tuning fork."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1301,7 +1301,7 @@ window.BAI_GIANG = {
        "en": "Speed of sound with a resonance tube (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-toc-do-am.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; 25 °C, 500 Hz cho cộng hưởng ở l₁ ≈ 16,1 cm, l₂ ≈ 50,7 cm",
       "ds": [
        {

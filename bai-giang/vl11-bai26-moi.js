@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A new and a used 1.5 V cell, a variable resistor, a protective resistor, a multimeter, a switch and wires."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1296,7 +1296,7 @@ window.BAI_GIANG = {
        "en": "Measuring e.m.f. and internal resistance (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-nguon-dien.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; pin 1, R = 10 Ω cho I ≈ 0,105 A, U ≈ 1,47 V",
       "ds": [
        {

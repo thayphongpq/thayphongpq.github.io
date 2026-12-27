@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "Balloons, a wool cloth or dry hair, bits of paper; two balloons hung on threads."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1254,7 +1254,7 @@ window.BAI_GIANG = {
        "en": "Coulomb's law (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-coulomb.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; F = k|q₁q₂|/(εr²) với k = 9·10⁹, q₁ = 2 μC, q₂ = −3 μC, r = 10 cm cho 5,4 N",
       "ds": [
        {

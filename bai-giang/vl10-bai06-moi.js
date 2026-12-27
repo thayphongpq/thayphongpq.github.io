@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "The school kit: a sloping track, a steel ball, two light gates, a digital timer and a vernier caliper."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1324,7 +1324,7 @@ window.BAI_GIANG = {
        "en": "Measuring speed with light gates (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl10-do-toc-do.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; α = 10°, xA = 0,20 m, xB = 0,60 m cho t_AB ≈ 0,420 s",
       "ds": [
        {

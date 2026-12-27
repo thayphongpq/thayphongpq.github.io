@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A bar magnet, a few plotting compasses, iron filings, a clear plastic sheet; a straight copper wire and a coil, a cell or DC supply, a switch."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1324,7 +1324,7 @@ window.BAI_GIANG = {
        "en": "Magnetic fields of a magnet, a straight wire and a solenoid (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl12-tu-truong.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "22/12/2026: chạy thử; I = 5 A, r = 2 cm cho 50 μT, kim chỉ lên trên, khớp B = 2·10⁻⁷I/r và quy tắc nắm tay phải",
       "ds": [
        {

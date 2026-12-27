@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A sloping board and a marble to compare with gravitational potential energy; 1.5 V and 9 V batteries showing their voltage."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1250,7 +1250,7 @@ window.BAI_GIANG = {
        "en": "Electric potential energy and potential (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-dien-the.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; U = 100 V, x_M = 2 cm, x_N = 8 cm, q = 2 µC cho A_MN = 120 µJ",
       "ds": [
        {

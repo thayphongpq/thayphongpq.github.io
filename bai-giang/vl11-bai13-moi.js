@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A long elastic cord or thin rope tied at one end; a phone with a tone-generator app (if available)."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1264,7 +1264,7 @@ window.BAI_GIANG = {
        "en": "Standing waves on a string (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-song-dung.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; dây L = 1,0 m, μ = 4 g/m, v = √(mg/μ): m = 100 g cho f₁ ≈ 7,8 Hz",
       "ds": [
        {

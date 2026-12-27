@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "Two identical sheets of paper (one screwed up), a clear bottle of cooking oil or washing-up liquid and a marble."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1315,7 +1315,7 @@ window.BAI_GIANG = {
        "en": "Drag in fluids (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl10-luc-can.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; glixerin, bi thép r = 5 mm cho Δt_AB ≈ 1,65 s",
       "ds": [
        {

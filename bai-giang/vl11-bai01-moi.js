@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A mass on a spring or rubber band; a torch to cast a shadow on the wall (to show the projection)."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1314,7 +1314,7 @@ window.BAI_GIANG = {
        "en": "SHM – the projection of circular motion (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-dao-dong-dieu-hoa.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; x = A·cos(2πt/T + φ): A = 6 cm, T = 2 s, φ = 0 cho x(0,5 s) = 0, x(1 s) = −6 cm",
       "ds": [
        {
@@ -1330,8 +1330,8 @@ window.BAI_GIANG = {
         "en": "Change φ, A and T and watch the graph change."
        },
        {
-        "vi": "Bấm trò Đồ thị bí ẩn: tìm A, T, φ rồi bấm Kiểm tra.",
-        "en": "Start the mystery-graph game: find A, T and φ, then press Check."
+        "vi": "Bấm Bắt đầu thử thách: tìm A, T, φ của đồ thị bí ẩn rồi bấm Kiểm tra.",
+        "en": "Press Start challenge: find A, T and φ of the mystery graph, then press Check."
        }
       ]
      }

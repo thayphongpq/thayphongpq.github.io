@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "100 coins (or dice) and a box to model decay: shake, remove the heads."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1305,12 +1305,12 @@ window.BAI_GIANG = {
        "en": "Radioactivity – random decay (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl12-phong-xa.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; mỗi hạt nhân phân rã với xác suất 1 − e^(−λΔt), số hạt còn lại bám sát N₀·2^(−t/T)",
       "ds": [
        {
-        "vi": "Chọn I-131, N₀ = 2500. Bấm chạy, đọc N sau mỗi chu kì bán rã (8, 16, 24 ngày).",
-        "en": "Choose I-131, N₀ = 2500. Run it and read N after each half-life (8, 16, 24 days)."
+        "vi": "Chọn I-131, N₀ = 2500. Bấm Bắt đầu, đọc N sau mỗi chu kì bán rã (8, 16, 24 ngày).",
+        "en": "Choose I-131, N₀ = 2500. Press Start and read N after each half-life (8, 16, 24 days)."
        },
        {
         "vi": "Chạy lại với N₀ = 100: N có bám sát đường lí thuyết như khi N₀ = 2500 không?",

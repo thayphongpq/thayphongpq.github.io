@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A battery, a small bulb, an ammeter (or multimeter), wires and a switch."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1284,7 +1284,7 @@ window.BAI_GIANG = {
        "en": "Electric current – drift speed (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-cuong-do-dong-dien.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; dây đồng, I = 2 A, S = 1 mm² cho v ≈ 0,147 mm/s",
       "ds": [
        {

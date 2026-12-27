@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "Three spring balances (or three rubber bands), a small ring and a protractor."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1317,7 +1317,7 @@ window.BAI_GIANG = {
        "en": "Adding forces (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl10-tong-hop-luc.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; F₁ = 3 N, F₂ = 4 N, α = 90° cho hợp lực 5 N",
       "ds": [
        {

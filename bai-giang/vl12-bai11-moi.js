@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "An empty capped plastic bottle, bowls of hot water and ice water."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1299,12 +1299,12 @@ window.BAI_GIANG = {
        "en": "The ideal gas equation of state (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl12-phuong-trinh-trang-thai.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; p = nRT/V với nR = 0,01 J/K: 30 cm³, 27 °C cho 1,00·10⁵ Pa",
       "ds": [
        {
-        "vi": "Đặt lần lượt năm trạng thái (V; t): (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Mỗi lần đọc áp kế và bấm Ghi số đo.",
-        "en": "Set five states (V; t) in turn: (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Read the gauge and press Record reading each time."
+        "vi": "Đặt lần lượt năm trạng thái (V; t): (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Mỗi lần đọc áp kế và bấm Ghi trạng thái.",
+        "en": "Set five states (V; t) in turn: (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Read the gauge and press Record state each time."
        },
        {
         "vi": "Quan sát chuyển động phân tử khi nhiệt độ tăng.",

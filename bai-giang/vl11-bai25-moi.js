@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A few appliances with power labels (kettle, bulb, charger) and an old electricity bill."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1264,7 +1264,7 @@ window.BAI_GIANG = {
        "en": "Electrical energy and power – a kettle (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-cong-suat-dien.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; U = 220 V, R = 48,4 Ω, m = 1 kg cho P = 1000 W, đun 25 → 100 °C mất 350 s",
       "ds": [
        {

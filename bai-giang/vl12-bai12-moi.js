@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A clear plastic box with a lid and a handful of small beans or foam beads (shake hard to model molecules hitting the walls)."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1299,7 +1299,7 @@ window.BAI_GIANG = {
        "en": "Gas pressure in the kinetic model (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl12-ap-suat-khi.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; 0,1 mol N₂, 300 K, 2,5 L cho p ≈ 99 700 Pa, v_rms ≈ 517 m/s",
       "ds": [
        {

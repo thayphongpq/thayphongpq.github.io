@@ -1335,7 +1335,7 @@ window.BAI_GIANG = {
         "en": "Keep I = 2 A and change θ to 90°, 60°, 30° and 0°; record."
        },
        {
-        "vi": "Bấm Đổi chiều dòng điện: lực đổi chiều thế nào?",
+        "vi": "Bật Đổi chiều dòng điện: lực đổi chiều thế nào?",
         "en": "Tick Reverse the current: how does the force change?"
        },
        {

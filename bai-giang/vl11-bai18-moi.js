@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A plastic ruler, a dry cloth or dry hair, a tap running a thin stream."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1259,7 +1259,7 @@ window.BAI_GIANG = {
        "en": "Uniform field – an electron between two plates (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-dien-truong-deu.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; U = 100 V, d = 2 cm, v₀ = 3·10⁷ m/s cho E = 5000 V/m, y ≈ 3,13 mm",
       "ds": [
        {

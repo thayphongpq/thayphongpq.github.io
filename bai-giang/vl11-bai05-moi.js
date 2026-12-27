@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A spring (or rubber band) with a small mass and a ruler."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1288,7 +1288,7 @@ window.BAI_GIANG = {
        "en": "Energy in SHM (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl11-nang-luong-dao-dong.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; k = 40 N/m, m = 0,4 kg, A = 5 cm cho W = 50 mJ",
       "ds": [
        {

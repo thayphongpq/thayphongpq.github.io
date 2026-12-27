@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "A set of dominoes laid out as a branching tree to show a chain reaction."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1312,7 +1312,7 @@ window.BAI_GIANG = {
        "en": "Nuclear binding energy (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl12-nang-luong-lien-ket.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "20/12/2026: mở thử trên trang; ⁴He cho Δm ≈ 0,0304 u, W ≈ 28,3 MeV, W/A ≈ 7,07 MeV",
       "ds": [
        {

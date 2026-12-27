@@ -21,7 +21,7 @@ window.BAI_GIANG = {
      "en": "The friction kit (a wooden block with different faces, a spring balance, a track); or a pencil case, a ruler and a book as a slope."
     },
     {
-     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (có nút Xem 2D cho máy yếu).",
+     "vi": "Máy tính, ti vi hoặc máy chiếu, loa; mạng Internet để mở video và mô phỏng của trang (chạy nhẹ cả trên máy yếu).",
      "en": "Computer, TV or projector, speakers; Internet for the videos and the site's simulation (with a 2D view button for slow machines)."
     }
    ],
@@ -1340,7 +1340,7 @@ window.BAI_GIANG = {
        "en": "Friction – a block on a slope (Góc Lý Tin simulation)"
       },
       "url": "../mo-phong/vl10-ma-sat.html",
-      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy cả khi máy yếu (nút Xem 2D)",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
       "kiem": "19/12/2026: mở thử trên trang; a = g(sinα − μcosα) với μ gỗ 0,32, nhôm 0,21, nhựa 0,16; dưới góc giới hạn khối gỗ đứng yên",
       "ds": [
        {
