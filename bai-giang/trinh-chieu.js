@@ -255,12 +255,13 @@
     if (NHUNG_OK.test(nhung) || MP_TRANG.test(nhung)) {
       var b = nut("▶ Mở ngay trên slide", "Nhúng vào slide (cần mạng)");
       b.addEventListener("click", function () {
-        var cu = o.querySelector("iframe");
+        // Slide dài bị chia phần thì hộp thí nghiệm gốc được tách thành các mảnh: gắn khung vào mảnh đang chứa nút
+        var hop = b.closest(".thi-nghiem") || o, cu = hop.querySelector("iframe");
         if (cu) { cu.remove(); b.textContent = "▶ Mở ngay trên slide"; return; }
         var f = tao("iframe"); f.src = nhung; f.loading = "lazy"; f.title = boDau(chuEn(t.ten));
         f.setAttribute("allow", "fullscreen; autoplay; encrypted-media; picture-in-picture"); f.setAttribute("allowfullscreen", "");
         f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
-        o.appendChild(f); b.textContent = "✖ Đóng";
+        hop.appendChild(f); b.textContent = "✖ Đóng"; if (f.scrollIntoView) f.scrollIntoView({ block: "nearest" });
       });
       hang.appendChild(b);
     }
