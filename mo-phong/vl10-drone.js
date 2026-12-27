@@ -150,11 +150,11 @@
       const yen = s.y >= 5 && s.y <= 15 && Math.abs(s.vy) < 0.1 && Math.abs(L.ay) < 0.05;
       treoGiu = yen ? treoGiu + h : 0;
       if (yen) $("thong-bao").innerHTML = sp("Đang giữ: " + MP.so(treoGiu, 1) + " / 3 s", "Holding: " + MP.so(treoGiu, 1) + " / 3 s");
-      if (treoGiu >= 3) { xong = true; $("thong-bao").innerHTML = sp("Đạt! Drone treo lơ lửng ở " + MP.so(s.y, 1) + " m với T = " + MP.so(T(), 2) + " N, gần bằng P = " + MP.so(L.P, 2) + " N.", "Done! The drone hovers at " + MP.so(s.y, 1) + " m with T = " + MP.so(T(), 2) + " N, close to P = " + MP.so(L.P, 2) + " N."); }
+      if (treoGiu >= 3) { xong = true; chay = false; nutChay(); $("thong-bao").innerHTML = sp("Đạt! Drone treo lơ lửng ở " + MP.so(s.y, 1) + " m với T = " + MP.so(T(), 2) + " N, gần bằng P = " + MP.so(L.P, 2) + " N.", "Done! The drone hovers at " + MP.so(s.y, 1) + " m with T = " + MP.so(T(), 2) + " N, close to P = " + MP.so(L.P, 2) + " N."); }
     }
     if (thu === "ngang") {
       if (Math.abs(s.y - 10) > 1) { xong = true; chay = false; nutChay(); $("thong-bao").innerHTML = sp("Chưa đạt: độ cao lệch quá 1 m (h = " + MP.so(s.y, 1) + " m). Bấm Làm lại để thử lại.", "Not yet: the height moved more than 1 m (h = " + MP.so(s.y, 1) + " m). Press Reset to try again."); }
-      else if (s.x - x0 >= 20) { xong = true; $("thong-bao").innerHTML = sp("Đạt! Bay ngang 20 m mất " + MP.so(t, 1) + " s. Kiểm tra: T·cosα = " + MP.so(L.Ty, 2) + " N so với P = " + MP.so(L.P, 2) + " N.", "Done! 20 m sideways in " + MP.so(t, 1) + " s. Check: T·cosα = " + MP.so(L.Ty, 2) + " N against P = " + MP.so(L.P, 2) + " N."); }
+      else if (s.x - x0 >= 20) { xong = true; chay = false; nutChay(); $("thong-bao").innerHTML = sp("Đạt! Bay ngang 20 m mất " + MP.so(t, 1) + " s. Kiểm tra: T·cosα = " + MP.so(L.Ty, 2) + " N so với P = " + MP.so(L.P, 2) + " N.", "Done! 20 m sideways in " + MP.so(t, 1) + " s. Check: T·cosα = " + MP.so(L.Ty, 2) + " N against P = " + MP.so(L.P, 2) + " N."); }
     }
   }
   function vong(now) {
@@ -162,9 +162,9 @@
     const h = Math.min(0.05, (now - (truoc || now)) / 1000); truoc = now;
     const r = D.buoc(s, dk(), h); s = r.s; t += h;
     if (r.cham != null && r.cham > 0.02) {
-      ghiCham = sp("Chạm đất với tốc độ " + MP.so(r.cham, 2) + " m/s.", "Touched down at " + MP.so(r.cham, 2) + " m/s.");
+      ghiCham = sp("Chạm đất với tốc độ " + MP.so(r.cham, 2) + " m/s." + (r.cham > 3 ? " Drone thật sẽ hỏng khi va mạnh như vậy." : ""), "Touched down at " + MP.so(r.cham, 2) + " m/s." + (r.cham > 3 ? " A real drone would break in a crash like that." : ""));
       if (thu === "ha" && !xong) {
-        xong = true;
+        xong = true; chay = false; nutChay();
         $("thong-bao").innerHTML = r.cham < 1 ? sp("Đạt! Hạ cánh êm, chạm đất " + MP.so(r.cham, 2) + " m/s.", "Done! Soft landing at " + MP.so(r.cham, 2) + " m/s.")
           : sp("Chưa đạt: chạm đất " + MP.so(r.cham, 2) + " m/s, quá 1 m/s. Gợi ý: tăng lực đẩy lớn hơn P sớm hơn để có gia tốc hướng lên mà hãm.", "Not yet: touchdown at " + MP.so(r.cham, 2) + " m/s, over 1 m/s. Hint: raise the thrust above P earlier so the upward acceleration can brake the fall.");
       }
