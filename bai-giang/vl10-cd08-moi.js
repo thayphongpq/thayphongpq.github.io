@@ -373,7 +373,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      20,
-     24
+     25
     ],
     "tiet": 4,
     "mucTieu": {
@@ -2169,6 +2169,46 @@ window.BAI_GIANG = {
      "Mang phiếu ghi từ khoá tới tiết sau."
     ]
    ]
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Nhiệt điện than và thuỷ điện là hai nguồn điện chính; phân biệt công suất đặt (MW) và sản lượng (kW.h).",
+       "en": "Coal and hydro are the two main sources; tell installed capacity (MW) from output (kW.h)."
+      },
+      {
+       "vi": "Hiệu suất nhiệt điện than chỉ khoảng 33% đến 45%; tiết kiệm điện là giảm than đốt và khí thải.",
+       "en": "Coal plants are only about 33% to 45% efficient; saving electricity cuts coal burned and emissions."
+      },
+      {
+       "vi": "Mọi nguồn năng lượng đều có tác động đến môi trường, mức độ khác nhau; năng lượng đắt hoặc thiếu ổn định làm kinh tế thiệt hại.",
+       "en": "Every energy source affects the environment to some degree; costly or unstable energy harms the economy."
+      },
+      {
+       "vi": "Đốt nhiên liệu hoá thạch góp phần làm khí hậu nóng lên; chọn nguồn năng lượng cần xét nhiều tiêu chí.",
+       "en": "Burning fossil fuels warms the climate; choosing an energy source needs many criteria."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 3,

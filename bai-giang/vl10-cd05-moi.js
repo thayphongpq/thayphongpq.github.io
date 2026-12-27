@@ -373,7 +373,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      18,
-     21
+     22
     ],
     "tiet": 4,
     "mucTieu": {
@@ -1933,6 +1933,46 @@ window.BAI_GIANG = {
      "Nếu được, các em quan sát Mặt Trăng năm tối."
     ]
    ]
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Mô hình nhật tâm: Mặt Trời ở trung tâm, các hành tinh quay cùng chiều, gần cùng một mặt phẳng.",
+       "en": "The heliocentric model: the Sun at the centre, planets orbit the same way, almost in one plane."
+      },
+      {
+       "vi": "Mặt Trời: trong ngày đi từ đông sang tây; trong năm dịch từ tây sang đông trên nền trời sao khoảng 1° mỗi ngày.",
+       "en": "The Sun: east to west each day; west to east against the stars by about 1° a day over the year."
+      },
+      {
+       "vi": "Mặt Trăng: pha do vị trí tương đối của ba thiên thể; dịch khoảng 13° mỗi ngày về phía đông, mọc muộn khoảng 50 phút.",
+       "en": "The Moon: phases come from the positions of the three bodies; it moves about 13° east a day and rises about 50 minutes later."
+      },
+      {
+       "vi": "Kim Tinh, Thuỷ Tinh luôn ở gần Mặt Trời (sao Hôm, sao Mai) vì quỹ đạo nằm trong quỹ đạo Trái Đất.",
+       "en": "Venus and Mercury stay near the Sun (evening and morning star) because their orbits lie inside Earth's."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 4,

@@ -373,7 +373,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      21,
-     25
+     26
     ],
     "tiet": 4,
     "mucTieu": {
@@ -2050,6 +2050,46 @@ window.BAI_GIANG = {
      "Chia sẻ báo cáo với cả lớp."
     ]
    ]
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Hoá thạch cạn dần; tái tạo (mặt trời, gió, nước, sinh khối, địa nhiệt, sóng, thuỷ triều) được bù đắp liên tục.",
+       "en": "Fossil fuels run out; renewables (sun, wind, water, biomass, geothermal, waves, tides) are replaced all the time."
+      },
+      {
+       "vi": "Tái tạo giúp giảm phát thải, tăng an ninh năng lượng nhưng không ổn định, cần lưu trữ.",
+       "en": "Renewables cut emissions and improve energy security but are variable and need storage."
+      },
+      {
+       "vi": "Pin mặt trời biến ánh sáng thành điện, bộ thu nhiệt biến ánh sáng thành nhiệt; công suất gió tỉ lệ với lập phương tốc độ gió.",
+       "en": "Solar cells turn light into electricity, collectors turn it into heat; wind power is proportional to the cube of wind speed."
+      },
+      {
+       "vi": "Mỗi công nghệ hợp với điều kiện từng nơi; biết ước lượng số tấm pin cần dùng cho một nhu cầu điện.",
+       "en": "Each technology suits local conditions; estimate how many panels a given electricity need requires."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 3,

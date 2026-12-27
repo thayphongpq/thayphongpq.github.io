@@ -458,7 +458,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      16,
-     19
+     20
     ],
     "tiet": 2,
     "mucTieu": {
@@ -1522,6 +1522,12 @@ window.BAI_GIANG = {
        "en": "According to the topic book, research on heat conduction, radiation and expansion was the basis for the steam engine."
       }
      }
+    },
+    {
+     "p": {
+      "vi": "Theo SGV: máy phát điện đầu tiên là đĩa Faraday (1831); động cơ đốt trong do Étienne Lenoir chế tạo khoảng năm 1860.",
+      "en": "From the teacher's book: the first generator was Faraday's disc (1831); Étienne Lenoir built an internal combustion engine around 1860."
+     }
     }
    ],
    "giang": [
@@ -1582,6 +1588,12 @@ window.BAI_GIANG = {
        "en": "Newtonian mechanics unified motion on Earth and in the sky, combined experiment with mathematics, became the model for other branches of physics and the basis of engineering."
       }
      ]
+    },
+    {
+     "p": {
+      "vi": "Theo SGV: viên đạn của Newton bay quanh Trái Đất khi đạt tốc độ vũ trụ cấp 1 khoảng 7,9 km/s; cấp 2 khoảng 11,2 km/s thì thoát khỏi Trái Đất; cấp 3 khoảng 16,7 km/s thì thoát khỏi hệ Mặt Trời.",
+      "en": "From the teacher's book: Newton's cannonball orbits Earth at the first cosmic speed, about 7.9 km/s; at about 11.2 km/s it escapes Earth; at about 16.7 km/s it leaves the Solar System."
+     }
     }
    ],
    "giang": [
@@ -2199,6 +2211,46 @@ window.BAI_GIANG = {
     ]
    ],
    "meo": "Không yêu cầu HS mua thiết bị hay tạo tài khoản. Che tên HS khi chiếu sản phẩm; không nhập họ tên, trường lớp vào công cụ trực tuyến."
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Vật lí thực nghiệm (từ Galileo): giả thuyết → thí nghiệm, đo đạc → kết luận thành định luật.",
+       "en": "Experimental physics (from Galileo): hypothesis → experiment and measurement → a law."
+      },
+      {
+       "vi": "Cơ học Newton thống nhất chuyển động trên Trái Đất và trên bầu trời, dự đoán được, là khuôn mẫu cho các ngành khác.",
+       "en": "Newton's mechanics unites motion on Earth and in the sky, makes predictions and is a model for other branches."
+      },
+      {
+       "vi": "Vật lí cổ điển: cơ học, nhiệt học, điện từ học, quang học, âm học; đúng với vật lớn, chuyển động chậm so với ánh sáng.",
+       "en": "Classical physics: mechanics, heat, electromagnetism, optics, acoustics; valid for large, slow objects."
+      },
+      {
+       "vi": "Khủng hoảng cuối thế kỉ XIX → thuyết lượng tử (1900) và thuyết tương đối (1905) mở đầu vật lí hiện đại.",
+       "en": "The late-19th-century crisis → quantum theory (1900) and relativity (1905) began modern physics."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 4,

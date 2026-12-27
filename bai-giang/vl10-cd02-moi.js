@@ -594,7 +594,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      21,
-     24
+     25
     ],
     "tiet": 4,
     "mucTieu": {
@@ -2670,6 +2670,46 @@ window.BAI_GIANG = {
      "Đổi phiếu với bạn: một điểm tốt, một điểm cần sửa."
     ]
    ]
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Mỗi lĩnh vực được tìm hiểu qua ba câu hỏi: đối tượng, mô hình lí thuyết, phương pháp thực nghiệm.",
+       "en": "Each field is studied through three questions: its object, its theoretical models, its experimental methods."
+      },
+      {
+       "vi": "Nguyên tử, hạt nhân, hạt cơ bản: máy gia tốc, máy dò; lượng tử, chất rắn: mức năng lượng, chip, LED.",
+       "en": "Atoms, nuclei, particles: accelerators and detectors; quantum and solid-state physics: energy levels, chips, LEDs."
+      },
+      {
+       "vi": "Thiên văn, vũ trụ: quan sát ánh sáng và sóng từ xa; y sinh, quang học: nhìn vào cơ thể không cần mổ.",
+       "en": "Astronomy and cosmology: observing light and waves from far away; biomedical physics and optics: seeing inside the body without surgery."
+      },
+      {
+       "vi": "Lí thuyết vật lí cải thiện công nghệ cũ, mở ra công nghệ mới; công nghệ mới lại giúp nghiên cứu vật lí.",
+       "en": "Physics theory improves old technology and opens new ones; new technology in turn helps physics research."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 4,

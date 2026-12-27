@@ -378,7 +378,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      16,
-     19
+     20
     ],
     "tiet": 3,
     "mucTieu": {
@@ -1755,6 +1755,46 @@ window.BAI_GIANG = {
     ]
    ],
    "meo": "Việc quan sát ngoài trời là tự nguyện, không tính điểm. Dặn theo dõi hình dạng Mặt Trăng trong tuần cho Bài 5."
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Ban ngày: la bàn, Mặt Trời, bóng cọc; không nhìn thẳng vào Mặt Trời.",
+       "en": "By day: compass, the Sun, a stick's shadow; never look straight at the Sun."
+      },
+      {
+       "vi": "Ban đêm: bầu trời sao quay quanh điểm gần sao Bắc Cực, khoảng 15° mỗi giờ.",
+       "en": "At night: the sky turns about a point near Polaris, about 15° an hour."
+      },
+      {
+       "vi": "Gấu Lớn (kéo dài Merak – Dubhe khoảng 5 lần) và Thiên Hậu (chữ W) dẫn đến sao Bắc Cực ở cuối cán Gấu Nhỏ.",
+       "en": "The Great Bear (extend Merak–Dubhe about 5 times) and Cassiopeia (the W) lead to Polaris at the end of the Little Bear's handle."
+      },
+      {
+       "vi": "Hướng bắc: hạ thẳng từ sao Bắc Cực xuống chân trời; độ cao sao Bắc Cực xấp xỉ vĩ độ (Phú Quốc khoảng 10°).",
+       "en": "North: drop straight down from Polaris to the horizon; Polaris's altitude ≈ latitude (about 10° at Phu Quoc)."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 4,

@@ -373,7 +373,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      20,
-     22
+     23
     ],
     "tiet": 3,
     "mucTieu": {
@@ -1992,6 +1992,46 @@ window.BAI_GIANG = {
      "Mang bảng nguồn tới tiết sau."
     ]
    ]
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Môi trường có giới hạn chịu đựng; phát triển bền vững kết hợp kinh tế – xã hội – môi trường.",
+       "en": "The environment has limits; sustainable development joins economy, society and environment."
+      },
+      {
+       "vi": "Bảo vệ môi trường nằm trong chiến lược của các quốc gia; Việt Nam cam kết phát thải ròng bằng 0 vào năm 2050.",
+       "en": "Environmental protection is part of national strategies; Viet Nam aims for net zero by 2050."
+      },
+      {
+       "vi": "Việc nhỏ của nhiều người cộng lại thành thay đổi lớn.",
+       "en": "Small actions by many people add up to big change."
+      },
+      {
+       "vi": "Kế hoạch hành động tốt: mục tiêu có con số, việc làm được, có người phụ trách, có cách kiểm tra.",
+       "en": "A good action plan: a measurable goal, doable tasks, a person in charge and a way to check."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 3,

@@ -373,7 +373,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      19,
-     24
+     25
     ],
     "tiet": 4,
     "mucTieu": {
@@ -2106,6 +2106,46 @@ window.BAI_GIANG = {
      "Mang bảng nguồn tới tiết sau."
     ]
    ]
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Nhiên liệu hoá thạch thải CO₂, CO, SO₂, NOₓ, bụi mịn; mưa axit có pH dưới 5,6 do SO₂ và NOₓ.",
+       "en": "Fossil fuels release CO₂, CO, SO₂, NOₓ and fine dust; acid rain (pH below 5.6) comes from SO₂ and NOₓ."
+      },
+      {
+       "vi": "Điện hạt nhân không thải CO₂ khi vận hành nhưng có chất thải phóng xạ tồn tại rất lâu.",
+       "en": "Nuclear power emits no CO₂ while running but leaves long-lived radioactive waste."
+      },
+      {
+       "vi": "Tầng ozone cản tia tử ngoại, đang phục hồi nhờ Nghị định thư Montreal (1987).",
+       "en": "The ozone layer blocks UV light and is recovering thanks to the Montreal Protocol (1987)."
+      },
+      {
+       "vi": "Con người làm tăng khí nhà kính gây biến đổi khí hậu; ứng phó bằng giảm phát thải và thích ứng.",
+       "en": "Human greenhouse gases drive climate change; we respond by cutting emissions and adapting."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 3,

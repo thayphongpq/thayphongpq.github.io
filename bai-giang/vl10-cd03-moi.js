@@ -486,7 +486,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      20,
-     23
+     24
     ],
     "tiet": 4,
     "mucTieu": {
@@ -1276,6 +1276,12 @@ window.BAI_GIANG = {
         "en": "Open it and watch the chain reaction and how the reactor's power is controlled."
        }
       ]
+     }
+    },
+    {
+     "p": {
+      "vi": "Theo SGV: \"dao mổ gamma\" chiếu nhiều chùm tia gamma nhỏ hội tụ vào khối u trong não; mỗi chùm yếu nên ít hại mô lành, chỗ hội tụ đủ mạnh để diệt tế bào bệnh.",
+      "en": "From the teacher's book: the \"gamma knife\" aims many thin gamma beams at a brain tumour; each beam is weak, so healthy tissue is spared, but where they meet the dose kills the diseased cells."
      }
     }
    ],
@@ -2228,6 +2234,46 @@ window.BAI_GIANG = {
     ]
    ],
    "meo": "Hạn nộp: trước tiết đầu của Chuyên đề 2. Câu hỏi nghề nghiệp không có đáp án đúng hay sai."
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Cơ khí, tự động hoá: lực, moment, công suất, cảm biến; điện tử, truyền thông: bán dẫn, sóng vô tuyến, cáp quang.",
+       "en": "Engineering and automation: force, moment, power, sensors; electronics and communication: semiconductors, radio waves, optical fibre."
+      },
+      {
+       "vi": "Y học: siêu âm, tia X, MRI, laser; khí tượng, nghề biển: radar, vệ tinh, máy dò siêu âm.",
+       "en": "Medicine: ultrasound, X-rays, MRI, lasers; weather and sea jobs: radar, satellites, sonar."
+      },
+      {
+       "vi": "Nông, lâm nghiệp: cảm biến, tưới nhỏ giọt, chiếu xạ, ảnh vệ tinh; quân sự, hạt nhân, tài chính cũng dùng vật lí.",
+       "en": "Farming and forestry: sensors, drip irrigation, irradiation, satellite images; the military, nuclear industry and finance also use physics."
+      },
+      {
+       "vi": "Vật lí cho cả kiến thức lẫn cách làm việc: lập mô hình, đo đạc, xử lí số liệu.",
+       "en": "Physics gives both knowledge and a way of working: modelling, measuring, handling data."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 4,

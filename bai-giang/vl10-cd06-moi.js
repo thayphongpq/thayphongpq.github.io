@@ -373,7 +373,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      19,
-     21
+     22
     ],
     "tiet": 3,
     "mucTieu": {
@@ -1988,6 +1988,46 @@ window.BAI_GIANG = {
      "Nếu được, các em phỏng vấn người làm nghề biển."
     ]
    ]
+  },
+  {
+   "phut": 3,
+   "hd": {
+    "vi": "Tổng kết · Summary",
+    "en": "Summary"
+   },
+   "tieu": {
+    "vi": "Tổng kết bài",
+    "en": "Lesson summary"
+   },
+   "khoi": [
+    {
+     "ghiNho": [
+      {
+       "vi": "Nhật thực: Mặt Trăng ở giữa, lúc trăng mới; chỉ quan sát qua kính lọc chuyên dụng đạt chuẩn.",
+       "en": "Solar eclipse: the Moon in the middle, at new moon; watch only through a proper solar filter."
+      },
+      {
+       "vi": "Nguyệt thực: Trái Đất ở giữa, lúc trăng tròn; xem bằng mắt thường an toàn.",
+       "en": "Lunar eclipse: Earth in the middle, at full moon; safe to watch with the naked eye."
+      },
+      {
+       "vi": "Quỹ đạo Mặt Trăng nghiêng khoảng 5° nên không có nhật thực, nguyệt thực hằng tháng.",
+       "en": "The Moon's orbit is tilted about 5°, so eclipses do not happen every month."
+      },
+      {
+       "vi": "Thuỷ triều chủ yếu do Mặt Trăng; triều cường khi ba thiên thể thẳng hàng, triều kém khi vuông góc.",
+       "en": "Tides are mainly caused by the Moon; spring tides when the three bodies line up, neap tides at right angles."
+      }
+     ]
+    }
+   ],
+   "giang": [
+    [
+     "Let's sum up the key ideas of this lesson.",
+     "Cùng tóm tắt những ý chính của bài."
+    ]
+   ],
+   "meo": "Theo các slide Tổng kết tiết trong bài giảng PowerPoint của tổ; có thể cho HS tự nêu trước rồi chiếu."
   },
   {
    "phut": 4,
