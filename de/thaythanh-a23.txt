@@ -185,7 +185,9 @@ Hình: de/hinh/thaythanh-a23-h13.png
 Hình: de/hinh/thaythanh-a23-h14.png
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Khi chưa bật điện trở sưởi, nhiệt độ của hệ trong bình khi đạt cân bằng nhiệt là bao nhiêu ${^\circ}C$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 1. Nội dung câu 1 và 2: Trong một thí nghiệm kiểm tra khả năng hấp thụ nhiệt khẩn cấp của bình làm mát cách nhiệt, người ta thả một khối nước đá có khối lượng $m_{1} = 200\ g$ ở nhiệt độ $- 10\ ^{{^\circ}}C$ vào bình chứa $m_{2} = 500\ g$ nước ở $40\ ^{{^\circ}}C$. Bình được trang bị một điện trở sưởi có công suất $P = 420\ W$ và hiệu suất truyền nhiệt vào nước là $H = 75\%$. Biết nhiệt dung riêng của nước và nước đá lần lượt là $c_{n} = 4,2\ J/(g.K)$ và $c_{đ} = 2,1\ J/(g.K)$; nhiệt nóng chảy riêng của nước đá là $\lambda = 336\ J/g$
+Hình: de/hinh/thaythanh-a23-h8.png
+Khi chưa bật điện trở sưởi, nhiệt độ của hệ trong bình khi đạt cân bằng nhiệt là bao nhiêu ${^\circ}C$ (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 4,3
 Lời giải: Nhiệt lượng cần thiết để $200\ g$ nước đá tăng từ $- 10\ ^{{^\circ}}C$ lên $0\ ^{{^\circ}}C$ và tan hoàn toàn thành nước ở $0\ ^{{^\circ}}C$:
 $Q_{thu1} = m_{1}c_{đ}(0 - ( - 10)) + m_{1}\lambda = 200.2,1.10 + 200.336 = 4200 + 67200 = 71400\ J$.
@@ -195,7 +197,9 @@ Phương trình cân bằng nhiệt: $71400 + m_{1}c_{n}t_{cb} = m_{2}c_{n}\left
 $\Rightarrow 71400 + 200.4,2.t_{cb} = 500.4,2.(40 - t_{cb})$ ⇒ $t_{cb} \approx 4,3\ ^{{^\circ}}C$.
 Đáp án: 4,3
 
-Câu 2. Sau khi hệ đã đạt cân bằng nhiệt ở câu trên, người ta bật điện trở sưởi $P = 420\ W$ (hiệu suất $75\%$) để làm nhiệt độ của toàn bộ lượng nước trong bình tăng thêm đúng $30\ ^{{^\circ}}C$. Thời gian cần bật điện trở sưởi là bao nhiêu giây?
+Câu 2. Nội dung câu 1 và 2: Trong một thí nghiệm kiểm tra khả năng hấp thụ nhiệt khẩn cấp của bình làm mát cách nhiệt, người ta thả một khối nước đá có khối lượng $m_{1} = 200\ g$ ở nhiệt độ $- 10\ ^{{^\circ}}C$ vào bình chứa $m_{2} = 500\ g$ nước ở $40\ ^{{^\circ}}C$. Bình được trang bị một điện trở sưởi có công suất $P = 420\ W$ và hiệu suất truyền nhiệt vào nước là $H = 75\%$. Biết nhiệt dung riêng của nước và nước đá lần lượt là $c_{n} = 4,2\ J/(g.K)$ và $c_{đ} = 2,1\ J/(g.K)$; nhiệt nóng chảy riêng của nước đá là $\lambda = 336\ J/g$
+Hình: de/hinh/thaythanh-a23-h8.png
+Sau khi hệ đã đạt cân bằng nhiệt ở câu trên, người ta bật điện trở sưởi $P = 420\ W$ (hiệu suất $75\%$) để làm nhiệt độ của toàn bộ lượng nước trong bình tăng thêm đúng $30\ ^{{^\circ}}C$. Thời gian cần bật điện trở sưởi là bao nhiêu giây?
 Đáp án: 280
 Lời giải: Tổng khối lượng nước sau khi đá tan hết là $m = m_{1} + m_{2} = 700\ g$.
 Nhiệt lượng có ích cần cung cấp để nước tăng thêm $\Delta t = 30\ ^{{^\circ}}C$:

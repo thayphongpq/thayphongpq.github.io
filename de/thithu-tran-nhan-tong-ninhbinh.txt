@@ -82,6 +82,7 @@ D. $\mathit{n}_{\mathit{R}}$ \< $\mathit{n}_{\mathit{L}}$ \< $\mathit{n}_{\mathi
 Lời giải: Theo mô hình các thể thông thường trong câu hỏi, phân tử xếp sát nhất ở rắn, kém sát hơn ở lỏng và rất thưa ở khí, nên $\mathit{n}_{\mathit{R}} > \mathit{n}_{\mathit{L}} > \mathit{n}_{\mathit{K}}$.
 
 Câu 12. Sử dụng thông tin sau cho câu 12 và câu 13: Hình vẽ bên biểu diễn sự phụ thuộc của nhiệt độ vào thời gian của 400g nước khi được đun nóng.
+Hình: de/hinh/thithu-tran-nhan-tong-ninhbinh-h3.png
 Trong thời gian từ thời điểm $\mathit{T}_{1}$ đến thời điểm $\mathit{T}_{2}$ ứng với quá trình chuyển thể nào sau đây?
 A. Đông đặc.
 *B. Hóa hơi.
@@ -90,6 +91,7 @@ D. Ngưng tụ.
 Lời giải: Trong đoạn nằm ngang từ $\mathit{T}_{1}$ đến $\mathit{T}_{2}$, nước ở 100°C nhận nhiệt để hóa hơi.
 
 Câu 13. Sử dụng thông tin sau cho câu 12 và câu 13: Hình vẽ bên biểu diễn sự phụ thuộc của nhiệt độ vào thời gian của 400g nước khi được đun nóng.
+Hình: de/hinh/thithu-tran-nhan-tong-ninhbinh-h3.png
 Biết nhiệt dung riêng của nước là 4180 J/kg.K. Trong thời gian từ t0 = 0 đến thời điểm $\mathit{T}_{1}$, nhiệt lượng cần cung cấp cho nước là
 *A. 108,68 kJ.
 B. 16720 kJ.

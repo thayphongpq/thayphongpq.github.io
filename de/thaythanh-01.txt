@@ -133,6 +133,7 @@ Lời giải: Theo quy tắc vào Nam (S) ra Bắc (N) thì ban đầu $\overrig
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Các tàu thám hiểm không gian sâu hoạt động xa Mặt Trời (như tàu Voyager hay xe tự hành Perseverance trên Sao Hỏa) không thể dựa vào pin Mặt Trời mà sử dụng Pin nhiệt điện đồng vị phóng xạ (RTG). Nguồn năng lượng của RTG là lõi đồng vị phóng xạ $_{94}^{238}{Pu}$ (phóng xạ $\alpha$). Nhiệt lượng tỏa ra từ quá trình phân rã làm nóng một đầu của các cặp nhiệt điện bán dẫn (nguồn nóng $T_{1}$), đầu còn lại nối với hệ thống cánh tản nhiệt ra không gian vũ trụ lạnh giá (nguồn lạnh $T_{2}$), từ đó tạo ra dòng điện liên tục nuôi thiết bị tàu vũ trụ (hình vẽ).
+Hình: de/hinh/thaythanh-01-h5.png
 a) Mỗi hạt nhân $_{94}^{238}{Pu}$ sau khi phóng xạ $\alpha$ sẽ biến đổi thành hạt nhân con là đồng vị Uranium $_{92}^{234}U$. (Đ)
 b) Đồng vị phóng xạ $\alpha$ được ưu tiên chọn làm lõi RTG hơn nguồn phóng xạ $\gamma$ mạnh vì hạt $\alpha$ có khả năng đâm xuyên rất kém nên động năng của nó dễ dàng bị hấp thụ hoàn toàn ngay trong lớp vỏ bọc mỏng để chuyển thành nhiệt năng, đồng thời hạn chế bức xạ gây hỏng mạch điện tử của tàu. (Đ)
 c) Vì tàu vũ trụ hoạt động trong môi trường chân không ngoài không gian có nhiệt độ cực thấp nên hằng số phóng xạ của lõi $_{94}^{238}{Pu}$ giảm xuống, giúp kéo dài chu kì bán rã của pin RTG so với khi đặt trên Trái Đất. (S)

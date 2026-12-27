@@ -201,6 +201,7 @@ d) Sai: Va chạm của phân tử khí lí tưởng với thành bình là va c
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Nội dung câu 1 và 2: Hình a mô tả thí nghiệm của Joule. Một vật khối lượng 2 kg được nối với một nhiệt lượng kế chứa 400 g nước ở 298K, được thả rơi qua quãng đường 5 m. Việc nâng vật về vị trí ban đầu và thả rơi được lặp lại n lần đến khi nhiệt độ của hệ đạt 298,4 K, như Hình b. Biết 60% độ giảm thế năng trọng trường của vật trong mỗi lần rơi được chuyển hóa thành nhiệt năng làm nóng hệ. Lấy $g = 10\text{ }m/s^{2}$. Coi nhiệt lượng kế bao gồm cả bình chứa, cánh khuấy và các chi tiết bên trong; bỏ qua sự trao đổi nhiệt với môi trường.
+Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h6.png
 Nhiệt dung của nhiệt lượng kế bằng bao nhiêu $J^{'}C$? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 1320
 Lời giải: Từ đồ thị Hình b, khi nhiệt độ hệ tăng từ $298,0\text{~K}$ lên $298,4\text{~K}$ ($\Delta T = 0,4\text{~K} = 0,4^{\circ}\text{C}$), nhiệt lượng kế nhận nhiệt lượng $Q_{\text{nlk}} = 528\text{~J}$.
@@ -208,6 +209,7 @@ Nhiệt dung của nhiệt lượng kế là: $C_{\text{nlk}} = \frac{Q_{\text{n
 Đáp án: 1320
 
 Câu 2. Nội dung câu 1 và 2: Hình a mô tả thí nghiệm của Joule. Một vật khối lượng 2 kg được nối với một nhiệt lượng kế chứa 400 g nước ở 298K, được thả rơi qua quãng đường 5 m. Việc nâng vật về vị trí ban đầu và thả rơi được lặp lại n lần đến khi nhiệt độ của hệ đạt 298,4 K, như Hình b. Biết 60% độ giảm thế năng trọng trường của vật trong mỗi lần rơi được chuyển hóa thành nhiệt năng làm nóng hệ. Lấy $g = 10\text{ }m/s^{2}$. Coi nhiệt lượng kế bao gồm cả bình chứa, cánh khuấy và các chi tiết bên trong; bỏ qua sự trao đổi nhiệt với môi trường.
+Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h6.png
 Giá trị của n (số lần thả rơi) bằng bao nhiêu? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 20
 Lời giải: Tổng nhiệt lượng mà hệ (nhiệt lượng kế và nước) nhận được để tăng nhiệt độ lên $298,4\text{~K}$ là $Q_{\text{hệ}} = 528 + 672 = 1200\text{~J}$. Trong mỗi lần vật $m = 2\text{~kg}$ rơi qua quãng đường $h = 5\text{~m}$, có $60\%$ độ giảm thế năng chuyển thành nhiệt năng làm nóng hệ nên sau $n$ lần rơi ta có:

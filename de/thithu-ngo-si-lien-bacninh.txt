@@ -193,17 +193,19 @@ Câu 2. Một lượng chất rắn xác định đang ở nhiệt độ nóng c
 Lời giải: Lần đầu, $Q = \frac{3}{4}m\lambda.$ Lần hai, nhiệt lượng $Q$ làm tan phần tư còn lại rồi làm nóng toàn bộ chất lỏng thêm 30 °C.
 $\frac{3}{4}m\lambda = \frac{1}{4}m\lambda + 30mc\ \  \Rightarrow \ \ \frac{\lambda}{c} = 60\ {^\circ}\text{C}.$
 Đáp số: 60 °C.
-**Nội dung câu 3 và 4:** Sông Petermann Glacier là con sông băng dài nhất ở Green Land, diện tích bề mặt sông băng nhận bức xạ Mặt Trời là khoảng 1200 ${km}^{2}$. Mùa hè ở đây mặt trời không lặn, nó nhận được năng lượng mặt trời với cường độ trung bình trong 24 giờ có 300 W/$m^{2}$. Do bề mặt băng phản xạ ánh sáng, nó chỉ hấp thụ được khoảng 40% tổng năng lượng này. Toàn bộ năng lượng hấp thụ này được dùng để làm tan lớp băng đang có nhiệt độ 0 °C. Biết nhiệt nóng chảy riêng của băng là $3,34 \cdot 10^{5}$ J/kg và khối lượng riêng của nước lỏng là 1000 kg/$m^{3}$.
-Hình: de/hinh/thithu-ngo-si-lien-bacninh-h3.jpeg
 
-Câu 3. Nhiệt lượng mà sông băng hấp thụ trung bình trong một ngày có giá trị $a \cdot 10^{16}$ (J). Xác định giá trị của a (làm tròn đến phần nguyên).
+Câu 3. Nội dung câu 3 và 4: Sông Petermann Glacier là con sông băng dài nhất ở Green Land, diện tích bề mặt sông băng nhận bức xạ Mặt Trời là khoảng 1200 ${km}^{2}$. Mùa hè ở đây mặt trời không lặn, nó nhận được năng lượng mặt trời với cường độ trung bình trong 24 giờ có 300 W/$m^{2}$. Do bề mặt băng phản xạ ánh sáng, nó chỉ hấp thụ được khoảng 40% tổng năng lượng này. Toàn bộ năng lượng hấp thụ này được dùng để làm tan lớp băng đang có nhiệt độ 0 °C. Biết nhiệt nóng chảy riêng của băng là $3,34 \cdot 10^{5}$ J/kg và khối lượng riêng của nước lỏng là 1000 kg/$m^{3}$.
+Hình: de/hinh/thithu-ngo-si-lien-bacninh-h3.jpeg
+Nhiệt lượng mà sông băng hấp thụ trung bình trong một ngày có giá trị $a \cdot 10^{16}$ (J). Xác định giá trị của a (làm tròn đến phần nguyên).
 Đáp án: 1
 Lời giải: Đổi $S = 1200\ \text{km}^{2} = 1,2 \cdot 10^{9}\ \text{m}^{2}$ và $\Delta t = 86400\ \text{s}.$ Lấy 40% năng lượng bức xạ tới.
 $Q = 0,4 \cdot 300 \cdot 1,2 \cdot 10^{9} \cdot 86400 = 1,24416 \cdot 10^{16}\ \text{J}.$
 Do đó $a = 1,24416,$ làm tròn đến phần nguyên được 1.
 Đáp số: a = 1.
 
-Câu 4. Thể tích nước mà sông băng tạo ra trung bình trong một ngày ở đây bằng $x \cdot 10^{7}$ $m^{3}$. Xác định x? (làm tròn đến hàng phần trăm).
+Câu 4. Nội dung câu 3 và 4: Sông Petermann Glacier là con sông băng dài nhất ở Green Land, diện tích bề mặt sông băng nhận bức xạ Mặt Trời là khoảng 1200 ${km}^{2}$. Mùa hè ở đây mặt trời không lặn, nó nhận được năng lượng mặt trời với cường độ trung bình trong 24 giờ có 300 W/$m^{2}$. Do bề mặt băng phản xạ ánh sáng, nó chỉ hấp thụ được khoảng 40% tổng năng lượng này. Toàn bộ năng lượng hấp thụ này được dùng để làm tan lớp băng đang có nhiệt độ 0 °C. Biết nhiệt nóng chảy riêng của băng là $3,34 \cdot 10^{5}$ J/kg và khối lượng riêng của nước lỏng là 1000 kg/$m^{3}$.
+Hình: de/hinh/thithu-ngo-si-lien-bacninh-h3.jpeg
+Thể tích nước mà sông băng tạo ra trung bình trong một ngày ở đây bằng $x \cdot 10^{7}$ $m^{3}$. Xác định x? (làm tròn đến hàng phần trăm).
 Đáp án: 3,73
 Lời giải: Dùng nhiệt lượng chưa làm tròn ở câu 3. Băng đã ở 0 °C nên $m = Q/\lambda,$ còn thể tích nước lỏng là $V = m/\rho.$
 $V = \frac{1,24416 \cdot 10^{16}}{3,34 \cdot 10^{5} \cdot 1000} \approx 3,72503 \cdot 10^{7}\ \text{m}^{3}.$

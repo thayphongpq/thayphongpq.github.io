@@ -192,26 +192,29 @@ Câu 2. Khi sử dụng nhiệt kế này để đo nhiệt độ cơ thể củ
 Đáp án: 313
 Lời giải: Nhiệt độ Celsius: $t = \frac{9,9 - 2}{0,2} = 39,5^{\circ}\text{C} \approx 313\text{~K}$.
 Trả lời ngắn: 313
-**Nội dung câu 3 và 4:** Một khối khí lý tưởng ban đầu có thể tích 10 lít, áp suất 5 atm, nhiệt độ 300 K biến đổi trạng thái qua hai quá trình liên tiếp được biểu diễn bằng đồ thị hình bên.
-Hình: de/hinh/thithu-nguyen-khuyen-hcm-h7.png
 
-Câu 3. Thể tích của khối khí ở trạng thái (3) là bao nhiêu lít?
+Câu 3. Nội dung câu 3 và 4: Một khối khí lý tưởng ban đầu có thể tích 10 lít, áp suất 5 atm, nhiệt độ 300 K biến đổi trạng thái qua hai quá trình liên tiếp được biểu diễn bằng đồ thị hình bên.
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h7.png
+Thể tích của khối khí ở trạng thái (3) là bao nhiêu lít?
 Đáp án: 25
 Lời giải: $\frac{p_{1}V_{1}}{T_{1}} = \frac{p_{3}V_{3}}{T_{3}} \Rightarrow \frac{5.10}{300} = \frac{3.V_{3}}{450} \Rightarrow V_{3} = 25\ (l)$
 Trả lời ngắn: 25
 
-Câu 4. Tính số mol của khối khí. Kết quả làm tròn đến hàng phần trăm.
+Câu 4. Nội dung câu 3 và 4: Một khối khí lý tưởng ban đầu có thể tích 10 lít, áp suất 5 atm, nhiệt độ 300 K biến đổi trạng thái qua hai quá trình liên tiếp được biểu diễn bằng đồ thị hình bên.
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h7.png
+Tính số mol của khối khí. Kết quả làm tròn đến hàng phần trăm.
 Đáp án: 2,03
 Lời giải: Áp dụng phương trình Clapeyron tại trạng thái 1: $n = \frac{p_{1}V_{1}}{RT_{1}} = \frac{5.10}{0,082.300} \approx 2,03\text{~mol}$
 Trả lời ngắn: 2,03
-**Nội dung câu 5 và 6:** Một bình có dung tích 3 lít, ban đầu chứa một lượng khí lí tưởng ở áp suất 1,5 atm ở nhiệt độ T. Bình được nối với bình thứ hai có dung tích 6 lít, ban đầu được hút chân không. Bỏ qua thể tích ống nối. Coi nhiệt độ của khí không đổi trong quá trình hai bình thông nhau.
 
-Câu 5. Khi hệ đạt cân bằng, áp suất của khí bằng bao nhiêu atm?
+Câu 5. Nội dung câu 5 và 6: Một bình có dung tích 3 lít, ban đầu chứa một lượng khí lí tưởng ở áp suất 1,5 atm ở nhiệt độ T. Bình được nối với bình thứ hai có dung tích 6 lít, ban đầu được hút chân không. Bỏ qua thể tích ống nối. Coi nhiệt độ của khí không đổi trong quá trình hai bình thông nhau.
+Khi hệ đạt cân bằng, áp suất của khí bằng bao nhiêu atm?
 Đáp án: 0,5
 Lời giải: $p_{1}V_{1} = p\left( V_{1} + V_{2} \right)$ ⇒ $1,5.3 = p.(3 + 6)$ ⇒ $p = 0,5\text{~atm}$
 Trả lời ngắn: 0,5
 
-Câu 6. Sau khi hai bình thông nhau và đạt cân bằng, vẫn giữ chúng nối thông. Giữa ống nối thông có vách cách nhiệt. Giữ nhiệt độ khí trong bình thứ nhất không đổi ở T, đồng thời làm nóng khí trong bình thứ hai đến nhiệt độ 2T. Khi hệ đạt trạng thái cân bằng mới, áp suất chung của khí trong hai bình bằng bao nhiêu atm?
+Câu 6. Nội dung câu 5 và 6: Một bình có dung tích 3 lít, ban đầu chứa một lượng khí lí tưởng ở áp suất 1,5 atm ở nhiệt độ T. Bình được nối với bình thứ hai có dung tích 6 lít, ban đầu được hút chân không. Bỏ qua thể tích ống nối. Coi nhiệt độ của khí không đổi trong quá trình hai bình thông nhau.
+Sau khi hai bình thông nhau và đạt cân bằng, vẫn giữ chúng nối thông. Giữa ống nối thông có vách cách nhiệt. Giữ nhiệt độ khí trong bình thứ nhất không đổi ở T, đồng thời làm nóng khí trong bình thứ hai đến nhiệt độ 2T. Khi hệ đạt trạng thái cân bằng mới, áp suất chung của khí trong hai bình bằng bao nhiêu atm?
 Đáp án: 0,75
 Lời giải: Tổng số mol khí không đổi: $n_{\text{tổng}} = n_{1} + n_{2}$.
 Áp dụng $\frac{p_{1}V_{1}}{RT} = \frac{p_{\ }^{'}V_{1}}{RT} + \frac{p_{\ }^{'}V_{2}}{R.2T}$ ⇒$\ 1,5.3 = p^{'}.3 + \frac{p_{\ }^{'}.6}{2}$ ⇒ $p' = 0,75\text{~atm}$.

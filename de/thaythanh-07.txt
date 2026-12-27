@@ -181,12 +181,14 @@ d) Sai: Tổng của hai hàm mũ $H_{1}e^{- \lambda_{1}t} + H_{2}e^{- \lambda_{
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Nội dung câu 1 và 2: Hai bình kín A và B có thành cứng, thể tích lần lượt là $V_{A} = 4,0\ lít$ và $V_{B} = 8,0\ lít$, được nối với nhau qua một ống nhỏ có khóa K (thể tích ống nối không đáng kể, như hình vẽ). Ban đầu khóa K đóng. Bình A chứa khí $N_{2}$ ở áp suất $p_{A} = 4,0\ atm$ và nhiệt độ $T_{A} = 300\ K$. Bình B chứa cùng loại khí $N_{2}$ ở áp suất $p_{B} = 1,0\ atm$ và nhiệt độ $T_{B} = 400\ K$. Mở khóa K để khí hai bình thông nhau nhưng nhiệt độ bình A luôn được giữ không đổi ở $300\ K$ và bình B luôn được giữ không đổi ở $400\ K$.
+Hình: de/hinh/thaythanh-07-h11.png
 Áp suất chung của khí trong hai bình khi cân bằng bằng bao nhiêu $atm$?
 Đáp án: 2,2
 Lời giải: Áp dụng định luật bảo toàn số mol khí: $n_{A} + n_{B} = n'_{A} + n'_{B} \Leftrightarrow \frac{p_{A}V_{A}}{T_{A}} + \frac{p_{B}V_{B}}{T_{B}} = p\left( \frac{V_{A}}{T_{A}} + \frac{V_{B}}{T_{B}} \right)$. Thay số: $\frac{4.4}{300} + \frac{1.8}{400} = p\left( \frac{4}{300} + \frac{8}{400} \right) \Rightarrow p = \frac{22}{10} = 2,2\ atm$.
 Đáp án: 2,2
 
 Câu 2. Nội dung câu 1 và 2: Hai bình kín A và B có thành cứng, thể tích lần lượt là $V_{A} = 4,0\ lít$ và $V_{B} = 8,0\ lít$, được nối với nhau qua một ống nhỏ có khóa K (thể tích ống nối không đáng kể, như hình vẽ). Ban đầu khóa K đóng. Bình A chứa khí $N_{2}$ ở áp suất $p_{A} = 4,0\ atm$ và nhiệt độ $T_{A} = 300\ K$. Bình B chứa cùng loại khí $N_{2}$ ở áp suất $p_{B} = 1,0\ atm$ và nhiệt độ $T_{B} = 400\ K$. Mở khóa K để khí hai bình thông nhau nhưng nhiệt độ bình A luôn được giữ không đổi ở $300\ K$ và bình B luôn được giữ không đổi ở $400\ K$.
+Hình: de/hinh/thaythanh-07-h11.png
 Khối lượng khí $N_{2}$ đã chuyển từ bình A sang bình B bằng bao nhiêu phần trăm khối lượng khí ban đầu trong bình A?
 Đáp án: 45
 Lời giải: Vì thể tích $V_{A}$ và nhiệt độ $T_{A}$ của bình A không đổi, số mol (và khối lượng) khí trong bình A tỉ lệ thuận với áp suất của nó. Phần trăm khối lượng khí đã chuyển từ bình A sang bình B là: $\frac{\Delta m_{A}}{m_{A}} = \frac{p_{A} - p}{p_{A}} = \frac{4,0 - 2,2}{4,0} = 0,45 = 45\%$.

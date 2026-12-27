@@ -178,6 +178,7 @@ d) Sai: Tờ giấy dày vài milimét chỉ chặn được tia $\alpha$ (khả
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Nội dung câu 1 và 2: Một xilanh hình trụ đặt thẳng đứng, đáy dẫn nhiệt tốt, thành xilanh và pit-tông cách nhiệt. Pit-tông mỏng có khối lượng $m = 8,00$ kg, diện tích tiết diện $S = 40,0\ {cm}^{2}$, trượt không ma sát bên trong xilanh và giam một lượng khí lí tưởng ở phía dưới. Phía trên đáy xilanh một khoảng $H = 45,0$ cm có gắn các gờ chặn cố định (như hình vẽ). Ban đầu, ở nhiệt độ $t_{1} = 27,0{^\circ}C$, pit-tông nằm cân bằng ở độ cao $h_{1} = 30,0$ cm so với đáy xilanh. Cho áp suất khí quyển là $p_{0} = 1,00.10^{5}$ Pa và gia tốc trọng trường $g = 10,0\ {m/s}^{2}$. Người ta nung nóng chậm khối khí trong xilanh cho đến khi nhiệt độ của khí đạt $t_{2} = 327,0{^\circ}C$.
+Hình: de/hinh/thaythanh-02-h8.png
 Nhiệt độ của khối khí (theo thang Celsius, đơn vị ${^\circ}C$) tại thời điểm pit-tông vừa chạm tới gờ chặn bằng bao nhiêu? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 177
 Lời giải: Trước khi pit-tông chạm gờ chặn, người ta nung nóng chậm khối khí làm pit-tông dịch chuyển chậm nên áp suất khối khí không đổi (quá trình đẳng áp): $p_{1} = p_{0} + \frac{mg}{S}$.
@@ -186,6 +187,7 @@ Suy ra nhiệt độ theo thang Celsius là $t_{chạm} = 450 - 273 = 177{^\circ
 Đáp án: 177
 
 Câu 2. Nội dung câu 1 và 2: Một xilanh hình trụ đặt thẳng đứng, đáy dẫn nhiệt tốt, thành xilanh và pit-tông cách nhiệt. Pit-tông mỏng có khối lượng $m = 8,00$ kg, diện tích tiết diện $S = 40,0\ {cm}^{2}$, trượt không ma sát bên trong xilanh và giam một lượng khí lí tưởng ở phía dưới. Phía trên đáy xilanh một khoảng $H = 45,0$ cm có gắn các gờ chặn cố định (như hình vẽ). Ban đầu, ở nhiệt độ $t_{1} = 27,0{^\circ}C$, pit-tông nằm cân bằng ở độ cao $h_{1} = 30,0$ cm so với đáy xilanh. Cho áp suất khí quyển là $p_{0} = 1,00.10^{5}$ Pa và gia tốc trọng trường $g = 10,0\ {m/s}^{2}$. Người ta nung nóng chậm khối khí trong xilanh cho đến khi nhiệt độ của khí đạt $t_{2} = 327,0{^\circ}C$.
+Hình: de/hinh/thaythanh-02-h8.png
 Khi nhiệt độ khối khí đạt $t_{2} = 327,0{^\circ}C$, tổng độ lớn lực mà pit-tông tác dụng lên các gờ chặn bằng bao nhiêu niutơn ($N$)? (làm tròn kết quả đến chữ số hàng đơn vị).
 Đáp án: 160
 Lời giải: Áp suất ban đầu (khi chưa chạm gờ chặn) là

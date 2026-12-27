@@ -200,6 +200,7 @@ Lời giải: Piston chuyển động đều và bỏ qua áp suất ngoài nên
 Đáp số: 3,4 J.
 
 Câu 5. **Sử dụng thông tin sau cho câu 5 và câu 6:** Đồ thị biểu diễn sự thay đổi nhiệt độ của một miếng chì theo nhiệt lượng cung cấp được mô tả như hình bên. Biết nhiệt nóng chảy riêng của chì là $0,25.10^{5}\mathit{\ J/kg}$.
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h7.png
 Khối lượng của miếng chì bằng bao nhiêu kg? (kết quả làm tròn đến chữ số hàng phần trăm).
 Đáp án: 0,88
 Lời giải: Đoạn nằm ngang từ 22 kJ đến 44 kJ là giai đoạn chì nóng chảy. Do đó
@@ -207,6 +208,7 @@ $m = \frac{Q_{\text{nc}}}{\lambda} = \frac{(44 - 22) \cdot 10^{3}}{0,25 \cdot 10
 Đáp số: 0,88 kg.
 
 Câu 6. **Sử dụng thông tin sau cho câu 5 và câu 6:** Đồ thị biểu diễn sự thay đổi nhiệt độ của một miếng chì theo nhiệt lượng cung cấp được mô tả như hình bên. Biết nhiệt nóng chảy riêng của chì là $0,25.10^{5}\mathit{\ J/kg}$.
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h7.png
 Nhiệt dung riêng của chì bằng bao nhiêu J/(kg.K)? (kết quả làm tròn đến hàng đơn vị).
 Đáp án: 127
 Lời giải: Đọc theo lưới, mốc 393 °C ứng với 6 khoảng chia tính từ 0 °C. Đoạn làm nóng chì rắn tăng từ vạch thứ 2 đến vạch thứ 5, tức $\Delta t \approx 3 \cdot 393/6 = 196,5\ \text{ }K.$

@@ -146,9 +146,9 @@ Lời giải: a) Đúng: Ở $100{^\circ}C$ không đổi, nội năng riêng c�
 b) Đúng: Từ $P\Delta t = L\Delta m \Rightarrow \left| \frac{\Delta m}{\Delta t} \right| = \frac{P}{L}$. Độ lớn hệ số góc chính là tốc độ giảm khối lượng nước (tốc độ hóa hơi).
 c) Đúng: Do có thất thoát nhiệt ra môi trường xung quanh, công suất thực tế dùng để hóa hơi nhỏ hơn $P$, làm tốc độ hóa hơi $\left| \frac{\Delta m}{\Delta t} \right|$ nhỏ hơn lí thuyết.
 d) Sai: Nếu hơi nước ngưng tụ đọng lại trên đĩa cân thì độ giảm khối lượng $\Delta m$ đo được trên cân nhỏ hơn lượng nước thực sự đã nhận nhiệt để bay hơi. Khi tính $L = \frac{P\Delta t}{\Delta m}$, mẫu số $\Delta m$ nhỏ đi khiến giá trị $L$ tính được lớn hơn giá trị thực.
-Hình: de/hinh/thaythanh-05-h4.png
 
 Câu 2. Một nhóm học sinh kiểm tra giả thuyết đối với một lượng khí lí tưởng giam kín trong bình cầu thủy tinh cứng (bỏ qua sự giãn nở nhiệt của bình): Khi thể tích không đổi, tỉ số giữa áp suất $p$ và nhiệt độ tuyệt đối $T$ của khối khí luôn là một hằng số.
+Hình: de/hinh/thaythanh-05-h4.png
 Họ bố trí thí nghiệm như hình vẽ: nhúng ngập bình cầu chứa không khí khô vào chậu nước đun nóng chậm bằng bếp điều chỉnh nhiệt, đo nhiệt độ nước bằng nhiệt kế và nối cổ bình cầu với một áp kế điện tử qua một đoạn ống dẫn khí nằm hoàn toàn bên ngoài chậu nước (luôn ở nhiệt độ phòng $T_{0}$). Ở mỗi mức nhiệt độ ổn định $T$ của nước ($T > T_{0}$), học sinh đọc áp suất $p$ và tính tỉ số $\frac{p}{T}$.
 Kết quả thực nghiệm cho thấy khi nhiệt độ $T$ của nước trong chậu càng tăng cao thì tỉ số $\frac{p}{T}$ tính từ số liệu đo được lại giảm nhẹ dần.
 a) Việc đun nóng nước từ từ và khuấy đều trước khi đọc số liệu giúp đảm bảo nhiệt độ khí trong bình cầu cân bằng với nhiệt độ nước hiển thị trên nhiệt kế. (Đ)
@@ -185,13 +185,17 @@ c) Đúng: Tốc độ tạo thành hạt nhân con bằng độ phóng xạ $H(
 d) Đúng: Thời điểm hai số hạt bằng nhau ($N_{M} = N_{C} \Rightarrow 2^{- t/T} = 1 - 2^{- t/T} \Rightarrow t = T$) chỉ phụ thuộc vào chu kì bán rã $T$, hoàn toàn không phụ thuộc vào lượng chất ban đầu $N_{0}$.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Áp suất ban đầu của khối khí bên trong xilanh bằng bao nhiêu kilôpascal (kPa)?
+Câu 1. Nội dung câu 1 và 2: Một hệ thống van điều áp nhiệt thử nghiệm gồm một xilanh hình trụ đặt thẳng đứng có tiết diện trong $S = 50,0{\ cm}^{2}$, được đậy kín bằng một pít-tông khối lượng $m = 5,00\ kg$ có thể trượt không ma sát dọc theo thành xilanh (như hình vẽ). Phía trên pít-tông gắn một lò xo nhẹ có độ cứng $k = 2000\ N/m$, đầu trên lò xo cố định vào khung bảo vệ thông thoáng với khí quyển bên ngoài. Ban đầu, trong xilanh chứa một lượng khí lí tưởng ở nhiệt độ $t_{1} = 27,0{^\circ}C$, cột khí cao $h_{1} = 20,0\ cm$ và lò xo ở trạng thái không biến dạng. Biết áp suất khí quyển $p_{0} = 1,00.10^{5}\ Pa$ và gia tốc rơi tự do $g = 10,0{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-05-h7.png
+Áp suất ban đầu của khối khí bên trong xilanh bằng bao nhiêu kilôpascal (kPa)?
 Đáp án: 110
 Lời giải: Ban đầu lò xo chưa biến dạng nên lực đàn hồi bằng không. Điều kiện cân bằng của pít-tông là:
 $p_{1} = p_{0} + \frac{mg}{S} = 1,00.10^{5} + \frac{5,00.10,0}{50,0.10^{- 4}} = 1,10.10^{5}\ Pa = 110\ kPa$.
 Trả lời ngắn: 110
 
-Câu 2. Người ta đun nóng từ từ khối khí trong xilanh cho đến khi pít-tông dịch chuyển lên trên một đoạn $\Delta h = 5,00\ cm$ rồi dừng lại cân bằng. Nhiệt độ của khối khí lúc này bằng bao nhiêu độ Celsius (${^\circ}C$) (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 2. Nội dung câu 1 và 2: Một hệ thống van điều áp nhiệt thử nghiệm gồm một xilanh hình trụ đặt thẳng đứng có tiết diện trong $S = 50,0{\ cm}^{2}$, được đậy kín bằng một pít-tông khối lượng $m = 5,00\ kg$ có thể trượt không ma sát dọc theo thành xilanh (như hình vẽ). Phía trên pít-tông gắn một lò xo nhẹ có độ cứng $k = 2000\ N/m$, đầu trên lò xo cố định vào khung bảo vệ thông thoáng với khí quyển bên ngoài. Ban đầu, trong xilanh chứa một lượng khí lí tưởng ở nhiệt độ $t_{1} = 27,0{^\circ}C$, cột khí cao $h_{1} = 20,0\ cm$ và lò xo ở trạng thái không biến dạng. Biết áp suất khí quyển $p_{0} = 1,00.10^{5}\ Pa$ và gia tốc rơi tự do $g = 10,0{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-05-h7.png
+Người ta đun nóng từ từ khối khí trong xilanh cho đến khi pít-tông dịch chuyển lên trên một đoạn $\Delta h = 5,00\ cm$ rồi dừng lại cân bằng. Nhiệt độ của khối khí lúc này bằng bao nhiêu độ Celsius (${^\circ}C$) (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 170
 Lời giải: Khi pít-tông đi lên đoạn $\Delta h = 5,00\ cm$, chiều cao cột khí là $h_{2} = h_{1} + \Delta h = 20,0 + 5,00 = 25,0\ cm$ và lò xo bị nén đoạn $\Delta h$, tác dụng lực đàn hồi hướng xuống $F_{đh} = k\Delta h = 2000.0,0500 = 100\ N$.
 Áp suất mới của khối khí là:
@@ -199,32 +203,34 @@ $p_{2} = p_{1} + \frac{k\Delta h}{S} = 110.10^{3} + \frac{100}{50,0.10^{- 4}} = 
 Áp dụng phương trình trạng thái khí lí tưởng với $T_{1} = 27,0 + 273 = 300\ K$:
 $\frac{p_{1}Sh_{1}}{T_{1}} = \frac{p_{2}Sh_{2}}{T_{2}} \Rightarrow T_{2} = T_{1}\frac{p_{2}h_{2}}{p_{1}h_{1}} = 300.\frac{130.25,0}{110.20,0} \approx 443\ K \approx 170{^\circ}C$.
 Đáp án: 170
-**Nội dung câu 3 và 4:** Một trạm phát điện xoay chiều truyền tải công suất điện ổn định $P = 120\ kW$ ở điện áp hiệu dụng $U = 6,0\ kV$ đến một khu dân cư qua đường dây tải điện một pha có tổng điện trở $R_{d} = 40,0\ \Omega$ (u và i luôn cùng pha). Tại nơi tiêu thụ, điện áp được đưa qua một máy biến áp hạ áp lí tưởng có tỉ số số vòng dây giữa cuộn sơ cấp và cuộn thứ cấp là $\frac{N_{1}}{N_{2}} = 10$.
 
-Câu 3. Công suất hao phí do tỏa nhiệt trên đường dây truyền tải bằng bao nhiêu kilôoát ($kW$)?
+Câu 3. Nội dung câu 3 và 4: Một trạm phát điện xoay chiều truyền tải công suất điện ổn định $P = 120\ kW$ ở điện áp hiệu dụng $U = 6,0\ kV$ đến một khu dân cư qua đường dây tải điện một pha có tổng điện trở $R_{d} = 40,0\ \Omega$ (u và i luôn cùng pha). Tại nơi tiêu thụ, điện áp được đưa qua một máy biến áp hạ áp lí tưởng có tỉ số số vòng dây giữa cuộn sơ cấp và cuộn thứ cấp là $\frac{N_{1}}{N_{2}} = 10$.
+Công suất hao phí do tỏa nhiệt trên đường dây truyền tải bằng bao nhiêu kilôoát ($kW$)?
 Đáp án: 16
 Lời giải: Cường độ dòng điện hiệu dụng trên đường dây tải điện là: $I = \frac{P}{U} = \frac{120.10^{3}}{6,0.10^{3}} = 20\ A$.$\ $
 Công suất hao phí trên đường dây: $\Delta P = I^{2}R_{d} = 20^{2}.40,0 = 16000\ W = 16\ kW$.
 Đáp án: 16
 
-Câu 4. Điện áp hiệu dụng thu được ở hai đầu cuộn thứ cấp của máy biến áp tại khu dân cư bằng bao nhiêu vôn ($V$)?
+Câu 4. Nội dung câu 3 và 4: Một trạm phát điện xoay chiều truyền tải công suất điện ổn định $P = 120\ kW$ ở điện áp hiệu dụng $U = 6,0\ kV$ đến một khu dân cư qua đường dây tải điện một pha có tổng điện trở $R_{d} = 40,0\ \Omega$ (u và i luôn cùng pha). Tại nơi tiêu thụ, điện áp được đưa qua một máy biến áp hạ áp lí tưởng có tỉ số số vòng dây giữa cuộn sơ cấp và cuộn thứ cấp là $\frac{N_{1}}{N_{2}} = 10$.
+Điện áp hiệu dụng thu được ở hai đầu cuộn thứ cấp của máy biến áp tại khu dân cư bằng bao nhiêu vôn ($V$)?
 Đáp án: 520
 Lời giải: Độ giảm thế trên đường dây tải điện: $\Delta U = IR_{d} = 20.40,0 = 800\ V$.
 Điện áp hiệu dụng ở cuộn sơ cấp máy biến áp nơi tiêu thụ:
 $U_{1} = U - \Delta U = 6000 - 800 = 5200\ V$.
 Điện áp hiệu dụng ở cuộn thứ cấp: $U_{2} = U_{1}.\frac{N_{2}}{N_{1}} = \frac{5200}{10} = 520\ V$.
 Đáp án: 520
-**Nội dung câu 5 và 6:** Trong các dự án nghiên cứu lò phản ứng nhiệt hạch (như dự án ITER), phản ứng tổng hợp hạt nhân giữa deuterium ($_{1}^{2}H$) và tritium ($_{1}^{3}H$) được chọn làm phản ứng chính theo phương trình:
 $$_{1}^{2}H +_{1}^{3}H \rightarrow_{2}^{4}{He} +_{0}^{1}n$$
 Biết khối lượng của các hạt nhân lần lượt là $m_{D} = 2,01355\ amu$; $m_{T} = 3,01550\ amu$; $m_{He} = 4,00151\ amu$; $m_{n} = 1,00867\ amu$.
 
-Câu 5. Năng lượng tỏa ra trong mỗi phản ứng tổng hợp hạt nhân trên bằng bao nhiêu $MeV$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 5. Nội dung câu 5 và 6: Trong các dự án nghiên cứu lò phản ứng nhiệt hạch (như dự án ITER), phản ứng tổng hợp hạt nhân giữa deuterium ($_{1}^{2}H$) và tritium ($_{1}^{3}H$) được chọn làm phản ứng chính theo phương trình:
+Năng lượng tỏa ra trong mỗi phản ứng tổng hợp hạt nhân trên bằng bao nhiêu $MeV$ (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 17,6
 Lời giải: Năng lượng tỏa ra của mỗi phản ứng:
 $\Delta E = (m_{t} - m_{s})c^{2} = (2,01355 + 3,01550 - 4,00151 - 1,00867).931,5 \approx 17,6\ MeV$.
 Đáp án: 17,6
 
-Câu 6. Giả sử một nhà máy điện nhiệt hạch hoạt động liên tục với công suất phát điện ổn định $P = 500\ MW$ và hiệu suất chuyển hóa từ năng lượng nhiệt hạch sang điện năng là $H = 35\ \%$. Khối lượng nhiên liệu deuterium ($_{1}^{2}H$) tiêu thụ trong 1 ngày đêm ($86400\ s$) bằng bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 6. Nội dung câu 5 và 6: Trong các dự án nghiên cứu lò phản ứng nhiệt hạch (như dự án ITER), phản ứng tổng hợp hạt nhân giữa deuterium ($_{1}^{2}H$) và tritium ($_{1}^{3}H$) được chọn làm phản ứng chính theo phương trình:
+Giả sử một nhà máy điện nhiệt hạch hoạt động liên tục với công suất phát điện ổn định $P = 500\ MW$ và hiệu suất chuyển hóa từ năng lượng nhiệt hạch sang điện năng là $H = 35\ \%$. Khối lượng nhiên liệu deuterium ($_{1}^{2}H$) tiêu thụ trong 1 ngày đêm ($86400\ s$) bằng bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,15
 Lời giải: $A = Pt = 500.10^{6}.86400 = 4,32.10^{13}$ J
 $Q = \frac{A}{H} = \frac{4,32.10^{13}}{0,35}$ J

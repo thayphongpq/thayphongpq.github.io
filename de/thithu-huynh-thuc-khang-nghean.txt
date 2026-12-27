@@ -151,9 +151,9 @@ Lời giải: a) Đúng: Khi hơ nóng ống nghiệm, nhiệt độ tuyệt đ�
 b) Sai: Theo định luật I nhiệt động lực học $Q = \Delta U + A'$, nhiệt lượng $Q$ mà khí nhận được một phần làm tăng nội năng $\Delta U$ của khối khí (tăng nhiệt độ) và một phần mới chuyển thành công $A'$ đẩy nút bấc bật ra ngoài.
 c) Đúng: Khi nút bấc chưa bật ra, thể tích khối khí trong ống nghiệm không đổi nên khoảng cách trung bình giữa các phân tử khí không đổi, do đó thế năng tương tác phân tử không đổi.
 d) Sai: Khi nút bấc chưa bật ra ($A = 0$), khối khí nhận nhiệt lượng $Q > 0$ nên độ biến thiên nội năng $\Delta U = Q > 0$, tức nội năng của khối khí tăng lên.
-Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h5.png
 
 Câu 3. Đun nóng một vật rắn và theo dõi quá trình chuyển thể của nó theo nhiệt độ. Từ số liệu thu được, người ta vẽ đồ thị biểu diễn nhiệt độ của vật theo thời gian như hình vẽ.
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h5.png
 a) Tại thời điểm t$_{1}$, vật ở thể rắn. (Đ)
 b) Nhiệt độ sôi của chất là 17 $^{o}$C. (S)
 c) Tại thời điểm t$_{2}$ vật đã nóng chảy hoàn toàn. (S)

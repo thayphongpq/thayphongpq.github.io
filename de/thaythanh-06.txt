@@ -136,6 +136,7 @@ Lời giải: Khi khung đi vào vùng từ trường, từ thông hướng vào
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một nhóm học sinh thảo luận về quá trình nóng chảy của nước đá và đề xuất giả thuyết: "Khi tăng công suất của dây điện trở đốt nóng, nhiệt độ nóng chảy của nước đá trong phễu sẽ tăng lên nhưng nhiệt nóng chảy riêng $\lambda$ của nước đá vẫn không đổi." Để kiểm tra giả thuyết, nhóm lắp đặt bộ thí nghiệm như hình vẽ gồm: phễu thủy tinh chứa vụn nước đá tinh khiết đang tan ở áp suất khí quyển tiêu chuẩn, dây điện trở nối với nguồn điện qua oát kế, cốc hứng nước tan đặt trên cân điện tử và một nhiệt kế có độ chia nhỏ nhất ${0,1}^{o}C$ cắm vào khối đá. Nhóm tiến hành đo tốc độ tăng khối lượng nước trong cốc hứng và theo dõi số chỉ nhiệt kế ứng với hai mức công suất khác nhau của oát kế (biết phần nhiệt lượng đá nhận từ môi trường trong cùng khoảng thời gian là nhỏ và không đổi).
+Hình: de/hinh/thaythanh-06-h4.png
 a) Trong suốt quá trình nước đá đang tan ở cả hai mức công suất, số chỉ của nhiệt kế cắm trong khối đá tinh khiết vẫn giữ ở $0^{o}C$. (Đ)
 b) Khi tăng công suất điện trên oát kế, tốc độ tăng khối lượng nước chảy xuống cốc hứng tăng lên. (Đ)
 c) Nếu không trừ đi lượng nước đá tự tan do nhận nhiệt từ không khí xung quanh trước khi bật nguồn điện, giá trị nhiệt nóng chảy riêng tính được sẽ lớn hơn giá trị thực tế. (S)
@@ -178,7 +179,8 @@ c) Đúng: Nhiên liệu deuterium có thể tách từ nước biển rất d�
 d) Đúng: Thời gian (giảm), khoảng cách (tăng, cường độ bức xạ giảm theo bình phương khoảng cách) và che chắn (chì, bê tông...) là ba nguyên tắc cốt lõi của an toàn bức xạ.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Khối lượng khí helium đã bơm vào bóng bằng bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 1. Nội dung câu 1 và 2: Một quả bóng thám không khí tượng có vỏ đàn hồi chứa khí helium (coi là khí lí tưởng). Trước khi thả tại mặt đất ở nhiệt độ $t_{1} = 27{^\circ}C$ và áp suất khí quyển $p_{1} = 100kPa$, người ta bơm khí helium vào bóng sao cho bóng đạt thể tích $V_{1} = 5m^{3}$; do sức căng của vỏ đàn hồi, áp suất khí bên trong bóng lớn hơn áp suất khí quyển bên ngoài một lượng $\Delta p_{1} = 2,0\ kPa$. Biết khối lượng mol của helium là $M = 4g/mol$. Giả sử nhiệt độ khí trong bóng luôn cân bằng với môi trường.
+Khối lượng khí helium đã bơm vào bóng bằng bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,82
 Lời giải: Áp suất khí bên trong bóng ở mặt đất:
 $p_{trong,1} = p_{1} + \Delta p_{1} = 100 + 2,0 = 102kPa = 1,02.10^{5}Pa$.
@@ -186,31 +188,34 @@ Nhiệt độ tuyệt đối ban đầu: $T_{1} = 27 + 273 = 300K$.
 Khối lượng khí helium: $m = n_{1}M = \frac{p_{trong,1}V_{1}}{RT_{1}}.M = \frac{1,02.10^{5}.5}{8,31.300}.4.10^{- 3} \approx 0,82$ kg.
 Đáp án: 0,82
 
-Câu 2. Khi bóng bay lên đến độ cao $h$, nhiệt độ không khí xung quanh là $t_{2} = - 56{^\circ}C$, áp suất khí trong bóng giảm còn $p_{trong} = 10,2\ kPa$ và trong quá trình bay lên có $1\ \%$ lượng khí helium bị rò rỉ ra ngoài qua van an toàn. Thể tích của quả bóng ở độ cao $h$ bằng bao nhiêu $m^{3}$ (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 2. Nội dung câu 1 và 2: Một quả bóng thám không khí tượng có vỏ đàn hồi chứa khí helium (coi là khí lí tưởng). Trước khi thả tại mặt đất ở nhiệt độ $t_{1} = 27{^\circ}C$ và áp suất khí quyển $p_{1} = 100kPa$, người ta bơm khí helium vào bóng sao cho bóng đạt thể tích $V_{1} = 5m^{3}$; do sức căng của vỏ đàn hồi, áp suất khí bên trong bóng lớn hơn áp suất khí quyển bên ngoài một lượng $\Delta p_{1} = 2,0\ kPa$. Biết khối lượng mol của helium là $M = 4g/mol$. Giả sử nhiệt độ khí trong bóng luôn cân bằng với môi trường.
+Khi bóng bay lên đến độ cao $h$, nhiệt độ không khí xung quanh là $t_{2} = - 56{^\circ}C$, áp suất khí trong bóng giảm còn $p_{trong} = 10,2\ kPa$ và trong quá trình bay lên có $1\ \%$ lượng khí helium bị rò rỉ ra ngoài qua van an toàn. Thể tích của quả bóng ở độ cao $h$ bằng bao nhiêu $m^{3}$ (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 35,8
 Lời giải: Ở độ cao $h$: nhiệt độ tuyệt đối $T_{2} = - 56 + 273 = 217K$
 Lượng khí còn lại trong bóng: $n_{2} = (1 - 0,01)n_{1} = 0,99n_{1}$.
 Từ $pV = nRT$ ⇒ $\frac{p_{trong,2}}{p_{trong,1}}.\frac{V_{2}}{V_{1}} = \frac{n_{2}}{n_{1}}.\frac{T_{2}}{T_{1}}$ ⇒ $\frac{10,2}{102}.\frac{V_{2}}{5} = 0,99.\frac{217}{300}$ ⇒ $V_{2} \approx 35,8m^{3}$.
 Đáp án: 35,8
-**Nội dung câu 3 và 4:** Trong một khối phổ kế dùng để phân tích các đồng vị của nguyên tố Neon (hình vẽ), hỗn hợp hai loại ion dương $_{10}^{20}{Ne⁺}$ (khối lượng $m_{1} = 20$ amu) và $_{10}^{22}{Ne⁺}$ (khối lượng $m_{2} = 22$ amu) đều mang điện tích $q = + 1,60.10^{- 19}$ C được tăng tốc từ trạng thái đứng yên qua hiệu điện thế $U = 2000$ V, sau đó bay vuông góc vào vùng từ trường đều có cảm ứng từ $B = 0,25$ T. Các ion chuyển động theo nửa đường tròn và đập vào tấm kính ảnh đặt vuông góc với mặt phẳng quỹ đạo. Lấy $1amu = 1,66.10^{- 27}$ kg.
-Hình: de/hinh/thaythanh-06-h7.png
 
-Câu 3. Tốc độ của ion $_{10}^{20}{Ne⁺}$ ngay khi đi vào vùng từ trường bằng bao nhiêu $km/s$ (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 3. Nội dung câu 3 và 4: Trong một khối phổ kế dùng để phân tích các đồng vị của nguyên tố Neon (hình vẽ), hỗn hợp hai loại ion dương $_{10}^{20}{Ne⁺}$ (khối lượng $m_{1} = 20$ amu) và $_{10}^{22}{Ne⁺}$ (khối lượng $m_{2} = 22$ amu) đều mang điện tích $q = + 1,60.10^{- 19}$ C được tăng tốc từ trạng thái đứng yên qua hiệu điện thế $U = 2000$ V, sau đó bay vuông góc vào vùng từ trường đều có cảm ứng từ $B = 0,25$ T. Các ion chuyển động theo nửa đường tròn và đập vào tấm kính ảnh đặt vuông góc với mặt phẳng quỹ đạo. Lấy $1amu = 1,66.10^{- 27}$ kg.
+Hình: de/hinh/thaythanh-06-h7.png
+Tốc độ của ion $_{10}^{20}{Ne⁺}$ ngay khi đi vào vùng từ trường bằng bao nhiêu $km/s$ (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 139
 Lời giải: Áp dụng định lí động năng trong vùng điện trường tăng tốc:
 $$\frac{1}{2}m_{1}v_{1}^{2} = qU \Rightarrow v_{1} = \sqrt{\frac{2qU}{m_{1}}} = \sqrt{\frac{2.1,60.10^{- 19}.2000}{20.1,66.10^{- 27}}} \approx 1,39.10^{5}m/s = 139km/s$$
 Đáp án: 139
 
-Câu 4. Khoảng cách giữa hai vệt đen do ion $_{10}^{20}{Ne⁺}$ và $_{10}^{22}{Ne⁺}$ tạo ra trên tấm kính ảnh bằng bao nhiêu milimét (mm) (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 4. Nội dung câu 3 và 4: Trong một khối phổ kế dùng để phân tích các đồng vị của nguyên tố Neon (hình vẽ), hỗn hợp hai loại ion dương $_{10}^{20}{Ne⁺}$ (khối lượng $m_{1} = 20$ amu) và $_{10}^{22}{Ne⁺}$ (khối lượng $m_{2} = 22$ amu) đều mang điện tích $q = + 1,60.10^{- 19}$ C được tăng tốc từ trạng thái đứng yên qua hiệu điện thế $U = 2000$ V, sau đó bay vuông góc vào vùng từ trường đều có cảm ứng từ $B = 0,25$ T. Các ion chuyển động theo nửa đường tròn và đập vào tấm kính ảnh đặt vuông góc với mặt phẳng quỹ đạo. Lấy $1amu = 1,66.10^{- 27}$ kg.
+Hình: de/hinh/thaythanh-06-h7.png
+Khoảng cách giữa hai vệt đen do ion $_{10}^{20}{Ne⁺}$ và $_{10}^{22}{Ne⁺}$ tạo ra trên tấm kính ảnh bằng bao nhiêu milimét (mm) (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 11,2
 Lời giải: Trong từ trường đều, lực Lorentz đóng vai trò lực hướng tâm: $qvB = \frac{mv^{2}}{R} \Rightarrow R = \frac{mv}{qB} = \frac{1}{B}\sqrt{\frac{2mU}{q}}$
 Mỗi ion đi được nửa đường tròn nên khoảng cách từ khe vào đến vệt đen trên kính ảnh đúng bằng đường kính quỹ đạo $D = 2R$.
 Khoảng cách giữa hai vệt đen là: $\Delta D = D_{2} - D_{1} = 2(R_{2} - R_{1}) = \frac{2}{B}\sqrt{\frac{2U}{q}}\left( \sqrt{m_{2}} - \sqrt{m_{1}} \right)$
 ⇒ $\Delta D = \frac{2}{0,25}\sqrt{\frac{2.2000}{1,60.10^{- 19}}}\left( \sqrt{22.1,66.10^{- 27}} - \sqrt{20.1,66.10^{- 27}} \right) \approx 0,0112m = 11,2$ mm.
 Đáp án: 11,2
-**Nội dung câu 5 và 6:** Trong y học hạt nhân, đồng vị phóng xạ $_{53}^{131}I$ (chu kì bán rã $T = 8,0$ ngày) được sử dụng để điều trị ung thư tuyến giáp. Một bệnh nhân được uống một liều thuốc phóng xạ chứa $_{53}^{131}I$ có độ phóng xạ ban đầu $H_{0} = 4,5.10^{9}$ Bq. Biết rằng chỉ có $60\%$ lượng đồng vị $_{53}^{131}I$ đi vào cơ thể tập trung tại tuyến giáp, phần còn lại được đào thải nhanh chóng ra ngoài. Tại tuyến giáp, năng lượng trung bình mà mô tuyến giáp hấp thụ từ mỗi phân rã của $_{53}^{131}I$ là $\overline{E} = 0,20$ MeV. Khối lượng tuyến giáp của bệnh nhân là $m = 25$ g.
 
-Câu 5. Khối lượng đồng vị $_{53}^{131}I$ nguyên chất có trong liều thuốc ban đầu bằng bao nhiêu micrôgam ($\mu g$) (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 5. Nội dung câu 5 và 6: Trong y học hạt nhân, đồng vị phóng xạ $_{53}^{131}I$ (chu kì bán rã $T = 8,0$ ngày) được sử dụng để điều trị ung thư tuyến giáp. Một bệnh nhân được uống một liều thuốc phóng xạ chứa $_{53}^{131}I$ có độ phóng xạ ban đầu $H_{0} = 4,5.10^{9}$ Bq. Biết rằng chỉ có $60\%$ lượng đồng vị $_{53}^{131}I$ đi vào cơ thể tập trung tại tuyến giáp, phần còn lại được đào thải nhanh chóng ra ngoài. Tại tuyến giáp, năng lượng trung bình mà mô tuyến giáp hấp thụ từ mỗi phân rã của $_{53}^{131}I$ là $\overline{E} = 0,20$ MeV. Khối lượng tuyến giáp của bệnh nhân là $m = 25$ g.
+Khối lượng đồng vị $_{53}^{131}I$ nguyên chất có trong liều thuốc ban đầu bằng bao nhiêu micrôgam ($\mu g$) (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,98
 Lời giải: Đổi chu kì bán rã $T = 8,0.24.60.60 = 691200$ s.
 Số hạt nhân $_{53}^{131}I$ có trong liều thuốc ban đầu:
@@ -218,7 +223,8 @@ $$N_{0} = \frac{H_{0}}{\lambda} = \frac{H_{0}T}{ln2} = \frac{4,5.10^{9}.691200}{
 Khối lượng đồng vị $_{53}^{131}I$ ban đầu: $m_{I} = \frac{N_{0}}{N_{A}}.M = \frac{4,48736.10^{15}}{6,02.10^{23}}.131 \approx 9,8.10^{- 7}g \approx 0,98\mu g$
 Đáp án: 0,98
 
-Câu 6. Liều hấp thụ (năng lượng bức xạ hấp thụ trên một đơn vị khối lượng mô, đơn vị $J/kg$ hay $Gy$) mà tuyến giáp nhận được sau $16$ ngày kể từ lúc uống thuốc bằng $x.10^{3}$ Gy. Giá trị của x bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
+Câu 6. Nội dung câu 5 và 6: Trong y học hạt nhân, đồng vị phóng xạ $_{53}^{131}I$ (chu kì bán rã $T = 8,0$ ngày) được sử dụng để điều trị ung thư tuyến giáp. Một bệnh nhân được uống một liều thuốc phóng xạ chứa $_{53}^{131}I$ có độ phóng xạ ban đầu $H_{0} = 4,5.10^{9}$ Bq. Biết rằng chỉ có $60\%$ lượng đồng vị $_{53}^{131}I$ đi vào cơ thể tập trung tại tuyến giáp, phần còn lại được đào thải nhanh chóng ra ngoài. Tại tuyến giáp, năng lượng trung bình mà mô tuyến giáp hấp thụ từ mỗi phân rã của $_{53}^{131}I$ là $\overline{E} = 0,20$ MeV. Khối lượng tuyến giáp của bệnh nhân là $m = 25$ g.
+Liều hấp thụ (năng lượng bức xạ hấp thụ trên một đơn vị khối lượng mô, đơn vị $J/kg$ hay $Gy$) mà tuyến giáp nhận được sau $16$ ngày kể từ lúc uống thuốc bằng $x.10^{3}$ Gy. Giá trị của x bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 2,6
 Lời giải: Số hạt nhân $_{53}^{131}I$ tập trung tại tuyến giáp ban đầu là
 $N_{tg} = 60\%.N_{0} = 0,60.4,48736.10^{15} \approx 2,6924.10^{15}$ hạt.

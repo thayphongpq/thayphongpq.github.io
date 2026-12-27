@@ -89,6 +89,7 @@ Lời giải: Đổi $m = 2,5\ g = 0,0025\ kg$. Độ lớn gia tốc thu đư�
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một nhóm học sinh tiến hành thí nghiệm kiểm chứng tính chất của chuyển động rơi tự do và xác định gia tốc rơi tự do bằng bộ dụng cụ như hình vẽ gồm: (1) nam châm điện, (2) vật bằng thép hình trụ, (3) cổng quang điện, (4) công tắc kép, (5) đồng hồ đo thời gian hiện số, (6) máng đứng có đế ba chân và dây dọi. Nhóm thực hiện quy trình thí nghiệm như sau:
+Hình: de/hinh/vl10-gk1-ttlt-ma04-h2.png
 (I). Căn chỉnh máng đứng thẳng đứng bằng dây dọi; nối nam châm điện với ổ A và cổng quang điện với ổ B ở mặt sau đồng hồ đo thời gian hiện số.
 (II). Đặt trụ thép tiếp xúc với nam châm điện ở đầu trên máng đứng, cố định cổng quang điện cách đầu dưới trụ thép một đoạn h = 0,20 m và đưa số chỉ đồng hồ về 0,000.
 (III). Nhấn nút công tắc kép để thả trụ thép rơi tự do qua cổng quang điện và ghi lại thời gian rơi t hiển thị trên đồng hồ.

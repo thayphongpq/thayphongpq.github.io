@@ -197,6 +197,7 @@ Suy ra $c_{C} = 3c_{B}$.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Để kiểm tra thời gian ngắt mạch của một cầu chì khi đoản mạch, một học sinh mắc cầu chì vào nguồn điện như hình vẽ. Biết nguồn điện có suất điện động $E = 14\text{ }V$, điện trở trong $r = 0,25\Omega$, cầu chì được làm từ dây chì có điện trở $R = 11,25\Omega$ và có khối lượng 0,1g, nhiệt dung riêng của chì là 130 J/ kgK, nhiệt độ nóng chảy của chì là 327,5°C, nhiệt độ ban đầu của cầu chì khi chưa đóng mạch là 27°C. Cho rằng dây chì sẽ đứt ngay khi nó đạt nhiệt độ nóng chảy, bỏ qua nhiệt lượng toả ra môi trường bên ngoài của cầu chì. Thời gian từ thời điểm đóng mạch đến thời điểm dây chì bị đứt là bao nhiêu giây? (Kết quả làm tròn đến chữ số hàng phần trăm)
+Hình: de/hinh/thithu-viet-yen2-bacninh-h3.png
 Đáp án: 0,23
 Lời giải: Cường độ dòng điện chạy trong mạch khi đóng khóa K là: $I = \frac{E}{R + r} = \frac{14}{11,25 + 0,25} = \frac{28}{23}\text{~(A)}$
 Công suất tỏa nhiệt trên dây cầu chì là: $\mathcal{P =}I^{2}R = \left( \frac{28}{23} \right)^{2}.11,25 = \frac{8820}{529}\text{~(W)}$

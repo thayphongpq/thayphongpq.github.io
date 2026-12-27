@@ -204,12 +204,14 @@ Nhiệt có ích: $\mathit{Q} = 25 \cdot 4200 \cdot (100 - 25) = 7875000$ J $= 2
 Tiền tiết kiệm trong 30 ngày: $\mathit{C} = \Delta\ \mathit{E} \cdot 30 \cdot 2800 = 90073,5294$ đồng, bằng 90,1 nghìn đồng sau khi làm tròn.
 
 Câu 5. Dùng thông tin sau cho câu 5 và câu 6: Một ấm nhôm chứa nước ở nhiệt độ 20°C được đun nóng bằng một bếp điện. Sự biến thiên nhiệt độ của hệ (nước và ấm) theo nhiệt lượng cung cấp được biểu diễn trên đồ thị như hình vẽ. Biết nhiệt dung riêng của nước là 4200 J/(kg. K); nhiệt dung riêng của nhôm là 880 J/(kg. K); nhiệt hóa hơi riêng của nước là 2,3 · $10^{6}$ J/kg. Bỏ qua sự tỏa nhiệt ra môi trường không khí.
+Hình: de/hinh/thithu-cai-nuoc-camau-h6.png
 Khối lượng nước đã hoá hơi ở 100°C bằng bao nhiêu kg? (Kết quả làm tròn đến chữ số hàng phần mười)
 Đáp án: 0,1
 Lời giải: Đoạn nằm ngang ở 100°C kéo dài từ $\mathit{Q}_{1} = 115$ kJ đến $\mathit{Q}_{2} = 345$ kJ nên nhiệt lượng hóa hơi là $\Delta\ \mathit{Q} = 230000$ J.
 $\mathit{m}_{hơi} = \frac{\Delta\ \mathit{Q}}{\mathit{L}} = \frac{230000}{2,3 \cdot 10^{6}} = 0,1$ kg.
 
 Câu 6. Dùng thông tin sau cho câu 5 và câu 6: Một ấm nhôm chứa nước ở nhiệt độ 20°C được đun nóng bằng một bếp điện. Sự biến thiên nhiệt độ của hệ (nước và ấm) theo nhiệt lượng cung cấp được biểu diễn trên đồ thị như hình vẽ. Biết nhiệt dung riêng của nước là 4200 J/(kg. K); nhiệt dung riêng của nhôm là 880 J/(kg. K); nhiệt hóa hơi riêng của nước là 2,3 · $10^{6}$ J/kg. Bỏ qua sự tỏa nhiệt ra môi trường không khí.
+Hình: de/hinh/thithu-cai-nuoc-camau-h6.png
 Khối lượng của ấm nhôm bằng bao nhiêu kg? (Kết quả làm tròn đến chữ số hàng phần mười)
 Đáp án: 1,2
 Lời giải: Sau đoạn nằm ngang, nhiệt độ tiếp tục tăng trên 100°C: lượng nước ban đầu đã hóa hơi hết. Vì vậy khối lượng nước ban đầu là 0,1 kg như câu 5.

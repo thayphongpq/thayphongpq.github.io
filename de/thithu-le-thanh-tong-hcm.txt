@@ -134,6 +134,7 @@ Lời giải: Khi hai vật có cùng nhiệt độ tiếp xúc nhau, chúng ở
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một lượng khí xác định (coi như khí lí tưởng) được đặt trong xi lanh như hình bên. Cung cấp một nhiệt lượng Q bằng cách hơ nóng khối khí bằng đèn cồn và nhận thấy nhiệt độ khối khí tăng lên, đẩy pít tông lên một đoạn. Không có mất mát nhiệt lượng từ khối khí ra môi trường.
+Hình: de/hinh/thithu-le-thanh-tong-hcm-h3.png
 a) Các phân tử khí chuyển động hỗn loạn nhanh hơn. (Đ)
 b) Khi khối khí giãn nở đẩy pít tông đi lên ta nói khối khí thực hiện công. (Đ)
 c) Công của khối khí đẩy pít tông đi lên đúng bằng nhiệt lượng mà nó nhận được. Nội năng của khối khí không đổi. (S)

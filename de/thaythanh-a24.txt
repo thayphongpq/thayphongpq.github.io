@@ -157,9 +157,9 @@ Lời giải: a) Sai: Đường kéo dài $AB$ đi qua gốc $O$ trên đồ th�
 b) Đúng: Quá trình $B \rightarrow C$ là quá trình đẳng nhiệt ($T = hằng\ số$) có áp suất $p$ giảm nên thể tích $V$ tăng lên. Do số phân tử không đổi mà thể tích tăng, mật độ phân tử khí giảm đi.
 c) Đúng: Quá trình $C \rightarrow A$ là quá trình đẳng áp ($p = hằng\ số$) có nhiệt độ $T$ giảm nên thể tích $V$ giảm (khí bị nén, nhận công $A > 0$) và nội năng giảm ($\Delta U < 0$). Từ $\Delta U = A + Q \Rightarrow Q = \Delta U - A < 0$, khí tỏa nhiệt.
 d) Đúng: Trạng thái $B$ và trạng thái $C$ có cùng nhiệt độ tuyệt đối $T$, mà động năng trung bình của phân tử khí lí tưởng chỉ phụ thuộc vào $T$ nên chúng bằng nhau.
-Hình: de/hinh/thaythanh-a24-h9.png
 
 Câu 3. Để kiểm tra giả thuyết "Lực từ tác dụng lên đoạn dây dẫn mang dòng điện đặt vuông góc với đường sức từ tỉ lệ thuận với cường độ dòng điện chạy qua dây", một học sinh đặt một nam châm chữ U lên đĩa của cân điện tử (đã bấm nút trừ bì về số $0$) rồi đặt một đoạn dây dẫn thẳng nằm ngang cố định bằng giá đỡ cách điện xuyên qua khoảng giữa hai cực nam châm (hình vẽ). Khi đóng khóa K để dòng điện $I$ chạy qua dây theo chiều đi vào mặt phẳng hình vẽ, học sinh quan sát số chỉ của cân.
+Hình: de/hinh/thaythanh-a24-h9.png
 a) Trong khoảng không gian giữa hai cực của nam châm, vectơ cảm ứng từ $\overrightarrow{B}$ hướng từ cực $N$ sang cực $S$ và lực từ tác dụng lên đoạn dây dẫn hướng thẳng đứng xuống dưới. (Đ)
 b) Theo định luật III Newton, lực từ do nam châm tác dụng lên dây dẫn hướng xuống sẽ kéo theo phản lực do dây dẫn tác dụng lên nam châm hướng thẳng đứng lên trên. (Đ)
 c) Khi dòng điện có chiều đi vào mặt phẳng hình vẽ như trên, số chỉ của cân điện tử sẽ hiển thị giá trị âm (hoặc giảm đi so với lúc chưa có dòng điện). (Đ)

@@ -76,9 +76,9 @@ A. 4.
 C. 1.
 D. 2.
 Lời giải: Xét từng phát biểu: (a) Đúng, chất rắn vô định hình không có cấu trúc tinh thể; (b) Sai, chất rắn vô định hình không có nhiệt độ nóng chảy xác định; (c) Đúng, chất rắn nói chung có hình dạng xác định; (d) Đúng, khi nung nóng chúng mềm dần rồi chuyển sang thể lỏng. Vậy có 3 phát biểu đúng. **Chọn B**
-Hình: de/hinh/thithu-nk-ltt-hcm-de2-h3.png
 
 Câu 10. Một mạch điện kín hình tròn được đặt trong từ trường đều như hình bên. Khi mạch điện ở vị trí nào thì độ lớn từ thông qua mạch lớn nhất?
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h3.png
 A. 2.
 B. 1.
 C. 4.
@@ -161,9 +161,9 @@ a) Đúng: Quá trình chất chuyển từ thể lỏng sang thể khí (gồm 
 b) Sai: Ở bước 2, trước khi đạt tới nhiệt độ sôi, nước bay hơi ở bề mặt thoáng; khi nước sôi, sự hóa hơi diễn ra đồng thời cả ở bên trong lòng chất lỏng và trên bề mặt thoáng.
 c) Sai: Ở bước 3, nước đang sôi (chuyển thể từ lỏng sang hơi) nên nhiệt độ của nước trong cốc giữ nguyên không đổi ở nhiệt độ sôi.
 d) Đúng: Ở bước 1, nước để nơi có nắng và gió bị giảm lượng nước là do sự bay hơi xảy ra ở mặt thoáng chất lỏng.
-Hình: de/hinh/thithu-nk-ltt-hcm-de2-h10.png
 
 Câu 2. Một nhóm học sinh tiến hành thiết kế mô hình động cơ điện một chiều đơn giản (như sơ đồ hình bên) gồm: nam châm chữ U, khung dây dẫn, nguồn điện một chiều và giá đỡ.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h10.png
 Nhóm học sinh dự định sẽ tiến hành thí nghiệm như sau:
 • Bước 1: Đặt khung dây giữa hai cực nam châm sao cho khung dây nằm hoàn toàn trong vùng từ trường của nam châm chữ U và có thể quay tự do.
 • Bước 2: Nối hai đầu khung dây với nguồn điện một chiều.
@@ -213,43 +213,50 @@ d) Sai: Khi dây treo bị đứt, thanh MN rơi tự do theo phương thẳng �
 Hình: de/hinh/thithu-nk-ltt-hcm-de2-h14.png
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Giá trị nhiệt độ $T_{2}$ là bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 1. Nội dung câu 1 và 2: Một lượng khí lí tưởng có áp suất $p_{1} = 1,5.10^{5}\mspace{6mu}\text{Pa}$ và nhiệt độ $T_{1} = 210\mspace{6mu} K$ chứa trong một xilanh có tiết diện $S = 50\mspace{6mu}\text{c}\text{m}^{2}$ và được bịt kín bằng một pit-tông mỏng như hình bên. Ban đầu pit-tông cách đáy C một đoạn $BC = 0,7AC$. Khí trong xilanh được đốt nóng chậm, khi nhiệt độ của khí là $T_{2}$ thì pit-tông vừa dừng lại tại đỉnh A của xilanh, sau đó tiếp tục đốt nóng khí đến nhiệt độ $T_{3} = 360\mspace{6mu} K$. Biết xilanh có thành trong nhẵn.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h12.png
+Giá trị nhiệt độ $T_{2}$ là bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 300
 Lời giải: Trong giai đoạn pit-tông dịch chuyển từ B lên đến đỉnh A ($p_{1} = p_{2}$), áp dụng định luật Charles:
 $$\frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{S.BC}{T_{1}} = \frac{S.AC}{T_{2}} \Rightarrow T_{2} = \frac{AC}{BC}T_{1} = \frac{1}{0,7}.210 = 300\ K$$
 Đáp án: 300
 
-Câu 2. Phản lực của thành trên xilanh tác dụng lên pit-tông ở cuối quá trình bằng bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 2. Nội dung câu 1 và 2: Một lượng khí lí tưởng có áp suất $p_{1} = 1,5.10^{5}\mspace{6mu}\text{Pa}$ và nhiệt độ $T_{1} = 210\mspace{6mu} K$ chứa trong một xilanh có tiết diện $S = 50\mspace{6mu}\text{c}\text{m}^{2}$ và được bịt kín bằng một pit-tông mỏng như hình bên. Ban đầu pit-tông cách đáy C một đoạn $BC = 0,7AC$. Khí trong xilanh được đốt nóng chậm, khi nhiệt độ của khí là $T_{2}$ thì pit-tông vừa dừng lại tại đỉnh A của xilanh, sau đó tiếp tục đốt nóng khí đến nhiệt độ $T_{3} = 360\mspace{6mu} K$. Biết xilanh có thành trong nhẵn.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h12.png
+Phản lực của thành trên xilanh tác dụng lên pit-tông ở cuối quá trình bằng bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 150
 Lời giải: Từ nhiệt độ $T_{2} = 300\ K$ đến $T_{3} = 360\ K$, pit-tông bị giữ cố định ở đỉnh A nên quá trình là đẳng tích: $\frac{p_{2}}{T_{2}} = \frac{p_{3}}{T_{3}} \Rightarrow p_{3} = p_{2}.\frac{T_{3}}{T_{2}} = 1,5.10^{5}.\frac{360}{300} = 1,8.10^{5}\ Pa$
 Ban đầu pit-tông cân bằng tự do nên tổng lực bên ngoài (áp suất khí quyển và trọng lực pit-tông) cân bằng với áp lực $p_{1}S$. Ở trạng thái cuối, pit-tông cân bằng dưới tác dụng của áp lực khí bên trong $p_{3}S$, lực bên ngoài $p_{1}S$ và phản lực $N$ của gờ trên xilanh:
 $$N = (p_{3} - p_{1})S = (1,8.10^{5} - 1,5.10^{5}).50.10^{- 4} = 150\ N$$
 Đáp án: 150
-**Nội dung câu 3 và 4:** Một khung dây hình chữ nhật ABCD có kích thước $AB = 30\mspace{6mu}\text{cm}$, $BC = 20\mspace{6mu}\text{cm}$, đặt trong từ trường đều của nam châm có độ lớn cảm ứng từ $B = 0,6\mspace{6mu} T$. Cho dòng điện không đổi có cường độ $I = 5\mspace{6mu} A$ chạy qua khung dây. Tại thời điểm đang xét, mặt phẳng khung dây song song với đường sức của từ trường, cạnh BC vuông góc với $\overrightarrow{B}$.
 
-Câu 3. Lực từ tác dụng lên cạnh AB có độ lớn là bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 3. Nội dung câu 3 và 4: Một khung dây hình chữ nhật ABCD có kích thước $AB = 30\mspace{6mu}\text{cm}$, $BC = 20\mspace{6mu}\text{cm}$, đặt trong từ trường đều của nam châm có độ lớn cảm ứng từ $B = 0,6\mspace{6mu} T$. Cho dòng điện không đổi có cường độ $I = 5\mspace{6mu} A$ chạy qua khung dây. Tại thời điểm đang xét, mặt phẳng khung dây song song với đường sức của từ trường, cạnh BC vuông góc với $\overrightarrow{B}$.
+Lực từ tác dụng lên cạnh AB có độ lớn là bao nhiêu niutơn (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 0
 Lời giải: Vì mặt phẳng khung dây song song với $\overrightarrow{B}$ và cạnh BC vuông góc với $\overrightarrow{B}$ nên cạnh AB song song với đường sức từ $\overrightarrow{B}$.
 Do đó: $F_{AB} = BI.AB.sin0^{{^\circ}} = 0\ N$
 Đáp án: 0
 Hình: de/hinh/thithu-nk-ltt-hcm-de2-h15.png
 
-Câu 4. Moment ngẫu lực từ tác dụng lên khung dây ABCD có độ lớn là bao nhiêu N.m (làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 4. Nội dung câu 3 và 4: Một khung dây hình chữ nhật ABCD có kích thước $AB = 30\mspace{6mu}\text{cm}$, $BC = 20\mspace{6mu}\text{cm}$, đặt trong từ trường đều của nam châm có độ lớn cảm ứng từ $B = 0,6\mspace{6mu} T$. Cho dòng điện không đổi có cường độ $I = 5\mspace{6mu} A$ chạy qua khung dây. Tại thời điểm đang xét, mặt phẳng khung dây song song với đường sức của từ trường, cạnh BC vuông góc với $\overrightarrow{B}$.
+Moment ngẫu lực từ tác dụng lên khung dây ABCD có độ lớn là bao nhiêu N.m (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,18
 Lời giải: Diện tích khung dây là $S = AB.BC = 0,3.0,2 = 0,06{\ m}^{2}$.
 Vì mặt phẳng khung song song với $\overrightarrow{B}$ nên pháp tuyến $\overrightarrow{n}$ vuông góc với $\overrightarrow{B}$ ($\alpha = 90^{{^\circ}}$).
 Moment ngẫu lực từ là: $M = BISsin90^{{^\circ}} = 0,6.5.0,06.1 = 0,18\ N.m$
 Đáp án: 0,18
-**Nội dung câu 5 và 6:** Một bình chứa 2 kg nước ở nhiệt độ $5^{{^\circ}}C$, được đặt trên cân và hiệu chỉnh cân về số không. Một mẫu chì có khối lượng 30 g, bao xung quanh là nước đá có khối lượng $m$ (g) và tạo thành quả cầu băng ở nhiệt độ $0^{{^\circ}}C$. Treo quả cầu băng lên giá cố định như hình bên, sau đó nhúng quả cầu băng ngập hoàn toàn trong nước nhưng chưa chạm đáy thì số chỉ của cân là 225 g, sau quá trình trao đổi nhiệt thì hệ đạt trạng thái cân bằng. Cho khối lượng riêng của nước đá, nước và chì lần lượt là $D_{1} = 900\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{2} = 1000\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{3} = 11500\mspace{6mu}\text{kg/}\text{m}^{3}$. Biết nhiệt dung riêng của nước là $c = 4200\mspace{6mu}\text{J/}(\text{kg.K})$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 340000\mspace{6mu}\text{J/kg}$. Coi rằng chỉ có sự trao đổi nhiệt giữa nước và quả cầu băng, lấy gia tốc trọng trường $g = 10\mspace{6mu}\text{m/}\text{s}^{2}$.
-Hình: de/hinh/thithu-nk-ltt-hcm-de2-h13.png
 
-Câu 5. Giá trị $m$ bằng bao nhiêu gam (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 5. Nội dung câu 5 và 6: Một bình chứa 2 kg nước ở nhiệt độ $5^{{^\circ}}C$, được đặt trên cân và hiệu chỉnh cân về số không. Một mẫu chì có khối lượng 30 g, bao xung quanh là nước đá có khối lượng $m$ (g) và tạo thành quả cầu băng ở nhiệt độ $0^{{^\circ}}C$. Treo quả cầu băng lên giá cố định như hình bên, sau đó nhúng quả cầu băng ngập hoàn toàn trong nước nhưng chưa chạm đáy thì số chỉ của cân là 225 g, sau quá trình trao đổi nhiệt thì hệ đạt trạng thái cân bằng. Cho khối lượng riêng của nước đá, nước và chì lần lượt là $D_{1} = 900\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{2} = 1000\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{3} = 11500\mspace{6mu}\text{kg/}\text{m}^{3}$. Biết nhiệt dung riêng của nước là $c = 4200\mspace{6mu}\text{J/}(\text{kg.K})$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 340000\mspace{6mu}\text{J/kg}$. Coi rằng chỉ có sự trao đổi nhiệt giữa nước và quả cầu băng, lấy gia tốc trọng trường $g = 10\mspace{6mu}\text{m/}\text{s}^{2}$.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h13.png
+Giá trị $m$ bằng bao nhiêu gam (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 200
 Lời giải: Khi nhúng ngập quả cầu băng trong nước (chưa chạm đáy), lực tác dụng xuống nước làm cân chỉ $m_{cân} = 225\ g = 0,225\ kg$ đúng bằng lực đẩy Archimedes $F_{A} = D_{2}gV_{cầu}$.
 Suy ra: $D_{2}\left( \frac{m}{D_{1}} + \frac{m_{chì}}{D_{3}} \right) = m_{cân} \Rightarrow 1000\left( \frac{m}{900} + \frac{0,03}{11500} \right) = 0,225 \Rightarrow m = \frac{9207}{46000}\ kg \approx 200\ g$
 Đáp án: 200
 
-Câu 6. Khi đạt đến nhiệt độ cân bằng thì số chỉ cân bằng bao nhiêu gam (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 6. Nội dung câu 5 và 6: Một bình chứa 2 kg nước ở nhiệt độ $5^{{^\circ}}C$, được đặt trên cân và hiệu chỉnh cân về số không. Một mẫu chì có khối lượng 30 g, bao xung quanh là nước đá có khối lượng $m$ (g) và tạo thành quả cầu băng ở nhiệt độ $0^{{^\circ}}C$. Treo quả cầu băng lên giá cố định như hình bên, sau đó nhúng quả cầu băng ngập hoàn toàn trong nước nhưng chưa chạm đáy thì số chỉ của cân là 225 g, sau quá trình trao đổi nhiệt thì hệ đạt trạng thái cân bằng. Cho khối lượng riêng của nước đá, nước và chì lần lượt là $D_{1} = 900\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{2} = 1000\mspace{6mu}\text{kg/}\text{m}^{3}$, $D_{3} = 11500\mspace{6mu}\text{kg/}\text{m}^{3}$. Biết nhiệt dung riêng của nước là $c = 4200\mspace{6mu}\text{J/}(\text{kg.K})$ và nhiệt nóng chảy riêng của nước đá là $\lambda = 340000\mspace{6mu}\text{J/kg}$. Coi rằng chỉ có sự trao đổi nhiệt giữa nước và quả cầu băng, lấy gia tốc trọng trường $g = 10\mspace{6mu}\text{m/}\text{s}^{2}$.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h13.png
+Khi đạt đến nhiệt độ cân bằng thì số chỉ cân bằng bao nhiêu gam (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 211
 Lời giải: Nhiệt lượng tối đa $2\ kg$ nước tỏa ra để hạ từ $5^{{^\circ}}C$ về $0^{{^\circ}}C$ là
 $Q_{tỏa} = m_{nước}c\Delta t = 2.4200.5 = 42000\ J$.

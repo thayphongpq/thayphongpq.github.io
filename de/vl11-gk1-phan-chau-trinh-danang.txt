@@ -147,10 +147,10 @@ Lời giải: Tần số dao động riêng của con lắc lò xo là $f = \fra
 Ta có $\frac{f_{1}}{f_{2}} = \sqrt{\frac{m_{2}}{m_{1}}} \Rightarrow \frac{4}{2} = \sqrt{\frac{m_{2}}{1}} \Rightarrow m_{2} = 4kg = 4000$ g.
 Đáp án: 4000
 **PHẦN IV. Câu tự luận**. Thí sinh trả lời từ câu 1 đến câu 3.
-Hình: de/hinh/vl11-gk1-phan-chau-trinh-danang-h4.png
 
 PHẦN IV. Tự luận (không chấm điểm: em làm ra nháp, nộp bài xong đối chiếu lời giải)
 Câu 1. Một con lắc lò xo gồm vật nặng có khối lượng $m = 100$ g dao động điều hòa với chu kì $T = 0,4$ s. Chọn gốc tọa độ $O$ là vị trí cân bằng và cũng là mốc thế năng, lấy $\pi^{2} = 10$. Hình bên (H.1) là đồ thị của động năng và thế năng của con lắc theo li độ của vật trên trục $Ox$.
+Hình: de/hinh/vl11-gk1-phan-chau-trinh-danang-h4.png
 **a)** Xác định giá trị $W_{1}$.
 **b)** Khi động năng của vật nặng đạt giá trị $75\% W_{1}$, tính độ lớn hợp lực tác dụng lên vật.
 Lời giải: **a)** Đổi $m = 100g = 0,1$ kg. Tần số góc của con lắc là $\omega = \frac{2\pi}{T} = \frac{2\pi}{0,4} = 5\pi$ rad/s.

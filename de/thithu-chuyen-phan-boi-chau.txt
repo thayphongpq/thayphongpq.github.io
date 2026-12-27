@@ -211,6 +211,7 @@ $$Q = 1000 + 10^{5} \times 0,004 = 1400\, J = 1,4\, kJ.$$
 Đáp số: 1,4 kJ.
 
 Câu 2. **Dùng thông tin sau cho Câu 2 và Câu 3:** Trong một giờ thực hành Vật lí, một nhóm học sinh đề xuất phương án xác định áp suất khí quyển bằng cách sử dụng một ống thủy tinh hình trụ tiết diện đều, một đầu kín, một đầu hở chứa một giọt thủy ngân dài $h = 10$ cm để giam một cột không khí ở bên trong ống. Thí nghiệm được tiến hành ở nhiệt độ môi trường không đổi bằng 27 °C qua các giai đoạn sau:
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h7.jpeg
 Áp suất khí quyển tại nơi làm thí nghiệm bằng bao nhiêu mmHg (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 750
 Lời giải: Gọi $p_{0}$ là áp suất khí quyển và $S$ là tiết diện ống. Khi ống nằm ngang, hai mặt thủy ngân ngang mức nên áp suất khí bị nhốt là $p_{1} = p_{0}$. Khi miệng ống hướng lên, khí nằm dưới cột thủy ngân nên $p_{2} = p_{0} + 100\, mmHg$ vì cột thủy ngân dài $10\, cm = 100\, mm$.
@@ -219,6 +220,7 @@ $$p_{0} = \frac{100\ell_{2}}{\ell_{1} - \ell_{2}} = \frac{100 \times 30}{34 - 30
 Đáp số: 750 mmHg.
 
 Câu 3. **Dùng thông tin sau cho Câu 2 và Câu 3:** Trong một giờ thực hành Vật lí, một nhóm học sinh đề xuất phương án xác định áp suất khí quyển bằng cách sử dụng một ống thủy tinh hình trụ tiết diện đều, một đầu kín, một đầu hở chứa một giọt thủy ngân dài $h = 10$ cm để giam một cột không khí ở bên trong ống. Thí nghiệm được tiến hành ở nhiệt độ môi trường không đổi bằng 27 °C qua các giai đoạn sau:
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h7.jpeg
 Khi đặt ống thẳng đứng với miệng ống hướng xuống dưới, đồng thời hơ nóng nhẹ để nhiệt độ của lượng khí trong ống tăng lên đến 33 °C, thì chiều dài cột không khí trong ống bằng bao nhiêu cm (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 40
 Lời giải: Khi miệng ống hướng xuống, khí bị nhốt ở phía trên cột thủy ngân. Do đó $p_{3} = p_{0} - 100\, mmHg = 650\, mmHg$.

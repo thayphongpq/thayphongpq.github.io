@@ -187,7 +187,9 @@ c) Đúng: Khi kéo dài đường thẳng cắt trục hoành tại điểm có
 d) Sai: Từ phương trình $p = \frac{nR}{V}(t + 273)$, khi tăng số mol khí $n$, độ dốc $\frac{nR}{V}$ tăng lên nhưng đường thẳng kéo dài vẫn luôn cắt trục hoành tại cùng một điểm $- 273^{{^\circ}}C$ ($0\ K$).
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Khi hệ đạt trạng thái cân bằng mới, pít-tông đã dịch chuyển so với vị trí ban đầu một đoạn bằng bao nhiêu xentimét (cm, làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 1. Nội dung câu 1 và 2: Một xilanh nằm ngang được đóng kín hai đầu, có tổng chiều dài $L = 90\ cm$ và tiết diện ngang đều, được chia thành hai ngăn bởi một pít-tông mỏng cách nhiệt, trượt không ma sát (như hình vẽ). Ban đầu, cả hai ngăn đều chứa cùng một lượng khí lí tưởng xác định ở nhiệt độ $t_{0} = 27^{{^\circ}}C$, pít-tông nằm cân bằng ở chính giữa xilanh và áp suất khí ở mỗi ngăn đều bằng $p_{0} = 120\ kPa$. Sau đó, người ta nung nóng khí ở ngăn bên trái lên nhiệt độ $t_{1} = 177^{{^\circ}}C$ đồng thời làm lạnh khí ở ngăn bên phải xuống nhiệt độ $t_{2} = - 48^{{^\circ}}C$.
+Hình: de/hinh/thaythanh-04-h7.png
+Khi hệ đạt trạng thái cân bằng mới, pít-tông đã dịch chuyển so với vị trí ban đầu một đoạn bằng bao nhiêu xentimét (cm, làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 15
 Lời giải: Ban đầu pít-tông nằm chính giữa nên chiều dài mỗi ngăn là $l_{0} = \frac{L}{2} = 45\ cm$, nhiệt độ $T_{0} = 27 + 273 = 300\ K$.
 Khi cân bằng mới, nhiệt độ hai ngăn lần lượt là $T_{1} = 177 + 273 = 450\ K$ và $T_{2} = - 48 + 273 = 225\ K$, áp suất hai ngăn bằng nhau.
@@ -196,15 +198,17 @@ Mặt khác $l_{1} + l_{2} = 90\ cm \Rightarrow l_{1} = 60\ cm$, $l_{2} = 30\ cm
 Vậy pít-tông dịch chuyển sang phải một đoạn $\Delta x = l_{1} - l_{0} = 60 - 45 = 15\ cm$.
 Đáp án: 15
 
-Câu 2. Áp suất của khí trong mỗi ngăn khi hệ đạt trạng thái cân bằng mới là bao nhiêu kilôpascal (kPa, làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 2. Nội dung câu 1 và 2: Một xilanh nằm ngang được đóng kín hai đầu, có tổng chiều dài $L = 90\ cm$ và tiết diện ngang đều, được chia thành hai ngăn bởi một pít-tông mỏng cách nhiệt, trượt không ma sát (như hình vẽ). Ban đầu, cả hai ngăn đều chứa cùng một lượng khí lí tưởng xác định ở nhiệt độ $t_{0} = 27^{{^\circ}}C$, pít-tông nằm cân bằng ở chính giữa xilanh và áp suất khí ở mỗi ngăn đều bằng $p_{0} = 120\ kPa$. Sau đó, người ta nung nóng khí ở ngăn bên trái lên nhiệt độ $t_{1} = 177^{{^\circ}}C$ đồng thời làm lạnh khí ở ngăn bên phải xuống nhiệt độ $t_{2} = - 48^{{^\circ}}C$.
+Hình: de/hinh/thaythanh-04-h7.png
+Áp suất của khí trong mỗi ngăn khi hệ đạt trạng thái cân bằng mới là bao nhiêu kilôpascal (kPa, làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 135
 Lời giải: Áp dụng phương trình trạng thái cho lượng khí ở ngăn bên trái:
 $\frac{p_{0}Sl_{0}}{T_{0}} = \frac{p'Sl_{1}}{T_{1}} \Rightarrow p' = p_{0}.\frac{l_{0}}{l_{1}}.\frac{T_{1}}{T_{0}} = 120.\frac{45}{60}.\frac{450}{300} = 135\ kPa$.
 Đáp án: 135
-**Nội dung câu 3 và 4:** Một khung dây dẫn phẳng hình vuông cạnh $a = 20\ cm$, gồm $N = 100$ vòng dây quấn sát nhau, có điện trở toàn phần của khung là $r = 2,0\ \Omega$, được nối với điện trở ngoài $R = 8,0\ \Omega$ thành một mạch kín. Đặt khung dây cố định trong một từ trường đều sao cho mặt phẳng khung dây luôn hợp với vectơ cảm ứng từ $\overrightarrow{B}$ một góc $\alpha = 30^{{^\circ}}$. Cảm ứng từ $\overrightarrow{B}$ có hướng không đổi nhưng độ lớn $B$ biến thiên theo thời gian $t$ được biểu diễn như đồ thị hình bên.
-Hình: de/hinh/thaythanh-04-h8.png
 
-Câu 3. Tổng nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian từ $t = 0$ đến $t = 0,5\ s$ là bao nhiêu jun (J)?
+Câu 3. Nội dung câu 3 và 4: Một khung dây dẫn phẳng hình vuông cạnh $a = 20\ cm$, gồm $N = 100$ vòng dây quấn sát nhau, có điện trở toàn phần của khung là $r = 2,0\ \Omega$, được nối với điện trở ngoài $R = 8,0\ \Omega$ thành một mạch kín. Đặt khung dây cố định trong một từ trường đều sao cho mặt phẳng khung dây luôn hợp với vectơ cảm ứng từ $\overrightarrow{B}$ một góc $\alpha = 30^{{^\circ}}$. Cảm ứng từ $\overrightarrow{B}$ có hướng không đổi nhưng độ lớn $B$ biến thiên theo thời gian $t$ được biểu diễn như đồ thị hình bên.
+Hình: de/hinh/thaythanh-04-h8.png
+Tổng nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian từ $t = 0$ đến $t = 0,5\ s$ là bao nhiêu jun (J)?
 Đáp án: 1,2
 Lời giải: Diện tích một vòng dây: $S = a^{2} = 0,2^{2} = 0,04{\ m}^{2}$. Vì mặt phẳng khung hợp với $\overrightarrow{B}$ góc $30^{{^\circ}}$ nên góc giữa vectơ pháp tuyến $\overrightarrow{n}$ và $\overrightarrow{B}$ là $60^{{^\circ}}$
 Giai đoạn 1 ($0 \leq t \leq 0,2\ s$): $e_{1} = NScos60^{{^\circ}}.\frac{\Delta B_{1}}{\Delta t_{1}} = 100.0,04.0,5.\frac{0,5 - 0}{0,2} = 5\ V$
@@ -216,13 +220,15 @@ Nhiệt lượng tỏa ra trên điện trở $R$ trong khoảng thời gian t�
 $Q_{R} = (I_{1}^{2}\Delta t_{1} + I_{3}^{2}\Delta t_{3})R = (0,5^{2}.0,2 + 1,0^{2}.0,1).8,0 = 1,2\ J$.
 Đáp án: 1,2
 
-Câu 4. Nếu quá trình biến thiên trên lặp lại tuần hoàn với chu kì $T = 0,5\ s$ thì cường độ dòng điện hiệu dụng chạy qua điện trở $R$ bằng bao nhiêu ampe (A, làm tròn kết quả đến chữ số hàng phần trăm)?
+Câu 4. Nội dung câu 3 và 4: Một khung dây dẫn phẳng hình vuông cạnh $a = 20\ cm$, gồm $N = 100$ vòng dây quấn sát nhau, có điện trở toàn phần của khung là $r = 2,0\ \Omega$, được nối với điện trở ngoài $R = 8,0\ \Omega$ thành một mạch kín. Đặt khung dây cố định trong một từ trường đều sao cho mặt phẳng khung dây luôn hợp với vectơ cảm ứng từ $\overrightarrow{B}$ một góc $\alpha = 30^{{^\circ}}$. Cảm ứng từ $\overrightarrow{B}$ có hướng không đổi nhưng độ lớn $B$ biến thiên theo thời gian $t$ được biểu diễn như đồ thị hình bên.
+Hình: de/hinh/thaythanh-04-h8.png
+Nếu quá trình biến thiên trên lặp lại tuần hoàn với chu kì $T = 0,5\ s$ thì cường độ dòng điện hiệu dụng chạy qua điện trở $R$ bằng bao nhiêu ampe (A, làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,55
 Lời giải: $Q_{R} = I^{2}Rt \Rightarrow 1,2 = I^{2}.8.0,5 \Rightarrow I \approx 0,55A$
 Đáp án: 0,55
-**Nội dung câu 5 và 6:** Trong các thiết bị vũ trụ hoạt động ngắn ngày hoặc xe tự hành trên Mặt Trăng, người ta thường dùng các bộ nguồn sưởi đồng vị phóng xạ (RHU) chứa chất phóng xạ tinh khiết polonium $_{84}^{210}\text{Po}$ có chu kì bán rã $T = 138\text{~ngày}$ nhằm giữ ấm cho các linh kiện điện tử. Mỗi hạt nhân $_{84}^{210}\text{Po}$ phóng xạ $\alpha$ tạo thành hạt nhân con bền là chì $_{82}^{206}\text{Pb}$ và tỏa ra năng lượng $\Delta E = 5,40\text{~MeV}$. Ban đầu ($t = 0$), người ta nạp vào bộ nguồn một mẫu tinh khiết $_{84}^{210}\text{Po}$ có khối lượng $m_{0} = 21,0\text{~mg}$. Biết khối lượng mol của các hạt nhân xấp xỉ bằng số khối tính theo $\text{g/mol}$, toàn bộ năng lượng tỏa ra từ các phân rã đều chuyển hóa thành nhiệt năng trong khối nguồn.
 
-Câu 5. Tại thời điểm $t = 138$ ngày kể từ lúc nạp mẫu, công suất nhiệt tức thời của nguồn phóng xạ này bằng bao nhiêu oát (W)? (Làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 5. Nội dung câu 5 và 6: Trong các thiết bị vũ trụ hoạt động ngắn ngày hoặc xe tự hành trên Mặt Trăng, người ta thường dùng các bộ nguồn sưởi đồng vị phóng xạ (RHU) chứa chất phóng xạ tinh khiết polonium $_{84}^{210}\text{Po}$ có chu kì bán rã $T = 138\text{~ngày}$ nhằm giữ ấm cho các linh kiện điện tử. Mỗi hạt nhân $_{84}^{210}\text{Po}$ phóng xạ $\alpha$ tạo thành hạt nhân con bền là chì $_{82}^{206}\text{Pb}$ và tỏa ra năng lượng $\Delta E = 5,40\text{~MeV}$. Ban đầu ($t = 0$), người ta nạp vào bộ nguồn một mẫu tinh khiết $_{84}^{210}\text{Po}$ có khối lượng $m_{0} = 21,0\text{~mg}$. Biết khối lượng mol của các hạt nhân xấp xỉ bằng số khối tính theo $\text{g/mol}$, toàn bộ năng lượng tỏa ra từ các phân rã đều chuyển hóa thành nhiệt năng trong khối nguồn.
+Tại thời điểm $t = 138$ ngày kể từ lúc nạp mẫu, công suất nhiệt tức thời của nguồn phóng xạ này bằng bao nhiêu oát (W)? (Làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 1,51
 Lời giải: Số hạt nhân $_{84}^{210}\text{Po}$ ban đầu là:
 $N_{0} = \frac{m_{0}}{M_{\text{Po}}}N_{A} = \frac{21,0.10^{- 3}}{210}.6,02.10^{23} = 6,02.10^{19}$ hạt.
@@ -231,7 +237,8 @@ $H = \lambda N = \frac{\text{ln }2}{T}.\frac{N_{0}}{2} = \frac{ln2}{138.24.60.60
 Công suất nhiệt tức thời của nguồn phóng xạ bằng tích của độ phóng xạ và năng lượng tỏa ra trong mỗi phân rã: $P = H.\Delta E = 1,74947.10^{12}.5,40.1,60.10^{- 13} \approx 1,51$ W.
 Đáp án: 1,51
 
-Câu 6. Giả sử toàn bộ hạt nhân chì $_{82}^{206}\text{Pb}$ sinh ra đều được giữ lại trong khối nguồn. Tại thời điểm $t_{1}$, tỉ số giữa khối lượng chì tạo thành và khối lượng polonium còn lại là $\frac{m_{\text{Pb}}}{m_{\text{Po}}} = \frac{103}{105}$. Hỏi tại thời điểm $t_{2} = t_{1} + 276$ ngày, tỉ số khối lượng $\frac{m_{\text{Pb}}}{m_{\text{Po}}}$ bằng bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm).
+Câu 6. Nội dung câu 5 và 6: Trong các thiết bị vũ trụ hoạt động ngắn ngày hoặc xe tự hành trên Mặt Trăng, người ta thường dùng các bộ nguồn sưởi đồng vị phóng xạ (RHU) chứa chất phóng xạ tinh khiết polonium $_{84}^{210}\text{Po}$ có chu kì bán rã $T = 138\text{~ngày}$ nhằm giữ ấm cho các linh kiện điện tử. Mỗi hạt nhân $_{84}^{210}\text{Po}$ phóng xạ $\alpha$ tạo thành hạt nhân con bền là chì $_{82}^{206}\text{Pb}$ và tỏa ra năng lượng $\Delta E = 5,40\text{~MeV}$. Ban đầu ($t = 0$), người ta nạp vào bộ nguồn một mẫu tinh khiết $_{84}^{210}\text{Po}$ có khối lượng $m_{0} = 21,0\text{~mg}$. Biết khối lượng mol của các hạt nhân xấp xỉ bằng số khối tính theo $\text{g/mol}$, toàn bộ năng lượng tỏa ra từ các phân rã đều chuyển hóa thành nhiệt năng trong khối nguồn.
+Giả sử toàn bộ hạt nhân chì $_{82}^{206}\text{Pb}$ sinh ra đều được giữ lại trong khối nguồn. Tại thời điểm $t_{1}$, tỉ số giữa khối lượng chì tạo thành và khối lượng polonium còn lại là $\frac{m_{\text{Pb}}}{m_{\text{Po}}} = \frac{103}{105}$. Hỏi tại thời điểm $t_{2} = t_{1} + 276$ ngày, tỉ số khối lượng $\frac{m_{\text{Pb}}}{m_{\text{Po}}}$ bằng bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 6,87
 Lời giải: Tại thời điểm $t$ bất kì, mỗi hạt nhân $_{84}^{210}\text{Po}$ phân rã tạo thành đúng một hạt nhân $_{82}^{206}\text{Pb}$, nên số hạt nhân chì tạo thành là $N_{\text{Pb}} = N_{0} - N_{\text{Po}} = N_{\text{Po}}\left( 2^{t/T} - 1 \right)$.
 Tỉ số khối lượng giữa chì tạo thành và polonium còn lại tại thời điểm $t$ là:

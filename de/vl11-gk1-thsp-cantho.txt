@@ -162,6 +162,7 @@ d) Sai: Trong dao động điều hòa, động năng và thế năng biến thi
 
 PHẦN III. Tự luận (không chấm điểm: em làm ra nháp, nộp bài xong đối chiếu lời giải)
 Câu 1. Cho đồ thị li độ theo thời gian của hai vật dao động điều hòa như hình.
+Hình: de/hinh/vl11-gk1-thsp-cantho-h6.png
 **a)** Tìm độ lệch pha của hai dao động.
 **b)** Viết phương trình li độ dao động $x_{1}$ của vật theo thời gian (đường liền nét). Từ đó hãy cho biết tính cả thời điểm ban đầu, vật này đi qua vị trí có li độ $3\text{~cm}$ lần thứ năm vào thời điểm nào.
 Lời giải: **a) Tìm độ lệch pha của hai dao động:**
