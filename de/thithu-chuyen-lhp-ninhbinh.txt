@@ -137,6 +137,7 @@ Bước 1: Bố trí thí nghiệm theo sơ đồ như hình vẽ, điện trở
 Bước 2: Đóng khóa k, điều chỉnh công suất đủ nhỏ để nước không sôi, theo dõi nhiệt độ của nước thì nhóm nhận thấy, với một công suất điện P nhất định, nhiệt độ của nước tăng đến một giá trị t, sau đó t giữ ổn định. Nhóm ghi lại công suất P và nhiệt độ ổn định t.
 Bước 3: Lặp lại thí nghiệm với các giá trị công suất khác nhau.
 Coi nhiệt độ môi trường không đổi, bỏ qua sự bay hơi của nước. Bỏ qua điện trở của các dây nối.
+Hình: de/hinh/thithu-chuyen-lhp-ninhbinh-h5.png
 a) Trong suốt quá trình thực hiện thí nghiệm ở bước 2, nội năng của nước liên tục tăng lên. (S)
 b) Nhiệt lượng hao phí ra môi trường chỉ phụ thuộc vào độ chênh lệch nhiệt độ giữa nước và môi trường. (S)
 c) Nhiệt lượng tỏa ra trên điện trở trong thời gian thực hiện thí nghiệm ở bước 2 đúng bằng công của lực điện thực hiện khi di chuyển điện tích trong mạch điện qua điện trở R trong thời gian đó. (Đ)
@@ -145,11 +146,11 @@ Lời giải: a) Sai: Trong quá trình t giữ ổn định, nội năng của 
 b) Sai: Công suất tản nhiệt mới phụ thuộc vào độ chênh lệch nhiệt độ giữa nước và môi trường, còn nhiệt lượng hao phí ra môi trường còn phụ thuộc vào thời gian truyền nhiệt.
 c) Đúng: Vì đoạn mạch trong bình chỉ chứa điện trở thuần $R$, toàn bộ công của lực điện thực hiện khi di chuyển điện tích qua điện trở $R$ chuyển hóa hoàn toàn thành nhiệt lượng tỏa ra trên $R$.
 d) Đúng: Khi nhiệt độ ổn định ở giá trị $t$, công suất tản nhiệt bằng công suất điện $P$; nếu đồ thị $\Delta t = t - t_{0}$ theo $P$ là đường thẳng đi qua gốc tọa độ thì $P_{\text{tản}} = P \sim \Delta t$, chứng tỏ nhận định ban đầu là đúng.
-Hình: de/hinh/thithu-chuyen-lhp-ninhbinh-h6.png
 
 Câu 2. Một nhóm học sinh tiến hành thí nghiệm xác định nhiệt hoá hơi riêng L của nước tinh khiết ở áp suất tiêu chuẩn. Họ tiến hành lắp đặt thí nghiệm như hình vẽ. Dây điện trở làm nóng nước trong một nhiệt lượng kế (đã được mở nắp) và được đặt trên đĩa cân. Bỏ qua điện trở của các dây nối. Khi nước sôi, họ đã tiến hành thí nghiệm theo các bước sau:
 Bước 1: Họ điều chỉnh biến áp nguồn để dây điện trở cung cấp công suất P trong thời gian t thì họ thấy số chỉ trên cân giảm đi một lượng là m.
 Bước 2: Họ tiếp tục điều chỉnh biến áp nguồn một lượng nhỏ để dây điện trở cung cấp công suất P' lớn hơn công suất P trong thời gian t tiếp theo thì họ thấy số chỉ trên cân giảm đi 1 lượng m' kể từ thời điểm ban đầu.
+Hình: de/hinh/thithu-chuyen-lhp-ninhbinh-h6.png
 a) Nhiệt độ sôi của nước trong thí nghiệm chính là một mốc trong thang nhiệt độ Celsius (Đ)
 b) Sự sôi là sự phân li phân tử nước $\left( H_{2}O \right)$ thành khí oxygen $\left( O_{2} \right)$ và hydrogen $\left( H_{2} \right)$ đồng thời xảy ra ở bên trong và trên bề mặt của chất lỏng. (S)
 c) Trong quá trình nước trong nhiệt lượng kế sôi thì nhiệt độ của nước không đổi. (Đ)
