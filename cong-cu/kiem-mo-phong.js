@@ -150,5 +150,29 @@ for (const s of [0.1, 0.5, 0.9]) {
   kiem("Ép tường 20 N: vật trượt xuống, a = g − μF/m", !LC.epTuong(1.5, 20, 0.6, g8).dungYen && gan(LC.epTuong(1.5, 20, 0.6, g8).a, 9.8 - 0.6 * 20 / 1.5, 1e-9));
 }
 
+// Lái drone (loi/drone.js)
+{
+  const DR = require(path.join(goc, "drone.js"));
+  const dk = function (m, T, a, k) { return { m: m, T: T, a: a * Math.PI / 180, k: k || 0 }; };
+  kiem("Drone 0,8 kg trên đất, T = 5 N < P: đứng yên, N = 2,84 N", DR.luc({ x: 0, y: 0, vx: 0, vy: 0 }, dk(0.8, 5, 0)).ay === 0 && gan(DR.luc({ x: 0, y: 0, vx: 0, vy: 0 }, dk(0.8, 5, 0)).N, 2.84, 1e-9));
+  const d1 = DR.luc({ x: 0, y: 0, vx: 0, vy: 0 }, dk(0.8, 10, 0));
+  kiem("T = 10 N, m = 0,8 kg: a = (10 − 7,84)/0,8 = 2,7 m/s²", gan(d1.ay, 2.7, 1e-9), d1.ay.toFixed(3));
+  kiem("Treo lơ lửng: T = mg = 7,84 N", gan(DR.treo(0.8), 7.84, 1e-9));
+  let st = { x: 0, y: 10, vx: 0, vy: 0 };
+  for (let i = 0; i < 100; i++) st = DR.buoc(st, dk(0.8, 7.84, 0), 0.05).s;
+  kiem("T = mg trong 5 s: độ cao giữ 10 m", gan(st.y, 10, 1e-6), st.y.toFixed(4));
+  const tn = DR.bayNgang(0.8, 20 * Math.PI / 180);
+  kiem("Bay ngang α = 20°: T = mg/cos20° = 8,34 N, a = g tan20° = 3,57", gan(tn, 8.343, 1e-3) && gan(DR.giaTocNgang(20 * Math.PI / 180), 3.567, 1e-3), tn.toFixed(3));
+  let s2 = { x: 0, y: 10, vx: 0, vy: 0 };
+  for (let i = 0; i < 40; i++) s2 = DR.buoc(s2, dk(0.8, tn, 20), 0.05).s;
+  kiem("Bay ngang 2 s không cản: x = ½·3,57·2² = 7,13 m, h vẫn 10 m", gan(s2.x, 7.134, 0.02) && gan(s2.y, 10, 1e-6), s2.x.toFixed(3));
+  let s3 = { x: 0, y: 10, vx: 0, vy: 0 };
+  for (let i = 0; i < 1200; i++) s3 = DR.buoc(s3, dk(0.8, tn, 20, 0.5), 0.05).s;
+  kiem("Có cản k = 0,5: vₓ tiến tới mg tanα/k = 5,71 m/s", gan(s3.vx, DR.vGioiHan(0.8, 20 * Math.PI / 180, 0.5), 1e-3) && gan(s3.vx, 5.707, 2e-3), s3.vx.toFixed(3));
+  let s4 = { x: 0, y: 2, vx: 0, vy: 0 }, cham = null;
+  for (let i = 0; i < 100 && cham == null; i++) { const r = DR.buoc(s4, dk(0.8, 0, 0), 0.01); s4 = r.s; cham = r.cham; }
+  kiem("Tắt máy ở 2 m: chạm đất v = √(2g·2) = 6,26 m/s", gan(cham, Math.sqrt(2 * 9.8 * 2), 0.05), cham && cham.toFixed(3));
+}
+
 console.log(loi ? "\nCó " + loi + " phép thử LỖI." : "\nTất cả phép thử ĐẠT.");
 process.exitCode = loi ? 1 : 0;

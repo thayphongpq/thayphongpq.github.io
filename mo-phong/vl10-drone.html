@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Lái drone: lực đẩy, trọng lực và định luật II Newton | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng lái drone bốn cánh quạt nhìn từ bên cạnh: chỉnh lực đẩy của cánh quạt, góc nghiêng thân, khối lượng, bật lực cản không khí. Thấy mũi tên lực đúng tỉ lệ, đo gia tốc, thử thách treo lơ lửng và hạ cánh êm (Vật lí 10, Bài 15–17). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=7">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Lái drone: lực đẩy, trọng lực và định luật II Newton</span><span class="en">Fly a drone: thrust, weight and Newton's second law</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 15 đến Bài 17: Định luật II, định luật III Newton, trọng lực</span><span class="en dong">Physics 10 – Lessons 15 to 17: Newton's second and third laws, weight</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="380" aria-label="Drone nhìn từ bên cạnh, thước đo độ cao và các mũi tên lực"></canvas>
+        <p class="ghi-chu"><span class="vi">Màu mũi tên: xanh lục là lực đẩy T của cánh quạt, đỏ là trọng lực P, cam là lực cản không khí, xanh dương là phản lực N của mặt đất. Nét đứt là hai thành phần của T.</span><span class="en dong">Arrow colours: green is the rotor thrust T, red is weight P, orange is air drag, blue is the ground's normal force N. Dashed lines are the two components of T.</span></p>
+        <canvas id="dt" width="640" height="200" aria-label="Đồ thị độ cao và vận tốc theo thời gian"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dong-ho" id="dongho" aria-live="polite">t = 0,0 s</div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng drone (kể cả pin, máy ảnh)</span><span class="en">Drone mass (battery and camera included)</span>, m</span><output id="m-ra">0,80 kg</output></label>
+          <input type="range" id="m" min="0.3" max="2" step="0.05" value="0.8">
+        </div>
+        <div class="dk-dong">
+          <label for="T"><span><span class="vi">Lực đẩy tổng của 4 cánh quạt</span><span class="en">Total thrust of the 4 rotors</span>, T</span><output id="T-ra">0,00 N</output></label>
+          <input type="range" id="T" min="0" max="30" step="0.01" value="0">
+        </div>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Góc nghiêng thân (dương: chúc về bên phải)</span><span class="en">Body tilt (positive: tips to the right)</span>, α</span><output id="a-ra">0°</output></label>
+          <input type="range" id="a" min="-30" max="30" step="1" value="0">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="can"> <span><span class="vi">Có lực cản không khí (Fc = k·v, k = 0,5 kg/s)</span><span class="en">Air drag on (Fc = k·v, k = 0.5 kg/s)</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="luc" checked> <span><span class="vi">Hiện các lực</span><span class="en">Show the forces</span></span></label>
+        <div class="dk-dong"><label for="thu"><span class="vi">Thử thách</span><span class="en">Challenge</span></label></div>
+        <select id="thu">
+          <option value="">Bay tự do · free flight</option>
+          <option value="treo">Treo lơ lửng 3 giây ở độ cao 5–15 m · hover for 3 s at 5–15 m</option>
+          <option value="ha">Hạ cánh êm từ 20 m (chạm đất dưới 1 m/s) · soft landing from 20 m (under 1 m/s)</option>
+          <option value="ngang">Bay ngang 20 m mà độ cao lệch dưới 1 m · fly 20 m sideways, height within 1 m</option>
+        </select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Chạy</span><span class="en">Run</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Reset</span></button>
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record</span></button>
+        </div>
+        <div class="ket-qua" id="thong-bao" aria-live="polite"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Số đo lúc này</span><span class="en">Live readings</span></h2>
+        <div id="so" aria-live="off"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>m (kg)</th><th>T (N)</th><th>α</th><th>P (N)</th><th>aₓ (m/s²)</th><th>a_y (m/s²)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="hang-nut"><button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Vì sao drone bay lên được?</span><span class="en">Why can a drone rise?</span></h3>
+        <p><span class="vi">Cánh quạt đẩy không khí xuống dưới. Theo định luật III Newton, không khí đẩy ngược cánh quạt lên trên với lực T. Drone tăng tốc lên khi T lớn hơn trọng lực P = mg.</span><span class="en dong">The rotors push air downwards. By Newton's third law, the air pushes the rotors upwards with force T. The drone speeds up upwards when T is larger than its weight P = mg.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Tắt lực cản, α = 0°, m = 0,80 kg. Đặt T = 5; 7,84; 10; 12 N, bấm Chạy rồi Ghi số đo. So a_y đo được với (T − mg)/m.</span><span class="en dong">Drag off, α = 0°, m = 0.80 kg. Set T = 5; 7.84; 10; 12 N, press Run then Record. Compare the measured a_y with (T − mg)/m.</span></li>
+          <li><span class="vi">Giữ T = 12 N, đổi m = 0,6; 1,0; 1,2 kg. Khối lượng lớn hơn thì gia tốc thế nào?</span><span class="en dong">Keep T = 12 N and change m to 0.6; 1.0; 1.2 kg. What happens to the acceleration when the mass is larger?</span></li>
+          <li><span class="vi">Cho drone lên khoảng 10 m, nghiêng α = 20°. Muốn giữ độ cao thì phải tăng hay giảm T? Tính T theo T·cosα = mg rồi thử.</span><span class="en dong">Fly up to about 10 m and tilt to α = 20°. To keep the height, should you raise or lower T? Work out T from T·cosα = mg, then try it.</span></li>
+          <li><span class="vi">Bật lực cản, giữ bay ngang. Vận tốc ngang có tăng mãi không? Vì sao?</span><span class="en dong">Turn drag on and keep flying level. Does the sideways speed keep growing? Why?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Drone đang treo lơ lửng. Lực đẩy của cánh quạt lớn hơn, nhỏ hơn hay bằng trọng lực? Giải thích bằng định luật I Newton.</span><span class="en dong">The drone is hovering. Is the thrust larger than, smaller than or equal to its weight? Explain with Newton's first law.</span></li>
+          <li><span class="vi">Drone 0,80 kg, lực đẩy 10 N, thân nằm ngang. Tính gia tốc của drone. Kiểm tra lại bằng mô phỏng.</span><span class="en dong">A 0.80 kg drone, thrust 10 N, body level. Find its acceleration. Check it with the simulation.</span></li>
+          <li><span class="vi">Khi drone gắn thêm máy ảnh 0,2 kg, muốn treo lơ lửng thì lực đẩy phải tăng thêm bao nhiêu?</span><span class="en dong">If a 0.2 kg camera is added, by how much must the thrust increase for the drone to hover?</span></li>
+          <li><span class="vi">Vì sao drone muốn bay sang phải thì phải nghiêng thân sang phải?</span><span class="en dong">Why must a drone tilt to the right to fly to the right?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự thiết kế. g = 9,8 m/s². Drone coi như chất điểm; lực đẩy vuông góc với thân; lực cản lấy tỉ lệ với vận tốc cho dễ tính; bỏ qua gió. Khi đứng trên đất, chân đế không trượt.</span><span class="en dong">Simulation designed for Góc Lý - Tin. g = 9.8 m/s². The drone is treated as a point mass; thrust is at right angles to the body; drag is taken proportional to speed to keep the maths simple; no wind. On the ground the landing legs do not slide.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="loi/drone.js?v=1"></script>
+<script src="vl10-drone.js?v=1"></script>
+</body>
+</html>

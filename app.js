@@ -109,6 +109,7 @@
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },
     { ten: "Lực và chuyển động: 8 tình huống ΣF = ma", lop: "10", bai: "Bài 15–20", tep: "vl10-luc-chuyen-dong.html", anh: "luc-chuyen-dong.svg" },
+    { ten: "Lái drone: lực đẩy, trọng lực và định luật II Newton", lop: "10", bai: "Bài 15–17", tep: "vl10-drone.html", anh: "drone.svg" },
     { ten: "Lực cản của chất lưu", lop: "10", bai: "Bài 19", tep: "vl10-luc-can.html", anh: "luc-can.svg" },
     { ten: "Moment lực – quy tắc moment (3D)", lop: "10", bai: "Bài 21", tep: "vl10-moment-luc.html", anh: "moment-luc.svg" },
     { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
