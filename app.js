@@ -960,7 +960,8 @@
       [6, "Nhật thực, nguyệt thực, thuỷ triều", "vl10-cd06-moi"]
     ] },
     { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [
-      [7, "Sự cần thiết phải bảo vệ môi trường", "vl10-cd07-moi"]
+      [7, "Sự cần thiết phải bảo vệ môi trường", "vl10-cd07-moi"],
+      [8, "Tác động của việc sử dụng năng lượng hiện nay đối với môi trường, kinh tế và khí hậu Việt Nam", "vl10-cd08-moi"]
     ] }
   ];
   function mucChuyenDe() {
