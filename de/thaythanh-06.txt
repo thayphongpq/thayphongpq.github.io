@@ -110,9 +110,9 @@ B. khối lượng không khí trong bóng không đổi nhưng thể tích vỏ
 *C. khối lượng riêng của không khí nóng nhỏ hơn không khí lạnh bên ngoài, làm lực đẩy Archimedes lớn hơn tổng trọng lượng.
 D. các phân tử khí nóng chuyển động hướng thẳng đứng lên trên nhiều hơn hướng xuống dưới.
 Lời giải: Vì miệng bóng mở thông với khí quyển nên áp suất bên trong luôn cân bằng với áp suất khí quyển bên ngoài ($p \approx p_{0}$). Từ $\rho = \frac{pM}{RT}$, khi nung nóng $T$ tăng thì khối lượng riêng $\rho$ giảm (một phần khí thoát ra miệng mở), làm trọng lượng phần khí trong bóng giảm cho đến khi lực đẩy Archimedes thắng tổng trọng lượng khinh khí cầu. **Chọn C**
-Hình: de/hinh/thaythanh-06-h2.png
 
 Câu 16. Một khối khí lí tưởng xác định thực hiện một chu trình biến đổi trạng thái khép kín $(1) \rightarrow (2) \rightarrow (3) \rightarrow (1)$ trên đồ thị $(p,V)$ như hình vẽ, trong đó $(1) \rightarrow (2)$ là đường đẳng nhiệt ở nhiệt độ $T_{2}$. Nhận định nào sau đây đúng?
+Hình: de/hinh/thaythanh-06-h2.png
 A. Nhiệt độ $T_{1}$ lớn hơn nhiệt độ $T_{2}$.
 *B. Trong quá trình $(2) \rightarrow (3)$, khối khí nhận công và tỏa nhiệt ra môi trường.
 C. Độ biến thiên nội năng của khối khí sau cả chu trình là dương.

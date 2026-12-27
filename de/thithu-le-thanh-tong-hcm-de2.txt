@@ -146,9 +146,9 @@ b) Đúng: Khối khí ở ngăn 1 giãn nở thực hiện công ($A_{1} < 0$) 
 c) Đúng: Khối khí ở ngăn 2 bị nén nên nhận công ($A_{2} > 0$), đồng thời cách nhiệt ($Q_{2} = 0$) nên nội năng tăng ($\Delta U_{2} > 0$). Đối với khí lí tưởng, nội năng chính là tổng động năng chuyển động nhiệt của các phân tử, nên động năng nhiệt của các phân tử khí ở ngăn 2 tăng lên.
 d) Sai: Độ lớn công mà khí ở ngăn 2 nhận được lớn hơn độ lớn công mà khí ngăn 1 thực hiện vì khí ngăn 2 còn nhận được công từ ngoại lực
 Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h8.png
-Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h4.png
 
 Câu 2. Trong giờ thực hành Vật lí, hai bạn Hùng và Dũng cùng quan sát một thí nghiệm như hình dưới: Cốc A lớn đựng nước đặt trên bếp điện; cốc B nhỏ đựng nước được treo chìm trong cốc A (thành cốc B dẫn nhiệt rất tốt, nhiệt dung không đáng kể). Khi nước trong cốc A còn chưa sôi, hai bạn này sinh tranh luận:
+Hình: de/hinh/thithu-le-thanh-tong-hcm-de2-h4.png
 Hùng khẳng định: "Nước trong cốc B chắc chắn sẽ sôi vì nó đạt tới $100^{o}C$ và được bao quanh bởi nguồn nhiệt dồi dào là nước sôi ở cốc A".
 Dũng phản đối: "Tớ nghĩ nước trong cốc B chỉ nóng đến $100^{o}C$ chứ không bao giờ sôi được trong bố trí này".
 Bỏ qua mọi thất thoát nhiệt ra không khí.

@@ -101,9 +101,9 @@ B. Nhiệt hóa hơi riêng.
 C. Nội năng của vật.
 *D. Nhiệt dung riêng.
 Lời giải: Nhiệt lượng cần truyền để làm cho $1\text{~kg}$ chất nóng lên thêm $1^{\circ}\text{C}$ (hoặc $1\text{~K}$) là nhiệt dung riêng. **Chọn D**
-Hình: de/hinh/thithu-chuyen-lhp-ninhbinh-h4.png
 
 Câu 15. Hình bên là các dụng cụ để đo nhiệt dung riêng của nước. Số (4) và (2) lần lượt là
+Hình: de/hinh/thithu-chuyen-lhp-ninhbinh-h4.png
 A. Nhiệt kế và Oát kế.
 B. Cân điện tử và nhiệt lượng kế.
 C. Biến thế nguồn và nhiệt lượng kế.

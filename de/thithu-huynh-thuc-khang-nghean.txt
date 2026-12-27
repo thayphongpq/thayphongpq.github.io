@@ -43,9 +43,9 @@ B. $\lambda = \frac{m}{Q}.$
 *C. $\lambda = \frac{Q}{m}.$
 D. $\lambda = \frac{1}{m.Q}.$
 Lời giải: Công thức xác định nhiệt nóng chảy riêng của chất rắn kết tinh ở nhiệt độ nóng chảy là $\lambda = \frac{Q}{m}$. **Chọn C**
-Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h1.png
 
 Câu 7. Dự báo thời tiết ngày 13/9/2025 tại thành phố Hồ Chí Minh được thông báo như hình dưới đây. Hãy cho biết nhiệt độ thấp nhất vào ban đêm theo thang nhiệt độ kelvin là bao nhiêu?
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h1.png
 *A. 296 K.
 B. 305 K.
 C. 306 K.
@@ -162,9 +162,9 @@ Lời giải: a) Đúng: Từ đồ thị, nhiệt độ nóng chảy của vậ
 b) Sai: Nhiệt độ $17{^\circ}C$ là nhiệt độ nóng chảy của chất rắn; còn nhiệt độ sôi của chất là $115{^\circ}C$.
 c) Sai: Tại thời điểm $t_{2}$ (điểm B nằm giữa đoạn nằm ngang ở $17{^\circ}C$), vật đang trong quá trình nóng chảy (tồn tại cả thể rắn và thể lỏng), chưa nóng chảy hoàn toàn.
 d) Đúng: Tại thời điểm $t_{4}$ (điểm D nằm trên đoạn nằm ngang ở $115{^\circ}C$), chất đang sôi nên tồn tại đồng thời ở cả thể lỏng và thể khí (hơi).
-Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h6.png
 
 Câu 4. Một nhóm học sinh thảo luận phương án thí nghiệm xác định nhiệt hóa hơi riêng của nước. Họ dùng các dụng cụ: Biến thế nguồn (1); oát kế có tích hợp chức năng đo thời gian (2); nhiệt kế điện tử (3); nhiệt lượng kế kèm dây điện trở (4); cân điện tử (5) và các dây nối như hình bên. Phương án thí nghiệm của họ gồm hai giai đoạn và được tóm tắt như sau:
+Hình: de/hinh/thithu-huynh-thuc-khang-nghean-h6.png
 **Giai đoạn 1.** Đặt nhiệt lượng kế (đã tháo nắp ra khỏi bình) lên cân điện tử, đổ một lượng nước ấm có nhiệt độ 50 $^{o}$C vào bình sao cho toàn bộ dây điện trở chìm trong nước. Xác định khối lượng nước m$_{0}$ có trong bình lúc này.
 **Giai đoạn 2.** Cấp điện cho dây điện trở. Khi nước trong bình bắt đầu sôi ổn định (100 $^{o}$C), tiến hành đo thời gian hoá hơi (đồng hồ thời gian bắt đầu chạy từ số 0) và xác định khối lượng của nước còn lại trong bình ở một số thời điểm.
 - Khi đồng hồ chỉ giá trị t$_{1}$, khối lượng của nước còn lại trong bình là m$_{1}$.

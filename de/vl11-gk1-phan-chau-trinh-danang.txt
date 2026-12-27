@@ -167,9 +167,9 @@ Lời giải: Biên độ ban đầu $A_{0} = 10cm = 0,1$ m. Sau hai chu kì, bi
 Cơ năng ban đầu: $W_{0} = \frac{1}{2}kA_{0}^{2} = \frac{1}{2}.100.(0,1)^{2} = 0,5$ J.
 Cơ năng sau hai chu kì: $W = \frac{1}{2}kA^{2} = \frac{1}{2}.100.(0,06)^{2} = 0,18$ J.
 Công của lực ma sát bằng độ biến thiên cơ năng: $A_{F_{ms}} = W - W_{0} = 0,18 - 0,5 = - 0,32$ J (độ lớn công của lực ma sát là $0,32$ J).
-Hình: de/hinh/vl11-gk1-phan-chau-trinh-danang-h5.png
 
 Câu 3. Một vật dao động điều hòa có đồ thị của vận tốc theo thời gian như hình bên (H.2). Hãy viết phương trình dao động của vật.
+Hình: de/hinh/vl11-gk1-phan-chau-trinh-danang-h5.png
 Lời giải: Từ đồ thị H.2, khoảng thời gian giữa hai đỉnh cực đại liên tiếp là một chu kì: $T = 1,2$ s. Tần số góc của dao động là $\omega = \frac{2\pi}{T} = \frac{2\pi}{1,2} = \frac{5\pi}{3}$ rad/s.
 Tốc độ cực đại là $v_{\max} = 0,4m/s = 40$ cm/s.
 Suy ra biên độ dao động là $A = \frac{v_{\max}}{\omega} = \frac{40}{5\pi/3} = \frac{24}{\pi}$ cm

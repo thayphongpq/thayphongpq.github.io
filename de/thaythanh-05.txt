@@ -159,9 +159,9 @@ Lời giải: a) Đúng: . Đun chậm và khuấy đều giúp phân bố nhi�
 b) Đúng: . Từ bảo toàn số mol $n = n_{bình} + n_{0} = \frac{pV}{RT} + \frac{pV_{0}}{RT_{0}}$. Khi T tăng ⇒ p tăng ⇒ $n_{0}$ tăng ⇒ một phần khí từ bình cầu bị dồn ra ống dẫn.
 c) Đúng: . $n_{0}$ tăng ⇒ $n_{bình}$ giảm ⇒ $\frac{p}{T}$ giảm
 d) Sai: . Hiện tượng giảm nhẹ của $\frac{p}{T}$ là do sai số hệ thống từ thể tích chết của ống dẫn không cùng nhiệt độ $T$, không phải do phương trình trạng thái khí lí tưởng sai.
-Hình: de/hinh/thaythanh-05-h5.png
 
 Câu 3. Để kiểm tra định luật cảm ứng điện từ Faraday và định luật Lenz, một nhóm học sinh bố trí thí nghiệm như hình vẽ: thả một thanh nam châm thẳng (cực Bắc N hướng xuống dưới) rơi dọc theo trục thẳng đứng xuyên qua một ống dây dẫn cố định nối kín với cảm biến dòng điện để vẽ đồ thị cường độ dòng điện cảm ứng theo thời gian $i(t)$.
+Hình: de/hinh/thaythanh-05-h5.png
 Trước khi làm thí nghiệm, một học sinh đưa ra giả thuyết: Vì thanh nam châm có cấu tạo đối xứng nên hai xung dòng điện sinh ra khi nam châm đi vào và khi đi ra khỏi ống dây sẽ có biên độ cực đại bằng nhau và kéo dài trong khoảng thời gian bằng nhau.
 Kết quả thực nghiệm ghi nhận trên màn hình cảm biến cho thấy hai xung dòng điện ngược dấu nhau, nhưng xung thứ hai có biên độ lớn hơn và bề rộng thời gian hẹp hơn so với xung thứ nhất.
 a) Hai xung dòng điện cảm ứng có chiều ngược nhau vì khi nam châm tiến vào ống dây thì độ lớn từ thông qua ống dây tăng, còn khi nam châm rời khỏi ống dây thì độ lớn từ thông qua ống dây giảm. (Đ)

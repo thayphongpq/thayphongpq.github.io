@@ -124,9 +124,9 @@ B. Đọc kết quả ngay khi nhiệt kế vừa tiếp xúc với vật.
 *C. Đo nhiều lần trong cùng điều kiện và xử lí các kết quả đo.
 D. Chỉ cần sử dụng nhiệt kế có độ chia nhỏ nhất nhỏ là có thể loại bỏ sai số.
 Lời giải: Đo lặp lại nhiều lần và tính trung bình giúp giảm thiểu sai số ngẫu nhiên. **Chọn C**
-Hình: de/hinh/thithu-nguyen-khuyen-hcm-h4.png
 
 Câu 18. Học sinh sử dụng một xilanh chia độ và một áp kế như hình bên để nghiên cứu mối quan hệ giữa áp suất và thể tích của khí khi nhiệt độ không đổi. Học sinh thực hiện thao tác sau:
+Hình: de/hinh/thithu-nguyen-khuyen-hcm-h4.png
 a. Đẩy pit-tông và ghi lại nhiều cặp giá trị thể tích trên xilanh và áp suất tương ứng trên áp kế.
 b. Bôi đều dầu bôi trơn lên pit-tông và di chuyển pit-tông đến toàn bộ thang đo của xilanh.
 c. Kết nối xilanh với áp kế.

@@ -110,9 +110,9 @@ B. nhiệt lượng sẽ truyền từ vật có nhiệt dung riêng lớn hơn 
 *C. không có sự truyền nhiệt lượng ròng giữa hai vật vì chúng đang ở trạng thái cân bằng nhiệt.
 D. nhiệt lượng sẽ truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn cho đến khi nội năng hai vật bằng nhau.
 Lời giải: Theo nguyên lí thứ không của nhiệt động lực học, hai vật cùng cân bằng nhiệt với nhiệt kế ở nhiệt độ $t_{1}$ thì chúng có cùng nhiệt độ và cân bằng nhiệt với nhau. Quá trình truyền nhiệt tự phát chỉ xảy ra khi có sự chênh lệch nhiệt độ, không phụ thuộc vào sự chênh lệch nội năng, khối lượng hay nhiệt dung riêng. **Chọn C**
-Hình: de/hinh/thaythanh-04-h3.png
 
 Câu 16. Một vòng dây dẫn kín bằng đồng được treo thẳng đứng bằng một sợi dây mảnh không dẫn điện, mặt phẳng vòng dây vuông góc với trục của một thanh nam châm thẳng đặt gần đó. Đưa thanh nam châm chuyển động ra xa vòng dây theo phương dọc trục với vận tốc $\overrightarrow{v}$ như hình vẽ. Nhận định nào sau đây là đúng?
+Hình: de/hinh/thaythanh-04-h3.png
 A. Từ thông qua vòng dây giảm nên trong vòng dây xuất hiện dòng điện cảm ứng gây ra từ trường ngược chiều với từ trường của nam châm.
 *B. Trong vòng dây xuất hiện dòng điện cảm ứng gây ra từ trường cùng chiều với từ trường của nam châm để chống lại sự giảm của từ thông, nên vòng dây bị hút chuyển động đuổi theo thanh nam châm.
 C. Vòng dây chịu lực từ đẩy ra xa thanh nam châm để chống lại chuyển động của nam châm.
@@ -125,9 +125,9 @@ B. Ở trên núi cao, áp suất khí quyển giảm làm nhiệt độ sôi c�
 C. Ở trên núi cao, gia tốc trọng trường nhỏ hơn nên sự đối lưu nhiệt trong lòng chất lỏng bị triệt tiêu hoàn toàn.
 *D. Ở trên núi cao, áp suất khí quyển giảm làm nhiệt độ sôi của nước giảm xuống thấp hơn so với ở đồng bằng.
 Lời giải: Chất lỏng sôi khi áp suất hơi bão hòa của nó bằng áp suất khí quyển bên ngoài. Trên núi cao, áp suất khí quyển giảm nên nước sôi ở nhiệt độ thấp hơn $100\text{°C}$, khiến quá trình làm chín thức ăn trong nồi mở nắp diễn ra chậm hơn. **Chọn D**
-Hình: de/hinh/thaythanh-04-h4.png
 
 Câu 18. Đồ thị ở hình bên biểu diễn sự phụ thuộc theo thời gian $t$ của từ thông $\Phi$ gửi qua một vòng dây dẫn kín có điện trở không đổi đặt cố định trong từ trường, gồm ba giai đoạn liên tiếp: (I) từ $0$ đến $t_{1}$, (II) từ $t_{1}$ đến $t_{2}$, và (III) từ $t_{2}$ đến $t_{3}$ (với $t_{3} - t_{2} < t_{1}$). Nhận định nào sau đây về dòng điện cảm ứng trong vòng dây là đúng?
+Hình: de/hinh/thaythanh-04-h4.png
 *A. Dòng điện cảm ứng trong giai đoạn (I) và giai đoạn (III) ngược chiều nhau, đồng thời cường độ dòng điện ở giai đoạn (III) lớn hơn ở giai đoạn (I).
 B. Dòng điện cảm ứng trong giai đoạn (I) và giai đoạn (III) cùng chiều nhau, còn trong giai đoạn (II) đạt giá trị lớn nhất không đổi.
 C. Cường độ dòng điện cảm ứng trong giai đoạn (I) lớn hơn trong giai đoạn (III) vì thời gian biến thiên của từ thông dài hơn.
@@ -172,9 +172,9 @@ Lời giải: a) Đúng: Phương trình phân rã là $_{6}^{14}\text{C} \right
 b) Sai: Chu kì bán rã $T$ là đại lượng đặc trưng nội tại của từng hạt nhân phóng xạ, hoàn toàn không phụ thuộc vào các yếu tố môi trường bên ngoài như nhiệt độ hay áp suất.
 c) Đúng: Theo định luật phóng xạ, với mọi khoảng thời gian $\Delta t > 0$, ta luôn có $\frac{N(t + \Delta t)}{N(t)} = 2^{- \frac{\Delta t}{T}} = \text{const} < 1$.
 d) Sai: Đá núi lửa vô cơ không có quá trình trao đổi carbon sinh học với khí quyển; đồng thời với niên đại hàng tỉ năm (lớn hơn rất nhiều so với chu kì bán rã của $_{6}^{14}\text{C}$ là khoảng vài nghìn năm), lượng $_{6}^{14}\text{C}$ còn lại gần như bằng không nên không thể đo đạc để định tuổi.
-Hình: de/hinh/thaythanh-04-h6.png
 
 Câu 4. Một nhóm học sinh thực hiện thí nghiệm khảo sát mối liên hệ giữa áp suất $p$ và nhiệt độ $t$ (°C) của một lượng khí xác định trong một bình thủy tinh kín có thể tích không đổi $V$ được nhúng hoàn toàn vào bình nước điều nhiệt (có nhiệt kế) và nối với áp kế qua ống dẫn rất ngắn có thể tích không đáng kể.
+Hình: de/hinh/thaythanh-04-h6.png
 Nhóm học sinh nêu giả thuyết: "Khi giữ thể tích bình khí không đổi, áp suất của khối khí tỉ lệ thuận với nhiệt độ Celsius $t$."
 Nhóm tiến hành đun nóng từ từ nước trong bình, chờ cân bằng nhiệt ở các mức nhiệt độ khác nhau rồi ghi lại các cặp giá trị $(p,t)$ và vẽ đồ thị $p$ theo $t$ (°C) như hình vẽ bên.
 a) Trong quá trình thí nghiệm, việc chờ cho số chỉ của nhiệt kế và áp kế ổn định trước khi ghi số liệu nhằm bảo đảm khối khí bên trong bình thủy tinh đã cân bằng nhiệt với nước bên ngoài. (Đ)

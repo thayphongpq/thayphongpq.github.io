@@ -164,9 +164,9 @@ Lời giải: a) Đúng: Dù từ thông qua các tiết diện tưởng tượn
 b) Đúng: Theo định luật Lenz, dòng điện Foucault xuất hiện trong thành ống tạo ra lực từ chống lại sự chuyển động tương đối giữa nam châm và ống. Do đó, khi nam châm đang rơi xuống, hợp lực từ do dòng điện Foucault tác dụng lên nam châm có chiều hướng lên trên.
 c) Sai: Rãnh xẻ dọc cắt đứt mạch vòng dẫn điện khép kín bao quanh chu vi ống đồng (3), ngăn không cho dòng điện Foucault lớn chạy vòng quanh thân ống. Lực hãm điện từ vì thế giảm đi rất mạnh, khiến nam châm trong ống (3) rơi nhanh gần như trong ống nhựa (1).
 d) Đúng: Khi nam châm rơi với tốc độ ổn định, động năng không đổi. Độ giảm thế năng trọng trường của nam châm được chuyển hóa thành nhiệt năng tỏa ra trên thành ống đồng do hiệu ứng Joule--Lenz.
-Hình: de/hinh/thaythanh-02-h7.png
 
 Câu 4. Để kiểm tra bản chất điện tích và phổ năng lượng của các tia phóng xạ phát ra từ một nguồn phóng xạ hỗn hợp, nhóm nghiên cứu cho chùm tia hẹp bay vào buồng sương đặt trong từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ vuông góc và hướng vào trong mặt phẳng hình vẽ. Quan sát quỹ đạo ion hóa để lại trong buồng sương, họ thu được hai chùm quỹ đạo cong ngược chiều nhau: chùm tia (I) gồm hai vệt quỹ đạo sắc nét có bán kính cong rất lớn, lệch lên phía trên; chùm tia (II) gồm nhiều vệt quỹ đạo có bán kính cong nhỏ hơn và trải rộng liên tục, lệch xuống phía dưới.
+Hình: de/hinh/thaythanh-02-h7.png
 a) Chùm tia (I) mang điện tích dương (hạt $\alpha$) và chùm tia (II) mang điện tích âm (hạt $\beta^{-}$). (Đ)
 b) Bán kính quỹ đạo cong của chùm tia (I) lớn hơn nhiều so với chùm tia (II) chủ yếu là do hạt $\alpha$ có khối lượng lớn hơn hàng nghìn lần so với electron. (Đ)
 c) Sự phân bố bán kính cong trải rộng liên tục của chùm tia (II) chứng tỏ các hạt $\beta^{-}$ phát ra từ cùng một loại hạt nhân mẹ có động năng biến thiên liên tục, điều này là bằng chứng thực nghiệm ủng hộ giả thuyết về sự tồn tại của hạt phản neutrino ($\widetilde{v}$) cùng mang theo năng lượng. (Đ)
@@ -196,9 +196,9 @@ Sau khi pit-tông chạm gờ chặn ở $T_{chạm} = 450$ K, thể tích khí 
 Do đó lực nén lên gờ chặn là:
 $F_{nén} = F_{gờ} = \left( p_{2} - p_{1} \right)S = \left( 1,60.10^{5} - 1,20.10^{5} \right).40,0.10^{- 4} = 160$ N.
 Đáp án: 160
-Hình: de/hinh/thaythanh-02-h9.png
 
 Câu 3. Nội dung câu 3 và 4: Để khảo sát nguyên lí hoạt động của máy phát điện xoay chiều một pha, một khung dây dẫn phẳng hình chữ nhật gồm $N = 200\ vòng$ dây, diện tích mỗi vòng $S = 200{\ cm}^{2}$, điện trở tổng cộng của toàn bộ cuộn dây là $r = 2,00\ \Omega$, được đặt trong một từ trường đều có độ lớn cảm ứng từ $B = 0,250\ T$. Trục quay đối xứng nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Hai đầu ra của khung dây được nối qua hệ thống vành khuyên và chổi quét (có điện trở tiếp xúc không đáng kể) với một điện trở tải thuần $R = 8,00\ \Omega$. Cho khung dây quay đều quanh trục với tốc độ $15,0\ vòng/giây$.
+Hình: de/hinh/thaythanh-02-h9.png
 Cường độ dòng điện hiệu dụng chạy qua điện trở tải $R$ bằng bao nhiêu ampe (A)? (làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 6,66
 Lời giải: Đổi đơn vị: $S = 200{\ cm}^{2} = 0,02{\ m}^{2}$.
@@ -210,6 +210,7 @@ $I = \frac{E_{0}}{\sqrt{2}(R + r)} = \frac{30\pi}{\sqrt{2}(8,00 + 2,00)} = \frac
 Đáp án: 6,66
 
 Câu 4. Nội dung câu 3 và 4: Để khảo sát nguyên lí hoạt động của máy phát điện xoay chiều một pha, một khung dây dẫn phẳng hình chữ nhật gồm $N = 200\ vòng$ dây, diện tích mỗi vòng $S = 200{\ cm}^{2}$, điện trở tổng cộng của toàn bộ cuộn dây là $r = 2,00\ \Omega$, được đặt trong một từ trường đều có độ lớn cảm ứng từ $B = 0,250\ T$. Trục quay đối xứng nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Hai đầu ra của khung dây được nối qua hệ thống vành khuyên và chổi quét (có điện trở tiếp xúc không đáng kể) với một điện trở tải thuần $R = 8,00\ \Omega$. Cho khung dây quay đều quanh trục với tốc độ $15,0\ vòng/giây$.
+Hình: de/hinh/thaythanh-02-h9.png
 Trong khoảng thời gian $\Delta t = 1,00\ phút$ khung dây quay đều liên tục, tổng nhiệt lượng tỏa ra trên điện trở tải ngoài $R$ bằng bao nhiêu kilôjun (kJ)? (làm tròn kết quả đến chữ số hàng phần mười).
 Đáp án: 21,3
 Lời giải: Công suất tỏa nhiệt trên điện trở tải ngoài $R$:

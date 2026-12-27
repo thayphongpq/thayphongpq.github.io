@@ -23,9 +23,9 @@ B. Dòng điện cảm ứng.
 C. Từ thông.
 D. Suất điện động cảm ứng.
 Lời giải: Vectơ cảm ứng từ $\overrightarrow{B}$ là đại lượng đặc trưng cho từ trường về mặt tác dụng lực (độ mạnh yếu và hướng của từ trường tại một điểm). **Chọn A**
-Hình: de/hinh/thithu-nk-ltt-hcm-de2-h2.png
 
 Câu 4. Một lò xo mềm được làm từ nhiều vòng dây và được treo trên trần nhà như hình bên. Đầu trên của lò xo được nối với nguồn điện thông qua khoá K, đầu dưới được nối bằng một sợi dây mềm đủ dài. Chiều dài của lò xo sẽ thay đổi thế nào sau khi đóng khoá K?
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h2.png
 A. Chiều dài lò xo tăng, giảm liên tục.
 B. Chiều dài lò xo tăng.
 *C. Chiều dài lò xo giảm.
@@ -84,9 +84,9 @@ B. 1.
 C. 4.
 *D. 3.
 Lời giải: Từ thông qua mạch là $\Phi = BScos\alpha$ (với $\alpha$ là góc giữa pháp tuyến $\overrightarrow{n}$ của mặt phẳng mạch và $\overrightarrow{B}$). Độ lớn $|\Phi|$ lớn nhất khi $\alpha = 0^{{^\circ}}$ hoặc $180^{{^\circ}}$, tức là mặt phẳng mạch vuông góc với đường sức từ $\overrightarrow{B}$. Quan sát hình vẽ, vị trí 3 có mặt phẳng vòng dây vuông góc với $\overrightarrow{B}$. **Chọn D**
-Hình: de/hinh/thithu-nk-ltt-hcm-de2-h4.png
 
 Câu 11. Hình bên mô tả sự phụ thuộc của áp suất $p$ vào thể tích $V$ của một khối khí lí tưởng không đổi trong quá trình biến đổi trạng thái. Ở trạng thái nào sau đây khối khí có nhiệt độ lớn nhất?
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h4.png
 A. 4.
 B. 3.
 C. 1.
@@ -124,9 +124,9 @@ C. Hình 2.
 *D. Hình 1.
 Lời giải: Dòng điện $I$ có chiều hướng ra ngoài mặt phẳng trang giấy ($\odot$). Áp dụng quy tắc nắm tay phải: ngón cái chỉ ra ngoài, các ngón tay khum lại chỉ chiều đường sức từ ngược chiều kim đồng hồ. Tại vị trí bên phải dây dẫn, vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng lên trên. Kim la bàn định hướng sao cho cực Bắc (N) chỉ cùng chiều với $\overrightarrow{B}$ (hướng lên trên), ứng với **Hình 1**.
 **Chọn D**
-Hình: de/hinh/thithu-nk-ltt-hcm-de2-h9.png
 
 Câu 16. Hình bên biểu diễn chiều của vectơ cảm ứng từ $\overrightarrow{B}$ tạo bởi dòng điện không đổi cường độ $I$ chạy trong một vòng dây dẫn tròn tại các điểm M, N, P, Q nằm trong mặt phẳng chứa dây dẫn. Trong bốn điểm M, N, P, Q, có mấy điểm kí hiệu sai chiều của $\overrightarrow{B}$?
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h9.png
 A. 4.
 B. 3.
 *C. 1.
@@ -183,9 +183,9 @@ a) Sai: Nếu không có nam châm (tức không có từ trường ngoài), dò
 b) Đúng: Để xuất hiện lực từ tác dụng lên khung dây mang dòng điện thì khung dây phải được đặt trong từ trường của nam châm.
 c) Sai: Khi đóng mạch mà khung dây không quay, nguyên nhân có thể là do mặt phẳng khung dây đang nằm vuông góc với đường sức từ (lực từ vẫn có nhưng moment lực từ bằng $0$) chứ không nhất thiết là không có lực từ.
 d) Đúng: Động cơ điện hoạt động dựa trên tác dụng của lực từ lên khung dây có dòng điện đặt trong từ trường (giả thuyết 1) và thực hiện chuyển hóa điện năng thành cơ năng (giả thuyết 4).
-Hình: de/hinh/thithu-nk-ltt-hcm-de2-h11.png
 
 Câu 3. Cho $n$ mol khí lí tưởng thực hiện quá trình biến đổi trạng thái $A \rightarrow P \rightarrow B$ theo đồ thị $(p,V)$ như hình bên, với $p$ là áp suất khí và $V$ là thể tích khối khí, trong đó hai điểm A và B lần lượt nằm trên hai đường đẳng nhiệt (1) và (2). Nhiệt độ tuyệt đối của khí ở trạng thái đầu A là $T_{1}$, ở trạng thái cuối B là $T_{2} = 5T_{1}$. Đoạn thẳng AP song song với trục OV, đoạn thẳng BP có đường kéo dài đi qua gốc tọa độ và cắt đường (1) tại điểm C. Điểm P là trung điểm của đoạn BC. Cho $R$ là hằng số khí lí tưởng.
+Hình: de/hinh/thithu-nk-ltt-hcm-de2-h11.png
 a) Trong quá trình $A \rightarrow P$, áp suất của khí không đổi. (Đ)
 b) Trên đoạn PB, áp suất khí tỉ lệ thuận với thể tích. (Đ)
 c) Nhiệt độ tuyệt đối của khí ở trạng thái P là $3,0T_{1}$. (S)

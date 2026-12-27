@@ -67,9 +67,9 @@ A. chất rắn vô định hình nóng chảy ở một nhiệt độ xác đ�
 C. chất rắn vô định hình không cần thu nhiệt lượng trong suốt quá trình chuyển sang trạng thái lỏng.
 D. điểm nóng chảy của chất rắn kết tinh luôn cao hơn điểm đông đặc của chính chất đó.
 Lời giải: Chất rắn kết tinh có cấu trúc mạng tinh thể xác định nên nóng chảy ở nhiệt độ không đổi (đoạn nằm ngang trên đồ thị $T - t$). Chất rắn vô định hình không có cấu trúc tinh thể nên khi đun nóng sẽ mềm dần và chuyển sang lỏng trong một khoảng nhiệt độ tăng liên tục, không có đoạn nằm ngang. **Chọn B**
-Hình: de/hinh/thaythanh-a24-h4.png
 
 Câu 10. Hình vẽ bên mô tả khung dây dẫn kín $ABCD$ đang chuyển động tịnh tiến đều với vận tốc $\overrightarrow{v}$ từ ngoài đi vào vùng từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng vuông góc vào mặt phẳng trang giấy. Trong khoảng thời gian cạnh $BC$ đã vào trong từ trường nhưng cạnh $AD$ vẫn còn ở ngoài từ trường, nhận định nào sau đây đúng?
+Hình: de/hinh/thaythanh-a24-h4.png
 A. Dòng điện cảm ứng chạy theo chiều $ABCDA$.
 *B. Dòng điện cảm ứng chạy theo chiều $ADCBA$.
 C. Không có dòng điện cảm ứng trong khung.
@@ -168,9 +168,9 @@ Lời giải: a) Đúng: Đường sức từ hướng từ cực $N$ sang cực
 b) Đúng: Dây dẫn được giữ cố định bởi giá đỡ, lực từ tác dụng lên dây hướng xuống nên phản lực do dây tác dụng ngược lại lên nam châm (đặt trên cân) hướng thẳng đứng lên trên, làm giảm áp lực của nam châm lên đĩa cân.
 c) Đúng: Vì đã bấm trừ bì về $0$ trước khi đóng khóa K, khi có lực nâng nam châm hướng lên, đĩa cân chịu lực nén nhỏ hơn lúc đầu nên số chỉ cân giảm đi (hiển thị giá trị âm).
 d) Sai: Độ lớn lực từ tỉ lệ với $sin\alpha$, trong đó $\alpha$ là góc hợp bởi dây dẫn và vectơ cảm ứng từ $\overrightarrow{B}$. Khi giảm $\alpha$ từ $90{^\circ}$ xuống góc nhọn, $sin\alpha$ giảm làm lực từ giảm, do đó độ lớn số chỉ của cân sẽ **giảm đi**.
-Hình: de/hinh/thaythanh-a24-h10.png
 
 Câu 4. Hình vẽ bên mô phỏng bố trí thí nghiệm tán xạ hạt $\alpha$ của Geiger--Marsden dưới sự hướng dẫn của Rutherford nhằm kiểm tra giả thuyết về cấu trúc nguyên tử: chùm hạt $\alpha$ hẹp bắn vào lá vàng cực mỏng trong buồng chân không, một đầu dò phát hiện hạt $\alpha$ có thể quay quanh tâm lá vàng theo góc tán xạ $\theta$.
+Hình: de/hinh/thaythanh-a24-h10.png
 a) Thí nghiệm bắt buộc phải thực hiện trong buồng chân không để tránh việc hạt $\alpha$ va chạm và bị hấp thụ hoặc tán xạ bởi các phân tử không khí trước khi tới lá vàng và đầu dò. (Đ)
 b) Lá vàng được dát cực mỏng nhằm mục đích đảm bảo mỗi hạt $\alpha$ trung bình chỉ tương tác đáng kể với tối đa một hạt nhân nguyên tử vàng khi đi qua. (Đ)
 c) Theo mô hình "bánh pudding mận" của Thomson (điện tích dương phân bố đều khắp nguyên tử), đầu dò đặt ở góc tán xạ lớn ($\theta > 90{^\circ}$) vẫn phải ghi nhận được rất nhiều hạt $\alpha$ bật ngược trở lại. (S)
@@ -201,15 +201,16 @@ Thời gian đun cần thiết: $t = \frac{Q_{ích}}{P_{ích}} = \frac{5,04.10^{
 Hình: de/hinh/thaythanh-a24-h11.png
 
 Câu 3. Nội dung câu 3 và 4: Một đoàn khảo sát địa chất tiến vào một khu mỏ quặng sắt và phát hiện cực Bắc ($N$) của chiếc la bàn đặt nằm ngang bị quay ngược chiều kim đồng hồ một góc $37{^\circ}$ so với hướng chính Bắc ban đầu (hình vẽ). Biết thành phần trong mặt phẳng nằm ngang của cảm ứng từ từ trường Trái Đất tại khu vực đó là $B_{0} = 40\mu T$.
+Hình: de/hinh/thaythanh-a24-h12.png
 Giá trị nhỏ nhất của cảm ứng từ do khu mỏ quặng sinh ra trong mặt phẳng nằm ngang là bao nhiêu $\mu T$ (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 24
 Lời giải: Cảm ứng từ tổng hợp tại vị trí đặt la bàn là ${\overrightarrow{B}}_{th} = {\overrightarrow{B}}_{0} + {\overrightarrow{B}}_{mỏ}$, có phương hợp với ${\overrightarrow{B}}_{0}$ góc $37{^\circ}$.
 Theo quy tắc tam giác vectơ (xem hình minh họa), độ lớn $B_{mỏ}$ đạt giá trị nhỏ nhất khi ${\overrightarrow{B}}_{mỏ}\bot{\overrightarrow{B}}_{th}$.
 Khi đó: $B_{mỏ,min} = B_{0}\sin 37{^\circ} = 40.sin37{^\circ} \approx 24\mu T$.
 Đáp án: 24
-Hình: de/hinh/thaythanh-a24-h12.png
 
 Câu 4. Nội dung câu 3 và 4: Một đoàn khảo sát địa chất tiến vào một khu mỏ quặng sắt và phát hiện cực Bắc ($N$) của chiếc la bàn đặt nằm ngang bị quay ngược chiều kim đồng hồ một góc $37{^\circ}$ so với hướng chính Bắc ban đầu (hình vẽ). Biết thành phần trong mặt phẳng nằm ngang của cảm ứng từ từ trường Trái Đất tại khu vực đó là $B_{0} = 40\mu T$.
+Hình: de/hinh/thaythanh-a24-h12.png
 Để cấp điện liên tục cho thiết bị đo đặt tại khu mỏ, đoàn sử dụng máy phát điện xoay chiều công suất phát $P = 20kW$, truyền đi với điện áp hiệu dụng nơi phát $U = 2kV$ (u và i cùng pha) trên đường dây dẫn có tổng điện trở $R_{d} = 15\Omega$. Hiệu suất truyền tải điện năng trên đường dây cấp điện cho thiết bị đo của đoàn khảo sát bằng bao nhiêu phần trăm ($\%$)?
 Đáp án: 92,5
 Lời giải: Cường độ dòng điện hiệu dụng trên đường dây truyền tải: $I = \frac{P}{U} = \frac{20000}{2000} = 10A$.

@@ -78,9 +78,9 @@ B. Áp suất khí không đổi, không cần can thiệp hay điều chỉnh g
 *C. Áp suất khí tăng, cần kiểm tra và có thể xì bớt khí để tránh nguy cơ nổ lốp
 D. Áp suất khí tăng, làm giảm ma sát lăn nên xe chạy an toàn và tiết kiệm nhiên liệu hơn
 Lời giải: Thể tích không đổi: nhiệt độ tăng làm áp suất tăng ($p \sim T$), cần kiểm tra và điều chỉnh tránh nổ lốp. **Chọn C**
-Hình: de/hinh/thithu-nk-ltt-hcm-h2.png
 
 Câu 12. Trong thí nghiệm khảo sát định luật Boyle, một lượng khí xác định được nhốt kín trong một xi lanh có pít-tông và kết nối với một áp kế như hình bên. Nếu ấn pít-tông nén khí quá nhanh, áp suất đo được trên áp kế thường lớn hơn giá trị tính theo lí thuyết. Nguyên nhân chủ yếu của hiện tượng này là do:
+Hình: de/hinh/thithu-nk-ltt-hcm-h2.png
 A. ma sát giữa pít-tông và thành xi lanh sinh nhiệt làm nóng khối khí bên trong
 *B. khối khí chưa kịp truyền nhiệt ra môi trường xung quanh, dẫn đến nhiệt độ tăng
 C. một lượng khí trong xi lanh bị rò rỉ ra ngoài do áp suất tăng lên đột ngột
@@ -114,9 +114,9 @@ A. Hạt bụi chuyển động do lực đẩy tĩnh điện, còn phân tử k
 C. Hạt bụi chuyển động chậm dần rồi dừng hẳn khi tắt ánh sáng, còn phân tử khí luôn chuyển động
 D. Hạt bụi chuyển động theo quỹ đạo tròn do trọng lực, còn phân tử khí chuyển động tự do theo đường thẳng.
 Lời giải: Hạt bụi chuyển động Brown do va chạm không cân bằng của các phân tử môi trường, còn phân tử môi trường tự chuyển động nhiệt hỗn loạn. **Chọn B**
-Hình: de/hinh/thithu-nk-ltt-hcm-h3.png
 
 Câu 17. Sự thay đổi trạng thái của một lượng khí lí tưởng nhất định được biểu diễn trên đồ thị $p - T$ như hình bên. Trong 4 trạng thái $a,b,c,d$ của khí thì trạng thái có thể tích lớn nhất là
+Hình: de/hinh/thithu-nk-ltt-hcm-h3.png
 A. trạng thái $a$.
 B. trạng thái $b$.
 C. trạng thái $c$.

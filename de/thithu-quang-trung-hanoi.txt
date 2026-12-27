@@ -9,9 +9,9 @@ C. giữa các phân tử không có khoảng cách
 D. giữa các phân tử chỉ có lực đẩy
 Lời giải: Theo mô hình động học phân tử, các phân tử cấu tạo nên chất chuyển động không ngừng.
 **Chọn B**
-Hình: de/hinh/thithu-quang-trung-hanoi-h1.jpeg
 
 Câu 2. Hơ nóng một khối khí trong ống nghiệm có nút đậy kín (Hình a) và kết quả (Hình b). Hiện tượng nút bị đẩy bật ra khỏi ống là do nội năng của chất khí
+Hình: de/hinh/thithu-quang-trung-hanoi-h1.jpeg
 A. không thay đổi
 *B. tăng lên
 C. bị mất đi
@@ -171,9 +171,9 @@ Lời giải: a) Sai: Tăng thêm $1\text{~K}$ (hay $1^{\circ}\text{C}$), không
 b) Sai: Trong quá trình nóng chảy, nước đá thu nhiệt từ môi trường ngoài.
 c) Sai: Tính đến thời điểm nóng chảy ($0^{\circ}\text{C}$), nhiệt độ khối nước đá tăng thêm $20^{\circ}\text{C}$ (từ $- 20^{\circ}\text{C}$ lên $0^{\circ}\text{C}$).
 d) Sai: Nhiệt lượng cần cung cấp để $m = 200\text{~g} = 0,2\text{~kg}$ nước đá ở $- 20^{\circ}\text{C}$ nóng chảy hoàn toàn là: $Q = mc\Delta t + m\lambda = 0,2.2,1.10^{3}.20 + 0,2.3,34.10^{5} = 75200\text{~J} = 75,2\text{~kJ} \neq 752\text{~kJ}$
-Hình: de/hinh/thithu-quang-trung-hanoi-h4.png
 
 Câu 4. Đồ thị bên là quá trình biến đổi của một khối khí lý tưởng từ trạng thái (1) đến trạng thái (2). Nhận định các phát biểu sau?
+Hình: de/hinh/thithu-quang-trung-hanoi-h4.png
 a) Đồ thị cho biết áp suất P được tính theo đơn vị atm tỉ lệ thuận với nhiệt độ Celsius. (S)
 b) Đồ thị biểu diễn quá trình nung nóng đẳng tích. (S)
 c) Nhiệt độ của khí ở trạng thái (2) là $27^{\circ}\text{C}$. (Đ)

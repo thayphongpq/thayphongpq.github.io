@@ -163,9 +163,9 @@ Lời giải: a) Đúng: Thang nhiệt độ Kelvin (thang nhiệt độ nhiệt
 b) Sai: Ở áp suất tiêu chuẩn, nhiệt độ nước đá tinh khiết đang tan là $0{^\circ}C$, tương ứng với $273,15K$ (làm tròn $273K$), không phải $- 273K$.
 c) Đúng: Theo kiến thức vật lí phổ thông, $0K$ là giới hạn nhiệt độ thấp nhất có thể đạt được trong tự nhiên.
 d) Sai: Áp dụng công thức chuyển đổi: $T = t + 273 = 37 + 273 = 310K$, không phải $300K$.
-Hình: de/hinh/thithu-ttlt-dhsp-ma08-h6.png
 
 Câu 4. Một nhóm học sinh dùng bộ dụng cụ thí nghiệm ở hình bên dưới để đo nhiệt độ của hỗn hợp nước khi trộn hai lượng nước có khối lượng và nhiệt độ ban đầu khác nhau, đồng thời đối chiếu với kết quả tính toán theo công thức nhiệt lượng $Q = mc\Delta t$. Trình tự thí nghiệm: Đo các khối lượng $m_{b1}$ và $m_{b2}$ của bình thứ nhất và bình thứ hai bằng cân; Đổ một ít nước lạnh vào bình thứ nhất và đo khối lượng $m_{1}$ của bình đựng nước lạnh bằng cân, đo nhiệt độ $t_{1}$ của nước lạnh bằng nhiệt kế; Đun nóng một ít nước, đổ vào bình thứ hai, đo khối lượng $m_{2}$ của bình đựng nước nóng bằng cân, đo nhiệt độ $t_{2}$ của nước nóng bằng nhiệt kế; Đổ nước nóng từ bình thứ hai vào bình thứ nhất, khuấy nhẹ và đo nhiệt độ $t$ của hỗn hợp nước bằng nhiệt kế. Kết quả đo được:
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h6.png
 a) Khối lượng nước nóng đo được là 250 g. (Đ)
 b) Việc khuấy nhẹ hỗn hợp nước sau khi trộn làm cho nhiệt độ phân bố đều trong hỗn hợp nước. (Đ)
 c) Với kết quả đo ở bảng trên, có thể tính nhiệt độ hỗn hợp bằng 30,4 °C. (S)

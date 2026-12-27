@@ -63,9 +63,9 @@ Lời giải: Đồ thị là nhánh hypebol đẳng nhiệt, nên theo định 
 Đọc trên hình, $p_{1} = 3 \cdot 10^{5}\, Pa$, $V_{1} = 1,5\,\text{lít}$ và $p_{2} = 10^{5}\, Pa$. Thay số:
 $$V_{2} = \frac{3 \cdot 10^{5}}{10^{5}} \cdot 1,5 = 4,5\,\text{lít}.$$
 Trục thể tích dùng đơn vị lít, nên giá trị cần điền là $x = 4,5$.
-Hình: de/hinh/thithu-le-hoan-thanhhoa-h5.png
 
 Câu 8. Hai bình kín có thể tích lần lượt là $V_{1},$ $V_{2}$ chứa cùng một loại khí lí tưởng, cùng nhiệt độ ban đầu $T_{0}$ và cùng thực hiện quá trình biến đổi đẳng tích có đồ thị như hình bên. Biết hai bình được cấp nhiệt như nhau và mỗi bình chứa 1 mol khí. Nhận định nào sau đây đúng?
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h5.png
 A. $V_{1} > V_{2}.$
 B. Ở cùng thời điểm thì nhiệt độ của lượng khí trong hai bình luôn khác nhau.
 C. Khối lượng khí chứa trong bình có thể tích $V_{1}$ lớn hơn.
@@ -79,9 +79,9 @@ B. Tia $\alpha$ phát ra từ nguồn phóng xạ chuyển động song song v�
 C. Tia $\alpha$ phát ra từ nguồn phóng xạ bị lệch về phía bản kim loại nhiễm điện dương.
 *D. Tia $\alpha$ phát ra từ nguồn phóng xạ bị lệch về phía bản kim loại nhiễm điện âm.
 Lời giải: Hạt $\alpha$ mang điện tích dương $q = + 2e$. Lực điện $\overrightarrow{F} = q\overrightarrow{E}$ cùng chiều điện trường, hướng từ bản dương sang bản âm. Do đó hạt bị lệch về phía bản âm.
-Hình: de/hinh/thithu-le-hoan-thanhhoa-h7.png
 
 Câu 10. Một lượng khí lí tưởng chứa trong xi lanh có pit-tông di chuyển không ma sát như hình vẽ. Pit-tông có tiết diện $S = 30$ $\text{c}\text{m}^{2}.$ Ban đầu khối khí có thể tích $V_{1} = 240$ $\text{c}\text{m}^{3},$ áp suất $p_{1} = 10^{5}$ Pa. Sau đó, ta kéo pit-tông di chuyển chậm sang phải một đoạn 4 cm để nhiệt độ khối khí không đổi. Áp suất khí trong xi lanh khi đó đã giảm đi
+Hình: de/hinh/thithu-le-hoan-thanhhoa-h7.png
 A. $0,67 \cdot 10^{5}$ Pa.
 *B. $0,33 \cdot 10^{5}$ Pa.
 C. $1,5 \cdot 10^{5}$ Pa.

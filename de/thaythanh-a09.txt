@@ -120,9 +120,9 @@ B. đoạn thẳng có đường kéo dài qua gốc tọa độ O.
 C. đoạn thẳng song song trục Op.
 *D. một phần của một nhánh đường hyperbol.
 Lời giải: **Chọn D**
-Hình: de/hinh/thaythanh-a09-h2.png
 
-Câu 18. Cho đồ thị khí như hình bên biểu diễn các đường đằng nhiệt của một khối khí lí tưởng xác định ở nhiệt độ T₁ và T₂. So sánh:
+Câu 18. Cho đồ thị khí như hình bên biểu diễn các đường đẳng nhiệt của một khối khí lí tưởng xác định ở nhiệt độ T₁ và T₂. So sánh:
+Hình: de/hinh/thaythanh-a09-h2.png
 A. T₁ > T₂
 *B. T₁ \< T₂
 C. T₁ = T₂

@@ -179,9 +179,9 @@ Lời giải: a) Đúng: Nhiệt năng của một vật là một dạng năng 
 b) Sai: Tổng công và nhiệt lượng mà vật nhận được ($\Delta U = A + Q$) là độ biến thiên nội năng của vật chứ không phải là nội năng của vật.
 c) Đúng: Nội năng của vật là một dạng năng lượng (gồm tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật).
 d) Sai: Vật không có "nhiệt lượng" (nhiệt lượng chỉ xuất hiện trong quá trình truyền nhiệt); khi nhiệt độ của vật càng cao thì động năng trung bình của các phân tử (và nhiệt năng của vật) càng lớn.
-Hình: de/hinh/thithu-viet-yen2-bacninh-h2.png
 
 Câu 4. Ba vật rắn A, B, C có cùng khối lượng, ở cùng một nhiệt độ, được thả vào ba thùng cách nhiệt giống nhau, chứa cùng một lượng nước tinh khiết như nhau và có nhiệt độ ban đầu giống nhau. Hình bên biểu diễn sự thay đổi của nhiệt độ T của các vật rắn (đường liền nét) và của nước (đường nét đứt) trong các thùng theo thời gian t. Hình (a), (b), (c) tương ứng với các thùng nước đựng vật $A,B,C$
+Hình: de/hinh/thithu-viet-yen2-bacninh-h2.png
 a) Nhiệt độ ban đầu của nước trong ba thùng thấp hơn nhiệt độ của các vật rắn. (Đ)
 b) Nhiệt độ của vật chất trong ba thùng khi đã cân bằng nhiệt là như nhau. (S)
 c) Nhiệt lượng mà A trao đổi với nước lớn hơn nhiệt lượng mà C trao đổi với nước. (S)

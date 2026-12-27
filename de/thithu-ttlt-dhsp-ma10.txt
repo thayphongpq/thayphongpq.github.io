@@ -53,9 +53,9 @@ B. Ngưng tụ.
 *C. Thăng hoa.
 D. Bay hơi.
 Lời giải: Long não chuyển trực tiếp từ thể rắn sang thể khí mà không qua thể lỏng; đây là hiện tượng thăng hoa. **Chọn C**
-Hình: de/hinh/thithu-ttlt-dhsp-ma10-h1.png
 
 Câu 8. **Sử dụng các thông tin sau cho câu 8 và câu 9:** Đồ thị thực nghiệm ở hình bên dưới biểu diễn sự thay đổi của nhiệt độ theo thời gian trong quá trình chuyển thể của benzene. Cho biết ở $12^{{^\circ}}C$, benzene ở thể lỏng.
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h1.png
 Quá trình chuyển thể của benzene tương ứng với đồ thị thực nghiệm trên là quá trình nào?
 A. Quá trình ngưng tụ.
 B. Quá trình ngưng kết.
@@ -64,6 +64,7 @@ D. Quá trình nóng chảy.
 Lời giải: Ban đầu ở $12^{{^\circ}}C$ benzene ở thể lỏng. Theo thời gian, nhiệt độ giảm xuống $6^{{^\circ}}C$, giữ không đổi trong giai đoạn chuyển thể rồi tiếp tục giảm xuống dưới $0^{{^\circ}}C$. Đây là quá trình đông đặc (chuyển từ thể lỏng sang thể rắn). **Chọn C**
 
 Câu 9. **Sử dụng các thông tin sau cho câu 8 và câu 9:** Đồ thị thực nghiệm ở hình bên dưới biểu diễn sự thay đổi của nhiệt độ theo thời gian trong quá trình chuyển thể của benzene. Cho biết ở $12^{{^\circ}}C$, benzene ở thể lỏng.
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h1.png
 Dựa vào đồ thị thực nghiệm biểu diễn sự thay đổi của nhiệt độ theo thời gian trong quá trình chuyển thể của benzene ở hình trên, cho biết nhận định nào sau đây là đúng?
 A. Benzene là chất rắn vô định hình.
 *B. Nhiệt độ nóng chảy của benzene là $6^{{^\circ}}C$.
@@ -212,9 +213,9 @@ Lời giải: Hơi nước ở $100^{{^\circ}}C$ ngưng tụ thành nước ở 
 Áp dụng phương trình cân bằng nhiệt: $Q = m_{h}\left\lbrack L + c_{n}(100 - 60) \right\rbrack$
 $\Rightarrow m_{h} = \frac{Q}{L + c_{n}(100 - 60)} = \frac{60700}{2,26.10^{6} + 4200.(100 - 60)} = 0,025\ kg = 25\ g$.
 Đáp án: 25
-Hình: de/hinh/thithu-ttlt-dhsp-ma10-h8.png
 
 Câu 3. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một nhóm học sinh tiến hành thí nghiệm đổ một lượng chất lỏng có khối lượng $m = 40\ g$ vào một cốc kim loại không có nắp và bắt đầu đun nóng bằng đèn cồn. Các bạn liên tục đo nhiệt độ cốc kim loại và thu được đồ thị phụ thuộc của nhiệt độ $t(^{{^\circ}}C)$ vào thời gian $\tau(s)$ như hình bên. Biết mỗi giây đèn đốt hết $11\ mg$ cồn và nhiệt lượng tỏa ra khi đốt cháy $1\ g$ cồn là $27\ kJ$. Bỏ qua nhiệt lượng hao phí ra môi trường.
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h8.png
 Nhiệt lượng mà đèn cồn đã cung cấp từ khi bắt đầu đun cho đến khi hóa hơi hoàn toàn lượng chất lỏng đó là bao nhiêu kJ? (Làm tròn kết quả đến chữ số hàng phần mười)
 Đáp án: 53,5
 Lời giải: Công suất tỏa nhiệt của đèn cồn là $P = 0,011.27 = 0,297\ kJ/s$.
@@ -222,6 +223,7 @@ Quan sát đồ thị, chất lỏng bắt đầu sôi ở $\tau_{1} = 60\ s$ v�
 Đáp án: 53,5
 
 Câu 4. **Sử dụng thông tin sau cho câu 3 và câu 4:** Một nhóm học sinh tiến hành thí nghiệm đổ một lượng chất lỏng có khối lượng $m = 40\ g$ vào một cốc kim loại không có nắp và bắt đầu đun nóng bằng đèn cồn. Các bạn liên tục đo nhiệt độ cốc kim loại và thu được đồ thị phụ thuộc của nhiệt độ $t(^{{^\circ}}C)$ vào thời gian $\tau(s)$ như hình bên. Biết mỗi giây đèn đốt hết $11\ mg$ cồn và nhiệt lượng tỏa ra khi đốt cháy $1\ g$ cồn là $27\ kJ$. Bỏ qua nhiệt lượng hao phí ra môi trường.
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h8.png
 Nhiệt hóa hơi riêng của chất lỏng này bằng bao nhiêu kJ/kg?
 Đáp án: 891
 Lời giải: Quá trình hóa hơi ở nhiệt độ không đổi $80^{{^\circ}}C$ diễn ra từ $\tau_{1} = 60\ s$ đến $\tau_{2} = 180\ s$, kéo dài $\Delta\tau = 180 - 60 = 120\ s$.

@@ -165,9 +165,9 @@ Lời giải: a) Sai: Khí ở ngăn 1 nhận nhiệt ($Q_{1} > 0$) và dãn n�
 b) Đúng: Pit-tông dịch chuyển sang ngăn 2 làm thể tích ngăn 2 giảm, tức là khối khí ở ngăn 2 bị nén lại nên nhận công ($A_{2} > 0$).
 c) Sai: Khi pit-tông dịch chuyển về phía ngăn 2, khối khí ở ngăn 1 dãn nở và khối khí ở ngăn 2 bị nén.
 d) Đúng: Ngăn 2 và pit-tông cách nhiệt nên $Q_{2} = 0$. Khí nhận công ($A_{2} > 0$) dẫn tới độ tăng nội năng $\Delta U_{2} = A_{2} > 0$. Với khí lí tưởng, nội năng tăng đồng nghĩa với nhiệt độ tăng.
-Hình: de/hinh/thaythanh-a14-h3.png
 
 Câu 3. Như hình bên, một bình chứa cách nhiệt được chia thành hai phần, $A$ và $B$, bởi một vách ngăn. Phần $A$ chứa khí lí tưởng, và phần $B$ là chân không. Bây giờ, vách ngăn được rút ra, cho phép khí từ $A$ đi vào $B$ và cuối cùng đạt trạng thái cân bằng. Trong quá trình này,
+Hình: de/hinh/thaythanh-a14-h3.png
 a) khí thực hiện công. (S)
 b) mật độ phân tử khí giảm. (Đ)
 c) áp suất của khí giảm. (Đ)

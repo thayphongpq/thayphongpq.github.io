@@ -152,9 +152,9 @@ Lời giải: a) Đúng: Khi chất lỏng đã sôi ổn định, nhiệt độ
 b) Đúng: Với công suất thất thoát nhiệt ra môi trường không đổi là $P_{hp}$, phương trình cân bằng năng lượng cho hai lần đo là $(P_{1} - P_{hp})\Delta t = L\Delta m_{1}$ và $(P_{2} - P_{hp})\Delta t = L\Delta m_{2}$. Trừ vế theo vế ta khử được $P_{hp}$ và thu được $L = \frac{(P_{2} - P_{1})\Delta t}{\Delta m_{2} - \Delta m_{1}}$.
 c) Sai: Khi có giọt chất lỏng bắn ra ngoài mà chưa hóa hơi, độ giảm khối lượng đo được $\Delta m_{2}$ sẽ lớn hơn lượng hơi thực sự tạo thành. Vì $\Delta m_{2}$ nằm ở mẫu số của biểu thức $L = \frac{(P_{2} - P_{1})\Delta t}{\Delta m_{2} - \Delta m_{1}}$, giá trị $L$ tính được sẽ nhỏ hơn giá trị thực.
 d) Sai: Nếu chọn $P_{1} = P_{2}$ thì phương trình cho cả hai lần đo đều có cùng tỉ số $\frac{\Delta m}{\Delta t} = \frac{P_{1} - P_{hp}}{L}$, tức hai phương trình phụ thuộc tuyến tính nhau nên không thể khử ẩn $P_{hp}$.
-Hình: de/hinh/thaythanh-01-h7.png
 
 Câu 3. Trong một số hệ thống tàu cao tốc và xe tải trọng lớn, người ta sử dụng phanh điện từ (phanh dòng xoáy) hoạt động dựa trên nguyên lí cảm ứng điện từ. Mô hình đơn giản gồm một đĩa kim loại dẫn điện tốt (gắn đồng trục với bánh xe đang quay với tốc độ góc $\omega$) quay qua khe hở giữa hai cực của một nam châm điện tạo ra vùng từ trường đều $\overrightarrow{B}$ (hình vẽ).
+Hình: de/hinh/thaythanh-01-h7.png
 a) Khi đĩa kim loại quay qua vùng có từ trường của nam châm điện, các phần của đĩa lần lượt đi vào và đi ra khỏi vùng từ trường, làm xuất hiện các dòng điện cảm ứng khép kín (dòng điện Foucault) trong lòng đĩa. (Đ)
 b) Theo định luật Lenz, tương tác giữa từ trường và dòng điện Foucault tạo ra mô-men lực từ chống lại chuyển động quay của đĩa, làm giảm tốc độ xe mà không cần tiếp xúc cơ học. (Đ)
 c) Nếu cắt nhiều khe hở mỏng dọc theo phương bán kính trên đĩa đồng (làm gián đoạn các vòng dòng điện Foucault), lực hãm từ tác dụng lên đĩa sẽ giảm đi đáng kể. (Đ)
@@ -190,9 +190,9 @@ Lời giải: Nếu van chưa mở khi nung đến $T_{2} = 127 + 273 = 400K$, �
 Khi hai bình thông nhau đạt cân bằng ở $T_{2}$, thể tích tổng cộng là $V + V_{2} = 50,0lít$.
 $$\frac{p_{1}V}{T_{1}} = \frac{p_{2}\left( V + V_{2} \right)}{T_{2}} \Rightarrow \frac{{4,5.10}^{5}.40}{27 + 273} = \frac{p_{2}.50}{400} \Rightarrow p_{2} = {4,8.10}^{5}Pa = 480kPa$$
 Đáp án: 480
-Hình: de/hinh/thaythanh-01-h9.png
 
 Câu 3. Nội dung câu 3 và 4: Hai thanh ray dẫn điện song song, điện trở không đáng kể, đặt cách nhau $\mathcal{l =}0,50\ m$ trên một mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với phương ngang. Hai đầu trên của hai thanh ray được nối với một điện trở thuần $R = 0,40\ \Omega$. Một thanh kim loại đồng chất $MN$ có khối lượng $m = 0,16\ kg$, điện trở $r = 0,10\ \Omega$ đặt vuông góc với hai thanh ray và có thể trượt không ma sát dọc theo hai thanh ray. Toàn bộ hệ đặt trong từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên với độ lớn $B = 0,80\ T$ (hình vẽ). Thả nhẹ cho thanh $MN$ trượt từ trạng thái nghỉ dọc theo hai thanh ray. Lấy $g = 9,8{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-01-h9.png
 Khi thanh $MN$ đạt đến trạng thái chuyển động đều với tốc độ giới hạn $v_{m}$, cường độ dòng điện cảm ứng chạy qua thanh $MN$ bằng bao nhiêu ampe (A)? (Làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 2,26
 Lời giải: Vì $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên còn thanh $MN$ nằm ngang vuông góc với ray, lực từ ${\overrightarrow{F}}_{từ}$ tác dụng lên thanh $MN$ có phương nằm ngang và có độ lớn $F_{từ} = BI\mathcal{l}$.
@@ -201,6 +201,7 @@ $F_{từ}cos\alpha = Psin\alpha \Rightarrow BI\mathcal{l =}mgtan\alpha \Rightarr
 Đáp án: 2,26
 
 Câu 4. Nội dung câu 3 và 4: Hai thanh ray dẫn điện song song, điện trở không đáng kể, đặt cách nhau $\mathcal{l =}0,50\ m$ trên một mặt phẳng nghiêng góc $\alpha = 30^{{^\circ}}$ so với phương ngang. Hai đầu trên của hai thanh ray được nối với một điện trở thuần $R = 0,40\ \Omega$. Một thanh kim loại đồng chất $MN$ có khối lượng $m = 0,16\ kg$, điện trở $r = 0,10\ \Omega$ đặt vuông góc với hai thanh ray và có thể trượt không ma sát dọc theo hai thanh ray. Toàn bộ hệ đặt trong từ trường đều có vectơ cảm ứng từ $\overrightarrow{B}$ hướng thẳng đứng từ dưới lên trên với độ lớn $B = 0,80\ T$ (hình vẽ). Thả nhẹ cho thanh $MN$ trượt từ trạng thái nghỉ dọc theo hai thanh ray. Lấy $g = 9,8{\ m/s}^{2}$.
+Hình: de/hinh/thaythanh-01-h9.png
 Tính tốc độ giới hạn $v_{m}$ của thanh $MN$ theo đơn vị m/s (làm tròn kết quả đến chữ số hàng phần trăm).
 Đáp án: 3,27
 Lời giải: Thành phần cảm ứng từ vuông góc mặt phẳng chứa hai thanh ray là $B_{\bot} = Bcos\alpha$.

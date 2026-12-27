@@ -161,9 +161,9 @@ Lời giải: a) Sai: Trước khi nút bật, khí nhận nhiệt và nóng lê
 b) Đúng: Nhiệt độ tăng làm động năng chuyển động nhiệt tăng. Với khí loãng và thể tích gần như không đổi trước lúc bật nút, biến thiên thế năng tương tác có thể bỏ qua.
 c) Đúng: Lực đẩy do chênh lệch áp suất có độ lớn $(p - p_{0})S.$ Nút bật khi lực này đủ thắng lực giữ nút.
 d) Đúng theo mô hình lỗ thông với khí quyển: Khi khí thoát ra qua lỗ đủ nhanh, áp suất trong ống gần bằng áp suất ngoài và không đủ đẩy nút bật.
-Hình: de/hinh/thithu-le-xoay-phutho-h4.png
 
 Câu 3. Hình bên mô tả thí nghiệm làm tan chảy đá bằng nguồn nóng để xác định nhiệt nóng chảy riêng của nước đá (kết quả được ghi tới chữ số thập phân đầu tiên). Biết công suất điện của nguồn nóng là $17\mathit{\ W}$. + Bước 1: Ban đầu, chưa bật nguồn điện, sau $5\mathit{phút}$, nước đá tan ra và chảy xuống cốc. Số chỉ hiện trên cân là $2\mathit{\ g}$. + Bước 2: Sau đó, bật nguồn điện để nguồn nóng làm tan đá. Sau $5\mathit{phút}$ tiếp theo, nước đá tan ra và chảy xuống cốc. Số chỉ hiện trên cân là $20\mathit{\ g}$.
+Hình: de/hinh/thithu-le-xoay-phutho-h4.png
 a) Trong $5\mathit{phút}$ đầu tiên, do chưa bật nguồn điện nên nội năng của nước đá không đổi. (S)
 b) Sau khi bật nguồn, khối lượng của nước đá đã tan do nhận nhiệt từ nguồn trong $5\mathit{phút}$ là $20\mathit{\ g}$. (S)
 c) Nhiệt nóng chảy riêng của nước đá tính ra trong thí nghiệm trên là $318,75\mathit{\ k}$J. (S)

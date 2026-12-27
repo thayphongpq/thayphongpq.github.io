@@ -173,9 +173,9 @@ Lời giải: a) Sai: Khối khí nhận nhiệt lượng từ bên ngoài và t
 b) Sai: $+ Q$
 c) Sai: Độ biến thiên nội năng là $\Delta U = 1800 - 1300 = 500\text{~J} > 0$, nghĩa là nội năng của khối khí tăng thêm $500\text{~J}$.
 d) Đúng: Độ tăng thể tích của khí là $\Delta V = \frac{A_{\text{thực~hiện}}}{p} = \frac{1300}{4.10^{5}} = 3,25.10^{- 3}\text{~m}^{3} = 3,25\text{~lít}$.
-Hình: de/hinh/thithu-chau-van-liem-cantho-h2.png
 
 Câu 4. Đồ thị biểu diễn nhiệt độ của một khối nước đá và nước tạo thành theo nhiệt lượng hệ nhận được khi đun nóng ở áp suất không đổi như hình vẽ. Biết nhiệt nóng chảy riêng của nước đá là $3,{4.10}^{5}\text{ }J/kg$; nhiệt dung riêng của nước 4200 J/(kg.K); nhiệt hóa hơi riêng của nước là $2,{3.10}^{6}\text{ }J/kg$.
+Hình: de/hinh/thithu-chau-van-liem-cantho-h2.png
 a) Trong giai đoạn OA của đồ thị, nhiệt độ của khối nước đá không tăng là vì nó không nhận được nhiệt lượng. (S)
 b) Sau khi khối nước đá tan chảy thành nước, nhiệt lượng khối nước nhận trong giai đoạn AB là 380 kJ. (S)
 c) Khối lượng của khối nước đá là 0,5 kg. (Đ)

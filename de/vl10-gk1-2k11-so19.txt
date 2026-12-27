@@ -104,9 +104,9 @@ B. trọng lượng của chất lỏng.
 *C. trọng lượng phần chất lỏng bị vật chiếm chỗ.
 D. trọng lượng của phần vật nằm dưới mặt chất lỏng.
 Lời giải: Theo định luật Archimedes, mọi vật nhúng vào chất lỏng bị chất lỏng đẩy thẳng đứng từ dưới lên với lực có độ lớn bằng trọng lượng của phần chất lỏng bị vật chiếm chỗ. **Chọn C**
-Hình: de/hinh/vl10-gk1-2k11-so19-h3.png
 
 Câu 15. Ta biết công thức tính lực đẩy Archimedes là$F_{A}\text{= }\rho\text{gV.}$ Ở hình vẽ bên thì V là thể tích nào?
+Hình: de/hinh/vl10-gk1-2k11-so19-h3.png
 A. Thể tích toàn bộ vật.
 B. Thể tích chất lỏng.
 *C. Thể tích phần chìm của vật.

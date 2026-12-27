@@ -29,9 +29,9 @@ B. 273 K.
 C. 0°C.
 D. 273°C.
 Lời giải: Độ không tuyệt đối là mốc $0\ \text{ }K,$ tương ứng −273,15 °C.
-Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h1.png
 
 Câu 5. Một bạn học sinh dùng ấm điện có công suất điện không thay đổi để đun hỗn hợp gồm nước và nước đá có nhiệt độ 0°C. Khảo sát sự thay đổi nhiệt độ của hỗn hợp nước và nước đá theo nhiệt lượng mà ấm điện cung cấp, thu được đồ thị như hình bên dưới. Bỏ qua sự truyền nhiệt ra môi trường và ấm; bỏ qua sự bay hơi của nước trong quá trình đun. Biết nhiệt dung riêng của nước là 4200 J/(kg.K). Khối lượng hỗn hợp ban đầu là
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h1.png
 A. 3 kg.
 B. 4 kg.
 C. 1 kg.
@@ -59,9 +59,9 @@ B. Khi các phân tử sắp xếp càng có trật tự thì lực liên kết 
 C. Lực liên kết giữa các phân tử một chất ở thể rắn sẽ lớn hơn lực liên kết giữa các phân tử chất đó ở thể khí.
 D. Lực liên kết giữa các phân tử gồm cả lực hút và lực đẩy.
 Lời giải: Khi phân tử cách xa như ở thể khí, tương tác rất yếu. Vì thế nhận định lực liên kết càng mạnh khi khoảng cách càng lớn là sai.
-Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h2.png
 
 Câu 9. Hai mẫu chất rắn kết tinh A và B nhận nhiệt với công suất bằng nhau và không đổi; bỏ qua sự thất thoát nhiệt. Đồ thị sự phụ thuộc của nhiệt độ vào thời gian của A và B được biểu diễn như hình vẽ. Nếu A và B có cùng khối lượng, phát biểu nào sau đây là đúng?
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h2.png
 A. Chất rắn A có nhiệt nóng chảy riêng và nhiệt dung riêng lớn hơn chất rắn B
 B. Chất rắn A có nhiệt nóng chảy riêng lớn hơn B nhưng nhiệt dung riêng nhỏ hơn B
 C. Chất rắn A có nhiệt nóng chảy riêng nhỏ hơn B nhưng nhiệt dung riêng lớn hơn B
@@ -152,9 +152,9 @@ Lời giải: a) Đúng: Đoạn nằm ngang BC ở 78 °C là giai đoạn sô
 b) Đúng: Trong đoạn BC, phần chất lỏng chưa hóa hơi cùng tồn tại với phần hơi đã tạo ra.
 c) Sai: Trên đoạn AB, $m = Q_{B}/\lbrack c(78 - 20)\rbrack = \frac{4,93 \cdot 10^{5}}{2500 \cdot 58} = 3,4\ \text{kg}.$
 d) Đúng: Nhiệt dùng để hóa hơi là $(35,53 - 4,93) \cdot 10^{5}\ \text{ }J.$ Vậy $L = \frac{(35,53 - 4,93) \cdot 10^{5}}{3,4} = 9,0 \cdot 10^{5}\ \text{J}\text{/}\text{kg}.$
-Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h4.png
 
 Câu 3. Ở áp suất tiêu chuẩn, cho một ít nước đá ở dưới 0°C vào bình chứa. Sau đó ta tiến hành đun nóng và thu được đồ thị bên.
+Hình: de/hinh/thithu-chuyen-ly-tu-trong-cantho-h4.png
 a) Đun nóng bình chứa thì nhiệt độ nước đá tăng dần, khi đạt nhiệt độ 0°C thì nước đá tan dần thành nước. (Đ)
 b) Trong suốt quá trình chuyển thành nước, nhiệt độ nước đá luôn tăng. (S)
 c) Khi nước đá chuyển hoàn toàn thành nước, tiếp tục đun nóng thì nhiệt độ của nước sẽ tăng dần và khi đạt 100°C nước sẽ sôi và chuyển dần sang thể hơi. (Đ)

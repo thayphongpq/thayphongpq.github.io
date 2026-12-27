@@ -125,9 +125,9 @@ C. Phát biểu (1) và (2).
 Lời giải: Quá trình $X \rightarrow Y$ là quá trình giãn đẳng áp ($V_{Y} > V_{X}$) nên nhiệt độ tăng, phát biểu (1) sai.
 Quá trình $Y \rightarrow Z$ là quá trình làm lạnh đẳng tích ($p_{Z} < p_{Y}$) nên nhiệt độ giảm, phát biểu (2) đúng.
 Đường cong $(C)$ là đường đẳng nhiệt nên quá trình $Z \rightarrow X$ có nhiệt độ không đổi, phát biểu (3) đúng. **Chọn D**
-Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h4.png
 
 Câu 17. Một lượng khí lí tưởng xác định thực hiện chu trình $m \rightarrow n \rightarrow p \rightarrow m$ như hình bên. Phát biểu nào sau đây đúng?
+Hình: de/hinh/thithu-nguyen-khuyen-binhduong-h4.png
 A. Trong quá trình $m \rightarrow n$, khí sinh công.
 B. Trong quá trình $n \rightarrow p$, áp suất khí tăng tỉ lệ thuận với nhiệt độ.
 *C. Trong quá trình $p \rightarrow m$, khí nhận công và tỏa nhiệt.
