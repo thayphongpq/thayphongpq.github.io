@@ -80,7 +80,7 @@ kbd.a { background: #fde3e3; border-color: #c0504d; }
   <h2 id="bien">5. Lưu kết quả vào biến</h2>
   <div class="the">
     <ul>
-      <li>Lưu: sau khi có kết quả, bấm <kbd class="s">SHIFT</kbd> <kbd>RCL</kbd> (STO) rồi chọn chữ, ví dụ A.</li>
+      <li>Lưu: sau khi có kết quả, bấm <kbd>STO</kbd> rồi bấm phím có chữ đỏ của biến, ví dụ A là phím <kbd>(−)</kbd> (không cần ALPHA). Xem lại giá trị đã lưu: <kbd class="s">SHIFT</kbd> <kbd>STO</kbd> (RECALL).</li>
       <li>Dùng lại: <kbd class="a">ALPHA</kbd> + chữ đó. Phím <kbd>Ans</kbd> là kết quả vừa tính.</li>
     </ul>
     <div class="vd">Bài nhiều bước (tính v rồi tính động năng): lưu v vào A, sau đó gõ ½·m·A² mà không phải chép lại số lẻ, tránh sai do làm tròn giữa chừng.</div>
@@ -88,7 +88,7 @@ kbd.a { background: #fde3e3; border-color: #c0504d; }
 
   <h2 id="hang-so">6. Hằng số vật lí có sẵn</h2>
   <div class="the">
-    <p>Bấm <kbd class="s">SHIFT</kbd> <kbd>7</kbd> (CONST), chọn nhóm rồi chọn hằng số: tốc độ ánh sáng c<sub>0</sub>, hằng số Planck h (nhóm hằng số chung); điện tích nguyên tố e, khối lượng electron (nhóm nguyên tử, hạt nhân); số Avogadro N<sub>A</sub>, hằng số khí R (nhóm lí – hóa); gia tốc g (nhóm giá trị quy ước).</p>
+    <p>Bấm <kbd class="s">SHIFT</kbd> <kbd>7</kbd> (CONST), chọn nhóm rồi chọn hằng số: tốc độ ánh sáng c<sub>0</sub>, hằng số Planck h (nhóm hằng số chung); điện tích nguyên tố e (nhóm điện từ); khối lượng electron m<sub>e</sub>, khối lượng prôtôn m<sub>p</sub> (nhóm nguyên tử, hạt nhân); số Avogadro N<sub>A</sub>, hằng số khí R (nhóm lí – hóa); gia tốc g (nhóm giá trị quy ước).</p>
     <p>Đổi đơn vị: <kbd class="s">SHIFT</kbd> <kbd>8</kbd> (CONV), có độ dài, khối lượng, áp suất, năng lượng, nhiệt độ…</p>
     <div class="chu-y">Đề thi thường cho sẵn giá trị (ví dụ c = 3·10<sup>8</sup> m/s, h = 6,625·10<sup>−34</sup> J·s). Khi đề cho số, em dùng số của đề, không dùng hằng số trong máy, vì kết quả có thể lệch đáp án ở chữ số cuối.</div>
   </div>
@@ -98,14 +98,14 @@ kbd.a { background: #fde3e3; border-color: #c0504d; }
     <p><b>Giá trị trung bình</b> (bài sai số, Vật lí 10):</p>
     <ol>
       <li>Bấm <kbd>MENU</kbd>, chọn <b>Thống kê</b> (Statistics), chọn kiểu <b>1 biến</b>.</li>
-      <li>Nhập từng số đo, mỗi số bấm <kbd>=</kbd>. Xong bấm <kbd>AC</kbd>, <kbd>OPTN</kbd>, chọn mục tính 1 biến để xem x̄ (trung bình) và σx.</li>
+      <li>Nhập từng số đo, mỗi số bấm <kbd>=</kbd>. Xong bấm <kbd>AC</kbd>, <kbd>OPTN</kbd>, chọn <b>1-Variable Calc</b> (tính 1 biến; nếu chưa thấy thì bấm <kbd>▼</kbd> sang trang sau) để xem x̄ (trung bình) và σx.</li>
     </ol>
     <div class="vd">Đo chu kì 5 lần: 1,21; 1,19; 1,22; 1,20; 1,18 s → <span class="dap">T̄ = 1,20 s</span>.<br>
       Sách dùng sai số tuyệt đối trung bình ΔT = trung bình các |T<sub>i</sub> − T̄| = (0,01 + 0,01 + 0,02 + 0 + 0,02) : 5 = <span class="dap">0,012 s</span>. Máy cho σx = 0,014 s, đây là độ lệch chuẩn, khác với ΔT trong sách.</div>
     <p><b>Đường thẳng y = a + bx</b> (đồ thị thực nghiệm):</p>
     <ol>
       <li>Bấm <kbd>MENU</kbd>, chọn <b>Thống kê</b>, chọn kiểu <b>y = a + bx</b>.</li>
-      <li>Nhập cột x và cột y. Bấm <kbd>AC</kbd>, <kbd>OPTN</kbd>, chọn mục tính hồi quy để xem a, b và hệ số tương quan r.</li>
+      <li>Nhập cột x và cột y. Bấm <kbd>AC</kbd>, <kbd>OPTN</kbd>, chọn <b>Regression Calc</b> (tính hồi quy) để xem a, b và hệ số tương quan r.</li>
     </ol>
     <div class="vd">Vật chuyển động thẳng: t (s) = 0; 1; 2; 3; 4 và x (cm) = 2,0; 4,1; 5,9; 8,1; 10,0.<br>
       → <span class="dap">a = 2,02 cm, b = 2,00 cm/s, r ≈ 0,9997</span>. Vậy x ≈ 2,02 + 2,00t, tốc độ khoảng 2 cm/s. r gần 1 cho thấy các điểm gần như thẳng hàng.</div>
@@ -115,8 +115,8 @@ kbd.a { background: #fde3e3; border-color: #c0504d; }
   <div class="the">
     <ol>
       <li>Bấm <kbd>MENU</kbd>, chọn <b>Số phức</b> (Complex). Đặt góc Radian.</li>
-      <li>Nhập mỗi dao động dạng A∠φ (dấu ∠: <kbd class="s">SHIFT</kbd> <kbd>(−)</kbd>), cộng lại, bấm <kbd>=</kbd>.</li>
-      <li>Đổi kết quả về dạng biên độ và pha: <kbd>OPTN</kbd>, chọn <b>▸r∠θ</b>.</li>
+      <li>Nhập mỗi dao động dạng A∠φ (dấu ∠: <kbd class="s">SHIFT</kbd> <kbd>ENG</kbd>; trong phương thức Số phức, phím <kbd>ENG</kbd> là phím nhập i), cộng lại, bấm <kbd>=</kbd>.</li>
+      <li>Đổi kết quả về dạng biên độ và pha: <kbd>OPTN</kbd>, <kbd>▼</kbd>, chọn <b>r∠θ</b> rồi bấm <kbd>=</kbd>.</li>
     </ol>
     <div class="vd">x<sub>1</sub> = 3cos(ωt) cm, x<sub>2</sub> = 4cos(ωt + π/2) cm. Gõ 3∠0 + 4∠(π/2) → <span class="dap">5∠0,927</span>, tức x = 5cos(ωt + 0,927) cm.</div>
   </div>
@@ -130,7 +130,7 @@ kbd.a { background: #fde3e3; border-color: #c0504d; }
       <li>Câu trả lời ngắn: đọc kĩ đề yêu cầu làm tròn mấy chữ số và đơn vị gì trước khi ghi.</li>
     </ul>
   </div>
-  <p class="chu-thich">Trang do Góc Lý - Tin soạn để học sinh ôn tập. Thầy cô thấy phím nào khác với máy thật, hãy báo để sửa. Hướng dẫn đầy đủ có trong sách hướng dẫn của Casio đi kèm máy.</p>
+  <p class="chu-thich">Trang do Góc Lý - Tin soạn để học sinh ôn tập. Thầy cô thấy phím nào khác với máy thật, hãy báo để sửa. Các chuỗi phím đã đối chiếu với <a href="https://support.casio.com/global/vi/fx/manual/fx-580VNX_VI/" target="_blank" rel="noopener">hướng dẫn sử dụng chính thức fx-580VN X của Casio</a> (27/12/2026); hướng dẫn đầy đủ có ở trang đó và trong sách đi kèm máy.</p>
 </main>
 </body>
 </html>
