@@ -140,7 +140,7 @@
     MP.doThi(c, { x: 376, y: 22, w: 240, h: 140 }, { xMin: t0, xMax: t1, yMin: -vMax, yMax: vMax, tenX: "t (s)", tenY: "v (m/s)", soLeY: vMax < 4 ? 1 : 0 },
       [{ diem: d.map(function (p) { return [p.t, p.vy]; }), mau: "#e8710a" }, { diem: d.map(function (p) { return [p.t, p.vx]; }), mau: "#7b3fbf", net: [5, 4] }]);
     c.fillStyle = "#5b6877"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.textBaseline = "alphabetic";
-    c.fillText(MP.t("cam: v_y (lên dương) · tím đứt: vₓ", "orange: v_y · purple: vₓ"), 376, 196);
+    c.fillText(MP.t("cam: v_y (lên dương) · tím đứt: vₓ", "orange: v_y · purple: vₓ"), 300, 196);
   }
 
   /* ---------- chạy ---------- */
