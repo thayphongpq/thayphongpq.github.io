@@ -959,7 +959,9 @@
       [5, "Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao", "vl10-cd05-moi"],
       [6, "Nhật thực, nguyệt thực, thuỷ triều", "vl10-cd06-moi"]
     ] },
-    { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [] }
+    { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [
+      [7, "Sự cần thiết phải bảo vệ môi trường", "vl10-cd07-moi"]
+    ] }
   ];
   function mucChuyenDe() {
     if (!CHUYEN_DE_10.some(function (c) { return c.bai.length; })) return "";
