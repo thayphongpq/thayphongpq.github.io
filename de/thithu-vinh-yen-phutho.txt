@@ -195,6 +195,7 @@ Tiền điện phải trả là $6,6.1500 = 9900đồng$
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một bóng đèn sợi đốt $60W$ hoạt động bình thường. Cho rằng $95\%$ điện năng biến thành nhiệt năng. Nếu nhiệt lượng do đèn tỏa ra khi đèn sáng trong thời gian $1h$ dùng để cung cấp cho $2kg$ nước thì nhiệt độ của nước tăng thêm bao nhiêu độ $C$ (làm tròn đến $1$ chữ số sau dấu phẩy thập phân)? Cho nhiệt dung riêng của nước là $4200J/kg.K$
+Hình: de/hinh/thithu-vinh-yen-phutho-h7.png
 Đáp án: 24,4
 Lời giải: Nhiệt lượng đèn tỏa ra trong $1h = 3600s$: $Q = HPt = 0,95.60.3600 = 205200J$.
 Độ tăng nhiệt độ của nước: $\Delta t = \frac{Q}{mc} = \frac{205200}{2.4200} \approx {24,4}^{{^\circ}}C$.

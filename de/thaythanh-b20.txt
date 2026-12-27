@@ -186,12 +186,14 @@ d) Sai: Dòng điện cảm ứng trong đĩa kim loại không chạy vòng qua
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Sử dụng các thông tin sau cho câu 1 và câu 2: Khi chụp cộng hưởng từ, để máy ghi nhận thông tin được chính xác và tránh nguy hiểm, ta phải bỏ trang sức kim loại khỏi cơ thể người bệnh. Giả sử do vô tình có một vòng trang sức kim loại phẳng kín vẫn còn đeo trên cơ thể người bệnh, sao cho vectơ pháp tuyến của vòng kim loại hợp với vectơ cảm ứng từ của từ trường do máy tạo ra khi chụp một góc bằng $60^{\circ}$. Biết diện tích vòng kim loại bằng $25{\text{ }cm}^{2}$ và có điện trở bằng $0,05\Omega$.
+Hình: de/hinh/thaythanh-b20-h10.png
 Tại một thời điểm nào đó, cảm ứng từ do máy tạo ra có độ lớn bằng $1,8\text{ }T$ thì từ thông qua vòng kim loại tại thời điểm này bằng bao nhiêu mWb?
 Đáp án: 2,25
 Lời giải: Trả lời ngắn: 2,25
 Hình: de/hinh/thaythanh-b20-h15.png
 
 Câu 2. Sử dụng các thông tin sau cho câu 1 và câu 2: Khi chụp cộng hưởng từ, để máy ghi nhận thông tin được chính xác và tránh nguy hiểm, ta phải bỏ trang sức kim loại khỏi cơ thể người bệnh. Giả sử do vô tình có một vòng trang sức kim loại phẳng kín vẫn còn đeo trên cơ thể người bệnh, sao cho vectơ pháp tuyến của vòng kim loại hợp với vectơ cảm ứng từ của từ trường do máy tạo ra khi chụp một góc bằng $60^{\circ}$. Biết diện tích vòng kim loại bằng $25{\text{ }cm}^{2}$ và có điện trở bằng $0,05\Omega$.
+Hình: de/hinh/thaythanh-b20-h10.png
 Giả sử trong khoảng thời gian $0,05\text{ }s$, độ lớn cảm ứng từ do máy tạo ra giảm đều từ $1,8\text{ }T$ đến $0,2\text{ }T$ thì cường độ dòng điện trong vòng kim loại bằng bao nhiêu mili Ampe?
 Đáp án: 800
 Lời giải: Trả lời ngắn: 800
@@ -212,13 +214,15 @@ Trả lời ngắn: 1,67
 Hình: de/hinh/thaythanh-b20-h19.png
 Hình: de/hinh/thaythanh-b20-h20.png
 
-Câu 5. Sử dụng các thông tin sau cho câu 5 và câu 6: Nhân viên lễ tân sử dụng thẻ sử dụng thang máy như Hình (a) khi đi thang máy ở khách sạn. Bên trong thẻ có một cuộn dây cảm ứng gồm 7 vòng. Nguyên lý quẹt thẻ có thể được đơn giản hóa như Hình (b), trong đó từ trường bên trong cuộn dây có thể được coi là một từ trường đều, cảm ứng từ là
+Câu 5. Sử dụng các thông tin sau cho câu 5 và câu 6: Nhân viên lễ tân sử dụng thẻ sử dụng thang máy như Hình (a) khi đi thang máy ở khách sạn. Bên trong thẻ có một cuộn dây cảm ứng gồm 7 vòng. Nguyên lý quẹt thẻ có thể được đơn giản hóa như Hình (b), trong đó từ trường bên trong cuộn dây có thể được coi là một từ trường đều, cảm ứng từ là $\overrightarrow{B}$. Quy luật biến thiên của từ trường theo thời gian (B – t) do bộ phận quét thẻ phát ra được thể hiện như trong Hình (c). Khi đó, trong cuộn dây sẽ sinh ra tín hiệu điện tương ứng. Diện tích mỗi vòng dây là $S = 20\text{ cm}^{2}$, tổng điện trở của cuộn dây là $r = 0,1\ \Omega$, điện trở của chip kết nối với cuộn dây là $R = 0,3\ \Omega$, bỏ qua điện trở các phần còn lại.
+Hình: de/hinh/thaythanh-b20-h12-nen-trang.png
 Độ lớn suất điện động cảm ứng được sinh ra trong cuộn dây trong 0,1 s đầu bằng bao nhiêu milivôn (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 5,6
 Lời giải: Trả lời ngắn: 5,6
 Hình: de/hinh/thaythanh-b20-h21.png
 
-Câu 6. Sử dụng các thông tin sau cho câu 5 và câu 6: Nhân viên lễ tân sử dụng thẻ sử dụng thang máy như Hình (a) khi đi thang máy ở khách sạn. Bên trong thẻ có một cuộn dây cảm ứng gồm 7 vòng. Nguyên lý quẹt thẻ có thể được đơn giản hóa như Hình (b), trong đó từ trường bên trong cuộn dây có thể được coi là một từ trường đều, cảm ứng từ là
+Câu 6. Sử dụng các thông tin sau cho câu 5 và câu 6: Nhân viên lễ tân sử dụng thẻ sử dụng thang máy như Hình (a) khi đi thang máy ở khách sạn. Bên trong thẻ có một cuộn dây cảm ứng gồm 7 vòng. Nguyên lý quẹt thẻ có thể được đơn giản hóa như Hình (b), trong đó từ trường bên trong cuộn dây có thể được coi là một từ trường đều, cảm ứng từ là $\overrightarrow{B}$. Quy luật biến thiên của từ trường theo thời gian (B – t) do bộ phận quét thẻ phát ra được thể hiện như trong Hình (c). Khi đó, trong cuộn dây sẽ sinh ra tín hiệu điện tương ứng. Diện tích mỗi vòng dây là $S = 20\text{ cm}^{2}$, tổng điện trở của cuộn dây là $r = 0,1\ \Omega$, điện trở của chip kết nối với cuộn dây là $R = 0,3\ \Omega$, bỏ qua điện trở các phần còn lại.
+Hình: de/hinh/thaythanh-b20-h12-nen-trang.png
 Nhiệt lượng tỏa ra trên điện trở R trong thời gian từ 0 đến 0,4 s bằng bao nhiêu microjun (làm tròn kết quả đến chữ số hàng đơn vị)?
 Đáp án: 8
 Lời giải: Trả lời ngắn: 8

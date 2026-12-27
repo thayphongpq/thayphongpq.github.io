@@ -100,7 +100,8 @@ B. các hệ thống giảm áp suất.
 D. các hệ thống treo phương tiện.
 Lời giải: Nhiệt lượng trao đổi khi chất tăng hoặc giảm nhiệt độ được tính bằng $Q = mc|\Delta t|$. Vì thế nhiệt dung riêng $c$ giúp chọn chất truyền nhiệt và tính công suất cho hệ thống làm mát, sưởi ấm.
 
-Câu 14. **Sử dụng các thông tin sau cho Câu 14 và Câu 15.**
+Câu 14. **Sử dụng các thông tin sau cho Câu 14 và Câu 15.** Sóng nước được tạo ra trong kênh tạo sóng gắn với đĩa D quay đều với tốc độ 300 vòng/phút, tạo ra sóng lan truyền trên mặt nước có cùng tần số với đĩa D và có biên độ không đổi. Hình vẽ bên mô tả hình ảnh sóng trên mặt nước tại một thời điểm. Biết điểm M và miếng xốp C đều ở các đỉnh sóng, giữa M và C có thêm 2 đỉnh sóng khác. Khoảng cách từ M đến miếng xốp C là 36 cm.
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h1.jpeg
 Bước sóng trên mặt nước có giá trị bằng
 A. 8 cm.
 B. 16 cm.
@@ -109,7 +110,8 @@ D. 36 cm.
 Lời giải: Tính cả M và C có bốn đỉnh sóng, tạo ba khoảng liên tiếp. Hai đỉnh kế tiếp cách nhau một bước sóng, nên $MC = 3\lambda$. Do đó
 $$\lambda = \frac{MC}{3} = \frac{36}{3} = 12\, cm.$$
 
-Câu 15. **Sử dụng các thông tin sau cho Câu 14 và Câu 15.**
+Câu 15. **Sử dụng các thông tin sau cho Câu 14 và Câu 15.** Sóng nước được tạo ra trong kênh tạo sóng gắn với đĩa D quay đều với tốc độ 300 vòng/phút, tạo ra sóng lan truyền trên mặt nước có cùng tần số với đĩa D và có biên độ không đổi. Hình vẽ bên mô tả hình ảnh sóng trên mặt nước tại một thời điểm. Biết điểm M và miếng xốp C đều ở các đỉnh sóng, giữa M và C có thêm 2 đỉnh sóng khác. Khoảng cách từ M đến miếng xốp C là 36 cm.
+Hình: de/hinh/thithu-chuyen-phan-boi-chau-h1.jpeg
 Tốc độ truyền sóng trên mặt nước có giá trị bằng
 *A. 60 cm/s.
 B. 30 cm/s.

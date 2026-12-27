@@ -166,12 +166,11 @@ c) Sai: Trong thí nghiệm này, người làm thí nghiệm chủ động tác
 d) Sai: Đồ thị biểu diễn sự phụ thuộc của $p$ vào $V$ trong quá trình đẳng nhiệt là một **nhánh hyperbol** (vì $p \sim \frac{1}{V}$). Để thu được đồ thị là đường thẳng có đường kéo dài đi qua gốc tọa độ, ta cần vẽ đồ thị biểu diễn mối quan hệ giữa $p$ và $\frac{1}{V}$ (hoặc giữa $V$ và $\frac{1}{p}$).
 
 Câu 3. Khi cơ thể người ở môi trường áp suất tăng (như lặn xuống sâu), khí nitơ hít vào sẽ hòa tan nhiều hơn vào máu nhằm cân bằng với áp suất môi trường bên ngoài. Nếu áp suất giảm từ từ, nitơ sẽ thoát dần qua phổi và được đào thải an toàn. Tuy nhiên, khi giảm áp suất đột ngột, nitơ không kịp thoát ra, chuyển từ trạng thái hòa tan sang tạo bọt khí như hình vẽ. Sự hình thành của bọt khí làm cản trở tuần hoàn có thể gây tắc mạch máu (thuyên tắc khí), làm tổn thương các cơ quan.
-lần.
 Hình: de/hinh/thaythanh-b09-h47.png
 Hình: de/hinh/thaythanh-b09-h90.png
 a) Để tránh hiện tượng thuyên tắc khí, thợ lặn cần nổi lên với tốc độ chậm. (Đ)
 b) Nếu coi nhiệt độ không đổi, khi một bọt khí hình thành trong mạch máu, thể tích các bọt khí sẽ giảm nếu áp suất môi trường tiếp tục giảm. (S)
-c) Nếu áp suất trong các bọt khí giảm n lần thì đường kính của nó tăng (S)
+c) Nếu áp suất trong các bọt khí giảm n lần thì đường kính của nó tăng $\sqrt{n}$ lần. (S)
 d) Để cấp cứu cho một thợ lặn bị thuyên tắc khí, các bác sĩ đã đưa bệnh nhân vào buồng tăng áp, cho thở oxygen nồng độ cao, giữ nằm yên và giữ ổn định thân nhiệt. Việc đưa bệnh nhân vào buồng tăng áp là để giảm kích thước bọt khí đã hình thành nhằm giảm nguy cơ chèn ép mạch máu. (Đ)
 Lời giải: a) Đúng: 
 b) Sai: . T không đổi, V giảm thì p tăng;

@@ -140,6 +140,7 @@ Lời giải: Từ công thức $Q = mc\Delta t \Rightarrow \Delta t = \frac{Q}{
 
 PHẦN II. Câu trắc nghiệm đúng sai
 Câu 1. Một khối khí có thể tích $V_{1} = 4lít$, áp suất $p = 2.10^{5}Pa$ và nhiệt độ $t_{1} = 57^{{^\circ}}C$ bị nén đẳng áp. Biết nội năng khối khí đã giảm $20J$ và nhiệt lượng khối khí toả ra là $60J$. Phát biểu sau đúng hay sai?
+Hình: de/hinh/thithu-viet-duc-hanoi-de2-h6.png
 a) Khối khí thực hiện một công có độ lớn $40\ J$. (S)
 b) Sau khi nén, động năng trung bình của phân tử khí giảm. (Đ)
 c) Thể tích của khối khí sau khi nén bằng $3,9\ lít$. (S)

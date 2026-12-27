@@ -215,6 +215,7 @@ Giữ nguyên cường độ dòng điện $I$ qua thanh và độ lớn cảm �
 Đáp án: 48,6
 Lời giải: Khi vectơ $\overrightarrow{B}$ luôn nằm trong mặt phẳng thẳng đứng vuông góc với thanh $MN$, vectơ $\overrightarrow{B}$ luôn vuông góc với dòng điện $I$ nên độ lớn lực từ tác dụng lên thanh luôn không đổi: $F_{t} = 0,6$ N, còn phương của ${\overrightarrow{F}}_{t}$ có thể quay tùy ý trong mặt phẳng thẳng đứng vuông góc với thanh.
 Áp dụng định lí hàm số sin cho tam giác lực cân bằng:
+Hình: de/hinh/thaythanh-03-h10.png
 $\frac{F_{t}}{\sin\theta} = \frac{P}{\sin\alpha} \Rightarrow \sin\theta = \frac{F_{t}\sin\alpha}{P}$
 Góc lệch đạt cực đại $\theta_{\max}$ khi $\sin\alpha = 1$ ($\alpha = 90^{\circ}$), suy ra
 $${\sin\theta}_{\max} = \frac{F_{t}}{P} = \frac{0,6}{0,8} = 0,75 \Rightarrow \theta_{\max} \approx 48,6^{\circ}$$

@@ -186,6 +186,7 @@ d) Sai: Vì thể tích $V$ và khối lượng khí $m$ không đổi nên kh�
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Phổi có tác dụng trao đổi khí cho quá trình hô hấp. Khi hít vào, cơ hoành co lại, hạ xuống và làm tăng dung tích phổi, gi úp không khí đi vào phổi để hấp thụ Oxygen ($O_{2}$) từ không khí vào máu. Khi thở ra, cơ hoành giãn ra, nâng lên và làm giảm dung tích phổi, đẩy không khí ra khỏi phổi để thải ra Carbon dioxide ($CO_{2}$) từ máu ra ngoài không khí. Trong quá trình hô hấp, thể tích phổi của một người trưởng thành trung bình tăng từ $3,0\text{ lít}$ lên $3,5\text{ lít}$. Giả sử rằng nhiệt độ và số mol không khí không đổi. Hãy tính độ lớn sự thay đổi áp suất bên trong phổi nếu áp suất ban đầu là $1,0\text{ atm}$? (Kết quả tính theo đơn vị $\text{atm}$ và làm tròn đến hàng phần trăm).
+Hình: de/hinh/thithu-quang-trung-hanoi-h5.png
 Đáp án: 0,14
 Lời giải: Quá trình biến đổi đẳng nhiệt ($V_{1} = 3,0\text{~lít},p_{1} = 1,0\text{~atm},V_{2} = 3,5\text{~lít}$):
 $$p_{1}V_{1} = p_{2}V_{2} \Rightarrow 1.3 = p_{2}.3,5 \Rightarrow p_{2} = \frac{6}{7}\text{~atm}$$

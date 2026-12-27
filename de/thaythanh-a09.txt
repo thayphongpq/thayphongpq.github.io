@@ -202,12 +202,16 @@ Nhiệt lượng chất lỏng hấp thụ để tăng nhiệt độ từ $T_{1}
 Theo định luật bảo toàn năng lượng: $P_{0}t_{0} - \frac{q}{2}t_{0} = Mc\left( T_{2} - T_{1} \right) \Longrightarrow c = \frac{\left( 2P_{0} - q \right)t_{0}}{2M\left( T_{2} - T_{1} \right)}$
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Nén khí còn 25 cm³, hỏi áp suất lúc sau lớn gấp bao nhiêu lần so với ban đầu?
+Câu 1. Nội dung câu 1 và 2: Làm thí nghiệm nén giãn khối khí lí tưởng trong một xi lanh kín với nhiệt độ không đổi. Tại thời điểm ban đầu, áp suất khí bằng áp suất khí quyển, thể tích 100 cm³.
+Hình: de/hinh/thaythanh-a09-h6.png
+Nén khí còn 25 cm³, hỏi áp suất lúc sau lớn gấp bao nhiêu lần so với ban đầu?
 Đáp án: 4
 Lời giải: Đẳng nhiệt ⇒ $p_{1}V_{1} = p_{2}V_{2} \Rightarrow \frac{p_{2}}{p_{1}} = \frac{V_{1}}{V_{2}} = \frac{100}{25} = 4$
 Trả lời ngắn: 4
 
-Câu 2. Kéo giãn khí làm cho áp suất lúc sau chỉ còn một nửa ban đầu, thể tích khí lúc sau là bao nhiêu lít?
+Câu 2. Nội dung câu 1 và 2: Làm thí nghiệm nén giãn khối khí lí tưởng trong một xi lanh kín với nhiệt độ không đổi. Tại thời điểm ban đầu, áp suất khí bằng áp suất khí quyển, thể tích 100 cm³.
+Hình: de/hinh/thaythanh-a09-h6.png
+Kéo giãn khí làm cho áp suất lúc sau chỉ còn một nửa ban đầu, thể tích khí lúc sau là bao nhiêu lít?
 Đáp án: 0,2
 Lời giải: Đẳng nhiệt ⇒ $p_{1}V_{1} = p_{3}V_{3} \Rightarrow 100 = 1/2.V_{3}$ ⇒ $V_{3} = 200cm^{3} = 0,2l$
 Trả lời ngắn: 0,2

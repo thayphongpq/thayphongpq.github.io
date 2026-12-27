@@ -199,6 +199,7 @@ d) Đúng: Việc lấy hiệu khối lượng $m_{2} - m_{1}$ giúp loại tr�
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Trong nghệ thuật pha chế cà phê Latte, kĩ thuật đánh sữa đóng vai trò quyết định đến hương vị. Một barista (người pha chế) thực hiện làm nóng sữa bằng cách dùng vòi của máy pha cà phê để sục trực tiếp hơi nước ở $100^{{^\circ}}C$ vào một ca đánh sữa. Biết ca đánh sữa làm bằng inox có nhiệt dung $C_{k} = 214\ J/K$, bên trong đang chứa $250\ g$ sữa tươi. Ban đầu, cả ca inox và sữa đều ở nhiệt độ $10^{{^\circ}}C$. Người pha chế dừng sục hơi khi hệ đạt nhiệt độ $60^{{^\circ}}C$. Biết nhiệt dung riêng của sữa và nước lần lượt là $4000\ J/(kg.K)$ và $4200\ J/(kg.K)$; nhiệt hóa hơi riêng của nước ở $100^{{^\circ}}C$ là $L = 2,26.10^{6}\ J/kg$. Bỏ qua sự thất thoát nhiệt ra môi trường không khí xung quanh.
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h7.png
 Nhiệt lượng cần cung cấp cho hệ (sữa và ca inox) trong quá trình này bằng bao nhiêu kJ? (Làm tròn kết quả đến chữ số hàng phần mười)
 Đáp án: 60,7
 Lời giải: Đổi $m_{s} = 250\ g = 0,25\ kg$; độ tăng nhiệt độ của hệ là $\Delta t = 60 - 10 = 50^{{^\circ}}C = 50\ K$.
@@ -207,6 +208,7 @@ $Q = (m_{s}c_{s} + C_{k})\Delta t = (0,25.4000 + 214).50 = 60700\ J = 60,7\ kJ$.
 Đáp án: 60,7
 
 Câu 2. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Trong nghệ thuật pha chế cà phê Latte, kĩ thuật đánh sữa đóng vai trò quyết định đến hương vị. Một barista (người pha chế) thực hiện làm nóng sữa bằng cách dùng vòi của máy pha cà phê để sục trực tiếp hơi nước ở $100^{{^\circ}}C$ vào một ca đánh sữa. Biết ca đánh sữa làm bằng inox có nhiệt dung $C_{k} = 214\ J/K$, bên trong đang chứa $250\ g$ sữa tươi. Ban đầu, cả ca inox và sữa đều ở nhiệt độ $10^{{^\circ}}C$. Người pha chế dừng sục hơi khi hệ đạt nhiệt độ $60^{{^\circ}}C$. Biết nhiệt dung riêng của sữa và nước lần lượt là $4000\ J/(kg.K)$ và $4200\ J/(kg.K)$; nhiệt hóa hơi riêng của nước ở $100^{{^\circ}}C$ là $L = 2,26.10^{6}\ J/kg$. Bỏ qua sự thất thoát nhiệt ra môi trường không khí xung quanh.
+Hình: de/hinh/thithu-ttlt-dhsp-ma10-h7.png
 Khối lượng hơi nước đã ngưng tụ vào trong ca sữa trong quá trình trên là bao nhiêu gam? (làm tròn kết quả đến chữ số hàng đơn vị)
 Đáp án: 25
 Lời giải: Hơi nước ở $100^{{^\circ}}C$ ngưng tụ thành nước ở $100^{{^\circ}}C$ rồi nguội xuống $60^{{^\circ}}C$.

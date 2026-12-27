@@ -178,6 +178,7 @@ d) Sai: Không khẳng định được độ chênh lệch nhiệt độ sẽ t
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Lò vi sóng hiện nay được sử dụng phổ biến trong nhà bếp để làm nóng nhanh thực phẩm. Nó bức xạ vi sóng có tần số $2500MHz$ được các phân tử nước hấp thụ. Các phân tử nước có sự phân bố điện tích không đối xứn g nên bị điện trường trong bức xạ lò vi sóng làm cho dao động mạnh lên, nhiệt độ thực phẩm tăng lên. Chùm vi sóng có công suất $750W$ rã đông hoàn toàn $0,25kg$ súp đông ở nhiệt độ $- 18{^\circ}C$. Coi rằng súp làm hoàn toàn bằng nước và toàn bộ năng lượng của chùm vi sóng dùng để rã đông súp. Nhiệt dung riêng của nước đá là $2100J/(kg.K)$, nhiệt lượng cần thiết để làm nóng chảy $1kg$ nước đá ở $0{^\circ}C$ thành nước ở $0{^\circ}C$ là $334kJ$.
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h7.jpeg
 Nhiệt lượng để làm nước đá tăng từ $- 18{^\circ}C$ lên $0{^\circ}C$ bằng bao nhiêu J?
 Đáp án: 9450
 Lời giải: Nhiệt lượng cần thiết để làm nóng $0,25kg$ nước đá từ $- 18{^\circ}C$ lên $0{^\circ}C$ là:
@@ -185,6 +186,7 @@ $Q_{1} = mc\Delta T = 0,25.2100.\left\lbrack 0 - ( - 18) \right\rbrack = 9450J$.
 Đáp án: 9450
 
 Câu 2. **Sử dụng các thông tin sau đây cho câu 1 và câu 2:** Lò vi sóng hiện nay được sử dụng phổ biến trong nhà bếp để làm nóng nhanh thực phẩm. Nó bức xạ vi sóng có tần số $2500MHz$ được các phân tử nước hấp thụ. Các phân tử nước có sự phân bố điện tích không đối xứn g nên bị điện trường trong bức xạ lò vi sóng làm cho dao động mạnh lên, nhiệt độ thực phẩm tăng lên. Chùm vi sóng có công suất $750W$ rã đông hoàn toàn $0,25kg$ súp đông ở nhiệt độ $- 18{^\circ}C$. Coi rằng súp làm hoàn toàn bằng nước và toàn bộ năng lượng của chùm vi sóng dùng để rã đông súp. Nhiệt dung riêng của nước đá là $2100J/(kg.K)$, nhiệt lượng cần thiết để làm nóng chảy $1kg$ nước đá ở $0{^\circ}C$ thành nước ở $0{^\circ}C$ là $334kJ$.
+Hình: de/hinh/thithu-ttlt-dhsp-ma08-h7.jpeg
 Thời gian để rã đông hoàn toàn súp là bao nhiêu giây? (Kết quả làm tròn đến chữ số hàng đơn vị)
 Đáp án: 124
 Lời giải: Nhiệt lượng làm nóng chảy hoàn toàn $0,25kg$ nước đá ở $0{^\circ}C$ là $Q_{2} = m\lambda = 0,25.334000 = 83500J$.
