@@ -373,7 +373,7 @@ window.BAI_GIANG = {
     },
     "slide": [
      21,
-     26
+     25
     ],
     "tiet": 4,
     "mucTieu": {
