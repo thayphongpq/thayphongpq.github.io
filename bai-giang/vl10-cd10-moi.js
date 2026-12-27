@@ -783,8 +783,8 @@ window.BAI_GIANG = {
          "en": "Experiment"
         },
         {
-         "vi": "Pin mặt trời nhỏ + động cơ; mô phỏng máy phát điện (Góc Lý Tin), PhET.",
-         "en": "Small solar panel and motor; generator simulation (Góc Lý Tin) and PhET."
+         "vi": "Pin mặt trời nhỏ + động cơ; mô phỏng máy phát điện của Góc Lý Tin.",
+         "en": "Small solar panel and motor; the Góc Lý Tin generator simulation."
         }
        ]
       ]
