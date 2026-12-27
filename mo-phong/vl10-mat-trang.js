@@ -47,9 +47,10 @@
     c.fillStyle = "#cfe3f6"; c.textAlign = "center"; c.font = "14px system-ui, sans-serif";
     c.fillText(MP.t("Nhìn từ Trái Đất", "Seen from Earth"), 520, 56);
     vePha(c, 520, 150, 66, e);
-    const p = tenPha(e); c.font = "600 14px system-ui, sans-serif"; c.fillStyle = "#f6e8a6";
-    c.fillText(MP.t(p[1], p[2]), 520, 250);
-    c.font = "12px system-ui, sans-serif"; c.fillStyle = "#8796a8"; c.fillText(MP.t("(bầu trời Việt Nam, Bắc bán cầu)", "(northern hemisphere)"), 520, 270);
+    const p = tenPha(e), ng = MP.ngu(); c.font = "600 14px system-ui, sans-serif"; c.fillStyle = "#f6e8a6";
+    if (ng === "song") { c.fillText(p[1], 520, 240); c.font = "13px system-ui, sans-serif"; c.fillText(p[2], 520, 258); }
+    else c.fillText(ng === "en" ? p[2] : p[1], 520, 250);
+    c.font = "12px system-ui, sans-serif"; c.fillStyle = "#8796a8"; c.fillText(ng === "en" ? "(northern hemisphere)" : "(Bắc bán cầu, như Việt Nam)", 520, 274);
     c.textAlign = "left";
     so(e);
   }
