@@ -950,7 +950,8 @@
   const CHUYEN_DE_10 = [
     { so: 1, ten: "Chuyên đề 1. Vật lí trong một số ngành nghề", bai: [
       [1, "Sơ lược về sự phát triển của vật lí học", "vl10-cd01-moi"],
-      [2, "Giới thiệu các lĩnh vực nghiên cứu trong vật lí học", "vl10-cd02-moi"]
+      [2, "Giới thiệu các lĩnh vực nghiên cứu trong vật lí học", "vl10-cd02-moi"],
+      [3, "Giới thiệu các ứng dụng của vật lí trong một số ngành nghề", "vl10-cd03-moi"]
     ] },
     { so: 2, ten: "Chuyên đề 2. Trái Đất và bầu trời", bai: [] },
     { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [] }
