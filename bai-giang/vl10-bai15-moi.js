@@ -3,7 +3,7 @@
    Lấy từ bài cũ vl10-bai15.js: bảng từ vựng, khbd.clil (tài liệu tập huấn của Bộ), bảng năng lực số – AI (Phụ lục III).
    SỐ LIỆU ĐÃ TÍNH LẠI: mô phỏng a = mg/(M + m), g = 9,78 m/s², s = 0,50 m, giữ M + m = 0,31 kg (chuyển gia trọng từ xe sang móc): m = 10; 20; 30; 40; 50 g → F = 0,098; 0,196; 0,293; 0,391; 0,489 N; t = 1,780; 1,259; 1,028; 0,890; 0,796 s; a = 2s/t² = 0,316; 0,631; 0,946; 1,262; 1,578 m/s² (a/F ≈ 3,23 kg⁻¹ = 1/0,31). Giữ m = 20 g: M + m = 0,22; 0,31; 0,42; 0,52 kg → a = 0,889; 0,631; 0,466; 0,376 m/s², a·(M + m) = 0,196 N. Ví dụ ô tô 1 200 kg, 0 → 20 m/s trong 10 s: a = 2,0 m/s², F = 2 400 N. AI: 10 N, 500 g → đúng 20 m/s² (AI chia 500 → 0,02). Luyện: 6,0 N, 2,0 kg → 3,0 m/s².
    Bài cũ vl10-bai15 vẫn giữ nguyên để thầy so sánh. */
-window.BAI_GIANG = {
+window.BAI_GIANG =  {
  "chuTo": true,
  "hienTungPhan": true,
  "ma": "vl10-bai15-moi",
@@ -693,7 +693,7 @@ window.BAI_GIANG = {
     },
     "toChuc": {
      "chuyenGiao": {
-      "vi": "GV giao nhiệm vụ (slide 13–17): giao câu luyện tập, câu thảo luận, trò chơi, phiếu ra lớp.",
+      "vi": "GV giao nhiệm vụ (slide 13–18): giao câu luyện tập, câu thảo luận, trò chơi, phiếu ra lớp.",
       "en": "T sets the task (slides 13–17): set the practice, the discussion, the game and the exit ticket.",
       "noi": [
        [
@@ -1893,6 +1893,58 @@ window.BAI_GIANG = {
     ]
    ],
    "meo": "Lồng ghép giáo dục an toàn giao thông: đội mũ bảo hiểm đúng cách, không chở quá tải."
+  },
+  {
+   "phut": 5,
+   "hd": {
+    "vi": "6. Vận dụng · Apply",
+    "en": "6. Apply"
+   },
+   "tieu": {
+    "vi": "Vận dụng: lái drone",
+    "en": "Apply it: fly a drone"
+   },
+   "khoi": [
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Lái drone: lực đẩy, trọng lực và định luật II Newton (mô phỏng của Góc Lý Tin)",
+       "en": "Fly a drone: thrust, weight and Newton's second law (Góc Lý Tin simulation)"
+      },
+      "url": "../mo-phong/vl10-drone.html",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+      "kiem": "27/12/2026: mở thử trên trang; a_y = (T − mg)/m, bay ngang khi T·cosα = mg, g = 9,8 m/s²",
+      "ds": [
+       {
+        "vi": "Tắt lực cản, m = 0,80 kg. Đặt T = 10 N, bấm Chạy rồi Ghi số đo. So a_y với (T − mg)/m.",
+        "en": "Drag off, m = 0.80 kg. Set T = 10 N, press Run then Record. Compare a_y with (T − mg)/m."
+       },
+       {
+        "vi": "Chọn thử thách Treo lơ lửng: tìm T để drone đứng yên trên không.",
+        "en": "Choose the Hover challenge: find the T that keeps the drone still in the air."
+       },
+       {
+        "vi": "Chọn thử thách Bay ngang, nghiêng α = 20°: tính T từ T·cosα = mg rồi thử.",
+        "en": "Choose the Fly sideways challenge and tilt to α = 20°: work out T from T·cosα = mg, then try it."
+       }
+      ]
+     }
+    }
+   ],
+   "giang": [
+    [
+     "Thrust greater than weight: the drone speeds up upwards. Equal: it hovers.",
+     "Lực đẩy lớn hơn trọng lực thì drone tăng tốc đi lên. Bằng nhau thì drone đứng yên trên không."
+    ]
+   ],
+   "hoiGV": [
+    [
+     "A 0.80 kg drone has a thrust of 10 N. What is its acceleration?",
+     "Drone 0,80 kg, lực đẩy 10 N. Gia tốc bằng bao nhiêu?",
+     "a = (10 − 7,84)/0,80 = 2,7 m/s², hướng lên."
+    ]
+   ],
+   "meo": "Liên hệ định luật III: cánh quạt đẩy không khí xuống, không khí đẩy drone lên. Nếu thiếu giờ, cho học sinh làm thử thách ở nhà."
   },
   {
    "phut": 5,
