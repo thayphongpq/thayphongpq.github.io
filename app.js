@@ -953,7 +953,9 @@
       [2, "Giới thiệu các lĩnh vực nghiên cứu trong vật lí học", "vl10-cd02-moi"],
       [3, "Giới thiệu các ứng dụng của vật lí trong một số ngành nghề", "vl10-cd03-moi"]
     ] },
-    { so: 2, ten: "Chuyên đề 2. Trái Đất và bầu trời", bai: [] },
+    { so: 2, ten: "Chuyên đề 2. Trái Đất và bầu trời", bai: [
+      [4, "Xác định phương hướng", "vl10-cd04-moi"]
+    ] },
     { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [] }
   ];
   function mucChuyenDe() {
