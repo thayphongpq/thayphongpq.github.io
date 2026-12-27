@@ -654,7 +654,7 @@ window.BAI_GIANG = {
    }
   },
   "ghiChu": {
-   "vi": "Bài soạn từ KHBD Chuyên đề 10.3 – Bài 8 của tổ (4 tiết), đối chiếu từng ý với sách chuyên đề. KHBD tổ dùng số liệu điện năm 2025 (EVN), tính hiệu suất nhà máy than, giá điện Phú Quốc trước và sau cáp ngầm, hệ số khai thác, thay đèn LED; sách dùng số liệu cũ hơn (2008–2020). Bổ sung theo sách: sáu nguồn năng lượng của Việt Nam và tiềm năng (than, dầu khí, nước, Mặt Trời, gió, địa nhiệt); than phải nhập khẩu tăng nhanh; chỉ số năng lượng theo đầu người và ảnh vệ tinh ban đêm; nhiệt độ toàn cầu năm 2020 cao hơn thời tiền công nghiệp khoảng 1,2°C; Việt Nam thiệt hại GDP lớn khi nước biển dâng 1 m; nguyên lí máy lạnh và cách dùng điều hoà, tủ lạnh, bình nóng lạnh tiết kiệm; tiết kiệm nhiên liệu xe. Lưu ý: sách viết thuỷ điện ở thượng nguồn “gây ra biến đổi khí hậu, hạn hán, xâm nhập mặn”; chính xác hơn là thuỷ điện làm thay đổi dòng chảy, giảm nước và phù sa về hạ lưu, góp phần gây hạn, mặn; biến đổi khí hậu chủ yếu do khí nhà kính. Số liệu năm 2025 lấy theo KHBD tổ, GV kiểm tra lại trước khi dạy.",
+   "vi": "Bài soạn từ KHBD Chuyên đề 10.3 – Bài 8 của tổ (4 tiết), đối chiếu từng ý với sách chuyên đề. KHBD tổ dùng số liệu điện năm 2025 (EVN), tính hiệu suất nhà máy than, giá điện Phú Quốc trước và sau cáp ngầm, hệ số khai thác, thay đèn LED; sách dùng số liệu cũ hơn (2008–2020). Bổ sung theo sách: sáu nguồn năng lượng của Việt Nam và tiềm năng (than, dầu khí, nước, Mặt Trời, gió, địa nhiệt); than phải nhập khẩu tăng nhanh; chỉ số năng lượng theo đầu người và ảnh vệ tinh ban đêm; nhiệt độ toàn cầu năm 2020 cao hơn thời tiền công nghiệp khoảng 1,2°C; Việt Nam thiệt hại GDP lớn khi nước biển dâng 1 m; nguyên lí máy lạnh và cách dùng điều hoà, tủ lạnh, bình nóng lạnh tiết kiệm; tiết kiệm nhiên liệu xe. Lưu ý: sách viết thuỷ điện ở thượng nguồn “gây ra biến đổi khí hậu, hạn hán, xâm nhập mặn”; chính xác hơn là thuỷ điện làm thay đổi dòng chảy, giảm nước và phù sa về hạ lưu, góp phần gây hạn, mặn; biến đổi khí hậu chủ yếu do khí nhà kính. Số liệu năm 2025 đã đối chiếu với báo cáo tổng kết năm 2025 của EVN (báo Nhân Dân 29/12/2025; bài của PGS-TS. Đặng Trần Thọ, Nhà đầu tư 21/8/2026): khớp với KHBD tổ.",
    "en": "Built from the department's plan (2025 EVN data) and checked against the book (older data). Added from the book: Viet Nam's six energy sources and their potential, growing coal imports, energy use per person, +1.2 °C global warming, GDP loss from sea-level rise, how fridges and air conditioners work and how to save power, saving fuel in vehicles. The book says upstream hydropower ‘causes climate change’; more precisely it changes river flow downstream."
   }
  },
@@ -1156,8 +1156,8 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Nguồn: EVN, dẫn theo KHBD tổ. Số liệu thay đổi theo năm; khi dùng phải ghi năm và nguồn.",
-      "en": "Source: EVN, as quoted in the department's plan. Figures change yearly; always give year and source."
+      "vi": "Nguồn: EVN, báo cáo tổng kết năm 2025 (tổng sản lượng khoảng 322,8 tỉ kW·h; công suất đặt khoảng 87 600 MW; dòng cuối gồm khí 6,3% và nhập khẩu, nguồn khác 3,1%). Số liệu thay đổi theo năm; khi dùng phải ghi năm và nguồn.",
+      "en": "Source: EVN's 2025 annual report (about 322.8 bn kWh in total; about 87,600 MW installed; the last row is gas 6.3% plus imports and other 3.1%). Figures change yearly; always give year and source."
      }
     }
    ],
@@ -1876,8 +1876,8 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Năm 2025 (theo KHBD tổ): tái tạo 24 450 MW, sản lượng khoảng 40,4 tỉ kW·h; than 28 100 MW, khoảng 144,8 tỉ kW·h. Một năm có 8760 giờ.",
-      "en": "2025 (from the plan): renewables 24,450 MW, about 40.4 bn kWh; coal 28,100 MW, about 144.8 bn kWh. A year has 8,760 hours."
+      "vi": "Năm 2025 (EVN): tái tạo 24 450 MW, sản lượng khoảng 40,4 tỉ kW·h; than 28 100 MW, khoảng 144,8 tỉ kW·h. Một năm có 8760 giờ.",
+      "en": "2025 (EVN): renewables 24,450 MW, about 40.4 bn kWh; coal 28,100 MW, about 144.8 bn kWh. A year has 8,760 hours."
      }
     },
     {

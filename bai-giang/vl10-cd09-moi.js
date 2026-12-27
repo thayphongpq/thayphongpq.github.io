@@ -1595,8 +1595,8 @@ window.BAI_GIANG = {
     {
      "ds": [
       {
-       "vi": "Khí nhà kính chính: hơi nước, CO₂, CH₄, N₂O. Theo WMO: CO₂ 377,1 ppm (2004), 423,9 ppm (2024), 426,8 ppm (2025), cao hơn tiền công nghiệp khoảng 53%.",
-       "en": "Main greenhouse gases: water vapour, CO₂, CH₄, N₂O. WMO: CO₂ was 377.1 ppm (2004), 423.9 (2024), 426.8 (2025), about 53% above pre-industrial."
+       "vi": "Khí nhà kính chính: hơi nước, CO₂, CH₄, N₂O. Theo WMO (thông cáo ngày 27/10/2026): CO₂ 377,1 ppm (2004), khoảng 424 ppm (2024), 426,8 ppm (2025), bằng 153% mức tiền công nghiệp (cao hơn khoảng 53%); năm 2025 tăng 2,8 ppm.",
+       "en": "Main greenhouse gases: water vapour, CO₂, CH₄, N₂O. WMO (27 Oct 2026): CO₂ was 377.1 ppm (2004), about 424 (2024), 426.8 (2025), 153% of the pre-industrial level; it rose 2.8 ppm in 2025."
       },
       {
        "vi": "Nguồn CO₂: đốt nhiên liệu hoá thạch, phá rừng, xi măng. Nguồn CH₄: chăn nuôi, ruộng lúa ngập nước, bãi rác, khai thác khí.",
@@ -1633,7 +1633,7 @@ window.BAI_GIANG = {
      "Một ppm là một phần triệu."
     ]
    ],
-   "meo": "Các mốc Rio 1992, Kyoto 1997 lấy theo sách mục V; số liệu CO₂ theo thẻ 3 của KHBD tổ (WMO). GV kiểm tra số mới nhất trước khi dạy."
+   "meo": "Các mốc Rio 1992, Kyoto 1997 lấy theo sách mục V; số liệu CO₂ theo thẻ 3 của KHBD tổ, đã đối chiếu với thông cáo của WMO ngày 27/10/2026 (CO₂ 426,8 ppm; CH₄ 1948 ppb; N₂O 339,1 ppb năm 2025)."
   },
   {
    "phut": 8,

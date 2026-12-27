@@ -191,13 +191,13 @@ c) Sai: $\frac{V}{T} = const$ ⇒ $T$ tăng thì V tăng ⇒ phải điều ch�
 d) Sai: Khí thực không tuân theo định luật Boyle và Charles ở các điều kiện nhiệt độ quá thấp hoặc áp suất quá cao nên thí nghiệm này không kiểm chứng được
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Dùng thông tin sau cho câu 1 và 2: Một khối khí lí tưởng biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị p – V ở hình. Ở trạng thái (1), khí có thể tích 2 lít, nhiệt độ 27 °C và áp suất $10^{5}$ Pa. Nhiệt độ của khí ở trạng thái 2 là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng đơn vị)?
+Câu 1. Dùng thông tin sau cho câu 1 và 2: Một khối khí lí tưởng biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị p – V ở hình (các vạch chia trên mỗi trục cách đều nhau). Ở trạng thái (1), khí có thể tích 2 lít, nhiệt độ 27 °C và áp suất $10^{5}$ Pa. Nhiệt độ của khí ở trạng thái 2 là bao nhiêu độ C (làm tròn kết quả đến chữ số hàng đơn vị)?
 Hình: de/hinh/thaythanh-a10-h7.png
 Đáp án: -123
-Lời giải: (1) sang (2) là đẳng áp $\Rightarrow \frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{2}{27 + 273} = \frac{1}{T_{2}} \Rightarrow T_{2} = 150K = - 123^{o}C$
+Lời giải: Từ đồ thị: (1) sang (2) là đẳng áp và $V_{2} = \frac{V_{1}}{2} = 1$ lít $\Rightarrow \frac{V_{1}}{T_{1}} = \frac{V_{2}}{T_{2}} \Rightarrow \frac{2}{27 + 273} = \frac{1}{T_{2}} \Rightarrow T_{2} = 150K = - 123^{o}C$
 Trả lời ngắn: -123
 
-Câu 2. Dùng thông tin sau cho câu 1 và 2: Một khối khí lí tưởng biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị p – V ở hình. Ở trạng thái (1), khí có thể tích 2 lít, nhiệt độ 27 °C và áp suất $10^{5}$ Pa. Độ lớn công mà khối khí đã nhận trong quá trình biến đổi từ trạng thái (1) đến (2) là bao nhiêu Jun?
+Câu 2. Dùng thông tin sau cho câu 1 và 2: Một khối khí lí tưởng biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị p – V ở hình (các vạch chia trên mỗi trục cách đều nhau). Ở trạng thái (1), khí có thể tích 2 lít, nhiệt độ 27 °C và áp suất $10^{5}$ Pa. Độ lớn công mà khối khí đã nhận trong quá trình biến đổi từ trạng thái (1) đến (2) là bao nhiêu Jun?
 Hình: de/hinh/thaythanh-a10-h7.png
 Đáp án: 100
 Lời giải: $A = - p\left( V_{2} - V_{1} \right) = - 10^{5}.(1 - 2).10^{- 3} = 100$ J
