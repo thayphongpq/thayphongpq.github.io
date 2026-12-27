@@ -956,7 +956,8 @@
     ] },
     { so: 2, ten: "Chuyên đề 2. Trái Đất và bầu trời", bai: [
       [4, "Xác định phương hướng", "vl10-cd04-moi"],
-      [5, "Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao", "vl10-cd05-moi"]
+      [5, "Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao", "vl10-cd05-moi"],
+      [6, "Nhật thực, nguyệt thực, thuỷ triều", "vl10-cd06-moi"]
     ] },
     { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [] }
   ];
