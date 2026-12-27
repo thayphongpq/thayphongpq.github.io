@@ -116,6 +116,7 @@
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
     { ten: "Va chạm trên đệm khí", lop: "10", bai: "Bài 29, 30", tep: "vl10-va-cham.html", anh: "va-cham.svg" },
     { ten: "Chuyển động tròn đều", lop: "10", bai: "Bài 31, 32", tep: "vl10-tron-deu.html", anh: "tron-deu.svg" },
+    { ten: "Các pha của Mặt Trăng", lop: "10", bai: "Chuyên đề 2, Bài 5", tep: "vl10-mat-trang.html", anh: "mat-trang.svg" },
     { ten: "Định luật Hooke", lop: "10", bai: "Bài 33", tep: "vl10-hooke.html", anh: "hooke.svg" },
     { ten: "Áp suất chất lỏng – lực đẩy Archimedes (3D)", lop: "10", bai: "Bài 34", tep: "vl10-ap-suat-chat-long.html", anh: "ap-suat-chat-long.svg" },
     { ten: "Rơi tự do – Đo gia tốc rơi tự do", lop: "10", bai: "Bài 10, 11", tep: "vl10-roi-tu-do.html", anh: "roi-tu-do.svg" },
@@ -954,7 +955,8 @@
       [3, "Giới thiệu các ứng dụng của vật lí trong một số ngành nghề", "vl10-cd03-moi"]
     ] },
     { so: 2, ten: "Chuyên đề 2. Trái Đất và bầu trời", bai: [
-      [4, "Xác định phương hướng", "vl10-cd04-moi"]
+      [4, "Xác định phương hướng", "vl10-cd04-moi"],
+      [5, "Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao", "vl10-cd05-moi"]
     ] },
     { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [] }
   ];

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Các pha của Mặt Trăng | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng các pha của Mặt Trăng: vị trí Mặt Trăng trên quỹ đạo, hình dạng nhìn từ Trái Đất, giờ trăng mọc và lặn theo ngày âm lịch (Vật lí 10, Chuyên đề 2, Bài 5). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Các pha của Mặt Trăng</span><span class="en">Phases of the Moon</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Chuyên đề 2, Bài 5: Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao</span><span class="en dong">Physics 10 – Topic 2, Lesson 5: The apparent motion of some celestial bodies</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Mặt Trăng quay quanh Trái Đất nhìn từ phía Bắc và hình dạng Mặt Trăng nhìn từ Trái Đất"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="ngay"><span><span class="vi">Ngày âm lịch</span><span class="en">Lunar day</span></span><output id="ngay-ra">1</output></label>
+          <input type="range" id="ngay" min="1" max="30" step="1" value="4">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Chạy</span><span class="en">Play</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích các pha của Mặt Trăng bằng vị trí tương đối của Mặt Trời, Trái Đất, Mặt Trăng; giải thích vì sao trăng mọc muộn dần.</span><span class="en dong">Explain the Moon's phases from the positions of the Sun, Earth and Moon, and why the Moon rises later each day.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Kéo ngày âm lịch đến các vị trí 1, 3, 5, 7 trên quỹ đạo. Vẽ hình dạng Mặt Trăng nhìn từ Trái Đất.</span><span class="en dong">Drag the lunar day to positions 1, 3, 5 and 7. Draw the Moon as seen from Earth.</span></li>
+          <li><span class="vi">Ghi giờ trăng mọc ở ngày 1, 8, 15, 22. Mỗi ngày trăng mọc muộn hơn khoảng bao nhiêu phút?</span><span class="en dong">Write down moonrise on days 1, 8, 15 and 22. About how many minutes later is it each day?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao Mặt Trăng luôn có một nửa được chiếu sáng mà ta lại thấy nhiều hình dạng khác nhau?</span><span class="en dong">Half of the Moon is always lit. Why do we see different shapes?</span></li>
+          <li><span class="vi">Trăng lưỡi liềm đầu tháng thấy ở phía nào, vào lúc nào?</span><span class="en dong">Where and when do we see the early crescent?</span></li>
+          <li><span class="vi">Đêm nào ngư dân câu mực nên tránh? Vì sao?</span><span class="en dong">Which nights should squid fishermen avoid? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Hình vẽ không theo tỉ lệ. Tuần trăng lấy 29,5 ngày; giờ mọc, lặn là ước lượng cho nơi gần xích đạo (mỗi 15° ứng với 1 giờ), thực tế lệch theo mùa và vĩ độ.</span><span class="en dong">Simulation written for Góc Lý - Tin. Not to scale. Lunar month 29.5 days; rise and set times are estimates near the equator (15° per hour) and vary with season and latitude.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-mat-trang.js?v=1"></script>
+</body>
+</html>
