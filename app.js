@@ -949,7 +949,8 @@
   // Vật lí 10: chuyên đề học tập (3 chuyên đề, 10 bài) – bài giảng khung Góc Lý Tin + KHBD, soạn từ KHBD tổ, đối chiếu sách chuyên đề.
   const CHUYEN_DE_10 = [
     { so: 1, ten: "Chuyên đề 1. Vật lí trong một số ngành nghề", bai: [
-      [1, "Sơ lược về sự phát triển của vật lí học", "vl10-cd01-moi"]
+      [1, "Sơ lược về sự phát triển của vật lí học", "vl10-cd01-moi"],
+      [2, "Giới thiệu các lĩnh vực nghiên cứu trong vật lí học", "vl10-cd02-moi"]
     ] },
     { so: 2, ten: "Chuyên đề 2. Trái Đất và bầu trời", bai: [] },
     { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [] }
