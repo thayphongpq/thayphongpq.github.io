@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   const D = window.Drone, $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 380, S = 12, DAT = 350, KN = 5, KCAN = 0.5;
+  const W = 640, H = 380, S = 12, DAT = 350, KN = 7, KCAN = 0.5;
   const cv = $("cv"), dtv = $("dt"), du = [];
   let ctx = MP.ve(cv, W, H), cdt = MP.ve(dtv, W, 200);
   let s, t, chay = false, truoc = null, vet, thu = "", treoGiu = 0, x0 = 0, xong = false, ghiCham = "";
@@ -115,7 +115,7 @@
       if (L.N > 0.01) mui(c, DX, yd, 0, -L.N * KN, "#1d6fd8", "N");
     }
     c.fillStyle = "rgba(16,32,47,.55)"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.textBaseline = "alphabetic";
-    c.fillText(MP.t("Hình drone phóng to · 1 ô thước = 1 m · mũi tên: 1 N ≈ 5 px", "Drone drawn enlarged · 1 ruler mark = 1 m · arrows: 1 N ≈ 5 px"), W - 8, 16);
+    c.fillText(MP.t("Drone vẽ phóng to · mũi tên 1 N ≈ 7 px", "Drone enlarged · arrows 1 N ≈ 7 px"), W - 8, 16);
     soDo(L); veDoThi();
   }
   function soDo(L) {
@@ -140,7 +140,7 @@
     MP.doThi(c, { x: 376, y: 22, w: 240, h: 140 }, { xMin: t0, xMax: t1, yMin: -vMax, yMax: vMax, tenX: "t (s)", tenY: "v (m/s)", soLeY: vMax < 4 ? 1 : 0 },
       [{ diem: d.map(function (p) { return [p.t, p.vy]; }), mau: "#e8710a" }, { diem: d.map(function (p) { return [p.t, p.vx]; }), mau: "#7b3fbf", net: [5, 4] }]);
     c.fillStyle = "#5b6877"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.textBaseline = "alphabetic";
-    c.fillText(MP.t("cam liền: v_y (lên dương) · tím đứt: vₓ", "solid orange: v_y (up is positive) · dashed purple: vₓ"), 376, 196);
+    c.fillText(MP.t("cam: v_y (lên dương) · tím đứt: vₓ", "orange: v_y · purple: vₓ"), 376, 196);
   }
 
   /* ---------- chạy ---------- */
