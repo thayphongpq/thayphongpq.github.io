@@ -946,6 +946,25 @@
           "</span></li>";
       }).join("") + "</ul>";
   }
+  // Vật lí 10: chuyên đề học tập (3 chuyên đề, 10 bài) – bài giảng khung Góc Lý Tin + KHBD, soạn từ KHBD tổ, đối chiếu sách chuyên đề.
+  const CHUYEN_DE_10 = [
+    { so: 1, ten: "Chuyên đề 1. Vật lí trong một số ngành nghề", bai: [
+      [1, "Sơ lược về sự phát triển của vật lí học", "vl10-cd01-moi"]
+    ] },
+    { so: 2, ten: "Chuyên đề 2. Trái Đất và bầu trời", bai: [] },
+    { so: 3, ten: "Chuyên đề 3. Vật lí với giáo dục về bảo vệ môi trường", bai: [] }
+  ];
+  function mucChuyenDe() {
+    if (!CHUYEN_DE_10.some(function (c) { return c.bai.length; })) return "";
+    return '<p class="bg-gt">Ba chuyên đề học tập Vật lí 10 (35 tiết). Bấm <b>▶ Vào dạy</b> để trình chiếu bài song ngữ, <b>📘 KHBD</b> để xem, in hoặc tải kế hoạch bài dạy.</p>' +
+      CHUYEN_DE_10.map(function (c) {
+        return '<h3 class="cd-ten">' + esc(c.ten) + "</h3>" + (c.bai.length ? '<ul class="ds ds--bg">' + c.bai.map(function (b) {
+          return '<li class="' + mauMon("Vật lý", "10") + '"><span class="ds__loai">Bài ' + b[0] + '</span><span class="ds__ten"><b>' + esc(b[1]) + "</b></span>" +
+            '<span class="ds__de"><a class="nut-de nut-day" href="bai-giang/' + b[2] + '.html">▶ Vào dạy</a>' +
+            '<a class="nut-de" href="bai-giang/ke-hoach.html?b=' + b[2] + '" title="Kế hoạch bài dạy (in được, tải Word)">📘 KHBD</a></span></li>';
+        }).join("") + "</ul>" : '<div class="trong">Đang soạn, sắp có.</div>');
+      }).join("");
+  }
   function trangLop(mon, lop) {
     document.title = mon + " " + lop + " - " + THONG_TIN.tenTrang;
     const hop = function (x) { return x.mon === mon && x.lop === lop; };
@@ -958,6 +977,7 @@
       muc.push(["bai-giang", "Bài giảng", baiGiang]);
       tlLop = tlLop.filter(function (t) { return t.loai !== "Bài giảng song ngữ"; });
     }
+    if (mon === "Vật lý" && lop === "10") { const cd = mucChuyenDe(); if (cd) muc.push(["chuyen-de", "Chuyên đề học tập", cd]); }
     if (lop === "12") muc.push(["thi-thu", "Thi thử tốt nghiệp THPT", dsDeHTML(de.filter(function (x) { return laThiThu(x) && !laDinhKi(x); }), "Đề thi thử đang được biên soạn, sắp có.") + (mon === "Vật lý" ? deAzotaHTML() : "")]);
     muc.push(["kiem-tra-dinh-ki", "Kiểm tra định kì", dinhKiHTML(mon, lop)]);
     muc.push(["trac-nghiem", "Trắc nghiệm luyện tập", dsDeTheoBai(de.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }), "Đề luyện tập đang được biên soạn, sắp có.")]);

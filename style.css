@@ -532,6 +532,7 @@ a.gv-viec:hover { border-color: var(--tin); }
 
 /* Trang lớp: mục Bài giảng (08/12/2026) */
 .bg-gt { margin: -4px 0 14px; color: var(--mo); font-size: 15px; }
+.cd-ten { margin: 18px 0 8px; font-size: 17px; }
 .nut-de.nut-day { background: var(--tin); border-color: var(--tin); color: #fff; }
 .nut-de.nut-day:hover { background: var(--muc); border-color: var(--muc); color: #fff; }
 .nut-de--tat { color: var(--mo); font-weight: 500; cursor: default; }

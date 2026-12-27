@@ -370,7 +370,7 @@
     });
   }
   var mLop = /^tin(\d+)-bai\d+$/.exec(BG.ma || "");
-  var mVl = /^vl(\d+)-bai\d+$/.exec(BG.ma || "");
+  var mVl = /^vl(\d+)-(?:bai\d+|cd\d+-moi)$/.exec(BG.ma || "");
   if (mVl && !mayChieu) { /* Vật lí: Tóm tắt là trang bài học #/bai/<slug>, ghi trong BG.tomTat */
     [/^\.\.\/#\/bai\/[a-z0-9-]+$/.test(BG.tomTat || "") ? ["📄 Tóm tắt", BG.tomTat, "Tóm tắt bài học (tab mới)"] : null,
      ["📝 Trắc nghiệm", "../#/vat-ly/" + mVl[1], "Đề trắc nghiệm, trò chơi Leo tháp của các bài (tab mới)"],
