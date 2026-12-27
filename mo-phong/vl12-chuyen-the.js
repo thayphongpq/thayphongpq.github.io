@@ -46,6 +46,7 @@
     $("so-lieu").innerHTML = "<div><small>" + MP.t("Thời gian", "Time") + "</small><b>" + f(tg, 0) + " s</b></div><div><small>Q = P·t</small><b>" + f(Q / 1000, 1) + " kJ</b></div><div><small>" + MP.t("Nước đá", "Ice") + "</small><b>" + f(s.da * 1000, 0) + " g</b></div><div><small>" + MP.t("Nước", "Water") + "</small><b>" + f(s.nuoc * 1000, 0) + " g</b></div><div><small>" + MP.t("Hơi", "Steam") + "</small><b>" + f(s.hoi * 1000, 0) + " g</b></div>";
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const M = moc(), tMax = M[3] / P() * 1.05, d = [];
     [0, M[0], M[1], M[2], M[3]].forEach(function (q) { d.push([q / P(), trang(Math.max(0, q - 1e-6)).t]); });
     d[0][1] = T0;

@@ -110,6 +110,7 @@
     return s;
   }
   function doThi(s) {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const q = Math.abs(s.q1), d = [];
     for (let r = 1; r <= 15; r += 0.1) d.push([r, K * q * 1e-9 / Math.pow(r / 100, 2) / 1e3]);
     const yM = Math.max(10, K * q * 1e-9 / 0.0004 / 1e3);

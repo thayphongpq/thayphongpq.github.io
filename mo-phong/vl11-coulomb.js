@@ -42,6 +42,7 @@
       (q1() * q2() === 0 ? MP.t("không có", "none") : day ? MP.t("đẩy", "repulsion") : MP.t("hút", "attraction")) + "</b></div>";
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const c = ctxDt, F = function (rr) { return luc(q1(), q2(), rr, eps()); }, d = [];
     for (let rr = 4; rr <= 30.01; rr += 0.25) d.push([rr, F(rr)]);
     const yMax = Math.max(0.1, F(4) * 1.05), ds = [{ kieu: "duong", diem: d, mau: "#2a5d8f", day: 2 }];

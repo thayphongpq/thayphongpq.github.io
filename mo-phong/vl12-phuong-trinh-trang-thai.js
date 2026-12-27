@@ -48,6 +48,7 @@
   }
   function dangNhiet(T) { const d = []; for (let v = 8; v <= 52; v += 0.5) d.push([v, NR * T / (v * 1e-6) / 1e5]); return d; }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const s = trangThai(), cacT = [];
     du.forEach(function (z) { if (cacT.indexOf(z.T) < 0) cacT.push(z.T); });
     const ds = cacT.map(function (T) { return { kieu: "duong", diem: dangNhiet(T), mau: "#9fb4c8", day: 1.2, net: [5, 4] }; });

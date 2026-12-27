@@ -60,6 +60,7 @@
       "<div><small>" + MP.t("Nhiệt độ phòng", "Room temperature") + "</small><b>" + f(nhietDo(), 0) + " °C</b></div>";
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     // Chỉ vẽ phần pit-tông đã đi qua, như khi đo thật: học sinh phải tự dò đỉnh.
     const khoa = tanSo() + "|" + nhietDo();
     if (!daQuet || daQuet.khoa !== khoa) daQuet = { khoa: khoa, a: l(), b: l() };

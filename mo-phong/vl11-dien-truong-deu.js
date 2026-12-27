@@ -68,6 +68,7 @@
       "<div><small>" + MP.t("Độ lệch khi ra khỏi bản", "Deflection at exit") + "</small><b>" + (k.cham ? MP.t("chạm bản dương", "hits the + plate") : f(k.yL * 10, 2) + " mm") + "</b></div>";
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const c = ctxDt, d = D(), v0 = V0(), gioi = d / 2 * 10, pts = [];
     for (let u = 0; u <= 300.01; u += 2) { const y = tinh(u, d, v0).yL * 10; if (y > gioi) { pts.push([u, gioi]); break; } pts.push([u, y]); }
     const ds = [{ kieu: "duong", diem: pts, mau: "#2a5d8f", day: 2 }];

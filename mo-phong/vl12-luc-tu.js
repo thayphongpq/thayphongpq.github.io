@@ -110,6 +110,7 @@
     $("so-lieu").innerHTML = "<div><small>F = BIL sinθ</small><b>" + f(s.F * 1000, 1) + " mN</b></div><div><small>" + MP.t("Chiều lực", "Direction") + "</small><b>" + (s.F < 1e-6 ? "–" : (s.len ? MP.t("lên", "up") : MP.t("xuống", "down"))) + "</b></div><div><small>" + MP.t("Lực kế", "Balance") + "</small><b>" + f(s.doc, 3) + " N</b></div>";
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const s = so(), ds = [{ kieu: "duong", diem: [[0, 0], [5, s.B * 5 * s.L / 100 * Math.sin(s.th * Math.PI / 180) * 1000]], mau: "#2a5d8f", day: 2 }];
     if (du.length) ds.push({ kieu: "diem", diem: du.map(function (z) { return [z.I, z.F * 1000]; }), mau: "#0b7a75", r: 5 });
     ds.push({ kieu: "diem", diem: [[s.I, s.F * 1000]], mau: "#c8441b", r: 6 });

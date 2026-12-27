@@ -97,6 +97,7 @@
       "<div><small>" + MP.t("Khối lượng riêng", "Density") + " ≈ Au/V</small><b>" + f(s.rho / 1e17, 2) + "·10¹⁷ kg/m³</b></div>";
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const d = [[0, 0], [7, 7 * R0]];
     const cac = [{ kieu: "duong", diem: d, mau: "#2a5d8f", day: 2 }];
     if (du.length) cac.push({ kieu: "diem", diem: du.map(function (z) { return [Math.cbrt(z.A), z.R]; }), mau: "#c8441b", r: 5 });

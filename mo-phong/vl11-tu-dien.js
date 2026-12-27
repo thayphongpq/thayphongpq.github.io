@@ -47,6 +47,7 @@
     }
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const c = ctxDt, k = kieu(), r = tinh(k, C1(), C2(), 12), yMax = Math.max(10, r.q * 1.08), b = MP.buocDep(yMax, 5);
     const ds = [{ kieu: "duong", diem: [[0, 0], [12, r.q]], mau: "#2a5d8f", day: 2 }];
     const cung = du.filter(function (z) { return z.k === k && z.c1 === C1() && (k === 0 || z.c2 === C2()); });

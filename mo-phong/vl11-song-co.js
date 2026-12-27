@@ -42,6 +42,7 @@
       "<div><small>" + MP.t("Li độ phần tử đỏ", "Displacement of the red particle") + "</small><b>" + f(li(30), 2) + " cm</b></div>";
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const c = ctxDt, d = [];
     for (let x = 0; x <= NX; x += 0.2) d.push([x, li(x)]);
     MP.doThi(c, { x: 56, y: 16, w: 564, h: 200 }, { xMin: 0, xMax: 60, yMin: -2.5, yMax: 2.5, soLeY: 1, tenX: "x (cm)", tenY: "u (cm)" }, [{ kieu: "duong", diem: d, mau: "#2a5d8f", day: 2 }, { kieu: "diem", diem: [[30, li(30)]], mau: "#c8441b", r: 6 }]);

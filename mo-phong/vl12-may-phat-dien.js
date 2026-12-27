@@ -97,6 +97,7 @@
     return { a: a, e: e };
   }
   function doThi(e) {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const s = so(), T = 1 / s.n, dE = [], dP = [], bc = MP.buocDep(s.E0 * 1.1, 3), yM = Math.ceil(s.E0 * 1.1 / bc) * bc;
     for (let i = 0; i <= 200; i++) { const x = 2 * i / 200; dE.push([x, s.E0 * Math.sin(2 * Math.PI * x)]); dP.push([x, s.E0 * Math.cos(2 * Math.PI * x)]); }
     const tt = (t % (2 * T)) / T;

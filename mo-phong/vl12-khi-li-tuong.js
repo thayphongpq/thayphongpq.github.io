@@ -111,6 +111,7 @@
       (boyle() ? "<div><small>p·V</small><b>" + f(s.p * s.V * 1e-6, 2) + " J</b></div>" : "<div><small>V/T</small><b>" + f(s.V / s.T, 4) + " cm³/K</b></div>");
   }
   function doThi() {
+    MP.nenDoThi(ctxDt, 640, 260); // xoá hình cũ trước khi vẽ lại
     const c = ctxDt, s = trangThai(), d = [];
     if (boyle()) {
       for (let v = 8; v <= 52; v += 0.5) d.push([v, NR * s.T / (v * 1e-6) / 1e5]);
