@@ -50,7 +50,12 @@ test("Mỗi khối lớp có mục Kiểm tra định kì", async ({ page, daCha
     for (const lop of ["10", "11", "12"]) {
       await page.goto("/#/" + mon + "/" + lop);
       await expect(page.locator(".muc-luc button[data-cuon='kiem-tra-dinh-ki']")).toBeVisible();
-      if (mon === "vat-ly") await expect(page.locator("#kiem-tra-dinh-ki a[href^='https://thptanthoi.azota.vn/de-thi/']")).toHaveCount(10);
+      // Mỗi lớp có ít nhất 10 đề (kiểm tra cuối kì 1); đề đã chuyển lên trang mở bằng #/lam-bai/, đề còn lại mở trên Azota.
+      if (mon === "vat-ly") {
+        const nut = page.locator("#kiem-tra-dinh-ki a.nut-de[href^='https://thptanthoi.azota.vn/de-thi/'], #kiem-tra-dinh-ki a.nut-de[href^='#/lam-bai/']");
+        await expect(nut.first()).toBeVisible();
+        expect(await nut.count()).toBeGreaterThanOrEqual(10);
+      }
       else await expect(page.locator("#kiem-tra-dinh-ki")).toContainText("sắp có");
     }
   }
