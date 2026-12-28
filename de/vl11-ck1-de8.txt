@@ -1,0 +1,198 @@
+VẬT LÍ 11 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 8 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Chọn phát biểu sai khi nói về chu kì sóng.
+A. Chu kì là thời gian sóng truyền được quãng đường dài một bước sóng.
+B. Chu kì là khoảng thời gian để hai ngọn sóng liên tiếp chạy qua một điểm đang xét.
+*C. Chu kì sóng là khoảng thời gian sóng truyền giữa hai ngọn sóng bất kì trên cùng một phương truyền sóng.
+D. Chu kì sóng bằng chu kì dao động của các phần tử vật chất nơi có sóng truyền qua.
+Lời giải: Chỉ với hai ngọn sóng liên tiếp thì thời gian mới bằng một chu kì. **Chọn C**
+
+Câu 2. Biên độ sóng tại một điểm trên phương truyền sóng là
+A. quãng đường sóng truyền được trong một chu kì.
+*B. biên độ dao động của phần tử môi trường tại điểm đó.
+C. khoảng cách từ nguồn sóng đến điểm đó.
+D. tốc độ dao động cực đại của phần tử môi trường tại điểm đó.
+Lời giải: Biên độ sóng là biên độ dao động của phần tử môi trường có sóng truyền qua. **Chọn B**
+
+Câu 3. Một sóng hình sin truyền trên một sợi dây. Hình bên là hình dạng một đoạn dây tại một thời điểm, M và N là hai phần tử trên dây. Dao động của hai phần tử M và N
+Hình: de/hinh/vl11-ck1-de8-h1.png
+A. cùng pha nhau.
+B. ngược pha nhau.
+*C. vuông pha nhau.
+D. lệch pha nhau $\frac{\pi}{3}$.
+Lời giải: Từ hình: $\lambda = 60$ cm, MN = 90 − 75 = 15 cm $= \frac{\lambda}{4} \Rightarrow \Delta\varphi = \frac{\pi}{2}$. **Chọn C**
+
+Câu 4. Chọn phát biểu sai.
+*A. Khi sóng truyền đi, các phần tử vật chất nơi sóng truyền qua cùng truyền đi theo sóng.
+B. Sóng dọc là sóng mà phương dao động của các phần tử vật chất nơi sóng truyền qua trùng với phương truyền sóng.
+C. Sóng cơ không truyền được trong chân không.
+D. Sóng ngang là sóng mà phương dao động của các phần tử vật chất nơi sóng truyền qua vuông góc với phương truyền sóng.
+Lời giải: Các phần tử chỉ dao động quanh vị trí cân bằng. **Chọn A**
+
+Câu 5. Năng lượng sóng tại một điểm tỉ lệ với
+A. biên độ sóng tại điểm đó.
+B. bước sóng.
+C. tốc độ truyền sóng.
+*D. bình phương biên độ sóng tại điểm đó.
+Lời giải: Năng lượng dao động của phần tử $W = \frac{1}{2}m\omega^{2}A^{2} \sim A^{2}$. **Chọn D**
+
+Câu 6. Sóng trên mặt nước là sóng ngang vì
+A. sóng truyền theo phương ngang.
+*B. các phần tử nước trên mặt dao động theo phương vuông góc với phương truyền sóng.
+C. sóng truyền được trên mặt nước.
+D. các phần tử nước chuyển động theo phương truyền sóng.
+Lời giải: Sóng ngang được xác định theo phương dao động so với phương truyền. **Chọn B**
+
+Câu 7. Một sóng ngang hình sin truyền trên sợi dây theo chiều như hình bên. Tại thời điểm đang xét, A là đỉnh sóng, C là hõm sóng, B và D là các điểm đang ở vị trí cân bằng. Phần tử dây đang chuyển động đi lên là phần tử tại
+Hình: de/hinh/vl11-ck1-de8-h2.png
+A. A.
+*B. B.
+C. C.
+D. D.
+Lời giải: Sóng truyền sang phải nên phần tử tại B sắp có trạng thái của phần tử bên trái nó (đỉnh A): B đi lên. D sắp có trạng thái của hõm C nên đi xuống; A, C ở biên có vận tốc bằng 0. **Chọn B**
+
+Câu 8. Trong thí nghiệm đo tần số của sóng âm, dây đo tín hiệu nối giữa hai thiết bị
+*A. bộ khuếch đại tín hiệu và dao động kí điện tử.
+B. bộ khuếch đại tín hiệu và âm thoa.
+C. micro và âm thoa.
+D. âm thoa và dao động kí điện tử.
+Lời giải: Tín hiệu điện từ micro được khuếch đại rồi đưa vào dao động kí qua dây đo. **Chọn A**
+
+Câu 9. Khi thực hành thí nghiệm đo tần số âm, học sinh phải tiến hành gõ vào âm thoa để tạo dao động âm trong ít nhất 3 lần. Một học sinh lần lượt gõ vào âm thoa với lực gõ tăng dần thì khoảng cách giữa
+A. các vị trí cân bằng tăng lên.
+B. các vị trí cân bằng giảm đi.
+C. biên dương và biên âm giảm đi.
+*D. biên dương và biên âm tăng lên.
+Lời giải: Gõ mạnh hơn thì biên độ tăng, tần số không đổi. **Chọn D**
+
+Câu 10. Sai số do dụng cụ đo không chính xác (như chia vạch sai) gây ra gọi là
+A. sai số ngẫu nhiên.
+*B. sai số hệ thống.
+C. sai số tỉ đối.
+D. sai số trung bình.
+Lời giải: Đó là sai số hệ thống. **Chọn B**
+
+Câu 11. Đo tần số của một âm 3 lần được các giá trị 440 Hz; 445 Hz; 438 Hz. Giá trị trung bình của tần số là
+A. 440 Hz.
+*B. 441 Hz.
+C. 443 Hz.
+D. 438 Hz.
+Lời giải: $\overline{f} = \frac{440 + 445 + 438}{3} = 441$ Hz. **Chọn B**
+
+Câu 12. Ánh sáng không có đặc điểm nào sau đây?
+A. Có thể truyền trong môi trường vật chất.
+*B. Luôn truyền với tốc độ 3.10$^{8}$ m/s trong mọi môi trường.
+C. Có thể truyền trong chân không.
+D. Có mang năng lượng.
+Lời giải: Chỉ trong chân không ánh sáng mới có tốc độ 3.10$^{8}$ m/s. **Chọn B**
+
+Câu 13. Tốc độ truyền của sóng điện từ trong chân không là
+A. ${3.10}^{5}$ m/s.
+B. 340 m/s.
+C. ${3.10}^{6}$ m/s.
+*D. ${3.10}^{8}$ m/s.
+Lời giải: $c = {3.10}^{8}$ m/s. **Chọn D**
+
+Câu 14. Một sóng điện từ có chu kì ${2.10}^{- 8}$ s truyền trong chân không. Lấy $c = {3.10}^{8}$ m/s. Bước sóng của sóng này là
+A. 0,6 m.
+B. 1,5 m.
+*C. 6 m.
+D. 60 m.
+Lời giải: $\lambda = cT = {3.10}^{8} \cdot {2.10}^{- 8} = 6$ m. **Chọn C**
+
+Câu 15. Cột không khí dài $l$ có một đầu kín, một đầu hở. Điều kiện để trong cột khí có sóng dừng với sóng âm có bước sóng $\lambda$ là (với $k = 0;\ 1;\ 2;\ldots$)
+*A. $l = (2k + 1)\frac{\lambda}{4}$.
+B. $l = k\frac{\lambda}{2}$.
+C. $l = k\lambda$.
+D. $l = (2k + 1)\frac{\lambda}{2}$.
+Lời giải: Đầu kín là nút, đầu hở là bụng nên chiều dài cột khí bằng một số lẻ lần $\frac{\lambda}{4}$: $l = (2k + 1)\frac{\lambda}{4}$. **Chọn A**
+
+Câu 16. Để giảm sai số trong phép đo tốc độ truyền âm trong không khí, bao nhiêu cách khắc phục sau đây là đúng? (I) điều chỉnh pít-tông chậm, nhẹ nhàng để có thể biết được chính xác tại giá trị có âm cộng hưởng. (II) đặt mắt thẳng và vuông góc với mặt thước khi đọc giá trị độ cao pít-tông. (III) xác định đúng sai số dụng cụ đo. (IV) kiểm tra, đảm bảo các dụng cụ hoạt động tốt.
+A. 1
+B. 2
+C. 3
+*D. 4
+Lời giải: Cả bốn cách (I), (II), (III), (IV) đều giúp giảm sai số của phép đo. **Chọn D**
+
+Câu 17. Với $\overline{\Delta l}$ và $\Delta l_{dc}$ lần lượt là sai số tuyệt đối trung bình và sai số dụng cụ, sai số tuyệt đối $\Delta l$ trong phép đo chiều cao cột không khí được xác định bằng công thức
+A. $\Delta l = \overline{\Delta l} + 2\Delta l_{dc}$.
+B. $\Delta l = \overline{\Delta l} - 2\Delta l_{dc}$.
+*C. $\Delta l = \overline{\Delta l} + \Delta l_{dc}$.
+D. $\Delta l = \overline{\Delta l} - \Delta l_{dc}$.
+Lời giải: Sai số tuyệt đối của phép đo bằng tổng sai số ngẫu nhiên và sai số dụng cụ: $\Delta l = \overline{\Delta l} + \Delta l_{dc}$. **Chọn C**
+
+Câu 18. Sóng âm có tần số $850\ \text{Hz}$, tốc độ truyền âm là $340\ \text{m/s}$. Theo lí thuyết, chiều dài cột khí (một đầu kín, một đầu hở) ở lần thứ hai nghe được âm to nhất là
+A. $20\ \text{cm}$.
+B. $40\ \text{cm}$.
+C. $10\ \text{cm}$.
+*D. $30\ \text{cm}$.
+Lời giải: $\lambda = \frac{340}{850} = 0{,}4\ \text{m} = 40\ \text{cm}$. Lần thứ hai ứng với $k = 1$: $l_{2} = \frac{3\lambda}{4} = 30\ \text{cm}$. **Chọn D**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một con lắc lò xo dao động điều hòa với chu kì 0,4 s, cơ năng 0,08 J, biên độ 4 cm.
+a) Động năng và thế năng biến thiên tuần hoàn với chu kì 0,2 s. (Đ)
+b) Độ cứng của lò xo là 100 N/m. (Đ)
+c) Khoảng thời gian giữa hai lần liên tiếp động năng bằng thế năng là 0,2 s. (S)
+d) Khi động năng bằng thế năng, li độ của vật có độ lớn $2\sqrt{2}$ cm. (Đ)
+Lời giải: a) Đúng: T/2 = 0,2 s.
+b) Đúng: $k = \frac{2W}{A^{2}} = \frac{0{,}16}{0{,}0016} = 100$ N/m.
+c) Sai: Khoảng thời gian giữa hai lần liên tiếp $W_{đ} = W_{t}$ là T/4 = 0,1 s.
+d) Đúng: $|x| = \frac{A}{\sqrt{2}} = 2\sqrt{2}$ cm.
+
+Câu 2. Một cây cầu treo dành cho người đi bộ có tần số dao động riêng là 2 Hz. Một nhóm người đi đều bước qua cầu, mỗi bước dài 0,7 m, mỗi bước chân tác dụng lên cầu một lực.
+a) Dao động của cầu do nhóm người đi đều bước gây ra là dao động tự do. (S)
+b) Khi đã ổn định, cầu luôn dao động với tần số riêng 2 Hz, không phụ thuộc nhịp bước chân. (S)
+c) Nếu tần số bước chân bằng tần số riêng của cầu thì cầu có thể rung rất mạnh và bị hư hỏng. (Đ)
+d) Cầu rung mạnh nhất khi nhóm người đi với tốc độ 5,04 km/h. (Đ)
+Lời giải: a) Sai: Cầu chịu tác dụng của ngoại lực tuần hoàn nên đó là dao động cưỡng bức.
+b) Sai: Dao động cưỡng bức có tần số bằng tần số của ngoại lực, tức là bằng tần số bước chân.
+c) Đúng: Khi đó xảy ra cộng hưởng, biên độ dao động của cầu đạt giá trị cực đại.
+d) Đúng: $v = Lf_{0} = 0{,}7 \cdot 2 = 1{,}4$ m/s = 5,04 km/h.
+
+Câu 3. Trong thí nghiệm Y-âng về giao thoa ánh sáng đơn sắc, khoảng cách giữa hai khe là 0,8 mm, khoảng cách từ mặt phẳng chứa hai khe đến màn là 1,2 m. Đo được khoảng cách giữa 6 vân sáng liên tiếp là 4,5 mm.
+a) Khoảng cách giữa một vân sáng và một vân tối liền kề bằng nửa khoảng vân. (Đ)
+b) Khoảng vân là 0,75 mm. (S)
+c) Bước sóng của ánh sáng dùng trong thí nghiệm là 0,6 μm. (Đ)
+d) Nếu dịch màn ra xa hai khe thêm 0,4 m thì khoảng vân là 1,2 mm. (Đ)
+Lời giải: a) Đúng: Vân tối nằm chính giữa hai vân sáng liên tiếp.
+b) Sai: $5i = 4{,}5$ mm $\Rightarrow i = 0{,}9$ mm.
+c) Đúng: $\lambda = \frac{ai}{D} = \frac{0{,}8.0{,}9}{1200} = {6.10}^{- 4}$ mm = 0,6 μm.
+d) Đúng: $i\prime = \frac{\lambda D\prime}{a} = \frac{0,{6.10}^{- 3}.1600}{0{,}8} = 1{,}2$ mm.
+
+Câu 4. Một sợi dây AB dài 80 cm căng ngang, hai đầu cố định, đang có sóng dừng với tần số 40 Hz. Hình ảnh sợi dây như hình bên.
+Hình: de/hinh/vl11-ck1-de8-h3.png
+a) Khoảng cách giữa hai nút sóng liên tiếp bằng nửa bước sóng. (Đ)
+b) Bước sóng trên dây là 40 cm. (Đ)
+c) Tốc độ truyền sóng trên dây là 16 m/s. (Đ)
+d) Giữ nguyên tốc độ truyền sóng, để trên dây có 5 bụng sóng thì tần số phải là 45 Hz. (S)
+Lời giải: a) Đúng: Tính chất sóng dừng.
+b) Đúng: 4 bó sóng: $\ell = 4\frac{\lambda}{2} \Rightarrow \lambda = 40$ cm.
+c) Đúng: $v = \lambda f = 0{,}4.40 = 16$ m/s.
+d) Sai: $f = \frac{kv}{2\ell} = \frac{5.16}{1{,}6} = 50$ Hz.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một con lắc lò xo gồm lò xo nhẹ và vật nhỏ dao động điều hòa theo phương ngang với tần số góc 10 rad/s. Biết rằng khi động năng và thế năng (mốc ở vị trí cân bằng của vật) bằng nhau thì vận tốc của vật có độ lớn bằng 0,6 m/s. Biên độ dao động của con lắc là bao nhiêu mét? (Làm tròn đến 2 số thập phân)
+Đáp án: 0,08
+Lời giải: $W_{đ} = \frac{W}{2} \Rightarrow v = \frac{\omega A}{\sqrt{2}} \Rightarrow A = \frac{0{,}6\sqrt{2}}{10} \approx 0{,}08$ m.
+
+Câu 2. Một con lắc lò xo có k = 40 N/m, m = 100 g chịu tác dụng ngoại lực tuần hoàn có tần số thay đổi được. Để xảy ra cộng hưởng, tần số ngoại lực phải bằng bao nhiêu Hz (làm tròn đến chữ số thập phân thứ hai)?
+Đáp án: 3,18
+Lời giải: $f_{0} = \frac{1}{2\pi}\sqrt{\frac{40}{0{,}1}} = \frac{20}{2\pi} \approx 3{,}18$ Hz.
+
+Câu 3. Một sóng cơ truyền dọc theo trục Ox có phương trình $u = 6\cos(4\pi t - 0{,}02\pi x)$ (u và x tính bằng cm, t tính bằng s). Tốc độ truyền sóng là bao nhiêu m/s?
+Đáp án: 2
+Lời giải: $\frac{2\pi}{\lambda} = 0{,}02\pi \Rightarrow \lambda = 100$ cm; $f = 2$ Hz; $v = 200$ cm/s = 2 m/s.
+
+Câu 4. Biết tốc độ ánh sáng trong chân không là $c = {3.10}^{8}$ m/s. Ánh sáng có tần số ${5.10}^{14}$ Hz truyền trong nước có chiết suất $\frac{4}{3}$ thì có bước sóng bao nhiêu μm?
+Đáp án: 0,45
+Lời giải: $v = \frac{c}{n} = 2,{25.10}^{8}$ m/s; $\lambda = \frac{v}{f} = \frac{2,{25.10}^{8}}{{5.10}^{14}} = 0,{45.10}^{- 6}$ m = 0,45 μm.
+
+Câu 5. Ở mặt nước, hai nguồn kết hợp A, B dao động cùng pha với tần số 16 Hz. Tại điểm M cách A, B lần lượt 30 cm và 25,5 cm sóng có biên độ cực đại; giữa M và đường trung trực của AB có hai dãy cực đại khác. Tốc độ truyền sóng ở mặt nước là bao nhiêu cm/s?
+Đáp án: 24
+Lời giải: M thuộc cực đại bậc 3: $30 - 25{,}5 = 3\lambda \Rightarrow \lambda = 1{,}5$ cm; $v = 1{,}5.16 = 24$ cm/s.
+
+Câu 6. Trên một sợi dây đang có sóng dừng, khoảng cách ngắn nhất giữa một nút sóng và một bụng sóng là 2 cm. Bước sóng của sóng truyền trên dây là bao nhiêu cm?
+Đáp án: 8
+Lời giải: $\frac{\lambda}{4} = 2 \Rightarrow \lambda = 8$ cm.

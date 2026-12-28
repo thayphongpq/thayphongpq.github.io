@@ -1,0 +1,199 @@
+VẬT LÍ 11 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 7 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong cùng một môi trường truyền sóng, bước sóng sẽ giảm nếu
+A. tăng chu kì sóng.
+B. tăng biên độ sóng.
+C. tăng li độ sóng.
+*D. tăng tần số sóng.
+Lời giải: $\lambda = \frac{v}{f}$, v không đổi nên f tăng thì $\lambda$ giảm. **Chọn D**
+
+Câu 2. Tần số của sóng cơ là
+A. số bước sóng truyền được trong một giây.
+B. số dao động mà sóng truyền được trong một chu kì.
+C. tốc độ lan truyền của pha dao động.
+*D. tần số dao động của các phần tử môi trường có sóng truyền qua.
+Lời giải: Tần số sóng bằng tần số dao động của các phần tử môi trường (bằng tần số nguồn). **Chọn D**
+
+Câu 3. Một sóng ngang hình sin có tần số 5 Hz truyền trên một sợi dây dài. Hình bên là hình dạng một đoạn dây tại một thời điểm. Tốc độ truyền sóng trên dây là
+Hình: de/hinh/vl11-ck1-de7-h1.png
+A. 100 cm/s.
+*B. 200 cm/s.
+C. 400 cm/s.
+D. 50 cm/s.
+Lời giải: Hai đỉnh sóng liên tiếp ở x = 10 cm và x = 50 cm nên $\lambda = 40$ cm; $v = \lambda f = 40 \cdot 5 = 200$ cm/s. **Chọn B**
+
+Câu 4. Chọn phát biểu sai. Quá trình lan truyền của sóng cơ học là quá trình
+*A. lan truyền các phần tử vật chất trong không gian theo thời gian.
+B. truyền năng lượng.
+C. truyền dao động trong môi trường vật chất theo thời gian.
+D. lan truyền pha dao động.
+Lời giải: Phần tử vật chất không truyền đi theo sóng. **Chọn A**
+
+Câu 5. Khi một sóng dọc truyền qua môi trường, trong môi trường xuất hiện
+A. các đỉnh sóng và hõm sóng nằm trên mặt môi trường.
+B. các phần tử chuyển động cùng chiều truyền sóng.
+*C. các vùng bị nén và các vùng bị giãn xen kẽ nhau.
+D. các phần tử đứng yên.
+Lời giải: Sóng dọc tạo các vùng nén, giãn xen kẽ. **Chọn C**
+
+Câu 6. Sóng cơ nào sau đây là sóng ngang?
+A. Sóng âm truyền trong không khí.
+B. Sóng âm truyền trong nước.
+C. Sóng trên lò xo khi một đầu lò xo dao động dọc theo trục của nó.
+*D. Sóng trên sợi dây căng ngang khi một đầu dây dao động theo phương thẳng đứng.
+Lời giải: Các phần tử dây dao động vuông góc với phương truyền sóng nên đó là sóng ngang. **Chọn D**
+
+Câu 7. Tốc độ truyền âm trong không khí khoảng 340 m/s, trong thép khoảng 6 100 m/s. Một người dùng búa gõ vào một đường ray bằng thép. Ở cách đó vài trăm mét, người thứ hai áp tai vào đường ray sẽ nghe được
+A. một tiếng gõ duy nhất.
+B. hai tiếng gõ, tiếng truyền qua không khí đến trước.
+*C. hai tiếng gõ, tiếng truyền qua thép đến trước.
+D. không nghe được tiếng gõ nào.
+Lời giải: Âm truyền trong thép nhanh hơn trong không khí nên tiếng truyền qua thép đến tai trước. **Chọn C**
+
+Câu 8. Trong các thiết bị sử dụng trong thí nghiệm đo tần số của sóng âm, đồ thị tín hiệu được hiển thị trên
+A. âm thoa.
+*B. dao động kí điện tử.
+C. bộ khuếch đại tín hiệu.
+D. micro.
+Lời giải: Đồ thị tín hiệu hiển thị trên màn hình dao động kí điện tử. **Chọn B**
+
+Câu 9. Trên đồ thị tín hiệu của máy dao động kí điện tử, chu kì là khoảng cách
+A. giữa hai vị trí cân bằng liên tiếp.
+*B. giữa ba vị trí cân bằng liên tiếp.
+C. giữa bốn vị trí cân bằng liên tiếp.
+D. giữa năm vị trí cân bằng liên tiếp.
+Lời giải: Một chu kì đi qua vị trí cân bằng 3 lần liên tiếp (tính cả hai đầu). **Chọn B**
+
+Câu 10. Trong thí nghiệm, cần đo tần số nhiều lần để
+A. tăng giá trị tần số đo được.
+*B. giảm sai số ngẫu nhiên.
+C. loại bỏ hoàn toàn sai số.
+D. tăng biên độ tín hiệu.
+Lời giải: Đo nhiều lần lấy trung bình giúp giảm sai số ngẫu nhiên. **Chọn B**
+
+Câu 11. Một âm thoa phát ra âm có tần số 440 Hz. Chu kì của âm này xấp xỉ là
+A. 0,44 ms.
+*B. 2,27 ms.
+C. 4,40 ms.
+D. 22,7 ms.
+Lời giải: $T = \frac{1}{440} \approx 2{,}27 \cdot 10^{- 3}$ s. **Chọn B**
+
+Câu 12. Tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia X và tia gamma đều là
+A. sóng vô tuyến có bước sóng khác nhau.
+B. sóng cơ học có bước sóng khác nhau.
+*C. sóng điện từ có tần số khác nhau.
+D. sóng ánh sáng có bước sóng giống nhau.
+Lời giải: Cùng bản chất sóng điện từ, khác tần số. **Chọn C**
+
+Câu 13. Trong các loại tia sau, tia có tần số nhỏ nhất là
+*A. tia hồng ngoại.
+B. tia đơn sắc lục.
+C. tia tử ngoại.
+D. tia X.
+Lời giải: Hồng ngoại có bước sóng lớn nhất nên tần số nhỏ nhất. **Chọn A**
+
+Câu 14. Tia UVA là bức xạ thuộc vùng tử ngoại, trong chân không có bước sóng nằm trong khoảng từ 0,32 μm đến 0,38 μm. Lấy $c = {3.10}^{8}$ m/s. Tần số của tia UVA nằm trong khoảng
+*A. từ $7,{89.10}^{14}$ Hz đến $9,{38.10}^{14}$ Hz.
+B. từ $1,{05.10}^{14}$ Hz đến $9,{33.10}^{14}$ Hz.
+C. từ $9,{38.10}^{14}$ Hz đến $1,{07.10}^{15}$ Hz.
+D. từ $1,{07.10}^{14}$ Hz đến $1,{05.10}^{15}$ Hz.
+Lời giải: $f = \frac{c}{\lambda}$: $\frac{{3.10}^{8}}{0,{38.10}^{- 6}} \approx 7,{89.10}^{14}$ Hz; $\frac{{3.10}^{8}}{0,{32.10}^{- 6}} \approx 9,{38.10}^{14}$ Hz. **Chọn A**
+
+Câu 15. Trong thí nghiệm đo tốc độ truyền âm, khi có sóng dừng trong cột khí thì tại mặt pít-tông (đầu kín của cột khí) luôn là
+A. một bụng sóng.
+B. vị trí có biên độ dao động cực đại.
+*C. một nút sóng.
+D. trung điểm giữa một nút và một bụng.
+Lời giải: Mặt pít-tông chặn cột khí, các phần tử khí tại đó không dao động được nên đầu kín luôn là nút sóng. **Chọn C**
+
+Câu 16. Hãy sắp xếp các bước thực hiện thí nghiệm đo tốc độ truyền âm trong không khí với dụng cụ được bố trí như hình. (I) Điều chỉnh thang đo trên máy phát và tần số sóng âm cho phù hợp. Điều chỉnh biên độ để nghe được âm phát ra từ loa vừa đủ to. (II) Tiếp tục kéo pít-tông và xác định vị trí thứ hai của pít-tông khi âm nghe được lại to nhất và xác định chiều dài cột khí $l_{2}$ tương ứng. Ghi số liệu vào bảng. (III) Kéo dần pít-tông lên và lắng nghe âm phát ra. Xác định vị trí thứ nhất của pít-tông khi âm nghe được to nhất và xác định chiều dài cột khí $l_{1}$ tương ứng. Ghi số liệu vào bảng. (IV) Đặt loa điện động gần sát đầu hở của ống trụ. Dùng hai dây dẫn cấp điện cho loa từ máy phát tần số.
+Hình: de/hinh/vl11-ck1-de7-h2.png
+A. (I) -- (II) -- (III) -- (IV).
+*B. (IV) -- (I) -- (III) -- (II).
+C. (IV) -- (I) -- (II) -- (III).
+D. (IV) -- (III) -- (II) -- (I).
+Lời giải: Trước hết bố trí loa và nối dây (IV), sau đó điều chỉnh máy phát (I), rồi tìm vị trí âm to nhất lần thứ nhất (III) và lần thứ hai (II). **Chọn B**
+
+Câu 17. Những dụng cụ chính để đo tốc độ truyền âm trong không khí trong phòng thí nghiệm là
+A. Ống trụ trong suốt có gắn thước thẳng, dây dẫn, máy phát tần số, loa.
+B. Pít-tông, dây dẫn, máy phát tần số, loa.
+C. Pít-tông, ống trụ trong suốt có gắn thước thẳng, dây dẫn, loa.
+*D. Ống trụ trong suốt có gắn thước thẳng, pít-tông, máy phát tần số, loa.
+Lời giải: Các dụng cụ chính: ống trụ có thước, pít-tông, máy phát tần số và loa. **Chọn D**
+
+Câu 18. Thí nghiệm đo tốc độ truyền âm với tần số $f = 440\ \text{Hz}$, hai lần liên tiếp nghe âm to nhất ứng với chiều dài cột khí $l_{1} = 19{,}3\ \text{cm}$ và $l_{2} = 58{,}3\ \text{cm}$. Tốc độ truyền âm xấp xỉ bằng
+*A. $343\ \text{m/s}$.
+B. $172\ \text{m/s}$.
+C. $686\ \text{m/s}$.
+D. $257\ \text{m/s}$.
+Lời giải: $\lambda = 2\left( l_{2} - l_{1} \right) = 2(58{,}3 - 19{,}3) = 78\ \text{cm}$. $v = \lambda f = 0{,}78 \cdot 440 = 343{,}2\ \text{m/s} \approx 343\ \text{m/s}$. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một vật có khối lượng 500 g dao động điều hòa với phương trình $x = 4\cos(10t)$ cm.
+a) Trong quá trình dao động, cơ năng của vật được bảo toàn. (Đ)
+b) Động năng của vật biến thiên tuần hoàn với tần số góc 10 rad/s. (S)
+c) Tại vị trí có li độ 2 cm, động năng bằng 3 lần thế năng. (Đ)
+d) Thế năng cực đại của vật là 0,04 J. (S)
+Lời giải: a) Đúng: Dao động điều hoà có cơ năng bảo toàn.
+b) Sai: Tần số góc của động năng là $2\omega = 20$ rad/s.
+c) Đúng: $x = \frac{A}{2} \Rightarrow W_{t} = \frac{W}{4}$, $W_{đ} = \frac{3W}{4}$.
+d) Sai: $W_{t, max} = W = \frac{1}{2}m\omega^{2}A^{2} = \frac{1}{2} \cdot 0{,}5 \cdot 10^{2} \cdot 0{,}04^{2} = 0{,}02$ J.
+
+Câu 2. Một con lắc lò xo có k = 100 N/m, m = 1 kg chịu tác dụng của ngoại lực $F = 2\cos(\omega t)$ (N) với $\omega$ thay đổi được, lực cản rất nhỏ.
+a) Khi đã ổn định, dao động của con lắc là dao động cưỡng bức. (Đ)
+b) Khi $\omega = 5$ rad/s, con lắc dao động ổn định với tần số góc 10 rad/s. (S)
+c) Khi tăng $\omega$ từ 5 rad/s đến 8 rad/s thì biên độ dao động cưỡng bức tăng. (Đ)
+d) Khi tần số của ngoại lực xấp xỉ 1,59 Hz thì xảy ra hiện tượng cộng hưởng. (Đ)
+Lời giải: a) Đúng: Con lắc chịu tác dụng của ngoại lực tuần hoàn.
+b) Sai: Dao động cưỡng bức có tần số góc bằng tần số góc của ngoại lực: 5 rad/s.
+c) Đúng: $\omega$ tiến gần đến tần số góc riêng $\omega_{0} = \sqrt{\frac{k}{m}} = 10$ rad/s nên biên độ tăng.
+d) Đúng: $f_{0} = \frac{\omega_{0}}{2\pi} = \frac{10}{2\pi} \approx 1{,}59$ Hz; cộng hưởng khi $f = f_{0}$.
+
+Câu 3. Trong thí nghiệm Y-âng về giao thoa ánh sáng, khoảng cách giữa hai khe là 1 mm, khoảng cách từ mặt phẳng chứa hai khe đến màn là 2 m, ánh sáng đơn sắc có bước sóng 0,6 μm.
+a) Vân sáng trung tâm là vị trí có hiệu đường đi của hai sóng ánh sáng từ hai khe bằng 0. (Đ)
+b) Khoảng vân là 1,2 mm. (Đ)
+c) Vân tối thứ 3 cách vân sáng trung tâm 3,6 mm. (S)
+d) Trên vùng giao thoa rộng 13 mm (vân trung tâm ở chính giữa) có 11 vân sáng. (Đ)
+Lời giải: a) Đúng: Tại O: $d_{2} - d_{1} = 0$.
+b) Đúng: $i = \frac{0,{6.10}^{- 3}.2000}{1} = 1{,}2$ mm.
+c) Sai: $x_{t3} = 2{,}5i = 3{,}0$ mm.
+d) Đúng: $\frac{L}{2i} = \frac{6{,}5}{1{,}2} \approx 5{,}4 \Rightarrow k = - 5,...,5$: 11 vân sáng.
+
+Câu 4. Thực hiện thí nghiệm sóng dừng trên sợi dây có hai đầu A, B cố định, thu được hình ảnh như hình bên. Biết sợi dây có chiều dài $\ell = 1{,}5$ m và tốc độ truyền sóng trên dây là 100 m/s.
+Hình: de/hinh/vl11-ck1-de7-h3.png
+a) Hai đầu dây là hai nút sóng. (Đ)
+b) Tính cả hai đầu dây, trên dây có 3 bụng và 4 nút. (Đ)
+c) Chiều dài sợi dây bằng ba lần bước sóng. (S)
+d) Tần số của sóng truyền trên dây là 50 Hz. (S)
+Lời giải: a) Đúng: Đầu cố định là nút.
+b) Đúng: Đếm trên hình.
+c) Sai: $\ell = 3\frac{\lambda}{2} = 1{,}5\lambda$.
+d) Sai: $\lambda = 1$ m; $f = \frac{v}{\lambda} = 100$ Hz.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Con lắc lò xo nằm ngang có k = 100 N/m, m = 1 kg dao động điều hoà. Khi vật có động năng 10 mJ thì cách vị trí cân bằng 1 cm; khi có động năng 5 mJ thì cách vị trí cân bằng một đoạn là bao nhiêu cm? (Làm tròn đến chữ số thập phân thứ 2 sau dấu phẩy)
+Đáp án: 1,41
+Lời giải: $\frac{1}{2} \cdot 100 \cdot 0{,}01^{2} + 10 \cdot 10^{- 3} = \frac{1}{2} \cdot 100x_{2}^{2} + 5 \cdot 10^{- 3} \Rightarrow x_{2} \approx 1{,}41$ cm.
+
+Câu 2. Một ô tô chạy đều qua đoạn đường có các gờ giảm tốc giống nhau, cách đều nhau 5 m. Khung xe đặt trên các lò xo giảm xóc có chu kì dao động riêng là 0,4 s. Xe bị rung mạnh nhất khi chạy với tốc độ bao nhiêu km/h?
+Đáp án: 45
+Lời giải: Cộng hưởng khi thời gian xe đi giữa hai gờ liên tiếp bằng chu kì riêng: $v = \frac{L}{T_{0}} = \frac{5}{0{,}4} = 12{,}5$ m/s = 45 km/h.
+
+Câu 3. Một người quan sát mặt biển thấy khoảng cách giữa 5 ngọn sóng liên tiếp là 12 m và trong 10 s có 6 ngọn sóng đi qua trước mặt. Tốc độ truyền sóng biển là bao nhiêu m/s?
+Đáp án: 1,5
+Lời giải: $4\lambda = 12 \Rightarrow \lambda = 3$ m; $5T = 10 \Rightarrow T = 2$ s; $v = \frac{\lambda}{T} = 1{,}5$ m/s.
+
+Câu 4. Một sóng điện từ có tần số 150 MHz truyền với tốc độ ${3.10}^{8}$ m/s. Bước sóng của sóng này là bao nhiêu mét?
+Đáp án: 2
+Lời giải: $\lambda = \frac{c}{f} = \frac{{3.10}^{8}}{{150.10}^{6}} = 2$ m.
+
+Câu 5. Trong thí nghiệm Y-âng về giao thoa ánh sáng đơn sắc, khoảng vân đo được là 1,2 mm. Khoảng cách giữa vân sáng bậc 2 và vân tối thứ 5 ở cùng một phía so với vân sáng trung tâm là bao nhiêu mm?
+Đáp án: 3
+Lời giải: $x_{s2} = 2i = 2{,}4$ mm; $x_{t5} = 4{,}5i = 5{,}4$ mm; khoảng cách 3 mm.
+
+Câu 6. Một nam châm điện có dòng điện xoay chiều tần số 50 Hz chạy qua được đặt phía trên một dây thép căng ngang dài $\ell = 0{,}6$ m, hai đầu cố định. Dây thép dao động với tần số gấp đôi tần số dòng điện và trên dây có sóng dừng như hình bên. Tốc độ truyền sóng trên dây là bao nhiêu m/s?
+Hình: de/hinh/vl11-ck1-de7-h4.png
+Đáp án: 60
+Lời giải: Dây bị hút hai lần mỗi chu kì dòng điện nên f = 100 Hz. Hai bó sóng: $\lambda = \ell = 0{,}6$ m; $v = \lambda f = 60$ m/s.

@@ -1,0 +1,195 @@
+VẬT LÍ 11 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 4 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Gọi $v$ là tốc độ truyền sóng, $T$ là chu kì sóng, $f$ là tần số sóng và $\lambda$ là bước sóng. Công thức nào sau đây sai?
+A. $\lambda = vT$.
+B. $v = \lambda f$.
+*C. $\lambda = \frac{f}{v}$.
+D. $f = \frac{v}{\lambda}$.
+Lời giải: $\lambda = vT = \frac{v}{f}$ nên $\lambda = \frac{f}{v}$ là sai. **Chọn C**
+
+Câu 2. Gọi d là khoảng cách giữa hai điểm gần nhau nhất trên phương truyền sóng dao động vuông pha. Bước sóng của sóng này bằng
+A. 2d.
+*B. 4d.
+C. 3d.
+D. d.
+Lời giải: Vuông pha gần nhất: $d = \frac{\lambda}{4} \Rightarrow \lambda = 4d$. **Chọn B**
+
+Câu 3. Một sóng âm truyền từ không khí vào nước. Tốc độ truyền âm trong nước và trong không khí lần lượt là 1020 m/s và 340 m/s. Tỉ số giữa bước sóng trong nước và bước sóng trong không khí $\frac{\lambda_{n}}{\lambda_{kk}}$ là
+A. 2.
+B. $\frac{1}{3}$.
+C. $\frac{1}{2}$.
+*D. 3.
+Lời giải: $f$ không đổi nên $\frac{\lambda_{n}}{\lambda_{kk}} = \frac{v_{n}}{v_{kk}} = \frac{1020}{340} = 3$. **Chọn D**
+
+Câu 4. Sóng dọc là sóng trong đó các phần tử của môi trường dao động theo phương
+*A. trùng với phương truyền sóng.
+B. vuông góc với phương truyền sóng.
+C. thẳng đứng.
+D. nằm ngang.
+Lời giải: Định nghĩa sóng dọc. **Chọn A**
+
+Câu 5. Sóng truyền trên mặt nước khi ném một hòn đá xuống mặt hồ là
+A. sóng dọc.
+*B. sóng ngang.
+C. sóng điện từ.
+D. sóng âm.
+Lời giải: Phần tử nước trên mặt dao động theo phương thẳng đứng, vuông góc phương truyền. **Chọn B**
+
+Câu 6. Trong cùng một môi trường, tốc độ truyền của sóng dọc và sóng ngang
+A. luôn bằng nhau.
+B. đều bằng tốc độ ánh sáng.
+C. đều bằng không.
+*D. nói chung là khác nhau.
+Lời giải: Trong chất rắn sóng dọc truyền nhanh hơn sóng ngang. **Chọn D**
+
+Câu 7. Một chiếc phao nhỏ nổi trên mặt hồ khi lặng gió. Khi có sóng nước truyền qua thì phao
+A. trôi theo sóng vào bờ.
+B. vẫn đứng yên.
+*C. nhấp nhô lên xuống tại chỗ vì nhận năng lượng do sóng truyền đến.
+D. chuyển động ngược chiều truyền sóng.
+Lời giải: Sóng truyền năng lượng làm phao dao động, nhưng không mang các phần tử nước (và phao) đi theo. **Chọn C**
+
+Câu 8. Đo một đại lượng A trong n lần. Gọi $\overline{A}$ là giá trị trung bình và $\Delta A$ là sai số tuyệt đối. Kết quả đo đại lượng A được biểu diễn là
+*A. $A = \overline{A} \pm \Delta A$.
+B. $A = \Delta A \pm \overline{A}$.
+C. $A = \overline{A} + \Delta A$.
+D. $A = \overline{A} - \Delta A$.
+Lời giải: $A = \overline{A} \pm \Delta A$. **Chọn A**
+
+Câu 9. Trên dao động kí điện tử, để điều chỉnh độ cao của tín hiệu hiển thị trên màn hình, người ta dùng nút
+A. TRIGGER.
+B. SEC/DIV.
+C. POWER.
+*D. VOLTS/DIV.
+Lời giải: Nút VOLTS/DIV điều chỉnh độ cao của tín hiệu; nút SEC/DIV điều chỉnh giá trị thời gian ứng với một ô. **Chọn D**
+
+Câu 10. Trong thí nghiệm đo tần số của sóng âm bằng dao động kí điện tử, đại lượng được xác định từ đồ thị trên màn hình để tính tần số của âm là
+A. tốc độ truyền âm.
+B. bước sóng của âm.
+*C. chu kì của tín hiệu.
+D. biên độ của tín hiệu.
+Lời giải: Đọc chu kì T trên màn hình rồi tính $f = \frac{1}{T}$. **Chọn C**
+
+Câu 11. Trên màn hình dao động kí, một chu kì tín hiệu chiếm 4 ô theo phương ngang, mỗi ô ứng với 0,5 ms. Tần số của tín hiệu là
+A. 250 Hz.
+*B. 500 Hz.
+C. 2000 Hz.
+D. 125 Hz.
+Lời giải: T = 4.0,5 = 2 ms; f = 500 Hz. **Chọn B**
+
+Câu 12. Tia hồng ngoại là bức xạ
+A. có màu hồng nhạt.
+B. nhìn thấy được, có bước sóng nhỏ hơn bước sóng của ánh sáng tím.
+C. không nhìn thấy được, có bước sóng nhỏ hơn bước sóng của ánh sáng tím.
+*D. không nhìn thấy được, có bước sóng lớn hơn bước sóng của ánh sáng đỏ.
+Lời giải: Hồng ngoại: λ > 0,76 μm, không nhìn thấy. **Chọn D**
+
+Câu 13. Ứng dụng của tia tử ngoại là
+A. sử dụng trong bộ điều khiển từ xa của tivi.
+*B. tiệt trùng, kiểm tra vết nứt trên bề mặt sản phẩm.
+C. làm đèn chiếu sáng của ô tô.
+D. dùng để sấy, sưởi.
+Lời giải: Tia tử ngoại dùng tiệt trùng, phát hiện vết nứt bề mặt. **Chọn B**
+
+Câu 14. Bước sóng của một bức xạ màu da cam trong chân không là 600 nm. Tần số của bức xạ đó là
+A. ${5.10}^{12}$ Hz.
+B. ${5.10}^{13}$ Hz.
+*C. ${5.10}^{14}$ Hz.
+D. ${5.10}^{15}$ Hz.
+Lời giải: $f = \frac{c}{\lambda} = \frac{{3.10}^{8}}{{600.10}^{- 9}} = {5.10}^{14}$ Hz. **Chọn C**
+
+Câu 15. Trong bài thực hành đo tốc độ truyền âm trong phòng thí nghiệm, dụng cụ nào sau đây không sử dụng?
+A. Ống trụ trong suốt có gắn thước thẳng.
+B. Máy phát tần số.
+*C. Cần rung.
+D. Loa điện động.
+Lời giải: Bộ thí nghiệm gồm ống trụ có thước, pít-tông, máy phát tần số, loa điện động và giá đỡ; không dùng cần rung. **Chọn C**
+
+Câu 16. Trong bộ thí nghiệm bài thực hành đo tốc độ truyền âm trong không khí, ống hình trụ có gắn thước thẳng với độ chia nhỏ nhất là 1 mm. Biết sai số dụng cụ bằng độ chia nhỏ nhất. Sai số dụng cụ trong phép đo chiều cao cột không khí là
+A. 0 mm.
+B. 0,5 mm.
+*C. 1 mm.
+D. 1,5 mm.
+Lời giải: Sai số dụng cụ bằng độ chia nhỏ nhất của thước: $\Delta l_{dc} = 1\ \text{mm}$. **Chọn C**
+
+Câu 17. Gọi $l_{1}$ và $l_{2}$ là chiều dài cột khí ở hai lần liên tiếp nghe được âm to nhất. Bước sóng của âm được xác định bằng biểu thức
+A. $\lambda = l_{2} - l_{1}$.
+*B. $\lambda = 2\left( l_{2} - l_{1} \right)$.
+C. $\lambda = \frac{l_{2} - l_{1}}{2}$.
+D. $\lambda = 4\left( l_{2} - l_{1} \right)$.
+Lời giải: $l_{2} - l_{1} = \frac{\lambda}{2} \Rightarrow \lambda = 2\left( l_{2} - l_{1} \right)$. **Chọn B**
+
+Câu 18. Trong thí nghiệm đo tốc độ truyền âm, đo được bước sóng trung bình $\overline{\lambda} = 68{,}0\ \text{cm}$ với tần số $f = 500\ \text{Hz}$. Tốc độ truyền âm trung bình là
+*A. $340\ \text{m/s}$.
+B. $34\ \text{m/s}$.
+C. $3400\ \text{m/s}$.
+D. $136\ \text{m/s}$.
+Lời giải: $\overline{v} = \overline{\lambda}f = 0{,}68 \cdot 500 = 340\ \text{m/s}$. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một vật dao động điều hòa với biên độ 6 cm. Mốc thế năng ở vị trí cân bằng. Gọi W là cơ năng của vật.
+a) Trong dao động điều hoà, cơ năng là một đại lượng bảo toàn. (Đ)
+b) Khi $W_{đ} = \frac{3}{4}W$ thì vật có tốc độ bằng 0. (S)
+c) Khi $W_{đ} = \frac{3}{4}W$ thì $W_{t} = \frac{1}{4}W$. (Đ)
+d) Tại vị trí vật có $W_{đ} = \frac{3}{4}W$ thì li độ có độ lớn |x| = 3 cm. (Đ)
+Lời giải: a) Đúng: Bỏ qua lực cản, cơ năng của vật dao động điều hoà không đổi theo thời gian.
+b) Sai: Vật có tốc độ bằng 0 khi động năng bằng 0.
+c) Đúng: $W_{t} = W - W_{đ} = \frac{1}{4}W$.
+d) Đúng: $W_{t} = \frac{1}{4}W \Rightarrow |x| = \frac{A}{2} = 3$ cm.
+
+Câu 2. Xét các phát biểu về dao động tắt dần và dao động cưỡng bức.
+a) Nguyên nhân của dao động tắt dần là do lực cản của môi trường. (Đ)
+b) Dao động cưỡng bức ở giai đoạn ổn định có biên độ không đổi. (Đ)
+c) Khi xảy ra cộng hưởng, tần số dao động của hệ lớn hơn tần số riêng. (S)
+d) Một con lắc lò xo gồm vật nặng 100 g và lò xo có độ cứng 100 N/m (lấy $\pi^{2} = 10$) chịu tác dụng của ngoại lực tuần hoàn thì dao động mạnh nhất khi tần số ngoại lực là 5 Hz. (Đ)
+Lời giải: a) Đúng: Lực cản làm cơ năng chuyển hóa thành nhiệt.
+b) Đúng: Khi ổn định, dao động cưỡng bức có biên độ không đổi và có tần số bằng tần số của ngoại lực.
+c) Sai: Khi cộng hưởng tần số ngoại lực bằng tần số riêng.
+d) Đúng: $f_{0} = \frac{1}{2\pi}\sqrt{\frac{100}{0{,}1}} = \frac{10\pi}{2\pi} = 5$ Hz; cộng hưởng khi $f = f_{0}$.
+
+Câu 3. Tại mặt thoáng của một chất lỏng có hai nguồn sóng $S_{1}$ và $S_{2}$ dao động theo phương thẳng đứng với cùng phương trình $u = a\cos 40\pi t$ (a không đổi, t tính bằng s). Tốc độ truyền sóng trên mặt chất lỏng bằng 80 cm/s.
+a) $S_{1}$ và $S_{2}$ là hai nguồn kết hợp. (Đ)
+b) Quãng đường sóng truyền đi được trong một chu kì là 4 cm. (Đ)
+c) Điểm M cách $S_{1}$, $S_{2}$ lần lượt 15 cm và 11 cm đứng yên không dao động. (S)
+d) Khoảng cách ngắn nhất giữa hai phần tử chất lỏng trên đoạn $S_{1}S_{2}$ dao động với biên độ cực đại là 2 cm. (Đ)
+Lời giải: a) Đúng: Hai nguồn dao động cùng phương, cùng tần số và có độ lệch pha không đổi theo thời gian.
+b) Đúng: $T = \frac{2\pi}{40\pi} = 0{,}05$ s; $\lambda = vT = 80 \cdot 0{,}05 = 4$ cm.
+c) Sai: $d_{1} - d_{2} = 4$ cm $= \lambda$: M dao động với biên độ cực đại.
+d) Đúng: $\frac{\lambda}{2} = 2$ cm.
+
+Câu 4. Một sợi dây dài 2 m căng ngang, hai đầu cố định. Sóng dừng xuất hiện trên dây với tần số 50 Hz và trên dây có 4 nút sóng (không kể hai đầu dây).
+a) Trên dây có 5 bụng sóng. (Đ)
+b) Chiều dài sợi dây bằng 2 lần bước sóng. (S)
+c) Bước sóng của sóng trên dây là 0,8 m. (Đ)
+d) Tốc độ truyền sóng trên dây là 40 m/s. (Đ)
+Lời giải: a) Đúng: Kể cả hai đầu có 6 nút nên có 5 bụng.
+b) Sai: $\ell = 5\frac{\lambda}{2} = 2{,}5\lambda$.
+c) Đúng: $\lambda = \frac{2\ell}{5} = 0{,}8$ m.
+d) Đúng: $v = \lambda f = 0{,}8.50 = 40$ m/s.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một con lắc lò xo dao động điều hòa. Khi vật ở li độ bằng 0,6 lần biên độ thì tỉ số giữa động năng và thế năng bằng bao nhiêu (làm tròn đến chữ số thập phân thứ hai)?
+Đáp án: 1,78
+Lời giải: $\frac{W_{đ}}{W_{t}} = \frac{A^{2} - x^{2}}{x^{2}} = \frac{1 - 0{,}36}{0{,}36} \approx 1{,}78$.
+
+Câu 2. Một con lắc lò xo dao động tắt dần, cơ năng ban đầu là 0,5 J. Sau mỗi chu kì, biên độ dao động giảm 2%. Phần cơ năng bị mất trong chu kì đầu tiên là bao nhiêu mJ?
+Đáp án: 19,8
+Lời giải: $\Delta W = W_{0}\left( 1 - 0{,}98^{2} \right) = 0{,}5 \cdot 0{,}0396 = 0{,}0198$ J = 19,8 mJ.
+
+Câu 3. Nguồn sóng dao động với tần số 100 Hz. Hai điểm trên cùng một phương truyền sóng cách nhau 15 cm luôn dao động cùng pha. Biết tốc độ truyền sóng có giá trị trong khoảng từ 5 m/s đến 6,7 m/s. Tốc độ truyền sóng là bao nhiêu m/s?
+Đáp án: 5
+Lời giải: Cùng pha: $d = k\lambda = \frac{kv}{f} \Rightarrow v = \frac{df}{k} = \frac{15}{k}$ (m/s). $5 \leq \frac{15}{k} \leq 6{,}7 \Rightarrow 2{,}24 \leq k \leq 3 \Rightarrow k = 3$, v = 5 m/s.
+
+Câu 4. Một sóng vô tuyến có bước sóng 100 m truyền trong không khí với tốc độ ${3.10}^{8}$ m/s. Tần số của sóng này là bao nhiêu MHz?
+Đáp án: 3
+Lời giải: $f = \frac{c}{\lambda} = {3.10}^{6}$ Hz = 3 MHz.
+
+Câu 5. Trong thí nghiệm Y-âng về giao thoa ánh sáng đơn sắc, khoảng cách giữa hai khe là 1 mm. Nếu dịch màn quan sát ra xa mặt phẳng hai khe thêm 80 cm thì khoảng vân tăng thêm 0,4 mm. Bước sóng của ánh sáng là bao nhiêu nm?
+Đáp án: 500
+Lời giải: $\Delta i = \frac{\lambda\Delta D}{a} \Rightarrow \lambda = \frac{a\Delta i}{\Delta D} = \frac{10^{- 3}.0,{4.10}^{- 3}}{0{,}8} = {5.10}^{- 7}$ m = 500 nm.
+
+Câu 6. Một sợi dây AB dài 90 cm, hai đầu cố định, có sóng dừng với tần số 10 Hz. Tốc độ truyền sóng trên dây là 6 m/s. Trên dây có bao nhiêu bụng sóng?
+Đáp án: 3
+Lời giải: $\lambda = 0{,}6$ m; $k = \frac{2\ell}{\lambda} = 3$ bụng.

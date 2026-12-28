@@ -1,0 +1,199 @@
+VẬT LÍ 11 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 3 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Tốc độ truyền pha dao động trong môi trường truyền sóng được gọi là
+A. tốc độ dao động cực đại.
+B. tốc độ dao động.
+C. tần số góc.
+*D. tốc độ sóng.
+Lời giải: Tốc độ truyền sóng là tốc độ lan truyền pha dao động. **Chọn D**
+
+Câu 2. Một sóng cơ lan truyền trên một sợi dây đàn hồi. Xét trên một hướng truyền sóng, khoảng cách giữa hai phần tử môi trường
+*A. gần nhau nhất dao động cùng pha là một bước sóng.
+B. dao động cùng pha là một phần tư bước sóng.
+C. dao động ngược pha là một phần tư bước sóng.
+D. gần nhau nhất dao động ngược pha là một bước sóng.
+Lời giải: Bước sóng là khoảng cách giữa hai điểm gần nhau nhất dao động cùng pha. **Chọn A**
+
+Câu 3. Một sóng âm có tần số 500 Hz truyền trong không khí với tốc độ 340 m/s. Khoảng cách giữa hai điểm gần nhau nhất trên cùng một phương truyền sóng dao động ngược pha là
+A. 17 cm.
+*B. 34 cm.
+C. 68 cm.
+D. 136 cm.
+Lời giải: $\lambda = \frac{v}{f} = \frac{340}{500} = 0{,}68$ m; $d = \frac{\lambda}{2} = 0{,}34$ m = 34 cm. **Chọn B**
+
+Câu 4. Sóng ngang là sóng có phương dao động của các phần tử môi trường và phương truyền sóng hợp với nhau một góc
+A. 30°.
+B. 60°.
+*C. 90°.
+D. 0°.
+Lời giải: Sóng ngang: phương dao động vuông góc với phương truyền sóng. **Chọn C**
+
+Câu 5. Khi sóng cơ truyền trong một môi trường, các phần tử của môi trường
+A. chuyển động theo sóng ra xa nguồn.
+B. luôn đứng yên.
+C. chuyển động thẳng đều dọc theo phương truyền sóng.
+*D. chỉ dao động quanh vị trí cân bằng của chúng.
+Lời giải: Sóng mang năng lượng đi xa nhưng không mang các phần tử môi trường đi theo. **Chọn D**
+
+Câu 6. Một nguồn điểm phát sóng trong không gian. Khi sóng truyền càng xa nguồn thì biên độ sóng giảm vì
+A. tần số sóng giảm dần.
+B. tốc độ truyền sóng giảm dần.
+*C. năng lượng sóng được phân bố trên diện tích mặt sóng ngày càng lớn.
+D. bước sóng tăng dần.
+Lời giải: Năng lượng phân bố trên mặt cầu diện tích $4\pi r^{2}$ tăng nên năng lượng (và biên độ) mỗi phần tử giảm. **Chọn C**
+
+Câu 7. Hình bên mô tả một phần của sóng dọc truyền trên một lò xo. Gọi d là khoảng cách giữa tâm hai vùng nén gần nhau nhất. Bước sóng $\lambda$ có mối liên hệ với d là
+Hình: de/hinh/vl11-ck1-de3-h1.png
+A. $\lambda = \frac{d}{2}$.
+B. $\lambda = 2d$.
+C. $\lambda = \frac{d}{4}$.
+*D. $\lambda = d$.
+Lời giải: Hai vùng nén liên tiếp dao động cùng pha, cách nhau một bước sóng. **Chọn D**
+
+Câu 8. Một đại lượng A được đo trong n lần. Gọi $\Delta A$ và $\overline{A}$ lần lượt là sai số tuyệt đối và giá trị trung bình của đại lượng A. Sai số tỉ đối của phép đo là
+*A. $\delta A = \frac{\Delta A}{\overline{A}} \cdot 100%$.
+B. $\delta A = \frac{\overline{A}}{\Delta A} \cdot 100%$.
+C. $\delta A = \Delta A \cdot \overline{A} \cdot 100%$.
+D. $\delta A = \left( \overline{A} - \Delta A \right) \cdot 100%$.
+Lời giải: $\delta A = \frac{\Delta A}{\overline{A}} \cdot 100%$. **Chọn A**
+
+Câu 9. Khi đồ thị tín hiệu trên màn hình bị lệch phải. Để dịch chuyển đồ thị tín hiệu sang trái, học sinh phải xoay núm
+A. position $\updownarrow$.
+*B. position $\leftrightarrow$.
+C. time.
+D. volt.
+Lời giải: Núm POSITION $\leftrightarrow$ dịch đồ thị theo phương ngang. **Chọn B**
+
+Câu 10. Trên dao động kí điện tử, núm VOLTS/DIV dùng để
+A. thay đổi giá trị thời gian ứng với mỗi ô theo phương ngang.
+*B. thay đổi giá trị điện áp ứng với mỗi ô theo phương đứng.
+C. dịch chuyển tín hiệu sang trái, sang phải.
+D. điều chỉnh độ sáng màn hình.
+Lời giải: VOLTS/DIV đặt giá trị điện áp của mỗi ô theo phương đứng. **Chọn B**
+
+Câu 11. Khi đo tần số âm của một âm thoa A, các bạn học sinh đã xác định được tần số sóng âm do nguồn A là 256 Hz. Thay âm thoa A bằng âm thoa B thì đồ thị tín hiệu hai âm được cho như hình 2.6. Tần số âm B xấp xỉ
+Hình: de/hinh/vl11-ck1-de3-h2.png
+A. 85 Hz.
+B. 128 Hz.
+C. 512 Hz.
+*D. 768 Hz.
+Lời giải: Trong cùng khoảng thời gian, B thực hiện số dao động gấp 3 lần A: $f_{B} = 3 \cdot 256 = 768$ Hz. **Chọn D**
+
+Câu 12. Khi nói về sóng điện từ, phát biểu nào sau đây sai?
+A. Sóng điện từ mang năng lượng.
+B. Sóng điện từ tuân theo các quy luật giao thoa, nhiễu xạ.
+*C. Sóng điện từ không truyền được trong chân không.
+D. Sóng điện từ là sóng ngang.
+Lời giải: Sóng điện từ truyền được trong chân không. **Chọn C**
+
+Câu 13. Một người đang dùng điện thoại di động để thực hiện cuộc gọi. Lúc này điện thoại phát ra
+A. bức xạ gamma.
+B. tia tử ngoại.
+C. tia X.
+*D. sóng vô tuyến.
+Lời giải: Điện thoại di động dùng sóng vô tuyến. **Chọn D**
+
+Câu 14. Một sóng vô tuyến có tần số $10^{8}$ Hz truyền trong không khí với tốc độ ${3.10}^{8}$ m/s. Bước sóng của sóng đó là
+A. 1,5 m.
+*B. 3 m.
+C. 0,33 m.
+D. 0,16 m.
+Lời giải: $\lambda = \frac{c}{f} = 3$ m. **Chọn B**
+
+Câu 15. Chọn từ thích hợp điền vào chỗ trống: Để đo tốc độ truyền âm trong không khí, bài thực hành đã ứng dụng điều kiện hình thành sóng dừng trong cột khí .....
+A. hai đầu cố định.
+*B. một đầu cố định, một đầu tự do.
+C. hai đầu tự do.
+D. không thể xác định.
+Lời giải: Cột khí bị chặn bởi pít-tông (đầu kín, tương ứng đầu cố định) và hở ở phía loa (tương ứng đầu tự do). **Chọn B**
+
+Câu 16. Để xác định tốc độ truyền âm trong không khí $v$ thông qua hiện tượng sóng dừng, chiều dài cột không khí trong hai lần nghe âm lớn nhất liên tiếp là $l_{1},l_{2}$. Công thức nào sau đây là đúng?
+A. $v = \left( l_{2} + l_{1} \right)f$.
+B. $v = \left( l_{2} - l_{1} \right)f$.
+C. $v = 2\left( l_{2} + l_{1} \right)f$.
+*D. $v = 2\left( l_{2} - l_{1} \right)f$.
+Lời giải: Hai lần liên tiếp nghe âm to nhất ứng với $l_{2} - l_{1} = \frac{\lambda}{2} \Rightarrow \lambda = 2\left( l_{2} - l_{1} \right)$, nên $v = \lambda f = 2\left( l_{2} - l_{1} \right)f$. **Chọn D**
+
+Câu 17. Trong bài thực hành đo tốc độ truyền âm, việc lặp lại phép đo nhiều lần nhằm mục đích
+*A. giảm ảnh hưởng của sai số ngẫu nhiên.
+B. loại bỏ hoàn toàn sai số dụng cụ.
+C. tăng tần số của âm.
+D. tăng tốc độ truyền âm.
+Lời giải: Đo nhiều lần rồi lấy trung bình giúp giảm ảnh hưởng của sai số ngẫu nhiên; sai số dụng cụ không bị loại bỏ. **Chọn A**
+
+Câu 18. Ba lần đo chiều dài cột khí $l_{1}$ thu được $16{,}8\ \text{cm}$; $17{,}0\ \text{cm}$; $17{,}2\ \text{cm}$. Sai số tuyệt đối trung bình $\overline{\Delta l_{1}}$ là
+A. $0{,}20\ \text{cm}$.
+*B. $0{,}13\ \text{cm}$.
+C. $0{,}40\ \text{cm}$.
+D. $0{,}07\ \text{cm}$.
+Lời giải: $\overline{l_{1}} = \frac{16{,}8 + 17{,}0 + 17{,}2}{3} = 17{,}0\ \text{cm}$. $\overline{\Delta l_{1}} = \frac{0{,}2 + 0 + 0{,}2}{3} \approx 0{,}13\ \text{cm}$. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một con lắc lò xo gồm vật nặng 0,2 kg gắn vào đầu lò xo có độ cứng 20 N/m. Kéo quả nặng ra khỏi vị trí cân bằng rồi thả nhẹ cho nó dao động, tốc độ trung bình trong 1 chu kỳ là $\frac{160}{\pi}$ cm/s.
+a) Cơ năng của con lắc bằng tổng động năng và thế năng của nó. (Đ)
+b) Tần số dao động của con lắc là 0,5 Hz. (S)
+c) Biên độ dao động của vật là 8 cm. (Đ)
+d) Cơ năng của con lắc là 64 mJ. (Đ)
+Lời giải: a) Đúng: $W = W_{đ} + W_{t}$.
+b) Sai: $f = \frac{1}{2\pi}\sqrt{\frac{20}{0{,}2}} = \frac{5}{\pi} \approx 1{,}6$ Hz.
+c) Đúng: $\omega = 10$ rad/s; $v_{tb} = \frac{4A}{T} = \frac{2\omega A}{\pi} = \frac{160}{\pi} \Rightarrow A = \frac{160}{2 \cdot 10} = 8$ cm.
+d) Đúng: $W = \frac{1}{2}kA^{2} = \frac{1}{2} \cdot 20 \cdot 0{,}08^{2} = 0{,}064$ J = 64 mJ.
+
+Câu 2. Một con lắc lò xo dao động trên mặt phẳng nằm ngang có ma sát, đồ thị li độ theo thời gian (x -- t) như hình 3.4. Biết lò xo có độ cứng 25 N/m.
+Hình: de/hinh/vl11-ck1-de3-h3.png
+a) Dao động của con lắc là dao động tắt dần. (Đ)
+b) Trong quá trình dao động, cơ năng của con lắc được bảo toàn. (S)
+c) Chu kì dao động của vật là 0,8 s. (Đ)
+d) Khối lượng của vật xấp xỉ 0,5 kg. (S)
+Lời giải: a) Đúng: Từ đồ thị: biên độ giảm dần theo thời gian.
+b) Sai: Ma sát làm cơ năng chuyển hoá dần thành nhiệt.
+c) Đúng: Từ đồ thị: khoảng thời gian giữa hai lần liên tiếp vật ở biên âm là 0,8 s.
+d) Sai: $m = \frac{kT^{2}}{4\pi^{2}} = \frac{25 \cdot 0{,}8^{2}}{4\pi^{2}} \approx 0{,}41$ kg.
+
+Câu 3. Trên mặt chất lỏng có hai nguồn kết hợp A, B dao động cùng pha với chu kì 0,02 s. Tốc độ truyền sóng trên mặt chất lỏng là 15 cm/s. Điểm $M_{1}$ cách A, B lần lượt 12 cm và 14,4 cm; điểm $M_{2}$ cách A, B lần lượt 16,5 cm và 19,05 cm.
+a) Trên mặt chất lỏng, những điểm có hiệu khoảng cách tới hai nguồn bằng một số nguyên lần bước sóng dao động với biên độ cực đại. (Đ)
+b) $M_{1}$ dao động với biên độ cực đại. (Đ)
+c) $M_{2}$ đứng yên không dao động. (Đ)
+d) $M_{2}$ thuộc vân cực đại thứ tám kể từ đường trung trực của AB. (S)
+Lời giải: a) Đúng: Hai nguồn cùng pha: cực đại khi $d_{2} - d_{1} = k\lambda$.
+b) Đúng: $\lambda = vT = 15 \cdot 0{,}02 = 0{,}3$ cm; $d_{2} - d_{1} = 2{,}4$ cm $= 8\lambda$.
+c) Đúng: $d_{2} - d_{1} = 2{,}55$ cm $= 8{,}5\lambda$: cực tiểu.
+d) Sai: $d_{2} - d_{1} = (8 + 0{,}5)\lambda$: $M_{2}$ thuộc vân cực tiểu thứ chín.
+
+Câu 4. Một sợi dây AB dài 1 m, hai đầu cố định, đang có sóng dừng ổn định như hình bên. Tần số sóng là 100 Hz.
+Hình: de/hinh/vl11-ck1-de3-h4.png
+a) Tính cả hai đầu A, B, trên dây có 6 nút sóng. (Đ)
+b) Bước sóng trên dây là 0,4 m. (Đ)
+c) Tốc độ truyền sóng trên dây là 40 m/s. (Đ)
+d) Khoảng thời gian giữa hai lần liên tiếp sợi dây duỗi thẳng là 0,01 s. (S)
+Lời giải: a) Đúng: Đếm trên hình: 5 bụng, 6 nút.
+b) Đúng: $\ell = 5\frac{\lambda}{2} \Rightarrow \lambda = 0{,}4$ m.
+c) Đúng: $v = \lambda f = 0{,}4.100 = 40$ m/s.
+d) Sai: $T = 0{,}01$ s; dây duỗi thẳng sau mỗi $\frac{T}{2} = 0{,}005$ s.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một con lắc lò xo có k = 200 N/m dao động điều hòa với cơ năng 0,25 J. Khi vật ở li độ 3 cm, động năng của vật là bao nhiêu jun?
+Đáp án: 0,16
+Lời giải: $W_{đ} = W - \frac{1}{2}kx^{2} = 0{,}25 - 0{,}09 = 0{,}16$ J.
+
+Câu 2. Một con lắc lò xo đang dao động tắt dần, sau mỗi chu kì dao động, biên độ của nó giảm đi 2%. Sau bao nhiêu dao động thì cơ năng của con lắc giảm 30%? (làm tròn đến hàng đơn vị)
+Đáp án: 9
+Lời giải: $0{,}98^{2n} = 0{,}7 \Rightarrow n \approx 8{,}8$.
+
+Câu 3. Một sóng cơ truyền dọc theo trục Ox với tốc độ 36 m/s, tần số 6 Hz. Độ lệch pha giữa hai điểm trên cùng phương truyền sóng cách nhau 4 m là bao nhiêu rad (làm tròn đến chữ số thập phân thứ hai)?
+Đáp án: 4,19
+Lời giải: $\lambda = \frac{36}{6} = 6$ m; $\Delta\varphi = \frac{2\pi d}{\lambda} = \frac{2\pi.4}{6} \approx 4{,}19$ rad.
+
+Câu 4. Một ánh sáng đơn sắc có bước sóng trong chân không là 600 nm. Khi truyền vào nước có chiết suất $\frac{4}{3}$ thì bước sóng của ánh sáng này là bao nhiêu nm?
+Đáp án: 450
+Lời giải: Tần số không đổi, $\lambda\prime = \frac{\lambda}{n} = \frac{600}{4/3} = 450$ nm.
+
+Câu 5. Trong thí nghiệm giao thoa sóng nước, hai nguồn kết hợp dao động cùng pha đặt tại A và B cách nhau 16 cm. Sóng truyền trên mặt nước với bước sóng 3 cm. Trên đoạn AB có bao nhiêu điểm dao động với biên độ cực đại?
+Đáp án: 11
+Lời giải: $- 16 < 3k < 16 \Rightarrow - 5{,}33 < k < 5{,}33 \Rightarrow k = - 5,...,5$: 11 điểm.
+
+Câu 6. Trong thí nghiệm sóng dừng trên một sợi dây đàn hồi dài 1,2 m với hai đầu cố định, ngoài hai đầu dây còn có hai điểm khác trên dây không dao động. Khoảng thời gian giữa hai lần liên tiếp sợi dây duỗi thẳng là 0,05 s. Tốc độ truyền sóng trên dây là bao nhiêu m/s?
+Đáp án: 8
+Lời giải: 4 nút $\Rightarrow$ 3 bó: $\lambda = \frac{2.1{,}2}{3} = 0{,}8$ m; $\frac{T}{2} = 0{,}05 \Rightarrow T = 0{,}1$ s; $v = \frac{\lambda}{T} = 8$ m/s.
