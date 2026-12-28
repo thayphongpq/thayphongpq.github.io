@@ -2168,6 +2168,31 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Hai xe đẩy nhau qua lò xo – hai cảm biến lực (mô phỏng của Góc Lý Tin)",
+          "en": "Two carts pushed apart by a spring – two force sensors (Góc Lý Tin simulation)"
+         },
+         "url": "../mo-phong/vl10-dinh-luat-3.html",
+         "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+         "kiem": "28/12/2026: mở thử trên trang; lực lớn nhất 20 N ở cả hai cảm biến, m₁v₁ = m₂v₂",
+         "ds": [
+          {
+           "vi": "Chọn hai xe 0,50 kg và 1,00 kg. Dự đoán: lực nào lớn hơn?",
+           "en": "Choose carts of 0.50 kg and 1.00 kg. Predict: which force is larger?"
+          },
+          {
+           "vi": "Bấm Tháo chốt, xem hai mũi tên lực và đồ thị của hai cảm biến.",
+           "en": "Press Release and watch the two force arrows and both sensor graphs."
+          },
+          {
+           "vi": "Kết luận: F₁₂ = −F₂₁ ở mọi lúc; xe nhẹ hơn chạy nhanh hơn vì a = F/m.",
+           "en": "Conclude: F₁₂ = −F₂₁ at every instant; the lighter cart moves faster because a = F/m."
+          }
+         ]
+        }
        }
       ],
       [

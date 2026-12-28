@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Hiệu suất – động cơ điện nâng vật | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đo hiệu suất của động cơ điện nâng vật lên 80 cm: đọc vôn kế, ampe kế, đồng hồ; tính công có ích mgh, điện năng tiêu thụ UIt và hiệu suất H (Vật lí 10, Bài 27). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Hiệu suất – động cơ điện nâng vật</span><span class="en">Efficiency – an electric motor lifting a load</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 27: Hiệu suất</span><span class="en dong">Physics 10 – Lesson 27: Efficiency</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop"><canvas id="cv" width="640" height="400" aria-label="Động cơ điện kéo vật lên cao 80 cm qua ròng rọc; vôn kế, ampe kế và đồng hồ đo thời gian"></canvas></div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="m"><span class="vi">Khối lượng vật</span><span class="en">Mass of the load</span></label>
+        <select id="m"><option value="0.1">0,10 kg</option><option value="0.2" selected>0,20 kg</option><option value="0.3">0,30 kg</option><option value="0.4">0,40 kg</option><option value="0.5">0,50 kg</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="bat"><span class="vi">Bật động cơ</span><span class="en">Start motor</span></button>
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+        </div>
+        <p class="ket-qua" id="trang-thai"></p>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon"><table>
+          <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>m (kg)</th><th>U (V)</th><th>I (A)</th><th>t (s)</th><th>A<sub>ci</sub> = mgh (J)</th><th>A<sub>tp</sub> = UIt (J)</th><th>H (%)</th></tr></thead>
+          <tbody id="bang"></tbody></table></div>
+        <div class="ket-qua" id="kq"></div>
+        <div class="hang-nut"><button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Tính hiệu suất H = A<sub>ci</sub>/A<sub>tp</sub> của một động cơ điện nâng vật, nhận ra phần năng lượng hao phí (nhiệt, ma sát).</span><span class="en dong">Work out the efficiency H = A<sub>useful</sub>/A<sub>total</sub> of an electric motor lifting a load and identify the wasted energy (heat, friction).</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol><li><span class="vi">Chọn khối lượng vật, bấm Bật động cơ. Động cơ kéo vật lên vạch 80 cm rồi tự ngắt.</span><span class="en dong">Choose a mass and press Start motor. The motor lifts the load to the 80 cm mark and stops.</span></li><li><span class="vi">Đọc U, I, t rồi bấm Ghi số đo. Tính A<sub>ci</sub>, A<sub>tp</sub>, H và đối chiếu với bảng.</span><span class="en dong">Read U, I and t, then press Record reading. Work out A<sub>useful</sub>, A<sub>total</sub> and H and check against the table.</span></li><li><span class="vi">Làm lại với các khối lượng khác. Hiệu suất thay đổi thế nào?</span><span class="en dong">Repeat with other masses. How does the efficiency change?</span></li></ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol><li><span class="vi">Năng lượng hao phí đã chuyển thành dạng nào?</span><span class="en dong">What has the wasted energy turned into?</span></li><li><span class="vi">Vì sao H luôn nhỏ hơn 100%?</span><span class="en dong">Why is H always less than 100%?</span></li><li><span class="vi">Động cơ chạy non tải (vật nhẹ) có hiệu suất cao hay thấp? Liên hệ: vì sao không nên dùng máy công suất quá lớn cho việc nhẹ?</span><span class="en dong">Does the motor run more or less efficiently with a light load? Link: why should a very powerful machine not be used for a light job?</span></li></ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. U = 6,0 V, g = 9,78 m/s², vật được nâng đều 80 cm; động cơ hao phí cố định 0,40 W do ma sát cộng 15% do nhiệt trên cuộn dây, vật nặng hơn thì kéo chậm hơn. Ampe kế, đồng hồ có sai số ngẫu nhiên nhỏ. Số liệu là của mô hình, chỉ để so sánh.</span><span class="en dong">Simulation written for Góc Lý - Tin. U = 6.0 V, g = 9.78 m/s², the load is lifted steadily by 80 cm; the motor loses a fixed 0.40 W to friction plus 15% as heat in the coil, and heavier loads are lifted more slowly. The ammeter and timer carry small random errors. The numbers come from a model and are only for comparison.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-hieu-suat.js?v=1"></script>
+</body>
+</html>

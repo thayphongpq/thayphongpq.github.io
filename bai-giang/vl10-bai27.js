@@ -2376,6 +2376,31 @@ window.BAI_GIANG = {
           }
          ]
         }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
+          "vi": "Đo hiệu suất động cơ điện nâng vật (mô phỏng của Góc Lý Tin)",
+          "en": "Measuring the efficiency of an electric motor lifting a load (Góc Lý Tin simulation)"
+         },
+         "url": "../mo-phong/vl10-hieu-suat.html",
+         "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+         "kiem": "28/12/2026: mở thử trên trang; m = 0,20 kg cho H khoảng 43%, m = 0,50 kg khoảng 55%",
+         "ds": [
+          {
+           "vi": "Chọn vật 0,20 kg, bấm Bật động cơ, chờ vật lên 80 cm.",
+           "en": "Choose a 0.20 kg load, press Start motor and wait until it rises 80 cm."
+          },
+          {
+           "vi": "Ghi U, I, t; tính A_ci = mgh, A_tp = UIt, H = A_ci/A_tp.",
+           "en": "Record U, I and t; work out A_useful = mgh, A_total = UIt and H = A_useful/A_total."
+          },
+          {
+           "vi": "Làm lại với vật 0,50 kg. Hiệu suất tăng hay giảm? Phần hao phí đi đâu?",
+           "en": "Repeat with a 0.50 kg load. Does the efficiency rise or fall? Where does the wasted energy go?"
+          }
+         ]
+        }
        }
       ],
       [

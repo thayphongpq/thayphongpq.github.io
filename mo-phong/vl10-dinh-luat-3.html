@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Định luật 3 Newton – hai xe và lò xo | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thí nghiệm biểu diễn định luật 3 Newton: hai xe trên ray đẩy nhau qua lò xo, hai cảm biến lực ghi lực và phản lực theo thời gian; đổi khối lượng hai xe, so sánh vận tốc và động lượng (Vật lí 10, Bài 16). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Định luật 3 Newton – hai xe và lò xo</span><span class="en">Newton's third law – two carts and a spring</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 16: Định luật 3 Newton (thí nghiệm biểu diễn)</span><span class="en dong">Physics 10 – Lesson 16: Newton's third law (demonstration)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop"><canvas id="cv" width="640" height="300" aria-label="Hai xe trên ray, giữa hai xe là lò xo bị nén, đầu mỗi xe có cảm biến lực"></canvas></div>
+      <div class="hop">
+        <h2><span class="vi">Số chỉ hai cảm biến lực theo thời gian</span><span class="en">Both force-sensor readings against time</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị lực của hai cảm biến theo thời gian"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="m1"><span class="vi">Khối lượng xe 1</span><span class="en">Mass of cart 1</span></label>
+        <select id="m1"><option value="0.5" selected>0,50 kg</option><option value="1">1,00 kg</option><option value="1.5">1,50 kg</option></select>
+        <label for="m2"><span class="vi">Khối lượng xe 2</span><span class="en">Mass of cart 2</span></label>
+        <select id="m2"><option value="0.5">0,50 kg</option><option value="1" selected>1,00 kg</option><option value="1.5">1,50 kg</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Tháo chốt</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+        </div>
+        <p class="ket-qua" id="trang-thai"></p>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng kết quả</span><span class="en">Results</span></h2>
+        <div class="bang-cuon"><table>
+          <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>m₁ (kg)</th><th>m₂ (kg)</th><th>F<sub>max</sub> (N)</th><th>v₁ (m/s)</th><th>v₂ (m/s)</th><th>m₁v₁</th><th>m₂v₂</th></tr></thead>
+          <tbody id="bang"></tbody></table></div>
+        <div class="hang-nut"><button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy rằng hai vật tương tác thì lực và phản lực luôn cùng độ lớn, ngược chiều, xuất hiện và mất đi cùng lúc, đặt vào hai vật khác nhau – kể cả khi hai vật có khối lượng khác nhau.</span><span class="en dong">See that when two objects interact, the action and reaction forces are always equal in size, opposite in direction, start and stop together and act on different objects – even when the masses differ.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol><li><span class="vi">Chọn hai xe cùng khối lượng, bấm Tháo chốt. Quan sát hai mũi tên lực và đồ thị.</span><span class="en dong">Choose two carts of equal mass and press Release. Watch the two force arrows and the graph.</span></li><li><span class="vi">Dự đoán trước: nếu xe 2 nặng gấp đôi xe 1 thì lực nào lớn hơn? Xe nào chạy nhanh hơn? Làm thử để kiểm tra.</span><span class="en dong">Predict first: if cart 2 is twice as heavy as cart 1, which force is larger? Which cart moves faster? Try it to check.</span></li><li><span class="vi">So sánh m₁v₁ và m₂v₂ trong bảng.</span><span class="en dong">Compare m₁v₁ and m₂v₂ in the table.</span></li></ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol><li><span class="vi">Hai lực F₁₂ và F₂₁ có cân bằng nhau không? Vì sao?</span><span class="en dong">Do F₁₂ and F₂₁ balance each other? Why or why not?</span></li><li><span class="vi">Vì sao hai xe khối lượng khác nhau lại có tốc độ khác nhau dù chịu lực bằng nhau?</span><span class="en dong">Why do carts of different mass move off at different speeds even though the forces are equal?</span></li><li><span class="vi">Nêu một ví dụ đời sống về lực và phản lực (đi bộ, chèo thuyền, bắn súng…).</span><span class="en dong">Give an everyday example of action and reaction (walking, rowing, firing a gun…).</span></li></ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Lò xo độ cứng 400 N/m, bị nén 5 cm, không gắn chặt vào xe; bỏ qua ma sát và khối lượng lò xo. 0,15 s đầu chạy chậm 20 lần để thấy rõ lực. Vận tốc đo có sai số ngẫu nhiên khoảng 0,003 m/s.</span><span class="en dong">Simulation written for Góc Lý - Tin. Spring constant 400 N/m, compressed by 5 cm, not fixed to the carts; friction and the spring's mass are ignored. The first 0.15 s runs 20 times slower so the forces can be seen. Measured speeds carry a random error of about 0.003 m/s.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-dinh-luat-3.js?v=1"></script>
+</body>
+</html>
