@@ -2,8 +2,8 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const cv = $("cv"), O = [320, 200], du = [];
-  let ctx = MP.ve(cv, 640, 400);
+  const cv = $("cv"), O = [320, 240], du = [];
+  let ctx = MP.ve(cv, 640, 480);
   const F1 = function () { return +$("F1").value; }, F2 = function () { return +$("F2").value; }, al = function () { return +$("al").value * Math.PI / 180; };
   function hop() {
     const a = al(), fx = F1() + F2() * Math.cos(a), fy = F2() * Math.sin(a);
@@ -33,28 +33,28 @@
     c.fillStyle = mau; c.fillRect(kim - 1.2, -11, 2.4, 13);                                       // kim chỉ
     c.strokeStyle = "#8a6d3b"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-14, 0); c.lineTo(0, 0); c.stroke(); // móc
     c.restore();
-    c.save(); const tx = O[0] + (R + 40) * Math.cos(g), ty = O[1] + (R + 40) * Math.sin(g) + (Math.sin(g) > .3 ? 26 : -24);
+    c.save(); const tx = O[0] + (R + 44) * Math.cos(g) - 26 * Math.sin(g), ty = O[1] + (R + 44) * Math.sin(g) + 26 * Math.cos(g);
     c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.textBaseline = "middle";
     const chu = nhan + " = " + MP.so(F, 1) + " N", w = c.measureText(chu).width + 14;
     c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(tx - w / 2, ty - 11, w, 22, 11); c.fill();
     c.strokeStyle = mau; c.lineWidth = 1.5; c.stroke(); c.fillStyle = mau; c.fillText(chu, tx, ty + 1); c.restore();
   }
   function ve() {
-    const c = ctx, a = al(), h = hop(), R = 150;
-    MP.nen(c, 640, 400);
+    const c = ctx, a = al(), h = hop(), R = 122;
+    MP.nen(c, 640, 480);
     // bảng thép từ tính có vạch chia góc quanh vòng nhẫn
-    const b = c.createLinearGradient(0, 20, 0, 380); b.addColorStop(0, "#e9edf1"); b.addColorStop(1, "#cdd5dd");
-    MP.bong(c); c.fillStyle = b; c.beginPath(); c.roundRect(20, 14, 600, 372, 14); c.fill(); MP.bong(c, 0);
+    const b = c.createLinearGradient(0, 20, 0, 460); b.addColorStop(0, "#e9edf1"); b.addColorStop(1, "#cdd5dd");
+    MP.bong(c); c.fillStyle = b; c.beginPath(); c.roundRect(20, 14, 600, 452, 14); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#aeb9c4"; c.lineWidth = 1; c.stroke();
-    c.strokeStyle = "rgba(60,80,100,.35)"; c.beginPath(); c.arc(O[0], O[1], 120, 0, 7); c.stroke();
+    c.strokeStyle = "rgba(60,80,100,.35)"; c.beginPath(); c.arc(O[0], O[1], 104, 0, 7); c.stroke();
     for (let d = 0; d < 360; d += 10) {
-      const t = -d * Math.PI / 180, r1 = d % 30 ? 114 : 108;
-      c.beginPath(); c.moveTo(O[0] + r1 * Math.cos(t), O[1] + r1 * Math.sin(t)); c.lineTo(O[0] + 120 * Math.cos(t), O[1] + 120 * Math.sin(t)); c.stroke();
+      const t = -d * Math.PI / 180, r1 = d % 30 ? 99 : 93;
+      c.beginPath(); c.moveTo(O[0] + r1 * Math.cos(t), O[1] + r1 * Math.sin(t)); c.lineTo(O[0] + 104 * Math.cos(t), O[1] + 104 * Math.sin(t)); c.stroke();
     }
     c.fillStyle = "rgba(60,80,100,.55)"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.textBaseline = "middle";
-    for (let d = 0; d < 360; d += 30) { const t = -d * Math.PI / 180; c.fillText(d + "°", O[0] + 98 * Math.cos(t), O[1] + 98 * Math.sin(t)); }
+    for (let d = 0; d < 360; d += 30) { const t = -d * Math.PI / 180; c.fillText(d + "°", O[0] + 82 * Math.cos(t), O[1] + 82 * Math.sin(t)); }
     // tỉ lệ tự chọn để mũi tên dài nhất vừa trong vòng chia độ
-    const K = Math.min(26, 112 / Math.max(F1(), F2(), h.F, 0.5));
+    const K = Math.min(24, 96 / Math.max(F1(), F2(), h.F, 0.5));
     const g1 = 0, g2 = -a, g3 = Math.atan2(h.fy, -h.fx);
     // dây từ vòng nhẫn tới lực kế
     c.strokeStyle = "#6b5a3e"; c.lineWidth = 1.6;
@@ -76,8 +76,9 @@
     }
     // vòng nhẫn
     c.strokeStyle = "#3b434c"; c.lineWidth = 3; c.beginPath(); c.arc(O[0], O[1], 7, 0, 7); c.stroke(); c.lineWidth = 1;
-    c.textAlign = "left"; c.textBaseline = "alphabetic"; c.font = "12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#4b5866";
-    c.fillText(MP.t("Tỉ lệ: 1 N ứng với " + MP.so(K, 1) + " px", "Scale: 1 N = " + MP.so(K, 1).replace(",", ".") + " px"), 34, 374);
+    // thước tỉ lệ: đoạn ứng với 1 N
+    c.strokeStyle = c.fillStyle = "#17283b"; c.lineWidth = 2; c.beginPath(); c.moveTo(40, 450); c.lineTo(40 + K, 450); c.moveTo(40, 445); c.lineTo(40, 455); c.moveTo(40 + K, 445); c.lineTo(40 + K, 455); c.stroke(); c.lineWidth = 1;
+    c.textAlign = "left"; c.textBaseline = "middle"; c.font = "12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("1 N", "1 N"), 48 + K, 450);
   }
   function soLieu() {
     const h = hop();
@@ -106,6 +107,6 @@
     });
   }
   MP.khiDoiNgu(function () { ve(); soLieu(); bang(); });
-  window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 400); ve(); });
+  window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 480); ve(); });
   $("hbh").checked = true; nhan(); bang();
 })();
