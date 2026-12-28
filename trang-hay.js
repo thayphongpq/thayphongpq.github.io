@@ -1,5 +1,5 @@
 /* ---------- TRANG WEB HAY (tab "Trang web hay" trên menu) ----------
-   Các trang học tương tác miễn phí, đã mở kiểm tra trước khi đưa lên (19/12/2026).
+   Các trang học tương tác miễn phí, đã mở kiểm tra trước khi đưa lên (19/12/2026; rà lại cả 11 trang và thêm 4 trang ngày 28/12/2026).
    Mỗi dòng: nhom, ten, mon ("Vật lý" | "Tin học" | "STEM"), moTa (tiếng Việt), moTaEn (tiếng Anh),
    ghiChu (yêu cầu máy, ngôn ngữ), link (https), nguon (thầy gửi qua reel hay em tìm).
    Thêm trang mới: chép một dòng, sửa nội dung, giữ dấu phẩy giữa các dòng. */
@@ -47,5 +47,21 @@ const TRANG_HAY = [
   { nhom: "Thí nghiệm thật", ten: "Institute of Physics – Explore physics", mon: "Vật lý",
     moTa: "Viện Vật lí Anh: video ngắn và hướng dẫn tự làm thí nghiệm ở nhà.",
     moTaEn: "Short videos and try-at-home experiments from the UK Institute of Physics.",
-    ghiChu: "Miễn phí · tiếng Anh", link: "https://www.iop.org/explore-physics" }
+    ghiChu: "Miễn phí · tiếng Anh", link: "https://www.iop.org/explore-physics" },
+  { nhom: "Mô phỏng Vật lí tương tác", ten: "PhET – mô phỏng của Đại học Colorado (tiếng Việt)", mon: "Vật lý",
+    moTa: "Hơn 100 mô phỏng Vật lí, Hoá, Toán chạy ngay trên trình duyệt, nhiều bài đã dịch sang tiếng Việt: chuyển động, lực, sóng, mạch điện, khí, hạt nhân.",
+    moTaEn: "Over 100 browser simulations in physics, chemistry and maths from the University of Colorado, many translated into Vietnamese.",
+    ghiChu: "Miễn phí · có tiếng Việt", link: "https://phet.colorado.edu/vi/" },
+  { nhom: "Mô phỏng Vật lí tương tác", ten: "Walter Fendt – Apps on Physics", mon: "Vật lý",
+    moTa: "57 ứng dụng gọn nhẹ: cơ học, dao động và sóng, điện từ, quang học, nhiệt, hạt nhân; mỗi ứng dụng có giải thích ngắn, chạy tốt trên máy chiếu và máy yếu.",
+    moTaEn: "57 lightweight apps on mechanics, waves, electromagnetism, optics, heat and nuclear physics, each with a short explanation.",
+    ghiChu: "Miễn phí · tiếng Anh", link: "https://walter-fendt.de/html5/phen/index.html" },
+  { nhom: "Mô phỏng Vật lí tương tác", ten: "oPhysics – Interactive Physics Simulations", mon: "Vật lý",
+    moTa: "Mô phỏng chia theo chủ đề: động học, lực, bảo toàn, sóng, ánh sáng, điện từ, chất lưu, vật lí hiện đại; hợp để giao học sinh tự khám phá ở nhà.",
+    moTaEn: "Simulations by topic: kinematics, forces, conservation, waves, light, E&M, fluids and modern physics.",
+    ghiChu: "Miễn phí cho giáo dục · tiếng Anh", link: "https://ophysics.com/" },
+  { nhom: "Điện tử và vi điều khiển (3D)", ten: "Falstad – Circuit Simulator", mon: "Vật lý",
+    moTa: "Lắp mạch điện trên sơ đồ và xem dòng điện chạy thành hình động: điện trở, tụ điện, cuộn cảm, điốt, transistor, mạch xoay chiều; hợp với Lí 11 chương Dòng điện và Lí 12 chương Từ trường.",
+    moTaEn: "Draw a circuit and watch the current flow as an animation: resistors, capacitors, inductors, diodes, transistors and AC circuits.",
+    ghiChu: "Miễn phí · tiếng Anh", link: "https://falstad.com/circuit/" }
 ];
