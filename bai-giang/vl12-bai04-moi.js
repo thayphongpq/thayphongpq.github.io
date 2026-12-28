@@ -1318,6 +1318,35 @@ window.BAI_GIANG = {
        }
       ]
      }
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Thực hành đo nhiệt dung riêng của nước bằng nhiệt lượng kế và oát kế (mô phỏng của Góc Lý Tin)",
+       "en": "Practical: measuring the specific heat capacity of water with a calorimeter and joulemeter (Góc Lý Tin simulation)"
+      },
+      "url": "../mo-phong/vl12-nhiet-luong-ke.html",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+      "kiem": "28/12/2026: mở thử trên trang; m = 200 g, P = 30 W cho c ≈ 4360 J/(kg.K), lớn hơn 4180 vì bình nhiệt lượng kế nhận nhiệt",
+      "ds": [
+       {
+        "vi": "Chọn Bài 4, nước 200 g, P = 30 W. Bấm Ghi số đo (τ = 0) rồi Bật nguồn.",
+        "en": "Choose Lesson 4, 200 g of water, P = 30 W. Press Record reading (τ = 0), then Switch on."
+       },
+       {
+        "vi": "Cứ khoảng 1 phút ghi τ, t, Q; ghi ít nhất 6 lần.",
+        "en": "Record τ, t and Q about once a minute, at least 6 times."
+       },
+       {
+        "vi": "Đồ thị t theo Q là đường thẳng, hệ số góc bằng 1/(m.c). Tính c.",
+        "en": "The graph of t against Q is a straight line with gradient 1/(m.c). Work out c."
+       },
+       {
+        "vi": "So sánh với 4180 J/(kg.K): vì sao kết quả lớn hơn một chút?",
+        "en": "Compare with 4180 J/(kg.K): why is the result slightly larger?"
+       }
+      ]
+     }
     }
    ],
    "giang": [

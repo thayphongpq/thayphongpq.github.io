@@ -1309,6 +1309,35 @@ window.BAI_GIANG = {
        }
       ]
      }
+    },
+    {
+     "thiNghiem": {
+      "ten": {
+       "vi": "Giao thoa ánh sáng – thí nghiệm Young, đo bước sóng laser (mô phỏng của Góc Lý Tin)",
+       "en": "Light interference – Young's experiment, measuring a laser's wavelength (Góc Lý Tin simulation)"
+      },
+      "url": "../mo-phong/vl11-khe-young.html",
+      "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+      "kiem": "28/12/2026: mở thử trên trang; laser đỏ, a = 0,20 mm, D = 1,20 m cho i = 3,90 mm, λ = 650 nm",
+      "ds": [
+       {
+        "vi": "Chọn laser đỏ, a = 0,20 mm, D = 1,20 m. Quan sát vân sáng, vân tối xen kẽ, cách đều.",
+        "en": "Choose the red laser, a = 0.20 mm, D = 1.20 m. See bright and dark fringes alternating at equal spacing."
+       },
+       {
+        "vi": "Đo khoảng cách 5 khoảng vân trên thước, bấm Ghi số đo. Đổi D, đo thêm 3 lần.",
+        "en": "Measure across 5 spacings on the ruler and press Record reading. Change D and measure 3 more times."
+       },
+       {
+        "vi": "Tính i = L/n và λ = a.i/D; so sánh với 650 nm.",
+        "en": "Work out i = L/n and λ = a.i/D; compare with 650 nm."
+       },
+       {
+        "vi": "Đổi sang laser lục: khoảng vân lớn hơn hay nhỏ hơn? Vì sao?",
+        "en": "Switch to the green laser: is the spacing wider or narrower? Why?"
+       }
+      ]
+     }
     }
    ],
    "giang": [
