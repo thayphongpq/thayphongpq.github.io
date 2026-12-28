@@ -1,0 +1,195 @@
+VẬT LÍ 12 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 19 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho: R = 8,31 J/(mol.K); k = 1,38.10⁻²³ J/K; N_A = 6,02.10²³ mol⁻¹; T (K) = t (°C) + 273.) Khi nhiệt độ của một vật tăng thì
+A. số phân tử cấu tạo nên vật tăng.
+*B. động năng chuyển động nhiệt của các phân tử cấu tạo nên vật tăng.
+C. khối lượng của mỗi phân tử tăng.
+D. thế năng tương tác giữa các phân tử luôn giảm.
+Lời giải: Nhiệt độ càng cao, các phân tử chuyển động nhiệt càng nhanh nên động năng chuyển động nhiệt của chúng tăng. **Chọn B**
+
+Câu 2. Nhận xét nào sau đây về nhiệt lượng và nội năng là đúng?
+A. Nội năng của vật chỉ thay đổi khi vật nhận nhiệt lượng.
+B. Vật có nhiệt độ cao luôn có nội năng lớn hơn vật có nhiệt độ thấp.
+C. Nhiệt lượng là một dạng năng lượng chứa sẵn trong vật.
+*D. Nhiệt lượng là số đo độ biến thiên nội năng của vật trong quá trình truyền nhiệt.
+Lời giải: Nhiệt lượng là phần nội năng vật nhận thêm hay mất bớt trong quá trình truyền nhiệt; nội năng còn phụ thuộc khối lượng, thể tích và có thể thay đổi do thực hiện công. **Chọn D**
+
+Câu 3. Người ta truyền cho khí trong xilanh nhiệt lượng 160 J. Khí nở ra, thực hiện công 40 J đẩy pit-tông đi lên. Độ biến thiên nội năng của khí là
+*A. 120 J.
+B. −120 J.
+C. −200 J.
+D. 200 J.
+Lời giải: Khí nhận nhiệt nên Q = 160 J; khí thực hiện công nên A = −40 J. Theo định luật 1: ΔU = A + Q = −40 + 160 = 120 J. **Chọn A**
+
+Câu 4. Công thức tính nhiệt lượng vật thu vào để tăng nhiệt độ (không chuyển thể) là
+A. Q = mc/ΔT.
+B. Q = Lm.
+*C. Q = mcΔT.
+D. Q = λm.
+Lời giải: Nhiệt lượng thu vào để tăng nhiệt độ: Q = mcΔT; Q = λm dùng cho nóng chảy, Q = Lm dùng cho hoá hơi. **Chọn C**
+
+Câu 5. Buổi trưa nắng, bãi cát ven biển nóng hơn nhiều so với nước biển chủ yếu vì
+A. cát không hấp thụ nhiệt.
+*B. cát có nhiệt dung riêng nhỏ hơn nước.
+C. nước biển phản xạ toàn bộ ánh sáng Mặt Trời.
+D. cát có nhiệt dung riêng lớn hơn nước.
+Lời giải: Nhận cùng nhiệt lượng, cát có nhiệt dung riêng nhỏ hơn nên nóng lên nhanh hơn nước. **Chọn B**
+
+Câu 6. Một nhóm học sinh dùng dây điện trở có công suất 45 W để đun 0,25 kg nước trong nhiệt lượng kế. Sau 560 s, nhiệt độ của nước tăng từ 25 °C lên 49 °C. Bỏ qua hao phí và nhiệt lượng nhiệt lượng kế hấp thụ. Nhiệt dung riêng của nước đo được là
+A. 2057 J/(kg.K).
+*B. 4200 J/(kg.K).
+C. 2100 J/(kg.K).
+D. 8400 J/(kg.K).
+Lời giải: Q = P.τ = 45·560 = 25200 J; c = Q/(mΔt) = 25200/(0,25·24) = 4200 J/(kg.K). **Chọn B**
+
+Câu 7. Nhiệt độ của chất khí càng cao thì các phân tử khí
+A. chuyển động càng chậm.
+B. có kích thước càng lớn.
+*C. chuyển động hỗn loạn càng nhanh.
+D. càng gần như đứng yên.
+Lời giải: Nhiệt độ càng cao thì các phân tử khí chuyển động hỗn loạn càng nhanh. **Chọn C**
+
+Câu 8. Theo mô hình động học phân tử chất khí lí tưởng, va chạm của các phân tử khí với nhau và với thành bình là
+A. va chạm mềm, các phân tử dính vào nhau.
+B. va chạm làm mất hết động năng của phân tử.
+*C. va chạm đàn hồi.
+D. va chạm làm các phân tử dừng lại.
+Lời giải: Trong mô hình khí lí tưởng, các va chạm của phân tử được coi là va chạm đàn hồi. **Chọn C**
+
+Câu 9. Theo mô hình động học phân tử, các phân tử khí
+A. chuyển động theo một hướng xác định.
+B. dao động quanh các vị trí cân bằng cố định.
+C. đứng yên ở các vị trí cố định.
+*D. chuyển động hỗn loạn không ngừng.
+Lời giải: Các phân tử khí chuyển động hỗn loạn, không ngừng. **Chọn D**
+
+Câu 10. Va chạm của các phân tử khí với thành bình gây ra
+*A. áp suất của chất khí lên thành bình.
+B. nhiệt độ của chất khí.
+C. khối lượng mol của chất khí.
+D. khối lượng của chất khí.
+Lời giải: Các phân tử khí va chạm vào thành bình, tác dụng lực lên thành bình, gây ra áp suất. **Chọn A**
+
+Câu 11. Chất khí có thể chiếm toàn bộ thể tích bình chứa vì
+A. các phân tử khí có kích thước bằng bình.
+B. lực hút giữa các phân tử khí rất mạnh.
+C. các phân tử khí đứng yên sát thành bình.
+*D. lực tương tác giữa các phân tử rất yếu và các phân tử chuyển động hỗn loạn về mọi phía.
+Lời giải: Lực tương tác yếu, các phân tử chuyển động hỗn loạn về mọi phía nên khí chiếm toàn bộ thể tích bình. **Chọn D**
+
+Câu 12. Các thông số trạng thái của một lượng khí là
+A. áp suất, khối lượng và nhiệt độ.
+*B. áp suất, thể tích và nhiệt độ tuyệt đối.
+C. thể tích, khối lượng và khối lượng riêng.
+D. áp suất, thể tích và khối lượng.
+Lời giải: Trạng thái của một lượng khí được xác định bởi ba thông số: áp suất p, thể tích V và nhiệt độ tuyệt đối T. **Chọn B**
+
+Câu 13. Quá trình biến đổi trạng thái của một lượng khí trong đó áp suất được giữ không đổi gọi là quá trình
+*A. đẳng áp.
+B. đẳng nhiệt.
+C. đẳng tích.
+D. nóng chảy.
+Lời giải: Quá trình có áp suất không đổi gọi là quá trình đẳng áp. **Chọn A**
+
+Câu 14. Trong quá trình đẳng tích của một lượng khí xác định, áp suất của khí
+*A. tỉ lệ thuận với nhiệt độ tuyệt đối.
+B. tỉ lệ nghịch với nhiệt độ tuyệt đối.
+C. tỉ lệ nghịch với thể tích.
+D. không phụ thuộc nhiệt độ.
+Lời giải: Từ pV/T = hằng số với V không đổi suy ra p/T = hằng số: p tỉ lệ thuận với T. **Chọn A**
+
+Câu 15. Theo mô hình động học phân tử, áp suất của chất khí lên thành bình là do
+A. các phân tử khí hút thành bình.
+B. các phân tử khí đứng yên nén lên thành bình.
+*C. các phân tử khí va chạm vào thành bình, tác dụng lực lên thành bình.
+D. trọng lượng của các phân tử khí.
+Lời giải: Mỗi va chạm của phân tử với thành bình tác dụng lên thành một lực; tổng hợp rất nhiều va chạm tạo ra áp suất. **Chọn C**
+
+Câu 16. Nếu tốc độ căn quân phương của các phân tử khí tăng gấp đôi trong khi mật độ phân tử không đổi thì áp suất khí
+A. tăng √2 lần.
+B. không đổi.
+C. tăng gấp đôi.
+*D. tăng gấp bốn.
+Lời giải: p = (1/3)μm⟨v²⟩: ⟨v²⟩ tăng 4 lần nên p tăng 4 lần. **Chọn D**
+
+Câu 17. Cho R = 8,31 J/(mol.K). Tốc độ căn quân phương của phân tử khí oxygen (O₂) ở nhiệt độ 127 °C xấp xỉ bằng
+A. 315 m/s.
+B. 456 m/s.
+C. 18 m/s.
+*D. 558 m/s.
+Lời giải: T = 400 K; M = 0,032 kg/mol. √⟨v²⟩ = √(3RT/M) = √(3·8,31·400/0,032) ≈ 558 m/s. **Chọn D**
+
+Câu 18. Cho k = 1,38.10⁻²³ J/K. Một lượng khí lí tưởng có áp suất 2,0.10⁵ Pa ở nhiệt độ 77 °C. Mật độ phân tử của khí xấp xỉ bằng
+*A. 4,14.10²⁵ m⁻³.
+B. 6,21.10²⁵ m⁻³.
+C. 1,88.10²⁶ m⁻³.
+D. 2,76.10²⁵ m⁻³.
+Lời giải: p = μkT ⇒ μ = p/(kT) = 2,0.10⁵/(1,38.10⁻²³·350) ≈ 4,14.10²⁵ m⁻³. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Thả 0,2 kg nước đá ở 0 °C vào 1 kg nước ở 30 °C. Nước đá tan hết. Biết nhiệt dung riêng của nước là 4200 J/(kg.K), nhiệt nóng chảy riêng của nước đá là 3,34.10⁵ J/kg; bỏ qua sự trao đổi nhiệt với bình và môi trường.
+a) Nước đá toả nhiệt, còn lượng nước ban đầu thu nhiệt. (S)
+b) Nhiệt lượng cần để làm nóng chảy hoàn toàn khối nước đá là 66,8 kJ. (Đ)
+c) Trong khi nước đá đang tan, nhiệt độ của phần nước đá chưa tan tăng dần. (S)
+d) Nhiệt độ của hỗn hợp khi cân bằng nhiệt xấp xỉ 11,7 °C. (Đ)
+Lời giải: a) Sai: Nước đá ở 0 °C thấp hơn nên thu nhiệt; nước ở nhiệt độ cao toả nhiệt.
+b) Đúng: Q = λm₁ = 3,34.10⁵·0,2 = 66800 J = 66,8 kJ.
+c) Sai: Trong quá trình nóng chảy nhiệt độ của nước đá không đổi (0 °C).
+d) Đúng: m₂c(t − t_cb) = λm₁ + m₁c(t_cb − 0) ⇒ t_cb = (m₂ct − λm₁)/((m₁ + m₂)c) = (126000 − 66800)/5040 ≈ 11,7 °C.
+
+Câu 2. Một bọt khí có thể tích 3 mm³ ở đáy một hồ nước sâu 10 m nổi lên mặt nước. Coi nhiệt độ của nước không đổi, lượng khí trong bọt không đổi. Biết áp suất khí quyển là 1,0.10⁵ Pa, khối lượng riêng của nước là 1000 kg/m³, g = 10 m/s².
+a) Lượng khí trong bọt biến đổi theo quá trình đẳng tích. (S)
+b) Khi bọt khí nổi lên, áp suất khí trong bọt giảm nên thể tích bọt tăng. (Đ)
+c) Áp suất của khí trong bọt khi ở đáy hồ là 2,0.10⁵ Pa. (Đ)
+d) Thể tích của bọt khí khi lên đến mặt nước là 1,5 mm³. (S)
+Lời giải: a) Sai: Thể tích bọt thay đổi; nhiệt độ không đổi nên đây là quá trình đẳng nhiệt.
+b) Đúng: Càng lên cao áp suất nước càng nhỏ; theo định luật Boyle thể tích bọt tăng.
+c) Đúng: p₁ = p₀ + ρgh = 1,0.10⁵ + 1000·10·10 = 2,0.10⁵ Pa.
+d) Sai: p₁V₁ = p₀V₂ ⇒ V₂ = 6 mm³.
+
+Câu 3. Một quả bóng bay chứa 5 lít khí ở 27 °C được đưa ra ngoài trời có nhiệt độ −18 °C. Coi áp suất khí trong bóng không đổi và bóng không bị rò khí.
+a) Quá trình biến đổi trạng thái của khí trong bóng là quá trình đẳng áp. (Đ)
+b) Khi nhiệt độ giảm thì thể tích quả bóng tăng. (S)
+c) Thể tích của quả bóng ở ngoài trời xấp xỉ 5,88 lít. (S)
+d) Thể tích quả bóng giảm 15% so với ban đầu. (Đ)
+Lời giải: a) Đúng: Áp suất khí không đổi nên quá trình là đẳng áp.
+b) Sai: V tỉ lệ thuận với T nên T giảm thì V giảm.
+c) Sai: V₂ = V₁T₂/T₁ = 5·255/300 ≈ 4,25 lít.
+d) Đúng: (V₁ − V₂)/V₁ = (T₁ − T₂)/T₁ = 45/300 ≈ 15%.
+
+Câu 4. Một lượng khí lí tưởng xác định ở trạng thái 1 có áp suất 2 atm, thể tích 5 lít, nhiệt độ 7 °C. Ở trạng thái 2, khí có áp suất 3 atm và thể tích 4 lít.
+a) Vì lượng khí xác định nên p₁V₁/T₁ = p₂V₂/T₂. (Đ)
+b) Khi áp suất và thể tích của một lượng khí xác định đều tăng thì nhiệt độ tuyệt đối của khí tăng. (Đ)
+c) Nhiệt độ tuyệt đối của khí ở trạng thái 2 là 336 K. (Đ)
+d) Nhiệt độ của khí ở trạng thái 2 là 8,4 °C. (S)
+Lời giải: a) Đúng: Phương trình trạng thái: pV/T = hằng số.
+b) Đúng: T = pV/hằng số nên p, V đều tăng thì T tăng.
+c) Đúng: T₂ = T₁p₂V₂/(p₁V₁) = 280·3·4/(2·5) = 336 K.
+d) Sai: Phải tính theo nhiệt độ tuyệt đối: T₂ = 336 K ⇒ t₂ = 63 °C.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một lượng khí trong xilanh có thể tích 7,5 lít ở áp suất 120 kPa. Nén đẳng nhiệt lượng khí này đến thể tích 2,5 lít. Áp suất của khí khi đó là bao nhiêu kPa?
+Đáp án: 360
+Lời giải: Định luật Boyle: p₁V₁ = p₂V₂ ⇒ p₂ = p₁V₁/V₂ = 120·7,5/2,5 = 360 kPa.
+
+Câu 2. Một xilanh đặt thẳng đứng, pit-tông nhẹ có tiết diện 15 cm² chuyển động không ma sát, giam 0,9 lít khí ở 27 °C. Nung nóng khí đến 127 °C, áp suất khí không đổi. Pit-tông dịch chuyển được một đoạn bao nhiêu cm?
+Đáp án: 20
+Lời giải: V₂ = V₁T₂/T₁ = 900·400/300 = 1200 cm³ ⇒ ΔV = 300 cm³. Độ dịch chuyển của pit-tông: h = ΔV/S = 300/15 = 20 cm.
+
+Câu 3. Ở nhiệt độ 0 °C và áp suất 1,013.10⁵ Pa, 2 mol khí lí tưởng chiếm thể tích bao nhiêu lít? Lấy R = 8,31 J/(mol.K). (Làm tròn kết quả đến chữ số hàng phần mười.)
+Đáp án: 44,8
+Lời giải: V = nRT/p = 2·8,31·273/(1,013.10⁵) ≈ 0,0448 m³ ≈ 44,8 lít.
+
+Câu 4. Một bình kín chứa khí ở áp suất 1,8.10⁵ Pa và nhiệt độ 7 °C. Nung nóng bình đến 77 °C; coi thể tích bình không đổi. Áp suất khí trong bình khi đó là x.10⁵ Pa. Giá trị của x là bao nhiêu?
+Đáp án: 2,25
+Lời giải: Quá trình đẳng tích: p₂ = p₁T₂/T₁ = 1,8·350/280 ≈ 2,25 (10⁵ Pa).
+
+Câu 5. Cho k = 1,38.10⁻²³ J/K. Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở 37 °C là x.10⁻²¹ J. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm.)
+Đáp án: 6,42
+Lời giải: T = 310 K; ⟨Eđ⟩ = (3/2)kT = 1,5·1,38.10⁻²³·310 ≈ 6,42.10⁻²¹ J.
+
+Câu 6. Một bình có dung tích 4 lít chứa khí lí tưởng ở áp suất 2,5.10⁵ Pa và nhiệt độ 37 °C. Cho k = 1,38.10⁻²³ J/K. Số phân tử khí trong bình là x.10²³. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm.)
+Đáp án: 2,34
+Lời giải: p = μkT = (N/V)kT ⇒ N = pV/(kT) = 2,5.10⁵·4.10⁻³/(1,38.10⁻²³·310) ≈ 2,34.10²³.

@@ -1,0 +1,195 @@
+VẬT LÍ 12 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 17 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho: R = 8,31 J/(mol.K); k = 1,38.10⁻²³ J/K; N_A = 6,02.10²³ mol⁻¹; T (K) = t (°C) + 273.) Trong biểu thức ΔU = A + Q, quy ước A > 0 khi
+A. vật truyền nhiệt lượng cho vật khác.
+B. vật thực hiện công lên các vật khác.
+C. vật nhận nhiệt lượng.
+*D. vật nhận công từ các vật khác.
+Lời giải: Theo quy ước dấu: A > 0 khi vật nhận công, A < 0 khi vật thực hiện công. **Chọn D**
+
+Câu 2. Nén đẳng nhiệt một lượng khí lí tưởng (nội năng của khí không đổi), khí nhận công A > 0. Khi đó
+A. nội năng của khí tăng một lượng A.
+B. nhiệt độ của khí tăng.
+C. khí nhận thêm một nhiệt lượng bằng A.
+*D. khí truyền ra ngoài một nhiệt lượng có độ lớn bằng A.
+Lời giải: ΔU = 0 nên Q = −A < 0: khí truyền ra ngoài nhiệt lượng có độ lớn bằng công mà khí nhận được. **Chọn D**
+
+Câu 3. Người ta truyền cho khí trong xilanh nhiệt lượng 220 J. Khí nở ra, thực hiện công 90 J đẩy pit-tông đi lên. Độ biến thiên nội năng của khí là
+A. −310 J.
+*B. 130 J.
+C. 310 J.
+D. −130 J.
+Lời giải: Khí nhận nhiệt nên Q = 220 J; khí thực hiện công nên A = −90 J. Theo định luật 1: ΔU = A + Q = −90 + 220 = 130 J. **Chọn B**
+
+Câu 4. Nhiệt dung riêng là đại lượng đặc trưng cho
+A. nhiệt độ của vật.
+*B. chất cấu tạo nên vật.
+C. hình dạng của vật.
+D. khối lượng của vật.
+Lời giải: Mỗi chất có một nhiệt dung riêng xác định; đó là đại lượng đặc trưng cho chất cấu tạo nên vật. **Chọn B**
+
+Câu 5. Trong thí nghiệm đo nhiệt dung riêng của nước, cần khuấy nhẹ nước liên tục để
+A. giảm công suất của dây điện trở.
+*B. nhiệt độ nước trong bình đồng đều, số đo của nhiệt kế chính xác hơn.
+C. tăng khối lượng nước trong bình.
+D. nước bay hơi nhanh hơn.
+Lời giải: Khuấy đều giúp nhiệt độ các phần nước như nhau, nhiệt kế đo đúng nhiệt độ chung của nước. **Chọn B**
+
+Câu 6. Một nhóm học sinh dùng dây điện trở có công suất 40 W để đun 0,3 kg một chất lỏng trong nhiệt lượng kế. Sau 330 s, nhiệt độ của chất lỏng tăng từ 25 °C lên 45 °C. Bỏ qua hao phí và nhiệt lượng nhiệt lượng kế hấp thụ. Nhiệt dung riêng của chất lỏng đo được là
+*A. 2200 J/(kg.K).
+B. 4400 J/(kg.K).
+C. 978 J/(kg.K).
+D. 1100 J/(kg.K).
+Lời giải: Q = P.τ = 40·330 = 13200 J; c = Q/(mΔt) = 13200/(0,3·20) = 2200 J/(kg.K). **Chọn A**
+
+Câu 7. Đặc điểm nào sau đây không phải của khí lí tưởng?
+A. Các phân tử được coi là chất điểm.
+B. Các phân tử chỉ tương tác khi va chạm.
+C. Các phân tử chuyển động hỗn loạn không ngừng.
+*D. Các phân tử hút nhau rất mạnh khi ở xa nhau.
+Lời giải: Trong khí lí tưởng, các phân tử không tương tác khi không va chạm; vì vậy phát biểu "hút nhau rất mạnh khi ở xa nhau" sai. **Chọn D**
+
+Câu 8. Chất khí không có hình dạng và thể tích riêng vì
+A. các phân tử khí có kích thước rất lớn.
+B. các phân tử khí đứng yên.
+C. các phân tử khí liên kết chặt chẽ với nhau.
+*D. các phân tử khí chuyển động hỗn loạn về mọi phía và tương tác giữa chúng rất yếu.
+Lời giải: Lực tương tác yếu nên các phân tử khí chuyển động tự do về mọi phía, chiếm toàn bộ bình chứa. **Chọn D**
+
+Câu 9. Giữa hai lần va chạm liên tiếp, phân tử khí lí tưởng chuyển động
+A. tròn đều.
+*B. thẳng đều.
+C. thẳng nhanh dần đều.
+D. dao động điều hoà.
+Lời giải: Giữa hai va chạm, phân tử khí lí tưởng không chịu lực tương tác nên chuyển động thẳng đều. **Chọn B**
+
+Câu 10. Khí lí tưởng là chất khí trong đó các phân tử
+A. đứng yên và không va chạm với thành bình.
+B. có kích thước lớn và luôn hút nhau mạnh.
+*C. được coi là chất điểm và chỉ tương tác với nhau khi va chạm.
+D. liên kết với nhau thành mạng tinh thể.
+Lời giải: Trong mô hình khí lí tưởng, các phân tử được coi là chất điểm và chỉ tương tác khi va chạm. **Chọn C**
+
+Câu 11. Khuếch tán trong chất khí xảy ra nhanh hơn trong chất lỏng vì
+A. các phân tử khí có khối lượng lớn hơn.
+B. các phân tử khí đứng yên.
+C. các phân tử khí hút nhau mạnh hơn.
+*D. các phân tử khí ở xa nhau, tương tác yếu và chuyển động tự do hơn.
+Lời giải: Trong chất khí, khoảng cách phân tử lớn, lực tương tác yếu nên phân tử chuyển động tự do, khuếch tán nhanh. **Chọn D**
+
+Câu 12. Trong hệ toạ độ (p, V), đường đẳng nhiệt của một lượng khí xác định là
+*A. đường hypebol.
+B. đường thẳng đi qua gốc toạ độ.
+C. đường thẳng song song với trục V.
+D. đường thẳng song song với trục p.
+Lời giải: p = hằng số/V nên đường đẳng nhiệt trong hệ toạ độ (p, V) là đường hypebol. **Chọn A**
+
+Câu 13. Trong hệ toạ độ (p, V), đường đẳng áp của một lượng khí xác định là
+*A. đường thẳng vuông góc với trục p.
+B. đường thẳng đi qua gốc toạ độ.
+C. đường thẳng song song với trục p.
+D. đường hypebol.
+Lời giải: p không đổi nên trên hệ toạ độ (p, V) đường đẳng áp là đường thẳng vuông góc với trục p. **Chọn A**
+
+Câu 14. Phương trình Clapeyron là
+*A. pV = nRT.
+B. pT = nRV.
+C. pV = nR/T.
+D. p = nRTV.
+Lời giải: Phương trình Clapeyron: pV = nRT. **Chọn A**
+
+Câu 15. Tốc độ căn quân phương của phân tử khí có khối lượng mol M ở nhiệt độ tuyệt đối T là
+A. √(2RT/M).
+B. √(3MT/R).
+*C. √(3RT/M).
+D. 3RT/M.
+Lời giải: Từ (1/2)m⟨v²⟩ = (3/2)kT suy ra √⟨v²⟩ = √(3kT/m) = √(3RT/M). **Chọn C**
+
+Câu 16. Nhiệt độ tuyệt đối của chất khí là số đo của
+A. khối lượng của các phân tử khí.
+B. số phân tử khí trong bình.
+*C. động năng tịnh tiến trung bình của các phân tử khí.
+D. thế năng tương tác giữa các phân tử khí.
+Lời giải: ⟨Eđ⟩ = (3/2)kT: nhiệt độ tuyệt đối là số đo động năng tịnh tiến trung bình của phân tử. **Chọn C**
+
+Câu 17. Một chất khí có khối lượng riêng 1,4 kg/m³, tốc độ căn quân phương của các phân tử là 480 m/s. Áp suất của khí xấp xỉ bằng
+*A. 107,5 kPa.
+B. 161,3 kPa.
+C. 215 kPa.
+D. 322,6 kPa.
+Lời giải: μm = ρ nên p = (1/3)μm⟨v²⟩ = (1/3)ρ⟨v²⟩ = (1/3)·1,4·480² ≈ 107520 Pa ≈ 107,5 kPa. **Chọn A**
+
+Câu 18. Cho R = 8,31 J/(mol.K). Tổng động năng tịnh tiến của các phân tử trong 0,5 mol khí lí tưởng ở nhiệt độ 127 °C xấp xỉ bằng
+A. 1662 J.
+B. 4986 J.
+*C. 2493 J.
+D. 792 J.
+Lời giải: Mỗi phân tử có ⟨Eđ⟩ = (3/2)kT; N = nN_A phân tử nên W = N.(3/2)kT = (3/2)nRT = 1,5·0,5·8,31·400 ≈ 2493 J. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để đo nhiệt nóng chảy riêng của nước đá, một nhóm học sinh cho 0,25 kg nước đá đang tan ở 0 °C vào nhiệt lượng kế có dây điện trở. Oát kế chỉ công suất toả nhiệt của dây là 80 W. Sau 1050 s thì nước đá vừa tan hết. Bỏ qua hao phí và nhiệt lượng mà nhiệt lượng kế hấp thụ.
+a) Nhiệt nóng chảy riêng được tính theo công thức λ = Q/m, với Q là nhiệt lượng cần để làm nóng chảy hoàn toàn khối lượng m chất rắn ở nhiệt độ nóng chảy. (Đ)
+b) Trong thời gian nước đá đang tan, nhiệt độ của hỗn hợp nước và nước đá tăng đều theo thời gian. (S)
+c) Nhiệt lượng dây điện trở cung cấp cho nước đá trong 1050 s là khoảng 1400 J. (S)
+d) Nhiệt nóng chảy riêng của nước đá đo được là 3,36.10⁵ J/kg. (Đ)
+Lời giải: a) Đúng: Theo định nghĩa: Q = λm ⇒ λ = Q/m.
+b) Sai: Trong quá trình nóng chảy, nhiệt độ giữ không đổi ở 0 °C.
+c) Sai: Q = P.τ = 80·1050 = 84000 J (τ tính bằng giây).
+d) Đúng: λ = Q/m = 84000/0,25 = 3,36.10⁵ J/kg.
+
+Câu 2. Một học sinh làm thí nghiệm khảo sát định luật Boyle với một lượng khí xác định chứa trong xilanh, nhiệt độ của khí giữ ở 20 °C. Khi thể tích khí lần lượt là 8; 10; 16; 20 (cm³) thì áp suất khí tương ứng là 4,0; 3,2; 2,0; 1,6 (10⁵ Pa).
+a) Trong thí nghiệm, nhiệt độ và khối lượng của lượng khí được giữ không đổi. (Đ)
+b) Áp suất của khí tỉ lệ nghịch với thể tích của khí. (Đ)
+c) Đồ thị biểu diễn p theo 1/V là đường thẳng có đường kéo dài đi qua gốc toạ độ. (Đ)
+d) Khi thể tích khí là 40 cm³ thì áp suất của khí là 1,0.10⁵ Pa. (S)
+Lời giải: a) Đúng: Định luật Boyle khảo sát một lượng khí xác định ở nhiệt độ không đổi.
+b) Đúng: Tích pV = 32 (10⁵ Pa.cm³) ở mọi lần đo nên p tỉ lệ nghịch với V.
+c) Đúng: p = hằng số.(1/V) nên đồ thị p theo 1/V là đường thẳng qua gốc toạ độ.
+d) Sai: p = 32/40 = 0,8 (10⁵ Pa).
+
+Câu 3. Một xilanh đặt thẳng đứng có pit-tông nhẹ, tiết diện 125 cm², chuyển động không ma sát, chứa 3 lít khí ở 27 °C. Nung nóng khí đến 127 °C, áp suất của khí luôn bằng áp suất khí quyển.
+a) Quá trình biến đổi trạng thái của khí là quá trình đẳng áp. (Đ)
+b) Thể tích của khí tỉ lệ thuận với nhiệt độ Celsius của khí. (S)
+c) Thể tích của khí ở 127 °C là 4 lít. (Đ)
+d) Pit-tông dịch chuyển lên trên một đoạn 8 cm. (Đ)
+Lời giải: a) Đúng: Áp suất khí không đổi nên quá trình là đẳng áp.
+b) Sai: V tỉ lệ thuận với nhiệt độ tuyệt đối T, không phải với t (°C).
+c) Đúng: V₂ = V₁T₂/T₁ = 3·400/300 = 4 lít.
+d) Đúng: ΔV = 1000 cm³; h = ΔV/S = 1000/125 = 8 cm.
+
+Câu 4. Một lốp xe chứa không khí ở áp suất 1,8.10⁵ Pa và nhiệt độ 27 °C. Sau khi xe chạy, nhiệt độ khí trong lốp là 67 °C. Coi thể tích khí trong lốp không đổi và bằng 20 lít; lốp không bị rò khí. Lấy R = 8,31 J/(mol.K).
+a) Quá trình biến đổi trạng thái của khí trong lốp là quá trình đẳng áp. (S)
+b) Áp suất khí trong lốp tỉ lệ thuận với nhiệt độ tuyệt đối của khí. (Đ)
+c) Áp suất khí trong lốp ở 67 °C xấp xỉ 2,04.10⁵ Pa. (Đ)
+d) Số mol khí trong lốp xấp xỉ 16 mol. (S)
+Lời giải: a) Sai: Thể tích không đổi, áp suất thay đổi: quá trình đẳng tích.
+b) Đúng: Quá trình đẳng tích: p/T = hằng số.
+c) Đúng: p₂ = p₁T₂/T₁ = 1,8.10⁵·340/300 ≈ 2,04.10⁵ Pa.
+d) Sai: Phải dùng T = 300 K: n = pV/(RT) ≈ 1,44 mol.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một quả bóng có dung tích 1,5 lít chứa không khí ở áp suất 1 atm. Dùng bơm, mỗi lần bơm đưa được 50 cm³ không khí ở áp suất 1 atm vào bóng. Coi nhiệt độ không đổi, dung tích bóng không đổi. Phải bơm bao nhiêu lần để áp suất khí trong bóng là 3 atm?
+Đáp án: 60
+Lời giải: Gọi N là số lần bơm. Toàn bộ khí (ban đầu trong bóng và N lần bơm) có thể tích 1500 + N·50 (cm³) ở 1 atm, sau đó chiếm 1500 cm³ ở 3 atm. Định luật Boyle: 1·(1500 + 50N) = 3·1500 ⇒ N = 60 lần.
+
+Câu 2. Một lượng khí có thể tích 3 lít ở 7 °C. Nung nóng đẳng áp lượng khí này đến 63 °C. Thể tích của khí khi đó là bao nhiêu lít?
+Đáp án: 3,6
+Lời giải: T₁ = 280 K; T₂ = 336 K. Định luật Charles: V₂ = V₁T₂/T₁ = 3·336/280 = 3,6 lít.
+
+Câu 3. Biết khối lượng mol của carbon dioxide (CO₂) là 44 g/mol. Số mol khí có trong 66 g khí carbon dioxide (CO₂) là bao nhiêu?
+Đáp án: 1,5
+Lời giải: n = m/M = 66/44 = 1,5 mol.
+
+Câu 4. Một lượng khí lí tưởng có áp suất 1,2 atm, thể tích 5 lít, nhiệt độ 27 °C. Khi áp suất là 2 atm và thể tích là 4 lít thì nhiệt độ của khí là bao nhiêu °C?
+Đáp án: 127
+Lời giải: p₁V₁/T₁ = p₂V₂/T₂ ⇒ T₂ = T₁p₂V₂/(p₁V₁) = 300·2·4/(1,2·5) = 400 K. t₂ = 400 − 273 = 127 °C.
+
+Câu 5. Cho k = 1,38.10⁻²³ J/K. Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở 87 °C là x.10⁻²¹ J. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm.)
+Đáp án: 7,45
+Lời giải: T = 360 K; ⟨Eđ⟩ = (3/2)kT = 1,5·1,38.10⁻²³·360 ≈ 7,45.10⁻²¹ J.
+
+Câu 6. Một bình có dung tích 20 lít chứa khí lí tưởng ở áp suất 1,0.10⁵ Pa và nhiệt độ 47 °C. Cho k = 1,38.10⁻²³ J/K. Số phân tử khí trong bình là x.10²³. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm.)
+Đáp án: 4,53
+Lời giải: p = μkT = (N/V)kT ⇒ N = pV/(kT) = 1,0.10⁵·20.10⁻³/(1,38.10⁻²³·320) ≈ 4,53.10²³.

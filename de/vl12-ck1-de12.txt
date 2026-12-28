@@ -1,0 +1,195 @@
+VẬT LÍ 12 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 12 (năm học 2026 - 2027)
+Thời gian: 40
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. (Cho: R = 8,31 J/(mol.K); k = 1,38.10⁻²³ J/K; N_A = 6,02.10²³ mol⁻¹; T (K) = t (°C) + 273.) Biểu thức của định luật 1 của nhiệt động lực học là
+*A. ΔU = A + Q.
+B. ΔU = A − Q.
+C. Q = ΔU + A.
+D. ΔU = A.Q.
+Lời giải: Độ biến thiên nội năng của vật bằng tổng công và nhiệt lượng mà vật nhận được: ΔU = A + Q. **Chọn A**
+
+Câu 2. Trường hợp nào sau đây nội năng của vật thay đổi do truyền nhiệt?
+A. Mài dao trên đá mài, lưỡi dao nóng lên.
+B. Dùng búa đập nhiều lần lên miếng thép, miếng thép nóng lên.
+*C. Đặt thanh kim loại vào lửa, thanh nóng lên.
+D. Bơm xe đạp, thân bơm nóng lên.
+Lời giải: Thanh kim loại nhận nhiệt lượng từ ngọn lửa nên nội năng tăng do truyền nhiệt; các trường hợp còn lại là thực hiện công. **Chọn C**
+
+Câu 3. Người ta thực hiện công 300 J để nén khí trong một xilanh. Khí truyền ra môi trường xung quanh nhiệt lượng 120 J. Độ biến thiên nội năng của khí là
+A. −420 J.
+B. −180 J.
+C. 420 J.
+*D. 180 J.
+Lời giải: Khí nhận công nên A = 300 J; khí truyền nhiệt nên Q = −120 J. Theo định luật 1: ΔU = A + Q = 300 − 120 = 180 J. **Chọn D**
+
+Câu 4. Trong thí nghiệm đo nhiệt dung riêng của nước, dụng cụ dùng để xác định khối lượng nước là
+A. đồng hồ bấm giây.
+*B. cân điện tử.
+C. nhiệt kế.
+D. oát kế.
+Lời giải: Khối lượng nước được xác định bằng cân điện tử. **Chọn B**
+
+Câu 5. Ở vùng ven biển, nhiệt độ ban ngày và ban đêm chênh lệch ít hơn vùng sâu trong đất liền chủ yếu vì
+A. nước biển có nhiệt dung riêng nhỏ hơn đất đá.
+B. không khí ven biển không nhận nhiệt từ Mặt Trời.
+*C. nước biển có nhiệt dung riêng lớn hơn đất đá nên nhiệt độ thay đổi chậm.
+D. đất liền không toả nhiệt vào ban đêm.
+Lời giải: Nước có nhiệt dung riêng lớn nên nóng lên và nguội đi chậm, làm nhiệt độ vùng ven biển ít biến động. **Chọn C**
+
+Câu 6. Cung cấp nhiệt lượng 22 kJ cho một khối nhôm có khối lượng 0,5 kg đang ở 20 °C. Biết nhiệt dung riêng của nhôm là 880 J/(kg.K), bỏ qua hao phí. Nhiệt độ cuối của khối nhôm là
+A. 120 °C.
+*B. 70 °C.
+C. 30,5 °C.
+D. 50 °C.
+Lời giải: Δt = Q/(mc) = 22000/(0,5·880) = 50 °C ⇒ t₂ = 20 + 50 = 70 °C. **Chọn B**
+
+Câu 7. Chất khí không có hình dạng và thể tích riêng vì
+*A. các phân tử khí chuyển động hỗn loạn về mọi phía và tương tác giữa chúng rất yếu.
+B. các phân tử khí có kích thước rất lớn.
+C. các phân tử khí đứng yên.
+D. các phân tử khí liên kết chặt chẽ với nhau.
+Lời giải: Lực tương tác yếu nên các phân tử khí chuyển động tự do về mọi phía, chiếm toàn bộ bình chứa. **Chọn A**
+
+Câu 8. Nhà khoa học quan sát thấy các hạt phấn hoa trong nước chuyển động hỗn loạn không ngừng qua kính hiển vi là
+A. Newton.
+B. Boyle.
+*C. Brown.
+D. Charles.
+Lời giải: Năm 1827, Robert Brown quan sát thấy chuyển động hỗn loạn của các hạt phấn hoa trong nước. **Chọn C**
+
+Câu 9. Theo mô hình động học phân tử, các phân tử khí
+A. dao động quanh các vị trí cân bằng cố định.
+B. chuyển động theo một hướng xác định.
+C. đứng yên ở các vị trí cố định.
+*D. chuyển động hỗn loạn không ngừng.
+Lời giải: Các phân tử khí chuyển động hỗn loạn, không ngừng. **Chọn D**
+
+Câu 10. Khí lí tưởng là chất khí trong đó các phân tử
+A. đứng yên và không va chạm với thành bình.
+B. có kích thước lớn và luôn hút nhau mạnh.
+*C. được coi là chất điểm và chỉ tương tác với nhau khi va chạm.
+D. liên kết với nhau thành mạng tinh thể.
+Lời giải: Trong mô hình khí lí tưởng, các phân tử được coi là chất điểm và chỉ tương tác khi va chạm. **Chọn C**
+
+Câu 11. Khi tăng nhiệt độ của nước có các hạt phấn hoa lơ lửng, chuyển động Brown của các hạt phấn hoa
+*A. diễn ra mạnh hơn.
+B. trở thành chuyển động thẳng đều.
+C. dừng lại.
+D. diễn ra yếu hơn.
+Lời giải: Nhiệt độ cao, các phân tử nước chuyển động nhanh hơn, va chạm vào hạt phấn hoa mạnh hơn nên chuyển động Brown mạnh hơn. **Chọn A**
+
+Câu 12. Định luật Boyle: Ở nhiệt độ không đổi, đối với một lượng khí xác định thì
+*A. tích của áp suất và thể tích là một hằng số.
+B. thương của áp suất và thể tích là một hằng số.
+C. thể tích tỉ lệ thuận với áp suất.
+D. áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
+Lời giải: Định luật Boyle: pV = hằng số. **Chọn A**
+
+Câu 13. Trong hệ toạ độ (V, T), đường đẳng áp của một lượng khí xác định là
+A. đường thẳng vuông góc với trục V.
+B. đường thẳng vuông góc với trục T.
+C. đường hypebol.
+*D. đường thẳng có đường kéo dài đi qua gốc toạ độ.
+Lời giải: V = hằng số.T nên đường đẳng áp trong hệ toạ độ (V, T) là đường thẳng có đường kéo dài qua gốc toạ độ. **Chọn D**
+
+Câu 14. Trong hệ toạ độ (p, T), đường đẳng tích của một lượng khí xác định là
+A. đường hypebol.
+*B. đường thẳng có đường kéo dài đi qua gốc toạ độ.
+C. đường thẳng vuông góc với trục T.
+D. đường thẳng vuông góc với trục p.
+Lời giải: p = hằng số.T nên đường đẳng tích trong hệ toạ độ (p, T) là đường thẳng có đường kéo dài qua gốc toạ độ. **Chọn B**
+
+Câu 15. Động năng tịnh tiến trung bình của phân tử khí lí tưởng
+A. tỉ lệ thuận với bình phương nhiệt độ tuyệt đối.
+B. không phụ thuộc vào nhiệt độ.
+C. tỉ lệ nghịch với nhiệt độ tuyệt đối của khí.
+*D. tỉ lệ thuận với nhiệt độ tuyệt đối của khí.
+Lời giải: ⟨Eđ⟩ = (3/2)kT nên tỉ lệ thuận với nhiệt độ tuyệt đối. **Chọn D**
+
+Câu 16. Khi nhiệt độ tuyệt đối của một lượng khí tăng gấp bốn thì tốc độ căn quân phương của phân tử khí
+*A. tăng gấp đôi.
+B. không đổi.
+C. tăng gấp mười sáu.
+D. tăng gấp bốn.
+Lời giải: Tốc độ căn quân phương √(3RT/M) tỉ lệ với √T: T tăng 4 lần thì tăng √4 = 2 lần. **Chọn A**
+
+Câu 17. Cho R = 8,31 J/(mol.K). Tốc độ căn quân phương của phân tử khí nitrogen (N₂) ở nhiệt độ 27 °C xấp xỉ bằng
+A. 155 m/s.
+B. 422 m/s.
+C. 16 m/s.
+*D. 517 m/s.
+Lời giải: T = 300 K; M = 0,028 kg/mol. √⟨v²⟩ = √(3RT/M) = √(3·8,31·300/0,028) ≈ 517 m/s. **Chọn D**
+
+Câu 18. Cho k = 1,38.10⁻²³ J/K. Một lượng khí lí tưởng có mật độ phân tử 2,5.10²⁵ m⁻³ ở nhiệt độ 27 °C. Áp suất của khí xấp xỉ bằng
+A. 69 kPa.
+*B. 103,5 kPa.
+C. 155,3 kPa.
+D. 9,3 kPa.
+Lời giải: p = μkT = 2,5.10²⁵·1,38.10⁻²³·300 ≈ 103500 Pa ≈ 103,5 kPa. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một khối nước đá có khối lượng 0,5 kg ở −10 °C được đun bằng một bếp có công suất ổn định. Đồ thị nhiệt độ theo thời gian gồm ba đoạn: đoạn (1) nhiệt độ tăng từ −10 °C đến 0 °C; đoạn (2) nằm ngang ở 0 °C; đoạn (3) nhiệt độ tăng từ 0 °C đến 20 °C. Biết nhiệt dung riêng của nước đá là 2100 J/(kg.K), của nước là 4200 J/(kg.K); nhiệt nóng chảy riêng của nước đá là 3,34.10⁵ J/kg.
+a) Đoạn (2) ứng với quá trình nóng chảy của nước đá. (Đ)
+b) Trong thời gian ứng với đoạn (2), nước đá vẫn nhận nhiệt lượng từ bếp nhưng nhiệt độ không đổi. (Đ)
+c) Nếu dùng khối nước đá có khối lượng gấp đôi (bếp như cũ) thì thời gian ứng với đoạn (2) tăng gấp đôi. (Đ)
+d) Tổng nhiệt lượng khối nước đá nhận được trong cả ba đoạn xấp xỉ 209 kJ. (S)
+Lời giải: a) Đúng: Ở 0 °C nhiệt độ không đổi trong khi nước đá chuyển sang thể lỏng: đó là quá trình nóng chảy.
+b) Đúng: Bếp vẫn cung cấp nhiệt; nhiệt lượng này dùng để làm nóng chảy nước đá nên nhiệt độ không đổi.
+c) Đúng: Q = λm tỉ lệ với m, công suất bếp không đổi nên thời gian nóng chảy tăng gấp đôi.
+d) Sai: Phải tính cả đoạn (1): Q = 10500 + 167000 + 42000 = 219500 J ≈ 219,5 kJ.
+
+Câu 2. Một xilanh kín chứa 6 lít khí ở áp suất 100 kPa. Đẩy pit-tông thật chậm để nén khí đến thể tích 2,5 lít; coi nhiệt độ của khí không đổi.
+a) Quá trình nén khí là quá trình đẳng nhiệt. (Đ)
+b) Khi thể tích khí giảm thì áp suất khí giảm. (S)
+c) Khối lượng riêng của khí sau khi nén lớn gấp 2,4 lần khi chưa nén. (Đ)
+d) Áp suất của khí sau khi nén là 240 kPa. (Đ)
+Lời giải: a) Đúng: Nhiệt độ của khí không đổi nên đây là quá trình đẳng nhiệt.
+b) Sai: pV = hằng số nên V giảm thì p tăng.
+c) Đúng: Khối lượng khí không đổi, ρ = m/V nên ρ₂/ρ₁ = V₁/V₂ = 6/2,5 ≈ 2,4.
+d) Đúng: p₂ = p₁V₁/V₂ = 100·6/2,5 = 240 kPa.
+
+Câu 3. Trong thí nghiệm khảo sát định luật Charles, một lượng khí được giữ ở áp suất không đổi. Khi nhiệt độ khí lần lượt là 27; 47; 77 (°C) thì thể tích khí đo được tương ứng là 30; 32; 35 (cm³).
+a) Trong thí nghiệm, áp suất và khối lượng của lượng khí được giữ không đổi. (Đ)
+b) Đồ thị biểu diễn V theo nhiệt độ tuyệt đối T là đường thẳng có đường kéo dài đi qua gốc toạ độ. (Đ)
+c) Tỉ số V/T của lượng khí xấp xỉ 1,11 cm³/K. (S)
+d) Ở 87 °C, thể tích của lượng khí là 36 cm³. (Đ)
+Lời giải: a) Đúng: Định luật Charles khảo sát một lượng khí xác định ở áp suất không đổi.
+b) Đúng: V/T = hằng số nên đồ thị V theo T là đường thẳng qua gốc toạ độ.
+c) Sai: Phải dùng T (K): V/T = 30/300 = 0,1 cm³/K.
+d) Đúng: V = 0,1·360 = 36 cm³.
+
+Câu 4. Một bình kín có dung tích 10 lít chứa khí oxygen (O₂) ở nhiệt độ 27 °C và áp suất 1,5.10⁵ Pa. Khối lượng mol của khí là 32 g/mol; lấy R = 8,31 J/(mol.K).
+a) Trong phương trình Clapeyron pV = nRT, n là số mol khí. (Đ)
+b) Nếu làm nóng bình thì áp suất khí trong bình giảm. (S)
+c) Số mol khí trong bình xấp xỉ 0,6 mol. (Đ)
+d) Khối lượng khí trong bình xấp xỉ 19,3 kg. (S)
+Lời giải: a) Đúng: n là số mol khí, n = m/M.
+b) Sai: V và n không đổi nên p tỉ lệ thuận với T: T tăng thì p tăng.
+c) Đúng: n = pV/(RT) = 1,5.10⁵·10.10⁻³/(8,31·300) ≈ 0,6 mol.
+d) Sai: m = nM ≈ 19,3 g, không phải 19,3 kg.
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một bọt khí nổi lên từ đáy một hồ nước sâu 12 m. Coi nhiệt độ không đổi; áp suất khí quyển là 1,0.10⁵ Pa; khối lượng riêng của nước là 1000 kg/m³; g = 10 m/s². Khi lên tới mặt nước, thể tích bọt khí tăng lên bao nhiêu lần so với khi ở đáy hồ?
+Đáp án: 2,2
+Lời giải: Ở đáy hồ: p₁ = p₀ + ρgh = 1,0.10⁵ + 1000·10·12 = 2,2.10⁵ Pa; ở mặt nước p₂ = p₀ = 1,0.10⁵ Pa. Định luật Boyle: V₂/V₁ = p₁/p₂ = 2,2 lần.
+
+Câu 2. Một lượng khí ở 27 °C. Phải nung nóng đẳng áp lượng khí đến nhiệt độ bao nhiêu °C để thể tích của nó tăng thêm 20%?
+Đáp án: 87
+Lời giải: V₂ = 1,2V₁. Định luật Charles: T₂ = T₁V₂/V₁ = 300·1,2 = 360 K ⇒ t₂ = 360 − 273 = 87 °C.
+
+Câu 3. Biết số Avogadro N_A = 6,02.10²³ mol⁻¹. Số phân tử có trong 0,5 mol khí là x.10²³. Giá trị của x là bao nhiêu?
+Đáp án: 3,01
+Lời giải: N = nN_A = 0,5·6,02.10²³ = 3,01.10²³ phân tử.
+
+Câu 4. Một bình có dung tích 20 lít chứa khí oxygen (O₂) ở áp suất 2,0.10⁵ Pa và nhiệt độ 27 °C. Khối lượng mol của khí là 32 g/mol; lấy R = 8,31 J/(mol.K). Khối lượng khí trong bình là bao nhiêu gam? (Làm tròn kết quả đến chữ số hàng phần mười.)
+Đáp án: 51,3
+Lời giải: pV = (m/M)RT ⇒ m = pVM/(RT) = 2,0.10⁵·20.10⁻³·32/(8,31·300) ≈ 51,3 g.
+
+Câu 5. Cho k = 1,38.10⁻²³ J/K. Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở 27 °C là x.10⁻²¹ J. Giá trị của x là bao nhiêu?
+Đáp án: 6,21
+Lời giải: T = 300 K; ⟨Eđ⟩ = (3/2)kT = 1,5·1,38.10⁻²³·300 ≈ 6,21.10⁻²¹ J.
+
+Câu 6. Biết khối lượng mol của oxygen (O₂) là 32 g/mol; lấy R = 8,31 J/(mol.K). Ở nhiệt độ bao nhiêu kelvin thì tốc độ căn quân phương của phân tử khí oxygen (O₂) bằng 600 m/s? (Làm tròn kết quả đến hàng đơn vị.)
+Đáp án: 462
+Lời giải: √(3RT/M) = v ⇒ T = v²M/(3R) = 600²·0,032/(3·8,31) ≈ 462 K.
