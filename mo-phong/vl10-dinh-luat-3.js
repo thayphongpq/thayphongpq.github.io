@@ -26,7 +26,7 @@
     let con = thuc / cham;
     while (con > 0) { const h = Math.min(0.0002, con); buoc(h); con -= h; }
     ve(); doThi();
-    if (Math.abs(s.x1) < 1.2 && Math.abs(s.x2) < 1.2) requestAnimationFrame(vong);
+    if (Math.abs(s.x1) < 0.95 && Math.abs(s.x2) < 0.95) requestAnimationFrame(vong);
     else { chay = false; ketQua(); }
   }
   function tha() {

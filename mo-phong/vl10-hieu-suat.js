@@ -21,7 +21,7 @@
     // giá, động cơ, ròng rọc
     MP.kimLoai(c, 300, 30, 14, 330, false); MP.kimLoai(c, 300, 30, 160, 12, true);
     MP.bong(c, .6); c.fillStyle = "#3b4a5c"; c.beginPath(); c.roundRect(250, 46, 70, 46, 8); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#cfd8e2"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Động cơ", "Motor"), 285, 74);
+    c.fillStyle = "#cfd8e2"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Động cơ", "Motor"), 285, 74, 62);
     c.fillStyle = "#8794a1"; c.beginPath(); c.arc(450, 52, 14, 0, 6.3); c.fill();
     // dây và vật
     const S = 330, yv = 352 - s.y * S;
