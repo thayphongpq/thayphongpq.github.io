@@ -28,8 +28,8 @@
     c.strokeStyle = "rgba(200,68,27,.35)"; c.lineWidth = 4; c.beginPath(); c.arc(O[0], O[1], R, -phi, -phi + Math.min(2 * Math.PI, 1.2)); c.stroke(); c.lineWidth = 1;
     // bán kính và góc quay
     c.strokeStyle = "rgba(23,40,59,.55)"; c.lineWidth = 1.2; c.setLineDash([4, 3]); c.beginPath(); c.moveTo(O[0], O[1]); c.lineTo(x, y); c.stroke(); c.setLineDash([]); c.lineWidth = 1;
-    c.fillStyle = "#17283b"; c.beginPath(); c.arc(O[0], O[1], 4, 0, 7); c.fill(); c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText("O", O[0] - 8, O[1] + 16);
-    c.textAlign = "center"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.fillText("r", O[0] + .3 * (x - O[0]) - 14 * Math.sin(phi), O[1] + .3 * (y - O[1]) - 14 * Math.cos(phi) + 5);
+    c.fillStyle = "#17283b"; c.beginPath(); c.arc(O[0], O[1], 4, 0, 7); c.fill(); c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText("O", O[0] - 13, O[1] + 22);
+    c.textAlign = "center"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.fillText("r", O[0] + .5 * (x - O[0]) - 16 * Math.sin(phi), O[1] + .5 * (y - O[1]) - 16 * Math.cos(phi) + 5);
     // vật
     const gv = c.createRadialGradient(x - 4, y - 4, 1, x, y, 11); gv.addColorStop(0, "#fff"); gv.addColorStop(.4, "#f07a4f"); gv.addColorStop(1, "#a3320f");
     MP.bong(c); c.fillStyle = gv; c.beginPath(); c.arc(x, y, 11, 0, 7); c.fill(); MP.bong(c, 0);
