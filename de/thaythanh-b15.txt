@@ -188,6 +188,18 @@ c) Đúng: Xét bộ ba nam châm liên tiếp nhau từ trái sang phải. Nam 
 d) Đúng: . Khi tàu đi vào ga-và cần giảm tốc, phải tạo lực từ ngược chiều chuyền động. Khi đó, ta cần đảo chiều dòng điện trong một số cuộn dây để đổi chiều lực từ.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Nội dung câu 1 và 2: Một dây dẫn có chiều dài 10 m được đặt trong từ trường đều có $B = 5.10^{- 2}\text{ }T$. Cho dòng điện có cường độ $10A$ chạy qua dây dẫn.
+Lực từ tác dụng lên dây dẫn khi dây dẫn đặt vuông góc với $\overrightarrow{B}$ có độ lớn bằng bao nhiêu N?
+Đáp án: 5
+Lời giải: Trả lời ngắn: 5
+Hình: de/hinh/thaythanh-b15-h9.png
+
+Câu 2. Nội dung câu 1 và 2: Một dây dẫn có chiều dài 10 m được đặt trong từ trường đều có $B = 5.10^{- 2}\text{ }T$. Cho dòng điện có cường độ $10A$ chạy qua dây dẫn.
+Nếu lực từ tác dụng có độ lớn bằng $2,5\sqrt{3}N$. Góc giữa $\overrightarrow{B}$ và chiều dòng điện bằng bao nhiêu độ?
+Đáp án: 60
+Lời giải: Trả lời ngắn: 60
+Hình: de/hinh/thaythanh-b15-h10.png
+
 Câu 3. Một dây dẫn thẳng, cứng, dài 20 cm, có khối lượng 50 g được giữ nằm yên theo phương ngang trong một từ trường có độ lớn cảm ứng từ là $0,49\text{ }T$ và có hướng nằm ngang, hợp với dây một góc $48^{\circ}$. Bỏ qua ảnh hưởng của từ trường Trái Đất lên đoạn dây. Lấy $g = 9,8\text{ }m/s^{2}$. Cường độ dòng điện không đổi chạy trong dây là bao nhiêu ampe để khi dây được thả ra thì nó vẫn nằm yên (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 6,73
 Lời giải: Trả lời ngắn: 6,73
@@ -197,9 +209,9 @@ Câu 4. Để một đoạn dây đồng dài 30 cm, có khối lượng bằng 
 Đáp án: 6,7
 Lời giải: Trả lời ngắn: 6,7
 Hình: de/hinh/thaythanh-b15-h12.png
-Hình: de/hinh/thaythanh-b15-h6.png
 
 Câu 5. Đặt một khung dây dẫn hình vuông có độ dài một cạnh bằng 20 cm trong một từ trường đều có các đường sức từ song song với một cạnh của khung dây và có độ lớn cảm ứng từ bằng $0,45\text{ }T$. Thiết lập dòng điện chạy trong khung dây như hình vẽ và có cường độ bằng 4 A. Hãy tính theo đơn vị N.m độ lớn moment ngẫu lực từ tác dụng lên khung dây (làm tròn kết quả đến chữ số hàng phần trăm)?
+Hình: de/hinh/thaythanh-b15-h6.png
 Đáp án: 0,07
 Lời giải: Trả lời ngắn: 0,07
 Hình: de/hinh/thaythanh-b15-h13.png
