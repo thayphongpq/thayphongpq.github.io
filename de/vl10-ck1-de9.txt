@@ -1,0 +1,207 @@
+VẬT LÍ 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 9 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bỏ qua sức cản của không khí, chuyển động ném ngang có thể phân tích thành hai chuyển động thành phần là chuyển động
+A. rơi tự do theo phương ngang và thẳng đều theo phương thẳng đứng.
+B. thẳng nhanh dần đều theo cả phương ngang và phương thẳng đứng.
+*C. thẳng đều theo phương ngang và rơi tự do theo phương thẳng đứng.
+D. thẳng đều theo cả phương ngang và phương thẳng đứng.
+Lời giải: Theo phương ngang không có lực tác dụng nên vật chuyển động thẳng đều; theo phương thẳng đứng vật rơi tự do dưới tác dụng của trọng lực. **Chọn C**
+
+Câu 2. Một vật được ném ngang từ độ cao $H$ so với mặt đất, tại nơi có gia tốc rơi tự do $g$. Bỏ qua sức cản của không khí. Ngay trước khi chạm đất, thành phần vận tốc của vật theo phương thẳng đứng có độ lớn là
+A. $v_{y} = \sqrt{\frac{2H}{g}}$.
+B. $v_{y} = \sqrt{gH}$.
+C. $v_{y} = 2gH$.
+*D. $v_{y} = \sqrt{2gH}$.
+Lời giải: Theo phương thẳng đứng vật rơi tự do không vận tốc ban đầu: $v_{y}^{2} = 2gH \Rightarrow v_{y} = \sqrt{2gH}$. **Chọn D**
+
+Câu 3. Trong công thức tính tầm xa của vật bị ném ngang $L = v_{0}\sqrt{\frac{2H}{g}}$, đại lượng $H$ là
+A. độ cao của vật sau một nửa thời gian rơi.
+*B. độ cao của điểm ném so với mặt đất.
+C. quãng đường vật đi được trên quỹ đạo.
+D. độ dịch chuyển của vật theo phương ngang.
+Lời giải: $H$ là độ cao của điểm ném so với mặt đất (nơi vật rơi xuống). **Chọn B**
+
+Câu 4. Một máy bay đang bay thẳng đều theo phương ngang thì thả nhẹ một gói hàng cứu trợ. Bỏ qua sức cản của không khí. Trong khi gói hàng rơi, người ngồi trên máy bay thấy gói hàng
+*A. luôn ở ngay phía dưới máy bay.
+B. vượt dần lên phía trước máy bay.
+C. lùi dần về phía sau máy bay.
+D. đứng yên so với máy bay.
+Lời giải: Khi được thả, gói hàng có vận tốc ban đầu theo phương ngang bằng vận tốc máy bay. Theo phương ngang gói hàng chuyển động đều cùng vận tốc với máy bay nên luôn ở ngay phía dưới máy bay. **Chọn A**
+
+Câu 5. Một vật được ném ngang, sau 3 s thì chạm đất. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Độ cao của điểm ném so với mặt đất là
+A. 90 m.
+B. 30 m.
+C. 15 m.
+*D. 45 m.
+Lời giải: $H = \frac{1}{2}gt^{2} = \frac{1}{2} \cdot 10 \cdot 3^{2} = 45$ m. **Chọn D**
+
+Câu 6. Phép phân tích lực là phép làm ngược lại với phép
+*A. tổng hợp lực.
+B. đo lực.
+C. so sánh lực.
+D. cân bằng lực.
+Lời giải: Tổng hợp lực thay nhiều lực bằng một lực; phân tích lực thay một lực bằng nhiều lực, nên hai phép này ngược nhau. **Chọn A**
+
+Câu 7. Hai lực đồng quy có độ lớn không đổi. Hợp lực của chúng có độ lớn nhỏ nhất khi hai lực
+A. vuông góc với nhau.
+B. cùng phương, cùng chiều.
+C. hợp với nhau một góc $60^{\circ}$.
+*D. cùng phương, ngược chiều.
+Lời giải: $F^{2} = F_{1}^{2} + F_{2}^{2} + 2F_{1}F_{2}\cos\alpha$ nhỏ nhất khi $\cos\alpha = - 1$, tức $\alpha = 180^{\circ}$: hai lực cùng phương, ngược chiều. **Chọn D**
+
+Câu 8. Hai lực đồng quy có cùng độ lớn 10 N, hợp với nhau một góc $60^{\circ}$ như hình vẽ. Độ lớn hợp lực của hai lực xấp xỉ bằng
+Hình: de/hinh/vl10-ck1-de9-h1.png
+*A. 17,3 N.
+B. 10 N.
+C. 20 N.
+D. 14,1 N.
+Lời giải: $F = 2F_{1}\cos 30^{\circ} = 2 \cdot 10 \cdot \frac{\sqrt{3}}{2} = 10\sqrt{3} \approx 17{,}3$ N. **Chọn A**
+Hình: de/hinh/vl10-ck1-de9-h2.png
+
+Câu 9. Một vật có khối lượng $m$ chịu tác dụng của hợp lực có độ lớn $F$ thì thu được gia tốc có độ lớn $a$. Hệ thức đúng là
+A. $F = \frac{1}{2}ma^{2}$.
+B. $F = \frac{a}{m}$.
+*C. $F = ma$.
+D. $F = \frac{m}{a}$.
+Lời giải: Theo định luật 2 Newton: $F = ma$. **Chọn C**
+
+Câu 10. Phát biểu nào sau đây về định luật 2 Newton là sai?
+A. Độ lớn gia tốc tỉ lệ thuận với độ lớn của hợp lực tác dụng lên vật.
+B. Gia tốc của vật cùng hướng với hợp lực tác dụng lên vật.
+C. Độ lớn gia tốc tỉ lệ nghịch với khối lượng của vật.
+*D. Gia tốc của vật luôn cùng hướng với vận tốc của vật.
+Lời giải: Gia tốc cùng hướng với hợp lực, không nhất thiết cùng hướng với vận tốc. Ví dụ: khi vật chuyển động thẳng chậm dần, gia tốc ngược hướng với vận tốc. **Chọn D**
+
+Câu 11. Theo định luật 3 Newton, lực tương tác giữa hai vật bao giờ cũng xuất hiện
+A. khi ít nhất một vật chuyển động.
+B. khi hai vật có khối lượng bằng nhau.
+*C. thành từng cặp.
+D. đơn lẻ trên một vật.
+Lời giải: Trong tự nhiên, tác dụng giữa hai vật bao giờ cũng có tính tương hỗ nên lực luôn xuất hiện thành từng cặp. **Chọn C**
+
+Câu 12. Khi phóng, tên lửa bay lên được là do
+A. tên lửa tác dụng lên khí phụt ra một lực hướng lên.
+B. trọng lực của tên lửa hướng lên khi động cơ hoạt động.
+*C. khí phụt ra tác dụng lại tên lửa một lực hướng lên.
+D. khí phụt ra đẩy vào mặt đất và mặt đất nâng tên lửa bay suốt hành trình.
+Lời giải: Tên lửa đẩy khí phụt ra phía sau (xuống dưới). Theo định luật 3 Newton, khí tác dụng lại tên lửa một lực hướng lên, làm tên lửa bay lên. **Chọn C**
+
+Câu 13. Phát biểu nào sau đây về trọng lực là sai?
+A. Độ lớn của trọng lực được gọi là trọng lượng.
+*B. Trọng lượng của một vật có giá trị như nhau ở mọi nơi trên Trái Đất.
+C. Trọng lực có phương thẳng đứng, chiều từ trên xuống.
+D. Trọng lực có điểm đặt tại trọng tâm của vật.
+Lời giải: $P = mg$, mà $g$ thay đổi theo vĩ độ và độ cao nên trọng lượng của một vật ở những nơi khác nhau có thể khác nhau. **Chọn B**
+
+Câu 14. Trường hợp nào sau đây có lực căng dây tác dụng lên vật?
+A. Quyển sách nằm yên trên mặt bàn.
+*B. Dùng dây thừng kéo gàu nước từ dưới giếng lên.
+C. Hòn đá rơi tự do từ trên cao xuống.
+D. Quả bóng lăn trên sân cỏ.
+Lời giải: Khi kéo gàu nước, dây thừng bị kéo căng nên xuất hiện lực căng tác dụng lên gàu. **Chọn B**
+
+Câu 15. Độ lớn của lực ma sát trượt
+*A. tỉ lệ thuận với độ lớn của áp lực.
+B. tỉ lệ thuận với diện tích mặt tiếp xúc.
+C. tỉ lệ thuận với tốc độ của vật.
+D. tỉ lệ nghịch với độ lớn của áp lực.
+Lời giải: Từ $F_{ms} = \mu N$: độ lớn lực ma sát trượt tỉ lệ thuận với độ lớn của áp lực. **Chọn A**
+
+Câu 16. Trong các máy móc, người ta thường dùng ổ bi (ổ trục có các viên bi) ở trục quay nhằm
+A. tăng ma sát giữa trục quay và ổ trục.
+*B. thay ma sát trượt bằng ma sát lăn để giảm ma sát.
+C. thay ma sát lăn bằng ma sát trượt để giảm ma sát.
+D. tăng áp lực của trục quay lên ổ trục.
+Lời giải: Với cùng áp lực, ma sát lăn nhỏ hơn ma sát trượt rất nhiều. Ổ bi thay ma sát trượt bằng ma sát lăn nên giảm ma sát có hại. **Chọn B**
+
+Câu 17. Vật nào sau đây đang chịu tác dụng lực cản của nước?
+A. Chim đang bay trên bầu trời.
+B. Quyển sách đang nằm yên trên mặt bàn.
+C. Ô tô đang chạy trên đường cao tốc.
+*D. Tàu ngầm đang di chuyển dưới mặt biển.
+Lời giải: Tàu ngầm đang chuyển động trong nước nên chịu lực cản của nước. **Chọn D**
+
+Câu 18. Đi bộ dưới nước (nước ngập ngang ngực) khó hơn đi bộ trên cạn chủ yếu vì
+A. trọng lượng của người ở dưới nước tăng lên.
+*B. lực cản của nước lớn hơn nhiều lực cản của không khí.
+C. nước không tác dụng lực lên người.
+D. lực cản của nước nhỏ hơn lực cản của không khí.
+Lời giải: Nước cản trở chuyển động mạnh hơn không khí rất nhiều nên đi bộ dưới nước khó hơn trên cạn. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một vật được thả rơi không vận tốc ban đầu từ độ cao $h$. Trong giây cuối cùng trước khi chạm đất, vật rơi được 35 m. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s².
+a) Vật rơi theo phương thẳng đứng, chiều từ trên xuống dưới. (Đ)
+b) Quãng đường vật rơi được trong những khoảng thời gian liên tiếp bằng nhau là như nhau. (S)
+c) Thời gian rơi của vật từ lúc thả đến khi chạm đất là 4 s. (Đ)
+d) Độ cao $h$ của vật khi được thả là 80 m. (Đ)
+Lời giải: a) Đúng: Vật rơi tự do chỉ dưới tác dụng của trọng lực nên chuyển động theo phương thẳng đứng, chiều từ trên xuống dưới.
+b) Sai: Vật rơi nhanh dần đều nên quãng đường rơi được trong các khoảng thời gian liên tiếp bằng nhau tăng dần.
+c) Đúng: $\frac{1}{2}gt^{2} - \frac{1}{2}g(t - 1)^{2} = 35 \Rightarrow 5(2t - 1) = 35 \Rightarrow t = 4$ s.
+d) Đúng: $h = \frac{1}{2}gt^{2} = \frac{1}{2} \cdot 10 \cdot 4^{2} = 80$ m.
+
+Câu 2. Một tàu vũ trụ đang chuyển động trong khoảng không rất xa các thiên thể thì tắt động cơ. Coi như không có lực nào tác dụng lên tàu sau khi tắt động cơ.
+a) Khi không có lực nào tác dụng, tàu sẽ dừng lại ngay. (S)
+b) Sau khi tắt động cơ, tàu chuyển động thẳng đều với vận tốc mà tàu có ngay khi tắt động cơ. (Đ)
+c) Muốn đổi hướng chuyển động, tàu phải chịu tác dụng của lực khác không. (Đ)
+d) Trong khi tàu chuyển động thẳng đều, quán tính của tàu giảm dần theo thời gian. (S)
+Lời giải: a) Sai: Theo định luật 1 Newton, không có lực nào tác dụng thì vật đang chuyển động sẽ tiếp tục chuyển động thẳng đều.
+b) Đúng: Hợp lực bằng không nên vận tốc của tàu được giữ nguyên cả về hướng và độ lớn.
+c) Đúng: Đổi hướng là thay đổi vận tốc, điều này chỉ xảy ra khi có lực khác không tác dụng (ví dụ bật động cơ phụ).
+d) Sai: Mức quán tính phụ thuộc khối lượng của tàu. Khối lượng không đổi (động cơ đã tắt) nên quán tính không giảm.
+
+Câu 3. Một tấm biển quảng cáo đồng chất có khối lượng 8 kg được treo nằm ngang, đứng yên bằng hai sợi dây nhẹ thẳng đứng, giống nhau, buộc đối xứng ở hai đầu tấm biển như hình vẽ. Lấy $g = 10$ m/s².
+Hình: de/hinh/vl10-ck1-de9-h3.png
+a) Lực căng của mỗi dây tác dụng lên tấm biển đặt tại điểm mà đầu dây tiếp xúc với tấm biển. (Đ)
+b) Lực căng của hai dây tác dụng lên tấm biển đều có phương thẳng đứng, chiều từ dưới lên. (Đ)
+c) Lực căng của mỗi dây có độ lớn 80 N. (S)
+d) Nếu mỗi dây chịu được lực căng tối đa 60 N thì có thể treo thêm vào chính giữa tấm biển một vật có khối lượng tối đa 4 kg. (Đ)
+Lời giải: a) Đúng: Dây tác dụng lực căng lên tấm biển tại chỗ buộc, nên điểm đặt là điểm mà đầu dây tiếp xúc với tấm biển.
+b) Đúng: Hai dây thẳng đứng, lực căng hướng dọc theo dây và kéo tấm biển lên trên.
+c) Sai: $2T = P = mg = 80$ N $\Rightarrow T = 40$ N.
+d) Đúng: Tổng trọng lượng tối đa là $2 \cdot 60 = 120$ N, ứng với khối lượng 12 kg. Khối lượng treo thêm tối đa là $12 - 8 = 4$ kg.
+Hình: de/hinh/vl10-ck1-de9-h4.png
+
+Câu 4. Hai vật có khối lượng $m_{1} = 3$ kg và $m_{2} = 2$ kg nối với nhau bằng sợi dây nhẹ, không dãn, vắt qua một ròng rọc cố định, nhẹ như hình vẽ. Bỏ qua mọi ma sát và lực cản của không khí. Lấy $g = 10$ m/s². Thả cho hệ chuyển động từ trạng thái nghỉ.
+Hình: de/hinh/vl10-ck1-de9-h5.png
+a) Mỗi vật chịu tác dụng của hai lực: trọng lực và lực căng dây. (Đ)
+b) Vật $m_{1}$ chuyển động đi xuống, vật $m_{2}$ chuyển động đi lên. (Đ)
+c) Gia tốc của mỗi vật có độ lớn 2 m/s². (Đ)
+d) Lực căng dây có độ lớn 25 N. (S)
+Lời giải: a) Đúng: Mỗi vật treo ở một đầu dây nên chịu trọng lực hướng xuống và lực căng dây hướng lên.
+b) Đúng: $P_{1} = 30$ N > $P_{2} = 20$ N nên $m_{1}$ đi xuống, $m_{2}$ đi lên.
+c) Đúng: $a = \frac{\left( m_{1} - m_{2} \right)g}{m_{1} + m_{2}} = \frac{(3 - 2) \cdot 10}{3 + 2} = 2$ m/s².
+d) Sai: Xét vật $m_{2}$: $T - P_{2} = m_{2}a \Rightarrow T = 2 \cdot (10 + 2) = 24$ N.
+Hình: de/hinh/vl10-ck1-de9-h6.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật được ném ngang với tốc độ 8 m/s, chạm đất tại điểm cách vị trí ném 16 m theo phương ngang như hình vẽ. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Độ cao của điểm ném so với mặt đất là bao nhiêu mét?
+Hình: de/hinh/vl10-ck1-de9-h7.png
+Đáp án: 20
+Lời giải: Thời gian rơi: $t = \frac{L}{v_{0}} = \frac{16}{8} = 2$ s. Độ cao của điểm ném: $H = \frac{1}{2}gt^{2} = \frac{1}{2} \cdot 10 \cdot 2^{2} = 20$ m.
+
+Câu 2. Hai lực đồng quy có cùng độ lớn. Biết hợp lực của chúng cũng có độ lớn bằng độ lớn của mỗi lực thành phần. Góc giữa hai lực thành phần là bao nhiêu độ?
+Đáp án: 120
+Lời giải: $F^{2} = F_{1}^{2} + F_{2}^{2} + 2F_{1}F_{2}\cos\alpha$ với $F = F_{1} = F_{2}$. $1 = 2 + 2\cos\alpha \Rightarrow \cos\alpha = - \frac{1}{2} \Rightarrow \alpha = 120^{\circ}$.
+Hình: de/hinh/vl10-ck1-de9-h8.png
+
+Câu 3. Một ô tô khi không chở hàng có khối lượng 2 tấn, khởi hành với gia tốc 0,3 m/s². Khi chở hàng, ô tô khởi hành với gia tốc 0,2 m/s². Biết hợp lực tác dụng lên ô tô trong hai trường hợp có độ lớn bằng nhau. Khối lượng hàng hoá trên xe là bao nhiêu tấn?
+Đáp án: 1
+Lời giải: Hợp lực bằng nhau nên $m_{1}a_{1} = m_{2}a_{2} \Rightarrow m_{2} = \frac{2 \cdot 0{,}3}{0{,}2} = 3$ tấn. Khối lượng hàng hoá: $3 - 2 = 1$ tấn.
+
+Câu 4. Một xe tải có khối lượng 4000 kg va chạm với một xe con có khối lượng 1000 kg. Trong thời gian va chạm, gia tốc trung bình của xe con do lực của xe tải gây ra có độ lớn 12 m/s². Chỉ xét lực tương tác giữa hai xe. Gia tốc trung bình của xe tải có độ lớn bao nhiêu m/s²?
+Đáp án: 3
+Lời giải: Theo định luật 3 Newton, lực tương tác giữa hai xe có độ lớn bằng nhau: $m_{1}a_{1} = m_{2}a_{2}$. $a_{1} = \frac{m_{2}a_{2}}{m_{1}} = \frac{1000 \cdot 12}{4000} = 3$ m/s².
+
+Câu 5. Một khối gỗ trượt thẳng đều trên mặt bàn nằm ngang khi được kéo bằng lực $\overrightarrow{F}$ có độ lớn 12 N theo phương ngang như hình vẽ. Hệ số ma sát trượt giữa khối gỗ và mặt bàn là 0,4. Lấy $g = 10$ m/s². Khối lượng của khối gỗ là bao nhiêu kg?
+Hình: de/hinh/vl10-ck1-de9-h9.png
+Đáp án: 3
+Lời giải: Khối gỗ trượt thẳng đều nên $F_{ms} = F = 12$ N. $F_{ms} = \mu mg \Rightarrow m = \frac{F_{ms}}{\mu g} = \frac{12}{0{,}4 \cdot 10} = 3$ kg.
+Hình: de/hinh/vl10-ck1-de9-h10.png
+
+Câu 6. Một người nhảy dù có khối lượng tổng cộng (người và dù) 70 kg. Sau khi mở dù một thời gian thì người và dù rơi thẳng đều theo phương thẳng đứng như hình vẽ. Bỏ qua lực đẩy Archimedes của không khí. Lấy $g = 10$ m/s². Lực cản của không khí tác dụng lên người và dù khi đó có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de9-h11.png
+Đáp án: 700
+Lời giải: Người và dù rơi thẳng đều nên lực cản cân bằng với trọng lực. $F_{c} = P = mg = 70 \cdot 10 = 700$ N.
+Hình: de/hinh/vl10-ck1-de9-h12.png

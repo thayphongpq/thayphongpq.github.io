@@ -1,0 +1,211 @@
+VẬT LÍ 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 4 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bỏ qua sức cản của không khí. Chuyển động nào sau đây được coi là chuyển động ném ngang?
+A. Quả táo rụng từ trên cành cây xuống đất.
+B. Quả bóng lăn trên mặt sân nằm ngang.
+C. Hòn đá được ném thẳng đứng lên cao.
+*D. Viên bi lăn khỏi mép bàn nằm ngang rồi rơi xuống đất.
+Lời giải: Khi rời mép bàn, viên bi có vận tốc nằm ngang, sau đó chỉ chịu tác dụng của trọng lực nên chuyển động của nó là chuyển động ném ngang. **Chọn D**
+
+Câu 2. Một vật được ném ngang với vận tốc ban đầu ${\overrightarrow{v}}_{0}$. Bỏ qua sức cản của không khí. Chọn hệ toạ độ Oxy có gốc O tại vị trí ném, trục Ox theo hướng ${\overrightarrow{v}}_{0}$, trục Oy thẳng đứng hướng xuống, gốc thời gian là lúc ném. Vận tốc của vật theo trục Oy tại thời điểm $t$ được tính bằng công thức
+A. $v_{y} = \frac{1}{2}gt^{2}$.
+B. $v_{y} = v_{0} + gt$.
+C. $v_{y} = v_{0}$.
+*D. $v_{y} = gt$.
+Lời giải: Theo trục Oy vật rơi tự do, không có vận tốc ban đầu nên $v_{y} = gt$. **Chọn D**
+
+Câu 3. Bỏ qua sức cản của không khí, thời gian rơi của vật bị ném ngang phụ thuộc vào
+*A. độ cao của điểm ném và gia tốc rơi tự do.
+B. khối lượng của vật và tốc độ ném.
+C. khối lượng của vật và độ cao của điểm ném.
+D. tốc độ ném và độ cao của điểm ném.
+Lời giải: Thời gian rơi $t = \sqrt{\frac{2H}{g}}$ chỉ phụ thuộc độ cao $H$ và gia tốc rơi tự do $g$. **Chọn A**
+
+Câu 4. Một vật được ném ngang từ độ cao $H$ với tốc độ $v_{0}$. Bỏ qua sức cản của không khí. Nếu giữ nguyên tốc độ ném và tăng độ cao của điểm ném lên 4 lần thì tầm xa của vật
+A. tăng 16 lần.
+B. không đổi.
+*C. tăng 2 lần.
+D. tăng 4 lần.
+Lời giải: $L = v_{0}\sqrt{\frac{2H}{g}}$ nên $L$ tỉ lệ với $\sqrt{H}$. Khi $H$ tăng 4 lần thì $L$ tăng $\sqrt{4} = 2$ lần. **Chọn C**
+
+Câu 5. Một viên bi lăn theo phương ngang ra khỏi mép một mặt bàn cao 1,25 m so với sàn nhà. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Thời gian từ lúc viên bi rời bàn đến lúc chạm sàn là
+A. 0,25 s.
+B. 1 s.
+C. 0,35 s.
+*D. 0,5 s.
+Lời giải: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 1{,}25}{10}} = 0{,}5$ s. **Chọn D**
+
+Câu 6. Các lực tác dụng lên một vật được gọi là cân bằng khi
+*A. hợp lực của chúng bằng không.
+B. hợp lực của chúng không đổi và khác không.
+C. các lực có độ lớn bằng nhau.
+D. các lực có cùng hướng.
+Lời giải: Các lực cân bằng là các lực có hợp lực bằng $\overrightarrow{0}$. **Chọn A**
+
+Câu 7. Hai lực đồng quy ${\overrightarrow{F}}_{1}$ và ${\overrightarrow{F}}_{2}$ cùng phương, ngược chiều. Độ lớn hợp lực của chúng là
+A. $F = \sqrt{F_{1}^{2} + F_{2}^{2}}$.
+B. $F = F_{1} + F_{2}$.
+C. $F = F_{1}F_{2}$.
+*D. $F = \left| F_{1} - F_{2} \right|$.
+Lời giải: Hai lực cùng phương, ngược chiều thì hợp lực có độ lớn $F = \left| F_{1} - F_{2} \right|$ và hướng theo lực lớn hơn. **Chọn D**
+
+Câu 8. Một vật đặt trên sàn nằm ngang được kéo bằng lực $\overrightarrow{F}$ có độ lớn 40 N, hướng chếch lên hợp với phương ngang góc $60^{\circ}$ như hình vẽ. Thành phần của lực $\overrightarrow{F}$ theo phương ngang có độ lớn là
+Hình: de/hinh/vl10-ck1-de4-h1.png
+A. 34,6 N.
+B. 40 N.
+*C. 20 N.
+D. 80 N.
+Lời giải: $F_{x} = F\cos 60^{\circ} = 40 \cdot 0{,}5 = 20$ N. **Chọn C**
+Hình: de/hinh/vl10-ck1-de4-h2.png
+
+Câu 9. Trong định luật 2 Newton, khối lượng là đại lượng đặc trưng cho
+A. sự nhanh, chậm của chuyển động.
+*B. mức quán tính của vật.
+C. sự thay đổi vận tốc của vật.
+D. tác dụng của vật này lên vật khác.
+Lời giải: Khối lượng là đại lượng đặc trưng cho mức quán tính của vật. **Chọn B**
+
+Câu 10. Một vật đang đứng yên thì chịu tác dụng của một hợp lực không đổi (khác không). Vật sẽ chuyển động
+A. thẳng chậm dần đều.
+*B. thẳng nhanh dần đều.
+C. thẳng đều.
+D. tròn đều.
+Lời giải: Hợp lực không đổi nên gia tốc $\overrightarrow{a} = \frac{\overrightarrow{F}}{m}$ không đổi. Vật bắt đầu từ trạng thái nghỉ nên chuyển động thẳng nhanh dần đều theo hướng của lực. **Chọn B**
+
+Câu 11. Theo định luật 3 Newton, so với độ lớn của lực tác dụng, độ lớn của phản lực luôn
+A. nhỏ hơn.
+B. bằng một nửa.
+*C. bằng nhau.
+D. lớn hơn.
+Lời giải: Theo định luật 3 Newton, lực và phản lực luôn có cùng độ lớn. **Chọn C**
+
+Câu 12. Một ô tô tải va chạm với một ô tô con. Trong thời gian va chạm,
+A. lực và gia tốc của hai xe có độ lớn bằng nhau.
+*B. lực hai xe tác dụng lên nhau có độ lớn bằng nhau, xe con thu gia tốc có độ lớn lớn hơn.
+C. lực xe tải tác dụng lên xe con lớn hơn lực xe con tác dụng lên xe tải.
+D. lực xe con tác dụng lên xe tải lớn hơn lực xe tải tác dụng lên xe con.
+Lời giải: Theo định luật 3 Newton hai lực tương tác có độ lớn bằng nhau. Xe con có khối lượng nhỏ hơn nên thu gia tốc $a = \frac{F}{m}$ lớn hơn. **Chọn B**
+
+Câu 13. Điểm đặt của trọng lực tác dụng lên vật được gọi là
+*A. trọng tâm của vật.
+B. điểm tiếp xúc của vật với mặt đất.
+C. tâm đối xứng của vật.
+D. điểm treo của vật.
+Lời giải: Điểm đặt của trọng lực được gọi là trọng tâm của vật. **Chọn A**
+
+Câu 14. Một vật được treo vào đầu một sợi dây. Lực căng của dây tác dụng lên vật có điểm đặt tại
+A. điểm treo dây trên trần nhà.
+*B. điểm đầu dây tiếp xúc với vật.
+C. trọng tâm của Trái Đất.
+D. trung điểm của sợi dây.
+Lời giải: Lực căng dây tác dụng lên vật đặt tại điểm mà đầu dây tiếp xúc (buộc) với vật. **Chọn B**
+
+Câu 15. Lực ma sát trượt tác dụng lên một vật có hướng
+*A. ngược với hướng chuyển động của vật so với mặt tiếp xúc.
+B. vuông góc với mặt tiếp xúc.
+C. cùng với hướng chuyển động của vật so với mặt tiếp xúc.
+D. luôn thẳng đứng xuống dưới.
+Lời giải: Lực ma sát trượt có phương song song với mặt tiếp xúc và ngược hướng với chuyển động của vật so với mặt tiếp xúc. **Chọn A**
+
+Câu 16. Lốp xe ô tô có các rãnh, gai nhằm mục đích
+*A. tăng ma sát giữa lốp xe và mặt đường, giúp xe không bị trượt.
+B. giảm trọng lượng của xe.
+C. tăng lực cản của không khí lên xe.
+D. giảm ma sát giữa lốp xe và mặt đường để xe chạy nhanh hơn.
+Lời giải: Các rãnh, gai trên lốp làm tăng ma sát giữa lốp và mặt đường (nhất là khi đường ướt), giúp xe bám đường. Đây là ứng dụng ma sát có lợi. **Chọn A**
+
+Câu 17. Thuật ngữ "chất lưu" dùng để chỉ
+A. chất rắn và chất lỏng.
+B. chỉ các chất lỏng.
+*C. chất lỏng và chất khí.
+D. chất rắn và chất khí.
+Lời giải: Chất lưu là thuật ngữ dùng để chỉ chất lỏng và chất khí. **Chọn C**
+
+Câu 18. Một máy bay đang bay thẳng đều theo phương ngang như hình vẽ. Phát biểu nào sau đây đúng?
+Hình: de/hinh/vl10-ck1-de4-h3.png
+A. Lực nâng lớn hơn trọng lực, lực đẩy của động cơ lớn hơn lực cản.
+B. Lực nâng lớn hơn trọng lực, lực đẩy của động cơ cân bằng với lực cản.
+C. Lực nâng cân bằng với trọng lực, lực đẩy của động cơ lớn hơn lực cản.
+*D. Lực nâng cân bằng với trọng lực, lực đẩy của động cơ cân bằng với lực cản.
+Lời giải: Máy bay chuyển động thẳng đều nên hợp lực bằng không. Theo phương thẳng đứng: lực nâng cân bằng trọng lực; theo phương ngang: lực đẩy động cơ cân bằng lực cản. **Chọn D**
+Hình: de/hinh/vl10-ck1-de4-h4.png
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Một vật được thả rơi không vận tốc ban đầu từ độ cao $h$, chạm đất với tốc độ 30 m/s. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s².
+a) Sự rơi của vật là sự rơi tự do, là sự rơi chỉ dưới tác dụng của trọng lực. (Đ)
+b) Vận tốc $v$ và quãng đường rơi $s$ của vật liên hệ với nhau bằng công thức $v^{2} = 2gs$. (Đ)
+c) Vật được thả từ độ cao 90 m. (S)
+d) Trong giây đầu tiên, vật rơi được quãng đường bằng $\frac{1}{9}$ độ cao $h$. (Đ)
+Lời giải: a) Đúng: Vật chỉ chịu tác dụng của trọng lực nên vật rơi tự do.
+b) Đúng: Từ $v^{2} - v_{0}^{2} = 2as$ với $v_{0} = 0$ và $a = g$ ta có $v^{2} = 2gs$.
+c) Sai: $h = \frac{v^{2}}{2g} = \frac{30^{2}}{2 \cdot 10} = 45$ m.
+d) Đúng: Trong giây đầu tiên $s_{1} = \frac{1}{2} \cdot 10 \cdot 1^{2} = 5$ m. Vì $h = 45$ m nên $\frac{s_{1}}{h} = \frac{5}{45} = \frac{1}{9}$.
+
+Câu 2. Một ô tô khách đang chạy thẳng đều thì rẽ phải đột ngột.
+a) Một vật đang chuyển động sẽ tiếp tục chuyển động thẳng đều nếu hợp lực tác dụng lên vật bằng không. (Đ)
+b) Khi xe rẽ phải đột ngột, hành khách trên xe bị nghiêng người sang phải. (S)
+c) Hiện tượng trên thể hiện xu hướng bảo toàn hướng của vận tốc của cơ thể hành khách. (Đ)
+d) Tài xế cần giảm tốc độ trước khi vào khúc cua để hạn chế tác hại của quán tính. (Đ)
+Lời giải: a) Đúng: Theo định luật 1 Newton, khi hợp lực bằng không thì vật giữ nguyên vận tốc: vật đang chuyển động sẽ tiếp tục chuyển động thẳng đều.
+b) Sai: Do quán tính, người có xu hướng giữ nguyên hướng chuyển động cũ nên bị nghiêng sang trái so với xe.
+c) Đúng: Quán tính thể hiện ở xu hướng bảo toàn vận tốc cả về hướng và độ lớn. Ở đây người có xu hướng giữ nguyên hướng vận tốc.
+d) Đúng: Tốc độ càng lớn thì việc đổi hướng đột ngột càng dễ làm người ngã hoặc xe bị trượt, lật. Giảm tốc độ giúp hạn chế tác hại của quán tính.
+
+Câu 3. Một cần cẩu dùng dây cáp nhẹ kéo một thùng hàng có khối lượng 500 kg lên cao theo phương thẳng đứng như hình vẽ. Bỏ qua lực cản của không khí. Lấy $g = 9{,}8$ m/s².
+Hình: de/hinh/vl10-ck1-de4-h5.png
+a) Trọng lực tác dụng lên thùng hàng có điểm đặt tại trọng tâm của thùng hàng. (Đ)
+b) Khi thùng hàng được kéo lên thẳng đều, lực căng dây cáp lớn hơn trọng lượng của thùng hàng. (S)
+c) Khi thùng hàng được kéo lên thẳng đều, lực căng dây cáp có độ lớn 4900 N. (Đ)
+d) Khi thùng hàng được kéo lên nhanh dần đều với gia tốc 0,2 m/s², lực căng dây cáp có độ lớn 5000 N. (Đ)
+Lời giải: a) Đúng: Điểm đặt của trọng lực là trọng tâm của vật.
+b) Sai: Chuyển động thẳng đều nên hợp lực bằng không: lực căng dây bằng trọng lượng của thùng hàng.
+c) Đúng: $T = P = mg = 500 \cdot 9{,}8 = 4900$ N.
+d) Đúng: $T - P = ma \Rightarrow T = m(g + a) = 500 \cdot (9{,}8 + 0{,}2) = 5000$ N.
+Hình: de/hinh/vl10-ck1-de4-h6.png
+
+Câu 4. Một người có khối lượng 50 kg đứng yên trên sàn của một thang máy đang đi lên như hình vẽ. Lấy $g = 10$ m/s².
+Hình: de/hinh/vl10-ck1-de4-h7.png
+a) Người chịu tác dụng của hai lực: trọng lực và phản lực của sàn thang máy. (Đ)
+b) Khi thang máy đi lên nhanh dần đều, phản lực của sàn tác dụng lên người có độ lớn bằng trọng lượng của người. (S)
+c) Khi thang máy đi lên nhanh dần đều với gia tốc 1 m/s², phản lực của sàn tác dụng lên người có độ lớn 550 N. (Đ)
+d) Khi thang máy đi lên chậm dần đều với gia tốc có độ lớn 2 m/s², phản lực của sàn tác dụng lên người có độ lớn 400 N. (Đ)
+Lời giải: a) Đúng: Các lực tác dụng lên người: $\overrightarrow{P}$ hướng xuống và $\overrightarrow{N}$ hướng lên.
+b) Sai: Thang máy đi lên nhanh dần đều nên gia tốc hướng lên: $N - P = ma > 0 \Rightarrow N > P$.
+c) Đúng: $N = m(g + a) = 50 \cdot (10 + 1) = 550$ N.
+d) Đúng: Đi lên chậm dần đều nên gia tốc hướng xuống: $P - N = ma \Rightarrow N = m(g - a) = 50 \cdot (10 - 2) = 400$ N.
+Hình: de/hinh/vl10-ck1-de4-h8.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một hòn đá được ném ngang từ đỉnh một vách đá cao 44,1 m so với mặt biển. Bỏ qua sức cản của không khí. Lấy $g = 9{,}8$ m/s². Sau bao nhiêu giây kể từ lúc ném thì hòn đá chạm mặt biển?
+Đáp án: 3
+Lời giải: Thời gian rơi: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 44{,}1}{9{,}8}} = 3$ s.
+
+Câu 2. Hai dây cáp kéo một cây gỗ bằng hai lực đồng quy vuông góc với nhau như hình vẽ. Lực kéo của dây thứ nhất có độ lớn $F_{1} = 300$ N. Hợp lực của hai lực kéo có độ lớn 500 N. Lực kéo của dây thứ hai có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de4-h9.png
+Đáp án: 400
+Lời giải: Hai lực vuông góc với nhau nên $F^{2} = F_{1}^{2} + F_{2}^{2}$. $F_{2} = \sqrt{F^{2} - F_{1}^{2}} = \sqrt{500^{2} - 300^{2}} = 400$ N.
+Hình: de/hinh/vl10-ck1-de4-h10.png
+
+Câu 3. Lực $\overrightarrow{F}$ truyền cho vật khối lượng $m_{1}$ gia tốc có độ lớn 6 m/s², truyền cho vật khối lượng $m_{2}$ gia tốc có độ lớn 3 m/s². Lực $\overrightarrow{F}$ truyền cho vật khối lượng $m = m_{1} + m_{2}$ gia tốc có độ lớn bao nhiêu m/s²?
+Đáp án: 2
+Lời giải: $m_{1} = \frac{F}{6}$; $m_{2} = \frac{F}{3}$. $m = m_{1} + m_{2} = \frac{F}{6} + \frac{F}{3} = \frac{F}{2} \Rightarrow a = \frac{F}{m} = 2$ m/s².
+
+Câu 4. Một quả bóng có khối lượng 0,5 kg bay theo phương ngang với tốc độ 10 m/s đến đập vuông góc vào một bức tường thẳng đứng rồi bật ngược trở lại với tốc độ 8 m/s như hình vẽ. Thời gian va chạm là 0,05 s. Lực trung bình do quả bóng tác dụng lên tường có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de4-h11.png
+Đáp án: 180
+Lời giải: Chọn chiều dương là chiều bóng bật ra. Gia tốc trung bình của bóng: $a = \frac{8 - ( - 10)}{0{,}05} = 360$ m/s². Lực tường tác dụng lên bóng: $F = ma = 0{,}5 \cdot 360 = 180$ N. Theo định luật 3 Newton, lực bóng tác dụng lên tường có độ lớn $F\prime = F = 180$ N.
+Hình: de/hinh/vl10-ck1-de4-h12.png
+
+Câu 5. Một vật có khối lượng 5 kg nằm yên trên mặt bàn nằm ngang khi chịu tác dụng của lực kéo có độ lớn 15 N theo phương ngang như hình vẽ. Lực ma sát nghỉ tác dụng lên vật có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de4-h13.png
+Đáp án: 15
+Lời giải: Vật đứng yên nên lực ma sát nghỉ cân bằng với lực kéo theo phương ngang. $F_{msn} = F = 15$ N.
+Hình: de/hinh/vl10-ck1-de4-h14.png
+
+Câu 6. Treo một vật vào lực kế. Khi vật ở ngoài không khí, lực kế chỉ 8 N. Khi vật được nhúng chìm hoàn toàn trong nước (không chạm đáy bình) như hình vẽ, lực kế chỉ 5 N. Bỏ qua lực đẩy của không khí. Lực đẩy Archimedes (Acsimet) của nước tác dụng lên vật có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de4-h15.png
+Đáp án: 3
+Lời giải: Ngoài không khí, số chỉ lực kế bằng trọng lượng của vật: $P = 8$ N. Trong nước, vật cân bằng: $T + F_{A} = P \Rightarrow F_{A} = P - T = 8 - 5 = 3$ N.
+Hình: de/hinh/vl10-ck1-de4-h16.png

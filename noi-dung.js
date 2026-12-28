@@ -526,6 +526,16 @@ const DE_THI = [
   { ten: "Vật lý 11 – Thi thử giữa học kì 1 – Chuyên Lý Tự Trọng Cần Thơ", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-gk1-chuyen-ltt-cantho.txt", thoiGian: 50, ngay: "2026-12-25" },
   { ten: "Vật lý 11 – Thi thử giữa học kì 1 – Phan Châu Trinh Đà Nẵng", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-gk1-phan-chau-trinh-danang.txt", thoiGian: 50, ngay: "2026-12-25" },
   { ten: "Vật lý 10 – Kiểm tra giữa học kì 1 – Đề 2K11 số 19", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-gk1-2k11-so19.txt", thoiGian: 50, ngay: "2026-12-25" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 1", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de1.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 2", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de2.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 3", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de3.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 4", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de4.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 5", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de5.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 6", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de6.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 7", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de7.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 8", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de8.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 9", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de9.txt", thoiGian: 45, ngay: "2026-12-15" },
+  { ten: "Vật lý 10 – Kiểm tra cuối học kì 1 – Đề 10", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-ck1-de10.txt", thoiGian: 45, ngay: "2026-12-15" },
   { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 1", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de1.txt", thoiGian: 45, ngay: "2026-12-22" },
   { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 2", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de2.txt", thoiGian: 45, ngay: "2026-12-22" },
   { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 3", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de3.txt", thoiGian: 45, ngay: "2026-12-22" },
@@ -1175,8 +1185,8 @@ const DE_AZOTA = {
    ma: phần cuối của link Azota (giống DE_AZOTA ở trên). */
 const DE_DINH_KI = [
   { mon: "Vật lý", lop: "10", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề", de: [
-    { so: "1", ma: "r7712p" }, { so: "2", ma: "hkbhnq" }, { so: "3", ma: "cc4ck3" }, { so: "4", ma: "rdzngm" }, { so: "5", ma: "tf1wkq" },
-    { so: "6", ma: "rdkhbx" }, { so: "7", ma: "zwkmg5" }, { so: "8", ma: "zoyui2" }, { so: "9", ma: "o5mytm" }, { so: "10", ma: "5em9yy" },
+    { so: "1", ma: "r7712p", tep: "de/vl10-ck1-de1.txt" }, { so: "2", ma: "hkbhnq", tep: "de/vl10-ck1-de2.txt" }, { so: "3", ma: "cc4ck3", tep: "de/vl10-ck1-de3.txt" }, { so: "4", ma: "rdzngm", tep: "de/vl10-ck1-de4.txt" }, { so: "5", ma: "tf1wkq", tep: "de/vl10-ck1-de5.txt" },
+    { so: "6", ma: "rdkhbx", tep: "de/vl10-ck1-de6.txt" }, { so: "7", ma: "zwkmg5", tep: "de/vl10-ck1-de7.txt" }, { so: "8", ma: "zoyui2", tep: "de/vl10-ck1-de8.txt" }, { so: "9", ma: "o5mytm", tep: "de/vl10-ck1-de9.txt" }, { so: "10", ma: "5em9yy", tep: "de/vl10-ck1-de10.txt" },
   ] },
   { mon: "Vật lý", lop: "10", ten: "Đề thi thử giữa học kì 1 của các trường", nam: "2026 – 2027", ghiChu: "50 phút mỗi đề; đề TTLT có phần tự luận", de: [
     { so: "TTLT ĐHSP Hà Nội mã 01", ma: "xkslqa", tep: "de/vl10-gk1-ttlt-ma01.txt" }, { so: "TTLT ĐHSP Hà Nội mã 02", ma: "lkkf4n", tep: "de/vl10-gk1-ttlt-ma02.txt" }, { so: "TTLT ĐHSP Hà Nội mã 03", ma: "9bzxl4", tep: "de/vl10-gk1-ttlt-ma03.txt" },

@@ -1,0 +1,206 @@
+VẬT LÍ 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 8 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Một vật được ném ngang, bỏ qua sức cản của không khí. Trong khi bay, gia tốc của vật có
+*A. phương thẳng đứng, chiều từ trên xuống.
+B. phương tiếp tuyến với quỹ đạo của vật.
+C. phương nằm ngang, ngược chiều với vận tốc ban đầu.
+D. phương nằm ngang, cùng chiều với vận tốc ban đầu.
+Lời giải: Vật chỉ chịu tác dụng của trọng lực nên gia tốc của vật là gia tốc rơi tự do $\overrightarrow{g}$, có phương thẳng đứng, chiều từ trên xuống. **Chọn A**
+
+Câu 2. Một vật được ném ngang với vận tốc ban đầu ${\overrightarrow{v}}_{0}$. Bỏ qua sức cản của không khí. Chọn hệ toạ độ Oxy có gốc O tại vị trí ném, trục Ox theo hướng ${\overrightarrow{v}}_{0}$, trục Oy thẳng đứng hướng xuống, gốc thời gian là lúc ném. Phương trình quỹ đạo của vật là
+A. $y = \frac{v_{0}^{2}}{2g}x^{2}$.
+B. $y = \frac{g}{v_{0}^{2}}x^{2}$.
+*C. $y = \frac{g}{2v_{0}^{2}}x^{2}$.
+D. $y = \frac{g}{2v_{0}}x^{2}$.
+Lời giải: Từ $x = v_{0}t \Rightarrow t = \frac{x}{v_{0}}$. Thay vào $y = \frac{1}{2}gt^{2}$ được $y = \frac{g}{2v_{0}^{2}}x^{2}$. **Chọn C**
+
+Câu 3. Thí nghiệm thả rơi một viên bi và ném ngang một viên bi khác từ cùng độ cao, cùng lúc, thấy hai viên bi luôn ở cùng độ cao tại mọi thời điểm. Thí nghiệm này chứng tỏ trong chuyển động ném ngang, chuyển động thành phần theo phương ngang
+A. làm cho vật rơi nhanh hơn theo phương thẳng đứng.
+B. cũng là chuyển động rơi tự do.
+*C. không ảnh hưởng đến chuyển động thành phần theo phương thẳng đứng.
+D. làm cho vật rơi chậm hơn theo phương thẳng đứng.
+Lời giải: Viên bi ném ngang rơi theo phương thẳng đứng giống hệt viên bi được thả, nên chuyển động theo phương ngang không ảnh hưởng đến chuyển động theo phương thẳng đứng (hai thành phần độc lập với nhau). **Chọn C**
+
+Câu 4. Hai vật được ném ngang từ các độ cao $h_{1}$, $h_{2}$ tại cùng một nơi và có thời gian rơi $t_{1} = 3t_{2}$. Bỏ qua sức cản của không khí. Hệ thức nào sau đây đúng?
+A. $h_{1} = 3h_{2}$.
+*B. $h_{1} = 9h_{2}$.
+C. $h_{2} = 3h_{1}$.
+D. $h_{2} = 9h_{1}$.
+Lời giải: $h = \frac{1}{2}gt^{2} \Rightarrow \frac{h_{1}}{h_{2}} = \left( \frac{t_{1}}{t_{2}} \right)^{2} = 3^{2} = 9 \Rightarrow h_{1} = 9h_{2}$. **Chọn B**
+
+Câu 5. Một vật được ném ngang với tốc độ 30 m/s từ độ cao đủ lớn. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Sau 4 s kể từ lúc ném (vật chưa chạm đất), tốc độ của vật là
+A. 70 m/s.
+B. 40 m/s.
+C. 10 m/s.
+*D. 50 m/s.
+Lời giải: $v_{x} = 30$ m/s; $v_{y} = gt = 10 \cdot 4 = 40$ m/s. Tốc độ: $v = \sqrt{30^{2} + 40^{2}} = 50$ m/s. **Chọn D**
+
+Câu 6. Lực thay thế cho các lực tác dụng đồng thời vào cùng một vật và có tác dụng giống hệt các lực ấy được gọi là
+*A. hợp lực.
+B. lực thành phần.
+C. lực cân bằng.
+D. phản lực.
+Lời giải: Lực thay thế trong phép tổng hợp lực được gọi là hợp lực. **Chọn A**
+
+Câu 7. Hai lực đồng quy có độ lớn không đổi. Hợp lực của chúng có độ lớn lớn nhất khi hai lực
+A. vuông góc với nhau.
+*B. cùng phương, cùng chiều.
+C. hợp với nhau một góc $120^{\circ}$.
+D. cùng phương, ngược chiều.
+Lời giải: $F^{2} = F_{1}^{2} + F_{2}^{2} + 2F_{1}F_{2}\cos\alpha$ lớn nhất khi $\cos\alpha = 1$, tức $\alpha = 0^{\circ}$: hai lực cùng phương, cùng chiều. **Chọn B**
+
+Câu 8. Trong trò chơi kéo co, tại một thời điểm, đội bên trái kéo sợi dây với lực 300 N hướng sang trái, đội bên phải kéo sợi dây với lực 340 N hướng sang phải như hình vẽ. Hợp lực của hai lực này có
+Hình: de/hinh/vl10-ck1-de8-h1.png
+A. độ lớn 40 N, hướng sang trái.
+B. độ lớn 640 N, hướng sang phải.
+C. độ lớn 640 N, hướng sang trái.
+*D. độ lớn 40 N, hướng sang phải.
+Lời giải: Hai lực cùng phương, ngược chiều: $F = 340 - 300 = 40$ N, hướng theo lực lớn hơn, tức hướng sang phải. **Chọn D**
+
+Câu 9. Phát biểu nào sau đây đúng khi nói về khối lượng của một vật?
+*A. Khối lượng là đại lượng vô hướng, dương và không đổi đối với mỗi vật.
+B. Khối lượng có đơn vị là niutơn.
+C. Khối lượng thay đổi theo tốc độ rơi của vật.
+D. Khối lượng là đại lượng vectơ, cùng hướng với gia tốc.
+Lời giải: Khối lượng là đại lượng vô hướng, dương, không đổi đối với mỗi vật, có đơn vị là kg. **Chọn A**
+
+Câu 10. Một vật khối lượng $m$ chịu tác dụng đồng thời của hai lực ${\overrightarrow{F}}_{1}$ và ${\overrightarrow{F}}_{2}$. Gia tốc của vật được xác định bằng biểu thức
+A. $a = \frac{F_{1}F_{2}}{m}$.
+B. $\overrightarrow{a} = m\left( {\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2} \right)$.
+C. $\overrightarrow{a} = \frac{{\overrightarrow{F}}_{1} - {\overrightarrow{F}}_{2}}{m}$.
+*D. $\overrightarrow{a} = \frac{{\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2}}{m}$.
+Lời giải: Theo định luật 2 Newton, $\overrightarrow{a} = \frac{\overrightarrow{F}}{m}$ với $\overrightarrow{F} = {\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2}$ là hợp lực. **Chọn D**
+
+Câu 11. Theo định luật 3 Newton, khi vật A tác dụng lên vật B một lực thì vật B
+A. cũng tác dụng lại A một lực cùng giá, cùng độ lớn, cùng chiều.
+B. cũng tác dụng lại A một lực cùng giá, ngược chiều, độ lớn nhỏ hơn.
+C. không tác dụng lại A nếu vật B đứng yên.
+*D. cũng tác dụng lại A một lực cùng giá, cùng độ lớn, ngược chiều.
+Lời giải: Nội dung định luật 3 Newton: khi vật A tác dụng lên vật B một lực thì đồng thời vật B tác dụng trở lại vật A một lực; hai lực này cùng giá, cùng độ lớn, ngược chiều. **Chọn D**
+
+Câu 12. Khi đấm tay mạnh vào tường, ta cảm thấy đau tay vì
+A. lực tay tác dụng lên tường đặt vào chính tay ta.
+B. tường không tác dụng lực lên tay nên tay bị hẫng.
+*C. tường tác dụng lại tay một lực có độ lớn bằng lực tay tác dụng lên tường.
+D. lực tay tác dụng lên tường lớn hơn lực tường tác dụng lên tay.
+Lời giải: Theo định luật 3 Newton, tay tác dụng lên tường một lực thì tường tác dụng lại tay một lực cùng độ lớn, ngược chiều. Lực này đặt lên tay làm ta thấy đau. **Chọn C**
+
+Câu 13. Tại cùng một nơi trên mặt đất, trọng lượng của các vật
+*A. tỉ lệ thuận với khối lượng của chúng.
+B. bằng nhau dù khối lượng khác nhau.
+C. tỉ lệ thuận với bình phương khối lượng của chúng.
+D. tỉ lệ nghịch với khối lượng của chúng.
+Lời giải: $P = mg$. Tại cùng một nơi, $g$ như nhau nên $P$ tỉ lệ thuận với $m$. **Chọn A**
+
+Câu 14. Phát biểu nào sau đây về lực căng dây là sai?
+A. Lực căng có phương trùng với sợi dây.
+*B. Lực căng có chiều hướng từ phần giữa ra hai đầu dây.
+C. Lực căng tác dụng lên vật đặt tại điểm đầu dây tiếp xúc với vật.
+D. Lực căng xuất hiện khi dây bị kéo.
+Lời giải: Lực căng hướng từ hai đầu dây vào phần giữa của sợi dây, không phải từ giữa ra hai đầu. **Chọn B**
+
+Câu 15. Một vật nằm yên trên mặt sàn nằm ngang, tăng dần lực kéo vật theo phương ngang từ 0. Vật bắt đầu trượt khi lực kéo
+A. nhỏ hơn lực ma sát trượt.
+B. bằng trọng lượng của vật.
+C. bằng một nửa lực ma sát nghỉ cực đại.
+*D. lớn hơn lực ma sát nghỉ cực đại.
+Lời giải: Lực ma sát nghỉ có một giá trị cực đại. Khi lực kéo lớn hơn giá trị này thì vật bắt đầu trượt. **Chọn D**
+
+Câu 16. Khi mặt đường bị trơn do bùn, người ta thường rắc cát lên mặt đường nhằm
+A. làm tăng áp lực của xe lên mặt đường.
+*B. làm tăng hệ số ma sát giữa bánh xe và mặt đường.
+C. làm giảm trọng lượng của xe.
+D. làm giảm hệ số ma sát giữa bánh xe và mặt đường.
+Lời giải: Rắc cát làm thay đổi tình trạng mặt tiếp xúc (nhám hơn), tăng hệ số ma sát nên xe không bị trượt. **Chọn B**
+
+Câu 17. Lực đẩy Archimedes (Acsimet) của nước tác dụng lên vật nhúng trong nước có
+A. phương thẳng đứng, chiều từ trên xuống.
+B. phương nằm ngang, cùng chiều dòng nước.
+*C. phương thẳng đứng, chiều từ dưới lên.
+D. phương nằm ngang, ngược chiều dòng nước.
+Lời giải: Lực đẩy Archimedes có phương thẳng đứng, chiều từ dưới lên trên. **Chọn C**
+
+Câu 18. Thân cá và thân tàu ngầm đều có dạng thon dài, thuôn về hai đầu. Hình dạng này có tác dụng
+A. làm giảm trọng lượng của cá và tàu ngầm.
+B. làm tăng lực cản của nước.
+*C. làm giảm lực cản của nước.
+D. làm mất lực đẩy Archimedes của nước.
+Lời giải: Lực cản của nước phụ thuộc hình dạng của vật. Dạng thon dài, thuôn hai đầu giúp giảm lực cản của nước. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hình bên là đồ thị vận tốc -- thời gian của một vật được thả rơi tự do tại nơi có gia tốc rơi tự do $g = 9{,}8$ m/s².
+Hình: de/hinh/vl10-ck1-de8-h2.png
+a) Chuyển động rơi tự do của vật không có vận tốc ban đầu. (Đ)
+b) Độ dốc của đồ thị vận tốc -- thời gian có giá trị bằng gia tốc rơi tự do. (Đ)
+c) Quãng đường vật rơi được trong 2 s đầu là 39,2 m. (S)
+d) Nếu vật chạm đất sau 3 s thì vật được thả từ độ cao 44,1 m. (Đ)
+Lời giải: a) Đúng: Đồ thị đi qua gốc toạ độ: khi $t = 0$ thì $v = 0$.
+b) Đúng: $v = gt$ nên độ dốc của đồ thị là $\frac{\Delta v}{\Delta t} = \frac{19{,}6}{2} = 9{,}8$ m/s², bằng $g$.
+c) Sai: Quãng đường bằng diện tích dưới đồ thị: $s = \frac{1}{2} \cdot 2 \cdot 19{,}6 = 19{,}6$ m.
+d) Đúng: $h = \frac{1}{2}gt^{2} = \frac{1}{2} \cdot 9{,}8 \cdot 3^{2} = 44{,}1$ m.
+
+Câu 2. Sau khi rửa rau, người ta cho rau vào rổ, vung mạnh rổ rồi dừng lại đột ngột để nước văng ra khỏi rau.
+a) Do có quán tính, mọi vật đều có xu hướng bảo toàn trạng thái đứng yên hay chuyển động của mình. (Đ)
+b) Khi rổ rau dừng lại đột ngột, các giọt nước tiếp tục chuyển động nên văng ra khỏi rau. (Đ)
+c) Các giọt nước văng ra là do khi dừng lại, rổ rau tác dụng thêm lên chúng một lực đẩy ra ngoài theo chiều chuyển động. (S)
+d) Việc giũ mạnh quần áo để bụi bay ra cũng là ứng dụng quán tính có lợi tương tự như trên. (Đ)
+Lời giải: a) Đúng: Quán tính là tính chất của các vật có xu hướng bảo toàn vận tốc.
+b) Đúng: Các giọt nước có xu hướng giữ nguyên vận tốc đang có nên tiếp tục chuyển động và tách khỏi rau.
+c) Sai: Không có lực đẩy thêm nào theo chiều chuyển động. Nước văng ra do quán tính.
+d) Đúng: Khi áo đổi chiều hoặc dừng đột ngột, bụi tiếp tục chuyển động do quán tính nên tách khỏi áo.
+
+Câu 3. Một người dùng sợi dây thừng nhẹ kéo một gàu nước có khối lượng 12 kg từ dưới giếng lên theo phương thẳng đứng như hình vẽ. Dây chịu được lực căng tối đa 150 N. Bỏ qua lực cản của không khí. Lấy $g = 10$ m/s².
+Hình: de/hinh/vl10-ck1-de8-h3.png
+a) Lực căng dây tác dụng lên gàu nước có phương thẳng đứng, chiều từ dưới lên. (Đ)
+b) Khi giữ gàu nước đứng yên (gàu đã ra khỏi mặt nước), lực căng dây cân bằng với trọng lực và có độ lớn 120 N. (Đ)
+c) Khi kéo gàu nước lên nhanh dần đều với gia tốc 2 m/s² thì dây không bị đứt. (Đ)
+d) Gia tốc lớn nhất có thể kéo gàu nước lên mà dây không đứt là 3 m/s². (S)
+Lời giải: a) Đúng: Lực căng có phương trùng với dây, hướng từ đầu dây (gàu nước) vào phần giữa của dây, tức là hướng lên.
+b) Đúng: Gàu đứng yên: $T = P = mg = 12 \cdot 10 = 120$ N.
+c) Đúng: $T = m(g + a) = 12 \cdot (10 + 2) = 144$ N < 150 N nên dây không đứt.
+d) Sai: $T = m(g + a) \leq 150 \Rightarrow a \leq \frac{150}{12} - 10 = 2{,}5$ m/s².
+Hình: de/hinh/vl10-ck1-de8-h4.png
+
+Câu 4. Từ chân một mặt phẳng nghiêng góc $\alpha$ so với phương ngang, một vật được truyền vận tốc ban đầu $v_{0} = 10$ m/s hướng lên dọc theo mặt phẳng nghiêng như hình vẽ, với $\sin\alpha = 0{,}6$; $\cos\alpha = 0{,}8$. Hệ số ma sát trượt giữa vật và mặt phẳng nghiêng là 0,25. Mặt phẳng nghiêng đủ dài, bỏ qua lực cản của không khí. Lấy $g = 10$ m/s².
+Hình: de/hinh/vl10-ck1-de8-h5.png
+a) Trong khi trượt lên, vật chịu tác dụng của ba lực: trọng lực, phản lực của mặt phẳng nghiêng và lực ma sát trượt. (Đ)
+b) Trong khi vật trượt lên, lực ma sát trượt hướng xuống theo mặt phẳng nghiêng. (Đ)
+c) Trong khi vật trượt lên, gia tốc của vật có độ lớn 4 m/s². (S)
+d) Quãng đường dài nhất vật đi lên được trên mặt phẳng nghiêng là 6,25 m. (Đ)
+Lời giải: a) Đúng: Sau khi được truyền vận tốc, không còn lực đẩy. Các lực tác dụng: $\overrightarrow{P}$, $\overrightarrow{N}$ và ${\overrightarrow{F}}_{ms}$.
+b) Đúng: Lực ma sát trượt ngược hướng chuyển động; vật đi lên nên lực ma sát hướng xuống theo mặt phẳng nghiêng.
+c) Sai: $a = g\left( \sin\alpha + \mu\cos\alpha \right) = 10 \cdot (0{,}6 + 0{,}25 \cdot 0{,}8) = 8$ m/s², hướng xuống theo mặt phẳng nghiêng.
+d) Đúng: $s = \frac{v_{0}^{2}}{2a} = \frac{10^{2}}{2 \cdot 8} = 6{,}25$ m.
+Hình: de/hinh/vl10-ck1-de8-h6.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một vật được ném ngang với tốc độ 15 m/s từ độ cao 20 m so với mặt đất như hình vẽ. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Tầm xa của vật là bao nhiêu mét?
+Hình: de/hinh/vl10-ck1-de8-h7.png
+Đáp án: 30
+Lời giải: Thời gian rơi: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 20}{10}} = 2$ s. Tầm xa: $L = v_{0}t = 15 \cdot 2 = 30$ m.
+
+Câu 2. Hai người kéo một chiếc xe bằng hai lực đồng quy có độ lớn 80 N và 30 N, hợp với nhau một góc $120^{\circ}$ như hình vẽ. Hợp lực của hai lực kéo có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de8-h8.png
+Đáp án: 70
+Lời giải: $F = \sqrt{80^{2} + 30^{2} + 2 \cdot 80 \cdot 30 \cdot \cos 120^{\circ}} = \sqrt{6400 + 900 - 2400} = \sqrt{4900} = 70$ N.
+Hình: de/hinh/vl10-ck1-de8-h9.png
+
+Câu 3. Hợp lực không đổi tác dụng lên một vật có khối lượng 4 kg làm tốc độ của vật tăng từ 2 m/s lên 8 m/s trong 3 s. Biết vật chuyển động thẳng theo một chiều. Hợp lực có độ lớn bao nhiêu N?
+Đáp án: 8
+Lời giải: Gia tốc: $a = \frac{v - v_{0}}{t} = \frac{8 - 2}{3} = 2$ m/s². Hợp lực: $F = ma = 4 \cdot 2 = 8$ N.
+
+Câu 4. Hai xe nhỏ A và B có gắn nam châm, khối lượng lần lượt là 0,2 kg và 0,3 kg, đặt trên mặt bàn nằm ngang nhẵn và hút nhau. Tại một thời điểm, xe A có gia tốc với độ lớn 1,5 m/s². Khi đó gia tốc của xe B có độ lớn bao nhiêu m/s²?
+Đáp án: 1
+Lời giải: Theo định luật 3 Newton, lực hút giữa hai xe có độ lớn bằng nhau: $m_{A}a_{A} = m_{B}a_{B}$. $a_{B} = \frac{0{,}2 \cdot 1{,}5}{0{,}3} = 1$ m/s².
+
+Câu 5. Khi áp lực của một vật lên mặt sàn là 200 N thì lực ma sát trượt tác dụng lên vật có độ lớn 40 N. Nếu áp lực của vật lên mặt sàn đó tăng lên đến 300 N thì lực ma sát trượt tác dụng lên vật có độ lớn bao nhiêu N?
+Đáp án: 60
+Lời giải: Hệ số ma sát trượt: $\mu = \frac{40}{200} = 0{,}2$, không đổi khi áp lực thay đổi. Lực ma sát trượt lúc sau: $F_{ms}\prime = \mu N\prime = 0{,}2 \cdot 300 = 60$ N.
+
+Câu 6. Một khinh khí cầu có khối lượng tổng cộng 300 kg đang lơ lửng đứng yên trong không khí như hình vẽ. Lấy $g = 9{,}8$ m/s². Lực đẩy Archimedes (Acsimet) của không khí tác dụng lên khí cầu có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de8-h10.png
+Đáp án: 2940
+Lời giải: Khí cầu đứng yên nên lực đẩy Archimedes cân bằng với trọng lực. $F_{A} = P = mg = 300 \cdot 9{,}8 = 2940$ N.
+Hình: de/hinh/vl10-ck1-de8-h11.png

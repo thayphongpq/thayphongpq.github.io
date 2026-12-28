@@ -1,0 +1,206 @@
+VẬT LÍ 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 3 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bỏ qua sức cản của không khí, quỹ đạo của vật bị ném ngang có dạng là
+*A. một nhánh của đường parabol.
+B. một đường thẳng đứng.
+C. một cung tròn.
+D. một đường thẳng nằm ngang.
+Lời giải: Phương trình quỹ đạo $y = \frac{g}{2v_{0}^{2}}x^{2}$ là phương trình của đường parabol, nên quỹ đạo là một nhánh parabol. **Chọn A**
+
+Câu 2. Một vật được ném ngang với vận tốc ban đầu ${\overrightarrow{v}}_{0}$. Bỏ qua sức cản của không khí. Chọn hệ toạ độ Oxy có gốc O tại vị trí ném, trục Ox theo hướng ${\overrightarrow{v}}_{0}$, trục Oy thẳng đứng hướng xuống, gốc thời gian là lúc ném. Gia tốc của vật theo hai trục Ox và Oy lần lượt là
+A. $a_{x} = 0$; $a_{y} = 0$.
+B. $a_{x} = g$; $a_{y} = g$.
+C. $a_{x} = g$; $a_{y} = 0$.
+*D. $a_{x} = 0$; $a_{y} = g$.
+Lời giải: Vật chỉ chịu tác dụng của trọng lực (thẳng đứng, hướng xuống) nên $a_{x} = 0$ và $a_{y} = g$. **Chọn D**
+
+Câu 3. Tầm xa của vật bị ném ngang là
+A. độ cao của điểm ném so với mặt đất.
+*B. khoảng cách theo phương ngang từ điểm ném đến điểm chạm đất.
+C. độ dài quỹ đạo từ điểm ném đến điểm chạm đất.
+D. độ dài đoạn thẳng nối điểm ném với điểm chạm đất.
+Lời giải: Tầm xa là khoảng cách xa nhất theo phương ngang mà vật đạt được, tính từ điểm ném (theo phương ngang) đến điểm chạm đất. **Chọn B**
+
+Câu 4. Hai vật được ném ngang từ các độ cao $h_{1}$ và $h_{2} = 4h_{1}$ tại cùng một nơi. Bỏ qua sức cản của không khí. Tỉ số thời gian rơi $\frac{t_{2}}{t_{1}}$ bằng
+A. 16.
+B. 4.
+C. 0,5.
+*D. 2.
+Lời giải: $t = \sqrt{\frac{2h}{g}} \Rightarrow \frac{t_{2}}{t_{1}} = \sqrt{\frac{h_{2}}{h_{1}}} = \sqrt{4} = 2$. **Chọn D**
+
+Câu 5. Một vật được ném ngang. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Sau 0,5 s kể từ lúc ném (vật chưa chạm đất), vật đã rơi theo phương thẳng đứng một đoạn là
+A. 5 m.
+*B. 1,25 m.
+C. 0,25 m.
+D. 2,5 m.
+Lời giải: Theo phương thẳng đứng: $y = \frac{1}{2}gt^{2} = \frac{1}{2} \cdot 10 \cdot 0{,}5^{2} = 1{,}25$ m. **Chọn B**
+
+Câu 6. Hai lực cân bằng là hai lực
+*A. cùng tác dụng lên một vật, cùng giá, cùng độ lớn và ngược chiều.
+B. tác dụng lên hai vật khác nhau, cùng giá, cùng độ lớn và ngược chiều.
+C. cùng tác dụng lên một vật, cùng giá, cùng độ lớn và cùng chiều.
+D. cùng tác dụng lên một vật, cùng giá, khác độ lớn và ngược chiều.
+Lời giải: Hai lực cân bằng cùng tác dụng lên một vật, cùng giá, cùng độ lớn, ngược chiều; hợp lực của chúng bằng không. **Chọn A**
+
+Câu 7. Hai lực đồng quy ${\overrightarrow{F}}_{1}$ và ${\overrightarrow{F}}_{2}$ cùng phương, cùng chiều. Độ lớn hợp lực của chúng là
+A. $F = \left| F_{1} - F_{2} \right|$.
+*B. $F = F_{1} + F_{2}$.
+C. $F = \sqrt{F_{1}^{2} + F_{2}^{2}}$.
+D. $F = \frac{F_{1} + F_{2}}{2}$.
+Lời giải: Hai lực cùng phương, cùng chiều thì hợp lực cùng chiều với hai lực và có độ lớn $F = F_{1} + F_{2}$. **Chọn B**
+
+Câu 8. Một vật có trọng lượng $P$ đặt trên mặt phẳng nghiêng góc $\alpha$ so với phương ngang như hình vẽ. Phân tích trọng lực thành hai thành phần vuông góc, thành phần song song với mặt phẳng nghiêng có độ lớn là
+Hình: de/hinh/vl10-ck1-de3-h1.png
+A. $P\cos\alpha$.
+B. $P\tan\alpha$.
+*C. $P\sin\alpha$.
+D. $P$.
+Lời giải: Từ hình phân tích lực: thành phần song song với mặt phẳng nghiêng $P_{x} = P\sin\alpha$; thành phần vuông góc với mặt phẳng nghiêng $P_{y} = P\cos\alpha$. **Chọn C**
+Hình: de/hinh/vl10-ck1-de3-h2.png
+
+Câu 9. Trong hệ SI, 1 N bằng
+*A. 1 kg·m/s².
+B. 1 kg·m²/s.
+C. 1 kg·m²/s².
+D. 1 kg·m/s.
+Lời giải: Từ $F = ma$: 1 N = 1 kg · 1 m/s² = 1 kg·m/s². **Chọn A**
+
+Câu 10. Khi hợp lực tác dụng lên một vật bằng không thì gia tốc của vật
+A. không đổi và khác không.
+*B. bằng không.
+C. giảm dần.
+D. tăng dần.
+Lời giải: $\overrightarrow{a} = \frac{\overrightarrow{F}}{m}$, khi $\overrightarrow{F} = \overrightarrow{0}$ thì $\overrightarrow{a} = \overrightarrow{0}$. **Chọn B**
+
+Câu 11. Lực và phản lực không phải là hai lực cân bằng vì chúng
+*A. tác dụng lên hai vật khác nhau.
+B. không cùng giá.
+C. có độ lớn khác nhau.
+D. cùng chiều với nhau.
+Lời giải: Lực và phản lực cùng giá, cùng độ lớn, ngược chiều nhưng đặt lên hai vật khác nhau nên không cân bằng nhau. **Chọn A**
+
+Câu 12. Khi chèo thuyền, mái chèo đẩy nước về phía sau. Thuyền tiến về phía trước là do
+A. trọng lực tác dụng lên thuyền hướng về phía trước.
+B. mái chèo tác dụng lên nước một lực hướng về phía sau.
+C. nước tác dụng lại mái chèo một lực lớn hơn lực mái chèo đẩy nước.
+*D. nước tác dụng lại mái chèo một lực hướng về phía trước.
+Lời giải: Theo định luật 3 Newton, nước tác dụng lại mái chèo một lực cùng độ lớn, hướng về phía trước. Lực này đặt lên mái chèo (gắn với thuyền) nên làm thuyền tiến lên. **Chọn D**
+
+Câu 13. Một vật khối lượng $m$ đặt tại nơi có gia tốc rơi tự do $\overrightarrow{g}$. Công thức tính trọng lực tác dụng lên vật là
+A. $P = \frac{m}{g}$.
+B. $\overrightarrow{P} = - m\overrightarrow{g}$.
+*C. $\overrightarrow{P} = m\overrightarrow{g}$.
+D. $\overrightarrow{P} = \frac{\overrightarrow{g}}{m}$.
+Lời giải: Trọng lực $\overrightarrow{P} = m\overrightarrow{g}$, độ lớn $P = mg$. **Chọn C**
+
+Câu 14. Lực căng ở hai đầu một sợi dây đang bị kéo căng có chiều hướng
+A. từ phần giữa ra hai đầu của sợi dây.
+B. từ đầu trên xuống đầu dưới của sợi dây.
+*C. từ hai đầu dây vào phần giữa của sợi dây.
+D. vuông góc và đi ra xa sợi dây.
+Lời giải: Lực căng có chiều hướng từ hai đầu dây vào phần giữa của sợi dây, chống lại sự kéo dãn. **Chọn C**
+
+Câu 15. Lực ma sát nghỉ xuất hiện khi vật
+A. đứng yên và không chịu lực nào theo phương mặt tiếp xúc.
+B. đang trượt đều trên bề mặt của vật khác.
+C. đang trượt nhanh dần trên bề mặt của vật khác.
+*D. có xu hướng trượt trên bề mặt của vật khác nhưng vẫn đứng yên.
+Lời giải: Lực ma sát nghỉ xuất hiện khi vật chịu ngoại lực, có xu hướng trượt nhưng vẫn đứng yên trên mặt tiếp xúc. **Chọn D**
+
+Câu 16. Trường hợp nào sau đây lực ma sát có hại?
+*A. Ma sát giữa các chi tiết máy làm chúng nóng lên và mau mòn.
+B. Ma sát giữa bàn chân và mặt đường khi đi bộ.
+C. Ma sát giữa phấn và bảng khi viết bảng.
+D. Ma sát giữa má phanh và vành xe khi phanh xe.
+Lời giải: Ma sát giữa các chi tiết máy làm máy nóng lên, hao phí năng lượng và mài mòn chi tiết nên có hại. Các trường hợp còn lại ma sát có lợi. **Chọn A**
+
+Câu 17. Lực cản của không khí tác dụng lên ô tô đang chạy có tác dụng
+A. làm tăng trọng lượng của ô tô.
+B. nâng ô tô lên khỏi mặt đường.
+C. đẩy ô tô chuyển động nhanh hơn.
+*D. cản trở chuyển động của ô tô.
+Lời giải: Lực cản ngược chiều chuyển động nên có tác dụng cản trở chuyển động của vật. **Chọn D**
+
+Câu 18. Phát biểu nào sau đây phân biệt đúng lực đẩy Archimedes (Acsimet) và lực nâng của không khí lên cánh máy bay?
+A. Lực đẩy Archimedes chỉ có khi vật chuyển động, còn lực nâng lên cánh máy bay có cả khi máy bay đỗ ở sân bay.
+B. Lực đẩy Archimedes hướng xuống, còn lực nâng lên cánh máy bay hướng lên.
+*C. Lực đẩy Archimedes có cả khi vật đứng yên trong chất lưu, còn lực nâng lên cánh máy bay chỉ có khi máy bay chuyển động so với không khí.
+D. Lực đẩy Archimedes chỉ có trong chất khí, còn lực nâng chỉ có trong chất lỏng.
+Lời giải: Lực đẩy Archimedes tác dụng lên mọi vật nằm trong chất lưu, kể cả khi vật đứng yên. Lực nâng lên cánh máy bay xuất hiện nhờ máy bay chuyển động so với không khí. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Hai viên bi sắt có khối lượng 100 g và 200 g được thả rơi không vận tốc ban đầu, cùng lúc, từ cùng độ cao 20 m so với mặt đất. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s².
+a) Chuyển động rơi của hai viên bi là chuyển động thẳng nhanh dần đều. (Đ)
+b) Viên bi 200 g có gia tốc rơi lớn gấp đôi viên bi 100 g. (S)
+c) Tốc độ của mỗi viên bi ngay trước khi chạm đất là 20 m/s. (Đ)
+d) Sau khi rơi được 1 s, mỗi viên bi còn cách mặt đất 10 m. (S)
+Lời giải: a) Đúng: Rơi tự do là chuyển động thẳng nhanh dần đều, không vận tốc ban đầu.
+b) Sai: Ở cùng một nơi, mọi vật rơi tự do với cùng gia tốc $g$.
+c) Đúng: $v = \sqrt{2gh} = \sqrt{2 \cdot 10 \cdot 20} = 20$ m/s.
+d) Sai: Sau 1 s, viên bi rơi được $s = \frac{1}{2} \cdot 10 \cdot 1^{2} = 5$ m nên còn cách mặt đất $20 - 5 = 15$ m.
+
+Câu 2. Đặt một cốc nước nằm yên trên một tờ giấy, tờ giấy đặt trên mặt bàn nằm ngang. Cầm mép tờ giấy và giật thật nhanh theo phương ngang thì tờ giấy tuột ra, còn cốc nước gần như vẫn ở vị trí cũ.
+a) Theo định luật 1 Newton, vật đang đứng yên sẽ tiếp tục đứng yên nếu hợp lực tác dụng lên vật bằng không. (Đ)
+b) Cốc nước gần như vẫn ở vị trí cũ là do cốc nước có quán tính. (Đ)
+c) Nếu kéo tờ giấy thật chậm và đều tay thì cốc nước chắc chắn vẫn ở nguyên vị trí cũ trên bàn. (S)
+d) Rót thêm nước vào cốc thì mức quán tính của cốc nước tăng lên. (Đ)
+Lời giải: a) Đúng: Theo định luật 1 Newton, khi hợp lực bằng không thì vật giữ nguyên vận tốc: vật đang đứng yên sẽ tiếp tục đứng yên.
+b) Đúng: Giật giấy thật nhanh thì thời gian giấy tác dụng lực lên cốc rất ngắn, do quán tính cốc chưa kịp thay đổi vận tốc đáng kể.
+c) Sai: Khi kéo chậm, lực ma sát nghỉ giữa giấy và cốc đủ làm cốc chuyển động cùng tờ giấy nên cốc bị dịch chuyển.
+d) Đúng: Khối lượng đặc trưng cho mức quán tính. Rót thêm nước làm khối lượng tăng nên mức quán tính tăng.
+
+Câu 3. Treo một vật vào lực kế tại nơi có gia tốc rơi tự do 9,8 m/s² như hình vẽ. Khi vật đứng yên, lực kế chỉ 4,9 N.
+Hình: de/hinh/vl10-ck1-de3-h3.png
+a) Trọng lượng của vật là độ lớn của trọng lực tác dụng lên vật. (Đ)
+b) Khi vật đứng yên, số chỉ của lực kế bằng trọng lượng của vật. (Đ)
+c) Khối lượng của vật là 0,5 kg. (Đ)
+d) Nếu đem vật lên Mặt Trăng, nơi có gia tốc rơi tự do 1,6 m/s², thì trọng lượng của vật vẫn là 4,9 N. (S)
+Lời giải: a) Đúng: Theo định nghĩa, trọng lượng $P$ là độ lớn của trọng lực tác dụng lên vật: $P = mg$.
+b) Đúng: Vật đứng yên nên lực kéo của lực kế cân bằng với trọng lực, số chỉ lực kế bằng trọng lượng của vật.
+c) Đúng: $m = \frac{P}{g} = \frac{4{,}9}{9{,}8} = 0{,}5$ kg.
+d) Sai: Khối lượng không đổi nhưng trọng lượng thay đổi: $P\prime = mg\prime = 0{,}5 \cdot 1{,}6 = 0{,}8$ N.
+Hình: de/hinh/vl10-ck1-de3-h4.png
+
+Câu 4. Một ô tô có khối lượng 1,5 tấn đang chạy thẳng với tốc độ 54 km/h trên đường nằm ngang thì tắt máy và hãm phanh, chuyển động chậm dần đều. Tổng các lực cản (lực hãm) tác dụng lên ô tô theo phương ngang có độ lớn 4500 N như hình vẽ.
+Hình: de/hinh/vl10-ck1-de3-h5.png
+a) Khi hãm phanh, ô tô chịu tác dụng của trọng lực, phản lực của mặt đường và lực hãm. (Đ)
+b) Khi hãm phanh, gia tốc của ô tô cùng chiều với vận tốc của ô tô. (S)
+c) Gia tốc của ô tô khi hãm phanh có độ lớn 3 m/s². (Đ)
+d) Nếu lúc bắt đầu hãm phanh, ô tô cách chướng ngại vật 40 m thì ô tô dừng lại trước khi tới chướng ngại vật. (Đ)
+Lời giải: a) Đúng: Máy đã tắt nên không còn lực kéo. Các lực tác dụng: $\overrightarrow{P}$, $\overrightarrow{N}$ và lực hãm ${\overrightarrow{F}}_{h}$.
+b) Sai: Lực hãm ngược chiều chuyển động nên gia tốc ngược chiều với vận tốc; ô tô chuyển động chậm dần đều.
+c) Đúng: $a = \frac{F_{h}}{m} = \frac{4500}{1500} = 3$ m/s².
+d) Đúng: $v_{0} = 54$ km/h = 15 m/s. Quãng đường hãm: $s = \frac{v_{0}^{2}}{2a} = \frac{15^{2}}{2 \cdot 3} = 37{,}5$ m < 40 m.
+Hình: de/hinh/vl10-ck1-de3-h6.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một máy bay cứu trợ bay thẳng đều theo phương ngang ở độ cao 500 m so với mặt đất với tốc độ 50 m/s và thả nhẹ một thùng hàng như hình vẽ. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Khi thả, máy bay phải cách mục tiêu bao nhiêu mét theo phương ngang để thùng hàng rơi trúng mục tiêu?
+Hình: de/hinh/vl10-ck1-de3-h7.png
+Đáp án: 500
+Lời giải: Thùng hàng chuyển động như vật bị ném ngang với $v_{0} = 50$ m/s. Thời gian rơi: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 500}{10}} = 10$ s. Khoảng cách theo phương ngang: $L = v_{0}t = 50 \cdot 10 = 500$ m.
+
+Câu 2. Hai sợi dây kéo một chiếc vòng nhẹ với hai lực có cùng độ lớn 50 N, hợp với nhau một góc $120^{\circ}$ như hình vẽ. Để giữ chiếc vòng cân bằng, cần tác dụng thêm vào vòng một lực có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de3-h8.png
+Đáp án: 50
+Lời giải: Hợp lực của hai lực kéo: $F = \sqrt{50^{2} + 50^{2} + 2 \cdot 50 \cdot 50 \cdot \cos 120^{\circ}} = 50$ N. Lực thứ ba phải cân bằng với hợp lực này nên có độ lớn 50 N.
+Hình: de/hinh/vl10-ck1-de3-h9.png
+
+Câu 3. Một vật có khối lượng 1,5 kg đang đứng yên thì chịu tác dụng của hợp lực không đổi có độ lớn 3 N. Quãng đường vật đi được trong 4 s đầu là bao nhiêu mét?
+Đáp án: 16
+Lời giải: Gia tốc: $a = \frac{F}{m} = \frac{3}{1{,}5} = 2$ m/s². Quãng đường: $s = \frac{1}{2}at^{2} = \frac{1}{2} \cdot 2 \cdot 4^{2} = 16$ m.
+
+Câu 4. Xe lăn A đang chuyển động thẳng với tốc độ 4 m/s thì va chạm vào xe lăn B có khối lượng 1 kg đang đứng yên. Sau va chạm, xe A bật ngược trở lại với tốc độ 1 m/s, xe B chuyển động tới với tốc độ 2 m/s. Bỏ qua ma sát. Khối lượng của xe A là bao nhiêu kg?
+Đáp án: 0,4
+Lời giải: Chọn chiều dương là chiều chuyển động ban đầu của A. Theo định luật 3 Newton: $m_{A}\frac{\Delta v_{A}}{\Delta t} = - m_{B}\frac{\Delta v_{B}}{\Delta t}$. $m_{A} \cdot ( - 1 - 4) = - 1 \cdot (2 - 0) \Rightarrow m_{A} = 0{,}4$ kg.
+
+Câu 5. Một người đẩy chiếc tủ có khối lượng 40 kg trượt thẳng đều trên sàn nằm ngang bằng lực $\overrightarrow{F}$ theo phương ngang như hình vẽ. Hệ số ma sát trượt giữa tủ và sàn là 0,3. Lấy $g = 10$ m/s². Lực đẩy của người có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de3-h10.png
+Đáp án: 120
+Lời giải: Theo phương thẳng đứng: $N = P = mg = 40 \cdot 10 = 400$ N. Tủ trượt thẳng đều nên $F = F_{ms} = \mu N = 0{,}3 \cdot 400 = 120$ N.
+Hình: de/hinh/vl10-ck1-de3-h11.png
+
+Câu 6. Một vật có thể tích 0,002 m³ được nhúng chìm hoàn toàn trong nước. Khối lượng riêng của nước là 1000 kg/m³. Lấy $g = 10$ m/s². Lực đẩy Archimedes (Acsimet) của nước tác dụng lên vật có độ lớn bao nhiêu N?
+Đáp án: 20
+Lời giải: Lực đẩy Archimedes: $F_{A} = \rho gV = 1000 \cdot 10 \cdot 0{,}002 = 20$ N.

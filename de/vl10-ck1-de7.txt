@@ -1,0 +1,206 @@
+VẬT LÍ 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 7 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Bỏ qua sức cản của không khí, chuyển động thành phần theo phương thẳng đứng của vật bị ném ngang là chuyển động
+A. tròn đều.
+B. thẳng chậm dần đều.
+C. thẳng đều.
+*D. rơi tự do.
+Lời giải: Theo phương thẳng đứng, vật có vận tốc ban đầu bằng không và chỉ chịu tác dụng của trọng lực nên chuyển động thành phần là rơi tự do. **Chọn D**
+
+Câu 2. Một vật được ném ngang với tốc độ $v_{0}$ từ độ cao $H$ so với mặt đất, tại nơi có gia tốc rơi tự do $g$. Bỏ qua sức cản của không khí. Tầm xa của vật là
+A. $L = v_{0}\sqrt{\frac{2g}{H}}$.
+*B. $L = v_{0}\sqrt{\frac{2H}{g}}$.
+C. $L = v_{0}\sqrt{\frac{H}{g}}$.
+D. $L = v_{0}\sqrt{2gH}$.
+Lời giải: Thời gian rơi $t = \sqrt{\frac{2H}{g}}$. Theo phương ngang vật chuyển động thẳng đều nên $L = v_{0}t = v_{0}\sqrt{\frac{2H}{g}}$. **Chọn B**
+
+Câu 3. Từ cùng một độ cao, cùng một lúc, người ta thả rơi viên bi A không vận tốc ban đầu và ném ngang viên bi B. Bỏ qua sức cản của không khí. Kết quả thí nghiệm cho thấy
+Hình: de/hinh/vl10-ck1-de7-h1.png
+A. viên bi A chạm đất trước.
+B. viên bi nặng hơn chạm đất trước.
+C. viên bi B chạm đất trước.
+*D. hai viên bi chạm đất cùng lúc.
+Lời giải: Theo phương thẳng đứng, cả hai viên bi đều rơi tự do từ cùng độ cao nên có cùng thời gian rơi, chạm đất cùng lúc. **Chọn D**
+
+Câu 4. Một vật được ném ngang từ độ cao $H$. Bỏ qua sức cản của không khí. Giữ nguyên tốc độ ném, muốn tầm xa tăng 3 lần thì độ cao của điểm ném phải
+A. tăng 3 lần.
+B. giảm 9 lần.
+*C. tăng 9 lần.
+D. tăng 6 lần.
+Lời giải: $L = v_{0}\sqrt{\frac{2H}{g}}$ nên $L$ tỉ lệ với $\sqrt{H}$. Muốn $L$ tăng 3 lần thì $H$ phải tăng $3^{2} = 9$ lần. **Chọn C**
+
+Câu 5. Một vật được ném ngang từ độ cao 19,6 m so với mặt đất. Bỏ qua sức cản của không khí. Lấy $g = 9{,}8$ m/s². Thời gian rơi của vật là
+*A. 2 s.
+B. 1 s.
+C. 1,4 s.
+D. 4 s.
+Lời giải: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 19{,}6}{9{,}8}} = 2$ s. **Chọn A**
+
+Câu 6. Một chất điểm nằm cân bằng dưới tác dụng của ba lực ${\overrightarrow{F}}_{1}$, ${\overrightarrow{F}}_{2}$, ${\overrightarrow{F}}_{3}$. Hệ thức nào sau đây đúng?
+A. $F_{1} + F_{2} + F_{3} = 0$.
+B. ${\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2} = {\overrightarrow{F}}_{3}$.
+C. $F_{1} = F_{2} = F_{3}$.
+*D. ${\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2} + {\overrightarrow{F}}_{3} = \overrightarrow{0}$.
+Lời giải: Chất điểm cân bằng khi hợp lực (tổng vectơ) của các lực tác dụng bằng $\overrightarrow{0}$. **Chọn D**
+
+Câu 7. Để tìm hợp lực của hai lực đồng quy có giá không trùng nhau, người ta áp dụng quy tắc
+A. bàn tay trái.
+*B. hình bình hành.
+C. cộng độ lớn hai lực.
+D. nắm tay phải.
+Lời giải: Hợp lực của hai lực đồng quy được xác định bằng quy tắc hình bình hành. **Chọn B**
+
+Câu 8. Một vật có trọng lượng 20 N đặt trên mặt phẳng nghiêng góc $60^{\circ}$ so với phương ngang như hình vẽ. Thành phần của trọng lực theo phương vuông góc với mặt phẳng nghiêng có độ lớn là
+Hình: de/hinh/vl10-ck1-de7-h2.png
+A. 20 N.
+B. 17,3 N.
+*C. 10 N.
+D. 40 N.
+Lời giải: $P_{y} = P\cos 60^{\circ} = 20 \cdot 0{,}5 = 10$ N. **Chọn C**
+Hình: de/hinh/vl10-ck1-de7-h3.png
+
+Câu 9. Lực có độ lớn 1 N là lực truyền cho vật có khối lượng
+*A. 1 kg gia tốc 1 m/s².
+B. 1 g gia tốc 1 m/s².
+C. 1 kg gia tốc 10 m/s².
+D. 10 kg gia tốc 1 m/s².
+Lời giải: Theo $F = ma$: 1 N là lực truyền cho vật khối lượng 1 kg gia tốc 1 m/s². **Chọn A**
+
+Câu 10. Khi một vật chịu tác dụng của hợp lực khác không, cặp vectơ nào sau đây luôn cùng hướng?
+A. Hợp lực và độ dịch chuyển.
+*B. Hợp lực và gia tốc.
+C. Hợp lực và vận tốc.
+D. Gia tốc và vận tốc.
+Lời giải: Theo định luật 2 Newton $\overrightarrow{F} = m\overrightarrow{a}$ nên hợp lực và gia tốc luôn cùng hướng. Vận tốc có thể cùng hướng, ngược hướng hoặc khác phương với hợp lực. **Chọn B**
+
+Câu 11. Điểm đặt của lực và phản lực trong tương tác giữa hai vật A và B nằm ở
+A. cùng một điểm trên vật B.
+B. trọng tâm chung của hai vật.
+*C. hai vật khác nhau, mỗi lực đặt lên một vật.
+D. cùng một điểm trên vật A.
+Lời giải: Vật A tác dụng lên B thì lực đặt lên B; phản lực do B tác dụng lên A thì đặt lên A. **Chọn C**
+
+Câu 12. Hai bạn A và B có khối lượng $m_{A} = 2m_{B}$ đang đứng yên trên sân băng thì dùng tay đẩy vào nhau. Bỏ qua ma sát. Trong lúc đẩy, độ lớn gia tốc của hai bạn thoả mãn
+A. $a_{B} = 4a_{A}$.
+*B. $a_{B} = 2a_{A}$.
+C. $a_{A} = a_{B}$.
+D. $a_{A} = 2a_{B}$.
+Lời giải: Theo định luật 3 Newton lực hai bạn tác dụng lên nhau có độ lớn bằng nhau: $m_{A}a_{A} = m_{B}a_{B} \Rightarrow a_{B} = \frac{m_{A}}{m_{B}}a_{A} = 2a_{A}$. **Chọn B**
+
+Câu 13. Dụng cụ dùng để đo trực tiếp trọng lượng của một vật là
+A. đồng hồ bấm giây.
+B. thước kẹp.
+C. nhiệt kế.
+*D. lực kế.
+Lời giải: Trọng lượng là độ lớn của một lực nên được đo bằng lực kế. **Chọn D**
+
+Câu 14. Khi một sợi dây bị kéo, tại các điểm trên dây xuất hiện lực để chống lại sự kéo. Lực này được gọi là
+A. lực ma sát.
+B. lực nâng.
+C. trọng lực.
+*D. lực căng.
+Lời giải: Lực xuất hiện ở các điểm trên dây khi dây bị kéo, chống lại sự kéo, gọi là lực căng của dây. **Chọn D**
+
+Câu 15. Lực ma sát trượt tác dụng lên vật có điểm đặt
+*A. trên vật, tại vị trí tiếp xúc của hai bề mặt.
+B. tại điểm cao nhất của vật.
+C. tại trọng tâm của Trái Đất.
+D. trên mặt sàn, tại vị trí xa vật nhất.
+Lời giải: Lực ma sát trượt đặt lên vật, ngay tại vị trí tiếp xúc của hai bề mặt. **Chọn A**
+
+Câu 16. Một viên gạch hình hộp chữ nhật lần lượt được kéo trượt trên sàn nằm ngang, một lần bằng mặt lớn, một lần bằng mặt nhỏ. Các mặt của viên gạch có độ nhám như nhau. Độ lớn lực ma sát trượt trong hai trường hợp
+A. lớn hơn khi trượt bằng mặt nhỏ.
+B. lớn hơn khi trượt bằng mặt lớn.
+*C. bằng nhau.
+D. phụ thuộc vào tốc độ kéo nên không so sánh được.
+Lời giải: Lực ma sát trượt $F_{ms} = \mu N$ không phụ thuộc diện tích tiếp xúc. Hai trường hợp có cùng $\mu$ và cùng áp lực $N = P$ nên lực ma sát trượt bằng nhau. **Chọn C**
+
+Câu 17. Khi tốc độ của một vật chuyển động trong không khí tăng lên thì độ lớn lực cản của không khí tác dụng lên vật
+A. không đổi.
+B. bằng không.
+*C. tăng lên.
+D. giảm xuống.
+Lời giải: Tốc độ của vật càng lớn thì lực cản của không khí tác dụng lên vật càng lớn. **Chọn C**
+
+Câu 18. Một viên bi được thả vào ống đựng dầu, sau một thời gian thì viên bi rơi thẳng đều. Khi đó, trọng lượng của viên bi bằng
+Hình: de/hinh/vl10-ck1-de7-h4.png
+*A. tổng độ lớn của lực cản và lực đẩy Archimedes (Acsimet).
+B. độ lớn của lực đẩy Archimedes (Acsimet).
+C. hiệu độ lớn của lực cản và lực đẩy Archimedes (Acsimet).
+D. không.
+Lời giải: Viên bi rơi đều nên hợp lực bằng không. Trọng lực hướng xuống; lực cản và lực đẩy Archimedes đều hướng lên: $P = F_{c} + F_{A}$. **Chọn A**
+Hình: de/hinh/vl10-ck1-de7-h5.png
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Từ đỉnh một tháp cao 125 m, người ta thả rơi không vận tốc ban đầu viên bi thứ nhất. Sau đó 1 s, từ cùng vị trí, người ta thả rơi không vận tốc ban đầu viên bi thứ hai. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s².
+a) Chuyển động rơi của mỗi viên bi là chuyển động thẳng nhanh dần đều, không vận tốc ban đầu. (Đ)
+b) Khi cả hai viên bi đang rơi, gia tốc của chúng bằng nhau. (Đ)
+c) Viên bi thứ nhất rơi đến mặt đất mất 5 s. (Đ)
+d) Khi viên bi thứ nhất chạm đất, viên bi thứ hai còn cách mặt đất 25 m. (S)
+Lời giải: a) Đúng: Mỗi viên bi chỉ chịu tác dụng của trọng lực và được thả không vận tốc ban đầu nên rơi tự do: chuyển động thẳng nhanh dần đều với gia tốc $g$.
+b) Đúng: Hai viên bi cùng rơi tự do tại một nơi nên có cùng gia tốc $g$.
+c) Đúng: $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2 \cdot 125}{10}} = 5$ s.
+d) Sai: Khi đó viên bi thứ hai đã rơi được 4 s: $s_{2} = \frac{1}{2} \cdot 10 \cdot 4^{2} = 80$ m nên còn cách mặt đất $125 - 80 = 45$ m.
+
+Câu 2. Một người đang đạp xe trên đường thẳng nằm ngang thì ngừng đạp.
+a) Khi không có lực cản và ma sát, vẫn phải luôn có lực kéo thì xe mới chuyển động thẳng đều được. (S)
+b) Sau khi ngừng đạp, xe vẫn đi thêm được một đoạn đường là do quán tính. (Đ)
+c) Xe chậm dần rồi dừng lại là do tác dụng của lực ma sát và lực cản của không khí. (Đ)
+d) Khi xe đang chạy nhanh mà bóp mạnh phanh bánh trước, người có thể bị lao về phía trước do quán tính. (Đ)
+Lời giải: a) Sai: Khi không có lực cản và ma sát, hợp lực bằng không thì xe vẫn chuyển động thẳng đều. Lực không cần thiết để duy trì chuyển động.
+b) Đúng: Do quán tính, xe có xu hướng giữ nguyên vận tốc nên tiếp tục chuyển động thêm một đoạn.
+c) Đúng: Lực ma sát và lực cản ngược chiều chuyển động làm thay đổi vận tốc của xe, khiến xe chậm dần rồi dừng.
+d) Đúng: Xe dừng đột ngột, người theo quán tính tiếp tục chuyển động về phía trước nên có thể bị lao về phía trước. Đây là trường hợp quán tính có hại.
+
+Câu 3. Một vật có khối lượng 2 kg có trọng lượng 19,60 N khi ở địa điểm A và 19,56 N khi ở địa điểm B.
+a) Trọng lượng của vật được kí hiệu là $P$ và có đơn vị là kilôgam. (S)
+b) Khi chuyển vật từ A đến B, khối lượng của vật không đổi. (Đ)
+c) Gia tốc rơi tự do tại địa điểm B là 9,78 m/s². (Đ)
+d) Tại địa điểm B, treo vật đứng yên vào đầu dưới một sợi dây nhẹ thẳng đứng thì lực căng dây là 19,60 N. (S)
+Lời giải: a) Sai: Trọng lượng là độ lớn của trọng lực nên có đơn vị là niutơn (N).
+b) Đúng: Khối lượng là lượng chất chứa trong vật, không phụ thuộc vị trí. Trọng lượng thay đổi do gia tốc rơi tự do thay đổi.
+c) Đúng: $g_{B} = \frac{P_{B}}{m} = \frac{19{,}56}{2} = 9{,}78$ m/s².
+d) Sai: Vật đứng yên nên $T = P_{B} = 19{,}56$ N.
+
+Câu 4. Một vật có khối lượng 2 kg được thả trượt không vận tốc ban đầu từ đỉnh một mặt phẳng nghiêng dài 8 m, nghiêng góc $\alpha$ so với phương ngang như hình vẽ, với $\sin\alpha = 0{,}6$; $\cos\alpha = 0{,}8$. Hệ số ma sát trượt giữa vật và mặt phẳng nghiêng là 0,25. Bỏ qua lực cản của không khí. Lấy $g = 10$ m/s².
+Hình: de/hinh/vl10-ck1-de7-h6.png
+a) Lực ma sát trượt tác dụng lên vật hướng xuống theo mặt phẳng nghiêng. (S)
+b) Phản lực của mặt phẳng nghiêng tác dụng lên vật có độ lớn $N = P\cos\alpha$. (Đ)
+c) Gia tốc của vật có độ lớn 4 m/s². (Đ)
+d) Vật trượt hết mặt phẳng nghiêng trong 4 s. (S)
+Lời giải: a) Sai: Vật trượt xuống nên lực ma sát trượt hướng ngược lại, tức là hướng lên theo mặt phẳng nghiêng.
+b) Đúng: Vật không chuyển động theo phương vuông góc với mặt phẳng nghiêng nên $N = P_{y} = P\cos\alpha$.
+c) Đúng: $a = g\left( \sin\alpha - \mu\cos\alpha \right) = 10 \cdot (0{,}6 - 0{,}25 \cdot 0{,}8) = 4$ m/s².
+d) Sai: $t = \sqrt{\frac{2s}{a}} = \sqrt{\frac{2 \cdot 8}{4}} = 2$ s.
+Hình: de/hinh/vl10-ck1-de7-h7.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Từ độ cao 11,25 m so với mặt đất, một quả bóng được ném ngang với tốc độ 4 m/s như hình vẽ. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Tầm xa của quả bóng là bao nhiêu mét?
+Hình: de/hinh/vl10-ck1-de7-h8.png
+Đáp án: 6
+Lời giải: Thời gian rơi: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 11{,}25}{10}} = 1{,}5$ s. Tầm xa: $L = v_{0}t = 4 \cdot 1{,}5 = 6$ m.
+
+Câu 2. Một vật nhỏ chịu tác dụng của hai lực đồng quy có độ lớn $F_{1} = 7$ N và $F_{2} = 8$ N, hợp với nhau một góc $60^{\circ}$ như hình vẽ. Hợp lực của hai lực có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de7-h9.png
+Đáp án: 13
+Lời giải: $F = \sqrt{F_{1}^{2} + F_{2}^{2} + 2F_{1}F_{2}\cos 60^{\circ}} = \sqrt{7^{2} + 8^{2} + 2 \cdot 7 \cdot 8 \cdot 0{,}5} = \sqrt{169} = 13$ N.
+Hình: de/hinh/vl10-ck1-de7-h10.png
+
+Câu 3. Một ô tô có khối lượng 2000 kg bắt đầu chuyển động từ trạng thái nghỉ trên đường thẳng nằm ngang. Lực kéo của động cơ là 5000 N, tổng các lực cản có độ lớn 1000 N. Tốc độ của ô tô sau 6 s là bao nhiêu m/s?
+Đáp án: 12
+Lời giải: Gia tốc: $a = \frac{F_{k} - F_{c}}{m} = \frac{5000 - 1000}{2000} = 2$ m/s². Tốc độ sau 6 s: $v = at = 2 \cdot 6 = 12$ m/s.
+Hình: de/hinh/vl10-ck1-de7-h11.png
+
+Câu 4. Một chiếc búa có khối lượng 0,5 kg chuyển động với tốc độ 5 m/s đến đập vào một chiếc đinh và dừng lại sau 0,02 s. Coi lực của đinh tác dụng lên búa rất lớn so với trọng lực của búa và là lực duy nhất làm búa dừng lại. Lực trung bình do búa tác dụng lên đinh có độ lớn bao nhiêu N?
+Đáp án: 125
+Lời giải: Độ lớn gia tốc trung bình của búa: $a = \frac{|0 - 5|}{0{,}02} = 250$ m/s². Lực đinh tác dụng lên búa: $F = ma = 0{,}5 \cdot 250 = 125$ N. Theo định luật 3 Newton, lực búa tác dụng lên đinh cũng có độ lớn 125 N.
+
+Câu 5. Một vận động viên trượt tuyết có khối lượng (cả người và dụng cụ) 60 kg đang trượt trên mặt tuyết nằm ngang. Hệ số ma sát trượt giữa ván trượt và mặt tuyết là 0,05. Lấy $g = 9{,}8$ m/s². Lực ma sát trượt tác dụng lên ván trượt có độ lớn bao nhiêu N?
+Đáp án: 29,4
+Lời giải: Theo phương thẳng đứng: $N = P = mg = 60 \cdot 9{,}8 = 588$ N. Lực ma sát trượt: $F_{ms} = \mu N = 0{,}05 \cdot 588 = 29{,}4$ N.
+
+Câu 6. Cho các trường hợp sau: (1) Thiết kế đầu tàu cao tốc thon, nhọn. (2) Vận động viên đua xe đạp cúi gập người khi đua. (3) Người nhảy dù mở dù khi đang rơi. (4) Máy bay bung dù hãm ở phía sau khi hạ cánh. (5) Thân tàu ngầm có dạng thon dài, thuôn hai đầu. Có bao nhiêu trường hợp nhằm làm giảm lực cản của chất lưu?
+Đáp án: 3
+Lời giải: Trường hợp (1), (2), (5): hình dạng, tư thế thon gọn làm giảm lực cản của không khí hoặc nước. Trường hợp (3), (4): mở dù để tăng lực cản của không khí, giúp giảm tốc độ. Vậy có 3 trường hợp làm giảm lực cản của chất lưu.

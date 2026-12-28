@@ -1,0 +1,207 @@
+VẬT LÍ 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 10 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong chuyển động ném ngang, vectơ vận tốc của vật tại một điểm trên quỹ đạo có phương
+*A. tiếp tuyến với quỹ đạo tại điểm đó.
+B. vuông góc với quỹ đạo tại điểm đó.
+C. luôn nằm ngang.
+D. luôn thẳng đứng.
+Lời giải: Trong chuyển động cong, vectơ vận tốc tại mỗi điểm luôn có phương tiếp tuyến với quỹ đạo tại điểm đó. **Chọn A**
+
+Câu 2. Một vật được ném ngang với vận tốc ban đầu ${\overrightarrow{v}}_{0}$. Bỏ qua sức cản của không khí. Chọn hệ toạ độ Oxy có gốc O tại vị trí ném, trục Ox theo hướng ${\overrightarrow{v}}_{0}$, trục Oy thẳng đứng hướng xuống, gốc thời gian là lúc ném. Vận tốc của vật theo trục Ox tại thời điểm $t$ được tính bằng công thức
+*A. $v_{x} = v_{0}$.
+B. $v_{x} = v_{0} + gt$.
+C. $v_{x} = v_{0} - gt$.
+D. $v_{x} = gt$.
+Lời giải: Theo trục Ox vật chuyển động thẳng đều nên vận tốc không đổi: $v_{x} = v_{0}$. **Chọn A**
+
+Câu 3. Một vật được ném ngang, bỏ qua sức cản của không khí. Phát biểu nào sau đây là sai?
+A. Vật chỉ chịu tác dụng của trọng lực.
+B. Theo phương ngang, vật chuyển động thẳng đều.
+C. Quỹ đạo của vật là một nhánh parabol.
+*D. Gia tốc của vật tăng dần trong khi bay.
+Lời giải: Gia tốc của vật luôn bằng gia tốc rơi tự do $\overrightarrow{g}$, không đổi trong khi bay. Phát biểu "gia tốc tăng dần" là sai. **Chọn D**
+
+Câu 4. Hai vật (1) và (2) được ném ngang từ cùng một điểm O, quỹ đạo như hình vẽ. Bỏ qua sức cản của không khí. Gọi $t_{1}$, $t_{2}$ là thời gian rơi và $v_{01}$, $v_{02}$ là tốc độ ném của hai vật. Hệ thức nào sau đây đúng?
+Hình: de/hinh/vl10-ck1-de10-h1.png
+A. $t_{1} = t_{2}$; $v_{01} > v_{02}$.
+B. $t_{1} < t_{2}$; $v_{01} = v_{02}$.
+*C. $t_{1} = t_{2}$; $v_{01} < v_{02}$.
+D. $t_{1} < t_{2}$; $v_{01} < v_{02}$.
+Lời giải: Hai vật cùng độ cao nên $t_{1} = t_{2}$. Từ hình vẽ $L_{1} < L_{2}$, mà $L = v_{0}t$ nên $v_{01} < v_{02}$. **Chọn C**
+
+Câu 5. Một viên bi lăn theo phương ngang ra khỏi mép bàn cao 0,8 m với tốc độ 3 m/s. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Viên bi chạm sàn cách mép bàn theo phương ngang một đoạn là
+A. 0,6 m.
+B. 2,4 m.
+C. 1,5 m.
+*D. 1,2 m.
+Lời giải: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 0{,}8}{10}} = 0{,}4$ s. $L = v_{0}t = 3 \cdot 0{,}4 = 1{,}2$ m. **Chọn D**
+
+Câu 6. Một vật đang đứng yên chịu tác dụng của các lực cân bằng thì vật sẽ
+A. chuyển động chậm dần đều.
+B. chuyển động nhanh dần đều.
+*C. tiếp tục đứng yên.
+D. chuyển động thẳng đều.
+Lời giải: Các lực cân bằng có hợp lực bằng không nên vận tốc của vật không đổi; vật đang đứng yên sẽ tiếp tục đứng yên. **Chọn C**
+
+Câu 7. Gọi $\overrightarrow{F}$ là hợp lực của hai lực đồng quy ${\overrightarrow{F}}_{1}$ và ${\overrightarrow{F}}_{2}$. Trong mọi trường hợp, hệ thức nào sau đây đúng?
+A. $\overrightarrow{F} = {\overrightarrow{F}}_{1} - {\overrightarrow{F}}_{2}$.
+*B. $\overrightarrow{F} = {\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2}$.
+C. $F = F_{1} - F_{2}$.
+D. $F = F_{1} + F_{2}$.
+Lời giải: Hợp lực là tổng vectơ của các lực: $\overrightarrow{F} = {\overrightarrow{F}}_{1} + {\overrightarrow{F}}_{2}$. Hệ thức về độ lớn chỉ đúng trong trường hợp riêng. **Chọn B**
+
+Câu 8. Một quyển sách nằm yên trên mặt bàn nằm ngang như hình vẽ. Cặp lực cân bằng tác dụng lên quyển sách là
+Hình: de/hinh/vl10-ck1-de10-h2.png
+A. trọng lực và lực quyển sách ép lên mặt bàn.
+B. trọng lực và lực hút của quyển sách lên Trái Đất.
+C. lực đỡ của mặt bàn và lực quyển sách ép lên mặt bàn.
+*D. trọng lực và lực đỡ của mặt bàn.
+Lời giải: Quyển sách chịu hai lực: trọng lực $\overrightarrow{P}$ hướng xuống và lực đỡ $\overrightarrow{N}$ của mặt bàn hướng lên. Hai lực này cùng đặt lên quyển sách và cân bằng nhau. **Chọn D**
+Hình: de/hinh/vl10-ck1-de10-h3.png
+
+Câu 9. Đối với một vật có khối lượng không đổi, độ lớn gia tốc của vật
+A. tỉ lệ nghịch với độ lớn của hợp lực tác dụng lên vật.
+B. không phụ thuộc vào độ lớn của hợp lực tác dụng lên vật.
+*C. tỉ lệ thuận với độ lớn của hợp lực tác dụng lên vật.
+D. tỉ lệ thuận với bình phương độ lớn của hợp lực tác dụng lên vật.
+Lời giải: Với $m$ không đổi, $a = \frac{F}{m}$ tỉ lệ thuận với $F$. **Chọn C**
+
+Câu 10. Nguyên nhân làm cho một vật có gia tốc là do
+A. vật có vận tốc.
+B. vật có quán tính.
+C. vật có khối lượng.
+*D. hợp lực tác dụng lên vật khác không.
+Lời giải: Theo định luật 2 Newton $\overrightarrow{a} = \frac{\overrightarrow{F}}{m}$: lực (hợp lực khác không) là nguyên nhân gây ra gia tốc. **Chọn D**
+
+Câu 11. Khi hai vật tương tác với nhau, một trong hai lực được gọi là lực tác dụng, lực còn lại được gọi là
+A. lực cân bằng.
+*B. phản lực.
+C. hợp lực.
+D. trọng lực.
+Lời giải: Trong cặp lực tương tác, một lực gọi là lực tác dụng, lực kia gọi là phản lực. **Chọn B**
+
+Câu 12. Khi bơi đến thành bể, vận động viên dùng chân đạp mạnh vào thành bể để lao người về phía ngược lại. Lực làm vận động viên tăng tốc lúc này là
+A. lực của chân vận động viên tác dụng lên thành bể.
+*B. lực của thành bể tác dụng lên chân vận động viên.
+C. trọng lực tác dụng lên vận động viên.
+D. lực cản của nước tác dụng lên vận động viên.
+Lời giải: Chân tác dụng lên thành bể một lực; theo định luật 3 Newton thành bể tác dụng lại chân một lực cùng độ lớn, ngược chiều. Lực này đặt lên vận động viên, làm vận động viên tăng tốc. **Chọn B**
+
+Câu 13. Một tấm bìa phẳng, mỏng, đồng chất có dạng hình tròn. Trọng tâm của tấm bìa nằm tại
+A. một điểm bất kì trên đường tròn.
+B. một điểm nằm ngoài tấm bìa.
+*C. tâm của hình tròn.
+D. trung điểm của một bán kính.
+Lời giải: Với vật phẳng, mỏng, đồng chất có dạng hình học đối xứng, trọng tâm nằm tại tâm đối xứng của vật. Hình tròn có tâm đối xứng là tâm hình tròn. **Chọn C**
+
+Câu 14. Một vật có trọng lượng $P$ được treo đứng yên vào đầu dưới của một sợi dây nhẹ, thẳng đứng như hình vẽ. Độ lớn lực căng $T$ của dây là
+Hình: de/hinh/vl10-ck1-de10-h4.png
+*A. $T = P$.
+B. $T = 2P$.
+C. $T = \frac{P}{2}$.
+D. $T = 0$.
+Lời giải: Vật đứng yên nên trọng lực và lực căng dây cân bằng nhau: $T = P$. **Chọn A**
+Hình: de/hinh/vl10-ck1-de10-h5.png
+
+Câu 15. Độ lớn của lực ma sát trượt không phụ thuộc vào
+A. tình trạng của mặt tiếp xúc.
+*B. diện tích tiếp xúc và tốc độ của vật.
+C. độ lớn của áp lực lên mặt tiếp xúc.
+D. vật liệu của mặt tiếp xúc.
+Lời giải: Lực ma sát trượt phụ thuộc vật liệu, tình trạng mặt tiếp xúc và độ lớn áp lực; không phụ thuộc diện tích tiếp xúc và tốc độ của vật. **Chọn B**
+
+Câu 16. Khi đẩy một thùng hàng nặng trên sàn nằm ngang, lúc đầu phải đẩy rất mạnh thùng mới dịch chuyển, nhưng khi thùng đã trượt thì chỉ cần lực đẩy nhỏ hơn để duy trì. Nguyên nhân là do
+*A. lực ma sát trượt nhỏ hơn lực ma sát nghỉ cực đại.
+B. khi thùng trượt không còn lực ma sát.
+C. lực ma sát trượt lớn hơn lực ma sát nghỉ cực đại.
+D. trọng lượng của thùng giảm khi thùng chuyển động.
+Lời giải: Để thùng bắt đầu trượt, lực đẩy phải thắng lực ma sát nghỉ cực đại. Khi thùng đã trượt, lực đẩy chỉ cần cân bằng với lực ma sát trượt, nhỏ hơn lực ma sát nghỉ cực đại. **Chọn A**
+
+Câu 17. Một vật rơi trong chất lưu, đến một lúc nào đó tổng các lực tác dụng lên vật bằng không. Kể từ lúc đó, vật
+*A. chuyển động thẳng đều.
+B. dừng lại ngay lập tức.
+C. chuyển động thẳng chậm dần đều.
+D. chuyển động thẳng nhanh dần đều.
+Lời giải: Khi hợp lực bằng không, vật đang chuyển động sẽ tiếp tục chuyển động thẳng đều (với tốc độ giới hạn). **Chọn A**
+
+Câu 18. Một ô tô chạy đều trên đường nằm ngang. Khi chạy đều ở tốc độ 100 km/h, lực kéo của động cơ phải lớn hơn khi chạy đều ở tốc độ 50 km/h chủ yếu vì
+A. khối lượng của ô tô tăng khi tốc độ tăng.
+B. trọng lượng của ô tô tăng khi tốc độ tăng.
+*C. lực cản của không khí tăng khi tốc độ tăng.
+D. lực cản của không khí giảm khi tốc độ tăng.
+Lời giải: Xe chạy đều thì lực kéo cân bằng với tổng các lực cản. Tốc độ lớn hơn thì lực cản của không khí lớn hơn nên cần lực kéo lớn hơn. **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Trên Mặt Trăng (không có không khí, gia tốc rơi tự do là 1,6 m/s²), một nhà du hành thả một chiếc búa không vận tốc ban đầu từ độ cao 1,8 m so với bề mặt Mặt Trăng.
+a) Chiếc búa rơi tự do vì chỉ chịu tác dụng của lực hấp dẫn do Mặt Trăng tác dụng. (Đ)
+b) Gia tốc rơi tự do trên Mặt Trăng và ở gần mặt đất có giá trị như nhau. (S)
+c) Thời gian rơi của búa là 1,5 s. (Đ)
+d) Tốc độ của búa ngay trước khi chạm bề mặt Mặt Trăng là 2,4 m/s. (Đ)
+Lời giải: a) Đúng: Trên Mặt Trăng không có không khí nên búa chỉ chịu tác dụng của lực hấp dẫn (trọng lực trên Mặt Trăng).
+b) Sai: Trên Mặt Trăng gia tốc rơi tự do là 1,6 m/s², ở gần mặt đất khoảng 9,8 m/s².
+c) Đúng: $t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2 \cdot 1{,}8}{1{,}6}} = 1{,}5$ s.
+d) Đúng: $v = gt = 1{,}6 \cdot 1{,}5 = 2{,}4$ m/s.
+
+Câu 2. Trong cuộc thi chạy 100 m, sau khi vượt qua vạch đích, các vận động viên vẫn chạy thêm một đoạn rồi mới dừng lại.
+a) Mọi vật đều có quán tính. (Đ)
+b) Vận động viên không thể dừng lại ngay tại vạch đích là do có quán tính. (Đ)
+c) Cần để trống một đoạn đường phía sau vạch đích để hạn chế tác hại của quán tính. (Đ)
+d) Chạy cùng tốc độ và chịu cùng độ lớn lực hãm, vận động viên có khối lượng lớn hơn sẽ dừng lại nhanh hơn. (S)
+Lời giải: a) Đúng: Quán tính là tính chất của mọi vật.
+b) Đúng: Do quán tính, cơ thể có xu hướng giữ nguyên vận tốc nên cần một khoảng thời gian để dừng lại.
+c) Đúng: Nếu có vật cản ngay sau vạch đích, vận động viên có thể va phải do chưa thể dừng lại ngay.
+d) Sai: Khối lượng lớn hơn thì mức quán tính lớn hơn, vận tốc khó thay đổi hơn nên dừng lại chậm hơn.
+
+Câu 3. Hai vật có khối lượng $m_{1} = 1$ kg và $m_{2} = 2$ kg nối với nhau bằng một sợi dây nhẹ, không dãn, đặt trên mặt phẳng nằm ngang nhẵn (bỏ qua ma sát). Kéo vật $m_{2}$ bằng lực $\overrightarrow{F}$ có độ lớn 9 N theo phương ngang như hình vẽ.
+Hình: de/hinh/vl10-ck1-de10-h6.png
+a) Lực căng dây xuất hiện khi dây nối hai vật bị kéo căng. (Đ)
+b) Lực căng dây tác dụng lên vật $m_{1}$ có chiều ngược với chiều chuyển động của $m_{1}$. (S)
+c) Gia tốc của hai vật có độ lớn 3 m/s². (Đ)
+d) Lực căng dây nối hai vật có độ lớn 3 N. (Đ)
+Lời giải: a) Đúng: Lực căng xuất hiện khi dây bị kéo, chống lại sự kéo.
+b) Sai: Dây kéo vật $m_{1}$ (ở phía sau) về phía trước nên lực căng tác dụng lên $m_{1}$ cùng chiều chuyển động.
+c) Đúng: $a = \frac{F}{m_{1} + m_{2}} = \frac{9}{1 + 2} = 3$ m/s².
+d) Đúng: Xét vật $m_{1}$: $T = m_{1}a = 1 \cdot 3 = 3$ N.
+Hình: de/hinh/vl10-ck1-de10-h7.png
+
+Câu 4. Hai vật có khối lượng $m_{1} = 2$ kg và $m_{2} = 3$ kg nối với nhau bằng sợi dây nhẹ, không dãn, đặt trên sàn nằm ngang. Kéo vật $m_{2}$ bằng lực $\overrightarrow{F}$ có độ lớn 20 N theo phương ngang như hình vẽ, hai vật trượt trên sàn. Hệ số ma sát trượt giữa mỗi vật và sàn là 0,2. Bỏ qua lực cản của không khí. Lấy $g = 10$ m/s².
+Hình: de/hinh/vl10-ck1-de10-h8.png
+a) Lực ma sát trượt tác dụng lên mỗi vật cùng chiều với chuyển động của vật. (S)
+b) Phản lực của sàn tác dụng lên mỗi vật có độ lớn bằng trọng lượng của vật đó. (Đ)
+c) Gia tốc của hai vật có độ lớn 2 m/s². (Đ)
+d) Lực căng dây nối hai vật có độ lớn 8 N. (Đ)
+Lời giải: a) Sai: Lực ma sát trượt luôn ngược chiều với chuyển động của vật so với sàn.
+b) Đúng: Lực kéo và lực căng dây đều nằm ngang nên theo phương thẳng đứng $N_{1} = P_{1}$; $N_{2} = P_{2}$.
+c) Đúng: Tổng lực ma sát: $\mu\left( m_{1} + m_{2} \right)g = 0{,}2 \cdot 5 \cdot 10 = 10$ N. $a = \frac{20 - 10}{5} = 2$ m/s².
+d) Đúng: Xét vật $m_{1}$: $T - \mu m_{1}g = m_{1}a \Rightarrow T = 0{,}2 \cdot 2 \cdot 10 + 2 \cdot 2 = 8$ N.
+Hình: de/hinh/vl10-ck1-de10-h9.png
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Từ cùng một điểm ở độ cao 20 m so với mặt đất, hai vật được ném ngang cùng lúc, cùng hướng với tốc độ lần lượt là 5 m/s và 8 m/s. Bỏ qua sức cản của không khí. Lấy $g = 10$ m/s². Hai điểm chạm đất của hai vật cách nhau bao nhiêu mét?
+Đáp án: 6
+Lời giải: Hai vật có cùng thời gian rơi: $t = \sqrt{\frac{2H}{g}} = \sqrt{\frac{2 \cdot 20}{10}} = 2$ s. Tầm xa của hai vật: $L_{1} = 5 \cdot 2 = 10$ m; $L_{2} = 8 \cdot 2 = 16$ m. Khoảng cách giữa hai điểm chạm đất: $L_{2} - L_{1} = 6$ m.
+
+Câu 2. Một chất điểm nằm cân bằng dưới tác dụng của ba lực đồng quy, trong đó hai lực ${\overrightarrow{F}}_{1}$ và ${\overrightarrow{F}}_{2}$ vuông góc với nhau, có độ lớn lần lượt là 9 N và 12 N như hình vẽ (lực ${\overrightarrow{F}}_{3}$ không vẽ). Lực ${\overrightarrow{F}}_{3}$ có độ lớn bao nhiêu N?
+Hình: de/hinh/vl10-ck1-de10-h10.png
+Đáp án: 15
+Lời giải: Hợp lực của ${\overrightarrow{F}}_{1}$ và ${\overrightarrow{F}}_{2}$: $F_{12} = \sqrt{9^{2} + 12^{2}} = 15$ N. Chất điểm cân bằng nên ${\overrightarrow{F}}_{3}$ cân bằng với hợp lực này: $F_{3} = 15$ N.
+Hình: de/hinh/vl10-ck1-de10-h11.png
+
+Câu 3. Một vật có khối lượng 5 kg bắt đầu chuyển động thẳng nhanh dần đều từ trạng thái nghỉ, đi được 10 m trong 2 s. Hợp lực tác dụng lên vật có độ lớn bao nhiêu N?
+Đáp án: 25
+Lời giải: Từ $s = \frac{1}{2}at^{2} \Rightarrow a = \frac{2s}{t^{2}} = \frac{2 \cdot 10}{2^{2}} = 5$ m/s². Hợp lực: $F = ma = 5 \cdot 5 = 25$ N.
+
+Câu 4. Viên bi A có khối lượng 0,9 kg đang chuyển động với tốc độ 5 m/s thì đuổi kịp và va chạm vào viên bi B đang chuyển động cùng chiều phía trước với tốc độ 1 m/s. Sau va chạm, hai viên bi vẫn chuyển động theo chiều cũ, viên bi A có tốc độ 3 m/s, viên bi B có tốc độ 4 m/s. Bỏ qua ma sát. Khối lượng của viên bi B là bao nhiêu kg?
+Đáp án: 0,6
+Lời giải: Chọn chiều dương là chiều chuyển động của hai viên bi. Theo định luật 3 Newton: $m_{A}\frac{\Delta v_{A}}{\Delta t} = - m_{B}\frac{\Delta v_{B}}{\Delta t}$. $0{,}9 \cdot (3 - 5) = - m_{B} \cdot (4 - 1) \Rightarrow m_{B} = 0{,}6$ kg.
+
+Câu 5. Cho các trường hợp sau: (1) Ma sát giữa đế giày và mặt đường khi đi bộ. (2) Ma sát giữa phấn và bảng khi viết bảng. (3) Ma sát giữa trục quay và ổ trục trong động cơ làm động cơ nóng lên. (4) Ma sát giữa má phanh và vành xe khi phanh xe. (5) Ma sát giữa xích và đĩa xe đạp làm xích mau mòn. Có bao nhiêu trường hợp lực ma sát có lợi?
+Đáp án: 3
+Lời giải: Trường hợp (1), (2), (4): ma sát có lợi vì giúp đi lại không bị trượt, giúp viết được lên bảng, giúp xe dừng lại. Trường hợp (3), (5): ma sát có hại vì làm nóng và mài mòn chi tiết. Vậy có 3 trường hợp lực ma sát có lợi.
+
+Câu 6. Một ô tô đang chạy thẳng đều trên đường nằm ngang. Lực kéo của động cơ có độ lớn 800 N, tổng các lực ma sát tác dụng lên ô tô có độ lớn 350 N, ngoài ra chỉ còn lực cản của không khí theo phương ngang. Lực cản của không khí tác dụng lên ô tô có độ lớn bao nhiêu N?
+Đáp án: 450
+Lời giải: Ô tô chạy thẳng đều nên hợp lực theo phương ngang bằng không: $F_{k} = F_{ms} + F_{c}$. $F_{c} = F_{k} - F_{ms} = 800 - 350 = 450$ N.
+Hình: de/hinh/vl10-ck1-de10-h12.png
