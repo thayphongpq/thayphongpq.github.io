@@ -49,8 +49,9 @@
     });
     c.restore();
     // ống thăng bằng
-    c.fillStyle = thangBang() ? "#0b7a75" : "#c8441b"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText(thangBang() ? MP.t("Thước nằm ngang – thăng bằng", "Ruler level – balanced") : MP.t("Thước bị nghiêng – dịch điểm O", "Ruler tilted – move O"), 24, 385);
+    c.fillStyle = thangBang() ? "#0b7a75" : "#c8441b"; c.beginPath(); c.roundRect(16, 368, 330, 26, 8); c.fill();
+    c.fillStyle = "#fff"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
+    c.fillText(thangBang() ? MP.t("Thước nằm ngang – thăng bằng", "Ruler level – balanced") : MP.t("Thước bị nghiêng – dịch điểm O", "Ruler tilted – move O"), 26, 386, 312);
   }
   let fDoc = null;
   function docF() { return fDoc == null ? v("n1") * PQ + v("n2") * PQ : fDoc; }

@@ -44,7 +44,7 @@
     c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Hệ vân trên màn (nhìn thẳng)", "Fringes on the screen (front view)"), 14, y0 - 8);
     c.fillStyle = "#05070a"; c.fillRect(x0, y0, w, h);
     for (let i = 0; i < w; i++) {
-      const x = (i + 0.5) / px - XMAX, v = Math.min(1, 1.25 * Math.sqrt(I(x)));
+      const x = (i + 0.5) / px - XMAX, v = Math.min(1, 1.15 * Math.pow(I(x), 0.7));
       c.fillStyle = "rgba(" + rgb.join(",") + "," + v.toFixed(3) + ")"; c.fillRect(x0 + i, y0 + 8, 1, h - 16);
     }
     // thước milimét
@@ -52,7 +52,7 @@
     c.fillStyle = "#17283b"; c.textAlign = "center"; c.font = "11px 'Be Vietnam Pro', Arial";
     for (let mm = -XMAX; mm <= XMAX; mm++) {
       const xx = x0 + (mm + XMAX) * px, dai = mm % 10 === 0 ? 16 : mm % 5 === 0 ? 11 : 6;
-      c.fillRect(xx, yt, 1, dai); if (mm % 5 === 0) c.fillText(String(mm), xx, yt + 30);
+      c.fillRect(xx, yt, 1, dai); if (mm % 5 === 0 && mm < XMAX) c.fillText(String(mm), xx, yt + 30);
     }
     c.textAlign = "right"; c.fillText("mm", x0 + w - 4, yt + 30);
     // đánh dấu khoảng đo n khoảng vân, đối xứng quanh vân trung tâm
@@ -79,7 +79,7 @@
   }
   function ghi() {
     const L = n() * khoangVan(); if ((n() - Math.floor(n() / 2)) * khoangVan() > XMAX) return;
-    const Ld = Math.round(MP.gauss(L, 0.3) * 2) / 2;
+    const Ld = Math.round(MP.gauss(L, 0.3) * 10) / 10;
     du.push({ a: a(), D: D(), n: n(), L: Ld, lam: lam() }); bang();
   }
   function bang() {
