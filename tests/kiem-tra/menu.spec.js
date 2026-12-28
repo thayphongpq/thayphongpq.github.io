@@ -56,6 +56,11 @@ test("Mỗi khối lớp có mục Kiểm tra định kì", async ({ page, daCha
         await expect(nut.first()).toBeVisible();
         expect(await nut.count()).toBeGreaterThanOrEqual(10);
       }
+      else if (lop === "10") {
+        // Tin 10: 5 đề cuối kì 1 làm trên trang.
+        const nut = page.locator("#kiem-tra-dinh-ki a.nut-de[href^='#/lam-bai/']");
+        expect(await nut.count()).toBeGreaterThanOrEqual(5);
+      }
       else await expect(page.locator("#kiem-tra-dinh-ki")).toContainText("sắp có");
     }
   }
