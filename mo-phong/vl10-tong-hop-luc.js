@@ -33,7 +33,7 @@
     c.fillStyle = mau; c.fillRect(kim - 1.2, -11, 2.4, 13);                                       // kim chỉ
     c.strokeStyle = "#8a6d3b"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-14, 0); c.lineTo(0, 0); c.stroke(); // móc
     c.restore();
-    c.save(); const tx = O[0] + (R + 44) * Math.cos(g) - 26 * Math.sin(g), ty = O[1] + (R + 44) * Math.sin(g) + 26 * Math.cos(g);
+    c.save(); const tx = O[0] + (R + 40) * Math.cos(g) - 50 * Math.sin(g), ty = O[1] + (R + 40) * Math.sin(g) + 34 * Math.cos(g);
     c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.textBaseline = "middle";
     const chu = nhan + " = " + MP.so(F, 1) + " N", w = c.measureText(chu).width + 14;
     c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(tx - w / 2, ty - 11, w, 22, 11); c.fill();
@@ -78,7 +78,7 @@
     c.strokeStyle = "#3b434c"; c.lineWidth = 3; c.beginPath(); c.arc(O[0], O[1], 7, 0, 7); c.stroke(); c.lineWidth = 1;
     // thước tỉ lệ: đoạn ứng với 1 N
     c.strokeStyle = c.fillStyle = "#17283b"; c.lineWidth = 2; c.beginPath(); c.moveTo(40, 450); c.lineTo(40 + K, 450); c.moveTo(40, 445); c.lineTo(40, 455); c.moveTo(40 + K, 445); c.lineTo(40 + K, 455); c.stroke(); c.lineWidth = 1;
-    c.textAlign = "left"; c.textBaseline = "middle"; c.font = "12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("1 N", "1 N"), 48 + K, 450);
+    c.textAlign = "left"; c.textBaseline = "middle"; c.font = "12px 'Be Vietnam Pro', Arial"; c.fillText("1 N", 48 + K, 450);
   }
   function soLieu() {
     const h = hop();
