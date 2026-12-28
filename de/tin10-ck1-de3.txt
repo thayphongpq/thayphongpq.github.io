@@ -1,0 +1,237 @@
+TIN HỌC 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 3 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong Python, xâu kí tự được viết giữa
+A. cặp dấu ngoặc tròn
+*B. cặp dấu nháy đơn hoặc nháy kép
+C. hai dấu sao
+D. cặp dấu ngoặc vuông
+Lời giải: Ví dụ 'Tin học' hoặc "Tin học". **Chọn B**
+
+Câu 2. Tổ hợp phím tắt của phép hợp được sử dụng để ghép và cắt hình trong Inkscape là:
+A. Ctrl + ^
+B. Ctrl + &
+C. Ctrl + *
+*D. Ctrl + +
+Lời giải: Phép hợp (Union): Ctrl + +. **Chọn D**
+
+Câu 3. Để chọn đối tượng trên hình vẽ trong Inkscape ta dùng công cụ
+A. Pen
+B. Text
+C. Spiral
+*D. Select
+Lời giải: Công cụ Select (mũi tên) dùng để chọn đối tượng. **Chọn D**
+
+Câu 4. Kết quả của lệnh sau là gì?
+```python
+print(int("30") + 8)
+```
+*A. 38
+B. Báo lỗi
+C. 308
+D. 30 + 8
+Lời giải: int("30") cho số 30, cộng 8 bằng 38. **Chọn A**
+
+Câu 5. Để thay đổi độ cong tại điểm neo, ta
+A. nhấn Ctrl + S
+B. đổi màu nét
+C. thay đổi phông chữ
+*D. kéo thả điểm chỉ hướng
+Lời giải: Kéo thả điểm chỉ hướng làm đường cong thay đổi. **Chọn D**
+
+Câu 6. Phép toán nào được ưu tiên thực hiện trước tiên (khi không có ngoặc)?
+A. //
+*B. `**`
+C. *
+D. +
+Lời giải: Luỹ thừa có mức ưu tiên cao nhất. **Chọn B**
+
+Câu 7. Lựa chọn "Selection" trong vùng xuất ảnh có nghĩa là
+A. xuất bảng màu
+B. xuất toàn bộ trang in
+*C. chỉ xuất các đối tượng đang được chọn
+D. xuất toàn bộ vùng làm việc
+Lời giải: Selection là phần đang được chọn. **Chọn C**
+
+Câu 8. Kết quả của lệnh sau là gì?
+```python
+print(int(7.9))
+```
+A. 8
+B. 7.9
+C. Báo lỗi
+*D. 7
+Lời giải: int() với số thực sẽ bỏ phần thập phân. **Chọn D**
+
+Câu 9. Các phép ghép hình trong Inkscape nằm trong bảng chọn
+A. View
+B. Text
+*C. Path
+D. File
+Lời giải: Các lệnh Union, Difference,... nằm trong bảng chọn Path. **Chọn C**
+
+Câu 10. Công cụ nào có sẵn trong hộp công cụ của Inkscape?
+A. Hình mặt cười
+B. Hình đám mây
+*C. Hình sao, đa giác
+D. Hình trái tim
+Lời giải: Hộp công cụ có hình chữ nhật, hình tròn, hình sao, đa giác, xoắn ốc... **Chọn C**
+
+Câu 11. Kết quả của lệnh sau là gì?
+```python
+print("7" + "30")
+```
+A. 7 + 30
+*B. 730
+C. 7 30
+D. 37
+Lời giải: Hai xâu được nối liền nhau, không tính tổng. **Chọn B**
+
+Câu 12. Trong Inkscape, nếu muốn tạo ra một đường cong gồm nhiều đoạn, công cụ nào là phù hợp nhất?
+A. Hình vuông, hình chữ nhật
+B. Hình tròn, hình elip
+C. Hình đa giác, hình sao
+*D. Công cụ bút vẽ
+Lời giải: Công cụ bút vẽ (Pen) tạo đường gồm nhiều đoạn thẳng, đoạn cong. **Chọn D**
+
+Câu 13. Muốn phóng to cả dây cờ gồm nhiều tam giác mà giữ nguyên vị trí tương đối, nên
+*A. nhóm các tam giác bằng Group rồi co dãn
+B. đổi màu từng tam giác
+C. phóng to từng tam giác
+D. xuất ảnh rồi chụp lại
+Lời giải: Nhóm lại để co dãn như một đối tượng. **Chọn A**
+
+Câu 14. Để in một đoạn văn có xuống dòng ở giữa bằng một xâu, có thể đặt xâu giữa
+A. cặp dấu ngoặc nhọn
+B. hai dấu thăng
+C. cặp dấu ngoặc vuông
+*D. cặp ba dấu nháy kép
+Lời giải: Giữa cặp ba dấu nháy kép được phép xuống dòng. **Chọn D**
+
+Câu 15. Người dùng nhập 12 rồi 8. Đoạn chương trình sau in ra giá trị nào?
+```python
+a = input()
+b = input()
+print(a + b)
+```
+*A. 128
+B. 12 + 8
+C. Báo lỗi
+D. 20
+Lời giải: input() trả về xâu nên phép + là nối xâu. **Chọn A**
+
+Câu 16. Trong Inkscape, muốn di chuyển đối tượng, ta
+A. nhấn Ctrl + S
+B. chọn công cụ Text rồi gõ phím
+*C. chọn công cụ Select rồi kéo thả đối tượng
+D. đổi màu nét
+Lời giải: Công cụ Select dùng để chọn và di chuyển đối tượng. **Chọn C**
+
+Câu 17. Để đối tượng trên che phủ hoàn toàn đối tượng dưới, Opacity cần đặt bằng
+A. 10%
+*B. 100%
+C. 50%
+D. 0%
+Lời giải: Opacity 100% nghĩa là không trong suốt. **Chọn B**
+
+Câu 18. Muốn viết "Chúc mừng năm mới" uốn theo vòm, trình tự đúng là
+*A. vẽ đường cong, gõ chữ, chọn cả hai, Text/Put on Path
+B. gõ chữ, Text/Put on Path, vẽ đường cong
+C. gõ chữ, nhấn Ctrl + S, vẽ hình tròn
+D. vẽ đường cong, xuất ảnh, gõ chữ
+Lời giải: Phải có đủ văn bản và đường trước khi dùng lệnh. **Chọn A**
+
+Câu 19. Vẽ dây cờ bắt đầu từ 1 tam giác, mỗi lần nhân đôi toàn bộ số đang có. Sau 2 lần có 4 tam giác, sau 3 lần có bao nhiêu tam giác?
+*A. 8
+B. 16
+C. 6
+D. 12
+Lời giải: 4 × 2 = 8 (tam giác). **Chọn A**
+
+Câu 20. Đổi 200 phút ra giờ và phút bằng đoạn chương trình sau. Kết quả in ra là
+```python
+t = 200
+print(t // 60, t % 60)
+```
+A. 3 200
+B. 20 3
+*C. 3 20
+D. 3.3333333333333335
+Lời giải: Thương nguyên là số giờ, số dư là số phút còn lại. **Chọn C**
+
+Câu 21. Lệnh sau in ra kết quả nào?
+```python
+print("7 * 8 =", 7 * 8)
+```
+*A. 7 * 8 = 56
+B. "7 * 8 =" 7 * 8
+C. 7 * 8 = 7 * 8
+D. 56
+Lời giải: Phần trong nháy in nguyên văn, sau đó in giá trị phép nhân. **Chọn A**
+
+Câu 22. Người dùng nhập năm sinh 2011. Đoạn chương trình sau in ra giá trị nào?
+```python
+n = int(input("Năm sinh: "))
+print("Tuổi:", 2026 - n)
+```
+A. Tuổi: 2026 - n
+*B. Tuổi: 15
+C. Tuổi: 2011
+D. 15
+Lời giải: Tuổi = 2026 − 2011. **Chọn B**
+
+Câu 23. Muốn tạo chữ nhật 60 × 40 có lỗ tròn ở giữa để luồn dây, trình tự đúng là
+A. vẽ hai hình rồi dùng phép giao
+*B. vẽ chữ nhật, vẽ hình tròn đè lên, dùng phép hiệu
+C. vẽ hình tròn, vẽ chữ nhật đè lên, dùng phép hiệu
+D. vẽ hai hình rồi dùng phép hợp
+Lời giải: Hình tròn phải ở lớp trên để khoét hình chữ nhật. **Chọn B**
+
+Câu 24. Hình chữ nhật Quốc kì có tỉ lệ rộng : dài = 2 : 3. Nếu chiều rộng là 80 mm thì chiều dài là
+A. 53 mm
+B. 100 mm
+*C. 120 mm
+D. 160 mm
+Lời giải: 80 × 3 : 2 = 120 (mm). **Chọn C**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Bạn Khoa đặt Opacity của hình tròn đỏ là 50% và đặt nó trên một hình vuông xanh.
+a) Opacity làm thay đổi kích thước hình tròn. (S)
+b) Có thể nhìn thấy một phần hình vuông qua hình tròn. (Đ)
+c) Nếu đặt Opacity bằng 0% thì không nhìn thấy hình tròn. (Đ)
+d) Hình tròn che phủ hoàn toàn hình vuông. (S)
+Lời giải: a) Sai: Opacity chỉ thay đổi độ trong suốt.
+b) Đúng: Hình tròn bán trong suốt.
+c) Đúng: Opacity 0% là trong suốt hoàn toàn.
+d) Sai: Muốn che hoàn toàn phải đặt Opacity 100%.
+
+Câu 2. Bạn Sơn gõ dòng chữ "TIẾT KIỆM ĐIỆN" và muốn uốn theo một đường tròn.
+a) Chỉ cần chọn dòng chữ, không cần chọn đường. (S)
+b) Mỗi chữ trong dòng phải có cùng một màu. (S)
+c) Sơn dùng lệnh Text/Put on Path. (Đ)
+d) Sơn có thể bỏ việc uốn chữ bằng lệnh Text/Remove from Path. (Đ)
+Lời giải: a) Sai: Phải chọn cả văn bản và đường.
+b) Sai: Có thể chỉnh màu riêng cho từng chữ.
+c) Đúng: Lệnh này đặt văn bản theo đường.
+d) Đúng: Lệnh này bỏ đặt văn bản theo đường.
+
+Câu 3. Nhóm của Minh thiết kế poster cho Ngày hội đọc sách.
+a) Nên xác định các thông tin chính trước khi vẽ. (Đ)
+b) Tên sự kiện nên nổi bật nhất. (Đ)
+c) Nên ghi thật nhiều chữ nhỏ để đủ thông tin. (S)
+d) Không cần ghi thời gian, địa điểm. (S)
+Lời giải: a) Đúng: Thông tin chính quyết định bố cục.
+b) Đúng: Người xem cần nhận ra sự kiện ngay.
+c) Sai: Quá nhiều chữ làm poster khó đọc.
+d) Sai: Đây là thông tin bắt buộc với sự kiện.
+
+Câu 4. Bạn Bình lần đầu viết chương trình Python trong IDLE.
+a) Nếu chương trình sai cú pháp, Python vẫn chạy bình thường. (S)
+b) Bình nhấn F5 để chạy chương trình. (Đ)
+c) Bình chọn File/New File để mở màn hình soạn thảo. (Đ)
+d) Bình lưu tệp với phần mở rộng .docx để chạy. (S)
+Lời giải: a) Sai: Python dừng và thông báo lỗi.
+b) Đúng: F5 là phím tắt của Run Module.
+c) Đúng: Đây là lệnh tạo tệp chương trình mới.
+d) Sai: Tệp chương trình Python có phần mở rộng .py.

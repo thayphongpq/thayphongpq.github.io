@@ -1,0 +1,231 @@
+TIN HỌC 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 1 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong cửa sổ xuất ảnh, mục "Filename" cho biết
+*A. tên tệp và đường dẫn tới tệp
+B. kích thước ảnh
+C. vùng xuất ảnh
+D. màu nét
+Lời giải: Filename là nơi đặt tên và chọn nơi lưu. **Chọn A**
+
+Câu 2. Dãy nào gồm toàn các từ khoá của Python?
+A. an, thoi, for
+B. print, input, len
+*C. if, while, return
+D. if, close, key
+Lời giải: if, while, return đều thuộc danh sách từ khoá; print, input, len là tên hàm. **Chọn C**
+
+Câu 3. Với hình chữ nhật trong Inkscape, Rx và Ry là
+*A. bán kính của góc bo
+B. số cạnh
+C. màu tô và màu vẽ
+D. chiều rộng và chiều dài
+Lời giải: Rx, Ry bằng 0 khi góc là góc vuông. **Chọn A**
+
+Câu 4. Đâu không phải phần mềm tạo, chỉnh sửa hình vector?
+A. CoreIDRAW
+*B. GIMP
+C. Adobe Illustrator
+D. Inkscape
+Lời giải: GIMP là phần mềm xử lí ảnh bitmap. **Chọn B**
+
+Câu 5. Phần mở rộng nào sau đây là đúng của tệp Python?
+A. .python
+B. .pl
+C. .p
+*D. .py
+Lời giải: Tệp chương trình Python có phần mở rộng .py. **Chọn D**
+
+Câu 6. Cú pháp nhập dữ liệu có dòng thông báo là
+*A. <biến> = input(<dòng thông báo>)
+B. input = <biến>
+C. <biến> = print(<dòng thông báo>)
+D. input(<biến>) = <dòng thông báo>
+Lời giải: Dòng thông báo hiện ra trước khi người dùng nhập. **Chọn A**
+
+Câu 7. Điểm neo trơn có đặc điểm
+A. chỉ nằm ở đầu đường
+B. không có đường chỉ hướng
+*C. hai đường chỉ hướng luôn cùng phương
+D. hai đường chỉ hướng luôn vuông góc
+Lời giải: SGK nêu hai đường chỉ hướng của điểm neo trơn luôn cùng phương. **Chọn C**
+
+Câu 8. Đâu không phải một từ khóa trong Python:
+A. or
+*B. key
+C. for
+D. if
+Lời giải: key không nằm trong danh sách từ khoá của Python. **Chọn B**
+
+Câu 9. Tệp PNG thuộc loại đồ hoạ nào?
+A. Đồ hoạ động
+B. Đồ hoạ 3D
+C. Đồ hoạ vectơ
+*D. Đồ hoạ điểm ảnh
+Lời giải: PNG là định dạng ảnh bitmap. **Chọn D**
+
+Câu 10. Lệnh nào dùng để kết thúc phiên làm việc với Python?
+A. type()
+B. print()
+C. input()
+*D. quit()
+Lời giải: Có thể dùng quit() hoặc exit(). **Chọn D**
+
+Câu 11. Kiểu tô màu chuyển (gradient) có đặc điểm
+A. hình chứa đầy chữ
+*B. màu chuyển dần từ màu này sang màu khác
+C. hình không có màu
+D. toàn bộ hình chỉ có một màu
+Lời giải: Màu chuyển thay đổi dần giữa hai hoặc nhiều màu. **Chọn B**
+
+Câu 12. Muốn làm cong mềm một góc nhọn trên đường, cần
+A. tăng độ dày nét
+B. xoá toàn bộ đường
+*C. chuyển điểm neo góc thành điểm neo trơn
+D. đổi màu nét
+Lời giải: Điểm neo trơn tạo đoạn nối mềm mại. **Chọn C**
+
+Câu 13. Bạn An viết x = input("Nhập số thực x: ") rồi tính x * 2 với mong muốn nhân đôi. Khi nhập 1.5, x * 2 cho kết quả
+A. 3.0
+*B. 1.51.5
+C. 3
+D. 1.5
+Lời giải: x là xâu nên x * 2 lặp xâu hai lần. **Chọn B**
+
+Câu 14. Cần thiết kế biển quảng cáo in với nhiều kích thước, phần mềm phù hợp là
+A. Paint
+B. Windows Media Player
+*C. Inkscape
+D. GIMP
+Lời giải: Biển quảng cáo cần co dãn tốt nên dùng đồ hoạ vectơ. **Chọn C**
+
+Câu 15. Lệnh sau in ra kết quả nào?
+```python
+print("12 + 5")
+```
+A. "12 + 5"
+*B. 12 + 5
+C. Báo lỗi
+D. 17
+Lời giải: Nội dung trong dấu nháy được in nguyên văn, không tính. **Chọn B**
+
+Câu 16. Biểu thức toán học 2x + 5y viết trong Python là
+A. 2*x + 5y
+B. 2x + 5y
+C. 2.x + 5.y
+*D. 2*x + 5*y
+Lời giải: Trong Python phải viết đủ dấu nhân. **Chọn D**
+
+Câu 17. Để mép nền tờ rơi có dạng răng cưa tam giác, SGK dùng phép ghép
+*A. Difference giữa nền và dây tam giác
+B. Division giữa chữ và sách
+C. Intersection giữa nền và chữ
+D. Union giữa nền và sách
+Lời giải: Dây tam giác khoét mép của hình chữ nhật. **Chọn A**
+
+Câu 18. Chương trình sau bị lỗi ở dòng nào khi chạy?
+```python
+a = int(input("a = "))
+b = input("b = ")
+print("Tổng là", a + b)
+```
+A. Dòng 2, vì input phải có int
+B. Dòng 1, vì thiếu dấu ngoặc
+C. Không có lỗi
+*D. Dòng 3, vì cộng số nguyên với xâu
+Lời giải: b là xâu nên phép a + b giữa số và xâu gây lỗi TypeError. **Chọn D**
+
+Câu 19. Vẽ đám mây từ nhiều hình tròn chồng lên nhau, cần dùng phép
+A. hiệu
+B. giao
+*C. hợp
+D. cắt
+Lời giải: Phép hợp gộp các hình tròn thành một hình đám mây. **Chọn C**
+
+Câu 20. Màu RGB (255, 0, 0) là màu gì?
+A. Vàng
+B. Lam
+*C. Đỏ
+D. Lục
+Lời giải: R đạt giá trị lớn nhất, G và B bằng 0. **Chọn C**
+
+Câu 21. Có 4 đối tượng cần đặt cách đều nhau theo chiều ngang. Nên dùng lệnh thuộc nhóm
+*A. Distribute trong Align and Distribute
+B. Put on Path trong Text
+C. Union trong Path
+D. Save trong File
+Lời giải: Distribute phân bố đều khoảng cách giữa các đối tượng. **Chọn A**
+
+Câu 22. Em lấy hình minh hoạ từ Internet để làm áp phích của lớp. Việc cần làm là
+A. đổi màu hình rồi dùng
+B. xoá chữ kí của tác giả
+C. nhận là mình vẽ
+*D. chọn hình được phép sử dụng và ghi nguồn
+Lời giải: Cần tôn trọng quyền tác giả khi dùng hình của người khác. **Chọn D**
+
+Câu 23. Đoạn chương trình sau in ra giá trị nào?
+```python
+a = 3
+b = 8
+t = a
+a = b
+b = t
+print(a, b)
+```
+A. 8 8
+*B. 8 3
+C. 3 3
+D. 3 8
+Lời giải: Dùng biến trung gian t để đổi giá trị của a và b. **Chọn B**
+
+Câu 24. Một ô tô đi quãng đường 180 km với tốc độ 40 km/h. Lệnh sau in ra thời gian đi là bao nhiêu giờ?
+```python
+print(180 / 40)
+```
+*A. 4.5
+B. 7200
+C. 140
+D. 0.2222222222222222
+Lời giải: Thời gian = quãng đường : tốc độ = 4.5 (giờ). **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Về các phần mềm đồ hoạ:
+a) Inkscape và GIMP được sử dụng miễn phí. (Đ)
+b) GIMP phù hợp nhất để thiết kế logo in nhiều kích thước. (S)
+c) Phần mềm đồ hoạ chỉ có một loại. (S)
+d) CorelDRAW là phần mềm đồ hoạ vectơ. (Đ)
+Lời giải: a) Đúng: SGK nêu hai phần mềm này miễn phí.
+b) Sai: GIMP xử lí ảnh bitmap; logo nên dùng phần mềm vectơ.
+c) Sai: Có hai loại: phần mềm hình vectơ và phần mềm xử lí ảnh bitmap.
+d) Đúng: CorelDRAW tạo, chỉnh sửa hình vectơ.
+
+Câu 2. Bạn Phúc vẽ ngôi sao bằng công cụ hình sao trong Inkscape.
+a) Màu tô của ngôi sao luôn giống màu nét. (S)
+b) Phúc có thể đổi Spoke ratio để cánh sao nhọn hơn hoặc mập hơn. (Đ)
+c) Phúc có thể chuyển ngôi sao thành đa giác trên thanh điều khiển thuộc tính. (Đ)
+d) Mỗi lần đổi số cánh, Phúc phải xoá hình và vẽ lại. (S)
+Lời giải: a) Sai: Hai màu thiết lập độc lập.
+b) Đúng: Spoke ratio là tỉ lệ hai bán kính của hình sao.
+c) Đúng: Thanh này có tuỳ chọn hình sao hoặc đa giác.
+d) Sai: Chỉ cần đổi giá trị Corners.
+
+Câu 3. Bạn Hà vẽ chiếc lá trong Inkscape từ một hình chữ nhật.
+a) Hà có thể gộp hai điểm neo thành một điểm. (Đ)
+b) Điểm neo góc giúp mép lá cong mềm mại. (S)
+c) Hà cần chuyển hình chữ nhật thành đối tượng đường trước khi chỉnh điểm neo. (Đ)
+d) Sau khi chuyển thành đường, chiếc lá không tô màu được nữa. (S)
+Lời giải: a) Đúng: Có biểu tượng gộp điểm trên thanh điều khiển thuộc tính.
+b) Sai: Điểm neo trơn mới tạo nét cong mềm.
+c) Đúng: Dùng lệnh Path/Object to Path.
+d) Sai: Đối tượng đường kín vẫn tô màu được.
+
+Câu 4. Bạn Khánh vẽ bóng hội thoại từ một hình elip và một hình tam giác.
+a) Có thể đặt một đối tượng văn bản lên trên bóng hội thoại. (Đ)
+b) Khánh dùng phép Union để gộp hai hình. (Đ)
+c) Khánh dùng phép Intersection để gộp hai hình. (S)
+d) Hình tam giác không vẽ được bằng Inkscape. (S)
+Lời giải: a) Đúng: Văn bản cần nằm ở lớp trên.
+b) Đúng: Phép hợp tạo thành một bóng hội thoại.
+c) Sai: Phép giao chỉ giữ phần chung.
+d) Sai: Có thể vẽ bằng công cụ đa giác hoặc Pen.

@@ -717,6 +717,11 @@ const DE_THI = [
   { ten: "Thi thử TN THPT – Thầy Thái Văn Thành – Đề A24", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thaythanh-a24.txt", thoiGian: 50, ngay: "2026-12-25" },
   { ten: "Thi thử TN THPT – Thầy Thái Văn Thành – Đề B24", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thaythanh-b24.txt", thoiGian: 50, ngay: "2026-12-25" },
   // ----- Tin học 10: đề luyện tập theo bài SGK -----
+  { ten: "Tin học 10 – Kiểm tra cuối học kì 1 – Đề 1", mon: "Tin học", lop: "10", loai: "Kiểm tra định kì", tep: "de/tin10-ck1-de1.txt", thoiGian: 45, ngay: "2026-12-17" },
+  { ten: "Tin học 10 – Kiểm tra cuối học kì 1 – Đề 2", mon: "Tin học", lop: "10", loai: "Kiểm tra định kì", tep: "de/tin10-ck1-de2.txt", thoiGian: 45, ngay: "2026-12-17" },
+  { ten: "Tin học 10 – Kiểm tra cuối học kì 1 – Đề 3", mon: "Tin học", lop: "10", loai: "Kiểm tra định kì", tep: "de/tin10-ck1-de3.txt", thoiGian: 45, ngay: "2026-12-17" },
+  { ten: "Tin học 10 – Kiểm tra cuối học kì 1 – Đề 4", mon: "Tin học", lop: "10", loai: "Kiểm tra định kì", tep: "de/tin10-ck1-de4.txt", thoiGian: 45, ngay: "2026-12-17" },
+  { ten: "Tin học 10 – Kiểm tra cuối học kì 1 – Đề 5", mon: "Tin học", lop: "10", loai: "Kiểm tra định kì", tep: "de/tin10-ck1-de5.txt", thoiGian: 45, ngay: "2026-12-17" },
   { ten: "Bài 1 – Đề 1. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de1.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 1 – Đề 2. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-de2.txt", thoiGian: 45, ngay: "2026-11-30" },
   { ten: "Bài 1 – Từ vựng tiếng Anh. Thông tin và xử lí thông tin", mon: "Tin học", lop: "10", loai: "Luyện tập", tep: "de/tin10-bai01-tu-vung.txt", thoiGian: 10, ngay: "2026-12-17" },
@@ -1202,6 +1207,9 @@ const DE_DINH_KI = [
   { mon: "Vật lý", lop: "12", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề (đề 11 và 12: 40 phút)", de: [
     { so: "11", ma: "ulqad1", tep: "de/vl12-ck1-de11.txt" }, { so: "12", ma: "lkjnht", tep: "de/vl12-ck1-de12.txt" }, { so: "13", ma: "kwlbqr", tep: "de/vl12-ck1-de13.txt" }, { so: "14", ma: "rkktmj", tep: "de/vl12-ck1-de14.txt" }, { so: "15", ma: "ok68gn", tep: "de/vl12-ck1-de15.txt" },
     { so: "16", ma: "zflskx", tep: "de/vl12-ck1-de16.txt" }, { so: "17", ma: "jgczcg", tep: "de/vl12-ck1-de17.txt" }, { so: "18", ma: "f9vdon", tep: "de/vl12-ck1-de18.txt" }, { so: "19", ma: "iynhfm", tep: "de/vl12-ck1-de19.txt" }, { so: "20", ma: "3u91t5", tep: "de/vl12-ck1-de20.txt" },
+  ] },
+  { mon: "Tin học", lop: "10", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề", de: [
+    { so: "1", ma: "tkezll", tep: "de/tin10-ck1-de1.txt" }, { so: "2", ma: "lvgwfx", tep: "de/tin10-ck1-de2.txt" }, { so: "3", ma: "ptq520", tep: "de/tin10-ck1-de3.txt" }, { so: "4", ma: "svkmrx", tep: "de/tin10-ck1-de4.txt" }, { so: "5", ma: "ki8d2v", tep: "de/tin10-ck1-de5.txt" },
   ] },
 ];
 

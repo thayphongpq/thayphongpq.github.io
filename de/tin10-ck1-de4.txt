@@ -1,0 +1,238 @@
+TIN HỌC 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 4 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Trong đồ họa vector, hình ảnh được xác định theo:
+*A. Đường nét
+B. Đường thẳng
+C. Điểm ảnh
+D. Đồ thị
+Lời giải: Đồ hoạ vectơ xác định hình theo đường nét, tính bằng phương trình toán học. **Chọn A**
+
+Câu 2. Để vẽ nền tờ rơi hình chữ nhật, dùng công cụ
+A. bút vẽ
+B. hình sao, đa giác
+*C. hình vuông, hình chữ nhật
+D. xoắn ốc
+Lời giải: Nền là hình chữ nhật có sẵn trong hộp công cụ. **Chọn C**
+
+Câu 3. Biểu thức có cả số thực và số nguyên thì kết quả có kiểu
+A. lôgic
+B. xâu kí tự
+*C. số thực
+D. số nguyên
+Lời giải: SGK nêu kết quả sẽ có kiểu số thực. **Chọn C**
+
+Câu 4. Tên tiếng Anh của phép giao trong Inkscape là
+*A. Intersection
+B. Division
+C. Cut Path
+D. Union
+Lời giải: Intersection nghĩa là giao. **Chọn A**
+
+Câu 5. Lệnh nào dùng để nhận biết kiểu dữ liệu của biến trong python?
+*A. type()
+B. abs()
+C. int()
+D. size()
+Lời giải: type() cho biết kiểu dữ liệu. **Chọn A**
+
+Câu 6. Môi trường lập trình của Python có mấy chế độ?
+*A. 2
+B. 4
+C. 3
+D. 5
+Lời giải: Hai chế độ: gõ lệnh trực tiếp và soạn thảo. **Chọn A**
+
+Câu 7. Để bổ sung văn bản vào hình vẽ trong Inkscape, ta dùng công cụ
+A. Pen
+B. Select
+C. Spiral
+*D. Text (biểu tượng chữ A)
+Lời giải: Biểu tượng chữ A trên hộp công cụ là công cụ văn bản. **Chọn D**
+
+Câu 8. Lệnh chuyển dữ liệu sang kiểu xâu kí tự là
+A. int()
+B. input()
+*C. str()
+D. float()
+Lời giải: str là viết tắt của string. **Chọn C**
+
+Câu 9. Banner còn được gọi là
+*A. băng rôn
+B. thẻ học sinh
+C. tem thư
+D. bìa sách
+Lời giải: Banner là biểu ngữ, băng rôn. **Chọn A**
+
+Câu 10. Chương trình chuyên dụng chuyển chương trình bậc cao sang ngôn ngữ máy gọi là
+*A. chương trình dịch
+B. chương trình soạn thảo
+C. chương trình diệt virus
+D. chương trình con
+Lời giải: Cần chương trình dịch để máy tính hiểu và thực hiện. **Chọn A**
+
+Câu 11. Để nhìn thấy đối tượng nằm dưới qua đối tượng nằm trên, cần
+A. đổi tên đối tượng
+B. tăng độ dày nét của đối tượng dưới
+*C. giảm giá trị Opacity của đối tượng trên
+D. tăng Corners của đối tượng trên
+Lời giải: Opacity càng nhỏ, màu càng trong suốt. **Chọn C**
+
+Câu 12. Kết quả của lệnh sau là gì?
+```python
+print(17 // 5)
+```
+A. 4
+*B. 3
+C. 3.4
+D. 2
+Lời giải: 17 chia 5 được thương nguyên là 3. **Chọn B**
+
+Câu 13. Muốn tách một đường tại một điểm thành hai phần rời nhau, dùng chức năng
+A. nhân bản
+B. gộp điểm
+C. thêm liên kết
+*D. tách điểm
+Lời giải: Sau khi tách, hai điểm không còn đường nối liên kết. **Chọn D**
+
+Câu 14. Muốn vẽ hình sao 5 cánh trong Inkscape, cần đặt thuộc tính Corners bằng
+A. 3
+B. 0
+*C. 5
+D. 10
+Lời giải: Corners là số cánh của hình sao. **Chọn C**
+
+Câu 15. Để điều khiển được máy tính, con người phải:
+A. Tiếp tục nâng cấp để máy tính có thể hiểu được ngôn ngữ của con người
+*B. Viết các chỉ dẫn để máy hiểu và thực hiện được
+C. Học ngôn ngữ của máy tính
+D. Dạy máy tính ngôn ngữ của con người
+Lời giải: Con người điều khiển máy tính bằng các chỉ dẫn (chương trình). **Chọn B**
+
+Câu 16. Kết quả của lệnh sau là gì?
+```python
+print(str(3) + str(4))
+```
+A. 3 + 4
+B. Báo lỗi
+*C. 34
+D. 7
+Lời giải: Hai số được chuyển thành xâu rồi nối với nhau. **Chọn C**
+
+Câu 17. Chỉ muốn xuất riêng logo trong một bản vẽ có nhiều hình, cần
+A. chọn vùng xuất Page
+*B. chọn logo rồi chọn vùng xuất Selection
+C. đổi tên tệp
+D. xoá hết các hình khác vĩnh viễn
+Lời giải: Selection chỉ xuất các đối tượng đang chọn. **Chọn B**
+
+Câu 18. Mua 4 quyển vở giá 12000 đồng, đưa 100000 đồng. Đoạn chương trình sau in ra tiền thối lại là bao nhiêu?
+```python
+g = 12000
+k = 4
+print(100000 - g * k)
+```
+A. 88000
+B. 48000
+C. 99996
+*D. 52000
+Lời giải: Tiền thối lại = tiền đưa − đơn giá × số lượng. **Chọn D**
+
+Câu 19. Để vẽ hình con cá đơn giản có thân cong đều và đuôi nhọn, nên dùng
+A. toàn văn bản
+B. toàn điểm neo góc
+C. chỉ hình chữ nhật
+*D. điểm neo trơn ở thân, điểm neo góc ở đuôi
+Lời giải: Neo trơn cho nét cong mềm, neo góc cho đầu nhọn. **Chọn D**
+
+Câu 20. Vẽ trăng khuyết từ hai hình tròn chồng lệch nhau, cần dùng phép
+A. hợp
+*B. hiệu
+C. giao
+D. chia đôi
+Lời giải: Khoét hình tròn dưới bằng hình tròn trên được hình trăng khuyết. **Chọn B**
+
+Câu 21. Vẽ một hình chữ nhật bằng Inkscape và thiết lập màu RGB cho hình chữ nhật gồm ba giá trị R (225), G (225) và B (0). Hỏi hình chữ nhật kết quả có màu gì?
+A. Tím
+B. Hồng
+C. Da cam
+*D. Vàng
+Lời giải: Trộn đỏ và lục với cường độ lớn, không có lam, cho màu vàng. **Chọn D**
+
+Câu 22. Người dùng nhập ba điểm 6, 8, 10 (mỗi điểm một dòng). Đoạn chương trình sau in ra giá trị nào?
+```python
+a = float(input())
+b = float(input())
+c = float(input())
+print((a + b + c) / 3)
+```
+A. 24.0
+B. 17.333333333333332
+C. 6810
+*D. 8.0
+Lời giải: Trung bình cộng của ba điểm là 8.0. **Chọn D**
+
+Câu 23. Ảnh xuất ở 96 dpi từ trang rộng 10 inch có chiều rộng bao nhiêu điểm ảnh?
+A. 96
+*B. 960
+C. 106
+D. 9600
+Lời giải: 96 × 10 = 960 (điểm ảnh). **Chọn B**
+
+Câu 24. Lệnh sau in ra kết quả nào?
+```python
+print("9 * 6 =", 9 * 6)
+```
+A. 54
+*B. 9 * 6 = 54
+C. 9 * 6 = 9 * 6
+D. "9 * 6 =" 9 * 6
+Lời giải: Phần trong nháy in nguyên văn, sau đó in giá trị phép nhân. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho đoạn chương trình:
+```python
+x = 10
+y = 3
+x = x + y
+y = x - y
+```
+a) Cuối cùng x có giá trị 10. (S)
+b) Cuối cùng y có giá trị 10. (Đ)
+c) Sau dòng thứ ba, x có giá trị 13. (Đ)
+d) Lệnh x = x + y là sai vì x không thể bằng x + y. (S)
+Lời giải: a) Sai: x được gán lại thành 13.
+b) Đúng: 13 − 3 = 10.
+c) Đúng: 10 + 3 = 13.
+d) Sai: Đây là lệnh gán, không phải phương trình.
+
+Câu 2. Xét các lệnh chuyển đổi kiểu:
+a) str(9) + str(8) cho kết quả 17. (S)
+b) int(9.8) cho kết quả 9. (Đ)
+c) float("9.8") cho kết quả 9.8. (Đ)
+d) int("9.8") cho kết quả 9. (S)
+Lời giải: a) Sai: Hai xâu nối nhau cho "98".
+b) Đúng: int() bỏ phần thập phân.
+c) Đúng: Xâu này biểu diễn một số thực.
+d) Sai: Xâu "9.8" không phải số nguyên nên báo lỗi.
+
+Câu 3. Bạn Tú vẽ bông hoa gồm một nhuỵ tròn và các cánh hình elip bằng Inkscape.
+a) Tú có thể quay từng cánh hoa đến hướng phù hợp. (Đ)
+b) Hình elip không có sẵn trong hộp công cụ. (S)
+c) Tú có thể dùng lệnh Duplicate để tạo các cánh hoa giống nhau. (Đ)
+d) Mỗi cánh hoa bắt buộc phải có cùng màu với nhuỵ. (S)
+Lời giải: a) Đúng: Nháy chuột lần hai để hiện chế độ quay.
+b) Sai: Công cụ hình tròn, hình elip có sẵn.
+c) Đúng: Duplicate tạo bản sao của đối tượng.
+d) Sai: Mỗi đối tượng có thể tô màu riêng.
+
+Câu 4. Về các phép ghép trong Inkscape:
+a) Các phép ghép nằm trong bảng chọn Path. (Đ)
+b) Phép cắt tạo ra hình có màu của cả hai hình. (S)
+c) Kết quả phép hiệu phụ thuộc vào thứ tự lớp của hai hình. (Đ)
+d) Phép giao luôn cho kết quả lớn hơn mỗi hình ban đầu. (S)
+Lời giải: a) Đúng: Ví dụ Path/Union, Path/Difference.
+b) Sai: Hình thu được sau phép cắt không có màu.
+c) Đúng: Phép hiệu lấy hình lớp dưới trừ hình lớp trên.
+d) Sai: Phần chung không thể lớn hơn mỗi hình.

@@ -1,0 +1,239 @@
+TIN HỌC 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 2 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Thuộc tính Randomized trong Inkscape dùng để
+*A. làm méo hình ngẫu nhiên
+B. lưu hình
+C. đổi màu hình
+D. xoá hình
+Lời giải: Randomized là tham số làm méo hình ngẫu nhiên. **Chọn A**
+
+Câu 2. Thiết bị ra chuẩn mà lệnh print() thường dùng là
+*A. màn hình
+B. chuột
+C. micro
+D. bàn phím
+Lời giải: Kết quả được đưa ra màn hình. **Chọn A**
+
+Câu 3. Từ tiếng Anh "pixel" có nghĩa là
+A. khung hình
+B. đường cong
+*C. điểm ảnh
+D. lớp vẽ
+Lời giải: Pixel là điểm ảnh, đơn vị tạo nên ảnh bitmap. **Chọn C**
+
+Câu 4. Python nhận biết 15 là dữ liệu kiểu
+*A. số nguyên
+B. số thực
+C. xâu kí tự
+D. lôgic
+Lời giải: 15 không có phần thập phân nên là số nguyên. **Chọn A**
+
+Câu 5. Độ dày của nét vẽ được đặt ở ô
+A. Opacity
+B. Height
+C. Corners
+*D. Width
+Lời giải: Width trong Stroke style là độ dày nét. **Chọn D**
+
+Câu 6. Tên (định danh) của một vùng nhớ dùng để lưu trữ giá trị (dữ liệu) và giá trị đó có thể được thay đổi khi thực hiện chương trình là khái niệm của:
+A. Hằng
+B. Ẩn
+*C. Biến
+D. Con trỏ
+Lời giải: Đây là khái niệm biến trong SGK. **Chọn C**
+
+Câu 7. Lệnh chuyển một hình khối thành đối tượng đường là
+A. Path/Union
+*B. Path/Object to Path
+C. File/Export
+D. Text/Put on Path
+Lời giải: Object to Path chuyển hình khối thành đường có các điểm neo. **Chọn B**
+
+Câu 8. Python nhận biết "15" là dữ liệu kiểu
+A. số thực
+B. lôgic
+*C. xâu kí tự
+D. số nguyên
+Lời giải: Giá trị đặt trong dấu nháy là xâu kí tự. **Chọn C**
+
+Câu 9. Trong cửa sổ xuất ảnh, mục "Image size" cho biết
+A. số đối tượng
+B. kiểu nét vẽ
+C. đường dẫn tệp
+*D. kích thước và độ phân giải của ảnh
+Lời giải: Image size thiết lập kích thước, độ phân giải. **Chọn D**
+
+Câu 10. Tên tiếng Anh của phép hợp trong Inkscape là
+A. Difference
+*B. Union
+C. Exclusion
+D. Intersection
+Lời giải: Union nghĩa là hợp. **Chọn B**
+
+Câu 11. Muốn tăng giá trị của biến dem thêm 1, lệnh đúng là
+A. dem + 1
+*B. dem = dem + 1
+C. dem == dem + 1
+D. dem + 1 = dem
+Lời giải: Giá trị mới dem + 1 được gán lại cho biến dem. **Chọn B**
+
+Câu 12. Đoạn chương trình sau in ra kết quả nào?
+```python
+print("Tin", end=" ")
+print("học")
+```
+A. Tinhọc
+B. Tin
+C. học Tin
+*D. Tin học
+Lời giải: end=" " làm hai kết quả nằm trên cùng một dòng, cách nhau dấu cách. **Chọn D**
+
+Câu 13. Phát biểu nào SAI về văn bản trong Inkscape?
+A. Có thể đặt văn bản vào khuôn dạng
+B. Có thể tô mỗi chữ một màu
+*C. Đã đặt văn bản theo đường thì không thay đổi được nữa
+D. Có thể chỉnh độ cao thấp từng chữ
+Lời giải: Có thể bỏ bằng lệnh Text/Remove from Path. **Chọn C**
+
+Câu 14. Trong Inkscape, muốn chọn nhiều đối tượng rời nhau, ta
+A. nhấn Ctrl + N
+*B. giữ phím Shift và nháy chuột từng đối tượng
+C. nháy đúp vào vùng trống
+D. kéo thanh cuộn
+Lời giải: Giữ Shift cho phép chọn thêm đối tượng. **Chọn B**
+
+Câu 15. Muốn các cánh của ngôi sao trở nên cong, cần thay đổi thuộc tính
+A. Width
+*B. Rounded
+C. Opacity
+D. Corners
+Lời giải: Rounded là độ cong tại các đỉnh. **Chọn B**
+
+Câu 16. Sau khi xuất PNG, vì sao vẫn nên giữ tệp SVG?
+A. Vì PNG không xem được
+B. Vì SVG là ảnh chụp
+*C. Để sau này còn chỉnh sửa được từng đối tượng
+D. Vì tệp PNG tự mất sau một ngày
+Lời giải: Tệp SVG giữ nguyên các đối tượng vectơ. **Chọn C**
+
+Câu 17. Lệnh sau in ra kết quả nào?
+```python
+print(6 + 2 * 7)
+```
+A. 15
+B. 56
+C. 6 + 2 * 7
+*D. 20
+Lời giải: Nhân trước, cộng sau nên kết quả là 20. **Chọn D**
+
+Câu 18. Người dùng nhập năm sinh 2010. Đoạn chương trình sau in ra giá trị nào?
+```python
+n = int(input("Năm sinh: "))
+print("Tuổi:", 2026 - n)
+```
+*A. Tuổi: 16
+B. Tuổi: 2010
+C. 16
+D. Tuổi: 2026 - n
+Lời giải: Tuổi = 2026 − 2010. **Chọn A**
+
+Câu 19. Đoạn chương trình sau in ra giá trị nào?
+```python
+a = 15
+b = 6
+t = a
+a = b
+b = t
+print(a, b)
+```
+A. 6 6
+B. 15 15
+C. 15 6
+*D. 6 15
+Lời giải: Dùng biến trung gian t để đổi giá trị của a và b. **Chọn D**
+
+Câu 20. Vẽ Quốc kì Việt Nam bằng Inkscape: đã vẽ ngôi sao vàng trước, hình chữ nhật đỏ sau và sao bị che. Cần làm gì?
+A. Đặt hình chữ nhật ra ngoài trang
+B. Đổi màu ngôi sao thành đỏ
+*C. Đưa hình chữ nhật xuống lớp dưới
+D. Xoá ngôi sao
+Lời giải: Hạ hình chữ nhật xuống lớp dưới thì ngôi sao hiện ra. **Chọn C**
+
+Câu 21. Trong Inkscape, trong khi thao tác với đối tượng đường, ta tạo ra một kết quả không mong đợi. Làm thế nào để hủy lệnh vừa thực hiện?
+A. Chọn lệnh Undo trong dải lệnh Insert
+B. Xoá đối tượng đi và vẽ lại
+C. Tắt ứng dụng và mở lại
+*D. Nhấn tổ hợp phim Ctrl +Z
+Lời giải: Ctrl + Z là lệnh hoàn tác. **Chọn D**
+
+Câu 22. Nhóm em làm áp phích "Không hút thuốc lá". Cách thể hiện phù hợp nhất là
+*A. hình điếu thuốc trong vòng tròn gạch chéo đỏ và câu ngắn gọn
+B. ảnh quảng cáo thuốc lá
+C. một đoạn văn dài kín trang
+D. chỉ có ảnh phong cảnh
+Lời giải: Hình ảnh mạnh và chữ ngắn gọn truyền tải nhanh thông điệp. **Chọn A**
+
+Câu 23. Muốn vẽ quả cầu có cảm giác nổi khối, nên dùng kiểu tô
+A. không màu
+*B. màu chuyển từ tâm đối tượng
+C. nét đứt
+D. màu đồng nhất
+Lời giải: Màu chuyển từ tâm tạo hiệu ứng ánh sáng trên khối cầu. **Chọn B**
+
+Câu 24. Lệnh sau in ra chu vi hình chữ nhật có chiều dài 15, chiều rộng 9. Kết quả là
+```python
+print((15 + 9) * 2)
+```
+*A. 48
+B. 135
+C. 24
+D. 33
+Lời giải: Trong ngoặc tính trước: (15 + 9) × 2 = 48. **Chọn A**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Cho lệnh: print(20 - 4 * 3, "20 - 4 * 3")
+a) Lệnh in ra hai giá trị. (Đ)
+b) Giá trị thứ hai in ra là 48. (S)
+c) Giá trị đầu tiên in ra là 8. (Đ)
+d) Lệnh bị báo lỗi vì trộn số và xâu. (S)
+Lời giải: a) Đúng: Một giá trị của biểu thức và một xâu.
+b) Sai: Xâu được in nguyên văn: 20 - 4 * 3.
+c) Đúng: 20 − 12 = 8.
+d) Sai: print in được nhiều kiểu dữ liệu cùng lúc.
+
+Câu 2. Cho lệnh n = 25 trong Python.
+a) n là biến có kiểu số nguyên. (Đ)
+b) Biểu thức n / 5 có kiểu số nguyên. (S)
+c) Lệnh 25 = n cho kết quả tương tự. (S)
+d) Có thể gán n = "hai lăm" ở lệnh sau. (Đ)
+Lời giải: a) Đúng: 25 là số nguyên.
+b) Sai: Phép / cho kết quả số thực: 5.0.
+c) Sai: Bên trái dấu = phải là tên biến.
+d) Đúng: Biến có thể nhận giá trị kiểu khác khi gán lại.
+
+Câu 3. Bạn Hoa viết chương trình đổi độ C sang độ F:
+```python
+c = float(input("Độ C: "))
+f = c * 9 / 5 + 32
+print("Độ F:", f)
+```
+a) Biến f có kiểu int. (S)
+b) Nhập 100 thì in ra Độ F: 212.0. (Đ)
+c) Nhập 36.5 không làm chương trình báo lỗi. (Đ)
+d) Nhập 0 thì in ra Độ F: 0. (S)
+Lời giải: a) Sai: Phép chia / cho kết quả số thực.
+b) Đúng: 100 × 9 : 5 + 32 = 212.
+c) Đúng: float() nhận được số thập phân.
+d) Sai: 0 × 9 : 5 + 32 = 32.0.
+
+Câu 4. Bạn Vy có ảnh chụp sân trường và muốn in poster có cả ảnh, chữ và biểu tượng.
+a) Thiết kế đồ hoạ chỉ dùng hình ảnh, không dùng chữ. (S)
+b) Chữ và biểu tượng nên tạo bằng phần mềm vectơ. (Đ)
+c) Ảnh chụp sân trường là ảnh bitmap. (Đ)
+d) Phóng to ảnh chụp bao nhiêu lần cũng không giảm chất lượng. (S)
+Lời giải: a) Sai: Thiết kế đồ hoạ kết hợp hình ảnh, kiểu chữ và ý tưởng.
+b) Đúng: Chữ và biểu tượng sẽ sắc nét khi in lớn.
+c) Đúng: Ảnh chụp được tạo từ các điểm ảnh.
+d) Sai: Ảnh bitmap phóng to nhiều lần sẽ bị vỡ.

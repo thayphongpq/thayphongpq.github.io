@@ -1,0 +1,234 @@
+TIN HỌC 10 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 5 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Các đoạn văn bản khác nhau trên tờ rơi nên được nhập thành
+A. đối tượng đường
+B. một đối tượng duy nhất
+C. ảnh chụp
+*D. các đối tượng văn bản riêng
+Lời giải: SGK hướng dẫn mỗi nội dung là một đối tượng khác nhau. **Chọn D**
+
+Câu 2. Trong Inkscape, thành phần nào chứa thuộc tính của đối tượng đang được chọn?
+*A. Thanh điều khiển thuộc tính
+B. Thanh bảng chọn
+C. Thanh trạng thái
+D. Bảng màu
+Lời giải: Thanh điều khiển thuộc tính thay đổi theo đối tượng đang chọn. **Chọn A**
+
+Câu 3. Python nhận biết 2.6 là dữ liệu kiểu
+A. xâu kí tự
+*B. số thực
+C. số nguyên
+D. lôgic
+Lời giải: 2.6 có phần thập phân nên là số thực. **Chọn B**
+
+Câu 4. Lệnh nhập họ tên từ bàn phím là
+*A. ten = input("Họ tên: ")
+B. ten = float(input("Họ tên: "))
+C. ten = print("Họ tên: ")
+D. ten = int(input("Họ tên: "))
+Lời giải: Họ tên là xâu nên dùng trực tiếp input(). **Chọn A**
+
+Câu 5. Trong Inkscape, muốn bỏ các tùy chỉnh đã đặt, ta chọn đối tượng văn bản rồi dùng lệnh nào?
+*A. Text/ Remove Manual Kerns
+B. Text/ Remove
+C. Text/ Remove Manual
+D. File/ Remove Manual Kerns
+Lời giải: SGK: lệnh Text/Remove Manual Kerns bỏ các tuỳ chỉnh đã đặt. **Chọn A**
+
+Câu 6. Biến trong Python được tạo ra khi thực hiện:
+A. Lệnh khởi tạo
+B. Lệnh nhập
+C. Lệnh bằng
+*D. Lệnh gán
+Lời giải: Biến được tạo ra khi thực hiện lệnh gán. **Chọn D**
+
+Câu 7. Trong hộp thoại Fill and Stroke, trang Fill dùng để thiết lập
+A. kiểu nét vẽ
+B. màu nét vẽ
+C. phông chữ
+*D. màu tô
+Lời giải: Fill là phần tô bên trong đối tượng. **Chọn D**
+
+Câu 8. Kết quả của lệnh sau là gì?
+```python
+print(float(15))
+```
+A. Báo lỗi
+B. 15
+*C. 15.0
+D. 1.5
+Lời giải: Số nguyên 15 chuyển thành số thực là 15.0. **Chọn C**
+
+Câu 9. Để vẽ đoạn nét đứt ngăn cách thời gian và địa điểm trên tờ rơi, trước tiên chọn công cụ
+A. Star
+*B. Pen
+C. Text
+D. Select
+Lời giải: Vẽ đoạn thẳng bằng Pen rồi đổi kiểu nét. **Chọn B**
+
+Câu 10. Ngôn ngữ nào sau đây không phải ngôn ngữ bậc cao?
+A. C/C++
+*B. Assembly
+C. Python
+D. Java
+Lời giải: Assembly là hợp ngữ, gần với ngôn ngữ máy. **Chọn B**
+
+Câu 11. Muốn bo tròn bốn góc của hình chữ nhật, cần thay đổi
+A. W, H
+*B. Rx, Ry
+C. Start, End
+D. Corners
+Lời giải: Rx, Ry là bán kính góc bo. **Chọn B**
+
+Câu 12. Kết quả của lệnh sau là gì?
+```python
+print(17 % 5)
+```
+A. 3
+B. 3.4
+C. 6
+*D. 2
+Lời giải: 17 chia 5 dư 2. **Chọn D**
+
+Câu 13. Có thể tạo tệp mới trong Inkscape bằng cách nào?
+A. Tổ hợp phím Ctrl + S
+B. Tổ hợp phím Ctrl + V
+*C. Tổ hợp phím Ctrl + N
+D. Tổ hợp phím Ctrl + O
+Lời giải: Ctrl + N là lệnh tạo tệp mới. **Chọn C**
+
+Câu 14. Khác với hình khối, đối tượng đường cho phép
+*A. điều chỉnh từng đoạn độc lập để tạo hình dạng khác
+B. chỉ đổi màu, không đổi hình
+C. chỉ phóng to
+D. không chỉnh sửa được
+Lời giải: Các đoạn của đường điều chỉnh độc lập với nhau. **Chọn A**
+
+Câu 15. Vì sao gáy sách được tô màu chuyển?
+A. Để đổi tên sách
+*B. Để tạo cảm giác cong, nổi khối
+C. Để ẩn quyển sách
+D. Để giảm dung lượng
+Lời giải: Màu đậm nhạt khác nhau tạo cảm giác khối. **Chọn B**
+
+Câu 16. Kết quả của lệnh sau là gì?
+```python
+print(str(20) + str(26))
+```
+A. Báo lỗi
+B. 20 + 26
+*C. 2026
+D. 46
+Lời giải: Hai số được chuyển thành xâu rồi nối với nhau. **Chọn C**
+
+Câu 17. Lệnh nào in ra đúng dòng: Bạn Hoa năm nay 16 tuổi ?
+A. print("Bạn Hoa năm nay" 16 "tuổi")
+B. print(Bạn Hoa năm nay, 16, tuổi)
+*C. print("Bạn Hoa năm nay", 16, "tuổi")
+D. print("Bạn Hoa năm nay, 16, tuổi")
+Lời giải: Các giá trị cách nhau bởi dấu phẩy, print tự thêm dấu cách. **Chọn C**
+
+Câu 18. Một đường kín gồm 6 điểm neo có bao nhiêu đoạn?
+*A. 6
+B. 12
+C. 5
+D. 7
+Lời giải: Số đoạn của đường kín bằng số điểm neo. **Chọn A**
+
+Câu 19. Mua 6 quyển vở giá 8000 đồng, đưa 50000 đồng. Đoạn chương trình sau in ra tiền thối lại là bao nhiêu?
+```python
+g = 8000
+k = 6
+print(50000 - g * k)
+```
+A. 42000
+B. 49994
+C. 48000
+*D. 2000
+Lời giải: Tiền thối lại = tiền đưa − đơn giá × số lượng. **Chọn D**
+
+Câu 20. Hai hình vuông cạnh 4 cm chồng nhau, phần chung là hình vuông cạnh 2 cm. Diện tích hình thu được sau phép hợp là
+*A. 28 cm²
+B. 24 cm²
+C. 32 cm²
+D. 4 cm²
+Lời giải: 16 + 16 − 4 = 28 (cm²). **Chọn A**
+
+Câu 21. Một poster sẽ in khổ A4 và khổ A0. Nên thiết kế chữ và hình minh hoạ bằng
+A. ảnh chụp màn hình
+B. ảnh bitmap kích thước nhỏ
+*C. đồ hoạ vectơ
+D. ảnh chụp bằng webcam
+Lời giải: Đồ hoạ vectơ in được ở nhiều kích thước mà không vỡ hình. **Chọn C**
+
+Câu 22. Ảnh xuất ở 300 dpi từ trang rộng 8 inch có chiều rộng bao nhiêu điểm ảnh?
+A. 240
+B. 300
+C. 308
+*D. 2400
+Lời giải: 300 × 8 = 2400 (điểm ảnh). **Chọn D**
+
+Câu 23. Một ô tô đi quãng đường 150 km với tốc độ 60 km/h. Lệnh sau in ra thời gian đi là bao nhiêu giờ?
+```python
+print(150 / 60)
+```
+A. 9000
+B. 0.4
+*C. 2.5
+D. 90
+Lời giải: Thời gian = quãng đường : tốc độ = 2.5 (giờ). **Chọn C**
+
+Câu 24. Người dùng nhập chiều dài 6, chiều rộng 2.5. Đoạn chương trình sau in ra giá trị nào?
+```python
+d = float(input())
+r = float(input())
+print(d * r)
+```
+A. 17.0
+*B. 15.0
+C. 3.5
+D. 8.5
+Lời giải: d, r là số thực nên diện tích in ra là số thực 15.0. **Chọn B**
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. So sánh hình khối và đối tượng đường trong Inkscape:
+a) Hình khối cho phép chỉnh từng đoạn độc lập. (S)
+b) Đối tượng đường gồm các đoạn thẳng hoặc cong nối với nhau. (Đ)
+c) Không thể chuyển hình khối thành đối tượng đường. (S)
+d) Hình sao vẽ bằng công cụ có sẵn là hình khối. (Đ)
+Lời giải: a) Sai: Đây là đặc điểm của đối tượng đường.
+b) Đúng: Đây là định nghĩa đối tượng đường.
+c) Sai: Dùng lệnh Object to Path.
+d) Đúng: Hình sao là đối tượng được định nghĩa sẵn.
+
+Câu 2. Bạn Thu vẽ đường nét đứt ngăn hai phần của thiệp.
+a) Thu chọn kiểu nét đứt trong trang Stroke style. (Đ)
+b) Không thể thay đổi độ dày của nét đứt. (S)
+c) Thu vẽ đoạn thẳng bằng công cụ Pen. (Đ)
+d) Thu chọn kiểu nét đứt trong trang Fill. (S)
+Lời giải: a) Đúng: Mục Dashes nằm trong Stroke style.
+b) Sai: Thay đổi bằng ô Width.
+c) Đúng: Pen vẽ được đoạn thẳng.
+d) Sai: Fill chỉ chỉnh màu tô.
+
+Câu 3. Về ngôn ngữ lập trình Python:
+a) Python do một nhóm người Nhật tạo ra năm 2005. (S)
+b) Máy tính hiểu trực tiếp câu lệnh Python mà không cần dịch. (S)
+c) Python chạy được trên nhiều hệ điều hành. (Đ)
+d) Python là ngôn ngữ lập trình bậc cao. (Đ)
+Lời giải: a) Sai: Python do Guido van Rossum, người Hà Lan, tạo ra và ra mắt năm 1991.
+b) Sai: Câu lệnh cần được dịch sang ngôn ngữ máy.
+c) Đúng: SGK nêu Python không phụ thuộc vào hệ điều hành.
+d) Đúng: Câu lệnh gần với ngôn ngữ tự nhiên.
+
+Câu 4. Về quy tắc đặt tên biến trong Python:
+a) Có thể đặt tên biến là for. (S)
+b) Tên biến có thể chứa dấu cách. (S)
+c) Tên biến có thể bắt đầu bằng dấu gạch dưới. (Đ)
+d) Tong và tong là hai tên biến khác nhau. (Đ)
+Lời giải: a) Sai: for là từ khoá.
+b) Sai: Dấu cách không được dùng trong tên biến.
+c) Đúng: Ví dụ \_dem là tên hợp lệ.
+d) Đúng: Python phân biệt chữ hoa và chữ thường.
