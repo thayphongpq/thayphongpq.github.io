@@ -528,16 +528,6 @@ const DE_THI = [
   { ten: "Vật lý 10 – Kiểm tra giữa học kì 1 – Đề 2K11 số 19", mon: "Vật lý", lop: "10", loai: "Kiểm tra định kì", tep: "de/vl10-gk1-2k11-so19.txt", thoiGian: 50, ngay: "2026-12-25" },
   { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 9", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de9.txt", thoiGian: 45, ngay: "2026-12-22" },
   { ten: "Vật lý 11 – Kiểm tra cuối học kì 1 – Đề 10", mon: "Vật lý", lop: "11", loai: "Kiểm tra định kì", tep: "de/vl11-ck1-de10.txt", thoiGian: 45, ngay: "2026-12-22" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 11", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de11.txt", thoiGian: 40, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 12", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de12.txt", thoiGian: 40, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 13", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de13.txt", thoiGian: 45, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 14", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de14.txt", thoiGian: 45, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 15", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de15.txt", thoiGian: 45, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 16", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de16.txt", thoiGian: 45, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 17", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de17.txt", thoiGian: 45, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 18", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de18.txt", thoiGian: 45, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 19", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de19.txt", thoiGian: 45, ngay: "2026-12-28" },
-  { ten: "Vật lý 12 – Kiểm tra cuối học kì 1 – Đề 20", mon: "Vật lý", lop: "12", loai: "Kiểm tra định kì", tep: "de/vl12-ck1-de20.txt", thoiGian: 45, ngay: "2026-12-28" },
   { ten: "Thi thử TN THPT – Trường FPT - Đà Nẵng", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-fpt-danang.txt", thoiGian: 50, ngay: "2026-12-22" },
   { ten: "Thi thử TN THPT – Trường Lê Hoàn - Thanh Hóa", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-le-hoan-thanhhoa.txt", thoiGian: 50, ngay: "2026-12-22" },
   { ten: "Thi thử TN THPT – Trường Nguyễn Thị Diệu - HCM", mon: "Vật lý", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/thithu-nguyen-thi-dieu-hcm.txt", thoiGian: 50, ngay: "2026-12-22" },
@@ -1182,8 +1172,8 @@ const DE_DINH_KI = [
     { so: "Thực hành Sư phạm Cần Thơ", ma: "m5kagc", tep: "de/vl11-gk1-thsp-cantho.txt" }, { so: "Chuyên Lý Tự Trọng Cần Thơ", ma: "d9w6cq", tep: "de/vl11-gk1-chuyen-ltt-cantho.txt" }, { so: "Phan Châu Trinh Đà Nẵng", ma: "lxidty", tep: "de/vl11-gk1-phan-chau-trinh-danang.txt" },
   ] },
   { mon: "Vật lý", lop: "12", ten: "Kiểm tra cuối học kì 1", nam: "2026 – 2027", ghiChu: "45 phút mỗi đề (đề 11 và 12: 40 phút)", de: [
-    { so: "11", ma: "ulqad1", tep: "de/vl12-ck1-de11.txt" }, { so: "12", ma: "lkjnht", tep: "de/vl12-ck1-de12.txt" }, { so: "13", ma: "kwlbqr", tep: "de/vl12-ck1-de13.txt" }, { so: "14", ma: "rkktmj", tep: "de/vl12-ck1-de14.txt" }, { so: "15", ma: "ok68gn", tep: "de/vl12-ck1-de15.txt" },
-    { so: "16", ma: "zflskx", tep: "de/vl12-ck1-de16.txt" }, { so: "17", ma: "jgczcg", tep: "de/vl12-ck1-de17.txt" }, { so: "18", ma: "f9vdon", tep: "de/vl12-ck1-de18.txt" }, { so: "19", ma: "iynhfm", tep: "de/vl12-ck1-de19.txt" }, { so: "20", ma: "3u91t5", tep: "de/vl12-ck1-de20.txt" },
+    { so: "11", ma: "ulqad1" }, { so: "12", ma: "lkjnht" }, { so: "13", ma: "kwlbqr" }, { so: "14", ma: "rkktmj" }, { so: "15", ma: "ok68gn" },
+    { so: "16", ma: "zflskx" }, { so: "17", ma: "jgczcg" }, { so: "18", ma: "f9vdon" }, { so: "19", ma: "iynhfm" }, { so: "20", ma: "3u91t5" },
   ] },
 ];
 
