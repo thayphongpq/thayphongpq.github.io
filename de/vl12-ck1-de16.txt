@@ -1,0 +1,197 @@
+VẬT LÍ 12 - KIỂM TRA CUỐI HỌC KÌ 1 - ĐỀ 16 (năm học 2026 - 2027)
+Thời gian: 45
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+Câu 1. Có thể làm thay đổi nội năng của một vật bằng cách
+A. thay đổi vận tốc chuyển động có hướng của cả vật.
+*B. thực hiện công hoặc truyền nhiệt.
+C. chỉ bằng cách truyền nhiệt.
+D. chỉ bằng cách thực hiện công.
+Lời giải: **Chọn B**
+
+Câu 2. Khí trong xi lanh nhận nhiệt lượng 900 J và nội năng của khí tăng thêm 720 J. Công mà khí thực hiện có độ lớn là
+A. 1620 J.
+B. 900 J.
+*C. 180 J.
+D. 720 J.
+Lời giải: ΔU = A + Q ⇒ A = ΔU − Q = 720 − 900 = −180 J; khí thực hiện công 180 J. **Chọn C**
+
+Câu 3. Một lượng khí lí tưởng biến đổi theo một chu trình kín (trạng thái cuối trùng với trạng thái đầu). Độ biến thiên nội năng của khí sau cả chu trình
+A. bằng tổng nhiệt lượng mà khí nhận được trong chu trình.
+*B. bằng 0.
+C. luôn âm.
+D. luôn dương.
+Lời giải: **Chọn B**
+
+Câu 4. Nhiệt dung riêng của nước là 4200 J/(kg.K). Điều này có nghĩa là
+A. muốn 1 kg nước đá nóng chảy hoàn toàn thì cần 4200 J.
+B. 1 kg nước toả ra nhiệt lượng 4200 J khi sôi.
+C. muốn 4200 kg nước tăng thêm 1 K thì cần nhiệt lượng 1 J.
+*D. muốn 1 kg nước tăng thêm 1 K thì cần truyền cho nước nhiệt lượng 4200 J.
+Lời giải: **Chọn D**
+
+Câu 5. Trong thí nghiệm đo nhiệt dung riêng, người ta dùng dây điện trở có công suất 50 W để đun 0,2 kg rượu. Sau 180 s, nhiệt độ của rượu tăng từ 19 °C lên 37 °C. Bỏ qua mọi hao phí nhiệt. Nhiệt dung riêng của rượu đo được là
+A. 1216 J/(kg.K).
+*B. 2500 J/(kg.K).
+C. 1250 J/(kg.K).
+D. 2368 J/(kg.K).
+Lời giải: c = Pt/(mΔt) = 50.180/(0,2.18) = 2500 J/(kg.K). **Chọn B**
+
+Câu 6. Hai vật A và B có cùng khối lượng, nhận cùng nhiệt lượng thì độ tăng nhiệt độ của A gấp 2 lần độ tăng nhiệt độ của B. Kết luận nào sau đây là đúng?
+A. Nhiệt dung riêng của A bằng nhiệt dung riêng của B.
+*B. Nhiệt dung riêng của B gấp 2 lần nhiệt dung riêng của A.
+C. Nhiệt dung riêng của B gấp 4 lần nhiệt dung riêng của A.
+D. Nhiệt dung riêng của A gấp 2 lần nhiệt dung riêng của B.
+Lời giải: **Chọn B**
+
+Câu 7. Phát biểu nào sau đây KHÔNG đúng theo mô hình động học phân tử chất khí?
+A. Khi chuyển động, các phân tử khí va chạm với nhau và với thành bình.
+B. Các phân tử khí chuyển động hỗn loạn, không ngừng.
+C. Phân tử khí chuyển động càng nhanh thì nhiệt độ chất khí càng cao.
+*D. Các phân tử khí đứng yên khi nhiệt độ thấp.
+Lời giải: **Chọn D**
+
+Câu 8. Khi quan sát chuyển động Brown bằng kính hiển vi, ta nhìn thấy
+*A. các hạt nhỏ lơ lửng chuyển động hỗn loạn.
+B. các hạt nhỏ chuyển động theo đường thẳng.
+C. các nguyên tử khí va chạm với nhau.
+D. các phân tử nước chuyển động hỗn loạn.
+Lời giải: **Chọn A**
+
+Câu 9. Chuyển động Brown chứng tỏ
+A. giữa các phân tử chỉ có lực hút.
+*B. các phân tử chất lỏng (chất khí) chuyển động hỗn loạn, không ngừng.
+C. các hạt phấn hoa tự sinh ra chuyển động.
+D. các phân tử chất lỏng đứng yên.
+Lời giải: **Chọn B**
+
+Câu 10. Chuyển động Brown của các hạt lơ lửng càng mạnh khi
+A. nhiệt độ càng thấp và hạt càng lớn.
+B. nhiệt độ càng thấp và hạt càng nhỏ.
+*C. nhiệt độ càng cao và hạt càng nhỏ.
+D. nhiệt độ càng cao và hạt càng lớn.
+Lời giải: **Chọn C**
+
+Câu 11. Làm lạnh một lượng khí trong bình kín. Phát biểu nào sau đây là đúng?
+A. Các phân tử khí ngừng chuyển động hoàn toàn.
+B. Số phân tử khí trong bình giảm.
+C. Kích thước của các phân tử khí giảm.
+*D. Tốc độ chuyển động nhiệt trung bình của các phân tử khí giảm.
+Lời giải: **Chọn D**
+
+Câu 12. Quá trình đẳng nhiệt là quá trình biến đổi trạng thái của một lượng khí trong đó
+A. thể tích được giữ không đổi.
+*B. nhiệt độ được giữ không đổi.
+C. cả ba thông số trạng thái đều thay đổi.
+D. áp suất được giữ không đổi.
+Lời giải: **Chọn B**
+
+Câu 13. Trong thí nghiệm kiểm chứng định luật Charles, các đại lượng được giữ không đổi là
+A. thể tích và áp suất.
+B. nhiệt độ và khối lượng khí.
+*C. áp suất và khối lượng khí.
+D. thể tích và nhiệt độ.
+Lời giải: **Chọn C**
+
+Câu 14. Hệ thức nào sau đây đúng với quá trình đẳng tích của một lượng khí xác định?
+A. p₁V₁ = p₂V₂.
+B. V₁/T₁ = V₂/T₂.
+C. p₁T₁ = p₂T₂.
+*D. p₁/T₁ = p₂/T₂.
+Lời giải: **Chọn D**
+
+Câu 15. Mối liên hệ giữa hằng số Boltzmann k, hằng số khí lí tưởng R và số Avogadro N_A là
+*A. k = R/N_A.
+B. k = N_A/R.
+C. k = R.N_A.
+D. k = R + N_A.
+Lời giải: **Chọn A**
+
+Câu 16. Giữ nhiệt độ không đổi, nếu mật độ phân tử khí giảm 2 lần thì áp suất của khí
+A. tăng 2 lần.
+*B. giảm 2 lần.
+C. không đổi.
+D. giảm 4 lần.
+Lời giải: **Chọn B**
+
+Câu 17. Ở nhiệt độ 27 °C, căn bậc hai của trung bình bình phương tốc độ phân tử của một chất khí là 450 m/s. Ở nhiệt độ 402 °C, giá trị này bằng
+A. 1012 m/s.
+B. 6700 m/s.
+*C. 675 m/s.
+D. 1736 m/s.
+Lời giải: √(v²) ~ √T ⇒ v₂ = 450.√(675/300) = 675 m/s. **Chọn C**
+
+Câu 18. Lấy k = 1,38.10⁻²³ J/K. Động năng tịnh tiến trung bình của phân tử khí ở nhiệt độ 37 °C là
+A. 7,66.10⁻²² J.
+B. 1,28.10⁻²⁰ J.
+C. 4,28.10⁻²¹ J.
+*D. 6,42.10⁻²¹ J.
+Lời giải: Wđ = (3/2)kT = 1,5.1,38.10⁻²³.310 = 6,42.10⁻²¹ J. **Chọn D**
+
+
+PHẦN II. Câu trắc nghiệm đúng sai
+Câu 1. Để đo nhiệt nóng chảy riêng của nước đá, một học sinh đặt dây điện trở công suất 200 W vào trong cốc nước đá đang tan ở 0 °C. Sau 132 s, khối lượng nước đá tan thêm (do dây điện trở cung cấp) là 80 g. Bỏ qua hao phí nhiệt.
+a) Đơn vị của nhiệt nóng chảy riêng trong hệ SI là J/kg. (Đ)
+b) Nhiệt nóng chảy riêng của nước đá là 3,34.10⁵ J/kg nghĩa là cần cung cấp 3,34.10⁵ J để làm nóng chảy hoàn toàn 1 kg nước đá ở 0 °C. (Đ)
+c) Trên đồ thị nhiệt độ theo thời gian, giai đoạn nước đá đang nóng chảy là đoạn nằm ngang (nhiệt độ không đổi ở 0 °C). (Đ)
+d) Nhiệt nóng chảy riêng của nước đá tính theo số liệu trên xấp xỉ bằng 3,3.10² J/kg. (S)
+Lời giải: a) Đúng.
+b) Đúng.
+c) Đúng.
+d) Sai: λ = Pt/Δm = 200.132/0,08 ≈ 3,3.10⁵ J/kg.
+
+Câu 2. Một bọt khí nhỏ có thể tích 3 mm³ ở độ sâu 8 m dưới mặt hồ nổi lên mặt nước. Coi nhiệt độ nước không đổi, áp suất khí quyển là 1,0.10⁵ Pa, khối lượng riêng của nước là 1000 kg/m³, g = 10 m/s²; khối khí trong bọt không đổi.
+a) Quá trình biến đổi trạng thái của khí là quá trình đẳng nhiệt. (Đ)
+b) Khi bọt khí nổi lên, áp suất khí trong bọt giảm nên thể tích bọt giảm. (S)
+c) Đồ thị biểu diễn quá trình này trong hệ toạ độ (p, V) là một đoạn thẳng có đường kéo dài đi qua gốc toạ độ. (S)
+d) Thể tích bọt khí khi lên tới mặt nước là 5,4 mm³. (Đ)
+Lời giải: a) Đúng.
+b) Sai.
+c) Sai.
+d) Đúng: p₁ = p₀ + ρgh = 1,8.10⁵ Pa; V₂ = p₁V₁/p₀ = 5,4 mm³.
+
+Câu 3. Một lượng khí xác định có thể tích 4 lít ở nhiệt độ 17 °C được nung nóng đẳng áp đến nhiệt độ 127 °C.
+a) Quá trình biến đổi trạng thái của khí tuân theo định luật Charles. (Đ)
+b) Thể tích của khí tỉ lệ thuận với nhiệt độ tuyệt đối của khí. (Đ)
+c) Thể tích của khí ở 127 °C là 29,88 lít. (S)
+d) Độ tăng thể tích của khối khí là 1,52 lít. (Đ)
+Lời giải: a) Đúng.
+b) Đúng.
+c) Sai: V₂ = V₁T₂/T₁ = 4.400/290 ≈ 5,52 lít.
+d) Đúng: ΔV = V₂ − V₁ = 5,52 − 4 = 1,52 lít.
+
+Câu 4. Một lượng khí lí tưởng xác định ở trạng thái (1) có áp suất 2,5.10⁵ Pa, thể tích 8 lít, nhiệt độ 47 °C chuyển sang trạng thái (2) có áp suất 5,0.10⁵ Pa, thể tích 6 lít. Lấy R = 8,31 J/(mol.K).
+a) Nhiệt độ trong phương trình trạng thái của khí lí tưởng phải tính theo nhiệt giai Kelvin. (Đ)
+b) Nếu giữ thể tích của lượng khí không đổi và tăng nhiệt độ thì áp suất của khí giảm. (S)
+c) Nhiệt độ của khí ở trạng thái (2) là 71 °C. (S)
+d) Số mol khí xấp xỉ bằng 0,75 mol. (Đ)
+Lời giải: a) Đúng.
+b) Sai.
+c) Sai: T₂ = p₂V₂T₁/(p₁V₁) = 480 K ⇒ t₂ ≈ 207 °C.
+d) Đúng: n = p₁V₁/(RT₁) = 2,5.10⁵.8.10⁻³/(8,31.320) ≈ 0,75 mol.
+
+
+PHẦN III. Câu trắc nghiệm trả lời ngắn
+Câu 1. Một bọt khí ở độ sâu 20 m dưới mặt hồ nổi lên mặt nước. Coi nhiệt độ không đổi, áp suất khí quyển 1,0.10⁵ Pa, khối lượng riêng của nước 1000 kg/m³, g = 10 m/s². Thể tích bọt khí khi lên đến mặt nước gấp bao nhiêu lần thể tích của nó ở độ sâu 20 m? (Kết quả làm tròn đến hàng phần mười.)
+Đáp án: 3,0
+Lời giải: V₂/V₁ = p₁/p₂ = (p₀ + ρgh)/p₀ = 3. Trả lời ngắn: 3,0
+
+Câu 2. Một lượng khí có thể tích 4 lít ở 27 °C. Nung nóng đẳng áp lượng khí để thể tích của nó tăng thêm 2 lít. Nhiệt độ của khí sau khi nung là bao nhiêu °C?
+Đáp án: 177
+Lời giải: T₂ = T₁V₂/V₁ = 300.6/4 = 450 K ⇒ t₂ ≈ 177 °C. Trả lời ngắn: 177
+
+Câu 3. Nhiệt độ 47 °C ứng với bao nhiêu kelvin?
+Đáp án: 320
+Lời giải: T = t + 273 = 320 K. Trả lời ngắn: 320
+
+Câu 4. Một lượng khí lí tưởng có thể tích 4 lít ở áp suất 1,2.10⁵ Pa và nhiệt độ 7 °C. Khi áp suất là 4,0.10⁵ Pa và nhiệt độ là 177 °C thì thể tích của khí là bao nhiêu lít? (Kết quả làm tròn đến hàng phần trăm.)
+Đáp án: 1,93
+Lời giải: V₂ = p₁V₁T₂/(T₁p₂) = 1,2.4.450/(280.4) ≈ 1,929 lít. Trả lời ngắn: 1,93
+
+Câu 5. Nhiệt độ tuyệt đối của một lượng khí tăng 2 lần. Động năng tịnh tiến trung bình của phân tử khí tăng bao nhiêu lần?
+Đáp án: 2
+Lời giải: Wđ = (3/2)kT ~ T nên tăng 2 lần. Trả lời ngắn: 2
+
+Câu 6. Lấy k = 1,38.10⁻²³ J/K. Một chất khí có áp suất 0,5.10⁵ Pa ở 17 °C. Mật độ phân tử khí bằng x.10²⁵ m⁻³. Tìm x (làm tròn đến hàng phần trăm).
+Đáp án: 1,25
+Lời giải: μ = p/(kT) = 0,5.10⁵/(1,38.10⁻²³.290) ≈ 1,249.10²⁵ m⁻³. Trả lời ngắn: 1,25
