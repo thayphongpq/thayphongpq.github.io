@@ -41,9 +41,9 @@ C. thay đổi phông chữ
 Lời giải: Kéo thả điểm chỉ hướng làm đường cong thay đổi. **Chọn D**
 
 Câu 6. Phép toán nào được ưu tiên thực hiện trước tiên (khi không có ngoặc)?
-A. //
+A. `//`
 *B. `**`
-C. *
+C. `*`
 D. +
 Lời giải: Luỹ thừa có mức ưu tiên cao nhất. **Chọn B**
 
