@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Tổng hợp hai lực song song cùng chiều | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng phần hai lực song song của bài thực hành tổng hợp lực: thước nhẹ treo vào lực kế, hai nhóm quả nặng ở A và B; dịch điểm treo cho thước thăng bằng, kiểm chứng F = F₁ + F₂ và F₁d₁ = F₂d₂ (Vật lí 10, Bài 22). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Tổng hợp hai lực song song cùng chiều</span><span class="en">Adding two parallel forces</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 22: Thực hành tổng hợp lực (phần hai lực song song cùng chiều)</span><span class="en dong">Physics 10 – Lesson 22: Practical on adding forces (two parallel forces in the same direction)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Thước thẳng nhẹ treo vào lực kế tại điểm O, hai nhóm quả nặng treo tại A và B"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="n1"><span><span class="vi">Số quả nặng ở A (mỗi quả 0,50 N)</span><span class="en">Masses at A (0.50 N each)</span></span><output id="n1-ra">2</output></label>
+          <input type="range" id="n1" min="1" max="6" step="1" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="xA"><span><span class="vi">Vị trí A trên thước</span><span class="en">Position of A on the ruler</span></span><output id="xA-ra">10,0 cm</output></label>
+          <input type="range" id="xA" min="0" max="25" step="0.5" value="10">
+        </div>
+        <div class="dk-dong">
+          <label for="n2"><span><span class="vi">Số quả nặng ở B</span><span class="en">Masses at B</span></span><output id="n2-ra">3</output></label>
+          <input type="range" id="n2" min="1" max="6" step="1" value="3">
+        </div>
+        <div class="dk-dong">
+          <label for="xB"><span><span class="vi">Vị trí B trên thước</span><span class="en">Position of B on the ruler</span></span><output id="xB-ra">50,0 cm</output></label>
+          <input type="range" id="xB" min="35" max="60" step="0.5" value="50">
+        </div>
+        <div class="dk-dong">
+          <label for="xO"><span><span class="vi">Điểm treo lực kế O</span><span class="en">Spring balance point O</span></span><output id="xO-ra">30,0 cm</output></label>
+          <input type="range" id="xO" min="0" max="60" step="0.5" value="30">
+        </div>
+        <p class="ket-qua" id="trang-thai"></p>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>F₁ (N)</th><th>d₁ = OA (cm)</th><th>F₂ (N)</th><th>d₂ = OB (cm)</th><th><span class="vi">Lực kế</span><span class="en">Balance</span> F (N)</th><th>F₁ + F₂ (N)</th><th>F₁d₁</th><th>F₂d₂</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Tìm hợp lực của hai lực song song cùng chiều F₁, F₂: độ lớn F = F₁ + F₂, điểm đặt O chia trong AB theo F₁/F₂ = d₂/d₁.</span><span class="en dong">Find the resultant of two parallel forces F₁, F₂ in the same direction: size F = F₁ + F₂, acting at O dividing AB so that F₁/F₂ = d₂/d₁.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Treo n₁ quả nặng ở A, n₂ quả nặng ở B.</span><span class="en dong">Hang n₁ masses at A and n₂ masses at B.</span></li>
+          <li><span class="vi">Dịch điểm treo lực kế O cho tới khi thước nằm ngang (thăng bằng). Đọc lực kế và các khoảng cách OA, OB, bấm Ghi số đo.</span><span class="en dong">Move the balance point O until the ruler hangs level. Read the balance and the distances OA and OB, then press Record reading.</span></li>
+          <li><span class="vi">Đổi số quả nặng hoặc vị trí A, B, làm lại ít nhất 3 lần.</span><span class="en dong">Change the number of masses or the positions of A and B, and repeat at least 3 times.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">So sánh số chỉ lực kế với F₁ + F₂. Rút ra kết luận gì?</span><span class="en dong">Compare the balance reading with F₁ + F₂. What do you conclude?</span></li>
+          <li><span class="vi">So sánh F₁d₁ với F₂d₂. Điểm O gần lực lớn hơn hay lực nhỏ hơn?</span><span class="en dong">Compare F₁d₁ with F₂d₂. Is O nearer the larger or the smaller force?</span></li>
+          <li><span class="vi">Kết quả này liên hệ thế nào với quy tắc moment lực (Bài 21)?</span><span class="en dong">How does this result link to the principle of moments (Lesson 21)?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Thước dài 60 cm, khối lượng không đáng kể; mỗi quả nặng 0,50 N. Thước thăng bằng khi F₁.OA = F₂.OB (quy tắc moment); khi chưa thăng bằng, thước nghiêng về phía có moment lớn hơn (góc nghiêng được vẽ vừa phải để dễ nhìn). Lực kế có sai số ngẫu nhiên khoảng 0,02 N.</span><span class="en dong">Simulation written for Góc Lý - Tin. The ruler is 60 cm long and of negligible mass; each mass weighs 0.50 N. The ruler is level when F₁.OA = F₂.OB (principle of moments); otherwise it tilts towards the side with the larger moment (the tilt is drawn moderately to be easy to see). The balance carries a random error of about 0.02 N.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-luc-song-song.js?v=1"></script>
+</body>
+</html>

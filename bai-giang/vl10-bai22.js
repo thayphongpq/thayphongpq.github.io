@@ -1929,27 +1929,30 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Cộng vectơ (PhET Vector Addition)",
-          "en": "Vector Addition (PhET)"
-         },
-         "url": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "dai": "~3 phút",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “Vector Addition”",
-         "ds": [
-          {
-           "vi": "Mở màn Explore 2D, chọn lưới toạ độ cực (độ lớn, góc). Kéo ra vectơ a dài 3 đơn vị hướng 0° và vectơ b dài 5 đơn vị hướng 60° (coi 1 đơn vị = 1 N).",
-           "en": "Open Explore 2D and choose the polar grid (magnitude, angle). Drag out vector a: 3 units at 0°, and vector b: 5 units at 60° (let 1 unit = 1 N)."
+           "vi": "Tổng hợp hai lực song song cùng chiều – thước, quả nặng, lực kế (mô phỏng của Góc Lý Tin)",
+           "en": "Adding two parallel forces – ruler, masses and spring balance (Góc Lý Tin simulation)"
           },
-          {
-           "vi": "Dự đoán: F = √(3² + 5² + 2·3·5·cos 60°) = √49 = 7 N. Bật Sum (tổng) và đọc độ lớn để kiểm tra.",
-           "en": "Predict: F = √(3² + 5² + 2·3·5·cos 60°) = √49 = 7 N. Tick Sum and read its magnitude to check."
-          },
-          {
-           "vi": "Quay b đến 90° rồi 120°: dự đoán 5,83 N và 4,36 N. Kết luận: góc α càng lớn thì hợp lực càng nhỏ.",
-           "en": "Turn b to 90°, then 120°: predict 5.83 N and 4.36 N. Conclusion: the bigger the angle α, the smaller the resultant."
-          }
-         ]
+          "url": "../mo-phong/vl10-luc-song-song.html",
+          "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+          "kiem": "28/12/2026: mở thử trên trang; thăng bằng khi F₁.OA = F₂.OB, lực kế chỉ F₁ + F₂",
+          "ds": [
+           {
+            "vi": "Treo 2 quả nặng ở A (10 cm), 3 quả ở B (50 cm).",
+            "en": "Hang 2 masses at A (10 cm) and 3 at B (50 cm)."
+           },
+           {
+            "vi": "Dự đoán vị trí O để thước thăng bằng: F₁.OA = F₂.OB ⇒ O ở 34 cm.",
+            "en": "Predict where O must be for the ruler to balance: F₁.OA = F₂.OB ⇒ O at 34 cm."
+           },
+           {
+            "vi": "Dịch O tới khi thước nằm ngang, đọc lực kế, bấm Ghi số đo. Làm thêm 2 lần với số quả nặng khác.",
+            "en": "Move O until the ruler is level, read the balance and press Record reading. Repeat twice with other masses."
+           },
+           {
+            "vi": "Kết luận: F = F₁ + F₂ và F₁/F₂ = d₂/d₁.",
+            "en": "Conclude: F = F₁ + F₂ and F₁/F₂ = d₂/d₁."
+           }
+          ]
         }
        }
       ],

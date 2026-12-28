@@ -2520,30 +2520,30 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Các thể của chất (PhET) – rắn ⇄ lỏng",
-          "en": "States of Matter (PhET) – solid ⇄ liquid"
-         },
-         "url": "https://phet.colorado.edu/sims/html/states-of-matter/latest/states-of-matter_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “States of Matter”",
-         "ds": [
-          {
-           "vi": "Chọn màn hình States, chất Water, bấm Solid: các phân tử dao động quanh vị trí cố định.",
-           "en": "Choose the States screen, the substance Water, and press Solid: the molecules vibrate about fixed positions."
+           "vi": "Đo nhiệt nóng chảy riêng của nước đá bằng nhiệt lượng kế và oát kế (mô phỏng của Góc Lý Tin)",
+           "en": "Measuring the latent heat of fusion of ice with a calorimeter and joulemeter (Góc Lý Tin simulation)"
           },
-          {
-           "vi": "Dự đoán: khi đun nóng, phân tử chuyển động thế nào lúc chất rắn chuyển sang lỏng?",
-           "en": "Predict: when we heat it, how do the molecules move as the solid becomes a liquid?"
-          },
-          {
-           "vi": "Kéo cần Heat, quan sát: cấu trúc bị phá vỡ, các phân tử trượt qua nhau.",
-           "en": "Push the Heat slider and watch: the structure breaks up and the molecules slide past each other."
-          },
-          {
-           "vi": "Kết luận: nhiệt lượng nhận vào khi nóng chảy dùng để phá vỡ liên kết của mạng tinh thể (Q = λm).",
-           "en": "Conclude: the heat taken in during melting breaks the bonds of the crystal structure (Q = λm)."
-          }
-         ]
+          "url": "../mo-phong/vl12-nhiet-luong-ke.html",
+          "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+          "kiem": "28/12/2026: mở thử trên trang; λ đo được khoảng 3,3.10⁵ J/kg, lệch SGK vài phần trăm",
+          "ds": [
+           {
+            "vi": "Chọn Bài 5, nước đá 100 g, P = 30 W. Bấm Ghi số đo rồi Bật nguồn.",
+            "en": "Choose Lesson 5, 100 g of ice, P = 30 W. Press Record reading, then Switch on."
+           },
+           {
+            "vi": "Dự đoán: trong lúc nước đá đang tan, nhiệt kế chỉ bao nhiêu?",
+            "en": "Predict: what does the thermometer read while the ice is melting?"
+           },
+           {
+            "vi": "Cứ khoảng 1 phút ghi τ, t, Q; ghi dày hơn khi đá sắp tan hết.",
+            "en": "Record τ, t and Q about once a minute, more often when the ice is nearly gone."
+           },
+           {
+            "vi": "Đọc Q lúc đá vừa tan hết trên đồ thị, tính λ = Q/m và so sánh với 3,34.10⁵ J/kg.",
+            "en": "Read Q when the ice has just melted on the graph, work out λ = Q/m and compare with 3.34×10⁵ J/kg."
+           }
+          ]
         }
        }
       ],

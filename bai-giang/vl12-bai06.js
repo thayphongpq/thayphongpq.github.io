@@ -2531,30 +2531,30 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
-          "vi": "Các thể của chất: cơ bản (PhET) – lỏng → khí",
-          "en": "States of Matter: Basics (PhET) – liquid → gas"
-         },
-         "url": "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html?locale=en",
-         "nguon": "PhET Interactive Simulations – University of Colorado Boulder, miễn phí",
-         "kiem": "13/12/2026: WebFetch mở được, tiêu đề trang “States of Matter: Basics”",
-         "ds": [
-          {
-           "vi": "Chọn màn hình States, chất Water, bấm Liquid; quan sát nhiệt kế.",
-           "en": "Choose the States screen, the substance Water, and press Liquid; look at the thermometer."
+           "vi": "Đo nhiệt hoá hơi riêng của nước bằng nhiệt lượng kế, oát kế và cân (mô phỏng của Góc Lý Tin)",
+           "en": "Measuring the latent heat of vaporisation of water with a calorimeter, joulemeter and balance (Góc Lý Tin simulation)"
           },
-          {
-           "vi": "Dự đoán: khi tiếp tục đun, phân tử nào rời khỏi chất lỏng trước?",
-           "en": "Predict: as we keep heating, which molecules leave the liquid first?"
-          },
-          {
-           "vi": "Kéo cần Heat, quan sát: các phân tử chuyển động nhanh thoát khỏi mặt thoáng, chất lỏng chuyển dần sang thể khí.",
-           "en": "Push the Heat slider and watch: the fast molecules escape from the surface and the liquid slowly becomes a gas."
-          },
-          {
-           "vi": "Kết luận: nhiệt lượng nhận vào giúp phân tử thắng lực liên kết để thoát ra (Q = Lm).",
-           "en": "Conclude: the heat taken in lets the molecules overcome the attraction and escape (Q = Lm)."
-          }
-         ]
+          "url": "../mo-phong/vl12-nhiet-luong-ke.html",
+          "nguon": "Mô phỏng do Góc Lý Tin tự viết, chạy nhẹ cả trên máy yếu",
+          "kiem": "28/12/2026: mở thử trên trang; L đo được khoảng 2,2.10⁶ J/kg, lệch SGK vài phần trăm",
+          "ds": [
+           {
+            "vi": "Chọn Bài 6, nước 250 g, P = 40 W, tốc độ × 30. Bật nguồn, chờ nước sôi.",
+            "en": "Choose Lesson 6, 250 g of water, P = 40 W, speed × 30. Switch on and wait for the water to boil."
+           },
+           {
+            "vi": "Từ lúc sôi, cứ khoảng 1 phút ghi τ, t, số chỉ của cân và Q.",
+            "en": "Once it boils, record τ, t, the balance reading and Q about once a minute."
+           },
+           {
+            "vi": "Đồ thị m theo Q là đường thẳng đi xuống; hệ số góc bằng −1/L.",
+            "en": "The graph of m against Q is a falling straight line; its gradient is −1/L."
+           },
+           {
+            "vi": "Tính L và so sánh với 2,26.10⁶ J/kg. Vì sao kết quả thường nhỏ hơn?",
+            "en": "Work out L and compare with 2.26×10⁶ J/kg. Why is the result usually smaller?"
+           }
+          ]
         }
        }
       ],

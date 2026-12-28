@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Nhiệt lượng kế – đo nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng ba bài thực hành Vật lí 12 (Bài 4, 5, 6): dùng biến thế nguồn, oát kế (joulemeter), nhiệt lượng kế có dây điện trở, nhiệt kế điện tử và cân điện tử để đo nhiệt dung riêng của nước, nhiệt nóng chảy riêng của nước đá, nhiệt hoá hơi riêng của nước. Có bảng số liệu, đồ thị, sai số. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Nhiệt lượng kế – đo c, λ, L</span><span class="en">Calorimeter – measuring c, λ and L</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 4: Nhiệt dung riêng · Bài 5: Nhiệt nóng chảy riêng · Bài 6: Nhiệt hoá hơi riêng (phần thực hành)</span><span class="en dong">Physics 12 – Lessons 4, 5 and 6: specific heat capacity, specific latent heat of fusion and of vaporisation (practical parts)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Biến thế nguồn, oát kế, nhiệt lượng kế có dây điện trở và nhiệt kế điện tử đặt trên cân điện tử, đồng hồ đo thời gian"></canvas>
+      </div>
+      <div class="hop">
+        <h2 id="ten-dt"></h2>
+        <canvas id="dt" width="640" height="280" aria-label="Đồ thị số liệu đã ghi"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="bai"><span class="vi">Bài thực hành</span><span class="en">Practical</span></label>
+        <select id="bai">
+          <option value="c">Bài 4 – Nhiệt dung riêng của nước · specific heat capacity of water</option>
+          <option value="lam">Bài 5 – Nhiệt nóng chảy riêng của nước đá · latent heat of fusion of ice</option>
+          <option value="L">Bài 6 – Nhiệt hoá hơi riêng của nước · latent heat of vaporisation of water</option>
+        </select>
+        <label for="m"><span class="vi">Khối lượng mẫu (cân trước khi làm)</span><span class="en">Sample mass (weighed beforehand)</span></label>
+        <select id="m"></select>
+        <div class="dk-dong">
+          <label for="P"><span><span class="vi">Công suất dây điện trở</span><span class="en">Heater power</span>, P</span><output id="P-ra">30 W</output></label>
+          <input type="range" id="P" min="10" max="50" step="1" value="30">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ thời gian</span><span class="en">Time speed</span></label>
+        <select id="toc"><option value="1">× 1</option><option value="10" selected>× 10</option><option value="30">× 30</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="bat"><span class="vi">Bật nguồn</span><span class="en">Switch on</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại từ đầu</span><span class="en">Start again</span></button>
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <p class="ket-qua" id="trang-thai"></p>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr id="dau-bang"></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <div id="phieu-c">
+          <h3><span class="vi">Bài 4 – Mục tiêu</span><span class="en">Lesson 4 – Aim</span></h3>
+          <p><span class="vi">Đo nhiệt dung riêng c của nước: c = Q/(m.Δt), với Q đọc trên oát kế.</span><span class="en dong">Measure the specific heat capacity c of water: c = Q/(m.Δt), with Q read from the joulemeter.</span></p>
+          <ol>
+            <li><span class="vi">Chọn khối lượng nước m và công suất P. Đọc nhiệt độ ban đầu rồi bấm Ghi số đo (τ = 0).</span><span class="en dong">Choose the water mass m and power P. Read the starting temperature and press Record reading (τ = 0).</span></li>
+            <li><span class="vi">Bật nguồn. Cứ khoảng 1 phút (đồng hồ góc phải) ghi một lần: thời gian τ, nhiệt độ t, năng lượng Q.</span><span class="en dong">Switch on. About once a minute (clock, top right) record the time τ, temperature t and energy Q.</span></li>
+            <li><span class="vi">Ghi ít nhất 6 lần. Vẽ đồ thị t theo Q; hệ số góc bằng 1/(m.c). Tính c.</span><span class="en dong">Take at least 6 readings. Plot t against Q; the gradient is 1/(m.c). Work out c.</span></li>
+          </ol>
+        </div>
+        <div id="phieu-lam">
+          <h3><span class="vi">Bài 5 – Mục tiêu</span><span class="en">Lesson 5 – Aim</span></h3>
+          <p><span class="vi">Đo nhiệt nóng chảy riêng λ của nước đá: λ = Q/m, Q là năng lượng cung cấp từ lúc bắt đầu đến khi nước đá vừa tan hết.</span><span class="en dong">Measure the specific latent heat of fusion λ of ice: λ = Q/m, where Q is the energy supplied until the ice has just melted.</span></p>
+          <ol>
+            <li><span class="vi">Cho nước đá vụn ở 0 °C (khối lượng m) vào nhiệt lượng kế. Bấm Ghi số đo rồi bật nguồn.</span><span class="en dong">Put crushed ice at 0 °C (mass m) in the calorimeter. Press Record reading, then switch on.</span></li>
+            <li><span class="vi">Ghi τ, t, Q khoảng 1 phút một lần. Chú ý lúc nước đá vừa tan hết, nhiệt độ bắt đầu tăng.</span><span class="en dong">Record τ, t and Q about once a minute. Watch for the moment the ice has just melted and the temperature starts to rise.</span></li>
+            <li><span class="vi">Đọc Q lúc nước đá vừa tan hết trên đồ thị t theo Q, tính λ = Q/m.</span><span class="en dong">Read Q at the moment the ice has just melted from the graph of t against Q, then work out λ = Q/m.</span></li>
+          </ol>
+        </div>
+        <div id="phieu-L">
+          <h3><span class="vi">Bài 6 – Mục tiêu</span><span class="en">Lesson 6 – Aim</span></h3>
+          <p><span class="vi">Đo nhiệt hoá hơi riêng L của nước: L = ΔQ/Δm, Δm là khối lượng nước hoá hơi (cân giảm) khi nhận thêm năng lượng ΔQ trong lúc sôi.</span><span class="en dong">Measure the specific latent heat of vaporisation L of water: L = ΔQ/Δm, where Δm is the mass boiled away (fall in the balance reading) while the energy ΔQ is supplied during boiling.</span></p>
+          <ol>
+            <li><span class="vi">Bật nguồn, đun nước tới khi sôi (nhiệt kế chỉ 100 °C, số chỉ của cân bắt đầu giảm).</span><span class="en dong">Switch on and heat the water until it boils (the thermometer reads 100 °C and the balance reading starts to fall).</span></li>
+            <li><span class="vi">Từ lúc sôi, cứ khoảng 1 phút ghi τ, t, số chỉ của cân m và Q.</span><span class="en dong">Once it boils, record τ, t, the balance reading m and Q about once a minute.</span></li>
+            <li><span class="vi">Vẽ đồ thị m theo Q; hệ số góc bằng −1/L. Tính L.</span><span class="en dong">Plot m against Q; the gradient is −1/L. Work out L.</span></li>
+          </ol>
+        </div>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao trong lúc nước đá đang tan (hoặc nước đang sôi) nhiệt độ không đổi dù vẫn nhận năng lượng?</span><span class="en dong">Why does the temperature stay the same while the ice is melting (or the water is boiling), even though energy is still being supplied?</span></li>
+          <li><span class="vi">So sánh kết quả với giá trị trong SGK. Nguyên nhân nào làm kết quả lệch? Lệch theo chiều nào?</span><span class="en dong">Compare your result with the textbook value. What makes it differ, and in which direction?</span></li>
+          <li><span class="vi">Đổi công suất P. Hệ số góc của đồ thị theo Q có đổi không? Còn đồ thị theo thời gian τ?</span><span class="en dong">Change the power P. Does the gradient of the graph against Q change? What about the graph against time τ?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Giá trị dùng: c(nước) = 4180 J/(kg.K), c(nước đá) = 2100 J/(kg.K), λ = 3,34.10⁵ J/kg, L = 2,26.10⁶ J/kg; phòng 25 °C. Bình trong của nhiệt lượng kế hấp thụ 30 J/K và có trao đổi nhiệt nhỏ với không khí (0,02 W/K) nên kết quả lệch vài phần trăm như khi làm thật. Nhiệt kế đọc tới 0,1 °C, cân tới 0,01 g, oát kế tới 1 J.</span><span class="en dong">Simulation written for Góc Lý - Tin. Values used: c(water) = 4180 J/(kg.K), c(ice) = 2100 J/(kg.K), λ = 3.34×10⁵ J/kg, L = 2.26×10⁶ J/kg; room at 25 °C. The inner vessel absorbs 30 J/K and there is a small heat exchange with the air (0.02 W/K), so results are off by a few percent, as in a real lab. Thermometer to 0.1 °C, balance to 0.01 g, joulemeter to 1 J.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-nhiet-luong-ke.js?v=1"></script>
+</body>
+</html>

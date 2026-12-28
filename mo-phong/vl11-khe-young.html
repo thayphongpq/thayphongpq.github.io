@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Giao thoa ánh sáng – thí nghiệm Young, đo bước sóng laser | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thí nghiệm Young: laser chiếu qua hai khe hẹp, quan sát hệ vân trên màn, đo khoảng vân bằng thước milimét và tính bước sóng ánh sáng λ = a.i/D (Vật lí 11, Bài 12). Có bảng số liệu, sai số. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Giao thoa ánh sáng – thí nghiệm Young</span><span class="en">Light interference – Young's experiment</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 12: Giao thoa sóng (thí nghiệm Young, đo bước sóng ánh sáng)</span><span class="en dong">Physics 11 – Lesson 12: Wave interference (Young's experiment, measuring the wavelength of light)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Nhìn từ trên xuống: laser, tấm hai khe, màn ở khoảng cách D; bên dưới là hệ vân trên màn và thước milimét"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Cường độ sáng trên màn</span><span class="en">Light intensity on the screen</span></h2>
+        <canvas id="dt" width="640" height="220" aria-label="Đồ thị cường độ sáng theo vị trí trên màn"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="laser"><span class="vi">Nguồn laser</span><span class="en">Laser</span></label>
+        <select id="laser">
+          <option value="650">Laser đỏ · red laser (bút laser)</option>
+          <option value="532">Laser lục · green laser</option>
+          <option value="405">Laser tím · violet laser</option>
+        </select>
+        <label for="a"><span class="vi">Tấm hai khe – khoảng cách hai khe a</span><span class="en">Double slit – slit separation a</span></label>
+        <select id="a"><option value="0.10">a = 0,10 mm</option><option value="0.15">a = 0,15 mm</option><option value="0.20" selected>a = 0,20 mm</option><option value="0.30">a = 0,30 mm</option></select>
+        <div class="dk-dong">
+          <label for="D"><span><span class="vi">Khoảng cách từ hai khe tới màn</span><span class="en">Slits-to-screen distance</span>, D</span><output id="D-ra">1,20 m</output></label>
+          <input type="range" id="D" min="0.5" max="2" step="0.05" value="1.2">
+        </div>
+        <div class="dk-dong">
+          <label for="n"><span><span class="vi">Đo khoảng cách giữa hai vân sáng cách nhau</span><span class="en">Measure across</span></span><output id="n-ra">5 khoảng vân</output></label>
+          <input type="range" id="n" min="1" max="10" step="1" value="5">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>a (mm)</th><th>D (m)</th><th>n</th><th>L (mm)</th><th>i = L/n (mm)</th><th>λ = a.i/D (nm)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Quan sát hệ vân giao thoa ánh sáng qua hai khe; đo khoảng vân i và tính bước sóng λ = a.i/D của laser.</span><span class="en dong">Observe the interference fringes of light through two slits; measure the fringe spacing i and work out the laser wavelength λ = a.i/D.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn laser đỏ, a = 0,20 mm, D = 1,20 m. Quan sát vân sáng, vân tối xen kẽ, cách đều nhau.</span><span class="en dong">Choose the red laser, a = 0.20 mm, D = 1.20 m. See bright and dark fringes alternating at equal spacing.</span></li>
+          <li><span class="vi">Đo khoảng cách L giữa hai vân sáng cách nhau n khoảng vân (đo nhiều khoảng vân để giảm sai số), bấm Ghi số đo.</span><span class="en dong">Measure the distance L between two bright fringes n spacings apart (measuring many spacings reduces the error), then press Record reading.</span></li>
+          <li><span class="vi">Đổi D (giữ a), đo thêm ít nhất 4 lần. Tính λ trung bình và sai số.</span><span class="en dong">Change D (keep a) and take at least 4 more readings. Work out the mean λ and its error.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khi tăng D hoặc giảm a, khoảng vân thay đổi thế nào? Giải thích bằng công thức i = λD/a.</span><span class="en dong">How does the fringe spacing change when D increases or a decreases? Explain with i = λD/a.</span></li>
+          <li><span class="vi">Laser nào cho khoảng vân lớn nhất? Vì sao?</span><span class="en dong">Which laser gives the widest spacing? Why?</span></li>
+          <li><span class="vi">Vì sao nên đo khoảng cách của nhiều khoảng vân rồi chia cho n thay vì đo một khoảng vân?</span><span class="en dong">Why measure across many spacings and divide by n rather than measure one spacing?</span></li>
+          <li><span class="vi">An toàn: vì sao tuyệt đối không nhìn thẳng vào tia laser?</span><span class="en dong">Safety: why must you never look straight into a laser beam?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Bước sóng danh định: laser đỏ 650 nm, lục 532 nm, tím 405 nm; mỗi khe rộng 0,04 mm. Cường độ I = cos²(πax/λD)·sinc²(πbx/λD). Đọc thước có sai số ngẫu nhiên khoảng 0,3 mm. Hệ vân được làm sáng hơn để dễ nhìn.</span><span class="en dong">Simulation written for Góc Lý - Tin. Nominal wavelengths: red 650 nm, green 532 nm, violet 405 nm; each slit is 0.04 mm wide. Intensity I = cos²(πax/λD)·sinc²(πbx/λD). Ruler readings carry a random error of about 0.3 mm. The fringes are brightened to be easy to see.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl11-khe-young.js?v=1"></script>
+</body>
+</html>
