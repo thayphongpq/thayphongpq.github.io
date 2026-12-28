@@ -1001,6 +1001,29 @@
   // Ô Python được dựng sau khi tải xong bài: báo cho chay-python.js gắn nút Chạy
   if (window.chayPythonGanLai) window.chayPythonGanLai();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (dk) dk.vuaChu(); });
+  luuTruocMoPhong();
+  }
+  /* Tải sẵn các mô phỏng, trang tự học của bài khi còn mạng để bộ nhớ trang (sw.js) giữ lại:
+     lên lớp mạng yếu hoặc mất mạng vẫn mở được "Mở ngay trên slide". Chỉ tải tệp của chính trang, chạy nền, không chặn bài giảng. */
+  function luuTruocMoPhong() {
+    if (location.hash === "#may-chieu" || !("serviceWorker" in navigator) || !window.fetch || navigator.onLine === false) return;
+    var ds = [], chu = "";
+    try { chu = JSON.stringify(BG.slides); } catch (e) { return; }
+    (chu.match(/\.\.\/(?:mo-phong\/[a-z0-9-]+|tin-hoc\/tin1[0-2]-bai\d\d)\.html/g) || []).forEach(function (u) { if (ds.indexOf(u) < 0) ds.push(u); });
+    if (!ds.length) return;
+    setTimeout(function () {
+      ds.slice(0, 12).forEach(function (u) {
+        var goc = new URL(u, location.href);
+        fetch(goc.href).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+          if (!html || !window.DOMParser) return;
+          var d = new DOMParser().parseFromString(html, "text/html");
+          [].forEach.call(d.querySelectorAll("script[src], link[rel=stylesheet][href], img[src]"), function (el) {
+            var x = new URL(el.getAttribute("src") || el.getAttribute("href"), goc.href);
+            if (x.origin === location.origin) fetch(x.href).catch(function () {});
+          });
+        }).catch(function () {});
+      });
+    }, 5000);
   }
 })();
 

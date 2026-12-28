@@ -313,6 +313,8 @@ body.may-chieu .thanh, body.may-chieu .giang, body.may-chieu .duoi { display: no
 body.may-chieu .san { padding: 0; }
 body.may-chieu .slide { max-width: none; min-height: 100vh; border-radius: 0; box-shadow: none; --co: clamp(18px, 2.1vw, 44px); }
 :fullscreen .slide { --co: clamp(18px, 2.1vw, 44px); }
+/* Toàn màn hình (máy chiếu chung màn hình với laptop): ẩn bảng lời giảng để học sinh chỉ thấy slide; thoát (Esc hoặc F) thì hiện lại */
+:fullscreen .giang { display: none !important; }
 
 @media (max-width: 760px) {
   .slide { padding: 1.2em 1.1em; }

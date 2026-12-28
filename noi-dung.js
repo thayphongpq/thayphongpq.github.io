@@ -17,7 +17,7 @@ const THONG_TIN = {
   truong: "THPT An Thới",
 
   // Dòng thông báo trên đầu trang. Để "" nếu không có thông báo.
-  thongBao: "Mới: mục Dạy bằng tiếng Anh cho giáo viên Lý – Tin (miễn phí): lộ trình 4 chặng từ tự học đến tự dạy, luyện nghe – nói, kịch bản tiết dạy mẫu.",
+  thongBao: "Học sinh: đề kiểm tra học kì của từng lớp nằm ngay ở trang chủ, mục Kiểm tra học kì. Ghi đúng họ tên và lớp trước khi làm bài.",
 
   gioiThieu: "Nơi tập hợp bài giảng, tài liệu và đề ôn luyện môn Vật lý, Tin học dành cho học sinh THPT.",
 

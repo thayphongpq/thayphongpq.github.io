@@ -838,6 +838,14 @@
   /* ----- Các trang ----- */
   let boLoc = { lop: "", loai: "", mon: "" };
 
+  /* Trang chủ: gom mọi đề kiểm tra định kì (DE_DINH_KI) một chỗ để học sinh vào là thấy đề của lớp mình. */
+  function kiemTraHocKiHTML() {
+    const ki = duyNhat(dsDinhKi, "ki");
+    if (!ki.length) return "";
+    return khoi("Kiểm tra học kì", '<p class="de-azota__gt">Chọn đúng lớp của em rồi bấm số đề. Ghi họ tên và lớp (ví dụ: Nguyễn Văn A - 10A1) trước khi làm. ' +
+      "Đề làm trên trang này nộp xong xem được điểm, đáp án, lời giải và điểm tự gửi về cho thầy; đề mở trên Azota thì nộp trên Azota.</p>" +
+      '<ul class="ds">' + ki.map(dongKi).join("") + "</ul>", "", "", "kiem-tra-hoc-ki");
+  }
   function trangChu() {
     document.title = THONG_TIN.tenTrang;
     return '<section class="mo-dau"><div><h1>Học <em>Vật lý</em>, <b>Tin học</b> và chinh phục đề HSG</h1>' +
@@ -845,6 +853,7 @@
       '<p class="mo-dau__gv">' + esc(THONG_TIN.giaoVien) + " · " + esc(THONG_TIN.truong) + "</p>" +
       '<div class="hang-nut mo-dau__nut"><a class="nut" href="#/vat-ly/12">Thi thử tốt nghiệp THPT ›</a><a class="nut nut--phu" href="#/hsg">Ôn thi học sinh giỏi ›</a></div>' +
       "</div>" + hinhSong() + "</section>" +
+      kiemTraHocKiHTML() +
       '<section class="ba-cua" aria-label="Các môn học">' +
       cua("mau-ly", "Vật lý", "#/vat-ly", "Trắc nghiệm online có chấm điểm, tài liệu bài giảng, video và thi thử tốt nghiệp THPT.") +
       cua("mau-tin", "Tin học", "#/tin-hoc", "Lập trình Python, cơ sở dữ liệu, tin học ứng dụng; trắc nghiệm online và thi thử.") +
