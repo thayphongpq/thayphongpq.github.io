@@ -40,40 +40,73 @@
     du.push({ m1: m1(), m2: m2(), F: Fm, v1: v1, v2: v2 }); bang();
     $("trang-thai").textContent = MP.t("Xong. Kết quả đã ghi vào bảng.", "Done. The results are in the table.");
   }
+  const W = 84;
+  // xe lăn: khung kim loại, bánh xe, các quả nặng 0,5 kg chồng lên (số quả theo khối lượng)
   function xe(c, x, y, m, mau, ten) {
-    const w = 70 + m * 30;
-    MP.bong(c, .5); c.fillStyle = mau; c.beginPath(); c.roundRect(x - w / 2, y - 34, w, 30, 6); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#2d3a48"; [x - w / 3, x + w / 3].forEach(function (b) { c.beginPath(); c.arc(b, y - 2, 7, 0, 6.3); c.fill(); });
-    c.fillStyle = "#fff"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(ten + " · " + MP.so(m, 2) + " kg", x, y - 15);
-    return w;
+    MP.bong(c, .5);
+    const gk = c.createLinearGradient(0, y - 30, 0, y - 8); gk.addColorStop(0, "#dfe6ec"); gk.addColorStop(0.5, "#a9b6c2"); gk.addColorStop(1, "#6f7d8a");
+    c.fillStyle = gk; c.beginPath(); c.roundRect(x - W / 2, y - 30, W, 22, 4); c.fill(); MP.bong(c, 0);
+    c.strokeStyle = "#4d5a66"; c.stroke();
+    const so = Math.round(m / 0.5);
+    for (let i = 0; i < so; i++) {
+      const gy = y - 30 - (i + 1) * 11, gq = c.createLinearGradient(0, gy, 0, gy + 10); gq.addColorStop(0, mau[0]); gq.addColorStop(1, mau[1]);
+      c.fillStyle = gq; c.beginPath(); c.roundRect(x - 26, gy, 52, 10, 2); c.fill(); c.strokeStyle = "rgba(0,0,0,.25)"; c.stroke();
+    }
+    [x - W / 3, x + W / 3].forEach(function (bx) {
+      c.fillStyle = "#26313c"; c.beginPath(); c.arc(bx, y - 4, 7, 0, 6.3); c.fill();
+      c.fillStyle = "#b9c4ce"; c.beginPath(); c.arc(bx, y - 4, 2.5, 0, 6.3); c.fill();
+    });
+    c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+    c.fillText(ten + " · " + MP.so(m, 2) + " kg", x, y - 36 - so * 11);
+  }
+  function lcd(c, x, y, w, nhan, gt) {
+    c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(x, y, w, 22, 3); c.fill();
+    c.fillStyle = "#9fe8a8"; c.font = "600 12px 'Courier New', monospace"; c.textAlign = "left"; c.fillText(nhan, x + 6, y + 15);
+    c.textAlign = "right"; c.fillText(gt, x + w - 6, y + 15);
   }
   function ve() {
     const c = ctx; MP.nen(c, 640, 300, 220);
     MP.kimLoai(c, 10, 210, 620, 10, true);
-    const S = 220, X = 320, w1 = 70 + m1() * 30, w2 = 70 + m2() * 30;
-    const xa = X + s.x1 * S - w1 / 2 - 8, xb = X + s.x2 * S + w2 / 2 + 8;
-    xe(c, xa, 210, m1(), "#2a5d8f", MP.t("Xe 1", "Cart 1")); xe(c, xb, 210, m2(), "#0b7a75", MP.t("Xe 2", "Cart 2"));
-    // cảm biến lực và lò xo
-    const p1 = xa + w1 / 2, p2 = xb - w2 / 2;
-    c.fillStyle = "#c8441b"; c.fillRect(p1, 184, 8, 16); c.fillRect(p2 - 8, 184, 8, 16);
-    const dai = p2 - p1 - 16;
+    // chặn hai đầu ray
+    c.fillStyle = "#4d5a66"; c.fillRect(10, 192, 8, 20); c.fillRect(622, 192, 8, 20);
+    const S = 220, X = 320;
+    const xa = X + s.x1 * S - W / 2 - 8, xb = X + s.x2 * S + W / 2 + 8;
+    xe(c, xa, 210, m1(), ["#5d8fc4", "#2a5d8f"], MP.t("Xe 1", "Cart 1")); xe(c, xb, 210, m2(), ["#3fb3ac", "#0b7a75"], MP.t("Xe 2", "Cart 2"));
+    // cảm biến lực ở đầu mỗi xe, lò xo giữa hai cảm biến
+    const p1 = xa + W / 2, p2 = xb - W / 2;
+    [[p1, 1], [p2 - 12, -1]].forEach(function (q) {
+      const g = c.createLinearGradient(0, 180, 0, 202); g.addColorStop(0, "#f05a3c"); g.addColorStop(1, "#a8321a");
+      c.fillStyle = g; c.beginPath(); c.roundRect(q[0], 180, 12, 22, 2); c.fill();
+    });
+    const dai = p2 - p1 - 24;
     if (dai > 2 && dai < 40) {
-      c.strokeStyle = "#6b7682"; c.lineWidth = 2; c.beginPath(); c.moveTo(p1 + 8, 192);
-      for (let i = 0; i <= 30; i++) c.lineTo(p1 + 8 + i / 30 * dai, 192 + Math.sin(i / 30 * 10 * Math.PI) * 6);
+      c.strokeStyle = "#6b7682"; c.lineWidth = 2; c.beginPath(); c.moveTo(p1 + 12, 191);
+      for (let i = 0; i <= 30; i++) c.lineTo(p1 + 12 + i / 30 * dai, 191 + Math.sin(i / 30 * 10 * Math.PI) * 6);
       c.stroke(); c.lineWidth = 1;
     }
-    const F = vet.length ? vet[vet.length - 1][1] : 0;
+    // bộ ghi dữ liệu nối hai cảm biến
+    const F = vet.length ? vet[vet.length - 1][1] : 0, BX = 214, BY = 14, BW = 212, BH = 64;
+    c.strokeStyle = "#2d3a48"; c.lineWidth = 2;
+    [[p1 + 6, BX + 50], [p2 - 6, BX + BW - 50]].forEach(function (q) {
+      c.beginPath(); c.moveTo(q[0], 180); c.bezierCurveTo(q[0], 130, q[1], 120, q[1], BY + BH); c.stroke();
+    });
+    c.lineWidth = 1;
+    c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(BX, BY, BW, BH, 6); c.fill();
+    lcd(c, BX + 8, BY + 8, BW / 2 - 12, "F₂₁", MP.so(F, 1) + " N"); lcd(c, BX + BW / 2 + 4, BY + 8, BW / 2 - 12, "F₁₂", MP.so(F, 1) + " N");
+    lcd(c, BX + 8, BY + 34, BW / 2 - 12, "v₁", MP.so(Math.abs(s.v1), 3)); lcd(c, BX + BW / 2 + 4, BY + 34, BW / 2 - 12, "v₂", MP.so(Math.abs(s.v2), 3));
+    c.fillStyle = "#5b6b7a"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+    c.fillText(MP.t("bộ ghi dữ liệu (v đo bằng m/s)", "data logger (v in m/s)"), BX + BW / 2, BY + BH + 12);
     if (F > 0) {
       const L = Math.min(110, F * 4);
       [[p1, -1, "#2a5d8f", "F₂₁"], [p2, 1, "#0b7a75", "F₁₂"]].forEach(function (q) {
-        c.strokeStyle = q[2]; c.lineWidth = 3; c.beginPath(); c.moveTo(q[0], 160); c.lineTo(q[0] + q[1] * L, 160); c.stroke();
-        c.beginPath(); c.moveTo(q[0] + q[1] * (L - 9), 154); c.lineTo(q[0] + q[1] * L, 160); c.lineTo(q[0] + q[1] * (L - 9), 166); c.stroke(); c.lineWidth = 1;
-        c.fillStyle = q[2]; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(q[3] + " = " + MP.so(F, 1) + " N", q[0] + q[1] * L / 2, 148);
+        c.strokeStyle = q[2]; c.lineWidth = 3; c.beginPath(); c.moveTo(q[0], 124); c.lineTo(q[0] + q[1] * L, 124); c.stroke();
+        c.beginPath(); c.moveTo(q[0] + q[1] * (L - 9), 118); c.lineTo(q[0] + q[1] * L, 124); c.lineTo(q[0] + q[1] * (L - 9), 130); c.stroke(); c.lineWidth = 1;
+        c.setLineDash([3, 3]); c.beginPath(); c.moveTo(q[0], 124); c.lineTo(q[0], 180); c.stroke(); c.setLineDash([]);
+        c.fillStyle = q[2]; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(q[3], q[0] + q[1] * (L + 14), 129);
       });
     }
-    c.fillStyle = "#17283b"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText("v₁ = " + MP.so(Math.abs(s.v1), 3) + " m/s ←", 20, 30); c.fillText("v₂ = " + MP.so(Math.abs(s.v2), 3) + " m/s →", 20, 50);
-    c.fillText(MP.t("Cảm biến lực gắn ở đầu mỗi xe (đỏ)", "Force sensor on each cart (red)"), 20, 250);
+    c.fillStyle = "rgba(255,255,255,.85)"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
+    c.fillText(MP.t("Cảm biến lực (đỏ) ở đầu mỗi xe, nối với bộ ghi dữ liệu", "A force sensor (red) on each cart, wired to the data logger"), 20, 250);
   }
   function doThi() {
     const c = ctxDt; MP.nenDoThi(c, 640, 240);
