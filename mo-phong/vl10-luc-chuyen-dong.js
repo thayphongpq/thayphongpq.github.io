@@ -61,7 +61,7 @@
       dk: [["m", "Khối lượng vật", "Mass of block", 1, 5, .5, 2, "kg"], ["n", "Số tấm 1 kg đặt thêm", "Number of 1 kg plates", 0, 5, 1, 0, ""]],
       tinh: function (v) { return L.apLuc(v.m, v.n); }, dong: false,
       ve: function (c, v, s) {
-        san(c); tiLe(c, L.apLuc(5, 5).P, 130);
+        san(c); tiLe(c, Math.max(s.P, 40), 120);
         // vật đặt trên cân bàn điện tử: số chỉ của cân bằng áp lực vật nén lên mặt cân (= N)
         const cx = 230, w = 120, h = 44, yc = YD - 20, x = cx - w / 2, y = yc - h;
         const gc = c.createLinearGradient(0, yc, 0, YD); gc.addColorStop(0, "#c9d3dc"); gc.addColorStop(1, "#7d8996");
@@ -72,7 +72,7 @@
         for (let i = 0; i < v.n; i++) vat(c, x + 10, y - 12 * (i + 1), w - 20, 11, XAM);
         // sơ đồ lực: coi vật là chất điểm, các lực vẽ đúng tỉ lệ
         const fx = 470, fy = 160;
-        c.fillStyle = "rgba(255,255,255,.9)"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Sơ đồ lực tác dụng lên vật (bên trên)", "Forces on the block (above)"), fx, YD + 40);
+        c.fillStyle = "rgba(255,255,255,.9)"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Sơ đồ lực (bên trên)", "Force diagram (above)"), fx, YD + 40);
         luc(c, fx, fy, -90, s.P, MAU.P, null); luc(c, fx, fy, 90, s.N, MAU.N, null);
         c.fillStyle = "#17283b"; c.beginPath(); c.arc(fx, fy, 4, 0, 2 * Math.PI); c.fill();
         c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
