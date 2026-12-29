@@ -94,8 +94,8 @@
   }
   function soLieu(sN, sK, vt) {
     $("so-lieu").innerHTML = "<div><small>t</small><b>" + chu(tg, 2) + " s</b></div>" +
-      "<div><small>" + MP.t("v ống nhựa", "v plastic") + "</small><b>" + chu(Math.min(sN.v, Math.sqrt(2 * G * L)), 2) + " m/s</b></div>" +
-      "<div><small>" + MP.t("v ống kim loại", "v metal") + "</small><b>" + chu(sK.v, 3) + " m/s</b></div>" +
+      "<div><small>" + MP.t("v ống nhựa", "v plastic") + "</small><b>" + chu(sN.y >= L - 0.012 ? 0 : sN.v, 2) + " m/s</b></div>" +
+      "<div><small>" + MP.t("v ống kim loại", "v metal") + "</small><b>" + chu(sK.y >= L - 0.012 ? 0 : sK.v, 3) + " m/s</b></div>" +
       "<div><small>" + MP.t("v giới hạn (lí thuyết)", "terminal v (theory)") + "</small><b>" + chu(vt, 3) + " m/s</b></div>";
   }
   function vong(now) {
