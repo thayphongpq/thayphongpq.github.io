@@ -27,16 +27,36 @@
   function ve(y, v) {
     const c = ctx, a = mt(), b = vl(), R = r(), rv = Math.max(6, R * 1000 * 1.6), by = Y0 + y * PX;
     MP.nen(c, 640, 340, 330);
-    // ống
-    c.fillStyle = a.mau; c.fillRect(TX - 34, Y0 - 10, 68, CAO * PX + 20);
-    c.strokeStyle = "rgba(23,40,59,.55)"; c.lineWidth = 2; c.beginPath(); c.moveTo(TX - 34, Y0 - 18); c.lineTo(TX - 34, Y0 + CAO * PX + 10); c.lineTo(TX + 34, Y0 + CAO * PX + 10); c.lineTo(TX + 34, Y0 - 18); c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "rgba(255,255,255,.5)"; c.fillRect(TX - 28, Y0 - 6, 5, CAO * PX + 12);
+    // giá đỡ: đế, cọc thép, hai kẹp giữ ống
+    const DAY = Y0 + CAO * PX + 10;
+    MP.kimLoai(c, TX - 150, 318, 90, 12, true); MP.kimLoai(c, TX - 115, 24, 9, 296, false);
+    [Y0 + 0.22 * PX, Y0 + 0.78 * PX].forEach(function (yk) {
+      MP.kimLoai(c, TX - 112, yk - 4, 76, 8, true);
+      c.fillStyle = "#3a4652"; c.beginPath(); c.roundRect(TX - 40, yk - 9, 10, 18, 2); c.fill();
+      c.beginPath(); c.roundRect(TX - 119, yk - 8, 16, 16, 3); c.fill();
+    });
+    // đế ống
+    const gd = c.createLinearGradient(0, DAY, 0, 330); gd.addColorStop(0, "#5c6873"); gd.addColorStop(1, "#2f3a44");
+    c.fillStyle = gd; c.beginPath(); c.roundRect(TX - 54, DAY, 108, 330 - DAY, 3); c.fill();
+    // chất lưu và thành ống thuỷ tinh
+    c.fillStyle = a.mau; c.fillRect(TX - 32, Y0 - 10, 64, CAO * PX + 20);
+    const gk = c.createLinearGradient(TX - 34, 0, TX + 34, 0);
+    gk.addColorStop(0, "rgba(255,255,255,.55)"); gk.addColorStop(0.12, "rgba(255,255,255,.12)"); gk.addColorStop(0.8, "rgba(255,255,255,0)"); gk.addColorStop(1, "rgba(120,140,160,.25)");
+    c.fillStyle = gk; c.fillRect(TX - 34, Y0 - 22, 68, CAO * PX + 32);
+    c.strokeStyle = "rgba(23,40,59,.55)"; c.lineWidth = 2; c.beginPath(); c.moveTo(TX - 34, Y0 - 22); c.lineTo(TX - 34, DAY); c.lineTo(TX + 34, DAY); c.lineTo(TX + 34, Y0 - 22); c.stroke(); c.lineWidth = 1;
+    c.strokeStyle = "rgba(23,40,59,.35)"; c.beginPath(); c.ellipse(TX, Y0 - 22, 34, 4, 0, 0, 2 * Math.PI); c.stroke();
+    // mặt thoáng chất lưu
+    if (a.ten[1] !== "air") { c.strokeStyle = "rgba(23,40,59,.35)"; c.beginPath(); c.ellipse(TX, Y0 - 10, 32, 3.5, 0, 0, 2 * Math.PI); c.stroke(); }
+    c.fillStyle = "rgba(255,255,255,.55)"; c.fillRect(TX - 27, Y0 - 6, 4, CAO * PX + 12);
     // thước
     c.fillStyle = "rgba(23,40,59,.65)"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
     for (let i = 0; i <= 10; i++) { const yy = Y0 + i * 0.1 * PX; c.fillRect(TX - 46, yy, i % 5 ? 6 : 10, 1); if (i % 5 === 0) c.fillText(f(i / 10, 1) + " m", TX - 50, yy + 4); }
-    // hai vạch đo
+    // hai vạch đo: vòng dây chun quấn quanh ống tại A và B
     [[M1, "A"], [M2, "B"]].forEach(function (g) {
-      const yy = Y0 + g[0] * PX; c.strokeStyle = "#c8441b"; c.setLineDash([5, 4]); c.beginPath(); c.moveTo(TX - 40, yy); c.lineTo(TX + 52, yy); c.stroke(); c.setLineDash([]);
+      const yy = Y0 + g[0] * PX;
+      c.strokeStyle = "#b8321e"; c.lineWidth = 3; c.beginPath(); c.ellipse(TX, yy, 35, 4, 0, 0, Math.PI); c.stroke();
+      c.lineWidth = 1.5; c.globalAlpha = 0.5; c.beginPath(); c.ellipse(TX, yy, 35, 4, 0, Math.PI, 2 * Math.PI); c.stroke(); c.globalAlpha = 1; c.lineWidth = 1;
+      c.strokeStyle = "#c8441b"; c.setLineDash([3, 3]); c.beginPath(); c.moveTo(TX + 36, yy); c.lineTo(TX + 52, yy); c.stroke(); c.setLineDash([]);
       c.fillStyle = "#c8441b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(g[1] + " (" + f(g[0], 2) + " m)", TX + 56, yy + 4);
     });
     // nhãn chất lưu
@@ -54,7 +74,9 @@
     const l = luc(v, R, a, b), x0 = 400; c.textAlign = "left";
     [[MP.t("Trọng lực", "Weight"), "P", l.P, "#2a5d8f"], [MP.t("Lực đẩy Ác-si-mét", "Upthrust"), "F_A", l.FA, "#0b7a75"], [MP.t("Lực cản", "Drag"), "F_c", l.Fc, "#8a3fb0"]].forEach(function (d, i) {
       const yy = 70 + i * 52; c.fillStyle = d[3]; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillText(d[0], x0, yy);
-      c.fillStyle = "#17283b"; c.font = "italic 15px 'Cambria Math', Cambria, serif"; c.fillText(d[1].replace("_", "") + " = " + f(d[2] * 1000, 2) + " mN", x0, yy + 20);
+      const ps = d[1].split("_"); c.fillStyle = "#17283b"; c.font = "italic 15px 'Cambria Math', Cambria, serif"; c.fillText(ps[0], x0, yy + 20);
+      let xx = x0 + c.measureText(ps[0]).width; if (ps[1]) { c.font = "italic 11px 'Cambria Math', Cambria, serif"; c.fillText(ps[1], xx, yy + 24); xx += c.measureText(ps[1]).width; }
+      c.font = "15px 'Cambria Math', Cambria, serif"; c.fillText(" = " + f(d[2] * 1000, 2) + " mN", xx, yy + 20);
     });
   }
   function muiTen(c, x, y, dx, dy, mau, nhan, ben) {
