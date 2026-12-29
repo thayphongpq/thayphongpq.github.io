@@ -22,8 +22,20 @@
     for (let i = 1; i <= 3; i++) { c.beginPath(); c.arc(X0 - 6, Y0 + H / 2, 6 + i * 6 + 4 * Math.sin(tau * 12), -0.9, 0.9); c.stroke(); }
     c.lineWidth = 1;
     // ống
-    MP.bong(c, .35); c.fillStyle = "rgba(220,235,248,.9)"; c.fillRect(X0, Y0, W, H); MP.bong(c, 0);
-    c.strokeStyle = "#5b6b7a"; c.lineWidth = 3; c.beginPath(); c.moveTo(X0, Y0); c.lineTo(X0 + W, Y0); c.moveTo(X0, Y0 + H); c.lineTo(X0 + W, Y0 + H); c.stroke(); c.lineWidth = 1;
+    // ống thuỷ tinh: nền trong, viền dày, vệt sáng phía trên
+    MP.bong(c, .35); const gt = c.createLinearGradient(0, Y0, 0, Y0 + H);
+    gt.addColorStop(0, "rgba(190,215,235,.95)"); gt.addColorStop(.18, "rgba(245,250,255,.95)"); gt.addColorStop(.55, "rgba(222,236,248,.9)"); gt.addColorStop(1, "rgba(170,196,220,.95)");
+    c.fillStyle = gt; c.fillRect(X0, Y0, W, H); MP.bong(c, 0);
+    c.fillStyle = "rgba(255,255,255,.8)"; c.fillRect(X0 + 6, Y0 + 5, W - 12, 3);
+    c.strokeStyle = "#7f97ad"; c.lineWidth = 3; c.beginPath(); c.moveTo(X0, Y0); c.lineTo(X0 + W, Y0); c.moveTo(X0, Y0 + H); c.lineTo(X0 + W, Y0 + H); c.stroke(); c.lineWidth = 1;
+    c.strokeStyle = "#7f97ad"; c.lineWidth = 2; c.beginPath(); c.ellipse(X0, Y0 + H / 2, 5, H / 2, 0, 0, 7); c.stroke(); c.lineWidth = 1;
+    // máy phát tần số, dây nối lên loa
+    c.strokeStyle = "#1f2a35"; c.lineWidth = 2.5; c.beginPath(); c.moveTo(60, 200); c.bezierCurveTo(40, 170, 50, Y0 + H, 70, Y0 + H - 12); c.stroke(); c.lineWidth = 1;
+    MP.bong(c); c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(10, 196, 92, 58, 6); c.fill(); MP.bong(c, 0);
+    c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(18, 204, 76, 24, 3); c.fill();
+    c.fillStyle = "#9fe8a8"; c.font = "600 14px 'Courier New', monospace"; c.textAlign = "right"; c.fillText(tanSo() + " Hz", 90, 221);
+    c.fillStyle = "#cfd8e2"; c.font = "600 9px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.ngu() === "en" ? "Signal generator" : "Máy phát tần số", 56, 244);
+    c.fillStyle = "#c3ccd5"; c.beginPath(); c.arc(86, 240, 4, 0, 7); c.fill(); c.textAlign = "left";
     // sóng dừng: biên độ dao động của phần tử khí, nút ở pit-tông, bụng gần miệng ống
     const xP = X0 + lv * px, k = 2 * Math.PI / lam, dao = Math.cos(tau * 9);
     c.fillStyle = "rgba(42,93,143,.18)"; c.beginPath();
@@ -36,6 +48,7 @@
     // pit-tông và cán
     MP.kimLoai(c, xP, Y0 + 2, 10, H - 4, false); MP.kimLoai(c, xP + 10, Y0 + H / 2 - 4, X0 + W + 30 - xP, 8, true);
     // thước chia cm
+    c.fillStyle = "#f4f0e2"; c.fillRect(X0 - 4, Y0 + H + 3, W + 8, 28); c.strokeStyle = "#b9ad86"; c.strokeRect(X0 - 4 + .5, Y0 + H + 3.5, W + 8, 28);
     c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     for (let v = 0; v <= LMAX; v += 1) { const x = X0 + v * px, dai = v % 10 === 0 ? 10 : v % 5 === 0 ? 7 : 4; c.fillRect(x, Y0 + H + 4, 1, dai); if (v % 10 === 0) c.fillText(v, x, Y0 + H + 26); }
     c.textAlign = "left"; c.fillText("cm", X0 + W + 8, Y0 + H + 26);
