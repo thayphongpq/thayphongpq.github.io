@@ -24,7 +24,7 @@
     MP.bong(c, .6); const gm = c.createLinearGradient(0, 50, 0, 92); gm.addColorStop(0, "#5a6b7e"); gm.addColorStop(.4, "#9fb0c2"); gm.addColorStop(1, "#33414f");
     c.fillStyle = gm; c.beginPath(); c.roundRect(232, 50, 62, 42, 6); c.fill(); MP.bong(c, 0);
     c.fillStyle = "rgba(20,30,40,.35)"; for (let i = 0; i < 6; i++) c.fillRect(240 + i * 8, 52, 2, 38);
-    c.fillStyle = "#cfd8e2"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Động cơ", "Motor"), 263, 104);
+    c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Động cơ", "Motor"), 263, 106);
     c.fillStyle = "#c8441b"; c.beginPath(); c.arc(232, 62, 3.5, 0, 7); c.fill(); c.fillStyle = "#1f2a35"; c.beginPath(); c.arc(232, 80, 3.5, 0, 7); c.fill();
     const tx = 307, ty = 71, goc = s.y / 0.012;
     c.fillStyle = "#b07a3c"; c.beginPath(); c.arc(tx, ty, 11, 0, 7); c.fill(); c.strokeStyle = "#5d3b17"; c.lineWidth = 2;
@@ -37,9 +37,9 @@
     c.strokeStyle = "#3b434c"; c.lineWidth = 2; c.beginPath(); c.moveTo(tx, ty - 11); c.lineTo(450, 38); c.moveTo(464, 52); c.lineTo(464, yv - 34); c.stroke(); c.lineWidth = 1;
     // nguồn điện và mạch: nguồn – ampe kế – động cơ (nối tiếp), vôn kế mắc song song hai đầu động cơ
     MP.bong(c, .5); c.fillStyle = "#3f5d7a"; c.beginPath(); c.roundRect(30, 250, 130, 52, 8); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#e7eef5"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Nguồn 6 V", "6 V supply"), 95, 270);
+    c.fillStyle = "#e7eef5"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Nguồn 6 V", "6 V supply"), 95, 268);
     c.fillStyle = "#c8441b"; c.beginPath(); c.arc(70, 288, 5, 0, 7); c.fill(); c.fillStyle = "#1f2a35"; c.beginPath(); c.arc(120, 288, 5, 0, 7); c.fill();
-    c.fillStyle = "#e7eef5"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.fillText("+", 70, 284 - 8); c.fillText("−", 120, 284 - 8);
+    c.fillStyle = "#e7eef5"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.fillText("+", 58, 292); c.fillText("−", 134, 292);
     c.lineWidth = 2;
     c.strokeStyle = "#c8441b"; c.beginPath(); c.moveTo(70, 288); c.bezierCurveTo(0, 270, 0, 140, 30, 128); c.stroke();
     c.beginPath(); c.moveTo(160, 128); c.bezierCurveTo(200, 128, 200, 62, 232, 62); c.stroke();
