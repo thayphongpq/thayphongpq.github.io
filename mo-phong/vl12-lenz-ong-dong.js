@@ -82,7 +82,7 @@
     // nam châm (vẽ phóng to cho dễ nhìn), dòng điện xoáy và lực
     const pN = TOP + yN * PX, pK = TOP + yK * PX;
     namCham(c, X_NHUA, pN); namCham(c, X_KL, pK);
-    if (chay && sK.v > 1e-4 && yK < L) {
+    if (chay && sK.v > 1e-4 && yK < L - 0.013) {
       const a = Math.min(1, sK.v / vt) * .95; vongDong(c, X_KL, pK + 20, 1, a); vongDong(c, X_KL, pK - 20, -1, a);
       c.fillStyle = "rgba(200,100,10," + a + ")"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("dòng điện cảm ứng", "induced current"), X_KL - 26, pK - 26);
     }
