@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Định luật Lenz – nam châm rơi trong ống đồng | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng định luật Lenz: thả hai nam châm cùng lúc trong ống nhựa và ống đồng (hoặc nhôm), thấy dòng điện cảm ứng trong ống kim loại sinh lực cản làm nam châm rơi chậm với tốc độ giới hạn; đo thời gian bằng cổng quang (Vật lí 12, Bài 16). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Định luật Lenz – nam châm rơi trong ống đồng</span><span class="en">Lenz's law – a magnet falling through a copper tube</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 16: Từ thông. Hiện tượng cảm ứng điện từ (định luật Lenz, dòng điện Foucault)</span><span class="en dong">Physics 12 – Lesson 16: Magnetic flux and electromagnetic induction (Lenz's law, eddy currents)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="460" aria-label="Hai ống thẳng đứng trên giá: ống nhựa và ống đồng, mỗi ống có hai cổng quang nối đồng hồ; nam châm rơi, vòng dòng điện cảm ứng quanh ống đồng và mũi tên lực"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong"><label for="vl"><span class="vi">Ống kim loại</span><span class="en">Metal tube</span></label></div>
+        <select id="vl">
+          <option value="dong">Đồng · copper</option>
+          <option value="nhom">Nhôm · aluminium</option>
+        </select>
+        <div class="dk-dong">
+          <label for="w"><span><span class="vi">Bề dày thành ống</span><span class="en">Wall thickness</span>, w</span><output id="w-ra">1,5 mm</output></label>
+          <input type="range" id="w" min="0.5" max="3" step="0.5" value="1.5">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="1" selected>1×</option><option value="4">4×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả hai nam châm</span><span class="en">Drop both magnets</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Ống</span><span class="en">Tube</span></th><th>w (mm)</th><th>Δt <span class="vi">nhựa</span><span class="en">plastic</span> (s)</th><th>Δt <span class="vi">kim loại</span><span class="en">metal</span> (s)</th><th>v = 0,80/Δt (m/s)</th><th>v<sub>gh</sub> (m/s)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích bằng định luật Lenz vì sao nam châm rơi rất chậm trong ống kim loại không nhiễm từ; đo thời gian rơi qua 80 cm, tính tốc độ và so sánh với ống nhựa.</span><span class="en dong">Use Lenz's law to explain why a magnet falls very slowly through a non-magnetic metal tube; time the fall over 80 cm, work out the speed and compare it with a plastic tube.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn ống đồng dày 1,5 mm, bấm Thả hai nam châm. Ghi Δt của hai đồng hồ (cổng quang ở vạch 10 cm và 90 cm).</span><span class="en dong">Choose the 1.5 mm copper tube and press Drop both magnets. Note Δt on both timers (light gates at the 10 cm and 90 cm marks).</span></li>
+          <li><span class="vi">Tính tốc độ trung bình v = 0,80/Δt trong ống đồng. Quan sát: nam châm gần như rơi đều ngay từ đầu.</span><span class="en dong">Work out the average speed v = 0.80/Δt in the copper tube. Notice that the magnet falls at an almost steady speed straight away.</span></li>
+          <li><span class="vi">Đổi bề dày thành ống và đổi sang ống nhôm, đo lại. Nhận xét.</span><span class="en dong">Change the wall thickness and switch to aluminium, then measure again. What do you notice?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Đồng không bị nam châm hút. Vậy lực nào làm nam châm rơi chậm? Lực đó có chiều thế nào?</span><span class="en dong">Copper is not attracted by a magnet. So what force slows the magnet down, and which way does it act?</span></li>
+          <li><span class="vi">Vì sao dòng điện cảm ứng ở phía trên và phía dưới nam châm chạy ngược chiều nhau?</span><span class="en dong">Why do the induced currents above and below the magnet flow in opposite directions?</span></li>
+          <li><span class="vi">Khi nam châm rơi đều, năng lượng của nó chuyển thành dạng nào? Vì sao ống nhôm cho tốc độ lớn hơn ống đồng cùng bề dày?</span><span class="en dong">When the magnet falls at a steady speed, what does its energy turn into? Why is the speed higher in an aluminium tube of the same thickness?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Nam châm NdFeB hình trụ 12 mm × 12 mm (B<sub>r</sub> = 1,2 T, khoảng 10 g), ống dài 1 m, đường kính trong 15 mm; độ dẫn điện: đồng σ = 5,96·10⁷ S/m, nhôm 3,77·10⁷ S/m. Lực cản của dòng điện cảm ứng tính gần đúng F = k·v với k = 45μ₀²m²σw/(1024R⁴) (coi nam châm là lưỡng cực, thành ống mỏng), nên tốc độ giới hạn v = mg/k; ống thật có thể cho số hơi khác. Nam châm được vẽ phóng to cho dễ nhìn.</span><span class="en dong">Simulation written for Góc Lý - Tin. A 12 mm × 12 mm cylindrical NdFeB magnet (B<sub>r</sub> = 1.2 T, about 10 g); the tube is 1 m long with a 15 mm bore; conductivity: copper σ = 5.96 × 10⁷ S/m, aluminium 3.77 × 10⁷ S/m. The drag from the induced currents uses the approximation F = k·v with k = 45μ₀²m²σw/(1024R⁴) (the magnet treated as a dipole, thin tube wall), so the terminal speed is v = mg/k; a real tube may give slightly different numbers. The magnet is drawn larger than life so it is easy to see.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl12-lenz-ong-dong.js?v=1"></script>
+</body>
+</html>
