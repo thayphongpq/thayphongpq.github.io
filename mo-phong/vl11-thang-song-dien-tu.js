@@ -45,24 +45,53 @@
     tau += d;
     const c = ctx, l = lam(), X0 = 30, W = 580, Y = 214, H = 30;
     MP.nen(c, 640, 340);
-    // sóng điện từ: E (đỏ) dọc, B (xanh) vẽ nghiêng như vuông góc với trang
-    const nm = l * 1e9, mauE = nm >= 380 && nm <= 760 ? mauAnhSang(nm) : "#c8441b";
-    c.save(); c.translate(0, 0);
-    c.strokeStyle = "#17283b"; c.lineWidth = 1; c.beginPath(); c.moveTo(40, 100); c.lineTo(600, 100); c.stroke();
-    c.lineWidth = 2.5; c.strokeStyle = mauE; c.beginPath();
-    for (let x = 0; x <= 560; x += 2) { const y = 60 * Math.sin(2 * Math.PI * (x / 140 - tau * 0.6)); if (x === 0) c.moveTo(40 + x, 100 - y); else c.lineTo(40 + x, 100 - y); }
+    // sóng điện từ vẽ phối cảnh: x là phương truyền, E dọc theo trục thẳng đứng, B dọc theo trục hướng ra phía người xem (vẽ xiên xuống trái).
+    // E × B cùng chiều truyền sóng; E và B dao động cùng pha.
+    const nm = l * 1e9, mauE = nm >= 380 && nm <= 760 ? mauAnhSang(nm) : "#c8441b", mauB = "#2a5d8f";
+    const OX = 70, OY = 100, DAI = 520, BIEN = 50, ZX = -0.5, ZY = 0.42, pha = tau * 0.6;
+    const yS = function (x) { return BIEN * Math.sin(2 * Math.PI * (x / 140 - pha)); };
+    // trục z (B) và trục E ở gốc
+    c.strokeStyle = "#8995a2"; c.lineWidth = 1; c.setLineDash([4, 3]);
+    c.beginPath(); c.moveTo(OX - ZX * 62, OY - ZY * 62); c.lineTo(OX + ZX * 62, OY + ZY * 62); c.stroke();
+    c.beginPath(); c.moveTo(OX, OY + 62); c.lineTo(OX, OY - 62); c.stroke(); c.setLineDash([]);
+    // các vectơ B (que xiên) và vùng tô
+    c.lineWidth = 1; c.strokeStyle = mauB; c.globalAlpha = 0.35;
+    for (let x = 0; x <= DAI; x += 10) { const z = yS(x); c.beginPath(); c.moveTo(OX + x, OY); c.lineTo(OX + x + ZX * z, OY + ZY * z); c.stroke(); }
+    c.globalAlpha = 1; c.lineWidth = 2.5; c.beginPath();
+    for (let x = 0; x <= DAI; x += 2) { const z = yS(x); if (x === 0) c.moveTo(OX + x + ZX * z, OY + ZY * z); else c.lineTo(OX + x + ZX * z, OY + ZY * z); }
     c.stroke();
-    c.strokeStyle = "#2a5d8f"; c.beginPath();
-    for (let x = 0; x <= 560; x += 2) { const y = 60 * Math.sin(2 * Math.PI * (x / 140 - tau * 0.6)); const X = 40 + x + 0.45 * y, Yb = 100 + 0.3 * y; if (x === 0) c.moveTo(X, Yb); else c.lineTo(X, Yb); }
+    // trục truyền sóng
+    c.strokeStyle = "#17283b"; c.fillStyle = "#17283b"; c.lineWidth = 1.5;
+    c.beginPath(); c.moveTo(OX, OY); c.lineTo(OX + DAI + 30, OY); c.stroke();
+    c.beginPath(); c.moveTo(OX + DAI + 38, OY); c.lineTo(OX + DAI + 28, OY - 5); c.lineTo(OX + DAI + 28, OY + 5); c.fill();
+    // các vectơ E (que dọc) và đường E
+    c.lineWidth = 1; c.strokeStyle = mauE; c.globalAlpha = 0.45;
+    for (let x = 0; x <= DAI; x += 10) { c.beginPath(); c.moveTo(OX + x, OY); c.lineTo(OX + x, OY - yS(x)); c.stroke(); }
+    c.globalAlpha = 1; c.lineWidth = 2.5; c.beginPath();
+    for (let x = 0; x <= DAI; x += 2) { if (x === 0) c.moveTo(OX + x, OY - yS(x)); else c.lineTo(OX + x, OY - yS(x)); }
     c.stroke(); c.lineWidth = 1;
-    // đánh dấu một bước sóng
-    c.strokeStyle = "#17283b"; c.beginPath(); c.moveTo(40 + 140 * ((tau * 0.6) % 1) + 35, 172); c.lineTo(40 + 140 * ((tau * 0.6) % 1) + 175, 172); c.stroke();
-    c.fillStyle = "#17283b"; c.font = "italic 700 14px Cambria, serif"; c.textAlign = "center"; c.fillText("λ = " + khoaHoc(l) + " m", 40 + 140 * ((tau * 0.6) % 1) + 105, 166);
-    c.restore();
-    c.textAlign = "left"; c.font = "600 12px 'Be Vietnam Pro', Arial";
-    c.fillStyle = mauE; c.fillText("E", 22, 46); c.fillStyle = "#2a5d8f"; c.fillText("B", 610, 130);
-    c.fillStyle = "#8995a2"; c.font = "11px 'Be Vietnam Pro', Arial";
-    c.fillText(MP.t("Hình sóng vẽ phóng to, không theo tỉ lệ. E và B vuông góc với nhau và với phương truyền.", "The wave is drawn enlarged, not to scale. E and B are at right angles to each other and to the direction of travel."), 22, 20, 600);
+    // nhãn trục
+    c.font = "italic 700 15px Cambria, serif"; c.textAlign = "center";
+    c.fillStyle = mauE; c.fillText("E", OX - 12, OY - 54);
+    c.fillStyle = mauB; c.fillText("B", OX + ZX * 70 - 8, OY + ZY * 70 + 6);
+    c.fillStyle = "#17283b"; c.fillText("x", OX + DAI + 40, OY - 9);
+    c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
+    c.fillText(MP.t("phương truyền, v = c", "direction of travel, v = c"), OX + DAI + 30, OY + 18);
+    // đánh dấu một bước sóng giữa hai đỉnh liên tiếp của E
+    let x1 = 140 * (0.25 + ((pha % 1) + 1) % 1); if (x1 < 40) x1 += 140; if (x1 > DAI - 150) x1 -= 140;
+    const yv = OY + BIEN + 20;
+    c.strokeStyle = "#17283b"; c.setLineDash([3, 3]);
+    c.beginPath(); c.moveTo(OX + x1, OY - BIEN); c.lineTo(OX + x1, yv + 4); c.moveTo(OX + x1 + 140, OY - BIEN); c.lineTo(OX + x1 + 140, yv + 4); c.stroke(); c.setLineDash([]);
+    c.beginPath(); c.moveTo(OX + x1, yv); c.lineTo(OX + x1 + 140, yv); c.stroke();
+    c.fillStyle = "#17283b";
+    [[OX + x1, 1], [OX + x1 + 140, -1]].forEach(function (q) { c.beginPath(); c.moveTo(q[0], yv); c.lineTo(q[0] + 7 * q[1], yv - 4); c.lineTo(q[0] + 7 * q[1], yv + 4); c.fill(); });
+    c.font = "italic 700 14px Cambria, serif"; c.textAlign = "center";
+    c.fillStyle = "rgba(255,255,255,0.85)"; c.fillRect(OX + x1 + 70 - 62, yv + 4, 124, 16);
+    c.fillStyle = "#17283b"; c.fillText("λ = " + khoaHoc(l) + " m", OX + x1 + 70, yv + 17);
+    // ghi chú
+    c.textAlign = "left"; c.fillStyle = "#6f7c8a"; c.font = "11px 'Be Vietnam Pro', Arial";
+    const gcVi = "Hình phóng to, không theo tỉ lệ. E ⊥ B ⊥ phương truyền; E, B dao động cùng pha.", gcEn = "Enlarged, not to scale. E ⊥ B ⊥ direction of travel; E and B oscillate in phase.";
+    if (MP.ngu() === "song") { c.fillText(gcVi, 16, 16); c.fillText(gcEn, 16, 29); } else c.fillText(MP.t(gcVi, gcEn), 16, 16);
     // thang sóng điện từ theo thang lôgarit
     const X = function (lg) { return X0 + (lg - LOG_MIN) / (LOG_MAX - LOG_MIN) * W; };
     MIEN.forEach(function (m, i) {
