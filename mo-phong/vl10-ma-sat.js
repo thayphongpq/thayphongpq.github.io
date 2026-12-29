@@ -20,7 +20,7 @@
     c.restore();
     // góc α ở chân
     c.strokeStyle = "#17283b"; c.beginPath(); c.arc(BX + 6, BY, 46, Math.PI, Math.PI + a); c.stroke();
-    c.fillStyle = "#fff"; c.font = "italic 600 15px 'Cambria Math', Cambria, serif"; c.textAlign = "right"; c.fillText("α = " + $("goc").value + "°", BX - 14, 322); c.textAlign = "center";
+    c.fillStyle = "#fff"; c.font = "italic 600 15px 'Cambria Math', Cambria, serif"; c.textAlign = "right"; c.fillText("α = " + $("goc").value + "°", BX - 50, 322); c.textAlign = "center";
     // cổng quang
     const g = P(0.05 + s(), 0);
     c.save(); c.translate(g[0], g[1]); c.rotate(a); c.fillStyle = "#22364d"; c.beginPath(); c.roundRect(-7, -80, 14, 80, 4); c.fill();
@@ -33,7 +33,7 @@
     MP.bong(c, .6); c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(BXd, BYd, BWd, BHd, 6); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(BXd + 10, BYd + 9, BWd - 20, 26, 3); c.fill();
     c.fillStyle = "#9fe8a8"; c.font = "700 17px 'Courier New', monospace"; c.textAlign = "right"; c.fillText($("dongho").textContent, BXd + BWd - 18, BYd + 28);
-    c.fillStyle = "#cfe0ee"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Đồng hồ đo thời gian", "Digital timer"), BXd + BWd / 2, BYd + 50);
+    c.fillStyle = "#cfe0ee"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText((MP.ngu() === "en" ? "Digital timer" : MP.ngu() === "vi" ? "Đồng hồ đo thời gian" : "Đồng hồ · Timer"), BXd + BWd / 2, BYd + 50);
     // khối gỗ (mép trước ở d = u + DAI)
     const d = u == null ? 0.05 - DAI : u;
     c.save(); const q = P(d, 0); c.translate(q[0], q[1]); c.rotate(a);
