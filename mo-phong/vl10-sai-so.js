@@ -3,7 +3,7 @@
   "use strict";
   const C = window.CoHoc10, $ = function (id) { return document.getElementById(id); };
   const G = 9.78, S0 = 0.05, R = 0.012, PX = 300, X = 200, Y0 = 46, CHAM = 4;
-  const cv = $("cv"), du = []; let ctx = MP.ve(cv, 640, 340), chay = null;
+  const cv = $("cv"), du = []; let ctx = MP.ve(cv, 640, 340), chay = null, soHien = 0;
   const h = function () { return +$("h").value; }, dc = function () { return $("dung-cu").value; };
   const tLyThuyet = function (hh) { const vA = Math.sqrt(2 * G * S0); return (-vA + Math.sqrt(vA * vA + 2 * G * hh)) / G; };
   function yCua(s) { return Y0 + 16 + s * PX; }
@@ -22,30 +22,47 @@
       c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Cổng " + g[1], "Gate " + g[1]), X + 72, y + 5);
     });
     // thước đo AB
-    const yA = yCua(S0), yB = yCua(S0 + h()); c.strokeStyle = "#8a3fb0"; c.beginPath(); c.moveTo(X + 150, yA); c.lineTo(X + 150, yB); c.moveTo(X + 144, yA); c.lineTo(X + 156, yA); c.moveTo(X + 144, yB); c.lineTo(X + 156, yB); c.stroke();
-    c.fillStyle = "#8a3fb0"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.fillText("AB = " + MP.so(h(), 2) + " m", X + 160, (yA + yB) / 2 + 5);
+    const yA = yCua(S0), yB = yCua(S0 + h()); c.strokeStyle = "#8a3fb0"; c.beginPath(); c.moveTo(X + 200, yA); c.lineTo(X + 200, yB); c.moveTo(X + 194, yA); c.lineTo(X + 206, yA); c.moveTo(X + 194, yB); c.lineTo(X + 206, yB); c.stroke();
+    c.fillStyle = "#8a3fb0"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.fillText("AB = " + MP.so(h(), 2) + " m", X + 210, (yA + yB) / 2 + 5);
     // viên bi
-    const cy = Y0 + 16 + (sBi == null ? 0 : sBi) * PX + 4, r = R * PX * 0.9;
+    const cy = Y0 + 16 + (sBi == null ? 0 : sBi) * PX + 4, r = 6;
     const gr = c.createRadialGradient(X - r / 3, cy - r / 3, 1, X, cy, r); gr.addColorStop(0, "#fff"); gr.addColorStop(.35, "#c9d2db"); gr.addColorStop(1, "#4d5865");
     MP.bong(c, .8); c.fillStyle = gr; c.beginPath(); c.arc(X, cy, r, 0, 7); c.fill(); MP.bong(c, 0);
-    // dụng cụ đang dùng: tiếng Việt và tiếng Anh mỗi thứ một dòng để không tràn khung trên điện thoại
-    const so = dc() === "so", ngu = MP.ngu(), dong = [];
-    if (ngu !== "en") dong.push([so ? "Đồng hồ hiện số" : "Đồng hồ bấm tay", "600 14px", "#17283b"], ["Độ chia nhỏ nhất: " + (so ? "0,001 s" : "0,01 s"), "12px", "#4a5866"]);
-    if (ngu !== "vi") dong.push([so ? "Digital timer" : "Hand stopwatch", "600 14px", "#2a5d8f"], ["Smallest division: " + (so ? "0.001 s" : "0.01 s"), "12px", "#2a5d8f"]);
-    c.textAlign = "left"; dong.forEach(function (d, i) { c.font = d[1] + " 'Be Vietnam Pro', Arial"; c.fillStyle = d[2]; c.fillText(d[0], 360, 326 - (dong.length - 1 - i) * 19); });
+    // dụng cụ đo vẽ như thật: đồng hồ hiện số nối hai cổng quang, hoặc đồng hồ bấm tay
+    const so = dc() === "so", n = so ? 3 : 2, ox = 430, oy = 214, txt = MP.so(soHien, n) + " s", gt = MP.ngu() === "en" ? txt.replace(",", ".") : txt;
+    if (so) {
+      [yA, yB].forEach(function (y, k) { c.strokeStyle = "#1f2a35"; c.lineWidth = 2; c.beginPath(); c.moveTo(X + 64, y); c.bezierCurveTo(X + 110, y + 20, ox + 40 + k * 60, oy - 60, ox + 40 + k * 60, oy); c.stroke(); c.lineWidth = 1; });
+      MP.bong(c); c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(ox, oy, 190, 70, 7); c.fill(); MP.bong(c, 0);
+      c.fillStyle = "#e7eef5"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Đồng hồ hiện số", "Digital timer"), ox + 95, oy + 14);
+      c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(ox + 12, oy + 22, 166, 34, 4); c.fill();
+      c.fillStyle = "#9fe8a8"; c.font = "600 21px 'Courier New', monospace"; c.textAlign = "right"; c.fillText(gt, ox + 168, oy + 46);
+    } else {
+      const cx = ox + 95, cy = oy + 46;
+      c.fillStyle = "#3b434c"; c.fillRect(cx - 6, cy - 50, 12, 10); c.beginPath(); c.arc(cx, cy - 54, 6, 0, 7); c.fill();
+      MP.bong(c); const gg = c.createRadialGradient(cx - 10, cy - 10, 4, cx, cy, 44); gg.addColorStop(0, "#f2f5f8"); gg.addColorStop(1, "#8a95a1");
+      c.fillStyle = gg; c.beginPath(); c.arc(cx, cy, 42, 0, 7); c.fill(); MP.bong(c, 0);
+      c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(cx - 34, cy - 12, 68, 26, 4); c.fill();
+      c.fillStyle = "#9fe8a8"; c.font = "600 16px 'Courier New', monospace"; c.textAlign = "center"; c.fillText(gt, cx, cy + 7);
+      c.fillStyle = "#17283b"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Bấm tay", "Hand stopwatch"), cx, cy + 30);
+    }
+    c.fillStyle = "#4a5866"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+    c.fillText(MP.t("Độ chia nhỏ nhất", "Smallest division") + ": " + (so ? (MP.ngu() === "en" ? "0.001 s" : "0,001 s") : (MP.ngu() === "en" ? "0.01 s" : "0,01 s")), ox + 95, 318);
+    c.textAlign = "left";
   }
   function nhan() { $("h-ra").textContent = MP.so(h(), 2) + " m"; if (!chay) ve(null); }
-  $("h").addEventListener("input", nhan); $("dung-cu").addEventListener("change", function () { if (!chay) ve(null); });
+  $("h").addEventListener("input", nhan); $("dung-cu").addEventListener("change", function () { soHien = 0; if (!chay) ve(null); });
   function tha() {
     if (chay) return;
+    soHien = 0;
     const tt = tLyThuyet(h()), so = dc() === "so";
     const tDo = so ? Math.max(0.001, Math.round(MP.gauss(tt, 0.0006) * 1000) / 1000) : Math.max(0.01, Math.round(MP.gauss(tt + 0.02, 0.07) * 100) / 100);
     chay = { dc: dc(), h: h(), tDo: tDo, tt: tt, bd: performance.now() }; $("tha").disabled = true; requestAnimationFrame(khung);
   }
   function khung(now) {
     const d = chay, t = (now - d.bd) / 1000 / CHAM, s = G * t * t / 2, tA = Math.sqrt(2 * S0 / G), tB = tA + d.tt, n = d.dc === "so" ? 3 : 2;
+    soHien = t < tA ? 0 : t < tB ? t - tA : d.tDo;
     ve(Math.min(s, S0 + d.h + 0.08), t < tA ? null : t < tB ? 0 : 1);
-    $("dongho").textContent = MP.so(t < tA ? 0 : t < tB ? t - tA : d.tDo, n) + " s";
+    $("dongho").textContent = MP.so(soHien, n) + " s";
     if (s < S0 + d.h + 0.08) { requestAnimationFrame(khung); return; }
     du.push(d); chay = null; $("tha").disabled = false; ve(null); bang();
   }
