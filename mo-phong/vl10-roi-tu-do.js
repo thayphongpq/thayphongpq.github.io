@@ -56,7 +56,7 @@
     MP.bong(ctx, .6); ctx.fillStyle = "#2e4a66"; ctx.beginPath(); ctx.roundRect(BX, BY, BW, BH, 6); ctx.fill(); MP.bong(ctx, 0);
     ctx.fillStyle = "#16202b"; ctx.beginPath(); ctx.roundRect(BX + 12, BY + 12, BW - 24, 28, 3); ctx.fill();
     ctx.fillStyle = "#9fe8a8"; ctx.font = "700 18px 'Courier New', monospace"; ctx.textAlign = "right"; ctx.fillText(MP.so(tHien || 0, 3) + " s", BX + BW - 20, BY + 27);
-    ctx.fillStyle = "#cfe0ee"; ctx.font = "10px 'Be Vietnam Pro', Arial"; ctx.textAlign = "center"; ctx.fillText(MP.t("đồng hồ đo thời gian – chế độ E ↔ F", "timer – mode E ↔ F"), BX + BW / 2, BY + 56);
+    ctx.fillStyle = "#cfe0ee"; ctx.font = "10px 'Be Vietnam Pro', Arial"; ctx.textAlign = "center"; ctx.fillText(MP.t("Đồng hồ – E ↔ F", "Timer – E ↔ F"), BX + BW / 2, BY + 56);
     ctx.textAlign = "left";
     // mũi tên s
     ctx.strokeStyle = "#c8441b"; ctx.fillStyle = "#c8441b"; ctx.lineWidth = 1.5; const xs = xG + 120;
