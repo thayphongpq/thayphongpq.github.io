@@ -12,27 +12,37 @@
   function ve(d) {
     const c = ctx, s = so();
     MP.nen(c, 640, 300);
-    const yT = 260, yD = 40, yv = function (t) { return yT - (t - TMIN) / (TMAX - TMIN) * (yT - yD); };
+    const yT = 240, yD = 44, yv = function (t) { return yT - (t - TMIN) / (TMAX - TMIN) * (yT - yD); };
     const cot = [{ x: 90, ten: "°C", g: function (t) { return t; }, buoc: 100, dau: -200 }, { x: 230, ten: "K", g: function (t) { return t + 273.15; }, buoc: 100, dau: 0 }, { x: 370, ten: "°F", g: function (t) { return 1.8 * t + 32; }, buoc: 200, dau: -400 }];
     // mốc
     c.setLineDash([4, 4]); c.strokeStyle = "rgba(91,107,122,.45)"; c.lineWidth = 1;
     MOC.forEach(function (m) { const y = yv(m.t); c.beginPath(); c.moveTo(60, y); c.lineTo(420, y); c.stroke(); });
     c.setLineDash([]);
+    // vạch đang chọn (vẽ trước để ống nhiệt kế nằm đè lên)
+    c.strokeStyle = "#c8441b"; c.lineWidth = 2; c.beginPath(); c.moveTo(60, yv(s.t)); c.lineTo(400, yv(s.t)); c.stroke();
     cot.forEach(function (k) {
-      c.fillStyle = "#fff"; c.strokeStyle = "#17283b"; c.lineWidth = 2; c.fillRect(k.x - 12, yD - 4, 24, yT - yD + 8); c.strokeRect(k.x - 12, yD - 4, 24, yT - yD + 8);
-      const g = c.createLinearGradient(0, yT, 0, yD); g.addColorStop(0, "#2a5d8f"); g.addColorStop(0.45, "#e0a100"); g.addColorStop(1, "#c8441b");
-      c.fillStyle = g; c.fillRect(k.x - 6, yv(s.t), 12, yT - yv(s.t) + 2);
+      // ống thuỷ tinh có bầu, chất lỏng đỏ (rượu màu) dâng tới vạch nhiệt độ
+      const xL = k.x - 10, w = 20, yB = yT + 18;
+      const gk = c.createLinearGradient(xL, 0, xL + w, 0); gk.addColorStop(0, "rgba(255,255,255,.95)"); gk.addColorStop(0.5, "rgba(214,232,244,.9)"); gk.addColorStop(1, "rgba(255,255,255,.95)");
+      c.fillStyle = gk; c.strokeStyle = "#7d94a8"; c.lineWidth = 1.5;
+      c.beginPath(); c.moveTo(xL, yB - 8); c.lineTo(xL, yD); c.arc(k.x, yD, w / 2, Math.PI, 0); c.lineTo(xL + w, yB - 8); c.arc(k.x, yB, 13, -Math.PI / 2 + 0.85, -Math.PI / 2 - 0.85 + 2 * Math.PI, false); c.closePath(); c.fill(); c.stroke();
+      c.fillStyle = "rgba(255,255,255,.9)"; c.fillRect(k.x - 3, yD - 2, 6, yB - yD);
+      const yL = Math.max(yD, yv(s.t));
+      const gl = c.createLinearGradient(k.x - 3, 0, k.x + 3, 0); gl.addColorStop(0, "#9c1f12"); gl.addColorStop(0.5, "#e2452f"); gl.addColorStop(1, "#9c1f12");
+      c.fillStyle = gl; c.fillRect(k.x - 3, yL, 6, yB - yL);
+      const gb = c.createRadialGradient(k.x - 4, yB - 4, 1, k.x, yB, 10); gb.addColorStop(0, "#ff8a73"); gb.addColorStop(0.5, "#d8382a"); gb.addColorStop(1, "#8f1a10");
+      c.fillStyle = gb; c.beginPath(); c.arc(k.x, yB, 9.5, 0, 2 * Math.PI); c.fill();
+      c.strokeStyle = "rgba(255,255,255,.7)"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(xL + 4, yD + 2); c.lineTo(xL + 4, yB - 14); c.stroke();
       c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.textAlign = "right"; c.strokeStyle = "#17283b"; c.lineWidth = 1;
       for (let v = k.dau; ; v += k.buoc) {
         const t = k.ten === "°C" ? v : k.ten === "K" ? v - 273.15 : (v - 32) / 1.8;
         if (t > TMAX + 0.01) break; if (t < TMIN - 0.01) continue;
-        const y = yv(t); c.beginPath(); c.moveTo(k.x - 12, y); c.lineTo(k.x - 18, y); c.stroke(); c.fillText(f(v, 0), k.x - 20, y + 4);
+        const y = yv(t); c.beginPath(); c.moveTo(xL, y); c.lineTo(xL - 7, y); c.stroke(); c.fillText(f(v, 0), xL - 9, y + 4);
+        if (v + k.buoc / 2 <= (k.ten === "°C" ? TMAX : k.ten === "K" ? TMAX + 273.15 : 1.8 * TMAX + 32)) { const y2 = yv(t + (k.ten === "°F" ? k.buoc / 3.6 : k.buoc / 2)); c.beginPath(); c.moveTo(xL, y2); c.lineTo(xL - 4, y2); c.stroke(); }
       }
-      c.textAlign = "center"; c.fillStyle = "#17283b"; c.font = "700 15px 'Be Vietnam Pro', Arial"; c.fillText(k.ten, k.x, yD - 12);
-      c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#c8441b"; c.fillText(f(k.g(s.t), 2), k.x, yT + 24);
+      c.textAlign = "center"; c.fillStyle = "#17283b"; c.font = "700 15px 'Be Vietnam Pro', Arial"; c.fillText(k.ten, k.x, yD - 16);
+      c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#c8441b"; c.fillText(f(k.g(s.t), 2), k.x, yB + 30);
     });
-    // vạch đang chọn
-    c.strokeStyle = "#c8441b"; c.lineWidth = 2; c.beginPath(); c.moveTo(60, yv(s.t)); c.lineTo(400, yv(s.t)); c.stroke();
     // nhãn mốc
     c.textAlign = "left"; c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
     MOC.forEach(function (m) { c.fillText(MP.t(m.vi, m.en), 392, yv(m.t) + (m.t === 0 ? 12 : -3), 110); });
