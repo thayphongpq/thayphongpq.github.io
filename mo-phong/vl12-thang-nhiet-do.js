@@ -58,7 +58,7 @@
     c.fillStyle = "#17283b"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     c.fillText(MP.t("Phân tử", "Molecules"), bx + bw / 2, by - 10);
     c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
-    c.fillText(s.T < 0.01 ? MP.t("đứng yên (lí tưởng)", "at rest (ideal)") : MP.t("tốc độ ∝ √T", "speed ∝ √T"), bx + bw / 2, by + bh + 18);
+    c.fillText(s.T < 0.01 ? MP.t("đứng yên (lí tưởng)", "at rest (ideal)") : MP.t("tốc độ ∝ √T", "speed ∝ √T"), bx + bw / 2, by + bh + 34);
     $("so-lieu").innerHTML = "<div><small>t (Celsius)</small><b>" + f(s.t, 2) + " °C</b></div><div><small>T = t + 273,15</small><b>" + f(s.T, 2) + " K</b></div><div><small>t_F = 1,8t + 32</small><b>" + f(s.F, 2) + " °F</b></div>" +
       "<div><small>" + MP.t("1 độ C bằng", "1 Celsius degree equals") + "</small><b>1 K = 1,8 °F</b></div>";
     return s;
