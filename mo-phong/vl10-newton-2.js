@@ -3,7 +3,7 @@
   "use strict";
   const C = window.CoHoc10, $ = function (id) { return document.getElementById(id); };
   const G = 9.78, PX = 400, X0 = 100, YM = 100, H = 480, VUOT = 0.03, cv = $("cv"), dt = $("dt"), du = [];
-  let ctx = MP.ve(cv, 640, H), ctxDt = MP.ve(dt, 640, 280), chay = null;
+  let tHien = 0, ctx = MP.ve(cv, 640, H), ctxDt = MP.ve(dt, 640, 280), chay = null;
   const M = function () { return +$("M").value; }, m = function () { return +$("m").value; }, s = function () { return +$("s").value; };
   // x: quãng đường xe đã đi (m), tính từ mũi xe lúc thả (vạch 0 của thước). Quả nặng đi xuống đúng bằng x (dây không dãn).
   function ve(x) {
@@ -33,6 +33,15 @@
     c.fillStyle = "rgba(34,54,77,.82)"; c.beginPath(); c.roundRect(gx - 13, YM - 74, 26, 30, 4); c.fill();
     c.fillStyle = chan ? "#ffd84d" : "#ff5a4a"; MP.bong(c, chan ? 1.5 : .4); c.beginPath(); c.arc(gx, YM - 60, 3.5, 0, 7); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Cổng quang", "Light gate"), gx, YM - 86);
+    // đồng hồ đo thời gian hiện số dưới bàn, dây nối từ cổng quang
+    const ox = 150, oy = 300;
+    c.strokeStyle = "#1f2a35"; c.lineWidth = 2; c.beginPath(); c.moveTo(gx + 6, YM + 2); c.bezierCurveTo(gx + 20, banY + 60, ox + 200, oy - 60, ox + 180, oy); c.stroke(); c.lineWidth = 1;
+    MP.bong(c); c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(ox, oy, 210, 64, 7); c.fill(); MP.bong(c, 0);
+    c.fillStyle = "#e7eef5"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+    c.fillText(MP.ngu() === "en" ? "Digital timer (release → gate)" : "Đồng hồ đo thời gian (thả xe → cổng)", ox + 105, oy + 14);
+    c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(ox + 14, oy + 22, 182, 32, 4); c.fill();
+    c.fillStyle = "#9fe8a8"; c.font = "600 20px 'Courier New', monospace"; c.textAlign = "right";
+    const so = MP.so(tHien, 3) + " s"; c.fillText(MP.ngu() === "en" ? so.replace(",", ".") : so, ox + 186, oy + 46); c.textAlign = "center";
     // xe trượt: mũi xe (có tấm chắn sáng) tại vạch x
     const kx = X0 + x * PX, w = 84, l = kx - w, top = YM - 22;
     MP.bong(c); const th = c.createLinearGradient(0, top, 0, YM); th.addColorStop(0, "#3d7fc1"); th.addColorStop(1, "#1d4f80");
@@ -46,7 +55,7 @@
     c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("M = " + MP.so(M(), 2) + " kg", kx - 50, top - 10 - soGt * 5);
     // dây vắt qua ròng rọc, móc treo và các quả nặng 10 g có rãnh
     const moc = ry + 18 + x * PX, n = Math.round(m() / 0.01);
-    c.strokeStyle = "#3b434c"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(kx, YM - 11); c.lineTo(rx - 4, ry - 14 + 0.5); c.arc(rx, ry, 14, -Math.PI / 2, 0); c.lineTo(rx + 14, moc); c.stroke(); c.lineWidth = 1;
+    c.strokeStyle = "#3b434c"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(kx, ry - 14); c.lineTo(rx, ry - 14); c.arc(rx, ry, 14, -Math.PI / 2, 0); c.lineTo(rx + 14, moc); c.stroke(); c.lineWidth = 1;
     c.strokeStyle = "#5b6877"; c.lineWidth = 2; c.beginPath(); c.arc(rx + 14, moc + 4, 4, -Math.PI / 2, Math.PI / 2); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#5b6877"; c.fillRect(rx + 13, moc + 8, 2, 8 + n * 7);
     for (let i = 0; i < n; i++) {
@@ -70,9 +79,9 @@
   }
   function khung(now) {
     const d = chay, t = (now - d.bd) / 1000 * 0.6, x = Math.min(d.s + VUOT, d.a * t * t / 2);
-    ve(x); $("dongho").textContent = MP.so(Math.min(t, d.tDo), 3) + " s";
+    tHien = Math.min(t, d.tDo); ve(x); $("dongho").textContent = MP.so(tHien, 3) + " s";
     if (x < d.s + VUOT) { requestAnimationFrame(khung); return; }
-    $("dongho").textContent = MP.so(d.tDo, 3) + " s";
+    tHien = d.tDo; ve(x); $("dongho").textContent = MP.so(d.tDo, 3) + " s";
     du.push(d); chay = null; $("tha").disabled = false; bang(); setTimeout(function () { if (!chay) ve(0); }, 700);
   }
   function aDo(d) { return 2 * d.s / (d.tDo * d.tDo); }
