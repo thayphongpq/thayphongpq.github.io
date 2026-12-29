@@ -19,11 +19,11 @@
       const y = yCua(g[0]), sg = sang === i;
       MP.bong(c, .7); c.fillStyle = "#22364d"; c.beginPath(); c.roundRect(X - 64, y - 9, 30, 18, 3); c.fill(); c.beginPath(); c.roundRect(X + 34, y - 9, 30, 18, 3); c.fill(); MP.bong(c, 0);
       c.strokeStyle = sg ? "#ffbf2e" : "rgba(235,60,40,.85)"; c.lineWidth = sg ? 2.5 : 1.5; c.setLineDash([4, 3]); c.beginPath(); c.moveTo(X - 34, y); c.lineTo(X + 34, y); c.stroke(); c.setLineDash([]); c.lineWidth = 1;
-      c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Cổng " + g[1], "Gate " + g[1]), X + 72, y + 5);
+      c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("Cổng " + g[1], "Gate " + g[1]), X - 78, y + 5); c.textAlign = "left";
     });
     // thước đo AB
-    const yA = yCua(S0), yB = yCua(S0 + h()); c.strokeStyle = "#8a3fb0"; c.beginPath(); c.moveTo(X + 200, yA); c.lineTo(X + 200, yB); c.moveTo(X + 194, yA); c.lineTo(X + 206, yA); c.moveTo(X + 194, yB); c.lineTo(X + 206, yB); c.stroke();
-    c.fillStyle = "#8a3fb0"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.fillText("AB = " + MP.so(h(), 2) + " m", X + 210, (yA + yB) / 2 + 5);
+    const yA = yCua(S0), yB = yCua(S0 + h()); c.strokeStyle = "#8a3fb0"; c.beginPath(); c.moveTo(X + 110, yA); c.lineTo(X + 110, yB); c.moveTo(X + 104, yA); c.lineTo(X + 116, yA); c.moveTo(X + 104, yB); c.lineTo(X + 116, yB); c.stroke();
+    c.fillStyle = "#8a3fb0"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.textAlign = "right"; c.fillText("AB = " + MP.so(h(), 2) + " m", X + 104, (yA + yB) / 2 + 5); c.textAlign = "left";
     // viên bi
     const cy = Y0 + 16 + (sBi == null ? 0 : sBi) * PX + 4, r = 6;
     const gr = c.createRadialGradient(X - r / 3, cy - r / 3, 1, X, cy, r); gr.addColorStop(0, "#fff"); gr.addColorStop(.35, "#c9d2db"); gr.addColorStop(1, "#4d5865");
