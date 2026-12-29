@@ -16,22 +16,22 @@
     // lực kế lò xo: vỏ trong suốt, thang 0–10 N, kim chỉ ở đầu lò xo
     const F = docF(), y0 = 56, kN = 10, yKim = y0 + F * kN;
     c.fillStyle = "#3b434c"; c.fillRect(xO - 1.5, 28, 3, 10); c.strokeStyle = "#3b434c"; c.lineWidth = 2; c.beginPath(); c.arc(xO, 40, 4, 0, 7); c.stroke(); c.lineWidth = 1;
-    MP.bong(c, .5); c.fillStyle = "rgba(233,238,243,.95)"; c.beginPath(); c.roundRect(xO - 18, 44, 36, 128, 7); c.fill(); MP.bong(c, 0);
-    c.strokeStyle = "#8995a2"; c.strokeRect(xO - 18 + .5, 44.5, 36, 128);
-    c.fillStyle = "#17283b"; c.font = "8px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
-    for (let i = 0; i <= 20; i++) { const y = y0 + i * kN / 2; c.fillRect(xO + 8, y, i % 2 ? 4 : 8, 1); if (i % 2 === 0) c.fillText(String(i / 2), xO + 6, y + 3); }
-    c.strokeStyle = "#6b7682"; c.lineWidth = 1.6; c.beginPath(); c.moveTo(xO + 2, 48);
-    for (let i = 0; i <= 40; i++) c.lineTo(xO + 2 + Math.sin(i / 40 * 14 * Math.PI) * 5, 48 + i / 40 * (yKim - 48));
+    MP.bong(c, .5); c.fillStyle = "rgba(233,238,243,.95)"; c.beginPath(); c.roundRect(xO - 22, 44, 46, 128, 7); c.fill(); MP.bong(c, 0);
+    c.strokeStyle = "#8995a2"; c.strokeRect(xO - 22 + .5, 44.5, 46, 128);
+    c.fillStyle = "#17283b"; c.font = "8px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
+    for (let i = 0; i <= 20; i++) { const y = y0 + i * kN / 2; c.fillRect(xO + 2, y, i % 2 ? 4 : 8, 1); if (i % 2 === 0) c.fillText(String(i / 2), xO + 12, y + 3); }
+    c.strokeStyle = "#6b7682"; c.lineWidth = 1.6; c.beginPath(); c.moveTo(xO - 8, 48);
+    for (let i = 0; i <= 40; i++) c.lineTo(xO - 8 + Math.sin(i / 40 * 14 * Math.PI) * 5, 48 + i / 40 * (yKim - 48));
     c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#c8441b"; c.fillRect(xO - 4, yKim - 1, 18, 2.5);
-    c.strokeStyle = "#3b434c"; c.lineWidth = 2; c.beginPath(); c.moveTo(xO + 2, yKim); c.lineTo(xO + 2, 172); c.moveTo(xO, 172); c.lineTo(xO, yO - 9); c.stroke(); c.lineWidth = 1;
+    c.fillStyle = "#c8441b"; c.fillRect(xO - 14, yKim - 1, 22, 2.5);
+    c.strokeStyle = "#3b434c"; c.lineWidth = 2; c.beginPath(); c.moveTo(xO - 8, yKim); c.lineTo(xO - 8, 166); c.lineTo(xO, 172); c.lineTo(xO, yO - 9); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17283b"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText(MP.t("Lực kế", "Balance") + ": " + MP.so(F, 2) + " N", xO + 26, 80);
+    c.fillText(MP.t("Lực kế", "Balance") + ": " + MP.so(F, 2) + " N", xO + 30, 80);
     // lực kế kéo thước lên tại O: vectơ F vẽ cùng tỉ lệ với F₁, F₂
     c.strokeStyle = "#c8441b"; c.fillStyle = "#c8441b"; c.lineWidth = 3; const yF = yO - 8 - (v("n1") + v("n2")) * PQ * K;
-    c.beginPath(); c.moveTo(xO - 30, yO - 6); c.lineTo(xO - 30, yF + 8); c.stroke(); c.lineWidth = 1;
-    c.beginPath(); c.moveTo(xO - 30, yF); c.lineTo(xO - 36, yF + 10); c.lineTo(xO - 24, yF + 10); c.closePath(); c.fill();
-    c.font = "italic 700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText("F", xO - 38, yF + 14);
+    c.beginPath(); c.moveTo(xO - 34, yO - 6); c.lineTo(xO - 34, yF + 8); c.stroke(); c.lineWidth = 1;
+    c.beginPath(); c.moveTo(xO - 34, yF); c.lineTo(xO - 40, yF + 10); c.lineTo(xO - 28, yF + 10); c.closePath(); c.fill();
+    c.font = "italic 700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText("F", xO - 42, yF + 14);
     c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#17283b"; c.fillText("O", xO - 8, yO + 26);
     // thước quay quanh O
     c.save(); c.translate(xO, yO); c.rotate(goc);
