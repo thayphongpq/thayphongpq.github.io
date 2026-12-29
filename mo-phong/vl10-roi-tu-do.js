@@ -33,21 +33,33 @@
     ctx.strokeStyle = "rgba(255,210,120,.8)"; for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(xG - 14, 41 + i * 4.5); ctx.lineTo(xG + 14, 41 + i * 4.5); ctx.stroke(); }
     ctx.fillStyle = "#17283b"; ctx.textAlign = "left"; ctx.font = "12px 'Be Vietnam Pro', Arial";
     ctx.fillText(MP.t("Nam châm điện", "Electromagnet"), xG + 22, 46);
-    // cổng quang E và F
+    // cổng quang E và F: hộp chữ U ôm đường rơi, kẹp vào cọc giá, dây nối về đồng hồ đo thời gian
+    const BX = 446, BY = 300, BW = 170, BH = 66;
     function cong(y, ten, sang) {
-      MP.bong(ctx, .6); MP.kimLoai(ctx, xG + 30, y - 2, 60, 4, true);
-      ctx.fillStyle = "#22364d"; ctx.beginPath(); ctx.roundRect(xG - 32, y - 8, 14, 16, 3); ctx.roundRect(xG + 18, y - 8, 14, 16, 3); ctx.fill(); MP.bong(ctx, 0);
+      MP.bong(ctx, .6); MP.kimLoai(ctx, xG - 66, y - 3, 36, 6, true);
+      ctx.fillStyle = "#3a4652"; ctx.beginPath(); ctx.roundRect(xG - 72, y - 7, 10, 14, 2); ctx.fill();
+      ctx.fillStyle = "#1a2b3d"; ctx.beginPath(); ctx.roundRect(xG - 34, y + 4, 68, 7, 2); ctx.fill();
+      ctx.fillStyle = "#22364d"; ctx.beginPath(); ctx.roundRect(xG - 34, y - 9, 14, 20, 3); ctx.roundRect(xG + 20, y - 9, 14, 20, 3); ctx.fill(); MP.bong(ctx, 0);
       // đèn báo trên cổng: sáng vàng khi vật chắn tia
       ctx.fillStyle = sang ? "#ffd34d" : "#56e07a"; if (sang) { ctx.shadowColor = "#ffcc33"; ctx.shadowBlur = 14; }
-      ctx.beginPath(); ctx.arc(xG + 25, y - 3, 2.6, 0, 7); ctx.fill(); MP.bong(ctx, 0);
-      ctx.strokeStyle = sang ? "#ffbf2e" : "rgba(235,60,40,.85)"; ctx.lineWidth = sang ? 2.5 : 1.5; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(xG - 18, y); ctx.lineTo(xG + 18, y); ctx.stroke(); ctx.setLineDash([]); ctx.lineWidth = 1;
-      ctx.fillStyle = "#17283b"; ctx.font = "600 13px 'Be Vietnam Pro', Arial"; ctx.fillText(ten, xG + 96, y + 1);
+      ctx.beginPath(); ctx.arc(xG + 27, y - 4, 2.6, 0, 7); ctx.fill(); MP.bong(ctx, 0);
+      ctx.strokeStyle = sang ? "#ffbf2e" : "rgba(235,60,40,.85)"; ctx.lineWidth = sang ? 2.5 : 1.5; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(xG - 20, y); ctx.lineTo(xG + 20, y); ctx.stroke(); ctx.setLineDash([]); ctx.lineWidth = 1;
+      // dây cáp
+      ctx.strokeStyle = "#2d3a48"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(xG + 34, y + 2);
+      ctx.bezierCurveTo(xG + 90, y + 2, BX - 50, BY + BH / 2 + (y < BY ? -10 : 10), BX, BY + BH / 2 + (ten === "E" ? -10 : 10)); ctx.stroke(); ctx.lineWidth = 1;
+      ctx.fillStyle = "#17283b"; ctx.font = "600 13px 'Be Vietnam Pro', Arial"; ctx.textAlign = "right"; ctx.fillText(MP.t("Cổng " + ten, "Gate " + ten), xG - 112, y + 1); ctx.textAlign = "left";
     }
     const yF = Y0 + s() * TL;
-    cong(Y0, MP.t("Cổng E", "Gate E"), false);
-    cong(yF, MP.t("Cổng F", "Gate F"), dangRoi && yVat >= yF);
+    cong(Y0, "E", false);
+    cong(yF, "F", dangRoi && yVat >= yF);
+    // đồng hồ đo thời gian hiện số
+    MP.bong(ctx, .6); ctx.fillStyle = "#2e4a66"; ctx.beginPath(); ctx.roundRect(BX, BY, BW, BH, 6); ctx.fill(); MP.bong(ctx, 0);
+    ctx.fillStyle = "#16202b"; ctx.beginPath(); ctx.roundRect(BX + 12, BY + 12, BW - 24, 28, 3); ctx.fill();
+    ctx.fillStyle = "#9fe8a8"; ctx.font = "700 18px 'Courier New', monospace"; ctx.textAlign = "right"; ctx.fillText(MP.so(tHien || 0, 3) + " s", BX + BW - 20, BY + 27);
+    ctx.fillStyle = "#cfe0ee"; ctx.font = "10px 'Be Vietnam Pro', Arial"; ctx.textAlign = "center"; ctx.fillText(MP.t("đồng hồ đo thời gian – chế độ E ↔ F", "timer – mode E ↔ F"), BX + BW / 2, BY + 56);
+    ctx.textAlign = "left";
     // mũi tên s
-    ctx.strokeStyle = "#c8441b"; ctx.fillStyle = "#c8441b"; ctx.lineWidth = 1.5; const xs = xG + 200;
+    ctx.strokeStyle = "#c8441b"; ctx.fillStyle = "#c8441b"; ctx.lineWidth = 1.5; const xs = xG + 120;
     ctx.beginPath(); ctx.moveTo(xs, Y0); ctx.lineTo(xs, yF); ctx.stroke();
     [[Y0, 1], [yF, -1]].forEach(function (p) { ctx.beginPath(); ctx.moveTo(xs, p[0]); ctx.lineTo(xs - 5, p[0] + 8 * p[1]); ctx.lineTo(xs + 5, p[0] + 8 * p[1]); ctx.fill(); });
     ctx.font = "600 14px 'Be Vietnam Pro', Arial"; ctx.fillText("s = " + MP.so(s(), 2) + " m", xs + 8, (Y0 + yF) / 2);
@@ -59,7 +71,8 @@
     MP.bong(ctx, .8); ctx.fillStyle = gr; ctx.fill(); MP.bong(ctx, 0); ctx.strokeStyle = "rgba(30,40,55,.6)"; ctx.stroke();
   }
 
-  function veLai() { if (!dangRoi) veBo(Y0, 0); }
+  let tCuoi = 0;
+  function veLai() { if (!dangRoi) veBo(Y0, tCuoi); }
   veLai(); veDoThi();
 
   function dongHo(t) { $("dongho").textContent = MP.so(t, 3) + " s"; }
@@ -77,11 +90,11 @@
     const d = dangRoi, tt = (now - d.batDau) / 1000 / d.cham;
     const tHet = d.tThat + 0.12;
     const trang = R.trangThai(Math.min(tt, tHet), G, d.v, d.can);
-    veBo(Y0 + trang.y * TL, tt);
+    veBo(Y0 + trang.y * TL, tt < d.tThat ? tt : d.tDo);
     dongHo(tt < d.tThat ? tt : d.tDo);
     if (tt < tHet) { requestAnimationFrame(khung); return; }
     dongHo(d.tDo);
-    du.push({ s: d.s, t: d.tDo });
+    du.push({ s: d.s, t: d.tDo }); tCuoi = d.tDo;
     dangRoi = null; $("tha").disabled = false;
     capNhatBang(); veLai();
   }
@@ -125,7 +138,7 @@
   $("s").addEventListener("input", function () { $("s-ra").textContent = MP.so(s(), 2) + " m"; veLai(); });
   $("vat").addEventListener("change", veLai);
   $("tha").addEventListener("click", tha);
-  $("xoa").addEventListener("click", function () { du.length = 0; dongHo(0); capNhatBang(); });
+  $("xoa").addEventListener("click", function () { du.length = 0; tCuoi = 0; dongHo(0); capNhatBang(); veLai(); });
   MP.khiDoiNgu(function () { $("s-ra").textContent = MP.so(s(), 2) + " m"; dongHo(0); capNhatBang(); veLai(); });
   window.addEventListener("resize", function () { ctx = MP.ve(cv, W, H); ctxDt = MP.ve(dt, 640, 300); capNhatBang(); veLai(); });
 })();
