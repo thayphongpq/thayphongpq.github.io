@@ -22,8 +22,7 @@
     // tấm chắn sáng
     c.fillStyle = "#1b2a3a"; c.fillRect(cx - 1, top - 34, 2, 34);
     c.fillStyle = "rgba(27,42,58,.88)"; c.fillRect(cx - D * PX / 2, top - 46, D * PX, 16);
-    c.fillStyle = "#fff"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(nhan, cx, YM - 6);
-    c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.fillText(MP.so(m * 1000, 0) + " g", cx, top - 52);
+    c.fillStyle = "#fff"; c.font = "700 10px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(nhan + " · " + MP.so(m * 1000, 0) + " g", cx, YM - 5);
     // đầu va chạm: lò xo lá (đàn hồi) hoặc băng dính gai (mềm)
     const bx = ben > 0 ? l + w : l;
     if (e()) { c.strokeStyle = "#6b7682"; c.lineWidth = 2; c.beginPath(); c.arc(bx + ben * 2, YM - h / 2, 8, -Math.PI / 2, Math.PI / 2, ben < 0); c.stroke(); c.lineWidth = 1; }
@@ -96,7 +95,11 @@
       if ((c2 - g) * (d.x2 - g) < 0) soDo[k].push(D / Math.abs(d.d2s));
     });
     ve(d.x1, d.x2);
-    const het = d.x2 > 1.0 - RONG / 2 || d.x1 < RONG / 2 || (d.cham && Math.abs(d.u2) < 1e-6 && Math.abs(d.u1) < 1e-6);
+    // hai đầu máng có tấm chặn: xe chạm tới thì dừng; chạy tiếp tới khi cả hai xe đã dừng để mọi lần chắn cổng đều được ghi
+    if (d.x2 >= 1.0 - RONG / 2) { d.x2 = 1.0 - RONG / 2; d.u2 = 0; }
+    if (d.x1 <= RONG / 2) { d.x1 = RONG / 2; d.u1 = 0; }
+    if (d.cham && d.x1 > d.x2 - RONG) { d.x1 = d.x2 - RONG; d.u1 = d.u2; }
+    const het = d.cham && Math.abs(d.u2) < 1e-6 && Math.abs(d.u1) < 1e-6;
     if (!het) { requestAnimationFrame(khung); return; }
     du.push(d); chay = null; $("tha").disabled = false; bang();
   }
