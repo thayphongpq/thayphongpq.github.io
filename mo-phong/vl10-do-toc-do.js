@@ -31,14 +31,14 @@
       c.fillStyle = "#17283b"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Cổng " + g[1], "Gate " + g[1]), gx + 14 * Math.sin(a), gy - 2 * r - 44);
     });
     // đồng hồ đo thời gian hiện số, dây nối hai cổng quang
-    const ox = 36, oy = 222, ow = 210, cheDo = $("che-do").value;
+    const ox = 96, oy = 222, ow = 236, cheDo = $("che-do").value;
     [xA(), xB()].forEach(function (g, k) {
       const [gx, gy] = diem(g); c.strokeStyle = "#1f2a35"; c.lineWidth = 2; c.beginPath(); c.moveTo(gx - 4, gy + 6);
       c.bezierCurveTo(gx - 20, gy + 60, ox + 60 + k * 90, oy - 50, ox + 60 + k * 90, oy); c.stroke(); c.lineWidth = 1;
     });
     MP.bong(c); c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(ox, oy, ow, 64, 7); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#e7eef5"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    c.fillText(cheDo === "AB" ? MP.t("Đồng hồ: chế độ A ↔ B", "Timer: mode A ↔ B") : MP.t("Đồng hồ: chế độ chắn cổng B", "Timer: gate B blocked"), ox + ow / 2, oy + 14);
+    c.fillText(cheDo === "AB" ? MP.t("Đồng hồ – A ↔ B", "Timer – A ↔ B") : MP.t("Đồng hồ – chắn cổng B", "Timer – gate B"), ox + ow / 2, oy + 14);
     c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(ox + 14, oy + 22, ow - 28, 32, 4); c.fill();
     c.fillStyle = "#9fe8a8"; c.font = "600 20px 'Courier New', monospace"; c.textAlign = "right";
     const so = MP.so(soHien, 3) + " s"; c.fillText(MP.ngu() === "en" ? so.replace(",", ".") : so, ox + ow - 22, oy + 46);
