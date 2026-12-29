@@ -33,8 +33,12 @@
     c.fillStyle = "#3a4652"; c.fillRect(48, 74, 194, 18); c.fillRect(120, 60, 50, 16);
     c.strokeStyle = "#3a4652"; c.lineWidth = 10; c.beginPath(); c.arc(245, 165, 40, -1.2, 1.2); c.stroke();
     // nhiệt kế
-    c.fillStyle = "#fff"; c.strokeStyle = "#5b6b7a"; c.lineWidth = 2; c.beginPath(); c.roundRect(14, 100, 16, 140, 8); c.fill(); c.stroke();
-    c.fillStyle = "#c8441b"; const hn = 120 * (nhiet - 0) / 100; c.fillRect(18, 228 - hn, 8, hn + 6); c.beginPath(); c.arc(22, 236, 9, 0, 7); c.fill();
+    // nhiệt kế cắm qua nắp ấm, bầu nằm trong nước (trên dây đốt)
+    { const tx = 205, y0 = 204, k = 1.44, yT = function (T) { return y0 - T * k; };
+      c.fillStyle = "rgba(255,255,255,.95)"; c.strokeStyle = "#5b6b7a"; c.lineWidth = 1.5; c.beginPath(); c.roundRect(tx - 6, 40, 12, 172, 6); c.fill(); c.stroke(); c.lineWidth = 1;
+      c.fillStyle = "#c8441b"; c.fillRect(tx - 2.5, yT(nhiet), 5, 212 - yT(nhiet)); c.beginPath(); c.arc(tx, 214, 7, 0, 7); c.fill();
+      c.fillStyle = "#17283b"; for (let T = 0; T <= 100; T += 10) c.fillRect(tx + 1, yT(T), T % 50 ? 4 : 6, 1.2);
+      c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText("100", tx - 9, yT(100) + 4); c.fillText("0", tx - 9, yT(0) + 4); }
     c.fillStyle = "#17283b"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(f(nhiet, 1) + " °C", 145, 278);
     // công tơ điện
     MP.bong(c); c.fillStyle = "#f4f1e6"; c.beginPath(); c.roundRect(300, 90, 120, 150, 10); c.fill(); MP.bong(c, 0);
