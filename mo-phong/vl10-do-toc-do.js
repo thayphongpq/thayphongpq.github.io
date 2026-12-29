@@ -5,7 +5,7 @@
   const G = 9.78, D = 0.02, L = 1.0, PX = 540, X0 = 50, Y0 = 70; // máng dài 1 m, 540 px/m
   const cv = $("cv"), dt = $("dt");
   let ctx = MP.ve(cv, 640, 320), ctxDt = MP.ve(dt, 640, 260);
-  const du = []; let chay = null;
+  const du = []; let chay = null, soHien = 0;
   const goc = function () { return +$("goc").value * Math.PI / 180; };
   const xA = function () { return +$("xA").value; }, xB = function () { return +$("xB").value; };
   function diem(x) { const a = goc(); return [X0 + x * PX * Math.cos(a), Y0 + x * PX * Math.sin(a)]; }
@@ -30,6 +30,18 @@
       c.restore();
       c.fillStyle = "#17283b"; c.font = "600 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Cổng " + g[1], "Gate " + g[1]), gx + 14 * Math.sin(a), gy - 2 * r - 44);
     });
+    // đồng hồ đo thời gian hiện số, dây nối hai cổng quang
+    const ox = 36, oy = 222, ow = 210, cheDo = $("che-do").value;
+    [xA(), xB()].forEach(function (g, k) {
+      const [gx, gy] = diem(g); c.strokeStyle = "#1f2a35"; c.lineWidth = 2; c.beginPath(); c.moveTo(gx - 4, gy + 6);
+      c.bezierCurveTo(gx - 20, gy + 60, ox + 60 + k * 90, oy - 50, ox + 60 + k * 90, oy); c.stroke(); c.lineWidth = 1;
+    });
+    MP.bong(c); c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(ox, oy, ow, 64, 7); c.fill(); MP.bong(c, 0);
+    c.fillStyle = "#e7eef5"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+    c.fillText(cheDo === "AB" ? MP.t("Đồng hồ: chế độ A ↔ B", "Timer: mode A ↔ B") : MP.t("Đồng hồ: chế độ chắn cổng B", "Timer: gate B blocked"), ox + ow / 2, oy + 14);
+    c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(ox + 14, oy + 22, ow - 28, 32, 4); c.fill();
+    c.fillStyle = "#9fe8a8"; c.font = "600 20px 'Courier New', monospace"; c.textAlign = "right";
+    const so = MP.so(soHien, 3) + " s"; c.fillText(MP.ngu() === "en" ? so.replace(",", ".") : so, ox + ow - 22, oy + 46);
     // viên bi
     const x = xBi == null ? 0 : xBi, [bx, by] = diem(x), r = D / 2 * PX, cx = bx + r * Math.sin(a), cy = by - r * Math.cos(a);
     const gr = c.createRadialGradient(cx - r / 3, cy - r / 3, 1, cx, cy, r); gr.addColorStop(0, "#fff"); gr.addColorStop(.35, "#c9d2db"); gr.addColorStop(1, "#4d5865");
@@ -45,9 +57,11 @@
     if (!chay) ve(null);
   }
   ["goc", "xA", "xB"].forEach(function (id) { $(id).addEventListener("input", nhan); });
+  $("che-do").addEventListener("change", function () { soHien = 0; nhan(); });
 
   function tha() {
     if (chay) return;
+    soHien = 0;
     const a = C.aLan(G, goc()), cheDo = $("che-do").value;
     const tThat = cheDo === "AB" ? C.tToi(xB(), a) - C.tToi(xA(), a) : C.tChan(xB(), D, a);
     const tDo = Math.max(0.001, Math.round(MP.gauss(tThat, 0.0004) * 1000) / 1000);
@@ -56,10 +70,11 @@
   }
   function khung(now) {
     const d = chay, t = (now - d.bd) / 1000, x = Math.min(L, d.a * t * t / 2);
-    ve(x);
     const t1 = C.tToi(d.x1, d.a), t2 = C.tToi(d.x2, d.a);
-    $("dongho").textContent = MP.so(t < t1 ? 0 : t < t2 ? t - t1 : d.tDo, 3) + " s";
+    soHien = t < t1 ? 0 : t < t2 ? t - t1 : d.tDo; ve(x);
+    $("dongho").textContent = MP.so(soHien, 3) + " s";
     if (x < L) { requestAnimationFrame(khung); return; }
+    soHien = d.tDo;
     du.push(d); chay = null; $("tha").disabled = false; bang(); ve(null);
   }
   function vDo(d) { return d.cheDo === "AB" ? d.s / d.tDo : D / d.tDo; }
