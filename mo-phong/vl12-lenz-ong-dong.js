@@ -33,6 +33,7 @@
     MP.bong(c, .5); c.fillStyle = g; c.fillRect(x - w / 2, TOP, w, L * PX); MP.bong(c, 0);
     c.strokeStyle = kimloai ? "rgba(60,30,10,.35)" : "#8fa6bb"; c.strokeRect(x - w / 2 + .5, TOP + .5, w, L * PX);
     c.fillStyle = kimloai ? "#3b2a1c" : "#6d8296"; c.beginPath(); c.ellipse(x, TOP, w / 2, 5, 0, 0, 7); c.fill();
+    c.fillStyle = "#2f3640"; c.fillRect(x - w / 2 - 3, TOP + L * PX, w + 6, 8);
   }
   function giaDo(c, x, ben) { // trụ giá đứng trên bàn, hai kẹp giữ ống
     const xr = x + ben * 62; MP.kimLoai(c, xr - 4, 16, 8, 424, false); c.fillStyle = "#3f4b57"; c.fillRect(xr - 26, 434, 52, 7);
@@ -61,7 +62,7 @@
     const c = ctx, vt = vGioiHan(), tau = M_NC / heSo(), kl = vatLieu();
     MP.nen(c, W, H, 440);
     const sN = chay ? nhua(tg) : { y: 0, v: 0 }, sK = chay ? kimLoai(tg, vt, tau) : { y: 0, v: 0 };
-    const yN = Math.min(sN.y, L + 0.02), yK = Math.min(sK.y, L + 0.02);
+    const yN = Math.min(sN.y, L - 0.012), yK = Math.min(sK.y, L - 0.012); // nam châm dừng trên đệm cao su ở đáy ống
     giaDo(c, X_NHUA, -1); giaDo(c, X_KL, 1);
     ong(c, X_NHUA, null); ong(c, X_KL, kl);
     c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
@@ -71,7 +72,7 @@
     const tN = chay ? [Math.sqrt(2 * Y1 / G), Math.sqrt(2 * Y1 / G) + chay.dtN] : [0, 0], tK = chay ? chay.tK : [0, 0];
     [[X_NHUA, 250, 150], [X_KL, 250, 250]].forEach(function (q) {
       [Y1, Y2].forEach(function (y) { c.strokeStyle = "#1f2a35"; c.lineWidth = 1.6; c.beginPath(); const sx = q[0] + (q[0] < 320 ? 34 : -34), sy = TOP + y * PX;
-        c.moveTo(sx, sy); c.bezierCurveTo(q[0] < 320 ? sx + 30 : sx - 30, sy, q[1] + 70, q[2] - 30, q[1] + 70, q[2] + (y === Y1 ? 0 : 58)); c.stroke(); c.lineWidth = 1; });
+        const ex = q[1] + (q[0] < 320 ? 0 : 140), ey = q[2] + (y === Y1 ? 16 : 42); c.moveTo(sx, sy); c.bezierCurveTo(q[0] < 320 ? sx + 20 : sx - 20, sy, q[0] < 320 ? ex - 30 : ex + 30, ey, ex, ey); c.stroke(); c.lineWidth = 1; });
     });
     hop(c, 250, 150, MP.t("Đồng hồ – ống nhựa", "Timer – plastic"), chu(thoi(sN, tN), 3) + " s");
     hop(c, 250, 250, MP.t("Đồng hồ – " + TEN[kl][0].toLowerCase(), "Timer – " + TEN[kl][1].toLowerCase()), chu(thoi(sK, tK), 3) + " s");
@@ -85,9 +86,9 @@
       const a = Math.min(1, sK.v / vt) * .95; vongDong(c, X_KL, pK + 20, 1, a); vongDong(c, X_KL, pK - 20, -1, a);
       c.fillStyle = "rgba(200,100,10," + a + ")"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("dòng điện cảm ứng", "induced current"), X_KL - 26, pK - 26);
     }
-    const kP = 46; muiTen(c, X_NHUA + 30, pN, pN + kP, "#0b7a75", "P");
-    muiTen(c, X_KL + 30, pK, pK + kP, "#0b7a75", "P");
-    if (chay) muiTen(c, X_KL + 30, pK, pK - kP * Math.min(1.2, heSo() * sK.v / (M_NC * G)), "#e07a10", "F");
+    const kP = 46; if (yN < L - 0.013) muiTen(c, X_NHUA + 30, pN, pN + kP, "#0b7a75", "P");
+    if (yK < L - 0.013) muiTen(c, X_KL + 30, pK, pK + kP, "#0b7a75", "P");
+    if (chay && yK < L - 0.013) muiTen(c, X_KL + 30, pK, pK - kP * Math.min(1.2, heSo() * sK.v / (M_NC * G)), "#e07a10", "F");
     c.textAlign = "left";
     soLieu(sN, sK, vt);
   }
@@ -100,7 +101,7 @@
   function vong(now) {
     if (!chay) return;
     tg += Math.min(0.05, (now - truoc) / 1000) * toc(); truoc = now;
-    const xongK = kimLoai(tg, chay.vt, chay.tau).y >= L + 0.02;
+    const xongK = kimLoai(tg, chay.vt, chay.tau).y >= L - 0.012;
     ve();
     if (!xongK) { requestAnimationFrame(vong); return; }
     du.push({ vl: chay.vl, w: chay.w, tN: chay.dtN, tK: chay.dtK, vt: chay.vt }); chay.xong = true; bang(); nut();
