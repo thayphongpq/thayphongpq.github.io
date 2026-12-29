@@ -29,7 +29,7 @@
     c.strokeStyle = "#3b434c"; c.lineWidth = 3; c.lineCap = "round";
     // nguồn điện một chiều điều chỉnh được ở dưới, ampe kế bên trái, linh kiện ở trên, vôn kế mắc song song linh kiện
     day(c, [[180, D], [L, D], [L, 162]]); day(c, [[L, 118], [L, T], [190, T]]); day(c, [[290, T], [P, T], [P, D], [300, D]]);
-    day(c, [[170, T], [170, 20], [218, 20]]); day(c, [[262, 20], [310, 20], [310, T]]);
+    day(c, [[170, T], [170, 26], [218, 26]]); day(c, [[262, 26], [310, 26], [310, T]]);
     c.fillStyle = "#3b434c"; [[170, T], [310, T]].forEach(function (q) { c.beginPath(); c.arc(q[0], q[1], 5, 0, 7); c.fill(); });
     c.lineWidth = 1; c.lineCap = "butt";
     // bộ nguồn
@@ -38,7 +38,7 @@
     c.fillStyle = "#56e07a"; c.font = "700 18px Consolas, monospace"; c.textAlign = "center"; c.fillText(f(u, 1) + " V", 225, D + 7);
     c.fillStyle = "#d8dee6"; c.beginPath(); c.arc(277, D, 12, 0, 7); c.fill(); c.strokeStyle = "#22364d"; c.lineWidth = 3; c.beginPath(); c.moveTo(277, D); c.lineTo(277 + 10 * Math.cos(-2.4 + u / 12 * 4.8), D + 10 * Math.sin(-2.4 + u / 12 * 4.8)); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#e7edf3"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.fillText("+", 190, D - 18); c.fillText("−", 290, D - 18);
-    dongHoTron(c, L, 140, "A", "#c8441b"); dongHoTron(c, 240, 20, "V", "#2a5d8f");
+    dongHoTron(c, L, 140, "A", "#c8441b"); dongHoTron(c, 240, 26, "V", "#2a5d8f");
     // linh kiện
     if (LK[k].den) {
       const sang = Math.min(1, I * u / 3);
