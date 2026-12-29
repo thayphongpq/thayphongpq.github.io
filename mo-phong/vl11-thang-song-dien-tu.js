@@ -48,7 +48,7 @@
     // sóng điện từ vẽ phối cảnh: x là phương truyền, E dọc theo trục thẳng đứng, B dọc theo trục hướng ra phía người xem (vẽ xiên xuống trái).
     // E × B cùng chiều truyền sóng; E và B dao động cùng pha.
     const nm = l * 1e9, mauE = nm >= 380 && nm <= 760 ? mauAnhSang(nm) : "#c8441b", mauB = "#2a5d8f";
-    const OX = 70, OY = 100, DAI = 520, BIEN = 50, ZX = -0.5, ZY = 0.42, pha = tau * 0.6;
+    const OX = 70, OY = 100, DAI = 520, BIEN = 50, ZX = -0.3, ZY = 0.46, pha = tau * 0.6;
     const yS = function (x) { return BIEN * Math.sin(2 * Math.PI * (x / 140 - pha)); };
     // trục z (B) và trục E ở gốc
     c.strokeStyle = "#8995a2"; c.lineWidth = 1; c.setLineDash([4, 3]);
@@ -74,9 +74,8 @@
     c.font = "italic 700 15px Cambria, serif"; c.textAlign = "center";
     c.fillStyle = mauE; c.fillText("E", OX - 12, OY - 54);
     c.fillStyle = mauB; c.fillText("B", OX + ZX * 70 - 8, OY + ZY * 70 + 6);
-    c.fillStyle = "#17283b"; c.fillText("x", OX + DAI + 40, OY - 9);
-    c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
-    c.fillText(MP.t("phương truyền, v = c", "direction of travel, v = c"), OX + DAI + 30, OY + 18);
+    c.fillStyle = "#17283b"; c.fillText("x", OX + DAI + 34, OY + 20);
+    c.font = "italic 700 13px Cambria, serif"; c.fillText("v = c", OX + DAI + 26, OY - 10);
     // đánh dấu một bước sóng giữa hai đỉnh liên tiếp của E
     let x1 = 140 * (0.25 + ((pha % 1) + 1) % 1); if (x1 < 40) x1 += 140; if (x1 > DAI - 150) x1 -= 140;
     const yv = OY + BIEN + 20;
@@ -85,12 +84,12 @@
     c.beginPath(); c.moveTo(OX + x1, yv); c.lineTo(OX + x1 + 140, yv); c.stroke();
     c.fillStyle = "#17283b";
     [[OX + x1, 1], [OX + x1 + 140, -1]].forEach(function (q) { c.beginPath(); c.moveTo(q[0], yv); c.lineTo(q[0] + 7 * q[1], yv - 4); c.lineTo(q[0] + 7 * q[1], yv + 4); c.fill(); });
-    c.font = "italic 700 14px Cambria, serif"; c.textAlign = "center";
+    c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     c.fillStyle = "rgba(255,255,255,0.85)"; c.fillRect(OX + x1 + 70 - 62, yv + 4, 124, 16);
     c.fillStyle = "#17283b"; c.fillText("λ = " + khoaHoc(l) + " m", OX + x1 + 70, yv + 17);
     // ghi chú
     c.textAlign = "left"; c.fillStyle = "#6f7c8a"; c.font = "11px 'Be Vietnam Pro', Arial";
-    const gcVi = "Hình phóng to, không theo tỉ lệ. E ⊥ B ⊥ phương truyền; E, B dao động cùng pha.", gcEn = "Enlarged, not to scale. E ⊥ B ⊥ direction of travel; E and B oscillate in phase.";
+    const gcVi = "Hình phóng to, không theo tỉ lệ. Trục x là phương truyền; E ⊥ B ⊥ x; E, B dao động cùng pha.", gcEn = "Enlarged, not to scale. The x axis is the direction of travel; E ⊥ B ⊥ x; E and B oscillate in phase.";
     if (MP.ngu() === "song") { c.fillText(gcVi, 16, 16); c.fillText(gcEn, 16, 29); } else c.fillText(MP.t(gcVi, gcEn), 16, 16);
     // thang sóng điện từ theo thang lôgarit
     const X = function (lg) { return X0 + (lg - LOG_MIN) / (LOG_MAX - LOG_MIN) * W; };
