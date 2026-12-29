@@ -27,21 +27,24 @@
     // cốc
     const BX = 190, BY = 70, BW = 160, BH = 164;
     const hN = BH * 0.8 * (s.nuoc / 0.5) + 2, hD = BH * 0.8 * (s.da / 0.5);
+    c.fillStyle = "rgba(225,238,250,.55)"; c.fillRect(BX, BY, BW, BH);
     c.fillStyle = "rgba(120,180,230,.45)"; c.fillRect(BX + 3, BY + BH - hN, BW - 6, hN);
     // đá
     const so = Math.ceil(s.da / 0.5 * 18);
-    for (let i = 0; i < so; i++) { const cx = BX + 14 + (i * 37) % (BW - 40), cy = BY + BH - 22 - Math.floor(i * 37 / (BW - 40)) * 22 - Math.max(0, hN - 20) * .6; c.fillStyle = "rgba(235,247,255,.95)"; c.strokeStyle = "#8fb9dc"; c.beginPath(); c.roundRect(cx, cy, 24, 18, 4); c.fill(); c.stroke(); }
+    for (let i = 0; i < so; i++) { const cx = BX + 14 + (i * 37) % (BW - 62), cy = BY + BH - 22 - Math.floor(i * 37 / (BW - 62)) * 22 - Math.max(0, hN - 20) * .6; c.fillStyle = "rgba(235,247,255,.95)"; c.strokeStyle = "#8fb9dc"; c.beginPath(); c.roundRect(cx, cy, 24, 18, 4); c.fill(); c.stroke(); }
     // bọt và hơi
     if (s.pha === 3 && chay) { c.fillStyle = "rgba(255,255,255,.85)"; for (let i = 0; i < 14; i++) { const x = BX + 12 + Math.random() * (BW - 24), y = BY + BH - Math.random() * hN; c.beginPath(); c.arc(x, y, 2 + Math.random() * 3, 0, 7); c.fill(); }
       c.strokeStyle = "rgba(150,165,180,.6)"; c.lineWidth = 3; for (let i = 0; i < 4; i++) { const x = BX + 30 + i * 33, d = (tg * 3 + i) % 1; c.beginPath(); c.moveTo(x, BY - 4 - d * 20); c.bezierCurveTo(x - 10, BY - 24 - d * 20, x + 10, BY - 34 - d * 20, x, BY - 50 - d * 20); c.stroke(); } c.lineWidth = 1; }
     c.strokeStyle = "#5b6b7a"; c.lineWidth = 3; c.beginPath(); c.moveTo(BX, BY); c.lineTo(BX, BY + BH); c.lineTo(BX + BW, BY + BH); c.lineTo(BX + BW, BY); c.stroke(); c.lineWidth = 1;
-    // nhiệt kế
-    const tx = 420, ty = 40, th = 190, y = function (T) { return ty + th - (T + 30) / 140 * th; };
-    c.fillStyle = "#fff"; c.beginPath(); c.roundRect(tx - 7, ty, 14, th + 6, 7); c.fill(); c.strokeStyle = "#5b6b7a"; c.stroke();
-    c.fillStyle = "#c8441b"; c.fillRect(tx - 3, y(s.t), 6, ty + th + 6 - y(s.t)); c.beginPath(); c.arc(tx, ty + th + 12, 10, 0, 7); c.fill();
+    // nhiệt kế nhúng trong cốc (bầu nằm sát đáy, trong nước đá/nước), kẹp trên giá
+    const tx = BX + BW - 18, ty = 14, th = 196, y = function (T) { return ty + th - (T + 30) / 140 * th; };
+    MP.kimLoai(c, 470, 10, 8, 270, false); c.fillStyle = "#3f4b57"; c.fillRect(450, 278, 48, 8);
+    MP.kimLoai(c, tx, 14, 470 - tx, 6, true); c.fillStyle = "#3b434c"; c.fillRect(tx - 9, 11, 18, 12);
+    c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(tx - 6, ty + 10, 12, th - 4, 6); c.fill(); c.strokeStyle = "#5b6b7a"; c.stroke();
+    c.fillStyle = "#c8441b"; c.fillRect(tx - 2.5, y(s.t), 5, ty + th + 6 - y(s.t)); c.beginPath(); c.arc(tx, ty + th + 10, 8, 0, 7); c.fill();
     c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    [-20, 0, 20, 40, 60, 80, 100].forEach(function (T) { c.fillRect(tx + 7, y(T), 6, 1.5); c.fillText(T, tx + 16, y(T) + 4); });
-    c.font = "700 15px 'Be Vietnam Pro', Arial"; c.fillText(f(s.t, 1) + " °C", tx + 50, ty + 20);
+    [-20, 0, 20, 40, 60, 80, 100].forEach(function (T) { c.fillRect(tx + 2, y(T), 5, 1.5); c.fillText(T, BX + BW + 8, y(T) + 4); });
+    c.font = "700 15px 'Be Vietnam Pro', Arial"; c.fillText(f(s.t, 1) + " °C", 500, 60);
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.fillStyle = "#0b7a75"; c.fillText(MP.t(TEN[s.pha][0], TEN[s.pha][1]), 20, 28, 380);
     $("so-lieu").innerHTML = "<div><small>" + MP.t("Thời gian", "Time") + "</small><b>" + f(tg, 0) + " s</b></div><div><small>Q = P·t</small><b>" + f(Q / 1000, 1) + " kJ</b></div><div><small>" + MP.t("Nước đá", "Ice") + "</small><b>" + f(s.da * 1000, 0) + " g</b></div><div><small>" + MP.t("Nước", "Water") + "</small><b>" + f(s.nuoc * 1000, 0) + " g</b></div><div><small>" + MP.t("Hơi", "Steam") + "</small><b>" + f(s.hoi * 1000, 0) + " g</b></div>";
   }
