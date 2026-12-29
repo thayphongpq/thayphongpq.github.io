@@ -3,7 +3,7 @@
   "use strict";
   const le = function (b) { for (let d = 0; d < 4; d++) if (Math.abs(b * Math.pow(10, d) - Math.round(b * Math.pow(10, d))) < 1e-9) return d; return 3; };
   const $ = function (id) { return document.getElementById(id); };
-  const G = 9.78, X0 = 40, PX = 120, SAN = 250, RW = 64, RH = 48, cv = $("cv"), dt = $("dt"), du = [];
+  const G = 9.78, X0 = 80, PX = 110, SAN = 250, RW = 64, RH = 48, cv = $("cv"), dt = $("dt"), du = [];
   let ctx = MP.ve(cv, 640, 320), ctxDt = MP.ve(dt, 640, 260), chay = null, vet = [];
   const F = function () { return +$("F").value; }, al = function () { return +$("al").value * Math.PI / 180; },
     m = function () { return +$("m").value; }, mu = function () { return +$("mu").value; }, s = function () { return +$("s").value; };
@@ -50,7 +50,7 @@
     c.restore(); c.lineWidth = 1;
     const nh = [tay[0] + (LK / 2) * Math.cos(a), tay[1] - (LK / 2) * Math.sin(a)];
     c.fillStyle = "#17283b"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    c.fillText(MP.t("lực kế", "spring balance") + ": " + f(F(), 0) + " N", nh[0] - 14 * Math.sin(a), nh[1] - 16 * Math.cos(a) - 4);
+    c.fillText(f(F(), 0) + " N", nh[0] - 18 * Math.sin(a), nh[1] - 18 * Math.cos(a) - 2);
     c.strokeStyle = "#9aa7b4"; c.setLineDash([4, 4]); c.beginPath(); c.moveTo(goc[0], goc[1]); c.lineTo(goc[0] + 70, goc[1]); c.stroke(); c.setLineDash([]);
     if (a > 0.02) { c.strokeStyle = "#17283b"; c.beginPath(); c.arc(goc[0], goc[1], 34, -a, 0); c.stroke();
       c.fillStyle = "#17283b"; c.font = "italic 600 14px 'Cambria Math', Cambria, serif"; c.textAlign = "left"; c.fillText("α", goc[0] + 38, goc[1] - 6); }
