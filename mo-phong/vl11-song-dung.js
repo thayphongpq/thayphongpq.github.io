@@ -26,8 +26,12 @@
     c.fillStyle = g; c.beginPath(); c.roundRect(14, YD - 30, 46, 120, 8); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#56e07a"; c.font = "700 12px Consolas, monospace"; c.textAlign = "center"; c.fillText(f(s.fr, 1), 37, YD + 52); c.fillText("Hz", 37, YD + 68);
     // ròng rọc, quả nặng
-    const xp = X0 + L * PX; c.fillStyle = "#5b6877"; c.fillRect(xp + 6, YD + 10, 8, 130);
-    MP.kimLoai(c, xp - 2, YD + 128, 60, 12, true);
+    const xp = X0 + L * PX;
+    // bàn gỗ ở đầu dây, giá kẹp ròng rọc ở mép bàn
+    const gb = c.createLinearGradient(0, 248, 0, 262); gb.addColorStop(0, "#d1a36b"); gb.addColorStop(1, "#8f6237"); c.fillStyle = gb; c.fillRect(xp - 40, 248, 110, 12);
+    MP.kimLoai(c, xp + 6, YD + 10, 8, 240 - YD, false); c.fillStyle = "#3b434c"; c.fillRect(xp + 2, 240, 16, 8);
+    const gw = c.createRadialGradient(xp + 6, YD + 6, 2, xp + 10, YD + 10, 12); gw.addColorStop(0, "#f2f5f8"); gw.addColorStop(1, "#6b7682");
+    c.fillStyle = gw; c.beginPath(); c.arc(xp + 10, YD + 10, 11, 0, 7); c.fill();
     c.strokeStyle = "#3b434c"; c.lineWidth = 2; c.beginPath(); c.arc(xp + 10, YD + 10, 10, -Math.PI / 2, 0); c.stroke();
     c.beginPath(); c.moveTo(xp + 20, YD + 10); c.lineTo(xp + 20, YD + 60); c.stroke(); c.lineWidth = 1;
     MP.bong(c, .5); const q = c.createLinearGradient(xp + 6, 0, xp + 36, 0); q.addColorStop(0, "#7d8996"); q.addColorStop(.45, "#eef2f6"); q.addColorStop(1, "#6b7682");
@@ -49,6 +53,9 @@
     c.strokeStyle = "#c8441b"; c.lineWidth = 3; c.beginPath();
     for (let i = 0; i <= 300; i++) { const x = i / 300 * L, r = tiSo(x, s.fr, s.v), yy = YD - A0 * (r[0] * cs - r[1] * sn) * tl; if (i) c.lineTo(X0 + x * PX, yy); else c.moveTo(X0 + x * PX, yy); }
     c.lineTo(xp + 10, YD); c.stroke(); c.lineWidth = 1;
+    { const r0 = tiSo(0, s.fr, s.v), y0 = YD - A0 * (r0[0] * cs - r0[1] * sn) * tl;
+      c.strokeStyle = "#8a95a1"; c.lineWidth = 4; c.beginPath(); c.moveTo(60, YD); c.lineTo(X0, y0); c.stroke(); c.lineWidth = 1;
+      c.fillStyle = "#3b434c"; c.beginPath(); c.arc(X0, y0, 3.5, 0, 7); c.fill(); }
     // nút sóng khi có sóng dừng rõ
     if (s.ro) {
       c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
