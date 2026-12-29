@@ -61,13 +61,16 @@
       dk: [["m", "Khối lượng vật", "Mass of block", 1, 5, .5, 2, "kg"], ["n", "Số tấm 1 kg đặt thêm", "Number of 1 kg plates", 0, 5, 1, 0, ""]],
       tinh: function (v) { return L.apLuc(v.m, v.n); }, dong: false,
       ve: function (c, v, s) {
-        san(c); tiLe(c, L.apLuc(5, 5).P, 110);
+        san(c); tiLe(c, L.apLuc(5, 5).P, 100);
         const w = 120, h = 50, x = W / 2 - w / 2, y = YD - h;
         vat(c, x, y, w, h, XANH, so(v.m, 1) + " kg");
         for (let i = 0; i < v.n; i++) vat(c, x + 10, y - 12 * (i + 1), w - 20, 11, XAM);
         const yt = y - 12 * v.n, cx = W / 2;
-        luc(c, cx - 30, (yt + YD) / 2, -90, s.P, MAU.P, nhanLuc("P", s.P), [-46, 0]);
-        luc(c, cx + 30, (yt + YD) / 2, 90, s.N, MAU.N, nhanLuc("N", s.N), [46, 0]);
+        const ym = (yt + YD) / 2;
+        luc(c, cx - 30, ym, -90, s.P, MAU.P, null); luc(c, cx + 30, ym, 90, s.N, MAU.N, null);
+        c.font = "600 13px 'Be Vietnam Pro', Arial";
+        c.fillStyle = MAU.P; c.textAlign = "right"; c.fillText(nhanLuc("P", s.P) + " ↓", x - 12, ym + 5);
+        c.fillStyle = MAU.N; c.textAlign = "left"; c.fillText("↑ " + nhanLuc("N", s.N), x + w + 12, ym + 5);
         chu(c, [MP.t("Vật đứng yên: N = P = (m + n)g", "At rest: N = P = (m + n)g")], 20, 40);
       },
       giai: function (v, s) { return ["P = (m + n)g = (" + so(v.m, 1) + " + " + v.n + ")·9,8 = " + so(s.P) + " N",
