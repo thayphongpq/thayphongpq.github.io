@@ -9,7 +9,8 @@
     const c = ctx, X = 250, l = L0 + y;
     MP.nen(c, 640, 400, 378);
     // giá treo
-    MP.kimLoai(c, X - 150, 18, 300, 12, true); MP.kimLoai(c, X - 150, 18, 12, 360, false);
+    MP.kimLoai(c, X - 150, 18, 300, 12, true); MP.kimLoai(c, X - 150, 18, 12, 352, false);
+    const gd = c.createLinearGradient(0, 366, 0, 378); gd.addColorStop(0, "#5c6873"); gd.addColorStop(1, "#2f3a44"); c.fillStyle = gd; c.beginPath(); c.roundRect(X - 190, 366, 100, 12, 3); c.fill();
     c.fillStyle = "#5b6877"; c.fillRect(X - 8, 28, 16, 12);
     // thước dọc
     const tx = X + 70; c.fillStyle = "#fbf3d9"; MP.bong(c, .5); c.fillRect(tx, Y0 - 6, 46, 320); MP.bong(c, 0);
@@ -17,10 +18,22 @@
     for (let mm = 0; mm <= 310; mm++) { const yy = Y0 + mm, w = mm % 10 === 0 ? 14 : mm % 5 === 0 ? 9 : 5; if (mm % 1 === 0 && (mm % 5 === 0 || PX >= 1000)) c.fillRect(tx, yy, w, 1); if (mm % 20 === 0) c.fillText(String(mm / 10), tx + 18, yy + 4); }
     c.fillText("cm", tx + 18, Y0 + 316);
     // lò xo
-    const vong = 22, yd = Y0, yc = Y0 + l * PX;
-    c.strokeStyle = "#6b7682"; c.lineWidth = 3; c.beginPath(); c.moveTo(X, yd);
-    for (let i = 0; i <= vong * 8; i++) { const p = i / (vong * 8); c.lineTo(X + Math.sin(p * vong * 2 * Math.PI) * 14, yd + 6 + p * (yc - yd - 12)); }
-    c.lineTo(X, yc); c.stroke(); c.lineWidth = 1;
+    // lò xo xoắn: nửa vòng phía sau vẽ nhạt, nửa vòng phía trước vẽ đậm để thấy rõ từng vòng
+    const vong = 14, yd = Y0, yc = Y0 + l * PX, R = 13, dau = yd + 8, cuoi = yc - 8, NB = vong * 24;
+    c.strokeStyle = "#3b434c"; c.lineWidth = 2; c.beginPath(); c.moveTo(X, yd); c.lineTo(X, dau); c.moveTo(X, cuoi); c.lineTo(X, yc); c.stroke();
+    [false, true].forEach(function (truoc) {
+      c.strokeStyle = truoc ? "#4f5b67" : "#a9b4bf"; c.lineWidth = truoc ? 2 : 1.4; c.lineCap = "round";
+      for (let i = 0; i < NB; i++) {
+        const t0 = i / NB, t1 = (i + 1) / NB, a0 = t0 * vong * 2 * Math.PI, a1 = t1 * vong * 2 * Math.PI;
+        if ((Math.cos((a0 + a1) / 2) > 0) !== truoc) continue;
+        const k0 = Math.min(1, Math.min(t0, 1 - t0) * 30), k1 = Math.min(1, Math.min(t1, 1 - t1) * 30);
+        c.beginPath();
+        c.moveTo(X + R * k0 * Math.sin(a0), dau + t0 * (cuoi - dau) + 2.5 * Math.cos(a0));
+        c.lineTo(X + R * k1 * Math.sin(a1), dau + t1 * (cuoi - dau) + 2.5 * Math.cos(a1));
+        c.stroke();
+      }
+    });
+    c.lineCap = "butt"; c.lineWidth = 1;
     // kim chỉ
     c.fillStyle = "#c8441b"; c.beginPath(); c.moveTo(X + 4, yc - 1); c.lineTo(tx + 6, yc - 1); c.lineTo(tx + 12, yc); c.lineTo(tx + 6, yc + 1); c.lineTo(X + 4, yc + 1); c.fill();
     // móc và quả nặng
