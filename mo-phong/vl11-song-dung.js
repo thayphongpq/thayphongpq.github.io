@@ -28,7 +28,7 @@
     // ròng rọc, quả nặng
     const xp = X0 + L * PX;
     // bàn gỗ ở đầu dây, giá kẹp ròng rọc ở mép bàn
-    const gb = c.createLinearGradient(0, 248, 0, 262); gb.addColorStop(0, "#d1a36b"); gb.addColorStop(1, "#8f6237"); c.fillStyle = gb; c.fillRect(xp - 40, 248, 110, 12);
+    const gb = c.createLinearGradient(0, 248, 0, 262); gb.addColorStop(0, "#d1a36b"); gb.addColorStop(1, "#8f6237"); c.fillStyle = gb; c.fillRect(xp - 90, 248, 108, 12);
     MP.kimLoai(c, xp + 6, YD + 10, 8, 240 - YD, false); c.fillStyle = "#3b434c"; c.fillRect(xp + 2, 240, 16, 8);
     const gw = c.createRadialGradient(xp + 6, YD + 6, 2, xp + 10, YD + 10, 12); gw.addColorStop(0, "#f2f5f8"); gw.addColorStop(1, "#6b7682");
     c.fillStyle = gw; c.beginPath(); c.arc(xp + 10, YD + 10, 11, 0, 7); c.fill();
