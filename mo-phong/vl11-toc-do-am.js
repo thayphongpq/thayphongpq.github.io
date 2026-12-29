@@ -34,8 +34,8 @@
     MP.bong(c); c.fillStyle = "#2e4a66"; c.beginPath(); c.roundRect(10, 196, 92, 58, 6); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(18, 204, 76, 24, 3); c.fill();
     c.fillStyle = "#9fe8a8"; c.font = "600 14px 'Courier New', monospace"; c.textAlign = "right"; c.fillText(tanSo() + " Hz", 90, 221);
-    c.fillStyle = "#cfd8e2"; c.font = "600 9px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.ngu() === "en" ? "Signal generator" : "Máy phát tần số", 56, 244);
-    c.fillStyle = "#c3ccd5"; c.beginPath(); c.arc(86, 240, 4, 0, 7); c.fill(); c.textAlign = "left";
+    c.fillStyle = "#cfd8e2"; c.font = "600 9px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.ngu() === "en" ? "Signal generator" : "Máy phát tần số", 50, 245);
+    c.fillStyle = "#c3ccd5"; c.beginPath(); c.arc(94, 241, 4, 0, 7); c.fill(); c.textAlign = "left";
     // sóng dừng: biên độ dao động của phần tử khí, nút ở pit-tông, bụng gần miệng ống
     const xP = X0 + lv * px, k = 2 * Math.PI / lam, dao = Math.cos(tau * 9);
     c.fillStyle = "rgba(42,93,143,.18)"; c.beginPath();
@@ -59,7 +59,7 @@
     c.fillStyle = "#e4ebf2"; c.fillRect(mx, my, mw, 16);
     const g = c.createLinearGradient(mx, 0, mx + mw, 0); g.addColorStop(0, "#0b7a75"); g.addColorStop(0.7, "#e0a21b"); g.addColorStop(1, "#c8441b");
     c.fillStyle = g; c.fillRect(mx, my, mw * A, 16); c.strokeStyle = "#5b6b7a"; c.strokeRect(mx, my, mw, 16);
-    c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillText(f(20 * Math.log10(Math.max(A, 1e-3)), 1) + " dB", mx + mw + 10, my + 13);
+    c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillText(f(Math.min(0, Math.round(200 * Math.log10(Math.max(A, 1e-3))) / 10) || 0, 1) + " dB", mx + mw + 10, my + 13);
     c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.fillText(MP.t("(so với âm to nhất)", "(relative to the loudest)"), mx + mw + 10, my + 30);
     c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#17283b";
     c.fillText(MP.t("Dịch pit-tông, tìm vị trí nghe âm to nhất", "Move the piston and find where the sound is loudest"), X0 - 50, 34, 520);
