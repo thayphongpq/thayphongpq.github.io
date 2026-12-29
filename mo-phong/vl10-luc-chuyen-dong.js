@@ -29,9 +29,13 @@
     c.lineWidth = 1;
     if (nhan) {
       c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-      const ox = lech ? lech[0] : (Math.abs(dx) > Math.abs(dy) ? 0 : (dx >= 0 ? 34 : -34)), oy = lech ? lech[1] : (Math.abs(dx) > Math.abs(dy) ? -9 : 0);
-      const tx = x + dx + ox + (Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 8 : -8) * 0 : 0), ty = y + dy + oy + (dy > 0 ? 16 : dy < 0 ? -6 : 0);
-      c.fillStyle = "rgba(255,255,255,.8)"; const w = c.measureText(nhan).width + 6; c.fillRect(tx - w / 2, ty - 12, w, 16);
+      const w = c.measureText(nhan).width + 6, ngang = Math.abs(dx) > Math.abs(dy);
+      let tx, ty;
+      if (lech) { tx = x + dx + lech[0]; ty = y + dy + lech[1] + (dy > 0 ? 16 : dy < 0 ? -6 : 0); }
+      else if (ngang) { tx = x + dx + (dx > 0 ? 1 : -1) * (w / 2 + 6); ty = y + dy + 5; }
+      else { tx = x + dx + (dx >= 0 ? 34 : -34); ty = y + dy + (dy > 0 ? 16 : dy < 0 ? -6 : 0); }
+      tx = Math.max(w / 2 + 2, Math.min(W - w / 2 - 2, tx)); ty = Math.max(14, Math.min(H - 6, ty));
+      c.fillStyle = "rgba(255,255,255,.8)"; c.fillRect(tx - w / 2, ty - 12, w, 16);
       c.fillStyle = mau; c.fillText(nhan, tx, ty);
     }
   }
