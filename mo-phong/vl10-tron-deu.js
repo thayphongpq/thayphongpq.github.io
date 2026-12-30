@@ -60,7 +60,7 @@
     const ds = [{ kieu: "duong", diem: [[0, 0], [0.55, w * w * 0.55]], mau: "#0b7a75", day: 2 }];
     if (du.length) ds.push({ kieu: "diem", diem: du.map(function (z) { return [z.r, z.aht]; }), mau: "#c8441b" });
     ds.push({ kieu: "diem", diem: [[r(), w * w * r()]], mau: "#2a5d8f" });
-    MP.doThi(ctxDt, { x: 60, y: 14, w: 560, h: 180 }, { xMin: 0, xMax: 0.55, yMin: 0, yMax: yM, soLeX: 1, soLeY: 0, tenX: "r (m)", tenY: "a_ht (m/s²)" }, ds);
+    MP.doThi(ctxDt, { x: 60, y: 14, w: 560, h: 180 }, { xMin: 0, xMax: 0.55, yMin: 0, yMax: yM, soLeX: 1, soLeY: yM <= 4 ? 1 : 0, tenX: "r (m)", tenY: "a_ht (m/s²)" }, ds);
     $("kq-dt").innerHTML = "<span class='vi'>Đường xanh: a_ht = ω²r với T = " + MP.so(T(), 1) + " s (ω = " + MP.so(w, 2) + " rad/s), đi qua gốc toạ độ. Chấm xanh dương: vật đang quay; chấm cam: các lần đã ghi.</span>" +
       "<span class='en dong'>Green line: a = ω²r for T = " + MP.so(T(), 1) + " s (ω = " + MP.so(w, 2) + " rad/s), through the origin. Blue dot: the object now; orange dots: your recorded readings.</span>";
   }
