@@ -82,7 +82,7 @@
       { kieu: "duong", diem: d0, mau: "#9aa7b4", day: 2, net: [6, 5] },
       { kieu: "duong", diem: d1, mau: KHI[s.k].mau, day: 3 },
       { kieu: "duong", diem: [[s.vrms, 0], [s.vrms, yM * 0.92]], mau: "#0b7a75", day: 2, net: [3, 3] }]);
-    $("kq-dt").innerHTML = "<span class='vi'>Đường liền: phân bố tốc độ phân tử ở " + MP.so(s.T, 0) + " K; nét đứt xám: ở 300 K; vạch xanh: v_rms = " + MP.so(s.vrms, 0) + " m/s. Nhiệt độ càng cao, phân tử chạy càng nhanh, đường càng thấp và trải rộng.</span><span class='en'>Solid line: spread of molecular speeds at " + f(s.T, 0) + " K; grey dashed: at 300 K; green mark: v_rms = " + f(s.vrms, 0) + " m/s. The hotter the gas, the faster the molecules and the lower and wider the curve.</span>";
+    $("kq-dt").innerHTML = "<span class='vi'>Đường liền: phân bố tốc độ phân tử ở " + MP.so(s.T, 0) + " K; " + (s.T === 300 ? "" : "nét đứt xám: ở 300 K để so sánh; ") + "vạch xanh: v_rms = " + MP.so(s.vrms, 0) + " m/s. Nhiệt độ càng cao, phân tử chạy càng nhanh, đường càng thấp và trải rộng.</span><span class='en'>Solid line: spread of molecular speeds at " + f(s.T, 0) + " K; " + (s.T === 300 ? "" : "grey dashed: at 300 K for comparison; ") + "green mark: v_rms = " + f(s.vrms, 0) + " m/s. The hotter the gas, the faster the molecules and the lower and wider the curve.</span>";
   }
   function bang() {
     const b = $("bang"); b.textContent = "";
