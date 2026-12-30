@@ -315,7 +315,10 @@
   $("ghi").addEventListener("click", function () {
     const th = TH[chon], v = gt(), s = th.tinh(v);
     nguGiai = "vi"; const gv = th.giai(v, s); nguGiai = "en"; const ge = th.giai(v, s); nguGiai = "vi";
-    const ch = CHINH[chon], lay = function (g) { return ch.map(function (k) { return chuTho(g[k]); }).join("; "); };
+    const ch = CHINH[chon], gon = function (x) { // giữ phần kết quả: sau "⇒", hoặc sau dấu ":" đầu tiên nếu phần sau không có ";"
+      const i = x.lastIndexOf("⇒ "); if (i >= 0) return x.slice(i + 2);
+      const j = x.indexOf(": "); return j >= 0 && x.slice(j + 2).indexOf(";") < 0 ? x.slice(j + 2) : x; };
+    const lay = function (g) { return ch.map(function (k) { return gon(chuTho(g[k])); }).join("; "); };
     du.push({ i: chon, v: v, vi: lay(gv), en: lay(ge) }); bang();
   });
   $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
