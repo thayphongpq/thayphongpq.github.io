@@ -39,9 +39,18 @@
     cam.k = 300 / (p.l + 0.25);
     const P = function (x, y, z) { return cam.chieu(x, y, z || 0); };
     MP.nen(c, W, H);
-    // giá treo
-    const g0 = P(-0.35, 0.02, -0.12), g1 = P(0.35, 0.02, -0.12), g2 = P(0.35, 0.02, 0.12), g3 = P(-0.35, 0.02, 0.12);
-    c.fillStyle = "#6c8299"; c.beginPath(); [g0, g1, g2, g3].forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.closePath(); c.fill();
+    // giá thí nghiệm: đế trên mặt bàn, trụ thép đứng, khớp nối giữ thanh ngang
+    const yF = -p.l - 0.14, XT = -0.42;
+    const d0 = P(XT - 0.14, yF, -0.12), d1 = P(XT + 0.14, yF, -0.12), d2 = P(XT + 0.14, yF, 0.12), d3 = P(XT - 0.14, yF, 0.12);
+    c.fillStyle = "#3b4654"; c.beginPath(); [d0, d1, d2, d3].forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.closePath(); c.fill();
+    const t0 = P(XT, yF, 0), t1 = P(XT, 0.12, 0);
+    c.lineCap = "round"; c.strokeStyle = "#7d8996"; c.lineWidth = Math.max(3, 9 * t0.s); c.beginPath(); c.moveTo(t0.X, t0.Y); c.lineTo(t1.X, t1.Y); c.stroke();
+    c.strokeStyle = "#e9eef3"; c.lineWidth = Math.max(1, 3 * t0.s); c.beginPath(); c.moveTo(t0.X - 1, t0.Y); c.lineTo(t1.X - 1, t1.Y); c.stroke(); c.lineCap = "butt"; c.lineWidth = 1;
+    const kn = P(XT, 0.02, 0); c.fillStyle = "#2a5d8f"; c.beginPath(); c.roundRect(kn.X - 9, kn.Y - 8, 18, 16, 3); c.fill();
+    // thanh ngang giữ điểm treo
+    const g0 = P(XT, 0.02, -0.03), g1 = P(0.12, 0.02, -0.03), g2 = P(0.12, 0.02, 0.03), g3 = P(XT, 0.02, 0.03);
+    void g2; void g3; c.lineCap = "round"; c.strokeStyle = "#6b7682"; c.lineWidth = Math.max(3, 7 * g0.s); c.beginPath(); c.moveTo(g0.X, g0.Y); c.lineTo(g1.X, g1.Y); c.stroke();
+    c.strokeStyle = "#d7dee6"; c.lineWidth = Math.max(1, 2 * g0.s); c.beginPath(); c.moveTo(g0.X, g0.Y - 1); c.lineTo(g1.X, g1.Y - 1); c.stroke(); c.lineCap = "butt"; c.lineWidth = 1;
     // thước đo góc
     const O = P(0, 0, 0);
     c.strokeStyle = "rgba(23,40,59,.35)"; c.font = "10px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6877"; c.textAlign = "center";
@@ -50,7 +59,7 @@
     // đường thẳng đứng qua điểm treo
     const V = P(0, -p.l - 0.05); c.setLineDash([4, 4]); c.beginPath(); c.moveTo(O.X, O.Y); c.lineTo(V.X, V.Y); c.stroke(); c.setLineDash([]);
     // dây và quả nặng
-    const bx = p.l * Math.sin(th), by = -p.l * Math.cos(th), Q = P(bx, by), S = P(bx, -p.l - 0.12, 0);
+    const bx = p.l * Math.sin(th), by = -p.l * Math.cos(th), Q = P(bx, by), S = P(bx, yF, 0);
     if (!cam.phang) { c.fillStyle = "rgba(0,0,0,.15)"; c.beginPath(); c.ellipse(S.X, S.Y, 14 * S.s, 4 * S.s, 0, 0, 7); c.fill(); }
     c.strokeStyle = "#17283b"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(O.X, O.Y); c.lineTo(Q.X, Q.Y); c.stroke(); c.lineWidth = 1;
     BC.cau(c, Q.X, Q.Y, 12 * Q.s, "#c9ced6", "#4a5562", cam.phang);
