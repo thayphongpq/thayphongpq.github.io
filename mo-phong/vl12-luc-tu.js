@@ -50,11 +50,30 @@
       const h = Math.atan2(B.Y - A.Y, B.X - A.X); c.beginPath(); c.moveTo(B.X, B.Y); c.lineTo(B.X - 8 * Math.cos(h - .4), B.Y - 8 * Math.sin(h - .4)); c.lineTo(B.X - 8 * Math.cos(h + .4), B.Y - 8 * Math.sin(h + .4)); c.fill();
     }
     c.lineWidth = 1;
-    // giá đỡ, lò xo lực kế
-    const T0 = cam.chieu(0, 3.4, 0), T1 = cam.chieu(-3.2, 3.4, 0), T2 = cam.chieu(3.2, 3.4, 0);
-    c.strokeStyle = "#6d7884"; c.lineWidth = 6; c.beginPath(); c.moveTo(T1.X, T1.Y); c.lineTo(T2.X, T2.Y); c.stroke(); c.lineWidth = 2; c.strokeStyle = "#2b3440"; c.beginPath(); c.moveTo(T0.X, T0.Y);
-    for (let k = 1; k <= 12; k++) { const p = cam.chieu((k % 2 ? 0.18 : -0.18), 3.4 - (3.4 - yk) * k / 12, 0); c.lineTo(p.X, p.Y); }
-    const H = cam.chieu(0, yk, 0); c.lineTo(H.X, H.Y); c.stroke(); c.lineWidth = 1;
+    // giá thí nghiệm: đế, trụ thép, tay ngang; lực kế ống treo ở đầu tay ngang
+    const yF = -1.95, XR = -3.4;
+    const q4 = [[XR - 0.7, -0.6], [XR + 0.7, -0.6], [XR + 0.7, 0.6], [XR - 0.7, 0.6]].map(function (q) { return cam.chieu(q[0], yF, q[1]); });
+    c.fillStyle = "#3b4654"; c.beginPath(); q4.forEach(function (p, k) { if (k) c.lineTo(p.X, p.Y); else c.moveTo(p.X, p.Y); }); c.closePath(); c.fill();
+    const R0 = cam.chieu(XR, yF, 0), R1 = cam.chieu(XR, 4.1, 0), A1 = cam.chieu(XR, 3.9, 0), A2 = cam.chieu(0.3, 3.9, 0);
+    c.lineCap = "round";
+    c.strokeStyle = "#7d8996"; c.lineWidth = 7; c.beginPath(); c.moveTo(R0.X, R0.Y); c.lineTo(R1.X, R1.Y); c.stroke();
+    c.strokeStyle = "#e9eef3"; c.lineWidth = 2; c.beginPath(); c.moveTo(R0.X - 1, R0.Y); c.lineTo(R1.X - 1, R1.Y); c.stroke();
+    c.strokeStyle = "#6d7884"; c.lineWidth = 6; c.beginPath(); c.moveTo(A1.X, A1.Y); c.lineTo(A2.X, A2.Y); c.stroke();
+    c.lineCap = "butt"; c.lineWidth = 1;
+    c.fillStyle = "#2a5d8f"; c.beginPath(); c.roundRect(A1.X - 9, A1.Y - 8, 18, 16, 3); c.fill();
+    const Ttop = cam.chieu(0, 3.75, 0), Tbot = cam.chieu(0, 2.25, 0), hw = 14;
+    c.strokeStyle = "#2b3440"; c.lineWidth = 2; c.beginPath(); c.moveTo(Ttop.X, cam.chieu(0, 3.9, 0).Y); c.lineTo(Ttop.X, Ttop.Y); c.stroke(); c.lineWidth = 1;
+    const gl = c.createLinearGradient(Ttop.X - hw, 0, Ttop.X + hw, 0); gl.addColorStop(0, "#c9d2db"); gl.addColorStop(.45, "#ffffff"); gl.addColorStop(1, "#aab6c2");
+    MP.bong(c, .5); c.fillStyle = gl; c.beginPath(); c.roundRect(Ttop.X - hw, Ttop.Y, 2 * hw, Tbot.Y - Ttop.Y, 6); c.fill(); MP.bong(c, 0);
+    c.strokeStyle = "#5b6877"; c.stroke();
+    // vạch chia 0 – 0,25 N và kim chỉ số
+    const y0 = Ttop.Y + 8, y1 = Tbot.Y - 8, doc = s.len ? P - s.F : P + s.F, yk2 = y0 + (y1 - y0) * Math.min(1, doc / 0.25);
+    c.fillStyle = "#17283b"; c.font = "8px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
+    for (let k = 0; k <= 25; k++) { const y = y0 + (y1 - y0) * k / 25; c.fillRect(Ttop.X - 2 - (k % 5 ? 3 : 6), y, k % 5 ? 3 : 6, 1); if (k % 10 === 0) c.fillText(MP.so(k / 100, 1), Ttop.X - 9, y + 3); }
+    c.fillStyle = "#c8441b"; c.fillRect(Ttop.X - 2, yk2 - 1, 12, 3);
+    // móc dưới lực kế nối xuống khung dây
+    const H = cam.chieu(0, yk, 0);
+    c.strokeStyle = "#2b3440"; c.lineWidth = 2; c.beginPath(); c.moveTo(Tbot.X, Tbot.Y); c.lineTo(H.X, H.Y); c.stroke(); c.lineWidth = 1;
     // khung dây (trong mặt phẳng z = 0), cạnh dưới nằm giữa hai cực
     const K = [[0, yk], [-dx, yk - 0.45], [-dx, yd], [dx, yd], [dx, yk - 0.45]].map(function (q) { return cam.chieu(q[0], q[1], 0); });
     c.strokeStyle = "#b5651d"; c.lineWidth = 4; c.beginPath(); K.forEach(function (p, i) { if (i) c.lineTo(p.X, p.Y); else c.moveTo(p.X, p.Y); }); c.closePath(); c.stroke(); c.lineWidth = 1;
