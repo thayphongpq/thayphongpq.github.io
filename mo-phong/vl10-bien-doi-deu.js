@@ -84,6 +84,17 @@
   function nutChay() { $("chay").innerHTML = chay ? "<span class='vi'>Tạm dừng</span><span class='en'>Pause</span>" : "<span class='vi'>Chạy</span><span class='en'>Run</span>"; }
   $("chay").addEventListener("click", function () { if (t >= TMAX) t = 0; chay = !chay; nutChay(); if (chay) { truoc = performance.now(); requestAnimationFrame(vong); } });
   $("lai").addEventListener("click", function () { chay = false; t = 0; nutChay(); veHet(); });
+  const du = [];
+  function bang() {
+    const b = $("bang"); b.textContent = "";
+    du.forEach(function (z, i) {
+      const tr = document.createElement("tr");
+      [String(i + 1), MP.so(z.v0, 1), MP.so(z.a, 1), MP.so(z.t, 2), MP.so(z.v, 2), MP.so(z.d, 2), MP.so(z.v * z.v - z.v0 * z.v0, 2), MP.so(2 * z.a * z.d, 2)].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
+      b.appendChild(tr);
+    });
+  }
+  $("ghi").addEventListener("click", function () { du.push({ v0: v0(), a: a(), t: t, v: C.vBdd(v0(), a(), t), d: C.dBdd(v0(), a(), t) }); bang(); });
+  $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
   MP.khiDoiNgu(veHet);
   window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 200); ctxDt = MP.ve(dt, 640, 420); veHet(); });
   nhan();

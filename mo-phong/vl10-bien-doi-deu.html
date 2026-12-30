@@ -28,6 +28,16 @@
         <canvas id="dt" width="640" height="420" aria-label="Đồ thị vận tốc và độ dịch chuyển theo thời gian"></canvas>
         <div class="ket-qua" id="kq-dt"></div>
       </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>v_0 (m/s)</th><th>a (m/s²)</th><th>t (s)</th><th>v (m/s)</th><th>d (m)</th><th>v² − v_0² (m²/s²)</th><th>2ad (m²/s²)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <p class="phu"><span class="vi">Tạm dừng ở vài thời điểm rồi bấm Ghi số đo. Hai cột cuối luôn bằng nhau: v² − v₀² = 2ad.</span><span class="en dong">Pause at a few moments and record each one. The last two columns always match: v² − v₀² = 2ad.</span></p>
+      </div>
     </section>
     <section>
       <div class="hop dieu-khien">
@@ -43,6 +53,8 @@
         <div class="hang-nut">
           <button type="button" class="nut nut--ly" id="chay"><span class="vi">Chạy</span><span class="en">Run</span></button>
           <button type="button" class="nut nut--phu" id="lai"><span class="vi">Về t = 0</span><span class="en">Reset</span></button>
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
         </div>
         <div class="so-lieu" id="so-lieu"></div>
         <p class="cong-thuc" id="pt"></p>
@@ -70,6 +82,6 @@
 <footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. v = v₀ + at; d = v₀t + at²/2; trục Ox chiều dương sang phải.</span><span class="en dong">Simulation written for Góc Lý - Tin. v = v₀ + at; d = v₀t + at²/2; the positive direction is to the right.</span></footer>
 <script src="chung.js?v=5"></script>
 <script src="loi/co-hoc-10.js?v=1"></script>
-<script src="vl10-bien-doi-deu.js?v=2"></script>
+<script src="vl10-bien-doi-deu.js?v=3"></script>
 </body>
 </html>
