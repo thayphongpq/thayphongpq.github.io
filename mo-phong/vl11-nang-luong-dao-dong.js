@@ -56,7 +56,7 @@
     c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     c.fillText("−A", X(-a), g.y + g.h + 14); c.fillText("A", X(a), g.y + g.h + 14);
     // cột năng lượng
-    const cot = [["Wđ", s.Wd, MAU.Wd, MP.t("Động năng", "Kinetic")], ["Wt", s.Wt, MAU.Wt, MP.t("Thế năng", "Potential")], ["W", s.W, MAU.W, MP.t("Cơ năng", "Total")]];
+    const cot = [["W_đ", s.Wd, MAU.Wd, MP.t("Động năng", "Kinetic")], ["W_t", s.Wt, MAU.Wt, MP.t("Thế năng", "Potential")], ["W", s.W, MAU.W, MP.t("Cơ năng", "Total")]];
     const bx = 460, bw = 44, by = 270, bh = 210;
     c.strokeStyle = "#17283b"; c.beginPath(); c.moveTo(bx - 10, by); c.lineTo(bx + 3 * (bw + 14), by); c.stroke();
     cot.forEach(function (q, i) {
@@ -85,13 +85,13 @@
        { kieu: "duong", diem: ds.Wd, mau: MAU.Wd }, { kieu: "duong", diem: ds.Wt, mau: MAU.Wt }]);
     c.strokeStyle = "#17283b"; c.setLineDash([2, 3]); c.beginPath(); c.moveTo(ham.X(tc), 14); c.lineTo(ham.X(tc), 200); c.stroke(); c.setLineDash([]);
     c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    let x = 70; [["Wđ", MAU.Wd], ["Wt", MAU.Wt], ["W", MAU.W]].forEach(function (q) { c.fillStyle = q[1]; c.fillRect(x, 226, 14, 4); c.fillStyle = "#17283b"; c.fillText(q[0], x + 18, 232); x += 52; });
+    let x = 70; [["W_đ", MAU.Wd], ["W_t", MAU.Wt], ["W", MAU.W]].forEach(function (q) { c.fillStyle = q[1]; c.fillRect(x, 226, 14, 4); c.fillStyle = "#17283b"; c.fillText(q[0], x + 18, 232); x += 52; });
     c.fillStyle = "#5b6877"; c.font = "11px 'Be Vietnam Pro', Arial";
-    c.fillText("T = " + f(P, 3) + " s · " + MP.t("Wđ, Wt có chu kì T/2", "KE, PE repeat every T/2"), x, 232, 630 - x);
+    c.fillText("T = " + f(P, 3) + " s · " + MP.t("W_đ, W_t có chu kì T/2", "KE, PE repeat every T/2"), x, 232, 630 - x);
   }
   function soLieu() {
     const s = trangThai(t), o = $("so-lieu"); o.textContent = "";
-    [["t", f(t, 3) + " s"], ["x", f(s.x * 100, 2) + " cm"], ["v", f(s.v, 3) + " m/s"], ["Wđ = ½mv²", f(s.Wd * 1000, 2) + " mJ"], ["Wt = ½kx²", f(s.Wt * 1000, 2) + " mJ"], ["W = ½kA²", f(s.W * 1000, 2) + " mJ"]].forEach(function (q) {
+    [["t", f(t, 3) + " s"], ["x", f(s.x * 100, 2) + " cm"], ["v", f(s.v, 3) + " m/s"], ["W_đ = ½mv²", f(s.Wd * 1000, 2) + " mJ"], ["W_t = ½kx²", f(s.Wt * 1000, 2) + " mJ"], ["W = ½kA²", f(s.W * 1000, 2) + " mJ"]].forEach(function (q) {
       const d = document.createElement("div"), sm = document.createElement("small"), b = document.createElement("b");
       sm.textContent = q[0]; b.textContent = q[1]; d.appendChild(sm); d.appendChild(b); o.appendChild(d);
     });
@@ -104,10 +104,10 @@
       b.appendChild(tr);
     });
     let vi, en;
-    if (!du.length) { vi = "Bấm Tạm dừng ở vài vị trí khác nhau rồi Ghi số đo. So sánh cột Wđ + Wt."; en = "Pause at a few different positions and record each one. Compare the KE + PE column."; }
+    if (!du.length) { vi = "Bấm Tạm dừng ở vài vị trí khác nhau rồi Ghi số đo. So sánh cột W_đ + W_t."; en = "Pause at a few different positions and record each one. Compare the KE + PE column."; }
     else {
       const z = du[du.length - 1], W = 0.5 * z.k * z.A * z.A * 1000;
-      vi = "Wđ + Wt = " + f((z.Wd + z.Wt) * 1000, 2) + " mJ, bằng W = ½kA² = " + f(W, 2) + " mJ: bỏ qua ma sát thì cơ năng được bảo toàn.";
+      vi = "W_đ + W_t = " + f((z.Wd + z.Wt) * 1000, 2) + " mJ, bằng W = ½kA² = " + f(W, 2) + " mJ: bỏ qua ma sát thì cơ năng được bảo toàn.";
       en = "KE + PE = " + f((z.Wd + z.Wt) * 1000, 2) + " mJ, equal to W = ½kA² = " + f(W, 2) + " mJ: with no friction, mechanical energy is conserved.";
     }
     $("kq-dt").innerHTML = "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>";

@@ -28,7 +28,7 @@
     c.fillStyle = "#17283b"; c.beginPath(); c.arc(O[0], O[1], 4, 0, 7); c.fill();
     // cột năng lượng
     const e = C.nangLuong(th, om, m(), L(), G), W0 = C.nangLuong(th0(), 0, m(), L(), G).w, H = 250, day = 330;
-    [[e.wd, "#c8441b", MP.t("Động năng", "KE"), "Wđ"], [e.wt, "#2a5d8f", MP.t("Thế năng", "PE"), "Wt"], [e.w, "#0b7a75", MP.t("Cơ năng", "Total"), "W"]].forEach(function (b, i) {
+    [[e.wd, "#c8441b", MP.t("Động năng", "KE"), "W_đ"], [e.wt, "#2a5d8f", MP.t("Thế năng", "PE"), "W_t"], [e.w, "#0b7a75", MP.t("Cơ năng", "Total"), "W"]].forEach(function (b, i) {
       const bx = 445 + i * 62, bh = W0 > 0 ? b[0] / W0 * H : 0;
       c.fillStyle = "#e4ebf2"; c.fillRect(bx, day - H, 40, H);
       c.fillStyle = b[1]; c.beginPath(); c.roundRect(bx, day - bh, 40, bh, 4); c.fill();
