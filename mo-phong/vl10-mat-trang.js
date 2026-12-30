@@ -58,10 +58,10 @@
   function so(e) {
     const moc = 6 + e / 15, lan = moc + 12;
     $("so-lieu").innerHTML =
-      "<div><b>" + MP.t("Ngày âm lịch", "Lunar day") + "</b><br>" + ngay() + "</div>" +
-      "<div><b>" + MP.t("Góc cách Mặt Trời", "Angle from the Sun") + "</b><br>" + Math.round(e) + "°</div>" +
-      "<div><b>" + MP.t("Trăng mọc ≈", "Moonrise ≈") + "</b><br>" + gio(moc) + "</div>" +
-      "<div><b>" + MP.t("Trăng lặn ≈", "Moonset ≈") + "</b><br>" + gio(lan) + "</div>";
+      "<div><small>" + MP.t("Ngày âm lịch", "Lunar day") + "</small><b>" + ngay() + "</b></div>" +
+      "<div><small>" + MP.t("Góc cách Mặt Trời", "Angle from the Sun") + "</small><b>" + Math.round(e) + "°</b></div>" +
+      "<div><small>" + MP.t("Trăng mọc ≈", "Moonrise ≈") + "</small><b>" + gio(moc) + "</b></div>" +
+      "<div><small>" + MP.t("Trăng lặn ≈", "Moonset ≈") + "</small><b>" + gio(lan) + "</b></div>";
     $("ngay-ra").textContent = ngay();
   }
   function lap(t) {
