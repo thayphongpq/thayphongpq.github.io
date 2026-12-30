@@ -12,8 +12,8 @@
     const rx = X0 + 0.9 * PX, ry = YM - 4, banY = YM + 26;
     // bàn thí nghiệm: mặt gỗ, hai chân; ròng rọc kẹp ở mép bàn
     MP.bong(c); const gb = c.createLinearGradient(0, banY, 0, banY + 14); gb.addColorStop(0, "#d1a36b"); gb.addColorStop(1, "#8f6237");
-    c.fillStyle = gb; c.fillRect(0, banY, rx + 4, 14); MP.bong(c, 0);
-    c.fillStyle = "#7a5430"; c.fillRect(20, banY + 14, 14, san - banY - 14); c.fillRect(rx - 26, banY + 14, 14, san - banY - 14);
+    c.fillStyle = gb; c.fillRect(0, banY, rx - 6, 14); MP.bong(c, 0);
+    c.fillStyle = "#7a5430"; c.fillRect(20, banY + 14, 14, san - banY - 14); c.fillRect(rx - 34, banY + 14, 14, san - banY - 14);
     // máng đệm khí đặt trên bàn
     c.fillStyle = "#4c5865"; c.fillRect(X0 - 70, YM + 14, 8, banY - YM - 14); c.fillRect(rx - 40, YM + 14, 8, banY - YM - 14);
     MP.kimLoai(c, X0 - 80, YM, rx - X0 + 64, 14, true);
@@ -24,7 +24,7 @@
     for (let i = 0; i <= 80; i++) { const u = X0 + i * 0.01 * PX; c.fillRect(u, YM + 15, 1, i % 10 ? (i % 5 ? 2 : 4) : 6); }
     for (let i = 0; i <= 8; i++) c.fillText(MP.so(i / 10, 1), X0 + i * 0.1 * PX, banY + 26);
     // ròng rọc
-    c.fillStyle = "#4c5865"; c.fillRect(rx - 16, ry + 4, 22, 8); c.fillRect(rx - 4, ry, 8, banY - ry + 14);
+    c.fillStyle = "#4c5865"; c.fillRect(rx - 20, ry + 4, 20, 8); c.fillRect(rx - 13, ry + 4, 8, banY - ry + 10); c.fillRect(rx - 22, banY + 14, 18, 6);
     const gr = c.createRadialGradient(rx - 4, ry - 4, 1, rx, ry, 14); gr.addColorStop(0, "#fff"); gr.addColorStop(1, "#6b7682");
     c.fillStyle = gr; c.beginPath(); c.arc(rx, ry, 14, 0, 7); c.fill(); c.strokeStyle = "#4c5865"; c.stroke(); c.fillStyle = "#17283b"; c.beginPath(); c.arc(rx, ry, 3, 0, 7); c.fill();
     // cổng quang điện đặt tại vạch s, nối với đồng hồ đo thời gian
