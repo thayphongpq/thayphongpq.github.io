@@ -16,14 +16,22 @@
 
   function tCuoi() { return chat.biMat ? 60 : 5 * chat.T; }
   function dv() { return MP.ngu() === "en" ? chat.dvEn : chat.dv; }
+  // kí hiệu hạt nhân: số khối và nguyên tử số xếp chồng bên trái kí hiệu (chữ Unicode nhỏ dễ lẫn ⁰ với dấu độ)
+  const TREN = "⁰¹²³⁴⁵⁶⁷⁸⁹⁻", DUOI = "₀₁₂₃₄₅₆₇₈₉₋";
+  function hn(chu) {
+    let A = "", Z = "", ki = "";
+    for (const ch of chu) { const a = TREN.indexOf(ch), z = DUOI.indexOf(ch); if (a >= 0) A += a === 10 ? "−" : a; else if (z >= 0) Z += z === 10 ? "−" : z; else ki += ch; }
+    return '<span style="display:inline-flex;align-items:center;vertical-align:middle"><span style="display:inline-flex;flex-direction:column;align-items:flex-end;font-size:.62em;line-height:1.05;margin-right:1px">' +
+      '<span>' + A + '</span><span>' + Z + '</span></span><span>' + ki + '</span></span>';
+  }
   function phuongTrinh() {
     if (chat.biMat) return "X → Y + …";
-    return chat.me + " → " + chat.con + " + " + (chat.loai === "α" ? "⁴₂He (α)" : "⁰₋₁e + ⁰₀ν̄ (β⁻)");
+    return hn(chat.me) + " → " + hn(chat.con) + " + " + (chat.loai === "α" ? hn("⁴₂He") + " (α)" : hn("⁰₋₁e") + " + " + hn("⁰₀ν̄") + " (β⁻)");
   }
   function lai() {
     chat = CAC.find(function (c) { return c.ma === $("chat").value; });
     N0 = +$("n0").value; conLai = new Array(N0).fill(true); t = 0; diem = [[0, N0]]; moc = 1;
-    hang = []; veBang(); chay = false; datNut(); $("pu").textContent = phuongTrinh();
+    hang = []; veBang(); chay = false; datNut(); $("pu").innerHTML = phuongTrinh();
   }
   function datNut() {
     $("chay").innerHTML = chay ? "<span class='vi'>Tạm dừng</span><span class='en'>Pause</span>" : t > 0 ? "<span class='vi'>Chạy tiếp</span><span class='en'>Continue</span>" : "<span class='vi'>Bắt đầu</span><span class='en'>Start</span>";
@@ -47,8 +55,8 @@
     c.clearRect(0, 0, 640, 330);
     const gN = c.createRadialGradient(320, 150, 20, 320, 150, 380); gN.addColorStop(0, "#1d3a57"); gN.addColorStop(1, "#0b1826");
     c.fillStyle = gN; c.fillRect(0, 0, 640, 330);
-    const cot = Math.ceil(Math.sqrt(N0)), o = Math.min(560 / cot, 290 / cot), r = Math.max(1.6, o * 0.36);
-    const x0 = (640 - o * cot) / 2 + o / 2, y0 = 8 + o / 2;
+    const cot = Math.ceil(Math.sqrt(N0 * 600 / 290)), dong = Math.ceil(N0 / cot), o = Math.min(600 / cot, 290 / dong), r = Math.max(1.6, o * 0.36);
+    const x0 = (640 - o * cot) / 2 + o / 2, y0 = 8 + (290 - o * dong) / 2 + o / 2;
     for (let i = 0; i < N0; i++) {
       const xi = x0 + (i % cot) * o, yi = y0 + Math.floor(i / cot) * o;
       if (conLai[i]) c.drawImage(hat(r), xi - 2 * r, yi - 2 * r, 4 * r, 4 * r);
