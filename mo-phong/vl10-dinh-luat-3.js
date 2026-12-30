@@ -57,7 +57,7 @@
       c.fillStyle = "#b9c4ce"; c.beginPath(); c.arc(bx, y - 4, 2.5, 0, 6.3); c.fill();
     });
     c.fillStyle = "#fff"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    c.fillText(ten + " · " + MP.so(m, 2) + " kg", x, y + 26);
+    c.fillText(ten, x, y + 21, W + 20); c.fillText(MP.so(m, 2) + " kg", x, y + 34); // hai dòng để nhãn hai xe sát nhau không đè lên nhau
   }
   function lcd(c, x, y, w, nhan, gt) {
     c.fillStyle = "#16202b"; c.beginPath(); c.roundRect(x, y, w, 22, 3); c.fill();
