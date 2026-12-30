@@ -50,7 +50,7 @@
       day(c, [[190, T], [218, T]]); day(c, [[262, T], [290, T]]); c.lineWidth = 1;
     } else {
       c.fillStyle = "#f6efe0"; c.strokeStyle = "#3b434c"; c.lineWidth = 3; c.beginPath(); c.rect(195, T - 13, 90, 26); c.fill(); c.stroke(); c.lineWidth = 1;
-      c.fillStyle = "#17283b"; c.font = "italic 700 15px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText("R" + (k + 1), 240, T + 5);
+      c.fillStyle = "#17283b"; c.font = "italic 700 15px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText("R_" + (k + 1), 240, T + 5);
     }
     lcd(c, 458, 40, MP.t("Vôn kế", "Voltmeter"), f(u, 2), "V", "#2a5d8f");
     lcd(c, 458, 150, MP.t("Ampe kế", "Ammeter"), f(I, 3), "A", "#c8441b");
@@ -65,7 +65,7 @@
     const b = $("bang"); b.textContent = "";
     du.forEach(function (d, i) {
       const tr = document.createElement("tr");
-      [String(i + 1), MP.t(LK[d.k].den ? "Đèn" : "R" + (d.k + 1), LK[d.k].den ? "Lamp" : "R" + (d.k + 1)), f(d.U, 1), f(d.I, 3), d.I > 0 ? f(d.U / d.I, 1) : "–"].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
+      [String(i + 1), MP.t(LK[d.k].den ? "Đèn" : "R_" + (d.k + 1), LK[d.k].den ? "Lamp" : "R_" + (d.k + 1)), f(d.U, 1), f(d.I, 3), d.I > 0 ? f(d.U / d.I, 1) : "–"].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
       b.appendChild(tr);
     });
     doThi();
@@ -78,8 +78,8 @@
       if (r.length >= 2) { const dd = []; for (let u = 0; u <= 12.001; u += 0.1) dd.push([u, dong(k, u)]); ds.push({ kieu: "duong", diem: dd, mau: MAU[k], net: [6, 4] }); }
       ds.push({ kieu: "diem", diem: r.map(function (d) { return [d.U, d.I]; }), mau: MAU[k], r: 5 });
     });
-    MP.doThi(c, { x: 56, y: 16, w: 564, h: 222 }, { xMin: 0, xMax: 12, yMin: 0, yMax: 0.7, soLeY: 1, tenX: "U (V)", tenY: "I (A)" }, ds);
-    $("kq-dt").innerHTML = "<span class='vi'>Điện trở R1, R2: đường thẳng qua gốc, U/I không đổi. Đèn sợi đốt: đường cong, U/I tăng khi dây tóc nóng lên.</span><span class='en'>R1 and R2: straight lines through the origin, U/I stays the same. Filament lamp: a curve, U/I rises as the filament heats up.</span>";
+    MP.doThi(c, { x: 56, y: 16, w: 564, h: 222 }, { xMin: 0, xMax: 12, yMin: 0, yMax: 0.8, soLeY: 1, tenX: "U (V)", tenY: "I (A)" }, ds);
+    $("kq-dt").innerHTML = "<span class='vi'>Điện trở R<sub>1</sub>, R<sub>2</sub>: đường thẳng qua gốc, U/I không đổi. Đèn sợi đốt: đường cong, U/I tăng khi dây tóc nóng lên.</span><span class='en'>R<sub>1</sub> and R<sub>2</sub>: straight lines through the origin, U/I stays the same. Filament lamp: a curve, U/I rises as the filament heats up.</span>";
   }
   function nhan() { $("U-ra").textContent = f(U(), 1) + " V"; ve(); }
   $("U").addEventListener("input", nhan); $("lk").addEventListener("change", nhan);
