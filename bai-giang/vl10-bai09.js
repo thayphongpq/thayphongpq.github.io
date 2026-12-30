@@ -2778,7 +2778,7 @@ window.BAI_GIANG = {
      "tỉ lệ"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Slide thêm (sau mục IV) để kiểm chứng v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad và đồ thị v – t (Phụ lục I), đồng thời thực hiện năng lực số 5.3.NC1a (chọn, dùng phần mềm mô phỏng nhận dạng nhanh dần/chậm dần). Đã tính: t² + 4t − 32 = 0 → t = 4 s (loại −8); v = 6 m/s; 6² − 2² = 32 = 2·1·16; tỉ lệ 1: 4: 9: 16 = 1²: 2²: 3²: 4². Cần mạng: mô phỏng mở tab mới (nhập số rồi nhấn Enter); video bấm “▶ Mở ngay trên slide”. Không có mạng: thả bi trên máng nghiêng của bộ thí nghiệm, đánh dấu vị trí sau mỗi nhịp gõ thước. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề (suy luận lí thuyết), trực quan · Kĩ thuật: suy nghĩ – cặp đôi – chia sẻ, đặt câu hỏi. — Slide thêm (sau mục IV) để kiểm chứng v = v₀ + at, d = v₀t + ½at², v² − v₀² = 2ad và đồ thị v – t (Phụ lục I), đồng thời thực hiện năng lực số 5.3.NC1a (chọn, dùng phần mềm mô phỏng nhận dạng nhanh dần/chậm dần). Đã tính: t² + 4t − 32 = 0 → t = 4 s (loại −8); v = 6 m/s; 6² − 2² = 32 = 2·1·16; tỉ lệ 1: 4: 9: 16 = 1²: 2²: 3²: 4². Cần mạng: mô phỏng Góc Lý Tin mở ngay trên slide hoặc tab mới (kéo thanh trượt để đổi số liệu); video bấm “▶ Mở ngay trên slide”. Không có mạng: thả bi trên máng nghiêng của bộ thí nghiệm, đánh dấu vị trí sau mỗi nhịp gõ thước. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

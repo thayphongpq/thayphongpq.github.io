@@ -1309,7 +1309,7 @@ window.BAI_GIANG = {
       "kiem": "20/12/2026: mở thử trên trang; mỗi hạt nhân phân rã với xác suất 1 − e^(−λΔt), số hạt còn lại bám sát N₀·2^(−t/T)",
       "ds": [
        {
-        "vi": "Chọn I-131, N₀ = 2500. Bấm Bắt đầu, đọc N sau mỗi chu kì bán rã (8, 16, 24 ngày).",
+        "vi": "Chọn Iodine-131 (I-131), N₀ = 2500. Bấm Bắt đầu, đọc N sau mỗi chu kì bán rã (8, 16, 24 ngày).",
         "en": "Choose I-131, N₀ = 2500. Press Start and read N after each half-life (8, 16, 24 days)."
        },
        {

@@ -2675,7 +2675,7 @@ window.BAI_GIANG = {
      "dự đoán"
     ]
    ],
-   "meo": "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng mô phỏng Góc Lý Tin chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 8. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (5–6 phút), dùng khi còn giờ cuối tiết 1 hoặc giao học sinh làm ở nhà. Mô phỏng Góc Lý Tin chạy trên trình duyệt, không cần cài; nên mở sẵn màn hình Ma sát. Mô phỏng cho thấy ma sát nghỉ cực đại lớn hơn ma sát trượt, khớp đồ thị slide 8. Video Flipping Physics chỉ kiểm tra được tiêu đề và kênh; thầy/cô nên xem trước và chọn đoạn đo, vẽ đồ thị. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

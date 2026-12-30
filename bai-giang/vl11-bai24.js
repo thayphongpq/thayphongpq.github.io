@@ -2875,7 +2875,7 @@ window.BAI_GIANG = {
      "tải (thiết bị tiêu thụ)"
     ]
    ],
-   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng Góc Lý Tin Circuit Construction Kit: DC theo giáo án (khai thác mô phỏng Góc Lý Tin – 1.1.NC1c, “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; tên thanh trượt điện trở trong có thể khác giữa các phiên bản mô phỏng Góc Lý Tin (Battery Resistance hoặc Internal Resistance ở màn hình Lab). Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm: video thật PASCO “Lemon Battery” (YouTube WXBMxeV2lOw) + mô phỏng Mạch điện của Góc Lý Tin theo giáo án (khai thác mô phỏng Góc Lý Tin – 1.1.NC1c, “đoản mạch ảo” ở HĐ3). Thầy xem trước video để chọn đoạn chiếu; thầy thử trước các thanh trượt của mô phỏng. Số liệu pin chanh “khoảng 0,9–1 V” là giá trị thường gặp với cặp đồng – kẽm. Không có mạng: GV mô tả kết quả bằng bảng U, I trên bảng phụ, hoặc bỏ slide. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

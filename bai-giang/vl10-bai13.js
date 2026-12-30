@@ -2149,7 +2149,7 @@ window.BAI_GIANG = {
      "sợi dây"
     ]
    ],
-   "meo": "Slide thêm (năng lực số 3.1.NC1a, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng mô phỏng Góc Lý Tin dùng đơn vị ô lưới (không phải N) – coi 1 ô ứng với 1 N. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (năng lực số 3.1.NC1a, khung 3439 NLc: dùng mô phỏng kiểm chứng ΣF⃗ = 0⃗). Cần mạng: bấm “▶ Mở ngay trên slide”. Mô phỏng Tổng hợp lực của Góc Lý Tin có ba lực kế chỉ số theo N, vẽ các lực đúng tỉ lệ. Video tiếng Anh, không phải thí nghiệm SGK; thầy/cô xem trước video để chọn đoạn chiếu (chưa xem được nội dung, chỉ kiểm tra tiêu đề). Có thể dùng thay cho phần mô phỏng ở slide 14. Không có mạng: bỏ qua, làm bảng thành phần x, y ở slide 14 bằng tay. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

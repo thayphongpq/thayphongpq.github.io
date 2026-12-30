@@ -2408,7 +2408,7 @@ window.BAI_GIANG = {
      "nhiệt kế"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể, năng lực số 1.1.NC1a – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. Thẻ “Phase Changes” của cùng mô phỏng dùng lại ở slide 21. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng mô hình động học phân tử (Phụ lục I: dùng mô hình động học phân tử nêu cấu trúc ba thể, năng lực số 1.1.NC1a – phần mềm mô phỏng). Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Video buồng khói là thí nghiệm chuyển động Brown trong chất khí (SGK Hình 1.1–1.2 là hạt phấn hoa trong nước) – cùng bản chất. Không có mạng: dùng sơ đồ slide 8 và slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

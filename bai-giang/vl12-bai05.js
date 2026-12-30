@@ -2650,7 +2650,7 @@ window.BAI_GIANG = {
      "liên kết"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt nóng chảy riêng bằng dụng cụ thực hành) và nối với Bài 1 (cấu trúc của chất). Cần mạng: mô phỏng PhET nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video (chương trình National 5, Scotland) có thể dùng phễu đựng đá, đo khối lượng nước đá tan chảy xuống cốc thay cho đồ thị t – τ của SGK – cùng nguyên tắc Q = λm; thầy nên xem trước để chọn đoạn (bd/kt) và nói rõ điểm khác với SGK.",
+   "meo": "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt nóng chảy riêng bằng dụng cụ thực hành) và nối với Bài 1 (cấu trúc của chất). Cần mạng: mô phỏng Góc Lý Tin nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: bỏ qua, dùng sơ đồ slide 12 và đồ thị slide 14. Video (chương trình National 5, Scotland) có thể dùng phễu đựng đá, đo khối lượng nước đá tan chảy xuống cốc thay cho đồ thị t – τ của SGK – cùng nguyên tắc Q = λm; thầy nên xem trước để chọn đoạn (bd/kt) và nói rõ điểm khác với SGK.",
    "them": true
   },
   {

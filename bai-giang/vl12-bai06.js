@@ -2661,7 +2661,7 @@ window.BAI_GIANG = {
      "sôi cạn dần"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt hoá hơi riêng của nước bằng dụng cụ thực hành) và năng lực số 5.2.NC1b (phần mềm thí nghiệm ảo, slide 16). Cần mạng: mô phỏng PhET nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: dùng bản PhET tải sẵn (slide 16), sơ đồ slide 12 và đồ thị slide 14. Video dùng ấm điện đặt trên cân – cùng nguyên tắc với SGK (khối lượng giảm trên cân, Q = P·τ); thầy nên xem trước để chọn đoạn (bd/kt).",
+   "meo": "Slide thêm (rà soát 13/12/2026), phục vụ Phụ lục I (đo được nhiệt hoá hơi riêng của nước bằng dụng cụ thực hành) và năng lực số 5.2.NC1b (phần mềm thí nghiệm ảo, slide 16). Cần mạng: mô phỏng Góc Lý Tin nhúng trên slide hoặc mở tab mới; video mở trên slide. Không có mạng: dùng bản PhET tải sẵn (slide 16), sơ đồ slide 12 và đồ thị slide 14. Video dùng ấm điện đặt trên cân – cùng nguyên tắc với SGK (khối lượng giảm trên cân, Q = P·τ); thầy nên xem trước để chọn đoạn (bd/kt).",
    "them": true
   },
   {

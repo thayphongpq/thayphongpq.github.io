@@ -2328,7 +2328,7 @@ window.BAI_GIANG = {
      "số chỉ của cân"
     ]
    ],
-   "meo": "Slide thêm, đáp ứng yêu cầu “thực hiện thí nghiệm mô tả hướng lực từ” và năng lực số 1.1.NC1b (dùng phần mềm mô phỏng xác định hướng lực từ) của Phụ lục I/III. Cần mạng: mô phỏng Walter Fendt bấm “↗ Mở tab mới”; video bấm “▶ Mở ngay trên slide”. Video dùng cân điện tử thay cho cân đòn của SGK nhưng cùng nguyên tắc F = BIL; nếu trường có bộ “cân dòng điện” thì ưu tiên làm thật. Không có mạng: dùng hình slide 7 và slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm, đáp ứng yêu cầu “thực hiện thí nghiệm mô tả hướng lực từ” và năng lực số 1.1.NC1b (dùng phần mềm mô phỏng xác định hướng lực từ) của Phụ lục I/III. Cần mạng: mô phỏng Góc Lý Tin và video đều bấm “▶ Mở ngay trên slide”. Video dùng cân điện tử thay cho cân đòn của SGK nhưng cùng nguyên tắc F = BIL; nếu trường có bộ “cân dòng điện” thì ưu tiên làm thật. Không có mạng: dùng hình slide 7 và slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

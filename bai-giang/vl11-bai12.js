@@ -2135,7 +2135,7 @@ window.BAI_GIANG = {
            "en": "Set S₁S₂ = 5.0 cm and f = 20 Hz. The table shows λ = 1.5 cm."
           },
           {
-           "vi": "Chạm vào một điểm trên đường dao động mạnh, bấm Ghi số đo. Làm với 3 đường khác nhau.",
+           "vi": "Chạm vào một điểm trên đường dao động mạnh, bấm Ghi điểm M. Làm với 3 đường khác nhau.",
            "en": "Tap a point on a strongly vibrating line and press Record reading. Do this on 3 different lines."
           },
           {

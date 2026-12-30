@@ -2464,7 +2464,7 @@ window.BAI_GIANG = {
      "nối tiếp / song song"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng Góc Lý Tin Circuit Construction Kit: DC (1.1.NC1a – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần mô phỏng Góc Lý Tin chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Đọc nhãn thiết bị; trao đổi cặp — Slide thêm: video thật KQED QUEST (YouTube 8XvLc6VlpI8) + mô phỏng Mạch điện của Góc Lý Tin (1.1.NC1a – khai thác nội dung số trong video, mô phỏng). Video là thử nghiệm so sánh thực tế (KQED là đài truyền hình công cộng, có uy tín); thầy xem trước – nếu video không hiện số đo công suất, dùng để hỏi định tính (độ sáng, nhiệt). Phần mô phỏng Góc Lý Tin chuẩn bị cho bài tập 1 (đèn nối tiếp sáng yếu, song song sáng bình thường). Không có mạng: bỏ slide, hoặc biểu diễn hai bóng pin 3 V nối tiếp/song song. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

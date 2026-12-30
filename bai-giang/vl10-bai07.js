@@ -2664,7 +2664,7 @@ window.BAI_GIANG = {
      "đi ra xa"
     ]
    ],
-   "meo": "Slide thêm (sau mục III) để học sinh thấy đồ thị d – t “thật” (Phụ lục I: nhận biết hình dạng đồ thị, mô tả chuyển động đều/đứng yên/chiều dương – âm; vẽ đồ thị từ số liệu đo). Cần mạng: mô phỏng oPhysics mở ở tab mới; video bấm “▶ Mở ngay trên slide”. Mô phỏng có thêm đồ thị v – t và a – t: chỉ cho học sinh để ý đồ thị vị trí, giữ a = 0 (gia tốc học ở Bài 8). Đã tính: 2 m/s · 5 s = 10 m. Video Flipping Physics khá dài, chỉ chiếu đoạn đi bộ vẽ đồ thị. Không có mạng: cho một học sinh đi bộ trước lớp (đi đều – dừng – quay lại), cả lớp vẽ phác đồ thị d – t. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (sau mục III) để học sinh thấy đồ thị d – t “thật” (Phụ lục I: nhận biết hình dạng đồ thị, mô tả chuyển động đều/đứng yên/chiều dương – âm; vẽ đồ thị từ số liệu đo). Cần mạng: mô phỏng Góc Lý Tin mở ngay trên slide hoặc tab mới; video bấm “▶ Mở ngay trên slide”. Mô phỏng có thêm đồ thị v – t và a – t: chỉ cho học sinh để ý đồ thị vị trí, giữ a = 0 (gia tốc học ở Bài 8). Đã tính: 2 m/s · 5 s = 10 m. Video Flipping Physics khá dài, chỉ chiếu đoạn đi bộ vẽ đồ thị. Không có mạng: cho một học sinh đi bộ trước lớp (đi đều – dừng – quay lại), cả lớp vẽ phác đồ thị d – t. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

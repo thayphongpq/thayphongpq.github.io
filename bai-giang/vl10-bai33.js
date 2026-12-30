@@ -2777,7 +2777,7 @@ window.BAI_GIANG = {
      "bài thực hành"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng định luật Hooke (Phụ lục I: thiết kế phương án và tiến hành thí nghiệm tìm mối liên hệ giữa lực đàn hồi và độ biến dạng; trung thực khi ghi số liệu). Đã tính: 20/200 = 0,1 m; 40/200 = 0,2 m. Mô phỏng mô phỏng Góc Lý Tin nhúng được trên slide; video mở ngay trên slide. Không có mạng: dùng thí nghiệm thật slide 13 và đồ thị slide 14. Trong mô phỏng Góc Lý Tin “Displacement” là độ biến dạng Δl của lò xo. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng định luật Hooke (Phụ lục I: thiết kế phương án và tiến hành thí nghiệm tìm mối liên hệ giữa lực đàn hồi và độ biến dạng; trung thực khi ghi số liệu). Đã tính: 20/200 = 0,1 m; 40/200 = 0,2 m. Mô phỏng Góc Lý Tin nhúng được trên slide; video mở ngay trên slide. Không có mạng: dùng thí nghiệm thật slide 13 và đồ thị slide 14. Trong mô phỏng Góc Lý Tin, bấm Treo thêm 1 quả hoặc Bỏ bớt 1 quả rồi đọc độ biến dạng Δl trên thước. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,

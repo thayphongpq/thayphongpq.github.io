@@ -2179,7 +2179,7 @@ window.BAI_GIANG = {
      "bộ chỉ thị"
     ]
    ],
-   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 1.2.NC1a (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (mô phỏng Góc Lý Tin) và “▶ Mở ngay trên slide” (video). Mô phỏng mô phỏng Góc Lý Tin có đèn và vôn kế, không vẽ đồ thị; đồ thị hình sin xem trên dao động kí trong video. Thầy chạy thử trước màn hình Generator và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (góc thí nghiệm) sau phần I – minh hoạ yêu cầu “mô tả phương pháp tạo ra dòng điện xoay chiều” và năng lực số 1.2.NC1a (thấy suất điện động biến thiên hình sin). Cần mạng: “↗ Mở tab mới” (mô phỏng Góc Lý Tin) và “▶ Mở ngay trên slide” (video). Mô phỏng Máy phát điện của Góc Lý Tin vẽ đồ thị suất điện động hình sin; video cho thấy dao động kí thật. Thầy chạy thử trước mô phỏng và xem trước video để chọn đoạn chiếu. Có mô hình máy phát quay tay ở phòng thí nghiệm thì cho học sinh quay thử trước. Không có mạng: bỏ qua slide này. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 8,

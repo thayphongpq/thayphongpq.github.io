@@ -2298,7 +2298,7 @@ window.BAI_GIANG = {
      "chuyển động chậm"
     ]
    ],
-   "meo": "Slide thêm (phụ lục: mô tả mô hình sóng điện từ, năng lực số 3.1.NC1a – đánh giá dữ liệu từ mô phỏng). Cần mạng: mô phỏng Walter Fendt mở ở tab mới (không nhúng được), video mở ngay trên slide. Không có mạng: dùng hình slide 12 và trò chơi “dây chuyền” ở slide 11. Mô phỏng chỉ là mô hình: tốc độ bị làm chậm, mũi tên chỉ biểu diễn độ lớn và hướng của trường (nối với bước 3 ở slide 10). Video là thí nghiệm biểu diễn của trường đại học; chưa xem được nội dung chi tiết, thầy/cô xem trước để chọn đoạn. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (phụ lục: mô tả mô hình sóng điện từ, năng lực số 3.1.NC1a – đánh giá dữ liệu từ mô phỏng). Cần mạng: mô phỏng Góc Lý Tin và video đều mở ngay trên slide. Không có mạng: dùng hình slide 12 và trò chơi “dây chuyền” ở slide 11. Mô phỏng chỉ là mô hình: tốc độ bị làm chậm, mũi tên chỉ biểu diễn độ lớn và hướng của trường (nối với bước 3 ở slide 10). Video là thí nghiệm biểu diễn của trường đại học; chưa xem được nội dung chi tiết, thầy/cô xem trước để chọn đoạn. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

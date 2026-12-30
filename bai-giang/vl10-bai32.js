@@ -2551,7 +2551,7 @@ window.BAI_GIANG = {
      "trục quay"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực hướng tâm là hợp lực (Phụ lục I: định nghĩa, đặc điểm lực hướng tâm; nhận diện lực hướng tâm khi vật quay tròn; tác phong khoa học khi xử lí số liệu mô phỏng). Mô hình đu quay Walter Fendt chỉ mở tab mới; nhập số vào ô rồi nhấn Enter. Video mở ngay trên slide. Không có mạng: dùng hình con lắc nón slide 12 và hoạt động quay cục tẩy slide 6. Nếu thiếu giờ, chỉ chạy mô phỏng 3 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026) để kiểm chứng lực hướng tâm là hợp lực (Phụ lục I: định nghĩa, đặc điểm lực hướng tâm; nhận diện lực hướng tâm khi vật quay tròn; tác phong khoa học khi xử lí số liệu mô phỏng). Mô phỏng chuyển động tròn của Góc Lý Tin mở ngay trên slide hoặc tab mới; nhập số vào ô rồi nhấn Enter. Video mở ngay trên slide. Không có mạng: dùng hình con lắc nón slide 12 và hoạt động quay cục tẩy slide 6. Nếu thiếu giờ, chỉ chạy mô phỏng 3 phút. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 3,

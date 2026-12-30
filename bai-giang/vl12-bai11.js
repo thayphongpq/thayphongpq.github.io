@@ -1919,7 +1919,7 @@ window.BAI_GIANG = {
          "kiem": "20/12/2026: mở thử trên trang; p = nRT/V với nR = 0,01 J/K: 30 cm³, 27 °C cho 1,00·10⁵ Pa",
          "ds": [
           {
-           "vi": "Đặt lần lượt năm trạng thái (V; t): (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Mỗi lần đọc áp kế và bấm Ghi số đo.",
+           "vi": "Đặt lần lượt năm trạng thái (V; t): (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Mỗi lần đọc áp kế và bấm Ghi trạng thái.",
            "en": "Set five states (V; t) in turn: (30 cm³; 27 °C), (20; 27), (20; 87), (40; 100), (15; 0). Read the gauge and press Record reading each time."
           },
           {
@@ -2028,7 +2028,7 @@ window.BAI_GIANG = {
      "giữ không đổi"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước thao tác kéo thành hộp và Hold Constant. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật; phục vụ NLd (kiểm thử, điều chỉnh p, V, T để kết quả khớp phương trình). Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Mô phỏng có dao động số liệu nên p·w/T chỉ gần bằng nhau; nên đợi số chỉ áp kế ổn định rồi mới đọc. Thầy thử trước hai thanh trượt thể tích và nhiệt độ của mô phỏng. Video (mới kiểm tra tiêu đề, kênh qua oEmbed) minh hoạ Hoạt động 2 tr.45 – quá trình đẳng tích; thầy xem trước để chọn đoạn chiếu. Không có mạng: bỏ slide này, dùng đồ thị slide 10. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

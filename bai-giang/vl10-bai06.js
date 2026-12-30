@@ -2439,7 +2439,7 @@ window.BAI_GIANG = {
      "thời gian chắn cổng"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026), dùng cuối Tiết 1 hoặc giao xem ở nhà trước Tiết 2. Video 1 (tiếng Việt) đúng thí nghiệm SGK: máng nghiêng, nam châm điện, cổng quang điện, đồng hồ hiện số. Video 2 (tiếng Anh, GCSE – Anh) dùng xe lăn và hai light gates: cho thấy tốc độ ở cổng sau lớn hơn → bổ sung cho nhận xét ở slide 18 (bi lăn xuống máng thực ra nhanh dần). Bài là bài thực hành nên không dùng mô phỏng (không tìm được mô phỏng cổng quang điện trong các nguồn được phép: mô phỏng Góc Lý Tin, oPhysics, GeoGebra, walter-fendt). Đã tính lại câu hỏi: 0,020 / 0,040 = 0,50 m/s. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (13/12/2026), dùng cuối Tiết 1 hoặc giao xem ở nhà trước Tiết 2. Video 1 (tiếng Việt) đúng thí nghiệm SGK: máng nghiêng, nam châm điện, cổng quang điện, đồng hồ hiện số. Video 2 (tiếng Anh, GCSE – Anh) dùng xe lăn và hai light gates: cho thấy tốc độ ở cổng sau lớn hơn → bổ sung cho nhận xét ở slide 18 (bi lăn xuống máng thực ra nhanh dần). Mô phỏng Đo tốc độ bằng cổng quang của Góc Lý Tin dùng khi thiếu dụng cụ; có bộ thí nghiệm thật thì làm thật trước. Đã tính lại câu hỏi: 0,020 / 0,040 = 0,50 m/s. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

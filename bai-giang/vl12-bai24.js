@@ -1935,7 +1935,7 @@ window.BAI_GIANG = {
      "vượt tầm kiểm soát"
     ]
    ],
-   "meo": "Slide thêm (13/12/2026) minh hoạ bộ phận chính của nhà máy điện hạt nhân (Phụ lục I: vai trò, an toàn vận hành; SGK tr.114–115). Không có mô phỏng phân hạch miễn phí trên các nền tảng được phép (mô phỏng Góc Lý Tin “Nuclear Fission” chỉ còn bản Java cũ) → dùng 2 video thật: mô hình bẫy chuột (Harvard) và lò nghiên cứu TRIGA thật. Bấm “▶ Mở ngay trên slide”. Video TRIGA chỉ vài giây chớp sáng: chiếu 2 lần. Ánh sáng xanh là bức xạ Cherenkov (electron rất nhanh trong nước) – chỉ giới thiệu, không phải nội dung SGK. Lò TRIGA là lò nghiên cứu, an toàn nhờ thiết kế tự giảm công suất khi nóng lên. Hệ số nhân neutron k chỉ nêu miệng (Bài 22). Không có mạng: dùng sơ đồ slide 8 và hỏi miệng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (13/12/2026) minh hoạ bộ phận chính của nhà máy điện hạt nhân (Phụ lục I: vai trò, an toàn vận hành; SGK tr.114–115). Dùng mô phỏng Lò phản ứng hạt nhân của Góc Lý Tin (kéo thanh điều khiển, xem công suất) và 2 video thật: mô hình bẫy chuột (Harvard) và lò nghiên cứu TRIGA thật. Bấm “▶ Mở ngay trên slide”. Video TRIGA chỉ vài giây chớp sáng: chiếu 2 lần. Ánh sáng xanh là bức xạ Cherenkov (electron rất nhanh trong nước) – chỉ giới thiệu, không phải nội dung SGK. Lò TRIGA là lò nghiên cứu, an toàn nhờ thiết kế tự giảm công suất khi nóng lên. Hệ số nhân neutron k chỉ nêu miệng (Bài 22). Không có mạng: dùng sơ đồ slide 8 và hỏi miệng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

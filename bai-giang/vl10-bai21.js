@@ -38,8 +38,8 @@ window.BAI_GIANG = {
   "thietBi": {
    "gv": [
     {
-     "vi": "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng PhET và video (slide 11) và hoạt động năng lực số, AI (slide 18–19).",
-     "en": "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the PhET simulation and the video (slide 11) and the digital-skills and AI tasks (slides 18–19)."
+     "vi": "Máy tính, ti vi (hoặc máy chiếu), loa; bài giảng song ngữ này; mạng Internet cho mô phỏng của Góc Lý Tin và video (slide 11) và hoạt động năng lực số, AI (slide 18–19).",
+     "en": "Computer, TV (or projector), speakers; this bilingual slideshow; Internet for the Góc Lý Tin simulation and the video (slide 11) and the digital-skills and AI tasks (slides 18–19)."
     },
     {
      "vi": "Bộ thí nghiệm đĩa moment (nếu có) hoặc thước dài, giá đỡ, quả cân; phiếu học tập (thước OA, ngẫu lực số 4, cân bằng tổng quát số 5); bảng phụ cho 4 nhóm.",
@@ -616,8 +616,8 @@ window.BAI_GIANG = {
      "en": "Make a hypothesis and test it by experiment (or watch one); state the principle of moments; record data honestly. Use the principle of moments for a seesaw problem; consolidate the moment arm and the moment."
     },
     "noiDung": {
-     "vi": "Đĩa moment: bỏ F₁, bỏ F₂, dịch lực dọc giá; bảng 2 lần đo (0,4 = 0,4; 0,5 = 0,5); quy tắc moment, ΣM = 0; thanh 30 N · 0,4 m = 20 N · 0,6 m; mô phỏng PhET “Cân bằng” và video thí nghiệm thật (phần thêm). Bập bênh P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1,5 m; câu hỏi 10 N·m, 20 cm → 50 N; trò Đúng/Sai 4 câu (phần thêm).",
-     "en": "The moment disc: remove F₁, remove F₂, move a force along its line; two trials (0.4 = 0.4; 0.5 = 0.5); the principle of moments, ΣM = 0; 30 N × 0.4 m = 20 N × 0.6 m; the PhET Balancing Act simulation and a real experiment video (extra). A seesaw: P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1.5 m; 10 N·m at 20 cm → 50 N; a four-statement True/False game (extra)."
+     "vi": "Đĩa moment: bỏ F₁, bỏ F₂, dịch lực dọc giá; bảng 2 lần đo (0,4 = 0,4; 0,5 = 0,5); quy tắc moment, ΣM = 0; thanh 30 N · 0,4 m = 20 N · 0,6 m; mô phỏng Moment lực của Góc Lý Tin và video thí nghiệm thật (phần thêm). Bập bênh P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1,5 m; câu hỏi 10 N·m, 20 cm → 50 N; trò Đúng/Sai 4 câu (phần thêm).",
+     "en": "The moment disc: remove F₁, remove F₂, move a force along its line; two trials (0.4 = 0.4; 0.5 = 0.5); the principle of moments, ΣM = 0; 30 N × 0.4 m = 20 N × 0.6 m; the Góc Lý Tin moment simulation and a real experiment video (extra). A seesaw: P₁ = 200 N, P₂ = 300 N, d₂ = 1 m → d₁ = 1.5 m; 10 N·m at 20 cm → 50 N; a four-statement True/False game (extra)."
     },
     "sanPham": {
      "vi": "Bảng số liệu nhóm; phát biểu quy tắc moment lực; kết quả kiểm tra dự đoán trên mô phỏng (m₁d₁ = m₂d₂). Lời giải d₁ = 1,5 m; đáp án 50 N; câu trả lời Đúng/Sai có sửa câu sai.",
@@ -625,8 +625,8 @@ window.BAI_GIANG = {
     },
     "toChuc": {
      "chuyenGiao": {
-      "vi": "GV yêu cầu các nhóm nêu giả thuyết, làm thí nghiệm đĩa moment hoặc quan sát bảng số liệu và điền tích F·d (slide 9); nếu còn thời gian, giao nhóm dự đoán vị trí vật trên mô phỏng PhET rồi gỡ giá đỡ kiểm tra (slide 11). GV giao câu a, b bài bập bênh cho cá nhân (slide 12); tổ chức trò Đúng/Sai bằng thẻ (slide 13) nếu còn giờ.",
-      "en": "T asks groups to state a hypothesis, then do the moment-disc experiment or study the data table and fill in the products F·d (slide 9); if there is time, groups predict where to put the masses in the PhET simulation, then remove the supports to check (slide 11). T gives parts a and b of the seesaw problem to individual Ss (slide 12); if there is time, T runs the True/False card game (slide 13).",
+      "vi": "GV yêu cầu các nhóm nêu giả thuyết, làm thí nghiệm đĩa moment hoặc quan sát bảng số liệu và điền tích F·d (slide 9); nếu còn thời gian, giao nhóm dự đoán vị trí quả nặng trên mô phỏng Moment lực của Góc Lý Tin rồi dịch quả nặng kiểm tra (slide 11). GV giao câu a, b bài bập bênh cho cá nhân (slide 12); tổ chức trò Đúng/Sai bằng thẻ (slide 13) nếu còn giờ.",
+      "en": "T asks groups to state a hypothesis, then do the moment-disc experiment or study the data table and fill in the products F·d (slide 9); if there is time, groups predict where to put the masses in the Góc Lý Tin moment simulation, then move the masses to check (slide 11). T gives parts a and b of the seesaw problem to individual Ss (slide 12); if there is time, T runs the True/False card game (slide 13).",
       "noi": [
        [
         "What is your hypothesis? Write it down before you start.",
@@ -643,8 +643,8 @@ window.BAI_GIANG = {
       ]
      },
      "thucHien": {
-      "vi": "Nhóm đo, ghi số liệu, tính F₁d₁ và F₂d₂; trên mô phỏng, ghi dự đoán vào vở trước khi gỡ giá đỡ; xem đoạn video thí nghiệm thật. Học sinh tự giải 3 phút, so với bạn bên cạnh; giơ thẻ Đúng/Sai trong 15 giây mỗi câu.",
-      "en": "Groups measure, record the data and calculate F₁d₁ and F₂d₂; in the simulation, they write their prediction before removing the supports; they watch a video of a real experiment. Ss work individually for 3 minutes and compare with a partner; they show True/False cards, 15 seconds for each statement.",
+      "vi": "Nhóm đo, ghi số liệu, tính F₁d₁ và F₂d₂; trên mô phỏng, ghi dự đoán d₂ vào vở trước khi dịch quả nặng; xem đoạn video thí nghiệm thật. Học sinh tự giải 3 phút, so với bạn bên cạnh; giơ thẻ Đúng/Sai trong 15 giây mỗi câu.",
+      "en": "Groups measure, record the data and calculate F₁d₁ and F₂d₂; in the simulation, they write their prediction of d₂ before moving the masses; they watch a video of a real experiment. Ss work individually for 3 minutes and compare with a partner; they show True/False cards, 15 seconds for each statement.",
       "noi": [
        [
         "Record your data honestly, even if the numbers are not equal.",
@@ -2282,8 +2282,8 @@ window.BAI_GIANG = {
      "Dịch quả nặng tới khi thanh nằm ngang."
     ],
     [
-     "First predict, then remove the supports and watch the plank.",
-     "Dự đoán trước, rồi gỡ giá đỡ và quan sát tấm ván."
+     "First predict d₂, then move the masses and watch the lever.",
+     "Dự đoán d₂ trước, rồi dịch quả nặng và quan sát thanh."
     ],
     [
      "Real measurements always have small errors. Be honest with your data.",
@@ -2292,9 +2292,9 @@ window.BAI_GIANG = {
    ],
    "hoiGV": [
     [
-     "Why do we remove the supports only after placing the masses?",
-     "Vì sao chỉ gỡ giá đỡ sau khi đã đặt vật?",
-     "To test the prediction: only then do the moments alone decide the balance (để kiểm tra dự đoán)."
+     "Why do we write down d₂ before moving the masses?",
+     "Vì sao phải ghi d₂ dự đoán trước khi dịch quả nặng?",
+     "To test the prediction honestly: the lever then checks the principle of moments for us (để kiểm tra dự đoán một cách trung thực)."
     ]
    ],
    "lenh": [
@@ -2303,15 +2303,15 @@ window.BAI_GIANG = {
      "Dự đoán trước. Ghi dự đoán vào vở."
     ],
     [
-     "Remove the supports and check.",
-     "Gỡ giá đỡ và kiểm tra."
+     "Move the masses and check.",
+     "Dịch quả nặng và kiểm tra."
     ]
    ],
    "tu": [
     [
-     "plank",
-     "/plæŋk/",
-     "tấm ván"
+     "lever",
+     "/ˈliːvə/",
+     "đòn bẩy, thanh"
     ],
     [
      "prediction",
@@ -2319,12 +2319,12 @@ window.BAI_GIANG = {
      "dự đoán"
     ],
     [
-     "support",
-     "/səˈpɔːt/",
-     "giá đỡ"
+     "pivot",
+     "/ˈpɪvət/",
+     "điểm tựa, trục quay"
     ]
    ],
-   "meo": "Phần thêm, phục vụ yêu cầu “thiết lập giả thuyết và thực hiện thí nghiệm kiểm chứng quy tắc moment lực” (Phụ lục I). Mô phỏng mô phỏng Góc Lý Tin chạy trên trình duyệt; nút “Mở ngay trên slide” nhúng được mô phỏng Góc Lý Tin và YouTube, nút “Mở tab mới” dùng khi mạng chậm. Không có mạng: dùng thước, bút chì làm điểm tựa và các đồng xu giống nhau (số đồng xu thay cho khối lượng). Video là nguồn tham khảo bên ngoài – thầy/cô xem trước toàn bộ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm, phục vụ yêu cầu “thiết lập giả thuyết và thực hiện thí nghiệm kiểm chứng quy tắc moment lực” (Phụ lục I). Mô phỏng Góc Lý Tin chạy trên trình duyệt; nút “Mở ngay trên slide” nhúng được mô phỏng Góc Lý Tin và YouTube, nút “Mở tab mới” dùng khi mạng chậm. Không có mạng: dùng thước, bút chì làm điểm tựa và các đồng xu giống nhau (số đồng xu thay cho khối lượng). Video là nguồn tham khảo bên ngoài – thầy/cô xem trước toàn bộ. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

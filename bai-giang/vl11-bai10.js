@@ -2581,7 +2581,7 @@ window.BAI_GIANG = {
      "vùng nén"
     ]
    ],
-   "meo": "Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm biểu diễn thật (không phải bài giảng của người khác) – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng mô phỏng Góc Lý Tin “Sóng âm” bản tiếng Việt dùng thay khi thiếu thiết bị. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu một lần đo trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm biểu diễn thật (không phải bài giảng của người khác) – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng Dao động kí của Góc Lý Tin (song ngữ) dùng thay khi thiếu thiết bị. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu một lần đo trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 14,

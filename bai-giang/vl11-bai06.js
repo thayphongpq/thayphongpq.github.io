@@ -2239,7 +2239,7 @@ window.BAI_GIANG = {
      "tần số góc"
     ]
    ],
-   "meo": "Phần thêm (năng lực số 1.1.NC1c – đánh giá dữ liệu từ mô phỏng, video). Có bộ thí nghiệm Hình 6.3 thì làm thật trước, mô phỏng/video dùng khi không có dụng cụ hoặc để thấy đồ thị biên độ. Mô phỏng Walter Fendt: ω₀ = √(50/0,5) = 10 rad/s (đã tính lại); giá trị nhập có thể bị giới hạn trong phạm vi của applet – nếu không đặt được 50 N/m, chọn k và m sao cho tính được ω₀ rồi quét quanh ω₀. Video thuộc kênh cá nhân (không phải bài giảng): thầy xem trước để chọn đoạn chiếu. Nút ▶ Mở ngay trên slide cần mạng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (năng lực số 1.1.NC1c – đánh giá dữ liệu từ mô phỏng, video). Có bộ thí nghiệm Hình 6.3 thì làm thật trước, mô phỏng/video dùng khi không có dụng cụ hoặc để thấy đồ thị biên độ. Mô phỏng Cộng hưởng của Góc Lý Tin có tần số riêng 1 Hz: quét f quanh 1 Hz sẽ thấy biên độ lớn nhất; b càng lớn thì đỉnh cộng hưởng càng thấp. Video thuộc kênh cá nhân (không phải bài giảng): thầy xem trước để chọn đoạn chiếu. Nút ▶ Mở ngay trên slide cần mạng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 5,

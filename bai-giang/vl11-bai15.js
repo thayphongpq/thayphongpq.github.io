@@ -2386,7 +2386,7 @@ window.BAI_GIANG = {
      "dọc"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thực hành theo nhóm hoặc luân phiên theo trạm — Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm trong phòng thí nghiệm (kênh UniServe Science – thư viện video thí nghiệm của các trường đại học Úc), không phải bài giảng của người khác – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng Walter Fendt (bản tiếng Anh, không có bản tiếng Việt) lấy v = 343,5 m/s ở 20 °C, bỏ qua đường kính ống: 343,5/(4 · 0,17) = 505 Hz. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu tìm vị trí to nhất lần 1 trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): Thực hành theo nhóm hoặc luân phiên theo trạm — Slide thêm đầu tiết 2, trước khi các nhóm đo. Video là thí nghiệm trong phòng thí nghiệm (kênh UniServe Science – thư viện video thí nghiệm của các trường đại học Úc), không phải bài giảng của người khác – chỉ kiểm tra được tiêu đề, kênh qua oEmbed, thầy xem trước để chọn đoạn. Mô phỏng Tốc độ âm của Góc Lý Tin (song ngữ) tính cả phần hiệu chỉnh đầu ống: ở 25 °C, 500 Hz, cộng hưởng tại l₁ ≈ 16,1 cm và l₂ ≈ 50,7 cm, nên λ/2 = l₂ − l₁ ≈ 34,6 cm, v ≈ 346 m/s. Không có mạng hoặc thiếu giờ: bỏ qua, GV làm mẫu tìm vị trí to nhất lần 1 trên bộ dụng cụ thật. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 14,

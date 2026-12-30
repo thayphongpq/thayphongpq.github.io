@@ -2064,7 +2064,7 @@ window.BAI_GIANG = {
      "bếp, đèn đun"
     ]
    ],
-   "meo": "Phần thêm (5–8 phút), dùng khi có mạng. Mô phỏng mô phỏng Góc Lý Tin chạy trên trình duyệt, không cần cài đặt; nếu không có mạng, bỏ slide này – hoạt động cốc nhôm (slide 7) đã đủ yêu cầu cần đạt. Video không lời (khoảng 1 phút), giáo viên tự dẫn. Có thể nối với slide 9: nhiệt truyền theo nhiệt độ, không theo nội năng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Phần thêm (5–8 phút), dùng khi có mạng. Mô phỏng Góc Lý Tin chạy trên trình duyệt, không cần cài đặt; nếu không có mạng, bỏ slide này – hoạt động cốc nhôm (slide 7) đã đủ yêu cầu cần đạt. Video không lời (khoảng 1 phút), giáo viên tự dẫn. Có thể nối với slide 9: nhiệt truyền theo nhiệt độ, không theo nội năng. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

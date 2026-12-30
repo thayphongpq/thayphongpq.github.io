@@ -2209,8 +2209,8 @@ window.BAI_GIANG = {
      "Dự đoán trước. Ghi lại dự đoán."
     ],
     [
-     "Read the width before and after heating.",
-     "Đọc bề rộng hộp trước và sau khi đun nóng."
+     "Read the volume scale before and after heating.",
+     "Đọc thang thể tích trước và sau khi đun nóng."
     ],
     [
      "Watch carefully. I will play it again.",
@@ -2234,7 +2234,7 @@ window.BAI_GIANG = {
      "giữ không đổi"
     ]
    ],
-   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật. Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Trong mô phỏng Góc Lý Tin bề rộng hộp tỉ lệ với thể tích (chiều cao, chiều sâu không đổi), nên đọc bề rộng là đủ so sánh V; T đọc trên nhiệt kế của mô phỏng (K). Thầy nên thử trước thao tác Hold Constant → Pressure ↕V. Thầy xem trước video để chọn đoạn chiếu (mới kiểm tra tiêu đề và kênh qua oEmbed); nếu thiếu giờ chỉ chiếu đoạn nhúng nước nóng. Không có mạng: dùng Bảng kết quả slide 8. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm theo yêu cầu dùng thí nghiệm mô phỏng miễn phí và video thật. Cần mạng: bấm “↗ Mở tab mới” (mô phỏng Góc Lý Tin) hoặc “▶ Mở ngay trên slide” (video). Trong mô phỏng Góc Lý Tin chọn Quá trình: Đẳng áp, thể tích đọc trên thang của xi lanh, nhiệt độ đọc trên nhiệt kế của mô phỏng. Thầy nên thử trước thao tác chọn Đẳng áp và kéo thanh nhiệt độ. Thầy xem trước video để chọn đoạn chiếu (mới kiểm tra tiêu đề và kênh qua oEmbed); nếu thiếu giờ chỉ chiếu đoạn nhúng nước nóng. Không có mạng: dùng Bảng kết quả slide 8. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 6,

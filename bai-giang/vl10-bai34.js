@@ -2657,7 +2657,7 @@ window.BAI_GIANG = {
      "kilôpaxcan (kPa)"
     ]
    ],
-   "meo": "Slide thêm (rà soát 13/12/2026): minh hoạ p = p_a + ρgh của slide 14 và chuẩn bị hoạt động năng lực số 5.3.NC1a ở slide 19 (học sinh mở lại mô phỏng để ghi bảng p theo h). Mô phỏng: mô phỏng Góc Lý Tin “Under Pressure” (bản HTML5, ?locale=en). Video: kênh YouTube Physics Rox by Ms Hoo (đã kiểm tra tiêu đề bằng oEmbed). Không có mạng: làm trực tiếp bằng chai nhựa đục 3 lỗ ở 3 độ cao (slide 12). Đã tính: 9 800 Pa/m; 1 000·9,8·2 = 19 600 Pa. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
+   "meo": "Slide thêm (rà soát 13/12/2026): minh hoạ p = p_a + ρgh của slide 14 và chuẩn bị hoạt động năng lực số 5.3.NC1a ở slide 19 (học sinh mở lại mô phỏng để ghi bảng p theo h). Mô phỏng: Áp suất chất lỏng của Góc Lý Tin (song ngữ). Video: kênh YouTube Physics Rox by Ms Hoo (đã kiểm tra tiêu đề bằng oEmbed). Không có mạng: làm trực tiếp bằng chai nhựa đục 3 lỗ ở 3 độ cao (slide 12). Đã tính: 9 800 Pa/m; 1 000·9,8·2 = 19 600 Pa. — Dùng mô phỏng của Góc Lý Tin (bấm ▶ Mở ngay trên slide); video thí nghiệm thật ở khối bên dưới."
   },
   {
    "phut": 4,
