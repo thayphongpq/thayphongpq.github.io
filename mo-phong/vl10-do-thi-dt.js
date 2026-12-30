@@ -64,7 +64,7 @@
   function soLieu() {
     const vs = chay ? chay.v : v(), st = trang(t, vs);
     $("so-lieu").innerHTML = "<div><small>t</small><b>" + f(t, 1) + " s</b></div><div><small>v</small><b>" + f(st.v, 1) + " m/s</b></div><div><small>d</small><b>" + f(st.d, 1) + " m</b></div><div><small>s</small><b>" + f(st.s, 1) + " m</b></div>" +
-      "<div><small>v<sub>tb</sub> = d/t</small><b>" + (t > 0 ? f(st.d / t, 2) : "–") + " m/s</b></div><div><small>𝑣<sub>tb</sub> = s/t</small><b>" + (t > 0 ? f(st.s / t, 2) : "–") + " m/s</b></div>";
+      "<div><small><span class='vi'>Vận tốc TB</span><span class='en'>Average velocity</span> = d/t</small><b>" + (t > 0 ? f(st.d / t, 2) : "–") + " m/s</b></div><div><small><span class='vi'>Tốc độ TB</span><span class='en'>Average speed</span> = s/t</small><b>" + (t > 0 ? f(st.s / t, 2) : "–") + " m/s</b></div>";
   }
   function veHet() { ve(); doThi(); soLieu(); }
   function nhan() {
