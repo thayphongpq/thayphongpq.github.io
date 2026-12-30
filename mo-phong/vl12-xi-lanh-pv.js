@@ -7,7 +7,7 @@
   const W = 640, H = 420, n = 0.01, Rk = 8.31, RC = 3, A = Math.PI * RC * RC, HC = 22;
   const cv = $("cv"), dt = $("dt");
   let ctx = MP.ve(cv, W, H), ctxDt = MP.ve(dt, W, 300);
-  const cam = BC.mayQuay(cv, { cx: 300, cy: 225, k: 10.5, yaw: 0.5, pitch: 0.28, f: 90 });
+  const cam = BC.mayQuay(cv, { cx: 300, cy: 220, k: 12.5, yaw: 0.5, pitch: 0.28, f: 90 });
   cam.tuXoay = false;
   let V = 0.25, T = 300, tach = 0, tachDich = 0, vet = [], diem = [];
   const f = function (q, k) { const r = MP.so(q, k); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
