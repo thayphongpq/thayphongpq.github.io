@@ -45,7 +45,7 @@
     c.beginPath(); c.moveTo(x, y + dai); c.lineTo(x - 5, y + dai - 9); c.lineTo(x + 5, y + dai - 9); c.fill(); c.lineWidth = 1;
     c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = ben < 0 ? "right" : "left";
     c.fillStyle = "rgba(255,255,255,.85)"; const w = c.measureText(nhan).width + 6;
-    const yc = y + Math.max(dai, 30);
+    const yc = Math.min(y + Math.max(dai, 30), SAN - 6);
     c.fillRect(ben < 0 ? x - 8 - w : x + 6, yc - 14, w, 16);
     c.fillStyle = mau; c.fillText(nhan, ben < 0 ? x - 11 : x + 9, yc - 2);
   }
@@ -91,14 +91,14 @@
 
     // trọng tâm G và trọng lực
     if ($("hienG").checked) {
-      const k = 14; // px trên 1 N
+      const k = 10; // px trên 1 N
       const pT = man(h.thuoc.x, h.thuoc.y, a);
       muiTen(c, pT[0], pT[1], MT * G * k, "#2a5d8f", MP.t("P thước", "W ruler") + " = " + f(MT * G, 2) + " N", 1);
       if (h.C) { const pB = man(h.xB, h.yB, a); muiTen(c, pB[0], pB[1], h.mB * G * k, "#8a3fb0", MP.t("P búa", "W hammer") + " = " + f(h.mB * G, 2) + " N", -1); }
       const pG = man(h.xG, h.yG, a);
       c.strokeStyle = "rgba(200,68,27,.7)"; c.setLineDash([5, 4]); c.beginPath(); c.moveTo(OX, 20); c.lineTo(OX, SAN); c.stroke(); c.setLineDash([]);
       c.fillStyle = "#c8441b"; c.strokeStyle = "#fff"; c.lineWidth = 2; c.beginPath(); c.arc(pG[0], pG[1], 6, 0, 2 * Math.PI); c.fill(); c.stroke(); c.lineWidth = 1;
-      c.font = "italic 700 15px Cambria, serif"; c.textAlign = "left"; c.fillStyle = "#c8441b"; c.fillText("G", pG[0] + 9, pG[1] + 5);
+      c.font = "italic 700 15px Cambria, serif"; c.textAlign = "left"; c.fillStyle = "rgba(255,255,255,.85)"; c.fillRect(pG[0] + 8, pG[1] - 8, 14, 17); c.fillStyle = "#c8441b"; c.fillText("G", pG[0] + 9, pG[1] + 5);
     }
     // dòng trạng thái
     c.textAlign = "left"; c.font = "600 13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#17283b";
