@@ -177,11 +177,15 @@
     const di = document.createTreeWalker(goc, NodeFilter.SHOW_TEXT, {
       acceptNode: function (n) {
         const cha = n.parentNode; if (!cha || /^(SCRIPT|STYLE|OPTION|TEXTAREA|TITLE|SUB|CODE|PRE)$/.test(cha.nodeName)) return NodeFilter.FILTER_REJECT;
+        if (/\d,\d/.test(n.nodeValue) && cha.closest && cha.closest(".en")) return NodeFilter.FILTER_ACCEPT;
         CHI_SO.lastIndex = 0; const co = CHI_SO.test(n.nodeValue); CHI_SO.lastIndex = 0; return co ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
       }
     });
     const ds = []; while (di.nextNode()) ds.push(di.currentNode);
     ds.forEach(function (n) {
+      // phần tiếng Anh dùng dấu chấm thập phân: 3,0 s thành 3.0 s
+      if (/\d,\d/.test(n.nodeValue) && n.parentNode.closest && n.parentNode.closest(".en")) n.nodeValue = n.nodeValue.replace(/(\d),(?=\d)/g, "$1.");
+      CHI_SO.lastIndex = 0; if (!CHI_SO.test(n.nodeValue)) { CHI_SO.lastIndex = 0; return; }
       const t = n.nodeValue, frag = document.createDocumentFragment(); let cuoi = 0, m; CHI_SO.lastIndex = 0;
       while ((m = CHI_SO.exec(t))) {
         frag.appendChild(document.createTextNode(t.slice(cuoi, m.index + 1)));
