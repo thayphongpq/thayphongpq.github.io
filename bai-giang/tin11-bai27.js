@@ -209,7 +209,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Nền xanh trong phim trường để làm gì?", en: "What is the green background for?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai27/tin11-h27-1.svg", alt: "Diễn viên đứng trước nền xanh", chu: { vi: "Hình 27.1. Ảnh với nền xanh (hình vẽ mô phỏng)", en: "Figure 27.1. A photo with a green background (drawn simulation)" } }],
+          [{ hinh: "tin11-bai27/tin11-h27-1.svg", w: 520, h: 260, alt: "Diễn viên đứng trước nền xanh", chu: { vi: "Hình 27.1. Ảnh với nền xanh (hình vẽ mô phỏng)", en: "Figure 27.1. A photo with a green background (drawn simulation)" } }],
           [{ p: { vi: "Khi chỉnh sửa ảnh, em muốn làm gì? Khi làm phim, vì sao cảnh quay thường có nền xanh?", en: "What do you want to do when you edit photos? Why do film scenes often use a green background?" } },
           { ds: [
             { vi: "Nền một màu, khác hẳn màu nhân vật: phần mềm dễ chọn và xoá nền.", en: "One background colour, very different from the actor: easy for the software to select and remove." },
@@ -246,7 +246,7 @@ window.BAI_GIANG = {
             { vi: "Hộp **Layers** ở góc dưới bên phải: thêm, xoá, đổi thứ tự lớp.", en: "The **Layers** dialog, bottom right: add, delete and reorder layers." },
             { vi: "Lớp hiển thị **từ dưới lên**; hình **con mắt**: lớp hiện; kéo thả để đổi thứ tự.", en: "Layers are displayed **from bottom to top**; the **eye** icon: the layer is shown; drag to reorder." }
           ] }],
-          [{ hinh: "tin11-bai27/tin11-h27-2.svg", alt: "Hộp Layer với ba lớp LSC, SK, Org", chu: { vi: "Hình 27.2. Hộp Layer (vẽ theo bản mới)", en: "Figure 27.2. The Layers dialog (new version)" } },
+          [{ hinh: "tin11-bai27/tin11-h27-2.svg", w: 520, h: 280, alt: "Hộp Layer với ba lớp LSC, SK, Org", chu: { vi: "Hình 27.2. Hộp Layer (vẽ theo bản mới)", en: "Figure 27.2. The Layers dialog (new version)" } },
           { hoi: { cau: { vi: "Trong Hình 27.2, lớp nào bị ẩn?", en: "In Figure 27.2, which layer is hidden?" }, chon: [{ vi: "LSC", en: "LSC" }, { vi: "SK", en: "SK" }, { vi: "Org", en: "Org" }], dung: 2, giai: { vi: "Org không có hình con mắt; LSC và SK được hiển thị, SK đang được chọn.", en: "Org has no eye icon; LSC and SK are shown, and SK is selected." } } }]
         ] }
       ],
@@ -296,7 +296,7 @@ window.BAI_GIANG = {
             { vi: "Mặc định chỉ **lớp dưới cùng** không có kênh alpha. Thêm: nháy phải lớp → **Add Alpha Channel** (SGK in “Chanel” là lỗi).", en: "By default only the **bottom layer** has no alpha channel. To add one: right-click the layer → **Add Alpha Channel**." },
             { vi: "**Màu nổi (Foreground):** màu của nét vẽ. **Màu nền (Background):** màu giấy vẽ. **Color Picker** (ống hút) lấy màu từ một điểm ảnh.", en: "**Foreground:** the colour you paint with. **Background:** the paper colour. **Color Picker** (dropper) takes a colour from a pixel." }
           ] }],
-          [{ hinh: "tin11-bai27/tin11-h27-4.svg", alt: "Kết quả xoá trên lớp có và không có kênh alpha", chu: { vi: "Hình 27.4. Xoá trên lớp có/không có kênh alpha", en: "Figure 27.4. Erasing on a layer with and without an alpha channel" } },
+          [{ hinh: "tin11-bai27/tin11-h27-4.svg", w: 520, h: 250, alt: "Kết quả xoá trên lớp có và không có kênh alpha", chu: { vi: "Hình 27.4. Xoá trên lớp có/không có kênh alpha", en: "Figure 27.4. Erasing on a layer with and without an alpha channel" } },
           { hoi: { cau: { vi: "Lớp 1 hoa, 2 táo, 3 bàn (từ dưới lên); chỉ lớp 2 có alpha, Opacity đều 100. Em thấy gì?", en: "Layers 1 flower, 2 apple, 3 table (bottom up); only layer 2 has alpha, all Opacity 100. What do you see?" }, chon: [{ vi: "Cả ba hình", en: "All three" }, { vi: "Chỉ chiếc bàn", en: "Only the table" }, { vi: "Hoa và táo", en: "The flower and the apple" }], dung: 1, giai: { vi: "Lớp 3 trên cùng không có alpha nên che kín.", en: "The top layer 3 has no alpha, so it covers everything." } } }]
         ] }
       ],
@@ -332,9 +332,9 @@ window.BAI_GIANG = {
             { vi: "Lỗi: chưa Ctrl + nháy chọn nguồn thì công cụ không biết sao chép từ đâu.", en: "Mistake: without Ctrl + click there is no source to copy from." },
             { vi: "Lỗi: dùng Heal sát lá cây bị lem màu (SGK ghi Hình 27.7a, đúng là 27.7b).", en: "Mistake: Heal next to the leaves smudges (the textbook says Figure 27.7a; it is 27.7b)." }
           ] }],
-          [{ hinh: "tin11-bai27/tin11-h27-5.svg", alt: "Ảnh có dây điện và vạch đen", chu: { vi: "Hình 27.5. Ảnh cần sửa (mô phỏng)", en: "Figure 27.5. The photo to repair (simulation)" } },
-          { hinh: "tin11-bai27/tin11-h27-6.svg", alt: "Xoá dây điện bằng Heal", chu: { vi: "Hình 27.6. Xoá dây điện bằng Heal", en: "Figure 27.6. Removing the power line with Heal" } },
-          { hinh: "tin11-bai27/tin11-h27-7.svg", alt: "So sánh Heal và Clone", chu: { vi: "Hình 27.7. Kết quả Heal và Clone", en: "Figure 27.7. Heal compared with Clone" } }]
+          [{ hinh: "tin11-bai27/tin11-h27-5.svg", w: 520, h: 300, alt: "Ảnh có dây điện và vạch đen", chu: { vi: "Hình 27.5. Ảnh cần sửa (mô phỏng)", en: "Figure 27.5. The photo to repair (simulation)" } },
+          { hinh: "tin11-bai27/tin11-h27-6.svg", w: 520, h: 230, alt: "Xoá dây điện bằng Heal", chu: { vi: "Hình 27.6. Xoá dây điện bằng Heal", en: "Figure 27.6. Removing the power line with Heal" } },
+          { hinh: "tin11-bai27/tin11-h27-7.svg", w: 520, h: 220, alt: "So sánh Heal và Clone", chu: { vi: "Hình 27.7. Kết quả Heal và Clone", en: "Figure 27.7. Heal compared with Clone" } }]
         ] }
       ],
       giang: [["Heal for open sky, Clone with a small brush near the leaves.", "Heal cho vùng trời rộng, Clone cọ nhỏ ở gần lá cây."]],
@@ -370,8 +370,8 @@ window.BAI_GIANG = {
             dau: [{ vi: "Vị trí", en: "Position" }, { vi: "Lớp", en: "Layer" }],
             hang: [[{ vi: "Trên cùng", en: "Top" }, "phong_canh"], [{ vi: "Giữa", en: "Middle" }, "bau_troi"], [{ vi: "Dưới cùng", en: "Bottom" }, { vi: "ảnh gốc", en: "original" }]]
           } }],
-          [{ hinh: "tin11-bai27/tin11-h27-8.svg", alt: "Cánh đồng hoa trời xám và sau khi cắt nền trời", chu: { vi: "Hình 27.8, 27.9. Trước và sau khi cắt nền trời", en: "Figures 27.8, 27.9. Before and after clearing the sky" } },
-          { hinh: "tin11-bai27/tin11-h27-10.svg", alt: "Đổ màu chuyển cho lớp nền trời và ảnh hoàn chỉnh", chu: { vi: "Hình 27.10, 27.11. Đổ màu chuyển và ảnh hoàn chỉnh", en: "Figures 27.10, 27.11. The gradient and the final photo" } },
+          [{ hinh: "tin11-bai27/tin11-h27-8.svg", w: 520, h: 230, alt: "Cánh đồng hoa trời xám và sau khi cắt nền trời", chu: { vi: "Hình 27.8, 27.9. Trước và sau khi cắt nền trời", en: "Figures 27.8, 27.9. Before and after clearing the sky" } },
+          { hinh: "tin11-bai27/tin11-h27-10.svg", w: 520, h: 230, alt: "Đổ màu chuyển cho lớp nền trời và ảnh hoàn chỉnh", chu: { vi: "Hình 27.10, 27.11. Đổ màu chuyển và ảnh hoàn chỉnh", en: "Figures 27.10, 27.11. The gradient and the final photo" } },
           { ds: [
             { vi: "Lỗi: quên Add Alpha Channel thì Clear tô màu nền.", en: "Mistake: without Add Alpha Channel, Clear paints the background colour." },
             { vi: "Lỗi: lớp bau_troi nằm trên thì che mất cánh đồng.", en: "Mistake: bau_troi on top hides the field." }

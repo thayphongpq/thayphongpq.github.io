@@ -330,7 +330,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Khoá chính, khoá ngoài, khoá cấm trùng lặp", en: "Primary, foreign and unique keys" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai18/tin11-h18-1.svg", alt: "Các bảng của CSDL âm nhạc và các liên kết khoá", chu: { vi: "Minh hoạ: các bảng và liên kết khoá", en: "Illustration: the tables and key links" } }],
+          [{ hinh: "tin11-bai18/tin11-h18-1.svg", w: 520, h: 330, alt: "Các bảng của CSDL âm nhạc và các liên kết khoá", chu: { vi: "Minh hoạ: các bảng và liên kết khoá", en: "Illustration: the tables and key links" } }],
           [{ bang: {
             dau: [{ vi: "Khoá", en: "Key" }, { vi: "Trong CSDL âm nhạc", en: "In the music database" }],
             hang: [

@@ -214,7 +214,7 @@ window.BAI_GIANG = {
             { vi: "Biểu tượng chờ khi tải: vòng tròn quay, đồng hồ cát, thanh chạy.", en: "Loading icons: a spinning circle, an hourglass, a progress bar." },
             { vi: "Bảng quảng cáo điện tử.", en: "Electronic billboards." }
           ] }],
-          [{ hinh: "tin11-bai28/tin11-h28-5.svg", alt: "Vòng tròn tạo bởi 8 nét", chu: { vi: "Hình 28.5. Hình tròn tạo bởi các nét", en: "Figure 28.5. A circle made of strokes" } },
+          [{ hinh: "tin11-bai28/tin11-h28-5.svg", w: 520, h: 250, alt: "Vòng tròn tạo bởi 8 nét", chu: { vi: "Hình 28.5. Hình tròn tạo bởi các nét", en: "Figure 28.5. A circle made of strokes" } },
           { hoi: { cau: { vi: "Vòng tròn quay gồm 8 nét cần mấy ảnh thành phần?", en: "How many component images does an 8-stroke spinning circle need?" }, chon: [{ vi: "1", en: "1" }, { vi: "8", en: "8" }, { vi: "16", en: "16" }], dung: 1, giai: { vi: "8 ảnh giống nhau, mỗi ảnh có một nét khác màu dịch đi một vị trí.", en: "8 similar images, each with one different stroke moved one place on." } } }]
         ] }
       ],
@@ -249,8 +249,8 @@ window.BAI_GIANG = {
               [{ vi: "Gộp lớp", en: "Merge layers" }, { vi: "nháy phải → **Merge Down** (gộp với lớp ngay dưới)", en: "right-click → **Merge Down** (joins with the layer below)" }]
             ] } },
           { p: { vi: "Khoá: điểm ảnh (Lock pixels), vị trí và kích thước (Lock position and size), kênh alpha (Lock alpha channel). SGK giao diện cũ: dòng Lock và ô dây xích.", en: "Lock: pixels, position and size, alpha channel. The textbook shows the old Lock row and chain box." } }],
-          [{ hinh: "tin11-bai28/tin11-h28-1.svg", alt: "Các thuộc tính khoá", chu: { vi: "Hình 28.1. Các thuộc tính khoá (bản mới)", en: "Figure 28.1. Lock options (new version)" } },
-          { hinh: "tin11-bai28/tin11-h28-2.svg", alt: "Bốn lớp ảnh", chu: { vi: "Hình 28.2. Bốn lớp ảnh", en: "Figure 28.2. Four layers" } },
+          [{ hinh: "tin11-bai28/tin11-h28-1.svg", w: 520, h: 210, alt: "Các thuộc tính khoá", chu: { vi: "Hình 28.1. Các thuộc tính khoá (bản mới)", en: "Figure 28.1. Lock options (new version)" } },
+          { hinh: "tin11-bai28/tin11-h28-2.svg", w: 520, h: 250, alt: "Bốn lớp ảnh", chu: { vi: "Hình 28.2. Bốn lớp ảnh", en: "Figure 28.2. Four layers" } },
           { hoi: { cau: { vi: "Trong Hình 28.2, lớp nào không Merge Down được?", en: "In Figure 28.2, which layer cannot Merge Down?" }, chon: [{ vi: "Lớp 1 (trên cùng)", en: "Layer 1 (top)" }, { vi: "Lớp 4 (dưới cùng)", en: "Layer 4 (bottom)" }, { vi: "Lớp đang ẩn", en: "The hidden layer" }], dung: 1, giai: { vi: "Bên dưới lớp 4 không còn lớp nào. Thử trên máy với lớp ẩn để tự kiểm tra.", en: "There is no layer below layer 4. Try the hidden layer on the computer to check." } } }]
         ] }
       ],
@@ -269,7 +269,7 @@ window.BAI_GIANG = {
             { vi: "Tích **As animation**; **Loop forever** để lặp; ô **Delay between frames when unspecified** cho khung chưa đặt thời gian.", en: "Tick **As animation**; **Loop forever** to repeat; **Delay between frames when unspecified** for frames with no time." }
           ] },
           { p: { vi: "Lớp vượt khung ảnh: GIMP báo khi xuất, nháy **Crop**.", en: "Layers larger than the image: GIMP warns on export; click **Crop**." } }],
-          [{ hinh: "tin11-bai28/tin11-h28-3.svg", alt: "Hộp thoại xuất tệp ảnh động", chu: { vi: "Hình 28.3. Hộp thoại xuất gif (nhãn bản mới)", en: "Figure 28.3. The gif export dialog (new labels)" } },
+          [{ hinh: "tin11-bai28/tin11-h28-3.svg", w: 520, h: 380, alt: "Hộp thoại xuất tệp ảnh động", chu: { vi: "Hình 28.3. Hộp thoại xuất gif (nhãn bản mới)", en: "Figure 28.3. The gif export dialog (new labels)" } },
           { ds: [
             { vi: "Lỗi: nghĩ lớp trên cùng hiện trước.", en: "Mistake: thinking the top layer comes first." },
             { vi: "Lỗi: quên As animation, gif không chuyển động.", en: "Mistake: forgetting As animation; the gif does not move." }
@@ -303,7 +303,7 @@ window.BAI_GIANG = {
             { vi: "Lớp dưới cùng là **lớp nền**; hình chuyển dần từ lớp 2 lên lớp trên cùng.", en: "The bottom layer is the **background**; the picture changes from layer 2 up to the top layer." },
             { vi: "Giữa hai lớp gốc liền nhau có một số khung hình trung gian (ô **Intermediate frames**), tạo bằng cách hoà trộn lớp nguồn, lớp đích và lớp nền.", en: "Between two neighbouring source layers there are some intermediate frames (**Intermediate frames**), made by mixing the source, target and background layers." }
           ] }],
-          [{ hinh: "tin11-bai28/tin11-h28-4.svg", alt: "Danh sách sáu lớp Frame 1 đến Frame 6", chu: { vi: "Hình 28.4. Danh sách lớp ảnh", en: "Figure 28.4. The layer list" } },
+          [{ hinh: "tin11-bai28/tin11-h28-4.svg", w: 520, h: 300, alt: "Danh sách sáu lớp Frame 1 đến Frame 6", chu: { vi: "Hình 28.4. Danh sách lớp ảnh", en: "Figure 28.4. The layer list" } },
           { hoi: { cau: { vi: "5 lớp, Blend với 5 khung trung gian: GIMP tạo bao nhiêu khung trung gian (theo SGK)?", en: "5 layers, Blend with 5 intermediate frames: how many intermediate frames (following the textbook)?" }, chon: [{ vi: "20", en: "20" }, { vi: "15", en: "15" }, { vi: "25", en: "25" }], dung: 1, giai: { vi: "Lớp 1 là nền; 4 lớp gốc có 3 chỗ chuyển; 3 × 5 = 15. Tuỳ chọn khác của GIMP có thể cho số khác: thử trên máy.", en: "Layer 1 is the background; 4 source layers give 3 changes; 3 × 5 = 15. Other GIMP options may give a different number: try it." } } }]
         ] }
       ],
@@ -334,7 +334,7 @@ window.BAI_GIANG = {
             { vi: "**Duplicate Layers** → **Flip** (Shift+F) Vertical → **Merge Down**: 2 nét.", en: "**Duplicate Layers** → **Flip** (Shift+F) Vertical → **Merge Down**: 2 strokes." },
             { vi: "Duplicate → **Unified Transform** (Shift+T) xoay 45° → Merge Down: 4 nét; lặp lại với 90°: 8 nét.", en: "Duplicate → **Unified Transform** (Shift+T) rotate 45° → Merge Down: 4 strokes; repeat with 90°: 8 strokes." }
           ] }],
-          [{ hinh: "tin11-bai28/tin11-h28-6.svg", alt: "Các bước vẽ hình tròn", chu: { vi: "Hình 28.6. Các bước vẽ hình tròn", en: "Figure 28.6. Steps to draw the circle" } },
+          [{ hinh: "tin11-bai28/tin11-h28-6.svg", w: 520, h: 230, alt: "Các bước vẽ hình tròn", chu: { vi: "Hình 28.6. Các bước vẽ hình tròn", en: "Figure 28.6. Steps to draw the circle" } },
           { p: { vi: "Ý tưởng: mỗi lần nhân đôi, biến đổi, gộp xuống thì số nét gấp đôi mà vẫn chỉ còn một lớp: 1 → 2 → 4 → 8.", en: "The idea: each duplicate, transform and merge doubles the strokes but keeps one layer: 1 → 2 → 4 → 8." } }]
         ] }
       ],
@@ -367,7 +367,7 @@ window.BAI_GIANG = {
             { vi: "Lặp lại thêm 6 lần: 8 lớp, mỗi lớp một nét khác màu.", en: "Repeat 6 more times: 8 layers, each with one different stroke." },
             { vi: "**Xoá Layer 1**; File → Export As **Waiting.gif**, tích As animation, Loop forever → Export.", en: "**Delete Layer 1**; File → Export As **Waiting.gif**, tick As animation and Loop forever → Export." }
           ] }],
-          [{ hinh: "tin11-bai28/tin11-h28-7.svg", alt: "Tám lớp ảnh của biểu tượng chờ", chu: { vi: "Hình 28.7. Các lớp ảnh dùng làm ảnh động", en: "Figure 28.7. The layers of the animation" } },
+          [{ hinh: "tin11-bai28/tin11-h28-7.svg", w: 520, h: 140, alt: "Tám lớp ảnh của biểu tượng chờ", chu: { vi: "Hình 28.7. Các lớp ảnh dùng làm ảnh động", en: "Figure 28.7. The layers of the animation" } },
           { ds: [
             { vi: "Quên xoá Layer 1: thêm một khung không có nét khác màu.", en: "Forgetting to delete Layer 1 adds a frame with no different stroke." },
             { vi: "SGK đặt màu nhạt, đậm ngược với hình vẽ: chỉ cần nét được chọn khác màu.", en: "The textbook's colours are the reverse of its pictures: the chosen stroke just needs a different colour." }

@@ -277,7 +277,7 @@ window.BAI_GIANG = {
             { vi: "Chạy trên Windows, Linux, macOS, Unix.", en: "Runs on Windows, Linux, macOS and Unix." },
             { vi: "**Phần mềm chủ** (mysqld) chạy thường trực như một dịch vụ, lưu CSDL, thực hiện truy vấn. **Phần mềm khách** gửi truy vấn, nhận kết quả, tại chỗ hoặc từ xa.", en: "The **server** (mysqld) runs as a service, stores databases and runs queries. A **client** sends queries and gets results, locally or remotely." }
           ] }],
-          [{ hinh: "tin11-bai17/tin11-h17-1.svg", alt: "Máy chủ MySQL và các phần mềm khách", chu: { vi: "Minh hoạ: máy chủ MySQL và các phần mềm khách", en: "Illustration: the MySQL server and its clients" } }]
+          [{ hinh: "tin11-bai17/tin11-h17-1.svg", w: 520, h: 330, alt: "Máy chủ MySQL và các phần mềm khách", chu: { vi: "Minh hoạ: máy chủ MySQL và các phần mềm khách", en: "Illustration: the MySQL server and its clients" } }]
         ] }
       ],
       giang: [["The server stores and answers; the client asks. Like a library desk and its readers.", "Máy chủ lưu và trả lời; phần mềm khách hỏi. Giống quầy thư viện và bạn đọc."]],
@@ -343,7 +343,7 @@ window.BAI_GIANG = {
             { vi: "Tạo CSDL, bảng, nhập dữ liệu bằng chuột; vẫn gõ được SQL.", en: "Create databases and tables and enter data with the mouse; you can still type SQL." },
             { vi: "Hai bản: **Installer** (cài đặt) và **Portable** (giải nén là chạy). Đổi tiếng Việt: Tools → Preferences → General → Vietnamese.", en: "Two versions: **Installer** and **Portable** (unzip and run). Vietnamese: Tools → Preferences → General → Vietnamese." }
           ] }],
-          [{ hinh: "tin11-bai17/tin11-h17-2.svg", alt: "Hộp thoại quản lí phiên kết nối của HeidiSQL", chu: { vi: "Minh hoạ: hộp thoại quản lí phiên (sơ đồ giản lược)", en: "Illustration: the session manager (simplified)" } }]
+          [{ hinh: "tin11-bai17/tin11-h17-2.svg", w: 520, h: 330, alt: "Hộp thoại quản lí phiên kết nối của HeidiSQL", chu: { vi: "Minh hoạ: hộp thoại quản lí phiên (sơ đồ giản lược)", en: "Illustration: the session manager (simplified)" } }]
         ] },
         { so: [
           { vi: "Nháy **Mới** (New) tạo phiên.", en: "Click **New** to create a session." },
@@ -359,7 +359,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Ba vùng của cửa sổ làm việc", en: "The three areas of the main window" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai17/tin11-h17-3.svg", alt: "Cửa sổ làm việc của HeidiSQL với ba vùng", chu: { vi: "Minh hoạ: cửa sổ làm việc của HeidiSQL (sơ đồ giản lược)", en: "Illustration: the HeidiSQL main window (simplified)" } }],
+          [{ hinh: "tin11-bai17/tin11-h17-3.svg", w: 520, h: 360, alt: "Cửa sổ làm việc của HeidiSQL với ba vùng", chu: { vi: "Minh hoạ: cửa sổ làm việc của HeidiSQL (sơ đồ giản lược)", en: "Illustration: the HeidiSQL main window (simplified)" } }],
           [{ bang: {
             dau: [{ vi: "Vùng", en: "Area" }, { vi: "Chức năng", en: "What it does" }],
             hang: [

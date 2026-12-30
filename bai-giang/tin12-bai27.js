@@ -267,7 +267,7 @@ window.BAI_GIANG = {
               [{ vi: "Bảng màu", en: "Palette icon" }, { vi: "Tuỳ chỉnh màu, phông, ảnh đầu", en: "Customise colours, fonts and header image" }],
               [{ vi: "Con mắt, nút Gửi", en: "Eye icon, Send button" }, { vi: "Xem trước; lấy liên kết, mã nhúng, gửi email", en: "Preview; get a link, embed code or send by email" }]
             ] } }],
-          [{ hinh: "tin12-bai27/tin12-h27-1.svg", alt: "Cửa sổ soạn biểu mẫu Google Forms", chu: { vi: "Hình 27.1. Cửa sổ soạn biểu mẫu Google Forms", en: "Figure 27.1. The Google Forms editor window" } }]
+          [{ hinh: "tin12-bai27/tin12-h27-1.svg", w: 520, h: 360, alt: "Cửa sổ soạn biểu mẫu Google Forms", chu: { vi: "Hình 27.1. Cửa sổ soạn biểu mẫu Google Forms", en: "Figure 27.1. The Google Forms editor window" } }]
         ] }
       ],
       giang: [["Forms are saved in your Google Drive automatically.", "Biểu mẫu tự lưu trong Google Drive của em."]]
@@ -331,7 +331,7 @@ window.BAI_GIANG = {
           [{ p: { vi: "**Cách 1 – lệnh Biểu mẫu:** mở trang Góp ý → **Chèn → Biểu mẫu** → chọn biểu mẫu → **Chèn**; kéo khung cho đủ cao; Xem trước để thử gửi.", en: "**Way 1 – the Forms command:** open the Feedback page → **Insert → Forms** → choose the form → **Insert**; drag the frame tall enough; Preview to test." } },
           { p: { vi: "**Cách 2 – mã nhúng:** Google Forms → **Gửi** → biểu tượng **< >** → sao chép mã; Google Sites → Chèn → Nhúng → Nhúng mã → dán → Tiếp theo → Chèn. Mã là một thẻ iframe (Bài 11):", en: "**Way 2 – embed code:** Google Forms → **Send** → the **< >** icon → copy the code; Google Sites → Insert → Embed → Embed code → paste → Next → Insert. The code is an iframe tag (Lesson 11):" } },
           { ma: "<iframe src=\"https://docs.google.com/forms/d/e/FORM-ID/viewform?embedded=true\"\n        width=\"640\" height=\"900\" frameborder=\"0\">Loading...</iframe>" }],
-          [{ hinh: "tin12-bai27/tin12-h27-2.svg", alt: "Từ tạo biểu mẫu đến thu thập câu trả lời", chu: { vi: "Hình 27.2. Từ tạo biểu mẫu đến thu thập câu trả lời", en: "Figure 27.2. From creating a form to collecting responses" } },
+          [{ hinh: "tin12-bai27/tin12-h27-2.svg", w: 520, h: 250, alt: "Từ tạo biểu mẫu đến thu thập câu trả lời", chu: { vi: "Hình 27.2. Từ tạo biểu mẫu đến thu thập câu trả lời", en: "Figure 27.2. From creating a form to collecting responses" } },
           { p: { vi: "FORM-ID là chuỗi riêng của mỗi biểu mẫu; em sao chép nguyên mã, không gõ tay.", en: "FORM-ID is each form's own code; copy the whole code, do not type it." } }]
         ] }
       ],

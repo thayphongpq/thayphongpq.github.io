@@ -244,7 +244,7 @@ window.BAI_GIANG = {
             { vi: "Chuyển sang hàng khác hoặc nhấn Enter để ghi.", en: "Move to another row or press Enter to save the row." }
           ] },
           { bang: { dau: ["idNhacsi", "tenNhacsi"], hang: [["1", "Đỗ Nhuận"], ["2", "Văn Cao"], ["3", "Hoàng Việt"], ["4", "Nguyễn Tài Tuệ"]] } }],
-          [{ hinh: "tin11-bai21/tin11-h21-1.svg", alt: "Thẻ Dữ liệu của bảng nhacsi và bảng chọn chuột phải", chu: { vi: "Minh hoạ: thẻ Dữ liệu (sơ đồ giản lược)", en: "Illustration: the Data tab (simplified)" } }]
+          [{ hinh: "tin11-bai21/tin11-h21-1.svg", w: 520, h: 300, alt: "Thẻ Dữ liệu của bảng nhacsi và bảng chọn chuột phải", chu: { vi: "Minh hoạ: thẻ Dữ liệu (sơ đồ giản lược)", en: "Illustration: the Data tab (simplified)" } }]
         ] }
       ],
       giang: [["Do not type the id yourself; a repeated id gives an error.", "Đừng tự gõ mã; gõ trùng mã sẽ bị báo lỗi."]],
@@ -326,7 +326,7 @@ window.BAI_GIANG = {
             { vi: "`WHERE tenNhacsi LIKE 'P%' ORDER BY tenNhacsi;`", en: "`WHERE tenNhacsi LIKE 'P%' ORDER BY tenNhacsi;`" },
             { vi: "Kết quả: 7 Phan Huỳnh Điểu; 6 Phan Nhân (H đứng trước N).", en: "Result: 7 Phan Huynh Dieu; 6 Phan Nhan (H comes before N)." }
           ] }],
-          [{ hinh: "tin11-bai21/tin11-h21-2.svg", alt: "Thực hiện câu truy vấn ở thẻ Truy vấn", chu: { vi: "Minh hoạ: thẻ Truy vấn (sơ đồ giản lược)", en: "Illustration: the Query tab (simplified)" } }]
+          [{ hinh: "tin11-bai21/tin11-h21-2.svg", w: 520, h: 300, alt: "Thực hiện câu truy vấn ở thẻ Truy vấn", chu: { vi: "Minh hoạ: thẻ Truy vấn (sơ đồ giản lược)", en: "Illustration: the Query tab (simplified)" } }]
         ] },
         { bang: {
           dau: [{ vi: "Mệnh đề", en: "Clause" }, { vi: "Ý nghĩa", en: "Meaning" }],

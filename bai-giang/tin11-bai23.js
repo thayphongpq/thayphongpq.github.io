@@ -240,7 +240,7 @@ window.BAI_GIANG = {
             { vi: "`ON <bảng 1>.<khoá ngoài> = <bảng 2>.<khoá chính>;`", en: "`ON <table 1>.<foreign key> = <table 2>.<primary key>;`" }
           ] },
           { p: { vi: "INNER JOIN chỉ lấy các cặp dòng thoả điều kiện; viết gọn là JOIN. Trường có ở cả hai bảng (idNhacsi) phải viết kèm tên bảng.", en: "INNER JOIN keeps only pairs of rows that meet the condition; it can be shortened to JOIN. A field in both tables (idNhacsi) needs the table name." } }],
-          [{ hinh: "tin11-bai23/tin11-h23-1.svg", alt: "Các bảng của CSDL mymusic và liên kết qua khoá ngoài", chu: { vi: "Hình 23.1. Các bảng của mymusic và các liên kết (theloai nét đứt: bổ sung cho Luyện tập)", en: "Figure 23.1. The mymusic tables and their links (theloai, dashed, is added for practice)" } }]
+          [{ hinh: "tin11-bai23/tin11-h23-1.svg", w: 520, h: 340, alt: "Các bảng của CSDL mymusic và liên kết qua khoá ngoài", chu: { vi: "Hình 23.1. Các bảng của mymusic và các liên kết (theloai nét đứt: bổ sung cho Luyện tập)", en: "Figure 23.1. The mymusic tables and their links (theloai, dashed, is added for practice)" } }]
         ] }
       ],
       giang: [["Each row of bannhac matches exactly one row of nhacsi with the same composer id.", "Mỗi dòng bannhac khớp đúng một dòng nhacsi có cùng mã nhạc sĩ."]],
@@ -262,7 +262,7 @@ window.BAI_GIANG = {
             { vi: "`FROM bannhac INNER JOIN nhacsi`", en: "`FROM bannhac INNER JOIN nhacsi`" },
             { vi: "`ON bannhac.idNhacsi = nhacsi.idNhacsi;`", en: "`ON bannhac.idNhacsi = nhacsi.idNhacsi;`" }
           ] }],
-          [{ hinh: "tin11-bai23/tin11-h23-2.svg", alt: "Soạn và chạy truy vấn liên kết hai bảng trong HeidiSQL", chu: { vi: "Hình 23.2. Thẻ Truy vấn của HeidiSQL (giản lược)", en: "Figure 23.2. HeidiSQL's Query tab (simplified)" } },
+          [{ hinh: "tin11-bai23/tin11-h23-2.svg", w: 520, h: 444, alt: "Soạn và chạy truy vấn liên kết hai bảng trong HeidiSQL", chu: { vi: "Hình 23.2. Thẻ Truy vấn của HeidiSQL (giản lược)", en: "Figure 23.2. HeidiSQL's Query tab (simplified)" } },
           { p: { vi: "Kết quả 8 dòng, ví dụ Tình ca – Hoàng Việt. Nguyễn Văn Tí, Phan Nhân, Phan Huỳnh Điểu chưa có bản nhạc nên không xuất hiện.", en: "8 rows, for example Tinh ca – Hoang Viet. Nguyen Van Ti, Phan Nhan and Phan Huynh Dieu have no songs yet, so they do not appear." } }]
         ] }
       ],

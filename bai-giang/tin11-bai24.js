@@ -239,7 +239,7 @@ window.BAI_GIANG = {
             { vi: "Với MySQL, HeidiSQL ghi bản sao thành tệp văn bản **.sql** chứa các câu lệnh CREATE DATABASE, CREATE TABLE, INSERT INTO…", en: "With MySQL, HeidiSQL writes the copy as a **.sql** text file of statements such as CREATE DATABASE, CREATE TABLE and INSERT INTO…" },
             { vi: "Phục hồi chính là chạy lại các câu lệnh trong tệp.", en: "Restoring simply runs the statements in the file again." }
           ] }],
-          [{ hinh: "tin11-bai24/tin11-h24-2.svg", alt: "Sao lưu CSDL ra tệp SQL và phục hồi từ tệp đó", chu: { vi: "Hình 24.2. Sao lưu ra tệp SQL và phục hồi từ tệp đó", en: "Figure 24.2. Backing up to an SQL file and restoring from it" } }]
+          [{ hinh: "tin11-bai24/tin11-h24-2.svg", w: 520, h: 330, alt: "Sao lưu CSDL ra tệp SQL và phục hồi từ tệp đó", chu: { vi: "Hình 24.2. Sao lưu ra tệp SQL và phục hồi từ tệp đó", en: "Figure 24.2. Backing up to an SQL file and restoring from it" } }]
         ] }
       ],
       giang: [["The backup is a recipe: run it and the database is cooked again.", "Bản sao như một công thức: chạy lại là CSDL được dựng lại."]],
@@ -256,7 +256,7 @@ window.BAI_GIANG = {
             { vi: "Đánh dấu mymusic và các bảng; thiết đặt các tuỳ chọn (bảng bên).", en: "Tick mymusic and its tables; set the options (table beside)." },
             { vi: "Nháy **Export**, xong thì **Close**.", en: "Click **Export**, then **Close** when it finishes." }
           ] },
-          { hinh: "tin11-bai24/tin11-h24-1.svg", alt: "Thiết đặt sao lưu CSDL mymusic thành tệp SQL trong HeidiSQL", chu: { vi: "Hình 24.1. Cửa sổ Export database as SQL (giản lược)", en: "Figure 24.1. The Export database as SQL window (simplified)" } }],
+          { hinh: "tin11-bai24/tin11-h24-1.svg", w: 520, h: 440, alt: "Thiết đặt sao lưu CSDL mymusic thành tệp SQL trong HeidiSQL", chu: { vi: "Hình 24.1. Cửa sổ Export database as SQL (giản lược)", en: "Figure 24.1. The Export database as SQL window (simplified)" } }],
           [{ bang: {
             dau: [{ vi: "Tuỳ chọn", en: "Option" }, { vi: "Thiết đặt", en: "Setting" }, { vi: "Ý nghĩa", en: "Meaning" }],
             hang: [

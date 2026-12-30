@@ -232,7 +232,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Phần đầu trang (header)", en: "The header" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai23/tin12-h23-1.svg", alt: "Ba phần chính của một trang web: đầu trang, thân trang, chân trang", chu: { vi: "Hình 23.1. Ba phần chính của trang web", en: "Figure 23.1. The three main parts of a web page" } },
+          [{ hinh: "tin12-bai23/tin12-h23-1.svg", w: 520, h: 340, alt: "Ba phần chính của một trang web: đầu trang, thân trang, chân trang", chu: { vi: "Hình 23.1. Ba phần chính của trang web", en: "Figure 23.1. The three main parts of a web page" } },
           { p: { vi: "Phần đầu trang như trang bìa thu gọn của cuốn sách: người xem nhận ra ngay trang web là gì và đi tới đâu.", en: "The header is like a small book cover: visitors see at once what the site is and where to go." } }],
           [{ bang: {
             dau: [{ vi: "Thành phần", en: "Element" }, { vi: "Ý nghĩa", en: "Meaning" }],
@@ -266,7 +266,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Ba bước chuẩn bị và định hình ý tưởng", en: "Three steps and shaping the idea" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai23/tin12-h23-3.svg", alt: "Ba bước chuẩn bị xây dựng trang web", chu: { vi: "Hình 23.2. Ba bước chuẩn bị", en: "Figure 23.2. Three preparation steps" } }],
+          [{ hinh: "tin12-bai23/tin12-h23-3.svg", w: 520, h: 210, alt: "Ba bước chuẩn bị xây dựng trang web", chu: { vi: "Hình 23.2. Ba bước chuẩn bị", en: "Figure 23.2. Three preparation steps" } }],
           [{ bang: {
             dau: [{ vi: "Câu hỏi", en: "Question" }, { vi: "Dự án “Việt Nam – Vẻ đẹp tiềm ẩn”", en: "Project “Viet Nam – Hidden beauty”" }],
             hang: [
@@ -309,7 +309,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Dàn ý ba cấp của dự án", en: "The project's three-level outline" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai23/tin12-h23-2.svg", alt: "Dàn ý trang web Việt Nam – Vẻ đẹp tiềm ẩn: trang chủ, trang vùng miền, trang địa danh", chu: { vi: "Hình 23.3. Dàn ý trang web", en: "Figure 23.3. The site outline" } }],
+          [{ hinh: "tin12-bai23/tin12-h23-2.svg", w: 520, h: 330, alt: "Dàn ý trang web Việt Nam – Vẻ đẹp tiềm ẩn: trang chủ, trang vùng miền, trang địa danh", chu: { vi: "Hình 23.3. Dàn ý trang web", en: "Figure 23.3. The site outline" } }],
           [{ ds: [
             { vi: "**Dàn ý:** trang web gồm những trang nào, quan hệ giữa các trang.", en: "**Outline:** which pages the site has and how they link." },
             { vi: "Cấp 1 – trang chủ: thông tin nổi bật.", en: "Level 1 – home page: highlights." },

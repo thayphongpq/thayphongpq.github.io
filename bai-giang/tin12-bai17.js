@@ -280,7 +280,7 @@ window.BAI_GIANG = {
           [{ p: { vi: "**Hoạt động 2.** “Tin học 12” màu gì? Đổi chỗ hai mẫu thì sao?", en: "**Activity 2.** What colour is the paragraph text? What if we swap the rules?" } },
           { ma: "<p class=\"test\">Tin học 12</p>\n.test { color: green; }\np     { color: red; }" },
           { p: { vi: "Xanh lá: .test trọng số 10 thắng p trọng số 1, dù p viết sau; đổi chỗ vẫn xanh lá.", en: "Green: .test (10) beats p (1) even though p comes later; swapping changes nothing." } },
-          { hinh: "tin12-bai17/tin12-h17-1.svg", alt: "Thứ tự ưu tiên khi áp dụng CSS", chu: { vi: "Hình 17.1. Thứ tự ưu tiên khi áp dụng CSS", en: "Figure 17.1. The CSS priority order" } }],
+          { hinh: "tin12-bai17/tin12-h17-1.svg", w: 520, h: 330, alt: "Thứ tự ưu tiên khi áp dụng CSS", chu: { vi: "Hình 17.1. Thứ tự ưu tiên khi áp dụng CSS", en: "Figure 17.1. The CSS priority order" } }],
           [{ so: [
             { vi: "**!important** – cao nhất.", en: "**!important** – highest." },
             { vi: "**CSS nội tuyến** (thuộc tính style).", en: "**Inline CSS** (the style attribute)." },
@@ -331,7 +331,7 @@ window.BAI_GIANG = {
               [{ vi: "Phần tử, phần tử giả", en: "Element, pseudo-element" }, "p, em, ::first-line", "1"],
               [{ vi: "Tất cả, dấu kết hợp", en: "Universal, combinators" }, "*, >, +", "0"]
             ] } },
-          { hinh: "tin12-bai17/tin12-h17-2.svg", alt: "Tách bộ chọn thành từng thành phần để tính trọng số", chu: { vi: "Hình 17.2. Tách bộ chọn để tính trọng số", en: "Figure 17.2. Splitting a selector to work out its weight" } }],
+          { hinh: "tin12-bai17/tin12-h17-2.svg", w: 520, h: 300, alt: "Tách bộ chọn thành từng thành phần để tính trọng số", chu: { vi: "Hình 17.2. Tách bộ chọn để tính trọng số", en: "Figure 17.2. Splitting a selector to work out its weight" } }],
           [{ bang: {
             dau: [{ vi: "Bộ chọn", en: "Selector" }, { vi: "Cách tính", en: "Sum" }, { vi: "Trọng số", en: "Weight" }],
             hang: [
@@ -384,7 +384,7 @@ window.BAI_GIANG = {
             { vi: "Đoạn ngay sau h2 chữ đỏ; logo ẩn, nhấn giữ dòng chữ trước ảnh thì ảnh hiện.", en: "The paragraph right after h2 is red; logos are hidden and appear while the line before them is pressed." }
           ] },
           { ma: "nav { text-align: right; }\nnav li { display: inline-block; }\nnav a { padding: 6px 14px; border: 1px solid green;\n        background-color: lightgreen; color: black; }\nnav a:hover { color: red; background-color: cyan; }\nh2 + p { color: red; }\nimg { display: none; }\n.img:active + img { display: block; }" }],
-          [{ hinh: "tin12-bai17/tin12-h17-3.svg", alt: "Kết quả hiển thị trang thực hành", chu: { vi: "Hình 17.3. Kết quả hiển thị (mô phỏng)", en: "Figure 17.3. The result (simulated)" } },
+          [{ hinh: "tin12-bai17/tin12-h17-3.svg", w: 520, h: 330, alt: "Kết quả hiển thị trang thực hành", chu: { vi: "Hình 17.3. Kết quả hiển thị (mô phỏng)", en: "Figure 17.3. The result (simulated)" } },
           { bang: {
             dau: [{ vi: "Bộ chọn", en: "Selector" }, { vi: "Trọng số", en: "Weight" }],
             hang: [

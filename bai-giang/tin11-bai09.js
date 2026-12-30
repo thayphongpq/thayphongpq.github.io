@@ -253,7 +253,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Ba nguyên tắc phòng tránh lừa đảo", en: "Three rules to avoid scams" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai09/tin11-h09-0.svg", alt: "Ba nguyên tắc và lời dụ dỗ minh hoạ", chu: { vi: "Ba nguyên tắc và những lời dụ dỗ minh hoạ (SGK tr.44)", en: "The three rules and sample scam messages (textbook p.44)" } }],
+          [{ hinh: "tin11-bai09/tin11-h09-0.svg", w: 520, h: 312, alt: "Ba nguyên tắc và lời dụ dỗ minh hoạ", chu: { vi: "Ba nguyên tắc và những lời dụ dỗ minh hoạ (SGK tr.44)", en: "The three rules and sample scam messages (textbook p.44)" } }],
           [{ p: { vi: "Kẻ lừa đảo nhắm tới **lợi ích tài chính** hoặc **gây hại tinh thần, thể xác**. Bình tĩnh nhìn lại, câu chuyện của chúng thường rất khó tin.", en: "Scammers want **money** or to **hurt you mentally or physically**. If you look calmly, their stories are hard to believe." } },
            { so: [
              { vi: "**Hãy chậm lại!** Kẻ gian tạo **cảm giác cấp bách** để em không kịp suy xét.", en: "**Slow down!** Scammers create a **sense of urgency** so you cannot think clearly." },
@@ -345,7 +345,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Bốn quy tắc ứng xử trên mạng xã hội", en: "Four rules of behaviour on social media" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai09/tin11-h09-1.svg", alt: "Bốn quy tắc ứng xử trong môi trường số", chu: { vi: "Hình 9.1. Quy tắc ứng xử trong môi trường số", en: "Figure 9.1. Rules of behaviour in the digital environment" } }],
+          [{ hinh: "tin11-bai09/tin11-h09-1.svg", w: 520, h: 300, alt: "Bốn quy tắc ứng xử trong môi trường số", chu: { vi: "Hình 9.1. Quy tắc ứng xử trong môi trường số", en: "Figure 9.1. Rules of behaviour in the digital environment" } }],
           [{ p: { vi: "Theo **Quyết định 874/QĐ-BTTTT** (17/6/2021) về Bộ Quy tắc ứng xử trên mạng xã hội:", en: "From **Decision 874/QD-BTTTT** (17 June 2021), the social media code of conduct:" } },
            { so: [
              { vi: "**Tôn trọng, tuân thủ pháp luật**: tuân thủ luật Việt Nam, tôn trọng quyền và lợi ích hợp pháp của người khác.", en: "**Respect and obey the law**: follow Vietnamese law and respect others' legal rights." },
@@ -363,8 +363,8 @@ window.BAI_GIANG = {
       tieu: { vi: "Nên làm và không nên làm khi tham gia mạng xã hội", en: "Do's and don'ts on social media" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai09/tin11-h09-2.svg", alt: "Năm điều nên làm", chu: { vi: "Hình 9.2. Một số điều nên làm", en: "Figure 9.2. Some things to do" } }],
-          [{ hinh: "tin11-bai09/tin11-h09-3.svg", alt: "Năm điều không nên làm", chu: { vi: "Hình 9.3. Một số điều không nên làm", en: "Figure 9.3. Some things not to do" } }]
+          [{ hinh: "tin11-bai09/tin11-h09-2.svg", w: 520, h: 310, alt: "Năm điều nên làm", chu: { vi: "Hình 9.2. Một số điều nên làm", en: "Figure 9.2. Some things to do" } }],
+          [{ hinh: "tin11-bai09/tin11-h09-3.svg", w: 520, h: 262, alt: "Năm điều không nên làm", chu: { vi: "Hình 9.3. Một số điều không nên làm", en: "Figure 9.3. Some things not to do" } }]
         ] },
         { p: { vi: "Mỗi lời nói, hình ảnh đưa lên mạng **chỉ trong chốc lát lan khắp thế giới**, không thể thu hồi hết. Nhóm bổ sung thêm hai điều nên làm và hai điều không nên làm.", en: "Every word and picture you post **spreads around the world in moments** and cannot be fully taken back. Each group adds two more do's and two more don'ts." } },
         { hoi: { cau: { vi: "Việc nào nên làm?", en: "Which one is a do?" }, chon: [{ vi: "Chia sẻ tin từ mọi nguồn", en: "Share news from any source" }, { vi: "Xin phép trước khi đăng ảnh của bạn", en: "Ask before posting a friend's photo" }, { vi: "Chê cách nói của vùng miền khác", en: "Mock how people from another region speak" }], dung: 1, giai: { vi: "Tôn trọng quyền riêng tư của bạn; chỉ chia sẻ tin chính thống; tôn trọng khác biệt.", en: "Respect friends' privacy; share only official news; respect differences." } } }

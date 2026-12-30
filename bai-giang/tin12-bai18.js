@@ -241,7 +241,7 @@ window.BAI_GIANG = {
             { vi: "Trình bày thế nào để vừa đẹp vừa thống nhất?", en: "How can the pages look good and consistent?" },
             { vi: "Làm sao cho website sinh động, hấp dẫn?", en: "How can the site be lively and attractive?" }
           ] }],
-          [{ hinh: "tin12-bai18/tin12-h18-1.svg", alt: "Cấu trúc thư mục clb và sơ đồ liên kết giữa các trang", chu: { vi: "Hình 18.1. Cấu trúc thư mục và sơ đồ liên kết", en: "Figure 18.1. Folder structure and link map" } },
+          [{ hinh: "tin12-bai18/tin12-h18-1.svg", w: 520, h: 300, alt: "Cấu trúc thư mục clb và sơ đồ liên kết giữa các trang", chu: { vi: "Hình 18.1. Cấu trúc thư mục và sơ đồ liên kết", en: "Figure 18.1. Folder structure and link map" } },
           { p: { vi: "Gợi ý: index.html liên kết tới the_thao.html, nghe_thuat.html (sau thêm dang_ki.html); mọi trang có liên kết về trang chủ.", en: "Idea: index.html links to the_thao.html and nghe_thuat.html (later dang_ki.html); every page links back home." } }]
         ] }
       ],
@@ -310,7 +310,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [{ ma: "<header class=\"banner\">\n  <h1>Các câu lạc bộ ngoại khoá</h1>\n  <p>Học tập – Rèn luyện – Sẻ chia</p>\n</header>\n<section class=\"slogan\">\n  <h2>Chọn câu lạc bộ em yêu thích</h2>\n  <div class=\"row\">\n    <div class=\"block_3\">\n      <h3>Thể thao</h3>\n      <p class=\"text-content\">Bóng đá, bóng chuyền...</p>\n      <p><a href=\"the_thao.html\">Xem chi tiết</a></p>\n    </div>\n    <!-- khối Nghệ thuật, khối Vì sao nên tham gia? -->\n  </div>\n</section>\n<footer>\n  <a href=\"index.html\">Trang chủ</a>\n  <a href=\"the_thao.html\">CLB Thể thao</a>\n  <a href=\"nghe_thuat.html\">CLB Nghệ thuật</a>\n</footer>" }],
-          [{ hinh: "tin12-bai18/tin12-h18-2.svg", alt: "Bố cục trang chủ: banner, ba khối, chân trang", chu: { vi: "Hình 18.2. Bố cục trang chủ (mô phỏng)", en: "Figure 18.2. The home page layout (simulated)" } },
+          [{ hinh: "tin12-bai18/tin12-h18-2.svg", w: 520, h: 340, alt: "Bố cục trang chủ: banner, ba khối, chân trang", chu: { vi: "Hình 18.2. Bố cục trang chủ (mô phỏng)", en: "Figure 18.2. The home page layout (simulated)" } },
           { p: { vi: "Phần <head> có meta charset, meta viewport, title và dòng link tới style.css.", en: "The <head> has meta charset, meta viewport, the title and the link line to style.css." } }]
         ] }
       ],

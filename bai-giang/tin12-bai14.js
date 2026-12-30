@@ -243,7 +243,7 @@ window.BAI_GIANG = {
             { vi: "**monospace:** mọi chữ rộng bằng nhau (Courier, Consolas).", en: "**monospace:** every letter the same width (Courier, Consolas)." },
             { vi: "**cursive:** kiểu viết tay; **fantasy:** trang trí.", en: "**cursive:** handwriting style; **fantasy:** decorative." }
           ] }],
-          [{ hinh: "tin12-bai14/tin12-h14-1.svg", alt: "Năm họ phông chữ chung của CSS", chu: { vi: "Hình 14.1. Năm họ phông chữ chung của CSS", en: "Figure 14.1. The five generic font families of CSS" } }]
+          [{ hinh: "tin12-bai14/tin12-h14-1.svg", w: 520, h: 262, alt: "Năm họ phông chữ chung của CSS", chu: { vi: "Hình 14.1. Năm họ phông chữ chung của CSS", en: "Figure 14.1. The five generic font families of CSS" } }]
         ] }
       ],
       giang: [["If the computer has no Times, the browser tries the next font.", "Máy không có Times thì trình duyệt thử phông tiếp theo."]]
@@ -288,7 +288,7 @@ window.BAI_GIANG = {
               ["text-align", { vi: "Căn lề", en: "Alignment" }, "left, right, center, justify"],
               ["text-decoration", { vi: "Đường kẻ chữ", en: "Lines on text" }, "underline, overline, line-through, none"]
             ] } }],
-          [{ hinh: "tin12-bai14/tin12-h14-2.svg", alt: "Các thuộc tính định dạng dòng văn bản", chu: { vi: "Hình 14.2. Các thuộc tính định dạng dòng văn bản", en: "Figure 14.2. The line properties" } },
+          [{ hinh: "tin12-bai14/tin12-h14-2.svg", w: 520, h: 290, alt: "Các thuộc tính định dạng dòng văn bản", chu: { vi: "Hình 14.2. Các thuộc tính định dạng dòng văn bản", en: "Figure 14.2. The line properties" } },
           { ma: "p {line-height: 2; text-indent: 2em;}\na {text-decoration: none;}  /* bỏ gạch chân */" }]
         ] }
       ],
@@ -370,7 +370,7 @@ window.BAI_GIANG = {
           [{ p: { vi: "**Nhiệm vụ 1.** Văn bản phông có chân; tiêu đề căn trái, 16px, đỏ, không chân; đoạn văn thụt 2em, căn trái. Lưu lich-su-css.html (UTF-8), mở bằng trình duyệt, sửa xong nhấn F5.", en: "**Task 1.** Serif body text; headings left-aligned, 16px, red, sans-serif; paragraphs indented 2em, left-aligned. Save lich-su-css.html (UTF-8), open it in a browser, press F5 after each change." } },
           { p: { vi: "**Nhiệm vụ 2.** Tiêu đề căn giữa, xanh dương; đoạn văn căn đều hai bên; chữ đậm, nghiêng có cỡ bằng đoạn văn:", en: "**Task 2.** Headings centred and blue; paragraphs justified; bold and italic words the same size as their paragraph:" } },
           { ma: "body {font-family: \"Times New Roman\", serif;}\nh1, h2 {\n  font-family: Arial, sans-serif;\n  font-size: 16px;\n  color: blue;\n  text-align: center;\n}\np {text-align: justify; text-indent: 2em;}\nstrong, em {font-size: 100%;}" }],
-          [{ hinh: "tin12-bai14/tin12-h14-3.svg", alt: "Kết quả Nhiệm vụ 2", chu: { vi: "Hình 14.3. Kết quả Nhiệm vụ 2 (mô phỏng)", en: "Figure 14.3. The result of Task 2 (simulated)" } }]
+          [{ hinh: "tin12-bai14/tin12-h14-3.svg", w: 520, h: 330, alt: "Kết quả Nhiệm vụ 2", chu: { vi: "Hình 14.3. Kết quả Nhiệm vụ 2 (mô phỏng)", en: "Figure 14.3. The result of Task 2 (simulated)" } }]
         ] }
       ],
       giang: [["font-size: 100% means the same size as the parent paragraph.", "font-size: 100% là bằng cỡ chữ của đoạn văn chứa nó."]],

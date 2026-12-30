@@ -237,7 +237,7 @@ window.BAI_GIANG = {
         { cot: [
           [{ ma: "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>Trang của em</title>\n</head>\n<body>\n  <h1>Lớp 12A1</h1>\n  <p>Chào mừng các bạn đến với trang web của lớp.</p>\n  <hr>\n  <p>Năm học này lớp có <b>40</b> học sinh.</p>\n</body>\n</html>" },
           { p: { vi: "Tìm các cặp dấu < >. Phần nào hiện lên trang, phần nào không?", en: "Find the pairs of < >. Which parts appear on the page, and which do not?" } }],
-          [{ hinh: "tin12-bai07/tin12-h07-3.svg", alt: "Trang lop12a1.html hiển thị trên trình duyệt", chu: { vi: "Hình 7.3. Trang lop12a1.html trên trình duyệt (mô phỏng)", en: "Figure 7.3. lop12a1.html in a browser (simulated)" } },
+          [{ hinh: "tin12-bai07/tin12-h07-3.svg", w: 520, h: 250, alt: "Trang lop12a1.html hiển thị trên trình duyệt", chu: { vi: "Hình 7.3. Trang lop12a1.html trên trình duyệt (mô phỏng)", en: "Figure 7.3. lop12a1.html in a browser (simulated)" } },
           { p: { vi: "**HTML** (HyperText Markup Language) là ngôn ngữ đánh dấu siêu văn bản dùng để tạo trang web; tệp có đuôi .html hoặc .htm, hiển thị bằng trình duyệt.", en: "**HTML** (HyperText Markup Language) is the language for making web pages; files end in .html or .htm and are shown by a browser." } }]
         ] }
       ],
@@ -280,7 +280,7 @@ window.BAI_GIANG = {
             { vi: "Thẻ đơn: chỉ gồm thẻ, ví dụ `<hr>`.", en: "Single tag: only the tag, e.g. `<hr>`." },
             { vi: "Lồng nhau: phần tử cha chứa phần tử con, ví dụ `<head><title>…</title></head>`.", en: "Nested: a parent element contains a child, e.g. `<head><title>…</title></head>`." }
           ] },
-          { hinh: "tin12-bai07/tin12-h07-1.svg", alt: "Cấu tạo của một phần tử HTML", chu: { vi: "Hình 7.1. Cấu tạo của một phần tử HTML", en: "Figure 7.1. Parts of an HTML element" } }],
+          { hinh: "tin12-bai07/tin12-h07-1.svg", w: 520, h: 250, alt: "Cấu tạo của một phần tử HTML", chu: { vi: "Hình 7.1. Cấu tạo của một phần tử HTML", en: "Figure 7.1. Parts of an HTML element" } }],
           [{ hoi: { cau: { vi: "Tệp lop12a1.html có bao nhiêu phần tử HTML?", en: "How many HTML elements are in lop12a1.html?" }, chon: [{ vi: "8", en: "8" }, { vi: "10", en: "10" }, { vi: "11", en: "11" }], dung: 1, giai: { vi: "html, head, meta, title, body, h1, p, hr, p, b. DOCTYPE chỉ là khai báo, không phải phần tử.", en: "html, head, meta, title, body, h1, p, hr, p, b. DOCTYPE is a declaration, not an element." } } },
           { p: { vi: "**Thẻ** là từ khoá viết trong < >; **phần tử** gồm thẻ và nội dung chịu tác động, là đơn vị tạo nên trang.", en: "A **tag** is a keyword in < >; an **element** is the tag plus its content, the building block of a page." } }]
         ] }
@@ -344,7 +344,7 @@ window.BAI_GIANG = {
           ] },
           { p: { vi: "Vẽ cây của: `<p>Trời <b>xanh</b>, mây <i>trắng</i>, nắng <u>vàng</u>.</p>`", en: "Draw the tree of: `<p>Sky <b>blue</b>, clouds <i>white</i>, sun <u>gold</u>.</p>`" } },
           { kq: "      p\n   /  |  \\\n  b   i   u" }],
-          [{ hinh: "tin12-bai07/tin12-h07-2.svg", alt: "Cây các phần tử HTML của tệp lop12a1.html", chu: { vi: "Hình 7.2. Cây các phần tử HTML của tệp lop12a1.html", en: "Figure 7.2. The element tree of lop12a1.html" } }]
+          [{ hinh: "tin12-bai07/tin12-h07-2.svg", w: 520, h: 260, alt: "Cây các phần tử HTML của tệp lop12a1.html", chu: { vi: "Hình 7.2. Cây các phần tử HTML của tệp lop12a1.html", en: "Figure 7.2. The element tree of lop12a1.html" } }]
         ] }
       ],
       giang: [["b, i and u are siblings: three children of p.", "b, i, u ngang hàng nhau: ba con của p."]],

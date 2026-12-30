@@ -247,7 +247,7 @@ window.BAI_GIANG = {
             { vi: "Máy dùng chung biết tên máy hoặc địa chỉ IP của máy chia sẻ.", en: "The other computers know the sharing computer's name or IP address." }
           ] },
           { p: { vi: "Trong bài: máy chia sẻ là MAY_1; máy dùng chung là MAY_2, MAY_3. Xem tên máy: Settings → System → About (Device name).", en: "In this lesson the sharing computer is MAY_1; the others are MAY_2 and MAY_3. Find the name: Settings → System → About (Device name)." } }],
-          [{ hinh: "tin12-bai05/tin12-h05-1.svg", alt: "Chia sẻ thư mục và máy in trong mạng cục bộ", chu: { vi: "Hình 5.1. Chia sẻ thư mục và máy in trong mạng cục bộ", en: "Figure 5.1. Sharing a folder and a printer in a LAN" } }]
+          [{ hinh: "tin12-bai05/tin12-h05-1.svg", w: 520, h: 290, alt: "Chia sẻ thư mục và máy in trong mạng cục bộ", chu: { vi: "Hình 5.1. Chia sẻ thư mục và máy in trong mạng cục bộ", en: "Figure 5.1. Sharing a folder and a printer in a LAN" } }]
         ] }
       ],
       giang: [["First, find your computer's name. Your partner needs it.", "Trước hết, tìm tên máy của em. Bạn cùng cặp cần biết tên đó."]],
@@ -287,7 +287,7 @@ window.BAI_GIANG = {
               [{ vi: "Read/Write (đọc/ghi)", en: "Read/Write" }, { vi: "xem, sửa, thêm, xoá tệp", en: "view, edit, add and delete files" }],
               ["Remove", { vi: "gỡ người dùng khỏi danh sách chia sẻ", en: "remove the user from the share list" }]
             ] } },
-          { hinh: "tin12-bai05/tin12-h05-2.svg", alt: "Thêm Everyone và chọn mức quyền", chu: { vi: "Hình 5.2. Thêm Everyone và chọn mức quyền", en: "Figure 5.2. Adding Everyone and choosing a permission level" } }]
+          { hinh: "tin12-bai05/tin12-h05-2.svg", w: 520, h: 330, alt: "Thêm Everyone và chọn mức quyền", chu: { vi: "Hình 5.2. Thêm Everyone và chọn mức quyền", en: "Figure 5.2. Adding Everyone and choosing a permission level" } }]
         ] }
       ],
       giang: [["Start with Read. Change to Read/Write only when your partner must edit.", "Bắt đầu bằng Read. Chỉ đổi sang Read/Write khi bạn cần sửa."]],
@@ -357,7 +357,7 @@ window.BAI_GIANG = {
             { vi: "Không thấy: **The printer that I want isn't listed** → Select a shared printer by name → Browse… (hoặc gõ \\\\MAY_1\\MayIn_P1) → Next.", en: "Not listed: **The printer that I want isn't listed** → Select a shared printer by name → Browse… (or type \\\\MAY_1\\MayIn_P1) → Next." },
             { vi: "Windows tự cài **driver** từ MAY_1 → Print a test page → Finish.", en: "Windows installs the **driver** from MAY_1 → Print a test page → Finish." }
           ] }],
-          [{ hinh: "tin12-bai05/tin12-h05-3.svg", alt: "Chia sẻ máy in và kết nối tới máy in chia sẻ", chu: { vi: "Hình 5.3. Chia sẻ máy in và kết nối tới máy in chia sẻ", en: "Figure 5.3. Sharing a printer and connecting to it" } },
+          [{ hinh: "tin12-bai05/tin12-h05-3.svg", w: 520, h: 300, alt: "Chia sẻ máy in và kết nối tới máy in chia sẻ", chu: { vi: "Hình 5.3. Chia sẻ máy in và kết nối tới máy in chia sẻ", en: "Figure 5.3. Sharing a printer and connecting to it" } },
           { p: { vi: "MAY_1 phải đang bật và máy in nối với MAY_1. Máy in có cổng LAN, Wi-Fi thì nối thẳng vào mạng, thêm theo địa chỉ IP của máy in.", en: "MAY_1 must be on and the printer connected to it. Printers with LAN or Wi-Fi can join the network directly and be added by their IP address." } }]
         ] }
       ],

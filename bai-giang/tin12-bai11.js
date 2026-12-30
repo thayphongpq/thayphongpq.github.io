@@ -292,7 +292,7 @@ window.BAI_GIANG = {
               ["loop", { vi: "Phát lặp lại", en: "Plays again and again" }],
               ["poster", { vi: "Ảnh hiện trước khi phát video", en: "A picture before the video plays" }]
             ] } },
-          { hinh: "tin12-bai11/tin12-h11-1.svg", alt: "Kết quả thẻ img, audio và video", chu: { vi: "Hình 11.1. Kết quả thẻ img, audio, video (mô phỏng)", en: "Figure 11.1. img, audio and video on a page (simulated)" } }]
+          { hinh: "tin12-bai11/tin12-h11-1.svg", w: 520, h: 300, alt: "Kết quả thẻ img, audio và video", chu: { vi: "Hình 11.1. Kết quả thẻ img, audio, video (mô phỏng)", en: "Figure 11.1. img, audio and video on a page (simulated)" } }]
         ] }
       ],
       giang: [["Activity 2: this video is 320 by 240, has controls and starts muted.", "Hoạt động 2: video này 320x240, có controls và tự phát không tiếng."]]
@@ -325,7 +325,7 @@ window.BAI_GIANG = {
               ["title, allowfullscreen", { vi: "Mô tả khung; cho phép toàn màn hình", en: "Describes the frame; allows full screen" }]
             ] } },
           { ma: "<iframe src=\"https://www.youtube.com/embed/MA_VIDEO\" width=\"560\" height=\"315\" title=\"Video YouTube\" allowfullscreen></iframe>" }],
-          [{ hinh: "tin12-bai11/tin12-h11-2.svg", alt: "Liên kết có target trùng tên khung nội tuyến", chu: { vi: "Hình 11.2. target trùng tên khung: trang đích mở trong khung", en: "Figure 11.2. A matching target opens the page inside the frame" } }]
+          [{ hinh: "tin12-bai11/tin12-h11-2.svg", w: 520, h: 290, alt: "Liên kết có target trùng tên khung nội tuyến", chu: { vi: "Hình 11.2. target trùng tên khung: trang đích mở trong khung", en: "Figure 11.2. A matching target opens the page inside the frame" } }]
         ] }
       ],
       giang: [["Iframes are used for YouTube videos, Google Maps and Google Forms.", "Khung nội tuyến dùng nhúng video YouTube, Google Maps, Google Forms."]],

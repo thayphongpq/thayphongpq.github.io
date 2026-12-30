@@ -208,7 +208,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Bên trong thân máy có gì?", en: "What is inside the computer case?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai04/tin11-h04-1.svg", alt: "Sơ đồ cấu tạo chức năng của máy tính", chu: { vi: "Hình 4.1. Sơ đồ cấu tạo chức năng của máy tính", en: "Figure 4.1. The functional structure of a computer" } }],
+          [{ hinh: "tin11-bai04/tin11-h04-1.svg", w: 520, h: 270, alt: "Sơ đồ cấu tạo chức năng của máy tính", chu: { vi: "Hình 4.1. Sơ đồ cấu tạo chức năng của máy tính", en: "Figure 4.1. The functional structure of a computer" } }],
           [{ p: { vi: "Em đã biết máy tính gồm: bộ xử lí trung tâm, bộ nhớ trong, bộ nhớ ngoài, thiết bị vào – ra. Nhưng mở thân máy ra, em sẽ thấy những gì?", en: "You know a computer has a CPU, main memory, storage and input/output devices. But what will you see when you open the case?" } }]
         ] }
       ],
@@ -235,8 +235,8 @@ window.BAI_GIANG = {
       tieu: { vi: "Hoạt động 1: đây là những thiết bị gì?", en: "Activity 1: what are these parts?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai04/tin11-h04-2.svg", alt: "CPU, đĩa cứng, thanh RAM, bảng mạch mở rộng", chu: { vi: "Hình 4.2. Một số thiết bị bên trong máy tính", en: "Figure 4.2. Some parts inside a computer" } }],
-          [{ hinh: "tin11-bai04/tin11-h04-3.svg", alt: "Bảng mạch chính với CPU, RAM, cổng kết nối", chu: { vi: "Hình 4.3. Bên trong máy tính", en: "Figure 4.3. Inside the computer" } }]
+          [{ hinh: "tin11-bai04/tin11-h04-2.svg", w: 520, h: 210, alt: "CPU, đĩa cứng, thanh RAM, bảng mạch mở rộng", chu: { vi: "Hình 4.2. Một số thiết bị bên trong máy tính", en: "Figure 4.2. Some parts inside a computer" } }],
+          [{ hinh: "tin11-bai04/tin11-h04-3.svg", w: 520, h: 330, alt: "Bảng mạch chính với CPU, RAM, cổng kết nối", chu: { vi: "Hình 4.3. Bên trong máy tính", en: "Figure 4.3. Inside the computer" } }]
         ] },
         { p: { vi: "a) CPU · b) đĩa cứng (bộ nhớ ngoài) · c) thanh RAM (bộ nhớ trong) · d) bảng mạch mở rộng. Tất cả gắn trên **bảng mạch chính**.", en: "a) CPU · b) hard disk (storage) · c) RAM stick (main memory) · d) expansion card. They are all connected to the **mainboard**." } }
       ],
@@ -340,9 +340,9 @@ window.BAI_GIANG = {
       tieu: { vi: "Mạch rơ le AND, OR, NOT", en: "Relay circuits for AND, OR and NOT" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai04/tin11-h04-4.svg", alt: "Hai rơ le mắc nối tiếp", chu: { vi: "Hình 4.4. AND – nối tiếp", en: "Figure 4.4. AND – in series" } }],
-          [{ hinh: "tin11-bai04/tin11-h04-5.svg", alt: "Hai rơ le mắc song song", chu: { vi: "Hình 4.5. OR – song song", en: "Figure 4.5. OR – in parallel" } }],
-          [{ hinh: "tin11-bai04/tin11-h04-6.svg", alt: "Một rơ le thường đóng", chu: { vi: "Hình 4.6. NOT – thường đóng", en: "Figure 4.6. NOT – normally closed" } }]
+          [{ hinh: "tin11-bai04/tin11-h04-4.svg", w: 520, h: 220, alt: "Hai rơ le mắc nối tiếp", chu: { vi: "Hình 4.4. AND – nối tiếp", en: "Figure 4.4. AND – in series" } }],
+          [{ hinh: "tin11-bai04/tin11-h04-5.svg", w: 520, h: 250, alt: "Hai rơ le mắc song song", chu: { vi: "Hình 4.5. OR – song song", en: "Figure 4.5. OR – in parallel" } }],
+          [{ hinh: "tin11-bai04/tin11-h04-6.svg", w: 520, h: 210, alt: "Một rơ le thường đóng", chu: { vi: "Hình 4.6. NOT – thường đóng", en: "Figure 4.6. NOT – normally closed" } }]
         ] },
         { p: { vi: "Quy ước: có dòng điện = 1, không có dòng điện = 0. Đèn sáng là kết quả phép toán. Máy tính thật dùng mạch điện tử, vi mạch có cùng tính năng.", en: "Convention: current = 1, no current = 0. The lamp shows the result. Real computers use electronic circuits and chips that work the same way." } }
       ],
@@ -357,9 +357,9 @@ window.BAI_GIANG = {
       tieu: { vi: "Cổng lôgic, bảng cộng nhị phân", en: "Logic gates and the binary addition table" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai04/tin11-h04-7.svg", alt: "Kí hiệu cổng AND, OR, NOT, XOR", chu: { vi: "Hình 4.7. Kí hiệu cổng lôgic", en: "Figure 4.7. Logic gate symbols" } }],
-          [{ hinh: "tin11-bai04/tin11-h04-8.svg", alt: "Bảng cộng nhị phân", chu: { vi: "Hình 4.8. Bảng cộng", en: "Figure 4.8. The addition table" } },
-           { hinh: "tin11-bai04/tin11-h04-9.svg", alt: "110 + 111 = 1101", chu: { vi: "Hình 4.9. 110 + 111 = 1101 (6 + 7 = 13)", en: "Figure 4.9. 110 + 111 = 1101 (6 + 7 = 13)" } }]
+          [{ hinh: "tin11-bai04/tin11-h04-7.svg", w: 520, h: 140, alt: "Kí hiệu cổng AND, OR, NOT, XOR", chu: { vi: "Hình 4.7. Kí hiệu cổng lôgic", en: "Figure 4.7. Logic gate symbols" } }],
+          [{ hinh: "tin11-bai04/tin11-h04-8.svg", w: 520, h: 190, alt: "Bảng cộng nhị phân", chu: { vi: "Hình 4.8. Bảng cộng", en: "Figure 4.8. The addition table" } },
+           { hinh: "tin11-bai04/tin11-h04-9.svg", w: 520, h: 200, alt: "110 + 111 = 1101", chu: { vi: "Hình 4.9. 110 + 111 = 1101 (6 + 7 = 13)", en: "Figure 4.9. 110 + 111 = 1101 (6 + 7 = 13)" } }]
         ] },
         { p: { vi: "Mạch lôgic thực hiện các phép toán lôgic cơ bản gọi là **cổng lôgic**. Cộng nhị phân: cộng từng chữ số từ phải sang trái, có thể **nhớ** sang hàng bên trái; chỉ khi 1 + 1 mới phát sinh số nhớ.", en: "Circuits for the basic logic operations are called **logic gates**. Binary addition: add digit by digit from right to left, with a **carry** to the left; only 1 + 1 makes a carry." } }
       ],
@@ -370,7 +370,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Hoạt động 2 và chương trình cộng nhị phân bằng cổng lôgic", en: "Activity 2 and a binary adder built from logic gates" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai04/tin11-h04-10.svg", alt: "Mạch cộng hai bit: z = x AND y, t = x XOR y", chu: { vi: "Hình 4.10. Mạch cộng: số nhớ z = x AND y, kết quả t = x XOR y", en: "Figure 4.10. The adder: carry z = x AND y, result t = x XOR y" } }],
+          [{ hinh: "tin11-bai04/tin11-h04-10.svg", w: 520, h: 260, alt: "Mạch cộng hai bit: z = x AND y, t = x XOR y", chu: { vi: "Hình 4.10. Mạch cộng: số nhớ z = x AND y, kết quả t = x XOR y", en: "Figure 4.10. The adder: carry z = x AND y, result t = x XOR y" } }],
           [{ py: "def AND(a, b): return a & b\ndef OR(a, b): return a | b\ndef XOR(a, b): return a ^ b\n\ndef cong_bit(x, y, nho):\n    t = XOR(XOR(x, y), nho)\n    z = OR(AND(x, y), AND(nho, XOR(x, y)))\n    return t, z\n\na = input(\"First binary number: \")\nb = input(\"Second binary number: \")\nn = max(len(a), len(b))\na, b = a.zfill(n), b.zfill(n)\nnho, kq = 0, \"\"\nfor i in range(n - 1, -1, -1):\n    t, nho = cong_bit(int(a[i]), int(b[i]), nho)\n    kq = str(t) + kq\nif nho:\n    kq = \"1\" + kq\nprint(a, \"+\", b, \"=\", kq)", vao: "110\n111" }]
         ] },
         { p: { vi: "Chạy với 110 và 111, rồi thử 1001 và 1011. Mọi mạch lôgic đều xây dựng được từ **AND, OR, NOT**.", en: "Run it with 110 and 111, then try 1001 and 1011. Every logic circuit can be built from **AND, OR and NOT**." } }

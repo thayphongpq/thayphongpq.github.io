@@ -235,7 +235,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [{ p: { vi: "**Hoạt động 1.** Tô nền cho h1, p và strong trong p. Vùng được tô khác nhau thế nào?", en: "**Activity 1.** Give h1, p and the strong inside p a background. How are the coloured areas different?" } },
-          { hinh: "tin12-bai16/tin12-h16-1.svg", alt: "Phần tử khối và phần tử nội tuyến", chu: { vi: "Hình 16.1. Phần tử khối và phần tử nội tuyến", en: "Figure 16.1. Block and inline elements" } }],
+          { hinh: "tin12-bai16/tin12-h16-1.svg", w: 520, h: 270, alt: "Phần tử khối và phần tử nội tuyến", chu: { vi: "Hình 16.1. Phần tử khối và phần tử nội tuyến", en: "Figure 16.1. Block and inline elements" } }],
           [{ bang: {
             dau: ["—", { vi: "Khối (block)", en: "Block" }, { vi: "Nội tuyến (inline)", en: "Inline" }],
             hang: [
@@ -269,7 +269,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Nội dung, vùng đệm, khung viền, lề khung", en: "Content, padding, border, margin" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai16/tin12-h16-2.svg", alt: "Các thông số chính của khung", chu: { vi: "Hình 16.2. Các thông số chính của khung", en: "Figure 16.2. The main parts of a box" } },
+          [{ hinh: "tin12-bai16/tin12-h16-2.svg", w: 520, h: 300, alt: "Các thông số chính của khung", chu: { vi: "Hình 16.2. Các thông số chính của khung", en: "Figure 16.2. The main parts of a box" } },
           { p: { vi: "padding có màu nền của phần tử; margin luôn trong suốt.", en: "Padding has the element's background; margin is always transparent." } }],
           [{ bang: {
             dau: [{ vi: "Thuộc tính", en: "Property" }, { vi: "Ý nghĩa", en: "Meaning" }, { vi: "Ví dụ", en: "Example" }],
@@ -362,7 +362,7 @@ window.BAI_GIANG = {
             { vi: "th nền vàng, viền xanh lam; td viền xanh lam, rộng 25%.", en: "th yellow with a blue border; td with a blue border, 25% wide." }
           ] },
           { ma: "table {border: 4px solid green; margin: 10px auto; width: 80%;}\ncaption {color: red; font-size: 150%; font-weight: bold;}\nth {border: 1px solid blue; background-color: yellow;}\ntd {border: 1px solid blue; width: 25%; padding: 5px;}\n.black {background-color: black;}\n.silver {background-color: silver;}\n/* ... thêm 14 lớp màu còn lại ... */" }],
-          [{ hinh: "tin12-bai16/tin12-h16-3.svg", alt: "Kết quả trang bảng 16 tên màu", chu: { vi: "Hình 16.3. Kết quả trang bảng 16 tên màu (mô phỏng)", en: "Figure 16.3. The 16-colour table page (simulated)" } },
+          [{ hinh: "tin12-bai16/tin12-h16-3.svg", w: 520, h: 406, alt: "Kết quả trang bảng 16 tên màu", chu: { vi: "Hình 16.3. Kết quả trang bảng 16 tên màu (mô phỏng)", en: "Figure 16.3. The 16-colour table page (simulated)" } },
           { p: { vi: "SGK tô màu ô bằng CSS nội tuyến; ở đây dùng class để mã gọn. Muốn ô cao hơn thêm height: 24px; cho td.", en: "The textbook colours the cells inline; here we use classes for shorter code. Add height: 24px; to td for taller cells." } }]
         ] }
       ],

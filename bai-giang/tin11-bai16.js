@@ -236,7 +236,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "Quản trị là hoạt động hỗ trợ, đi song song với một hoạt động chính để hoạt động đó hiệu quả (ví dụ: quản trị dự án phần mềm điều phối nhân lực, thiết bị, tài chính, tiến độ). Nếu hoạt động chính là khai thác CSDL thì quản trị CSDL cần làm gì?", en: "Administration supports a main activity so that it works well (for example, managing a software project means organising people, equipment, money and deadlines). If the main activity is using a database, what does database administration involve?" } },
         { cot: [
-          [{ hinh: "tin11-bai16/tin11-h16-1.svg", alt: "Các công việc chính của nhà quản trị CSDL", chu: { vi: "Hình 16.1. Các công việc chính của nhà quản trị CSDL", en: "Figure 16.1. The main jobs of a DBA" } }],
+          [{ hinh: "tin11-bai16/tin11-h16-1.svg", w: 520, h: 322, alt: "Các công việc chính của nhà quản trị CSDL", chu: { vi: "Hình 16.1. Các công việc chính của nhà quản trị CSDL", en: "Figure 16.1. The main jobs of a DBA" } }],
           [{ p: { vi: "**Quản trị CSDL** là các hoạt động bảo đảm việc sử dụng CSDL thông suốt, an toàn, hiệu quả, CSDL luôn sẵn sàng khi cần. Người làm việc đó là **nhà quản trị CSDL** (database administrator, **DBA**).", en: "**Database administration** means making sure a database is used smoothly, safely and efficiently and is always ready. The person who does it is a **database administrator** (**DBA**)." } }]
         ] }
       ],
@@ -280,7 +280,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "Ai chịu trách nhiệm chính mỗi việc: cập nhật dữ liệu, thiết kế dữ liệu, sao lưu dữ liệu?", en: "Who is mainly responsible for each job: updating data, designing data, backing up data?" } },
         { cot: [
-          [{ hinh: "tin11-bai16/tin11-h16-2.svg", alt: "Ba nhóm đối tượng và công việc chịu trách nhiệm chính", chu: { vi: "Hình 16.2. Ba nhóm đối tượng và công việc chịu trách nhiệm chính", en: "Figure 16.2. Three groups and their main responsibilities" } }],
+          [{ hinh: "tin11-bai16/tin11-h16-2.svg", w: 520, h: 166, alt: "Ba nhóm đối tượng và công việc chịu trách nhiệm chính", chu: { vi: "Hình 16.2. Ba nhóm đối tượng và công việc chịu trách nhiệm chính", en: "Figure 16.2. Three groups and their main responsibilities" } }],
           [{ bang: {
             dau: [{ vi: "Nhóm đối tượng", en: "Group" }, { vi: "Chịu trách nhiệm chính", en: "Mainly responsible for" }],
             hang: [

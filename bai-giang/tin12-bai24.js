@@ -249,7 +249,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Ba vùng của màn hình soạn thảo", en: "The three areas of the editor" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai24/tin12-h24-1.svg", alt: "Màn hình soạn thảo Google Sites: thanh trên cùng, vùng làm việc, bảng bên phải", chu: { vi: "Hình 24.1. Màn hình soạn thảo Google Sites", en: "Figure 24.1. The Google Sites editor" } }],
+          [{ hinh: "tin12-bai24/tin12-h24-1.svg", w: 520, h: 340, alt: "Màn hình soạn thảo Google Sites: thanh trên cùng, vùng làm việc, bảng bên phải", chu: { vi: "Hình 24.1. Màn hình soạn thảo Google Sites", en: "Figure 24.1. The Google Sites editor" } }],
           [{ bang: {
             dau: [{ vi: "Vùng", en: "Area" }, { vi: "Chức năng", en: "What it does" }],
             hang: [
@@ -309,7 +309,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Loại tiêu đề và hình nền", en: "Header type and background" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai24/tin12-h24-2.svg", alt: "Bốn loại tiêu đề: Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề", chu: { vi: "Hình 24.2. Bốn loại tiêu đề", en: "Figure 24.2. Four header types" } }],
+          [{ hinh: "tin12-bai24/tin12-h24-2.svg", w: 520, h: 210, alt: "Bốn loại tiêu đề: Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề", chu: { vi: "Hình 24.2. Bốn loại tiêu đề", en: "Figure 24.2. Four header types" } }],
           [{ ds: [
             { vi: "Di chuột vào đầu trang → **Loại tiêu đề**: Ảnh bìa, Biểu ngữ lớn, Biểu ngữ, Chỉ tiêu đề.", en: "Hover over the header → **Header type**: Cover, Large banner, Banner, Title only." },
             { vi: "**Thay đổi hình ảnh**: tải lên, hoặc chọn từ thư viện, Drive, Google Photos, tìm kiếm.", en: "**Change image**: upload, or choose from the gallery, Drive, Google Photos or search." },
@@ -351,7 +351,7 @@ window.BAI_GIANG = {
         { cot: [
           [{ ma: "<head>\n  <title>Viet Nam - Hidden beauty</title>\n  <link rel=\"icon\" href=\"favicon.png\">\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<header>\n  <img src=\"logo.png\" alt=\"Logo\" width=\"64\">\n  <h1>Viet Nam - Hidden beauty</h1>\n  <nav>\n    <a href=\"index.html\">Home</a>\n    <a href=\"lien-he.html\">Contact</a>\n  </nav>\n</header>" },
           { ma: "header {\n  background-color: #0b7a75;\n  background-image: url(\"nen.jpg\");\n  background-size: cover;\n  color: white;\n  text-align: center;\n}" }],
-          [{ hinh: "tin12-bai24/tin12-h24-3.svg", alt: "Mô phỏng kết quả hiển thị của đoạn mã phần đầu trang", chu: { vi: "Hình 24.3. Kết quả của đoạn mã (chưa có ảnh nền thì dùng màu nền)", en: "Figure 24.3. The code's result (with no photo, the background colour shows)" } },
+          [{ hinh: "tin12-bai24/tin12-h24-3.svg", w: 520, h: 250, alt: "Mô phỏng kết quả hiển thị của đoạn mã phần đầu trang", chu: { vi: "Hình 24.3. Kết quả của đoạn mã (chưa có ảnh nền thì dùng màu nền)", en: "Figure 24.3. The code's result (with no photo, the background colour shows)" } },
           { ds: [
             { vi: "Favicon khai báo trong `<head>` bằng `<link rel=\"icon\">`.", en: "The favicon is declared in `<head>` with `<link rel=\"icon\">`." },
             { vi: "`alt` là chữ thay thế khi ảnh không hiện, giúp phần mềm đọc màn hình.", en: "`alt` is the text shown when the image fails and is read by screen readers." }

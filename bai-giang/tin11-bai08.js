@@ -237,7 +237,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Nhiệm vụ 1: dấu hiệu thư quan trọng trong Gmail", en: "Task 1: importance markers in Gmail" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai08/tin11-h08-1.svg", alt: "Hộp thư có dấu quan trọng màu vàng", chu: { vi: "Hình 8.1. Thư được đánh dấu quan trọng", en: "Figure 8.1. Emails marked as important" } }],
+          [{ hinh: "tin11-bai08/tin11-h08-1.svg", w: 520, h: 300, alt: "Hộp thư có dấu quan trọng màu vàng", chu: { vi: "Hình 8.1. Thư được đánh dấu quan trọng", en: "Figure 8.1. Emails marked as important" } }],
           [{ p: { vi: "Gmail tự đánh dấu quan trọng (màu vàng) dựa vào: người gửi, tần suất gửi; thư được mở, trả lời; từ khoá hay đọc; thư gắn sao, lưu trữ, xoá…", en: "Gmail marks emails as important (yellow) based on: the sender and how often you email them; emails you open and reply to; keywords you often read; starred, archived or deleted emails…" } },
            { so: [
              { vi: "Di chuột vào dấu vàng để xem **lí do**.", en: "Hover over the yellow marker to see **why**." },
@@ -282,7 +282,7 @@ window.BAI_GIANG = {
             { vi: "**Đổi nhãn**: bỏ tích nhãn cũ, tích nhãn mới → **Áp dụng** (Apply).", en: "**Change a label**: untick the old one, tick the new one → **Apply**." },
             { vi: "**Sửa, xoá nhãn**: di chuột vào tên nhãn → **⋮** → sửa, Màu nhãn hoặc Xoá nhãn.", en: "**Edit or delete**: hover over the label → **⋮** → Edit, Label colour or Remove label." }
           ] }],
-          [{ hinh: "tin11-bai08/tin11-h08-2.svg", alt: "Gán nhãn cho thư điện tử", chu: { vi: "Hình 8.2. Gán hoặc thay đổi nhãn cho thư", en: "Figure 8.2. Applying or changing a label" } }]
+          [{ hinh: "tin11-bai08/tin11-h08-2.svg", w: 520, h: 380, alt: "Gán nhãn cho thư điện tử", chu: { vi: "Hình 8.2. Gán hoặc thay đổi nhãn cho thư", en: "Figure 8.2. Applying or changing a label" } }]
         ] }
       ],
       giang: [["Create two labels, for example School and Club, and apply them to your emails.", "Tạo hai nhãn, ví dụ School và Club, rồi gán cho các thư."]],
@@ -321,7 +321,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Fanpage (Trang) trên Facebook", en: "Pages on Facebook" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai08/tin11-h08-3.svg", alt: "Giao diện tạo trang Fanpage", chu: { vi: "Hình 8.3. Giao diện tạo mới một Fanpage", en: "Figure 8.3. Creating a new Page" } }],
+          [{ hinh: "tin11-bai08/tin11-h08-3.svg", w: 520, h: 400, alt: "Giao diện tạo trang Fanpage", chu: { vi: "Hình 8.3. Giao diện tạo mới một Fanpage", en: "Figure 8.3. Creating a new Page" } }],
           [{ ds: [
             { vi: "**Fanpage** là trang trên Facebook giúp tổ chức, doanh nghiệp **quảng bá** hình ảnh, thương hiệu, sản phẩm.", en: "A **Page** on Facebook helps organisations and businesses **promote** their image, brand and products." },
             { vi: "Nhiệm vụ: tạo Fanpage của lớp để đăng bài viết, ảnh, video, sự kiện của trường, lớp.", en: "Task: create a class Page to post articles, photos, videos and school events." },
@@ -352,7 +352,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Ai được xem bài viết của em?", en: "Who can see your posts?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai08/tin11-h08-4.svg", alt: "Các lựa chọn người xem bài viết", chu: { vi: "Hình 8.4. Các lựa chọn người được xem bài viết", en: "Figure 8.4. Audience options for posts" } }],
+          [{ hinh: "tin11-bai08/tin11-h08-4.svg", w: 520, h: 380, alt: "Các lựa chọn người xem bài viết", chu: { vi: "Hình 8.4. Các lựa chọn người được xem bài viết", en: "Figure 8.4. Audience options for posts" } }],
           [{ bang: {
             dau: [{ vi: "Lựa chọn", en: "Option" }, { vi: "Ai xem được", en: "Who can see" }],
             hang: [
@@ -373,7 +373,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Trang cá nhân và gắn thẻ", en: "Profile and tagging" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai08/tin11-h08-5.svg", alt: "Các lựa chọn Trang cá nhân và gắn thẻ", chu: { vi: "Hình 8.5. Trang cá nhân và gắn thẻ", en: "Figure 8.5. Profile and tagging settings" } }],
+          [{ hinh: "tin11-bai08/tin11-h08-5.svg", w: 520, h: 560, alt: "Các lựa chọn Trang cá nhân và gắn thẻ", chu: { vi: "Hình 8.5. Trang cá nhân và gắn thẻ", en: "Figure 8.5. Profile and tagging settings" } }],
           [{ p: { vi: "Ảnh đại diện → **Cài đặt và quyền riêng tư → Cài đặt** → **Đối tượng và chế độ hiển thị → Trang cá nhân và gắn thẻ** (Profile and tagging).", en: "Profile picture → **Settings & privacy → Settings** → **Audience and visibility → Profile and tagging**." } },
            { ds: [
              { vi: "**Ai có thể đăng lên trang cá nhân** của em; ai xem được bài người khác đăng.", en: "**Who can post on your profile**; who can see what others post there." },

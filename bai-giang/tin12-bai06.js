@@ -294,7 +294,7 @@ window.BAI_GIANG = {
               [{ vi: "Quan hệ kém chặt chẽ", en: "Weaker personal ties" }, { vi: "Quen nhiều nhưng ít gắn bó", en: "Many contacts, few close friends" }],
               [{ vi: "Sự cố kĩ thuật", en: "Technical problems" }, { vi: "Mất mạng, hết pin, lỗi phần mềm", en: "No network, flat battery, app errors" }]
             ] } }],
-          [{ hinh: "tin12-bai06/tin12-h06-1.svg", alt: "Ưu điểm và nhược điểm của giao tiếp trong không gian mạng", chu: { vi: "Hình 6.1. Ưu điểm và nhược điểm của giao tiếp trong không gian mạng", en: "Figure 6.1. Pros and cons of communicating in cyberspace" } }]
+          [{ hinh: "tin12-bai06/tin12-h06-1.svg", w: 520, h: 270, alt: "Ưu điểm và nhược điểm của giao tiếp trong không gian mạng", chu: { vi: "Hình 6.1. Ưu điểm và nhược điểm của giao tiếp trong không gian mạng", en: "Figure 6.1. Pros and cons of communicating in cyberspace" } }]
         ] }
       ],
       giang: [["One advantage is convenience. A disadvantage is that we cannot see faces.", "Một ưu điểm là thuận tiện. Một nhược điểm là không thấy nét mặt."]],
@@ -353,7 +353,7 @@ window.BAI_GIANG = {
             { vi: "Tôn trọng quyền riêng tư và quan điểm khác với mình.", en: "Respect privacy and opinions different from yours." }
           ] },
           { p: { vi: "Cách rèn luyện: tự xem lại hành vi trực tuyến; bình tĩnh lắng nghe; học cách xử lí tình huống khó; cẩn trọng với ngôn từ; đối xử với người khác như mình muốn được đối xử.", en: "How to practise: review your online behaviour; listen calmly; learn to handle hard situations; choose words carefully; treat others as you want to be treated." } }],
-          [{ hinh: "tin12-bai06/tin12-h06-2.svg", alt: "Biểu hiện của ứng xử nhân văn và bốn câu hỏi trước khi đăng, chia sẻ", chu: { vi: "Hình 6.2. Biểu hiện của ứng xử nhân văn và bốn câu hỏi trước khi đăng, chia sẻ", en: "Figure 6.2. Signs of humane behaviour and four questions before posting or sharing" } }]
+          [{ hinh: "tin12-bai06/tin12-h06-2.svg", w: 520, h: 300, alt: "Biểu hiện của ứng xử nhân văn và bốn câu hỏi trước khi đăng, chia sẻ", chu: { vi: "Hình 6.2. Biểu hiện của ứng xử nhân văn và bốn câu hỏi trước khi đăng, chia sẻ", en: "Figure 6.2. Signs of humane behaviour and four questions before posting or sharing" } }]
         ] }
       ],
       giang: [["The golden rule: treat others as you want to be treated.", "Quy tắc vàng: đối xử với người khác như mình muốn được đối xử."]],

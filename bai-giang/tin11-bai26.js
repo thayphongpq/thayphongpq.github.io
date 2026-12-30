@@ -206,7 +206,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Vì sao ảnh in ra bị xỉn màu?", en: "Why does a printed photo look dull?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai26/tin11-h26-1.svg", alt: "Vườn hoa Tết chụp lúc thiếu sáng", chu: { vi: "Hình 26.1. Vườn hoa Tết (hình vẽ mô phỏng)", en: "Figure 26.1. A Tet flower garden (drawn simulation)" } }],
+          [{ hinh: "tin11-bai26/tin11-h26-1.svg", w: 520, h: 250, alt: "Vườn hoa Tết chụp lúc thiếu sáng", chu: { vi: "Hình 26.1. Vườn hoa Tết (hình vẽ mô phỏng)", en: "Figure 26.1. A Tet flower garden (drawn simulation)" } }],
           [{ p: { vi: "Nhóm Hằng chụp vườn hoa Tết khi trời đã muộn. Ảnh gặp vấn đề gì? Cần làm gì?", en: "Hang's group photographed a Tet garden late in the day. What is wrong? What should they do?" } },
           { ds: [
             { vi: "Ảnh thiếu sáng, tương phản thấp, màu xỉn hoặc lệch màu.", en: "The photo is dark, low in contrast, dull or has a colour cast." },
@@ -265,7 +265,7 @@ window.BAI_GIANG = {
             hang: [["Shadows", { vi: "tối", en: "dark" }], ["Midtones", { vi: "trung bình", en: "medium" }], ["Highlights", { vi: "sáng", en: "light" }]]
           } },
           { p: { vi: "**Hue-Saturation:** chọn một trong sáu màu R, G, B, C, M, Y (Master là tất cả) rồi chỉnh Hue (tông màu), Lightness (độ sáng), Saturation (độ bão hoà).", en: "**Hue-Saturation:** choose one of six colours R, G, B, C, M, Y (Master means all), then change Hue, Lightness and Saturation." } }],
-          [{ hinh: "tin11-bai26/tin11-h26-2.svg", alt: "Một số công cụ phổ biến trong bảng Colors", chu: { vi: "Hình 26.2. Một số công cụ trong bảng Colors (giản lược)", en: "Figure 26.2. Some tools in the Colors menu (simplified)" } },
+          [{ hinh: "tin11-bai26/tin11-h26-2.svg", w: 520, h: 660, alt: "Một số công cụ phổ biến trong bảng Colors", chu: { vi: "Hình 26.2. Một số công cụ trong bảng Colors (giản lược)", en: "Figure 26.2. Some tools in the Colors menu (simplified)" } },
           { hoi: { cau: { vi: "Muốn hoa thược dược đỏ hơn, dùng công cụ gì?", en: "To make the dahlias redder, which tool?" }, chon: [{ vi: "Crop", en: "Crop" }, { vi: "Color Balance (kéo về Red) hoặc Hue-Saturation (R, tăng Saturation)", en: "Color Balance (towards Red) or Hue-Saturation (R, more Saturation)" }, { vi: "Scale Image", en: "Scale Image" }], dung: 1, giai: { vi: "Muốn chỉ hoa đổi màu thì phải chọn vùng hoa trước.", en: "To change only the flowers, select them first." } } }]
         ] }
       ],
@@ -298,8 +298,8 @@ window.BAI_GIANG = {
             { vi: "Ảnh SGK: Red 3, Green −11, Blue 10 ở dải trung bình.", en: "Textbook photo: Red 3, Green −11, Blue 10 in the midtones." }
           ] },
           { p: { vi: "Các con số chỉ hợp với ảnh SGK; với ảnh của em, bật Preview và thử đến khi đẹp.", en: "The numbers only suit the textbook photo; for yours, keep Preview on and experiment." } }],
-          [{ hinh: "tin11-bai26/tin11-h26-4.svg", alt: "Ảnh bình minh trước và sau khi chỉnh", chu: { vi: "a) Ảnh gốc; b) sau Brightness-Contrast; c) sau Color Balance (mô phỏng)", en: "a) Original; b) after Brightness-Contrast; c) after Color Balance (simulation)" } },
-          { hinh: "tin11-bai26/tin11-h26-6.svg", alt: "Lưu các thiết lập", chu: { vi: "Hình 26.6. Lưu các thiết lập", en: "Figure 26.6. Saving settings" } }]
+          [{ hinh: "tin11-bai26/tin11-h26-4.svg", w: 520, h: 240, alt: "Ảnh bình minh trước và sau khi chỉnh", chu: { vi: "a) Ảnh gốc; b) sau Brightness-Contrast; c) sau Color Balance (mô phỏng)", en: "a) Original; b) after Brightness-Contrast; c) after Color Balance (simulation)" } },
+          { hinh: "tin11-bai26/tin11-h26-6.svg", w: 520, h: 310, alt: "Lưu các thiết lập", chu: { vi: "Hình 26.6. Lưu các thiết lập", en: "Figure 26.6. Saving settings" } }]
         ] }
       ],
       giang: [["A sunrise should feel warm, so we add a little red and remove some blue-green.", "Bình minh phải ấm, nên thêm chút đỏ và bớt xanh."]],
@@ -323,7 +323,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Vai trò và cách tạo vùng chọn", en: "Why and how to make selections" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai26/tin11-h26-3.svg", alt: "Trái táo đỏ và trái táo hai nửa khác màu", chu: { vi: "Hình 26.3. Trái táo: a) gốc; b) hai nửa khác màu", en: "Figure 26.3. An apple: a) original; b) two halves in different colours" } },
+          [{ hinh: "tin11-bai26/tin11-h26-3.svg", w: 520, h: 230, alt: "Trái táo đỏ và trái táo hai nửa khác màu", chu: { vi: "Hình 26.3. Trái táo: a) gốc; b) hai nửa khác màu", en: "Figure 26.3. An apple: a) original; b) two halves in different colours" } },
           { p: { vi: "Vùng chọn chia ảnh để xử lí riêng từng phần. **Không có vùng chọn thì lệnh tác động lên toàn bộ ảnh.**", en: "A selection splits the image so each part can be edited separately. **Without a selection, a command affects the whole image.**" } }],
           [{ bang: {
             dau: [{ vi: "Công cụ", en: "Tool" }, { vi: "Vùng chọn", en: "Selection" }, { vi: "Phím", en: "Key" }],
@@ -368,7 +368,7 @@ window.BAI_GIANG = {
             { vi: "**Colors → Color Balance**: dải Midtones, tăng Blue → OK.", en: "**Colors → Color Balance**: Midtones, more Blue → OK." }
           ] },
           { p: { vi: "Tên nhiệm vụ SGK có “độ sắc nét” nhưng các bước là chỉnh sáng, tương phản và màu.", en: "The textbook task title says sharpness, but the steps adjust brightness, contrast and colour." } }],
-          [{ hinh: "tin11-bai26/tin11-h26-8.svg", alt: "Các bước chỉnh ảnh vườn hoa Tết", chu: { vi: "a) Tăng sáng; b) chỉnh hoa thược dược; c) chọn hoa vi-ô-lét; d) kết quả (mô phỏng)", en: "a) Brightened; b) dahlias adjusted; c) violets selected; d) result (simulation)" } },
+          [{ hinh: "tin11-bai26/tin11-h26-8.svg", w: 520, h: 400, alt: "Các bước chỉnh ảnh vườn hoa Tết", chu: { vi: "a) Tăng sáng; b) chỉnh hoa thược dược; c) chọn hoa vi-ô-lét; d) kết quả (mô phỏng)", en: "a) Brightened; b) dahlias adjusted; c) violets selected; d) result (simulation)" } },
           { ds: [
             { vi: "Lỗi: chọn vùng mới thì vùng cũ bị thay; lệnh chỉ tác động vùng hiện tại.", en: "Mistake: a new selection replaces the old one; commands affect only the current one." },
             { vi: "Lỗi: phải nháy **OK** thì thay đổi mới được áp dụng.", en: "Mistake: changes apply only after **OK**." }

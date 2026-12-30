@@ -243,7 +243,7 @@ window.BAI_GIANG = {
               ["banthuam", "idBanthuam", "idBannhac → bannhac; idCasi → casi"]
             ] } },
           { p: { vi: "Thứ tự tạo: nhacsi, casi → bannhac → banthuam (bảng được tham chiếu phải có trước).", en: "Order: nhacsi, casi → bannhac → banthuam (referenced tables come first)." } }],
-          [{ hinh: "tin11-bai20/tin11-h20-1.svg", alt: "Sơ đồ các bảng của CSDL mymusic và quan hệ tham chiếu", chu: { vi: "Minh hoạ: các bảng và quan hệ tham chiếu", en: "Illustration: the tables and their references" } }]
+          [{ hinh: "tin11-bai20/tin11-h20-1.svg", w: 520, h: 300, alt: "Sơ đồ các bảng của CSDL mymusic và quan hệ tham chiếu", chu: { vi: "Minh hoạ: các bảng và quan hệ tham chiếu", en: "Illustration: the tables and their references" } }]
         ] }
       ],
       giang: [["Follow the arrows backwards: a table can be created only after the tables it points to.", "Đi ngược mũi tên: một bảng chỉ tạo được sau các bảng nó chỉ tới."]],
@@ -326,7 +326,7 @@ window.BAI_GIANG = {
             { vi: "Thẻ **Foreign keys** → Thêm mới. Columns: idNhacsi; Reference table: nhacsi; Foreign columns: idNhacsi.", en: "**Foreign keys** tab → Add. Columns: idNhacsi; Reference table: nhacsi; Foreign columns: idNhacsi." },
             { vi: "Để On UPDATE, On DELETE là RESTRICT; nháy **Lưu**.", en: "Leave On UPDATE and On DELETE as RESTRICT; click **Save**." }
           ] }],
-          [{ hinh: "tin11-bai20/tin11-h20-2.svg", alt: "Khai báo khoá ngoài của bảng bannhac ở thẻ Foreign keys", chu: { vi: "Minh hoạ: thẻ Foreign keys (sơ đồ giản lược)", en: "Illustration: the Foreign keys tab (simplified)" } }]
+          [{ hinh: "tin11-bai20/tin11-h20-2.svg", w: 520, h: 408, alt: "Khai báo khoá ngoài của bảng bannhac ở thẻ Foreign keys", chu: { vi: "Minh hoạ: thẻ Foreign keys (sơ đồ giản lược)", en: "Illustration: the Foreign keys tab (simplified)" } }]
         ] },
         { ds: [
           { vi: "`CONSTRAINT FK_nhacsi FOREIGN KEY (idNhacsi)`", en: "`CONSTRAINT FK_nhacsi FOREIGN KEY (idNhacsi)`" },

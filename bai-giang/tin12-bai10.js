@@ -239,7 +239,7 @@ window.BAI_GIANG = {
           [{ p: { vi: "**Hoạt động 1.** Tệp .docx có thể là siêu văn bản, tệp .txt thì không. Vì sao?", en: "**Activity 1.** A .docx file can be hypertext, but a .txt file cannot. Why?" } },
           { p: { vi: "**Siêu văn bản** (hypertext) chứa nhiều dạng dữ liệu (chữ, hình, âm thanh, video…) và các **liên kết** tới siêu văn bản khác. Trang web là siêu văn bản viết bằng HTML.", en: "**Hypertext** holds many kinds of data (text, images, sound, video…) and **links** to other hypertexts. A web page is hypertext written in HTML." } },
           { p: { vi: "**URL** (Uniform Resource Locator) là địa chỉ của một tài nguyên: giao thức + tên miền + đường dẫn tới tệp.", en: "A **URL** (Uniform Resource Locator) is the address of a resource: protocol + domain + path to the file." } }],
-          [{ hinh: "tin12-bai10/tin12-h10-1.svg", alt: "Cấu trúc một URL gồm giao thức, tên miền, đường dẫn", chu: { vi: "Hình 10.1. Cấu trúc một URL; đường dẫn tuyệt đối và tương đối", en: "Figure 10.1. The parts of a URL; absolute and relative paths" } }]
+          [{ hinh: "tin12-bai10/tin12-h10-1.svg", w: 520, h: 250, alt: "Cấu trúc một URL gồm giao thức, tên miền, đường dẫn", chu: { vi: "Hình 10.1. Cấu trúc một URL; đường dẫn tuyệt đối và tương đối", en: "Figure 10.1. The parts of a URL; absolute and relative paths" } }]
         ] }
       ],
       giang: [["A .txt file has plain characters only, no links. A .docx file can have links.", "Tệp .txt chỉ có kí tự thuần, không có liên kết. Tệp .docx có thể có liên kết."]],
@@ -261,7 +261,7 @@ window.BAI_GIANG = {
             { vi: "`thu_muc/ten_tep.html`: thư mục con;", en: "`folder/file.html`: a sub-folder;" },
             { vi: "`../ten_tep.html`: thư mục cha (lùi một cấp); `../../` lùi hai cấp.", en: "`../file.html`: the parent folder (one level up); `../../` goes up two levels." }
           ] }],
-          [{ hinh: "tin12-bai10/tin12-h10-2.svg", alt: "Cây thư mục minh hoạ đường dẫn tương đối", chu: { vi: "Hình 10.2. Đường dẫn tương đối trong một website", en: "Figure 10.2. Relative paths in a website" } },
+          [{ hinh: "tin12-bai10/tin12-h10-2.svg", w: 520, h: 270, alt: "Cây thư mục minh hoạ đường dẫn tương đối", chu: { vi: "Hình 10.2. Đường dẫn tương đối trong một website", en: "Figure 10.2. Relative paths in a website" } },
           { hoi: { cau: { vi: "html/cach_tao_lien_ket.html là loại đường dẫn nào?", en: "What kind of path is html/cach_tao_lien_ket.html?" }, chon: [{ vi: "Tuyệt đối", en: "Absolute" }, { vi: "Tương đối", en: "Relative" }], dung: 1, giai: { vi: "Không có giao thức và tên miền; tệp nằm trong thư mục con html.", en: "It has no protocol or domain; the file is in the sub-folder html." } } }]
         ] }
       ],
@@ -327,7 +327,7 @@ window.BAI_GIANG = {
             { vi: "Tới vị trí trong trang: đích có `id`, href ghi `#id`; `href=\"#\"` về đầu trang.", en: "To a position: the target has an `id`, href is `#id`; `href=\"#\"` goes to the top." },
             { vi: "`mailto:` mở chương trình thư; `download` gợi ý tải tệp; hình ảnh cũng làm liên kết được.", en: "`mailto:` opens the email program; `download` suggests saving the file; images can be links too." }
           ] },
-          { hinh: "tin12-bai10/tin12-h10-3.svg", alt: "Liên kết tới vị trí trong trang bằng id", chu: { vi: "Hình 10.3. href=\"#id\" trỏ tới phần tử có id tương ứng", en: "Figure 10.3. href=\"#id\" points to the element with that id" } }]
+          { hinh: "tin12-bai10/tin12-h10-3.svg", w: 520, h: 280, alt: "Liên kết tới vị trí trong trang bằng id", chu: { vi: "Hình 10.3. href=\"#id\" trỏ tới phần tử có id tương ứng", en: "Figure 10.3. href=\"#id\" points to the element with that id" } }]
         ] }
       ],
       giang: [["With target=\"_blank\" to a strange site, add rel=\"noopener\".", "Khi dùng target=\"_blank\" tới trang lạ, thêm rel=\"noopener\"."]],

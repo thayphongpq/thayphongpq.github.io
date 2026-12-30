@@ -268,7 +268,7 @@ window.BAI_GIANG = {
             [{ vi: "Hiểu ngôn ngữ", en: "Language understanding" }, { vi: "hiểu, dùng ngôn ngữ tự nhiên", en: "understands and uses natural language" }, { vi: "Google Dịch, trợ lí ảo", en: "Google Translate, virtual assistants" }],
             [{ vi: "Giải quyết vấn đề", en: "Problem solving" }, { vi: "phân tích, tìm cách giải bài toán phức tạp", en: "analyses and solves complex problems" }, { vi: "chơi cờ, bản đồ tìm đường ngắn nhất", en: "chess, maps finding the shortest route" }]
           ] } },
-        { hinh: "tin12-bai01/tin12-h01-1.svg", alt: "Sơ đồ các đặc trưng chính của AI", chu: { vi: "Các đặc trưng chính của AI (sơ đồ tóm tắt)", en: "The main features of AI (summary diagram)" } }
+        { hinh: "tin12-bai01/tin12-h01-1.svg", w: 520, h: 360, alt: "Sơ đồ các đặc trưng chính của AI", chu: { vi: "Các đặc trưng chính của AI (sơ đồ tóm tắt)", en: "The main features of AI (summary diagram)" } }
       ],
       giang: [["AI systems often combine several features at once.", "Hệ thống AI thường kết hợp nhiều đặc trưng cùng lúc."]],
       hoiGV: [["Which features does a virtual assistant combine?", "Trợ lí ảo kết hợp những đặc trưng nào?", "Hiểu ngôn ngữ (giọng nói), học thói quen người dùng, giải quyết yêu cầu."]]
@@ -303,7 +303,7 @@ window.BAI_GIANG = {
             { vi: "**AI hẹp (AI yếu):** làm tốt một nhiệm vụ cụ thể (chơi cờ, nhận dạng khuôn mặt, dịch). Hầu hết AI hiện nay là AI hẹp.", en: "**Narrow AI (weak AI):** does one task well (chess, face recognition, translation). Almost all AI today is narrow AI." },
             { vi: "**AI tổng quát (AI mạnh):** tự học, thích nghi, làm nhiều loại việc trí tuệ như con người; là mục tiêu lâu dài, **chưa đạt được**.", en: "**General AI (strong AI):** learns, adapts and does many kinds of intelligent work like humans; a long-term goal, **not yet achieved**." }
           ] },
-          { hinh: "tin12-bai01/tin12-h01-2.svg", alt: "Tự động hoá và AI; AI hẹp và AI tổng quát", chu: { vi: "Tự động hoá và AI; AI hẹp và AI tổng quát", en: "Automation and AI; narrow and general AI" } }]
+          { hinh: "tin12-bai01/tin12-h01-2.svg", w: 520, h: 400, alt: "Tự động hoá và AI; AI hẹp và AI tổng quát", chu: { vi: "Tự động hoá và AI; AI hẹp và AI tổng quát", en: "Automation and AI; narrow and general AI" } }]
         ] }
       ],
       giang: [["Narrow does not mean weak in skill: a chess AI beats world champions, but only at chess.", "AI hẹp không có nghĩa là kém: AI chơi cờ thắng vô địch thế giới, nhưng chỉ giỏi cờ."]]

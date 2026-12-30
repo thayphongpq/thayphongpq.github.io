@@ -239,7 +239,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "Lấy tên các bản nhạc của một nhạc sĩ: cách 1 viết chương trình đọc từng bản ghi; cách 2 gửi câu truy vấn “CHỌN TenBN TỪ Bản nhạc VỚI Aid = mã cần tìm”. Khác nhau cơ bản là gì?", en: "Get the song titles of one composer: way 1, write a program that reads every record; way 2, send the query “SELECT TenBN FROM Songs WHERE Aid = code”. What is the basic difference?" } },
         { cot: [
-          [{ hinh: "tin11-bai14/tin11-h14-2.svg", alt: "Ba thành phần DDL, DML, DCL của SQL", chu: { vi: "Hình 14.2. Ba thành phần chính của SQL", en: "Figure 14.2. The three main parts of SQL" } }],
+          [{ hinh: "tin11-bai14/tin11-h14-2.svg", w: 520, h: 272, alt: "Ba thành phần DDL, DML, DCL của SQL", chu: { vi: "Hình 14.2. Ba thành phần chính của SQL", en: "Figure 14.2. The three main parts of SQL" } }],
           [{ bang: {
             dau: [{ vi: "Thành phần", en: "Part" }, { vi: "Dùng để", en: "Used to" }],
             hang: [
@@ -337,7 +337,7 @@ window.BAI_GIANG = {
       tieu: { vi: "INNER JOIN … ON …", en: "INNER JOIN … ON …" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai14/tin11-h14-3.svg", alt: "Liên kết bảng bannhac và nhacsi theo trường Aid", chu: { vi: "Hình 14.3. Liên kết bannhac và nhacsi theo Aid", en: "Figure 14.3. Joining bannhac and nhacsi on Aid" } }],
+          [{ hinh: "tin11-bai14/tin11-h14-3.svg", w: 520, h: 472, alt: "Liên kết bảng bannhac và nhacsi theo trường Aid", chu: { vi: "Hình 14.3. Liên kết bannhac và nhacsi theo Aid", en: "Figure 14.3. Joining bannhac and nhacsi on Aid" } }],
           [{ ds: [
             { vi: "Lấy tên bản nhạc cùng tên nhạc sĩ: `SELECT bannhac.TenBN, nhacsi.TenNS FROM bannhac INNER JOIN nhacsi ON bannhac.Aid = nhacsi.Aid;`", en: "Song titles with composer names: `SELECT bannhac.TenBN, nhacsi.TenNS FROM bannhac INNER JOIN nhacsi ON bannhac.Aid = nhacsi.Aid;`" },
             { vi: "Dùng nhiều bảng thì viết **tên_bảng.tên_trường**.", en: "With several tables, write **table.field**." },

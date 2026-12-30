@@ -235,7 +235,7 @@ window.BAI_GIANG = {
           [{ p: { vi: "**Hoạt động 1.** Mô tả các bước em đã làm khi đăng kí một tài khoản trên mạng.", en: "**Activity 1.** Describe the steps you took to sign up for an online account." } },
           { p: { vi: "**Biểu mẫu** (form) là công cụ để người dùng nhập dữ liệu và gửi tới máy chủ web xử lí: đăng nhập, đăng kí, tìm kiếm, đặt hàng, khảo sát…", en: "A **form** lets users enter data and send it to a web server: logging in, signing up, searching, ordering, surveys…" } },
           { ma: "<form action=\"login.asp\" method=\"post\">\n  <label for=\"tendangnhap\">Tên đăng nhập:</label>\n  <input type=\"text\" id=\"tendangnhap\" name=\"tendangnhap\"><br>\n  <label for=\"matkhau\">Mật khẩu:</label>\n  <input type=\"password\" id=\"matkhau\" name=\"matkhau\"><br>\n  <input type=\"submit\" value=\"Đăng nhập\">\n</form>" }],
-          [{ hinh: "tin12-bai12/tin12-h12-1.svg", alt: "Dữ liệu biểu mẫu được gửi tới máy chủ web", chu: { vi: "Hình 12.1. Dữ liệu của biểu mẫu được gửi tới máy chủ xử lí", en: "Figure 12.1. Form data is sent to the web server" } }]
+          [{ hinh: "tin12-bai12/tin12-h12-1.svg", w: 520, h: 240, alt: "Dữ liệu biểu mẫu được gửi tới máy chủ web", chu: { vi: "Hình 12.1. Dữ liệu của biểu mẫu được gửi tới máy chủ xử lí", en: "Figure 12.1. Form data is sent to the web server" } }]
         ] }
       ],
       giang: [["The boxes, ticks and buttons you used are all form elements.", "Các ô, dấu tích, nút em đã dùng đều là phần tử của biểu mẫu."]]
@@ -319,7 +319,7 @@ window.BAI_GIANG = {
               [{ vi: "Số lựa chọn", en: "Choices" }, { vi: "Một trong nhóm (cùng name)", en: "One per group (same name)" }, { vi: "Một hoặc nhiều", en: "One or many" }, { vi: "Một trong danh sách", en: "One from a list" }],
               [{ vi: "Hợp với", en: "Good for" }, { vi: "Ít lựa chọn (giới tính)", en: "Few choices (gender)" }, { vi: "Không loại trừ (sở thích)", en: "Not exclusive (hobbies)" }, { vi: "Nhiều lựa chọn (tỉnh, thành phố)", en: "Many choices (provinces)" }]
             ] } },
-          { hinh: "tin12-bai12/tin12-h12-2.svg", alt: "Hình dạng các phần tử của biểu mẫu", chu: { vi: "Hình 12.2. Các phần tử của biểu mẫu (mô phỏng)", en: "Figure 12.2. Form elements (simulated)" } }]
+          { hinh: "tin12-bai12/tin12-h12-2.svg", w: 520, h: 330, alt: "Hình dạng các phần tử của biểu mẫu", chu: { vi: "Hình 12.2. Các phần tử của biểu mẫu (mô phỏng)", en: "Figure 12.2. Form elements (simulated)" } }]
         ] }
       ],
       giang: [["checked ticks a box in advance; selected chooses an option in advance.", "checked đánh dấu sẵn; selected chọn sẵn một option."]],
@@ -369,7 +369,7 @@ window.BAI_GIANG = {
             { vi: "Hai fieldset: Thông tin cá nhân và Môn thi, mỗi cái có legend.", en: "Two fieldsets: Personal information and Exam subjects, each with a legend." }
           ] },
           { p: { vi: "HTML không tự kiểm tra “chọn đúng 2 môn” (cần JavaScript hoặc máy chủ). Thêm required để bắt buộc nhập họ tên.", en: "HTML cannot check “choose exactly 2 subjects” (that needs JavaScript or the server). Add required to make the name compulsory." } }],
-          [{ hinh: "tin12-bai12/tin12-h12-3.svg", alt: "Biểu mẫu đăng kí môn thi tốt nghiệp", chu: { vi: "Hình 12.3. Kết quả Nhiệm vụ 2 (mô phỏng)", en: "Figure 12.3. Task 2 result (simulated)" } }]
+          [{ hinh: "tin12-bai12/tin12-h12-3.svg", w: 520, h: 400, alt: "Biểu mẫu đăng kí môn thi tốt nghiệp", chu: { vi: "Hình 12.3. Kết quả Nhiệm vụ 2 (mô phỏng)", en: "Figure 12.3. Task 2 result (simulated)" } }]
         ] }
       ],
       giang: [["Fieldsets group related fields and make long forms easier to read.", "fieldset nhóm các ô liên quan, giúp biểu mẫu dài dễ đọc."]],

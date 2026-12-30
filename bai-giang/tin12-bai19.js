@@ -259,7 +259,7 @@ window.BAI_GIANG = {
               [{ vi: "Phòng chống virus, mã độc", en: "Protect against viruses and malware" }, { vi: "Cài, cập nhật phần mềm diệt virus", en: "Install and update antivirus software" }],
               [{ vi: "Tư vấn, hướng dẫn, hỗ trợ kĩ thuật", en: "Advice, user guidance, technical support" }, { vi: "Tư vấn cấu hình; hỗ trợ trực tiếp hoặc từ xa", en: "Suggest set-ups; help in person or remotely" }]
             ] } }],
-          [{ hinh: "tin12-bai19/tin12-h19-1.svg", alt: "Chín nhóm công việc chính của nghề sửa chữa và bảo trì máy tính", chu: { vi: "Hình 19.1. Chín nhóm công việc chính", en: "Figure 19.1. Nine main groups of jobs" } }]
+          [{ hinh: "tin12-bai19/tin12-h19-1.svg", w: 520, h: 290, alt: "Chín nhóm công việc chính của nghề sửa chữa và bảo trì máy tính", chu: { vi: "Hình 19.1. Chín nhóm công việc chính", en: "Figure 19.1. Nine main groups of jobs" } }]
         ] }
       ],
       giang: [["The last row joins three jobs: advice, guidance and support.", "Hàng cuối gộp ba công việc: tư vấn, hướng dẫn và hỗ trợ."]]
@@ -278,7 +278,7 @@ window.BAI_GIANG = {
               [{ vi: "Mạng máy tính", en: "Networks" }, { vi: "Kết nối, cấu hình mạng cục bộ, Internet; xử lí nghẽn, mất kết nối", en: "Connect and set up LANs and the Internet; fix slow or lost connections" }],
               [{ vi: "Kĩ năng", en: "Skills" }, { vi: "Học hỏi, giải quyết vấn đề, giao tiếp, quản lí thời gian", en: "Learning, problem solving, communication, time management" }]
             ] } }],
-          [{ hinh: "tin12-bai19/tin12-h19-2.svg", alt: "Yêu cầu về kiến thức và kĩ năng của nghề", chu: { vi: "Hình 19.2. Kiến thức và kĩ năng của nghề", en: "Figure 19.2. Knowledge and skills of the job" } },
+          [{ hinh: "tin12-bai19/tin12-h19-2.svg", w: 520, h: 270, alt: "Yêu cầu về kiến thức và kĩ năng của nghề", chu: { vi: "Hình 19.2. Kiến thức và kĩ năng của nghề", en: "Figure 19.2. Knowledge and skills of the job" } },
           { p: { vi: "**Đạo đức nghề nghiệp:** trung thực khi báo giá, linh kiện; giữ bí mật dữ liệu khách hàng; tuân thủ an toàn điện.", en: "**Work ethics:** be honest about prices and parts; keep customer data private; follow electrical safety." } }]
         ] }
       ],

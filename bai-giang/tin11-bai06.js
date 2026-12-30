@@ -237,7 +237,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Hoạt động 1: vì sao gọi là “lưu trữ đám mây”?", en: "Activity 1: why is it called “cloud storage”?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai06/tin11-h06-1.svg", alt: "Điện thoại tải lên, máy xách tay tải xuống, nhiều người chia sẻ", chu: { vi: "Hình 6.1. Dịch vụ lưu trữ và chia sẻ tệp tin trên Internet", en: "Figure 6.1. A file storage and sharing service on the Internet" } }],
+          [{ hinh: "tin11-bai06/tin11-h06-1.svg", w: 520, h: 300, alt: "Điện thoại tải lên, máy xách tay tải xuống, nhiều người chia sẻ", chu: { vi: "Hình 6.1. Dịch vụ lưu trữ và chia sẻ tệp tin trên Internet", en: "Figure 6.1. A file storage and sharing service on the Internet" } }],
           [{ ds: [
             { vi: "**Tải lên** (upload): từ điện thoại đưa tệp lên kho lưu trữ trên Internet.", en: "**Upload**: send a file from a phone to storage on the Internet." },
             { vi: "**Tải xuống** (download): từ máy khác có Internet lấy tệp về.", en: "**Download**: get the file on another device with Internet." },
@@ -256,7 +256,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Nhà cung cấp và tính năng của ổ đĩa trực tuyến", en: "Providers and features of online drives" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai06/tin11-h06-2.svg", alt: "Giao diện Google Drive giản lược", chu: { vi: "Hình 6.2. Giao diện một ổ đĩa trực tuyến", en: "Figure 6.2. An online drive screen" } }],
+          [{ hinh: "tin11-bai06/tin11-h06-2.svg", w: 520, h: 430, alt: "Giao diện Google Drive giản lược", chu: { vi: "Hình 6.2. Giao diện một ổ đĩa trực tuyến", en: "Figure 6.2. An online drive screen" } }],
           [{ p: { vi: "Nhà cung cấp: Google (**Google Drive**), Microsoft (**OneDrive**), Apple (**iCloud**), **Dropbox**.", en: "Providers: Google (**Google Drive**), Microsoft (**OneDrive**), Apple (**iCloud**), **Dropbox**." } },
            { so: [
              { vi: "**Tải tệp, thư mục lên** để lưu trữ và sử dụng.", en: "**Upload files and folders** to store and use them." },
@@ -332,8 +332,8 @@ window.BAI_GIANG = {
             { vi: "Trong hộp thoại **Open**, chọn tệp → **Open**. Tệp hiện trên ổ đĩa.", en: "In the **Open** box, choose the file → **Open**. The file appears on the drive." }
           ] },
            { p: { vi: "**Thư mục** (New folder) tạo thư mục mới; **Tải thư mục lên** (Folder upload) tải cả thư mục.", en: "**New folder** creates a folder; **Folder upload** uploads a whole folder." } }],
-          [{ hinh: "tin11-bai06/tin11-h06-3.svg", alt: "Bảng lệnh khi nháy + Mới", chu: { vi: "Hình 6.3. Bảng lệnh + Mới", en: "Figure 6.3. The + New menu" } },
-           { hinh: "tin11-bai06/tin11-h06-4.svg", alt: "Hộp thoại Open", chu: { vi: "Hình 6.4. Hộp thoại Open", en: "Figure 6.4. The Open dialog box" } }]
+          [{ hinh: "tin11-bai06/tin11-h06-3.svg", w: 520, h: 300, alt: "Bảng lệnh khi nháy + Mới", chu: { vi: "Hình 6.3. Bảng lệnh + Mới", en: "Figure 6.3. The + New menu" } },
+           { hinh: "tin11-bai06/tin11-h06-4.svg", w: 520, h: 380, alt: "Hộp thoại Open", chu: { vi: "Hình 6.4. Hộp thoại Open", en: "Figure 6.4. The Open dialog box" } }]
         ] }
       ],
       giang: [["Today, let's switch Google Drive to English to practise the words.", "Hôm nay chuyển Google Drive sang tiếng Anh để luyện từ."]],
@@ -344,7 +344,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Nhiệm vụ 2: chia sẻ tệp cho các bạn trong nhóm", en: "Task 2: sharing a file with group members" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai06/tin11-h06-5.svg", alt: "Hộp thoại chia sẻ tệp", chu: { vi: "Hình 6.5. Hộp thoại chia sẻ tệp", en: "Figure 6.5. The Share dialog box" } }],
+          [{ hinh: "tin11-bai06/tin11-h06-5.svg", w: 520, h: 470, alt: "Hộp thoại chia sẻ tệp", chu: { vi: "Hình 6.5. Hộp thoại chia sẻ tệp", en: "Figure 6.5. The Share dialog box" } }],
           [{ so: [
             { vi: "Nháy nút phải chuột vào tệp → **Chia sẻ** (Share), hoặc chọn tệp rồi nháy biểu tượng Chia sẻ.", en: "Right-click the file → **Share**, or select it and click the Share icon." },
             { vi: "Nhập địa chỉ thư điện tử của các bạn.", en: "Type your group members' email addresses." },

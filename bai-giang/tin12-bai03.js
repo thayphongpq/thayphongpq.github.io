@@ -241,7 +241,7 @@ window.BAI_GIANG = {
             { vi: "Có ăng-ten: thiết bị phát Wi-Fi (**access point**, hoặc **router Wi-Fi** nếu có cổng WAN).", en: "Antennas: a Wi-Fi device (an **access point**, or a **Wi-Fi router** if it has a WAN port)." },
             { vi: "Có cổng nối dây của nhà mạng (cáp quang, dây điện thoại): chức năng **modem**.", en: "A port for the provider's line (fibre, phone line): the **modem** function." }
           ] }],
-          [{ hinh: "tin12-bai03/tin12-h03-1.svg", alt: "Các thiết bị mạng trong một mạng LAN nối Internet", chu: { vi: "Các thiết bị mạng trong một mạng LAN nối Internet", en: "Network devices in a LAN connected to the Internet" } }]
+          [{ hinh: "tin12-bai03/tin12-h03-1.svg", w: 520, h: 380, alt: "Các thiết bị mạng trong một mạng LAN nối Internet", chu: { vi: "Các thiết bị mạng trong một mạng LAN nối Internet", en: "Network devices in a LAN connected to the Internet" } }]
         ] }
       ],
       giang: [["Count the ports and look for antennas. That tells you a lot.", "Đếm số cổng và tìm ăng-ten. Điều đó cho em biết nhiều điều."]],
@@ -256,7 +256,7 @@ window.BAI_GIANG = {
             { vi: "**Hub (bộ chia):** nhiều cổng nối máy trong LAN; nhận dữ liệu từ một cổng thì gửi tới **tất cả các cổng còn lại**. Máy đúng là nơi nhận thì giữ, máy khác bỏ qua. Dễ xung đột tín hiệu, mạng chậm; nay ít dùng.", en: "**Hub:** many ports for computers in a LAN; data from one port goes to **all other ports**. The right receiver keeps it, the others ignore it. Collisions happen easily and the network is slow; rarely used today." },
             { vi: "**Switch (bộ chuyển mạch):** ghi nhớ **địa chỉ MAC** của thiết bị ở từng cổng, chỉ gửi dữ liệu tới **đúng cổng** của máy đích. Giảm xung đột, nhiều cặp máy truyền cùng lúc, nhanh và an toàn hơn; là thiết bị trung tâm phổ biến của LAN có dây.", en: "**Switch:** remembers the **MAC address** of the device on each port and sends data only to the **right port**. Fewer collisions, many pairs can send at once, faster and safer; the usual centre of a wired LAN." }
           ] }],
-          [{ hinh: "tin12-bai03/tin12-h03-2.svg", alt: "Hub và Switch chuyển dữ liệu khác nhau", chu: { vi: "Hub và Switch chuyển dữ liệu khác nhau", en: "A hub and a switch forward data differently" } },
+          [{ hinh: "tin12-bai03/tin12-h03-2.svg", w: 520, h: 300, alt: "Hub và Switch chuyển dữ liệu khác nhau", chu: { vi: "Hub và Switch chuyển dữ liệu khác nhau", en: "A hub and a switch forward data differently" } },
           { p: { vi: "**Địa chỉ MAC:** địa chỉ vật lí gắn với card mạng, ví dụ 3C:52:82:1A:9F:04.", en: "**MAC address:** the physical address of a network card, e.g. 3C:52:82:1A:9F:04." } }]
         ] }
       ],
@@ -330,7 +330,7 @@ window.BAI_GIANG = {
             { vi: "Nháy **Connect**, nhập mật khẩu, nháy **Next**. Có thể chọn **Connect automatically**.", en: "Click **Connect**, enter the password, click **Next**. You can tick **Connect automatically**." },
             { vi: "Thấy **Connected** dưới tên mạng là thành công; mở trình duyệt vào một trang web để kiểm tra.", en: "**Connected** under the name means success; open a web page in the browser to check." }
           ] }],
-          [{ hinh: "tin12-bai03/tin12-h03-3.svg", alt: "Các bước kết nối Wi-Fi trên Windows", chu: { vi: "Các bước kết nối Wi-Fi trên Windows (sơ đồ giản lược)", en: "Steps to connect to Wi-Fi on Windows (simplified)" } }]
+          [{ hinh: "tin12-bai03/tin12-h03-3.svg", w: 520, h: 330, alt: "Các bước kết nối Wi-Fi trên Windows", chu: { vi: "Các bước kết nối Wi-Fi trên Windows (sơ đồ giản lược)", en: "Steps to connect to Wi-Fi on Windows (simplified)" } }]
         ] }
       ],
       giang: [["Click the Wi-Fi icon, choose the network, enter the password, then click Connect.", "Nháy biểu tượng Wi-Fi, chọn mạng, nhập mật khẩu rồi nháy Connect."]],

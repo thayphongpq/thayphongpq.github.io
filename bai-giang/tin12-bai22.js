@@ -261,7 +261,7 @@ window.BAI_GIANG = {
             { vi: "Trên máy tính nhấn `Windows + P`, chọn chế độ hiển thị.", en: "On the laptop press `Windows + P` and choose a display mode." },
             { vi: "Hình mờ hoặc tràn khung: nháy phải màn hình nền → **Display settings** → chọn độ phân giải phù hợp.", en: "Blurry or cut-off picture: right-click the desktop → **Display settings** → choose a suitable resolution." }
           ] }],
-          [{ hinh: "tin12-bai22/tin12-h22-1.svg", alt: "Máy tính nối máy chiếu và bốn chế độ hiển thị khi nhấn Windows + P", chu: { vi: "Hình 22.1. Nối máy chiếu và bốn chế độ hiển thị", en: "Figure 22.1. A projector and the four display modes" } }]
+          [{ hinh: "tin12-bai22/tin12-h22-1.svg", w: 520, h: 300, alt: "Máy tính nối máy chiếu và bốn chế độ hiển thị khi nhấn Windows + P", chu: { vi: "Hình 22.1. Nối máy chiếu và bốn chế độ hiển thị", en: "Figure 22.1. A projector and the four display modes" } }]
         ] }
       ],
       giang: [["Always choose the input on the projector first.", "Luôn chọn nguồn vào trên máy chiếu trước."]],
@@ -320,7 +320,7 @@ window.BAI_GIANG = {
             { vi: "Chọn tên điện thoại; so mã PIN hai bên giống nhau rồi xác nhận trên cả hai.", en: "Choose the phone; check both PINs match, then confirm on both." }
           ] },
           { p: { vi: "**b) Gửi tệp:** nháy phải biểu tượng Bluetooth → **Send a File** → chọn điện thoại → **Browse** chọn tệp → điện thoại chạm **Chấp nhận**. Nhận tệp: chọn **Receive a File**, gửi từ điện thoại (Chia sẻ → Bluetooth).", en: "**b) Sending:** right-click the Bluetooth icon → **Send a File** → choose the phone → **Browse** for the file → tap **Accept** on the phone. Receiving: choose **Receive a File**, then share from the phone (Share → Bluetooth)." } }],
-          [{ hinh: "tin12-bai22/tin12-h22-2.svg", alt: "Sơ đồ ghép đôi điện thoại với máy tính qua Bluetooth", chu: { vi: "Hình 22.2. Ghép đôi qua Bluetooth", en: "Figure 22.2. Bluetooth pairing" } },
+          [{ hinh: "tin12-bai22/tin12-h22-2.svg", w: 520, h: 290, alt: "Sơ đồ ghép đôi điện thoại với máy tính qua Bluetooth", chu: { vi: "Hình 22.2. Ghép đôi qua Bluetooth", en: "Figure 22.2. Bluetooth pairing" } },
           { p: { vi: "Tên mục có thể khác tuỳ phiên bản Windows và hãng điện thoại.", en: "Menu names may differ with the Windows version and phone brand." } }]
         ] }
       ],
@@ -338,7 +338,7 @@ window.BAI_GIANG = {
             { vi: "Đăng kí thiết bị lên đám mây: nhấn giữ nút đến khi đèn nháy, chọn **Thêm thiết bị**, nhập mật khẩu Wi-Fi.", en: "Register the device to the cloud: hold its button until the light blinks, choose **Add device** and enter the Wi-Fi password." },
             { vi: "Đặt tên, bật/tắt thử, hẹn giờ (van mở 6:00 trong 10 phút) hoặc kịch bản (18:30 bật đèn).", en: "Name it, test on/off, set a timer (valve opens at 6:00 for 10 minutes) or a routine (light on at 18:30)." }
           ] }],
-          [{ hinh: "tin12-bai22/tin12-h22-3.svg", alt: "Điện thoại điều khiển thiết bị nhà thông minh qua Internet và đám mây", chu: { vi: "Hình 22.3. Điều khiển qua Internet và đám mây", en: "Figure 22.3. Control over the Internet and the cloud" } },
+          [{ hinh: "tin12-bai22/tin12-h22-3.svg", w: 520, h: 290, alt: "Điện thoại điều khiển thiết bị nhà thông minh qua Internet và đám mây", chu: { vi: "Hình 22.3. Điều khiển qua Internet và đám mây", en: "Figure 22.3. Control over the Internet and the cloud" } },
           { p: { vi: "Lệnh đi từ điện thoại qua Internet tới máy chủ nhà sản xuất rồi tới thiết bị, nên điều khiển được cả khi ở xa nhà.", en: "Commands go from the phone over the Internet to the maker's server, then to the device, so it works even far from home." } }]
         ] }
       ],

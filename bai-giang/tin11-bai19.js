@@ -260,7 +260,7 @@ window.BAI_GIANG = {
             { vi: "`CREATE DATABASE mymusic`", en: "`CREATE DATABASE mymusic`" },
             { vi: "`  CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;`", en: "`  CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;`" }
           ] }],
-          [{ hinh: "tin11-bai19/tin11-h19-1.svg", alt: "Tạo CSDL mymusic trong HeidiSQL", chu: { vi: "Minh hoạ: tạo CSDL mymusic (sơ đồ giản lược)", en: "Illustration: creating mymusic (simplified)" } }]
+          [{ hinh: "tin11-bai19/tin11-h19-1.svg", w: 520, h: 300, alt: "Tạo CSDL mymusic trong HeidiSQL", chu: { vi: "Minh hoạ: tạo CSDL mymusic (sơ đồ giản lược)", en: "Illustration: creating mymusic (simplified)" } }]
         ] },
         { p: { vi: "utf8mb4: Unicode tối đa 4 byte mỗi kí tự; _ci: so sánh không phân biệt chữ hoa, chữ thường.", en: "utf8mb4: Unicode, up to 4 bytes per character; _ci: comparisons ignore upper and lower case." } }
       ],
@@ -329,7 +329,7 @@ window.BAI_GIANG = {
             { vi: "`  tenNhacsi VARCHAR(255) NOT NULL,`", en: "`  tenNhacsi VARCHAR(255) NOT NULL,`" },
             { vi: "`  PRIMARY KEY (idNhacsi));`", en: "`  PRIMARY KEY (idNhacsi));`" }
           ] }],
-          [{ hinh: "tin11-bai19/tin11-h19-2.svg", alt: "Khai báo bảng nhacsi và khoá chính trong HeidiSQL", chu: { vi: "Minh hoạ: khai báo bảng nhacsi và khoá chính (sơ đồ giản lược)", en: "Illustration: declaring nhacsi and its primary key (simplified)" } }]
+          [{ hinh: "tin11-bai19/tin11-h19-2.svg", w: 520, h: 330, alt: "Khai báo bảng nhacsi và khoá chính trong HeidiSQL", chu: { vi: "Minh hoạ: khai báo bảng nhacsi và khoá chính (sơ đồ giản lược)", en: "Illustration: declaring nhacsi and its primary key (simplified)" } }]
         ] }
       ],
       giang: [["The CREATE code tab shows the SQL HeidiSQL writes.", "Thẻ mã CREATE cho thấy câu SQL HeidiSQL viết."]],

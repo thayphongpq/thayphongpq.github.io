@@ -268,8 +268,8 @@ window.BAI_GIANG = {
             { p: { vi: "Trên Windows: chọn tệp rồi nhấn phím **Delete** hoặc kéo vào Thùng rác.", en: "In Windows: select the file and press **Delete**, or drag it to the Recycle Bin." } }
           ],
           [
-            { hinh: "tin11-bai01/tin11-h01-1.svg", alt: "Màn hình dòng lệnh DOS", chu: { vi: "Giao diện dòng lệnh (DOS)", en: "Command-line interface (DOS)" } },
-            { hinh: "tin11-bai01/tin11-h01-2.svg", alt: "Giao diện đồ hoạ Windows", chu: { vi: "Giao diện đồ hoạ (Windows)", en: "Graphical user interface (Windows)" } }
+            { hinh: "tin11-bai01/tin11-h01-1.svg", w: 520, h: 300, alt: "Màn hình dòng lệnh DOS", chu: { vi: "Giao diện dòng lệnh (DOS)", en: "Command-line interface (DOS)" } },
+            { hinh: "tin11-bai01/tin11-h01-2.svg", w: 520, h: 340, alt: "Giao diện đồ hoạ Windows", chu: { vi: "Giao diện đồ hoạ (Windows)", en: "Graphical user interface (Windows)" } }
           ]
         ] }
       ],
@@ -317,7 +317,7 @@ window.BAI_GIANG = {
             ] }
           ],
           [
-            { hinh: "tin11-bai01/tin11-h01-3.svg", alt: "Giao diện Ubuntu", chu: { vi: "Giao diện Ubuntu", en: "The Ubuntu desktop" } }
+            { hinh: "tin11-bai01/tin11-h01-3.svg", w: 520, h: 300, alt: "Giao diện Ubuntu", chu: { vi: "Giao diện Ubuntu", en: "The Ubuntu desktop" } }
           ]
         ] }
       ],
@@ -414,7 +414,7 @@ window.BAI_GIANG = {
             ] }
           ],
           [
-            { hinh: "tin11-bai01/tin11-h01-4.svg", alt: "Quan hệ người dùng – phần mềm ứng dụng – hệ điều hành – phần cứng", chu: { vi: "Hình 1.4. Các tầng của hệ thống máy tính", en: "Figure 1.4. Layers of a computer system" } }
+            { hinh: "tin11-bai01/tin11-h01-4.svg", w: 520, h: 380, alt: "Quan hệ người dùng – phần mềm ứng dụng – hệ điều hành – phần cứng", chu: { vi: "Hình 1.4. Các tầng của hệ thống máy tính", en: "Figure 1.4. Layers of a computer system" } }
           ]
         ] }
       ],

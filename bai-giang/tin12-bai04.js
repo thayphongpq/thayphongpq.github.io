@@ -243,7 +243,7 @@ window.BAI_GIANG = {
             { vi: "**Mã kiểm tra:** nơi nhận phát hiện lỗi, yêu cầu gửi lại.", en: "**Checksum:** the receiver finds errors and asks for a resend." },
             { vi: "**Xử lí xung đột:** kiểm tra đường truyền có rảnh không trước khi gửi.", en: "**Collisions:** check the line is free before sending." }
           ] }],
-          [{ hinh: "tin12-bai04/tin12-h04-1.svg", alt: "Khung dữ liệu và địa chỉ MAC trong Ethernet", chu: { vi: "Khung dữ liệu và địa chỉ MAC trong Ethernet (sơ đồ giản lược)", en: "An Ethernet frame and MAC addresses (simplified)" } }]
+          [{ hinh: "tin12-bai04/tin12-h04-1.svg", w: 520, h: 300, alt: "Khung dữ liệu và địa chỉ MAC trong Ethernet", chu: { vi: "Khung dữ liệu và địa chỉ MAC trong Ethernet (sơ đồ giản lược)", en: "An Ethernet frame and MAC addresses (simplified)" } }]
         ] }
       ],
       giang: [["All five rules aim at one thing: accurate, reliable, efficient data transfer.", "Năm quy định đều nhằm một mục đích: truyền dữ liệu chính xác, tin cậy, hiệu quả."]],
@@ -323,7 +323,7 @@ window.BAI_GIANG = {
           [{ ma: "192      . 168      . 1        . 10\n11000000 . 10101000 . 00000001 . 00001010" },
           { p: { vi: "Các máy cùng mạng LAN có chung **phần mạng**. Mạng 192.168.1.0/24 (mặt nạ 255.255.255.0): 3 byte đầu là phần mạng, các máy đánh từ 192.168.1.1 đến 192.168.1.254.", en: "Computers in the same LAN share the **network part**. In 192.168.1.0/24 (mask 255.255.255.0) the first 3 bytes are the network part; hosts go from 192.168.1.1 to 192.168.1.254." } },
           { p: { vi: "**Định tuyến:** gói gửi sang mạng khác đi tới router; router đọc IP đích, tra **bảng định tuyến**, chuyển tới router tiếp theo… tới mạng đích. Định tuyến **tĩnh** (người quản trị khai báo) hoặc **động** (router tự trao đổi, tự tìm đường khác khi đường hỏng).", en: "**Routing:** a packet for another network goes to a router; the router reads the destination IP, checks its **routing table** and passes it to the next router… until it reaches the destination network. Routing can be **static** (set by an admin) or **dynamic** (routers share information and find another way if a link fails)." } }],
-          [{ hinh: "tin12-bai04/tin12-h04-2.svg", alt: "Định tuyến gói tin qua các router", chu: { vi: "Định tuyến gói tin qua các router", en: "Routing a packet through routers" } }]
+          [{ hinh: "tin12-bai04/tin12-h04-2.svg", w: 520, h: 340, alt: "Định tuyến gói tin qua các router", chu: { vi: "Định tuyến gói tin qua các router", en: "Routing a packet through routers" } }]
         ] }
       ],
       giang: [["IP lets devices on the Internet connect and sends data along the best path.", "IP cho phép thiết bị trên Internet kết nối và đưa dữ liệu theo đường tối ưu."]],
@@ -354,7 +354,7 @@ window.BAI_GIANG = {
             { vi: "**Xác nhận:** nơi gửi biết gói nào sai sót, thất lạc để **gửi lại**.", en: "**Acknowledgements:** the sender learns which packets were damaged or lost and **resends** them." }
           ] },
           { p: { vi: "**Mở rộng – UDP:** cũng dùng cổng nhưng không đánh số, không xác nhận, không gửi lại nên nhanh hơn; dùng cho gọi video, xem trực tiếp, trò chơi trực tuyến.", en: "**Extension – UDP:** also uses ports but no numbering, acknowledgements or resending, so it is faster; used for video calls, live streams and online games." } }],
-          [{ hinh: "tin12-bai04/tin12-h04-3.svg", alt: "TCP chia gói, đánh số và dùng cổng ứng dụng", chu: { vi: "TCP chia gói, đánh số và dùng cổng ứng dụng", en: "TCP splits, numbers and labels packets with ports" } }]
+          [{ hinh: "tin12-bai04/tin12-h04-3.svg", w: 520, h: 320, alt: "TCP chia gói, đánh số và dùng cổng ứng dụng", chu: { vi: "TCP chia gói, đánh số và dùng cổng ứng dụng", en: "TCP splits, numbers and labels packets with ports" } }]
         ] }
       ],
       giang: [["IP finds the right house; TCP finds the right person in the house.", "IP tìm đúng nhà, TCP tìm đúng người trong nhà."]],

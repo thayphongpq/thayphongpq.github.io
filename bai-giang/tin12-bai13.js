@@ -271,7 +271,7 @@ window.BAI_GIANG = {
             { vi: "**Vùng mô tả** trong ngoặc nhọn: các khai báo `thuộc_tính: giá_trị;`.", en: "**Declaration block** in curly brackets: declarations `property: value;`." },
             { vi: "Nhiều bộ chọn cách nhau dấu phẩy; chú thích đặt giữa /* và */.", en: "Several selectors are separated by commas; comments go between /* and */." }
           ] }],
-          [{ hinh: "tin12-bai13/tin12-h13-1.svg", alt: "Cấu trúc một mẫu định dạng CSS", chu: { vi: "Hình 13.1. Cấu trúc một mẫu định dạng CSS", en: "Figure 13.1. The structure of a CSS rule" } },
+          [{ hinh: "tin12-bai13/tin12-h13-1.svg", w: 520, h: 240, alt: "Cấu trúc một mẫu định dạng CSS", chu: { vi: "Hình 13.1. Cấu trúc một mẫu định dạng CSS", en: "Figure 13.1. The structure of a CSS rule" } },
           { ma: "h1 {\n  color: red;\n  border: 2px solid blue;\n  font-family: Tahoma;\n}\nh1, h2, h3 {color: red;}" }]
         ] }
       ],
@@ -314,7 +314,7 @@ window.BAI_GIANG = {
               [{ vi: "Vị trí", en: "Where" }, { vi: "Thẻ style trong head", en: "style tag in head" }, { vi: "Tệp .css + thẻ link", en: ".css file + link tag" }, { vi: "Thuộc tính style", en: "style attribute" }],
               [{ vi: "Phạm vi", en: "Scope" }, { vi: "Một trang", en: "One page" }, { vi: "Mọi trang liên kết", en: "Every linked page" }, { vi: "Một thẻ", en: "One tag" }]
             ] } },
-          { hinh: "tin12-bai13/tin12-h13-2.svg", alt: "Ba cách thiết lập CSS", chu: { vi: "Hình 13.2. Ba cách thiết lập CSS", en: "Figure 13.2. Three ways to add CSS" } }]
+          { hinh: "tin12-bai13/tin12-h13-2.svg", w: 520, h: 330, alt: "Ba cách thiết lập CSS", chu: { vi: "Hình 13.2. Ba cách thiết lập CSS", en: "Figure 13.2. Three ways to add CSS" } }]
         ] }
       ],
       giang: [["href in link is a relative path, like css/kieu.css.", "href trong link là đường dẫn tương đối, như css/kieu.css."]],
@@ -360,7 +360,7 @@ window.BAI_GIANG = {
             { vi: "Chuyển ba mẫu sang tệp kieu.css, thay khối style bằng thẻ link.", en: "Move the three rules to kieu.css and replace the style block with a link tag." }
           ] }],
           [{ ma: "<style>\n  body { background-color: powderblue; }\n  div {\n    width: 80%;\n    margin: auto;\n    padding: 20px;\n    border: 2px solid blue;\n  }\n  p { text-indent: 15px; text-align: justify; }\n</style>" },
-          { hinh: "tin12-bai13/tin12-h13-3.svg", alt: "Kết quả trang Lịch sử CSS", chu: { vi: "Hình 13.3. Trang Lịch sử CSS (mô phỏng)", en: "Figure 13.3. The History of CSS page (simulated)" } }]
+          { hinh: "tin12-bai13/tin12-h13-3.svg", w: 520, h: 330, alt: "Kết quả trang Lịch sử CSS", chu: { vi: "Hình 13.3. Trang Lịch sử CSS (mô phỏng)", en: "Figure 13.3. The History of CSS page (simulated)" } }]
         ] }
       ],
       giang: [["CSS was proposed by Håkon Wium Lie in 1994; CSS1 came out in 1996.", "CSS do Håkon Wium Lie đề xuất năm 1994; CSS1 ra đời năm 1996."]],

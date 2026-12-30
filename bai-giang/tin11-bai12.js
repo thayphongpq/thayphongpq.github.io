@@ -335,7 +335,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Hoạt động 2: tra cứu điểm thi vào lớp 10", en: "Activity 2: looking up Grade 10 entrance exam results" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai12/tin11-h12-1.svg", alt: "Người dùng làm việc với phần mềm ứng dụng, phần mềm gửi yêu cầu tới hệ QTCSDL, hệ QTCSDL quản trị CSDL", chu: { vi: "Hình 12.1. Các thành phần của một hệ CSDL", en: "Figure 12.1. The parts of a database system" } }],
+          [{ hinh: "tin11-bai12/tin11-h12-1.svg", w: 520, h: 250, alt: "Người dùng làm việc với phần mềm ứng dụng, phần mềm gửi yêu cầu tới hệ QTCSDL, hệ QTCSDL quản trị CSDL", chu: { vi: "Hình 12.1. Các thành phần của một hệ CSDL", en: "Figure 12.1. The parts of a database system" } }],
           [{ p: { vi: "Nhập số báo danh, màn hình hiện ngay họ tên, trường, điểm, kết quả. Ngoài CSDL điểm thi còn cần gì?", en: "You type your candidate number and at once see your name, school, marks and result. Besides the mark database, what else is needed?" } },
            { ds: [
             { vi: "**Hệ cơ sở dữ liệu** gồm ba thành phần: **CSDL**, **hệ QTCSDL** quản trị CSDL đó và các **phần mềm ứng dụng** CSDL.", en: "A **database system** has three parts: the **database**, the **DBMS** that manages it, and the database **applications**." },
@@ -369,7 +369,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Hệ CSDL tập trung và hệ CSDL phân tán", en: "Centralised and distributed database systems" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai12/tin11-h12-2.svg", alt: "a) toàn bộ dữ liệu ở một máy chủ; b) dữ liệu ở nhiều trạm nối mạng", chu: { vi: "Hình 12.2. Hệ CSDL tập trung (a) và phân tán (b)", en: "Figure 12.2. Centralised (a) and distributed (b) systems" } }],
+          [{ hinh: "tin11-bai12/tin11-h12-2.svg", w: 520, h: 300, alt: "a) toàn bộ dữ liệu ở một máy chủ; b) dữ liệu ở nhiều trạm nối mạng", chu: { vi: "Hình 12.2. Hệ CSDL tập trung (a) và phân tán (b)", en: "Figure 12.2. Centralised (a) and distributed (b) systems" } }],
           [{ bang: {
             dau: [{ vi: "", en: "" }, { vi: "Tập trung", en: "Centralised" }, { vi: "Phân tán", en: "Distributed" }],
             hang: [

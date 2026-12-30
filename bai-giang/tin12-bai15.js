@@ -258,7 +258,7 @@ window.BAI_GIANG = {
             { vi: "**Saturation:** 0% thành xám, 100% màu đầy đủ nhất.", en: "**Saturation:** 0% gray, 100% full colour." },
             { vi: "**Lightness:** 0% đen, 100% trắng, 50% màu chuẩn nhất.", en: "**Lightness:** 0% black, 100% white, 50% the purest colour." }
           ] },
-          { hinh: "tin12-bai15/tin12-h15-1.svg", alt: "Hệ màu HSL", chu: { vi: "Hình 15.1. Hệ màu HSL", en: "Figure 15.1. The HSL system" } }],
+          { hinh: "tin12-bai15/tin12-h15-1.svg", w: 520, h: 280, alt: "Hệ màu HSL", chu: { vi: "Hình 15.1. Hệ màu HSL", en: "Figure 15.1. The HSL system" } }],
           [{ bang: {
             dau: [{ vi: "Màu", en: "Colour" }, "Hexa", "HSL"],
             hang: [
@@ -355,7 +355,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Thay mẫu em ~ strong thì sao?", en: "What if we change em ~ strong?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai15/tin12-h15-2.svg", alt: "Cây phần tử của ví dụ và các phần tử được chọn", chu: { vi: "Hình 15.2. Cây phần tử của ví dụ (strong① là Tim Berners-Lee, strong② là CERN)", en: "Figure 15.2. The element tree (strong 1 is Tim Berners-Lee, strong 2 is CERN)" } }],
+          [{ hinh: "tin12-bai15/tin12-h15-2.svg", w: 520, h: 360, alt: "Cây phần tử của ví dụ và các phần tử được chọn", chu: { vi: "Hình 15.2. Cây phần tử của ví dụ (strong① là Tim Berners-Lee, strong② là CERN)", en: "Figure 15.2. The element tree (strong 1 is Tim Berners-Lee, strong 2 is CERN)" } }],
           [{ ds: [
             { vi: "**p > strong:** không đổi, cả hai strong là con trực tiếp của p.", en: "**p > strong:** no change; both strong elements are direct children of p." },
             { vi: "**em + strong:** chỉ “Tim Berners-Lee”; trước “CERN” là strong chứ không phải em. Chữ thường xen giữa không làm mất quan hệ liền kề.", en: "**em + strong:** only Tim Berners-Lee; before CERN comes a strong, not an em. Plain text in between does not break the next-sibling link." },
@@ -378,7 +378,7 @@ window.BAI_GIANG = {
             { vi: "Chữ đậm trong đoạn văn màu đỏ; strong ngay sau em thêm nền vàng.", en: "Bold words in paragraphs are red; a strong right after em also gets a yellow background." }
           ] },
           { ma: "body {background-color: #FFFBEA; color: navy;}\nh1 {color: white; background-color: teal;\n    text-align: center;}\np {border: 2px solid teal;}\nh1 + p {background-color: hsl(180, 60%, 92%);}\np strong {color: red;}\nem + strong {background-color: yellow;}" }],
-          [{ hinh: "tin12-bai15/tin12-h15-3.svg", alt: "Kết quả thực hành", chu: { vi: "Hình 15.3. Kết quả thực hành (mô phỏng)", en: "Figure 15.3. The practice result (simulated)" } },
+          [{ hinh: "tin12-bai15/tin12-h15-3.svg", w: 520, h: 300, alt: "Kết quả thực hành", chu: { vi: "Hình 15.3. Kết quả thực hành (mô phỏng)", en: "Figure 15.3. The practice result (simulated)" } },
           { p: { vi: "Lưu tim-berners-lee.html (UTF-8). “HTML” ở đoạn hai chỉ đỏ, không nền vàng, vì trước nó không có em.", en: "Save tim-berners-lee.html (UTF-8). HTML in paragraph two is red with no yellow, because no em comes before it." } }]
         ] }
       ],

@@ -240,7 +240,7 @@ window.BAI_GIANG = {
             { vi: "Nháy đúp ô idNhacsi: chọn nhạc sĩ trong **danh sách thả xuống** lấy từ nhacsi.", en: "Double-click idNhacsi: choose the composer from the **drop-down list** taken from nhacsi." },
             { vi: "Nhấn Enter hoặc chuyển hàng để ghi; lặp lại.", en: "Press Enter or move to another row to save; repeat." }
           ] }],
-          [{ hinh: "tin11-bai22/tin11-h22-1.svg", alt: "Nhập trường khoá ngoài idNhacsi bằng danh sách thả xuống", chu: { vi: "Minh hoạ: danh sách thả xuống cho idNhacsi (sơ đồ giản lược)", en: "Illustration: the drop-down list for idNhacsi (simplified)" } }]
+          [{ hinh: "tin11-bai22/tin11-h22-1.svg", w: 520, h: 300, alt: "Nhập trường khoá ngoài idNhacsi bằng danh sách thả xuống", chu: { vi: "Minh hoạ: danh sách thả xuống cho idNhacsi (sơ đồ giản lược)", en: "Illustration: the drop-down list for idNhacsi (simplified)" } }]
         ] },
         { p: { vi: "Sửa, xoá làm như Bài 21 (ô idNhacsi thì chọn lại trong danh sách).", en: "Edit and delete as in Lesson 21 (for idNhacsi, choose again from the list)." } }
       ],
@@ -303,7 +303,7 @@ window.BAI_GIANG = {
               [{ vi: "d) Xoá Phan Nhân (mã 6)", en: "d) Delete Phan Nhan (id 6)" }, { vi: "Xoá được", en: "Deleted" }],
               [{ vi: "e) Thêm lại Xa khơi, mã 4", en: "e) Add Xa khoi, id 4 again" }, { vi: "Lỗi 1062: trùng khoá UNIQUE", en: "Error 1062: UNIQUE duplicate" }]
             ] } }],
-          [{ hinh: "tin11-bai22/tin11-h22-2.svg", alt: "Không xoá được dòng ở bảng tham chiếu khi còn dữ liệu tham chiếu", chu: { vi: "Minh hoạ: thông báo lỗi khi xoá (giản lược)", en: "Illustration: the delete error (simplified)" } },
+          [{ hinh: "tin11-bai22/tin11-h22-2.svg", w: 520, h: 290, alt: "Không xoá được dòng ở bảng tham chiếu khi còn dữ liệu tham chiếu", chu: { vi: "Minh hoạ: thông báo lỗi khi xoá (giản lược)", en: "Illustration: the delete error (simplified)" } },
           { p: { vi: "Xoá theo thứ tự ngược thứ tự tạo: banthuam → bannhac → nhacsi. Sau thử nghiệm d), thêm lại Phan Nhân để dùng cho bài sau.", en: "Delete in reverse order of creation: banthuam → bannhac → nhacsi. After test d), add Phan Nhan back for later lessons." } }]
         ] }
       ],

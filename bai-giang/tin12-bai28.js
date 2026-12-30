@@ -242,7 +242,7 @@ window.BAI_GIANG = {
               [{ vi: "Tương tác", en: "Interaction" }, { vi: "Biểu mẫu hợp lí (góp ý, đăng kí, khảo sát)", en: "A sensible form (feedback, sign-up, survey)" }],
               [{ vi: "Bản quyền", en: "Copyright" }, { vi: "Tư liệu tự làm hoặc được phép, ghi nguồn", en: "Own or licensed materials, with sources" }]
             ] } }],
-          [{ hinh: "tin12-bai28/tin12-h28-1.svg", alt: "Bốn nhiệm vụ của bài thực hành tổng hợp", chu: { vi: "Hình 28.1. Bốn nhiệm vụ của bài thực hành tổng hợp", en: "Figure 28.1. The four tasks of the final practice" } }]
+          [{ hinh: "tin12-bai28/tin12-h28-1.svg", w: 520, h: 230, alt: "Bốn nhiệm vụ của bài thực hành tổng hợp", chu: { vi: "Hình 28.1. Bốn nhiệm vụ của bài thực hành tổng hợp", en: "Figure 28.1. The four tasks of the final practice" } }]
         ] }
       ],
       giang: [["These requirements are also the marking criteria.", "Các yêu cầu này cũng là tiêu chí chấm điểm."]]
@@ -273,7 +273,7 @@ window.BAI_GIANG = {
             { vi: "Kéo **lệch sang trái**: **lên một cấp**.", en: "Drag **to the left**: **one level up**." }
           ] },
           { p: { vi: "Không cần xoá rồi tạo lại trang: nội dung và liên kết được giữ nguyên.", en: "No need to delete and re-create a page: its content and links stay." } }],
-          [{ hinh: "tin12-bai28/tin12-h28-2.svg", alt: "Kéo thả trang Bản Đôn vào dưới trang Tây Nguyên", chu: { vi: "Hình 28.2. Kéo thả trang Bản Đôn vào dưới trang Tây Nguyên để thành trang con", en: "Figure 28.2. Dragging Ban Don under Highlands to make it a subpage" } }]
+          [{ hinh: "tin12-bai28/tin12-h28-2.svg", w: 520, h: 230, alt: "Kéo thả trang Bản Đôn vào dưới trang Tây Nguyên", chu: { vi: "Hình 28.2. Kéo thả trang Bản Đôn vào dưới trang Tây Nguyên để thành trang con", en: "Figure 28.2. Dragging Ban Don under Highlands to make it a subpage" } }]
         ] }
       ],
       giang: [["Watch the indent: right means down a level.", "Để ý độ thụt: lệch phải là xuống một cấp."]],
@@ -314,7 +314,7 @@ window.BAI_GIANG = {
           ] },
           { p: { vi: "Cách nhanh: nháy vào thanh điều hướng, chọn bánh răng hiện ra.", en: "Quick way: click the navigation bar and choose the gear that appears." } },
           { p: { vi: "**Giao diện:** khung bên phải → chọn mẫu (ví dụ Đơn giản), rồi màu chủ đạo, kiểu phông; áp dụng cho cả trang web, các trang trình bày thống nhất.", en: "**Themes:** right panel → pick a theme (for example Simple), then the main colour and font style; it applies to the whole site so pages match." } }],
-          [{ hinh: "tin12-bai28/tin12-h28-3.svg", alt: "Hai chế độ hiển thị thanh điều hướng: Trên cùng và Bên cạnh", chu: { vi: "Hình 28.3. Hai chế độ thanh điều hướng: Trên cùng và Bên cạnh", en: "Figure 28.3. Two navigation modes: Top and Side" } }]
+          [{ hinh: "tin12-bai28/tin12-h28-3.svg", w: 520, h: 220, alt: "Hai chế độ hiển thị thanh điều hướng: Trên cùng và Bên cạnh", chu: { vi: "Hình 28.3. Hai chế độ thanh điều hướng: Trên cùng và Bên cạnh", en: "Figure 28.3. Two navigation modes: Top and Side" } }]
         ] }
       ],
       giang: [["Choose the theme early, before fine colour work.", "Chọn mẫu giao diện sớm, trước khi chỉnh màu chi tiết."]],

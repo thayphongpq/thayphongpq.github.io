@@ -243,8 +243,8 @@ window.BAI_GIANG = {
       tieu: { vi: "Màn hình nền Windows và Ubuntu", en: "The Windows and Ubuntu desktops" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai02/tin11-h02-1.svg", alt: "Màn hình nền Windows", chu: { vi: "Hình 2.1. Màn hình nền Windows", en: "Figure 2.1. The Windows desktop" } }],
-          [{ hinh: "tin11-bai02/tin11-h02-2.svg", alt: "Màn hình nền Ubuntu", chu: { vi: "Hình 2.2. Màn hình nền Ubuntu", en: "Figure 2.2. The Ubuntu desktop" } }]
+          [{ hinh: "tin11-bai02/tin11-h02-1.svg", w: 520, h: 360, alt: "Màn hình nền Windows", chu: { vi: "Hình 2.1. Màn hình nền Windows", en: "Figure 2.1. The Windows desktop" } }],
+          [{ hinh: "tin11-bai02/tin11-h02-2.svg", w: 520, h: 306, alt: "Màn hình nền Ubuntu", chu: { vi: "Hình 2.2. Màn hình nền Ubuntu", en: "Figure 2.2. The Ubuntu desktop" } }]
         ] },
         { bang: {
           dau: [{ vi: "Thành phần", en: "Part" }, { vi: "Windows", en: "Windows" }, { vi: "Ubuntu", en: "Ubuntu" }],
@@ -264,7 +264,7 @@ window.BAI_GIANG = {
       tieu: { vi: "File Explorer trên Windows 11", en: "File Explorer in Windows 11" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai02/tin11-h02-3.svg", alt: "Cửa sổ File Explorer", chu: { vi: "Hình 2.3. File Explorer (SGK – Windows 10)", en: "Figure 2.3. File Explorer (textbook – Windows 10)" } }],
+          [{ hinh: "tin11-bai02/tin11-h02-3.svg", w: 520, h: 446, alt: "Cửa sổ File Explorer", chu: { vi: "Hình 2.3. File Explorer (SGK – Windows 10)", en: "Figure 2.3. File Explorer (textbook – Windows 10)" } }],
           [{ bang: {
             dau: [{ vi: "Việc cần làm", en: "To do" }, { vi: "Windows 11", en: "Windows 11" }],
             hang: [
@@ -322,7 +322,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Trình quản lí tệp của Ubuntu", en: "The Ubuntu file manager" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai02/tin11-h02-4.svg", alt: "Trình quản lí tệp Ubuntu", chu: { vi: "Hình 2.4. Quản lí tệp trên Ubuntu", en: "Figure 2.4. Managing files in Ubuntu" } }],
+          [{ hinh: "tin11-bai02/tin11-h02-4.svg", w: 520, h: 330, alt: "Trình quản lí tệp Ubuntu", chu: { vi: "Hình 2.4. Quản lí tệp trên Ubuntu", en: "Figure 2.4. Managing files in Ubuntu" } }],
           [{ hoi: {
             cau: { vi: "Trên Ubuntu, lệnh nào xoá tệp (đưa vào thùng rác)?", en: "In Ubuntu, which command deletes a file (sends it to the trash)?" },
             chon: [{ vi: "Rename", en: "Rename" }, { vi: "Move to Trash", en: "Move to Trash" }, { vi: "Open With...", en: "Open With..." }],
@@ -338,7 +338,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Dữ liệu được ghi trên đĩa cứng thế nào?", en: "How is data stored on a hard disk?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai02/tin11-h02-6.svg", alt: "Đường ghi, cung, liên cung trên đĩa cứng", chu: { vi: "Hình 2.6. Đường ghi, cung, liên cung", en: "Figure 2.6. Tracks, sectors and clusters" } }],
+          [{ hinh: "tin11-bai02/tin11-h02-6.svg", w: 520, h: 320, alt: "Đường ghi, cung, liên cung trên đĩa cứng", chu: { vi: "Hình 2.6. Đường ghi, cung, liên cung", en: "Figure 2.6. Tracks, sectors and clusters" } }],
           [{ ds: [
             { vi: "Đường ghi (**track**): các đường tròn đồng tâm; mỗi đường gồm nhiều cung (**sector**), mỗi cung 512 byte.", en: "**Tracks** are circles with the same centre; each track has many **sectors** of 512 bytes." },
             { vi: "Đọc, ghi theo **liên cung** (cluster), thường gồm 8 cung.", en: "Data is read and written in **clusters**, usually of 8 sectors." },
@@ -383,7 +383,7 @@ window.BAI_GIANG = {
             { vi: "**Check**: kiểm tra, sửa lỗi đĩa. **Optimize**: tối ưu hoá, hợp mảnh.", en: "**Check**: find and fix disk errors. **Optimize**: optimise and defragment." }
           ] },
           { p: { vi: "Windows 11: gõ **defrag** vào ô tìm kiếm → Defragment and Optimize Drives → chọn ổ → **Analyze** hoặc **Optimize**.", en: "Windows 11: type **defrag** in the search box → Defragment and Optimize Drives → choose a drive → **Analyze** or **Optimize**." } }],
-          [{ hinh: "tin11-bai02/tin11-h02-7.svg", alt: "Cửa sổ Properties, trang Tools", chu: { vi: "Hình 2.7. Properties → Tools", en: "Figure 2.7. Properties → Tools" } }]
+          [{ hinh: "tin11-bai02/tin11-h02-7.svg", w: 520, h: 330, alt: "Cửa sổ Properties, trang Tools", chu: { vi: "Hình 2.7. Properties → Tools", en: "Figure 2.7. Properties → Tools" } }]
         ] },
         { ghiNho: [{ vi: "Hợp mảnh chỉ có tác dụng với **đĩa từ** (HDD). Với ổ SSD, Windows không hợp mảnh mà dùng cách khác (trim).", en: "Defragmenting works only on **magnetic disks** (HDDs). For SSDs, Windows does not defragment; it uses another method (trim)." }] }
       ],
@@ -397,7 +397,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Danh bạ và đồng hồ", en: "Contacts and the clock" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai02/tin11-h02-8.svg", alt: "Biểu tượng ứng dụng trên điện thoại", chu: { vi: "Hình 2.8. Màn hình chính điện thoại", en: "Figure 2.8. A phone home screen" } }],
+          [{ hinh: "tin11-bai02/tin11-h02-8.svg", w: 520, h: 450, alt: "Biểu tượng ứng dụng trên điện thoại", chu: { vi: "Hình 2.8. Màn hình chính điện thoại", en: "Figure 2.8. A phone home screen" } }],
           [{ ds: [
             { vi: "**Danh bạ**: chạm + để thêm liên hệ (tên, số, nhóm) → Lưu; mở liên hệ để Sửa, Chia sẻ, Xoá, gọi nhanh.", en: "**Contacts**: tap + to add a contact (name, number, group) → Save; open a contact to edit, share, delete or call it." },
             { vi: "**Đồng hồ**: Báo thức → + → chọn giờ, chọn một ngày hoặc lặp lại hằng ngày, đặt nhãn → Lưu.", en: "**Clock**: Alarm → + → choose a time, one day or every day, add a label → Save." },
@@ -420,7 +420,7 @@ window.BAI_GIANG = {
             { vi: "**iPhone**: chạm và giữ biểu tượng → Remove App → Delete App.", en: "**iPhone**: touch and hold the icon → Remove App → Delete App." },
             { vi: "**AI**: nói với trợ lí ảo “Set an alarm for 6:30 am every day” rồi kiểm tra lại trong ứng dụng Đồng hồ.", en: "**AI**: say to the virtual assistant “Set an alarm for 6:30 am every day”, then check it in the Clock app." }
           ] }],
-          [{ hinh: "tin11-bai02/tin11-h02-9.svg", alt: "Truy cập tiện ích quản lí ứng dụng", chu: { vi: "Hình 2.9. Quản lí ứng dụng", en: "Figure 2.9. Managing apps" } }]
+          [{ hinh: "tin11-bai02/tin11-h02-9.svg", w: 520, h: 330, alt: "Truy cập tiện ích quản lí ứng dụng", chu: { vi: "Hình 2.9. Quản lí ứng dụng", en: "Figure 2.9. Managing apps" } }]
         ] }
       ],
       giang: [

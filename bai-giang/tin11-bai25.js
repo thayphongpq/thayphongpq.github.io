@@ -205,7 +205,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Chỉ giữ lại dãy nhà trong ảnh?", en: "Keeping only the houses in the photo?" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai25/tin11-h25-1.svg", alt: "Ảnh dãy nhà bị nghiêng", chu: { vi: "Hình 25.1. Một ảnh bị nghiêng (hình vẽ mô phỏng)", en: "Figure 25.1. A tilted photo (drawn simulation)" } }],
+          [{ hinh: "tin11-bai25/tin11-h25-1.svg", w: 520, h: 280, alt: "Ảnh dãy nhà bị nghiêng", chu: { vi: "Hình 25.1. Một ảnh bị nghiêng (hình vẽ mô phỏng)", en: "Figure 25.1. A tilted photo (drawn simulation)" } }],
           [{ p: { vi: "Muốn chỉ lấy phần dãy nhà, em dùng phần mềm nào? Phần mềm đó có những chức năng gì?", en: "To keep only the houses, which software would you use? What can it do?" } },
           { ds: [
             { vi: "Phần mềm chỉnh sửa ảnh, ví dụ **GIMP**.", en: "Photo editing software, for example **GIMP**." },
@@ -259,7 +259,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Giao diện của GIMP", en: "GIMP's interface" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai25/tin11-h25-2.svg", alt: "Chế độ một cửa sổ của GIMP", chu: { vi: "Hình 25.2. Chế độ một cửa sổ của GIMP (giản lược)", en: "Figure 25.2. GIMP in single-window mode (simplified)" } },
+          [{ hinh: "tin11-bai25/tin11-h25-2.svg", w: 520, h: 410, alt: "Chế độ một cửa sổ của GIMP", chu: { vi: "Hình 25.2. Chế độ một cửa sổ của GIMP (giản lược)", en: "Figure 25.2. GIMP in single-window mode (simplified)" } },
           { p: { vi: "GIMP (GNU Image Manipulation Program): miễn phí, nguồn mở; tải ở gimp.org/downloads. Tệp riêng là **xcf** (lưu nhiều lớp, độ trong suốt…); mở được bmp, jpeg, png…", en: "GIMP (GNU Image Manipulation Program): free and open-source; download from gimp.org/downloads. Its own file is **xcf** (keeps layers, transparency…); it also opens bmp, jpeg, png…" } }],
           [{ ds: [
             { vi: "**Thanh bảng chọn:** mở, lưu tệp và các lệnh khác.", en: "**Menu bar:** open, save and other commands." },
@@ -293,7 +293,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [{ p: { vi: "**Nhiệm vụ 1:** File → Open (hoặc kéo thả) → công cụ **Zoom** (kính lúp), chọn Zoom in/Zoom out → nháy vào ảnh. Hoặc giữ **Ctrl** và lăn chuột.", en: "**Task 1:** File → Open (or drag and drop) → **Zoom** tool (magnifier), choose Zoom in or Zoom out → click the image. Or hold **Ctrl** and scroll." } },
-          { hinh: "tin11-bai25/tin11-h25-3.svg", alt: "Tuỳ chọn công cụ Zoom", chu: { vi: "Hình 25.3. Tuỳ chọn công cụ Zoom", en: "Figure 25.3. Zoom tool options" } }],
+          { hinh: "tin11-bai25/tin11-h25-3.svg", w: 520, h: 300, alt: "Tuỳ chọn công cụ Zoom", chu: { vi: "Hình 25.3. Tuỳ chọn công cụ Zoom", en: "Figure 25.3. Zoom tool options" } }],
           [{ p: { vi: "**Nhiệm vụ 2:** **Image → Scale Image** → đổi Width, Height hoặc X/Y resolution → Scale.", en: "**Task 2:** **Image → Scale Image** → change Width, Height or X/Y resolution → Scale." } },
           { bang: {
             dau: [{ vi: "Thiết đặt", en: "Setting" }, { vi: "Điểm ảnh", en: "Pixels" }, { vi: "Kích thước in", en: "Print size" }],
@@ -332,9 +332,9 @@ window.BAI_GIANG = {
             { vi: "Chọn **Crop** (Shift+C), kéo khung chọn phần giữ lại; kéo các nút trên khung để chỉnh.", en: "Choose **Crop** (Shift+C) and drag a frame around the part to keep; drag the handles to adjust." },
             { vi: "Nhấn **Enter** (hoặc nháy trong khung) để cắt; Esc là bỏ chọn.", en: "Press **Enter** (or click inside the frame) to crop; Esc cancels." }
           ] },
-          { hinh: "tin11-bai25/tin11-h25-7.svg", alt: "Hộp Rotate điều chỉnh thông số quay", chu: { vi: "Hình 25.7. Hộp Rotate", en: "Figure 25.7. The Rotate box" } }],
-          [{ hinh: "tin11-bai25/tin11-h25-8.svg", alt: "Ảnh sau khi xoay", chu: { vi: "Hình 25.8. Ảnh sau khi xoay", en: "Figure 25.8. The photo after rotating" } },
-          { hinh: "tin11-bai25/tin11-h25-9.svg", alt: "Thao tác cắt ảnh", chu: { vi: "Hình 25.9. Thao tác cắt ảnh", en: "Figure 25.9. Cropping" } }]
+          { hinh: "tin11-bai25/tin11-h25-7.svg", w: 520, h: 250, alt: "Hộp Rotate điều chỉnh thông số quay", chu: { vi: "Hình 25.7. Hộp Rotate", en: "Figure 25.7. The Rotate box" } }],
+          [{ hinh: "tin11-bai25/tin11-h25-8.svg", w: 520, h: 270, alt: "Ảnh sau khi xoay", chu: { vi: "Hình 25.8. Ảnh sau khi xoay", en: "Figure 25.8. The photo after rotating" } },
+          { hinh: "tin11-bai25/tin11-h25-9.svg", w: 520, h: 270, alt: "Thao tác cắt ảnh", chu: { vi: "Hình 25.9. Thao tác cắt ảnh", en: "Figure 25.9. Cropping" } }]
         ] }
       ],
       giang: [["Rotate first, then crop: rotating leaves empty corners that cropping removes.", "Xoay trước rồi cắt: xoay để lại góc trống, cắt sẽ bỏ đi."]],
@@ -364,7 +364,7 @@ window.BAI_GIANG = {
             { vi: "Nhập tên, đường dẫn; đổi định dạng ở **Select File Type** nếu cần.", en: "Type the name and path; change the format in **Select File Type** if needed." },
             { vi: "Nháy Export, chỉnh thông số ảnh xuất, nháy Export lần nữa.", en: "Click Export, adjust the export settings, click Export again." }
           ] },
-          { hinh: "tin11-bai25/tin11-h25-10.svg", alt: "Hộp thoại Export Image", chu: { vi: "Hình 25.10. Hộp thoại Export Image", en: "Figure 25.10. The Export Image dialog" } }],
+          { hinh: "tin11-bai25/tin11-h25-10.svg", w: 520, h: 350, alt: "Hộp thoại Export Image", chu: { vi: "Hình 25.10. Hộp thoại Export Image", en: "Figure 25.10. The Export Image dialog" } }],
           [{ bang: {
             dau: [{ vi: "Lỗi", en: "Mistake" }, { vi: "Cách sửa", en: "Fix" }],
             hang: [

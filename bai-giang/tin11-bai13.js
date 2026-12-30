@@ -308,7 +308,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Khoá ngoài: sợi dây nối các bảng", en: "Foreign keys: the links between tables" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai13/tin11-h13-1.svg", alt: "Khoá chính và khoá ngoài nối bốn bảng Nhạc sĩ, Bản nhạc, Bản thu âm, Ca sĩ", chu: { vi: "Minh hoạ: khoá chính, khoá ngoài của CSDL âm nhạc", en: "Illustration: primary and foreign keys of the music database" } }],
+          [{ hinh: "tin11-bai13/tin11-h13-1.svg", w: 520, h: 300, alt: "Khoá chính và khoá ngoài nối bốn bảng Nhạc sĩ, Bản nhạc, Bản thu âm, Ca sĩ", chu: { vi: "Minh hoạ: khoá chính, khoá ngoài của CSDL âm nhạc", en: "Illustration: primary and foreign keys of the music database" } }],
           [{ ds: [
             { vi: "Bảng A có trường k là **khoá chính của bảng B** → k là **khoá ngoài** của A; A và B có quan hệ qua khoá ngoài.", en: "If table A has a field k that is **the primary key of table B**, k is a **foreign key** of A; A and B are linked through it." },
             { vi: "Aid: khoá chính của Nhạc sĩ, khoá ngoài của Bản nhạc. Bản thu âm có hai khoá ngoài: Mid và Sid.", en: "Aid: primary key of Composers, foreign key of Songs. Recordings has two foreign keys: Mid and Sid." },

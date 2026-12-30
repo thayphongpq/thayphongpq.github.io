@@ -211,7 +211,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [{ p: { vi: "Nam thêm một đoạn phim hoạt hình vào đầu phim Mùa hè đáng nhớ: có nhân vật, lời hội thoại và phụ đề. Làm thế nào để tạo được đoạn phim như vậy?", en: "Nam added an animated part to the start of his film A memorable summer, with characters, dialogue and subtitles. How can you make a film like that?" } },
-          { hinh: "tin11-bai31/tin11-h31-1.svg", alt: "Các phân cảnh phim hoạt hình của Nam", chu: { vi: "Hình 31.1. Phân cảnh trong phim của Nam (mô phỏng)", en: "Figure 31.1. Scenes in Nam's film (simulated)" } }],
+          { hinh: "tin11-bai31/tin11-h31-1.svg", w: 520, h: 360, alt: "Các phân cảnh phim hoạt hình của Nam", chu: { vi: "Hình 31.1. Phân cảnh trong phim của Nam (mô phỏng)", en: "Figure 31.1. Scenes in Nam's film (simulated)" } }],
           [{ p: { vi: "**Nhắc lại Bài 29, 30:** Video Maker Wizard tạo phim nhanh theo mẫu; ô Duration, nút chuyển cảnh ở Storyboard; Fade Out ở Timeline; Sequence → Subtitles; lưu .vpj, Export Video ra .mp4.", en: "**Lessons 29 and 30 review:** Video Maker Wizard makes a quick film from a template; the Duration box and transitions in Storyboard; Fade Out in Timeline; Sequence → Subtitles; save .vpj, Export Video to .mp4." } },
           { hoi: { cau: { vi: "Thành phần nào chưa học ở Bài 29, 30?", en: "Which part did we not learn in Lessons 29 and 30?" }, chon: [{ vi: "Phụ đề", en: "Subtitles" }, { vi: "Ghi âm lời thoại", en: "Recording dialogue" }, { vi: "Chuyển cảnh", en: "Transitions" }], dung: 1, giai: { vi: "Hôm nay học thêm Record Narration.", en: "Today we add Record Narration." } } }]
         ] }
@@ -328,9 +328,9 @@ window.BAI_GIANG = {
             { vi: "Nút tròn đỏ: bắt đầu, vừa xem ngăn xem trước vừa đọc; nút hai vạch: tạm dừng; nút vuông: kết thúc.", en: "Red circle: start, and read while watching the preview; two bars: pause; square: stop." },
             { vi: "**Close** để đóng hộp thoại; tệp ghi âm nằm ở ngăn Tư liệu và trên Timeline.", en: "**Close** the dialog; the recording is in the media bin and on the Timeline." }
           ] }],
-          [{ hinh: "tin11-bai31/tin11-h31-2.svg", alt: "Lệnh Record trên dải lệnh Home", chu: { vi: "Hình 31.2. Lệnh Record", en: "Figure 31.2. The Record command" } },
-          { hinh: "tin11-bai31/tin11-h31-3.svg", alt: "Hộp thoại Record Narration", chu: { vi: "Hình 31.3. Hộp thoại Record Narration (giản lược)", en: "Figure 31.3. The Record Narration dialog (simplified)" } },
-          { hinh: "tin11-bai31/tin11-h31-5.svg", alt: "Đoạn ghi âm trên Timeline", chu: { vi: "Hình 31.5. Lời thoại trên Timeline", en: "Figure 31.5. The dialogue on the Timeline" } }]
+          [{ hinh: "tin11-bai31/tin11-h31-2.svg", w: 520, h: 250, alt: "Lệnh Record trên dải lệnh Home", chu: { vi: "Hình 31.2. Lệnh Record", en: "Figure 31.2. The Record command" } },
+          { hinh: "tin11-bai31/tin11-h31-3.svg", w: 520, h: 370, alt: "Hộp thoại Record Narration", chu: { vi: "Hình 31.3. Hộp thoại Record Narration (giản lược)", en: "Figure 31.3. The Record Narration dialog (simplified)" } },
+          { hinh: "tin11-bai31/tin11-h31-5.svg", w: 520, h: 270, alt: "Đoạn ghi âm trên Timeline", chu: { vi: "Hình 31.5. Lời thoại trên Timeline", en: "Figure 31.5. The dialogue on the Timeline" } }]
         ] }
       ],
       giang: [["The dialogue must match the scenes, so you may need to adjust scene widths in Timeline.", "Lời thoại cần khớp phân cảnh, có thể phải chỉnh độ rộng phân cảnh ở Timeline."]],
@@ -362,7 +362,7 @@ window.BAI_GIANG = {
             { vi: "Làm với các phụ đề khác, xong chọn **Apply**.", en: "Repeat for the other subtitles, then **Apply**." }
           ] },
           { p: { vi: "**Bước 3.** Lưu dự án .vpj; **Export Video** → tên, thư mục, định dạng .mp4 → Create.", en: "**Step 3.** Save the .vpj project; **Export Video** → name, folder, .mp4 format → Create." } }],
-          [{ hinh: "tin11-bai31/tin11-h31-4.svg", alt: "Tệp ghi âm trong ngăn Tư liệu", chu: { vi: "Hình 31.4. Tệp Lời thoại-001.wav trong ngăn Tư liệu", en: "Figure 31.4. The recording in the media bin" } },
+          [{ hinh: "tin11-bai31/tin11-h31-4.svg", w: 520, h: 180, alt: "Tệp ghi âm trong ngăn Tư liệu", chu: { vi: "Hình 31.4. Tệp Lời thoại-001.wav trong ngăn Tư liệu", en: "Figure 31.4. The recording in the media bin" } },
           { ds: [
             { vi: "Lỗi: đọc không nhìn ngăn xem, lời lệch phân cảnh.", en: "Mistake: reading without watching, so the dialogue drifts." },
             { vi: "Lỗi: quên Apply, phụ đề chưa lưu.", en: "Mistake: forgetting Apply, so subtitles are not saved." },

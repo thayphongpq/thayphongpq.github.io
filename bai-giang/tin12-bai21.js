@@ -269,7 +269,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [{ p: { vi: "**Chủ đề gợi ý:** “Nhân lực CNTT trong các ngành nghề – vai trò và công việc”. Mỗi nhóm một lĩnh vực.", en: "**Suggested theme:** “IT workers in many fields – roles and tasks”. One field per group." } },
-          { hinh: "tin12-bai21/tin12-h21-1.svg", alt: "Bốn bước tổ chức hội thảo hướng nghiệp", chu: { vi: "Hình 21.1. Bốn bước tổ chức hội thảo", en: "Figure 21.1. Four steps to run a workshop" } },
+          { hinh: "tin12-bai21/tin12-h21-1.svg", w: 520, h: 300, alt: "Bốn bước tổ chức hội thảo hướng nghiệp", chu: { vi: "Hình 21.1. Bốn bước tổ chức hội thảo", en: "Figure 21.1. Four steps to run a workshop" } },
           { ds: [
             { vi: "Phân vai: nhóm trưởng, người tìm tin, người làm trang chiếu, người trình bày, người ghi câu hỏi; lớp cử người dẫn chương trình và thư kí.", en: "Roles: leader, researchers, slide maker, presenter, question taker; the class picks a moderator and a secretary." },
             { vi: "Lập kế hoạch thời gian, địa điểm, thiết bị; có thể mời người đang làm nghề.", en: "Plan the time, place and equipment; you may invite someone who does the job." }
@@ -317,7 +317,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Bài trình bày 5–7 phút", en: "A 5–7 minute talk" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai21/tin12-h21-2.svg", alt: "Dàn ý gợi ý cho bài trình bày về một ngành nghề", chu: { vi: "Hình 21.2. Dàn ý bài trình bày", en: "Figure 21.2. A talk outline" } }],
+          [{ hinh: "tin12-bai21/tin12-h21-2.svg", w: 520, h: 296, alt: "Dàn ý gợi ý cho bài trình bày về một ngành nghề", chu: { vi: "Hình 21.2. Dàn ý bài trình bày", en: "Figure 21.2. A talk outline" } }],
           [{ ds: [
             { vi: "Chọn lọc ý chính; không chép nguyên trang web vào trang chiếu.", en: "Pick the key points; don't copy whole web pages onto slides." },
             { vi: "Mỗi trang chiếu một ý, chữ đủ lớn, có hình, sơ đồ.", en: "One idea per slide, big text, pictures and diagrams." },

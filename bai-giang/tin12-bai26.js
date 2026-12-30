@@ -241,7 +241,7 @@ window.BAI_GIANG = {
               [{ vi: "Cấp 2", en: "Level 2" }, { vi: "Sáu vùng: Tây Bắc – Đông Bắc; Đồng bằng – Trung du Bắc Bộ; Duyên hải miền Trung; Tây Nguyên; Đông Nam Bộ; Tây Nam Bộ", en: "Six regions: North West – North East; Northern Delta and Midlands; Central Coast; Central Highlands; South East; Mekong Delta" }],
               [{ vi: "Cấp 3", en: "Level 3" }, { vi: "Mù Cang Chải, Thung Nham, Hội An, Bản Đôn, Củ Chi, Đồng Tháp Mười", en: "Mu Cang Chai, Thung Nham, Hoi An, Ban Don, Cu Chi, Dong Thap Muoi" }]
             ] } }],
-          [{ hinh: "tin12-bai26/tin12-h26-1.svg", alt: "Cấu trúc cây ba cấp của trang web Việt Nam – Vẻ đẹp tiềm ẩn", chu: { vi: "Hình 26.1. Cấu trúc cây của trang web", en: "Figure 26.1. The tree structure of the website" } },
+          [{ hinh: "tin12-bai26/tin12-h26-1.svg", w: 520, h: 300, alt: "Cấu trúc cây ba cấp của trang web Việt Nam – Vẻ đẹp tiềm ẩn", chu: { vi: "Hình 26.1. Cấu trúc cây của trang web", en: "Figure 26.1. The tree structure of the website" } },
           { p: { vi: "Mỗi trang cấp dưới là **trang con** của trang cấp trên.", en: "Each lower page is a **subpage** of the page above it." } }]
         ] }
       ],
@@ -275,7 +275,7 @@ window.BAI_GIANG = {
             { vi: "Kéo thả trong danh sách để đổi thứ tự hoặc đưa trang vào làm trang con.", en: "Drag pages in the list to reorder them or nest them as subpages." }
           ] },
           { p: { vi: "Nút **+** → Trang mới tạo trang **cùng cấp** với trang chủ.", en: "The **+** button → New page makes a page on the **same level** as the home page." } }],
-          [{ hinh: "tin12-bai26/tin12-h26-2.svg", alt: "Bảng chọn Trang và các lệnh của nút ba chấm", chu: { vi: "Hình 26.2. Bảng chọn Trang và các lệnh của ⋮", en: "Figure 26.2. The Pages tab and the ⋮ commands" } },
+          [{ hinh: "tin12-bai26/tin12-h26-2.svg", w: 520, h: 330, alt: "Bảng chọn Trang và các lệnh của nút ba chấm", chu: { vi: "Hình 26.2. Bảng chọn Trang và các lệnh của ⋮", en: "Figure 26.2. The Pages tab and the ⋮ commands" } },
           { bang: {
             dau: [{ vi: "Lệnh của ⋮", en: "⋮ command" }, { vi: "Công dụng", en: "Use" }],
             hang: [
@@ -326,7 +326,7 @@ window.BAI_GIANG = {
             { vi: "Trang ẩn không hiện trên menu nhưng vẫn mở được bằng liên kết.", en: "Hidden pages are not in the menu but links can still open them." },
             { vi: "Vị trí thanh (trên cùng hoặc bên cạnh) đổi trong **Cài đặt → Điều hướng** – thực hành ở Bài 28.", en: "Its position (top or side) is set in **Settings → Navigation** – practised in Lesson 28." }
           ] }],
-          [{ hinh: "tin12-bai26/tin12-h26-3.svg", alt: "Thanh điều hướng có bảng chọn thả xuống", chu: { vi: "Hình 26.3. Thanh điều hướng có bảng chọn thả xuống", en: "Figure 26.3. A navigation bar with a drop-down menu" } }]
+          [{ hinh: "tin12-bai26/tin12-h26-3.svg", w: 520, h: 200, alt: "Thanh điều hướng có bảng chọn thả xuống", chu: { vi: "Hình 26.3. Thanh điều hướng có bảng chọn thả xuống", en: "Figure 26.3. A navigation bar with a drop-down menu" } }]
         ] }
       ],
       giang: [["You never type the menu; you organise the pages.", "Em không gõ menu; em sắp xếp các trang."]],

@@ -257,7 +257,7 @@ window.BAI_GIANG = {
       khoi: [
         { cot: [
           [{ p: { vi: "**a) Tiêu đề:** 6 mức `<h1>` (to nhất) đến `<h6>` (nhỏ nhất); in đậm, riêng một dòng. Dùng theo thứ bậc nội dung, không chọn chỉ vì cỡ chữ.", en: "**a) Headings:** 6 levels, `<h1>` (biggest) to `<h6>` (smallest); bold, on their own line. Use them by importance, not just size." } },
-          { hinh: "tin12-bai08/tin12-h08-1.svg", alt: "Sáu mức tiêu đề h1 đến h6", chu: { vi: "Hình 8.1. Sáu mức tiêu đề h1 – h6", en: "Figure 8.1. The six heading levels h1 – h6" } }],
+          { hinh: "tin12-bai08/tin12-h08-1.svg", w: 520, h: 290, alt: "Sáu mức tiêu đề h1 đến h6", chu: { vi: "Hình 8.1. Sáu mức tiêu đề h1 – h6", en: "Figure 8.1. The six heading levels h1 – h6" } }],
           [{ bang: {
             dau: [{ vi: "Thẻ", en: "Tag" }, { vi: "Mô tả", en: "Description" }],
             hang: [
@@ -290,7 +290,7 @@ window.BAI_GIANG = {
               ["<sub>", { vi: "Chỉ số dưới: H<sub>2</sub>O", en: "Subscript: H<sub>2</sub>O" }],
               ["<sup>", { vi: "Chỉ số trên: x<sup>2</sup>", en: "Superscript: x<sup>2</sup>" }]
             ] } }],
-          [{ hinh: "tin12-bai08/tin12-h08-2.svg", alt: "Một số thẻ định dạng kiểu chữ", chu: { vi: "Hình 8.2. Một số thẻ định dạng kiểu chữ", en: "Figure 8.2. Some text-style tags" } },
+          [{ hinh: "tin12-bai08/tin12-h08-2.svg", w: 520, h: 330, alt: "Một số thẻ định dạng kiểu chữ", chu: { vi: "Hình 8.2. Một số thẻ định dạng kiểu chữ", en: "Figure 8.2. Some text-style tags" } },
           { p: { vi: "b và strong đều đậm, i và em đều nghiêng; strong, em còn cho biết nội dung quan trọng, nên phần mềm đọc màn hình cho người khiếm thị đọc nhấn giọng.", en: "b and strong are both bold; i and em are both italic. strong and em also mark importance, so screen readers for blind users stress them." } }]
         ] }
       ],
@@ -358,7 +358,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Nhiệm vụ: trình bày văn bản như Hình 8.3", en: "Task: lay out the text as in Figure 8.3" },
       khoi: [
         { cot: [
-          [{ hinh: "tin12-bai08/tin12-h08-3.svg", alt: "Văn bản cần trình bày: Nước và sự sống", chu: { vi: "Hình 8.3. Văn bản cần trình bày", en: "Figure 8.3. The text to lay out" } }],
+          [{ hinh: "tin12-bai08/tin12-h08-3.svg", w: 520, h: 250, alt: "Văn bản cần trình bày: Nước và sự sống", chu: { vi: "Hình 8.3. Văn bản cần trình bày", en: "Figure 8.3. The text to lay out" } }],
           [{ bang: {
             dau: [{ vi: "Thành phần", en: "Part" }, { vi: "Thẻ dùng", en: "Tag" }],
             hang: [

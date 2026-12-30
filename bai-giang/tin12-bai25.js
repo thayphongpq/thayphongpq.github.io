@@ -242,7 +242,7 @@ window.BAI_GIANG = {
               [{ vi: "3. Ứng dụng Google", en: "3. Google apps" }, { vi: "YouTube, Lịch, Bản đồ, Tài liệu, Trang trình bày, Trang tính, Biểu mẫu, Biểu đồ", en: "YouTube, Calendar, Map, Docs, Slides, Sheets, Forms, Charts" }]
             ] } },
           { p: { vi: "**Nhúng** đưa nội dung của ứng dụng Internet khác vào trang theo URL hoặc mã nhúng (thời tiết, âm nhạc...).", en: "**Embed** brings content from another Internet app by URL or embed code (weather, music...)." } }],
-          [{ hinh: "tin12-bai25/tin12-h25-1.svg", alt: "Ba nhóm lệnh của bảng chọn Chèn trong Google Sites", chu: { vi: "Hình 25.1. Ba nhóm lệnh của bảng chọn Chèn", en: "Figure 25.1. The three groups of Insert commands" } },
+          [{ hinh: "tin12-bai25/tin12-h25-1.svg", w: 520, h: 400, alt: "Ba nhóm lệnh của bảng chọn Chèn trong Google Sites", chu: { vi: "Hình 25.1. Ba nhóm lệnh của bảng chọn Chèn", en: "Figure 25.1. The three groups of Insert commands" } },
           { p: { vi: "Giao diện mới ghi các ô bố cục là “Bố cục”, nằm trên danh sách thành phần.", en: "The newer interface labels the layout tiles “Layouts”, above the content list." } }]
         ] }
       ],
@@ -342,7 +342,7 @@ window.BAI_GIANG = {
             { vi: "Nháy **Thêm chân trang**: một hộp văn bản chân trang xuất hiện.", en: "Click **Add footer**: a footer text box appears." },
             { vi: "Gõ: tên trang, nhóm thực hiện, email liên hệ của nhóm, dòng bản quyền và nguồn ảnh; chữ nhỏ, căn giữa; có thể thêm liên kết mạng xã hội.", en: "Type: the site name, the group, the group's contact email, a copyright line and photo sources; small text, centred; links to social media if you like." }
           ] }],
-          [{ hinh: "tin12-bai25/tin12-h25-2.svg", alt: "Phần thân hai khối và chân trang của trang chủ", chu: { vi: "Hình 25.2. Phần thân hai khối và chân trang", en: "Figure 25.2. A two-section body and the footer" } },
+          [{ hinh: "tin12-bai25/tin12-h25-2.svg", w: 520, h: 430, alt: "Phần thân hai khối và chân trang của trang chủ", chu: { vi: "Hình 25.2. Phần thân hai khối và chân trang", en: "Figure 25.2. A two-section body and the footer" } },
           { p: { vi: "Chân trang dùng chung cho mọi trang; có thể ẩn ở từng trang. Thẻ **Giao diện** đổi màu, phông cho cả trang.", en: "The footer is shared by every page and can be hidden on single pages. The **Themes** tab changes colours and fonts for the whole site." } }]
         ] }
       ],

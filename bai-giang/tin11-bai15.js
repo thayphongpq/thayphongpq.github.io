@@ -239,7 +239,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "Trang web âm nhạc dùng CSDL music (Bài 14). Mọi người dùng Internet được tìm kiếm, xem bản nhạc mà không cần đăng nhập. Một số người được thêm dữ liệu mới. Cần tổ chức quyền truy cập thế nào?", en: "A music website uses the music database (Lesson 14). Anyone on the Internet can search and view songs without logging in. Some people may add new data. How should we organise access?" } },
         { cot: [
-          [{ hinh: "tin11-bai15/tin11-h15-1.svg", alt: "Bốn nhóm người dùng với tập quyền tăng dần", chu: { vi: "Hình 15.1. Phân quyền truy cập theo nhóm người dùng", en: "Figure 15.1. Access rights by user group" } }],
+          [{ hinh: "tin11-bai15/tin11-h15-1.svg", w: 520, h: 308, alt: "Bốn nhóm người dùng với tập quyền tăng dần", chu: { vi: "Hình 15.1. Phân quyền truy cập theo nhóm người dùng", en: "Figure 15.1. Access rights by user group" } }],
           [{ bang: {
             dau: [{ vi: "Nhóm", en: "Group" }, { vi: "Quyền", en: "Rights" }],
             hang: [
@@ -329,7 +329,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "**Bảo đảm an toàn dữ liệu** là để dữ liệu không bị sai lệch, mất mát khi có sự cố phần cứng hay phần mềm.", en: "**Data safety** means data is not wrong or lost when hardware or software fails." } },
         { cot: [
-          [{ hinh: "tin11-bai15/tin11-h15-2.svg", alt: "Các sự cố thường gặp và cách hạn chế, khắc phục", chu: { vi: "Hình 15.2. Một số sự cố và cách hạn chế, khắc phục", en: "Figure 15.2. Some incidents and how to deal with them" } }],
+          [{ hinh: "tin11-bai15/tin11-h15-2.svg", w: 520, h: 352, alt: "Các sự cố thường gặp và cách hạn chế, khắc phục", chu: { vi: "Hình 15.2. Một số sự cố và cách hạn chế, khắc phục", en: "Figure 15.2. Some incidents and how to deal with them" } }],
           [{ bang: {
             dau: [{ vi: "Sự cố", en: "Incident" }, { vi: "Cách hạn chế, khắc phục", en: "Prevention, solution" }],
             hang: [

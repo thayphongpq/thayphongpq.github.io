@@ -273,7 +273,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Nhiệm vụ 2: tìm kiếm bằng tiếng nói", en: "Task 2: voice search" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai07/tin11-h07-1.svg", alt: "Ô tìm kiếm, biểu tượng micro, các dạng kết quả", chu: { vi: "Hình 7.1. Giao diện và kết quả tìm kiếm", en: "Figure 7.1. The search screen and results" } }],
+          [{ hinh: "tin11-bai07/tin11-h07-1.svg", w: 520, h: 360, alt: "Ô tìm kiếm, biểu tượng micro, các dạng kết quả", chu: { vi: "Hình 7.1. Giao diện và kết quả tìm kiếm", en: "Figure 7.1. The search screen and results" } }],
           [{ so: [
             { vi: "Khởi động công cụ tìm kiếm.", en: "Start the search tool." },
             { vi: "Nháy **biểu tượng micro** cạnh ô tìm kiếm, đọc rõ từ khoá.", en: "Click the **microphone icon** next to the search box and say the keywords clearly." },
@@ -327,7 +327,7 @@ window.BAI_GIANG = {
             { vi: "**Dạng tệp**: gõ từ khoá, một dấu cách, rồi **filetype:pdf** (viết liền, không cần dấu “+”).", en: "**File type**: type the keywords, a space, then **filetype:pdf** (no spaces, no “+” needed)." },
             { vi: "Tìm thông báo, văn bản chính thức → dạng **.pdf** cho nội dung đầy đủ.", en: "For notices and official documents → **.pdf** gives the full text." }
           ] }],
-          [{ hinh: "tin11-bai07/tin11-h07-2.svg", alt: "Tìm thông báo tuyển sinh dạng PDF", chu: { vi: "Hình 7.2. Tìm kiếm thông tin dưới dạng tệp .pdf", en: "Figure 7.2. Searching for .pdf files" } }]
+          [{ hinh: "tin11-bai07/tin11-h07-2.svg", w: 520, h: 150, alt: "Tìm thông báo tuyển sinh dạng PDF", chu: { vi: "Hình 7.2. Tìm kiếm thông tin dưới dạng tệp .pdf", en: "Figure 7.2. Searching for .pdf files" } }]
         ] },
         { ma: "tuyển sinh 2027 Đại học Dược Hà Nội filetype:pdf" }
       ],

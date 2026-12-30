@@ -208,7 +208,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Đoạn phim “Kì nghỉ hè đáng nhớ” của Nam", en: "Nam's film: A memorable summer holiday" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai29/tin11-h29-1.svg", alt: "Một vài cảnh trong đoạn phim của Nam", chu: { vi: "Hình 29.1. Một vài cảnh trong phim của Nam", en: "Figure 29.1. Some scenes from Nam's film" } }],
+          [{ hinh: "tin11-bai29/tin11-h29-1.svg", w: 520, h: 150, alt: "Một vài cảnh trong đoạn phim của Nam", chu: { vi: "Hình 29.1. Một vài cảnh trong phim của Nam", en: "Figure 29.1. Some scenes from Nam's film" } }],
           [{ p: { vi: "Nam làm phim kể lại kì nghỉ hè từ ảnh và video đã chụp, quay. Em có muốn làm được như vậy không? Phim gồm những phần nào?", en: "Nam made a film about his summer holiday from his photos and videos. Would you like to make one? What parts does it have?" } },
           { ds: [
             { vi: "Đoạn mở đầu: chữ “Kì nghỉ hè đáng nhớ”.", en: "The intro: the title A memorable summer holiday." },
@@ -247,7 +247,7 @@ window.BAI_GIANG = {
             { vi: "ghép âm thanh: nhạc nền, lồng tiếng, phụ đề.", en: "add sound: background music, voice-over, subtitles." }
           ] },
           { p: { vi: "Giao diện VideoPad: **thanh công cụ**, **ngăn tư liệu**, **ngăn xem trước**, **con trỏ thời điểm**, **ngăn tiến trình**.", en: "The VideoPad interface: **toolbar**, **media bin**, **preview pane**, **playhead**, **timeline pane**." } }],
-          [{ hinh: "tin11-bai29/tin11-h29-2.svg", alt: "Giao diện chính của VideoPad", chu: { vi: "Hình 29.2. Giao diện VideoPad (sơ đồ giản lược)", en: "Figure 29.2. The VideoPad interface (simplified)" } }]
+          [{ hinh: "tin11-bai29/tin11-h29-2.svg", w: 520, h: 460, alt: "Giao diện chính của VideoPad", chu: { vi: "Hình 29.2. Giao diện VideoPad (sơ đồ giản lược)", en: "Figure 29.2. The VideoPad interface (simplified)" } }]
         ] }
       ],
       giang: [["Search for video making software and you get thousands of results; the basics are the same.", "Tìm phần mềm làm phim sẽ ra hàng ngàn kết quả; các tính năng cơ bản đều giống nhau."]],
@@ -269,7 +269,7 @@ window.BAI_GIANG = {
             { vi: "**Audio track 1:** nhạc nền.", en: "**Audio track 1:** background music." },
             { vi: "Tại mỗi thời điểm, phim thể hiện **đồng thời** các lớp.", en: "At each moment, the film plays all the tracks **together**." }
           ] }],
-          [{ hinh: "tin11-bai29/tin11-h29-3.svg", alt: "Ngăn tiến trình chế độ Dòng thời gian", chu: { vi: "Hình 29.3. Chế độ Dòng thời gian", en: "Figure 29.3. The Timeline view" } },
+          [{ hinh: "tin11-bai29/tin11-h29-3.svg", w: 520, h: 250, alt: "Ngăn tiến trình chế độ Dòng thời gian", chu: { vi: "Hình 29.3. Chế độ Dòng thời gian", en: "Figure 29.3. The Timeline view" } },
           { p: { vi: "Giống lớp ảnh trong GIMP, nhưng các track nằm theo thời gian chứ không chồng lên nhau đứng yên.", en: "Like GIMP layers, but tracks run along time instead of sitting still on top of each other." } }]
         ] }
       ],
@@ -300,7 +300,7 @@ window.BAI_GIANG = {
             { vi: "Thời lượng mỗi cảnh? → Con số dưới cảnh, ví dụ 0:00:03.000 là 3 giây.", en: "Each scene's duration? → The number under it; 0:00:03.000 means 3 seconds." },
             { vi: "Thời lượng cả phim? → Đọc ở mốc cuối thanh thời gian: khoảng 27 giây (0:00:27.0).", en: "The whole film? → Read the end of the time bar: about 27 seconds (0:00:27.0)." }
           ] }],
-          [{ hinh: "tin11-bai29/tin11-h29-2.svg", alt: "Giao diện VideoPad với phim của Nam", chu: { vi: "Hình 29.2 (xem lại)", en: "Figure 29.2 (again)" } },
+          [{ hinh: "tin11-bai29/tin11-h29-2.svg", w: 520, h: 460, alt: "Giao diện VideoPad với phim của Nam", chu: { vi: "Hình 29.2 (xem lại)", en: "Figure 29.2 (again)" } },
           { hoi: { cau: { vi: "0:00:03.000 nghĩa là gì?", en: "What does 0:00:03.000 mean?" }, chon: [{ vi: "3 phút", en: "3 minutes" }, { vi: "3 giây", en: "3 seconds" }, { vi: "3 mili-giây", en: "3 milliseconds" }], dung: 1, giai: { vi: "Giờ:phút:giây.mili-giây.", en: "Hours:minutes:seconds.milliseconds." } } }]
         ] }
       ],
@@ -333,8 +333,8 @@ window.BAI_GIANG = {
             { vi: "Nhạc: **Use Theme Music** → Next.", en: "Music: **Use Theme Music** → Next." },
             { vi: "Sửa đoạn **Intro** (ảnh, 2 dòng chữ, màu, phông), rồi **Outro**; xem trước.", en: "Edit the **Intro** (photo, 2 lines of text, colour, font), then the **Outro**; preview." }
           ] }],
-          [{ hinh: "tin11-bai29/tin11-h29-4.svg", alt: "Chọn mẫu video có sẵn", chu: { vi: "Hình 29.4. Chọn mẫu", en: "Figure 29.4. Choosing a template" } },
-          { hinh: "tin11-bai29/tin11-h29-5.svg", alt: "Hộp thoại Add Content", chu: { vi: "Hình 29.5. Add Content", en: "Figure 29.5. Add Content" } },
+          [{ hinh: "tin11-bai29/tin11-h29-4.svg", w: 520, h: 400, alt: "Chọn mẫu video có sẵn", chu: { vi: "Hình 29.4. Chọn mẫu", en: "Figure 29.4. Choosing a template" } },
+          { hinh: "tin11-bai29/tin11-h29-5.svg", w: 520, h: 334, alt: "Hộp thoại Add Content", chu: { vi: "Hình 29.5. Add Content", en: "Figure 29.5. Add Content" } },
           { bang: {
             dau: [{ vi: "Lựa chọn nhạc", en: "Music option" }, { vi: "Ý nghĩa", en: "Meaning" }],
             hang: [
@@ -376,8 +376,8 @@ window.BAI_GIANG = {
             dau: [{ vi: "Tệp", en: "File" }, { vi: "Dùng để", en: "Used for" }],
             hang: [[".vpj", { vi: "sửa tiếp trong VideoPad", en: "editing again in VideoPad" }], [".mp4", { vi: "xem, gửi, đăng lên mạng", en: "watching, sending, posting" }]]
           } }],
-          [{ hinh: "tin11-bai29/tin11-h29-8.svg", alt: "Xem lại đoạn phim vừa tạo", chu: { vi: "Hình 29.8. Xem lại phim (vẽ thêm nút Create)", en: "Figure 29.8. Previewing the film (Create button added)" } },
-          { hinh: "tin11-bai29/tin11-h29-9.svg", alt: "Các lựa chọn xuất bản video", chu: { vi: "Hình 29.9. Lựa chọn xuất bản", en: "Figure 29.9. Export options" } },
+          [{ hinh: "tin11-bai29/tin11-h29-8.svg", w: 520, h: 352, alt: "Xem lại đoạn phim vừa tạo", chu: { vi: "Hình 29.8. Xem lại phim (vẽ thêm nút Create)", en: "Figure 29.8. Previewing the film (Create button added)" } },
+          { hinh: "tin11-bai29/tin11-h29-9.svg", w: 520, h: 470, alt: "Các lựa chọn xuất bản video", chu: { vi: "Hình 29.9. Lựa chọn xuất bản", en: "Figure 29.9. Export options" } },
           { ds: [
             { vi: "Lỗi: gửi tệp .vpj cho bạn: bạn không xem được như phim.", en: "Mistake: sending the .vpj file: your friend cannot watch it as a film." },
             { vi: "Giống GIMP: xcf để sửa, Export ra png, jpg để dùng (Bài 25).", en: "Like GIMP: xcf for editing, Export to png or jpg for use (Lesson 25)." }

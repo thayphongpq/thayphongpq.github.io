@@ -243,7 +243,7 @@ window.BAI_GIANG = {
               ["type", "\"1\" · \"a\" · \"A\" · \"i\" · \"I\""],
               ["start", { vi: "Số bắt đầu, ví dụ start=\"5\"", en: "The first number, e.g. start=\"5\"" }]
             ] } },
-          { hinh: "tin12-bai09/tin12-h09-1.svg", alt: "Danh sách có thứ tự, không có thứ tự và danh sách mô tả", chu: { vi: "Hình 9.1. Danh sách ol, ul và dl (mô phỏng)", en: "Figure 9.1. ol, ul and dl lists (simulated)" } }]
+          { hinh: "tin12-bai09/tin12-h09-1.svg", w: 520, h: 300, alt: "Danh sách có thứ tự, không có thứ tự và danh sách mô tả", chu: { vi: "Hình 9.1. Danh sách ol, ul và dl (mô phỏng)", en: "Figure 9.1. ol, ul and dl lists (simulated)" } }]
         ] }
       ],
       giang: [["Ordered when the order matters, like a ranking. Unordered when it does not.", "Có thứ tự khi thứ tự có ý nghĩa, như xếp hạng. Không thứ tự khi không quan trọng."]],
@@ -323,7 +323,7 @@ window.BAI_GIANG = {
               ["align, bgcolor", { vi: "Căn lề, màu nền", en: "Alignment, background colour" }],
               ["style", { vi: "Định dạng CSS: border, width, height, color", en: "CSS formatting: border, width, height, color" }]
             ] } },
-          { hinh: "tin12-bai09/tin12-h09-2.svg", alt: "Gộp ô trong bảng điểm", chu: { vi: "Hình 9.2. Gộp ô bằng rowspan và colspan trong bảng điểm", en: "Figure 9.2. rowspan and colspan in a mark sheet" } }],
+          { hinh: "tin12-bai09/tin12-h09-2.svg", w: 520, h: 290, alt: "Gộp ô trong bảng điểm", chu: { vi: "Hình 9.2. Gộp ô bằng rowspan và colspan trong bảng điểm", en: "Figure 9.2. rowspan and colspan in a mark sheet" } }],
           [{ ma: "<table border=\"1\" cellspacing=\"0\">\n  <caption>Bảng điểm</caption>\n  <tr>\n    <th rowspan=\"2\">Họ và tên</th>\n    <th colspan=\"3\">Điểm thi</th>\n  </tr>\n  <tr><td>Toán</td><td>Vật lí</td><td>Hoá học</td></tr>\n  <tr><td>Nguyễn Văn An</td><td>8.5</td><td>7.0</td><td>9.0</td></tr>\n</table>" },
           { p: { vi: "Hàng 1 chỉ viết 2 ô; hàng 2 chỉ viết 3 ô vì cột đầu đã bị ô Họ và tên chiếm.", en: "Row 1 has only 2 cells; row 2 has only 3 because Name already fills the first column." } }]
         ] }
@@ -372,7 +372,7 @@ window.BAI_GIANG = {
             { vi: "Hàng 2: 5 ô Thứ Hai đến Thứ Sáu.", en: "Row 2: 5 cells, Monday to Friday." },
             { vi: "5 hàng còn lại: mỗi hàng 7 ô, đánh x vào ngày hoạt động.", en: "The other 5 rows: 7 cells each, with x on the active days." }
           ] }],
-          [{ hinh: "tin12-bai09/tin12-h09-3.svg", alt: "Bảng lịch hoạt động câu lạc bộ", chu: { vi: "Hình 9.3. Kết quả Nhiệm vụ 2 (mô phỏng)", en: "Figure 9.3. Task 2 result (simulated)" } }]
+          [{ hinh: "tin12-bai09/tin12-h09-3.svg", w: 520, h: 300, alt: "Bảng lịch hoạt động câu lạc bộ", chu: { vi: "Hình 9.3. Kết quả Nhiệm vụ 2 (mô phỏng)", en: "Figure 9.3. Task 2 result (simulated)" } }]
         ] }
       ],
       giang: [["Row 1 has three cells, row 2 has five, the others have seven.", "Hàng 1 có ba ô, hàng 2 năm ô, các hàng còn lại bảy ô."]],

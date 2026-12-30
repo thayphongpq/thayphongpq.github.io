@@ -241,7 +241,7 @@ window.BAI_GIANG = {
             { vi: "Bộ nhớ USB: trao đổi **hai chiều**, vừa vào vừa ra.", en: "USB storage: **two-way**, both input and output." },
             { vi: "Chuột: thông số là **cách kết nối** và **độ phân giải (dpi)**; khi dùng cần chỉnh **tốc độ**.", en: "Mouse: key specifications are **connection type** and **resolution (dpi)**; when using it, adjust its **speed**." }
           ] }],
-          [{ hinh: "tin11-bai05/tin11-h05-1.svg", alt: "Trang tuỳ chỉnh chuột trên Windows 11", chu: { vi: "Hình 5.1. Start → Settings → Bluetooth & devices → Mouse", en: "Figure 5.1. Start → Settings → Bluetooth & devices → Mouse" } }]
+          [{ hinh: "tin11-bai05/tin11-h05-1.svg", w: 520, h: 330, alt: "Trang tuỳ chỉnh chuột trên Windows 11", chu: { vi: "Hình 5.1. Start → Settings → Bluetooth & devices → Mouse", en: "Figure 5.1. Start → Settings → Bluetooth & devices → Mouse" } }]
         ] }
       ],
       giang: [
@@ -256,7 +256,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Thông số của màn hình", en: "Monitor specifications" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai05/tin11-h05-2.svg", alt: "Màn hình máy tính kèm thông số", chu: { vi: "Hình 5.2. Màn hình máy tính", en: "Figure 5.2. A computer monitor" } }],
+          [{ hinh: "tin11-bai05/tin11-h05-2.svg", w: 520, h: 300, alt: "Màn hình máy tính kèm thông số", chu: { vi: "Hình 5.2. Màn hình máy tính", en: "Figure 5.2. A computer monitor" } }],
           [{ ds: [
             { vi: "**Kích thước**: độ dài đường chéo, tính bằng inch.", en: "**Size**: the length of the diagonal, in inches." },
             { vi: "**Độ phân giải**: số điểm ảnh ngang × dọc (VGA 640 × 480, Full HD 1920 × 1080).", en: "**Resolution**: pixels across × down (VGA 640 × 480, Full HD 1920 × 1080)." },
@@ -278,7 +278,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Các loại máy in và thông số", en: "Types of printers and their specifications" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai05/tin11-h05-3.svg", alt: "Máy in kim, laser, phun, nhiệt", chu: { vi: "Hình 5.3. Một số loại máy in", en: "Figure 5.3. Some types of printers" } }],
+          [{ hinh: "tin11-bai05/tin11-h05-3.svg", w: 520, h: 360, alt: "Máy in kim, laser, phun, nhiệt", chu: { vi: "Hình 5.3. Một số loại máy in", en: "Figure 5.3. Some types of printers" } }],
           [{ bang: {
             dau: [{ vi: "Loại", en: "Type" }, { vi: "Hay dùng để", en: "Often used for" }],
             hang: [
@@ -330,7 +330,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Hoạt động 2: cổng kết nối của máy tính", en: "Activity 2: the computer's ports" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai05/tin11-h05-4.svg", alt: "Các cổng A đến F của máy tính", chu: { vi: "Hình 5.4. Một số cổng kết nối", en: "Figure 5.4. Some computer ports" } }],
+          [{ hinh: "tin11-bai05/tin11-h05-4.svg", w: 520, h: 250, alt: "Các cổng A đến F của máy tính", chu: { vi: "Hình 5.4. Một số cổng kết nối", en: "Figure 5.4. Some computer ports" } }],
           [{ bang: {
             dau: [{ vi: "Cổng", en: "Port" }, { vi: "Đặc điểm", en: "Features" }],
             hang: [
@@ -357,7 +357,7 @@ window.BAI_GIANG = {
             { vi: "**Plug & play**: cắm cáp là dùng được ngay (chuột, bộ nhớ USB). Có thiết bị phải thiết lập **tham số kết nối**.", en: "**Plug and play**: plug in and use at once (mouse, USB storage). Some devices need **connection settings**." },
             { vi: "Máy ảnh qua cáp USB hiện “**USB Mode, Mass Storage**”: thẻ nhớ thành một ổ đĩa ngoài.", en: "A camera on USB shows “**USB Mode, Mass Storage**”: its memory card becomes an external drive." }
           ] }],
-          [{ hinh: "tin11-bai05/tin11-h05-5.svg", alt: "Máy ảnh nối cáp USB, ổ mới trong File Explorer", chu: { vi: "Hình 5.5. Kết nối máy ảnh với máy tính để lấy ảnh", en: "Figure 5.5. Connecting a camera to get photos" } }]
+          [{ hinh: "tin11-bai05/tin11-h05-5.svg", w: 520, h: 260, alt: "Máy ảnh nối cáp USB, ổ mới trong File Explorer", chu: { vi: "Hình 5.5. Kết nối máy ảnh với máy tính để lấy ảnh", en: "Figure 5.5. Connecting a camera to get photos" } }]
         ] },
         { so: [
           { vi: "Cắm cáp USB nối máy ảnh với máy tính.", en: "Plug the USB cable into the camera and the computer." },
@@ -372,7 +372,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Ghép đôi thiết bị bluetooth", en: "Pairing a Bluetooth device" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai05/tin11-h05-6.svg", alt: "Giao diện bluetooth trên Windows 11 và điện thoại", chu: { vi: "Hình 5.6. Ghép đôi bluetooth trên PC và điện thoại", en: "Figure 5.6. Bluetooth pairing on a PC and a phone" } }],
+          [{ hinh: "tin11-bai05/tin11-h05-6.svg", w: 520, h: 330, alt: "Giao diện bluetooth trên Windows 11 và điện thoại", chu: { vi: "Hình 5.6. Ghép đôi bluetooth trên PC và điện thoại", en: "Figure 5.6. Bluetooth pairing on a PC and a phone" } }],
           [{ p: { vi: "Bluetooth: không dây, khoảng cách gần (**dưới 10 m**). Trước khi kết nối lần đầu phải **ghép đôi** (pairing) để trao đổi tham số kết nối.", en: "Bluetooth: wireless, short range (**under 10 m**). Before the first connection, devices must **pair** to exchange connection settings." } },
            { so: [
              { vi: "Bật loa/tai nghe ở chế độ ghép đôi.", en: "Put the speaker or headphones in pairing mode." },

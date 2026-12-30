@@ -250,7 +250,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Hạn chế dư thừa, khắc phục lỗi không nhất quán", en: "Reducing redundancy, avoiding inconsistency" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai11/tin11-h11-1.svg", alt: "Điểm Toán của Phan Thanh Bình sửa ở bảng môn nhưng chưa sửa ở bảng lớp", chu: { vi: "Hình 11.1. Dư thừa dữ liệu dẫn đến lỗi không nhất quán", en: "Figure 11.1. Redundancy leads to inconsistency" } }],
+          [{ hinh: "tin11-bai11/tin11-h11-1.svg", w: 520, h: 300, alt: "Điểm Toán của Phan Thanh Bình sửa ở bảng môn nhưng chưa sửa ở bảng lớp", chu: { vi: "Hình 11.1. Dư thừa dữ liệu dẫn đến lỗi không nhất quán", en: "Figure 11.1. Redundancy leads to inconsistency" } }],
           [{ ds: [
             { vi: "Một dữ liệu được lưu lặp lại nhiều lần gọi là **dư thừa dữ liệu**: tốn chỗ lưu trữ.", en: "Storing the same data more than once is **data redundancy**: it wastes space." },
             { vi: "Nguy hại hơn: sửa ở nơi này, quên sửa ở nơi kia → cùng một dữ liệu có hai giá trị: **lỗi không nhất quán**.", en: "Worse: change it in one place, forget the other → one piece of data has two values: **inconsistency**." },
@@ -279,7 +279,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Lưu trữ độc lập với phần mềm", en: "Storing data independently of software" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai11/tin11-h11-2.svg", alt: "Phần mềm đọc đúng tệp cũ, đọc sai tệp mới", chu: { vi: "Hình 11.2. Phần mềm phụ thuộc vào cách lưu tệp dữ liệu", en: "Figure 11.2. Software that depends on the file format" } }],
+          [{ hinh: "tin11-bai11/tin11-h11-2.svg", w: 520, h: 330, alt: "Phần mềm đọc đúng tệp cũ, đọc sai tệp mới", chu: { vi: "Hình 11.2. Phần mềm phụ thuộc vào cách lưu tệp dữ liệu", en: "Figure 11.2. Software that depends on the file format" } }],
           [{ ds: [
             { vi: "Phần mềm quản lí điểm đọc tệp văn bản, mỗi dòng một học sinh, các giá trị **cách nhau bởi dấu phẩy**.", en: "A mark program reads a text file: one student per line, values **separated by commas**." },
             { vi: "Đổi sang dấu chấm phẩy, viết 7,75, hay thêm một cột → chương trình cũ **đọc sai**, phải viết lại.", en: "Switch to semicolons, write 7,75, or add a column → the old program **reads it wrongly** and must be rewritten." },

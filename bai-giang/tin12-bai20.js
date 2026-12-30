@@ -243,7 +243,7 @@ window.BAI_GIANG = {
               [{ vi: "Quản trị CSDL", en: "Database administrator" }, { vi: "Vận hành hệ quản trị CSDL; tối ưu; sao lưu, phục hồi; phân quyền.", en: "Run the DBMS; tune it; back up and restore; set permissions." }],
               [{ vi: "Quản lí dự án CNTT", en: "IT project manager" }, { vi: "Lập kế hoạch, phân công, giám sát để đúng tiến độ, chi phí, chất lượng.", en: "Plan, assign and track work to stay on time, on budget and on quality." }]
             ] } }],
-          [{ hinh: "tin12-bai20/tin12-h20-1.svg", alt: "Một số nghề trong nhóm nghề quản trị thuộc ngành Công nghệ thông tin", chu: { vi: "Hình 20.1. Một số nghề quản trị CNTT", en: "Figure 20.1. Some IT administration jobs" } },
+          [{ hinh: "tin12-bai20/tin12-h20-1.svg", w: 520, h: 290, alt: "Một số nghề trong nhóm nghề quản trị thuộc ngành Công nghệ thông tin", chu: { vi: "Hình 20.1. Một số nghề quản trị CNTT", en: "Figure 20.1. Some IT administration jobs" } },
           { p: { vi: "Ba nghề in đậm là trọng tâm; hai nghề còn lại là ví dụ mở rộng. Tổ chức nhỏ: một người làm nhiều việc; tổ chức lớn: mỗi việc một nhóm.", en: "The three bold jobs are the core; the other two are extra examples. In small organisations one person does several jobs; in big ones each job has a team." } }]
         ] }
       ],
@@ -279,7 +279,7 @@ window.BAI_GIANG = {
               [{ vi: "Ứng phó", en: "Respond" }, { vi: "Cô lập (ngắt mạng) máy bị nhiễm; thông báo các bên liên quan.", en: "Isolate (disconnect) infected machines; inform the people affected." }],
               [{ vi: "Khôi phục", en: "Recover" }, { vi: "Làm sạch, cài lại; khôi phục từ bản sao lưu; phân tích nguyên nhân.", en: "Clean or reinstall; restore from backups; find the cause." }]
             ] } }],
-          [{ hinh: "tin12-bai20/tin12-h20-2.svg", alt: "Công việc của người quản trị trước, trong và sau một sự cố an ninh mạng", chu: { vi: "Hình 20.2. Trước, trong và sau sự cố", en: "Figure 20.2. Before, during and after an incident" } }]
+          [{ hinh: "tin12-bai20/tin12-h20-2.svg", w: 520, h: 250, alt: "Công việc của người quản trị trước, trong và sau một sự cố an ninh mạng", chu: { vi: "Hình 20.2. Trước, trong và sau sự cố", en: "Figure 20.2. Before, during and after an incident" } }]
         ] }
       ],
       giang: [["A backup kept on the same network can be locked too.", "Bản sao lưu để chung mạng cũng có thể bị mã hoá."]]

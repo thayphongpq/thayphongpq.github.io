@@ -286,7 +286,7 @@ window.BAI_GIANG = {
             { vi: "**Ghép** điểm cuối kì của từng môn vào đúng dòng học sinh để lập bảng điểm chung của lớp (Hình 10.1).", en: "**Combine** each subject's end-of-term marks into the right student rows to make the class report (Figure 10.1)." }
           ] },
            { ghiNho: [{ vi: "Tìm kiếm, sắp xếp hay lọc dữ liệu theo tiêu chí gọi là **truy xuất dữ liệu**.", en: "Searching, sorting or filtering data by criteria is called **retrieving data**." }] }],
-          [{ hinh: "tin11-bai10/tin11-h10-1.svg", alt: "Ghép điểm các môn thành bảng điểm lớp", chu: { vi: "Hình 10.1. Ví dụ truy xuất dữ liệu", en: "Figure 10.1. An example of data retrieval" } }]
+          [{ hinh: "tin11-bai10/tin11-h10-1.svg", w: 520, h: 513, alt: "Ghép điểm các môn thành bảng điểm lớp", chu: { vi: "Hình 10.1. Ví dụ truy xuất dữ liệu", en: "Figure 10.1. An example of data retrieval" } }]
         ] }
       ],
       giang: [["To make the class report, we take each mark from each subject table and put it in the right row.", "Lập bảng điểm lớp: lấy điểm từ bảng từng môn đặt vào đúng dòng."]]
@@ -359,7 +359,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Thực hành: kiểm tra số cuối của mã vạch", en: "Hands-on: checking a barcode's last digit" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai10/tin11-h10-2.svg", alt: "Mã vạch 8 934674 012415", chu: { vi: "Hình 10.2. Mã vạch", en: "Figure 10.2. A barcode" } }],
+          [{ hinh: "tin11-bai10/tin11-h10-2.svg", w: 520, h: 260, alt: "Mã vạch 8 934674 012415", chu: { vi: "Hình 10.2. Mã vạch", en: "Figure 10.2. A barcode" } }],
           [{ ds: [
             { vi: "Mã vạch EAN-13 có 13 chữ số; số cuối là **số kiểm tra** để đầu đọc phát hiện đọc nhầm.", en: "An EAN-13 barcode has 13 digits; the last one is a **check digit** so the reader can catch mistakes." },
             { vi: "Cách tính: nhân 12 chữ số đầu lần lượt với 1, 3, 1, 3…, cộng lại; số kiểm tra = (10 − tổng mod 10) mod 10.", en: "Multiply the first 12 digits by 1, 3, 1, 3…, add them up; check digit = (10 − total mod 10) mod 10." },

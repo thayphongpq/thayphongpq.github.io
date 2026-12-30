@@ -244,7 +244,7 @@ window.BAI_GIANG = {
             { vi: "Thương mại – dịch vụ, nông nghiệp, nghiên cứu khoa học…", en: "Commerce and services, agriculture, scientific research…" }
           ] },
           { ghiNho: [{ vi: "Nhờ **máy tính ngày càng mạnh**, **dữ liệu ngày càng nhiều** và **học máy** phát triển, AI đã có mặt ở hầu hết các lĩnh vực.", en: "Thanks to **more powerful computers**, **more and more data** and advances in **machine learning**, AI is now in almost every field." }] }],
-          [{ hinh: "tin12-bai02/tin12-h02-1.svg", alt: "Một số lĩnh vực ứng dụng AI", chu: { vi: "Một số lĩnh vực ứng dụng AI", en: "Some areas where AI is used" } }]
+          [{ hinh: "tin12-bai02/tin12-h02-1.svg", w: 520, h: 400, alt: "Một số lĩnh vực ứng dụng AI", chu: { vi: "Một số lĩnh vực ứng dụng AI", en: "Some areas where AI is used" } }]
         ] }
       ],
       giang: [["Three things made AI grow fast: computing power, data and machine learning.", "Ba yếu tố giúp AI phát triển nhanh: sức mạnh tính toán, dữ liệu và học máy."]],
@@ -321,7 +321,7 @@ window.BAI_GIANG = {
             { vi: "Chatbot: ChatGPT, Gemini, Copilot; chatbot chăm sóc khách hàng của ngân hàng, cửa hàng.", en: "Chatbots: ChatGPT, Gemini, Copilot; customer-care chatbots of banks and shops." }
           ] }],
           [{ p: { vi: "**Hoạt động 2.** Bên cạnh lợi ích, sự phát triển của AI có thể gây ra những nguy cơ gì cho con người và xã hội?", en: "**Activity 2.** Besides the benefits, what risks can AI bring to people and society?" } },
-          { hinh: "tin12-bai02/tin12-h02-2.svg", alt: "Lợi ích và nguy cơ của AI", chu: { vi: "Lợi ích và nguy cơ của AI", en: "Benefits and risks of AI" } }]
+          { hinh: "tin12-bai02/tin12-h02-2.svg", w: 520, h: 330, alt: "Lợi ích và nguy cơ của AI", chu: { vi: "Lợi ích và nguy cơ của AI", en: "Benefits and risks of AI" } }]
         ] }
       ],
       giang: [["Every group writes as many risks as possible in three minutes.", "Mỗi nhóm viết càng nhiều nguy cơ càng tốt trong ba phút."]],

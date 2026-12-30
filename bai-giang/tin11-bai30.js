@@ -249,7 +249,7 @@ window.BAI_GIANG = {
             { vi: "**Căn chỉnh thời gian:** thời lượng, thời điểm xuất hiện trên các lớp hình, âm thanh, chữ khớp kịch bản.", en: "**Timing:** durations and start times on the video, audio and text tracks match the script." },
             { vi: "**Tạo phụ đề:** truyền tải thông tin tốt hơn.", en: "**Subtitles:** get information across better." }
           ] },
-          { hinh: "tin11-bai30/tin11-h30-1.svg", alt: "Bảng lệnh chỉnh sửa ảnh", chu: { vi: "Hình 30.1. Bảng lệnh chỉnh sửa ảnh (giản lược)", en: "Figure 30.1. Image commands (simplified)" } }]
+          { hinh: "tin11-bai30/tin11-h30-1.svg", w: 520, h: 470, alt: "Bảng lệnh chỉnh sửa ảnh", chu: { vi: "Hình 30.1. Bảng lệnh chỉnh sửa ảnh (giản lược)", en: "Figure 30.1. Image commands (simplified)" } }]
         ] }
       ],
       giang: [["Five tools: image, sound, transition, timing, subtitles.", "Năm công cụ: hình, âm thanh, chuyển cảnh, thời gian, phụ đề."]],
@@ -293,7 +293,7 @@ window.BAI_GIANG = {
       khoi: [
         { p: { vi: "Tại giây thứ 10, video clip số 1 hiện ra; từ giây 12 đến 18, dòng chữ “Video clip này được thực hiện tại Nha Trang, ngày 20/6/2021” hiện ra. Cần công cụ nào? (1) âm thanh; (2) phụ đề; (3) căn chỉnh thời gian.", en: "At second 10, video clip 1 appears; from second 12 to 18, the caption This clip was filmed in Nha Trang on 20/6/2021 appears. Which tools? (1) sound; (2) subtitles; (3) timing." } },
         { hoi: { cau: { vi: "Chọn đáp án đúng.", en: "Choose the right answer." }, chon: [{ vi: "A. Cả ba", en: "A. All three" }, { vi: "B. (1) và (2)", en: "B. (1) and (2)" }, { vi: "C. (2) và (3)", en: "C. (2) and (3)" }, { vi: "D. (1) và (3)", en: "D. (1) and (3)" }], dung: 2, giai: { vi: "Căn thời gian để clip hiện đúng giây 10 và chữ từ 12 đến 18; phụ đề để có dòng chữ; không nhắc âm thanh.", en: "Timing puts the clip at second 10 and the text from 12 to 18; subtitles make the text; sound is not mentioned." } } },
-        { hinh: "tin11-bai30/tin11-h30-6.svg", alt: "Hộp thoại tạo phụ đề", chu: { vi: "Hình 30.6. Hộp thoại phụ đề (giản lược)", en: "Figure 30.6. The subtitle dialog (simplified)" } }
+        { hinh: "tin11-bai30/tin11-h30-6.svg", w: 520, h: 560, alt: "Hộp thoại tạo phụ đề", chu: { vi: "Hình 30.6. Hộp thoại phụ đề (giản lược)", en: "Figure 30.6. The subtitle dialog (simplified)" } }
       ],
       giang: [["Read the requirement word by word: what is asked, and what is not?", "Đọc kĩ yêu cầu: hỏi gì, không hỏi gì?"]]
     },
@@ -321,9 +321,9 @@ window.BAI_GIANG = {
             { vi: "**Nhạc nhỏ dần:** Storyboard → **Timeline**; nháy phải nhạc → **Fade Out** → From the end of the clip, Duration 2 → OK.", en: "**Fade out the music:** Storyboard → **Timeline**; right-click the music → **Fade Out** → From the end of the clip, Duration 2 → OK." },
             { vi: "**Chuyển cảnh:** Storyboard, nháy nút X giữa hai cảnh, chọn hiệu ứng (ví dụ Cross Fade), xem trước.", en: "**Transition:** Storyboard, click the X between two scenes, choose an effect (e.g. Cross Fade), preview." }
           ] }],
-          [{ hinh: "tin11-bai30/tin11-h30-2.svg", alt: "Bảng lệnh chỉnh sửa âm thanh", chu: { vi: "Hình 30.2. Lệnh âm thanh và chế độ Timeline", en: "Figure 30.2. Audio commands and Timeline view" } },
-          { hinh: "tin11-bai30/tin11-h30-3.svg", alt: "Hộp thoại Fade Out", chu: { vi: "Hình 30.3. Hộp thoại Fade Out", en: "Figure 30.3. The Fade Out dialog" } },
-          { hinh: "tin11-bai30/tin11-h30-4.svg", alt: "Danh sách hiệu ứng chuyển cảnh", chu: { vi: "Hình 30.4. Hiệu ứng chuyển cảnh", en: "Figure 30.4. Transitions" } }]
+          [{ hinh: "tin11-bai30/tin11-h30-2.svg", w: 520, h: 380, alt: "Bảng lệnh chỉnh sửa âm thanh", chu: { vi: "Hình 30.2. Lệnh âm thanh và chế độ Timeline", en: "Figure 30.2. Audio commands and Timeline view" } },
+          { hinh: "tin11-bai30/tin11-h30-3.svg", w: 520, h: 410, alt: "Hộp thoại Fade Out", chu: { vi: "Hình 30.3. Hộp thoại Fade Out", en: "Figure 30.3. The Fade Out dialog" } },
+          { hinh: "tin11-bai30/tin11-h30-4.svg", w: 520, h: 400, alt: "Danh sách hiệu ứng chuyển cảnh", chu: { vi: "Hình 30.4. Hiệu ứng chuyển cảnh", en: "Figure 30.4. Transitions" } }]
         ] }
       ],
       giang: [["Cross Fade: the current clip fades into the next one.", "Cross Fade: cảnh hiện tại mờ dần sang cảnh tiếp theo."]],
@@ -357,8 +357,8 @@ window.BAI_GIANG = {
             { vi: "Lỗi: gõ xong không Add.", en: "Mistake: typing without Add." },
             { vi: "Lỗi: tạo xong không Apply nên phụ đề không được lưu.", en: "Mistake: no Apply, so the subtitles are not saved." }
           ] }],
-          [{ hinh: "tin11-bai30/tin11-h30-5.svg", alt: "Thanh công cụ Sequence", chu: { vi: "Hình 30.5. Thanh công cụ Sequence", en: "Figure 30.5. The Sequence toolbar" } },
-          { hinh: "tin11-bai30/tin11-h30-6.svg", alt: "Hộp thoại phụ đề", chu: { vi: "Hình 30.6. Hộp thoại Subtitles", en: "Figure 30.6. The Subtitles dialog" } },
+          [{ hinh: "tin11-bai30/tin11-h30-5.svg", w: 520, h: 250, alt: "Thanh công cụ Sequence", chu: { vi: "Hình 30.5. Thanh công cụ Sequence", en: "Figure 30.5. The Sequence toolbar" } },
+          { hinh: "tin11-bai30/tin11-h30-6.svg", w: 520, h: 560, alt: "Hộp thoại phụ đề", chu: { vi: "Hình 30.6. Hộp thoại Subtitles", en: "Figure 30.6. The Subtitles dialog" } },
           { p: { vi: "Bản 18.65 gọi là Add Subtitle, Show/Hide; tìm nút có chức năng tương ứng nếu chữ khác SGK.", en: "Version 18.65 says Add Subtitle and Show/Hide; look for the matching buttons if the labels differ." } }]
         ] }
       ],
@@ -382,7 +382,7 @@ window.BAI_GIANG = {
             { vi: "Thay nhạc nền bằng bài hát em thích (được phép dùng), chỉnh âm lượng, độ dài khớp phim.", en: "Replace the music with a song you like (that you may use); adjust volume and length to fit the film." },
             { vi: "Ở Timeline: đưa chuột tới cuối cảnh (mũi tên hai chiều), kéo trái để giảm, phải để tăng; xem ô Duration.", en: "In Timeline: point at the end of a scene (double arrow), drag left to shorten, right to lengthen; watch the Duration box." }
           ] },
-          { hinh: "tin11-bai30/tin11-h30-7.svg", alt: "Thời lượng phân cảnh đang thay đổi", chu: { vi: "Hình 30.7. Kéo để đổi thời lượng", en: "Figure 30.7. Dragging to change duration" } }]
+          { hinh: "tin11-bai30/tin11-h30-7.svg", w: 520, h: 230, alt: "Thời lượng phân cảnh đang thay đổi", chu: { vi: "Hình 30.7. Kéo để đổi thời lượng", en: "Figure 30.7. Dragging to change duration" } }]
         ] }
       ],
       giang: [["Two ways to set a duration: type it in Storyboard, or drag it in Timeline.", "Hai cách đặt thời lượng: gõ ở Storyboard, hoặc kéo ở Timeline."]],

@@ -265,7 +265,7 @@ window.BAI_GIANG = {
       tieu: { vi: "Ví dụ: Acrobat Reader và Acrobat Pro", en: "Example: Acrobat Reader and Acrobat Pro" },
       khoi: [
         { cot: [
-          [{ hinh: "tin11-bai03/tin11-h03-1.svg", alt: "Acrobat Reader và Acrobat Pro", chu: { vi: "Hình 3.1. Bản miễn phí và bản thương mại", en: "Figure 3.1. A free version and a commercial version" } }],
+          [{ hinh: "tin11-bai03/tin11-h03-1.svg", w: 520, h: 380, alt: "Acrobat Reader và Acrobat Pro", chu: { vi: "Hình 3.1. Bản miễn phí và bản thương mại", en: "Figure 3.1. A free version and a commercial version" } }],
           [{ ds: [
             { vi: "**Acrobat Reader**: miễn phí, dạng mã máy; đọc, ghi chú, in tệp PDF.", en: "**Acrobat Reader**: free, machine code; read, comment on and print PDF files." },
             { vi: "**Acrobat Pro**: phải mua; soạn thảo, quét thành PDF, kí, chuyển định dạng.", en: "**Acrobat Pro**: you buy it; edit, scan to PDF, sign, convert formats." },
@@ -386,7 +386,7 @@ window.BAI_GIANG = {
             { vi: "Ưu điểm: dùng ở bất cứ đâu, bất cứ khi nào, máy nào có Internet; rẻ hoặc miễn phí.", en: "Advantages: anywhere, any time, on any computer with Internet; cheap or free." },
             { vi: "Google Docs, Sheets, Slides thay được Word, Excel, PowerPoint; văn bản tự lưu trên đám mây.", en: "Google Docs, Sheets and Slides can replace Word, Excel and PowerPoint; files save automatically to the cloud." }
           ] }],
-          [{ hinh: "tin11-bai03/tin11-h03-2.svg", alt: "Trang Google Docs", chu: { vi: "Hình 3.2. Truy cập Google Docs", en: "Figure 3.2. Opening Google Docs" } }]
+          [{ hinh: "tin11-bai03/tin11-h03-2.svg", w: 520, h: 392, alt: "Trang Google Docs", chu: { vi: "Hình 3.2. Truy cập Google Docs", en: "Figure 3.2. Opening Google Docs" } }]
         ] }
       ],
       giang: [
