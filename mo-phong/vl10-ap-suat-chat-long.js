@@ -78,7 +78,7 @@
     soLieu(s);
   }
   function soLieu(s) {
-    const ds = [["p = pₐ + ρgh", f(s.p, 0) + " Pa"], ["ρgh", f(s.L[2] * G * s.h / 100, 0) + " Pa"], [MP.t("Trọng lượng P", "Weight W"), f(s.P, 2) + " N"],
+    const ds = [["p = pₐ + ρgh", f(s.p, 0).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + " Pa"], ["ρgh", f(s.L[2] * G * s.h / 100, 0) + " Pa"], [MP.t("Trọng lượng P", "Weight W"), f(s.P, 2) + " N"],
       [MP.t("Số chỉ lực kế F", "Spring balance F"), f(s.F, 2) + " N"], ["F_A = P − F", f(Math.min(s.FA, s.P), 2) + " N"], [MP.t("V chìm", "V submerged"), f(s.Vch, 1) + " cm³"]];
     const el = $("so-lieu"); el.textContent = "";
     ds.forEach(function (q) { const d = document.createElement("div"), sm = document.createElement("small"), b = document.createElement("b"); sm.textContent = q[0]; b.textContent = q[1]; d.appendChild(sm); d.appendChild(b); el.appendChild(d); });
@@ -101,7 +101,7 @@
     const b = $("bang"); b.textContent = "";
     du.forEach(function (z, i) {
       const tr = document.createElement("tr");
-      [String(i + 1), z.loai === "p" ? "p" : "F_A", MP.t(z.L[0], z.L[1]), f(z.x, 1) + (z.loai === "p" ? " cm" : " cm³"), z.loai === "p" ? f(z.do, 0) + " Pa" : f(z.do, 2) + " N", z.loai === "p" ? f(z.lt, 0) + " Pa" : f(z.lt, 2) + " N"]
+      [String(i + 1), z.loai === "p" ? "p" : "F_A", MP.t(z.L[0], z.L[1]), f(z.x, 1) + (z.loai === "p" ? " cm" : " cm³"), z.loai === "p" ? f(z.do, 0).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + " Pa" : f(z.do, 2) + " N", z.loai === "p" ? f(z.lt, 0).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + " Pa" : f(z.lt, 2) + " N"]
         .forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
       b.appendChild(tr);
     });

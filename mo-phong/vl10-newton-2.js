@@ -17,7 +17,7 @@
     // máng đệm khí đặt trên bàn
     c.fillStyle = "#4c5865"; c.fillRect(X0 - 70, YM + 14, 8, banY - YM - 14); c.fillRect(rx - 40, YM + 14, 8, banY - YM - 14);
     MP.kimLoai(c, X0 - 80, YM, rx - X0 + 64, 14, true);
-    c.fillStyle = "#6c7884"; for (let i = 0; i < 46; i++) c.fillRect(X0 - 72 + i * 10.2, YM + 3, 2.5, 2.5);
+    c.fillStyle = "#6c7884"; for (let i = 0; i < 41; i++) c.fillRect(X0 - 72 + i * 10.2, YM + 3, 2.5, 2.5);
     c.fillStyle = "#2f3d4b"; c.fillRect(X0 - 86, YM - 6, 7, 22);
     // thước gắn dọc máng, vạch 0 tại mũi xe lúc thả
     c.fillStyle = "#f4f0e2"; c.fillRect(X0 - 4, YM + 15, 0.82 * PX + 8, 11); c.fillStyle = "#17283b"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
