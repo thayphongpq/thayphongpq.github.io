@@ -48,7 +48,7 @@
     const b = $("bang"); b.textContent = "";
     du.forEach(function (z, i) {
       const tr = document.createElement("tr"), T = 1000 / z.tan;
-      [String(i + 1), z.ten, f(z.td, 1), f(T / z.td, 2), f(T, 3), f(z.tan, 0)].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
+      [String(i + 1), MP.motNgu(z.ten), f(z.td, 1), f(T / z.td, 2), f(T, 3), f(z.tan, 0)].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
       b.appendChild(tr);
     });
   }

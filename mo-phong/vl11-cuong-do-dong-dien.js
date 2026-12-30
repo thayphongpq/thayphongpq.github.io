@@ -84,7 +84,7 @@
     const b = $("bang"); b.textContent = "";
     du.forEach(function (z, i) {
       const tr = document.createElement("tr");
-      [String(i + 1), z.ten, f(z.I, 1), f(z.S, 1), f(z.v, 3)].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
+      [String(i + 1), MP.motNgu(z.ten), f(z.I, 1), f(z.S, 1), f(z.v, 3)].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
       b.appendChild(tr);
     });
   }

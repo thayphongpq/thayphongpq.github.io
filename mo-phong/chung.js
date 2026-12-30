@@ -25,22 +25,25 @@
   /* Hộp chọn: phương án viết "Tiếng Việt · English". Chế độ một thứ tiếng chỉ hiện một nửa (qua thuộc tính label,
      nên option.text của các mô phỏng vẫn giữ nguyên cả hai thứ tiếng). */
   function ngoacSo(s) { const m = s.match(/\s*(\([^()]*\d[^()]*\))\s*$/); return m ? m[1] : ""; }
+  function motNgu(t) { // "Tiếng Việt · English" -> một thứ tiếng theo chế độ; trả về null nếu giữ nguyên
+    const i = t.indexOf(" · "), truoc = i < 0 ? "" : t.slice(0, i);
+    if (i < 0 || ngu === "song" || (truoc.split("(").length !== truoc.split(")").length)) return null;
+    let vi = truoc, en = t.slice(i + 3);
+    if (ngu === "en") {
+      en = en.replace(/(\d),(\d)/g, "$1.$2");
+      const dau = vi.match(/^([^:()]{1,10}):\s/);
+      if (dau && en.indexOf(":") < 0) en = dau[1].replace(/^Pin\b/, "Cell") + ": " + en;
+      if (en.indexOf("(") < 0) { const g = ngoacSo(vi); if (g) en += " " + g.replace(/(\d),(\d)/g, "$1.$2"); }
+      return en.charAt(0).toUpperCase() + en.slice(1);
+    }
+    if (vi.indexOf("(") < 0) { const g = ngoacSo(en); if (g) vi += " " + g.replace(/(\d)\.(\d)/g, "$1,$2"); }
+    return vi;
+  }
+  MP.motNgu = function (t) { const r = motNgu(String(t)); return r === null ? String(t) : r; };
   function dichLuaChon() {
     document.querySelectorAll("select option").forEach(function (o) {
-      const t = o.textContent, i = t.indexOf(" · ");
-      const truoc = i < 0 ? "" : t.slice(0, i);
-      if (i < 0 || ngu === "song" || (truoc.split("(").length !== truoc.split(")").length)) { o.removeAttribute("label"); return; }
-      let vi = truoc, en = t.slice(i + 3);
-      if (ngu === "en") {
-        en = en.replace(/(\d),(\d)/g, "$1.$2");
-        const dau = vi.match(/^([^:()]{1,10}):\s/);
-        if (dau && en.indexOf(":") < 0) en = dau[1].replace(/^Pin\b/, "Cell") + ": " + en;
-        if (en.indexOf("(") < 0) { const g = ngoacSo(vi); if (g) en += " " + g.replace(/(\d),(\d)/g, "$1.$2"); }
-        o.label = en.charAt(0).toUpperCase() + en.slice(1);
-      } else {
-        if (vi.indexOf("(") < 0) { const g = ngoacSo(en); if (g) vi += " " + g.replace(/(\d)\.(\d)/g, "$1,$2"); }
-        o.label = vi;
-      }
+      const r = motNgu(o.textContent);
+      if (r === null) o.removeAttribute("label"); else o.label = r;
     });
   }
   MP.dichLuaChon = dichLuaChon;
