@@ -19,8 +19,31 @@
     document.body.classList.add("ng-" + ngu);
     document.documentElement.lang = ngu === "en" ? "en" : "vi";
     document.querySelectorAll(".ngu button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.ngu === ngu)); });
+    dichLuaChon();
     nghe.forEach(function (f) { f(ngu); });
   }
+  /* Hộp chọn: phương án viết "Tiếng Việt · English". Chế độ một thứ tiếng chỉ hiện một nửa (qua thuộc tính label,
+     nên option.text của các mô phỏng vẫn giữ nguyên cả hai thứ tiếng). */
+  function ngoacSo(s) { const m = s.match(/\s*(\([^()]*\d[^()]*\))\s*$/); return m ? m[1] : ""; }
+  function dichLuaChon() {
+    document.querySelectorAll("select option").forEach(function (o) {
+      const t = o.textContent, i = t.indexOf(" · ");
+      const truoc = i < 0 ? "" : t.slice(0, i);
+      if (i < 0 || ngu === "song" || (truoc.split("(").length !== truoc.split(")").length)) { o.removeAttribute("label"); return; }
+      let vi = truoc, en = t.slice(i + 3);
+      if (ngu === "en") {
+        en = en.replace(/(\d),(\d)/g, "$1.$2");
+        const dau = vi.match(/^([^:()]{1,10}):\s/);
+        if (dau && en.indexOf(":") < 0) en = dau[1].replace(/^Pin\b/, "Cell") + ": " + en;
+        if (en.indexOf("(") < 0) { const g = ngoacSo(vi); if (g) en += " " + g.replace(/(\d),(\d)/g, "$1.$2"); }
+        o.label = en.charAt(0).toUpperCase() + en.slice(1);
+      } else {
+        if (vi.indexOf("(") < 0) { const g = ngoacSo(en); if (g) vi += " " + g.replace(/(\d)\.(\d)/g, "$1,$2"); }
+        o.label = vi;
+      }
+    });
+  }
+  MP.dichLuaChon = dichLuaChon;
   MP.datNgu = function (v) { ngu = v; luu(v); apDung(); };
   /* Chữ hai thứ tiếng cho canvas: "Thời gian" / "Time" tuỳ chế độ */
   MP.t = function (vi, en) { return ngu === "vi" ? vi : ngu === "en" ? en : vi + " / " + en; };
