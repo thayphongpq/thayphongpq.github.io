@@ -362,6 +362,8 @@ pre.ma[data-lang]::before { content: attr(data-lang); position: absolute; top: 6
 .bang-kq th, .bang-kq td { padding: 9px 12px; border-bottom: 1px solid var(--vien); text-align: left; vertical-align: top; }
 .bang-kq th { font-size: 13px; color: var(--mo); font-weight: 600; }
 .bang-kq__diem { font-weight: 800; font-size: 17px; color: var(--tin); white-space: nowrap; }
+.bang-kq__diem--thap { color: #b3261e; }
+.bang-kq__diem--vua { color: #a55a00; }
 .diem-cao { display: block; margin-top: 2px; font-size: 13px; font-weight: 600; color: var(--tin); }
 
 /* Chạy Python */

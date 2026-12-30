@@ -383,9 +383,11 @@
         : "<p>Tốt lắm! Lần gần nhất em làm đề nào cũng đạt từ 7 điểm. Em thử thêm đề mới hoặc đề từ vựng tiếng Anh nhé.</p>") +
       (dsNhom.length ? '<div class="bang-cuon"><table class="bang-kq"><thead><tr><th>Môn · Lớp</th><th>Số đề đã làm</th><th>Điểm TB (lần gần nhất)</th><th>Tiến bộ so với lần đầu</th></tr></thead><tbody>' +
         dsNhom.map(function (n) { const tb = n.tong / n.so, tien = n.tien / n.so;
-          return "<tr><td>" + esc(n.ten) + "</td><td>" + n.so + '</td><td class="bang-kq__diem">' + soDiem(tb) + "</td><td>" + (tien > 0.05 ? "▲ +" + soDiem(tien) : tien < -0.05 ? "▼ " + soDiem(tien) : "–") + "</td></tr>"; }).join("") +
+          return "<tr><td>" + esc(n.ten) + "</td><td>" + n.so + '</td><td class="bang-kq__diem' + mucDiem(tb) + '">' + soDiem(tb) + "</td><td>" + (tien > 0.05 ? "▲ +" + soDiem(tien) : tien < -0.05 ? "▼ " + soDiem(tien) : "–") + "</td></tr>"; }).join("") +
         "</tbody></table></div>" : ""));
   }
+  // màu điểm: dưới 5 đỏ, 5 đến dưới 8 vàng cam, từ 8 xanh
+  function mucDiem(d) { return d < 5 ? " bang-kq__diem--thap" : d < 8 ? " bang-kq__diem--vua" : ""; }
   function trangKetQua() {
     document.title = "Kết quả của em - " + THONG_TIN.tenTrang;
     const ds = docLichSu();
@@ -405,7 +407,7 @@
           const ngay = new Date(x.luc);
           return "<tr><td>" + esc(ngay.toLocaleDateString("vi-VN")) + '<span class="phu"> ' + esc(ngay.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" })) + "</span></td>" +
             "<td>" + (d ? '<a href="#/lam-bai/' + esc(d.slug) + '">' + esc(x.ten) + "</a>" : esc(x.ten)) + '<span class="phu"> · ' + esc(x.mon + " · " + x.lop) + "</span></td>" +
-            '<td class="bang-kq__diem">' + soDiem(Number(x.diem) || 0) + "</td><td>" + esc(Math.floor((x.giay || 0) / 60) + " phút " + ((x.giay || 0) % 60) + " giây") + "</td></tr>";
+            '<td class="bang-kq__diem' + mucDiem(Number(x.diem) || 0) + '">' + soDiem(Number(x.diem) || 0) + "</td><td>" + esc(Math.floor((x.giay || 0) / 60) + " phút " + ((x.giay || 0) % 60) + " giây") + "</td></tr>";
         }).join("") + "</tbody></table></div>") +
       '<button type="button" class="nut nut--phu" data-xoa-ls="1">Xóa lịch sử trên máy này</button>';
   }
