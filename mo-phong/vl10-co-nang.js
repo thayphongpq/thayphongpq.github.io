@@ -7,7 +7,7 @@
   const L = function () { return +$("L").value; }, th0 = function () { return +$("th0").value * Math.PI / 180; }, m = function () { return +$("m").value; };
   function ve() {
     const c = ctx, O = [210, 36], k = 240 / 1.5, R = L() * k, x = O[0] + R * Math.sin(th), y = O[1] + R * Math.cos(th);
-    MP.nen(c, 640, 360, 344);
+    MP.nen(c, 640, 360);
     // giá thí nghiệm: đế, trụ thép, tay ngang có khớp treo
     c.fillStyle = "#3b4654"; c.beginPath(); c.roundRect(58, 334, 96, 10, 3); c.fill();
     MP.kimLoai(c, 100, 22, 9, 314, false);
@@ -17,9 +17,9 @@
     // vị trí thấp nhất (mốc thế năng) và độ cao h
     const yThap = O[1] + R, h = L() * (1 - Math.cos(th));
     c.strokeStyle = "#9aa7b4"; c.setLineDash([5, 5]); c.beginPath(); c.moveTo(O[0], O[1]); c.lineTo(O[0], yThap + 20); c.stroke();
-    c.beginPath(); c.moveTo(60, yThap); c.lineTo(400, yThap); c.stroke(); c.setLineDash([]);
+    c.beginPath(); c.moveTo(112, yThap); c.lineTo(400, yThap); c.stroke(); c.setLineDash([]);
     c.fillStyle = "#5b6877"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText(MP.t("Mốc thế năng", "Zero of PE"), 62, yThap + 16);
+    c.fillText(MP.t("Mốc thế năng", "Zero of PE"), 116, yThap + 16);
     // quỹ đạo
     c.strokeStyle = "rgba(42,93,143,.25)"; c.beginPath(); c.arc(O[0], O[1], R, Math.PI / 2 - th0(), Math.PI / 2 + th0()); c.stroke();
     if (h > 0.005) {
