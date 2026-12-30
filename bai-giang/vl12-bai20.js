@@ -1,6 +1,6 @@
 /* Bài giảng song ngữ – Vật lí 12 – Chương III. Từ trường – Bài 20. Bài tập về từ trường
    NGUỒN ĐÃ ĐỐI CHIẾU
-   - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 25–26; yêu cầu cần đạt,
+   - Phụ lục I (kế hoạch dạy học của tổ) và Phụ lục III (kế hoạch giáo dục của giáo viên): 2 tiết, tuần 25–26 (KHBD tổ 125 phút, thầy chọn dạy 3 tiết); yêu cầu cần đạt,
      năng lực số 1.3.NC1b, 5.2.NC1b, 3.1.NC1b; mục tiêu tích hợp AI; khung 3439 NLc, NLb.
    - PowerPoint bộ KGV: "VL12_KNTT_C3. Bai 20_bai_tap_vt_truong.pptx" (khởi động vẽ sơ đồ tư duy; "Một số lưu ý khi giải bài tập"
      – định tính, định lượng, thí nghiệm và đồ thị; 30 câu trắc nghiệm luyện tập; câu đúng/sai về máy phát điện; 4 câu Vận dụng SGK
@@ -965,7 +965,7 @@ window.BAI_GIANG = {
      "máy tính cầm tay"
     ]
    ],
-   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài tập 2 tiết (Phụ lục III: tuần 25, 26; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, hệ thống kiến thức, lưu ý giải bài tập, Dạng 1 (chiều dòng điện cảm ứng), Dạng 2 (lực từ) – slide 4–10 (slide 4 là bảng từ vựng). Tiết 2: Dạng 3 (từ thông, suất điện động), Dạng 4 (máy phát, máy biến áp, sóng điện từ), bài tập thí nghiệm, hoạt động năng lực số/AI, luyện tập, vận dụng, củng cố, tổng kết – slide 11–21 (slide 14 thí nghiệm và slide 20 ghép thẻ là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (lưu ý giải bài tập, 30 câu trắc nghiệm, Vận dụng) và PPTVL 12 (sơ đồ ôn tập, 3 phiếu học tập, trò chơi “Ong non”, tìm tòi mở rộng)."
+   "meo": "Phương pháp, kĩ thuật dạy học (KHBD): nêu và giải quyết vấn đề, trực quan · Kĩ thuật: đặt câu hỏi. — Bài tập 3 tiết theo KHBD của tổ (các hoạt động cộng lại khoảng 125 phút; Phụ lục III ghi 2 tiết, tuần 25, 26; thầy chọn giữ 3 tiết ngày 30/12/2026; dạy tại lớp học; thiết bị: ti vi, máy tính). Tiết 1: khởi động, hệ thống kiến thức, lưu ý giải bài tập, Dạng 1 (chiều dòng điện cảm ứng), Dạng 2 (lực từ) – slide 4–10 (slide 4 là bảng từ vựng). Tiết 2: Dạng 3 (từ thông, suất điện động), bài tập thí nghiệm, hoạt động năng lực số/AI, luyện tập – slide 11–17 (slide 14 thí nghiệm là phần thêm). Tiết 3: vận dụng, củng cố, ôn tập, tổng kết – slide 18–21 (slide 20 ghép thẻ là phần thêm). Bài soạn gộp hai bộ PowerPoint: KGV (lưu ý giải bài tập, 30 câu trắc nghiệm, Vận dụng) và PPTVL 12 (sơ đồ ôn tập, 3 phiếu học tập, trò chơi “Ong non”, tìm tòi mở rộng)."
   },
   {
    "phut": 2,
