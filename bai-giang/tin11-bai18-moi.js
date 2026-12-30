@@ -248,7 +248,7 @@ window.BAI_GIANG = {
     "ngonNgu": [
      {
       "vi": "Dùng because, references, belongs to để giải thích thiết kế.",
-      "en": "Uses because, references and belongs to to explain a design."
+      "en": "Uses “because”, “references” and “belongs to” to explain a design."
      },
      {
       "vi": "Dùng đúng redundancy, primary key, foreign key, unique.",

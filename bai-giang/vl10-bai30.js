@@ -471,7 +471,7 @@ window.BAI_GIANG = {
      "en": "The aim; v = d/t, p = mv, system p = m₁v₁ + m₂v₂; the 11 items and the setup diagram; the MODE, A, B, A↔B, T and RESET buttons. The 4-question worksheet (closed system, what to measure, two cases, how to measure); plan 1 (carts stick) and plan 2 (spring, p before = 0), 5 steps each; safety with power, the pump and scissors; honest data."
     },
     "sanPham": {
-     "vi": "Đáp án câu hỏi nhanh (0,5 m/s; chế độ đo thời gian chắn cổng A, B); học sinh kể tên, nêu công dụng dụng cụ. Phiếu học tập hoàn chỉnh; phương án nhóm chọn; băng đệm khí đã lắp, chỉnh nằm ngang; bảng phân công 4 vai trò.",
+     "vi": "Đáp án câu hỏi nhanh (0,5 m/s; chế độ đo thời gian chắn cổng A, B); học sinh kể tên, nêu công dụng của dụng cụ. Phiếu học tập hoàn chỉnh; phương án nhóm chọn; băng đệm khí đã lắp, chỉnh nằm ngang; bảng phân công 4 vai trò.",
      "en": "Quick-question answers (0.5 m/s; the blocking-time mode A, B); students name the equipment and its use. The completed worksheet; each group's chosen plan; an assembled, level air track; 4 roles assigned."
     },
     "toChuc": {

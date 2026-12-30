@@ -474,7 +474,7 @@ window.BAI_GIANG = {
     ],
     "tiet": 2,
     "mucTieu": {
-     "vi": "Phát biểu biểu mẫu, thuộc tính và các phần tử song ngữ; đọc mã mẫu.",
+     "vi": "Phát biểu khái niệm biểu mẫu, thuộc tính và các phần tử song ngữ; đọc mã mẫu.",
      "en": "State forms, attributes and elements in both languages; read sample code."
     },
     "noiDung": {

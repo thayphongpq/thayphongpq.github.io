@@ -491,7 +491,7 @@ window.BAI_GIANG = {
     "tiet": 2,
     "mucTieu": {
      "vi": "Phát biểu các lệnh insert, remove, clear, in song ngữ; đọc mã mẫu.",
-     "en": "State insert, remove, clear and in in both languages; read sample code."
+     "en": "State insert, remove, clear and “in” in both languages; read sample code."
     },
     "noiDung": {
      "vi": "A.insert(k, x); A.remove(x); A.clear(); x in A; for x in A.",

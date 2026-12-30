@@ -1367,7 +1367,7 @@ window.BAI_GIANG = {
      "chất điện môi"
     ]
    ],
-   "meo": "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 21 – Capacitor): 3 từ đầu và câu ví dụ lấy đúng của Bộ (trong tài liệu, câu ví dụ nằm lẫn ở cột Meaning – đã đặt lại đúng cột). Bảng của Bộ chỉ có 3 từ nên thêm 4 từ đánh dấu (*): farad, plate, in series, in parallel (câu tự soạn theo SGK). Phát phiếu từ vựng đầu bài, học sinh đọc thầm, GV đọc mẫu từ khó: capacitor /kəˈpæsɪtə/ – capacitance /kəˈpæsɪtəns/ (trọng âm âm 2), dielectric /ˌdaɪɪˈlektrɪk/. Cuối bài kiểm tra bằng trò ghép thẻ (slide 25)."
+   "meo": "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 21 – Capacitor): 3 từ đầu và câu ví dụ lấy đúng của Bộ (trong tài liệu, câu ví dụ nằm lẫn ở cột Meaning – đã đặt lại đúng cột). Bảng của Bộ chỉ có 3 từ nên thêm 4 từ đánh dấu (*): farad, plate, in series, in parallel (câu tự soạn theo SGK). Phát phiếu từ vựng đầu bài, học sinh đọc thầm, GV đọc mẫu từ khó: capacitor /kəˈpæsɪtə/ – capacitance /kəˈpæsɪtəns/ (trọng âm ở âm tiết 2), dielectric /ˌdaɪɪˈlektrɪk/. Cuối bài kiểm tra bằng trò ghép thẻ (slide 25)."
   },
   {
    "phut": 4,

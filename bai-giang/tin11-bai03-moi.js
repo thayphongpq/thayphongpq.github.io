@@ -1241,7 +1241,7 @@ window.BAI_GIANG = {
         "en": "Read parts a and b: fill a comparison of commercial, free and open source for the club's software."
        },
        {
-        "vi": "Đọc phần phần mềm chạy trên Internet: nêu lợi ích khi ban tổ chức cùng soạn lịch thi đấu trực tuyến.",
+        "vi": "Đọc mục “phần mềm chạy trên Internet”: nêu lợi ích khi ban tổ chức cùng soạn lịch thi đấu trực tuyến.",
         "en": "Read the online software part: give the benefits of organisers editing fixtures online together."
        }
       ]

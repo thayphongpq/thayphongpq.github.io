@@ -1482,7 +1482,7 @@ window.BAI_GIANG = {
     },
     {
      "p": {
-      "vi": "Đầu vào và đầu ra có thể là dữ liệu hoặc thông tin: bảng xếp hạng lưu lại lại trở thành dữ liệu đầu vào cho lần xử lí sau.",
+      "vi": "Đầu vào và đầu ra có thể là dữ liệu hoặc thông tin: bảng xếp hạng lưu lại sẽ trở thành dữ liệu đầu vào cho lần xử lí sau.",
       "en": "Input and output can be data or information: the saved table becomes input data for the next round."
      }
     }

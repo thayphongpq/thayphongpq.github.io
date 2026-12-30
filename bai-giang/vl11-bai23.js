@@ -1488,7 +1488,7 @@ window.BAI_GIANG = {
      "dây tóc"
     ]
    ],
-   "meo": "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 23 – Resistance. Ohm's law): đủ 8 từ, nghĩa và câu ví dụ lấy nguyên văn (tài liệu ghi “I-V characteristics”, “định luật Ôm”, “bóng đèn dây tóc”, “nhiệt điện trở” – SGK dùng “đường đặc trưng I – U”, “định luật Ohm”, “đèn sợi đốt”, “điện trở nhiệt”). Phát phiếu từ vựng đầu bài, GV đọc mẫu từ khó: thermistor /θɜːˈmɪstə/ (trọng âm âm 2), ohmmeter /ˈəʊmˌmiːtə/, characteristics /ˌkærəktəˈrɪstɪks/. Cuối bài kiểm tra bằng trò ghép thẻ (slide 21)."
+   "meo": "Theo tài liệu tập huấn của Bộ GD&ĐT (Tập 2 – Lớp 11, Lesson 23 – Resistance. Ohm's law): đủ 8 từ, nghĩa và câu ví dụ lấy nguyên văn (tài liệu ghi “I-V characteristics”, “định luật Ôm”, “bóng đèn dây tóc”, “nhiệt điện trở” – SGK dùng “đường đặc trưng I – U”, “định luật Ohm”, “đèn sợi đốt”, “điện trở nhiệt”). Phát phiếu từ vựng đầu bài, GV đọc mẫu từ khó: thermistor /θɜːˈmɪstə/ (trọng âm ở âm tiết 2), ohmmeter /ˈəʊmˌmiːtə/, characteristics /ˌkærəktəˈrɪstɪks/. Cuối bài kiểm tra bằng trò ghép thẻ (slide 21)."
   },
   {
    "phut": 3,
