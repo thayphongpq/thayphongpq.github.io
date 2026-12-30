@@ -142,7 +142,7 @@
     MP.nenDoThi(ctxDt, W, 260);
     MP.doThi(ctxDt, { x: 64, y: 14, w: 556, h: 200 }, { xMin: 0, xMax: 90, yMin: 0, yMax: yM, soLeX: 0, soLeY: yM < 10 ? 1 : 0, tenX: "α (°)", tenY: "L (m)" }, cac);
     ctxDt.fillStyle = "#5b6877"; ctxDt.font = "11px 'Be Vietnam Pro', Arial"; ctxDt.textAlign = "left";
-    ctxDt.fillText(MP.t("Đường xanh: tầm xa tính theo công thức với v₀ = ", "Blue line: range from the formula with v₀ = ") + f(p.v, 1) + " m/s, h = " + f(p.h, 1) + " m", 64, 250, 560);
+    ctxDt.fillText((function (g) { return MP.t("Đường xanh: tầm xa tính theo công thức với " + g, "Blue line: range from the formula with " + g); })("v₀ = " + f(p.v, 1) + " m/s, h = " + f(p.h, 1) + " m"), 64, 250, 560);
   }
   function nem() { t = 0; bay = true; xong = false; ketQua(); }
   function datLai() { bay = false; xong = false; t = 0; nhan(); ketQua(); doThi(); }

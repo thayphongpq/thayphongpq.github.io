@@ -142,7 +142,7 @@
     c.fillStyle = "#17283b"; c.font = "700 13px 'Be Vietnam Pro', Arial";
     c.fillText(MP.t("Bếp", "Heater") + " P = " + f(P(), 0) + " W" + (dang ? "  🔥" : ""), x, 270);
     c.font = "12px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a";
-    c.fillText(MP.t("Khối lượng nước đá m = ", "Mass of ice m = ") + f(m() * 1000, 0) + " g", x, 290, w);
+    c.fillText((function (g) { return MP.t("Khối lượng nước đá m = " + g, "Mass of ice m = " + g); })(f(m() * 1000, 0) + " g"), x, 290, w);
     c.fillText(MP.t("Nhiệt độ đầu: −20 °C", "Start: −20 °C"), x, 308, w);
     // chú giải
     c.textAlign = "left"; c.font = "12px 'Be Vietnam Pro', Arial";

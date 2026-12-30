@@ -130,7 +130,7 @@
   }
   function trangThai() {
     const b = bai(); let t;
-    if (b === "lam") t = s.mDa > 0 ? MP.t("Nước đá đang tan, còn ", "Ice melting, left ") + MP.so(s.mDa * 1000, 0) + " g" : MP.t("Nước đá đã tan hết", "All the ice has melted");
+    if (b === "lam") t = s.mDa > 0 ? (function (g) { return MP.t("Nước đá đang tan, còn " + g, "Ice melting, " + g + " left"); })(MP.so(s.mDa * 1000, 0) + " g") : MP.t("Nước đá đã tan hết", "All the ice has melted");
     else if (s.T >= 99.95 && bat) t = MP.t("Nước đang sôi", "The water is boiling");
     else t = bat ? MP.t("Đang đun", "Heating") : MP.t("Nguồn đang tắt", "Power off");
     $("trang-thai").textContent = t;
@@ -175,7 +175,7 @@
         const Lt = -1000 / r.a;
         day.unshift({ kieu: "duong", diem: [[ds[0].Q, r.a * ds[0].Q + r.b], [ds[ds.length - 1].Q, r.a * ds[ds.length - 1].Q + r.b]], mau: "#2a5d8f", net: [6, 4] });
         chu = MP.t("Hệ số góc các điểm lúc sôi", "Gradient of the boiling points") + " = " + MP.so(r.a * 1000, 4) + " g/kJ ⇒ L = −1/(" + MP.t("hệ số góc", "gradient") + ") ≈ <b>" + MP.so(Lt / 1e6, 3) + ".10⁶ J/kg</b>";
-        chuB = MP.t("Sai số so với SGK (2,26.10⁶ J/kg): ", "Difference from the textbook value (2.26×10⁶ J/kg): ") + MP.so(Math.abs(Lt - LH) / LH * 100, 1) + "%";
+        chuB = (function (g) { return MP.t("Sai số so với SGK (2,26.10⁶ J/kg): " + g, "Difference from the textbook value (2.26×10⁶ J/kg): " + g); })(MP.so(Math.abs(Lt - LH) / LH * 100, 1) + "%");
       } else chu = MP.t("Ghi ít nhất 2 lần đo trong lúc nước sôi (t = 100 °C) để tính L.", "Record at least 2 readings while the water boils (t = 100 °C) to work out L.");
     } else {
       $("ten-dt").innerHTML = "<span class='vi'>Nhiệt độ theo năng lượng nhận vào</span><span class='en'>Temperature against energy supplied</span>";
@@ -188,7 +188,7 @@
           const r = MP.hoiQuy(ds.map(function (d) { return d.Q; }), ds.map(function (d) { return d.T; })), m = ds[0].m0, ct = 1 / (m * r.a);
           day.unshift({ kieu: "duong", diem: [[0, r.b], [qMax, r.a * qMax + r.b]], mau: "#2a5d8f", net: [6, 4] });
           chu = MP.t("Hệ số góc", "Gradient") + " = " + MP.so(r.a * 1000, 3) + " °C/kJ ⇒ c = 1/(m.a) = 1/(" + MP.so(m, 3) + " × " + MP.so(r.a, 6) + ") ≈ <b>" + MP.so(ct, 0) + " J/(kg.K)</b>";
-          chuB = MP.t("Sai số so với SGK (4180 J/(kg.K)): ", "Difference from the textbook value (4180 J/(kg.K)): ") + MP.so(Math.abs(ct - C_NUOC) / C_NUOC * 100, 1) + "%. " +
+          chuB = (function (g) { return MP.t("Sai số so với SGK (4180 J/(kg.K)): " + g, "Difference from the textbook value (4180 J/(kg.K)): " + g); })(MP.so(Math.abs(ct - C_NUOC) / C_NUOC * 100, 1) + "%") + ". " +
             MP.t("Kết quả lớn hơn vì bình nhiệt lượng kế cũng nhận nhiệt và có nhiệt toả ra ngoài.", "The result is larger because the calorimeter vessel also takes heat and some heat escapes.");
         } else chu = MP.t("Ghi ít nhất 3 lần đo để vẽ đường thẳng và tính c.", "Record at least 3 readings to draw the line and work out c.");
       } else {
@@ -196,7 +196,7 @@
         if (ds.length && sau.length) {
           const qa = ds[ds.length - 1].Q, qb = sau[0].Q, m = du[0].m0;
           day.unshift({ kieu: "duong", diem: [[qa, 0], [qa, tc.yMax]], mau: "#9aa6b2", net: [3, 4] }, { kieu: "duong", diem: [[qb, 0], [qb, tc.yMax]], mau: "#9aa6b2", net: [3, 4] });
-          chu = MP.t("Nước đá tan hết trong khoảng Q = ", "The ice finished melting between Q = ") + qa + " J " + MP.t("và", "and") + " " + qb + " J. " +
+          chu = MP.t("Nước đá tan hết trong khoảng Q = " + qa + " J và " + qb + " J", "The ice finished melting between Q = " + qa + " J and " + qb + " J") + ". " +
             MP.t("Lấy Q ở giữa", "Taking the midpoint") + " ⇒ λ = Q/m ≈ <b>" + MP.so((qa + qb) / 2 / m / 1e5, 2) + ".10⁵ J/kg</b>";
           chuB = MP.t("Ghi dày hơn quanh lúc đá vừa tan hết để thu hẹp khoảng này. Giá trị SGK: 3,34.10⁵ J/kg. Không khí ấm hơn 0 °C truyền thêm nhiệt nên kết quả thường nhỏ hơn.", "Take readings more often around the moment the ice melts to narrow this range. Textbook value: 3.34×10⁵ J/kg. The air is warmer than 0 °C and adds heat, so the result is usually smaller.");
         } else chu = MP.t("Ghi số đo từ lúc bắt đầu, cả trước và sau khi nước đá vừa tan hết.", "Record readings from the start, both before and after the ice has just melted.");

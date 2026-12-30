@@ -73,7 +73,7 @@
     c.fillStyle = "#7df0c8"; c.font = "600 20px 'Courier New', monospace"; c.textAlign = "center";
     const tg = dem ? (dem.xong ? dem.kq : dem.qua >= 1 ? t - dem.t0 : 0) : 0;
     c.fillText(f(tg, 2) + " s", 545, 72);
-    c.font = "11px 'Be Vietnam Pro', Arial"; c.fillText(dem ? MP.t("Dao động: ", "Swings: ") + Math.max(0, Math.min(10, dem.qua - 1)) + "/10" : MP.t("Đồng hồ chưa bật", "Timer off"), 545, 92);
+    c.font = "11px 'Be Vietnam Pro', Arial"; c.fillText(dem ? (function (n) { return MP.t("Dao động: " + n, "Swings: " + n); })(Math.max(0, Math.min(10, dem.qua - 1)) + "/10") : MP.t("Đồng hồ chưa bật", "Timer off"), 545, 92);
     c.textAlign = "left"; c.fillStyle = "#5b6877"; c.font = "11px 'Be Vietnam Pro', Arial";
     c.fillText(MP.t("Đồng hồ tự bấm khi quả nặng qua vị trí cân bằng. Kéo trên hình để xoay.", "The timer starts and stops as the bob passes the lowest point. Drag to turn."), 12, 390, 616);
     soLieu(p);
