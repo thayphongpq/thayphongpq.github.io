@@ -68,7 +68,7 @@
     doThi();
   }
   function lai() { Q = 0; tg = 0; vet.length = 0; chay = false; nutChay(); ve(); doThi(); }
-  function nutChay() { $("chay").textContent = chay ? MP.t("Tắt bếp", "Switch off") : MP.t("Bật bếp", "Switch on"); }
+  function nutChay() { $("chay").innerHTML = chay ? "<span class='vi'>Tắt bếp</span><span class='en'>Switch off</span>" : "<span class='vi'>Bật bếp</span><span class='en'>Switch on</span>"; }
   function nhan() { $("m-ra").textContent = f(m() * 1000, 0) + " g"; $("p-ra").textContent = f(P(), 0) + " W"; lai(); }
   ["m", "p"].forEach(function (id) { $(id).addEventListener("input", nhan); });
   $("chay").addEventListener("click", function () { chay = !chay; nutChay(); });

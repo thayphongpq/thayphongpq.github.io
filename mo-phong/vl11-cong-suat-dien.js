@@ -31,7 +31,7 @@
     for (let k = 0; k <= 8; k++) { const x = 70 + k * 20, y = 232 + (k % 2 ? -8 : 0); if (k) c.lineTo(x, y); else c.moveTo(x, y); } c.stroke();
     if (bat && nhiet >= 100) { c.fillStyle = "rgba(255,255,255,.85)"; for (let k = 0; k < 10; k++) { const x = 70 + (k * 37 + t * 3) % 160, y = yn + 8 + ((k * 53 + t * 20) % (240 - yn - 16)); c.beginPath(); c.arc(x, y, 3 + k % 3, 0, 7); c.fill(); } }
     c.fillStyle = "#3a4652"; c.fillRect(48, 74, 194, 18); c.fillRect(120, 60, 50, 16);
-    c.strokeStyle = "#3a4652"; c.lineWidth = 10; c.beginPath(); c.arc(245, 165, 40, -1.2, 1.2); c.stroke();
+    c.strokeStyle = "#3a4652"; c.lineWidth = 10; c.lineCap = "round"; c.beginPath(); c.moveTo(233, 116); c.bezierCurveTo(292, 112, 292, 220, 242, 216); c.stroke(); c.lineCap = "butt";
     // nhiệt kế
     // nhiệt kế cắm qua nắp ấm, bầu nằm trong nước (trên dây đốt)
     { const tx = 205, y0 = 204, k = 1.44, yT = function (T) { return y0 - T * k; };
@@ -79,7 +79,7 @@
       b.appendChild(tr);
     });
   }
-  function nutChay() { $("chay").textContent = bat ? MP.t("Tắt ấm", "Switch off") : MP.t("Bật ấm", "Switch on"); }
+  function nutChay() { $("chay").innerHTML = bat ? "<span class='vi'>Tắt ấm</span><span class='en'>Switch off</span>" : "<span class='vi'>Bật ấm</span><span class='en'>Switch on</span>"; }
   function lai() { t = 0; A = 0; nhiet = T0; vet = [[0, T0]]; bat = false; nutChay(); doThi(ve()); }
   function nhan() { $("u-ra").textContent = f(+$("u").value, 0) + " V"; $("r-ra").textContent = f(+$("r").value, 1) + " Ω"; $("m-ra").textContent = f(+$("m").value, 1) + " kg"; doThi(ve()); }
   ["u", "r", "m"].forEach(function (id) { $(id).addEventListener("input", nhan); });

@@ -50,13 +50,15 @@
   }
   function doThi() {
     const c = ctxDt, d = [], bb = b();
+    const pk = Math.max(bienDoLT(1, bb), du.filter(function (z) { return Math.abs(z.b - bb) < 1e-9; }).reduce(function (m, z) { return Math.max(m, z.A); }, 0));
+    const yM = Math.min(40, Math.max(5, Math.ceil(pk * 1.2 / 5) * 5));
     MP.nenDoThi(c, 640, 260);
-    for (let fr = 0.2; fr <= 2.0001; fr += 0.005) d.push([fr, Math.min(40, bienDoLT(fr, bb))]);
+    for (let fr = 0.2; fr <= 2.0001; fr += 0.005) d.push([fr, Math.min(yM, bienDoLT(fr, bb))]);
     const ds = [{ kieu: "duong", diem: d, mau: "#2a5d8f", day: 2 }];
     const r = du.filter(function (z) { return Math.abs(z.b - bb) < 1e-9; });
-    if (r.length) ds.push({ kieu: "diem", diem: r.map(function (z) { return [z.f, Math.min(40, z.A)]; }), mau: "#0b7a75", r: 5 });
-    if (cb()) ds.push({ kieu: "diem", diem: [[tanSo(), Math.min(40, bienDoLT(tanSo(), bb))]], mau: "#c8441b", r: 6 });
-    MP.doThi(c, { x: 56, y: 16, w: 564, h: 200 }, { xMin: 0, xMax: 2, soLeX: 1, yMin: 0, yMax: 40, tenX: "f (Hz)", tenY: "A (cm)" }, ds);
+    if (r.length) ds.push({ kieu: "diem", diem: r.map(function (z) { return [z.f, Math.min(yM, z.A)]; }), mau: "#0b7a75", r: 5 });
+    if (cb()) ds.push({ kieu: "diem", diem: [[tanSo(), Math.min(yM, bienDoLT(tanSo(), bb))]], mau: "#c8441b", r: 6 });
+    MP.doThi(c, { x: 56, y: 16, w: 564, h: 200 }, { xMin: 0, xMax: 2, soLeX: 1, yMin: 0, yMax: yM, tenX: "f (Hz)", tenY: "A (cm)" }, ds);
     $("kq-dt").innerHTML = "<span class='vi'>Đường cộng hưởng với lực cản b = " + f(bb, 1) + " kg/s. Đỉnh ở gần f = f<sub>0</sub> = 1 Hz; lực cản càng nhỏ, đỉnh càng cao và nhọn.</span><span class='en'>Resonance curve for damping b = " + MP.so(bb, 1).replace(",", ".") + " kg/s. The peak is near f = f<sub>0</sub> = 1 Hz; the smaller the damping, the higher and sharper the peak.</span>";
   }
   function vongLap(now) {
