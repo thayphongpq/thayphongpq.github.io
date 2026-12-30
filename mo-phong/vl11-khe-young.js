@@ -23,17 +23,30 @@
     c.fillStyle = "#17283b"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     c.fillText(MP.t("Nhìn từ trên xuống", "Top view"), 14, 18);
     const yb = 70, xk = 130, xm = xk + (D() - 0.5) / 1.5 * 360 + 110;
-    MP.kimLoai(c, 20, yb + 22, 600, 8, true);           // ray quang học
-    c.fillStyle = "#2d3a48"; c.beginPath(); c.roundRect(24, yb - 10, 70, 22, 5); c.fill(); // laser
-    c.fillStyle = "#cfd8e2"; c.font = "10px 'Be Vietnam Pro', Arial"; c.fillText("LASER", 38, yb + 5);
-    c.strokeStyle = col; c.lineWidth = 2; c.beginPath(); c.moveTo(94, yb + 1); c.lineTo(xk, yb + 1); c.stroke();
-    // tấm hai khe
-    c.fillStyle = "#3b434c"; c.fillRect(xk - 3, yb - 26, 6, 52); c.fillStyle = "#f6f9fd"; c.fillRect(xk - 3, yb - 4, 6, 2); c.fillRect(xk - 3, yb + 4, 6, 2);
+    // ray quang học có vạch chia, các con trượt giữ dụng cụ
+    MP.bong(c, .5); MP.kimLoai(c, 16, yb + 24, 608, 10, true); MP.bong(c, 0);
+    c.fillStyle = "rgba(40,55,70,.55)"; for (let x = 20; x < 620; x += 12) c.fillRect(x, yb + 24, 1, (x - 20) % 60 ? 3 : 6);
+    function truot(x) { c.fillStyle = "#3b4654"; c.beginPath(); c.roundRect(x - 13, yb + 18, 26, 18, 3); c.fill(); c.fillStyle = "#c9d2db"; c.beginPath(); c.arc(x + 9, yb + 27, 2.5, 0, 2 * Math.PI); c.fill(); }
+    // bút laser trên giá đỡ
+    truot(58);
+    const gl = c.createLinearGradient(0, yb - 9, 0, yb + 11); gl.addColorStop(0, "#5b6877"); gl.addColorStop(.4, "#d7dee6"); gl.addColorStop(1, "#3b4654");
+    MP.bong(c, .5); c.fillStyle = gl; c.beginPath(); c.roundRect(22, yb - 9, 76, 20, 9); c.fill(); MP.bong(c, 0);
+    c.fillStyle = "#c8441b"; c.fillRect(44, yb - 9, 8, 20);
+    c.fillStyle = "#2d3a48"; c.fillRect(96, yb - 5, 6, 12);
+    c.fillStyle = "#17283b"; c.font = "9px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("laser", "laser") + " " + lam() + " nm", 56, yb + 4);
+    c.strokeStyle = col; c.lineWidth = 2; c.beginPath(); c.moveTo(102, yb + 1); c.lineTo(xk, yb + 1); c.stroke(); c.lineWidth = 1;
+    // tấm hai khe trong khung giữ
+    truot(xk);
+    c.fillStyle = "#6b7682"; c.fillRect(xk - 7, yb - 30, 14, 52);
+    c.fillStyle = "#1f262e"; c.fillRect(xk - 3, yb - 26, 6, 44); c.fillStyle = "#f6f9fd"; c.fillRect(xk - 3, yb - 4, 6, 2); c.fillRect(xk - 3, yb + 4, 6, 2);
     // chùm sáng toả ra
     const g = c.createLinearGradient(xk, 0, xm, 0); g.addColorStop(0, "rgba(" + rgb.join(",") + ",.45)"); g.addColorStop(1, "rgba(" + rgb.join(",") + ",.08)");
     c.fillStyle = g; c.beginPath(); c.moveTo(xk, yb - 1); c.lineTo(xm, yb - 30); c.lineTo(xm, yb + 32); c.lineTo(xk, yb + 3); c.fill();
-    // màn
-    c.fillStyle = "#fbfbf6"; MP.bong(c, .5); c.fillRect(xm, yb - 36, 6, 72); MP.bong(c, 0);
+    // màn chắn trắng trên giá
+    truot(xm + 3);
+    c.fillStyle = "#8a96a3"; c.fillRect(xm - 2, yb - 40, 14, 6); c.fillRect(xm - 2, yb + 32, 14, 6);
+    c.fillStyle = "#fbfbf6"; MP.bong(c, .5); c.fillRect(xm, yb - 36, 8, 70); MP.bong(c, 0);
+    c.strokeStyle = "#8a96a3"; c.strokeRect(xm, yb - 36, 8, 70);
     // thước đo D
     c.strokeStyle = "#5b6877"; c.lineWidth = 1; c.beginPath(); c.moveTo(xk, yb + 44); c.lineTo(xm, yb + 44); c.moveTo(xk, yb + 39); c.lineTo(xk, yb + 49); c.moveTo(xm, yb + 39); c.lineTo(xm, yb + 49); c.stroke();
     c.fillStyle = "#17283b"; c.textAlign = "center"; c.font = "600 12px 'Be Vietnam Pro', Arial"; c.fillText("D = " + MP.so(D(), 2) + " m", (xk + xm) / 2, yb + 60);
