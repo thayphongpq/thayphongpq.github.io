@@ -70,6 +70,17 @@
   function nutChay() { $("chay").innerHTML = chay ? "<span class='vi'>Tạm dừng</span><span class='en'>Pause</span>" : "<span class='vi'>Thả con lắc</span><span class='en'>Release</span>"; }
   $("chay").addEventListener("click", function () { chay = !chay; nutChay(); if (chay) { truoc = performance.now(); requestAnimationFrame(vong); } });
   $("lai").addEventListener("click", datLai);
+  const du = [];
+  function bang() {
+    const b = $("bang"); b.textContent = "";
+    du.forEach(function (z, i) {
+      const tr = document.createElement("tr");
+      [String(i + 1), MP.so(z.t, 2), MP.so(z.th, 1), MP.so(z.v, 2), MP.so(z.wd * 1000, 1), MP.so(z.wt * 1000, 1), MP.so(z.w * 1000, 1)].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
+      b.appendChild(tr);
+    });
+  }
+  $("ghi").addEventListener("click", function () { const e = C.nangLuong(th, om, m(), L(), G); du.push({ t: t, th: th * 180 / Math.PI, v: Math.abs(om) * L(), wd: e.wd, wt: e.wt, w: e.w }); bang(); });
+  $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
   MP.khiDoiNgu(veHet);
   window.addEventListener("resize", function () { ctx = MP.ve(cv, 640, 360); ctxDt = MP.ve(dt, 640, 260); veHet(); });
   nhan();
