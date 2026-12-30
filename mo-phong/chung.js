@@ -69,6 +69,7 @@
     const veChu = ctx.fillText.bind(ctx);
     ctx.fillText = function (chu, x, y, rongMax) {
       chu = String(chu);
+      if (MP.ngu() === "en") chu = chu.replace(/(\d),(?=\d)/g, "$1."); // hình ở chế độ English: dấu chấm thập phân
       if (!CHI_SO.test(chu)) { CHI_SO.lastIndex = 0; return rongMax === undefined ? veChu(chu, x, y) : veChu(chu, x, y, rongMax); }
       CHI_SO.lastIndex = 0;
       const phan = [], f0 = datChu ? datChu.get.call(ctx) : ctx.font; let cuoi = 0, m;
