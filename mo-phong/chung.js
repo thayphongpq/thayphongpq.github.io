@@ -26,7 +26,8 @@
   MP.t = function (vi, en) { return ngu === "vi" ? vi : ngu === "en" ? en : vi + " / " + en; };
   MP.so = function (x, n) {
     if (!isFinite(x)) return "–";
-    const s = Number(x).toFixed(n);
+    let s = Number(x).toFixed(n);
+    if (/^-0(\.0+)?$/.test(s)) s = s.slice(1);
     return (ngu === "en" ? s : s.replace(".", ",")).replace(/^-/, "−");
   };
   /* Số ngẫu nhiên phân bố chuẩn (Box–Muller), dùng tạo sai số ngẫu nhiên của phép đo */
