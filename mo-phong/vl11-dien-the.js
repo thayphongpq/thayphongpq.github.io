@@ -54,14 +54,14 @@
     return s;
   }
   function doThi(s) {
-    const bc = MP.buocDep(Math.max(10, s.U), 4), yM = Math.max(bc, Math.ceil(Math.max(10, s.U) / bc) * bc);
+    const bc = MP.buocDep(Math.max(10, s.U), 4), yM = Math.max(bc, Math.ceil(Math.max(10, s.U) * 1.15 / bc) * bc); // chừa chỗ trên cho tên trục
     MP.nen(ctxDt, 640, 240);
-    MP.doThi(ctxDt, { x: 60, y: 14, w: 560, h: 190 }, { xMin: 0, xMax: D, yMin: 0, yMax: yM, soLeX: 0, soLeY: 0, tenX: MP.t("x (cm, tính từ bản +)", "x (cm, from + plate)"), tenY: "V (V)" }, [
+    MP.doThi(ctxDt, { x: 60, y: 14, w: 560, h: 190 }, { xMin: 0, xMax: D, yMin: 0, yMax: yM, soLeX: 0, soLeY: 0, tenX: "x (cm)", tenY: "V (V)" }, [
       { kieu: "duong", diem: [[0, s.U], [D, 0]], mau: "#c8441b", day: 3 },
       { kieu: "duong", diem: [[s.xm, 0], [s.xm, s.VM]], mau: "#0b7a75", day: 1.5, net: [4, 4] },
       { kieu: "duong", diem: [[s.xn, 0], [s.xn, s.VN]], mau: "#0b7a75", day: 1.5, net: [4, 4] },
       { kieu: "diem", diem: [[s.xm, s.VM], [s.xn, s.VN]], mau: "#0b7a75", r: 6 }]);
-    $("kq-dt").innerHTML = "<span class='vi'>Điện thế giảm đều theo chiều đường sức: V = U(1 − x/d). Hai chấm là M (V = " + MP.so(s.VM, 1) + " V) và N (V = " + MP.so(s.VN, 1) + " V).</span><span class='en'>The potential falls steadily along the field lines: V = U(1 − x/d). The two dots are M (V = " + f(s.VM, 1) + " V) and N (V = " + f(s.VN, 1) + " V).</span>";
+    $("kq-dt").innerHTML = "<span class='vi'>Điện thế giảm đều theo chiều đường sức: V = U(1 − x/d), với x tính từ bản dương. Hai chấm là M (V = " + MP.so(s.VM, 1) + " V) và N (V = " + MP.so(s.VN, 1) + " V).</span><span class='en'>The potential falls steadily along the field lines: V = U(1 − x/d), with x measured from the positive plate. The two dots are M (V = " + f(s.VM, 1) + " V) and N (V = " + f(s.VN, 1) + " V).</span>";
   }
   function bang() {
     const b = $("bang"); b.textContent = "";
