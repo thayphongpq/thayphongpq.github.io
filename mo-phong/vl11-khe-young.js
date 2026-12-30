@@ -33,7 +33,7 @@
     MP.bong(c, .5); c.fillStyle = gl; c.beginPath(); c.roundRect(22, yb - 9, 76, 20, 9); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#c8441b"; c.fillRect(44, yb - 9, 8, 20);
     c.fillStyle = "#2d3a48"; c.fillRect(96, yb - 5, 6, 12);
-    c.fillStyle = "#17283b"; c.font = "9px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("laser", "laser") + " " + lam() + " nm", 56, yb + 4);
+    c.fillStyle = "#17283b"; c.font = "9px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(lam() + " nm", 58, yb + 4);
     c.strokeStyle = col; c.lineWidth = 2; c.beginPath(); c.moveTo(102, yb + 1); c.lineTo(xk, yb + 1); c.stroke(); c.lineWidth = 1;
     // tấm hai khe trong khung giữ
     truot(xk);

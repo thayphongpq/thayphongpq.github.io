@@ -9,7 +9,7 @@
   let ctx = MP.ve(cv, W, H), s, v, t, chay = false, truoc = 0, hLen, sPhai, ra = null, dung = false, quaPhai = false;
   const f = function (x, n) { const r = MP.so(x, n); return MP.ngu() === "en" ? r.replace(/,/g, ".") : r; };
   const h = function () { return +$("h").value / 100; }, al = function () { return +$("a").value * Math.PI / 180; }, mu = function () { return +$("mat").value; };
-  function LR() { const a = al(); return a < 1e-6 ? (W - 14 - BX) / S - NGANG : Math.min((W - 40 - BX) / S / Math.cos(a) - NGANG / Math.cos(a), 0.5 / Math.sin(a)); }
+  function LR() { const a = al(); return a < 1e-6 ? (W - 44 - BX) / S - NGANG : Math.min((W - 40 - BX) / S / Math.cos(a) - NGANG / Math.cos(a), 0.5 / Math.sin(a)); }
   // vị trí (x, y) theo mét và góc nghiêng của máng tại s (góc dương: +s đi xuống)
   function viTri(q) {
     if (q < 0) return { x: q * Math.cos(A1), y: -q * Math.sin(A1), goc: A1 };
