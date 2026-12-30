@@ -23,6 +23,16 @@
       <div class="hop">
         <canvas id="cv" width="640" height="440" aria-label="Thước thẳng nhẹ treo vào lực kế tại điểm O, hai nhóm quả nặng treo tại A và B"></canvas>
       </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>F₁ (N)</th><th>d₁ = OA (cm)</th><th>F₂ (N)</th><th>d₂ = OB (cm)</th><th><span class="vi">Lực kế</span><span class="en">Balance</span> F (N)</th><th>F₁ + F₂ (N)</th><th>F₁d₁</th><th>F₂d₂</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
     </section>
     <section>
       <div class="hop dieu-khien">
@@ -51,16 +61,6 @@
           <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
           <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
         </div>
-      </div>
-      <div class="hop">
-        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
-        <div class="bang-cuon">
-          <table>
-            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>F₁ (N)</th><th>d₁ = OA (cm)</th><th>F₂ (N)</th><th>d₂ = OB (cm)</th><th><span class="vi">Lực kế</span><span class="en">Balance</span> F (N)</th><th>F₁ + F₂ (N)</th><th>F₁d₁</th><th>F₂d₂</th></tr></thead>
-            <tbody id="bang"></tbody>
-          </table>
-        </div>
-        <div class="ket-qua" id="kq"></div>
       </div>
       <div class="hop phieu">
         <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
