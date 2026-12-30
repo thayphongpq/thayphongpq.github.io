@@ -596,6 +596,8 @@
   function vuaSlide(e) {
     if (!body.classList.contains("chu-to") || !e || e.classList.contains("bia")) return false;
     boTrang(e);
+    // Ảnh "lazy" nằm ở phần đang ẩn sẽ không tải, đo ra cao 0 nên chia sai: tải ngay ảnh của slide đang chiếu (tải xong sẽ đo lại).
+    Array.prototype.forEach.call(e.querySelectorAll("img[loading=lazy]"), function (im) { im.loading = "eager"; });
     e.classList.remove("vi-nho", "tran", "gon", "gon2", "py-ngang"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc"); e.style.removeProperty("--ma");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
