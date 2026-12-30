@@ -119,3 +119,7 @@ tbody tr:nth-child(even) td { background: #fafcfd; }
 .tinh-huong button[aria-pressed="true"] { background: var(--sau); color: #fff; border-color: var(--sau); }
 .tinh-huong button small { display: block; font-weight: 400; opacity: .8; }
 .loi-giai-lc p { margin: 4px 0; font-variant-numeric: tabular-nums; }
+
+/* kí hiệu hạt nhân: số khối trên, nguyên tử số dưới, xếp chồng bên trái */
+.hn { display: inline-flex; align-items: center; vertical-align: middle; }
+.hn-so { display: inline-flex; flex-direction: column; align-items: flex-end; font-size: .62em; line-height: 1.05; margin-right: 1px; }

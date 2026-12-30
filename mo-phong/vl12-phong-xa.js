@@ -21,8 +21,7 @@
   function hn(chu) {
     let A = "", Z = "", ki = "";
     for (const ch of chu) { const a = TREN.indexOf(ch), z = DUOI.indexOf(ch); if (a >= 0) A += a === 10 ? "−" : a; else if (z >= 0) Z += z === 10 ? "−" : z; else ki += ch; }
-    return '<span style="display:inline-flex;align-items:center;vertical-align:middle"><span style="display:inline-flex;flex-direction:column;align-items:flex-end;font-size:.62em;line-height:1.05;margin-right:1px">' +
-      '<span>' + A + '</span><span>' + Z + '</span></span><span>' + ki + '</span></span>';
+    return '<span class="hn"><span class="hn-so"><span>' + A + '</span><span>' + Z + '</span></span><span>' + ki + '</span></span>';
   }
   function phuongTrinh() {
     if (chat.biMat) return "X → Y + …";
