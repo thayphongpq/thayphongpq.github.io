@@ -107,6 +107,7 @@
     { ten: "Chuyển động ném ngang, ném xiên (3D)", lop: "10", bai: "Bài 12", tep: "vl10-chuyen-dong-nem.html", anh: "chuyen-dong-nem.svg" },
     { ten: "Tổng hợp lực – quy tắc hình bình hành", lop: "10", bai: "Bài 13", tep: "vl10-tong-hop-luc.html", anh: "tong-hop-luc.svg" },
     { ten: "Thực hành: tổng hợp hai lực song song cùng chiều", lop: "10", bai: "Bài 22", tep: "vl10-luc-song-song.html", anh: "luc-song-song.svg" },
+    { ten: "Hai máng nghiêng của Galilei – định luật I Newton", lop: "10", bai: "Bài 14", tep: "vl10-galileo.html", anh: "galileo.svg" },
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },
     { ten: "Lực và chuyển động: 8 tình huống ΣF = ma", lop: "10", bai: "Bài 15–20", tep: "vl10-luc-chuyen-dong.html", anh: "luc-chuyen-dong.svg" },
@@ -116,9 +117,9 @@
     { ten: "Moment lực – quy tắc moment (3D)", lop: "10", bai: "Bài 21", tep: "vl10-moment-luc.html", anh: "moment-luc.svg" },
     { ten: "Búa treo trên thước ở mép bàn – trọng tâm", lop: "10", bai: "Bài 21", tep: "vl10-bua-thuoc.html", anh: "bua-thuoc.svg" },
     { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
-    { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
+    { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 25, 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
     { ten: "Hiệu suất – động cơ điện nâng vật", lop: "10", bai: "Bài 27", tep: "vl10-hieu-suat.html", anh: "hieu-suat.svg" },
-    { ten: "Va chạm trên đệm khí", lop: "10", bai: "Bài 29, 30", tep: "vl10-va-cham.html", anh: "va-cham.svg" },
+    { ten: "Va chạm trên đệm khí", lop: "10", bai: "Bài 28, 29, 30", tep: "vl10-va-cham.html", anh: "va-cham.svg" },
     { ten: "Chuyển động tròn đều", lop: "10", bai: "Bài 31, 32", tep: "vl10-tron-deu.html", anh: "tron-deu.svg" },
     { ten: "Các pha của Mặt Trăng", lop: "10", bai: "Chuyên đề 2, Bài 5", tep: "vl10-mat-trang.html", anh: "mat-trang.svg" },
     { ten: "Định luật Hooke", lop: "10", bai: "Bài 33", tep: "vl10-hooke.html", anh: "hooke.svg" },
@@ -165,7 +166,7 @@
     { ten: "Mô hình sóng điện từ", lop: "12", bai: "Bài 19", tep: "vl12-song-dien-tu.html", anh: "song-dien-tu.svg" },
     { ten: "Cấu trúc hạt nhân (3D)", lop: "12", bai: "Bài 21", tep: "vl12-cau-truc-hat-nhan.html", anh: "cau-truc-hat-nhan.svg" },
     { ten: "Độ hụt khối – năng lượng liên kết hạt nhân", lop: "12", bai: "Bài 22", tep: "vl12-nang-luong-lien-ket.html", anh: "nang-luong-lien-ket.svg" },
-    { ten: "Lò phản ứng hạt nhân – thanh điều khiển (3D)", lop: "12", bai: "Bài 22", tep: "vl12-lo-phan-ung.html", anh: "lo-phan-ung.svg" },
+    { ten: "Lò phản ứng hạt nhân – thanh điều khiển (3D)", lop: "12", bai: "Bài 22, 24", tep: "vl12-lo-phan-ung.html", anh: "lo-phan-ung.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
   ];
   function theMoPhong(t) {
