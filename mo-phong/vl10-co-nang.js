@@ -7,8 +7,13 @@
   const L = function () { return +$("L").value; }, th0 = function () { return +$("th0").value * Math.PI / 180; }, m = function () { return +$("m").value; };
   function ve() {
     const c = ctx, O = [210, 36], k = 240 / 1.5, R = L() * k, x = O[0] + R * Math.sin(th), y = O[1] + R * Math.cos(th);
-    MP.nen(c, 640, 360);
+    MP.nen(c, 640, 360, 344);
+    // giá thí nghiệm: đế, trụ thép, tay ngang có khớp treo
+    c.fillStyle = "#3b4654"; c.beginPath(); c.roundRect(58, 334, 96, 10, 3); c.fill();
+    MP.kimLoai(c, 100, 22, 9, 314, false);
     MP.kimLoai(c, 90, 22, 280, 12, true);
+    c.fillStyle = "#2a5d8f"; c.beginPath(); c.roundRect(94, 18, 22, 20, 4); c.fill();
+    c.fillStyle = "#2a5d8f"; c.beginPath(); c.roundRect(O[0] - 8, 30, 16, 10, 3); c.fill();
     // vị trí thấp nhất (mốc thế năng) và độ cao h
     const yThap = O[1] + R, h = L() * (1 - Math.cos(th));
     c.strokeStyle = "#9aa7b4"; c.setLineDash([5, 5]); c.beginPath(); c.moveTo(O[0], O[1]); c.lineTo(O[0], yThap + 20); c.stroke();
