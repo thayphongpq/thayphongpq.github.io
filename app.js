@@ -169,6 +169,12 @@
     { ten: "Lò phản ứng hạt nhân – thanh điều khiển (3D)", lop: "12", bai: "Bài 22, 24", tep: "vl12-lo-phan-ung.html", anh: "lo-phan-ung.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
   ];
+  // xếp theo lớp rồi theo số bài nhỏ nhất (chuyên đề xếp sau các bài), giữ nguyên thứ tự khi trùng bài
+  MO_PHONG_TU.forEach(function (t, i) { t._i = i; });
+  MO_PHONG_TU.sort(function (a, b) {
+    const so = function (t) { const m = /Bài (\d+)/.exec(t.bai || ""); return (/Chuyên đề/.test(t.bai || "") ? 1000 : 0) + (m ? +m[1] : 999); };
+    return (+a.lop - +b.lop) || (so(a) - so(b)) || (a._i - b._i);
+  });
   function theMoPhong(t) {
     return '<a class="the-tn the-tn--tu ' + mauMon("Vật lý", t.lop) + '" href="mo-phong/' + esc(t.tep) + '"><span class="the-tn__anh">' +
       '<img loading="lazy" alt="" src="mo-phong/anh/' + esc(t.anh) + '"></span>' +
