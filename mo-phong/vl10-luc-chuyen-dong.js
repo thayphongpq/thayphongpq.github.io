@@ -296,6 +296,27 @@
     capNhat();
   });
   $("lai").addEventListener("click", function () { dangChay = false; xong = false; tHien = 0; capNhat(); });
-  MP.khiDoiNgu(function () { capNhat(); });
+  // bảng số liệu: mỗi lần ghi lưu tình huống, số liệu và dòng kết quả đầu của lời giải ở cả hai thứ tiếng
+  const du = [], KH = { m: "m", n: "n", F: "F", mu: "μ", th: "θ", al: "α", m1: "m_1", m2: "m_2", a: "a" };
+  function chuTho(h) { const d = document.createElement("div"); d.innerHTML = h; return d.textContent; }
+  function bang() {
+    const b = $("bang"); b.textContent = "";
+    const ng = MP.ngu();
+    du.forEach(function (z, k) {
+      const th = TH[z.i], tr = document.createElement("tr");
+      const so1 = th.dk.map(function (d) { return (KH[d[0]] || d[0]) + " = " + ra(d, z.v[d[0]]); }).join("; ");
+      const ten = (z.i + 1) + ". " + (ng === "en" ? th.en : ng === "vi" ? th.vi : th.vi + " · " + th.en);
+      const kq = ng === "en" ? z.en : ng === "vi" ? z.vi : (z.vi === z.en ? z.vi : z.vi + " · " + z.en);
+      [String(k + 1), ten, so1, kq].forEach(function (x) { const td = document.createElement("td"); td.textContent = x; tr.appendChild(td); });
+      b.appendChild(tr);
+    });
+  }
+  $("ghi").addEventListener("click", function () {
+    const th = TH[chon], v = gt(), s = th.tinh(v);
+    nguGiai = "vi"; const gv = th.giai(v, s); nguGiai = "en"; const ge = th.giai(v, s); nguGiai = "vi";
+    du.push({ i: chon, v: v, vi: chuTho(gv[0]), en: chuTho(ge[0]) }); bang();
+  });
+  $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
+  MP.khiDoiNgu(function () { capNhat(); bang(); });
   datTH(0);
 })();
