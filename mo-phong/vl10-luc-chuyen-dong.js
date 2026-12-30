@@ -254,7 +254,7 @@
   const hop = $("chon"), vungDk = $("dk"), vungGiai = $("giai");
   TH.forEach(function (th, i) {
     const b = document.createElement("button"); b.type = "button"; b.dataset.i = i;
-    b.innerHTML = (i + 1) + ". <span class=\"vi\">" + th.vi + "</span><span class=\"en\">" + th.en + "</span><small><span class=\"vi\">" + th.sub[0] + "</span><span class=\"en\">" + th.sub[1] + "</span></small>";
+    b.innerHTML = (i + 1) + ". <span class=\"vi\">" + th.vi + "</span><span class=\"en\">" + th.en + "</span><small>" + (th.sub[0] === th.sub[1] ? th.sub[0] : "<span class=\"vi\">" + th.sub[0] + "</span><span class=\"en\">" + th.sub[1] + "</span>") + "</small>"; // công thức giống nhau ở hai thứ tiếng thì ghi một lần
     b.addEventListener("click", function () { datTH(i); });
     hop.appendChild(b);
   });
