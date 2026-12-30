@@ -1,0 +1,1 @@
+(function(){var q=(location.search.match(/ds=([^&]+)/)||[])[1]||"";q.split(",").forEach(function(t){if(!t)return;var d=document.createElement("div");d.className="o";var f=document.createElement("iframe");f.src="mo-phong/"+t+".html";f.tabIndex=-1;d.appendChild(f);document.getElementById("k").appendChild(d);});})();
