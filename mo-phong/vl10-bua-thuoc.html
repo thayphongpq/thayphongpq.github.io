@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Búa treo trên thước ở mép bàn – trọng tâm và moment lực | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thí nghiệm búa treo trên thước gỗ đặt ở mép bàn: thước gần như nằm hết ngoài bàn mà không rơi vì trọng tâm của hệ thước – búa nằm dưới điểm tựa. Tính moment lực quanh mép bàn, tìm trọng tâm, cân bằng bền (Vật lí 10, Bài 21). Có hướng dẫn làm bằng dụng cụ thật. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=6">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Búa treo trên thước ở mép bàn – trọng tâm và moment lực</span><span class="en">A hammer hanging from a ruler at the table edge – centre of gravity and moments</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 21: Moment lực. Cân bằng của vật rắn (trọng tâm, cân bằng bền)</span><span class="en dong">Physics 10 – Lesson 21: Moment of a force; equilibrium of a rigid body (centre of gravity, stable equilibrium)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Mép bàn gỗ, thước gỗ 30 cm nhô ra ngoài bàn, vòng dây treo búa, cán búa tì vào mặt dưới thước, đầu búa nằm dưới mặt bàn; điểm G là trọng tâm của hệ"></canvas>
+      </div>
+      <div class="ket-qua" id="kq"></div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="p"><span><span class="vi">Phần thước nằm trên mặt bàn</span><span class="en">Length of ruler on the table</span>, p</span><output id="p-ra">0 cm</output></label>
+          <input type="range" id="p" min="0" max="12" step="1" value="0">
+        </div>
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Độ dài vòng dây treo búa</span><span class="en">Length of the string loop</span>, ℓ</span><output id="l-ra">8 cm</output></label>
+          <input type="range" id="l" min="3" max="16" step="1" value="8">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="bua" checked> <span><span class="vi">Treo búa vào thước</span><span class="en">Hang the hammer on the ruler</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="hienG" checked> <span><span class="vi">Hiện trọng tâm G và các trọng lực</span><span class="en">Show the centre of gravity G and the weights</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>p (cm)</th><th>ℓ (cm)</th><th><span class="vi">Búa</span><span class="en">Hammer</span></th><th>x<sub>G</sub> (cm)</th><th>y<sub>G</sub> (cm)</th><th><span class="vi">Góc nghiêng</span><span class="en">Tilt</span></th><th><span class="vi">Kết quả</span><span class="en">Result</span></th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng moment lực quanh mép bàn để giải thích vì sao thước nằm gần hết ngoài bàn mà không rơi; nhận ra vật có điểm tựa cân bằng bền khi trọng tâm nằm dưới điểm tựa.</span><span class="en dong">Use moments about the table edge to explain why a ruler sticking almost all the way off the table does not fall; see that a supported body is in stable equilibrium when its centre of gravity is below the support.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để p = 0 (chỉ đầu vạch 0 của thước tựa lên mép bàn). Bỏ dấu Treo búa: thước có đứng yên không? Vì sao?</span><span class="en dong">Keep p = 0 (only the 0 end of the ruler rests on the table edge). Untick Hang the hammer: does the ruler stay? Why?</span></li>
+          <li><span class="vi">Treo búa lại. Đọc x<sub>G</sub>, y<sub>G</sub> (toạ độ trọng tâm của hệ so với mép bàn O). Ghi số đo.</span><span class="en dong">Hang the hammer again. Read x<sub>G</sub> and y<sub>G</sub> (the centre of gravity of the system measured from the table edge O). Record it.</span></li>
+          <li><span class="vi">Đổi ℓ từ 3 cm đến 16 cm, mỗi lần ghi số đo. Đầu thước nâng lên hay chúc xuống? G luôn nằm ở đâu so với O khi hệ đứng yên? Sau đó tăng p lên 2 cm và lặp lại.</span><span class="en dong">Change ℓ from 3 cm to 16 cm, recording each time. Does the end of the ruler tilt up or down? Where is G compared with O whenever the system is at rest? Then raise p to 2 cm and repeat.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tính moment của trọng lực thước và của trọng lực búa quanh O. Tổng moment bằng bao nhiêu khi hệ cân bằng chỉ trên mép bàn?</span><span class="en dong">Work out the moments of the ruler's weight and of the hammer's weight about O. What is the total moment when the system balances on the edge alone?</span></li>
+          <li><span class="vi">Vì sao đầu búa nặng phải nằm dưới mặt bàn, lệch vào phía trong mép bàn?</span><span class="en dong">Why must the heavy hammer head sit under the table, on the inner side of the edge?</span></li>
+          <li><span class="vi">Đẩy nhẹ đầu thước xuống rồi thả, hệ quay lại vị trí cũ. Đó là dạng cân bằng nào? So sánh với con lật đật.</span><span class="en dong">Push the end of the ruler down a little and let go: the system swings back. What kind of equilibrium is this? Compare it with a roly-poly toy.</span></li>
+        </ol>
+        <h3><span class="vi">Làm thật với dụng cụ đơn giản</span><span class="en">Try it for real with simple equipment</span></h3>
+        <p><span class="vi">Dụng cụ: thước gỗ 30 cm, búa đóng đinh (đầu sắt, cán gỗ), một đoạn dây hoặc dây thun to, bàn có mặt gỗ mỏng (gầm bàn để trống).</span><span class="en dong">Equipment: a 30 cm wooden ruler, a claw hammer (steel head, wooden handle), a piece of string or a thick rubber band, a table with a thin top and space underneath.</span></p>
+        <ol>
+          <li><span class="vi">Buộc dây thành vòng đường kính khoảng 8 cm, quàng vòng dây quanh thước ở vạch 5 cm.</span><span class="en dong">Tie the string into a loop about 8 cm across and hang it round the ruler at the 5 cm mark.</span></li>
+          <li><span class="vi">Luồn cán búa qua vòng dây sao cho đuôi cán tì vào mặt dưới thước ở khoảng vạch 20 cm, đầu búa thõng xuống phía vạch 0.</span><span class="en dong">Push the hammer handle through the loop so that the end of the handle presses up against the underside of the ruler near the 20 cm mark, with the head hanging down towards the 0 mark.</span></li>
+          <li><span class="vi">Đặt đầu vạch 0 của thước lên mép bàn, đầu búa nằm dưới mặt bàn. Một tay giữ thước, chỉnh độ nghiêng của cán cho tới khi buông tay thước vẫn nằm yên.</span><span class="en dong">Rest the 0 end of the ruler on the table edge with the hammer head under the table top. Hold the ruler and adjust the slope of the handle until it stays put when you let go.</span></li>
+          <li><span class="vi">Từ từ kéo thước ra cho tới khi chỉ còn vài milimét nằm trên bàn. Ấn nhẹ đầu thước rồi thả để thấy hệ tự trở lại.</span><span class="en dong">Slowly slide the ruler out until only a few millimetres are on the table. Press the end lightly and let go to see the system swing back.</span></li>
+        </ol>
+        <p><span class="vi">An toàn: làm trên sàn có thảm hoặc đặt hộp mềm dưới búa, không để chân ở dưới búa.</span><span class="en dong">Safety: work over a mat or put a soft box under the hammer, and keep feet out from under it.</span></p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, dựa trên thí nghiệm “búa và thước” quen thuộc. Thước gỗ dài 30 cm, nặng 30 g; búa: cán dài 30 cm nặng 100 g, đầu búa 500 g. Vòng dây ở vạch 5 cm, đuôi cán tì vào mặt dưới thước ở vạch 20 cm; thước và búa coi như một vật rắn tựa lên mép bàn O. Khi p = 0, chỉ đầu thước tựa lên mép bàn nên hệ quay được cả hai phía tới khi G nằm ngay dưới O (cân bằng bền). Khi p > 0, phần thước trên bàn chặn không cho đầu ngoài nâng lên: G ở phía trong mép bàn thì thước nằm yên, G lệch ra ngoài nhưng thấp hơn O thì hệ chúc xuống tới khi G ở ngay dưới O. G cao hơn O và lệch ra ngoài thì hệ rơi. g = 9,8 m/s²; hình đúng tỉ lệ 1 cm = 8 px.</span><span class="en dong">Simulation written for Góc Lý - Tin, based on the well-known hammer-and-ruler demonstration. The wooden ruler is 30 cm long and weighs 30 g; the hammer has a 30 cm, 100 g handle and a 500 g head. The loop sits at the 5 cm mark and the end of the handle presses against the underside of the ruler at the 20 cm mark; the ruler and hammer are treated as one rigid body resting on the table edge O. With p = 0 only the end of the ruler rests on the edge, so the system can turn either way until G is straight below O (stable equilibrium). With p > 0 the part of the ruler on the table stops the outer end rising: if G is on the table side the ruler lies still, and if G is beyond the edge but below O the system tips down until G is straight below O. If G is beyond the edge and above O, it falls. g = 9.8 m/s²; drawn to scale, 1 cm = 8 px.</span></footer>
+<script src="chung.js?v=4"></script>
+<script src="vl10-bua-thuoc.js?v=1"></script>
+</body>
+</html>

@@ -114,6 +114,7 @@
     { ten: "Định luật 3 Newton – hai xe đẩy nhau, hai cảm biến lực", lop: "10", bai: "Bài 16", tep: "vl10-dinh-luat-3.html", anh: "dinh-luat-3.svg" },
     { ten: "Lực cản của chất lưu", lop: "10", bai: "Bài 19", tep: "vl10-luc-can.html", anh: "luc-can.svg" },
     { ten: "Moment lực – quy tắc moment (3D)", lop: "10", bai: "Bài 21", tep: "vl10-moment-luc.html", anh: "moment-luc.svg" },
+    { ten: "Búa treo trên thước ở mép bàn – trọng tâm", lop: "10", bai: "Bài 21", tep: "vl10-bua-thuoc.html", anh: "bua-thuoc.svg" },
     { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
     { ten: "Hiệu suất – động cơ điện nâng vật", lop: "10", bai: "Bài 27", tep: "vl10-hieu-suat.html", anh: "hieu-suat.svg" },
