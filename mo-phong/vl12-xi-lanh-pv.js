@@ -75,7 +75,7 @@
     const g = g0 + (g1 - g0) * Math.min(1, p / 1000 / pMax);
     c.strokeStyle = "#c8441b"; c.lineWidth = 2.5; c.beginPath(); c.moveTo(X, Y); c.lineTo(X + Math.cos(g) * r * 0.85, Y + Math.sin(g) * r * 0.85); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17283b"; c.beginPath(); c.arc(X, Y, 3, 0, 7); c.fill();
-    c.font = "bold 10px Arial"; c.fillText("kPa", X, Y + r * 0.45); c.textBaseline = "alphabetic";
+    c.font = "bold 9px Arial"; c.fillText("kPa", X, Y + r * 0.74); // dưới hẳn hai số 0 và 500 c.textBaseline = "alphabetic";
   }
   function ve(d) {
     const c = ctx; tach += (tachDich - tach) * Math.min(1, d * 6);
