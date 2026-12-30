@@ -42,7 +42,9 @@
     // giá thí nghiệm: đế trên mặt bàn, trụ thép đứng, khớp nối giữ thanh ngang
     const yF = -p.l - 0.14, XT = -0.42;
     const d0 = P(XT - 0.14, yF, -0.12), d1 = P(XT + 0.14, yF, -0.12), d2 = P(XT + 0.14, yF, 0.12), d3 = P(XT - 0.14, yF, 0.12);
-    c.fillStyle = "#3b4654"; c.beginPath(); [d0, d1, d2, d3].forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.closePath(); c.fill();
+    const e2 = P(XT + 0.14, yF - 0.035, 0.12), e3 = P(XT - 0.14, yF - 0.035, 0.12);
+    c.fillStyle = "#2b333d"; c.beginPath(); [d3, d2, e2, e3].forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.closePath(); c.fill();
+    c.fillStyle = "#4a5664"; c.beginPath(); [d0, d1, d2, d3].forEach(function (q, i) { if (i) c.lineTo(q.X, q.Y); else c.moveTo(q.X, q.Y); }); c.closePath(); c.fill();
     const t0 = P(XT, yF, 0), t1 = P(XT, 0.12, 0);
     c.lineCap = "round"; c.strokeStyle = "#7d8996"; c.lineWidth = Math.max(3, 9 * t0.s); c.beginPath(); c.moveTo(t0.X, t0.Y); c.lineTo(t1.X, t1.Y); c.stroke();
     c.strokeStyle = "#e9eef3"; c.lineWidth = Math.max(1, 3 * t0.s); c.beginPath(); c.moveTo(t0.X - 1, t0.Y); c.lineTo(t1.X - 1, t1.Y); c.stroke(); c.lineCap = "butt"; c.lineWidth = 1;
