@@ -43,7 +43,7 @@ canvas { display: block; width: 100%; height: auto; background: #fff; border-rad
 .dk-dong output { font-variant-numeric: tabular-nums; color: var(--ly); white-space: nowrap; }
 .dk-dong input[type=range] { width: 100%; accent-color: var(--ly); }
 .dk-chon { display: flex; align-items: center; gap: 8px; font-size: .95rem; }
-.dk-chon input { width: 18px; height: 18px; accent-color: var(--tin); }
+.dk-chon input { width: 18px; height: 18px; flex: none; accent-color: var(--tin); }
 select { width: 100%; padding: 6px 8px; border: 1px solid var(--vien); border-radius: 8px; background: #fff; }
 
 .hang-nut { display: flex; flex-wrap: wrap; gap: 8px; }

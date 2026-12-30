@@ -141,7 +141,7 @@
     const el = $("so-lieu"); el.textContent = "";
     const vq = Math.abs(om) * 60 / (2 * Math.PI);
     const ds = [[MP.t("Lực từ lên mỗi cạnh F = NBIL", "Force on each side F = NBIL"), chay ? f(Fm, 2) + " N" : "0 N"],
-      [MP.t("Mômen lực lúc này", "Torque now"), f(Math.abs(M), 3) + " N·m"],
+      [MP.t("Moment lực lúc này", "Torque now"), f(Math.abs(M), 3) + " N·m"],
       [MP.t("Tốc độ quay", "Speed"), f(vq, 0) + MP.t(" vòng/phút", " rpm")],
       [MP.t("Chiều quay (nhìn từ cổ góp)", "Direction (seen from commutator)"), Math.abs(om) < 0.5 ? MP.t("đứng yên", "at rest") : (om > 0 ? MP.t("cùng kim đồng hồ", "clockwise") : MP.t("ngược kim đồng hồ", "anticlockwise"))]];
     ds.forEach(function (q) { const d = document.createElement("div"), sm = document.createElement("small"), b = document.createElement("b"); sm.textContent = q[0]; b.textContent = q[1]; d.appendChild(sm); d.appendChild(b); el.appendChild(d); });
