@@ -39,6 +39,7 @@ canvas { display: block; width: 100%; height: auto; background: #fff; border-rad
 
 .dieu-khien { display: grid; gap: 10px; }
 .dk-dong label { display: flex; justify-content: space-between; gap: 8px; font-weight: 600; font-size: .95rem; }
+.dk-dong label > .vi + .en:last-child { margin-left: -5px; margin-right: auto; } /* nhãn hộp chọn: hai thứ tiếng đứng liền nhau */
 .dk-dong output { font-variant-numeric: tabular-nums; color: var(--ly); white-space: nowrap; }
 .dk-dong input[type=range] { width: 100%; accent-color: var(--ly); }
 .dk-chon { display: flex; align-items: center; gap: 8px; font-size: .95rem; }
