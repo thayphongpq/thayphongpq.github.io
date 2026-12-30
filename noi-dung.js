@@ -1505,7 +1505,7 @@ const TU_VUNG = [
   { en: "mass", ipa: "/mæs/", vi: "khối lượng", mon: "Vật lý", lop: "10", ghiChu: "Đơn vị: kilôgam (kg)." },
   { en: "weight", ipa: "/weɪt/", vi: "trọng lượng", mon: "Vật lý", lop: "10", ghiChu: "$P = mg$" },
   { en: "friction", ipa: "/ˈfrɪkʃn/", vi: "lực ma sát", mon: "Vật lý", lop: "10", ghiChu: "$F_{ms} = \\mu N$" },
-  { en: "torque", ipa: "/tɔːk/", vi: "mômen lực", mon: "Vật lý", lop: "10", ghiChu: "$M = F \\cdot d$" },
+  { en: "torque", ipa: "/tɔːk/", vi: "moment lực", mon: "Vật lý", lop: "10", ghiChu: "$M = F \\cdot d$" },
   { en: "work", ipa: "/wɜːk/", vi: "công", mon: "Vật lý", lop: "10", ghiChu: "$A = F s \\cos\\alpha$" },
   { en: "power", ipa: "/ˈpaʊə(r)/", vi: "công suất", mon: "Vật lý", lop: "10", ghiChu: "$P = \\dfrac{A}{t}$" },
   { en: "efficiency", ipa: "/ɪˈfɪʃnsi/", vi: "hiệu suất", mon: "Vật lý", lop: "10", ghiChu: "" },

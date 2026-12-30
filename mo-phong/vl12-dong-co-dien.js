@@ -157,7 +157,7 @@
   $("doiI").addEventListener("click", function () { chieuI = -chieuI; ketLuan("I"); });
   $("doiB").addEventListener("click", function () { chieuB = -chieuB; ketLuan("B"); });
   function ketLuan(k) {
-    const vi = k === "I" ? "Đã đổi chiều dòng điện: lực từ lên hai cạnh khung đổi chiều nên mômen đổi chiều, động cơ chậm dần, dừng rồi quay ngược lại." : "Đã đổi hai cực nam châm: từ trường đổi chiều nên lực từ và chiều quay đổi theo.";
+    const vi = k === "I" ? "Đã đổi chiều dòng điện: lực từ lên hai cạnh khung đổi chiều nên moment đổi chiều, động cơ chậm dần, dừng rồi quay ngược lại." : "Đã đổi hai cực nam châm: từ trường đổi chiều nên lực từ và chiều quay đổi theo.";
     const en = k === "I" ? "Current reversed: the forces on the two sides reverse, so the torque reverses; the motor slows, stops and turns the other way." : "Magnet poles swapped: the field reverses, so the forces and the direction of rotation reverse.";
     $("kq").innerHTML = "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>";
   }
