@@ -316,6 +316,17 @@ const THI_NGHIEM_THUC_TE = [
  },
  {
   "lop": "10",
+  "bai": 21,
+  "tep": "vl10-bai21",
+  "tenBai": "Bài 21. Moment lực. Cân bằng của vật rắn",
+  "ten": "Búa treo trên thước ở mép bàn – trọng tâm thấp hơn điểm tựa (thí nghiệm thật)",
+  "tenEn": "Ruler and hammer physics trick",
+  "yt": "KEtXNnAvknM",
+  "nguon": "YouTube – kênh Richard Clayton, miễn phí; cách làm và mô phỏng: mục Mô phỏng, bài Búa treo trên thước",
+  "dai": ""
+ },
+ {
+  "lop": "10",
   "bai": 22,
   "tep": "vl10-bai22",
   "tenBai": "Bài 22. Thực hành: Tổng hợp lực",
