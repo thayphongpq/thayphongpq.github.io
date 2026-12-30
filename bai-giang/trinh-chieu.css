@@ -320,6 +320,7 @@ body.may-chieu .slide { max-width: none; min-height: 100vh; border-radius: 0; bo
   .slide { padding: 1.2em 1.1em; }
   .cot { grid-template-columns: 1fr; }
   body.mo-giang .giang { position: fixed; inset: auto 0 0 0; width: 100%; height: 55vh; border-top: 2px solid var(--chinh); z-index: 20; }
+  body.mo-giang .san { padding-bottom: calc(55vh + 14px); } /* điện thoại: slide nằm ở phần trên, không bị bảng lời giảng che */
   .thanh .ten { display: none; }
 }
 @media print {
