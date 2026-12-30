@@ -297,6 +297,7 @@
   });
   $("lai").addEventListener("click", function () { dangChay = false; xong = false; tHien = 0; capNhat(); });
   // bảng số liệu: mỗi lần ghi lưu tình huống, số liệu và dòng kết quả đầu của lời giải ở cả hai thứ tiếng
+  const CHINH = [[1], [1], [1], [0, 1], [0, 1], [0, 1], [1], [1]]; // dòng lời giải chứa kết quả chính của từng tình huống
   const du = [], KH = { m: "m", n: "n", F: "F", mu: "μ", th: "θ", al: "α", m1: "m_1", m2: "m_2", a: "a" };
   function chuTho(h) { const d = document.createElement("div"); d.innerHTML = h; return d.textContent; }
   function bang() {
@@ -314,7 +315,8 @@
   $("ghi").addEventListener("click", function () {
     const th = TH[chon], v = gt(), s = th.tinh(v);
     nguGiai = "vi"; const gv = th.giai(v, s); nguGiai = "en"; const ge = th.giai(v, s); nguGiai = "vi";
-    du.push({ i: chon, v: v, vi: chuTho(gv[0]), en: chuTho(ge[0]) }); bang();
+    const ch = CHINH[chon], lay = function (g) { return ch.map(function (k) { return chuTho(g[k]); }).join("; "); };
+    du.push({ i: chon, v: v, vi: lay(gv), en: lay(ge) }); bang();
   });
   $("xoa").addEventListener("click", function () { du.length = 0; bang(); });
   MP.khiDoiNgu(function () { capNhat(); bang(); });

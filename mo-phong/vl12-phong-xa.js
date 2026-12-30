@@ -10,7 +10,7 @@
 
   CAC.forEach(function (c) {
     const o = document.createElement("option"); o.value = c.ma;
-    o.textContent = c.biMat ? "Chất bí ẩn X · Mystery substance X" : c.ten + " (T = " + String(c.T).replace(".", ",") + " " + c.dv + " · " + c.dvEn + ")";
+    o.textContent = c.biMat ? "Chất bí ẩn X · Mystery substance X" : c.ten + " (T = " + String(c.T).replace(".", ",") + " " + c.dv + ") · " + c.ten + " (T = " + c.T + " " + c.dvEn + ")";
     $("chat").appendChild(o);
   });
 
