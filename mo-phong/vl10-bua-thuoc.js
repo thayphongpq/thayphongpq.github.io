@@ -45,8 +45,9 @@
     c.beginPath(); c.moveTo(x, y + dai); c.lineTo(x - 5, y + dai - 9); c.lineTo(x + 5, y + dai - 9); c.fill(); c.lineWidth = 1;
     c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = ben < 0 ? "right" : "left";
     c.fillStyle = "rgba(255,255,255,.85)"; const w = c.measureText(nhan).width + 6;
-    c.fillRect(ben < 0 ? x - 8 - w : x + 6, y + dai - 14, w, 16);
-    c.fillStyle = mau; c.fillText(nhan, ben < 0 ? x - 11 : x + 9, y + dai - 2);
+    const yc = y + Math.max(dai, 30);
+    c.fillRect(ben < 0 ? x - 8 - w : x + 6, yc - 14, w, 16);
+    c.fillStyle = mau; c.fillText(nhan, ben < 0 ? x - 11 : x + 9, yc - 2);
   }
 
   function ve() {
@@ -59,7 +60,7 @@
     const gc = c.createLinearGradient(30, 0, 54, 0); gc.addColorStop(0, "#6e4220"); gc.addColorStop(.5, "#a56d3b"); gc.addColorStop(1, "#6e4220");
     c.fillStyle = gc; c.fillRect(30, OY + 34, 24, SAN - OY - 34);
     c.fillStyle = "#17283b"; c.font = "italic 700 14px Cambria, serif"; c.textAlign = "left"; c.fillText("O", OX + 4, OY + 18);
-    c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.fillText(MP.t("mép bàn (điểm tựa)", "table edge (pivot)"), OX + 18, OY + 18);
+    c.font = "11px 'Be Vietnam Pro', Arial"; c.fillStyle = "#5b6b7a"; c.textAlign = "right"; c.fillText(MP.t("O: mép bàn (điểm tựa)", "O: table edge (pivot)"), OX - 8, OY - 14);
 
     // hệ thước – búa quay quanh O
     c.save(); c.translate(OX, OY); c.rotate(a);
@@ -113,7 +114,7 @@
       "<div><small>y<sub>G</sub></small><b>" + f(h.yG, 1) + " cm</b></div>" +
       "<div><small>M<sub>" + MP.t("thước", "ruler") + "</sub> " + MP.t("quanh O", "about O") + "</small><b>" + f(mT, 3) + " N·m</b></div>" +
       "<div><small>M<sub>" + MP.t("búa", "hammer") + "</sub> " + MP.t("quanh O", "about O") + "</small><b>" + f(mB, 3) + " N·m</b></div>" +
-      "<div><small>" + MP.t("Góc nghiêng của thước", "Tilt of the ruler") + "</small><b>" + f(Math.abs(a) * 180 / Math.PI, 1) + "° " + (Math.abs(a) < 0.002 ? "" : a > 0 ? MP.t("(đầu ngoài chúc xuống)", "(outer end down)") : MP.t("(đầu ngoài nâng lên)", "(outer end up)")) + "</b></div>" +
+      "<div><small>" + MP.t("Góc nghiêng (↑ đầu ngoài nâng, ↓ chúc)", "Tilt (↑ outer end up, ↓ down)") + "</small><b>" + f(Math.abs(a) * 180 / Math.PI, 1) + "°" + (Math.abs(a) < 0.002 ? "" : a > 0 ? " ↓" : " ↑") + "</b></div>" +
       "<div><small>" + MP.t("Hoành độ G hiện tại", "G's horizontal position now") + "</small><b>" + f(xg, 1) + " cm</b></div>";
     const vi = { yen: "Trọng tâm G nằm phía trong mép bàn (x_G < 0): tổng moment của trọng lực quanh O kéo thước ép xuống mặt bàn, nên thước nằm yên.", can: "G thấp hơn điểm tựa O: hệ quay một góc nhỏ tới khi G ở ngay dưới O. Khi đó tổng moment của trọng lực quanh O bằng 0 (moment của búa cân bằng moment của thước) và hệ cân bằng bền: lệch đi một chút thì moment lại kéo hệ trở về.", roi: "G lệch ra ngoài mép bàn và không thấp hơn O: moment của trọng lực làm hệ quay mãi, không có vị trí cân bằng nên hệ rơi." }[h.trang];
     const en = { yen: "G is on the table side of the edge (x_G < 0): the total moment of the weights about O presses the ruler onto the table, so it lies still.", can: "G is below the pivot O: the system turns a little until G is straight below O. The total moment of the weights about O is then zero (the hammer's moment balances the ruler's) and the equilibrium is stable: tip it a little and the moment pulls it back.", roi: "G is beyond the edge and not below O: the moment of the weight keeps turning the system outwards, so there is no balanced position." }[h.trang];
