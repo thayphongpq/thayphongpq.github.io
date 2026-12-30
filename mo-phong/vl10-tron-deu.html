@@ -23,6 +23,20 @@
       <div class="hop">
         <canvas id="cv" width="640" height="400" aria-label="Vật chuyển động tròn đều trên đĩa quay, vectơ vận tốc và gia tốc hướng tâm"></canvas>
       </div>
+      <div class="hop">
+        <h2><span class="vi">Gia tốc hướng tâm theo bán kính</span><span class="en">Centripetal acceleration against radius</span></h2>
+        <canvas id="dt" width="640" height="240" aria-label="Đồ thị gia tốc hướng tâm theo bán kính: đường lí thuyết với chu kì đang chọn và các điểm đã ghi"></canvas>
+        <div class="ket-qua" id="kq-dt"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>r (m)</th><th>T (s)</th><th>v (m/s)</th><th>a_ht (m/s²)</th><th>v²/r (m/s²)</th><th>F_ht (N)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+      </div>
     </section>
     <section>
       <div class="hop dieu-khien">
@@ -41,6 +55,8 @@
         <label class="dk-chon"><input type="checkbox" id="vec"> <span><span class="vi">Hiện vectơ vận tốc và gia tốc</span><span class="en">Show velocity and acceleration vectors</span></span></label>
         <div class="hang-nut">
           <button type="button" class="nut nut--ly" id="chay"><span class="vi">Tạm dừng</span><span class="en">Pause</span></button>
+          <button type="button" class="nut nut--phu" id="ghi"><span class="vi">Ghi số đo</span><span class="en">Record reading</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
         </div>
         <div class="so-lieu" id="so-lieu"></div>
       </div>
@@ -67,6 +83,6 @@
 <footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. ω = 2π/T, v = ωr, a = v²/r, F = ma. Đĩa quay ngược chiều kim đồng hồ. Vectơ gia tốc được giới hạn độ dài khi quá lớn.</span><span class="en dong">Simulation written for Góc Lý - Tin. ω = 2π/T, v = ωr, a = v²/r, F = ma. The disc turns anticlockwise. Very long acceleration arrows are capped.</span></footer>
 <script src="chung.js?v=5"></script>
 <script src="loi/co-hoc-10.js?v=1"></script>
-<script src="vl10-tron-deu.js?v=4"></script>
+<script src="vl10-tron-deu.js?v=5"></script>
 </body>
 </html>
