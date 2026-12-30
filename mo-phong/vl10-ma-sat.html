@@ -23,6 +23,16 @@
       <div class="hop">
         <canvas id="cv" width="640" height="330" aria-label="Khối gỗ trên mặt phẳng nghiêng có thước, cổng quang và các vectơ lực"></canvas>
       </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Mặt</span><span class="en">Surface</span></th><th>α</th><th>s (m)</th><th>t (s)</th><th>a = 2s/t² (m/s²)</th><th>μ</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
     </section>
     <section>
       <div class="hop dieu-khien">
@@ -47,16 +57,6 @@
           <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả khối gỗ</span><span class="en">Release</span></button>
           <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
         </div>
-      </div>
-      <div class="hop">
-        <h2><span class="vi">Bảng số liệu</span><span class="en">Data table</span></h2>
-        <div class="bang-cuon">
-          <table>
-            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th><span class="vi">Mặt</span><span class="en">Surface</span></th><th>α</th><th>s (m)</th><th>t (s)</th><th>a = 2s/t² (m/s²)</th><th>μ</th></tr></thead>
-            <tbody id="bang"></tbody>
-          </table>
-        </div>
-        <div class="ket-qua" id="kq"></div>
       </div>
       <div class="hop phieu">
         <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
