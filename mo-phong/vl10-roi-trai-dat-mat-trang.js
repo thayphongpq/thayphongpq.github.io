@@ -87,7 +87,7 @@
     const x = W / 2, y = 50;
     MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(x - 74, y, 148, 40, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.textAlign = "center"; c.font = "italic 20px 'Cambria Math', Cambria, serif"; c.fillText("h = ½ g t²", x, y + 27);
+    c.fillStyle = "#17202b"; c.textAlign = "center"; c.font = "italic 20px 'Cambria Math', Cambria, serif"; c.fillText("h = ½ g t²", x, y + 27, 136);
   }
   function ben(c, i) {
     const x0 = i ? 480 : 160, yTha = DAT - cao() * PX, k = vat.filter(function (o) { return o.ben === i; });

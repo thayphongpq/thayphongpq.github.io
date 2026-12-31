@@ -85,7 +85,7 @@
     const x = 24 + w, wc = 360;
     c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(x, 10, wc, 30, 7); c.fill(); c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17202b"; c.font = "italic 15px 'Cambria Math', Cambria, serif"; c.textAlign = "center";
-    c.fillText("n + ²³⁵U → ¹⁴¹Ba + ⁹²Kr + 3n + ≈ 200 MeV", x + wc / 2, 30);
+    c.fillText("n + ²³⁵U → ¹⁴¹Ba + ⁹²Kr + 3n + ≈ 200 MeV", x + wc / 2, 30, wc - 12);
   }
   function ve() {
     const c = ctx, g = c.createLinearGradient(0, 0, 0, H);

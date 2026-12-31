@@ -45,7 +45,7 @@
     c.fillStyle = ketHop() ? "#132a4a" : "#6b1d1d"; c.beginPath(); c.roundRect(tx, ty, w, 24, 12); c.fill(); c.strokeStyle = "#e3b04b"; c.lineWidth = 1.4; c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#fff"; c.fillText(ten, tx + w / 2, ty + 17);
     c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(tx, ty + 30, 200, 32, 7); c.fill(); c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("Δφ = " + (ketHop() ? MP.t("không đổi", "constant") : MP.t("thay đổi", "changing")), tx + 100, ty + 52);
+    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("Δφ = " + (ketHop() ? MP.t("không đổi", "constant") : MP.t("thay đổi", "changing")), tx + 100, ty + 52, 188);
     const c2 = ctxT; c2.imageSmoothingEnabled = true; c2.drawImage(anhT, 0, 0, 640, 400); // ảnh trung bình
     c2.fillStyle = "rgba(15,22,30,.8)"; c2.beginPath(); c2.roundRect(10, 10, 250, 24, 6); c2.fill();
     c2.fillStyle = "#fff"; c2.font = "600 12px 'Be Vietnam Pro', Arial"; c2.textAlign = "left"; c2.fillText(MP.t("Năng lượng trung bình (sáng = mạnh)", "Average energy (bright = strong)"), 18, 26, 236);

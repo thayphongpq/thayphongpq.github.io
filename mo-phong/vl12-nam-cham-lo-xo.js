@@ -111,7 +111,7 @@
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 24 + w / 2, 34);
     MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(24, 48, 150, 46, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 22px 'Cambria Math', Cambria, serif"; c.fillText("e = − ΔΦ/Δt", 99, 79);
+    c.fillStyle = "#17202b"; c.font = "italic 22px 'Cambria Math', Cambria, serif"; c.fillText("e = − ΔΦ/Δt", 99, 79, 138);
   }
   function ve() {
     const c = ctx; nen(c);
