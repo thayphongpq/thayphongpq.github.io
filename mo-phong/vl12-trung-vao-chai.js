@@ -74,14 +74,14 @@
     }
     // mũi tên lực
     if (trangThai === 1 || trangThai === 2) { const L = Math.min(110, F() * 5);
-      if (L > 4) { c.strokeStyle = "#c92a2a"; c.fillStyle = "#c92a2a"; c.lineWidth = 4; const y1 = ty - 80; c.beginPath(); c.moveTo(cx + 46, y1); c.lineTo(cx + 46, y1 + L); c.stroke();
+      if (L > 4) { c.strokeStyle = "#c92a2a"; c.fillStyle = "#c92a2a"; c.lineWidth = 4; const y1 = ty - 48 - L; c.beginPath(); c.moveTo(cx + 46, y1); c.lineTo(cx + 46, y1 + L); c.stroke();
         c.beginPath(); c.moveTo(cx + 38, y1 + L); c.lineTo(cx + 54, y1 + L); c.lineTo(cx + 46, y1 + L + 12); c.fill(); c.lineWidth = 1;
         c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText("F = " + chu(F(), 1) + " N", cx + 60, y1 + L / 2 + 4); } }
     // nhiệt kế + áp kế
     c.textAlign = "left"; c.font = "13px 'Be Vietnam Pro', Arial"; c.fillStyle = "#132a4a";
-    const dong = [MP.t("Nhiệt độ khí", "Air temperature") + ": " + chu(T() - 273, 0) + " °C", MP.t("Áp suất trong chai", "Pressure inside") + ": " + chu(p(), 1) + " kPa", MP.t("Áp suất ngoài", "Outside") + ": " + chu(P0, 1) + " kPa"];
-    MP.bong(c, .5); c.fillStyle = "rgba(255,255,255,.88)"; c.beginPath(); c.roundRect(400, 150, 226, 74, 8); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#132a4a"; dong.forEach(function (d, i) { c.fillText(d, 410, 172 + i * 22, 208); });
+    const dong = [MP.t("Nhiệt độ khí", "Air") + ": " + chu(T() - 273, 0) + " °C", MP.t("Áp suất trong", "Inside") + ": " + chu(p(), 1) + " kPa", MP.t("Áp suất ngoài", "Outside") + ": " + chu(P0, 1) + " kPa"];
+    MP.bong(c, .5); c.fillStyle = "rgba(255,255,255,.88)"; c.beginPath(); c.roundRect(386, 150, 244, 74, 8); c.fill(); MP.bong(c, 0);
+    c.fillStyle = "#132a4a"; dong.forEach(function (d, i) { c.fillText(d, 396, 172 + i * 22, 226); });
     // thẻ tiêu đề + công thức
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Trứng chui vào chai", "Egg into a bottle"), w = c.measureText(ten).width + 28;
