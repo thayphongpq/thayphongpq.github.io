@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Búa và lông chim rơi trên Trái Đất và trên Mặt Trăng | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thả cùng lúc một chiếc búa và một chiếc lông chim trên Trái Đất (có hoặc không có không khí) và trên Mặt Trăng (Sao Hoả, Sao Mộc): đồng hồ đo thời gian rơi, so sánh với h = ½gt²; trong chân không mọi vật rơi như nhau (Vật lí 10, Bài 10). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Búa và lông chim rơi trên Trái Đất và trên Mặt Trăng</span><span class="en">A hammer and a feather falling on Earth and on the Moon</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 10: Sự rơi tự do</span><span class="en dong">Physics 10 – Lesson 10: Free fall</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="480" aria-label="Hai giá thả cạnh nhau: bên trái trên Trái Đất, bên phải trên Mặt Trăng; mỗi bên thả cùng lúc một chiếc búa và một chiếc lông chim từ cùng độ cao, có thước đo độ cao và hai đồng hồ bấm giờ; giữa có thẻ công thức h = ½gt²"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="h"><span><span class="vi">Độ cao thả</span><span class="en">Drop height</span>, h</span><output id="h-ra">1,50 m</output></label>
+          <input type="range" id="h" min="0.5" max="2" step="0.1" value="1.5">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="khi" checked> <span><span class="vi">Trên Trái Đất có không khí</span><span class="en">Air on Earth</span></span></label>
+        <label for="noi"><span class="vi">Bên phải đặt ở</span><span class="en">Right-hand side is on</span></label>
+        <select id="noi"><option value="trang" selected>Mặt Trăng · the Moon</option><option value="hoa">Sao Hoả · Mars</option><option value="moc">Sao Mộc · Jupiter</option></select>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả cùng lúc</span><span class="en">Drop together</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy rằng trong chân không mọi vật rơi với cùng gia tốc; không khí làm vật nhẹ, xốp rơi chậm; thời gian rơi t = √(2h/g) phụ thuộc g của nơi làm thí nghiệm.</span><span class="en dong">See that in a vacuum everything falls with the same acceleration; air makes light, fluffy objects fall slowly; the fall time t = √(2h/g) depends on g where the experiment is done.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để h = 1,50 m, có không khí trên Trái Đất. Bấm Thả cùng lúc, ghi bốn số trên đồng hồ.</span><span class="en dong">Set h = 1.50 m with air on Earth. Press Drop together and note the four timer readings.</span></li>
+          <li><span class="vi">Bỏ dấu chọn không khí, thả lại. So sánh thời gian rơi của búa và lông chim trên Trái Đất.</span><span class="en dong">Untick Air on Earth and drop again. Compare the fall times of the hammer and the feather on Earth.</span></li>
+          <li><span class="vi">Dùng thời gian đo trên Mặt Trăng tính g<sub>Mặt Trăng</sub> = 2h/t². Đổi sang Sao Hoả, Sao Mộc và làm lại.</span><span class="en dong">Use the time measured on the Moon to work out g<sub>Moon</sub> = 2h/t². Switch to Mars and Jupiter and repeat.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Năm 1971, phi hành gia David Scott thả búa và lông chim trên Mặt Trăng. Kết quả thế nào, và nó chứng tỏ điều gì?</span><span class="en dong">In 1971 the astronaut David Scott dropped a hammer and a feather on the Moon. What happened, and what does it show?</span></li>
+          <li><span class="vi">Vì sao trên Trái Đất lông chim rơi gần như đều sau một đoạn ngắn?</span><span class="en dong">Why does the feather on Earth fall at an almost steady speed after a short distance?</span></li>
+          <li><span class="vi">Cùng độ cao, thời gian rơi trên Mặt Trăng gấp bao nhiêu lần trên Trái Đất? Giải thích bằng công thức.</span><span class="en dong">From the same height, how many times longer does the fall take on the Moon than on Earth? Explain with the formula.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. g: Trái Đất 9,8 m/s², Mặt Trăng 1,62 m/s², Sao Hoả 3,71 m/s², Sao Mộc 24,79 m/s². Lực cản không khí tính theo F = k·v² với tốc độ giới hạn của lông chim khoảng 0,6 m/s và của búa khoảng 45 m/s. Lông chim được vẽ lắc lư cho giống thật, chuyển động theo phương thẳng đứng vẫn được tính đúng.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. g: Earth 9.8 m/s², Moon 1.62 m/s², Mars 3.71 m/s², Jupiter 24.79 m/s². Air resistance uses F = k·v² with a terminal speed of about 0.6 m/s for the feather and about 45 m/s for the hammer. The feather is drawn swaying to look real; its vertical motion is still worked out properly.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-roi-trai-dat-mat-trang.js?v=1"></script>
+</body>
+</html>
