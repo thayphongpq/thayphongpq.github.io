@@ -164,6 +164,7 @@
     { ten: "Quả cầu dao động giữa hai bản tụ – chuông tĩnh điện", lop: "11", bai: "Bài 18", tep: "vl11-qua-cau-giua-hai-ban.html", anh: "qua-cau-giua-hai-ban.svg" },
     { ten: "Thế năng điện – điện thế – hiệu điện thế", lop: "11", bai: "Bài 19, 20", tep: "vl11-dien-the.html", anh: "dien-the.svg" },
     { ten: "Tụ điện – điện dung, ghép tụ, năng lượng", lop: "11", bai: "Bài 21", tep: "vl11-tu-dien.html", anh: "tu-dien.svg" },
+    { ten: "Tụ điện nạp rồi phóng qua đèn LED – năng lượng tụ điện", lop: "11", bai: "Bài 21", tep: "vl11-tu-dien-den-led.html", anh: "tu-dien-den-led.svg" },
     { ten: "Cường độ dòng điện – tốc độ trôi của electron", lop: "11", bai: "Bài 22", tep: "vl11-cuong-do-dong-dien.html", anh: "cuong-do-dong-dien.svg" },
     { ten: "Bàn lắp mạch điện một chiều (3D)", lop: "11", bai: "Bài 22, 23", tep: "vl11-mach-dien.html", anh: "mach-dien.svg" },
     { ten: "Điện trở – định luật Ohm", lop: "11", bai: "Bài 23", tep: "vl11-dinh-luat-ohm.html", anh: "dinh-luat-ohm.svg" },

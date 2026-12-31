@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Tụ điện nạp rồi phóng qua đèn LED – năng lượng tụ điện | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng nạp tụ điện hoá bằng pin 9 V rồi gạt khoá cho tụ phóng điện qua đèn LED: đèn sáng rồi mờ dần; vôn kế, đồ thị hiệu điện thế theo thời gian, điện tích Q = CU và năng lượng W = ½CU² (Vật lí 11, Bài 21). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Tụ điện nạp rồi phóng qua đèn LED</span><span class="en">Charging a capacitor and lighting an LED</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 21: Tụ điện (điện dung, năng lượng của tụ điện)</span><span class="en dong">Physics 11 – Lesson 21: Capacitors (capacitance and stored energy)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Mạch gồm pin 9 V, khoá đảo hai vị trí nạp và phóng, tụ điện hoá màu xanh có vạch mức điện tích, vôn kế số, điện trở và đèn LED đỏ phát sáng khi tụ phóng điện"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Hiệu điện thế của tụ theo thời gian</span><span class="en">Capacitor voltage over time</span></h2>
+        <canvas id="cd" width="640" height="220" aria-label="Đồ thị hiệu điện thế tụ tăng nhanh khi nạp rồi giảm dần khi phóng, đường nét đứt ở 1,8 V là mức LED tắt"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="c"><span><span class="vi">Điện dung của tụ</span><span class="en">Capacitance</span>, C</span><output id="c-ra">4700 μF</output></label>
+          <input type="range" id="c" min="470" max="9400" step="470" value="4700">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Điện trở nối với LED</span><span class="en">Resistor in series with the LED</span>, R</span><output id="r-ra">1000 Ω</output></label>
+          <input type="range" id="r" min="100" max="2000" step="100" value="1000">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="nap"><span class="vi">Gạt khoá: nạp</span><span class="en">Switch: charge</span></button>
+          <button type="button" class="nut nut--ly" id="phong"><span class="vi">Gạt khoá: phóng</span><span class="en">Switch: discharge</span></button>
+          <button type="button" class="nut nut--phu" id="ho"><span class="vi">Để hở mạch</span><span class="en">Open circuit</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy tụ điện tích điện tích và năng lượng, rồi giải phóng năng lượng đó làm sáng đèn; vận dụng Q = CU, W = ½CU².</span><span class="en dong">See a capacitor store charge and energy, then release that energy to light a lamp; use Q = CU and W = ½CU².</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Nạp tụ 4700 μF tới 9 V. Ghi điện tích và năng lượng.</span><span class="en dong">Charge the 4700 μF capacitor to 9 V. Write down the charge and the energy.</span></li>
+          <li><span class="vi">Gạt sang phóng. Đo thời gian LED còn sáng.</span><span class="en dong">Switch to discharge. Time how long the LED stays lit.</span></li>
+          <li><span class="vi">Đổi C hoặc R rồi lặp lại. Thời gian đèn sáng phụ thuộc thế nào vào C và R?</span><span class="en dong">Change C or R and repeat. How does the glowing time depend on C and R?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tụ 4700 μF nạp tới 9 V. Tính điện tích và năng lượng của tụ.</span><span class="en dong">A 4700 μF capacitor is charged to 9 V. Find its charge and stored energy.</span></li>
+          <li><span class="vi">Vì sao khi để hở mạch, hiệu điện thế của tụ gần như không đổi?</span><span class="en dong">Why does the voltage hardly change when the circuit is left open?</span></li>
+          <li><span class="vi">Nêu một ứng dụng tụ điện để tích năng lượng (ví dụ đèn flash máy ảnh).</span><span class="en dong">Give one use of a capacitor for storing energy, such as a camera flash.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Pin lí tưởng 9 V nạp qua điện trở 100 Ω; LED đỏ coi như có điện áp mở 1,8 V; độ sáng của đèn vẽ theo dòng điện. Không nối tụ điện hoá ngược cực khi làm thí nghiệm thật.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. An ideal 9 V battery charges through 100 Ω; the red LED is taken to switch on at 1.8 V; the glow is drawn from the current. Never connect an electrolytic capacitor the wrong way round in a real experiment.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-tu-dien-den-led.js?v=1"></script>
+</body>
+</html>
