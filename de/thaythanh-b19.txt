@@ -43,7 +43,7 @@ Câu 6. Một khung dây dẫn phẳng gồm $N$ vòng dây, diện tích khung 
 A. $\omega$NBS
 B. $NBS/\omega$
 *C. $\omega NBS/\sqrt{2}$
-D. $\omega$NBS.
+D. $\sqrt{2}\,\omega NBS$.
 Lời giải: Giá trị hiệu dụng của suất điện động cảm ứng: $E = \frac{E_{0}}{\sqrt{2}} = \frac{\omega NBS}{\sqrt{2}}$. **Chọn C**
 
 Câu 7. Một khung dây dẫn phẳng quay với tốc độ không đổi quanh trục đối xứng của nó trong một từ trường đều. Tại thời điểm mặt phẳng của khung dây song song với đường sức từ thì
@@ -225,9 +225,9 @@ Hình: de/hinh/thaythanh-b19-h21.png
 
 Câu 6. Biết biểu thức từ thông qua một khung dây dẫn là $\Phi = 4cos(100\pi t)(Wb)$. Biết khung có điện trở $R = 100\Omega$. Hỏi trong khoảng thời gian bằng 400 lần chu kì của từ thông thì nhiệt lượng toả ra trên khung bằng bao nhiêu kJ (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 63,2
-Lời giải: (V)
-(V)
-(W)
+Lời giải: $\Phi_0 = 4$ Wb, $\omega = 100\pi$ rad/s ⇒ $E_0 = \omega\Phi_0 = 400\pi$ V, $E = \frac{E_0}{\sqrt{2}} = 200\sqrt{2}\pi$ V.
+Công suất toả nhiệt $P = \frac{E^2}{R} = \frac{(200\sqrt{2}\pi)^2}{100} = 800\pi^2 \approx 7896$ W.
+$T = \frac{2\pi}{\omega} = 0,02$ s ⇒ $t = 400T = 8$ s ⇒ $Q = Pt = 6400\pi^2 \approx 63\,165$ J $\approx 63,2$ kJ.
 Trả lời ngắn: 63,2
 Hình: de/hinh/thaythanh-b19-h22.png
 Hình: de/hinh/thaythanh-b19-h23.png
