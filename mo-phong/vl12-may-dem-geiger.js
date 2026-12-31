@@ -68,7 +68,7 @@
     const c = ctd; MP.nenDoThi(c, 640, 240);
     const diem = bang.map(function (r) { return [1 / (r[0] * r[0]) * 1000, r[2]]; });
     const xM = Math.max(1, Math.ceil(Math.max.apply(null, diem.map(function (p) { return p[0]; }).concat([1])) * 1.1)), yM = Math.max(5, Math.ceil(Math.max.apply(null, diem.map(function (p) { return p[1]; }).concat([1])) * 1.1));
-    MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 0, xMax: xM, yMin: 0, yMax: yM, tenX: "1000/d² (cm⁻²)", tenY: MP.t("xung/s", "counts/s") },
+    MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 0, xMax: xM, yMin: 0, yMax: yM, tenX: "1000/d² (cm⁻²)", soLeX: 1, tenY: MP.t("xung/s", "counts/s") },
       [{ diem: [[0, NEN], [xM, NEN + A * xM / 1000]], mau: "#adb5bd", day: 1.5, net: [6, 4] }, { diem: diem, mau: "#c92a2a", kieu: "diem" }]);
     c.fillStyle = "#495057"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Các điểm đo nằm quanh một đường thẳng: tốc độ đếm tỉ lệ với 1/d²", "The points lie close to a straight line: the count rate is proportional to 1/d²"), 70, 230, 540);
   }
