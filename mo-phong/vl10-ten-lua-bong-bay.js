@@ -47,8 +47,8 @@
     MP.kimLoai(c, X0 - 14, YD - 6, 8, H - 40 - YD + 6, false); MP.kimLoai(c, XK + 6, YD - 6, 8, H - 40 - YD + 6, false);
     c.strokeStyle = "#495057"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(X0 - 10, YD); c.lineTo(XK + 10, YD); c.stroke(); c.lineWidth = 1;
     // thước trên sàn
-    c.fillStyle = "#f2d16b"; c.fillRect(X0, H - 64, XK - X0, 16); c.fillStyle = "#3b2a14"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    for (let d = 0; d <= LDAY + 1e-9; d += 0.25) { const px = X0 + d * K; c.fillRect(px, H - 64, 1, Math.round(d * 4) % 4 === 0 ? 10 : 5); if (Math.round(d * 4) % 4 === 0) c.fillText(chu(d, 0) + " m", px, H - 50); }
+    c.fillStyle = "#f2d16b"; c.fillRect(X0, H - 64, XK - X0, 16); c.fillStyle = "#3b2a14"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
+    for (let d = 0; d <= LDAY + 1e-9; d += 0.25) { const px = X0 + d * K; c.fillRect(px, H - 64, 1, Math.round(d * 4) % 4 === 0 ? 10 : 5); if (Math.round(d * 4) % 4 === 0 && d < LDAY - 0.1) c.fillText(chu(d, 0) + " m", px + 3, H - 50); }
     // luồng khí phụt ra
     khoi.forEach(function (k) { const px = X0 + k[0] * K - 30 - k[1] * 160, a = 0.35 * (1 - k[1] / 0.5); c.fillStyle = "rgba(255,255,255," + a + ")"; c.beginPath(); c.arc(px, YD + 30 + (Math.random() - 0.5) * 8, 4 + k[1] * 20, 0, 7); c.fill(); });
     // bóng bay + ống hút
