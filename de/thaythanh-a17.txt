@@ -223,13 +223,13 @@ $$i = \frac{e}{R} = \frac{100}{20} = 5A$$
 Câu 5. Nội dung câu 5 và 6: Do sơ suất của nhân viên kỹ thuật, một bệnh nhân đeo một chiếc vòng cổ bằng vàng có dạng vòng tròn với đường kính $d = 18\text{ }cm$ khi chụp cộng hưởng từ (MRI). Điện trở của vòng cổ là $R = 2,{26.10}^{- 4}\Omega$. Trong quá trình chụp, từ trường tạo ra bởi máy MRI có phương vuông góc với vòng cổ, độ lớn tăng đều từ 1,0T đến 1,8T trong thời gian 1,2 s.
 Từ thông qua vòng cổ tại thời điểm cảm ứng từ có độ lớn $B = 1,5\text{ }T$ là bao nhiêu mWb (kết quả được làm tròn đến hàng phần mười)?
 Đáp án: 38,2
-Lời giải: Đáp án: 38,2
+Lời giải: $S = \dfrac{\pi d^2}{4} = \dfrac{\pi\cdot 0{,}18^2}{4} \approx 2{,}545\cdot 10^{-2}$ m²; $\Phi = BS = 1{,}5\cdot 2{,}545\cdot 10^{-2} \approx 3{,}82\cdot 10^{-2}$ Wb $\approx 38{,}2$ mWb.
 Hình: de/hinh/thaythanh-a17-h7.png
 Hình: de/hinh/thaythanh-a17-h8.png
 
 Câu 6. Nội dung câu 5 và 6: Do sơ suất của nhân viên kỹ thuật, một bệnh nhân đeo một chiếc vòng cổ bằng vàng có dạng vòng tròn với đường kính $d = 18\text{ }cm$ khi chụp cộng hưởng từ (MRI). Điện trở của vòng cổ là $R = 2,{26.10}^{- 4}\Omega$. Trong quá trình chụp, từ trường tạo ra bởi máy MRI có phương vuông góc với vòng cổ, độ lớn tăng đều từ 1,0T đến 1,8T trong thời gian 1,2 s.
 Công suất tỏa nhiệt trên vòng cổ do dòng điện cảm ứng gây ra trong suốt thời gian chụp MRI là bao nhiêu W (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 1,27
-Lời giải: Đáp án: 1,27
+Lời giải: $e = \dfrac{\Delta B\cdot S}{\Delta t} = \dfrac{(1{,}8 - 1{,}0)\cdot 2{,}545\cdot 10^{-2}}{1{,}2} \approx 1{,}70\cdot 10^{-2}$ V; $P = \dfrac{e^2}{R} = \dfrac{(1{,}70\cdot 10^{-2})^2}{2{,}26\cdot 10^{-4}} \approx 1{,}27$ W.
 Hình: de/hinh/thaythanh-a17-h9.png
 Hình: de/hinh/thaythanh-a17-h10.png

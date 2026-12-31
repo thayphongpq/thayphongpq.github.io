@@ -193,18 +193,17 @@ d) Sai: Vì nhiệt độ trong A lớn hơn trong B nên các phân tử trong 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
 Câu 1. Một cục sắt có nhiệt dung riêng 460 J/(kg.K) sau khi nhận nhiệt lượng 5980 J thì nhiệt độ của nó tăng thêm 20 °C. Khối lượng của cục sắt này tính theo kg là bao nhiêu?
 Đáp án: 0,65
-Lời giải: Đáp án: 0,65
+Lời giải: $Q = mc\Delta t \Rightarrow m = \dfrac{Q}{c\Delta t} = \dfrac{5980}{460\cdot 20} = 0{,}65$ kg.
 Hình: de/hinh/thaythanh-a18-h12.png
 
 Câu 2. Một khối khí lí tưởng trong một xi lanh nhận nhiệt lượng 120 J, khí dãn nở thực hiện một công 80 J đẩy pit tông. Độ biến thiên nội năng của khí trong cả quá trình bao nhiêu J?
 Đáp án: 40
-Lời giải: Đáp án: 40
+Lời giải: Khí nhận nhiệt $Q = 120$ J, khí thực hiện công nên $A = -80$ J; $\Delta U = Q + A = 120 - 80 = 40$ J.
 Hình: de/hinh/thaythanh-a18-h13.png
 
 Câu 3. Một lượng khí lí tưởng có thể tích không đổi, khi nhiệt độ tăng từ -8°C lên 45°C thì áp suất của khí tăng lên bao nhiêu lần (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 1,2
-Lời giải: Đẳng tích
-Đáp án: 1,2
+Lời giải: Đẳng tích: $\dfrac{p_2}{p_1} = \dfrac{T_2}{T_1} = \dfrac{45 + 273}{-8 + 273} = \dfrac{318}{265} \approx 1{,}2$ lần.
 Hình: de/hinh/thaythanh-a18-h14.png
 
 Câu 4. Khoảng thời gian giữa hai lần liên tiếp cường độ dòng điện xoay chiều trong gia đình Việt Nam bằng 0 là bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?
@@ -216,11 +215,11 @@ Hình: de/hinh/thaythanh-a18-h15.png
 Câu 5. Nội dung câu 5 và 6: Một dây dẫn dài 50 cm mang dòng điện được đặt vuông góc với một từ trường có $B = 5mT$.
 Nếu trong mỗi giây có $10^{18}$ electron đi qua tiết diện thẳng của dây dẫn thì cường độ dòng điện là bao nhiêu ampe (A) (làm tròn kết quả đến chữ số hàng phần trăm)?
 Đáp án: 0,16
-Lời giải: Đáp án: 0,16
+Lời giải: $I = \dfrac{q}{t} = \dfrac{N e}{t} = \dfrac{10^{18}\cdot 1{,}6\cdot 10^{-19}}{1} = 0{,}16$ A.
 Hình: de/hinh/thaythanh-a18-h16.png
 
 Câu 6. Nội dung câu 5 và 6: Một dây dẫn dài 50 cm mang dòng điện được đặt vuông góc với một từ trường có $B = 5mT$.
-Độ lớn lực từ tác dụng lên dây dẫn là bao nhiêu mN (làm tròn kết quả đến chữ số hàng phần mười)?
+Trong mỗi giây có $10^{18}$ electron đi qua tiết diện thẳng của dây dẫn. Độ lớn lực từ tác dụng lên dây dẫn là bao nhiêu mN (làm tròn kết quả đến chữ số hàng phần mười)?
 Đáp án: 0,4
-Lời giải: Đáp án: 0,4
+Lời giải: $I = \dfrac{q}{t} = 10^{18}\cdot 1{,}6\cdot 10^{-19} = 0{,}16$ A; $F = BIl = 5\cdot 10^{-3}\cdot 0{,}16\cdot 0{,}5 = 4\cdot 10^{-4}$ N $= 0{,}4$ mN.
 Hình: de/hinh/thaythanh-a18-h17.png
