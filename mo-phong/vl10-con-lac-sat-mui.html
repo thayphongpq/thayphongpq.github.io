@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc quả nặng thả sát mũi – bảo toàn cơ năng | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc quả nặng 7 kg thả từ sát mũi một bạn đứng yên: quả nặng quay về không vượt quá chỗ thả vì cơ năng không tự tăng; nếu đẩy thêm lúc thả thì quả nặng đập vào mặt; cột động năng, thế năng, cơ năng (Vật lí 10, Bài 25, 26). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc quả nặng thả sát mũi</span><span class="en">A heavy pendulum let go at the nose</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 25: Động năng, thế năng · Bài 26: Cơ năng và định luật bảo toàn cơ năng</span><span class="en dong">Physics 10 – Lesson 25: Kinetic and potential energy · Lesson 26: Mechanical energy and its conservation</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Quả nặng màu tím treo bằng dây dài từ giá trên trần, chạm mũi một bạn đứng yên bên trái; đường nét đứt đỏ đánh dấu độ cao lúc thả; ba cột năng lượng Wt, Wđ, W ở góc trái"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="goc"><span><span class="vi">Góc lệch lúc thả</span><span class="en">Release angle</span></span><output id="goc-ra">30°</output></label>
+          <input type="range" id="goc" min="15" max="45" step="5" value="30">
+        </div>
+        <div class="dk-dong">
+          <label for="day"><span><span class="vi">Tốc độ đẩy thêm lúc thả</span><span class="en">Extra push at release</span></span><output id="day-ra">0,0 m/s</output></label>
+          <input type="range" id="day" min="0" max="2" step="0.2" value="0">
+        </div>
+        <label for="can"><span class="vi">Lực cản không khí</span><span class="en">Air drag</span></label>
+        <select id="can"><option value="0">Không có · None</option><option value="0.004" selected>Nhỏ · Small</option><option value="0.02">Lớn · Large</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả quả nặng</span><span class="en">Let go</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy động năng và thế năng chuyển hoá cho nhau, cơ năng không tự tăng; giải thích vì sao bạn đứng yên không bị quả nặng đập vào mặt.</span><span class="en dong">See kinetic and potential energy change into each other while the total never grows on its own; explain why the student who stands still is not hit.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Thả với góc 30°, không đẩy. Quả nặng quay về tới đâu?</span><span class="en dong">Let go at 30° with no push. How far back does the ball come?</span></li>
+          <li><span class="vi">Chọn "Không có" lực cản rồi thả lại. So sánh độ cao khi quay về.</span><span class="en dong">Choose no air drag and let go again. Compare the height on the way back.</span></li>
+          <li><span class="vi">Đẩy thêm 1 m/s lúc thả. Điều gì xảy ra? Giải thích bằng cơ năng.</span><span class="en dong">Add a 1 m/s push. What happens? Explain using energy.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Quả nặng 7 kg thả từ độ cao 40 cm so với điểm thấp nhất. Tính tốc độ ở điểm thấp nhất (bỏ qua lực cản).</span><span class="en dong">A 7 kg ball is let go 40 cm above its lowest point. Find its speed at the bottom, ignoring drag.</span></li>
+          <li><span class="vi">Vì sao bạn đứng yên không được nhích người về phía trước?</span><span class="en dong">Why must the student not lean forward?</span></li>
+          <li><span class="vi">Sau nhiều lần dao động quả nặng dừng lại. Cơ năng đã chuyển thành dạng năng lượng nào?</span><span class="en dong">After many swings the ball stops. What has the mechanical energy turned into?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Quả nặng 7 kg, dây dài 3 m, g = 9,8 m/s²; lực cản tỉ lệ với bình phương tốc độ. Không làm thí nghiệm này với quả nặng thật khi không có giáo viên.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 7 kg ball on a 3 m rope, g = 9.8 m/s²; drag grows with the square of the speed. Never try this with a real heavy ball without a teacher.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-con-lac-sat-mui.js?v=1"></script>
+</body>
+</html>
