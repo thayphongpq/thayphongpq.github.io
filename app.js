@@ -167,6 +167,7 @@
     { ten: "Thực hành: nhiệt lượng kế, oát kế – đo c, λ, L", lop: "12", bai: "Bài 4, 5, 6", tep: "vl12-nhiet-luong-ke.html", anh: "nhiet-luong-ke.svg" },
     { ten: "Chuyển động Brown", lop: "12", bai: "Bài 8", tep: "vl12-chuyen-dong-brown.html", anh: "chuyen-dong-brown.svg" },
     { ten: "Định luật Boyle và định luật Charles (khí lí tưởng)", lop: "12", bai: "Bài 9–10", tep: "vl12-khi-li-tuong.html", anh: "khi-li-tuong.svg" },
+    { ten: "Quả bóng bay trong chuông hút chân không – định luật Boyle", lop: "12", bai: "Bài 9", tep: "vl12-bong-bay-chuong-hut.html", anh: "bong-bay-chuong-hut.svg" },
     { ten: "Xi lanh – áp kế – đồ thị p-V (3D)", lop: "12", bai: "Bài 9–11", tep: "vl12-xi-lanh-pv.html", anh: "xi-lanh-pv.svg" },
     { ten: "Phương trình trạng thái của khí lí tưởng", lop: "12", bai: "Bài 11", tep: "vl12-phuong-trinh-trang-thai.html", anh: "phuong-trinh-trang-thai.svg" },
     { ten: "Áp suất khí theo mô hình động học phân tử", lop: "12", bai: "Bài 12", tep: "vl12-ap-suat-khi.html", anh: "ap-suat-khi.svg" },
