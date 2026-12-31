@@ -55,11 +55,11 @@
     c.fillStyle = "rgba(255,255,255,.5)"; c.fillRect(cx - 16, top + 6, 4, day - top - 12);
     // vạch chia trên ống
     c.fillStyle = "#132a4a"; c.font = "9px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    for (let k = 0; k <= 12; k += 2) { const y = day - k / 100 * K; c.fillRect(cx + 22, y, 6, 1); c.fillText(k + " cm", cx + 30, y + 3); }
+    for (let k = 0; k <= 12; k += 2) { const y = day - k / 100 * K; c.fillRect(cx + 22, y, 6, 1); c.fillText(k + " cm", cx + 32, y + 3); }
     // pít-tông và tay ấn
     c.fillStyle = "#212529"; c.fillRect(cx - 18, yP - 10, 36, 10); c.fillStyle = "#c92a2a"; c.fillRect(cx - 18, yP - 3, 36, 3);
     MP.kimLoai(c, cx - 4, yP - 120, 8, 110, false);
-    MP.bong(c, .5); c.fillStyle = "#343a40"; c.beginPath(); c.roundRect(cx - 40, yP - 134, 80, 16, 6); c.fill(); MP.bong(c, 0);
+    MP.bong(c, .5); c.fillStyle = "#343a40"; c.beginPath(); c.roundRect(cx - 28, yP - 134, 56, 16, 6); c.fill(); MP.bong(c, 0);
     if (chay && tg < tN()) { c.fillStyle = "#c92a2a"; c.beginPath(); c.moveTo(cx - 8, yP - 170); c.lineTo(cx + 8, yP - 170); c.lineTo(cx + 8, yP - 152); c.lineTo(cx + 15, yP - 152); c.lineTo(cx, yP - 138); c.lineTo(cx - 15, yP - 152); c.lineTo(cx - 8, yP - 152); c.fill(); }
     // nhiệt kế số
     MP.bong(c, .5); c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(430, 160, 190, 92, 8); c.fill(); MP.bong(c, 0);
@@ -72,14 +72,14 @@
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 16 + w / 2, 32);
     MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(W - 216, 14, 200, 62, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("ΔU = A + Q", W - 116, 38); c.fillText(MP.t("nén nhanh: Q ≈ 0", "fast push: Q ≈ 0"), W - 116, 64, 186);
+    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("ΔU = A + Q", W - 116, 38); c.fillText(MP.t("nén nhanh: Q ≈ 0", "fast: Q ≈ 0"), W - 116, 64, 186);
   }
   function veDo() {
     const c = ctd; MP.nenDoThi(c, 640, 220);
     const xM = Math.max(1, Math.ceil((tN() + 1.2) * 10) / 10);
     MP.doThi(c, { x: 56, y: 16, w: 560, h: 170 }, { xMin: 0, xMax: xM, yMin: 0, yMax: 600, tenX: "t (s)", tenY: "t (°C)", soLeX: 1 },
       [{ diem: [[0, 230], [xM, 230]], mau: "#e8590c", day: 1.5, net: [6, 4] }, { diem: ghi, mau: "#c92a2a", day: 2.5 }]);
-    c.fillStyle = "#e8590c"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Bông bắt cháy ≈ 230 °C", "Cotton ignites ≈ 230 °C"), 70, 206);
+    c.fillStyle = "#e8590c"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText(MP.t("Bông bắt cháy ≈ 230 °C", "Cotton ignites ≈ 230 °C"), 610, 186 - 170 * 230 / 600 - 6);
   }
   function capNhat() {
     $("ts-ra").textContent = chu(tsn(), 0) + " : 1"; $("tn-ra").textContent = chu(tN(), 2) + " s";
