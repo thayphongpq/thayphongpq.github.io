@@ -130,7 +130,7 @@
       o(hai("Số phân hạch", "Fissions"), String(tongPH)) +
       o(hai("Năng lượng toả ra", "Energy released"), chu(tongPH * 200, 0) + " MeV") +
       o(hai("Hệ số nhân k (đo)", "Multiplication factor k (measured)"), k === null ? "—" : chu(k, 2)) +
-      o(hai("Nơtron bị mất", "Neutrons lost"), hai("U-238: " + mat.u238 + ", thanh: " + mat.thanh + ", bay ra: " + mat.ra, "U-238: " + mat.u238 + ", rods: " + mat.thanh + ", escaped: " + mat.ra));
+      o(hai("Nơtron mất: U-238 / thanh / bay ra", "Neutrons lost: U-238 / rods / escaped"), mat.u238 + " / " + mat.thanh + " / " + mat.ra);
     let kq = "";
     if (k !== null && !chay && theHe.length) kq = k < 0.9 ? hai("k &lt; 1: mỗi thế hệ ít phân hạch hơn thế hệ trước, phản ứng tự tắt (dưới tới hạn).", "k &lt; 1: each generation has fewer fissions than the one before, so the reaction dies out (subcritical).")
       : k <= 1.15 ? hai("k ≈ 1: số phân hạch gần như không đổi qua các thế hệ, phản ứng được duy trì đều như trong lò phản ứng (tới hạn).", "k ≈ 1: the number of fissions stays about the same each generation, so the reaction keeps going steadily, as in a reactor (critical).")
@@ -138,7 +138,8 @@
     $("kq").innerHTML = kq;
   }
   $("ban").addEventListener("click", function () {
-    if (!chay && !nt.length && !manh.length && !loe.length) { if (tongPH || mat.ra || mat.u238 || mat.thanh) datLai(); nt.push({ x: 8, y: Y0 + 5 * BUOC + 3, vx: V_N, vy: 0, the: 0, tuoi: 1 }); }
+    if (!chay && !nt.length && !manh.length && !loe.length) { if (tongPH || mat.ra || mat.u238 || mat.thanh) datLai(); const tam = hn.filter(function (q) { return q.loai === 5; }).sort(function (p, q) { return Math.hypot(p.x - 320, p.y - 220) - Math.hypot(q.x - 320, q.y - 220); })[0];
+      if (tam) nt.push({ x: tam.x, y: tam.y - 50, vx: 0, vy: V_N, the: 0, tuoi: 1 }); }
     chay = !chay; nut(); if (chay) { truoc = performance.now(); requestAnimationFrame(lap); }
   });
   $("lai").addEventListener("click", datLai);
