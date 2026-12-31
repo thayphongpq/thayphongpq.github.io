@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Rút tấm bìa dưới đồng xu – quán tính, định luật 1 Newton | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đồng xu đặt trên tấm bìa phủ miệng cốc: rút tấm bìa nhanh thì đồng xu rơi vào cốc, rút chậm thì đồng xu đi theo tấm bìa; chỉnh tốc độ rút và hệ số ma sát (Vật lí 10, Bài 14). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Rút tấm bìa dưới đồng xu</span><span class="en">Pulling a card from under a coin</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 14: Định luật 1 Newton (quán tính)</span><span class="en dong">Physics 10 – Lesson 14: Newton's first law (inertia)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Cốc thuỷ tinh trên bàn, tấm bìa đặt trên miệng cốc, đồng xu nằm trên tấm bìa ở giữa; tay kéo tấm bìa sang phải; đồng xu rơi vào cốc hoặc ra ngoài"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="u"><span><span class="vi">Tốc độ rút tấm bìa</span><span class="en">Card pulling speed</span>, u</span><output id="u-ra">2,0 m/s</output></label>
+          <input type="range" id="u" min="0.2" max="4" step="0.1" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="mu"><span><span class="vi">Hệ số ma sát giữa đồng xu và bìa</span><span class="en">Coin–card friction coefficient</span>, μ</span><output id="mu-ra">0,30</output></label>
+          <input type="range" id="mu" min="0.1" max="0.6" step="0.05" value="0.3">
+        </div>
+        <label for="cham"><span class="vi">Quay chậm</span><span class="en">Slow motion</span></label>
+        <select id="cham"><option value="0.05">20 lần · 20×</option><option value="0.1" selected>10 lần · 10×</option><option value="0.25">4 lần · 4×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Rút tấm bìa</span><span class="en">Pull the card</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích hiện tượng bằng quán tính và định luật 1 Newton; thấy vai trò của thời gian tác dụng lực.</span><span class="en dong">Explain what happens using inertia and Newton's first law; see why the time a force acts matters.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Rút tấm bìa với tốc độ 2,0 m/s. Đồng xu rơi vào đâu?</span><span class="en dong">Pull the card at 2.0 m/s. Where does the coin land?</span></li>
+          <li><span class="vi">Giảm dần tốc độ rút. Tìm tốc độ nhỏ nhất để đồng xu vẫn rơi vào cốc.</span><span class="en dong">Gradually lower the speed. Find the slowest pull for which the coin still drops in.</span></li>
+          <li><span class="vi">Tăng hệ số ma sát lên 0,50 và tìm lại tốc độ đó. Nhận xét.</span><span class="en dong">Raise the friction coefficient to 0.50 and find that speed again. What do you notice?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khi tấm bìa bị rút, lực nào tác dụng lên đồng xu theo phương ngang?</span><span class="en dong">While the card is pulled, what horizontal force acts on the coin?</span></li>
+          <li><span class="vi">Vì sao rút càng nhanh thì đồng xu càng ít bị kéo theo?</span><span class="en dong">Why does a faster pull drag the coin less?</span></li>
+          <li><span class="vi">Nêu một ví dụ về quán tính khi ngồi trên xe buýt.</span><span class="en dong">Give an example of inertia when riding on a bus.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Tấm bìa được kéo với tốc độ không đổi; đồng xu đường kính 24 mm đặt ở giữa, cách mép sau của tấm bìa 5 cm; miệng cốc đường kính 68 mm, cốc cao 12 cm; g = 9,8 m/s². Bỏ qua lực cản không khí.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. The card is pulled at a constant speed; the 24 mm coin sits in the middle, 5 cm from the card's back edge; the glass has a 68 mm mouth and is 12 cm tall; g = 9.8 m/s². Air resistance is ignored.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-quan-tinh-dong-xu.js?v=1"></script>
+</body>
+</html>
