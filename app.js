@@ -105,6 +105,7 @@
     { ten: "Đồ thị độ dịch chuyển – thời gian", lop: "10", bai: "Bài 4, 5, 7", tep: "vl10-do-thi-dt.html", anh: "do-thi-dt.svg" },
     { ten: "Đo tốc độ bằng cổng quang điện", lop: "10", bai: "Bài 6", tep: "vl10-do-toc-do.html", anh: "do-toc-do.svg" },
     { ten: "Chuyển động thẳng biến đổi đều", lop: "10", bai: "Bài 8, 9", tep: "vl10-bien-doi-deu.html", anh: "bien-doi-deu.svg" },
+    { ten: "Bi lăn trên máng nghiêng – ảnh hoạt nghiệm, tỉ lệ 1 : 3 : 5 : 7", lop: "10", bai: "Bài 8, 9", tep: "vl10-mang-nghieng-1357.html", anh: "mang-nghieng-1357.svg" },
     { ten: "Chuyển động ném ngang, ném xiên (3D)", lop: "10", bai: "Bài 12", tep: "vl10-chuyen-dong-nem.html", anh: "chuyen-dong-nem.svg" },
     { ten: "Tổng hợp lực – quy tắc hình bình hành", lop: "10", bai: "Bài 13", tep: "vl10-tong-hop-luc.html", anh: "tong-hop-luc.svg" },
     { ten: "Thực hành: tổng hợp hai lực song song cùng chiều", lop: "10", bai: "Bài 22", tep: "vl10-luc-song-song.html", anh: "luc-song-song.svg" },

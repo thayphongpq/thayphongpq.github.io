@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bi lăn trên máng nghiêng – ảnh hoạt nghiệm, tỉ lệ 1 : 3 : 5 : 7 | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng viên bi lăn trên máng nghiêng được chụp ảnh hoạt nghiệm sau những khoảng thời gian bằng nhau: quãng đường trong các khoảng liên tiếp tỉ lệ 1 : 3 : 5 : 7, s = ½at², chỉnh góc nghiêng (Vật lí 10, Bài 8, 9). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Bi lăn trên máng nghiêng – ảnh hoạt nghiệm</span><span class="en">Ball on a ramp – strobe photo</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 8: Chuyển động biến đổi, gia tốc · Bài 9: Chuyển động thẳng biến đổi đều</span><span class="en dong">Physics 10 – Lesson 8: Changing motion, acceleration · Lesson 9: Uniformly accelerated motion</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Máng gỗ nghiêng có thước, viên bi thép lăn xuống; các ảnh mờ nhiều màu đánh dấu vị trí bi sau những khoảng thời gian bằng nhau, các đoạn s1, s2, s3 dài dần"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="goc"><span><span class="vi">Góc nghiêng của máng</span><span class="en">Ramp angle</span>, α</span><output id="goc-ra">10°</output></label>
+          <input type="range" id="goc" min="3" max="30" step="1" value="10">
+        </div>
+        <label for="dt"><span class="vi">Khoảng thời gian giữa hai lần chụp</span><span class="en">Time between pictures</span>, Δt</label>
+        <select id="dt"><option value="0.1">0,10 s</option><option value="0.2">0,20 s</option><option value="0.25" selected>0,25 s</option><option value="0.4">0,40 s</option></select>
+        <label class="dk-chon"><input type="checkbox" id="lan" checked> <span><span class="vi">Bi lăn không trượt (a = 5/7·g·sinα)</span><span class="en">Ball rolls without slipping (a = 5/7·g·sinα)</span></span></label>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5" selected>0,5×</option><option value="1">1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả viên bi</span><span class="en">Release the ball</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+        <div class="bang-cuon" id="bang"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết chuyển động thẳng nhanh dần đều qua ảnh hoạt nghiệm; kiểm tra tỉ lệ 1 : 3 : 5 : 7 và công thức s = ½at².</span><span class="en dong">Recognise uniformly accelerated motion from a strobe photo; check the 1 : 3 : 5 : 7 pattern and s = ½at².</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Thả bi với α = 10°, Δt = 0,25 s. Đọc các quãng đường s₁, s₂, s₃… trong bảng.</span><span class="en dong">Release the ball with α = 10° and Δt = 0.25 s. Read s₁, s₂, s₃… from the table.</span></li>
+          <li><span class="vi">Tính hiệu s₂ − s₁, s₃ − s₂… Từ đó tìm gia tốc a = Δs/Δt².</span><span class="en dong">Work out s₂ − s₁, s₃ − s₂… and use them to find a = Δs/Δt².</span></li>
+          <li><span class="vi">Tăng góc nghiêng. Tỉ lệ các quãng đường có thay đổi không?</span><span class="en dong">Make the ramp steeper. Does the ratio of the distances change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao quãng đường trong các khoảng thời gian bằng nhau tỉ lệ với các số lẻ liên tiếp?</span><span class="en dong">Why are the distances in equal time intervals in the ratio of successive odd numbers?</span></li>
+          <li><span class="vi">Galilei dùng máng nghiêng thay vì thả rơi thẳng đứng. Điều đó giúp gì cho việc đo?</span><span class="en dong">Galileo used a ramp instead of dropping things straight down. How did that help him measure?</span></li>
+          <li><span class="vi">Nếu bi chuyển động đều thì các ảnh hoạt nghiệm cách nhau thế nào?</span><span class="en dong">If the ball moved at a steady speed, how would the pictures be spaced?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Máng dài 2,0 m, bỏ qua ma sát lăn và lực cản không khí; g = 9,8 m/s². Bi lăn không trượt có một phần động năng ở chuyển động quay nên gia tốc nhỏ hơn g·sinα.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 2.0 m ramp, ignoring rolling friction and air resistance; g = 9.8 m/s². A ball rolling without slipping keeps some energy in its spin, so its acceleration is less than g·sinα.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-mang-nghieng-1357.js?v=1"></script>
+</body>
+</html>
