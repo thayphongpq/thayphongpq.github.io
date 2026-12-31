@@ -1232,7 +1232,8 @@
     if (!g || !h) return;
     dungDongHoTroChoi();
     const c = g.ds[g.bac];
-    g.thuTu = tronDs(c.luaChon.map(function (o, i) { return i; }));
+    g.thuTu = c.luaChon.map(function (o, i) { return i; });
+    if (!TN.nhacPhuongAn(c.loiGiai)) g.thuTu = tronDs(g.thuTu);
     g.an = [];
     h.innerHTML = '<a class="quay-lai" href="#/tro-choi">‹ Chọn bộ khác</a>' +
       '<div class="tro-choi"><div class="tro-choi__chinh">' +
@@ -1320,7 +1321,7 @@
     h.innerHTML = '<a class="quay-lai" href="#/tro-choi">‹ Chọn bộ khác</a><div class="tro-choi"><div class="tro-choi__chinh">' +
       '<section class="ket-qua"><div class="ket-qua__diem"><b>' + datDuoc + "</b><span>/ " + g.ds.length + " bậc</span></div><div><h1>" + esc(loi) + "</h1>" +
       "<p>Em giữ được <b>bậc " + datDuoc + "</b> trên tháp kiến thức của bộ câu hỏi <b>" + esc(g.d.ten) + "</b>.</p>" +
-      ((lyDo === "sai" || lyDo === "het-gio") && c.loiGiai ? '<details class="loi-giai"><summary>Xem lời giải câu vừa rồi</summary><div>' + TN.dinhDang(c.loiGiai) + "</div></details>" : "") +
+      ((lyDo === "sai" || lyDo === "het-gio") && c.loiGiai ? '<details class="loi-giai"><summary>Xem lời giải câu vừa rồi</summary><div>' + TN.dinhDang(TN.doiChuChon(c.loiGiai, g.thuTu)) + "</div></details>" : "") +
       '<div class="hang-nut"><button type="button" class="nut" data-tc="choi-lai">Chơi lại</button><a class="nut nut--phu" href="#/tro-choi">Chọn bộ khác</a></div></div></section></div>' +
       '<aside class="tro-choi__thap">' + thapHTML() + "</aside></div>";
     toan(h);
@@ -1538,7 +1539,7 @@
     return '<article class="cau cau--' + ct.trangThai + '"><h3>Câu ' + esc(so) + ' <span class="nhan-kq">' + nhan + (ct.trangThai === "tu" ? " · tự đối chiếu với lời giải" : " · " + soDiem(ct.diem) + "/" + soDiem(ct.toiDa) + " điểm") + "</span></h3>" +
       '<div class="cau__de">' + TN.dinhDang(c.deBai) + "</div>" +
       c.hinh.map(function (h) { return linkAnToan(h) || /^[\w./-]+$/.test(h) ? '<img class="cau__hinh" alt="Hình minh họa" src="' + esc(h) + '">' : ""; }).join("") + o +
-      loiGiaiTungBuoc(c) + "</article>";
+      loiGiaiTungBuoc(c.loai === "mc" ? Object.assign({}, c, { loiGiai: TN.doiChuChon(c.loiGiai, lcTheoThuTu(c, k)) }) : c) + "</article>";
   }
   /* Gợi ý từng bước: mở lần lượt từng bước của lời giải, đáp án để cuối. */
   function loiGiaiTungBuoc(c) {

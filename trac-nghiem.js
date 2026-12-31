@@ -258,18 +258,32 @@
     return a;
   }
   const R_GIU_THU_TU = /(\b[A-D]\s*(,|và|hoặc|hay)\s*[A-D]\b|t[ấa]t\s*c[ảa]|c[ảa]\s*(hai|ba|bốn|4|3|2)|đều\s*(đúng|sai)|không\s*có\s*(phương án|đáp án|câu)|các\s*(phương án|đáp án)\s*trên)/i;
+  /* Lời giải ghi theo chữ cái gốc (A–D). Khi phương án bị trộn: "Chọn X" được đổi theo chữ cái em nhìn thấy (doiChuChon);
+     còn lời giải nhắc riêng từng phương án ("A sai vì…", "phương án C…") thì câu đó giữ nguyên thứ tự phương án (nhacPhuongAn). */
+  const R_CHON = /(ch[oọ]n\s+(?:(?:đáp|phương)\s+án\s+)?\**)([A-H])(?![\p{L}\d]|,?\s+[A-D](?![\p{L}\d]))/giu;
+  function nhacPhuongAn(loiGiai) {
+    const s = String(loiGiai || "").replace(/```[\s\S]*?```/g, " ").replace(/`[^`]*`/g, " ").replace(/\$[^$]*\$/g, " ").replace(R_CHON, " ");
+    return /(^|[^\p{L}\d])[A-D](?![\p{L}\d'′\[(.](?=\S)|[\p{L}\d]|\s*(\\?[<>]|=))/u.test(s);
+  }
+  function doiChuChon(loiGiai, thuTu) {
+    if (!thuTu) return loiGiai;
+    return String(loiGiai || "").replace(R_CHON, function (ca, dau, chu) {
+      const vt = thuTu.indexOf("ABCDEFGH".indexOf(chu.toUpperCase()));
+      return vt < 0 ? ca : dau + "ABCDEFGH"[vt];
+    });
+  }
   function taoThuTu(de) {
     const cau = {}, lc = {};
     de.phan.forEach(function (p, pi) {
       cau[pi] = tronMang(p.cau.length);
       p.cau.forEach(function (c, ci) {
         if (c.loai !== "mc") return;
-        const giu = c.luaChon.some(function (o) { return R_GIU_THU_TU.test(o.noiDung); });
+        const giu = c.luaChon.some(function (o) { return R_GIU_THU_TU.test(o.noiDung); }) || nhacPhuongAn(c.loiGiai);
         if (!giu) lc[pi + "-" + ci] = tronMang(c.luaChon.length);
       });
     });
     return { cau: cau, lc: lc };
   }
 
-  window.TracNghiem = { phanTich: phanTich, buocGiai: buocGiai, cham: cham, dinhDang: dinhDang, dongChu: dongChu, khoiMa: khoiMa, daLam: daLam, khop: khop, esc: esc, taoThuTu: taoThuTu };
+  window.TracNghiem = { phanTich: phanTich, buocGiai: buocGiai, cham: cham, dinhDang: dinhDang, dongChu: dongChu, khoiMa: khoiMa, daLam: daLam, khop: khop, esc: esc, taoThuTu: taoThuTu, nhacPhuongAn: nhacPhuongAn, doiChuChon: doiChuChon };
 })();
