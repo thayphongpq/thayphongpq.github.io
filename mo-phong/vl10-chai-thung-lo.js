@@ -55,7 +55,7 @@
         c.strokeStyle = l.mau.replace(/[\d.]+\)$/, ".9)"); c.lineWidth = 4; c.beginPath();
         for (let k = 0; k <= 40; k++) { const t = tf * k / 40; const x = X(BW) + v * t * K, yv = Y(y0 - G * t * t / 2); if (k === 0) c.moveTo(x, yv); else c.lineTo(x, yv); }
         c.stroke(); c.lineWidth = 1;
-        c.fillStyle = MAU[i]; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(chu(2 * Math.sqrt(d * y0) * 100, 1) + " cm", X(BW) + v * tf * K, DAY - 14);
+        c.fillStyle = MAU[i]; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(chu(2 * Math.sqrt(d * y0) * 100, 1) + " cm", X(BW) + v * tf * K, DAY - 14 - i * 14);
       }
       c.fillStyle = mo[i] ? "#212529" : "#e8590c"; c.beginPath(); c.arc(X(BW), yy, 4, 0, 7); c.fill();
       c.fillStyle = MAU[i]; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.fillText((i + 1) + "", X(0) - 16, yy + 4);
