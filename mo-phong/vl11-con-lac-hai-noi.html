@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc đơn trên Trái Đất và trên Mặt Trăng | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng hai con lắc đơn giống nhau dao động cùng lúc trên Trái Đất và trên Mặt Trăng (Sao Hoả, Sao Mộc): đo chu kì, so sánh với T = 2π√(l/g), vectơ lực căng và trọng lực, đồ thị li độ góc theo thời gian, dao động tắt dần (Vật lí 11). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc đơn trên Trái Đất và trên Mặt Trăng</span><span class="en">A simple pendulum on Earth and on the Moon</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 1: Dao động điều hoà · Bài 2: Mô tả dao động điều hoà (chu kì con lắc đơn T = 2π√(l/g))</span><span class="en dong">Physics 11 – Lesson 1: Simple harmonic motion · Lesson 2: Describing simple harmonic motion (period of a simple pendulum T = 2π√(l/g))</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="480" aria-label="Hai giá thí nghiệm cạnh nhau: bên trái trong phòng thí nghiệm trên Trái Đất, bên phải trên mặt đất Mặt Trăng có bầu trời đen và Trái Đất nhỏ; mỗi bên một con lắc đơn cùng chiều dài, mũi tên lực căng T và trọng lực mg, đồng hồ đo chu kì; giữa có thẻ công thức T = 2π√(l/g)"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị li độ góc theo thời gian</span><span class="en">Angle against time</span></h2>
+        <canvas id="dt" width="640" height="220" aria-label="Đồ thị li độ góc θ theo thời gian của hai con lắc, đường xanh là Trái Đất, đường xám là nơi còn lại"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Chiều dài dây</span><span class="en">String length</span>, l</span><output id="l-ra">1,00 m</output></label>
+          <input type="range" id="l" min="0.2" max="1.5" step="0.05" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Góc lệch ban đầu</span><span class="en">Starting angle</span>, α₀</span><output id="a-ra">8°</output></label>
+          <input type="range" id="a" min="2" max="30" step="1" value="8">
+        </div>
+        <label for="noi"><span class="vi">Con lắc thứ hai đặt ở</span><span class="en">Second pendulum is on</span></label>
+        <select id="noi"><option value="trang" selected>Mặt Trăng · the Moon</option><option value="hoa">Sao Hoả · Mars</option><option value="moc">Sao Mộc · Jupiter</option></select>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+        <label class="dk-chon"><input type="checkbox" id="luc" checked> <span><span class="vi">Hiện vectơ lực căng T và trọng lực mg</span><span class="en">Show the tension T and weight mg arrows</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="tat"> <span><span class="vi">Có lực cản không khí nhẹ (dao động tắt dần)</span><span class="en">Light air resistance (damped swing)</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả hai con lắc</span><span class="en">Release both</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm tra công thức chu kì con lắc đơn T = 2π√(l/g): chu kì phụ thuộc chiều dài dây và gia tốc trọng trường, không phụ thuộc khối lượng; chỉ đúng khi góc lệch nhỏ.</span><span class="en dong">Check the pendulum formula T = 2π√(l/g): the period depends on the string length and on g, not on the mass, and only holds for small angles.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để l = 1,00 m, α₀ = 8°, chọn Mặt Trăng. Bấm Thả, chờ vài dao động rồi đọc chu kì đo trên hai đồng hồ.</span><span class="en dong">Set l = 1.00 m, α₀ = 8° and choose the Moon. Press Release, wait for a few swings and read the periods on both timers.</span></li>
+          <li><span class="vi">Tính tỉ số hai chu kì, so sánh với √(g<sub>Trái Đất</sub>/g<sub>Mặt Trăng</sub>).</span><span class="en dong">Work out the ratio of the two periods and compare it with √(g<sub>Earth</sub>/g<sub>Moon</sub>).</span></li>
+          <li><span class="vi">Tăng α₀ lên 30°, đo lại và so với công thức. Thử dây dài 0,25 m và 1,00 m: chu kì thay đổi bao nhiêu lần?</span><span class="en dong">Raise α₀ to 30°, measure again and compare with the formula. Try 0.25 m and 1.00 m strings: by what factor does the period change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Một đồng hồ quả lắc chạy đúng ở Trái Đất. Mang lên Mặt Trăng, nó chạy nhanh hay chậm? Mỗi giờ thật nó chỉ được bao nhiêu phút?</span><span class="en dong">A pendulum clock keeps good time on Earth. On the Moon, does it run fast or slow? How many minutes does it show for each real hour?</span></li>
+          <li><span class="vi">Muốn con lắc trên Mặt Trăng có chu kì bằng con lắc dài 1 m trên Trái Đất thì dây phải dài bao nhiêu?</span><span class="en dong">How long must the Moon pendulum be to have the same period as a 1 m pendulum on Earth?</span></li>
+          <li><span class="vi">Ở vị trí nào lực căng dây lớn nhất? Vì sao lúc đó T lớn hơn mg?</span><span class="en dong">Where is the tension largest? Why is T bigger than mg there?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. g: Trái Đất 9,8 m/s², Mặt Trăng 1,62 m/s², Sao Hoả 3,71 m/s², Sao Mộc 24,79 m/s² (ở bề mặt mây). Chương trình giải đúng phương trình θ'' = −(g/l)·sinθ (không thay sinθ bằng θ), nên với góc lớn chu kì đo hơi dài hơn công thức. Mũi tên lực vẽ cho quả nặng 1 kg, cùng tỉ lệ ở hai bên.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. g: Earth 9.8 m/s², Moon 1.62 m/s², Mars 3.71 m/s², Jupiter 24.79 m/s² (at the cloud tops). The program solves θ'' = −(g/l)·sinθ exactly (without replacing sinθ by θ), so for large angles the measured period is a little longer than the formula. Force arrows are drawn for a 1 kg bob, to the same scale on both sides.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-con-lac-hai-noi.js?v=1"></script>
+</body>
+</html>
