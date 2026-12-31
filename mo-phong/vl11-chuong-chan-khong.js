@@ -52,7 +52,7 @@
     // bơm tay và áp kế
     c.strokeStyle = "#495057"; c.lineWidth = 6; c.beginPath(); c.moveTo(cx + 150, day + 10); c.lineTo(cx + 205, day + 10); c.stroke(); c.lineWidth = 1;
     MP.kimLoai(c, cx + 195, day - 120, 22, 130, false);
-    const yc = day - 150 - 30 * pit; c.fillStyle = "#212529"; c.fillRect(cx + 204, yc - 50, 4, 50); c.fillRect(cx + 186, yc - 56, 40, 8);
+    const yc = day - 150 + 30 * pit; c.fillStyle = "#212529"; c.fillRect(cx + 204, yc, 4, day - 100 - yc); c.fillRect(cx + 186, yc - 8, 40, 8);
     MP.bong(c, .5); c.fillStyle = "#f8f9fa"; c.beginPath(); c.arc(cx + 290, day - 60, 40, 0, 7); c.fill(); MP.bong(c, 0); c.strokeStyle = "#343a40"; c.lineWidth = 3; c.stroke(); c.lineWidth = 1;
     const qk = Math.PI * (0.75 + 1.5 * p / P0); c.strokeStyle = "#c92a2a"; c.lineWidth = 2; c.beginPath(); c.moveTo(cx + 290, day - 60); c.lineTo(cx + 290 + 30 * Math.cos(qk), day - 60 + 30 * Math.sin(qk)); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#132a4a"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(chu(p, 1) + " kPa", cx + 290, day - 32);
@@ -67,7 +67,7 @@
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 16 + w / 2, 32);
     MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(W - 216, 14, 200, 62, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 15px 'Cambria Math', Cambria, serif"; c.fillText(MP.t("Âm là sóng cơ", "Sound is a mechanical wave"), W - 116, 38, 186); c.fillText(MP.t("cần môi trường để truyền", "it needs a medium"), W - 116, 62, 186);
+    c.fillStyle = "#17202b"; c.font = "italic 15px 'Cambria Math', Cambria, serif"; c.fillText(MP.t("Âm là sóng cơ", "Sound: a mechanical wave"), W - 116, 38, 186); c.fillText(MP.t("cần môi trường", "needs a medium"), W - 116, 62, 186);
   }
   function capNhat() {
     const o = function (nhan, gt) { return "<div><small>" + nhan + "</small><b>" + gt + "</b></div>"; };
