@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Quả trứng chui vào chai – áp suất khí giảm khi nguội | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thí nghiệm quả trứng chui vào chai: khí trong chai được làm nóng rồi bịt kín, nguội đi ở thể tích không đổi nên áp suất giảm, chênh lệch áp suất đẩy trứng vào (Vật lí 12, Bài 9, 10). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Quả trứng chui vào chai</span><span class="en">Egg into a bottle</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 9: Định luật Boyle · Bài 10: Định luật Charles (phương trình trạng thái khí lí tưởng)</span><span class="en dong">Physics 12 – Lesson 9: Boyle's law · Lesson 10: Charles's law (the ideal gas equation)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Chai thuỷ tinh trên bàn, giấy cháy bên trong làm nóng không khí; quả trứng luộc bóc vỏ đặt lên miệng chai, mũi tên đỏ chỉ lực đẩy của không khí bên ngoài, bảng nhiệt độ và áp suất"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Lực đẩy trứng theo thời gian</span><span class="en">Push on the egg over time</span></h2>
+        <canvas id="cd" width="640" height="220" aria-label="Đồ thị lực đẩy trứng tăng dần theo thời gian và đường nét đứt lực giữ 8 N"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="tn"><span><span class="vi">Nhiệt độ khí khi bịt miệng chai</span><span class="en">Air temperature when sealed</span></span><output id="tn-ra">80 °C</output></label>
+          <input type="range" id="tn" min="30" max="120" step="5" value="80">
+        </div>
+        <div class="dk-dong">
+          <label for="dk"><span><span class="vi">Đường kính miệng chai</span><span class="en">Neck diameter</span></span><output id="dk-ra">3,5 cm</output></label>
+          <input type="range" id="dk" min="2.5" max="4.5" step="0.1" value="3.5">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Đặt trứng lên miệng chai</span><span class="en">Put the egg on the bottle</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích thí nghiệm bằng quá trình đẳng tích p/T = hằng số và tính lực do chênh lệch áp suất F = Δp·S.</span><span class="en dong">Explain the experiment with the constant-volume rule p/T = constant and work out the force from the pressure difference, F = Δp·S.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để nhiệt độ 80 °C, miệng chai 3,5 cm. Đặt trứng và quan sát lực đẩy tăng dần.</span><span class="en dong">Set 80 °C and a 3.5 cm neck. Put the egg on and watch the push grow.</span></li>
+          <li><span class="vi">Giảm nhiệt độ xuống 40 °C. Trứng có chui vào không?</span><span class="en dong">Lower the temperature to 40 °C. Does the egg go in?</span></li>
+          <li><span class="vi">Giữ 40 °C, tăng đường kính miệng chai. Giải thích kết quả.</span><span class="en dong">Keep 40 °C and widen the neck. Explain what happens.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khí trong chai nóng 80 °C, nguội về 27 °C. Áp suất trong chai còn bao nhiêu phần trăm áp suất ngoài?</span><span class="en dong">The air in the bottle cools from 80 °C to 27 °C. What percentage of the outside pressure is left inside?</span></li>
+          <li><span class="vi">Vì sao phải dùng trứng luộc bóc vỏ, không dùng trứng sống?</span><span class="en dong">Why use a peeled boiled egg and not a raw one?</span></li>
+          <li><span class="vi">Muốn lấy trứng ra mà không làm vỡ, ta có thể làm gì với khí trong chai?</span><span class="en dong">How could you change the air in the bottle to get the egg out without breaking it?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Coi khí trong chai là khí lí tưởng, thể tích không đổi khi trứng bịt miệng chai; khí nguội về 27 °C theo hàm mũ; lực giữ trứng lấy gần đúng 8 N. Trong thực tế lửa còn đẩy một ít khí ra ngoài nên áp suất có thể giảm nhiều hơn.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. The air is treated as an ideal gas at constant volume once the egg seals the neck; it cools to 27 °C exponentially; the holding force is taken as about 8 N. In real life the flame also pushes some air out, so the pressure can drop further.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-trung-vao-chai.js?v=1"></script>
+</body>
+</html>
