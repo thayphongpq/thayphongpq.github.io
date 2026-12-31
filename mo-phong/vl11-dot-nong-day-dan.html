@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đốt nóng cuộn dây trong mạch – điện trở phụ thuộc nhiệt độ | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đốt nóng cuộn dây thép, dây đồng hoặc nhiệt điện trở NTC mắc nối tiếp với bóng đèn: kim loại nóng lên thì điện trở tăng, đèn mờ; NTC nóng lên thì điện trở giảm, đèn sáng hơn; đồ thị R theo nhiệt độ (Vật lí 11, Bài 23). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đốt nóng cuộn dây – điện trở và nhiệt độ</span><span class="en">Heating a coil – resistance and temperature</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 23: Điện trở. Định luật Ohm (điện trở phụ thuộc nhiệt độ)</span><span class="en dong">Physics 11 – Lesson 23: Resistance and Ohm's law (how resistance depends on temperature)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Mạch điện gồm pin 6 V, ampe kế kim, bóng đèn dây tóc và cuộn dây kim loại trên giá; đèn cồn đốt nóng cuộn dây làm dây đỏ rực, hoặc cốc nước đá làm lạnh; bảng nhiệt độ, điện trở, dòng điện, công suất"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Điện trở theo nhiệt độ</span><span class="en">Resistance against temperature</span></h2>
+        <canvas id="cd" width="640" height="220" aria-label="Đồ thị điện trở theo nhiệt độ: đường thẳng đi lên với kim loại, đường cong đi xuống với nhiệt điện trở NTC, các điểm đo màu cam"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="vl"><span class="vi">Vật dẫn trong mạch</span><span class="en">Conductor in the circuit</span></label>
+        <select id="vl"><option value="thep" selected>Dây thép · Steel wire</option><option value="dong">Dây đồng · Copper wire</option><option value="ntc">Nhiệt điện trở NTC · NTC thermistor</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="lua" aria-pressed="false"><span class="vi">Đốt bằng đèn cồn</span><span class="en">Heat with a burner</span></button>
+          <button type="button" class="nut nut--ly" id="da" aria-pressed="false"><span class="vi">Nhúng nước đá</span><span class="en">Dip in ice water</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết điện trở kim loại tăng theo nhiệt độ, điện trở của nhiệt điện trở NTC giảm theo nhiệt độ, và ảnh hưởng đến dòng điện trong mạch.</span><span class="en dong">See that the resistance of a metal rises with temperature, that of an NTC thermistor falls, and how this changes the current.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn dây thép, đốt nóng. Ghi I khi nhiệt độ ổn định. Đèn thay đổi thế nào?</span><span class="en dong">Choose the steel wire and heat it. Write down I once the temperature settles. What happens to the lamp?</span></li>
+          <li><span class="vi">Nhúng dây vào nước đá. So sánh I với lúc ở 25 °C.</span><span class="en dong">Dip the wire in ice water. Compare I with its value at 25 °C.</span></li>
+          <li><span class="vi">Lặp lại với nhiệt điện trở NTC. Hai đồ thị khác nhau thế nào?</span><span class="en dong">Repeat with the NTC thermistor. How do the two graphs differ?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Dây thép có điện trở 3 Ω ở 25 °C, α = 5·10⁻³ K⁻¹. Tính điện trở ở 425 °C.</span><span class="en dong">A steel wire is 3 Ω at 25 °C and α = 5·10⁻³ K⁻¹. Find its resistance at 425 °C.</span></li>
+          <li><span class="vi">Vì sao bóng đèn dây tóc dễ đứt nhất lúc vừa bật công tắc?</span><span class="en dong">Why does a filament lamp usually fail just as it is switched on?</span></li>
+          <li><span class="vi">Nêu một ứng dụng của nhiệt điện trở NTC trong đời sống.</span><span class="en dong">Give one everyday use of an NTC thermistor.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Pin lí tưởng 6 V; điện trở bóng đèn coi như không đổi 12 Ω; dây thép α = 5·10⁻³ K⁻¹, dây đồng α = 4,3·10⁻³ K⁻¹; NTC 20 Ω ở 25 °C, B = 3500 K. Đèn cồn đưa dây kim loại tới khoảng 650 °C.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. An ideal 6 V battery; the lamp is taken as a steady 12 Ω; steel α = 5·10⁻³ K⁻¹, copper α = 4.3·10⁻³ K⁻¹; NTC 20 Ω at 25 °C, B = 3500 K. The burner takes the metal wire to about 650 °C.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-dot-nong-day-dan.js?v=1"></script>
+</body>
+</html>
