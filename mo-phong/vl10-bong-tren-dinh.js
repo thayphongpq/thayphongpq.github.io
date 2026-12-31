@@ -36,7 +36,7 @@
     const rx = 90 + 22 * ep, ry = 70 - 22 * ep, yBong = yB - 40 - ry;
     if (!no) { MP.bong(c, .5); const gb = c.createRadialGradient(cx - 30, yBong - 25, 6, cx, yBong, rx); gb.addColorStop(0, "#ff8787"); gb.addColorStop(1, "#c92a2a"); c.fillStyle = gb; c.beginPath(); c.ellipse(cx, yBong, rx, ry, 0, 0, 7); c.fill(); MP.bong(c, 0); }
     // tấm ván và quả nặng
-    const yV = (no ? yB - 52 : yBong - ry) - 14;
+    const yV = (no ? yB - 40 : yBong - ry) - 14;
     if (mucTieu > 0) {
       MP.bong(c, .5); c.fillStyle = "#c8a165"; c.fillRect(cx - 130, yV, 260, 14); MP.bong(c, 0);
       if (mQ() > 0) { const hk = 20 + mQ() * 6; MP.kimLoai(c, cx - 40, yV - hk, 80, hk, true); c.fillStyle = "#fff"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.fillText(chu(mQ(), 1) + " kg", cx, yV - hk / 2 + 5); }
