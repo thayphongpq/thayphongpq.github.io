@@ -68,7 +68,7 @@
     const yC = Y0 + S_CONG * K, xg = aLT() >= 0 ? XT : XP;
     c.fillStyle = "#263238"; c.fillRect(xg - 34, yC - 8, 12, 16); c.fillRect(xg + 22, yC - 8, 12, 16);
     c.strokeStyle = tCong !== null ? "rgba(255,60,60,.4)" : "rgba(255,60,60,.9)"; c.setLineDash([3, 3]); c.beginPath(); c.moveTo(xg - 22, yC); c.lineTo(xg + 22, yC); c.stroke(); c.setLineDash([]);
-    c.fillStyle = "#132a4a"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = xg === XT ? "right" : "left"; c.fillText(MP.t("cổng quang", "light gate"), xg === XT ? xg - 38 : xg + 38, yC + 4);
+    c.fillStyle = "#132a4a"; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("cổng quang", "light gate"), xg, yC + 22, 150);
     // dây và vật
     const y1 = Y0 + s * K, y2 = Y0 - s * K;
     c.strokeStyle = "#f2f4f7"; c.lineWidth = 1.6; c.beginPath(); c.moveTo(XT, PY); c.lineTo(XT, y1); c.moveTo(XP, PY); c.lineTo(XP, y2); c.stroke(); c.lineWidth = 1;
