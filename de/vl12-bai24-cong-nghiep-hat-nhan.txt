@@ -79,9 +79,9 @@ Câu 1. Một nhà máy điện hạt nhân có công suất phát điện 500 M
 Đáp án: 2,11|2,1
 Lời giải: $P_{\text{nhiệt}} = \dfrac{500}{0{,}25} = 2000$ MW; số phân hạch mỗi ngày $\dfrac{2 \cdot 10^9 \cdot 86400}{3{,}2 \cdot 10^{-11}} = 5{,}4 \cdot 10^{24}$; $m = \dfrac{5{,}4 \cdot 10^{24}}{6{,}02 \cdot 10^{23}} \cdot 235 \approx 2108$ g $\approx 2{,}11$ kg.
 
-Câu 2. Đồng vị $^{14}_{6}\text{C}$ có chu kì bán rã 5730 năm. Độ phóng xạ $^{14}_{6}\text{C}$ trong một mẫu xương cổ bằng $\dfrac{1}{8}$ độ phóng xạ trong mẫu xương mới cùng loại, cùng khối lượng. Tuổi của mẫu xương cổ là bao nhiêu năm?
-Đáp án: 17190
-Lời giải: $2^{-t/T} = \dfrac{1}{8} \Rightarrow t = 3T = 3 \cdot 5730 = 17190$ năm.
+Câu 2. Đồng vị $^{14}_{6}\text{C}$ có chu kì bán rã 5730 năm. Độ phóng xạ $^{14}_{6}\text{C}$ trong một mẫu xương cổ bằng $\dfrac{1}{8}$ độ phóng xạ trong mẫu xương mới cùng loại, cùng khối lượng. Tuổi của mẫu xương cổ là bao nhiêu nghìn năm (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 17,2
+Lời giải: $2^{-t/T} = \dfrac{1}{8} \Rightarrow t = 3T = 3 \cdot 5730 = 17190$ năm $\approx 17{,}2$ nghìn năm.
 
 Câu 3. Một bệnh nhân được dùng một liều $^{131}_{53}\text{I}$ (chu kì bán rã 8 ngày) để điều trị bệnh tuyến giáp. Coi lượng $^{131}_{53}\text{I}$ trong cơ thể chỉ giảm do phóng xạ. Sau bao nhiêu ngày thì lượng $^{131}_{53}\text{I}$ còn lại bằng 6,25% lượng ban đầu?
 Đáp án: 32

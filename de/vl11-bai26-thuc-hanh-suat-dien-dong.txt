@@ -83,6 +83,6 @@ Câu 2. Từ số liệu đo, một học sinh vẽ được đồ thị U theo 
 Đáp án: 0,8
 Lời giải: Giao với trục tung cho $\mathcal{E} = 1{,}6$ V; giao với trục hoành ($U = 0$) cho $I = \dfrac{\mathcal{E}}{r} = 2$ A $\Rightarrow r = \dfrac{1{,}6}{2} = 0{,}8\ \Omega$.
 
-Câu 3. Ba lần đo suất điện động của một pin cho kết quả 1,48 V; 1,52 V; 1,50 V. Sai số tuyệt đối trung bình của phép đo là bao nhiêu vôn (V) (làm tròn đến ba chữ số sau dấu phẩy)?
-Đáp án: 0,013|0,0133
-Lời giải: Giá trị trung bình $\overline{\mathcal{E}} = \dfrac{1{,}48 + 1{,}52 + 1{,}50}{3} = 1{,}50$ V. Sai số tuyệt đối từng lần: 0,02; 0,02; 0. $\overline{\Delta \mathcal{E}} = \dfrac{0{,}02 + 0{,}02 + 0}{3} \approx 0{,}013$ V.
+Câu 3. Ba lần đo suất điện động của một pin cho kết quả 1,48 V; 1,52 V; 1,50 V. Sai số tuyệt đối trung bình của phép đo là bao nhiêu milivôn (mV) (làm tròn kết quả đến hàng đơn vị)?
+Đáp án: 13
+Lời giải: Giá trị trung bình $\overline{\mathcal{E}} = \dfrac{1{,}48 + 1{,}52 + 1{,}50}{3} = 1{,}50$ V. Sai số tuyệt đối từng lần: 0,02; 0,02; 0. $\overline{\Delta \mathcal{E}} = \dfrac{0{,}02 + 0{,}02 + 0}{3} \approx 0{,}0133$ V $\approx 13$ mV.

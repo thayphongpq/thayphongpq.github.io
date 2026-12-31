@@ -83,6 +83,6 @@ Câu 2. Trong 2 s có $2{,}5 \cdot 10^{19}$ electron chuyển qua tiết diện 
 Đáp án: 2
 Lời giải: $I = \dfrac{Ne}{t} = \dfrac{2{,}5 \cdot 10^{19} \cdot 1{,}6 \cdot 10^{-19}}{2} = 2$ A.
 
-Câu 3. Một dây đồng có tiết diện 2 mm², mật độ electron tự do $8{,}5 \cdot 10^{28}$ m⁻³, có dòng điện 3,4 A chạy qua. Biết $e = 1{,}6 \cdot 10^{-19}$ C. Tốc độ trôi của electron trong dây là bao nhiêu milimét trên giây (mm/s)?
-Đáp án: 0,125
-Lời giải: $v = \dfrac{I}{Sne} = \dfrac{3{,}4}{2 \cdot 10^{-6} \cdot 8{,}5 \cdot 10^{28} \cdot 1{,}6 \cdot 10^{-19}} = 1{,}25 \cdot 10^{-4}$ m/s $= 0{,}125$ mm/s.
+Câu 3. Một dây đồng có tiết diện 2 mm², mật độ electron tự do $8{,}5 \cdot 10^{28}$ m⁻³, có dòng điện 3,4 A chạy qua. Biết $e = 1{,}6 \cdot 10^{-19}$ C. Tốc độ trôi của electron trong dây là bao nhiêu micromét trên giây (μm/s)?
+Đáp án: 125
+Lời giải: $v = \dfrac{I}{Sne} = \dfrac{3{,}4}{2 \cdot 10^{-6} \cdot 8{,}5 \cdot 10^{28} \cdot 1{,}6 \cdot 10^{-19}} = 1{,}25 \cdot 10^{-4}$ m/s $= 125$ μm/s.

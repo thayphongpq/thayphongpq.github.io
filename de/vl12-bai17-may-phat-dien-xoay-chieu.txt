@@ -75,9 +75,9 @@ d) Có thể dùng trực tiếp dòng điện của mạng điện này để m
 Lời giải: Các số ghi trên thiết bị là giá trị hiệu dụng; $U_0 = 220\sqrt{2} \approx 311$ V. Mỗi chu kì dòng điện đổi chiều 2 lần nên mỗi giây đổi chiều $2 \cdot 50 = 100$ lần. Mạ điện cần dòng điện một chiều vì dòng xoay chiều liên tục đổi chiều.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Điện áp xoay chiều giữa hai đầu một đoạn mạch có biểu thức $u = 200\cos(100\pi t)$ (V). Điện áp hiệu dụng giữa hai đầu đoạn mạch là bao nhiêu vôn (V) (làm tròn kết quả đến chữ số hàng phần mười)?
-Đáp án: 141,4|141,42
-Lời giải: $U = \dfrac{U_0}{\sqrt{2}} = \dfrac{200}{\sqrt{2}} \approx 141{,}4$ V.
+Câu 1. Điện áp xoay chiều giữa hai đầu một đoạn mạch có biểu thức $u = 200\cos(100\pi t)$ (V). Điện áp hiệu dụng giữa hai đầu đoạn mạch là bao nhiêu vôn (V) (làm tròn kết quả đến hàng đơn vị)?
+Đáp án: 141
+Lời giải: $U = \dfrac{U_0}{\sqrt{2}} = \dfrac{200}{\sqrt{2}} \approx 141$ V.
 
 Câu 2. Dòng điện xoay chiều có cường độ cực đại 3 A chạy qua một điện trở 20 Ω. Nhiệt lượng tỏa ra trên điện trở trong 5 phút là bao nhiêu kilôjun (kJ)?
 Đáp án: 27

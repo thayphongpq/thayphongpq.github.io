@@ -83,6 +83,6 @@ Câu 2. Một mẫu chất phóng xạ có chu kì bán rã 10 phút, tại mộ
 Đáp án: 2,31|2,3
 Lời giải: $\lambda = \dfrac{\ln 2}{600} \approx 1{,}155 \cdot 10^{-3}\ \text{s}^{-1}$; $H = \lambda N \approx 1{,}155 \cdot 10^{-3} \cdot 2{,}0 \cdot 10^{15} \approx 2{,}31 \cdot 10^{12}$ Bq.
 
-Câu 3. Đồng vị $^{14}_{6}\text{C}$ có chu kì bán rã 5730 năm. Độ phóng xạ $^{14}_{6}\text{C}$ của một mẫu gỗ cổ bằng 25% độ phóng xạ của một mẫu gỗ mới cùng loại, cùng khối lượng. Tuổi của mẫu gỗ cổ là bao nhiêu năm?
-Đáp án: 11460
-Lời giải: $\dfrac{H}{H_0} = 2^{-t/T} = \dfrac{1}{4} \Rightarrow t = 2T = 11460$ năm.
+Câu 3. Đồng vị $^{14}_{6}\text{C}$ có chu kì bán rã 5730 năm. Độ phóng xạ $^{14}_{6}\text{C}$ của một mẫu gỗ cổ bằng 25% độ phóng xạ của một mẫu gỗ mới cùng loại, cùng khối lượng. Tuổi của mẫu gỗ cổ là bao nhiêu nghìn năm (làm tròn kết quả đến chữ số hàng phần mười)?
+Đáp án: 11,5
+Lời giải: $\dfrac{H}{H_0} = 2^{-t/T} = \dfrac{1}{4} \Rightarrow t = 2T = 11460$ năm $\approx 11{,}5$ nghìn năm.

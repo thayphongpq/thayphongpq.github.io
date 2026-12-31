@@ -75,9 +75,9 @@ d) Một ô tô con có khối lượng 1 tấn chạy với tốc độ 20 m/s 
 Lời giải: $W_{\text{đ}} = \dfrac{p^2}{2m}$ nên hai vật khác khối lượng có cùng động năng thì động lượng khác nhau. Ô tô con: $p = 1000 \cdot 20 = 20\,000$ kg·m/s; xe tải: $p = 5000 \cdot 3 = 15\,000$ kg·m/s.
 
 PHẦN III. Câu trắc nghiệm trả lời ngắn
-Câu 1. Một ô tô có khối lượng 1,5 tấn chuyển động với tốc độ 54 km/h. Độ lớn động lượng của ô tô là bao nhiêu kg·m/s?
-Đáp án: 22500
-Lời giải: $v = 54$ km/h = 15 m/s; $p = 1500 \cdot 15 = 22\,500$ kg·m/s.
+Câu 1. Một ô tô có khối lượng 1,5 tấn chuyển động với tốc độ 54 km/h. Độ lớn động lượng của ô tô là bao nhiêu nghìn kg·m/s?
+Đáp án: 22,5
+Lời giải: $v = 54$ km/h = 15 m/s; $p = 1500 \cdot 15 = 22\,500$ kg·m/s = 22,5 nghìn kg·m/s.
 
 Câu 2. Một vật có khối lượng 2 kg đang đứng yên trên mặt phẳng nằm ngang nhẵn thì chịu tác dụng của lực nằm ngang có độ lớn 50 N trong thời gian 0,4 s. Tốc độ của vật ngay sau đó là bao nhiêu m/s?
 Đáp án: 10

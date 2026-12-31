@@ -79,9 +79,9 @@ Câu 1. Núm TIME/DIV của dao động kí đặt ở 0,2 ms/ô, một chu kì 
 Đáp án: 1000
 Lời giải: $T = 5 \cdot 0{,}2 = 1$ ms $= 10^{-3}$ s; $f = \dfrac{1}{T} = 1000$ Hz.
 
-Câu 2. Núm TIME/DIV của dao động kí đặt ở 2 ms/ô, 3 chu kì của tín hiệu âm chiếm 8 ô. Tần số của âm là bao nhiêu héc (Hz)?
-Đáp án: 187,5
-Lời giải: $3T = 8 \cdot 2 = 16$ ms $\Rightarrow T = \dfrac{16}{3}$ ms; $f = \dfrac{3}{16 \cdot 10^{-3}} = 187{,}5$ Hz.
+Câu 2. Núm TIME/DIV của dao động kí đặt ở 2 ms/ô, 3 chu kì của tín hiệu âm chiếm 8 ô. Tần số của âm là bao nhiêu héc (Hz) (làm tròn kết quả đến hàng đơn vị)?
+Đáp án: 188
+Lời giải: $3T = 8 \cdot 2 = 16$ ms $\Rightarrow T = \dfrac{16}{3}$ ms; $f = \dfrac{3}{16 \cdot 10^{-3}} = 187{,}5$ Hz $\approx 188$ Hz.
 
 Câu 3. Một nhóm học sinh đo tần số của một âm bốn lần, được các giá trị 254 Hz, 258 Hz, 256 Hz, 252 Hz. Sai số tuyệt đối trung bình của phép đo là bao nhiêu héc (Hz)?
 Đáp án: 2

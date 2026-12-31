@@ -83,6 +83,6 @@ Câu 2. Một vật dao động điều hoà với chu kì 0,4 s. Tần số gó
 Đáp án: 15,7|15,71|15,708
 Lời giải: $\omega = \dfrac{2\pi}{T} = \dfrac{2\pi}{0{,}4} = 5\pi \approx 15{,}7$ rad/s.
 
-Câu 3. Hai dao động điều hoà cùng tần số 2 Hz, dao động thứ hai trễ pha $\dfrac{\pi}{2}$ so với dao động thứ nhất. Dao động thứ hai trễ hơn dao động thứ nhất một khoảng thời gian bao nhiêu giây (s)?
-Đáp án: 0,125
-Lời giải: $\Delta\varphi = \omega\Delta t = 2\pi f\Delta t \Rightarrow \Delta t = \dfrac{\Delta\varphi}{2\pi f} = \dfrac{\pi/2}{4\pi} = 0{,}125$ s (bằng $\dfrac{T}{4}$).
+Câu 3. Hai dao động điều hoà cùng tần số 2 Hz, dao động thứ hai trễ pha $\dfrac{\pi}{2}$ so với dao động thứ nhất. Dao động thứ hai trễ hơn dao động thứ nhất một khoảng thời gian bao nhiêu mili giây (ms)?
+Đáp án: 125
+Lời giải: $\Delta\varphi = \omega\Delta t = 2\pi f\Delta t \Rightarrow \Delta t = \dfrac{\Delta\varphi}{2\pi f} = \dfrac{\pi/2}{4\pi} = 0{,}125$ s $= 125$ ms (bằng $\dfrac{T}{4}$).
