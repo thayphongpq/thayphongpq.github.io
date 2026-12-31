@@ -43,15 +43,15 @@
     MP.bong(c, .8); MP.kimLoai(c, 150, PY - 12, 12, BAN - PY + 8, false); MP.kimLoai(c, 150, PY - 14, 190, 12, true); MP.bong(c, 0);
     c.fillStyle = "#1f2733"; c.beginPath(); c.roundRect(120, BAN - 12, 80, 14, 4); c.fill();
     // nam châm chữ U (nhìn nghiêng: hai cực trước sau, khe ở giữa), phần sau
-    const yN = PY + LP + 6;
+    const yN = PY + LP + 50;
     const veNC = function (truoc) {
       c.globalAlpha = bat() ? 1 : .35;
-      const x = PX - 46, y = yN - 34, w = 92, h = 68;
+      const x = PX - 40, y = yN - 26, w = 80, h = 44;
       if (!truoc) { c.fillStyle = "#8f1d1d"; c.beginPath(); c.roundRect(x + 8, y - 8, w, h, 6); c.fill(); }
       else {
-        MP.bong(c, .8); const gN = c.createLinearGradient(x, 0, x + w, 0); gN.addColorStop(0, "#c62828"); gN.addColorStop(.5, "#ef5350"); gN.addColorStop(1, "#b71c1c");
+        c.globalAlpha = bat() ? .82 : .3; MP.bong(c, .8); const gN = c.createLinearGradient(x, 0, x + w, 0); gN.addColorStop(0, "#c62828"); gN.addColorStop(.5, "#ef5350"); gN.addColorStop(1, "#b71c1c");
         c.fillStyle = gN; c.beginPath(); c.roundRect(x, y, w, h, 6); c.fill(); MP.bong(c, 0);
-        c.fillStyle = "#fff"; c.font = "800 18px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("N", x + w / 2, y + h / 2 + 7);
+        c.fillStyle = "#fff"; c.font = "800 18px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("N", x + w / 2, y + h / 2 + 7); c.globalAlpha = bat() ? 1 : .35;
         c.fillStyle = "#37474f"; c.fillRect(PX - 30, y + h, 60, BAN - y - h);
       }
       c.globalAlpha = 1;
@@ -73,7 +73,7 @@
       const r = loai === "ranh" ? 4 : 14, vong = loai === "ranh" ? [-30, -18, -6, 6, 18, 30] : [-22, 22];
       c.strokeStyle = "rgba(255,170,40," + cuong + ")"; c.lineWidth = 2.2;
       vong.forEach(function (x0) {
-        c.beginPath(); c.arc(x0, LP, r, 0.3, 2 * Math.PI - 0.3, (om > 0) === (x0 < 0)); c.stroke();
+        c.beginPath(); c.arc(x0, LP + 12, r, 0.3, 2 * Math.PI - 0.3, (om > 0) === (x0 < 0)); c.stroke();
       });
       c.lineWidth = 1;
       if (nhiet > 0.02) { c.fillStyle = "rgba(255,120,40," + Math.min(.35, nhiet * .5) + ")"; c.beginPath(); c.roundRect(-50, LP - 34, 100, 66, 5); c.fill(); }
@@ -82,15 +82,15 @@
     veNC(true);
     c.fillStyle = "#132a4a"; c.beginPath(); c.arc(PX, PY, 6, 0, 7); c.fill();
     // mũi tên vận tốc của tấm
-    if (Math.abs(om) > 0.05) { const v = om * LP * 0.06; c.strokeStyle = "#29d17a"; c.lineWidth = 3; c.beginPath(); c.moveTo(ex, ey - 46); c.lineTo(ex + v * 10, ey - 46); c.stroke(); c.lineWidth = 1; }
+    if (Math.abs(om) > 0.05) { const v = Math.max(-90, Math.min(90, om * 40)) * Math.cos(th); c.strokeStyle = "#29d17a"; c.lineWidth = 3; c.beginPath(); c.moveTo(ex, ey - 46); c.lineTo(ex + v, ey - 46); c.stroke(); c.lineWidth = 1; }
     // thẻ công thức
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Dòng điện Foucault", "Eddy currents"), w = c.measureText(ten).width + 28;
-    MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(424, 14, w, 26, 13); c.fill(); MP.bong(c, 0);
-    c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 424 + w / 2, 32);
-    MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(424, 46, 200, 62, 8); c.fill(); MP.bong(c, 0);
+    MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - w, 14, w, 26, 13); c.fill(); MP.bong(c, 0);
+    c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - w / 2, 32);
+    MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(W - 236, 46, 220, 62, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 17px 'Cambria Math', Cambria, serif"; c.fillText("e_c = −ΔΦ/Δt", 524, 72); c.fillText(MP.t("lực từ cản chuyển động", "magnetic force opposes motion"), 524, 98, 186);
+    c.fillStyle = "#17202b"; c.font = "italic 17px 'Cambria Math', Cambria, serif"; c.fillText("e_c = −ΔΦ/Δt", W - 126, 72); c.font = "italic 14px 'Cambria Math', Cambria, serif"; c.fillText(MP.t("lực từ cản chuyển động", "magnetic force opposes motion"), W - 126, 96, 204);
   }
   function veDoThi() {
     const c = ctxD; MP.nenDoThi(c, 640, 200);
