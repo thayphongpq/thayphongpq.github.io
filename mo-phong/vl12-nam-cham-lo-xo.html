@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Nam châm dao động trên lò xo trong ống dây – điện kế | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng nam châm treo trên lò xo dao động đi vào, đi ra ống dây nối điện kế qua khoá K: kim điện kế lệch qua lại, đồ thị suất điện động cảm ứng; đóng khoá thì dòng điện cảm ứng cản chuyển động (định luật Lenz) và dao động tắt nhanh (Vật lí 12, Bài 16). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Nam châm dao động trên lò xo trong ống dây</span><span class="en">A magnet bouncing on a spring inside a coil</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 16: Từ thông. Hiện tượng cảm ứng điện từ (định luật Faraday, định luật Lenz)</span><span class="en dong">Physics 12 – Lesson 16: Magnetic flux and electromagnetic induction (Faraday's law, Lenz's law)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="500" aria-label="Nam châm thẳng treo dưới lò xo trên giá, đầu dưới nằm trong ống dây đồng; ống dây nối qua khoá K tới điện kế có kim chỉ số 0 ở giữa; thẻ công thức e = −ΔΦ/Δt"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị suất điện động cảm ứng theo thời gian</span><span class="en">Induced emf against time</span></h2>
+        <canvas id="dt" width="640" height="220" aria-label="Đồ thị suất điện động cảm ứng e theo thời gian (đường cam) và li độ của nam châm (đường nét đứt)"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Kéo nam châm xuống</span><span class="en">Pull the magnet down by</span></span><output id="a-ra">4,0 cm</output></label>
+          <input type="range" id="a" min="1" max="5" step="0.5" value="4">
+        </div>
+        <div class="dk-dong">
+          <label for="n"><span><span class="vi">Số vòng của ống dây</span><span class="en">Number of turns</span>, N</span><output id="n-ra">1000</output></label>
+          <input type="range" id="n" min="250" max="1500" step="250" value="1000">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Điện trở toàn mạch</span><span class="en">Total resistance</span>, R</span><output id="r-ra">10 Ω</output></label>
+          <input type="range" id="r" min="5" max="100" step="5" value="10">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="k" checked> <span><span class="vi">Đóng khoá K (mạch kín)</span><span class="en">Close switch K (complete circuit)</span></span></label>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả nam châm</span><span class="en">Release the magnet</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Quan sát dòng điện cảm ứng khi từ thông qua ống dây biến thiên; thấy suất điện động lớn khi nam châm chuyển động nhanh; giải thích bằng định luật Lenz vì sao đóng khoá K thì nam châm dừng nhanh.</span><span class="en dong">Watch the induced current appear when the flux through the coil changes; see that the emf is large when the magnet moves fast; use Lenz's law to explain why the magnet stops quickly once switch K is closed.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Mở khoá K, kéo nam châm xuống 4 cm rồi thả. Ghi nhận xét về kim điện kế và thời gian dao động.</span><span class="en dong">Open switch K, pull the magnet down 4 cm and let go. Note what the galvanometer needle does and how long the bouncing lasts.</span></li>
+          <li><span class="vi">Đóng khoá K, làm lại. Kim điện kế lệch sang hai phía khi nam châm đi xuống và đi lên. Theo dõi phần trăm cơ năng còn lại và nhiệt toả ra.</span><span class="en dong">Close switch K and repeat. The needle swings one way as the magnet goes down and the other way as it comes up. Watch the energy left and the heat produced.</span></li>
+          <li><span class="vi">Đổi số vòng N và điện trở R, so sánh suất điện động lớn nhất và thời gian dao động tắt.</span><span class="en dong">Change N and R and compare the largest emf and how fast the bouncing dies away.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao khi nam châm dừng ở biên trên hoặc biên dưới thì kim điện kế chỉ số 0?</span><span class="en dong">Why does the needle read zero when the magnet stops at the top or the bottom of its bounce?</span></li>
+          <li><span class="vi">Khoá K mở thì vẫn có suất điện động nhưng nam châm gần như không bị cản. Giải thích.</span><span class="en dong">With switch K open there is still an emf, yet the magnet is hardly slowed down. Explain why.</span></li>
+          <li><span class="vi">Khi đóng khoá K, cơ năng của nam châm và lò xo đi đâu? Liên hệ với phanh điện từ ở tàu cao tốc.</span><span class="en dong">With switch K closed, where does the energy of the magnet and spring go? Link this to the magnetic brakes on high-speed trains.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Nam châm 0,1 kg (mômen từ 1,5 A·m², coi như lưỡng cực), lò xo k = 4 N/m; ống dây dài 4 cm, bán kính 2 cm, từ thông tính bằng cách cộng từ thông qua từng lớp vòng dây. e = −Φ'(z)·v, i = e/R, lực từ lên nam châm F = Φ'(z)·i luôn ngược chiều chuyển động. Hình vẽ phóng to so với thật để dễ nhìn.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 0.1 kg magnet (magnetic moment 1.5 A·m², treated as a dipole) on a spring with k = 4 N/m; the coil is 4 cm long with a 2 cm radius, and the flux is found by adding the flux through each layer of turns. e = −Φ'(z)·v, i = e/R, and the magnetic force on the magnet F = Φ'(z)·i always opposes its motion. Drawn larger than life so it is easy to see.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-nam-cham-lo-xo.js?v=1"></script>
+</body>
+</html>

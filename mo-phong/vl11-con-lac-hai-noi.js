@@ -93,9 +93,9 @@
     if ($("luc").checked) {
       const s = 4.2; // px cho mỗi m/s² (vật 1 kg): P = mg
       const T = k.g * Math.cos(th) + dai() * k.om * k.om; // lực căng cho m = 1 kg
-      muiTen(c, bx, by, bx, by + k.g * s, "#ff4d4d"); the(c, bx + (th > 0 ? -26 : 26), by + Math.min(k.g * s, 110) * .7 + 8, "mg", "#ff6b6b");
+      muiTen(c, bx, by, bx, by + k.g * s, "#ff4d4d"); the(c, bx, by + Math.max(k.g * s, rb) + 16, "mg", "#ff6b6b");
       const L = Math.min(l - 20, T * s); muiTen(c, bx, by, bx - Math.sin(th) * L, by - Math.cos(th) * L, "#29d17a");
-      the(c, bx - Math.sin(th) * L * .55 + (th > 0 ? 18 : -18), by - Math.cos(th) * L * .55, "T", "#3ee08d");
+      const LT = Math.max(L, rb + 14); the(c, bx - Math.sin(th) * LT * .6 + (th > 0 ? 20 : -20), by - Math.cos(th) * LT * .6, "T", "#3ee08d");
     }
     // nhãn nơi làm thí nghiệm
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; const ten = MP.t(k.ten[0], k.ten[1]) + "  g = " + chu(k.g, 2) + " m/s²", w = c.measureText(ten).width + 22;
