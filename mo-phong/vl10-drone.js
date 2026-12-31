@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   const D = window.Drone, $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 380, S = 12, DAT = 350, KN = 7, KCAN = 0.5;
+  const W = 640, H = 380, S = 12, DAT = 322, KN = 7, KCAN = 0.5;
   const cv = $("cv"), dtv = $("dt"), du = [];
   let ctx = MP.ve(cv, W, H), cdt = MP.ve(dtv, W, 200);
   let s, t, chay = false, truoc = null, vet, thu = "", treoGiu = 0, x0 = 0, xong = false, ghiCham = "";
@@ -112,7 +112,7 @@
       if (L.T > 0.01) mui(c, tx, ty, L.Tx * KN, -L.Ty * KN, "#1f8a4c", "T");
       if (Math.abs(a) > 0.01 && L.T > 0.01) { mui(c, tx, ty, L.Tx * KN, 0, "#1f8a4c", "", true); mui(c, tx, ty, 0, -L.Ty * KN, "#1f8a4c", "", true); }
       if (Math.hypot(L.Cx, L.Cy) > 0.05) mui(c, tx, ty, L.Cx * KN, -L.Cy * KN, "#e8710a", "Fc");
-      if (L.N > 0.01) mui(c, DX, yd, 0, -L.N * KN, "#1d6fd8", "N");
+      if (L.N > 0.01) mui(c, DX + 14, yd, 0, -L.N * KN, "#1d6fd8", "N"); // lệch sang phải để không đè lên mũi tên P
     }
     c.fillStyle = "rgba(16,32,47,.55)"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "right"; c.textBaseline = "alphabetic";
     c.fillText(MP.t("Drone vẽ phóng to · mũi tên 1 N ≈ 7 px", "Drone enlarged · arrows 1 N ≈ 7 px"), W - 8, 16);
