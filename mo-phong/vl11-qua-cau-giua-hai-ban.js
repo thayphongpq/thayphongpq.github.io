@@ -1,10 +1,10 @@
 /* Quả cầu kim loại dao động giữa hai bản tụ – "chuông tĩnh điện" (Vật lí 11, Bài 18). Tự viết cho Góc Lý - Tin.
    Mỗi lần chạm một bản, quả cầu nhận điện tích q = C·U cùng dấu với bản đó và bị điện trường đều E = U/d đẩy sang bản kia (F = qE).
-   C lấy gần đúng 3·10⁻¹¹ F (kể cả ảnh hưởng của điện tích hưởng ứng). Mỗi lượt đi về chuyển 2q qua mạch: I = 2q·f. */
+   C lấy gần đúng 3·10⁻¹² F (kể cả ảnh hưởng của điện tích hưởng ứng). Mỗi lượt đi về chuyển 2q qua mạch: I = 2q·f. */
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 420, G = 9.8, L = 0.3, M = 0.002, R = 0.01, C = 3e-11, K = 2000, CX = 300, YB = 300, YT = 70;
+  const W = 640, H = 420, G = 9.8, L = 0.3, M = 0.0002, R = 0.01, C = 3e-12, K = 2000, CX = 300, YB = 300, YT = 70;
   const cv = $("cv");
   let ctx = MP.ve(cv, W, H), x = 0, v = 0, q = 0, tg = 0, chay = false, truoc = 0, lanCham = 0, tCham = [], tiaLua = 0, tiaX = 0;
   const U = function () { return +$("u").value * 1000; }, d = function () { return +$("d").value / 100; };
