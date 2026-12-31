@@ -129,6 +129,7 @@
     { ten: "Vòng xiếc – bảo toàn cơ năng, điều kiện qua đỉnh vòng", lop: "10", bai: "Bài 25, 26, 32", tep: "vl10-vong-xiec.html", anh: "vong-xiec.svg" },
     { ten: "Hiệu suất – động cơ điện nâng vật", lop: "10", bai: "Bài 27", tep: "vl10-hieu-suat.html", anh: "hieu-suat.svg" },
     { ten: "Va chạm trên đệm khí", lop: "10", bai: "Bài 28, 29, 30", tep: "vl10-va-cham.html", anh: "va-cham.svg" },
+    { ten: "Tên lửa bóng bay trên sợi dây – chuyển động bằng phản lực", lop: "10", bai: "Bài 29", tep: "vl10-ten-lua-bong-bay.html", anh: "ten-lua-bong-bay.svg" },
     { ten: "Chuyển động tròn đều", lop: "10", bai: "Bài 31, 32", tep: "vl10-tron-deu.html", anh: "tron-deu.svg" },
     { ten: "Quay quả cầu trong mặt phẳng thẳng đứng – lực căng dây", lop: "10", bai: "Bài 31, 32", tep: "vl10-tron-dung.html", anh: "tron-dung.svg" },
     { ten: "Con lắc nón – lực hướng tâm", lop: "10", bai: "Bài 32", tep: "vl10-con-lac-non.html", anh: "con-lac-non.svg" },

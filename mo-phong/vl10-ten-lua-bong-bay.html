@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Tên lửa bóng bay trên sợi dây – chuyển động bằng phản lực | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng tên lửa bóng bay chạy trên sợi dây căng ngang: khí phụt ra phía sau, bóng bị đẩy về phía trước theo định luật bảo toàn động lượng; chỉnh thể tích bóng, cỡ miệng, xem đồ thị vận tốc (Vật lí 10, Bài 29). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Tên lửa bóng bay – chuyển động bằng phản lực</span><span class="en">Balloon rocket – jet propulsion</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 29: Định luật bảo toàn động lượng (chuyển động bằng phản lực)</span><span class="en dong">Physics 10 – Lesson 29: Conservation of momentum (jet propulsion)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Sợi dây căng ngang giữa hai giá, bóng bay xanh dán vào ống hút vàng luồn trên dây; khí trắng phụt ra phía sau, mũi tên lực đẩy hướng về phía trước; thước đo trên sàn"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tốc độ của bóng theo thời gian</span><span class="en">Balloon speed over time</span></h2>
+        <canvas id="cd" width="640" height="220" aria-label="Đồ thị tốc độ bóng tăng nhanh khi còn khí rồi giảm dần khi hết khí"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="vb"><span><span class="vi">Thể tích khí trong bóng</span><span class="en">Air in the balloon</span></span><output id="vb-ra">2,0 L</output></label>
+          <input type="range" id="vb" min="0.5" max="4" step="0.5" value="2">
+        </div>
+        <div class="dk-dong">
+          <label for="dm"><span><span class="vi">Đường kính miệng bóng</span><span class="en">Neck diameter</span></span><output id="dm-ra">6 mm</output></label>
+          <input type="range" id="dm" min="4" max="12" step="1" value="6">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5" selected>0,5×</option><option value="1">1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả miệng bóng</span><span class="en">Let go of the balloon</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích chuyển động bằng phản lực bằng định luật bảo toàn động lượng; thấy ảnh hưởng của lượng khí và cỡ miệng phụt.</span><span class="en dong">Explain jet propulsion with conservation of momentum, and see how the amount of air and the size of the nozzle matter.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Thả bóng 1 L, rồi 2 L, 3 L với miệng 6 mm. Ghi quãng đường.</span><span class="en dong">Release a 1 L, then a 2 L and a 3 L balloon with a 6 mm neck. Write down the distances.</span></li>
+          <li><span class="vi">Giữ 2 L, đổi miệng bóng 4 mm và 10 mm. Lực đẩy và thời gian phụt khí thay đổi thế nào?</span><span class="en dong">Keep 2 L and change the neck to 4 mm and 10 mm. How do the thrust and jet time change?</span></li>
+          <li><span class="vi">Xem đồ thị: bóng nhanh nhất lúc nào? Vì sao?</span><span class="en dong">Look at the graph: when is the balloon fastest, and why?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khí phụt ra phía sau, vì sao bóng lại đi về phía trước?</span><span class="en dong">The air goes backwards, so why does the balloon go forwards?</span></li>
+          <li><span class="vi">Bóng 6 g đứng yên phụt ra 0,5 g khí với tốc độ 58 m/s trong thời gian rất ngắn. Bỏ qua lực cản, tính tốc độ của bóng.</span><span class="en dong">A 6 g balloon at rest pushes out 0.5 g of air at 58 m/s very quickly. Ignoring drag, find the balloon's speed.</span></li>
+          <li><span class="vi">Tên lửa thật bay được trong chân không, nơi không có không khí để "đẩy vào". Giải thích.</span><span class="en dong">Real rockets work in space, where there is no air to "push against". Explain.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Áp suất dư trong bóng lấy 2 kPa, không đổi; vỏ bóng và ống hút nặng 6 g; ma sát ống hút trên dây hệ số 0,3; dây dài 8 m. Số liệu thật phụ thuộc loại bóng và độ căng của dây.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. The overpressure inside the balloon is taken as a steady 2 kPa; balloon and straw weigh 6 g; straw-on-string friction coefficient 0.3; the string is 8 m long. Real values depend on the balloon and how tight the string is.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-ten-lua-bong-bay.js?v=1"></script>
+</body>
+</html>
