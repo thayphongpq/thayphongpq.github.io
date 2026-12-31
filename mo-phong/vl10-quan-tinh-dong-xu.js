@@ -70,7 +70,7 @@
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 16 + w / 2, 32);
     MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(16, 46, 220, 62, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText(MP.t("đồng xu: a = μg", "coin: a = μg"), 126, 72, 200); c.fillText("x = ½·a·t²", 126, 98);
+    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("a = μ·g", 126, 72, 200); c.fillText("x = ½·a·t²", 126, 98);
     if (pha === "rut" || pha === "roi") { c.fillStyle = "#132a4a"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("chậm " + Math.round(1 / cham()) + " lần", Math.round(1 / cham()) + "× slow motion"), CX, 150); }
     if (ketQua) {
       c.font = "800 17px 'Be Vietnam Pro', Arial"; c.fillStyle = ketQua === "trong" ? "#2f9e44" : "#e03131";
