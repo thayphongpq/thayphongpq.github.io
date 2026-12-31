@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Thang độ dài từ prôtôn đến vũ trụ – tiền tố SI | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng phóng to, thu nhỏ từ 10⁻¹⁵ m (prôtôn) đến 10²⁶ m (vũ trụ quan sát được): nguyên tử, vi rút, tế bào, con người, sân bóng, Trái Đất, Mặt Trời, Ngân Hà; thước tỉ lệ và bảng tiền tố SI (Vật lí 10, Bài 1, 3). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Thang độ dài: từ prôtôn đến vũ trụ</span><span class="en">The scale of things: from a proton to the universe</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 1: Làm quen với Vật lí (thang đo của thế giới tự nhiên) · Bài 3: Đơn vị và sai số trong Vật lí (tiền tố SI)</span><span class="en dong">Physics 10 – Lesson 1: Introducing physics (the scales of nature) · Lesson 3: Units and errors in physics (SI prefixes)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="460" aria-label="Khung nhìn phóng to hoặc thu nhỏ theo lũy thừa của 10, ở giữa là vật có kích thước bằng khung: prôtôn, nguyên tử, vi rút, hồng cầu, con người, sân bóng, Trái Đất, Mặt Trời, Ngân Hà…; dưới cùng là thước tỉ lệ và bề rộng khung nhìn"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="mu"><span><span class="vi">Bề rộng khung nhìn</span><span class="en">Width of the view</span></span><output id="mu-ra">10⁰ m</output></label>
+          <input type="range" id="mu" min="-15" max="27" step="0.01" value="0.3">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="nho"><span class="vi">Thu nhỏ 10 lần</span><span class="en">10 times smaller</span></button>
+          <button type="button" class="nut nut--ly" id="lon"><span class="vi">Phóng to 10 lần</span><span class="en">10 times bigger</span></button>
+        </div>
+        <label for="di"><span class="vi">Đi tới</span><span class="en">Go to</span></label>
+        <select id="di"><option value="">—</option><option value="1.7e-15">Prôtôn · proton</option><option value="1.1e-10">Nguyên tử hiđrô · hydrogen atom</option><option value="1.2e-7">Vi rút cúm · flu virus</option><option value="8e-6">Hồng cầu · red blood cell</option><option value="0.005">Con kiến · ant</option><option value="1.7">Con người · person</option><option value="105">Sân bóng đá · football pitch</option><option value="1650000">Chiều dài Việt Nam · length of Vietnam</option><option value="12700000">Trái Đất · Earth</option><option value="1390000000">Mặt Trời · Sun</option><option value="9e12">Hệ Mặt Trời · Solar System</option><option value="1e21">Dải Ngân Hà · Milky Way</option><option value="8.8e26">Vũ trụ quan sát được · observable universe</option></select>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tiền tố SI</span><span class="en">SI prefixes</span></h2>
+        <div class="bang-cuon"><table><thead><tr><th><span class="vi">Tiền tố</span><span class="en">Prefix</span></th><th><span class="vi">Kí hiệu</span><span class="en">Symbol</span></th><th><span class="vi">Bằng</span><span class="en">Equals</span></th></tr></thead><tbody id="bang"></tbody></table></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Cảm nhận độ lớn của các vật từ rất nhỏ đến rất lớn; viết độ dài dưới dạng lũy thừa của 10 và dùng đúng tiền tố SI.</span><span class="en dong">Get a feel for sizes from the very small to the very large; write lengths as powers of 10 and use SI prefixes correctly.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bấm Phóng to 10 lần nhiều lần từ con người tới Trái Đất. Đếm số lần bấm.</span><span class="en dong">Press 10 times bigger again and again, from a person to the Earth. Count the presses.</span></li>
+          <li><span class="vi">Chọn Đi tới Nguyên tử hiđrô, rồi Hồng cầu. Hồng cầu lớn gấp bao nhiêu lần nguyên tử?</span><span class="en dong">Go to Hydrogen atom, then Red blood cell. How many times bigger is the cell than the atom?</span></li>
+          <li><span class="vi">Viết kích thước của 5 vật bằng tiền tố SI phù hợp (nm, µm, km, …).</span><span class="en dong">Write the sizes of five objects with a suitable SI prefix (nm, µm, km, …).</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Đường kính Trái Đất 12 700 km bằng bao nhiêu mét? Viết dưới dạng a·10ⁿ.</span><span class="en dong">The Earth's diameter is 12 700 km. How many metres is that? Write it as a × 10ⁿ.</span></li>
+          <li><span class="vi">Vì sao không dùng một thước đo duy nhất cho mọi độ dài trong tự nhiên?</span><span class="en dong">Why can't one measuring tool be used for every length in nature?</span></li>
+          <li><span class="vi">Từ prôtôn tới vũ trụ quan sát được cách nhau khoảng bao nhiêu bậc lũy thừa của 10?</span><span class="en dong">About how many powers of 10 separate a proton from the observable universe?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video vật lí. Kích thước lấy số tròn: prôtôn 1,7 fm, nguyên tử hiđrô 0,11 nm, vi rút cúm 120 nm, hồng cầu 8 µm, sân bóng 105 m, Việt Nam dài khoảng 1 650 km, Trái Đất 12 700 km, Mặt Trời 1,39 triệu km, một năm ánh sáng 9,46·10¹⁵ m, Ngân Hà khoảng 100 000 năm ánh sáng, vũ trụ quan sát được 8,8·10²⁶ m. Hình vẽ là minh hoạ, đúng tỉ lệ kích thước so với khung nhìn.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics videos. Sizes are rounded: proton 1.7 fm, hydrogen atom 0.11 nm, flu virus 120 nm, red blood cell 8 µm, football pitch 105 m, Vietnam about 1 650 km long, Earth 12 700 km, Sun 1.39 million km, one light year 9.46 × 10¹⁵ m, the Milky Way about 100 000 light years, observable universe 8.8 × 10²⁶ m. The drawings are illustrations, sized correctly relative to the view.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-thang-do-dai.js?v=1"></script>
+</body>
+</html>

@@ -100,6 +100,7 @@
 
   /* ----- Mô phỏng song ngữ do Góc Lý - Tin tự viết (thư mục mo-phong/) ----- */
   const MO_PHONG_TU = [
+    { ten: "Thang độ dài từ prôtôn đến vũ trụ – tiền tố SI", lop: "10", bai: "Bài 1, 3", tep: "vl10-thang-do-dai.html", anh: "thang-do-dai.svg" },
     { ten: "Sai số trong phép đo thời gian rơi", lop: "10", bai: "Bài 3", tep: "vl10-sai-so.html", anh: "sai-so.svg" },
     { ten: "Đồ thị độ dịch chuyển – thời gian", lop: "10", bai: "Bài 4, 5, 7", tep: "vl10-do-thi-dt.html", anh: "do-thi-dt.svg" },
     { ten: "Đo tốc độ bằng cổng quang điện", lop: "10", bai: "Bài 6", tep: "vl10-do-toc-do.html", anh: "do-toc-do.svg" },
