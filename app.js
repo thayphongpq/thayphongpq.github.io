@@ -1061,11 +1061,14 @@
   function soPhut(d, de) { return Number(d.thoiGian) || de.thoiGian || 0; }
   function veLaiDe(d) { return d.lop === "HSG" ? "#/hsg/" + capCua(d).toLowerCase() : "#/" + duongMon(d.mon) + "/" + d.lop; }
   // Vẽ công thức (KaTeX) và tô màu mã (Prism). KaTeX bỏ qua <pre>, <code> nên dấu $ trong mã giữ nguyên.
+  // Số thập phân dấu phẩy (3,14) không bị KaTeX chèn dấu cách; chữ tiếng Việt trong công thức hiện thẳng, liền.
+  const toanVN = function (m) { m = String(m).normalize ? String(m).normalize("NFC") : String(m); return m.replace(/(\d),(?=\d)/g, "$1{,}").replace(/[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u017F\u01A0\u01A1\u01AF\u01B0\u1E00-\u1EFF]*[\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u017F\u01A0\u01A1\u01AF\u01B0\u1E00-\u1EFF][A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u017F\u01A0\u01A1\u01AF\u01B0\u1E00-\u1EFF]*(?:\s+[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u017F\u01A0\u01A1\u01AF\u01B0\u1E00-\u1EFF]*[\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u017F\u01A0\u01A1\u01AF\u01B0\u1E00-\u1EFF][A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u017F\u01A0\u01A1\u01AF\u01B0\u1E00-\u1EFF]*)*/g, function (t) { return "\\text{" + t + "}"; }); };
   function toan(el) {
     if (window.renderMathInElement) {
       window.renderMathInElement(el, {
         delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
         ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code", "option"],
+        preProcess: toanVN,
         throwOnError: false
       });
     } else {
