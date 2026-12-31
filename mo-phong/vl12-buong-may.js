@@ -63,7 +63,7 @@
     // nguồn phóng xạ
     if (nguon() !== "khong") {
       c.fillStyle = "#5c636a"; c.beginPath(); c.arc(SX, SY, 10, 0, 7); c.fill(); c.fillStyle = "#ffd43b"; c.beginPath(); c.arc(SX, SY, 4, 0, 7); c.fill();
-      c.fillStyle = "#adb5bd"; c.fillRect(SX - 2, SY + 10, 4, 120);
+      c.fillStyle = "#3a3f46"; c.fillRect(SX - 3, SY + 10, 6, 120);
     }
     if (tu()) { c.fillStyle = "rgba(130,180,255,.35)"; c.font = "16px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; for (let x = 40; x < W; x += 80) for (let y = 40; y < H; y += 80) c.fillText("⊗", x, y); }
     // thẻ
@@ -71,7 +71,7 @@
     const ten = MP.t("Buồng mây", "Cloud chamber"), w = c.measureText(ten).width + 28;
     c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(16, 14, w, 26, 13); c.fill(); c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 16 + w / 2, 32);
     c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillStyle = "rgba(255,255,255,.75)";
-    c.fillText(MP.t("vệt dày, ngắn: α", "thick, short: α"), 16, H - 46, 260); c.fillText(MP.t("vệt mảnh, ngoằn ngoèo: β⁻", "thin, wiggly: β⁻"), 16, H - 30, 260); c.fillText(MP.t("vệt mảnh, thẳng, dài: muon (tia vũ trụ)", "thin, straight, long: muon (cosmic ray)"), 16, H - 14, 300);
+    c.fillText(MP.t("vệt dày, ngắn: α", "thick, short: α"), 16, H - 46, 260); c.fillText(MP.t("vệt mảnh, ngoằn ngoèo: β⁻", "thin, wiggly: β⁻"), 16, H - 30, 260); c.fillText(MP.t("vệt mảnh, thẳng, dài: muon (tia vũ trụ)", "thin, straight, long: muon (cosmic ray)"), 16, H - 14, 420);
   }
   function capNhat() {
     const o = function (nhan, gt) { return "<div><small>" + nhan + "</small><b>" + gt + "</b></div>"; };
