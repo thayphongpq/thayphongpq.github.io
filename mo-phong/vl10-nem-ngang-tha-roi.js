@@ -91,7 +91,7 @@
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - w / 2, 32);
     MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(W - 196, 48, 180, 62, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("x = v₀·t", W - 106, 72); c.fillText("y = h − ½·g·t²", W - 106, 98);
+    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; if (che() === "tha") { c.fillText("x = v₀·t", W - 106, 72); c.fillText("y = h − ½·g·t²", W - 106, 98); } else { c.fillText("Δy = ½·g·t²", W - 106, 72); c.font = "13px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("đạn và mục tiêu", "bullet and target"), W - 106, 97, 168); }
   }
   function capNhat() {
     $("v0-ra").textContent = chu(v0(), 1) + " m/s"; $("h-ra").textContent = chu(hh(), 2) + " m";
