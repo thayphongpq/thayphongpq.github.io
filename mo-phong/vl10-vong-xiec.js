@@ -86,12 +86,12 @@
     c.fillStyle = gb; c.beginPath(); c.arc(X(q[0]), Y(q[1]), RB, 0, 7); c.fill(); MP.bong(c, 0);
     // thanh năng lượng
     const Wt = G * q[1], Wtot = G * h(), Wd = Math.max(0, Wtot - Wt);
-    const bx0 = 560, bH = 110, by0 = 340;
-    c.fillStyle = "rgba(15,25,40,.8)"; c.beginPath(); c.roundRect(bx0 - 14, by0 - bH - 30, 84, bH + 50, 8); c.fill();
+    const bx0 = 532, bH = 110, by0 = 336;
+    c.fillStyle = "rgba(15,25,40,.8)"; c.beginPath(); c.roundRect(bx0 - 22, by0 - bH - 30, 116, bH + 54, 8); c.fill();
     c.fillStyle = "#4dabf7"; c.fillRect(bx0, by0 - bH * Wt / Wtot, 22, bH * Wt / Wtot);
-    c.fillStyle = "#ff8a4d"; c.fillRect(bx0 + 32, by0 - bH * Wd / Wtot, 22, bH * Wd / Wtot);
-    c.fillStyle = "#cfd8e3"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Wt", "PE"), bx0 + 11, by0 + 14); c.fillText(MP.t("Wđ", "KE"), bx0 + 43, by0 + 14);
-    c.fillText(MP.t("năng lượng", "energy"), bx0 + 27, by0 - bH - 14);
+    c.fillStyle = "#ff8a4d"; c.fillRect(bx0 + 50, by0 - bH * Wd / Wtot, 22, bH * Wd / Wtot);
+    c.fillStyle = "#cfd8e3"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Wt", "PE"), bx0 + 11, by0 + 16, 50); c.fillText(MP.t("Wđ", "KE"), bx0 + 61, by0 + 16, 50);
+    c.fillText(MP.t("năng lượng", "energy"), bx0 + 36, by0 - bH - 14, 104);
     // thẻ công thức
     c.font = "700 14px 'Be Vietnam Pro', Arial";
     const ten = MP.t("Vòng xiếc", "Loop-the-loop"), w = c.measureText(ten).width + 28;
