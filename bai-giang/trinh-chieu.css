@@ -407,6 +407,9 @@ body.chu-to .slide.gon .ghep-the .cot-the { gap: calc(.35em * var(--tc, 1)); }
 body.chu-to .slide.gon .ghep-the .the { padding: calc(.45em * var(--tc, 1)) .6em; line-height: 1.15; }
 body.chu-to .slide.gon .ghep-the .trang-thai { margin-bottom: .25em; }
 body.chu-to .slide.gon2 .ghep-the .cot-the { display: grid; grid-template-columns: 1fr 1fr; }
+body.chu-to .slide.gon3 .cot-the, body.chu-to .slide.gon3 .the-hop { font-size: calc(1em * max(var(--tc, 1), .74)); }
+body.chu-to .slide.gon3 .ghep-the .the { padding: .25em .5em; }
+body.chu-to .slide.gon3 > .cap > .vi, body.chu-to .slide.gon3 p .vi { font-size: .7em; }
 
 /* Đoạn mã dài không tách được: thu riêng mã lệnh theo --ma (đặt trong vuaSlide) */
 body.chu-to .slide pre { font-size: calc(.85em * var(--ma, 1)); }
