@@ -43,7 +43,7 @@
     MP.bong(c, .8); MP.kimLoai(c, 150, PY - 12, 12, BAN - PY + 8, false); MP.kimLoai(c, 150, PY - 14, 190, 12, true); MP.bong(c, 0);
     c.fillStyle = "#1f2733"; c.beginPath(); c.roundRect(120, BAN - 12, 80, 14, 4); c.fill();
     // nam châm chữ U (nhìn nghiêng: hai cực trước sau, khe ở giữa), phần sau
-    const yN = PY + LP + 50;
+    const yN = PY + LP + 36;
     const veNC = function (truoc) {
       c.globalAlpha = bat() ? 1 : .35;
       const x = PX - 40, y = yN - 26, w = 80, h = 44;
