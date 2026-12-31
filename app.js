@@ -116,6 +116,7 @@
     { ten: "Định luật 3 Newton – hai xe đẩy nhau, hai cảm biến lực", lop: "10", bai: "Bài 16", tep: "vl10-dinh-luat-3.html", anh: "dinh-luat-3.svg" },
     { ten: "Đứng trên cân trong thang máy – trọng lượng biểu kiến", lop: "10", bai: "Bài 15–17", tep: "vl10-thang-may.html", anh: "thang-may.svg" },
     { ten: "Con lắc Newton – bảo toàn động lượng trong va chạm", lop: "10", bai: "Bài 28, 29", tep: "vl10-con-lac-newton.html", anh: "con-lac-newton.svg" },
+    { ten: "Máy Atwood – định luật II Newton cho hệ vật", lop: "10", bai: "Bài 15, 17, 20", tep: "vl10-may-atwood.html", anh: "may-atwood.svg" },
     { ten: "Lực cản của chất lưu", lop: "10", bai: "Bài 19", tep: "vl10-luc-can.html", anh: "luc-can.svg" },
     { ten: "Moment lực – quy tắc moment (3D)", lop: "10", bai: "Bài 21", tep: "vl10-moment-luc.html", anh: "moment-luc.svg" },
     { ten: "Búa treo trên thước ở mép bàn – trọng tâm", lop: "10", bai: "Bài 21", tep: "vl10-bua-thuoc.html", anh: "bua-thuoc.svg" },

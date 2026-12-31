@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Máy Atwood – định luật II Newton cho hệ vật | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng máy Atwood: hai vật nối dây qua ròng rọc, chỉnh khối lượng, đo gia tốc bằng cổng quang điện, so với a = (m₁ − m₂)g/(m₁ + m₂) và lực căng dây (Vật lí 10, Bài 15, 17, 20). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Máy Atwood</span><span class="en">Atwood machine</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 15: Định luật 2 Newton · Bài 17: Trọng lực và lực căng · Bài 20: Một số ví dụ về cách giải các bài toán thuộc phần động lực học</span><span class="en dong">Physics 10 – Lesson 15: Newton's second law · Lesson 17: Weight and tension · Lesson 20: Worked examples in dynamics</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="460" aria-label="Ròng rọc trên giá, hai khối kim loại m₁ và m₂ nối bằng dây vắt qua ròng rọc; thước đo và cổng quang điện cách vị trí thả 50 cm; mũi tên trọng lực và lực căng dây"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tốc độ của hệ theo thời gian</span><span class="en">Speed of the system against time</span></h2>
+        <canvas id="dt" width="640" height="200" aria-label="Đồ thị tốc độ theo thời gian của hệ vật, là đường thẳng đi qua gốc"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="m1"><span><span class="vi">Khối lượng vật 1</span><span class="en">Mass 1</span>, m₁</span><output id="m1-ra">0,60 kg</output></label>
+          <input type="range" id="m1" min="0.10" max="1.00" step="0.05" value="0.60">
+        </div>
+        <div class="dk-dong">
+          <label for="m2"><span><span class="vi">Khối lượng vật 2</span><span class="en">Mass 2</span>, m₂</span><output id="m2-ra">0,40 kg</output></label>
+          <input type="range" id="m2" min="0.10" max="1.00" step="0.05" value="0.40">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <label class="dk-chon"><input type="checkbox" id="luc" checked> <span><span class="vi">Hiện trọng lực và lực căng dây</span><span class="en">Show weights and tension</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả hệ vật</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Vận dụng định luật II Newton cho hệ vật nối với nhau; đo gia tốc bằng cổng quang điện và so với lí thuyết.</span><span class="en dong">Apply Newton's second law to connected bodies; measure the acceleration with a light gate and compare with theory.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn m₁ = 0,60 kg, m₂ = 0,40 kg. Thả hệ, ghi thời gian t qua cổng quang, tính a = 2s/t² với s = 0,50 m.</span><span class="en dong">Choose m₁ = 0.60 kg and m₂ = 0.40 kg. Release, note the light gate time t and work out a = 2s/t² with s = 0.50 m.</span></li>
+          <li><span class="vi">Giữ tổng khối lượng 1,00 kg, thay đổi hiệu m₁ − m₂. Vẽ đồ thị a theo (m₁ − m₂).</span><span class="en dong">Keep the total mass at 1.00 kg and change m₁ − m₂. Plot a against (m₁ − m₂).</span></li>
+          <li><span class="vi">Đặt m₁ = m₂. Hệ chuyển động thế nào?</span><span class="en dong">Set m₁ = m₂. How does the system move?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Viết định luật II Newton cho từng vật rồi suy ra công thức gia tốc a và lực căng T.</span><span class="en dong">Write Newton's second law for each body and derive the formulas for a and T.</span></li>
+          <li><span class="vi">Vì sao lực căng dây nhỏ hơn trọng lượng vật nặng nhưng lớn hơn trọng lượng vật nhẹ?</span><span class="en dong">Why is the tension less than the heavier weight but more than the lighter weight?</span></li>
+          <li><span class="vi">Galilei muốn đo g nhưng vật rơi quá nhanh. Máy Atwood giúp gì cho việc này?</span><span class="en dong">Galileo wanted to measure g, but things fall too fast. How does an Atwood machine help?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Dây nhẹ, không dãn; ròng rọc nhẹ, không ma sát; g = 9,8 m/s². Cổng quang điện đặt cách vị trí thả 50 cm.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Light inextensible string, light frictionless pulley, g = 9.8 m/s². The light gate is 50 cm below the release point.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-may-atwood.js?v=1"></script>
+</body>
+</html>
