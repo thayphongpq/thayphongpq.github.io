@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Buồng mây – thấy đường đi của hạt phóng xạ | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng buồng mây: vệt α dày và ngắn, vệt β⁻ mảnh và ngoằn ngoèo, vệt muon thẳng xuyên buồng từ tia vũ trụ; bật từ trường để thấy vệt cong (Vật lí 12, Bài 23). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Buồng mây</span><span class="en">Cloud chamber</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 23: Hiện tượng phóng xạ (phát hiện tia phóng xạ)</span><span class="en dong">Physics 12 – Lesson 23: Radioactivity (detecting radiation)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Buồng mây tối có hơi cồn mờ; các vệt trắng hiện ra rồi mờ dần: vệt dày ngắn của hạt alpha toả ra từ nguồn ở giữa, vệt mảnh ngoằn ngoèo của hạt beta, vệt thẳng dài của hạt muon"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="nguon"><span class="vi">Nguồn đặt giữa buồng</span><span class="en">Source in the middle</span></label>
+        <select id="nguon"><option value="am" selected>Americium-241 (phát α) · americium-241 (α)</option><option value="sr">Stronti-90 (phát β⁻) · strontium-90 (β⁻)</option><option value="khong">Không có nguồn · no source</option></select>
+        <label class="dk-chon"><input type="checkbox" id="tu"> <span><span class="vi">Đặt buồng trong từ trường mạnh</span><span class="en">Put the chamber in a strong magnetic field</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Đặt lại số đếm</span><span class="en">Reset the counts</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết các loại tia phóng xạ qua hình dạng vệt trong buồng mây và liên hệ với khả năng ion hoá.</span><span class="en dong">Recognise each kind of radiation from its track in a cloud chamber and link it to how strongly it ionises.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Quan sát vệt từ nguồn americium-241 trong 20 giây. Mô tả độ dài, độ dày của vệt.</span><span class="en dong">Watch the tracks from the americium-241 source for 20 seconds. Describe their length and thickness.</span></li>
+          <li><span class="vi">Đổi sang stronti-90, so sánh. Sau đó bỏ nguồn và đếm vệt muon trong một phút.</span><span class="en dong">Switch to strontium-90 and compare. Then remove the source and count muon tracks for a minute.</span></li>
+          <li><span class="vi">Bật từ trường với từng nguồn. Vệt nào cong nhiều hơn? Cong về hai phía có giống nhau không?</span><span class="en dong">Switch on the field with each source. Which tracks bend more? Do they bend the same way?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao vệt α dày hơn vệt β⁻?</span><span class="en dong">Why are α tracks thicker than β⁻ tracks?</span></li>
+          <li><span class="vi">Vì sao trong buồng mây không thấy vệt của tia γ?</span><span class="en dong">Why are there no γ tracks in a cloud chamber?</span></li>
+          <li><span class="vi">Vì sao không có nguồn mà vẫn thấy vệt? Đó là loại phóng xạ gì?</span><span class="en dong">Why are there tracks even with no source? What kind of radiation is that?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Mô hình định tính: tần suất, độ dài và độ cong của vệt được chọn để dễ quan sát, không theo tỉ lệ thật. Trong buồng mây thật, vệt chỉ tồn tại khoảng một đến hai giây.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A qualitative model: how often tracks appear, their length and curvature were chosen to be easy to see, not to scale. In a real cloud chamber a track lasts only a second or two.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-buong-may.js?v=1"></script>
+</body>
+</html>

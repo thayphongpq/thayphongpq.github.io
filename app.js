@@ -190,6 +190,7 @@
     { ten: "Lò phản ứng hạt nhân – thanh điều khiển (3D)", lop: "12", bai: "Bài 22, 24", tep: "vl12-lo-phan-ung.html", anh: "lo-phan-ung.svg" },
     { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
     { ten: "Tia phóng xạ α, β, γ – đâm xuyên và lệch trong điện trường", lop: "12", bai: "Bài 23, 25", tep: "vl12-tia-phong-xa.html", anh: "tia-phong-xa.svg" },
+    { ten: "Buồng mây – thấy đường đi của hạt phóng xạ", lop: "12", bai: "Bài 23", tep: "vl12-buong-may.html", anh: "buong-may.svg" },
   ];
   // xếp theo lớp rồi theo số bài nhỏ nhất (chuyên đề xếp sau các bài), giữ nguyên thứ tự khi trùng bài
   MO_PHONG_TU.forEach(function (t, i) { t._i = i; });
