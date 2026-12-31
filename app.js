@@ -137,6 +137,7 @@
     { ten: "Định luật Hooke", lop: "10", bai: "Bài 33", tep: "vl10-hooke.html", anh: "hooke.svg" },
     { ten: "Áp suất chất lỏng – lực đẩy Archimedes (3D)", lop: "10", bai: "Bài 34", tep: "vl10-ap-suat-chat-long.html", anh: "ap-suat-chat-long.svg" },
     { ten: "Chai nước thủng ba lỗ – áp suất chất lỏng theo độ sâu", lop: "10", bai: "Bài 34", tep: "vl10-chai-thung-lo.html", anh: "chai-thung-lo.svg" },
+    { ten: "Quả bóng bay trên bàn đinh – áp suất p = F/S", lop: "10", bai: "Bài 34", tep: "vl10-bong-tren-dinh.html", anh: "bong-tren-dinh.svg" },
     { ten: "Rơi tự do – Đo gia tốc rơi tự do", lop: "10", bai: "Bài 10, 11", tep: "vl10-roi-tu-do.html", anh: "roi-tu-do.svg" },
     { ten: "Búa và lông chim rơi trên Trái Đất và trên Mặt Trăng", lop: "10", bai: "Bài 10", tep: "vl10-roi-trai-dat-mat-trang.html", anh: "roi-trai-dat-mat-trang.svg" },
     { ten: "Dao động điều hoà", lop: "11", bai: "Bài 1–4", tep: "vl11-dao-dong-dieu-hoa.html", anh: "dao-dong.svg" },

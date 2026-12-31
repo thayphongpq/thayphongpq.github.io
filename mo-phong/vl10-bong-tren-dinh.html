@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Quả bóng bay trên bàn đinh – áp suất p = F/S | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng quả bóng bay đặt trên bàn đinh và bị ép bởi tấm ván với quả nặng: nhiều đinh thì bóng không vỡ, ít đinh thì bóng nổ; tính lực trên mỗi đinh và áp suất tại mũi đinh p = F/S (Vật lí 10, Bài 34). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Bóng bay trên bàn đinh – áp suất</span><span class="en">Balloon on a bed of nails – pressure</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 34: Khối lượng riêng. Áp suất chất lỏng (áp suất p = F/S)</span><span class="en dong">Physics 10 – Lesson 34: Density and liquid pressure (pressure p = F/S)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Tấm gỗ có hàng đinh nhọn, quả bóng bay đỏ nằm trên các đầu đinh, tấm ván và quả nặng bằng kim loại đè lên bóng, mũi tên lực; bóng có thể nổ tung thành mảnh"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="nd"><span class="vi">Số cây đinh dưới bóng</span><span class="en">Number of nails under the balloon</span></label>
+        <select id="nd"><option value="1">1</option><option value="5">5</option><option value="10">10</option><option value="20">20</option><option value="50">50</option><option value="100" selected>100</option><option value="200">200</option><option value="500">500</option></select>
+        <div class="dk-dong">
+          <label for="mq"><span><span class="vi">Khối lượng quả nặng</span><span class="en">Mass of the weight</span></span><output id="mq-ra">2,0 kg</output></label>
+          <input type="range" id="mq" min="0" max="5" step="0.5" value="2">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="dat"><span class="vi">Đặt ván và quả nặng lên</span><span class="en">Put the board and weight on</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Hiểu áp suất phụ thuộc cả lực ép và diện tích bị ép; vận dụng p = F/S.</span><span class="en dong">Understand that pressure depends on both the force and the area it acts on; use p = F/S.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn 100 đinh, quả nặng 2 kg. Đặt lên. Bóng có vỡ không?</span><span class="en dong">Choose 100 nails and a 2 kg weight. Put them on. Does the balloon pop?</span></li>
+          <li><span class="vi">Giữ 2 kg, giảm dần số đinh. Ghi số đinh ít nhất mà bóng chưa vỡ.</span><span class="en dong">Keep 2 kg and use fewer nails each time. Write down the fewest nails that still keep the balloon whole.</span></li>
+          <li><span class="vi">Với 20 đinh, tìm quả nặng lớn nhất bóng chịu được.</span><span class="en dong">With 20 nails, find the heaviest weight the balloon can take.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Lực ép 23 N chia đều cho 50 mũi đinh, mỗi mũi 0,5 mm². Tính áp suất tại mỗi mũi.</span><span class="en dong">A 23 N force is shared by 50 nail tips of 0.5 mm² each. Find the pressure at each tip.</span></li>
+          <li><span class="vi">Vì sao người biểu diễn nằm được trên giường đinh mà không bị thương?</span><span class="en dong">Why can a performer lie on a bed of nails without getting hurt?</span></li>
+          <li><span class="vi">Vì sao dao được mài sắc thì cắt dễ hơn?</span><span class="en dong">Why does a sharpened knife cut more easily?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Tấm ván 0,3 kg; g = 9,8 m/s²; mũi đinh tiết diện 0,5 mm²; coi lực chia đều cho mọi đinh và bóng thủng khi áp suất tại mũi đinh vượt khoảng 3 MPa. Hình chỉ vẽ tối đa 41 đinh.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 0.3 kg board; g = 9.8 m/s²; each nail tip is 0.5 mm²; the force is taken as shared equally, and the rubber tears when the pressure at a tip passes about 3 MPa. At most 41 nails are drawn.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-bong-tren-dinh.js?v=1"></script>
+</body>
+</html>
