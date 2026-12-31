@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const G = 9.8, W = 640, H = 520, CX = 250, CY = 236, PX = 175, BAN = 470;
+  const G = 9.8, W = 640, H = 520, CX = 290, CY = 250, PX = 175, BAN = 470;
   const cv = $("cv"), dt = $("dt");
   let ctx = MP.ve(cv, W, H), ctxD = MP.ve(dt, 640, 220);
   let st = null, chay = false, truoc = 0, tg = 0, vet = [], du = [], bang = [], vong = null;
@@ -62,7 +62,7 @@
     const n = 20; for (let i = 0; i < n; i++) buoc(dtThuc / n);
     tg += dtThuc;
     const p = viTri(), T = lucCang();
-    vet.push([p.x, p.y]); if (vet.length > 90) vet.shift();
+    vet.push([p.x, p.y]); if (vet.length > 45) vet.shift();
     du.push([tg, T]); if (du.length > 2000) du.shift();
     ghiVong(T, p);
     capNhat(); ve(); veDoThi();
@@ -114,12 +114,15 @@
     const ten = MP.t("Lực căng dây", "String tension"), w = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(24, 16, w, 26, 13); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 24 + w / 2, 34);
-    MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(24, 48, 196, 64, 8); c.fill(); MP.bong(c, 0);
+    c.font = "600 11px 'Be Vietnam Pro', Arial";
+    const n1 = MP.t("Đỉnh", "Top"), n2 = MP.t("Đáy", "Bottom"), wn = Math.max(c.measureText(n1).width, c.measureText(n2).width);
+    c.font = "italic 17px 'Cambria Math', Cambria, serif"; const wf = c.measureText("T = mv²/r + mg").width, wc = wn + wf + 34;
+    MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(24, 48, wc, 64, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17202b"; c.textAlign = "left"; c.font = "600 11px 'Be Vietnam Pro', Arial";
-    c.fillText(MP.t("Đỉnh", "Top"), 34, 72); c.fillText(MP.t("Đáy", "Bottom"), 34, 98);
+    c.fillText(n1, 34, 72); c.fillText(n2, 34, 98);
     c.font = "italic 17px 'Cambria Math', Cambria, serif";
-    c.fillText("T = mv²/r − mg", 90, 74); c.fillText("T = mv²/r + mg", 90, 100);
+    c.fillText("T = mv²/r − mg", 46 + wn, 74); c.fillText("T = mv²/r + mg", 46 + wn, 100);
   }
   function ve() {
     const c = ctx, R = r() * PX, p = viTri(), v = vanToc(), T = lucCang();
@@ -127,7 +130,7 @@
     // đường tròn quỹ đạo và vết
     c.strokeStyle = "rgba(255,255,255,.85)"; c.setLineDash([8, 7]); c.lineWidth = 2; c.beginPath(); c.arc(CX, CY, R, 0, 7); c.stroke(); c.setLineDash([]); c.lineWidth = 1;
     giaDo(c);
-    vet.forEach(function (q, i) { c.fillStyle = "rgba(255,190,60," + (i / vet.length * .55).toFixed(3) + ")"; c.beginPath(); c.arc(CX + q[0] * PX, CY - q[1] * PX, 3 + i / vet.length * 3, 0, 7); c.fill(); });
+    vet.forEach(function (q, i) { c.fillStyle = "rgba(255,190,60," + (i / vet.length * .55).toFixed(3) + ")"; c.beginPath(); c.arc(CX + q[0] * PX, CY - q[1] * PX, 1.5 + i / vet.length * 3.5, 0, 7); c.fill(); });
     const bx = CX + p.x * PX, by = CY - p.y * PX;
     // dây
     c.strokeStyle = "#f1f3f5"; c.lineWidth = 1.8; c.beginPath(); c.moveTo(CX, CY);
@@ -135,23 +138,22 @@
     else { const d = Math.hypot(p.x, p.y) * PX, sag = Math.max(6, (R - d) * .7); c.quadraticCurveTo((CX + bx) / 2, (CY + by) / 2 + sag, bx, by); }
     c.stroke(); c.lineWidth = 1;
     // quả cầu đồng thau
-    const rb = 9 + m() * 14, gb = c.createRadialGradient(bx - rb * .35, by - rb * .4, rb * .15, bx, by, rb);
+    const rb = 12 + m() * 16, gb = c.createRadialGradient(bx - rb * .35, by - rb * .4, rb * .15, bx, by, rb);
     gb.addColorStop(0, "#fff4cc"); gb.addColorStop(.35, "#e2b44f"); gb.addColorStop(1, "#7a5418");
     MP.bong(c, .8); c.fillStyle = gb; c.beginPath(); c.arc(bx, by, rb, 0, 7); c.fill(); MP.bong(c, 0);
     if (coLuc()) {
-      const k = 2.2; // px cho mỗi niutơn
-      const mg = m() * G, d = Math.hypot(p.x, p.y) || 1;
-      muiTen(c, bx, by, bx, by + mg * k * 6, "#ff4d4d"); the(c, bx + 4, by + mg * k * 6 + 18, "mg", "#ff6b6b");
-      if (st.cang && T > 0.02) { const L = Math.min(R - 16, T * k * 6), ex = bx - p.x / d * L, ey = by + p.y / d * L; muiTen(c, bx, by, ex, ey, "#29d17a"); the(c, (bx + ex) / 2 - p.y / d * 22, (by + ey) / 2 - p.x / d * 22, "T", "#3ee08d"); }
+      const mg = m() * G, k = 42 / mg, d = Math.hypot(p.x, p.y) || 1; // mũi tên mg dài 42 px, các lực khác cùng tỉ lệ
+      muiTen(c, bx, by, bx, by + mg * k, "#ff4d4d"); the(c, bx + 4, by + mg * k + 18, "mg", "#ff6b6b");
+      if (st.cang && T > 0.02) { const L = Math.min(R - 16, T * k), ex = bx - p.x / d * L, ey = by + p.y / d * L; muiTen(c, bx, by, ex, ey, "#29d17a"); the(c, (bx + ex) / 2 - p.y / d * 22, (by + ey) / 2 - p.x / d * 22, "T", "#3ee08d"); }
       const vv = Math.hypot(v.x, v.y); if (vv > .05) { const L = Math.min(90, vv * 11); muiTen(c, bx, by, bx + v.x / vv * L, by - v.y / vv * L, "#4aa3ff"); the(c, bx + v.x / vv * (L + 16), by - v.y / vv * (L + 16), "v", "#74b9ff"); }
     }
     theCongThuc(c);
     // bảng số đo
-    MP.bong(c, .6); c.fillStyle = "rgba(15,22,30,.82)"; c.beginPath(); c.roundRect(470, 380, 156, 78, 8); c.fill(); MP.bong(c, 0);
+    MP.bong(c, .6); c.fillStyle = "rgba(15,22,30,.82)"; c.beginPath(); c.roundRect(24, 384, 156, 78, 8); c.fill(); MP.bong(c, 0);
     c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillStyle = "#cfe3ff";
-    c.fillText("v = " + chu(Math.hypot(v.x, v.y), 2) + " m/s", 482, 400);
-    c.fillStyle = T > 0 || !st.cang ? "#9ff0c2" : "#ff9a9a"; c.fillText("T = " + chu(Math.max(0, T), 2) + " N", 482, 420);
-    c.fillStyle = "#ffb3b3"; c.fillText("mg = " + chu(m() * G, 2) + " N", 482, 440);
+    c.fillText("v = " + chu(Math.hypot(v.x, v.y), 2) + " m/s", 36, 404);
+    c.fillStyle = T > 0 || !st.cang ? "#9ff0c2" : "#ff9a9a"; c.fillText("T = " + chu(Math.max(0, T), 2) + " N", 36, 424);
+    c.fillStyle = "#ffb3b3"; c.fillText("mg = " + chu(m() * G, 2) + " N", 36, 444);
     if (!st.cang) {
       c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillStyle = "rgba(200,30,30,.9)"; c.beginPath(); c.roundRect(CX - 150, BAN + 12, 300, 30, 8); c.fill();
       c.fillStyle = "#fff"; c.fillText(MP.t("Dây bị chùng: T = 0, vật bay như vật bị ném", "Slack string: T = 0, the ball flies like a projectile"), CX, BAN + 32, 290);

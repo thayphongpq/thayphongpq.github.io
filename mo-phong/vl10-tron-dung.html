@@ -41,16 +41,16 @@
     <section>
       <div class="hop dieu-khien">
         <div class="dk-dong">
-          <label for="r"><span><span class="vi">Chiều dài dây</span><span class="en">String length</span>, r</span><output id="r-ra">0,60 m</output></label>
-          <input type="range" id="r" min="0.3" max="1" step="0.05" value="0.6">
+          <label for="r"><span><span class="vi">Chiều dài dây</span><span class="en">String length</span>, r</span><output id="r-ra">0,80 m</output></label>
+          <input type="range" id="r" min="0.3" max="1" step="0.05" value="0.8">
         </div>
         <div class="dk-dong">
           <label for="m"><span><span class="vi">Khối lượng quả cầu</span><span class="en">Mass of the ball</span>, m</span><output id="m-ra">0,20 kg</output></label>
           <input type="range" id="m" min="0.05" max="0.5" step="0.05" value="0.2">
         </div>
         <div class="dk-dong">
-          <label for="v"><span><span class="vi">Tốc độ ở điểm thấp nhất</span><span class="en">Speed at the lowest point</span>, v<sub><span class="vi">đáy</span><span class="en">bottom</span></sub></span><output id="v-ra">6,0 m/s</output></label>
-          <input type="range" id="v" min="1" max="9" step="0.1" value="6">
+          <label for="v"><span><span class="vi">Tốc độ ở điểm thấp nhất</span><span class="en">Speed at the lowest point</span>, v<sub><span class="vi">đáy</span><span class="en">bottom</span></sub></span><output id="v-ra">7,0 m/s</output></label>
+          <input type="range" id="v" min="1" max="9" step="0.1" value="7">
         </div>
         <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
         <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
@@ -68,7 +68,7 @@
         <p><span class="vi">Thấy lực hướng tâm do hợp lực của lực căng và trọng lực tạo ra; so sánh lực căng ở đỉnh và đáy; tìm tốc độ nhỏ nhất để dây luôn căng.</span><span class="en dong">See that the centripetal force comes from the tension and the weight together; compare the tension at the top and at the bottom; find the lowest speed that keeps the string tight.</span></p>
         <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
         <ol>
-          <li><span class="vi">Để r = 0,60 m, m = 0,20 kg, v<sub>đáy</sub> = 6,0 m/s. Bấm Quay, quan sát mũi tên T dài nhất ở đáy, ngắn nhất ở đỉnh.</span><span class="en dong">Set r = 0.60 m, m = 0.20 kg, v<sub>bottom</sub> = 6.0 m/s. Press Spin and watch: the T arrow is longest at the bottom and shortest at the top.</span></li>
+          <li><span class="vi">Để r = 0,80 m, m = 0,20 kg, v<sub>đáy</sub> = 7,0 m/s. Bấm Quay, quan sát mũi tên T dài nhất ở đáy, ngắn nhất ở đỉnh.</span><span class="en dong">Set r = 0.80 m, m = 0.20 kg, v<sub>bottom</sub> = 7.0 m/s. Press Spin and watch: the T arrow is longest at the bottom and shortest at the top.</span></li>
           <li><span class="vi">Đọc T<sub>đỉnh</sub>, T<sub>đáy</sub> trong bảng, so sánh hiệu của chúng với 6mg. Đổi v và r, làm lại.</span><span class="en dong">Read T<sub>top</sub> and T<sub>bottom</sub> in the table and compare their difference with 6mg. Change v and r, then repeat.</span></li>
           <li><span class="vi">Giảm dần v<sub>đáy</sub> tới khi dây bị chùng ở gần đỉnh. Ghi lại giá trị đó và so sánh với √(5gr).</span><span class="en dong">Lower v<sub>bottom</sub> step by step until the string goes slack near the top. Note that value and compare it with √(5gr).</span></li>
         </ol>
@@ -84,6 +84,6 @@
 </main>
 <footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. g = 9,8 m/s², bỏ qua sức cản không khí, dây nhẹ không dãn. Khi dây căng, giải phương trình θ'' = −(g/r)·sinθ; lực căng T = mv²/r + mg·cosθ (θ tính từ điểm thấp nhất). Khi T về 0, dây chùng và quả cầu chuyển động như vật bị ném cho tới khi dây căng lại. Độ dài mũi tên lực tỉ lệ với độ lớn của lực.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. g = 9.8 m/s², air resistance ignored, light inextensible string. While the string is tight the program solves θ'' = −(g/r)·sinθ; the tension is T = mv²/r + mg·cosθ (θ measured from the lowest point). When T drops to 0 the string goes slack and the ball moves like a projectile until the string is tight again. Arrow lengths are proportional to the forces.</span></footer>
 <script src="chung.js?v=10"></script>
-<script src="vl10-tron-dung.js?v=1"></script>
+<script src="vl10-tron-dung.js?v=2"></script>
 </body>
 </html>
