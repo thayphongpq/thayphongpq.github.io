@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Thí nghiệm Oersted – dòng điện làm lệch kim la bàn | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thí nghiệm Oersted nhìn từ trên xuống: dây dẫn căng hướng Bắc – Nam ngay trên la bàn, đóng khoá cho dòng điện chạy qua thì kim lệch; tính B = 2·10⁻⁷·I/r và góc lệch tanθ = B/Bₑ, đảo chiều dòng điện (Vật lí 12, Bài 14). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Thí nghiệm Oersted – dòng điện làm lệch kim la bàn</span><span class="en">Oersted's experiment – a current turns a compass needle</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 14: Từ trường (từ trường của dòng điện thẳng)</span><span class="en dong">Physics 12 – Lesson 14: Magnetic fields (the field of a straight current)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Nhìn từ trên xuống mặt bàn gỗ: la bàn tròn có kim đỏ chỉ Bắc, dây đồng căng theo hướng Bắc – Nam ngay trên la bàn, nối với nguồn điện và khoá K; mũi tên vàng chỉ chiều dòng điện, mũi tên xanh chỉ từ trường dưới dây"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="i"><span><span class="vi">Cường độ dòng điện</span><span class="en">Current</span>, I</span><output id="i-ra">4,0 A</output></label>
+          <input type="range" id="i" min="0.5" max="10" step="0.5" value="4">
+        </div>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Khoảng cách dây – kim</span><span class="en">Wire-to-needle distance</span>, r</span><output id="r-ra">2,0 cm</output></label>
+          <input type="range" id="r" min="0.5" max="6" step="0.5" value="2">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="k"><span class="vi">Đóng khoá K</span><span class="en">Close switch K</span></button>
+          <button type="button" class="nut nut--ly" id="dao"><span class="vi">Đảo chiều dòng điện</span><span class="en">Reverse the current</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy dòng điện sinh ra từ trường; xác định chiều từ trường bằng quy tắc nắm tay phải; vận dụng B = 2·10⁻⁷·I/r.</span><span class="en dong">See that a current makes a magnetic field; find its direction with the right-hand grip rule; use B = 2·10⁻⁷·I/r.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đóng khoá K với I = 4 A, r = 2 cm. Kim lệch về phía nào, bao nhiêu độ?</span><span class="en dong">Close K with I = 4 A and r = 2 cm. Which way does the needle turn, and by how much?</span></li>
+          <li><span class="vi">Đảo chiều dòng điện. Dùng quy tắc nắm tay phải giải thích.</span><span class="en dong">Reverse the current. Explain with the right-hand grip rule.</span></li>
+          <li><span class="vi">Tăng r lên 6 cm. Góc lệch thay đổi thế nào?</span><span class="en dong">Increase r to 6 cm. How does the angle change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tính cảm ứng từ cách dây dẫn thẳng dài 2 cm khi I = 5 A.</span><span class="en dong">Find the magnetic field 2 cm from a long straight wire carrying 5 A.</span></li>
+          <li><span class="vi">Vì sao phải đặt dây theo hướng Bắc – Nam trước khi đóng khoá?</span><span class="en dong">Why should the wire be lined up north–south before the switch is closed?</span></li>
+          <li><span class="vi">Nếu đặt dây ở dưới la bàn thì kim lệch về phía nào?</span><span class="en dong">If the wire is placed under the compass, which way does the needle turn?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Coi dây là dây dẫn thẳng dài; thành phần nằm ngang của từ trường Trái Đất lấy 40 μT (gần đúng ở Việt Nam); dây nằm ngay trên kim la bàn.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. The wire is treated as long and straight; the horizontal part of Earth's field is taken as 40 μT (roughly right for Vietnam); the wire lies just above the needle.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-oersted-la-ban.js?v=1"></script>
+</body>
+</html>

@@ -185,6 +185,7 @@
     { ten: "Phương trình trạng thái của khí lí tưởng", lop: "12", bai: "Bài 11", tep: "vl12-phuong-trinh-trang-thai.html", anh: "phuong-trinh-trang-thai.svg" },
     { ten: "Áp suất khí theo mô hình động học phân tử", lop: "12", bai: "Bài 12", tep: "vl12-ap-suat-khi.html", anh: "ap-suat-khi.svg" },
     { ten: "Từ trường của nam châm, dòng điện thẳng, ống dây", lop: "12", bai: "Bài 14", tep: "vl12-tu-truong.html", anh: "tu-truong.svg" },
+    { ten: "Thí nghiệm Oersted – dòng điện làm lệch kim la bàn", lop: "12", bai: "Bài 14", tep: "vl12-oersted-la-ban.html", anh: "oersted-la-ban.svg" },
     { ten: "Từ trường nam châm – cảm ứng điện từ (3D)", lop: "12", bai: "Bài 14, 16", tep: "vl12-cam-ung-dien-tu.html", anh: "cam-ung-dien-tu.svg" },
     { ten: "Định luật Lenz – nam châm rơi trong ống đồng", lop: "12", bai: "Bài 16", tep: "vl12-lenz-ong-dong.html", anh: "lenz-ong-dong.svg" },
     { ten: "Nam châm dao động trên lò xo trong ống dây – điện kế", lop: "12", bai: "Bài 16", tep: "vl12-nam-cham-lo-xo.html", anh: "nam-cham-lo-xo.svg" },
