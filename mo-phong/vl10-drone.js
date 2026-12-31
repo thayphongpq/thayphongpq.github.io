@@ -85,7 +85,7 @@
       c.fillStyle = g; c.fillRect(0, yd, W, H - yd);
       c.fillStyle = "#fff"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
       for (let xx = Math.floor((camX - 30) / 5) * 5; xx <= camX + 30; xx += 5) {
-        const px = X(xx); if (px < -10 || px > W + 10) continue;
+        const px = X(xx); if (px < 62 || px > W + 10) continue; // không viết đè lên thước độ cao bên trái
         c.fillRect(px - 1, yd, 2, 8); c.fillText(MP.so(xx, 0) + " m", px, yd + 20);
       }
     }
