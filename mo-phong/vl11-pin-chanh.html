@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Pin quả chanh thắp sáng LED – suất điện động, điện trở trong | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng pin quả chanh: ghép nối tiếp hoặc song song 1 đến 6 quả chanh, đổi cặp điện cực, đo hiệu điện thế giữa hai cực và dòng điện qua đèn LED; suất điện động và điện trở trong của bộ nguồn (Vật lí 11, Bài 24, 26). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Pin quả chanh</span><span class="en">Lemon battery</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 24: Nguồn điện · Bài 26: Thực hành đo suất điện động và điện trở trong của pin điện hoá</span><span class="en dong">Physics 11 – Lesson 24: Power sources · Lesson 26: Practical: measuring the EMF and internal resistance of a cell</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Các quả chanh cắm thanh kẽm và miếng đồng, nối với nhau bằng dây điện đỏ đen tới một đèn LED; vôn kế màu vàng hiển thị hiệu điện thế và dòng điện"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="n"><span><span class="vi">Số quả chanh</span><span class="en">Number of lemons</span></span><output id="n-ra">3</output></label>
+          <input type="range" id="n" min="1" max="6" step="1" value="3">
+        </div>
+        <label for="kieu"><span class="vi">Cách ghép</span><span class="en">Connection</span></label>
+        <select id="kieu"><option value="nt" selected>Nối tiếp · in series</option><option value="ss">Song song · in parallel</option></select>
+        <label for="dc"><span class="vi">Cặp điện cực</span><span class="en">Electrode pair</span></label>
+        <select id="dc"><option value="cu" selected>Kẽm – đồng · zinc – copper</option><option value="fe">Đinh sắt – đồng · iron nail – copper</option><option value="cc">Đồng – đồng · copper – copper</option></select>
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Điện trở trong mỗi quả</span><span class="en">Internal resistance per lemon</span>, r</span><output id="r-ra">600 Ω</output></label>
+          <input type="range" id="r" min="200" max="1500" step="50" value="600">
+        </div>
+        <label class="dk-chon"><input type="checkbox" id="led" checked> <span><span class="vi">Nối đèn LED đỏ</span><span class="en">Connect a red LED</span></span></label>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Tìm hiểu cấu tạo pin điện hoá, cách ghép nguồn và vai trò của điện trở trong.</span><span class="en dong">Learn how a chemical cell is made, how cells are combined and what internal resistance does.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bỏ chọn LED. Ghi số chỉ vôn kế với 1, 2, 3 quả chanh nối tiếp.</span><span class="en dong">Untick the LED. Note the voltmeter reading with 1, 2 and 3 lemons in series.</span></li>
+          <li><span class="vi">Nối LED. Cần ít nhất mấy quả chanh nối tiếp thì đèn sáng?</span><span class="en dong">Connect the LED. What is the fewest lemons in series that light it?</span></li>
+          <li><span class="vi">Đổi sang ghép song song, rồi đổi cặp điện cực. Nhận xét.</span><span class="en dong">Switch to parallel, then change the electrode pair. What do you notice?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao khi nối LED, số chỉ vôn kế nhỏ hơn lúc chưa nối?</span><span class="en dong">Why does the voltmeter read less once the LED is connected?</span></li>
+          <li><span class="vi">Ghép song song có lợi gì nếu suất điện động không tăng?</span><span class="en dong">What is the point of connecting in parallel if the EMF does not increase?</span></li>
+          <li><span class="vi">Vì sao không dùng pin chanh để chạy quạt điện?</span><span class="en dong">Why can't lemon batteries run an electric fan?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Giá trị gần đúng: pin kẽm – đồng E ≈ 0,9 V, sắt – đồng E ≈ 0,5 V; điện trở trong mỗi quả chanh vài trăm đến hơn một nghìn ôm tuỳ quả và khoảng cách hai điện cực. Đèn LED đỏ cần khoảng 1,8 V, điện trở 40 Ω khi sáng.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Approximate values: a zinc – copper cell E ≈ 0.9 V, iron – copper E ≈ 0.5 V; each lemon's internal resistance is a few hundred to over a thousand ohms, depending on the lemon and the electrode spacing. The red LED needs about 1.8 V and has 40 Ω when lit.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-pin-chanh.js?v=1"></script>
+</body>
+</html>
