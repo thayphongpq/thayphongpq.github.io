@@ -1836,9 +1836,16 @@
           if (t.scrollHeight > cH || t.scrollWidth > cW) return false;
           // Khung chữ đặt lấn ra ngoài mép slide (toạ độ âm trong PowerPoint, ví dụ nhãn tiêu đề hình viên thuốc):
           // chữ tiếng Anh phóng to không được tràn qua mép slide, kẻo mất chữ đầu ("xample 2…").
-          var vung = document.createRange(); vung.selectNodeContents(t);
-          var rc = vung.getBoundingClientRect(), rs = trang.getBoundingClientRect();
-          return !rc.width || (rc.left >= rs.left - 2 && rc.right <= rs.right + 2);
+          // Chỉ đo phần chữ thật (từng nút chữ), không đo hộp khối bao quanh vì hộp có thể rộng ra ngoài slide.
+          var rs = trang.getBoundingClientRect(), trai = Infinity, phai = -Infinity, vung = document.createRange();
+          var di = document.createTreeWalker(t, NodeFilter.SHOW_TEXT), nut;
+          while ((nut = di.nextNode())) {
+            if (!/\S/.test(nut.data) || !nut.parentNode.offsetParent) continue;
+            vung.selectNodeContents(nut);
+            var rc = vung.getBoundingClientRect();
+            if (rc.width) { trai = Math.min(trai, rc.left); phai = Math.max(phai, rc.right); }
+          }
+          return trai === Infinity || !rs.width || (trai >= rs.left - 2 && phai <= rs.right + 2);
         };
         var noi = Array.prototype.slice.call(o.querySelectorAll(".dich-noi")).filter(function (x) { return x._mucEm; });
         var dat = function (k) { noi.forEach(function (x) { x.style.fontSize = (x._gocEm + (x._mucEm - x._gocEm) * k) + "em"; }); };
