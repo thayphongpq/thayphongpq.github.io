@@ -148,6 +148,7 @@
     { ten: "Con lắc Barton – hiện tượng cộng hưởng", lop: "11", bai: "Bài 6", tep: "vl11-con-lac-barton.html", anh: "con-lac-barton.svg" },
     { ten: "Sóng ngang và sóng dọc", lop: "11", bai: "Bài 8, 9, 14", tep: "vl11-song-co.html", anh: "song-co.svg" },
     { ten: "Đo tần số sóng âm bằng dao động kí", lop: "11", bai: "Bài 10", tep: "vl11-dao-dong-ki.html", anh: "dao-dong-ki.svg" },
+    { ten: "Chuông điện trong bình hút chân không – âm cần môi trường để truyền", lop: "11", bai: "Bài 8, 10", tep: "vl11-chuong-chan-khong.html", anh: "chuong-chan-khong.svg" },
     { ten: "Sóng điện từ – thang sóng điện từ", lop: "11", bai: "Bài 11", tep: "vl11-thang-song-dien-tu.html", anh: "thang-song-dien-tu.svg" },
     { ten: "Giao thoa sóng trên mặt nước", lop: "11", bai: "Bài 12", tep: "vl11-giao-thoa.html", anh: "giao-thoa.svg" },
     { ten: "Hai nguồn kết hợp và không kết hợp – điều kiện giao thoa", lop: "11", bai: "Bài 12", tep: "vl11-nguon-ket-hop.html", anh: "nguon-ket-hop.svg" },
