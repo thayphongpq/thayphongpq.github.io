@@ -121,6 +121,7 @@
     { ten: "Hiệu suất – động cơ điện nâng vật", lop: "10", bai: "Bài 27", tep: "vl10-hieu-suat.html", anh: "hieu-suat.svg" },
     { ten: "Va chạm trên đệm khí", lop: "10", bai: "Bài 28, 29, 30", tep: "vl10-va-cham.html", anh: "va-cham.svg" },
     { ten: "Chuyển động tròn đều", lop: "10", bai: "Bài 31, 32", tep: "vl10-tron-deu.html", anh: "tron-deu.svg" },
+    { ten: "Quay quả cầu trong mặt phẳng thẳng đứng – lực căng dây", lop: "10", bai: "Bài 31, 32", tep: "vl10-tron-dung.html", anh: "tron-dung.svg" },
     { ten: "Các pha của Mặt Trăng", lop: "10", bai: "Chuyên đề 2, Bài 5", tep: "vl10-mat-trang.html", anh: "mat-trang.svg" },
     { ten: "Định luật Hooke", lop: "10", bai: "Bài 33", tep: "vl10-hooke.html", anh: "hooke.svg" },
     { ten: "Áp suất chất lỏng – lực đẩy Archimedes (3D)", lop: "10", bai: "Bài 34", tep: "vl10-ap-suat-chat-long.html", anh: "ap-suat-chat-long.svg" },

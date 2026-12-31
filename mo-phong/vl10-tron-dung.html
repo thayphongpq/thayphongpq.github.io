@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Chuyển động tròn trong mặt phẳng thẳng đứng – lực căng dây | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng quả cầu buộc dây quay tròn trong mặt phẳng thẳng đứng: vectơ lực căng T, trọng lực mg, vận tốc v; lực căng nhỏ nhất ở đỉnh, lớn nhất ở đáy, hiệu bằng 6mg; tốc độ tối thiểu để dây luôn căng (Vật lí 10, Bài 31, 32). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Quay quả cầu trong mặt phẳng thẳng đứng – lực căng dây</span><span class="en">Swinging a ball in a vertical circle – string tension</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 31: Động học của chuyển động tròn đều · Bài 32: Lực hướng tâm và gia tốc hướng tâm (vận dụng)</span><span class="en dong">Physics 10 – Lesson 31: Kinematics of uniform circular motion · Lesson 32: Centripetal force and centripetal acceleration (applying it)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="520" aria-label="Quả cầu đồng thau buộc dây quay quanh trục trên giá thí nghiệm theo đường tròn nét đứt trong mặt phẳng thẳng đứng; các mũi tên lực căng T, trọng lực mg và vận tốc v; thẻ công thức lực căng ở đỉnh và đáy"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đồ thị lực căng theo thời gian</span><span class="en">Tension against time</span></h2>
+        <canvas id="dt" width="640" height="220" aria-label="Đồ thị lực căng dây T theo thời gian, đường nét đứt là trọng lượng mg"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Bảng số liệu (ghi sau mỗi vòng quay đầu tiên)</span><span class="en">Data table (recorded after the first full turn)</span></h2>
+        <div class="bang-cuon">
+          <table>
+            <thead><tr><th><span class="vi">Lần</span><span class="en">Trial</span></th><th>r (m)</th><th>m (kg)</th><th>v<sub><span class="vi">đáy</span><span class="en">bottom</span></sub> (m/s)</th><th>v<sub><span class="vi">đỉnh</span><span class="en">top</span></sub> (m/s)</th><th>T<sub><span class="vi">đỉnh</span><span class="en">top</span></sub> (N)</th><th>T<sub><span class="vi">đáy</span><span class="en">bottom</span></sub> (N)</th><th>T<sub><span class="vi">đáy</span><span class="en">bottom</span></sub> − T<sub><span class="vi">đỉnh</span><span class="en">top</span></sub> (N)</th><th>6mg (N)</th></tr></thead>
+            <tbody id="bang"></tbody>
+          </table>
+        </div>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="r"><span><span class="vi">Chiều dài dây</span><span class="en">String length</span>, r</span><output id="r-ra">0,60 m</output></label>
+          <input type="range" id="r" min="0.3" max="1" step="0.05" value="0.6">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng quả cầu</span><span class="en">Mass of the ball</span>, m</span><output id="m-ra">0,20 kg</output></label>
+          <input type="range" id="m" min="0.05" max="0.5" step="0.05" value="0.2">
+        </div>
+        <div class="dk-dong">
+          <label for="v"><span><span class="vi">Tốc độ ở điểm thấp nhất</span><span class="en">Speed at the lowest point</span>, v<sub><span class="vi">đáy</span><span class="en">bottom</span></sub></span><output id="v-ra">6,0 m/s</output></label>
+          <input type="range" id="v" min="1" max="9" step="0.1" value="6">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <label class="dk-chon"><input type="checkbox" id="luc" checked> <span><span class="vi">Hiện vectơ lực và vận tốc</span><span class="en">Show force and velocity arrows</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Quay</span><span class="en">Spin</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá bảng</span><span class="en">Clear table</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy lực hướng tâm do hợp lực của lực căng và trọng lực tạo ra; so sánh lực căng ở đỉnh và đáy; tìm tốc độ nhỏ nhất để dây luôn căng.</span><span class="en dong">See that the centripetal force comes from the tension and the weight together; compare the tension at the top and at the bottom; find the lowest speed that keeps the string tight.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để r = 0,60 m, m = 0,20 kg, v<sub>đáy</sub> = 6,0 m/s. Bấm Quay, quan sát mũi tên T dài nhất ở đáy, ngắn nhất ở đỉnh.</span><span class="en dong">Set r = 0.60 m, m = 0.20 kg, v<sub>bottom</sub> = 6.0 m/s. Press Spin and watch: the T arrow is longest at the bottom and shortest at the top.</span></li>
+          <li><span class="vi">Đọc T<sub>đỉnh</sub>, T<sub>đáy</sub> trong bảng, so sánh hiệu của chúng với 6mg. Đổi v và r, làm lại.</span><span class="en dong">Read T<sub>top</sub> and T<sub>bottom</sub> in the table and compare their difference with 6mg. Change v and r, then repeat.</span></li>
+          <li><span class="vi">Giảm dần v<sub>đáy</sub> tới khi dây bị chùng ở gần đỉnh. Ghi lại giá trị đó và so sánh với √(5gr).</span><span class="en dong">Lower v<sub>bottom</sub> step by step until the string goes slack near the top. Note that value and compare it with √(5gr).</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Ở đỉnh, những lực nào cùng đóng vai trò lực hướng tâm? Ở đáy thì sao?</span><span class="en dong">At the top, which forces together provide the centripetal force? What about at the bottom?</span></li>
+          <li><span class="vi">Dùng định luật bảo toàn cơ năng và lực hướng tâm, chứng minh T<sub>đáy</sub> − T<sub>đỉnh</sub> = 6mg.</span><span class="en dong">Use conservation of mechanical energy and the centripetal force to show that T<sub>bottom</sub> − T<sub>top</sub> = 6mg.</span></li>
+          <li><span class="vi">Vì sao khi quay xô nước đủ nhanh thì nước không đổ ra ở điểm cao nhất?</span><span class="en dong">Why does water stay in a bucket at the top when you swing it fast enough?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. g = 9,8 m/s², bỏ qua sức cản không khí, dây nhẹ không dãn. Khi dây căng, giải phương trình θ'' = −(g/r)·sinθ; lực căng T = mv²/r + mg·cosθ (θ tính từ điểm thấp nhất). Khi T về 0, dây chùng và quả cầu chuyển động như vật bị ném cho tới khi dây căng lại. Độ dài mũi tên lực tỉ lệ với độ lớn của lực.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. g = 9.8 m/s², air resistance ignored, light inextensible string. While the string is tight the program solves θ'' = −(g/r)·sinθ; the tension is T = mv²/r + mg·cosθ (θ measured from the lowest point). When T drops to 0 the string goes slack and the ball moves like a projectile until the string is tight again. Arrow lengths are proportional to the forces.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-tron-dung.js?v=1"></script>
+</body>
+</html>
