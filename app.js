@@ -107,6 +107,7 @@
     { ten: "Chuyển động thẳng biến đổi đều", lop: "10", bai: "Bài 8, 9", tep: "vl10-bien-doi-deu.html", anh: "bien-doi-deu.svg" },
     { ten: "Bi lăn trên máng nghiêng – ảnh hoạt nghiệm, tỉ lệ 1 : 3 : 5 : 7", lop: "10", bai: "Bài 8, 9", tep: "vl10-mang-nghieng-1357.html", anh: "mang-nghieng-1357.svg" },
     { ten: "Chuyển động ném ngang, ném xiên (3D)", lop: "10", bai: "Bài 12", tep: "vl10-chuyen-dong-nem.html", anh: "chuyen-dong-nem.svg" },
+    { ten: "Ném ngang và thả rơi cùng lúc – bắn trúng mục tiêu đang rơi", lop: "10", bai: "Bài 12", tep: "vl10-nem-ngang-tha-roi.html", anh: "nem-ngang-tha-roi.svg" },
     { ten: "Tổng hợp lực – quy tắc hình bình hành", lop: "10", bai: "Bài 13", tep: "vl10-tong-hop-luc.html", anh: "tong-hop-luc.svg" },
     { ten: "Thực hành: tổng hợp hai lực song song cùng chiều", lop: "10", bai: "Bài 22", tep: "vl10-luc-song-song.html", anh: "luc-song-song.svg" },
     { ten: "Hai máng nghiêng của Galilei – định luật I Newton", lop: "10", bai: "Bài 14", tep: "vl10-galileo.html", anh: "galileo.svg" },
