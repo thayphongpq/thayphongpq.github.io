@@ -6,7 +6,7 @@
   const $ = function (id) { return document.getElementById(id); };
   const W = 640, H = 400, NX = 320, NY = 200, S = W / NX, F = 1.2;
   const cv = $("cv"), tb = $("tb");
-  let ctx = MP.ve(cv, W, H), ctxT = MP.ve(tb, 640, 260), chay = true, truoc = 0, tg = 0, pha = 0, doiPha = 0, tong = null, dem = 0;
+  let ctx = MP.ve(cv, W, H), ctxT = MP.ve(tb, 640, 400), chay = true, truoc = 0, tg = 0, pha = 0, doiPha = 0, tong = null, dem = 0;
   const anh = document.createElement("canvas"); anh.width = NX; anh.height = NY; const cA = anh.getContext("2d"), du = cA.createImageData(NX, NY);
   const anhT = document.createElement("canvas"); anhT.width = NX; anhT.height = NY; const cT = anhT.getContext("2d"), duT = cT.createImageData(NX, NY);
   const ketHop = function () { return $("kh").checked; }, lamda = function () { return +$("lam").value; }, kc = function () { return +$("d").value; };
@@ -46,7 +46,7 @@
     c.fillStyle = "#fff"; c.fillText(ten, tx + w / 2, ty + 17);
     c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(tx, ty + 30, 200, 32, 7); c.fill(); c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("Δφ = " + (ketHop() ? MP.t("không đổi", "constant") : MP.t("thay đổi", "changing")), tx + 100, ty + 52);
-    const c2 = ctxT; c2.imageSmoothingEnabled = true; c2.drawImage(anhT, 0, 0, 640, 260 * 1); // ảnh trung bình
+    const c2 = ctxT; c2.imageSmoothingEnabled = true; c2.drawImage(anhT, 0, 0, 640, 400); // ảnh trung bình
     c2.fillStyle = "rgba(15,22,30,.8)"; c2.beginPath(); c2.roundRect(10, 10, 250, 24, 6); c2.fill();
     c2.fillStyle = "#fff"; c2.font = "600 12px 'Be Vietnam Pro', Arial"; c2.textAlign = "left"; c2.fillText(MP.t("Năng lượng trung bình (sáng = mạnh)", "Average energy (bright = strong)"), 18, 26, 236);
   }
@@ -74,6 +74,6 @@
   $("dung").addEventListener("click", function () { chay = !chay; $("dung").querySelector(".vi").textContent = chay ? "Tạm dừng" : "Chạy tiếp"; $("dung").querySelector(".en").textContent = chay ? "Pause" : "Resume"; });
   $("lai").addEventListener("click", datLai);
   MP.khiDoiNgu(function () { capNhat(); ve(); });
-  window.addEventListener("resize", function () { ctx = MP.ve(cv, W, H); ctxT = MP.ve(tb, 640, 260); ve(); });
+  window.addEventListener("resize", function () { ctx = MP.ve(cv, W, H); ctxT = MP.ve(tb, 640, 400); ve(); });
   datLai(); truoc = performance.now(); requestAnimationFrame(lap);
 })();
