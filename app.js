@@ -147,6 +147,7 @@
     { ten: "Giao thoa ánh sáng – thí nghiệm Young, đo bước sóng laser", lop: "11", bai: "Bài 12", tep: "vl11-khe-young.html", anh: "khe-young.svg" },
     { ten: "Sóng dừng trên dây", lop: "11", bai: "Bài 13", tep: "vl11-song-dung.html", anh: "song-dung.svg" },
     { ten: "Đo tốc độ truyền âm bằng ống cộng hưởng", lop: "11", bai: "Bài 15", tep: "vl11-toc-do-am.html", anh: "toc-do-am.svg" },
+    { ten: "Quả cầu nhẹ và thanh nhiễm điện – hưởng ứng, tiếp xúc", lop: "11", bai: "Bài 16", tep: "vl11-qua-cau-nhiem-dien.html", anh: "qua-cau-nhiem-dien.svg" },
     { ten: "Định luật Coulomb", lop: "11", bai: "Bài 16", tep: "vl11-coulomb.html", anh: "coulomb.svg" },
     { ten: "Điện trường – đường sức điện", lop: "11", bai: "Bài 17", tep: "vl11-dien-truong.html", anh: "dien-truong.svg" },
     { ten: "Điện trường đều – chuyển động của electron", lop: "11", bai: "Bài 18", tep: "vl11-dien-truong-deu.html", anh: "dien-truong-deu.svg" },

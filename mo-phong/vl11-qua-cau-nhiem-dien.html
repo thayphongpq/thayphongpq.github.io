@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Quả cầu nhẹ và thanh nhiễm điện – hưởng ứng, tiếp xúc | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đưa thanh thuỷ tinh hoặc thanh nhựa nhiễm điện lại gần quả cầu nhẹ treo trên sợi chỉ: quả cầu bị hút do hưởng ứng, chạm vào thanh rồi bị đẩy ra do nhiễm điện tiếp xúc; nối đất để trung hoà (Vật lí 11, Bài 16). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Quả cầu nhẹ và thanh nhiễm điện</span><span class="en">A light ball and a charged rod</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 16: Lực tương tác giữa hai điện tích (sự nhiễm điện do cọ xát, tiếp xúc, hưởng ứng)</span><span class="en dong">Physics 11 – Lesson 16: The force between two charges (charging by friction, contact and induction)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Quả cầu nhẹ bọc giấy nhôm treo trên sợi chỉ; một thanh nhiễm điện cầm tay đưa lại gần từ bên phải; dấu điện tích trên thanh và trên quả cầu; mũi tên lực hút hoặc đẩy"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="thanh"><span class="vi">Thanh nhiễm điện</span><span class="en">Charged rod</span></label>
+        <select id="thanh"><option value="thuy" selected>Thuỷ tinh cọ vào lụa (+) · glass rubbed with silk (+)</option><option value="nhua">Nhựa cọ vào len (−) · plastic rubbed with wool (−)</option></select>
+        <div class="dk-dong">
+          <label for="d"><span><span class="vi">Khoảng cách từ đầu thanh đến dây treo</span><span class="en">Distance from rod tip to the thread</span></span><output id="d-ra">22,0 cm</output></label>
+          <input type="range" id="d" min="20" max="260" step="2" value="200">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="dat"><span class="vi">Chạm tay vào quả cầu</span><span class="en">Touch the ball</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích sự nhiễm điện do hưởng ứng và do tiếp xúc; vận dụng quy tắc cùng dấu đẩy, trái dấu hút.</span><span class="en dong">Explain charging by induction and by contact; use the rule that like charges repel and unlike charges attract.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Kéo thanh thuỷ tinh từ từ lại gần. Quả cầu bắt đầu lệch ở khoảng cách nào? Lệch về phía nào?</span><span class="en dong">Slowly bring the glass rod closer. At what distance does the ball start to move? Which way?</span></li>
+          <li><span class="vi">Tiếp tục đưa lại gần cho đến khi quả cầu chạm thanh. Quan sát điều xảy ra ngay sau đó.</span><span class="en dong">Keep going until the ball touches the rod. Watch what happens straight after.</span></li>
+          <li><span class="vi">Bấm Chạm tay vào quả cầu, rồi lặp lại với thanh nhựa.</span><span class="en dong">Press Touch the ball, then repeat with the plastic rod.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Quả cầu trung hoà về điện, tại sao vẫn bị thanh hút?</span><span class="en dong">The ball is neutral, so why is it still attracted to the rod?</span></li>
+          <li><span class="vi">Sau khi chạm thanh thuỷ tinh, quả cầu mang điện gì? Vì sao nó bị đẩy ra?</span><span class="en dong">After touching the glass rod, what charge does the ball have? Why is it pushed away?</span></li>
+          <li><span class="vi">Vì sao chạm tay vào quả cầu lại làm nó mất điện tích?</span><span class="en dong">Why does touching the ball with your hand remove its charge?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Mô hình định tính: lực hút do hưởng ứng tỉ lệ 1/d³, lực đẩy giữa hai vật cùng dấu tỉ lệ 1/d² (định luật Coulomb); dây treo dài khoảng 25 cm, có lực cản của không khí. Độ lớn lực được chọn để dễ quan sát.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A qualitative model: the induced attraction goes as 1/d³, the repulsion between like charges as 1/d² (Coulomb's law); the thread is about 25 cm long, with air drag. The force sizes were chosen to be easy to see.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-qua-cau-nhiem-dien.js?v=1"></script>
+</body>
+</html>
