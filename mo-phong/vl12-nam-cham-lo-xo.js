@@ -63,9 +63,10 @@
     for (let i = 0; i < n; i++) {
       const y = y0 + (i + .5) * h / n, gd = c.createLinearGradient(XO - r, 0, XO + r, 0);
       gd.addColorStop(0, "#7a3d17"); gd.addColorStop(.35, "#f0a868"); gd.addColorStop(.65, "#c4733a"); gd.addColorStop(1, "#6a3212");
+      c.globalAlpha = sau ? 1 : 0.62; // mặt trước hơi trong để thấy nam châm bên trong ống dây
       c.strokeStyle = gd; c.lineWidth = h / n * .9; c.beginPath(); c.ellipse(XO, y, r, 7, 0, sau ? Math.PI : 0, sau ? 2 * Math.PI : Math.PI); c.stroke();
     }
-    c.lineWidth = 1;
+    c.globalAlpha = 1; c.lineWidth = 1;
     if (!sau && Math.abs(I) > 1e-4) { // chiều dòng điện cảm ứng trên mặt trước
       const a = Math.min(1, Math.abs(I) / IMAX * 1.5 + .25), s = Math.sign(I);
       c.fillStyle = "rgba(255,210,40," + a + ")";
