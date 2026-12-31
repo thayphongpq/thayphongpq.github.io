@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Dòng điện Foucault – con lắc tấm nhôm qua nam châm | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc tấm nhôm dao động qua khe nam châm: tấm đặc dừng nhanh do dòng điện Foucault, tấm xẻ rãnh dao động lâu hơn, tấm nhựa không bị cản; đồ thị góc lệch theo thời gian (Vật lí 12, Bài 16, 18). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Dòng điện Foucault – con lắc tấm nhôm</span><span class="en">Eddy currents – the aluminium plate pendulum</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 16: Từ thông, hiện tượng cảm ứng điện từ (dòng điện Foucault) · Bài 18: Máy biến áp (lõi thép ghép lá mỏng)</span><span class="en dong">Physics 12 – Lesson 16: Magnetic flux and electromagnetic induction (eddy currents) · Lesson 18: Transformers (laminated cores)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="440" aria-label="Con lắc gồm thanh cứng và tấm kim loại ở đầu, dao động qua khe giữa hai cực một nam châm; khi tấm chuyển động trong khe hiện các vòng dòng điện Foucault màu cam"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Góc lệch theo thời gian</span><span class="en">Angle against time</span></h2>
+        <canvas id="dt" width="640" height="200" aria-label="Đồ thị góc lệch của con lắc theo thời gian trong 12 giây đầu"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="tam"><span class="vi">Tấm ở đầu con lắc</span><span class="en">Plate on the pendulum</span></label>
+        <select id="tam"><option value="dac" selected>Nhôm đặc · solid aluminium</option><option value="ranh">Nhôm xẻ rãnh · slotted aluminium</option><option value="nhua">Nhựa · plastic</option></select>
+        <label class="dk-chon"><input type="checkbox" id="nc" checked> <span><span class="vi">Đặt nam châm ở vị trí cân bằng</span><span class="en">Magnet at the lowest point</span></span></label>
+        <div class="dk-dong">
+          <label for="b"><span><span class="vi">Độ mạnh nam châm</span><span class="en">Magnet strength</span></span><output id="b-ra">1,0×</output></label>
+          <input type="range" id="b" min="0.2" max="2" step="0.1" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Góc thả</span><span class="en">Release angle</span>, α</span><output id="a-ra">30°</output></label>
+          <input type="range" id="a" min="10" max="45" step="1" value="30">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả con lắc</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Quan sát tác dụng cản của dòng điện Foucault, giải thích bằng định luật Lenz và nêu cách giảm dòng điện Foucault.</span><span class="en dong">See how eddy currents brake motion, explain it with Lenz's law and say how eddy currents can be reduced.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bỏ nam châm, thả tấm nhôm đặc. Đếm số dao động đến khi biên độ còn một nửa.</span><span class="en dong">Remove the magnet and release the solid plate. Count the swings until the amplitude halves.</span></li>
+          <li><span class="vi">Đặt nam châm vào, lặp lại với tấm đặc, tấm xẻ rãnh và tấm nhựa. So sánh các đồ thị.</span><span class="en dong">Put the magnet back and repeat with the solid, slotted and plastic plates. Compare the graphs.</span></li>
+          <li><span class="vi">Tăng độ mạnh nam châm với tấm đặc. Con lắc dừng nhanh hơn hay chậm hơn?</span><span class="en dong">Make the magnet stronger with the solid plate. Does the pendulum stop sooner or later?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Cơ năng của con lắc đã chuyển thành dạng năng lượng nào?</span><span class="en dong">What has the pendulum's mechanical energy turned into?</span></li>
+          <li><span class="vi">Vì sao lõi máy biến áp không làm bằng một khối sắt đặc?</span><span class="en dong">Why isn't a transformer core made of one solid block of iron?</span></li>
+          <li><span class="vi">Nêu một ứng dụng có ích của dòng điện Foucault (gợi ý: phanh tàu, bếp từ).</span><span class="en dong">Give a useful application of eddy currents (hint: train brakes, induction hobs).</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Mô hình: con lắc dài 45 cm, g = 9,8 m/s²; lực cản của dòng điện Foucault tỉ lệ với vận tốc và với phần tấm nằm trong khe nam châm (mô hình định tính, hệ số cản do Góc Lý - Tin chọn để dễ quan sát).</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Model: a 45 cm pendulum, g = 9.8 m/s²; the eddy current braking is proportional to the speed and to how much of the plate is inside the magnet gap (a qualitative model; the braking constants were chosen to be easy to see).</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-dong-foucault.js?v=1"></script>
+</body>
+</html>

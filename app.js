@@ -168,6 +168,7 @@
     { ten: "Từ trường nam châm – cảm ứng điện từ (3D)", lop: "12", bai: "Bài 14, 16", tep: "vl12-cam-ung-dien-tu.html", anh: "cam-ung-dien-tu.svg" },
     { ten: "Định luật Lenz – nam châm rơi trong ống đồng", lop: "12", bai: "Bài 16", tep: "vl12-lenz-ong-dong.html", anh: "lenz-ong-dong.svg" },
     { ten: "Nam châm dao động trên lò xo trong ống dây – điện kế", lop: "12", bai: "Bài 16", tep: "vl12-nam-cham-lo-xo.html", anh: "nam-cham-lo-xo.svg" },
+    { ten: "Dòng điện Foucault – con lắc tấm nhôm qua nam châm", lop: "12", bai: "Bài 16, 18", tep: "vl12-dong-foucault.html", anh: "dong-foucault.svg" },
     { ten: "Lực từ lên dây dẫn mang dòng điện – cảm ứng từ", lop: "12", bai: "Bài 14–15", tep: "vl12-luc-tu.html", anh: "luc-tu.svg" },
     { ten: "Động cơ điện một chiều – tách lớp từng bộ phận (3D)", lop: "12", bai: "Bài 15", tep: "vl12-dong-co-dien.html", anh: "dong-co-dien.svg" },
     { ten: "Từ thông – Máy phát điện xoay chiều", lop: "12", bai: "Bài 16–17", tep: "vl12-may-phat-dien.html", anh: "may-phat-dien.svg" },
