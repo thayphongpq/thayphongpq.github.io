@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Máy đếm Geiger – số đếm phóng xạ giảm theo khoảng cách | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng máy đếm Geiger – Müller đặt trên thước ray trước nguồn phóng xạ γ: đếm số xung ngẫu nhiên trong 10 s ở nhiều khoảng cách, thấy tốc độ đếm tỉ lệ với 1/d², đo phóng xạ nền (Vật lí 12, Bài 23, 25). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Máy đếm Geiger – số đếm theo khoảng cách</span><span class="en">Geiger counter – counts and distance</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 23: Hiện tượng phóng xạ · Bài 25: An toàn phóng xạ</span><span class="en dong">Physics 12 – Lesson 23: Radioactivity · Lesson 25: Radiation safety</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hộp chì chứa nguồn phóng xạ gamma có biểu tượng phóng xạ, ống đếm Geiger – Müller đặt trên thước ray vàng, dây nối tới máy đếm số có đèn nháy mỗi khi có xung"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tốc độ đếm theo 1/d²</span><span class="en">Count rate against 1/d²</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị tốc độ đếm theo 1000 chia d bình phương, các điểm đo màu đỏ nằm quanh đường thẳng nét đứt"></canvas>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="d"><span><span class="vi">Khoảng cách nguồn – ống đếm</span><span class="en">Source-to-tube distance</span>, d</span><output id="d-ra">10 cm</output></label>
+          <input type="range" id="d" min="5" max="50" step="5" value="10">
+        </div>
+        <label for="td"><span class="vi">Thời gian đếm</span><span class="en">Counting time</span></label>
+        <select id="td"><option value="5">5 s</option><option value="10" selected>10 s</option><option value="20">20 s</option></select>
+        <label class="dk-chon"><input type="checkbox" id="nguon" checked> <span><span class="vi">Có nguồn phóng xạ</span><span class="en">Radioactive source in place</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Đếm 10 s</span><span class="en">Count for 10 s</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Xoá bảng</span><span class="en">Clear the table</span></button>
+        </div>
+        <div class="bang-cuon" id="bang"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Đo phóng xạ nền; thấy cường độ bức xạ γ giảm theo bình phương khoảng cách; hiểu vì sao giữ khoảng cách giúp an toàn phóng xạ.</span><span class="en dong">Measure background radiation; see that gamma intensity falls with the square of the distance; understand why distance keeps you safe.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bỏ nguồn, đếm 20 s để đo phông nền.</span><span class="en dong">Take the source away and count for 20 s to measure the background.</span></li>
+          <li><span class="vi">Đặt nguồn, đếm 10 s ở d = 10, 15, 20, 30, 40 cm.</span><span class="en dong">Put the source back and count for 10 s at d = 10, 15, 20, 30 and 40 cm.</span></li>
+          <li><span class="vi">Xem đồ thị: các điểm có nằm gần một đường thẳng không? Đếm lại cùng một chỗ có ra đúng số cũ không?</span><span class="en dong">Look at the graph: do the points lie near a straight line? If you count again at the same place, do you get the same number?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Ở 10 cm máy đếm 10 xung/s (đã trừ nền). Ở 20 cm đếm được bao nhiêu?</span><span class="en dong">At 10 cm the counter reads 10 counts/s after taking away the background. What will it read at 20 cm?</span></li>
+          <li><span class="vi">Vì sao đếm lại ở cùng khoảng cách không ra đúng số cũ?</span><span class="en dong">Why doesn't a second count at the same distance give exactly the same number?</span></li>
+          <li><span class="vi">Nêu ba cách giảm liều chiếu khi làm việc gần nguồn phóng xạ.</span><span class="en dong">Give three ways to reduce your dose when working near a radioactive source.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Tốc độ đếm trung bình n = 1000/d² + 0,5 xung/s (d tính bằng cm), các xung xuất hiện ngẫu nhiên theo phân bố Poisson; bỏ qua sự hấp thụ của không khí. Nguồn phóng xạ thật chỉ giáo viên được dùng, với kẹp gắp và hộp chì.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Mean count rate n = 1000/d² + 0.5 counts/s (d in cm), with counts arriving at random (Poisson); air absorption is ignored. Only teachers may handle real sources, with tongs and a lead box.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-may-dem-geiger.js?v=1"></script>
+</body>
+</html>
