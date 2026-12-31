@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc Newton – bảo toàn động lượng trong va chạm | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc Newton 5 quả cầu thép: kéo 1, 2, 3 quả hoặc kéo hai bên, chỉnh hệ số phục hồi e; xem động lượng và động năng ngay trước và sau va chạm (Vật lí 10, Bài 28, 29). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc Newton</span><span class="en">Newton's cradle</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 28: Động lượng · Bài 29: Định luật bảo toàn động lượng (va chạm)</span><span class="en dong">Physics 10 – Lesson 28: Momentum · Lesson 29: Conservation of momentum (collisions)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="460" aria-label="Năm quả cầu thép treo sát nhau trên giá; quả kéo ra được thả, va vào dãy quả, quả ở đầu kia văng ra; thanh vận tốc dưới mỗi quả; bảng động lượng và động năng ngay trước và sau va chạm"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="kieu"><span class="vi">Cách kéo quả cầu</span><span class="en">Balls pulled back</span></label>
+        <select id="kieu"><option value="1" selected>1 quả bên trái · 1 on the left</option><option value="2">2 quả bên trái · 2 on the left</option><option value="3">3 quả bên trái · 3 on the left</option><option value="1+1">1 quả mỗi bên · 1 on each side</option><option value="2+1">2 trái, 1 phải · 2 left, 1 right</option></select>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Góc kéo</span><span class="en">Pull-back angle</span>, α</span><output id="a-ra">30°</output></label>
+          <input type="range" id="a" min="10" max="45" step="1" value="30">
+        </div>
+        <div class="dk-dong">
+          <label for="e"><span><span class="vi">Hệ số phục hồi</span><span class="en">Coefficient of restitution</span>, e</span><output id="e-ra">1,00</output></label>
+          <input type="range" id="e" min="0.5" max="1" step="0.01" value="1">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.1">0,1×</option><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Thả quả cầu</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm tra định luật bảo toàn động lượng trong va chạm; phân biệt va chạm đàn hồi (động năng bảo toàn) và va chạm mềm.</span><span class="en dong">Check conservation of momentum in collisions; tell elastic collisions (kinetic energy conserved) from inelastic ones.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để e = 1, kéo 1 quả, thả ra ở tốc độ 0,25×. Có mấy quả văng ra ở đầu kia? Lặp lại với 2 và 3 quả.</span><span class="en dong">With e = 1, pull 1 ball and release it at 0.25×. How many balls fly out at the far end? Repeat with 2 and 3 balls.</span></li>
+          <li><span class="vi">Ghi động lượng và động năng ngay trước và sau va chạm đầu tiên.</span><span class="en dong">Record the momentum and kinetic energy just before and after the first collision.</span></li>
+          <li><span class="vi">Giảm e còn 0,80 và quan sát dãy quả cầu sau khoảng 20 giây.</span><span class="en dong">Lower e to 0.80 and watch the row of balls for about 20 seconds.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Kéo 1 quả, vì sao không thể có 2 quả văng ra với tốc độ bằng một nửa? (Gợi ý: so sánh động năng.)</span><span class="en dong">Pull 1 ball: why can't 2 balls fly out at half the speed? (Hint: compare kinetic energy.)</span></li>
+          <li><span class="vi">Tính tốc độ quả cầu ở vị trí thấp nhất khi kéo lệch 30°, dây dài 30 cm.</span><span class="en dong">Work out the speed of a ball at the bottom when pulled back 30° on a 30 cm string.</span></li>
+          <li><span class="vi">Vì sao con lắc Newton thật dừng lại sau một thời gian?</span><span class="en dong">Why does a real Newton's cradle stop after a while?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Năm quả cầu thép bán kính 2,5 cm, khối lượng 0,5 kg, dây dài 30 cm, g = 9,8 m/s². Mỗi quả giải phương trình con lắc đơn bằng Runge–Kutta bậc 4; va chạm giữa hai quả kề nhau tính theo hệ số phục hồi e, có thêm lực cản không khí rất nhỏ.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Five steel balls of radius 2.5 cm and mass 0.5 kg on 30 cm strings, g = 9.8 m/s². Each ball follows the simple pendulum equation, solved with fourth-order Runge–Kutta; collisions between neighbours use the coefficient of restitution e, with a very small air drag.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-con-lac-newton.js?v=1"></script>
+</body>
+</html>
