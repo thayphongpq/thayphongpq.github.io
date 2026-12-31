@@ -675,10 +675,16 @@
   function tachKhoi(e, c, cho) {
     var con = Array.prototype.slice.call(c.children);
     if (c.classList.contains("cot") && con.length > 1) { // hai cột quá cao: xếp từng cột thành khối riêng (rồi chia tiếp)
-      con.forEach(function (x) { x.classList.add("cot-don"); c.parentNode.insertBefore(x, c); });
+      // cột chỉ có một hộp (vd. một hộp thí nghiệm/mô phỏng): đưa thẳng hộp ra để chia tiếp được theo các bước bên trong
+      var manhCot = [], traMot = [];
+      con.forEach(function (x) {
+        var mot = x.children.length === 1 && x.firstElementChild.tagName === "DIV" ? x.firstElementChild : null;
+        if (mot) { traMot.push({ cha: x, con: [mot] }); c.parentNode.insertBefore(mot, c); manhCot.push(mot); }
+        else { x.classList.add("cot-don"); c.parentNode.insertBefore(x, c); manhCot.push(x); }
+      });
       c.remove();
-      (e._goc = e._goc || []).push({ goc: c, manh: con, tra: [{ cha: c, con: con }] });
-      return con;
+      (e._goc = e._goc || []).push({ goc: c, manh: manhCot, tra: traMot.concat([{ cha: c, con: con }]) });
+      return manhCot;
     }
     var T = (bangTrong(c) || laDs(c)) ? c : null, truoc = [], sau = [];
     if (!T) {
