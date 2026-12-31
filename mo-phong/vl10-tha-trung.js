@@ -14,7 +14,7 @@
   const K = function () { return (Y_DAT - 90) / 2.0; };
   function chu(x, n) { const s = MP.so(x, n); return MP.ngu() === "en" ? s.replace(/,/g, ".") : s; }
   function hai(vi, en) { return "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>"; }
-  const ketQua = function () { const vc = Math.sqrt(2 * G * cao()), dp = M * vc, tau = mat().tau, Ftb = dp / tau; return { v: vc, dp: dp, tau: tau, Ftb: Ftb, Fmax: Ftb * Math.PI / 2 + M * G }; };
+  const ketQua = function () { const vc = Math.sqrt(2 * G * cao()), dp = M * vc, tau = mat().tau, Ftb = dp / tau; return { v: vc, dp: dp, tau: tau, Ftb: Ftb, Fmax: Ftb * Math.PI / 2 }; };
   function datLai() { y = cao(); v = 0; tg = 0; pha = "cho"; nen = 0; vo = false; chay = false; nut(); capNhat(); ve(); veDoThi(); }
   function nut() { $("chay").querySelector(".vi").textContent = chay ? "Tạm dừng" : "Thả trứng"; $("chay").querySelector(".en").textContent = chay ? "Pause" : "Drop the egg"; }
   function lap(t) {
@@ -91,7 +91,7 @@
     const c = ctxD; MP.nenDoThi(c, 640, 220);
     if (!cacLan.length) { c.fillStyle = "#5b6877"; c.font = "13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Thả trứng để vẽ đồ thị lực theo thời gian khi va chạm", "Drop the egg to plot force against time during the impact"), 320, 110); return; }
     let tM = 0, fM = 0; cacLan.forEach(function (l) { tM = Math.max(tM, l.r.tau * 1000); fM = Math.max(fM, l.r.Fmax); });
-    const day = cacLan.map(function (l, i) { const d = []; for (let k = 0; k <= 60; k++) { const t = l.r.tau * k / 60; d.push([t * 1000, l.r.Ftb * Math.PI / 2 * Math.sin(Math.PI * k / 60) + M * G]); } return { diem: d, mau: MAU[i], day: i ? 1.5 : 2.5, kieu: "duong" }; });
+    const day = cacLan.map(function (l, i) { const d = []; for (let k = 0; k <= 60; k++) { const t = l.r.tau * k / 60; d.push([t * 1000, l.r.Ftb * Math.PI / 2 * Math.sin(Math.PI * k / 60)]); } return { diem: d, mau: MAU[i], day: i ? 1.5 : 2.5, kieu: "duong" }; });
     day.push({ diem: [[0, VO], [tM * 1.1, VO]], mau: "#e03131", day: 1, net: [5, 4], kieu: "duong" });
     MP.doThi(c, { x: 56, y: 14, w: 560, h: 170 }, { xMin: 0, xMax: tM * 1.1, yMin: 0, yMax: Math.max(VO * 1.3, fM * 1.08), tenX: "t (ms)", tenY: "F (N)" }, day);
     c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
