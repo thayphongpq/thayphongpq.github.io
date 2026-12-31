@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Phản ứng phân hạch dây chuyền – hệ số nhân nơtron | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng phản ứng phân hạch dây chuyền trong khối nhiên liệu urani: nơtron làm U-235 vỡ thành hai mảnh và sinh 2–3 nơtron mới, U-238 và thanh điều khiển hấp thụ nơtron; đo hệ số nhân k, thấy ba chế độ dưới tới hạn, tới hạn, vượt hạn (Vật lí 12, Bài 22, 24). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Phản ứng phân hạch dây chuyền</span><span class="en">A fission chain reaction</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 22: Phản ứng hạt nhân và năng lượng liên kết (phân hạch) · Bài 24: Công nghiệp hạt nhân (lò phản ứng)</span><span class="en dong">Physics 12 – Lesson 22: Nuclear reactions and binding energy (fission) · Lesson 24: The nuclear industry (reactors)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="440" aria-label="Khối nhiên liệu gồm các hạt nhân U-235 màu đỏ và U-238 màu xám xếp thành lưới trên nền tối; ba thanh điều khiển hạ từ trên xuống; nơtron là các chấm trắng sáng, khi trúng U-235 thì loé sáng và vỡ thành hai mảnh, sinh thêm nơtron; thẻ phương trình phân hạch ở trên"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Số phân hạch ở mỗi thế hệ nơtron</span><span class="en">Fissions in each neutron generation</span></h2>
+        <canvas id="dt" width="640" height="220" aria-label="Biểu đồ cột số phân hạch theo từng thế hệ nơtron"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="giau"><span><span class="vi">Độ giàu U-235</span><span class="en">U-235 enrichment</span></span><output id="giau-ra">50 %</output></label>
+          <input type="range" id="giau" min="5" max="100" step="5" value="50">
+        </div>
+        <div class="dk-dong">
+          <label for="thanh"><span><span class="vi">Hạ thanh điều khiển</span><span class="en">Lower the control rods</span></span><output id="thanh-ra">0 %</output></label>
+          <input type="range" id="thanh" min="0" max="100" step="10" value="0">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="ban"><span class="vi">Bắn một nơtron</span><span class="en">Fire one neutron</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Hiểu điều kiện xảy ra phản ứng dây chuyền qua hệ số nhân nơtron k; vai trò của độ giàu U-235 và thanh điều khiển trong lò phản ứng.</span><span class="en dong">Understand when a chain reaction happens using the neutron multiplication factor k, and the roles of U-235 enrichment and control rods in a reactor.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để độ giàu 100 %, chưa hạ thanh điều khiển. Bấm Bắn một nơtron, quan sát số phân hạch tăng vọt; đọc k.</span><span class="en dong">Set the enrichment to 100 % with the rods fully out. Press Fire one neutron and watch the number of fissions shoot up; read k.</span></li>
+          <li><span class="vi">Giảm độ giàu xuống 20 %, làm lại. Phản ứng tắt nhanh hay kéo dài?</span><span class="en dong">Lower the enrichment to 20 % and repeat. Does the reaction die out quickly or keep going?</span></li>
+          <li><span class="vi">Để độ giàu 100 %, hạ dần thanh điều khiển tới khi k gần bằng 1. Ghi lại vị trí thanh.</span><span class="en dong">With 100 % enrichment, lower the rods step by step until k is close to 1. Note the rod position.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Nêu ba cách một nơtron bị mất mà không gây phân hạch.</span><span class="en dong">Give three ways a neutron can be lost without causing a fission.</span></li>
+          <li><span class="vi">Vì sao lò phản ứng phải giữ k = 1, còn bom nguyên tử có k &gt; 1?</span><span class="en dong">Why must a reactor keep k = 1, while an atomic bomb has k &gt; 1?</span></li>
+          <li><span class="vi">Mỗi phân hạch toả khoảng 200 MeV. Tính năng lượng toả ra khi 1 g U-235 phân hạch hết (đổi ra kWh).</span><span class="en dong">Each fission releases about 200 MeV. Work out the energy released when 1 g of U-235 undergoes fission completely (in kWh).</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Đây là mô hình đơn giản để thấy cách phản ứng dây chuyền lan ra: mỗi phân hạch sinh 2 hoặc 3 nơtron (trung bình 2,5), toả khoảng 200 MeV; không mô tả chất làm chậm nơtron và khoảng cách thật giữa các hạt nhân. Hệ số k được tính bằng số phân hạch của thế hệ sau chia cho thế hệ trước. Mỗi lần bấm, các hạt nhân được xếp lại theo cùng một quy luật ngẫu nhiên nên làm lại cho cùng kết quả.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. This is a simple model showing how a chain reaction spreads: each fission gives 2 or 3 neutrons (2.5 on average) and releases about 200 MeV; it does not model the moderator or the real spacing of nuclei. k is the number of fissions in one generation divided by the number in the generation before. The nuclei are laid out with the same random pattern each time, so a repeat gives the same result.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-phan-hach-day-chuyen.js?v=1"></script>
+</body>
+</html>
