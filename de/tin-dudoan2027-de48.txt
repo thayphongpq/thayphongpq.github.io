@@ -1,0 +1,257 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 48 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Phần tử nào sau đây tạo vùng nhập văn bản gồm 8 dòng, 50 cột?
+*A. <textarea rows="8" cols="50"></textarea>
+B. <textarea rows="50" cols="8"></textarea>
+C. <input type="text" rows="8" cols="50">
+D. <textarea width="50" height="8"></textarea>
+Lời giải: Trong textarea, rows là số dòng, cols là số cột (số kí tự trên một dòng).
+
+Câu 2. Trong một cuộc họp trực tuyến, một bạn lỡ bật micro làm lộ chuyện riêng. Hành động nào sau đây là phù hợp?
+A. Nhắc lại chuyện đó trong khung trò chuyện chung.
+*B. Nhắc riêng để bạn tắt micro và không bàn tán chuyện đó.
+C. Ghi âm lại và gửi cho nhóm khác.
+D. Đăng câu chuyện lên mạng xã hội.
+Lời giải: Tôn trọng sự riêng tư của người khác là biểu hiện của ứng xử nhân văn.
+
+Câu 3. Khai báo border: 2px dashed red; tạo đường viền như thế nào?
+A. Dày 2 pixel, nét liền, màu đỏ.
+B. Gồm hai đường viền màu đỏ.
+*C. Dày 2 pixel, nét đứt, màu đỏ.
+D. Dày 2 pixel, dạng chấm, màu đỏ.
+Lời giải: solid là nét liền, dashed là nét đứt, dotted là dạng chấm, double là nét đôi.
+
+Câu 4. Trong nhóm trao đổi của lớp, một bạn đăng bài làm có lỗi sai. Hành động nào sau đây thể hiện cách ứng xử nhân văn?
+A. Chụp lại bài làm và đăng lên trang khác để mọi người cùng cười.
+*B. Nhắn tin riêng, góp ý lịch sự và chỉ cho bạn chỗ cần sửa.
+C. Bình luận chê bai để bạn cẩn thận hơn ở lần sau.
+D. Yêu cầu quản trị viên xoá bạn khỏi nhóm.
+Lời giải: Ứng xử nhân văn thể hiện ở sự tôn trọng, cảm thông và giúp đỡ người khác.
+
+Câu 5. Người dùng gửi thư điện tử có đính kèm tệp cho bạn. Giao thức nào sau đây được máy của bạn dùng để NHẬN thư từ máy chủ thư?
+*A. IMAP.
+B. SMTP.
+C. DHCP.
+D. FTP.
+Lời giải: IMAP và POP3 là giao thức nhận thư; SMTP là giao thức gửi thư.
+
+Câu 6. Bộ chọn div p {color: red;} áp dụng cho những phần tử nào sau đây?
+A. Chỉ phần tử p đầu tiên của trang.
+B. Các phần tử div nằm trong phần tử p.
+C. Tất cả phần tử div và tất cả phần tử p.
+*D. Các phần tử p nằm trong phần tử div.
+Lời giải: Dấu cách giữa hai bộ chọn chỉ phần tử con cháu nằm trong phần tử đứng trước.
+
+Câu 7. Bạn cùng lớp nhờ em bình chọn giúp trong một cuộc thi trên mạng, liên kết yêu cầu đăng nhập lại Facebook ở một trang lạ. Em nên làm gì?
+*A. Không đăng nhập ở trang lạ và hỏi lại bạn.
+B. Tạo mật khẩu ngắn hơn rồi đăng nhập ở trang đó.
+C. Chia sẻ liên kết cho cả lớp.
+D. Gửi mật khẩu để bạn tự bình chọn.
+Lời giải: Trang lạ yêu cầu đăng nhập có thể là trang giả để đánh cắp tài khoản.
+
+Câu 8. Khi máy tính bật không lên hình nhưng quạt vẫn quay, người thợ nên làm gì trước tiên?
+A. Thay hình nền máy tính.
+B. Cài đặt lại trình duyệt web.
+*C. Kiểm tra dây tín hiệu màn hình và các linh kiện như RAM.
+D. Cài thêm phần mềm diệt virus phiên bản mới nhất cho máy.
+Lời giải: Cần kiểm tra lần lượt các nguyên nhân đơn giản, dễ gặp trước khi thay thế linh kiện.
+
+Câu 9. Người làm nghề phát triển phần mềm cần có khả năng nào sau đây?
+*A. Tư duy lôgic và sử dụng thành thạo ngôn ngữ lập trình.
+B. Vẽ chân dung bằng sơn dầu.
+C. Lắp đặt hệ thống điện và chiếu sáng cho toà nhà.
+D. Lái được nhiều loại xe.
+Lời giải: Tư duy lôgic, thiết kế thuật toán và kĩ năng lập trình là yêu cầu cơ bản của nghề.
+
+Câu 10. So với mạng có dây, mạng Wi-Fi có nhược điểm nào sau đây?
+A. Luôn phải đi dây đến từng thiết bị.
+B. Không thể truy cập Internet.
+*C. Dễ bị nhiễu và phụ thuộc vào khoảng cách đến điểm phát.
+D. Mỗi điểm phát chỉ cho phép một thiết bị kết nối.
+Lời giải: Sóng Wi-Fi suy yếu theo khoảng cách, bị ảnh hưởng bởi vật cản và nguồn nhiễu.
+
+Câu 11. Trong cơ sở dữ liệu quan hệ, khoá ngoài được dùng để làm gì?
+A. Tăng dung lượng của bảng.
+*B. Tạo liên kết giữa hai bảng.
+C. Đặt mật khẩu cho người dùng.
+D. Đánh số trang khi in báo cáo.
+Lời giải: Khoá ngoài của một bảng tham chiếu đến khoá chính của bảng khác, nhờ đó hai bảng được liên kết.
+
+Câu 12. Mệnh đề nào sau đây trong câu lệnh SELECT dùng để nêu điều kiện lọc dữ liệu?
+A. ORDER BY
+*B. WHERE
+C. FROM
+D. SELECT
+Lời giải: FROM chỉ ra bảng, WHERE nêu điều kiện, ORDER BY sắp xếp kết quả.
+
+Câu 13. Hệ thống lọc thư rác tự cải thiện khi người dùng đánh dấu một thư là "thư rác". Dữ liệu người dùng cung cấp đóng vai trò gì?
+A. Là bản sao lưu dự phòng của các thư đã nhận được.
+B. Là giao thức truyền thư điện tử.
+C. Là phần cứng bổ sung cho máy chủ.
+*D. Là dữ liệu giúp hệ thống học để phân loại tốt hơn.
+Lời giải: Mỗi lần đánh dấu là một dữ liệu có nhãn, giúp hệ thống học cách phân biệt thư rác và thư thường.
+
+Câu 14. Đặc trưng nào sau đây giúp phân biệt hệ thống AI với một chương trình tự động hoá thông thường?
+A. Có màn hình hiển thị kết quả.
+B. Hoạt động nhờ nguồn điện.
+C. Thực hiện các bước theo quy tắc cố định.
+*D. Có khả năng học và thích ứng với dữ liệu mới.
+Lời giải: Chương trình tự động hoá làm theo quy tắc định sẵn; hệ thống AI có thể học từ dữ liệu để cải thiện.
+
+Câu 15. Để một ô trong bảng kéo dài qua hai hàng, cần dùng thuộc tính nào sau đây?
+A. colspan="2"
+B. height="2"
+*C. rowspan="2"
+D. border="2"
+Lời giải: rowspan gộp ô theo chiều dọc.
+
+Câu 16. Phần mềm tự động tóm tắt một bài báo dài thành vài câu là ứng dụng thuộc lĩnh vực nào sau đây?
+A. Thị giác máy tính.
+B. Rô-bốt.
+C. Nhận dạng vân tay.
+*D. Xử lí ngôn ngữ tự nhiên.
+Lời giải: Tóm tắt văn bản đòi hỏi máy tính xử lí và hiểu ngôn ngữ của con người.
+
+Câu 17. Khai báo CSS nào sau đây đặt màu NỀN của trang web là màu xanh lá cây?
+A. body {color: green;}
+*B. body {background-color: green;}
+C. body {border: green;}
+D. head {background-color: green;}
+Lời giải: background-color đặt màu nền; bộ chọn body áp dụng cho toàn bộ phần hiển thị của trang.
+
+Câu 18. Phần tử nào sau đây cho phép nhúng một trang web khác (ví dụ bản đồ) vào trang đang xem?
+A. <head>
+B. <form>
+C. <label>
+*D. <iframe>
+Lời giải: iframe tạo khung hiển thị nội dung của một trang web khác.
+
+Câu 19. Khả năng nào sau đây là đặc trưng của Trí tuệ nhân tạo tổng quát (AI tổng quát), hiện vẫn là mục tiêu nghiên cứu?
+A. Lọc thư rác dựa trên những thư đã được người dùng đánh dấu trước.
+*B. Tự học và thực hiện được nhiều loại công việc trí tuệ như con người.
+C. Dịch văn bản từ tiếng Anh sang tiếng Việt.
+D. Phát hiện khuyết tật của sản phẩm trên dây chuyền qua camera.
+Lời giải: Các phương án còn lại đều là nhiệm vụ cụ thể mà AI hẹp đã làm được. AI tổng quát phải giải quyết được nhiều loại công việc như con người.
+
+Câu 20. Mạng của công ty thường xuyên bị chậm vào giờ cao điểm. Người nào sau đây có nhiệm vụ chính là tìm nguyên nhân và xử lí?
+*A. Nhân viên quản trị mạng.
+B. Kế toán viên.
+C. Nhân viên biên tập nội dung.
+D. Nhân viên thiết kế đồ hoạ.
+Lời giải: Theo dõi hiệu năng và khắc phục sự cố mạng là nhiệm vụ của người quản trị mạng.
+
+Câu 21. Loa thông minh, đèn và khoá cửa trong nhà được điều khiển bằng điện thoại qua Internet. Đây là ứng dụng nào sau đây?
+A. Mạng xã hội.
+B. Phần mềm soạn thảo văn bản.
+*C. Internet vạn vật (IoT).
+D. Hệ quản trị cơ sở dữ liệu.
+Lời giải: Các thiết bị trong nhà được kết nối mạng để trao đổi dữ liệu và điều khiển từ xa.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = "AN THOI"
+d = 0
+for c in s:
+    if c == "A" or c == "O":
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 4
+B. 7
+C. 3
+*D. 2
+Lời giải: Chương trình đếm số kí tự "A" hoặc "O" trong xâu "AN THOI". Có 2 kí tự như vậy.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+x = 38
+y = 7
+print(x // y + x % y)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 8
+B. 3
+C. 45
+D. 5
+Lời giải: 38 // 7 = 5 (thương nguyên), 38 % 7 = 3 (số dư). Tổng là 8.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+x = 1
+for i in range(4):
+    x = x * 2 + 1
+print(x)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 15
+B. 16
+*C. 31
+D. 63
+Lời giải: x lần lượt nhận các giá trị 1, 3, 7, 15, 31.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một trang giới thiệu món ăn địa phương có đoạn mã sau:
+```
+<h1>Bún quậy</h1>
+<img src="anh/bunquay.jpg" alt="Tô bún quậy" width="400">
+<h2>Nguyên liệu</h2>
+<ul>
+  <li>Bún tươi</li>
+  <li>Chả cá</li>
+  <li>Tôm</li>
+</ul>
+<a href="cachlam.html" target="_blank">Xem cách làm</a>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Các nguyên liệu được đánh số 1, 2, 3. (S)
+b) Nếu không tải được ảnh, dòng chữ "Tô bún quậy" được hiển thị thay thế. (Đ)
+c) Theo mặc định, chữ "Bún quậy" lớn hơn chữ "Nguyên liệu". (Đ)
+d) Nhấn vào "Xem cách làm" thì trang mới mở ngay trong tab hiện tại. (S)
+Lời giải:
+**a) Sai.** ul tạo danh sách không có thứ tự, mỗi mục có dấu đánh dấu.
+**b) Đúng.** Đây là tác dụng của thuộc tính alt.
+**c) Đúng.** Tiêu đề h1 lớn hơn h2.
+**d) Sai.** target="_blank" mở trang trong thẻ mới.
+
+Câu 2. Nhóm 5 học sinh ở các nơi khác nhau cùng làm báo cáo bằng dịch vụ lưu trữ đám mây. Trưởng nhóm tạo thư mục chung rồi chia sẻ cho các bạn. Có một số nhận định như sau:
+a) Trưởng nhóm có thể cấp quyền xem hoặc chỉnh sửa khác nhau cho từng người. (Đ)
+b) Tài khoản dùng để lưu trữ đám mây không cần đặt mật khẩu mạnh. (S)
+c) Khi máy tính của trưởng nhóm tắt, các bạn khác không mở được tệp. (S)
+d) Các bạn chỉ mở được thư mục khi ở cùng mạng LAN với trưởng nhóm. (S)
+Lời giải:
+**a) Đúng.** Dịch vụ đám mây cho phép phân quyền khi chia sẻ.
+**b) Sai.** Lộ tài khoản sẽ làm lộ, mất dữ liệu.
+**c) Sai.** Tệp nằm trên máy chủ đám mây, không phụ thuộc máy của trưởng nhóm.
+**d) Sai.** Dịch vụ đám mây truy cập qua Internet từ mọi nơi.
+
+Câu 3. Khách sạn quản lí việc đặt phòng bằng cơ sở dữ liệu gồm ba bảng:
+- KHACH(maKhach, hoTen, dienThoai)
+- PHONG(soPhong, loaiPhong, giaPhong)
+- DAT_PHONG(maDat, maKhach, soPhong, ngayDen, ngayDi)
+Mỗi khách, mỗi phòng, mỗi lần đặt phòng có một mã riêng. Có một số nhận định về việc sử dụng cơ sở dữ liệu này như sau:
+a) Bảng DAT_PHONG có hai khoá ngoài là maKhach và soPhong. (Đ)
+b) Nhân viên dọn phòng cần được cấp quyền xoá dữ liệu khách hàng. (S)
+c) Các trường ngayDen, ngayDi nên có kiểu ngày tháng. (Đ)
+d) Một khách không thể đặt phòng nhiều lần vì maKhach là khoá chính của bảng KHACH. (S)
+Lời giải:
+**a) Đúng.** Hai trường này tham chiếu đến KHACH và PHONG.
+**b) Sai.** Chỉ cấp quyền cần thiết cho công việc.
+**c) Đúng.** Kiểu ngày tháng giúp so sánh và tính số ngày ở.
+**d) Sai.** Mỗi lần đặt là một bản ghi trong DAT_PHONG, maKhach được lặp lại ở bảng này.
+
+Câu 4. Xã ven biển xây dựng website quảng bá du lịch bằng phần mềm tạo trang web, có trang giới thiệu, sự kiện và liên hệ. Sau một tháng, ban quản lí muốn cập nhật nội dung. Có một số nhận định như sau:
+a) Có thể ẩn một trang khỏi thanh điều hướng chỉ bằng cách xoá trang đó. (S)
+b) Thông tin sự kiện đã qua nên được cập nhật hoặc gỡ bỏ. (Đ)
+c) Khách xem website cần có tài khoản của ban quản lí. (S)
+d) Muốn thêm trang mới phải xoá website cũ và làm lại từ đầu. (S)
+Lời giải:
+**a) Sai.** Phần mềm có chức năng ẩn trang khỏi thanh điều hướng mà không xoá.
+**b) Đúng.** Nội dung cần luôn chính xác và mới.
+**c) Sai.** Website công khai thì ai cũng xem được.
+**d) Sai.** Có thể bổ sung trang vào website đang có.
+

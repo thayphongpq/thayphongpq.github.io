@@ -1,0 +1,259 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 34 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong cơ sở dữ liệu quan hệ, khoá ngoài được dùng để làm gì?
+A. Đặt mật khẩu cho người dùng.
+*B. Tạo liên kết giữa hai bảng.
+C. Đánh số trang khi in báo cáo.
+D. Mã hoá toàn bộ cơ sở dữ liệu.
+Lời giải: Khoá ngoài của một bảng tham chiếu đến khoá chính của bảng khác, nhờ đó hai bảng được liên kết.
+
+Câu 2. Phương án nào sau đây mô tả đúng về học máy?
+*A. Máy tính rút ra quy luật từ dữ liệu để dự đoán hoặc ra quyết định.
+B. Con người học cách sử dụng máy tính qua sách hướng dẫn.
+C. Máy tính sao chép dữ liệu từ ổ đĩa này sang ổ đĩa khác.
+D. Lập trình viên viết sẵn câu trả lời cho mọi tình huống.
+Lời giải: Học máy giúp máy tính học từ dữ liệu mà không cần lập trình sẵn cho từng trường hợp cụ thể.
+
+Câu 3. Bộ chọn nào sau đây áp dụng cho TẤT CẢ các phần tử trong trang web?
+A. body
+B. #
+*C. *
+D. all
+Lời giải: Dấu * là bộ chọn phổ quát, chọn mọi phần tử.
+
+Câu 4. Phát biểu nào sau đây đúng về ngôn ngữ HTML?
+A. Là hệ quản trị cơ sở dữ liệu.
+*B. Dùng các thẻ để mô tả cấu trúc và nội dung của trang web.
+C. Là giao thức truyền thư điện tử.
+D. Là ngôn ngữ chỉ dùng để tạo hiệu ứng âm thanh.
+Lời giải: HTML là ngôn ngữ đánh dấu siêu văn bản, trình duyệt đọc mã HTML để hiển thị trang web.
+
+Câu 5. Trường học cần người thiết lập mạng Wi-Fi, cấp tài khoản và theo dõi sự cố kết nối. Trường nên tuyển người học ngành nào sau đây?
+*A. Mạng máy tính và truyền thông dữ liệu.
+B. Marketing và quản trị thương hiệu.
+C. Kĩ thuật xây dựng.
+D. Công nghệ kĩ thuật ô tô và máy động lực.
+Lời giải: Ngành Mạng máy tính và truyền thông dữ liệu đào tạo kiến thức thiết kế, vận hành và quản trị mạng.
+
+Câu 6. Cách viết nào sau đây là chú thích trong CSS?
+A. <!-- Định dạng tiêu đề -->
+*B. /* Định dạng tiêu đề */
+C. # Định dạng tiêu đề
+D. // Định dạng tiêu đề
+Lời giải: Chú thích CSS đặt giữa /* và */.
+
+Câu 7. Mệnh đề nào sau đây trong câu lệnh SELECT dùng để nêu điều kiện lọc dữ liệu?
+A. SELECT
+B. ORDER BY
+C. FROM
+*D. WHERE
+Lời giải: FROM chỉ ra bảng, WHERE nêu điều kiện, ORDER BY sắp xếp kết quả.
+
+Câu 8. Khi trích dẫn nội dung từ Internet vào bài báo cáo, em cần làm gì?
+A. Chép toàn bộ bài viết mà không nêu nguồn.
+*B. Ghi rõ nguồn và tên tác giả của nội dung.
+C. Đổi vài từ rồi coi là của mình.
+D. Không cần làm gì vì thông tin trên mạng là của chung.
+Lời giải: Ghi rõ nguồn thể hiện sự trung thực và tôn trọng quyền tác giả.
+
+Câu 9. Công việc của người phân tích dữ liệu là gì?
+A. Quản lí nội dung bài đăng trên các trang mạng xã hội.
+B. Sửa chữa máy in và máy quét.
+C. Vẽ biển quảng cáo.
+*D. Xử lí dữ liệu để rút ra thông tin hỗ trợ ra quyết định.
+Lời giải: Người phân tích dữ liệu thu thập, làm sạch, phân tích dữ liệu và trình bày kết quả.
+
+Câu 10. Để nhận được kết quả tốt hơn từ công cụ AI tạo sinh, người dùng nên làm gì?
+A. Viết yêu cầu thật ngắn, chỉ gồm một từ.
+*B. Mô tả yêu cầu rõ ràng, nêu bối cảnh và dạng kết quả mong muốn.
+C. Gửi cùng một yêu cầu thật nhiều lần liên tiếp.
+D. Hỏi nhiều vấn đề không liên quan trong cùng một câu để tiết kiệm thời gian.
+Lời giải: Yêu cầu càng rõ mục đích, bối cảnh và dạng kết quả thì công cụ càng trả lời sát nhu cầu.
+
+Câu 11. Công việc nào sau đây thuộc nhiệm vụ của chuyên viên bảo mật hệ thống thông tin?
+A. Tư vấn cấu hình máy tính phù hợp với nhu cầu và số tiền của khách hàng.
+B. Thay mực và bảo dưỡng máy in cho các phòng ban.
+*C. Kiểm tra, phát hiện lỗ hổng và đề xuất biện pháp phòng chống tấn công.
+D. Quay và dựng phim quảng cáo.
+Lời giải: Chuyên viên bảo mật bảo vệ hệ thống trước các nguy cơ mất an toàn.
+
+Câu 12. Người gọi điện tự xưng là nhân viên ngân hàng, yêu cầu đọc mã OTP vừa gửi đến điện thoại. Em cần làm gì?
+A. Cung cấp mã rồi đổi mật khẩu tài khoản ngay sau cuộc gọi.
+B. Đọc mã vì người gọi biết đúng họ tên mình.
+C. Nhắn mã OTP thay vì đọc qua điện thoại.
+*D. Không cung cấp mã và gọi đến số chính thức của ngân hàng.
+Lời giải: OTP là mã xác thực giao dịch, ngân hàng không yêu cầu khách hàng cung cấp mã này.
+
+Câu 13. Trong nhóm trao đổi của lớp, một bạn đăng bài làm có lỗi sai. Hành động nào sau đây thể hiện cách ứng xử nhân văn?
+*A. Nhắn tin riêng, góp ý lịch sự và chỉ cho bạn chỗ cần sửa.
+B. Bình luận chê bai để bạn cẩn thận hơn ở lần sau.
+C. Yêu cầu quản trị viên xoá bạn khỏi nhóm.
+D. Chụp lại bài làm và đăng lên trang khác để mọi người cùng cười.
+Lời giải: Ứng xử nhân văn thể hiện ở sự tôn trọng, cảm thông và giúp đỡ người khác.
+
+Câu 14. Dịch vụ nào sau đây là dịch vụ lưu trữ đám mây?
+A. VLC Media Player.
+B. Notepad.
+*C. Google Drive.
+D. Microsoft Paint.
+Lời giải: Google Drive cho phép lưu trữ và chia sẻ tệp trên Internet.
+
+Câu 15. Khai báo CSS nào sau đây làm cho phần tử không hiển thị trên trang web?
+*A. display: none;
+B. display: block;
+C. display: inline;
+D. border: none;
+Lời giải: display: none ẩn hoàn toàn phần tử và không giữ chỗ trên trang.
+
+Câu 16. Khi người dùng nhập một tên miền vào trình duyệt, hệ thống tên miền (DNS) thực hiện việc nào sau đây?
+A. Chia dữ liệu thành các gói tin và đánh số thứ tự.
+B. Chặn các thư điện tử quảng cáo.
+C. Tăng tốc độ của đường truyền Internet.
+*D. Chuyển đổi tên miền thành địa chỉ IP tương ứng.
+Lời giải: DNS giúp tìm địa chỉ IP ứng với tên miền. Việc chia và đánh số gói tin là nhiệm vụ của giao thức TCP.
+
+Câu 17. Hệ thống nào sau đây là một ví dụ về ứng dụng của Trí tuệ nhân tạo?
+*A. Phần mềm nhận dạng khuôn mặt để mở khoá điện thoại.
+B. Máy tính cầm tay thực hiện phép nhân.
+C. Đồng hồ báo thức đổ chuông vào giờ đã hẹn.
+D. Quạt điện có hẹn giờ tắt.
+Lời giải: Nhận dạng khuôn mặt cần khả năng nhận thức hình ảnh và học từ dữ liệu. Các thiết bị còn lại chỉ làm theo thao tác đã định sẵn.
+
+Câu 18. Để một ô trong bảng kéo dài qua hai hàng, cần dùng thuộc tính nào sau đây?
+A. height="2"
+B. colspan="2"
+C. rows="2"
+*D. rowspan="2"
+Lời giải: rowspan gộp ô theo chiều dọc.
+
+Câu 19. Việc ứng dụng AI trong ngân hàng để phát hiện giao dịch bất thường dựa trên điều gì?
+A. Đếm số chi nhánh của ngân hàng.
+B. Đo khoảng cách từ nhà khách hàng đến trường học.
+*C. So sánh giao dịch mới với thói quen giao dịch đã học được.
+D. Chọn ngẫu nhiên một số giao dịch để khoá.
+Lời giải: Hệ thống học các giao dịch bình thường, từ đó nhận ra những giao dịch khác thường.
+
+Câu 20. Mạng Internet KHÔNG có đặc điểm nào sau đây?
+*A. Do một công ty duy nhất sở hữu và điều hành.
+B. Cung cấp nhiều dịch vụ như web, thư điện tử.
+C. Sử dụng bộ giao thức TCP/IP.
+D. Cho phép người dùng trao đổi thông tin nhanh chóng.
+Lời giải: Internet là mạng của các mạng, không thuộc sở hữu của riêng tổ chức nào.
+
+Câu 21. Một ảnh gốc rộng 800 pixel, cao 600 pixel được chèn bằng <img src="bien.jpg" width="400">. Ảnh hiển thị cao bao nhiêu pixel?
+A. 800
+B. 600
+*C. 300
+D. 400
+Lời giải: Khi chỉ đặt width, trình duyệt giữ nguyên tỉ lệ: 400 × 600 : 800 = 300 pixel.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+L = [7, 3, 8, 9, 10]
+m = L[0]
+for x in L:
+    if x > m:
+        m = x
+print(m)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 3
+B. 37
+*C. 10
+D. 7
+Lời giải: Biến m lưu giá trị lớn nhất đã gặp. Giá trị lớn nhất của danh sách là 10.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+d = 0
+for i in range(3):
+    for j in range(3):
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 6
+*B. 9
+C. 4
+D. 12
+Lời giải: Vòng lặp ngoài thực hiện 3 lần, mỗi lần vòng lặp trong thực hiện 3 lần: 3 × 3 = 9.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+x = 2
+for i in range(3):
+    x = x * 2 + 1
+print(x)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 11
+B. 47
+C. 16
+*D. 23
+Lời giải: x lần lượt nhận các giá trị 2, 5, 11, 23.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một trang giới thiệu đặc sản địa phương có đoạn mã sau:
+```
+<h1>Bún quậy</h1>
+<img src="anh/bunquay.jpg" alt="Tô bún quậy" width="400">
+<h2>Nguyên liệu</h2>
+<ul>
+  <li>Bún tươi</li>
+  <li>Chả cá</li>
+  <li>Tôm</li>
+</ul>
+<a href="cachlam.html" target="_blank">Xem cách làm</a>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Đổi cặp thẻ ul thành ol thì các nguyên liệu được đánh số thứ tự. (Đ)
+b) Theo mặc định, chữ "Bún quậy" lớn hơn chữ "Nguyên liệu". (Đ)
+c) Các nguyên liệu được đánh số 1, 2, 3. (S)
+d) Ảnh hiển thị với chiều cao 400 pixel. (S)
+Lời giải:
+**a) Đúng.** ol tạo danh sách có thứ tự.
+**b) Đúng.** Tiêu đề h1 lớn hơn h2.
+**c) Sai.** ul tạo danh sách không có thứ tự, mỗi mục có dấu đánh dấu.
+**d) Sai.** width="400" quy định chiều rộng, chiều cao thay đổi theo tỉ lệ.
+
+Câu 2. Bạn Tuấn nhập địa chỉ https://thuvien.edu.vn vào trình duyệt để đọc sách trực tuyến. Có một số nhận định về quá trình này như sau:
+a) Tên miền thuvien.edu.vn được DNS chuyển thành địa chỉ IP của máy chủ web. (Đ)
+b) Mọi gói tin của trang web bắt buộc đi theo cùng một đường. (S)
+c) Dữ liệu trao đổi giữa trình duyệt và trang web này được mã hoá. (Đ)
+d) Giao thức HTTPS chỉ dùng để gửi thư điện tử. (S)
+Lời giải:
+**a) Đúng.** Đây là chức năng của hệ thống tên miền.
+**b) Sai.** Các gói tin có thể đi theo những đường khác nhau.
+**c) Đúng.** Địa chỉ dùng giao thức https.
+**d) Sai.** HTTPS truyền tải trang web có bảo mật.
+
+Câu 3. Phòng khám lưu dữ liệu bằng ba bảng:
+- BENH_NHAN(maBN, hoTen, ngaySinh)
+- BAC_SI(maBS, tenBS, chuyenKhoa)
+- KHAM(maKham, maBN, maBS, ngayKham, ketLuan)
+Mỗi bệnh nhân, bác sĩ, lượt khám có một mã riêng. Có một số nhận định của nhân viên như sau:
+a) Câu truy vấn SELECT tenBS FROM BAC_SI WHERE chuyenKhoa = 'Nhi' đưa ra tên các bệnh nhân nhi. (S)
+b) Cần phân quyền để chỉ người có trách nhiệm xem được kết luận khám. (Đ)
+c) Trong bảng KHAM, mỗi maBN chỉ được xuất hiện một lần. (S)
+d) Có thể đưa ra tên bác sĩ đã khám cho bệnh nhân mà không cần bảng BAC_SI. (S)
+Lời giải:
+**a) Sai.** Kết quả là tên bác sĩ thuộc chuyên khoa Nhi.
+**b) Đúng.** Thông tin sức khoẻ cần được bảo mật.
+**c) Sai.** Một bệnh nhân có thể khám nhiều lần.
+**d) Sai.** tenBS chỉ có trong bảng BAC_SI.
+
+Câu 4. Một nhà hàng muốn tạo website giới thiệu thực đơn, vị trí và nhận đặt bàn bằng phần mềm tạo trang web. Có một số ý kiến của chủ nhà hàng như sau:
+a) Có thể nhúng bản đồ để khách biết vị trí nhà hàng. (Đ)
+b) Chỉ người biết lập trình mới cập nhật được thực đơn. (S)
+c) Nên xem thử giao diện trên điện thoại trước khi xuất bản. (Đ)
+d) Biểu mẫu đặt bàn có thể tạo bằng Google Forms rồi nhúng vào trang. (Đ)
+Lời giải:
+**a) Đúng.** Phần mềm tạo trang web hỗ trợ nhúng bản đồ.
+**b) Sai.** Phần mềm cho phép chỉnh sửa trực quan.
+**c) Đúng.** Nhiều khách truy cập bằng điện thoại.
+**d) Đúng.** Google Sites cho phép chèn biểu mẫu.
+

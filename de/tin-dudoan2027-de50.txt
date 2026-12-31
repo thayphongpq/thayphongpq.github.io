@@ -1,0 +1,266 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 50 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công việc nào sau đây KHÓ bị AI thay thế nhất?
+A. Phân loại thư điện tử theo chủ đề.
+B. Nhập số liệu từ phiếu giấy vào bảng tính.
+*C. Tư vấn tâm lí cho học sinh gặp khó khăn.
+D. Trả lời các câu hỏi lặp lại về giờ mở cửa.
+Lời giải: Công việc cần sự thấu hiểu và cảm xúc của con người khó bị thay thế hơn những công việc lặp lại theo quy trình.
+
+Câu 2. Khi tranh luận trên mạng xã hội và nhận thấy người khác có ý kiến khác mình, em nên làm gì?
+A. Rủ bạn bè cùng vào công kích người đó.
+*B. Trao đổi bằng lí lẽ, giữ thái độ tôn trọng.
+C. Dùng lời lẽ nặng nề để người kia im lặng.
+D. Lập nhiều tài khoản để phản đối.
+Lời giải: Tôn trọng sự khác biệt và tranh luận bằng lí lẽ là cách ứng xử nhân văn.
+
+Câu 3. Kiến thức nào sau đây cần thiết nhất đối với người làm nghề quản trị mạng?
+*A. Các thiết bị mạng, giao thức mạng và bảo mật mạng.
+B. Kĩ thuật thiết kế và phối màu cho ấn phẩm quảng cáo.
+C. Luật thi đấu thể thao điện tử.
+D. Kĩ thuật pha màu sơn.
+Lời giải: Công việc quản trị mạng đòi hỏi hiểu biết về thiết bị, giao thức và an toàn mạng.
+
+Câu 4. Giao thức nào sau đây tự động cấp địa chỉ IP cho các thiết bị khi chúng kết nối vào mạng?
+A. POP3.
+*B. DHCP.
+C. HTTP.
+D. FTP.
+Lời giải: DHCP cấp phát địa chỉ IP động, người dùng không phải thiết lập bằng tay cho từng thiết bị.
+
+Câu 5. Dự báo thời tiết có sử dụng AI thường chính xác hơn chủ yếu vì lí do nào sau đây?
+*A. AI phân tích được lượng lớn dữ liệu khí tượng để tìm quy luật.
+B. AI thay đổi được nhiệt độ của khí quyển.
+C. AI quan sát được bầu trời bằng mắt thường tốt hơn con người.
+D. AI chỉ dựa vào kinh nghiệm dân gian.
+Lời giải: Điểm mạnh của AI là xử lí nhanh khối dữ liệu lớn và phát hiện quy luật để dự đoán.
+
+Câu 6. Thiết bị nào sau đây giúp kết nối trực tiếp máy tính để bàn với dây mạng?
+*A. Card mạng.
+B. Card đồ hoạ.
+C. Bộ nguồn.
+D. Quạt tản nhiệt.
+Lời giải: Card mạng (NIC) là thiết bị giúp máy tính kết nối vào mạng; mỗi card mạng có một địa chỉ MAC.
+
+Câu 7. Dữ liệu nào sau đây phù hợp để huấn luyện hệ thống dự đoán lượng điện tiêu thụ của một khu dân cư?
+A. Tên các trò chơi trẻ em hay chơi.
+B. Danh sách các bài hát được yêu thích trong khu dân cư.
+*C. Lượng tiêu thụ theo từng ngày kèm nhiệt độ trong nhiều năm.
+D. Bản đồ các tuyến xe buýt của thành phố khác.
+Lời giải: Dữ liệu huấn luyện phải liên quan đến đại lượng cần dự đoán, đủ nhiều và tin cậy.
+
+Câu 8. Cho khai báo CSS: .xanh {color: green;} #vien {border: 1px solid red;}. Phần tử nào sau đây hiển thị chữ xanh lá cây VÀ có viền đỏ?
+A. <p class="xanh vien">Chào</p>
+B. <p id="xanh" class="vien">Chào</p>
+*C. <p class="xanh" id="vien">Chào</p>
+D. <p id="xanh vien">Chào</p>
+Lời giải: Dấu chấm ứng với class, dấu # ứng với id nên cần class="xanh" và id="vien".
+
+Câu 9. Tính nhân văn trong ứng xử trên không gian mạng thể hiện rõ nhất ở điều nào sau đây?
+A. Chỉ kết bạn với người nổi tiếng.
+*B. Tôn trọng, cảm thông và sẵn sàng giúp đỡ người khác.
+C. Luôn giành phần thắng trong mọi cuộc tranh luận.
+D. Đăng bài thường xuyên mỗi ngày.
+Lời giải: Nhân văn là hướng đến con người: tôn trọng, cảm thông, chia sẻ và giúp đỡ.
+
+Câu 10. Khi sử dụng máy tính ở phòng máy của trường để đăng nhập thư điện tử, trước khi rời đi em cần làm gì?
+A. Lưu mật khẩu để lần sau vào nhanh hơn.
+B. Thu nhỏ cửa sổ trình duyệt.
+*C. Đăng xuất tài khoản và không lưu mật khẩu.
+D. Chỉ tắt màn hình.
+Lời giải: Trên máy dùng chung, người sau có thể truy cập tài khoản nếu không đăng xuất.
+
+Câu 11. Bộ chọn nào sau đây áp dụng cho TẤT CẢ các phần tử trong trang web?
+*A. *
+B. .
+C. all
+D. body
+Lời giải: Dấu * là bộ chọn phổ quát, chọn mọi phần tử.
+
+Câu 12. Phần tử nào sau đây tạo một đường kẻ ngang trên trang web?
+A. <tr>
+*B. <hr>
+C. <line>
+D. <br>
+Lời giải: hr tạo đường kẻ ngang phân tách nội dung.
+
+Câu 13. Ứng dụng nào sau đây là AI tạo sinh?
+*A. ChatGPT.
+B. Microsoft Paint.
+C. Máy tính bỏ túi trên điện thoại.
+D. Phần mềm nén tệp.
+Lời giải: ChatGPT tạo ra văn bản và nội dung mới theo yêu cầu của người dùng.
+
+Câu 14. Phát biểu nào sau đây đúng về ngôn ngữ HTML?
+A. Là ngôn ngữ chỉ dùng để tạo hiệu ứng âm thanh.
+B. Là phần mềm dùng để duyệt web.
+C. Là hệ quản trị cơ sở dữ liệu.
+*D. Dùng các thẻ để mô tả cấu trúc và nội dung của trang web.
+Lời giải: HTML là ngôn ngữ đánh dấu siêu văn bản, trình duyệt đọc mã HTML để hiển thị trang web.
+
+Câu 15. Trong cơ sở dữ liệu quan hệ, dữ liệu được tổ chức dưới dạng nào sau đây?
+A. Các tệp âm thanh.
+B. Các trang trình chiếu.
+C. Một văn bản dài duy nhất.
+*D. Các bảng có quan hệ với nhau.
+Lời giải: Mỗi bảng gồm các hàng (bản ghi) và các cột (trường), các bảng liên kết với nhau qua khoá.
+
+Câu 16. Bệnh viện cần người bảo đảm hồ sơ bệnh án điện tử được sao lưu, phân quyền và truy xuất nhanh. Vị trí nào sau đây phù hợp nhất?
+A. Sửa chữa máy tính.
+*B. Quản trị cơ sở dữ liệu.
+C. Lễ tân.
+D. Thiết kế đồ hoạ.
+Lời giải: Sao lưu, phân quyền, tối ưu truy xuất dữ liệu là công việc của người quản trị cơ sở dữ liệu.
+
+Câu 17. Một website vẫn truy cập được bằng địa chỉ IP nhưng không truy cập được bằng tên miền. Nguyên nhân có khả năng nhất là gì?
+*A. Hệ thống phân giải tên miền (DNS) gặp sự cố.
+B. Máy chủ web đã bị tắt.
+C. Bàn phím của người dùng bị hỏng.
+D. Máy tính của người dùng đã hết dung lượng ổ đĩa.
+Lời giải: Vẫn truy cập được bằng IP chứng tỏ đường truyền và máy chủ hoạt động; lỗi nằm ở việc chuyển tên miền thành IP.
+
+Câu 18. Một công ty bị tin tặc tấn công làm lộ dữ liệu khách hàng. Vị trí nào sau đây có vai trò chính trong việc điều tra và khắc phục?
+A. Nhân viên tổ chức sự kiện, truyền thông.
+B. Nhân viên bán hàng.
+*C. Chuyên viên bảo mật hệ thống thông tin.
+D. Nhân viên thiết kế đồ hoạ.
+Lời giải: Phân tích sự cố, vá lỗ hổng và ngăn tấn công là nhiệm vụ của chuyên viên bảo mật.
+
+Câu 19. Thuộc tính CSS nào sau đây quy định khoảng cách từ đường viền của phần tử đến các phần tử xung quanh?
+A. border
+B. font-size
+C. height
+*D. margin
+Lời giải: margin là lề ngoài; padding là vùng đệm giữa nội dung và viền.
+
+Câu 20. Câu truy vấn sau đưa ra thông tin gì?
+```
+SELECT HOC_SINH.hoTen, LOP.tenLop
+FROM HOC_SINH INNER JOIN LOP
+ON HOC_SINH.maLop = LOP.maLop
+```
+A. Danh sách tên các lớp chưa có học sinh.
+B. Họ tên học sinh chưa được xếp lớp.
+C. Số học sinh của mỗi lớp.
+*D. Họ tên của học sinh kèm tên lớp tương ứng.
+Lời giải: INNER JOIN ghép hai bảng theo các bản ghi có cùng maLop.
+
+Câu 21. Tệp index.html và thư mục anh nằm trong cùng một thư mục; tệp hoa.jpg nằm trong thư mục anh. Đoạn mã nào sau đây viết trong index.html hiển thị đúng ảnh?
+A. <img src="hoa.jpg">
+*B. <img src="anh/hoa.jpg">
+C. <img src="../hoa.jpg">
+D. <img src="hoa.jpg/anh">
+Lời giải: Đường dẫn tương đối tính từ thư mục chứa trang web: vào thư mục anh rồi đến tệp hoa.jpg.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(0, 12, 2):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 42
+B. 66
+*C. 30
+D. 6
+Lời giải: i nhận các giá trị 0, 2, 4, 6, 8, 10; tổng là 30.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+def F(x, y):
+    if x > y:
+        return x - y
+    return x * y
+print(F(4, 3) + F(3, 4))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 12
+B. 7
+C. 24
+*D. 13
+Lời giải: F(4, 3) = 1; F(3, 4) = 12. Tổng là 13.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+a = 24
+b = 10
+while b != 0:
+    r = a % b
+    a = b
+    b = r
+print(a)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 0
+B. 3
+C. 120
+*D. 2
+Lời giải: Đây là thuật toán tìm ước chung lớn nhất của 24 và 10, kết quả là 2.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  div p {color: red;}
+  h2, h3 {color: blue;}
+</style>
+<h2>Lịch thi</h2>
+<div>
+  <h3>Phần một</h3>
+  <p>Nội dung một</p>
+</div>
+<p>Nội dung hai</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Nếu xoá chữ div trong bộ chọn div p thì cả hai đoạn văn đều có màu đỏ. (Đ)
+b) Cả hai tiêu đề h2 và h3 đều có màu xanh dương. (Đ)
+c) Dòng "Nội dung một" có màu đỏ. (Đ)
+d) Dòng "Phần một" có màu đỏ vì nằm trong div. (S)
+Lời giải:
+**a) Đúng.** Khi đó bộ chọn p áp dụng cho mọi đoạn văn.
+**b) Đúng.** Dấu phẩy nhóm hai bộ chọn h2 và h3 dùng chung khai báo.
+**c) Đúng.** Đây là phần tử p nằm trong div.
+**d) Sai.** div p chỉ áp dụng cho phần tử p, còn h3 có màu xanh dương.
+
+Câu 2. Gia đình bạn Dũng có một thiết bị do nhà mạng lắp đặt, vừa kết nối Internet vừa phát Wi-Fi. Tầng ba của nhà sóng rất yếu. Có một số nhận định như sau:
+a) Tường và khoảng cách có thể làm sóng Wi-Fi yếu đi. (Đ)
+b) Khi mất Internet, các thiết bị trong nhà không thể trao đổi dữ liệu với nhau qua Wi-Fi. (S)
+c) Thiết bị này tích hợp chức năng của Router và Access Point. (Đ)
+d) Đặt mật khẩu Wi-Fi mạnh làm vùng phủ sóng rộng hơn. (S)
+Lời giải:
+**a) Đúng.** Sóng vô tuyến suy giảm khi truyền xa và qua vật cản.
+**b) Sai.** Mạng nội bộ vẫn hoạt động khi mất Internet.
+**c) Đúng.** Router kết nối Internet, Access Point phát Wi-Fi.
+**d) Sai.** Mật khẩu giúp bảo mật, không ảnh hưởng đến vùng phủ sóng.
+
+Câu 3. Rạp chiếu phim dùng cơ sở dữ liệu gồm ba bảng:
+- PHIM(maPhim, tenPhim, theLoai, thoiLuong)
+- SUAT_CHIEU(maSuat, maPhim, phong, gioChieu)
+- VE(maVe, maSuat, soGhe, giaVe)
+Mỗi phim, mỗi suất chiếu, mỗi vé có một mã riêng. Có một số nhận định như sau:
+a) Tính tổng tiền bán vé trong ngày là thao tác cập nhật dữ liệu. (S)
+b) Bảng VE có thể liên kết trực tiếp với bảng PHIM qua trường maPhim. (S)
+c) Một phim có thể có nhiều suất chiếu. (Đ)
+d) Bảng VE liên kết với bảng SUAT_CHIEU qua trường maSuat. (Đ)
+Lời giải:
+**a) Sai.** Đây là thao tác khai thác, thống kê dữ liệu.
+**b) Sai.** Bảng VE không có maPhim, phải thông qua SUAT_CHIEU.
+**c) Đúng.** maPhim được lặp lại trong bảng SUAT_CHIEU.
+**d) Đúng.** maSuat là khoá chính của SUAT_CHIEU, khoá ngoài của VE.
+
+Câu 4. Trung tâm du lịch dùng phần mềm tạo trang web để giới thiệu các tour lặn biển. Trang có thư viện ảnh, video và biểu mẫu đăng kí. Có một số nhận định như sau:
+a) Sau khi thêm tour mới mà không xuất bản lại, khách vẫn thấy tour mới. (S)
+b) Biểu mẫu đăng kí có thể thu thập họ tên, số điện thoại và ngày đi. (Đ)
+c) Dữ liệu khách hàng điền trong biểu mẫu nên được công khai trên trang. (S)
+d) Giảm kích thước ảnh trước khi tải lên giúp trang mở nhanh hơn trên điện thoại. (Đ)
+Lời giải:
+**a) Sai.** Phải xuất bản lại thì người xem mới thấy.
+**b) Đúng.** Biểu mẫu cho phép tạo nhiều loại câu hỏi.
+**c) Sai.** Đây là thông tin cá nhân, cần được bảo mật.
+**d) Đúng.** Ảnh nhỏ gọn cần ít thời gian tải.
+

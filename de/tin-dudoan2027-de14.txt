@@ -1,0 +1,243 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 14 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Cặp thẻ nào sau đây tạo một đoạn văn bản?
+*A. <p> và </p>
+B. <tr> và </tr>
+C. <img> và </img>
+D. <a> và </a>
+Lời giải: Phần tử p (paragraph) tạo đoạn văn.
+
+Câu 2. Phát biểu nào sau đây đúng về địa chỉ IP?
+A. Mọi máy tính trên thế giới đều sử dụng chung một địa chỉ IP duy nhất.
+B. Địa chỉ IP là địa chỉ nhà của người dùng.
+C. Địa chỉ IP chỉ dùng cho máy in.
+*D. Mỗi thiết bị cần có địa chỉ IP để trao đổi dữ liệu trên Internet.
+Lời giải: Địa chỉ IP dùng để định danh và định vị thiết bị trong mạng, nhờ đó gói tin được chuyển đến đúng nơi.
+
+Câu 3. Khi máy tính bật không lên hình nhưng quạt vẫn quay, người thợ nên làm gì trước tiên?
+*A. Kiểm tra dây tín hiệu màn hình và các linh kiện như RAM.
+B. Đổi mật khẩu mạng Wi-Fi.
+C. Cài thêm phần mềm diệt virus phiên bản mới nhất cho máy.
+D. Mua ngay một máy tính mới.
+Lời giải: Cần kiểm tra lần lượt các nguyên nhân đơn giản, dễ gặp trước khi thay thế linh kiện.
+
+Câu 4. Rô-bốt hút bụi tự tránh đồ vật trên đường đi là nhờ khả năng nào sau đây?
+*A. Nhận thức môi trường xung quanh qua cảm biến.
+B. Truy cập cơ sở dữ liệu quan hệ.
+C. Tạo ra hình ảnh mới từ mô tả bằng lời của chủ nhà.
+D. Sáng tác nội dung mới.
+Lời giải: Cảm biến thu nhận thông tin về môi trường, giúp rô-bốt phát hiện và tránh vật cản.
+
+Câu 5. Phần tử nào sau đây tạo ô tiêu đề của bảng (chữ mặc định in đậm, căn giữa)?
+A. <tr>
+B. <title>
+C. <caption>
+*D. <th>
+Lời giải: th tạo ô tiêu đề, td tạo ô dữ liệu, tr tạo hàng, caption tạo chú thích của bảng.
+
+Câu 6. Màu #FF0000 trong CSS là màu nào sau đây?
+A. Xanh dương.
+B. Trắng.
+C. Đen.
+*D. Đỏ.
+Lời giải: Mã màu gồm ba cặp chữ số hệ 16 cho đỏ, lục, lam. #FF0000 có thành phần đỏ lớn nhất, lục và lam bằng 0.
+
+Câu 7. Dấu hiệu nào sau đây cho thấy một trang web có thể là trang lừa đảo?
+A. Trang có thanh điều hướng.
+B. Trang có phần đăng nhập dành cho thành viên đã đăng kí.
+*C. Địa chỉ gần giống trang chính thức nhưng sai vài kí tự.
+D. Trang có nội dung bằng tiếng Việt.
+Lời giải: Trang giả mạo thường dùng địa chỉ gần giống trang thật để đánh lừa người dùng.
+
+Câu 8. Bệnh viện cần người bảo đảm hồ sơ bệnh án điện tử được sao lưu, phân quyền và truy xuất nhanh. Vị trí nào sau đây phù hợp nhất?
+A. Thiết kế đồ hoạ.
+*B. Quản trị cơ sở dữ liệu.
+C. Lễ tân.
+D. Sửa chữa máy tính.
+Lời giải: Sao lưu, phân quyền, tối ưu truy xuất dữ liệu là công việc của người quản trị cơ sở dữ liệu.
+
+Câu 9. Câu lệnh SQL nào sau đây dùng để thêm một bản ghi vào bảng?
+A. DELETE FROM
+*B. INSERT INTO
+C. SELECT
+D. CREATE DATABASE
+Lời giải: INSERT INTO thêm bản ghi, DELETE FROM xoá bản ghi, UPDATE sửa dữ liệu, SELECT truy xuất dữ liệu.
+
+Câu 10. Vì sao người dùng thường truy cập trang web bằng tên miền thay vì địa chỉ IP?
+A. Tên miền giúp trang web không bao giờ bị tấn công.
+B. Tên miền làm tăng dung lượng ổ đĩa.
+*C. Tên miền dễ nhớ hơn và không đổi khi máy chủ đổi địa chỉ IP.
+D. Tên miền giúp trang web không cần máy chủ.
+Lời giải: DNS chuyển tên miền thành địa chỉ IP hiện tại của máy chủ, người dùng không cần nhớ dãy số.
+
+Câu 11. Hệ chuyên gia MYCIN hỗ trợ chẩn đoán bệnh nhiễm khuẩn dựa trên các luật suy diễn. Hệ thống này thể hiện rõ nhất khả năng nào của Trí tuệ nhân tạo?
+A. Khả năng nhận dạng khuôn mặt.
+B. Khả năng tạo hình ảnh mới.
+*C. Khả năng suy luận.
+D. Khả năng nghe tiếng nói.
+Lời giải: Hệ chuyên gia dùng tri thức và các luật suy diễn để rút ra kết luận.
+
+Câu 12. Thấy bài đăng kêu gọi quyên góp giúp người gặp nạn, việc làm nào sau đây nên thực hiện trước tiên?
+A. Bình luận nghi ngờ, chế giễu người gặp nạn.
+B. Chuyển tiền ngay vào số tài khoản trong bài.
+C. Sao chép bài và thay bằng số tài khoản của mình.
+*D. Kiểm tra độ tin cậy của người và tổ chức kêu gọi.
+Lời giải: Xác minh thông tin trước giúp việc giúp đỡ đến đúng người và tránh bị lợi dụng.
+
+Câu 13. Trong bảng dữ liệu bán hàng, thao tác nào sau đây là khai thác dữ liệu?
+A. Sửa số lượng hàng ghi nhầm.
+B. Nhập giá bán của mặt hàng mới.
+C. Thêm một hoá đơn mới.
+*D. Tính tổng doanh thu trong tháng 10.
+Lời giải: Khai thác dữ liệu là tìm kiếm, thống kê, tính toán, lập báo cáo. Thêm, sửa, xoá là cập nhật dữ liệu.
+
+Câu 14. Phần tử nào sau đây dùng để xuống dòng mà không tạo đoạn văn mới?
+*A. <br>
+B. <div>
+C. <hr>
+D. <p>
+Lời giải: br ngắt dòng; hr tạo đường kẻ ngang; p tạo đoạn văn mới.
+
+Câu 15. Khi nói "AI có thể bị ảo giác", người ta muốn nói điều gì?
+A. AI tạo ra hình ảnh có màu sắc quá rực rỡ, gây mỏi mắt.
+*B. AI đưa ra thông tin không đúng nhưng trình bày như thật.
+C. AI bị mất nguồn điện đột ngột.
+D. AI nhìn thấy hình ảnh trong giấc mơ.
+Lời giải: "Ảo giác" chỉ hiện tượng AI tạo sinh tạo ra nội dung sai hoặc bịa đặt nhưng nghe rất hợp lí.
+
+Câu 16. Loa thông minh, đèn và khoá cửa trong nhà được điều khiển bằng điện thoại qua Internet. Đây là ứng dụng nào sau đây?
+A. Phần mềm soạn thảo văn bản.
+*B. Internet vạn vật (IoT).
+C. Hệ quản trị cơ sở dữ liệu.
+D. Trò chơi trực tuyến.
+Lời giải: Các thiết bị trong nhà được kết nối mạng để trao đổi dữ liệu và điều khiển từ xa.
+
+Câu 17. Quản trị nhóm trao đổi của lớp nên làm gì khi có thành viên liên tục đăng nội dung quảng cáo?
+*A. Nhắc nhở lịch sự và nêu lại quy định của nhóm.
+B. Đăng quảng cáo nhiều hơn để đáp trả.
+C. Dùng lời lẽ xúc phạm thành viên đó.
+D. Công khai thông tin cá nhân của thành viên đó.
+Lời giải: Nhắc nhở rõ ràng, lịch sự theo quy định chung là cách xử lí có văn hoá.
+
+Câu 18. Ứng dụng chụp ảnh một bảng hiệu tiếng nước ngoài rồi hiển thị nghĩa tiếng Việt. Ứng dụng này kết hợp những lĩnh vực AI nào sau đây?
+A. Rô-bốt và nhận dạng vân tay.
+B. Nhận dạng tiếng nói và nhận dạng khuôn mặt.
+*C. Thị giác máy tính và xử lí ngôn ngữ tự nhiên.
+D. Quản trị mạng và cơ sở dữ liệu.
+Lời giải: Đọc chữ từ ảnh thuộc thị giác máy tính, dịch nghĩa thuộc xử lí ngôn ngữ tự nhiên.
+
+Câu 19. Công việc nào sau đây thuộc nhiệm vụ của chuyên viên bảo mật hệ thống thông tin?
+A. Nhập số liệu bán hàng hằng ngày vào bảng tính.
+*B. Kiểm tra, phát hiện lỗ hổng và đề xuất biện pháp phòng chống tấn công.
+C. Quay và dựng phim quảng cáo.
+D. Xây dựng kịch bản và dựng các đoạn phim giới thiệu sản phẩm của công ty.
+Lời giải: Chuyên viên bảo mật bảo vệ hệ thống trước các nguy cơ mất an toàn.
+
+Câu 20. Người bán hàng trực tuyến dùng chatbot AI để trả lời khách vào ban đêm. Lợi ích nào sau đây là rõ nhất?
+A. Sản phẩm được sản xuất nhanh hơn.
+B. Khách hàng không cần trả tiền khi mua hàng.
+C. Giá của sản phẩm tự động giảm.
+*D. Khách hàng được phản hồi bất cứ lúc nào.
+Lời giải: Chatbot có thể hoạt động liên tục, hỗ trợ các câu hỏi thường gặp ngoài giờ làm việc.
+
+Câu 21. Vai trò chính của CSS trong thiết kế trang web là gì?
+*A. Quy định cách trình bày, hiển thị của các phần tử HTML.
+B. Tạo cấu trúc và nội dung của trang web.
+C. Lưu trữ dữ liệu của người dùng.
+D. Truyền trang web từ máy chủ đến trình duyệt.
+Lời giải: HTML tạo cấu trúc, nội dung; CSS định dạng màu sắc, phông chữ, bố cục.
+
+Câu 22. Biểu mẫu cần cho phép người dùng chọn NHIỀU sở thích cùng lúc. Nên dùng phần tử nào sau đây?
+A. <input type="radio">
+*B. <input type="checkbox">
+C. <input type="password">
+D. <input type="submit">
+Lời giải: Hộp kiểm (checkbox) cho phép chọn nhiều mục; nút chọn (radio) cùng name chỉ cho chọn một.
+
+Câu 23. Thiết bị nào sau đây giúp kết nối trực tiếp máy tính để bàn với dây mạng?
+A. Card đồ hoạ.
+B. Card âm thanh.
+*C. Card mạng.
+D. Quạt tản nhiệt.
+Lời giải: Card mạng (NIC) là thiết bị giúp máy tính kết nối vào mạng; mỗi card mạng có một địa chỉ MAC.
+
+Câu 24. Đoạn mã sau hiển thị chữ "Thông báo" với màu nào?
+```
+<style>
+  .tin {color: green;}
+  p {color: red;}
+</style>
+<p class="tin">Thông báo</p>
+```
+A. Đỏ.
+B. Vàng.
+*C. Xanh lá cây.
+D. Đen.
+Lời giải: Bộ chọn lớp có độ ưu tiên cao hơn bộ chọn phần tử, dù khai báo p đứng sau.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Trang tra cứu của thư viện có đoạn mã sau:
+```
+<form action="timkiem.php">
+  Tên sách: <input type="text" name="ten"><br>
+  Thể loại:
+  <select name="loai">
+    <option value="kh">Khoa học</option>
+    <option value="vh" selected>Văn học</option>
+    <option value="ls">Lịch sử</option>
+  </select><br>
+  <input type="submit" value="Tra cứu">
+</form>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Nhãn của nút gửi là "submit". (S)
+b) Để thêm thể loại "Âm nhạc", cần bổ sung một phần tử option trong select. (Đ)
+c) Danh sách thể loại được hiển thị dưới dạng danh sách thả xuống. (Đ)
+d) Danh sách thể loại có bốn lựa chọn. (S)
+Lời giải:
+**a) Sai.** Nhãn lấy từ thuộc tính value.
+**b) Đúng.** Mỗi lựa chọn là một phần tử option.
+**c) Đúng.** Phần tử select tạo danh sách thả xuống.
+**d) Sai.** Có ba phần tử option.
+
+Câu 2. Gia đình bạn Linh có một thiết bị do nhà mạng lắp đặt, vừa kết nối Internet vừa phát Wi-Fi. Tầng ba của nhà sóng rất yếu. Có một số nhận định như sau:
+a) Đặt mật khẩu Wi-Fi mạnh làm vùng phủ sóng rộng hơn. (S)
+b) Khi mất Internet, các thiết bị trong nhà không thể trao đổi dữ liệu với nhau qua Wi-Fi. (S)
+c) Muốn điện thoại bắt được Wi-Fi, cần cắm dây mạng vào điện thoại. (S)
+d) Tường và khoảng cách có thể làm sóng Wi-Fi yếu đi. (Đ)
+Lời giải:
+**a) Sai.** Mật khẩu giúp bảo mật, không ảnh hưởng đến vùng phủ sóng.
+**b) Sai.** Mạng nội bộ vẫn hoạt động khi mất Internet.
+**c) Sai.** Wi-Fi là kết nối không dây.
+**d) Đúng.** Sóng vô tuyến suy giảm khi truyền xa và qua vật cản.
+
+Câu 3. Phòng khám lưu dữ liệu bằng ba bảng:
+- BENH_NHAN(maBN, hoTen, ngaySinh)
+- BAC_SI(maBS, tenBS, chuyenKhoa)
+- KHAM(maKham, maBN, maBS, ngayKham, ketLuan)
+Mỗi bệnh nhân, bác sĩ, lượt khám có một mã riêng. Có một số nhận định của nhân viên như sau:
+a) Có thể đưa ra tên bác sĩ đã khám cho bệnh nhân mà không cần bảng BAC_SI. (S)
+b) Trước khi nhập một lượt khám, bệnh nhân và bác sĩ tương ứng phải có trong cơ sở dữ liệu. (Đ)
+c) Sao lưu dữ liệu định kì giúp khôi phục khi máy chủ gặp sự cố. (Đ)
+d) Câu truy vấn SELECT tenBS FROM BAC_SI WHERE chuyenKhoa = 'Nhi' đưa ra tên các bệnh nhân nhi. (S)
+Lời giải:
+**a) Sai.** tenBS chỉ có trong bảng BAC_SI.
+**b) Đúng.** maBN và maBS trong KHAM là khoá ngoài.
+**c) Đúng.** Đây là biện pháp bảo đảm an toàn dữ liệu.
+**d) Sai.** Kết quả là tên bác sĩ thuộc chuyên khoa Nhi.
+
+Câu 4. Một nhà hàng muốn tạo website giới thiệu thực đơn, vị trí và nhận đặt bàn bằng phần mềm tạo trang web. Có một số ý kiến của chủ nhà hàng như sau:
+a) Ảnh món ăn có dung lượng càng lớn thì trang tải càng nhanh. (S)
+b) Không thể chèn video giới thiệu nhà hàng vào trang. (S)
+c) Biểu mẫu đặt bàn có thể tạo bằng Google Forms rồi nhúng vào trang. (Đ)
+d) Có thể nhúng bản đồ để khách biết vị trí nhà hàng. (Đ)
+Lời giải:
+**a) Sai.** Ảnh dung lượng lớn làm trang tải chậm.
+**b) Sai.** Có thể chèn video từ YouTube hoặc Drive.
+**c) Đúng.** Google Sites cho phép chèn biểu mẫu.
+**d) Đúng.** Phần mềm tạo trang web hỗ trợ nhúng bản đồ.
+

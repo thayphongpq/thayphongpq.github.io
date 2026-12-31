@@ -1,0 +1,251 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 20 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Việc nào sau đây thể hiện cách sử dụng AI tạo sinh có trách nhiệm trong học tập?
+*A. Dùng AI để gợi ý ý tưởng, tự viết bài và ghi rõ phần có AI hỗ trợ.
+B. Nhờ AI viết toàn bộ bài luận rồi thay một số từ để giáo viên không phát hiện.
+C. Chép câu trả lời của AI mà không đọc lại.
+D. Dùng AI làm bài kiểm tra khi giáo viên không cho phép.
+Lời giải: Sử dụng AI cần trung thực, tuân thủ quy định và hiểu rõ nội dung mình nộp.
+
+Câu 2. Phần tử nào sau đây tạo ô nhập mật khẩu, các kí tự gõ vào được che đi?
+A. <input type="text">
+*B. <input type="password">
+C. <input type="secret">
+D. <input type="hidden">
+Lời giải: Kiểu password hiển thị kí tự dưới dạng dấu chấm hoặc dấu sao.
+
+Câu 3. Chứng chỉ nào sau đây phù hợp với người muốn làm nghề quản trị mạng?
+A. Chứng chỉ sơ cấp cứu.
+B. Chứng chỉ hướng dẫn viên du lịch.
+C. Chứng chỉ pha chế đồ uống.
+*D. Chứng chỉ CCNA.
+Lời giải: CCNA là chứng chỉ về kiến thức, kĩ năng mạng máy tính của hãng Cisco.
+
+Câu 4. Nhận định nào sau đây đúng về tác động của AI đối với việc làm?
+A. Người lao động không cần học thêm kĩ năng mới.
+B. Các công việc cần thấu hiểu cảm xúc sẽ bị thay thế trước những công việc lặp lại.
+C. AI không ảnh hưởng gì đến thị trường lao động.
+*D. Nhiều công việc lặp lại được tự động hoá, đồng thời xuất hiện những nghề mới.
+Lời giải: AI làm thay đổi cơ cấu việc làm: một số công việc lặp lại được tự động hoá và có thêm những nghề mới.
+
+Câu 5. Thuộc tính CSS nào sau đây quy định khoảng cách từ đường viền của phần tử đến các phần tử xung quanh?
+A. padding
+B. height
+*C. margin
+D. border
+Lời giải: margin là lề ngoài; padding là vùng đệm giữa nội dung và viền.
+
+Câu 6. Đức tính nào sau đây cần thiết đối với người sửa chữa máy tính khi tìm nguyên nhân hỏng hóc?
+A. Ngại hỏi thông tin từ khách hàng.
+B. Bỏ qua các bước kiểm tra an toàn điện.
+*C. Kiên trì, cẩn thận và tỉ mỉ.
+D. Nóng vội, đoán ngay kết quả.
+Lời giải: Tìm lỗi cần kiểm tra lần lượt, cẩn thận để xác định đúng nguyên nhân.
+
+Câu 7. Công việc nào sau đây KHÓ bị AI thay thế nhất?
+*A. Tư vấn tâm lí cho học sinh gặp khó khăn.
+B. Nhập số liệu từ phiếu giấy vào bảng tính.
+C. Phân loại thư điện tử theo chủ đề.
+D. Trả lời các câu hỏi lặp lại về giờ mở cửa.
+Lời giải: Công việc cần sự thấu hiểu và cảm xúc của con người khó bị thay thế hơn những công việc lặp lại theo quy trình.
+
+Câu 8. Nhược điểm nào sau đây là của giao tiếp qua tin nhắn văn bản so với gặp trực tiếp?
+A. Không lưu lại được nội dung đã trao đổi.
+*B. Khó nhận biết đầy đủ cảm xúc, thái độ của người đối thoại.
+C. Luôn tốn nhiều chi phí đi lại.
+D. Người nhận phải trả lời ngay lập tức khi nhận được tin nhắn.
+Lời giải: Tin nhắn thiếu nét mặt, giọng nói, cử chỉ nên dễ gây hiểu lầm.
+
+Câu 9. Thứ tự ưu tiên nào sau đây của các cách chọn trong CSS là từ cao đến thấp?
+A. Bộ chọn lớp, bộ chọn id, bộ chọn phần tử.
+*B. Bộ chọn id, bộ chọn lớp, bộ chọn phần tử.
+C. Bộ chọn phần tử, bộ chọn lớp, bộ chọn id.
+D. Bộ chọn id, bộ chọn phần tử, bộ chọn lớp.
+Lời giải: Bộ chọn id có trọng số cao nhất, tiếp theo là lớp, thấp nhất là phần tử.
+
+Câu 10. Máy tính của An trong mạng LAN không mở được thư mục chia sẻ của máy tính của Bình. Nguyên nhân nào sau đây KHÔNG hợp lí?
+*A. Mạng LAN bị mất kết nối Internet.
+B. Dây mạng của máy tính của An bị lỏng.
+C. Máy tính của Bình đã ngừng chia sẻ thư mục.
+D. Máy tính của Bình đang tắt.
+Lời giải: Việc chia sẻ trong LAN không cần Internet, nên mất Internet không phải là nguyên nhân.
+
+Câu 11. Trong dạy học, AI có thể hỗ trợ học sinh theo cách nào sau đây?
+A. Bảo đảm học sinh nào cũng đạt điểm tối đa.
+B. Thay thế hoàn toàn vai trò của thầy cô.
+*C. Gợi ý bài tập phù hợp với kết quả học tập của từng học sinh.
+D. Giúp học sinh không cần làm bài tập mà vẫn nắm vững được kiến thức.
+Lời giải: AI phân tích kết quả học tập để cá nhân hoá nội dung, nhưng không thay thế việc học và vai trò của thầy cô.
+
+Câu 12. Trong cơ sở dữ liệu quan hệ, khoá ngoài được dùng để làm gì?
+A. Đặt mật khẩu cho người dùng.
+*B. Tạo liên kết giữa hai bảng.
+C. Mã hoá toàn bộ cơ sở dữ liệu.
+D. Tăng dung lượng của bảng.
+Lời giải: Khoá ngoài của một bảng tham chiếu đến khoá chính của bảng khác, nhờ đó hai bảng được liên kết.
+
+Câu 13. Học sinh muốn theo nghề bảo mật hệ thống thông tin nên chọn ngành đào tạo nào sau đây ở đại học?
+A. Luật kinh tế.
+*B. An toàn thông tin.
+C. Sư phạm Mĩ thuật.
+D. Quản trị nhà hàng.
+Lời giải: Ngành An toàn thông tin đào tạo kiến thức về bảo mật, mật mã, phòng chống tấn công mạng.
+
+Câu 14. Để hệ thống AI nhận dạng được các loài hoa từ ảnh chụp, việc chuẩn bị nào sau đây là quan trọng nhất?
+A. Dùng máy in màu để in toàn bộ ảnh.
+B. Chọn một ảnh thật đẹp cho mỗi loài.
+*C. Thu thập nhiều ảnh có chất lượng, ghi đúng tên loài.
+D. Đổi tên tất cả các tệp ảnh thành chữ in hoa.
+Lời giải: Chất lượng của hệ thống học từ dữ liệu phụ thuộc vào lượng dữ liệu đủ lớn, đa dạng và được gắn nhãn đúng.
+
+Câu 15. Cách viết nào sau đây là chú thích trong CSS?
+A. ' Định dạng tiêu đề
+B. <!-- Định dạng tiêu đề -->
+C. # Định dạng tiêu đề
+*D. /* Định dạng tiêu đề */
+Lời giải: Chú thích CSS đặt giữa /* và */.
+
+Câu 16. Khi viết thư điện tử cho thầy cô, cách làm nào sau đây là phù hợp?
+A. Dùng nhiều màu chữ và biểu tượng cảm xúc để thư thêm sinh động.
+B. Viết toàn bộ bằng chữ in hoa.
+*C. Ghi rõ tiêu đề, xưng hô lễ phép và kiểm tra lại trước khi gửi.
+D. Để trống tiêu đề và nội dung, chỉ đính kèm tệp.
+Lời giải: Thư có tiêu đề rõ ràng, lời lẽ lễ phép giúp người nhận hiểu đúng và thể hiện sự tôn trọng.
+
+Câu 17. Phần tử nào sau đây tạo danh sách KHÔNG có thứ tự (mỗi mục có kí hiệu đánh dấu ở đầu)?
+*A. <ul>
+B. <li>
+C. <tr>
+D. <ol>
+Lời giải: ul tạo danh sách không có thứ tự, ol tạo danh sách có thứ tự, li tạo từng mục.
+
+Câu 18. Giao thức nào sau đây được dùng để tải tệp lên máy chủ và tải tệp về giữa các máy tính trong mạng?
+*A. FTP.
+B. DNS.
+C. POP3.
+D. SMTP.
+Lời giải: FTP (File Transfer Protocol) là giao thức truyền tệp.
+
+Câu 19. Sử dụng mạng xã hội quá nhiều mỗi ngày có thể gây ra hậu quả nào sau đây đối với học sinh?
+A. Tự động nâng cao kết quả học tập.
+B. Giúp cơ thể khoẻ mạnh hơn mà không cần vận động.
+C. Tăng chiều cao nhanh hơn.
+*D. Giảm thời gian học tập, ngủ và giao tiếp trực tiếp.
+Lời giải: Lạm dụng mạng xã hội ảnh hưởng đến sức khoẻ, học tập và các mối quan hệ trực tiếp.
+
+Câu 20. Câu lệnh sau có tác dụng gì?
+```
+UPDATE HOC_SINH SET lop = '12A2' WHERE maHS = 'HS05'
+```
+A. Xoá học sinh có mã HS05 khỏi lớp 12A2.
+*B. Đổi lớp của học sinh có mã HS05 thành 12A2.
+C. Thêm học sinh mới có mã HS05 vào lớp 12A2.
+D. Hiển thị danh sách học sinh lớp 12A2.
+Lời giải: UPDATE sửa dữ liệu của các bản ghi thoả mãn điều kiện WHERE.
+
+Câu 21. Một toà nhà có hai mạng LAN riêng ở tầng 1 và tầng 2. Muốn các máy tính ở hai mạng trao đổi dữ liệu với nhau, cần thiết bị nào sau đây để kết nối hai mạng?
+A. Bộ lưu điện.
+B. Máy in 3D.
+C. Máy quét.
+*D. Router.
+Lời giải: Router kết nối các mạng khác nhau và chuyển tiếp gói tin giữa chúng.
+
+Câu 22. Khi truy cập một trang web bằng tên miền, các việc sau diễn ra: (1) Máy chủ web gửi dữ liệu trang web về; (2) DNS trả về địa chỉ IP; (3) Trình duyệt gửi yêu cầu đến máy chủ web; (4) Trình duyệt hiển thị trang. Thứ tự nào sau đây là đúng?
+A. (1), (2), (3), (4).
+B. (2), (1), (3), (4).
+*C. (2), (3), (1), (4).
+D. (3), (2), (4), (1).
+Lời giải: Cần có địa chỉ IP trước, sau đó gửi yêu cầu, nhận dữ liệu và hiển thị.
+
+Câu 23. Đoạn mã sau tạo ra bao nhiêu mục trong danh sách?
+```
+<ul>
+  <li>Bóng đá</li>
+  <li>Cầu lông</li>
+  <li>Bơi lội</li>
+</ul>
+```
+*A. 3 mục, có dấu đánh dấu ở đầu.
+B. 3 mục, đánh số 1, 2, 3.
+C. 4 mục, có dấu đánh dấu ở đầu.
+D. 1 mục gồm ba dòng.
+Lời giải: Mỗi phần tử li là một mục; ul tạo danh sách không đánh số.
+
+Câu 24. Đoạn mã sau đánh thứ tự các mục theo kiểu nào?
+```
+<ol type="I">
+  <li>Mạng LAN</li>
+  <li>Mạng WAN</li>
+</ol>
+```
+A. Kiểu chữ cái in hoa, bắt đầu từ A
+B. Kiểu số nguyên, bắt đầu từ 1
+C. Kiểu chữ cái in thường, bắt đầu từ chữ a thường
+*D. Kiểu số La Mã in hoa, bắt đầu từ I
+Lời giải: Thuộc tính type của ol nhận các giá trị 1, A, a, I, i tương ứng với các kiểu đánh thứ tự.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một trang giới thiệu món ăn địa phương có đoạn mã sau:
+```
+<h1>Bún quậy</h1>
+<img src="anh/bunquay.jpg" alt="Tô bún quậy" width="400">
+<h2>Nguyên liệu</h2>
+<ul>
+  <li>Bún tươi</li>
+  <li>Chả cá</li>
+  <li>Tôm</li>
+</ul>
+<a href="cachlam.html" target="_blank">Xem cách làm</a>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Ảnh hiển thị với chiều cao 400 pixel. (S)
+b) Nhấn vào "Xem cách làm" thì trang mới mở ngay trong tab hiện tại. (S)
+c) Đổi cặp thẻ ul thành ol thì các nguyên liệu được đánh số thứ tự. (Đ)
+d) Nếu không tải được ảnh, dòng chữ "Tô bún quậy" được hiển thị thay thế. (Đ)
+Lời giải:
+**a) Sai.** width="400" quy định chiều rộng, chiều cao thay đổi theo tỉ lệ.
+**b) Sai.** target="_blank" mở trang trong thẻ mới.
+**c) Đúng.** ol tạo danh sách có thứ tự.
+**d) Đúng.** Đây là tác dụng của thuộc tính alt.
+
+Câu 2. Trong mạng LAN của cơ quan, chị Thu chia sẻ thư mục KEHOACH trên máy tính của mình cho nhóm A với quyền chỉ đọc (Read) và cho nhóm B với quyền đọc, ghi (Read/Write). Có một số nhận định như sau:
+a) Thành viên nhóm A mở xem được các tệp trong thư mục. (Đ)
+b) Thành viên nhóm A xoá được tệp trong thư mục. (S)
+c) Chị có thể ngừng chia sẻ thư mục bất cứ lúc nào. (Đ)
+d) Để mở được thư mục này, máy tính của các nhóm bắt buộc phải có kết nối Internet. (S)
+Lời giải:
+**a) Đúng.** Quyền Read cho phép xem nội dung.
+**b) Sai.** Xoá tệp cần có quyền ghi.
+**c) Đúng.** Người chia sẻ có thể thay đổi quyền hoặc ngừng chia sẻ.
+**d) Sai.** Chỉ cần kết nối trong mạng LAN.
+
+Câu 3. Rạp chiếu phim dùng cơ sở dữ liệu gồm ba bảng:
+- PHIM(maPhim, tenPhim, theLoai, thoiLuong)
+- SUAT_CHIEU(maSuat, maPhim, phong, gioChieu)
+- VE(maVe, maSuat, soGhe, giaVe)
+Mỗi phim, mỗi suất chiếu, mỗi vé có một mã riêng. Có một số nhận định sau đây:
+a) Tính tổng tiền bán vé trong ngày là thao tác cập nhật dữ liệu. (S)
+b) Bảng VE có thể liên kết trực tiếp với bảng PHIM qua trường maPhim. (S)
+c) Một phim có thể có nhiều suất chiếu. (Đ)
+d) Câu truy vấn SELECT tenPhim FROM PHIM WHERE thoiLuong > 120 xoá các phim dài hơn 120 phút. (S)
+Lời giải:
+**a) Sai.** Đây là thao tác khai thác, thống kê dữ liệu.
+**b) Sai.** Bảng VE không có maPhim, phải thông qua SUAT_CHIEU.
+**c) Đúng.** maPhim được lặp lại trong bảng SUAT_CHIEU.
+**d) Sai.** SELECT chỉ đưa ra dữ liệu, không xoá.
+
+Câu 4. Trung tâm du lịch dùng phần mềm tạo trang web để giới thiệu các tour tham quan đảo. Trang có thư viện ảnh, video và biểu mẫu đăng kí. Có một số nhận định như sau:
+a) Sau khi thêm tour mới mà không xuất bản lại, khách vẫn thấy tour mới. (S)
+b) Giảm kích thước ảnh trước khi tải lên giúp trang mở nhanh hơn trên điện thoại. (Đ)
+c) Biểu mẫu đăng kí có thể thu thập họ tên, số điện thoại và ngày đi. (Đ)
+d) Video phải được viết lại bằng CSS mới chèn được vào trang. (S)
+Lời giải:
+**a) Sai.** Phải xuất bản lại thì người xem mới thấy.
+**b) Đúng.** Ảnh nhỏ gọn cần ít thời gian tải.
+**c) Đúng.** Biểu mẫu cho phép tạo nhiều loại câu hỏi.
+**d) Sai.** Video được chèn bằng công cụ có sẵn hoặc liên kết.
+

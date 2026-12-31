@@ -1,0 +1,241 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 12 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Ứng dụng nào sau đây là AI tạo sinh?
+A. Trình quản lí tệp.
+B. Máy tính bỏ túi trên điện thoại.
+*C. ChatGPT.
+D. Microsoft Paint.
+Lời giải: ChatGPT tạo ra văn bản và nội dung mới theo yêu cầu của người dùng.
+
+Câu 2. Khai báo nào sau đây đặt khoảng cách giữa các dòng của đoạn văn gấp 2 lần cỡ chữ?
+A. letter-spacing: 2;
+*B. line-height: 2;
+C. margin: 2;
+D. text-align: 2;
+Lời giải: line-height quy định chiều cao dòng; giá trị không có đơn vị là bội số của cỡ chữ.
+
+Câu 3. Phương án nào sau đây mô tả đúng về học máy?
+A. Lập trình viên viết sẵn câu trả lời cho mọi tình huống.
+*B. Máy tính rút ra quy luật từ dữ liệu để dự đoán hoặc ra quyết định.
+C. Máy tính tự lắp thêm bộ nhớ để chạy nhanh hơn.
+D. Máy tính sao chép dữ liệu từ ổ đĩa này sang ổ đĩa khác.
+Lời giải: Học máy giúp máy tính học từ dữ liệu mà không cần lập trình sẵn cho từng trường hợp cụ thể.
+
+Câu 4. Loại cáp nào sau đây truyền dữ liệu bằng tín hiệu ánh sáng?
+*A. Cáp quang.
+B. Cáp USB.
+C. Cáp nguồn điện.
+D. Cáp xoắn đôi.
+Lời giải: Cáp quang truyền tín hiệu ánh sáng, tốc độ cao và ít bị nhiễu điện từ.
+
+Câu 5. Phần "https" trong địa chỉ của một trang web cho biết điều gì?
+*A. Giao thức được dùng để truyền tải trang web.
+B. Tên của máy chủ web.
+C. Quốc gia đăng kí tên miền.
+D. Thư mục trên máy chủ nơi lưu trữ trang web đó.
+Lời giải: https là giao thức truyền tải siêu văn bản có bảo mật.
+
+Câu 6. Việc nào sau đây thuộc công việc bảo trì PHẦN MỀM của người sửa chữa máy tính?
+A. Kiểm tra và thay ổ cứng có nhiều vùng bị hỏng.
+B. Thay pin máy tính xách tay đã bị chai, phồng.
+*C. Cập nhật hệ điều hành và gỡ phần mềm độc hại.
+D. Thay bộ nguồn mới.
+Lời giải: Cập nhật, cài đặt, gỡ bỏ phần mềm là bảo trì phần mềm. Các việc còn lại liên quan đến phần cứng.
+
+Câu 7. Dữ liệu nào sau đây phù hợp để huấn luyện hệ thống dự đoán lượng nước tiêu thụ của một khu dân cư?
+A. Số trang của các cuốn sách trong thư viện.
+*B. Lượng tiêu thụ theo từng ngày kèm nhiệt độ trong nhiều năm.
+C. Tên các trò chơi trẻ em hay chơi.
+D. Danh sách các bài hát được yêu thích trong khu dân cư.
+Lời giải: Dữ liệu huấn luyện phải liên quan đến đại lượng cần dự đoán, đủ nhiều và tin cậy.
+
+Câu 8. Trước khi đăng ảnh chụp chung với bạn bè lên mạng xã hội, em nên làm gì?
+*A. Hỏi ý kiến những người có trong ảnh.
+B. Đăng ngay vì ảnh nằm trong điện thoại của mình.
+C. Gắn thẻ địa chỉ nhà của từng người.
+D. Chọn ảnh bạn bè trông xấu nhất cho vui.
+Lời giải: Mỗi người có quyền đối với hình ảnh của mình, cần được sự đồng ý trước khi đăng.
+
+Câu 9. Để người xem đọc được trang đúng tiếng Việt có dấu, trong phần head nên có khai báo nào sau đây?
+A. <body lang="UTF-8">
+*B. <meta charset="UTF-8">
+C. <p charset="UTF-8">
+D. <link charset="VIET">
+Lời giải: Khai báo bộ mã UTF-8 giúp trình duyệt hiển thị đúng kí tự tiếng Việt.
+
+Câu 10. Biện pháp nào sau đây giúp khôi phục cơ sở dữ liệu khi máy chủ bị hỏng ổ cứng?
+*A. Có bản sao lưu dữ liệu định kì ở nơi khác.
+B. Tăng số trường của mỗi bảng.
+C. Đổi màu giao diện phần mềm.
+D. Cho mọi người dùng quyền quản trị.
+Lời giải: Sao lưu định kì ở thiết bị khác giúp khôi phục dữ liệu khi có sự cố phần cứng.
+
+Câu 11. Kĩ năng nào sau đây cần thiết đối với người làm nghề sửa chữa và bảo trì máy tính?
+A. Soạn hợp đồng kinh tế và tư vấn luật cho khách.
+*B. Chẩn đoán lỗi và lắp ráp, thay thế linh kiện.
+C. Viết kịch bản phim.
+D. Dự báo giá cổ phiếu.
+Lời giải: Người thợ cần xác định đúng lỗi phần cứng, phần mềm và thực hiện sửa chữa.
+
+Câu 12. Trong phần tử img, thuộc tính alt có tác dụng gì?
+A. Đặt chiều cao của ảnh.
+B. Căn ảnh ra giữa trang.
+C. Quy định tỉ lệ thu nhỏ của ảnh trên điện thoại.
+*D. Cung cấp văn bản thay thế khi ảnh không hiển thị được.
+Lời giải: Văn bản trong alt hiển thị khi không tải được ảnh và hỗ trợ người khiếm thị dùng phần mềm đọc màn hình.
+
+Câu 13. Cho hai bảng LOP(maLop, tenLop) và HOC_SINH(maHS, hoTen, maLop). Để đưa ra họ tên học sinh kèm tên lớp, cần liên kết hai bảng qua trường nào?
+A. tenLop.
+B. maHS.
+C. hoTen.
+*D. maLop.
+Lời giải: maLop là khoá chính của bảng LOP và là khoá ngoài trong bảng HOC_SINH.
+
+Câu 14. Hệ thống lọc thư rác tự cải thiện khi người dùng đánh dấu một thư là "thư rác". Dữ liệu người dùng cung cấp đóng vai trò gì?
+*A. Là dữ liệu giúp hệ thống học để phân loại tốt hơn.
+B. Là giao thức truyền thư điện tử.
+C. Là lệnh yêu cầu máy chủ xoá hộp thư của người gửi.
+D. Là tệp cài đặt của trình duyệt web.
+Lời giải: Mỗi lần đánh dấu là một dữ liệu có nhãn, giúp hệ thống học cách phân biệt thư rác và thư thường.
+
+Câu 15. Trong bộ giao thức TCP/IP, giao thức TCP có vai trò nào sau đây?
+A. Xoá phần mềm độc hại trên máy tính.
+B. Khuếch đại tín hiệu Wi-Fi.
+C. Chuyển đổi tên miền thành địa chỉ IP của máy chủ.
+*D. Bảo đảm dữ liệu được truyền đầy đủ, đúng thứ tự.
+Lời giải: TCP chia dữ liệu thành gói tin, đánh số, kiểm tra và yêu cầu gửi lại khi có lỗi. Tìm đường đi là việc của IP.
+
+Câu 16. Tệp dinhdang.css chứa các khai báo CSS. Phần tử nào sau đây đặt trong head để áp dụng tệp này cho trang web?
+A. <css>dinhdang.css</css>
+B. <a href="dinhdang.css">CSS</a>
+*C. <link rel="stylesheet" href="dinhdang.css">
+D. <script type="css" href="dinhdang.css"></script>
+Lời giải: Phần tử link với rel="stylesheet" liên kết trang HTML với tệp CSS ngoài.
+
+Câu 17. Đoạn mã nào sau đây tạo liên kết đến trang https://vtv.vn?
+A. <a title="https://vtv.vn">Xem trang</a>
+B. <a>https://vtv.vn</a>
+C. <a src="https://vtv.vn">Xem trang</a>
+*D. <a href="https://vtv.vn">Xem trang</a>
+Lời giải: Phần tử a tạo siêu liên kết, thuộc tính href cho biết địa chỉ của trang đích.
+
+Câu 18. Bình luận nào sau đây phù hợp khi góp ý cho một bài thuyết trình của bạn trên nhóm lớp?
+A. "Bạn nên bỏ môn này đi."
+B. "Trình bày thế này thì cả lớp ngủ hết, lần sau để người khác làm cho nhanh."
+C. "Bài dở quá, xem phí thời gian."
+*D. "Phần mở đầu rất hay, bạn thêm số liệu ở phần sau thì sẽ thuyết phục hơn."
+Lời giải: Góp ý cụ thể, tích cực giúp bạn tiến bộ và giữ được mối quan hệ tốt.
+
+Câu 19. Phát biểu nào sau đây đúng khi nói về Trí tuệ nhân tạo hẹp (AI hẹp)?
+A. Có cảm xúc và ý thức giống như con người.
+*B. Được thiết kế để thực hiện một hoặc một số nhiệm vụ cụ thể.
+C. Có thể tự giải quyết mọi loại công việc như con người.
+D. Hiện nay mới chỉ có trong phim ảnh, chưa có trong thực tế.
+Lời giải: AI hẹp chỉ thực hiện tốt những nhiệm vụ cụ thể như dịch máy, nhận dạng khuôn mặt. Các ứng dụng AI hiện nay đều thuộc loại này.
+
+Câu 20. Trong biểu mẫu HTML, phần tử nào sau đây tạo ô nhập văn bản một dòng?
+A. <select>
+B. <input type="submit">
+*C. <input type="text">
+D. <input type="radio">
+Lời giải: input kiểu text tạo ô nhập một dòng; textarea tạo vùng nhập nhiều dòng.
+
+Câu 21. Tính nhân văn trong ứng xử trên không gian mạng thể hiện rõ nhất ở điều nào sau đây?
+A. Đăng bài thường xuyên mỗi ngày.
+B. Có thật nhiều người theo dõi.
+*C. Tôn trọng, cảm thông và sẵn sàng giúp đỡ người khác.
+D. Luôn giành phần thắng trong mọi cuộc tranh luận.
+Lời giải: Nhân văn là hướng đến con người: tôn trọng, cảm thông, chia sẻ và giúp đỡ.
+
+Câu 22. Trường học cần người thiết lập mạng Wi-Fi, cấp tài khoản và theo dõi sự cố kết nối. Trường nên tuyển người học ngành nào sau đây?
+*A. Mạng máy tính và truyền thông dữ liệu.
+B. Thiết kế nội thất.
+C. Ngôn ngữ Pháp.
+D. Công nghệ kĩ thuật ô tô và máy động lực.
+Lời giải: Ngành Mạng máy tính và truyền thông dữ liệu đào tạo kiến thức thiết kế, vận hành và quản trị mạng.
+
+Câu 23. Khi kết nối điện thoại vào mạng Wi-Fi công cộng ở quán cà phê, việc nào sau đây nên tránh?
+A. Đọc báo điện tử.
+B. Tra cứu bản đồ.
+C. Xem kết quả các trận đấu thể thao trong ngày.
+*D. Đăng nhập và chuyển tiền qua ngân hàng điện tử.
+Lời giải: Wi-Fi công cộng có thể bị nghe lén, không nên thực hiện giao dịch quan trọng.
+
+Câu 24. Đoạn mã sau hiển thị chữ "Tin học 12" với màu nào?
+```
+<style>
+  h2 {color: red;}
+  h2 {color: blue;}
+</style>
+<h2>Tin học 12</h2>
+```
+A. Đen.
+B. Tím.
+*C. Xanh dương.
+D. Đỏ.
+Lời giải: Hai bộ chọn có cùng độ ưu tiên thì khai báo viết sau được áp dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  .khung {border: 3px dashed green; padding: 10px; background-color: yellow;}
+</style>
+<div class="khung">
+  <h3>Hội khoẻ Phù Đổng</h3>
+  <p>Thời gian: 7 giờ 30</p>
+</div>
+<p>Mời các bạn tham gia.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Dòng "Mời các bạn tham gia." nằm trong khung có nền vàng. (S)
+b) Khoảng cách từ nội dung đến đường viền của khung là 10 pixel. (Đ)
+c) Chữ trong khung có màu vàng. (S)
+d) Đường viền của khung là nét đứt, màu xanh lá cây. (Đ)
+Lời giải:
+**a) Sai.** Dòng này nằm ngoài phần tử div có class khung.
+**b) Đúng.** padding: 10px là vùng đệm giữa nội dung và viền.
+**c) Sai.** background-color là màu nền; màu chữ vẫn là màu mặc định.
+**d) Đúng.** dashed là nét đứt, green là xanh lá cây.
+
+Câu 2. Nhóm 4 học sinh ở các nơi khác nhau cùng làm báo cáo bằng dịch vụ lưu trữ đám mây. Trưởng nhóm tạo thư mục chung rồi chia sẻ cho các bạn. Có một số nhận định như sau:
+a) Dữ liệu được lưu trên máy chủ của nhà cung cấp dịch vụ. (Đ)
+b) Đặt chế độ "bất kì ai có liên kết đều chỉnh sửa được" làm tăng nguy cơ mất an toàn dữ liệu. (Đ)
+c) Khi máy tính của trưởng nhóm tắt, các bạn khác không mở được tệp. (S)
+d) Các bạn chỉ mở được thư mục khi ở cùng mạng LAN với trưởng nhóm. (S)
+Lời giải:
+**a) Đúng.** Đây là đặc điểm của lưu trữ đám mây.
+**b) Đúng.** Người ngoài nhóm có liên kết cũng có thể sửa hoặc xoá.
+**c) Sai.** Tệp nằm trên máy chủ đám mây, không phụ thuộc máy của trưởng nhóm.
+**d) Sai.** Dịch vụ đám mây truy cập qua Internet từ mọi nơi.
+
+Câu 3. Thư viện quản lí việc mượn sách bằng cơ sở dữ liệu gồm ba bảng:
+- SACH(maSach, tenSach, tacGia)
+- DOC_GIA(maDG, hoTen, lop)
+- MUON(maMuon, maDG, maSach, ngayMuon)
+Mỗi sách, mỗi độc giả, mỗi lần mượn có một mã riêng. Có một số nhận định như sau:
+a) Câu truy vấn SELECT tenSach FROM SACH WHERE tacGia = 'Tô Hoài' đưa ra tên các sách của Tô Hoài. (Đ)
+b) Trường maDG trong bảng MUON là khoá ngoài. (Đ)
+c) Một độc giả chỉ có thể mượn sách một lần. (S)
+d) Trường hoTen là lựa chọn tốt nhất làm khoá chính của bảng DOC_GIA. (S)
+Lời giải:
+**a) Đúng.** WHERE lọc theo tác giả, SELECT lấy tên sách.
+**b) Đúng.** maDG là khoá chính của bảng DOC_GIA.
+**c) Sai.** Bảng MUON có khoá chính maMuon nên một maDG xuất hiện được nhiều lần.
+**d) Sai.** Họ tên có thể trùng nhau.
+
+Câu 4. Lớp 12A1 dùng Google Sites để tạo trang kỉ yếu gồm trang chủ, thư viện ảnh và lời nhắn. Có một số nhận định như sau:
+a) Có thể tạo website mà không cần viết mã HTML. (Đ)
+b) Nên hỏi ý kiến các bạn trước khi đăng ảnh cá nhân lên website. (Đ)
+c) Thanh điều hướng giúp người xem chuyển giữa các trang. (Đ)
+d) Sau khi chỉnh sửa, người xem thấy ngay thay đổi mà không cần xuất bản lại. (S)
+Lời giải:
+**a) Đúng.** Phần mềm cung cấp công cụ kéo thả, chèn nội dung.
+**b) Đúng.** Cần tôn trọng quyền đối với hình ảnh của mỗi người.
+**c) Đúng.** Đây là chức năng của thanh điều hướng.
+**d) Sai.** Thay đổi chỉ hiển thị cho người xem sau khi xuất bản lại.
+

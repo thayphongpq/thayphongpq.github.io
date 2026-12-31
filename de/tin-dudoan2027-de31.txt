@@ -1,0 +1,269 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 31 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Em mua hàng trực tuyến nhưng nhận được hàng không đúng mô tả. Cách ứng xử nào sau đây phù hợp nhất?
+*A. Liên hệ người bán, gửi ảnh và trao đổi lịch sự để đổi hoặc trả hàng.
+B. Đăng số điện thoại người bán và kêu gọi mọi người quấy rối.
+C. Đe doạ người bán qua tin nhắn.
+D. Đăng thông tin sai để cửa hàng mất khách.
+Lời giải: Trao đổi lịch sự, có bằng chứng là cách giải quyết vừa hiệu quả vừa có văn hoá.
+
+Câu 2. Để người dùng chỉ chọn được MỘT trong hai lựa chọn "Nam", "Nữ", cách viết nào sau đây là đúng?
+*A. Hai phần tử input kiểu radio có cùng giá trị thuộc tính name.
+B. Hai phần tử input kiểu radio có giá trị thuộc tính name khác nhau.
+C. Hai phần tử input kiểu text có cùng name.
+D. Hai phần tử input kiểu radio có name khác nhau.
+Lời giải: Các nút radio cùng name thuộc một nhóm, tại một thời điểm chỉ một nút được chọn.
+
+Câu 3. Khả năng "suy luận" của một hệ thống AI được hiểu là gì?
+A. Tăng tốc độ kết nối Internet.
+B. Ghi lại toàn bộ thao tác của người dùng.
+C. Lưu trữ thật nhiều dữ liệu để người dùng tự tra cứu.
+*D. Vận dụng tri thức và dữ liệu đã có để rút ra kết luận.
+Lời giải: Suy luận là khả năng vận dụng lôgic và tri thức để đưa ra kết luận từ thông tin đã có.
+
+Câu 4. Đức tính nào sau đây cần thiết đối với người sửa chữa máy tính khi tìm nguyên nhân hỏng hóc?
+A. Bỏ qua các bước kiểm tra an toàn điện.
+B. Luôn thay toàn bộ linh kiện mới.
+C. Ngại hỏi thông tin từ khách hàng.
+*D. Kiên trì, cẩn thận và tỉ mỉ.
+Lời giải: Tìm lỗi cần kiểm tra lần lượt, cẩn thận để xác định đúng nguyên nhân.
+
+Câu 5. Bộ chọn a:visited áp dụng cho những liên kết nào sau đây?
+*A. Liên kết mà người dùng đã truy cập.
+B. Liên kết chưa được truy cập.
+C. Liên kết bị hỏng.
+D. Liên kết đang được trỏ chuột vào.
+Lời giải: visited là lớp giả dành cho liên kết đã được truy cập.
+
+Câu 6. Công việc nào sau đây của người lập trình được thực hiện TRƯỚC khi viết mã chương trình?
+A. Viết quảng cáo cho phần mềm.
+B. Sửa lỗi do người dùng báo.
+C. Phát hành phần mềm cho người dùng.
+*D. Phân tích yêu cầu và thiết kế thuật toán.
+Lời giải: Cần hiểu rõ yêu cầu, thiết kế thuật toán rồi mới viết chương trình, kiểm thử và phát hành.
+
+Câu 7. Dữ liệu của một khách hàng được lưu ở ba nơi. Khi đổi địa chỉ, nhân viên chỉ sửa ở một nơi. Vấn đề nào sau đây xảy ra?
+A. Dữ liệu được nén nhỏ lại.
+*B. Dữ liệu không nhất quán.
+C. Dữ liệu trở nên an toàn hơn.
+D. Dữ liệu bị mã hoá.
+Lời giải: Cùng một thông tin được lưu ở nhiều nơi mà không cập nhật đồng thời sẽ dẫn đến mâu thuẫn.
+
+Câu 8. Người dùng nhấn vào dòng chữ "Mục 2" thì trang cuộn đến phần có id là "muc2" trong cùng trang. Đoạn mã nào sau đây tạo liên kết đó?
+A. <a id="muc2">Mục 2</a>
+B. <a href="muc2">Mục 2</a>
+C. <a name="#muc2">Mục 2</a>
+*D. <a href="#muc2">Mục 2</a>
+Lời giải: Liên kết trong cùng trang dùng dấu # đứng trước giá trị id của phần tử đích.
+
+Câu 9. Vì sao kết quả chẩn đoán của hệ thống AI trong y tế vẫn cần bác sĩ kiểm tra?
+A. Vì AI luôn cho kết quả ngược với thực tế.
+B. Vì AI không xử lí được bất kì hình ảnh nào.
+*C. Vì AI có thể nhầm lẫn và không chịu trách nhiệm thay con người.
+D. Vì pháp luật cấm sử dụng máy tính trong các cơ sở khám chữa bệnh.
+Lời giải: AI là công cụ hỗ trợ; bác sĩ xem xét toàn diện và chịu trách nhiệm về kết luận.
+
+Câu 10. Giao thức nào sau đây tự động cấp địa chỉ IP cho các thiết bị khi chúng kết nối vào mạng?
+*A. DHCP.
+B. FTP.
+C. HTTP.
+D. SMTP.
+Lời giải: DHCP cấp phát địa chỉ IP động, người dùng không phải thiết lập bằng tay cho từng thiết bị.
+
+Câu 11. Hệ cơ sở dữ liệu gồm những thành phần nào sau đây?
+A. Các thiết bị mạng như Router, Switch, Access Point cùng với hệ thống dây cáp mạng.
+B. Tệp văn bản, tệp ảnh và tệp video.
+*C. Cơ sở dữ liệu, hệ quản trị cơ sở dữ liệu và phần mềm ứng dụng khai thác dữ liệu.
+D. Trình duyệt web, thư điện tử và mạng xã hội.
+Lời giải: Hệ cơ sở dữ liệu là hệ thống gồm cơ sở dữ liệu, hệ quản trị cơ sở dữ liệu và các phần mềm ứng dụng cơ sở dữ liệu.
+
+Câu 12. Nhận định nào sau đây đúng về tác động của AI đối với việc làm?
+A. Các công việc cần thấu hiểu cảm xúc sẽ bị thay thế trước những công việc lặp lại.
+*B. Nhiều công việc lặp lại được tự động hoá, đồng thời xuất hiện những nghề mới.
+C. AI chỉ thay thế những công việc cần sự đồng cảm.
+D. Tất cả người lao động sẽ mất việc làm trong mọi ngành nghề.
+Lời giải: AI làm thay đổi cơ cấu việc làm: một số công việc lặp lại được tự động hoá và có thêm những nghề mới.
+
+Câu 13. Học sinh muốn theo nghề bảo mật hệ thống thông tin nên chọn ngành đào tạo nào sau đây ở đại học?
+A. Quản trị nhà hàng.
+*B. An toàn thông tin.
+C. Sư phạm Mĩ thuật.
+D. Kiến trúc cảnh quan.
+Lời giải: Ngành An toàn thông tin đào tạo kiến thức về bảo mật, mật mã, phòng chống tấn công mạng.
+
+Câu 14. Trong biểu mẫu, phần tử label có tác dụng nào sau đây?
+A. Kiểm tra dữ liệu người dùng nhập có đúng không.
+B. Quy định nơi nhận dữ liệu khi biểu mẫu được gửi.
+*C. Tạo nhãn mô tả cho một phần tử nhập dữ liệu.
+D. Xoá toàn bộ dữ liệu đã nhập.
+Lời giải: label gắn với phần tử nhập qua thuộc tính for, giúp người dùng hiểu và chọn thuận tiện hơn.
+
+Câu 15. Ý kiến nào sau đây đúng về trách nhiệm của người dùng mạng xã hội?
+A. Chỉ nhà cung cấp mạng xã hội phải chịu trách nhiệm.
+B. Tài khoản để riêng tư thì được đăng mọi nội dung.
+*C. Người đăng và người chia sẻ đều phải chịu trách nhiệm về nội dung.
+D. Chỉ người đăng đầu tiên phải chịu trách nhiệm, người chia sẻ thì không.
+Lời giải: Pháp luật quy định trách nhiệm đối với cả hành vi đăng và chia sẻ thông tin vi phạm.
+
+Câu 16. Thiết bị nào sau đây giúp kết nối trực tiếp máy tính để bàn với dây mạng?
+A. Card đồ hoạ.
+B. Bộ nguồn.
+C. Card âm thanh.
+*D. Card mạng.
+Lời giải: Card mạng (NIC) là thiết bị giúp máy tính kết nối vào mạng; mỗi card mạng có một địa chỉ MAC.
+
+Câu 17. Lĩnh vực nào sau đây của Trí tuệ nhân tạo giúp máy tính nhận biết và hiểu nội dung của ảnh chụp từ camera?
+A. Đồ hoạ máy tính.
+*B. Thị giác máy tính.
+C. Quản trị cơ sở dữ liệu.
+D. Xử lí ngôn ngữ tự nhiên.
+Lời giải: Thị giác máy tính nghiên cứu việc thu nhận, xử lí và hiểu thông tin từ hình ảnh.
+
+Câu 18. Một thẻ nhớ có dung lượng 4 GB. Dung lượng này bằng bao nhiêu MB (1 GB = 1024 MB)?
+A. 1024
+B. 4000
+*C. 4096
+D. 2048
+Lời giải: Lấy số GB nhân với 1024: 4 × 1024 = 4096 MB.
+
+Câu 19. Việc nào sau đây giúp giảm thiệt hại khi máy tính bị mã độc mã hoá dữ liệu?
+A. Nén tất cả các tệp quan trọng lại thành một tệp duy nhất.
+*B. Sao lưu dữ liệu quan trọng định kì ra nơi khác.
+C. Tăng độ sáng màn hình.
+D. Đổi tên tất cả các thư mục.
+Lời giải: Có bản sao lưu thì có thể khôi phục dữ liệu mà không phụ thuộc vào kẻ tấn công.
+
+Câu 20. Bộ chọn CSS nào sau đây chọn phần tử có thuộc tính id="menu"?
+A. menu
+*B. #menu
+C. :menu
+D. *menu
+Lời giải: Bộ chọn id bắt đầu bằng dấu #, theo sau là giá trị của thuộc tính id.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+a = 15
+b = 12
+while b != 0:
+    r = a % b
+    a = b
+    b = r
+print(a)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 3
+B. 60
+C. 0
+D. 4
+Lời giải: Đây là thuật toán tìm ước chung lớn nhất của 15 và 12, kết quả là 3.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+L = [3, 5, 12, 7, 2]
+d = 0
+for x in L:
+    if x % 2 == 0:
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 5
+B. 3
+*C. 2
+D. 14
+Lời giải: Chương trình đếm số phần tử chẵn trong danh sách. Có 2 số chẵn: 12, 2.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+def F(n):
+    k = 1
+    for i in range(1, n + 1):
+        k = k * i
+    return k
+print(F(4))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 16
+B. 10
+C. 6
+*D. 24
+Lời giải: Hàm tính tích 1 × 2 × ... × n. Với n = 4, kết quả là 24.
+
+Câu 24. Đoạn mã sau hiển thị chữ "Lịch thi" với màu nào?
+```
+<style>
+  #lich {color: green;}
+  .lich {color: red;}
+</style>
+<p id="lich" class="lich" style="color: blue;">Lịch thi</p>
+```
+*A. Xanh dương.
+B. Xanh lá cây.
+C. Đỏ.
+D. Đen.
+Lời giải: CSS viết trực tiếp trong thuộc tính style có độ ưu tiên cao hơn bộ chọn id và bộ chọn lớp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn An tạo trang nghe nhạc và xem video cho lớp bằng đoạn mã sau:
+```
+<head><title>Góc giải trí 12A1</title></head>
+<body>
+  <h2>Video của lớp</h2>
+  <video src="lop.mp4" width="640" controls></video>
+  <h2>Bài hát tập thể</h2>
+  <audio src="baihat.mp3" controls></audio>
+  <hr>
+  <p>Cảm ơn đã ghé thăm<br>Hẹn gặp lại</p>
+</body>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Dòng chữ "Góc giải trí 12A1" hiển thị trên tab của trình duyệt. (Đ)
+b) Phần tử hr tạo tiêu đề có cỡ chữ nhỏ nhất. (S)
+c) "Hẹn gặp lại" hiển thị ở dòng mới, trong cùng một đoạn văn. (Đ)
+d) Video tự động phát ngay khi trang được mở nhờ thuộc tính controls. (S)
+Lời giải:
+**a) Đúng.** Đây là nội dung của phần tử title.
+**b) Sai.** hr tạo đường kẻ ngang.
+**c) Đúng.** br xuống dòng nhưng không tạo đoạn mới.
+**d) Sai.** controls chỉ hiển thị thanh điều khiển; tự phát cần thuộc tính autoplay.
+
+Câu 2. Lớp học tổ chức buổi học trực tuyến có 45 học sinh tham gia từ nhà bằng máy tính hoặc điện thoại. Có một số nhận định như sau:
+a) Đăng công khai liên kết và mật khẩu lớp học lên mạng xã hội giúp lớp học an toàn hơn. (S)
+b) Đường truyền Internet chậm có thể làm hình ảnh bị giật, tiếng bị ngắt quãng. (Đ)
+c) Tất cả học sinh phải dùng cùng một nhà cung cấp dịch vụ Internet. (S)
+d) Học sinh dùng Wi-Fi không thể học cùng học sinh dùng mạng có dây. (S)
+Lời giải:
+**a) Sai.** Người lạ có thể vào quấy phá lớp học.
+**b) Đúng.** Dữ liệu hình ảnh, âm thanh cần băng thông đủ lớn.
+**c) Sai.** Internet kết nối mọi mạng, không phụ thuộc nhà cung cấp.
+**d) Sai.** Hai cách kết nối đều truy cập được Internet.
+
+Câu 3. Cửa hàng điện máy lưu dữ liệu bằng hai bảng:
+- LOAI(maLoai, tenLoai)
+- SAN_PHAM(maSP, tenSP, gia, soLuong, maLoai)
+Mỗi loại và mỗi sản phẩm có một mã riêng. Có một số nhận định về việc tạo và khai thác cơ sở dữ liệu này như sau:
+a) Câu truy vấn SELECT tenSP FROM SAN_PHAM WHERE soLuong = 0 đưa ra các sản phẩm đã hết hàng. (Đ)
+b) Lưu tên loại trong bảng riêng giúp tránh lặp lại tên loại ở nhiều sản phẩm. (Đ)
+c) Trường gia nên có kiểu dữ liệu ngày tháng. (S)
+d) Hai bảng được liên kết qua trường maLoai. (Đ)
+Lời giải:
+**a) Đúng.** Điều kiện soLuong = 0 chọn sản phẩm hết hàng.
+**b) Đúng.** Tách bảng làm giảm dư thừa dữ liệu.
+**c) Sai.** Giá là số, cần kiểu số để tính toán.
+**d) Đúng.** maLoai là khoá chính của LOAI và khoá ngoài của SAN_PHAM.
+
+Câu 4. Trước khi xây dựng website cho câu lạc bộ thiện nguyện, nhóm phụ trách họp để lập kế hoạch. Có một số ý kiến như sau:
+a) Mỗi trang nên dùng một kiểu chữ và bố cục khác hẳn nhau để gây chú ý. (S)
+b) Ảnh lấy từ Internet cần được phép sử dụng và ghi nguồn. (Đ)
+c) Nên phác thảo cấu trúc các trang và liên kết giữa chúng. (Đ)
+d) Nên chọn màu sắc trước, nội dung để sau cùng rồi tính. (S)
+Lời giải:
+**a) Sai.** Website cần thống nhất về hình thức.
+**b) Đúng.** Đây là yêu cầu tôn trọng bản quyền.
+**c) Đúng.** Việc này giúp website rõ ràng, dễ điều hướng.
+**d) Sai.** Nội dung và cấu trúc cần được xác định trước hình thức.
+

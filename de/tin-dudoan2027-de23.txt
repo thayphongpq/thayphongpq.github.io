@@ -1,0 +1,264 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 23 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Phần tử nào sau đây tạo danh sách thả xuống để chọn tỉnh, thành phố trong biểu mẫu?
+*A. <select> chứa các phần tử <option>
+B. <form> chứa các phần tử <p>
+C. <table> chứa các phần tử <td>
+D. <ol> chứa các phần tử <li>
+Lời giải: select tạo danh sách chọn, mỗi option là một lựa chọn.
+
+Câu 2. Hành động nào sau đây vi phạm bản quyền phần mềm?
+A. Dùng phần mềm nguồn mở theo đúng giấy phép.
+B. Dùng phiên bản dùng thử trong thời hạn cho phép.
+*C. Bẻ khoá một phần mềm thương mại để dùng mà không trả tiền.
+D. Dùng phần mềm miễn phí tải từ trang của nhà phát triển.
+Lời giải: Sử dụng phần mềm thương mại bị bẻ khoá là vi phạm bản quyền và dễ nhiễm mã độc.
+
+Câu 3. Đoạn CSS sau có tác dụng gì?
+```
+a:hover {color: red;}
+```
+*A. Đổi màu liên kết thành đỏ khi di chuyển con trỏ chuột vào.
+B. Xoá liên kết khi nhấn chuột.
+C. Đổi màu liên kết thành đỏ sau khi đã truy cập.
+D. Đổi màu nền của toàn trang thành đỏ khi nhấn vào liên kết.
+Lời giải: hover là lớp giả, áp dụng khi con trỏ chuột nằm trên phần tử.
+
+Câu 4. Hệ thống lọc thư rác tự cải thiện khi người dùng đánh dấu một thư là "thư rác". Dữ liệu người dùng cung cấp đóng vai trò gì?
+*A. Là dữ liệu giúp hệ thống học để phân loại tốt hơn.
+B. Là lệnh yêu cầu máy chủ xoá hộp thư của người gửi.
+C. Là mật khẩu để hệ thống khởi động.
+D. Là giao thức truyền thư điện tử.
+Lời giải: Mỗi lần đánh dấu là một dữ liệu có nhãn, giúp hệ thống học cách phân biệt thư rác và thư thường.
+
+Câu 5. Điểm kiểm tra của lớp được nhập vào bảng tính, sau đó giáo viên biết được tỉ lệ học sinh đạt điểm giỏi. Phát biểu nào sau đây đúng?
+A. Bảng điểm và tỉ lệ học sinh giỏi đều là vật mang tin.
+B. Tỉ lệ học sinh giỏi là thiết bị xử lí dữ liệu.
+*C. Bảng điểm là dữ liệu, tỉ lệ học sinh giỏi là thông tin.
+D. Bảng điểm không phải là dữ liệu vì gồm các con số.
+Lời giải: Dữ liệu là thông tin được đưa vào máy tính để xử lí; kết quả xử lí đem lại hiểu biết cho con người là thông tin.
+
+Câu 6. Việc nào sau đây thuộc công việc bảo trì PHẦN MỀM của người sửa chữa máy tính?
+A. Thay pin máy tính xách tay đã bị chai, phồng.
+*B. Cập nhật hệ điều hành và gỡ phần mềm độc hại.
+C. Lắp thêm thanh RAM.
+D. Vệ sinh bụi trong thùng máy.
+Lời giải: Cập nhật, cài đặt, gỡ bỏ phần mềm là bảo trì phần mềm. Các việc còn lại liên quan đến phần cứng.
+
+Câu 7. Khi sử dụng máy tính ở phòng máy của trường để đăng nhập thư điện tử, trước khi rời đi em cần làm gì?
+A. Chỉ tắt màn hình.
+B. Lưu mật khẩu để lần sau vào nhanh hơn.
+C. Thu nhỏ cửa sổ trình duyệt.
+*D. Đăng xuất tài khoản và không lưu mật khẩu.
+Lời giải: Trên máy dùng chung, người sau có thể truy cập tài khoản nếu không đăng xuất.
+
+Câu 8. Đoạn mã nào sau đây tạo nút gửi biểu mẫu có nhãn là "Đăng kí"?
+A. <input type="reset" value="Đăng kí">
+*B. <input type="submit" value="Đăng kí">
+C. <input type="text" value="Đăng kí">
+D. <input type="submit" name="Đăng kí">
+Lời giải: Kiểu submit tạo nút gửi dữ liệu, nhãn hiển thị trên nút lấy từ thuộc tính value.
+
+Câu 9. Khai báo nào sau đây tạo đường viền nét liền, dày 3 pixel, màu xanh dương?
+A. border: 3px dashed blue;
+B. border: 3px dotted blue;
+*C. border: 3px solid blue;
+D. outline-blue: 3px;
+Lời giải: border lần lượt nhận độ dày, kiểu nét và màu của đường viền.
+
+Câu 10. Câu truy vấn nào sau đây đưa ra danh sách sách theo giá bán giảm dần?
+A. DELETE FROM SACH ORDER BY gia
+B. SELECT tenSach, gia FROM SACH ORDER BY gia ASC
+C. SELECT tenSach, gia FROM SACH WHERE gia DESC
+*D. SELECT tenSach, gia FROM SACH ORDER BY gia DESC
+Lời giải: ORDER BY sắp xếp kết quả, DESC là giảm dần, ASC là tăng dần.
+
+Câu 11. Phát biểu nào sau đây đúng khi nói về Trí tuệ nhân tạo hẹp (AI hẹp)?
+A. Hiện nay mới chỉ có trong phim ảnh, chưa có trong thực tế.
+*B. Được thiết kế để thực hiện một hoặc một số nhiệm vụ cụ thể.
+C. Có cảm xúc và ý thức giống như con người.
+D. Không cần dữ liệu hay chương trình để hoạt động.
+Lời giải: AI hẹp chỉ thực hiện tốt những nhiệm vụ cụ thể như dịch máy, nhận dạng khuôn mặt. Các ứng dụng AI hiện nay đều thuộc loại này.
+
+Câu 12. Trong bộ giao thức TCP/IP, giao thức IP có vai trò nào sau đây?
+A. Chuyển tín hiệu số thành tín hiệu tương tự.
+*B. Quy định cách đánh địa chỉ và định tuyến gói tin.
+C. Kiểm tra và gửi lại các gói tin bị mất.
+D. Hiển thị trang web trên màn hình.
+Lời giải: IP phụ trách địa chỉ và định tuyến; TCP bảo đảm dữ liệu đến đầy đủ, đúng thứ tự.
+
+Câu 13. Khai báo CSS nào sau đây làm bo tròn các góc của khung?
+A. border-style: 10px;
+B. margin: 10px;
+C. border-width: 10px;
+*D. border-radius: 10px;
+Lời giải: border-radius quy định bán kính bo tròn của các góc.
+
+Câu 14. Bạn cùng lớp nhờ em bình chọn giúp trong một cuộc thi trên mạng, liên kết yêu cầu đăng nhập lại Facebook ở một trang lạ. Em nên làm gì?
+A. Tạo mật khẩu ngắn hơn rồi đăng nhập ở trang đó.
+B. Gửi mật khẩu để bạn tự bình chọn.
+C. Nhờ em trai đăng nhập giúp.
+*D. Không đăng nhập ở trang lạ và hỏi lại bạn.
+Lời giải: Trang lạ yêu cầu đăng nhập có thể là trang giả để đánh cắp tài khoản.
+
+Câu 15. Khi gửi một bức ảnh qua Internet, dữ liệu được truyền đi như thế nào?
+A. Chuyển thành giấy rồi quét lại.
+*B. Chia thành nhiều gói tin rồi ghép lại ở máy nhận.
+C. Gửi trực tiếp từ màn hình này sang màn hình khác.
+D. Gửi nguyên cả tệp trong một lần duy nhất trên một đường cố định.
+Lời giải: Dữ liệu được chia thành các gói tin, các gói có thể đi theo những đường khác nhau và được ghép lại ở nơi nhận.
+
+Câu 16. Nghề nào sau đây KHÔNG thuộc nhóm nghề quản trị trong ngành Công nghệ thông tin?
+A. Quản trị mạng.
+B. Bảo mật hệ thống thông tin.
+*C. Sửa chữa và bảo trì máy tính.
+D. Quản trị và bảo trì hệ thống.
+Lời giải: Sửa chữa và bảo trì máy tính thuộc nhóm nghề dịch vụ.
+
+Câu 17. Ứng dụng nào sau đây là AI tạo sinh?
+A. Trình quản lí tệp.
+B. Phần mềm nén tệp.
+C. Microsoft Paint.
+*D. ChatGPT.
+Lời giải: ChatGPT tạo ra văn bản và nội dung mới theo yêu cầu của người dùng.
+
+Câu 18. Công việc của người phân tích dữ liệu là gì?
+A. Quản lí nội dung bài đăng trên các trang mạng xã hội.
+B. Thiết kế và thi công hệ thống mạng cho các toà nhà.
+*C. Xử lí dữ liệu để rút ra thông tin hỗ trợ ra quyết định.
+D. Kiểm tra dây điện trong toà nhà.
+Lời giải: Người phân tích dữ liệu thu thập, làm sạch, phân tích dữ liệu và trình bày kết quả.
+
+Câu 19. Đoạn mã nào sau đây dùng để viết công thức H₂O với số 2 ở vị trí chỉ số dưới?
+*A. H<sub>2</sub>O
+B. H<small>2</small>O
+C. H<sup>2</sup>O
+D. H<b>2</b>O
+Lời giải: sub tạo chỉ số dưới, sup tạo chỉ số trên.
+
+Câu 20. Câu truy vấn sau đưa ra thông tin gì?
+```
+SELECT HOC_SINH.hoTen, LOP.tenLop
+FROM HOC_SINH INNER JOIN LOP
+ON HOC_SINH.maLop = LOP.maLop
+```
+*A. Họ tên của học sinh kèm tên lớp tương ứng.
+B. Số học sinh của mỗi lớp.
+C. Danh sách tên các lớp chưa có học sinh.
+D. Họ tên học sinh chưa được xếp lớp.
+Lời giải: INNER JOIN ghép hai bảng theo các bản ghi có cùng maLop.
+
+Câu 21. Dữ liệu nào sau đây phù hợp để huấn luyện hệ thống dự đoán lượng điện tiêu thụ của một khu dân cư?
+A. Tên các trò chơi trẻ em hay chơi.
+B. Bản đồ các tuyến xe buýt của thành phố khác.
+C. Danh sách các bài hát được yêu thích trong khu dân cư.
+*D. Lượng tiêu thụ theo từng ngày kèm nhiệt độ trong nhiều năm.
+Lời giải: Dữ liệu huấn luyện phải liên quan đến đại lượng cần dự đoán, đủ nhiều và tin cậy.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(0, 12, 2):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 30
+B. 6
+C. 66
+D. 42
+Lời giải: i nhận các giá trị 0, 2, 4, 6, 8, 10; tổng là 30.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(1, 6):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 5
+B. 21
+*C. 15
+D. 6
+Lời giải: i nhận các giá trị từ 1 đến 5 (không lấy 6): s = 1 + 2 + 3 + 4 + 5 = 15.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+def F(x, y):
+    if x > y:
+        return x - y
+    return x * y
+print(F(3, 2) + F(2, 3))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 12
+*B. 7
+C. 5
+D. 6
+Lời giải: F(3, 2) = 1; F(2, 3) = 6. Tổng là 7.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Câu lạc bộ Tin học của một trường THPT tạo trang đăng kí tham gia bằng đoạn mã HTML sau:
+```
+<form action="dangki.php">
+  <h3>Đăng kí câu lạc bộ</h3>
+  Họ tên: <input type="text" name="ten"><br>
+  Khối:
+  <input type="radio" name="khoi" value="10"> 10
+  <input type="radio" name="khoi" value="11"> 11
+  <input type="radio" name="khoi" value="12"> 12<br>
+  <input type="submit" value="Gửi đăng kí">
+</form>
+```
+Có một số ý kiến về đoạn mã trên như sau:
+a) Để có thêm lựa chọn nhiều môn yêu thích cùng lúc, nên dùng các phần tử input kiểu radio cùng name. (S)
+b) Người dùng có thể chọn đồng thời khối 10 và khối 11. (S)
+c) Dữ liệu của biểu mẫu được gửi đến dangki.php khi người dùng nhấn nút gửi. (Đ)
+d) Dòng chữ "Đăng kí câu lạc bộ" là tiêu đề hiển thị trên tab của trình duyệt. (S)
+Lời giải:
+**a) Sai.** Muốn chọn nhiều mục phải dùng kiểu checkbox.
+**b) Sai.** Các nút radio có cùng name nên chỉ chọn được một.
+**c) Đúng.** Thuộc tính action chỉ ra nơi tiếp nhận dữ liệu.
+**d) Sai.** h3 tạo tiêu đề trong nội dung trang; tiêu đề trên tab do phần tử title quy định.
+
+Câu 2. Trong giờ thực hành, máy tính số 15 không truy cập được Internet, trong khi các máy khác trong phòng vẫn truy cập bình thường. Có một số nhận định như sau:
+a) Nên kiểm tra dây mạng của máy tính này trước. (Đ)
+b) Có thể máy tính chưa được cấp địa chỉ IP hợp lệ. (Đ)
+c) Vì máy này không vào được Internet nên nó cũng không thể mở các tệp lưu trên ổ cứng của chính nó. (S)
+d) Nguyên nhân chắc chắn là Router của trường bị hỏng. (S)
+Lời giải:
+**a) Đúng.** Chỉ một máy gặp lỗi nên nguyên nhân thường ở kết nối của máy đó.
+**b) Đúng.** Không có địa chỉ IP hợp lệ thì không trao đổi được dữ liệu với mạng.
+**c) Sai.** Mở tệp trên máy không cần mạng.
+**d) Sai.** Nếu Router hỏng thì các máy khác cũng mất Internet.
+
+Câu 3. Ban tổ chức giải cầu lông học sinh lưu dữ liệu bằng hai bảng:
+- DOI(maDoi, tenDoi, truong)
+- VAN_DONG_VIEN(maVDV, hoTen, namSinh, maDoi)
+Mỗi đội, mỗi vận động viên có một mã riêng; mỗi vận động viên chỉ thuộc một đội. Có một số nhận định như sau:
+a) Câu truy vấn SELECT hoTen FROM VAN_DONG_VIEN WHERE namSinh = 2009 đưa ra tên vận động viên sinh năm 2009. (Đ)
+b) Khi một đội đổi tên, chỉ cần sửa một bản ghi trong bảng DOI. (Đ)
+c) Để biết tên trường của một vận động viên, chỉ cần dùng bảng VAN_DONG_VIEN. (S)
+d) Phải nhập vận động viên trước rồi mới nhập đội của họ. (S)
+Lời giải:
+**a) Đúng.** Điều kiện WHERE lọc theo năm sinh.
+**b) Đúng.** Tên đội chỉ lưu một lần ở bảng DOI.
+**c) Sai.** Tên trường nằm ở bảng DOI nên phải liên kết hai bảng.
+**d) Sai.** Đội phải có trước để khoá ngoài maDoi tham chiếu được.
+
+Câu 4. Phòng khám muốn đăng video hướng dẫn chăm sóc sức khoẻ và nhận câu hỏi của người dân qua website được tạo bằng phần mềm. Có một số nhận định như sau:
+a) Có thể tải video lên YouTube rồi chèn vào trang. (Đ)
+b) Mọi người xem trang đều mặc nhiên sửa được nội dung. (S)
+c) Sau khi xuất bản lần đầu, địa chỉ website thay đổi mỗi lần xuất bản lại. (S)
+d) Tệp video phải chuyển thành văn bản mới đưa lên trang được. (S)
+Lời giải:
+**a) Đúng.** Phần mềm tạo trang web hỗ trợ chèn video từ YouTube.
+**b) Sai.** Chỉ người được cấp quyền chỉnh sửa mới sửa được.
+**c) Sai.** Địa chỉ website được giữ nguyên khi xuất bản lại.
+**d) Sai.** Có thể chèn trực tiếp video.
+

@@ -1,0 +1,239 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 15 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Mạng nào sau đây là mạng LAN?
+A. Mạng kết nối các đài khí tượng trên cả nước.
+*B. Mạng kết nối các máy tính trong một phòng thực hành.
+C. Mạng Internet toàn cầu.
+D. Mạng kết nối các chi nhánh ngân hàng ở nhiều tỉnh.
+Lời giải: LAN là mạng cục bộ, kết nối các thiết bị trong phạm vi nhỏ như phòng, toà nhà, trường học.
+
+Câu 2. Đặc điểm nào sau đây phân biệt AI tạo sinh với công cụ tìm kiếm thông thường?
+*A. Tạo ra nội dung mới dựa trên những gì đã học từ dữ liệu.
+B. Chỉ sắp xếp các tệp theo thứ tự bảng chữ cái.
+C. Chỉ hoạt động khi máy tính không nối mạng.
+D. Chỉ sao chép nguyên văn nội dung có sẵn trên một trang web duy nhất.
+Lời giải: Công cụ tìm kiếm trả về thông tin đã có; AI tạo sinh tạo ra văn bản, hình ảnh, mã nguồn,... mới.
+
+Câu 3. Giao thức nào sau đây tự động cấp địa chỉ IP cho các thiết bị khi chúng kết nối vào mạng?
+*A. DHCP.
+B. FTP.
+C. POP3.
+D. SMTP.
+Lời giải: DHCP cấp phát địa chỉ IP động, người dùng không phải thiết lập bằng tay cho từng thiết bị.
+
+Câu 4. Người kiểm thử phần mềm (tester) làm công việc chính nào sau đây?
+A. Viết bài giới thiệu phần mềm trên các trang báo.
+B. Lắp đặt máy chủ và đi dây mạng cho khách hàng.
+C. Đặt tên miền cho công ty.
+*D. Tìm lỗi của phần mềm trước khi đưa đến người dùng.
+Lời giải: Kiểm thử giúp phát hiện lỗi, bảo đảm phần mềm hoạt động đúng yêu cầu.
+
+Câu 5. Trường hợp nào sau đây cần CẬP NHẬT dữ liệu của bảng NHAN_VIEN?
+A. Cần đếm số nhân viên nữ.
+*B. Một nhân viên mới được nhận vào làm.
+C. Cần tính tuổi trung bình của nhân viên.
+D. Cần tìm nhân viên có tên là Hoa.
+Lời giải: Có nhân viên mới thì phải thêm bản ghi, đó là cập nhật dữ liệu. Các trường hợp còn lại là khai thác.
+
+Câu 6. Bạn em buồn vì bài thi điểm thấp và viết một dòng trạng thái. Bình luận nào sau đây thể hiện sự cảm thông?
+A. "Lần nào cũng vậy, bạn nên xem lại cách học của mình đi."
+B. "Mình được 10 điểm nè."
+*C. "Cố lên bạn nhé, cần ôn phần nào thì mình học cùng."
+D. "Biết ngay mà, có chịu học đâu."
+Lời giải: Lời động viên và sẵn sàng giúp đỡ thể hiện sự cảm thông.
+
+Câu 7. Việc nào sau đây giúp giảm nguy cơ bị lừa đảo bằng giọng nói giả do AI tạo ra?
+*A. Gọi lại số quen thuộc của người đó để xác minh.
+B. Gửi ảnh căn cước cho người gọi.
+C. Cung cấp mã OTP để chứng minh mình là chủ tài khoản.
+D. Làm theo ngay vì giọng nói rất giống người quen.
+Lời giải: Cần xác minh qua một kênh liên lạc khác, không cung cấp thông tin hoặc chuyển tiền khi chưa xác minh.
+
+Câu 8. Người quản trị cơ sở dữ liệu cần thành thạo ngôn ngữ nào sau đây?
+A. Ngôn ngữ kí hiệu.
+B. Kí hiệu âm nhạc.
+*C. SQL.
+D. CSS.
+Lời giải: SQL là ngôn ngữ truy vấn dùng để tạo lập, cập nhật, khai thác cơ sở dữ liệu quan hệ.
+
+Câu 9. Để chữ "Tin học" hiển thị vừa in đậm vừa in nghiêng, đoạn mã nào sau đây viết đúng quy tắc lồng nhau?
+A. <b><i>Tin học</b></i>
+*B. <b><i>Tin học</i></b>
+C. <bi>Tin học</bi>
+D. <b>Tin học<i></b></i>
+Lời giải: Thẻ mở sau phải được đóng trước: thẻ i nằm hoàn toàn trong thẻ b
+
+Câu 10. Phát biểu nào sau đây đúng về ngôn ngữ HTML?
+*A. Dùng các thẻ để mô tả cấu trúc và nội dung của trang web.
+B. Là hệ quản trị cơ sở dữ liệu.
+C. Là ngôn ngữ chỉ dùng để tạo hiệu ứng âm thanh.
+D. Là phần mềm dùng để duyệt web.
+Lời giải: HTML là ngôn ngữ đánh dấu siêu văn bản, trình duyệt đọc mã HTML để hiển thị trang web.
+
+Câu 11. Một nhà máy dùng camera và phần mềm AI để phát hiện sản phẩm bị lỗi trên bề mặt. Lĩnh vực AI nào sau đây được sử dụng trực tiếp trong tình huống này?
+A. Nhận dạng tiếng nói.
+B. Xử lí ngôn ngữ tự nhiên.
+*C. Thị giác máy tính.
+D. Dịch máy.
+Lời giải: Hệ thống phân tích hình ảnh từ camera nên thuộc lĩnh vực thị giác máy tính.
+
+Câu 12. Nghề nào sau đây thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin?
+A. Bảo mật hệ thống thông tin.
+*B. Sửa chữa và bảo trì máy tính.
+C. Quản trị và bảo trì hệ thống.
+D. Quản trị mạng máy tính.
+Lời giải: Người làm nghề sửa chữa và bảo trì máy tính cung cấp dịch vụ kĩ thuật trực tiếp cho khách hàng.
+
+Câu 13. Phần tử nào sau đây nhúng video vào trang web, có thanh điều khiển phát và dừng?
+A. <video src="gioithieu.mp4" muted></video>
+B. <img src="gioithieu.mp4" controls>
+*C. <video src="gioithieu.mp4" controls></video>
+D. <a href="gioithieu.mp4" controls>Video</a>
+Lời giải: Phần tử video chèn video, thuộc tính controls hiển thị thanh điều khiển.
+
+Câu 14. Việc nào sau đây giúp bảo vệ tài khoản mạng xã hội tốt nhất?
+A. Dùng ngày sinh làm mật khẩu cho dễ nhớ.
+B. Dùng chung một mật khẩu cho mọi tài khoản.
+C. Lưu mật khẩu trong bài đăng công khai.
+*D. Dùng mật khẩu mạnh và bật xác thực hai yếu tố.
+Lời giải: Xác thực hai yếu tố giúp tài khoản an toàn hơn ngay cả khi mật khẩu bị lộ.
+
+Câu 15. Ưu điểm lớn nhất của việc dùng một tệp CSS ngoài cho cả website là gì?
+A. Trang web hiển thị được ngay cả khi thiếu tệp HTML.
+B. Dữ liệu người dùng nhập vào biểu mẫu được lưu tự động.
+*C. Sửa một tệp là thay đổi được định dạng của nhiều trang.
+D. Trang web không cần trình duyệt để xem.
+Lời giải: Các trang cùng liên kết đến một tệp CSS nên định dạng thống nhất và dễ chỉnh sửa.
+
+Câu 16. Trong lớp học trực tuyến, hành động nào sau đây thể hiện ứng xử có văn hoá?
+A. Viết những câu không liên quan vào khung trò chuyện.
+*B. Tắt micro khi người khác phát biểu và giơ tay khi muốn nói.
+C. Mở nhạc lớn trong lúc thầy cô giảng bài.
+D. Dùng tên giả để trêu chọc bạn bè.
+Lời giải: Giữ trật tự, tôn trọng người nói là biểu hiện của ứng xử có văn hoá trong lớp học trực tuyến.
+
+Câu 17. Các việc sau nằm trong quá trình xây dựng hệ thống AI nhận dạng rác thải: (1) Thử nghiệm với ảnh mới; (2) Thu thập và gắn nhãn ảnh; (3) Đưa vào sử dụng; (4) Huấn luyện bằng ảnh đã gắn nhãn. Thứ tự nào sau đây hợp lí?
+A. (1), (2), (3), (4).
+B. (3), (2), (4), (1).
+C. (4), (2), (1), (3).
+*D. (2), (4), (1), (3).
+Lời giải: Chuẩn bị dữ liệu, huấn luyện, thử nghiệm đánh giá rồi mới đưa vào sử dụng.
+
+Câu 18. Một ứng dụng đọc báo ghi nhận những nội dung người dùng đã chọn, nhờ đó các gợi ý ngày càng hợp sở thích hơn. Điều này thể hiện rõ nhất khả năng nào sau đây của Trí tuệ nhân tạo?
+A. Khả năng nhìn bằng camera.
+B. Khả năng hiểu tiếng nói.
+C. Khả năng tự sửa phần cứng.
+*D. Khả năng học.
+Lời giải: Hệ thống rút ra sở thích từ dữ liệu sử dụng và điều chỉnh kết quả gợi ý, đó là khả năng học.
+
+Câu 19. Trong biểu mẫu, phần tử label có tác dụng nào sau đây?
+A. Gửi dữ liệu đến máy chủ.
+*B. Tạo nhãn mô tả cho một phần tử nhập dữ liệu.
+C. Đặt màu nền cho biểu mẫu.
+D. Quy định nơi nhận dữ liệu khi biểu mẫu được gửi.
+Lời giải: label gắn với phần tử nhập qua thuộc tính for, giúp người dùng hiểu và chọn thuận tiện hơn.
+
+Câu 20. Người dùng gửi thư điện tử có đính kèm tệp cho bạn. Giao thức nào sau đây được máy của bạn dùng để NHẬN thư từ máy chủ thư?
+*A. IMAP.
+B. DNS.
+C. SMTP.
+D. DHCP.
+Lời giải: IMAP và POP3 là giao thức nhận thư; SMTP là giao thức gửi thư.
+
+Câu 21. Bộ chọn a:visited áp dụng cho những liên kết nào sau đây?
+A. Liên kết bị hỏng.
+B. Liên kết nằm trong bảng.
+C. Liên kết đang được trỏ chuột vào.
+*D. Liên kết mà người dùng đã truy cập.
+Lời giải: visited là lớp giả dành cho liên kết đã được truy cập.
+
+Câu 22. Khi điện thoại kết nối với tai nghe không dây trong khoảng cách vài mét, kiểu kết nối nào sau đây thường được sử dụng?
+A. Vệ tinh.
+B. Cáp đồng trục.
+C. Mạng WAN.
+*D. Bluetooth.
+Lời giải: Bluetooth là kết nối không dây tầm ngắn, thường dùng cho tai nghe, chuột, bàn phím, loa.
+
+Câu 23. Bảng PHIM(maPhim, tenPhim, namSX). Câu truy vấn nào sau đây đưa ra tên các phim sản xuất từ năm 2020 đến năm 2025?
+*A. SELECT tenPhim FROM PHIM WHERE namSX >= 2020 AND namSX <= 2025
+B. SELECT namSX FROM PHIM WHERE tenPhim >= 2020 AND tenPhim <= 2025
+C. SELECT tenPhim FROM PHIM WHERE namSX <= 2020 AND namSX >= 2025
+D. SELECT tenPhim FROM PHIM WHERE namSX >= 2020 OR namSX <= 2025
+Lời giải: Năm phải thoả mãn đồng thời hai điều kiện nên dùng AND.
+
+Câu 24. Đoạn mã sau hiển thị chữ "Lịch thi" với màu nào?
+```
+<style>
+  #lich {color: green;}
+  .lich {color: red;}
+</style>
+<p id="lich" class="lich" style="color: blue;">Lịch thi</p>
+```
+A. Đen.
+B. Đỏ.
+*C. Xanh dương.
+D. Xanh lá cây.
+Lời giải: CSS viết trực tiếp trong thuộc tính style có độ ưu tiên cao hơn bộ chọn id và bộ chọn lớp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhóm học tập tạo trang kết quả thi đấu bằng đoạn mã sau:
+```
+<table>
+  <caption>Bảng kết quả</caption>
+  <tr><th>Đội</th><th>Thắng</th><th>Thua</th></tr>
+  <tr class="nhat"><td>12A1</td><td>5</td><td>0</td></tr>
+  <tr><td>12A2</td><td>3</td><td>2</td></tr>
+</table>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) "Bảng kết quả" là chú thích (tên) của bảng. (Đ)
+b) Muốn thêm một đội, cần thêm một phần tử tr chứa ba phần tử td. (Đ)
+c) Khai báo CSS #nhat {color: red;} đổi màu chữ của hàng 12A1 thành đỏ. (S)
+d) Bảng có hai hàng và ba cột. (S)
+Lời giải:
+**a) Đúng.** Phần tử caption tạo chú thích cho bảng.
+**b) Đúng.** Mỗi hàng là một tr, mỗi ô dữ liệu là một td.
+**c) Sai.** Hàng này dùng class, không có id="nhat".
+**d) Sai.** Có ba phần tử tr nên bảng có ba hàng.
+
+Câu 2. Một công ty có trụ sở ở Cần Thơ và một chi nhánh ở Phú Quốc. Mỗi nơi có một mạng LAN riêng, hai mạng kết nối với nhau qua Internet. Có một số nhận định như sau:
+a) Khi Internet ở chi nhánh bị mất, các máy tính trong trụ sở không in được bằng máy in nội bộ của trụ sở. (S)
+b) Mỗi nơi cần có Router để kết nối mạng LAN với Internet. (Đ)
+c) Hai nơi cách nhau hàng trăm kilômét vẫn thuộc cùng một mạng LAN thông thường chỉ dùng Switch. (S)
+d) Dữ liệu gửi từ trụ sở đến chi nhánh không cần dùng giao thức TCP/IP. (S)
+Lời giải:
+**a) Sai.** Mạng LAN của trụ sở hoạt động độc lập với chi nhánh.
+**b) Đúng.** Router kết nối các mạng khác nhau.
+**c) Sai.** LAN có phạm vi nhỏ, không thể nối hai nơi xa nhau chỉ bằng Switch.
+**d) Sai.** Internet hoạt động dựa trên bộ giao thức TCP/IP.
+
+Câu 3. Trung tâm ngoại ngữ dùng cơ sở dữ liệu gồm ba bảng:
+- HOC_VIEN(maHV, hoTen, dienThoai)
+- KHOA_HOC(maKH, tenKH, hocPhi)
+- DANG_KI(maHV, maKH, ngayDK)
+Mỗi học viên được đăng kí nhiều khoá học, mỗi khoá học chỉ đăng kí một lần. Có một số nhận định sau:
+a) Trường dienThoai nên có kiểu văn bản để giữ được số 0 ở đầu. (Đ)
+b) Khi học phí của một khoá học thay đổi, cần sửa dữ liệu trong cả ba bảng. (S)
+c) Xoá một khoá học đang có người đăng kí không ảnh hưởng gì đến bảng DANG_KI. (S)
+d) Để đưa ra họ tên học viên và tên khoá học đã đăng kí, cần dùng cả ba bảng. (Đ)
+Lời giải:
+**a) Đúng.** Kiểu số sẽ làm mất số 0 ở đầu.
+**b) Sai.** hocPhi chỉ lưu ở bảng KHOA_HOC.
+**c) Sai.** Việc xoá có thể vi phạm ràng buộc khoá ngoài.
+**d) Đúng.** hoTen, tenKH nằm ở hai bảng, liên kết với nhau qua DANG_KI.
+
+Câu 4. Cửa hàng hoa tươi muốn có một trang web để khách xem sản phẩm và liên hệ. Chủ cửa hàng chọn một phần mềm tạo trang web trực tuyến. Có một số nhận định như sau:
+a) Phần mềm tạo trang web trực tuyến không cần kết nối Internet khi sử dụng. (S)
+b) Có thể chọn một mẫu giao diện có sẵn rồi thay nội dung. (Đ)
+c) Hình ảnh nút bấm có thể gắn liên kết đến trang chi tiết sản phẩm. (Đ)
+d) Trang web chỉ hiển thị được nếu khách cài đúng phần mềm mà cửa hàng đã dùng. (S)
+Lời giải:
+**a) Sai.** Phần mềm trực tuyến chạy trên trình duyệt, cần Internet.
+**b) Đúng.** Các phần mềm đều cung cấp mẫu giao diện.
+**c) Đúng.** Có thể tạo siêu liên kết cho ảnh và nút.
+**d) Sai.** Khách chỉ cần trình duyệt web.
+

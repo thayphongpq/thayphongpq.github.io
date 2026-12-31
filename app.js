@@ -739,12 +739,12 @@
     n.de.forEach(function (d) {
       const trang = linkDeTrang(d.tep);
       const link = trang || (/^[a-z0-9]+$/i.test(String(d.ma || "")) ? linkAnToan(AZ.goc + d.ma) : "");
-      if (link) dsAzota.push({ nhom: n.id, tenNhom: n.ten, so: d.so, bo: d.bo || "", ten: d.ten || "", link: link, trang: !!trang });
+      if (link) dsAzota.push({ mon: n.mon || "Vật lý", nhom: n.id, tenNhom: n.ten, so: d.so, bo: d.bo || "", ten: d.ten || "", link: link, trang: !!trang });
     });
   });
   function dongAzota(d) {
     return '<li class="mau-hsg"><span class="ds__loai">Đề số ' + esc(d.so) + '</span><span class="ds__ten"><b>' + esc(d.ten) +
-      '</b><span class="phu">Vật lý · Lớp 12 · 50 phút</span></span>' +
+      '</b><span class="phu">' + esc(d.mon) + ' · Lớp 12 · 50 phút</span></span>' +
       '<a class="ds__mo"' + (d.trang ? "" : ' target="_blank" rel="noopener"') + ' href="' + esc(d.link) + '" aria-label="Làm đề số ' + esc(d.so + ", " + d.ten) + '">Làm bài ' + (d.trang ? "›" : "↗") + "</a></li>";
   }
   function nhomAzota(n) {
@@ -754,20 +754,22 @@
     return '<div class="de-azota" id="' + esc(n.id) + '"><h3>' + esc(n.ten) + ' <span class="phu">(' + de.length + " đề)</span></h3>" +
       '<ul class="ds">' + le.map(dongAzota).join("") + duyNhat(theoBo, "bo").map(function (bo) {
         const cung = theoBo.filter(function (d) { return d.bo === bo; });
-        return '<li class="mau-hsg ds__bo"><span class="ds__ten"><b>' + esc(bo) + '</b><span class="phu">Vật lý · Lớp 12 · ' + cung.length + " đề · 50 phút mỗi đề</span></span>" +
+        return '<li class="mau-hsg ds__bo"><span class="ds__ten"><b>' + esc(bo) + '</b><span class="phu">' + esc(cung[0].mon) + ' · Lớp 12 · ' + cung.length + " đề · 50 phút mỗi đề</span></span>" +
           '<span class="ds__de">' + cung.map(function (d) {
             return '<a class="nut-de"' + (d.trang ? "" : ' target="_blank" rel="noopener"') + ' href="' + esc(d.link) + '" aria-label="' + esc(bo + ", đề " + d.so) + '">' + esc(d.so) + "</a>";
           }).join("") + "</span></li>";
       }).join("") + "</ul></div>";
   }
-  function deAzotaHTML() {
-    if (!dsAzota.length) return "";
+  function coAzota(mon) { return dsAzota.filter(function (d) { return d.mon === mon; }).length; }
+  function deAzotaHTML(mon) {
+    if (!coAzota(mon)) return "";
+    const nhomMon = AZ.nhom.filter(function (n) { return (n.mon || "Vật lý") === mon; }), laLy = mon === "Vật lý";
     return '<p class="de-azota__gt">Đề có dấu <b>›</b> làm ngay trên trang này: ghi họ tên và lớp rồi bấm <b>Bắt đầu làm bài</b>. Nộp bài xong xem được điểm, đáp án và gợi ý từng bước. ' +
-      "Đề có dấu <b>↗</b> mở trên Azota (không cần tài khoản). Ôn cách bấm máy: <a href=\"casio-580vnx.html\"><b>Bấm máy Casio fx-580VN X cho bài Vật lí ›</b></a></p>" +
-      "<p><a class=\"nut\" style=\"margin-top:0\" href=\"luyen-muc-do.html\">Luyện theo mức độ: nhận biết, thông hiểu, vận dụng ›</a></p>" +
-      '<div class="muc-luc">' + AZ.nhom.map(function (n) {
+      (laLy ? "Đề có dấu <b>↗</b> mở trên Azota (không cần tài khoản). Ôn cách bấm máy: <a href=\"casio-580vnx.html\"><b>Bấm máy Casio fx-580VN X cho bài Vật lí ›</b></a></p>" +
+      "<p><a class=\"nut\" style=\"margin-top:0\" href=\"luyen-muc-do.html\">Luyện theo mức độ: nhận biết, thông hiểu, vận dụng ›</a></p>" : "</p>") +
+      '<div class="muc-luc">' + nhomMon.map(function (n) {
         return '<button type="button" class="chip" data-cuon="' + esc(n.id) + '">' + esc(n.ten) + "</button>";
-      }).join("") + "</div>" + AZ.nhom.map(nhomAzota).join("");
+      }).join("") + "</div>" + nhomMon.map(nhomAzota).join("");
   }
   /* Đề kiểm tra định kì trên Azota (DE_DINH_KI trong noi-dung.js): mỗi kì kiểm tra của một lớp là một dòng, mỗi đề là một nút. */
   const dsDinhKi = [];
@@ -793,13 +795,15 @@
       'bấm <b>Bắt đầu thi</b>, ghi họ tên kèm lớp (ví dụ: Nguyễn Văn A - ' + esc(lop) + "A1) rồi làm bài; không cần tài khoản. " +
       'Nộp bài xong xem được điểm, đáp án và lời giải.</p><ul class="ds">' + ki.map(dongKi).join("") + "</ul>";
   }
-  function trangThiThuLy() {
-    document.title = "Thi thử tốt nghiệp THPT môn Vật lý - " + THONG_TIN.tenTrang;
-    const tai = dsDe.filter(function (d) { return d.mon === "Vật lý" && d.lop === "12" && laThiThu(d) && !laDinhKi(d); });
-    return '<a class="quay-lai" href="#/vat-ly/12">‹ Vật lý 12</a>' +
-      dauMuc("Thi thử tốt nghiệp THPT môn Vật lý", "Mỗi đề 28 câu, 50 phút, theo cấu trúc đề thi tốt nghiệp THPT.") +
-      deAzotaHTML() + (tai.length ? khoi("Đề làm ngay trên trang", dsDeHTML(tai)) : "");
+  function trangThiThu(mon) {
+    const goc = "#/" + (mon === "Vật lý" ? "vat-ly" : "tin-hoc") + "/12";
+    document.title = "Thi thử tốt nghiệp THPT môn " + mon + " - " + THONG_TIN.tenTrang;
+    const tai = dsDe.filter(function (d) { return d.mon === mon && d.lop === "12" && laThiThu(d) && !laDinhKi(d); });
+    return '<a class="quay-lai" href="' + goc + '">‹ ' + esc(mon) + " 12</a>" +
+      dauMuc("Thi thử tốt nghiệp THPT môn " + mon, "Mỗi đề 28 câu, 50 phút, theo cấu trúc đề thi tốt nghiệp THPT" + (mon === "Tin học" ? ", định hướng Tin học ứng dụng" : "") + ".") +
+      deAzotaHTML(mon) + (tai.length ? khoi(mon === "Tin học" ? "Đề chính thức" : "Đề làm ngay trên trang", dsDeHTML(tai)) : "");
   }
+
   // Trang lớp: xếp đề theo số bài (Bài 1, 2, 3...). Bài có nhiều đề ("Bài N – Đề K. Tên") gom vào một dòng,
   // mỗi đề là một nút, để danh sách không dài quá.
   const R_DE_BAI = /^Bài\s+(\d+)\s*(?:[–-]\s*Đề\s+(\d+))?\s*[.:]\s*(.*)$/;
@@ -888,7 +892,7 @@
       ].map(function (x) {
         return '<a class="lien-ket__muc" href="' + x[0] + '"><b>' + esc(x[1]) + ' ›</b><span class="phu">' + esc(x[2]) + "</span></a>";
       }).join("") + "</div>") +
-      khoi("Thi thử tốt nghiệp THPT", '<div class="thi-thu-mon">' + (dsAzota.length ? '<a class="nut" href="#/vat-ly/thi-thu">' + dsAzota.length + " đề thi thử Vật lý ›</a>" : "") + '<a class="nut nut--phu" href="#/vat-ly/12">Vật lý 12 ›</a><a class="nut nut--phu" href="#/tin-hoc/12">Tin học 12 ›</a></div>' +
+      khoi("Thi thử tốt nghiệp THPT", '<div class="thi-thu-mon">' + (coAzota("Vật lý") ? '<a class="nut" href="#/vat-ly/thi-thu">' + coAzota("Vật lý") + " đề thi thử Vật lý ›</a>" : "") + (coAzota("Tin học") ? '<a class="nut" href="#/tin-hoc/thi-thu">' + coAzota("Tin học") + " đề thi thử Tin học ›</a>" : "") + '<a class="nut nut--phu" href="#/vat-ly/12">Vật lý 12 ›</a><a class="nut nut--phu" href="#/tin-hoc/12">Tin học 12 ›</a></div>' +
         dsDeHTML(dsDe.filter(function (x) { return laThiThu(x) && !laDinhKi(x); }).slice(0, 5), "Đề thi thử đang được biên soạn, sắp có."), "", "", "thi-thu") +
       khoi("Video mới đăng", luoiVideo(dsVideo.slice(0, 4)), "#/video", "Xem tất cả") +
       (dsDe.some(function (d) { return !laThiThu(d) && !laDinhKi(d); }) ? khoi("Trắc nghiệm luyện tập mới", dsDeHTML(dsDe.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }).slice(0, 5))) : "") +
@@ -917,7 +921,7 @@
       "</svg>";
   }
   function trangMon(mon, phu) {
-    if (phu === "thi-thu" && mon === "Vật lý" && dsAzota.length) return trangThiThuLy();
+    if (phu === "thi-thu" && coAzota(mon)) return trangThiThu(mon);
     if (phu) return ["10", "11", "12"].indexOf(phu) >= 0 ? trangLop(mon, phu) : khongThay();
     document.title = mon + " - " + THONG_TIN.tenTrang;
     return dauMuc(mon, "Chọn khối lớp để vào học.") + '<div class="thu-muc thu-muc--ba">' + ["10", "11", "12"].map(function (l) {
@@ -1015,7 +1019,7 @@
       tlLop = tlLop.filter(function (t) { return t.loai !== "Bài giảng song ngữ"; });
     }
     if (mon === "Vật lý" && lop === "10") { const cd = mucChuyenDe(); if (cd) muc.push(["chuyen-de", "Chuyên đề học tập", cd]); }
-    if (lop === "12") muc.push(["thi-thu", "Thi thử tốt nghiệp THPT", dsDeHTML(de.filter(function (x) { return laThiThu(x) && !laDinhKi(x); }), "Đề thi thử đang được biên soạn, sắp có.") + (mon === "Vật lý" ? deAzotaHTML() : "")]);
+    if (lop === "12") muc.push(["thi-thu", "Thi thử tốt nghiệp THPT", dsDeHTML(de.filter(function (x) { return laThiThu(x) && !laDinhKi(x); }), "Đề thi thử đang được biên soạn, sắp có.") + deAzotaHTML(mon)]);
     muc.push(["kiem-tra-dinh-ki", "Kiểm tra định kì", dinhKiHTML(mon, lop)]);
     muc.push(["trac-nghiem", "Trắc nghiệm luyện tập", dsDeTheoBai(de.filter(function (d) { return !laThiThu(d) && !laDinhKi(d); }), "Đề luyện tập đang được biên soạn, sắp có.")]);
     muc.push(["tai-lieu", "Tài liệu bài giảng", baiLop.length || tlLop.length
@@ -1695,7 +1699,7 @@
       return tu.length > 0 && boDau(x.en + " " + x.vi).indexOf(cumTu(q)) >= 0;
     });
     const tn = dsPhet.filter(function (x) { return khop(Object.assign({}, x, { loai: x.moTa })); });
-    const az = dsAzota.filter(function (x) { return khop({ ten: "Đề thi thử số " + x.so + " " + x.ten + " " + x.bo, mon: "Vật lý", lop: "12", chuDe: x.tenNhom, loai: "Thi thử tốt nghiệp THPT Azota" }); });
+    const az = dsAzota.filter(function (x) { return khop({ ten: "Đề thi thử số " + x.so + " " + x.ten + " " + x.bo, mon: x.mon, lop: "12", chuDe: x.tenNhom, loai: "Thi thử tốt nghiệp THPT Azota" }); });
     const kt = duyNhat(dsDinhKi, "ki").filter(function (k) { return khop({ ten: k.ten, mon: k.mon, lop: k.lop, chuDe: "Kiểm tra định kì học kì", loai: "Đề kiểm tra Azota" }); });
     const tong = kt.length + az.length + v.length + t.length + d.length + bh.length + tv.length + tn.length;
     return dauMuc('Kết quả cho "' + q + '"', tong + " kết quả") +
@@ -1706,7 +1710,7 @@
       (kt.length ? khoi("Kiểm tra định kì", '<ul class="ds">' + kt.map(dongKi).join("") + "</ul>") : "") +
       (az.length ? khoi("Đề thi thử tốt nghiệp THPT", '<ul class="ds">' + az.slice(0, 40).map(function (x) {
         return dongAzota(Object.assign({}, x, { ten: x.ten || x.bo + " – " + x.tenNhom }));
-      }).join("") + "</ul>", "#/vat-ly/thi-thu", "Xem tất cả ›") : "") +
+      }).join("") + "</ul>", az[0].mon === "Tin học" ? "#/tin-hoc/thi-thu" : "#/vat-ly/thi-thu", "Xem tất cả ›") : "") +
       (v.length ? khoi("Video", luoiVideo(v)) : "") + (t.length ? khoi("Tài liệu", dsTL(t)) : "") +
       (tong ? "" : '<div class="trong">Không tìm thấy bài phù hợp. Thử từ khóa ngắn hơn.</div>');
   }

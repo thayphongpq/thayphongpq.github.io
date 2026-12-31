@@ -1,0 +1,270 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 09 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công việc nào sau đây KHÓ bị AI thay thế nhất?
+*A. Tư vấn tâm lí cho học sinh gặp khó khăn.
+B. Trả lời các câu hỏi lặp lại về giờ mở cửa.
+C. Kiểm đếm sản phẩm trên dây chuyền.
+D. Phân loại thư điện tử theo chủ đề.
+Lời giải: Công việc cần sự thấu hiểu và cảm xúc của con người khó bị thay thế hơn những công việc lặp lại theo quy trình.
+
+Câu 2. Bộ chọn nào sau đây áp dụng định dạng cho đồng thời các phần tử h1, h2 và h3?
+A. h1 h2 h3 {color: navy;}
+B. h1#h2#h3 {color: navy;}
+C. h1.h2.h3 {color: navy;}
+*D. h1, h2, h3 {color: navy;}
+Lời giải: Dấu phẩy dùng để nhóm nhiều bộ chọn có cùng khai báo; dấu cách biểu thị quan hệ chứa nhau.
+
+Câu 3. Người gọi điện tự xưng là nhân viên ngân hàng, yêu cầu đọc mã OTP vừa gửi đến điện thoại. Em cần làm gì?
+A. Đọc mã vì người gọi biết đúng họ tên mình.
+B. Đọc một nửa mã OTP để kiểm tra.
+C. Cung cấp mã rồi đổi mật khẩu tài khoản ngay sau cuộc gọi.
+*D. Không cung cấp mã và gọi đến số chính thức của ngân hàng.
+Lời giải: OTP là mã xác thực giao dịch, ngân hàng không yêu cầu khách hàng cung cấp mã này.
+
+Câu 4. Trong một gia đình, thiết bị nào sau đây có chức năng chuyển tiếp gói tin giữa mạng LAN của gia đình với Internet?
+A. Máy in mạng.
+B. Card mạng.
+*C. Router.
+D. Hub.
+Lời giải: Router kết nối các mạng khác nhau và tìm đường chuyển tiếp gói tin. Switch và Hub chỉ kết nối các thiết bị trong cùng một mạng LAN.
+
+Câu 5. Trong nhóm trao đổi của lớp, một bạn đăng bài làm có lỗi sai. Hành động nào sau đây thể hiện cách ứng xử nhân văn?
+A. Đăng lại bài của bạn kèm biểu tượng chế giễu.
+B. Chụp lại bài làm và đăng lên trang khác để mọi người cùng cười.
+C. Bình luận chê bai để bạn cẩn thận hơn ở lần sau.
+*D. Nhắn tin riêng, góp ý lịch sự và chỉ cho bạn chỗ cần sửa.
+Lời giải: Ứng xử nhân văn thể hiện ở sự tôn trọng, cảm thông và giúp đỡ người khác.
+
+Câu 6. Yêu cầu nào sau đây phù hợp nhất để giao cho công cụ AI tạo sinh thực hiện?
+A. Kết nối máy in với máy tính.
+B. Sao chép tệp từ thẻ nhớ sang máy tính.
+C. Đo nhiệt độ của phòng học.
+*D. Vẽ một bức tranh minh hoạ theo mô tả bằng lời.
+Lời giải: Tạo hình ảnh mới từ mô tả là khả năng điển hình của AI tạo sinh.
+
+Câu 7. Phát biểu nào sau đây SAI khi nói về Trí tuệ nhân tạo?
+*A. Mọi chương trình máy tính đều là hệ thống Trí tuệ nhân tạo.
+B. Kết quả của AI có thể sai và cần được kiểm tra.
+C. Một số hệ thống AI có khả năng học từ dữ liệu.
+D. AI được ứng dụng trong y tế, giáo dục, giao thông.
+Lời giải: Nhiều chương trình chỉ thực hiện các bước định sẵn, không có các khả năng như học, suy luận, nhận thức.
+
+Câu 8. Trong đoạn mã sau, "href" được gọi là gì?
+```
+<a href="lienhe.html">Liên hệ</a>
+```
+A. Nội dung của phần tử.
+B. Tên của phần tử.
+*C. Thuộc tính của phần tử.
+D. Thẻ đóng của phần tử.
+Lời giải: a là tên phần tử, href là thuộc tính, "lienhe.html" là giá trị của thuộc tính, "Liên hệ" là nội dung.
+
+Câu 9. Một phần tử có width: 200px; padding: 10px; border: 5px solid black; (tính theo mặc định). Chiều rộng từ mép ngoài viền trái đến mép ngoài viền phải là bao nhiêu pixel?
+A. 200
+*B. 230
+C. 215
+D. 220
+Lời giải: 200 + 2 × 10 + 2 × 5 = 230 pixel, vì vùng đệm và viền có ở cả hai bên.
+
+Câu 10. Khai báo CSS nào sau đây làm cho chữ in đậm?
+A. color: bold;
+B. font-size: bold;
+*C. font-weight: bold;
+D. text-decoration: bold;
+Lời giải: font-weight quy định độ đậm, font-style quy định kiểu nghiêng.
+
+Câu 11. Phần mềm dịch tự động dịch một câu tiếng Nhật sang tiếng Việt ngày càng tự nhiên hơn. Nguyên nhân chính là gì?
+A. Phần mềm chỉ dịch từng từ theo bảng có sẵn.
+*B. Phần mềm được huấn luyện với lượng dữ liệu ngôn ngữ ngày càng lớn.
+C. Phần mềm được nhiều người dùng tải về nên tự động dịch chính xác hơn.
+D. Màn hình điện thoại có kích thước lớn hơn trước.
+Lời giải: Các hệ thống dịch máy hiện nay học từ dữ liệu, nên dữ liệu lớn và đa dạng giúp chất lượng dịch tốt hơn.
+
+Câu 12. Trong một cuộc họp trực tuyến, một bạn lỡ bật micro làm lộ chuyện riêng. Hành động nào sau đây là phù hợp?
+A. Ghi âm lại và gửi cho nhóm khác.
+B. Cười lớn để mọi người chú ý.
+*C. Nhắc riêng để bạn tắt micro và không bàn tán chuyện đó.
+D. Nhắc lại chuyện đó trong khung trò chuyện chung.
+Lời giải: Tôn trọng sự riêng tư của người khác là biểu hiện của ứng xử nhân văn.
+
+Câu 13. Em nhận được một tin gây hoang mang về bão trên mạng xã hội, không ghi nguồn. Cách xử lí nào sau đây là đúng?
+*A. Kiểm tra trên trang thông tin chính thức, không chia sẻ khi chưa xác minh.
+B. Tin ngay vì có nhiều lượt thích.
+C. Gửi cho nhóm lớp và hỏi xem có đúng không.
+D. Chờ đến khi có thật nhiều người chia sẻ thì mới chia sẻ theo cho chắc chắn.
+Lời giải: Tin chưa được kiểm chứng có thể gây hoang mang, người chia sẻ cũng phải chịu trách nhiệm.
+
+Câu 14. Nhà khoa học nào sau đây đề xuất phép thử để đánh giá máy tính có thể hiện trí thông minh như con người hay không (phép thử Turing)?
+A. Steve Jobs.
+B. Tim Berners-Lee.
+*C. Alan Turing.
+D. Bill Gates.
+Lời giải: Phép thử Turing do Alan Turing đề xuất năm 1950.
+
+Câu 15. Mạng Internet KHÔNG có đặc điểm nào sau đây?
+A. Kết nối các mạng máy tính trên toàn thế giới.
+B. Sử dụng bộ giao thức TCP/IP.
+C. Cung cấp nhiều dịch vụ như web, thư điện tử.
+*D. Do một công ty duy nhất sở hữu và điều hành.
+Lời giải: Internet là mạng của các mạng, không thuộc sở hữu của riêng tổ chức nào.
+
+Câu 16. Máy tính của An trong mạng LAN không mở được thư mục chia sẻ của máy tính của Bình. Nguyên nhân nào sau đây KHÔNG hợp lí?
+A. Máy tính của An chưa được cấp quyền truy cập thư mục.
+*B. Mạng LAN bị mất kết nối Internet.
+C. Dây mạng của máy tính của An bị lỏng.
+D. Máy tính của Bình đang tắt.
+Lời giải: Việc chia sẻ trong LAN không cần Internet, nên mất Internet không phải là nguyên nhân.
+
+Câu 17. Khi gửi một bức ảnh qua Internet, dữ liệu được truyền đi như thế nào?
+*A. Chia thành nhiều gói tin rồi ghép lại ở máy nhận.
+B. Chuyển thành giấy rồi quét lại.
+C. Lưu vào đĩa quang của nhà cung cấp dịch vụ.
+D. Gửi trực tiếp từ màn hình này sang màn hình khác.
+Lời giải: Dữ liệu được chia thành các gói tin, các gói có thể đi theo những đường khác nhau và được ghép lại ở nơi nhận.
+
+Câu 18. Đoạn mã sau hiển thị trên trình duyệt thành mấy dòng (cửa sổ đủ rộng)?
+```
+<p>Lớp 12A1<br>Trường THPT<br>Năm học 2026</p>
+```
+A. 2
+*B. 3
+C. 4
+D. 1
+Lời giải: Có hai phần tử br, mỗi phần tử ngắt một lần nên nội dung hiển thị thành 3 dòng.
+
+Câu 19. Giáo viên dùng AI để soạn câu hỏi trắc nghiệm. Việc nào sau đây cần được thực hiện trước khi giao cho học sinh?
+A. Chuyển câu hỏi thành tệp âm thanh.
+*B. Kiểm tra tính chính xác của câu hỏi và đáp án.
+C. Xếp lại các câu hỏi theo thứ tự bảng chữ cái đầu câu.
+D. Đổi tên công cụ AI đã dùng.
+Lời giải: Nội dung do AI tạo ra có thể sai, người dùng phải kiểm tra và chịu trách nhiệm.
+
+Câu 20. Đoạn mã sau có dòng chữ "Chúc mừng" hiển thị như thế nào?
+```
+<style> .cm {font-size: 28px; font-weight: bold; color: red;} </style>
+<p class="cm">Chúc mừng</p>
+```
+A. Cỡ chữ 28 pixel, in đậm, nền đỏ.
+B. Cỡ chữ mặc định, màu đen.
+C. Cỡ chữ 28 pixel, in nghiêng, màu đỏ.
+*D. Cỡ chữ 28 pixel, in đậm, màu đỏ.
+Lời giải: Phần tử p có class="cm" nên được áp dụng cả ba khai báo.
+
+Câu 21. Đoạn mã sau đánh thứ tự các mục theo kiểu nào?
+```
+<ol type="A">
+  <li>Mạng LAN</li>
+  <li>Mạng WAN</li>
+</ol>
+```
+A. Kiểu số La Mã in hoa, bắt đầu từ I
+B. Kiểu số nguyên, bắt đầu từ 1
+*C. Kiểu chữ cái in hoa, bắt đầu từ A
+D. Kiểu chữ cái in thường, bắt đầu từ chữ a thường
+Lời giải: Thuộc tính type của ol nhận các giá trị 1, A, a, I, i tương ứng với các kiểu đánh thứ tự.
+
+Câu 22. Bảng được tạo bởi đoạn mã sau có bao nhiêu hàng và bao nhiêu cột?
+```
+<table>
+  <tr><td>Lan</td><td>9</td><td>12A1</td></tr>
+  <tr><td>Minh</td><td>8</td><td>12A2</td></tr>
+</table>
+```
+A. 6 hàng, 1 cột.
+*B. 2 hàng, 3 cột.
+C. 2 hàng, 2 cột.
+D. 3 hàng, 2 cột.
+Lời giải: Mỗi tr là một hàng, mỗi td là một ô. Có 2 phần tử tr, mỗi hàng có 3 ô.
+
+Câu 23. Khi truy cập một trang web bằng tên miền, các việc sau diễn ra: (1) Máy chủ web gửi dữ liệu trang web về; (2) DNS trả về địa chỉ IP; (3) Trình duyệt gửi yêu cầu đến máy chủ web; (4) Trình duyệt hiển thị trang. Thứ tự nào sau đây là đúng?
+*A. (2), (3), (1), (4).
+B. (1), (2), (3), (4).
+C. (2), (1), (3), (4).
+D. (3), (2), (4), (1).
+Lời giải: Cần có địa chỉ IP trước, sau đó gửi yêu cầu, nhận dữ liệu và hiển thị.
+
+Câu 24. Đoạn mã sau tạo ra bao nhiêu mục trong danh sách?
+```
+<ul>
+  <li>Bóng đá</li>
+  <li>Cầu lông</li>
+  <li>Bơi lội</li>
+</ul>
+```
+*A. 3 mục, có dấu đánh dấu ở đầu.
+B. 4 mục, có dấu đánh dấu ở đầu.
+C. 1 mục gồm ba dòng.
+D. 3 mục, đánh số 1, 2, 3.
+Lời giải: Mỗi phần tử li là một mục; ul tạo danh sách không đánh số.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  div p {color: red;}
+  h2, h3 {color: blue;}
+</style>
+<h2>Nội quy</h2>
+<div>
+  <h3>Phần một</h3>
+  <p>Nội dung một</p>
+</div>
+<p>Nội dung hai</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Cả hai tiêu đề h2 và h3 đều có màu xanh dương. (Đ)
+b) Dòng "Nội dung hai" có màu đỏ. (S)
+c) Dòng "Nội dung một" có màu đỏ. (Đ)
+d) Dòng "Phần một" có màu đỏ vì nằm trong div. (S)
+Lời giải:
+**a) Đúng.** Dấu phẩy nhóm hai bộ chọn h2 và h3 dùng chung khai báo.
+**b) Sai.** Phần tử p này nằm ngoài div nên bộ chọn div p không áp dụng.
+**c) Đúng.** Đây là phần tử p nằm trong div.
+**d) Sai.** div p chỉ áp dụng cho phần tử p, còn h3 có màu xanh dương.
+
+Câu 2. Một website gồm ba trang trangchu.html, sukien.html, gopy.html. Phần head của cả ba trang đều có đoạn mã:
+```
+<link rel="stylesheet" href="kieu.css">
+```
+Tệp kieu.css có nội dung như sau:
+```
+h1 {color: navy; text-align: center;}
+p {font-size: 18px;}
+```
+Có một số nhận định như sau:
+a) Đây là cách sử dụng CSS ngoài. (Đ)
+b) Tệp kieu.css phải chứa phần tử style bao quanh các khai báo. (S)
+c) Muốn đổi màu tiêu đề h1 của cả ba trang phải sửa cả ba tệp HTML. (S)
+d) Tiêu đề h1 được căn lề phải. (S)
+Lời giải:
+**a) Đúng.** Khai báo CSS được viết trong tệp riêng và liên kết bằng phần tử link.
+**b) Sai.** Tệp CSS ngoài chỉ chứa các khai báo CSS, không dùng thẻ HTML.
+**c) Sai.** Chỉ cần sửa khai báo h1 trong tệp kieu.css.
+**d) Sai.** text-align: center căn giữa.
+
+Câu 3. Một văn phòng thay Hub cũ bằng Switch và thay một đoạn cáp đồng dài nối hai toà nhà bằng cáp quang. Có một số nhận định như sau:
+a) Switch gửi dữ liệu đến đúng thiết bị nhận, giảm lưu lượng thừa trong mạng. (Đ)
+b) Hub cũng chỉ gửi dữ liệu đến đúng thiết bị nhận như Switch. (S)
+c) Sau khi thay Switch, văn phòng không cần Router để truy cập Internet nữa. (S)
+d) Cáp quang truyền tín hiệu bằng ánh sáng nên ít bị nhiễu điện từ. (Đ)
+Lời giải:
+**a) Đúng.** Switch chuyển dữ liệu theo địa chỉ MAC.
+**b) Sai.** Hub gửi dữ liệu đến tất cả các cổng.
+**c) Sai.** Kết nối LAN với Internet vẫn cần Router.
+**d) Đúng.** Đây là ưu điểm của cáp quang so với cáp đồng.
+
+Câu 4. Một ứng dụng điện thoại cho phép nói tiếng Việt và phát ra câu đã dịch sang tiếng Hàn. Có một số nhận định như sau:
+a) Bản dịch của các văn bản quan trọng nên được người thành thạo kiểm tra lại. (Đ)
+b) Việc dịch văn bản thuộc lĩnh vực xử lí ngôn ngữ tự nhiên. (Đ)
+c) Ứng dụng này là ví dụ về AI tổng quát. (S)
+d) Ứng dụng luôn dịch đúng cả tiếng lóng và từ địa phương. (S)
+Lời giải:
+**a) Đúng.** AI có thể dịch sai nghĩa.
+**b) Đúng.** Dịch máy là bài toán của xử lí ngôn ngữ tự nhiên.
+**c) Sai.** Ứng dụng chỉ thực hiện nhiệm vụ dịch nên là AI hẹp.
+**d) Sai.** Dịch máy có thể sai với những cách nói ít gặp.
+

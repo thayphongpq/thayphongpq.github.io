@@ -1,0 +1,266 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 24 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong phần tử form, thuộc tính action có ý nghĩa gì?
+A. Tên người điền biểu mẫu.
+B. Danh sách các ô bắt buộc phải nhập trong biểu mẫu.
+C. Màu nền của biểu mẫu.
+*D. Địa chỉ nơi tiếp nhận và xử lí dữ liệu của biểu mẫu.
+Lời giải: Khi người dùng gửi biểu mẫu, dữ liệu được chuyển đến địa chỉ ghi trong action.
+
+Câu 2. Thông tin nào sau đây là thông tin cá nhân nhạy cảm, không nên công khai trên mạng?
+*A. Số căn cước và số tài khoản ngân hàng.
+B. Ảnh phong cảnh quê hương.
+C. Tên môn thể thao đang chơi.
+D. Kết quả trận bóng đá của đội tuyển trường.
+Lời giải: Kẻ xấu có thể dùng số căn cước, số tài khoản để giả mạo và lừa đảo.
+
+Câu 3. Phần tử HTML nào sau đây tạo tiêu đề có kích thước lớn nhất theo mặc định?
+A. <head>
+B. <p>
+C. <title>
+*D. <h1>
+Lời giải: Các tiêu đề từ h1 đến h6 có kích thước mặc định giảm dần, h1 lớn nhất.
+
+Câu 4. Đoạn mã nào sau đây chèn ảnh truong.jpg có chiều rộng 300 pixel vào trang web?
+A. <img src="truong.jpg" size="300">
+B. <img alt="truong.jpg" width="300">
+*C. <img src="truong.jpg" width="300">
+D. <image link="truong.jpg" width="300">
+Lời giải: Phần tử img dùng thuộc tính src để chỉ ra tệp ảnh, width để đặt chiều rộng.
+
+Câu 5. Khai báo CSS nào sau đây đổi màu CHỮ của các đoạn văn thành màu đỏ?
+*A. p {color: red;}
+B. p {background-color: red;}
+C. p {text: red;}
+D. p {border-color: red;}
+Lời giải: Thuộc tính color quy định màu chữ, background-color quy định màu nền.
+
+Câu 6. Khai báo CSS trong phần tử style đặt ở phần head của một trang HTML có phạm vi áp dụng nào sau đây?
+A. Chỉ các trang được mở sau trang đó.
+B. Chỉ một phần tử duy nhất.
+*C. Chỉ trong trang HTML đó.
+D. Tất cả các trang của website.
+Lời giải: CSS trong viết trong style chỉ có tác dụng với trang chứa nó; muốn dùng chung thì viết CSS ngoài.
+
+Câu 7. Giao thức nào sau đây được dùng để gửi thư điện tử?
+*A. SMTP.
+B. DNS.
+C. FTP.
+D. DHCP.
+Lời giải: SMTP là giao thức gửi thư điện tử. POP3 và IMAP dùng để nhận thư.
+
+Câu 8. Biện pháp nào sau đây giúp mạng Wi-Fi gia đình an toàn hơn?
+*A. Đặt mật khẩu mạnh và thay mật khẩu mặc định của thiết bị.
+B. Đặt tên mạng trùng với mật khẩu.
+C. Dán mật khẩu ở cổng nhà.
+D. Đặt bộ phát ở nơi cao, thoáng để sóng phủ khắp ngôi nhà.
+Lời giải: Mật khẩu mạnh và thay đổi thông tin quản trị mặc định giúp hạn chế truy cập trái phép.
+
+Câu 9. Phát biểu nào sau đây đúng về khoá chính của một bảng?
+A. Khoá chính luôn là trường họ tên.
+B. Khoá chính bắt buộc phải là một trường có kiểu dữ liệu ngày tháng.
+*C. Giá trị của khoá chính không được trùng nhau và không được để trống.
+D. Mỗi bảng bắt buộc có nhiều khoá chính.
+Lời giải: Khoá chính xác định duy nhất mỗi bản ghi nên không được trùng và không được để trống.
+
+Câu 10. Phương án nào sau đây nêu đúng một hạn chế của các hệ thống AI hiện nay?
+A. Không thể thực hiện phép tính số học.
+*B. Khó giải thích rõ vì sao hệ thống đưa ra một kết quả cụ thể.
+C. Không thể nhận dữ liệu từ camera.
+D. Chỉ hoạt động khi có chuyên gia ngồi trực tiếp bên cạnh máy tính.
+Lời giải: Nhiều mô hình AI hoạt động như "hộp đen", việc giải thích kết quả còn khó khăn.
+
+Câu 11. Loại cáp nào sau đây truyền dữ liệu bằng tín hiệu ánh sáng?
+A. Cáp USB.
+*B. Cáp quang.
+C. Cáp đồng trục.
+D. Cáp nguồn điện.
+Lời giải: Cáp quang truyền tín hiệu ánh sáng, tốc độ cao và ít bị nhiễu điện từ.
+
+Câu 12. Thao tác nào sau đây là cập nhật dữ liệu?
+A. Sắp xếp danh sách khách hàng để in.
+B. Lập báo cáo doanh thu theo quý.
+C. Tìm khách hàng theo tên.
+*D. Sửa số điện thoại của một khách hàng.
+Lời giải: Cập nhật dữ liệu gồm thêm, sửa, xoá bản ghi.
+
+Câu 13. Đặc trưng nào sau đây giúp phân biệt hệ thống AI với một chương trình tự động hoá thông thường?
+A. Có nút bật, tắt.
+B. Hoạt động nhờ nguồn điện.
+*C. Có khả năng học và thích ứng với dữ liệu mới.
+D. Thực hiện các bước theo quy tắc cố định.
+Lời giải: Chương trình tự động hoá làm theo quy tắc định sẵn; hệ thống AI có thể học từ dữ liệu để cải thiện.
+
+Câu 14. Hệ chuyên gia MYCIN hỗ trợ chẩn đoán bệnh nhiễm khuẩn dựa trên các luật suy diễn. Hệ thống này thể hiện rõ nhất khả năng nào của Trí tuệ nhân tạo?
+A. Khả năng tạo hình ảnh mới.
+B. Khả năng di chuyển.
+C. Khả năng nghe tiếng nói.
+*D. Khả năng suy luận.
+Lời giải: Hệ chuyên gia dùng tri thức và các luật suy diễn để rút ra kết luận.
+
+Câu 15. Khả năng nào sau đây là đặc trưng của Trí tuệ nhân tạo tổng quát (AI tổng quát), hiện vẫn là mục tiêu nghiên cứu?
+A. Lọc thư rác dựa trên những thư đã được người dùng đánh dấu trước.
+B. Nhận dạng biển số xe từ ảnh chụp.
+C. Gợi ý sản phẩm dựa trên lịch sử mua hàng.
+*D. Tự học và thực hiện được nhiều loại công việc trí tuệ như con người.
+Lời giải: Các phương án còn lại đều là nhiệm vụ cụ thể mà AI hẹp đã làm được. AI tổng quát phải giải quyết được nhiều loại công việc như con người.
+
+Câu 16. Công việc nào sau đây thuộc nhiệm vụ của chuyên viên bảo mật hệ thống thông tin?
+A. Thiết kế bộ nhận diện thương hiệu cho công ty.
+*B. Kiểm tra, phát hiện lỗ hổng và đề xuất biện pháp phòng chống tấn công.
+C. Thay mực và bảo dưỡng máy in cho các phòng ban.
+D. Tư vấn cấu hình máy tính phù hợp với nhu cầu và số tiền của khách hàng.
+Lời giải: Chuyên viên bảo mật bảo vệ hệ thống trước các nguy cơ mất an toàn.
+
+Câu 17. Người quản trị cơ sở dữ liệu cần thành thạo ngôn ngữ nào sau đây?
+A. Ngôn ngữ kí hiệu.
+*B. SQL.
+C. CSS.
+D. HTML.
+Lời giải: SQL là ngôn ngữ truy vấn dùng để tạo lập, cập nhật, khai thác cơ sở dữ liệu quan hệ.
+
+Câu 18. Bình luận nào sau đây phù hợp khi góp ý cho một bài thuyết trình của bạn trên nhóm lớp?
+A. "Trình bày thế này thì cả lớp ngủ hết, lần sau để người khác làm cho nhanh."
+B. "Bài này chắc chép ở đâu về chứ bạn làm sao mà viết được như thế."
+*C. "Phần mở đầu rất hay, bạn thêm số liệu ở phần sau thì sẽ thuyết phục hơn."
+D. "Ai cho bạn làm bài này vậy?"
+Lời giải: Góp ý cụ thể, tích cực giúp bạn tiến bộ và giữ được mối quan hệ tốt.
+
+Câu 19. Người thiết kế đồ hoạ thường sử dụng công cụ nào sau đây trong công việc?
+A. Kìm bấm đầu dây mạng.
+*B. Phần mềm thiết kế như Inkscape, GIMP.
+C. Trình biên dịch C++.
+D. Phần mềm quản trị cơ sở dữ liệu.
+Lời giải: Inkscape dùng để thiết kế đồ hoạ vectơ, GIMP dùng để chỉnh sửa ảnh.
+
+Câu 20. Khi tranh luận trên mạng xã hội và nhận thấy người khác có ý kiến khác mình, em nên làm gì?
+A. Rủ bạn bè cùng vào công kích người đó.
+B. Dùng lời lẽ nặng nề để người kia im lặng.
+C. Đăng thông tin cá nhân của người đó.
+*D. Trao đổi bằng lí lẽ, giữ thái độ tôn trọng.
+Lời giải: Tôn trọng sự khác biệt và tranh luận bằng lí lẽ là cách ứng xử nhân văn.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+L = [8, 6, 4, 3, 12]
+d = 0
+for x in L:
+    if x % 2 == 0:
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 30
+*B. 4
+C. 5
+D. 1
+Lời giải: Chương trình đếm số phần tử chẵn trong danh sách. Có 4 số chẵn: 8, 6, 4, 12.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+def F(n):
+    k = 1
+    for i in range(1, n + 1):
+        k = k * i
+    return k
+print(F(5))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 24
+B. 25
+*C. 120
+D. 15
+Lời giải: Hàm tính tích 1 × 2 × ... × n. Với n = 5, kết quả là 120.
+
+Câu 23. Đoạn mã sau hiển thị chữ "Xin chào" với màu nào?
+```
+<style>
+  p {color: blue;}
+  #dau {color: red;}
+</style>
+<p id="dau">Xin chào</p>
+```
+*A. Đỏ.
+B. Xanh dương.
+C. Đen.
+D. Tím.
+Lời giải: Bộ chọn id có độ ưu tiên cao hơn bộ chọn phần tử nên khai báo màu đỏ được áp dụng.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+n = 618
+s = 0
+while n > 0:
+    s = s + n % 10
+    n = n // 10
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 15
+B. 61
+C. 3
+D. 8
+Lời giải: Chương trình tính tổng các chữ số của 618: 8 + 1 + 6 = 15.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Để liên kết trong trang nổi bật hơn, bạn Khoa viết đoạn mã sau:
+```
+<style>
+  a {color: green; text-decoration: none;}
+  a:hover {color: red; text-decoration: underline;}
+</style>
+<p>Tham khảo tại <a href="https://moet.gov.vn">trang của Bộ</a>.</p>
+<p>Liên hệ <a href="lienhe.html">nhà trường</a>.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Liên kết "nhà trường" mở tệp lienhe.html nằm cùng thư mục với trang hiện tại. (Đ)
+b) a:hover là một bộ chọn id. (S)
+c) Khi chưa trỏ chuột, các liên kết có màu xanh lá cây và không gạch chân. (Đ)
+d) Chữ "Tham khảo tại" cũng có màu xanh lá cây. (S)
+Lời giải:
+**a) Đúng.** href="lienhe.html" là đường dẫn tương đối trong cùng thư mục.
+**b) Sai.** a:hover dùng lớp giả; bộ chọn id bắt đầu bằng dấu #.
+**c) Đúng.** Khai báo của bộ chọn a áp dụng cho mọi liên kết.
+**d) Sai.** Phần chữ này nằm ngoài phần tử a
+
+Câu 2. Nhóm 5 học sinh ở các nơi khác nhau cùng làm báo cáo bằng dịch vụ lưu trữ đám mây. Trưởng nhóm tạo thư mục chung rồi chia sẻ cho các bạn. Có một số nhận định như sau:
+a) Đặt chế độ "bất kì ai có liên kết đều chỉnh sửa được" làm tăng nguy cơ mất an toàn dữ liệu. (Đ)
+b) Các bạn chỉ mở được thư mục khi ở cùng mạng LAN với trưởng nhóm. (S)
+c) Trưởng nhóm có thể cấp quyền xem hoặc chỉnh sửa khác nhau cho từng người. (Đ)
+d) Tài khoản dùng để lưu trữ đám mây không cần đặt mật khẩu mạnh. (S)
+Lời giải:
+**a) Đúng.** Người ngoài nhóm có liên kết cũng có thể sửa hoặc xoá.
+**b) Sai.** Dịch vụ đám mây truy cập qua Internet từ mọi nơi.
+**c) Đúng.** Dịch vụ đám mây cho phép phân quyền khi chia sẻ.
+**d) Sai.** Lộ tài khoản sẽ làm lộ, mất dữ liệu.
+
+Câu 3. Phòng khám lưu dữ liệu bằng ba bảng:
+- BENH_NHAN(maBN, hoTen, ngaySinh)
+- BAC_SI(maBS, tenBS, chuyenKhoa)
+- KHAM(maKham, maBN, maBS, ngayKham, ketLuan)
+Mỗi bệnh nhân, bác sĩ, lượt khám có một mã riêng. Có một số nhận định của người quản lí như sau:
+a) Trong bảng KHAM, mỗi maBN chỉ được xuất hiện một lần. (S)
+b) Sao lưu dữ liệu định kì giúp khôi phục khi máy chủ gặp sự cố. (Đ)
+c) Cần phân quyền để chỉ người có trách nhiệm xem được kết luận khám. (Đ)
+d) Trước khi nhập một lượt khám, bệnh nhân và bác sĩ tương ứng phải có trong cơ sở dữ liệu. (Đ)
+Lời giải:
+**a) Sai.** Một bệnh nhân có thể khám nhiều lần.
+**b) Đúng.** Đây là biện pháp bảo đảm an toàn dữ liệu.
+**c) Đúng.** Thông tin sức khoẻ cần được bảo mật.
+**d) Đúng.** maBN và maBS trong KHAM là khoá ngoài.
+
+Câu 4. Một nhà hàng muốn tạo website giới thiệu thực đơn, vị trí và nhận đặt bàn bằng phần mềm tạo trang web. Có một số ý kiến của người thiết kế như sau:
+a) Ảnh món ăn có dung lượng càng lớn thì trang tải càng nhanh. (S)
+b) Nên xem thử giao diện trên điện thoại trước khi xuất bản. (Đ)
+c) Không thể chèn video giới thiệu nhà hàng vào trang. (S)
+d) Chỉ người biết lập trình mới cập nhật được thực đơn. (S)
+Lời giải:
+**a) Sai.** Ảnh dung lượng lớn làm trang tải chậm.
+**b) Đúng.** Nhiều khách truy cập bằng điện thoại.
+**c) Sai.** Có thể chèn video từ YouTube hoặc Drive.
+**d) Sai.** Phần mềm cho phép chỉnh sửa trực quan.
+

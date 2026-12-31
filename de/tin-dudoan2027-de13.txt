@@ -1,0 +1,242 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 13 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Địa chỉ nào sau đây là địa chỉ IPv4 hợp lệ?
+A. 192.168.1.256
+B. 192.168.1
+*C. 192.168.1.20
+D. 192,168,1,20
+Lời giải: Địa chỉ IPv4 gồm bốn số từ 0 đến 255, cách nhau bởi dấu chấm.
+
+Câu 2. Người quản trị và bảo trì hệ thống có nhiệm vụ nào sau đây?
+A. Tìm kiếm khách hàng và đàm phán các hợp đồng bán hàng.
+*B. Cài đặt, cập nhật và giám sát hoạt động của các máy chủ.
+C. Tổ chức các trò chơi cho nhân viên.
+D. Thiết kế bao bì sản phẩm.
+Lời giải: Người quản trị hệ thống bảo đảm máy chủ, phần mềm hệ thống hoạt động liên tục và an toàn.
+
+Câu 3. Tệp trang web được tạo bằng HTML thường có phần mở rộng nào sau đây?
+A. .xlsx
+B. .mp3
+*C. .html
+D. .jpg
+Lời giải: Trang web viết bằng HTML được lưu với phần mở rộng .html hoặc .htm.
+
+Câu 4. Phương án nào sau đây nêu đúng một hạn chế của các hệ thống AI hiện nay?
+*A. Khó giải thích rõ vì sao hệ thống đưa ra một kết quả cụ thể.
+B. Không thể xử lí những tập dữ liệu có nhiều hơn một nghìn mục.
+C. Không thể xử lí dữ liệu dạng văn bản.
+D. Không thể nhận dữ liệu từ camera.
+Lời giải: Nhiều mô hình AI hoạt động như "hộp đen", việc giải thích kết quả còn khó khăn.
+
+Câu 5. Khai báo color: rgb(0, 0, 255); cho chữ có màu nào sau đây?
+*A. Xanh dương.
+B. Xanh lá cây.
+C. Đỏ.
+D. Đen.
+Lời giải: Ba số lần lượt là mức độ của đỏ, lục, lam; chỉ có lam đạt giá trị lớn nhất 255.
+
+Câu 6. Hệ thống nào sau đây là một ví dụ về ứng dụng của Trí tuệ nhân tạo?
+A. Đồng hồ báo thức đổ chuông vào giờ đã hẹn.
+*B. Phần mềm nhận dạng khuôn mặt để mở khoá điện thoại.
+C. Quạt điện có hẹn giờ tắt.
+D. Bảng tính tự cộng tổng một cột số.
+Lời giải: Nhận dạng khuôn mặt cần khả năng nhận thức hình ảnh và học từ dữ liệu. Các thiết bị còn lại chỉ làm theo thao tác đã định sẵn.
+
+Câu 7. Người thiết kế đồ hoạ thường sử dụng công cụ nào sau đây trong công việc?
+*A. Phần mềm thiết kế như Inkscape, GIMP.
+B. Phần mềm quản trị cơ sở dữ liệu.
+C. Trình biên dịch C++.
+D. Phần mềm giám sát mạng.
+Lời giải: Inkscape dùng để thiết kế đồ hoạ vectơ, GIMP dùng để chỉnh sửa ảnh.
+
+Câu 8. Phần nội dung hiển thị trên cửa sổ trình duyệt của trang web được đặt trong phần tử nào sau đây?
+A. <meta>
+B. <style>
+C. <head>
+*D. <body>
+Lời giải: Phần body chứa nội dung hiển thị, phần head chứa thông tin mô tả về trang.
+
+Câu 9. Trong địa chỉ https://thpt.edu.vn/tintuc/bai1.html, phần nào là tên miền?
+A. tintuc
+B. /tintuc/bai1.html
+*C. thpt.edu.vn
+D. bai1.html
+Lời giải: https là giao thức, thpt.edu.vn là tên miền, phần còn lại là đường dẫn đến tài nguyên trên máy chủ.
+
+Câu 10. Một học sinh nhờ AI viết đoạn chương trình rồi dùng ngay. Việc nào sau đây học sinh nên làm trước khi sử dụng?
+A. Tin rằng chương trình đúng vì do AI viết.
+B. Đổi tên tệp để không ai biết có AI hỗ trợ.
+C. Nhờ một công cụ AI khác khen chương trình rồi sử dụng luôn.
+*D. Đọc hiểu và chạy thử chương trình với nhiều bộ dữ liệu.
+Lời giải: Mã do AI tạo ra có thể có lỗi, vì vậy cần đọc hiểu và kiểm thử.
+
+Câu 11. So với mạng có dây, mạng Wi-Fi có nhược điểm nào sau đây?
+A. Không dùng được cho điện thoại.
+*B. Dễ bị nhiễu và phụ thuộc vào khoảng cách đến điểm phát.
+C. Không thể truy cập Internet.
+D. Mỗi điểm phát chỉ cho phép một thiết bị kết nối.
+Lời giải: Sóng Wi-Fi suy yếu theo khoảng cách, bị ảnh hưởng bởi vật cản và nguồn nhiễu.
+
+Câu 12. Đoạn mã nào sau đây tạo một ảnh, khi nhấn vào thì mở trang tintuc.html?
+A. <img src="tin.jpg" href="tintuc.html">
+B. <a src="tin.jpg">tintuc.html</a>
+C. <img src="tin.jpg"><a href="tintuc.html"></a>
+*D. <a href="tintuc.html"><img src="tin.jpg"></a>
+Lời giải: Muốn ảnh trở thành liên kết thì đặt phần tử img bên trong phần tử a
+
+Câu 13. Đặc trưng nào sau đây giúp phân biệt hệ thống AI với một chương trình tự động hoá thông thường?
+A. Có nút bật, tắt.
+B. Thực hiện các bước theo quy tắc cố định.
+C. Có màn hình hiển thị kết quả.
+*D. Có khả năng học và thích ứng với dữ liệu mới.
+Lời giải: Chương trình tự động hoá làm theo quy tắc định sẵn; hệ thống AI có thể học từ dữ liệu để cải thiện.
+
+Câu 14. Một nhân viên thu ngân chỉ cần nhập hoá đơn và xem giá bán. Người quản trị nên cấp quyền như thế nào?
+A. Không cấp quyền nào.
+B. Cấp quyền xoá cơ sở dữ liệu.
+*C. Chỉ cấp quyền thêm hoá đơn và xem giá bán.
+D. Cho dùng chung tài khoản quản trị.
+Lời giải: Chỉ cấp quyền vừa đủ cho công việc để hạn chế sai sót và rủi ro mất an toàn dữ liệu.
+
+Câu 15. Người làm nghề phát triển phần mềm cần có khả năng nào sau đây?
+A. Lắp đặt hệ thống điện và chiếu sáng cho toà nhà.
+B. Lái được nhiều loại xe.
+C. Chơi thành thạo nhiều nhạc cụ.
+*D. Tư duy lôgic và sử dụng thành thạo ngôn ngữ lập trình.
+Lời giải: Tư duy lôgic, thiết kế thuật toán và kĩ năng lập trình là yêu cầu cơ bản của nghề.
+
+Câu 16. Tường lửa (firewall) có tác dụng nào sau đây?
+*A. Kiểm soát và ngăn chặn các truy cập trái phép qua mạng.
+B. Tự động sửa lỗi chính tả trong văn bản.
+C. Tự động khôi phục những tệp đã bị người dùng xoá.
+D. Làm mát bộ xử lí của máy tính.
+Lời giải: Tường lửa giám sát dữ liệu ra vào mạng theo các quy tắc đã thiết lập.
+
+Câu 17. Dự báo thời tiết có sử dụng AI thường chính xác hơn chủ yếu vì lí do nào sau đây?
+A. AI không cần dữ liệu quan trắc.
+B. AI quan sát được bầu trời bằng mắt thường tốt hơn con người.
+*C. AI phân tích được lượng lớn dữ liệu khí tượng để tìm quy luật.
+D. AI điều khiển được mây và gió.
+Lời giải: Điểm mạnh của AI là xử lí nhanh khối dữ liệu lớn và phát hiện quy luật để dự đoán.
+
+Câu 18. Tài khoản mạng xã hội của em bị người khác chiếm và nhắn tin vay tiền bạn bè. Việc nào sau đây cần làm ngay?
+A. Chờ vài tuần xem có gì xảy ra không.
+*B. Báo cho bạn bè biết và thực hiện khôi phục tài khoản.
+C. Lập tài khoản mới và không nói với ai.
+D. Chỉ đổi ảnh đại diện của tài khoản đang bị chiếm giữ.
+Lời giải: Cảnh báo bạn bè giúp ngăn thiệt hại; khôi phục tài khoản và đổi mật khẩu để giành lại quyền kiểm soát.
+
+Câu 19. Em lỡ chia sẻ một tin sai sự thật. Cách ứng xử nào sau đây là phù hợp nhất?
+A. Để nguyên vì chỉ là chia sẻ lại.
+*B. Gỡ bài, đính chính và xin lỗi mọi người.
+C. Xoá các bình luận nói rằng tin đó sai.
+D. Khoá tài khoản rồi lập tài khoản mới.
+Lời giải: Nhận lỗi, đính chính giúp hạn chế tác hại và thể hiện trách nhiệm của người dùng mạng.
+
+Câu 20. Bảng XE(maXe, bienSo, hangXe) có maXe và bienSo đều không trùng nhau giữa các xe. Phát biểu nào sau đây đúng?
+*A. Có thể chọn maXe hoặc bienSo làm khoá chính.
+B. Khoá chính phải gồm cả ba trường.
+C. Bắt buộc chọn hangXe làm khoá chính.
+D. Bảng này không thể có khoá chính.
+Lời giải: Cả maXe và bienSo đều xác định duy nhất một xe nên đều có thể được chọn.
+
+Câu 21. Để gộp ba cột kề nhau của một hàng trong bảng thành một ô, cần dùng thuộc tính nào sau đây của phần tử td?
+A. rowspan="3"
+B. width="3"
+C. cols="3"
+*D. colspan="3"
+Lời giải: colspan gộp các ô theo chiều ngang (nhiều cột), rowspan gộp theo chiều dọc (nhiều hàng).
+
+Câu 22. Khai báo CSS nào sau đây bỏ đường gạch chân của các liên kết?
+A. a {underline: none;}
+*B. a {text-decoration: none;}
+C. a {border: none;}
+D. a {text-align: none;}
+Lời giải: text-decoration quy định đường gạch của văn bản; giá trị none bỏ đường gạch chân.
+
+Câu 23. Người lạ trên mạng xã hội kết bạn và rủ em gửi ảnh riêng tư. Em nên làm gì?
+A. Cho người đó địa chỉ nhà trước.
+B. Đồng ý vì người đó nói chuyện rất vui vẻ.
+*C. Từ chối và báo cho cha mẹ hoặc thầy cô.
+D. Đồng ý nhưng không nói với ai.
+Lời giải: Người lạ có thể có ý đồ xấu. Cần từ chối và chia sẻ với người lớn đáng tin cậy.
+
+Câu 24. Đoạn mã sau hiển thị dòng "Tháng mười hai" với màu nào?
+```
+<style>
+  div {color: blue;}
+  .thang {color: green;}
+</style>
+<div>
+  <p class="thang">Tháng mười hai</p>
+</div>
+```
+*A. Xanh lá cây.
+B. Xanh dương.
+C. Đen.
+D. Đỏ.
+Lời giải: Phần tử p được chọn trực tiếp bởi .thang nên dùng màu green, không dùng màu kế thừa từ div.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  body {background-color: lightyellow;}
+  h1 {color: green; text-align: center;}
+  #tacgia {font-style: italic; color: gray;}
+</style>
+<h1>Quê hương em</h1>
+<img src="dao.jpg" width="600" height="300" alt="Cảnh biển">
+<p id="tacgia">Ảnh: Lê Văn A</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Dòng "Ảnh: Lê Văn A" được in đậm. (S)
+b) Tiêu đề "Quê hương em" có màu xanh lá cây và nằm giữa trang. (Đ)
+c) Khi ảnh hiển thị bình thường, dòng chữ "Cảnh biển" luôn hiện ngay dưới ảnh. (S)
+d) Ảnh hiển thị có chiều cao gấp đôi chiều rộng. (S)
+Lời giải:
+**a) Sai.** font-style: italic là in nghiêng.
+**b) Đúng.** color: green và text-align: center.
+**c) Sai.** alt chỉ hiển thị khi ảnh không tải được.
+**d) Sai.** Rộng 600, cao 300 nên chiều rộng gấp đôi chiều cao.
+
+Câu 2. Cán bộ thư viện gửi thông báo qua thư điện tử và đăng tin lên website https://thuviensach.vn. Có một số nhận định như sau:
+a) Địa chỉ website và địa chỉ thư điện tử là cùng một loại địa chỉ. (S)
+b) Phần https trong địa chỉ là tên của thư viện. (S)
+c) Có thể nhận thư trên điện thoại hoặc máy tính nếu đăng nhập đúng tài khoản. (Đ)
+d) Thư được gửi đi nhờ giao thức SMTP. (Đ)
+Lời giải:
+**a) Sai.** Địa chỉ website là URL, địa chỉ thư có dạng tên@tên miền.
+**b) Sai.** https là giao thức truyền tải trang web.
+**c) Đúng.** Thư lưu trên máy chủ thư, truy cập được từ nhiều thiết bị.
+**d) Đúng.** SMTP là giao thức gửi thư điện tử.
+
+Câu 3. Ban tổ chức giải bóng đá học sinh lưu dữ liệu bằng hai bảng:
+- DOI(maDoi, tenDoi, truong)
+- VAN_DONG_VIEN(maVDV, hoTen, namSinh, maDoi)
+Mỗi đội, mỗi vận động viên có một mã riêng; mỗi vận động viên chỉ thuộc một đội. Có một số nhận định như sau:
+a) Khi một đội đổi tên, chỉ cần sửa một bản ghi trong bảng DOI. (Đ)
+b) Để biết tên trường của một vận động viên, chỉ cần dùng bảng VAN_DONG_VIEN. (S)
+c) Mỗi giá trị maDoi chỉ xuất hiện một lần trong bảng VAN_DONG_VIEN. (S)
+d) Trường maDoi trong bảng VAN_DONG_VIEN là khoá ngoài. (Đ)
+Lời giải:
+**a) Đúng.** Tên đội chỉ lưu một lần ở bảng DOI.
+**b) Sai.** Tên trường nằm ở bảng DOI nên phải liên kết hai bảng.
+**c) Sai.** Một đội có nhiều vận động viên nên maDoi được lặp lại.
+**d) Đúng.** maDoi là khoá chính của bảng DOI.
+
+Câu 4. Phòng khám muốn đăng video hướng dẫn chăm sóc sức khoẻ và nhận câu hỏi của người bệnh qua website được tạo bằng phần mềm. Có một số nhận định như sau:
+a) Dùng biểu mẫu giúp thu thập câu hỏi theo cấu trúc thống nhất. (Đ)
+b) Mọi người xem trang đều mặc nhiên sửa được nội dung. (S)
+c) Sau khi xuất bản lần đầu, địa chỉ website thay đổi mỗi lần xuất bản lại. (S)
+d) Cần thông báo mục đích thu thập thông tin cá nhân trong biểu mẫu. (Đ)
+Lời giải:
+**a) Đúng.** Các câu trả lời được lưu và tổng hợp dễ dàng.
+**b) Sai.** Chỉ người được cấp quyền chỉnh sửa mới sửa được.
+**c) Sai.** Địa chỉ website được giữ nguyên khi xuất bản lại.
+**d) Đúng.** Đây là yêu cầu bảo vệ dữ liệu cá nhân.
+

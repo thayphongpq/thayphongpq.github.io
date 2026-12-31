@@ -1,0 +1,267 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 30 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Phần tử nào sau đây dùng để chèn tệp âm thanh vào trang web?
+*A. <audio>
+B. <img>
+C. <mp3>
+D. <sound>
+Lời giải: HTML dùng phần tử audio để nhúng âm thanh.
+
+Câu 2. Phát biểu nào sau đây SAI khi nói về Trí tuệ nhân tạo?
+A. Kết quả của AI có thể sai và cần được kiểm tra.
+B. AI được ứng dụng trong y tế, giáo dục, giao thông.
+*C. Mọi chương trình máy tính đều là hệ thống Trí tuệ nhân tạo.
+D. AI có thể hỗ trợ con người phân tích dữ liệu lớn.
+Lời giải: Nhiều chương trình chỉ thực hiện các bước định sẵn, không có các khả năng như học, suy luận, nhận thức.
+
+Câu 3. Phần tử nào sau đây tạo vùng nhập văn bản gồm 5 dòng, 40 cột?
+A. <textarea width="40" height="5"></textarea>
+B. <textarea rows="40" cols="5"></textarea>
+C. <input type="text" rows="5" cols="40">
+*D. <textarea rows="5" cols="40"></textarea>
+Lời giải: Trong textarea, rows là số dòng, cols là số cột (số kí tự trên một dòng).
+
+Câu 4. Loa thông minh, đèn và khoá cửa trong nhà được điều khiển bằng điện thoại qua Internet. Đây là ứng dụng nào sau đây?
+A. Trò chơi trực tuyến.
+*B. Internet vạn vật (IoT).
+C. Hệ quản trị cơ sở dữ liệu.
+D. Mạng xã hội.
+Lời giải: Các thiết bị trong nhà được kết nối mạng để trao đổi dữ liệu và điều khiển từ xa.
+
+Câu 5. Ưu điểm nào sau đây là của giao tiếp trong không gian mạng?
+A. Không cần thiết bị công nghệ.
+B. Luôn hiểu đúng cảm xúc của người đối thoại.
+C. Nội dung đã gửi không thể bị người khác sao chép hay lưu lại.
+*D. Trao đổi được với người ở xa mà không cần gặp trực tiếp.
+Lời giải: Giao tiếp qua mạng không bị giới hạn bởi khoảng cách địa lí.
+
+Câu 6. Bạn Lan muốn dùng một bức ảnh do người khác sáng tác để đăng trên trang web của câu lạc bộ. Việc làm nào sau đây tôn trọng bản quyền?
+A. Đăng rồi chờ đến khi tác giả phản đối mới gỡ.
+B. Chỉnh sửa một chút rồi đăng như tác phẩm của mình.
+*C. Xin phép tác giả và ghi rõ nguồn khi đăng.
+D. Ghi tên câu lạc bộ là tác giả.
+Lời giải: Tác giả có quyền đối với tác phẩm của mình. Người sử dụng cần xin phép và ghi rõ nguồn.
+
+Câu 7. Vì sao người làm trong ngành Công nghệ thông tin cần thường xuyên tự học?
+A. Vì phần mềm cũ bị cấm sử dụng.
+*B. Vì công nghệ thay đổi nhanh, kiến thức dễ trở nên lạc hậu.
+C. Vì máy tính chỉ hoạt động với người có nhiều chứng chỉ.
+D. Vì công việc không cần kiến thức nền tảng.
+Lời giải: Công nghệ mới liên tục xuất hiện, người làm nghề phải cập nhật kiến thức và kĩ năng.
+
+Câu 8. Máy tính của khách hàng cần được cài đặt lại hệ điều hành. Người làm nghề sửa chữa máy tính nên thực hiện việc nào sau đây trước khi cài đặt?
+A. Định dạng ngay toàn bộ ổ đĩa để tiết kiệm thời gian.
+B. Thay ổ đĩa mới mà không cần báo cho khách hàng.
+*C. Trao đổi với khách hàng và sao lưu những dữ liệu cần giữ lại.
+D. Tháo bộ nhớ RAM ra khỏi máy.
+Lời giải: Cài đặt lại hệ điều hành có thể làm mất dữ liệu. Người thợ cần trao đổi, sao lưu dữ liệu và tôn trọng quyền riêng tư của khách hàng.
+
+Câu 9. Chứng chỉ nào sau đây phù hợp với người muốn làm nghề quản trị mạng?
+A. Chứng chỉ sơ cấp cứu.
+*B. Chứng chỉ CCNA.
+C. Chứng chỉ huấn luyện viên bóng đá.
+D. Chứng chỉ hướng dẫn viên du lịch.
+Lời giải: CCNA là chứng chỉ về kiến thức, kĩ năng mạng máy tính của hãng Cisco.
+
+Câu 10. Cách viết nào sau đây là một chú thích trong HTML, không hiển thị trên trang web?
+A. // Phần giới thiệu
+B. /* Phần giới thiệu */
+*C. <!-- Phần giới thiệu -->
+D. # Phần giới thiệu
+Lời giải: Chú thích HTML đặt giữa <!-- và -->. Kí hiệu /* */ là chú thích của CSS.
+
+Câu 11. Phần mềm nào sau đây là hệ quản trị cơ sở dữ liệu?
+*A. MySQL.
+B. Notepad.
+C. GIMP.
+D. Inkscape.
+Lời giải: MySQL là hệ quản trị cơ sở dữ liệu quan hệ. Các phần mềm còn lại là phần mềm chỉnh sửa ảnh, trình duyệt, vẽ đồ hoạ, soạn thảo.
+
+Câu 12. Khi dùng chatbot AI để hỏi về một vấn đề sức khoẻ, cách làm nào sau đây là phù hợp?
+A. Đăng ngay câu trả lời lên mạng xã hội như ý kiến chuyên gia.
+B. Tin tưởng hoàn toàn vì chatbot được huấn luyện từ nhiều dữ liệu.
+C. Hỏi lại cùng một câu cho đến khi có câu trả lời mình thích.
+*D. Kiểm tra lại câu trả lời bằng các nguồn thông tin đáng tin cậy.
+Lời giải: Chatbot có thể đưa ra thông tin sai hoặc đã cũ, người dùng cần đối chiếu với nguồn đáng tin cậy.
+
+Câu 13. Vai trò chính của CSS trong thiết kế trang web là gì?
+A. Truyền trang web từ máy chủ đến trình duyệt.
+B. Lưu trữ dữ liệu của người dùng.
+*C. Quy định cách trình bày, hiển thị của các phần tử HTML.
+D. Phân giải tên miền thành địa chỉ IP.
+Lời giải: HTML tạo cấu trúc, nội dung; CSS định dạng màu sắc, phông chữ, bố cục.
+
+Câu 14. Địa chỉ nào sau đây là địa chỉ IPv4 hợp lệ?
+*A. 192.168.1.20
+B. 192,168,1,20
+C. 300.168.1.20
+D. 192.168.1.256
+Lời giải: Địa chỉ IPv4 gồm bốn số từ 0 đến 255, cách nhau bởi dấu chấm.
+
+Câu 15. Bạn Minh nhận được tin nhắn từ tài khoản mạng xã hội của một người bạn thân, nhờ chuyển gấp một khoản tiền vào số tài khoản lạ. Cách ứng xử nào sau đây an toàn và phù hợp nhất?
+A. Gửi mật khẩu tài khoản của mình để người đó tự xử lí.
+B. Chuyển tiền ngay vì tin nhắn được gửi từ đúng tài khoản.
+*C. Gọi điện trực tiếp cho người đó để xác minh trước khi quyết định.
+D. Nhờ bạn khác chuyển tiền thay mình.
+Lời giải: Tài khoản có thể đã bị chiếm đoạt. Cần xác minh bằng một kênh liên lạc khác trước khi quyết định.
+
+Câu 16. Người dùng gửi thư điện tử có đính kèm tệp cho bạn. Giao thức nào sau đây được máy của bạn dùng để NHẬN thư từ máy chủ thư?
+A. FTP.
+*B. IMAP.
+C. DHCP.
+D. DNS.
+Lời giải: IMAP và POP3 là giao thức nhận thư; SMTP là giao thức gửi thư.
+
+Câu 17. Bảng PHIM(maPhim, tenPhim, namSX). Câu truy vấn nào sau đây đưa ra tên các phim sản xuất từ năm 2015 đến năm 2025?
+*A. SELECT tenPhim FROM PHIM WHERE namSX >= 2015 AND namSX <= 2025
+B. SELECT namSX FROM PHIM WHERE tenPhim >= 2015 AND tenPhim <= 2025
+C. SELECT tenPhim FROM PHIM WHERE namSX <= 2015 AND namSX >= 2025
+D. SELECT tenPhim FROM PHIM WHERE namSX >= 2015 OR namSX <= 2025
+Lời giải: Năm phải thoả mãn đồng thời hai điều kiện nên dùng AND.
+
+Câu 18. Nhà khoa học nào sau đây đề xuất phép thử để đánh giá máy tính có thể hiện trí thông minh như con người hay không (phép thử Turing)?
+A. Isaac Newton.
+B. Bill Gates.
+C. Tim Berners-Lee.
+*D. Alan Turing.
+Lời giải: Phép thử Turing do Alan Turing đề xuất năm 1950.
+
+Câu 19. Ưu điểm lớn nhất của việc dùng một tệp CSS ngoài cho cả website là gì?
+A. Dữ liệu người dùng nhập vào biểu mẫu được lưu tự động.
+*B. Sửa một tệp là thay đổi được định dạng của nhiều trang.
+C. Trang web tự thêm nội dung mới.
+D. Trang web không cần trình duyệt để xem.
+Lời giải: Các trang cùng liên kết đến một tệp CSS nên định dạng thống nhất và dễ chỉnh sửa.
+
+Câu 20. Trợ lí ảo trên điện thoại chuyển lời nói của người dùng thành văn bản. Việc này thuộc kĩ thuật nào sau đây?
+*A. Nhận dạng tiếng nói.
+B. Nhận dạng chữ viết tay.
+C. Định vị toàn cầu.
+D. Nén tệp âm thanh.
+Lời giải: Chuyển tín hiệu âm thanh lời nói thành văn bản là nhận dạng tiếng nói.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+n = 253
+s = 0
+while n > 0:
+    s = s + n % 10
+    n = n // 10
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 3
+*B. 10
+C. 25
+D. 11
+Lời giải: Chương trình tính tổng các chữ số của 253: 3 + 5 + 2 = 10.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(1, 5):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 10
+B. 5
+C. 4
+D. 15
+Lời giải: i nhận các giá trị từ 1 đến 4 (không lấy 5): s = 1 + 2 + 3 + 4 = 10.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(0, 10, 2):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 45
+B. 5
+C. 30
+*D. 20
+Lời giải: i nhận các giá trị 0, 2, 4, 6, 8; tổng là 20.
+
+Câu 24. Đoạn mã sau hiển thị chữ "Thông báo" với màu nào?
+```
+<style>
+  .tin {color: green;}
+  p {color: red;}
+</style>
+<p class="tin">Thông báo</p>
+```
+A. Đen.
+B. Vàng.
+C. Đỏ.
+*D. Xanh lá cây.
+Lời giải: Bộ chọn lớp có độ ưu tiên cao hơn bộ chọn phần tử, dù khai báo p đứng sau.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Mai viết đoạn mã sau để trình bày các bước thực hiện:
+```
+<h3>Các bước gửi thư điện tử</h3>
+<ol type="a">
+  <li>Đăng nhập hộp thư</li>
+  <li>Soạn thư
+    <ul>
+      <li>Nhập người nhận</li>
+      <li>Nhập tiêu đề</li>
+    </ul>
+  </li>
+  <li>Nhấn nút gửi</li>
+</ol>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Phần tử h3 bắt buộc phải nằm trong ol để hiển thị được. (S)
+b) Danh sách ngoài có ba mục, được đánh thứ tự bằng chữ cái in thường. (Đ)
+c) Đoạn mã có tất cả năm phần tử li. (Đ)
+d) Danh sách không có thứ tự nằm bên trong mục "Soạn thư". (Đ)
+Lời giải:
+**a) Sai.** h3 là tiêu đề độc lập, không cần nằm trong danh sách.
+**b) Đúng.** type="a" đánh thứ tự bằng chữ cái in thường
+**c) Đúng.** Danh sách ngoài có 3, danh sách trong có 2.
+**d) Đúng.** Phần tử ul được lồng trong phần tử li thứ hai.
+
+Câu 2. Trường học lắp hệ thống tưới cây tự động: cảm biến gửi dữ liệu qua Wi-Fi lên máy chủ, người quản lí theo dõi và điều khiển bằng điện thoại. Có một số nhận định như sau:
+a) Đây là một ứng dụng của Internet vạn vật (IoT). (Đ)
+b) Hệ thống chỉ hoạt động nếu có trí tuệ nhân tạo tổng quát. (S)
+c) Các cảm biến cần nằm trong vùng phủ sóng Wi-Fi. (Đ)
+d) Người quản lí chỉ điều khiển được hệ thống khi đứng cạnh cảm biến. (S)
+Lời giải:
+**a) Đúng.** Các thiết bị được kết nối để thu thập và trao đổi dữ liệu.
+**b) Sai.** Hệ thống chỉ cần cảm biến, kết nối mạng và chương trình điều khiển.
+**c) Đúng.** Cảm biến gửi dữ liệu qua Wi-Fi.
+**d) Sai.** Hệ thống kết nối mạng nên có thể điều khiển từ xa.
+
+Câu 3. Rạp chiếu phim dùng cơ sở dữ liệu gồm ba bảng:
+- PHIM(maPhim, tenPhim, theLoai, thoiLuong)
+- SUAT_CHIEU(maSuat, maPhim, phong, gioChieu)
+- VE(maVe, maSuat, soGhe, giaVe)
+Mỗi phim, mỗi suất chiếu, mỗi vé có một mã riêng. Có một số nhận định như sau:
+a) Câu truy vấn SELECT tenPhim FROM PHIM WHERE thoiLuong > 120 xoá các phim dài hơn 120 phút. (S)
+b) Bảng VE liên kết với bảng SUAT_CHIEU qua trường maSuat. (Đ)
+c) Để biết tên phim ghi trên một vé, cần liên kết ba bảng. (Đ)
+d) Bảng VE có thể liên kết trực tiếp với bảng PHIM qua trường maPhim. (S)
+Lời giải:
+**a) Sai.** SELECT chỉ đưa ra dữ liệu, không xoá.
+**b) Đúng.** maSuat là khoá chính của SUAT_CHIEU, khoá ngoài của VE.
+**c) Đúng.** Từ VE qua SUAT_CHIEU đến PHIM.
+**d) Sai.** Bảng VE không có maPhim, phải thông qua SUAT_CHIEU.
+
+Câu 4. Trung tâm du lịch dùng phần mềm tạo trang web để giới thiệu các tour lặn biển. Trang có thư viện ảnh, video và biểu mẫu đăng kí. Có một số nhận định như sau:
+a) Sau khi thêm tour mới mà không xuất bản lại, khách vẫn thấy tour mới. (S)
+b) Giảm kích thước ảnh trước khi tải lên giúp trang mở nhanh hơn trên điện thoại. (Đ)
+c) Dữ liệu khách hàng điền trong biểu mẫu nên được công khai trên trang. (S)
+d) Có thể dùng băng chuyền hình ảnh để hiển thị nhiều ảnh trong cùng một khung. (Đ)
+Lời giải:
+**a) Sai.** Phải xuất bản lại thì người xem mới thấy.
+**b) Đúng.** Ảnh nhỏ gọn cần ít thời gian tải.
+**c) Sai.** Đây là thông tin cá nhân, cần được bảo mật.
+**d) Đúng.** Băng chuyền cho phép ảnh lần lượt xuất hiện.
+

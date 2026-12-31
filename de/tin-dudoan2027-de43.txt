@@ -1,0 +1,265 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 43 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Việc nào sau đây giúp bảo vệ tài khoản mạng xã hội tốt nhất?
+A. Lưu mật khẩu trong bài đăng công khai.
+B. Dùng chung một mật khẩu cho mọi tài khoản.
+C. Cho bạn thân biết mật khẩu để dự phòng.
+*D. Dùng mật khẩu mạnh và bật xác thực hai yếu tố.
+Lời giải: Xác thực hai yếu tố giúp tài khoản an toàn hơn ngay cả khi mật khẩu bị lộ.
+
+Câu 2. Đoạn mã nào sau đây tạo một ảnh, khi nhấn vào thì mở trang tintuc.html?
+*A. <a href="tintuc.html"><img src="tin.jpg"></a>
+B. <img src="tin.jpg" href="tintuc.html">
+C. <img src="tin.jpg"><a href="tintuc.html"></a>
+D. <a src="tin.jpg">tintuc.html</a>
+Lời giải: Muốn ảnh trở thành liên kết thì đặt phần tử img bên trong phần tử a
+
+Câu 3. Phần tử nào sau đây dùng để xuống dòng mà không tạo đoạn văn mới?
+A. <b>
+B. <hr>
+C. <div>
+*D. <br>
+Lời giải: br ngắt dòng; hr tạo đường kẻ ngang; p tạo đoạn văn mới.
+
+Câu 4. Một thẻ nhớ có dung lượng 8 GB. Dung lượng này bằng bao nhiêu MB (1 GB = 1024 MB)?
+*A. 8192
+B. 2048
+C. 1024
+D. 8000
+Lời giải: Lấy số GB nhân với 1024: 8 × 1024 = 8192 MB.
+
+Câu 5. Trong biểu mẫu HTML, phần tử nào sau đây tạo ô nhập văn bản một dòng?
+*A. <input type="text">
+B. <textarea>
+C. <select>
+D. <input type="radio">
+Lời giải: input kiểu text tạo ô nhập một dòng; textarea tạo vùng nhập nhiều dòng.
+
+Câu 6. Nhận định nào sau đây đúng về tác động của AI đối với việc làm?
+A. Các công việc cần thấu hiểu cảm xúc sẽ bị thay thế trước những công việc lặp lại.
+B. Tất cả người lao động sẽ mất việc làm trong mọi ngành nghề.
+*C. Nhiều công việc lặp lại được tự động hoá, đồng thời xuất hiện những nghề mới.
+D. Người lao động không cần học thêm kĩ năng mới.
+Lời giải: AI làm thay đổi cơ cấu việc làm: một số công việc lặp lại được tự động hoá và có thêm những nghề mới.
+
+Câu 7. Công việc của người phân tích dữ liệu là gì?
+A. Lắp đặt cáp quang cho hộ gia đình.
+*B. Xử lí dữ liệu để rút ra thông tin hỗ trợ ra quyết định.
+C. Quản lí nội dung bài đăng trên các trang mạng xã hội.
+D. Thiết kế và thi công hệ thống mạng cho các toà nhà.
+Lời giải: Người phân tích dữ liệu thu thập, làm sạch, phân tích dữ liệu và trình bày kết quả.
+
+Câu 8. Khai báo nào sau đây đặt khoảng cách giữa các dòng của đoạn văn gấp 2 lần cỡ chữ?
+*A. line-height: 2;
+B. font-size: 2;
+C. text-align: 2;
+D. letter-spacing: 2;
+Lời giải: line-height quy định chiều cao dòng; giá trị không có đơn vị là bội số của cỡ chữ.
+
+Câu 9. Loại cáp nào sau đây truyền dữ liệu bằng tín hiệu ánh sáng?
+A. Cáp USB.
+*B. Cáp quang.
+C. Cáp xoắn đôi.
+D. Cáp đồng trục.
+Lời giải: Cáp quang truyền tín hiệu ánh sáng, tốc độ cao và ít bị nhiễu điện từ.
+
+Câu 10. Chương trình AlphaGo đánh bại kì thủ cờ vây hàng đầu. Phát biểu nào sau đây đúng về AlphaGo?
+A. Là một phần mềm soạn thảo văn bản.
+B. Là AI tổng quát, làm được mọi việc như con người.
+*C. Là một hệ thống AI hẹp, giỏi ở nhiệm vụ chơi cờ vây.
+D. Có cảm xúc vui buồn khi thắng, thua.
+Lời giải: AlphaGo được thiết kế cho một nhiệm vụ cụ thể nên thuộc loại AI hẹp.
+
+Câu 11. Ưu điểm nào sau đây là của giao tiếp trong không gian mạng?
+A. Nội dung đã gửi không thể bị người khác sao chép hay lưu lại.
+B. Không có nguy cơ lộ thông tin cá nhân.
+C. Luôn hiểu đúng cảm xúc của người đối thoại.
+*D. Trao đổi được với người ở xa mà không cần gặp trực tiếp.
+Lời giải: Giao tiếp qua mạng không bị giới hạn bởi khoảng cách địa lí.
+
+Câu 12. Trong bộ giao thức TCP/IP, giao thức IP có vai trò nào sau đây?
+A. Hiển thị trang web trên màn hình.
+B. Kiểm tra và gửi lại các gói tin bị mất.
+C. Chuyển tín hiệu số thành tín hiệu tương tự.
+*D. Quy định cách đánh địa chỉ và định tuyến gói tin.
+Lời giải: IP phụ trách địa chỉ và định tuyến; TCP bảo đảm dữ liệu đến đầy đủ, đúng thứ tự.
+
+Câu 13. Nghề nào sau đây thuộc nhóm nghề quản trị trong ngành Công nghệ thông tin?
+A. Sửa chữa và bảo trì máy tính.
+B. Lập trình trò chơi.
+*C. Quản trị mạng.
+D. Thu ngân siêu thị.
+Lời giải: Nhóm nghề quản trị gồm quản trị mạng, quản trị và bảo trì hệ thống, bảo mật hệ thống thông tin, quản trị cơ sở dữ liệu.
+
+Câu 14. Đức tính nào sau đây cần thiết đối với người sửa chữa máy tính khi tìm nguyên nhân hỏng hóc?
+A. Nóng vội, đoán ngay kết quả.
+*B. Kiên trì, cẩn thận và tỉ mỉ.
+C. Ngại hỏi thông tin từ khách hàng.
+D. Luôn thay toàn bộ linh kiện mới.
+Lời giải: Tìm lỗi cần kiểm tra lần lượt, cẩn thận để xác định đúng nguyên nhân.
+
+Câu 15. Khai báo CSS nào sau đây làm cho chữ in đậm?
+A. font-style: bold;
+*B. font-weight: bold;
+C. text-decoration: bold;
+D. font-size: bold;
+Lời giải: font-weight quy định độ đậm, font-style quy định kiểu nghiêng.
+
+Câu 16. Khả năng "suy luận" của một hệ thống AI được hiểu là gì?
+A. Sao lưu dữ liệu theo lịch hằng ngày.
+B. Thu nhận hình ảnh, âm thanh từ môi trường bằng cảm biến.
+C. Hiển thị văn bản với nhiều kiểu chữ.
+*D. Vận dụng tri thức và dữ liệu đã có để rút ra kết luận.
+Lời giải: Suy luận là khả năng vận dụng lôgic và tri thức để đưa ra kết luận từ thông tin đã có.
+
+Câu 17. Việc nào sau đây giúp giảm thiệt hại khi máy tính bị mã độc mã hoá dữ liệu?
+*A. Sao lưu dữ liệu quan trọng định kì ra nơi khác.
+B. Chép dữ liệu quan trọng sang thư mục khác trên cùng ổ đĩa.
+C. Tắt chương trình phòng chống virus.
+D. Lưu mọi tệp trên màn hình nền.
+Lời giải: Có bản sao lưu thì có thể khôi phục dữ liệu mà không phụ thuộc vào kẻ tấn công.
+
+Câu 18. Phát biểu nào sau đây SAI khi nói về Trí tuệ nhân tạo?
+A. AI có thể hỗ trợ con người phân tích dữ liệu lớn.
+B. Một số hệ thống AI có khả năng học từ dữ liệu.
+C. AI được ứng dụng trong y tế, giáo dục, giao thông.
+*D. Mọi chương trình máy tính đều là hệ thống Trí tuệ nhân tạo.
+Lời giải: Nhiều chương trình chỉ thực hiện các bước định sẵn, không có các khả năng như học, suy luận, nhận thức.
+
+Câu 19. Trường hợp nào sau đây cần CẬP NHẬT dữ liệu của bảng NHAN_VIEN?
+A. Cần in danh sách nhân viên phòng Kế toán.
+B. Cần tính tuổi trung bình của nhân viên.
+*C. Một nhân viên mới được nhận vào làm.
+D. Cần tìm nhân viên có tên là Hoa.
+Lời giải: Có nhân viên mới thì phải thêm bản ghi, đó là cập nhật dữ liệu. Các trường hợp còn lại là khai thác.
+
+Câu 20. Câu lệnh SQL nào sau đây dùng để thêm một bản ghi vào bảng?
+*A. INSERT INTO
+B. CREATE DATABASE
+C. DELETE FROM
+D. ORDER BY
+Lời giải: INSERT INTO thêm bản ghi, DELETE FROM xoá bản ghi, UPDATE sửa dữ liệu, SELECT truy xuất dữ liệu.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+n = 2057
+s = 0
+while n > 0:
+    s = s + n % 10
+    n = n // 10
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+*B. 14
+C. 205
+D. 4
+Lời giải: Chương trình tính tổng các chữ số của 2057: 7 + 5 + 0 + 2 = 14.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+def F(x, y):
+    if x > y:
+        return x - y
+    return x * y
+print(F(2, 4) + F(4, 2))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 16
+B. 6
+*C. 10
+D. 8
+Lời giải: F(2, 4) = 8; F(4, 2) = 2. Tổng là 10.
+
+Câu 23. Đoạn mã sau hiển thị chữ "Tin học 12" với màu nào?
+```
+<style>
+  h2 {color: red;}
+  h2 {color: blue;}
+</style>
+<h2>Tin học 12</h2>
+```
+A. Đen.
+*B. Xanh dương.
+C. Đỏ.
+D. Tím.
+Lời giải: Hai bộ chọn có cùng độ ưu tiên thì khai báo viết sau được áp dụng.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+a = 18
+b = 10
+while b != 0:
+    r = a % b
+    a = b
+    b = r
+print(a)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 3
+B. 90
+*C. 2
+D. 0
+Lời giải: Đây là thuật toán tìm ước chung lớn nhất của 18 và 10, kết quả là 2.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhóm học tập tạo trang kết quả thi đấu bằng đoạn mã sau:
+```
+<table>
+  <caption>Bảng kết quả</caption>
+  <tr><th>Đội</th><th>Thắng</th><th>Thua</th></tr>
+  <tr class="nhat"><td>12A1</td><td>5</td><td>0</td></tr>
+  <tr><td>12A2</td><td>3</td><td>2</td></tr>
+</table>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Khai báo CSS #nhat {color: red;} đổi màu chữ của hàng 12A1 thành đỏ. (S)
+b) Khi chưa có khai báo CSS nào, các ô của bảng đều có đường viền màu đen. (S)
+c) "Bảng kết quả" là chú thích (tên) của bảng. (Đ)
+d) Bảng có hai hàng và ba cột. (S)
+Lời giải:
+**a) Sai.** Hàng này dùng class, không có id="nhat".
+**b) Sai.** Theo mặc định bảng không có đường viền.
+**c) Đúng.** Phần tử caption tạo chú thích cho bảng.
+**d) Sai.** Có ba phần tử tr nên bảng có ba hàng.
+
+Câu 2. Lớp học tổ chức buổi học trực tuyến có 42 học sinh tham gia từ nhà bằng máy tính hoặc điện thoại. Có một số nhận định như sau:
+a) Tất cả học sinh phải dùng cùng một nhà cung cấp dịch vụ Internet. (S)
+b) Tắt camera khi mạng yếu giúp giảm lượng dữ liệu cần truyền. (Đ)
+c) Đăng công khai liên kết và mật khẩu lớp học lên mạng xã hội giúp lớp học an toàn hơn. (S)
+d) Học sinh dùng Wi-Fi không thể học cùng học sinh dùng mạng có dây. (S)
+Lời giải:
+**a) Sai.** Internet kết nối mọi mạng, không phụ thuộc nhà cung cấp.
+**b) Đúng.** Hình ảnh chiếm nhiều dữ liệu hơn âm thanh.
+**c) Sai.** Người lạ có thể vào quấy phá lớp học.
+**d) Sai.** Hai cách kết nối đều truy cập được Internet.
+
+Câu 3. Ban tổ chức giải cầu lông học sinh lưu dữ liệu bằng hai bảng:
+- DOI(maDoi, tenDoi, truong)
+- VAN_DONG_VIEN(maVDV, hoTen, namSinh, maDoi)
+Mỗi đội, mỗi vận động viên có một mã riêng; mỗi vận động viên chỉ thuộc một đội. Có một số nhận định như sau:
+a) Mỗi giá trị maDoi chỉ xuất hiện một lần trong bảng VAN_DONG_VIEN. (S)
+b) Phải nhập vận động viên trước rồi mới nhập đội của họ. (S)
+c) Câu truy vấn SELECT hoTen FROM VAN_DONG_VIEN WHERE namSinh = 2009 đưa ra tên vận động viên sinh năm 2009. (Đ)
+d) Để biết tên trường của một vận động viên, chỉ cần dùng bảng VAN_DONG_VIEN. (S)
+Lời giải:
+**a) Sai.** Một đội có nhiều vận động viên nên maDoi được lặp lại.
+**b) Sai.** Đội phải có trước để khoá ngoài maDoi tham chiếu được.
+**c) Đúng.** Điều kiện WHERE lọc theo năm sinh.
+**d) Sai.** Tên trường nằm ở bảng DOI nên phải liên kết hai bảng.
+
+Câu 4. Phòng khám muốn đăng video hướng dẫn chăm sóc sức khoẻ và nhận câu hỏi của người dân qua website được tạo bằng phần mềm. Có một số nhận định như sau:
+a) Dùng biểu mẫu giúp thu thập câu hỏi theo cấu trúc thống nhất. (Đ)
+b) Tệp video phải chuyển thành văn bản mới đưa lên trang được. (S)
+c) Cần thông báo mục đích thu thập thông tin cá nhân trong biểu mẫu. (Đ)
+d) Sau khi xuất bản lần đầu, địa chỉ website thay đổi mỗi lần xuất bản lại. (S)
+Lời giải:
+**a) Đúng.** Các câu trả lời được lưu và tổng hợp dễ dàng.
+**b) Sai.** Có thể chèn trực tiếp video.
+**c) Đúng.** Đây là yêu cầu bảo vệ dữ liệu cá nhân.
+**d) Sai.** Địa chỉ website được giữ nguyên khi xuất bản lại.
+

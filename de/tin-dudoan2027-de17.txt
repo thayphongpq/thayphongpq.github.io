@@ -1,0 +1,241 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 17 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Modem có chức năng nào sau đây?
+*A. Chuyển đổi tín hiệu giữa đường truyền của nhà cung cấp và tín hiệu số.
+B. Tìm kiếm các trang web theo từ khoá mà người dùng đã nhập vào.
+C. Quản lí tài khoản mạng xã hội.
+D. In tài liệu cho các máy tính trong LAN.
+Lời giải: Modem điều chế và giải điều chế tín hiệu, giúp truyền dữ liệu số trên đường truyền của nhà cung cấp dịch vụ.
+
+Câu 2. Công việc nào sau đây là của người quản trị cơ sở dữ liệu?
+*A. Sao lưu dữ liệu và phân quyền truy cập cho người dùng.
+B. Tư vấn mẫu máy tính xách tay phù hợp cho sinh viên.
+C. Thay dây mạng bị đứt trong toà nhà.
+D. Viết nội dung cho mạng xã hội.
+Lời giải: Người quản trị cơ sở dữ liệu bảo đảm dữ liệu an toàn, sẵn sàng và chỉ người có quyền mới truy cập được.
+
+Câu 3. Thuộc tính CSS nào sau đây dùng để chọn phông chữ?
+A. font-weight
+*B. font-family
+C. font-style
+D. text-font
+Lời giải: font-family khai báo tên phông chữ, ví dụ font-family: Arial, sans-serif;.
+
+Câu 4. Khai báo CSS nào sau đây đặt màu NỀN của trang web là màu xanh lá cây?
+A. head {background-color: green;}
+*B. body {background-color: green;}
+C. body {border: green;}
+D. body {font: green;}
+Lời giải: background-color đặt màu nền; bộ chọn body áp dụng cho toàn bộ phần hiển thị của trang.
+
+Câu 5. Vì sao kết quả chẩn đoán của hệ thống AI trong y tế vẫn cần bác sĩ kiểm tra?
+A. Vì pháp luật cấm sử dụng máy tính trong các cơ sở khám chữa bệnh.
+B. Vì AI chỉ hoạt động vào ban ngày.
+C. Vì máy tính không lưu được hồ sơ bệnh án.
+*D. Vì AI có thể nhầm lẫn và không chịu trách nhiệm thay con người.
+Lời giải: AI là công cụ hỗ trợ; bác sĩ xem xét toàn diện và chịu trách nhiệm về kết luận.
+
+Câu 6. Điểm khác nhau cơ bản giữa Hub và Switch là gì?
+*A. Hub gửi dữ liệu đến mọi cổng, Switch chỉ gửi đến cổng của thiết bị nhận.
+B. Hub kết nối LAN với Internet, Switch thì không dùng trong LAN.
+C. Hub dùng sóng vô tuyến, Switch dùng cáp quang.
+D. Hub nhanh hơn Switch trong mọi trường hợp.
+Lời giải: Switch "biết" thiết bị nào nối với cổng nào nên truyền dữ liệu hiệu quả hơn Hub.
+
+Câu 7. Việc nào sau đây giúp giảm thiệt hại khi máy tính bị mã độc mã hoá dữ liệu?
+A. Tăng độ sáng màn hình.
+*B. Sao lưu dữ liệu quan trọng định kì ra nơi khác.
+C. Chép dữ liệu quan trọng sang thư mục khác trên cùng ổ đĩa.
+D. Lưu mọi tệp trên màn hình nền.
+Lời giải: Có bản sao lưu thì có thể khôi phục dữ liệu mà không phụ thuộc vào kẻ tấn công.
+
+Câu 8. Bạn Lan muốn dùng một đoạn nhạc do người khác sáng tác để đăng trên trang web của câu lạc bộ. Việc làm nào sau đây tôn trọng bản quyền?
+*A. Xin phép tác giả và ghi rõ nguồn khi đăng.
+B. Chỉnh sửa một chút rồi đăng như tác phẩm của mình.
+C. Ghi tên câu lạc bộ là tác giả.
+D. Xoá tên tác giả rồi đăng.
+Lời giải: Tác giả có quyền đối với tác phẩm của mình. Người sử dụng cần xin phép và ghi rõ nguồn.
+
+Câu 9. Lợi ích nào sau đây là của việc lưu trữ tệp trên dịch vụ đám mây?
+A. Không cần tài khoản để quản lí tệp.
+B. Tệp không bao giờ có thể bị lộ.
+*C. Truy cập được tệp từ nhiều thiết bị có kết nối Internet.
+D. Dung lượng lưu trữ luôn là vô hạn và miễn phí.
+Lời giải: Tệp lưu trên máy chủ của nhà cung cấp nên truy cập được từ nhiều nơi, nhưng cần Internet và bảo mật tài khoản.
+
+Câu 10. Đoạn mã sau hiển thị kết quả nào trên trình duyệt?
+```
+<p>x<sup>2</sup> + y<sub>1</sub></p>
+```
+A. x2 + y1
+B. x² + y¹
+*C. x² + y₁
+D. x₂ + y¹
+Lời giải: sup tạo chỉ số trên, sub tạo chỉ số dưới.
+
+Câu 11. Trong nông nghiệp, ứng dụng nào sau đây sử dụng Trí tuệ nhân tạo?
+A. Máy bơm nước bật khi người dùng nhấn công tắc.
+*B. Hệ thống phân tích ảnh lá cây để phát hiện sâu bệnh.
+C. Kho lạnh giữ nhiệt độ cố định.
+D. Đèn chiếu sáng nhà kính bật lúc 18 giờ hằng ngày.
+Lời giải: Hệ thống cần nhận dạng hình ảnh và học từ dữ liệu lá cây khoẻ, lá cây bị bệnh.
+
+Câu 12. Một công ty bị tin tặc tấn công làm lộ dữ liệu khách hàng. Vị trí nào sau đây có vai trò chính trong việc điều tra và khắc phục?
+A. Biên tập viên video.
+B. Nhân viên tổ chức sự kiện, truyền thông.
+C. Nhân viên bán hàng.
+*D. Chuyên viên bảo mật hệ thống thông tin.
+Lời giải: Phân tích sự cố, vá lỗ hổng và ngăn tấn công là nhiệm vụ của chuyên viên bảo mật.
+
+Câu 13. Dữ liệu của một khách hàng được lưu ở ba nơi. Khi đổi địa chỉ, nhân viên chỉ sửa ở một nơi. Vấn đề nào sau đây xảy ra?
+*A. Dữ liệu không nhất quán.
+B. Dữ liệu trở nên an toàn hơn.
+C. Dữ liệu được sao lưu tự động.
+D. Dữ liệu được nén nhỏ lại.
+Lời giải: Cùng một thông tin được lưu ở nhiều nơi mà không cập nhật đồng thời sẽ dẫn đến mâu thuẫn.
+
+Câu 14. Một ảnh gốc rộng 800 pixel, cao 600 pixel được chèn bằng <img src="bien.jpg" width="400">. Ảnh hiển thị cao bao nhiêu pixel?
+A. 400
+B. 600
+*C. 300
+D. 800
+Lời giải: Khi chỉ đặt width, trình duyệt giữ nguyên tỉ lệ: 400 × 600 : 800 = 300 pixel.
+
+Câu 15. Bộ chọn nào sau đây áp dụng cho TẤT CẢ các phần tử trong trang web?
+A. body
+B. .
+*C. *
+D. #
+Lời giải: Dấu * là bộ chọn phổ quát, chọn mọi phần tử.
+
+Câu 16. Một trường học dùng camera AI để điểm danh học sinh. Vấn đề nào sau đây cần được quan tâm nhất về mặt đạo đức và pháp luật?
+A. Thương hiệu của máy tính trong phòng tin học.
+B. Số trang của sổ điểm danh bằng giấy.
+C. Kiểu chữ dùng trong báo cáo điểm danh.
+*D. Bảo vệ dữ liệu khuôn mặt của học sinh.
+Lời giải: Ảnh khuôn mặt là dữ liệu cá nhân, cần được thu thập, lưu trữ và sử dụng đúng quy định.
+
+Câu 17. Em mua hàng trực tuyến nhưng nhận được hàng không đúng mô tả. Cách ứng xử nào sau đây phù hợp nhất?
+A. Đe doạ người bán qua tin nhắn.
+*B. Liên hệ người bán, gửi ảnh và trao đổi lịch sự để đổi hoặc trả hàng.
+C. Đăng số điện thoại người bán và kêu gọi mọi người quấy rối.
+D. Viết lời lẽ xúc phạm người bán ở nhiều nơi.
+Lời giải: Trao đổi lịch sự, có bằng chứng là cách giải quyết vừa hiệu quả vừa có văn hoá.
+
+Câu 18. Việc nào sau đây KHÔNG phải là trách nhiệm chính của người sửa chữa và bảo trì máy tính?
+A. Tư vấn cách sử dụng máy tính bền hơn.
+B. Cài đặt lại hệ điều hành.
+*C. Xây dựng chiến lược kinh doanh cho khách hàng.
+D. Thay ổ cứng bị hỏng.
+Lời giải: Công việc chính là bảo trì, sửa chữa phần cứng, phần mềm và tư vấn kĩ thuật cho khách hàng.
+
+Câu 19. Chương trình AlphaGo đánh bại kì thủ cờ vây hàng đầu. Phát biểu nào sau đây đúng về AlphaGo?
+A. Là một phần mềm soạn thảo văn bản.
+B. Là AI tổng quát, làm được mọi việc như con người.
+C. Không cần dữ liệu và quá trình học.
+*D. Là một hệ thống AI hẹp, giỏi ở nhiệm vụ chơi cờ vây.
+Lời giải: AlphaGo được thiết kế cho một nhiệm vụ cụ thể nên thuộc loại AI hẹp.
+
+Câu 20. Nguy cơ nào sau đây liên quan trực tiếp đến việc các hệ thống AI thu thập nhiều dữ liệu của người dùng?
+A. Tệp HTML không mở được bằng trình duyệt.
+*B. Quyền riêng tư của người dùng bị xâm phạm.
+C. Tốc độ quay của quạt tản nhiệt bị giảm.
+D. Màn hình máy tính bị giảm độ phân giải.
+Lời giải: Dữ liệu cá nhân được thu thập nhiều có thể bị lộ hoặc bị sử dụng sai mục đích.
+
+Câu 21. Phần tử nào sau đây cho phép nhúng một trang web khác (ví dụ bản đồ) vào trang đang xem?
+A. <head>
+B. <form>
+C. <table>
+*D. <iframe>
+Lời giải: iframe tạo khung hiển thị nội dung của một trang web khác.
+
+Câu 22. Trong các thao tác sau, thao tác nào cần thực hiện ĐẦU TIÊN khi chia sẻ một thư mục trong mạng LAN trên Windows?
+*A. Mở ứng dụng quản lí tệp và tìm thư mục cần chia sẻ.
+B. Chọn tên người dùng được chia sẻ.
+C. Kiểm tra việc truy cập thư mục từ máy khác.
+D. Thiết lập quyền đọc cho người dùng.
+Lời giải: Phải chọn được thư mục rồi mới chọn người dùng, thiết lập quyền và hoàn tất chia sẻ.
+
+Câu 23. Thư viện muốn biết mỗi cuốn sách đã được mượn bao nhiêu lần. Dữ liệu nào sau đây cần được lưu lại?
+A. Số ghế ngồi trong thư viện.
+B. Màu bìa của từng cuốn sách.
+*C. Thông tin của từng lần mượn sách.
+D. Tên người thiết kế phần mềm.
+Lời giải: Muốn thống kê số lần mượn thì phải lưu dữ liệu về từng lần mượn (sách nào, ai mượn, khi nào).
+
+Câu 24. Để đoạn mã sau tạo ô nhập một dòng, cần điền giá trị nào vào dấu ba chấm?
+```
+Họ tên: <input type="..." name="hoten">
+```
+A. submit
+B. radio
+C. checkbox
+*D. text
+Lời giải: Kiểu text tạo ô nhập văn bản một dòng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Bình tạo trang nghe nhạc và xem video cho lớp bằng đoạn mã sau:
+```
+<head><title>Góc giải trí 12A1</title></head>
+<body>
+  <h2>Video của lớp</h2>
+  <video src="lop.mp4" width="640" controls></video>
+  <h2>Bài hát tập thể</h2>
+  <audio src="baihat.mp3" controls></audio>
+  <hr>
+  <p>Cảm ơn đã ghé thăm<br>Hẹn gặp lại</p>
+</body>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Phần tử hr tạo tiêu đề có cỡ chữ nhỏ nhất. (S)
+b) Video tự động phát ngay khi trang được mở nhờ thuộc tính controls. (S)
+c) Người xem có thể tạm dừng bài hát bằng thanh điều khiển. (Đ)
+d) Video có chiều cao 640 pixel. (S)
+Lời giải:
+**a) Sai.** hr tạo đường kẻ ngang.
+**b) Sai.** controls chỉ hiển thị thanh điều khiển; tự phát cần thuộc tính autoplay.
+**c) Đúng.** Phần tử audio có thuộc tính controls.
+**d) Sai.** width quy định chiều rộng.
+
+Câu 2. Phòng thực hành của trường có 40 máy tính nối dây vào cùng một mạng LAN bằng Switch. Mạng được kết nối Internet qua Router của nhà cung cấp dịch vụ. Có một số nhận định như sau:
+a) Để dùng chung một máy in, có thể kết nối máy in vào mạng và chia sẻ. (Đ)
+b) Nếu một máy tính bị tắt thì tất cả các máy còn lại mất kết nối. (S)
+c) Muốn điện thoại của giáo viên truy cập mạng này, có thể lắp thêm Access Point. (Đ)
+d) Switch là thiết bị kết nối mạng LAN của trường với Internet. (S)
+Lời giải:
+**a) Đúng.** Chia sẻ tài nguyên là lợi ích của mạng LAN.
+**b) Sai.** Các máy nối riêng vào Switch, một máy tắt không ảnh hưởng đến máy khác.
+**c) Đúng.** Access Point cung cấp kết nối Wi-Fi cho thiết bị không dây.
+**d) Sai.** Router kết nối LAN với Internet; Switch kết nối các thiết bị trong LAN.
+
+Câu 3. Hợp tác xã thuỷ sản quản lí việc bán hàng bằng ba bảng:
+- KHACH_HANG(maKH, tenKH, diaChi)
+- HANG(maHang, tenHang, donGia)
+- DON_HANG(maDon, maKH, maHang, soLuong, ngayBan)
+Mỗi khách hàng, mặt hàng, đơn hàng có một mã riêng; mỗi đơn hàng chỉ gồm một mặt hàng. Có một số nhận định như sau:
+a) Tìm các đơn hàng trong tháng 11 là thao tác khai thác dữ liệu. (Đ)
+b) Có thể đặt maDon ở chế độ tự động tăng để tránh nhập trùng. (Đ)
+c) Trường maKH trong bảng DON_HANG không được phép trùng nhau. (S)
+d) Để đưa ra tên khách đã mua hàng, chỉ cần truy vấn bảng DON_HANG. (S)
+Lời giải:
+**a) Đúng.** Tìm kiếm là khai thác dữ liệu.
+**b) Đúng.** Kiểu tự động tăng tạo giá trị không trùng nhau.
+**c) Sai.** Một khách có thể có nhiều đơn hàng.
+**d) Sai.** Bảng DON_HANG chỉ có maKH, tên khách ở bảng KHACH_HANG.
+
+Câu 4. Giáo viên tạo website học tập môn Tin học gồm bài giảng, tài liệu tải về và bài kiểm tra trực tuyến. Có một số nhận định như sau:
+a) Học sinh cần được cấp quyền xem tệp trên Drive thì mới mở được tài liệu nhúng. (Đ)
+b) Bài kiểm tra tạo bằng Google Forms không nhúng được vào website. (S)
+c) Không thể tạo liên kết từ trang này đến một website khác. (S)
+d) Chia nội dung thành các trang theo chủ đề giúp học sinh dễ tìm. (Đ)
+Lời giải:
+**a) Đúng.** Quyền của tệp được thiết lập riêng trên Drive.
+**b) Sai.** Google Forms nhúng được vào Google Sites.
+**c) Sai.** Có thể chèn siêu liên kết đến mọi địa chỉ web.
+**d) Đúng.** Cấu trúc rõ ràng giúp điều hướng thuận tiện.
+

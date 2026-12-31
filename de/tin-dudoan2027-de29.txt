@@ -1,0 +1,269 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 29 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Việc nào sau đây giúp bảo vệ tài khoản mạng xã hội tốt nhất?
+A. Cho bạn thân biết mật khẩu để dự phòng.
+*B. Dùng mật khẩu mạnh và bật xác thực hai yếu tố.
+C. Dùng chung một mật khẩu cho mọi tài khoản.
+D. Lưu mật khẩu trong bài đăng công khai.
+Lời giải: Xác thực hai yếu tố giúp tài khoản an toàn hơn ngay cả khi mật khẩu bị lộ.
+
+Câu 2. Một trường học dùng camera AI để điểm danh học sinh. Vấn đề nào sau đây cần được quan tâm nhất về mặt đạo đức và pháp luật?
+*A. Bảo vệ dữ liệu khuôn mặt của học sinh.
+B. Số trang của sổ điểm danh bằng giấy.
+C. Màu sơn của tường nơi lắp camera.
+D. Thương hiệu của máy tính trong phòng tin học.
+Lời giải: Ảnh khuôn mặt là dữ liệu cá nhân, cần được thu thập, lưu trữ và sử dụng đúng quy định.
+
+Câu 3. Kiến thức nào sau đây cần thiết nhất đối với người làm nghề quản trị mạng?
+A. Luật thi đấu thể thao điện tử.
+*B. Các thiết bị mạng, giao thức mạng và bảo mật mạng.
+C. Lịch sử hội hoạ thế giới.
+D. Cách xây dựng nội dung và quản lí kênh bán hàng.
+Lời giải: Công việc quản trị mạng đòi hỏi hiểu biết về thiết bị, giao thức và an toàn mạng.
+
+Câu 4. Khai báo CSS nào sau đây bỏ đường gạch chân của các liên kết?
+A. a {font-style: none;}
+B. a {underline: none;}
+C. a {text-align: none;}
+*D. a {text-decoration: none;}
+Lời giải: text-decoration quy định đường gạch của văn bản; giá trị none bỏ đường gạch chân.
+
+Câu 5. Nhân viên quản trị mạng phát hiện một máy tính trong cơ quan gửi lượng dữ liệu lớn bất thường ra ngoài. Việc nào sau đây nên làm trước?
+A. Xoá dữ liệu của tất cả các máy.
+B. Đổi tên máy tính đó rồi tiếp tục cho sử dụng.
+C. Bỏ qua vì máy vẫn hoạt động.
+*D. Ngắt kết nối mạng của máy đó và kiểm tra.
+Lời giải: Cô lập máy nghi bị nhiễm mã độc giúp ngăn dữ liệu bị lấy đi và tránh lây lan.
+
+Câu 6. Để chữ "Tin học" hiển thị vừa in đậm vừa in nghiêng, đoạn mã nào sau đây viết đúng quy tắc lồng nhau?
+A. <bi>Tin học</bi>
+B. <b>Tin học<i></b></i>
+*C. <b><i>Tin học</i></b>
+D. <b><i>Tin học</b></i>
+Lời giải: Thẻ mở sau phải được đóng trước: thẻ i nằm hoàn toàn trong thẻ b
+
+Câu 7. Trường hợp nào sau đây không phải là ứng dụng của Trí tuệ nhân tạo?
+A. Xe tự lái nhận biết người đi bộ và giảm tốc độ.
+*B. Máy bán hàng trả nước khi nhận đủ tiền và người mua bấm nút.
+C. Trợ lí ảo hiểu câu nói và trả lời người dùng.
+D. Điện thoại tự nhận ra khuôn mặt của bạn bè trong các bức ảnh đã chụp.
+Lời giải: Máy bán hàng chỉ thực hiện theo quy tắc cố định, không có khả năng học, suy luận hay nhận thức.
+
+Câu 8. Tường lửa (firewall) có tác dụng nào sau đây?
+A. Tự động khôi phục những tệp đã bị người dùng xoá.
+B. Tự động sửa lỗi chính tả trong văn bản.
+C. Tăng dung lượng bộ nhớ RAM.
+*D. Kiểm soát và ngăn chặn các truy cập trái phép qua mạng.
+Lời giải: Tường lửa giám sát dữ liệu ra vào mạng theo các quy tắc đã thiết lập.
+
+Câu 9. Màu #FF0000 trong CSS là màu nào sau đây?
+A. Trắng.
+B. Xanh lá cây.
+*C. Đỏ.
+D. Xanh dương.
+Lời giải: Mã màu gồm ba cặp chữ số hệ 16 cho đỏ, lục, lam. #FF0000 có thành phần đỏ lớn nhất, lục và lam bằng 0.
+
+Câu 10. Việc nào sau đây thể hiện thiết bị số có ưu điểm về khả năng lưu trữ?
+*A. Lưu hàng nghìn cuốn sách điện tử trong một thẻ nhớ nhỏ.
+B. Tính lương cho toàn bộ nhân viên chỉ trong vài giây.
+C. Sao chép và gửi tài liệu cho nhiều người cùng một lúc.
+D. Gửi thư đến người ở xa trong vài giây.
+Lời giải: Lưu lượng dữ liệu lớn trong thiết bị nhỏ gọn là ưu điểm về lưu trữ.
+
+Câu 11. Phẩm chất nào sau đây đặc biệt quan trọng với người quản trị cơ sở dữ liệu?
+*A. Cẩn thận, trung thực và có trách nhiệm bảo mật dữ liệu.
+B. Không cần học thêm kiến thức mới.
+C. Thích chia sẻ dữ liệu của cơ quan cho bạn bè.
+D. Ngại trao đổi với người dùng.
+Lời giải: Dữ liệu là tài sản quan trọng, người quản trị cần cẩn thận, trung thực và giữ bí mật.
+
+Câu 12. Đoạn mã sau hiển thị kết quả nào trên trình duyệt?
+```
+<p>x<sup>2</sup> + y<sub>1</sub></p>
+```
+A. x₂ + y¹
+B. x2 + y1
+C. x² + y¹
+*D. x² + y₁
+Lời giải: sup tạo chỉ số trên, sub tạo chỉ số dưới.
+
+Câu 13. Câu lệnh SQL nào sau đây dùng để xoá các bản ghi khỏi bảng?
+A. ORDER BY
+B. INSERT INTO
+C. SELECT
+*D. DELETE FROM
+Lời giải: INSERT INTO thêm bản ghi, DELETE FROM xoá bản ghi, UPDATE sửa dữ liệu, SELECT truy xuất dữ liệu.
+
+Câu 14. Khi điện thoại kết nối với tai nghe không dây trong khoảng cách vài mét, kiểu kết nối nào sau đây thường được sử dụng?
+A. Cáp quang.
+B. Mạng WAN.
+*C. Bluetooth.
+D. Vệ tinh.
+Lời giải: Bluetooth là kết nối không dây tầm ngắn, thường dùng cho tai nghe, chuột, bàn phím, loa.
+
+Câu 15. Một ứng dụng đèn pin yêu cầu quyền truy cập danh bạ và tin nhắn. Em nên làm gì?
+*A. Từ chối cấp quyền và cân nhắc gỡ ứng dụng.
+B. Giới thiệu ứng dụng cho tất cả bạn bè.
+C. Tắt mật khẩu màn hình điện thoại.
+D. Gửi danh bạ cho nhà phát triển qua thư.
+Lời giải: Quyền truy cập không liên quan đến chức năng là dấu hiệu ứng dụng thu thập dữ liệu trái phép.
+
+Câu 16. Trong lớp học trực tuyến, hành động nào sau đây thể hiện ứng xử có văn hoá?
+A. Chia sẻ đường liên kết lớp học cho người lạ vào phá.
+B. Viết những câu không liên quan vào khung trò chuyện.
+*C. Tắt micro khi người khác phát biểu và giơ tay khi muốn nói.
+D. Dùng tên giả để trêu chọc bạn bè.
+Lời giải: Giữ trật tự, tôn trọng người nói là biểu hiện của ứng xử có văn hoá trong lớp học trực tuyến.
+
+Câu 17. Trong giao thông, đèn tín hiệu thông minh ứng dụng AI khác đèn tín hiệu thông thường ở điểm nào?
+A. Dùng bóng đèn LED để tiết kiệm điện và sáng rõ hơn.
+*B. Điều chỉnh thời gian đèn theo lưu lượng xe thực tế.
+C. Đổi màu theo khoảng thời gian cố định.
+D. Sử dụng điện để phát sáng.
+Lời giải: Hệ thống AI phân tích dữ liệu từ camera, cảm biến để thay đổi thời gian đèn cho phù hợp.
+
+Câu 18. Bảng HOC_SINH có các trường: maHS (mã học sinh, mỗi học sinh có một mã riêng), hoTen, ngaySinh, lop. Vì sao nên chọn maHS mà không chọn hoTen làm khoá chính của bảng?
+A. Vì khoá chính bắt buộc phải là trường đầu tiên của bảng.
+B. Vì khoá chính chỉ được phép chứa dữ liệu kiểu số.
+C. Vì họ tên không được lưu trong cơ sở dữ liệu.
+*D. Vì hai học sinh khác nhau có thể trùng họ tên nhưng không trùng mã.
+Lời giải: Khoá chính phải xác định duy nhất mỗi bản ghi. Họ tên có thể trùng nhau nên không bảo đảm điều này.
+
+Câu 19. Phần tử nào sau đây tạo ô tiêu đề của bảng (chữ mặc định in đậm, căn giữa)?
+*A. <th>
+B. <caption>
+C. <title>
+D. <td>
+Lời giải: th tạo ô tiêu đề, td tạo ô dữ liệu, tr tạo hàng, caption tạo chú thích của bảng.
+
+Câu 20. Chương trình AlphaGo đánh bại kì thủ cờ vây hàng đầu. Phát biểu nào sau đây đúng về AlphaGo?
+*A. Là một hệ thống AI hẹp, giỏi ở nhiệm vụ chơi cờ vây.
+B. Là một phần mềm soạn thảo văn bản.
+C. Có cảm xúc vui buồn khi thắng, thua.
+D. Là AI tổng quát, làm được mọi việc như con người.
+Lời giải: AlphaGo được thiết kế cho một nhiệm vụ cụ thể nên thuộc loại AI hẹp.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+x = 4
+y = 9
+t = x
+x = y
+y = t
+print(x, y)
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+A. 9 9
+*B. 9 4
+C. 4 9
+D. 4 4
+Lời giải: Biến t giữ giá trị ban đầu của x, nhờ đó hai biến đổi giá trị cho nhau: x = 9, y = 4.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = "AN THOI"
+d = 0
+for c in s:
+    if c == "A" or c == "O":
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+B. 4
+*C. 2
+D. 3
+Lời giải: Chương trình đếm số kí tự "A" hoặc "O" trong xâu "AN THOI". Có 2 kí tự như vậy.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+def F(x, y):
+    if x > y:
+        return x - y
+    return x * y
+print(F(5, 2) + F(2, 5))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+*B. 13
+C. 10
+D. 20
+Lời giải: F(5, 2) = 3; F(2, 5) = 10. Tổng là 13.
+
+Câu 24. Đoạn mã sau hiển thị dòng "Tháng mười hai" với màu nào?
+```
+<style>
+  div {color: blue;}
+  .thang {color: green;}
+</style>
+<div>
+  <p class="thang">Tháng mười hai</p>
+</div>
+```
+A. Đen.
+B. Xanh dương.
+*C. Xanh lá cây.
+D. Đỏ.
+Lời giải: Phần tử p được chọn trực tiếp bởi .thang nên dùng màu green, không dùng màu kế thừa từ div.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhóm học tập tạo trang điểm số bằng đoạn mã sau:
+```
+<table>
+  <caption>Bảng kết quả</caption>
+  <tr><th>Đội</th><th>Thắng</th><th>Thua</th></tr>
+  <tr class="nhat"><td>12A1</td><td>5</td><td>0</td></tr>
+  <tr><td>12A2</td><td>3</td><td>2</td></tr>
+</table>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Khi chưa có khai báo CSS nào, các ô của bảng đều có đường viền màu đen. (S)
+b) Khai báo CSS #nhat {color: red;} đổi màu chữ của hàng 12A1 thành đỏ. (S)
+c) Bảng có hai hàng và ba cột. (S)
+d) Khai báo CSS .nhat {background-color: yellow;} tô nền vàng cho hàng của lớp 12A1. (Đ)
+Lời giải:
+**a) Sai.** Theo mặc định bảng không có đường viền.
+**b) Sai.** Hàng này dùng class, không có id="nhat".
+**c) Sai.** Có ba phần tử tr nên bảng có ba hàng.
+**d) Đúng.** Hàng này có class="nhat".
+
+Câu 2. Phòng thực hành của trường có 36 máy tính nối dây vào cùng một mạng LAN bằng Switch. Mạng được kết nối Internet qua Router của nhà cung cấp dịch vụ. Có một số nhận định như sau:
+a) Switch là thiết bị kết nối mạng LAN của trường với Internet. (S)
+b) Các máy tính trong phòng có thể chia sẻ tệp cho nhau khi mất kết nối Internet. (Đ)
+c) Nếu một máy tính bị tắt thì tất cả các máy còn lại mất kết nối. (S)
+d) Mỗi máy tính trong phòng phải có một tên miền riêng mới truy cập được web. (S)
+Lời giải:
+**a) Sai.** Router kết nối LAN với Internet; Switch kết nối các thiết bị trong LAN.
+**b) Đúng.** Chia sẻ trong LAN không cần Internet.
+**c) Sai.** Các máy nối riêng vào Switch, một máy tắt không ảnh hưởng đến máy khác.
+**d) Sai.** Thiết bị cần địa chỉ IP, không cần tên miền.
+
+Câu 3. Một ứng dụng nghe nhạc có cơ sở dữ liệu gồm hai bảng:
+- CA_SI(maCS, tenCS, quocGia)
+- BAI_HAT(maBH, tenBH, namPH, luotNghe, maCS)
+Mỗi ca sĩ, mỗi bài hát có một mã riêng; mỗi bài hát do một ca sĩ thể hiện. Có một số nhận xét như sau:
+a) Trường luotNghe nên có kiểu văn bản để dễ so sánh lớn, nhỏ. (S)
+b) Để đưa ra tên bài hát kèm tên ca sĩ, cần liên kết hai bảng qua trường maBH. (S)
+c) Mỗi lần có người nghe, việc tăng luotNghe là thao tác cập nhật dữ liệu. (Đ)
+d) Có thể có nhiều bài hát trùng tên trong bảng BAI_HAT. (Đ)
+Lời giải:
+**a) Sai.** Cần kiểu số để so sánh và tính toán đúng.
+**b) Sai.** Hai bảng liên kết qua trường maCS.
+**c) Đúng.** Đây là thao tác sửa dữ liệu.
+**d) Đúng.** tenBH không phải khoá chính nên được trùng.
+
+Câu 4. Nhóm học sinh cần chuẩn bị ảnh cho trang chủ website: một ảnh nền lớn ở đầu trang và nhiều ảnh nhỏ của hoạt động. Có một số ý kiến như sau:
+a) Ảnh ở đầu trang nên có nội dung phù hợp với chủ đề của website. (Đ)
+b) Có thể phóng to một ảnh rất nhỏ thành ảnh nền lớn mà vẫn sắc nét như ban đầu. (S)
+c) Chữ đặt trên ảnh nền cần có màu tương phản để dễ đọc. (Đ)
+d) Tăng dung lượng ảnh giúp trang tải nhanh hơn khi mạng yếu. (S)
+Lời giải:
+**a) Đúng.** Ảnh đầu trang tạo ấn tượng và giới thiệu chủ đề.
+**b) Sai.** Phóng to ảnh có độ phân giải thấp làm ảnh bị mờ, vỡ.
+**c) Đúng.** Độ tương phản giúp người xem đọc rõ.
+**d) Sai.** Dung lượng lớn làm trang tải chậm.
+

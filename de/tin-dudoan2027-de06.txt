@@ -1,0 +1,248 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 06 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Biểu mẫu đặt vé cần ô chọn ngày. Phần tử nào sau đây phù hợp nhất?
+A. <input type="reset">
+B. <input type="radio">
+*C. <input type="date">
+D. <input type="submit">
+Lời giải: Kiểu date cho phép người dùng chọn ngày, tháng, năm.
+
+Câu 2. Người dùng gửi thư điện tử có đính kèm tệp cho bạn. Giao thức nào sau đây được máy của bạn dùng để NHẬN thư từ máy chủ thư?
+A. DNS.
+B. SMTP.
+C. FTP.
+*D. IMAP.
+Lời giải: IMAP và POP3 là giao thức nhận thư; SMTP là giao thức gửi thư.
+
+Câu 3. Khai báo nào sau đây viết đúng cú pháp CSS?
+A. h1 (color: red; font-size: 30px;)
+*B. h1 {color: red; font-size: 30px;}
+C. {h1: color: red; font-size: 30px}
+D. h1 {color = red; font-size = 30px;}
+Lời giải: Cú pháp: bộ chọn {thuộc tính: giá trị; ...}.
+
+Câu 4. Phần tử nào sau đây tạo vùng nhập văn bản gồm 5 dòng, 40 cột?
+*A. <textarea rows="5" cols="40"></textarea>
+B. <input type="text" rows="5" cols="40">
+C. <textarea rows="40" cols="5"></textarea>
+D. <textarea width="40" height="5"></textarea>
+Lời giải: Trong textarea, rows là số dòng, cols là số cột (số kí tự trên một dòng).
+
+Câu 5. Việc nào sau đây giúp giảm thiệt hại khi máy tính bị mã độc mã hoá dữ liệu?
+A. Nén tất cả các tệp quan trọng lại thành một tệp duy nhất.
+*B. Sao lưu dữ liệu quan trọng định kì ra nơi khác.
+C. Đổi tên tất cả các thư mục.
+D. Tắt chương trình phòng chống virus.
+Lời giải: Có bản sao lưu thì có thể khôi phục dữ liệu mà không phụ thuộc vào kẻ tấn công.
+
+Câu 6. Bạn Lan muốn dùng một bức ảnh do người khác sáng tác để đăng trên trang web của câu lạc bộ. Việc làm nào sau đây tôn trọng bản quyền?
+A. Đăng rồi chờ đến khi tác giả phản đối mới gỡ.
+B. Ghi tên câu lạc bộ là tác giả.
+C. Xoá tên tác giả rồi đăng.
+*D. Xin phép tác giả và ghi rõ nguồn khi đăng.
+Lời giải: Tác giả có quyền đối với tác phẩm của mình. Người sử dụng cần xin phép và ghi rõ nguồn.
+
+Câu 7. Nhược điểm nào sau đây là của giao tiếp qua tin nhắn văn bản so với gặp trực tiếp?
+A. Không thể gửi tin nhắn vào buổi tối hoặc trong ngày nghỉ lễ.
+*B. Khó nhận biết đầy đủ cảm xúc, thái độ của người đối thoại.
+C. Không trao đổi được với người ở xa.
+D. Người nhận phải trả lời ngay lập tức khi nhận được tin nhắn.
+Lời giải: Tin nhắn thiếu nét mặt, giọng nói, cử chỉ nên dễ gây hiểu lầm.
+
+Câu 8. Khi người dùng nhập một tên miền vào trình duyệt, hệ thống tên miền (DNS) thực hiện việc nào sau đây?
+*A. Chuyển đổi tên miền thành địa chỉ IP tương ứng.
+B. Chia dữ liệu thành các gói tin và đánh số thứ tự.
+C. Tăng tốc độ của đường truyền Internet.
+D. Mã hoá toàn bộ nội dung của trang web.
+Lời giải: DNS giúp tìm địa chỉ IP ứng với tên miền. Việc chia và đánh số gói tin là nhiệm vụ của giao thức TCP.
+
+Câu 9. Phương án nào sau đây nêu đúng một hạn chế của các hệ thống AI hiện nay?
+A. Không thể chạy trên máy tính có kết nối mạng.
+B. Chỉ hoạt động khi có chuyên gia ngồi trực tiếp bên cạnh máy tính.
+*C. Khó giải thích rõ vì sao hệ thống đưa ra một kết quả cụ thể.
+D. Không thể xử lí những tập dữ liệu có nhiều hơn một nghìn mục.
+Lời giải: Nhiều mô hình AI hoạt động như "hộp đen", việc giải thích kết quả còn khó khăn.
+
+Câu 10. Đặc điểm nào sau đây phân biệt AI tạo sinh với công cụ tìm kiếm thông thường?
+A. Chỉ lưu trữ tệp tin của người dùng.
+B. Chỉ sao chép nguyên văn nội dung có sẵn trên một trang web duy nhất.
+C. Chỉ hiển thị danh sách các trang web có chứa từ khoá.
+*D. Tạo ra nội dung mới dựa trên những gì đã học từ dữ liệu.
+Lời giải: Công cụ tìm kiếm trả về thông tin đã có; AI tạo sinh tạo ra văn bản, hình ảnh, mã nguồn,... mới.
+
+Câu 11. Một ứng dụng nghe nhạc ghi nhận những nội dung người dùng đã chọn, nhờ đó các gợi ý ngày càng hợp sở thích hơn. Điều này thể hiện rõ nhất khả năng nào sau đây của Trí tuệ nhân tạo?
+*A. Khả năng học.
+B. Khả năng di chuyển.
+C. Khả năng nhìn bằng camera.
+D. Khả năng tự sửa phần cứng.
+Lời giải: Hệ thống rút ra sở thích từ dữ liệu sử dụng và điều chỉnh kết quả gợi ý, đó là khả năng học.
+
+Câu 12. Cho khai báo CSS: .xanh {color: green;} #vien {border: 1px solid red;}. Phần tử nào sau đây hiển thị chữ xanh lá cây VÀ có viền đỏ?
+A. <p id="xanh vien">Chào</p>
+B. <p id="xanh" class="vien">Chào</p>
+*C. <p class="xanh" id="vien">Chào</p>
+D. <p class="xanh vien">Chào</p>
+Lời giải: Dấu chấm ứng với class, dấu # ứng với id nên cần class="xanh" và id="vien".
+
+Câu 13. Đoạn mã sau hiển thị kết quả nào trên trình duyệt?
+```
+<p>x<sup>2</sup> + y<sub>1</sub></p>
+```
+*A. x² + y₁
+B. x2 + y1
+C. x² + y¹
+D. x₂ + y¹
+Lời giải: sup tạo chỉ số trên, sub tạo chỉ số dưới.
+
+Câu 14. Hai hệ thống: (1) nhận dạng chữ viết tay trên phong bì; (2) bật đèn khi trời tối nhờ cảm biến ánh sáng với ngưỡng đặt sẵn. Nhận định nào sau đây đúng?
+A. Chỉ hệ thống (2) là ứng dụng AI.
+B. Cả hai hệ thống đều là ứng dụng AI.
+C. Cả hai hệ thống đều không phải là ứng dụng AI.
+*D. Chỉ hệ thống (1) là ứng dụng AI.
+Lời giải: Nhận dạng chữ viết tay cần học từ dữ liệu. Hệ thống (2) chỉ so sánh với một ngưỡng cố định.
+
+Câu 15. Phần tử nào sau đây nhúng video vào trang web, có thanh điều khiển phát và dừng?
+A. <video src="gioithieu.mp4" muted></video>
+B. <audio href="gioithieu.mp4"></audio>
+*C. <video src="gioithieu.mp4" controls></video>
+D. <a href="gioithieu.mp4" controls>Video</a>
+Lời giải: Phần tử video chèn video, thuộc tính controls hiển thị thanh điều khiển.
+
+Câu 16. Điểm khác nhau cơ bản giữa Hub và Switch là gì?
+A. Hub cấp tên miền, Switch cấp địa chỉ IP.
+B. Hub nhanh hơn Switch trong mọi trường hợp.
+C. Hub kết nối LAN với Internet, Switch thì không dùng trong LAN.
+*D. Hub gửi dữ liệu đến mọi cổng, Switch chỉ gửi đến cổng của thiết bị nhận.
+Lời giải: Switch "biết" thiết bị nào nối với cổng nào nên truyền dữ liệu hiệu quả hơn Hub.
+
+Câu 17. Để nhiều máy tính trong văn phòng dùng chung một máy in, cách làm nào sau đây là phù hợp?
+A. Mua cho mỗi máy tính một máy in riêng.
+*B. Kết nối máy in vào mạng LAN và chia sẻ máy in.
+C. Tắt tường lửa của tất cả máy tính.
+D. Đổi tên các máy tính thành cùng một tên.
+Lời giải: Chia sẻ tài nguyên như máy in, thư mục là một lợi ích của mạng LAN.
+
+Câu 18. Khai báo CSS nào sau đây căn giữa nội dung văn bản của tiêu đề h1?
+A. h1 {font-align: center;}
+B. h1 {position: center;}
+*C. h1 {text-align: center;}
+D. h1 {text-center: true;}
+Lời giải: Thuộc tính text-align quy định cách căn lề văn bản: left, right, center, justify.
+
+Câu 19. Một thư điện tử thông báo em trúng thưởng xe máy, yêu cầu nhấn vào liên kết và nhập thông tin ngân hàng. Em nên làm gì?
+*A. Không nhấn vào liên kết và báo cho người lớn biết.
+B. Trả lời thư và gửi ảnh căn cước.
+C. Nhấn vào liên kết để xem thử rồi mới nhập thông tin.
+D. Chuyển thư cho nhiều bạn cùng nhận thưởng.
+Lời giải: Đây là dấu hiệu của lừa đảo trực tuyến. Không mở liên kết lạ, không cung cấp thông tin cá nhân.
+
+Câu 20. Rô-bốt hút bụi tự tránh đồ vật trên đường đi là nhờ khả năng nào sau đây?
+*A. Nhận thức môi trường xung quanh qua cảm biến.
+B. Hiểu ngôn ngữ viết của con người.
+C. Biểu lộ cảm xúc.
+D. Dịch ngôn ngữ của người dùng sang ngôn ngữ khác.
+Lời giải: Cảm biến thu nhận thông tin về môi trường, giúp rô-bốt phát hiện và tránh vật cản.
+
+Câu 21. Thuộc tính CSS nào sau đây quy định khoảng cách từ nội dung đến đường viền của phần tử?
+A. spacing
+*B. padding
+C. margin
+D. border
+Lời giải: padding là vùng đệm bên trong viền; margin là lề bên ngoài viền.
+
+Câu 22. Người bán hàng trực tuyến dùng chatbot AI để trả lời khách vào ban đêm. Lợi ích nào sau đây là rõ nhất?
+A. Giá của sản phẩm tự động giảm.
+B. Sản phẩm được sản xuất nhanh hơn.
+C. Cửa hàng không cần chịu trách nhiệm về thông tin.
+*D. Khách hàng được phản hồi bất cứ lúc nào.
+Lời giải: Chatbot có thể hoạt động liên tục, hỗ trợ các câu hỏi thường gặp ngoài giờ làm việc.
+
+Câu 23. Địa chỉ nào sau đây KHÔNG phải là địa chỉ IPv4 hợp lệ?
+A. 192.168.0.254
+B. 10.0.0.1
+*C. 172.16.300.5
+D. 8.8.8.8
+Lời giải: Mỗi số trong địa chỉ IPv4 chỉ nhận giá trị từ 0 đến 255 nên 300 không hợp lệ.
+
+Câu 24. Để đoạn mã sau tạo ô nhập một dòng, cần điền giá trị nào vào dấu ba chấm?
+```
+Họ tên: <input type="..." name="hoten">
+```
+A. textarea
+*B. text
+C. radio
+D. submit
+Lời giải: Kiểu text tạo ô nhập văn bản một dòng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhóm học tập tạo trang điểm số bằng đoạn mã sau:
+```
+<table>
+  <caption>Bảng kết quả</caption>
+  <tr><th>Đội</th><th>Thắng</th><th>Thua</th></tr>
+  <tr class="nhat"><td>12A1</td><td>5</td><td>0</td></tr>
+  <tr><td>12A2</td><td>3</td><td>2</td></tr>
+</table>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) "Bảng kết quả" là chú thích (tên) của bảng. (Đ)
+b) Khi chưa có khai báo CSS nào, các ô của bảng đều có đường viền màu đen. (S)
+c) Muốn thêm một đội, cần thêm một phần tử tr chứa ba phần tử td. (Đ)
+d) Khai báo CSS .nhat {background-color: yellow;} tô nền vàng cho hàng của lớp 12A1. (Đ)
+Lời giải:
+**a) Đúng.** Phần tử caption tạo chú thích cho bảng.
+**b) Sai.** Theo mặc định bảng không có đường viền.
+**c) Đúng.** Mỗi hàng là một tr, mỗi ô dữ liệu là một td.
+**d) Đúng.** Hàng này có class="nhat".
+
+Câu 2. Bạn Mai viết đoạn mã sau để trình bày các bước thực hiện:
+```
+<h3>Các bước gửi thư điện tử</h3>
+<ol type="a">
+  <li>Đăng nhập hộp thư</li>
+  <li>Soạn thư
+    <ul>
+      <li>Nhập người nhận</li>
+      <li>Nhập tiêu đề</li>
+    </ul>
+  </li>
+  <li>Nhấn nút gửi</li>
+</ol>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Danh sách ngoài có ba mục, được đánh thứ tự bằng chữ cái in thường. (Đ)
+b) Đổi type="a" thành type="1" thì các mục được đánh số La Mã. (S)
+c) Mục "Nhập người nhận" được đánh số 1. (S)
+d) Danh sách không có thứ tự nằm bên trong mục "Soạn thư". (Đ)
+Lời giải:
+**a) Đúng.** type="a" đánh thứ tự bằng chữ cái in thường
+**b) Sai.** type="1" đánh số 1, 2, 3; số La Mã dùng type="I" hoặc "i".
+**c) Sai.** Mục này nằm trong ul nên có dấu đánh dấu, không có số.
+**d) Đúng.** Phần tử ul được lồng trong phần tử li thứ hai.
+
+Câu 3. Trường học lắp hệ thống tưới cây tự động: cảm biến gửi dữ liệu qua Wi-Fi lên máy chủ, người quản lí theo dõi và điều khiển bằng điện thoại. Có một số nhận định như sau:
+a) Hệ thống này không có nguy cơ bị tấn công mạng. (S)
+b) Hệ thống chỉ hoạt động nếu có trí tuệ nhân tạo tổng quát. (S)
+c) Nên đổi mật khẩu mặc định của các thiết bị khi lắp đặt. (Đ)
+d) Các cảm biến cần nằm trong vùng phủ sóng Wi-Fi. (Đ)
+Lời giải:
+**a) Sai.** Mọi thiết bị kết nối mạng đều có nguy cơ, cần được bảo mật.
+**b) Sai.** Hệ thống chỉ cần cảm biến, kết nối mạng và chương trình điều khiển.
+**c) Đúng.** Mật khẩu mặc định dễ bị kẻ xấu biết.
+**d) Đúng.** Cảm biến gửi dữ liệu qua Wi-Fi.
+
+Câu 4. Bà của bạn Ngọc nhận được cuộc gọi video từ "cháu", hình ảnh và giọng nói rất giống, nói rằng cần tiền gấp. Có một số ý kiến như sau:
+a) Thấy mặt trong cuộc gọi video là đủ để tin và chuyển tiền. (S)
+b) Công nghệ AI chỉ tạo được chữ, không tạo được giọng nói. (S)
+c) Nên đọc mã OTP cho người gọi để họ tự chuyển tiền. (S)
+d) Kẻ xấu có thể dùng AI để giả hình ảnh và giọng nói. (Đ)
+Lời giải:
+**a) Sai.** Hình ảnh trong cuộc gọi video có thể bị làm giả.
+**b) Sai.** AI tạo sinh tạo được cả âm thanh, hình ảnh, video.
+**c) Sai.** Không cung cấp mã OTP cho bất kì ai.
+**d) Đúng.** Đây là công nghệ Deepfake.
+

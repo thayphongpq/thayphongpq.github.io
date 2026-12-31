@@ -1,0 +1,273 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 42 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Mạng nào sau đây là mạng LAN?
+*A. Mạng kết nối các máy tính trong một phòng thực hành.
+B. Mạng kết nối các chi nhánh ngân hàng ở nhiều tỉnh.
+C. Mạng kết nối các trường đại học trên nhiều quốc gia.
+D. Mạng kết nối các đài khí tượng trên cả nước.
+Lời giải: LAN là mạng cục bộ, kết nối các thiết bị trong phạm vi nhỏ như phòng, toà nhà, trường học.
+
+Câu 2. Phần nội dung hiển thị trên cửa sổ trình duyệt của trang web được đặt trong phần tử nào sau đây?
+A. <meta>
+B. <title>
+C. <head>
+*D. <body>
+Lời giải: Phần body chứa nội dung hiển thị, phần head chứa thông tin mô tả về trang.
+
+Câu 3. Nhà khoa học nào sau đây đề xuất phép thử để đánh giá máy tính có thể hiện trí thông minh như con người hay không (phép thử Turing)?
+A. Isaac Newton.
+B. Steve Jobs.
+*C. Alan Turing.
+D. Tim Berners-Lee.
+Lời giải: Phép thử Turing do Alan Turing đề xuất năm 1950.
+
+Câu 4. Học sinh muốn theo nghề bảo mật hệ thống thông tin nên chọn ngành đào tạo nào sau đây ở đại học?
+A. Quản trị nhà hàng.
+B. Kiến trúc cảnh quan.
+*C. An toàn thông tin.
+D. Luật kinh tế.
+Lời giải: Ngành An toàn thông tin đào tạo kiến thức về bảo mật, mật mã, phòng chống tấn công mạng.
+
+Câu 5. Công việc nào sau đây của người lập trình được thực hiện TRƯỚC khi viết mã chương trình?
+*A. Phân tích yêu cầu và thiết kế thuật toán.
+B. Sửa lỗi do người dùng báo.
+C. Đóng gói tệp cài đặt.
+D. Phát hành phần mềm cho người dùng.
+Lời giải: Cần hiểu rõ yêu cầu, thiết kế thuật toán rồi mới viết chương trình, kiểm thử và phát hành.
+
+Câu 6. Khi gửi một bức ảnh qua Internet, dữ liệu được truyền đi như thế nào?
+A. Gửi trực tiếp từ màn hình này sang màn hình khác.
+B. Lưu vào đĩa quang của nhà cung cấp dịch vụ.
+C. Gửi nguyên cả tệp trong một lần duy nhất trên một đường cố định.
+*D. Chia thành nhiều gói tin rồi ghép lại ở máy nhận.
+Lời giải: Dữ liệu được chia thành các gói tin, các gói có thể đi theo những đường khác nhau và được ghép lại ở nơi nhận.
+
+Câu 7. Trong nông nghiệp, ứng dụng nào sau đây sử dụng Trí tuệ nhân tạo?
+A. Kho lạnh giữ nhiệt độ cố định.
+*B. Hệ thống phân tích ảnh lá cây để phát hiện sâu bệnh.
+C. Bảng ghi tên các loại phân bón.
+D. Máy bơm nước bật khi người dùng nhấn công tắc.
+Lời giải: Hệ thống cần nhận dạng hình ảnh và học từ dữ liệu lá cây khoẻ, lá cây bị bệnh.
+
+Câu 8. Bảng HOC_SINH có các trường: maHS (mã học sinh, mỗi học sinh có một mã riêng), hoTen, ngaySinh, lop. Vì sao nên chọn maHS mà không chọn hoTen làm khoá chính của bảng?
+A. Vì khoá chính chỉ được phép chứa dữ liệu kiểu số.
+B. Vì mã học sinh ngắn hơn họ tên.
+*C. Vì hai học sinh khác nhau có thể trùng họ tên nhưng không trùng mã.
+D. Vì khoá chính bắt buộc phải là trường đầu tiên của bảng.
+Lời giải: Khoá chính phải xác định duy nhất mỗi bản ghi. Họ tên có thể trùng nhau nên không bảo đảm điều này.
+
+Câu 9. Việc nào sau đây thuộc công việc bảo trì PHẦN CỨNG của người sửa chữa máy tính?
+A. Quét virus cho máy tính.
+B. Gỡ bỏ các ứng dụng không dùng đến trên máy.
+C. Cập nhật trình duyệt web.
+*D. Vệ sinh và thay keo tản nhiệt cho bộ xử lí.
+Lời giải: Vệ sinh, thay thế linh kiện là công việc liên quan đến phần cứng.
+
+Câu 10. Trong giao thông, đèn tín hiệu thông minh ứng dụng AI khác đèn tín hiệu thông thường ở điểm nào?
+A. Có ba màu xanh, vàng, đỏ.
+*B. Điều chỉnh thời gian đèn theo lưu lượng xe thực tế.
+C. Được đặt tại các giao lộ.
+D. Đổi màu theo bảng thời gian do nhân viên cài đặt sẵn.
+Lời giải: Hệ thống AI phân tích dữ liệu từ camera, cảm biến để thay đổi thời gian đèn cho phù hợp.
+
+Câu 11. Đoạn mã nào sau đây tạo liên kết đến trang https://vtv.vn?
+A. <link>https://vtv.vn</link>
+B. <a src="https://vtv.vn">Xem trang</a>
+C. <a title="https://vtv.vn">Xem trang</a>
+*D. <a href="https://vtv.vn">Xem trang</a>
+Lời giải: Phần tử a tạo siêu liên kết, thuộc tính href cho biết địa chỉ của trang đích.
+
+Câu 12. Trong lớp học trực tuyến, hành động nào sau đây thể hiện ứng xử có văn hoá?
+*A. Tắt micro khi người khác phát biểu và giơ tay khi muốn nói.
+B. Chia sẻ đường liên kết lớp học cho người lạ vào phá.
+C. Mở nhạc lớn trong lúc thầy cô giảng bài.
+D. Dùng tên giả để trêu chọc bạn bè.
+Lời giải: Giữ trật tự, tôn trọng người nói là biểu hiện của ứng xử có văn hoá trong lớp học trực tuyến.
+
+Câu 13. Vai trò nào sau đây KHÔNG phải của Router?
+*A. Lưu trữ nội dung của các trang web.
+B. Kết nối các mạng khác nhau.
+C. Kết nối mạng LAN với Internet.
+D. Tìm đường chuyển tiếp gói tin.
+Lời giải: Nội dung trang web được lưu trên máy chủ web.
+
+Câu 14. Trợ lí ảo trên điện thoại chuyển lời nói của người dùng thành văn bản. Việc này thuộc kĩ thuật nào sau đây?
+A. Định vị toàn cầu.
+B. Nhận dạng chữ viết tay.
+*C. Nhận dạng tiếng nói.
+D. Nén tệp âm thanh.
+Lời giải: Chuyển tín hiệu âm thanh lời nói thành văn bản là nhận dạng tiếng nói.
+
+Câu 15. Khai báo CSS nào sau đây làm cho chữ in nghiêng?
+A. text-align: italic;
+*B. font-style: italic;
+C. text-decoration: italic;
+D. font-weight: italic;
+Lời giải: font-style nhận các giá trị normal, italic, oblique.
+
+Câu 16. Tệp trang web được tạo bằng HTML thường có phần mở rộng nào sau đây?
+A. .xlsx
+*B. .html
+C. .jpg
+D. .docx
+Lời giải: Trang web viết bằng HTML được lưu với phần mở rộng .html hoặc .htm.
+
+Câu 17. Em mua hàng trực tuyến nhưng nhận được hàng không đúng mô tả. Cách ứng xử nào sau đây phù hợp nhất?
+*A. Liên hệ người bán, gửi ảnh và trao đổi lịch sự để đổi hoặc trả hàng.
+B. Đe doạ người bán qua tin nhắn.
+C. Viết lời lẽ xúc phạm người bán ở nhiều nơi.
+D. Đăng số điện thoại người bán và kêu gọi mọi người quấy rối.
+Lời giải: Trao đổi lịch sự, có bằng chứng là cách giải quyết vừa hiệu quả vừa có văn hoá.
+
+Câu 18. Để hạn chế người lạ xem được bài đăng cá nhân trên mạng xã hội, em nên làm gì?
+A. Viết bài thật dài.
+B. Đổi ảnh đại diện mỗi ngày.
+*C. Đặt chế độ chỉ bạn bè xem được.
+D. Dùng nhiều biểu tượng cảm xúc.
+Lời giải: Cài đặt quyền riêng tư giúp kiểm soát ai xem được nội dung của mình.
+
+Câu 19. Biện pháp nào sau đây giúp khôi phục cơ sở dữ liệu khi máy chủ bị hỏng ổ cứng?
+A. Tăng số trường của mỗi bảng.
+*B. Có bản sao lưu dữ liệu định kì ở nơi khác.
+C. Cho mọi người dùng quyền quản trị.
+D. Đặt tên bảng bằng chữ in hoa.
+Lời giải: Sao lưu định kì ở thiết bị khác giúp khôi phục dữ liệu khi có sự cố phần cứng.
+
+Câu 20. Đoạn mã sau hiển thị dòng "Ghi nhớ" với màu nào?
+```
+<style> div {color: red;} </style>
+<div>
+  <p>Ghi nhớ</p>
+</div>
+```
+*A. Đỏ.
+B. Xanh dương.
+C. Trắng.
+D. Đen.
+Lời giải: Thuộc tính color được kế thừa: p không có khai báo riêng nên nhận màu của phần tử div chứa nó.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+x = 23
+y = 4
+print(x // y + x % y)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 5
+B. 3
+C. 27
+*D. 8
+Lời giải: 23 // 4 = 5 (thương nguyên), 23 % 4 = 3 (số dư). Tổng là 8.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+n = 20
+d = 0
+while n > 1:
+    n = n // 2
+    d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 5
+*B. 4
+C. 3
+D. 10
+Lời giải: n lần lượt là 20, 10, 5, 2, 1. Vòng lặp thực hiện 4 lần.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+x = 4
+y = 6
+t = x
+x = y
+y = t
+print(x, y)
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+A. 6 6
+B. 4 6
+*C. 6 4
+D. 4 4
+Lời giải: Biến t giữ giá trị ban đầu của x, nhờ đó hai biến đổi giá trị cho nhau: x = 6, y = 4.
+
+Câu 24. Đoạn mã sau có bao nhiêu dòng chữ hiển thị màu đỏ?
+```
+<style> .do {color: red;} </style>
+<p class="do">Dòng một</p>
+<p>Dòng hai</p>
+<h3 class="do">Dòng ba</h3>
+<p id="do">Dòng bốn</p>
+```
+A. 3
+B. 4
+C. 1
+*D. 2
+Lời giải: Bộ chọn .do áp dụng cho phần tử có class="do": dòng một và dòng ba. Dòng bốn dùng id nên không được áp dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Trang tra cứu của thư viện có đoạn mã sau:
+```
+<form action="timkiem.php">
+  Tên sách: <input type="text" name="ten"><br>
+  Thể loại:
+  <select name="loai">
+    <option value="kh">Khoa học</option>
+    <option value="vh" selected>Văn học</option>
+    <option value="ls">Lịch sử</option>
+  </select><br>
+  <input type="submit" value="Tra cứu">
+</form>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Danh sách thể loại có bốn lựa chọn. (S)
+b) Khi mở trang, thể loại được chọn sẵn là "Văn học". (Đ)
+c) Nhãn của nút gửi là "submit". (S)
+d) Danh sách thể loại được hiển thị dưới dạng danh sách thả xuống. (Đ)
+Lời giải:
+**a) Sai.** Có ba phần tử option.
+**b) Đúng.** Thuộc tính selected đặt lựa chọn mặc định.
+**c) Sai.** Nhãn lấy từ thuộc tính value.
+**d) Đúng.** Phần tử select tạo danh sách thả xuống.
+
+Câu 2. Trường học lắp hệ thống chiếu sáng tự động: cảm biến gửi dữ liệu qua Wi-Fi lên máy chủ, người quản lí theo dõi và điều khiển bằng điện thoại. Có một số nhận định như sau:
+a) Các cảm biến cần nằm trong vùng phủ sóng Wi-Fi. (Đ)
+b) Hệ thống này không có nguy cơ bị tấn công mạng. (S)
+c) Đây là một ứng dụng của Internet vạn vật (IoT). (Đ)
+d) Nên đổi mật khẩu mặc định của các thiết bị khi lắp đặt. (Đ)
+Lời giải:
+**a) Đúng.** Cảm biến gửi dữ liệu qua Wi-Fi.
+**b) Sai.** Mọi thiết bị kết nối mạng đều có nguy cơ, cần được bảo mật.
+**c) Đúng.** Các thiết bị được kết nối để thu thập và trao đổi dữ liệu.
+**d) Đúng.** Mật khẩu mặc định dễ bị kẻ xấu biết.
+
+Câu 3. Thư viện quản lí việc mượn sách bằng cơ sở dữ liệu gồm ba bảng:
+- SACH(maSach, tenSach, tacGia)
+- DOC_GIA(maDG, hoTen, lop)
+- MUON(maMuon, maDG, maSach, ngayMuon)
+Mỗi sách, mỗi độc giả, mỗi lần mượn có một mã riêng. Có một số nhận định như sau:
+a) Cần nhập dữ liệu độc giả vào bảng DOC_GIA trước khi nhập lần mượn của người đó. (Đ)
+b) Một độc giả chỉ có thể mượn sách một lần. (S)
+c) Trường maDG trong bảng MUON là khoá ngoài. (Đ)
+d) Để biết tên sách mà một độc giả đã mượn, chỉ cần truy vấn bảng DOC_GIA. (S)
+Lời giải:
+**a) Đúng.** maDG trong MUON là khoá ngoài, tham chiếu đến DOC_GIA.
+**b) Sai.** Bảng MUON có khoá chính maMuon nên một maDG xuất hiện được nhiều lần.
+**c) Đúng.** maDG là khoá chính của bảng DOC_GIA.
+**d) Sai.** Cần liên kết ba bảng: DOC_GIA, MUON và SACH.
+
+Câu 4. Lớp 12A1 dùng Google Sites để tạo trang lưu niệm gồm trang chủ, thư viện ảnh và lời nhắn. Có một số nhận định như sau:
+a) Nên hỏi ý kiến các bạn trước khi đăng ảnh cá nhân lên website. (Đ)
+b) Có thể giới hạn chỉ thành viên trong lớp mới xem được trang. (Đ)
+c) Có thể tạo website mà không cần viết mã HTML. (Đ)
+d) Website chỉ xem được trên máy tính của người tạo. (S)
+Lời giải:
+**a) Đúng.** Cần tôn trọng quyền đối với hình ảnh của mỗi người.
+**b) Đúng.** Phần mềm cho phép thiết lập quyền xem.
+**c) Đúng.** Phần mềm cung cấp công cụ kéo thả, chèn nội dung.
+**d) Sai.** Sau khi xuất bản, người được phép có thể xem qua Internet.
+

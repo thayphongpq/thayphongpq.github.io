@@ -1,0 +1,235 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 18 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Biểu mẫu đặt vé cần ô chọn ngày. Phần tử nào sau đây phù hợp nhất?
+A. <input type="submit">
+B. <input type="reset">
+C. <input type="password">
+*D. <input type="date">
+Lời giải: Kiểu date cho phép người dùng chọn ngày, tháng, năm.
+
+Câu 2. Ý kiến nào sau đây đúng về trách nhiệm của người dùng mạng xã hội?
+A. Dùng tên giả thì không phải chịu trách nhiệm.
+*B. Người đăng và người chia sẻ đều phải chịu trách nhiệm về nội dung.
+C. Chỉ người đăng đầu tiên phải chịu trách nhiệm, người chia sẻ thì không.
+D. Học sinh thì không phải chịu trách nhiệm.
+Lời giải: Pháp luật quy định trách nhiệm đối với cả hành vi đăng và chia sẻ thông tin vi phạm.
+
+Câu 3. Khai báo CSS nào sau đây làm cho phần tử không hiển thị trên trang web?
+A. color: none;
+B. border: none;
+*C. display: none;
+D. display: inline;
+Lời giải: display: none ẩn hoàn toàn phần tử và không giữ chỗ trên trang.
+
+Câu 4. Khi người dùng nhập một tên miền vào trình duyệt, hệ thống tên miền (DNS) thực hiện việc nào sau đây?
+A. Chặn các thư điện tử quảng cáo.
+*B. Chuyển đổi tên miền thành địa chỉ IP tương ứng.
+C. Chia dữ liệu thành các gói tin và đánh số thứ tự.
+D. Mã hoá toàn bộ nội dung của trang web.
+Lời giải: DNS giúp tìm địa chỉ IP ứng với tên miền. Việc chia và đánh số gói tin là nhiệm vụ của giao thức TCP.
+
+Câu 5. Người dùng nhấn vào dòng chữ "Mục 2" thì trang cuộn đến phần có id là "muc2" trong cùng trang. Đoạn mã nào sau đây tạo liên kết đó?
+A. <a href="muc2">Mục 2</a>
+*B. <a href="#muc2">Mục 2</a>
+C. <a href=".muc2">Mục 2</a>
+D. <a id="muc2">Mục 2</a>
+Lời giải: Liên kết trong cùng trang dùng dấu # đứng trước giá trị id của phần tử đích.
+
+Câu 6. Giáo viên dùng AI để soạn câu hỏi trắc nghiệm. Việc nào sau đây cần được thực hiện trước khi giao cho học sinh?
+A. Tăng số câu hỏi lên gấp đôi.
+B. Chuyển tất cả câu hỏi sang một phông chữ thống nhất.
+*C. Kiểm tra tính chính xác của câu hỏi và đáp án.
+D. Xoá tất cả đáp án đúng.
+Lời giải: Nội dung do AI tạo ra có thể sai, người dùng phải kiểm tra và chịu trách nhiệm.
+
+Câu 7. Phát biểu nào sau đây SAI khi nói về Trí tuệ nhân tạo?
+A. Một số hệ thống AI có khả năng học từ dữ liệu.
+B. Kết quả của AI có thể sai và cần được kiểm tra.
+C. AI có thể hỗ trợ con người phân tích dữ liệu lớn.
+*D. Mọi chương trình máy tính đều là hệ thống Trí tuệ nhân tạo.
+Lời giải: Nhiều chương trình chỉ thực hiện các bước định sẵn, không có các khả năng như học, suy luận, nhận thức.
+
+Câu 8. Bộ chọn div p {color: red;} áp dụng cho những phần tử nào sau đây?
+*A. Các phần tử p nằm trong phần tử div.
+B. Các phần tử p đứng ngoài div.
+C. Chỉ phần tử p đầu tiên của trang.
+D. Các phần tử div nằm trong phần tử p.
+Lời giải: Dấu cách giữa hai bộ chọn chỉ phần tử con cháu nằm trong phần tử đứng trước.
+
+Câu 9. Máy tính của khách hàng cần được cài đặt lại hệ điều hành. Người làm nghề sửa chữa máy tính nên thực hiện việc nào sau đây trước khi cài đặt?
+A. Sao chép dữ liệu riêng của khách hàng để dùng khi cần.
+*B. Trao đổi với khách hàng và sao lưu những dữ liệu cần giữ lại.
+C. Thay ổ đĩa mới mà không cần báo cho khách hàng.
+D. Tháo bộ nhớ RAM ra khỏi máy.
+Lời giải: Cài đặt lại hệ điều hành có thể làm mất dữ liệu. Người thợ cần trao đổi, sao lưu dữ liệu và tôn trọng quyền riêng tư của khách hàng.
+
+Câu 10. Địa chỉ nào sau đây KHÔNG phải là địa chỉ IPv4 hợp lệ?
+*A. 172.16.300.5
+B. 8.8.8.8
+C. 192.168.0.254
+D. 172.16.30.5
+Lời giải: Mỗi số trong địa chỉ IPv4 chỉ nhận giá trị từ 0 đến 255 nên 300 không hợp lệ.
+
+Câu 11. Bảng CA_SI(maCS, tenCS) và BAI_HAT(maBH, tenBH, maCS) có liên kết qua maCS. Nhập bản ghi nào sau đây vào bảng BAI_HAT sẽ vi phạm ràng buộc khoá ngoài?
+*A. Bản ghi có maCS không tồn tại trong bảng CA_SI.
+B. Bản ghi có maCS đã dùng cho một bài hát khác.
+C. Bản ghi có maBH chưa từng xuất hiện.
+D. Bản ghi có tenBH trùng với bài hát khác.
+Lời giải: Giá trị khoá ngoài phải là một trong các giá trị đã có của khoá chính ở bảng được tham chiếu.
+
+Câu 12. Một thư điện tử thông báo em trúng thưởng điện thoại đắt tiền, yêu cầu nhấn vào liên kết và nhập thông tin ngân hàng. Em nên làm gì?
+A. Chuyển thư cho nhiều bạn cùng nhận thưởng.
+B. Nhập ngay thông tin để kịp nhận thưởng.
+C. Nhấn vào liên kết để xem thử rồi mới nhập thông tin.
+*D. Không nhấn vào liên kết và báo cho người lớn biết.
+Lời giải: Đây là dấu hiệu của lừa đảo trực tuyến. Không mở liên kết lạ, không cung cấp thông tin cá nhân.
+
+Câu 13. Kiến thức nào sau đây cần thiết nhất đối với người làm nghề quản trị mạng?
+*A. Các thiết bị mạng, giao thức mạng và bảo mật mạng.
+B. Kĩ thuật quay phim và ánh sáng.
+C. Kĩ thuật pha màu sơn.
+D. Kĩ thuật thiết kế và phối màu cho ấn phẩm quảng cáo.
+Lời giải: Công việc quản trị mạng đòi hỏi hiểu biết về thiết bị, giao thức và an toàn mạng.
+
+Câu 14. Hệ cơ sở dữ liệu gồm những thành phần nào sau đây?
+A. Tệp văn bản, tệp ảnh và tệp video.
+B. Màn hình, bàn phím, chuột và máy in.
+C. Các thiết bị mạng như Router, Switch, Access Point cùng với hệ thống dây cáp mạng.
+*D. Cơ sở dữ liệu, hệ quản trị cơ sở dữ liệu và phần mềm ứng dụng khai thác dữ liệu.
+Lời giải: Hệ cơ sở dữ liệu là hệ thống gồm cơ sở dữ liệu, hệ quản trị cơ sở dữ liệu và các phần mềm ứng dụng cơ sở dữ liệu.
+
+Câu 15. Mạng Internet KHÔNG có đặc điểm nào sau đây?
+A. Cho phép người dùng trao đổi thông tin nhanh chóng.
+B. Cung cấp nhiều dịch vụ như web, thư điện tử.
+*C. Do một công ty duy nhất sở hữu và điều hành.
+D. Kết nối các mạng máy tính trên toàn thế giới.
+Lời giải: Internet là mạng của các mạng, không thuộc sở hữu của riêng tổ chức nào.
+
+Câu 16. Để bảng có đường viền ở cả bảng và từng ô, bộ chọn nào sau đây phù hợp với khai báo border: 1px solid black;?
+A. body
+B. tr
+C. caption
+*D. table, th, td
+Lời giải: Phải áp dụng viền cho cả table và các ô th, td.
+
+Câu 17. Vì sao người làm trong ngành Công nghệ thông tin cần thường xuyên tự học?
+A. Vì bằng cấp hết hiệu lực sau mỗi năm.
+B. Vì phần mềm cũ bị cấm sử dụng.
+*C. Vì công nghệ thay đổi nhanh, kiến thức dễ trở nên lạc hậu.
+D. Vì máy tính chỉ hoạt động với người có nhiều chứng chỉ.
+Lời giải: Công nghệ mới liên tục xuất hiện, người làm nghề phải cập nhật kiến thức và kĩ năng.
+
+Câu 18. Nhà khoa học nào sau đây đề xuất phép thử để đánh giá máy tính có thể hiện trí thông minh như con người hay không (phép thử Turing)?
+A. Bill Gates.
+B. Isaac Newton.
+*C. Alan Turing.
+D. Steve Jobs.
+Lời giải: Phép thử Turing do Alan Turing đề xuất năm 1950.
+
+Câu 19. Trong giao thông, đèn tín hiệu thông minh ứng dụng AI khác đèn tín hiệu thông thường ở điểm nào?
+*A. Điều chỉnh thời gian đèn theo lưu lượng xe thực tế.
+B. Đổi màu theo bảng thời gian do nhân viên cài đặt sẵn.
+C. Có ba màu xanh, vàng, đỏ.
+D. Dùng bóng đèn LED để tiết kiệm điện và sáng rõ hơn.
+Lời giải: Hệ thống AI phân tích dữ liệu từ camera, cảm biến để thay đổi thời gian đèn cho phù hợp.
+
+Câu 20. Khả năng "suy luận" của một hệ thống AI được hiểu là gì?
+A. Hiển thị văn bản với nhiều kiểu chữ.
+B. Lưu trữ thật nhiều dữ liệu để người dùng tự tra cứu.
+C. Thu nhận hình ảnh, âm thanh từ môi trường bằng cảm biến.
+*D. Vận dụng tri thức và dữ liệu đã có để rút ra kết luận.
+Lời giải: Suy luận là khả năng vận dụng lôgic và tri thức để đưa ra kết luận từ thông tin đã có.
+
+Câu 21. Nội dung của phần tử nào sau đây được hiển thị trên thẻ (tab) của trình duyệt?
+A. <body>
+*B. <title>
+C. <header>
+D. <h1>
+Lời giải: Phần tử title đặt trong head, khai báo tiêu đề của trang web hiển thị trên tab trình duyệt.
+
+Câu 22. Tệp index.html và thư mục anh nằm trong cùng một thư mục; tệp hoa.jpg nằm trong thư mục anh. Đoạn mã nào sau đây viết trong index.html hiển thị đúng ảnh?
+A. <img src="hoa.jpg">
+B. <img src="../hoa.jpg">
+*C. <img src="anh/hoa.jpg">
+D. <img src="index/hoa.jpg">
+Lời giải: Đường dẫn tương đối tính từ thư mục chứa trang web: vào thư mục anh rồi đến tệp hoa.jpg.
+
+Câu 23. Để nhiều máy tính trong văn phòng dùng chung một máy in, cách làm nào sau đây là phù hợp?
+A. Đổi tên các máy tính thành cùng một tên.
+*B. Kết nối máy in vào mạng LAN và chia sẻ máy in.
+C. Gửi tệp qua mạng xã hội rồi in ở cửa hàng.
+D. Tắt tường lửa của tất cả máy tính.
+Lời giải: Chia sẻ tài nguyên như máy in, thư mục là một lợi ích của mạng LAN.
+
+Câu 24. Bạn Minh nhận được tin nhắn từ tài khoản mạng xã hội của một người họ hàng, nhờ chuyển gấp một khoản tiền vào số tài khoản lạ. Cách ứng xử nào sau đây an toàn và phù hợp nhất?
+*A. Gọi điện trực tiếp cho người đó để xác minh trước khi quyết định.
+B. Chuyển trước một nửa số tiền rồi chờ trả lời.
+C. Chuyển tiền ngay vì tin nhắn được gửi từ đúng tài khoản.
+D. Gửi mật khẩu tài khoản của mình để người đó tự xử lí.
+Lời giải: Tài khoản có thể đã bị chiếm đoạt. Cần xác minh bằng một kênh liên lạc khác trước khi quyết định.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Nam viết đoạn mã sau để hiển thị thời khoá biểu:
+```
+<style>
+  table {border: 2px solid blue;}
+  th {color: red;}
+</style>
+<table>
+  <tr><th>Tiết</th><th>Thứ hai</th><th>Thứ ba</th></tr>
+  <tr><td>1</td><td>Toán</td><td>Tin học</td></tr>
+  <tr><td>2</td><td colspan="2">Hoạt động tập thể</td></tr>
+</table>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Theo mặc định, chữ trong các ô th được in đậm. (Đ)
+b) Muốn các ô td cũng có viền, có thể thêm khai báo td {border: 1px solid blue;}. (Đ)
+c) Ô "Hoạt động tập thể" kéo dài qua hai hàng của bảng. (S)
+d) Mỗi ô của bảng đều có đường viền màu xanh dương. (S)
+Lời giải:
+**a) Đúng.** Ô tiêu đề th mặc định in đậm và căn giữa.
+**b) Đúng.** Áp dụng border cho td thì từng ô dữ liệu có viền.
+**c) Sai.** colspan="2" gộp hai cột, không phải hai hàng.
+**d) Sai.** Khai báo border chỉ áp dụng cho table, tức đường viền ngoài của bảng.
+
+Câu 2. Trường học lắp hệ thống chiếu sáng tự động: cảm biến gửi dữ liệu qua Wi-Fi lên máy chủ, người quản lí theo dõi và điều khiển bằng điện thoại. Có một số nhận định như sau:
+a) Đây là một ứng dụng của Internet vạn vật (IoT). (Đ)
+b) Người quản lí chỉ điều khiển được hệ thống khi đứng cạnh cảm biến. (S)
+c) Hệ thống này không có nguy cơ bị tấn công mạng. (S)
+d) Nên đổi mật khẩu mặc định của các thiết bị khi lắp đặt. (Đ)
+Lời giải:
+**a) Đúng.** Các thiết bị được kết nối để thu thập và trao đổi dữ liệu.
+**b) Sai.** Hệ thống kết nối mạng nên có thể điều khiển từ xa.
+**c) Sai.** Mọi thiết bị kết nối mạng đều có nguy cơ, cần được bảo mật.
+**d) Đúng.** Mật khẩu mặc định dễ bị kẻ xấu biết.
+
+Câu 3. Khách sạn quản lí việc đặt phòng bằng cơ sở dữ liệu gồm ba bảng:
+- KHACH(maKhach, hoTen, dienThoai)
+- PHONG(soPhong, loaiPhong, giaPhong)
+- DAT_PHONG(maDat, maKhach, soPhong, ngayDen, ngayDi)
+Mỗi khách, mỗi phòng, mỗi lần đặt phòng có một mã riêng. Có một số nhận định về việc khai thác cơ sở dữ liệu này như sau:
+a) Một khách không thể đặt phòng nhiều lần vì maKhach là khoá chính của bảng KHACH. (S)
+b) Bảng DAT_PHONG có hai khoá ngoài là maKhach và soPhong. (Đ)
+c) Để đưa ra họ tên khách và loại phòng đã đặt, cần liên kết ba bảng. (Đ)
+d) Câu truy vấn SELECT soPhong FROM PHONG WHERE giaPhong > 500000 đưa ra các phòng có giá từ 500000 trở xuống. (S)
+Lời giải:
+**a) Sai.** Mỗi lần đặt là một bản ghi trong DAT_PHONG, maKhach được lặp lại ở bảng này.
+**b) Đúng.** Hai trường này tham chiếu đến KHACH và PHONG.
+**c) Đúng.** hoTen ở KHACH, loaiPhong ở PHONG, liên kết qua DAT_PHONG.
+**d) Sai.** Điều kiện > chọn các phòng có giá lớn hơn 500000.
+
+Câu 4. Xã đảo xây dựng website quảng bá du lịch bằng phần mềm tạo trang web, có trang giới thiệu, sự kiện và liên hệ. Sau một tháng, ban quản lí muốn cập nhật nội dung. Có một số nhận định như sau:
+a) Có thể thêm trang mới và đưa trang này vào thanh điều hướng. (Đ)
+b) Có thể ẩn một trang khỏi thanh điều hướng chỉ bằng cách xoá trang đó. (S)
+c) Muốn thêm trang mới phải xoá website cũ và làm lại từ đầu. (S)
+d) Khách xem website cần có tài khoản của ban quản lí. (S)
+Lời giải:
+**a) Đúng.** Phần mềm cho phép thêm trang và sắp xếp thanh điều hướng.
+**b) Sai.** Phần mềm có chức năng ẩn trang khỏi thanh điều hướng mà không xoá.
+**c) Sai.** Có thể bổ sung trang vào website đang có.
+**d) Sai.** Website công khai thì ai cũng xem được.
+

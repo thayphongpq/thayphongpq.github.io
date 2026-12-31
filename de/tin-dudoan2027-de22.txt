@@ -1,0 +1,282 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 22 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Switch chuyển dữ liệu đến đúng thiết bị nhận trong mạng LAN dựa vào thông tin nào sau đây?
+A. Tên người dùng.
+B. Mật khẩu Wi-Fi.
+*C. Địa chỉ MAC.
+D. Địa chỉ email.
+Lời giải: Switch lưu địa chỉ MAC của thiết bị ở từng cổng để gửi dữ liệu đến đúng cổng.
+
+Câu 2. Nguồn thông tin nào sau đây phù hợp để tìm hiểu ngành học và nhu cầu nhân lực Công nghệ thông tin?
+A. Bài viết quảng cáo cam kết có việc làm ngay mà không nêu tên đơn vị.
+B. Tin nhắn mời đóng phí để giữ chỗ làm.
+*C. Trang web chính thức của các trường và trang tuyển dụng uy tín.
+D. Tin đồn trong nhóm trò chơi.
+Lời giải: Thông tin hướng nghiệp cần lấy từ các nguồn chính thống, đáng tin cậy.
+
+Câu 3. Trong nhóm trao đổi của lớp, một bạn đăng bài làm có lỗi sai. Hành động nào sau đây thể hiện cách ứng xử nhân văn?
+A. Đăng lại bài của bạn kèm biểu tượng chế giễu.
+B. Yêu cầu quản trị viên xoá bạn khỏi nhóm.
+C. Chụp lại bài làm và đăng lên trang khác để mọi người cùng cười.
+*D. Nhắn tin riêng, góp ý lịch sự và chỉ cho bạn chỗ cần sửa.
+Lời giải: Ứng xử nhân văn thể hiện ở sự tôn trọng, cảm thông và giúp đỡ người khác.
+
+Câu 4. Khai báo nào sau đây viết đúng cú pháp CSS?
+A. {h1: color: red; font-size: 30px}
+B. h1 [color: red, font-size: 30px]
+*C. h1 {color: red; font-size: 30px;}
+D. h1 (color: red; font-size: 30px;)
+Lời giải: Cú pháp: bộ chọn {thuộc tính: giá trị; ...}.
+
+Câu 5. Em nhận được một tin gây hoang mang về dịch bệnh trên mạng xã hội, không ghi nguồn. Cách xử lí nào sau đây là đúng?
+A. Thêm chi tiết cho hấp dẫn rồi đăng lại.
+B. Chia sẻ ngay để mọi người cùng biết.
+C. Chia sẻ lại nhưng ghi thêm dòng "chưa rõ thực hư" để không phải chịu trách nhiệm.
+*D. Kiểm tra trên trang thông tin chính thức, không chia sẻ khi chưa xác minh.
+Lời giải: Tin chưa được kiểm chứng có thể gây hoang mang, người chia sẻ cũng phải chịu trách nhiệm.
+
+Câu 6. Trường học cần người thiết lập mạng Wi-Fi, cấp tài khoản và theo dõi sự cố kết nối. Trường nên tuyển người học ngành nào sau đây?
+*A. Mạng máy tính và truyền thông dữ liệu.
+B. Quản trị khách sạn.
+C. Công nghệ kĩ thuật ô tô và máy động lực.
+D. Kĩ thuật xây dựng.
+Lời giải: Ngành Mạng máy tính và truyền thông dữ liệu đào tạo kiến thức thiết kế, vận hành và quản trị mạng.
+
+Câu 7. Để nhận được kết quả tốt hơn từ công cụ AI tạo sinh, người dùng nên làm gì?
+A. Hỏi nhiều vấn đề không liên quan trong cùng một câu để tiết kiệm thời gian.
+*B. Mô tả yêu cầu rõ ràng, nêu bối cảnh và dạng kết quả mong muốn.
+C. Gửi kèm mật khẩu cá nhân.
+D. Viết yêu cầu chung chung để công cụ được tự do lựa chọn cách trả lời.
+Lời giải: Yêu cầu càng rõ mục đích, bối cảnh và dạng kết quả thì công cụ càng trả lời sát nhu cầu.
+
+Câu 8. Tính năng nào sau đây của phần mềm bản đồ thể hiện việc ứng dụng AI?
+*A. Dự đoán thời gian di chuyển dựa trên dữ liệu giao thông.
+B. Lưu ảnh chụp màn hình bản đồ.
+C. Lưu các địa điểm yêu thích vào danh sách của người dùng.
+D. Phóng to hoặc thu nhỏ bản đồ.
+Lời giải: Việc dự đoán dựa trên phân tích lượng lớn dữ liệu giao thông là ứng dụng của AI, học máy.
+
+Câu 9. Bảng SAN_PHAM(maSP, tenSP, loai, gia). Câu truy vấn nào sau đây đưa ra tên các sản phẩm có giá dưới 100000?
+A. SELECT tenSP FROM gia WHERE SAN_PHAM < 100000
+*B. SELECT tenSP FROM SAN_PHAM WHERE gia < 100000
+C. SELECT tenSP WHERE gia < 100000 FROM SAN_PHAM
+D. SELECT gia FROM SAN_PHAM WHERE tenSP < 100000
+Lời giải: Cấu trúc: SELECT trường cần lấy FROM tên bảng WHERE điều kiện.
+
+Câu 10. Ưu điểm của việc quản lí điểm học sinh bằng cơ sở dữ liệu so với sổ giấy là gì?
+A. Mọi người đều có thể tự do xem và sửa điểm của tất cả học sinh.
+*B. Tìm kiếm, thống kê nhanh và nhiều người có thể cùng khai thác.
+C. Dữ liệu không bao giờ bị sai.
+D. Không bao giờ cần sao lưu.
+Lời giải: Cơ sở dữ liệu giúp lưu trữ tập trung, tìm kiếm và thống kê nhanh, nhưng vẫn cần nhập đúng, sao lưu và phân quyền.
+
+Câu 11. Công việc nào sau đây là công việc chính của người làm nghề quản trị mạng?
+A. Tư vấn và bán máy tính cho khách hàng.
+B. Vẽ minh hoạ cho sách điện tử.
+C. Thiết kế giao diện cho các ứng dụng trên điện thoại.
+*D. Theo dõi, duy trì hoạt động ổn định của hệ thống mạng.
+Lời giải: Người quản trị mạng thiết lập, theo dõi, duy trì và khắc phục sự cố để hệ thống mạng hoạt động ổn định.
+
+Câu 12. Một học sinh nhờ AI viết đoạn chương trình rồi dùng ngay. Việc nào sau đây học sinh nên làm trước khi sử dụng?
+*A. Đọc hiểu và chạy thử chương trình với nhiều bộ dữ liệu.
+B. In chương trình ra giấy rồi nộp.
+C. Đổi tên các biến trong chương trình để trông khác bản gốc.
+D. Xoá hết chú thích để chương trình ngắn hơn.
+Lời giải: Mã do AI tạo ra có thể có lỗi, vì vậy cần đọc hiểu và kiểm thử.
+
+Câu 13. Đoạn mã sau hiển thị khung có màu chữ và màu nền như thế nào?
+```
+<p style="color: white; background-color: green;">Thông báo nghỉ lễ</p>
+```
+A. Chữ và nền đều màu trắng.
+B. Chữ trắng, viền xanh lá cây, nền trắng.
+*C. Chữ trắng, nền xanh lá cây.
+D. Chữ xanh lá cây, nền trắng.
+Lời giải: color là màu chữ, background-color là màu nền.
+
+Câu 14. Hệ thống nào sau đây là một ví dụ về ứng dụng của Trí tuệ nhân tạo?
+A. Bảng tính tự cộng tổng một cột số.
+*B. Phần mềm nhận dạng khuôn mặt để mở khoá điện thoại.
+C. Máy tính cầm tay thực hiện phép nhân.
+D. Đồng hồ báo thức đổ chuông vào giờ đã hẹn.
+Lời giải: Nhận dạng khuôn mặt cần khả năng nhận thức hình ảnh và học từ dữ liệu. Các thiết bị còn lại chỉ làm theo thao tác đã định sẵn.
+
+Câu 15. Trong một cuộc họp trực tuyến, một bạn lỡ bật micro làm lộ chuyện riêng. Hành động nào sau đây là phù hợp?
+*A. Nhắc riêng để bạn tắt micro và không bàn tán chuyện đó.
+B. Đăng câu chuyện lên mạng xã hội.
+C. Nhắc lại chuyện đó trong khung trò chuyện chung.
+D. Cười lớn để mọi người chú ý.
+Lời giải: Tôn trọng sự riêng tư của người khác là biểu hiện của ứng xử nhân văn.
+
+Câu 16. Vai trò nào sau đây KHÔNG phải của Router?
+A. Tìm đường chuyển tiếp gói tin.
+B. Kết nối các mạng khác nhau.
+C. Kết nối mạng LAN với Internet.
+*D. Lưu trữ nội dung của các trang web.
+Lời giải: Nội dung trang web được lưu trên máy chủ web.
+
+Câu 17. Phần tử nào sau đây chỉ gồm thẻ mở, KHÔNG có thẻ đóng?
+A. <p>
+B. <table>
+*C. <img>
+D. <form>
+Lời giải: img, br, hr, input là các phần tử không có nội dung và không có thẻ đóng.
+
+Câu 18. Cho đoạn chương trình Python sau:
+```
+n = 30
+d = 0
+while n > 1:
+    n = n // 2
+    d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 15
+B. 3
+C. 5
+*D. 4
+Lời giải: n lần lượt là 30, 15, 7, 3, 1. Vòng lặp thực hiện 4 lần.
+
+Câu 19. Đoạn mã sau có dòng chữ "Chúc mừng" hiển thị như thế nào?
+```
+<style> .cm {font-size: 28px; font-weight: bold; color: red;} </style>
+<p class="cm">Chúc mừng</p>
+```
+A. Cỡ chữ 28 pixel, in nghiêng, màu đỏ.
+B. Cỡ chữ 28 pixel, in đậm, nền đỏ.
+C. Cỡ chữ mặc định, màu đen.
+*D. Cỡ chữ 28 pixel, in đậm, màu đỏ.
+Lời giải: Phần tử p có class="cm" nên được áp dụng cả ba khai báo.
+
+Câu 20. Để chia sẻ một thư mục trong mạng LAN, cần thực hiện các thao tác: (1) Chọn người dùng hoặc nhóm được chia sẻ; (2) Mở ứng dụng quản lí tệp, tìm thư mục; (3) Nhấn Share để hoàn tất; (4) Thiết lập quyền truy cập. Thứ tự nào sau đây là đúng?
+A. (1), (2), (3), (4).
+*B. (2), (1), (4), (3).
+C. (3), (2), (1), (4).
+D. (2), (3), (4), (1).
+Lời giải: Tìm thư mục, chọn người được chia sẻ, đặt quyền cho người đó rồi nhấn Share để hoàn tất.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+x = 9
+y = 5
+t = x
+x = y
+y = t
+print(x, y)
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+*A. 5 9
+B. 5 5
+C. 9 9
+D. 9 5
+Lời giải: Biến t giữ giá trị ban đầu của x, nhờ đó hai biến đổi giá trị cho nhau: x = 5, y = 9.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = "VAT LI"
+d = 0
+for c in s:
+    if c == "A" or c == "O":
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 1
+B. 6
+C. 2
+D. 3
+Lời giải: Chương trình đếm số kí tự "A" hoặc "O" trong xâu "VAT LI". Có 1 kí tự như vậy.
+
+Câu 23. Bảng được tạo bởi đoạn mã sau có bao nhiêu hàng và bao nhiêu cột?
+```
+<table>
+  <tr><td>Lan</td><td>9</td><td>12A1</td></tr>
+  <tr><td>Minh</td><td>8</td><td>12A2</td></tr>
+</table>
+```
+A. 3 hàng, 2 cột.
+*B. 2 hàng, 3 cột.
+C. 2 hàng, 2 cột.
+D. 6 hàng, 1 cột.
+Lời giải: Mỗi tr là một hàng, mỗi td là một ô. Có 2 phần tử tr, mỗi hàng có 3 ô.
+
+Câu 24. Đoạn mã sau hiển thị số thứ tự của các mục như thế nào?
+```
+<ol start="4">
+  <li>Toán</li>
+  <li>Tin học</li>
+</ol>
+```
+A. Dấu chấm tròn ở đầu mỗi mục.
+B. 1. và 2.
+*C. 4. và 5.
+D. 4. và 4.
+Lời giải: Thuộc tính start quy định số bắt đầu của danh sách có thứ tự.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  div p {color: red;}
+  h2, h3 {color: blue;}
+</style>
+<h2>Lịch thi</h2>
+<div>
+  <h3>Phần một</h3>
+  <p>Nội dung một</p>
+</div>
+<p>Nội dung hai</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Bộ chọn h2, h3 chỉ áp dụng cho phần tử h3 nằm trong h2. (S)
+b) Cả hai tiêu đề h2 và h3 đều có màu xanh dương. (Đ)
+c) Nếu xoá chữ div trong bộ chọn div p thì cả hai đoạn văn đều có màu đỏ. (Đ)
+d) Dòng "Nội dung hai" có màu đỏ. (S)
+Lời giải:
+**a) Sai.** Quan hệ nằm trong được viết bằng dấu cách, không phải dấu phẩy.
+**b) Đúng.** Dấu phẩy nhóm hai bộ chọn h2 và h3 dùng chung khai báo.
+**c) Đúng.** Khi đó bộ chọn p áp dụng cho mọi đoạn văn.
+**d) Sai.** Phần tử p này nằm ngoài div nên bộ chọn div p không áp dụng.
+
+Câu 2. Bạn Vy nhập địa chỉ https://thuvien.edu.vn vào trình duyệt để đọc sách trực tuyến. Có một số nhận định về quá trình này như sau:
+a) Nếu máy chủ web đổi địa chỉ IP và DNS được cập nhật, bạn vẫn dùng tên miền cũ để truy cập. (Đ)
+b) Giao thức HTTPS chỉ dùng để gửi thư điện tử. (S)
+c) Giao thức IP có nhiệm vụ yêu cầu gửi lại những gói tin bị mất. (S)
+d) Tên miền thuvien.edu.vn được DNS chuyển thành địa chỉ IP của máy chủ web. (Đ)
+Lời giải:
+**a) Đúng.** Tên miền không phụ thuộc vào một địa chỉ IP cố định.
+**b) Sai.** HTTPS truyền tải trang web có bảo mật.
+**c) Sai.** Đây là nhiệm vụ của TCP; IP phụ trách địa chỉ và định tuyến.
+**d) Đúng.** Đây là chức năng của hệ thống tên miền.
+
+Câu 3. Thư viện quản lí việc mượn sách bằng cơ sở dữ liệu gồm ba bảng:
+- SACH(maSach, tenSach, tacGia)
+- DOC_GIA(maDG, hoTen, lop)
+- MUON(maMuon, maDG, maSach, ngayMuon)
+Mỗi sách, mỗi độc giả, mỗi lần mượn có một mã riêng. Có một số nhận định như sau:
+a) Trường hoTen là lựa chọn tốt nhất làm khoá chính của bảng DOC_GIA. (S)
+b) Trường maSach là khoá chính của bảng SACH. (Đ)
+c) Cần nhập dữ liệu độc giả vào bảng DOC_GIA trước khi nhập lần mượn của người đó. (Đ)
+d) Để biết tên sách mà một độc giả đã mượn, chỉ cần truy vấn bảng DOC_GIA. (S)
+Lời giải:
+**a) Sai.** Họ tên có thể trùng nhau.
+**b) Đúng.** Mỗi sách có một mã riêng nên maSach xác định duy nhất một bản ghi.
+**c) Đúng.** maDG trong MUON là khoá ngoài, tham chiếu đến DOC_GIA.
+**d) Sai.** Cần liên kết ba bảng: DOC_GIA, MUON và SACH.
+
+Câu 4. Lớp 12A1 dùng Google Sites để tạo trang lưu niệm gồm trang chủ, thư viện ảnh và lời nhắn. Có một số nhận định như sau:
+a) Website chỉ xem được trên máy tính của người tạo. (S)
+b) Có thể giới hạn chỉ thành viên trong lớp mới xem được trang. (Đ)
+c) Ảnh phải được đổi sang định dạng .html mới chèn được. (S)
+d) Sau khi chỉnh sửa, người xem thấy ngay thay đổi mà không cần xuất bản lại. (S)
+Lời giải:
+**a) Sai.** Sau khi xuất bản, người được phép có thể xem qua Internet.
+**b) Đúng.** Phần mềm cho phép thiết lập quyền xem.
+**c) Sai.** Có thể chèn ảnh .jpg, .png trực tiếp.
+**d) Sai.** Thay đổi chỉ hiển thị cho người xem sau khi xuất bản lại.
+

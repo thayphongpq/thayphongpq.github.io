@@ -1,0 +1,253 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 11 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Thiết bị nào sau đây cho phép các thiết bị không dây kết nối vào mạng LAN có dây?
+*A. Access Point.
+B. Bộ lưu điện.
+C. Hub.
+D. Modem quay số.
+Lời giải: Access Point phát sóng Wi-Fi, làm cầu nối giữa thiết bị không dây và mạng có dây.
+
+Câu 2. Công việc của người phân tích dữ liệu là gì?
+A. Vẽ biển quảng cáo.
+B. Lắp đặt cáp quang cho hộ gia đình.
+C. Quản lí nội dung bài đăng trên các trang mạng xã hội.
+*D. Xử lí dữ liệu để rút ra thông tin hỗ trợ ra quyết định.
+Lời giải: Người phân tích dữ liệu thu thập, làm sạch, phân tích dữ liệu và trình bày kết quả.
+
+Câu 3. Tính năng nào sau đây của phần mềm bản đồ thể hiện việc ứng dụng AI?
+A. Hiển thị tên phiên bản phần mềm.
+B. Đổi màu nền bản đồ sang tối.
+*C. Dự đoán thời gian di chuyển dựa trên dữ liệu giao thông.
+D. Đổi đơn vị đo khoảng cách từ kilômét sang dặm trên bản đồ.
+Lời giải: Việc dự đoán dựa trên phân tích lượng lớn dữ liệu giao thông là ứng dụng của AI, học máy.
+
+Câu 4. Công việc nào sau đây là công việc chính của người làm nghề quản trị mạng?
+A. Biên tập nội dung cho trang web của cơ quan.
+B. Thiết kế giao diện cho các ứng dụng trên điện thoại.
+*C. Theo dõi, duy trì hoạt động ổn định của hệ thống mạng.
+D. Vẽ minh hoạ cho sách điện tử.
+Lời giải: Người quản trị mạng thiết lập, theo dõi, duy trì và khắc phục sự cố để hệ thống mạng hoạt động ổn định.
+
+Câu 5. Phần mềm nào sau đây là hệ quản trị cơ sở dữ liệu?
+*A. MySQL.
+B. Google Chrome.
+C. Notepad.
+D. GIMP.
+Lời giải: MySQL là hệ quản trị cơ sở dữ liệu quan hệ. Các phần mềm còn lại là phần mềm chỉnh sửa ảnh, trình duyệt, vẽ đồ hoạ, soạn thảo.
+
+Câu 6. Biện pháp nào sau đây giúp mạng Wi-Fi gia đình an toàn hơn?
+A. Tắt mã hoá để kết nối nhanh hơn.
+*B. Đặt mật khẩu mạnh và thay mật khẩu mặc định của thiết bị.
+C. Đặt bộ phát ở nơi cao, thoáng để sóng phủ khắp ngôi nhà.
+D. Dán mật khẩu ở cổng nhà.
+Lời giải: Mật khẩu mạnh và thay đổi thông tin quản trị mặc định giúp hạn chế truy cập trái phép.
+
+Câu 7. Thông tin nào sau đây là thông tin cá nhân nhạy cảm, không nên công khai trên mạng?
+A. Tên bộ phim yêu thích.
+*B. Số căn cước và số tài khoản ngân hàng.
+C. Kết quả trận bóng đá của đội tuyển trường.
+D. Danh sách các món ăn nổi tiếng ở địa phương.
+Lời giải: Kẻ xấu có thể dùng số căn cước, số tài khoản để giả mạo và lừa đảo.
+
+Câu 8. Phần mềm độc hại thường lây vào máy tính qua hành động nào sau đây?
+A. Thay đổi hình nền máy tính.
+B. Tăng âm lượng loa.
+C. Sắp xếp lại các biểu tượng trên màn hình.
+*D. Mở tệp đính kèm trong thư điện tử của người lạ.
+Lời giải: Tệp đính kèm, liên kết lạ là con đường lây nhiễm phần mềm độc hại phổ biến.
+
+Câu 9. Kẻ xấu dùng AI tạo video giả có khuôn mặt và giọng nói giống giám đốc công ty để lừa chuyển tiền. Công nghệ này thường được gọi là gì?
+A. Cookie.
+B. Backup.
+C. Bluetooth.
+*D. Deepfake.
+Lời giải: Deepfake dùng AI để tạo hình ảnh, âm thanh, video giả mạo rất giống người thật.
+
+Câu 10. Phát biểu nào sau đây đúng về khoá chính của một bảng?
+A. Khoá chính của bảng này luôn phải trùng tên với khoá chính của bảng khác.
+B. Khoá chính bắt buộc phải là một trường có kiểu dữ liệu ngày tháng.
+*C. Giá trị của khoá chính không được trùng nhau và không được để trống.
+D. Khoá chính có thể để trống ở một số bản ghi.
+Lời giải: Khoá chính xác định duy nhất mỗi bản ghi nên không được trùng và không được để trống.
+
+Câu 11. Hành vi nào sau đây vi phạm pháp luật về sử dụng mạng?
+A. Gửi lời chúc mừng sinh nhật bạn trên mạng xã hội.
+*B. Đăng tin sai sự thật xúc phạm danh dự người khác.
+C. Tham gia khoá học trực tuyến.
+D. Chia sẻ bài viết của trang tin chính thống.
+Lời giải: Tung tin sai sự thật, xúc phạm danh dự, nhân phẩm người khác là hành vi vi phạm pháp luật.
+
+Câu 12. Việc ứng dụng AI trong ngân hàng để phát hiện giao dịch bất thường dựa trên điều gì?
+A. Đo khoảng cách từ nhà khách hàng đến trường học.
+B. Chọn ngẫu nhiên một số giao dịch để khoá.
+*C. So sánh giao dịch mới với thói quen giao dịch đã học được.
+D. Đếm số chi nhánh của ngân hàng.
+Lời giải: Hệ thống học các giao dịch bình thường, từ đó nhận ra những giao dịch khác thường.
+
+Câu 13. Đoạn mã nào sau đây chèn ảnh logo.png có chiều rộng 300 pixel vào trang web?
+A. <image link="logo.png" width="300">
+B. <img href="logo.png" width="300">
+*C. <img src="logo.png" width="300">
+D. <img alt="logo.png" width="300">
+Lời giải: Phần tử img dùng thuộc tính src để chỉ ra tệp ảnh, width để đặt chiều rộng.
+
+Câu 14. Đoạn mã nào sau đây dùng để viết công thức CO₂ với số 2 ở vị trí chỉ số dưới?
+A. CO<b>2</b>
+*B. CO<sub>2</sub>
+C. CO<sup>2</sup>
+D. CO<small>2</small>
+Lời giải: sub tạo chỉ số dưới, sup tạo chỉ số trên.
+
+Câu 15. Phần tử HTML nào sau đây tạo tiêu đề có kích thước lớn nhất theo mặc định?
+A. <title>
+B. <head>
+C. <h6>
+*D. <h1>
+Lời giải: Các tiêu đề từ h1 đến h6 có kích thước mặc định giảm dần, h1 lớn nhất.
+
+Câu 16. Trong bộ giao thức TCP/IP, giao thức IP có vai trò nào sau đây?
+A. Chuyển tín hiệu số thành tín hiệu tương tự.
+B. Hiển thị trang web trên màn hình.
+C. Soạn thảo nội dung thư điện tử.
+*D. Quy định cách đánh địa chỉ và định tuyến gói tin.
+Lời giải: IP phụ trách địa chỉ và định tuyến; TCP bảo đảm dữ liệu đến đầy đủ, đúng thứ tự.
+
+Câu 17. Để nhận được kết quả tốt hơn từ công cụ AI tạo sinh, người dùng nên làm gì?
+A. Gửi cùng một yêu cầu thật nhiều lần liên tiếp.
+*B. Mô tả yêu cầu rõ ràng, nêu bối cảnh và dạng kết quả mong muốn.
+C. Viết yêu cầu chung chung để công cụ được tự do lựa chọn cách trả lời.
+D. Gửi kèm mật khẩu cá nhân.
+Lời giải: Yêu cầu càng rõ mục đích, bối cảnh và dạng kết quả thì công cụ càng trả lời sát nhu cầu.
+
+Câu 18. Ưu điểm nào sau đây thuộc về mạng không dây so với mạng có dây?
+*A. Người dùng có thể di chuyển trong vùng phủ sóng mà vẫn kết nối.
+B. Tín hiệu không bao giờ bị nhiễu.
+C. Tốc độ không thay đổi dù thiết bị ở xa hay ở gần điểm phát sóng.
+D. Không cần bất kì thiết bị mạng nào.
+Lời giải: Mạng không dây linh hoạt về vị trí, nhưng dễ bị nhiễu và cần được bảo mật tốt.
+
+Câu 19. Phần tử nào sau đây tạo danh sách thả xuống để chọn tỉnh, thành phố trong biểu mẫu?
+A. <form> chứa các phần tử <p>
+B. <ul> chứa các phần tử <li>
+C. <table> chứa các phần tử <td>
+*D. <select> chứa các phần tử <option>
+Lời giải: select tạo danh sách chọn, mỗi option là một lựa chọn.
+
+Câu 20. Nghề nào sau đây KHÔNG thuộc nhóm nghề quản trị trong ngành Công nghệ thông tin?
+A. Quản trị cơ sở dữ liệu.
+B. Bảo mật hệ thống thông tin.
+*C. Sửa chữa và bảo trì máy tính.
+D. Quản trị và bảo trì hệ thống.
+Lời giải: Sửa chữa và bảo trì máy tính thuộc nhóm nghề dịch vụ.
+
+Câu 21. Khả năng nào sau đây là đặc trưng của Trí tuệ nhân tạo tổng quát (AI tổng quát), hiện vẫn là mục tiêu nghiên cứu?
+*A. Tự học và thực hiện được nhiều loại công việc trí tuệ như con người.
+B. Dịch văn bản từ tiếng Anh sang tiếng Việt.
+C. Gợi ý sản phẩm dựa trên lịch sử mua hàng.
+D. Lọc thư rác dựa trên những thư đã được người dùng đánh dấu trước.
+Lời giải: Các phương án còn lại đều là nhiệm vụ cụ thể mà AI hẹp đã làm được. AI tổng quát phải giải quyết được nhiều loại công việc như con người.
+
+Câu 22. Đoạn mã sau hiển thị chữ "Khai giảng" có đặc điểm nào?
+```
+<style>
+  #kg {border-style: dotted; font-size: 32px;}
+</style>
+<p id="kg">Khai giảng</p>
+```
+A. Cỡ chữ mặc định, viền dạng chấm.
+*B. Cỡ chữ 32 pixel, viền dạng chấm.
+C. Cỡ chữ 32 pixel, viền nét đứt.
+D. Cỡ chữ 32 pixel, viền nét liền.
+Lời giải: dotted là viền dạng chấm, solid là nét liền, dashed là nét đứt.
+
+Câu 23. Đoạn mã sau hiển thị dòng "Ghi nhớ" với màu nào?
+```
+<style> div {color: red;} </style>
+<div>
+  <p>Ghi nhớ</p>
+</div>
+```
+*A. Đỏ.
+B. Trắng.
+C. Đen.
+D. Xanh dương.
+Lời giải: Thuộc tính color được kế thừa: p không có khai báo riêng nên nhận màu của phần tử div chứa nó.
+
+Câu 24. Đoạn mã sau có bao nhiêu dòng chữ hiển thị màu đỏ?
+```
+<style> .do {color: red;} </style>
+<p class="do">Dòng một</p>
+<p>Dòng hai</p>
+<h3 class="do">Dòng ba</h3>
+<p id="do">Dòng bốn</p>
+```
+*A. 2
+B. 3
+C. 1
+D. 4
+Lời giải: Bộ chọn .do áp dụng cho phần tử có class="do": dòng một và dòng ba. Dòng bốn dùng id nên không được áp dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhà trường khảo sát hoạt động ngoại khoá bằng biểu mẫu sau:
+```
+<form action="khaosat.php">
+  Mật mã lớp: <input type="password" name="ma"><br>
+  Môn yêu thích:
+  <input type="checkbox" name="mon" value="bongda"> Bóng đá
+  <input type="checkbox" name="mon" value="bongchuyen"> Bóng chuyền<br>
+  Góp ý: <textarea name="gopy" rows="4" cols="50"></textarea><br>
+  <input type="submit" value="Hoàn thành">
+  <input type="reset" value="Làm lại">
+</form>
+```
+Có một số nhận định về biểu mẫu trên như sau:
+a) Nếu đổi hai checkbox thành radio thì người dùng chỉ chọn được một môn. (Đ)
+b) Vùng góp ý có 50 dòng và 4 cột. (S)
+c) Người dùng có thể chọn cả hai môn yêu thích. (Đ)
+d) Các kí tự nhập vào ô "Mật mã lớp" không hiển thị rõ trên màn hình. (Đ)
+Lời giải:
+**a) Đúng.** Hai nút radio cùng name chỉ cho phép chọn một.
+**b) Sai.** rows="4" là 4 dòng, cols="50" là 50 cột.
+**c) Đúng.** checkbox cho phép chọn nhiều mục.
+**d) Đúng.** input kiểu password che các kí tự được nhập.
+
+Câu 2. Trong giờ thực hành, máy tính số 7 không truy cập được Internet, trong khi các máy khác trong phòng vẫn truy cập bình thường. Có một số nhận định như sau:
+a) Cần cài đặt lại hệ điều hành cho tất cả các máy trong phòng. (S)
+b) Nguyên nhân chắc chắn là Router của trường bị hỏng. (S)
+c) Thử cắm dây mạng của máy này sang một cổng khác của Switch là cách kiểm tra hợp lí. (Đ)
+d) Có thể máy tính chưa được cấp địa chỉ IP hợp lệ. (Đ)
+Lời giải:
+**a) Sai.** Các máy khác hoạt động bình thường nên không cần cài lại.
+**b) Sai.** Nếu Router hỏng thì các máy khác cũng mất Internet.
+**c) Đúng.** Cách này giúp phát hiện cổng Switch bị hỏng.
+**d) Đúng.** Không có địa chỉ IP hợp lệ thì không trao đổi được dữ liệu với mạng.
+
+Câu 3. Cửa hàng điện máy lưu dữ liệu bằng hai bảng:
+- LOAI(maLoai, tenLoai)
+- SAN_PHAM(maSP, tenSP, gia, soLuong, maLoai)
+Mỗi loại và mỗi sản phẩm có một mã riêng. Có một số nhận định về việc tạo và khai thác cơ sở dữ liệu này như sau:
+a) Để đưa ra sản phẩm có giá cao nhất lên đầu, dùng ORDER BY gia ASC. (S)
+b) Hai sản phẩm khác nhau không được có cùng maLoai. (S)
+c) Trường gia nên có kiểu dữ liệu ngày tháng. (S)
+d) Lưu tên loại trong bảng riêng giúp tránh lặp lại tên loại ở nhiều sản phẩm. (Đ)
+Lời giải:
+**a) Sai.** ASC là tăng dần; phải dùng DESC.
+**b) Sai.** Một loại có nhiều sản phẩm nên maLoai được lặp lại trong SAN_PHAM.
+**c) Sai.** Giá là số, cần kiểu số để tính toán.
+**d) Đúng.** Tách bảng làm giảm dư thừa dữ liệu.
+
+Câu 4. Trước khi xây dựng website cho câu lạc bộ thiện nguyện, nhóm phụ trách họp để lập kế hoạch. Có một số ý kiến như sau:
+a) Cần xác định mục đích và đối tượng người xem trước khi thiết kế. (Đ)
+b) Nên chọn màu sắc trước, nội dung để sau cùng rồi tính. (S)
+c) Nên phác thảo cấu trúc các trang và liên kết giữa chúng. (Đ)
+d) Website đã xuất bản thì không thể chỉnh sửa nữa. (S)
+Lời giải:
+**a) Đúng.** Đây là bước đầu tiên khi xây dựng website.
+**b) Sai.** Nội dung và cấu trúc cần được xác định trước hình thức.
+**c) Đúng.** Việc này giúp website rõ ràng, dễ điều hướng.
+**d) Sai.** Có thể chỉnh sửa và xuất bản lại bất cứ lúc nào.
+

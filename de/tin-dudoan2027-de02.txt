@@ -1,0 +1,241 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 02 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Yêu cầu nào sau đây phù hợp nhất để giao cho công cụ AI tạo sinh thực hiện?
+*A. Vẽ một bức tranh minh hoạ theo mô tả bằng lời.
+B. Đo nhiệt độ của phòng học.
+C. Tăng dung lượng ổ đĩa cứng.
+D. Sao chép tệp từ thẻ nhớ sang máy tính.
+Lời giải: Tạo hình ảnh mới từ mô tả là khả năng điển hình của AI tạo sinh.
+
+Câu 2. Em lỡ chia sẻ một tin sai sự thật. Cách ứng xử nào sau đây là phù hợp nhất?
+A. Khoá tài khoản rồi lập tài khoản mới.
+*B. Gỡ bài, đính chính và xin lỗi mọi người.
+C. Đổ lỗi cho người đăng đầu tiên.
+D. Để nguyên vì chỉ là chia sẻ lại.
+Lời giải: Nhận lỗi, đính chính giúp hạn chế tác hại và thể hiện trách nhiệm của người dùng mạng.
+
+Câu 3. Trợ lí ảo trên điện thoại chuyển lời nói của người dùng thành văn bản. Việc này thuộc kĩ thuật nào sau đây?
+A. Nhận dạng chữ viết tay.
+B. Nén tệp âm thanh.
+*C. Nhận dạng tiếng nói.
+D. Nhận dạng khuôn mặt.
+Lời giải: Chuyển tín hiệu âm thanh lời nói thành văn bản là nhận dạng tiếng nói.
+
+Câu 4. Trong phần tử img, thuộc tính alt có tác dụng gì?
+*A. Cung cấp văn bản thay thế khi ảnh không hiển thị được.
+B. Chỉ ra tệp ảnh cần chèn.
+C. Tạo đường viền cho ảnh.
+D. Quy định tỉ lệ thu nhỏ của ảnh trên điện thoại.
+Lời giải: Văn bản trong alt hiển thị khi không tải được ảnh và hỗ trợ người khiếm thị dùng phần mềm đọc màn hình.
+
+Câu 5. Tường lửa (firewall) có tác dụng nào sau đây?
+A. Phân giải tên miền thành địa chỉ IP của máy chủ web.
+*B. Kiểm soát và ngăn chặn các truy cập trái phép qua mạng.
+C. Sao lưu dữ liệu lên đĩa cứng ngoài.
+D. Tăng dung lượng bộ nhớ RAM.
+Lời giải: Tường lửa giám sát dữ liệu ra vào mạng theo các quy tắc đã thiết lập.
+
+Câu 6. Phát biểu nào sau đây đúng về ngôn ngữ HTML?
+A. Là ngôn ngữ chỉ dùng để tạo hiệu ứng âm thanh.
+B. Là giao thức truyền thư điện tử.
+C. Là phần mềm dùng để duyệt web.
+*D. Dùng các thẻ để mô tả cấu trúc và nội dung của trang web.
+Lời giải: HTML là ngôn ngữ đánh dấu siêu văn bản, trình duyệt đọc mã HTML để hiển thị trang web.
+
+Câu 7. Bộ chọn a:visited áp dụng cho những liên kết nào sau đây?
+A. Liên kết đang được trỏ chuột vào.
+B. Liên kết nằm trong bảng.
+*C. Liên kết mà người dùng đã truy cập.
+D. Liên kết chưa được truy cập.
+Lời giải: visited là lớp giả dành cho liên kết đã được truy cập.
+
+Câu 8. Bình luận nào sau đây phù hợp khi góp ý cho một bài thuyết trình của bạn trên nhóm lớp?
+*A. "Phần mở đầu rất hay, bạn thêm số liệu ở phần sau thì sẽ thuyết phục hơn."
+B. "Mình không xem nhưng chắc chắn là chán."
+C. "Trình bày thế này thì cả lớp ngủ hết, lần sau để người khác làm cho nhanh."
+D. "Bài này chắc chép ở đâu về chứ bạn làm sao mà viết được như thế."
+Lời giải: Góp ý cụ thể, tích cực giúp bạn tiến bộ và giữ được mối quan hệ tốt.
+
+Câu 9. Vai trò chính của CSS trong thiết kế trang web là gì?
+A. Phân giải tên miền thành địa chỉ IP.
+B. Tạo cấu trúc và nội dung của trang web.
+C. Truyền trang web từ máy chủ đến trình duyệt.
+*D. Quy định cách trình bày, hiển thị của các phần tử HTML.
+Lời giải: HTML tạo cấu trúc, nội dung; CSS định dạng màu sắc, phông chữ, bố cục.
+
+Câu 10. Địa chỉ nào sau đây là địa chỉ IPv4 hợp lệ?
+A. 300.168.1.20
+B. 192.168.1
+*C. 192.168.1.20
+D. 192,168,1,20
+Lời giải: Địa chỉ IPv4 gồm bốn số từ 0 đến 255, cách nhau bởi dấu chấm.
+
+Câu 11. Giáo viên dùng AI để soạn câu hỏi trắc nghiệm. Việc nào sau đây cần được thực hiện trước khi giao cho học sinh?
+A. Chuyển tất cả câu hỏi sang một phông chữ thống nhất.
+B. Xếp lại các câu hỏi theo thứ tự bảng chữ cái đầu câu.
+C. Tăng số câu hỏi lên gấp đôi.
+*D. Kiểm tra tính chính xác của câu hỏi và đáp án.
+Lời giải: Nội dung do AI tạo ra có thể sai, người dùng phải kiểm tra và chịu trách nhiệm.
+
+Câu 12. Phần mềm tự động tóm tắt một bài báo dài thành vài câu là ứng dụng thuộc lĩnh vực nào sau đây?
+A. Thị giác máy tính.
+B. Mạng máy tính.
+*C. Xử lí ngôn ngữ tự nhiên.
+D. Nhận dạng vân tay.
+Lời giải: Tóm tắt văn bản đòi hỏi máy tính xử lí và hiểu ngôn ngữ của con người.
+
+Câu 13. Người lạ trên mạng xã hội kết bạn và rủ em gặp riêng ở nơi vắng vẻ. Em nên làm gì?
+A. Cho người đó địa chỉ nhà trước.
+*B. Từ chối và báo cho cha mẹ hoặc thầy cô.
+C. Rủ thêm một bạn cùng lớp làm theo.
+D. Đồng ý vì người đó nói chuyện rất vui vẻ.
+Lời giải: Người lạ có thể có ý đồ xấu. Cần từ chối và chia sẻ với người lớn đáng tin cậy.
+
+Câu 14. Khi dùng chatbot AI để hỏi về một sự kiện lịch sử, cách làm nào sau đây là phù hợp?
+A. Tin tưởng hoàn toàn vì chatbot được huấn luyện từ nhiều dữ liệu.
+B. Hỏi lại cùng một câu cho đến khi có câu trả lời mình thích.
+C. Cung cấp mật khẩu tài khoản để chatbot trả lời chính xác hơn.
+*D. Kiểm tra lại câu trả lời bằng các nguồn thông tin đáng tin cậy.
+Lời giải: Chatbot có thể đưa ra thông tin sai hoặc đã cũ, người dùng cần đối chiếu với nguồn đáng tin cậy.
+
+Câu 15. Thiết bị nào sau đây cho phép các thiết bị không dây kết nối vào mạng LAN có dây?
+A. Hub.
+B. Máy chủ in.
+*C. Access Point.
+D. Modem quay số.
+Lời giải: Access Point phát sóng Wi-Fi, làm cầu nối giữa thiết bị không dây và mạng có dây.
+
+Câu 16. Tài khoản mạng xã hội của em bị người khác chiếm và nhắn tin vay tiền bạn bè. Việc nào sau đây cần làm ngay?
+A. Xoá ứng dụng khỏi điện thoại là đủ.
+*B. Báo cho bạn bè biết và thực hiện khôi phục tài khoản.
+C. Đăng bài trên tài khoản khác để thách thức kẻ chiếm đoạt.
+D. Nhờ bạn bè cho kẻ đó vay tiền trước.
+Lời giải: Cảnh báo bạn bè giúp ngăn thiệt hại; khôi phục tài khoản và đổi mật khẩu để giành lại quyền kiểm soát.
+
+Câu 17. Trong biểu mẫu HTML, phần tử nào sau đây tạo ô nhập văn bản một dòng?
+*A. <input type="text">
+B. <input type="submit">
+C. <select>
+D. <textarea>
+Lời giải: input kiểu text tạo ô nhập một dòng; textarea tạo vùng nhập nhiều dòng.
+
+Câu 18. Phần "https" trong địa chỉ của một trang web cho biết điều gì?
+A. Thư mục trên máy chủ nơi lưu trữ trang web đó.
+B. Đơn vị chịu trách nhiệm quản lí nội dung trang web.
+*C. Giao thức được dùng để truyền tải trang web.
+D. Ngôn ngữ dùng để viết trang web.
+Lời giải: https là giao thức truyền tải siêu văn bản có bảo mật.
+
+Câu 19. Internet vạn vật (IoT) được hiểu là gì?
+A. Mạng chỉ gồm các máy tính để bàn.
+B. Tập hợp các dịch vụ lưu trữ tệp tin của người dùng trên Internet.
+C. Tập hợp tất cả các trang web bán hàng.
+*D. Mạng lưới các thiết bị có thể thu thập và trao đổi dữ liệu với nhau.
+Lời giải: IoT kết nối các đồ vật, cảm biến, thiết bị để thu thập, trao đổi dữ liệu và tự động thực hiện công việc.
+
+Câu 20. Đoạn mã nào sau đây chèn ảnh truong.jpg có chiều rộng 300 pixel vào trang web?
+A. <img href="truong.jpg" width="300">
+B. <img src="truong.jpg" size="300">
+C. <image link="truong.jpg" width="300">
+*D. <img src="truong.jpg" width="300">
+Lời giải: Phần tử img dùng thuộc tính src để chỉ ra tệp ảnh, width để đặt chiều rộng.
+
+Câu 21. Khai báo color: rgb(0, 0, 255); cho chữ có màu nào sau đây?
+A. Đỏ.
+*B. Xanh dương.
+C. Xanh lá cây.
+D. Vàng.
+Lời giải: Ba số lần lượt là mức độ của đỏ, lục, lam; chỉ có lam đạt giá trị lớn nhất 255.
+
+Câu 22. Nhà khoa học nào sau đây đề xuất phép thử để đánh giá máy tính có thể hiện trí thông minh như con người hay không (phép thử Turing)?
+*A. Alan Turing.
+B. Steve Jobs.
+C. Isaac Newton.
+D. Tim Berners-Lee.
+Lời giải: Phép thử Turing do Alan Turing đề xuất năm 1950.
+
+Câu 23. Bộ chọn CSS nào sau đây chọn phần tử có thuộc tính id="menu"?
+*A. #menu
+B. :menu
+C. *menu
+D. .menu
+Lời giải: Bộ chọn id bắt đầu bằng dấu #, theo sau là giá trị của thuộc tính id.
+
+Câu 24. Phần nội dung hiển thị trên cửa sổ trình duyệt của trang web được đặt trong phần tử nào sau đây?
+A. <head>
+*B. <body>
+C. <style>
+D. <title>
+Lời giải: Phần body chứa nội dung hiển thị, phần head chứa thông tin mô tả về trang.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một website gồm ba trang index.html, tintuc.html, lienhe.html. Phần head của cả ba trang đều có đoạn mã:
+```
+<link rel="stylesheet" href="kieu.css">
+```
+Tệp kieu.css có nội dung như sau:
+```
+h1 {color: navy; text-align: center;}
+p {font-size: 18px;}
+```
+Có một số nhận định như sau:
+a) Đây là cách sử dụng CSS ngoài. (Đ)
+b) Nếu một trang có <h1 style="color: red;"> thì tiêu đề đó có màu đỏ. (Đ)
+c) Sửa cỡ chữ của p trong kieu.css thì cả ba trang đều thay đổi. (Đ)
+d) Muốn đổi màu tiêu đề h1 của cả ba trang phải sửa cả ba tệp HTML. (S)
+Lời giải:
+**a) Đúng.** Khai báo CSS được viết trong tệp riêng và liên kết bằng phần tử link.
+**b) Đúng.** CSS viết trong thuộc tính style có độ ưu tiên cao hơn.
+**c) Đúng.** Ba trang cùng liên kết đến một tệp CSS.
+**d) Sai.** Chỉ cần sửa khai báo h1 trong tệp kieu.css.
+
+Câu 2. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  div p {color: red;}
+  h2, h3 {color: blue;}
+</style>
+<h2>Lịch thi</h2>
+<div>
+  <h3>Phần một</h3>
+  <p>Nội dung một</p>
+</div>
+<p>Nội dung hai</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Dòng "Phần một" có màu đỏ vì nằm trong div. (S)
+b) Nếu xoá chữ div trong bộ chọn div p thì cả hai đoạn văn đều có màu đỏ. (Đ)
+c) Dòng "Nội dung một" có màu đỏ. (Đ)
+d) Bộ chọn h2, h3 chỉ áp dụng cho phần tử h3 nằm trong h2. (S)
+Lời giải:
+**a) Sai.** div p chỉ áp dụng cho phần tử p, còn h3 có màu xanh dương.
+**b) Đúng.** Khi đó bộ chọn p áp dụng cho mọi đoạn văn.
+**c) Đúng.** Đây là phần tử p nằm trong div.
+**d) Sai.** Quan hệ nằm trong được viết bằng dấu cách, không phải dấu phẩy.
+
+Câu 3. Gia đình bạn Dũng có một thiết bị do nhà mạng lắp đặt, vừa kết nối Internet vừa phát Wi-Fi. Tầng ba của nhà sóng rất yếu. Có một số nhận định như sau:
+a) Khi mất Internet, các thiết bị trong nhà không thể trao đổi dữ liệu với nhau qua Wi-Fi. (S)
+b) Tường và khoảng cách có thể làm sóng Wi-Fi yếu đi. (Đ)
+c) Lắp thêm một Access Point ở tầng ba giúp cải thiện sóng. (Đ)
+d) Thiết bị này tích hợp chức năng của Router và Access Point. (Đ)
+Lời giải:
+**a) Sai.** Mạng nội bộ vẫn hoạt động khi mất Internet.
+**b) Đúng.** Sóng vô tuyến suy giảm khi truyền xa và qua vật cản.
+**c) Đúng.** Access Point mở rộng vùng phủ sóng.
+**d) Đúng.** Router kết nối Internet, Access Point phát Wi-Fi.
+
+Câu 4. Bệnh viện dự định dùng hệ thống AI hỗ trợ phát hiện bệnh phổi từ ảnh X-quang. Hệ thống được huấn luyện bằng hàng nghìn ảnh đã có kết luận của bác sĩ. Có một số nhận định như sau:
+a) Hệ thống có thể tự phát hiện mọi loại bệnh dù chưa từng được huấn luyện. (S)
+b) Ảnh và thông tin của người bệnh cần được bảo mật. (Đ)
+c) Hệ thống luôn cho kết quả đúng nên không cần bác sĩ kiểm tra. (S)
+d) Ảnh huấn luyện bị ghi sai kết luận có thể làm giảm độ chính xác. (Đ)
+Lời giải:
+**a) Sai.** AI hẹp chỉ thực hiện nhiệm vụ đã được huấn luyện.
+**b) Đúng.** Dữ liệu sức khoẻ là dữ liệu cá nhân nhạy cảm.
+**c) Sai.** AI có thể sai, bác sĩ phải xem xét và chịu trách nhiệm.
+**d) Đúng.** Hệ thống học theo dữ liệu, dữ liệu sai dẫn đến kết quả sai.
+

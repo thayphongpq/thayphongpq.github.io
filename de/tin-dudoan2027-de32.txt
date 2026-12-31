@@ -1,0 +1,259 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 32 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Mật khẩu nào sau đây có độ an toàn cao nhất?
+A. aaaaaaaa
+B. anthoi2009
+C. 12345678
+*D. Tr4#mBien_82kP
+Lời giải: Mật khẩu mạnh cần đủ dài, gồm chữ hoa, chữ thường, chữ số, kí hiệu và không dễ đoán.
+
+Câu 2. Nghề nào sau đây thuộc nhóm nghề quản trị trong ngành Công nghệ thông tin?
+A. Thiết kế đồ hoạ.
+B. Lập trình trò chơi.
+C. Thu ngân siêu thị.
+*D. Quản trị mạng.
+Lời giải: Nhóm nghề quản trị gồm quản trị mạng, quản trị và bảo trì hệ thống, bảo mật hệ thống thông tin, quản trị cơ sở dữ liệu.
+
+Câu 3. Giáo viên dùng AI để soạn câu hỏi trắc nghiệm. Việc nào sau đây cần được thực hiện trước khi giao cho học sinh?
+A. Chuyển câu hỏi thành tệp âm thanh.
+B. Chuyển tất cả câu hỏi sang một phông chữ thống nhất.
+*C. Kiểm tra tính chính xác của câu hỏi và đáp án.
+D. Xoá tất cả đáp án đúng.
+Lời giải: Nội dung do AI tạo ra có thể sai, người dùng phải kiểm tra và chịu trách nhiệm.
+
+Câu 4. Việc nào sau đây thuộc công việc bảo trì PHẦN CỨNG của người sửa chữa máy tính?
+A. Cập nhật trình duyệt web.
+*B. Vệ sinh và thay keo tản nhiệt cho bộ xử lí.
+C. Đổi mật khẩu tài khoản người dùng.
+D. Sao lưu dữ liệu và cài đặt lại hệ điều hành.
+Lời giải: Vệ sinh, thay thế linh kiện là công việc liên quan đến phần cứng.
+
+Câu 5. Một thư điện tử thông báo em trúng thưởng xe máy, yêu cầu nhấn vào liên kết và nhập thông tin ngân hàng. Em nên làm gì?
+A. Trả lời thư và gửi ảnh căn cước.
+B. Nhập ngay thông tin để kịp nhận thưởng.
+*C. Không nhấn vào liên kết và báo cho người lớn biết.
+D. Nhấn vào liên kết để xem thử rồi mới nhập thông tin.
+Lời giải: Đây là dấu hiệu của lừa đảo trực tuyến. Không mở liên kết lạ, không cung cấp thông tin cá nhân.
+
+Câu 6. Phần mềm dịch tự động dịch một câu tiếng Nhật sang tiếng Việt ngày càng tự nhiên hơn. Nguyên nhân chính là gì?
+*A. Phần mềm được huấn luyện với lượng dữ liệu ngôn ngữ ngày càng lớn.
+B. Từ điển giấy được bán rộng rãi hơn.
+C. Màn hình điện thoại có kích thước lớn hơn trước.
+D. Nhà sản xuất đã nhập sẵn bản dịch của mọi câu nói có thể xuất hiện.
+Lời giải: Các hệ thống dịch máy hiện nay học từ dữ liệu, nên dữ liệu lớn và đa dạng giúp chất lượng dịch tốt hơn.
+
+Câu 7. Biểu mẫu đặt vé cần ô chọn ngày. Phần tử nào sau đây phù hợp nhất?
+A. <input type="password">
+*B. <input type="date">
+C. <input type="reset">
+D. <input type="radio">
+Lời giải: Kiểu date cho phép người dùng chọn ngày, tháng, năm.
+
+Câu 8. Một phòng học có 40 máy tính nối dây vào cùng một mạng LAN. Thiết bị nào sau đây phù hợp nhất để kết nối các máy tính này?
+A. Một ổ đĩa mạng.
+B. Một Access Point duy nhất không có cổng dây.
+*C. Switch có đủ số cổng.
+D. Một máy in mạng.
+Lời giải: Switch nhiều cổng dùng để kết nối các máy tính có dây trong cùng mạng LAN.
+
+Câu 9. Lợi ích nào sau đây là của việc lưu trữ tệp trên dịch vụ đám mây?
+A. Tệp không bao giờ có thể bị lộ.
+B. Không cần Internet trong mọi trường hợp.
+C. Dung lượng lưu trữ luôn là vô hạn và miễn phí.
+*D. Truy cập được tệp từ nhiều thiết bị có kết nối Internet.
+Lời giải: Tệp lưu trên máy chủ của nhà cung cấp nên truy cập được từ nhiều nơi, nhưng cần Internet và bảo mật tài khoản.
+
+Câu 10. Phần tử nào sau đây cho phép nhúng một trang web khác (ví dụ bản đồ) vào trang đang xem?
+A. <label>
+B. <table>
+C. <form>
+*D. <iframe>
+Lời giải: iframe tạo khung hiển thị nội dung của một trang web khác.
+
+Câu 11. Sử dụng mạng xã hội quá nhiều mỗi ngày có thể gây ra hậu quả nào sau đây đối với học sinh?
+*A. Giảm thời gian học tập, ngủ và giao tiếp trực tiếp.
+B. Cải thiện thị lực.
+C. Giúp cơ thể khoẻ mạnh hơn mà không cần vận động.
+D. Tăng chiều cao nhanh hơn.
+Lời giải: Lạm dụng mạng xã hội ảnh hưởng đến sức khoẻ, học tập và các mối quan hệ trực tiếp.
+
+Câu 12. Kĩ năng nào sau đây cần thiết đối với người làm nghề sửa chữa và bảo trì máy tính?
+A. Thiết kế thời trang.
+B. Thiết kế bộ nhận diện thương hiệu cho cửa hàng.
+C. Dự báo giá cổ phiếu.
+*D. Chẩn đoán lỗi và lắp ráp, thay thế linh kiện.
+Lời giải: Người thợ cần xác định đúng lỗi phần cứng, phần mềm và thực hiện sửa chữa.
+
+Câu 13. Để hệ thống AI nhận dạng được các loài chim từ ảnh chụp, việc chuẩn bị nào sau đây là quan trọng nhất?
+*A. Thu thập nhiều ảnh có chất lượng, ghi đúng tên loài.
+B. Dùng máy in màu để in toàn bộ ảnh.
+C. Đổi tên tất cả các tệp ảnh thành chữ in hoa.
+D. Tăng độ sáng của màn hình máy tính.
+Lời giải: Chất lượng của hệ thống học từ dữ liệu phụ thuộc vào lượng dữ liệu đủ lớn, đa dạng và được gắn nhãn đúng.
+
+Câu 14. Khai báo border: 2px dashed red; tạo đường viền như thế nào?
+A. Dày 2 pixel, dạng chấm, màu đỏ.
+*B. Dày 2 pixel, nét đứt, màu đỏ.
+C. Dày 2 pixel, nét liền, màu đỏ.
+D. Gồm hai đường viền màu đỏ.
+Lời giải: solid là nét liền, dashed là nét đứt, dotted là dạng chấm, double là nét đôi.
+
+Câu 15. Khai báo p.ghichu {font-style: italic;} áp dụng cho phần tử nào sau đây?
+*A. <p class="ghichu">Lưu ý</p>
+B. <p id="ghichu">Lưu ý</p>
+C. <ghichu>Lưu ý</ghichu>
+D. <h2 class="ghichu">Lưu ý</h2>
+Lời giải: Bộ chọn p.ghichu chỉ chọn những phần tử p có class là ghichu.
+
+Câu 16. Để đoạn mã sau tạo ô nhập một dòng, cần điền giá trị nào vào dấu ba chấm?
+```
+Họ tên: <input type="..." name="hoten">
+```
+A. textarea
+B. checkbox
+*C. text
+D. radio
+Lời giải: Kiểu text tạo ô nhập văn bản một dòng.
+
+Câu 17. Thư viện muốn biết mỗi cuốn sách đã được mượn bao nhiêu lần. Dữ liệu nào sau đây cần được lưu lại?
+A. Tên người thiết kế phần mềm.
+B. Số ghế ngồi trong thư viện.
+*C. Thông tin của từng lần mượn sách.
+D. Màu bìa của từng cuốn sách.
+Lời giải: Muốn thống kê số lần mượn thì phải lưu dữ liệu về từng lần mượn (sách nào, ai mượn, khi nào).
+
+Câu 18. Việc nào sau đây thể hiện cách sử dụng AI tạo sinh có trách nhiệm trong học tập?
+A. Nộp nguyên bài do AI viết và nhận là bài của mình.
+*B. Dùng AI để gợi ý ý tưởng, tự viết bài và ghi rõ phần có AI hỗ trợ.
+C. Nhờ AI viết toàn bộ bài luận rồi thay một số từ để giáo viên không phát hiện.
+D. Nhờ AI tạo số liệu thí nghiệm giả cho báo cáo.
+Lời giải: Sử dụng AI cần trung thực, tuân thủ quy định và hiểu rõ nội dung mình nộp.
+
+Câu 19. Phát biểu nào sau đây đúng về địa chỉ IP?
+A. Mọi máy tính trên thế giới đều sử dụng chung một địa chỉ IP duy nhất.
+B. Địa chỉ IP là địa chỉ nhà của người dùng.
+*C. Mỗi thiết bị cần có địa chỉ IP để trao đổi dữ liệu trên Internet.
+D. Địa chỉ IP chỉ dùng cho máy in.
+Lời giải: Địa chỉ IP dùng để định danh và định vị thiết bị trong mạng, nhờ đó gói tin được chuyển đến đúng nơi.
+
+Câu 20. Khai báo CSS nào sau đây đặt màu NỀN của trang web là màu vàng?
+A. head {background-color: yellow;}
+*B. body {background-color: yellow;}
+C. body {color: yellow;}
+D. body {border: yellow;}
+Lời giải: background-color đặt màu nền; bộ chọn body áp dụng cho toàn bộ phần hiển thị của trang.
+
+Câu 21. Bảng CA_SI(maCS, tenCS) và BAI_HAT(maBH, tenBH, maCS) có liên kết qua maCS. Nhập bản ghi nào sau đây vào bảng BAI_HAT sẽ vi phạm ràng buộc khoá ngoài?
+*A. Bản ghi có maCS không tồn tại trong bảng CA_SI.
+B. Bản ghi có maBH chưa từng xuất hiện.
+C. Bản ghi có tenBH trùng với bài hát khác.
+D. Bản ghi có maCS đã dùng cho một bài hát khác.
+Lời giải: Giá trị khoá ngoài phải là một trong các giá trị đã có của khoá chính ở bảng được tham chiếu.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+p = 1
+for i in range(3):
+    p = p * 3
+print(p)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 28
+B. 9
+C. 81
+*D. 27
+Lời giải: Biến p được nhân với 3 đúng 3 lần nên p = 3^3 = 27.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+L = [3, 7, 9, 6]
+L.append(17)
+print(len(L) + L[0])
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 17
+*B. 8
+C. 7
+D. 5
+Lời giải: Sau lệnh append, danh sách có 5 phần tử; L[0] = 3. Kết quả là 5 + 3 = 8.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+d = 0
+for i in range(4):
+    for j in range(i):
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 6
+B. 10
+C. 16
+D. 4
+Lời giải: Với i = 0, 1, ..., 3, vòng lặp trong thực hiện i lần: 0 + 1 + 2 + 3 = 6.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Hà viết đoạn mã sau để hiển thị thời khoá biểu:
+```
+<style>
+  table {border: 2px solid blue;}
+  th {color: red;}
+</style>
+<table>
+  <tr><th>Tiết</th><th>Thứ hai</th><th>Thứ ba</th></tr>
+  <tr><td>1</td><td>Toán</td><td>Tin học</td></tr>
+  <tr><td>2</td><td colspan="2">Hoạt động tập thể</td></tr>
+</table>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Bảng có ba hàng. (Đ)
+b) Mỗi ô của bảng đều có đường viền màu xanh dương. (S)
+c) Chữ "Thứ hai" có màu đỏ. (Đ)
+d) Ô "Hoạt động tập thể" kéo dài qua hai hàng của bảng. (S)
+Lời giải:
+**a) Đúng.** Có ba phần tử tr.
+**b) Sai.** Khai báo border chỉ áp dụng cho table, tức đường viền ngoài của bảng.
+**c) Đúng.** "Thứ hai" nằm trong ô th nên áp dụng khai báo màu đỏ.
+**d) Sai.** colspan="2" gộp hai cột, không phải hai hàng.
+
+Câu 2. Trong mạng LAN của cơ quan, chị Hoa chia sẻ thư mục KEHOACH trên máy tính của mình cho nhóm A với quyền chỉ đọc (Read) và cho nhóm B với quyền đọc, ghi (Read/Write). Có một số nhận định như sau:
+a) Chị có thể ngừng chia sẻ thư mục bất cứ lúc nào. (Đ)
+b) Thành viên nhóm B có thể thêm tệp mới vào thư mục. (Đ)
+c) Khi tắt máy tính của chị, các nhóm vẫn truy cập được thư mục như bình thường. (S)
+d) Thành viên nhóm A mở xem được các tệp trong thư mục. (Đ)
+Lời giải:
+**a) Đúng.** Người chia sẻ có thể thay đổi quyền hoặc ngừng chia sẻ.
+**b) Đúng.** Quyền Read/Write cho phép thêm, sửa, xoá.
+**c) Sai.** Thư mục nằm trên máy tính của chị nên máy phải hoạt động.
+**d) Đúng.** Quyền Read cho phép xem nội dung.
+
+Câu 3. Thư viện quản lí việc mượn sách bằng cơ sở dữ liệu gồm ba bảng:
+- SACH(maSach, tenSach, tacGia)
+- DOC_GIA(maDG, hoTen, lop)
+- MUON(maMuon, maDG, maSach, ngayMuon)
+Mỗi sách, mỗi độc giả, mỗi lần mượn có một mã riêng. Có một số nhận định như sau:
+a) Trường maDG trong bảng MUON là khoá ngoài. (Đ)
+b) Để biết tên sách mà một độc giả đã mượn, chỉ cần truy vấn bảng DOC_GIA. (S)
+c) Câu truy vấn SELECT tenSach FROM SACH WHERE tacGia = 'Tô Hoài' đưa ra tên các sách của Tô Hoài. (Đ)
+d) Trường maSach là khoá chính của bảng SACH. (Đ)
+Lời giải:
+**a) Đúng.** maDG là khoá chính của bảng DOC_GIA.
+**b) Sai.** Cần liên kết ba bảng: DOC_GIA, MUON và SACH.
+**c) Đúng.** WHERE lọc theo tác giả, SELECT lấy tên sách.
+**d) Đúng.** Mỗi sách có một mã riêng nên maSach xác định duy nhất một bản ghi.
+
+Câu 4. Lớp 12A1 dùng Google Sites để tạo trang kỉ yếu gồm trang chủ, thư viện ảnh và lời nhắn. Có một số nhận định như sau:
+a) Thanh điều hướng giúp người xem chuyển giữa các trang. (Đ)
+b) Ảnh phải được đổi sang định dạng .html mới chèn được. (S)
+c) Nên hỏi ý kiến các bạn trước khi đăng ảnh cá nhân lên website. (Đ)
+d) Website chỉ xem được trên máy tính của người tạo. (S)
+Lời giải:
+**a) Đúng.** Đây là chức năng của thanh điều hướng.
+**b) Sai.** Có thể chèn ảnh .jpg, .png trực tiếp.
+**c) Đúng.** Cần tôn trọng quyền đối với hình ảnh của mỗi người.
+**d) Sai.** Sau khi xuất bản, người được phép có thể xem qua Internet.
+

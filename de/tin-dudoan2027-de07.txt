@@ -1,0 +1,243 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 07 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Để một ô trong bảng kéo dài qua hai hàng, cần dùng thuộc tính nào sau đây?
+A. colspan="2"
+B. rows="2"
+C. border="2"
+*D. rowspan="2"
+Lời giải: rowspan gộp ô theo chiều dọc.
+
+Câu 2. Người dùng nhấn vào dòng chữ "Mục 2" thì trang cuộn đến phần có id là "muc2" trong cùng trang. Đoạn mã nào sau đây tạo liên kết đó?
+*A. <a href="#muc2">Mục 2</a>
+B. <a href="muc2">Mục 2</a>
+C. <a name="#muc2">Mục 2</a>
+D. <a href=".muc2">Mục 2</a>
+Lời giải: Liên kết trong cùng trang dùng dấu # đứng trước giá trị id của phần tử đích.
+
+Câu 3. Tệp a.html có <h1>Trường em</h1> và khai báo h1 {color: green;} nhưng chữ vẫn màu đen. Nguyên nhân nào sau đây hợp lí nhất?
+A. Trình duyệt không hỗ trợ màu xanh lá cây.
+B. Tiêu đề có dấu tiếng Việt.
+C. Tệp có phần mở rộng .html.
+*D. Khai báo CSS không được đặt trong phần tử style.
+Lời giải: CSS viết trong trang phải nằm trong phần tử style, nếu không trình duyệt không hiểu đó là khai báo định dạng.
+
+Câu 4. Khai báo CSS nào sau đây đổi màu CHỮ của các đoạn văn thành màu xanh dương?
+A. p {text: blue;}
+B. p {font-color: blue;}
+C. p {background-color: blue;}
+*D. p {color: blue;}
+Lời giải: Thuộc tính color quy định màu chữ, background-color quy định màu nền.
+
+Câu 5. Tệp index.html và thư mục anh nằm trong cùng một thư mục; tệp hoa.jpg nằm trong thư mục anh. Đoạn mã nào sau đây viết trong index.html hiển thị đúng ảnh?
+A. <img src="hoa.jpg">
+B. <img src="index/hoa.jpg">
+*C. <img src="anh/hoa.jpg">
+D. <img src="hoa.jpg/anh">
+Lời giải: Đường dẫn tương đối tính từ thư mục chứa trang web: vào thư mục anh rồi đến tệp hoa.jpg.
+
+Câu 6. Trong các thao tác sau, thao tác nào cần thực hiện ĐẦU TIÊN khi chia sẻ một thư mục trong mạng LAN trên Windows?
+A. Nhấn nút Share để hoàn tất.
+B. Kiểm tra việc truy cập thư mục từ máy khác.
+C. Thiết lập quyền đọc cho người dùng.
+*D. Mở ứng dụng quản lí tệp và tìm thư mục cần chia sẻ.
+Lời giải: Phải chọn được thư mục rồi mới chọn người dùng, thiết lập quyền và hoàn tất chia sẻ.
+
+Câu 7. Hai máy tính muốn trao đổi dữ liệu với nhau qua mạng thì điều kiện nào sau đây là bắt buộc?
+A. Cùng do một hãng sản xuất.
+*B. Cùng tuân theo những giao thức mạng chung.
+C. Cùng cài đặt một phiên bản trình duyệt web.
+D. Cùng sử dụng một hệ điều hành.
+Lời giải: Giao thức mạng là tập hợp quy tắc chung giúp các thiết bị khác nhau trao đổi dữ liệu được với nhau.
+
+Câu 8. Thuộc tính CSS nào sau đây quy định khoảng cách từ đường viền của phần tử đến các phần tử xung quanh?
+A. font-size
+B. height
+*C. margin
+D. padding
+Lời giải: margin là lề ngoài; padding là vùng đệm giữa nội dung và viền.
+
+Câu 9. Bạn cùng lớp bị nhiều người dùng lời lẽ xúc phạm trên mạng. Việc làm nào sau đây thể hiện tính nhân văn?
+A. Im lặng vì không liên quan đến mình.
+*B. Động viên bạn và báo cho thầy cô hoặc người lớn để giúp đỡ.
+C. Lập một tài khoản giả để xúc phạm lại những người đã bình luận xấu.
+D. Nhấn thích các bình luận xúc phạm.
+Lời giải: Quan tâm, chia sẻ và tìm sự giúp đỡ phù hợp là cách ứng xử nhân văn khi có bắt nạt trực tuyến.
+
+Câu 10. Bạn Minh nhận được tin nhắn từ tài khoản mạng xã hội của một người bạn thân, nhờ chuyển gấp một khoản tiền vào số tài khoản lạ. Cách ứng xử nào sau đây an toàn và phù hợp nhất?
+A. Chuyển trước một nửa số tiền rồi chờ trả lời.
+*B. Gọi điện trực tiếp cho người đó để xác minh trước khi quyết định.
+C. Nhờ bạn khác chuyển tiền thay mình.
+D. Chuyển tiền ngay vì tin nhắn được gửi từ đúng tài khoản.
+Lời giải: Tài khoản có thể đã bị chiếm đoạt. Cần xác minh bằng một kênh liên lạc khác trước khi quyết định.
+
+Câu 11. Một nhà máy dùng camera và phần mềm AI để phát hiện sản phẩm bị nứt, vỡ. Lĩnh vực AI nào sau đây được sử dụng trực tiếp trong tình huống này?
+A. Xử lí ngôn ngữ tự nhiên.
+B. Nhận dạng tiếng nói.
+*C. Thị giác máy tính.
+D. Chatbot.
+Lời giải: Hệ thống phân tích hình ảnh từ camera nên thuộc lĩnh vực thị giác máy tính.
+
+Câu 12. Ý kiến nào sau đây đúng về trách nhiệm của người dùng mạng xã hội?
+*A. Người đăng và người chia sẻ đều phải chịu trách nhiệm về nội dung.
+B. Tài khoản để riêng tư thì được đăng mọi nội dung.
+C. Chỉ người đăng đầu tiên phải chịu trách nhiệm, người chia sẻ thì không.
+D. Chỉ nhà cung cấp mạng xã hội phải chịu trách nhiệm.
+Lời giải: Pháp luật quy định trách nhiệm đối với cả hành vi đăng và chia sẻ thông tin vi phạm.
+
+Câu 13. Cách viết nào sau đây là chú thích trong CSS?
+*A. /* Định dạng tiêu đề */
+B. <!-- Định dạng tiêu đề -->
+C. // Định dạng tiêu đề
+D. ' Định dạng tiêu đề
+Lời giải: Chú thích CSS đặt giữa /* và */.
+
+Câu 14. Một phòng học có 40 máy tính nối dây vào cùng một mạng LAN. Thiết bị nào sau đây phù hợp nhất để kết nối các máy tính này?
+A. Một Access Point duy nhất không có cổng dây.
+B. Một ổ đĩa mạng.
+C. Một Modem.
+*D. Switch có đủ số cổng.
+Lời giải: Switch nhiều cổng dùng để kết nối các máy tính có dây trong cùng mạng LAN.
+
+Câu 15. Giao thức nào sau đây được dùng để truyền tải trang web có mã hoá, giúp tăng tính bảo mật?
+*A. HTTPS.
+B. HTTP.
+C. FTP.
+D. DHCP.
+Lời giải: HTTPS là HTTP kết hợp với mã hoá, giúp bảo vệ dữ liệu trao đổi giữa trình duyệt và máy chủ web.
+
+Câu 16. Mật khẩu nào sau đây có độ an toàn cao nhất?
+A. anthoi2009
+B. password
+*C. Tr4#mBien_82kP
+D. aaaaaaaa
+Lời giải: Mật khẩu mạnh cần đủ dài, gồm chữ hoa, chữ thường, chữ số, kí hiệu và không dễ đoán.
+
+Câu 17. Phần tử nào sau đây tạo một đường kẻ ngang trên trang web?
+A. <u>
+B. <tr>
+*C. <hr>
+D. <br>
+Lời giải: hr tạo đường kẻ ngang phân tách nội dung.
+
+Câu 18. Nội dung của phần tử nào sau đây được hiển thị trên thẻ (tab) của trình duyệt?
+A. <header>
+*B. <title>
+C. <p>
+D. <body>
+Lời giải: Phần tử title đặt trong head, khai báo tiêu đề của trang web hiển thị trên tab trình duyệt.
+
+Câu 19. Một hệ thống AI tuyển dụng được huấn luyện bằng dữ liệu cũ, trong đó hầu hết người được nhận là nam. Vấn đề nào sau đây dễ xảy ra?
+*A. Hệ thống đánh giá thiếu công bằng đối với ứng viên nữ.
+B. Hệ thống tự động bổ sung dữ liệu còn thiếu.
+C. Hệ thống luôn công bằng vì máy tính không có cảm xúc.
+D. Hệ thống tự xoá toàn bộ hồ sơ ứng viên.
+Lời giải: Dữ liệu huấn luyện thiên lệch làm cho kết quả của hệ thống AI cũng bị thiên lệch.
+
+Câu 20. Lợi ích nào sau đây là của việc lưu trữ tệp trên dịch vụ đám mây?
+A. Dung lượng lưu trữ luôn là vô hạn và miễn phí.
+B. Không cần Internet trong mọi trường hợp.
+C. Không cần tài khoản để quản lí tệp.
+*D. Truy cập được tệp từ nhiều thiết bị có kết nối Internet.
+Lời giải: Tệp lưu trên máy chủ của nhà cung cấp nên truy cập được từ nhiều nơi, nhưng cần Internet và bảo mật tài khoản.
+
+Câu 21. Khi nói "AI có thể bị ảo giác", người ta muốn nói điều gì?
+A. AI mệt mỏi sau nhiều giờ hoạt động.
+*B. AI đưa ra thông tin không đúng nhưng trình bày như thật.
+C. AI trả lời chậm khi có quá nhiều người dùng cùng lúc.
+D. AI tạo ra hình ảnh có màu sắc quá rực rỡ, gây mỏi mắt.
+Lời giải: "Ảo giác" chỉ hiện tượng AI tạo sinh tạo ra nội dung sai hoặc bịa đặt nhưng nghe rất hợp lí.
+
+Câu 22. Hệ chuyên gia MYCIN hỗ trợ chẩn đoán bệnh nhiễm khuẩn dựa trên các luật suy diễn. Hệ thống này thể hiện rõ nhất khả năng nào của Trí tuệ nhân tạo?
+A. Khả năng nghe tiếng nói.
+*B. Khả năng suy luận.
+C. Khả năng nhận dạng khuôn mặt.
+D. Khả năng di chuyển.
+Lời giải: Hệ chuyên gia dùng tri thức và các luật suy diễn để rút ra kết luận.
+
+Câu 23. Trường hợp nào sau đây không phải là ứng dụng của Trí tuệ nhân tạo?
+*A. Máy bán hàng trả nước khi nhận đủ tiền và người mua bấm nút.
+B. Hệ thống lọc thư rác tự cập nhật theo các thư mới.
+C. Điện thoại tự nhận ra khuôn mặt của bạn bè trong các bức ảnh đã chụp.
+D. Xe tự lái nhận biết người đi bộ và giảm tốc độ.
+Lời giải: Máy bán hàng chỉ thực hiện theo quy tắc cố định, không có khả năng học, suy luận hay nhận thức.
+
+Câu 24. Thông tin nào sau đây KHÔNG nên nhập vào một chatbot AI công cộng?
+A. Câu hỏi về cách giải một bài toán.
+B. Yêu cầu giải thích một khái niệm Tin học.
+*C. Số căn cước và mật khẩu ngân hàng của gia đình.
+D. Yêu cầu dịch một câu tiếng Anh thông dụng.
+Lời giải: Thông tin cá nhân, thông tin mật nhập vào công cụ trực tuyến có thể bị lưu lại hoặc bị lộ.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Hà viết đoạn mã sau để hiển thị thời khoá biểu:
+```
+<style>
+  table {border: 2px solid blue;}
+  th {color: red;}
+</style>
+<table>
+  <tr><th>Tiết</th><th>Thứ hai</th><th>Thứ ba</th></tr>
+  <tr><td>1</td><td>Toán</td><td>Tin học</td></tr>
+  <tr><td>2</td><td colspan="2">Hoạt động tập thể</td></tr>
+</table>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Chữ "Tin học" có màu đỏ. (S)
+b) Bảng có ba hàng. (Đ)
+c) Chữ "Thứ hai" có màu đỏ. (Đ)
+d) Theo mặc định, chữ trong các ô th được in đậm. (Đ)
+Lời giải:
+**a) Sai.** "Tin học" nằm trong ô td nên không áp dụng khai báo của th.
+**b) Đúng.** Có ba phần tử tr.
+**c) Đúng.** "Thứ hai" nằm trong ô th nên áp dụng khai báo màu đỏ.
+**d) Đúng.** Ô tiêu đề th mặc định in đậm và căn giữa.
+
+Câu 2. Bạn An tạo trang nghe nhạc và xem video cho lớp bằng đoạn mã sau:
+```
+<head><title>Góc giải trí 12A1</title></head>
+<body>
+  <h2>Video của lớp</h2>
+  <video src="lop.mp4" width="640" controls></video>
+  <h2>Bài hát tập thể</h2>
+  <audio src="baihat.mp3" controls></audio>
+  <hr>
+  <p>Cảm ơn đã ghé thăm<br>Hẹn gặp lại</p>
+</body>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) "Hẹn gặp lại" hiển thị ở dòng mới, trong cùng một đoạn văn. (Đ)
+b) Dòng chữ "Góc giải trí 12A1" hiển thị trên tab của trình duyệt. (Đ)
+c) Video có chiều cao 640 pixel. (S)
+d) Người xem có thể tạm dừng bài hát bằng thanh điều khiển. (Đ)
+Lời giải:
+**a) Đúng.** br xuống dòng nhưng không tạo đoạn mới.
+**b) Đúng.** Đây là nội dung của phần tử title.
+**c) Sai.** width quy định chiều rộng.
+**d) Đúng.** Phần tử audio có thuộc tính controls.
+
+Câu 3. Lớp học tổ chức buổi học trực tuyến có 45 học sinh tham gia từ nhà bằng máy tính hoặc điện thoại. Có một số nhận định như sau:
+a) Học sinh dùng Wi-Fi không thể học cùng học sinh dùng mạng có dây. (S)
+b) Đường truyền Internet chậm có thể làm hình ảnh bị giật, tiếng bị ngắt quãng. (Đ)
+c) Tắt camera khi mạng yếu giúp giảm lượng dữ liệu cần truyền. (Đ)
+d) Điện thoại và máy tính trao đổi được với nhau nhờ dùng chung các giao thức mạng. (Đ)
+Lời giải:
+**a) Sai.** Hai cách kết nối đều truy cập được Internet.
+**b) Đúng.** Dữ liệu hình ảnh, âm thanh cần băng thông đủ lớn.
+**c) Đúng.** Hình ảnh chiếm nhiều dữ liệu hơn âm thanh.
+**d) Đúng.** Giao thức là quy tắc chung cho mọi thiết bị.
+
+Câu 4. Học sinh dùng một chatbot AI để hỗ trợ viết bài thuyết trình về bảo vệ biển đảo. Có một số ý kiến như sau:
+a) Nộp nguyên văn bài do AI viết và nhận là bài của mình là việc làm trung thực. (S)
+b) Chatbot hiểu và có cảm xúc giống như con người. (S)
+c) Số liệu do chatbot đưa ra luôn chính xác nên có thể dùng ngay. (S)
+d) Không nên nhập thông tin cá nhân nhạy cảm vào chatbot. (Đ)
+Lời giải:
+**a) Sai.** Đây là hành vi thiếu trung thực trong học tập.
+**b) Sai.** Chatbot chỉ tạo văn bản dựa trên quy luật học được từ dữ liệu.
+**c) Sai.** AI có thể đưa ra số liệu sai, cần kiểm tra lại.
+**d) Đúng.** Thông tin có thể bị lưu trữ hoặc bị lộ.
+

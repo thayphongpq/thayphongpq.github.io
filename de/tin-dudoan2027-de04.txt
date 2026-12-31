@@ -1,0 +1,242 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 04 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Vì sao người dùng thường truy cập trang web bằng tên miền thay vì địa chỉ IP?
+*A. Tên miền dễ nhớ hơn và không đổi khi máy chủ đổi địa chỉ IP.
+B. Địa chỉ IP chỉ dùng được trong mạng LAN.
+C. Tên miền giúp trang web không cần máy chủ.
+D. Tên miền giúp trang web không bao giờ bị tấn công.
+Lời giải: DNS chuyển tên miền thành địa chỉ IP hiện tại của máy chủ, người dùng không cần nhớ dãy số.
+
+Câu 2. Phần tử nào sau đây tạo ô tiêu đề của bảng (chữ mặc định in đậm, căn giữa)?
+A. <td>
+B. <tr>
+C. <caption>
+*D. <th>
+Lời giải: th tạo ô tiêu đề, td tạo ô dữ liệu, tr tạo hàng, caption tạo chú thích của bảng.
+
+Câu 3. Việc nào sau đây giúp bảo vệ tài khoản mạng xã hội tốt nhất?
+A. Dùng ngày sinh làm mật khẩu cho dễ nhớ.
+B. Cho bạn thân biết mật khẩu để dự phòng.
+*C. Dùng mật khẩu mạnh và bật xác thực hai yếu tố.
+D. Dùng chung một mật khẩu cho mọi tài khoản.
+Lời giải: Xác thực hai yếu tố giúp tài khoản an toàn hơn ngay cả khi mật khẩu bị lộ.
+
+Câu 4. Việc ứng dụng AI trong ngân hàng để phát hiện giao dịch bất thường dựa trên điều gì?
+A. Xem màu sắc của thẻ ngân hàng.
+B. Đếm số chi nhánh của ngân hàng.
+*C. So sánh giao dịch mới với thói quen giao dịch đã học được.
+D. Đo khoảng cách từ nhà khách hàng đến trường học.
+Lời giải: Hệ thống học các giao dịch bình thường, từ đó nhận ra những giao dịch khác thường.
+
+Câu 5. Giao thức nào sau đây tự động cấp địa chỉ IP cho các thiết bị khi chúng kết nối vào mạng?
+A. HTTP.
+B. SMTP.
+C. POP3.
+*D. DHCP.
+Lời giải: DHCP cấp phát địa chỉ IP động, người dùng không phải thiết lập bằng tay cho từng thiết bị.
+
+Câu 6. Để nhận được kết quả tốt hơn từ công cụ AI tạo sinh, người dùng nên làm gì?
+*A. Mô tả yêu cầu rõ ràng, nêu bối cảnh và dạng kết quả mong muốn.
+B. Hỏi nhiều vấn đề không liên quan trong cùng một câu để tiết kiệm thời gian.
+C. Viết toàn bộ yêu cầu bằng chữ in hoa.
+D. Viết yêu cầu thật ngắn, chỉ gồm một từ.
+Lời giải: Yêu cầu càng rõ mục đích, bối cảnh và dạng kết quả thì công cụ càng trả lời sát nhu cầu.
+
+Câu 7. Trong biểu mẫu, phần tử label có tác dụng nào sau đây?
+A. Tạo ô nhập mật khẩu.
+*B. Tạo nhãn mô tả cho một phần tử nhập dữ liệu.
+C. Kiểm tra dữ liệu người dùng nhập có đúng không.
+D. Xoá toàn bộ dữ liệu đã nhập.
+Lời giải: label gắn với phần tử nhập qua thuộc tính for, giúp người dùng hiểu và chọn thuận tiện hơn.
+
+Câu 8. Khai báo CSS nào sau đây làm cho phần tử không hiển thị trên trang web?
+*A. display: none;
+B. color: none;
+C. display: block;
+D. display: inline;
+Lời giải: display: none ẩn hoàn toàn phần tử và không giữ chỗ trên trang.
+
+Câu 9. Phần tử nào sau đây dùng để chèn tệp âm thanh vào trang web?
+A. <mp3>
+*B. <audio>
+C. <img>
+D. <music>
+Lời giải: HTML dùng phần tử audio để nhúng âm thanh.
+
+Câu 10. Loại cáp nào sau đây truyền dữ liệu bằng tín hiệu ánh sáng?
+*A. Cáp quang.
+B. Cáp xoắn đôi.
+C. Cáp đồng trục.
+D. Cáp nguồn điện.
+Lời giải: Cáp quang truyền tín hiệu ánh sáng, tốc độ cao và ít bị nhiễu điện từ.
+
+Câu 11. Khả năng nào sau đây là đặc trưng của Trí tuệ nhân tạo tổng quát (AI tổng quát), hiện vẫn là mục tiêu nghiên cứu?
+A. Phát hiện khuyết tật của sản phẩm trên dây chuyền qua camera.
+B. Lọc thư rác dựa trên những thư đã được người dùng đánh dấu trước.
+*C. Tự học và thực hiện được nhiều loại công việc trí tuệ như con người.
+D. Chơi cờ vua ở trình độ cao.
+Lời giải: Các phương án còn lại đều là nhiệm vụ cụ thể mà AI hẹp đã làm được. AI tổng quát phải giải quyết được nhiều loại công việc như con người.
+
+Câu 12. Bộ chọn nào sau đây áp dụng cho TẤT CẢ các phần tử trong trang web?
+A. #
+*B. *
+C. all
+D. .
+Lời giải: Dấu * là bộ chọn phổ quát, chọn mọi phần tử.
+
+Câu 13. Thiết bị nào sau đây giúp kết nối trực tiếp máy tính để bàn với dây mạng?
+A. Bộ nguồn.
+*B. Card mạng.
+C. Card âm thanh.
+D. Quạt tản nhiệt.
+Lời giải: Card mạng (NIC) là thiết bị giúp máy tính kết nối vào mạng; mỗi card mạng có một địa chỉ MAC.
+
+Câu 14. Hệ thống lọc thư rác tự cải thiện khi người dùng đánh dấu một thư là "thư rác". Dữ liệu người dùng cung cấp đóng vai trò gì?
+A. Là bản sao lưu dự phòng của các thư đã nhận được.
+B. Là phần cứng bổ sung cho máy chủ.
+*C. Là dữ liệu giúp hệ thống học để phân loại tốt hơn.
+D. Là mật khẩu để hệ thống khởi động.
+Lời giải: Mỗi lần đánh dấu là một dữ liệu có nhãn, giúp hệ thống học cách phân biệt thư rác và thư thường.
+
+Câu 15. Để bảng có đường viền ở cả bảng và từng ô, bộ chọn nào sau đây phù hợp với khai báo border: 1px solid black;?
+A. table
+B. caption
+*C. table, th, td
+D. body
+Lời giải: Phải áp dụng viền cho cả table và các ô th, td.
+
+Câu 16. Kẻ xấu dùng AI tạo video giả có khuôn mặt và giọng nói giống người thân để lừa chuyển tiền. Công nghệ này thường được gọi là gì?
+*A. Deepfake.
+B. Firewall.
+C. Cookie.
+D. Bluetooth.
+Lời giải: Deepfake dùng AI để tạo hình ảnh, âm thanh, video giả mạo rất giống người thật.
+
+Câu 17. Em mua hàng trực tuyến nhưng nhận được hàng không đúng mô tả. Cách ứng xử nào sau đây phù hợp nhất?
+A. Đăng số điện thoại người bán và kêu gọi mọi người quấy rối.
+B. Đăng thông tin sai để cửa hàng mất khách.
+C. Viết lời lẽ xúc phạm người bán ở nhiều nơi.
+*D. Liên hệ người bán, gửi ảnh và trao đổi lịch sự để đổi hoặc trả hàng.
+Lời giải: Trao đổi lịch sự, có bằng chứng là cách giải quyết vừa hiệu quả vừa có văn hoá.
+
+Câu 18. Khai báo border: 2px dashed red; tạo đường viền như thế nào?
+A. Dày 2 pixel, dạng chấm, màu đỏ.
+*B. Dày 2 pixel, nét đứt, màu đỏ.
+C. Dày 2 pixel, nét liền, màu đỏ.
+D. Gồm hai đường viền màu đỏ.
+Lời giải: solid là nét liền, dashed là nét đứt, dotted là dạng chấm, double là nét đôi.
+
+Câu 19. Quản trị nhóm trao đổi của lớp nên làm gì khi có thành viên liên tục đăng nội dung quảng cáo?
+*A. Nhắc nhở lịch sự và nêu lại quy định của nhóm.
+B. Dùng lời lẽ xúc phạm thành viên đó.
+C. Công khai thông tin cá nhân của thành viên đó.
+D. Giải tán nhóm ngay lập tức.
+Lời giải: Nhắc nhở rõ ràng, lịch sự theo quy định chung là cách xử lí có văn hoá.
+
+Câu 20. Để người dùng chỉ chọn được MỘT trong hai lựa chọn "Nam", "Nữ", cách viết nào sau đây là đúng?
+A. Hai phần tử input kiểu radio có name khác nhau.
+B. Hai phần tử input kiểu radio có giá trị thuộc tính name khác nhau.
+*C. Hai phần tử input kiểu radio có cùng giá trị thuộc tính name.
+D. Hai phần tử input kiểu checkbox có cùng giá trị thuộc tính value.
+Lời giải: Các nút radio cùng name thuộc một nhóm, tại một thời điểm chỉ một nút được chọn.
+
+Câu 21. Đặc trưng nào sau đây giúp phân biệt hệ thống AI với một chương trình tự động hoá thông thường?
+A. Hoạt động nhờ nguồn điện.
+B. Thực hiện các bước theo quy tắc cố định.
+C. Có màn hình hiển thị kết quả.
+*D. Có khả năng học và thích ứng với dữ liệu mới.
+Lời giải: Chương trình tự động hoá làm theo quy tắc định sẵn; hệ thống AI có thể học từ dữ liệu để cải thiện.
+
+Câu 22. Đoạn mã nào sau đây tạo một ảnh, khi nhấn vào thì mở trang tintuc.html?
+A. <a src="tin.jpg">tintuc.html</a>
+B. <img src="tin.jpg"><a href="tintuc.html"></a>
+C. <img src="tin.jpg" href="tintuc.html">
+*D. <a href="tintuc.html"><img src="tin.jpg"></a>
+Lời giải: Muốn ảnh trở thành liên kết thì đặt phần tử img bên trong phần tử a
+
+Câu 23. Trong bộ giao thức TCP/IP, giao thức TCP có vai trò nào sau đây?
+A. Gán địa chỉ cho từng thiết bị khi tham gia vào mạng.
+*B. Bảo đảm dữ liệu được truyền đầy đủ, đúng thứ tự.
+C. Chuyển đổi tên miền thành địa chỉ IP của máy chủ.
+D. Tìm đường đi cho gói tin qua các mạng.
+Lời giải: TCP chia dữ liệu thành gói tin, đánh số, kiểm tra và yêu cầu gửi lại khi có lỗi. Tìm đường đi là việc của IP.
+
+Câu 24. Thấy bài đăng kêu gọi quyên góp giúp người gặp nạn, việc làm nào sau đây nên thực hiện trước tiên?
+A. Chuyển tiền ngay vào số tài khoản trong bài.
+B. Sao chép bài và thay bằng số tài khoản của mình.
+C. Chia sẻ bài đăng đến tất cả các nhóm.
+*D. Kiểm tra độ tin cậy của người và tổ chức kêu gọi.
+Lời giải: Xác minh thông tin trước giúp việc giúp đỡ đến đúng người và tránh bị lợi dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhà trường khảo sát hoạt động ngoại khoá bằng biểu mẫu sau:
+```
+<form action="khaosat.php">
+  Mật mã lớp: <input type="password" name="ma"><br>
+  Môn yêu thích:
+  <input type="checkbox" name="mon" value="bongda"> Bóng đá
+  <input type="checkbox" name="mon" value="pickleball"> Pickleball<br>
+  Góp ý: <textarea name="gopy" rows="4" cols="50"></textarea><br>
+  <input type="submit" value="Hoàn thành">
+  <input type="reset" value="Làm lại">
+</form>
+```
+Có một số nhận định về biểu mẫu trên như sau:
+a) Nhấn nút "Làm lại" thì dữ liệu được gửi đến khaosat.php. (S)
+b) Biểu mẫu có hai phần tử input kiểu text. (S)
+c) Vùng góp ý có 50 dòng và 4 cột. (S)
+d) Vùng góp ý cho phép nhập văn bản nhiều dòng. (Đ)
+Lời giải:
+**a) Sai.** Nút reset đưa biểu mẫu về trạng thái ban đầu, không gửi dữ liệu.
+**b) Sai.** Không có phần tử input nào kiểu text; có password, checkbox, submit, reset.
+**c) Sai.** rows="4" là 4 dòng, cols="50" là 50 cột.
+**d) Đúng.** textarea là vùng nhập nhiều dòng.
+
+Câu 2. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  .khung {border: 3px dashed green; padding: 10px; background-color: yellow;}
+</style>
+<div class="khung">
+  <h3>Ngày hội đọc sách</h3>
+  <p>Thời gian: 7 giờ 30</p>
+</div>
+<p>Mời các bạn tham gia.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Có thể áp dụng định dạng này cho phần tử khác bằng cách thêm class="khung". (Đ)
+b) Dòng "Mời các bạn tham gia." nằm trong khung có nền vàng. (S)
+c) Muốn viền nét liền phải đổi 3px thành solid. (S)
+d) Khoảng cách từ nội dung đến đường viền của khung là 10 pixel. (Đ)
+Lời giải:
+**a) Đúng.** Bộ chọn lớp dùng được cho nhiều phần tử.
+**b) Sai.** Dòng này nằm ngoài phần tử div có class khung.
+**c) Sai.** Phải đổi dashed thành solid; 3px là độ dày viền.
+**d) Đúng.** padding: 10px là vùng đệm giữa nội dung và viền.
+
+Câu 3. Ban tổ chức hội thảo cung cấp Wi-Fi miễn phí, không đặt mật khẩu cho khách tham dự. Có một số ý kiến của khách tham dự như sau:
+a) Dùng dữ liệu di động (4G, 5G) là một lựa chọn thay thế khi cần giao dịch quan trọng. (Đ)
+b) Khi dùng Wi-Fi này, việc truy cập trang có https hay http đều an toàn như nhau. (S)
+c) Mạng không có mật khẩu an toàn hơn vì không lo bị lộ mật khẩu. (S)
+d) Thiết bị phát Wi-Fi của hội thảo có chức năng phân giải tên miền thành mật khẩu. (S)
+Lời giải:
+**a) Đúng.** Kết nối riêng qua nhà mạng ít bị nghe lén hơn Wi-Fi công cộng.
+**b) Sai.** HTTPS mã hoá dữ liệu, an toàn hơn HTTP.
+**c) Sai.** Mạng mở cho phép bất kì ai kết nối nên kém an toàn hơn.
+**d) Sai.** Access Point cung cấp kết nối không dây, không có chức năng này.
+
+Câu 4. Thành phố thử nghiệm xe buýt tự lái trên một tuyến đường ngắn. Xe dùng camera, cảm biến và phần mềm AI để giữ làn đường, tránh vật cản. Có một số nhận định như sau:
+a) Việc nhận biết người đi bộ từ camera là ứng dụng của thị giác máy tính. (Đ)
+b) Cần có quy định rõ về trách nhiệm khi xảy ra sự cố. (Đ)
+c) Người lái xe buýt là nghề duy nhất chịu ảnh hưởng của AI. (S)
+d) Xe chỉ cần bản đồ in trên giấy để tự di chuyển. (S)
+Lời giải:
+**a) Đúng.** Hệ thống hiểu nội dung hình ảnh.
+**b) Đúng.** Đây là vấn đề pháp lí khi ứng dụng AI.
+**c) Sai.** AI tác động đến nhiều nghề khác nhau.
+**d) Sai.** Xe cần dữ liệu số và cảm biến theo thời gian thực.
+

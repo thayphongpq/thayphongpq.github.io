@@ -1,0 +1,267 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 28 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Cặp thẻ nào sau đây tạo một đoạn văn bản?
+*A. <p> và </p>
+B. <img> và </img>
+C. <br> và </br>
+D. <a> và </a>
+Lời giải: Phần tử p (paragraph) tạo đoạn văn.
+
+Câu 2. Trường hợp nào sau đây cần CẬP NHẬT dữ liệu của bảng NHAN_VIEN?
+A. Cần tính tuổi trung bình của nhân viên.
+B. Cần in danh sách nhân viên phòng Kế toán.
+C. Cần đếm số nhân viên nữ.
+*D. Một nhân viên mới được nhận vào làm.
+Lời giải: Có nhân viên mới thì phải thêm bản ghi, đó là cập nhật dữ liệu. Các trường hợp còn lại là khai thác.
+
+Câu 3. Phần tử nào sau đây nhúng video vào trang web, có thanh điều khiển phát và dừng?
+A. <img src="gioithieu.mp4" controls>
+B. <a href="gioithieu.mp4" controls>Video</a>
+C. <audio href="gioithieu.mp4"></audio>
+*D. <video src="gioithieu.mp4" controls></video>
+Lời giải: Phần tử video chèn video, thuộc tính controls hiển thị thanh điều khiển.
+
+Câu 4. So với mạng có dây, mạng Wi-Fi có nhược điểm nào sau đây?
+A. Không thể đặt mật khẩu.
+*B. Dễ bị nhiễu và phụ thuộc vào khoảng cách đến điểm phát.
+C. Không dùng được cho điện thoại.
+D. Các thiết bị phải đặt cố định, không được di chuyển.
+Lời giải: Sóng Wi-Fi suy yếu theo khoảng cách, bị ảnh hưởng bởi vật cản và nguồn nhiễu.
+
+Câu 5. Để hạn chế người lạ xem được bài đăng cá nhân trên mạng xã hội, em nên làm gì?
+*A. Đặt chế độ chỉ bạn bè xem được.
+B. Đăng bài vào ban đêm.
+C. Viết bài thật dài.
+D. Dùng nhiều biểu tượng cảm xúc.
+Lời giải: Cài đặt quyền riêng tư giúp kiểm soát ai xem được nội dung của mình.
+
+Câu 6. Trong nông nghiệp, ứng dụng nào sau đây sử dụng Trí tuệ nhân tạo?
+A. Kho lạnh giữ nhiệt độ cố định.
+B. Bảng ghi tên các loại phân bón.
+*C. Hệ thống phân tích ảnh lá cây để phát hiện sâu bệnh.
+D. Đèn chiếu sáng nhà kính bật lúc 18 giờ hằng ngày.
+Lời giải: Hệ thống cần nhận dạng hình ảnh và học từ dữ liệu lá cây khoẻ, lá cây bị bệnh.
+
+Câu 7. Phần "https" trong địa chỉ của một trang web cho biết điều gì?
+A. Đơn vị chịu trách nhiệm quản lí nội dung trang web.
+*B. Giao thức được dùng để truyền tải trang web.
+C. Tên của máy chủ web.
+D. Tên của tệp được mở.
+Lời giải: https là giao thức truyền tải siêu văn bản có bảo mật.
+
+Câu 8. Khai báo color: rgb(0, 0, 255); cho chữ có màu nào sau đây?
+*A. Xanh dương.
+B. Đen.
+C. Xanh lá cây.
+D. Vàng.
+Lời giải: Ba số lần lượt là mức độ của đỏ, lục, lam; chỉ có lam đạt giá trị lớn nhất 255.
+
+Câu 9. Dấu hiệu nào sau đây cho thấy một trang web có thể là trang lừa đảo?
+A. Trang sử dụng giao thức https và có thông tin liên hệ đầy đủ.
+B. Trang có phần đăng nhập dành cho thành viên đã đăng kí.
+C. Trang có nội dung bằng tiếng Việt.
+*D. Địa chỉ gần giống trang chính thức nhưng sai vài kí tự.
+Lời giải: Trang giả mạo thường dùng địa chỉ gần giống trang thật để đánh lừa người dùng.
+
+Câu 10. Vì sao người dùng thường truy cập trang web bằng tên miền thay vì địa chỉ IP?
+A. Địa chỉ IP chỉ dùng được trong mạng LAN.
+*B. Tên miền dễ nhớ hơn và không đổi khi máy chủ đổi địa chỉ IP.
+C. Tên miền giúp trang web không bao giờ bị tấn công.
+D. Tên miền làm tăng dung lượng ổ đĩa.
+Lời giải: DNS chuyển tên miền thành địa chỉ IP hiện tại của máy chủ, người dùng không cần nhớ dãy số.
+
+Câu 11. Một hệ thống AI tuyển dụng được huấn luyện bằng dữ liệu cũ, trong đó hầu hết người được nhận là nam. Vấn đề nào sau đây dễ xảy ra?
+A. Hệ thống không thể đưa ra bất kì kết quả nào.
+B. Hệ thống luôn công bằng vì máy tính không có cảm xúc.
+*C. Hệ thống đánh giá thiếu công bằng đối với ứng viên nữ.
+D. Hệ thống tự xoá toàn bộ hồ sơ ứng viên.
+Lời giải: Dữ liệu huấn luyện thiên lệch làm cho kết quả của hệ thống AI cũng bị thiên lệch.
+
+Câu 12. Trong bảng dữ liệu, mỗi hàng được gọi là gì?
+A. Truy vấn.
+*B. Bản ghi.
+C. Khoá ngoài.
+D. Biểu mẫu.
+Lời giải: Hàng là bản ghi, chứa dữ liệu của một đối tượng; cột là trường, thể hiện một thuộc tính.
+
+Câu 13. Tệp dinhdang.css chứa các khai báo CSS. Phần tử nào sau đây đặt trong head để áp dụng tệp này cho trang web?
+*A. <link rel="stylesheet" href="dinhdang.css">
+B. <css>dinhdang.css</css>
+C. <link rel="icon" src="dinhdang.css">
+D. <script type="css" href="dinhdang.css"></script>
+Lời giải: Phần tử link với rel="stylesheet" liên kết trang HTML với tệp CSS ngoài.
+
+Câu 14. Biểu mẫu cần cho phép người dùng chọn NHIỀU sở thích cùng lúc. Nên dùng phần tử nào sau đây?
+A. <input type="radio">
+B. <input type="password">
+*C. <input type="checkbox">
+D. <input type="text">
+Lời giải: Hộp kiểm (checkbox) cho phép chọn nhiều mục; nút chọn (radio) cùng name chỉ cho chọn một.
+
+Câu 15. Nguy cơ nào sau đây liên quan trực tiếp đến việc các hệ thống AI thu thập nhiều dữ liệu của người dùng?
+*A. Quyền riêng tư của người dùng bị xâm phạm.
+B. Tệp HTML không mở được bằng trình duyệt.
+C. Bàn phím bị thay đổi cách bố trí phím.
+D. Màn hình máy tính bị giảm độ phân giải.
+Lời giải: Dữ liệu cá nhân được thu thập nhiều có thể bị lộ hoặc bị sử dụng sai mục đích.
+
+Câu 16. Hệ thống gọi điện tự động của bưu điện nghe được yêu cầu của khách và trả lời bằng lời nói. Hệ thống KHÔNG cần đến khả năng nào sau đây?
+A. Xử lí ngôn ngữ tự nhiên.
+B. Nhận dạng tiếng nói.
+*C. Nhận dạng khuôn mặt.
+D. Chuyển văn bản thành giọng nói.
+Lời giải: Cuộc gọi thoại không có hình ảnh nên không cần nhận dạng khuôn mặt.
+
+Câu 17. Công việc nào sau đây là của người quản trị cơ sở dữ liệu?
+A. Lắp ráp máy tính cho khách hàng.
+B. Quay phim, chụp ảnh cho các sự kiện của cơ quan.
+C. Thiết kế biểu tượng cho ứng dụng.
+*D. Sao lưu dữ liệu và phân quyền truy cập cho người dùng.
+Lời giải: Người quản trị cơ sở dữ liệu bảo đảm dữ liệu an toàn, sẵn sàng và chỉ người có quyền mới truy cập được.
+
+Câu 18. Bạn em buồn vì bài thi điểm thấp và viết một dòng trạng thái. Bình luận nào sau đây thể hiện sự cảm thông?
+A. "Mình được 10 điểm nè."
+*B. "Cố lên bạn nhé, cần ôn phần nào thì mình học cùng."
+C. "Lần nào cũng vậy, bạn nên xem lại cách học của mình đi."
+D. "Biết ngay mà, có chịu học đâu."
+Lời giải: Lời động viên và sẵn sàng giúp đỡ thể hiện sự cảm thông.
+
+Câu 19. Một công ty bị tin tặc tấn công làm lộ dữ liệu khách hàng. Vị trí nào sau đây có vai trò chính trong việc điều tra và khắc phục?
+*A. Chuyên viên bảo mật hệ thống thông tin.
+B. Nhân viên thiết kế đồ hoạ.
+C. Chuyên viên thiết kế trải nghiệm người dùng.
+D. Nhân viên chăm sóc cây xanh.
+Lời giải: Phân tích sự cố, vá lỗ hổng và ngăn tấn công là nhiệm vụ của chuyên viên bảo mật.
+
+Câu 20. Việc nào sau đây KHÔNG phải là trách nhiệm chính của người sửa chữa và bảo trì máy tính?
+A. Thay ổ cứng bị hỏng.
+B. Vệ sinh máy tính định kì.
+C. Tư vấn cách sử dụng máy tính bền hơn.
+*D. Xây dựng chiến lược kinh doanh cho khách hàng.
+Lời giải: Công việc chính là bảo trì, sửa chữa phần cứng, phần mềm và tư vấn kĩ thuật cho khách hàng.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+x = 17
+y = 5
+print(x // y + x % y)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 22
+*B. 5
+C. 2
+D. 3
+Lời giải: 17 // 5 = 3 (thương nguyên), 17 % 5 = 2 (số dư). Tổng là 5.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+L = [14, 7, 10, 9, 16]
+m = L[0]
+for x in L:
+    if x > m:
+        m = x
+print(m)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+B. 14
+*C. 16
+D. 56
+Lời giải: Biến m lưu giá trị lớn nhất đã gặp. Giá trị lớn nhất của danh sách là 16.
+
+Câu 23. Đoạn mã sau hiển thị chữ "Tin học 12" với màu nào?
+```
+<style>
+  h2 {color: red;}
+  h2 {color: blue;}
+</style>
+<h2>Tin học 12</h2>
+```
+A. Đỏ.
+B. Tím.
+C. Đen.
+*D. Xanh dương.
+Lời giải: Hai bộ chọn có cùng độ ưu tiên thì khai báo viết sau được áp dụng.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+n = 50
+d = 0
+while n > 1:
+    n = n // 2
+    d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 25
+B. 6
+*C. 5
+D. 4
+Lời giải: n lần lượt là 50, 25, 12, 6, 3, 1. Vòng lặp thực hiện 5 lần.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Trang tra cứu của thư viện có đoạn mã sau:
+```
+<form action="timkiem.php">
+  Tên sách: <input type="text" name="ten"><br>
+  Thể loại:
+  <select name="loai">
+    <option value="kh">Khoa học</option>
+    <option value="vh" selected>Văn học</option>
+    <option value="ls">Lịch sử</option>
+  </select><br>
+  <input type="submit" value="Tìm kiếm">
+</form>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Khi mở trang, thể loại được chọn sẵn là "Văn học". (Đ)
+b) Để thêm thể loại "Âm nhạc", cần bổ sung một phần tử option trong select. (Đ)
+c) Người dùng có thể gõ thêm một thể loại mới vào danh sách. (S)
+d) Danh sách thể loại được hiển thị dưới dạng danh sách thả xuống. (Đ)
+Lời giải:
+**a) Đúng.** Thuộc tính selected đặt lựa chọn mặc định.
+**b) Đúng.** Mỗi lựa chọn là một phần tử option.
+**c) Sai.** select chỉ cho chọn trong các option có sẵn.
+**d) Đúng.** Phần tử select tạo danh sách thả xuống.
+
+Câu 2. Ban tổ chức hội thảo cung cấp Wi-Fi miễn phí, không đặt mật khẩu cho khách tham dự. Có một số ý kiến của khách tham dự như sau:
+a) Thiết bị phát Wi-Fi của hội thảo có chức năng phân giải tên miền thành mật khẩu. (S)
+b) Dùng dữ liệu di động (4G, 5G) là một lựa chọn thay thế khi cần giao dịch quan trọng. (Đ)
+c) Kẻ xấu có thể tạo một điểm phát Wi-Fi giả có tên giống mạng của hội thảo. (Đ)
+d) Không nên thực hiện giao dịch ngân hàng khi dùng mạng Wi-Fi này. (Đ)
+Lời giải:
+**a) Sai.** Access Point cung cấp kết nối không dây, không có chức năng này.
+**b) Đúng.** Kết nối riêng qua nhà mạng ít bị nghe lén hơn Wi-Fi công cộng.
+**c) Đúng.** Đây là thủ đoạn lừa người dùng kết nối vào mạng giả.
+**d) Đúng.** Mạng mở có nguy cơ bị nghe lén dữ liệu.
+
+Câu 3. Khách sạn quản lí việc đặt phòng bằng cơ sở dữ liệu gồm ba bảng:
+- KHACH(maKhach, hoTen, dienThoai)
+- PHONG(soPhong, loaiPhong, giaPhong)
+- DAT_PHONG(maDat, maKhach, soPhong, ngayDen, ngayDi)
+Mỗi khách, mỗi phòng, mỗi lần đặt phòng có một mã riêng. Có một số nhận định về việc sử dụng cơ sở dữ liệu này như sau:
+a) Nhân viên dọn phòng cần được cấp quyền xoá dữ liệu khách hàng. (S)
+b) Bảng DAT_PHONG có hai khoá ngoài là maKhach và soPhong. (Đ)
+c) Câu truy vấn SELECT soPhong FROM PHONG WHERE giaPhong > 500000 đưa ra các phòng có giá từ 500000 trở xuống. (S)
+d) Các trường ngayDen, ngayDi nên có kiểu ngày tháng. (Đ)
+Lời giải:
+**a) Sai.** Chỉ cấp quyền cần thiết cho công việc.
+**b) Đúng.** Hai trường này tham chiếu đến KHACH và PHONG.
+**c) Sai.** Điều kiện > chọn các phòng có giá lớn hơn 500000.
+**d) Đúng.** Kiểu ngày tháng giúp so sánh và tính số ngày ở.
+
+Câu 4. Xã ven biển xây dựng website quảng bá du lịch bằng phần mềm tạo trang web, có trang giới thiệu, sự kiện và liên hệ. Sau một tháng, ban quản lí muốn cập nhật nội dung. Có một số nhận định như sau:
+a) Có thể thêm trang mới và đưa trang này vào thanh điều hướng. (Đ)
+b) Sau khi cập nhật cần xuất bản lại để người xem thấy nội dung mới. (Đ)
+c) Khách xem website cần có tài khoản của ban quản lí. (S)
+d) Thông tin sự kiện đã qua nên được cập nhật hoặc gỡ bỏ. (Đ)
+Lời giải:
+**a) Đúng.** Phần mềm cho phép thêm trang và sắp xếp thanh điều hướng.
+**b) Đúng.** Người xem chỉ thấy phiên bản đã xuất bản.
+**c) Sai.** Website công khai thì ai cũng xem được.
+**d) Đúng.** Nội dung cần luôn chính xác và mới.
+

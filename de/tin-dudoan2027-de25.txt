@@ -1,0 +1,259 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 25 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Người kiểm thử phần mềm (tester) làm công việc chính nào sau đây?
+A. Bảo trì hệ thống điện.
+B. Vẽ giao diện của phần mềm.
+C. Viết bài giới thiệu phần mềm trên các trang báo.
+*D. Tìm lỗi của phần mềm trước khi đưa đến người dùng.
+Lời giải: Kiểm thử giúp phát hiện lỗi, bảo đảm phần mềm hoạt động đúng yêu cầu.
+
+Câu 2. Khai báo CSS nào sau đây làm cho chữ in nghiêng?
+*A. font-style: italic;
+B. font-family: italic;
+C. font-weight: italic;
+D. text-align: italic;
+Lời giải: font-style nhận các giá trị normal, italic, oblique.
+
+Câu 3. Bộ chọn nào sau đây áp dụng định dạng cho đồng thời các phần tử h1, h2 và h3?
+A. h1 h2 h3 {color: navy;}
+B. h1#h2#h3 {color: navy;}
+*C. h1, h2, h3 {color: navy;}
+D. h1.h2.h3 {color: navy;}
+Lời giải: Dấu phẩy dùng để nhóm nhiều bộ chọn có cùng khai báo; dấu cách biểu thị quan hệ chứa nhau.
+
+Câu 4. Người bán hàng trực tuyến dùng chatbot AI để trả lời khách vào ban đêm. Lợi ích nào sau đây là rõ nhất?
+A. Khách hàng không cần trả tiền khi mua hàng.
+*B. Khách hàng được phản hồi bất cứ lúc nào.
+C. Cửa hàng không cần chịu trách nhiệm về thông tin.
+D. Giá của sản phẩm tự động giảm.
+Lời giải: Chatbot có thể hoạt động liên tục, hỗ trợ các câu hỏi thường gặp ngoài giờ làm việc.
+
+Câu 5. Hệ quản trị cơ sở dữ liệu là gì?
+A. Người chịu trách nhiệm quản lí dữ liệu.
+*B. Phần mềm dùng để tạo lập, cập nhật và khai thác cơ sở dữ liệu.
+C. Phần mềm dùng để thiết kế giao diện và xuất bản các trang web.
+D. Tập hợp các tệp ảnh của người dùng.
+Lời giải: MySQL, Microsoft Access, SQL Server,... là các hệ quản trị cơ sở dữ liệu.
+
+Câu 6. Phần mềm độc hại thường lây vào máy tính qua hành động nào sau đây?
+A. Lau chùi bàn phím.
+B. Thay đổi hình nền máy tính.
+*C. Mở tệp đính kèm trong thư điện tử của người lạ.
+D. Sắp xếp lại các biểu tượng trên màn hình.
+Lời giải: Tệp đính kèm, liên kết lạ là con đường lây nhiễm phần mềm độc hại phổ biến.
+
+Câu 7. Cho hai bảng LOP(maLop, tenLop) và HOC_SINH(maHS, hoTen, maLop). Để đưa ra họ tên học sinh kèm tên lớp, cần liên kết hai bảng qua trường nào?
+A. hoTen.
+B. maHS.
+C. tenLop.
+*D. maLop.
+Lời giải: maLop là khoá chính của bảng LOP và là khoá ngoài trong bảng HOC_SINH.
+
+Câu 8. Trong phần tử img, thuộc tính alt có tác dụng gì?
+A. Tạo liên kết để mở ảnh trong một thẻ mới.
+*B. Cung cấp văn bản thay thế khi ảnh không hiển thị được.
+C. Đặt chiều cao của ảnh.
+D. Quy định tỉ lệ thu nhỏ của ảnh trên điện thoại.
+Lời giải: Văn bản trong alt hiển thị khi không tải được ảnh và hỗ trợ người khiếm thị dùng phần mềm đọc màn hình.
+
+Câu 9. Phương án nào sau đây sắp xếp các đơn vị đo dung lượng theo thứ tự tăng dần?
+A. TB, GB, MB, KB.
+B. MB, KB, TB, GB.
+C. GB, KB, TB, MB.
+*D. KB, MB, GB, TB.
+Lời giải: Mỗi đơn vị lớn gấp 1024 lần đơn vị liền trước: 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.
+
+Câu 10. Hành vi nào sau đây vi phạm pháp luật về sử dụng mạng?
+*A. Đăng tin sai sự thật xúc phạm danh dự người khác.
+B. Gửi lời chúc mừng sinh nhật bạn trên mạng xã hội.
+C. Tham gia khoá học trực tuyến.
+D. Đăng ảnh phong cảnh do mình chụp.
+Lời giải: Tung tin sai sự thật, xúc phạm danh dự, nhân phẩm người khác là hành vi vi phạm pháp luật.
+
+Câu 11. Dự báo thời tiết có sử dụng AI thường chính xác hơn chủ yếu vì lí do nào sau đây?
+A. AI chỉ sử dụng dữ liệu của đúng một ngày nên tính toán rất nhanh.
+B. AI thay đổi được nhiệt độ của khí quyển.
+*C. AI phân tích được lượng lớn dữ liệu khí tượng để tìm quy luật.
+D. AI chỉ dựa vào kinh nghiệm dân gian.
+Lời giải: Điểm mạnh của AI là xử lí nhanh khối dữ liệu lớn và phát hiện quy luật để dự đoán.
+
+Câu 12. Internet vạn vật (IoT) được hiểu là gì?
+*A. Mạng lưới các thiết bị có thể thu thập và trao đổi dữ liệu với nhau.
+B. Phần mềm soạn thảo văn bản trực tuyến.
+C. Mạng xã hội dành riêng cho người dùng thiết bị điện tử thông minh.
+D. Một loại cáp mạng tốc độ cao.
+Lời giải: IoT kết nối các đồ vật, cảm biến, thiết bị để thu thập, trao đổi dữ liệu và tự động thực hiện công việc.
+
+Câu 13. Một phần tử có width: 200px; padding: 10px; border: 5px solid black; (tính theo mặc định). Chiều rộng từ mép ngoài viền trái đến mép ngoài viền phải là bao nhiêu pixel?
+A. 200
+*B. 230
+C. 220
+D. 215
+Lời giải: 200 + 2 × 10 + 2 × 5 = 230 pixel, vì vùng đệm và viền có ở cả hai bên.
+
+Câu 14. Ứng dụng chụp ảnh một bảng hiệu tiếng nước ngoài rồi hiển thị nghĩa tiếng Việt. Ứng dụng này kết hợp những lĩnh vực AI nào sau đây?
+A. Quản trị mạng và cơ sở dữ liệu.
+*B. Thị giác máy tính và xử lí ngôn ngữ tự nhiên.
+C. Rô-bốt và nhận dạng vân tay.
+D. Nhận dạng tiếng nói và nhận dạng khuôn mặt.
+Lời giải: Đọc chữ từ ảnh thuộc thị giác máy tính, dịch nghĩa thuộc xử lí ngôn ngữ tự nhiên.
+
+Câu 15. Khi kết nối điện thoại vào mạng Wi-Fi công cộng ở sân bay, việc nào sau đây nên tránh?
+A. Đọc báo điện tử.
+B. Xem kết quả các trận đấu thể thao trong ngày.
+C. Xem giờ tàu xe.
+*D. Đăng nhập và chuyển tiền qua ngân hàng điện tử.
+Lời giải: Wi-Fi công cộng có thể bị nghe lén, không nên thực hiện giao dịch quan trọng.
+
+Câu 16. Khi máy tính bật không lên hình nhưng quạt vẫn quay, người thợ nên làm gì trước tiên?
+A. Cài đặt lại trình duyệt web.
+B. Thay hình nền máy tính.
+*C. Kiểm tra dây tín hiệu màn hình và các linh kiện như RAM.
+D. Gỡ bỏ các phần mềm ít dùng để giải phóng dung lượng ổ đĩa.
+Lời giải: Cần kiểm tra lần lượt các nguyên nhân đơn giản, dễ gặp trước khi thay thế linh kiện.
+
+Câu 17. Để người xem đọc được trang đúng tiếng Việt có dấu, trong phần head nên có khai báo nào sau đây?
+A. <body lang="UTF-8">
+B. <title charset="VN">
+C. <link charset="VIET">
+*D. <meta charset="UTF-8">
+Lời giải: Khai báo bộ mã UTF-8 giúp trình duyệt hiển thị đúng kí tự tiếng Việt.
+
+Câu 18. Phần nội dung hiển thị trên cửa sổ trình duyệt của trang web được đặt trong phần tử nào sau đây?
+A. <title>
+B. <meta>
+*C. <body>
+D. <style>
+Lời giải: Phần body chứa nội dung hiển thị, phần head chứa thông tin mô tả về trang.
+
+Câu 19. Tính nhân văn trong ứng xử trên không gian mạng thể hiện rõ nhất ở điều nào sau đây?
+A. Luôn giành phần thắng trong mọi cuộc tranh luận.
+*B. Tôn trọng, cảm thông và sẵn sàng giúp đỡ người khác.
+C. Chỉ kết bạn với người nổi tiếng.
+D. Đăng bài thường xuyên mỗi ngày.
+Lời giải: Nhân văn là hướng đến con người: tôn trọng, cảm thông, chia sẻ và giúp đỡ.
+
+Câu 20. Người quản trị và bảo trì hệ thống có nhiệm vụ nào sau đây?
+A. Tìm kiếm khách hàng và đàm phán các hợp đồng bán hàng.
+B. Biên soạn tài liệu giới thiệu sản phẩm cho hội chợ.
+*C. Cài đặt, cập nhật và giám sát hoạt động của các máy chủ.
+D. Viết bài quảng cáo cho sản phẩm mới.
+Lời giải: Người quản trị hệ thống bảo đảm máy chủ, phần mềm hệ thống hoạt động liên tục và an toàn.
+
+Câu 21. Các việc sau nằm trong quá trình xây dựng hệ thống AI nhận dạng rác thải: (1) Thử nghiệm với ảnh mới; (2) Thu thập và gắn nhãn ảnh; (3) Đưa vào sử dụng; (4) Huấn luyện bằng ảnh đã gắn nhãn. Thứ tự nào sau đây hợp lí?
+*A. (2), (4), (1), (3).
+B. (4), (2), (1), (3).
+C. (3), (2), (4), (1).
+D. (1), (2), (3), (4).
+Lời giải: Chuẩn bị dữ liệu, huấn luyện, thử nghiệm đánh giá rồi mới đưa vào sử dụng.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+d = 0
+for i in range(5):
+    for j in range(i):
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 10
+B. 25
+C. 15
+D. 5
+Lời giải: Với i = 0, 1, ..., 4, vòng lặp trong thực hiện i lần: 0 + 1 + 2 + 3 + 4 = 10.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+a = 18
+b = 9
+while b != 0:
+    r = a % b
+    a = b
+    b = r
+print(a)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 18
+B. 10
+C. 0
+*D. 9
+Lời giải: Đây là thuật toán tìm ước chung lớn nhất của 18 và 9, kết quả là 9.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+L = [5, 3, 1, 9]
+L.append(13)
+print(len(L) + L[0])
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 10
+B. 13
+C. 9
+D. 5
+Lời giải: Sau lệnh append, danh sách có 5 phần tử; L[0] = 5. Kết quả là 5 + 5 = 10.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhà trường khảo sát hoạt động ngoại khoá bằng biểu mẫu sau:
+```
+<form action="khaosat.php">
+  Mật mã lớp: <input type="password" name="ma"><br>
+  Môn yêu thích:
+  <input type="checkbox" name="mon" value="bongda"> Bóng đá
+  <input type="checkbox" name="mon" value="pickleball"> Pickleball<br>
+  Góp ý: <textarea name="gopy" rows="4" cols="50"></textarea><br>
+  <input type="submit" value="Hoàn thành">
+  <input type="reset" value="Làm lại">
+</form>
+```
+Có một số nhận định về biểu mẫu trên như sau:
+a) Vùng góp ý cho phép nhập văn bản nhiều dòng. (Đ)
+b) Các kí tự nhập vào ô "Mật mã lớp" không hiển thị rõ trên màn hình. (Đ)
+c) Người dùng có thể chọn cả hai môn yêu thích. (Đ)
+d) Nhấn nút "Làm lại" thì dữ liệu được gửi đến khaosat.php. (S)
+Lời giải:
+**a) Đúng.** textarea là vùng nhập nhiều dòng.
+**b) Đúng.** input kiểu password che các kí tự được nhập.
+**c) Đúng.** checkbox cho phép chọn nhiều mục.
+**d) Sai.** Nút reset đưa biểu mẫu về trạng thái ban đầu, không gửi dữ liệu.
+
+Câu 2. Cán bộ thư viện gửi thông báo qua thư điện tử và đăng tin lên website https://thuvientinh.vn. Có một số nhận định như sau:
+a) Thư được gửi đi nhờ giao thức SMTP. (Đ)
+b) Người đọc cần kết nối Internet để truy cập website của thư viện. (Đ)
+c) Website bắt buộc phải nằm trên máy tính của người đọc mới xem được. (S)
+d) Có thể nhận thư trên điện thoại hoặc máy tính nếu đăng nhập đúng tài khoản. (Đ)
+Lời giải:
+**a) Đúng.** SMTP là giao thức gửi thư điện tử.
+**b) Đúng.** Website được cung cấp qua Internet.
+**c) Sai.** Website nằm trên máy chủ web, người đọc truy cập qua mạng.
+**d) Đúng.** Thư lưu trên máy chủ thư, truy cập được từ nhiều thiết bị.
+
+Câu 3. Trung tâm ngoại ngữ dùng cơ sở dữ liệu gồm ba bảng:
+- HOC_VIEN(maHV, hoTen, dienThoai)
+- KHOA_HOC(maKH, tenKH, hocPhi)
+- DANG_KI(maHV, maKH, ngayDK)
+Mỗi học viên được đăng kí nhiều khoá học, mỗi khoá học chỉ đăng kí một lần. Có một số nhận định như sau:
+a) Khi học phí của một khoá học thay đổi, cần sửa dữ liệu trong cả ba bảng. (S)
+b) Khoá chính của bảng DANG_KI có thể gồm hai trường maHV và maKH. (Đ)
+c) Trường dienThoai nên có kiểu văn bản để giữ được số 0 ở đầu. (Đ)
+d) Chỉ dùng maHV làm khoá chính của bảng DANG_KI là phù hợp. (S)
+Lời giải:
+**a) Sai.** hocPhi chỉ lưu ở bảng KHOA_HOC.
+**b) Đúng.** Cặp (maHV, maKH) không trùng vì mỗi học viên đăng kí một khoá học một lần.
+**c) Đúng.** Kiểu số sẽ làm mất số 0 ở đầu.
+**d) Sai.** Một học viên đăng kí nhiều khoá nên maHV bị lặp.
+
+Câu 4. Cửa hàng quà lưu niệm muốn có một trang web để khách xem sản phẩm và liên hệ. Chủ cửa hàng chọn một phần mềm tạo trang web trực tuyến. Có một số nhận định như sau:
+a) Dùng càng nhiều phông chữ và màu sắc thì trang càng dễ đọc. (S)
+b) Trang web chỉ hiển thị được nếu khách cài đúng phần mềm mà cửa hàng đã dùng. (S)
+c) Phần mềm tạo trang web trực tuyến không cần kết nối Internet khi sử dụng. (S)
+d) Nên đặt số điện thoại, địa chỉ ở vị trí dễ thấy như chân trang. (Đ)
+Lời giải:
+**a) Sai.** Quá nhiều kiểu chữ, màu sắc làm trang rối mắt.
+**b) Sai.** Khách chỉ cần trình duyệt web.
+**c) Sai.** Phần mềm trực tuyến chạy trên trình duyệt, cần Internet.
+**d) Đúng.** Chân trang thường chứa thông tin liên hệ.
+

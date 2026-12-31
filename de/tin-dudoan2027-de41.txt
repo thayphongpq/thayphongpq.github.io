@@ -1,0 +1,264 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 41 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Bộ chọn CSS nào sau đây chọn các phần tử có thuộc tính class="noibat"?
+*A. .noibat
+B. *noibat
+C. #noibat
+D. @noibat
+Lời giải: Bộ chọn lớp bắt đầu bằng dấu chấm, bộ chọn id bắt đầu bằng dấu #.
+
+Câu 2. Để gộp ba cột kề nhau của một hàng trong bảng thành một ô, cần dùng thuộc tính nào sau đây của phần tử td?
+A. width="3"
+*B. colspan="3"
+C. merge="3"
+D. rowspan="3"
+Lời giải: colspan gộp các ô theo chiều ngang (nhiều cột), rowspan gộp theo chiều dọc (nhiều hàng).
+
+Câu 3. Một byte gồm bao nhiêu bit?
+A. 16
+B. 2
+*C. 8
+D. 10
+Lời giải: 1 byte = 8 bit.
+
+Câu 4. Chứng chỉ nào sau đây phù hợp với người muốn làm nghề quản trị mạng?
+*A. Chứng chỉ CCNA.
+B. Chứng chỉ sơ cấp cứu.
+C. Chứng chỉ pha chế đồ uống.
+D. Chứng chỉ huấn luyện viên bóng đá.
+Lời giải: CCNA là chứng chỉ về kiến thức, kĩ năng mạng máy tính của hãng Cisco.
+
+Câu 5. Hệ quản trị cơ sở dữ liệu là gì?
+A. Trang web cung cấp tin tức.
+B. Tập hợp dữ liệu có liên quan với nhau được lưu trữ trên máy tính.
+*C. Phần mềm dùng để tạo lập, cập nhật và khai thác cơ sở dữ liệu.
+D. Thiết bị phần cứng để lưu dữ liệu.
+Lời giải: MySQL, Microsoft Access, SQL Server,... là các hệ quản trị cơ sở dữ liệu.
+
+Câu 6. Vì sao người làm trong ngành Công nghệ thông tin cần thường xuyên tự học?
+A. Vì máy tính chỉ hoạt động với người có nhiều chứng chỉ.
+B. Vì bằng cấp hết hiệu lực sau mỗi năm.
+C. Vì công việc không cần kiến thức nền tảng.
+*D. Vì công nghệ thay đổi nhanh, kiến thức dễ trở nên lạc hậu.
+Lời giải: Công nghệ mới liên tục xuất hiện, người làm nghề phải cập nhật kiến thức và kĩ năng.
+
+Câu 7. Người lạ trên mạng xã hội kết bạn và rủ em gửi ảnh riêng tư. Em nên làm gì?
+A. Đồng ý vì người đó nói chuyện rất vui vẻ.
+B. Đồng ý nhưng không nói với ai.
+C. Rủ thêm một bạn cùng lớp làm theo.
+*D. Từ chối và báo cho cha mẹ hoặc thầy cô.
+Lời giải: Người lạ có thể có ý đồ xấu. Cần từ chối và chia sẻ với người lớn đáng tin cậy.
+
+Câu 8. Khai báo CSS nào sau đây làm bo tròn các góc của khung?
+A. border-style: 10px;
+B. margin: 10px;
+*C. border-radius: 10px;
+D. padding: 10px;
+Lời giải: border-radius quy định bán kính bo tròn của các góc.
+
+Câu 9. Trong bảng dữ liệu, mỗi hàng được gọi là gì?
+A. Truy vấn.
+B. Biểu mẫu.
+C. Trường.
+*D. Bản ghi.
+Lời giải: Hàng là bản ghi, chứa dữ liệu của một đối tượng; cột là trường, thể hiện một thuộc tính.
+
+Câu 10. Nguy cơ nào sau đây liên quan trực tiếp đến việc các hệ thống AI thu thập nhiều dữ liệu của người dùng?
+A. Tệp HTML không mở được bằng trình duyệt.
+B. Bàn phím bị thay đổi cách bố trí phím.
+*C. Quyền riêng tư của người dùng bị xâm phạm.
+D. Tốc độ quay của quạt tản nhiệt bị giảm.
+Lời giải: Dữ liệu cá nhân được thu thập nhiều có thể bị lộ hoặc bị sử dụng sai mục đích.
+
+Câu 11. Để người xem đọc được trang đúng tiếng Việt có dấu, trong phần head nên có khai báo nào sau đây?
+*A. <meta charset="UTF-8">
+B. <body lang="UTF-8">
+C. <p charset="UTF-8">
+D. <link charset="VIET">
+Lời giải: Khai báo bộ mã UTF-8 giúp trình duyệt hiển thị đúng kí tự tiếng Việt.
+
+Câu 12. Trong phần tử img, thuộc tính alt có tác dụng gì?
+A. Quy định tỉ lệ thu nhỏ của ảnh trên điện thoại.
+B. Tạo đường viền cho ảnh.
+C. Tạo liên kết để mở ảnh trong một thẻ mới.
+*D. Cung cấp văn bản thay thế khi ảnh không hiển thị được.
+Lời giải: Văn bản trong alt hiển thị khi không tải được ảnh và hỗ trợ người khiếm thị dùng phần mềm đọc màn hình.
+
+Câu 13. Tài khoản mạng xã hội của em bị người khác chiếm và nhắn tin vay tiền bạn bè. Việc nào sau đây cần làm ngay?
+A. Xoá ứng dụng khỏi điện thoại là đủ.
+*B. Báo cho bạn bè biết và thực hiện khôi phục tài khoản.
+C. Đăng bài trên tài khoản khác để thách thức kẻ chiếm đoạt.
+D. Lập tài khoản mới và không nói với ai.
+Lời giải: Cảnh báo bạn bè giúp ngăn thiệt hại; khôi phục tài khoản và đổi mật khẩu để giành lại quyền kiểm soát.
+
+Câu 14. Bạn em buồn vì bài thi điểm thấp và viết một dòng trạng thái. Bình luận nào sau đây thể hiện sự cảm thông?
+*A. "Cố lên bạn nhé, cần ôn phần nào thì mình học cùng."
+B. "Điểm vậy mà cũng khoe."
+C. "Chuyện nhỏ vậy cũng đăng."
+D. "Bạn đăng lên đây làm gì, mọi người cười cho đấy."
+Lời giải: Lời động viên và sẵn sàng giúp đỡ thể hiện sự cảm thông.
+
+Câu 15. Switch chuyển dữ liệu đến đúng thiết bị nhận trong mạng LAN dựa vào thông tin nào sau đây?
+A. Tên miền.
+B. Mật khẩu Wi-Fi.
+C. Địa chỉ email.
+*D. Địa chỉ MAC.
+Lời giải: Switch lưu địa chỉ MAC của thiết bị ở từng cổng để gửi dữ liệu đến đúng cổng.
+
+Câu 16. Để chia sẻ một thư mục trong mạng LAN, cần thực hiện các thao tác: (1) Chọn người dùng hoặc nhóm được chia sẻ; (2) Mở ứng dụng quản lí tệp, tìm thư mục; (3) Nhấn Share để hoàn tất; (4) Thiết lập quyền truy cập. Thứ tự nào sau đây là đúng?
+A. (2), (3), (4), (1).
+*B. (2), (1), (4), (3).
+C. (1), (2), (3), (4).
+D. (3), (2), (1), (4).
+Lời giải: Tìm thư mục, chọn người được chia sẻ, đặt quyền cho người đó rồi nhấn Share để hoàn tất.
+
+Câu 17. Một trường học dùng camera AI để điểm danh học sinh. Vấn đề nào sau đây cần được quan tâm nhất về mặt đạo đức và pháp luật?
+A. Kiểu chữ dùng trong báo cáo điểm danh.
+B. Màu sơn của tường nơi lắp camera.
+C. Thương hiệu của máy tính trong phòng tin học.
+*D. Bảo vệ dữ liệu khuôn mặt của học sinh.
+Lời giải: Ảnh khuôn mặt là dữ liệu cá nhân, cần được thu thập, lưu trữ và sử dụng đúng quy định.
+
+Câu 18. Một hệ thống AI tuyển dụng được huấn luyện bằng dữ liệu cũ, trong đó hầu hết người được nhận là nam. Vấn đề nào sau đây dễ xảy ra?
+*A. Hệ thống đánh giá thiếu công bằng đối với ứng viên nữ.
+B. Hệ thống tự động bổ sung dữ liệu còn thiếu.
+C. Hệ thống không thể đưa ra bất kì kết quả nào.
+D. Hệ thống luôn công bằng vì máy tính không có cảm xúc.
+Lời giải: Dữ liệu huấn luyện thiên lệch làm cho kết quả của hệ thống AI cũng bị thiên lệch.
+
+Câu 19. Máy tính của khách hàng cần được cài đặt lại hệ điều hành. Người làm nghề sửa chữa máy tính nên thực hiện việc nào sau đây trước khi cài đặt?
+A. Sao chép dữ liệu riêng của khách hàng để dùng khi cần.
+B. Thay ổ đĩa mới mà không cần báo cho khách hàng.
+*C. Trao đổi với khách hàng và sao lưu những dữ liệu cần giữ lại.
+D. Định dạng ngay toàn bộ ổ đĩa để tiết kiệm thời gian.
+Lời giải: Cài đặt lại hệ điều hành có thể làm mất dữ liệu. Người thợ cần trao đổi, sao lưu dữ liệu và tôn trọng quyền riêng tư của khách hàng.
+
+Câu 20. Trường hợp nào sau đây KHÔNG phải ứng dụng của Trí tuệ nhân tạo?
+A. Phần mềm chẩn đoán bệnh từ ảnh chụp X-quang.
+*B. Máy bán hàng trả nước khi nhận đủ tiền và người mua bấm nút.
+C. Hệ thống lọc thư rác tự cập nhật theo các thư mới.
+D. Điện thoại tự nhận ra khuôn mặt của bạn bè trong các bức ảnh đã chụp.
+Lời giải: Máy bán hàng chỉ thực hiện theo quy tắc cố định, không có khả năng học, suy luận hay nhận thức.
+
+Câu 21. Đoạn mã sau hiển thị chữ "Khai giảng" có đặc điểm nào?
+```
+<style>
+  #kg {border-style: dotted; font-size: 32px;}
+</style>
+<p id="kg">Khai giảng</p>
+```
+A. Cỡ chữ 32 pixel, viền nét liền.
+B. Cỡ chữ mặc định, viền dạng chấm.
+*C. Cỡ chữ 32 pixel, viền dạng chấm.
+D. Cỡ chữ 32 pixel, viền nét đứt.
+Lời giải: dotted là viền dạng chấm, solid là nét liền, dashed là nét đứt.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = "PHU QUOC"
+d = 0
+for c in s:
+    if c == "A" or c == "O":
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 2
+*B. 1
+C. 8
+D. 3
+Lời giải: Chương trình đếm số kí tự "A" hoặc "O" trong xâu "PHU QUOC". Có 1 kí tự như vậy.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+x = 1
+for i in range(3):
+    x = x * 2 + 1
+print(x)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+*B. 15
+C. 8
+D. 31
+Lời giải: x lần lượt nhận các giá trị 1, 3, 7, 15.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+L = [9, 14, 19, 10, 2]
+m = L[0]
+for x in L:
+    if x > m:
+        m = x
+print(m)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 19
+B. 54
+C. 9
+D. 2
+Lời giải: Biến m lưu giá trị lớn nhất đã gặp. Giá trị lớn nhất của danh sách là 19.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  body {background-color: lightyellow;}
+  h1 {color: green; text-align: center;}
+  #tacgia {font-style: italic; color: gray;}
+</style>
+<h1>Quê hương em</h1>
+<img src="dao.jpg" width="600" height="300" alt="Cảnh biển">
+<p id="tacgia">Ảnh: Lê Văn A</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Tiêu đề "Quê hương em" có màu xanh lá cây và nằm giữa trang. (Đ)
+b) Trang web có màu nền vàng nhạt. (Đ)
+c) Khi ảnh hiển thị bình thường, dòng chữ "Cảnh biển" luôn hiện ngay dưới ảnh. (S)
+d) Ảnh hiển thị có chiều cao gấp đôi chiều rộng. (S)
+Lời giải:
+**a) Đúng.** color: green và text-align: center.
+**b) Đúng.** background-color của body là lightyellow.
+**c) Sai.** alt chỉ hiển thị khi ảnh không tải được.
+**d) Sai.** Rộng 600, cao 300 nên chiều rộng gấp đôi chiều cao.
+
+Câu 2. Phòng thực hành của trường có 40 máy tính nối dây vào cùng một mạng LAN bằng Switch. Mạng được kết nối Internet qua Router của nhà cung cấp dịch vụ. Có một số nhận định như sau:
+a) Nếu một máy tính bị tắt thì tất cả các máy còn lại mất kết nối. (S)
+b) Muốn điện thoại của giáo viên truy cập mạng này, có thể lắp thêm Access Point. (Đ)
+c) Mỗi máy tính trong phòng phải có một tên miền riêng mới truy cập được web. (S)
+d) Mỗi máy tính cần có địa chỉ IP để trao đổi dữ liệu trong mạng. (Đ)
+Lời giải:
+**a) Sai.** Các máy nối riêng vào Switch, một máy tắt không ảnh hưởng đến máy khác.
+**b) Đúng.** Access Point cung cấp kết nối Wi-Fi cho thiết bị không dây.
+**c) Sai.** Thiết bị cần địa chỉ IP, không cần tên miền.
+**d) Đúng.** Địa chỉ IP định danh thiết bị trong mạng.
+
+Câu 3. Cửa hàng điện máy lưu dữ liệu bằng hai bảng:
+- LOAI(maLoai, tenLoai)
+- SAN_PHAM(maSP, tenSP, gia, soLuong, maLoai)
+Mỗi loại và mỗi sản phẩm có một mã riêng. Có một số nhận định về việc tạo và khai thác cơ sở dữ liệu trên như sau:
+a) Lưu tên loại trong bảng riêng giúp tránh lặp lại tên loại ở nhiều sản phẩm. (Đ)
+b) Lập báo cáo tổng số lượng hàng tồn là khai thác dữ liệu. (Đ)
+c) Hai sản phẩm khác nhau không được có cùng maLoai. (S)
+d) Câu truy vấn SELECT tenSP FROM SAN_PHAM WHERE soLuong = 0 đưa ra các sản phẩm đã hết hàng. (Đ)
+Lời giải:
+**a) Đúng.** Tách bảng làm giảm dư thừa dữ liệu.
+**b) Đúng.** Thống kê, lập báo cáo là khai thác dữ liệu.
+**c) Sai.** Một loại có nhiều sản phẩm nên maLoai được lặp lại trong SAN_PHAM.
+**d) Đúng.** Điều kiện soLuong = 0 chọn sản phẩm hết hàng.
+
+Câu 4. Trước khi xây dựng website cho câu lạc bộ môi trường, nhóm phụ trách họp để lập kế hoạch. Có một số ý kiến như sau:
+a) Nên phác thảo cấu trúc các trang và liên kết giữa chúng. (Đ)
+b) Ảnh lấy từ Internet cần được phép sử dụng và ghi nguồn. (Đ)
+c) Website đã xuất bản thì không thể chỉnh sửa nữa. (S)
+d) Nên chọn màu sắc trước, nội dung để sau cùng rồi tính. (S)
+Lời giải:
+**a) Đúng.** Việc này giúp website rõ ràng, dễ điều hướng.
+**b) Đúng.** Đây là yêu cầu tôn trọng bản quyền.
+**c) Sai.** Có thể chỉnh sửa và xuất bản lại bất cứ lúc nào.
+**d) Sai.** Nội dung và cấu trúc cần được xác định trước hình thức.
+

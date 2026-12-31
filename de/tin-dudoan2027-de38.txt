@@ -1,0 +1,273 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 38 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Khai báo nào sau đây viết đúng cú pháp CSS?
+A. h1 {color = red; font-size = 30px;}
+*B. h1 {color: red; font-size: 30px;}
+C. {h1: color: red; font-size: 30px}
+D. h1 [color: red, font-size: 30px]
+Lời giải: Cú pháp: bộ chọn {thuộc tính: giá trị; ...}.
+
+Câu 2. Khi nhận máy tính của khách để sửa, việc làm nào sau đây thể hiện đạo đức nghề nghiệp?
+A. Giới thiệu dữ liệu của khách này cho khách khác xem để quảng cáo tay nghề.
+*B. Chỉ truy cập dữ liệu cần cho việc sửa chữa và giữ bí mật cho khách.
+C. Sao chép tệp của khách để dùng riêng.
+D. Tráo linh kiện tốt bằng linh kiện cũ.
+Lời giải: Trung thực và tôn trọng quyền riêng tư của khách hàng là yêu cầu đạo đức nghề nghiệp.
+
+Câu 3. Tính nhân văn trong ứng xử trên không gian mạng thể hiện rõ nhất ở điều nào sau đây?
+*A. Tôn trọng, cảm thông và sẵn sàng giúp đỡ người khác.
+B. Chỉ kết bạn với người nổi tiếng.
+C. Có thật nhiều người theo dõi.
+D. Luôn giành phần thắng trong mọi cuộc tranh luận.
+Lời giải: Nhân văn là hướng đến con người: tôn trọng, cảm thông, chia sẻ và giúp đỡ.
+
+Câu 4. Người làm nghề phát triển phần mềm cần có khả năng nào sau đây?
+A. Chơi thành thạo nhiều nhạc cụ.
+*B. Tư duy lôgic và sử dụng thành thạo ngôn ngữ lập trình.
+C. Thương lượng giá và chốt hợp đồng mua bán nhà đất.
+D. Lắp đặt hệ thống điện và chiếu sáng cho toà nhà.
+Lời giải: Tư duy lôgic, thiết kế thuật toán và kĩ năng lập trình là yêu cầu cơ bản của nghề.
+
+Câu 5. Hai máy tính muốn trao đổi dữ liệu với nhau qua mạng thì điều kiện nào sau đây là bắt buộc?
+*A. Cùng tuân theo những giao thức mạng chung.
+B. Cùng sử dụng một hệ điều hành.
+C. Cùng có dung lượng ổ đĩa cứng bằng nhau.
+D. Cùng cài đặt một phiên bản trình duyệt web.
+Lời giải: Giao thức mạng là tập hợp quy tắc chung giúp các thiết bị khác nhau trao đổi dữ liệu được với nhau.
+
+Câu 6. Một nhà máy dùng camera và phần mềm AI để phát hiện sản phẩm bị lỗi trên bề mặt. Lĩnh vực AI nào sau đây được sử dụng trực tiếp trong tình huống này?
+A. Chatbot.
+*B. Thị giác máy tính.
+C. Dịch máy.
+D. Xử lí ngôn ngữ tự nhiên.
+Lời giải: Hệ thống phân tích hình ảnh từ camera nên thuộc lĩnh vực thị giác máy tính.
+
+Câu 7. Phần mềm độc hại thường lây vào máy tính qua hành động nào sau đây?
+A. Thay đổi hình nền máy tính.
+B. Sắp xếp lại các biểu tượng trên màn hình.
+C. Tăng âm lượng loa.
+*D. Mở tệp đính kèm trong thư điện tử của người lạ.
+Lời giải: Tệp đính kèm, liên kết lạ là con đường lây nhiễm phần mềm độc hại phổ biến.
+
+Câu 8. Phòng họp của công ty chỉ có dây mạng. Muốn nhiều điện thoại trong phòng truy cập được mạng, nên lắp thêm thiết bị nào sau đây?
+A. Máy quét.
+B. Ổ cứng ngoài.
+C. Bộ chia tín hiệu âm thanh.
+*D. Access Point.
+Lời giải: Điện thoại và máy tính bảng kết nối bằng Wi-Fi nên cần Access Point phát sóng.
+
+Câu 9. Đoạn mã sau có dòng chữ "Chúc mừng" hiển thị như thế nào?
+```
+<style> .cm {font-size: 28px; font-weight: bold; color: red;} </style>
+<p class="cm">Chúc mừng</p>
+```
+A. Cỡ chữ 28 pixel, in đậm, nền đỏ.
+B. Cỡ chữ mặc định, màu đen.
+*C. Cỡ chữ 28 pixel, in đậm, màu đỏ.
+D. Cỡ chữ 28 pixel, in nghiêng, màu đỏ.
+Lời giải: Phần tử p có class="cm" nên được áp dụng cả ba khai báo.
+
+Câu 10. Người bán hàng trực tuyến dùng chatbot AI để trả lời khách vào ban đêm. Lợi ích nào sau đây là rõ nhất?
+*A. Khách hàng được phản hồi bất cứ lúc nào.
+B. Cửa hàng không cần chịu trách nhiệm về thông tin.
+C. Sản phẩm được sản xuất nhanh hơn.
+D. Khách hàng không cần trả tiền khi mua hàng.
+Lời giải: Chatbot có thể hoạt động liên tục, hỗ trợ các câu hỏi thường gặp ngoài giờ làm việc.
+
+Câu 11. Phát biểu nào sau đây đúng về khoá chính của một bảng?
+A. Mỗi bảng bắt buộc có nhiều khoá chính.
+B. Khoá chính của bảng này luôn phải trùng tên với khoá chính của bảng khác.
+*C. Giá trị của khoá chính không được trùng nhau và không được để trống.
+D. Khoá chính chỉ dùng khi in dữ liệu.
+Lời giải: Khoá chính xác định duy nhất mỗi bản ghi nên không được trùng và không được để trống.
+
+Câu 12. Đặc điểm nào sau đây phân biệt AI tạo sinh với công cụ tìm kiếm thông thường?
+A. Chỉ lưu trữ tệp tin của người dùng.
+*B. Tạo ra nội dung mới dựa trên những gì đã học từ dữ liệu.
+C. Chỉ sao chép nguyên văn nội dung có sẵn trên một trang web duy nhất.
+D. Chỉ hiển thị danh sách các trang web có chứa từ khoá.
+Lời giải: Công cụ tìm kiếm trả về thông tin đã có; AI tạo sinh tạo ra văn bản, hình ảnh, mã nguồn,... mới.
+
+Câu 13. Phần tử nào sau đây chỉ gồm thẻ mở, KHÔNG có thẻ đóng?
+A. <a>
+B. <p>
+C. <table>
+*D. <img>
+Lời giải: img, br, hr, input là các phần tử không có nội dung và không có thẻ đóng.
+
+Câu 14. Trong bảng dữ liệu bán hàng, thao tác nào sau đây là khai thác dữ liệu?
+*A. Tính tổng doanh thu trong tháng 10.
+B. Xoá hoá đơn bị trùng.
+C. Sửa số lượng hàng ghi nhầm.
+D. Nhập giá bán của mặt hàng mới.
+Lời giải: Khai thác dữ liệu là tìm kiếm, thống kê, tính toán, lập báo cáo. Thêm, sửa, xoá là cập nhật dữ liệu.
+
+Câu 15. Máy tính của An trong mạng LAN không mở được thư mục chia sẻ của máy tính của Bình. Nguyên nhân nào sau đây KHÔNG hợp lí?
+A. Máy tính của An chưa được cấp quyền truy cập thư mục.
+B. Máy tính của Bình đã ngừng chia sẻ thư mục.
+*C. Mạng LAN bị mất kết nối Internet.
+D. Máy tính của Bình đang tắt.
+Lời giải: Việc chia sẻ trong LAN không cần Internet, nên mất Internet không phải là nguyên nhân.
+
+Câu 16. Phương án nào sau đây nêu đúng một hạn chế của các hệ thống AI hiện nay?
+A. Không thể thực hiện phép tính số học.
+B. Không thể xử lí những tập dữ liệu có nhiều hơn một nghìn mục.
+C. Không thể chạy trên máy tính có kết nối mạng.
+*D. Khó giải thích rõ vì sao hệ thống đưa ra một kết quả cụ thể.
+Lời giải: Nhiều mô hình AI hoạt động như "hộp đen", việc giải thích kết quả còn khó khăn.
+
+Câu 17. Bình luận nào sau đây phù hợp khi góp ý cho một bài thuyết trình của bạn trên nhóm lớp?
+A. "Trình bày thế này thì cả lớp ngủ hết, lần sau để người khác làm cho nhanh."
+*B. "Phần mở đầu rất hay, bạn thêm số liệu ở phần sau thì sẽ thuyết phục hơn."
+C. "Ai cho bạn làm bài này vậy?"
+D. "Bài dở quá, xem phí thời gian."
+Lời giải: Góp ý cụ thể, tích cực giúp bạn tiến bộ và giữ được mối quan hệ tốt.
+
+Câu 18. Công việc nào sau đây là của người quản trị cơ sở dữ liệu?
+A. Tư vấn mẫu máy tính xách tay phù hợp cho sinh viên.
+B. Viết nội dung cho mạng xã hội.
+*C. Sao lưu dữ liệu và phân quyền truy cập cho người dùng.
+D. Thiết kế biểu tượng cho ứng dụng.
+Lời giải: Người quản trị cơ sở dữ liệu bảo đảm dữ liệu an toàn, sẵn sàng và chỉ người có quyền mới truy cập được.
+
+Câu 19. Đoạn CSS sau có tác dụng gì?
+```
+a:hover {color: red;}
+```
+*A. Đổi màu liên kết thành đỏ khi di chuyển con trỏ chuột vào.
+B. Mọi liên kết luôn có màu đỏ.
+C. Đổi màu liên kết thành đỏ sau khi đã truy cập.
+D. Đổi màu nền của toàn trang thành đỏ khi nhấn vào liên kết.
+Lời giải: hover là lớp giả, áp dụng khi con trỏ chuột nằm trên phần tử.
+
+Câu 20. Trong đoạn mã sau, "href" được gọi là gì?
+```
+<a href="lienhe.html">Liên hệ</a>
+```
+*A. Thuộc tính của phần tử.
+B. Nội dung của phần tử.
+C. Tên của phần tử.
+D. Bộ chọn CSS.
+Lời giải: a là tên phần tử, href là thuộc tính, "lienhe.html" là giá trị của thuộc tính, "Liên hệ" là nội dung.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+p = 1
+for i in range(4):
+    p = p * 3
+print(p)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 27
+B. 12
+*C. 81
+D. 243
+Lời giải: Biến p được nhân với 3 đúng 4 lần nên p = 3^4 = 81.
+
+Câu 22. Đoạn mã sau hiển thị số thứ tự của các mục như thế nào?
+```
+<ol start="3">
+  <li>Toán</li>
+  <li>Tin học</li>
+</ol>
+```
+A. 1. và 2.
+B. Dấu chấm tròn ở đầu mỗi mục.
+*C. 3. và 4.
+D. 3. và 3.
+Lời giải: Thuộc tính start quy định số bắt đầu của danh sách có thứ tự.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+def F(n):
+    k = 1
+    for i in range(1, n + 1):
+        k = k * i
+    return k
+print(F(3))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+B. 2
+C. 9
+*D. 6
+Lời giải: Hàm tính tích 1 × 2 × ... × n. Với n = 3, kết quả là 6.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+L = [1, 2, 14, 7, 5]
+d = 0
+for x in L:
+    if x % 2 == 0:
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 3
+B. 5
+C. 16
+*D. 2
+Lời giải: Chương trình đếm số phần tử chẵn trong danh sách. Có 2 số chẵn: 2, 14.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Để liên kết trong trang nổi bật hơn, bạn Trang viết đoạn mã sau:
+```
+<style>
+  a {color: green; text-decoration: none;}
+  a:hover {color: red; text-decoration: underline;}
+</style>
+<p>Tham khảo tại <a href="https://moet.gov.vn">trang của Bộ</a>.</p>
+<p>Liên hệ <a href="lienhe.html">nhà trường</a>.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Khi chưa trỏ chuột, các liên kết có màu xanh lá cây và không gạch chân. (Đ)
+b) a:hover là một bộ chọn id. (S)
+c) Khi trỏ chuột vào "trang của Bộ", cả hai liên kết cùng đổi sang màu đỏ. (S)
+d) Chữ "Tham khảo tại" cũng có màu xanh lá cây. (S)
+Lời giải:
+**a) Đúng.** Khai báo của bộ chọn a áp dụng cho mọi liên kết.
+**b) Sai.** a:hover dùng lớp giả; bộ chọn id bắt đầu bằng dấu #.
+**c) Sai.** hover chỉ áp dụng cho liên kết đang được trỏ chuột.
+**d) Sai.** Phần chữ này nằm ngoài phần tử a
+
+Câu 2. Gia đình bạn Linh có một thiết bị do nhà mạng lắp đặt, vừa kết nối Internet vừa phát Wi-Fi. Tầng ba của nhà sóng rất yếu. Có một số nhận định như sau:
+a) Muốn điện thoại bắt được Wi-Fi, cần cắm dây mạng vào điện thoại. (S)
+b) Tường và khoảng cách có thể làm sóng Wi-Fi yếu đi. (Đ)
+c) Lắp thêm một Access Point ở tầng ba giúp cải thiện sóng. (Đ)
+d) Đặt mật khẩu Wi-Fi mạnh làm vùng phủ sóng rộng hơn. (S)
+Lời giải:
+**a) Sai.** Wi-Fi là kết nối không dây.
+**b) Đúng.** Sóng vô tuyến suy giảm khi truyền xa và qua vật cản.
+**c) Đúng.** Access Point mở rộng vùng phủ sóng.
+**d) Sai.** Mật khẩu giúp bảo mật, không ảnh hưởng đến vùng phủ sóng.
+
+Câu 3. Khách sạn quản lí việc đặt phòng bằng cơ sở dữ liệu gồm ba bảng:
+- KHACH(maKhach, hoTen, dienThoai)
+- PHONG(soPhong, loaiPhong, giaPhong)
+- DAT_PHONG(maDat, maKhach, soPhong, ngayDen, ngayDi)
+Mỗi khách, mỗi phòng, mỗi lần đặt phòng có một mã riêng. Có một số nhận định về việc khai thác cơ sở dữ liệu này như sau:
+a) Một khách không thể đặt phòng nhiều lần vì maKhach là khoá chính của bảng KHACH. (S)
+b) Các trường ngayDen, ngayDi nên có kiểu ngày tháng. (Đ)
+c) Nhân viên dọn phòng cần được cấp quyền xoá dữ liệu khách hàng. (S)
+d) Để đưa ra họ tên khách và loại phòng đã đặt, cần liên kết ba bảng. (Đ)
+Lời giải:
+**a) Sai.** Mỗi lần đặt là một bản ghi trong DAT_PHONG, maKhach được lặp lại ở bảng này.
+**b) Đúng.** Kiểu ngày tháng giúp so sánh và tính số ngày ở.
+**c) Sai.** Chỉ cấp quyền cần thiết cho công việc.
+**d) Đúng.** hoTen ở KHACH, loaiPhong ở PHONG, liên kết qua DAT_PHONG.
+
+Câu 4. Xã đảo xây dựng website quảng bá du lịch bằng phần mềm tạo trang web, có trang giới thiệu, sự kiện và liên hệ. Sau một tháng, ban quản lí muốn cập nhật nội dung. Có một số nhận định như sau:
+a) Muốn thêm trang mới phải xoá website cũ và làm lại từ đầu. (S)
+b) Thông tin sự kiện đã qua nên được cập nhật hoặc gỡ bỏ. (Đ)
+c) Sau khi cập nhật cần xuất bản lại để người xem thấy nội dung mới. (Đ)
+d) Có thể ẩn một trang khỏi thanh điều hướng chỉ bằng cách xoá trang đó. (S)
+Lời giải:
+**a) Sai.** Có thể bổ sung trang vào website đang có.
+**b) Đúng.** Nội dung cần luôn chính xác và mới.
+**c) Đúng.** Người xem chỉ thấy phiên bản đã xuất bản.
+**d) Sai.** Phần mềm có chức năng ẩn trang khỏi thanh điều hướng mà không xoá.
+

@@ -1,0 +1,273 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 27 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong bảng dữ liệu bán hàng, thao tác nào sau đây là khai thác dữ liệu?
+A. Thêm một hoá đơn mới.
+B. Nhập giá bán của mặt hàng mới.
+*C. Tính tổng doanh thu trong tháng 12.
+D. Xoá hoá đơn bị trùng.
+Lời giải: Khai thác dữ liệu là tìm kiếm, thống kê, tính toán, lập báo cáo. Thêm, sửa, xoá là cập nhật dữ liệu.
+
+Câu 2. Khai báo nào sau đây đặt khoảng cách giữa các dòng của đoạn văn gấp 1,5 lần cỡ chữ?
+*A. line-height: 1.5;
+B. text-align: 1.5;
+C. letter-spacing: 1.5;
+D. margin: 1.5;
+Lời giải: line-height quy định chiều cao dòng; giá trị không có đơn vị là bội số của cỡ chữ.
+
+Câu 3. Một byte gồm bao nhiêu bit?
+*A. 8
+B. 16
+C. 1024
+D. 10
+Lời giải: 1 byte = 8 bit.
+
+Câu 4. Thiết bị nào sau đây cho phép các thiết bị không dây kết nối vào mạng LAN có dây?
+A. Bộ lưu điện.
+*B. Access Point.
+C. Máy chủ in.
+D. Modem quay số.
+Lời giải: Access Point phát sóng Wi-Fi, làm cầu nối giữa thiết bị không dây và mạng có dây.
+
+Câu 5. Phần tử nào sau đây dùng để xuống dòng mà không tạo đoạn văn mới?
+A. <p>
+B. <div>
+*C. <br>
+D. <b>
+Lời giải: br ngắt dòng; hr tạo đường kẻ ngang; p tạo đoạn văn mới.
+
+Câu 6. Một nhân viên thu ngân chỉ cần nhập hoá đơn và xem giá bán. Người quản trị nên cấp quyền như thế nào?
+A. Cho dùng chung tài khoản quản trị.
+B. Cấp toàn quyền trên mọi bảng.
+C. Không cấp quyền nào.
+*D. Chỉ cấp quyền thêm hoá đơn và xem giá bán.
+Lời giải: Chỉ cấp quyền vừa đủ cho công việc để hạn chế sai sót và rủi ro mất an toàn dữ liệu.
+
+Câu 7. Trong địa chỉ https://thpt.edu.vn/tintuc/bai1.html, phần nào là tên miền?
+A. https
+B. bai1.html
+C. /tintuc/bai1.html
+*D. thpt.edu.vn
+Lời giải: https là giao thức, thpt.edu.vn là tên miền, phần còn lại là đường dẫn đến tài nguyên trên máy chủ.
+
+Câu 8. Mạng của công ty thường xuyên bị chậm vào giờ cao điểm. Người nào sau đây có nhiệm vụ chính là tìm nguyên nhân và xử lí?
+A. Nhân viên bán hàng trực tuyến.
+*B. Nhân viên quản trị mạng.
+C. Nhân viên thiết kế đồ hoạ.
+D. Kế toán viên.
+Lời giải: Theo dõi hiệu năng và khắc phục sự cố mạng là nhiệm vụ của người quản trị mạng.
+
+Câu 9. Rô-bốt hút bụi tự tránh đồ vật trên đường đi là nhờ khả năng nào sau đây?
+*A. Nhận thức môi trường xung quanh qua cảm biến.
+B. Dịch ngôn ngữ của người dùng sang ngôn ngữ khác.
+C. Truy cập cơ sở dữ liệu quan hệ.
+D. Hiểu ngôn ngữ viết của con người.
+Lời giải: Cảm biến thu nhận thông tin về môi trường, giúp rô-bốt phát hiện và tránh vật cản.
+
+Câu 10. Khi nhận máy tính của khách để sửa, việc làm nào sau đây thể hiện đạo đức nghề nghiệp?
+*A. Chỉ truy cập dữ liệu cần cho việc sửa chữa và giữ bí mật cho khách.
+B. Tự ý xoá dữ liệu của khách mà không hỏi để máy chạy nhanh hơn trước.
+C. Xem ảnh cá nhân của khách khi rảnh.
+D. Báo lỗi nặng hơn thực tế để lấy thêm tiền.
+Lời giải: Trung thực và tôn trọng quyền riêng tư của khách hàng là yêu cầu đạo đức nghề nghiệp.
+
+Câu 11. Người lạ trên mạng xã hội kết bạn và rủ em gặp riêng ở nơi vắng vẻ. Em nên làm gì?
+A. Rủ thêm một bạn cùng lớp làm theo.
+*B. Từ chối và báo cho cha mẹ hoặc thầy cô.
+C. Đồng ý vì người đó nói chuyện rất vui vẻ.
+D. Đồng ý nhưng không nói với ai.
+Lời giải: Người lạ có thể có ý đồ xấu. Cần từ chối và chia sẻ với người lớn đáng tin cậy.
+
+Câu 12. Khi nói "AI có thể bị ảo giác", người ta muốn nói điều gì?
+A. AI tạo ra hình ảnh có màu sắc quá rực rỡ, gây mỏi mắt.
+*B. AI đưa ra thông tin không đúng nhưng trình bày như thật.
+C. AI mệt mỏi sau nhiều giờ hoạt động.
+D. AI từ chối trả lời người dùng.
+Lời giải: "Ảo giác" chỉ hiện tượng AI tạo sinh tạo ra nội dung sai hoặc bịa đặt nhưng nghe rất hợp lí.
+
+Câu 13. Em lỡ chia sẻ một tin sai sự thật. Cách ứng xử nào sau đây là phù hợp nhất?
+A. Xoá các bình luận nói rằng tin đó sai.
+B. Đổ lỗi cho người đăng đầu tiên.
+C. Để nguyên vì chỉ là chia sẻ lại.
+*D. Gỡ bài, đính chính và xin lỗi mọi người.
+Lời giải: Nhận lỗi, đính chính giúp hạn chế tác hại và thể hiện trách nhiệm của người dùng mạng.
+
+Câu 14. Bệnh viện cần người bảo đảm hồ sơ bệnh án điện tử được sao lưu, phân quyền và truy xuất nhanh. Vị trí nào sau đây phù hợp nhất?
+A. Sửa chữa máy tính.
+B. Lễ tân.
+*C. Quản trị cơ sở dữ liệu.
+D. Biên tập video.
+Lời giải: Sao lưu, phân quyền, tối ưu truy xuất dữ liệu là công việc của người quản trị cơ sở dữ liệu.
+
+Câu 15. Thấy bài đăng kêu gọi quyên góp giúp người gặp nạn, việc làm nào sau đây nên thực hiện trước tiên?
+A. Bình luận nghi ngờ, chế giễu người gặp nạn.
+*B. Kiểm tra độ tin cậy của người và tổ chức kêu gọi.
+C. Chia sẻ bài đăng đến tất cả các nhóm.
+D. Sao chép bài và thay bằng số tài khoản của mình.
+Lời giải: Xác minh thông tin trước giúp việc giúp đỡ đến đúng người và tránh bị lợi dụng.
+
+Câu 16. Một ứng dụng nghe nhạc ghi nhận những nội dung người dùng đã chọn, nhờ đó các gợi ý ngày càng hợp sở thích hơn. Điều này thể hiện rõ nhất khả năng nào sau đây của Trí tuệ nhân tạo?
+A. Khả năng nhìn bằng camera.
+B. Khả năng di chuyển.
+C. Khả năng hiểu tiếng nói.
+*D. Khả năng học.
+Lời giải: Hệ thống rút ra sở thích từ dữ liệu sử dụng và điều chỉnh kết quả gợi ý, đó là khả năng học.
+
+Câu 17. Đoạn mã nào sau đây tạo một ảnh, khi nhấn vào thì mở trang tintuc.html?
+A. <a src="tin.jpg">tintuc.html</a>
+B. <img src="tin.jpg"><a href="tintuc.html"></a>
+*C. <a href="tintuc.html"><img src="tin.jpg"></a>
+D. <img src="tin.jpg" href="tintuc.html">
+Lời giải: Muốn ảnh trở thành liên kết thì đặt phần tử img bên trong phần tử a
+
+Câu 18. Tệp trang web được tạo bằng HTML thường có phần mở rộng nào sau đây?
+*A. .html
+B. .xlsx
+C. .docx
+D. .mp3
+Lời giải: Trang web viết bằng HTML được lưu với phần mở rộng .html hoặc .htm.
+
+Câu 19. Thông tin nào sau đây KHÔNG nên nhập vào một chatbot AI công cộng?
+A. Đề nghị gợi ý tên cho câu lạc bộ sách.
+B. Yêu cầu dịch một câu tiếng Anh thông dụng.
+*C. Số căn cước và mật khẩu ngân hàng của gia đình.
+D. Câu hỏi về cách giải một bài toán.
+Lời giải: Thông tin cá nhân, thông tin mật nhập vào công cụ trực tuyến có thể bị lưu lại hoặc bị lộ.
+
+Câu 20. Cho đoạn chương trình Python sau:
+```
+x = 1
+for i in range(3):
+    x = x * 2 + 1
+print(x)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+B. 31
+C. 8
+*D. 15
+Lời giải: x lần lượt nhận các giá trị 1, 3, 7, 15.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+d = 0
+for i in range(4):
+    for j in range(2):
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 10
+*B. 8
+C. 3
+D. 6
+Lời giải: Vòng lặp ngoài thực hiện 4 lần, mỗi lần vòng lặp trong thực hiện 2 lần: 4 × 2 = 8.
+
+Câu 22. Đoạn mã sau hiển thị dòng "Ghi nhớ" với màu nào?
+```
+<style> div {color: red;} </style>
+<div>
+  <p>Ghi nhớ</p>
+</div>
+```
+A. Đen.
+B. Trắng.
+*C. Đỏ.
+D. Xanh dương.
+Lời giải: Thuộc tính color được kế thừa: p không có khai báo riêng nên nhận màu của phần tử div chứa nó.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+x = 8
+if x > 10:
+    y = x - 10
+elif x > 4:
+    y = x * 2
+else:
+    y = x + 1
+print(y)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 16
+B. 9
+C. 8
+D. 17
+Lời giải: x = 8 nên thực hiện nhánh y = x * 2, kết quả là 16.
+
+Câu 24. Đoạn mã sau có bao nhiêu dòng chữ hiển thị màu đỏ?
+```
+<style> .do {color: red;} </style>
+<p class="do">Dòng một</p>
+<p>Dòng hai</p>
+<h3 class="do">Dòng ba</h3>
+<p id="do">Dòng bốn</p>
+```
+A. 1
+B. 4
+C. 3
+*D. 2
+Lời giải: Bộ chọn .do áp dụng cho phần tử có class="do": dòng một và dòng ba. Dòng bốn dùng id nên không được áp dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  body {background-color: lightyellow;}
+  h1 {color: green; text-align: center;}
+  #tacgia {font-style: italic; color: gray;}
+</style>
+<h1>Quê hương em</h1>
+<img src="bien.jpg" width="600" height="300" alt="Cảnh biển">
+<p id="tacgia">Ảnh: Lê Văn A</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Khi ảnh hiển thị bình thường, dòng chữ "Cảnh biển" luôn hiện ngay dưới ảnh. (S)
+b) Tiêu đề "Quê hương em" có màu xanh lá cây và nằm giữa trang. (Đ)
+c) Trang web có màu nền vàng nhạt. (Đ)
+d) Bộ chọn #tacgia áp dụng cho phần tử có id="tacgia". (Đ)
+Lời giải:
+**a) Sai.** alt chỉ hiển thị khi ảnh không tải được.
+**b) Đúng.** color: green và text-align: center.
+**c) Đúng.** background-color của body là lightyellow.
+**d) Đúng.** Dấu # là kí hiệu của bộ chọn id.
+
+Câu 2. Một công ty có trụ sở ở Rạch Giá và một chi nhánh ở Phú Quốc. Mỗi nơi có một mạng LAN riêng, hai mạng kết nối với nhau qua Internet. Có một số nhận định như sau:
+a) Nhân viên hai nơi có thể cùng làm việc trên một tệp lưu trữ đám mây. (Đ)
+b) Dữ liệu gửi từ trụ sở đến chi nhánh không cần dùng giao thức TCP/IP. (S)
+c) Hai nơi cách nhau hàng trăm kilômét vẫn thuộc cùng một mạng LAN thông thường chỉ dùng Switch. (S)
+d) Nên mã hoá dữ liệu quan trọng khi gửi giữa hai nơi. (Đ)
+Lời giải:
+**a) Đúng.** Dịch vụ đám mây truy cập được từ mọi nơi có Internet.
+**b) Sai.** Internet hoạt động dựa trên bộ giao thức TCP/IP.
+**c) Sai.** LAN có phạm vi nhỏ, không thể nối hai nơi xa nhau chỉ bằng Switch.
+**d) Đúng.** Dữ liệu qua Internet có thể bị nghe lén.
+
+Câu 3. Hợp tác xã nông sản quản lí việc bán hàng bằng ba bảng:
+- KHACH_HANG(maKH, tenKH, diaChi)
+- HANG(maHang, tenHang, donGia)
+- DON_HANG(maDon, maKH, maHang, soLuong, ngayBan)
+Mỗi khách hàng, mặt hàng, đơn hàng có một mã riêng; mỗi đơn hàng chỉ gồm một mặt hàng. Có một số nhận định như sau:
+a) Có thể đặt maDon ở chế độ tự động tăng để tránh nhập trùng. (Đ)
+b) Tiền của một đơn hàng tính được bằng soLuong nhân với donGia sau khi liên kết hai bảng DON_HANG và HANG. (Đ)
+c) Khi khách hàng đổi địa chỉ, cần sửa ở tất cả đơn hàng của khách đó. (S)
+d) Tìm các đơn hàng trong tháng 11 là thao tác khai thác dữ liệu. (Đ)
+Lời giải:
+**a) Đúng.** Kiểu tự động tăng tạo giá trị không trùng nhau.
+**b) Đúng.** donGia ở bảng HANG, soLuong ở bảng DON_HANG.
+**c) Sai.** Địa chỉ chỉ lưu ở bảng KHACH_HANG.
+**d) Đúng.** Tìm kiếm là khai thác dữ liệu.
+
+Câu 4. Giáo viên tạo website học tập môn Tin học gồm bài giảng, tài liệu tải về và phiếu bài tập trực tuyến. Có một số nhận định như sau:
+a) Mỗi website chỉ được có đúng một trang. (S)
+b) Chia nội dung thành các trang theo chủ đề giúp học sinh dễ tìm. (Đ)
+c) Không thể tạo liên kết từ trang này đến một website khác. (S)
+d) Có thể chèn tài liệu từ Google Drive vào Google Sites. (Đ)
+Lời giải:
+**a) Sai.** Website có thể gồm nhiều trang, có trang chính và trang con.
+**b) Đúng.** Cấu trúc rõ ràng giúp điều hướng thuận tiện.
+**c) Sai.** Có thể chèn siêu liên kết đến mọi địa chỉ web.
+**d) Đúng.** Google Sites hỗ trợ chèn tệp từ Drive.
+

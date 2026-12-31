@@ -1,0 +1,243 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 01 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công việc nào sau đây KHÓ bị AI thay thế nhất?
+A. Nhập số liệu từ phiếu giấy vào bảng tính.
+*B. Tư vấn tâm lí cho học sinh gặp khó khăn.
+C. Kiểm đếm sản phẩm trên dây chuyền.
+D. Phân loại thư điện tử theo chủ đề.
+Lời giải: Công việc cần sự thấu hiểu và cảm xúc của con người khó bị thay thế hơn những công việc lặp lại theo quy trình.
+
+Câu 2. Trong phần tử form, thuộc tính action có ý nghĩa gì?
+A. Dòng chữ hiển thị trên nút gửi dữ liệu của biểu mẫu.
+B. Thời gian hiển thị của biểu mẫu.
+*C. Địa chỉ nơi tiếp nhận và xử lí dữ liệu của biểu mẫu.
+D. Tên người điền biểu mẫu.
+Lời giải: Khi người dùng gửi biểu mẫu, dữ liệu được chuyển đến địa chỉ ghi trong action.
+
+Câu 3. Nguy cơ nào sau đây liên quan trực tiếp đến việc các hệ thống AI thu thập nhiều dữ liệu của người dùng?
+A. Tệp HTML không mở được bằng trình duyệt.
+B. Tốc độ quay của quạt tản nhiệt bị giảm.
+*C. Quyền riêng tư của người dùng bị xâm phạm.
+D. Bàn phím bị thay đổi cách bố trí phím.
+Lời giải: Dữ liệu cá nhân được thu thập nhiều có thể bị lộ hoặc bị sử dụng sai mục đích.
+
+Câu 4. Phần tử HTML nào sau đây tạo tiêu đề có kích thước lớn nhất theo mặc định?
+*A. <h1>
+B. <h6>
+C. <p>
+D. <title>
+Lời giải: Các tiêu đề từ h1 đến h6 có kích thước mặc định giảm dần, h1 lớn nhất.
+
+Câu 5. Khai báo CSS nào sau đây bỏ đường gạch chân của các liên kết?
+A. a {border: none;}
+*B. a {text-decoration: none;}
+C. a {font-style: none;}
+D. a {underline: none;}
+Lời giải: text-decoration quy định đường gạch của văn bản; giá trị none bỏ đường gạch chân.
+
+Câu 6. Đoạn mã nào sau đây dùng để viết công thức H₂O với số 2 ở vị trí chỉ số dưới?
+A. H<sup>2</sup>O
+B. H<small>2</small>O
+C. H<b>2</b>O
+*D. H<sub>2</sub>O
+Lời giải: sub tạo chỉ số dưới, sup tạo chỉ số trên.
+
+Câu 7. Tính nhân văn trong ứng xử trên không gian mạng thể hiện rõ nhất ở điều nào sau đây?
+*A. Tôn trọng, cảm thông và sẵn sàng giúp đỡ người khác.
+B. Có thật nhiều người theo dõi.
+C. Chỉ kết bạn với người nổi tiếng.
+D. Luôn giành phần thắng trong mọi cuộc tranh luận.
+Lời giải: Nhân văn là hướng đến con người: tôn trọng, cảm thông, chia sẻ và giúp đỡ.
+
+Câu 8. Biện pháp nào sau đây giúp mạng Wi-Fi gia đình an toàn hơn?
+*A. Đặt mật khẩu mạnh và thay mật khẩu mặc định của thiết bị.
+B. Dùng mật khẩu gồm sáu chữ số giống nhau.
+C. Đặt bộ phát ở nơi cao, thoáng để sóng phủ khắp ngôi nhà.
+D. Giữ nguyên mật khẩu mặc định để dễ khôi phục khi quên.
+Lời giải: Mật khẩu mạnh và thay đổi thông tin quản trị mặc định giúp hạn chế truy cập trái phép.
+
+Câu 9. Trong giao thông, đèn tín hiệu thông minh ứng dụng AI khác đèn tín hiệu thông thường ở điểm nào?
+A. Dùng bóng đèn LED để tiết kiệm điện và sáng rõ hơn.
+B. Có ba màu xanh, vàng, đỏ.
+*C. Điều chỉnh thời gian đèn theo lưu lượng xe thực tế.
+D. Đổi màu theo khoảng thời gian cố định.
+Lời giải: Hệ thống AI phân tích dữ liệu từ camera, cảm biến để thay đổi thời gian đèn cho phù hợp.
+
+Câu 10. Hành vi nào sau đây vi phạm pháp luật về sử dụng mạng?
+A. Đăng ảnh phong cảnh do mình chụp.
+*B. Đăng tin sai sự thật xúc phạm danh dự người khác.
+C. Gửi lời chúc mừng sinh nhật bạn trên mạng xã hội.
+D. Chia sẻ bài viết của trang tin chính thống.
+Lời giải: Tung tin sai sự thật, xúc phạm danh dự, nhân phẩm người khác là hành vi vi phạm pháp luật.
+
+Câu 11. Chương trình AlphaGo đánh bại kì thủ cờ vây hàng đầu. Phát biểu nào sau đây đúng về AlphaGo?
+A. Có cảm xúc vui buồn khi thắng, thua.
+*B. Là một hệ thống AI hẹp, giỏi ở nhiệm vụ chơi cờ vây.
+C. Là AI tổng quát, làm được mọi việc như con người.
+D. Không cần dữ liệu và quá trình học.
+Lời giải: AlphaGo được thiết kế cho một nhiệm vụ cụ thể nên thuộc loại AI hẹp.
+
+Câu 12. Giao thức nào sau đây được dùng để gửi thư điện tử?
+*A. SMTP.
+B. HTTP.
+C. DHCP.
+D. FTP.
+Lời giải: SMTP là giao thức gửi thư điện tử. POP3 và IMAP dùng để nhận thư.
+
+Câu 13. Đoạn mã nào sau đây tạo nút gửi biểu mẫu có nhãn là "Đăng kí"?
+A. <input type="submit" name="Đăng kí">
+B. <submit>Đăng kí</submit>
+C. <input type="reset" value="Đăng kí">
+*D. <input type="submit" value="Đăng kí">
+Lời giải: Kiểu submit tạo nút gửi dữ liệu, nhãn hiển thị trên nút lấy từ thuộc tính value.
+
+Câu 14. Ứng dụng nào sau đây là AI tạo sinh?
+A. Máy tính bỏ túi trên điện thoại.
+*B. ChatGPT.
+C. Phần mềm nén tệp.
+D. Trình quản lí tệp.
+Lời giải: ChatGPT tạo ra văn bản và nội dung mới theo yêu cầu của người dùng.
+
+Câu 15. Phần mềm dịch tự động dịch một câu tiếng Anh sang tiếng Việt ngày càng tự nhiên hơn. Nguyên nhân chính là gì?
+A. Người dùng gõ phím nhanh hơn trước.
+B. Nhà sản xuất đã nhập sẵn bản dịch của mọi câu nói có thể xuất hiện.
+C. Từ điển giấy được bán rộng rãi hơn.
+*D. Phần mềm được huấn luyện với lượng dữ liệu ngôn ngữ ngày càng lớn.
+Lời giải: Các hệ thống dịch máy hiện nay học từ dữ liệu, nên dữ liệu lớn và đa dạng giúp chất lượng dịch tốt hơn.
+
+Câu 16. Màu #FF0000 trong CSS là màu nào sau đây?
+A. Xanh lá cây.
+B. Đen.
+*C. Đỏ.
+D. Trắng.
+Lời giải: Mã màu gồm ba cặp chữ số hệ 16 cho đỏ, lục, lam. #FF0000 có thành phần đỏ lớn nhất, lục và lam bằng 0.
+
+Câu 17. Trong bộ giao thức TCP/IP, giao thức IP có vai trò nào sau đây?
+A. Soạn thảo nội dung thư điện tử.
+*B. Quy định cách đánh địa chỉ và định tuyến gói tin.
+C. Kiểm tra và gửi lại các gói tin bị mất.
+D. Chuyển tín hiệu số thành tín hiệu tương tự.
+Lời giải: IP phụ trách địa chỉ và định tuyến; TCP bảo đảm dữ liệu đến đầy đủ, đúng thứ tự.
+
+Câu 18. Khi tranh luận trên mạng xã hội và nhận thấy người khác có ý kiến khác mình, em nên làm gì?
+A. Đăng thông tin cá nhân của người đó.
+B. Lập nhiều tài khoản để phản đối.
+C. Dùng lời lẽ nặng nề để người kia im lặng.
+*D. Trao đổi bằng lí lẽ, giữ thái độ tôn trọng.
+Lời giải: Tôn trọng sự khác biệt và tranh luận bằng lí lẽ là cách ứng xử nhân văn.
+
+Câu 19. Để người xem đọc được trang đúng tiếng Việt có dấu, trong phần head nên có khai báo nào sau đây?
+A. <p charset="UTF-8">
+B. <title charset="VN">
+*C. <meta charset="UTF-8">
+D. <link charset="VIET">
+Lời giải: Khai báo bộ mã UTF-8 giúp trình duyệt hiển thị đúng kí tự tiếng Việt.
+
+Câu 20. Ưu điểm nào sau đây thuộc về mạng không dây so với mạng có dây?
+*A. Người dùng có thể di chuyển trong vùng phủ sóng mà vẫn kết nối.
+B. Tốc độ không thay đổi dù thiết bị ở xa hay ở gần điểm phát sóng.
+C. Luôn an toàn hơn mạng có dây.
+D. Không cần mật khẩu trong mọi trường hợp.
+Lời giải: Mạng không dây linh hoạt về vị trí, nhưng dễ bị nhiễu và cần được bảo mật tốt.
+
+Câu 21. Phần mềm độc hại thường lây vào máy tính qua hành động nào sau đây?
+A. Tăng âm lượng loa.
+B. Lau chùi bàn phím.
+*C. Mở tệp đính kèm trong thư điện tử của người lạ.
+D. Sắp xếp lại các biểu tượng trên màn hình.
+Lời giải: Tệp đính kèm, liên kết lạ là con đường lây nhiễm phần mềm độc hại phổ biến.
+
+Câu 22. Khi gửi một bức ảnh qua Internet, dữ liệu được truyền đi như thế nào?
+*A. Chia thành nhiều gói tin rồi ghép lại ở máy nhận.
+B. Lưu vào đĩa quang của nhà cung cấp dịch vụ.
+C. Chuyển thành giấy rồi quét lại.
+D. Gửi nguyên cả tệp trong một lần duy nhất trên một đường cố định.
+Lời giải: Dữ liệu được chia thành các gói tin, các gói có thể đi theo những đường khác nhau và được ghép lại ở nơi nhận.
+
+Câu 23. Khai báo nào sau đây đặt khoảng cách giữa các dòng của đoạn văn gấp 1,5 lần cỡ chữ?
+A. margin: 1.5;
+B. font-size: 1.5;
+C. letter-spacing: 1.5;
+*D. line-height: 1.5;
+Lời giải: line-height quy định chiều cao dòng; giá trị không có đơn vị là bội số của cỡ chữ.
+
+Câu 24. Tệp dinhdang.css chứa các khai báo CSS. Phần tử nào sau đây đặt trong head để áp dụng tệp này cho trang web?
+A. <img src="dinhdang.css">
+B. <script type="css" href="dinhdang.css"></script>
+C. <style src="dinhdang.css"></style>
+*D. <link rel="stylesheet" href="dinhdang.css">
+Lời giải: Phần tử link với rel="stylesheet" liên kết trang HTML với tệp CSS ngoài.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một trang giới thiệu món ăn địa phương có đoạn mã sau:
+```
+<h1>Bún quậy</h1>
+<img src="anh/bunquay.jpg" alt="Tô bún quậy" width="400">
+<h2>Nguyên liệu</h2>
+<ul>
+  <li>Bún tươi</li>
+  <li>Chả cá</li>
+  <li>Tôm</li>
+</ul>
+<a href="cachlam.html" target="_blank">Xem cách làm</a>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Theo mặc định, chữ "Bún quậy" lớn hơn chữ "Nguyên liệu". (Đ)
+b) Ảnh hiển thị với chiều cao 400 pixel. (S)
+c) Nếu không tải được ảnh, dòng chữ "Tô bún quậy" được hiển thị thay thế. (Đ)
+d) Tệp ảnh bunquay.jpg nằm trong thư mục anh, cùng cấp với tệp HTML. (Đ)
+Lời giải:
+**a) Đúng.** Tiêu đề h1 lớn hơn h2.
+**b) Sai.** width="400" quy định chiều rộng, chiều cao thay đổi theo tỉ lệ.
+**c) Đúng.** Đây là tác dụng của thuộc tính alt.
+**d) Đúng.** Đường dẫn anh/bunquay.jpg tính từ thư mục chứa tệp HTML.
+
+Câu 2. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  p {color: blue; font-size: 16px;}
+  .nhan {color: red;}
+  #cuoi {font-weight: bold;}
+</style>
+<h2>Thông báo</h2>
+<p>Học sinh nghỉ thứ sáu.</p>
+<p class="nhan">Đi học lại vào thứ hai.</p>
+<p id="cuoi">Trân trọng thông báo.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Nếu đổi .nhan thành #nhan mà giữ nguyên phần HTML thì dòng thứ hai vẫn có màu đỏ. (S)
+b) Đoạn mã sử dụng cả bộ chọn phần tử, bộ chọn lớp và bộ chọn id. (Đ)
+c) Dòng "Trân trọng thông báo." được in đậm và có màu xanh dương. (Đ)
+d) Dòng "Thông báo" có màu xanh dương. (S)
+Lời giải:
+**a) Sai.** Phần tử dùng class="nhan" nên bộ chọn #nhan không áp dụng, dòng này sẽ có màu xanh dương.
+**b) Đúng.** p là bộ chọn phần tử, .nhan là bộ chọn lớp, #cuoi là bộ chọn id.
+**c) Đúng.** Phần tử là p nên có màu xanh dương, đồng thời có id="cuoi" nên in đậm.
+**d) Sai.** "Thông báo" nằm trong h2, không áp dụng khai báo của p.
+
+Câu 3. Cán bộ thư viện gửi thông báo qua thư điện tử và đăng tin lên website https://thuvientinh.vn. Có một số nhận định như sau:
+a) Người đọc cần kết nối Internet để truy cập website của thư viện. (Đ)
+b) Địa chỉ website và địa chỉ thư điện tử là cùng một loại địa chỉ. (S)
+c) Website bắt buộc phải nằm trên máy tính của người đọc mới xem được. (S)
+d) Phần https trong địa chỉ là tên của thư viện. (S)
+Lời giải:
+**a) Đúng.** Website được cung cấp qua Internet.
+**b) Sai.** Địa chỉ website là URL, địa chỉ thư có dạng tên@tên miền.
+**c) Sai.** Website nằm trên máy chủ web, người đọc truy cập qua mạng.
+**d) Sai.** https là giao thức truyền tải trang web.
+
+Câu 4. Học sinh dùng một chatbot AI để hỗ trợ viết bài thuyết trình về biến đổi khí hậu. Có một số ý kiến như sau:
+a) Chatbot hiểu và có cảm xúc giống như con người. (S)
+b) Số liệu do chatbot đưa ra luôn chính xác nên có thể dùng ngay. (S)
+c) Chatbot này là một ứng dụng của AI tạo sinh. (Đ)
+d) Yêu cầu càng cụ thể thì câu trả lời thường càng sát nhu cầu. (Đ)
+Lời giải:
+**a) Sai.** Chatbot chỉ tạo văn bản dựa trên quy luật học được từ dữ liệu.
+**b) Sai.** AI có thể đưa ra số liệu sai, cần kiểm tra lại.
+**c) Đúng.** Chatbot tạo ra nội dung văn bản mới.
+**d) Đúng.** Mô tả rõ bối cảnh, mục đích giúp kết quả tốt hơn.
+

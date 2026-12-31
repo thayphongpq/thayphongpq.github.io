@@ -1,0 +1,240 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 03 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Nhận định nào sau đây đúng về tác động của AI đối với việc làm?
+A. AI không ảnh hưởng gì đến thị trường lao động.
+B. Tất cả người lao động sẽ mất việc làm trong mọi ngành nghề.
+C. Các công việc cần thấu hiểu cảm xúc sẽ bị thay thế trước những công việc lặp lại.
+*D. Nhiều công việc lặp lại được tự động hoá, đồng thời xuất hiện những nghề mới.
+Lời giải: AI làm thay đổi cơ cấu việc làm: một số công việc lặp lại được tự động hoá và có thêm những nghề mới.
+
+Câu 2. Phát biểu nào sau đây đúng khi nói về Trí tuệ nhân tạo hẹp (AI hẹp)?
+A. Hiện nay mới chỉ có trong phim ảnh, chưa có trong thực tế.
+*B. Được thiết kế để thực hiện một hoặc một số nhiệm vụ cụ thể.
+C. Có thể tự giải quyết mọi loại công việc như con người.
+D. Không cần dữ liệu hay chương trình để hoạt động.
+Lời giải: AI hẹp chỉ thực hiện tốt những nhiệm vụ cụ thể như dịch máy, nhận dạng khuôn mặt. Các ứng dụng AI hiện nay đều thuộc loại này.
+
+Câu 3. Trong địa chỉ https://thpt.edu.vn/tintuc/bai1.html, phần nào là tên miền?
+A. /tintuc/bai1.html
+*B. thpt.edu.vn
+C. tintuc
+D. https
+Lời giải: https là giao thức, thpt.edu.vn là tên miền, phần còn lại là đường dẫn đến tài nguyên trên máy chủ.
+
+Câu 4. Tệp trang web được tạo bằng HTML thường có phần mở rộng nào sau đây?
+*A. .html
+B. .mp3
+C. .docx
+D. .jpg
+Lời giải: Trang web viết bằng HTML được lưu với phần mở rộng .html hoặc .htm.
+
+Câu 5. Dấu hiệu nào sau đây cho thấy một trang web có thể là trang lừa đảo?
+A. Trang có nhiều hình ảnh.
+B. Trang sử dụng giao thức https và có thông tin liên hệ đầy đủ.
+*C. Địa chỉ gần giống trang chính thức nhưng sai vài kí tự.
+D. Trang có mục liên hệ rõ ràng.
+Lời giải: Trang giả mạo thường dùng địa chỉ gần giống trang thật để đánh lừa người dùng.
+
+Câu 6. Tính năng nào sau đây của phần mềm bản đồ thể hiện việc ứng dụng AI?
+A. Đổi đơn vị đo khoảng cách từ kilômét sang dặm trên bản đồ.
+*B. Dự đoán thời gian di chuyển dựa trên dữ liệu giao thông.
+C. Lưu các địa điểm yêu thích vào danh sách của người dùng.
+D. Lưu ảnh chụp màn hình bản đồ.
+Lời giải: Việc dự đoán dựa trên phân tích lượng lớn dữ liệu giao thông là ứng dụng của AI, học máy.
+
+Câu 7. Ưu điểm nào sau đây là của giao tiếp trong không gian mạng?
+*A. Trao đổi được với người ở xa mà không cần gặp trực tiếp.
+B. Người tham gia luôn thể hiện đúng danh tính thật của mình.
+C. Nội dung đã gửi không thể bị người khác sao chép hay lưu lại.
+D. Không có nguy cơ lộ thông tin cá nhân.
+Lời giải: Giao tiếp qua mạng không bị giới hạn bởi khoảng cách địa lí.
+
+Câu 8. Để gộp hai cột kề nhau của một hàng trong bảng thành một ô, cần dùng thuộc tính nào sau đây của phần tử td?
+A. rowspan="2"
+B. merge="2"
+C. cols="2"
+*D. colspan="2"
+Lời giải: colspan gộp các ô theo chiều ngang (nhiều cột), rowspan gộp theo chiều dọc (nhiều hàng).
+
+Câu 9. Thuộc tính CSS nào sau đây dùng để chọn phông chữ?
+*A. font-family
+B. font-weight
+C. font-size
+D. font-style
+Lời giải: font-family khai báo tên phông chữ, ví dụ font-family: Arial, sans-serif;.
+
+Câu 10. Việc nào sau đây thể hiện cách sử dụng AI tạo sinh có trách nhiệm trong học tập?
+A. Nhờ AI viết toàn bộ bài luận rồi thay một số từ để giáo viên không phát hiện.
+*B. Dùng AI để gợi ý ý tưởng, tự viết bài và ghi rõ phần có AI hỗ trợ.
+C. Nhờ AI tạo số liệu thí nghiệm giả cho báo cáo.
+D. Nộp nguyên bài do AI viết và nhận là bài của mình.
+Lời giải: Sử dụng AI cần trung thực, tuân thủ quy định và hiểu rõ nội dung mình nộp.
+
+Câu 11. Đoạn mã nào sau đây tạo liên kết đến trang https://moet.gov.vn?
+A. <a title="https://moet.gov.vn">Xem trang</a>
+B. <a>https://moet.gov.vn</a>
+*C. <a href="https://moet.gov.vn">Xem trang</a>
+D. <link>https://moet.gov.vn</link>
+Lời giải: Phần tử a tạo siêu liên kết, thuộc tính href cho biết địa chỉ của trang đích.
+
+Câu 12. Bạn em buồn vì bài thi điểm thấp và viết một dòng trạng thái. Bình luận nào sau đây thể hiện sự cảm thông?
+A. "Chuyện nhỏ vậy cũng đăng."
+B. "Bạn đăng lên đây làm gì, mọi người cười cho đấy."
+C. "Điểm vậy mà cũng khoe."
+*D. "Cố lên bạn nhé, cần ôn phần nào thì mình học cùng."
+Lời giải: Lời động viên và sẵn sàng giúp đỡ thể hiện sự cảm thông.
+
+Câu 13. So với mạng có dây, mạng Wi-Fi có nhược điểm nào sau đây?
+*A. Dễ bị nhiễu và phụ thuộc vào khoảng cách đến điểm phát.
+B. Không thể đặt mật khẩu.
+C. Các thiết bị phải đặt cố định, không được di chuyển.
+D. Luôn phải đi dây đến từng thiết bị.
+Lời giải: Sóng Wi-Fi suy yếu theo khoảng cách, bị ảnh hưởng bởi vật cản và nguồn nhiễu.
+
+Câu 14. Khai báo CSS nào sau đây đặt màu NỀN của trang web là màu vàng?
+*A. body {background-color: yellow;}
+B. body {border: yellow;}
+C. body {font: yellow;}
+D. head {background-color: yellow;}
+Lời giải: background-color đặt màu nền; bộ chọn body áp dụng cho toàn bộ phần hiển thị của trang.
+
+Câu 15. Phần tử nào sau đây tạo danh sách thả xuống để chọn tỉnh, thành phố trong biểu mẫu?
+A. <table> chứa các phần tử <td>
+*B. <select> chứa các phần tử <option>
+C. <ul> chứa các phần tử <li>
+D. <ol> chứa các phần tử <li>
+Lời giải: select tạo danh sách chọn, mỗi option là một lựa chọn.
+
+Câu 16. Khai báo p.ghichu {font-style: italic;} áp dụng cho phần tử nào sau đây?
+A. <p id="ghichu">Lưu ý</p>
+B. <p>ghichu</p>
+*C. <p class="ghichu">Lưu ý</p>
+D. <h2 class="ghichu">Lưu ý</h2>
+Lời giải: Bộ chọn p.ghichu chỉ chọn những phần tử p có class là ghichu.
+
+Câu 17. Để hệ thống AI nhận dạng được các loài hoa từ ảnh chụp, việc chuẩn bị nào sau đây là quan trọng nhất?
+A. Dùng máy in màu để in toàn bộ ảnh.
+B. Tăng độ sáng của màn hình máy tính.
+*C. Thu thập nhiều ảnh có chất lượng, ghi đúng tên loài.
+D. Đổi tên tất cả các tệp ảnh thành chữ in hoa.
+Lời giải: Chất lượng của hệ thống học từ dữ liệu phụ thuộc vào lượng dữ liệu đủ lớn, đa dạng và được gắn nhãn đúng.
+
+Câu 18. Lĩnh vực nào sau đây của Trí tuệ nhân tạo giúp máy tính nhận biết và hiểu nội dung của hình ảnh, video?
+*A. Thị giác máy tính.
+B. Nhận dạng tiếng nói.
+C. Đồ hoạ máy tính.
+D. Xử lí ngôn ngữ tự nhiên.
+Lời giải: Thị giác máy tính nghiên cứu việc thu nhận, xử lí và hiểu thông tin từ hình ảnh.
+
+Câu 19. Trước khi đăng ảnh chụp chung với bạn bè lên mạng xã hội, em nên làm gì?
+A. Chọn ảnh bạn bè trông xấu nhất cho vui.
+B. Gắn thẻ địa chỉ nhà của từng người.
+C. Ghi số điện thoại của các bạn dưới ảnh.
+*D. Hỏi ý kiến những người có trong ảnh.
+Lời giải: Mỗi người có quyền đối với hình ảnh của mình, cần được sự đồng ý trước khi đăng.
+
+Câu 20. Khi kết nối điện thoại vào mạng Wi-Fi công cộng ở sân bay, việc nào sau đây nên tránh?
+A. Tìm kiếm thông tin về các địa điểm du lịch.
+B. Xem dự báo thời tiết.
+*C. Đăng nhập và chuyển tiền qua ngân hàng điện tử.
+D. Xem kết quả các trận đấu thể thao trong ngày.
+Lời giải: Wi-Fi công cộng có thể bị nghe lén, không nên thực hiện giao dịch quan trọng.
+
+Câu 21. Dịch vụ nào sau đây là dịch vụ lưu trữ đám mây?
+A. Microsoft Paint.
+B. Calculator.
+*C. Google Drive.
+D. VLC Media Player.
+Lời giải: Google Drive cho phép lưu trữ và chia sẻ tệp trên Internet.
+
+Câu 22. Biểu mẫu cần cho phép người dùng chọn NHIỀU sở thích cùng lúc. Nên dùng phần tử nào sau đây?
+A. <input type="password">
+B. <input type="submit">
+C. <input type="text">
+*D. <input type="checkbox">
+Lời giải: Hộp kiểm (checkbox) cho phép chọn nhiều mục; nút chọn (radio) cùng name chỉ cho chọn một.
+
+Câu 23. Ưu điểm lớn nhất của việc dùng một tệp CSS ngoài cho cả website là gì?
+A. Dữ liệu người dùng nhập vào biểu mẫu được lưu tự động.
+B. Trang web không cần mã HTML nữa.
+C. Ảnh trong trang tự động sắc nét hơn.
+*D. Sửa một tệp là thay đổi được định dạng của nhiều trang.
+Lời giải: Các trang cùng liên kết đến một tệp CSS nên định dạng thống nhất và dễ chỉnh sửa.
+
+Câu 24. Loa thông minh, đèn và khoá cửa trong nhà được điều khiển bằng điện thoại qua Internet. Đây là ứng dụng nào sau đây?
+A. Trò chơi trực tuyến.
+*B. Internet vạn vật (IoT).
+C. Phần mềm soạn thảo văn bản.
+D. Mạng xã hội.
+Lời giải: Các thiết bị trong nhà được kết nối mạng để trao đổi dữ liệu và điều khiển từ xa.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Để liên kết trong trang nổi bật hơn, bạn Khoa viết đoạn mã sau:
+```
+<style>
+  a {color: green; text-decoration: none;}
+  a:hover {color: red; text-decoration: underline;}
+</style>
+<p>Tham khảo tại <a href="https://moet.gov.vn">trang của Bộ</a>.</p>
+<p>Liên hệ <a href="lienhe.html">nhà trường</a>.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Khi trỏ chuột vào "nhà trường", dòng chữ này có màu đỏ và gạch chân. (Đ)
+b) Chữ "Tham khảo tại" cũng có màu xanh lá cây. (S)
+c) a:hover là một bộ chọn id. (S)
+d) Khi trỏ chuột vào "trang của Bộ", cả hai liên kết cùng đổi sang màu đỏ. (S)
+Lời giải:
+**a) Đúng.** Lớp giả hover áp dụng khi con trỏ chuột nằm trên liên kết.
+**b) Sai.** Phần chữ này nằm ngoài phần tử a
+**c) Sai.** a:hover dùng lớp giả; bộ chọn id bắt đầu bằng dấu #.
+**d) Sai.** hover chỉ áp dụng cho liên kết đang được trỏ chuột.
+
+Câu 2. Câu lạc bộ Tin học của một trường THPT tạo trang đăng kí tham gia bằng đoạn mã HTML sau:
+```
+<form action="dangki.php">
+  <h3>Đăng kí câu lạc bộ</h3>
+  Họ tên: <input type="text" name="ten"><br>
+  Khối:
+  <input type="radio" name="khoi" value="10"> 10
+  <input type="radio" name="khoi" value="11"> 11
+  <input type="radio" name="khoi" value="12"> 12<br>
+  <input type="submit" value="Gửi đăng kí">
+</form>
+```
+Có một số ý kiến về đoạn mã trên như sau:
+a) Dữ liệu của biểu mẫu được gửi đến dangki.php khi người dùng nhấn nút gửi. (Đ)
+b) Dòng chữ "Đăng kí câu lạc bộ" là tiêu đề hiển thị trên tab của trình duyệt. (S)
+c) Biểu mẫu có ba ô nhập văn bản. (S)
+d) Ô nhập họ tên chỉ cho phép nhập văn bản trên một dòng. (Đ)
+Lời giải:
+**a) Đúng.** Thuộc tính action chỉ ra nơi tiếp nhận dữ liệu.
+**b) Sai.** h3 tạo tiêu đề trong nội dung trang; tiêu đề trên tab do phần tử title quy định.
+**c) Sai.** Chỉ có một ô nhập văn bản, ba phần tử radio là nút chọn.
+**d) Đúng.** input kiểu text tạo ô nhập một dòng.
+
+Câu 3. Một công ty có trụ sở ở Rạch Giá và một chi nhánh ở Phú Quốc. Mỗi nơi có một mạng LAN riêng, hai mạng kết nối với nhau qua Internet. Có một số nhận định như sau:
+a) Nhân viên hai nơi có thể cùng làm việc trên một tệp lưu trữ đám mây. (Đ)
+b) Mỗi nơi cần có Router để kết nối mạng LAN với Internet. (Đ)
+c) Khi Internet ở chi nhánh bị mất, các máy tính trong trụ sở không in được bằng máy in nội bộ của trụ sở. (S)
+d) Nên mã hoá dữ liệu quan trọng khi gửi giữa hai nơi. (Đ)
+Lời giải:
+**a) Đúng.** Dịch vụ đám mây truy cập được từ mọi nơi có Internet.
+**b) Đúng.** Router kết nối các mạng khác nhau.
+**c) Sai.** Mạng LAN của trụ sở hoạt động độc lập với chi nhánh.
+**d) Đúng.** Dữ liệu qua Internet có thể bị nghe lén.
+
+Câu 4. Một ứng dụng điện thoại cho phép nói tiếng Việt và phát ra câu đã dịch sang tiếng Anh. Có một số nhận định như sau:
+a) Ứng dụng luôn dịch đúng cả tiếng lóng và từ địa phương. (S)
+b) Môi trường ồn ào không ảnh hưởng đến kết quả nhận dạng. (S)
+c) Ứng dụng cần nhận dạng tiếng nói để chuyển lời nói thành văn bản. (Đ)
+d) Ứng dụng này là ví dụ về AI tổng quát. (S)
+Lời giải:
+**a) Sai.** Dịch máy có thể sai với những cách nói ít gặp.
+**b) Sai.** Tiếng ồn làm giảm độ chính xác khi nhận dạng tiếng nói.
+**c) Đúng.** Đây là bước xử lí đầu tiên.
+**d) Sai.** Ứng dụng chỉ thực hiện nhiệm vụ dịch nên là AI hẹp.
+

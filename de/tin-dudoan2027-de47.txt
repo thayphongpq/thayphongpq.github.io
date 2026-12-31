@@ -1,0 +1,270 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 47 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Phần tử nào sau đây dùng để chèn tệp âm thanh vào trang web?
+A. <music>
+B. <sound>
+C. <mp3>
+*D. <audio>
+Lời giải: HTML dùng phần tử audio để nhúng âm thanh.
+
+Câu 2. Để nhận được kết quả tốt hơn từ công cụ AI tạo sinh, người dùng nên làm gì?
+*A. Mô tả yêu cầu rõ ràng, nêu bối cảnh và dạng kết quả mong muốn.
+B. Viết toàn bộ yêu cầu bằng chữ in hoa.
+C. Gửi kèm mật khẩu cá nhân.
+D. Viết yêu cầu chung chung để công cụ được tự do lựa chọn cách trả lời.
+Lời giải: Yêu cầu càng rõ mục đích, bối cảnh và dạng kết quả thì công cụ càng trả lời sát nhu cầu.
+
+Câu 3. Một học sinh nhờ AI viết đoạn chương trình rồi dùng ngay. Việc nào sau đây học sinh nên làm trước khi sử dụng?
+A. Tin rằng chương trình đúng vì do AI viết.
+B. Xoá hết chú thích để chương trình ngắn hơn.
+*C. Đọc hiểu và chạy thử chương trình với nhiều bộ dữ liệu.
+D. Đổi tên các biến trong chương trình để trông khác bản gốc.
+Lời giải: Mã do AI tạo ra có thể có lỗi, vì vậy cần đọc hiểu và kiểm thử.
+
+Câu 4. Người kiểm thử phần mềm (tester) làm công việc chính nào sau đây?
+A. Bán phần mềm cho khách hàng.
+*B. Tìm lỗi của phần mềm trước khi đưa đến người dùng.
+C. Lắp đặt máy chủ và đi dây mạng cho khách hàng.
+D. Viết bài giới thiệu phần mềm trên các trang báo.
+Lời giải: Kiểm thử giúp phát hiện lỗi, bảo đảm phần mềm hoạt động đúng yêu cầu.
+
+Câu 5. Bộ chọn CSS nào sau đây chọn phần tử có thuộc tính id="dautrang"?
+*A. #dautrang
+B. .dautrang
+C. dautrang
+D. *dautrang
+Lời giải: Bộ chọn id bắt đầu bằng dấu #, theo sau là giá trị của thuộc tính id.
+
+Câu 6. Vì sao người dùng thường truy cập trang web bằng tên miền thay vì địa chỉ IP?
+A. Tên miền giúp trang web không bao giờ bị tấn công.
+B. Địa chỉ IP chỉ dùng được trong mạng LAN.
+*C. Tên miền dễ nhớ hơn và không đổi khi máy chủ đổi địa chỉ IP.
+D. Tên miền làm tăng dung lượng ổ đĩa.
+Lời giải: DNS chuyển tên miền thành địa chỉ IP hiện tại của máy chủ, người dùng không cần nhớ dãy số.
+
+Câu 7. Sử dụng mạng xã hội quá nhiều mỗi ngày có thể gây ra hậu quả nào sau đây đối với học sinh?
+A. Giúp cơ thể khoẻ mạnh hơn mà không cần vận động.
+*B. Giảm thời gian học tập, ngủ và giao tiếp trực tiếp.
+C. Cải thiện thị lực.
+D. Tăng chiều cao nhanh hơn.
+Lời giải: Lạm dụng mạng xã hội ảnh hưởng đến sức khoẻ, học tập và các mối quan hệ trực tiếp.
+
+Câu 8. Bạn cùng lớp bị nhiều người dùng lời lẽ xúc phạm trên mạng. Việc làm nào sau đây thể hiện tính nhân văn?
+A. Im lặng vì không liên quan đến mình.
+B. Khuyên bạn trả đũa bằng lời lẽ tương tự.
+C. Khuyên bạn nên tự xem lại mình vì chắc bạn đã làm sai điều gì đó.
+*D. Động viên bạn và báo cho thầy cô hoặc người lớn để giúp đỡ.
+Lời giải: Quan tâm, chia sẻ và tìm sự giúp đỡ phù hợp là cách ứng xử nhân văn khi có bắt nạt trực tuyến.
+
+Câu 9. Người gọi điện tự xưng là nhân viên ngân hàng, yêu cầu đọc mã OTP vừa gửi đến điện thoại. Em cần làm gì?
+A. Đọc một nửa mã OTP để kiểm tra.
+*B. Không cung cấp mã và gọi đến số chính thức của ngân hàng.
+C. Đưa điện thoại cho người khác đọc mã.
+D. Yêu cầu người gọi đọc số tài khoản của mình rồi cung cấp mã.
+Lời giải: OTP là mã xác thực giao dịch, ngân hàng không yêu cầu khách hàng cung cấp mã này.
+
+Câu 10. Nhà máy muốn lập trình cho cánh tay rô-bốt trên dây chuyền sản xuất. Nghề nào sau đây phù hợp nhất với công việc này?
+*A. Lập trình thiết bị, tự động hoá.
+B. Quản trị mạng xã hội.
+C. Thiết kế thời trang.
+D. Nhân viên tư vấn du lịch.
+Lời giải: Lập trình điều khiển rô-bốt và thiết bị tự động thuộc lĩnh vực lập trình thiết bị, tự động hoá.
+
+Câu 11. Việc ứng dụng AI trong ngân hàng để phát hiện giao dịch bất thường dựa trên điều gì?
+A. Đếm số chi nhánh của ngân hàng.
+*B. So sánh giao dịch mới với thói quen giao dịch đã học được.
+C. Xem màu sắc của thẻ ngân hàng.
+D. Đo khoảng cách từ nhà khách hàng đến trường học.
+Lời giải: Hệ thống học các giao dịch bình thường, từ đó nhận ra những giao dịch khác thường.
+
+Câu 12. Câu lệnh sau có tác dụng gì?
+```
+UPDATE HOC_SINH SET lop = '12A2' WHERE maHS = 'HS05'
+```
+A. Hiển thị danh sách học sinh lớp 12A2.
+*B. Đổi lớp của học sinh có mã HS05 thành 12A2.
+C. Xoá học sinh có mã HS05 khỏi lớp 12A2.
+D. Thêm học sinh mới có mã HS05 vào lớp 12A2.
+Lời giải: UPDATE sửa dữ liệu của các bản ghi thoả mãn điều kiện WHERE.
+
+Câu 13. Để đoạn mã sau tạo ô nhập một dòng, cần điền giá trị nào vào dấu ba chấm?
+```
+Họ tên: <input type="..." name="hoten">
+```
+A. checkbox
+B. submit
+*C. text
+D. textarea
+Lời giải: Kiểu text tạo ô nhập văn bản một dòng.
+
+Câu 14. Khai báo p.ghichu {font-style: italic;} áp dụng cho phần tử nào sau đây?
+A. <p>ghichu</p>
+B. <h2 class="ghichu">Lưu ý</h2>
+C. <ghichu>Lưu ý</ghichu>
+*D. <p class="ghichu">Lưu ý</p>
+Lời giải: Bộ chọn p.ghichu chỉ chọn những phần tử p có class là ghichu.
+
+Câu 15. Người quản trị và bảo trì hệ thống có nhiệm vụ nào sau đây?
+*A. Cài đặt, cập nhật và giám sát hoạt động của các máy chủ.
+B. Chụp ảnh sản phẩm để bán hàng.
+C. Tìm kiếm khách hàng và đàm phán các hợp đồng bán hàng.
+D. Biên soạn tài liệu giới thiệu sản phẩm cho hội chợ.
+Lời giải: Người quản trị hệ thống bảo đảm máy chủ, phần mềm hệ thống hoạt động liên tục và an toàn.
+
+Câu 16. Phương án nào sau đây sắp xếp các đơn vị đo dung lượng theo thứ tự tăng dần?
+*A. KB, MB, GB, TB.
+B. TB, GB, MB, KB.
+C. GB, KB, TB, MB.
+D. MB, KB, TB, GB.
+Lời giải: Mỗi đơn vị lớn gấp 1024 lần đơn vị liền trước: 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.
+
+Câu 17. Trong địa chỉ https://thpt.edu.vn/tintuc/bai1.html, phần nào là tên miền?
+A. /tintuc/bai1.html
+B. bai1.html
+*C. thpt.edu.vn
+D. https
+Lời giải: https là giao thức, thpt.edu.vn là tên miền, phần còn lại là đường dẫn đến tài nguyên trên máy chủ.
+
+Câu 18. Để hệ thống AI nhận dạng được các loài hoa từ ảnh chụp, việc chuẩn bị nào sau đây là quan trọng nhất?
+A. Tăng độ sáng của màn hình máy tính.
+*B. Thu thập nhiều ảnh có chất lượng, ghi đúng tên loài.
+C. Chọn một ảnh thật đẹp cho mỗi loài.
+D. Đổi tên tất cả các tệp ảnh thành chữ in hoa.
+Lời giải: Chất lượng của hệ thống học từ dữ liệu phụ thuộc vào lượng dữ liệu đủ lớn, đa dạng và được gắn nhãn đúng.
+
+Câu 19. Bộ chọn a:visited áp dụng cho những liên kết nào sau đây?
+A. Liên kết nằm trong bảng.
+B. Liên kết đang được trỏ chuột vào.
+C. Liên kết bị hỏng.
+*D. Liên kết mà người dùng đã truy cập.
+Lời giải: visited là lớp giả dành cho liên kết đã được truy cập.
+
+Câu 20. Người dùng nhấn vào dòng chữ "Mục 2" thì trang cuộn đến phần có id là "muc2" trong cùng trang. Đoạn mã nào sau đây tạo liên kết đó?
+A. <a href=".muc2">Mục 2</a>
+B. <a id="muc2">Mục 2</a>
+*C. <a href="#muc2">Mục 2</a>
+D. <a name="#muc2">Mục 2</a>
+Lời giải: Liên kết trong cùng trang dùng dấu # đứng trước giá trị id của phần tử đích.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+L = [7, 19, 12, 3, 18]
+m = L[0]
+for x in L:
+    if x > m:
+        m = x
+print(m)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 19
+B. 3
+C. 7
+D. 59
+Lời giải: Biến m lưu giá trị lớn nhất đã gặp. Giá trị lớn nhất của danh sách là 19.
+
+Câu 22. Bảng KET_QUA có các trường: maHS, hoTen, lop, diemTin. Câu truy vấn sau cho kết quả là gì?
+```
+SELECT hoTen, diemTin
+FROM KET_QUA
+WHERE lop = '12A1' AND diemTin >= 8
+```
+A. Số học sinh lớp 12A1 có điểm Tin học từ 8 trở lên.
+B. Họ tên của tất cả học sinh lớp 12A1.
+*C. Họ tên, điểm Tin học của học sinh lớp 12A1 có điểm từ 8 trở lên.
+D. Họ tên, điểm Tin học của học sinh lớp 12A1 hoặc có điểm từ 8 trở lên.
+Lời giải: SELECT chọn các trường cần lấy, WHERE nêu điều kiện. AND yêu cầu thoả mãn đồng thời, OR chỉ cần thoả mãn ít nhất một điều kiện.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+for i in range(1, 9):
+    if i % 3 == 0:
+        break
+    print(i, end=" ")
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+A. 1 2 3
+B. 1 2 4 5 7 8
+C. 1 2 3 4 5 6 7 8
+*D. 1 2
+Lời giải: Khi i = 3, điều kiện đúng nên lệnh break dừng vòng lặp; trước đó đã in 1 và 2.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+d = 0
+for i in range(3):
+    for j in range(2):
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 8
+B. 5
+C. 2
+*D. 6
+Lời giải: Vòng lặp ngoài thực hiện 3 lần, mỗi lần vòng lặp trong thực hiện 2 lần: 3 × 2 = 6.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  p {color: blue; font-size: 16px;}
+  .nhan {color: red;}
+  #cuoi {font-weight: bold;}
+</style>
+<h2>Thông báo</h2>
+<p>Học sinh nghỉ thứ sáu.</p>
+<p class="nhan">Đi học lại vào thứ hai.</p>
+<p id="cuoi">Trân trọng thông báo.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Nếu đổi .nhan thành #nhan mà giữ nguyên phần HTML thì dòng thứ hai vẫn có màu đỏ. (S)
+b) Dòng "Thông báo" có màu xanh dương. (S)
+c) Dòng "Đi học lại vào thứ hai." có cỡ chữ lớn hơn các dòng p khác. (S)
+d) Dòng "Đi học lại vào thứ hai." có màu đỏ. (Đ)
+Lời giải:
+**a) Sai.** Phần tử dùng class="nhan" nên bộ chọn #nhan không áp dụng, dòng này sẽ có màu xanh dương.
+**b) Sai.** "Thông báo" nằm trong h2, không áp dụng khai báo của p.
+**c) Sai.** Bộ chọn .nhan không đổi cỡ chữ nên cả ba dòng p đều là 16 pixel.
+**d) Đúng.** Bộ chọn lớp .nhan có độ ưu tiên cao hơn bộ chọn p.
+
+Câu 2. Trong giờ thực hành, máy tính số 15 không truy cập được Internet, trong khi các máy khác trong phòng vẫn truy cập bình thường. Có một số nhận định như sau:
+a) Cần cài đặt lại hệ điều hành cho tất cả các máy trong phòng. (S)
+b) Vì máy này không vào được Internet nên nó cũng không thể mở các tệp lưu trên ổ cứng của chính nó. (S)
+c) Nguyên nhân chắc chắn là Router của trường bị hỏng. (S)
+d) Nên kiểm tra dây mạng của máy tính này trước. (Đ)
+Lời giải:
+**a) Sai.** Các máy khác hoạt động bình thường nên không cần cài lại.
+**b) Sai.** Mở tệp trên máy không cần mạng.
+**c) Sai.** Nếu Router hỏng thì các máy khác cũng mất Internet.
+**d) Đúng.** Chỉ một máy gặp lỗi nên nguyên nhân thường ở kết nối của máy đó.
+
+Câu 3. Hợp tác xã nông sản quản lí việc bán hàng bằng ba bảng:
+- KHACH_HANG(maKH, tenKH, diaChi)
+- HANG(maHang, tenHang, donGia)
+- DON_HANG(maDon, maKH, maHang, soLuong, ngayBan)
+Mỗi khách hàng, mặt hàng, đơn hàng có một mã riêng; mỗi đơn hàng chỉ gồm một mặt hàng. Có một số nhận định như sau:
+a) Tiền của một đơn hàng tính được bằng soLuong nhân với donGia sau khi liên kết hai bảng DON_HANG và HANG. (Đ)
+b) Để đưa ra tên khách đã mua hàng, chỉ cần truy vấn bảng DON_HANG. (S)
+c) Có thể đặt maDon ở chế độ tự động tăng để tránh nhập trùng. (Đ)
+d) Trường maKH trong bảng DON_HANG không được phép trùng nhau. (S)
+Lời giải:
+**a) Đúng.** donGia ở bảng HANG, soLuong ở bảng DON_HANG.
+**b) Sai.** Bảng DON_HANG chỉ có maKH, tên khách ở bảng KHACH_HANG.
+**c) Đúng.** Kiểu tự động tăng tạo giá trị không trùng nhau.
+**d) Sai.** Một khách có thể có nhiều đơn hàng.
+
+Câu 4. Giáo viên tạo website học tập môn Tin học gồm bài giảng, tài liệu tải về và phiếu bài tập trực tuyến. Có một số nhận định như sau:
+a) Chia nội dung thành các trang theo chủ đề giúp học sinh dễ tìm. (Đ)
+b) Học sinh cần được cấp quyền xem tệp trên Drive thì mới mở được tài liệu nhúng. (Đ)
+c) Bài kiểm tra tạo bằng Google Forms không nhúng được vào website. (S)
+d) Mỗi website chỉ được có đúng một trang. (S)
+Lời giải:
+**a) Đúng.** Cấu trúc rõ ràng giúp điều hướng thuận tiện.
+**b) Đúng.** Quyền của tệp được thiết lập riêng trên Drive.
+**c) Sai.** Google Forms nhúng được vào Google Sites.
+**d) Sai.** Website có thể gồm nhiều trang, có trang chính và trang con.
+

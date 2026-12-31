@@ -1,0 +1,263 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 49 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Thuộc tính CSS nào sau đây dùng để chọn phông chữ?
+*A. font-family
+B. font-weight
+C. font-size
+D. text-font
+Lời giải: font-family khai báo tên phông chữ, ví dụ font-family: Arial, sans-serif;.
+
+Câu 2. Em nhận được một tin gây hoang mang về dịch bệnh trên mạng xã hội, không ghi nguồn. Cách xử lí nào sau đây là đúng?
+A. Tin ngay vì có nhiều lượt thích.
+*B. Kiểm tra trên trang thông tin chính thức, không chia sẻ khi chưa xác minh.
+C. Chia sẻ lại nhưng ghi thêm dòng "chưa rõ thực hư" để không phải chịu trách nhiệm.
+D. Gửi cho nhóm lớp và hỏi xem có đúng không.
+Lời giải: Tin chưa được kiểm chứng có thể gây hoang mang, người chia sẻ cũng phải chịu trách nhiệm.
+
+Câu 3. Một ảnh gốc rộng 800 pixel, cao 600 pixel được chèn bằng <img src="bien.jpg" width="400">. Ảnh hiển thị cao bao nhiêu pixel?
+*A. 300
+B. 800
+C. 400
+D. 600
+Lời giải: Khi chỉ đặt width, trình duyệt giữ nguyên tỉ lệ: 400 × 600 : 800 = 300 pixel.
+
+Câu 4. Khi điện thoại kết nối với tai nghe không dây trong khoảng cách vài mét, kiểu kết nối nào sau đây thường được sử dụng?
+A. Cáp đồng trục.
+B. Mạng WAN.
+*C. Bluetooth.
+D. Cáp quang.
+Lời giải: Bluetooth là kết nối không dây tầm ngắn, thường dùng cho tai nghe, chuột, bàn phím, loa.
+
+Câu 5. Khai báo CSS nào sau đây làm cho phần tử không hiển thị trên trang web?
+A. display: block;
+B. border: none;
+*C. display: none;
+D. color: none;
+Lời giải: display: none ẩn hoàn toàn phần tử và không giữ chỗ trên trang.
+
+Câu 6. Câu truy vấn nào sau đây đưa ra danh sách sách theo giá bán giảm dần?
+A. DELETE FROM SACH ORDER BY gia
+B. SELECT tenSach, gia FROM SACH WHERE gia DESC
+C. SELECT tenSach, gia FROM SACH ORDER BY gia ASC
+*D. SELECT tenSach, gia FROM SACH ORDER BY gia DESC
+Lời giải: ORDER BY sắp xếp kết quả, DESC là giảm dần, ASC là tăng dần.
+
+Câu 7. Công việc nào sau đây là của người quản trị cơ sở dữ liệu?
+A. Lắp ráp máy tính cho khách hàng.
+B. Thay dây mạng bị đứt trong toà nhà.
+C. Quay phim, chụp ảnh cho các sự kiện của cơ quan.
+*D. Sao lưu dữ liệu và phân quyền truy cập cho người dùng.
+Lời giải: Người quản trị cơ sở dữ liệu bảo đảm dữ liệu an toàn, sẵn sàng và chỉ người có quyền mới truy cập được.
+
+Câu 8. Điểm kiểm tra của lớp được nhập vào bảng tính, sau đó giáo viên biết được tỉ lệ học sinh đạt điểm giỏi. Phát biểu nào sau đây đúng?
+*A. Bảng điểm là dữ liệu, tỉ lệ học sinh giỏi là thông tin.
+B. Tỉ lệ học sinh giỏi là thiết bị xử lí dữ liệu.
+C. Bảng điểm và tỉ lệ học sinh giỏi đều là vật mang tin.
+D. Bảng điểm không phải là dữ liệu vì gồm các con số.
+Lời giải: Dữ liệu là thông tin được đưa vào máy tính để xử lí; kết quả xử lí đem lại hiểu biết cho con người là thông tin.
+
+Câu 9. Hệ chuyên gia MYCIN hỗ trợ chẩn đoán bệnh nhiễm khuẩn dựa trên các luật suy diễn. Hệ thống này thể hiện rõ nhất khả năng nào của Trí tuệ nhân tạo?
+A. Khả năng nhận dạng khuôn mặt.
+B. Khả năng nghe tiếng nói.
+*C. Khả năng suy luận.
+D. Khả năng di chuyển.
+Lời giải: Hệ chuyên gia dùng tri thức và các luật suy diễn để rút ra kết luận.
+
+Câu 10. Để bảng có đường viền ở cả bảng và từng ô, bộ chọn nào sau đây phù hợp với khai báo border: 1px solid black;?
+A. body
+*B. table, th, td
+C. caption
+D. tr
+Lời giải: Phải áp dụng viền cho cả table và các ô th, td.
+
+Câu 11. Phát biểu nào sau đây đúng khi nói về Trí tuệ nhân tạo hẹp (AI hẹp)?
+A. Có thể tự giải quyết mọi loại công việc như con người.
+B. Hiện nay mới chỉ có trong phim ảnh, chưa có trong thực tế.
+C. Không cần dữ liệu hay chương trình để hoạt động.
+*D. Được thiết kế để thực hiện một hoặc một số nhiệm vụ cụ thể.
+Lời giải: AI hẹp chỉ thực hiện tốt những nhiệm vụ cụ thể như dịch máy, nhận dạng khuôn mặt. Các ứng dụng AI hiện nay đều thuộc loại này.
+
+Câu 12. Tường lửa (firewall) có tác dụng nào sau đây?
+A. Sao lưu dữ liệu lên đĩa cứng ngoài.
+B. Làm mát bộ xử lí của máy tính.
+C. Phân giải tên miền thành địa chỉ IP của máy chủ web.
+*D. Kiểm soát và ngăn chặn các truy cập trái phép qua mạng.
+Lời giải: Tường lửa giám sát dữ liệu ra vào mạng theo các quy tắc đã thiết lập.
+
+Câu 13. Nhược điểm nào sau đây là của giao tiếp qua tin nhắn văn bản so với gặp trực tiếp?
+A. Người nhận phải trả lời ngay lập tức khi nhận được tin nhắn.
+*B. Khó nhận biết đầy đủ cảm xúc, thái độ của người đối thoại.
+C. Không lưu lại được nội dung đã trao đổi.
+D. Không trao đổi được với người ở xa.
+Lời giải: Tin nhắn thiếu nét mặt, giọng nói, cử chỉ nên dễ gây hiểu lầm.
+
+Câu 14. Hành động nào sau đây vi phạm bản quyền phần mềm?
+A. Mua phần mềm từ trang chính thức của hãng.
+B. Dùng phần mềm miễn phí tải từ trang của nhà phát triển.
+*C. Bẻ khoá một phần mềm thương mại để dùng mà không trả tiền.
+D. Dùng phiên bản dùng thử trong thời hạn cho phép.
+Lời giải: Sử dụng phần mềm thương mại bị bẻ khoá là vi phạm bản quyền và dễ nhiễm mã độc.
+
+Câu 15. Nghề nào sau đây thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin?
+A. Bảo mật hệ thống thông tin.
+B. Quản trị mạng máy tính.
+C. Quản trị và bảo trì hệ thống.
+*D. Sửa chữa và bảo trì máy tính.
+Lời giải: Người làm nghề sửa chữa và bảo trì máy tính cung cấp dịch vụ kĩ thuật trực tiếp cho khách hàng.
+
+Câu 16. Ưu điểm của việc quản lí điểm học sinh bằng cơ sở dữ liệu so với sổ giấy là gì?
+A. Dữ liệu không bao giờ bị sai.
+B. Dữ liệu vẫn được giữ nguyên vẹn dù máy chủ bị hỏng hoàn toàn.
+C. Mọi người đều có thể tự do xem và sửa điểm của tất cả học sinh.
+*D. Tìm kiếm, thống kê nhanh và nhiều người có thể cùng khai thác.
+Lời giải: Cơ sở dữ liệu giúp lưu trữ tập trung, tìm kiếm và thống kê nhanh, nhưng vẫn cần nhập đúng, sao lưu và phân quyền.
+
+Câu 17. Biểu mẫu đặt vé cần ô chọn ngày. Phần tử nào sau đây phù hợp nhất?
+A. <input type="submit">
+*B. <input type="date">
+C. <input type="password">
+D. <input type="radio">
+Lời giải: Kiểu date cho phép người dùng chọn ngày, tháng, năm.
+
+Câu 18. Khi nhận máy tính của khách để sửa, việc làm nào sau đây thể hiện đạo đức nghề nghiệp?
+*A. Chỉ truy cập dữ liệu cần cho việc sửa chữa và giữ bí mật cho khách.
+B. Báo lỗi nặng hơn thực tế để lấy thêm tiền.
+C. Tráo linh kiện tốt bằng linh kiện cũ.
+D. Tự ý xoá dữ liệu của khách mà không hỏi để máy chạy nhanh hơn trước.
+Lời giải: Trung thực và tôn trọng quyền riêng tư của khách hàng là yêu cầu đạo đức nghề nghiệp.
+
+Câu 19. Một nhà máy dùng camera và phần mềm AI để phát hiện sản phẩm bị nứt, vỡ. Lĩnh vực AI nào sau đây được sử dụng trực tiếp trong tình huống này?
+*A. Thị giác máy tính.
+B. Chatbot.
+C. Nhận dạng tiếng nói.
+D. Dịch máy.
+Lời giải: Hệ thống phân tích hình ảnh từ camera nên thuộc lĩnh vực thị giác máy tính.
+
+Câu 20. Các việc sau nằm trong quá trình xây dựng hệ thống AI nhận dạng rác thải: (1) Thử nghiệm với ảnh mới; (2) Thu thập và gắn nhãn ảnh; (3) Đưa vào sử dụng; (4) Huấn luyện bằng ảnh đã gắn nhãn. Thứ tự nào sau đây hợp lí?
+A. (4), (2), (1), (3).
+*B. (2), (4), (1), (3).
+C. (1), (2), (3), (4).
+D. (3), (2), (4), (1).
+Lời giải: Chuẩn bị dữ liệu, huấn luyện, thử nghiệm đánh giá rồi mới đưa vào sử dụng.
+
+Câu 21. Đoạn mã sau thiếu phần tử nào để tạo thành một bảng đúng cấu trúc?
+```
+<table>
+  <td>Họ tên</td><td>Lớp</td>
+</table>
+```
+A. <form> bao quanh các ô.
+*B. <tr> bao quanh các ô.
+C. <p> bao quanh bảng.
+D. <li> bao quanh các ô.
+Lời giải: Các ô td phải nằm trong một hàng được tạo bởi phần tử tr.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+n = 20
+d = 0
+while n > 1:
+    n = n // 2
+    d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 5
+B. 10
+*C. 4
+D. 3
+Lời giải: n lần lượt là 20, 10, 5, 2, 1. Vòng lặp thực hiện 4 lần.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+x = 6
+y = 5
+t = x
+x = y
+y = t
+print(x, y)
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+A. 5 5
+B. 6 6
+*C. 5 6
+D. 6 5
+Lời giải: Biến t giữ giá trị ban đầu của x, nhờ đó hai biến đổi giá trị cho nhau: x = 5, y = 6.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+n = 3141
+s = 0
+while n > 0:
+    s = s + n % 10
+    n = n // 10
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 9
+B. 314
+C. 1
+D. 4
+Lời giải: Chương trình tính tổng các chữ số của 3141: 1 + 4 + 1 + 3 = 9.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một website gồm ba trang index.html, tintuc.html, lienhe.html. Phần head của cả ba trang đều có đoạn mã:
+```
+<link rel="stylesheet" href="kieu.css">
+```
+Tệp kieu.css có nội dung như sau:
+```
+h1 {color: navy; text-align: center;}
+p {font-size: 18px;}
+```
+Có một số nhận định như sau:
+a) Sửa cỡ chữ của p trong kieu.css thì cả ba trang đều thay đổi. (Đ)
+b) Đây là cách sử dụng CSS ngoài. (Đ)
+c) Tiêu đề h1 được căn lề phải. (S)
+d) Nếu một trang có <h1 style="color: red;"> thì tiêu đề đó có màu đỏ. (Đ)
+Lời giải:
+**a) Đúng.** Ba trang cùng liên kết đến một tệp CSS.
+**b) Đúng.** Khai báo CSS được viết trong tệp riêng và liên kết bằng phần tử link.
+**c) Sai.** text-align: center căn giữa.
+**d) Đúng.** CSS viết trong thuộc tính style có độ ưu tiên cao hơn.
+
+Câu 2. Cán bộ thư viện gửi thông báo qua thư điện tử và đăng tin lên website https://thuvientinh.vn. Có một số nhận định như sau:
+a) Website bắt buộc phải nằm trên máy tính của người đọc mới xem được. (S)
+b) Có thể nhận thư trên điện thoại hoặc máy tính nếu đăng nhập đúng tài khoản. (Đ)
+c) Phần https trong địa chỉ là tên của thư viện. (S)
+d) Thư được gửi đi nhờ giao thức SMTP. (Đ)
+Lời giải:
+**a) Sai.** Website nằm trên máy chủ web, người đọc truy cập qua mạng.
+**b) Đúng.** Thư lưu trên máy chủ thư, truy cập được từ nhiều thiết bị.
+**c) Sai.** https là giao thức truyền tải trang web.
+**d) Đúng.** SMTP là giao thức gửi thư điện tử.
+
+Câu 3. Một ứng dụng nghe nhạc có cơ sở dữ liệu gồm hai bảng:
+- CA_SI(maCS, tenCS, quocGia)
+- BAI_HAT(maBH, tenBH, namPH, luotNghe, maCS)
+Mỗi ca sĩ, mỗi bài hát có một mã riêng; mỗi bài hát do một ca sĩ thể hiện. Có một số nhận xét như sau:
+a) Câu truy vấn SELECT tenBH FROM BAI_HAT ORDER BY luotNghe DESC đưa ra bài được nghe nhiều nhất ở đầu danh sách. (Đ)
+b) Mỗi lần có người nghe, việc tăng luotNghe là thao tác cập nhật dữ liệu. (Đ)
+c) Xoá trường maCS khỏi bảng BAI_HAT không ảnh hưởng đến việc tìm bài hát theo ca sĩ. (S)
+d) Để đưa ra tên bài hát kèm tên ca sĩ, cần liên kết hai bảng qua trường maBH. (S)
+Lời giải:
+**a) Đúng.** DESC sắp xếp giảm dần.
+**b) Đúng.** Đây là thao tác sửa dữ liệu.
+**c) Sai.** Mất maCS thì không còn liên kết giữa bài hát và ca sĩ.
+**d) Sai.** Hai bảng liên kết qua trường maCS.
+
+Câu 4. Nhóm học sinh cần chuẩn bị ảnh cho trang chủ website: một ảnh nền lớn ở đầu trang và nhiều ảnh nhỏ của hoạt động. Có một số ý kiến như sau:
+a) Có thể dùng phần mềm chỉnh sửa ảnh để cắt và giảm kích thước ảnh. (Đ)
+b) Chữ đặt trên ảnh nền cần có màu tương phản để dễ đọc. (Đ)
+c) Ảnh ở đầu trang nên có nội dung phù hợp với chủ đề của website. (Đ)
+d) Ảnh tìm được trên mạng thì được tự do sử dụng, không cần quan tâm đến tác giả. (S)
+Lời giải:
+**a) Đúng.** GIMP, Photoshop,... có các công cụ này.
+**b) Đúng.** Độ tương phản giúp người xem đọc rõ.
+**c) Đúng.** Ảnh đầu trang tạo ấn tượng và giới thiệu chủ đề.
+**d) Sai.** Cần được phép và ghi nguồn khi sử dụng.
+

@@ -1,0 +1,259 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 39 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Em lỡ chia sẻ một tin sai sự thật. Cách ứng xử nào sau đây là phù hợp nhất?
+A. Khoá tài khoản rồi lập tài khoản mới.
+*B. Gỡ bài, đính chính và xin lỗi mọi người.
+C. Đổ lỗi cho người đăng đầu tiên.
+D. Xoá các bình luận nói rằng tin đó sai.
+Lời giải: Nhận lỗi, đính chính giúp hạn chế tác hại và thể hiện trách nhiệm của người dùng mạng.
+
+Câu 2. Trong phần tử form, thuộc tính action có ý nghĩa gì?
+A. Thời gian hiển thị của biểu mẫu.
+B. Dòng chữ hiển thị trên nút gửi dữ liệu của biểu mẫu.
+*C. Địa chỉ nơi tiếp nhận và xử lí dữ liệu của biểu mẫu.
+D. Số ô nhập trong biểu mẫu.
+Lời giải: Khi người dùng gửi biểu mẫu, dữ liệu được chuyển đến địa chỉ ghi trong action.
+
+Câu 3. Kiến thức nào sau đây cần thiết nhất đối với người làm nghề quản trị mạng?
+A. Kĩ thuật quay phim và ánh sáng.
+*B. Các thiết bị mạng, giao thức mạng và bảo mật mạng.
+C. Lịch sử hội hoạ thế giới.
+D. Cách xây dựng nội dung và quản lí kênh bán hàng.
+Lời giải: Công việc quản trị mạng đòi hỏi hiểu biết về thiết bị, giao thức và an toàn mạng.
+
+Câu 4. Việc nào sau đây giúp giảm nguy cơ bị lừa đảo bằng giọng nói giả do AI tạo ra?
+A. Cung cấp mã OTP để chứng minh mình là chủ tài khoản.
+B. Tắt chuông điện thoại rồi chuyển tiền.
+C. Gửi ảnh căn cước cho người gọi.
+*D. Gọi lại số quen thuộc của người đó để xác minh.
+Lời giải: Cần xác minh qua một kênh liên lạc khác, không cung cấp thông tin hoặc chuyển tiền khi chưa xác minh.
+
+Câu 5. Một phần tử có width: 200px; padding: 10px; border: 5px solid black; (tính theo mặc định). Chiều rộng từ mép ngoài viền trái đến mép ngoài viền phải là bao nhiêu pixel?
+A. 215
+B. 220
+C. 200
+*D. 230
+Lời giải: 200 + 2 × 10 + 2 × 5 = 230 pixel, vì vùng đệm và viền có ở cả hai bên.
+
+Câu 6. Khai báo CSS trong phần tử style đặt ở phần head của một trang HTML có phạm vi áp dụng nào sau đây?
+A. Chỉ một phần tử duy nhất.
+B. Tất cả các trang của website.
+*C. Chỉ trong trang HTML đó.
+D. Mọi trang web trên Internet.
+Lời giải: CSS trong viết trong style chỉ có tác dụng với trang chứa nó; muốn dùng chung thì viết CSS ngoài.
+
+Câu 7. Khi nói "AI có thể bị ảo giác", người ta muốn nói điều gì?
+A. AI từ chối trả lời người dùng.
+*B. AI đưa ra thông tin không đúng nhưng trình bày như thật.
+C. AI nhìn thấy hình ảnh trong giấc mơ.
+D. AI tạo ra hình ảnh có màu sắc quá rực rỡ, gây mỏi mắt.
+Lời giải: "Ảo giác" chỉ hiện tượng AI tạo sinh tạo ra nội dung sai hoặc bịa đặt nhưng nghe rất hợp lí.
+
+Câu 8. Hành vi nào sau đây vi phạm pháp luật về sử dụng mạng?
+*A. Đăng tin sai sự thật xúc phạm danh dự người khác.
+B. Gửi lời chúc mừng sinh nhật bạn trên mạng xã hội.
+C. Tham gia khoá học trực tuyến.
+D. Chia sẻ bài viết của trang tin chính thống.
+Lời giải: Tung tin sai sự thật, xúc phạm danh dự, nhân phẩm người khác là hành vi vi phạm pháp luật.
+
+Câu 9. Quản trị nhóm trao đổi của lớp nên làm gì khi có thành viên liên tục đăng nội dung quảng cáo?
+A. Công khai thông tin cá nhân của thành viên đó.
+B. Đăng quảng cáo nhiều hơn để đáp trả.
+*C. Nhắc nhở lịch sự và nêu lại quy định của nhóm.
+D. Giải tán nhóm ngay lập tức.
+Lời giải: Nhắc nhở rõ ràng, lịch sự theo quy định chung là cách xử lí có văn hoá.
+
+Câu 10. Đoạn mã nào sau đây chèn ảnh logo.png có chiều rộng 300 pixel vào trang web?
+*A. <img src="logo.png" width="300">
+B. <image link="logo.png" width="300">
+C. <img href="logo.png" width="300">
+D. <img src="logo.png" size="300">
+Lời giải: Phần tử img dùng thuộc tính src để chỉ ra tệp ảnh, width để đặt chiều rộng.
+
+Câu 11. Một toà nhà có hai mạng LAN riêng ở tầng 1 và tầng 2. Muốn các máy tính ở hai mạng trao đổi dữ liệu với nhau, cần thiết bị nào sau đây để kết nối hai mạng?
+A. Bàn phím không dây.
+*B. Router.
+C. Bộ lưu điện.
+D. Máy quét.
+Lời giải: Router kết nối các mạng khác nhau và chuyển tiếp gói tin giữa chúng.
+
+Câu 12. Việc nào sau đây KHÔNG phải là trách nhiệm chính của người sửa chữa và bảo trì máy tính?
+A. Cài đặt lại hệ điều hành.
+*B. Xây dựng chiến lược kinh doanh cho khách hàng.
+C. Tư vấn cách sử dụng máy tính bền hơn.
+D. Vệ sinh máy tính định kì.
+Lời giải: Công việc chính là bảo trì, sửa chữa phần cứng, phần mềm và tư vấn kĩ thuật cho khách hàng.
+
+Câu 13. Rô-bốt hút bụi tự tránh đồ vật trên đường đi là nhờ khả năng nào sau đây?
+A. Biểu lộ cảm xúc.
+B. Sáng tác nội dung mới.
+C. Tạo ra hình ảnh mới từ mô tả bằng lời của chủ nhà.
+*D. Nhận thức môi trường xung quanh qua cảm biến.
+Lời giải: Cảm biến thu nhận thông tin về môi trường, giúp rô-bốt phát hiện và tránh vật cản.
+
+Câu 14. Bệnh viện cần người bảo đảm hồ sơ bệnh án điện tử được sao lưu, phân quyền và truy xuất nhanh. Vị trí nào sau đây phù hợp nhất?
+*A. Quản trị cơ sở dữ liệu.
+B. Biên tập video.
+C. Thiết kế đồ hoạ.
+D. Sửa chữa máy tính.
+Lời giải: Sao lưu, phân quyền, tối ưu truy xuất dữ liệu là công việc của người quản trị cơ sở dữ liệu.
+
+Câu 15. Việc nào sau đây thể hiện thiết bị số có ưu điểm về khả năng lưu trữ?
+A. Tự động tắt màn hình khi không sử dụng.
+B. Thực hiện hàng tỉ phép tính trong một giây.
+*C. Lưu hàng nghìn cuốn sách điện tử trong một thẻ nhớ nhỏ.
+D. Sao chép và gửi tài liệu cho nhiều người cùng một lúc.
+Lời giải: Lưu lượng dữ liệu lớn trong thiết bị nhỏ gọn là ưu điểm về lưu trữ.
+
+Câu 16. Khai báo nào sau đây tạo đường viền nét liền, dày 1 pixel, màu xanh dương?
+*A. border: 1px solid blue;
+B. margin: 1px solid blue;
+C. border: 1px dotted blue;
+D. outline-blue: 1px;
+Lời giải: border lần lượt nhận độ dày, kiểu nét và màu của đường viền.
+
+Câu 17. Một nhân viên thu ngân chỉ cần nhập hoá đơn và xem giá bán. Người quản trị nên cấp quyền như thế nào?
+A. Cho dùng chung tài khoản quản trị.
+B. Cấp quyền xoá cơ sở dữ liệu.
+C. Cấp toàn quyền trên mọi bảng.
+*D. Chỉ cấp quyền thêm hoá đơn và xem giá bán.
+Lời giải: Chỉ cấp quyền vừa đủ cho công việc để hạn chế sai sót và rủi ro mất an toàn dữ liệu.
+
+Câu 18. Phần tử nào sau đây tạo danh sách thả xuống để chọn tỉnh, thành phố trong biểu mẫu?
+A. <form> chứa các phần tử <p>
+B. <table> chứa các phần tử <td>
+*C. <select> chứa các phần tử <option>
+D. <ul> chứa các phần tử <li>
+Lời giải: select tạo danh sách chọn, mỗi option là một lựa chọn.
+
+Câu 19. Ứng dụng chụp ảnh một bảng hiệu tiếng nước ngoài rồi hiển thị nghĩa tiếng Việt. Ứng dụng này kết hợp những lĩnh vực AI nào sau đây?
+A. Quản trị mạng và cơ sở dữ liệu.
+B. Nhận dạng tiếng nói và nhận dạng khuôn mặt.
+C. Rô-bốt và nhận dạng vân tay.
+*D. Thị giác máy tính và xử lí ngôn ngữ tự nhiên.
+Lời giải: Đọc chữ từ ảnh thuộc thị giác máy tính, dịch nghĩa thuộc xử lí ngôn ngữ tự nhiên.
+
+Câu 20. Cho hai bảng LOP(maLop, tenLop) và HOC_SINH(maHS, hoTen, maLop). Để đưa ra họ tên học sinh kèm tên lớp, cần liên kết hai bảng qua trường nào?
+*A. maLop.
+B. maHS.
+C. tenLop.
+D. hoTen.
+Lời giải: maLop là khoá chính của bảng LOP và là khoá ngoài trong bảng HOC_SINH.
+
+Câu 21. Khi truy cập một trang web bằng tên miền, các việc sau diễn ra: (1) Máy chủ web gửi dữ liệu trang web về; (2) DNS trả về địa chỉ IP; (3) Trình duyệt gửi yêu cầu đến máy chủ web; (4) Trình duyệt hiển thị trang. Thứ tự nào sau đây là đúng?
+A. (1), (2), (3), (4).
+*B. (2), (3), (1), (4).
+C. (3), (2), (4), (1).
+D. (2), (1), (3), (4).
+Lời giải: Cần có địa chỉ IP trước, sau đó gửi yêu cầu, nhận dữ liệu và hiển thị.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+d = 0
+for i in range(5):
+    for j in range(i):
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 10
+B. 25
+C. 15
+D. 5
+Lời giải: Với i = 0, 1, ..., 4, vòng lặp trong thực hiện i lần: 0 + 1 + 2 + 3 + 4 = 10.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+L = [9, 1, 7, 3]
+L.append(11)
+print(len(L) + L[0])
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 5
+B. 13
+C. 11
+*D. 14
+Lời giải: Sau lệnh append, danh sách có 5 phần tử; L[0] = 9. Kết quả là 5 + 9 = 14.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+x = 5
+if x > 10:
+    y = x - 10
+elif x > 4:
+    y = x * 2
+else:
+    y = x + 1
+print(y)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 11
+B. 5
+*C. 10
+D. 6
+Lời giải: x = 5 nên thực hiện nhánh y = x * 2, kết quả là 10.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhà trường khảo sát hoạt động ngoại khoá bằng biểu mẫu sau:
+```
+<form action="khaosat.php">
+  Mật mã lớp: <input type="password" name="ma"><br>
+  Môn yêu thích:
+  <input type="checkbox" name="mon" value="bongda"> Bóng đá
+  <input type="checkbox" name="mon" value="bongchuyen"> Bóng chuyền<br>
+  Góp ý: <textarea name="gopy" rows="4" cols="50"></textarea><br>
+  <input type="submit" value="Hoàn thành">
+  <input type="reset" value="Làm lại">
+</form>
+```
+Có một số nhận định về biểu mẫu trên như sau:
+a) Biểu mẫu có hai phần tử input kiểu text. (S)
+b) Nhấn nút "Làm lại" thì dữ liệu được gửi đến khaosat.php. (S)
+c) Nếu đổi hai checkbox thành radio thì người dùng chỉ chọn được một môn. (Đ)
+d) Người dùng có thể chọn cả hai môn yêu thích. (Đ)
+Lời giải:
+**a) Sai.** Không có phần tử input nào kiểu text; có password, checkbox, submit, reset.
+**b) Sai.** Nút reset đưa biểu mẫu về trạng thái ban đầu, không gửi dữ liệu.
+**c) Đúng.** Hai nút radio cùng name chỉ cho phép chọn một.
+**d) Đúng.** checkbox cho phép chọn nhiều mục.
+
+Câu 2. Một công ty có trụ sở ở Cần Thơ và một chi nhánh ở Phú Quốc. Mỗi nơi có một mạng LAN riêng, hai mạng kết nối với nhau qua Internet. Có một số nhận định như sau:
+a) Hai nơi cách nhau hàng trăm kilômét vẫn thuộc cùng một mạng LAN thông thường chỉ dùng Switch. (S)
+b) Nên mã hoá dữ liệu quan trọng khi gửi giữa hai nơi. (Đ)
+c) Mỗi nơi cần có Router để kết nối mạng LAN với Internet. (Đ)
+d) Dữ liệu gửi từ trụ sở đến chi nhánh không cần dùng giao thức TCP/IP. (S)
+Lời giải:
+**a) Sai.** LAN có phạm vi nhỏ, không thể nối hai nơi xa nhau chỉ bằng Switch.
+**b) Đúng.** Dữ liệu qua Internet có thể bị nghe lén.
+**c) Đúng.** Router kết nối các mạng khác nhau.
+**d) Sai.** Internet hoạt động dựa trên bộ giao thức TCP/IP.
+
+Câu 3. Một ứng dụng nghe nhạc có cơ sở dữ liệu gồm hai bảng:
+- CA_SI(maCS, tenCS, quocGia)
+- BAI_HAT(maBH, tenBH, namPH, luotNghe, maCS)
+Mỗi ca sĩ, mỗi bài hát có một mã riêng; mỗi bài hát do một ca sĩ thể hiện. Có một số nhận định như sau:
+a) Câu truy vấn SELECT tenBH FROM BAI_HAT ORDER BY luotNghe DESC đưa ra bài được nghe nhiều nhất ở đầu danh sách. (Đ)
+b) Xoá trường maCS khỏi bảng BAI_HAT không ảnh hưởng đến việc tìm bài hát theo ca sĩ. (S)
+c) Có thể có nhiều bài hát trùng tên trong bảng BAI_HAT. (Đ)
+d) Để đưa ra tên bài hát kèm tên ca sĩ, cần liên kết hai bảng qua trường maBH. (S)
+Lời giải:
+**a) Đúng.** DESC sắp xếp giảm dần.
+**b) Sai.** Mất maCS thì không còn liên kết giữa bài hát và ca sĩ.
+**c) Đúng.** tenBH không phải khoá chính nên được trùng.
+**d) Sai.** Hai bảng liên kết qua trường maCS.
+
+Câu 4. Nhóm học sinh cần chuẩn bị ảnh cho trang chủ website: một ảnh nền lớn ở đầu trang và nhiều ảnh nhỏ của câu lạc bộ. Có một số ý kiến như sau:
+a) Có thể phóng to một ảnh rất nhỏ thành ảnh nền lớn mà vẫn sắc nét như ban đầu. (S)
+b) Chữ đặt trên ảnh nền cần có màu tương phản để dễ đọc. (Đ)
+c) Có thể dùng phần mềm chỉnh sửa ảnh để cắt và giảm kích thước ảnh. (Đ)
+d) Ảnh tìm được trên mạng thì được tự do sử dụng, không cần quan tâm đến tác giả. (S)
+Lời giải:
+**a) Sai.** Phóng to ảnh có độ phân giải thấp làm ảnh bị mờ, vỡ.
+**b) Đúng.** Độ tương phản giúp người xem đọc rõ.
+**c) Đúng.** GIMP, Photoshop,... có các công cụ này.
+**d) Sai.** Cần được phép và ghi nguồn khi sử dụng.
+

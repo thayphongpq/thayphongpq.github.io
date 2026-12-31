@@ -1,0 +1,244 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 19 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Phẩm chất nào sau đây đặc biệt quan trọng với người quản trị cơ sở dữ liệu?
+A. Làm việc theo cảm hứng, không theo quy trình.
+B. Thích chia sẻ dữ liệu của cơ quan cho bạn bè.
+*C. Cẩn thận, trung thực và có trách nhiệm bảo mật dữ liệu.
+D. Ngại trao đổi với người dùng.
+Lời giải: Dữ liệu là tài sản quan trọng, người quản trị cần cẩn thận, trung thực và giữ bí mật.
+
+Câu 2. Lĩnh vực nào sau đây của Trí tuệ nhân tạo giúp máy tính nhận biết và hiểu nội dung của hình ảnh, video?
+*A. Thị giác máy tính.
+B. Nhận dạng tiếng nói.
+C. Quản trị cơ sở dữ liệu.
+D. Đồ hoạ máy tính.
+Lời giải: Thị giác máy tính nghiên cứu việc thu nhận, xử lí và hiểu thông tin từ hình ảnh.
+
+Câu 3. Để một ô trong bảng kéo dài qua hai hàng, cần dùng thuộc tính nào sau đây?
+A. height="2"
+B. border="2"
+C. colspan="2"
+*D. rowspan="2"
+Lời giải: rowspan gộp ô theo chiều dọc.
+
+Câu 4. Nhận định nào sau đây đúng về giao tiếp trong không gian mạng?
+A. Xoá bài đăng thì chắc chắn không còn ai có được nội dung.
+B. Nói chuyện qua mạng không ảnh hưởng đến cảm xúc người khác.
+*C. Thông tin đã đăng có thể bị sao chép, lan truyền dù đã xoá.
+D. Không cần giữ lịch sự vì không gặp mặt nhau.
+Lời giải: Người khác có thể đã lưu hoặc chụp màn hình, vì vậy cần cân nhắc trước khi đăng.
+
+Câu 5. Mật khẩu nào sau đây có độ an toàn cao nhất?
+A. anthoi2009
+B. password
+*C. Tr4#mBien_82kP
+D. 12345678
+Lời giải: Mật khẩu mạnh cần đủ dài, gồm chữ hoa, chữ thường, chữ số, kí hiệu và không dễ đoán.
+
+Câu 6. Muốn trang được liên kết mở trong một thẻ (tab) mới, cần thêm thuộc tính nào sau đây vào phần tử a?
+*A. target="_blank"
+B. target="_self"
+C. title="new"
+D. open="new"
+Lời giải: target="_blank" yêu cầu trình duyệt mở liên kết trong thẻ hoặc cửa sổ mới.
+
+Câu 7. Phần mềm dịch tự động dịch một câu tiếng Anh sang tiếng Việt ngày càng tự nhiên hơn. Nguyên nhân chính là gì?
+A. Phần mềm chỉ dịch từng từ theo bảng có sẵn.
+B. Phần mềm được nhiều người dùng tải về nên tự động dịch chính xác hơn.
+*C. Phần mềm được huấn luyện với lượng dữ liệu ngôn ngữ ngày càng lớn.
+D. Người dùng gõ phím nhanh hơn trước.
+Lời giải: Các hệ thống dịch máy hiện nay học từ dữ liệu, nên dữ liệu lớn và đa dạng giúp chất lượng dịch tốt hơn.
+
+Câu 8. Phòng họp của công ty chỉ có dây mạng. Muốn nhiều máy tính bảng trong phòng truy cập được mạng, nên lắp thêm thiết bị nào sau đây?
+A. Bộ chia tín hiệu âm thanh.
+*B. Access Point.
+C. Hub.
+D. Máy quét.
+Lời giải: Điện thoại và máy tính bảng kết nối bằng Wi-Fi nên cần Access Point phát sóng.
+
+Câu 9. Nhân viên quản trị mạng phát hiện một máy tính trong cơ quan gửi lượng dữ liệu lớn bất thường ra ngoài. Việc nào sau đây nên làm trước?
+A. Tăng tốc độ đường truyền để máy đó gửi nhanh hơn.
+*B. Ngắt kết nối mạng của máy đó và kiểm tra.
+C. Đăng thông tin lên mạng xã hội.
+D. Tắt vĩnh viễn mạng của cơ quan.
+Lời giải: Cô lập máy nghi bị nhiễm mã độc giúp ngăn dữ liệu bị lấy đi và tránh lây lan.
+
+Câu 10. Công việc nào sau đây của người lập trình được thực hiện TRƯỚC khi viết mã chương trình?
+A. Viết quảng cáo cho phần mềm.
+B. Phát hành phần mềm cho người dùng.
+C. Đóng gói tệp cài đặt.
+*D. Phân tích yêu cầu và thiết kế thuật toán.
+Lời giải: Cần hiểu rõ yêu cầu, thiết kế thuật toán rồi mới viết chương trình, kiểm thử và phát hành.
+
+Câu 11. Khai báo CSS nào sau đây đặt cỡ chữ của đoạn văn là 24 pixel?
+*A. p {font-size: 24px;}
+B. p {font: size 24px;}
+C. p {font-weight: 24px;}
+D. p {text-size: 24px;}
+Lời giải: Thuộc tính font-size quy định cỡ chữ.
+
+Câu 12. Mệnh đề nào sau đây trong câu lệnh SELECT dùng để nêu điều kiện lọc dữ liệu?
+A. ORDER BY
+B. SELECT
+C. FROM
+*D. WHERE
+Lời giải: FROM chỉ ra bảng, WHERE nêu điều kiện, ORDER BY sắp xếp kết quả.
+
+Câu 13. Yêu cầu nào sau đây phù hợp nhất để giao cho công cụ AI tạo sinh thực hiện?
+A. Kết nối máy in với máy tính.
+*B. Vẽ một bức tranh minh hoạ theo mô tả bằng lời.
+C. Tăng dung lượng ổ đĩa cứng.
+D. Sao chép tệp từ thẻ nhớ sang máy tính.
+Lời giải: Tạo hình ảnh mới từ mô tả là khả năng điển hình của AI tạo sinh.
+
+Câu 14. Trợ lí ảo trên điện thoại chuyển lời nói của người dùng thành văn bản. Việc này thuộc kĩ thuật nào sau đây?
+A. Nhận dạng khuôn mặt.
+*B. Nhận dạng tiếng nói.
+C. Định vị toàn cầu.
+D. Nhận dạng chữ viết tay.
+Lời giải: Chuyển tín hiệu âm thanh lời nói thành văn bản là nhận dạng tiếng nói.
+
+Câu 15. Phần tử nào sau đây tạo một đường kẻ ngang trên trang web?
+*A. <hr>
+B. <tr>
+C. <line>
+D. <u>
+Lời giải: hr tạo đường kẻ ngang phân tách nội dung.
+
+Câu 16. Khi dùng chatbot AI để hỏi về một sự kiện lịch sử, cách làm nào sau đây là phù hợp?
+A. Hỏi lại cùng một câu cho đến khi có câu trả lời mình thích.
+*B. Kiểm tra lại câu trả lời bằng các nguồn thông tin đáng tin cậy.
+C. Đăng ngay câu trả lời lên mạng xã hội như ý kiến chuyên gia.
+D. Cung cấp mật khẩu tài khoản để chatbot trả lời chính xác hơn.
+Lời giải: Chatbot có thể đưa ra thông tin sai hoặc đã cũ, người dùng cần đối chiếu với nguồn đáng tin cậy.
+
+Câu 17. Hai máy tính muốn trao đổi dữ liệu với nhau qua mạng thì điều kiện nào sau đây là bắt buộc?
+A. Cùng đặt trong một toà nhà.
+B. Cùng có dung lượng ổ đĩa cứng bằng nhau.
+C. Cùng có màn hình giống nhau.
+*D. Cùng tuân theo những giao thức mạng chung.
+Lời giải: Giao thức mạng là tập hợp quy tắc chung giúp các thiết bị khác nhau trao đổi dữ liệu được với nhau.
+
+Câu 18. Giao thức nào sau đây được dùng để truyền tải trang web có mã hoá, giúp tăng tính bảo mật?
+A. DHCP.
+B. FTP.
+*C. HTTPS.
+D. SMTP.
+Lời giải: HTTPS là HTTP kết hợp với mã hoá, giúp bảo vệ dữ liệu trao đổi giữa trình duyệt và máy chủ web.
+
+Câu 19. Cho khai báo CSS: .xanh {color: green;} #vien {border: 1px solid red;}. Phần tử nào sau đây hiển thị chữ xanh lá cây VÀ có viền đỏ?
+A. <p id="xanh" class="vien">Chào</p>
+B. <p id="xanh vien">Chào</p>
+*C. <p class="xanh" id="vien">Chào</p>
+D. <p class="xanh vien">Chào</p>
+Lời giải: Dấu chấm ứng với class, dấu # ứng với id nên cần class="xanh" và id="vien".
+
+Câu 20. Bảng KET_QUA có các trường: maHS, hoTen, lop, diemTin. Câu truy vấn sau cho kết quả là gì?
+```
+SELECT hoTen, diemTin
+FROM KET_QUA
+WHERE lop = '12A1' AND diemTin >= 8
+```
+*A. Họ tên, điểm Tin học của học sinh lớp 12A1 có điểm từ 8 trở lên.
+B. Họ tên của tất cả học sinh lớp 12A1.
+C. Họ tên, điểm Tin học của học sinh lớp 12A1 hoặc có điểm từ 8 trở lên.
+D. Số học sinh lớp 12A1 có điểm Tin học từ 8 trở lên.
+Lời giải: SELECT chọn các trường cần lấy, WHERE nêu điều kiện. AND yêu cầu thoả mãn đồng thời, OR chỉ cần thoả mãn ít nhất một điều kiện.
+
+Câu 21. Tổ trưởng muốn chia sẻ một thư mục trong mạng LAN sao cho các thành viên cùng xem và chỉnh sửa được tài liệu. Tổ trưởng cần chia sẻ thư mục với quyền nào?
+A. Không cấp quyền cho ai.
+*B. Đọc và ghi (Read/Write).
+C. Chỉ đọc (Read).
+D. Chỉ quản trị viên được truy cập.
+Lời giải: Quyền chỉ đọc cho phép mở, xem tài liệu; quyền đọc và ghi cho phép cả sửa, xoá, thêm tệp.
+
+Câu 22. Khai báo margin: 20px; padding: 5px; áp dụng cho một khung. Khoảng cách từ viền khung đến phần tử kế bên do giá trị nào quyết định?
+*A. margin: 20px
+B. Độ dày của viền
+C. Tổng 25px của hai giá trị
+D. padding: 5px
+Lời giải: margin là lề ngoài, padding là khoảng cách bên trong từ nội dung đến viền.
+
+Câu 23. Đoạn mã sau thiếu phần tử nào để tạo thành một bảng đúng cấu trúc?
+```
+<table>
+  <td>Họ tên</td><td>Lớp</td>
+</table>
+```
+A. <li> bao quanh các ô.
+B. <form> bao quanh các ô.
+C. <a> bao quanh các ô.
+*D. <tr> bao quanh các ô.
+Lời giải: Các ô td phải nằm trong một hàng được tạo bởi phần tử tr.
+
+Câu 24. Bạn cùng lớp bị nhiều người dùng lời lẽ xúc phạm trên mạng. Việc làm nào sau đây thể hiện tính nhân văn?
+A. Khuyên bạn nên tự xem lại mình vì chắc bạn đã làm sai điều gì đó.
+B. Chụp màn hình gửi cho nhiều người cùng xem.
+C. Khuyên bạn trả đũa bằng lời lẽ tương tự.
+*D. Động viên bạn và báo cho thầy cô hoặc người lớn để giúp đỡ.
+Lời giải: Quan tâm, chia sẻ và tìm sự giúp đỡ phù hợp là cách ứng xử nhân văn khi có bắt nạt trực tuyến.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  p {color: blue; font-size: 16px;}
+  .nhan {color: red;}
+  #cuoi {font-weight: bold;}
+</style>
+<h2>Thông báo</h2>
+<p>Học sinh nghỉ thứ sáu.</p>
+<p class="nhan">Đi học lại vào thứ hai.</p>
+<p id="cuoi">Trân trọng thông báo.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Nếu đổi .nhan thành #nhan mà giữ nguyên phần HTML thì dòng thứ hai vẫn có màu đỏ. (S)
+b) Khai báo CSS trên áp dụng cho mọi trang của website. (S)
+c) Đoạn mã sử dụng cả bộ chọn phần tử, bộ chọn lớp và bộ chọn id. (Đ)
+d) Dòng "Đi học lại vào thứ hai." có màu đỏ. (Đ)
+Lời giải:
+**a) Sai.** Phần tử dùng class="nhan" nên bộ chọn #nhan không áp dụng, dòng này sẽ có màu xanh dương.
+**b) Sai.** CSS viết trong phần tử style chỉ áp dụng cho trang chứa nó.
+**c) Đúng.** p là bộ chọn phần tử, .nhan là bộ chọn lớp, #cuoi là bộ chọn id.
+**d) Đúng.** Bộ chọn lớp .nhan có độ ưu tiên cao hơn bộ chọn p.
+
+Câu 2. Lớp học tổ chức buổi học trực tuyến có 42 học sinh tham gia từ nhà bằng máy tính hoặc điện thoại. Có một số nhận định như sau:
+a) Tất cả học sinh phải dùng cùng một nhà cung cấp dịch vụ Internet. (S)
+b) Điện thoại và máy tính trao đổi được với nhau nhờ dùng chung các giao thức mạng. (Đ)
+c) Đăng công khai liên kết và mật khẩu lớp học lên mạng xã hội giúp lớp học an toàn hơn. (S)
+d) Tắt camera khi mạng yếu giúp giảm lượng dữ liệu cần truyền. (Đ)
+Lời giải:
+**a) Sai.** Internet kết nối mọi mạng, không phụ thuộc nhà cung cấp.
+**b) Đúng.** Giao thức là quy tắc chung cho mọi thiết bị.
+**c) Sai.** Người lạ có thể vào quấy phá lớp học.
+**d) Đúng.** Hình ảnh chiếm nhiều dữ liệu hơn âm thanh.
+
+Câu 3. Một ứng dụng nghe nhạc có cơ sở dữ liệu gồm hai bảng:
+- CA_SI(maCS, tenCS, quocGia)
+- BAI_HAT(maBH, tenBH, namPH, luotNghe, maCS)
+Mỗi ca sĩ, mỗi bài hát có một mã riêng; mỗi bài hát do một ca sĩ thể hiện. Có một số nhận định như sau:
+a) Trường luotNghe nên có kiểu văn bản để dễ so sánh lớn, nhỏ. (S)
+b) Mỗi lần có người nghe, việc tăng luotNghe là thao tác cập nhật dữ liệu. (Đ)
+c) Xoá trường maCS khỏi bảng BAI_HAT không ảnh hưởng đến việc tìm bài hát theo ca sĩ. (S)
+d) Câu truy vấn SELECT tenBH FROM BAI_HAT ORDER BY luotNghe DESC đưa ra bài được nghe nhiều nhất ở đầu danh sách. (Đ)
+Lời giải:
+**a) Sai.** Cần kiểu số để so sánh và tính toán đúng.
+**b) Đúng.** Đây là thao tác sửa dữ liệu.
+**c) Sai.** Mất maCS thì không còn liên kết giữa bài hát và ca sĩ.
+**d) Đúng.** DESC sắp xếp giảm dần.
+
+Câu 4. Nhóm học sinh cần chuẩn bị ảnh cho trang chủ website: một ảnh nền lớn ở đầu trang và nhiều ảnh nhỏ của câu lạc bộ. Có một số ý kiến như sau:
+a) Có thể dùng phần mềm chỉnh sửa ảnh để cắt và giảm kích thước ảnh. (Đ)
+b) Tăng dung lượng ảnh giúp trang tải nhanh hơn khi mạng yếu. (S)
+c) Ảnh ở đầu trang nên có nội dung phù hợp với chủ đề của website. (Đ)
+d) Ảnh tìm được trên mạng thì được tự do sử dụng, không cần quan tâm đến tác giả. (S)
+Lời giải:
+**a) Đúng.** GIMP, Photoshop,... có các công cụ này.
+**b) Sai.** Dung lượng lớn làm trang tải chậm.
+**c) Đúng.** Ảnh đầu trang tạo ấn tượng và giới thiệu chủ đề.
+**d) Sai.** Cần được phép và ghi nguồn khi sử dụng.
+

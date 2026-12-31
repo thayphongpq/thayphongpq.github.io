@@ -1,0 +1,275 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 36 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Ứng dụng nào sau đây là AI tạo sinh?
+A. Microsoft Paint.
+B. Máy tính bỏ túi trên điện thoại.
+C. Phần mềm nén tệp.
+*D. ChatGPT.
+Lời giải: ChatGPT tạo ra văn bản và nội dung mới theo yêu cầu của người dùng.
+
+Câu 2. Câu truy vấn nào sau đây đưa ra danh sách sách theo giá bán giảm dần?
+A. DELETE FROM SACH ORDER BY gia
+*B. SELECT tenSach, gia FROM SACH ORDER BY gia DESC
+C. SELECT tenSach, gia FROM SACH WHERE gia DESC
+D. SELECT tenSach, gia FROM SACH ORDER BY gia ASC
+Lời giải: ORDER BY sắp xếp kết quả, DESC là giảm dần, ASC là tăng dần.
+
+Câu 3. Modem có chức năng nào sau đây?
+*A. Chuyển đổi tín hiệu giữa đường truyền của nhà cung cấp và tín hiệu số.
+B. Phân giải tên miền thành địa chỉ IP.
+C. Lưu trữ các trang web của người dùng.
+D. Kiểm tra và loại bỏ phần mềm độc hại trong các tệp được tải về.
+Lời giải: Modem điều chế và giải điều chế tín hiệu, giúp truyền dữ liệu số trên đường truyền của nhà cung cấp dịch vụ.
+
+Câu 4. Người kiểm thử phần mềm (tester) làm công việc chính nào sau đây?
+A. Đặt tên miền cho công ty.
+B. Bán phần mềm cho khách hàng.
+*C. Tìm lỗi của phần mềm trước khi đưa đến người dùng.
+D. Viết bài giới thiệu phần mềm trên các trang báo.
+Lời giải: Kiểm thử giúp phát hiện lỗi, bảo đảm phần mềm hoạt động đúng yêu cầu.
+
+Câu 5. Hành động nào sau đây vi phạm bản quyền phần mềm?
+A. Mua phần mềm từ trang chính thức của hãng.
+*B. Bẻ khoá một phần mềm thương mại để dùng mà không trả tiền.
+C. Dùng phần mềm miễn phí tải từ trang của nhà phát triển.
+D. Dùng phiên bản dùng thử trong thời hạn cho phép.
+Lời giải: Sử dụng phần mềm thương mại bị bẻ khoá là vi phạm bản quyền và dễ nhiễm mã độc.
+
+Câu 6. Nhà máy muốn lập trình cho cánh tay rô-bốt trên dây chuyền sản xuất. Nghề nào sau đây phù hợp nhất với công việc này?
+A. Biên tập viên báo điện tử.
+B. Thiết kế thời trang.
+C. Nhân viên tư vấn du lịch.
+*D. Lập trình thiết bị, tự động hoá.
+Lời giải: Lập trình điều khiển rô-bốt và thiết bị tự động thuộc lĩnh vực lập trình thiết bị, tự động hoá.
+
+Câu 7. Khi sử dụng máy tính ở phòng máy của trường để đăng nhập thư điện tử, trước khi rời đi em cần làm gì?
+*A. Đăng xuất tài khoản và không lưu mật khẩu.
+B. Lưu mật khẩu để lần sau vào nhanh hơn.
+C. Thu nhỏ cửa sổ trình duyệt.
+D. Để nguyên cho bạn khác dùng tiếp.
+Lời giải: Trên máy dùng chung, người sau có thể truy cập tài khoản nếu không đăng xuất.
+
+Câu 8. Khai báo margin: 20px; padding: 5px; áp dụng cho một khung. Khoảng cách từ viền khung đến phần tử kế bên do giá trị nào quyết định?
+A. Độ dày của viền
+*B. margin: 20px
+C. Tổng 25px của hai giá trị
+D. padding: 5px
+Lời giải: margin là lề ngoài, padding là khoảng cách bên trong từ nội dung đến viền.
+
+Câu 9. Công việc nào sau đây KHÓ bị AI thay thế nhất?
+A. Kiểm đếm sản phẩm trên dây chuyền.
+B. Trả lời các câu hỏi lặp lại về giờ mở cửa.
+*C. Tư vấn tâm lí cho học sinh gặp khó khăn.
+D. Nhập số liệu từ phiếu giấy vào bảng tính.
+Lời giải: Công việc cần sự thấu hiểu và cảm xúc của con người khó bị thay thế hơn những công việc lặp lại theo quy trình.
+
+Câu 10. Phát biểu nào sau đây đúng khi nói về Trí tuệ nhân tạo hẹp (AI hẹp)?
+A. Hiện nay mới chỉ có trong phim ảnh, chưa có trong thực tế.
+*B. Được thiết kế để thực hiện một hoặc một số nhiệm vụ cụ thể.
+C. Có thể tự giải quyết mọi loại công việc như con người.
+D. Có cảm xúc và ý thức giống như con người.
+Lời giải: AI hẹp chỉ thực hiện tốt những nhiệm vụ cụ thể như dịch máy, nhận dạng khuôn mặt. Các ứng dụng AI hiện nay đều thuộc loại này.
+
+Câu 11. Điểm khác nhau cơ bản giữa Hub và Switch là gì?
+A. Hub kết nối LAN với Internet, Switch thì không dùng trong LAN.
+B. Hub cấp tên miền, Switch cấp địa chỉ IP.
+*C. Hub gửi dữ liệu đến mọi cổng, Switch chỉ gửi đến cổng của thiết bị nhận.
+D. Hub dùng sóng vô tuyến, Switch dùng cáp quang.
+Lời giải: Switch "biết" thiết bị nào nối với cổng nào nên truyền dữ liệu hiệu quả hơn Hub.
+
+Câu 12. Tệp a.html có <h1>Trường em</h1> và khai báo h1 {color: green;} nhưng chữ vẫn màu đen. Nguyên nhân nào sau đây hợp lí nhất?
+A. Phần tử h1 không cho phép đổi màu.
+B. Trình duyệt không hỗ trợ màu xanh lá cây.
+*C. Khai báo CSS không được đặt trong phần tử style.
+D. Tệp có phần mở rộng .html.
+Lời giải: CSS viết trong trang phải nằm trong phần tử style, nếu không trình duyệt không hiểu đó là khai báo định dạng.
+
+Câu 13. Người quản trị và bảo trì hệ thống có nhiệm vụ nào sau đây?
+A. Viết bài quảng cáo cho sản phẩm mới.
+*B. Cài đặt, cập nhật và giám sát hoạt động của các máy chủ.
+C. Tìm kiếm khách hàng và đàm phán các hợp đồng bán hàng.
+D. Chụp ảnh sản phẩm để bán hàng.
+Lời giải: Người quản trị hệ thống bảo đảm máy chủ, phần mềm hệ thống hoạt động liên tục và an toàn.
+
+Câu 14. Khai báo CSS nào sau đây đặt cỡ chữ của đoạn văn là 20 pixel?
+A. p {font: size 20px;}
+B. p {size: 20px;}
+C. p {font-weight: 20px;}
+*D. p {font-size: 20px;}
+Lời giải: Thuộc tính font-size quy định cỡ chữ.
+
+Câu 15. Muốn trang được liên kết mở trong một thẻ (tab) mới, cần thêm thuộc tính nào sau đây vào phần tử a?
+A. href="_blank"
+B. target="_self"
+C. title="new"
+*D. target="_blank"
+Lời giải: target="_blank" yêu cầu trình duyệt mở liên kết trong thẻ hoặc cửa sổ mới.
+
+Câu 16. Trong cơ sở dữ liệu quan hệ, dữ liệu được tổ chức dưới dạng nào sau đây?
+A. Các đoạn video ngắn.
+*B. Các bảng có quan hệ với nhau.
+C. Các tệp âm thanh.
+D. Một văn bản dài duy nhất.
+Lời giải: Mỗi bảng gồm các hàng (bản ghi) và các cột (trường), các bảng liên kết với nhau qua khoá.
+
+Câu 17. Khi tranh luận trên mạng xã hội và nhận thấy người khác có ý kiến khác mình, em nên làm gì?
+*A. Trao đổi bằng lí lẽ, giữ thái độ tôn trọng.
+B. Đăng thông tin cá nhân của người đó.
+C. Rủ bạn bè cùng vào công kích người đó.
+D. Dùng lời lẽ nặng nề để người kia im lặng.
+Lời giải: Tôn trọng sự khác biệt và tranh luận bằng lí lẽ là cách ứng xử nhân văn.
+
+Câu 18. Tổ trưởng muốn chia sẻ một thư mục trong mạng LAN sao cho các thành viên xem được tài liệu nhưng không sửa hoặc xoá được. Tổ trưởng cần chia sẻ thư mục với quyền nào?
+*A. Chỉ đọc (Read).
+B. Không cấp quyền cho ai.
+C. Đọc và ghi (Read/Write).
+D. Chỉ quản trị viên được truy cập.
+Lời giải: Quyền chỉ đọc cho phép mở, xem tài liệu; quyền đọc và ghi cho phép cả sửa, xoá, thêm tệp.
+
+Câu 19. Hệ thống lọc thư rác tự cải thiện khi người dùng đánh dấu một thư là "thư rác". Dữ liệu người dùng cung cấp đóng vai trò gì?
+A. Là bản sao lưu dự phòng của các thư đã nhận được.
+B. Là tệp cài đặt của trình duyệt web.
+C. Là phần cứng bổ sung cho máy chủ.
+*D. Là dữ liệu giúp hệ thống học để phân loại tốt hơn.
+Lời giải: Mỗi lần đánh dấu là một dữ liệu có nhãn, giúp hệ thống học cách phân biệt thư rác và thư thường.
+
+Câu 20. Cho đoạn chương trình Python sau:
+```
+x = 3
+y = 6
+t = x
+x = y
+y = t
+print(x, y)
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+*A. 6 3
+B. 3 6
+C. 3 3
+D. 6 6
+Lời giải: Biến t giữ giá trị ban đầu của x, nhờ đó hai biến đổi giá trị cho nhau: x = 6, y = 3.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+def F(x, y):
+    if x > y:
+        return x - y
+    return x * y
+print(F(4, 3) + F(3, 4))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 24
+B. 7
+*C. 13
+D. 12
+Lời giải: F(4, 3) = 1; F(3, 4) = 12. Tổng là 13.
+
+Câu 22. Bảng tạo bởi đoạn mã sau có ô "Buổi sáng" chiếm mấy cột?
+```
+<table>
+  <tr><th colspan="3">Buổi sáng</th></tr>
+  <tr><td>Toán</td><td>Lí</td><td>Tin</td></tr>
+</table>
+```
+*A. 3 cột.
+B. 1 cột.
+C. 2 cột.
+D. 4 cột.
+Lời giải: colspan="3" làm cho ô kéo dài qua ba cột.
+
+Câu 23. Đoạn mã sau tạo ra bao nhiêu mục trong danh sách?
+```
+<ul>
+  <li>Bóng đá</li>
+  <li>Cầu lông</li>
+  <li>Bơi lội</li>
+</ul>
+```
+A. 3 mục, đánh số 1, 2, 3.
+B. 4 mục, có dấu đánh dấu ở đầu.
+*C. 3 mục, có dấu đánh dấu ở đầu.
+D. 1 mục gồm ba dòng.
+Lời giải: Mỗi phần tử li là một mục; ul tạo danh sách không đánh số.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+n = 472
+s = 0
+while n > 0:
+    s = s + n % 10
+    n = n // 10
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 3
+B. 2
+C. 47
+*D. 13
+Lời giải: Chương trình tính tổng các chữ số của 472: 2 + 7 + 4 = 13.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  div p {color: red;}
+  h2, h3 {color: blue;}
+</style>
+<h2>Nội quy</h2>
+<div>
+  <h3>Phần một</h3>
+  <p>Nội dung một</p>
+</div>
+<p>Nội dung hai</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Cả hai tiêu đề h2 và h3 đều có màu xanh dương. (Đ)
+b) Bộ chọn h2, h3 chỉ áp dụng cho phần tử h3 nằm trong h2. (S)
+c) Dòng "Nội dung một" có màu đỏ. (Đ)
+d) Nếu xoá chữ div trong bộ chọn div p thì cả hai đoạn văn đều có màu đỏ. (Đ)
+Lời giải:
+**a) Đúng.** Dấu phẩy nhóm hai bộ chọn h2 và h3 dùng chung khai báo.
+**b) Sai.** Quan hệ nằm trong được viết bằng dấu cách, không phải dấu phẩy.
+**c) Đúng.** Đây là phần tử p nằm trong div.
+**d) Đúng.** Khi đó bộ chọn p áp dụng cho mọi đoạn văn.
+
+Câu 2. Nhóm 4 học sinh ở các nơi khác nhau cùng làm báo cáo bằng dịch vụ lưu trữ đám mây. Trưởng nhóm tạo thư mục chung rồi chia sẻ cho các bạn. Có một số nhận định như sau:
+a) Dữ liệu được lưu trên máy chủ của nhà cung cấp dịch vụ. (Đ)
+b) Tài khoản dùng để lưu trữ đám mây không cần đặt mật khẩu mạnh. (S)
+c) Khi máy tính của trưởng nhóm tắt, các bạn khác không mở được tệp. (S)
+d) Trưởng nhóm có thể cấp quyền xem hoặc chỉnh sửa khác nhau cho từng người. (Đ)
+Lời giải:
+**a) Đúng.** Đây là đặc điểm của lưu trữ đám mây.
+**b) Sai.** Lộ tài khoản sẽ làm lộ, mất dữ liệu.
+**c) Sai.** Tệp nằm trên máy chủ đám mây, không phụ thuộc máy của trưởng nhóm.
+**d) Đúng.** Dịch vụ đám mây cho phép phân quyền khi chia sẻ.
+
+Câu 3. Trường học lưu kết quả học tập bằng ba bảng:
+- HOC_SINH(maHS, hoTen, lop)
+- MON(maMon, tenMon)
+- DIEM(maHS, maMon, hocKi, diem)
+Mỗi học sinh có một điểm tổng kết cho mỗi môn trong từng học kì. Có một số nhận định về cơ sở dữ liệu này:
+a) Khoá chính của bảng DIEM chỉ cần trường diem. (S)
+b) Nhập điểm cho một maHS chưa có trong bảng HOC_SINH là hợp lệ. (S)
+c) Câu truy vấn SELECT maHS FROM DIEM WHERE maMon = 'TIN' AND diem >= 8 đưa ra mã học sinh có điểm môn TIN từ 8 trở lên. (Đ)
+d) Sửa điểm bị nhập sai là thao tác cập nhật dữ liệu. (Đ)
+Lời giải:
+**a) Sai.** Nhiều học sinh có thể có cùng điểm.
+**b) Sai.** Vi phạm ràng buộc khoá ngoài.
+**c) Đúng.** Hai điều kiện nối bằng AND phải cùng thoả mãn.
+**d) Đúng.** Thêm, sửa, xoá là cập nhật dữ liệu.
+
+Câu 4. Hai bạn cùng được giao chỉnh sửa website của lớp trên Google Sites. Có một số nhận định như sau:
+a) Khi đang chỉnh sửa, người xem website thấy từng chữ vừa gõ. (S)
+b) Có thể xem trước trang trên giao diện điện thoại, máy tính bảng và máy tính. (Đ)
+c) Người chỉ có quyền xem thì không thay đổi được nội dung trang. (Đ)
+d) Xoá một trang con thì toàn bộ website bị xoá theo. (S)
+Lời giải:
+**a) Sai.** Người xem chỉ thấy phiên bản đã xuất bản.
+**b) Đúng.** Phần mềm có chức năng xem trước với nhiều loại thiết bị.
+**c) Đúng.** Quyền xem không bao gồm quyền chỉnh sửa.
+**d) Sai.** Chỉ trang đó và các trang con của nó bị xoá.
+

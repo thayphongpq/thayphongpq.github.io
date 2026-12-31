@@ -1,0 +1,273 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 33 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Ưu điểm của cáp quang so với cáp đồng xoắn đôi là gì?
+A. Dễ uốn gập, không bao giờ bị gãy.
+B. Vừa truyền dữ liệu vừa cấp điện mạnh cho thiết bị.
+*C. Truyền dữ liệu xa hơn, nhanh hơn và ít bị nhiễu điện từ.
+D. Giá lắp đặt luôn bằng không.
+Lời giải: Cáp quang dùng ánh sáng để truyền tín hiệu nên ít suy hao và không bị nhiễu điện từ.
+
+Câu 2. Bộ chọn div p {color: red;} áp dụng cho những phần tử nào sau đây?
+A. Các phần tử div nằm trong phần tử p.
+B. Các phần tử p đứng ngoài div.
+C. Tất cả phần tử div và tất cả phần tử p.
+*D. Các phần tử p nằm trong phần tử div.
+Lời giải: Dấu cách giữa hai bộ chọn chỉ phần tử con cháu nằm trong phần tử đứng trước.
+
+Câu 3. Bạn cùng lớp bị nhiều người dùng lời lẽ xúc phạm trên mạng. Việc làm nào sau đây thể hiện tính nhân văn?
+A. Nhấn thích các bình luận xúc phạm.
+B. Lập một tài khoản giả để xúc phạm lại những người đã bình luận xấu.
+*C. Động viên bạn và báo cho thầy cô hoặc người lớn để giúp đỡ.
+D. Khuyên bạn nên tự xem lại mình vì chắc bạn đã làm sai điều gì đó.
+Lời giải: Quan tâm, chia sẻ và tìm sự giúp đỡ phù hợp là cách ứng xử nhân văn khi có bắt nạt trực tuyến.
+
+Câu 4. Nhận định nào sau đây đúng về giao tiếp trong không gian mạng?
+A. Nói chuyện qua mạng không ảnh hưởng đến cảm xúc người khác.
+B. Mọi tài khoản trên mạng đều là người thật.
+C. Không cần giữ lịch sự vì không gặp mặt nhau.
+*D. Thông tin đã đăng có thể bị sao chép, lan truyền dù đã xoá.
+Lời giải: Người khác có thể đã lưu hoặc chụp màn hình, vì vậy cần cân nhắc trước khi đăng.
+
+Câu 5. Tính năng nào sau đây của phần mềm bản đồ thể hiện việc ứng dụng AI?
+A. Đổi đơn vị đo khoảng cách từ kilômét sang dặm trên bản đồ.
+*B. Dự đoán thời gian di chuyển dựa trên dữ liệu giao thông.
+C. Đổi màu nền bản đồ sang tối.
+D. Phóng to hoặc thu nhỏ bản đồ.
+Lời giải: Việc dự đoán dựa trên phân tích lượng lớn dữ liệu giao thông là ứng dụng của AI, học máy.
+
+Câu 6. Nguồn thông tin nào sau đây phù hợp để tìm hiểu ngành học và nhu cầu nhân lực Công nghệ thông tin?
+A. Bài đăng không rõ nguồn trên mạng xã hội.
+B. Quảng cáo "việc nhẹ lương cao" của người lạ.
+*C. Trang web chính thức của các trường và trang tuyển dụng uy tín.
+D. Bài viết quảng cáo cam kết có việc làm ngay mà không nêu tên đơn vị.
+Lời giải: Thông tin hướng nghiệp cần lấy từ các nguồn chính thống, đáng tin cậy.
+
+Câu 7. Một website vẫn truy cập được bằng địa chỉ IP nhưng không truy cập được bằng tên miền. Nguyên nhân có khả năng nhất là gì?
+*A. Hệ thống phân giải tên miền (DNS) gặp sự cố.
+B. Máy tính của người dùng đã hết dung lượng ổ đĩa.
+C. Dây mạng của người dùng bị đứt.
+D. Tệp HTML của trang web đã bị xoá khỏi máy chủ.
+Lời giải: Vẫn truy cập được bằng IP chứng tỏ đường truyền và máy chủ hoạt động; lỗi nằm ở việc chuyển tên miền thành IP.
+
+Câu 8. Tệp index.html và thư mục anh nằm trong cùng một thư mục; tệp hoa.jpg nằm trong thư mục anh. Đoạn mã nào sau đây viết trong index.html hiển thị đúng ảnh?
+A. <img src="../hoa.jpg">
+B. <img src="index/hoa.jpg">
+C. <img src="hoa.jpg/anh">
+*D. <img src="anh/hoa.jpg">
+Lời giải: Đường dẫn tương đối tính từ thư mục chứa trang web: vào thư mục anh rồi đến tệp hoa.jpg.
+
+Câu 9. Phần tử nào sau đây tạo một đường kẻ ngang trên trang web?
+A. <u>
+B. <line>
+C. <br>
+*D. <hr>
+Lời giải: hr tạo đường kẻ ngang phân tách nội dung.
+
+Câu 10. Mỗi ảnh có dung lượng 4 MB. Một thư mục còn trống 1 GB (1 GB = 1024 MB) chứa được tối đa bao nhiêu ảnh như vậy?
+A. 1024
+B. 250
+*C. 256
+D. 4096
+Lời giải: Số ảnh tối đa là 1024 : 4 = 256.
+
+Câu 11. Khi viết thư điện tử cho thầy cô, cách làm nào sau đây là phù hợp?
+*A. Ghi rõ tiêu đề, xưng hô lễ phép và kiểm tra lại trước khi gửi.
+B. Gửi liên tiếp nhiều thư giống nhau.
+C. Ghi tiêu đề thật dài, đưa toàn bộ nội dung thư vào phần tiêu đề.
+D. Để trống tiêu đề và nội dung, chỉ đính kèm tệp.
+Lời giải: Thư có tiêu đề rõ ràng, lời lẽ lễ phép giúp người nhận hiểu đúng và thể hiện sự tôn trọng.
+
+Câu 12. Việc nào sau đây thuộc công việc bảo trì PHẦN MỀM của người sửa chữa máy tính?
+*A. Cập nhật hệ điều hành và gỡ phần mềm độc hại.
+B. Kiểm tra và thay ổ cứng có nhiều vùng bị hỏng.
+C. Lắp thêm thanh RAM.
+D. Thay quạt tản nhiệt bị hỏng.
+Lời giải: Cập nhật, cài đặt, gỡ bỏ phần mềm là bảo trì phần mềm. Các việc còn lại liên quan đến phần cứng.
+
+Câu 13. Thuộc tính CSS nào sau đây dùng để chọn phông chữ?
+A. text-font
+*B. font-family
+C. font-size
+D. font-weight
+Lời giải: font-family khai báo tên phông chữ, ví dụ font-family: Arial, sans-serif;.
+
+Câu 14. Câu lệnh sau có tác dụng gì?
+```
+UPDATE HOC_SINH SET lop = '12A2' WHERE maHS = 'HS05'
+```
+A. Xoá học sinh có mã HS05 khỏi lớp 12A2.
+B. Thêm học sinh mới có mã HS05 vào lớp 12A2.
+*C. Đổi lớp của học sinh có mã HS05 thành 12A2.
+D. Hiển thị danh sách học sinh lớp 12A2.
+Lời giải: UPDATE sửa dữ liệu của các bản ghi thoả mãn điều kiện WHERE.
+
+Câu 15. Yêu cầu nào sau đây phù hợp nhất để giao cho công cụ AI tạo sinh thực hiện?
+A. Sao chép tệp từ thẻ nhớ sang máy tính.
+*B. Vẽ một bức tranh minh hoạ theo mô tả bằng lời.
+C. Kết nối máy in với máy tính.
+D. Tăng dung lượng ổ đĩa cứng.
+Lời giải: Tạo hình ảnh mới từ mô tả là khả năng điển hình của AI tạo sinh.
+
+Câu 16. Kẻ xấu dùng AI tạo video giả có khuôn mặt và giọng nói giống giám đốc công ty để lừa chuyển tiền. Công nghệ này thường được gọi là gì?
+*A. Deepfake.
+B. Backup.
+C. Firewall.
+D. Cookie.
+Lời giải: Deepfake dùng AI để tạo hình ảnh, âm thanh, video giả mạo rất giống người thật.
+
+Câu 17. Nghề nào sau đây KHÔNG thuộc nhóm nghề quản trị trong ngành Công nghệ thông tin?
+*A. Sửa chữa và bảo trì máy tính.
+B. Quản trị và bảo trì hệ thống.
+C. Quản trị cơ sở dữ liệu.
+D. Quản trị mạng.
+Lời giải: Sửa chữa và bảo trì máy tính thuộc nhóm nghề dịch vụ.
+
+Câu 18. Để bảng có đường viền ở cả bảng và từng ô, bộ chọn nào sau đây phù hợp với khai báo border: 1px solid black;?
+A. caption
+*B. table, th, td
+C. tr
+D. table
+Lời giải: Phải áp dụng viền cho cả table và các ô th, td.
+
+Câu 19. Trong dạy học, AI có thể hỗ trợ học sinh theo cách nào sau đây?
+A. Quyết định thay học sinh ngành học và trường đại học sẽ theo học.
+B. Thay học sinh ghi nhớ và hiểu bài.
+C. Tự động sửa điểm trong sổ điểm của trường.
+*D. Gợi ý bài tập phù hợp với kết quả học tập của từng học sinh.
+Lời giải: AI phân tích kết quả học tập để cá nhân hoá nội dung, nhưng không thay thế việc học và vai trò của thầy cô.
+
+Câu 20. Đoạn mã sau thiếu phần tử nào để tạo thành một bảng đúng cấu trúc?
+```
+<table>
+  <td>Họ tên</td><td>Lớp</td>
+</table>
+```
+A. <p> bao quanh bảng.
+B. <form> bao quanh các ô.
+C. <a> bao quanh các ô.
+*D. <tr> bao quanh các ô.
+Lời giải: Các ô td phải nằm trong một hàng được tạo bởi phần tử tr.
+
+Câu 21. Bảng KET_QUA có các trường: maHS, hoTen, lop, diemTin. Câu truy vấn sau cho kết quả là gì?
+```
+SELECT hoTen, diemTin
+FROM KET_QUA
+WHERE lop = '12A1' OR diemTin >= 8
+```
+A. Họ tên, điểm Tin học của học sinh lớp 12A1 có điểm từ 8 trở lên.
+B. Số học sinh lớp 12A1 có điểm Tin học từ 8 trở lên.
+*C. Họ tên, điểm Tin học của học sinh lớp 12A1 hoặc có điểm từ 8 trở lên.
+D. Họ tên của tất cả học sinh lớp 12A1.
+Lời giải: SELECT chọn các trường cần lấy, WHERE nêu điều kiện. AND yêu cầu thoả mãn đồng thời, OR chỉ cần thoả mãn ít nhất một điều kiện.
+
+Câu 22. Cho đoạn chương trình Python sau (L là danh sách số nguyên đã có dữ liệu):
+```
+m = L[0]
+for x in L:
+    if x < m:
+        m = x
+print(m)
+```
+Đoạn chương trình trên có chức năng nào sau đây?
+A. Sắp xếp danh sách L theo thứ tự tăng dần.
+*B. Tìm giá trị nhỏ nhất trong danh sách L.
+C. Tìm vị trí của phần tử nhỏ nhất trong danh sách L.
+D. Tìm giá trị lớn nhất trong danh sách L.
+Lời giải: Biến m được thay bằng x mỗi khi gặp phần tử nhỏ hơn.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+for i in range(1, 9):
+    if i % 3 == 0:
+        break
+    print(i, end=" ")
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+A. 1 2 3 4 5 6 7 8
+*B. 1 2
+C. 1 2 3
+D. 1 2 4 5 7 8
+Lời giải: Khi i = 3, điều kiện đúng nên lệnh break dừng vòng lặp; trước đó đã in 1 và 2.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+x = 3
+if x > 10:
+    y = x - 10
+elif x > 4:
+    y = x * 2
+else:
+    y = x + 1
+print(y)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 4
+B. 3
+C. 7
+D. 6
+Lời giải: x = 3 nên thực hiện nhánh y = x + 1, kết quả là 4.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  p {color: blue; font-size: 16px;}
+  .nhan {color: red;}
+  #cuoi {font-weight: bold;}
+</style>
+<h2>Thông báo</h2>
+<p>Học sinh nghỉ thứ bảy.</p>
+<p class="nhan">Đi học lại vào thứ hai.</p>
+<p id="cuoi">Trân trọng thông báo.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Dòng "Thông báo" có màu xanh dương. (S)
+b) Đoạn mã sử dụng cả bộ chọn phần tử, bộ chọn lớp và bộ chọn id. (Đ)
+c) Khai báo CSS trên áp dụng cho mọi trang của website. (S)
+d) Dòng "Đi học lại vào thứ hai." có cỡ chữ lớn hơn các dòng p khác. (S)
+Lời giải:
+**a) Sai.** "Thông báo" nằm trong h2, không áp dụng khai báo của p.
+**b) Đúng.** p là bộ chọn phần tử, .nhan là bộ chọn lớp, #cuoi là bộ chọn id.
+**c) Sai.** CSS viết trong phần tử style chỉ áp dụng cho trang chứa nó.
+**d) Sai.** Bộ chọn .nhan không đổi cỡ chữ nên cả ba dòng p đều là 16 pixel.
+
+Câu 2. Một văn phòng thay Hub cũ bằng Switch và thay một đoạn cáp đồng dài nối hai toà nhà bằng cáp quang. Có một số nhận định như sau:
+a) Switch gửi dữ liệu đến đúng thiết bị nhận, giảm lưu lượng thừa trong mạng. (Đ)
+b) Cáp quang chỉ dùng được cho khoảng cách dưới một mét. (S)
+c) Địa chỉ MAC gắn với thiết bị mạng do nhà sản xuất cấp. (Đ)
+d) Cáp quang truyền tín hiệu bằng ánh sáng nên ít bị nhiễu điện từ. (Đ)
+Lời giải:
+**a) Đúng.** Switch chuyển dữ liệu theo địa chỉ MAC.
+**b) Sai.** Cáp quang truyền được xa, có thể đến nhiều kilômét.
+**c) Đúng.** Mỗi card mạng có địa chỉ MAC riêng.
+**d) Đúng.** Đây là ưu điểm của cáp quang so với cáp đồng.
+
+Câu 3. Ban tổ chức giải bóng đá học sinh lưu dữ liệu bằng hai bảng:
+- DOI(maDoi, tenDoi, truong)
+- VAN_DONG_VIEN(maVDV, hoTen, namSinh, maDoi)
+Mỗi đội, mỗi vận động viên có một mã riêng; mỗi vận động viên chỉ thuộc một đội. Có một số nhận định như sau:
+a) Mỗi giá trị maDoi chỉ xuất hiện một lần trong bảng VAN_DONG_VIEN. (S)
+b) Câu truy vấn SELECT hoTen FROM VAN_DONG_VIEN WHERE namSinh = 2009 đưa ra tên vận động viên sinh năm 2009. (Đ)
+c) Phải nhập vận động viên trước rồi mới nhập đội của họ. (S)
+d) Trường maDoi trong bảng VAN_DONG_VIEN là khoá ngoài. (Đ)
+Lời giải:
+**a) Sai.** Một đội có nhiều vận động viên nên maDoi được lặp lại.
+**b) Đúng.** Điều kiện WHERE lọc theo năm sinh.
+**c) Sai.** Đội phải có trước để khoá ngoài maDoi tham chiếu được.
+**d) Đúng.** maDoi là khoá chính của bảng DOI.
+
+Câu 4. Phòng khám muốn đăng video hướng dẫn chăm sóc sức khoẻ và nhận câu hỏi của người bệnh qua website được tạo bằng phần mềm. Có một số nhận định như sau:
+a) Tệp video phải chuyển thành văn bản mới đưa lên trang được. (S)
+b) Cần thông báo mục đích thu thập thông tin cá nhân trong biểu mẫu. (Đ)
+c) Dùng biểu mẫu giúp thu thập câu hỏi theo cấu trúc thống nhất. (Đ)
+d) Có thể tải video lên YouTube rồi chèn vào trang. (Đ)
+Lời giải:
+**a) Sai.** Có thể chèn trực tiếp video.
+**b) Đúng.** Đây là yêu cầu bảo vệ dữ liệu cá nhân.
+**c) Đúng.** Các câu trả lời được lưu và tổng hợp dễ dàng.
+**d) Đúng.** Phần mềm tạo trang web hỗ trợ chèn video từ YouTube.
+

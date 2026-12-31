@@ -1,0 +1,243 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 05 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Bộ chọn div p {color: red;} áp dụng cho những phần tử nào sau đây?
+*A. Các phần tử p nằm trong phần tử div.
+B. Tất cả phần tử div và tất cả phần tử p.
+C. Các phần tử p đứng ngoài div.
+D. Chỉ phần tử p đầu tiên của trang.
+Lời giải: Dấu cách giữa hai bộ chọn chỉ phần tử con cháu nằm trong phần tử đứng trước.
+
+Câu 2. Trong lớp học trực tuyến, hành động nào sau đây thể hiện ứng xử có văn hoá?
+A. Mở nhạc lớn trong lúc thầy cô giảng bài.
+*B. Tắt micro khi người khác phát biểu và giơ tay khi muốn nói.
+C. Chia sẻ đường liên kết lớp học cho người lạ vào phá.
+D. Viết những câu không liên quan vào khung trò chuyện.
+Lời giải: Giữ trật tự, tôn trọng người nói là biểu hiện của ứng xử có văn hoá trong lớp học trực tuyến.
+
+Câu 3. Khi viết thư điện tử cho thầy cô, cách làm nào sau đây là phù hợp?
+*A. Ghi rõ tiêu đề, xưng hô lễ phép và kiểm tra lại trước khi gửi.
+B. Dùng nhiều từ viết tắt và tiếng lóng.
+C. Ghi tiêu đề thật dài, đưa toàn bộ nội dung thư vào phần tiêu đề.
+D. Dùng nhiều màu chữ và biểu tượng cảm xúc để thư thêm sinh động.
+Lời giải: Thư có tiêu đề rõ ràng, lời lẽ lễ phép giúp người nhận hiểu đúng và thể hiện sự tôn trọng.
+
+Câu 4. Phần tử nào sau đây cho phép nhúng một trang web khác (ví dụ bản đồ) vào trang đang xem?
+A. <label>
+*B. <iframe>
+C. <table>
+D. <head>
+Lời giải: iframe tạo khung hiển thị nội dung của một trang web khác.
+
+Câu 5. Phần tử nào sau đây dùng để xuống dòng mà không tạo đoạn văn mới?
+A. <p>
+B. <hr>
+*C. <br>
+D. <b>
+Lời giải: br ngắt dòng; hr tạo đường kẻ ngang; p tạo đoạn văn mới.
+
+Câu 6. Để chữ "Tin học" hiển thị vừa in đậm vừa in nghiêng, đoạn mã nào sau đây viết đúng quy tắc lồng nhau?
+A. <b><i>Tin học</b></i>
+B. <b>Tin học<i></b></i>
+*C. <b><i>Tin học</i></b>
+D. <bi>Tin học</bi>
+Lời giải: Thẻ mở sau phải được đóng trước: thẻ i nằm hoàn toàn trong thẻ b
+
+Câu 7. Khai báo margin: 20px; padding: 5px; áp dụng cho một khung. Khoảng cách từ viền khung đến phần tử kế bên do giá trị nào quyết định?
+A. Độ dày của viền
+*B. margin: 20px
+C. padding: 5px
+D. Tổng 25px của hai giá trị
+Lời giải: margin là lề ngoài, padding là khoảng cách bên trong từ nội dung đến viền.
+
+Câu 8. Hệ thống nào sau đây là một ví dụ về ứng dụng của Trí tuệ nhân tạo?
+A. Máy tính cầm tay thực hiện phép nhân.
+B. Đồng hồ báo thức đổ chuông vào giờ đã hẹn.
+C. Quạt điện có hẹn giờ tắt.
+*D. Phần mềm nhận dạng khuôn mặt để mở khoá điện thoại.
+Lời giải: Nhận dạng khuôn mặt cần khả năng nhận thức hình ảnh và học từ dữ liệu. Các thiết bị còn lại chỉ làm theo thao tác đã định sẵn.
+
+Câu 9. Dữ liệu nào sau đây phù hợp để huấn luyện hệ thống dự đoán lượng điện tiêu thụ của một khu dân cư?
+A. Bản đồ các tuyến xe buýt của thành phố khác.
+B. Số trang của các cuốn sách trong thư viện.
+*C. Lượng tiêu thụ theo từng ngày kèm nhiệt độ trong nhiều năm.
+D. Danh sách các bài hát được yêu thích trong khu dân cư.
+Lời giải: Dữ liệu huấn luyện phải liên quan đến đại lượng cần dự đoán, đủ nhiều và tin cậy.
+
+Câu 10. Dự báo thời tiết có sử dụng AI thường chính xác hơn chủ yếu vì lí do nào sau đây?
+A. AI chỉ dựa vào kinh nghiệm dân gian.
+B. AI chỉ sử dụng dữ liệu của đúng một ngày nên tính toán rất nhanh.
+*C. AI phân tích được lượng lớn dữ liệu khí tượng để tìm quy luật.
+D. AI thay đổi được nhiệt độ của khí quyển.
+Lời giải: Điểm mạnh của AI là xử lí nhanh khối dữ liệu lớn và phát hiện quy luật để dự đoán.
+
+Câu 11. Ưu điểm của cáp quang so với cáp đồng xoắn đôi là gì?
+A. Giá lắp đặt luôn bằng không.
+*B. Truyền dữ liệu xa hơn, nhanh hơn và ít bị nhiễu điện từ.
+C. Vừa truyền dữ liệu vừa cấp điện mạnh cho thiết bị.
+D. Không cần thiết bị chuyển đổi tín hiệu.
+Lời giải: Cáp quang dùng ánh sáng để truyền tín hiệu nên ít suy hao và không bị nhiễu điện từ.
+
+Câu 12. Ứng dụng chụp ảnh một bảng hiệu tiếng nước ngoài rồi hiển thị nghĩa tiếng Việt. Ứng dụng này kết hợp những lĩnh vực AI nào sau đây?
+A. Nhận dạng tiếng nói và nhận dạng khuôn mặt.
+B. Rô-bốt và nhận dạng vân tay.
+C. Quản trị mạng và cơ sở dữ liệu.
+*D. Thị giác máy tính và xử lí ngôn ngữ tự nhiên.
+Lời giải: Đọc chữ từ ảnh thuộc thị giác máy tính, dịch nghĩa thuộc xử lí ngôn ngữ tự nhiên.
+
+Câu 13. Thứ tự ưu tiên nào sau đây của các cách chọn trong CSS là từ cao đến thấp?
+*A. Bộ chọn id, bộ chọn lớp, bộ chọn phần tử.
+B. Bộ chọn phần tử, bộ chọn lớp, bộ chọn id.
+C. Bộ chọn lớp, bộ chọn id, bộ chọn phần tử.
+D. Bộ chọn id, bộ chọn phần tử, bộ chọn lớp.
+Lời giải: Bộ chọn id có trọng số cao nhất, tiếp theo là lớp, thấp nhất là phần tử.
+
+Câu 14. Một học sinh nhờ AI viết đoạn chương trình rồi dùng ngay. Việc nào sau đây học sinh nên làm trước khi sử dụng?
+A. Đổi tên các biến trong chương trình để trông khác bản gốc.
+B. Xoá hết chú thích để chương trình ngắn hơn.
+C. In chương trình ra giấy rồi nộp.
+*D. Đọc hiểu và chạy thử chương trình với nhiều bộ dữ liệu.
+Lời giải: Mã do AI tạo ra có thể có lỗi, vì vậy cần đọc hiểu và kiểm thử.
+
+Câu 15. Khai báo CSS nào sau đây đặt cỡ chữ của đoạn văn là 20 pixel?
+*A. p {font-size: 20px;}
+B. p {font: size 20px;}
+C. p {font-weight: 20px;}
+D. p {text-size: 20px;}
+Lời giải: Thuộc tính font-size quy định cỡ chữ.
+
+Câu 16. Để hạn chế người lạ xem được bài đăng cá nhân trên mạng xã hội, em nên làm gì?
+A. Đổi ảnh đại diện mỗi ngày.
+B. Dùng nhiều biểu tượng cảm xúc.
+C. Đăng bài vào ban đêm.
+*D. Đặt chế độ chỉ bạn bè xem được.
+Lời giải: Cài đặt quyền riêng tư giúp kiểm soát ai xem được nội dung của mình.
+
+Câu 17. Khi điện thoại kết nối với tai nghe không dây trong khoảng cách vài mét, kiểu kết nối nào sau đây thường được sử dụng?
+A. Cáp quang.
+B. Vệ tinh.
+C. Cáp đồng trục.
+*D. Bluetooth.
+Lời giải: Bluetooth là kết nối không dây tầm ngắn, thường dùng cho tai nghe, chuột, bàn phím, loa.
+
+Câu 18. Phương án nào sau đây mô tả đúng về học máy?
+A. Con người học cách sử dụng máy tính qua sách hướng dẫn.
+B. Máy tính tự lắp thêm bộ nhớ để chạy nhanh hơn.
+*C. Máy tính rút ra quy luật từ dữ liệu để dự đoán hoặc ra quyết định.
+D. Lập trình viên viết sẵn câu trả lời cho mọi tình huống.
+Lời giải: Học máy giúp máy tính học từ dữ liệu mà không cần lập trình sẵn cho từng trường hợp cụ thể.
+
+Câu 19. Modem có chức năng nào sau đây?
+A. Tìm kiếm các trang web theo từ khoá mà người dùng đã nhập vào.
+B. Kiểm tra và loại bỏ phần mềm độc hại trong các tệp được tải về.
+*C. Chuyển đổi tín hiệu giữa đường truyền của nhà cung cấp và tín hiệu số.
+D. Phân giải tên miền thành địa chỉ IP.
+Lời giải: Modem điều chế và giải điều chế tín hiệu, giúp truyền dữ liệu số trên đường truyền của nhà cung cấp dịch vụ.
+
+Câu 20. Cách viết nào sau đây là một chú thích trong HTML, không hiển thị trên trang web?
+A. # Phần giới thiệu
+B. <p>Phần giới thiệu</p>
+C. // Phần giới thiệu
+*D. <!-- Phần giới thiệu -->
+Lời giải: Chú thích HTML đặt giữa <!-- và -->. Kí hiệu /* */ là chú thích của CSS.
+
+Câu 21. Phát biểu nào sau đây đúng về địa chỉ IP?
+A. Địa chỉ IP là tên gọi khác của địa chỉ thư điện tử người dùng.
+*B. Mỗi thiết bị cần có địa chỉ IP để trao đổi dữ liệu trên Internet.
+C. Địa chỉ IP là tên do người dùng đặt cho trang web.
+D. Địa chỉ IP là mật khẩu của mạng Wi-Fi.
+Lời giải: Địa chỉ IP dùng để định danh và định vị thiết bị trong mạng, nhờ đó gói tin được chuyển đến đúng nơi.
+
+Câu 22. Cặp thẻ nào sau đây tạo một đoạn văn bản?
+A. <img> và </img>
+*B. <p> và </p>
+C. <br> và </br>
+D. <tr> và </tr>
+Lời giải: Phần tử p (paragraph) tạo đoạn văn.
+
+Câu 23. Một ứng dụng đèn pin yêu cầu quyền truy cập danh bạ và tin nhắn. Em nên làm gì?
+*A. Từ chối cấp quyền và cân nhắc gỡ ứng dụng.
+B. Cấp mọi quyền để đèn sáng hơn.
+C. Gửi danh bạ cho nhà phát triển qua thư.
+D. Giới thiệu ứng dụng cho tất cả bạn bè.
+Lời giải: Quyền truy cập không liên quan đến chức năng là dấu hiệu ứng dụng thu thập dữ liệu trái phép.
+
+Câu 24. Một website vẫn truy cập được bằng địa chỉ IP nhưng không truy cập được bằng tên miền. Nguyên nhân có khả năng nhất là gì?
+*A. Hệ thống phân giải tên miền (DNS) gặp sự cố.
+B. Máy tính của người dùng đã hết dung lượng ổ đĩa.
+C. Máy chủ web đã bị tắt.
+D. Bàn phím của người dùng bị hỏng.
+Lời giải: Vẫn truy cập được bằng IP chứng tỏ đường truyền và máy chủ hoạt động; lỗi nằm ở việc chuyển tên miền thành IP.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  body {background-color: lightyellow;}
+  h1 {color: green; text-align: center;}
+  #tacgia {font-style: italic; color: gray;}
+</style>
+<h1>Quê hương em</h1>
+<img src="bien.jpg" width="600" height="300" alt="Cảnh biển">
+<p id="tacgia">Ảnh: Lê Văn A</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Bộ chọn #tacgia áp dụng cho phần tử có id="tacgia". (Đ)
+b) Ảnh hiển thị có chiều cao gấp đôi chiều rộng. (S)
+c) Trang web có màu nền vàng nhạt. (Đ)
+d) Dòng "Ảnh: Lê Văn A" được in đậm. (S)
+Lời giải:
+**a) Đúng.** Dấu # là kí hiệu của bộ chọn id.
+**b) Sai.** Rộng 600, cao 300 nên chiều rộng gấp đôi chiều cao.
+**c) Đúng.** background-color của body là lightyellow.
+**d) Sai.** font-style: italic là in nghiêng.
+
+Câu 2. Trang tra cứu của thư viện có đoạn mã sau:
+```
+<form action="timkiem.php">
+  Tên sách: <input type="text" name="ten"><br>
+  Thể loại:
+  <select name="loai">
+    <option value="kh">Khoa học</option>
+    <option value="vh" selected>Văn học</option>
+    <option value="ls">Lịch sử</option>
+  </select><br>
+  <input type="submit" value="Tìm kiếm">
+</form>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Người dùng có thể gõ thêm một thể loại mới vào danh sách. (S)
+b) Nhãn của nút gửi là "submit". (S)
+c) Khi mở trang, thể loại được chọn sẵn là "Văn học". (Đ)
+d) Danh sách thể loại có bốn lựa chọn. (S)
+Lời giải:
+**a) Sai.** select chỉ cho chọn trong các option có sẵn.
+**b) Sai.** Nhãn lấy từ thuộc tính value.
+**c) Đúng.** Thuộc tính selected đặt lựa chọn mặc định.
+**d) Sai.** Có ba phần tử option.
+
+Câu 3. Phòng thực hành của trường có 36 máy tính nối dây vào cùng một mạng LAN bằng Switch. Mạng được kết nối Internet qua Router của nhà cung cấp dịch vụ. Có một số nhận định như sau:
+a) Các máy tính trong phòng có thể chia sẻ tệp cho nhau khi mất kết nối Internet. (Đ)
+b) Để dùng chung một máy in, có thể kết nối máy in vào mạng và chia sẻ. (Đ)
+c) Mỗi máy tính trong phòng phải có một tên miền riêng mới truy cập được web. (S)
+d) Mỗi máy tính cần có địa chỉ IP để trao đổi dữ liệu trong mạng. (Đ)
+Lời giải:
+**a) Đúng.** Chia sẻ trong LAN không cần Internet.
+**b) Đúng.** Chia sẻ tài nguyên là lợi ích của mạng LAN.
+**c) Sai.** Thiết bị cần địa chỉ IP, không cần tên miền.
+**d) Đúng.** Địa chỉ IP định danh thiết bị trong mạng.
+
+Câu 4. Cửa hàng trực tuyến dùng AI để gợi ý sản phẩm dựa trên lịch sử mua hàng của khách. Có một số nhận định như sau:
+a) Cửa hàng cần thông báo và xin phép khi thu thập dữ liệu của khách. (Đ)
+b) Gợi ý có thể thay đổi khi thói quen của khách thay đổi. (Đ)
+c) Hệ thống này sử dụng kĩ thuật nhận dạng khuôn mặt. (S)
+d) Hệ thống thể hiện khả năng học từ dữ liệu. (Đ)
+Lời giải:
+**a) Đúng.** Đây là yêu cầu bảo vệ dữ liệu cá nhân.
+**b) Đúng.** Hệ thống cập nhật theo dữ liệu mới.
+**c) Sai.** Hệ thống dùng lịch sử giao dịch, không dùng hình ảnh khuôn mặt.
+**d) Đúng.** Hệ thống tìm ra sở thích từ lịch sử của khách.
+

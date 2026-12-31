@@ -1,0 +1,262 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 26 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Mạng nào sau đây là mạng LAN?
+A. Mạng kết nối các trường đại học trên nhiều quốc gia.
+B. Mạng kết nối các chi nhánh ngân hàng ở nhiều tỉnh.
+*C. Mạng kết nối các máy tính trong một phòng thực hành.
+D. Mạng Internet toàn cầu.
+Lời giải: LAN là mạng cục bộ, kết nối các thiết bị trong phạm vi nhỏ như phòng, toà nhà, trường học.
+
+Câu 2. Khai báo CSS nào sau đây làm cho chữ in đậm?
+A. color: bold;
+B. font-style: bold;
+C. text-decoration: bold;
+*D. font-weight: bold;
+Lời giải: font-weight quy định độ đậm, font-style quy định kiểu nghiêng.
+
+Câu 3. Trong biểu mẫu HTML, phần tử nào sau đây tạo ô nhập văn bản một dòng?
+*A. <input type="text">
+B. <textarea>
+C. <input type="submit">
+D. <input type="radio">
+Lời giải: input kiểu text tạo ô nhập một dòng; textarea tạo vùng nhập nhiều dòng.
+
+Câu 4. Để gộp hai cột kề nhau của một hàng trong bảng thành một ô, cần dùng thuộc tính nào sau đây của phần tử td?
+A. cols="2"
+*B. colspan="2"
+C. rowspan="2"
+D. width="2"
+Lời giải: colspan gộp các ô theo chiều ngang (nhiều cột), rowspan gộp theo chiều dọc (nhiều hàng).
+
+Câu 5. Trong bộ giao thức TCP/IP, giao thức TCP có vai trò nào sau đây?
+A. Xoá phần mềm độc hại trên máy tính.
+*B. Bảo đảm dữ liệu được truyền đầy đủ, đúng thứ tự.
+C. Cấp tên miền cho các máy chủ web.
+D. Gán địa chỉ cho từng thiết bị khi tham gia vào mạng.
+Lời giải: TCP chia dữ liệu thành gói tin, đánh số, kiểm tra và yêu cầu gửi lại khi có lỗi. Tìm đường đi là việc của IP.
+
+Câu 6. Nhà máy muốn lập trình cho cánh tay rô-bốt trên dây chuyền sản xuất. Nghề nào sau đây phù hợp nhất với công việc này?
+A. Thiết kế thời trang.
+B. Biên tập viên báo điện tử.
+C. Quản trị mạng xã hội.
+*D. Lập trình thiết bị, tự động hoá.
+Lời giải: Lập trình điều khiển rô-bốt và thiết bị tự động thuộc lĩnh vực lập trình thiết bị, tự động hoá.
+
+Câu 7. Ưu điểm nào sau đây thuộc về mạng không dây so với mạng có dây?
+A. Tốc độ không thay đổi dù thiết bị ở xa hay ở gần điểm phát sóng.
+B. Không cần mật khẩu trong mọi trường hợp.
+*C. Người dùng có thể di chuyển trong vùng phủ sóng mà vẫn kết nối.
+D. Luôn an toàn hơn mạng có dây.
+Lời giải: Mạng không dây linh hoạt về vị trí, nhưng dễ bị nhiễu và cần được bảo mật tốt.
+
+Câu 8. Đặc điểm nào sau đây phân biệt AI tạo sinh với công cụ tìm kiếm thông thường?
+*A. Tạo ra nội dung mới dựa trên những gì đã học từ dữ liệu.
+B. Chỉ sắp xếp các tệp theo thứ tự bảng chữ cái.
+C. Chỉ sao chép nguyên văn nội dung có sẵn trên một trang web duy nhất.
+D. Chỉ hoạt động khi máy tính không nối mạng.
+Lời giải: Công cụ tìm kiếm trả về thông tin đã có; AI tạo sinh tạo ra văn bản, hình ảnh, mã nguồn,... mới.
+
+Câu 9. Tài khoản mạng xã hội của em bị người khác chiếm và nhắn tin vay tiền bạn bè. Việc nào sau đây cần làm ngay?
+A. Nhờ bạn bè cho kẻ đó vay tiền trước.
+*B. Báo cho bạn bè biết và thực hiện khôi phục tài khoản.
+C. Chờ vài tuần xem có gì xảy ra không.
+D. Chỉ đổi ảnh đại diện của tài khoản đang bị chiếm giữ.
+Lời giải: Cảnh báo bạn bè giúp ngăn thiệt hại; khôi phục tài khoản và đổi mật khẩu để giành lại quyền kiểm soát.
+
+Câu 10. Hai hệ thống: (1) nhận dạng chữ viết tay trên phong bì; (2) bật đèn khi trời tối nhờ cảm biến ánh sáng với ngưỡng đặt sẵn. Nhận định nào sau đây đúng?
+*A. Chỉ hệ thống (1) là ứng dụng AI.
+B. Cả hai hệ thống đều không phải là ứng dụng AI.
+C. Chỉ hệ thống (2) là ứng dụng AI.
+D. Cả hai hệ thống đều là ứng dụng AI.
+Lời giải: Nhận dạng chữ viết tay cần học từ dữ liệu. Hệ thống (2) chỉ so sánh với một ngưỡng cố định.
+
+Câu 11. Bộ chọn CSS nào sau đây chọn các phần tử có thuộc tính class="quantrong"?
+A. @quantrong
+B. *quantrong
+C. quantrong
+*D. .quantrong
+Lời giải: Bộ chọn lớp bắt đầu bằng dấu chấm, bộ chọn id bắt đầu bằng dấu #.
+
+Câu 12. Việc nào sau đây giúp giảm nguy cơ bị lừa đảo bằng giọng nói giả do AI tạo ra?
+A. Tắt chuông điện thoại rồi chuyển tiền.
+B. Gửi ảnh căn cước cho người gọi.
+C. Làm theo ngay vì giọng nói rất giống người quen.
+*D. Gọi lại số quen thuộc của người đó để xác minh.
+Lời giải: Cần xác minh qua một kênh liên lạc khác, không cung cấp thông tin hoặc chuyển tiền khi chưa xác minh.
+
+Câu 13. Một nhà máy dùng camera và phần mềm AI để phát hiện sản phẩm bị nứt, vỡ. Lĩnh vực AI nào sau đây được sử dụng trực tiếp trong tình huống này?
+A. Chatbot.
+B. Nhận dạng tiếng nói.
+*C. Thị giác máy tính.
+D. Dịch máy.
+Lời giải: Hệ thống phân tích hình ảnh từ camera nên thuộc lĩnh vực thị giác máy tính.
+
+Câu 14. Người làm nghề phát triển phần mềm cần có khả năng nào sau đây?
+*A. Tư duy lôgic và sử dụng thành thạo ngôn ngữ lập trình.
+B. Thương lượng giá và chốt hợp đồng mua bán nhà đất.
+C. Có giọng hát hay.
+D. Vẽ chân dung bằng sơn dầu.
+Lời giải: Tư duy lôgic, thiết kế thuật toán và kĩ năng lập trình là yêu cầu cơ bản của nghề.
+
+Câu 15. Đoạn mã nào sau đây tạo liên kết đến trang https://moet.gov.vn?
+A. <a>https://moet.gov.vn</a>
+B. <a src="https://moet.gov.vn">Xem trang</a>
+*C. <a href="https://moet.gov.vn">Xem trang</a>
+D. <a title="https://moet.gov.vn">Xem trang</a>
+Lời giải: Phần tử a tạo siêu liên kết, thuộc tính href cho biết địa chỉ của trang đích.
+
+Câu 16. Nghề nào sau đây thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin?
+*A. Sửa chữa và bảo trì máy tính.
+B. Quản trị cơ sở dữ liệu.
+C. Quản trị và bảo trì hệ thống.
+D. Bảo mật hệ thống thông tin.
+Lời giải: Người làm nghề sửa chữa và bảo trì máy tính cung cấp dịch vụ kĩ thuật trực tiếp cho khách hàng.
+
+Câu 17. Trước khi đăng ảnh chụp chung với bạn bè lên mạng xã hội, em nên làm gì?
+*A. Hỏi ý kiến những người có trong ảnh.
+B. Ghi số điện thoại của các bạn dưới ảnh.
+C. Chọn ảnh bạn bè trông xấu nhất cho vui.
+D. Đăng ngay vì ảnh nằm trong điện thoại của mình.
+Lời giải: Mỗi người có quyền đối với hình ảnh của mình, cần được sự đồng ý trước khi đăng.
+
+Câu 18. Quản trị nhóm trao đổi của lớp nên làm gì khi có thành viên liên tục đăng nội dung quảng cáo?
+A. Công khai thông tin cá nhân của thành viên đó.
+B. Đăng quảng cáo nhiều hơn để đáp trả.
+C. Giải tán nhóm ngay lập tức.
+*D. Nhắc nhở lịch sự và nêu lại quy định của nhóm.
+Lời giải: Nhắc nhở rõ ràng, lịch sự theo quy định chung là cách xử lí có văn hoá.
+
+Câu 19. Biện pháp nào sau đây giúp khôi phục cơ sở dữ liệu khi máy chủ bị hỏng ổ cứng?
+A. Đặt tên bảng bằng chữ in hoa.
+*B. Có bản sao lưu dữ liệu định kì ở nơi khác.
+C. Cho mọi người dùng quyền quản trị.
+D. Đổi màu giao diện phần mềm.
+Lời giải: Sao lưu định kì ở thiết bị khác giúp khôi phục dữ liệu khi có sự cố phần cứng.
+
+Câu 20. Bảng XE(maXe, bienSo, hangXe) có maXe và bienSo đều không trùng nhau giữa các xe. Phát biểu nào sau đây đúng?
+A. Khoá chính phải gồm cả ba trường.
+B. Bắt buộc chọn hangXe làm khoá chính.
+*C. Có thể chọn maXe hoặc bienSo làm khoá chính.
+D. Bảng này không thể có khoá chính.
+Lời giải: Cả maXe và bienSo đều xác định duy nhất một xe nên đều có thể được chọn.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+for i in range(1, 7):
+    if i % 3 == 0:
+        break
+    print(i, end=" ")
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+A. 1 2 3
+*B. 1 2
+C. 1 2 3 4 5 6
+D. 1 2 4 5
+Lời giải: Khi i = 3, điều kiện đúng nên lệnh break dừng vòng lặp; trước đó đã in 1 và 2.
+
+Câu 22. Đoạn mã sau hiển thị chữ "Khai giảng" có đặc điểm nào?
+```
+<style>
+  #kg {border-style: dotted; font-size: 32px;}
+</style>
+<p id="kg">Khai giảng</p>
+```
+A. Cỡ chữ 32 pixel, viền nét đứt.
+B. Cỡ chữ 32 pixel, viền nét liền.
+*C. Cỡ chữ 32 pixel, viền dạng chấm.
+D. Cỡ chữ mặc định, viền dạng chấm.
+Lời giải: dotted là viền dạng chấm, solid là nét liền, dashed là nét đứt.
+
+Câu 23. Cho đoạn chương trình Python sau (L là danh sách số nguyên đã có dữ liệu):
+```
+d = 0
+for x in L:
+    if x >= 5:
+        d = d + 1
+print(d)
+```
+Đoạn chương trình trên có chức năng nào sau đây?
+A. Tính tổng các phần tử có giá trị từ 5 trở lên trong danh sách L.
+B. Đếm số phần tử nhỏ hơn 5 trong danh sách L.
+C. Tìm vị trí của số 5 trong danh sách L.
+*D. Đếm số phần tử có giá trị từ 5 trở lên trong danh sách L.
+Lời giải: Biến d tăng 1 mỗi khi gặp phần tử có giá trị từ 5 trở lên.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+p = 1
+for i in range(4):
+    p = p * 2
+print(p)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 32
+*B. 16
+C. 8
+D. 17
+Lời giải: Biến p được nhân với 2 đúng 4 lần nên p = 2^4 = 16.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  .khung {border: 3px dashed green; padding: 10px; background-color: yellow;}
+</style>
+<div class="khung">
+  <h3>Ngày hội đọc sách</h3>
+  <p>Thời gian: 7 giờ 30</p>
+</div>
+<p>Mời các bạn tham gia.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Muốn viền nét liền phải đổi 3px thành solid. (S)
+b) Có thể áp dụng định dạng này cho phần tử khác bằng cách thêm class="khung". (Đ)
+c) Chữ trong khung có màu vàng. (S)
+d) Đường viền của khung là nét đứt, màu xanh lá cây. (Đ)
+Lời giải:
+**a) Sai.** Phải đổi dashed thành solid; 3px là độ dày viền.
+**b) Đúng.** Bộ chọn lớp dùng được cho nhiều phần tử.
+**c) Sai.** background-color là màu nền; màu chữ vẫn là màu mặc định.
+**d) Đúng.** dashed là nét đứt, green là xanh lá cây.
+
+Câu 2. Gia đình bạn Dũng có một thiết bị do nhà mạng lắp đặt, vừa kết nối Internet vừa phát Wi-Fi. Tầng ba của nhà sóng rất yếu. Có một số nhận định như sau:
+a) Thiết bị này tích hợp chức năng của Router và Access Point. (Đ)
+b) Đặt mật khẩu Wi-Fi mạnh làm vùng phủ sóng rộng hơn. (S)
+c) Muốn điện thoại bắt được Wi-Fi, cần cắm dây mạng vào điện thoại. (S)
+d) Lắp thêm một Access Point ở tầng ba giúp cải thiện sóng. (Đ)
+Lời giải:
+**a) Đúng.** Router kết nối Internet, Access Point phát Wi-Fi.
+**b) Sai.** Mật khẩu giúp bảo mật, không ảnh hưởng đến vùng phủ sóng.
+**c) Sai.** Wi-Fi là kết nối không dây.
+**d) Đúng.** Access Point mở rộng vùng phủ sóng.
+
+Câu 3. Trường học lưu kết quả học tập bằng ba bảng:
+- HOC_SINH(maHS, hoTen, lop)
+- MON(maMon, tenMon)
+- DIEM(maHS, maMon, hocKi, diem)
+Mỗi học sinh có một điểm tổng kết cho mỗi môn trong từng học kì. Có một số nhận định sau:
+a) Khoá chính của bảng DIEM gồm ba trường maHS, maMon, hocKi. (Đ)
+b) Để đưa ra tên môn học và điểm của học sinh, chỉ cần bảng DIEM. (S)
+c) Sửa điểm bị nhập sai là thao tác cập nhật dữ liệu. (Đ)
+d) Khoá chính của bảng DIEM chỉ cần trường diem. (S)
+Lời giải:
+**a) Đúng.** Bộ ba này xác định duy nhất một điểm tổng kết.
+**b) Sai.** Tên môn nằm ở bảng MON.
+**c) Đúng.** Thêm, sửa, xoá là cập nhật dữ liệu.
+**d) Sai.** Nhiều học sinh có thể có cùng điểm.
+
+Câu 4. Hai bạn cùng được giao chỉnh sửa website của trường trên Google Sites. Có một số nhận định như sau:
+a) Khi đang chỉnh sửa, người xem website thấy từng chữ vừa gõ. (S)
+b) Chủ sở hữu có thể cấp quyền chỉnh sửa cho hai bạn. (Đ)
+c) Hai bạn phải dùng chung một máy tính mới cùng chỉnh sửa được. (S)
+d) Có thể xem trước trang trên giao diện điện thoại, máy tính bảng và máy tính. (Đ)
+Lời giải:
+**a) Sai.** Người xem chỉ thấy phiên bản đã xuất bản.
+**b) Đúng.** Google Sites hỗ trợ cộng tác và phân quyền.
+**c) Sai.** Có thể cùng chỉnh sửa trực tuyến trên các máy khác nhau.
+**d) Đúng.** Phần mềm có chức năng xem trước với nhiều loại thiết bị.
+

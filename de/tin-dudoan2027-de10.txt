@@ -1,0 +1,262 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 10 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đoạn mã nào sau đây tạo nút gửi biểu mẫu có nhãn là "Đăng kí"?
+A. <submit>Đăng kí</submit>
+B. <input type="text" value="Đăng kí">
+C. <input type="reset" value="Đăng kí">
+*D. <input type="submit" value="Đăng kí">
+Lời giải: Kiểu submit tạo nút gửi dữ liệu, nhãn hiển thị trên nút lấy từ thuộc tính value.
+
+Câu 2. Khai báo CSS nào sau đây làm cho chữ in nghiêng?
+A. font-weight: italic;
+B. font-family: italic;
+*C. font-style: italic;
+D. text-decoration: italic;
+Lời giải: font-style nhận các giá trị normal, italic, oblique.
+
+Câu 3. Việc nào sau đây thể hiện cách sử dụng AI tạo sinh có trách nhiệm trong học tập?
+A. Dùng AI làm bài kiểm tra khi giáo viên không cho phép.
+B. Chép câu trả lời của AI mà không đọc lại.
+C. Nhờ AI viết toàn bộ bài luận rồi thay một số từ để giáo viên không phát hiện.
+*D. Dùng AI để gợi ý ý tưởng, tự viết bài và ghi rõ phần có AI hỗ trợ.
+Lời giải: Sử dụng AI cần trung thực, tuân thủ quy định và hiểu rõ nội dung mình nộp.
+
+Câu 4. Internet vạn vật (IoT) được hiểu là gì?
+A. Mạng xã hội dành riêng cho người dùng thiết bị điện tử thông minh.
+B. Một loại cáp mạng tốc độ cao.
+C. Phần mềm soạn thảo văn bản trực tuyến.
+*D. Mạng lưới các thiết bị có thể thu thập và trao đổi dữ liệu với nhau.
+Lời giải: IoT kết nối các đồ vật, cảm biến, thiết bị để thu thập, trao đổi dữ liệu và tự động thực hiện công việc.
+
+Câu 5. Giao thức nào sau đây được dùng để gửi thư điện tử?
+A. HTTP.
+*B. SMTP.
+C. DHCP.
+D. DNS.
+Lời giải: SMTP là giao thức gửi thư điện tử. POP3 và IMAP dùng để nhận thư.
+
+Câu 6. Trợ lí ảo trên điện thoại chuyển lời nói của người dùng thành văn bản. Việc này thuộc kĩ thuật nào sau đây?
+A. Định vị toàn cầu.
+B. Nén tệp âm thanh.
+*C. Nhận dạng tiếng nói.
+D. Nhận dạng khuôn mặt.
+Lời giải: Chuyển tín hiệu âm thanh lời nói thành văn bản là nhận dạng tiếng nói.
+
+Câu 7. Nhận định nào sau đây đúng về tác động của AI đối với việc làm?
+*A. Nhiều công việc lặp lại được tự động hoá, đồng thời xuất hiện những nghề mới.
+B. Các công việc cần thấu hiểu cảm xúc sẽ bị thay thế trước những công việc lặp lại.
+C. AI chỉ thay thế những công việc cần sự đồng cảm.
+D. Người lao động không cần học thêm kĩ năng mới.
+Lời giải: AI làm thay đổi cơ cấu việc làm: một số công việc lặp lại được tự động hoá và có thêm những nghề mới.
+
+Câu 8. Bộ chọn CSS nào sau đây chọn các phần tử có thuộc tính class="noibat"?
+A. @noibat
+B. #noibat
+*C. .noibat
+D. noibat
+Lời giải: Bộ chọn lớp bắt đầu bằng dấu chấm, bộ chọn id bắt đầu bằng dấu #.
+
+Câu 9. Khi tranh luận trên mạng xã hội và nhận thấy người khác có ý kiến khác mình, em nên làm gì?
+*A. Trao đổi bằng lí lẽ, giữ thái độ tôn trọng.
+B. Lập nhiều tài khoản để phản đối.
+C. Dùng lời lẽ nặng nề để người kia im lặng.
+D. Rủ bạn bè cùng vào công kích người đó.
+Lời giải: Tôn trọng sự khác biệt và tranh luận bằng lí lẽ là cách ứng xử nhân văn.
+
+Câu 10. Khi sử dụng máy tính ở phòng máy của trường để đăng nhập thư điện tử, trước khi rời đi em cần làm gì?
+A. Để nguyên cho bạn khác dùng tiếp.
+*B. Đăng xuất tài khoản và không lưu mật khẩu.
+C. Chỉ tắt màn hình.
+D. Lưu mật khẩu để lần sau vào nhanh hơn.
+Lời giải: Trên máy dùng chung, người sau có thể truy cập tài khoản nếu không đăng xuất.
+
+Câu 11. Bạn cùng lớp nhờ em bình chọn giúp trong một cuộc thi trên mạng, liên kết yêu cầu đăng nhập lại Facebook ở một trang lạ. Em nên làm gì?
+A. Đăng nhập để bình chọn rồi đổi ảnh đại diện sau.
+B. Đăng nhập ngay để ủng hộ bạn.
+C. Chia sẻ liên kết cho cả lớp.
+*D. Không đăng nhập ở trang lạ và hỏi lại bạn.
+Lời giải: Trang lạ yêu cầu đăng nhập có thể là trang giả để đánh cắp tài khoản.
+
+Câu 12. Hành động nào sau đây vi phạm bản quyền phần mềm?
+A. Dùng phần mềm nguồn mở theo đúng giấy phép.
+*B. Bẻ khoá một phần mềm thương mại để dùng mà không trả tiền.
+C. Mua phần mềm từ trang chính thức của hãng.
+D. Dùng phần mềm miễn phí tải từ trang của nhà phát triển.
+Lời giải: Sử dụng phần mềm thương mại bị bẻ khoá là vi phạm bản quyền và dễ nhiễm mã độc.
+
+Câu 13. Phần mềm tự động tóm tắt một bài báo dài thành vài câu là ứng dụng thuộc lĩnh vực nào sau đây?
+A. Nhận dạng vân tay.
+B. Rô-bốt.
+C. Thị giác máy tính.
+*D. Xử lí ngôn ngữ tự nhiên.
+Lời giải: Tóm tắt văn bản đòi hỏi máy tính xử lí và hiểu ngôn ngữ của con người.
+
+Câu 14. Trong phần tử form, thuộc tính action có ý nghĩa gì?
+*A. Địa chỉ nơi tiếp nhận và xử lí dữ liệu của biểu mẫu.
+B. Số ô nhập trong biểu mẫu.
+C. Danh sách các ô bắt buộc phải nhập trong biểu mẫu.
+D. Màu nền của biểu mẫu.
+Lời giải: Khi người dùng gửi biểu mẫu, dữ liệu được chuyển đến địa chỉ ghi trong action.
+
+Câu 15. Để hệ thống AI nhận dạng được các loài chim từ ảnh chụp, việc chuẩn bị nào sau đây là quan trọng nhất?
+*A. Thu thập nhiều ảnh có chất lượng, ghi đúng tên loài.
+B. Chọn một ảnh thật đẹp cho mỗi loài.
+C. Tăng độ sáng của màn hình máy tính.
+D. Đổi tên tất cả các tệp ảnh thành chữ in hoa.
+Lời giải: Chất lượng của hệ thống học từ dữ liệu phụ thuộc vào lượng dữ liệu đủ lớn, đa dạng và được gắn nhãn đúng.
+
+Câu 16. Lĩnh vực nào sau đây của Trí tuệ nhân tạo giúp máy tính nhận biết và hiểu nội dung của ảnh chụp từ camera?
+A. Xử lí ngôn ngữ tự nhiên.
+B. Quản trị cơ sở dữ liệu.
+C. Nhận dạng tiếng nói.
+*D. Thị giác máy tính.
+Lời giải: Thị giác máy tính nghiên cứu việc thu nhận, xử lí và hiểu thông tin từ hình ảnh.
+
+Câu 17. Phần tử nào sau đây chỉ gồm thẻ mở, KHÔNG có thẻ đóng?
+A. <p>
+B. <a>
+*C. <img>
+D. <form>
+Lời giải: img, br, hr, input là các phần tử không có nội dung và không có thẻ đóng.
+
+Câu 18. Đoạn CSS sau có tác dụng gì?
+```
+a:hover {color: red;}
+```
+A. Đổi màu nền của toàn trang thành đỏ khi nhấn vào liên kết.
+*B. Đổi màu liên kết thành đỏ khi di chuyển con trỏ chuột vào.
+C. Mọi liên kết luôn có màu đỏ.
+D. Xoá liên kết khi nhấn chuột.
+Lời giải: hover là lớp giả, áp dụng khi con trỏ chuột nằm trên phần tử.
+
+Câu 19. Switch chuyển dữ liệu đến đúng thiết bị nhận trong mạng LAN dựa vào thông tin nào sau đây?
+A. Tên người dùng.
+B. Tên miền.
+*C. Địa chỉ MAC.
+D. Địa chỉ email.
+Lời giải: Switch lưu địa chỉ MAC của thiết bị ở từng cổng để gửi dữ liệu đến đúng cổng.
+
+Câu 20. Để chia sẻ một thư mục trong mạng LAN, cần thực hiện các thao tác: (1) Chọn người dùng hoặc nhóm được chia sẻ; (2) Mở ứng dụng quản lí tệp, tìm thư mục; (3) Nhấn Share để hoàn tất; (4) Thiết lập quyền truy cập. Thứ tự nào sau đây là đúng?
+A. (2), (3), (4), (1).
+*B. (2), (1), (4), (3).
+C. (1), (2), (3), (4).
+D. (3), (2), (1), (4).
+Lời giải: Tìm thư mục, chọn người được chia sẻ, đặt quyền cho người đó rồi nhấn Share để hoàn tất.
+
+Câu 21. Bảng tạo bởi đoạn mã sau có ô "Buổi sáng" chiếm mấy cột?
+```
+<table>
+  <tr><th colspan="3">Buổi sáng</th></tr>
+  <tr><td>Toán</td><td>Lí</td><td>Tin</td></tr>
+</table>
+```
+A. 1 cột.
+B. 2 cột.
+*C. 3 cột.
+D. 4 cột.
+Lời giải: colspan="3" làm cho ô kéo dài qua ba cột.
+
+Câu 22. Vai trò nào sau đây KHÔNG phải của Router?
+*A. Lưu trữ nội dung của các trang web.
+B. Tìm đường chuyển tiếp gói tin.
+C. Kết nối các mạng khác nhau.
+D. Kết nối mạng LAN với Internet.
+Lời giải: Nội dung trang web được lưu trên máy chủ web.
+
+Câu 23. Đoạn mã sau hiển thị số thứ tự của các mục như thế nào?
+```
+<ol start="3">
+  <li>Toán</li>
+  <li>Tin học</li>
+</ol>
+```
+*A. 3. và 4.
+B. 3. và 3.
+C. 1. và 2.
+D. Dấu chấm tròn ở đầu mỗi mục.
+Lời giải: Thuộc tính start quy định số bắt đầu của danh sách có thứ tự.
+
+Câu 24. Đoạn mã sau hiển thị chữ "Xin chào" với màu nào?
+```
+<style>
+  p {color: blue;}
+  #dau {color: red;}
+</style>
+<p id="dau">Xin chào</p>
+```
+A. Đen.
+*B. Đỏ.
+C. Tím.
+D. Xanh dương.
+Lời giải: Bộ chọn id có độ ưu tiên cao hơn bộ chọn phần tử nên khai báo màu đỏ được áp dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Câu lạc bộ Âm nhạc của một trường THPT tạo trang đăng kí tham gia bằng đoạn mã HTML sau:
+```
+<form action="dangki.php">
+  <h3>Đăng kí câu lạc bộ</h3>
+  Họ tên: <input type="text" name="ten"><br>
+  Khối:
+  <input type="radio" name="khoi" value="10"> 10
+  <input type="radio" name="khoi" value="11"> 11
+  <input type="radio" name="khoi" value="12"> 12<br>
+  <input type="submit" value="Gửi đăng kí">
+</form>
+```
+Có một số ý kiến về đoạn mã trên như sau:
+a) Ô nhập họ tên chỉ cho phép nhập văn bản trên một dòng. (Đ)
+b) Người dùng có thể chọn đồng thời khối 10 và khối 11. (S)
+c) Để có thêm lựa chọn nhiều môn yêu thích cùng lúc, nên dùng các phần tử input kiểu radio cùng name. (S)
+d) Nhãn hiển thị trên nút gửi là "Gửi đăng kí". (Đ)
+Lời giải:
+**a) Đúng.** input kiểu text tạo ô nhập một dòng.
+**b) Sai.** Các nút radio có cùng name nên chỉ chọn được một.
+**c) Sai.** Muốn chọn nhiều mục phải dùng kiểu checkbox.
+**d) Đúng.** Nhãn của nút submit lấy từ thuộc tính value.
+
+Câu 2. Để liên kết trong trang nổi bật hơn, bạn Trang viết đoạn mã sau:
+```
+<style>
+  a {color: green; text-decoration: none;}
+  a:hover {color: red; text-decoration: underline;}
+</style>
+<p>Tham khảo tại <a href="https://moet.gov.vn">trang của Bộ</a>.</p>
+<p>Liên hệ <a href="lienhe.html">nhà trường</a>.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Liên kết "nhà trường" mở tệp lienhe.html nằm cùng thư mục với trang hiện tại. (Đ)
+b) Khi chưa trỏ chuột, các liên kết có màu xanh lá cây và không gạch chân. (Đ)
+c) Khi trỏ chuột vào "nhà trường", dòng chữ này có màu đỏ và gạch chân. (Đ)
+d) Khi trỏ chuột vào "trang của Bộ", cả hai liên kết cùng đổi sang màu đỏ. (S)
+Lời giải:
+**a) Đúng.** href="lienhe.html" là đường dẫn tương đối trong cùng thư mục.
+**b) Đúng.** Khai báo của bộ chọn a áp dụng cho mọi liên kết.
+**c) Đúng.** Lớp giả hover áp dụng khi con trỏ chuột nằm trên liên kết.
+**d) Sai.** hover chỉ áp dụng cho liên kết đang được trỏ chuột.
+
+Câu 3. Bạn Tuấn nhập địa chỉ https://thuvien.edu.vn vào trình duyệt để đọc sách trực tuyến. Có một số nhận định về quá trình này như sau:
+a) Dữ liệu trao đổi giữa trình duyệt và trang web này được mã hoá. (Đ)
+b) Mọi gói tin của trang web bắt buộc đi theo cùng một đường. (S)
+c) Dữ liệu trang web được chia thành các gói tin khi truyền. (Đ)
+d) Giao thức IP có nhiệm vụ yêu cầu gửi lại những gói tin bị mất. (S)
+Lời giải:
+**a) Đúng.** Địa chỉ dùng giao thức https.
+**b) Sai.** Các gói tin có thể đi theo những đường khác nhau.
+**c) Đúng.** TCP chia dữ liệu thành các gói tin.
+**d) Sai.** Đây là nhiệm vụ của TCP; IP phụ trách địa chỉ và định tuyến.
+
+Câu 4. Thành phố thử nghiệm xe buýt tự lái trên một tuyến đường ngắn. Xe dùng camera, cảm biến và phần mềm AI để nhận biết biển báo, tránh vật cản. Có một số nhận định như sau:
+a) Cần có quy định rõ về trách nhiệm khi xảy ra sự cố. (Đ)
+b) Xe chỉ cần bản đồ in trên giấy để tự di chuyển. (S)
+c) Camera và cảm biến giúp xe nhận thức môi trường xung quanh. (Đ)
+d) Xe tự lái không bao giờ gây tai nạn. (S)
+Lời giải:
+**a) Đúng.** Đây là vấn đề pháp lí khi ứng dụng AI.
+**b) Sai.** Xe cần dữ liệu số và cảm biến theo thời gian thực.
+**c) Đúng.** Đây là nguồn dữ liệu đầu vào của hệ thống.
+**d) Sai.** Hệ thống vẫn có thể gặp lỗi hoặc tình huống chưa lường trước.
+

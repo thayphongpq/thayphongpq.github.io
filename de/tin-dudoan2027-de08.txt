@@ -1,0 +1,251 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 08 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Khai báo CSS trong phần tử style đặt ở phần head của một trang HTML có phạm vi áp dụng nào sau đây?
+A. Mọi trang web trên Internet.
+B. Chỉ các trang được mở sau trang đó.
+*C. Chỉ trong trang HTML đó.
+D. Chỉ một phần tử duy nhất.
+Lời giải: CSS trong viết trong style chỉ có tác dụng với trang chứa nó; muốn dùng chung thì viết CSS ngoài.
+
+Câu 2. Trong giao thông, đèn tín hiệu thông minh ứng dụng AI khác đèn tín hiệu thông thường ở điểm nào?
+A. Sử dụng điện để phát sáng.
+*B. Điều chỉnh thời gian đèn theo lưu lượng xe thực tế.
+C. Được đặt tại các giao lộ.
+D. Đổi màu theo bảng thời gian do nhân viên cài đặt sẵn.
+Lời giải: Hệ thống AI phân tích dữ liệu từ camera, cảm biến để thay đổi thời gian đèn cho phù hợp.
+
+Câu 3. Trong nông nghiệp, ứng dụng nào sau đây sử dụng Trí tuệ nhân tạo?
+A. Máy bơm nước bật khi người dùng nhấn công tắc.
+B. Đèn chiếu sáng nhà kính bật lúc 18 giờ hằng ngày.
+*C. Hệ thống phân tích ảnh lá cây để phát hiện sâu bệnh.
+D. Bảng ghi tên các loại phân bón.
+Lời giải: Hệ thống cần nhận dạng hình ảnh và học từ dữ liệu lá cây khoẻ, lá cây bị bệnh.
+
+Câu 4. Giao thức nào sau đây được dùng để truyền tệp giữa các máy tính trong mạng?
+*A. FTP.
+B. SMTP.
+C. DNS.
+D. DHCP.
+Lời giải: FTP (File Transfer Protocol) là giao thức truyền tệp.
+
+Câu 5. Khi dùng chatbot AI để hỏi về một vấn đề sức khoẻ, cách làm nào sau đây là phù hợp?
+A. Đăng ngay câu trả lời lên mạng xã hội như ý kiến chuyên gia.
+B. Tin tưởng hoàn toàn vì chatbot được huấn luyện từ nhiều dữ liệu.
+C. Cung cấp mật khẩu tài khoản để chatbot trả lời chính xác hơn.
+*D. Kiểm tra lại câu trả lời bằng các nguồn thông tin đáng tin cậy.
+Lời giải: Chatbot có thể đưa ra thông tin sai hoặc đã cũ, người dùng cần đối chiếu với nguồn đáng tin cậy.
+
+Câu 6. Khai báo CSS nào sau đây làm bo tròn các góc của khung?
+*A. border-radius: 10px;
+B. padding: 10px;
+C. border-style: 10px;
+D. border-width: 10px;
+Lời giải: border-radius quy định bán kính bo tròn của các góc.
+
+Câu 7. Phòng họp của công ty chỉ có dây mạng. Muốn nhiều điện thoại trong phòng truy cập được mạng, nên lắp thêm thiết bị nào sau đây?
+A. Ổ cứng ngoài.
+B. Bộ chia tín hiệu âm thanh.
+C. Hub.
+*D. Access Point.
+Lời giải: Điện thoại và máy tính bảng kết nối bằng Wi-Fi nên cần Access Point phát sóng.
+
+Câu 8. Vai trò nào sau đây KHÔNG phải của giao thức TCP?
+A. Yêu cầu gửi lại gói tin bị mất.
+B. Chia dữ liệu thành các gói tin.
+*C. Tìm đường đi cho gói tin qua các mạng.
+D. Ghép các gói tin theo đúng thứ tự ở nơi nhận.
+Lời giải: Tìm đường đi (định tuyến) cho gói tin là nhiệm vụ của giao thức IP.
+
+Câu 9. Sử dụng mạng xã hội quá nhiều mỗi ngày có thể gây ra hậu quả nào sau đây đối với học sinh?
+A. Cải thiện thị lực.
+*B. Giảm thời gian học tập, ngủ và giao tiếp trực tiếp.
+C. Tự động nâng cao kết quả học tập.
+D. Giúp cơ thể khoẻ mạnh hơn mà không cần vận động.
+Lời giải: Lạm dụng mạng xã hội ảnh hưởng đến sức khoẻ, học tập và các mối quan hệ trực tiếp.
+
+Câu 10. Nhận định nào sau đây đúng về giao tiếp trong không gian mạng?
+A. Nói chuyện qua mạng không ảnh hưởng đến cảm xúc người khác.
+B. Mọi tài khoản trên mạng đều là người thật.
+*C. Thông tin đã đăng có thể bị sao chép, lan truyền dù đã xoá.
+D. Xoá bài đăng thì chắc chắn không còn ai có được nội dung.
+Lời giải: Người khác có thể đã lưu hoặc chụp màn hình, vì vậy cần cân nhắc trước khi đăng.
+
+Câu 11. Phần tử nào sau đây tạo ô nhập mật khẩu, các kí tự gõ vào được che đi?
+*A. <input type="password">
+B. <input type="secret">
+C. <input type="hidden">
+D. <password>
+Lời giải: Kiểu password hiển thị kí tự dưới dạng dấu chấm hoặc dấu sao.
+
+Câu 12. Hành vi nào sau đây là bắt nạt trực tuyến?
+A. Từ chối lời mời kết bạn của người lạ.
+*B. Lập nhóm để chế giễu ngoại hình của một bạn.
+C. Báo cáo bài đăng có nội dung lừa đảo.
+D. Góp ý riêng cho bạn về bài tập.
+Lời giải: Bắt nạt trực tuyến là dùng mạng để làm tổn thương, xúc phạm, đe doạ người khác, thường lặp đi lặp lại.
+
+Câu 13. Muốn trang được liên kết mở trong một thẻ (tab) mới, cần thêm thuộc tính nào sau đây vào phần tử a?
+A. open="new"
+*B. target="_blank"
+C. href="_blank"
+D. target="_self"
+Lời giải: target="_blank" yêu cầu trình duyệt mở liên kết trong thẻ hoặc cửa sổ mới.
+
+Câu 14. Nguy cơ nào sau đây liên quan trực tiếp đến việc các hệ thống AI thu thập nhiều dữ liệu của người dùng?
+A. Màn hình máy tính bị giảm độ phân giải.
+B. Bàn phím bị thay đổi cách bố trí phím.
+C. Tệp HTML không mở được bằng trình duyệt.
+*D. Quyền riêng tư của người dùng bị xâm phạm.
+Lời giải: Dữ liệu cá nhân được thu thập nhiều có thể bị lộ hoặc bị sử dụng sai mục đích.
+
+Câu 15. Khi trích dẫn nội dung từ Internet vào bài báo cáo, em cần làm gì?
+*A. Ghi rõ nguồn và tên tác giả của nội dung.
+B. Không cần làm gì vì thông tin trên mạng là của chung.
+C. Đổi vài từ rồi coi là của mình.
+D. Ghi chung "nguồn: Internet" cho mọi nội dung.
+Lời giải: Ghi rõ nguồn thể hiện sự trung thực và tôn trọng quyền tác giả.
+
+Câu 16. Các việc sau nằm trong quá trình xây dựng hệ thống AI nhận dạng rác thải: (1) Thử nghiệm với ảnh mới; (2) Thu thập và gắn nhãn ảnh; (3) Đưa vào sử dụng; (4) Huấn luyện bằng ảnh đã gắn nhãn. Thứ tự nào sau đây hợp lí?
+A. (3), (2), (4), (1).
+B. (4), (2), (1), (3).
+C. (1), (2), (3), (4).
+*D. (2), (4), (1), (3).
+Lời giải: Chuẩn bị dữ liệu, huấn luyện, thử nghiệm đánh giá rồi mới đưa vào sử dụng.
+
+Câu 17. Khai báo nào sau đây tạo đường viền nét liền, dày 1 pixel, màu xanh dương?
+A. border: 1px dashed blue;
+*B. border: 1px solid blue;
+C. margin: 1px solid blue;
+D. outline-blue: 1px;
+Lời giải: border lần lượt nhận độ dày, kiểu nét và màu của đường viền.
+
+Câu 18. Hệ thống gọi điện tự động của bưu điện nghe được yêu cầu của khách và trả lời bằng lời nói. Hệ thống KHÔNG cần đến khả năng nào sau đây?
+A. Chuyển văn bản thành giọng nói.
+B. Xử lí ngôn ngữ tự nhiên.
+*C. Nhận dạng khuôn mặt.
+D. Nhận dạng tiếng nói.
+Lời giải: Cuộc gọi thoại không có hình ảnh nên không cần nhận dạng khuôn mặt.
+
+Câu 19. Một toà nhà có hai mạng LAN riêng ở tầng 1 và tầng 2. Muốn các máy tính ở hai mạng trao đổi dữ liệu với nhau, cần thiết bị nào sau đây để kết nối hai mạng?
+*A. Router.
+B. Máy quét.
+C. Máy in 3D.
+D. Bàn phím không dây.
+Lời giải: Router kết nối các mạng khác nhau và chuyển tiếp gói tin giữa chúng.
+
+Câu 20. Một ảnh gốc rộng 800 pixel, cao 600 pixel được chèn bằng <img src="bien.jpg" width="400">. Ảnh hiển thị cao bao nhiêu pixel?
+A. 600
+B. 400
+C. 800
+*D. 300
+Lời giải: Khi chỉ đặt width, trình duyệt giữ nguyên tỉ lệ: 400 × 600 : 800 = 300 pixel.
+
+Câu 21. Tổ trưởng muốn chia sẻ một thư mục trong mạng LAN sao cho các thành viên xem được tài liệu nhưng không sửa hoặc xoá được. Tổ trưởng cần chia sẻ thư mục với quyền nào?
+A. Không cấp quyền cho ai.
+*B. Chỉ đọc (Read).
+C. Chỉ quản trị viên được truy cập.
+D. Đọc và ghi (Read/Write).
+Lời giải: Quyền chỉ đọc cho phép mở, xem tài liệu; quyền đọc và ghi cho phép cả sửa, xoá, thêm tệp.
+
+Câu 22. Đoạn mã sau hiển thị khung có màu chữ và màu nền như thế nào?
+```
+<p style="color: white; background-color: navy;">Thông báo nghỉ lễ</p>
+```
+A. Chữ xanh đậm, nền trắng.
+B. Chữ và nền đều màu trắng.
+C. Chữ trắng, viền xanh đậm, nền trắng.
+*D. Chữ trắng, nền xanh đậm.
+Lời giải: color là màu chữ, background-color là màu nền.
+
+Câu 23. Phần tử nào sau đây tạo danh sách KHÔNG có thứ tự (mỗi mục có kí hiệu đánh dấu ở đầu)?
+A. <dl>
+B. <tr>
+*C. <ul>
+D. <ol>
+Lời giải: ul tạo danh sách không có thứ tự, ol tạo danh sách có thứ tự, li tạo từng mục.
+
+Câu 24. Đoạn mã sau thiếu phần tử nào để tạo thành một bảng đúng cấu trúc?
+```
+<table>
+  <td>Họ tên</td><td>Lớp</td>
+</table>
+```
+*A. <tr> bao quanh các ô.
+B. <a> bao quanh các ô.
+C. <p> bao quanh bảng.
+D. <li> bao quanh các ô.
+Lời giải: Các ô td phải nằm trong một hàng được tạo bởi phần tử tr.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một trang giới thiệu đặc sản địa phương có đoạn mã sau:
+```
+<h1>Bún quậy</h1>
+<img src="anh/bunquay.jpg" alt="Tô bún quậy" width="400">
+<h2>Nguyên liệu</h2>
+<ul>
+  <li>Bún tươi</li>
+  <li>Chả cá</li>
+  <li>Tôm</li>
+</ul>
+<a href="cachlam.html" target="_blank">Xem cách làm</a>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Nhấn vào "Xem cách làm" thì trang mới mở ngay trong tab hiện tại. (S)
+b) Tệp ảnh bunquay.jpg nằm trong thư mục anh, cùng cấp với tệp HTML. (Đ)
+c) Đổi cặp thẻ ul thành ol thì các nguyên liệu được đánh số thứ tự. (Đ)
+d) Các nguyên liệu được đánh số 1, 2, 3. (S)
+Lời giải:
+**a) Sai.** target="_blank" mở trang trong thẻ mới.
+**b) Đúng.** Đường dẫn anh/bunquay.jpg tính từ thư mục chứa tệp HTML.
+**c) Đúng.** ol tạo danh sách có thứ tự.
+**d) Sai.** ul tạo danh sách không có thứ tự, mỗi mục có dấu đánh dấu.
+
+Câu 2. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  p {color: blue; font-size: 16px;}
+  .nhan {color: red;}
+  #cuoi {font-weight: bold;}
+</style>
+<h2>Thông báo</h2>
+<p>Học sinh nghỉ thứ bảy.</p>
+<p class="nhan">Đi học lại vào thứ hai.</p>
+<p id="cuoi">Trân trọng thông báo.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Dòng "Trân trọng thông báo." được in đậm và có màu xanh dương. (Đ)
+b) Dòng "Đi học lại vào thứ hai." có cỡ chữ lớn hơn các dòng p khác. (S)
+c) Khai báo CSS trên áp dụng cho mọi trang của website. (S)
+d) Dòng "Đi học lại vào thứ hai." có màu đỏ. (Đ)
+Lời giải:
+**a) Đúng.** Phần tử là p nên có màu xanh dương, đồng thời có id="cuoi" nên in đậm.
+**b) Sai.** Bộ chọn .nhan không đổi cỡ chữ nên cả ba dòng p đều là 16 pixel.
+**c) Sai.** CSS viết trong phần tử style chỉ áp dụng cho trang chứa nó.
+**d) Đúng.** Bộ chọn lớp .nhan có độ ưu tiên cao hơn bộ chọn p.
+
+Câu 3. Trong mạng LAN của cơ quan, chị Hoa chia sẻ thư mục KEHOACH trên máy tính của mình cho nhóm A với quyền chỉ đọc (Read) và cho nhóm B với quyền đọc, ghi (Read/Write). Có một số nhận định như sau:
+a) Khi tắt máy tính của chị, các nhóm vẫn truy cập được thư mục như bình thường. (S)
+b) Thành viên nhóm A xoá được tệp trong thư mục. (S)
+c) Thành viên nhóm B có thể thêm tệp mới vào thư mục. (Đ)
+d) Để mở được thư mục này, máy tính của các nhóm bắt buộc phải có kết nối Internet. (S)
+Lời giải:
+**a) Sai.** Thư mục nằm trên máy tính của chị nên máy phải hoạt động.
+**b) Sai.** Xoá tệp cần có quyền ghi.
+**c) Đúng.** Quyền Read/Write cho phép thêm, sửa, xoá.
+**d) Sai.** Chỉ cần kết nối trong mạng LAN.
+
+Câu 4. Bệnh viện dự định dùng hệ thống AI hỗ trợ phát hiện gãy xương từ ảnh X-quang. Hệ thống được huấn luyện bằng hàng nghìn ảnh đã có kết luận của bác sĩ. Có một số nhận định như sau:
+a) Ảnh và thông tin của người bệnh cần được bảo mật. (Đ)
+b) Đây là một hệ thống AI tổng quát. (S)
+c) Hệ thống có thể tự phát hiện mọi loại bệnh dù chưa từng được huấn luyện. (S)
+d) Hệ thống ứng dụng lĩnh vực thị giác máy tính. (Đ)
+Lời giải:
+**a) Đúng.** Dữ liệu sức khoẻ là dữ liệu cá nhân nhạy cảm.
+**b) Sai.** Hệ thống chỉ làm một nhiệm vụ cụ thể nên là AI hẹp.
+**c) Sai.** AI hẹp chỉ thực hiện nhiệm vụ đã được huấn luyện.
+**d) Đúng.** Hệ thống phân tích hình ảnh.
+

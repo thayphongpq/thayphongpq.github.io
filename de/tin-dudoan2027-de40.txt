@@ -1,0 +1,265 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 40 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Bộ chọn nào sau đây áp dụng định dạng cho đồng thời các phần tử h1, h2 và h3?
+A. h1#h2#h3 {color: navy;}
+*B. h1, h2, h3 {color: navy;}
+C. h1.h2.h3 {color: navy;}
+D. h1 h2 h3 {color: navy;}
+Lời giải: Dấu phẩy dùng để nhóm nhiều bộ chọn có cùng khai báo; dấu cách biểu thị quan hệ chứa nhau.
+
+Câu 2. Bảng XE(maXe, bienSo, hangXe) có maXe và bienSo đều không trùng nhau giữa các xe. Phát biểu nào sau đây đúng?
+A. Khoá chính phải gồm cả ba trường.
+B. Bảng này không thể có khoá chính.
+*C. Có thể chọn maXe hoặc bienSo làm khoá chính.
+D. Bắt buộc chọn hangXe làm khoá chính.
+Lời giải: Cả maXe và bienSo đều xác định duy nhất một xe nên đều có thể được chọn.
+
+Câu 3. Trong một gia đình, thiết bị nào sau đây có chức năng chuyển tiếp gói tin giữa mạng LAN của gia đình với Internet?
+A. Hub.
+B. Switch.
+C. Máy in mạng.
+*D. Router.
+Lời giải: Router kết nối các mạng khác nhau và tìm đường chuyển tiếp gói tin. Switch và Hub chỉ kết nối các thiết bị trong cùng một mạng LAN.
+
+Câu 4. Nhân viên quản trị mạng phát hiện một máy tính trong cơ quan gửi lượng dữ liệu lớn bất thường ra ngoài. Việc nào sau đây nên làm trước?
+*A. Ngắt kết nối mạng của máy đó và kiểm tra.
+B. Đổi tên máy tính đó rồi tiếp tục cho sử dụng.
+C. Đăng thông tin lên mạng xã hội.
+D. Tăng tốc độ đường truyền để máy đó gửi nhanh hơn.
+Lời giải: Cô lập máy nghi bị nhiễm mã độc giúp ngăn dữ liệu bị lấy đi và tránh lây lan.
+
+Câu 5. Trước khi đăng ảnh chụp chung với bạn bè lên mạng xã hội, em nên làm gì?
+A. Gắn thẻ địa chỉ nhà của từng người.
+*B. Hỏi ý kiến những người có trong ảnh.
+C. Đăng ngay vì ảnh nằm trong điện thoại của mình.
+D. Ghi số điện thoại của các bạn dưới ảnh.
+Lời giải: Mỗi người có quyền đối với hình ảnh của mình, cần được sự đồng ý trước khi đăng.
+
+Câu 6. Đoạn mã nào sau đây tạo nút gửi biểu mẫu có nhãn là "Đăng kí"?
+A. <input type="text" value="Đăng kí">
+B. <input type="submit" name="Đăng kí">
+C. <submit>Đăng kí</submit>
+*D. <input type="submit" value="Đăng kí">
+Lời giải: Kiểu submit tạo nút gửi dữ liệu, nhãn hiển thị trên nút lấy từ thuộc tính value.
+
+Câu 7. Hai hệ thống: (1) nhận dạng chữ viết tay trên phong bì; (2) bật đèn khi trời tối nhờ cảm biến ánh sáng với ngưỡng đặt sẵn. Nhận định nào sau đây đúng?
+*A. Chỉ hệ thống (1) là ứng dụng AI.
+B. Cả hai hệ thống đều không phải là ứng dụng AI.
+C. Cả hai hệ thống đều là ứng dụng AI.
+D. Chỉ hệ thống (2) là ứng dụng AI.
+Lời giải: Nhận dạng chữ viết tay cần học từ dữ liệu. Hệ thống (2) chỉ so sánh với một ngưỡng cố định.
+
+Câu 8. Một ứng dụng đọc báo ghi nhận những nội dung người dùng đã chọn, nhờ đó các gợi ý ngày càng hợp sở thích hơn. Điều này thể hiện rõ nhất khả năng nào sau đây của Trí tuệ nhân tạo?
+A. Khả năng tự sửa phần cứng.
+B. Khả năng di chuyển.
+*C. Khả năng học.
+D. Khả năng hiểu tiếng nói.
+Lời giải: Hệ thống rút ra sở thích từ dữ liệu sử dụng và điều chỉnh kết quả gợi ý, đó là khả năng học.
+
+Câu 9. Phần tử HTML nào sau đây tạo tiêu đề có kích thước lớn nhất theo mặc định?
+A. <p>
+B. <h6>
+*C. <h1>
+D. <head>
+Lời giải: Các tiêu đề từ h1 đến h6 có kích thước mặc định giảm dần, h1 lớn nhất.
+
+Câu 10. Dấu hiệu nào sau đây cho thấy một trang web có thể là trang lừa đảo?
+A. Trang có thanh điều hướng.
+*B. Địa chỉ gần giống trang chính thức nhưng sai vài kí tự.
+C. Trang sử dụng giao thức https và có thông tin liên hệ đầy đủ.
+D. Trang có mục liên hệ rõ ràng.
+Lời giải: Trang giả mạo thường dùng địa chỉ gần giống trang thật để đánh lừa người dùng.
+
+Câu 11. Đoạn mã nào sau đây dùng để viết công thức CO₂ với số 2 ở vị trí chỉ số dưới?
+*A. CO<sub>2</sub>
+B. CO<b>2</b>
+C. CO<sup>2</sup>
+D. CO<small>2</small>
+Lời giải: sub tạo chỉ số dưới, sup tạo chỉ số trên.
+
+Câu 12. Một công ty bị tin tặc tấn công làm lộ dữ liệu khách hàng. Vị trí nào sau đây có vai trò chính trong việc điều tra và khắc phục?
+A. Nhân viên tổ chức sự kiện, truyền thông.
+B. Nhân viên chăm sóc cây xanh.
+C. Chuyên viên thiết kế trải nghiệm người dùng.
+*D. Chuyên viên bảo mật hệ thống thông tin.
+Lời giải: Phân tích sự cố, vá lỗ hổng và ngăn tấn công là nhiệm vụ của chuyên viên bảo mật.
+
+Câu 13. Giao thức nào sau đây được dùng để truyền tệp giữa các máy tính trong mạng?
+A. DNS.
+B. POP3.
+*C. FTP.
+D. DHCP.
+Lời giải: FTP (File Transfer Protocol) là giao thức truyền tệp.
+
+Câu 14. Thao tác nào sau đây là cập nhật dữ liệu?
+A. Sắp xếp danh sách khách hàng để in.
+*B. Sửa số điện thoại của một khách hàng.
+C. Đếm số khách hàng ở Cần Thơ.
+D. Lập báo cáo doanh thu theo quý.
+Lời giải: Cập nhật dữ liệu gồm thêm, sửa, xoá bản ghi.
+
+Câu 15. Thấy bài đăng kêu gọi quyên góp giúp người gặp nạn, việc làm nào sau đây nên thực hiện trước tiên?
+A. Bình luận nghi ngờ, chế giễu người gặp nạn.
+B. Chuyển tiền ngay vào số tài khoản trong bài.
+*C. Kiểm tra độ tin cậy của người và tổ chức kêu gọi.
+D. Sao chép bài và thay bằng số tài khoản của mình.
+Lời giải: Xác minh thông tin trước giúp việc giúp đỡ đến đúng người và tránh bị lợi dụng.
+
+Câu 16. Thông tin nào sau đây KHÔNG nên nhập vào một chatbot AI công cộng?
+A. Câu hỏi về cách giải một bài toán.
+*B. Số căn cước và mật khẩu ngân hàng của gia đình.
+C. Đề nghị gợi ý tên cho câu lạc bộ sách.
+D. Yêu cầu giải thích một khái niệm Tin học.
+Lời giải: Thông tin cá nhân, thông tin mật nhập vào công cụ trực tuyến có thể bị lưu lại hoặc bị lộ.
+
+Câu 17. Phẩm chất nào sau đây đặc biệt quan trọng với người quản trị cơ sở dữ liệu?
+A. Không cần học thêm kiến thức mới.
+B. Làm việc theo cảm hứng, không theo quy trình.
+C. Ngại trao đổi với người dùng.
+*D. Cẩn thận, trung thực và có trách nhiệm bảo mật dữ liệu.
+Lời giải: Dữ liệu là tài sản quan trọng, người quản trị cần cẩn thận, trung thực và giữ bí mật.
+
+Câu 18. Khai báo CSS nào sau đây đổi màu CHỮ của các đoạn văn thành màu xanh dương?
+*A. p {color: blue;}
+B. p {font-color: blue;}
+C. p {border-color: blue;}
+D. p {text: blue;}
+Lời giải: Thuộc tính color quy định màu chữ, background-color quy định màu nền.
+
+Câu 19. Vai trò nào sau đây KHÔNG phải của giao thức TCP?
+*A. Tìm đường đi cho gói tin qua các mạng.
+B. Yêu cầu gửi lại gói tin bị mất.
+C. Đánh số thứ tự các gói tin.
+D. Ghép các gói tin theo đúng thứ tự ở nơi nhận.
+Lời giải: Tìm đường đi (định tuyến) cho gói tin là nhiệm vụ của giao thức IP.
+
+Câu 20. Cho đoạn chương trình Python sau:
+```
+for i in range(1, 6):
+    if i % 3 == 0:
+        break
+    print(i, end=" ")
+```
+Sau khi thực hiện, màn hình hiển thị kết quả nào sau đây?
+A. 1 2 3 4 5
+B. 1 2 4 5
+C. 1 2 3
+*D. 1 2
+Lời giải: Khi i = 3, điều kiện đúng nên lệnh break dừng vòng lặp; trước đó đã in 1 và 2.
+
+Câu 21. Hệ thống gọi điện tự động của ngân hàng nghe được yêu cầu của khách và trả lời bằng lời nói. Hệ thống KHÔNG cần đến khả năng nào sau đây?
+A. Chuyển văn bản thành giọng nói.
+B. Xử lí ngôn ngữ tự nhiên.
+C. Nhận dạng tiếng nói.
+*D. Nhận dạng khuôn mặt.
+Lời giải: Cuộc gọi thoại không có hình ảnh nên không cần nhận dạng khuôn mặt.
+
+Câu 22. Cho đoạn chương trình Python sau (L là danh sách số nguyên, n là số nguyên dương, x là số nguyên):
+```
+k = -1
+for i in range(len(L)):
+    if L[i] == x:
+        k = i
+        break
+print(k)
+```
+Đoạn chương trình trên có chức năng nào sau đây?
+*A. Tìm vị trí đầu tiên của giá trị x trong danh sách L.
+B. Xoá giá trị x khỏi danh sách L.
+C. Tìm vị trí cuối cùng của giá trị x trong danh sách L.
+D. Đếm số lần giá trị x xuất hiện trong danh sách L.
+Lời giải: Khi gặp phần tử bằng x, chương trình lưu chỉ số rồi dừng vòng lặp nên đó là vị trí đầu tiên.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+d = 0
+for i in range(4):
+    for j in range(3):
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 7
+B. 15
+*C. 12
+D. 6
+Lời giải: Vòng lặp ngoài thực hiện 4 lần, mỗi lần vòng lặp trong thực hiện 3 lần: 4 × 3 = 12.
+
+Câu 24. Đoạn mã sau hiển thị chữ "Xin chào" với màu nào?
+```
+<style>
+  p {color: blue;}
+  #dau {color: red;}
+</style>
+<p id="dau">Xin chào</p>
+```
+A. Tím.
+*B. Đỏ.
+C. Xanh dương.
+D. Đen.
+Lời giải: Bộ chọn id có độ ưu tiên cao hơn bộ chọn phần tử nên khai báo màu đỏ được áp dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Cho đoạn mã HTML và CSS sau:
+```
+<style>
+  .khung {border: 3px dashed green; padding: 10px; background-color: yellow;}
+</style>
+<div class="khung">
+  <h3>Hội khoẻ Phù Đổng</h3>
+  <p>Thời gian: 7 giờ 30</p>
+</div>
+<p>Mời các bạn tham gia.</p>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Chữ trong khung có màu vàng. (S)
+b) Muốn viền nét liền phải đổi 3px thành solid. (S)
+c) Dòng "Mời các bạn tham gia." nằm trong khung có nền vàng. (S)
+d) Khoảng cách từ nội dung đến đường viền của khung là 10 pixel. (Đ)
+Lời giải:
+**a) Sai.** background-color là màu nền; màu chữ vẫn là màu mặc định.
+**b) Sai.** Phải đổi dashed thành solid; 3px là độ dày viền.
+**c) Sai.** Dòng này nằm ngoài phần tử div có class khung.
+**d) Đúng.** padding: 10px là vùng đệm giữa nội dung và viền.
+
+Câu 2. Ban tổ chức hội thảo cung cấp Wi-Fi miễn phí, không đặt mật khẩu cho khách tham dự. Có một số ý kiến của các đại biểu như sau:
+a) Không nên thực hiện giao dịch ngân hàng khi dùng mạng Wi-Fi này. (Đ)
+b) Kẻ xấu có thể tạo một điểm phát Wi-Fi giả có tên giống mạng của hội thảo. (Đ)
+c) Thiết bị phát Wi-Fi của hội thảo có chức năng phân giải tên miền thành mật khẩu. (S)
+d) Mạng không có mật khẩu an toàn hơn vì không lo bị lộ mật khẩu. (S)
+Lời giải:
+**a) Đúng.** Mạng mở có nguy cơ bị nghe lén dữ liệu.
+**b) Đúng.** Đây là thủ đoạn lừa người dùng kết nối vào mạng giả.
+**c) Sai.** Access Point cung cấp kết nối không dây, không có chức năng này.
+**d) Sai.** Mạng mở cho phép bất kì ai kết nối nên kém an toàn hơn.
+
+Câu 3. Rạp chiếu phim dùng cơ sở dữ liệu gồm ba bảng:
+- PHIM(maPhim, tenPhim, theLoai, thoiLuong)
+- SUAT_CHIEU(maSuat, maPhim, phong, gioChieu)
+- VE(maVe, maSuat, soGhe, giaVe)
+Mỗi phim, mỗi suất chiếu, mỗi vé có một mã riêng. Có một số nhận định sau đây:
+a) Một phim có thể có nhiều suất chiếu. (Đ)
+b) Bảng VE liên kết với bảng SUAT_CHIEU qua trường maSuat. (Đ)
+c) Tính tổng tiền bán vé trong ngày là thao tác cập nhật dữ liệu. (S)
+d) Để biết tên phim ghi trên một vé, cần liên kết ba bảng. (Đ)
+Lời giải:
+**a) Đúng.** maPhim được lặp lại trong bảng SUAT_CHIEU.
+**b) Đúng.** maSuat là khoá chính của SUAT_CHIEU, khoá ngoài của VE.
+**c) Sai.** Đây là thao tác khai thác, thống kê dữ liệu.
+**d) Đúng.** Từ VE qua SUAT_CHIEU đến PHIM.
+
+Câu 4. Trung tâm du lịch dùng phần mềm tạo trang web để giới thiệu các tour tham quan đảo. Trang có thư viện ảnh, video và biểu mẫu đăng kí. Có một số nhận định như sau:
+a) Có thể dùng băng chuyền hình ảnh để hiển thị nhiều ảnh trong cùng một khung. (Đ)
+b) Video phải được viết lại bằng CSS mới chèn được vào trang. (S)
+c) Dữ liệu khách hàng điền trong biểu mẫu nên được công khai trên trang. (S)
+d) Biểu mẫu đăng kí có thể thu thập họ tên, số điện thoại và ngày đi. (Đ)
+Lời giải:
+**a) Đúng.** Băng chuyền cho phép ảnh lần lượt xuất hiện.
+**b) Sai.** Video được chèn bằng công cụ có sẵn hoặc liên kết.
+**c) Sai.** Đây là thông tin cá nhân, cần được bảo mật.
+**d) Đúng.** Biểu mẫu cho phép tạo nhiều loại câu hỏi.
+

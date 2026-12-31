@@ -1,0 +1,269 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 44 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Kĩ năng nào sau đây cần thiết đối với người làm nghề sửa chữa và bảo trì máy tính?
+A. Biên đạo múa cho video quảng cáo.
+B. Soạn hợp đồng kinh tế và tư vấn luật cho khách.
+C. Viết kịch bản phim.
+*D. Chẩn đoán lỗi và lắp ráp, thay thế linh kiện.
+Lời giải: Người thợ cần xác định đúng lỗi phần cứng, phần mềm và thực hiện sửa chữa.
+
+Câu 2. Khi kết nối điện thoại vào mạng Wi-Fi công cộng ở quán cà phê, việc nào sau đây nên tránh?
+A. Xem kết quả các trận đấu thể thao trong ngày.
+*B. Đăng nhập và chuyển tiền qua ngân hàng điện tử.
+C. Xem giờ tàu xe.
+D. Tra cứu bản đồ.
+Lời giải: Wi-Fi công cộng có thể bị nghe lén, không nên thực hiện giao dịch quan trọng.
+
+Câu 3. Nguồn thông tin nào sau đây phù hợp để tìm hiểu ngành học và nhu cầu nhân lực Công nghệ thông tin?
+A. Quảng cáo "việc nhẹ lương cao" của người lạ.
+B. Tin đồn trong nhóm trò chơi.
+*C. Trang web chính thức của các trường và trang tuyển dụng uy tín.
+D. Bài viết quảng cáo cam kết có việc làm ngay mà không nêu tên đơn vị.
+Lời giải: Thông tin hướng nghiệp cần lấy từ các nguồn chính thống, đáng tin cậy.
+
+Câu 4. Biện pháp nào sau đây giúp mạng Wi-Fi gia đình an toàn hơn?
+A. Giữ nguyên mật khẩu mặc định để dễ khôi phục khi quên.
+*B. Đặt mật khẩu mạnh và thay mật khẩu mặc định của thiết bị.
+C. Đặt tên mạng trùng với mật khẩu.
+D. Đặt bộ phát ở nơi cao, thoáng để sóng phủ khắp ngôi nhà.
+Lời giải: Mật khẩu mạnh và thay đổi thông tin quản trị mặc định giúp hạn chế truy cập trái phép.
+
+Câu 5. Cặp thẻ nào sau đây tạo một đoạn văn bản?
+A. <tr> và </tr>
+B. <a> và </a>
+*C. <p> và </p>
+D. <br> và </br>
+Lời giải: Phần tử p (paragraph) tạo đoạn văn.
+
+Câu 6. Khai báo color: rgb(0, 0, 255); cho chữ có màu nào sau đây?
+*A. Xanh dương.
+B. Đỏ.
+C. Vàng.
+D. Xanh lá cây.
+Lời giải: Ba số lần lượt là mức độ của đỏ, lục, lam; chỉ có lam đạt giá trị lớn nhất 255.
+
+Câu 7. Internet vạn vật (IoT) được hiểu là gì?
+*A. Mạng lưới các thiết bị có thể thu thập và trao đổi dữ liệu với nhau.
+B. Tập hợp tất cả các trang web bán hàng.
+C. Tập hợp các dịch vụ lưu trữ tệp tin của người dùng trên Internet.
+D. Mạng chỉ gồm các máy tính để bàn.
+Lời giải: IoT kết nối các đồ vật, cảm biến, thiết bị để thu thập, trao đổi dữ liệu và tự động thực hiện công việc.
+
+Câu 8. Lĩnh vực nào sau đây của Trí tuệ nhân tạo giúp máy tính nhận biết và hiểu nội dung của hình ảnh, video?
+A. Nhận dạng tiếng nói.
+B. Đồ hoạ máy tính.
+C. Xử lí ngôn ngữ tự nhiên.
+*D. Thị giác máy tính.
+Lời giải: Thị giác máy tính nghiên cứu việc thu nhận, xử lí và hiểu thông tin từ hình ảnh.
+
+Câu 9. Phần mềm nào sau đây là hệ quản trị cơ sở dữ liệu?
+A. GIMP.
+B. Google Chrome.
+*C. MySQL.
+D. Inkscape.
+Lời giải: MySQL là hệ quản trị cơ sở dữ liệu quan hệ. Các phần mềm còn lại là phần mềm chỉnh sửa ảnh, trình duyệt, vẽ đồ hoạ, soạn thảo.
+
+Câu 10. Ưu điểm lớn nhất của việc dùng một tệp CSS ngoài cho cả website là gì?
+A. Trang web không cần mã HTML nữa.
+*B. Sửa một tệp là thay đổi được định dạng của nhiều trang.
+C. Dữ liệu người dùng nhập vào biểu mẫu được lưu tự động.
+D. Ảnh trong trang tự động sắc nét hơn.
+Lời giải: Các trang cùng liên kết đến một tệp CSS nên định dạng thống nhất và dễ chỉnh sửa.
+
+Câu 11. Ý kiến nào sau đây đúng về trách nhiệm của người dùng mạng xã hội?
+*A. Người đăng và người chia sẻ đều phải chịu trách nhiệm về nội dung.
+B. Dùng tên giả thì không phải chịu trách nhiệm.
+C. Chỉ người đăng đầu tiên phải chịu trách nhiệm, người chia sẻ thì không.
+D. Học sinh thì không phải chịu trách nhiệm.
+Lời giải: Pháp luật quy định trách nhiệm đối với cả hành vi đăng và chia sẻ thông tin vi phạm.
+
+Câu 12. Khi dùng chatbot AI để hỏi về một sự kiện lịch sử, cách làm nào sau đây là phù hợp?
+*A. Kiểm tra lại câu trả lời bằng các nguồn thông tin đáng tin cậy.
+B. Đăng ngay câu trả lời lên mạng xã hội như ý kiến chuyên gia.
+C. Hỏi lại cùng một câu cho đến khi có câu trả lời mình thích.
+D. Tin tưởng hoàn toàn vì chatbot được huấn luyện từ nhiều dữ liệu.
+Lời giải: Chatbot có thể đưa ra thông tin sai hoặc đã cũ, người dùng cần đối chiếu với nguồn đáng tin cậy.
+
+Câu 13. Giáo viên dùng AI để soạn câu hỏi trắc nghiệm. Việc nào sau đây cần được thực hiện trước khi giao cho học sinh?
+A. Xoá tất cả đáp án đúng.
+B. Xếp lại các câu hỏi theo thứ tự bảng chữ cái đầu câu.
+*C. Kiểm tra tính chính xác của câu hỏi và đáp án.
+D. Đổi tên công cụ AI đã dùng.
+Lời giải: Nội dung do AI tạo ra có thể sai, người dùng phải kiểm tra và chịu trách nhiệm.
+
+Câu 14. Vì sao kết quả chẩn đoán của hệ thống AI trong y tế vẫn cần bác sĩ kiểm tra?
+A. Vì AI không xử lí được bất kì hình ảnh nào.
+B. Vì AI luôn cho kết quả ngược với thực tế.
+*C. Vì AI có thể nhầm lẫn và không chịu trách nhiệm thay con người.
+D. Vì pháp luật cấm sử dụng máy tính trong các cơ sở khám chữa bệnh.
+Lời giải: AI là công cụ hỗ trợ; bác sĩ xem xét toàn diện và chịu trách nhiệm về kết luận.
+
+Câu 15. Phần tử nào sau đây nhúng video vào trang web, có thanh điều khiển phát và dừng?
+A. <img src="gioithieu.mp4" controls>
+*B. <video src="gioithieu.mp4" controls></video>
+C. <audio href="gioithieu.mp4"></audio>
+D. <a href="gioithieu.mp4" controls>Video</a>
+Lời giải: Phần tử video chèn video, thuộc tính controls hiển thị thanh điều khiển.
+
+Câu 16. Nghề nào sau đây KHÔNG thuộc nhóm nghề quản trị trong ngành Công nghệ thông tin?
+A. Quản trị cơ sở dữ liệu.
+*B. Sửa chữa và bảo trì máy tính.
+C. Quản trị và bảo trì hệ thống.
+D. Quản trị mạng.
+Lời giải: Sửa chữa và bảo trì máy tính thuộc nhóm nghề dịch vụ.
+
+Câu 17. Biểu mẫu cần cho phép người dùng chọn NHIỀU sở thích cùng lúc. Nên dùng phần tử nào sau đây?
+A. <input type="submit">
+B. <input type="radio">
+C. <input type="password">
+*D. <input type="checkbox">
+Lời giải: Hộp kiểm (checkbox) cho phép chọn nhiều mục; nút chọn (radio) cùng name chỉ cho chọn một.
+
+Câu 18. Một ứng dụng đèn pin yêu cầu quyền truy cập danh bạ và tin nhắn. Em nên làm gì?
+A. Gửi danh bạ cho nhà phát triển qua thư.
+B. Tắt mật khẩu màn hình điện thoại.
+*C. Từ chối cấp quyền và cân nhắc gỡ ứng dụng.
+D. Cấp mọi quyền để đèn sáng hơn.
+Lời giải: Quyền truy cập không liên quan đến chức năng là dấu hiệu ứng dụng thu thập dữ liệu trái phép.
+
+Câu 19. Dữ liệu của một khách hàng được lưu ở ba nơi. Khi đổi địa chỉ, nhân viên chỉ sửa ở một nơi. Vấn đề nào sau đây xảy ra?
+A. Dữ liệu bị mã hoá.
+B. Dữ liệu được sao lưu tự động.
+C. Dữ liệu được nén nhỏ lại.
+*D. Dữ liệu không nhất quán.
+Lời giải: Cùng một thông tin được lưu ở nhiều nơi mà không cập nhật đồng thời sẽ dẫn đến mâu thuẫn.
+
+Câu 20. Bạn Minh nhận được tin nhắn từ tài khoản mạng xã hội của một người họ hàng, nhờ chuyển gấp một khoản tiền vào số tài khoản lạ. Cách ứng xử nào sau đây an toàn và phù hợp nhất?
+*A. Gọi điện trực tiếp cho người đó để xác minh trước khi quyết định.
+B. Chuyển tiền ngay vì tin nhắn được gửi từ đúng tài khoản.
+C. Gửi mật khẩu tài khoản của mình để người đó tự xử lí.
+D. Chuyển trước một nửa số tiền rồi chờ trả lời.
+Lời giải: Tài khoản có thể đã bị chiếm đoạt. Cần xác minh bằng một kênh liên lạc khác trước khi quyết định.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(1, 4):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 4
+B. 3
+C. 10
+*D. 6
+Lời giải: i nhận các giá trị từ 1 đến 3 (không lấy 4): s = 1 + 2 + 3 = 6.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+L = [14, 9, 2, 13, 6]
+d = 0
+for x in L:
+    if x % 2 == 0:
+        d = d + 1
+print(d)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 22
+B. 5
+C. 2
+*D. 3
+Lời giải: Chương trình đếm số phần tử chẵn trong danh sách. Có 3 số chẵn: 14, 2, 6.
+
+Câu 23. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(0, 12, 2):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 30
+B. 6
+C. 66
+D. 42
+Lời giải: i nhận các giá trị 0, 2, 4, 6, 8, 10; tổng là 30.
+
+Câu 24. Đoạn mã sau hiển thị dòng "Tháng mười hai" với màu nào?
+```
+<style>
+  div {color: blue;}
+  .thang {color: green;}
+</style>
+<div>
+  <p class="thang">Tháng mười hai</p>
+</div>
+```
+A. Xanh dương.
+*B. Xanh lá cây.
+C. Đỏ.
+D. Đen.
+Lời giải: Phần tử p được chọn trực tiếp bởi .thang nên dùng màu green, không dùng màu kế thừa từ div.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Phúc viết đoạn mã sau để trình bày các bước thực hiện:
+```
+<h3>Các bước gửi thư điện tử</h3>
+<ol type="a">
+  <li>Đăng nhập hộp thư</li>
+  <li>Soạn thư
+    <ul>
+      <li>Nhập người nhận</li>
+      <li>Nhập tiêu đề</li>
+    </ul>
+  </li>
+  <li>Nhấn nút gửi</li>
+</ol>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Đổi type="a" thành type="1" thì các mục được đánh số La Mã. (S)
+b) Đoạn mã có tất cả năm phần tử li. (Đ)
+c) Mục "Nhập người nhận" được đánh số 1. (S)
+d) Danh sách ngoài có ba mục, được đánh thứ tự bằng chữ cái in thường. (Đ)
+Lời giải:
+**a) Sai.** type="1" đánh số 1, 2, 3; số La Mã dùng type="I" hoặc "i".
+**b) Đúng.** Danh sách ngoài có 3, danh sách trong có 2.
+**c) Sai.** Mục này nằm trong ul nên có dấu đánh dấu, không có số.
+**d) Đúng.** type="a" đánh thứ tự bằng chữ cái in thường
+
+Câu 2. Trong mạng LAN của cơ quan, chị Thu chia sẻ thư mục KEHOACH trên máy tính của mình cho nhóm A với quyền chỉ đọc (Read) và cho nhóm B với quyền đọc, ghi (Read/Write). Có một số nhận định như sau:
+a) Khi tắt máy tính của chị, các nhóm vẫn truy cập được thư mục như bình thường. (S)
+b) Chị có thể ngừng chia sẻ thư mục bất cứ lúc nào. (Đ)
+c) Thành viên nhóm A xoá được tệp trong thư mục. (S)
+d) Thành viên nhóm B có thể thêm tệp mới vào thư mục. (Đ)
+Lời giải:
+**a) Sai.** Thư mục nằm trên máy tính của chị nên máy phải hoạt động.
+**b) Đúng.** Người chia sẻ có thể thay đổi quyền hoặc ngừng chia sẻ.
+**c) Sai.** Xoá tệp cần có quyền ghi.
+**d) Đúng.** Quyền Read/Write cho phép thêm, sửa, xoá.
+
+Câu 3. Phòng khám lưu dữ liệu bằng ba bảng:
+- BENH_NHAN(maBN, hoTen, ngaySinh)
+- BAC_SI(maBS, tenBS, chuyenKhoa)
+- KHAM(maKham, maBN, maBS, ngayKham, ketLuan)
+Mỗi bệnh nhân, bác sĩ, lượt khám có một mã riêng. Có một số nhận định của người quản lí như sau:
+a) Sao lưu dữ liệu định kì giúp khôi phục khi máy chủ gặp sự cố. (Đ)
+b) Trong bảng KHAM, mỗi maBN chỉ được xuất hiện một lần. (S)
+c) Câu truy vấn SELECT tenBS FROM BAC_SI WHERE chuyenKhoa = 'Nhi' đưa ra tên các bệnh nhân nhi. (S)
+d) Trước khi nhập một lượt khám, bệnh nhân và bác sĩ tương ứng phải có trong cơ sở dữ liệu. (Đ)
+Lời giải:
+**a) Đúng.** Đây là biện pháp bảo đảm an toàn dữ liệu.
+**b) Sai.** Một bệnh nhân có thể khám nhiều lần.
+**c) Sai.** Kết quả là tên bác sĩ thuộc chuyên khoa Nhi.
+**d) Đúng.** maBN và maBS trong KHAM là khoá ngoài.
+
+Câu 4. Một nhà hàng muốn tạo website giới thiệu thực đơn, vị trí và nhận đặt bàn bằng phần mềm tạo trang web. Có một số ý kiến của người thiết kế như sau:
+a) Biểu mẫu đặt bàn có thể tạo bằng Google Forms rồi nhúng vào trang. (Đ)
+b) Có thể nhúng bản đồ để khách biết vị trí nhà hàng. (Đ)
+c) Không thể chèn video giới thiệu nhà hàng vào trang. (S)
+d) Chỉ người biết lập trình mới cập nhật được thực đơn. (S)
+Lời giải:
+**a) Đúng.** Google Sites cho phép chèn biểu mẫu.
+**b) Đúng.** Phần mềm tạo trang web hỗ trợ nhúng bản đồ.
+**c) Sai.** Có thể chèn video từ YouTube hoặc Drive.
+**d) Sai.** Phần mềm cho phép chỉnh sửa trực quan.
+

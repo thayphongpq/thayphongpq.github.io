@@ -1,0 +1,272 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 45 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Màu #FF0000 trong CSS là màu nào sau đây?
+*A. Đỏ.
+B. Xanh dương.
+C. Xanh lá cây.
+D. Đen.
+Lời giải: Mã màu gồm ba cặp chữ số hệ 16 cho đỏ, lục, lam. #FF0000 có thành phần đỏ lớn nhất, lục và lam bằng 0.
+
+Câu 2. Trong bộ giao thức TCP/IP, giao thức TCP có vai trò nào sau đây?
+A. Cấp tên miền cho các máy chủ web.
+*B. Bảo đảm dữ liệu được truyền đầy đủ, đúng thứ tự.
+C. Tìm đường đi cho gói tin qua các mạng.
+D. Chuyển đổi tên miền thành địa chỉ IP của máy chủ.
+Lời giải: TCP chia dữ liệu thành gói tin, đánh số, kiểm tra và yêu cầu gửi lại khi có lỗi. Tìm đường đi là việc của IP.
+
+Câu 3. Cách viết nào sau đây là một chú thích trong HTML, không hiển thị trên trang web?
+A. <p>Phần giới thiệu</p>
+B. /* Phần giới thiệu */
+*C. <!-- Phần giới thiệu -->
+D. # Phần giới thiệu
+Lời giải: Chú thích HTML đặt giữa <!-- và -->. Kí hiệu /* */ là chú thích của CSS.
+
+Câu 4. Nhận định nào sau đây đúng về giao tiếp trong không gian mạng?
+A. Không cần giữ lịch sự vì không gặp mặt nhau.
+B. Mọi tài khoản trên mạng đều là người thật.
+C. Xoá bài đăng thì chắc chắn không còn ai có được nội dung.
+*D. Thông tin đã đăng có thể bị sao chép, lan truyền dù đã xoá.
+Lời giải: Người khác có thể đã lưu hoặc chụp màn hình, vì vậy cần cân nhắc trước khi đăng.
+
+Câu 5. Tính năng nào sau đây của phần mềm bản đồ thể hiện việc ứng dụng AI?
+*A. Dự đoán thời gian di chuyển dựa trên dữ liệu giao thông.
+B. Hiển thị tên phiên bản phần mềm.
+C. Đổi màu nền bản đồ sang tối.
+D. Lưu các địa điểm yêu thích vào danh sách của người dùng.
+Lời giải: Việc dự đoán dựa trên phân tích lượng lớn dữ liệu giao thông là ứng dụng của AI, học máy.
+
+Câu 6. Trường học cần người thiết lập mạng Wi-Fi, cấp tài khoản và theo dõi sự cố kết nối. Trường nên tuyển người học ngành nào sau đây?
+A. Công nghệ kĩ thuật ô tô và máy động lực.
+B. Quản trị khách sạn.
+C. Marketing và quản trị thương hiệu.
+*D. Mạng máy tính và truyền thông dữ liệu.
+Lời giải: Ngành Mạng máy tính và truyền thông dữ liệu đào tạo kiến thức thiết kế, vận hành và quản trị mạng.
+
+Câu 7. Mỗi ảnh có dung lượng 4 MB. Một thư mục còn trống 1 GB (1 GB = 1024 MB) chứa được tối đa bao nhiêu ảnh như vậy?
+*A. 256
+B. 1024
+C. 4096
+D. 250
+Lời giải: Số ảnh tối đa là 1024 : 4 = 256.
+
+Câu 8. Việc nào sau đây thuộc công việc bảo trì PHẦN MỀM của người sửa chữa máy tính?
+A. Thay bộ nguồn mới.
+B. Vệ sinh bụi trong thùng máy.
+C. Kiểm tra và thay ổ cứng có nhiều vùng bị hỏng.
+*D. Cập nhật hệ điều hành và gỡ phần mềm độc hại.
+Lời giải: Cập nhật, cài đặt, gỡ bỏ phần mềm là bảo trì phần mềm. Các việc còn lại liên quan đến phần cứng.
+
+Câu 9. Việc nào sau đây thể hiện cách sử dụng AI tạo sinh có trách nhiệm trong học tập?
+A. Chép câu trả lời của AI mà không đọc lại.
+B. Nhờ AI viết toàn bộ bài luận rồi thay một số từ để giáo viên không phát hiện.
+C. Nộp nguyên bài do AI viết và nhận là bài của mình.
+*D. Dùng AI để gợi ý ý tưởng, tự viết bài và ghi rõ phần có AI hỗ trợ.
+Lời giải: Sử dụng AI cần trung thực, tuân thủ quy định và hiểu rõ nội dung mình nộp.
+
+Câu 10. Thư viện muốn biết mỗi cuốn sách đã được mượn bao nhiêu lần. Dữ liệu nào sau đây cần được lưu lại?
+A. Số ghế ngồi trong thư viện.
+*B. Thông tin của từng lần mượn sách.
+C. Màu bìa của từng cuốn sách.
+D. Tên người thiết kế phần mềm.
+Lời giải: Muốn thống kê số lần mượn thì phải lưu dữ liệu về từng lần mượn (sách nào, ai mượn, khi nào).
+
+Câu 11. Mật khẩu nào sau đây có độ an toàn cao nhất?
+*A. Tr4#mBien_82kP
+B. anthoi2009
+C. aaaaaaaa
+D. password
+Lời giải: Mật khẩu mạnh cần đủ dài, gồm chữ hoa, chữ thường, chữ số, kí hiệu và không dễ đoán.
+
+Câu 12. Để chữ "Tin học" hiển thị vừa in đậm vừa in nghiêng, đoạn mã nào sau đây viết đúng quy tắc lồng nhau?
+A. <b>Tin học<i></b></i>
+B. <b><i>Tin học</b></i>
+C. <bi>Tin học</bi>
+*D. <b><i>Tin học</i></b>
+Lời giải: Thẻ mở sau phải được đóng trước: thẻ i nằm hoàn toàn trong thẻ b
+
+Câu 13. Tệp dinhdang.css chứa các khai báo CSS. Phần tử nào sau đây đặt trong head để áp dụng tệp này cho trang web?
+A. <script type="css" href="dinhdang.css"></script>
+*B. <link rel="stylesheet" href="dinhdang.css">
+C. <link rel="icon" src="dinhdang.css">
+D. <a href="dinhdang.css">CSS</a>
+Lời giải: Phần tử link với rel="stylesheet" liên kết trang HTML với tệp CSS ngoài.
+
+Câu 14. Phần mềm dịch tự động dịch một câu tiếng Anh sang tiếng Việt ngày càng tự nhiên hơn. Nguyên nhân chính là gì?
+A. Phần mềm được nhiều người dùng tải về nên tự động dịch chính xác hơn.
+*B. Phần mềm được huấn luyện với lượng dữ liệu ngôn ngữ ngày càng lớn.
+C. Nhà sản xuất đã nhập sẵn bản dịch của mọi câu nói có thể xuất hiện.
+D. Người dùng gõ phím nhanh hơn trước.
+Lời giải: Các hệ thống dịch máy hiện nay học từ dữ liệu, nên dữ liệu lớn và đa dạng giúp chất lượng dịch tốt hơn.
+
+Câu 15. Đoạn mã sau hiển thị kết quả nào trên trình duyệt?
+```
+<p>x<sup>2</sup> + y<sub>1</sub></p>
+```
+A. x2 + y1
+B. x² + y¹
+*C. x² + y₁
+D. x₂ + y¹
+Lời giải: sup tạo chỉ số trên, sub tạo chỉ số dưới.
+
+Câu 16. Bảng PHIM(maPhim, tenPhim, namSX). Câu truy vấn nào sau đây đưa ra tên các phim sản xuất từ năm 2020 đến năm 2025?
+*A. SELECT tenPhim FROM PHIM WHERE namSX >= 2020 AND namSX <= 2025
+B. SELECT tenPhim FROM PHIM WHERE namSX <= 2020 AND namSX >= 2025
+C. SELECT namSX FROM PHIM WHERE tenPhim >= 2020 AND tenPhim <= 2025
+D. SELECT tenPhim FROM PHIM WHERE namSX >= 2020 OR namSX <= 2025
+Lời giải: Năm phải thoả mãn đồng thời hai điều kiện nên dùng AND.
+
+Câu 17. Bạn Lan muốn dùng một đoạn nhạc do người khác sáng tác để đăng trên trang web của câu lạc bộ. Việc làm nào sau đây tôn trọng bản quyền?
+A. Chỉnh sửa một chút rồi đăng như tác phẩm của mình.
+B. Đăng rồi chờ đến khi tác giả phản đối mới gỡ.
+*C. Xin phép tác giả và ghi rõ nguồn khi đăng.
+D. Xoá tên tác giả rồi đăng.
+Lời giải: Tác giả có quyền đối với tác phẩm của mình. Người sử dụng cần xin phép và ghi rõ nguồn.
+
+Câu 18. Người quản trị cơ sở dữ liệu cần thành thạo ngôn ngữ nào sau đây?
+A. Kí hiệu âm nhạc.
+B. CSS.
+*C. SQL.
+D. HTML.
+Lời giải: SQL là ngôn ngữ truy vấn dùng để tạo lập, cập nhật, khai thác cơ sở dữ liệu quan hệ.
+
+Câu 19. Giao thức nào sau đây được dùng để gửi thư điện tử?
+A. DNS.
+*B. SMTP.
+C. HTTP.
+D. FTP.
+Lời giải: SMTP là giao thức gửi thư điện tử. POP3 và IMAP dùng để nhận thư.
+
+Câu 20. Trong dạy học, AI có thể hỗ trợ học sinh theo cách nào sau đây?
+*A. Gợi ý bài tập phù hợp với kết quả học tập của từng học sinh.
+B. Thay thế hoàn toàn vai trò của thầy cô.
+C. Giúp học sinh không cần làm bài tập mà vẫn nắm vững được kiến thức.
+D. Tự động sửa điểm trong sổ điểm của trường.
+Lời giải: AI phân tích kết quả học tập để cá nhân hoá nội dung, nhưng không thay thế việc học và vai trò của thầy cô.
+
+Câu 21. Cho đoạn chương trình Python sau:
+```
+x = 12
+if x > 10:
+    y = x - 10
+elif x > 4:
+    y = x * 2
+else:
+    y = x + 1
+print(y)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 13
+B. 12
+*C. 2
+D. 24
+Lời giải: x = 12 nên thực hiện nhánh y = x - 10, kết quả là 2.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+p = 1
+for i in range(3):
+    p = p * 2
+print(p)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 6
+B. 16
+C. 4
+*D. 8
+Lời giải: Biến p được nhân với 2 đúng 3 lần nên p = 2^3 = 8.
+
+Câu 23. Đoạn mã sau hiển thị chữ "Thông báo" với màu nào?
+```
+<style>
+  .tin {color: green;}
+  p {color: red;}
+</style>
+<p class="tin">Thông báo</p>
+```
+A. Vàng.
+B. Đen.
+*C. Xanh lá cây.
+D. Đỏ.
+Lời giải: Bộ chọn lớp có độ ưu tiên cao hơn bộ chọn phần tử, dù khai báo p đứng sau.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+def F(n):
+    k = 1
+    for i in range(1, n + 1):
+        k = k * i
+    return k
+print(F(3))
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 2
+*B. 6
+C. 9
+D. 7
+Lời giải: Hàm tính tích 1 × 2 × ... × n. Với n = 3, kết quả là 6.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Bình tạo trang nghe nhạc và xem video cho lớp bằng đoạn mã sau:
+```
+<head><title>Góc giải trí 12A1</title></head>
+<body>
+  <h2>Video của lớp</h2>
+  <video src="lop.mp4" width="640" controls></video>
+  <h2>Bài hát tập thể</h2>
+  <audio src="baihat.mp3" controls></audio>
+  <hr>
+  <p>Cảm ơn đã ghé thăm<br>Hẹn gặp lại</p>
+</body>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) "Hẹn gặp lại" hiển thị ở dòng mới, trong cùng một đoạn văn. (Đ)
+b) Dòng chữ "Góc giải trí 12A1" hiển thị trên tab của trình duyệt. (Đ)
+c) Phần tử hr tạo tiêu đề có cỡ chữ nhỏ nhất. (S)
+d) Video có chiều cao 640 pixel. (S)
+Lời giải:
+**a) Đúng.** br xuống dòng nhưng không tạo đoạn mới.
+**b) Đúng.** Đây là nội dung của phần tử title.
+**c) Sai.** hr tạo đường kẻ ngang.
+**d) Sai.** width quy định chiều rộng.
+
+Câu 2. Một văn phòng thay Hub cũ bằng Switch và thay một đoạn cáp đồng dài nối hai toà nhà bằng cáp sợi quang. Có một số nhận định như sau:
+a) Cáp quang chỉ dùng được cho khoảng cách dưới một mét. (S)
+b) Cáp quang truyền tín hiệu bằng ánh sáng nên ít bị nhiễu điện từ. (Đ)
+c) Địa chỉ MAC gắn với thiết bị mạng do nhà sản xuất cấp. (Đ)
+d) Sau khi thay Switch, văn phòng không cần Router để truy cập Internet nữa. (S)
+Lời giải:
+**a) Sai.** Cáp quang truyền được xa, có thể đến nhiều kilômét.
+**b) Đúng.** Đây là ưu điểm của cáp quang so với cáp đồng.
+**c) Đúng.** Mỗi card mạng có địa chỉ MAC riêng.
+**d) Sai.** Kết nối LAN với Internet vẫn cần Router.
+
+Câu 3. Trung tâm ngoại ngữ dùng cơ sở dữ liệu gồm ba bảng:
+- HOC_VIEN(maHV, hoTen, dienThoai)
+- KHOA_HOC(maKH, tenKH, hocPhi)
+- DANG_KI(maHV, maKH, ngayDK)
+Mỗi học viên được đăng kí nhiều khoá học, mỗi khoá học chỉ đăng kí một lần. Có một số nhận định như sau:
+a) Khi học phí của một khoá học thay đổi, cần sửa dữ liệu trong cả ba bảng. (S)
+b) Khoá chính của bảng DANG_KI có thể gồm hai trường maHV và maKH. (Đ)
+c) Chỉ dùng maHV làm khoá chính của bảng DANG_KI là phù hợp. (S)
+d) Xoá một khoá học đang có người đăng kí không ảnh hưởng gì đến bảng DANG_KI. (S)
+Lời giải:
+**a) Sai.** hocPhi chỉ lưu ở bảng KHOA_HOC.
+**b) Đúng.** Cặp (maHV, maKH) không trùng vì mỗi học viên đăng kí một khoá học một lần.
+**c) Sai.** Một học viên đăng kí nhiều khoá nên maHV bị lặp.
+**d) Sai.** Việc xoá có thể vi phạm ràng buộc khoá ngoài.
+
+Câu 4. Cửa hàng quà lưu niệm muốn có một trang web để khách xem sản phẩm và liên hệ. Chủ cửa hàng chọn một phần mềm tạo trang web trực tuyến. Có một số nhận định như sau:
+a) Dùng càng nhiều phông chữ và màu sắc thì trang càng dễ đọc. (S)
+b) Nên đặt số điện thoại, địa chỉ ở vị trí dễ thấy như chân trang. (Đ)
+c) Có thể chọn một mẫu giao diện có sẵn rồi thay nội dung. (Đ)
+d) Trang web chỉ hiển thị được nếu khách cài đúng phần mềm mà cửa hàng đã dùng. (S)
+Lời giải:
+**a) Sai.** Quá nhiều kiểu chữ, màu sắc làm trang rối mắt.
+**b) Đúng.** Chân trang thường chứa thông tin liên hệ.
+**c) Đúng.** Các phần mềm đều cung cấp mẫu giao diện.
+**d) Sai.** Khách chỉ cần trình duyệt web.
+

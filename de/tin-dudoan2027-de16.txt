@@ -1,0 +1,237 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 16 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Bộ chọn CSS nào sau đây chọn phần tử có thuộc tính id="dautrang"?
+A. *dautrang
+*B. #dautrang
+C. :dautrang
+D. .dautrang
+Lời giải: Bộ chọn id bắt đầu bằng dấu #, theo sau là giá trị của thuộc tính id.
+
+Câu 2. Ưu điểm của cáp quang so với cáp đồng xoắn đôi là gì?
+A. Không cần thiết bị chuyển đổi tín hiệu.
+B. Dễ uốn gập, không bao giờ bị gãy.
+*C. Truyền dữ liệu xa hơn, nhanh hơn và ít bị nhiễu điện từ.
+D. Vừa truyền dữ liệu vừa cấp điện mạnh cho thiết bị.
+Lời giải: Cáp quang dùng ánh sáng để truyền tín hiệu nên ít suy hao và không bị nhiễu điện từ.
+
+Câu 3. Một ứng dụng đèn pin yêu cầu quyền truy cập danh bạ và tin nhắn. Em nên làm gì?
+*A. Từ chối cấp quyền và cân nhắc gỡ ứng dụng.
+B. Cấp mọi quyền để đèn sáng hơn.
+C. Tắt mật khẩu màn hình điện thoại.
+D. Giới thiệu ứng dụng cho tất cả bạn bè.
+Lời giải: Quyền truy cập không liên quan đến chức năng là dấu hiệu ứng dụng thu thập dữ liệu trái phép.
+
+Câu 4. Để hạn chế người lạ xem được bài đăng cá nhân trên mạng xã hội, em nên làm gì?
+A. Đổi ảnh đại diện mỗi ngày.
+B. Viết bài thật dài.
+*C. Đặt chế độ chỉ bạn bè xem được.
+D. Dùng nhiều biểu tượng cảm xúc.
+Lời giải: Cài đặt quyền riêng tư giúp kiểm soát ai xem được nội dung của mình.
+
+Câu 5. Một phòng học có 40 máy tính nối dây vào cùng một mạng LAN. Thiết bị nào sau đây phù hợp nhất để kết nối các máy tính này?
+A. Một Modem.
+B. Một Access Point duy nhất không có cổng dây.
+C. Một máy in mạng.
+*D. Switch có đủ số cổng.
+Lời giải: Switch nhiều cổng dùng để kết nối các máy tính có dây trong cùng mạng LAN.
+
+Câu 6. Khai báo border: 2px dashed red; tạo đường viền như thế nào?
+A. Gồm hai đường viền màu đỏ.
+B. Dày 2 pixel, dạng chấm, màu đỏ.
+*C. Dày 2 pixel, nét đứt, màu đỏ.
+D. Dày 2 pixel, nét liền, màu đỏ.
+Lời giải: solid là nét liền, dashed là nét đứt, dotted là dạng chấm, double là nét đôi.
+
+Câu 7. Dịch vụ nào sau đây là dịch vụ lưu trữ đám mây?
+A. Notepad.
+*B. Google Drive.
+C. Calculator.
+D. VLC Media Player.
+Lời giải: Google Drive cho phép lưu trữ và chia sẻ tệp trên Internet.
+
+Câu 8. Một website vẫn truy cập được bằng địa chỉ IP nhưng không truy cập được bằng tên miền. Nguyên nhân có khả năng nhất là gì?
+A. Trình duyệt chưa được cài đặt.
+B. Tệp HTML của trang web đã bị xoá khỏi máy chủ.
+C. Dây mạng của người dùng bị đứt.
+*D. Hệ thống phân giải tên miền (DNS) gặp sự cố.
+Lời giải: Vẫn truy cập được bằng IP chứng tỏ đường truyền và máy chủ hoạt động; lỗi nằm ở việc chuyển tên miền thành IP.
+
+Câu 9. Mạng của công ty thường xuyên bị chậm vào giờ cao điểm. Người nào sau đây có nhiệm vụ chính là tìm nguyên nhân và xử lí?
+A. Nhân viên bán hàng trực tuyến.
+B. Kế toán viên.
+C. Nhân viên biên tập nội dung.
+*D. Nhân viên quản trị mạng.
+Lời giải: Theo dõi hiệu năng và khắc phục sự cố mạng là nhiệm vụ của người quản trị mạng.
+
+Câu 10. Trong bảng dữ liệu, mỗi hàng được gọi là gì?
+A. Truy vấn.
+*B. Bản ghi.
+C. Trường.
+D. Khoá ngoài.
+Lời giải: Hàng là bản ghi, chứa dữ liệu của một đối tượng; cột là trường, thể hiện một thuộc tính.
+
+Câu 11. Hai hệ thống: (1) nhận dạng chữ viết tay trên phong bì; (2) bật đèn khi trời tối nhờ cảm biến ánh sáng với ngưỡng đặt sẵn. Nhận định nào sau đây đúng?
+*A. Chỉ hệ thống (1) là ứng dụng AI.
+B. Chỉ hệ thống (2) là ứng dụng AI.
+C. Cả hai hệ thống đều không phải là ứng dụng AI.
+D. Cả hai hệ thống đều là ứng dụng AI.
+Lời giải: Nhận dạng chữ viết tay cần học từ dữ liệu. Hệ thống (2) chỉ so sánh với một ngưỡng cố định.
+
+Câu 12. Thông tin nào sau đây KHÔNG nên nhập vào một chatbot AI công cộng?
+A. Yêu cầu dịch một câu tiếng Anh thông dụng.
+B. Đề nghị gợi ý tên cho câu lạc bộ sách.
+C. Yêu cầu giải thích một khái niệm Tin học.
+*D. Số căn cước và mật khẩu ngân hàng của gia đình.
+Lời giải: Thông tin cá nhân, thông tin mật nhập vào công cụ trực tuyến có thể bị lưu lại hoặc bị lộ.
+
+Câu 13. Trường hợp nào sau đây KHÔNG phải ứng dụng của Trí tuệ nhân tạo?
+A. Trợ lí ảo hiểu câu nói và trả lời người dùng.
+B. Phần mềm chẩn đoán bệnh từ ảnh chụp X-quang.
+*C. Máy bán hàng trả nước khi nhận đủ tiền và người mua bấm nút.
+D. Điện thoại tự nhận ra khuôn mặt của bạn bè trong các bức ảnh đã chụp.
+Lời giải: Máy bán hàng chỉ thực hiện theo quy tắc cố định, không có khả năng học, suy luận hay nhận thức.
+
+Câu 14. Phần tử nào sau đây tạo vùng nhập văn bản gồm 8 dòng, 50 cột?
+*A. <textarea rows="8" cols="50"></textarea>
+B. <textarea width="50" height="8"></textarea>
+C. <textarea rows="50" cols="8"></textarea>
+D. <input type="text" rows="8" cols="50">
+Lời giải: Trong textarea, rows là số dòng, cols là số cột (số kí tự trên một dòng).
+
+Câu 15. Phần tử nào sau đây dùng để chèn tệp âm thanh vào trang web?
+A. <music>
+B. <sound>
+C. <img>
+*D. <audio>
+Lời giải: HTML dùng phần tử audio để nhúng âm thanh.
+
+Câu 16. Một hệ thống AI tuyển dụng được huấn luyện bằng dữ liệu cũ, trong đó hầu hết người được nhận là nam. Vấn đề nào sau đây dễ xảy ra?
+A. Hệ thống không thể đưa ra bất kì kết quả nào.
+*B. Hệ thống đánh giá thiếu công bằng đối với ứng viên nữ.
+C. Hệ thống tự động bổ sung dữ liệu còn thiếu.
+D. Hệ thống luôn công bằng vì máy tính không có cảm xúc.
+Lời giải: Dữ liệu huấn luyện thiên lệch làm cho kết quả của hệ thống AI cũng bị thiên lệch.
+
+Câu 17. Khi nhận máy tính của khách để sửa, việc làm nào sau đây thể hiện đạo đức nghề nghiệp?
+A. Sao chép tệp của khách để dùng riêng.
+B. Giới thiệu dữ liệu của khách này cho khách khác xem để quảng cáo tay nghề.
+*C. Chỉ truy cập dữ liệu cần cho việc sửa chữa và giữ bí mật cho khách.
+D. Tự ý xoá dữ liệu của khách mà không hỏi để máy chạy nhanh hơn trước.
+Lời giải: Trung thực và tôn trọng quyền riêng tư của khách hàng là yêu cầu đạo đức nghề nghiệp.
+
+Câu 18. Nhà máy muốn lập trình cho cánh tay rô-bốt trên dây chuyền sản xuất. Nghề nào sau đây phù hợp nhất với công việc này?
+*A. Lập trình thiết bị, tự động hoá.
+B. Quản trị mạng xã hội.
+C. Biên tập viên báo điện tử.
+D. Nhân viên tư vấn du lịch.
+Lời giải: Lập trình điều khiển rô-bốt và thiết bị tự động thuộc lĩnh vực lập trình thiết bị, tự động hoá.
+
+Câu 19. Để người dùng chỉ chọn được MỘT trong hai lựa chọn "Nam", "Nữ", cách viết nào sau đây là đúng?
+A. Hai phần tử input kiểu checkbox có cùng name.
+B. Hai phần tử input kiểu checkbox có cùng giá trị thuộc tính value.
+C. Hai phần tử input kiểu text có cùng name.
+*D. Hai phần tử input kiểu radio có cùng giá trị thuộc tính name.
+Lời giải: Các nút radio cùng name thuộc một nhóm, tại một thời điểm chỉ một nút được chọn.
+
+Câu 20. Khai báo p.ghichu {font-style: italic;} áp dụng cho phần tử nào sau đây?
+A. <h2 class="ghichu">Lưu ý</h2>
+*B. <p class="ghichu">Lưu ý</p>
+C. <p>ghichu</p>
+D. <ghichu>Lưu ý</ghichu>
+Lời giải: Bộ chọn p.ghichu chỉ chọn những phần tử p có class là ghichu.
+
+Câu 21. Cách viết nào sau đây là một chú thích trong HTML, không hiển thị trên trang web?
+*A. <!-- Phần giới thiệu -->
+B. <p>Phần giới thiệu</p>
+C. /* Phần giới thiệu */
+D. // Phần giới thiệu
+Lời giải: Chú thích HTML đặt giữa <!-- và -->. Kí hiệu /* */ là chú thích của CSS.
+
+Câu 22. Ưu điểm nào sau đây là của giao tiếp trong không gian mạng?
+A. Thông tin nhận được luôn chính xác.
+B. Không cần thiết bị công nghệ.
+*C. Trao đổi được với người ở xa mà không cần gặp trực tiếp.
+D. Người tham gia luôn thể hiện đúng danh tính thật của mình.
+Lời giải: Giao tiếp qua mạng không bị giới hạn bởi khoảng cách địa lí.
+
+Câu 23. Bảng HOC_SINH có các trường: maHS (mã học sinh, mỗi học sinh có một mã riêng), hoTen, ngaySinh, lop. Vì sao nên chọn maHS mà không chọn hoTen làm khoá chính của bảng?
+A. Vì khoá chính bắt buộc phải là trường đầu tiên của bảng.
+*B. Vì hai học sinh khác nhau có thể trùng họ tên nhưng không trùng mã.
+C. Vì họ tên không được lưu trong cơ sở dữ liệu.
+D. Vì mã học sinh ngắn hơn họ tên.
+Lời giải: Khoá chính phải xác định duy nhất mỗi bản ghi. Họ tên có thể trùng nhau nên không bảo đảm điều này.
+
+Câu 24. Hệ thống gọi điện tự động của ngân hàng nghe được yêu cầu của khách và trả lời bằng lời nói. Hệ thống KHÔNG cần đến khả năng nào sau đây?
+*A. Nhận dạng khuôn mặt.
+B. Xử lí ngôn ngữ tự nhiên.
+C. Nhận dạng tiếng nói.
+D. Chuyển văn bản thành giọng nói.
+Lời giải: Cuộc gọi thoại không có hình ảnh nên không cần nhận dạng khuôn mặt.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Bạn Phúc viết đoạn mã sau để trình bày các bước thực hiện:
+```
+<h3>Các bước gửi thư điện tử</h3>
+<ol type="a">
+  <li>Đăng nhập hộp thư</li>
+  <li>Soạn thư
+    <ul>
+      <li>Nhập người nhận</li>
+      <li>Nhập tiêu đề</li>
+    </ul>
+  </li>
+  <li>Nhấn nút gửi</li>
+</ol>
+```
+Có một số nhận định về đoạn mã trên như sau:
+a) Mục "Nhập người nhận" được đánh số 1. (S)
+b) Đổi type="a" thành type="1" thì các mục được đánh số La Mã. (S)
+c) Phần tử h3 bắt buộc phải nằm trong ol để hiển thị được. (S)
+d) Đoạn mã có tất cả năm phần tử li. (Đ)
+Lời giải:
+**a) Sai.** Mục này nằm trong ul nên có dấu đánh dấu, không có số.
+**b) Sai.** type="1" đánh số 1, 2, 3; số La Mã dùng type="I" hoặc "i".
+**c) Sai.** h3 là tiêu đề độc lập, không cần nằm trong danh sách.
+**d) Đúng.** Danh sách ngoài có 3, danh sách trong có 2.
+
+Câu 2. Ban tổ chức hội thảo cung cấp Wi-Fi miễn phí, không đặt mật khẩu cho khách tham dự. Có một số ý kiến của các đại biểu như sau:
+a) Không nên thực hiện giao dịch ngân hàng khi dùng mạng Wi-Fi này. (Đ)
+b) Khi dùng Wi-Fi này, việc truy cập trang có https hay http đều an toàn như nhau. (S)
+c) Kẻ xấu có thể tạo một điểm phát Wi-Fi giả có tên giống mạng của hội thảo. (Đ)
+d) Mạng không có mật khẩu an toàn hơn vì không lo bị lộ mật khẩu. (S)
+Lời giải:
+**a) Đúng.** Mạng mở có nguy cơ bị nghe lén dữ liệu.
+**b) Sai.** HTTPS mã hoá dữ liệu, an toàn hơn HTTP.
+**c) Đúng.** Đây là thủ đoạn lừa người dùng kết nối vào mạng giả.
+**d) Sai.** Mạng mở cho phép bất kì ai kết nối nên kém an toàn hơn.
+
+Câu 3. Trường học lưu kết quả học tập bằng ba bảng:
+- HOC_SINH(maHS, hoTen, lop)
+- MON(maMon, tenMon)
+- DIEM(maHS, maMon, hocKi, diem)
+Mỗi học sinh có một điểm tổng kết cho mỗi môn trong từng học kì. Có một số nhận định về cơ sở dữ liệu này:
+a) Nhập điểm cho một maHS chưa có trong bảng HOC_SINH là hợp lệ. (S)
+b) Câu truy vấn SELECT maHS FROM DIEM WHERE maMon = 'TIN' AND diem >= 8 đưa ra mã học sinh có điểm môn TIN từ 8 trở lên. (Đ)
+c) Khoá chính của bảng DIEM gồm ba trường maHS, maMon, hocKi. (Đ)
+d) Để đưa ra tên môn học và điểm của học sinh, chỉ cần bảng DIEM. (S)
+Lời giải:
+**a) Sai.** Vi phạm ràng buộc khoá ngoài.
+**b) Đúng.** Hai điều kiện nối bằng AND phải cùng thoả mãn.
+**c) Đúng.** Bộ ba này xác định duy nhất một điểm tổng kết.
+**d) Sai.** Tên môn nằm ở bảng MON.
+
+Câu 4. Hai bạn cùng được giao chỉnh sửa website của lớp trên Google Sites. Có một số nhận định như sau:
+a) Chủ sở hữu có thể cấp quyền chỉnh sửa cho hai bạn. (Đ)
+b) Người chỉ có quyền xem thì không thay đổi được nội dung trang. (Đ)
+c) Hai bạn phải dùng chung một máy tính mới cùng chỉnh sửa được. (S)
+d) Xoá một trang con thì toàn bộ website bị xoá theo. (S)
+Lời giải:
+**a) Đúng.** Google Sites hỗ trợ cộng tác và phân quyền.
+**b) Đúng.** Quyền xem không bao gồm quyền chỉnh sửa.
+**c) Sai.** Có thể cùng chỉnh sửa trực tuyến trên các máy khác nhau.
+**d) Sai.** Chỉ trang đó và các trang con của nó bị xoá.
+

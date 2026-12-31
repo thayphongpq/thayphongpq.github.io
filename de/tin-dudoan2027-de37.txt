@@ -1,0 +1,276 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - TIN HỌC - ĐỀ SỐ 37 (ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG)
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Phần tử nào sau đây tạo ô nhập mật khẩu, các kí tự gõ vào được che đi?
+A. <input type="text">
+*B. <input type="password">
+C. <password>
+D. <input type="secret">
+Lời giải: Kiểu password hiển thị kí tự dưới dạng dấu chấm hoặc dấu sao.
+
+Câu 2. Đoạn mã sau hiển thị khung có màu chữ và màu nền như thế nào?
+```
+<p style="color: white; background-color: navy;">Thông báo nghỉ lễ</p>
+```
+*A. Chữ trắng, nền xanh đậm.
+B. Chữ xanh đậm, nền trắng.
+C. Chữ trắng, viền xanh đậm, nền trắng.
+D. Chữ và nền đều màu trắng.
+Lời giải: color là màu chữ, background-color là màu nền.
+
+Câu 3. Thông tin nào sau đây là thông tin cá nhân nhạy cảm, không nên công khai trên mạng?
+A. Tên cuốn sách đang đọc.
+B. Danh sách các món ăn nổi tiếng ở địa phương.
+C. Ảnh phong cảnh quê hương.
+*D. Số căn cước và số tài khoản ngân hàng.
+Lời giải: Kẻ xấu có thể dùng số căn cước, số tài khoản để giả mạo và lừa đảo.
+
+Câu 4. Em nhận được một tin gây hoang mang về bão trên mạng xã hội, không ghi nguồn. Cách xử lí nào sau đây là đúng?
+A. Thêm chi tiết cho hấp dẫn rồi đăng lại.
+*B. Kiểm tra trên trang thông tin chính thức, không chia sẻ khi chưa xác minh.
+C. Chia sẻ ngay để mọi người cùng biết.
+D. Chờ đến khi có thật nhiều người chia sẻ thì mới chia sẻ theo cho chắc chắn.
+Lời giải: Tin chưa được kiểm chứng có thể gây hoang mang, người chia sẻ cũng phải chịu trách nhiệm.
+
+Câu 5. Hành vi nào sau đây là bắt nạt trực tuyến?
+*A. Lập nhóm để chế giễu ngoại hình của một bạn.
+B. Rời khỏi một nhóm không phù hợp.
+C. Báo cáo bài đăng có nội dung lừa đảo.
+D. Từ chối lời mời kết bạn của người lạ.
+Lời giải: Bắt nạt trực tuyến là dùng mạng để làm tổn thương, xúc phạm, đe doạ người khác, thường lặp đi lặp lại.
+
+Câu 6. Phương án nào sau đây sắp xếp các đơn vị đo dung lượng theo thứ tự giảm dần?
+A. KB, MB, GB, TB.
+B. MB, KB, TB, GB.
+C. GB, KB, TB, MB.
+*D. TB, GB, MB, KB.
+Lời giải: Mỗi đơn vị lớn gấp 1024 lần đơn vị liền trước: 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.
+
+Câu 7. Khi máy tính bật không lên hình nhưng quạt vẫn quay, người thợ nên làm gì trước tiên?
+*A. Kiểm tra dây tín hiệu màn hình và các linh kiện như RAM.
+B. Mua ngay một máy tính mới.
+C. Đổi mật khẩu mạng Wi-Fi.
+D. Gỡ bỏ các phần mềm ít dùng để giải phóng dung lượng ổ đĩa.
+Lời giải: Cần kiểm tra lần lượt các nguyên nhân đơn giản, dễ gặp trước khi thay thế linh kiện.
+
+Câu 8. Khai báo CSS nào sau đây căn giữa nội dung văn bản của tiêu đề h1?
+A. h1 {align: center;}
+*B. h1 {text-align: center;}
+C. h1 {text-center: true;}
+D. h1 {position: center;}
+Lời giải: Thuộc tính text-align quy định cách căn lề văn bản: left, right, center, justify.
+
+Câu 9. Thuộc tính CSS nào sau đây quy định khoảng cách từ nội dung đến đường viền của phần tử?
+A. spacing
+B. border
+*C. padding
+D. width
+Lời giải: padding là vùng đệm bên trong viền; margin là lề bên ngoài viền.
+
+Câu 10. Bảng SAN_PHAM(maSP, tenSP, loai, gia). Câu truy vấn nào sau đây đưa ra tên các sản phẩm có giá dưới 100000?
+A. SELECT tenSP WHERE gia < 100000 FROM SAN_PHAM
+B. SELECT gia FROM SAN_PHAM WHERE tenSP < 100000
+C. SELECT tenSP FROM gia WHERE SAN_PHAM < 100000
+*D. SELECT tenSP FROM SAN_PHAM WHERE gia < 100000
+Lời giải: Cấu trúc: SELECT trường cần lấy FROM tên bảng WHERE điều kiện.
+
+Câu 11. Đoạn mã sau hiển thị trên trình duyệt thành mấy dòng (cửa sổ đủ rộng)?
+```
+<p>Lớp 12A1<br>Trường THPT<br>Năm học 2026</p>
+```
+A. 1
+B. 4
+*C. 3
+D. 2
+Lời giải: Có hai phần tử br, mỗi phần tử ngắt một lần nên nội dung hiển thị thành 3 dòng.
+
+Câu 12. Giao thức nào sau đây được dùng để truyền tải trang web có mã hoá, giúp tăng tính bảo mật?
+*A. HTTPS.
+B. SMTP.
+C. DHCP.
+D. HTTP.
+Lời giải: HTTPS là HTTP kết hợp với mã hoá, giúp bảo vệ dữ liệu trao đổi giữa trình duyệt và máy chủ web.
+
+Câu 13. Dự báo thời tiết có sử dụng AI thường chính xác hơn chủ yếu vì lí do nào sau đây?
+A. AI không cần dữ liệu quan trắc.
+*B. AI phân tích được lượng lớn dữ liệu khí tượng để tìm quy luật.
+C. AI điều khiển được mây và gió.
+D. AI quan sát được bầu trời bằng mắt thường tốt hơn con người.
+Lời giải: Điểm mạnh của AI là xử lí nhanh khối dữ liệu lớn và phát hiện quy luật để dự đoán.
+
+Câu 14. Nghề nào sau đây thuộc nhóm nghề dịch vụ trong ngành Công nghệ thông tin?
+A. Quản trị và bảo trì hệ thống.
+*B. Sửa chữa và bảo trì máy tính.
+C. Quản trị mạng máy tính.
+D. Quản trị cơ sở dữ liệu.
+Lời giải: Người làm nghề sửa chữa và bảo trì máy tính cung cấp dịch vụ kĩ thuật trực tiếp cho khách hàng.
+
+Câu 15. Hệ chuyên gia MYCIN hỗ trợ chẩn đoán bệnh nhiễm khuẩn dựa trên các luật suy diễn. Hệ thống này thể hiện rõ nhất khả năng nào của Trí tuệ nhân tạo?
+*A. Khả năng suy luận.
+B. Khả năng tạo hình ảnh mới.
+C. Khả năng nhận dạng khuôn mặt.
+D. Khả năng di chuyển.
+Lời giải: Hệ chuyên gia dùng tri thức và các luật suy diễn để rút ra kết luận.
+
+Câu 16. Mạng của công ty thường xuyên bị chậm vào giờ cao điểm. Người nào sau đây có nhiệm vụ chính là tìm nguyên nhân và xử lí?
+A. Nhân viên thiết kế đồ hoạ.
+B. Nhân viên biên tập nội dung.
+C. Nhân viên bán hàng trực tuyến.
+*D. Nhân viên quản trị mạng.
+Lời giải: Theo dõi hiệu năng và khắc phục sự cố mạng là nhiệm vụ của người quản trị mạng.
+
+Câu 17. Dữ liệu nào sau đây phù hợp để huấn luyện hệ thống dự đoán lượng nước tiêu thụ của một khu dân cư?
+A. Số trang của các cuốn sách trong thư viện.
+*B. Lượng tiêu thụ theo từng ngày kèm nhiệt độ trong nhiều năm.
+C. Danh sách các bài hát được yêu thích trong khu dân cư.
+D. Tên các trò chơi trẻ em hay chơi.
+Lời giải: Dữ liệu huấn luyện phải liên quan đến đại lượng cần dự đoán, đủ nhiều và tin cậy.
+
+Câu 18. Địa chỉ nào sau đây KHÔNG phải là địa chỉ IPv4 hợp lệ?
+A. 192.168.0.254
+B. 172.16.30.5
+*C. 172.16.300.5
+D. 10.0.0.1
+Lời giải: Mỗi số trong địa chỉ IPv4 chỉ nhận giá trị từ 0 đến 255 nên 300 không hợp lệ.
+
+Câu 19. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(0, 8, 2):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 20
+B. 4
+*C. 12
+D. 28
+Lời giải: i nhận các giá trị 0, 2, 4, 6; tổng là 12.
+
+Câu 20. Câu truy vấn sau đưa ra thông tin gì?
+```
+SELECT HOC_SINH.hoTen, LOP.tenLop
+FROM HOC_SINH INNER JOIN LOP
+ON HOC_SINH.maLop = LOP.maLop
+```
+A. Danh sách tên các lớp chưa có học sinh.
+B. Họ tên học sinh chưa được xếp lớp.
+C. Số học sinh của mỗi lớp.
+*D. Họ tên của học sinh kèm tên lớp tương ứng.
+Lời giải: INNER JOIN ghép hai bảng theo các bản ghi có cùng maLop.
+
+Câu 21. Các việc sau nằm trong quá trình xây dựng hệ thống AI nhận dạng rác thải: (1) Thử nghiệm với ảnh mới; (2) Thu thập và gắn nhãn ảnh; (3) Đưa vào sử dụng; (4) Huấn luyện bằng ảnh đã gắn nhãn. Thứ tự nào sau đây hợp lí?
+A. (3), (2), (4), (1).
+B. (1), (2), (3), (4).
+*C. (2), (4), (1), (3).
+D. (4), (2), (1), (3).
+Lời giải: Chuẩn bị dữ liệu, huấn luyện, thử nghiệm đánh giá rồi mới đưa vào sử dụng.
+
+Câu 22. Cho đoạn chương trình Python sau:
+```
+s = 0
+for i in range(1, 7):
+    s = s + i
+print(s)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+*A. 21
+B. 28
+C. 6
+D. 7
+Lời giải: i nhận các giá trị từ 1 đến 6 (không lấy 7): s = 1 + 2 + 3 + 4 + 5 + 6 = 21.
+
+Câu 23. Bảng được tạo bởi đoạn mã sau có bao nhiêu hàng và bao nhiêu cột?
+```
+<table>
+  <tr><td>Lan</td><td>9</td><td>12A1</td></tr>
+  <tr><td>Minh</td><td>8</td><td>12A2</td></tr>
+</table>
+```
+A. 2 hàng, 2 cột.
+B. 3 hàng, 2 cột.
+C. 6 hàng, 1 cột.
+*D. 2 hàng, 3 cột.
+Lời giải: Mỗi tr là một hàng, mỗi td là một ô. Có 2 phần tử tr, mỗi hàng có 3 ô.
+
+Câu 24. Cho đoạn chương trình Python sau:
+```
+a = 24
+b = 12
+while b != 0:
+    r = a % b
+    a = b
+    b = r
+print(a)
+```
+Sau khi thực hiện, màn hình hiển thị giá trị nào sau đây?
+A. 24
+B. 13
+*C. 12
+D. 0
+Lời giải: Đây là thuật toán tìm ước chung lớn nhất của 24 và 12, kết quả là 12.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Câu lạc bộ Âm nhạc của một trường THPT tạo trang đăng kí tham gia bằng đoạn mã HTML sau:
+```
+<form action="dangki.php">
+  <h3>Đăng kí câu lạc bộ</h3>
+  Họ tên: <input type="text" name="ten"><br>
+  Khối:
+  <input type="radio" name="khoi" value="10"> 10
+  <input type="radio" name="khoi" value="11"> 11
+  <input type="radio" name="khoi" value="12"> 12<br>
+  <input type="submit" value="Gửi đăng kí">
+</form>
+```
+Có một số ý kiến về đoạn mã trên như sau:
+a) Người dùng có thể chọn đồng thời khối 10 và khối 11. (S)
+b) Nhãn hiển thị trên nút gửi là "Gửi đăng kí". (Đ)
+c) Biểu mẫu có ba ô nhập văn bản. (S)
+d) Dữ liệu của biểu mẫu được gửi đến dangki.php khi người dùng nhấn nút gửi. (Đ)
+Lời giải:
+**a) Sai.** Các nút radio có cùng name nên chỉ chọn được một.
+**b) Đúng.** Nhãn của nút submit lấy từ thuộc tính value.
+**c) Sai.** Chỉ có một ô nhập văn bản, ba phần tử radio là nút chọn.
+**d) Đúng.** Thuộc tính action chỉ ra nơi tiếp nhận dữ liệu.
+
+Câu 2. Cán bộ thư viện gửi thông báo qua thư điện tử và đăng tin lên website https://thuviensach.vn. Có một số nhận định như sau:
+a) Thư được gửi đi nhờ giao thức SMTP. (Đ)
+b) Website bắt buộc phải nằm trên máy tính của người đọc mới xem được. (S)
+c) Địa chỉ website và địa chỉ thư điện tử là cùng một loại địa chỉ. (S)
+d) Phần https trong địa chỉ là tên của thư viện. (S)
+Lời giải:
+**a) Đúng.** SMTP là giao thức gửi thư điện tử.
+**b) Sai.** Website nằm trên máy chủ web, người đọc truy cập qua mạng.
+**c) Sai.** Địa chỉ website là URL, địa chỉ thư có dạng tên@tên miền.
+**d) Sai.** https là giao thức truyền tải trang web.
+
+Câu 3. Hợp tác xã thuỷ sản quản lí việc bán hàng bằng ba bảng:
+- KHACH_HANG(maKH, tenKH, diaChi)
+- HANG(maHang, tenHang, donGia)
+- DON_HANG(maDon, maKH, maHang, soLuong, ngayBan)
+Mỗi khách hàng, mặt hàng, đơn hàng có một mã riêng; mỗi đơn hàng chỉ gồm một mặt hàng. Có một số nhận định như sau:
+a) Tiền của một đơn hàng tính được bằng soLuong nhân với donGia sau khi liên kết hai bảng DON_HANG và HANG. (Đ)
+b) Khi khách hàng đổi địa chỉ, cần sửa ở tất cả đơn hàng của khách đó. (S)
+c) Để đưa ra tên khách đã mua hàng, chỉ cần truy vấn bảng DON_HANG. (S)
+d) Trường maKH trong bảng DON_HANG không được phép trùng nhau. (S)
+Lời giải:
+**a) Đúng.** donGia ở bảng HANG, soLuong ở bảng DON_HANG.
+**b) Sai.** Địa chỉ chỉ lưu ở bảng KHACH_HANG.
+**c) Sai.** Bảng DON_HANG chỉ có maKH, tên khách ở bảng KHACH_HANG.
+**d) Sai.** Một khách có thể có nhiều đơn hàng.
+
+Câu 4. Giáo viên tạo website học tập môn Tin học gồm bài giảng, tài liệu tải về và bài kiểm tra trực tuyến. Có một số nhận định như sau:
+a) Có thể chèn tài liệu từ Google Drive vào Google Sites. (Đ)
+b) Bài kiểm tra tạo bằng Google Forms không nhúng được vào website. (S)
+c) Mỗi website chỉ được có đúng một trang. (S)
+d) Học sinh cần được cấp quyền xem tệp trên Drive thì mới mở được tài liệu nhúng. (Đ)
+Lời giải:
+**a) Đúng.** Google Sites hỗ trợ chèn tệp từ Drive.
+**b) Sai.** Google Forms nhúng được vào Google Sites.
+**c) Sai.** Website có thể gồm nhiều trang, có trang chính và trang con.
+**d) Đúng.** Quyền của tệp được thiết lập riêng trên Drive.
+
