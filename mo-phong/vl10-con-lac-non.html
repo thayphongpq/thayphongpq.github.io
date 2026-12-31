@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc nón – lực hướng tâm | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc nón: quả cầu buộc dây quay đều trên đường tròn nằm ngang; vectơ lực căng T, trọng lực mg và lực hướng tâm F = mg·tanα; tính góc lệch, bán kính, lực căng theo tốc độ quay (Vật lí 10, Bài 32). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc nón – lực hướng tâm</span><span class="en">The conical pendulum – centripetal force</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 32: Lực hướng tâm và gia tốc hướng tâm (con lắc nón)</span><span class="en dong">Physics 10 – Lesson 32: Centripetal force and centripetal acceleration (the conical pendulum)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="500" aria-label="Quả cầu đồng thau treo dưới dây trên giá thí nghiệm, quay đều trên đường tròn nằm ngang nét đứt vẽ phối cảnh; dây tạo thành mặt nón với trục thẳng đứng, góc α; mũi tên lực căng T, trọng lực mg và lực hướng tâm F hướng vào tâm"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Chiều dài dây</span><span class="en">String length</span>, L</span><output id="l-ra">0,60 m</output></label>
+          <input type="range" id="l" min="0.3" max="1" step="0.05" value="0.6">
+        </div>
+        <div class="dk-dong">
+          <label for="n"><span><span class="vi">Tốc độ quay (số vòng mỗi giây)</span><span class="en">Rate of turning (turns per second)</span>, f</span><output id="n-ra">1,00 Hz</output></label>
+          <input type="range" id="n" min="0.3" max="1.5" step="0.05" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng quả cầu</span><span class="en">Mass of the ball</span>, m</span><output id="m-ra">0,20 kg</output></label>
+          <input type="range" id="m" min="0.05" max="0.5" step="0.05" value="0.2">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <label class="dk-chon"><input type="checkbox" id="luc" checked> <span><span class="vi">Hiện vectơ lực</span><span class="en">Show force arrows</span></span></label>
+        <div class="hang-nut"><button type="button" class="nut nut--ly" id="dung"><span class="vi">Tạm dừng</span><span class="en">Pause</span></button></div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy hợp lực của lực căng và trọng lực nằm ngang, hướng vào tâm, đóng vai trò lực hướng tâm; tìm quan hệ giữa tốc độ quay và góc lệch của dây.</span><span class="en dong">See that the tension and the weight add up to a horizontal force towards the centre, which is the centripetal force; find how the rate of turning affects the string angle.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để L = 0,60 m, f = 1,00 Hz. Đọc góc α, bán kính r, lực căng T và lực hướng tâm F.</span><span class="en dong">Set L = 0.60 m and f = 1.00 Hz. Read the angle α, the radius r, the tension T and the centripetal force F.</span></li>
+          <li><span class="vi">Kiểm tra F = mg·tanα và F = mω²r cho cùng một kết quả. Tăng dần f, nhận xét α và T.</span><span class="en dong">Check that F = mg·tanα and F = mω²r give the same value. Raise f step by step and describe what happens to α and T.</span></li>
+          <li><span class="vi">Giảm f tới khi dây thẳng đứng. So sánh f lúc đó với (1/2π)·√(g/L).</span><span class="en dong">Lower f until the string hangs straight down. Compare that f with (1/2π)·√(g/L).</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vẽ các lực tác dụng lên quả cầu. Vì sao hợp lực nằm ngang?</span><span class="en dong">Draw the forces on the ball. Why is the resultant force horizontal?</span></li>
+          <li><span class="vi">Đổi khối lượng quả cầu, góc α có thay đổi không? Giải thích.</span><span class="en dong">Does the angle α change when you change the mass of the ball? Explain.</span></li>
+          <li><span class="vi">Nêu một ví dụ thực tế giống con lắc nón (đu quay dây văng, …).</span><span class="en dong">Give a real-life example like the conical pendulum (a swing ride at a fair, …).</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. g = 9,8 m/s², dây nhẹ không dãn, bỏ qua sức cản không khí, chuyển động đã ổn định. Đường tròn nằm ngang được vẽ phối cảnh (hơi dẹt) cho giống nhìn từ trên xuống một chút. Độ dài mũi tên lực tỉ lệ với độ lớn của lực.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. g = 9.8 m/s², light inextensible string, air resistance ignored, steady motion. The horizontal circle is drawn in perspective (slightly flattened), as if seen a little from above. Arrow lengths are proportional to the forces.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-con-lac-non.js?v=1"></script>
+</body>
+</html>
