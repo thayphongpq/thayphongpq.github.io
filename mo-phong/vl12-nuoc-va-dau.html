@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đun nước và dầu bằng hai bếp giống nhau – nhiệt dung riêng | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng hai cốc nước và dầu ăn (hoặc rượu) cùng khối lượng đặt trên hai bếp điện giống nhau: cùng nhận nhiệt lượng nhưng dầu nóng nhanh hơn vì nhiệt dung riêng nhỏ hơn; đồ thị nhiệt độ theo thời gian, Q = mcΔt (Vật lí 12, Bài 4). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đun nước và dầu – nhiệt dung riêng</span><span class="en">Heating water and oil – specific heat capacity</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 4: Nhiệt dung riêng</span><span class="en dong">Physics 12 – Lesson 4: Specific heat capacity</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hai cốc thuỷ tinh trên hai bếp điện giống nhau, cốc trái chứa nước xanh, cốc phải chứa dầu vàng, mỗi cốc có nhiệt kế và bảng số nhiệt độ, đồng hồ bấm giây ở giữa"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Nhiệt độ theo thời gian</span><span class="en">Temperature over time</span></h2>
+        <canvas id="cd" width="640" height="220" aria-label="Đồ thị hai đường nhiệt độ tăng theo thời gian, đường của dầu dốc hơn đường của nước"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="c1"><span class="vi">Cốc trái</span><span class="en">Left beaker</span></label>
+        <select id="c1"><option value="nuoc" selected>Nước · Water</option><option value="dau">Dầu ăn · Cooking oil</option><option value="ruou">Rượu · Alcohol</option></select>
+        <label for="c2"><span class="vi">Cốc phải</span><span class="en">Right beaker</span></label>
+        <select id="c2"><option value="nuoc">Nước · Water</option><option value="dau" selected>Dầu ăn · Cooking oil</option><option value="ruou">Rượu · Alcohol</option></select>
+        <div class="dk-dong">
+          <label for="p"><span><span class="vi">Công suất mỗi bếp</span><span class="en">Power of each heater</span>, P</span><output id="p-ra">300 W</output></label>
+          <input type="range" id="p" min="100" max="500" step="50" value="300">
+        </div>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng chất lỏng mỗi cốc</span><span class="en">Mass of liquid in each beaker</span>, m</span><output id="m-ra">200 g</output></label>
+          <input type="range" id="m" min="100" max="500" step="50" value="200">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="5">5×</option><option value="10" selected>10×</option><option value="20">20×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Bật hai bếp</span><span class="en">Switch both heaters on</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">So sánh mức tăng nhiệt độ của các chất khi nhận cùng nhiệt lượng; vận dụng Q = mcΔt để tính nhiệt dung riêng.</span><span class="en dong">Compare how much different liquids warm up for the same heat; use Q = mcΔt to work out specific heat capacity.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bật bếp, sau 60 s ghi nhiệt độ hai cốc.</span><span class="en dong">Switch on and write down both temperatures after 60 s.</span></li>
+          <li><span class="vi">Tính Q = P·t rồi tính c của mỗi chất từ Δt đo được.</span><span class="en dong">Work out Q = P·t, then c for each liquid from the measured Δt.</span></li>
+          <li><span class="vi">Tăng khối lượng chất lỏng gấp đôi. Đồ thị thay đổi thế nào?</span><span class="en dong">Double the mass of liquid. How does the graph change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Cần bao nhiêu nhiệt lượng để đun 200 g nước từ 25 °C lên 75 °C?</span><span class="en dong">How much heat is needed to warm 200 g of water from 25 °C to 75 °C?</span></li>
+          <li><span class="vi">Vì sao nước được dùng để làm mát động cơ ô tô?</span><span class="en dong">Why is water used to cool car engines?</span></li>
+          <li><span class="vi">Vì sao ở vùng ven biển, ngày và đêm chênh lệch nhiệt độ ít hơn ở sâu trong đất liền?</span><span class="en dong">Why do coastal places have smaller day–night temperature changes than places far inland?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Coi toàn bộ nhiệt của bếp truyền cho chất lỏng, bỏ qua nhiệt dung của cốc và sự hao nhiệt; c nước 4200, dầu ăn 2000, rượu 2500 J/(kg·K); nước sôi ở 100 °C, rượu ở 78 °C, dầu ăn coi như bốc khói ở 230 °C.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. All the heater's energy is taken to go into the liquid, ignoring the beaker and heat losses; c water 4200, cooking oil 2000, alcohol 2500 J/(kg·K); water boils at 100 °C, alcohol at 78 °C, and the oil is stopped at its 230 °C smoke point.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-nuoc-va-dau.js?v=1"></script>
+</body>
+</html>
