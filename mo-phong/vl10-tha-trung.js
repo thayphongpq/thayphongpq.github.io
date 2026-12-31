@@ -26,7 +26,7 @@
     } else if (pha === "cham") {
       // phát chậm lại 40 lần để thấy mặt đỡ lún
       tCham += h0 / 40; const tau = mat().tau, u = Math.min(1, tCham / tau);
-      nen = Math.sin(Math.PI * Math.min(u, .5)) * mat().day * (vo ? .4 : 1);
+      nen = Math.sin(Math.PI * u) * mat().day * (vo ? .4 : 1);
       if (u >= 1 || (vo && u > .3)) { pha = "xong"; chay = false; nut(); }
     }
     ve(); capNhat();
@@ -72,7 +72,7 @@
     if (pha === "cham" || pha === "xong") {
       const r = ketQua(), L = Math.min(150, 6 * Math.sqrt(r.Fmax)) * (pha === "cham" ? Math.sin(Math.PI * Math.min(1, tCham / m.tau)) : 0);
       if (L > 6) { c.strokeStyle = "#29d17a"; c.fillStyle = "#29d17a"; c.lineWidth = 4; c.beginPath(); c.moveTo(XE + 40, yM); c.lineTo(XE + 40, yM - L + 10); c.stroke(); c.lineWidth = 1; c.beginPath(); c.moveTo(XE + 40, yM - L); c.lineTo(XE + 33, yM - L + 12); c.lineTo(XE + 47, yM - L + 12); c.closePath(); c.fill(); c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText("F", XE + 50, yM - L / 2); }
-      if (pha === "cham") { c.fillStyle = "#132a4a"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("chậm 40 lần", "40× slow motion"), XE, 120); }
+      if (pha === "cham") { c.fillStyle = "#132a4a"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("chậm 40 lần", "40× slow motion"), 430, 120, 380); }
     }
     // thẻ công thức
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
@@ -84,7 +84,7 @@
     c.fillStyle = "#17202b"; c.font = "italic 18px 'Cambria Math', Cambria, serif"; c.fillText("F = Δp / Δt", 91, 74); c.font = "italic 15px 'Cambria Math', Cambria, serif"; c.fillText("Δp = m·√(2gh)", 91, 98);
     if (pha === "xong") {
       c.font = "800 18px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillStyle = vo ? "#e03131" : "#2f9e44";
-      c.fillText(vo ? MP.t("Trứng vỡ!", "The egg breaks!") : MP.t("Trứng không vỡ", "The egg survives"), XE, 150);
+      c.fillText(vo ? MP.t("Trứng vỡ!", "The egg breaks!") : MP.t("Trứng không vỡ", "The egg survives"), 430, 120, 380);
     }
   }
   function veDoThi() {
