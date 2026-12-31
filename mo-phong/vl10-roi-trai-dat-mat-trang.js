@@ -95,9 +95,9 @@
     c.fillStyle = "#23282e"; c.beginPath(); c.roundRect(x0 - 120, DAT - 4, 50, 12, 3); c.fill();
     MP.bong(c, .6); MP.kimLoai(c, x0 - 100, yTha - 50, 10, DAT - yTha + 48, false); MP.kimLoai(c, x0 - 100, yTha - 50, 150, 8, true); MP.bong(c, 0);
     // thước đo độ cao
-    c.strokeStyle = i ? "rgba(255,255,255,.6)" : "rgba(23,40,59,.55)"; c.fillStyle = c.strokeStyle; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
-    c.beginPath(); c.moveTo(x0 - 72, yTha); c.lineTo(x0 - 72, DAT); c.stroke();
-    for (let m = 0; m <= cao() + 1e-9; m += 0.5) { const y = DAT - m * PX; c.beginPath(); c.moveTo(x0 - 78, y); c.lineTo(x0 - 72, y); c.stroke(); c.fillText(chu(m, 1) + " m", x0 - 80, y + 3); }
+    c.strokeStyle = i ? "rgba(255,255,255,.6)" : "rgba(23,40,59,.55)"; c.fillStyle = c.strokeStyle; c.font = "600 10px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
+    c.beginPath(); c.moveTo(x0 + 66, yTha); c.lineTo(x0 + 66, DAT); c.stroke();
+    for (let m = 0.5; m <= cao() + 1e-9; m += 0.5) { const y = DAT - m * PX; c.beginPath(); c.moveTo(x0 + 66, y); c.lineTo(x0 + 72, y); c.stroke(); c.fillText(chu(m, 1) + " m", x0 + 75, y + 3); }
     // nhãn nơi làm thí nghiệm
     const ten = (i ? MP.t(NOI[noi()][1], NOI[noi()][2]) : MP.t("Trái Đất", "Earth")) + "  g = " + chu(k[0].g, 2) + " m/s²";
     c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; const w = c.measureText(ten).width + 22;
