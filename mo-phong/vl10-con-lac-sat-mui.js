@@ -51,7 +51,7 @@
     c.strokeStyle = "#495057"; c.lineWidth = 1.5; c.beginPath(); c.moveTo(PX, PY); c.lineTo(bx, by); c.stroke(); c.lineWidth = 1;
     MP.bong(c, .6); const gb = c.createRadialGradient(bx - 8, by - 8, 3, bx, by, 26); gb.addColorStop(0, "#9775fa"); gb.addColorStop(1, "#3b1f8f"); c.fillStyle = gb; c.beginPath(); c.arc(bx, by, 24, 0, 7); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#1a1040"; [[-6, -8], [4, -10], [0, 0]].forEach(function (p) { c.beginPath(); c.arc(bx + p[0], by + p[1], 3, 0, 7); c.fill(); });
-    if (cham && v0() > 0) { c.fillStyle = "#c92a2a"; c.font = "900 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("ỐI!", "OUCH!"), xT - 60, yT - 50); }
+    if (cham && v0() > 0) { c.fillStyle = "#c92a2a"; c.font = "900 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("ỐI!", "OUCH!"), xT + 20, yT - 60); }
     // cột năng lượng
     const Wt = M * G * hTu(th), Wd = 0.5 * M * Math.pow(L * w, 2), W0 = M * G * hTu(th0()) + 0.5 * M * v0() * v0(), sc = 160 / Math.max(1, W0);
     const x0 = 30, y0 = 210;
