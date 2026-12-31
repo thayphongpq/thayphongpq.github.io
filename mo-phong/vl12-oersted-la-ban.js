@@ -42,7 +42,7 @@
     // dây nối, pin, khoá
     c.strokeStyle = "#c92a2a"; c.lineWidth = 3; c.beginPath(); c.moveTo(CX + 22, 18); c.lineTo(560, 18); c.lineTo(560, 160); c.stroke();
     c.strokeStyle = "#212529"; c.beginPath(); c.moveTo(CX + 22, H - 18); c.lineTo(560, H - 18); c.lineTo(560, 290); c.stroke(); c.lineWidth = 1;
-    MP.bong(c, .5); c.fillStyle = "#343a40"; c.beginPath(); c.roundRect(520, 160, 80, 60, 6); c.fill(); MP.bong(c, 0);
+    MP.bong(c, .5); c.fillStyle = "#495057"; c.beginPath(); c.roundRect(520, 160, 80, 60, 6); c.fill(); MP.bong(c, 0); c.strokeStyle = "#ced4da"; c.stroke();
     c.fillStyle = "#fab005"; c.fillRect(520, 160, 80, 10); c.fillStyle = "#fff"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Nguồn", "Supply"), 560, 192); c.fillText(chu(+$("i").value, 1) + " A", 560, 210);
     c.fillStyle = "#495057"; c.fillRect(540, 270, 40, 20); c.strokeStyle = dong ? "#2f9e44" : "#c92a2a"; c.lineWidth = 4; c.beginPath(); c.moveTo(545, 268); c.lineTo(575, dong ? 268 : 245); c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#f8f9fa"; c.font = "11px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Khoá K", "Switch"), 560, 305);
