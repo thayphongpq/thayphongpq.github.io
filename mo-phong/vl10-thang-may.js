@@ -54,7 +54,7 @@
     for (let k = 0; k <= SO_TANG; k++) {
       const ys = yCab - (k * TANG - y) * PXT; if (ys < -40 || ys > H + 40) continue;
       c.fillStyle = "#3a424b"; c.fillRect(0, ys, W, 10);
-      c.fillStyle = "#e3b04b"; c.font = "700 16px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Tầng ", "Floor ") + (k + 1), 14, ys - 10);
+      c.fillStyle = "#e3b04b"; c.font = "700 16px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Tầng " + (k + 1), "Floor " + (k + 1)), 14, ys - 10);
     }
     // ray dẫn và cáp
     c.fillStyle = "#2b3138"; c.fillRect(150, 0, 8, H); c.fillRect(402, 0, 8, H);
@@ -84,15 +84,15 @@
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17202b"; c.textAlign = "center"; c.font = "italic 20px 'Cambria Math', Cambria, serif"; c.fillText("N = m(g + a)", 530, 53, 168);
     // giai đoạn và số đo
-    const gd = kb()[giaiDoan(tg)]; c.font = "700 14px 'Be Vietnam Pro', Arial"; const ten = MP.t(gd[0], gd[1]), w = c.measureText(ten).width + 24;
-    c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(530 - w / 2, 80, w, 26, 13); c.fill(); c.strokeStyle = "#e3b04b"; c.lineWidth = 1.4; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#fff"; c.fillText(ten, 530, 98, 190);
+    const gd = kb()[giaiDoan(tg)]; c.font = "700 14px 'Be Vietnam Pro', Arial"; const ten = MP.t(gd[0], gd[1]), w = Math.min(208, c.measureText(ten).width + 24), xg = W - 16 - w / 2;
+    c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(xg - w / 2, 80, w, 26, 13); c.fill(); c.strokeStyle = "#e3b04b"; c.lineWidth = 1.4; c.stroke(); c.lineWidth = 1;
+    c.fillStyle = "#fff"; c.fillText(ten, xg, 98, w - 16);
     MP.bong(c, .6); c.fillStyle = "rgba(15,22,30,.85)"; c.beginPath(); c.roundRect(440, 330, 180, 98, 8); c.fill(); MP.bong(c, 0);
     c.font = "600 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     c.fillStyle = "#ffc24d"; c.fillText("a = " + chu(a, 2) + " m/s²", 454, 354);
     c.fillStyle = "#cfe3ff"; c.fillText("v = " + chu(v, 2) + " m/s", 454, 376);
-    c.fillStyle = "#9ff0c2"; c.fillText(MP.t("Cân chỉ ", "Scale reads ") + chu(N / G, 1) + " kg", 454, 398, 160);
-    c.fillStyle = "#ffb3b3"; c.fillText(MP.t("Khối lượng thật ", "Real mass ") + chu(m(), 0) + " kg", 454, 420, 160);
+    c.fillStyle = "#9ff0c2"; c.fillText(MP.t("Cân chỉ " + chu(N / G, 1) + " kg", "Scale reads " + chu(N / G, 1) + " kg"), 454, 398, 160);
+    c.fillStyle = "#ffb3b3"; c.fillText(MP.t("Khối lượng thật " + chu(m(), 0) + " kg", "Real mass " + chu(m(), 0) + " kg"), 454, 420, 160);
   }
   function veDoThi() {
     const c = ctxD, T = tongTG(); MP.nenDoThi(c, 640, 220);
