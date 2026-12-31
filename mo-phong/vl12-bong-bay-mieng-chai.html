@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Bóng bay trên miệng chai nhúng nước nóng, nước đá – định luật Charles | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng bóng bay bịt miệng chai 500 mL nhúng vào nước nóng hoặc nước đá: khí nở ra làm bóng phồng, co lại làm bóng lõm vào chai; đồ thị V theo nhiệt độ kéo dài tới −273 °C (Vật lí 12, Bài 10, định luật Charles). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Bóng bay trên miệng chai – định luật Charles</span><span class="en">Balloon on a bottle – Charles's law</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 10: Định luật Charles</span><span class="en dong">Physics 12 – Lesson 10: Charles's law</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Chai thuỷ tinh bịt bóng bay đỏ ở miệng, đặt trong cốc nước lớn có nhiệt kế; nước nóng bốc hơi hoặc nước có đá; bóng phồng lên hoặc lõm vào chai"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Thể tích khí theo nhiệt độ</span><span class="en">Air volume against temperature</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị thể tích theo nhiệt độ, các điểm đo nằm trên đường thẳng nét đứt cắt trục nhiệt độ ở −273 độ C"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="nuoc"><span><span class="vi">Nhiệt độ nước trong cốc</span><span class="en">Water temperature</span></span><output id="nuoc-ra">80 °C</output></label>
+          <input type="range" id="nuoc" min="0" max="95" step="5" value="80">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Nhúng chai vào nước</span><span class="en">Put the bottle in</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Quan sát khí nở ra, co lại khi nhiệt độ thay đổi ở áp suất gần như không đổi; kiểm tra V/T = hằng số và ý nghĩa của độ không tuyệt đối.</span><span class="en dong">Watch air expand and shrink as the temperature changes at nearly constant pressure; check V/T = constant and see what absolute zero means.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Nhúng chai vào nước 80 °C. Ghi thể tích khí khi nhiệt độ ổn định.</span><span class="en dong">Put the bottle in 80 °C water. Write down the air volume once the temperature settles.</span></li>
+          <li><span class="vi">Chuyển sang nước 0 °C (có đá) rồi nhúng tiếp. Bóng thay đổi thế nào?</span><span class="en dong">Change to 0 °C water with ice and put it in again. What happens to the balloon?</span></li>
+          <li><span class="vi">Xem đồ thị: kéo dài đường thẳng, nó cắt trục nhiệt độ ở đâu?</span><span class="en dong">Look at the graph: extend the line. Where does it cross the temperature axis?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">500 mL không khí ở 27 °C được đun nóng đẳng áp tới 87 °C. Thể tích mới là bao nhiêu?</span><span class="en dong">500 mL of air at 27 °C is heated at constant pressure to 87 °C. What is the new volume?</span></li>
+          <li><span class="vi">Vì sao phải dùng nhiệt độ tuyệt đối (K) trong định luật Charles?</span><span class="en dong">Why must the absolute temperature (K) be used in Charles's law?</span></li>
+          <li><span class="vi">Quả bóng bơm căng để ngoài nắng có thể bị nổ. Giải thích.</span><span class="en dong">A fully pumped ball left in the sun can burst. Explain why.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Chai 500 mL, khí lí tưởng, bỏ qua sức căng của vỏ bóng nên coi áp suất không đổi; nhiệt độ khí tiến dần tới nhiệt độ nước. Không dùng nước sôi khi làm thí nghiệm thật với học sinh.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 500 mL bottle, ideal gas, ignoring the stretch of the balloon so the pressure stays constant; the air temperature moves gradually towards the water temperature. Do not use boiling water when students do the real experiment.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-bong-bay-mieng-chai.js?v=1"></script>
+</body>
+</html>
