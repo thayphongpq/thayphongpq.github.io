@@ -700,7 +700,15 @@
       if (!bang.tHead && hang.length > 1 && hang[0].querySelector("th")) { dau = hang[0]; hang = hang.slice(1); }
       cha = tb;
     } else if (T) { hang = Array.prototype.slice.call(T.children); cha = T; }
-    else { if (con.length < 2) return [c]; hang = con; cha = c; }
+    else {
+      if (con.length === 1 && con[0].tagName === "DIV" && c.parentNode === e) {
+        // hộp bọc đúng một hộp con (vd. mảnh cột chứa một hộp thí nghiệm): bỏ lớp bọc rồi chia hộp con
+        var mot = con[0]; e.insertBefore(mot, c); c.remove(); mot.classList.remove("cot-don");
+        (e._goc = e._goc || []).push({ goc: c, manh: [mot], tra: [{ cha: c, con: [mot] }] });
+        return tachKhoi(e, mot, cho);
+      }
+      if (con.length < 2) return [c]; hang = con; cha = c;
+    }
     if (hang.length < 2) return [c];
     var tong = hang.reduce(function (t, h) { return t + caoMuc(h); }, 0);
     var nhom = chiaNhom(hang, caoKhoi(c) - tong, cho);
