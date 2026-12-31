@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Quả cầu dao động giữa hai bản tụ – chuông tĩnh điện | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng chuông tĩnh điện: quả cầu kim loại nhẹ treo giữa hai bản phẳng nối nguồn cao áp, chạm bản nào nhận điện tích cùng dấu và bị điện trường đều E = U/d đẩy sang bản kia; đo tần số và dòng điện trung bình (Vật lí 11, Bài 18). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Quả cầu dao động giữa hai bản tụ</span><span class="en">A ball bouncing between charged plates</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 18: Điện trường đều</span><span class="en dong">Physics 11 – Lesson 18: Uniform electric fields</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hai bản kim loại thẳng đứng trên chân cách điện nối với nguồn cao áp, bản phải dương, bản trái âm; quả cầu treo bằng dây ở giữa, đường sức điện nằm ngang, tia lửa nhỏ khi quả cầu chạm bản"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="u"><span><span class="vi">Hiệu điện thế giữa hai bản</span><span class="en">Voltage across the plates</span>, U</span><output id="u-ra">4,0 kV</output></label>
+          <input type="range" id="u" min="0.5" max="10" step="0.5" value="4">
+        </div>
+        <div class="dk-dong">
+          <label for="d"><span><span class="vi">Khoảng cách hai bản</span><span class="en">Plate separation</span>, d</span><output id="d-ra">10 cm</output></label>
+          <input type="range" id="d" min="6" max="14" step="1" value="10">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Bật nguồn, cho quả cầu chạm bản dương</span><span class="en">Switch on, touch the ball to the + plate</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Vận dụng E = U/d và F = qE để giải thích chuyển động của quả cầu; thấy điện tích chuyển động tạo thành dòng điện.</span><span class="en dong">Use E = U/d and F = qE to explain how the ball moves, and see that moving charge makes a current.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Với d = 10 cm, tăng U từ 1 kV lên 8 kV. Ghi tần số đi về và dòng điện.</span><span class="en dong">With d = 10 cm, raise U from 1 kV to 8 kV. Write down the round-trip frequency and the current.</span></li>
+          <li><span class="vi">Giữ U = 4 kV, đổi d. Cường độ điện trường thay đổi thế nào?</span><span class="en dong">Keep U = 4 kV and change d. How does the field strength change?</span></li>
+          <li><span class="vi">Tìm hiệu điện thế nhỏ nhất để quả cầu còn chạy qua lại được.</span><span class="en dong">Find the smallest voltage that keeps the ball going back and forth.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Hai bản cách nhau 10 cm, U = 5 kV. Tính E và lực lên điện tích 0,15 nC.</span><span class="en dong">The plates are 10 cm apart and U = 5 kV. Find E and the force on a 0.15 nC charge.</span></li>
+          <li><span class="vi">Vì sao quả cầu vừa chạm bản dương lại bị bản dương đẩy ra?</span><span class="en dong">Why is the ball pushed away from the positive plate right after touching it?</span></li>
+          <li><span class="vi">Mỗi giây quả cầu đi về 3 lần, mỗi lần chở 0,12 nC. Tính cường độ dòng điện trung bình.</span><span class="en dong">The ball makes 3 round trips a second and carries 0.12 nC each way. Find the average current.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Quả cầu 2 g, bán kính 1 cm, dây dài 30 cm; điện tích mỗi lần chạm lấy gần đúng q = C·U với C = 3·10⁻¹¹ F; có tính lực cản không khí. Thí nghiệm thật dùng điện áp cao: chỉ giáo viên thực hiện.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 2 g ball of radius 1 cm on a 30 cm thread; the charge per touch is taken as q = C·U with C = 3·10⁻¹¹ F; air drag is included. The real experiment uses high voltage: teacher demonstration only.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-qua-cau-giua-hai-ban.js?v=1"></script>
+</body>
+</html>

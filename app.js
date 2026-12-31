@@ -157,6 +157,7 @@
     { ten: "Định luật Coulomb", lop: "11", bai: "Bài 16", tep: "vl11-coulomb.html", anh: "coulomb.svg" },
     { ten: "Điện trường – đường sức điện", lop: "11", bai: "Bài 17", tep: "vl11-dien-truong.html", anh: "dien-truong.svg" },
     { ten: "Điện trường đều – chuyển động của electron", lop: "11", bai: "Bài 18", tep: "vl11-dien-truong-deu.html", anh: "dien-truong-deu.svg" },
+    { ten: "Quả cầu dao động giữa hai bản tụ – chuông tĩnh điện", lop: "11", bai: "Bài 18", tep: "vl11-qua-cau-giua-hai-ban.html", anh: "qua-cau-giua-hai-ban.svg" },
     { ten: "Thế năng điện – điện thế – hiệu điện thế", lop: "11", bai: "Bài 19, 20", tep: "vl11-dien-the.html", anh: "dien-the.svg" },
     { ten: "Tụ điện – điện dung, ghép tụ, năng lượng", lop: "11", bai: "Bài 21", tep: "vl11-tu-dien.html", anh: "tu-dien.svg" },
     { ten: "Cường độ dòng điện – tốc độ trôi của electron", lop: "11", bai: "Bài 22", tep: "vl11-cuong-do-dong-dien.html", anh: "cuong-do-dong-dien.svg" },
