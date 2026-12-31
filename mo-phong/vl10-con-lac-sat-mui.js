@@ -6,18 +6,18 @@
   const $ = function (id) { return document.getElementById(id); };
   const W = 640, H = 420, L = 3, M = 7, G = 9.8, PX = 360, PY = 20, K = 80;
   const cv = $("cv");
-  let ctx = MP.ve(cv, W, H), th = 0, w = 0, chay = false, truoc = 0, tg = 0, cham = false, thMin = 0, daQua = false;
+  let ctx = MP.ve(cv, W, H), th = 0, w = 0, chay = false, truoc = 0, tg = 0, cham = false, thMin = 0, daQua = false, daSang = false;
   const th0 = function () { return +$("goc").value * Math.PI / 180; }, v0 = function () { return +$("day").value; }, k = function () { return +$("can").value; };
   function chu(x, n) { const s = MP.so(x, n); return MP.ngu() === "en" ? s.replace(/,/g, ".") : s; }
   function hai(vi, en) { return "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>"; }
   const hTu = function (a) { return L * (1 - Math.cos(a)); };
-  function datLai() { th = -th0(); w = 0; chay = false; tg = 0; cham = false; thMin = th; daQua = false; nut(); capNhat(); ve(); }
+  function datLai() { th = -th0(); w = 0; chay = false; tg = 0; cham = false; thMin = th; daQua = false; daSang = false; nut(); capNhat(); ve(); }
   function nut() { const b = $("chay"); b.querySelector(".vi").textContent = chay ? "Tạm dừng" : "Thả quả nặng"; b.querySelector(".en").textContent = chay ? "Pause" : "Let go"; }
   function lap(t) {
     if (!chay) return;
     const h = Math.min(0.04, (t - truoc) / 1000); truoc = t;
     for (let i = 0; i < 20; i++) { const d = h / 20; const a = -G / L * Math.sin(th) - k() * w * Math.abs(w); w += a * d; th += w * d; tg += d;
-      if (tg > 0.5 && th < 0 && w < 0) { if (th < thMin) thMin = th; } if (tg > 0.5 && w >= 0 && th < 0 && !daQua) daQua = true; }
+      if (th > 0) daSang = true; if (daSang && !daQua && th < 0 && w >= 0) { daQua = true; thMin = th; } }
     if (tg > 0.5 && th <= -th0() - 0.003) { cham = true; chay = false; th = -th0(); nut(); }
     ve(); capNhat();
     if (chay) requestAnimationFrame(lap);
