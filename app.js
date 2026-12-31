@@ -1193,10 +1193,34 @@
     document.title = "Leo tháp kiến thức - " + THONG_TIN.tenTrang;
     const ds = deChoiDuoc();
     return dauMuc("Leo tháp kiến thức", "Trả lời đúng liên tiếp để leo lên đỉnh tháp " + BAC + " bậc. Bậc " + MOC.join(" và ") + " là mốc an toàn. Mỗi lượt có 3 quyền trợ giúp: 50:50, Hỏi cả lớp và Hỏi bạn thân.") +
-      khoi("Chọn bộ câu hỏi", ds.length ? '<ul class="ds">' + ds.map(function (d) {
-        return '<li class="' + mauMon(d.mon, d.lop) + '"><span class="ds__loai">' + esc(d.mon) + '</span><span class="ds__ten"><b>' + esc(d.ten) + '</b><span class="phu">' + esc(tenLop(d)) + "</span></span>" +
+      khoi("Chọn bộ câu hỏi", ds.length ? locTroChoiHtml(ds) + '<ul class="ds" id="tc-ds">' + ds.map(function (d) {
+        return '<li class="' + mauMon(d.mon, d.lop) + '" data-mon="' + esc(d.mon) + '" data-lop="' + esc(d.lop) + '" data-tim="' + esc(cumTu(d.ten + " " + d.mon + " " + tenLop(d))) + '"><span class="ds__loai">' + esc(d.mon) + '</span><span class="ds__ten"><b>' + esc(d.ten) + '</b><span class="phu">' + esc(tenLop(d)) + "</span></span>" +
           '<a class="ds__mo" href="#/tro-choi/' + esc(d.slug) + '">Chơi ›</a></li>';
       }).join("") + "</ul>" : '<div class="trong">Chưa có bộ câu hỏi nào.</div>');
+  }
+  // Bộ lọc danh sách trò chơi (hàng trăm bộ câu hỏi): lọc theo môn, lớp và tìm theo tên đề, không tải lại trang.
+  function locTroChoiHtml(ds) {
+    const nhom = function (ten, khoa, ca) {
+      return '<div class="loc__hang"><span class="loc__ten">' + ten + "</span>" + [["", "Tất cả"]].concat(ca).map(function (n, i) {
+        return '<button type="button" class="chip" data-loc-tc="' + khoa + '" data-giatri="' + esc(n[0]) + '" aria-pressed="' + (i === 0) + '">' + esc(n[1]) + "</button>";
+      }).join("") + "</div>";
+    };
+    const mon = duyNhat(ds, "mon").map(function (m) { return [m, m]; });
+    const lop = duyNhat(ds, "lop").sort().map(function (l) { return [l, /^\d+$/.test(l) ? "Lớp " + l : l === "HSG" ? "Ôn thi HSG" : l === "GV" ? "Giáo viên" : l]; });
+    return '<div class="loc" id="tc-loc">' + nhom("Môn", "mon", mon) + nhom("Lớp", "lop", lop) + "</div>" +
+      '<div class="tv-cong-cu"><input type="search" id="tim-tc" placeholder="Tìm theo tên đề, trường, thầy cô…" aria-label="Tìm bộ câu hỏi"><span class="phu" id="tc-dem">' + ds.length + " bộ câu hỏi</span></div>";
+  }
+  function locTroChoi() {
+    const chon = function (k) { const b = document.querySelector('[data-loc-tc="' + k + '"][aria-pressed="true"]'); return b ? b.dataset.giatri : ""; };
+    const mon = chon("mon"), lop = chon("lop"), o = document.getElementById("tim-tc"), cum = o ? cumTu(o.value) : "";
+    let dem = 0;
+    document.querySelectorAll("#tc-ds > li").forEach(function (li) {
+      const hien = (!mon || li.dataset.mon === mon) && (!lop || li.dataset.lop === lop) && (!cum || li.dataset.tim.indexOf(cum) >= 0);
+      li.hidden = !hien;
+      if (hien) dem++;
+    });
+    const d = document.getElementById("tc-dem");
+    if (d) d.textContent = dem ? dem + " bộ câu hỏi" : "Không có bộ câu hỏi phù hợp";
   }
   function tronDs(a) {
     a = a.slice();
@@ -1847,6 +1871,7 @@
   });
   app.addEventListener("input", function (e) {
     if (e.target.id === "tim-tu") { locTuVung(e.target.value); return; }
+    if (e.target.id === "tim-tc") { locTroChoi(); return; }
     if (e.target.type === "text" || e.target.tagName === "TEXTAREA") ghiTraLoi(e);
   });
   // Tìm thuật ngữ theo cả cụm từ (không dấu), ví dụ "gia toc" khớp "gia tốc" nhưng không khớp "giao thức".
@@ -1864,6 +1889,12 @@
   }
 
   app.addEventListener("click", function (e) {
+    const locTc = e.target.closest("[data-loc-tc]");
+    if (locTc) {
+      document.querySelectorAll('[data-loc-tc="' + locTc.dataset.locTc + '"]').forEach(function (b) { b.setAttribute("aria-pressed", String(b === locTc)); });
+      locTroChoi();
+      return;
+    }
     const ngonNgu = e.target.closest("[data-ngon-ngu]");
     if (ngonNgu && baiDangDoc) {
       window.BaiHoc.ghiCheDo(ngonNgu.dataset.ngonNgu);
