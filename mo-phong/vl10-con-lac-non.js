@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const G = 9.8, W = 640, H = 500, CX = 300, Y0 = 70, PX = 200, NGHIENG = 0.32, BAN = 455;
+  const G = 9.8, W = 640, H = 500, CX = 320, Y0 = 70, PX = 300, NGHIENG = 0.32, BAN = 455;
   const cv = $("cv");
   let ctx = MP.ve(cv, W, H), chay = true, truoc = 0, phi = 0, vet = [];
   const dai = function () { return +$("l").value; }, n = function () { return +$("n").value; }, m = function () { return +$("m").value; };
@@ -68,8 +68,8 @@
     if ($("luc").checked) {
       const k = 46 / (m() * G), mg = m() * G * k, dX = CX - x, dY = Y0 - y, d = Math.hypot(dX, dY) || 1;
       muiTen(c, x, y, x, y + mg, "#ff4d4d"); the(c, x + 22, y + mg - 4, "mg", "#ff6b6b");
-      const LT = Math.min(d - 18, s.T * k); muiTen(c, x, y, x + dX / d * LT, y + dY / d * LT, "#29d17a"); the(c, x + dX / d * LT * .6 + (x > CX ? 22 : -22), y + dY / d * LT * .6, "T", "#3ee08d");
-      if (s.nghieng && r > 6) { const LF = s.F * k, ux = (CX - x), uy = (yP - y), dd = Math.hypot(ux, uy) || 1; muiTen(c, x, y, x + ux / dd * LF, y + uy / dd * LF, "#ffb020", true); the(c, x + ux / dd * LF * .5, y + uy / dd * LF * .5 - 18, "F_ht", "#ffc24d"); }
+      const LT = Math.min(d - 18, s.T * k); muiTen(c, x, y, x + dX / d * LT, y + dY / d * LT, "#29d17a"); the(c, x + dX / d * (LT + 18), y + dY / d * (LT + 18), "T", "#3ee08d");
+      if (s.nghieng && r > 6) { const LF = s.F * k, ux = (CX - x), uy = (yP - y), dd = Math.hypot(ux, uy) || 1; muiTen(c, x, y, x + ux / dd * LF, y + uy / dd * LF, "#ffb020", true); the(c, x + ux / dd * LF * .5, y + uy / dd * LF * .5 + 20, "F_ht", "#ffc24d"); }
     }
     // thẻ công thức
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
