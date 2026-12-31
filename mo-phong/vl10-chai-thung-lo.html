@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Chai nước thủng ba lỗ – áp suất chất lỏng theo độ sâu | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng chai nước thủng ba lỗ ở các độ sâu khác nhau: áp suất p = p₀ + ρgd tăng theo độ sâu, tia phun ra mạnh hơn ở lỗ sâu hơn, tốc độ tia v = √(2gd), tầm xa trên khay hứng (Vật lí 10, Bài 34). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Chai nước thủng ba lỗ</span><span class="en">A bottle with three holes</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 34: Khối lượng riêng. Áp suất chất lỏng</span><span class="en dong">Physics 10 – Lesson 34: Density. Liquid pressure</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Chai nhựa đựng chất lỏng đặt trên giá, thành chai có ba lỗ ở ba độ cao; các tia chất lỏng phun ra theo đường cong rơi xuống khay hứng có thước đo tầm xa"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="cl"><span class="vi">Chất lỏng trong chai</span><span class="en">Liquid in the bottle</span></label>
+        <select id="cl"><option value="nuoc" selected>Nước · water</option><option value="dau">Dầu ăn · cooking oil</option><option value="muoi">Nước muối đặc · strong salt water</option></select>
+        <label class="dk-chon"><input type="checkbox" id="lo0" checked> <span><span class="vi">Mở lỗ 1 (thấp nhất)</span><span class="en">Open hole 1 (lowest)</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="lo1" checked> <span><span class="vi">Mở lỗ 2 (giữa)</span><span class="en">Open hole 2 (middle)</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="lo2" checked> <span><span class="vi">Mở lỗ 3 (cao nhất)</span><span class="en">Open hole 3 (highest)</span></span></label>
+        <label class="dk-chon"><input type="checkbox" id="giu" checked> <span><span class="vi">Rót thêm để mực chất lỏng không đổi</span><span class="en">Keep topping up so the level stays the same</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="day"><span class="vi">Đổ đầy chai</span><span class="en">Fill the bottle</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết áp suất chất lỏng tăng theo độ sâu; vận dụng p = p₀ + ρgd.</span><span class="en dong">See that liquid pressure increases with depth; use p = p₀ + ρgd.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Mở cả ba lỗ, giữ mực nước không đổi. Tia nào phun mạnh nhất? Ghi áp suất tại mỗi lỗ.</span><span class="en dong">Open all three holes and keep the level steady. Which jet is strongest? Note the pressure at each hole.</span></li>
+          <li><span class="vi">Đổi sang dầu ăn và nước muối. Áp suất thay đổi thế nào? Tia nước có thay đổi không?</span><span class="en dong">Switch to cooking oil and to salt water. How does the pressure change? Do the jets change?</span></li>
+          <li><span class="vi">Bỏ chọn rót thêm. Quan sát các tia khi mực nước hạ dần.</span><span class="en dong">Untick topping up. Watch the jets as the level drops.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tính áp suất do nước gây ra tại lỗ sâu 23 cm.</span><span class="en dong">Work out the pressure due to the water at a hole 23 cm deep.</span></li>
+          <li><span class="vi">Vì sao thân đập thuỷ điện phía dưới làm dày hơn phía trên?</span><span class="en dong">Why is a dam thicker at the bottom than at the top?</span></li>
+          <li><span class="vi">Vì sao thợ lặn càng xuống sâu càng phải mặc đồ lặn chịu áp lực tốt hơn?</span><span class="en dong">Why do divers need stronger suits the deeper they go?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Chai cao 30 cm đặt trên giá cao 30 cm; ba lỗ cách đáy chai 5 cm, 13 cm, 21 cm; p₀ = 101,3 kPa; g = 9,8 m/s². Bỏ qua ma sát và lực cản của không khí; tốc độ tia theo định luật Torricelli.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 30 cm bottle on a 30 cm stand; the holes are 5 cm, 13 cm and 21 cm above the bottom; p₀ = 101.3 kPa; g = 9.8 m/s². Friction and air resistance are ignored; the jet speed follows Torricelli's law.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-chai-thung-lo.js?v=1"></script>
+</body>
+</html>
