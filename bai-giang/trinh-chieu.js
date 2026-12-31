@@ -629,9 +629,15 @@
       e.style.setProperty("--ma", buoc[b][0]); e.style.setProperty("--anh", buoc[b][1] + "vh");
       if (buoc[b][2] < 1) e.style.setProperty("--thu", buoc[b][2]);
       if (b > 0) e.classList.add("py-ngang"); // ô chạy Python: mã bên trái, dữ liệu vào + nút bên phải
-      if (caoNoiDung(e) <= gioi || chiaTrang(e, gioi)) return false;
+      if (caoNoiDung(e) <= gioi) return false;
+      if (chiaTrang(e, gioi)) { if (e._soTrang > 1 && e.querySelector("figure img")) phongAnh(e, gioi, buoc[b][1]); return false; }
     }
     e.classList.add("tran"); return true;
+  }
+  // Đã chia phần nhưng hình bị thu nhỏ theo bước chung: thử phóng hình lại to nhất mà mọi phần vẫn vừa khung (chữ trong hình đọc được trên máy chiếu)
+  function phongAnh(e, gioi, a0) {
+    for (var a = 46; a > a0; a -= 4) { boTrang(e); e.style.setProperty("--anh", a + "vh"); if (chiaTrang(e, gioi)) return; }
+    boTrang(e); e.style.setProperty("--anh", a0 + "vh"); chiaTrang(e, gioi);
   }
   // ---- Chia slide dài thành phần (trang con). Số slide không đổi nên KHBD giữ nguyên số slide. ----
   function thanCon(e) { return Array.prototype.slice.call(e.children, e._dau || 0); }
