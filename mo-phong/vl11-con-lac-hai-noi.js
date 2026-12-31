@@ -110,11 +110,11 @@
   }
   function theCongThuc(c) {
     const x = W / 2, y = 52;
-    MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(x - 78, y, 156, 54, 8); c.fill(); MP.bong(c, 0);
+    MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.font = "italic 22px 'Cambria Math', Cambria, serif"; const wTh = Math.max(156, c.measureText("T = 2π").width + 78); c.beginPath(); c.roundRect(x - 78, y, wTh, 54, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
     c.fillStyle = "#17202b"; c.textAlign = "left"; c.font = "italic 22px 'Cambria Math', Cambria, serif"; c.fillText("T = 2π", x - 62, y + 35);
-    // căn bậc hai l/g
-    const sx = x + 6; c.strokeStyle = "#17202b"; c.lineWidth = 1.6; c.beginPath(); c.moveTo(sx - 6, y + 28); c.lineTo(sx - 2, y + 25); c.lineTo(sx + 4, y + 44); c.lineTo(sx + 10, y + 8); c.lineTo(sx + 48, y + 8); c.stroke();
+    // căn bậc hai l/g, đặt ngay sau chữ (trên điện thoại chữ được phóng to)
+    const sx = Math.max(x + 6, x - 62 + c.measureText("T = 2π").width + 10); c.strokeStyle = "#17202b"; c.lineWidth = 1.6; c.beginPath(); c.moveTo(sx - 6, y + 28); c.lineTo(sx - 2, y + 25); c.lineTo(sx + 4, y + 44); c.lineTo(sx + 10, y + 8); c.lineTo(sx + 48, y + 8); c.stroke();
     c.beginPath(); c.moveTo(sx + 14, y + 27); c.lineTo(sx + 44, y + 27); c.stroke(); c.lineWidth = 1;
     c.font = "italic 18px 'Cambria Math', Cambria, serif"; c.textAlign = "center"; c.fillText("l", sx + 29, y + 23); c.fillText("g", sx + 29, y + 44);
   }
