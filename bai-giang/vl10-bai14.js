@@ -1578,6 +1578,27 @@ window.BAI_GIANG = {
        {
         "thiNghiem": {
          "ten": {
+          "vi": "Hai máng nghiêng của Galilei (Góc Lý Tin)",
+          "en": "Galileo's two ramps (Góc Lý Tin)"
+         },
+         "url": "../mo-phong/vl10-galileo.html",
+         "nguon": "Mô phỏng song ngữ của Góc Lý Tin, chạy ngay trên slide",
+         "kiem": "31/12/2026: tệp mo-phong/vl10-galileo.html có trong kho, có trong mục Mô phỏng; thầy chọn gắn vào slide này",
+         "ds": [
+          {
+           "vi": "Thả bi trên mặt cát, khăn vải rồi mặt nhẵn: bi lên máng phải gần độ cao h hơn khi ma sát giảm.",
+           "en": "Release the ball on sand, cloth, then a smooth surface: with less friction it rises closer to height h."
+          },
+          {
+           "vi": "Giảm góc α về 0° (máng nằm ngang): bi lăn xa mãi, không cần lực để duy trì chuyển động.",
+           "en": "Lower α to 0° (a flat ramp): the ball keeps rolling, no force is needed to keep it moving."
+          }
+         ]
+        }
+       },
+       {
+        "thiNghiem": {
+         "ten": {
           "vi": "Lực và chuyển động: 8 tình huống ΣF = ma (Góc Lý Tin)",
           "en": "Forces and motion: 8 situations with ΣF = ma (Góc Lý Tin)"
          },
@@ -1635,6 +1656,14 @@ window.BAI_GIANG = {
     }
    ],
    "giang": [
+    [
+     "Let's test Galileo's idea. Release the ball, then make the surface smoother.",
+     "Cùng kiểm chứng ý tưởng của Galilei. Thả bi, rồi làm mặt máng nhẵn dần."
+    ],
+    [
+     "Now make the right ramp flat. Where does the ball stop?",
+     "Bây giờ đặt máng phải nằm ngang. Bi dừng ở đâu?"
+    ],
     [
      "First, I set the friction to none. I push the crate, then I stop pushing.",
      "Trước tiên, thầy/cô đặt ma sát bằng không. Thầy/cô đẩy thùng hàng, rồi ngừng đẩy."
