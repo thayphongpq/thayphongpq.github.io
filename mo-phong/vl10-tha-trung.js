@@ -54,10 +54,10 @@
     const bb = c.createLinearGradient(0, Y_DAT, 0, H); bb.addColorStop(0, "#56606c"); bb.addColorStop(1, "#1d242c");
     c.fillStyle = bb; c.fillRect(0, Y_DAT, W, H - Y_DAT);
     // thước đo độ cao
-    const k = K();
-    c.fillStyle = "rgba(255,250,230,.9)"; c.fillRect(170, Y_DAT - 2.0 * k - 10, 30, 2.0 * k + 10); c.strokeStyle = "#8a7a4a"; c.strokeRect(170, Y_DAT - 2.0 * k - 10, 30, 2.0 * k + 10);
+    const k = K(), yS = Y_DAT - mat().day;
+    c.fillStyle = "rgba(255,250,230,.9)"; c.fillRect(170, yS - 2.0 * k - 10, 30, 2.0 * k + 10); c.strokeStyle = "#8a7a4a"; c.strokeRect(170, yS - 2.0 * k - 10, 30, 2.0 * k + 10);
     c.fillStyle = "#4a3f22"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    for (let d = 0; d <= 2.0001; d += 0.1) { const yy = Y_DAT - d * k; c.fillRect(170, yy, Math.round(d * 10) % 5 === 0 ? 12 : 6, 1); if (Math.round(d * 10) % 5 === 0) c.fillText(chu(d, 1) + " m", 174, yy - 3); }
+    for (let d = 0; d <= 2.0001; d += 0.1) { const yy = yS - d * k; c.fillRect(170, yy, Math.round(d * 10) % 5 === 0 ? 12 : 6, 1); if (Math.round(d * 10) % 5 === 0) c.fillText(chu(d, 1) + " m", 174, yy - 3); }
     // mặt đỡ
     const m = mat(), ma = $("mat").value, yM = Y_DAT - m.day + nen;
     if (ma === "gach") { c.fillStyle = "#cfd5dc"; c.fillRect(220, yM, 160, m.day); c.strokeStyle = "#9aa4ae"; for (let x = 220; x < 380; x += 40) c.strokeRect(x, yM, 40, m.day); }
@@ -93,7 +93,7 @@
     let tM = 0, fM = 0; cacLan.forEach(function (l) { tM = Math.max(tM, l.r.tau * 1000); fM = Math.max(fM, l.r.Fmax); });
     const day = cacLan.map(function (l, i) { const d = []; for (let k = 0; k <= 60; k++) { const t = l.r.tau * k / 60; d.push([t * 1000, l.r.Ftb * Math.PI / 2 * Math.sin(Math.PI * k / 60)]); } return { diem: d, mau: MAU[i], day: i ? 1.5 : 2.5, kieu: "duong" }; });
     day.push({ diem: [[0, VO], [tM * 1.1, VO]], mau: "#e03131", day: 1, net: [5, 4], kieu: "duong" });
-    MP.doThi(c, { x: 56, y: 14, w: 560, h: 170 }, { xMin: 0, xMax: tM * 1.1, yMin: 0, yMax: Math.max(VO * 1.3, fM * 1.08), tenX: "t (ms)", tenY: "F (N)" }, day);
+    MP.doThi(c, { x: 56, y: 14, w: 560, h: 170 }, { xMin: 0, xMax: tM * 1.1, yMin: 0, yMax: Math.max(VO * 1.3, fM * 1.08), tenX: "t (ms)", tenY: "F (N)", soLeX: tM < 10 ? 1 : 0 }, day);
     c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     cacLan.forEach(function (l, i) { c.fillStyle = MAU[i]; c.fillText((i ? "" : "▶ ") + l.ten + ", h = " + chu(l.r.v * l.r.v / 2 / G, 1) + " m", 440, 30 + i * 16); });
     c.fillStyle = "#e03131"; c.fillText(MP.t("ngưỡng vỡ ≈ 30 N", "breaking limit ≈ 30 N"), 66, 178 - 170 * VO / Math.max(VO * 1.3, fM * 1.08));
