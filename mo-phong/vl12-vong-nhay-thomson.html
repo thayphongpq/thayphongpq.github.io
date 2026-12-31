@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Vòng nhảy Thomson – cảm ứng điện từ, định luật Lenz | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng vòng nhảy Thomson: đóng khoá, vòng nhôm lồng vào lõi sắt của cuộn dây xoay chiều bị đẩy bật lên rồi lơ lửng; so sánh vòng nhôm, đồng, nhôm làm lạnh, vòng xẻ rãnh và vòng nhựa (Vật lí 12, Bài 16). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Vòng nhảy Thomson</span><span class="en">Thomson's jumping ring</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 16: Từ thông, hiện tượng cảm ứng điện từ (định luật Lenz)</span><span class="en dong">Physics 12 – Lesson 16: Magnetic flux and electromagnetic induction (Lenz's law)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="440" aria-label="Cuộn dây đồng có lõi sắt dựng đứng, một vòng kim loại lồng vào lõi; khi đóng khoá, vòng bật lên rồi lơ lửng; thước đo độ cao bên trái"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="vong"><span class="vi">Vòng lồng vào lõi sắt</span><span class="en">Ring on the core</span></label>
+        <select id="vong"><option value="nhom" selected>Vòng nhôm · aluminium ring</option><option value="dong">Vòng đồng · copper ring</option><option value="lanh">Vòng nhôm làm lạnh bằng nitơ lỏng · cooled aluminium ring</option><option value="ranh">Vòng nhôm xẻ rãnh · split aluminium ring</option><option value="nhua">Vòng nhựa · plastic ring</option></select>
+        <div class="dk-dong">
+          <label for="u"><span><span class="vi">Điện áp xoay chiều</span><span class="en">AC voltage</span>, U</span><output id="u-ra">220 V</output></label>
+          <input type="range" id="u" min="0" max="240" step="10" value="220">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.1">0,1×</option><option value="0.25" selected>0,25×</option><option value="0.5">0,5×</option><option value="1">1×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="k"><span class="vi">Đóng khoá K</span><span class="en">Close switch K</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích chuyển động của vòng bằng hiện tượng cảm ứng điện từ và định luật Lenz.</span><span class="en dong">Explain how the ring moves using electromagnetic induction and Lenz's law.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn vòng nhôm, U = 220 V, tốc độ 0,25×. Đóng khoá. Ghi độ cao lớn nhất và độ cao lơ lửng.</span><span class="en dong">Choose the aluminium ring, U = 220 V, speed 0.25×. Close the switch. Record the greatest height and the floating height.</span></li>
+          <li><span class="vi">Lặp lại với vòng đồng, vòng nhôm làm lạnh, vòng xẻ rãnh và vòng nhựa.</span><span class="en dong">Repeat with the copper ring, the cooled aluminium ring, the split ring and the plastic ring.</span></li>
+          <li><span class="vi">Với vòng nhôm, giảm dần điện áp. Độ cao lơ lửng thay đổi thế nào?</span><span class="en dong">With the aluminium ring, lower the voltage step by step. How does the floating height change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao vòng xẻ rãnh không bị đẩy lên?</span><span class="en dong">Why isn't the split ring pushed up?</span></li>
+          <li><span class="vi">Đồng dẫn điện tốt hơn nhôm, vì sao vòng nhôm lại lơ lửng cao hơn?</span><span class="en dong">Copper conducts better than aluminium, so why does the aluminium ring float higher?</span></li>
+          <li><span class="vi">Nếu dùng nguồn điện một chiều, vòng chỉ nảy lên một lần khi đóng khoá rồi rơi xuống. Giải thích.</span><span class="en dong">With a DC supply, the ring only jumps once when the switch closes and then falls back. Explain.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Mô hình định tính: lực đẩy trên mỗi kilôgam vòng tỉ lệ với (độ dẫn điện : khối lượng riêng) của kim loại, với U² và giảm theo hàm mũ khi vòng lên cao; lúc vừa đóng khoá có xung lực lớn hơn. Nhôm làm lạnh tới −196 °C có điện trở nhỏ hơn khoảng 3 lần. Lõi sắt cao 33 cm phía trên cuộn dây.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A qualitative model: the push per kilogram of ring is proportional to the metal's (conductivity : density), to U², and falls off exponentially with height; there is an extra kick just after the switch closes. Aluminium cooled to −196 °C has about a third of the resistance. The iron core sticks out 33 cm above the coil.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-vong-nhay-thomson.js?v=1"></script>
+</body>
+</html>
