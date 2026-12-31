@@ -51,7 +51,7 @@
     // ống nối và bơm
     c.strokeStyle = "#495057"; c.lineWidth = 6; c.beginPath(); c.moveTo(CX + 140, DAY - 8); c.lineTo(440, DAY - 8); c.lineTo(440, 300); c.stroke(); c.lineWidth = 1;
     MP.bong(c, .7); const gp = c.createLinearGradient(420, 0, 470, 0); gp.addColorStop(0, "#1c4f8a"); gp.addColorStop(.5, "#4a8fd8"); gp.addColorStop(1, "#173f6e"); c.fillStyle = gp; c.beginPath(); c.roundRect(418, 230, 50, 74, 6); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#fff"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("bơm", "pump"), 443, 272);
+    c.fillStyle = "#fff"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("bơm", "pump"), 443, 272, 44);
     if (cang > 0) { c.strokeStyle = "rgba(255,255,255," + cang * 2 + ")"; c.lineWidth = 2; for (let k = 0; k < 3; k++) { c.beginPath(); c.arc(443, 222 - k * 10, 6 + k * 5, Math.PI * 1.2, Math.PI * 1.8); c.stroke(); } c.lineWidth = 1; }
     dongHo(c, 520, 120, 52);
     c.fillStyle = "#132a4a"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("áp kế", "pressure gauge"), 520, 190);
