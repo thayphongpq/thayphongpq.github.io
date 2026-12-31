@@ -37,7 +37,7 @@
     c.fillStyle = "#fff"; c.beginPath(); c.roundRect(x + 18, day - 200, 10, 190, 5); c.fill(); c.strokeStyle = "#868e96"; c.stroke();
     const hT = (t - 0) / 250 * 170; c.fillStyle = "#e03131"; c.fillRect(x + 21, day - 22 - hT, 4, hT + 6); c.beginPath(); c.arc(x + 23, day - 16, 7, 0, 7); c.fill();
     // nhãn
-    c.fillStyle = "#132a4a"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t(cc[2], cc[3]), x, day + 52);
+    c.fillStyle = "#f8f9fa"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t(cc[2], cc[3]), x, day + 54);
     MP.bong(c, .5); c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(x - 50, day - 236, 100, 30, 6); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#c92a2a"; c.font = "700 16px 'Be Vietnam Pro', Arial"; c.fillText(chu(t, 1) + " °C", x, day - 215);
   }
