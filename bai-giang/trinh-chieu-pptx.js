@@ -1530,10 +1530,12 @@
         while (w.nextNode()) nut.push(w.currentNode);
         nut.forEach(function (t) {
           var cha = t.parentNode, manh = loai === "wd" ? t.data.split(/(\s+)/) : Array.from(t.data);
-          var f = document.createDocumentFragment();
+          var f = document.createDocumentFragment(), dich = f, tu = null;
           manh.forEach(function (m) {
             if (!m) return;
-            if (/^\s+$/.test(m)) { f.appendChild(document.createTextNode(m)); return; }
+            if (/^\s+$/.test(m)) { tu = null; dich = f; f.appendChild(document.createTextNode(m)); return; }
+            // hiệu ứng từng chữ cái: các chữ cái của một từ nằm chung một khối không ngắt dòng, để từ không bị bẻ đôi (THANK YO / U!)
+            if (loai !== "wd" && !tu) { tu = document.createElement("span"); tu.className = "ppt-tu"; tu.style.whiteSpace = "nowrap"; f.appendChild(tu); dich = tu; }
             var s = document.createElement("span");
             s.className = "ppt-tach";
             s.textContent = m;
@@ -1542,7 +1544,7 @@
               ["backgroundImage", "backgroundSize", "backgroundPosition"].forEach(function (k) { s.style[k] = cha.style[k]; });
               s.style.webkitBackgroundClip = "text"; s.style.backgroundClip = "text"; s.style.color = "transparent";
             }
-            f.appendChild(s);
+            dich.appendChild(s);
             chu.push(s);
           });
           cha.replaceChild(f, t);
