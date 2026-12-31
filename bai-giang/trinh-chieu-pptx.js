@@ -1833,7 +1833,12 @@
         var vua = function () {
           var cH = Math.max(o.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom), goc[i].h) + 1;
           var cW = Math.max(o.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), goc[i].w) + 1;
-          return t.scrollHeight <= cH && t.scrollWidth <= cW;
+          if (t.scrollHeight > cH || t.scrollWidth > cW) return false;
+          // Khung chữ đặt lấn ra ngoài mép slide (toạ độ âm trong PowerPoint, ví dụ nhãn tiêu đề hình viên thuốc):
+          // chữ tiếng Anh phóng to không được tràn qua mép slide, kẻo mất chữ đầu ("xample 2…").
+          var vung = document.createRange(); vung.selectNodeContents(t);
+          var rc = vung.getBoundingClientRect(), rs = trang.getBoundingClientRect();
+          return !rc.width || (rc.left >= rs.left - 2 && rc.right <= rs.right + 2);
         };
         var noi = Array.prototype.slice.call(o.querySelectorAll(".dich-noi")).filter(function (x) { return x._mucEm; });
         var dat = function (k) { noi.forEach(function (x) { x.style.fontSize = (x._gocEm + (x._mucEm - x._gocEm) * k) + "em"; }); };
