@@ -74,7 +74,7 @@
     vong(c, yv, true);
     // nhãn
     c.fillStyle = "#132a4a"; c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    c.textAlign = "right"; c.fillText(MP.t("lõi sắt", "iron core"), CX - 22, YC - TOP * K + 20); c.textAlign = "left"; c.fillText(MP.t("cuộn dây", "coil"), xc + wc + 8, YC + 40); c.textAlign = "center";
+    c.textAlign = "left"; c.fillText(MP.t("lõi sắt", "iron core"), CX + 22, YC - TOP * K + 130, 200); c.textAlign = "left"; c.fillText(MP.t("cuộn dây", "coil"), xc + wc + 8, YC + 40); c.textAlign = "center";
     c.fillText("~ " + U() + " V", xc + wc + 40, YC + hc + 14);
     // lực đẩy
     const f = lucTrenKg();
