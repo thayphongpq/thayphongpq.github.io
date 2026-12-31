@@ -132,11 +132,11 @@
     khoa(c, xK, yK);
     theCongThuc(c);
     // số đo
-    MP.bong(c, .6); c.fillStyle = "rgba(15,22,30,.82)"; c.beginPath(); c.roundRect(24, 330, 150, 74, 8); c.fill(); MP.bong(c, 0);
+    MP.bong(c, .6); c.fillStyle = "rgba(15,22,30,.82)"; c.beginPath(); c.roundRect(430, 150, 150, 74, 8); c.fill(); MP.bong(c, 0);
     c.font = "600 12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillStyle = "#cfe3ff"; c.fillText("x = " + chu((z - ZCB) * 100, 1) + " cm", 36, 350);
-    c.fillStyle = "#ffe08a"; c.fillText("e = " + chu(e * 1000, 0) + " mV", 36, 370);
-    c.fillStyle = "#9ff0c2"; c.fillText("i = " + chu(I * 1000, 1) + " mA", 36, 390);
+    c.fillStyle = "#cfe3ff"; c.fillText("x = " + chu((z - ZCB) * 100, 1) + " cm", 442, 170);
+    c.fillStyle = "#ffe08a"; c.fillText("e = " + chu(e * 1000, 0) + " mV", 442, 190);
+    c.fillStyle = "#9ff0c2"; c.fillText("i = " + chu(I * 1000, 1) + " mA", 442, 210);
   }
   function veDoThi() {
     const c = ctxD; MP.nenDoThi(c, 640, 220);
@@ -149,7 +149,7 @@
     c.fillStyle = "#6b7c92"; c.fillText("- - " + MP.t("li độ của nam châm (thu nhỏ cho vừa)", "position of the magnet (scaled to fit)"), 300, 212);
   }
   function capNhat() {
-    $("n-ra").textContent = soVong() + MP.t(" vòng", " turns").replace(" / ", "/"); $("r-ra").textContent = dienTro() + " Ω"; $("a-ra").textContent = chu(keo() * 100, 1) + " cm";
+    $("n-ra").textContent = String(soVong()); $("r-ra").textContent = dienTro() + " Ω"; $("a-ra").textContent = chu(keo() * 100, 1) + " cm";
     const o = function (nhan, gt) { return "<div><small>" + nhan + "</small><b>" + gt + "</b></div>"; }, wc = nangLuong();
     $("so-lieu").innerHTML =
       o(hai("e lớn nhất", "Largest e"), chu(eMax * 1000, 0) + " mV") +
