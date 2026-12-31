@@ -690,7 +690,9 @@
     if (!T) {
       var ung = con.filter(function (x) { return bangTrong(x) || laDs(x); });
       // Chỉ coi là "nhãn đầu hộp lặp lại" khi phần còn lại nhẹ (chữ, nhãn); có hình, mã, ô Python, câu hỏi thì chia theo từng khối, không lặp hình ở mỗi phần
-      var nang = ung.length === 1 && con.some(function (x) { return x !== ung[0] && (/^(FIGURE|PRE)$/.test(x.tagName) || /\b(py|thi-nghiem|hoi|tro-choi)\b/.test(x.className)); });
+      var nang = ung.length === 1 && con.some(function (x) { return x !== ung[0] && (/^(FIGURE|PRE)$/.test(x.tagName) || /\b(py|thi-nghiem|hoi|tro-choi|ghi-nho)\b/.test(x.className)); });
+      // phần đi kèm cao (quá 1/3 khung) cũng không lặp lại ở mỗi mảnh
+      if (ung.length === 1 && !nang) nang = con.reduce(function (t, x) { return x === ung[0] ? t : t + caoMuc(x); }, 0) > cho / 3;
       if (ung.length === 1 && !nang) { T = ung[0]; var i = con.indexOf(T); truoc = con.slice(0, i); sau = con.slice(i + 1); }
     }
     var bang = T && bangTrong(T), hang, dau = null, tb = null, cha;
