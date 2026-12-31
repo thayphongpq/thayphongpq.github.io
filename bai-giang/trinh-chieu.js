@@ -749,7 +749,7 @@
     });
     e._soTrang = trang + 1;
     var vua = true;
-    for (var k = 0; k < e._soTrang; k++) { hienTrang(e, k); if (caoNoiDung(e) > gioi) vua = false; }
+    for (var k = 0; k < e._soTrang; k++) { hienTrang(e, k); if (caoNoiDung(e) > gioi + 10) vua = false; } // dư vài px chỉ lấn vào lề dưới của slide, vẫn coi là vừa
     hienTrang(e, 0);
     e._dbg = "g" + Math.round(gioi) + " d" + Math.round(dau) + " c" + Math.round(cho) + " n" + khoi.length + " h" + ds.join("/") + " s" + caoNoiDung(e);
     return vua;
