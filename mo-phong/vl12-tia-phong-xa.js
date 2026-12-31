@@ -28,7 +28,7 @@
     hat.forEach(function (p) {
       if (!p.song) { p.t += h; return; }
       // điện trường giữa hai bản (x từ 170 đến 270): bản trên dương, bản dưới âm, E hướng xuống
-      if (dien() && p.x > 170 && p.x < 270) { const ay = p.k === "a" ? 120 : p.k === "b" ? -1500 : 0; p.vy += ay * h; }
+      if (dien() && p.x > 170 && p.x < 270) { const ay = p.k === "a" ? 45 : p.k === "b" ? -700 : 0; p.vy += ay * h; }
       const x0 = p.x; p.x += p.vx * h; p.y += p.vy * h;
       if (x0 < xChan && p.x >= xChan && chan() !== "khong" && Math.abs(p.y - YN) < 110 && !p.qua) { p.song = false; p.x = xChan; return; }
       if (p.x >= XC - 10 && Math.abs(p.y - YN) < 34) { dem[p.k]++; p.song = false; p.t = 0.6; return; }
@@ -50,13 +50,13 @@
     c.fillStyle = "#1f2937"; c.fillRect(XN - 6, YN - 8, 26, 16);
     const nl = c.createRadialGradient(XN + 4, YN, 1, XN + 4, YN, 10); nl.addColorStop(0, "#fff7a8"); nl.addColorStop(1, "rgba(255,200,40,0)"); c.fillStyle = nl; c.beginPath(); c.arc(XN + 4, YN, 10, 0, 7); c.fill();
     c.fillStyle = "#ffd23f"; c.font = "700 18px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText("☢", XN - 14, YN - 50);
-    c.fillStyle = "#cfd8e3"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("nguồn phóng xạ", "radioactive source"), XN - 14, YN + 58, 120);
+    c.fillStyle = "#cfd8e3"; c.font = "600 11px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("nguồn phóng xạ", "radioactive source"), 8, YN + 58, 130); c.textAlign = "center";
     // hai bản tụ
     const gb = c.createLinearGradient(0, 100, 0, 108); gb.addColorStop(0, "#d0d6dd"); gb.addColorStop(1, "#7d8996");
     c.globalAlpha = dien() ? 1 : .35;
     c.fillStyle = gb; c.fillRect(170, 98, 100, 10); c.fillRect(170, 312, 100, 10);
     c.font = "700 16px 'Be Vietnam Pro', Arial"; c.fillStyle = "#ff8a80"; c.fillText("+", 160, 108); c.fillStyle = "#82b1ff"; c.fillText("−", 160, 322);
-    if (dien()) { c.strokeStyle = "rgba(255,220,120,.35)"; c.setLineDash([4, 6]); for (let x = 180; x < 270; x += 18) { c.beginPath(); c.moveTo(x, 110); c.lineTo(x, 310); c.stroke(); } c.setLineDash([]); c.fillStyle = "#ffe08a"; c.font = "italic 700 14px 'Cambria Math', Cambria, serif"; c.fillText("E", 280, 214); }
+    if (dien()) { c.strokeStyle = "rgba(255,220,120,.35)"; c.setLineDash([4, 6]); for (let x = 180; x < 270; x += 18) { c.beginPath(); c.moveTo(x, 110); c.lineTo(x, 310); c.stroke(); } c.setLineDash([]); c.fillStyle = "#ffe08a"; c.font = "italic 700 14px 'Cambria Math', Cambria, serif"; c.fillText("E ↓", 292, 128); }
     c.globalAlpha = 1;
     // tấm chắn
     if (chan() !== "khong") {
