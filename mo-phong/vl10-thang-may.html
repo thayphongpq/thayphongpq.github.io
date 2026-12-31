@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Đứng trên cân trong thang máy – trọng lượng biểu kiến | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng người đứng trên cân trong thang máy đi lên, đi xuống, khi cáp đứt rơi tự do: số chỉ của cân bằng phản lực N = m(g + a), cảm giác nặng hơn, nhẹ hơn, mất trọng lượng; đồ thị số chỉ của cân theo thời gian (Vật lí 10, Bài 15–17). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Đứng trên cân trong thang máy</span><span class="en">Standing on scales in a lift</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 15: Định luật 2 Newton · Bài 17: Trọng lực và lực căng (vận dụng: số chỉ của cân trong thang máy)</span><span class="en dong">Physics 10 – Lesson 15: Newton's second law · Lesson 17: Weight and tension (applying it: scales in a lift)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="520" aria-label="Cabin thang máy trong giếng thang có số tầng; trong cabin một người đứng trên cân điện tử; mũi tên trọng lực P, phản lực N và gia tốc a; thẻ công thức N = m(g + a) và bảng số đo"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Số chỉ của cân theo thời gian</span><span class="en">Scale reading against time</span></h2>
+        <canvas id="dt" width="640" height="220" aria-label="Đồ thị số chỉ của cân (kg) theo thời gian, đường nét đứt là khối lượng thật"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="kb"><span class="vi">Chuyến đi của thang máy</span><span class="en">Lift journey</span></label>
+        <select id="kb"><option value="len" selected>Đi lên · going up</option><option value="xuong">Đi xuống · going down</option><option value="dut">Cáp đứt, phanh an toàn · cable snaps, safety brake</option></select>
+        <div class="dk-dong">
+          <label for="m"><span><span class="vi">Khối lượng người</span><span class="en">Person's mass</span>, m</span><output id="m-ra">50 kg</output></label>
+          <input type="range" id="m" min="20" max="90" step="5" value="50">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+        <label class="dk-chon"><input type="checkbox" id="luc" checked> <span><span class="vi">Hiện vectơ lực và gia tốc</span><span class="en">Show force and acceleration arrows</span></span></label>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Chạy thang máy</span><span class="en">Run the lift</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng định luật II Newton giải thích vì sao số chỉ của cân trong thang máy thay đổi; phân biệt trọng lực P = mg với phản lực N mà cân đo được.</span><span class="en dong">Use Newton's second law to explain why the scale reading changes in a lift; tell apart the weight P = mg and the normal force N that the scale measures.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn Đi lên, người 50 kg. Bấm Chạy, ghi số chỉ của cân ở từng giai đoạn.</span><span class="en dong">Choose Going up with a 50 kg person. Press Run and note the scale reading in each stage.</span></li>
+          <li><span class="vi">Dùng N = m(g + a) tính số chỉ của cân khi a = 1,5 m/s² và a = −1,5 m/s². So với mô phỏng.</span><span class="en dong">Use N = m(g + a) to work out the reading for a = 1.5 m/s² and a = −1.5 m/s². Compare with the simulation.</span></li>
+          <li><span class="vi">Chọn Cáp đứt. Số chỉ của cân khi rơi tự do và khi phanh an toàn hãm lại là bao nhiêu?</span><span class="en dong">Choose Cable snaps. What does the scale read in free fall and while the safety brake stops the lift?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khi thang máy giảm tốc lúc đi xuống, người cảm thấy nặng hơn hay nhẹ hơn? Vì sao?</span><span class="en dong">When the lift slows down on the way down, do you feel heavier or lighter? Why?</span></li>
+          <li><span class="vi">Trong lúc rơi tự do, trọng lực tác dụng lên người có bằng 0 không?</span><span class="en dong">During free fall, is the weight of the person zero?</span></li>
+          <li><span class="vi">Vì sao phi hành gia trên trạm vũ trụ lơ lửng dù vẫn bị Trái Đất hút?</span><span class="en dong">Why do astronauts float on a space station even though the Earth still pulls them?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. g = 9,8 m/s². Cân điện tử hiển thị N/g (kg) như cân thật trong nhà. Gia tốc mỗi giai đoạn: ±1,5 m/s² khi tăng tốc hoặc giảm tốc; khi cáp đứt, thang rơi tự do 1,1 s rồi phanh an toàn hãm với gia tốc 2,5g. Mỗi tầng cao 3,2 m.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. g = 9.8 m/s². The electronic scale shows N/g (kg) like real bathroom scales. Acceleration in each stage: ±1.5 m/s² when speeding up or slowing down; when the cable snaps the lift falls freely for 1.1 s, then the safety brake stops it with an acceleration of 2.5g. Each floor is 3.2 m high.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-thang-may.js?v=1"></script>
+</body>
+</html>
