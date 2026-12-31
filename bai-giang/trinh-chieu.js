@@ -711,7 +711,10 @@
     }
     if (hang.length < 2) return [c];
     var tong = hang.reduce(function (t, h) { return t + caoMuc(h); }, 0);
-    var nhom = chiaNhom(hang, caoKhoi(c) - tong, cho);
+    // phần sau danh sách (nút, nguồn) chỉ nằm ở mảnh cuối: không tính vào các mảnh trước
+    var caoSau = sau.reduce(function (t, h) { return t + caoMuc(h); }, 0), coDinh = caoKhoi(c) - tong;
+    var nhom = chiaNhom(hang, coDinh - caoSau, cho), cuoiN = nhom[nhom.length - 1];
+    if (cuoiN.length > 1 && coDinh + cuoiN.reduce(function (t, h) { return t + caoMuc(h); }, 0) > cho) nhom.push([cuoiN.pop()]);
     if (nhom.length < 2) return [c];
     var dem = 0, cuoi = nhom.length - 1, manh = nhom.map(function (n, k) {
       var v = c.cloneNode(false); v.removeAttribute("id");
