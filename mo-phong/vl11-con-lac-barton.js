@@ -53,7 +53,7 @@
     c.strokeStyle = "#e8edf2"; c.lineWidth = 1.6; c.beginPath(); c.moveTo(XD, yd0); c.lineTo(xd, yd); c.stroke(); c.lineWidth = 1;
     MP.bong(c, .8); const gq = c.createRadialGradient(xd - 6, yd - 7, 2, xd, yd, 18); gq.addColorStop(0, "#fff4c2"); gq.addColorStop(.4, "#d9a640"); gq.addColorStop(1, "#7a5212");
     c.fillStyle = gq; c.beginPath(); c.arc(xd, yd, 17, 0, 7); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#132a4a"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("con lắc nặng", "heavy pendulum"), XD, Math.min(BAN - 8, yd + 34), 110);
+    c.fillStyle = "#132a4a"; c.font = "700 11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("con lắc nặng", "heavy pendulum"), Math.max(104, xd), Math.min(BAN - 8, yd + 34), 120);
     // các con lắc nhẹ (nón giấy)
     for (let i = 0; i < LN.length; i++) {
       const x0 = XN[i], y0 = yTreo(x0), x = x0 + Math.sin(ph[i]) * LN[i] * K, y = y0 + Math.cos(ph[i]) * LN[i] * K;
@@ -66,12 +66,12 @@
     }
     // thẻ công thức
     c.font = "700 14px 'Be Vietnam Pro', Arial";
-    const ten = MP.t("Con lắc Barton – cộng hưởng", "Barton's pendulums – resonance"), w = c.measureText(ten).width + 28;
+    const ten = MP.t("Cộng hưởng", "Resonance"), w = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(140, 290, w, 26, 13); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, 140 + w / 2, 308);
     MP.bong(c, .7); c.fillStyle = "#f6efdc"; c.beginPath(); c.roundRect(140, 322, 230, 56, 8); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#132a4a"; c.lineWidth = 2; c.stroke(); c.lineWidth = 1;
-    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText(MP.t("cộng hưởng khi f_riêng = f_ngoại lực", "resonance when f_natural = f_driving"), 255, 346, 216);
+    c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif"; c.fillText("f_0 = f  ⇒  A = A_max", 255, 346, 216);
     c.fillText("f = (1/2π)·√(g/L)", 255, 368);
   }
   function veDoThi() {
@@ -89,7 +89,7 @@
     $("so-lieu").innerHTML = o(hai("Tần số ngoại lực (con lắc nặng)", "Driving frequency (heavy pendulum)"), "f = " + chu(wd() / (2 * Math.PI), 2) + " Hz") +
       o(hai("Thời gian", "Time"), chu(tg, 1) + " s") +
       o(hai("Con lắc nhẹ dao động mạnh nhất", "Light pendulum swinging most"), tg > 1 ? chu(LN[im] * 100, 0) + " cm" : "–", tg > 1 ? "f₀ = " + chu(Math.sqrt(G / LN[im]) / (2 * Math.PI), 2) + " Hz" : "");
-    $("kq").innerHTML = hai("Con lắc nhẹ có chiều dài gần bằng con lắc nặng có tần số riêng gần bằng tần số ngoại lực nên dao động mạnh nhất: đó là hiện tượng cộng hưởng. Lực cản càng nhỏ, đỉnh cộng hưởng càng cao và càng nhọn. Đường nét đứt là biên độ tính theo lí thuyết, chấm cam là biên độ đo được.", "The light pendulum whose length is closest to the heavy one has a natural frequency closest to the driving frequency, so it swings the most: that is resonance. The smaller the damping, the higher and sharper the peak. The dashed curve is the theoretical amplitude; the orange dots are the measured amplitudes.");
+    $("kq").innerHTML = hai("Con lắc nhẹ có chiều dài gần bằng con lắc nặng có tần số riêng gần bằng tần số ngoại lực nên dao động mạnh nhất: đó là hiện tượng cộng hưởng. Lực cản càng nhỏ, đỉnh cộng hưởng càng cao và càng nhọn. Trên hình, f₀ là tần số riêng của con lắc nhẹ, f là tần số ngoại lực. Đường nét đứt là biên độ tính theo lí thuyết, chấm cam là biên độ đo được.", "The light pendulum whose length is closest to the heavy one has a natural frequency closest to the driving frequency, so it swings the most: that is resonance. The smaller the damping, the higher and sharper the peak. In the picture, f₀ is the natural frequency of a light pendulum and f is the driving frequency. The dashed curve is the theoretical amplitude; the orange dots are the measured amplitudes.");
   }
   ["l", "c"].forEach(function (id) { $(id).addEventListener("input", function () { capNhat(); ve(); veDoThi(); }); });
   $("chay").addEventListener("click", function () { chay = !chay; nut(); if (chay) { truoc = performance.now(); requestAnimationFrame(lap); } });
