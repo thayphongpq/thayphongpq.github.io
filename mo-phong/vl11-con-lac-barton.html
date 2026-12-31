@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc Barton – hiện tượng cộng hưởng | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng con lắc Barton: một con lắc nặng và sáu con lắc nhẹ dài khác nhau treo trên một sợi dây; con lắc nhẹ cùng chiều dài với con lắc nặng dao động mạnh nhất. Đồ thị biên độ theo chiều dài, chỉnh lực cản (Vật lí 11, Bài 6). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc Barton – cộng hưởng</span><span class="en">Barton's pendulums – resonance</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 6: Dao động tắt dần, dao động cưỡng bức và hiện tượng cộng hưởng</span><span class="en dong">Physics 11 – Lesson 6: Damped and forced oscillations, resonance</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Sợi dây căng giữa hai cột; con lắc nặng bằng đồng treo ở bên trái và sáu con lắc nhẹ hình nón giấy màu dài 30 cm đến 90 cm; khi con lắc nặng dao động, con lắc nhẹ cùng chiều dài dao động mạnh nhất"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Biên độ theo chiều dài con lắc nhẹ</span><span class="en">Amplitude against length of the light pendulum</span></h2>
+        <canvas id="dt" width="640" height="200" aria-label="Đường cong cộng hưởng lí thuyết (nét đứt) và biên độ đo được của sáu con lắc nhẹ (chấm cam)"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Chiều dài con lắc nặng</span><span class="en">Length of the heavy pendulum</span>, L</span><output id="l-ra">54 cm</output></label>
+          <input type="range" id="l" min="0.30" max="0.90" step="0.01" value="0.54">
+        </div>
+        <div class="dk-dong">
+          <label for="c"><span><span class="vi">Lực cản của không khí</span><span class="en">Air damping</span>, γ</span><output id="c-ra">0,30 s⁻¹</output></label>
+          <input type="range" id="c" min="0.05" max="1.5" step="0.05" value="0.3">
+        </div>
+        <label for="toc"><span class="vi">Tốc độ chạy</span><span class="en">Playback speed</span></label>
+        <select id="toc"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Cho con lắc nặng dao động</span><span class="en">Swing the heavy pendulum</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận biết điều kiện xảy ra cộng hưởng và ảnh hưởng của lực cản lên biên độ cộng hưởng.</span><span class="en dong">Recognise the condition for resonance and how damping affects the resonant amplitude.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để con lắc nặng dài 54 cm, cho dao động ở tốc độ 2×. Sau khoảng 20 giây, con lắc nhẹ nào dao động mạnh nhất?</span><span class="en dong">Set the heavy pendulum to 54 cm and run at 2×. After about 20 seconds, which light pendulum swings the most?</span></li>
+          <li><span class="vi">Đổi chiều dài con lắc nặng thành 78 cm, làm lại. Nhận xét.</span><span class="en dong">Change the heavy pendulum to 78 cm and repeat. What do you notice?</span></li>
+          <li><span class="vi">Tăng lực cản lên 1,2 s⁻¹. Đỉnh của đồ thị thay đổi thế nào?</span><span class="en dong">Raise the damping to 1.2 s⁻¹. How does the peak of the graph change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao con lắc nhẹ có cùng chiều dài với con lắc nặng lại dao động mạnh nhất?</span><span class="en dong">Why does the light pendulum with the same length as the heavy one swing the most?</span></li>
+          <li><span class="vi">Các con lắc nhẹ dao động với tần số nào: tần số riêng của chúng hay tần số của con lắc nặng?</span><span class="en dong">At what frequency do the light pendulums swing: their own natural frequency or that of the heavy pendulum?</span></li>
+          <li><span class="vi">Nêu một ví dụ cộng hưởng có lợi và một ví dụ cộng hưởng có hại.</span><span class="en dong">Give one example where resonance is useful and one where it is harmful.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Con lắc nặng dao động với biên độ 12° không đổi; mỗi con lắc nhẹ giải phương trình dao động cưỡng bức có lực cản φ'' = −(g/L)φ − γφ' + F(t)/L, với ngoại lực F(t) do điểm treo rung theo con lắc nặng. g = 9,8 m/s².</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. The heavy pendulum keeps a 12° amplitude; each light pendulum follows the damped forced oscillation equation φ'' = −(g/L)φ − γφ' + F(t)/L, where F(t) comes from the support shaking with the heavy pendulum. g = 9.8 m/s².</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-con-lac-barton.js?v=1"></script>
+</body>
+</html>

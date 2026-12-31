@@ -136,6 +136,7 @@
     { ten: "Con lắc đơn trên Trái Đất và trên Mặt Trăng", lop: "11", bai: "Bài 1, 2", tep: "vl11-con-lac-hai-noi.html", anh: "con-lac-hai-noi.svg" },
     { ten: "Năng lượng trong dao động điều hoà", lop: "11", bai: "Bài 5, 7", tep: "vl11-nang-luong-dao-dong.html", anh: "nang-luong-dao-dong.svg" },
     { ten: "Dao động tắt dần, cưỡng bức, cộng hưởng", lop: "11", bai: "Bài 6", tep: "vl11-cong-huong.html", anh: "cong-huong.svg" },
+    { ten: "Con lắc Barton – hiện tượng cộng hưởng", lop: "11", bai: "Bài 6", tep: "vl11-con-lac-barton.html", anh: "con-lac-barton.svg" },
     { ten: "Sóng ngang và sóng dọc", lop: "11", bai: "Bài 8, 9, 14", tep: "vl11-song-co.html", anh: "song-co.svg" },
     { ten: "Đo tần số sóng âm bằng dao động kí", lop: "11", bai: "Bài 10", tep: "vl11-dao-dong-ki.html", anh: "dao-dong-ki.svg" },
     { ten: "Sóng điện từ – thang sóng điện từ", lop: "11", bai: "Bài 11", tep: "vl11-thang-song-dien-tu.html", anh: "thang-song-dien-tu.svg" },
