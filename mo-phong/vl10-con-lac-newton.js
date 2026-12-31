@@ -5,11 +5,11 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 460, N = 5, L = 0.30, R = 0.025, M = 0.5, G = 9.8, K = 800, Y0 = 70, BAN = 384, CX = 320;
+  const W = 640, H = 460, N = 5, L = 0.30, R = 0.025, M = 0.5, G = 9.8, K = 640, Y0 = 130, BAN = 384, CX = 320;
   const KHE = 0.0002, PX = []; for (let i = 0; i < N; i++) PX.push((i - (N - 1) / 2) * (2 * R + KHE));
   const MAU = ["#ffd166", "#cfd8e3", "#cfd8e3", "#cfd8e3", "#8ecae6"];
   const cv = $("cv");
-  let ctx = MP.ve(cv, W, H), th = [], om = [], chay = false, truoc = 0, tg = 0, lan = null, soVa = 0;
+  let ctx = MP.ve(cv, W, H), th = [], om = [], chay = false, truoc = 0, tg = 0, lan = null, soVa = 0, tVa = -1;
   const kieu = function () { return $("kieu").value; }, eP = function () { return +$("e").value; }, goc = function () { return +$("a").value * Math.PI / 180; };
   function chu(x, n) { const s = MP.so(x, n); return MP.ngu() === "en" ? s.replace(/,/g, ".") : s; }
   function hai(vi, en) { return "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>"; }
@@ -17,7 +17,7 @@
     th = []; om = []; for (let i = 0; i < N; i++) { th.push(0); om.push(0); }
     const a = goc(), k = kieu();
     if (k === "1+1") { th[0] = -a; th[N - 1] = a; } else if (k === "2+1") { th[0] = th[1] = -a; th[N - 1] = a; } else { for (let i = 0; i < +k; i++) th[i] = -a; }
-    tg = 0; lan = null; soVa = 0; chay = false; nut(); capNhat(); ve();
+    tg = 0; lan = null; soVa = 0; tVa = -1; chay = false; nut(); capNhat(); ve();
   }
   function nut() { $("chay").querySelector(".vi").textContent = chay ? "Tạm dừng" : "Thả quả cầu"; $("chay").querySelector(".en").textContent = chay ? "Pause" : "Release"; }
   function rk(i, h) {
@@ -42,7 +42,7 @@
       }
       if (!moi) break;
     }
-    if (co && k0 > 1e-4) { lan = { p0: p0, p1: pTong(), k0: k0, k1: kTong() }; soVa++; }
+    if (co && k0 > 1e-3) { lan = { p0: p0, p1: pTong(), k0: k0, k1: kTong() }; if (tg - tVa > 0.08) soVa++; tVa = tg; }
   }
   function lap(t) {
     if (!chay) return;
@@ -56,8 +56,8 @@
   function nen(c) {
     const g = c.createLinearGradient(0, 0, 0, BAN); g.addColorStop(0, "#d9e7f6"); g.addColorStop(1, "#aac2dc");
     c.fillStyle = g; c.fillRect(0, 0, W, BAN);
-    c.fillStyle = "rgba(255,255,255,.5)"; c.beginPath(); c.roundRect(440, 40, 170, 100, 6); c.fill();
-    c.fillStyle = "rgba(40,90,170,.17)"; c.font = "italic 700 20px 'Segoe Script', 'Brush Script MT', cursive"; c.textAlign = "center"; c.fillText("Physics Lab", 525, 76);
+    c.fillStyle = "rgba(255,255,255,.5)"; c.beginPath(); c.roundRect(236, 18, 170, 84, 6); c.fill();
+    c.fillStyle = "rgba(40,90,170,.17)"; c.font = "italic 700 20px 'Segoe Script', 'Brush Script MT', cursive"; c.textAlign = "center"; c.fillText("Physics Lab", 321, 66);
     c.fillStyle = "rgba(90,110,140,.22)"; c.fillRect(0, 300, 150, 5);
     const mau = ["rgba(230,90,60,.25)", "rgba(60,150,230,.22)", "rgba(250,190,60,.25)"];
     for (let i = 0; i < 4; i++) { c.fillStyle = mau[i % 3]; c.beginPath(); c.roundRect(10 + i * 34, 272 + (i % 2) * 6, 24, 28 - (i % 2) * 6, 4); c.fill(); }
@@ -75,7 +75,7 @@
   function ve() {
     const c = ctx; nen(c);
     // khung giá
-    const xT = CX - 170, xP = CX + 170;
+    const xT = CX - 190, xP = CX + 190;
     MP.bong(c, .8); MP.kimLoai(c, xT, Y0 - 10, 12, BAN - Y0 + 4, false); MP.kimLoai(c, xP - 12, Y0 - 10, 12, BAN - Y0 + 4, false); MP.kimLoai(c, xT, Y0 - 12, xP - xT, 12, true); MP.bong(c, 0);
     c.fillStyle = "#1f2733"; c.beginPath(); c.roundRect(xT - 30, BAN - 14, xP - xT + 60, 16, 4); c.fill();
     // dây (treo chữ V: hai dây gần nhau) và quả cầu
@@ -103,12 +103,12 @@
     c.fillStyle = "#17202b"; c.font = "italic 16px 'Cambria Math', Cambria, serif";
     c.fillText("m·v₁ + m·v₂ = m·v₁' + m·v₂'", 116, 72, 186); c.fillText("e = " + chu(eP(), 2), 116, 98);
     if (lan) {
-      c.fillStyle = "rgba(15,25,40,.82)"; c.beginPath(); c.roundRect(436, 160, 186, 92, 8); c.fill();
+      c.fillStyle = "rgba(15,25,40,.82)"; c.beginPath(); c.roundRect(436, 14, 190, 96, 8); c.fill();
       c.font = "700 12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-      c.fillStyle = "#ffd166"; c.fillText(MP.t("Va chạm gần nhất", "Latest collision"), 448, 180, 166);
-      c.fillStyle = "#9ad6ff"; c.fillText("p: " + chu(lan.p0, 3) + " → " + chu(lan.p1, 3) + " kg·m/s", 448, 202, 166);
-      c.fillStyle = "#ffb4a2"; c.fillText(MP.t("Wđ", "KE") + ": " + chu(lan.k0 * 1000, 1) + " → " + chu(lan.k1 * 1000, 1) + " mJ", 448, 224, 166);
-      c.fillStyle = "#cfd8e3"; c.fillText(MP.t("Số lần va chạm: ", "Collisions: ") + soVa, 448, 244, 166);
+      c.fillStyle = "#ffd166"; c.fillText(MP.t("Va chạm gần nhất", "Latest collision"), 448, 34, 170);
+      c.fillStyle = "#9ad6ff"; c.fillText("p: " + chu(lan.p0, 3) + " → " + chu(lan.p1, 3) + " kg·m/s", 448, 56, 170);
+      c.fillStyle = "#ffb4a2"; c.fillText(MP.t("Wđ", "KE") + ": " + chu(lan.k0 * 1000, 1) + " → " + chu(lan.k1 * 1000, 1) + " mJ", 448, 78, 170);
+      c.fillStyle = "#cfd8e3"; c.fillText(MP.t("Số lần va chạm: ", "Collisions: ") + soVa, 448, 100, 170);
     }
   }
   function capNhat() {
