@@ -9,7 +9,7 @@
   const Tn = function () { return +$("tn").value + 273; }, dKinh = function () { return +$("dk").value / 100; };
   const S = function () { return Math.PI * dKinh() * dKinh() / 4; };
   function T() { return trangThai === 0 ? Tn() : T0 + (Tn() - T0) * Math.exp(-tg / TAU); }
-  function p() { return trangThai >= 2 ? P0 : P0 * T() / Tn(); }
+  function p() { return trangThai === 4 ? P0 : P0 * T() / Tn(); }
   function F() { return (P0 - p()) * 1000 * S(); }
   function chu(x, n) { const s = MP.so(x, n); return MP.ngu() === "en" ? s.replace(/,/g, ".") : s; }
   function hai(vi, en) { return "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>"; }
