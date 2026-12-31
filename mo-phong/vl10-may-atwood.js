@@ -21,8 +21,8 @@
     const h = Math.min(0.04, (t - truoc) / 1000) * +$("toc").value; truoc = t;
     const a = aLT(), s0 = s;
     // s > 0: vật 1 (bên trái) đi xuống
-    v += a * h; s += v * h; tg += h;
-    if (tCong === null && Math.abs(s) >= S_CONG && Math.abs(s0) < S_CONG) { const f = (S_CONG - Math.abs(s0)) / (Math.abs(s) - Math.abs(s0)); tCong = tg - h + h * f; }
+    tg += h; v = a * tg; s = a * tg * tg / 2; // nghiệm đúng của chuyển động nhanh dần đều
+    if (tCong === null && Math.abs(s) >= S_CONG && Math.abs(s0) < S_CONG) tCong = Math.sqrt(2 * S_CONG / Math.abs(a));
     if (Math.abs(s) >= sMax()) { s = Math.sign(s) * sMax(); v = 0; chay = false; xong = true; nut(); }
     du.push([tg, Math.abs(v)]);
     ve(); veDoThi(); capNhat();
@@ -60,10 +60,10 @@
     c.fillStyle = "#1f2733"; c.beginPath(); c.roundRect(CX + 80, BAN - 12, 72, 14, 4); c.fill();
     c.strokeStyle = "#5b6774"; c.lineWidth = 4; c.beginPath(); c.moveTo(CX, PY - 24); c.lineTo(CX, PY); c.stroke(); c.lineWidth = 1;
     // thước đo
-    c.fillStyle = "rgba(255,250,230,.9)"; c.fillRect(150, Y0 - 10, 26, BAN - Y0 + 4); c.strokeStyle = "#8a7a4a"; c.strokeRect(150, Y0 - 10, 26, BAN - Y0 + 4);
+    c.fillStyle = "rgba(255,250,230,.9)"; c.fillRect(96, Y0 - 10, 26, BAN - Y0 + 4); c.strokeStyle = "#8a7a4a"; c.strokeRect(96, Y0 - 10, 26, BAN - Y0 + 4);
     c.fillStyle = "#4a3f22"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    for (let d = 0; d <= 0.66; d += 0.05) { const y = Y0 + d * K; c.fillRect(150, y, Math.round(d * 100) % 10 === 0 ? 12 : 6, 1); if (Math.round(d * 100) % 10 === 0) c.fillText(chu(d * 100, 0), 160, y + 4); }
-    c.fillText("cm", 154, Y0 - 14);
+    for (let d = 0; d <= 0.66; d += 0.05) { const y = Y0 + d * K; c.fillRect(96, y, Math.round(d * 100) % 10 === 0 ? 12 : 6, 1); if (Math.round(d * 100) % 10 === 0) c.fillText(chu(d * 100, 0), 106, y + 4); }
+    c.fillText("cm", 100, Y0 - 14);
     // cổng quang điện
     const yC = Y0 + S_CONG * K, xg = aLT() >= 0 ? XT : XP;
     c.fillStyle = "#263238"; c.fillRect(xg - 34, yC - 8, 12, 16); c.fillRect(xg + 22, yC - 8, 12, 16);
