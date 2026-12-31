@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Nén nhanh không khí làm bông bốc cháy – bật lửa khí nén | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng bật lửa khí nén: ấn nhanh pít-tông, công biến thành nội năng, khí nóng tới vài trăm độ làm miếng bông bốc cháy; so sánh nén nhanh và nén chậm, đồ thị nhiệt độ theo thời gian (Vật lí 12, Bài 2: nội năng, định luật I nhiệt động lực học). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Nén nhanh không khí làm bông bốc cháy</span><span class="en">Squeeze the air fast and the cotton catches fire</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 2: Nội năng. Định luật I của nhiệt động lực học</span><span class="en dong">Physics 12 – Lesson 2: Internal energy and the first law of thermodynamics</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Ống thuỷ tinh dày thẳng đứng có vạch chia, pít-tông với tay ấn phía trên, mẩu bông trắng ở đáy; khí đổi màu từ xanh sang cam khi nóng lên, bông bùng lửa khi đủ nóng; bảng nhiệt độ"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Nhiệt độ khí theo thời gian</span><span class="en">Air temperature over time</span></h2>
+        <canvas id="cd" width="640" height="220" aria-label="Đồ thị nhiệt độ khí vọt lên khi nén rồi giảm dần, đường nét đứt ở 230 độ C là nhiệt độ bông bắt cháy"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="ts"><span><span class="vi">Tỉ số nén (chiều dài cột khí trước : sau)</span><span class="en">Compression ratio (air column before : after)</span></span><output id="ts-ra">10 : 1</output></label>
+          <input type="range" id="ts" min="3" max="15" step="1" value="10">
+        </div>
+        <div class="dk-dong">
+          <label for="tn"><span><span class="vi">Thời gian ấn pít-tông</span><span class="en">Time taken to push</span></span><output id="tn-ra">0,10 s</output></label>
+          <input type="range" id="tn" min="0.05" max="3" step="0.05" value="0.1">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Ấn pít-tông</span><span class="en">Push the piston</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy thực hiện công lên khí làm tăng nội năng và nhiệt độ của khí; vận dụng ΔU = A + Q.</span><span class="en dong">See that doing work on a gas raises its internal energy and temperature; use ΔU = A + Q.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Nén 10 : 1 trong 0,1 s. Bông có cháy không? Nhiệt độ cao nhất là bao nhiêu?</span><span class="en dong">Compress 10 : 1 in 0.1 s. Does the cotton light? What is the highest temperature?</span></li>
+          <li><span class="vi">Giữ tỉ số nén, ấn chậm trong 2 s. So sánh đồ thị.</span><span class="en dong">Keep the ratio but push slowly over 2 s. Compare the graphs.</span></li>
+          <li><span class="vi">Ấn nhanh, giảm dần tỉ số nén. Tìm tỉ số nhỏ nhất làm bông cháy.</span><span class="en dong">Push fast and lower the ratio step by step. Find the smallest ratio that lights the cotton.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Khi nén nhanh, Q gần bằng 0. Theo ΔU = A + Q, nội năng của khí thay đổi thế nào?</span><span class="en dong">With a fast push, Q is almost zero. Using ΔU = A + Q, how does the internal energy change?</span></li>
+          <li><span class="vi">Vì sao nén chậm thì khí không nóng lên nhiều?</span><span class="en dong">Why does a slow push hardly warm the air?</span></li>
+          <li><span class="vi">Động cơ diesel không có bugi đánh lửa. Nhiên liệu tự cháy nhờ đâu?</span><span class="en dong">A diesel engine has no spark plug. What makes its fuel ignite?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Không khí coi là khí lí tưởng, γ = 1,4; cột khí ban đầu 12 cm ở 27 °C; khí mất nhiệt qua thành ống với hằng số thời gian 0,25 s; bông tẩm hoá chất bắt cháy ở khoảng 230 °C.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Air is treated as an ideal gas, γ = 1.4; a 12 cm air column at 27 °C to start; heat leaks through the wall with a 0.25 s time constant; treated cotton ignites at about 230 °C.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-nen-khi-dot-bong.js?v=1"></script>
+</body>
+</html>
