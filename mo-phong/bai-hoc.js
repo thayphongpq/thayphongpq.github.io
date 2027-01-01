@@ -445,6 +445,7 @@ var GLT_VIDEO_THAT = {
 }
 };
 function gltChuong(lop, bai) {
+  if (/Chuyên đề/.test(String(bai))) return null;
   var n = parseInt(String(bai).replace(/[^0-9]+/, " ").trim(), 10), ds = GLT_CHUONG[lop] || [];
   for (var i = 0; i < ds.length; i++) if (n >= ds[i][0] && n <= ds[i][1]) return { so: ds[i][2], vi: ds[i][3], en: ds[i][4] };
   return null;
