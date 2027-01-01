@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Thả chồng bóng rổ và bóng tennis – bóng nhỏ nảy cao gấp nhiều lần | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thả bóng tennis đặt trên bóng rổ: sau va chạm bóng tennis bay cao gấp 4–7 lần độ cao thả, giải thích bằng định luật bảo toàn động lượng; đổi bóng dưới, hệ số phục hồi, quay chậm (Vật lí 10, Bài 29). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Thả chồng hai quả bóng – bóng nhỏ bay vọt lên</span><span class="en">Stacked ball drop – the small ball shoots up</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 29: Định luật bảo toàn động lượng</span><span class="en dong">Physics 10 – Lesson 29: Conservation of momentum</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Bóng tennis xanh đặt trên quả bóng lớn, thả rơi xuống sàn; sau khi nảy, bóng tennis bay cao hơn hẳn vạch độ cao thả"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Độ cao theo thời gian</span><span class="en">Height against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị độ cao của hai quả bóng theo thời gian: rơi cùng nhau, sau va chạm bóng nhỏ lên cao hơn nhiều"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="lon"><span class="vi">Bóng ở dưới</span><span class="en">Bottom ball</span></label>
+        <select id="lon"><option value="ro">Bóng rổ · basketball (600 g)</option><option value="da">Bóng đá · football (430 g)</option><option value="tn">Bóng tennis · tennis ball (57 g)</option></select>
+        <div class="dk-dong">
+          <label for="h"><span><span class="vi">Độ cao thả</span><span class="en">Drop height</span></span><output id="h-ra">1,0 m</output></label>
+          <input type="range" id="h" min="0.5" max="2" step="0.1" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="e"><span><span class="vi">Hệ số phục hồi e (e = 1: đàn hồi hoàn toàn)</span><span class="en">Coefficient of restitution e (e = 1: perfectly elastic)</span></span><output id="e-ra">0,85</output></label>
+          <input type="range" id="e" min="0.5" max="1" step="0.01" value="0.85">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="cham" checked> <span class="vi">Quay chậm lúc va chạm</span><span class="en">Slow motion at the impact</span></label></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả</span><span class="en">Drop</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng định luật bảo toàn động lượng giải thích vì sao bóng nhỏ nảy cao hơn nhiều so với khi thả riêng.</span><span class="en dong">Use conservation of momentum to explain why the small ball bounces far higher than when dropped on its own.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn bóng rổ, h = 1 m, bấm Thả. Ghi độ cao cao nhất của bóng tennis.</span><span class="en dong">Choose the basketball, h = 1 m, press Drop. Write down the tennis ball's highest point.</span></li>
+          <li><span class="vi">Đổi bóng dưới thành bóng đá rồi bóng tennis. So sánh.</span><span class="en dong">Change the bottom ball to the football, then the tennis ball. Compare.</span></li>
+          <li><span class="vi">Đặt e = 1. Bóng tennis lên cao gấp bao nhiêu lần h?</span><span class="en dong">Set e = 1. How many times h does the tennis ball reach?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Rơi từ 1 m, bóng chạm đất với tốc độ bao nhiêu? (g = 9,8 m/s²)</span><span class="en dong">Dropped from 1 m, how fast does a ball hit the ground? (g = 9.8 m/s²)</span></li>
+          <li><span class="vi">Bóng tennis bật lên với tốc độ 3 lần tốc độ chạm đất. Nó lên cao gấp mấy lần h? Vì sao?</span><span class="en dong">The tennis ball leaves at 3 times the impact speed. How many times h does it rise? Why?</span></li>
+          <li><span class="vi">Vì sao bóng rổ gần như không nảy lên sau va chạm?</span><span class="en dong">Why does the basketball hardly bounce after the hit?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Bóng tennis 57 g đặt trên bóng lớn, cách nhau 4 mm; bóng lớn chạm đất rồi mới va chạm với bóng tennis; va chạm thẳng, cùng hệ số phục hồi e; bỏ qua lực cản không khí. Thí nghiệm thật: làm ngoài sân, tránh xa mặt và đồ dễ vỡ.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 57 g tennis ball rests 4 mm above the big ball; the big ball hits the ground first, then the tennis ball; head-on collisions with the same coefficient of restitution e; air resistance is ignored. Real experiment: do it outdoors, away from faces and anything breakable.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-bong-chong.js?v=1"></script>
+</body>
+</html>
