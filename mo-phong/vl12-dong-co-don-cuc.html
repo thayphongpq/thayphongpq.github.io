@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Động cơ đơn cực – pin, nam châm và khung dây đồng tự quay | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng động cơ đơn cực: pin đặt trên nam châm, khung dây đồng chạm hai cực thì tự quay do lực từ F = BIℓ (Vật lí 12, Bài 15). Đổi cảm ứng từ, số pin, đảo nam châm. Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Động cơ đơn cực – khung dây tự quay</span><span class="en">Homopolar motor – a spinning wire frame</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 15: Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ</span><span class="en dong">Physics 12 – Lesson 15: Magnetic force on a current-carrying wire. Magnetic flux density</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Pin đứng trên nam châm tròn, khung dây đồng màu cam chạm đỉnh pin và mép nam châm, quay quanh pin"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Tốc độ quay theo thời gian</span><span class="en">Spin rate against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị số vòng quay mỗi giây theo thời gian, tăng dần rồi đứng yên ở tốc độ ổn định"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="b"><span><span class="vi">Cảm ứng từ của nam châm</span><span class="en">Magnet's flux density</span></span><output id="b-ra">0,30 T</output></label>
+          <input type="range" id="b" min="50" max="500" step="10" value="300">
+        </div>
+        <div class="dk-dong">
+          <label for="pin"><span><span class="vi">Số pin 1,5 V nối tiếp</span><span class="en">Number of 1.5 V cells in series</span></span><output id="pin-ra">1 pin</output></label>
+          <input type="range" id="pin" min="1" max="2" step="1" value="1">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="noi" checked> <span class="vi">Nối mạch (khung chạm nam châm)</span><span class="en">Close the circuit (frame touches the magnet)</span></label></div>
+        <div class="dk-dong"><label><input type="checkbox" id="dao"> <span class="vi">Đảo ngược nam châm</span><span class="en">Flip the magnet over</span></label></div>
+        <div class="dk-dong"><label><input type="checkbox" id="hien" checked> <span class="vi">Hiện dòng điện, đường sức từ</span><span class="en">Show current and field lines</span></label></div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích vì sao khung dây quay bằng lực từ tác dụng lên dây dẫn mang dòng điện; nhận ra lực từ phụ thuộc B, I và chiều của từ trường.</span><span class="en dong">Explain why the frame spins using the magnetic force on a current-carrying wire; see how the force depends on B, I and the direction of the field.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bỏ đánh dấu Nối mạch. Khung còn quay không? Vì sao?</span><span class="en dong">Untick Close the circuit. Does the frame keep spinning? Why?</span></li>
+          <li><span class="vi">Nối mạch lại, đổi B từ 0,1 T đến 0,5 T. Ghi tốc độ ổn định và lực từ.</span><span class="en dong">Close the circuit again and change B from 0.1 T to 0.5 T. Write down the steady speed and the force.</span></li>
+          <li><span class="vi">Đảo ngược nam châm. Chiều quay thay đổi thế nào?</span><span class="en dong">Flip the magnet over. How does the direction of rotation change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Đoạn dây dài 1,2 cm có dòng 7,5 A, đặt vuông góc với từ trường 0,3 T. Tính lực từ.</span><span class="en dong">A 1.2 cm piece of wire carries 7.5 A at right angles to a 0.3 T field. Find the magnetic force.</span></li>
+          <li><span class="vi">Dùng quy tắc bàn tay trái để xác định chiều lực từ lên đoạn dây ở phía trước pin.</span><span class="en dong">Use the left-hand rule to find the direction of the force on the piece of wire in front of the cell.</span></li>
+          <li><span class="vi">Vì sao không nên để động cơ này chạy lâu?</span><span class="en dong">Why should this motor not be left running for long?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Pin 1,5 V điện trở trong 0,15 Ω, dây đồng 0,05 Ω, khung rộng 1,2 cm mỗi bên; lực từ tính trên đoạn dây nằm trong từ trường, lực cản tỉ lệ tốc độ quay. Thí nghiệm thật: dòng điện lớn làm pin và dây nóng nhanh, chỉ nối mạch vài giây; nam châm đất hiếm hút nhau rất mạnh, dễ kẹp tay.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 1.5 V cell with 0.15 Ω internal resistance, 0.05 Ω copper wire, frame 1.2 cm each side; the force acts on the wire inside the field, and the drag grows with spin rate. Real experiment: the large current heats the cell and wire quickly, so close the circuit only for a few seconds; rare-earth magnets snap together hard and can pinch fingers.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-dong-co-don-cuc.js?v=1"></script>
+</body>
+</html>

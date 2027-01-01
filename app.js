@@ -202,6 +202,7 @@
     { ten: "Vòng nhảy Thomson – cảm ứng điện từ, định luật Lenz", lop: "12", bai: "Bài 16", tep: "vl12-vong-nhay-thomson.html", anh: "vong-nhay-thomson.svg" },
     { ten: "Lực từ lên dây dẫn mang dòng điện – cảm ứng từ", lop: "12", bai: "Bài 14–15", tep: "vl12-luc-tu.html", anh: "luc-tu.svg" },
     { ten: "Động cơ điện một chiều – tách lớp từng bộ phận (3D)", lop: "12", bai: "Bài 15", tep: "vl12-dong-co-dien.html", anh: "dong-co-dien.svg" },
+    { ten: "Động cơ đơn cực – pin, nam châm, khung dây tự quay", lop: "12", bai: "Bài 15", tep: "vl12-dong-co-don-cuc.html", anh: "dong-co-don-cuc.svg" },
     { ten: "Từ thông – Máy phát điện xoay chiều", lop: "12", bai: "Bài 16–17", tep: "vl12-may-phat-dien.html", anh: "may-phat-dien.svg" },
     { ten: "Máy biến áp", lop: "12", bai: "Bài 18", tep: "vl12-may-bien-ap.html", anh: "may-bien-ap.svg" },
     { ten: "Mô hình sóng điện từ", lop: "12", bai: "Bài 19", tep: "vl12-song-dien-tu.html", anh: "song-dien-tu.svg" },
