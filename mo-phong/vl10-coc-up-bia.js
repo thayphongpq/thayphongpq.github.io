@@ -67,9 +67,9 @@
     c.save(); c.translate(xB, yB); c.rotate(pha === 1 ? goc : 0);
     c.fillStyle = "#e9c46a"; c.strokeStyle = "#a47e1b"; c.beginPath(); c.roundRect(-rc - 10, -2, 2 * rc + 20, 5, 2); c.fill(); c.stroke(); c.restore();
     // nước rơi khi thủng đáy
-    if (pha === 2 && thung() && roi > 0.05) { c.fillStyle = "rgba(90,165,230,.55)"; const dai = Math.min(day - 24 - (cy + hc / 2), roi * 400); c.beginPath(); c.moveTo(cx - rc + 6, cy + hc / 2); c.lineTo(cx + rc - 6, cy + hc / 2); c.lineTo(cx + rc - 14, cy + hc / 2 + dai); c.lineTo(cx - rc + 14, cy + hc / 2 + dai); c.fill(); }
+    if (pha === 2 && thung() && roi > 0.05 && roi < 1.1) { c.fillStyle = "rgba(90,165,230,.55)"; const dai = Math.min(day - 24 - (cy + hc / 2), roi * 400); c.beginPath(); c.moveTo(cx - rc + 6, cy + hc / 2); c.lineTo(cx + rc - 6, cy + hc / 2); c.lineTo(cx + rc - 14, cy + hc / 2 + dai); c.lineTo(cx - rc + 14, cy + hc / 2 + dai); c.fill(); }
     // mũi tên lực lên tấm bìa khi cốc úp
-    if (pha === 2) {
+    if (pha === 2 && !(thung() && roi > 0.1)) {
       const yb = cy + hc / 2 + 6;
       c.strokeStyle = "#1971c2"; c.fillStyle = "#1971c2"; c.lineWidth = 3;
       [-24, 0, 24].forEach(function (dx) { c.beginPath(); c.moveTo(cx + dx, yb + 60); c.lineTo(cx + dx, yb + 10); c.stroke(); c.beginPath(); c.moveTo(cx + dx, yb + 4); c.lineTo(cx + dx - 6, yb + 14); c.lineTo(cx + dx + 6, yb + 14); c.fill(); });
