@@ -598,7 +598,7 @@
     boTrang(e);
     // Ảnh "lazy" nằm ở phần đang ẩn sẽ không tải, đo ra cao 0 nên chia sai: tải ngay ảnh của slide đang chiếu (tải xong sẽ đo lại).
     Array.prototype.forEach.call(e.querySelectorAll("img[loading=lazy]"), function (im) { im.loading = "eager"; });
-    e.classList.remove("vi-nho", "tran", "gon", "gon2", "gon3", "py-ngang"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc"); e.style.removeProperty("--ma");
+    e.classList.remove("vi-nho", "tran", "gon", "gon2", "gon3", "gon4", "py-ngang"); e.style.removeProperty("--thu"); e.style.removeProperty("--anh"); e.style.removeProperty("--tc"); e.style.removeProperty("--ma");
     var gioi = e.clientWidth * 9 / 16 + 2, thu = 1;
     if (caoNoiDung(e) <= gioi) return false;
     e.classList.add("vi-nho");
@@ -620,6 +620,9 @@
       for (tc = 1; tc >= 0.6 && caoNoiDung(e) > gioi; tc -= 0.05) e.style.setProperty("--tc", tc.toFixed(2));
       if (caoNoiDung(e) <= gioi + 10) return false;
       e.classList.add("gon3"); // vẫn cao: cho thẻ, ô chữ nhỏ thêm một chút (vẫn đọc được trên máy chiếu)
+      for (tc = 0.8; tc >= 0.5 && caoNoiDung(e) > gioi + 10; tc -= 0.05) e.style.setProperty("--tc", tc.toFixed(2));
+      if (caoNoiDung(e) <= gioi + 10) return false;
+      e.classList.add("gon4"); // còn cao: thu lời dẫn trò chơi (đoạn mở đầu, câu hướng dẫn, ô từ khóa) còn 84%
       for (tc = 0.8; tc >= 0.5 && caoNoiDung(e) > gioi + 10; tc -= 0.05) e.style.setProperty("--tc", tc.toFixed(2));
       if (caoNoiDung(e) <= gioi + 10) return false;
       e.classList.add("tran"); return true;
