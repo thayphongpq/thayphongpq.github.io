@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Hình Chladni – cát trên tấm rung xếp theo đường nút sóng dừng | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng hình Chladni: rắc cát lên tấm kim loại, cho loa rung ở các tần số khác nhau; khi cộng hưởng, cát dồn về các đường nút của sóng dừng tạo thành hình đẹp (Vật lí 11, Bài 13 sóng dừng, Bài 6 cộng hưởng). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Hình Chladni – cát vẽ đường nút của sóng dừng</span><span class="en">Chladni figures – sand draws the nodal lines of standing waves</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 13: Sóng dừng; Bài 6: Dao động cưỡng bức, cộng hưởng (mở rộng)</span><span class="en dong">Physics 11 – Lesson 13: Standing waves; Lesson 6: Forced oscillation and resonance (extension)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Tấm kim loại vuông màu tối phủ cát vàng; khi loa rung đúng tần số riêng, cát dồn thành các đường nút tạo hoa văn; bên phải là máy phát tần số và thanh biên độ"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Biên độ rung của tấm theo tần số loa</span><span class="en">Plate amplitude against speaker frequency</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đường cộng hưởng: biên độ có các đỉnh nhọn tại các tần số riêng; vạch cam là tần số loa đang chọn"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="tan-so"><span><span class="vi">Tần số loa</span><span class="en">Speaker frequency</span></span><output id="tan-so-ra">300 Hz</output></label>
+          <input type="range" id="tan-so" min="200" max="3300" step="2" value="300">
+        </div>
+        <p><small><span class="vi">Bấm nhanh một tần số riêng:</span><span class="en">Jump to a natural frequency:</span></small></p>
+        <div class="hang-nut" id="cac-kieu"></div>
+        <div class="hang-nut" style="margin-top:8px">
+          <button type="button" class="nut nut--ly" id="rai"><span class="vi">Rắc lại cát</span><span class="en">Sprinkle new sand</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy sóng dừng trên một mặt phẳng: có những đường không dao động (đường nút); tấm chỉ rung mạnh khi tần số loa trùng tần số riêng (cộng hưởng).</span><span class="en dong">See standing waves on a flat plate: some lines do not move (nodal lines); the plate vibrates strongly only when the speaker matches a natural frequency (resonance).</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Đặt tần số 340 Hz. Cát có xếp thành hình không? Kéo từ từ tới 310 Hz và quan sát.</span><span class="en dong">Set 340 Hz. Does the sand form a pattern? Slide slowly down to 310 Hz and watch.</span></li>
+          <li><span class="vi">Bấm lần lượt các tần số riêng, rắc lại cát mỗi lần. Tần số càng cao thì số đường nút thay đổi thế nào?</span><span class="en dong">Press the natural frequencies one by one, sprinkling new sand each time. How does the number of nodal lines change as the frequency rises?</span></li>
+          <li><span class="vi">Vẽ lại hình cát ở hai tần số bất kì vào vở.</span><span class="en dong">Draw the sand pattern for any two frequencies in your notebook.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao cát dồn về đường nút mà không dồn về bụng sóng?</span><span class="en dong">Why does the sand gather at the nodal lines and not at the antinodes?</span></li>
+          <li><span class="vi">So sánh hình Chladni với sóng dừng trên sợi dây: nút, bụng và điều kiện có sóng dừng.</span><span class="en dong">Compare Chladni figures with a standing wave on a string: nodes, antinodes and the condition for a standing wave.</span></li>
+          <li><span class="vi">Người làm đàn guitar, violin dùng hình Chladni để làm gì?</span><span class="en dong">What do guitar and violin makers use Chladni figures for?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Dạng dao động dùng công thức gần đúng Z = cos(nπx)cos(mπy) − cos(mπx)cos(nπy), tần số riêng lấy f = 62(n² + m²) Hz cho một tấm thép mỏng cỡ 24 cm; tấm thật có tần số phụ thuộc chất liệu, độ dày và cách giữ tấm. Thí nghiệm thật ồn, nên dùng tai nghe chống ồn hoặc âm lượng vừa phải.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. The mode shapes use the approximation Z = cos(nπx)cos(mπy) − cos(mπx)cos(nπy), and the natural frequencies are taken as f = 62(n² + m²) Hz for a thin steel plate about 24 cm wide; a real plate's frequencies depend on its material, thickness and how it is held. The real experiment is loud, so keep the volume moderate or wear ear protection.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-chladni.js?v=1"></script>
+</body>
+</html>
