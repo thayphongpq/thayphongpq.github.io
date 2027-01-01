@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Lon nhôm bẹp khi úp vào nước lạnh – hơi nước ngưng tụ, áp suất khí quyển | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng đun ít nước trong lon nhôm rồi úp miệng lon vào chậu nước lạnh: hơi nước ngưng tụ, áp suất trong lon tụt xuống vài kPa và áp suất khí quyển ép bẹp lon; so với lon chỉ có không khí nóng (Vật lí 12, Bài 6, Bài 9). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Lon nhôm bẹp trong nước lạnh – hơi nước ngưng tụ</span><span class="en">Crushing a can in cold water – condensing steam</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 6: Nhiệt hoá hơi riêng; Bài 9: Định luật Boyle (áp suất chất khí)</span><span class="en dong">Physics 12 – Lesson 6: Specific latent heat of vaporisation; Lesson 9: Boyle's law (gas pressure)</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Lon nhôm trên bếp điện, hơi nước bốc lên; kẹp gắp lật lon úp miệng xuống chậu nước lạnh; lon bị bẹp, mũi tên xanh chỉ áp suất khí quyển nén vào thành lon"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Áp suất trong lon theo thời gian</span><span class="en">Pressure inside the can against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị áp suất trong lon theo thời gian, so với áp suất khí quyển và mức làm bẹp lon"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="che-do"><span><span class="vi">Trong lon có gì</span><span class="en">What is in the can</span></span></label>
+          <select id="che-do"><option value="hoi">Hơi nước (đun sôi ít nước trong lon) · steam (a little water boiled in the can)</option><option value="khi">Chỉ không khí nóng (lon khô) · only hot air (dry can)</option></select>
+        </div>
+        <div class="dk-dong">
+          <label for="nuoc"><span><span class="vi">Nhiệt độ nước trong chậu</span><span class="en">Water temperature in the bowl</span></span><output id="nuoc-ra">5 °C</output></label>
+          <input type="range" id="nuoc" min="0" max="95" step="5" value="5">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Úp lon vào chậu</span><span class="en">Turn the can over</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy được áp suất khí quyển rất lớn; giải thích vì sao hơi nước ngưng tụ làm áp suất giảm mạnh hơn nhiều so với không khí nguội đi.</span><span class="en dong">See how large air pressure is; explain why condensing steam lowers the pressure much more than cooling air does.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn Hơi nước, nước chậu 5 °C, bấm Úp lon vào chậu. Ghi áp suất thấp nhất trong lon.</span><span class="en dong">Choose steam, bowl water 5 °C, press Turn the can over. Write down the lowest pressure inside.</span></li>
+          <li><span class="vi">Chọn Chỉ không khí nóng rồi làm lại. Lon có bẹp không? Áp suất thấp nhất là bao nhiêu?</span><span class="en dong">Choose only hot air and repeat. Is the can crushed? What is the lowest pressure?</span></li>
+          <li><span class="vi">Với hơi nước, tăng dần nhiệt độ nước chậu. Từ khoảng bao nhiêu độ thì lon không còn bẹp?</span><span class="en dong">With steam, raise the bowl temperature step by step. From about what temperature is the can no longer crushed?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Không khí trong lon kín ở 100 °C, áp suất 101 kPa, được làm lạnh đẳng tích tới 20 °C. Tính áp suất mới. So với áp suất hơi nước bão hoà ở 20 °C (khoảng 2,3 kPa).</span><span class="en dong">Air in a closed can at 100 °C and 101 kPa is cooled at constant volume to 20 °C. Find the new pressure. Compare it with the saturated vapour pressure of water at 20 °C (about 2.3 kPa).</span></li>
+          <li><span class="vi">Thành lon có diện tích khoảng 250 cm². Chênh lệch áp suất 95 kPa tạo lực ép bao nhiêu niutơn?</span><span class="en dong">The can wall has an area of about 250 cm². What force does a pressure difference of 95 kPa produce?</span></li>
+          <li><span class="vi">Vì sao phải úp miệng lon xuống nước mà không để miệng lon hướng lên?</span><span class="en dong">Why must the can be turned mouth-down into the water instead of mouth-up?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Lon 350 mL, áp suất hơi bão hoà tính theo công thức Tetens, còn khoảng 3 kPa không khí sót lại; lon bẹp khi chênh lệch áp suất quá 40 kPa (giá trị ước lượng). Làm thí nghiệm thật cần giáo viên hướng dẫn, dùng kẹp gắp và kính bảo hộ vì lon rất nóng.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 350 mL can, saturated vapour pressure from the Tetens formula, about 3 kPa of air left inside; the can is crushed when the pressure difference passes 40 kPa (an estimate). The real experiment needs a teacher, tongs and safety glasses because the can is very hot.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-lon-bep.js?v=1"></script>
+</body>
+</html>
