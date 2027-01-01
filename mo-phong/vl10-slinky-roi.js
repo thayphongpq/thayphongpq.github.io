@@ -66,7 +66,7 @@
     const ten = MP.t("Lò xo Slinky rơi", "Falling Slinky"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - wt / 2, 32);
-    const cham = +$("cham").value; if (tha && !xong && cham > 1) { c.fillStyle = "#c92a2a"; c.font = "700 15px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Quay chậm ×", "Slow motion ×") + cham, 70, 30); }
+    const cham = +$("cham").value; if (tha && !xong && cham > 1) { c.fillStyle = "#c92a2a"; c.font = "700 15px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Quay chậm ×" + cham, "Slow motion ×" + cham), 70, H - 14); }
   }
   let vet0 = 0;
   function veDo() {
