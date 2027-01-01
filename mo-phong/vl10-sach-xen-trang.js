@@ -15,7 +15,7 @@
   function lap(t) {
     const h = Math.min(0.04, (t - truoc) / 1000); truoc = t;
     if (F() > Fmax()) { vTach += (F() - Fmax() * 0.7) / (2 * MS * n()) * h * 0.02; tach += vTach * h * 60; } else { vTach = 0; tach = Math.max(0, tach - h * 400); }
-    if (tach > 400) tach = 400;
+    if (tach > 160) tach = 160;
     ve(); veDo(); capNhat();
     requestAnimationFrame(lap);
   }
