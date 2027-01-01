@@ -18,7 +18,7 @@
   function doRong(hs) { let s = 0; hs.forEach(function (p) { s += p[0] * p[0]; }); return Math.sqrt(s / hs.length); }
   function lap(ts) {
     const h = Math.min(0.04, (ts - truoc) / 1000); truoc = ts;
-    if (nho) { t += h; const kL = Math.sqrt(Dtd(TL()) * h) * 9, kR = Math.sqrt(Dtd(TN()) * h) * 9;
+    if (nho) { t += h; const kL = Math.sqrt(Dtd(TL()) * h) * 7, kR = Math.sqrt(Dtd(TN()) * h) * 7;
       [[hL, kL], [hR, kR]].forEach(function (q) { q[0].forEach(function (p) { p[0] += rnd() * q[1]; p[1] += rnd() * q[1] + 6 * h; // chìm nhẹ vì mực nặng hơn nước
         if (p[0] < -CW / 2 + 3) p[0] = -CW + 6 - p[0]; if (p[0] > CW / 2 - 3) p[0] = CW - 6 - p[0]; if (p[1] < 4) p[1] = 8 - p[1]; if (p[1] > CH - 4) p[1] = 2 * CH - 8 - p[1]; }); });
       if (!vet.length || t - vet[vet.length - 1][0] > 0.2) vet.push([t, doRong(hL), doRong(hR)]); }
@@ -39,7 +39,7 @@
     coc(c, XL, TL(), hL, TL() > 45); coc(c, XR, TN(), hR, TN() > 45);
     c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(20, 14, 300, 62, 8); c.fill();
     c.fillStyle = "#132a4a"; c.font = "14px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText("t = " + chu(t, 1) + " s", 32, 38); c.fillText(MP.t("Mực lan nhanh hơn", "Ink spreads faster") + ": ×" + chu(Math.sqrt(Dtd(TN()) / Dtd(TL())), 1) + MP.t(" ở cốc phải", " on the right"), 32, 62, 280);
+    c.fillText("t = " + chu(t, 1) + " s", 32, 38); const k = chu(Math.sqrt(Dtd(TN()) / Dtd(TL())), 1); c.fillText(MP.t("Cốc phải loang rộng gấp " + k + " lần", "Right cup spreads " + k + " times wider"), 32, 62, 280);
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Mực trong nước nóng, lạnh", "Ink in hot and cold water"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
@@ -50,7 +50,7 @@
     MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 0, xMax: tM, yMin: 0, yMax: 70, tenX: "t (s)", tenY: MP.t("độ loang của vết mực (px)", "spread of the ink (px)") },
       [{ diem: vet.map(function (q) { return [q[0], q[1]]; }), mau: "#1971c2", day: 2.5 }, { diem: vet.map(function (q) { return [q[0], q[2]]; }), mau: "#e8590c", day: 2.5 }]);
     c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    [["#1971c2", MP.t("cốc trái", "left cup") + " " + chu(TL(), 0) + " °C"], ["#e8590c", MP.t("cốc phải", "right cup") + " " + chu(TN(), 0) + " °C"]].forEach(function (d, i) { c.fillStyle = d[0]; c.fillRect(80, 30 + i * 16, 14, 3); c.fillText(d[1], 100, 35 + i * 16); });
+    [["#1971c2", MP.t("cốc trái", "left cup") + " " + chu(TL(), 0) + " °C"], ["#e8590c", MP.t("cốc phải", "right cup") + " " + chu(TN(), 0) + " °C"]].forEach(function (d, i) { c.fillStyle = d[0]; c.fillRect(420, 150 + i * 16, 14, 3); c.fillText(d[1], 440, 155 + i * 16); });
   }
   function capNhat() {
     $("tl-ra").textContent = chu(TL(), 0) + " °C"; $("tn-ra").textContent = chu(TN(), 0) + " °C";
