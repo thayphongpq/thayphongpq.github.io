@@ -149,6 +149,7 @@
     { ten: "Búa và lông chim rơi trên Trái Đất và trên Mặt Trăng", lop: "10", bai: "Bài 10", tep: "vl10-roi-trai-dat-mat-trang.html", anh: "roi-trai-dat-mat-trang.svg" },
     { ten: "Dao động điều hoà", lop: "11", bai: "Bài 1–4", tep: "vl11-dao-dong-dieu-hoa.html", anh: "dao-dong.svg" },
     { ten: "Hình chiếu của chuyển động tròn đều là dao động điều hoà", lop: "11", bai: "Bài 1, 2, 3", tep: "vl11-tron-deu-dieu-hoa.html", anh: "tron-deu-dieu-hoa.svg" },
+    { ten: "Con lắc cát vẽ đồ thị dao động trên băng giấy", lop: "11", bai: "Bài 1, 2", tep: "vl11-con-lac-cat.html", anh: "con-lac-cat.svg" },
     { ten: "Con lắc đơn – đo chu kì, tìm g (3D)", lop: "11", bai: "Bài 1, 2", tep: "vl11-con-lac-don.html", anh: "con-lac-don.svg" },
     { ten: "Con lắc đơn trên Trái Đất và trên Mặt Trăng", lop: "11", bai: "Bài 1, 2", tep: "vl11-con-lac-hai-noi.html", anh: "con-lac-hai-noi.svg" },
     { ten: "Năng lượng trong dao động điều hoà", lop: "11", bai: "Bài 5, 7", tep: "vl11-nang-luong-dao-dong.html", anh: "nang-luong-dao-dong.svg" },

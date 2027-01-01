@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc cát vẽ đồ thị dao động trên băng giấy | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng phễu cát dao động trên băng giấy chạy đều: vệt cát là đồ thị li độ theo thời gian dạng hình sin; đổi chiều dài dây, tốc độ giấy, biên độ, có tắt dần (Vật lí 11, Bài 1–2). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc cát vẽ đồ thị dao động</span><span class="en">A sand pendulum draws its own graph</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 1: Dao động điều hoà · Bài 2: Mô tả dao động điều hoà</span><span class="en dong">Physics 11 – Lesson 1: Simple harmonic motion · Lesson 2: Describing SHM</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Nhìn từ trên xuống: phễu cát dao động sang trái phải phía trên băng giấy trắng chạy xuống dưới, vệt cát vàng vẽ thành đường hình sin"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Li độ theo thời gian</span><span class="en">Displacement against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị li độ của phễu cát theo thời gian, dạng hình sin"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="l"><span><span class="vi">Chiều dài dây ℓ</span><span class="en">String length ℓ</span></span><output id="l-ra">1,00 m</output></label>
+          <input type="range" id="l" min="0.25" max="2" step="0.05" value="1">
+        </div>
+        <div class="dk-dong">
+          <label for="v"><span><span class="vi">Tốc độ kéo giấy</span><span class="en">Paper speed</span></span><output id="v-ra">8 cm/s</output></label>
+          <input type="range" id="v" min="2" max="20" step="1" value="8">
+        </div>
+        <div class="dk-dong">
+          <label for="a"><span><span class="vi">Biên độ ban đầu</span><span class="en">Starting amplitude</span></span><output id="a-ra">12 cm</output></label>
+          <input type="range" id="a" min="4" max="15" step="1" value="12">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="tat"> <span class="vi">Có lực cản (dao động tắt dần)</span><span class="en">With air resistance (damped)</span></label></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả con lắc</span><span class="en">Release</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Thay giấy mới</span><span class="en">New paper</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy đồ thị li độ – thời gian của dao động điều hoà là đường hình sin; đo chu kì từ vệt cát.</span><span class="en dong">See that the displacement–time graph of SHM is a sine curve; measure the period from the sand trail.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để ℓ = 1 m, v = 8 cm/s, thả con lắc. Dùng lưới ô 5 cm đo khoảng cách hai đỉnh liên tiếp.</span><span class="en dong">Set ℓ = 1 m and v = 8 cm/s and release. Use the 5 cm grid to measure the gap between two neighbouring crests.</span></li>
+          <li><span class="vi">Tính chu kì T từ khoảng cách đó và so với giá trị trên màn hình.</span><span class="en dong">Work out the period T from that gap and compare with the value on screen.</span></li>
+          <li><span class="vi">Đổi ℓ = 0,25 m rồi 2 m. Chu kì thay đổi thế nào? Bật lực cản và quan sát biên độ.</span><span class="en dong">Change ℓ to 0.25 m, then 2 m. How does the period change? Switch on air resistance and watch the amplitude.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Giấy chạy 10 cm/s, hai đỉnh liên tiếp cách nhau 20 cm. Tính chu kì và tần số.</span><span class="en dong">The paper moves at 10 cm/s and two neighbouring crests are 20 cm apart. Find the period and the frequency.</span></li>
+          <li><span class="vi">Muốn chu kì tăng gấp đôi thì phải thay đổi chiều dài dây thế nào?</span><span class="en dong">How must the string length change to double the period?</span></li>
+          <li><span class="vi">Máy điện tim ghi nhịp tim lên băng giấy chạy đều. Cách đo nhịp tim giống thí nghiệm này ở điểm nào?</span><span class="en dong">An ECG machine records heartbeats on paper moving at a steady speed. In what way is it like this experiment?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Con lắc đơn dao động nhỏ, g = 9,8 m/s², bỏ qua khối lượng cát mất đi; khi có lực cản, biên độ giảm theo hàm mũ. Thí nghiệm thật: dùng chai nhựa cắt đáy làm phễu, cát khô mịn, kéo giấy đều tay.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A simple pendulum with small swings, g = 9.8 m/s², ignoring the sand it loses; with air resistance the amplitude shrinks exponentially. Real experiment: use a plastic bottle with the bottom cut off as the funnel, fine dry sand, and pull the paper steadily.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-con-lac-cat.js?v=1"></script>
+</body>
+</html>
