@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luyện Vật lí theo mức độ | Góc Lý - Tin</title>
-<meta name="description" content="Luyện câu hỏi Vật lí theo mức độ nhận biết, thông hiểu, vận dụng, lấy ngẫu nhiên từ các đề thi thử tốt nghiệp THPT, có lời giải ngay sau mỗi câu.">
+<title>Luyện theo mức độ: Vật lí, Tin học | Góc Lý - Tin</title>
+<meta name="description" content="Luyện câu hỏi Vật lí và Tin học theo mức độ nhận biết, thông hiểu, vận dụng, lấy ngẫu nhiên từ các đề thi thử và kiểm tra trên trang, có lời giải ngay sau mỗi câu.">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
@@ -48,10 +48,14 @@
 </head>
 <body>
 <main class="lm" id="lm">
-  <a class="quay-lai" href="./#/vat-ly/thi-thu">‹ Thi thử Vật lý</a>
-  <h1>Luyện Vật lí theo mức độ</h1>
-  <p class="lm-gt">Câu hỏi lấy ngẫu nhiên từ gần 200 đề thi thử và kiểm tra trên trang, kể cả các đề cuối học kì 1 và 50 đề dự đoán 2027. Mỗi câu có lời giải ngay sau khi em trả lời. Trang chỉ để luyện, không gửi điểm cho thầy cô.</p>
+  <a class="quay-lai" id="quayLai" href="./#/vat-ly/thi-thu">‹ Thi thử Vật lý</a>
+  <h1 id="tieuDe">Luyện Vật lí theo mức độ</h1>
+  <p class="lm-gt" id="gioiThieu">Câu hỏi lấy ngẫu nhiên từ gần 200 đề thi thử và kiểm tra trên trang, kể cả các đề cuối học kì 1 và 50 đề dự đoán 2027. Mỗi câu có lời giải ngay sau khi em trả lời. Trang chỉ để luyện, không gửi điểm cho thầy cô.</p>
   <form class="lm-chon" id="chon">
+    <div class="lm-nhom"><b>Môn</b>
+      <label><input type="radio" name="mon" value="vl" checked> Vật lí</label>
+      <label><input type="radio" name="mon" value="tin"> Tin học</label>
+    </div>
     <div class="lm-nhom"><b>Mức độ</b>
       <label><input type="radio" name="md" value="NB"> Nhận biết</label>
       <label><input type="radio" name="md" value="TH" checked> Thông hiểu</label>
@@ -62,12 +66,12 @@
       <label><input type="radio" name="dang" value="*" checked> Tất cả</label>
       <label><input type="radio" name="dang" value="mc"> Nhiều lựa chọn</label>
       <label><input type="radio" name="dang" value="ds"> Đúng/sai từng ý</label>
-      <label><input type="radio" name="dang" value="tl"> Trả lời ngắn</label>
+      <label id="dangTl"><input type="radio" name="dang" value="tl"> Trả lời ngắn</label>
     </div>
     <div class="lm-nhom"><b>Lớp</b>
-      <label><input type="radio" name="lop" value="12" checked> Lớp 12 (thi tốt nghiệp, học kì 1)</label>
-      <label><input type="radio" name="lop" value="11"> Lớp 11 (học kì 1)</label>
-      <label><input type="radio" name="lop" value="10"> Lớp 10 (học kì 1)</label>
+      <label><input type="radio" name="lop" value="12" checked> <span data-lop="12">Lớp 12 (thi tốt nghiệp, học kì 1)</span></label>
+      <label><input type="radio" name="lop" value="11"> <span data-lop="11">Lớp 11 (học kì 1)</span></label>
+      <label><input type="radio" name="lop" value="10"> <span data-lop="10">Lớp 10 (học kì 1)</span></label>
     </div>
     <div class="lm-nhom"><b>Số câu</b>
       <label><input type="radio" name="so" value="10"> 10</label>
@@ -90,6 +94,28 @@
   try { DE_THI.forEach(function (d) { if (d.tep) tenDe[d.tep] = d.ten.replace(/^Thi thử TN THPT\s*[–-]\s*/, ""); }); } catch (e) {}
   const boNho = {};
   let mucDo = null;
+  // Môn và lớp của từng tệp đề: tin10-/tin11-/tin12-, đề dự đoán Tin và đề chính thức Tin 2026 là Tin học; còn lại là Vật lí.
+  const laTin = function (k) { return /^de\/(tin1[012]-|tin-dudoan|2026-tin-hoc)/.test(k); };
+  const lopCua = function (k) { return /(vl|tin)11-/.test(k) ? "11" : /(vl|tin)10-/.test(k) ? "10" : "12"; };
+  const NHAN_LOP = {
+    vl: { "12": "Lớp 12 (thi tốt nghiệp, học kì 1)", "11": "Lớp 11 (học kì 1)", "10": "Lớp 10 (học kì 1)" },
+    tin: { "12": "Lớp 12 (theo bài, thi tốt nghiệp)", "11": "Lớp 11 (theo bài)", "10": "Lớp 10 (theo bài, cuối học kì 1)" }
+  };
+  function doiMon(mon) {
+    const tin = mon === "tin";
+    document.getElementById("tieuDe").textContent = tin ? "Luyện Tin học theo mức độ" : "Luyện Vật lí theo mức độ";
+    document.getElementById("gioiThieu").firstChild.textContent = tin
+      ? "Câu hỏi lấy ngẫu nhiên từ hơn 240 đề Tin học trên trang: đề theo từng bài lớp 10, 11, 12, đề cuối học kì 1 lớp 10, đề chính thức 2026 và 50 đề dự đoán 2027. Mỗi câu có lời giải ngay sau khi em trả lời. Trang chỉ để luyện, không gửi điểm cho thầy cô."
+      : "Câu hỏi lấy ngẫu nhiên từ gần 200 đề thi thử và kiểm tra trên trang, kể cả các đề cuối học kì 1 và 50 đề dự đoán 2027. Mỗi câu có lời giải ngay sau khi em trả lời. Trang chỉ để luyện, không gửi điểm cho thầy cô.";
+    const ql = document.getElementById("quayLai");
+    ql.href = tin ? "./#/tin-hoc/thi-thu" : "./#/vat-ly/thi-thu"; ql.textContent = tin ? "‹ Thi thử Tin học" : "‹ Thi thử Vật lý";
+    document.querySelectorAll("[data-lop]").forEach(function (e) { e.textContent = NHAN_LOP[tin ? "tin" : "vl"][e.getAttribute("data-lop")]; });
+    const tl = document.getElementById("dangTl"); tl.hidden = tin; // đề Tin học không có phần trả lời ngắn
+    if (tin && tl.querySelector("input").checked) form.querySelector('input[name="dang"][value="*"]').checked = true;
+    document.title = (tin ? "Luyện Tin học" : "Luyện Vật lí") + " theo mức độ | Góc Lý - Tin";
+  }
+  form.querySelectorAll('input[name="mon"]').forEach(function (r) { r.addEventListener("change", function () { doiMon(r.value); }); });
+  if (/[?&]mon=tin/.test(location.search)) { form.querySelector('input[name="mon"][value="tin"]').checked = true; doiMon("tin"); }
 
   function napTep(tep) {
     if (!boNho[tep]) boNho[tep] = fetch(tep).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(TN.phanTich).catch(function () { return null; });
@@ -109,12 +135,12 @@
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    const f = new FormData(form), md = f.get("md"), dang = f.get("dang"), lop = f.get("lop"), so = +f.get("so");
+    const f = new FormData(form), md = f.get("md"), dang = f.get("dang"), lop = f.get("lop"), so = +f.get("so"), mon = f.get("mon");
     const nut = document.getElementById("batDau");
     nut.disabled = true; vung.innerHTML = "<p>Đang lấy câu hỏi…</p>";
     (mucDo ? Promise.resolve(mucDo) : fetch("de/muc-do.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (j) { mucDo = j; return j; }))
       .then(function (j) {
-        const tep = Object.keys(j).filter(function (k) { return k.indexOf("de/") === 0 && (/vl11-/.test(k) ? "11" : /vl10-/.test(k) ? "10" : "12") === lop; });
+        const tep = Object.keys(j).filter(function (k) { return k.indexOf("de/") === 0 && laTin(k) === (mon === "tin") && lopCua(k) === lop; });
         // Mỗi lượt chỉ tải ngẫu nhiên tối đa 25 đề cho nhẹ máy.
         return Promise.all(tron(tep).slice(0, 25).map(function (t) { return napTep(t).then(function (de) { return { tep: t, de: de, md: j[t] }; }); }));
       })

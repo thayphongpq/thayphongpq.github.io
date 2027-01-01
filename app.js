@@ -804,8 +804,8 @@
     if (!coAzota(mon)) return "";
     const nhomMon = AZ.nhom.filter(function (n) { return (n.mon || "Vật lý") === mon; }), laLy = mon === "Vật lý";
     return '<p class="de-azota__gt">Đề có dấu <b>›</b> làm ngay trên trang này: ghi họ tên và lớp rồi bấm <b>Bắt đầu làm bài</b>. Nộp bài xong xem được điểm, đáp án và gợi ý từng bước. ' +
-      (laLy ? "Đề có dấu <b>↗</b> mở trên Azota (không cần tài khoản). Ôn cách bấm máy: <a href=\"casio-580vnx.html\"><b>Bấm máy Casio fx-580VN X cho bài Vật lí ›</b></a></p>" +
-      "<p><a class=\"nut\" style=\"margin-top:0\" href=\"luyen-muc-do.html\">Luyện theo mức độ: nhận biết, thông hiểu, vận dụng ›</a></p>" : "</p>") +
+      (laLy ? "Đề có dấu <b>↗</b> mở trên Azota (không cần tài khoản). Ôn cách bấm máy: <a href=\"casio-580vnx.html\"><b>Bấm máy Casio fx-580VN X cho bài Vật lí ›</b></a></p>" : "</p>") +
+      "<p><a class=\"nut\" style=\"margin-top:0\" href=\"luyen-muc-do.html" + (laLy ? "" : "?mon=tin") + "\">Luyện theo mức độ: nhận biết, thông hiểu, vận dụng ›</a></p>" +
       '<div class="muc-luc">' + nhomMon.map(function (n) {
         return '<button type="button" class="chip" data-cuon="' + esc(n.id) + '">' + esc(n.ten) + "</button>";
       }).join("") + "</div>" + nhomMon.map(nhomAzota).join("");
