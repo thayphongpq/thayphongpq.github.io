@@ -110,7 +110,7 @@
     const ql = document.getElementById("quayLai");
     ql.href = tin ? "./#/tin-hoc/thi-thu" : "./#/vat-ly/thi-thu"; ql.textContent = tin ? "‹ Thi thử Tin học" : "‹ Thi thử Vật lý";
     document.querySelectorAll("[data-lop]").forEach(function (e) { e.textContent = NHAN_LOP[tin ? "tin" : "vl"][e.getAttribute("data-lop")]; });
-    const tl = document.getElementById("dangTl"); tl.hidden = tin; // đề Tin học không có phần trả lời ngắn
+    const tl = document.getElementById("dangTl"); tl.style.display = tin ? "none" : ""; // đề Tin học không có phần trả lời ngắn
     if (tin && tl.querySelector("input").checked) form.querySelector('input[name="dang"][value="*"]').checked = true;
     document.title = (tin ? "Luyện Tin học" : "Luyện Vật lí") + " theo mức độ | Góc Lý - Tin";
   }
