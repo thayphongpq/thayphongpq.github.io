@@ -5,19 +5,19 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 420, G = 9.8, L = 4, M = 7, R = 0.11, PX = 300, PY = -250, KX = 110; // PX, PY: điểm treo (px); KX px/m
+  const W = 640, H = 420, G = 9.8, L = 4, M = 7, R = 0.11, PX = 360, PY = -250, KX = 110; // PX, PY: điểm treo (px); KX px/m
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now();
-  let th, w, t, chay, cham, vet, xMin;
+  let th, w, t, chay, cham, vet, xMin, gan;
   const goc0 = function () { return +$("goc").value * Math.PI / 180; }, v0 = function () { return +$("v0").value; }, can = function () { return $("can").checked ? 0.012 : 0; };
-  function datLai() { th = goc0(); w = 0; t = 0; chay = false; cham = false; vet = []; xMin = 0; }
+  function datLai() { th = goc0(); w = 0; t = 0; chay = false; cham = false; vet = []; xMin = 0; gan = null; }
   const xMui = function () { return L * Math.sin(goc0()) + R + 0.005; }; // vị trí mũi theo phương ngang (m, tính từ điểm treo)
   function chu(x, n) { const s = MP.so(x, n); return MP.ngu() === "en" ? s.replace(/,/g, ".") : s; }
   function hai(vi, en) { return "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>"; }
   const Wt = function (a) { return M * G * L * (1 - Math.cos(a)); }, Wd = function () { return 0.5 * M * Math.pow(w * L, 2); };
   function lap(ts) {
     const h = Math.min(0.04, (ts - truoc) / 1000); truoc = ts;
-    if (chay && !cham) { const n = 40; for (let i = 0; i < n; i++) { const dt = h / n; w += (-G / L * Math.sin(th) - can() * w * Math.abs(w) * L) * dt; th += w * dt; t += dt; }
+    if (chay && !cham) { const n = 40; for (let i = 0; i < n; i++) { const dt = h / n; const w1 = w; w += (-G / L * Math.sin(th) - can() * w * Math.abs(w) * L) * dt; th += w * dt; t += dt; if (t > 0.5 && th > 0 && w1 > 0 && w <= 0) { const k = (xMui() - (L * Math.sin(th) + R)) * 100; gan = gan === null ? k : Math.min(gan, k); } }
       const x = L * Math.sin(th) + R; if (t > 0.5 && w > 0 && x >= xMui()) cham = true; xMin = Math.max(xMin, t > 0.5 ? x : 0);
       vet.push([t, Wt(th), Wd()]); if (vet.length > 3000) vet.shift(); }
     ve(); veDo(); capNhat();
@@ -47,9 +47,12 @@
     if (cham) { c.fillStyle = "#c92a2a"; c.font = "800 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("BỐP! Chạm mặt rồi", "BONK! It hit the face"), W / 2, 60); }
     // thanh năng lượng
     const E0 = Wt(goc0()) + 0.5 * M * v0() * v0(), wt = Wt(th), wd = Wd(), k = 150 / Math.max(E0, 1);
-    c.fillStyle = "rgba(255,255,255,.93)"; c.beginPath(); c.roundRect(14, 14, 170, 200, 8); c.fill();
-    [["#1971c2", wt, MP.t("thế năng", "potential")], ["#e8590c", wd, MP.t("động năng", "kinetic")], ["#2f9e44", wt + wd, MP.t("cơ năng", "total")]].forEach(function (q, i) {
-      const x = 30 + i * 52, hh = q[1] * k; c.fillStyle = q[0]; c.fillRect(x, 180 - hh, 34, hh); c.fillStyle = "#132a4a"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(q[2], x + 17, 198); c.fillText(chu(q[1], 0) + " J", x + 17, 176 - hh); });
+    c.fillStyle = "rgba(255,255,255,.93)"; c.beginPath(); c.roundRect(14, 14, 170, 206, 8); c.fill();
+    const song = MP.ngu() === "song";
+    [["#1971c2", wt, "thế năng", "potential"], ["#e8590c", wd, "động năng", "kinetic"], ["#2f9e44", wt + wd, "cơ năng", "total"]].forEach(function (q, i) {
+      const x = 30 + i * 52, hh = q[1] * k; c.fillStyle = q[0]; c.fillRect(x, 180 - hh, 34, hh); c.fillStyle = "#132a4a"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+      c.fillText(MP.ngu() === "en" ? q[3] : q[2], x + 17, 196); if (song) { c.fillStyle = "#1c4f8a"; c.fillText(q[3], x + 17, 209); c.fillStyle = "#132a4a"; }
+      c.fillText(chu(q[1], 0) + " J", x + 17, 176 - hh); });
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Con lắc bowling chạm mũi", "Bowling-ball nose test"), wtn = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wtn, 14, wtn, 26, 13); c.fill(); MP.bong(c, 0);
@@ -64,7 +67,7 @@
     $("goc-ra").textContent = $("goc").value + "°"; $("v0-ra").textContent = chu(v0(), 1) + " m/s";
     const o = function (nhan, gt) { return "<div><small>" + nhan + "</small><b>" + gt + "</b></div>"; };
     const hThem = v0() * v0() / (2 * G) * 100;
-    $("so-lieu").innerHTML = o(hai("Độ cao khi thả (so với thấp nhất)", "Release height above lowest point"), chu(L * (1 - Math.cos(goc0())) * 100, 0) + " cm") + o(hai("Cơ năng ban đầu", "Starting energy"), chu(Wt(goc0()) + 0.5 * M * v0() * v0(), 0) + " J") + o(hai("Lên cao thêm nếu đẩy", "Extra height from a push"), chu(hThem, 1) + " cm");
+    $("so-lieu").innerHTML = o(hai("Độ cao khi thả (so với thấp nhất)", "Release height above lowest point"), chu(L * (1 - Math.cos(goc0())) * 100, 0) + " cm") + o(hai("Cơ năng ban đầu", "Starting energy"), chu(Wt(goc0()) + 0.5 * M * v0() * v0(), 0) + " J") + o(hai("Lên cao thêm nếu đẩy", "Extra height from a push"), chu(hThem, 1) + " cm") + o(hai("Lần quay về gần mũi nhất", "Closest return to the nose"), cham ? "0 cm" : gan === null ? "—" : chu(Math.max(0, gan), 1) + " cm");
     $("kq").innerHTML = !chay ? hai("Quả bowling được kéo sát mũi. Bấm Thả tay (để vận tốc đẩy bằng 0) và đừng nhúc nhích!", "The bowling ball is pulled up to the nose. Press Let go (with zero push) and don't move!")
       : cham ? hai("Đẩy thêm " + chu(v0(), 1) + " m/s làm cơ năng lớn hơn ban đầu, quả cầu lên cao hơn chỗ thả " + chu(hThem, 1) + " cm nên chạm mặt. Khi thả, tuyệt đối không được đẩy.", "A push of " + chu(v0(), 1) + " m/s adds energy, so the ball rises " + chu(hThem, 1) + " cm above the release point and hits the face. When you let go, never push.")
       : hai("Thế năng chuyển thành động năng rồi ngược lại. Cơ năng không tăng nên quả cầu không thể lên cao hơn chỗ thả: nó dừng trước mũi. Có lực cản thì cơ năng giảm dần, quả cầu dừng càng xa mũi.", "Potential energy turns into kinetic energy and back. The total cannot grow, so the ball can never rise above where it was released: it stops in front of the nose. With air resistance the total slowly drops and the ball stops further away.");
