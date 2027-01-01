@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 420, G = 9.8, L = 4, M = 7, R = 0.11, PX = 360, PY = -250, KX = 110; // PX, PY: điểm treo (px); KX px/m
+  const W = 640, H = 420, G = 9.8, L = 4, M = 7, R = 0.11, PX = 320, PY = -250, KX = 110; // PX, PY: điểm treo (px); KX px/m
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now();
   let th, w, t, chay, cham, vet, xMin, gan;
@@ -43,16 +43,16 @@
     c.fillStyle = gb; c.beginPath(); c.arc(bx, by, r, 0, 7); c.fill(); c.fillStyle = "#1c0f4a"; [[-6, -5], [4, -7], [0, 4]].forEach(function (q) { c.beginPath(); c.arc(bx + q[0], by + q[1], 3, 0, 7); c.fill(); });
     // khoảng cách tới mũi
     const kc = (xMui() - (L * Math.sin(th) + R)) * 100;
-    if (chay && !cham && t > 0.5) { c.fillStyle = "#132a4a"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("cách mũi ", "from the nose ") + chu(Math.max(0, kc), 1) + " cm", mx - 40, my - 74); }
+    if (chay && !cham && t > 0.5 && kc < 60) { c.fillStyle = "#132a4a"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; const d = chu(Math.max(0, kc), 1) + " cm"; c.fillText(MP.t("cách mũi " + d, d + " from the nose"), mx - 30, my - 74); }
     if (cham) { c.fillStyle = "#c92a2a"; c.font = "800 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("BỐP! Chạm mặt rồi", "BONK! It hit the face"), W / 2, 60); }
     // thanh năng lượng
     const E0 = Wt(goc0()) + 0.5 * M * v0() * v0(), wt = Wt(th), wd = Wd(), k = 150 / Math.max(E0, 1);
-    c.fillStyle = "rgba(255,255,255,.93)"; c.beginPath(); c.roundRect(14, 14, 170, 206, 8); c.fill();
+    c.fillStyle = "rgba(255,255,255,.93)"; c.beginPath(); c.roundRect(14, 186, 170, 206, 8); c.fill();
     const song = MP.ngu() === "song";
     [["#1971c2", wt, "thế năng", "potential"], ["#e8590c", wd, "động năng", "kinetic"], ["#2f9e44", wt + wd, "cơ năng", "total"]].forEach(function (q, i) {
-      const x = 30 + i * 52, hh = q[1] * k; c.fillStyle = q[0]; c.fillRect(x, 180 - hh, 34, hh); c.fillStyle = "#132a4a"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-      c.fillText(MP.ngu() === "en" ? q[3] : q[2], x + 17, 196); if (song) { c.fillStyle = "#1c4f8a"; c.fillText(q[3], x + 17, 209); c.fillStyle = "#132a4a"; }
-      c.fillText(chu(q[1], 0) + " J", x + 17, 176 - hh); });
+      const x = 30 + i * 52, hh = q[1] * k; c.fillStyle = q[0]; c.fillRect(x, 352 - hh, 34, hh); c.fillStyle = "#132a4a"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
+      c.fillText(MP.ngu() === "en" ? q[3] : q[2], x + 17, 368); if (song) { c.fillStyle = "#1c4f8a"; c.fillText(q[3], x + 17, 381); c.fillStyle = "#132a4a"; }
+      c.fillText(chu(q[1], 0) + " J", x + 17, 348 - hh); });
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Con lắc bowling chạm mũi", "Bowling-ball nose test"), wtn = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wtn, 14, wtn, 26, 13); c.fill(); MP.bong(c, 0);
