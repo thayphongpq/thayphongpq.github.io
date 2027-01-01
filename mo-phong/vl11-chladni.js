@@ -7,6 +7,7 @@
   const W = 640, H = 420, N = 3200, L = 340, X0 = 40, Y0 = 50;
   const KIEU = [[1, 2], [1, 3], [2, 3], [1, 4], [2, 4], [3, 4], [1, 5], [2, 5], [3, 5], [4, 5], [1, 6], [3, 6], [5, 6], [2, 7]];
   KIEU.forEach(function (k) { k.push(62 * (k[0] * k[0] + k[1] * k[1])); });
+  KIEU.sort(function (a, b) { return a[2] - b[2]; });
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now();
   const cat = []; function rai() { cat.length = 0; for (let i = 0; i < N; i++) cat.push([Math.random(), Math.random()]); }
@@ -21,8 +22,8 @@
   function hai(vi, en) { return "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>"; }
   function lap(t) {
     const h = Math.min(0.04, (t - truoc) / 1000); truoc = t;
-    const g = gan(), buoc = g.a * 0.03 * h * 30;
-    if (g.a > 0.05) cat.forEach(function (p) { const z = Math.abs(Z(g.k, p[0], p[1])); if (z > 0.02) { p[0] += (Math.random() - 0.5) * buoc * z; p[1] += (Math.random() - 0.5) * buoc * z; if (p[0] < 0) p[0] = -p[0]; if (p[0] > 1) p[0] = 2 - p[0]; if (p[1] < 0) p[1] = -p[1]; if (p[1] > 1) p[1] = 2 - p[1]; } });
+    const g = gan(), buoc = g.a * 0.06 * h * 30;
+    if (g.a > 0.05) cat.forEach(function (p) { const z = Math.abs(Z(g.k, p[0], p[1])); if (z > 0.03) { p[0] += (Math.random() - 0.5) * buoc * z; p[1] += (Math.random() - 0.5) * buoc * z; if (p[0] < 0) p[0] = -p[0]; if (p[0] > 1) p[0] = 2 - p[0]; if (p[1] < 0) p[1] = -p[1]; if (p[1] > 1) p[1] = 2 - p[1]; } });
     ve(g); capNhat(g);
     requestAnimationFrame(lap);
   }
@@ -45,18 +46,16 @@
     // thanh biên độ
     c.fillStyle = "#e9ecef"; c.font = "13px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Biên độ rung", "Vibration amplitude"), 420, 178);
     c.fillStyle = "#343a40"; c.fillRect(420, 186, 200, 14); c.fillStyle = g.a > 0.6 ? "#fa5252" : "#fcc419"; c.fillRect(420, 186, 200 * g.a, 14);
-    c.fillStyle = "#e9ecef"; c.fillText(MP.t("Kiểu dao động", "Mode") + " (n, m) = (" + g.k[0] + ", " + g.k[1] + ")", 420, 226);
-    c.fillText(MP.t("Tần số riêng", "Natural frequency") + ": " + chu(g.k[2], 0) + " Hz", 420, 248);
+    c.fillStyle = "#ced4da"; c.fillText(MP.t("Kiểu dao động (n, m)", "Mode (n, m)"), 420, 228, 210); c.fillText(MP.t("Tần số riêng gần nhất", "Nearest natural frequency"), 420, 274, 210);
+    c.fillStyle = "#fff"; c.font = "700 18px 'Be Vietnam Pro', Arial"; c.fillText("(" + g.k[0] + ", " + g.k[1] + ")", 420, 250); c.fillText(chu(g.k[2], 0) + " Hz", 420, 296);
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Hình Chladni", "Chladni figures"), w = c.measureText(ten).width + 28;
     c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - w, 14, w, 26, 13); c.fill(); c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - w / 2, 32);
-    c.fillStyle = "#ced4da"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText(MP.t("Cát dồn về đường nút: nơi tấm không rung.", "Sand gathers on the nodal lines, where the plate does not move."), 420, 290, 210);
   }
   function veDo() { // đường cộng hưởng: biên độ theo tần số
     const c = ctd; MP.nenDoThi(c, 640, 240);
-    const d = []; for (let x = 100; x <= 3300; x += 5) { let a = 0; KIEU.forEach(function (k) { a = Math.max(a, 1 / (1 + Math.pow((x - k[2]) / (0.025 * k[2]), 2))); }); d.push([x, a]); }
-    MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 100, xMax: 3300, yMin: 0, yMax: 1.1, tenX: "f (Hz)", tenY: MP.t("biên độ", "amplitude"), soLeX: 0, soLeY: 1 },
+    const d = []; for (let x = 100; x <= 3900; x += 5) { let a = 0; KIEU.forEach(function (k) { a = Math.max(a, 1 / (1 + Math.pow((x - k[2]) / (0.025 * k[2]), 2))); }); d.push([x, a]); }
+    MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 100, xMax: 3900, yMin: 0, yMax: 1.1, tenX: "f (Hz)", tenY: MP.t("biên độ", "amplitude"), soLeX: 0, soLeY: 1 },
       [{ diem: d, mau: "#1971c2", day: 2 }, { diem: [[f(), 0], [f(), 1.1]], mau: "#e8590c", day: 1.5, net: [5, 4] }]);
     c.fillStyle = "#495057"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     c.fillText(MP.t("Mỗi đỉnh là một tần số riêng của tấm. Vạch cam: tần số loa.", "Each peak is a natural frequency of the plate. Orange line: speaker frequency."), 64, 230, 560);
