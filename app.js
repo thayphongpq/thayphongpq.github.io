@@ -238,7 +238,7 @@
   function theMoPhong(t) {
     return '<a class="the-tn the-tn--tu ' + mauMon("Vật lý", t.lop) + '" href="mo-phong/' + esc(t.tep) + '"><span class="the-tn__anh">' +
       '<img loading="lazy" alt="" src="mo-phong/anh/' + esc(t.anh) + '"></span>' +
-      '<span class="the-tn__chu"><span class="nhan-moi">Song ngữ · có phiếu học tập</span><b>' + esc(t.ten) + '</b><span class="phu">Vật lý ' + esc(t.lop) + " · " + esc(t.bai) + "</span></span></a>";
+      '<span class="the-tn__chu"><span class="nhan-moi">Song ngữ · có phiếu học tập' + (typeof GLT_VIDEO_THAT !== "undefined" && GLT_VIDEO_THAT[t.tep.replace(/\.html$/, "")] ? " · ▶ có video thật" : "") + '</span><b>' + esc(t.ten) + '</b><span class="phu">Lớp ' + esc(t.lop) + (typeof gltChuong === "function" && gltChuong(t.lop, t.bai) ? " · Chương " + gltChuong(t.lop, t.bai).so : "") + " · " + esc(t.bai) + "</span></span></a>";
   }
   function luoiMoPhong(lop, dsTN) {
     // Lớp 10, 11, 12: mọi mô phỏng của trang theo lớp. Mục HSG: mô phỏng của trang đã thay cho PhET trong mục đó.
