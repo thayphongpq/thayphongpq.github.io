@@ -23,8 +23,8 @@
     const g = trongTam(), I = quanTinh();
     if (!roi) { for (let i = 0; i < 20; i++) { const dt = h / 20, p = xoay(g.x, g.y, phi), tq = g.m * 1e-3 * G * p.x * 1e-3; w += (tq / I - 1.2 * w) * dt; phi += w * dt; }
       if (Math.abs(phi) > 1.2) roi = true; }
-    else { vRoi += G * 1000 * TL * h; yRoi += vRoi * h * 0.3; w *= 0.99; phi += w * h; }
-    vet.push([t, phi * 180 / Math.PI]); while (vet.length && vet[0][0] < t - 10) vet.shift();
+    else if (yRoi < H) { vRoi += G * 1000 * TL * h; yRoi += vRoi * h * 0.3; w *= 0.98; phi += w * h; }
+    if (!roi) vet.push([t, phi * 180 / Math.PI]); while (vet.length && vet[0][0] < t - 10) vet.shift();
     ve(g); veDo(); capNhat(g);
     requestAnimationFrame(lap);
   }
@@ -57,13 +57,13 @@
       c.strokeStyle = c.fillStyle = "#c92a2a"; c.lineWidth = 3; c.beginPath(); c.moveTo(gx, gy); c.lineTo(gx, gy + 60); c.stroke(); c.beginPath(); c.moveTo(gx, gy + 70); c.lineTo(gx - 7, gy + 56); c.lineTo(gx + 7, gy + 56); c.fill(); c.lineWidth = 1;
       c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText("P", gx + 10, gy + 62);
     }
-    if (roi) { c.fillStyle = "#c92a2a"; c.font = "800 22px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Chim lật và rơi!", "The bird tips over!"), W / 2 + 60, 80); }
+    if (roi) { c.fillStyle = "#c92a2a"; c.font = "800 22px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Chim lật và rơi!", "The bird tips over!"), 250, 200); }
     // bảng
     c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(W - 262, 56, 246, 84, 8); c.fill();
     c.fillStyle = "#132a4a"; c.font = "14px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     c.fillText(MP.t("Khối lượng", "Mass") + ": " + chu(g.m, 0) + " g", W - 250, 80);
     c.fillText(MP.t("Trọng tâm", "Centre of gravity") + ": " + (g.y > 0 ? MP.t("dưới mỏ ", "below beak ") + chu(g.y, 0) + " mm" : MP.t("trên mỏ ", "above beak ") + chu(-g.y, 0) + " mm"), W - 250, 104, 226);
-    c.fillText(MP.t("Góc nghiêng", "Tilt") + ": " + chu(phi * 180 / Math.PI, 0) + "°", W - 250, 128);
+    c.fillText(MP.t("Góc nghiêng", "Tilt") + ": " + (roi ? "—" : chu(phi * 180 / Math.PI, 0) + "°"), W - 250, 128);
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Chim thăng bằng", "Balancing bird"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
