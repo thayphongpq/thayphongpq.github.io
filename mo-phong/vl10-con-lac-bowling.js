@@ -9,7 +9,7 @@
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now();
   let th, w, t, chay, cham, vet, xMin, gan;
-  const goc0 = function () { return +$("goc").value * Math.PI / 180; }, v0 = function () { return +$("v0").value; }, can = function () { return $("can").checked ? 0.012 : 0; };
+  const goc0 = function () { return +$("goc").value * Math.PI / 180; }, v0 = function () { return +$("v0").value; }, can = function () { return $("can").checked ? 0.006 : 0; };
   function datLai() { th = goc0(); w = 0; t = 0; chay = false; cham = false; vet = []; xMin = 0; gan = null; }
   const xMui = function () { return L * Math.sin(goc0()) + R + 0.005; }; // vị trí mũi theo phương ngang (m, tính từ điểm treo)
   function chu(x, n) { const s = MP.so(x, n); return MP.ngu() === "en" ? s.replace(/,/g, ".") : s; }
