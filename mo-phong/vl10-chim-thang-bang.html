@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Chim thăng bằng trên đầu ngón tay – trọng tâm dưới điểm tựa | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng chú chim thăng bằng trên đầu ngón tay: thêm đồng xu ở đầu cánh để trọng tâm xuống dưới mỏ, chim cân bằng bền; không có xu thì chim lật (Vật lí 10, Bài 21: moment lực, cân bằng vật rắn). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Chim thăng bằng trên đầu ngón tay</span><span class="en">The balancing bird on a fingertip</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 21: Moment lực. Cân bằng của vật rắn</span><span class="en dong">Physics 10 – Lesson 21: Moment of a force. Equilibrium of a rigid body</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Chú chim xanh nhìn nghiêng tựa đầu mỏ trên ngón tay, hai đầu cánh vươn ra trước có đồng xu vàng; chấm đỏ là trọng tâm"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Góc nghiêng theo thời gian</span><span class="en">Tilt against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị góc nghiêng của chim theo thời gian, dao động tắt dần quanh vị trí cân bằng"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="xu"><span><span class="vi">Đồng xu ở mỗi đầu cánh</span><span class="en">Coin on each wing tip</span></span><output id="xu-ra">6 g</output></label>
+          <input type="range" id="xu" min="0" max="10" step="1" value="6">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="day"><span class="vi">Đẩy nhẹ</span><span class="en">Give it a push</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="hien" checked> <span class="vi">Hiện trọng tâm và trọng lực</span><span class="en">Show the centre of gravity and the weight</span></label></div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Phân biệt cân bằng bền và không bền dựa vào vị trí trọng tâm so với điểm tựa; dùng moment trọng lực giải thích vì sao chim không rơi.</span><span class="en dong">Tell stable from unstable balance by where the centre of gravity is compared with the support; use the moment of the weight to explain why the bird does not fall.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để 6 g mỗi cánh, bấm Đẩy nhẹ vài lần. Chim trở về thế nào?</span><span class="en dong">Set 6 g per wing and press Give it a push a few times. How does the bird come back?</span></li>
+          <li><span class="vi">Giảm dần khối lượng xu: 4 g, 3 g, 2 g. Ghi góc nghiêng khi cân bằng.</span><span class="en dong">Reduce the coins to 4 g, 3 g and 2 g. Write down the tilt at balance.</span></li>
+          <li><span class="vi">Bỏ hết xu (0 g). Chuyện gì xảy ra? Trọng tâm nằm ở đâu?</span><span class="en dong">Remove the coins (0 g). What happens? Where is the centre of gravity?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao khi trọng tâm ở dưới điểm tựa, vật bị lệch lại tự trở về?</span><span class="en dong">Why does a body tipped away come back by itself when its centre of gravity is below the support?</span></li>
+          <li><span class="vi">Người đi dây trên xiếc thường cầm một cây sào dài cong xuống. Cây sào giúp gì?</span><span class="en dong">Tightrope walkers often carry a long pole that bends downwards. How does the pole help?</span></li>
+          <li><span class="vi">Chim nặng 32 g, trọng tâm cách mỏ 2,9 cm. Khi chim nghiêng để trọng tâm lệch 1 cm theo phương ngang, moment trọng lực bằng bao nhiêu?</span><span class="en dong">The bird has a mass of 32 g and its centre of gravity is 2.9 cm from the beak. When it tilts so that the centre of gravity is 1 cm to the side, what is the moment of its weight?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Nhìn nghiêng; thân và đầu 16 g, hai cánh 4 g, đồng xu gắn ở đầu cánh (4,5 cm phía trước và 8,5 cm phía dưới mỏ); chim quay quanh đầu mỏ, có ma sát nhỏ làm dao động tắt dần. Thí nghiệm thật: cắt chim bằng bìa cứng, dán đồng xu hoặc kẹp giấy ở đầu cánh.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Side view; head and body 16 g, wings 4 g, coins fixed at the wing tips (4.5 cm in front of and 8.5 cm below the beak); the bird turns about the beak tip with a little friction, so the swinging dies away. Real experiment: cut the bird from card and tape coins or paper clips to the wing tips.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-chim-thang-bang.js?v=1"></script>
+</body>
+</html>
