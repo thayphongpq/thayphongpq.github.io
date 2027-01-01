@@ -77,8 +77,8 @@
     // lon
     let x, y, goc;
     if (pha === 0) { x = bx; y = day - 48; goc = 0; }
-    else if (pha === 1) { const k = Math.min(1, tg / 0.5); x = bx + (cx - bx) * k; y = day - 48 - 120 * Math.sin(Math.PI * k) + (-60) * k; goc = Math.PI * k; }
-    else { x = cx; y = day - 108; goc = Math.PI; }
+    else if (pha === 1) { const k = Math.min(1, tg / 0.5); x = bx + (cx - bx) * k; y = day - 48 + (-180) * k - 90 * Math.sin(Math.PI * k); goc = Math.PI * k; }
+    else { x = cx; y = day - 228; goc = Math.PI; } // úp ngược: miệng lon ngập 20 px dưới mặt nước
     if (pha === 0 && hoi()) { // hơi nước bốc lên
       c.strokeStyle = "rgba(255,255,255,.85)"; c.lineWidth = 2;
       for (let i = 0; i < 3; i++) { const ph = performance.now() / 400 + i * 2, x0 = bx + 6 + (i - 1) * 8; c.beginPath(); c.moveTo(x0, day - 180); c.bezierCurveTo(x0 + 8 * Math.sin(ph), day - 200, x0 - 8 * Math.sin(ph), day - 215, x0 + 3, day - 235); c.stroke(); }
@@ -88,7 +88,7 @@
     // nước tràn vào lon sau khi bẹp
     if (pha >= 2 && nuocVao > 0) { c.fillStyle = "rgba(110,180,235,.6)"; c.fillRect(x - 24 + 12 * bep, y + 128 - 128 * nuocVao, 48 - 24 * bep, 128 * nuocVao - 4); }
     // kẹp gắp
-    if (pha >= 1) { c.strokeStyle = "#343a40"; c.lineWidth = 4; c.beginPath(); c.moveTo(x - 32, y + 60); c.lineTo(x - 80, y - 70); c.moveTo(x + 32, y + 60); c.lineTo(x - 60, y - 75); c.stroke(); c.lineWidth = 1; }
+    if (pha >= 1) { c.strokeStyle = "#343a40"; c.lineWidth = 4; c.beginPath(); c.moveTo(x - 30, y + 40); c.lineTo(x - 70, y - 40); c.moveTo(x + 30, y + 40); c.lineTo(x - 50, y - 45); c.stroke(); c.lineWidth = 1; }
     // mũi tên áp suất khí quyển nén vào thành lon
     if (pha >= 2) {
       const dp = Math.max(0, PA - pTrong()), dai = Math.min(46, dp * 0.5);
@@ -105,7 +105,7 @@
     const ten = MP.t("Lon nhôm bẹp trong nước lạnh", "Crushing a can in cold water"), w = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - w, 14, w, 26, 13); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - w / 2, 32);
-    if (bep >= 1) { c.fillStyle = "#c92a2a"; c.font = "900 30px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("BỤP!", "CRUNCH!"), x + 110, y + 20); }
+    if (bep >= 1) { c.fillStyle = "#c92a2a"; c.font = "900 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.ngu() === "en" ? "CRUNCH!" : "BỤP!", x - 130, y + 60); }
   }
   function veDo() {
     const c = ctd; MP.nenDoThi(c, 640, 240);
