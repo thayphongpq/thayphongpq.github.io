@@ -42,7 +42,7 @@
     c.fillStyle = "#1c7ed6"; c.fillRect(cx - 16, 30, 32, 14); // nắp chai
     // thước độ sâu
     c.fillStyle = "#495057"; c.font = "11px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
-    for (let d = 0; d <= 25; d += 5) { const yy = y0 + d / 100 * k; c.fillRect(cx - 80, yy, 8, 1); c.fillText(d + " cm", cx - 84, yy + 4); }
+    for (let d = 0; d <= 25; d += 5) { const yy = y0 + d / 100 * k; c.fillRect(cx - 112, yy, 8, 1); c.fillText(d + " cm", cx - 116, yy + 4); }
     // tay bóp
     if (dp() > 200) { c.fillStyle = "#f1c8a5"; c.strokeStyle = "#c49a7a"; [-1, 1].forEach(function (s) { c.beginPath(); c.ellipse(cx + s * (rw + 22), y0 + 120, 24, 40, 0, 0, 7); c.fill(); c.stroke(); }); }
     // ống nhỏ giọt: đỉnh bóng cao su đỏ ở trên, miệng hở ở dưới
