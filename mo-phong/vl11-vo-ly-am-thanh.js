@@ -46,7 +46,7 @@
     } else {
       c.strokeStyle = "rgba(225,238,255,.85)"; c.lineWidth = 2; c.beginPath(); c.moveTo(GX, GY + 20); c.lineTo(GX, GY + 76); c.moveTo(GX - 36, GY + 80); c.quadraticCurveTo(GX, GY + 70, GX + 36, GY + 80); c.stroke(); c.lineWidth = 1;
       c.fillStyle = "rgba(210,230,255,.5)"; manh.forEach(function (m) { c.save(); c.translate(m.x, m.y); c.rotate(m.g); c.beginPath(); c.moveTo(0, -m.s / 2); c.lineTo(m.s / 2, m.s / 3); c.lineTo(-m.s / 3, m.s / 2); c.closePath(); c.fill(); c.restore(); });
-      c.fillStyle = "#ff6b6b"; c.font = "800 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("CHOANG! Ly vỡ", "SMASH! The glass broke"), GX, 80);
+      c.fillStyle = "#ff6b6b"; c.font = "800 22px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("CHOANG! Ly vỡ", "SMASH! The glass broke"), 280, 80);
     }
     // nhìn từ trên xuống: miệng ly méo hình elip (mode n = 2)
     const cx = 560, cy = 110, R0 = 38, e = vo ? 0 : Math.min(14, A * 0.25) * Math.sin(pha * 6);
