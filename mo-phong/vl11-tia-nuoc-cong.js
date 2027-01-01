@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 420, K = 3.5e-6, YR = 0.10, DAI = 0.2, X0 = 230, Y0 = 60, TL = 1500; // TL: px/m
+  const W = 640, H = 420, K = 1.5e-5, YR = 0.10, DAI = 0.2, X0 = 230, Y0 = 60, TL = 1500; // TL: px/m
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now(), giot = [], hen = 0;
   const q = function () { return +$("q").value; }, d = function () { return +$("d").value / 100; }, v0 = function () { return +$("v").value; };
@@ -37,7 +37,8 @@
     c.fillStyle = "#868e96"; c.fillRect(X0 - 80, 14, 90, 18); c.fillStyle = "#ced4da"; c.fillRect(X0 - 7, 28, 14, Y0 - 28); c.fillStyle = "#495057"; c.fillRect(X0 - 9, Y0 - 4, 18, 5);
     // dòng nước (đường liền) và giọt
     const mauN = dau() ? "rgba(230,180,40,.85)" : "rgba(51,154,240,.85)";
-    c.strokeStyle = mauN; c.lineCap = "round"; c.beginPath(); ds.forEach(function (p, i) { const w = 5 - 3 * Math.min(1, p[1] / DAI); c.lineWidth = w; if (i) c.lineTo(px(p[0]), py(p[1])); else c.moveTo(px(p[0]), py(p[1])); }); c.stroke(); c.lineWidth = 1;
+    c.strokeStyle = mauN; c.lineCap = "round"; c.lineJoin = "round"; c.lineWidth = 5; c.beginPath(); ds.forEach(function (p, i) { if (i) c.lineTo(px(p[0]), py(p[1])); else c.moveTo(px(p[0]), py(p[1])); }); c.stroke();
+    c.strokeStyle = "rgba(255,255,255,.55)"; c.lineWidth = 1.5; c.beginPath(); ds.forEach(function (p, i) { if (i) c.lineTo(px(p[0]) - 1, py(p[1])); else c.moveTo(px(p[0]) - 1, py(p[1])); }); c.stroke(); c.lineWidth = 1;
     c.fillStyle = dau() ? "rgba(250,200,60,.9)" : "rgba(165,216,255,.95)"; giot.forEach(function (p) { c.fillRect(px(p.x) - 1, py(p.y) - 1, 2, 3); });
     // thước nhựa
     const xt = px(d()), yt = py(YR);
