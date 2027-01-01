@@ -130,6 +130,7 @@
     { ten: "Búa treo trên thước ở mép bàn – trọng tâm", lop: "10", bai: "Bài 21", tep: "vl10-bua-thuoc.html", anh: "bua-thuoc.svg" },
     { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 25, 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
+    { ten: "Con lắc quả bowling chạm mũi – bảo toàn cơ năng", lop: "10", bai: "Bài 25, 26", tep: "vl10-con-lac-bowling.html", anh: "con-lac-bowling.svg" },
     { ten: "Con lắc quả nặng thả sát mũi – bảo toàn cơ năng", lop: "10", bai: "Bài 25, 26", tep: "vl10-con-lac-sat-mui.html", anh: "con-lac-sat-mui.svg" },
     { ten: "Vòng xiếc – bảo toàn cơ năng, điều kiện qua đỉnh vòng", lop: "10", bai: "Bài 25, 26, 32", tep: "vl10-vong-xiec.html", anh: "vong-xiec.svg" },
     { ten: "Hiệu suất – động cơ điện nâng vật", lop: "10", bai: "Bài 27", tep: "vl10-hieu-suat.html", anh: "hieu-suat.svg" },

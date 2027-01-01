@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Con lắc quả bowling chạm mũi – bảo toàn cơ năng | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thả quả bowling treo dây từ sát mũi: cơ năng bảo toàn nên quả cầu quay về dừng trước mũi; lỡ đẩy thêm thì chạm mặt. Thanh năng lượng, đồ thị thế năng, động năng, cơ năng (Vật lí 10, Bài 25, 26). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Con lắc quả bowling chạm mũi</span><span class="en">The bowling-ball nose test</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 25: Động năng, thế năng · Bài 26: Cơ năng và định luật bảo toàn cơ năng</span><span class="en dong">Physics 10 – Lesson 25: Kinetic and potential energy · Lesson 26: Conservation of mechanical energy</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Quả bowling tím treo dây dài, một người đứng bên phải, quả bowling được thả từ sát mũi và quay về; bên trái có ba cột năng lượng"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Năng lượng theo thời gian</span><span class="en">Energy against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị thế năng, động năng và cơ năng theo thời gian; cơ năng gần như không đổi"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="goc"><span><span class="vi">Góc lệch khi thả</span><span class="en">Release angle</span></span><output id="goc-ra">25°</output></label>
+          <input type="range" id="goc" min="10" max="30" step="1" value="25">
+        </div>
+        <div class="dk-dong">
+          <label for="v0"><span><span class="vi">Lỡ đẩy thêm vận tốc</span><span class="en">Accidental push</span></span><output id="v0-ra">0,0 m/s</output></label>
+          <input type="range" id="v0" min="0" max="1.5" step="0.1" value="0">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="can" checked> <span class="vi">Có lực cản không khí</span><span class="en">With air resistance</span></label></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả tay</span><span class="en">Let go</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng định luật bảo toàn cơ năng dự đoán quả cầu có chạm mặt hay không; thấy thế năng và động năng chuyển hoá qua lại.</span><span class="en dong">Use conservation of mechanical energy to predict whether the ball hits the face; see potential and kinetic energy change into each other.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để vận tốc đẩy bằng 0, bấm Thả tay. Quả cầu quay về cách mũi bao nhiêu?</span><span class="en dong">Keep the push at 0 and press Let go. How far from the nose does the ball stop?</span></li>
+          <li><span class="vi">Bỏ đánh dấu lực cản và thả lại. So sánh.</span><span class="en dong">Untick air resistance and let go again. Compare.</span></li>
+          <li><span class="vi">Đẩy thêm 0,5 m/s rồi thả. Chuyện gì xảy ra? Tính độ cao lên thêm.</span><span class="en dong">Add a 0.5 m/s push and let go. What happens? Work out the extra height.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Quả bowling 7 kg được nâng cao 38 cm so với vị trí thấp nhất. Tính thế năng (g = 9,8 m/s²) và tốc độ ở điểm thấp nhất.</span><span class="en dong">A 7 kg bowling ball is raised 38 cm above its lowest point. Find its potential energy (g = 9.8 m/s²) and its speed at the lowest point.</span></li>
+          <li><span class="vi">Vì sao quả cầu không bao giờ lên cao hơn chỗ thả nếu không bị đẩy?</span><span class="en dong">Why can the ball never rise above where it was released if nobody pushes it?</span></li>
+          <li><span class="vi">Đẩy thêm 1 m/s thì quả cầu lên cao hơn chỗ thả bao nhiêu?</span><span class="en dong">With a 1 m/s push, how much higher than the release point does the ball rise?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Quả bowling 7 kg, bán kính 11 cm, dây dài 4 m; lực cản không khí tỉ lệ bình phương tốc độ (nhỏ). Thí nghiệm thật ở lớp: thay quả bowling bằng quả bóng nhẹ hoặc bao cát nhỏ, không dùng vật nặng để thử trên mặt người.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 7 kg bowling ball of radius 11 cm on a 4 m string; small air resistance proportional to speed squared. Classroom version: use a light ball or a small bag of sand instead of a bowling ball, and never test a heavy object against a person's face.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-con-lac-bowling.js?v=1"></script>
+</body>
+</html>
