@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Thanh có bản lề giữ được nhờ cây búa – cân bằng vật rắn có trục quay cố định | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thanh nối bản lề với giá, treo cây búa bằng vòng dây: moment trọng lực búa cân bằng moment trọng lực thanh, trọng tâm chung nằm dưới trục quay (Vật lí 10, Bài 21). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Thanh có bản lề giữ được nhờ cây búa</span><span class="en">A hinged bar held up by a hammer</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Chương 5: Moment lực. Điều kiện cân bằng – Bài 21: Moment lực. Cân bằng của vật rắn</span><span class="en dong">Physics 10 – Chapter 5: Moment of force. Equilibrium – Lesson 21: Moment of a force. Equilibrium of a rigid body</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="400" aria-label="Thanh kim loại nối bản lề với giá bên phải; cây búa luồn cán qua vòng dây buộc trên thanh, đầu cán tì dưới thanh, đầu búa ở phía dưới gần bản lề; có mũi tên trọng lực và cánh tay đòn"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="vong"><span><span class="vi">Vòng dây cách bản lề</span><span class="en">Loop distance from hinge</span></span><output id="vong-ra">17 cm</output></label>
+          <input type="range" id="vong" min="10" max="24" step="1" value="17">
+        </div>
+        <div class="dk-dong">
+          <label for="bua"><span><span class="vi">Khối lượng búa</span><span class="en">Hammer mass</span></span><output id="bua-ra">700 g</output></label>
+          <input type="range" id="bua" min="300" max="1000" step="50" value="700">
+        </div>
+        <div class="dk-dong">
+          <label for="tam"><span><span class="vi">Trọng tâm búa (tính từ đầu cán)</span><span class="en">Hammer centre of mass (from handle end)</span></span><output id="tam-ra">85 %</output></label>
+          <input type="range" id="tam" min="70" max="95" step="1" value="85">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="cobua" checked> <span class="vi">Có treo búa</span><span class="en">Hammer attached</span></label></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả tay</span><span class="en">Let go</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Giữ lại</span><span class="en">Hold again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Vận dụng quy tắc moment ΣM thuận = ΣM nghịch cho vật rắn có trục quay cố định; giải thích vì sao thanh có bản lề đứng được khi treo búa.</span><span class="en dong">Apply the moment rule (sum of clockwise moments = sum of anticlockwise moments) to a rigid body with a fixed axis; explain why the hinged bar stays up with the hammer.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bỏ đánh dấu Có treo búa, bấm Thả tay. Thanh làm gì? Vì sao?</span><span class="en dong">Untick Hammer attached and press Let go. What does the bar do? Why?</span></li>
+          <li><span class="vi">Treo búa, vòng dây cách bản lề 17 cm, thả tay. Ghi góc nghiêng và hai moment khi thanh đứng yên.</span><span class="en dong">Attach the hammer with the loop 17 cm from the hinge and let go. Note the tilt and both moments when the bar is at rest.</span></li>
+          <li><span class="vi">Đổi vị trí vòng dây để thanh nằm ngang. Vòng dây cách bản lề bao nhiêu?</span><span class="en dong">Move the loop until the bar is level. How far is the loop from the hinge?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Thanh nặng 150 g, trọng tâm cách bản lề 15 cm. Tính moment trọng lực của thanh khi thanh nằm ngang (g = 9,8 m/s²).</span><span class="en dong">The bar has a mass of 150 g with its centre 15 cm from the hinge. Find the moment of its weight when the bar is level (g = 9.8 m/s²).</span></li>
+          <li><span class="vi">Để thanh nằm ngang, trọng tâm búa 700 g phải nằm ở phía nào của bản lề và cách bản lề theo phương ngang bao nhiêu?</span><span class="en dong">For the bar to be level, on which side of the hinge must the 700 g hammer's centre of mass be, and how far from the hinge horizontally?</span></li>
+          <li><span class="vi">Vì sao trọng tâm chung phải nằm dưới bản lề thì hệ mới cân bằng bền?</span><span class="en dong">Why must the common centre of mass lie below the hinge for the balance to be stable?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết theo một thí nghiệm moment lực trên lớp. Thanh nhôm 30 cm, 150 g; búa dài 33 cm; vòng dây dài 3 cm; đầu cán tì dưới thanh cách vòng dây 6 cm. Thí nghiệm thật: dùng thanh hộp nhôm nối bản lề với giá, buộc vòng dây, luồn cán búa, chỉnh vòng dây đến khi thanh đứng yên gần nằm ngang; kê đệm bên dưới phòng búa rơi.</span><span class="en dong">Simulation written for Góc Lý - Tin after a classroom moment experiment. A 30 cm, 150 g aluminium bar; a 33 cm hammer; a 3 cm string loop; the handle end presses under the bar 6 cm beyond the loop. Real demo: hinge an aluminium box bar to a stand, tie a string loop, slide the hammer handle through, and move the loop until the bar rests nearly level; put padding underneath in case the hammer falls.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-thanh-ban-le-bua.js?v=1"></script>
+</body>
+</html>

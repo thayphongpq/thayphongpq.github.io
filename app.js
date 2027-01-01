@@ -129,6 +129,7 @@
     { ten: "Chim thăng bằng trên đầu ngón tay – trọng tâm dưới điểm tựa", lop: "10", bai: "Bài 21", tep: "vl10-chim-thang-bang.html", anh: "chim-thang-bang.svg" },
     { ten: "Cây nến bập bênh đốt hai đầu – moment lực", lop: "10", bai: "Bài 21", tep: "vl10-nen-bap-benh.html", anh: "nen-bap-benh.svg" },
     { ten: "Búa treo trên thước ở mép bàn – trọng tâm", lop: "10", bai: "Bài 21", tep: "vl10-bua-thuoc.html", anh: "bua-thuoc.svg" },
+    { ten: "Thanh có bản lề giữ được nhờ cây búa – cân bằng vật rắn có trục quay cố định", lop: "10", bai: "Bài 21", tep: "vl10-thanh-ban-le-bua.html", anh: "thanh-ban-le-bua.svg" },
     { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 25, 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },
     { ten: "Con lắc quả nặng thả sát mũi – bảo toàn cơ năng", lop: "10", bai: "Bài 25, 26", tep: "vl10-con-lac-sat-mui.html", anh: "con-lac-sat-mui.svg" },
