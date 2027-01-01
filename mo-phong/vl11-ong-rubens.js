@@ -48,7 +48,7 @@
     // thước
     const yt = YO + 86; c.fillStyle = "rgba(255,243,191,.95)"; c.fillRect(X0, yt, X1 - X0, 24); c.strokeStyle = "#5c4a3a"; c.strokeRect(X0, yt, X1 - X0, 24);
     c.fillStyle = "#3b2f20"; c.font = "10px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
-    for (let cm = 0; cm <= 120; cm += 2) { const x = px(cm / 100), dai = cm % 10 === 0 ? 10 : 5; c.fillRect(x - 0.5, yt, 1, dai); if (cm % 10 === 0) c.fillText(String(cm), x, yt + 21); }
+    for (let cm = 0; cm <= 120; cm += 2) { const x = px(cm / 100), dai = cm % 10 === 0 ? 10 : 5; c.fillRect(x - 0.5, yt, 1, dai); if (cm % 10 === 0) { c.textAlign = cm === 0 ? "left" : cm === 120 ? "right" : "center"; c.fillText(cm === 120 ? "120 cm" : String(cm), x + (cm === 0 ? 2 : cm === 120 ? -2 : 0), yt + 21); } }
     // sóng áp suất
     if ($("song").checked && b.a > 0.02) { c.strokeStyle = "rgba(116,192,252,.9)"; c.lineWidth = 2; c.beginPath();
       for (let i = 0; i <= 300; i++) { const x = i / 300 * L, y = YO - 14 - 110 - 40 * b.a * Math.cos(k * x) * Math.cos(tg * 7); if (i) c.lineTo(px(x), y); else c.moveTo(px(x), y); } c.stroke(); c.lineWidth = 1;
@@ -59,9 +59,9 @@
     const ten = MP.t("Ống lửa Rubens", "Rubens tube"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - wt / 2, 32);
-    c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(20, 14, 190, 58, 8); c.fill();
-    c.fillStyle = "#132a4a"; c.font = "13px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText("f = " + chu(f(), 0) + " Hz", 30, 36); c.fillText("λ = v/f = " + chu(V / f() * 100, 1) + " cm", 30, 58);
+    c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(20, 14, 200, 64, 8); c.fill();
+    c.fillStyle = "#132a4a"; c.font = "15px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
+    c.fillText("f = " + chu(f(), 0) + " Hz", 32, 40); c.fillText("λ = v/f = " + chu(V / f() * 100, 1) + " cm", 32, 64);
   }
   function veDo(b, k) {
     const c = ctd; MP.nenDoThi(c, 640, 240);
