@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Giọt mực loang trong nước nóng và nước lạnh – chuyển động nhiệt của phân tử | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng nhỏ cùng lúc giọt mực vào cốc nước lạnh và cốc nước nóng: mực ở cốc nóng lan nhanh hơn vì phân tử nước chuyển động nhanh hơn, độ nhớt nhỏ hơn; đồ thị độ loang theo thời gian (Vật lí 12, Bài 1). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Giọt mực loang trong nước nóng và nước lạnh</span><span class="en">A drop of ink in hot and cold water</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 1: Cấu trúc của chất. Sự chuyển thể</span><span class="en dong">Physics 12 – Lesson 1: The structure of matter. Changes of state</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hai cốc nước cạnh nhau, cốc trái lạnh, cốc phải nóng bốc hơi; các hạt mực tím loang dần, cốc nóng loang nhanh hơn"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Độ loang của vết mực theo thời gian</span><span class="en">Spread of the ink against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị độ loang của vết mực theo thời gian ở hai cốc; đường của cốc nóng dốc hơn"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="tl"><span><span class="vi">Nhiệt độ cốc trái</span><span class="en">Left cup temperature</span></span><output id="tl-ra">5 °C</output></label>
+          <input type="range" id="tl" min="1" max="95" step="1" value="5">
+        </div>
+        <div class="dk-dong">
+          <label for="tn"><span><span class="vi">Nhiệt độ cốc phải</span><span class="en">Right cup temperature</span></span><output id="tn-ra">80 °C</output></label>
+          <input type="range" id="tn" min="1" max="95" step="1" value="80">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="nho"><span class="vi">Nhỏ mực</span><span class="en">Add ink</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy các phân tử chuyển động không ngừng và chuyển động nhanh hơn khi nhiệt độ cao hơn.</span><span class="en dong">See that molecules are always moving, and move faster at higher temperature.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để 5 °C và 80 °C, bấm Nhỏ mực. Cốc nào mực lan nhanh hơn?</span><span class="en dong">Set 5 °C and 80 °C and press Add ink. In which cup does the ink spread faster?</span></li>
+          <li><span class="vi">Đặt hai cốc cùng nhiệt độ rồi nhỏ mực lại. Nhận xét.</span><span class="en dong">Set both cups to the same temperature and add ink again. What do you notice?</span></li>
+          <li><span class="vi">Đọc trên đồ thị thời gian để vết mực loang tới 40 px ở mỗi cốc.</span><span class="en dong">Read from the graph how long the ink takes to spread to 40 px in each cup.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Không ai khuấy, vì sao mực vẫn lan ra khắp cốc?</span><span class="en dong">Nobody stirs the water. Why does the ink still spread through the cup?</span></li>
+          <li><span class="vi">Vì sao pha trà bằng nước nóng thì nước có màu nhanh hơn?</span><span class="en dong">Why does tea colour hot water faster?</span></li>
+          <li><span class="vi">Ngoài khuếch tán, điều gì trong cốc nước nóng còn làm mực lan nhanh hơn nữa?</span><span class="en dong">Apart from diffusion, what else in the hot cup makes the ink spread even faster?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Hạt mực đi ngẫu nhiên với hệ số khuếch tán tỉ lệ T/η, độ nhớt nước lấy theo công thức gần đúng; thời gian được tua nhanh rất nhiều; bỏ qua dòng đối lưu trong cốc nóng. Thí nghiệm thật: dùng nước nóng dưới 60 °C và phẩm màu thực phẩm, đặt cốc yên, không khuấy.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Ink particles wander at random with a diffusion coefficient proportional to T/η, with an approximate formula for the viscosity of water; time is greatly speeded up; convection in the hot cup is ignored. Real experiment: use water below 60 °C and food colouring, keep the cups still and do not stir.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-muc-nong-lanh.js?v=1"></script>
+</body>
+</html>

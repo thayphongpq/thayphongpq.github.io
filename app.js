@@ -182,6 +182,7 @@
     { ten: "Đo suất điện động và điện trở trong của pin", lop: "11", bai: "Bài 24, 26", tep: "vl11-nguon-dien.html", anh: "nguon-dien.svg" },
     { ten: "Pin quả chanh thắp sáng LED – suất điện động, điện trở trong", lop: "11", bai: "Bài 24, 26", tep: "vl11-pin-chanh.html", anh: "pin-chanh.svg" },
     { ten: "Cấu trúc của chất – sự chuyển thể (3D)", lop: "12", bai: "Bài 1", tep: "vl12-cau-truc-chat.html", anh: "cau-truc-chat.svg" },
+    { ten: "Giọt mực loang trong nước nóng và nước lạnh", lop: "12", bai: "Bài 1", tep: "vl12-muc-nong-lanh.html", anh: "muc-nong-lanh.svg" },
     { ten: "Nội năng – định luật I của nhiệt động lực học", lop: "12", bai: "Bài 2", tep: "vl12-dinh-luat-1.html", anh: "dinh-luat-1.svg" },
     { ten: "Nén nhanh không khí làm bông bốc cháy – bật lửa khí nén", lop: "12", bai: "Bài 2", tep: "vl12-nen-khi-dot-bong.html", anh: "nen-khi-dot-bong.svg" },
     { ten: "Thang nhiệt độ Celsius, Kelvin, Fahrenheit", lop: "12", bai: "Bài 3", tep: "vl12-thang-nhiet-do.html", anh: "thang-nhiet-do.svg" },
