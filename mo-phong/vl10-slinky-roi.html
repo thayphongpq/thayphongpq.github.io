@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Lò xo Slinky rơi – đầu dưới đứng yên giữa không trung | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng thả lò xo Slinky đang treo: đầu trên rơi nhanh, đầu dưới đứng yên cho tới khi các vòng chập lại, khối tâm rơi với gia tốc g; quay chậm, đồ thị vị trí theo thời gian (Vật lí 10, Bài 15, 33). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Lò xo Slinky rơi – đầu dưới đứng yên</span><span class="en">Falling Slinky – the bottom hangs in mid-air</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 15: Định luật 2 Newton · Bài 33: Biến dạng của vật rắn</span><span class="en dong">Physics 10 – Lesson 15: Newton's second law · Lesson 33: Deformation of solids</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Lò xo nhiều màu treo dưới bàn tay, thước độ cao bên trái; khi thả, đầu trên rơi xuống còn đầu dưới đứng yên"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Vị trí theo thời gian</span><span class="en">Position against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị vị trí đầu trên, đầu dưới và khối tâm theo thời gian; đầu dưới nằm ngang một lúc rồi mới đi xuống"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="cham"><span><span class="vi">Quay chậm</span><span class="en">Slow motion</span></span><output id="cham-ra">×10</output></label>
+          <input type="range" id="cham" min="1" max="20" step="1" value="10">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="tha"><span class="vi">Thả tay</span><span class="en">Let go</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Treo lại</span><span class="en">Hang it again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng định luật 2 Newton giải thích vì sao đầu dưới lò xo đứng yên khi vừa thả tay; thấy khối tâm rơi với gia tốc g.</span><span class="en dong">Use Newton's second law to explain why the bottom of the Slinky stays still just after it is released; see that the centre of mass falls with acceleration g.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để quay chậm ×10, bấm Thả tay. Quan sát đầu trên và đầu dưới.</span><span class="en dong">Set slow motion to ×10 and press Let go. Watch the top and the bottom.</span></li>
+          <li><span class="vi">Đọc trên đồ thị: đầu dưới đứng yên trong bao lâu?</span><span class="en dong">Read the graph: how long does the bottom stay still?</span></li>
+          <li><span class="vi">So sánh đường khối tâm với chuyển động rơi tự do.</span><span class="en dong">Compare the centre-of-mass curve with free fall.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Ngay sau khi thả, những lực nào tác dụng lên vòng cuối cùng? Hợp lực bằng bao nhiêu?</span><span class="en dong">Just after release, what forces act on the last coil? What is the net force?</span></li>
+          <li><span class="vi">Vì sao đầu trên rơi với gia tốc lớn hơn g?</span><span class="en dong">Why does the top fall with an acceleration greater than g?</span></li>
+          <li><span class="vi">Lò xo nặng 0,25 kg. Tính độ lớn hợp lực tác dụng lên cả lò xo khi đang rơi.</span><span class="en dong">The Slinky has a mass of 0.25 kg. Find the net force on the whole Slinky while it falls.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Lò xo 0,25 kg, độ cứng cả lò xo 1,32 N/m, dài 7 cm khi các vòng chạm nhau, chia thành 40 đoạn; va chạm giữa các vòng là va chạm mềm, sau khi chập lại lò xo rơi như một vật; bỏ qua lực cản không khí.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 0.25 kg Slinky, total stiffness 1.32 N/m, 7 cm long with the coils touching, split into 40 parts; coils stick together when they meet, and once collapsed the Slinky falls as one body; air resistance is ignored.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-slinky-roi.js?v=1"></script>
+</body>
+</html>

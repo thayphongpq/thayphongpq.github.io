@@ -113,6 +113,7 @@
     { ten: "Hai máng nghiêng của Galilei – định luật I Newton", lop: "10", bai: "Bài 14", tep: "vl10-galileo.html", anh: "galileo.svg" },
     { ten: "Rút tấm bìa dưới đồng xu – quán tính", lop: "10", bai: "Bài 14", tep: "vl10-quan-tinh-dong-xu.html", anh: "quan-tinh-dong-xu.svg" },
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
+    { ten: "Lò xo Slinky rơi – đầu dưới đứng yên giữa không trung", lop: "10", bai: "Bài 15", tep: "vl10-slinky-roi.html", anh: "slinky-roi.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },
     { ten: "Lực và chuyển động: 8 tình huống ΣF = ma", lop: "10", bai: "Bài 15–20", tep: "vl10-luc-chuyen-dong.html", anh: "luc-chuyen-dong.svg" },
     { ten: "Lái drone: lực đẩy, trọng lực và định luật II Newton", lop: "10", bai: "Bài 15–17", tep: "vl10-drone.html", anh: "drone.svg" },
