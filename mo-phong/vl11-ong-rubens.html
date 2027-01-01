@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Ống lửa Rubens – sóng dừng âm làm ngọn lửa cao thấp, đo tốc độ âm | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng ống lửa Rubens: loa phát âm vào ống khí đốt có hàng lỗ, sóng dừng làm các ngọn lửa cao ở bụng và thấp ở nút áp suất; đo λ/2 để tính tốc độ âm (Vật lí 11, Bài 13). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Ống lửa Rubens – nhìn thấy sóng dừng âm</span><span class="en">Rubens tube – seeing a standing sound wave</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 13: Sóng dừng</span><span class="en dong">Physics 11 – Lesson 13: Standing waves</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Ống kim loại nằm ngang có hàng lỗ, mỗi lỗ một ngọn lửa, loa ở đầu trái, thước đo bên dưới; ngọn lửa cao thấp theo sóng dừng"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Biên độ áp suất dọc theo ống</span><span class="en">Pressure amplitude along the tube</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị biên độ áp suất theo vị trí dọc ống, dạng các vòm nối tiếp; chấm cam là độ cao ngọn lửa"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="f"><span><span class="vi">Tần số của loa</span><span class="en">Speaker frequency</span></span><output id="f-ra">430 Hz</output></label>
+          <input type="range" id="f" min="80" max="900" step="1" value="430">
+        </div>
+        <div class="hang-nut" id="cong-huong"></div>
+        <div class="dk-dong"><label><input type="checkbox" id="bat" checked> <span class="vi">Bật loa</span><span class="en">Speaker on</span></label></div>
+        <div class="dk-dong"><label><input type="checkbox" id="song"> <span class="vi">Hiện sóng áp suất</span><span class="en">Show the pressure wave</span></label></div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Nhận ra bụng và nút của sóng dừng âm qua độ cao ngọn lửa; đo bước sóng để tính tốc độ truyền âm trong khí đốt.</span><span class="en dong">Spot the antinodes and nodes of a standing sound wave from the flame heights; measure the wavelength to find the speed of sound in the gas.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bấm f4. Đếm số ngọn lửa cao nhất, dùng thước đo khoảng cách d giữa hai ngọn cao liền kề.</span><span class="en dong">Press f4. Count the tallest flames and use the ruler to measure the gap d between two neighbouring tall flames.</span></li>
+          <li><span class="vi">Tính v = 2·d·f. Lặp lại với f6, f8 và lấy trung bình.</span><span class="en dong">Work out v = 2·d·f. Repeat with f6 and f8 and take the mean.</span></li>
+          <li><span class="vi">Kéo f ra xa các tần số cộng hưởng. Ngọn lửa thay đổi thế nào?</span><span class="en dong">Move f away from the resonances. What happens to the flames?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Ở f = 430 Hz, hai ngọn lửa cao liền kề cách nhau 30 cm. Tính tốc độ âm trong khí.</span><span class="en dong">At f = 430 Hz two neighbouring tall flames are 30 cm apart. Find the speed of sound in the gas.</span></li>
+          <li><span class="vi">Vì sao hai đầu ống luôn là bụng áp suất?</span><span class="en dong">Why are both ends of the tube always pressure antinodes?</span></li>
+          <li><span class="vi">Ống dài 1,2 m. Tần số cộng hưởng thứ n tính bằng công thức nào?</span><span class="en dong">The tube is 1.2 m long. What formula gives the n-th resonant frequency?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Ống dài 1,20 m, hai đầu kín, chứa propan (tốc độ âm khoảng 258 m/s ở 20 °C); độ cao ngọn lửa lấy tỉ lệ với biên độ áp suất, gần đúng khi âm nhỏ. Thí nghiệm thật dùng khí đốt và lửa: chỉ giáo viên làm, ở nơi thoáng, có bình chữa cháy.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. The tube is 1.20 m long, closed at both ends and filled with propane (speed of sound about 258 m/s at 20 °C); flame height is taken as proportional to the pressure amplitude, which holds for quiet sound. The real experiment uses fuel gas and flames: teacher only, in a well-aired room with a fire extinguisher.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-ong-rubens.js?v=1"></script>
+</body>
+</html>

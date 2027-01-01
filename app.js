@@ -159,6 +159,7 @@
     { ten: "Giao thoa ánh sáng – thí nghiệm Young, đo bước sóng laser", lop: "11", bai: "Bài 12", tep: "vl11-khe-young.html", anh: "khe-young.svg" },
     { ten: "Sóng dừng trên dây", lop: "11", bai: "Bài 13", tep: "vl11-song-dung.html", anh: "song-dung.svg" },
     { ten: "Hình Chladni – cát trên tấm rung xếp theo đường nút sóng dừng", lop: "11", bai: "Bài 13", tep: "vl11-chladni.html", anh: "chladni.svg" },
+    { ten: "Ống lửa Rubens – ngọn lửa vẽ ra sóng dừng âm", lop: "11", bai: "Bài 13", tep: "vl11-ong-rubens.html", anh: "ong-rubens.svg" },
     { ten: "Đo tốc độ truyền âm bằng ống cộng hưởng", lop: "11", bai: "Bài 15", tep: "vl11-toc-do-am.html", anh: "toc-do-am.svg" },
     { ten: "Quả cầu nhẹ và thanh nhiễm điện – hưởng ứng, tiếp xúc", lop: "11", bai: "Bài 16", tep: "vl11-qua-cau-nhiem-dien.html", anh: "qua-cau-nhiem-dien.svg" },
     { ten: "Định luật Coulomb", lop: "11", bai: "Bài 16", tep: "vl11-coulomb.html", anh: "coulomb.svg" },
