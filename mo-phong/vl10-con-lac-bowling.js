@@ -44,7 +44,7 @@
     // khoảng cách tới mũi
     const kc = (xMui() - (L * Math.sin(th) + R)) * 100;
     if (chay && !cham && t > 0.5 && kc < 60) { c.fillStyle = "#132a4a"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; const d = chu(Math.max(0, kc), 1) + " cm"; c.fillText(MP.t("cách mũi " + d, d + " from the nose"), mx - 30, my - 74); }
-    if (cham) { c.fillStyle = "#c92a2a"; c.font = "800 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("BỐP! Chạm mặt rồi", "BONK! It hit the face"), W / 2, 60); }
+    if (cham) { c.fillStyle = "#c92a2a"; c.font = "800 26px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("BỐP! Chạm mặt rồi", "BONK! It hit the face"), W / 2 - 40, 84); }
     // thanh năng lượng
     const E0 = Wt(goc0()) + 0.5 * M * v0() * v0(), wt = Wt(th), wd = Wd(), k = 150 / Math.max(E0, 1);
     c.fillStyle = "rgba(255,255,255,.93)"; c.beginPath(); c.roundRect(14, 186, 170, 206, 8); c.fill();
