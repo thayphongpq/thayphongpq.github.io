@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Úp cốc lên ngọn nến trong đĩa nước – vì sao nước dâng? | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng úp cốc lên ngọn nến đặt trong đĩa nước: nến tắt, nước dâng vào cốc. Tách phần nước dâng do oxi bị đốt (rất nhỏ) và phần do khí nguội đi theo V/T = hằng số (Vật lí 12, Bài 10, 11). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Úp cốc lên ngọn nến – vì sao nước dâng vào cốc?</span><span class="en">A glass over a candle – why does the water rise?</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 10: Định luật Charles; Bài 11: Phương trình trạng thái của khí lí tưởng</span><span class="en dong">Physics 12 – Lesson 10: Charles's law; Lesson 11: The ideal gas equation</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Đĩa nước có ngọn nến đang cháy, cốc thuỷ tinh úp xuống; nến tắt, khói bốc lên, nước trong đĩa dâng vào cốc"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Thể tích khí trong cốc theo thời gian</span><span class="en">Gas volume in the glass against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị thể tích khí trong cốc theo thời gian, so với thể tích nếu chỉ tính phần oxi bị đốt"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="nhiet"><span><span class="vi">Nhiệt độ khí trong cốc lúc vừa úp</span><span class="en">Air temperature in the glass when it is put down</span></span><output id="nhiet-ra">70 °C</output></label>
+          <input type="range" id="nhiet" min="30" max="100" step="5" value="70">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Úp cốc</span><span class="en">Put the glass over</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Kiểm tra cách giải thích quen thuộc "nước dâng vì oxi bị đốt hết" bằng phương trình trạng thái của khí lí tưởng.</span><span class="en dong">Test the common explanation "the water rises because the oxygen is used up" with the ideal gas equation.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để 70 °C, bấm Úp cốc. Ghi thể tích nước dâng, phần do oxi bị đốt và phần do khí nguội.</span><span class="en dong">Set 70 °C and press Put the glass over. Write down the water drawn in, the part due to burnt oxygen and the part due to cooling.</span></li>
+          <li><span class="vi">Làm lại với 30 °C (cốc úp thật nhanh, khí chưa kịp nóng) và 100 °C. So sánh lượng nước dâng.</span><span class="en dong">Repeat with 30 °C (the glass put down very quickly, before the air warms) and with 100 °C. Compare the water drawn in.</span></li>
+          <li><span class="vi">Quan sát: nước dâng nhiều khi nến đang cháy hay sau khi nến tắt?</span><span class="en dong">Watch: does most of the water come in while the candle burns or after it goes out?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">300 mL khí ở 70 °C nguội đẳng áp tới 30 °C. Thể tích khí còn lại bao nhiêu?</span><span class="en dong">300 mL of gas at 70 °C cools at constant pressure to 30 °C. What volume is left?</span></li>
+          <li><span class="vi">Vì sao đốt oxi chỉ làm số mol khí giảm rất ít? (Gợi ý: nến cháy tạo ra khí CO₂.)</span><span class="en dong">Why does burning oxygen reduce the number of gas moles only a little? (Hint: the candle makes CO₂ gas.)</span></li>
+          <li><span class="vi">Nếu đặt cốc trước rồi mới châm nến qua một lỗ nhỏ, thì lúc nến đang cháy nước sẽ dâng hay hạ? Vì sao?</span><span class="en dong">If the glass were put down first and the candle lit through a small hole, would the water rise or fall while it burns? Why?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Cốc 300 mL, phòng 30 °C, nến cháy khoảng 4 s rồi tắt khi oxi còn khoảng 16 %; đốt parafin 38 O₂ → 25 CO₂ (hơi nước ngưng tụ) nên số mol khí giảm khoảng 1,7 %; bỏ qua bọt khí thoát ra và áp suất cột nước nhỏ. Thí nghiệm thật cần giáo viên hướng dẫn, tránh xa vật dễ cháy.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 300 mL glass, room at 30 °C, the candle burns about 4 s and goes out when oxygen falls to about 16 %; burning paraffin turns 38 O₂ into 25 CO₂ (the water vapour condenses), so the gas moles fall by about 1.7 %; escaping bubbles and the small water-column pressure are ignored. The real experiment needs a teacher and must be kept away from anything that burns easily.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-nen-trong-coc.js?v=1"></script>
+</body>
+</html>

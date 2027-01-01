@@ -185,6 +185,7 @@
     { ten: "Quả trứng chui vào chai – áp suất khí giảm khi nguội", lop: "12", bai: "Bài 9, 10", tep: "vl12-trung-vao-chai.html", anh: "trung-vao-chai.svg" },
     { ten: "Bóng bay trên miệng chai nhúng nước nóng, nước đá – định luật Charles", lop: "12", bai: "Bài 10", tep: "vl12-bong-bay-mieng-chai.html", anh: "bong-bay-mieng-chai.svg" },
     { ten: "Lon nhôm bẹp khi úp vào nước lạnh – hơi nước ngưng tụ, áp suất khí quyển", lop: "12", bai: "Bài 6, 9", tep: "vl12-lon-bep.html", anh: "lon-bep.svg" },
+    { ten: "Úp cốc lên ngọn nến trong đĩa nước – vì sao nước dâng?", lop: "12", bai: "Bài 10, 11", tep: "vl12-nen-trong-coc.html", anh: "nen-trong-coc.svg" },
     { ten: "Quả bóng bay trong chuông hút chân không – định luật Boyle", lop: "12", bai: "Bài 9", tep: "vl12-bong-bay-chuong-hut.html", anh: "bong-bay-chuong-hut.svg" },
     { ten: "Người nhái Descartes – bóp chai nước, ống nhỏ giọt lặn xuống", lop: "12", bai: "Bài 9", tep: "vl12-nguoi-nhai.html", anh: "nguoi-nhai.svg" },
     { ten: "Xi lanh – áp kế – đồ thị p-V (3D)", lop: "12", bai: "Bài 9–11", tep: "vl12-xi-lanh-pv.html", anh: "xi-lanh-pv.svg" },
