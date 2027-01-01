@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Tên lửa nước – chuyển động bằng phản lực, tìm lượng nước bay cao nhất | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng tên lửa nước: bơm khí nén vào chai 1,5 L có nước, nước phụt xuống đẩy chai bay lên theo định luật bảo toàn động lượng; thay đổi áp suất, lượng nước để tìm độ cao lớn nhất (Vật lí 10, Bài 29). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Tên lửa nước – chuyển động bằng phản lực</span><span class="en">Water rocket – jet propulsion</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 29: Định luật bảo toàn động lượng</span><span class="en dong">Physics 10 – Lesson 29: Conservation of momentum</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Chai nhựa có cánh đỏ đứng trên bệ phóng; khi phóng, nước xanh phụt xuống và chai bay lên trời, thước độ cao bên trái"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Độ cao cực đại theo lượng nước</span><span class="en">Maximum height against amount of water</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị độ cao cực đại theo phần trăm nước trong chai, có một giá trị tốt nhất ở khoảng một phần ba chai"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="ap"><span><span class="vi">Áp suất bơm (so với khí quyển)</span><span class="en">Pump pressure (above air pressure)</span></span><output id="ap-ra">4,0 bar</output></label>
+          <input type="range" id="ap" min="1" max="6" step="0.5" value="4">
+        </div>
+        <div class="dk-dong">
+          <label for="nuoc"><span><span class="vi">Lượng nước trong chai</span><span class="en">Water in the bottle</span></span><output id="nuoc-ra">30 %</output></label>
+          <input type="range" id="nuoc" min="5" max="95" step="5" value="30">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Phóng</span><span class="en">Launch</span></button>
+          <button type="button" class="nut nut--phu" id="xoa"><span class="vi">Xoá các chấm</span><span class="en">Clear the dots</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Giải thích chuyển động bằng phản lực bằng định luật bảo toàn động lượng; tìm lượng nước cho tên lửa bay cao nhất.</span><span class="en dong">Explain jet propulsion with conservation of momentum; find the amount of water that makes the rocket fly highest.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Giữ áp suất 4 bar, phóng với lượng nước 10 %, 20 %, …, 70 %. Ghi độ cao cực đại mỗi lần.</span><span class="en dong">Keep 4 bar and launch with 10 %, 20 %, …, 70 % water. Write down the maximum height each time.</span></li>
+          <li><span class="vi">Lượng nước nào cho độ cao lớn nhất? So với đường nét đứt.</span><span class="en dong">Which amount of water gives the greatest height? Compare with the dashed line.</span></li>
+          <li><span class="vi">Giữ lượng nước tốt nhất, đổi áp suất 2, 4, 6 bar. Độ cao thay đổi thế nào?</span><span class="en dong">Keep the best amount of water and change the pressure to 2, 4 and 6 bar. How does the height change?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Trong 0,01 s, có 0,1 kg nước phụt ra với tốc độ 30 m/s. Tính lực đẩy trung bình lên tên lửa.</span><span class="en dong">In 0.01 s, 0.1 kg of water shoots out at 30 m/s. Find the average thrust on the rocket.</span></li>
+          <li><span class="vi">Vì sao chai chỉ có khí nén mà không có nước thì bay không cao?</span><span class="en dong">Why does a bottle with only compressed air and no water not fly high?</span></li>
+          <li><span class="vi">Tên lửa thật ngoài vũ trụ không có không khí để "đẩy vào". Vì sao nó vẫn tăng tốc được?</span><span class="en dong">A real rocket in space has no air to push against. Why can it still speed up?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Chai 1,5 L, miệng phun 21 mm, vỏ và cánh 100 g, phóng thẳng đứng; khí giãn đoạn nhiệt, bỏ qua phần khí phụt ra sau khi hết nước; lực cản không khí hệ số 0,3. Thí nghiệm thật: chỉ dùng chai nước có ga, bơm tối đa 4 bar, đứng xa bệ phóng và đeo kính bảo hộ.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 1.5 L bottle, 21 mm nozzle, 100 g shell and fins, launched straight up; the air expands adiabatically and the air burst after the water runs out is ignored; drag coefficient 0.3. Real experiment: use only fizzy-drink bottles, pump no more than 4 bar, stand well back and wear safety glasses.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-ten-lua-nuoc.js?v=1"></script>
+</body>
+</html>
