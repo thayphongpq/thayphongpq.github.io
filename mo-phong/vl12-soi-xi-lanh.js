@@ -65,9 +65,9 @@
     c.fillStyle = "#212529"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(chu(T(), 0) + " °C", X - 48, 182);
     // bảng số liệu
     MP.bong(c, .5); c.fillStyle = "rgba(255,255,255,.94)"; c.beginPath(); c.roundRect(392, 60, 232, 122, 8); c.fill(); MP.bong(c, 0);
-    c.fillStyle = "#132a4a"; c.font = "14px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    [MP.t("Áp suất ngoài", "Outside pressure") + ": p₀ = 101,3 kPa", MP.t("Áp suất trong", "Inside pressure") + ": " + (p === null ? MP.t("nước chưa tách khỏi pittông", "no gap yet") : chu(p, 1) + " kPa"),
-      MP.t("Nhiệt độ sôi ở p đó", "Boiling point at that p") + ": " + (p === null ? "—" : chu(T(), 0) + " °C"), MP.t("Lực giữ pittông", "Force to hold the plunger") + ": " + chu(F, 1) + " N"].forEach(function (d, i) { c.fillText(d.replace("101,3", chu(101.3, 1)), 402, 86 + i * 25, 214); });
+    c.fillStyle = "#132a4a"; c.font = "15px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
+    ["p₀ = " + chu(101.3, 1) + " kPa  (" + MP.t("ngoài", "outside") + ")", "p = " + (p === null ? "—" : chu(p, 1) + " kPa") + "  (" + MP.t("trong", "inside") + ")",
+      "t = " + chu(T(), 0) + " °C  (" + MP.t("sôi", "boiling") + ")", "F = " + chu(F, 1) + " N  (" + MP.t("giữ pittông", "hold") + ")"].forEach(function (d, i) { c.fillText(d, 406, 88 + i * 25, 210); });
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Sôi khi áp suất giảm", "Boiling at low pressure"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
