@@ -17,7 +17,7 @@
   function hai(vi, en) { return "<span class='vi'>" + vi + "</span><span class='en'>" + en + "</span>"; }
   function lap(ts) {
     const h = Math.min(0.04, (ts - truoc) / 1000); truoc = ts;
-    if (!no) { const dtT = h * nhanh(), n = Math.ceil(dtT / 0.005), c = ch();
+    if (!no && (hoa || t > 0)) { const dtT = h * nhanh(), n = Math.ceil(dtT / 0.005), c = ch();
       for (let i = 0; i < n; i++) { const dt = dtT / n, vao = c.ha * (tr - tn), pin = hoa ? P : 0;
         tr += (pin - vao - KL * (tr - T0)) / CP * dt; tn += vao / (c.m * c.c) * dt; }
       t += dtT; if (hoa) muoi = Math.min(1, muoi + dtT / 120);
@@ -60,7 +60,7 @@
     const ten = MP.t("Bóng nước trên ngọn nến", "Water balloon over a candle"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - wt / 2, 32);
-    if (nhanh() > 1) { c.fillStyle = "#ffa8a8"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Tua nhanh ×", "Fast forward ×") + nhanh(), 20, 30); }
+    if (nhanh() > 1) { c.fillStyle = "#ffa8a8"; c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("Tua nhanh ×" + nhanh(), "Fast forward ×" + nhanh()), 20, H - 52); }
   }
   function veDo() {
     const c = ctd; MP.nenDoThi(c, 640, 240);
@@ -68,7 +68,7 @@
     MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 0, xMax: tM, yMin: 0, yMax: 130, tenX: "t (s)", tenY: "T (°C)" },
       [{ diem: [[0, TNO], [tM, TNO]], mau: "#c92a2a", day: 1.5, net: [6, 5] }, { diem: vet.map(function (q) { return [q[0], q[1]]; }), mau: "#e8590c", day: 2.5 }, { diem: vet.map(function (q) { return [q[0], q[2]]; }), mau: "#1971c2", day: 2.5 }]);
     c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    [["#e8590c", MP.t("cao su ở đáy bóng", "rubber at the bottom")], ["#1971c2", MP.t("nước hoặc khí bên trong", "water or air inside")], ["#c92a2a", MP.t("cao su rách", "rubber tears")]].forEach(function (d, i) { c.fillStyle = d[0]; c.fillRect(80, 30 + i * 16, 14, 3); c.fillText(d[1], 100, 35 + i * 16); });
+    [["#e8590c", MP.t("cao su ở đáy bóng", "rubber at the bottom")], ["#1971c2", MP.t("nước hoặc khí bên trong", "water or air inside")], ["#c92a2a", MP.t("cao su rách", "rubber tears")]].forEach(function (d, i) { c.fillStyle = d[0]; c.fillRect(380, 62 + i * 16, 14, 3); c.fillText(d[1], 400, 67 + i * 16); });
   }
   function capNhat() {
     $("nhanh-ra").textContent = "×" + nhanh();
