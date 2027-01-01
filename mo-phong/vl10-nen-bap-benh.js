@@ -59,8 +59,8 @@
     // mũi tên moment
     const mTq = G * A * mT * Math.cos(th) * 1000, mPq = G * A * mP * Math.cos(th) * 1000;
     c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillStyle = "#ffd8a8";
-    c.fillText(MP.t("M trái ≈ " + chu(mTq, 1) + " mN·m", "M left ≈ " + chu(mTq, 1) + " mN·m"), CX - 190, 40);
-    c.fillText(MP.t("M phải ≈ " + chu(mPq, 1) + " mN·m", "M right ≈ " + chu(mPq, 1) + " mN·m"), CX + 190, 40);
+    c.fillText(MP.t("M trái", "M left") + " ≈ " + chu(mTq, 1) + " mN·m", CX - 200, 52);
+    c.fillText(MP.t("M phải", "M right") + " ≈ " + chu(mPq, 1) + " mN·m", CX + 200, 52);
     c.font = "700 14px 'Be Vietnam Pro', Arial";
     const ten = MP.t("Nến bập bênh", "Candle seesaw"), wtn = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W / 2 - wtn / 2, 8, wtn, 24, 12); c.fill(); MP.bong(c, 0);
