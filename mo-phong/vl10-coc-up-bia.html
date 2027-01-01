@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Cốc nước úp ngược có tấm bìa – áp suất khí quyển | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng cốc nước đậy tấm bìa rồi lật ngược: tấm bìa không rơi vì áp suất khí quyển đẩy lên; so sánh lực khí quyển với trọng lượng nước, thử cốc đầy, vơi và cốc thủng đáy (Vật lí 10, Bài 34). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Cốc nước úp ngược có tấm bìa – áp suất khí quyển</span><span class="en">Upside-down cup of water with a card – air pressure</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 34: Khối lượng riêng. Áp suất chất lỏng</span><span class="en dong">Physics 10 – Lesson 34: Density. Liquid pressure</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Cốc thuỷ tinh chứa nước đậy tấm bìa vàng, tay lật ngược cốc; mũi tên xanh chỉ áp suất khí quyển đẩy tấm bìa lên; khi đáy cốc thủng thì nước và tấm bìa rơi xuống khay"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Các lực tác dụng lên tấm bìa</span><span class="en">Forces on the card</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Biểu đồ thanh so sánh lực khí quyển đẩy lên, lực khí trong cốc ép xuống và trọng lượng nước"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="day"><span><span class="vi">Lượng nước trong cốc</span><span class="en">How full the cup is</span></span><output id="day-ra">100 %</output></label>
+          <input type="range" id="day" min="20" max="100" step="10" value="100">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="thung"> <span class="vi">Chọc thủng đáy cốc</span><span class="en">Make a hole in the bottom of the cup</span></label></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Lật ngược cốc</span><span class="en">Turn the cup over</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Làm lại</span><span class="en">Start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Chứng tỏ không khí có áp suất và áp suất đó rất lớn; dùng p = pₐ − ρgh để giải thích vì sao tấm bìa không rơi.</span><span class="en dong">Show that air has pressure and that this pressure is very large; use p = pₐ − ρgh to explain why the card does not fall.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Cốc đầy nước, bấm Lật ngược cốc. So sánh lực khí quyển với trọng lượng nước trên biểu đồ.</span><span class="en dong">With a full cup, press Turn the cup over. Compare the air force with the weight of the water on the chart.</span></li>
+          <li><span class="vi">Giảm lượng nước còn 50 %. Nước tụt xuống bao nhiêu milimét? Áp suất khí trong cốc là bao nhiêu?</span><span class="en dong">Lower the water to 50 %. How many millimetres does the water slip down? What is the air pressure in the cup?</span></li>
+          <li><span class="vi">Đánh dấu Chọc thủng đáy cốc rồi lật lại. Điều gì xảy ra? Vì sao?</span><span class="en dong">Tick Make a hole and turn the cup over again. What happens? Why?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Miệng cốc có diện tích 38,5 cm². Tính lực do áp suất khí quyển 101 kPa tác dụng lên tấm bìa.</span><span class="en dong">The mouth of the cup has an area of 38.5 cm². Find the force that an air pressure of 101 kPa puts on the card.</span></li>
+          <li><span class="vi">Cốc úp ngược chứa cột nước cao 10 cm. Áp suất khí (nếu có) ở đáy cốc nhỏ hơn áp suất khí quyển bao nhiêu pascal?</span><span class="en dong">The upturned cup holds a 10 cm column of water. By how many pascals is the pressure at the bottom of the cup below the air pressure outside?</span></li>
+          <li><span class="vi">Theo tính toán, cột nước cao tối đa bao nhiêu mét thì áp suất khí quyển còn giữ được? (Lấy pₐ = 101 kPa.)</span><span class="en dong">By calculation, how tall can a water column be before air pressure can no longer hold it? (Take pₐ = 101 kPa.)</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Cốc trụ bán kính 3,5 cm, cao 10 cm, tấm bìa 2 g, coi khí trong cốc đẳng nhiệt; sức căng mặt ngoài của nước giữ kín khe hở rất nhỏ giữa tấm bìa và miệng cốc. Thí nghiệm thật nên làm trên khay hoặc chậu.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A cylindrical cup of radius 3.5 cm and height 10 cm, a 2 g card, the air in the cup kept at constant temperature; surface tension seals the tiny gap between the card and the rim. Do the real experiment over a tray or a bowl.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-coc-up-bia.js?v=1"></script>
+</body>
+</html>
