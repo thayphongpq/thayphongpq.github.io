@@ -45,17 +45,17 @@
     });
     // số người cần kéo
     const nguoi = Math.max(1, Math.ceil(Fmax() / 300));
-    c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(20, 56, 280, 84, 8); c.fill();
+    c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(20, 56, 330, 84, 8); c.fill();
     c.fillStyle = "#132a4a"; c.font = "14px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     c.fillText(MP.t("Số tờ mỗi cuốn", "Sheets per book") + ": " + n(), 32, 80);
-    c.fillText(MP.t("Lực ma sát nghỉ tối đa", "Max static friction") + ": " + chu(Fmax(), 0) + " N", 32, 104, 256);
-    c.fillText(MP.t("Cần khoảng " + nguoi + " người kéo mỗi bên", "About " + nguoi + " people pulling each side"), 32, 128, 256);
+    c.fillText(MP.t("Lực ma sát nghỉ tối đa", "Max static friction") + ": " + chu(Fmax(), 0) + " N", 32, 104, 306);
+    c.fillText(MP.t("Cần khoảng " + nguoi + " người kéo mỗi bên", "About " + nguoi + " people pulling each side"), 32, 128, 306);
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Sách xen kẽ trang", "Interleaved books"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
     c.strokeStyle = "#e3b04b"; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 1; c.fillStyle = "#fff"; c.fillText(ten, W - 16 - wt / 2, 32);
-    if (tach > 20) { c.fillStyle = "#2f9e44"; c.font = "800 20px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Hai cuốn đã rời ra!", "The books came apart!"), CX, CY + 90); }
-    else if (F() > 0) { c.fillStyle = "#c92a2a"; c.font = "800 18px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Chưa kéo rời được", "Still stuck together"), CX, CY + 90); }
+    if (tach > 20) { c.fillStyle = "#b2f2bb"; c.font = "800 20px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Hai cuốn đã rời ra!", "The books came apart!"), CX, CY + 110); }
+    else if (F() > 0) { c.fillStyle = "#ffe3e3"; c.font = "800 18px 'Be Vietnam Pro', Arial"; c.fillText(MP.t("Chưa kéo rời được", "Still stuck together"), CX, CY + 110); }
   }
   function veDo() {
     const c = ctd; MP.nenDoThi(c, 640, 240);
