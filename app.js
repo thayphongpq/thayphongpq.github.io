@@ -186,6 +186,7 @@
     { ten: "Bóng bay trên miệng chai nhúng nước nóng, nước đá – định luật Charles", lop: "12", bai: "Bài 10", tep: "vl12-bong-bay-mieng-chai.html", anh: "bong-bay-mieng-chai.svg" },
     { ten: "Lon nhôm bẹp khi úp vào nước lạnh – hơi nước ngưng tụ, áp suất khí quyển", lop: "12", bai: "Bài 6, 9", tep: "vl12-lon-bep.html", anh: "lon-bep.svg" },
     { ten: "Quả bóng bay trong chuông hút chân không – định luật Boyle", lop: "12", bai: "Bài 9", tep: "vl12-bong-bay-chuong-hut.html", anh: "bong-bay-chuong-hut.svg" },
+    { ten: "Người nhái Descartes – bóp chai nước, ống nhỏ giọt lặn xuống", lop: "12", bai: "Bài 9", tep: "vl12-nguoi-nhai.html", anh: "nguoi-nhai.svg" },
     { ten: "Xi lanh – áp kế – đồ thị p-V (3D)", lop: "12", bai: "Bài 9–11", tep: "vl12-xi-lanh-pv.html", anh: "xi-lanh-pv.svg" },
     { ten: "Phương trình trạng thái của khí lí tưởng", lop: "12", bai: "Bài 11", tep: "vl12-phuong-trinh-trang-thai.html", anh: "phuong-trinh-trang-thai.svg" },
     { ten: "Áp suất khí theo mô hình động học phân tử", lop: "12", bai: "Bài 12", tep: "vl12-ap-suat-khi.html", anh: "ap-suat-khi.svg" },

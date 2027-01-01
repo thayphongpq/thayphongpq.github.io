@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Người nhái Descartes – bóp chai nước, ống nhỏ giọt lặn xuống – định luật Boyle | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng người nhái Descartes: ống nhỏ giọt chứa bọt khí nổi trong chai nước; bóp chai làm áp suất tăng, khí bị nén theo định luật Boyle, lực đẩy Archimedes giảm nên ống chìm, thả tay thì ống nổi (Vật lí 12, Bài 9). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Người nhái Descartes – bóp chai, ống nhỏ giọt lặn xuống</span><span class="en">Cartesian diver – squeeze the bottle, the dropper dives</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 9: Định luật Boyle</span><span class="en dong">Physics 12 – Lesson 9: Boyle's law</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Chai nhựa đầy nước, trong có ống nhỏ giọt đầu cao su đỏ chứa bọt khí; hai bàn tay bóp chai; mũi tên xanh là lực đẩy Archimedes, đỏ là trọng lượng"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Vị trí ống nhỏ giọt theo thời gian</span><span class="en">Position of the dropper against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị độ cao của ống nhỏ giọt so với đáy chai theo thời gian"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="bop"><span><span class="vi">Bóp chai: áp suất nước tăng thêm Δp</span><span class="en">Squeeze: extra water pressure Δp</span></span><output id="bop-ra">0 kPa</output></label>
+          <input type="range" id="bop" min="0" max="20" step="0.5" value="0">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Thả tay, làm lại</span><span class="en">Let go, start again</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng định luật Boyle và lực đẩy Archimedes giải thích vì sao bóp chai thì ống nhỏ giọt chìm, thả tay thì ống nổi.</span><span class="en dong">Use Boyle's law and the buoyant force to explain why the dropper sinks when the bottle is squeezed and rises when it is released.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Tăng Δp từ từ. Ghi Δp nhỏ nhất làm ống bắt đầu chìm. So với "áp suất làm ống lơ lửng".</span><span class="en dong">Raise Δp slowly. Write down the smallest Δp that makes the dropper start to sink. Compare it with the pressure for the dropper to hover.</span></li>
+          <li><span class="vi">Khi ống đã ở đáy, giảm Δp từ từ. Phải giảm tới bao nhiêu thì ống mới nổi lên? Vì sao khác bước 1?</span><span class="en dong">Once the dropper is on the bottom, lower Δp slowly. How far must it drop before the dropper rises? Why is it different from step 1?</span></li>
+          <li><span class="vi">Quan sát mực nước trong ống nhỏ giọt khi bóp và khi thả tay.</span><span class="en dong">Watch the water level inside the dropper as you squeeze and let go.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Bọt khí 1,85 cm³ ở 101,3 kPa bị nén tới 110 kPa ở nhiệt độ không đổi. Thể tích mới là bao nhiêu?</span><span class="en dong">A 1.85 cm³ air bubble at 101.3 kPa is squeezed to 110 kPa at constant temperature. What is its new volume?</span></li>
+          <li><span class="vi">Vì sao ống càng xuống sâu thì càng khó nổi lên?</span><span class="en dong">Why is it harder for the dropper to rise the deeper it is?</span></li>
+          <li><span class="vi">Tàu ngầm thật lặn và nổi bằng cách nào? So sánh với người nhái Descartes.</span><span class="en dong">How does a real submarine dive and surface? Compare it with the Cartesian diver.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Ống nhỏ giọt 2,9 g, phần rắn 1,2 cm³, chứa 1,85 cm³ không khí khi chưa bóp; khí coi là đẳng nhiệt; lực cản của nước tỉ lệ với vận tốc. Thí nghiệm thật: chai nhựa đầy nước, đậy nắp kín, chỉnh lượng nước trong ống để ống vừa nổi.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. A 2.9 g dropper with 1.2 cm³ of solid parts and 1.85 cm³ of air before squeezing; the air is kept at constant temperature; water drag is proportional to speed. Real experiment: a plastic bottle full of water with the cap on tight, with just enough water in the dropper for it to barely float.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-nguoi-nhai.js?v=1"></script>
+</body>
+</html>
