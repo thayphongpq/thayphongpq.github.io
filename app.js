@@ -127,6 +127,7 @@
     { ten: "Lực cản của chất lưu", lop: "10", bai: "Bài 19", tep: "vl10-luc-can.html", anh: "luc-can.svg" },
     { ten: "Moment lực – quy tắc moment (3D)", lop: "10", bai: "Bài 21", tep: "vl10-moment-luc.html", anh: "moment-luc.svg" },
     { ten: "Chim thăng bằng trên đầu ngón tay – trọng tâm dưới điểm tựa", lop: "10", bai: "Bài 21", tep: "vl10-chim-thang-bang.html", anh: "chim-thang-bang.svg" },
+    { ten: "Cây nến bập bênh đốt hai đầu – moment lực", lop: "10", bai: "Bài 21", tep: "vl10-nen-bap-benh.html", anh: "nen-bap-benh.svg" },
     { ten: "Búa treo trên thước ở mép bàn – trọng tâm", lop: "10", bai: "Bài 21", tep: "vl10-bua-thuoc.html", anh: "bua-thuoc.svg" },
     { ten: "Công và công suất", lop: "10", bai: "Bài 23, 24", tep: "vl10-cong-suat.html", anh: "cong-suat.svg" },
     { ten: "Bảo toàn cơ năng – con lắc đơn", lop: "10", bai: "Bài 25, 26", tep: "vl10-co-nang.html", anh: "co-nang.svg" },

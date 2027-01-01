@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Cây nến bập bênh đốt hai đầu – moment lực | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng cây nến xuyên kim gác trên hai cốc, đốt hai đầu thì bập bênh mạnh dần: đầu thấp chảy sáp nhanh hơn nên nhẹ đi, moment đảo chiều (Vật lí 10, Bài 21). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Cây nến bập bênh đốt hai đầu</span><span class="en">The two-ended candle seesaw</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 21: Moment lực. Cân bằng của vật rắn</span><span class="en dong">Physics 10 – Lesson 21: Moment of a force. Equilibrium of a rigid body</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="380" aria-label="Cây nến nằm ngang xuyên kim gác trên hai cốc thuỷ tinh, hai đầu có ngọn lửa, sáp nhỏ giọt từ đầu thấp"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Góc nghiêng theo thời gian</span><span class="en">Tilt against time</span></h2>
+        <canvas id="cd" width="640" height="220" aria-label="Đồ thị góc nghiêng của cây nến theo thời gian, biên độ lớn dần"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="lech"><span><span class="vi">Độ lệch ban đầu</span><span class="en">Starting tilt</span></span><output id="lech-ra">3°</output></label>
+          <input type="range" id="lech" min="0" max="10" step="1" value="3">
+        </div>
+        <div class="dk-dong">
+          <label for="toc"><span><span class="vi">Tốc độ chảy sáp mỗi đầu</span><span class="en">Wax loss per end</span></span><output id="toc-ra">0,05 g/s</output></label>
+          <input type="range" id="toc" min="2" max="10" step="1" value="5">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="hai" checked> <span class="vi">Đốt cả hai đầu</span><span class="en">Light both ends</span></label></div>
+        <div class="dk-dong"><label><input type="checkbox" id="nhanh" checked> <span class="vi">Tua nhanh ×4</span><span class="en">Fast-forward ×4</span></label></div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="chay"><span class="vi">Châm lửa</span><span class="en">Light</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Đặt lại</span><span class="en">Reset</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Dùng quy tắc moment giải thích vì sao cây nến đốt hai đầu tự bập bênh; thấy vai trò của trọng tâm nằm dưới điểm tựa.</span><span class="en dong">Use the moment rule to explain why a candle lit at both ends rocks by itself; see why the centre of mass sits below the pivot.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bỏ đánh dấu Đốt cả hai đầu, bấm Châm lửa. Nến nghiêng về phía nào?</span><span class="en dong">Untick Light both ends and press Light. Which way does the candle tip?</span></li>
+          <li><span class="vi">Đánh dấu lại, châm lửa. Ghi góc nghiêng lớn nhất sau 10 s và 20 s.</span><span class="en dong">Tick it again and light. Note the largest tilt after 10 s and 20 s.</span></li>
+          <li><span class="vi">Tăng tốc độ chảy sáp. Nến bập bênh mạnh lên nhanh hơn hay chậm hơn?</span><span class="en dong">Raise the wax loss. Does the rocking grow faster or slower?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Mỗi nửa cây nến nặng 20 g, trọng tâm mỗi nửa cách kim 5 cm. Tính moment trọng lực của mỗi nửa khi nến nằm ngang (g = 9,8 m/s²).</span><span class="en dong">Each half of the candle has a mass of 20 g with its centre 5 cm from the needle. Find the moment of each half's weight when the candle is level (g = 9.8 m/s²).</span></li>
+          <li><span class="vi">Đầu trái mất 2 g sáp. Nến nghiêng về phía nào? Giải thích bằng moment.</span><span class="en dong">The left end loses 2 g of wax. Which way does the candle tip? Explain with moments.</span></li>
+          <li><span class="vi">Vì sao người ta xuyên kim hơi cao hơn trục của cây nến?</span><span class="en dong">Why is the needle pushed through slightly above the candle's axis?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Nến dài 20 cm, nặng 40 g, trọng tâm thấp hơn kim 2 mm; đầu càng thấp thì sáp chảy càng nhanh (mô hình đơn giản). Thí nghiệm thật: cắt bỏ đáy nến để lộ bấc ở cả hai đầu, xuyên kim qua giữa, gác lên hai cốc, đặt khay hứng sáp; giáo viên châm lửa và luôn có người trông.</span><span class="en dong">Simulation written for Góc Lý - Tin. A 20 cm, 40 g candle with its centre of mass 2 mm below the needle; the lower an end, the faster its wax drips (a simple model). Real demo: trim the candle to expose the wick at both ends, push a needle through the middle, rest it on two glasses over a tray; the teacher lights it and someone watches it at all times.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-nen-bap-benh.js?v=1"></script>
+</body>
+</html>
