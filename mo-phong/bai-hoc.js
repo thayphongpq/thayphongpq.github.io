@@ -464,8 +464,8 @@ function gltChuong(lop, bai) {
   var cot = document.querySelector(".luoi > section"); if (!cot) return;
   var h = document.createElement("div"); h.className = "hop video-that";
   h.innerHTML = '<h2><span class="vi">Thí nghiệm thật</span><span class="en">Real experiment</span></h2>' +
-    '<div style="position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000"><iframe style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen title="' + v.ten.replace(/"/g, "&quot;") + '" src="https://www.youtube-nocookie.com/embed/' + v.yt + '?rel=0"></iframe></div>' +
-    '<p style="margin:.6em 0 0;font-size:.92em"><span class="vi">Video thí nghiệm thật đúng hiện tượng của mô phỏng này: </span><span class="en">A real experiment showing the same effect as this simulation: </span>' +
+    '<div class="vd-khung"><iframe loading="lazy" allowfullscreen title="' + v.ten.replace(/"/g, "&quot;") + '" src="https://www.youtube-nocookie.com/embed/' + v.yt + '?rel=0"></iframe></div>' +
+    '<p class="vd-chu"><span class="vi">Video thí nghiệm thật đúng hiện tượng của mô phỏng này: </span><span class="en">A real experiment showing the same effect as this simulation: </span>' +
     '<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + v.yt + '">' + v.ten.replace(/</g, "&lt;") + " ↗</a></p>";
   cot.appendChild(h);
 })();
