@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Dùng âm thanh làm vỡ ly thuỷ tinh – cộng hưởng | Mô phỏng Vật lí 11 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng loa phát âm làm vỡ ly thuỷ tinh: dò tần số đến đúng tần số riêng của ly thì cộng hưởng, biên độ tăng vọt và ly vỡ; rót nước làm đổi tần số riêng (Vật lí 11, Bài 6). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/11">← Góc Lý - Tin</a>
+  <h1><span class="vi">Dùng âm thanh làm vỡ ly thuỷ tinh</span><span class="en">Breaking a glass with sound</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 11 – Bài 6: Dao động tắt dần, dao động cưỡng bức, hiện tượng cộng hưởng</span><span class="en dong">Physics 11 – Lesson 6: Damped and forced oscillations, resonance</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="380" aria-label="Một chiếc loa phát sóng âm về phía ly thuỷ tinh có chân; góc phải là miệng ly nhìn từ trên xuống, méo thành hình elip khi rung"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Đường cong cộng hưởng</span><span class="en">Resonance curve</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị biên độ ổn định theo tần số loa, có một đỉnh rất hẹp; vạch đỏ là ngưỡng vỡ, vạch cam là tần số đang phát"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="tan"><span><span class="vi">Tần số loa</span><span class="en">Speaker frequency</span></span><output id="tan-ra">700,0 Hz</output></label>
+          <input type="range" id="tan" min="600" max="900" step="0.1" value="700">
+        </div>
+        <div class="dk-dong">
+          <label for="am"><span><span class="vi">Độ to</span><span class="en">Loudness</span></span><output id="am-ra">105 dB</output></label>
+          <input type="range" id="am" min="80" max="115" step="1" value="105">
+        </div>
+        <div class="dk-dong">
+          <label for="nuoc"><span><span class="vi">Mực nước trong ly</span><span class="en">Water level</span></span><output id="nuoc-ra">0 %</output></label>
+          <input type="range" id="nuoc" min="0" max="80" step="5" value="0">
+        </div>
+        <div class="hang-nut">
+          <button type="button" class="nut nut--ly" id="bat"><span class="vi">Bật / tắt loa</span><span class="en">Speaker on / off</span></button>
+          <button type="button" class="nut nut--phu" id="lai"><span class="vi">Ly mới</span><span class="en">New glass</span></button>
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy biên độ dao động cưỡng bức chỉ lớn khi tần số ngoại lực gần tần số riêng; hiểu vì sao âm to chưa đủ để làm vỡ ly.</span><span class="en dong">See that a forced oscillation is only large when the driving frequency is close to the natural frequency; understand why loudness alone does not break a glass.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Bật loa ở 700 Hz, 115 dB. Ly có vỡ không? Ghi biên độ.</span><span class="en dong">Switch on at 700 Hz, 115 dB. Does the glass break? Note the amplitude.</span></li>
+          <li><span class="vi">Giảm độ to về 100 dB, dò tần số chậm đến khi ly vỡ. Ghi tần số.</span><span class="en dong">Lower the loudness to 100 dB and tune slowly until the glass breaks. Note the frequency.</span></li>
+          <li><span class="vi">Bấm Ly mới, rót nước 60 %. Dò lại tần số làm vỡ ly. Tần số riêng tăng hay giảm?</span><span class="en dong">Press New glass and fill to 60 %. Find the breaking frequency again. Did the natural frequency go up or down?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Vì sao ở 115 dB nhưng lệch tần số riêng 100 Hz, ly vẫn không vỡ?</span><span class="en dong">Why does the glass survive 115 dB when the frequency is 100 Hz away from its natural frequency?</span></li>
+          <li><span class="vi">Ly có hệ số phẩm chất Q = 400. Biên độ lúc cộng hưởng lớn gấp khoảng bao nhiêu lần biên độ khi tần số rất thấp?</span><span class="en dong">The glass has a quality factor Q = 400. Roughly how many times larger is the amplitude at resonance than at a very low frequency?</span></li>
+          <li><span class="vi">Nêu một ví dụ cộng hưởng có lợi và một ví dụ có hại trong đời sống.</span><span class="en dong">Give one useful and one harmful example of resonance in daily life.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết. Ly rỗng có tần số riêng 800 Hz, Q = 400; biên độ ở 100 dB ngoài cộng hưởng khoảng 0,2 µm, vỡ khi vượt 60 µm; ảnh hưởng của nước theo mô hình gần đúng. Thí nghiệm thật ở lớp: gõ nhẹ ly rồi đo tần số bằng ứng dụng điện thoại, không dùng loa công suất lớn gần tai học sinh.</span><span class="en dong">Simulation written for Góc Lý - Tin. An empty glass with a natural frequency of 800 Hz and Q = 400; about 0.2 µm amplitude at 100 dB away from resonance, breaking above 60 µm; the water effect uses an approximate model. Classroom version: tap the glass and measure its pitch with a phone app; never use a powerful speaker near students' ears.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl11-vo-ly-am-thanh.js?v=1"></script>
+</body>
+</html>

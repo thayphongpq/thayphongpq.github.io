@@ -157,6 +157,7 @@
     { ten: "Năng lượng trong dao động điều hoà", lop: "11", bai: "Bài 5, 7", tep: "vl11-nang-luong-dao-dong.html", anh: "nang-luong-dao-dong.svg" },
     { ten: "Dao động tắt dần, cưỡng bức, cộng hưởng", lop: "11", bai: "Bài 6", tep: "vl11-cong-huong.html", anh: "cong-huong.svg" },
     { ten: "Con lắc Barton – hiện tượng cộng hưởng", lop: "11", bai: "Bài 6", tep: "vl11-con-lac-barton.html", anh: "con-lac-barton.svg" },
+    { ten: "Dùng âm thanh làm vỡ ly thuỷ tinh – cộng hưởng", lop: "11", bai: "Bài 6", tep: "vl11-vo-ly-am-thanh.html", anh: "vo-ly-am-thanh.svg" },
     { ten: "Sóng ngang và sóng dọc", lop: "11", bai: "Bài 8, 9, 14", tep: "vl11-song-co.html", anh: "song-co.svg" },
     { ten: "Đo tần số sóng âm bằng dao động kí", lop: "11", bai: "Bài 10", tep: "vl11-dao-dong-ki.html", anh: "dao-dong-ki.svg" },
     { ten: "Chuông điện trong bình hút chân không – âm cần môi trường để truyền", lop: "11", bai: "Bài 8, 10", tep: "vl11-chuong-chan-khong.html", anh: "chuong-chan-khong.svg" },
