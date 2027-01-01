@@ -2,11 +2,11 @@
    Ngọn nến truyền khoảng 6 W vào một mảng cao su 2 cm² ở đáy bóng (dày 0,3 mm, nhiệt dung khoảng 0,12 J/K).
    Nếu bên trong là nước, nhiệt truyền rất nhanh từ cao su vào nước (hệ số khoảng 0,3 W/K) và nước có nhiệt dung riêng lớn (4180 J/kg·K)
    nên cao su chỉ nóng hơn nước khoảng 20 °C, còn nước ấm lên rất chậm. Nếu bên trong là không khí, nhiệt gần như ở lại trong cao su:
-   cao su nóng quá khoảng 110 °C thì mềm, rách và bóng nổ. */
+   cao su nóng quá khoảng 140 °C thì mềm, rách và bóng nổ. Nước trong bóng nóng tới 100 °C thì sôi, không nóng thêm. */
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 420, P = 6, CP = 0.12, KL = 0.012, T0 = 25, TNO = 110, BX = 300, BY = 170;
+  const W = 640, H = 420, P = 6, CP = 0.12, KL = 0.012, T0 = 25, TNO = 140, BX = 300, BY = 170;
   const CHAT = { nuoc: { ha: 0.3, m: 0.15, c: 4180, ten: ["150 mL nước", "150 mL of water"] }, it: { ha: 0.3, m: 0.02, c: 4180, ten: ["20 mL nước", "20 mL of water"] }, khi: { ha: 0.002, m: 0.0012, c: 1000, ten: ["không khí", "air"] } };
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now();
@@ -19,7 +19,7 @@
     const h = Math.min(0.04, (ts - truoc) / 1000); truoc = ts;
     if (!no && (hoa || t > 0)) { const dtT = h * nhanh(), n = Math.ceil(dtT / 0.005), c = ch();
       for (let i = 0; i < n; i++) { const dt = dtT / n, vao = c.ha * (tr - tn), pin = hoa ? P : 0;
-        tr += (pin - vao - KL * (tr - T0)) / CP * dt; tn += vao / (c.m * c.c) * dt; }
+        tr += (pin - vao - KL * (tr - T0)) / CP * dt; tn += vao / (c.m * c.c) * dt; if (tn > 100 && $("chat").value !== "khi") tn = 100; }
       t += dtT; if (hoa) muoi = Math.min(1, muoi + dtT / 120);
       if (tr > TNO) { no = true; for (let i = 0; i < 40; i++) { const a = Math.random() * 6.28, v = 80 + Math.random() * 160; manh.push({ x: BX, y: BY, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 60, r: Math.random() * 6.28 }); } }
       if (!vet.length || t - vet[vet.length - 1][0] > Math.max(0.05, nhanh() * 0.05)) vet.push([t, tr, tn]); }
@@ -65,7 +65,7 @@
   function veDo() {
     const c = ctd; MP.nenDoThi(c, 640, 240);
     const tM = Math.max(10, Math.ceil(t / 10) * 10);
-    MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 0, xMax: tM, yMin: 0, yMax: 130, tenX: "t (s)", tenY: "T (°C)" },
+    MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 0, xMax: tM, yMin: 0, yMax: 160, tenX: "t (s)", tenY: "T (°C)" },
       [{ diem: [[0, TNO], [tM, TNO]], mau: "#c92a2a", day: 1.5, net: [6, 5] }, { diem: vet.map(function (q) { return [q[0], q[1]]; }), mau: "#e8590c", day: 2.5 }, { diem: vet.map(function (q) { return [q[0], q[2]]; }), mau: "#1971c2", day: 2.5 }]);
     c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
     [["#e8590c", MP.t("cao su ở đáy bóng", "rubber at the bottom")], ["#1971c2", MP.t("nước hoặc khí bên trong", "water or air inside")], ["#c92a2a", MP.t("cao su rách", "rubber tears")]].forEach(function (d, i) { c.fillStyle = d[0]; c.fillRect(380, 62 + i * 16, 14, 3); c.fillText(d[1], 400, 67 + i * 16); });
@@ -78,7 +78,7 @@
     $("kq").innerHTML = no ? hai("Bóng chứa không khí nổ sau " + chu(t, 1) + " s: không khí nhận nhiệt rất kém nên nhiệt dồn hết vào lớp cao su mỏng, cao su nóng quá và rách.", "The air-filled balloon popped after " + chu(t, 1) + " s: air takes in heat very poorly, so the heat stays in the thin rubber, which gets too hot and tears.")
       : !hoa ? hai("Chọn thứ chứa trong bóng rồi bấm Đưa nến vào.", "Choose what is inside the balloon, then press Bring the candle in.")
       : $("chat").value === "khi" ? hai("Cao su đang nóng lên rất nhanh…", "The rubber is heating up very fast…")
-      : hai("Nước hút nhiệt từ cao su rất nhanh và cần nhiều nhiệt để nóng lên (c = 4180 J/kg·K), nên cao su chỉ ở khoảng " + chu(tr, 0) + " °C, bóng không vỡ. Vết đen ở đáy là muội nến.", "The water draws heat from the rubber quickly and needs a lot of heat to warm up (c = 4180 J/kg·K), so the rubber stays at about " + chu(tr, 0) + " °C and the balloon does not burst. The black mark is candle soot.");
+      : (tn >= 99.9 ? hai("Nước trong bóng đã sôi ở 100 °C: nhiệt nhận thêm dùng để hoá hơi nên nước không nóng hơn, cao su vẫn chưa tới mức rách. ", "The water in the balloon is boiling at 100 °C: extra heat turns water into steam, so it gets no hotter and the rubber stays below tearing point. ") : "") + hai("Nước hút nhiệt từ cao su rất nhanh và cần nhiều nhiệt để nóng lên (c = 4180 J/kg·K), nên cao su chỉ ở khoảng " + chu(tr, 0) + " °C, bóng không vỡ. Vết đen ở đáy là muội nến.", "The water draws heat from the rubber quickly and needs a lot of heat to warm up (c = 4180 J/kg·K), so the rubber stays at about " + chu(tr, 0) + " °C and the balloon does not burst. The black mark is candle soot.");
   }
   $("hoa").addEventListener("click", function () { if (no) datLai(); hoa = !hoa; });
   $("lai").addEventListener("click", datLai);
