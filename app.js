@@ -115,6 +115,7 @@
     { ten: "Định luật II Newton", lop: "10", bai: "Bài 15", tep: "vl10-newton-2.html", anh: "newton-2.svg" },
     { ten: "Lò xo Slinky rơi – đầu dưới đứng yên giữa không trung", lop: "10", bai: "Bài 15", tep: "vl10-slinky-roi.html", anh: "slinky-roi.svg" },
     { ten: "Đo hệ số ma sát trượt", lop: "10", bai: "Bài 18", tep: "vl10-ma-sat.html", anh: "ma-sat.svg" },
+    { ten: "Hai cuốn sách xen kẽ trang – kéo không rời", lop: "10", bai: "Bài 18", tep: "vl10-sach-xen-trang.html", anh: "sach-xen-trang.svg" },
     { ten: "Lực và chuyển động: 8 tình huống ΣF = ma", lop: "10", bai: "Bài 15–20", tep: "vl10-luc-chuyen-dong.html", anh: "luc-chuyen-dong.svg" },
     { ten: "Lái drone: lực đẩy, trọng lực và định luật II Newton", lop: "10", bai: "Bài 15–17", tep: "vl10-drone.html", anh: "drone.svg" },
     { ten: "Định luật 3 Newton – hai xe đẩy nhau, hai cảm biến lực", lop: "10", bai: "Bài 16", tep: "vl10-dinh-luat-3.html", anh: "dinh-luat-3.svg" },

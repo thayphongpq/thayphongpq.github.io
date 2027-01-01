@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Hai cuốn sách xen kẽ trang – lực ma sát cộng dồn, kéo không rời | Mô phỏng Vật lí 10 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng hai cuốn sách xếp xen kẽ từng trang: lực ma sát nghỉ ở hàng trăm mặt tiếp xúc cộng lại, tăng theo bình phương số tờ nên rất khó kéo rời (Vật lí 10, Bài 18: lực ma sát). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/10">← Góc Lý - Tin</a>
+  <h1><span class="vi">Hai cuốn sách xen kẽ trang – kéo không rời</span><span class="en">Two interleaved books – too hard to pull apart</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 10 – Bài 18: Lực ma sát</span><span class="en dong">Physics 10 – Lesson 18: Friction</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="420" aria-label="Hai cuốn sách đỏ và xanh nằm trên bàn, các trang giấy xen kẽ ở giữa, hai bên có dây kéo với mũi tên lực"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Lực ma sát nghỉ tối đa theo số tờ</span><span class="en">Maximum static friction against number of sheets</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị lực ma sát nghỉ tối đa theo số tờ mỗi cuốn, dạng parabol; đường nét đứt là lực kéo"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <div class="dk-dong">
+          <label for="n"><span><span class="vi">Số tờ mỗi cuốn</span><span class="en">Sheets per book</span></span><output id="n-ra">100</output></label>
+          <input type="range" id="n" min="10" max="250" step="10" value="100">
+        </div>
+        <div class="dk-dong">
+          <label for="mu"><span><span class="vi">Hệ số ma sát giữa hai tờ giấy</span><span class="en">Friction coefficient between sheets</span></span><output id="mu-ra">0,40</output></label>
+          <input type="range" id="mu" min="0.2" max="0.7" step="0.05" value="0.4">
+        </div>
+        <div class="dk-dong">
+          <label for="f"><span><span class="vi">Lực kéo mỗi bên</span><span class="en">Pull on each side</span></span><output id="f-ra">200 N</output></label>
+          <input type="range" id="f" min="0" max="2000" step="10" value="200">
+        </div>
+        <div class="dk-dong"><label><input type="checkbox" id="xen" checked> <span class="vi">Xen kẽ từng trang (bỏ đánh dấu: chồng cuốn này lên cuốn kia)</span><span class="en">Interleave every sheet (untick: one book on top of the other)</span></label></div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy lực ma sát nghỉ tối đa tỉ lệ với áp lực; giải thích vì sao hai cuốn sách xen kẽ trang rất khó kéo rời.</span><span class="en dong">See that maximum static friction is proportional to the normal force; explain why two interleaved books are so hard to pull apart.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Để 100 tờ, tăng dần lực kéo tới khi hai cuốn rời ra. Ghi lực đó.</span><span class="en dong">With 100 sheets, increase the pull until the books come apart. Write down that force.</span></li>
+          <li><span class="vi">Lặp lại với 50 tờ và 200 tờ. Số tờ gấp đôi thì lực cần tăng bao nhiêu lần?</span><span class="en dong">Repeat with 50 and 200 sheets. When the number of sheets doubles, how many times bigger must the force be?</span></li>
+          <li><span class="vi">Bỏ đánh dấu Xen kẽ từng trang và so sánh.</span><span class="en dong">Untick Interleave every sheet and compare.</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Tờ giấy thứ 10 tính từ trên chịu áp lực bao nhiêu nếu mỗi tờ nặng 4 g? (g = 9,8 m/s²)</span><span class="en dong">What normal force acts on the 10th sheet from the top if each sheet has a mass of 4 g? (g = 9.8 m/s²)</span></li>
+          <li><span class="vi">Vì sao lực cần để kéo rời tăng theo bình phương số tờ chứ không tăng tỉ lệ thuận?</span><span class="en dong">Why does the force needed grow with the square of the number of sheets, not in direct proportion?</span></li>
+          <li><span class="vi">Nêu một ứng dụng của việc tăng số mặt tiếp xúc để tăng ma sát.</span><span class="en dong">Give a use of adding more contact surfaces to increase friction.</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Mỗi tờ giấy 4 g, sách nằm ngang trên bàn; áp lực lên mỗi mặt tiếp xúc bằng trọng lượng các tờ phía trên; mỗi người kéo được khoảng 300 N. Sách thật khó kéo hơn nữa vì khi kéo, các trang bị ép chặt vào nhau.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. Each sheet is 4 g and the books lie flat on a table; the normal force on each contact surface is the weight of the sheets above; each person can pull about 300 N. Real books are even harder to separate because pulling squeezes the pages together.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl10-sach-xen-trang.js?v=1"></script>
+</body>
+</html>
