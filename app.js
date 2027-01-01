@@ -203,7 +203,7 @@
     { ten: "Độ hụt khối – năng lượng liên kết hạt nhân", lop: "12", bai: "Bài 22", tep: "vl12-nang-luong-lien-ket.html", anh: "nang-luong-lien-ket.svg" },
     { ten: "Phản ứng phân hạch dây chuyền – hệ số nhân nơtron k", lop: "12", bai: "Bài 22, 24", tep: "vl12-phan-hach-day-chuyen.html", anh: "phan-hach-day-chuyen.svg" },
     { ten: "Lò phản ứng hạt nhân – thanh điều khiển (3D)", lop: "12", bai: "Bài 22, 24", tep: "vl12-lo-phan-ung.html", anh: "lo-phan-ung.svg" },
-    { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" }
+    { ten: "Hiện tượng phóng xạ – Chu kì bán rã", lop: "12", bai: "Bài 23", tep: "vl12-phong-xa.html", anh: "phong-xa.svg" },
     { ten: "Tia phóng xạ α, β, γ – đâm xuyên và lệch trong điện trường", lop: "12", bai: "Bài 23, 25", tep: "vl12-tia-phong-xa.html", anh: "tia-phong-xa.svg" },
     { ten: "Buồng mây – thấy đường đi của hạt phóng xạ", lop: "12", bai: "Bài 23", tep: "vl12-buong-may.html", anh: "buong-may.svg" },
     { ten: "Máy đếm Geiger – số đếm phóng xạ giảm theo khoảng cách", lop: "12", bai: "Bài 23, 25", tep: "vl12-may-dem-geiger.html", anh: "may-dem-geiger.svg" },
