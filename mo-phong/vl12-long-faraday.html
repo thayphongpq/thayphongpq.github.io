@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Điện thoại trong hộp kim loại mất sóng – lồng Faraday chắn sóng điện từ | Mô phỏng Vật lí 12 – Góc Lý - Tin</title>
+<meta name="description" content="Mô phỏng sóng điện từ từ ăng-ten gặp hộp kim loại: hộp kín hoặc lưới lỗ nhỏ chắn sóng, điện thoại bên trong mất sóng; lỗ rộng cỡ nửa bước sóng thì sóng lọt vào (Vật lí 12, Bài 19; Vật lí 11, Bài 11). Song ngữ Việt – Anh.">
+<link rel="stylesheet" href="chung.css?v=11">
+</head>
+<body class="ng-song">
+<header class="dau">
+  <a class="ve" href="../#/vat-ly/12">← Góc Lý - Tin</a>
+  <h1><span class="vi">Điện thoại trong hộp kim loại mất sóng – lồng Faraday</span><span class="en">A phone in a metal box loses signal – the Faraday cage</span></h1>
+  <div class="ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-ngu="vi">Tiếng Việt</button><button type="button" data-ngu="song">Song ngữ</button><button type="button" data-ngu="en">English</button>
+  </div>
+</header>
+<main class="khung">
+  <p class="bai-sgk"><span class="vi">Vật lí 12 – Bài 19: Điện từ trường. Mô hình sóng điện từ · Vật lí 11 – Bài 11: Sóng điện từ</span><span class="en dong">Physics 12 – Lesson 19: Electromagnetic field. Model of EM waves · Physics 11 – Lesson 11: EM waves</span></p>
+  <div class="luoi">
+    <section>
+      <div class="hop">
+        <canvas id="cv" width="640" height="416" aria-label="Sóng điện từ màu đỏ xanh lan ra từ ăng-ten bên trái, gặp hộp kim loại màu xám có điện thoại bên trong; vạch sóng điện thoại cho biết sóng lọt vào bao nhiêu"></canvas>
+      </div>
+      <div class="hop">
+        <h2><span class="vi">Phần sóng lọt vào hộp theo thời gian</span><span class="en">Share of the wave getting in, against time</span></h2>
+        <canvas id="cd" width="640" height="240" aria-label="Đồ thị tỉ lệ sóng lọt vào hộp theo thời gian"></canvas>
+        <div class="ket-qua" id="kq"></div>
+      </div>
+    </section>
+    <section>
+      <div class="hop dieu-khien">
+        <label for="hop"><span class="vi">Vỏ bọc điện thoại</span><span class="en">What surrounds the phone</span></label>
+        <select id="hop"><option value="khong">Không có hộp · no box</option><option value="kin" selected>Hộp kim loại kín · closed metal box</option><option value="nho">Lưới kim loại lỗ nhỏ · metal mesh, small holes</option><option value="lon">Lưới kim loại lỗ to · metal mesh, big holes</option></select>
+        <div class="dk-dong">
+          <label for="lam"><span><span class="vi">Bước sóng (tính theo ô lưới)</span><span class="en">Wavelength (in grid cells)</span></span><output id="lam-ra">20 ô</output></label>
+          <input type="range" id="lam" min="10" max="40" step="2" value="20">
+        </div>
+        <div class="so-lieu" id="so-lieu"></div>
+      </div>
+      <div class="hop phieu">
+        <h2><span class="vi">Phiếu học tập</span><span class="en">Worksheet</span></h2>
+        <h3><span class="vi">Mục tiêu</span><span class="en">Aim</span></h3>
+        <p><span class="vi">Thấy vỏ kim loại chắn được sóng điện từ; hiểu vì sao lưới có lỗ nhỏ hơn nhiều so với bước sóng vẫn chắn được sóng.</span><span class="en dong">See that a metal shell blocks electromagnetic waves; understand why a mesh with holes much smaller than the wavelength still blocks them.</span></p>
+        <h3><span class="vi">Các bước</span><span class="en">Method</span></h3>
+        <ol>
+          <li><span class="vi">Chọn Không có hộp rồi Hộp kim loại kín. So sánh vạch sóng điện thoại.</span><span class="en dong">Choose No box, then Closed metal box. Compare the phone's signal bars.</span></li>
+          <li><span class="vi">Chọn lưới lỗ nhỏ, rồi lưới lỗ to. Sóng lọt vào bao nhiêu phần trăm?</span><span class="en dong">Choose the small-hole mesh, then the big-hole mesh. What percentage of the wave gets in?</span></li>
+          <li><span class="vi">Với lưới lỗ to, tăng bước sóng lên 40 ô. Nhận xét.</span><span class="en dong">With the big-hole mesh, raise the wavelength to 40 cells. What do you notice?</span></li>
+        </ol>
+        <h3><span class="vi">Câu hỏi</span><span class="en">Questions</span></h3>
+        <ol>
+          <li><span class="vi">Lò vi sóng dùng sóng có bước sóng khoảng 12 cm. Vì sao lưới ở cửa lò có lỗ cỡ 1–2 mm vẫn chắn được sóng?</span><span class="en dong">A microwave oven uses waves about 12 cm long. Why does the door mesh with 1–2 mm holes still block them?</span></li>
+          <li><span class="vi">Vì sao đi thang máy hay vào hầm đôi khi điện thoại mất sóng?</span><span class="en dong">Why does a phone sometimes lose signal in a lift or an underground tunnel?</span></li>
+          <li><span class="vi">Ánh sáng cũng là sóng điện từ. Vì sao ánh sáng đi qua được lưới cửa lò vi sóng?</span><span class="en dong">Light is also an electromagnetic wave. Why can light get through the microwave door mesh?</span></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="chan"><span class="vi">Mô phỏng do Góc Lý - Tin tự viết, ý tưởng hình ảnh từ các video thí nghiệm vật lí. Giải phương trình sóng hai chiều trên lưới 200 × 130 ô, điện trường trong kim loại bằng 0, có lớp hấp thụ ở mép; kích thước đã thu nhỏ theo bước sóng (sóng điện thoại thật dài khoảng 10–30 cm). Màu đỏ, xanh là điện trường hướng ra và hướng vào màn hình.</span><span class="en dong">Simulation written for Góc Lý - Tin; the look is inspired by physics lab videos. It solves the two-dimensional wave equation on a 200 × 130 grid, with zero electric field inside the metal and an absorbing layer at the edges; sizes are scaled to the wavelength (real phone waves are about 10–30 cm long). Red and blue show the electric field pointing out of and into the screen.</span></footer>
+<script src="chung.js?v=10"></script>
+<script src="vl12-long-faraday.js?v=1"></script>
+</body>
+</html>
