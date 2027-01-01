@@ -442,6 +442,36 @@ var GLT_VIDEO_THAT = {
 "yt": "xwYSvzojFbo",
 "ten": "Teaching Radioactivity: Diffusion cloud chamber class experiment",
 "xem": 0
+},
+"vl11-dien-truong": {
+"yt": "Fhp63yvJAHs",
+"ten": "Electric field demo – with castor oil and semolina seeds",
+"xem": 0
+},
+"vl11-tu-dien-den-led": {
+"yt": "TDRuiPojQmE",
+"ten": "Capacitor Charge & Discharge Demo with LED",
+"xem": 0
+},
+"vl12-may-bien-ap": {
+"yt": "AUO6N6VhXa4",
+"ten": "Transformer Demo: Operation",
+"xem": 0
+},
+"vl10-luc-can": {
+"yt": "C6vv5J4vhPI",
+"ten": "Demo – How Does Terminal Speed Depend on Mass?",
+"xem": 1
+},
+"vl12-nuoc-va-dau": {
+"yt": "LcHCrqnx7YI",
+"ten": "Unterschied der spezifischen Wärmekapazität von Wasser und Öl (tiếng Đức)",
+"xem": 1
+},
+"vl11-dot-nong-day-dan": {
+"yt": "BFWru0rFkCE",
+"ten": "Light Bulb vs nichrome heated wire resistance",
+"xem": 1
 }
 };
 function gltChuong(lop, bai) {
