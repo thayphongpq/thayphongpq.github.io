@@ -186,9 +186,9 @@ Câu 4. Một lượng khí lí tưởng có áp suất 1 atm, thể tích 10 l�
 Đáp án: 87
 Lời giải: p₁V₁/T₁ = p₂V₂/T₂ ⇒ T₂ = T₁p₂V₂/(p₁V₁) = 300·2·6/(1·10) = 360 K. t₂ = 360 − 273 = 87 °C.
 
-Câu 5. Cho k = 1,38.10⁻²³ J/K. Một lượng khí có mật độ phân tử 2,5.10²⁵ m⁻³ ở 27 °C. Áp suất của khí là bao nhiêu kPa?
-Đáp án: 103,5
-Lời giải: p = μkT = 2,5.10²⁵·1,38.10⁻²³·300 = 103500 Pa ≈ 103,5 kPa.
+Câu 5. Cho k = 1,38.10⁻²³ J/K. Một lượng khí có mật độ phân tử 2,5.10²⁵ m⁻³ ở 27 °C. Áp suất của khí là bao nhiêu kPa (làm tròn đến hàng đơn vị)?
+Đáp án: 104|103,5|103.5
+Lời giải: p = μkT = 2,5.10²⁵·1,38.10⁻²³·300 = 103500 Pa = 103,5 kPa ≈ 104 kPa.
 
 Câu 6. Một bình có dung tích 10 lít chứa khí lí tưởng ở áp suất 1,5.10⁵ Pa và nhiệt độ 27 °C. Cho k = 1,38.10⁻²³ J/K. Số phân tử khí trong bình là x.10²³. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần trăm.)
 Đáp án: 3,62
