@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   const $ = function (id) { return document.getElementById(id); };
-  const W = 640, H = 420, G = 9.8, PX = 260, PY = 210, TL = 2.2; // TL: px/mm
+  const W = 640, H = 420, G = 9.8, PX = 250, PY = 178, TL = 1.9; // TL: px/mm
   const THAN = { m: 16, x: -35, y: -15 }, CANH = { m: 4, x: 5, y: 35 }, XU = { x: 45, y: 85 };
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now();
@@ -36,7 +36,7 @@
     c.fillStyle = "#f4d4b4"; c.beginPath(); c.ellipse(PX, PY + 16, 11, 7, 0, Math.PI, 0); c.fill();
     c.save(); c.translate(PX, PY + yRoi); c.rotate(phi); c.scale(TL, TL);
     // cánh xa (phía sau)
-    c.fillStyle = "#1c7ed6"; c.beginPath(); c.moveTo(-30, -20); c.quadraticCurveTo(20, 10, XU.x + 4, XU.y - 4); c.quadraticCurveTo(0, 30, -40, -5); c.fill();
+    c.fillStyle = "#1c7ed6"; c.beginPath(); c.moveTo(-30, -20); c.quadraticCurveTo(24, 4, XU.x + 4, XU.y - 4); c.quadraticCurveTo(6, 26, -38, -8); c.fill();
     // thân, đuôi
     c.fillStyle = "#339af0"; c.beginPath(); c.ellipse(-38, -18, 26, 15, -0.3, 0, 7); c.fill();
     c.beginPath(); c.moveTo(-58, -26); c.lineTo(-92, -48); c.lineTo(-86, -30); c.lineTo(-60, -14); c.fill();
@@ -45,7 +45,7 @@
     c.fillStyle = "#f59f00"; c.beginPath(); c.moveTo(-6, -22); c.quadraticCurveTo(0, -10, 0, 0); c.quadraticCurveTo(-5, -10, -9, -14); c.fill();
     c.fillStyle = "#fff"; c.beginPath(); c.arc(-12, -23, 3, 0, 7); c.fill(); c.fillStyle = "#212529"; c.beginPath(); c.arc(-11.5, -23, 1.6, 0, 7); c.fill();
     // cánh gần
-    c.fillStyle = "#74c0fc"; c.beginPath(); c.moveTo(-36, -14); c.quadraticCurveTo(16, 18, XU.x, XU.y); c.quadraticCurveTo(-4, 36, -46, 0); c.fill(); c.strokeStyle = "#1971c2"; c.lineWidth = 0.6; c.stroke();
+    c.fillStyle = "#74c0fc"; c.beginPath(); c.moveTo(-36, -14); c.quadraticCurveTo(20, 12, XU.x, XU.y); c.quadraticCurveTo(2, 30, -44, -4); c.fill(); c.strokeStyle = "#1971c2"; c.lineWidth = 0.6; c.stroke();
     // đồng xu
     if (mXu() > 0) { const r = 4 + mXu() * 0.5; c.fillStyle = "#fab005"; c.strokeStyle = "#e67700"; c.lineWidth = 0.8; c.beginPath(); c.arc(XU.x, XU.y, r, 0, 7); c.fill(); c.stroke(); }
     // trọng tâm
@@ -59,11 +59,11 @@
     }
     if (roi) { c.fillStyle = "#c92a2a"; c.font = "800 22px 'Be Vietnam Pro', Arial"; c.textAlign = "center"; c.fillText(MP.t("Chim lật và rơi!", "The bird tips over!"), W / 2 + 60, 80); }
     // bảng
-    c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(W - 214, 56, 198, 84, 8); c.fill();
+    c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(W - 262, 56, 246, 84, 8); c.fill();
     c.fillStyle = "#132a4a"; c.font = "14px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    c.fillText(MP.t("Khối lượng", "Mass") + ": " + chu(g.m, 0) + " g", W - 202, 80);
-    c.fillText(MP.t("Trọng tâm", "Centre of gravity") + ": " + (g.y > 0 ? MP.t("dưới mỏ ", "below beak ") + chu(g.y, 0) + " mm" : MP.t("trên mỏ ", "above beak ") + chu(-g.y, 0) + " mm"), W - 202, 104, 178);
-    c.fillText(MP.t("Góc nghiêng", "Tilt") + ": " + chu(phi * 180 / Math.PI, 0) + "°", W - 202, 128);
+    c.fillText(MP.t("Khối lượng", "Mass") + ": " + chu(g.m, 0) + " g", W - 250, 80);
+    c.fillText(MP.t("Trọng tâm", "Centre of gravity") + ": " + (g.y > 0 ? MP.t("dưới mỏ ", "below beak ") + chu(g.y, 0) + " mm" : MP.t("trên mỏ ", "above beak ") + chu(-g.y, 0) + " mm"), W - 250, 104, 226);
+    c.fillText(MP.t("Góc nghiêng", "Tilt") + ": " + chu(phi * 180 / Math.PI, 0) + "°", W - 250, 128);
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Chim thăng bằng", "Balancing bird"), wt = c.measureText(ten).width + 28;
     MP.bong(c, .6); c.fillStyle = "#132a4a"; c.beginPath(); c.roundRect(W - 16 - wt, 14, wt, 26, 13); c.fill(); MP.bong(c, 0);
