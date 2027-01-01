@@ -83,7 +83,7 @@
     // bảng số liệu
     MP.bong(c, .5); c.fillStyle = "rgba(255,255,255,.92)"; c.beginPath(); c.roundRect(448, 56, 180, 100, 8); c.fill(); MP.bong(c, 0);
     c.fillStyle = "#132a4a"; c.font = "13px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    [MP.t("Nước", "Water") + ": h = " + chu(k.hw * 100, 1) + " cm", MP.t("Khí trong cốc", "Air in cup") + ": " + (thung() ? "pₐ" : chu(k.p / 1000, 2) + " kPa"), "pₐ = " + chu(PA / 1000, 1) + " kPa",
+    [MP.t("Nước", "Water") + ": h = " + chu(k.hw * 100, 1) + " cm", MP.t("Đáy cốc", "Cup bottom") + ": p = " + (thung() ? "pₐ" : chu(k.p / 1000, 2) + " kPa"), "pₐ = " + chu(PA / 1000, 1) + " kPa",
       "δ = " + (thung() ? "—" : chu(k.d * 1000, 3) + " mm")].forEach(function (d, i) { c.fillText(d, 458, 78 + i * 22, 162); });
     c.font = "700 14px 'Be Vietnam Pro', Arial"; c.textAlign = "center";
     const ten = MP.t("Cốc nước úp ngược có tấm bìa", "Upside-down cup with a card"), w = c.measureText(ten).width + 28;
@@ -93,8 +93,8 @@
   function veDo() { // so sánh các lực tác dụng lên tấm bìa
     const c = ctd, k = tinh(); MP.nenDoThi(c, 640, 240);
     const len = PA * S, xuong = (thung() ? PA : k.p) * S + RHO * G * k.hw * S + MB * G;
-    const muc = [[MP.t("Khí quyển đẩy bìa lên: pₐ·S", "Air pushes the card up: pₐ·S"), len, "#1971c2"], [MP.t("Khí trong cốc ép xuống: p·S", "Air in the cup pushes down: p·S"), (thung() ? PA : k.p) * S, "#868e96"],
-      [MP.t("Trọng lượng nước ρghS và bìa", "Weight of water ρghS and card"), RHO * G * k.hw * S + MB * G, "#c92a2a"]];
+    const muc = [[MP.t("Khí quyển đẩy lên pₐS", "Air pushes up pₐS"), len, "#1971c2"], [MP.t("Phía trên ép xuống pS", "Pressure above pushes down pS"), (thung() ? PA : k.p) * S, "#868e96"],
+      [MP.t("Nước và bìa ρghS + mg", "Water and card ρghS + mg"), RHO * G * k.hw * S + MB * G, "#c92a2a"]];
     const x0 = 250, rong = 330, maxF = 420;
     c.font = "13px 'Be Vietnam Pro', Arial"; c.textAlign = "right";
     muc.forEach(function (m, i) { const y = 30 + i * 46; c.fillStyle = "#212529"; c.fillText(m[0], x0 - 10, y + 16, 235);
@@ -109,11 +109,12 @@
     $("day-ra").textContent = chu(f() * 100, 0) + " %";
     const k = tinh(), o = function (nhan, gt) { return "<div><small>" + nhan + "</small><b>" + gt + "</b></div>"; };
     $("so-lieu").innerHTML = o(hai("Diện tích miệng cốc S", "Mouth area S"), chu(S * 1e4, 1) + " cm²") + o(hai("Trọng lượng nước", "Weight of water"), chu(RHO * G * k.hw * S, 2) + " N") +
-      o(hai("Áp suất khí trong cốc khi úp", "Air pressure in the upturned cup"), thung() ? "pₐ" : chu(k.p / 1000, 2) + " kPa");
+      o(hai("Áp suất ở đáy cốc khi úp", "Pressure at the cup bottom when upturned"), thung() ? "pₐ" : chu(k.p / 1000, 2) + " kPa");
     let t;
     if (pha === 0) t = hai("Rót nước vào cốc, đặt tấm bìa lên miệng cốc rồi bấm Lật ngược cốc. Tay chỉ cầm cốc, không giữ tấm bìa.", "Pour water into the cup, lay a card on top and press Turn the cup over. The hand holds only the cup, not the card.");
     else if (pha === 1) t = hai("Lật nhanh cốc, giữ tấm bìa áp sát miệng cốc trong lúc lật.", "Turn the cup over quickly, keeping the card flat against the mouth while turning.");
     else if (thung()) t = hai("Đáy cốc thủng nên không khí lọt vào, áp suất trên mặt nước bằng áp suất khí quyển. Nước và tấm bìa rơi xuống khay.", "The cup has a hole, so air gets in and the pressure above the water equals the outside air pressure. The water and the card fall into the tray.");
+    else if (f() >= 0.999) t = hai("Tấm bìa không rơi. Cốc đầy nước, không có khí nên nước không tụt xuống; áp suất ở đáy cốc chỉ còn pₐ − ρgh = " + chu(k.p / 1000, 2) + " kPa. Áp suất khí quyển bên dưới đẩy tấm bìa lên, giữ cả cốc nước.", "The card does not fall. The cup is full and holds no air, so the water does not slip; the pressure at the bottom of the cup is only pₐ − ρgh = " + chu(k.p / 1000, 2) + " kPa. The air pressure below pushes the card up and holds the whole cup of water.");
     else t = hai("Tấm bìa không rơi. Nước chỉ tụt xuống khoảng " + chu(k.d * 1000, 3) + " mm làm khí trong cốc giãn ra, áp suất giảm còn " + chu(k.p / 1000, 2) + " kPa. Áp suất khí quyển bên dưới đẩy tấm bìa lên, giữ cả cốc nước.", "The card does not fall. The water slips down only about " + chu(k.d * 1000, 3) + " mm, the air in the cup expands and its pressure drops to " + chu(k.p / 1000, 2) + " kPa. The air pressure below pushes the card up and holds the whole cup of water.");
     $("kq").innerHTML = t;
   }
