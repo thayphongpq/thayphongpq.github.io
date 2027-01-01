@@ -187,6 +187,7 @@
     { ten: "Thang nhiệt độ Celsius, Kelvin, Fahrenheit", lop: "12", bai: "Bài 3", tep: "vl12-thang-nhiet-do.html", anh: "thang-nhiet-do.svg" },
     { ten: "Đun nóng nước đá – nhiệt dung riêng, nhiệt nóng chảy, nhiệt hoá hơi", lop: "12", bai: "Bài 4–6", tep: "vl12-chuyen-the.html", anh: "chuyen-the.svg" },
     { ten: "Đun nước và dầu bằng hai bếp giống nhau – nhiệt dung riêng", lop: "12", bai: "Bài 4", tep: "vl12-nuoc-va-dau.html", anh: "nuoc-va-dau.svg" },
+    { ten: "Bóng bay chứa nước hơ trên nến không vỡ", lop: "12", bai: "Bài 4", tep: "vl12-bong-nuoc-nen.html", anh: "bong-nuoc-nen.svg" },
     { ten: "Thực hành: nhiệt lượng kế, oát kế – đo c, λ, L", lop: "12", bai: "Bài 4, 5, 6", tep: "vl12-nhiet-luong-ke.html", anh: "nhiet-luong-ke.svg" },
     { ten: "Chuyển động Brown", lop: "12", bai: "Bài 8", tep: "vl12-chuyen-dong-brown.html", anh: "chuyen-dong-brown.svg" },
     { ten: "Định luật Boyle và định luật Charles (khí lí tưởng)", lop: "12", bai: "Bài 9–10", tep: "vl12-khi-li-tuong.html", anh: "khi-li-tuong.svg" },
