@@ -9,15 +9,16 @@
   const cv = $("cv"), cd = $("cd");
   let ctx = MP.ve(cv, W, H), ctd = MP.ve(cd, 640, 240), truoc = performance.now();
   let y1, y2, v1, v2, t, chay = false, bat = false, hMax, vet, tl = 60, tlDich = 60, vaCham = null;
+  const RB = function () { return $("lon").value === "tn" ? R2 : $("lon").value === "da" ? 0.11 : R1; };
   const h = function () { return +$("h").value; }, e = function () { return +$("e").value; }, bl = function () { return BONG[$("lon").value]; };
-  function datLai() { y1 = h(); y2 = h() + 2 * R1 + 0.004; v1 = 0; v2 = 0; t = 0; chay = false; bat = false; hMax = 0; vet = [[0, y1, y2]]; vaCham = null; tlDich = (H - 80) / Math.max(1.5, h() + 0.6); }
+  function datLai() { y1 = h(); y2 = h() + 2 * RB() + 0.004; v1 = 0; v2 = 0; t = 0; chay = false; bat = false; hMax = 0; vet = [[0, y1, y2]]; vaCham = null; tlDich = (H - 80) / Math.max(1.5, h() + 0.6); }
   function buoc(dt) {
     const m1 = bl().m;
     v1 -= G * dt; v2 -= G * dt; y1 += v1 * dt; y2 += v2 * dt;
     if (y1 < 0 && v1 < 0) { v1 = -e() * v1; y1 = 0; }
     if (y2 < 0 && v2 < 0) { v2 = -e() * v2; y2 = 0; }
-    if (y2 < y1 + 2 * R1 && v2 < v1) { const P = m1 * v1 + M2 * v2, a = (P + M2 * e() * (v2 - v1)) / (m1 + M2), b = (P + m1 * e() * (v1 - v2)) / (m1 + M2);
-      if (!bat) vaCham = { truoc: v2, sau: b, v1t: v1 }; v1 = a; v2 = b; bat = true; y2 = y1 + 2 * R1; }
+    if (y2 < y1 + 2 * RB() && v2 < v1) { const P = m1 * v1 + M2 * v2, a = (P + M2 * e() * (v2 - v1)) / (m1 + M2), b = (P + m1 * e() * (v1 - v2)) / (m1 + M2);
+      if (!bat) vaCham = { truoc: v2, sau: b, v1t: v1 }; v1 = a; v2 = b; bat = true; y2 = y1 + 2 * RB(); }
     if (bat && y2 > hMax) hMax = y2;
     t += dt;
   }
@@ -44,8 +45,8 @@
     if (hMax > 0) { c.strokeStyle = "#2f9e44"; c.beginPath(); c.moveTo(60, DAT - hMax * tl); c.lineTo(W - 10, DAT - hMax * tl); c.stroke(); c.setLineDash([]); c.fillStyle = "#2f9e44"; c.font = "700 13px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("cao nhất ", "highest ") + chu(hMax, 2) + " m", 64, DAT - hMax * tl - 6); }
     c.setLineDash([]); c.fillStyle = "#1971c2"; c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left"; c.fillText(MP.t("độ cao thả h", "drop height h"), 64, DAT - h() * tl - 6);
     // bóng lớn (vẽ theo toạ độ đáy bóng)
-    const cx = 330, r1 = Math.max(6, R1 * tl), r2 = Math.max(3, R2 * tl), b = bl();
-    const yc1 = DAT - (y1 + R1) * tl, yc2 = DAT - (y2 + R2) * tl;
+    const cx = 330, b = bl(), r1 = Math.max($("lon").value === "tn" ? 8 : 24, RB() * tl), r2 = Math.max(8, R2 * tl);
+    const yc1 = DAT - y1 * tl - r1, yc2 = yc1 - r1 - Math.max(0, y2 - y1 - 2 * RB()) * tl - r2;
     const g1 = c.createRadialGradient(cx - r1 * 0.35, yc1 - r1 * 0.35, r1 * 0.1, cx, yc1, r1); g1.addColorStop(0, "#fff"); g1.addColorStop(0.25, b.mau); g1.addColorStop(1, "#495057");
     c.fillStyle = g1; c.beginPath(); c.arc(cx, yc1, r1, 0, 7); c.fill();
     if ($("lon").value === "ro") { c.strokeStyle = "rgba(33,37,41,.6)"; c.lineWidth = 1.2; c.beginPath(); c.moveTo(cx - r1, yc1); c.lineTo(cx + r1, yc1); c.moveTo(cx, yc1 - r1); c.lineTo(cx, yc1 + r1); c.stroke(); c.lineWidth = 1; }
