@@ -75,7 +75,7 @@
     MP.doThi(c, { x: 60, y: 16, w: 556, h: 180 }, { xMin: 0, xMax: tM, yMin: -1.6, yMax: 0.1, tenX: "t (ms)", tenY: MP.t("vị trí (m), gốc ở tay", "position (m), zero at the hand"), soLeY: 1 },
       [{ diem: vet.map(function (q) { return [q[0], -q[1]]; }), mau: "#7048e8", day: 2.5 }, { diem: vet.map(function (q) { return [q[0], -q[2]]; }), mau: "#e8590c", day: 2.5 }, { diem: vet.map(function (q) { return [q[0], -q[3]]; }), mau: "#212529", day: 2, net: [5, 4] }]);
     c.font = "12px 'Be Vietnam Pro', Arial"; c.textAlign = "left";
-    [["#7048e8", MP.t("đầu trên", "top")], ["#e8590c", MP.t("đầu dưới", "bottom")], ["#212529", MP.t("khối tâm", "centre of mass")]].forEach(function (d, i) { c.fillStyle = d[0]; c.fillRect(470, 150 + i * 16, 14, 3); c.fillText(d[1], 490, 155 + i * 16); });
+    [["#7048e8", MP.t("đầu trên", "top")], ["#e8590c", MP.t("đầu dưới", "bottom")], ["#212529", MP.t("khối tâm", "centre of mass")]].forEach(function (d, i) { c.fillStyle = d[0]; c.fillRect(440, 34 + i * 16, 14, 3); c.fillText(d[1], 460, 39 + i * 16); });
   }
   function capNhat() {
     $("cham-ra").textContent = "×" + $("cham").value;
