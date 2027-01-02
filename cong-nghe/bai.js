@@ -16,8 +16,8 @@
   if (q.get("khbd")) {
     var hd = function (ten, mt, nd, sp, th) { return "<h3>" + ten + "</h3><table><tr><th>Mục tiêu</th><td>" + mt + "</td></tr><tr><th>Nội dung</th><td>" + nd + "</td></tr><tr><th>Sản phẩm</th><td>" + sp + "</td></tr><tr><th>Tổ chức thực hiện</th><td>" + th + "</td></tr></table>"; };
     goc.innerHTML = '<div class="thanh"><a href="' + ve + '">‹ Công nghệ ' + lop + '</a><a href="bai.html?b=' + ma + '">▶ Vào dạy</a><button type="button" id="in">In / Lưu PDF</button></div>' +
-      '<div class="khbd"><h1>KẾ HOẠCH BÀI DẠY<br>' + esc(khoi.ten.toUpperCase()) + "<br>Bài " + so + ". " + esc(bai.ten.toUpperCase()) + "</h1><p><i>" + esc(chuong.ten) + "</i> · Thời lượng: 1–2 tiết (điều chỉnh theo phân phối chương trình của trường).</p>" +
-      "<h2>I. MỤC TIÊU</h2><h3>1. Kiến thức</h3><ul>" + bai.y.map(function (y) { return "<li>Trình bày được: " + esc(muc(y).charAt(0).toLowerCase() + muc(y).slice(1)) + ".</li>"; }).join("") + "</ul>" +
+      '<div class="khbd"><h1>KẾ HOẠCH BÀI DẠY<br>' + esc(khoi.ten.toUpperCase()) + "<br>Bài " + so + ". " + esc(bai.ten.toUpperCase()) + "</h1><p><i>" + esc(chuong.ten) + "</i> · Thời lượng: " + (bai.tiet ? bai.tiet + " tiết (theo kế hoạch dạy học của tổ)" : "1–2 tiết") + ".</p>" +
+      "<h2>I. MỤC TIÊU</h2><h3>1. Kiến thức (yêu cầu cần đạt)</h3><ul>" + (bai.yc || bai.y.map(function (y) { return "Trình bày được: " + muc(y).charAt(0).toLowerCase() + muc(y).slice(1) + "."; })).map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + "</ul>" +
       "<h3>2. Năng lực</h3><ul><li>Năng lực công nghệ: nhận thức công nghệ, giao tiếp công nghệ (đọc, trình bày bằng thuật ngữ, sơ đồ), sử dụng và đánh giá công nghệ.</li><li>Năng lực chung: tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo.</li><li>Năng lực số: tìm kiếm, đánh giá thông tin trên Internet; sử dụng mô phỏng, công cụ AI có trách nhiệm (kiểm chứng kết quả, ghi nguồn).</li></ul>" +
       "<h3>3. Phẩm chất</h3><ul><li>Chăm chỉ, trách nhiệm, trung thực; có ý thức an toàn lao động và bảo vệ môi trường.</li></ul>" +
       "<h2>II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU</h2><ul><li>Bài giảng trình chiếu của Góc Lý Tin (bai.html?b=" + ma + "), máy chiếu.</li>" + (mp ? "<li>Mô phỏng: " + esc(mp.ten) + ".</li>" : "") + "<li>Hình ảnh, video, vật mẫu thực tế liên quan; phiếu học tập.</li></ul>" +
@@ -34,7 +34,7 @@
   /* Mỗi slide: { html, buoc } – buoc là số phần tử .an sẽ hiện lần lượt khi bấm. */
   var sl = [];
   sl.push({ cls: "bia", html: '<div class="nhan">' + esc(khoi.ten) + "</div><h1>Bài " + so + ". " + esc(bai.ten) + "</h1><p>" + esc(chuong.ten) + '</p><p class="goc-duoi">Góc Lý Tin · bấm chuột hoặc phím → để tiếp tục</p>' });
-  sl.push({ html: "<h2>Mục tiêu bài học</h2><ul>" + bai.y.map(function (y) { return '<li class="an">' + esc(muc(y)) + "</li>"; }).join("") + "</ul>" });
+  sl.push({ html: "<h2>Mục tiêu bài học</h2><ul>" + (bai.yc || bai.y.map(muc)).map(function (y) { return '<li class="an">' + esc(y) + "</li>"; }).join("") + "</ul>" });
   sl.push({ html: '<div class="nhan">Khởi động</div><h2>Em nghĩ sao?</h2><p class="to">' + esc(bai.hoi[0][0]) + '</p><div class="dap an">Gợi ý: ' + esc(bai.hoi[0][1]) + "</div>" });
   bai.y.forEach(function (y, i) {
     var p = y.split(/;\s+/);

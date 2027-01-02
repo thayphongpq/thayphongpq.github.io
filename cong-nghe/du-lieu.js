@@ -476,3 +476,107 @@ const CONG_NGHE = {
  ] }
 ] }
 };
+
+/* Số tiết và yêu cầu cần đạt theo kế hoạch dạy học năm học 2026–2027 của tổ Tin – Công nghệ (Phụ lục 1, 3). */
+const CN_PPCT = {
+"10": { 1: [2, "Nêu được các khái niệm khoa học, kĩ thuật, công nghệ và mối liên hệ giữa chúng.|Mô tả được mối quan hệ giữa công nghệ với tự nhiên, con người và xã hội."],
+ 2: [2, "Trình bày được khái niệm, cấu trúc của hệ thống kĩ thuật."],
+ 3: [4, "Kể tên được một số công nghệ phổ biến.|Tóm tắt được nội dung cơ bản của một số công nghệ phổ biến."],
+ 4: [4, "Trình bày được bản chất của một số công nghệ mới.|Phát biểu được hướng ứng dụng của một số công nghệ mới."],
+ 5: [2, "Giải thích được các tiêu chí cơ bản trong đánh giá công nghệ.|Đánh giá được một số sản phẩm công nghệ phổ biến."],
+ 6: [2, "Tóm tắt được nội dung cơ bản, vai trò, đặc điểm của các cuộc cách mạng công nghiệp."],
+ 7: [2, "Trình bày được yêu cầu, triển vọng, thông tin chính về thị trường lao động của một số ngành nghề kĩ thuật, công nghệ; đánh giá được sự phù hợp của bản thân với những ngành nghề đó."],
+ 8: [2, "Trình bày được khái niệm, vai trò của bản vẽ kĩ thuật.|Mô tả được các tiêu chuẩn trình bày bản vẽ kĩ thuật."],
+ 9: [4, "Trình bày được khái niệm hình chiếu vuông góc, các loại hình chiếu vuông góc.|Phân tích được phương pháp và vẽ được hình chiếu vuông góc của vật thể đơn giản."],
+ 10: [2, "Trình bày được khái niệm hình cắt, mặt cắt và ứng dụng của chúng.|Phân tích được phương pháp và vẽ được hình cắt, mặt cắt của vật thể đơn giản."],
+ 11: [4, "Trình bày được khái niệm, thông số và các loại hình chiếu trục đo.|Vẽ được hình chiếu trục đo của vật thể đơn giản."],
+ 12: [2, "Trình bày được đặc điểm các loại hình chiếu phối cảnh.|Vẽ được hình chiếu phối cảnh một điểm tụ của vật thể đơn giản."],
+ 13: [2, "Trình bày được quy định biểu diễn ren, nhận dạng được ren trên bản vẽ; đọc được bản vẽ chi tiết có ren.|Vẽ được hình biểu diễn quy ước ren của vật thể."],
+ 14: [3, "Lập và đọc được bản vẽ chi tiết đơn giản.|Đọc được bản vẽ lắp của vật thể đơn giản."],
+ 15: [3, "Trình bày được khái niệm, ứng dụng, các loại bản vẽ xây dựng.|Lập và đọc được bản vẽ xây dựng đơn giản."],
+ 16: [4, "Vẽ được một số hình biểu diễn của vật thể đơn giản với sự hỗ trợ của máy tính."],
+ 17: [2, "Trình bày được vai trò, ý nghĩa của hoạt động thiết kế kĩ thuật.|Mô tả được đặc điểm, tính chất của một số nghề nghiệp liên quan đến thiết kế."],
+ 18: [3, "Giải thích được quy trình thiết kế kĩ thuật; trình bày được công việc cụ thể của từng bước."],
+ 19: [2, "Phân tích được các yếu tố ảnh hưởng trong quá trình thiết kế kĩ thuật."],
+ 20: [2, "Nêu được các nguyên tắc thiết kế kĩ thuật."],
+ 21: [4, "Trình bày được các phương pháp, phương tiện hỗ trợ trong từng bước của quá trình thiết kế kĩ thuật."],
+ 22: [4, "Vận dụng được kiến thức về thiết kế kĩ thuật để thiết kế được một sản phẩm đơn giản."] },
+"11": { 1: [2, "Trình bày được khái niệm, vai trò, đặc điểm của cơ khí chế tạo.|Mô tả được các bước cơ bản trong quy trình chế tạo cơ khí."],
+ 2: [2, "Nhận biết được một số ngành nghề phổ biến trong lĩnh vực cơ khí chế tạo."],
+ 3: [2, "Trình bày được khái niệm cơ bản và phân loại các vật liệu cơ khí."],
+ 4: [2, "Mô tả được tính chất cơ bản, công dụng của vật liệu kim loại và hợp kim.|Nhận biết được tính chất của một số vật liệu kim loại phổ biến bằng phương pháp đơn giản."],
+ 5: [2, "Mô tả được tính chất cơ bản, công dụng của vật liệu phi kim loại.|Nhận biết được tính chất của một số vật liệu phi kim loại phổ biến bằng phương pháp đơn giản."],
+ 6: [2, "Mô tả được tính chất, công dụng của một số loại vật liệu mới."],
+ 7: [2, "Trình bày được khái niệm, phân loại phương pháp gia công cơ khí."],
+ 8: [2, "Tóm tắt được nội dung cơ bản của một số phương pháp gia công cơ khí."],
+ 9: [2, "Lập được quy trình công nghệ gia công một chi tiết đơn giản."],
+ 10: [4, "Gia công được một số chi tiết cơ khí đơn giản bằng phương pháp gia công cắt gọt."],
+ 11: [3, "Phân tích được các bước của quá trình sản xuất cơ khí."],
+ 12: [3, "Mô tả được dây chuyền sản xuất tự động hoá có sử dụng robot công nghiệp."],
+ 13: [2, "Nhận biết được mối quan hệ của cách mạng công nghiệp 4.0 với tự động hoá quá trình sản xuất."],
+ 14: [2, "Nhận thức được tầm quan trọng của an toàn lao động và bảo vệ môi trường trong sản xuất cơ khí."],
+ 15: [2, "Trình bày được cấu tạo, vai trò của từng bộ phận của hệ thống cơ khí động lực.|Kể tên được một số máy móc thường gặp thuộc cơ khí động lực."],
+ 16: [2, "Nhận biết được một số ngành nghề phổ biến liên quan đến cơ khí động lực."],
+ 17: [2, "Trình bày được khái niệm, phân loại động cơ đốt trong."],
+ 18: [4, "Giải thích được nguyên lí làm việc của động cơ đốt trong.|Giải thích được ý nghĩa một số thông số kĩ thuật cơ bản của động cơ đốt trong."],
+ 19: [3, "Mô tả được cấu tạo và nguyên lí làm việc của các cơ cấu trong động cơ đốt trong.|Nêu được nhiệm vụ và mô tả cấu tạo của thân máy, nắp máy."],
+ 20: [6, "Mô tả được cấu tạo và giải thích được nguyên lí làm việc của các hệ thống trong động cơ đốt trong."],
+ 21: [2, "Trình bày được vai trò của ô tô trong đời sống và sản xuất.|Mô tả được cấu tạo chung của ô tô."],
+ 22: [2, "Trình bày được cấu tạo và hoạt động của các bộ phận chính của hệ thống truyền lực.|Nhận biết được ý nghĩa của việc sử dụng đúng cách, bảo dưỡng định kì hệ thống truyền lực."],
+ 23: [2, "Trình bày được cấu tạo, nguyên lí làm việc của bánh xe và hệ thống treo.|Nhận biết được nội dung cơ bản về sử dụng, bảo dưỡng bánh xe và hệ thống treo."],
+ 24: [2, "Trình bày được cấu tạo, nguyên lí hoạt động của hệ thống lái.|Nhận biết được nội dung cơ bản về sử dụng, bảo dưỡng hệ thống lái."],
+ 25: [3, "Trình bày được cấu tạo, nguyên lí hoạt động của hệ thống phanh thường gặp.|Nhận biết được nội dung cơ bản về sử dụng, bảo dưỡng hệ thống phanh và sử dụng ô tô an toàn."] },
+"12": { 1: [2, "Trình bày được khái niệm kĩ thuật điện.|Tóm tắt được vị trí, vai trò và triển vọng phát triển của kĩ thuật điện trong sản xuất và đời sống."],
+ 2: [2, "Nhận biết được một số ngành nghề thuộc lĩnh vực kĩ thuật điện."],
+ 3: [3, "Trình bày được khái niệm và nguyên lí tạo ra dòng điện xoay chiều ba pha.|Mô tả được cách nối nguồn, tải ba pha.|Xác định được các thông số hiệu dụng của mạch ba pha đối xứng."],
+ 4: [2, "Vẽ và mô tả được cấu trúc chung và vai trò của từng thành phần trong hệ thống điện quốc gia."],
+ 5: [2, "Trình bày được nội dung cơ bản về các phương pháp sản xuất điện năng chủ yếu (thuỷ điện, nhiệt điện, điện hạt nhân, điện gió, điện mặt trời).|Trình bày được ưu điểm và hạn chế của mỗi phương pháp."],
+ 6: [2, "Mô tả được cấu trúc chung, các thiết bị và vai trò của chúng trong mạng điện sản xuất quy mô nhỏ."],
+ 7: [2, "Vẽ và trình bày được sơ đồ, các thông số kĩ thuật của mạng điện hạ áp dùng trong sinh hoạt."],
+ 8: [3, "Vẽ và mô tả được cấu trúc chung của hệ thống điện trong gia đình.|Vẽ được sơ đồ nguyên lí và sơ đồ lắp đặt của hệ thống điện trong gia đình."],
+ 9: [3, "Trình bày được chức năng và thông số kĩ thuật của một số thiết bị điện phổ biến trong gia đình.|Xác định được thông số kĩ thuật cho thiết bị đóng cắt, bảo vệ, truyền dẫn điện."],
+ 10: [4, "Thiết kế và lắp đặt được một mạch điều khiển điện đơn giản trong gia đình."],
+ 11: [2, "Trình bày được khái niệm, biện pháp và thực hiện được một số biện pháp an toàn điện."],
+ 12: [2, "Trình bày được khái niệm, biện pháp và thực hiện được một số biện pháp tiết kiệm điện năng."],
+ 13: [2, "Trình bày được khái niệm kĩ thuật điện tử.|Tóm tắt được vị trí, vai trò và triển vọng phát triển của kĩ thuật điện tử."],
+ 14: [2, "Nhận biết được một số ngành nghề thuộc lĩnh vực kĩ thuật điện tử.|Kể tên và mô tả được một số dịch vụ phổ biến có ứng dụng kĩ thuật điện tử."],
+ 15: [2, "Vẽ được kí hiệu, trình bày được công dụng và thông số kĩ thuật của điện trở, tụ điện, cuộn cảm.|Nhận biết, đọc số liệu kĩ thuật, lựa chọn, kiểm tra được điện trở, tụ điện, cuộn cảm."],
+ 16: [2, "Vẽ được kí hiệu, trình bày được công dụng và thông số kĩ thuật của diode, transistor và IC.|Nhận biết, đọc số liệu kĩ thuật, lựa chọn, kiểm tra được diode, transistor và IC."],
+ 17: [2, "Lắp ráp, kiểm tra được một mạch điện tử đơn giản dùng các linh kiện điện tử cơ bản."],
+ 18: [2, "Trình bày được nội dung cơ bản về tín hiệu và một số mạch xử lí tín hiệu của điện tử tương tự."],
+ 19: [3, "Trình bày được kí hiệu, nguyên lí làm việc và ứng dụng cơ bản của mạch khuếch đại thuật toán."],
+ 20: [2, "Lắp ráp và kiểm tra được một mạch điện tử ứng dụng khuếch đại thuật toán."],
+ 21: [2, "Trình bày được nội dung cơ bản về tín hiệu số.|Vẽ kí hiệu, trình bày được công dụng và nhận biết được một số cổng logic cơ bản."],
+ 22: [3, "Trình bày được nội dung cơ bản về một số mạch xử lí tín hiệu trong điện tử số."],
+ 23: [2, "Lắp ráp, kiểm tra được mạch điện tử số đơn giản dùng các cổng logic cơ bản."],
+ 24: [2, "Trình bày được khái niệm, phân loại và ứng dụng của vi điều khiển.|Vẽ và giải thích được sơ đồ chức năng của vi điều khiển."],
+ 25: [4, "Mô tả được cấu trúc, ứng dụng của một bo mạch lập trình vi điều khiển.|Mô tả được công cụ lập trình của bo mạch lập trình vi điều khiển."],
+ 26: [2, "Thiết kế, lắp ráp, kiểm tra được mạch điện tử ứng dụng dùng bo mạch lập trình vi điều khiển."] }
+};
+(function () {
+  /* bài dự án theo kế hoạch của tổ */
+  CONG_NGHE["10"].chuong[2].bai.push({ so: 22, ten: "Dự án: Thiết kế sản phẩm đơn giản", y: [
+    "Chọn một vấn đề thực tiễn nhỏ ở lớp, ở nhà (ví dụ giá để điện thoại, hộp bút, kệ sách mini) và xây dựng tiêu chí cho sản phẩm.",
+    "Tìm hiểu sản phẩm cùng loại, đề xuất nhiều giải pháp, chọn giải pháp tốt nhất theo tiêu chí.",
+    "Lập bản vẽ (vẽ tay hoặc CAD) và làm nguyên mẫu bằng vật liệu dễ kiếm (bìa cứng, gỗ mỏng, nhựa, in 3D).",
+    "Thử nghiệm, đánh giá theo tiêu chí, cải tiến; lập hồ sơ và trình bày sản phẩm trước lớp."
+  ], hoi: [["Tiêu chí của một chiếc giá để điện thoại có thể gồm những gì?", "Giữ chắc máy, góc nhìn phù hợp, gọn nhẹ, dễ làm, vật liệu rẻ, thẩm mĩ."], ["Nguyên mẫu không đứng vững khi đặt máy lên thì nhóm làm gì?", "Phân tích nguyên nhân (đế nhỏ, trọng tâm cao), sửa thiết kế rồi thử lại."]] });
+  var c3 = CONG_NGHE["11"].chuong[2].bai;
+  c3.push({ so: 10, ten: "Dự án: Chế tạo sản phẩm bằng phương pháp gia công cắt gọt", y: [
+    "Chọn sản phẩm đơn giản (ví dụ móc treo, giá đỡ, bu lông dài, tay nắm) và đọc hoặc lập bản vẽ chi tiết.",
+    "Chọn vật liệu, phôi và lập quy trình gia công: cắt phôi, khoan, giũa, tiện hoặc phay (theo thiết bị có ở trường).",
+    "Gia công theo quy trình, kiểm tra kích thước bằng thước cặp; tuân thủ nội quy an toàn: đeo kính, không đeo găng khi đứng máy quay, tắt máy khi đo.",
+    "Đánh giá sản phẩm theo kích thước, độ nhẵn, thẩm mĩ; báo cáo quá trình và bài học rút ra."
+  ], hoi: [["Vì sao không được đeo găng tay khi làm việc với máy khoan, máy tiện đang quay?", "Găng có thể bị cuốn vào trục quay, kéo tay vào máy gây tai nạn."], ["Sau khi gia công, dùng dụng cụ nào để kiểm tra kích thước?", "Thước cặp (hoặc panme khi cần chính xác hơn)."]] });
+  var ten = { "10-10": "Mặt cắt và hình cắt", "10-13": "Biểu diễn ren", "12-17": "Thực hành: Mạch phát hiện dòng điện trong dây dẫn", "12-19": "Mạch khuếch đại thuật toán", "11-23": "Bánh xe và hệ thống treo ô tô" };
+  Object.keys(CONG_NGHE).forEach(function (l) {
+    CONG_NGHE[l].chuong.forEach(function (c) {
+      c.bai.sort(function (a, b) { return a.so - b.so; });
+      c.bai.forEach(function (b) {
+        var p = CN_PPCT[l] && CN_PPCT[l][b.so];
+        if (p) { b.tiet = p[0]; b.yc = p[1].split("|"); }
+        if (ten[l + "-" + b.so]) b.ten = ten[l + "-" + b.so];
+      });
+    });
+  });
+})();

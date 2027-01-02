@@ -1864,7 +1864,7 @@
         k.chuong.map(function (c) {
           return khoi(c.ten, '<ul class="ds ds--bg">' + c.bai.map(function (b) {
             const mp = b.mp && CN_MP[b.mp];
-            return '<li class="mau-cn cn-bai"><span class="ds__loai">Bài ' + b.so + '</span><span class="ds__ten"><b>' + esc(b.ten) + "</b></span>" +
+            return '<li class="mau-cn cn-bai"><span class="ds__loai">Bài ' + b.so + '</span><span class="ds__ten"><b>' + esc(b.ten) + "</b>" + (b.tiet ? '<span class="phu"> · ' + b.tiet + " tiết</span>" : "") + "</span>" +
               '<span class="ds__de"><a class="nut-de nut-day" href="cong-nghe/bai.html?b=' + phu + "-" + b.so + '">▶ Vào dạy</a>' +
               '<a class="nut-de" href="cong-nghe/bai.html?b=' + phu + "-" + b.so + '&khbd=1">📘 KHBD</a>' +
               (mp ? '<a class="nut-de" href="cong-nghe/' + esc(mp.tep) + '">Mô phỏng</a>' : "") + "</span>" +
