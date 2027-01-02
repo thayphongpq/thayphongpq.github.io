@@ -56,15 +56,17 @@
       if (!co(X, Y, Z + 1)) da([f(X, Y, Z + 1), f(X + 1, Y, Z + 1), f(X + 1, Y + 1, Z + 1), f(X, Y + 1, Z + 1)], "#fef3c7");
     });
     // mũi tên hướng nhìn
-    muiTen(P(W / 2, -2.2, H / 2, ox, oy, s), P(W / 2, -0.4, H / 2, ox, oy, s), "#dc2626", "A: chiếu đứng");
+    muiTen(P(W / 2, -3, H / 2, ox, oy, s), P(W / 2, -0.4, H / 2, ox, oy, s), "#dc2626", "A: chiếu đứng");
     muiTen(P(W / 2, D / 2, H + 2, ox, oy, s), P(W / 2, D / 2, H + 0.3, ox, oy, s), "#2563eb", "B: chiếu bằng");
-    muiTen(P(-2.2, D / 2, H / 2, ox, oy, s), P(-0.4, D / 2, H / 2, ox, oy, s), "#16a34a", "C: chiếu cạnh");
+    muiTen(P(-3, D / 2, H / 2, ox, oy, s), P(-0.4, D / 2, H / 2, ox, oy, s), "#16a34a", "C: chiếu cạnh");
   }
   function muiTen(a, b, mau, chu) {
     c.strokeStyle = mau; c.fillStyle = mau; c.lineWidth = 3; c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke();
     var g = Math.atan2(b[1] - a[1], b[0] - a[0]); c.beginPath(); c.moveTo(b[0], b[1]);
     c.lineTo(b[0] - 14 * Math.cos(g - 0.4), b[1] - 14 * Math.sin(g - 0.4)); c.lineTo(b[0] - 14 * Math.cos(g + 0.4), b[1] - 14 * Math.sin(g + 0.4)); c.fill();
-    c.font = "bold 15px Segoe UI, Arial"; c.fillText(chu, a[0] - 40, a[1] - 8);
+    c.font = "bold 15px Segoe UI, Arial"; var w = c.measureText(chu).width;
+    if (Math.abs(a[0] - b[0]) < 5) c.fillText(chu, a[0] - w / 2, a[1] - 8);
+    else c.fillText(chu, a[0] > b[0] ? a[0] + 6 : a[0] - w - 6, a[1] + 6);
   }
   function ve() {
     c.clearRect(0, 0, cv.width, cv.height);
