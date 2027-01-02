@@ -1694,6 +1694,7 @@
           "<h2>" + esc(THU_MUC[c].ten) + "</h2><p>" + esc(THU_MUC[c].moTa) + '</p><span class="phu">' + demBai(c) + "</span>" +
           '<span class="thu-muc__vao">Vào thư mục ›</span></a>';
       }).join("") + "</div>" +
+      '<p class="phu"><a href="casio-580vnx.html"><b>Bấm máy Casio fx-580VN X cho bài Vật lí ›</b></a> SOLVE, CALC, hằng số, hồi quy, số phức tổng hợp dao động.</p>' +
       (LO.length ? khoi("Lộ trình ôn luyện", '<ol class="lo-trinh">' + LO.map(function (b) { return "<li><h3>" + esc(b.buoc) + "</h3><p>" + esc(b.moTa) + "</p></li>"; }).join("") + "</ol>") : "");
   }
   // Video có trường "nhom" (ví dụ chữa đề luyện thi) hiện thành khối riêng dưới các chuyên đề.
