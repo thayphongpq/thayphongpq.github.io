@@ -290,7 +290,7 @@ const CONG_NGHE = {
     "Cấu tạo: vô lăng, trục lái, cơ cấu lái, dẫn động lái (thanh kéo, khớp).",
     "Trợ lực lái (thuỷ lực hoặc điện) giúp đánh lái nhẹ.",
     "Yêu cầu: quay vòng ổn định, an toàn, lái nhẹ."
-  ], hoi: [["Trợ lực lái có tác dụng gì?", "Giảm lực người lái phải tác dụng lên vô lăng."], ["Kể các bộ phận chính của hệ thống lái.", "Vô lăng, trục lái, cơ cấu lái, dẫn động lái."]] },
+  ], hoi: [["Trợ lực lái có tác dụng gì?", "Giảm lực người lái phải tác dụng lên vô lăng."], ["Kể các bộ phận chính của hệ thống lái.", "Vô lăng, trục lái, cơ cấu lái, dẫn động lái."]], mp: "cn11-lai" },
   { so: 25, ten: "Hệ thống phanh và an toàn khi tham gia giao thông", y: [
     "Nhiệm vụ: giảm tốc độ, dừng xe, giữ xe đứng yên.",
     "Phanh dẫn động thuỷ lực, khí nén; cơ cấu phanh tang trống, phanh đĩa.",
