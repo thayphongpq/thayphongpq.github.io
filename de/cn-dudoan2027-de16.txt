@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 16
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Điện thoại thông minh kết hợp nhiều công nghệ; công nghệ nào giúp nó nhận dạng khuôn mặt người dùng?
+A. Công nghệ đúc.
+*B. Trí tuệ nhân tạo kết hợp cảm biến hình ảnh.
+C. Công nghệ hàn.
+D. Công nghệ luyện kim.
+Lời giải: Nhận dạng khuôn mặt dùng camera và thuật toán AI.
+
+Câu 2. Kĩ thuật viên công nghệ khác kĩ sư ở chỗ thường
+*A. trực tiếp lắp đặt, vận hành, bảo dưỡng thiết bị.
+B. chỉ nghiên cứu lí thuyết.
+C. không làm việc với máy móc.
+D. chỉ làm quản lí tài chính.
+Lời giải: Phân biệt vai trò nghề nghiệp.
+
+Câu 3. Khung tên trên bản vẽ kĩ thuật thường đặt ở
+A. góc trên bên trái.
+*B. góc dưới bên phải.
+C. chính giữa bản vẽ.
+D. mặt sau tờ giấy.
+Lời giải: Quy ước trình bày bản vẽ.
+
+Câu 4. Để biểu diễn hình dạng bên trong của một chiếc ống lót đối xứng, nên dùng
+A. chỉ hình chiếu bằng.
+*B. hình cắt một nửa hoặc hình cắt toàn bộ.
+C. hình chiếu phối cảnh.
+D. không cần biểu diễn.
+Lời giải: Hình cắt thể hiện phần rỗng bên trong.
+
+Câu 5. Một phương pháp tìm ý tưởng thiết kế bằng cách nhiều người cùng đưa ra ý kiến tự do, không phê phán ngay là
+*A. động não (brainstorming).
+B. đúc khuôn.
+C. tiện.
+D. mô phỏng CNC.
+Lời giải: Kĩ thuật động não.
+
+Câu 6. Đồng thau là hợp kim của đồng với
+A. thiếc.
+*B. kẽm.
+C. sắt.
+D. cacbon.
+Lời giải: Đồng thau = Cu + Zn; đồng thanh = Cu + Sn (và nguyên tố khác).
+
+Câu 7. Mài là phương pháp gia công thường dùng để
+A. tạo phôi lớn.
+*B. gia công tinh, đạt độ chính xác và độ nhẵn bề mặt cao.
+C. nối hai chi tiết.
+D. đúc vật liệu lỏng.
+Lời giải: Mài là gia công tinh.
+
+Câu 8. Vai trò của cảm biến trong robot công nghiệp là
+A. cung cấp năng lượng.
+*B. thu nhận thông tin về môi trường và vị trí để bộ điều khiển xử lí.
+C. trang trí.
+D. bôi trơn khớp.
+Lời giải: Cảm biến là đầu vào thông tin.
+
+Câu 9. Hành trình pít-tông là
+*A. quãng đường pít-tông đi được giữa hai điểm chết.
+B. số vòng quay của trục khuỷu.
+C. thể tích buồng cháy.
+D. đường kính xi lanh.
+Lời giải: S = 2R.
+
+Câu 10. Trong động cơ 4 kì, kì nạp kết thúc khi pít-tông tới
+A. ĐCT.
+*B. ĐCD.
+C. giữa xi lanh.
+D. buồng cháy.
+Lời giải: Kì nạp: pít-tông đi từ ĐCT xuống ĐCD.
+
+Câu 11. Cơ cấu phân phối khí có nhiệm vụ
+*A. đóng, mở các cửa nạp, cửa thải đúng thời điểm.
+B. đốt cháy nhiên liệu.
+C. làm mát xi lanh.
+D. truyền mô men ra bánh xe.
+Lời giải: Nhiệm vụ cơ cấu phân phối khí.
+
+Câu 12. Lọc dầu trong hệ thống bôi trơn có tác dụng
+A. tăng áp suất dầu lên vô hạn.
+*B. giữ lại cặn bẩn, mạt kim loại trong dầu.
+C. làm nóng dầu.
+D. trộn dầu với xăng.
+Lời giải: Lọc giữ dầu sạch.
+
+Câu 13. Bộ phận đàn hồi trong hệ thống treo có thể là
+*A. lò xo, nhíp lá, thanh xoắn.
+B. má phanh.
+C. bugi.
+D. trục các đăng.
+Lời giải: Các loại bộ phận đàn hồi.
+
+Câu 14. Hiện tượng "bó phanh" (bánh xe bị khoá cứng khi phanh gấp) nguy hiểm vì
+A. xe dừng quá chậm.
+*B. xe bị trượt lết, mất khả năng điều khiển hướng.
+C. phanh nóng quá nhanh.
+D. tăng lực bám của lốp.
+Lời giải: Bánh bị khoá, lốp trượt, không lái được; ABS khắc phục.
+
+Câu 15. Mạng điện hạ áp dùng trong sinh hoạt ở nông thôn thường lấy điện từ
+*A. trạm biến áp phân phối hạ từ 22 kV (hoặc 35 kV) xuống 0,4 kV.
+B. trực tiếp đường dây 500 kV.
+C. pin mặt trời của từng hộ bắt buộc.
+D. máy phát điện gia đình.
+Lời giải: Lưới trung áp qua trạm hạ áp xuống 0,4 kV.
+
+Câu 16. Trong mạch điện ba pha, dây trung tính có màu quy ước thường là
+A. đỏ.
+*B. xanh lam (xanh dương).
+C. xanh lá sọc vàng.
+D. trắng sọc đen.
+Lời giải: Dây trung tính thường màu xanh lam; xanh lá sọc vàng là dây bảo vệ.
+
+Câu 17. Thông số kĩ thuật "tiết diện 2,5 mm²" ghi trên dây điện cho biết
+*A. diện tích mặt cắt lõi dây dẫn.
+B. chiều dài dây.
+C. điện áp định mức.
+D. màu vỏ dây.
+Lời giải: Tiết diện lõi quyết định dòng điện cho phép.
+
+Câu 18. Đồ dùng điện có vỏ kim loại đặt ở nơi ẩm ướt (máy giặt, bình nóng lạnh) cần
+A. không cần bảo vệ gì thêm.
+*B. được nối đất và lắp thiết bị chống dòng rò.
+C. cắm vào ổ cắm nối dài nhiều thiết bị.
+D. lắp công tắc trên dây trung tính.
+Lời giải: Nơi ẩm nguy cơ rò điện cao.
+
+Câu 19. Tụ điện trong mạch có tác dụng "ngăn một chiều, cho xoay chiều" được ứng dụng để
+A. chỉnh lưu.
+*B. ghép tầng, lọc tín hiệu xoay chiều khỏi thành phần một chiều.
+C. ổn định nhiệt độ.
+D. phát sáng.
+Lời giải: Tụ ghép tầng chỉ cho tín hiệu xoay chiều qua.
+
+Câu 20. IC (mạch tích hợp) được chia thành hai loại chính là
+*A. IC tương tự và IC số.
+B. IC xanh và IC đỏ.
+C. IC cơ khí và IC điện.
+D. IC một chân và IC hai chân.
+Lời giải: Phân loại theo tín hiệu xử lí.
+
+Câu 21. Mạch khuếch đại thuật toán làm việc trong mạch khuếch đại đảo nhờ có
+A. hồi tiếp dương.
+*B. hồi tiếp âm qua điện trở R_ht từ đầu ra về đầu vào đảo.
+C. không có điện trở.
+D. nối tắt đầu ra với nguồn.
+Lời giải: Hồi tiếp âm giữ hệ số khuếch đại ổn định.
+
+Câu 22. Cổng logic cơ bản nào có một đầu vào?
+A. AND.
+B. OR.
+*C. NOT.
+D. NAND.
+Lời giải: Cổng NOT có một đầu vào.
+
+Câu 23. Mạch đếm sản phẩm trên băng chuyền thường nhận tín hiệu từ
+A. loa.
+*B. cảm biến (hồng ngoại, quang) phát hiện sản phẩm đi qua.
+C. công tơ điện.
+D. bugi.
+Lời giải: Mỗi sản phẩm đi qua tạo một xung đếm.
+
+Câu 24. Khi lập trình Arduino điều khiển LED theo ánh sáng, nếu muốn LED chỉ bật/tắt (không điều chỉnh độ sáng) thì dùng lệnh
+A. analogWrite.
+*B. digitalWrite.
+C. analogRead.
+D. Serial.begin.
+Lời giải: digitalWrite chỉ có hai mức HIGH/LOW.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ và môi trường:
+a) Rác thải điện tử chứa kim loại nặng cần được thu gom, xử lí đúng cách. (Đ)
+b) Công nghệ năng lượng tái tạo góp phần giảm phát thải khí nhà kính. (Đ)
+c) Mọi công nghệ mới đều không có tác động tiêu cực. (S)
+d) Đánh giá công nghệ cần xem xét tiêu chí môi trường. (Đ)
+Lời giải:
+**a) Đúng.** Tránh ô nhiễm đất, nước.
+**b) Đúng.** Thay thế nhiên liệu hoá thạch.
+**c) Sai.** Công nghệ nào cũng cần đánh giá mặt trái.
+**d) Đúng.** Môi trường là một tiêu chí đánh giá.
+
+Câu 2. Một động cơ 4 kì có đường kính xi lanh D = 60 mm, hành trình S = 70 mm.
+a) Bán kính quay trục khuỷu là 35 mm. (Đ)
+b) Thể tích công tác của một xi lanh xấp xỉ 198 cm³. (Đ)
+c) Thể tích công tác không phụ thuộc vào hành trình pít-tông. (S)
+d) Tăng hành trình pít-tông (giữ D) thì thể tích công tác tăng. (Đ)
+Lời giải:
+**a) Đúng.** R = S/2 = 35 mm.
+**b) Đúng.** V = π·(3 cm)²·7 cm ≈ 197,9 cm³.
+**c) Sai.** V_ct = (πD²/4)·S tỉ lệ với S.
+**d) Đúng.** Theo công thức trên.
+
+Câu 3. Tải gồm 3 bếp điện giống nhau 2,2 kW – 220 V dùng trong bếp ăn tập thể, mắc vào lưới 380/220 V.
+a) Mỗi bếp phải mắc vào điện áp 220 V, tức giữa một dây pha và dây trung tính. (Đ)
+b) Ba bếp mắc thành hình sao có dây trung tính, mỗi pha một bếp. (Đ)
+c) Dòng điện trên mỗi dây pha khoảng 17,3 A. (S)
+d) Tổng công suất tiêu thụ là 6,6 kW. (Đ)
+Lời giải:
+**a) Đúng.** Điện áp định mức 220 V.
+**b) Đúng.** Nối sao phân đều tải.
+**c) Sai.** I = 2200/220 = 10 A; nối sao I_d = I_p = 10 A.
+**d) Đúng.** 3 × 2,2 = 6,6 kW.
+
+Câu 4. Về khuếch đại và điện tử tương tự:
+a) Mạch khuếch đại làm tăng biên độ tín hiệu. (Đ)
+b) Tín hiệu tương tự chỉ có hai mức 0 và 1. (S)
+c) Micro biến âm thanh thành tín hiệu điện tương tự. (Đ)
+d) Loa biến tín hiệu điện thành âm thanh. (Đ)
+Lời giải:
+**a) Đúng.** Chức năng của mạch khuếch đại.
+**b) Sai.** Đó là tín hiệu số.
+**c) Đúng.** Micro là bộ chuyển đổi âm – điện.
+**d) Đúng.** Loa là bộ chuyển đổi điện – âm.
