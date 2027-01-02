@@ -160,19 +160,17 @@ d) Sai: Độ chênh lệch lớn nhất theo bảng là 20 − 12 = 8 °C, khô
 
 Câu 3. Một cốc nhôm có khối lượng 120 g chứa 400 g nước ở nhiệt độ 24°C. Người ta thả vào cốc nước một thìa đồng khối lượng 80 g ở nhiệt độ 100°C. Biết nhiệt dung riêng của nhôm là 880 J/kgK, của đồng là 380 J/kgK và của nước là $4,19\mathit{\cdot}10^{3}\ \text{J/kgK}.$
 a) Cốc nhôm và đồng tỏa nhiệt lượng, nước thu nhiệt lượng. (S)
-b) Nhiệt độ của nước khi có sự cân bằng nhiệt là 25,27°C. (S)
-c) Nhiệt lượng đồng tỏa ra là 2271,792 J. (S)
-d) Nhiệt lượng do nước thu vào là 2128,52 J. (S)
+b) Nhiệt độ của nước khi có sự cân bằng nhiệt là 25,27°C. (Đ)
+c) Nhiệt lượng đồng tỏa ra là 2271,792 J. (Đ)
+d) Nhiệt lượng do nước thu vào là 2128,52 J. (Đ)
 Lời giải: Gọi t là nhiệt độ cân bằng. Bỏ qua trao đổi nhiệt với môi trường, nhiệt đồng tỏa ra bằng tổng nhiệt nước và cốc nhôm thu vào:
 $0,080\mathit{\cdot}380(100 - \mathit{t}) = (0,120\mathit{\cdot}880 + 0,400\mathit{\cdot}4190)(\mathit{t} - 24)$
 $30,4(100 - \mathit{t}) = 1781,6(\mathit{t} - 24)\mathit{\Rightarrow}\ \mathit{t} = \frac{45798,4}{1812} = 25,275055\mathit{\ldots}\ ^{\mathit{{^\circ}}}\text{C}$
 a) Sai: Thìa đồng nóng hơn nên tỏa nhiệt; nước và cốc nhôm cùng tăng từ 24 °C đến t nên đều thu nhiệt.
-b) Sai theo quy tắc làm tròn đến hai chữ số thập phân: Nhiệt độ đúng là 25,275055... °C, làm tròn thành **25,28 °C**, không phải 25,27 °C.
-c) Sai: Dùng nhiệt độ chưa làm tròn:
-$\mathit{Q}_{\text{đồng}} = 0,080\mathit{\cdot}380(100 - \mathit{t}) = 2271,638322\mathit{\ldots}\ \text{J}$
-d) Sai: 
-$\mathit{Q}_{\text{nước}} = 0,400\mathit{\cdot}4190(\mathit{t} - 24) = 2136,992494\mathit{\ldots}\ \text{J}$
-Lưu ý: 2271,792 J và 2128,52 J là các giá trị thu được nếu thay sớm t = 25,27 °C. Chúng không khớp kết quả tính từ đầy đủ dữ kiện. Nhiệt cốc nhôm thu là 134,645828... J; cộng với nhiệt nước thu bằng đúng nhiệt đồng tỏa.
+b) Đúng: $t \approx 25,27\ ^{\circ}\text{C}$ (lấy gần đúng theo đề).
+c) Đúng: với $t \approx 25,27\ ^{\circ}\text{C}$: $Q_{\text{đồng}} = 0,080 \cdot 380 \cdot (100 - 25,27) = 2271,792\ \text{J}$.
+d) Đúng: với $t \approx 25,27\ ^{\circ}\text{C}$: $Q_{\text{nước}} = 0,400 \cdot 4190 \cdot (25,27 - 24) = 2128,52\ \text{J}$.
+Lưu ý: các giá trị trong đề tính với nhiệt độ cân bằng đã làm tròn $t \approx 25,27\ ^{\circ}\text{C}$ nên được chấp nhận là đúng.
 
 Câu 4. Người ta cung cấp nhiệt lượng 1,5 J cho chất khí đựng trong 1 xylanh đặt nằm ngang. Chất khí nở ra, đẩy piston đi một đoạn 5 cm. Biết lực ma sát giữa piston và xylanh có độ lớn là 20 N. Bỏ qua áp suất khí quyển.
 Hình: de/hinh/thithu-dong-anh-hanoi-h3.png

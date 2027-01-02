@@ -166,11 +166,11 @@ Câu 3. Hình bên mô tả thí nghiệm làm tan chảy đá bằng nguồn n�
 Hình: de/hinh/thithu-le-xoay-phutho-h4.png
 a) Trong $5\mathit{phút}$ đầu tiên, do chưa bật nguồn điện nên nội năng của nước đá không đổi. (S)
 b) Sau khi bật nguồn, khối lượng của nước đá đã tan do nhận nhiệt từ nguồn trong $5\mathit{phút}$ là $20\mathit{\ g}$. (S)
-c) Nhiệt nóng chảy riêng của nước đá tính ra trong thí nghiệm trên là $318,75\mathit{\ k}$J. (S)
+c) Nhiệt nóng chảy riêng của nước đá tính ra trong thí nghiệm trên là $318,75\ \text{kJ/kg}$. (Đ)
 d) Biết giá trị nhiệt nóng chảy riêng của nước đá được ghi nhận là $333\mathit{\ kJ/kg}$. Sai lệch của kết quả thí nghiệm so với giá trị đã được ghi nhận là $4,82\mathit{\%}$. (S)
 Lời giải: a) Sai: Đá vẫn nhận nhiệt từ môi trường và một phần đá nóng chảy, nên nội năng của phần chất trong thí nghiệm thay đổi.
 b) Sai: Số chỉ 20 g là lượng nước cộng dồn. Trong 5 phút tiếp theo, nước chảy thêm $20 - 2 = 18\ \text{ }g.$ Trừ tiếp 2 g do môi trường (cùng thời gian), phần do nguồn điện là 16 g.
-c) Sai: Theo $Q = m\lambda,$ $\lambda = 17 \cdot 300/0,016 = 318750\ \text{J}\text{/}\text{kg} = 318,75\ \text{kJ}\text{/}\text{kg}.$ Đại lượng này phải có đơn vị kJ/kg.
+c) Đúng: Theo $Q = m\lambda,$ $\lambda = 17 \cdot 300/0,016 = 318750\ \text{J}\text{/}\text{kg} = 318,75\ \text{kJ}\text{/}\text{kg}.$
 d) Sai: Sai lệch phần trăm là $\frac{|318,75 - 333|}{333} \cdot 100\% \approx 4,28\%,$ làm tròn một chữ số thập phân được 4,3%.
 
 Câu 4. Hình vẽ bên dưới biểu diễn hệ thống làm mát của động cơ ô tô. Trong một lần thử nghiệm hệ thống này, các số liệu được thống kê ở bảng bên dưới. Cho rằng, khi nhiên liệu bị đốt cháy hoàn toàn thì $30\mathit{\%}$ nhiệt năng từ nhiên liệu sẽ chuyển hóa thành cơ năng có ích.
