@@ -311,7 +311,7 @@
       const khac = dsTNThat.filter(function (x) { return x !== t && x.lop === t.lop; });
       return '<a class="quay-lai" href="#/thi-nghiem-thuc-te">‹ Thí nghiệm thực tế</a>' + dauMuc(t.ten, "Vật lý " + t.lop + " · " + t.tenBai) +
         (t.tenEn ? '<p class="xem__mota">' + esc(t.tenEn) + "</p>" : "") +
-        '<div class="khung-tn"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(t.yt) + '" title="' + esc(t.ten) + '" allowfullscreen></iframe></div>' +
+        '<div class="khung-tn"><iframe src="' + linkNhung(esc(t.yt), docPhuDe() === "vi" ? "vi" : "en") + '" title="' + esc(t.ten) + '" allowfullscreen></iframe></div>' +
         '<p class="phu">Nguồn: ' + esc(t.nguon) + '. Video mở từ YouTube; xem nội dung gốc trên kênh của tác giả.</p>' +
         '<div class="hang-nut"><a class="nut" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + esc(t.yt) + '">Mở trên YouTube ↗</a>' +
         (/^vl1[012]-bai\d+$/.test(t.tep) ? '<a class="nut nut--phu" href="bai-giang/' + esc(t.tep) + '.html">Xem bài giảng ›</a>' : "") + "</div>" +
