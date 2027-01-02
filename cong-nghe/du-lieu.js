@@ -191,7 +191,7 @@ const CONG_NGHE = {
     "Rèn, dập: dùng ngoại lực làm kim loại biến dạng dẻo; không làm thay đổi khối lượng vật liệu.",
     "Hàn hồ quang tay: nhiệt hồ quang điện làm nóng chảy que hàn và mép chi tiết.",
     "Tiện: phôi quay tròn, dao tịnh tiến; gia công mặt trụ, mặt côn, ren. Phay: dao quay, phôi tịnh tiến."
-  ], hoi: [["Khi tiện, chuyển động chính là chuyển động nào?", "Chuyển động quay tròn của phôi."], ["Hàn hồ quang dùng nguồn nhiệt nào?", "Nhiệt của hồ quang điện."]] },
+  ], hoi: [["Khi tiện, chuyển động chính là chuyển động nào?", "Chuyển động quay tròn của phôi."], ["Hàn hồ quang dùng nguồn nhiệt nào?", "Nhiệt của hồ quang điện."]], mp: "cn11-may-tien" },
   { so: 9, ten: "Quy trình công nghệ gia công chi tiết", y: [
     "Quy trình công nghệ: các bước gia công theo thứ tự để tạo ra chi tiết.",
     "Các bước: nghiên cứu bản vẽ → chọn phôi → lập quy trình (nguyên công) → gia công → kiểm tra.",

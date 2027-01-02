@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Tiện trục trên máy tiện | Góc Lý - Tin</title><link rel="stylesheet" href="mp.css?v=3"></head>
+<body><header><a href="../#/cong-nghe/11">‹ Công nghệ 11</a><h1>Tiện trục trên máy tiện – Công nghệ 11 · Bài 8, 10</h1></header>
+<main><div class="hop"><canvas id="cv" width="1000" height="340"></canvas>
+<div class="dk"><label>Tốc độ trục chính n: <input id="n" type="range" min="100" max="2000" step="50" value="600"> <b id="nv"></b></label>
+<label>Chiều sâu cắt t: <select id="t"><option value="0.5">0,5 mm</option><option value="1" selected>1 mm</option><option value="2">2 mm</option></select></label>
+<label>Lượng chạy dao s: <select id="s"><option value="0.1">0,1 mm/vòng</option><option value="0.2" selected>0,2 mm/vòng</option><option value="0.4">0,4 mm/vòng</option></select></label></div>
+<div class="dk"><button id="chay">Chạy dao một lượt</button> <button id="moi" class="tat">Phôi mới Ø40</button></div>
+<p class="ky" id="kq"></p>
+<p class="phu">Chuyển động cắt chính là chuyển động quay của phôi; chuyển động tiến là dao chạy dọc trục. Tốc độ cắt v = π·D·n/1000 (m/phút), D tính bằng mm. Mỗi lượt cắt với chiều sâu t làm đường kính giảm 2t. Lượng chạy dao nhỏ cho bề mặt nhẵn hơn nhưng mất thời gian hơn.</p></div></main>
+<script src="mp-may-tien.js?v=1"></script></body></html>
