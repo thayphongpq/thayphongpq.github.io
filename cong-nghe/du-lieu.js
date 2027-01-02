@@ -352,7 +352,7 @@ const CONG_NGHE = {
     "Mỗi mạch nhánh có thiết bị bảo vệ riêng.",
     "Thiết bị đóng cắt: công tắc, aptomat; bảo vệ: cầu chì, aptomat, thiết bị chống dòng rò (RCD/RCCB).",
     "Nối đất vỏ thiết bị kim loại để an toàn."
-  ], hoi: [["Vì sao nên chia hệ thống điện nhà thành nhiều mạch nhánh?", "Để khi một nhánh sự cố chỉ ngắt nhánh đó, dễ sửa chữa và an toàn."], ["Thiết bị nào ngắt điện khi có dòng rò qua người?", "Thiết bị chống dòng rò (RCD, RCCB, ELCB)."]] },
+  ], hoi: [["Vì sao nên chia hệ thống điện nhà thành nhiều mạch nhánh?", "Để khi một nhánh sự cố chỉ ngắt nhánh đó, dễ sửa chữa và an toàn."], ["Thiết bị nào ngắt điện khi có dòng rò qua người?", "Thiết bị chống dòng rò (RCD, RCCB, ELCB)."]], mp: "cn12-dien-nha" },
   { so: 9, ten: "Thiết bị điện trong hệ thống điện gia đình", y: [
     "Aptomat (cầu dao tự động): tự ngắt khi quá tải hoặc ngắn mạch; chọn theo dòng định mức.",
     "Công tắc: đóng, cắt mạch đèn; công tắc hai cực dùng cho mạch cầu thang (đèn đảo chiều).",
@@ -372,7 +372,7 @@ const CONG_NGHE = {
     "Dòng điện xoay chiều trên khoảng 10 mA qua người đã gây nguy hiểm.",
     "Biện pháp: cách điện, nối đất bảo vệ, dùng RCD, dụng cụ an toàn (găng, ủng cách điện).",
     "Sơ cứu: ngắt nguồn điện hoặc tách nạn nhân bằng vật cách điện, rồi hô hấp nhân tạo nếu cần, gọi cấp cứu 115."
-  ], hoi: [["Bước đầu tiên khi cứu người bị điện giật?", "Ngắt nguồn điện hoặc tách nạn nhân khỏi nguồn bằng vật cách điện khô."], ["Nối đất vỏ máy giặt để làm gì?", "Khi rò điện, dòng điện đi xuống đất, giảm nguy hiểm cho người chạm vào."]] },
+  ], hoi: [["Bước đầu tiên khi cứu người bị điện giật?", "Ngắt nguồn điện hoặc tách nạn nhân khỏi nguồn bằng vật cách điện khô."], ["Nối đất vỏ máy giặt để làm gì?", "Khi rò điện, dòng điện đi xuống đất, giảm nguy hiểm cho người chạm vào."]], mp: "cn12-dien-nha" },
   { so: 12, ten: "Tiết kiệm điện năng", y: [
     "Điện năng tiêu thụ: A = P·t (kWh).",
     "Dùng thiết bị hiệu suất cao (đèn LED, nhãn năng lượng 5 sao, máy có inverter).",
