@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 41
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ nào sau đây góp phần giảm phát thải khí nhà kính?
+*A. Sản xuất điện từ năng lượng mặt trời, gió.
+B. Đốt than làm điện.
+C. Đốt rác ngoài trời.
+D. Dùng xe cũ nhả khói đen.
+Lời giải: Năng lượng tái tạo.
+
+Câu 2. Khi đánh giá công nghệ, cần xem xét tác động đến
+*A. kinh tế, xã hội, môi trường.
+B. chỉ màu sắc.
+C. chỉ tên gọi.
+D. chỉ kích thước.
+Lời giải: Tiêu chí đánh giá công nghệ.
+
+Câu 3. Khổ giấy A3 có kích thước
+*A. 420 × 297 mm.
+B. 297 × 210 mm.
+C. 841 × 594 mm.
+D. 210 × 148 mm.
+Lời giải: Khổ A3.
+
+Câu 4. Mặt cắt được dùng để biểu diễn
+*A. hình dạng tiết diện vuông góc của một phần vật thể.
+B. toàn bộ mặt ngoài.
+C. khung tên.
+D. bảng kê.
+Lời giải: Công dụng mặt cắt.
+
+Câu 5. Sản phẩm thân thiện môi trường cần
+*A. dùng vật liệu tái chế được, tiết kiệm năng lượng.
+B. khó tái chế.
+C. tốn nhiều năng lượng.
+D. thải chất độc.
+Lời giải: Thiết kế xanh.
+
+Câu 6. Gang xám có đặc điểm
+*A. giòn, đúc tốt, chịu nén tốt, dùng làm thân máy.
+B. dẻo như đồng.
+C. dẫn điện tốt nhất.
+D. không chứa cacbon.
+Lời giải: Tính chất gang xám.
+
+Câu 7. Đồ gá trong gia công cơ khí dùng để
+*A. định vị và kẹp chặt phôi chính xác.
+B. đo nhiệt độ.
+C. làm mát dao.
+D. sơn chi tiết.
+Lời giải: Công dụng đồ gá.
+
+Câu 8. Một ưu điểm của robot công nghiệp là
+*A. làm việc liên tục, lặp lại chính xác.
+B. cần nghỉ ngơi như người.
+C. không lập trình được.
+D. chỉ làm một lần rồi hỏng.
+Lời giải: Ưu điểm robot.
+
+Câu 9. Động cơ đốt trong trên ô tô được phân loại theo cách bố trí xi lanh gồm
+*A. thẳng hàng, chữ V, đối đỉnh.
+B. xăng và điêzen.
+C. 2 kì và 4 kì.
+D. làm mát nước và gió.
+Lời giải: Phân loại theo bố trí xi lanh.
+
+Câu 10. Ở động cơ 2 kì, cửa quét có nhiệm vụ
+*A. đưa hoà khí từ các te lên xi lanh, đẩy khí thải ra.
+B. đánh lửa.
+C. làm mát.
+D. đo nhiệt độ.
+Lời giải: Vai trò cửa quét.
+
+Câu 11. Đỉnh pít-tông là bộ phận
+*A. trực tiếp chịu áp lực và nhiệt độ của khí cháy.
+B. lắp xéc măng dầu duy nhất.
+C. nối với bánh xe.
+D. chứa dầu.
+Lời giải: Cấu tạo pít-tông.
+
+Câu 12. Nước làm mát nên dùng
+*A. dung dịch làm mát chuyên dụng (có chất chống đông, chống gỉ).
+B. nước biển.
+C. xăng.
+D. dầu ăn.
+Lời giải: Dung dịch làm mát.
+
+Câu 13. Khi lốp xe bị mòn hết gai, nguy cơ lớn nhất là
+*A. trượt bánh, mất bám đường khi trời mưa.
+B. xe tiết kiệm xăng hơn.
+C. xe êm hơn.
+D. phanh tốt hơn.
+Lời giải: An toàn lốp.
+
+Câu 14. Điều khiển tự động nhiệt độ lò sấy cần
+*A. cảm biến nhiệt độ, bộ điều khiển, cơ cấu chấp hành (điện trở nhiệt).
+B. chỉ công tắc tay.
+C. chỉ bóng đèn.
+D. chỉ quạt.
+Lời giải: Cấu trúc hệ điều khiển.
+
+Câu 15. Một mạng ba pha có U_p = 127 V thì U_d xấp xỉ
+A. 127 V.
+*B. 220 V.
+C. 380 V.
+D. 73 V.
+Lời giải: U_d = √3·127 ≈ 220 V.
+
+Câu 16. Mục đích của việc liên kết hệ thống điện các vùng là
+*A. hỗ trợ nhau, cung cấp điện ổn định, tin cậy.
+B. tăng mất điện.
+C. giảm độ tin cậy.
+D. không có tác dụng.
+Lời giải: Vai trò hệ thống điện hợp nhất.
+
+Câu 17. Trong mạng điện trong nhà, aptomat tổng được lắp
+*A. ở đầu đường dây vào nhà, sau công tơ.
+B. ở cuối mỗi bóng đèn.
+C. trong ổ cắm.
+D. trên mái nhà.
+Lời giải: Vị trí aptomat tổng.
+
+Câu 18. Giờ cao điểm dùng điện thường vào
+*A. buổi tối và một phần buổi sáng.
+B. nửa đêm về sáng.
+C. giờ nghỉ trưa ngày lễ.
+D. không có giờ cao điểm.
+Lời giải: Phụ tải cao điểm.
+
+Câu 19. Tụ điện có kí hiệu 104 có điện dung
+*A. 100 nF (0,1 μF).
+B. 104 pF.
+C. 10 μF.
+D. 1 nF.
+Lời giải: 10 × 10⁴ pF = 100 000 pF = 100 nF.
+
+Câu 20. Transistor PNP dẫn khi
+*A. cực B có điện áp thấp hơn cực E khoảng 0,6–0,7 V.
+B. cực B cao hơn cực E.
+C. không cấp nguồn.
+D. cực C hở.
+Lời giải: Điều kiện dẫn transistor PNP.
+
+Câu 21. Mạch lặp điện áp (voltage follower) có hệ số khuếch đại bằng
+*A. 1.
+B. 0.
+C. −1.
+D. vô cùng.
+Lời giải: U_ra = U_vào.
+
+Câu 22. Biểu thức A·A' bằng
+*A. 0.
+B. 1.
+C. A.
+D. A'.
+Lời giải: Định luật bù.
+
+Câu 23. Mạch cộng nhị phân một bit (half adder) có hai đầu ra là
+*A. tổng (S) và số nhớ (C).
+B. hiệu và số mượn.
+C. tích và thương.
+D. A và B.
+Lời giải: Bộ cộng bán phần.
+
+Câu 24. Module rơ le 5 V ghép với Arduino dùng để
+*A. điều khiển đóng cắt thiết bị 220 V an toàn.
+B. đo nhiệt độ.
+C. hiển thị chữ.
+D. phát âm thanh.
+Lời giải: Ứng dụng rơ le.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về hình chiếu trục đo:
+a) Hình chiếu trục đo cho hình ảnh ba chiều trực quan. (Đ)
+b) Hình chiếu trục đo vuông góc đều có hệ số biến dạng ba trục bằng nhau. (Đ)
+c) Hình chiếu trục đo thay thế hoàn toàn hình chiếu vuông góc trong chế tạo. (S)
+d) Hình chiếu trục đo giúp người đọc dễ hình dung vật thể. (Đ)
+Lời giải:
+**a) Đúng.** Hình ảnh trực quan.
+**b) Đúng.** p = q = r.
+**c) Sai.** Chế tạo dùng hình chiếu vuông góc có kích thước đầy đủ.
+**d) Đúng.** Công dụng.
+
+Câu 2. Về hệ thống nhiên liệu động cơ điêzen:
+a) Bơm cao áp tạo áp suất lớn cho nhiên liệu. (Đ)
+b) Vòi phun phun nhiên liệu tơi sương vào buồng cháy. (Đ)
+c) Nhiên liệu điêzen được đánh lửa bằng bugi. (S)
+d) Lọc nhiên liệu bảo vệ bơm và vòi phun khỏi cặn bẩn. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò bơm cao áp.
+**b) Đúng.** Vai trò vòi phun.
+**c) Sai.** Tự bốc cháy khi gặp không khí nén nóng.
+**d) Đúng.** Vai trò lọc.
+
+Câu 3. Tải ba pha gồm ba bàn là 220 V – 1100 W, mỗi pha một cái, nối sao vào lưới 380/220 V.
+a) Mỗi bàn là nhận điện áp 220 V. (Đ)
+b) Dòng điện qua mỗi bàn là 5 A. (Đ)
+c) Nếu nối tam giác, các bàn là vẫn làm việc đúng định mức. (S)
+d) Công suất tổng là 3,3 kW. (Đ)
+Lời giải:
+**a) Đúng.** Nối sao: U_p = 220 V.
+**b) Đúng.** 1100/220 = 5 A.
+**c) Sai.** Nối tam giác mỗi bàn là chịu 380 V, quá áp.
+**d) Đúng.** 3 × 1,1 = 3,3 kW.
+
+Câu 4. Về mạch cảm biến ánh sáng điều khiển đèn bằng Arduino:
+a) Quang trở mắc trong mạch phân áp nối vào chân tương tự. (Đ)
+b) Giá trị analogRead thay đổi theo cường độ ánh sáng. (Đ)
+c) Arduino đọc trực tiếp được điện trở của quang trở bằng digitalRead mà không cần phân áp. (S)
+d) Chương trình so sánh giá trị đọc với ngưỡng để bật đèn. (Đ)
+Lời giải:
+**a) Đúng.** Mạch phân áp.
+**b) Đúng.** Điện áp thay đổi.
+**c) Sai.** Vi điều khiển đọc điện áp, cần mạch phân áp và analogRead.
+**d) Đúng.** Logic điều khiển.

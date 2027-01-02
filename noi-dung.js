@@ -716,6 +716,8 @@ const DE_THI = [
   { ten: "Đề dự đoán TN THPT 2027 – Công nghệ (định hướng công nghiệp) – Đề số 37", mon: "Công nghệ", lop: "12", loai: "Thi thử TN THPT", tep: "de/cn-dudoan2027-de37.txt", thoiGian: 50, ngay: "2027-01-02" },
   { ten: "Đề dự đoán TN THPT 2027 – Công nghệ (định hướng công nghiệp) – Đề số 38", mon: "Công nghệ", lop: "12", loai: "Thi thử TN THPT", tep: "de/cn-dudoan2027-de38.txt", thoiGian: 50, ngay: "2027-01-02" },
   { ten: "Đề dự đoán TN THPT 2027 – Công nghệ (định hướng công nghiệp) – Đề số 39", mon: "Công nghệ", lop: "12", loai: "Thi thử TN THPT", tep: "de/cn-dudoan2027-de39.txt", thoiGian: 50, ngay: "2027-01-02" },
+  { ten: "Đề dự đoán TN THPT 2027 – Công nghệ (định hướng công nghiệp) – Đề số 40", mon: "Công nghệ", lop: "12", loai: "Thi thử TN THPT", tep: "de/cn-dudoan2027-de40.txt", thoiGian: 50, ngay: "2027-01-02" },
+  { ten: "Đề dự đoán TN THPT 2027 – Công nghệ (định hướng công nghiệp) – Đề số 41", mon: "Công nghệ", lop: "12", loai: "Thi thử TN THPT", tep: "de/cn-dudoan2027-de41.txt", thoiGian: 50, ngay: "2027-01-02" },
   { ten: "Đề dự đoán TN THPT 2027 – Tin học – Đề số 01", mon: "Tin học", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/tin-dudoan2027-de01.txt", thoiGian: 50, ngay: "2026-12-31" },
   { ten: "Đề dự đoán TN THPT 2027 – Tin học – Đề số 02", mon: "Tin học", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/tin-dudoan2027-de02.txt", thoiGian: 50, ngay: "2026-12-31" },
   { ten: "Đề dự đoán TN THPT 2027 – Tin học – Đề số 03", mon: "Tin học", lop: "12", loai: "Thi thử (chuyển từ Azota)", tep: "de/tin-dudoan2027-de03.txt", thoiGian: 50, ngay: "2026-12-31" },

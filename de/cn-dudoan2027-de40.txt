@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 40
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Điều nào sau đây thể hiện vai trò của công nghệ đối với kinh tế?
+*A. Tăng năng suất lao động, tạo ra sản phẩm mới.
+B. Giảm chất lượng cuộc sống.
+C. Làm chậm sản xuất.
+D. Tăng chi phí không cần thiết.
+Lời giải: Vai trò công nghệ.
+
+Câu 2. Công nghệ cắt gọt bằng máy phay dùng dao
+*A. nhiều lưỡi cắt quay tròn.
+B. một lưỡi đứng yên.
+C. không có lưỡi.
+D. bằng nhựa mềm.
+Lời giải: Đặc điểm dao phay.
+
+Câu 3. Khi đọc bản vẽ chi tiết, nội dung cần đọc đầu tiên là
+*A. khung tên.
+B. yêu cầu kĩ thuật.
+C. kích thước.
+D. hình biểu diễn.
+Lời giải: Trình tự đọc bản vẽ chi tiết.
+
+Câu 4. Hình cắt được kẻ gạch ở phần
+*A. vật thể bị mặt phẳng cắt đi qua.
+B. phía sau mặt phẳng cắt.
+C. không gian rỗng.
+D. khung tên.
+Lời giải: Quy ước kẻ gạch.
+
+Câu 5. Tiêu chí "dễ sử dụng" khi đánh giá sản phẩm nghĩa là
+*A. người dùng thao tác đơn giản, thuận tiện.
+B. cần chuyên gia mới dùng được.
+C. phải đọc tài liệu dài.
+D. nặng và cồng kềnh.
+Lời giải: Tiêu chí tiện dụng.
+
+Câu 6. Vật liệu nào dẫn điện tốt nhất trong các vật liệu sau?
+*A. Bạc.
+B. Sắt.
+C. Nhôm.
+D. Chì.
+Lời giải: Bạc có điện trở suất nhỏ nhất.
+
+Câu 7. Trong gia công, phôi là
+*A. vật liệu ban đầu trước khi gia công thành chi tiết.
+B. sản phẩm cuối cùng.
+C. dụng cụ cắt.
+D. máy gia công.
+Lời giải: Khái niệm phôi.
+
+Câu 8. Máy in 3D là thiết bị thuộc công nghệ
+*A. chế tạo bồi đắp (additive manufacturing).
+B. cắt gọt truyền thống.
+C. rèn.
+D. đúc áp lực.
+Lời giải: In 3D.
+
+Câu 9. Động cơ đốt trong dùng trên xe máy có dung tích phổ biến
+*A. 50–150 cm³.
+B. 5000 cm³.
+C. 10 lít.
+D. 1 cm³.
+Lời giải: Dung tích xe máy phổ thông.
+
+Câu 10. Ở động cơ 4 kì, kì duy nhất sinh công là
+*A. kì nổ (cháy – giãn nở).
+B. kì nạp.
+C. kì nén.
+D. kì thải.
+Lời giải: Kì sinh công.
+
+Câu 11. Cổ trục khuỷu được đỡ trên
+*A. ổ trục ở thân máy.
+B. nắp máy.
+C. pít-tông.
+D. xupap.
+Lời giải: Lắp trục khuỷu.
+
+Câu 12. Ống xả và bộ xúc tác thuộc hệ thống
+*A. thải khí.
+B. bôi trơn.
+C. làm mát.
+D. đánh lửa.
+Lời giải: Hệ thống nạp – thải.
+
+Câu 13. Khi phanh ô tô, động năng của xe chủ yếu chuyển thành
+*A. nhiệt năng ở cơ cấu phanh.
+B. điện năng ở ắc quy (với xe thường).
+C. quang năng.
+D. hoá năng.
+Lời giải: Ma sát phanh sinh nhiệt.
+
+Câu 14. Một kĩ thuật viên lắp đặt điện dân dụng thường làm việc
+*A. lắp đặt, sửa chữa mạng điện trong nhà.
+B. thiết kế máy bay.
+C. phẫu thuật.
+D. dạy nhạc.
+Lời giải: Nghề điện dân dụng.
+
+Câu 15. Tải ba pha nối sao không có dây trung tính chỉ nên dùng khi
+*A. tải đối xứng (như động cơ ba pha).
+B. tải chiếu sáng lệch pha.
+C. tải một pha.
+D. không bao giờ.
+Lời giải: Dây trung tính cần cho tải lệch.
+
+Câu 16. Điện áp hạ áp cung cấp cho nhà dân ở Việt Nam là
+*A. 220 V, 50 Hz.
+B. 110 V, 60 Hz.
+C. 380 V một pha.
+D. 12 V.
+Lời giải: Điện lưới dân dụng.
+
+Câu 17. Ổ cắm ba chấu có chấu thứ ba dùng để
+*A. nối đất bảo vệ.
+B. nối dây pha thứ hai.
+C. tăng điện áp.
+D. trang trí.
+Lời giải: Chấu nối đất.
+
+Câu 18. Dấu hiệu của ổ cắm tiếp xúc kém là
+*A. phích cắm nóng, có tia lửa, mùi khét.
+B. ổ cắm mát lạnh.
+C. đèn sáng ổn định.
+D. không có biểu hiện gì.
+Lời giải: Tiếp xúc kém sinh nhiệt.
+
+Câu 19. Dung kháng của tụ điện giảm khi
+*A. tần số tăng.
+B. tần số giảm.
+C. điện dung giảm.
+D. dòng một chiều.
+Lời giải: Z_C = 1/(2πfC).
+
+Câu 20. Loa điện động biến đổi
+*A. tín hiệu điện thành âm thanh.
+B. âm thanh thành điện.
+C. ánh sáng thành điện.
+D. nhiệt thành điện.
+Lời giải: Chức năng loa.
+
+Câu 21. Micro biến đổi
+*A. âm thanh thành tín hiệu điện.
+B. điện thành âm thanh.
+C. điện thành ánh sáng.
+D. cơ năng thành nhiệt năng.
+Lời giải: Chức năng micro.
+
+Câu 22. Với A = 1, B = 0, biểu thức Y = (A + B)' bằng
+A. 1.
+*B. 0.
+C. 2.
+D. không xác định.
+Lời giải: (1 + 0)' = 0.
+
+Câu 23. Số nhị phân 10000 bằng số thập phân
+A. 8.
+*B. 16.
+C. 32.
+D. 10.
+Lời giải: 2⁴ = 16.
+
+Câu 24. Màn hình LCD 16×2 ghép với Arduino hiển thị được
+*A. 2 dòng, mỗi dòng 16 kí tự.
+B. 16 dòng, mỗi dòng 2 kí tự.
+C. hình ảnh màu độ phân giải cao.
+D. video.
+Lời giải: Thông số LCD 16×2.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về mối ghép cơ khí:
+a) Mối ghép hàn là mối ghép cố định không tháo được. (Đ)
+b) Mối ghép then dùng để truyền mô men giữa trục và bánh răng. (Đ)
+c) Mối ghép ren không thể tháo ra. (S)
+d) Ổ lăn giúp giảm ma sát cho trục quay. (Đ)
+Lời giải:
+**a) Đúng.** Phân loại mối ghép.
+**b) Đúng.** Công dụng then.
+**c) Sai.** Mối ghép ren tháo được.
+**d) Đúng.** Công dụng ổ lăn.
+
+Câu 2. Về hệ thống khởi động và điện ô tô:
+a) Máy khởi động lấy điện từ ắc quy 12 V. (Đ)
+b) Máy phát điện nạp lại cho ắc quy khi động cơ chạy. (Đ)
+c) Ắc quy ô tô cung cấp điện xoay chiều 220 V. (S)
+d) Đèn báo ắc quy sáng khi máy nổ có thể do máy phát không nạp. (Đ)
+Lời giải:
+**a) Đúng.** Nguồn của máy khởi động.
+**b) Đúng.** Vai trò máy phát.
+**c) Sai.** Ắc quy là nguồn một chiều 12 V (hoặc 24 V).
+**d) Đúng.** Cảnh báo nạp.
+
+Câu 3. Một xưởng có động cơ ba pha 380 V, 7,5 kW, cos φ = 0,8, hiệu suất 100%.
+a) Công suất biểu kiến xấp xỉ 9,4 kVA. (Đ)
+b) Dòng điện dây xấp xỉ 14 A. (Đ)
+c) Nối động cơ vào lưới một pha 220 V vẫn chạy bình thường. (S)
+d) Cần aptomat ba pha phù hợp để bảo vệ. (Đ)
+Lời giải:
+**a) Đúng.** S = 7,5/0,8 ≈ 9,4 kVA.
+**b) Đúng.** I = 7500/(√3·380·0,8) ≈ 14,2 A.
+**c) Sai.** Động cơ ba pha cần nguồn ba pha.
+**d) Đúng.** Bảo vệ ba pha.
+
+Câu 4. Về tín hiệu tương tự và tín hiệu số:
+a) Tín hiệu tương tự biến thiên liên tục theo thời gian. (Đ)
+b) Tín hiệu số chỉ nhận các giá trị rời rạc. (Đ)
+c) Tín hiệu số luôn kém chống nhiễu hơn tín hiệu tương tự. (S)
+d) ADC chuyển tín hiệu tương tự thành tín hiệu số. (Đ)
+Lời giải:
+**a) Đúng.** Khái niệm.
+**b) Đúng.** Khái niệm.
+**c) Sai.** Tín hiệu số chống nhiễu tốt hơn.
+**d) Đúng.** Vai trò ADC.
