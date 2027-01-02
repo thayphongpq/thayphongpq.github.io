@@ -28,8 +28,8 @@
     c.strokeStyle = "#334155"; c.lineWidth = 8; c.beginPath(); c.moveTo(cx - xl - 4, top - 4); c.lineTo(cx - xl - 4, yPit(180) + 40); c.moveTo(cx + xl + 4, top - 4); c.lineTo(cx + xl + 4, yPit(180) + 40); c.stroke();
     c.fillStyle = "#475569"; c.fillRect(cx - xl - 8, top - 26, 2 * xl + 16, 22);
     /* xupap */
-    function xupap(x, mo, ten, mauV) { var h = mo * 16; c.fillStyle = mauV; c.fillRect(x - 3, top - 60 + h, 6, 40); c.beginPath(); c.moveTo(x - 20, top - 4 + h); c.lineTo(x + 20, top - 4 + h); c.lineTo(x + 6, top - 16 + h); c.lineTo(x - 6, top - 16 + h); c.fill(); c.fillStyle = "#0f172a"; c.font = "15px sans-serif"; c.fillText(ten + (mo > 0.02 ? " (mở)" : " (đóng)"), x - 45, top - 68); }
-    xupap(cx - 38, moNap(a), "Xupap nạp", "#2563eb"); xupap(cx + 38, moThai(a), "Xupap thải", "#78716c");
+    function xupap(x, mo, ten, mauV, lx) { var h = mo * 16; c.fillStyle = mauV; c.fillRect(x - 3, top - 60 + h, 6, 40); c.beginPath(); c.moveTo(x - 20, top - 4 + h); c.lineTo(x + 20, top - 4 + h); c.lineTo(x + 6, top - 16 + h); c.lineTo(x - 6, top - 16 + h); c.fill(); c.fillStyle = "#0f172a"; c.font = "15px sans-serif"; c.fillText(ten + (mo > 0.02 ? " (mở)" : " (đóng)"), lx, top - 68); }
+    xupap(cx - 38, moNap(a), "Xupap nạp", "#2563eb", cx - 200); xupap(cx + 38, moThai(a), "Xupap thải", "#78716c", cx + 30);
     /* bugi */
     c.fillStyle = "#1e293b"; c.fillRect(cx - 4, top - 44, 8, 22);
     var x720 = ((a % 720) + 720) % 720;
@@ -44,7 +44,7 @@
     c.fillStyle = "#1e293b"; c.beginPath(); c.arc(cx, cy, 16, 0, 7); c.fill();
     c.strokeStyle = "#94a3b8"; c.lineWidth = 1; c.setLineDash([4, 4]); c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke(); c.setLineDash([]);
     c.fillStyle = "#0f172a"; c.font = "14px sans-serif";
-    c.fillText("ĐCT", cx + xl + 14, yT - 20); c.fillText("ĐCD", cx + xl + 14, yPit(180) - 20);
+    c.strokeStyle = "#f59e0b"; c.setLineDash([6, 4]); c.beginPath(); c.moveTo(cx + xl + 6, yT - 25); c.lineTo(cx + xl + 30, yT - 25); c.moveTo(cx + xl + 6, yPit(180) - 25); c.lineTo(cx + xl + 30, yPit(180) - 25); c.stroke(); c.setLineDash([]); c.fillText("ĐCT", cx + xl + 34, yT - 20); c.fillText("ĐCD", cx + xl + 34, yPit(180) - 20);
     c.fillText("Pít-tông", cx - xl - 75, yp + 5); c.fillText("Thanh truyền", cx + 40, (yp + py) / 2); c.fillText("Trục khuỷu", cx - 40, cy + 40);
     /* đồ thị p theo góc 0–720 */
     var gx = 560, gy = 80, gw = 400, gh = 300, pm = 45;
