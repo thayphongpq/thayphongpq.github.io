@@ -148,10 +148,7 @@ b) Nếu nhiệt độ sôi và điều kiện môi trường tương tự trong
 c) Nếu bỏ qua mọi hao phí nhiệt ra môi trường, nhiệt hóa hơi riêng đo được có giá trị lớn hơn nhiệt hóa hơi riêng thực tế. (Đ)
 d) Công suất điện lớn hơn làm nhiệt độ sôi của nước trong cùng điều kiện áp suất tăng tương ứng. (S)
 Lời giải: a) Đúng: 
-b) Đúng: $\left{ \begin{aligned}
-& P_{1}t_{1} = m_{1}L + Q_{hp}
-& P_{2}t_{2} = m_{2}L + Q_{hp}
-\end{aligned} \right.\  \Rightarrow P_{1}t_{1} - P_{2}t_{2} = \left( m_{1} - m_{2} \right)L \Rightarrow L = \frac{P_{1}t_{1} - P_{2}t_{2}}{m_{1} - m_{2}}$
+b) Đúng: $\left\{ \begin{aligned} & P_{1}t_{1} = m_{1}L + Q_{hp} \\ & P_{2}t_{2} = m_{2}L + Q_{hp} \end{aligned} \right. \Rightarrow P_{1}t_{1} - P_{2}t_{2} = \left( m_{1} - m_{2} \right)L \Rightarrow L = \frac{P_{1}t_{1} - P_{2}t_{2}}{m_{1} - m_{2}}$
 c) Đúng: $Pt = mL_{thucte} + Q_{hp} \Rightarrow L_{thucte} = \frac{Pt - Q_{hp}}{m} < \frac{Pt}{m} = L_{đo}$
 d) Sai: Nhiệt độ sôi của một chất lỏng chỉ phụ thuộc vào bản chất của chất lỏng và áp suất tác dụng lên mặt thoáng của nó. Khi áp suất môi trường không đổi, nhiệt độ sôi của nước giữ nguyên (ở áp suất tiêu chuẩn $1\text{~atm}$ là $100^{\circ}\text{C}$), công suất điện lớn hơn chỉ làm tăng tốc độ sôi/hóa hơi chứ không làm thay đổi nhiệt độ sôi.
 

@@ -508,11 +508,12 @@ function gltChuong(lop, bai) {
   var v = GLT_VIDEO_THAT[tep];
   if (!v || !/^[A-Za-z0-9_-]{11}$/.test(v.yt)) return;
   var cot = document.querySelector(".luoi > section"); if (!cot) return;
-  var pd = "en"; try { if (localStorage.getItem("phu-de") === "vi") pd = "vi"; } catch (e) {} // phụ đề bật sẵn: tiếng Anh, hoặc tiếng Việt nếu học sinh đã chọn ở mục Video
+  var pd = "vi"; try { if (localStorage.getItem("phu-de") === "en") pd = "en"; } catch (e) {} // phụ đề bật sẵn: tiếng Việt nếu video có, không có thì YouTube hiện phụ đề mặc định (thường là tiếng Anh)
   var h = document.createElement("div"); h.className = "hop video-that";
   h.innerHTML = '<h2><span class="vi">Thí nghiệm thật</span><span class="en">Real experiment</span></h2>' +
     '<div class="vd-khung"><iframe loading="lazy" allowfullscreen title="' + v.ten.replace(/"/g, "&quot;") + '" src="https://www.youtube-nocookie.com/embed/' + v.yt + '?rel=0&cc_load_policy=1&cc_lang_pref=' + pd + '&hl=' + pd + '"></iframe></div>' +
     '<p class="vd-chu"><span class="vi">Video thí nghiệm thật đúng hiện tượng của mô phỏng này: </span><span class="en">A real experiment showing the same effect as this simulation: </span>' +
-    '<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + v.yt + '">' + v.ten.replace(/</g, "&lt;") + " ↗</a></p>";
+    '<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + v.yt + '">' + v.ten.replace(/</g, "&lt;") + " ↗</a></p>" +
+    '<p class="vd-chu vd-dich"><span class="vi">Chưa có phụ đề tiếng Việt? Bấm bánh răng ⚙ trên video → Phụ đề → Tự động dịch → Tiếng Việt.</span><span class="en">No Vietnamese subtitles? Tap the gear ⚙ on the video → Subtitles/CC → Auto-translate → Vietnamese.</span></p>';
   cot.appendChild(h);
 })();

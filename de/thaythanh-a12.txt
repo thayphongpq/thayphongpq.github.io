@@ -159,10 +159,7 @@ b) Quá trình BC: nhiệt độ giảm, thể tích tăng. (S)
 c) Quá trình CD: nhiệt độ giảm, thể tích giảm. (Đ)
 d) Quá trình DA: áp suất giảm, nhiệt độ giảm. (Đ)
 Lời giải: a) Sai: . $V^{- 1}$ giảm nên $V$ tăng
-b) Sai: $\frac{pV}{T} = const \Rightarrow \left{ \begin{aligned}
-& p \uparrow
-& V^{- 1} \downarrow \Rightarrow V \uparrow
-\end{aligned} \right.\ $ thì $T \uparrow$
+b) Sai: $\frac{pV}{T} = const \Rightarrow \left\{ \begin{aligned} & p \uparrow \\ & V^{- 1} \downarrow \Rightarrow V \uparrow \end{aligned} \right.$ thì $T \uparrow$
 c) Đúng: $V^{- 1} \uparrow \Rightarrow V \downarrow$ thì $T \downarrow$
 d) Đúng: $p \downarrow \Rightarrow T \downarrow$
 

@@ -143,10 +143,7 @@ b) Nhiệt độ ban đầu của nước đá là 0°C. (Đ)
 c) Nhiệt nóng chảy riêng của nước đá là ${3,345.10}^{5}\text{ }J/kg$. (S)
 d) Nhiệt dung riêng của nước là 4520 J/(kg.K). (Đ)
 Lời giải: a) Sai: Gọi thời gian nước đá tan hết là $\tau_{M}$
-$\left{ \begin{aligned}
-& P.\left( 720 - \tau_{M} \right) = mc.1,6
-& P.(840 - 720) = mc.(16,4 - 1,6)
-\end{aligned} \right.\  \Rightarrow \frac{720 - \tau_{M}}{840 - 720} = \frac{1,6}{16,4 - 1,6} \Rightarrow \tau_{M} \approx 707s$
+$\left\{ \begin{aligned} & P.\left( 720 - \tau_{M} \right) = mc.1,6 \\ & P.(840 - 720) = mc.(16,4 - 1,6) \end{aligned} \right. \Rightarrow \frac{720 - \tau_{M}}{840 - 720} = \frac{1,6}{16,4 - 1,6} \Rightarrow \tau_{M} \approx 707s$
 b) Đúng: Tại thời điểm ban đầu $\tau = 0\text{~s}$, nhiệt độ của nước đá là $0\ ^{\circ}\text{C}$.
 c) Sai: $P.\tau_{M} = m\lambda$ ⇒$\ 11,15.707 = 0,02.\lambda$ ⇒ $\lambda \approx {3,9.10}^{5}$ J/kg (hơi lệch so với thực tế)
 d) Đúng: $11,15.(840 - 720) = 0,02.c.(16,4 - 1,6)$ ⇒ $c \approx 4520$ J/(kg.K)

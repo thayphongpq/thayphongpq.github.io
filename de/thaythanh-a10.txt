@@ -154,10 +154,7 @@ c) Việc sử dụng hai giai đoạn đun với hai công suất khác nhau nh
 d) Nếu bỏ qua công suất hao phí ra môi trường và chỉ sử dụng số liệu của giai đoạn 1 thì giá trị nhiệt hóa hơi riêng L xác định được sẽ nhỏ hơn giá trị thực. (S)
 Lời giải: a) Đúng: Khi nước đã sôi đều ở áp suất chuẩn, nhiệt độ của nước được duy trì ổn định (khoảng $100^{\circ}\text{C}$). Khi đó, nhiệt lượng mà ấm cung cấp chỉ phục vụ cho quá trình chuyển thể (hóa hơi) và bù đắp phần hao phí tỏa ra môi trường, không còn thành phần nhiệt lượng làm tăng nhiệt độ của nước ($Q = mc\Delta T$).
 b) Sai: Trong quá trình đun sôi, nước hóa hơi làm khối lượng của hệ giảm dần theo thời gian, tức là $M_{1} < M_{0}$. Do đó, khối lượng nước đã hóa hơi trong giai đoạn 1 phải là: $\Delta m_{1} = M_{0} - M_{1}$
-c) Đúng: . Phương trình cân bằng nhiệt cho hai giai đoạn: $\left{ \begin{matrix}
-\left( P_{1} - P_{\text{hp}} \right)t_{1} = \left( M_{0} - M_{1} \right)L
-\left( P_{2} - P_{\text{hp}} \right)t_{2} = \left( M_{1} - M_{2} \right)L
-\end{matrix} \right.\ $
+c) Đúng: . Phương trình cân bằng nhiệt cho hai giai đoạn: $\left\{ \begin{matrix} \left( P_{1} - P_{\text{hp}} \right)t_{1} = \left( M_{0} - M_{1} \right)L \\ \left( P_{2} - P_{\text{hp}} \right)t_{2} = \left( M_{1} - M_{2} \right)L \end{matrix} \right.$
 Với giả thuyết $P_{\text{hp}}$ không đổi giữa hai giai đoạn, hệ hai phương trình trên cho phép triệt tiêu ẩn số $P_{\text{hp}}$ để tính chính xác $L$, loại bỏ được sai số do nhiệt lượng truyền ra ngoài môi trường.
 d) Sai: Nhiệt lượng thực tế cung cấp để hóa hơi là $Q_{\text{thực}} = P_{1}t_{1} - Q_{\text{hp}} = \Delta m_{1}L_{\text{thực}}$.
 Suy ra giá trị thực: $L_{\text{thực}} = \frac{P_{1}t_{1} - Q_{\text{hp}}}{\Delta m_{1}}$

@@ -200,10 +200,7 @@ Hình: de/hinh/thaythanh-a08-h8.png
 Câu 3. Một chiếc chuông cổ bằng đồng thau (hợp kim đồng - kẽm) có khối lượng $250\text{ kg}$ với tỉ lệ khối lượng giữa đồng và kẽm là $3:2$. Biết nhiệt dung riêng của đồng và kẽm lần lượt là $0,{38.10}^{3}\text{ J/(kg.K)}$ và $0,{39.10}^{3}\text{ J/(kg.K)}$. Người ta dùng một lò nung có công suất nhiệt hữu ích không đổi là $2\text{ kW}$ để nung nóng chiếc chuông này. Giả sử không có sự thất thoát nhiệt ra môi trường xung quanh, thời gian cần thiết để nhiệt độ của chiếc chuông tăng thêm $80\text{ }^{\circ}\text{C}$ là bao nhiêu phút?
 Đáp án: 64
 Lời giải: Gọi khối lượng của đồng và kẽm trong chiếc chuông lần lượt là $m_{1}$ và $m_{2}$ (đơn vị: $\text{kg}$).
-Theo đề bài, ta có hệ phương trình: $\left{ \begin{matrix}
-m_{1} + m_{2} = 250
-\frac{m_{1}}{m_{2}} = \frac{3}{2}
-\end{matrix} \right.\ $
+Theo đề bài, ta có hệ phương trình: $\left\{ \begin{matrix} m_{1} + m_{2} = 250 \\ \frac{m_{1}}{m_{2}} = \frac{3}{2} \end{matrix} \right.$
 Giải hệ phương trình trên, ta được: $m_{1} = 150\text{ kg}$ và $m_{2} = 100\text{ kg}$
 Nhiệt lượng cần cung cấp để chiếc chuông tăng thêm $\Delta t = 80\text{ }^{\circ}\text{C}$ là:
 $$Q = \left( m_{1}c_{1} + m_{2}c_{2} \right)\Delta t = \left( 150.0,{38.10}^{3} + 100.0,{39.10}^{3} \right).80 = 7,{68.10}^{6}\text{ J}$$

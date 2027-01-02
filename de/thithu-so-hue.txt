@@ -44,10 +44,7 @@ A. $44\ \Omega$ và $10\text{ V}$
 B. $5\ \Omega$ và $10\text{ V}$
 C. $12\ \Omega$ và $2\text{ V}$
 *D. $2\ \Omega$ và $12\text{ V}$
-Lời giải: $U = I\left( R_{0} + R_{1} \right) + U_{V} \Rightarrow U = 1.\left( 6 + R_{1} \right) + 4 = 0,25.\left( 6 + R_{1} \right) + 10 \Rightarrow \left{ \begin{aligned}
-& R_{1} = 2\Omega
-& U = 12V
-\end{aligned} \right.\ $. **Chọn D**
+Lời giải: $U = I\left( R_{0} + R_{1} \right) + U_{V} \Rightarrow U = 1.\left( 6 + R_{1} \right) + 4 = 0,25.\left( 6 + R_{1} \right) + 10 \Rightarrow \left\{ \begin{aligned} & R_{1} = 2\Omega \\ & U = 12V \end{aligned} \right.$. **Chọn D**
 
 Câu 6. Một lượng không khí có thể tích $300\text{ cm}^{3}$ bị giam trong một xi lanh có pít-tông kín như hình vẽ bên, diện tích tiết diện ngang của pít-tông là $30\text{ cm}^{2}$, áp suất khí trong xi lanh bằng áp suất ngoài là $100\text{ kPa}$. Bỏ qua mọi ma sát, coi quá trình trên là đẳng nhiệt. Để dịch chuyển pít-tông sang trái $4\text{ cm}$ phải cần tác dụng một lực bằng
 Hình: de/hinh/thithu-so-hue-h5.png

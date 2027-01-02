@@ -39,10 +39,7 @@ C. $x = 24\cos\left( 4\pi t - \frac{2\pi}{3} \right)\text{~cm}$.
 D. $x = 6\cos\left( 4\pi t + \frac{2\pi}{3} \right)\text{~cm}$.
 Lời giải: Tần số dao động của vật: $f = \frac{N}{t} = \frac{120}{60} = 2\text{~Hz} \Rightarrow \omega = 2\pi f = 4\pi\text{~(rad/s)}$
 Trong một chu kì, quãng đường vật đi được là $S = 4A = 24\text{~cm} \Rightarrow A = 6\text{~cm}$.
-Lúc $t = 0$: $\left{ \begin{matrix}
-x_{0} = A\cos\varphi = - 3 = - \frac{A}{2} \Rightarrow \cos\varphi = - \frac{1}{2}
-v_{0} = - \omega A\sin\varphi > 0 \Rightarrow \sin\varphi < 0
-\end{matrix} \right.\  \Rightarrow \varphi = - \frac{2\pi}{3}\ (\text{rad})$
+Lúc $t = 0$: $\left\{ \begin{matrix} x_{0} = A\cos\varphi = - 3 = - \frac{A}{2} \Rightarrow \cos\varphi = - \frac{1}{2} \\ v_{0} = - \omega A\sin\varphi > 0 \Rightarrow \sin\varphi < 0 \end{matrix} \right. \Rightarrow \varphi = - \frac{2\pi}{3}\ (\text{rad})$
 Phương trình dao động của vật là: $x = 6\cos\left( 4\pi t - \frac{2\pi}{3} \right)\text{~cm}$. **Chọn A**
 
 Câu 6. Một vật dao động điều hòa với biên độ $A$, tần số góc $\omega$. Cơ năng của vật
@@ -143,10 +140,7 @@ d) Phương trình dao động của vật là $x = 6\cos\left( 10\pi t + \frac{
 Lời giải: a) Đúng: Từ đồ thị, li độ cực đại của vật là $A = 6\text{~cm}$.
 b) Sai: Lúc $t = 0$, vật ở li độ $x = - 3\text{~cm}$ và đang chuyển động theo chiều dương. Đến thời điểm $t = 0,2\text{~s}$, vật trở lại li độ $x = - 3\text{~cm}$ và tiếp tục đi theo chiều dương nên chu kì dao động là $T = 0,2\text{~s}$. Tần số dao động là: $f = \frac{1}{T} = \frac{1}{0,2} = 5\text{~Hz}$
 c) Sai: Tần số góc $\omega = \frac{2\pi}{T} = 10\pi\text{~(rad/s)}$. Tại thời điểm $t = 0,1\text{~s} = \frac{T}{2}$ (ứng với vạch đứt thứ $3$ trên đồ thị), vật đang chuyển động theo chiều âm ⇒ $v < 0$.
-d) Sai: Tại $t = 0$: $\left{ \begin{matrix}
-x_{0} = 6\cos\varphi = - 3 \Rightarrow \cos\varphi = - \frac{1}{2}
-v_{0} = - \omega A\sin\varphi > 0 \Rightarrow \sin\varphi < 0
-\end{matrix} \right.\  \Rightarrow \varphi = - \frac{2\pi}{3}\ (\text{rad})$
+d) Sai: Tại $t = 0$: $\left\{ \begin{matrix} x_{0} = 6\cos\varphi = - 3 \Rightarrow \cos\varphi = - \frac{1}{2} \\ v_{0} = - \omega A\sin\varphi > 0 \Rightarrow \sin\varphi < 0 \end{matrix} \right. \Rightarrow \varphi = - \frac{2\pi}{3}\ (\text{rad})$
 Phương trình dao động của vật là $x = 6\cos\left( 10\pi t - \frac{2\pi}{3} \right)\text{~cm}$.
 
 Câu 2. Một vật dao động điều hòa với phương trình $x = 4\cos\left( 20\pi t - \frac{\pi}{6} \right)\text{~cm}$.

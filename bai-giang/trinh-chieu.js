@@ -251,7 +251,7 @@
     if (video) {
       var id = String(t.yt).replace(/[^A-Za-z0-9_-]/g, ""), q = [];
       if (t.bd) q.push("start=" + (t.bd | 0)); if (t.kt) q.push("end=" + (t.kt | 0)); q.push("rel=0");
-      var pd = "en"; try { if (localStorage.getItem("phu-de") === "vi") pd = "vi"; } catch (e) {}
+      var pd = "vi"; try { if (localStorage.getItem("phu-de") === "en") pd = "en"; } catch (e) {}
       q.push("cc_load_policy=1", "cc_lang_pref=" + pd, "hl=" + pd); // phụ đề bật sẵn cho video thí nghiệm thật
       nhung = "https://www.youtube-nocookie.com/embed/" + id + "?" + q.join("&");
       mo = "https://www.youtube.com/watch?v=" + id + (t.bd ? "&t=" + (t.bd | 0) + "s" : "");
