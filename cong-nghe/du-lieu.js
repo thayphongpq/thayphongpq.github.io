@@ -326,7 +326,7 @@ const CONG_NGHE = {
     "Lưới truyền tải: 500 kV, 220 kV, 110 kV; lưới phân phối: 35 kV, 22 kV, 10 kV, 0,4 kV.",
     "Truyền tải điện áp cao để giảm hao phí: P_hp = P²R/(U²cos²φ).",
     "Đường dây 500 kV Bắc – Nam là xương sống của hệ thống điện Việt Nam."
-  ], hoi: [["Tăng điện áp truyền tải lên 2 lần thì công suất hao phí thay đổi thế nào?", "Giảm 4 lần."], ["Kể các cấp điện áp của lưới truyền tải.", "500 kV, 220 kV, 110 kV."]] },
+  ], hoi: [["Tăng điện áp truyền tải lên 2 lần thì công suất hao phí thay đổi thế nào?", "Giảm 4 lần."], ["Kể các cấp điện áp của lưới truyền tải.", "500 kV, 220 kV, 110 kV."]], mp: "cn12-truyen-tai" },
   { so: 5, ten: "Sản xuất điện năng", y: [
     "Nhiệt điện: nhiên liệu → nhiệt năng → hơi nước → tuabin → máy phát.",
     "Thuỷ điện: thế năng nước → động năng → tuabin nước → máy phát.",
