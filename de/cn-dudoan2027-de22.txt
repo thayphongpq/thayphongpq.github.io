@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 22
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ sản xuất điện năng từ than đá thuộc nhóm
+*A. nhiệt điện.
+B. thuỷ điện.
+C. điện hạt nhân.
+D. điện gió.
+Lời giải: Đốt than sinh nhiệt.
+
+Câu 2. Trong hệ thống điều hoà không khí tự động giữ nhiệt độ phòng 26 °C, cảm biến nhiệt độ thuộc khối
+A. đầu ra.
+*B. phản hồi (đo đầu ra đưa về bộ điều khiển).
+C. nguồn điện.
+D. vỏ máy.
+Lời giải: Hệ thống mạch kín có phản hồi.
+
+Câu 3. Chữ số kích thước trên bản vẽ được ghi
+*A. trên đường kích thước (ở giữa), đơn vị mm không ghi.
+B. trong khung tên.
+C. ở mặt sau bản vẽ.
+D. bằng nét đứt.
+Lời giải: Quy ước ghi kích thước.
+
+Câu 4. Bản vẽ cơ khí gồm hai loại chính là
+*A. bản vẽ chi tiết và bản vẽ lắp.
+B. bản vẽ nhà và bản vẽ đường.
+C. sơ đồ điện và sơ đồ khối.
+D. bản đồ và biểu đồ.
+Lời giải: Phân loại bản vẽ cơ khí.
+
+Câu 5. Nghề thiết kế công nghiệp (industrial design) chủ yếu
+*A. thiết kế hình dáng, công năng, thẩm mĩ của sản phẩm tiêu dùng.
+B. xây nhà.
+C. sửa xe máy.
+D. bán hàng.
+Lời giải: Nghề liên quan đến thiết kế.
+
+Câu 6. Thép hợp kim khác thép cacbon ở chỗ
+*A. có thêm nguyên tố hợp kim (Cr, Ni, Mn, W…) để cải thiện tính chất.
+B. không chứa sắt.
+C. không chứa cacbon.
+D. là vật liệu phi kim.
+Lời giải: Thêm nguyên tố hợp kim.
+
+Câu 7. Trong quy trình gia công trục bậc trên máy tiện, nguyên công đầu tiên thường là
+*A. khoả mặt đầu, khoan lỗ tâm.
+B. đánh bóng.
+C. sơn phủ.
+D. kiểm tra cuối cùng.
+Lời giải: Tạo mặt chuẩn trước.
+
+Câu 8. Tự động hoá quá trình sản xuất giúp giảm
+*A. lao động nặng nhọc và sai sót do con người.
+B. chất lượng sản phẩm.
+C. năng suất.
+D. độ chính xác.
+Lời giải: Lợi ích tự động hoá.
+
+Câu 9. Nguồn động lực phổ biến nhất trên ô tô hiện nay là
+*A. động cơ đốt trong (và ngày càng nhiều động cơ điện).
+B. máy hơi nước.
+C. sức gió.
+D. pin mặt trời trên nóc xe.
+Lời giải: Động cơ đốt trong vẫn phổ biến.
+
+Câu 10. Trong một chu trình, động cơ 2 kì có bao nhiêu hành trình pít-tông?
+*A. 2.
+B. 4.
+C. 1.
+D. 3.
+Lời giải: 2 hành trình ứng với 1 vòng quay.
+
+Câu 11. Nắp máy (nắp xi lanh) là nơi lắp
+*A. bugi (hoặc vòi phun), xupap, và tạo thành buồng cháy cùng xi lanh, pít-tông.
+B. bánh xe.
+C. hộp số.
+D. ắc quy.
+Lời giải: Vai trò của nắp máy.
+
+Câu 12. Hệ thống làm mát bằng nước tuần hoàn cưỡng bức dùng
+*A. bơm nước.
+B. trọng lực.
+C. gió tự nhiên.
+D. bugi.
+Lời giải: Bơm tạo tuần hoàn cưỡng bức.
+
+Câu 13. Giảm chấn ống thuỷ lực làm việc dựa trên
+*A. dầu chảy qua lỗ tiết lưu tạo lực cản, tiêu hao năng lượng dao động.
+B. điện từ trường.
+C. lò xo không khí.
+D. ma sát má phanh.
+Lời giải: Nguyên lí giảm chấn thuỷ lực.
+
+Câu 14. Vai trò của kĩ thuật điện đối với tự động hoá là
+*A. cung cấp năng lượng và tín hiệu điều khiển cho máy móc tự động.
+B. không liên quan.
+C. chỉ chiếu sáng.
+D. chỉ sưởi ấm.
+Lời giải: Tự động hoá dựa trên điện và điện tử.
+
+Câu 15. Để đo điện áp dây lưới ba pha, vôn kế được mắc giữa
+*A. hai dây pha.
+B. dây pha và dây trung tính.
+C. dây trung tính và đất.
+D. một dây pha và vỏ máy.
+Lời giải: Điện áp dây giữa hai dây pha.
+
+Câu 16. Trong hệ thống điện quốc gia, đường dây truyền tải thường dùng dây dẫn
+*A. trần bằng nhôm lõi thép, treo trên cột cao.
+B. bọc nhựa mỏng trong nhà.
+C. dây tín hiệu điện thoại.
+D. dây đồng nhỏ 0,5 mm².
+Lời giải: Dây nhôm lõi thép nhẹ, bền.
+
+Câu 17. Ổ cắm điện trong nhà tắm nên
+*A. đặt cao, tránh nước bắn, có nắp che và có thiết bị chống dòng rò.
+B. đặt sát sàn nhà.
+C. không cần nắp che.
+D. dùng dây trần.
+Lời giải: An toàn nơi ẩm ướt.
+
+Câu 18. Tiết kiệm điện năng mang lại lợi ích
+*A. giảm chi phí cho gia đình và giảm phát thải khí nhà kính.
+B. tăng hoá đơn tiền điện.
+C. tăng tải cho lưới điện.
+D. làm hỏng thiết bị.
+Lời giải: Lợi ích kinh tế và môi trường.
+
+Câu 19. Cuộn cảm có độ tự cảm càng lớn thì cảm kháng ở cùng tần số càng
+*A. lớn.
+B. nhỏ.
+C. bằng 0.
+D. không đổi.
+Lời giải: Z_L = 2πfL.
+
+Câu 20. Đèn LED hồng ngoại trong điều khiển từ xa ti vi dùng để
+*A. phát tín hiệu hồng ngoại mang mã lệnh tới ti vi.
+B. chiếu sáng phòng.
+C. thu sóng radio.
+D. chỉnh lưu.
+Lời giải: Tín hiệu hồng ngoại được mã hoá.
+
+Câu 21. Tín hiệu tương tự được chuyển thành tín hiệu số nhờ bộ
+*A. ADC (chuyển đổi tương tự – số).
+B. DAC.
+C. chỉnh lưu.
+D. khuếch đại.
+Lời giải: ADC: analog → digital.
+
+Câu 22. Bảng chân lí của cổng XNOR (đảo XOR) cho đầu ra 1 khi
+*A. hai đầu vào giống nhau.
+B. hai đầu vào khác nhau.
+C. A = 1, B = 0.
+D. luôn bằng 0.
+Lời giải: XNOR là đảo của XOR.
+
+Câu 23. Flip-flop RS ở trạng thái "đặt" (set) làm đầu ra Q bằng
+*A. 1.
+B. 0.
+C. không đổi.
+D. dao động.
+Lời giải: S = 1 đặt Q = 1; R = 1 xoá Q = 0.
+
+Câu 24. Arduino Uno hoạt động với điện áp logic
+A. 220 V.
+*B. 5 V.
+C. 12 V.
+D. 1,5 V.
+Lời giải: ATmega328P trên Uno dùng mức logic 5 V.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về hình cắt, mặt cắt:
+a) Mặt cắt chập được vẽ ngay trên hình chiếu. (Đ)
+b) Hình cắt giúp biểu diễn cấu tạo bên trong của vật thể. (Đ)
+c) Phần vật thể bị cắt không cần kẻ gạch. (S)
+d) Hình cắt một nửa áp dụng cho vật thể đối xứng. (Đ)
+Lời giải:
+**a) Đúng.** Mặt cắt chập vẽ trên hình chiếu bằng nét liền mảnh.
+**b) Đúng.** Công dụng của hình cắt.
+**c) Sai.** Phần mặt cắt phải kẻ gạch.
+**d) Đúng.** Điều kiện dùng hình cắt một nửa.
+
+Câu 2. Về ô tô:
+a) Thân vỏ ô tô là nơi bố trí người lái, hành khách và hàng hoá. (Đ)
+b) Hệ thống điện ô tô gồm ắc quy, máy phát, đèn, thiết bị điện tử. (Đ)
+c) Ô tô điện thải khí CO tại ống xả khi chạy. (S)
+d) Bảo dưỡng định kì giúp ô tô vận hành an toàn, bền. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò thân vỏ.
+**b) Đúng.** Thành phần hệ thống điện.
+**c) Sai.** Ô tô điện không có ống xả đốt nhiên liệu.
+**d) Đúng.** Lợi ích bảo dưỡng.
+
+Câu 3. Tải ba pha gồm 6 bóng đèn 220 V – 60 W, chia đều mỗi pha 2 bóng, nối sao vào lưới 380/220 V.
+a) Mỗi bóng đèn nhận điện áp 220 V. (Đ)
+b) Công suất mỗi pha là 120 W. (Đ)
+c) Dòng điện mỗi dây pha xấp xỉ 1,1 A. (S)
+d) Tải đối xứng nên dòng trên dây trung tính xấp xỉ 0. (Đ)
+Lời giải:
+**a) Đúng.** Mắc giữa pha và trung tính.
+**b) Đúng.** 2 × 60 = 120 W.
+**c) Sai.** I = 120/220 ≈ 0,55 A.
+**d) Đúng.** Ba pha cân bằng.
+
+Câu 4. Về vi điều khiển:
+a) Vi điều khiển có thể lập trình lại nhiều lần. (Đ)
+b) ADC giúp vi điều khiển đọc cảm biến tương tự. (Đ)
+c) Vi điều khiển không thể điều khiển động cơ dù qua mạch công suất. (S)
+d) Vi điều khiển được dùng rộng rãi trong thiết bị IoT. (Đ)
+Lời giải:
+**a) Đúng.** Bộ nhớ Flash nạp lại được.
+**b) Đúng.** Vai trò ADC.
+**c) Sai.** Điều khiển qua transistor, rơ le, mạch cầu H.
+**d) Đúng.** Ứng dụng IoT.
