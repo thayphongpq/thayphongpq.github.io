@@ -16,7 +16,7 @@
     c.clearRect(0, 0, cv.width, cv.height);
     // ụ trước, mâm cặp, ụ sau
     c.fillStyle = "#475569"; c.fillRect(60, 80, 150, 180); c.fillStyle = "#334155"; c.fillRect(200, Y0 - 70, 50, 140);
-    c.fillStyle = "#fff"; c.font = "bold 14px Segoe UI, Arial"; c.fillText("Ụ trước", 100, 100); c.fillStyle = "#0f172a"; c.fillText("Mâm cặp", 192, Y0 - 78);
+    c.fillStyle = "#fff"; c.font = "bold 14px Segoe UI, Arial"; c.fillText("Ụ trước", 100, 100); c.fillStyle = "#0f172a"; c.fillText("Mâm cặp", 192, Y0 + 92);
     c.fillStyle = "#475569"; c.fillRect(X0 + L * K + 20, Y0 - 30, 110, 60); c.beginPath(); c.moveTo(X0 + L * K + 20, Y0 - 12); c.lineTo(X0 + L * K, Y0); c.lineTo(X0 + L * K + 20, Y0 + 12); c.fill();
     c.fillStyle = "#0f172a"; c.fillText("Ụ sau", X0 + L * K + 50, Y0 + 50);
     // phôi (nhìn cạnh), vạch xoay biểu thị quay
@@ -28,14 +28,14 @@
     }
     c.strokeStyle = "rgba(15,23,42,0.35)"; c.lineWidth = 1; c.setLineDash([8, 4, 2, 4]); c.beginPath(); c.moveTo(X0 - 10, Y0); c.lineTo(X0 + L * K + 10, Y0); c.stroke(); c.setLineDash([]);
     // mũi tên quay
-    c.strokeStyle = "#dc2626"; c.lineWidth = 3; c.beginPath(); c.arc(X0 + 30, Y0, D0 / 2 * K + 14, -1.2 + goc / 6, -0.2 + goc / 6); c.stroke();
+    c.strokeStyle = "#dc2626"; c.lineWidth = 3; c.beginPath(); c.arc(X0 + 90, Y0, D0 / 2 * K + 14, -2.4, -0.8); c.stroke(); var ga = -0.8; c.beginPath(); c.moveTo(X0 + 90 + (D0 / 2 * K + 14) * Math.cos(ga), Y0 + (D0 / 2 * K + 14) * Math.sin(ga)); c.lineTo(X0 + 90 + (D0 / 2 * K + 6) * Math.cos(ga - 0.15), Y0 + (D0 / 2 * K + 6) * Math.sin(ga - 0.15)); c.lineTo(X0 + 90 + (D0 / 2 * K + 22) * Math.cos(ga - 0.15), Y0 + (D0 / 2 * K + 22) * Math.sin(ga - 0.15)); c.fillStyle = "#dc2626"; c.fill();
     c.fillStyle = "#dc2626"; c.font = "bold 14px Segoe UI, Arial"; c.fillText("n (phôi quay)", X0 + 60, Y0 - D0 / 2 * K - 22);
     // dao tiện
     var dx = dao ? dao.x : L + 2, rd = (dao ? dao.D : Math.min.apply(null, tron)) / 2 * K;
     var tx = X0 + dx * K, ty = Y0 + rd;
-    c.fillStyle = "#b45309"; c.beginPath(); c.moveTo(tx, ty); c.lineTo(tx + 18, ty + 30); c.lineTo(tx + 18, ty + 90); c.lineTo(tx - 12, ty + 90); c.lineTo(tx - 12, ty + 22); c.closePath(); c.fill();
-    c.fillStyle = "#0f172a"; c.fillText("Dao tiện", tx + 24, ty + 60);
-    if (dao) { c.strokeStyle = "#2563eb"; c.lineWidth = 3; c.beginPath(); c.moveTo(tx + 30, ty + 80); c.lineTo(tx - 30, ty + 80); c.stroke(); c.fillStyle = "#2563eb"; c.fillText("s (dao tiến)", tx - 110, ty + 84); }
+    c.fillStyle = "#b45309"; c.beginPath(); c.moveTo(tx, ty); c.lineTo(tx + 18, ty + 30); c.lineTo(tx + 18, ty + 70); c.lineTo(tx - 12, ty + 70); c.lineTo(tx - 12, ty + 22); c.closePath(); c.fill();
+    c.fillStyle = "#0f172a"; c.fillText("Dao tiện", tx + 26, ty + 45);
+    if (dao) { c.strokeStyle = "#2563eb"; c.lineWidth = 3; c.beginPath(); c.moveTo(tx + 30, ty + 64); c.lineTo(tx - 30, ty + 64); c.stroke(); c.fillStyle = "#2563eb"; c.fillText("s (dao tiến)", tx - 118, ty + 68); }
     // phoi
     c.strokeStyle = "#a16207"; c.lineWidth = 2;
     phoi.forEach(function (p) { c.beginPath(); c.arc(p.x, p.y, 6, p.a, p.a + 4); c.stroke(); });
