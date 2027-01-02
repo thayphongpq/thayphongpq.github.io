@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 39
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Mối quan hệ giữa khoa học và công nghệ là
+*A. khoa học là cơ sở cho công nghệ; công nghệ tạo công cụ thúc đẩy khoa học.
+B. không liên quan.
+C. công nghệ có trước mọi khoa học.
+D. khoa học thay thế công nghệ.
+Lời giải: Quan hệ khoa học – công nghệ.
+
+Câu 2. Công nghệ robot được ứng dụng trong y tế để
+*A. hỗ trợ phẫu thuật chính xác.
+B. nấu ăn ở căng tin.
+C. trồng cây.
+D. bán vé.
+Lời giải: Robot phẫu thuật.
+
+Câu 3. Đường tâm, đường trục đối xứng được vẽ kéo dài quá đường bao khoảng
+*A. 2–5 mm.
+B. 50 mm.
+C. 0 mm.
+D. 100 mm.
+Lời giải: Quy ước vẽ đường tâm.
+
+Câu 4. Hình chiếu bằng của hình hộp chữ nhật đặt đứng là
+*A. hình chữ nhật.
+B. hình tròn.
+C. hình tam giác.
+D. hình thoi.
+Lời giải: Nhìn từ trên.
+
+Câu 5. Nguyên tắc "đơn giản hoá" trong thiết kế nhằm
+*A. giảm số chi tiết, dễ chế tạo, giảm chi phí.
+B. tăng số chi tiết.
+C. làm sản phẩm phức tạp hơn.
+D. tăng giá thành.
+Lời giải: Nguyên tắc thiết kế.
+
+Câu 6. Sợi carbon được dùng trong vật liệu composite vì
+*A. rất bền, nhẹ.
+B. nặng như chì.
+C. dễ gỉ.
+D. mềm như bông.
+Lời giải: Tính chất sợi carbon.
+
+Câu 7. Đột dập là phương pháp gia công
+*A. áp lực trên tấm kim loại bằng khuôn.
+B. cắt gọt tạo phoi.
+C. hàn nối.
+D. đúc trong khuôn cát.
+Lời giải: Gia công dập.
+
+Câu 8. Lợi ích của sản xuất tự động đối với người lao động là
+*A. giảm công việc nguy hiểm, độc hại.
+B. tăng công việc nặng nhọc.
+C. tăng tai nạn.
+D. không có lợi ích.
+Lời giải: Lợi ích tự động hoá.
+
+Câu 9. Bộ phận chuyển hoá nhiệt năng thành cơ năng trực tiếp trong động cơ đốt trong là
+*A. pít-tông (chịu áp lực khí cháy).
+B. két nước.
+C. ắc quy.
+D. lọc gió.
+Lời giải: Pít-tông nhận áp lực.
+
+Câu 10. Tỉ số nén của động cơ điêzen thường
+*A. lớn hơn động cơ xăng (khoảng 15–22).
+B. nhỏ hơn động cơ xăng.
+C. bằng 1.
+D. bằng 0.
+Lời giải: Điêzen cần nén cao để tự cháy.
+
+Câu 11. Bánh răng trục khuỷu dẫn động trục cam qua
+*A. xích, dây đai răng hoặc bánh răng.
+B. ống nước.
+C. dây điện.
+D. lò xo.
+Lời giải: Truyền động phối khí.
+
+Câu 12. Ắc quy trên ô tô được nạp điện bởi
+*A. máy phát điện do động cơ dẫn động.
+B. bugi.
+C. bơm nước.
+D. két nước.
+Lời giải: Máy phát nạp ắc quy.
+
+Câu 13. Hệ thống lái trợ lực giúp
+*A. người lái quay vô lăng nhẹ hơn.
+B. xe chạy nhanh hơn.
+C. tiết kiệm xăng tuyệt đối.
+D. phanh tốt hơn.
+Lời giải: Trợ lực lái.
+
+Câu 14. Đèn giao thông hoạt động theo chu kì định sẵn là ví dụ của
+*A. hệ thống điều khiển tự động theo thời gian.
+B. điều khiển bằng tay liên tục.
+C. mạch chỉnh lưu.
+D. máy biến áp.
+Lời giải: Điều khiển theo thời gian.
+
+Câu 15. Một tải ba pha nối tam giác vào lưới U_d = 380 V, mỗi pha có điện trở 76 Ω. Dòng điện dây xấp xỉ
+A. 5 A.
+*B. 8,7 A.
+C. 2,9 A.
+D. 15 A.
+Lời giải: I_p = 380/76 = 5 A; I_d = √3·5 ≈ 8,7 A.
+
+Câu 16. Đường dây 220 kV và 110 kV thuộc lưới
+*A. truyền tải cao áp.
+B. phân phối hạ áp 0,4 kV.
+C. điện trong nhà.
+D. điện ô tô.
+Lời giải: Phân cấp điện áp.
+
+Câu 17. Để bảo vệ quá tải cho động cơ, người ta dùng
+*A. rơ le nhiệt.
+B. công tắc xoay.
+C. bóng đèn.
+D. tụ điện.
+Lời giải: Rơ le nhiệt bảo vệ quá tải.
+
+Câu 18. Không nên để thiết bị điện ở chế độ chờ (standby) lâu vì
+*A. vẫn tiêu thụ một lượng điện nhỏ.
+B. thiết bị sẽ tắt hẳn.
+C. tiết kiệm điện.
+D. không có ảnh hưởng.
+Lời giải: Điện năng chờ.
+
+Câu 19. Điện trở có vòng màu xanh lá – lam – nâu – kim nhũ có giá trị
+*A. 560 Ω ± 5%.
+B. 56 Ω ± 5%.
+C. 5,6 kΩ ± 5%.
+D. 651 Ω ± 5%.
+Lời giải: 5, 6, ×10 = 560 Ω.
+
+Câu 20. MOSFET công suất thường dùng trong
+*A. mạch đóng cắt dòng lớn, điều khiển động cơ.
+B. chỉ làm điện trở.
+C. chỉ làm tụ.
+D. chiếu sáng trực tiếp.
+Lời giải: Ứng dụng MOSFET.
+
+Câu 21. Mạch cộng đảo có R₁ = R₂ = 10 kΩ, R_ht = 20 kΩ, U₁ = 0,5 V, U₂ = 1 V thì U_ra bằng
+A. −1,5 V.
+*B. −3 V.
+C. 3 V.
+D. −2 V.
+Lời giải: U_ra = −2(0,5 + 1) = −3 V.
+
+Câu 22. Biểu thức A + A' bằng
+*A. 1.
+B. 0.
+C. A.
+D. A'.
+Lời giải: Định luật bù.
+
+Câu 23. IC 74HC00 chứa
+*A. bốn cổng NAND hai đầu vào.
+B. một op-amp.
+C. một vi điều khiển.
+D. một điốt.
+Lời giải: IC logic họ 74.
+
+Câu 24. Trong Arduino, map(x, 0, 1023, 0, 255) dùng để
+*A. chuyển dải giá trị 0–1023 sang 0–255.
+B. vẽ bản đồ.
+C. tạm dừng.
+D. đọc cảm biến.
+Lời giải: Hàm map chuyển dải.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về quy trình chế tạo cơ khí:
+a) Quy trình gồm chế tạo phôi, gia công, nhiệt luyện, lắp ráp, kiểm tra. (Đ)
+b) Kiểm tra giúp phát hiện sản phẩm không đạt yêu cầu. (Đ)
+c) Có thể bỏ qua bản vẽ khi gia công chi tiết chính xác. (S)
+d) Lắp ráp là bước ghép các chi tiết thành sản phẩm. (Đ)
+Lời giải:
+**a) Đúng.** Các bước.
+**b) Đúng.** Vai trò kiểm tra.
+**c) Sai.** Phải theo bản vẽ.
+**d) Đúng.** Lắp ráp.
+
+Câu 2. Về động cơ điêzen:
+a) Động cơ điêzen thường có hiệu suất cao hơn động cơ xăng. (Đ)
+b) Động cơ điêzen cần bugi sấy để dễ khởi động khi lạnh (một số loại). (Đ)
+c) Động cơ điêzen dùng bộ chế hoà khí để tạo hoà khí. (S)
+d) Động cơ điêzen phổ biến trên xe tải, máy công trình. (Đ)
+Lời giải:
+**a) Đúng.** Tỉ số nén cao.
+**b) Đúng.** Bugi sấy hỗ trợ khởi động lạnh.
+**c) Sai.** Điêzen phun nhiên liệu trực tiếp.
+**d) Đúng.** Ứng dụng.
+
+Câu 3. Về an toàn khi làm việc gần đường dây cao áp:
+a) Phải giữ khoảng cách an toàn với dây dẫn cao áp. (Đ)
+b) Không thả diều, xây nhà vi phạm hành lang lưới điện. (Đ)
+c) Có thể chạm vào dây cao áp nếu đi dép cao su. (S)
+d) Khi thấy dây điện đứt rơi xuống đất cần tránh xa và báo điện lực. (Đ)
+Lời giải:
+**a) Đúng.** Hiện tượng phóng điện.
+**b) Đúng.** Hành lang an toàn.
+**c) Sai.** Dép không đủ cách điện với điện áp cao.
+**d) Đúng.** Điện áp bước nguy hiểm.
+
+Câu 4. Về hệ thống đếm sản phẩm trên băng tải dùng cảm biến hồng ngoại và vi điều khiển:
+a) Mỗi sản phẩm che tia hồng ngoại tạo một xung. (Đ)
+b) Vi điều khiển đếm số xung để biết số sản phẩm. (Đ)
+c) Cảm biến hồng ngoại không thể dùng cho ứng dụng này. (S)
+d) Kết quả có thể hiển thị trên LED 7 đoạn hoặc LCD. (Đ)
+Lời giải:
+**a) Đúng.** Nguyên lí.
+**b) Đúng.** Đếm xung.
+**c) Sai.** Đây là ứng dụng phổ biến.
+**d) Đúng.** Hiển thị kết quả.

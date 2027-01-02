@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 38
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đặc điểm của cách mạng công nghiệp lần thứ ba là
+*A. tự động hoá dựa trên điện tử và công nghệ thông tin.
+B. máy hơi nước.
+C. trí tuệ nhân tạo và IoT.
+D. công cụ bằng đồng.
+Lời giải: Cách mạng công nghiệp 3.0.
+
+Câu 2. Sản phẩm công nghệ tốt cần đáp ứng tiêu chí
+*A. chức năng, an toàn, kinh tế, thẩm mĩ, thân thiện môi trường.
+B. chỉ cần rẻ.
+C. chỉ cần đẹp.
+D. chỉ cần nặng.
+Lời giải: Tiêu chí đánh giá sản phẩm.
+
+Câu 3. Trên bản vẽ, kí hiệu □20 chỉ
+*A. tiết diện hình vuông cạnh 20 mm.
+B. đường kính 20 mm.
+C. bán kính 20 mm.
+D. ren 20 mm.
+Lời giải: Kí hiệu hình vuông.
+
+Câu 4. Hình chiếu đứng của hình nón đặt đứng là
+*A. hình tam giác cân.
+B. hình tròn.
+C. hình chữ nhật.
+D. hình vuông.
+Lời giải: Nhìn từ trước.
+
+Câu 5. Sản phẩm thiết kế cần phù hợp với người khuyết tật được gọi là thiết kế
+*A. tiếp cận (toàn diện).
+B. trang trí.
+C. đắt tiền.
+D. thủ công.
+Lời giải: Thiết kế tiếp cận.
+
+Câu 6. Đồng thanh (đồng thiếc) thường dùng làm
+*A. bạc lót, ổ trượt, tượng đúc.
+B. dây tóc bóng đèn.
+C. lốp xe.
+D. kính cửa sổ.
+Lời giải: Ứng dụng đồng thanh.
+
+Câu 7. Khi tiện, chuyển động chính là
+*A. chuyển động quay của phôi.
+B. chuyển động tịnh tiến của dao.
+C. chuyển động của bàn máy.
+D. chuyển động của ụ động.
+Lời giải: Chuyển động cắt khi tiện.
+
+Câu 8. Băng tải trong dây chuyền sản xuất dùng để
+*A. vận chuyển sản phẩm giữa các công đoạn.
+B. gia công cắt gọt.
+C. đo kích thước.
+D. sơn sản phẩm.
+Lời giải: Vai trò băng tải.
+
+Câu 9. Động cơ đốt trong đặt ở phía trước xe, dẫn động cầu trước có ưu điểm
+*A. gọn, khoang cabin rộng, giá thành hợp lí.
+B. không cần hộp số.
+C. không cần phanh.
+D. không cần làm mát.
+Lời giải: Bố trí động cơ trước, cầu trước.
+
+Câu 10. Khi pít-tông ở ĐCT, thể tích xi lanh bằng
+*A. thể tích buồng cháy.
+B. thể tích toàn phần.
+C. thể tích công tác.
+D. 0.
+Lời giải: Định nghĩa ĐCT.
+
+Câu 11. Xéc măng khí có nhiệm vụ
+*A. bao kín buồng cháy, ngăn khí lọt xuống các te.
+B. gạt dầu.
+C. đánh lửa.
+D. làm mát.
+Lời giải: Chức năng xéc măng khí.
+
+Câu 12. Tín hiệu từ cảm biến vị trí bướm ga giúp ECU
+*A. biết mức tải để điều chỉnh lượng phun nhiên liệu.
+B. bật đèn pha.
+C. mở cửa xe.
+D. bơm lốp.
+Lời giải: Ứng dụng cảm biến.
+
+Câu 13. Khung xe (sát xi) có nhiệm vụ
+*A. đỡ và lắp các cụm, hệ thống của ô tô.
+B. đánh lửa.
+C. làm mát.
+D. cung cấp nhiên liệu.
+Lời giải: Vai trò khung xe.
+
+Câu 14. Để thiết kế mạch điện tử, kĩ sư dùng phần mềm
+*A. mô phỏng và vẽ mạch in (PCB).
+B. xử lí ảnh chân dung.
+C. soạn nhạc.
+D. kế toán.
+Lời giải: Công cụ thiết kế điện tử.
+
+Câu 15. Cho lưới 380/220 V. Tải ba pha đối xứng gồm ba điện trở mỗi cái 22 Ω nối sao. Dòng điện dây bằng
+*A. 10 A.
+B. 17,3 A.
+C. 5,8 A.
+D. 30 A.
+Lời giải: I = 220/22 = 10 A, nối sao I_d = I_p.
+
+Câu 16. Nguồn điện chiếm tỉ trọng lớn ở Việt Nam hiện nay gồm
+*A. nhiệt điện than và thuỷ điện, cùng với năng lượng tái tạo đang tăng.
+B. chỉ điện hạt nhân.
+C. chỉ điện gió.
+D. chỉ pin AA.
+Lời giải: Cơ cấu nguồn điện.
+
+Câu 17. Mạch điện gồm cầu chì, công tắc, đèn mắc nối tiếp; khi cầu chì đứt thì
+*A. đèn tắt.
+B. đèn sáng hơn.
+C. đèn không đổi.
+D. công tắc cháy.
+Lời giải: Mạch hở.
+
+Câu 18. Sử dụng điện an toàn nơi có trẻ nhỏ cần
+*A. dùng ổ cắm có nắp che, lắp cao.
+B. để dây điện hở.
+C. cho trẻ chơi với phích cắm.
+D. bỏ aptomat.
+Lời giải: An toàn cho trẻ.
+
+Câu 19. Giá trị điện trở 1 MΩ bằng
+*A. 10⁶ Ω.
+B. 10³ Ω.
+C. 10⁹ Ω.
+D. 10⁻⁶ Ω.
+Lời giải: Mega = 10⁶.
+
+Câu 20. Điốt quang (photodiode) dùng để
+*A. thu ánh sáng, biến thành tín hiệu điện.
+B. phát sáng.
+C. ổn áp.
+D. khuếch đại.
+Lời giải: Ứng dụng photodiode.
+
+Câu 21. Nếu U_vào của mạch khuếch đại đảo (K = −10, nguồn ±12 V) là 2 V thì U_ra xấp xỉ
+A. −20 V.
+*B. −12 V (bão hoà).
+C. 20 V.
+D. 2 V.
+Lời giải: −20 V vượt nguồn nên bão hoà gần −12 V.
+
+Câu 22. Với A = 0, B = 0, cổng XNOR cho đầu ra
+*A. 1.
+B. 0.
+C. 2.
+D. không xác định.
+Lời giải: Hai đầu vào giống nhau.
+
+Câu 23. Bộ nhớ của vi điều khiển lưu chương trình sau khi tắt nguồn là
+*A. Flash.
+B. RAM.
+C. thanh ghi tạm.
+D. bộ đệm.
+Lời giải: Flash không mất dữ liệu khi mất điện.
+
+Câu 24. Cấu trúc while (true) { ... } trong Arduino tạo ra
+*A. vòng lặp vô hạn.
+B. lệnh chạy một lần.
+C. lỗi biên dịch bắt buộc.
+D. lệnh tắt nguồn.
+Lời giải: Điều kiện luôn đúng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về nghề nghiệp kĩ thuật, công nghệ:
+a) Nghề kĩ thuật cần kiến thức khoa học và kĩ năng thực hành. (Đ)
+b) Thị trường lao động cần nhiều kĩ thuật viên có tay nghề. (Đ)
+c) Lựa chọn nghề không cần quan tâm năng lực, sở thích. (S)
+d) Có thể học nghề qua trường cao đẳng, trung cấp, đại học. (Đ)
+Lời giải:
+**a) Đúng.** Yêu cầu chung.
+**b) Đúng.** Nhu cầu thị trường.
+**c) Sai.** Cần phù hợp năng lực, sở thích.
+**d) Đúng.** Các con đường học tập.
+
+Câu 2. Về hệ thống truyền lực ô tô:
+a) Thứ tự truyền lực: động cơ → li hợp → hộp số → truyền lực chính → vi sai → bánh xe. (Đ)
+b) Hộp số giúp thay đổi mô men và tốc độ. (Đ)
+c) Li hợp luôn nối cứng, không bao giờ ngắt. (S)
+d) Truyền lực chính giảm tốc, tăng mô men. (Đ)
+Lời giải:
+**a) Đúng.** Sơ đồ truyền lực.
+**b) Đúng.** Chức năng hộp số.
+**c) Sai.** Li hợp ngắt khi chuyển số.
+**d) Đúng.** Chức năng truyền lực chính.
+
+Câu 3. Máy biến áp có U₁ = 220 V, U₂ = 12 V, công suất 60 W (bỏ qua hao phí).
+a) Đây là máy hạ áp. (Đ)
+b) Dòng điện thứ cấp là 5 A. (Đ)
+c) Dòng điện sơ cấp là 5 A. (S)
+d) Tỉ số N₁/N₂ xấp xỉ 18,3. (Đ)
+Lời giải:
+**a) Đúng.** U₂ < U₁.
+**b) Đúng.** 60/12 = 5 A.
+**c) Sai.** I₁ = 60/220 ≈ 0,27 A.
+**d) Đúng.** 220/12 ≈ 18,3.
+
+Câu 4. Về mạch điều khiển đèn LED bằng Arduino với nút nhấn:
+a) Nút nhấn nối vào một chân số đặt chế độ INPUT. (Đ)
+b) LED nối vào chân số đặt chế độ OUTPUT qua điện trở hạn dòng. (Đ)
+c) Có thể bỏ điện trở kéo lên/kéo xuống mà tín hiệu nút vẫn luôn ổn định. (S)
+d) Chương trình đọc trạng thái nút rồi bật/tắt LED. (Đ)
+Lời giải:
+**a) Đúng.** Đầu vào số.
+**b) Đúng.** Đầu ra số.
+**c) Sai.** Chân thả nổi dễ nhiễu; cần điện trở kéo hoặc INPUT_PULLUP.
+**d) Đúng.** Logic điều khiển.
