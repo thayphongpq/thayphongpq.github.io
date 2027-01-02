@@ -60,7 +60,7 @@ const CONG_NGHE = {
     "Ba hình chiếu: chiếu đứng (nhìn từ trước), chiếu bằng (nhìn từ trên), chiếu cạnh (nhìn từ trái).",
     "Theo phương pháp chiếu góc thứ nhất: hình chiếu bằng đặt dưới hình chiếu đứng, hình chiếu cạnh đặt bên phải hình chiếu đứng.",
     "Các hình chiếu phải đúng quan hệ: dóng thẳng hàng, cùng tỉ lệ."
-  ], hoi: [["Hình chiếu cạnh đặt ở đâu so với hình chiếu đứng (PP góc thứ nhất)?", "Bên phải hình chiếu đứng."], ["Hình chiếu bằng có hướng chiếu nào?", "Từ trên xuống."]] },
+  ], hoi: [["Hình chiếu cạnh đặt ở đâu so với hình chiếu đứng (PP góc thứ nhất)?", "Bên phải hình chiếu đứng."], ["Hình chiếu bằng có hướng chiếu nào?", "Từ trên xuống."]], mp: "cn10-hinh-chieu" },
   { so: 10, ten: "Hình cắt và mặt cắt", y: [
     "Mặt cắt: hình biểu diễn phần vật thể nằm trên mặt phẳng cắt.",
     "Hình cắt: hình biểu diễn mặt cắt và phần vật thể phía sau mặt phẳng cắt.",
@@ -72,7 +72,7 @@ const CONG_NGHE = {
     "Hình chiếu trục đo vuông góc đều: góc giữa các trục 120°, hệ số biến dạng p = q = r = 1.",
     "Hình chiếu trục đo xiên góc cân: X'O'Z' = 90°, X'O'Y' = Y'O'Z' = 135°, p = r = 1, q = 0,5.",
     "Cách vẽ: vẽ hệ trục → vẽ khối bao → vẽ các phần tử → tô đậm cạnh thấy."
-  ], hoi: [["Hệ số biến dạng của hình chiếu trục đo xiên góc cân trên trục O'Y' bằng bao nhiêu?", "q = 0,5."], ["Góc giữa các trục đo trong hình chiếu trục đo vuông góc đều?", "120°."]] },
+  ], hoi: [["Hệ số biến dạng của hình chiếu trục đo xiên góc cân trên trục O'Y' bằng bao nhiêu?", "q = 0,5."], ["Góc giữa các trục đo trong hình chiếu trục đo vuông góc đều?", "120°."]], mp: "cn10-hinh-chieu" },
   { so: 12, ten: "Hình chiếu phối cảnh", y: [
     "Hình chiếu phối cảnh dùng phép chiếu xuyên tâm, tạo cảm giác xa gần như mắt nhìn.",
     "Các yếu tố: mặt tranh, mặt phẳng vật thể, đường chân trời (ngang tầm mắt), điểm tụ.",
