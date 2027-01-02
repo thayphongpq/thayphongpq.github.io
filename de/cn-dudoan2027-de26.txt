@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 26
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Cách mạng công nghiệp lần thứ tư gắn liền với
+*A. trí tuệ nhân tạo, Internet vạn vật, dữ liệu lớn.
+B. máy hơi nước.
+C. điện năng và dây chuyền lắp ráp đầu tiên.
+D. công cụ bằng đá.
+Lời giải: Đặc trưng cách mạng công nghiệp 4.0.
+
+Câu 2. Tác động tiêu cực có thể có của công nghệ đối với môi trường là
+*A. phát thải khí, chất thải công nghiệp gây ô nhiễm.
+B. tăng năng suất.
+C. tạo việc làm mới.
+D. nâng cao chất lượng cuộc sống.
+Lời giải: Mặt trái của công nghệ.
+
+Câu 3. Trong khung tên bản vẽ không có nội dung nào sau đây?
+A. Tên vật thể.
+B. Tỉ lệ.
+C. Vật liệu.
+*D. Giá bán sản phẩm.
+Lời giải: Nội dung khung tên.
+
+Câu 4. Hình chiếu cạnh thể hiện hình dạng vật thể khi nhìn từ
+*A. trái sang (phương pháp chiếu góc thứ nhất).
+B. trên xuống.
+C. trước tới.
+D. dưới lên.
+Lời giải: Hướng chiếu hình chiếu cạnh.
+
+Câu 5. Bản vẽ xây dựng (bản vẽ nhà) gồm
+*A. mặt bằng, mặt đứng, mặt cắt.
+B. chỉ sơ đồ điện.
+C. chỉ hình chiếu trục đo.
+D. bảng kê chi tiết máy.
+Lời giải: Các hình biểu diễn của bản vẽ nhà.
+
+Câu 6. Kim loại màu phổ biến dùng làm dây dẫn điện là
+*A. đồng và nhôm.
+B. gang.
+C. thép cacbon cao.
+D. chì.
+Lời giải: Đồng, nhôm dẫn điện tốt.
+
+Câu 7. Sản xuất cơ khí theo dây chuyền có ưu điểm
+*A. năng suất cao, sản phẩm đồng đều.
+B. năng suất thấp.
+C. mỗi sản phẩm khác nhau hoàn toàn.
+D. không cần kế hoạch.
+Lời giải: Ưu điểm sản xuất dây chuyền.
+
+Câu 8. Một kĩ sư cơ khí thường làm công việc
+*A. thiết kế, chế tạo, vận hành, bảo trì máy móc.
+B. khám chữa bệnh.
+C. dạy ngoại ngữ.
+D. biên tập báo.
+Lời giải: Nghề trong lĩnh vực cơ khí.
+
+Câu 9. Khi pít-tông ở điểm chết dưới (ĐCD), thể tích xi lanh
+*A. lớn nhất (bằng thể tích toàn phần).
+B. nhỏ nhất.
+C. bằng 0.
+D. bằng thể tích công tác.
+Lời giải: Định nghĩa ĐCD.
+
+Câu 10. Ở động cơ xăng 4 kì, kì nạp đưa vào xi lanh
+*A. hoà khí (không khí và xăng) hoặc không khí (với phun trực tiếp).
+B. khí thải.
+C. dầu bôi trơn.
+D. nước làm mát.
+Lời giải: Kì nạp của động cơ xăng.
+
+Câu 11. Cơ cấu phối khí dùng xupap có bộ phận dẫn động là
+*A. trục cam.
+B. bugi.
+C. két nước.
+D. bánh xe.
+Lời giải: Trục cam điều khiển đóng mở xupap.
+
+Câu 12. Tua bin tăng áp giúp động cơ
+*A. nạp được nhiều không khí hơn, tăng công suất.
+B. giảm không khí nạp.
+C. làm mát dầu.
+D. đánh lửa sớm hơn.
+Lời giải: Vai trò tăng áp.
+
+Câu 13. Hệ thống ABS trên ô tô giúp
+*A. chống bó cứng bánh xe khi phanh gấp, giữ khả năng lái.
+B. tăng tốc độ tối đa.
+C. giảm tiêu hao nhiên liệu khi đỗ.
+D. chiếu sáng.
+Lời giải: Chức năng ABS.
+
+Câu 14. Để trở thành kĩ thuật viên điện, học sinh có thể theo học
+*A. trường cao đẳng, đại học ngành kĩ thuật điện.
+B. ngành y.
+C. ngành luật.
+D. ngành âm nhạc.
+Lời giải: Con đường nghề nghiệp.
+
+Câu 15. Tải ba pha đối xứng nối sao, dòng điện dây I_d và dòng điện pha I_p có quan hệ
+*A. I_d = I_p.
+B. I_d = √3·I_p.
+C. I_d = 3·I_p.
+D. I_d = I_p/√3.
+Lời giải: Nối sao: dòng dây bằng dòng pha.
+
+Câu 16. Thuỷ điện chuyển hoá
+*A. thế năng của nước thành điện năng.
+B. năng lượng hạt nhân thành điện năng.
+C. quang năng thành điện năng.
+D. hoá năng thành điện năng.
+Lời giải: Nguyên lí thuỷ điện.
+
+Câu 17. Thiết bị chống dòng điện rò (RCD/ELCB) tác động khi
+*A. có dòng điện rò xuống đất vượt ngưỡng (khoảng 30 mA).
+B. điện áp tăng nhẹ.
+C. đèn cháy.
+D. trời mưa.
+Lời giải: Nguyên lí thiết bị chống dòng rò.
+
+Câu 18. Đèn LED tiết kiệm điện hơn đèn sợi đốt vì
+*A. hiệu suất phát quang cao, ít toả nhiệt.
+B. công suất lớn hơn.
+C. cần dòng điện lớn hơn.
+D. chỉ sáng ban ngày.
+Lời giải: Ưu điểm LED.
+
+Câu 19. Điện trở 4,7 kΩ bằng
+*A. 4700 Ω.
+B. 470 Ω.
+C. 47 Ω.
+D. 47 000 Ω.
+Lời giải: k = 10³.
+
+Câu 20. Cảm biến nhiệt điện trở (thermistor) NTC có điện trở
+*A. giảm khi nhiệt độ tăng.
+B. tăng khi nhiệt độ tăng.
+C. không đổi.
+D. chỉ thay đổi theo ánh sáng.
+Lời giải: NTC: hệ số nhiệt âm.
+
+Câu 21. Điện áp ra của mạch chỉnh lưu cầu có tụ lọc (điện áp xoay chiều hiệu dụng 12 V) xấp xỉ
+A. 12 V.
+*B. 15–17 V (gần giá trị cực đại).
+C. 6 V.
+D. 0 V.
+Lời giải: U_max = 12√2 ≈ 17 V trừ sụt áp điốt.
+
+Câu 22. Bảng chân lí cổng AND 2 đầu vào có bao nhiêu trường hợp đầu ra bằng 1?
+*A. 1.
+B. 2.
+C. 3.
+D. 4.
+Lời giải: Chỉ khi A = B = 1.
+
+Câu 23. Mạch dao động dùng IC 555 thường được dùng để
+*A. tạo xung vuông (ví dụ nháy đèn LED).
+B. chỉnh lưu.
+C. ổn áp 5 V.
+D. khuếch đại công suất lớn.
+Lời giải: Ứng dụng IC 555.
+
+Câu 24. Lệnh analogRead(A0) trả về giá trị trong khoảng
+*A. 0 đến 1023 (ADC 10 bit).
+B. 0 đến 255.
+C. 0 đến 5.
+D. −1 đến 1.
+Lời giải: ADC 10 bit trên Arduino Uno.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về bản vẽ chi tiết:
+a) Bản vẽ chi tiết dùng để chế tạo và kiểm tra chi tiết. (Đ)
+b) Bản vẽ chi tiết có yêu cầu kĩ thuật như dung sai, nhiệt luyện. (Đ)
+c) Bản vẽ chi tiết không ghi kích thước. (S)
+d) Khung tên ghi tên chi tiết, vật liệu, tỉ lệ. (Đ)
+Lời giải:
+**a) Đúng.** Công dụng.
+**b) Đúng.** Nội dung yêu cầu kĩ thuật.
+**c) Sai.** Kích thước là nội dung bắt buộc.
+**d) Đúng.** Nội dung khung tên.
+
+Câu 2. Về động cơ đốt trong trên xe máy:
+a) Xe máy thường dùng động cơ xăng 4 kì, một xi lanh. (Đ)
+b) Động cơ làm mát bằng không khí có cánh tản nhiệt trên xi lanh. (Đ)
+c) Xe máy tay ga không có bộ truyền động nào từ động cơ đến bánh sau. (S)
+d) Thay dầu định kì giúp tăng tuổi thọ động cơ. (Đ)
+Lời giải:
+**a) Đúng.** Phổ biến hiện nay.
+**b) Đúng.** Làm mát bằng gió.
+**c) Sai.** Có bộ truyền đai (CVT) và bánh răng giảm tốc.
+**d) Đúng.** Dầu bôi trơn bị biến chất theo thời gian.
+
+Câu 3. Một gia đình dùng máy bơm nước 750 W, mỗi ngày bơm 40 phút.
+a) Điện năng tiêu thụ mỗi ngày là 0,5 kWh. (Đ)
+b) Mỗi tháng (30 ngày) tiêu thụ 15 kWh. (Đ)
+c) Dòng điện qua máy bơm ở 220 V xấp xỉ 0,34 A. (S)
+d) Nên nối đất vỏ máy bơm để an toàn. (Đ)
+Lời giải:
+**a) Đúng.** 0,75 kW × 2/3 h = 0,5 kWh.
+**b) Đúng.** 0,5 × 30 = 15 kWh.
+**c) Sai.** I = 750/220 ≈ 3,4 A.
+**d) Đúng.** Nối đất chống điện giật do rò.
+
+Câu 4. Về hệ thống điều khiển tự động dùng vi điều khiển:
+a) Cảm biến cung cấp thông tin đầu vào cho vi điều khiển. (Đ)
+b) Cơ cấu chấp hành (động cơ, rơ le, đèn) thực hiện lệnh đầu ra. (Đ)
+c) Vi điều khiển có thể trực tiếp cấp dòng vài ampe cho động cơ mà không cần mạch công suất. (S)
+d) Chương trình điều khiển được nạp vào bộ nhớ của vi điều khiển. (Đ)
+Lời giải:
+**a) Đúng.** Khối đầu vào.
+**b) Đúng.** Khối chấp hành.
+**c) Sai.** Chân vi điều khiển chỉ cấp vài chục mA.
+**d) Đúng.** Nạp chương trình vào Flash.
