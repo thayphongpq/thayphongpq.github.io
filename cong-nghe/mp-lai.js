@@ -28,7 +28,7 @@
     for (t = 0; t < 10; t++) { c.rotate(Math.PI / 5); c.fillRect(-3, 14, 6, 6); } c.restore();
     c.fillStyle = "#0f172a"; c.fillText("Bánh răng", 110, 265); c.fillText("Thanh răng", 110, 340);
     // xe nhìn từ trên
-    var ox = 650, oy = 330; K = isFinite(k.R) ? Math.min(40, 330 / k.R) : 40;
+    var ox = 620, oy = 330; K = isFinite(k.R) ? Math.min(40, 300 / k.R) : 40;
     c.fillStyle = "#dbeafe"; c.fillRect(ox - B * K * 0.75, oy - L * K * 1.25, B * K * 1.5, L * K * 1.5);
     c.strokeStyle = "#2563eb"; c.lineWidth = 2; c.strokeRect(ox - B * K * 0.75, oy - L * K * 1.25, B * K * 1.5, L * K * 1.5);
     banh(ox - B / 2 * K, oy, 0); banh(ox + B / 2 * K, oy, 0);
