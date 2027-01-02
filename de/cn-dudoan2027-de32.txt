@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 32
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ nano được ứng dụng để
+*A. chế tạo vật liệu có kích thước cỡ nanomet với tính chất mới.
+B. đúc gang.
+C. cày ruộng.
+D. xây tường gạch.
+Lời giải: Ứng dụng công nghệ nano.
+
+Câu 2. Người thiết kế sản phẩm cần quan tâm đến vòng đời sản phẩm để
+*A. giảm tác động môi trường từ sản xuất đến thải bỏ, tái chế.
+B. sản phẩm nhanh hỏng.
+C. tăng rác thải.
+D. tăng giá bán.
+Lời giải: Thiết kế bền vững.
+
+Câu 3. Khổ giấy A4 có kích thước
+*A. 297 × 210 mm.
+B. 420 × 297 mm.
+C. 594 × 420 mm.
+D. 148 × 105 mm.
+Lời giải: Khổ A4.
+
+Câu 4. Hình chiếu trục đo xiên góc cân có hệ số biến dạng theo trục O'y' bằng
+*A. 0,5.
+B. 1.
+C. 2.
+D. 0,82.
+Lời giải: Trục đo xiên góc cân: p = r = 1, q = 0,5.
+
+Câu 5. Sau khi chế tạo mẫu, bước tiếp theo trong thiết kế kĩ thuật là
+*A. thử nghiệm, đánh giá và hoàn thiện.
+B. bán ngay.
+C. huỷ mẫu.
+D. bỏ qua kiểm tra.
+Lời giải: Quy trình thiết kế.
+
+Câu 6. Đồng thau là hợp kim của
+*A. đồng và kẽm.
+B. đồng và thiếc.
+C. sắt và cacbon.
+D. nhôm và magie.
+Lời giải: Thành phần đồng thau.
+
+Câu 7. Phương pháp nào giúp tăng độ cứng bề mặt chi tiết thép?
+*A. Tôi (nhiệt luyện).
+B. Sơn.
+C. Dán keo.
+D. Phủ nhựa.
+Lời giải: Nhiệt luyện tôi.
+
+Câu 8. Dây chuyền tự động lắp ráp ô tô sử dụng nhiều
+*A. robot hàn, robot sơn.
+B. trâu bò kéo.
+C. máy khâu.
+D. cối xay.
+Lời giải: Tự động hoá trong sản xuất ô tô.
+
+Câu 9. Nguồn động lực dùng cho máy bay phản lực là
+*A. động cơ tua bin khí.
+B. động cơ điêzen xe tải.
+C. động cơ hơi nước.
+D. động cơ điện pin AA.
+Lời giải: Động cơ phản lực.
+
+Câu 10. Thể tích công tác của một xi lanh bằng
+*A. diện tích đáy xi lanh nhân hành trình pít-tông.
+B. thể tích buồng cháy.
+C. tổng thể tích các xi lanh.
+D. đường kính nhân số xi lanh.
+Lời giải: V_ct = (πD²/4)·S.
+
+Câu 11. Thân xi lanh làm mát bằng nước có
+*A. áo nước bao quanh xi lanh.
+B. cánh tản nhiệt.
+C. bugi.
+D. bánh đà.
+Lời giải: Cấu tạo thân máy làm mát bằng nước.
+
+Câu 12. Bộ tiêu âm (ống bô) có tác dụng
+*A. giảm tiếng ồn khí thải.
+B. tăng công suất lên gấp đôi.
+C. làm mát dầu.
+D. lọc xăng.
+Lời giải: Vai trò bộ tiêu âm.
+
+Câu 13. Khi ô tô quay vòng, bánh xe phía ngoài quay
+*A. nhanh hơn bánh xe phía trong.
+B. chậm hơn.
+C. bằng nhau.
+D. đứng yên.
+Lời giải: Vai trò vi sai.
+
+Câu 14. Đèn đường tự động bật khi trời tối là ví dụ của
+*A. hệ thống điều khiển tự động dùng cảm biến ánh sáng.
+B. điều khiển bằng tay.
+C. hệ thống không có cảm biến.
+D. mạch chỉnh lưu.
+Lời giải: Tự động hoá chiếu sáng.
+
+Câu 15. Tải ba pha đối xứng nối tam giác, dòng điện dây bằng
+*A. √3 lần dòng điện pha.
+B. dòng điện pha.
+C. 3 lần dòng điện pha.
+D. một nửa dòng điện pha.
+Lời giải: Nối tam giác: I_d = √3·I_p.
+
+Câu 16. Trung tâm điều độ hệ thống điện quốc gia có nhiệm vụ
+*A. điều phối sản xuất, truyền tải điện cân bằng với nhu cầu.
+B. sản xuất xăng.
+C. bán thiết bị.
+D. xây dựng nhà ở.
+Lời giải: Vai trò điều độ.
+
+Câu 17. Kí hiệu ổ cắm điện trên sơ đồ điện nhằm
+*A. thể hiện vị trí và cách nối ổ cắm.
+B. trang trí.
+C. ghi giá tiền.
+D. biểu diễn bóng đèn.
+Lời giải: Kí hiệu sơ đồ điện.
+
+Câu 18. Nguyên nhân phổ biến gây cháy nổ do điện là
+*A. chập mạch, quá tải, tiếp xúc kém.
+B. dùng dây đúng tiết diện.
+C. có aptomat.
+D. có nối đất.
+Lời giải: Nguyên nhân cháy do điện.
+
+Câu 19. Hai điện trở 6 Ω mắc song song có điện trở tương đương
+*A. 3 Ω.
+B. 12 Ω.
+C. 6 Ω.
+D. 36 Ω.
+Lời giải: R = 6·6/(6+6) = 3 Ω.
+
+Câu 20. Linh kiện nào có khả năng tích trữ năng lượng điện trường?
+*A. Tụ điện.
+B. Điện trở.
+C. Điốt.
+D. Cầu chì.
+Lời giải: Tụ điện tích trữ điện trường.
+
+Câu 21. Mạch khuếch đại đảo có K = −8, U_vào = 0,5 V, nguồn ±12 V thì U_ra bằng
+A. 4 V.
+*B. −4 V.
+C. −12 V.
+D. 0,5 V.
+Lời giải: −8 × 0,5 = −4 V (chưa bão hoà).
+
+Câu 22. Cổng logic có bảng chân lí: 00→1, 01→1, 10→1, 11→0 là
+*A. NAND.
+B. NOR.
+C. XOR.
+D. AND.
+Lời giải: Đảo của AND.
+
+Câu 23. Mạch đếm dùng flip-flop thuộc loại
+*A. mạch dãy (có nhớ).
+B. mạch tổ hợp.
+C. mạch chỉnh lưu.
+D. mạch khuếch đại tương tự.
+Lời giải: Mạch đếm cần phần tử nhớ.
+
+Câu 24. Trong Arduino, câu lệnh if (nhietDo > 30) digitalWrite(8, HIGH); có tác dụng
+*A. bật thiết bị nối chân 8 khi nhiệt độ lớn hơn 30.
+B. tắt chân 8 luôn luôn.
+C. đọc nhiệt độ từ chân 8.
+D. chờ 30 giây.
+Lời giải: Cấu trúc điều kiện.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vật liệu và chọn vật liệu:
+a) Chọn vật liệu cần dựa vào yêu cầu làm việc của chi tiết. (Đ)
+b) Vỏ thiết bị điện thường làm bằng nhựa để cách điện. (Đ)
+c) Dây dẫn điện nên làm bằng vật liệu cách điện. (S)
+d) Giá thành vật liệu cũng là một tiêu chí khi lựa chọn. (Đ)
+Lời giải:
+**a) Đúng.** Nguyên tắc chọn vật liệu.
+**b) Đúng.** Ứng dụng nhựa.
+**c) Sai.** Lõi dây phải dẫn điện.
+**d) Đúng.** Tiêu chí kinh tế.
+
+Câu 2. Về bảo dưỡng ô tô, xe máy:
+a) Kiểm tra áp suất lốp định kì giúp an toàn và tiết kiệm nhiên liệu. (Đ)
+b) Thay lọc gió bẩn giúp động cơ nạp đủ không khí. (Đ)
+c) Dầu phanh không bao giờ cần kiểm tra. (S)
+d) Má phanh mòn cần được thay thế kịp thời. (Đ)
+Lời giải:
+**a) Đúng.** Lốp non tăng ma sát lăn.
+**b) Đúng.** Vai trò lọc gió.
+**c) Sai.** Dầu phanh cần kiểm tra, thay định kì.
+**d) Đúng.** An toàn phanh.
+
+Câu 3. Xét mạch LED đỏ (điện áp rơi 2 V, dòng 20 mA) dùng nguồn 5 V.
+a) Điện áp trên điện trở hạn dòng là 3 V. (Đ)
+b) Điện trở hạn dòng cần khoảng 150 Ω. (Đ)
+c) Không cần điện trở hạn dòng vì LED tự giới hạn dòng. (S)
+d) Công suất trên điện trở khoảng 0,06 W. (Đ)
+Lời giải:
+**a) Đúng.** 5 − 2 = 3 V.
+**b) Đúng.** R = 3/0,02 = 150 Ω.
+**c) Sai.** Thiếu điện trở, LED dễ cháy.
+**d) Đúng.** P = 3 × 0,02 = 0,06 W.
+
+Câu 4. Về hệ thống tưới cây tự động dùng Arduino và cảm biến độ ẩm đất:
+a) Cảm biến độ ẩm đưa tín hiệu về chân tương tự của Arduino. (Đ)
+b) Khi đất khô, Arduino bật máy bơm qua rơ le. (Đ)
+c) Máy bơm 220 V có thể nối trực tiếp vào chân Arduino. (S)
+d) Có thể đặt ngưỡng độ ẩm trong chương trình. (Đ)
+Lời giải:
+**a) Đúng.** Đọc bằng analogRead.
+**b) Đúng.** Rơ le đóng cắt bơm.
+**c) Sai.** Cần rơ le cách li, chân Arduino chỉ 5 V, vài chục mA.
+**d) Đúng.** Ngưỡng điều khiển.
