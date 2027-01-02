@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 50
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Khoa học, kĩ thuật và công nghệ có mối quan hệ
+*A. gắn bó, thúc đẩy lẫn nhau.
+B. hoàn toàn độc lập.
+C. đối lập nhau.
+D. không liên quan.
+Lời giải: Mối quan hệ khoa học – kĩ thuật – công nghệ.
+
+Câu 2. Công nghệ điều khiển và tự động hoá được ứng dụng trong
+*A. dây chuyền sản xuất, nhà thông minh, giao thông.
+B. chỉ nông nghiệp thủ công.
+C. chỉ may vá tay.
+D. không có ứng dụng.
+Lời giải: Ứng dụng tự động hoá.
+
+Câu 3. Bản vẽ chi tiết gồm các nội dung
+*A. hình biểu diễn, kích thước, yêu cầu kĩ thuật, khung tên.
+B. chỉ khung tên.
+C. chỉ bảng kê.
+D. chỉ ảnh chụp.
+Lời giải: Nội dung bản vẽ chi tiết.
+
+Câu 4. Hình cắt khác mặt cắt ở chỗ hình cắt biểu diễn
+*A. cả phần vật thể sau mặt phẳng cắt.
+B. chỉ tiết diện.
+C. chỉ đường bao ngoài.
+D. chỉ kích thước.
+Lời giải: Phân biệt hình cắt và mặt cắt.
+
+Câu 5. Nghề thiết kế đồ hoạ kĩ thuật cần kĩ năng
+*A. sử dụng phần mềm CAD, đọc và lập bản vẽ.
+B. chỉ hát hay.
+C. chỉ nấu ăn.
+D. chỉ chạy nhanh.
+Lời giải: Kĩ năng nghề.
+
+Câu 6. Thép hợp kim dụng cụ chứa W, Cr, V dùng làm
+*A. dao cắt, khuôn dập.
+B. dây dẫn điện.
+C. vỏ hộp giấy.
+D. ống nhựa.
+Lời giải: Ứng dụng thép dụng cụ.
+
+Câu 7. Nhiệt luyện "ram" sau khi tôi nhằm
+*A. giảm ứng suất, giảm giòn, tăng độ dai.
+B. tăng độ giòn.
+C. làm nóng chảy thép.
+D. sơn phủ bề mặt.
+Lời giải: Mục đích ram.
+
+Câu 8. Dây chuyền tự động đóng chai nước sử dụng
+*A. băng tải, cảm biến, cơ cấu chiết rót, đóng nắp tự động.
+B. chỉ sức người.
+C. chỉ búa tay.
+D. lò rèn.
+Lời giải: Ứng dụng dây chuyền tự động.
+
+Câu 9. Đặc điểm của động cơ đốt trong so với động cơ điện là
+*A. cần nhiên liệu, có khí thải, tiếng ồn lớn hơn.
+B. không có khí thải.
+C. không cần nhiên liệu.
+D. hiệu suất luôn cao hơn.
+Lời giải: So sánh nguồn động lực.
+
+Câu 10. Ở động cơ 4 kì, khi pít-tông đi xuống trong kì nổ, xupap nạp và xupap thải
+*A. đều đóng.
+B. đều mở.
+C. nạp mở, thải đóng.
+D. nạp đóng, thải mở suốt kì.
+Lời giải: Buồng cháy kín khi sinh công.
+
+Câu 11. Bộ phận biến chuyển động quay của trục cam thành chuyển động tịnh tiến của xupap là
+*A. con đội (và cò mổ).
+B. bugi.
+C. két nước.
+D. bánh đà.
+Lời giải: Dẫn động xupap.
+
+Câu 12. Vai trò của hệ thống làm mát là
+*A. giữ nhiệt độ các chi tiết trong giới hạn cho phép.
+B. tăng nhiệt độ động cơ vô hạn.
+C. cung cấp nhiên liệu.
+D. đánh lửa.
+Lời giải: Vai trò hệ thống làm mát.
+
+Câu 13. Vi sai trên ô tô được đặt ở
+*A. cầu chủ động.
+B. vô lăng.
+C. động cơ.
+D. két nước.
+Lời giải: Vị trí vi sai.
+
+Câu 14. Một hệ thống điều khiển tự động cơ bản gồm
+*A. tín hiệu vào, bộ điều khiển, đối tượng điều khiển, tín hiệu ra.
+B. chỉ nguồn điện.
+C. chỉ động cơ.
+D. chỉ người vận hành.
+Lời giải: Cấu trúc hệ điều khiển.
+
+Câu 15. Tải ba pha đối xứng nối sao vào lưới 380/220 V có công suất mỗi pha 2,2 kW (cos φ = 1). Dòng điện dây bằng
+*A. 10 A.
+B. 17,3 A.
+C. 5,8 A.
+D. 30 A.
+Lời giải: I = 2200/220 = 10 A.
+
+Câu 16. Lưới điện thông minh (smart grid) có đặc điểm
+*A. giám sát, điều khiển hai chiều, tích hợp năng lượng tái tạo.
+B. không dùng máy tính.
+C. chỉ truyền tải một chiều thủ công.
+D. không có cảm biến.
+Lời giải: Lưới điện thông minh.
+
+Câu 17. Đồng hồ vạn năng chỉnh ở thang đo ACV dùng để đo
+*A. điện áp xoay chiều.
+B. điện áp một chiều.
+C. điện trở.
+D. dòng một chiều.
+Lời giải: Thang ACV.
+
+Câu 18. Khi đo điện áp lưới bằng đồng hồ vạn năng, cần
+*A. chọn đúng thang đo, cầm que đo ở phần cách điện.
+B. chọn thang đo điện trở.
+C. chạm tay vào đầu que.
+D. đo khi tay ướt.
+Lời giải: An toàn khi đo.
+
+Câu 19. Điện trở có vòng màu đỏ – tím – cam – kim nhũ có giá trị
+*A. 27 kΩ ± 5%.
+B. 2,7 kΩ ± 5%.
+C. 270 Ω ± 5%.
+D. 273 Ω ± 5%.
+Lời giải: 2, 7, ×10³ = 27 kΩ.
+
+Câu 20. Vai trò của tụ lọc nguồn là
+*A. san phẳng điện áp sau chỉnh lưu.
+B. tăng tần số.
+C. phát sáng.
+D. chỉnh lưu.
+Lời giải: Lọc nguồn.
+
+Câu 21. Mạch khuếch đại không đảo có R₁ = 3 kΩ, R_ht = 6 kΩ, U_vào = 2 V, nguồn ±12 V thì U_ra bằng
+A. 4 V.
+*B. 6 V.
+C. −4 V.
+D. 12 V.
+Lời giải: K = 1 + 2 = 3; U_ra = 6 V.
+
+Câu 22. Cổng logic cơ bản nào có thể dùng để xây dựng mọi cổng khác?
+*A. NAND (cổng vạn năng).
+B. chỉ cổng OR.
+C. chỉ cổng NOT.
+D. chỉ cổng XOR.
+Lời giải: NAND và NOR là cổng vạn năng.
+
+Câu 23. Trong mạch đếm nhị phân 3 bit, sau trạng thái 111 sẽ về trạng thái
+*A. 000.
+B. 110.
+C. 1000.
+D. 101.
+Lời giải: Mạch đếm quay vòng.
+
+Câu 24. Chân số 13 trên Arduino Uno thường nối sẵn với
+*A. đèn LED trên bo mạch.
+B. cảm biến nhiệt.
+C. loa.
+D. màn hình LCD.
+Lời giải: LED tích hợp ở chân 13.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vai trò của thiết kế kĩ thuật:
+a) Thiết kế kĩ thuật góp phần tạo ra sản phẩm mới. (Đ)
+b) Thiết kế giúp cải tiến sản phẩm để phù hợp nhu cầu. (Đ)
+c) Thiết kế kĩ thuật chỉ cần thiết cho ngành thời trang. (S)
+d) Thiết kế tốt giúp tiết kiệm chi phí sản xuất. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò sáng tạo.
+**b) Đúng.** Vai trò cải tiến.
+**c) Sai.** Cần thiết cho mọi ngành kĩ thuật.
+**d) Đúng.** Tối ưu thiết kế.
+
+Câu 2. Về động cơ đốt trong và ô tô:
+a) Động cơ là nguồn động lực của ô tô truyền thống. (Đ)
+b) Hệ thống truyền lực đưa mô men từ động cơ tới bánh xe. (Đ)
+c) Ô tô không cần hệ thống lái vì tự đi thẳng. (S)
+d) Hệ thống phanh đảm bảo an toàn khi giảm tốc, dừng xe. (Đ)
+Lời giải:
+**a) Đúng.** Nguồn động lực.
+**b) Đúng.** Chức năng truyền lực.
+**c) Sai.** Hệ thống lái điều khiển hướng.
+**d) Đúng.** Vai trò phanh.
+
+Câu 3. Hai tải một pha 220 V mắc song song: tải 1 là 880 W, tải 2 là 440 W.
+a) Dòng điện qua tải 1 là 4 A. (Đ)
+b) Dòng điện tổng là 6 A. (Đ)
+c) Điện trở tải 2 nhỏ hơn điện trở tải 1. (S)
+d) Tổng công suất là 1320 W. (Đ)
+Lời giải:
+**a) Đúng.** 880/220 = 4 A.
+**b) Đúng.** 4 + 2 = 6 A.
+**c) Sai.** R₂ = 220²/440 = 110 Ω > R₁ = 55 Ω.
+**d) Đúng.** 880 + 440 = 1320 W.
+
+Câu 4. Về ứng dụng cảm biến trong nhà thông minh:
+a) Cảm biến chuyển động bật đèn khi có người. (Đ)
+b) Cảm biến khói cảnh báo cháy. (Đ)
+c) Cảm biến nhiệt độ không thể điều khiển điều hoà. (S)
+d) Các cảm biến có thể kết nối với bộ điều khiển trung tâm qua mạng. (Đ)
+Lời giải:
+**a) Đúng.** Cảm biến PIR.
+**b) Đúng.** An toàn phòng cháy.
+**c) Sai.** Điều hoà tự động dựa vào cảm biến nhiệt độ.
+**d) Đúng.** Kết nối IoT.

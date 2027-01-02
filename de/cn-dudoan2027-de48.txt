@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 48
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Các thành phần cơ bản của một hệ thống kĩ thuật "tủ lạnh" ở đầu ra là
+*A. không khí lạnh trong tủ.
+B. điện năng từ ổ cắm.
+C. núm chỉnh nhiệt độ.
+D. phích cắm.
+Lời giải: Kết quả là đầu ra.
+
+Câu 2. Công nghệ sản xuất điện năng từ năng lượng mặt trời là công nghệ
+*A. điện – quang (quang điện).
+B. luyện kim.
+C. đúc.
+D. cắt gọt.
+Lời giải: Pin quang điện.
+
+Câu 3. Trong bản vẽ kĩ thuật, tỉ lệ được ghi ở
+*A. khung tên.
+B. góc trái phía trên tuỳ ý.
+C. mặt sau.
+D. không cần ghi.
+Lời giải: Tỉ lệ ghi trong khung tên.
+
+Câu 4. Hình chiếu trục đo xiên góc cân có góc giữa trục O'x' và O'y' là
+*A. 135°.
+B. 120°.
+C. 90°.
+D. 60°.
+Lời giải: Góc x'O'y' = 135°.
+
+Câu 5. Khi thiết kế sản phẩm cho học sinh, yếu tố người dùng cần quan tâm là
+*A. lứa tuổi, kích thước cơ thể, mức độ an toàn.
+B. giá vàng.
+C. thời tiết châu Âu.
+D. màu xe của nhà thiết kế.
+Lời giải: Yếu tố người sử dụng.
+
+Câu 6. Đồng được dùng làm cuộn dây động cơ điện vì
+*A. dẫn điện tốt, dễ kéo sợi.
+B. cách điện tốt.
+C. rất giòn.
+D. nặng hơn chì.
+Lời giải: Tính chất đồng.
+
+Câu 7. Gia công tinh nhằm
+*A. đạt kích thước chính xác và độ nhám bề mặt yêu cầu.
+B. cắt bỏ lượng vật liệu lớn nhanh.
+C. đúc phôi.
+D. sơn phủ.
+Lời giải: Gia công tinh.
+
+Câu 8. Một trong các nghề của lĩnh vực cơ khí là
+*A. thợ tiện, phay, hàn.
+B. bác sĩ.
+C. phóng viên.
+D. ca sĩ.
+Lời giải: Nghề cơ khí.
+
+Câu 9. Nguồn động lực trên máy phát điện gió là
+*A. sức gió làm quay tua bin.
+B. động cơ điêzen.
+C. ắc quy.
+D. pin mặt trời.
+Lời giải: Tua bin gió.
+
+Câu 10. Động cơ 2 kì có nhược điểm
+*A. tốn nhiên liệu hơn, ô nhiễm hơn động cơ 4 kì.
+B. không có pít-tông.
+C. không quay được.
+D. nặng hơn nhiều so với 4 kì cùng công suất.
+Lời giải: Nhược điểm động cơ 2 kì.
+
+Câu 11. Trục cam có các vấu cam dùng để
+*A. điều khiển đóng mở xupap đúng thời điểm.
+B. đánh lửa.
+C. làm mát.
+D. bơm xăng.
+Lời giải: Vai trò vấu cam.
+
+Câu 12. Cảm biến ô xi lắp trên
+*A. đường ống xả.
+B. két nước.
+C. bánh xe.
+D. vô lăng.
+Lời giải: Đo ô xi trong khí thải.
+
+Câu 13. Hệ thống phanh ABS dùng cảm biến
+*A. tốc độ bánh xe.
+B. nhiệt độ nước.
+C. áp suất dầu bôi trơn.
+D. mức xăng.
+Lời giải: Phát hiện bánh xe sắp bó cứng.
+
+Câu 14. Hệ thống điều khiển tự động trong nhà kính giúp
+*A. duy trì nhiệt độ, độ ẩm, ánh sáng phù hợp cho cây.
+B. làm cây chết.
+C. tăng sâu bệnh.
+D. không có tác dụng.
+Lời giải: Nông nghiệp công nghệ cao.
+
+Câu 15. Điện áp dây của lưới ba pha là 220 V thì điện áp pha là
+A. 380 V.
+*B. khoảng 127 V.
+C. 220 V.
+D. 660 V.
+Lời giải: U_p = 220/√3 ≈ 127 V.
+
+Câu 16. Điện năng được đo bằng đơn vị thông dụng là
+*A. kWh.
+B. kW.
+C. V.
+D. A.
+Lời giải: Đơn vị điện năng.
+
+Câu 17. Khi đi dây điện trong nhà, dây dẫn nên
+*A. luồn trong ống bảo vệ, đi gọn gàng.
+B. để trần trên sàn.
+C. quấn quanh cột kim loại.
+D. buộc vào ống nước.
+Lời giải: Lắp đặt an toàn.
+
+Câu 18. Để phòng chống cháy nổ do điện ở gia đình, nên
+*A. lắp aptomat, không dùng quá tải, kiểm tra dây định kì.
+B. cắm nhiều thiết bị vào một ổ.
+C. dùng dây nhỏ cho bếp điện.
+D. bỏ cầu chì.
+Lời giải: Phòng chống cháy nổ.
+
+Câu 19. Điện trở tương đương của 100 Ω nối tiếp với 1 kΩ là
+*A. 1,1 kΩ.
+B. 101 Ω.
+C. 90,9 Ω.
+D. 100 kΩ.
+Lời giải: 100 + 1000 = 1100 Ω.
+
+Câu 20. LED RGB có thể phát
+*A. nhiều màu nhờ kết hợp ba màu đỏ, lục, lam.
+B. chỉ màu trắng.
+C. chỉ màu đỏ.
+D. tia X.
+Lời giải: Pha trộn màu.
+
+Câu 21. Mạch khuếch đại đảo dùng op-amp có R_ht = R₁ thì
+*A. U_ra = −U_vào (mạch đảo dấu).
+B. U_ra = U_vào.
+C. U_ra = 2U_vào.
+D. U_ra = 0.
+Lời giải: K = −1.
+
+Câu 22. Biểu thức Y = A + B có giá trị 0 khi
+*A. A = 0 và B = 0.
+B. A = 1 và B = 0.
+C. A = 0 và B = 1.
+D. A = 1 và B = 1.
+Lời giải: Cổng OR.
+
+Câu 23. Mạch phân kênh (demultiplexer) có chức năng
+*A. đưa một tín hiệu vào tới một trong nhiều đầu ra.
+B. chọn một trong nhiều đầu vào.
+C. chỉnh lưu.
+D. khuếch đại.
+Lời giải: Chức năng DEMUX.
+
+Câu 24. Chân A0–A5 trên Arduino Uno chủ yếu dùng để
+*A. đọc tín hiệu tương tự.
+B. cấp nguồn 12 V.
+C. nối đất.
+D. nạp chương trình.
+Lời giải: Chân tương tự.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về dự án chế tạo sản phẩm bằng gia công cắt gọt:
+a) Cần lập bản vẽ chi tiết trước khi gia công. (Đ)
+b) Cần lập quy trình các bước gia công. (Đ)
+c) Không cần kiểm tra sản phẩm sau khi gia công. (S)
+d) Phải tuân thủ an toàn khi vận hành máy. (Đ)
+Lời giải:
+**a) Đúng.** Bản vẽ là căn cứ.
+**b) Đúng.** Quy trình công nghệ.
+**c) Sai.** Cần kiểm tra kích thước, chất lượng.
+**d) Đúng.** An toàn lao động.
+
+Câu 2. Về bánh xe và hệ thống treo ô tô:
+a) Bánh xe gồm vành và lốp. (Đ)
+b) Hệ thống treo giúp xe êm dịu khi đi trên đường xấu. (Đ)
+c) Lốp xe không cần có gai. (S)
+d) Giảm chấn dập tắt nhanh dao động của thân xe. (Đ)
+Lời giải:
+**a) Đúng.** Cấu tạo bánh xe.
+**b) Đúng.** Vai trò hệ thống treo.
+**c) Sai.** Gai lốp tăng bám đường.
+**d) Đúng.** Vai trò giảm chấn.
+
+Câu 3. Một bếp điện 220 V – 1500 W và một ấm điện 220 V – 1800 W cùng cắm vào một ổ cắm định mức 10 A.
+a) Dòng điện bếp xấp xỉ 6,8 A. (Đ)
+b) Tổng dòng điện khi dùng cùng lúc xấp xỉ 15 A. (Đ)
+c) Dùng cùng lúc vẫn an toàn vì dưới định mức ổ cắm. (S)
+d) Nên dùng ổ cắm riêng, phù hợp cho mỗi thiết bị công suất lớn. (Đ)
+Lời giải:
+**a) Đúng.** 1500/220 ≈ 6,8 A.
+**b) Đúng.** 3300/220 = 15 A.
+**c) Sai.** 15 A vượt 10 A, nguy cơ quá tải.
+**d) Đúng.** Sử dụng an toàn.
+
+Câu 4. Về mạch khuếch đại tín hiệu micro dùng op-amp:
+a) Tín hiệu micro rất nhỏ nên cần khuếch đại. (Đ)
+b) Có thể dùng mạch khuếch đại không đảo. (Đ)
+c) Hệ số khuếch đại càng lớn thì tín hiệu ra không bao giờ bị méo. (S)
+d) Nguồn cấp giới hạn biên độ tín hiệu ra. (Đ)
+Lời giải:
+**a) Đúng.** Tín hiệu cỡ mV.
+**b) Đúng.** Cấu hình phù hợp.
+**c) Sai.** Vượt nguồn sẽ bão hoà, méo.
+**d) Đúng.** Giới hạn bão hoà.

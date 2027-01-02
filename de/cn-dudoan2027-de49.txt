@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 49
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ có vai trò gì đối với giáo dục?
+*A. Hỗ trợ dạy học trực tuyến, học liệu số, mô phỏng.
+B. Làm giáo dục lạc hậu.
+C. Cấm học sinh học tập.
+D. Không có vai trò.
+Lời giải: Ứng dụng công nghệ trong giáo dục.
+
+Câu 2. Công nghệ cán kim loại tạo ra
+*A. thép tấm, thép hình, thép thanh.
+B. bánh răng chính xác.
+C. chi tiết đúc phức tạp.
+D. linh kiện điện tử.
+Lời giải: Sản phẩm cán.
+
+Câu 3. Kích thước chuẩn của khổ giấy A0 có diện tích
+*A. 1 m².
+B. 0,5 m².
+C. 2 m².
+D. 0,25 m².
+Lời giải: A0 = 841 × 1189 mm ≈ 1 m².
+
+Câu 4. Để vẽ hình chiếu của vật thể có lỗ khuất, cạnh khuất được vẽ bằng
+*A. nét đứt mảnh.
+B. nét liền đậm.
+C. nét gạch chấm.
+D. nét lượn sóng.
+Lời giải: Quy ước cạnh khuất.
+
+Câu 5. Ý tưởng thiết kế được đánh giá tốt khi
+*A. giải quyết được vấn đề, đáp ứng tiêu chí, khả thi.
+B. khác thường nhưng không dùng được.
+C. tốn kém nhất.
+D. phức tạp nhất.
+Lời giải: Đánh giá ý tưởng.
+
+Câu 6. Vật liệu có tính dẫn nhiệt tốt dùng làm đáy nồi là
+*A. nhôm, đồng, inox nhiều lớp.
+B. gỗ.
+C. nhựa.
+D. cao su.
+Lời giải: Vật liệu dẫn nhiệt.
+
+Câu 7. Gia công thô nhằm
+*A. bóc đi phần lớn lượng dư, tạo hình dáng gần đúng.
+B. đạt độ nhẵn cao nhất.
+C. kiểm tra cuối cùng.
+D. đóng gói.
+Lời giải: Gia công thô.
+
+Câu 8. Ưu điểm của công nghệ gia công CNC so với gia công thủ công là
+*A. độ chính xác cao, lặp lại tốt, gia công được biên dạng phức tạp.
+B. cần thợ lành nghề điều khiển tay từng đường cắt.
+C. chậm hơn.
+D. kém chính xác.
+Lời giải: Ưu điểm CNC.
+
+Câu 9. Động cơ đốt trong gồm hai cơ cấu và bốn hệ thống (động cơ xăng có thêm hệ thống đánh lửa). Hai cơ cấu là
+*A. cơ cấu trục khuỷu – thanh truyền và cơ cấu phối khí.
+B. cơ cấu lái và cơ cấu phanh.
+C. cơ cấu treo và cơ cấu truyền lực.
+D. cơ cấu đèn và còi.
+Lời giải: Cấu tạo chung động cơ.
+
+Câu 10. Dung tích 1,5 L của ô tô 4 xi lanh nghĩa là mỗi xi lanh có thể tích công tác khoảng
+A. 1,5 L.
+*B. 0,375 L.
+C. 6 L.
+D. 0,15 L.
+Lời giải: 1,5/4 = 0,375 L.
+
+Câu 11. Nếu khe hở xupap quá nhỏ, xupap có thể
+*A. đóng không kín khi nóng, gây lọt khí, cháy xupap.
+B. đóng quá kín.
+C. không bao giờ mở.
+D. tăng công suất đáng kể.
+Lời giải: Khe hở nhiệt xupap.
+
+Câu 12. Hệ thống bôi trơn vung té thường gặp ở
+*A. động cơ nhỏ, đơn giản.
+B. động cơ tàu thuỷ lớn.
+C. tua bin khí.
+D. động cơ điện.
+Lời giải: Bôi trơn vung té.
+
+Câu 13. Tay phanh/đạp phanh tác động lên
+*A. cơ cấu phanh ở bánh xe qua dẫn động cơ khí hoặc thuỷ lực.
+B. bugi.
+C. két nước.
+D. hộp số trực tiếp.
+Lời giải: Dẫn động phanh.
+
+Câu 14. Kĩ thuật điện tử góp phần quan trọng vào
+*A. máy tính, điện thoại, thiết bị điều khiển tự động.
+B. chỉ trồng lúa.
+C. chỉ nấu ăn.
+D. không lĩnh vực nào.
+Lời giải: Vai trò điện tử.
+
+Câu 15. Tải ba pha gồm ba bóng đèn giống nhau nối sao có dây trung tính. Nếu đứt bóng ở pha A thì
+*A. hai bóng pha B, C vẫn sáng bình thường.
+B. cả ba bóng tắt.
+C. hai bóng còn lại cháy ngay.
+D. hai bóng còn lại sáng gấp đôi.
+Lời giải: Dây trung tính giữ điện áp pha.
+
+Câu 16. Điện năng từ nhà máy đến hộ tiêu thụ đi qua trình tự
+*A. nhà máy → tăng áp → truyền tải → hạ áp → phân phối → hộ tiêu thụ.
+B. hộ tiêu thụ → nhà máy.
+C. nhà máy → hộ tiêu thụ không qua biến áp.
+D. hạ áp → nhà máy → tăng áp.
+Lời giải: Sơ đồ hệ thống điện.
+
+Câu 17. Khi aptomat nhảy liên tục, cần
+*A. kiểm tra nguyên nhân quá tải, ngắn mạch trước khi đóng lại.
+B. dùng băng dính giữ aptomat.
+C. thay aptomat lớn hơn nhiều lần ngay.
+D. nối tắt aptomat.
+Lời giải: Xử lí sự cố an toàn.
+
+Câu 18. Nhãn năng lượng 5 sao trên thiết bị nghĩa là
+*A. thiết bị tiết kiệm điện ở mức cao nhất.
+B. tốn điện nhất.
+C. không tiết kiệm.
+D. chỉ là trang trí.
+Lời giải: Nhãn năng lượng.
+
+Câu 19. Tụ điện có kí hiệu 103 có điện dung
+*A. 10 nF.
+B. 103 pF.
+C. 1 μF.
+D. 100 nF.
+Lời giải: 10 × 10³ pF = 10 000 pF = 10 nF.
+
+Câu 20. Vai trò của transistor trong mạch khuếch đại âm thanh là
+*A. khuếch đại tín hiệu nhỏ thành tín hiệu lớn.
+B. chỉnh lưu.
+C. phát sáng.
+D. lưu trữ dữ liệu.
+Lời giải: Transistor khuếch đại.
+
+Câu 21. Mạch cộng đảo ba đầu vào, các điện trở bằng nhau 10 kΩ, U₁ = 1 V, U₂ = 1 V, U₃ = 2 V thì U_ra bằng
+A. 4 V.
+*B. −4 V.
+C. −2 V.
+D. 2 V.
+Lời giải: −(1 + 1 + 2) = −4 V.
+
+Câu 22. Với A = 0, B = 1, biểu thức Y = (A·B)' + A bằng
+*A. 1.
+B. 0.
+C. 2.
+D. không xác định.
+Lời giải: (0)' + 0 = 1.
+
+Câu 23. Số nhị phân 1100 bằng số thập phân
+A. 10.
+*B. 12.
+C. 14.
+D. 6.
+Lời giải: 8 + 4 = 12.
+
+Câu 24. Khi chương trình Arduino có lỗi cú pháp, phần mềm sẽ
+*A. báo lỗi khi biên dịch, không nạp được.
+B. tự sửa lỗi.
+C. nạp bình thường.
+D. làm hỏng bo mạch.
+Lời giải: Lỗi biên dịch.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về sản xuất cơ khí và môi trường:
+a) Phoi kim loại có thể thu gom để tái chế. (Đ)
+b) Dầu thải cần được thu gom, xử lí đúng quy định. (Đ)
+c) Có thể đổ dầu thải xuống cống. (S)
+d) Giảm tiếng ồn trong xưởng giúp bảo vệ sức khoẻ công nhân. (Đ)
+Lời giải:
+**a) Đúng.** Tái chế phoi.
+**b) Đúng.** Quản lí chất thải nguy hại.
+**c) Sai.** Gây ô nhiễm nguồn nước.
+**d) Đúng.** Bảo vệ thính giác.
+
+Câu 2. Về nguyên lí động cơ xăng 4 kì:
+a) Kì nạp: xupap nạp mở, pít-tông đi xuống. (Đ)
+b) Kì nén: hai xupap đóng, pít-tông đi lên. (Đ)
+c) Kì nổ: xupap thải mở, pít-tông đi lên. (S)
+d) Kì thải: xupap thải mở, pít-tông đi lên đẩy khí cháy ra. (Đ)
+Lời giải:
+**a) Đúng.** Kì nạp.
+**b) Đúng.** Kì nén.
+**c) Sai.** Kì nổ: hai xupap đóng, pít-tông đi xuống.
+**d) Đúng.** Kì thải.
+
+Câu 3. Một trường học dùng 40 quạt trần 75 W, mỗi ngày chạy 6 h.
+a) Tổng công suất là 3 kW. (Đ)
+b) Điện năng mỗi ngày là 18 kWh. (Đ)
+c) Trong 20 ngày tiêu thụ 180 kWh. (S)
+d) Tắt quạt khi không có người giúp tiết kiệm điện. (Đ)
+Lời giải:
+**a) Đúng.** 40 × 75 = 3000 W.
+**b) Đúng.** 3 × 6 = 18 kWh.
+**c) Sai.** 18 × 20 = 360 kWh.
+**d) Đúng.** Tiết kiệm điện.
+
+Câu 4. Về hệ thống điều khiển đèn giao thông dùng vi điều khiển:
+a) Vi điều khiển bật/tắt các đèn đỏ, vàng, xanh theo thời gian lập trình. (Đ)
+b) Có thể thêm cảm biến để điều chỉnh theo lưu lượng xe. (Đ)
+c) Đèn đỏ và đèn xanh của cùng một hướng phải sáng đồng thời. (S)
+d) Hàm delay() có thể dùng để tạo thời gian chờ mỗi pha đèn. (Đ)
+Lời giải:
+**a) Đúng.** Điều khiển theo thời gian.
+**b) Đúng.** Điều khiển thông minh.
+**c) Sai.** Đỏ và xanh cùng hướng không sáng cùng lúc.
+**d) Đúng.** Tạo thời gian trễ.
