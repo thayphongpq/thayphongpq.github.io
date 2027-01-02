@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Mô phỏng Arduino tự chỉnh độ sáng LED | Góc Lý - Tin</title><link rel="stylesheet" href="mp.css?v=3"></head>
+<body><header><a href="../#/cong-nghe/12">‹ Công nghệ 12</a><h1>Arduino tự chỉnh độ sáng LED theo ánh sáng – Công nghệ 12 · Chương 9 · Bài 25, 26</h1></header>
+<main><div class="hop"><canvas id="cv" width="1000" height="360"></canvas>
+<div class="dk"><label>Ánh sáng môi trường <input id="lux" type="range" min="1" max="1000" value="300"> <span id="vlux"></span> lux</label>
+<label><input type="checkbox" id="dao" checked> LED sáng hơn khi trời tối (map 1023 → 0)</label></div>
+<p>analogRead(A0) = <b id="adc"></b> · analogWrite(9, <b id="pwm"></b>) · Độ rộng xung: <b id="duty"></b></p></div>
+<div class="hop"><h2>Chương trình</h2><pre class="ma" id="ma"></pre>
+<p class="phu">Mạch: quang trở (LDR) nối tiếp điện trở 10 kΩ tạo cầu phân áp, điểm giữa vào A0; LED nối chân 9 (PWM) qua điện trở 220 Ω. Điện trở quang trở mô phỏng: R = 500 kΩ·(lux)^−0,7 (gần đúng). Trời càng sáng, R càng nhỏ, U_A0 càng lớn.</p></div></main>
+<script src="mp-arduino-led.js?v=1"></script></body></html>
