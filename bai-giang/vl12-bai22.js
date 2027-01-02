@@ -1402,8 +1402,8 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Một con tem in hình Rutherford cùng phương trình của phản ứng hạt nhân đầu tiên do con người thực hiện. **Người ta đã làm thí nghiệm thế nào? Hạt nhân có thể biến thành hạt nhân khác không?** Giải ô chữ để tìm từ khoá!",
-      "en": "A stamp shows Rutherford and the equation of the first nuclear reaction made by people. **How was the experiment done? Can a nucleus change into another nucleus?** Solve the crossword to find the keyword!"
+      "vi": "Con tem in phản ứng hạt nhân đầu tiên do con người thực hiện. **Hạt nhân có biến thành hạt nhân khác được không?** Giải ô chữ tìm từ khoá!",
+      "en": "A stamp shows the first nuclear reaction made by people. **Can a nucleus change into another nucleus?** Solve the crossword to find the keyword!"
      }
     },
     {

@@ -1254,8 +1254,8 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "**Câu hỏi:** Nếu bắn những “viên đạn” rất nhỏ vào một lá vàng mỏng, chúng sẽ bật lại hết hay đi xuyên qua? Đoán trước, giải ô chữ, rồi kiểm tra bằng thí nghiệm của Rutherford!",
-      "en": "**Question:** If we shoot tiny “bullets” at a thin gold foil, will they all bounce back or go through? Make a guess, solve the crossword, then check with Rutherford's experiment!"
+      "vi": "Bắn “viên đạn” rất nhỏ vào lá vàng mỏng: bật lại hết hay đi xuyên qua? Đoán trước, giải ô chữ rồi kiểm tra!",
+      "en": "Tiny “bullets” hit a thin gold foil: do they bounce back or go through? Guess, solve the crossword, then check!"
      }
     },
     {
