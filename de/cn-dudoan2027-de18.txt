@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 18
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ gia công áp lực gồm
+*A. rèn, dập, cán, kéo.
+B. tiện, phay, khoan.
+C. hàn hồ quang, hàn hơi.
+D. in 3D.
+Lời giải: Dùng ngoại lực làm kim loại biến dạng dẻo.
+
+Câu 2. Tiêu chí "hiệu quả" khi đánh giá công nghệ thể hiện qua
+A. màu sắc sản phẩm.
+*B. năng suất, chất lượng sản phẩm mà công nghệ mang lại.
+C. tên người phát minh.
+D. độ tuổi người dùng.
+Lời giải: Hiệu quả là kết quả đạt được.
+
+Câu 3. Nét vẽ nào dùng để biểu diễn trục đối xứng của vật?
+A. Nét liền đậm.
+B. Nét đứt mảnh.
+*C. Nét gạch chấm mảnh.
+D. Nét lượn sóng.
+Lời giải: Đường tâm, trục đối xứng vẽ nét gạch chấm mảnh.
+
+Câu 4. Trên bản vẽ chi tiết, "yêu cầu kĩ thuật" có thể gồm
+*A. độ nhám bề mặt, nhiệt luyện, làm tù cạnh sắc.
+B. giá bán sản phẩm.
+C. tên khách hàng.
+D. số lượng nhân viên.
+Lời giải: Yêu cầu về gia công, xử lí.
+
+Câu 5. Thiết kế kĩ thuật giúp
+A. tăng giá thành sản phẩm không cần thiết.
+*B. tạo ra sản phẩm mới hoặc cải tiến sản phẩm đáp ứng nhu cầu con người.
+C. loại bỏ sản xuất.
+D. giảm chất lượng.
+Lời giải: Vai trò của thiết kế kĩ thuật.
+
+Câu 6. Nhôm và hợp kim nhôm có đặc điểm nổi bật là
+*A. nhẹ, dẫn điện và dẫn nhiệt tốt, chống ăn mòn khá.
+B. nặng hơn thép.
+C. cách điện.
+D. giòn như gang.
+Lời giải: Nhôm nhẹ (khoảng 2,7 g/cm³).
+
+Câu 7. Máy CNC khác máy công cụ thông thường ở chỗ
+A. không cần điện.
+*B. điều khiển chuyển động dao cụ, phôi bằng chương trình số trên máy tính.
+C. chỉ gia công gỗ.
+D. phải điều khiển hoàn toàn bằng tay.
+Lời giải: CNC tự động theo chương trình.
+
+Câu 8. Dây chuyền lắp ráp ô tô hiện đại dùng robot hàn vì
+A. robot rẻ hơn mọi công nhân.
+*B. robot hàn chính xác, đồng đều, làm việc liên tục trong môi trường khói, nhiệt độc hại.
+C. robot không cần bảo trì.
+D. robot tự thiết kế xe.
+Lời giải: Ưu điểm robot trong công đoạn hàn.
+
+Câu 9. Cấu tạo chung của hệ thống cơ khí động lực KHÔNG gồm
+A. nguồn động lực.
+B. hệ thống truyền lực.
+C. máy công tác.
+*D. máy in 3D.
+Lời giải: Ba bộ phận chính: nguồn động lực, truyền lực, máy công tác.
+
+Câu 10. Thể tích toàn phần của xi lanh là thể tích khi pít-tông ở
+A. ĐCT.
+*B. ĐCD.
+C. giữa hành trình.
+D. bất kì vị trí nào.
+Lời giải: V_tp = V_ct + V_bc, khi pít-tông ở ĐCD.
+
+Câu 11. Ở động cơ 2 kì, quá trình quét khí là
+*A. dùng khí nạp mới đẩy khí thải ra ngoài.
+B. nén hỗn hợp cháy.
+C. đánh lửa.
+D. bôi trơn xi lanh.
+Lời giải: Quét khí thay khí thải bằng khí mới.
+
+Câu 12. Nhiệt độ làm việc bình thường của nước làm mát động cơ ô tô thường khoảng
+A. 20 – 30 °C.
+*B. 80 – 95 °C.
+C. 150 – 200 °C.
+D. 0 °C.
+Lời giải: Động cơ làm việc tốt ở khoảng 80–95 °C.
+
+Câu 13. Trong ô tô, hệ thống điện KHÔNG cung cấp năng lượng cho
+A. đèn chiếu sáng.
+B. máy khởi động.
+C. hệ thống đánh lửa.
+*D. hệ thống treo nhíp lá cơ khí.
+Lời giải: Nhíp lá là bộ phận cơ khí, không dùng điện.
+
+Câu 14. Cầu chì, aptomat thường được lắp trên dây nào?
+*A. Dây pha.
+B. Dây trung tính.
+C. Dây nối đất.
+D. Dây tín hiệu.
+Lời giải: Bảo vệ trên dây pha để khi ngắt, mạch không còn điện.
+
+Câu 15. Điện áp dây của lưới ba pha là điện áp giữa
+A. dây pha và dây trung tính.
+*B. hai dây pha.
+C. dây trung tính và đất.
+D. dây pha và đất qua người.
+Lời giải: Định nghĩa điện áp dây.
+
+Câu 16. Ưu điểm của điện gió ngoài khơi so với trên đất liền là
+*A. gió mạnh và ổn định hơn.
+B. chi phí xây dựng rẻ hơn.
+C. dễ bảo trì hơn.
+D. không cần máy phát.
+Lời giải: Ngoài khơi gió mạnh, ít vật cản.
+
+Câu 17. Một hộ dùng 300 kWh/tháng. Nếu lắp điện mặt trời sản xuất trung bình 12 kWh/ngày thì mỗi tháng (30 ngày) tự đáp ứng được
+A. 12 %.
+B. 60 %.
+*C. 120 % (thừa để bán lên lưới nếu có cơ chế).
+D. 30 %.
+Lời giải: 12 × 30 = 360 kWh > 300 kWh.
+
+Câu 18. Dấu hiệu nào cho thấy dây dẫn bị quá tải?
+A. Dây mát.
+*B. Vỏ dây nóng, có mùi khét, biến màu.
+C. Đèn sáng đều.
+D. Công tơ đứng yên.
+Lời giải: Quá tải làm dây nóng, nguy cơ cháy.
+
+Câu 19. Cuộn cảm trong mạch lọc nguồn một chiều mắc nối tiếp với tải nhằm
+*A. cản trở thành phần xoay chiều (gợn), cho dòng một chiều đi qua.
+B. ngăn dòng một chiều.
+C. tăng gợn.
+D. chỉnh lưu.
+Lời giải: Z_L lớn với xoay chiều, bằng 0 với một chiều.
+
+Câu 20. Một diode có kí hiệu 1N4007 thường dùng làm
+A. LED phát sáng.
+*B. diode chỉnh lưu trong bộ nguồn.
+C. transistor.
+D. tụ điện.
+Lời giải: 1N4007 là diode chỉnh lưu 1 A phổ biến.
+
+Câu 21. Mạch khuếch đại thuật toán có thể dùng trong
+*A. khuếch đại tín hiệu cảm biến, mạch so sánh, mạch lọc tích cực.
+B. chỉ mạch chỉnh lưu.
+C. chỉ làm nguồn điện.
+D. chỉ đo điện năng.
+Lời giải: Các ứng dụng cơ bản của op-amp.
+
+Câu 22. Trong điện tử số, mức logic 0 thường tương ứng với
+*A. điện áp thấp (gần 0 V).
+B. điện áp cao (gần 5 V).
+C. điện áp âm rất lớn.
+D. điện áp xoay chiều.
+Lời giải: Quy ước logic dương.
+
+Câu 23. IC 7432 chứa các cổng
+A. AND.
+*B. OR.
+C. NAND.
+D. NOT.
+Lời giải: 7432: 4 cổng OR hai đầu vào.
+
+Câu 24. Trong sơ đồ chức năng vi điều khiển, khối "bộ định thời" dùng để
+A. lưu chương trình.
+*B. đếm thời gian, tạo xung, tạo trễ chính xác.
+C. chuyển tín hiệu tương tự sang số.
+D. cấp nguồn.
+Lời giải: Timer tạo thời gian, PWM.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về hình chiếu trục đo:
+a) Hình chiếu trục đo vẽ bằng phép chiếu song song. (Đ)
+b) Hình chiếu trục đo xiên góc cân có góc X'O'Z' = 90°. (Đ)
+c) Hình chiếu trục đo cho biết chính xác mọi kích thước thật mà không cần hình chiếu vuông góc. (S)
+d) Hình chiếu trục đo giúp người đọc hình dung hình dạng ba chiều của vật. (Đ)
+Lời giải:
+**a) Đúng.** Định nghĩa.
+**b) Đúng.** Thông số xiên góc cân.
+**c) Sai.** Chế tạo vẫn dựa vào hình chiếu vuông góc, có biến dạng theo trục.
+**d) Đúng.** Công dụng chính.
+
+Câu 2. Về quy trình sản xuất cơ khí:
+a) Sản xuất đơn chiếc phù hợp với sản phẩm theo đơn đặt hàng riêng. (Đ)
+b) Sản xuất hàng khối thường dùng nhiều máy chuyên dùng và tự động hoá. (Đ)
+c) Kiểm tra chất lượng chỉ cần làm một lần khi sản phẩm hoàn thành, không cần ở các công đoạn. (S)
+d) Quản lí sản xuất tốt giúp giảm giá thành. (Đ)
+Lời giải:
+**a) Đúng.** Đặc điểm sản xuất đơn chiếc.
+**b) Đúng.** Đặc điểm sản xuất hàng khối.
+**c) Sai.** Kiểm tra ở từng công đoạn giúp phát hiện lỗi sớm.
+**d) Đúng.** Giảm lãng phí.
+
+Câu 3. Về mạng điện sản xuất quy mô nhỏ:
+a) Thường có trạm biến áp riêng hoặc lấy điện từ lưới hạ áp. (Đ)
+b) Tủ động lực cấp điện cho các động cơ của máy móc. (Đ)
+c) Mạng điện sản xuất quy mô nhỏ không cần thiết bị bảo vệ. (S)
+d) Vỏ các máy móc kim loại cần nối đất bảo vệ. (Đ)
+Lời giải:
+**a) Đúng.** Cấu trúc nguồn.
+**b) Đúng.** Vai trò tủ động lực.
+**c) Sai.** Cần aptomat, cầu chì, rơ le bảo vệ.
+**d) Đúng.** An toàn cho người lao động.
+
+Câu 4. Về mạch tự động điều chỉnh độ sáng LED dùng Arduino:
+a) Quang trở là cảm biến ánh sáng. (Đ)
+b) LED được điều khiển độ sáng bằng phương pháp điều chế độ rộng xung (PWM). (Đ)
+c) analogWrite(9, 0) làm LED ở chân 9 sáng mạnh nhất. (S)
+d) Khi chạy thử, có thể che quang trở bằng tay để kiểm tra mạch. (Đ)
+Lời giải:
+**a) Đúng.** Điện trở thay đổi theo ánh sáng.
+**b) Đúng.** PWM thay đổi độ sáng trung bình.
+**c) Sai.** Giá trị 0 là tắt, 255 là sáng nhất.
+**d) Đúng.** Cách kiểm tra đơn giản.

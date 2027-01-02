@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 19
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Thành phần nào KHÔNG thuộc cấu trúc của hệ thống kĩ thuật?
+A. Đầu vào.
+B. Bộ phận xử lí.
+C. Đầu ra.
+*D. Giá bán sản phẩm.
+Lời giải: Giá bán không phải phần tử kĩ thuật.
+
+Câu 2. Cách mạng công nghiệp lần thứ nhất bắt đầu ở nước
+*A. Anh.
+B. Mỹ.
+C. Nhật Bản.
+D. Việt Nam.
+Lời giải: Bắt đầu ở Anh cuối thế kỉ XVIII với máy hơi nước.
+
+Câu 3. Khổ giấy A4 có kích thước bằng
+A. một nửa khổ A2.
+*B. một nửa khổ A3.
+C. gấp đôi khổ A3.
+D. khổ A0.
+Lời giải: Mỗi khổ nhỏ hơn bằng một nửa khổ lớn liền trước.
+
+Câu 4. Ren trong (lỗ ren) vẽ ở hình cắt có đường đỉnh ren được vẽ bằng
+*A. nét liền đậm.
+B. nét liền mảnh.
+C. nét đứt.
+D. nét gạch chấm.
+Lời giải: Đỉnh ren liền đậm, chân ren liền mảnh.
+
+Câu 5. Dự án thiết kế sản phẩm đơn giản trong nhà trường thường kết thúc bằng
+A. bán sản phẩm ra thị trường.
+*B. trình bày sản phẩm, hồ sơ thiết kế và đánh giá theo tiêu chí.
+C. bỏ qua đánh giá.
+D. phá huỷ nguyên mẫu.
+Lời giải: Báo cáo, đánh giá kết quả.
+
+Câu 6. Vật liệu nào có khả năng dẫn điện tốt nhất trong các vật liệu sau?
+A. Cao su.
+B. Sứ.
+*C. Đồng.
+D. Nhựa PVC.
+Lời giải: Đồng là kim loại dẫn điện tốt.
+
+Câu 7. Khi gia công cắt gọt, "chế độ cắt" gồm
+*A. tốc độ cắt, lượng chạy dao, chiều sâu cắt.
+B. màu sắc phôi.
+C. giá thành dao.
+D. tên máy.
+Lời giải: Ba thông số chế độ cắt.
+
+Câu 8. Trong cách mạng công nghiệp 4.0, "bản sao số" (digital twin) của dây chuyền giúp
+A. thay thế hoàn toàn dây chuyền thật.
+*B. mô phỏng, giám sát, dự báo hỏng hóc và tối ưu vận hành dây chuyền thật.
+C. tăng tai nạn.
+D. không cần dữ liệu.
+Lời giải: Bản sao số là mô hình ảo đồng bộ dữ liệu với hệ thống thật.
+
+Câu 9. Người thợ sửa chữa động cơ tàu thuỷ làm việc trong lĩnh vực
+A. cơ khí chế tạo.
+*B. cơ khí động lực.
+C. điện tử viễn thông.
+D. xây dựng.
+Lời giải: Tàu thuỷ là máy động lực.
+
+Câu 10. Động cơ có 4 xi lanh thẳng hàng được gọi theo cách bố trí là
+*A. động cơ thẳng hàng.
+B. động cơ chữ V.
+C. động cơ hình sao.
+D. động cơ đối đỉnh.
+Lời giải: Phân loại theo cách bố trí xi lanh.
+
+Câu 11. Chốt pít-tông dùng để
+A. làm kín buồng cháy.
+*B. nối pít-tông với đầu nhỏ thanh truyền.
+C. đóng mở xupap.
+D. đánh lửa.
+Lời giải: Chốt pít-tông là khớp nối với thanh truyền.
+
+Câu 12. Bơm nước trong hệ thống làm mát thường được dẫn động từ
+*A. trục khuỷu qua dây đai (hoặc động cơ điện ở xe hiện đại).
+B. bánh xe.
+C. hộp số.
+D. vô lăng.
+Lời giải: Bơm nước quay theo động cơ.
+
+Câu 13. Ô tô dẫn động bốn bánh (4WD) có ưu điểm
+A. tiết kiệm nhiên liệu nhất.
+*B. lực kéo tốt, vượt địa hình xấu, đường trơn tốt hơn.
+C. không cần hộp số.
+D. không cần phanh.
+Lời giải: Cả bốn bánh đều là bánh chủ động.
+
+Câu 14. Sản xuất điện năng ở nhà máy nhiệt điện khí dùng nhiên liệu
+A. urani.
+*B. khí thiên nhiên.
+C. ánh nắng.
+D. gió.
+Lời giải: Nhiệt điện khí đốt khí thiên nhiên.
+
+Câu 15. Tải ba pha nối sao đối xứng có điện áp dây 380 V, dòng điện dây 5 A, tải thuần trở. Công suất tải xấp xỉ
+A. 1,9 kW.
+*B. 3,3 kW.
+C. 5,7 kW.
+D. 1,1 kW.
+Lời giải: P = 3·U_p·I_p = 3 × 220 × 5 = 3300 W.
+
+Câu 16. Trong hệ thống điện quốc gia, tải nào sau đây thuộc nhóm phụ tải công nghiệp?
+*A. Nhà máy sản xuất thép.
+B. Hộ gia đình.
+C. Trường học.
+D. Bệnh viện.
+Lời giải: Phân loại phụ tải.
+
+Câu 17. Thiết bị điện có kí hiệu "IP44" cho biết
+A. công suất 44 W.
+*B. cấp bảo vệ chống bụi, chống nước của vỏ thiết bị.
+C. điện áp 44 V.
+D. dòng điện 44 A.
+Lời giải: Chỉ số IP về bảo vệ vỏ.
+
+Câu 18. Hành vi nào gây lãng phí điện năng?
+A. Tắt điều hoà khi ra khỏi phòng.
+*B. Để ti vi ở chế độ chờ suốt đêm, bật đèn khi trời sáng.
+C. Dùng đèn LED.
+D. Tận dụng ánh sáng tự nhiên.
+Lời giải: Chế độ chờ, bật đèn không cần thiết gây lãng phí.
+
+Câu 19. Điện trở có công suất danh định 0,25 W nghĩa là
+*A. công suất toả nhiệt lớn nhất cho phép của điện trở là 0,25 W.
+B. điện trở luôn tiêu thụ 0,25 W.
+C. trị số điện trở là 0,25 Ω.
+D. điện áp định mức 0,25 V.
+Lời giải: Vượt công suất này điện trở có thể cháy.
+
+Câu 20. Khi dùng đồng hồ vạn năng đo điện trở, cần
+A. đo khi mạch đang có điện.
+*B. ngắt điện và tách linh kiện (hoặc một đầu) khỏi mạch trước khi đo.
+C. để thang đo điện áp.
+D. nối tắt hai que đo vào nguồn.
+Lời giải: Đo điện trở khi mạch không có điện để chính xác và an toàn.
+
+Câu 21. Mạch khuếch đại không đảo luôn có hệ số khuếch đại
+*A. lớn hơn hoặc bằng 1.
+B. nhỏ hơn 1.
+C. âm.
+D. bằng 0.
+Lời giải: K = 1 + R_ht/R_1 ≥ 1.
+
+Câu 22. Cổng AND với một đầu vào luôn bằng 0 thì đầu ra
+*A. luôn bằng 0.
+B. luôn bằng 1.
+C. bằng đầu vào còn lại.
+D. bằng đảo của đầu vào còn lại.
+Lời giải: A·0 = 0.
+
+Câu 23. Cổng OR với một đầu vào luôn bằng 0 thì đầu ra
+A. luôn bằng 0.
+B. luôn bằng 1.
+*C. bằng đầu vào còn lại.
+D. bằng đảo của đầu vào còn lại.
+Lời giải: A + 0 = A.
+
+Câu 24. Lệnh Serial.println(giatri) trong Arduino dùng để
+A. bật LED.
+*B. gửi giá trị lên máy tính qua cổng nối tiếp để theo dõi.
+C. đọc cảm biến.
+D. tạo trễ.
+Lời giải: Dùng với Serial Monitor.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về bản vẽ xây dựng:
+a) Mặt bằng là hình cắt bằng của ngôi nhà. (Đ)
+b) Mặt cắt thể hiện các bộ phận theo chiều cao ngôi nhà. (Đ)
+c) Bản vẽ nhà không cần ghi kích thước. (S)
+d) Kí hiệu quy ước dùng để biểu diễn cửa đi, cửa sổ, cầu thang. (Đ)
+Lời giải:
+**a) Đúng.** Mặt phẳng cắt ngang qua cửa sổ.
+**b) Đúng.** Mặt cắt cho biết chiều cao tầng, mái, móng.
+**c) Sai.** Bản vẽ nhà phải ghi kích thước.
+**d) Đúng.** Theo tiêu chuẩn bản vẽ xây dựng.
+
+Câu 2. Về động cơ đốt trong 4 kì xăng:
+a) Trong một chu trình, bugi bật tia lửa một lần ở mỗi xi lanh. (Đ)
+b) Trục cam quay một vòng trong một chu trình. (Đ)
+c) Ở kì nén, xupap nạp mở để nạp thêm hỗn hợp. (S)
+d) Nhiệt năng của khí cháy được biến thành cơ năng ở kì cháy – giãn nở. (Đ)
+Lời giải:
+**a) Đúng.** Một lần đánh lửa/chu trình.
+**b) Đúng.** Trục cam quay bằng nửa tốc độ trục khuỷu.
+**c) Sai.** Kì nén cả hai xupap đóng.
+**d) Đúng.** Kì sinh công.
+
+Câu 3. Về sản xuất điện năng:
+a) Nhà máy thuỷ điện có thể điều chỉnh công suất nhanh, phù hợp chạy giờ cao điểm. (Đ)
+b) Nhà máy điện mặt trời phát điện cả ban đêm khi không có lưu trữ. (S)
+c) Nhà máy nhiệt điện than cần xử lí khói thải để giảm ô nhiễm. (Đ)
+d) Điện gió phụ thuộc tốc độ gió. (Đ)
+Lời giải:
+**a) Đúng.** Tuabin nước khởi động, thay đổi tải nhanh.
+**b) Sai.** Không có nắng thì không phát.
+**c) Đúng.** Lọc bụi, khử lưu huỳnh.
+**d) Đúng.** Công suất phụ thuộc gió.
+
+Câu 4. Về điện trở và đồng hồ vạn năng:
+a) Điện trở vòng màu vàng – tím – cam – nhũ vàng có trị số 47 kΩ ± 5 %. (Đ)
+b) Đo điện trở trong mạch đang có điện sẽ cho kết quả chính xác nhất. (S)
+c) Điện trở 470 Ω mắc nối tiếp với LED để hạn chế dòng điện qua LED. (Đ)
+d) Hai điện trở 1 kΩ mắc song song có điện trở tương đương 500 Ω. (Đ)
+Lời giải:
+**a) Đúng.** 47 × 10³ Ω.
+**b) Sai.** Phải ngắt điện khi đo điện trở.
+**c) Đúng.** Điện trở hạn dòng.
+**d) Đúng.** R = 1000/2 = 500 Ω.
