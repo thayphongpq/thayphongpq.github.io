@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 11
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Khái niệm nào đúng về công nghệ?
+A. Là sự hiểu biết về bản chất của tự nhiên.
+*B. Là giải pháp, quy trình, bí quyết kĩ thuật để biến đổi nguồn lực thành sản phẩm.
+C. Là môn học về máy tính.
+D. Là việc trồng trọt, chăn nuôi.
+Lời giải: Khoa học khám phá bản chất; công nghệ biến đổi nguồn lực thành sản phẩm.
+
+Câu 2. Công nghệ luyện kim chủ yếu tạo ra
+*A. kim loại, hợp kim từ quặng.
+B. chất dẻo từ dầu mỏ.
+C. điện năng từ than.
+D. phần mềm máy tính.
+Lời giải: Luyện kim tách, tinh luyện kim loại từ quặng.
+
+Câu 3. Hình chiếu trục đo vuông góc đều có hệ số biến dạng
+*A. p = q = r = 1 (quy ước).
+B. p = r = 1, q = 0,5.
+C. p = q = 0,5, r = 1.
+D. p = q = r = 2.
+Lời giải: Vuông góc đều dùng hệ số quy ước bằng 1 trên cả ba trục.
+
+Câu 4. Kí hiệu M10 × 1,25 LH trên bản vẽ cho biết
+A. ren phải, đường kính 1,25 mm.
+*B. ren hệ mét, đường kính danh nghĩa 10 mm, bước 1,25 mm, hướng xoắn trái.
+C. ren ống 10 inch.
+D. ren hình thang bước 10 mm.
+Lời giải: LH là ren trái.
+
+Câu 5. Phần mềm nào sau đây thường dùng để vẽ kĩ thuật và dựng mô hình 3D?
+A. Microsoft Excel.
+*B. AutoCAD, SolidWorks, Fusion 360.
+C. Trình duyệt web.
+D. Phần mềm nghe nhạc.
+Lời giải: Đó là các phần mềm CAD phổ biến.
+
+Câu 6. Gang xám thường được dùng làm thân máy, vỏ hộp số vì
+A. rất dẻo, dễ dát mỏng.
+*B. đúc tốt, giảm rung tốt, giá rẻ.
+C. dẫn điện tốt nhất.
+D. nhẹ hơn nhôm.
+Lời giải: Gang xám có tính đúc tốt, hấp thụ rung.
+
+Câu 7. Quy trình công nghệ gia công một chi tiết thường bắt đầu bằng
+*A. nghiên cứu bản vẽ chi tiết.
+B. đánh bóng chi tiết.
+C. kiểm tra sản phẩm.
+D. đóng gói.
+Lời giải: Phải hiểu yêu cầu kĩ thuật trên bản vẽ trước.
+
+Câu 8. Tự động hoá trong sản xuất cơ khí dưới tác động của cách mạng công nghiệp 4.0 đặc trưng bởi
+A. máy hơi nước.
+B. chỉ dùng máy công cụ thủ công.
+*C. máy móc kết nối IoT, thu thập dữ liệu và điều chỉnh thông minh.
+D. loại bỏ hoàn toàn con người.
+Lời giải: Nhà máy thông minh kết nối thực – số.
+
+Câu 9. Ngành nghề nào thuộc lĩnh vực cơ khí động lực?
+A. Lập trình web.
+*B. Kĩ thuật viên bảo dưỡng, sửa chữa ô tô.
+C. Kế toán.
+D. Thợ điện dân dụng.
+Lời giải: Bảo dưỡng ô tô thuộc cơ khí động lực.
+
+Câu 10. Động cơ đốt trong gọi là "đốt trong" vì
+A. đặt bên trong xe.
+*B. nhiên liệu được đốt cháy ngay bên trong xi lanh của động cơ.
+C. có hệ thống làm mát bên trong.
+D. dùng điện bên trong.
+Lời giải: Khác động cơ đốt ngoài (máy hơi nước) đốt nhiên liệu bên ngoài.
+
+Câu 11. Trên xe máy, động cơ thường được làm mát bằng
+A. nước có bơm và két nước (tất cả các loại xe).
+*B. không khí nhờ các cánh tản nhiệt (ở nhiều xe phổ thông).
+C. dầu thuỷ lực của phanh.
+D. ắc quy.
+Lời giải: Xe máy phổ thông thường làm mát bằng gió qua cánh tản nhiệt.
+
+Câu 12. Hệ thống khởi động bằng động cơ điện có nhiệm vụ
+A. làm mát động cơ.
+*B. quay trục khuỷu đến tốc độ nhất định để động cơ tự nổ máy.
+C. tạo tia lửa điện.
+D. bôi trơn xi lanh.
+Lời giải: Máy khởi động quay trục khuỷu lúc khởi động.
+
+Câu 13. Lốp xe có kí hiệu 195/65 R15. Số 15 cho biết
+A. chiều rộng lốp 15 mm.
+*B. đường kính vành (la-zăng) 15 inch.
+C. tải trọng 15 tấn.
+D. áp suất 15 bar.
+Lời giải: R15: lốp bố tròn lắp vành 15 inch; 195 là bề rộng mm, 65 là tỉ lệ chiều cao/bề rộng (%).
+
+Câu 14. Vai trò quan trọng nhất của kĩ thuật điện trong sản xuất là
+A. trang trí nhà xưởng.
+*B. cung cấp năng lượng và là nền tảng để tự động hoá sản xuất.
+C. thay thế hoàn toàn người lao động.
+D. giảm thông tin liên lạc.
+Lời giải: Điện năng là nguồn năng lượng chính, dễ điều khiển.
+
+Câu 15. Tải ba pha đối xứng nối tam giác có dòng điện dây 17,3 A. Dòng điện pha xấp xỉ
+A. 17,3 A.
+*B. 10 A.
+C. 30 A.
+D. 5,8 A.
+Lời giải: I_p = I_d/√3 ≈ 10 A.
+
+Câu 16. Thành phần nào của hệ thống điện quốc gia là nơi tiêu thụ điện năng?
+A. Nhà máy điện.
+B. Lưới truyền tải.
+*C. Phụ tải (hộ tiêu thụ).
+D. Trạm tăng áp.
+Lời giải: Phụ tải gồm công nghiệp, nông nghiệp, sinh hoạt…
+
+Câu 17. Chọn aptomat cho mạch điện có tổng công suất 3300 W, điện áp 220 V. Dòng điện định mức phù hợp nhất là
+A. 6 A.
+B. 10 A.
+*C. 20 A.
+D. 63 A.
+Lời giải: I = 3300/220 = 15 A; chọn định mức lớn hơn gần nhất: 20 A.
+
+Câu 18. Vì sao không nên dùng chung một ổ cắm nối dài cho nhiều thiết bị công suất lớn?
+A. Vì làm ổ cắm đẹp hơn.
+*B. Vì dòng điện tổng lớn có thể làm dây, ổ cắm quá nhiệt, gây cháy.
+C. Vì thiết bị chạy nhanh hơn.
+D. Vì tiết kiệm điện.
+Lời giải: Quá tải ổ cắm là nguyên nhân cháy nổ phổ biến.
+
+Câu 19. Đọc trị số điện trở ghi bằng mã số "472" (điện trở dán SMD)
+A. 472 Ω.
+*B. 4,7 kΩ.
+C. 47 kΩ.
+D. 4,72 Ω.
+Lời giải: 47 × 10² = 4700 Ω.
+
+Câu 20. Khi transistor làm khoá ở trạng thái bão hoà, điện áp giữa C và E
+*A. rất nhỏ (gần 0 V).
+B. bằng điện áp nguồn.
+C. âm rất lớn.
+D. không xác định.
+Lời giải: Bão hoà: transistor dẫn mạnh như khoá đóng, U_CE rất nhỏ.
+
+Câu 21. Mạch khuếch đại thuật toán có U+ nối với tín hiệu vào, U− nối với điểm giữa R_1 (về đất) và R_ht (về đầu ra). Đây là mạch
+A. khuếch đại đảo.
+*B. khuếch đại không đảo.
+C. so sánh không hồi tiếp.
+D. chỉnh lưu.
+Lời giải: Tín hiệu vào đầu không đảo, có hồi tiếp âm qua R_ht, R_1.
+
+Câu 22. Tín hiệu số có ưu điểm so với tín hiệu tương tự là
+A. luôn có biên độ lớn hơn.
+*B. ít bị ảnh hưởng bởi nhiễu, dễ lưu trữ và xử lí bằng máy tính.
+C. không cần nguồn điện.
+D. chỉ dùng cho âm thanh.
+Lời giải: Hai mức rõ ràng nên chống nhiễu tốt.
+
+Câu 23. Cổng logic trong IC 7408 là cổng
+*A. AND.
+B. OR.
+C. NOT.
+D. NAND.
+Lời giải: IC 7408 chứa 4 cổng AND hai đầu vào (7400: NAND, 7432: OR, 7404: NOT).
+
+Câu 24. Trên bo Arduino Uno, các chân có kí hiệu dấu ~ (ví dụ ~3, ~5, ~6, ~9, ~10, ~11) là chân
+A. chỉ đọc tín hiệu tương tự.
+*B. có thể xuất tín hiệu PWM bằng analogWrite.
+C. cấp nguồn 3,3 V.
+D. nối đất.
+Lời giải: Dấu ~ đánh dấu chân PWM.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về các cuộc cách mạng công nghiệp:
+a) Cách mạng công nghiệp lần thứ nhất gắn với máy hơi nước. (Đ)
+b) Cách mạng công nghiệp lần thứ hai gắn với điện năng và sản xuất dây chuyền. (Đ)
+c) Cách mạng công nghiệp lần thứ tư gắn với máy hơi nước cải tiến. (S)
+d) Trí tuệ nhân tạo và Internet vạn vật là công nghệ nền tảng của cách mạng công nghiệp lần thứ tư. (Đ)
+Lời giải:
+**a) Đúng.** Cuối thế kỉ XVIII.
+**b) Đúng.** Cuối XIX – đầu XX.
+**c) Sai.** Lần thứ tư gắn với kết nối thực – số, AI, IoT.
+**d) Đúng.** Cùng dữ liệu lớn, robot, điện toán đám mây.
+
+Câu 2. Về hệ thống phanh ô tô:
+a) Phanh dẫn động thuỷ lực dùng dầu phanh truyền lực từ bàn đạp tới cơ cấu phanh. (Đ)
+b) Phanh tay (phanh đỗ) dùng để giữ xe đứng yên khi dừng đỗ. (Đ)
+c) Phanh đĩa tản nhiệt kém hơn phanh tang trống. (S)
+d) Dầu phanh bị lẫn không khí làm hiệu quả phanh giảm. (Đ)
+Lời giải:
+**a) Đúng.** Nguyên lí phanh thuỷ lực.
+**b) Đúng.** Phanh đỗ giữ xe.
+**c) Sai.** Đĩa phanh lộ ra ngoài nên tản nhiệt tốt hơn.
+**d) Đúng.** Không khí bị nén làm bàn đạp "lún", phanh kém.
+
+Câu 3. Về mạng điện hạ áp dùng trong sinh hoạt:
+a) Điện năng đến hộ gia đình thường đi qua công tơ trước khi đến aptomat tổng. (Đ)
+b) Điện áp định mức của các thiết bị điện sinh hoạt thông dụng ở nước ta là 220 V. (Đ)
+c) Tần số điện lưới ở nước ta là 60 Hz. (S)
+d) Dây dẫn từ cột điện vào nhà gọi là dây dẫn vào nhà (dây sau công tơ hoặc trước công tơ tuỳ cách lắp). (Đ)
+Lời giải:
+**a) Đúng.** Công tơ đo toàn bộ điện năng của hộ.
+**b) Đúng.** Điện áp pha 220 V.
+**c) Sai.** Việt Nam dùng tần số 50 Hz.
+**d) Đúng.** Đó là đoạn dây nối lưới với hộ dùng.
+
+Câu 4. Về vi điều khiển và ứng dụng:
+a) Máy giặt tự động có thể dùng vi điều khiển để điều khiển các chế độ giặt. (Đ)
+b) Vi điều khiển có thể đọc cảm biến và điều khiển cơ cấu chấp hành như động cơ, rơ le. (Đ)
+c) Chương trình trong vi điều khiển sẽ mất khi tắt nguồn vì lưu trong RAM. (S)
+d) ESP32 là vi điều khiển có tích hợp Wi-Fi, thường dùng trong thiết bị IoT. (Đ)
+Lời giải:
+**a) Đúng.** Ứng dụng phổ biến.
+**b) Đúng.** Đầu vào cảm biến, đầu ra cơ cấu chấp hành.
+**c) Sai.** Chương trình lưu trong bộ nhớ Flash, không mất khi tắt nguồn.
+**d) Đúng.** ESP32 có Wi-Fi, Bluetooth.
