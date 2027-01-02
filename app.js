@@ -42,7 +42,7 @@
   }
   function mauMon(mon, lop) {
     if (lop === "HSG" || lop === "GV") return "mau-hsg";
-    return mon === "Tin học" ? "mau-tin" : "mau-ly";
+    return mon === "Tin học" ? "mau-tin" : mon === "Công nghệ" ? "mau-cn" : "mau-ly";
   }
   // Bài HSG chia hai cấp: THCS và THPT (không ghi cap thì tính là THPT).
   function capCua(x) {
@@ -70,7 +70,7 @@
     const m = String(link || "").match(/drive\.google\.com\/.*(?:\/d\/|[?&]id=)([\w-]{20,})/);
     return m ? m[1] : "";
   }
-  function duongMon(mon) { return mon === "Tin học" ? "tin-hoc" : "vat-ly"; }
+  function duongMon(mon) { return mon === "Tin học" ? "tin-hoc" : mon === "Công nghệ" ? "cong-nghe" : "vat-ly"; }
   function laThiThu(d) { return boDau(d.loai).indexOf("thi thu") >= 0; }
   function laDinhKi(d) { return d.loai === "Kiểm tra định kì" || d.loai === "Thi thử (chuyển từ Azota)"; } /* đề chuyển từ Azota: chỉ mở qua nút của đề, không hiện ở danh sách luyện tập */
   function linkDeTrang(tep) { const d = tep ? dsDe.find(function (x) { return x.tep === tep; }) : null; return d ? "#/lam-bai/" + d.slug : ""; }
@@ -280,7 +280,7 @@
     }
     document.title = "Mô phỏng – Thí nghiệm ảo - " + THONG_TIN.tenTrang;
     const nhom = [["10", "Vật lý 10"], ["11", "Vật lý 11"], ["12", "Vật lý 12"], ["HSG-THCS", "Ôn thi HSG THCS"], ["HSG-THPT", "Ôn thi HSG THPT"]];
-    return dauMuc("Mô phỏng – Thí nghiệm ảo Vật lý", "Em tự thay đổi thông số, đo đạc, quan sát hiện tượng và rút ra quy luật. Mọi mô phỏng do Góc Lý - Tin tự viết theo bài SGK chương trình GDPT 2018, có phiếu học tập Việt – Anh; nhiều bài có hình 3D xoay được và nút xem 2D cho máy yếu. Chạy ngay trên máy tính và điện thoại, không cần cài đặt.") +
+    return'<a class="quay-lai" href="#/vat-ly">‹ Vật lý</a>' + dauMuc("Mô phỏng – Thí nghiệm ảo Vật lý", "Em tự thay đổi thông số, đo đạc, quan sát hiện tượng và rút ra quy luật. Mọi mô phỏng do Góc Lý - Tin tự viết theo bài SGK chương trình GDPT 2018, có phiếu học tập Việt – Anh; nhiều bài có hình 3D xoay được và nút xem 2D cho máy yếu. Chạy ngay trên máy tính và điện thoại, không cần cài đặt.") +
       '<p><a class="nut nut--phu" href="#/thi-nghiem-thuc-te">Xem video thí nghiệm thật ›</a></p>' +
       '<div class="loc"><div class="loc__hang"><span class="loc__ten">Khối</span>' +
       [["", "Tất cả"]].concat(nhom.filter(function (n) { return dsThiNghiem.some(hopLopTN(n[0])); })).map(function (n) {
@@ -320,7 +320,7 @@
     }
     document.title = "Thí nghiệm thực tế - " + THONG_TIN.tenTrang;
     const nhom = ["10", "11", "12"].filter(function (l) { return dsTNThat.some(function (t) { return t.lop === l; }); });
-    return dauMuc("Thí nghiệm thực tế Vật lý", "Video thí nghiệm thật theo từng bài Vật lí 10, 11, 12, chọn từ các kênh uy tín và đã kiểm tra, có video tiếng Việt. Xem video thật trước, rồi tự làm lại bằng mô phỏng của trang để đo đạc.") +
+    return '<a class="quay-lai" href="#/vat-ly">‹ Vật lý</a>' + dauMuc("Thí nghiệm thực tế Vật lý", "Video thí nghiệm thật theo từng bài Vật lí 10, 11, 12, chọn từ các kênh uy tín và đã kiểm tra, có video tiếng Việt. Xem video thật trước, rồi tự làm lại bằng mô phỏng của trang để đo đạc.") +
       '<div class="loc"><div class="loc__hang"><span class="loc__ten">Khối</span>' + [["", "Tất cả"]].concat(nhom.map(function (l) { return [l, "Lớp " + l]; })).map(function (n) {
         return '<button type="button" class="chip" data-loc="lop" data-giatri="' + n[0] + '" aria-pressed="' + (boLoc.lop === n[0]) + '">' + esc(n[1]) + "</button>";
       }).join("") + "</div></div>" +
@@ -938,6 +938,7 @@
       '<section class="ba-cua" aria-label="Các môn học">' +
       cua("mau-ly", "Vật lý", "#/vat-ly", "Trắc nghiệm online có chấm điểm, tài liệu bài giảng, video và thi thử tốt nghiệp THPT.") +
       cua("mau-tin", "Tin học", "#/tin-hoc", "Lập trình Python, cơ sở dữ liệu, tin học ứng dụng; trắc nghiệm online và thi thử.") +
+      cua("mau-cn", "Công nghệ", "#/cong-nghe", "Định hướng công nghiệp: thiết kế, cơ khí, điện – điện tử; bài giảng, mô phỏng và thi thử.") +
       '<article class="cua mau-hsg"><h2><a href="#/hsg">Ôn thi HSG</a></h2><p>Video chuyên đề, tài liệu và đề thi học sinh giỏi cấp THCS và THPT.</p>' +
       '<div class="cua__lop"><a href="#/hsg/thcs">HSG THCS</a><a href="#/hsg/thpt">HSG THPT</a></div></article></section>' +
       khoi("Học song ngữ Việt – Anh", '<div class="song-ngu-gt"><p>Đọc bài Vật lý, Tin học bằng tiếng Việt, tiếng Anh hoặc song ngữ. Tra ' + TV.length +
@@ -982,6 +983,8 @@
       "</svg>";
   }
   function trangMon(mon, phu) {
+    if (mon === "Vật lý" && phu === "mo-phong") return trangThiNghiem("");
+    if (mon === "Vật lý" && phu === "thi-nghiem-that") return trangTNThat("");
     if (phu === "thi-thu" && coAzota(mon)) return trangThiThu(mon);
     if (phu) return ["10", "11", "12"].indexOf(phu) >= 0 ? trangLop(mon, phu) : khongThay();
     document.title = mon + " - " + THONG_TIN.tenTrang;
@@ -991,7 +994,9 @@
         "<h2>" + esc(mon + " " + l) + "</h2><p>" + (l === "12" ? "Trắc nghiệm online, tài liệu, video và thi thử tốt nghiệp THPT." : "Trắc nghiệm online, tài liệu bài giảng và video.") + "</p>" +
         '<span class="phu">' + dsDe.filter(hop).length + " đề · " + dsTaiLieu.filter(hop).length + " tài liệu · " + dsVideo.filter(hop).length + " video</span>" +
         '<span class="thu-muc__vao">Vào lớp ' + l + " ›</span></a>";
-    }).join("") + "</div>";
+    }).join("") + "</div>" + (mon === "Vật lý" ? '<div style="height:24px"></div><div class="thu-muc">' +
+      '<a class="thu-muc__the mau-ly" href="#/thi-nghiem"><span class="thu-muc__cap">Thí nghiệm ảo</span><h2>Mô phỏng Vật lý</h2><p>' + MO_PHONG_TU.length + ' mô phỏng song ngữ tự viết theo từng bài lớp 10, 11, 12, tự làm thí nghiệm ngay trên trang.</p><span class="thu-muc__vao">Vào Mô phỏng ›</span></a>' +
+      '<a class="thu-muc__the mau-ly" href="#/thi-nghiem-thuc-te"><span class="thu-muc__cap">Video</span><h2>Thí nghiệm thật</h2><p>Video thí nghiệm thật theo từng bài, chọn từ các kênh uy tín.</p><span class="thu-muc__vao">Xem thí nghiệm thật ›</span></a></div>' : "");
   }
   // Trang lớp: mục "Bài giảng" — mỗi bài một dòng: ▶ Vào dạy (bài giảng trình chiếu song ngữ), Tóm tắt, Trò chơi, Đề 1/2.
   // Lấy từ TAI_LIEU loai "Bài giảng song ngữ" / "Lý thuyết" ("Bài N. Tên ...") và đề "Bài N – Đề K. Tên" cùng số bài.
@@ -1828,6 +1833,58 @@
     return dauMuc("Không tìm thấy trang này") + '<a class="nut" href="#/">Về trang chủ</a>';
   }
 
+
+  /* ----- Công nghệ (định hướng công nghiệp): dữ liệu trong cong-nghe/du-lieu.js, mô phỏng trong cong-nghe/mo-phong.js ----- */
+  const CN = typeof CONG_NGHE === "undefined" ? {} : CONG_NGHE;
+  const CN_MP = typeof CN_MO_PHONG === "undefined" ? {} : CN_MO_PHONG;
+  function soBaiCN(l) { return CN[l] ? CN[l].chuong.reduce(function (n, c) { return n + c.bai.length; }, 0) : 0; }
+  function theMoPhongCN(k) {
+    const m = CN_MP[k];
+    return '<a class="thu-muc__the mau-cn" href="cong-nghe/' + esc(m.tep) + '"><span class="thu-muc__cap">Lớp ' + esc(m.lop) + " · " + esc(m.bai) + "</span><h2>" + esc(m.ten) + "</h2><p>" + esc(m.moTa) + '</p><span class="thu-muc__vao">Mở mô phỏng ›</span></a>';
+  }
+  function trangCongNghe(phu) {
+    const deCN = dsDe.filter(function (d) { return d.mon === "Công nghệ"; });
+    if (phu === "mo-phong") {
+      document.title = "Mô phỏng Công nghệ - " + THONG_TIN.tenTrang;
+      return '<a class="quay-lai" href="#/cong-nghe">‹ Công nghệ</a>' + dauMuc("Mô phỏng Công nghệ", "Mô phỏng song song với bài học, tự viết, chạy ngay trên trang.") +
+        '<div class="thu-muc">' + Object.keys(CN_MP).map(theMoPhongCN).join("") + "</div>";
+    }
+    if (phu === "thi-thu") {
+      document.title = "Thi thử tốt nghiệp Công nghệ - " + THONG_TIN.tenTrang;
+      return '<a class="quay-lai" href="#/cong-nghe">‹ Công nghệ</a>' + dauMuc("Thi thử tốt nghiệp THPT môn Công nghệ (định hướng công nghiệp)", "Mỗi đề 24 câu nhiều lựa chọn và 4 câu đúng/sai, 50 phút, theo cấu trúc đề thi tốt nghiệp THPT từ năm 2025.") +
+        dsDeHTML(deCN, "Đề dự đoán đang được biên soạn, sắp có.");
+    }
+    if (CN[phu]) {
+      const k = CN[phu];
+      document.title = k.ten + " - " + THONG_TIN.tenTrang;
+      const mpLop = Object.keys(CN_MP).filter(function (x) { return CN_MP[x].lop === phu; });
+      const deLop = deCN.filter(function (d) { return d.lop === phu; });
+      return '<a class="quay-lai" href="#/cong-nghe">‹ Công nghệ</a>' + dauMuc(k.ten, "Bấm ▶ Vào dạy để trình chiếu (khung 16:9, bấm chuột để hiện từng ý), 📘 KHBD để xem, in kế hoạch bài dạy; Tóm tắt để xem nhanh ý chính.") +
+        '<nav class="muc-luc">' + ["10", "11", "12"].filter(function (l) { return l !== phu && CN[l]; }).map(function (l) { return '<a class="muc-luc__lop" href="#/cong-nghe/' + l + '">Công nghệ ' + l + " ›</a>"; }).join("") + "</nav>" +
+        k.chuong.map(function (c) {
+          return khoi(c.ten, '<ul class="ds ds--bg">' + c.bai.map(function (b) {
+            const mp = b.mp && CN_MP[b.mp];
+            return '<li class="mau-cn cn-bai"><span class="ds__loai">Bài ' + b.so + '</span><span class="ds__ten"><b>' + esc(b.ten) + "</b></span>" +
+              '<span class="ds__de"><a class="nut-de nut-day" href="cong-nghe/bai.html?b=' + phu + "-" + b.so + '">▶ Vào dạy</a>' +
+              '<a class="nut-de" href="cong-nghe/bai.html?b=' + phu + "-" + b.so + '&khbd=1">📘 KHBD</a>' +
+              (mp ? '<a class="nut-de" href="cong-nghe/' + esc(mp.tep) + '">Mô phỏng</a>' : "") + "</span>" +
+              '<details class="cn-tt"><summary>Tóm tắt</summary><ul>' + b.y.map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + "</ul></details></li>";
+          }).join("") + "</ul>");
+        }).join("") +
+        (mpLop.length ? khoi("Mô phỏng", '<div class="thu-muc">' + mpLop.map(theMoPhongCN).join("") + "</div>") : "") +
+        (phu === "12" ? khoi("Thi thử tốt nghiệp THPT", dsDeHTML(deCN, "Đề dự đoán đang được biên soạn, sắp có.")) : deLop.length ? khoi("Đề kiểm tra", dsDeHTML(deLop)) : "");
+    }
+    if (phu) return khongThay();
+    document.title = "Công nghệ - " + THONG_TIN.tenTrang;
+    return dauMuc("Công nghệ (định hướng công nghiệp)", "Thiết kế và công nghệ, Công nghệ cơ khí, Công nghệ điện – điện tử: bài giảng trình chiếu, kế hoạch bài dạy, mô phỏng và đề thi thử tốt nghiệp THPT.") +
+      '<div class="thu-muc thu-muc--ba">' + ["10", "11", "12"].filter(function (l) { return CN[l]; }).map(function (l) {
+        return '<a class="thu-muc__the mau-cn" href="#/cong-nghe/' + l + '"><span class="thu-muc__cap">Lớp ' + l + "</span><h2>" + esc(CN[l].ten.replace(/^Công nghệ \d+ – /, "")) + "</h2><p>" + soBaiCN(l) + " bài giảng trình chiếu và KHBD" + (l === "12" ? ", thi thử tốt nghiệp THPT" : "") + '.</p><span class="thu-muc__vao">Vào lớp ' + l + " ›</span></a>";
+      }).join("") + "</div>" +
+      '<div style="height:24px"></div><div class="thu-muc">' +
+      '<a class="thu-muc__the mau-cn" href="#/cong-nghe/mo-phong"><span class="thu-muc__cap">Thí nghiệm ảo</span><h2>Mô phỏng Công nghệ</h2><p>' + Object.keys(CN_MP).length + ' mô phỏng: động cơ 4 kì, cổng logic, mạch chỉnh lưu…</p><span class="thu-muc__vao">Vào Mô phỏng ›</span></a>' +
+      '<a class="thu-muc__the mau-cn" href="#/cong-nghe/thi-thu"><span class="thu-muc__cap">Lớp 12</span><h2>Thi thử tốt nghiệp THPT</h2><p>' + (deCN.length ? deCN.length + " đề dự đoán" : "Đề dự đoán") + ' theo cấu trúc 24 câu nhiều lựa chọn + 4 câu đúng/sai.</p><span class="thu-muc__vao">Làm đề ›</span></a></div>';
+  }
+
   /* ----- Điều hướng ----- */
   function phanDuong() {
     let chuoi = location.hash.replace(/^#\/?/, "");
@@ -1840,6 +1897,7 @@
     if (ten === "") return trangChu();
     if (ten === "vat-ly") return trangMon("Vật lý", phu);
     if (ten === "tin-hoc") return trangMon("Tin học", phu);
+    if (ten === "cong-nghe") return trangCongNghe(phu);
     if (ten === "hsg") return trangHSG(phu);
     if (ten === "video") return phu ? xemVideo(phu) : trangVideo();
     if (ten === "tim") return timKiem(phu);
@@ -1873,6 +1931,7 @@
       const x = (ten === "lam-bai" ? dsDe : ten === "bai" ? dsBai : dsTaiLieu).find(function (y) { return y.slug === d[1]; });
       ten = !x ? "" : d[0] === "bai" ? "song-ngu" : x.lop === "HSG" ? "hsg" : duongMon(x.mon);
     }
+    if (ten === "thi-nghiem" || ten === "thi-nghiem-thuc-te") ten = "vat-ly"; /* Mô phỏng, Thí nghiệm thật nằm trong mục Vật lí */
     document.querySelectorAll(".menu a").forEach(function (a) {
       if (a.dataset.trang === ten) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");

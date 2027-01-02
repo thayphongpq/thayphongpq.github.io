@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:#0f172a;color:#0f172a}
+.thanh{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#111827;color:#e5e7eb;font-size:15px}
+.thanh a,.thanh button{color:#e5e7eb;background:#1f2937;border:1px solid #374151;border-radius:8px;padding:6px 10px;text-decoration:none;font-size:14px;cursor:pointer}
+.thanh .so{margin-left:auto}
+.san{display:flex;align-items:center;justify-content:center;height:calc(100vh - 52px);padding:8px}
+.slide{aspect-ratio:16/9;width:min(100%,calc((100vh - 70px)*16/9));background:#fff;border-radius:14px;padding:4.2% 5.5%;position:relative;overflow:hidden;font-size:clamp(14px,2.05vw,27px);line-height:1.45;cursor:pointer;display:flex;flex-direction:column}
+.slide h1{font-size:2.05em;margin:0 0 .4em;color:#0b4f6c;line-height:1.2}
+.slide h2{font-size:1.45em;margin:0 0 .6em;color:#0b4f6c;border-bottom:3px solid #f59e0b;padding-bottom:.2em}
+.slide .nhan{font-size:.8em;color:#b45309;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.slide ul{margin:0;padding-left:1.1em}.slide li{margin:.35em 0}
+.slide .an{visibility:hidden}
+.slide .dap{margin-top:.8em;padding:.6em .8em;background:#ecfdf5;border-left:6px solid #10b981;border-radius:8px}
+.slide .to{font-size:1.15em}
+.slide .goc-duoi{position:absolute;bottom:3%;right:4%;font-size:.6em;color:#64748b}
+.slide.bia{background:linear-gradient(135deg,#0b4f6c,#0e7490);color:#fff;justify-content:center}
+.slide.bia h1{color:#fff;font-size:2.4em}.slide.bia .nhan{color:#fde68a}
+.so-y{display:inline-block;background:#f59e0b;color:#fff;border-radius:50%;width:1.6em;height:1.6em;text-align:center;line-height:1.6em;margin-right:.4em;font-weight:700}
+.nut-mp{display:inline-block;margin-top:.8em;background:#0e7490;color:#fff;padding:.5em 1em;border-radius:10px;text-decoration:none}
+.khbd{max-width:900px;margin:0 auto;background:#fff;padding:28px 36px;font-size:16px;line-height:1.55}
+.khbd h1{font-size:22px;text-align:center}.khbd h2{font-size:18px;margin-top:22px}.khbd h3{font-size:16px}
+.khbd table{border-collapse:collapse;width:100%}.khbd td,.khbd th{border:1px solid #94a3b8;padding:6px 8px;vertical-align:top}
+@media print{body{background:#fff}.thanh{display:none}.khbd{padding:0}}

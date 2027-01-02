@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Mô phỏng cổng logic | Góc Lý - Tin</title><link rel="stylesheet" href="mp.css?v=2"></head>
+<body><header><a href="../#/cong-nghe/12">‹ Công nghệ 12</a><h1>Cổng logic và mạch báo cháy – Công nghệ 12 · Chương 8 · Bài 21, 23</h1></header>
+<main><div class="hop"><div class="dk"><b>Đầu vào:</b> <button id="A" class="tat">A = 0</button><button id="B" class="tat">B = 0</button></div>
+<div class="luoi" id="luoi"></div></div>
+<div class="hop"><h2>Bảng chân lí</h2><div id="bang"></div></div>
+<div class="hop"><h2>Mạch báo cháy</h2><div class="dk"><button id="khoi" class="tat">Cảm biến khói: 0</button><button id="nhiet" class="tat">Cảm biến nhiệt: 0</button>
+<label><input type="radio" name="cong" value="OR" checked> Cổng OR</label><label><input type="radio" name="cong" value="AND"> Cổng AND</label></div>
+<p>Chuông báo: <span class="den" id="chuong"></span> <span id="tb"></span></p>
+<p class="phu">Cổng OR: chỉ cần một cảm biến báo là chuông kêu (nhạy, có thể báo nhầm). Cổng AND: phải cả hai cảm biến cùng báo (ít báo nhầm nhưng có thể báo chậm).</p></div></main>
+<script src="mp-cong-logic.js?v=1"></script></body></html>

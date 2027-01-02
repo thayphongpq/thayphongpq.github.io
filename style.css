@@ -80,6 +80,9 @@ main { padding-top: 32px; padding-bottom: 56px; min-height: 60vh; }
 .mau-ly { --mau: var(--ly); --nhat: var(--ly-nhat); }
 .mau-tin { --mau: var(--tin); --nhat: var(--tin-nhat); }
 .mau-hsg { --mau: var(--hsg); --nhat: var(--hsg-nhat); }
+.mau-cn { --mau: #b45309; --nhat: #fef3c7; }
+.cn-tt { flex-basis: 100%; margin: 4px 0 0; } .cn-tt summary { cursor: pointer; color: var(--mau); font-size: 14px; } .cn-tt ul { margin: 6px 0 0; padding-left: 20px; font-size: 15px; }
+.ds li.cn-bai { flex-wrap: wrap; }
 
 /* Tiêu đề khối */
 .khoi { margin-bottom: 40px; }
