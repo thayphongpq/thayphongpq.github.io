@@ -615,5 +615,8 @@ const CN_VIDEO = {
   "12-21": [["UvI-AMAtrvE", "Cổng AND, OR, NOT", "Computerphile"], ["agJ0WMWFF_o", "Các cổng logic trong 1 phút – hoạt hình", "CalmReels"]],
   "12-22": [["UvI-AMAtrvE", "Cổng AND, OR, NOT", "Computerphile"]],
   "12-23": [["agJ0WMWFF_o", "Các cổng logic trong 1 phút – hoạt hình", "CalmReels"]],
-  "12-24": [["t68MG-kVDCU", "Vi điều khiển là gì, hoạt động thế nào", "RootSaid"]]
+  "12-24": [["t68MG-kVDCU", "Vi điều khiển là gì, hoạt động thế nào", "RootSaid"]],
+  "10-10": [["doyJeJSwiLQ", "Hình cắt trong bản vẽ kĩ thuật – cơ bản", "Maker Clan"], ["raLmKoWgLEg", "Hình cắt toàn bộ, hình cắt một nửa, kẻ gạch", "Cadify"]],
+  "10-11": [["b_U7onVoG0k", "Phác hình chiếu trục đo cho người mới", "Mr Leisk D&T"]],
+  "12-10": [["m_7zy1gfhe8", "Mạch đèn cầu thang hai công tắc hai ngả – hoạt hình", "LearnEngg"]]
 };
