@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 07
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Kĩ sư điện làm việc tại công ty điện lực thường đảm nhận công việc nào?
+A. Thiết kế vi mạch điện thoại.
+*B. Thiết kế, giám sát vận hành lưới điện và trạm biến áp.
+C. Lập trình trò chơi máy tính.
+D. Sửa chữa động cơ ô tô.
+Lời giải: Đó là công việc thuộc lĩnh vực kĩ thuật điện.
+
+Câu 2. Để tạo ra dòng điện xoay chiều ba pha, người ta dùng
+A. pin hoá học.
+B. ắc quy.
+*C. máy phát điện xoay chiều ba pha.
+D. mạch chỉnh lưu cầu.
+Lời giải: Máy phát ba pha có ba cuộn dây lệch 120° tạo ra ba suất điện động.
+
+Câu 3. Trong mạch ba pha bốn dây, dây trung tính có tác dụng
+A. tăng điện áp dây.
+*B. giữ cho điện áp pha trên các tải gần như không đổi khi tải ba pha không đối xứng.
+C. làm tăng công suất hao phí.
+D. thay thế dây pha khi dây pha bị đứt.
+Lời giải: Dây trung tính giữ điện áp pha ổn định cho tải không cân bằng.
+
+Câu 4. Sắp xếp đúng thứ tự đường đi của điện năng từ nhà máy đến hộ gia đình:
+A. Nhà máy → lưới phân phối → trạm tăng áp → lưới truyền tải → hộ dùng.
+*B. Nhà máy → trạm tăng áp → lưới truyền tải → trạm hạ áp → lưới phân phối → hộ dùng.
+C. Nhà máy → hộ dùng → trạm tăng áp.
+D. Nhà máy → trạm hạ áp → lưới truyền tải → trạm tăng áp → hộ dùng.
+Lời giải: Tăng áp để truyền tải xa, hạ áp dần để phân phối.
+
+Câu 5. Nhược điểm của nhà máy nhiệt điện than là
+A. không sản xuất được điện liên tục.
+*B. gây ô nhiễm không khí, phát thải khí nhà kính và tro xỉ.
+C. phụ thuộc vào ánh nắng.
+D. chỉ xây được ở nơi có sông lớn, dốc.
+Lời giải: Đốt than phát thải CO₂, SO₂, bụi và tro xỉ.
+
+Câu 6. Dây dẫn có vỏ màu xanh lá sọc vàng trong hệ thống điện thường được dùng làm
+A. dây pha.
+B. dây trung tính.
+*C. dây nối đất bảo vệ.
+D. dây tín hiệu.
+Lời giải: Theo quy ước màu, xanh lá sọc vàng là dây bảo vệ (nối đất).
+
+Câu 7. Khi thiết kế mạch điện điều khiển đèn trong gia đình, bước đầu tiên là
+*A. xác định yêu cầu của mạch điện.
+B. lắp đặt thiết bị lên tường.
+C. kiểm tra và vận hành thử.
+D. mua dây dẫn.
+Lời giải: Phải biết mạch cần làm gì trước khi vẽ sơ đồ, chọn thiết bị.
+
+Câu 8. Điện áp bước là điện áp xuất hiện giữa
+A. hai dây pha.
+*B. hai chân người đứng trên mặt đất gần chỗ dây điện bị đứt chạm đất.
+C. dây pha và dây trung tính.
+D. hai cực của ắc quy.
+Lời giải: Dòng điện lan trong đất tạo chênh lệch điện thế giữa hai bàn chân.
+
+Câu 9. Khi thấy dây điện đứt rơi xuống đất, cách xử lí an toàn là
+A. lại gần để nhặt dây lên.
+B. dùng que sắt gạt dây ra.
+*C. tránh xa, đi bằng những bước ngắn hoặc nhảy chụm chân ra khỏi khu vực, báo cho điện lực.
+D. chạy bước dài qua khu vực.
+Lời giải: Bước ngắn, chụm chân để giảm điện áp bước; báo cơ quan điện lực xử lí.
+
+Câu 10. Điện trở có ba vòng màu đầu lục – lam – vàng có trị số
+A. 56 kΩ.
+*B. 560 kΩ.
+C. 5,6 kΩ.
+D. 5,6 MΩ.
+Lời giải: Lục 5, lam 6, vàng ×10⁴ → 560 000 Ω = 560 kΩ.
+
+Câu 11. Tụ điện hoá (tụ phân cực) khác tụ gốm ở điểm
+A. không có điện dung.
+*B. có cực dương, cực âm, phải mắc đúng cực tính.
+C. chỉ dùng trong mạch xoay chiều cao tần.
+D. không chịu được điện áp.
+Lời giải: Tụ hoá có cực tính, mắc ngược có thể bị hỏng, phồng nổ.
+
+Câu 12. Dùng đồng hồ vạn năng kiểm tra diode tốt: đo chiều thuận và chiều ngược thì
+A. cả hai chiều đều dẫn.
+B. cả hai chiều đều không dẫn.
+*C. chiều thuận dẫn, chiều ngược không dẫn.
+D. chiều ngược dẫn, chiều thuận không dẫn.
+Lời giải: Diode tốt chỉ dẫn điện một chiều.
+
+Câu 13. Mạch điện tử tương tự nào dùng để loại bỏ hoặc giữ lại tín hiệu trong một dải tần số?
+A. Mạch khuếch đại.
+*B. Mạch lọc.
+C. Mạch đếm.
+D. Cổng logic.
+Lời giải: Mạch lọc cho qua hoặc chặn tín hiệu theo tần số.
+
+Câu 14. Mạch khuếch đại không đảo có K = 11, R_1 = 10 kΩ. Điện trở hồi tiếp là
+A. 110 kΩ.
+*B. 100 kΩ.
+C. 1 kΩ.
+D. 11 kΩ.
+Lời giải: K = 1 + R_ht/R_1 = 11 → R_ht = 100 kΩ.
+
+Câu 15. Số nhị phân 1011 tương ứng với số thập phân
+A. 9.
+B. 10.
+*C. 11.
+D. 13.
+Lời giải: 1·8 + 0·4 + 1·2 + 1·1 = 11.
+
+Câu 16. Cổng logic nào có đầu ra luôn ngược với đầu vào duy nhất của nó?
+A. AND.
+B. OR.
+*C. NOT.
+D. XOR.
+Lời giải: Cổng NOT (cổng đảo).
+
+Câu 17. Flip-flop D có đặc điểm
+*A. khi có xung nhịp, đầu ra Q nhận giá trị của đầu vào D và giữ nguyên đến xung tiếp theo.
+B. đầu ra luôn bằng 0.
+C. không có đầu vào xung nhịp.
+D. là mạch tổ hợp.
+Lời giải: Flip-flop D lưu lại giá trị D tại sườn xung nhịp.
+
+Câu 18. Cảm biến nào sau đây phù hợp để vi điều khiển đo nhiệt độ phòng?
+A. Quang trở.
+*B. Cảm biến nhiệt độ (ví dụ LM35, DHT11).
+C. Cảm biến siêu âm.
+D. Công tắc hành trình.
+Lời giải: LM35, DHT11 cho tín hiệu theo nhiệt độ.
+
+Câu 19. Thể tích công tác của xi lanh là thể tích
+A. buồng cháy.
+*B. giới hạn giữa hai điểm chết khi pít-tông dịch chuyển một hành trình.
+C. toàn phần cộng thể tích buồng cháy.
+D. của cacte chứa dầu.
+Lời giải: V_ct = V_tp − V_bc, do pít-tông quét giữa ĐCT và ĐCD.
+
+Câu 20. Trong động cơ 2 kì, quá trình nạp, thải được điều khiển chủ yếu bởi
+A. trục cam và xupap.
+*B. pít-tông đóng mở các cửa nạp, cửa thải, cửa quét.
+C. bugi.
+D. bơm cao áp.
+Lời giải: Động cơ 2 kì thường dùng van trượt là pít-tông đóng mở các cửa.
+
+Câu 21. Hộp số trên ô tô KHÔNG có nhiệm vụ nào sau đây?
+A. Thay đổi tỉ số truyền.
+B. Cho xe chạy lùi.
+C. Ngắt truyền động trong thời gian cần thiết (số 0).
+*D. Cho hai bánh chủ động quay với tốc độ khác nhau khi vào cua.
+Lời giải: Nhiệm vụ D thuộc bộ vi sai.
+
+Câu 22. Trong sản xuất cơ khí, biện pháp nào góp phần bảo vệ môi trường?
+A. Đổ dầu thải xuống cống.
+*B. Thu gom, tái chế phoi kim loại và xử lí dầu thải đúng quy định.
+C. Đốt rác thải nhựa tại xưởng.
+D. Xả khí hàn trực tiếp ra phòng kín.
+Lời giải: Thu gom, tái chế, xử lí chất thải đúng quy định.
+
+Câu 23. Hình cắt một nửa thường dùng để biểu diễn vật thể
+A. không đối xứng.
+*B. đối xứng.
+C. rất mỏng.
+D. có ren.
+Lời giải: Một nửa vẽ hình chiếu, một nửa vẽ hình cắt, ngăn bởi trục đối xứng.
+
+Câu 24. Công nghệ in 3D thuộc nhóm
+A. gia công cắt gọt.
+*B. gia công bồi đắp (đắp dần từng lớp vật liệu).
+C. gia công áp lực.
+D. đúc trong khuôn cát.
+Lời giải: In 3D tạo vật thể bằng cách đắp từng lớp theo mô hình số.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Tải ba pha gồm ba điện trở giống nhau, mỗi điện trở 38 Ω, nối tam giác vào lưới 380/220 V.
+a) Điện áp trên mỗi điện trở là 380 V. (Đ)
+b) Dòng điện qua mỗi điện trở là 10 A. (Đ)
+c) Dòng điện trên mỗi dây pha là 10 A. (S)
+d) Công suất tiêu thụ của cả tải là 11,4 kW. (Đ)
+Lời giải:
+**a) Đúng.** Nối tam giác U_p = U_d = 380 V.
+**b) Đúng.** I_p = 380/38 = 10 A.
+**c) Sai.** I_d = √3·10 ≈ 17,3 A.
+**d) Đúng.** P = 3 × 380 × 10 = 11 400 W = 11,4 kW.
+
+Câu 2. Về thiết bị trong hệ thống điện gia đình:
+a) Cầu chì bảo vệ mạch nhờ dây chảy bị nóng chảy khi dòng điện vượt quá trị số cho phép. (Đ)
+b) Aptomat sau khi tác động phải thay mới. (S)
+c) Công tơ điện tử hiển thị điện năng tiêu thụ theo đơn vị kWh. (Đ)
+d) Thiết bị chống dòng rò chỉ bảo vệ quá tải, không bảo vệ người khi chạm điện. (S)
+Lời giải:
+**a) Đúng.** Đó là nguyên lí của cầu chì.
+**b) Sai.** Aptomat có thể đóng lại sau khi khắc phục sự cố; cầu chì mới phải thay dây chảy.
+**c) Đúng.** Đơn vị đo điện năng là kWh.
+**d) Sai.** RCD phát hiện dòng rò để bảo vệ người; nhiều loại RCD không bảo vệ quá tải.
+
+Câu 3. Về khuếch đại thuật toán lí tưởng:
+a) Điện trở vào rất lớn, dòng điện vào hai đầu vào xấp xỉ bằng 0. (Đ)
+b) Hệ số khuếch đại vòng hở rất lớn. (Đ)
+c) Mạch khuếch đại đảo cho tín hiệu ra cùng pha với tín hiệu vào. (S)
+d) Điện áp ra có thể lớn hơn điện áp nguồn nuôi nếu R_ht đủ lớn. (S)
+Lời giải:
+**a) Đúng.** Đặc điểm của op-amp lí tưởng.
+**b) Đúng.** Hệ số khuếch đại hở rất lớn (coi như vô cùng).
+**c) Sai.** Khuếch đại đảo cho tín hiệu ra ngược pha.
+**d) Sai.** Đầu ra bị giới hạn bởi điện áp nguồn (bão hoà).
+
+Câu 4. Về ô tô và an toàn giao thông:
+a) Hệ thống lái giúp thay đổi và giữ hướng chuyển động của ô tô. (Đ)
+b) Thắt dây an toàn giúp giảm chấn thương khi xảy ra va chạm. (Đ)
+c) Khi phanh gấp trên xe có ABS, người lái nên nhả rồi đạp phanh liên tục như xe không có ABS. (S)
+d) Kiểm tra định kì má phanh, dầu phanh góp phần đảm bảo an toàn. (Đ)
+Lời giải:
+**a) Đúng.** Đó là nhiệm vụ của hệ thống lái.
+**b) Đúng.** Dây an toàn giữ người không bị văng về phía trước.
+**c) Sai.** Xe có ABS: đạp phanh dứt khoát và giữ chân phanh, hệ thống ABS tự nhả – đóng phanh.
+**d) Đúng.** Bảo dưỡng định kì giúp phanh làm việc tin cậy.
