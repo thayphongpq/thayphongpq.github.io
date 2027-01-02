@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 25
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Khoa học khác công nghệ ở chỗ khoa học
+*A. khám phá quy luật của tự nhiên, xã hội; công nghệ ứng dụng để tạo sản phẩm.
+B. chỉ làm ra máy móc.
+C. không liên quan đến tự nhiên.
+D. là một nghề buôn bán.
+Lời giải: Mối quan hệ khoa học – kĩ thuật – công nghệ.
+
+Câu 2. Công nghệ điện – quang được ứng dụng trong
+*A. đèn LED, pin mặt trời, cáp quang.
+B. cày xới đất.
+C. nấu cơm bằng củi.
+D. dệt thủ công.
+Lời giải: Chuyển hoá điện – quang.
+
+Câu 3. Tỉ lệ 2 : 1 trên bản vẽ nghĩa là
+*A. hình vẽ lớn gấp 2 lần vật thật.
+B. hình vẽ nhỏ bằng một nửa vật thật.
+C. bằng vật thật.
+D. vẽ 2 hình chiếu.
+Lời giải: Tỉ lệ phóng to.
+
+Câu 4. Hình chiếu trục đo vuông góc đều có các góc giữa các trục đo bằng
+*A. 120°.
+B. 90°.
+C. 135°.
+D. 60°.
+Lời giải: Trục đo vuông góc đều.
+
+Câu 5. Khi thiết kế sản phẩm, yếu tố "nhân trắc học" liên quan đến
+*A. kích thước, tư thế cơ thể người sử dụng.
+B. giá vật liệu.
+C. màu sơn.
+D. thời tiết.
+Lời giải: Thiết kế phù hợp với người dùng.
+
+Câu 6. Tính dẻo của vật liệu là khả năng
+*A. biến dạng vĩnh viễn mà không bị phá huỷ.
+B. trở lại hình dạng ban đầu.
+C. dẫn điện.
+D. chống gỉ.
+Lời giải: Định nghĩa tính dẻo.
+
+Câu 7. Khi khoan lỗ trên máy khoan, chi tiết cần được
+*A. kẹp chặt bằng êtô hoặc đồ gá.
+B. cầm bằng tay.
+C. để lỏng trên bàn.
+D. đặt trên đùi.
+Lời giải: An toàn khi khoan.
+
+Câu 8. CNC là viết tắt của
+*A. điều khiển số bằng máy tính (Computer Numerical Control).
+B. cơ khí nông nghiệp.
+C. công nghệ nano.
+D. cảm biến nhiệt.
+Lời giải: Máy CNC gia công theo chương trình.
+
+Câu 9. Tỉ số nén của động cơ bằng
+*A. thể tích toàn phần chia thể tích buồng cháy.
+B. thể tích buồng cháy chia thể tích toàn phần.
+C. hành trình pít-tông chia đường kính.
+D. số xi lanh chia số kì.
+Lời giải: ε = V_tp/V_bc.
+
+Câu 10. Động cơ có thể tích buồng cháy 50 cm³, thể tích công tác 450 cm³ thì tỉ số nén bằng
+A. 9.
+*B. 10.
+C. 8.
+D. 11.
+Lời giải: V_tp = 500 cm³; ε = 500/50 = 10.
+
+Câu 11. Xéc măng dầu có nhiệm vụ
+*A. gạt dầu bôi trơn trên thành xi lanh, ngăn dầu lọt vào buồng cháy.
+B. đánh lửa.
+C. hút khí nạp.
+D. làm mát bugi.
+Lời giải: Chức năng xéc măng dầu.
+
+Câu 12. Bộ tản nhiệt (két nước) làm mát nước nhờ
+*A. các lá tản nhiệt và quạt gió.
+B. bugi.
+C. ắc quy.
+D. bơm xăng.
+Lời giải: Trao đổi nhiệt với không khí.
+
+Câu 13. Hệ thống lái trên ô tô giúp
+*A. thay đổi hướng chuyển động của xe.
+B. tăng tốc độ động cơ.
+C. làm mát động cơ.
+D. chiếu sáng.
+Lời giải: Vai trò hệ thống lái.
+
+Câu 14. Ngành nghề vận hành nhà máy điện thuộc lĩnh vực
+*A. kĩ thuật điện.
+B. nông nghiệp.
+C. du lịch.
+D. may mặc.
+Lời giải: Nghề trong lĩnh vực kĩ thuật điện.
+
+Câu 15. Ba dòng điện trong hệ ba pha lệch pha nhau
+*A. 120°.
+B. 90°.
+C. 180°.
+D. 60°.
+Lời giải: Đặc điểm dòng điện ba pha.
+
+Câu 16. Điện năng sản xuất ở nhà máy được tăng áp trước khi truyền tải nhằm
+*A. giảm hao phí trên đường dây.
+B. tăng hao phí.
+C. tăng dòng điện.
+D. đổi tần số.
+Lời giải: P_hp = P²R/U².
+
+Câu 17. Công tơ điện dùng để đo
+*A. điện năng tiêu thụ (kWh).
+B. điện áp.
+C. cường độ dòng điện tức thời.
+D. tần số.
+Lời giải: Công tơ đo điện năng.
+
+Câu 18. Khi có người bị điện giật, việc đầu tiên cần làm là
+*A. ngắt nguồn điện hoặc tách nạn nhân ra bằng vật cách điện.
+B. dùng tay kéo nạn nhân ngay.
+C. dội nước vào nạn nhân.
+D. bỏ đi.
+Lời giải: Sơ cứu điện giật an toàn.
+
+Câu 19. Linh kiện có kí hiệu chữ "L" trên mạch in thường là
+*A. cuộn cảm.
+B. điện trở.
+C. tụ điện.
+D. điốt.
+Lời giải: Kí hiệu linh kiện.
+
+Câu 20. Cảm biến quang trở (LDR) có điện trở
+*A. giảm khi ánh sáng chiếu vào tăng.
+B. tăng khi ánh sáng tăng.
+C. không đổi.
+D. phụ thuộc vào màu vỏ.
+Lời giải: Đặc tính quang trở.
+
+Câu 21. Mạch khuếch đại đảo dùng op-amp có R₁ = 2 kΩ, R_ht = 20 kΩ, U_vào = 0,3 V thì U_ra bằng
+A. 3 V.
+*B. −3 V.
+C. 3,3 V.
+D. −0,03 V.
+Lời giải: U_ra = −(20/2)·0,3 = −3 V.
+
+Câu 22. Cổng NOR có đầu vào A = 0, B = 0 thì đầu ra bằng
+*A. 1.
+B. 0.
+C. không xác định.
+D. 2.
+Lời giải: NOR = đảo của OR: 0 + 0 = 0 → 1.
+
+Câu 23. Số thập phân 13 biểu diễn bằng số nhị phân 4 bit là
+A. 1011.
+*B. 1101.
+C. 1110.
+D. 0111.
+Lời giải: 8 + 4 + 1 = 13 → 1101.
+
+Câu 24. Trong Arduino, hàm pinMode(13, OUTPUT) dùng để
+*A. cấu hình chân 13 làm đầu ra.
+B. đọc chân 13.
+C. bật đèn ở chân 13.
+D. chờ 13 ms.
+Lời giải: Cấu hình chân.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về gia công cơ khí:
+a) Tiện dùng để gia công các mặt tròn xoay. (Đ)
+b) Phay có thể gia công mặt phẳng, rãnh, bánh răng. (Đ)
+c) Mài là phương pháp có độ chính xác thấp nhất. (S)
+d) Đúc thích hợp cho chi tiết có hình dạng phức tạp. (Đ)
+Lời giải:
+**a) Đúng.** Công dụng tiện.
+**b) Đúng.** Công dụng phay.
+**c) Sai.** Mài thường đạt độ chính xác cao, độ nhám nhỏ.
+**d) Đúng.** Ưu điểm đúc.
+
+Câu 2. Về hệ thống nhiên liệu động cơ xăng phun điện tử:
+a) Bộ điều khiển (ECU) tính lượng nhiên liệu phun dựa vào tín hiệu cảm biến. (Đ)
+b) Bơm xăng đưa xăng từ thùng tới vòi phun. (Đ)
+c) Hệ thống phun điện tử làm tăng lượng khí thải độc hại so với bộ chế hoà khí. (S)
+d) Cảm biến ô xi giúp điều chỉnh tỉ lệ hoà khí. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò ECU.
+**b) Đúng.** Vai trò bơm xăng.
+**c) Sai.** Phun điện tử định lượng chính xác, giảm khí thải.
+**d) Đúng.** Điều khiển vòng kín theo cảm biến ô xi.
+
+Câu 3. Ba điện trở 44 Ω giống nhau nối sao vào lưới 380/220 V.
+a) Điện áp trên mỗi điện trở là 220 V. (Đ)
+b) Dòng điện qua mỗi điện trở là 5 A. (Đ)
+c) Công suất tổng của tải là 1100 W. (S)
+d) Nếu đổi sang nối tam giác, dòng điện qua mỗi điện trở tăng lên. (Đ)
+Lời giải:
+**a) Đúng.** Nối sao: U_p = 220 V.
+**b) Đúng.** I = 220/44 = 5 A.
+**c) Sai.** P = 3 × 220 × 5 = 3300 W.
+**d) Đúng.** Nối tam giác U_p = 380 V, I ≈ 8,6 A.
+
+Câu 4. Về mạch đèn tự động bật khi trời tối dùng quang trở và transistor:
+a) Khi trời tối, điện trở quang trở tăng. (Đ)
+b) Transistor làm nhiệm vụ khoá điện tử đóng cắt đèn (hoặc rơ le). (Đ)
+c) Mạch luôn cần vi điều khiển mới hoạt động được. (S)
+d) Có thể dùng biến trở để chỉnh ngưỡng sáng bật đèn. (Đ)
+Lời giải:
+**a) Đúng.** Đặc tính LDR.
+**b) Đúng.** Transistor làm khoá.
+**c) Sai.** Mạch analog đơn giản vẫn hoạt động.
+**d) Đúng.** Biến trở trong mạch phân áp.
