@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 36
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Hệ thống kĩ thuật "quạt điện" có đầu ra là
+*A. gió do cánh quạt tạo ra.
+B. điện năng từ ổ cắm.
+C. nút bấm tốc độ.
+D. dây dẫn.
+Lời giải: Kết quả của hệ thống là đầu ra.
+
+Câu 2. Công nghệ chế biến thực phẩm hiện đại ứng dụng
+*A. dây chuyền tự động, tiệt trùng, đóng gói vô trùng.
+B. chỉ phơi nắng.
+C. không dùng máy.
+D. chỉ dùng tay.
+Lời giải: Ứng dụng công nghệ.
+
+Câu 3. Kích thước trên bản vẽ cơ khí được ghi theo đơn vị mặc định là
+*A. milimét.
+B. xentimét.
+C. mét.
+D. inch.
+Lời giải: Quy ước đơn vị.
+
+Câu 4. Khi vẽ hình chiếu của một hình trụ đặt đứng, hình chiếu bằng là
+*A. hình tròn.
+B. hình chữ nhật.
+C. hình tam giác.
+D. hình thang.
+Lời giải: Nhìn từ trên xuống.
+
+Câu 5. Mô hình thu nhỏ trong thiết kế giúp
+*A. kiểm tra hình dáng, bố cục trước khi làm sản phẩm thật.
+B. bán cho khách.
+C. thay thế bản vẽ hoàn toàn.
+D. tăng chi phí vô ích.
+Lời giải: Vai trò mô hình.
+
+Câu 6. Vật liệu nhôm hợp kim được dùng nhiều trong ngành hàng không vì
+*A. nhẹ, bền, chống ăn mòn.
+B. rất nặng.
+C. dễ gỉ.
+D. dẫn điện kém.
+Lời giải: Tính chất hợp kim nhôm.
+
+Câu 7. Khi gia công trên máy mài, cần
+*A. đeo kính bảo hộ, kiểm tra đá mài không nứt.
+B. đứng thẳng trước đá khi khởi động.
+C. mài khi chưa kẹp chặt.
+D. tháo tấm che.
+Lời giải: An toàn khi mài.
+
+Câu 8. Tự động hoá cứng phù hợp với
+*A. sản xuất hàng loạt lớn một loại sản phẩm.
+B. sản phẩm thay đổi liên tục.
+C. sản xuất đơn chiếc.
+D. thủ công mĩ nghệ.
+Lời giải: Dạng tự động hoá.
+
+Câu 9. Công suất động cơ đốt trong thường đo bằng
+*A. kW (hoặc mã lực).
+B. vòng/phút.
+C. lít.
+D. độ C.
+Lời giải: Đơn vị công suất.
+
+Câu 10. Ở kì nén của động cơ 4 kì, nhiệt độ và áp suất trong xi lanh
+*A. tăng lên.
+B. giảm xuống.
+C. không đổi.
+D. bằng 0.
+Lời giải: Nén khí làm tăng p và T.
+
+Câu 11. Trục cam ở động cơ 4 kì quay
+*A. chậm bằng một nửa tốc độ trục khuỷu.
+B. nhanh gấp đôi trục khuỷu.
+C. bằng tốc độ trục khuỷu.
+D. không quay.
+Lời giải: Mỗi xupap mở một lần trong 2 vòng quay trục khuỷu.
+
+Câu 12. Nhiên liệu của động cơ điêzen là
+*A. dầu điêzen.
+B. xăng.
+C. dầu nhớt.
+D. nước.
+Lời giải: Nhiên liệu điêzen.
+
+Câu 13. Trên ô tô, hệ thống chiếu sáng và tín hiệu thuộc
+*A. hệ thống điện.
+B. hệ thống truyền lực.
+C. hệ thống treo.
+D. hệ thống lái.
+Lời giải: Phân loại hệ thống ô tô.
+
+Câu 14. Công nghệ điện – quang chuyển hoá
+*A. điện năng thành quang năng hoặc ngược lại.
+B. điện năng thành cơ năng.
+C. cơ năng thành nhiệt năng.
+D. hoá năng thành cơ năng.
+Lời giải: Công nghệ điện – quang.
+
+Câu 15. Một tải ba pha nối sao, dòng điện pha 10 A thì dòng điện dây bằng
+*A. 10 A.
+B. 17,3 A.
+C. 30 A.
+D. 5,8 A.
+Lời giải: Nối sao I_d = I_p.
+
+Câu 16. Điện áp 500 kV ở Việt Nam dùng cho
+*A. đường dây truyền tải siêu cao áp Bắc – Nam.
+B. ổ cắm gia đình.
+C. sạc điện thoại.
+D. đèn pin.
+Lời giải: Lưới truyền tải 500 kV.
+
+Câu 17. Khi lắp đặt bóng đèn, đui đèn cần nối
+*A. dây pha vào lẫy giữa (qua công tắc), dây trung tính vào phần ren.
+B. dây pha vào phần ren.
+C. tuỳ ý.
+D. cả hai dây vào ren.
+Lời giải: An toàn khi thay bóng.
+
+Câu 18. Tiết kiệm điện vào giờ cao điểm giúp
+*A. giảm quá tải lưới điện.
+B. tăng quá tải.
+C. tăng tiền điện.
+D. làm hỏng thiết bị.
+Lời giải: Lợi ích tiết kiệm giờ cao điểm.
+
+Câu 19. Điện trở tương đương của R₁ = 10 Ω nối tiếp với (R₂ = 20 Ω song song R₃ = 20 Ω) là
+A. 50 Ω.
+*B. 20 Ω.
+C. 15 Ω.
+D. 40 Ω.
+Lời giải: 10 + 10 = 20 Ω.
+
+Câu 20. Cảm biến khí gas MQ-2 dùng để
+*A. phát hiện khí gas, khói.
+B. đo khoảng cách.
+C. đo ánh sáng.
+D. đo tốc độ quay.
+Lời giải: Ứng dụng cảm biến khí.
+
+Câu 21. Mạch khuếch đại đảo có R₁ = 5 kΩ. Muốn hệ số khuếch đại −6 thì R_ht bằng
+A. 6 kΩ.
+*B. 30 kΩ.
+C. 25 kΩ.
+D. 35 kΩ.
+Lời giải: R_ht = 6 × 5 = 30 kΩ.
+
+Câu 22. Biểu thức Y = A·B + A·B' rút gọn được thành
+*A. Y = A.
+B. Y = B.
+C. Y = 1.
+D. Y = 0.
+Lời giải: A(B + B') = A.
+
+Câu 23. Thanh ghi dịch được cấu tạo từ
+*A. các flip-flop nối tiếp.
+B. điốt chỉnh lưu.
+C. điện trở.
+D. tụ điện.
+Lời giải: Cấu tạo thanh ghi dịch.
+
+Câu 24. Trong Arduino, giá trị HIGH trên chân số tương ứng khoảng
+*A. 5 V (với Uno).
+B. 0 V.
+C. 12 V.
+D. 220 V.
+Lời giải: Mức logic cao.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vai trò của bản vẽ kĩ thuật:
+a) Bản vẽ kĩ thuật là "ngôn ngữ" chung của người làm kĩ thuật. (Đ)
+b) Bản vẽ dùng để chế tạo, lắp ráp, kiểm tra, sử dụng sản phẩm. (Đ)
+c) Mỗi người có thể vẽ theo quy ước riêng không cần tiêu chuẩn. (S)
+d) Bản vẽ có thể được lập bằng phần mềm máy tính. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò bản vẽ.
+**b) Đúng.** Công dụng.
+**c) Sai.** Phải tuân theo tiêu chuẩn.
+**d) Đúng.** Phần mềm CAD.
+
+Câu 2. Một động cơ xăng 4 kì quay 3000 vòng/phút.
+a) Trong một phút, mỗi xi lanh thực hiện 1500 chu trình. (Đ)
+b) Trục cam quay 1500 vòng/phút. (Đ)
+c) Mỗi xi lanh có 3000 lần nổ trong một phút. (S)
+d) Tăng số vòng quay thường làm tăng công suất (trong giới hạn). (Đ)
+Lời giải:
+**a) Đúng.** 2 vòng/chu trình.
+**b) Đúng.** Trục cam quay nửa tốc độ.
+**c) Sai.** 1500 lần nổ/phút.
+**d) Đúng.** Công suất tăng theo tốc độ đến giới hạn.
+
+Câu 3. Về nối đất bảo vệ:
+a) Nối đất giúp dòng rò đi xuống đất khi vỏ thiết bị bị chạm điện. (Đ)
+b) Điện trở nối đất càng nhỏ càng tốt. (Đ)
+c) Có thể dùng ống nước nhựa làm cọc nối đất. (S)
+d) Nối đất kết hợp thiết bị chống dòng rò tăng an toàn. (Đ)
+Lời giải:
+**a) Đúng.** Nguyên lí nối đất.
+**b) Đúng.** Dòng rò dễ đi xuống đất.
+**c) Sai.** Nhựa không dẫn điện; cọc nối đất bằng thép mạ đồng.
+**d) Đúng.** Phối hợp bảo vệ.
+
+Câu 4. Về mạch điện tử đơn giản nháy LED dùng IC 555:
+a) Tần số nháy phụ thuộc vào điện trở và tụ điện. (Đ)
+b) Tăng điện dung tụ làm LED nháy chậm hơn. (Đ)
+c) IC 555 không cần nguồn điện. (S)
+d) Đầu ra IC 555 là xung vuông. (Đ)
+Lời giải:
+**a) Đúng.** f phụ thuộc R, C.
+**b) Đúng.** Chu kì tăng theo C.
+**c) Sai.** Cần nguồn khoảng 5–15 V.
+**d) Đúng.** Chế độ dao động đa hài.

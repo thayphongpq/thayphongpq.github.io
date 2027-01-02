@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 37
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ Internet vạn vật (IoT) là
+*A. kết nối các thiết bị qua mạng để thu thập, trao đổi dữ liệu và điều khiển.
+B. một loại động cơ.
+C. một loại vật liệu.
+D. một phương pháp đúc.
+Lời giải: Khái niệm IoT.
+
+Câu 2. Trong sản xuất, "công nghệ sạch" là công nghệ
+*A. ít phát thải, tiết kiệm năng lượng và tài nguyên.
+B. thải nhiều khói bụi.
+C. tốn nhiều nước.
+D. không quan tâm môi trường.
+Lời giải: Khái niệm công nghệ sạch.
+
+Câu 3. Đường bao của mặt cắt chập được vẽ bằng
+*A. nét liền mảnh.
+B. nét liền đậm.
+C. nét đứt.
+D. nét gạch chấm.
+Lời giải: Quy ước mặt cắt chập.
+
+Câu 4. Hình cắt một nửa gồm
+*A. nửa hình cắt ghép với nửa hình chiếu, phân cách bằng trục đối xứng.
+B. chỉ hình chiếu.
+C. chỉ mặt cắt rời.
+D. hai hình chiếu bằng.
+Lời giải: Hình cắt một nửa.
+
+Câu 5. Trong thiết kế, việc lắng nghe phản hồi của người dùng giúp
+*A. cải tiến sản phẩm phù hợp hơn với nhu cầu.
+B. làm sản phẩm kém đi.
+C. tăng giá vô lí.
+D. bỏ qua lỗi.
+Lời giải: Phản hồi người dùng.
+
+Câu 6. Thép cacbon cao (dụng cụ) có đặc điểm
+*A. cứng, chịu mài mòn, dùng làm dụng cụ.
+B. rất mềm.
+C. không chứa cacbon.
+D. cách điện.
+Lời giải: Thép dụng cụ.
+
+Câu 7. Dụng cụ đo góc trong cơ khí là
+*A. thước đo góc vạn năng.
+B. thước cặp đo đường kính.
+C. panme.
+D. đồng hồ vạn năng.
+Lời giải: Dụng cụ đo góc.
+
+Câu 8. Hệ thống sản xuất thông minh sử dụng
+*A. dữ liệu lớn, AI, IoT để tối ưu sản xuất.
+B. chỉ sức người.
+C. máy hơi nước.
+D. giấy bút ghi chép.
+Lời giải: Nhà máy thông minh.
+
+Câu 9. Mô men xoắn của động cơ có đơn vị
+*A. N·m.
+B. W.
+C. V.
+D. Pa.
+Lời giải: Đơn vị mô men.
+
+Câu 10. Trong động cơ xăng 4 kì, tia lửa điện xuất hiện vào
+*A. cuối kì nén.
+B. đầu kì nạp.
+C. giữa kì thải.
+D. cuối kì thải.
+Lời giải: Đánh lửa cuối kì nén.
+
+Câu 11. Thân máy (khối xi lanh) là nơi
+*A. lắp các cơ cấu, hệ thống của động cơ.
+B. chứa xăng.
+C. đặt ghế lái.
+D. lắp đèn pha.
+Lời giải: Vai trò thân máy.
+
+Câu 12. Hệ thống làm mát bằng không khí thường dùng trên
+*A. xe máy.
+B. tàu thuỷ lớn.
+C. nhà máy điện.
+D. ô tô tải nặng.
+Lời giải: Phổ biến ở xe máy.
+
+Câu 13. Vành tay lái (vô lăng) thuộc hệ thống
+*A. lái.
+B. phanh.
+C. treo.
+D. điện.
+Lời giải: Cấu tạo hệ thống lái.
+
+Câu 14. Kĩ thuật điều khiển bằng máy tính giúp
+*A. điều khiển chính xác, linh hoạt các quá trình sản xuất.
+B. làm chậm sản xuất.
+C. tăng sai sót.
+D. không có ứng dụng.
+Lời giải: Vai trò điều khiển bằng máy tính.
+
+Câu 15. Tải ba pha gồm ba cuộn dây giống nhau nối tam giác, dòng điện dây 17,3 A thì dòng điện pha xấp xỉ
+*A. 10 A.
+B. 17,3 A.
+C. 30 A.
+D. 5,8 A.
+Lời giải: I_p = I_d/√3 ≈ 10 A.
+
+Câu 16. Pin mặt trời chuyển hoá
+*A. quang năng thành điện năng.
+B. nhiệt năng thành cơ năng.
+C. điện năng thành quang năng.
+D. hoá năng thành nhiệt năng.
+Lời giải: Hiệu ứng quang điện.
+
+Câu 17. Trên sơ đồ điện, kí hiệu hình tròn có dấu chéo thường biểu diễn
+*A. bóng đèn.
+B. ổ cắm.
+C. cầu chì.
+D. aptomat.
+Lời giải: Kí hiệu đèn.
+
+Câu 18. Khi thiết bị điện bốc khói, cháy, cần
+*A. ngắt điện ngay, dùng bình chữa cháy phù hợp (không dùng nước khi còn điện).
+B. dội nước ngay khi còn điện.
+C. dùng tay tháo phích.
+D. bỏ mặc.
+Lời giải: Xử lí cháy do điện.
+
+Câu 19. Điện dung tương đương của hai tụ 10 μF mắc song song là
+*A. 20 μF.
+B. 5 μF.
+C. 10 μF.
+D. 100 μF.
+Lời giải: Song song: C = C₁ + C₂.
+
+Câu 20. Rơ le bán dẫn (SSR) khác rơ le điện từ ở chỗ
+*A. không có tiếp điểm cơ khí, đóng cắt êm, bền.
+B. có tiếp điểm cơ khí lớn.
+C. chỉ đóng cắt điện một chiều nhỏ.
+D. không cần tín hiệu điều khiển.
+Lời giải: Đặc điểm SSR.
+
+Câu 21. Mạch khuếch đại không đảo có R₁ = 4 kΩ, R_ht = 12 kΩ, U_vào = 1,5 V thì U_ra bằng
+A. 4,5 V.
+*B. 6 V.
+C. −4,5 V.
+D. 1,5 V.
+Lời giải: K = 1 + 3 = 4; U_ra = 6 V.
+
+Câu 22. Với A = 1, B = 1, C = 0, biểu thức Y = A·B·C bằng
+A. 1.
+*B. 0.
+C. 2.
+D. 3.
+Lời giải: Có một đầu vào 0 nên tích bằng 0.
+
+Câu 23. Số nhị phân 0110 tương ứng số thập phân
+A. 5.
+*B. 6.
+C. 7.
+D. 3.
+Lời giải: 4 + 2 = 6.
+
+Câu 24. Cảm biến DHT11 ghép với Arduino đo được
+*A. nhiệt độ và độ ẩm không khí.
+B. khoảng cách.
+C. ánh sáng.
+D. dòng điện.
+Lời giải: Ứng dụng DHT11.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ in 3D:
+a) In 3D chế tạo vật thể bằng cách bồi đắp từng lớp vật liệu. (Đ)
+b) Cần mô hình 3D trên máy tính trước khi in. (Đ)
+c) In 3D chỉ in được vật bằng kim loại. (S)
+d) In 3D giúp làm mẫu thử nhanh trong thiết kế. (Đ)
+Lời giải:
+**a) Đúng.** Chế tạo bồi đắp.
+**b) Đúng.** Tệp thiết kế.
+**c) Sai.** Phổ biến là nhựa PLA, ABS.
+**d) Đúng.** Tạo mẫu nhanh.
+
+Câu 2. Về cơ cấu phối khí:
+a) Cơ cấu phối khí đóng mở cửa nạp, cửa thải đúng lúc. (Đ)
+b) Động cơ 4 kì thường dùng cơ cấu phối khí xupap. (Đ)
+c) Xupap nạp và xupap thải luôn mở cùng lúc trong cả chu trình. (S)
+d) Lò xo xupap giúp đóng kín xupap. (Đ)
+Lời giải:
+**a) Đúng.** Chức năng.
+**b) Đúng.** Loại phổ biến.
+**c) Sai.** Chỉ trùng điệp một khoảng ngắn cuối kì thải.
+**d) Đúng.** Vai trò lò xo.
+
+Câu 3. Về điện năng tiêu thụ của một lớp học: 8 bóng đèn LED 20 W và 4 quạt 60 W dùng 5 h/ngày.
+a) Tổng công suất là 400 W. (Đ)
+b) Điện năng mỗi ngày là 2 kWh. (Đ)
+c) Trong 22 ngày học tiêu thụ 22 kWh. (S)
+d) Tắt thiết bị khi ra chơi giúp tiết kiệm điện. (Đ)
+Lời giải:
+**a) Đúng.** 160 + 240 = 400 W.
+**b) Đúng.** 0,4 × 5 = 2 kWh.
+**c) Sai.** 2 × 22 = 44 kWh.
+**d) Đúng.** Thói quen tiết kiệm.
+
+Câu 4. Về mạch khuếch đại thuật toán:
+a) Op-amp có hai đầu vào: đảo (−) và không đảo (+). (Đ)
+b) Op-amp có thể dùng làm mạch so sánh, khuếch đại, cộng. (Đ)
+c) Op-amp lí tưởng có hệ số khuếch đại vòng hở rất nhỏ. (S)
+d) Op-amp cần nguồn cung cấp để hoạt động. (Đ)
+Lời giải:
+**a) Đúng.** Cấu tạo.
+**b) Đúng.** Ứng dụng.
+**c) Sai.** Hệ số vòng hở rất lớn.
+**d) Đúng.** Nguồn đơn hoặc đối xứng.
