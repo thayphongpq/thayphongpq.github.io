@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 03
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Hệ thống điện quốc gia gồm
+A. chỉ các nhà máy điện.
+B. chỉ các đường dây truyền tải.
+C. chỉ các trạm biến áp.
+*D. nguồn điện, lưới điện và các hộ tiêu thụ điện liên kết với nhau.
+Lời giải: Ba thành phần: nguồn, lưới, tải, được liên kết và vận hành thống nhất.
+
+Câu 2. Lưới điện hạ áp dùng trong sinh hoạt ở nước ta có điện áp dây và điện áp pha lần lượt là
+A. 220 V và 380 V.
+B. 220 V và 127 V.
+*C. 380 V và 220 V.
+D. 110 V và 220 V.
+Lời giải: U_d = 380 V, U_p = 220 V.
+
+Câu 3. Ba bóng đèn giống nhau (220 V) được mắc vào lưới ba pha bốn dây 380/220 V. Cách mắc đúng là
+A. nối tam giác, mỗi đèn mắc giữa hai dây pha.
+*B. nối sao có dây trung tính, mỗi đèn mắc giữa một dây pha và dây trung tính.
+C. mắc cả ba đèn giữa hai dây pha.
+D. mắc cả ba đèn giữa dây trung tính và đất.
+Lời giải: Đèn 220 V phải đặt vào điện áp pha 220 V nên nối sao có dây trung tính.
+
+Câu 4. Nhược điểm chính của điện gió và điện mặt trời là
+*A. công suất phụ thuộc thời tiết, không ổn định.
+B. cạn kiệt nguồn năng lượng.
+C. gây ô nhiễm không khí nặng.
+D. phải dùng nhiên liệu hoá thạch.
+Lời giải: Gió và nắng thay đổi theo thời tiết, thời gian trong ngày.
+
+Câu 5. Trong sơ đồ hệ thống điện gia đình, mỗi mạch nhánh (chiếu sáng, ổ cắm, điều hoà…) nên có
+A. một công tơ riêng.
+B. một dây trung tính nối đất riêng.
+C. một máy biến áp riêng.
+*D. thiết bị bảo vệ (aptomat) riêng.
+Lời giải: Mỗi nhánh có aptomat riêng để khi sự cố chỉ ngắt nhánh đó.
+
+Câu 6. Sơ đồ thể hiện vị trí lắp đặt thực tế của các thiết bị điện trong phòng là
+A. sơ đồ nguyên lí.
+B. sơ đồ khối.
+*C. sơ đồ lắp đặt.
+D. sơ đồ logic.
+Lời giải: Sơ đồ nguyên lí chỉ thể hiện liên hệ điện; sơ đồ lắp đặt thể hiện vị trí thực.
+
+Câu 7. Dòng điện xoay chiều tần số 50 Hz qua cơ thể người bắt đầu gây nguy hiểm từ khoảng
+A. 0,1 mA.
+*B. 10 mA.
+C. 1 A.
+D. 10 A.
+Lời giải: Khoảng 10 mA trở lên đã có thể gây co cơ, khó tự thoát ra.
+
+Câu 8. Nối đất bảo vệ vỏ kim loại của máy giặt nhằm
+*A. khi vỏ bị rò điện, dòng điện chủ yếu đi xuống đất, giảm nguy hiểm cho người chạm vào.
+B. giúp máy chạy êm hơn.
+C. tiết kiệm điện năng.
+D. tăng điện áp cho động cơ.
+Lời giải: Dây nối đất có điện trở nhỏ hơn nhiều so với cơ thể người.
+
+Câu 9. Một ti vi có công suất 80 W, mỗi ngày xem 5 giờ. Với giá điện trung bình 2500 đồng/kWh, tiền điện của ti vi trong 30 ngày là
+A. 3000 đồng.
+B. 12 000 đồng.
+C. 300 000 đồng.
+*D. 30 000 đồng.
+Lời giải: A = 0,08 × 5 × 30 = 12 kWh; tiền = 12 × 2500 = 30 000 đồng.
+
+Câu 10. Điện trở có ba vòng màu đầu là nâu – đen – cam. Trị số điện trở là
+A. 1 kΩ.
+B. 100 kΩ.
+*C. 10 kΩ.
+D. 103 Ω.
+Lời giải: Nâu 1, đen 0, cam ×10³ → 10 000 Ω = 10 kΩ.
+
+Câu 11. Mạch tích hợp (IC) là
+A. một diode đơn lẻ.
+*B. mạch gồm nhiều linh kiện được chế tạo trên một phiến bán dẫn, đặt trong một vỏ.
+C. một cuộn cảm có lõi sắt.
+D. bo mạch in chưa hàn linh kiện.
+Lời giải: IC tích hợp nhiều linh kiện trên một chip.
+
+Câu 12. Cảm kháng của cuộn cảm có độ tự cảm L trong mạch xoay chiều tần số f được tính bằng
+*A. Z_L = 2πfL.
+B. Z_L = 1/(2πfL).
+C. Z_L = L/f.
+D. Z_L = 2πf/L.
+Lời giải: Z_L = ωL = 2πfL.
+
+Câu 13. Trong mạch phát hiện dòng điện xoay chiều trong dây dẫn, người ta thường ghép hai transistor liên tiếp nhằm
+A. giảm điện áp nguồn.
+B. giảm độ sáng LED.
+C. biến điện một chiều thành xoay chiều.
+*D. tăng hệ số khuếch đại để tín hiệu cảm ứng rất nhỏ cũng làm LED sáng.
+Lời giải: Ghép Darlington cho hệ số khuếch đại rất lớn.
+
+Câu 14. Đầu vào đảo của khuếch đại thuật toán được kí hiệu là
+A. chữ V_cc.
+B. dấu cộng (+).
+*C. dấu trừ (−).
+D. chữ GND.
+Lời giải: Đầu vào đảo (−), đầu vào không đảo (+).
+
+Câu 15. Op-amp dùng làm mạch so sánh có U+ = 2 V, U− = 3 V, nguồn nuôi ±12 V. Đầu ra xấp xỉ
+A. +12 V.
+*B. −12 V (mức bão hoà âm).
+C. 0 V.
+D. −1 V.
+Lời giải: U+ < U− nên đầu ra bão hoà âm, gần −12 V.
+
+Câu 16. Cổng NAND hai đầu vào có đầu ra bằng 0 khi
+*A. A = 1, B = 1.
+B. A = 0, B = 1.
+C. A = 1, B = 0.
+D. A = 0, B = 0.
+Lời giải: NAND = NOT(A·B), chỉ bằng 0 khi A = B = 1.
+
+Câu 17. Mạch đếm sản phẩm trên băng chuyền thuộc loại mạch
+A. tổ hợp.
+B. khuếch đại tương tự.
+C. chỉnh lưu.
+*D. dãy.
+Lời giải: Bộ đếm phải nhớ trạng thái trước nên là mạch dãy.
+
+Câu 18. Thành phần nào trong vi điều khiển chuyển điện áp của cảm biến thành số?
+A. RAM.
+B. Bộ định thời.
+*C. Bộ chuyển đổi tương tự – số (ADC).
+D. Cổng nối tiếp.
+Lời giải: ADC chuyển tín hiệu tương tự thành giá trị số.
+
+Câu 19. Hành trình pít-tông S của động cơ có bán kính quay trục khuỷu R = 40 mm là
+A. 40 mm.
+*B. 80 mm.
+C. 20 mm.
+D. 160 mm.
+Lời giải: S = 2R = 80 mm.
+
+Câu 20. Ở động cơ 4 kì, tốc độ quay của trục cam so với trục khuỷu là
+*A. bằng một nửa.
+B. gấp đôi.
+C. bằng nhau.
+D. gấp bốn.
+Lời giải: Mỗi chu trình trục khuỷu quay 2 vòng, xupap mở 1 lần nên trục cam quay 1 vòng.
+
+Câu 21. Hệ thống treo độc lập khác hệ thống treo phụ thuộc ở chỗ
+A. không có bộ phận giảm chấn.
+B. chỉ dùng cho xe tải nặng.
+C. hai bánh xe gắn trên cùng một dầm cầu cứng.
+*D. mỗi bánh xe dao động riêng, không ảnh hưởng bánh xe phía bên kia.
+Lời giải: Treo độc lập: mỗi bánh có cơ cấu treo riêng.
+
+Câu 22. Robot công nghiệp trong dây chuyền sản xuất tự động thường KHÔNG dùng cho công việc nào sau đây?
+A. Hàn khung xe.
+B. Sơn vỏ sản phẩm.
+*C. Thương lượng hợp đồng với khách hàng.
+D. Gắp đặt linh kiện.
+Lời giải: Robot công nghiệp làm các thao tác sản xuất lặp lại.
+
+Câu 23. Kí hiệu ren M20 × 1,5 cho biết
+A. ren hình thang, bước ren 20 mm.
+*B. ren hệ mét, đường kính danh nghĩa 20 mm, bước ren 1,5 mm.
+C. ren hệ mét, đường kính 1,5 mm, bước ren 20 mm.
+D. ren ống, dài 20 mm.
+Lời giải: M: ren hệ mét; 20: đường kính danh nghĩa; 1,5: bước ren.
+
+Câu 24. Hình chiếu trục đo xiên góc cân có hệ số biến dạng trên trục O'Y' bằng
+*A. 0,5.
+B. 1.
+C. 0,82.
+D. 2.
+Lời giải: Xiên góc cân: p = r = 1, q = 0,5.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một mạch khuếch đại đảo dùng op-amp được cấp nguồn ±12 V, có R_1 = 10 kΩ, R_ht = 100 kΩ.
+a) Hệ số khuếch đại điện áp của mạch là −10. (Đ)
+b) Với U_vào = 0,3 V thì U_ra = 3 V. (S)
+c) Tín hiệu ra ngược pha với tín hiệu vào. (Đ)
+d) Với U_vào = 2 V, điện áp ra đạt −20 V. (S)
+Lời giải:
+**a) Đúng.** K = −R_ht/R_1 = −10.
+**b) Sai.** U_ra = −10 × 0,3 = −3 V.
+**c) Đúng.** Khuếch đại đảo đổi dấu tín hiệu.
+**d) Sai.** −20 V vượt nguồn; op-amp bão hoà ở khoảng −12 V (thực tế thấp hơn một chút).
+
+Câu 2. Một người thiết kế mạch đèn cho phòng khách gồm một bóng đèn điều khiển bằng công tắc và một ổ cắm, lấy điện sau aptomat của nhánh.
+a) Công tắc được mắc nối tiếp với bóng đèn trên dây pha. (Đ)
+b) Ổ cắm được mắc nối tiếp với bóng đèn. (S)
+c) Aptomat nhánh được lắp trên dây pha, trước đèn và ổ cắm. (Đ)
+d) Có thể dùng cảm biến chuyển động thay công tắc để đèn tự bật khi có người. (Đ)
+Lời giải:
+**a) Đúng.** Công tắc nối tiếp với đèn và đặt trên dây pha.
+**b) Sai.** Ổ cắm mắc song song với nhánh đèn để có đủ 220 V.
+**c) Đúng.** Thiết bị bảo vệ đặt trên dây pha, ở đầu nhánh.
+**d) Đúng.** Cảm biến chuyển động là thiết bị điều khiển tự động phổ biến.
+
+Câu 3. Về nguyên lí làm việc của động cơ xăng 4 kì:
+a) Ở kì nạp, xupap nạp mở, pít-tông đi từ ĐCT xuống ĐCD. (Đ)
+b) Bugi bật tia lửa điện ở gần cuối kì nén. (Đ)
+c) Ở kì thải, cả hai xupap đều đóng. (S)
+d) Trong một chu trình, mỗi xupap mở hai lần. (S)
+Lời giải:
+**a) Đúng.** Pít-tông đi xuống hút hỗn hợp qua xupap nạp.
+**b) Đúng.** Đánh lửa sớm gần cuối kì nén để hỗn hợp cháy khi pít-tông ở gần ĐCT.
+**c) Sai.** Kì thải xupap thải mở để đẩy khí cháy ra.
+**d) Sai.** Mỗi xupap mở một lần trong một chu trình.
+
+Câu 4. Một nhóm học sinh thực hiện dự án thiết kế giá để điện thoại bằng in 3D theo quy trình thiết kế kĩ thuật.
+a) Bước đầu tiên là xác định vấn đề và xây dựng tiêu chí cho sản phẩm. (Đ)
+b) In 3D là phương pháp gia công cắt gọt, bóc vật liệu khỏi phôi. (S)
+c) Dùng phần mềm CAD giúp dựng mô hình 3D và xuất tệp cho máy in 3D. (Đ)
+d) Sau khi thử nghiệm nguyên mẫu không đạt tiêu chí, nhóm phải kết thúc dự án. (S)
+Lời giải:
+**a) Đúng.** Đó là bước 1 của quy trình thiết kế kĩ thuật.
+**b) Sai.** In 3D là gia công bồi đắp từng lớp.
+**c) Đúng.** CAD tạo mô hình số cho máy in 3D.
+**d) Sai.** Quy trình thiết kế lặp lại: điều chỉnh giải pháp rồi thử nghiệm lại.

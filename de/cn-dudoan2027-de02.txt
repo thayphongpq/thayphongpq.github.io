@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 02
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Kĩ thuật điện là lĩnh vực nghiên cứu về
+A. chỉ lập trình vi điều khiển.
+B. chỉ chế tạo linh kiện bán dẫn.
+*C. sản xuất, truyền tải, phân phối và sử dụng điện năng.
+D. chế tạo động cơ đốt trong.
+Lời giải: Kĩ thuật điện gắn với toàn bộ quá trình sản xuất, truyền tải, phân phối, sử dụng điện năng.
+
+Câu 2. Truyền tải điện năng đi xa bằng điện áp cao nhằm mục đích chính là
+A. tăng dòng điện trên đường dây.
+*B. giảm hao phí điện năng trên đường dây.
+C. tăng tần số dòng điện.
+D. giảm điện áp ở nơi tiêu thụ.
+Lời giải: P_hp = P²R/(U²cos²φ), U lớn thì hao phí nhỏ.
+
+Câu 3. Giữ nguyên công suất truyền đi, tăng điện áp truyền tải lên 10 lần thì công suất hao phí trên đường dây
+*A. giảm 100 lần.
+B. tăng 10 lần.
+C. giảm 10 lần.
+D. không đổi.
+Lời giải: Hao phí tỉ lệ nghịch với U², tăng U 10 lần thì giảm 100 lần.
+
+Câu 4. Trong nhà máy thuỷ điện, dạng năng lượng ban đầu được khai thác là
+A. nhiệt năng của nhiên liệu.
+B. năng lượng hạt nhân.
+C. quang năng.
+*D. thế năng của nước trong hồ chứa.
+Lời giải: Thế năng nước → động năng → cơ năng tuabin → điện năng.
+
+Câu 5. Trong mạng điện sản xuất quy mô nhỏ, tủ chiếu sáng có nhiệm vụ
+A. cấp điện cho các động cơ ba pha.
+B. biến đổi điện áp 22 kV xuống 0,4 kV.
+*C. cấp điện cho hệ thống đèn chiếu sáng của xưởng.
+D. đo điện năng của cả khu công nghiệp.
+Lời giải: Tủ chiếu sáng cấp điện cho các mạch đèn; tủ động lực cấp cho động cơ.
+
+Câu 6. Thiết bị nào dùng để đo điện năng tiêu thụ của hộ gia đình?
+A. Aptomat.
+*B. Công tơ điện.
+C. Vôn kế.
+D. Cầu chì.
+Lời giải: Công tơ đo điện năng, đơn vị kWh.
+
+Câu 7. Aptomat trong mạch điện gia đình có chức năng
+*A. đóng cắt mạch và tự động ngắt khi quá tải hoặc ngắn mạch.
+B. chỉ đóng cắt bằng tay, không có bảo vệ.
+C. đo công suất tiêu thụ.
+D. tăng điện áp cho thiết bị.
+Lời giải: Aptomat (cầu dao tự động) bảo vệ quá tải và ngắn mạch.
+
+Câu 8. Mạch đèn cầu thang cho phép bật, tắt một bóng đèn ở hai vị trí khác nhau dùng
+A. hai công tắc hai cực mắc nối tiếp.
+B. hai công tắc hai cực mắc song song.
+C. một công tắc và một ổ cắm.
+*D. hai công tắc ba cực (đảo chiều).
+Lời giải: Hai công tắc đảo chiều nối với nhau bằng hai dây liên lạc.
+
+Câu 9. Để tiết kiệm điện năng khi dùng điều hoà không khí, nên đặt nhiệt độ khoảng
+A. 16 – 18 °C.
+B. 20 – 22 °C.
+*C. 26 – 27 °C.
+D. 32 – 34 °C.
+Lời giải: Đặt 26–27 °C vừa dễ chịu vừa tiết kiệm điện.
+
+Câu 10. Tụ điện có điện dung 100 µF nối vào mạch xoay chiều tần số 50 Hz. Dung kháng của tụ xấp xỉ
+A. 3,18 Ω.
+*B. 31,8 Ω.
+C. 318 Ω.
+D. 0,318 Ω.
+Lời giải: Z_C = 1/(2πfC) = 1/(2π·50·100·10⁻⁶) ≈ 31,8 Ω.
+
+Câu 11. Transistor lưỡng cực có ba cực là
+*A. base (B), collector (C), emitter (E).
+B. anode, cathode, cổng.
+C. gate, drain, source.
+D. pha, trung tính, nối đất.
+Lời giải: BJT có ba cực B, C, E.
+
+Câu 12. Đèn LED phát sáng khi
+A. được phân cực ngược.
+B. được nối vào nguồn xoay chiều cao áp trực tiếp.
+C. không có dòng điện.
+*D. được phân cực thuận với dòng điện phù hợp.
+Lời giải: LED là diode, chỉ sáng khi phân cực thuận.
+
+Câu 13. Trong mạch chỉnh lưu, tụ lọc mắc song song với tải có tác dụng
+A. tăng tần số điện áp ra.
+B. đổi điện một chiều thành xoay chiều.
+*C. làm giảm độ gợn, điện áp ra phẳng hơn.
+D. bảo vệ diode khỏi quá nhiệt.
+Lời giải: Tụ nạp khi điện áp tăng, xả khi giảm nên điện áp ra ít nhấp nhô.
+
+Câu 14. Mạch khuếch đại không đảo có R_1 = 2 kΩ, R_ht = 18 kΩ. Hệ số khuếch đại điện áp bằng
+A. 9.
+*B. 10.
+C. −9.
+D. −10.
+Lời giải: K = 1 + R_ht/R_1 = 1 + 9 = 10.
+
+Câu 15. Tín hiệu số là tín hiệu
+*A. chỉ có hai mức logic 0 và 1.
+B. biến thiên liên tục theo thời gian.
+C. luôn có dạng hình sin.
+D. có vô số mức giá trị.
+Lời giải: Tín hiệu số rời rạc, hai mức 0 và 1.
+
+Câu 16. Cổng XOR hai đầu vào cho đầu ra bằng 1 khi
+A. cả hai đầu vào bằng 1.
+B. cả hai đầu vào bằng 0.
+C. đầu vào A bằng 0.
+*D. hai đầu vào có giá trị khác nhau.
+Lời giải: XOR: ra 1 khi A ≠ B.
+
+Câu 17. Phần tử nhớ cơ bản trong mạch dãy của điện tử số là
+A. cổng NOT.
+B. điện trở.
+*C. flip-flop (trigơ).
+D. diode Zener.
+Lời giải: Flip-flop lưu được một bit trạng thái.
+
+Câu 18. Trong chương trình Arduino, hàm setup()
+A. chạy lặp lại liên tục.
+*B. chạy một lần khi bo mạch khởi động.
+C. chỉ chạy khi nhấn nút reset hai lần.
+D. không bao giờ được chạy.
+Lời giải: setup() chạy một lần; loop() lặp mãi.
+
+Câu 19. Kì nào trong chu trình động cơ 4 kì sinh công?
+*A. Kì cháy – giãn nở.
+B. Kì nén.
+C. Kì nạp.
+D. Kì thải.
+Lời giải: Chỉ kì cháy – giãn nở khí cháy đẩy pít-tông sinh công.
+
+Câu 20. Động cơ diesel khác động cơ xăng ở chỗ
+A. động cơ diesel dùng bugi đánh lửa.
+B. động cơ diesel có tỉ số nén thấp hơn.
+C. động cơ diesel không có pít-tông.
+*D. nhiên liệu tự bốc cháy khi được phun vào không khí đã bị nén tới nhiệt độ cao.
+Lời giải: Diesel nén không khí với tỉ số nén cao, nhiên liệu phun vào tự cháy, không có bugi.
+
+Câu 21. Van hằng nhiệt trong hệ thống làm mát bằng nước có tác dụng
+A. bơm nước tuần hoàn.
+B. lọc sạch nước làm mát.
+*C. tự động điều chỉnh lượng nước qua két làm mát để giữ nhiệt độ động cơ ổn định.
+D. làm quay quạt gió.
+Lời giải: Van hằng nhiệt đóng, mở theo nhiệt độ nước.
+
+Câu 22. Hệ thống chống bó cứng phanh ABS giúp
+A. xe tăng tốc nhanh hơn.
+*B. bánh xe không bị trượt lết khi phanh gấp, người lái vẫn điều khiển được hướng.
+C. tắt động cơ khi phanh.
+D. giảm tiêu hao nhiên liệu.
+Lời giải: ABS giữ bánh xe không bị bó cứng khi phanh gấp.
+
+Câu 23. Khi tiện, chuyển động cắt chính là
+*A. chuyển động quay tròn của phôi.
+B. chuyển động tịnh tiến của dao.
+C. chuyển động quay của dao.
+D. chuyển động lên xuống của bàn máy.
+Lời giải: Phôi quay tròn là chuyển động chính; dao tịnh tiến là chuyển động tiến.
+
+Câu 24. Theo phương pháp chiếu góc thứ nhất, hình chiếu bằng được đặt
+A. bên phải hình chiếu đứng.
+B. bên trên hình chiếu đứng.
+C. bên trái hình chiếu đứng.
+*D. bên dưới hình chiếu đứng.
+Lời giải: Hình chiếu bằng dưới hình chiếu đứng, hình chiếu cạnh bên phải hình chiếu đứng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một gia đình dùng các thiết bị: 6 bóng LED 10 W bật 5 giờ mỗi ngày, một tủ lạnh trung bình 100 W chạy 24 giờ mỗi ngày (tính trung bình cả lúc nghỉ), một nồi cơm điện 700 W dùng 1 giờ mỗi ngày.
+a) Điện năng tiêu thụ của 6 bóng LED trong một ngày là 0,3 kWh. (Đ)
+b) Tủ lạnh tiêu thụ 2,4 kWh mỗi ngày. (Đ)
+c) Tổng điện năng tiêu thụ mỗi ngày của các thiết bị trên là 3,1 kWh. (S)
+d) Thay 6 bóng LED bằng 6 bóng sợi đốt 60 W có cùng thời gian dùng thì điện năng của nhóm đèn tăng 6 lần. (Đ)
+Lời giải:
+**a) Đúng.** 6 × 10 × 5 = 300 Wh = 0,3 kWh.
+**b) Đúng.** 100 × 24 = 2400 Wh = 2,4 kWh.
+**c) Sai.** Tổng = 0,3 + 2,4 + 0,7 = 3,4 kWh.
+**d) Đúng.** Công suất mỗi bóng tăng từ 10 W lên 60 W, gấp 6 lần.
+
+Câu 2. Một mạch chỉnh lưu cầu được nối vào nguồn xoay chiều có điện áp cực đại 12 V, tải là điện trở. Mỗi diode silic có điện áp rơi khoảng 0,7 V khi dẫn.
+a) Trong mỗi nửa chu kì có 2 diode dẫn điện. (Đ)
+b) Dòng điện qua tải đổi chiều sau mỗi nửa chu kì. (S)
+c) Điện áp cực đại trên tải xấp xỉ 10,6 V. (Đ)
+d) Nếu một diode bị đứt, mạch vẫn chỉnh lưu được nhưng chỉ còn như chỉnh lưu nửa chu kì. (Đ)
+Lời giải:
+**a) Đúng.** Mỗi nửa chu kì dòng đi qua 2 diode nối tiếp với tải.
+**b) Sai.** Dòng qua tải luôn theo một chiều.
+**c) Đúng.** 12 − 2 × 0,7 = 10,6 V.
+**d) Đúng.** Nửa chu kì có diode đứt không có dòng, nửa còn lại vẫn dẫn.
+
+Câu 3. Nói về hệ thống truyền lực trên ô tô dẫn động cầu sau có hộp số cơ khí:
+a) Li hợp dùng để nối hoặc ngắt truyền động từ động cơ tới hộp số. (Đ)
+b) Hộp số chỉ có nhiệm vụ cho xe đi lùi. (S)
+c) Truyền lực các đăng truyền mô men từ hộp số tới cầu chủ động. (Đ)
+d) Khi xe đi thẳng trên đường bằng, bộ vi sai làm hai bánh chủ động quay với tốc độ khác nhau. (S)
+Lời giải:
+**a) Đúng.** Đó là nhiệm vụ của li hợp.
+**b) Sai.** Hộp số còn thay đổi tỉ số truyền, mô men và tốc độ.
+**c) Đúng.** Trục các đăng nối hộp số với truyền lực chính.
+**d) Sai.** Đi thẳng hai bánh quay như nhau; vi sai chỉ phát huy khi vào cua hoặc đường không bằng.
+
+Câu 4. Về vật liệu cơ khí:
+a) Gang có hàm lượng cacbon lớn hơn 2,14 %, cứng và giòn, có tính đúc tốt. (Đ)
+b) Chất dẻo nhiệt rắn có thể nung nóng chảy lại nhiều lần để tái chế. (S)
+c) Vật liệu composite gồm vật liệu nền và vật liệu cốt. (Đ)
+d) Đồng được dùng làm dây dẫn điện vì dẫn điện tốt và dễ kéo sợi. (Đ)
+Lời giải:
+**a) Đúng.** Đó là đặc điểm của gang.
+**b) Sai.** Chất dẻo nhiệt rắn hoá rắn rồi không nóng chảy lại; chất dẻo nhiệt mới tái chế được.
+**c) Đúng.** Composite = nền + cốt.
+**d) Đúng.** Đồng dẫn điện rất tốt, dẻo.

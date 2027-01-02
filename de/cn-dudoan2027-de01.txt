@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 01
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong hệ thống điện quốc gia, lưới điện truyền tải ở nước ta gồm các cấp điện áp nào?
+A. 0,4 kV; 10 kV; 22 kV.
+*B. 110 kV; 220 kV; 500 kV.
+C. 22 kV; 35 kV; 110 kV.
+D. 0,22 kV; 0,38 kV; 35 kV.
+Lời giải: Lưới truyền tải dùng các cấp 110 kV, 220 kV, 500 kV; lưới phân phối dùng 35 kV trở xuống.
+
+Câu 2. Nguồn điện ba pha gồm ba suất điện động có cùng biên độ, cùng tần số và lệch pha nhau
+*A. 120°.
+B. 90°.
+C. 180°.
+D. 60°.
+Lời giải: Ba suất điện động của nguồn ba pha lệch pha nhau 120° (2π/3).
+
+Câu 3. Tải ba pha đối xứng nối hình sao vào lưới có điện áp pha 220 V. Điện áp dây của lưới xấp xỉ bằng
+A. 127 V.
+B. 220 V.
+C. 660 V.
+*D. 380 V.
+Lời giải: Nối sao: U_d = √3·U_p = √3·220 ≈ 380 V.
+
+Câu 4. Khi tải ba pha nối tam giác, quan hệ giữa dòng điện dây và dòng điện pha là
+A. I_d = I_p.
+B. I_p = √3·I_d.
+*C. I_d = √3·I_p.
+D. I_d = 3·I_p.
+Lời giải: Nối tam giác: U_d = U_p, I_d = √3·I_p.
+
+Câu 5. Nhà máy điện nào sau đây biến đổi trực tiếp quang năng thành điện năng, không cần tuabin và máy phát?
+A. Nhà máy nhiệt điện than.
+*B. Nhà máy điện mặt trời dùng pin quang điện.
+C. Nhà máy điện gió.
+D. Nhà máy thuỷ điện.
+Lời giải: Pin quang điện biến quang năng thành điện năng trực tiếp.
+
+Câu 6. Thiết bị nào trong mạng điện gia đình tự động ngắt mạch khi có dòng điện rò qua người?
+*A. Thiết bị chống dòng điện rò (RCD).
+B. Công tơ điện.
+C. Công tắc hai cực.
+D. Ổ cắm điện.
+Lời giải: RCD so sánh dòng đi và dòng về, ngắt khi có dòng rò.
+
+Câu 7. Vì sao công tắc đèn phải được lắp trên dây pha?
+A. Để đèn sáng hơn.
+B. Để tiết kiệm dây dẫn.
+C. Để công tơ đếm chính xác hơn.
+*D. Để khi tắt công tắc, đèn và dây sau công tắc không còn mang điện, an toàn khi sửa chữa.
+Lời giải: Ngắt dây pha thì phần mạch phía sau không còn điện áp so với đất.
+
+Câu 8. Một bàn là có công suất 1000 W dùng mỗi ngày 30 phút. Điện năng tiêu thụ trong 30 ngày là
+A. 30 kWh.
+B. 1,5 kWh.
+*C. 15 kWh.
+D. 150 kWh.
+Lời giải: A = 1 kW × 0,5 h × 30 = 15 kWh.
+
+Câu 9. Khi phát hiện người bị điện giật, việc đầu tiên cần làm là
+A. Dùng tay kéo ngay nạn nhân ra.
+*B. Nhanh chóng ngắt nguồn điện hoặc dùng vật cách điện khô tách nạn nhân khỏi nguồn điện.
+C. Dội nước vào nạn nhân.
+D. Gọi người khác đến rồi chờ.
+Lời giải: Phải cắt nguồn hoặc tách nạn nhân bằng vật cách điện để người cứu không bị giật.
+
+Câu 10. Điện trở có các vòng màu theo thứ tự vàng – tím – đỏ – nhũ vàng. Trị số điện trở là
+*A. 4,7 kΩ ± 5 %.
+B. 470 Ω ± 5 %.
+C. 47 Ω ± 5 %.
+D. 47 kΩ ± 5 %.
+Lời giải: Vàng 4, tím 7, đỏ ×10² → 4700 Ω = 4,7 kΩ; nhũ vàng sai số ±5 %.
+
+Câu 11. Linh kiện nào cho dòng điện một chiều đi qua dễ dàng nhưng cản trở dòng điện xoay chiều, cản trở càng lớn khi tần số càng cao?
+A. Tụ điện.
+B. Diode.
+C. Điện trở.
+*D. Cuộn cảm.
+Lời giải: Cảm kháng Z_L = 2πfL tăng theo tần số; với dòng một chiều (f = 0) cuộn cảm chỉ còn điện trở dây.
+
+Câu 12. Diode bán dẫn dẫn điện khi
+A. hai cực có điện thế bằng nhau.
+B. điện thế cathode cao hơn điện thế anode.
+*C. điện thế anode cao hơn điện thế cathode (phân cực thuận).
+D. có ánh sáng chiếu vào.
+Lời giải: Diode chỉ dẫn khi phân cực thuận, dòng đi từ A sang K.
+
+Câu 13. Mạch chỉnh lưu cầu một pha dùng bao nhiêu diode?
+A. 1.
+*B. 4.
+C. 3.
+D. 2.
+Lời giải: Chỉnh lưu cầu dùng 4 diode, mỗi nửa chu kì có 2 diode dẫn.
+
+Câu 14. Mạch khuếch đại đảo dùng op-amp có R_1 = 10 kΩ, R_ht = 47 kΩ. Đặt U_vào = 0,5 V thì U_ra bằng
+*A. −2,35 V.
+B. 2,35 V.
+C. −2,85 V.
+D. 2,85 V.
+Lời giải: U_ra = −(R_ht/R_1)·U_vào = −4,7 × 0,5 = −2,35 V.
+
+Câu 15. Cổng logic có đầu ra bằng 1 khi và chỉ khi tất cả các đầu vào bằng 1 là cổng
+A. XOR.
+B. OR.
+C. NOR.
+*D. AND.
+Lời giải: Cổng AND: Y = A·B.
+
+Câu 16. Cổng NOR có hai đầu vào A = 0, B = 0 thì đầu ra Y bằng
+A. 0.
+B. Không xác định.
+*C. 1.
+D. Bằng A.
+Lời giải: NOR = NOT(A + B) = NOT(0) = 1.
+
+Câu 17. Trên bo mạch Arduino Uno, hàm analogRead() trả về giá trị trong khoảng
+A. 0 – 255.
+*B. 0 – 1023.
+C. 0 – 5.
+D. 0 – 100.
+Lời giải: Bộ ADC 10 bit cho giá trị 0 đến 1023.
+
+Câu 18. Trong một chu trình của động cơ 4 kì, trục khuỷu quay
+*A. 2 vòng.
+B. 1 vòng.
+C. 4 vòng.
+D. nửa vòng.
+Lời giải: 4 hành trình, mỗi hành trình trục khuỷu quay nửa vòng → 2 vòng (720°).
+
+Câu 19. Ở động cơ xăng 4 kì, trong kì nén
+A. xupap nạp mở, xupap thải đóng.
+B. xupap nạp đóng, xupap thải mở.
+C. cả hai xupap đều mở.
+*D. cả hai xupap đều đóng, pít-tông đi từ ĐCD lên ĐCT.
+Lời giải: Kì nén hai xupap đóng để hỗn hợp bị nén.
+
+Câu 20. Cơ cấu nào biến chuyển động tịnh tiến của pít-tông thành chuyển động quay của trục khuỷu?
+A. Cơ cấu phân phối khí.
+B. Hệ thống bôi trơn.
+*C. Cơ cấu trục khuỷu – thanh truyền.
+D. Hệ thống làm mát.
+Lời giải: Cơ cấu trục khuỷu – thanh truyền thực hiện biến đổi chuyển động này.
+
+Câu 21. Bộ phận nào trong hệ thống truyền lực giúp hai bánh xe chủ động quay với tốc độ khác nhau khi ô tô vào đường vòng?
+A. Li hợp.
+*B. Bộ vi sai.
+C. Hộp số.
+D. Trục các đăng.
+Lời giải: Bộ vi sai cho phép bánh ngoài quay nhanh hơn bánh trong khi vào cua.
+
+Câu 22. Thép là hợp kim của sắt với cacbon, trong đó hàm lượng cacbon
+*A. nhỏ hơn 2,14 %.
+B. lớn hơn 2,14 %.
+C. lớn hơn 6,67 %.
+D. bằng 0 %.
+Lời giải: Thép có hàm lượng cacbon dưới 2,14 %, gang trên 2,14 %.
+
+Câu 23. Trên bản vẽ kĩ thuật, đường bao khuất (cạnh khuất) được vẽ bằng
+A. nét liền đậm.
+B. nét liền mảnh.
+C. nét gạch chấm mảnh.
+*D. nét đứt mảnh.
+Lời giải: Cạnh khuất vẽ nét đứt; trục, đường tâm vẽ nét gạch chấm mảnh.
+
+Câu 24. Bước nào trong quy trình thiết kế kĩ thuật tạo ra mô hình để thử nghiệm?
+A. Xác định vấn đề, xây dựng tiêu chí.
+B. Tìm hiểu tổng quan, đề xuất giải pháp.
+*C. Xây dựng nguyên mẫu.
+D. Lập hồ sơ kĩ thuật.
+Lời giải: Nguyên mẫu được chế tạo để thử nghiệm, đánh giá.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một xưởng sản xuất nhỏ nhận điện từ lưới hạ áp ba pha bốn dây 380/220 V. Xưởng có 3 động cơ ba pha và hệ thống đèn chiếu sáng dùng điện 220 V.
+a) Các động cơ ba pha được cấp điện từ tủ động lực. (Đ)
+b) Đèn chiếu sáng 220 V được mắc giữa hai dây pha. (S)
+c) Điện áp giữa hai dây pha bất kì xấp xỉ 380 V. (Đ)
+d) Các bóng đèn nên được phân đều vào ba pha để tải cân bằng. (Đ)
+Lời giải:
+**a) Đúng.** Tủ động lực cấp điện cho động cơ, máy móc.
+**b) Sai.** Đèn 220 V mắc giữa một dây pha và dây trung tính; giữa hai dây pha là 380 V.
+**c) Đúng.** Đó là điện áp dây 380 V.
+**d) Đúng.** Chia đều giúp cân bằng tải, giảm dòng dây trung tính.
+
+Câu 2. Một nhóm học sinh lắp mạch báo cháy gồm cảm biến khói (ra mức 1 khi có khói), cảm biến nhiệt (ra mức 1 khi nhiệt độ cao) và một cổng logic điều khiển chuông.
+a) Nếu dùng cổng OR, chuông kêu khi chỉ có khói mà nhiệt độ bình thường. (Đ)
+b) Nếu dùng cổng AND, chuông kêu khi chỉ có nhiệt độ cao. (S)
+c) Dùng cổng AND giúp giảm báo nhầm so với cổng OR. (Đ)
+d) Cổng NAND với cả hai cảm biến bằng 1 cho đầu ra bằng 1. (S)
+Lời giải:
+**a) Đúng.** OR cho ra 1 khi có ít nhất một đầu vào bằng 1.
+**b) Sai.** AND cần cả hai đầu vào bằng 1.
+**c) Đúng.** Phải đủ cả hai dấu hiệu mới báo nên ít báo nhầm hơn.
+**d) Sai.** NAND(1, 1) = 0.
+
+Câu 3. Cho thông số một động cơ xăng 4 kì một xi lanh: bán kính quay trục khuỷu R = 30 mm, thể tích buồng cháy 20 cm³, thể tích công tác 180 cm³.
+a) Hành trình pít-tông là 60 mm. (Đ)
+b) Thể tích toàn phần của xi lanh là 180 cm³. (S)
+c) Tỉ số nén của động cơ là 10. (Đ)
+d) Trong kì cháy – giãn nở, pít-tông đi từ ĐCD lên ĐCT. (S)
+Lời giải:
+**a) Đúng.** S = 2R = 60 mm.
+**b) Sai.** V_tp = V_ct + V_bc = 180 + 20 = 200 cm³.
+**c) Đúng.** ε = V_tp/V_bc = 200/20 = 10.
+**d) Sai.** Kì cháy – giãn nở khí cháy đẩy pít-tông từ ĐCT xuống ĐCD.
+
+Câu 4. Một học sinh dùng Arduino Uno đọc quang trở ở chân A0 và điều khiển độ sáng LED ở chân 9 bằng lệnh analogWrite(9, map(giatri, 0, 1023, 255, 0)).
+a) Chân 9 phải là chân có chức năng PWM. (Đ)
+b) Khi môi trường rất sáng (giá trị đọc gần 1023) thì LED sáng mạnh nhất. (S)
+c) Giá trị analogWrite nằm trong khoảng 0 đến 255. (Đ)
+d) Lệnh trên đặt trong hàm setup() thì LED tự điều chỉnh liên tục theo ánh sáng. (S)
+Lời giải:
+**a) Đúng.** analogWrite cần chân PWM (chân 9 trên Uno có PWM).
+**b) Sai.** Giá trị 1023 được đổi thành 0 nên LED gần tắt.
+**c) Đúng.** PWM 8 bit: 0–255.
+**d) Sai.** setup() chỉ chạy một lần; phải đặt trong loop() để cập nhật liên tục.
