@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 04
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Lưới điện phân phối ở nước ta thường có các cấp điện áp
+A. 500 kV, 220 kV.
+*B. 35 kV, 22 kV, 10 kV, 0,4 kV.
+C. 1000 kV, 500 kV.
+D. 220 kV, 110 kV.
+Lời giải: Lưới phân phối từ 35 kV trở xuống; 110–500 kV là lưới truyền tải.
+
+Câu 2. Tải ba pha đối xứng nối tam giác vào lưới có điện áp dây 380 V. Điện áp đặt lên mỗi pha của tải là
+A. 220 V.
+*B. 380 V.
+C. 127 V.
+D. 660 V.
+Lời giải: Nối tam giác: U_p = U_d = 380 V.
+
+Câu 3. Tải ba pha đối xứng nối hình sao có dòng điện pha 5 A. Dòng điện dây bằng
+*A. 5 A.
+B. 8,66 A.
+C. 2,89 A.
+D. 15 A.
+Lời giải: Nối sao: I_d = I_p = 5 A.
+
+Câu 4. Trong nhà máy nhiệt điện, thiết bị biến cơ năng thành điện năng là
+A. lò hơi.
+B. tuabin hơi.
+*C. máy phát điện.
+D. bình ngưng.
+Lời giải: Tuabin biến nhiệt năng của hơi thành cơ năng; máy phát biến cơ năng thành điện năng.
+
+Câu 5. Điện hạt nhân sử dụng nguồn năng lượng từ
+A. phản ứng hoá học đốt cháy than.
+*B. phản ứng phân hạch hạt nhân.
+C. chuyển động của gió.
+D. bức xạ mặt trời chiếu trực tiếp vào pin.
+Lời giải: Nhà máy điện hạt nhân dùng nhiệt của phản ứng phân hạch urani.
+
+Câu 6. Thiết bị nào sau đây KHÔNG phải là thiết bị bảo vệ trong mạng điện gia đình?
+A. Cầu chì.
+B. Aptomat.
+C. Thiết bị chống dòng rò.
+*D. Công tơ điện.
+Lời giải: Công tơ chỉ đo điện năng, không bảo vệ.
+
+Câu 7. Dây dẫn điện trong nhà được chọn chủ yếu theo
+*A. dòng điện cho phép (tiết diện dây).
+B. màu sắc vỏ dây.
+C. chiều dài phòng.
+D. nhãn hiệu bóng đèn.
+Lời giải: Tiết diện dây phải chịu được dòng điện lớn nhất của mạch.
+
+Câu 8. Hành động nào sau đây đảm bảo an toàn điện?
+A. Dùng tay ướt cắm phích điện.
+B. Thả diều gần đường dây điện cao áp.
+*C. Ngắt aptomat trước khi thay bóng đèn.
+D. Kéo dây điện để rút phích cắm.
+Lời giải: Cắt nguồn trước khi sửa chữa, thay thế thiết bị.
+
+Câu 9. Một bình nóng lạnh 2500 W dùng 40 phút mỗi ngày. Điện năng tiêu thụ trong 30 ngày là
+A. 3 kWh.
+B. 30 kWh.
+*C. 50 kWh.
+D. 75 kWh.
+Lời giải: A = 2,5 kW × (2/3) h × 30 = 50 kWh.
+
+Câu 10. Đơn vị đo điện dung của tụ điện là
+A. Ohm (Ω).
+B. Henry (H).
+*C. Fara (F).
+D. Watt (W).
+Lời giải: Điện dung đo bằng fara; độ tự cảm đo bằng henry.
+
+Câu 11. Cuộn cảm có L = 0,2 H mắc vào nguồn xoay chiều 50 Hz. Cảm kháng xấp xỉ
+A. 6,28 Ω.
+*B. 62,8 Ω.
+C. 628 Ω.
+D. 10 Ω.
+Lời giải: Z_L = 2πfL = 2π·50·0,2 ≈ 62,8 Ω.
+
+Câu 12. Diode Zener thường được dùng để
+A. phát sáng.
+*B. ổn định điện áp.
+C. khuếch đại tín hiệu.
+D. tích điện.
+Lời giải: Diode Zener làm việc ở vùng đánh thủng ngược, giữ điện áp ổn định.
+
+Câu 13. Transistor làm việc như một khoá điện tử khi
+A. luôn ở chế độ khuếch đại tuyến tính.
+*B. chuyển giữa trạng thái ngắt (tắt) và bão hoà (dẫn mạnh).
+C. không được cấp điện.
+D. nối tắt cực B với cực E.
+Lời giải: Ở chế độ khoá, transistor hoặc ngắt hoặc dẫn bão hoà.
+
+Câu 14. Mạch khuếch đại không đảo có U_vào = 0,4 V, R_1 = 5 kΩ, R_ht = 20 kΩ. Điện áp ra bằng
+A. 1,6 V.
+*B. 2,0 V.
+C. −1,6 V.
+D. −2,0 V.
+Lời giải: U_ra = (1 + 20/5)·0,4 = 5 × 0,4 = 2 V.
+
+Câu 15. Biểu thức logic của cổng OR hai đầu vào là
+A. Y = A·B.
+*B. Y = A + B.
+C. Y = Ā.
+D. Y = A ⊕ B.
+Lời giải: Cổng OR: Y = A + B.
+
+Câu 16. Cổng NOT có đầu vào A = 1 thì đầu ra Y bằng
+*A. 0.
+B. 1.
+C. 2.
+D. Không xác định.
+Lời giải: Cổng NOT đảo mức logic.
+
+Câu 17. Mạch có đầu ra chỉ phụ thuộc vào các đầu vào ở thời điểm hiện tại là
+*A. mạch tổ hợp.
+B. mạch dãy.
+C. mạch đếm.
+D. thanh ghi.
+Lời giải: Mạch tổ hợp không có phần tử nhớ.
+
+Câu 18. Lệnh nào trong Arduino dùng để đặt chân số 13 ở mức cao (5 V)?
+A. pinMode(13, HIGH);
+*B. digitalWrite(13, HIGH);
+C. analogRead(13);
+D. delay(13);
+Lời giải: digitalWrite đặt mức logic cho chân số; pinMode chỉ khai báo vào/ra.
+
+Câu 19. Tỉ số nén của động cơ là tỉ số giữa
+A. thể tích buồng cháy và thể tích toàn phần.
+*B. thể tích toàn phần và thể tích buồng cháy.
+C. hành trình pít-tông và đường kính xi lanh.
+D. công suất và tốc độ quay.
+Lời giải: ε = V_tp/V_bc.
+
+Câu 20. Hệ thống bôi trơn của động cơ đốt trong KHÔNG có nhiệm vụ nào sau đây?
+A. Giảm ma sát, mài mòn giữa các chi tiết.
+B. Làm mát các bề mặt ma sát.
+C. Làm sạch các bề mặt ma sát.
+*D. Đánh lửa hỗn hợp nhiên liệu.
+Lời giải: Đánh lửa là nhiệm vụ của hệ thống đánh lửa.
+
+Câu 21. Trong hệ thống lái, trợ lực lái có tác dụng
+A. tăng tốc độ xe.
+*B. giảm lực người lái phải tác dụng lên vô lăng.
+C. phanh xe khi vào cua.
+D. giảm chấn khi đi đường xấu.
+Lời giải: Trợ lực thuỷ lực hoặc điện giúp đánh lái nhẹ.
+
+Câu 22. Vật liệu nào sau đây thuộc nhóm chất dẻo nhiệt?
+*A. PVC.
+B. Bakelit.
+C. Epoxy đã đóng rắn.
+D. Sứ cách điện.
+Lời giải: PVC nóng chảy lại được; bakelit, epoxy là chất dẻo nhiệt rắn; sứ là gốm.
+
+Câu 23. Phương pháp gia công nào sau đây KHÔNG tạo ra phoi?
+A. Tiện.
+B. Phay.
+*C. Rèn.
+D. Khoan.
+Lời giải: Rèn là gia công áp lực, không bóc vật liệu.
+
+Câu 24. Khổ giấy A3 có kích thước
+A. 297 × 210 mm.
+*B. 420 × 297 mm.
+C. 594 × 420 mm.
+D. 841 × 594 mm.
+Lời giải: A3 = 420 × 297 mm, gấp đôi A4 (297 × 210 mm).
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một động cơ điện ba pha có các cuộn dây thiết kế cho điện áp 380 V mỗi pha, được nối vào lưới 380/220 V.
+a) Các cuộn dây của động cơ phải được nối hình tam giác. (Đ)
+b) Nếu nối hình sao, mỗi cuộn dây chỉ nhận khoảng 220 V. (Đ)
+c) Khi nối tam giác, dòng điện dây bằng dòng điện pha. (S)
+d) Vỏ động cơ cần được nối đất bảo vệ. (Đ)
+Lời giải:
+**a) Đúng.** Nối tam giác mỗi cuộn nhận điện áp dây 380 V.
+**b) Đúng.** Nối sao mỗi cuộn nhận U_p = 380/√3 ≈ 220 V.
+**c) Sai.** Nối tam giác I_d = √3·I_p.
+**d) Đúng.** Nối đất bảo vệ người khi động cơ rò điện.
+
+Câu 2. Cho mạch gồm nguồn xoay chiều 12 V, một diode silic nối tiếp với điện trở tải 1 kΩ.
+a) Đây là mạch chỉnh lưu nửa chu kì. (Đ)
+b) Dòng điện qua tải chạy trong cả hai nửa chu kì. (S)
+c) Đảo chiều diode thì dòng qua tải vẫn một chiều nhưng theo chiều ngược lại. (Đ)
+d) Thay bằng mạch cầu 4 diode thì tận dụng được cả hai nửa chu kì. (Đ)
+Lời giải:
+**a) Đúng.** Một diode chỉ cho một nửa chu kì qua.
+**b) Sai.** Chỉ nửa chu kì diode phân cực thuận mới có dòng.
+**c) Đúng.** Diode dẫn ở nửa chu kì còn lại, dòng qua tải đổi chiều so với trước nhưng vẫn là một chiều.
+**d) Đúng.** Chỉnh lưu cầu là chỉnh lưu hai nửa chu kì.
+
+Câu 3. Về động cơ đốt trong:
+a) Động cơ 2 kì hoàn thành một chu trình sau một vòng quay trục khuỷu. (Đ)
+b) Động cơ diesel có tỉ số nén thường thấp hơn động cơ xăng. (S)
+c) Cơ cấu phân phối khí dùng xupap có trục cam dẫn động các xupap. (Đ)
+d) Hệ thống khởi động bằng động cơ điện dùng năng lượng từ ắc quy. (Đ)
+Lời giải:
+**a) Đúng.** Động cơ 2 kì: một chu trình ứng với 360°.
+**b) Sai.** Diesel có tỉ số nén cao hơn (khoảng 14–22) để không khí nóng đủ làm nhiên liệu tự cháy.
+**c) Đúng.** Cam đẩy xupap mở đúng thời điểm.
+**d) Đúng.** Máy khởi động điện lấy điện từ ắc quy.
+
+Câu 4. Về vi điều khiển và bo mạch Arduino Uno:
+a) Vi điều khiển tích hợp CPU, bộ nhớ và các cổng vào/ra trên một chip. (Đ)
+b) Arduino Uno có 6 chân đọc tín hiệu tương tự A0 đến A5. (Đ)
+c) Hàm loop() chỉ chạy một lần khi cấp nguồn. (S)
+d) analogWrite(9, 128) cho LED ở chân 9 sáng khoảng một nửa độ sáng tối đa. (Đ)
+Lời giải:
+**a) Đúng.** Đó là đặc điểm của vi điều khiển.
+**b) Đúng.** Uno có 6 chân tương tự.
+**c) Sai.** loop() lặp liên tục; setup() chạy một lần.
+**d) Đúng.** 128/255 ≈ 50 % độ rộng xung.
