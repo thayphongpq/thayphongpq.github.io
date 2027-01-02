@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 09
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Hệ thống kĩ thuật có cấu trúc chung gồm
+A. đầu vào và đầu ra.
+*B. đầu vào, bộ phận xử lí, đầu ra (có thể có bộ phận điều khiển).
+C. chỉ bộ phận xử lí.
+D. nguồn điện và dây dẫn.
+Lời giải: Đó là cấu trúc chung của hệ thống kĩ thuật.
+
+Câu 2. Cách mạng công nghiệp lần thứ ba gắn liền với
+A. máy hơi nước.
+B. điện năng và dây chuyền sản xuất.
+*C. điện tử, máy tính và tự động hoá.
+D. trí tuệ nhân tạo và Internet vạn vật.
+Lời giải: Lần 3 (từ những năm 1960–1970) là điện tử, công nghệ thông tin, tự động hoá.
+
+Câu 3. Đơn vị kích thước trên bản vẽ cơ khí thường dùng là
+A. centimét.
+*B. milimét.
+C. mét.
+D. inch.
+Lời giải: Kích thước ghi theo mm, không ghi đơn vị.
+
+Câu 4. Trên bản vẽ tỉ lệ 1 : 5, một chi tiết dài thật 200 mm được vẽ dài
+A. 1000 mm.
+*B. 40 mm.
+C. 200 mm.
+D. 5 mm.
+Lời giải: 200 : 5 = 40 mm; kích thước ghi vẫn là 200.
+
+Câu 5. Bước cuối cùng trong quy trình thiết kế kĩ thuật là
+A. xác định vấn đề.
+B. đề xuất giải pháp.
+C. xây dựng nguyên mẫu.
+*D. lập hồ sơ kĩ thuật.
+Lời giải: Sau thử nghiệm, đánh giá là lập hồ sơ kĩ thuật.
+
+Câu 6. Vật liệu nào có độ cứng rất cao, chịu nhiệt tốt, thường dùng làm mảnh dao cắt?
+A. Cao su.
+B. Chất dẻo PE.
+*C. Gốm kĩ thuật (hoặc hợp kim cứng).
+D. Nhôm nguyên chất.
+Lời giải: Gốm kĩ thuật, hợp kim cứng có độ cứng và chịu nhiệt cao.
+
+Câu 7. Phương pháp gia công nào dùng dao quay tròn, phôi chuyển động tịnh tiến để gia công mặt phẳng, rãnh?
+A. Tiện.
+*B. Phay.
+C. Đúc.
+D. Rèn.
+Lời giải: Phay: dao quay, phôi tịnh tiến.
+
+Câu 8. Sản xuất hàng khối có đặc điểm
+A. sản phẩm làm một chiếc theo đơn đặt hàng.
+*B. sản lượng rất lớn, sản phẩm ổn định, thường dùng dây chuyền chuyên môn hoá, tự động hoá.
+C. không cần quản lí chất lượng.
+D. chỉ dùng máy vạn năng thủ công.
+Lời giải: Ví dụ sản xuất ốc vít, linh kiện ô tô.
+
+Câu 9. Tai nạn nào sau đây thường gặp khi làm việc với máy mài?
+A. Bị ngộ độc thực phẩm.
+*B. Bị phoi, mảnh đá mài văng bắn vào mắt.
+C. Bị lạnh cóng.
+D. Bị say sóng.
+Lời giải: Phải đeo kính bảo hộ, có tấm che khi mài.
+
+Câu 10. Trong cơ khí động lực, máy công tác là bộ phận
+A. tạo ra năng lượng.
+B. truyền mô men.
+*C. trực tiếp thực hiện nhiệm vụ của máy (ví dụ bánh xe ô tô, chân vịt tàu thuỷ).
+D. điều khiển tốc độ động cơ.
+Lời giải: Nguồn động lực → truyền lực → máy công tác.
+
+Câu 11. Điểm chết trên (ĐCT) của pít-tông là vị trí
+*A. pít-tông ở xa tâm trục khuỷu nhất.
+B. pít-tông ở gần tâm trục khuỷu nhất.
+C. giữa hành trình.
+D. xupap nạp mở lớn nhất.
+Lời giải: ĐCT xa tâm trục khuỷu nhất, ĐCD gần nhất.
+
+Câu 12. Trong động cơ 4 kì, xupap thải mở ở kì
+A. nạp.
+B. nén.
+C. cháy – giãn nở.
+*D. thải.
+Lời giải: Kì thải xupap thải mở để đẩy khí cháy ra ngoài.
+
+Câu 13. Hệ thống bôi trơn cưỡng bức dùng bộ phận nào để đưa dầu đi khắp động cơ?
+*A. Bơm dầu.
+B. Bugi.
+C. Két nước.
+D. Quạt gió.
+Lời giải: Bơm dầu tạo áp suất đẩy dầu qua các đường dầu.
+
+Câu 14. Ô tô điện khác ô tô dùng động cơ đốt trong ở chỗ
+A. có hộp số nhiều cấp phức tạp hơn.
+*B. dùng động cơ điện lấy năng lượng từ bộ pin, không phát thải khí tại chỗ.
+C. không cần hệ thống phanh.
+D. không có hệ thống lái.
+Lời giải: Ô tô điện dùng pin và động cơ điện.
+
+Câu 15. Tỉ số truyền của hộp số càng lớn (số thấp) thì
+*A. mô men ở bánh xe càng lớn, tốc độ xe càng nhỏ.
+B. tốc độ xe càng lớn, mô men càng nhỏ.
+C. mô men và tốc độ đều tăng.
+D. không ảnh hưởng.
+Lời giải: Tỉ số truyền lớn tăng mô men, giảm tốc độ (dùng khi khởi hành, lên dốc).
+
+Câu 16. Trong mạch ba pha đối xứng nối sao, cường độ dòng điện trong dây trung tính bằng
+*A. 0.
+B. dòng điện dây.
+C. √3 lần dòng điện pha.
+D. tổng độ lớn ba dòng pha.
+Lời giải: Tải đối xứng, tổng ba dòng pha tức thời bằng 0.
+
+Câu 17. Máy biến áp trong hệ thống điện có tác dụng
+A. biến đổi điện một chiều thành xoay chiều.
+*B. biến đổi điện áp xoay chiều (tăng hoặc giảm) mà không đổi tần số.
+C. tạo ra điện năng.
+D. đo điện năng.
+Lời giải: Máy biến áp tăng hoặc giảm điện áp xoay chiều.
+
+Câu 18. Aptomat chống giật (RCBO) là thiết bị
+*A. vừa bảo vệ quá tải, ngắn mạch, vừa bảo vệ chống dòng rò.
+B. chỉ đo điện năng.
+C. chỉ đóng cắt bằng tay.
+D. tăng điện áp.
+Lời giải: RCBO kết hợp aptomat và RCD.
+
+Câu 19. Điện trở có vòng màu cam – cam – đen – nhũ vàng có trị số
+*A. 33 Ω.
+B. 330 Ω.
+C. 3,3 Ω.
+D. 3,3 kΩ.
+Lời giải: Cam 3, cam 3, đen ×1 → 33 Ω.
+
+Câu 20. Diode chỉnh lưu được dùng phổ biến trong
+A. mạch khuếch đại âm thanh.
+*B. bộ nguồn biến điện xoay chiều thành điện một chiều.
+C. mạch đếm.
+D. bộ nhớ vi điều khiển.
+Lời giải: Chỉnh lưu là ứng dụng chính của diode.
+
+Câu 21. Khuếch đại thuật toán mắc thành mạch so sánh thì đầu ra
+A. tỉ lệ tuyến tính với hiệu điện áp vào.
+*B. chỉ ở một trong hai mức bão hoà (dương hoặc âm).
+C. luôn bằng 0.
+D. bằng điện áp vào.
+Lời giải: Hệ số khuếch đại hở rất lớn nên đầu ra bão hoà.
+
+Câu 22. Trong mạch báo cháy dùng cổng logic, cảm biến khói có nhiệm vụ
+*A. chuyển dấu hiệu có khói thành tín hiệu điện (mức logic).
+B. phát ra tiếng chuông.
+C. cấp nguồn cho mạch.
+D. lưu trữ dữ liệu.
+Lời giải: Cảm biến là khối đầu vào của mạch.
+
+Câu 23. Chân GND trên bo mạch Arduino là
+A. chân cấp 5 V.
+*B. chân nối đất (0 V, cực âm chung).
+C. chân đọc tín hiệu tương tự.
+D. chân PWM.
+Lời giải: GND là mức 0 V chung của mạch.
+
+Câu 24. Hàm map(x, 0, 1023, 0, 255) trong Arduino dùng để
+A. vẽ bản đồ.
+*B. chuyển giá trị x từ khoảng 0–1023 sang khoảng 0–255 theo tỉ lệ.
+C. đọc chân tương tự.
+D. tạo độ trễ.
+Lời giải: map đổi tuyến tính giữa hai khoảng giá trị.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về hình chiếu vuông góc theo phương pháp chiếu góc thứ nhất:
+a) Có ba hình chiếu cơ bản: hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh. (Đ)
+b) Hình chiếu cạnh đặt bên trái hình chiếu đứng. (S)
+c) Hình chiếu bằng đặt dưới hình chiếu đứng. (Đ)
+d) Các hình chiếu phải cùng tỉ lệ và đảm bảo quan hệ dóng. (Đ)
+Lời giải:
+**a) Đúng.** Ba hình chiếu cơ bản.
+**b) Sai.** Hình chiếu cạnh đặt bên phải hình chiếu đứng.
+**c) Đúng.** Theo phương pháp góc thứ nhất.
+**d) Đúng.** Yêu cầu của bản vẽ hình chiếu.
+
+Câu 2. Một động cơ xăng 4 kì, 4 xi lanh, mỗi xi lanh có thể tích công tác 400 cm³, tỉ số nén 10.
+a) Dung tích (thể tích công tác) của động cơ là 1,6 lít. (Đ)
+b) Thể tích buồng cháy của mỗi xi lanh xấp xỉ 44,4 cm³. (Đ)
+c) Khi trục khuỷu quay 2 vòng, mỗi xi lanh có 2 kì sinh công. (S)
+d) Động cơ nhiều xi lanh chạy êm hơn vì các kì sinh công được phân bố đều theo góc quay trục khuỷu. (Đ)
+Lời giải:
+**a) Đúng.** 4 × 400 = 1600 cm³ = 1,6 L.
+**b) Đúng.** ε = (V_ct + V_bc)/V_bc = 10 → V_bc = 400/9 ≈ 44,4 cm³.
+**c) Sai.** Mỗi xi lanh chỉ có 1 kì sinh công trong 2 vòng quay.
+**d) Đúng.** Các xi lanh nổ lệch nhau giúp mô men đều hơn.
+
+Câu 3. Về sản xuất và truyền tải điện năng:
+a) Điện năng khó lưu trữ với quy mô lớn nên sản xuất và tiêu thụ cần cân bằng theo thời gian thực. (Đ)
+b) Trạm biến áp hạ áp đặt gần khu dân cư để hạ điện áp xuống mức sử dụng. (Đ)
+c) Tăng tiết diện dây dẫn là cách duy nhất để giảm hao phí truyền tải. (S)
+d) Điện mặt trời áp mái giúp hộ gia đình tự sản xuất một phần điện năng. (Đ)
+Lời giải:
+**a) Đúng.** Hệ thống điện phải điều độ liên tục.
+**b) Đúng.** Hạ xuống 0,4 kV (380/220 V) cấp cho hộ dùng.
+**c) Sai.** Cách hiệu quả nhất là tăng điện áp truyền tải.
+**d) Đúng.** Đó là nguồn điện phân tán.
+
+Câu 4. Về linh kiện điện tử:
+a) Điện trở có công dụng hạn chế dòng điện và phân chia điện áp. (Đ)
+b) Cuộn cảm cho dòng một chiều đi qua dễ dàng. (Đ)
+c) Tụ điện cho dòng một chiều đi qua liên tục. (S)
+d) LED là diode phát quang, phát sáng khi phân cực thuận. (Đ)
+Lời giải:
+**a) Đúng.** Công dụng chính của điện trở.
+**b) Đúng.** Với dòng một chiều, cảm kháng bằng 0.
+**c) Sai.** Tụ chặn dòng một chiều (chỉ có dòng nạp ban đầu).
+**d) Đúng.** LED sáng khi phân cực thuận.
