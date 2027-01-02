@@ -278,7 +278,7 @@ const CONG_NGHE = {
     "Các bộ phận: li hợp → hộp số → truyền lực các đăng → truyền lực chính → bộ vi sai → bán trục.",
     "Li hợp nối, ngắt truyền động; hộp số thay đổi tỉ số truyền, cho xe lùi.",
     "Bộ vi sai cho hai bánh xe chủ động quay với tốc độ khác nhau khi xe vào cua."
-  ], hoi: [["Vì sao ô tô cần bộ vi sai?", "Khi vào cua, bánh ngoài đi quãng đường dài hơn bánh trong nên phải quay nhanh hơn."], ["Bộ phận nào giúp xe đi lùi?", "Hộp số."]] },
+  ], hoi: [["Vì sao ô tô cần bộ vi sai?", "Khi vào cua, bánh ngoài đi quãng đường dài hơn bánh trong nên phải quay nhanh hơn."], ["Bộ phận nào giúp xe đi lùi?", "Hộp số."]], mp: "cn11-hop-so" },
   { so: 23, ten: "Bánh xe và hệ thống treo", y: [
     "Bánh xe gồm vành, lốp; lốp đỡ tải và bám đường, giảm chấn.",
     "Hệ thống treo nối khung (thân) với cầu, bánh xe; gồm bộ phận đàn hồi (nhíp, lò xo), giảm chấn, dẫn hướng.",
