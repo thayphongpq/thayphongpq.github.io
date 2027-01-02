@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Hệ thống phanh và quãng đường dừng xe | Góc Lý - Tin</title><link rel="stylesheet" href="mp.css?v=3"></head>
+<body><header><a href="../#/cong-nghe/11">‹ Công nghệ 11</a><h1>Hệ thống phanh dầu và quãng đường dừng xe – Công nghệ 11 · Bài 25</h1></header>
+<main><div class="hop"><canvas id="cv" width="1000" height="200"></canvas>
+<div class="dk"><label>Lực đạp phanh: <input id="f" type="range" min="50" max="500" step="10" value="200"> <b id="fv"></b></label>
+<label>Đường kính xi lanh chính: <select id="d1"><option value="20">20 mm</option><option value="25" selected>25 mm</option></select></label>
+<label>Đường kính xi lanh bánh xe: <select id="d2"><option value="40">40 mm</option><option value="50" selected>50 mm</option><option value="60">60 mm</option></select></label></div>
+<p class="ky" id="kq1"></p></div>
+<div class="hop"><canvas id="cv2" width="1000" height="220"></canvas>
+<div class="dk"><label>Tốc độ xe: <input id="v" type="range" min="20" max="120" step="5" value="60"> <b id="vv"></b></label>
+<label>Mặt đường: <select id="mu"><option value="0.7" selected>Khô (μ ≈ 0,7)</option><option value="0.4">Ướt (μ ≈ 0,4)</option><option value="0.1">Đóng băng / dầu loang (μ ≈ 0,1)</option></select></label>
+<label>Thời gian phản xạ: <select id="tp"><option value="1" selected>1 giây (tỉnh táo)</option><option value="2">2 giây (dùng điện thoại, buồn ngủ)</option></select></label>
+<button id="chay">Cho xe phanh</button></div>
+<p class="ky" id="kq2"></p>
+<p class="phu">Phanh dầu dựa trên định luật Pascal: áp suất do xi lanh chính tạo ra truyền nguyên vẹn tới các xi lanh bánh xe, nên lực ép má phanh F₂ = F₁·S₂/S₁ (cùng với tỉ số đòn bàn đạp, ở đây lấy bằng 4). Quãng đường dừng = quãng đường đi trong thời gian phản xạ + quãng đường phanh v²/(2μg). Tốc độ tăng gấp đôi thì quãng đường phanh tăng gấp bốn. ABS giúp bánh xe không bó cứng, người lái vẫn đánh lái được khi phanh gấp.</p></div></main>
+<script src="mp-phanh.js?v=1"></script></body></html>

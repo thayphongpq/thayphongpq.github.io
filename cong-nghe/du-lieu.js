@@ -296,7 +296,7 @@ const CONG_NGHE = {
     "Phanh dẫn động thuỷ lực, khí nén; cơ cấu phanh tang trống, phanh đĩa.",
     "Hệ thống chống bó cứng phanh ABS giúp bánh không bị trượt lết, vẫn lái được khi phanh gấp.",
     "An toàn: giữ khoảng cách, thắt dây an toàn, kiểm tra phanh, lốp định kì."
-  ], hoi: [["ABS có tác dụng gì?", "Chống bó cứng bánh khi phanh gấp, giữ khả năng điều khiển hướng."], ["Kể hai loại cơ cấu phanh.", "Phanh tang trống và phanh đĩa."]] }
+  ], hoi: [["ABS có tác dụng gì?", "Chống bó cứng bánh khi phanh gấp, giữ khả năng điều khiển hướng."], ["Kể hai loại cơ cấu phanh.", "Phanh tang trống và phanh đĩa."]], mp: "cn11-phanh" }
  ] }
 ] },
 "12": { ten: "Công nghệ 12 – Công nghệ điện – điện tử", chuong: [
