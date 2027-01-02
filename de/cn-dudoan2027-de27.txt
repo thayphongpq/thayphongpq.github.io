@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 27
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đổi mới công nghệ giúp doanh nghiệp
+*A. nâng cao năng suất, chất lượng và sức cạnh tranh.
+B. giảm chất lượng sản phẩm.
+C. tăng lãng phí.
+D. mất thị trường.
+Lời giải: Vai trò đổi mới công nghệ.
+
+Câu 2. Công nghệ cơ khí chính xác được ứng dụng để chế tạo
+*A. linh kiện đồng hồ, thiết bị y tế, chi tiết máy có dung sai nhỏ.
+B. gạch nung.
+C. bàn gỗ thô.
+D. bao tải.
+Lời giải: Ứng dụng cơ khí chính xác.
+
+Câu 3. Nét liền đậm dùng để vẽ
+*A. đường bao thấy, cạnh thấy.
+B. cạnh khuất.
+C. đường tâm.
+D. đường kích thước.
+Lời giải: Quy ước nét vẽ.
+
+Câu 4. Để biểu diễn lỗ tròn trên hình chiếu, người ta vẽ thêm
+*A. đường tâm bằng nét gạch chấm mảnh.
+B. nét lượn sóng.
+C. nét liền đậm cắt ngang.
+D. kí hiệu ren.
+Lời giải: Đường tâm cho lỗ tròn.
+
+Câu 5. Khi đánh giá giải pháp thiết kế, tiêu chí "an toàn" nghĩa là
+*A. sản phẩm không gây nguy hiểm cho người dùng và môi trường.
+B. sản phẩm rẻ nhất.
+C. sản phẩm nặng nhất.
+D. sản phẩm nhiều màu.
+Lời giải: Tiêu chí an toàn.
+
+Câu 6. Thép không gỉ (inox) chứa nhiều nguyên tố
+*A. crôm (Cr) và niken (Ni).
+B. chì (Pb).
+C. lưu huỳnh (S).
+D. nhôm (Al) là chính.
+Lời giải: Thành phần inox.
+
+Câu 7. Bước lập quy trình công nghệ chế tạo chi tiết bắt đầu bằng
+*A. nghiên cứu bản vẽ chi tiết và yêu cầu kĩ thuật.
+B. đóng gói.
+C. bán sản phẩm.
+D. sơn phủ.
+Lời giải: Phân tích bản vẽ trước.
+
+Câu 8. Gia công bằng tia lửa điện (EDM) thích hợp với
+*A. vật liệu dẫn điện rất cứng, khó cắt gọt.
+B. gỗ mềm.
+C. nhựa cách điện.
+D. giấy.
+Lời giải: Ứng dụng gia công tia lửa điện.
+
+Câu 9. Động cơ đốt trong chuyển hoá
+*A. nhiệt năng (do đốt nhiên liệu) thành cơ năng.
+B. điện năng thành nhiệt năng.
+C. cơ năng thành điện năng.
+D. quang năng thành cơ năng.
+Lời giải: Nguyên lí chung.
+
+Câu 10. Hành trình pít-tông là khoảng cách giữa
+*A. điểm chết trên và điểm chết dưới.
+B. hai xupap.
+C. nắp máy và đáy các te.
+D. bugi và pít-tông.
+Lời giải: Định nghĩa hành trình pít-tông.
+
+Câu 11. Các te (cácte) là nơi
+*A. chứa dầu bôi trơn và đỡ trục khuỷu.
+B. chứa xăng.
+C. chứa nước làm mát.
+D. đặt bugi.
+Lời giải: Cấu tạo thân máy.
+
+Câu 12. Bugi đánh lửa nhờ điện áp cao khoảng
+*A. hàng chục nghìn vôn từ bô bin.
+B. 12 V trực tiếp từ ắc quy.
+C. 220 V.
+D. 5 V.
+Lời giải: Hệ thống đánh lửa tạo cao áp.
+
+Câu 13. Hệ thống treo độc lập có ưu điểm
+*A. dao động bánh xe bên này ít ảnh hưởng bánh xe bên kia, xe êm hơn.
+B. rẻ nhất.
+C. không cần lò xo.
+D. không cần giảm chấn.
+Lời giải: Ưu điểm treo độc lập.
+
+Câu 14. Trong tự động hoá, rơ le điện từ dùng để
+*A. dùng dòng điện nhỏ điều khiển đóng cắt mạch có dòng lớn.
+B. đo điện áp.
+C. tạo ánh sáng.
+D. lưu trữ điện năng.
+Lời giải: Nguyên lí rơ le.
+
+Câu 15. Lưới điện ba pha bốn dây gồm
+*A. ba dây pha và một dây trung tính.
+B. bốn dây pha.
+C. hai dây pha và hai dây trung tính.
+D. một dây pha và ba dây trung tính.
+Lời giải: Cấu tạo lưới ba pha bốn dây.
+
+Câu 16. Nhà máy điện gió chuyển hoá
+*A. động năng của gió thành điện năng.
+B. nhiệt năng thành điện năng.
+C. thế năng nước thành điện năng.
+D. hoá năng thành điện năng.
+Lời giải: Nguyên lí điện gió.
+
+Câu 17. Bảng điện gia đình thường gồm
+*A. aptomat, cầu chì, ổ cắm, công tắc.
+B. động cơ, bánh răng.
+C. pít-tông, xi lanh.
+D. lốp, vành.
+Lời giải: Thiết bị trên bảng điện.
+
+Câu 18. Không nên dùng chung một ổ cắm cho nhiều thiết bị công suất lớn vì
+*A. dễ quá tải, nóng chảy, gây cháy.
+B. tiết kiệm điện.
+C. tăng tuổi thọ ổ cắm.
+D. thiết bị chạy nhanh hơn.
+Lời giải: Nguy cơ quá tải.
+
+Câu 19. Tụ điện hoá (tụ phân cực) khi lắp vào mạch cần chú ý
+*A. đúng cực dương, cực âm.
+B. không cần chú ý cực.
+C. lắp ngược để tăng điện dung.
+D. chỉ dùng cho điện xoay chiều.
+Lời giải: Tụ hoá có cực tính.
+
+Câu 20. Điốt phát quang (LED) khi phân cực thuận sẽ
+*A. phát sáng.
+B. không dẫn điện.
+C. cháy ngay.
+D. phát âm thanh.
+Lời giải: Đặc tính LED.
+
+Câu 21. Bộ chia điện áp gồm R₁ = 1 kΩ nối nguồn 9 V, R₂ = 2 kΩ nối đất; điện áp giữa hai đầu R₂ là
+A. 3 V.
+*B. 6 V.
+C. 4,5 V.
+D. 9 V.
+Lời giải: U₂ = 9 × 2/3 = 6 V.
+
+Câu 22. Cổng logic nào cho đầu ra bằng 1 khi và chỉ khi hai đầu vào khác nhau?
+*A. XOR.
+B. AND.
+C. NAND.
+D. XNOR.
+Lời giải: Định nghĩa XOR.
+
+Câu 23. Mạch tổ hợp khác mạch dãy ở chỗ mạch tổ hợp
+*A. có đầu ra chỉ phụ thuộc đầu vào hiện tại, không có nhớ.
+B. có phần tử nhớ.
+C. phụ thuộc trạng thái trước.
+D. luôn dùng flip-flop.
+Lời giải: Phân biệt mạch tổ hợp và mạch dãy.
+
+Câu 24. Lệnh delay(1000) trong Arduino tạm dừng chương trình
+*A. 1 giây.
+B. 1000 giây.
+C. 1 phút.
+D. 0,1 giây.
+Lời giải: delay tính bằng mili giây.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vai trò của cơ khí chế tạo:
+a) Cơ khí chế tạo cung cấp máy móc cho các ngành kinh tế. (Đ)
+b) Cơ khí chế tạo góp phần nâng cao năng suất lao động. (Đ)
+c) Cơ khí chế tạo không liên quan đến sản xuất nông nghiệp. (S)
+d) Máy móc giúp giảm lao động nặng nhọc cho con người. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò cơ khí.
+**b) Đúng.** Tăng năng suất.
+**c) Sai.** Máy cày, máy gặt… do cơ khí chế tạo.
+**d) Đúng.** Giảm sức lao động.
+
+Câu 2. Một động cơ có đường kính xi lanh 50 mm, hành trình pít-tông 50 mm, một xi lanh.
+a) Thể tích công tác xấp xỉ 98 cm³. (Đ)
+b) Nếu thể tích buồng cháy 10 cm³ thì tỉ số nén xấp xỉ 10,8. (Đ)
+c) Hành trình pít-tông bằng hai lần bán kính quay trục khuỷu nên bán kính quay là 50 mm. (S)
+d) Tăng tỉ số nén quá mức với xăng thường dễ gây kích nổ. (Đ)
+Lời giải:
+**a) Đúng.** V = π·(2,5)²·5 ≈ 98 cm³.
+**b) Đúng.** ε = (98 + 10)/10 ≈ 10,8.
+**c) Sai.** S = 2R nên R = 25 mm.
+**d) Đúng.** Kích nổ khi nén quá cao.
+
+Câu 3. Về an toàn điện:
+a) Vỏ kim loại của thiết bị điện nên được nối đất. (Đ)
+b) Sửa chữa điện cần ngắt nguồn và treo biển báo. (Đ)
+c) Dùng tay ướt cắm phích điện là an toàn. (S)
+d) Dụng cụ cách điện giúp bảo vệ người thợ điện. (Đ)
+Lời giải:
+**a) Đúng.** Nối đất bảo vệ.
+**b) Đúng.** Quy tắc an toàn.
+**c) Sai.** Tay ướt dẫn điện tốt hơn, nguy hiểm.
+**d) Đúng.** Vai trò dụng cụ cách điện.
+
+Câu 4. Mạch khuếch đại đảo dùng op-amp có R₁ = 10 kΩ, R_ht = 50 kΩ, nguồn ±12 V.
+a) Hệ số khuếch đại bằng −5. (Đ)
+b) U_vào = 1 V thì U_ra = −5 V. (Đ)
+c) U_vào = 4 V thì U_ra = −20 V. (S)
+d) Tín hiệu ra ngược pha với tín hiệu vào. (Đ)
+Lời giải:
+**a) Đúng.** K = −50/10 = −5.
+**b) Đúng.** −5 × 1 = −5 V.
+**c) Sai.** Bị giới hạn bởi nguồn (bão hoà gần −12 V).
+**d) Đúng.** Mạch đảo.
