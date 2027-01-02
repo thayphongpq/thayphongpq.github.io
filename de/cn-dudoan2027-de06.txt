@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 06
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đường dây siêu cao áp 500 kV Bắc – Nam của nước ta thuộc
+A. lưới điện phân phối.
+*B. lưới điện truyền tải.
+C. mạng điện sinh hoạt.
+D. mạng điện sản xuất quy mô nhỏ.
+Lời giải: 500 kV là cấp điện áp truyền tải cao nhất của hệ thống điện quốc gia.
+
+Câu 2. Tải ba pha đối xứng nối sao, mỗi pha có điện trở 22 Ω, mắc vào lưới có điện áp pha 220 V. Dòng điện dây bằng
+A. 17,3 A.
+*B. 10 A.
+C. 5,8 A.
+D. 30 A.
+Lời giải: I_p = 220/22 = 10 A; nối sao I_d = I_p = 10 A.
+
+Câu 3. Cũng tải trên (mỗi pha 22 Ω) nhưng nối tam giác vào lưới có điện áp dây 380 V. Dòng điện dây xấp xỉ
+A. 10 A.
+B. 17,3 A.
+*C. 30 A.
+D. 52 A.
+Lời giải: I_p = 380/22 ≈ 17,3 A; I_d = √3·17,3 ≈ 30 A.
+
+Câu 4. Nhà máy điện hạt nhân và nhà máy nhiệt điện giống nhau ở điểm nào?
+A. Cùng dùng nhiên liệu than đá.
+*B. Cùng dùng hơi nước làm quay tuabin kéo máy phát điện.
+C. Cùng không phát sinh chất thải.
+D. Cùng dùng pin quang điện.
+Lời giải: Cả hai đều tạo nhiệt để đun nước thành hơi quay tuabin.
+
+Câu 5. Trong mạng điện sản xuất quy mô nhỏ, tủ phân phối có nhiệm vụ
+A. chỉ đo điện năng.
+*B. nhận điện từ nguồn và phân phối cho các tủ động lực, tủ chiếu sáng.
+C. biến đổi điện xoay chiều thành một chiều.
+D. cấp điện trực tiếp cho từng bóng đèn.
+Lời giải: Tủ phân phối là đầu mối chia điện cho các tủ nhánh.
+
+Câu 6. Sơ đồ nguyên lí mạch điện gia đình thể hiện
+*A. mối liên hệ điện giữa các phần tử trong mạch.
+B. vị trí lắp đặt thực tế trên tường.
+C. kích thước phòng.
+D. giá tiền thiết bị.
+Lời giải: Sơ đồ nguyên lí cho biết các phần tử nối với nhau thế nào.
+
+Câu 7. Thông số "220 V – 16 A" ghi trên ổ cắm cho biết
+A. ổ cắm tiêu thụ công suất 16 W.
+*B. điện áp định mức 220 V và dòng điện lớn nhất cho phép qua ổ cắm là 16 A.
+C. ổ cắm chỉ dùng cho thiết bị 16 W.
+D. ổ cắm có 16 lỗ cắm.
+Lời giải: Đó là điện áp và dòng điện định mức của ổ cắm.
+
+Câu 8. Nguyên nhân nào sau đây thường gây tai nạn điện do chạm vào vỏ thiết bị?
+A. Thiết bị có công suất nhỏ.
+*B. Cách điện bên trong hỏng làm vỏ kim loại bị rò điện.
+C. Thiết bị được nối đất đúng cách.
+D. Dùng aptomat đúng định mức.
+Lời giải: Hỏng cách điện khiến vỏ mang điện áp.
+
+Câu 9. Nhãn năng lượng 5 sao trên tủ lạnh cho biết
+A. tủ lạnh có 5 ngăn.
+*B. tủ lạnh có hiệu suất năng lượng cao nhất trong nhóm, tiết kiệm điện.
+C. tủ lạnh tiêu thụ điện nhiều nhất.
+D. tủ lạnh bảo hành 5 năm.
+Lời giải: Số sao càng nhiều, thiết bị càng tiết kiệm điện.
+
+Câu 10. Đơn vị đo độ tự cảm của cuộn cảm là
+A. fara (F).
+*B. henry (H).
+C. ohm (Ω).
+D. tesla (T).
+Lời giải: Độ tự cảm đo bằng henry.
+
+Câu 11. Kí hiệu trên sơ đồ mạch có hình tam giác chỉ vào một vạch ngang là linh kiện
+A. điện trở.
+B. tụ điện.
+*C. diode.
+D. cuộn cảm.
+Lời giải: Tam giác chỉ chiều dòng điện thuận từ anode sang cathode (vạch ngang).
+
+Câu 12. Trong mạch chỉnh lưu cầu, tần số của điện áp ra (gợn) so với tần số điện áp vào 50 Hz là
+A. 25 Hz.
+B. 50 Hz.
+*C. 100 Hz.
+D. 0 Hz.
+Lời giải: Cả hai nửa chu kì đều cho một xung ra nên tần số gợn gấp đôi: 100 Hz.
+
+Câu 13. IC khuếch đại thuật toán thường có bao nhiêu đầu vào tín hiệu?
+A. 1.
+*B. 2.
+C. 3.
+D. 4.
+Lời giải: Op-amp có đầu vào đảo (−) và không đảo (+).
+
+Câu 14. Mạch so sánh dùng op-amp: U+ = 3 V, U− = 1,5 V, nguồn ±12 V. Điện áp ra xấp xỉ
+*A. +12 V (bão hoà dương).
+B. −12 V.
+C. 1,5 V.
+D. 4,5 V.
+Lời giải: U+ > U− nên đầu ra bão hoà dương.
+
+Câu 15. Cổng AND ba đầu vào A = 1, B = 1, C = 0 cho đầu ra
+*A. 0.
+B. 1.
+C. 3.
+D. Không xác định.
+Lời giải: AND chỉ ra 1 khi mọi đầu vào bằng 1.
+
+Câu 16. Cổng OR hai đầu vào có đầu ra bằng 0 khi
+A. A = 1, B = 0.
+B. A = 0, B = 1.
+C. A = 1, B = 1.
+*D. A = 0, B = 0.
+Lời giải: OR chỉ bằng 0 khi mọi đầu vào bằng 0.
+
+Câu 17. Mạch giải mã BCD sang LED 7 đoạn là ví dụ của
+*A. mạch tổ hợp.
+B. mạch dãy.
+C. mạch khuếch đại tương tự.
+D. mạch chỉnh lưu.
+Lời giải: Đầu ra chỉ phụ thuộc mã vào hiện tại.
+
+Câu 18. Trong chương trình Arduino, lệnh delay(1000) làm chương trình tạm dừng
+A. 1000 giây.
+*B. 1 giây.
+C. 1 phút.
+D. 0,1 giây.
+Lời giải: delay tính theo mili giây: 1000 ms = 1 s.
+
+Câu 19. Động cơ đốt trong được phân loại theo nhiên liệu gồm
+A. động cơ 2 kì và 4 kì.
+*B. động cơ xăng, động cơ diesel, động cơ gas.
+C. động cơ một xi lanh và nhiều xi lanh.
+D. động cơ làm mát bằng nước và bằng không khí.
+Lời giải: Các phương án khác là phân loại theo số kì, số xi lanh, cách làm mát.
+
+Câu 20. Ở động cơ xăng phun xăng điện tử, bộ điều khiển (ECU) quyết định
+A. tốc độ quay của bánh xe.
+*B. lượng xăng phun và thời điểm phun dựa trên tín hiệu các cảm biến.
+C. độ cứng của lò xo giảm chấn.
+D. tỉ số truyền của hộp số cơ khí.
+Lời giải: ECU tính toán lượng phun theo chế độ làm việc của động cơ.
+
+Câu 21. Hệ thống phanh đĩa khác phanh tang trống ở chỗ
+A. không cần má phanh.
+*B. má phanh kẹp hai bên đĩa phanh quay cùng bánh xe, tản nhiệt tốt.
+C. chỉ dùng cho xe đạp.
+D. không dùng dầu phanh.
+Lời giải: Phanh đĩa: má phanh ép hai mặt đĩa; phanh tang trống: guốc phanh ép vào mặt trong trống.
+
+Câu 22. Robot công nghiệp có nhiều bậc tự do để
+A. giảm giá thành.
+*B. thực hiện được nhiều chuyển động, tiếp cận vật ở nhiều vị trí và hướng khác nhau.
+C. tăng khối lượng tay máy.
+D. không cần lập trình.
+Lời giải: Số bậc tự do càng nhiều, tay máy càng linh hoạt.
+
+Câu 23. Hình chiếu đứng của một vật thể có hướng chiếu
+*A. từ trước tới.
+B. từ trên xuống.
+C. từ trái sang.
+D. từ dưới lên.
+Lời giải: Hình chiếu đứng nhìn từ trước, hình chiếu bằng từ trên, hình chiếu cạnh từ trái.
+
+Câu 24. Nguyên tắc tiêu chuẩn hoá trong thiết kế kĩ thuật mang lại lợi ích nào?
+A. Sản phẩm không thể sửa chữa.
+*B. Dễ thay thế chi tiết, giảm chi phí sản xuất và bảo trì.
+C. Mỗi sản phẩm phải dùng chi tiết riêng.
+D. Tăng số chi tiết của sản phẩm.
+Lời giải: Chi tiết tiêu chuẩn dễ mua, dễ thay, giá rẻ.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một hộ gia đình có aptomat tổng 40 A, lưới 220 V. Các nhánh: chiếu sáng (aptomat 10 A), ổ cắm (aptomat 20 A), điều hoà (aptomat 16 A).
+a) Công suất tối đa hộ dùng cùng lúc theo aptomat tổng xấp xỉ 8,8 kW. (Đ)
+b) Điều hoà 1,5 kW cắm ở nhánh riêng với aptomat 16 A là phù hợp. (Đ)
+c) Khi nhánh chiếu sáng bị ngắn mạch, aptomat tổng ngắt trước nên cả nhà mất điện là thiết kế tốt. (S)
+d) Nên lắp thêm thiết bị chống dòng rò cho nhánh ổ cắm nhà tắm. (Đ)
+Lời giải:
+**a) Đúng.** P = 220 × 40 = 8800 W.
+**b) Đúng.** I ≈ 1500/220 ≈ 6,8 A < 16 A.
+**c) Sai.** Aptomat nhánh phải ngắt trước để chỉ nhánh sự cố mất điện (chọn lọc).
+**d) Đúng.** Nơi ẩm ướt nguy cơ rò điện cao.
+
+Câu 2. Một mạch dùng transistor NPN làm khoá: cực E nối âm nguồn, tải là rơ le mắc ở cực C lên dương nguồn 12 V, cực B nối với tín hiệu điều khiển qua điện trở.
+a) Khi tín hiệu điều khiển ở mức cao đủ lớn, transistor dẫn bão hoà, rơ le hút. (Đ)
+b) Khi tín hiệu ở mức 0, rơ le vẫn hút. (S)
+c) Điện trở ở cực B dùng để hạn chế dòng điện cực gốc. (Đ)
+d) Thường mắc diode song song ngược với cuộn rơ le để bảo vệ transistor khi ngắt. (Đ)
+Lời giải:
+**a) Đúng.** Có dòng I_B, transistor dẫn, có dòng qua cuộn rơ le.
+**b) Sai.** Không có dòng I_B, transistor ngắt, rơ le nhả.
+**c) Đúng.** Điện trở hạn dòng bảo vệ tiếp giáp B–E.
+**d) Đúng.** Diode dập suất điện động tự cảm khi cuộn dây bị ngắt dòng.
+
+Câu 3. Về hệ thống treo và bánh xe ô tô:
+a) Hệ thống treo nối đàn hồi thân xe với bánh xe. (Đ)
+b) Bộ phận giảm chấn giúp dập tắt nhanh dao động của thân xe. (Đ)
+c) Lốp non hơi làm giảm ma sát lăn nên tiết kiệm nhiên liệu. (S)
+d) Nhíp lá là một loại bộ phận đàn hồi trong hệ thống treo. (Đ)
+Lời giải:
+**a) Đúng.** Đó là nhiệm vụ của hệ thống treo.
+**b) Đúng.** Giảm chấn hấp thụ năng lượng dao động.
+**c) Sai.** Lốp non làm tăng lực cản lăn, tốn nhiên liệu, mòn lốp nhanh.
+**d) Đúng.** Nhíp, lò xo, thanh xoắn, túi khí là bộ phận đàn hồi.
+
+Câu 4. Về bản vẽ kĩ thuật:
+a) Tỉ lệ 1 : 2 là tỉ lệ thu nhỏ. (Đ)
+b) Kích thước ghi trên bản vẽ cơ khí thường tính bằng milimét và không ghi đơn vị. (Đ)
+c) Đường tâm, đường trục vẽ bằng nét liền đậm. (S)
+d) Trên bản vẽ tỉ lệ 2 : 1, một chi tiết dài 15 mm được vẽ dài 30 mm và ghi kích thước 30. (S)
+Lời giải:
+**a) Đúng.** Kích thước vẽ bằng một nửa kích thước thật.
+**b) Đúng.** Quy ước ghi kích thước theo mm.
+**c) Sai.** Đường tâm, trục vẽ nét gạch chấm mảnh.
+**d) Sai.** Vẽ dài 30 mm nhưng vẫn ghi kích thước thật 15.
