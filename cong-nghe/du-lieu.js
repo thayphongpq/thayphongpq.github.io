@@ -630,5 +630,11 @@ const CN_VIDEO = {
   "11-4": [["cSPfe77LIGw", "Phân loại vật liệu: kim loại, gốm, polymer, composite", "Engineer Businessman"]],
   "11-5": [["FD4dncoxXRY", "Vật liệu gốm, polymer và composite", "Revision Monkey"]],
   "11-6": [["FD4dncoxXRY", "Vật liệu gốm, polymer và composite", "Revision Monkey"]],
-  "12-13": [["YAaTqLRfDG0", "Tín hiệu tương tự và tín hiệu số (video dài)", "Engineering Made Easy"]]
+  "12-13": [["YAaTqLRfDG0", "Tín hiệu tương tự và tín hiệu số (video dài)", "Engineering Made Easy"]],
+  "12-12": [["qhWLZgEHNKg", "Cách tiết kiệm năng lượng trong nhà", "B&Q"]],
+  "10-16": [["5cE6cz9bQ-o", "CAD là gì – giới thiệu các phần mềm thiết kế", "Yantraix"]],
+  "10-12": [["U6Evj_VGvhI", "Vẽ phối cảnh một điểm tụ – cơ bản (video dài)", "Diane Wood's Art Lesson Channel"]],
+  "11-14": [["ir7ANULPXzA", "An toàn khi làm việc với máy tiện", "CDT Craft, Design & Technology"]],
+  "10-21": [["5cE6cz9bQ-o", "CAD là gì – giới thiệu các phần mềm thiết kế", "Yantraix"], ["eqCO08Qpv1U", "In 3D hoạt động thế nào (hoạt hình 3D)", "FourDimensionLab"]],
+  "10-14": [["raLmKoWgLEg", "Hình cắt toàn bộ, hình cắt một nửa, kẻ gạch", "Cadify"]]
 };
