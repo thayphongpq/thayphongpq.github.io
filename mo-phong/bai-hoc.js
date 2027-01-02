@@ -3,6 +3,7 @@
    xem: 1 là video chọn theo tiêu đề, thầy cô nên xem trước khi dùng. Dùng chung cho trang chủ (thẻ mô phỏng) và từng trang mô phỏng. */
 var GLT_CHUONG = {"10": [[1, 3, "I", "Mở đầu", "Introduction"], [4, 12, "II", "Động học", "Kinematics"], [13, 22, "III", "Động lực học", "Dynamics"], [23, 27, "IV", "Năng lượng, công, công suất", "Energy, work and power"], [28, 30, "V", "Động lượng", "Momentum"], [31, 32, "VI", "Chuyển động tròn", "Circular motion"], [33, 34, "VII", "Biến dạng của vật rắn. Áp suất chất lỏng", "Deformation of solids. Liquid pressure"]], "11": [[1, 7, "I", "Dao động", "Oscillations"], [8, 15, "II", "Sóng", "Waves"], [16, 21, "III", "Điện trường", "Electric field"], [22, 26, "IV", "Dòng điện. Mạch điện", "Electric current. Circuits"]], "12": [[1, 7, "I", "Vật lí nhiệt", "Thermal physics"], [8, 13, "II", "Khí lí tưởng", "Ideal gases"], [14, 20, "III", "Từ trường", "Magnetic field"], [21, 26, "IV", "Vật lí hạt nhân", "Nuclear physics"]]};
 var GLT_VIDEO_THAT = {
+"vl10-luc-chuyen-dong": {"yt": "7P5HHFYL7xo", "ten": "Newton's second law on an air track with light gates"},
 "vl10-thanh-ban-le-bua": {"yt": "KEtXNnAvknM", "ten": "Hammer hanging from a ruler at the table edge"},
 "vl12-thang-nhiet-do": {"yt": "xcyU8oXBn6k", "ten": "Mixing hot and cold water seen through an infrared camera"},
 "vl11-mach-dien": {"yt": "iXxlM9pS_lw", "ten": "Ammeters and voltmeters in series and parallel circuits"},
