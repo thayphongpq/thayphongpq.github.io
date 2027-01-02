@@ -3,6 +3,21 @@
    xem: 1 là video chọn theo tiêu đề, thầy cô nên xem trước khi dùng. Dùng chung cho trang chủ (thẻ mô phỏng) và từng trang mô phỏng. */
 var GLT_CHUONG = {"10": [[1, 3, "I", "Mở đầu", "Introduction"], [4, 12, "II", "Động học", "Kinematics"], [13, 22, "III", "Động lực học", "Dynamics"], [23, 27, "IV", "Năng lượng, công, công suất", "Energy, work and power"], [28, 30, "V", "Động lượng", "Momentum"], [31, 32, "VI", "Chuyển động tròn", "Circular motion"], [33, 34, "VII", "Biến dạng của vật rắn. Áp suất chất lỏng", "Deformation of solids. Liquid pressure"]], "11": [[1, 7, "I", "Dao động", "Oscillations"], [8, 15, "II", "Sóng", "Waves"], [16, 21, "III", "Điện trường", "Electric field"], [22, 26, "IV", "Dòng điện. Mạch điện", "Electric current. Circuits"]], "12": [[1, 7, "I", "Vật lí nhiệt", "Thermal physics"], [8, 13, "II", "Khí lí tưởng", "Ideal gases"], [14, 20, "III", "Từ trường", "Magnetic field"], [21, 26, "IV", "Vật lí hạt nhân", "Nuclear physics"]]};
 var GLT_VIDEO_THAT = {
+"vl10-chuyen-dong-nem": {"yt": "FHTcCT2b7Ko", "ten": "The falling bodies apparatus \u2013 drop one ball, project the other"},
+"vl10-dinh-luat-3": {"yt": "dCF--YOjiOw", "ten": "Newton's third law of motion (NASA STEMonstrations)"},
+"vl10-sai-so": {"yt": "esfy8_u01KA", "ten": "Determining g using a free-fall method"},
+"vl10-tron-deu": {"yt": "amVeCB7sJQI", "ten": "A stopper whirled on a string"},
+"vl11-cong-huong": {"yt": "EyUxpkdAt00", "ten": "Barton's pendulums \u2013 driven resonance"},
+"vl11-dao-dong-dieu-hoa": {"yt": "ZlleypTKfGY", "ten": "Circular motion vs mass on a spring"},
+"vl11-cuong-do-dong-dien": {"yt": "iXxlM9pS_lw", "ten": "Ammeters in series and parallel circuits"},
+"vl11-nguon-ket-hop": {"yt": "UMkAXvWIRY4", "ten": "Ripple tank: interference of two point sources"},
+"vl12-ap-suat-khi": {"yt": "OgVyABju3Vg", "ten": "A kinetic model of a gas on the ISS"},
+"vl12-cam-ung-dien-tu": {"yt": "AAD_aHLrbFQ", "ten": "Magnet, coil and galvanometer"},
+"vl12-cau-truc-chat": {"yt": "2Lthk5K3z7A", "ten": "Brownian motion of smoke particles"},
+"vl12-cau-truc-hat-nhan": {"yt": "XBqHkraf8iE", "ten": "The gold-foil experiment (a re-creation)"},
+"vl12-dinh-luat-1": {"yt": "ElRq5v8GZEg", "ten": "Fire syringe: fast compression lights cotton"},
+"vl12-song-dien-tu": {"yt": "fseY0rgSpWM", "ten": "Hertz's spark-gap apparatus"},
+"vl12-may-dem-geiger": {"yt": "PQRl2dZ_vWk", "ten": "Alpha, beta and gamma radiation with a counter"},
 "vl10-do-thi-dt": {
 "yt": "Mjnu5ePzXDM",
 "ten": "Đi bộ trước cảm biến chuyển động để vẽ đồ thị vị trí – thời gian (Flipping Physics)",

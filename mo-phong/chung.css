@@ -140,3 +140,4 @@ tbody tr:nth-child(even) td { background: #fafcfd; }
 .vd-khung { position: relative; padding-top: 56.25%; border-radius: 10px; overflow: hidden; background: #000; }
 .vd-khung iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .vd-chu { margin: .6em 0 0; font-size: .92em; }
+.mt8 { margin-top: 8px; }
