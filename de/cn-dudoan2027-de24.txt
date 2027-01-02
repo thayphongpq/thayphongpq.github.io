@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 24
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Hệ thống kĩ thuật gồm các phần tử cơ bản là
+*A. đầu vào, bộ phận xử lí, đầu ra.
+B. chỉ có đầu vào.
+C. chỉ có nguồn điện.
+D. người vận hành và khách hàng.
+Lời giải: Cấu trúc hệ thống kĩ thuật.
+
+Câu 2. Công nghệ luyện kim là công nghệ
+*A. sản xuất kim loại, hợp kim từ quặng hoặc phế liệu.
+B. trồng trọt.
+C. chế biến thực phẩm.
+D. viễn thông.
+Lời giải: Khái niệm công nghệ luyện kim.
+
+Câu 3. Nét đứt mảnh trên bản vẽ kĩ thuật dùng để vẽ
+*A. cạnh khuất, đường bao khuất.
+B. đường bao thấy.
+C. đường tâm.
+D. đường gióng.
+Lời giải: Quy ước nét vẽ.
+
+Câu 4. Bản vẽ lắp cần có bảng kê để
+*A. liệt kê tên, số lượng, vật liệu các chi tiết.
+B. ghi giá bán.
+C. ghi tên người mua.
+D. trang trí.
+Lời giải: Nội dung bản vẽ lắp.
+
+Câu 5. Phần mềm CAD hỗ trợ
+*A. vẽ và thiết kế kĩ thuật trên máy tính.
+B. nghe nhạc.
+C. soạn thảo email.
+D. chơi game.
+Lời giải: CAD = Computer Aided Design.
+
+Câu 6. Tính cứng của vật liệu là khả năng
+*A. chống lại biến dạng dẻo cục bộ khi có vật khác ấn vào.
+B. dẫn điện.
+C. dẫn nhiệt.
+D. hoà tan trong nước.
+Lời giải: Định nghĩa độ cứng.
+
+Câu 7. Phương pháp gia công không phoi là
+*A. đúc, rèn, dập.
+B. tiện.
+C. phay.
+D. khoan.
+Lời giải: Gia công không tạo phoi.
+
+Câu 8. Khi làm việc với máy cắt gọt, người lao động phải
+*A. mặc đồ bảo hộ gọn gàng, đeo kính, không đeo găng tay gần trục quay.
+B. mặc áo rộng.
+C. để tóc dài thả.
+D. tháo tấm che an toàn.
+Lời giải: An toàn lao động cơ khí.
+
+Câu 9. Động cơ điêzen khác động cơ xăng chủ yếu ở
+*A. nhiên liệu tự bốc cháy do nén, không dùng bugi.
+B. không có pít-tông.
+C. không có trục khuỷu.
+D. chỉ có 2 kì.
+Lời giải: Đặc điểm động cơ điêzen.
+
+Câu 10. Ở động cơ 4 kì, kì nào hai xupap đều đóng?
+*A. Kì nén và kì nổ.
+B. Kì nạp.
+C. Kì thải.
+D. Cả 4 kì.
+Lời giải: Nén và nổ cần buồng kín.
+
+Câu 11. Thanh truyền nối
+*A. pít-tông với trục khuỷu.
+B. bánh xe với hộp số.
+C. bugi với ắc quy.
+D. két nước với bơm.
+Lời giải: Cấu tạo cơ cấu trục khuỷu – thanh truyền.
+
+Câu 12. Lọc dầu trong hệ thống bôi trơn có tác dụng
+*A. giữ lại cặn bẩn, mạt kim loại trong dầu.
+B. làm nóng dầu.
+C. tăng áp suất xăng.
+D. đánh lửa.
+Lời giải: Vai trò lọc dầu.
+
+Câu 13. Truyền lực chính trên ô tô có tác dụng
+*A. giảm tốc, tăng mô men và đổi hướng truyền lực tới bánh xe.
+B. làm mát động cơ.
+C. chiếu sáng.
+D. lọc không khí.
+Lời giải: Vai trò truyền lực chính.
+
+Câu 14. Kĩ thuật điện có vai trò trong đời sống là
+*A. cung cấp điện cho sinh hoạt, chiếu sáng, thiết bị gia dụng.
+B. không có vai trò.
+C. chỉ dùng trong nhà máy.
+D. chỉ dùng cho ô tô.
+Lời giải: Vai trò kĩ thuật điện.
+
+Câu 15. Tải ba pha đối xứng nối tam giác có điện áp dây 380 V thì điện áp trên mỗi pha tải bằng
+A. 220 V.
+*B. 380 V.
+C. 660 V.
+D. 127 V.
+Lời giải: Nối tam giác: U_p = U_d.
+
+Câu 16. Hệ thống điện quốc gia gồm
+*A. nguồn điện, lưới điện, tải tiêu thụ.
+B. chỉ nhà máy điện.
+C. chỉ đường dây.
+D. chỉ hộ tiêu thụ.
+Lời giải: Cấu trúc hệ thống điện.
+
+Câu 17. Cầu dao tự động (aptomat) có chức năng
+*A. đóng cắt và tự ngắt khi quá tải, ngắn mạch.
+B. tăng điện áp.
+C. đo điện năng.
+D. làm sáng đèn.
+Lời giải: Chức năng aptomat.
+
+Câu 18. Dấu hiệu nguy hiểm về điện cần tránh là
+*A. dây điện hở, ổ cắm cháy xém, thiết bị rò điện.
+B. dây bọc cách điện nguyên vẹn.
+C. ổ cắm có nắp che.
+D. thiết bị có nối đất.
+Lời giải: Nhận biết nguy cơ điện giật.
+
+Câu 19. Điện trở có vòng màu nâu – đen – đỏ – kim nhũ có giá trị
+A. 100 Ω ± 5%.
+*B. 1 kΩ ± 5%.
+C. 10 kΩ ± 5%.
+D. 12 Ω ± 5%.
+Lời giải: 1, 0, ×10² = 1000 Ω; kim nhũ ±5%.
+
+Câu 20. Transistor NPN dẫn (bão hoà) khi
+*A. điện áp B–E đủ lớn (khoảng 0,6–0,7 V) và có dòng I_B.
+B. cực B nối đất.
+C. cực C hở mạch.
+D. không cấp nguồn.
+Lời giải: Điều kiện transistor dẫn.
+
+Câu 21. Mạch so sánh dùng op-amp cho đầu ra ở mức cao khi
+*A. điện áp cửa không đảo lớn hơn cửa đảo.
+B. hai cửa bằng nhau tuyệt đối.
+C. cửa đảo lớn hơn cửa không đảo.
+D. không có nguồn.
+Lời giải: Nguyên lí mạch so sánh.
+
+Câu 22. Biểu thức logic của cổng OR hai đầu vào là
+*A. Y = A + B.
+B. Y = A·B.
+C. Y = Ā.
+D. Y = A ⊕ B.
+Lời giải: Cổng OR.
+
+Câu 23. Mạch đếm nhị phân 3 bit đếm được tối đa bao nhiêu trạng thái?
+A. 3.
+*B. 8.
+C. 6.
+D. 16.
+Lời giải: 2³ = 8.
+
+Câu 24. Lệnh digitalRead(2) trong Arduino dùng để
+*A. đọc mức logic ở chân số 2.
+B. xuất mức cao ra chân 2.
+C. đọc giá trị tương tự ở chân 2.
+D. tạm dừng 2 giây.
+Lời giải: Hàm đọc chân số.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về quy trình thiết kế kĩ thuật:
+a) Thiết kế kĩ thuật có thể phải lặp lại các bước khi mẫu chưa đạt. (Đ)
+b) Làm mẫu thử giúp kiểm chứng giải pháp trước khi sản xuất. (Đ)
+c) Không cần xác định tiêu chí trước khi đánh giá giải pháp. (S)
+d) Lập hồ sơ kĩ thuật giúp lưu giữ và chuyển giao thiết kế. (Đ)
+Lời giải:
+**a) Đúng.** Thiết kế mang tính lặp.
+**b) Đúng.** Vai trò mẫu thử.
+**c) Sai.** Cần có tiêu chí để so sánh, đánh giá.
+**d) Đúng.** Vai trò hồ sơ.
+
+Câu 2. Về hệ thống truyền lực và di chuyển trên ô tô:
+a) Li hợp giúp ngắt, nối truyền động từ động cơ đến hộp số. (Đ)
+b) Vi sai cho phép hai bánh xe chủ động quay khác tốc độ khi quay vòng. (Đ)
+c) Hộp số không thể tạo số lùi. (S)
+d) Lốp xe có rãnh giúp tăng độ bám đường. (Đ)
+Lời giải:
+**a) Đúng.** Chức năng li hợp.
+**b) Đúng.** Chức năng vi sai.
+**c) Sai.** Hộp số có số lùi.
+**d) Đúng.** Vai trò gai lốp.
+
+Câu 3. Máy biến áp một pha có N₁ = 1000 vòng, N₂ = 50 vòng, U₁ = 220 V (bỏ qua hao phí).
+a) Đây là máy hạ áp. (Đ)
+b) Điện áp thứ cấp là 11 V. (Đ)
+c) Nếu dòng thứ cấp 2 A thì dòng sơ cấp là 40 A. (S)
+d) Máy biến áp không làm thay đổi tần số dòng điện. (Đ)
+Lời giải:
+**a) Đúng.** N₂ < N₁.
+**b) Đúng.** 220 × 50/1000 = 11 V.
+**c) Sai.** I₁ = I₂·N₂/N₁ = 0,1 A.
+**d) Đúng.** Tần số giữ nguyên.
+
+Câu 4. Về điện tử số:
+a) Tín hiệu số chỉ có hai mức logic 0 và 1. (Đ)
+b) Cổng NOT có một đầu vào. (Đ)
+c) Cổng AND cho ra 1 khi chỉ một đầu vào bằng 1. (S)
+d) Các cổng logic được chế tạo dưới dạng IC. (Đ)
+Lời giải:
+**a) Đúng.** Tín hiệu nhị phân.
+**b) Đúng.** Cổng đảo.
+**c) Sai.** AND ra 1 khi tất cả đầu vào bằng 1.
+**d) Đúng.** Ví dụ IC 7408, 7400.
