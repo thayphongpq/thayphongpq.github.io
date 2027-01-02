@@ -20,7 +20,7 @@
       "<h2>I. MỤC TIÊU</h2><h3>1. Kiến thức (yêu cầu cần đạt)</h3><ul>" + (bai.yc || bai.y.map(function (y) { return "Trình bày được: " + muc(y).charAt(0).toLowerCase() + muc(y).slice(1) + "."; })).map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + "</ul>" +
       "<h3>2. Năng lực</h3><ul><li>Năng lực công nghệ: nhận thức công nghệ, giao tiếp công nghệ (đọc, trình bày bằng thuật ngữ, sơ đồ), sử dụng và đánh giá công nghệ.</li><li>Năng lực chung: tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo.</li><li>Năng lực số: tìm kiếm, đánh giá thông tin trên Internet; sử dụng mô phỏng, công cụ AI có trách nhiệm (kiểm chứng kết quả, ghi nguồn).</li></ul>" +
       "<h3>3. Phẩm chất</h3><ul><li>Chăm chỉ, trách nhiệm, trung thực; có ý thức an toàn lao động và bảo vệ môi trường.</li></ul>" +
-      "<h2>II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU</h2><ul><li>Bài giảng trình chiếu của Góc Lý Tin (bai.html?b=" + ma + "), máy chiếu.</li>" + (mp ? "<li>Mô phỏng: " + esc(mp.ten) + ".</li>" : "") + "<li>Hình ảnh, video, vật mẫu thực tế liên quan; phiếu học tập.</li></ul>" +
+      "<h2>II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU</h2><ul><li>Bài giảng trình chiếu của Góc Lý Tin (bai.html?b=" + ma + "), máy chiếu.</li>" + (mp ? "<li>Mô phỏng: " + esc(mp.ten) + ".</li>" : "") + (typeof CN_VIDEO !== "undefined" && CN_VIDEO[ma] ? CN_VIDEO[ma].map(function (v) { return "<li>Video: " + esc(v[1]) + " (" + esc(v[2]) + ", YouTube).</li>"; }).join("") : "") + "<li>Hình ảnh, video, vật mẫu thực tế liên quan; phiếu học tập.</li></ul>" +
       "<h2>III. TIẾN TRÌNH DẠY HỌC</h2>" +
       hd("Hoạt động 1. Mở đầu (5 phút)", "Tạo hứng thú, gợi vấn đề của bài.", "GV nêu câu hỏi: " + esc(bai.hoi[0][0]), "Câu trả lời ban đầu của HS.", "GV chiếu câu hỏi, HS suy nghĩ cá nhân, chia sẻ; GV chưa chốt, dẫn vào bài.") +
       hd("Hoạt động 2. Hình thành kiến thức mới (20–25 phút)", "Đạt các mục tiêu kiến thức ở mục I.", "<ol>" + bai.y.map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + "</ol>", "Phiếu học tập, sơ đồ tóm tắt của nhóm.", "GV chia nhóm, giao nhiệm vụ theo từng nội dung; HS đọc tài liệu, quan sát hình, video" + (mp ? ", thao tác mô phỏng" : "") + ", thảo luận; đại diện nhóm trình bày; GV nhận xét, chốt kiến thức (slide từng ý).") +
@@ -42,6 +42,10 @@
       (p.length > 1 ? "<ul>" + p.map(function (x) { return '<li class="an">' + esc(x) + "</li>"; }).join("") + "</ul>" : '<p class="to an">' + esc(y) + "</p>") });
   });
   if (mp) sl.push({ html: '<div class="nhan">Mô phỏng</div><h2>' + esc(mp.ten) + "</h2><p>" + esc(mp.moTa) + '</p><a class="nut-mp" href="' + esc(mp.tep) + '" target="_blank" rel="noopener">Mở mô phỏng ↗</a>' });
+  var vd = typeof CN_VIDEO !== "undefined" ? CN_VIDEO[ma] || [] : [];
+  vd.forEach(function (v) {
+    sl.push({ html: '<div class="nhan">Video thực tế</div><h2>' + esc(v[1]) + '</h2><div class="vd"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(v[0]) + '?cc_load_policy=1&cc_lang_pref=vi&hl=vi&rel=0" title="' + esc(v[1]) + '" allow="fullscreen" allowfullscreen></iframe></div><p class="goc-duoi">Nguồn: ' + esc(v[2]) + " (YouTube). Chưa có phụ đề tiếng Việt: bánh răng ⚙ → Phụ đề → Tự động dịch → Tiếng Việt.</p>" });
+  });
   bai.hoi.forEach(function (h, i) {
     sl.push({ html: '<div class="nhan">Câu hỏi nhanh ' + (i + 1) + '</div><h2>Luyện tập</h2><p class="to">' + esc(h[0]) + '</p><div class="dap an">' + esc(h[1]) + "</div>" });
   });

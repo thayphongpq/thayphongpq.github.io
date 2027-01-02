@@ -580,3 +580,18 @@ const CN_PPCT = {
     });
   });
 })();
+
+/* Video thật / hoạt hình kĩ thuật trên YouTube (tiếng Anh; bật phụ đề → Tự động dịch → Tiếng Việt). Chọn theo tiêu đề, đã kiểm video tồn tại ngày 2/1/2027; thầy nên xem trước khi dạy. */
+const CN_VIDEO = {
+  "11-8": [["v-K3uYJMDqA", "Máy tiện CNC hoạt động thế nào", "Inside Technical Problems"]],
+  "11-10": [["v-K3uYJMDqA", "Máy tiện CNC hoạt động thế nào", "Inside Technical Problems"]],
+  "11-17": [["ZSkB3zrU8T4", "Động cơ ô tô 4 kì – hoạt hình 3D", "CARinfo3d"]],
+  "11-18": [["ZSkB3zrU8T4", "Động cơ ô tô 4 kì – hoạt hình 3D", "CARinfo3d"], ["n43QBPZZ6pQ", "Động cơ diesel 4 kì – hoạt hình 3D", "saVRee"]],
+  "11-19": [["ZSkB3zrU8T4", "Các cơ cấu trong động cơ 4 kì – hoạt hình 3D", "CARinfo3d"]],
+  "11-22": [["yYAw79386WI", "Bộ vi sai hoạt động thế nào (phim kĩ thuật 1937)", "US Auto Industry"]],
+  "11-25": [["aw3PwDwYnf8", "Hệ thống chống bó cứng phanh ABS – hoạt hình 3D", "KidsOne"]],
+  "12-3": [["4oRT7PoXSS0", "Điện ba pha hoạt động thế nào", "The Engineering Mindset"]],
+  "12-16": [["XhER5kzxJ0E", "Mạch chỉnh lưu hoạt động thế nào", "GGHH Animations"], ["CQtSS6g00h0", "Transistor hoạt động thế nào", "The Engineering Mindset"]],
+  "12-25": [["U1J92nkU6iU", "Arduino tự chỉnh độ sáng LED bằng quang trở", "DigiTech Dynamo"]],
+  "12-26": [["U1J92nkU6iU", "Arduino tự chỉnh độ sáng LED bằng quang trở", "DigiTech Dynamo"]]
+};

@@ -1867,7 +1867,8 @@
             return '<li class="mau-cn cn-bai"><span class="ds__loai">Bài ' + b.so + '</span><span class="ds__ten"><b>' + esc(b.ten) + "</b>" + (b.tiet ? '<span class="phu"> · ' + b.tiet + " tiết</span>" : "") + "</span>" +
               '<span class="ds__de"><a class="nut-de nut-day" href="cong-nghe/bai.html?b=' + phu + "-" + b.so + '">▶ Vào dạy</a>' +
               '<a class="nut-de" href="cong-nghe/bai.html?b=' + phu + "-" + b.so + '&khbd=1">📘 KHBD</a>' +
-              (mp ? '<a class="nut-de" href="cong-nghe/' + esc(mp.tep) + '">Mô phỏng</a>' : "") + "</span>" +
+              (mp ? '<a class="nut-de" href="cong-nghe/' + esc(mp.tep) + '">Mô phỏng</a>' : "") +
+              ((typeof CN_VIDEO !== "undefined" && CN_VIDEO[phu + "-" + b.so]) || []).map(function (v) { return '<a class="nut-de" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + esc(v[0]) + '" title="' + esc(v[1] + " – " + v[2]) + '">▶ Video thật</a>'; }).join("") + "</span>" +
               '<details class="cn-tt"><summary>Tóm tắt</summary><ul>' + b.y.map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + "</ul></details></li>";
           }).join("") + "</ul>");
         }).join("") +
