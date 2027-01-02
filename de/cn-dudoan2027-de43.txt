@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 43
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ blockchain, AI, dữ liệu lớn thuộc nhóm
+*A. công nghệ số.
+B. công nghệ luyện kim.
+C. công nghệ đúc.
+D. công nghệ dệt thủ công.
+Lời giải: Công nghệ số.
+
+Câu 2. Sử dụng công nghệ thiếu trách nhiệm có thể gây
+*A. ô nhiễm, mất an toàn, lãng phí tài nguyên.
+B. bảo vệ môi trường.
+C. tiết kiệm tài nguyên.
+D. tăng an toàn.
+Lời giải: Tác động tiêu cực.
+
+Câu 3. Nét lượn sóng trên bản vẽ dùng để
+*A. vẽ đường giới hạn một phần hình cắt.
+B. vẽ đường bao thấy.
+C. vẽ đường tâm.
+D. vẽ đường kích thước.
+Lời giải: Quy ước nét lượn sóng.
+
+Câu 4. Hình chiếu cạnh của hình trụ đặt đứng là
+*A. hình chữ nhật.
+B. hình tròn.
+C. hình tam giác.
+D. hình elip.
+Lời giải: Nhìn từ bên.
+
+Câu 5. Trong dự án thiết kế, lập kế hoạch giúp
+*A. phân công công việc, thời gian, nguồn lực hợp lí.
+B. làm chậm dự án.
+C. tăng chi phí.
+D. bỏ qua mục tiêu.
+Lời giải: Vai trò kế hoạch.
+
+Câu 6. Titan và hợp kim titan được dùng trong y tế (khớp nhân tạo) vì
+*A. bền, nhẹ, tương thích sinh học, chống ăn mòn.
+B. rẻ nhất.
+C. dễ gỉ.
+D. độc hại.
+Lời giải: Tính chất titan.
+
+Câu 7. Dụng cụ làm nhẵn bề mặt kim loại bằng tay là
+*A. dũa.
+B. búa.
+C. kìm.
+D. tua vít.
+Lời giải: Công dụng dũa.
+
+Câu 8. Trong nhà máy thông minh, "bản sao số" (digital twin) là
+*A. mô hình số mô phỏng máy móc, quá trình thực để giám sát, tối ưu.
+B. bản vẽ tay.
+C. sản phẩm lỗi.
+D. tờ hoá đơn.
+Lời giải: Khái niệm bản sao số.
+
+Câu 9. Ở ô tô, nguồn động lực được truyền tới bánh xe chủ động qua
+*A. hệ thống truyền lực.
+B. hệ thống lái.
+C. hệ thống chiếu sáng.
+D. hệ thống điều hoà.
+Lời giải: Vai trò hệ thống truyền lực.
+
+Câu 10. Động cơ có đường kính xi lanh D = 60 mm, hành trình S = 70 mm, thể tích công tác một xi lanh xấp xỉ
+A. 158 cm³.
+*B. 198 cm³.
+C. 252 cm³.
+D. 420 cm³.
+Lời giải: V = π·3²·7 ≈ 198 cm³.
+
+Câu 11. Xupap gồm hai phần chính là
+*A. nấm xupap và thân xupap.
+B. đầu to và đầu nhỏ.
+C. đỉnh và váy.
+D. cổ trục và chốt khuỷu.
+Lời giải: Cấu tạo xupap.
+
+Câu 12. Dầu bôi trơn động cơ cần được thay
+*A. định kì theo số km hoặc thời gian khuyến cáo.
+B. không bao giờ.
+C. mỗi ngày.
+D. chỉ khi động cơ hỏng.
+Lời giải: Thay dầu định kì.
+
+Câu 13. Đèn phanh trên ô tô sáng khi
+*A. người lái đạp phanh.
+B. bật xi nhan.
+C. mở cửa.
+D. tắt máy.
+Lời giải: Tín hiệu phanh.
+
+Câu 14. Cảm biến áp suất được dùng để
+*A. đo áp suất khí, chất lỏng (ví dụ áp suất lốp).
+B. đo ánh sáng.
+C. đo âm thanh.
+D. đo màu sắc.
+Lời giải: Ứng dụng cảm biến áp suất.
+
+Câu 15. Hai đèn 220 V mắc nối tiếp vào hai dây pha của lưới 380 V sẽ
+*A. mỗi đèn chịu khoảng 190 V (nếu giống nhau), sáng yếu hơn định mức.
+B. mỗi đèn chịu 380 V.
+C. không sáng.
+D. mỗi đèn chịu 220 V.
+Lời giải: Chia đều 380 V.
+
+Câu 16. Trạm biến áp trung gian biến đổi điện áp
+*A. từ cao áp xuống trung áp.
+B. từ hạ áp lên 500 kV.
+C. từ 12 V lên 220 V.
+D. một chiều thành xoay chiều.
+Lời giải: Chức năng trạm trung gian.
+
+Câu 17. Công tắc hai cực (hai ngả) dùng trong
+*A. mạch đèn cầu thang điều khiển ở hai nơi.
+B. ổ cắm.
+C. cầu chì.
+D. công tơ.
+Lời giải: Ứng dụng công tắc hai ngả.
+
+Câu 18. Đèn compact, LED thay thế đèn sợi đốt giúp
+*A. tiết kiệm 60–80% điện năng chiếu sáng.
+B. tăng điện năng tiêu thụ.
+C. giảm độ sáng hoàn toàn.
+D. không thay đổi.
+Lời giải: Hiệu quả chiếu sáng.
+
+Câu 19. Điện trở tương đương của ba điện trở 30 Ω mắc song song là
+*A. 10 Ω.
+B. 90 Ω.
+C. 30 Ω.
+D. 15 Ω.
+Lời giải: 30/3 = 10 Ω.
+
+Câu 20. Triac dùng để
+*A. đóng cắt, điều khiển công suất dòng điện xoay chiều (ví dụ chiết áp đèn, quạt).
+B. chỉnh lưu một chiều.
+C. tạo ánh sáng.
+D. đo nhiệt độ.
+Lời giải: Ứng dụng triac.
+
+Câu 21. Mạch khuếch đại đảo có U_vào = −0,2 V, K = −15 thì U_ra bằng
+*A. 3 V.
+B. −3 V.
+C. 0,2 V.
+D. −15 V.
+Lời giải: −15 × (−0,2) = 3 V.
+
+Câu 22. Biểu thức (A·B)' theo định lí De Morgan bằng
+*A. A' + B'.
+B. A'·B'.
+C. A + B.
+D. A·B.
+Lời giải: Định lí De Morgan.
+
+Câu 23. Bộ đếm 4 bit đếm từ 0 đến tối đa
+A. 4.
+*B. 15.
+C. 16.
+D. 8.
+Lời giải: 2⁴ − 1 = 15.
+
+Câu 24. Lập trình Arduino thường dùng ngôn ngữ
+*A. C/C++ (dạng rút gọn Arduino).
+B. HTML.
+C. SQL.
+D. Pascal bắt buộc.
+Lời giải: Ngôn ngữ Arduino.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ chế tạo:
+a) Hàn hồ quang dùng nhiệt của hồ quang điện để nóng chảy kim loại. (Đ)
+b) Khi hàn cần đeo mặt nạ bảo vệ mắt. (Đ)
+c) Hàn không tạo ra khí độc hay tia nguy hiểm. (S)
+d) Hàn được dùng nhiều trong chế tạo khung xe, kết cấu thép. (Đ)
+Lời giải:
+**a) Đúng.** Nguyên lí hàn hồ quang.
+**b) Đúng.** Tia hồ quang hại mắt.
+**c) Sai.** Có khói hàn, tia cực tím.
+**d) Đúng.** Ứng dụng hàn.
+
+Câu 2. Một động cơ có ε = 9, V_ct = 400 cm³.
+a) V_bc = 50 cm³. (Đ)
+b) V_tp = 450 cm³. (Đ)
+c) V_bc = V_ct/ε = 44,4 cm³. (S)
+d) Tăng ε thường giúp tăng hiệu suất nhiệt (trong giới hạn). (Đ)
+Lời giải:
+**a) Đúng.** ε = (V_ct + V_bc)/V_bc → V_bc = V_ct/(ε − 1) = 50 cm³.
+**b) Đúng.** 400 + 50 = 450 cm³.
+**c) Sai.** Công thức đúng là V_ct/(ε − 1).
+**d) Đúng.** Nén cao cải thiện hiệu suất.
+
+Câu 3. Một hệ thống điện mặt trời áp mái công suất 5 kWp, mỗi ngày trung bình 4 giờ nắng hiệu dụng.
+a) Sản lượng điện mỗi ngày khoảng 20 kWh. (Đ)
+b) Sản lượng mỗi tháng (30 ngày) khoảng 600 kWh. (Đ)
+c) Hệ thống vẫn phát điện bình thường vào ban đêm không cần pin lưu trữ. (S)
+d) Bộ inverter chuyển điện một chiều từ tấm pin thành xoay chiều. (Đ)
+Lời giải:
+**a) Đúng.** 5 × 4 = 20 kWh.
+**b) Đúng.** 20 × 30 = 600 kWh.
+**c) Sai.** Ban đêm không có nắng.
+**d) Đúng.** Vai trò inverter.
+
+Câu 4. Về mạch đèn cầu thang dùng hai công tắc hai ngả:
+a) Bật/tắt đèn được ở cả hai đầu cầu thang. (Đ)
+b) Logic của mạch tương đương cổng XOR (hoặc XNOR). (Đ)
+c) Chỉ tắt được đèn ở một đầu cầu thang. (S)
+d) Công tắc phải đặt trên dây pha. (Đ)
+Lời giải:
+**a) Đúng.** Điều khiển hai nơi.
+**b) Đúng.** Đổi trạng thái khi gạt một công tắc.
+**c) Sai.** Cả hai đầu đều bật/tắt được.
+**d) Đúng.** An toàn.

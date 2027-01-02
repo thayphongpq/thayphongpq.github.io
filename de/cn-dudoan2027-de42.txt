@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 42
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong hệ thống "bàn là điện có điều chỉnh nhiệt", rơ le nhiệt (bimetal) đóng vai trò
+*A. phản hồi và đóng ngắt để giữ nhiệt độ.
+B. nguồn điện.
+C. đế bàn là.
+D. tay cầm.
+Lời giải: Hệ thống có phản hồi.
+
+Câu 2. Công nghệ gia công bằng tia nước áp suất cao dùng để
+*A. cắt vật liệu như đá, kính, kim loại mà ít sinh nhiệt.
+B. sơn xe.
+C. hàn thép.
+D. nung chảy gang.
+Lời giải: Cắt bằng tia nước.
+
+Câu 3. Tỉ lệ 1 : 100 thường dùng cho
+*A. bản vẽ nhà.
+B. bản vẽ chi tiết đồng hồ.
+C. bản vẽ con ốc nhỏ.
+D. bản vẽ linh kiện điện tử.
+Lời giải: Bản vẽ xây dựng thu nhỏ nhiều.
+
+Câu 4. Để biểu diễn ren lỗ có hình cắt, đường đỉnh ren vẽ bằng
+*A. nét liền đậm.
+B. nét liền mảnh.
+C. nét đứt.
+D. nét gạch chấm.
+Lời giải: Quy ước vẽ ren lỗ trên hình cắt.
+
+Câu 5. Bản phác thảo (sketch) trong thiết kế giúp
+*A. ghi nhanh ý tưởng trước khi vẽ chính xác.
+B. thay thế hoàn toàn bản vẽ kĩ thuật.
+C. dùng để gia công ngay.
+D. không có giá trị.
+Lời giải: Vai trò phác thảo.
+
+Câu 6. Vật liệu cách điện dùng bọc dây điện phổ biến là
+*A. nhựa PVC.
+B. đồng.
+C. nhôm.
+D. thép.
+Lời giải: PVC cách điện.
+
+Câu 7. Cưa tay dùng để
+*A. cắt đứt phôi kim loại, gỗ.
+B. đo kích thước.
+C. khoan lỗ.
+D. làm nhẵn bề mặt tinh.
+Lời giải: Công dụng cưa.
+
+Câu 8. Ứng dụng của hệ thống SCADA trong sản xuất là
+*A. giám sát và điều khiển quá trình từ xa.
+B. nấu ăn.
+C. thay thế bản vẽ.
+D. làm vật liệu.
+Lời giải: Hệ thống giám sát điều khiển.
+
+Câu 9. Trên ô tô, động cơ thường được đặt
+*A. phía trước, giữa hoặc sau xe.
+B. trên nóc xe.
+C. trong cốp xe chứa hành lí luôn luôn.
+D. dưới ghế lái bắt buộc.
+Lời giải: Bố trí động cơ.
+
+Câu 10. Quá trình nạp ở động cơ 4 kì xảy ra khi pít-tông đi
+*A. từ ĐCT xuống ĐCD, xupap nạp mở.
+B. từ ĐCD lên ĐCT, xupap thải mở.
+C. từ ĐCD lên ĐCT, hai xupap đóng.
+D. đứng yên.
+Lời giải: Kì nạp.
+
+Câu 11. Xupap thải mở sớm trước ĐCD nhằm
+*A. thải khí cháy ra sạch hơn.
+B. nạp thêm hoà khí.
+C. tăng áp suất nén.
+D. đánh lửa.
+Lời giải: Góc mở sớm xupap thải.
+
+Câu 12. Bầu lọc dầu bị tắc có thể làm
+*A. giảm lưu lượng dầu bôi trơn (van an toàn mở, dầu không được lọc).
+B. tăng công suất.
+C. giảm tiêu hao xăng.
+D. tăng tuổi thọ động cơ.
+Lời giải: Ảnh hưởng của lọc dầu tắc.
+
+Câu 13. Cơ cấu lái biến chuyển động quay của vô lăng thành
+*A. chuyển động xoay của bánh xe dẫn hướng.
+B. chuyển động quay của động cơ.
+C. chuyển động của pít-tông.
+D. chuyển động của phanh.
+Lời giải: Chức năng cơ cấu lái.
+
+Câu 14. Công nghệ điện – hoá được ứng dụng trong
+*A. ắc quy, pin, mạ điện.
+B. quạt điện.
+C. bóng đèn sợi đốt.
+D. máy bơm.
+Lời giải: Chuyển hoá điện – hoá.
+
+Câu 15. Tải ba pha đối xứng có công suất tổng 6 kW, nối sao vào lưới 380/220 V (cos φ = 1). Dòng điện dây xấp xỉ
+A. 27 A.
+*B. 9,1 A.
+C. 15,8 A.
+D. 5,3 A.
+Lời giải: P_p = 2 kW; I = 2000/220 ≈ 9,1 A.
+
+Câu 16. Máy phát điện xoay chiều ba pha trong nhà máy điện có
+*A. ba cuộn dây stato đặt lệch nhau 120°.
+B. một cuộn dây.
+C. không có rôto.
+D. chỉ có nam châm vĩnh cửu nhỏ.
+Lời giải: Cấu tạo máy phát ba pha.
+
+Câu 17. Đồng hồ đo điện trở cách điện (mêgôm mét) dùng để
+*A. kiểm tra chất lượng cách điện của thiết bị, dây dẫn.
+B. đo nhiệt độ.
+C. đo khối lượng.
+D. đo tần số âm thanh.
+Lời giải: Công dụng mêgôm mét.
+
+Câu 18. Cách nào giúp tiết kiệm điện khi đun nước?
+*A. Đun vừa đủ lượng nước cần dùng.
+B. Đun đầy ấm rồi đổ bớt.
+C. Đun nhiều lần trong ngày.
+D. Để ấm cắm điện sau khi sôi.
+Lời giải: Tiết kiệm khi đun.
+
+Câu 19. Cuộn cảm 10 mH bằng
+*A. 0,01 H.
+B. 10 H.
+C. 0,1 H.
+D. 0,001 H.
+Lời giải: m = 10⁻³.
+
+Câu 20. Thạch anh trong mạch vi điều khiển dùng để
+*A. tạo xung nhịp ổn định.
+B. chỉnh lưu.
+C. khuếch đại âm thanh.
+D. cách điện.
+Lời giải: Bộ dao động thạch anh.
+
+Câu 21. Mạch khuếch đại không đảo có R₁ = 2 kΩ, R_ht = 18 kΩ thì hệ số khuếch đại bằng
+A. 9.
+*B. 10.
+C. −9.
+D. 11.
+Lời giải: 1 + 18/2 = 10.
+
+Câu 22. Biểu thức A + A·B rút gọn được
+*A. A.
+B. B.
+C. A·B.
+D. 1.
+Lời giải: Luật hấp thụ.
+
+Câu 23. IC 7432 chứa
+*A. bốn cổng OR hai đầu vào.
+B. bốn cổng AND.
+C. sáu cổng NOT.
+D. một bộ đếm.
+Lời giải: IC logic 7432.
+
+Câu 24. Khi dùng Arduino điều khiển động cơ DC, người ta thường dùng module
+*A. cầu H (ví dụ L298N).
+B. LCD.
+C. cảm biến nhiệt.
+D. micro.
+Lời giải: Điều khiển chiều và tốc độ động cơ.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về an toàn lao động trong xưởng cơ khí:
+a) Phải sắp xếp nơi làm việc gọn gàng. (Đ)
+b) Phải biết vị trí công tắc dừng khẩn cấp của máy. (Đ)
+c) Có thể dùng tay gạt phoi khi máy đang chạy. (S)
+d) Đeo kính bảo hộ khi gia công tạo phoi, tia lửa. (Đ)
+Lời giải:
+**a) Đúng.** Nơi làm việc an toàn.
+**b) Đúng.** Xử lí sự cố.
+**c) Sai.** Dùng móc, chổi khi máy dừng.
+**d) Đúng.** Bảo vệ mắt.
+
+Câu 2. Về động cơ nhiều xi lanh:
+a) Động cơ nhiều xi lanh chạy êm hơn động cơ một xi lanh. (Đ)
+b) Các xi lanh nổ theo thứ tự nhất định. (Đ)
+c) Tất cả các xi lanh nổ cùng lúc để tăng công suất. (S)
+d) Dung tích động cơ bằng tổng thể tích công tác các xi lanh. (Đ)
+Lời giải:
+**a) Đúng.** Lực phân bố đều.
+**b) Đúng.** Thứ tự nổ, ví dụ 1-3-4-2.
+**c) Sai.** Nổ lệch pha nhau.
+**d) Đúng.** Định nghĩa dung tích.
+
+Câu 3. Về hệ thống điện gia đình 220 V:
+a) Aptomat cần chọn phù hợp với tổng công suất thiết bị. (Đ)
+b) Dây dẫn chính có tiết diện lớn hơn dây nhánh. (Đ)
+c) Có thể thay dây chì cầu chì bằng dây đồng to để khỏi đứt. (S)
+d) Thiết bị chống giật giúp bảo vệ người khi có dòng rò. (Đ)
+Lời giải:
+**a) Đúng.** Chọn aptomat.
+**b) Đúng.** Dây chính chịu dòng tổng.
+**c) Sai.** Mất tác dụng bảo vệ, nguy cơ cháy.
+**d) Đúng.** Vai trò RCD.
+
+Câu 4. Về bộ cộng bán phần (half adder) với đầu vào A, B:
+a) Tổng S = A ⊕ B. (Đ)
+b) Số nhớ C = A·B. (Đ)
+c) Khi A = 1, B = 1 thì S = 1. (S)
+d) Khi A = 1, B = 1 thì C = 1. (Đ)
+Lời giải:
+**a) Đúng.** Tổng là XOR.
+**b) Đúng.** Số nhớ là AND.
+**c) Sai.** 1 ⊕ 1 = 0.
+**d) Đúng.** 1·1 = 1.
