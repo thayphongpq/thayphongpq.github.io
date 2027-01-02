@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 17
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong hệ thống kĩ thuật của máy bơm nước, đầu ra là
+A. điện năng.
+*B. dòng nước được bơm lên.
+C. công tắc.
+D. dây dẫn.
+Lời giải: Đầu vào điện năng; đầu ra là nước được bơm.
+
+Câu 2. Công nghệ sản xuất điện năng nào sau đây KHÔNG dùng máy phát điện quay?
+A. Nhiệt điện.
+B. Thuỷ điện.
+C. Điện gió.
+*D. Điện mặt trời dùng pin quang điện.
+Lời giải: Pin quang điện tạo điện trực tiếp.
+
+Câu 3. Hình chiếu cạnh có hướng chiếu
+A. từ trước tới.
+B. từ trên xuống.
+*C. từ trái sang.
+D. từ sau ra.
+Lời giải: Hình chiếu cạnh nhìn từ trái sang.
+
+Câu 4. Bản vẽ mặt bằng tổng thể (bản vẽ xây dựng) thể hiện
+*A. vị trí các công trình, đường đi, cây xanh trên khu đất.
+B. cấu tạo chi tiết bu lông.
+C. sơ đồ mạch điện tử.
+D. quy trình gia công.
+Lời giải: Mặt bằng tổng thể cho cái nhìn toàn khu đất.
+
+Câu 5. Khi thiết kế bàn học cho học sinh, yếu tố nhân trắc quyết định
+A. màu sơn bàn.
+*B. chiều cao mặt bàn, kích thước phù hợp tầm vóc học sinh.
+C. giá bán.
+D. tên thương hiệu.
+Lời giải: Kích thước phù hợp cơ thể người dùng.
+
+Câu 6. Sợi carbon thường dùng làm vật liệu cốt trong composite vì
+*A. rất bền và nhẹ.
+B. dẫn điện kém nhất.
+C. rất nặng.
+D. dễ tan trong nước.
+Lời giải: Tỉ số độ bền/khối lượng rất cao.
+
+Câu 7. Phôi đúc, phôi rèn, phôi cán là các loại phôi được tạo ra từ
+*A. các phương pháp gia công tạo phôi (đúc, gia công áp lực).
+B. máy in 3D.
+C. mạch điện tử.
+D. phần mềm CAD.
+Lời giải: Các phương pháp chế tạo phôi.
+
+Câu 8. Trong sản xuất cơ khí, kiểm tra chất lượng sản phẩm nhằm
+A. tăng số lượng phế phẩm.
+*B. phát hiện sản phẩm không đạt yêu cầu kĩ thuật, đảm bảo chất lượng.
+C. giảm năng suất.
+D. bỏ qua sai số.
+Lời giải: Vai trò của kiểm tra chất lượng.
+
+Câu 9. Máy nào sau đây thuộc cơ khí động lực?
+A. Máy tiện.
+*B. Máy kéo nông nghiệp.
+C. Máy in.
+D. Máy tính.
+Lời giải: Máy kéo có động cơ sinh công để di chuyển và kéo.
+
+Câu 10. Nhiên liệu của động cơ diesel là
+A. xăng.
+*B. dầu diesel (dầu điêzen).
+C. than đá.
+D. điện.
+Lời giải: Động cơ diesel dùng dầu diesel.
+
+Câu 11. Trục khuỷu quay được nhờ nhận lực từ
+A. bánh đà ở mọi kì.
+*B. pít-tông qua thanh truyền trong kì cháy – giãn nở.
+C. bugi.
+D. két nước.
+Lời giải: Kì sinh công đẩy pít-tông, làm quay trục khuỷu.
+
+Câu 12. Hệ thống nhiên liệu của động cơ xăng dùng bộ chế hoà khí có nhiệm vụ
+*A. hoà trộn xăng với không khí thành hỗn hợp theo tỉ lệ phù hợp.
+B. làm mát nhiên liệu.
+C. đánh lửa.
+D. bơm dầu bôi trơn.
+Lời giải: Bộ chế hoà khí tạo hỗn hợp xăng – không khí.
+
+Câu 13. Bộ phận nào của ô tô chuyển mô men xoắn từ hộp số tới cầu chủ động khi khoảng cách giữa chúng thay đổi?
+A. Li hợp.
+*B. Truyền lực các đăng.
+C. Bánh đà.
+D. Vô lăng.
+Lời giải: Trục các đăng có khớp cho phép góc và chiều dài thay đổi.
+
+Câu 14. Sau khi đi qua vũng nước sâu, tác dụng phanh có thể kém vì
+A. lốp bị mòn.
+*B. má phanh và đĩa/trống phanh bị ướt làm giảm hệ số ma sát.
+C. dầu phanh bốc cháy.
+D. ắc quy hết điện.
+Lời giải: Nên rà phanh nhẹ cho khô.
+
+Câu 15. Mạch điện ba pha được sử dụng trong truyền tải vì
+*A. tiết kiệm dây dẫn hơn so với truyền tải cùng công suất bằng nhiều mạch một pha.
+B. không cần máy biến áp.
+C. không có hao phí.
+D. chỉ cần một dây.
+Lời giải: Ưu điểm kinh tế của hệ ba pha.
+
+Câu 16. Trong hệ thống điện quốc gia, trung tâm điều độ có vai trò
+A. sản xuất điện năng.
+*B. điều khiển, phối hợp vận hành các nhà máy và lưới điện để cân bằng cung – cầu.
+C. bán thiết bị điện.
+D. đo điện năng từng hộ.
+Lời giải: Điều độ hệ thống điện.
+
+Câu 17. Mạch điện điều khiển đèn bằng cảm biến chuyển động hoạt động theo nguyên tắc
+A. đèn sáng liên tục.
+*B. cảm biến phát hiện người chuyển động thì đóng mạch cho đèn sáng, sau một thời gian không có người thì tắt.
+C. chỉ bật bằng tay.
+D. đèn sáng khi có ánh nắng mạnh.
+Lời giải: Tự động bật tắt theo sự có mặt của người.
+
+Câu 18. Để giảm tiêu thụ điện của tủ lạnh, nên
+*A. hạn chế mở cửa tủ lâu, không để thức ăn nóng vào tủ, đặt tủ nơi thoáng.
+B. để tủ sát bếp nấu.
+C. mở cửa tủ thường xuyên.
+D. chỉnh nhiệt độ thấp nhất.
+Lời giải: Giảm nhiệt lượng tủ phải lấy đi.
+
+Câu 19. Điện trở nhiệt (thermistor) có trị số
+A. không đổi theo nhiệt độ.
+*B. thay đổi theo nhiệt độ, dùng làm cảm biến nhiệt.
+C. thay đổi theo ánh sáng.
+D. thay đổi theo âm thanh.
+Lời giải: Thermistor NTC, PTC.
+
+Câu 20. Transistor có thể làm khoá điện tử điều khiển rơ le vì
+A. transistor tạo ra điện năng.
+*B. dòng nhỏ ở cực B điều khiển được dòng lớn hơn qua cực C – E.
+C. transistor là tụ điện.
+D. transistor không cần nguồn.
+Lời giải: Tính khuếch đại dòng của transistor.
+
+Câu 21. Mạch khuếch đại đảo có R_ht = R_1 thì hệ số khuếch đại bằng
+*A. −1 (mạch đảo dấu).
+B. 1.
+C. 0.
+D. 2.
+Lời giải: K = −R_ht/R_1 = −1.
+
+Câu 22. Tín hiệu số 8 bit có thể biểu diễn bao nhiêu giá trị khác nhau?
+A. 8.
+B. 16.
+C. 128.
+*D. 256.
+Lời giải: 2⁸ = 256.
+
+Câu 23. Cổng logic XOR có thể dùng để
+*A. so sánh hai bit có khác nhau hay không.
+B. khuếch đại tín hiệu.
+C. chỉnh lưu dòng điện.
+D. lưu trữ dữ liệu.
+Lời giải: XOR = 1 khi hai bit khác nhau.
+
+Câu 24. Vi điều khiển đọc tín hiệu từ nút nhấn thông qua
+*A. chân vào số (digital input).
+B. chân PWM xuất ra.
+C. chân nguồn 5 V.
+D. chân GND.
+Lời giải: Nút nhấn cho hai trạng thái nên đọc bằng chân số.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vẽ kĩ thuật có máy tính trợ giúp:
+a) Phần mềm CAD giúp vẽ nhanh, chính xác, dễ sửa. (Đ)
+b) Bản vẽ CAD có thể in ra hoặc chuyển sang máy CNC, máy in 3D. (Đ)
+c) Vẽ bằng máy tính không cần tuân theo tiêu chuẩn bản vẽ kĩ thuật. (S)
+d) Có thể dựng mô hình 3D rồi xuất ra các hình chiếu 2D. (Đ)
+Lời giải:
+**a) Đúng.** Ưu điểm của CAD.
+**b) Đúng.** Liên kết CAD/CAM.
+**c) Sai.** Bản vẽ vẫn phải theo tiêu chuẩn.
+**d) Đúng.** Chức năng của phần mềm CAD 3D.
+
+Câu 2. Về hệ thống lái và phanh:
+a) Hệ thống lái trợ lực điện dùng động cơ điện hỗ trợ đánh lái. (Đ)
+b) Phanh tang trống dùng guốc phanh ép vào mặt trong trống phanh. (Đ)
+c) Hệ thống phanh chỉ có nhiệm vụ làm xe chạy nhanh hơn. (S)
+d) Dầu phanh cần kiểm tra, thay định kì theo hướng dẫn. (Đ)
+Lời giải:
+**a) Đúng.** Trợ lực điện (EPS).
+**b) Đúng.** Nguyên lí phanh tang trống.
+**c) Sai.** Phanh làm giảm tốc, dừng, giữ xe.
+**d) Đúng.** Dầu phanh hút ẩm theo thời gian.
+
+Câu 3. Cho mạch chỉnh lưu nửa chu kì: nguồn xoay chiều biên độ 10 V, diode silic, tải R.
+a) Điện áp cực đại trên tải xấp xỉ 9,3 V. (Đ)
+b) Trong nửa chu kì âm, diode phân cực ngược, không có dòng qua tải. (Đ)
+c) Tần số gợn của điện áp ra là 100 Hz khi nguồn 50 Hz. (S)
+d) Thêm tụ lọc song song với tải làm điện áp ra bằng phẳng hơn. (Đ)
+Lời giải:
+**a) Đúng.** 10 − 0,7 = 9,3 V.
+**b) Đúng.** Diode chỉ dẫn một chiều.
+**c) Sai.** Nửa chu kì: mỗi chu kì một xung → 50 Hz.
+**d) Đúng.** Tác dụng của tụ lọc.
+
+Câu 4. Về an toàn và tiết kiệm điện trong gia đình:
+a) Nên tắt đèn, quạt khi ra khỏi phòng. (Đ)
+b) Dùng ổ cắm chất lượng kém, lỏng chân có thể gây phát nhiệt, cháy. (Đ)
+c) Có thể chạm tay ướt vào công tắc vì công tắc có vỏ nhựa. (S)
+d) Lắp thiết bị chống dòng rò giúp bảo vệ người khi có rò điện. (Đ)
+Lời giải:
+**a) Đúng.** Thói quen tiết kiệm.
+**b) Đúng.** Tiếp xúc kém sinh nhiệt.
+**c) Sai.** Nước có thể lọt vào, gây điện giật.
+**d) Đúng.** Tác dụng của RCD.
