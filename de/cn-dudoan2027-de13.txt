@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 13
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ nano làm việc với vật liệu có kích thước cỡ
+A. milimét.
+B. micromét.
+*C. nanomét (10⁻⁹ m).
+D. centimét.
+Lời giải: Công nghệ nano xử lí vật liệu ở kích thước 1–100 nm.
+
+Câu 2. CNC là viết tắt của
+A. Computer Network Control.
+*B. Computer Numerical Control – điều khiển số bằng máy tính.
+C. Central Nuclear Center.
+D. Cable Network Connection.
+Lời giải: Máy CNC gia công theo chương trình số.
+
+Câu 3. Khi đánh giá một chiếc máy khoan cầm tay, tiêu chí "kinh tế" quan tâm đến
+A. màu sắc.
+*B. giá mua, chi phí sử dụng, bảo trì.
+C. số lượng nút bấm.
+D. tên nhà sản xuất.
+Lời giải: Tiêu chí kinh tế là chi phí.
+
+Câu 4. Nét liền mảnh trên bản vẽ dùng để vẽ
+*A. đường kích thước, đường gióng, đường gạch mặt cắt.
+B. cạnh thấy.
+C. cạnh khuất.
+D. đường tâm.
+Lời giải: Nét liền mảnh cho đường kích thước, gióng, gạch mặt cắt.
+
+Câu 5. Trong quy trình thiết kế kĩ thuật, việc "tìm hiểu tổng quan" nhằm
+A. sản xuất hàng loạt ngay.
+*B. thu thập thông tin về vấn đề, sản phẩm đã có để đề xuất giải pháp phù hợp.
+C. bán sản phẩm.
+D. đóng gói sản phẩm.
+Lời giải: Bước tìm hiểu giúp tránh trùng lặp, học hỏi giải pháp cũ.
+
+Câu 6. Hợp kim nhớ hình là ví dụ của
+A. vật liệu kim loại thông thường.
+*B. vật liệu thông minh (vật liệu mới).
+C. chất dẻo nhiệt.
+D. gốm truyền thống.
+Lời giải: Có thể trở lại hình dạng ban đầu khi được nung nóng.
+
+Câu 7. Dụng cụ đo thường dùng để kiểm tra kích thước chi tiết sau khi tiện với độ chính xác 0,02–0,05 mm là
+A. thước dây.
+*B. thước cặp.
+C. thước đo góc.
+D. ê ke.
+Lời giải: Thước cặp đo đường kính, chiều dài với độ chính xác 0,02–0,05 mm.
+
+Câu 8. Tự động hoá sản xuất giúp
+*A. tăng năng suất, chất lượng đồng đều, giảm lao động nặng nhọc, độc hại.
+B. tăng số công nhân làm việc thủ công.
+C. giảm chất lượng sản phẩm.
+D. làm tăng tai nạn lao động.
+Lời giải: Lợi ích chính của tự động hoá.
+
+Câu 9. Theo số kì, động cơ đốt trong được chia thành
+A. động cơ xăng và diesel.
+*B. động cơ 2 kì và 4 kì.
+C. động cơ thẳng hàng và chữ V.
+D. động cơ làm mát bằng nước và không khí.
+Lời giải: Phân loại theo số hành trình pít-tông trong một chu trình.
+
+Câu 10. Bugi được lắp ở
+A. cacte.
+*B. nắp máy, đầu cực nằm trong buồng cháy.
+C. két nước.
+D. hộp số.
+Lời giải: Bugi bắt vào nắp máy, điện cực vào buồng cháy.
+
+Câu 11. Xupap nạp thường có đường kính nấm lớn hơn xupap thải để
+*A. nạp được nhiều khí hơn, tăng hiệu quả nạp.
+B. tiết kiệm vật liệu.
+C. dễ phân biệt.
+D. giảm áp suất buồng cháy.
+Lời giải: Khí nạp có áp suất thấp, cần tiết diện lớn để nạp đầy.
+
+Câu 12. Bộ phận nào của ô tô giúp giảm rung, xóc truyền lên thân xe?
+A. Hệ thống lái.
+*B. Hệ thống treo.
+C. Hộp số.
+D. Li hợp.
+Lời giải: Hệ thống treo đàn hồi, giảm chấn.
+
+Câu 13. Khoảng cách an toàn giữa hai ô tô khi chạy trên đường phụ thuộc chủ yếu vào
+A. màu sơn xe.
+*B. tốc độ xe, điều kiện mặt đường và thời tiết.
+C. số chỗ ngồi.
+D. loại nhiên liệu.
+Lời giải: Tốc độ càng cao, đường trơn thì cần khoảng cách càng lớn.
+
+Câu 14. Cách nối nguồn ba pha thành hình sao là
+*A. nối ba điểm cuối của ba cuộn dây với nhau thành điểm trung tính.
+B. nối điểm đầu cuộn này với điểm cuối cuộn kia thành vòng kín.
+C. nối song song ba cuộn dây.
+D. chỉ dùng một cuộn dây.
+Lời giải: Ba điểm cuối chụm lại thành điểm trung tính; nối vòng là tam giác.
+
+Câu 15. Một động cơ ba pha có ghi Δ/Y – 220/380 V. Khi lưới có điện áp dây 380 V thì động cơ phải nối
+A. tam giác.
+*B. sao.
+C. song song.
+D. không mắc được.
+Lời giải: Mỗi cuộn chịu 220 V; lưới 380 V thì nối sao để U_p = 220 V.
+
+Câu 16. Trong nhà máy nhiệt điện, lò hơi có nhiệm vụ
+*A. đốt nhiên liệu để đun nước thành hơi có nhiệt độ, áp suất cao.
+B. biến cơ năng thành điện năng.
+C. hạ điện áp.
+D. làm mát tuabin.
+Lời giải: Lò hơi tạo hơi nước quay tuabin.
+
+Câu 17. Tủ động lực trong xưởng sản xuất cấp điện cho
+A. đèn chiếu sáng.
+*B. các động cơ, máy móc.
+C. máy tính văn phòng.
+D. ổ cắm điện thoại.
+Lời giải: Tủ động lực cho thiết bị công suất lớn.
+
+Câu 18. Để tiết kiệm điện, nên chọn đồ dùng điện
+A. có công suất lớn hơn nhu cầu nhiều lần.
+*B. có nhãn năng lượng hiệu suất cao và công suất phù hợp nhu cầu.
+C. cũ, đã qua sử dụng lâu năm.
+D. không có nhãn năng lượng.
+Lời giải: Thiết bị hiệu suất cao, phù hợp giúp tiết kiệm.
+
+Câu 19. Linh kiện điện tử nào có khả năng tích trữ năng lượng điện trường?
+A. Điện trở.
+*B. Tụ điện.
+C. Diode.
+D. Cầu chì.
+Lời giải: Tụ điện tích điện giữa hai bản cực.
+
+Câu 20. Hệ số khuếch đại dòng điện của transistor thường kí hiệu là
+A. R.
+*B. β (hoặc h_FE).
+C. C.
+D. L.
+Lời giải: I_C = β·I_B.
+
+Câu 21. Tín hiệu điện từ micro khi nói là tín hiệu
+*A. tương tự.
+B. số.
+C. một chiều không đổi.
+D. xung vuông.
+Lời giải: Biến thiên liên tục theo âm thanh.
+
+Câu 22. Trong mạch báo cháy, muốn chuông kêu khi có khói HOẶC nhiệt độ cao HOẶC nhấn nút khẩn, dùng
+A. cổng AND ba đầu vào.
+*B. cổng OR ba đầu vào.
+C. cổng NOT.
+D. cổng XOR ba đầu vào.
+Lời giải: OR: chỉ cần một đầu vào bằng 1.
+
+Câu 23. Lệnh digitalRead(2) trong Arduino dùng để
+A. xuất mức cao ra chân 2.
+*B. đọc mức logic (HIGH/LOW) ở chân số 2.
+C. đọc giá trị tương tự 0–1023.
+D. tạo trễ 2 ms.
+Lời giải: digitalRead đọc trạng thái chân số.
+
+Câu 24. Công cụ lập trình bo mạch Arduino phổ biến là
+A. Microsoft Word.
+*B. Arduino IDE (hoặc lập trình kéo thả khối như mBlock).
+C. Photoshop.
+D. Excel.
+Lời giải: Arduino IDE dùng ngôn ngữ C/C++.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ phổ biến:
+a) Đúc là phương pháp rót kim loại lỏng vào khuôn để tạo vật đúc. (Đ)
+b) Công nghệ điện – quang biến điện năng thành quang năng (ví dụ đèn LED). (Đ)
+c) Công nghệ điện – cơ biến cơ năng thành quang năng. (S)
+d) Hàn là công nghệ nối các chi tiết kim loại. (Đ)
+Lời giải:
+**a) Đúng.** Khái niệm đúc.
+**b) Đúng.** Đèn LED là ví dụ.
+**c) Sai.** Điện – cơ biến điện năng thành cơ năng (động cơ điện).
+**d) Đúng.** Khái niệm hàn.
+
+Câu 2. Một động cơ ba pha có điện trở mỗi cuộn dây tương đương 38 Ω (coi như tải thuần trở), nối sao vào lưới 380/220 V.
+a) Điện áp trên mỗi cuộn xấp xỉ 220 V. (Đ)
+b) Dòng điện pha xấp xỉ 5,8 A. (Đ)
+c) Dòng điện dây xấp xỉ 10 A. (S)
+d) Công suất tiêu thụ xấp xỉ 3,8 kW. (Đ)
+Lời giải:
+**a) Đúng.** Nối sao U_p = 220 V.
+**b) Đúng.** I_p = 220/38 ≈ 5,8 A.
+**c) Sai.** Nối sao I_d = I_p ≈ 5,8 A.
+**d) Đúng.** P = 3 × 220 × 5,79 ≈ 3820 W ≈ 3,8 kW.
+
+Câu 3. Về hệ thống nhiên liệu động cơ xăng phun điện tử:
+a) Vòi phun được điều khiển bởi bộ điều khiển điện tử (ECU). (Đ)
+b) Cảm biến cung cấp thông tin như tốc độ động cơ, nhiệt độ, lượng khí nạp cho ECU. (Đ)
+c) Hệ thống phun xăng điện tử tiêu hao nhiên liệu nhiều hơn bộ chế hoà khí cùng điều kiện. (S)
+d) Bơm xăng đưa xăng từ thùng chứa tới vòi phun. (Đ)
+Lời giải:
+**a) Đúng.** ECU quyết định thời điểm, lượng phun.
+**b) Đúng.** Cảm biến là đầu vào của ECU.
+**c) Sai.** Phun điện tử định lượng chính xác nên tiết kiệm hơn.
+**d) Đúng.** Bơm xăng tạo áp suất cho hệ thống.
+
+Câu 4. Về an toàn điện:
+a) Không dùng tay trần chạm vào dây dẫn điện bị hở. (Đ)
+b) Khi sửa chữa điện cần cắt điện và treo biển báo "Cấm đóng điện". (Đ)
+c) Có thể đứng trên nền nhà ẩm ướt, không mang ủng để sửa điện vì đã ngắt công tắc đèn. (S)
+d) Dùng dụng cụ có tay cầm cách điện khi làm việc với điện. (Đ)
+Lời giải:
+**a) Đúng.** Nguy cơ điện giật.
+**b) Đúng.** Tránh người khác đóng điện bất ngờ.
+**c) Sai.** Ngắt công tắc chưa chắc đã cắt dây pha; phải cắt aptomat, đứng trên vật cách điện khô.
+**d) Đúng.** Dụng cụ cách điện giảm nguy cơ điện giật.
