@@ -3774,8 +3774,8 @@ window.BAI_GIANG = {
    "khoi": [
     {
      "p": {
-      "vi": "Cả lớp giơ thẻ ✔ Đúng hoặc ✘ Sai. Tình huống A: nén khí trong xilanh, nhiệt độ tăng 0,6 °C. Tình huống B: khí giãn đẳng áp ở 3·10⁵ Pa, thể tích tăng 7 lít. Tình huống C: thực hiện công 100 J nén khí, khí toả ra 20 J.",
-      "en": "Show ✔ TRUE or ✘ FALSE. Case A: a gas is compressed in a syringe and its temperature rises by 0.6 °C. Case B: a gas expands at a constant 3×10⁵ Pa and its volume grows by 7 litres. Case C: 100 J of work compresses a gas, and it gives out 20 J of heat."
+      "vi": "Giơ thẻ ✔ Đúng / ✘ Sai. A: nén khí, nhiệt độ tăng 0,6 °C. B: khí giãn đẳng áp ở 3·10⁵ Pa, thể tích tăng 7 lít. C: công 100 J nén khí, khí toả 20 J.",
+      "en": "Show ✔ TRUE or ✘ FALSE. A: a gas is compressed and warms by 0.6 °C. B: a gas expands at 3×10⁵ Pa, its volume grows by 7 litres. C: 100 J of work compresses a gas, which gives out 20 J."
      }
     },
     {
