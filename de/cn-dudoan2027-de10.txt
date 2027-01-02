@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 10
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Ngành nghề nào sau đây thuộc lĩnh vực kĩ thuật điện tử?
+A. Thợ hàn kết cấu thép.
+*B. Kĩ thuật viên sửa chữa thiết bị điện tử dân dụng.
+C. Kĩ sư xây dựng cầu đường.
+D. Thợ mộc.
+Lời giải: Sửa chữa ti vi, điện thoại… thuộc lĩnh vực điện tử.
+
+Câu 2. Dịch vụ nào sau đây là ứng dụng của kĩ thuật điện tử trong đời sống?
+A. Cắt tóc.
+*B. Lắp đặt hệ thống camera giám sát.
+C. Trồng rau.
+D. May mặc thủ công.
+Lời giải: Camera, báo động, mạng là dịch vụ điện tử phổ biến.
+
+Câu 3. Nguồn điện ba pha có U_p = 127 V nối sao. Điện áp dây xấp xỉ
+A. 127 V.
+*B. 220 V.
+C. 380 V.
+D. 73 V.
+Lời giải: U_d = √3 × 127 ≈ 220 V.
+
+Câu 4. Công suất của tải ba pha đối xứng thuần điện trở được tính bằng
+*A. P = 3·U_p·I_p.
+B. P = U_p·I_p.
+C. P = U_d·I_d.
+D. P = 3·U_d·I_d.
+Lời giải: Tổng công suất ba pha bằng 3 lần công suất một pha.
+
+Câu 5. Lưới điện có cấp điện áp 22 kV thuộc
+A. lưới truyền tải siêu cao áp.
+*B. lưới phân phối trung áp.
+C. mạng điện hạ áp sinh hoạt.
+D. mạng điện một chiều.
+Lời giải: 22 kV là cấp trung áp của lưới phân phối.
+
+Câu 6. Để truyền tải điện năng đi xa, người ta dùng máy biến áp tăng áp đặt ở
+*A. đầu đường dây (gần nhà máy điện).
+B. cuối đường dây, gần hộ dùng.
+C. trong từng thiết bị điện.
+D. giữa hai bóng đèn.
+Lời giải: Tăng áp ở đầu đường dây để giảm hao phí.
+
+Câu 7. Thiết bị nào thường có trong tủ điện tổng của hộ gia đình?
+A. Bóng đèn LED.
+*B. Aptomat tổng và các aptomat nhánh, thiết bị chống dòng rò.
+C. Quạt trần.
+D. Máy bơm nước.
+Lời giải: Tủ điện chứa thiết bị đóng cắt, bảo vệ.
+
+Câu 8. Dây dẫn điện của mạch ổ cắm công suất lớn (bếp từ, bình nóng lạnh) nên có tiết diện
+A. nhỏ hơn dây mạch đèn.
+*B. lớn hơn dây mạch đèn để chịu dòng điện lớn.
+C. bằng dây tín hiệu điện thoại.
+D. không quan trọng.
+Lời giải: Dòng lớn cần dây tiết diện lớn để không quá nhiệt.
+
+Câu 9. Biện pháp nào KHÔNG giúp đảm bảo an toàn điện?
+A. Nối đất vỏ thiết bị kim loại.
+B. Dùng thiết bị chống dòng rò.
+*C. Dùng dây đồng thay dây chảy cầu chì.
+D. Sửa chữa điện khi đã cắt nguồn.
+Lời giải: Thay dây chảy bằng dây đồng làm mất tác dụng bảo vệ của cầu chì.
+
+Câu 10. Đèn LED 12 W thay cho đèn huỳnh quang 40 W, dùng 8 giờ/ngày. Điện năng tiết kiệm được trong 30 ngày là
+A. 3,36 kWh.
+*B. 6,72 kWh.
+C. 9,6 kWh.
+D. 2,88 kWh.
+Lời giải: (40 − 12) × 8 × 30 = 6720 Wh = 6,72 kWh.
+
+Câu 11. Cuộn cảm thường được dùng trong
+A. mạch chỉnh lưu để tạo dòng xoay chiều.
+*B. mạch lọc, mạch cộng hưởng, biến áp.
+C. mạch đếm nhị phân.
+D. cảm biến ánh sáng.
+Lời giải: Cuộn cảm cản trở dòng xoay chiều, dùng trong lọc, cộng hưởng.
+
+Câu 12. Diode Zener trong mạch ổn áp được mắc
+A. phân cực thuận.
+*B. phân cực ngược, làm việc ở vùng điện áp đánh thủng.
+C. nối tiếp với tụ điện.
+D. không cần mắc với điện trở.
+Lời giải: Zener mắc ngược để giữ điện áp ổn định bằng điện áp đánh thủng.
+
+Câu 13. Transistor PNP khác NPN ở chỗ
+*A. chiều dòng điện và cực tính điện áp phân cực ngược nhau.
+B. PNP không có cực gốc.
+C. PNP chỉ dùng cho mạch số.
+D. PNP có bốn cực.
+Lời giải: Hai loại có cấu tạo bán dẫn ngược nhau nên phân cực ngược nhau.
+
+Câu 14. Tín hiệu ra của mạch khuếch đại đảo lệch pha so với tín hiệu vào
+A. 0°.
+B. 90°.
+*C. 180°.
+D. 120°.
+Lời giải: Khuếch đại đảo: ngược pha 180°.
+
+Câu 15. Bảng chân lí có Y = 1 chỉ khi A = 0 và B = 0. Đây là cổng
+A. AND.
+B. NAND.
+*C. NOR.
+D. XOR.
+Lời giải: NOR = NOT(A + B) chỉ bằng 1 khi A = B = 0.
+
+Câu 16. Biểu thức Y = NOT(A·B) là của cổng
+A. AND.
+*B. NAND.
+C. OR.
+D. NOR.
+Lời giải: NAND là AND đảo.
+
+Câu 17. Thanh ghi trong điện tử số dùng để
+*A. lưu trữ tạm thời một nhóm bit dữ liệu.
+B. khuếch đại tín hiệu âm thanh.
+C. chỉnh lưu dòng điện.
+D. đo nhiệt độ.
+Lời giải: Thanh ghi gồm nhiều flip-flop lưu nhiều bit.
+
+Câu 18. Trong vi điều khiển, bộ nhớ Flash (ROM) dùng để
+*A. lưu chương trình, không mất khi tắt nguồn.
+B. lưu dữ liệu tạm thời, mất khi tắt nguồn.
+C. tạo xung nhịp.
+D. chuyển đổi tương tự – số.
+Lời giải: Chương trình nạp vào Flash; RAM lưu dữ liệu tạm.
+
+Câu 19. Cơ cấu phân phối khí dùng xupap đặt (xupap bố trí ở thân máy) và xupap treo (ở nắp máy). Động cơ hiện đại thường dùng
+A. xupap đặt.
+*B. xupap treo.
+C. không dùng xupap.
+D. van trượt.
+Lời giải: Xupap treo cho buồng cháy gọn, nạp thải tốt.
+
+Câu 20. Hệ thống nhiên liệu của động cơ diesel có bộ phận tạo áp suất rất cao để phun nhiên liệu là
+A. bugi.
+*B. bơm cao áp.
+C. bộ chế hoà khí.
+D. két nước.
+Lời giải: Bơm cao áp đưa nhiên liệu tới vòi phun với áp suất cao.
+
+Câu 21. Hệ thống truyền lực trên ô tô dẫn động một cầu có thứ tự
+*A. động cơ → li hợp → hộp số → truyền lực các đăng → truyền lực chính và vi sai → bán trục → bánh xe.
+B. động cơ → bánh xe → hộp số → li hợp.
+C. hộp số → động cơ → li hợp → bánh xe.
+D. động cơ → phanh → lốp.
+Lời giải: Đúng trình tự truyền mô men.
+
+Câu 22. Robot cộng tác (cobot) trong nhà máy thông minh có đặc điểm
+A. phải đặt trong lồng kín, tách biệt hoàn toàn con người.
+*B. làm việc an toàn bên cạnh con người nhờ cảm biến và điều khiển lực.
+C. không lập trình được.
+D. chỉ dùng trong nông nghiệp.
+Lời giải: Cobot có cảm biến để dừng khi va chạm người.
+
+Câu 23. Mặt cắt trên bản vẽ được kẻ gạch bằng
+A. nét liền đậm thẳng đứng.
+*B. nét liền mảnh nghiêng 45°.
+C. nét đứt.
+D. nét gạch chấm.
+Lời giải: Quy ước kẻ gạch mặt cắt.
+
+Câu 24. Trong thiết kế kĩ thuật, nguyên tắc tối ưu hướng tới
+A. dùng càng nhiều vật liệu càng tốt.
+*B. đạt chức năng yêu cầu với chi phí, vật liệu, năng lượng hợp lí nhất.
+C. làm sản phẩm thật phức tạp.
+D. bỏ qua yếu tố môi trường.
+Lời giải: Tối ưu là cân bằng chức năng và chi phí.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Tải ba pha đối xứng nối sao, mỗi pha có điện trở 11 Ω, mắc vào lưới 380/220 V.
+a) Điện áp đặt lên mỗi pha tải là 220 V. (Đ)
+b) Dòng điện pha là 20 A. (Đ)
+c) Dòng điện dây là 34,6 A. (S)
+d) Công suất tiêu thụ của tải là 13,2 kW. (Đ)
+Lời giải:
+**a) Đúng.** Nối sao U_p = 380/√3 ≈ 220 V.
+**b) Đúng.** I_p = 220/11 = 20 A.
+**c) Sai.** Nối sao I_d = I_p = 20 A.
+**d) Đúng.** P = 3 × 220 × 20 = 13 200 W.
+
+Câu 2. Một mạch chỉnh lưu cầu có tụ lọc cấp điện cho tải.
+a) Tụ lọc được mắc song song với tải. (Đ)
+b) Tăng điện dung tụ lọc thì điện áp ra càng phẳng (độ gợn nhỏ hơn). (Đ)
+c) Nếu mắc ngược cực tính tụ hoá, tụ vẫn làm việc bình thường lâu dài. (S)
+d) Khi tải tiêu thụ dòng lớn hơn, độ gợn điện áp ra tăng. (Đ)
+Lời giải:
+**a) Đúng.** Tụ lọc mắc song song.
+**b) Đúng.** Tụ lớn xả chậm hơn nên điện áp ít sụt.
+**c) Sai.** Tụ hoá mắc ngược có thể hỏng, phồng, nổ.
+**d) Đúng.** Dòng tải lớn làm tụ xả nhanh hơn.
+
+Câu 3. Về động cơ đốt trong 4 kì:
+a) Trong kì nạp của động cơ diesel, xi lanh được nạp không khí sạch. (Đ)
+b) Trong kì nạp của động cơ xăng phun xăng gián tiếp, xi lanh được nạp hỗn hợp xăng – không khí. (Đ)
+c) Kì nén làm áp suất và nhiệt độ trong xi lanh giảm. (S)
+d) Trục khuỷu nhận lực từ pít-tông qua thanh truyền trong kì cháy – giãn nở. (Đ)
+Lời giải:
+**a) Đúng.** Diesel nạp không khí, nhiên liệu phun vào cuối kì nén.
+**b) Đúng.** Xăng hoà trộn ở đường nạp.
+**c) Sai.** Kì nén làm áp suất và nhiệt độ tăng.
+**d) Đúng.** Khí cháy đẩy pít-tông, qua thanh truyền làm quay trục khuỷu.
+
+Câu 4. Về thiết kế mạch điện điều khiển trong gia đình:
+a) Sơ đồ nguyên lí giúp hiểu nguyên lí làm việc của mạch. (Đ)
+b) Sơ đồ lắp đặt dùng để dự trù vật liệu và lắp đặt thực tế. (Đ)
+c) Có thể lắp công tắc trên dây trung tính để tiết kiệm dây. (S)
+d) Sau khi lắp đặt, cần kiểm tra mạch trước khi đóng điện vận hành. (Đ)
+Lời giải:
+**a) Đúng.** Đó là vai trò của sơ đồ nguyên lí.
+**b) Đúng.** Sơ đồ lắp đặt thể hiện vị trí, đường dây.
+**c) Sai.** Công tắc phải lắp trên dây pha để an toàn.
+**d) Đúng.** Kiểm tra thông mạch, cách điện trước khi cấp điện.
