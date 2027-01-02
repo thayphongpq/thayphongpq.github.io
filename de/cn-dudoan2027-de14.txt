@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 14
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Một trong những tác động tiêu cực của công nghệ đối với xã hội là
+A. tăng năng suất lao động.
+*B. một số công việc giản đơn bị máy móc thay thế, gây mất việc làm.
+C. cải thiện chăm sóc sức khoẻ.
+D. thuận tiện liên lạc.
+Lời giải: Tự động hoá có thể làm giảm việc làm giản đơn.
+
+Câu 2. Internet vạn vật (IoT) là
+*A. mạng kết nối các thiết bị, đồ vật với Internet để thu thập, trao đổi dữ liệu và điều khiển.
+B. mạng điện thoại bàn.
+C. một loại vật liệu mới.
+D. một loại động cơ.
+Lời giải: Khái niệm IoT.
+
+Câu 3. Tỉ lệ 2 : 1 trên bản vẽ là tỉ lệ
+A. thu nhỏ.
+B. nguyên hình.
+*C. phóng to.
+D. không hợp lệ.
+Lời giải: Hình vẽ lớn gấp 2 lần vật thật.
+
+Câu 4. Hình chiếu phối cảnh một điểm tụ có đặc điểm
+*A. mặt tranh song song với một mặt của vật thể, các đường song song chiều sâu hội tụ về một điểm.
+B. có hai điểm tụ nằm trên đường chân trời.
+C. các đường song song vẫn song song trên hình vẽ.
+D. dùng phép chiếu vuông góc.
+Lời giải: Đặc điểm phối cảnh một điểm tụ.
+
+Câu 5. Nguyên tắc bảo vệ môi trường trong thiết kế kĩ thuật yêu cầu
+A. chọn vật liệu rẻ nhất, bất kể độc hại.
+*B. ưu tiên vật liệu thân thiện, tiết kiệm năng lượng, dễ tái chế.
+C. không quan tâm đến rác thải.
+D. tăng khối lượng sản phẩm.
+Lời giải: Thiết kế xanh, bền vững.
+
+Câu 6. Chất dẻo nào thường dùng làm ống nước?
+A. Bakelit.
+*B. PVC.
+C. Epoxy.
+D. Gốm sứ.
+Lời giải: Ống nhựa PVC rất phổ biến.
+
+Câu 7. Phương pháp hàn hồ quang dùng nhiệt của
+A. ngọn lửa khí đốt.
+*B. hồ quang điện giữa que hàn và vật hàn.
+C. ma sát.
+D. tia laser.
+Lời giải: Hồ quang điện có nhiệt độ rất cao làm nóng chảy kim loại.
+
+Câu 8. Công đoạn nào sau đây thường đặt ở cuối quá trình sản xuất cơ khí?
+A. Chế tạo phôi.
+B. Gia công cắt gọt.
+*C. Kiểm tra, đóng gói sản phẩm.
+D. Thiết kế.
+Lời giải: Kiểm tra chất lượng và đóng gói ở cuối.
+
+Câu 9. Cơ khí động lực bao gồm các máy như
+A. máy tiện, máy phay.
+*B. ô tô, xe máy, tàu thuỷ, máy bay, máy kéo.
+C. máy tính, điện thoại.
+D. máy in 3D, máy CNC.
+Lời giải: Máy có nguồn động lực để di chuyển hoặc sinh công.
+
+Câu 10. Ở động cơ diesel, nhiên liệu được phun vào xi lanh vào thời điểm
+A. đầu kì nạp.
+*B. cuối kì nén.
+C. giữa kì thải.
+D. đầu kì thải.
+Lời giải: Phun cuối kì nén khi không khí đã nóng để tự bốc cháy.
+
+Câu 11. Xéc-măng dầu trên pít-tông có nhiệm vụ
+A. làm kín khí cháy.
+*B. gạt dầu bôi trơn bám trên thành xi lanh, ngăn dầu sục lên buồng cháy.
+C. nối pít-tông với thanh truyền.
+D. truyền nhiệt cho nước làm mát.
+Lời giải: Phân biệt xéc-măng khí và xéc-măng dầu.
+
+Câu 12. Dầu bôi trơn động cơ cần thay định kì vì
+*A. dầu bị bẩn, biến chất, giảm khả năng bôi trơn sau một thời gian sử dụng.
+B. dầu bay hơi hết sau mỗi lần chạy.
+C. dầu làm tăng công suất.
+D. dầu dùng để làm mát két nước.
+Lời giải: Dầu bẩn làm tăng mài mòn.
+
+Câu 13. Bánh xe dẫn hướng của ô tô con thường là
+*A. bánh trước.
+B. bánh sau.
+C. bánh dự phòng.
+D. cả bốn bánh không đổi hướng.
+Lời giải: Hệ thống lái thường điều khiển bánh trước.
+
+Câu 14. Khái niệm kĩ thuật điện là
+A. lĩnh vực chế tạo máy cơ khí.
+*B. lĩnh vực kĩ thuật ứng dụng các hiện tượng điện, từ để sản xuất, truyền tải, phân phối và sử dụng điện năng.
+C. lĩnh vực trồng trọt.
+D. lĩnh vực xây dựng nhà.
+Lời giải: Khái niệm kĩ thuật điện.
+
+Câu 15. Tải ba pha gồm ba bóng đèn khác công suất nối sao không có dây trung tính. Hiện tượng có thể xảy ra là
+A. các đèn sáng đều như nhau.
+*B. điện áp trên các đèn chênh lệch, đèn có thể quá sáng (cháy) hoặc quá tối.
+C. không đèn nào sáng.
+D. điện áp mỗi đèn luôn bằng 380 V.
+Lời giải: Tải không đối xứng cần dây trung tính để giữ điện áp pha.
+
+Câu 16. Nhà máy điện hạt nhân có ưu điểm
+*A. công suất lớn, ổn định, không phát thải CO₂ khi vận hành.
+B. không cần biện pháp an toàn phóng xạ.
+C. không phát sinh chất thải.
+D. xây dựng rẻ và nhanh.
+Lời giải: Điện hạt nhân sạch về khí thải nhưng cần an toàn phóng xạ, xử lí chất thải.
+
+Câu 17. Trong mạng điện sinh hoạt, thiết bị nào dùng để lấy điện cho đồ dùng điện di động?
+A. Công tắc.
+*B. Ổ cắm.
+C. Aptomat.
+D. Công tơ.
+Lời giải: Ổ cắm và phích cắm cấp điện cho thiết bị.
+
+Câu 18. Số liệu kĩ thuật "2P – 32 A – 6 kA" ghi trên aptomat. "2P" cho biết
+*A. aptomat có 2 cực (ngắt cả dây pha và dây trung tính).
+B. công suất 2 kW.
+C. dùng cho 2 phòng.
+D. điện áp 2 V.
+Lời giải: 2P: 2 cực; 32 A: dòng định mức; 6 kA: khả năng cắt ngắn mạch.
+
+Câu 19. Cách đọc điện trở 5 vòng màu: 3 vòng đầu là
+A. hệ số nhân.
+*B. ba chữ số có nghĩa.
+C. sai số.
+D. nhiệt độ làm việc.
+Lời giải: Điện trở 5 vòng: 3 số + hệ số nhân + sai số.
+
+Câu 20. Mạch ổn áp dùng IC 7805 cho điện áp ra
+A. 7,8 V.
+*B. 5 V.
+C. 12 V.
+D. 0,5 V.
+Lời giải: IC 78xx cho điện áp ra xx volt: 7805 → 5 V.
+
+Câu 21. Tín hiệu ra của mạch khuếch đại thuật toán bị xén đỉnh khi
+A. biên độ vào quá nhỏ.
+*B. biên độ ra theo lí thuyết vượt quá điện áp nguồn nuôi.
+C. R_1 bằng R_ht.
+D. không có tín hiệu vào.
+Lời giải: Op-amp bão hoà ở gần điện áp nguồn.
+
+Câu 22. Cổng logic nào cho đầu ra 1 khi ít nhất một đầu vào bằng 0?
+A. AND.
+*B. NAND.
+C. NOR.
+D. OR.
+Lời giải: NAND chỉ bằng 0 khi tất cả đầu vào bằng 1.
+
+Câu 23. Mạch mã hoá trong điện tử số có chức năng
+*A. chuyển một tín hiệu đầu vào (ví dụ phím bấm) thành mã nhị phân tương ứng.
+B. khuếch đại tín hiệu âm thanh.
+C. lưu trữ dữ liệu lâu dài.
+D. chỉnh lưu dòng điện.
+Lời giải: Ví dụ bàn phím số → mã BCD.
+
+Câu 24. Sơ đồ chức năng của vi điều khiển gồm các khối chính
+A. chỉ có CPU.
+*B. CPU, bộ nhớ, khối vào/ra, bộ định thời, bộ chuyển đổi ADC, khối giao tiếp.
+C. chỉ có màn hình và loa.
+D. động cơ và bánh xe.
+Lời giải: Các khối chức năng cơ bản của vi điều khiển.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ mới:
+a) In 3D có thể tạo nhanh nguyên mẫu sản phẩm. (Đ)
+b) Công nghệ năng lượng tái tạo gồm điện gió, điện mặt trời. (Đ)
+c) Trí tuệ nhân tạo là một loại vật liệu composite. (S)
+d) Robot thông minh có thể tự điều chỉnh hành vi dựa trên dữ liệu cảm biến. (Đ)
+Lời giải:
+**a) Đúng.** Ứng dụng của in 3D.
+**b) Đúng.** Đó là năng lượng tái tạo.
+**c) Sai.** AI là công nghệ phần mềm, mô phỏng trí tuệ con người.
+**d) Đúng.** Đặc điểm robot thông minh.
+
+Câu 2. Về hệ thống truyền lực của ô tô:
+a) Truyền lực chính giúp tăng mô men và giảm tốc độ trước khi truyền tới bánh xe. (Đ)
+b) Li hợp ngắt truyền động khi người lái đạp bàn đạp li hợp để sang số. (Đ)
+c) Ô tô số tự động không cần hộp số. (S)
+d) Bán trục truyền mô men từ bộ vi sai tới bánh xe chủ động. (Đ)
+Lời giải:
+**a) Đúng.** Nhiệm vụ của truyền lực chính.
+**b) Đúng.** Nguyên lí li hợp.
+**c) Sai.** Ô tô số tự động vẫn có hộp số (hộp số tự động).
+**d) Đúng.** Bán trục nối vi sai với bánh xe.
+
+Câu 3. Một hộ dùng bếp điện 2000 W trung bình 1,5 giờ/ngày; giá điện trung bình 3000 đồng/kWh.
+a) Điện năng bếp tiêu thụ mỗi ngày là 3 kWh. (Đ)
+b) Tiền điện của bếp trong 30 ngày là 270 000 đồng. (Đ)
+c) Dòng điện qua bếp khi hoạt động ở 220 V khoảng 0,9 A. (S)
+d) Nên dùng dây dẫn và ổ cắm chịu được dòng khoảng 16 A trở lên cho bếp này. (Đ)
+Lời giải:
+**a) Đúng.** 2 kW × 1,5 h = 3 kWh.
+**b) Đúng.** 3 × 30 × 3000 = 270 000 đồng.
+**c) Sai.** I = 2000/220 ≈ 9,1 A.
+**d) Đúng.** Chọn thiết bị có dòng định mức lớn hơn dòng làm việc, có dự phòng.
+
+Câu 4. Về mạch báo cháy dùng cổng logic:
+a) Cảm biến là khối đầu vào của mạch. (Đ)
+b) Còi báo (chuông) là khối đầu ra của mạch. (Đ)
+c) Mạch dùng cổng AND luôn nhạy hơn mạch dùng cổng OR với cùng cảm biến. (S)
+d) Có thể dùng transistor làm khoá để điều khiển còi khi đầu ra cổng logic không đủ dòng. (Đ)
+Lời giải:
+**a) Đúng.** Cảm biến tạo tín hiệu vào.
+**b) Đúng.** Còi, đèn là cơ cấu báo hiệu.
+**c) Sai.** OR nhạy hơn (một cảm biến báo là kêu).
+**d) Đúng.** Transistor khuếch đại dòng cho tải.
