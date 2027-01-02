@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 12
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Mối quan hệ giữa khoa học và kĩ thuật là
+*A. khoa học là cơ sở cho kĩ thuật; kĩ thuật tạo công cụ giúp khoa học phát triển.
+B. hai lĩnh vực không liên quan.
+C. kĩ thuật ra đời trước và thay thế khoa học.
+D. khoa học chỉ nghiên cứu máy móc.
+Lời giải: Chúng hỗ trợ nhau phát triển.
+
+Câu 2. Trong hệ thống kĩ thuật điều khiển mạch kín, tín hiệu phản hồi có vai trò
+A. tăng công suất đầu vào.
+*B. đưa thông tin từ đầu ra về để bộ điều khiển điều chỉnh cho đúng yêu cầu.
+C. ngắt hoàn toàn hệ thống.
+D. làm hệ thống chạy nhanh hơn.
+Lời giải: Phản hồi giúp tự động điều chỉnh.
+
+Câu 3. Hình cắt cục bộ dùng để
+A. biểu diễn toàn bộ vật thể bị cắt.
+*B. biểu diễn một phần nhỏ bên trong vật thể, giới hạn bởi nét lượn sóng.
+C. thay thế hình chiếu bằng.
+D. ghi kích thước.
+Lời giải: Hình cắt cục bộ cắt một phần nhỏ.
+
+Câu 4. Trong bản vẽ nhà, mặt đứng là
+A. hình cắt bằng của ngôi nhà.
+*B. hình chiếu vuông góc các mặt ngoài của ngôi nhà lên mặt phẳng hình chiếu đứng hoặc cạnh.
+C. hình cắt dọc ngôi nhà.
+D. bản vẽ kết cấu móng.
+Lời giải: Mặt đứng thể hiện hình dáng bên ngoài.
+
+Câu 5. Yếu tố nào sau đây thuộc nhóm nguồn lực ảnh hưởng đến thiết kế kĩ thuật?
+A. Thẩm mĩ.
+B. Nhân trắc.
+*C. Tài chính, vật liệu, công nghệ.
+D. Vòng đời sản phẩm.
+Lời giải: Nguồn lực gồm tài chính, vật liệu, công nghệ, nhân lực.
+
+Câu 6. Tính chất cơ học đặc trưng cho khả năng chịu tải không bị phá huỷ của vật liệu là
+*A. độ bền.
+B. tính dẫn điện.
+C. khối lượng riêng.
+D. màu sắc.
+Lời giải: Độ bền là khả năng chống lại phá huỷ dưới tác dụng của ngoại lực.
+
+Câu 7. Dập là phương pháp
+A. cắt gọt bằng dao quay.
+*B. gia công áp lực, dùng khuôn làm tấm kim loại biến dạng thành chi tiết.
+C. rót kim loại lỏng vào khuôn.
+D. nối hai chi tiết bằng nhiệt.
+Lời giải: Dập tấm tạo vỏ xe, chậu… bằng khuôn dập.
+
+Câu 8. Cấu tạo cơ bản của robot công nghiệp gồm
+A. chỉ có tay máy.
+*B. tay máy, bộ điều khiển, cảm biến, cơ cấu chấp hành (kẹp, dụng cụ).
+C. chỉ có màn hình.
+D. bánh xe và vô lăng.
+Lời giải: Đó là các khối chính của robot.
+
+Câu 9. Nguồn động lực của xe máy điện là
+A. động cơ diesel.
+*B. động cơ điện lấy điện từ ắc quy (pin).
+C. động cơ hơi nước.
+D. tuabin khí.
+Lời giải: Xe máy điện dùng động cơ điện.
+
+Câu 10. Số vòng quay trục khuỷu cần để động cơ 2 kì hoàn thành một chu trình là
+*A. 1 vòng.
+B. 2 vòng.
+C. 4 vòng.
+D. nửa vòng.
+Lời giải: Động cơ 2 kì: 1 chu trình/1 vòng.
+
+Câu 11. Thanh truyền nối
+A. trục cam với xupap.
+*B. pít-tông với trục khuỷu.
+C. bánh đà với hộp số.
+D. bugi với bô bin.
+Lời giải: Thanh truyền nối chốt pít-tông với chốt khuỷu.
+
+Câu 12. Két nước làm mát thường đặt ở phía trước xe để
+A. dễ đổ xăng.
+*B. tận dụng luồng gió khi xe chạy làm mát nước.
+C. giảm tiếng ồn.
+D. tăng trọng lượng.
+Lời giải: Gió thổi qua két giúp tản nhiệt.
+
+Câu 13. Trong hệ thống lái, vô lăng truyền chuyển động tới
+A. hộp số.
+*B. trục lái và cơ cấu lái.
+C. bộ vi sai.
+D. li hợp.
+Lời giải: Vô lăng → trục lái → cơ cấu lái → dẫn động lái → bánh xe dẫn hướng.
+
+Câu 14. Đơn vị đo điện năng thường dùng trong gia đình là
+A. W.
+*B. kWh.
+C. V.
+D. A.
+Lời giải: 1 kWh ("số điện") là đơn vị tính tiền điện.
+
+Câu 15. Dòng điện xoay chiều ba pha được dùng phổ biến cho động cơ trong sản xuất vì
+*A. tạo từ trường quay, động cơ ba pha cấu tạo đơn giản, hiệu suất cao.
+B. có điện áp bằng 0.
+C. không cần dây dẫn.
+D. chỉ có một pha.
+Lời giải: Dòng ba pha tạo từ trường quay dễ dàng.
+
+Câu 16. Thuỷ điện tích năng hoạt động theo nguyên tắc
+A. chỉ phát điện ban đêm.
+*B. bơm nước lên hồ cao khi thừa điện, xả nước phát điện khi thiếu điện.
+C. dùng pin mặt trời.
+D. đốt than để bơm nước.
+Lời giải: Tích năng là cách "lưu trữ" điện năng quy mô lớn.
+
+Câu 17. Đèn sáng ở cầu thang điều khiển bằng hai công tắc ba cực. Số dây nối giữa hai công tắc là
+A. 1.
+*B. 2.
+C. 3.
+D. 4.
+Lời giải: Hai công tắc đảo chiều nối với nhau bằng hai dây liên lạc.
+
+Câu 18. Dấu hiệu nào cho thấy đồ dùng điện có thể bị rò điện?
+A. Đèn báo nguồn sáng.
+*B. Chạm vào vỏ kim loại thấy tê, bút thử điện chạm vỏ sáng.
+C. Thiết bị chạy êm.
+D. Công tơ quay chậm.
+Lời giải: Vỏ có điện áp là dấu hiệu rò điện, cần ngắt điện kiểm tra.
+
+Câu 19. Cuộn cảm 50 mH trong mạch tần số 1 kHz có cảm kháng xấp xỉ
+A. 31,4 Ω.
+*B. 314 Ω.
+C. 3,14 kΩ.
+D. 50 Ω.
+Lời giải: Z_L = 2π × 1000 × 0,05 ≈ 314 Ω.
+
+Câu 20. Để kiểm tra tụ điện còn tốt, có thể dùng đồng hồ vạn năng ở thang đo
+A. điện áp xoay chiều.
+*B. điện trở (hoặc thang đo điện dung nếu có): tụ tốt kim nhảy lên rồi trở về.
+C. dòng điện 10 A.
+D. tần số radio.
+Lời giải: Tụ tốt: nạp điện nên kim lên rồi về dần.
+
+Câu 21. Mạch điện tử tương tự dùng để tạo ra tín hiệu dao động (ví dụ xung vuông, sin) gọi là
+A. mạch khuếch đại.
+*B. mạch tạo dao động (tạo xung).
+C. mạch chỉnh lưu.
+D. mạch giải mã.
+Lời giải: Mạch dao động tạo tín hiệu có tần số xác định.
+
+Câu 22. Cổng NAND hai đầu vào với A = 0, B = 1 cho đầu ra
+A. 0.
+*B. 1.
+C. Bằng A.
+D. Không xác định.
+Lời giải: A·B = 0 → NAND = 1.
+
+Câu 23. Số thập phân 6 biểu diễn nhị phân 4 bit là
+A. 0101.
+*B. 0110.
+C. 0111.
+D. 1001.
+Lời giải: 6 = 4 + 2 = 0110.
+
+Câu 24. Trên bo Arduino Uno, vi điều khiển trung tâm là
+A. ESP8266.
+*B. ATmega328P.
+C. Intel Core i5.
+D. Raspberry Pi.
+Lời giải: Arduino Uno dùng ATmega328P.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về bản vẽ cơ khí:
+a) Bản vẽ chi tiết dùng để chế tạo và kiểm tra chi tiết. (Đ)
+b) Bản vẽ lắp dùng để lắp ráp, kiểm tra sản phẩm. (Đ)
+c) Khung tên của bản vẽ không ghi tỉ lệ bản vẽ. (S)
+d) Yêu cầu kĩ thuật trên bản vẽ chi tiết có thể gồm gia công, xử lí bề mặt, nhiệt luyện. (Đ)
+Lời giải:
+**a) Đúng.** Công dụng của bản vẽ chi tiết.
+**b) Đúng.** Công dụng của bản vẽ lắp.
+**c) Sai.** Khung tên ghi tên sản phẩm, vật liệu, tỉ lệ, người vẽ…
+**d) Đúng.** Đó là các yêu cầu kĩ thuật thường gặp.
+
+Câu 2. Một hộ gia đình muốn lắp đèn chiếu sáng cầu thang bật ở tầng 1, tắt ở tầng 2 và ngược lại.
+a) Cần dùng hai công tắc ba cực (đảo chiều). (Đ)
+b) Hai công tắc phải mắc song song trực tiếp giữa dây pha và bóng đèn. (S)
+c) Có thể thay bằng cảm biến chuyển động để đèn tự bật tắt. (Đ)
+d) Trước khi lắp đặt, cần vẽ sơ đồ nguyên lí và sơ đồ lắp đặt. (Đ)
+Lời giải:
+**a) Đúng.** Mạch đèn cầu thang.
+**b) Sai.** Hai công tắc đảo chiều nối với nhau bằng hai dây liên lạc, không phải mắc song song đơn giản.
+**c) Đúng.** Phương án tự động hoá.
+**d) Đúng.** Theo quy trình thiết kế lắp đặt.
+
+Câu 3. Về khuếch đại thuật toán mắc không đảo với R_1 = 10 kΩ, R_ht = 90 kΩ, nguồn nuôi ±12 V:
+a) Hệ số khuếch đại là 10. (Đ)
+b) Với U_vào = 0,5 V thì U_ra = 5 V. (Đ)
+c) Tín hiệu ra ngược pha với tín hiệu vào. (S)
+d) Với U_vào = 2 V, tín hiệu ra bị bão hoà (xén đỉnh) ở khoảng 11–12 V. (Đ)
+Lời giải:
+**a) Đúng.** K = 1 + 90/10 = 10.
+**b) Đúng.** 10 × 0,5 = 5 V.
+**c) Sai.** Mạch không đảo cho tín hiệu ra cùng pha.
+**d) Đúng.** 10 × 2 = 20 V vượt nguồn, op-amp bão hoà.
+
+Câu 4. Về sản xuất cơ khí và an toàn:
+a) Phải đeo kính bảo hộ khi mài, khoan, tiện. (Đ)
+b) Có thể dùng tay gạt phoi khi máy đang chạy cho nhanh. (S)
+c) Tiếng ồn lớn kéo dài có thể gây suy giảm thính lực cho công nhân. (Đ)
+d) Khói hàn cần được hút, thông gió để bảo vệ sức khoẻ người lao động. (Đ)
+Lời giải:
+**a) Đúng.** Phoi, hạt mài có thể văng vào mắt.
+**b) Sai.** Phải dừng máy và dùng móc, chổi gạt phoi.
+**c) Đúng.** Cần trang bị nút tai, chống ồn.
+**d) Đúng.** Khói hàn chứa khí, bụi kim loại độc hại.
