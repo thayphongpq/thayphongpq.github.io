@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 29
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong hệ thống kĩ thuật "máy giặt", bộ phận nhận lệnh từ người dùng (nút bấm) thuộc
+*A. đầu vào.
+B. đầu ra.
+C. cơ cấu chấp hành.
+D. nguồn nước.
+Lời giải: Tín hiệu điều khiển là đầu vào.
+
+Câu 2. Công nghệ hàn được dùng để
+*A. nối các chi tiết kim loại thành khối liền.
+B. cắt gọt tạo phoi.
+C. sơn phủ bề mặt.
+D. đo kích thước.
+Lời giải: Khái niệm hàn.
+
+Câu 3. Kí hiệu Ø30 trên bản vẽ nghĩa là
+*A. đường kính 30 mm.
+B. bán kính 30 mm.
+C. chiều dài 30 mm.
+D. góc 30°.
+Lời giải: Kí hiệu đường kính.
+
+Câu 4. Hình cắt toàn bộ được dùng khi
+*A. cần thể hiện toàn bộ cấu tạo bên trong của vật thể không đối xứng.
+B. vật thể đặc, không có lỗ.
+C. chỉ cần thể hiện hình dạng bên ngoài.
+D. vẽ bản vẽ nhà.
+Lời giải: Công dụng hình cắt toàn bộ.
+
+Câu 5. Bước "đề xuất giải pháp" trong thiết kế kĩ thuật thường dùng kĩ thuật
+*A. động não, phác thảo nhiều phương án.
+B. chỉ chọn phương án đầu tiên.
+C. bỏ qua tiêu chí.
+D. sao chép nguyên sản phẩm khác.
+Lời giải: Tìm nhiều ý tưởng.
+
+Câu 6. Tính đàn hồi của vật liệu là khả năng
+*A. trở lại hình dạng ban đầu khi bỏ tải.
+B. biến dạng vĩnh viễn.
+C. bị gãy ngay.
+D. dẫn nhiệt tốt.
+Lời giải: Định nghĩa tính đàn hồi.
+
+Câu 7. Thước cặp có độ chính xác 0,02 mm thường dùng để đo
+*A. đường kính trong, đường kính ngoài, chiều sâu lỗ.
+B. điện áp.
+C. nhiệt độ.
+D. khối lượng.
+Lời giải: Công dụng thước cặp.
+
+Câu 8. Ưu điểm của in 3D trong chế tạo mẫu là
+*A. tạo nhanh mẫu có hình dạng phức tạp, ít lãng phí vật liệu.
+B. chỉ in được hình vuông.
+C. rất chậm so với mọi phương pháp.
+D. không dùng máy tính.
+Lời giải: Ưu điểm in 3D.
+
+Câu 9. Động cơ đốt trong dùng trên tàu thuỷ cỡ lớn thường là
+*A. động cơ điêzen.
+B. động cơ xăng 2 kì nhỏ.
+C. động cơ hơi nước hiện đại hoá.
+D. động cơ điện pin AA.
+Lời giải: Điêzen có công suất lớn, hiệu suất cao.
+
+Câu 10. Kì nào của động cơ 4 kì pít-tông đi từ ĐCD lên ĐCT và xupap thải mở?
+*A. Kì thải.
+B. Kì nạp.
+C. Kì nén.
+D. Kì nổ.
+Lời giải: Đặc điểm kì thải.
+
+Câu 11. Trục khuỷu biến chuyển động
+*A. tịnh tiến của pít-tông thành chuyển động quay.
+B. quay thành tịnh tiến.
+C. quay thành dao động.
+D. điện thành cơ.
+Lời giải: Vai trò trục khuỷu.
+
+Câu 12. Bộ lọc không khí trên động cơ giúp
+*A. ngăn bụi vào xi lanh.
+B. tăng nhiệt độ khí nạp.
+C. làm mát dầu.
+D. đánh lửa.
+Lời giải: Vai trò lọc gió.
+
+Câu 13. Ở xe ô tô dẫn động cầu sau, mô men truyền tới cầu sau qua
+*A. trục các đăng.
+B. két nước.
+C. bugi.
+D. ắc quy.
+Lời giải: Trục các đăng truyền lực.
+
+Câu 14. Hệ thống điện thông minh (smart home) cho phép
+*A. điều khiển thiết bị điện từ xa qua điện thoại, tự động theo lịch.
+B. tắt hẳn lưới điện.
+C. không cần nguồn điện.
+D. chỉ dùng cho nhà máy.
+Lời giải: Ứng dụng nhà thông minh.
+
+Câu 15. Tải ba pha gồm ba điện trở 38 Ω nối tam giác vào lưới có U_d = 380 V. Dòng điện pha bằng
+A. 5,8 A.
+*B. 10 A.
+C. 17,3 A.
+D. 3,3 A.
+Lời giải: I_p = 380/38 = 10 A.
+
+Câu 16. Nhà máy điện hạt nhân sản xuất điện từ
+*A. nhiệt do phản ứng phân hạch hạt nhân.
+B. gió.
+C. nước chảy.
+D. pin mặt trời.
+Lời giải: Nguyên lí điện hạt nhân.
+
+Câu 17. Dây dẫn điện trong nhà thường có lõi
+*A. đồng, bọc cách điện PVC.
+B. sắt trần.
+C. nhôm trần.
+D. gỗ.
+Lời giải: Dây dẫn điện sinh hoạt.
+
+Câu 18. Chọn tiết diện dây dẫn quá nhỏ so với dòng điện tải sẽ
+*A. làm dây nóng, có thể cháy.
+B. tiết kiệm điện.
+C. tăng tuổi thọ.
+D. không ảnh hưởng.
+Lời giải: Dây quá tải sinh nhiệt.
+
+Câu 19. Điện trở có vòng màu đỏ – đỏ – nâu – kim nhũ có giá trị
+*A. 220 Ω ± 5%.
+B. 22 Ω ± 5%.
+C. 2,2 kΩ ± 5%.
+D. 221 Ω ± 5%.
+Lời giải: 2, 2, ×10 = 220 Ω.
+
+Câu 20. Transistor có ba cực là
+*A. B (gốc), C (góp), E (phát).
+B. anôt, catôt, lưới.
+C. A, K, G.
+D. S, D, N.
+Lời giải: Cực của transistor lưỡng cực.
+
+Câu 21. Mạch cộng đảo dùng op-amp có R₁ = R₂ = R_ht = 10 kΩ, U₁ = 1 V, U₂ = 2 V thì U_ra bằng
+A. 3 V.
+*B. −3 V.
+C. −1 V.
+D. 1 V.
+Lời giải: U_ra = −(U₁ + U₂) = −3 V.
+
+Câu 22. Cổng NOT có đầu vào 0 thì đầu ra bằng
+*A. 1.
+B. 0.
+C. không xác định.
+D. 2.
+Lời giải: Cổng đảo.
+
+Câu 23. Flip-flop D lưu lại giá trị của đầu vào D khi
+*A. có sườn xung nhịp (clock).
+B. không có xung nhịp.
+C. tắt nguồn.
+D. D luôn bằng 0.
+Lời giải: Nguyên lí flip-flop D.
+
+Câu 24. Để điều khiển động cơ servo bằng Arduino, thường dùng
+*A. thư viện Servo và tín hiệu PWM.
+B. analogRead.
+C. chỉ digitalRead.
+D. nguồn 220 V trực tiếp.
+Lời giải: Điều khiển servo.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về dự án thiết kế sản phẩm đơn giản (ví dụ giá đỡ điện thoại):
+a) Cần xác định tiêu chí như kích thước, độ vững, giá thành. (Đ)
+b) Có thể làm mẫu bằng bìa cứng trước khi làm bằng gỗ, nhựa. (Đ)
+c) Không cần thử nghiệm mẫu trước khi hoàn thiện. (S)
+d) Báo cáo dự án nên có bản vẽ và đánh giá sản phẩm. (Đ)
+Lời giải:
+**a) Đúng.** Xác định tiêu chí.
+**b) Đúng.** Mẫu thử rẻ, nhanh.
+**c) Sai.** Cần thử để phát hiện lỗi.
+**d) Đúng.** Nội dung báo cáo.
+
+Câu 2. Về hệ thống đánh lửa điện tử:
+a) Hệ thống đánh lửa tạo tia lửa điện ở bugi đúng thời điểm. (Đ)
+b) Bô bin (cuộn đánh lửa) tăng điện áp từ 12 V lên hàng chục kV. (Đ)
+c) Động cơ điêzen cần hệ thống đánh lửa bằng bugi. (S)
+d) Đánh lửa sai thời điểm làm giảm công suất động cơ. (Đ)
+Lời giải:
+**a) Đúng.** Chức năng.
+**b) Đúng.** Vai trò bô bin.
+**c) Sai.** Điêzen tự cháy do nén.
+**d) Đúng.** Ảnh hưởng của góc đánh lửa.
+
+Câu 3. Một xưởng dùng 3 động cơ, mỗi động cơ 2 kW, làm việc 8 h/ngày.
+a) Điện năng tiêu thụ mỗi ngày là 48 kWh. (Đ)
+b) Trong 26 ngày làm việc tiêu thụ 1248 kWh. (Đ)
+c) Nếu giá điện 2500 đ/kWh, tiền điện tháng là 2 496 000 đ. (S)
+d) Dùng động cơ hiệu suất cao giúp giảm điện năng tiêu thụ. (Đ)
+Lời giải:
+**a) Đúng.** 3 × 2 × 8 = 48 kWh.
+**b) Đúng.** 48 × 26 = 1248 kWh.
+**c) Sai.** 1248 × 2500 = 3 120 000 đ.
+**d) Đúng.** Tiết kiệm năng lượng.
+
+Câu 4. Về cảm biến và ứng dụng:
+a) Cảm biến nhiệt độ dùng trong điều hoà, bình nóng lạnh. (Đ)
+b) Cảm biến hồng ngoại thụ động (PIR) phát hiện người chuyển động. (Đ)
+c) Cảm biến độ ẩm đất không thể dùng trong hệ thống tưới tự động. (S)
+d) Tín hiệu từ cảm biến có thể đưa vào vi điều khiển để xử lí. (Đ)
+Lời giải:
+**a) Đúng.** Ứng dụng phổ biến.
+**b) Đúng.** Cảm biến PIR.
+**c) Sai.** Đây là ứng dụng điển hình.
+**d) Đúng.** Khối đầu vào.

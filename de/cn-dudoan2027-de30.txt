@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 30
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Tiêu chí "tính thẩm mĩ" khi đánh giá sản phẩm công nghệ là
+*A. hình dáng, màu sắc hài hoà, hấp dẫn người dùng.
+B. giá thành thấp nhất.
+C. trọng lượng lớn.
+D. tiêu thụ nhiều điện.
+Lời giải: Tiêu chí thẩm mĩ.
+
+Câu 2. Công nghệ cắt gọt kim loại tạo ra sản phẩm bằng cách
+*A. lấy đi một phần vật liệu dưới dạng phoi.
+B. nung chảy rồi đổ khuôn.
+C. ép dẻo không tạo phoi.
+D. bồi đắp từng lớp.
+Lời giải: Khái niệm cắt gọt.
+
+Câu 3. Kích thước R10 trên bản vẽ chỉ
+*A. bán kính cung tròn 10 mm.
+B. đường kính 10 mm.
+C. ren 10 mm.
+D. góc 10°.
+Lời giải: Kí hiệu bán kính.
+
+Câu 4. Khi đọc bản vẽ lắp, bước đầu tiên là
+*A. đọc khung tên và bảng kê.
+B. tháo rời chi tiết.
+C. đo lại kích thước.
+D. sơn chi tiết.
+Lời giải: Trình tự đọc bản vẽ lắp.
+
+Câu 5. Thiết kế kĩ thuật có vai trò
+*A. tạo ra sản phẩm mới, cải tiến sản phẩm đáp ứng nhu cầu.
+B. chỉ sao chép sản phẩm cũ.
+C. làm tăng giá thành vô lí.
+D. không liên quan đến sản xuất.
+Lời giải: Vai trò thiết kế.
+
+Câu 6. Vật liệu nào sau đây là vật liệu phi kim loại?
+A. Thép.
+B. Đồng.
+*C. Nhựa ABS.
+D. Nhôm.
+Lời giải: Polymer là phi kim.
+
+Câu 7. Phương pháp gia công thích hợp để tạo rãnh then trên trục là
+*A. phay.
+B. đúc.
+C. rèn tự do.
+D. sơn.
+Lời giải: Phay rãnh then.
+
+Câu 8. Sản xuất linh hoạt (FMS) là hệ thống
+*A. có thể nhanh chóng chuyển sang sản xuất sản phẩm khác.
+B. chỉ sản xuất một loại mãi mãi.
+C. không dùng máy tính.
+D. hoàn toàn thủ công.
+Lời giải: Khái niệm sản xuất linh hoạt.
+
+Câu 9. Động cơ đốt trong trên máy phát điện dự phòng có vai trò
+*A. dẫn động máy phát tạo ra điện.
+B. làm mát máy phát.
+C. lưu trữ điện.
+D. chiếu sáng.
+Lời giải: Nguồn động lực cho máy phát.
+
+Câu 10. Ở động cơ điêzen 4 kì, cuối kì nén nhiên liệu được
+*A. phun vào buồng cháy dưới áp suất cao.
+B. đánh lửa bằng bugi.
+C. hút vào qua xupap thải.
+D. trộn sẵn trong bình xăng.
+Lời giải: Phun nhiên liệu cuối kì nén.
+
+Câu 11. Xupap nạp đóng mở nhờ
+*A. cam trên trục cam tác động qua con đội, cò mổ.
+B. ắc quy.
+C. bugi.
+D. áp suất nước.
+Lời giải: Cơ cấu phối khí.
+
+Câu 12. Dầu bôi trơn ngoài giảm ma sát còn có tác dụng
+*A. làm mát, làm sạch, chống gỉ, bao kín.
+B. tăng ma sát.
+C. tạo tia lửa.
+D. làm nhiên liệu chính.
+Lời giải: Công dụng dầu bôi trơn.
+
+Câu 13. Hộp số tự động khác hộp số thường ở chỗ
+*A. tự chuyển số theo tốc độ và tải, người lái không cần đạp li hợp.
+B. không có số lùi.
+C. không truyền lực tới bánh xe.
+D. chỉ có một số.
+Lời giải: Đặc điểm hộp số tự động.
+
+Câu 14. Điện tử công suất được ứng dụng trong
+*A. biến tần điều khiển tốc độ động cơ, bộ sạc.
+B. chỉ đèn pin.
+C. chỉ đồng hồ đeo tay.
+D. trồng trọt.
+Lời giải: Ứng dụng điện tử công suất.
+
+Câu 15. Ưu điểm của dòng điện ba pha so với một pha là
+*A. truyền tải tiết kiệm dây, tạo được từ trường quay cho động cơ.
+B. chỉ dùng được cho bóng đèn.
+C. điện áp luôn thấp hơn.
+D. không cần dây dẫn.
+Lời giải: Ưu điểm hệ ba pha.
+
+Câu 16. Để giảm hao phí truyền tải, người ta
+*A. tăng điện áp truyền tải.
+B. giảm điện áp truyền tải.
+C. tăng điện trở dây.
+D. tăng chiều dài dây.
+Lời giải: Công thức hao phí.
+
+Câu 17. Sơ đồ nguyên lí mạch điện thể hiện
+*A. mối liên hệ điện giữa các phần tử.
+B. vị trí lắp đặt thực tế trong nhà.
+C. màu dây dẫn.
+D. giá tiền thiết bị.
+Lời giải: Phân biệt sơ đồ nguyên lí và sơ đồ lắp đặt.
+
+Câu 18. Dán nhãn năng lượng trên thiết bị giúp người mua
+*A. biết mức tiết kiệm điện của thiết bị.
+B. biết giá bán.
+C. biết màu sắc.
+D. biết nơi sản xuất.
+Lời giải: Nhãn năng lượng.
+
+Câu 19. Tụ điện ngăn dòng điện một chiều vì
+*A. giữa hai bản tụ là lớp điện môi cách điện.
+B. tụ có điện trở bằng 0.
+C. tụ là dây dẫn.
+D. tụ phát sáng.
+Lời giải: Cấu tạo tụ điện.
+
+Câu 20. IC (mạch tích hợp) là
+*A. mạch gồm nhiều linh kiện được chế tạo trên một chip bán dẫn.
+B. một điện trở đơn lẻ.
+C. một cuộn dây.
+D. một bóng đèn.
+Lời giải: Khái niệm IC.
+
+Câu 21. Mạch chỉnh lưu nửa chu kì dùng
+A. 4 điốt.
+*B. 1 điốt.
+C. 2 transistor.
+D. 1 tụ điện không có điốt.
+Lời giải: Chỉnh lưu nửa chu kì.
+
+Câu 22. Với A = 1, B = 0, biểu thức Y = A·B + A' có giá trị
+A. 1.
+*B. 0.
+C. không xác định.
+D. 2.
+Lời giải: 1·0 + 0 = 0.
+
+Câu 23. Số nhị phân 1111 bằng số thập phân
+A. 14.
+*B. 15.
+C. 16.
+D. 11.
+Lời giải: 8 + 4 + 2 + 1 = 15.
+
+Câu 24. Trong Arduino, lệnh Serial.begin(9600) dùng để
+*A. khởi tạo giao tiếp nối tiếp với tốc độ 9600 bit/s.
+B. bật LED.
+C. đọc cảm biến.
+D. dừng chương trình.
+Lời giải: Khởi tạo Serial.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ chế tạo phôi:
+a) Đúc trong khuôn cát thích hợp cho sản xuất đơn chiếc, hàng loạt nhỏ. (Đ)
+b) Rèn làm tăng cơ tính của kim loại. (Đ)
+c) Hàn không thể nối hai chi tiết thép. (S)
+d) Dập thích hợp cho sản xuất hàng loạt chi tiết từ tấm kim loại. (Đ)
+Lời giải:
+**a) Đúng.** Ưu điểm khuôn cát.
+**b) Đúng.** Rèn làm mịn tổ chức.
+**c) Sai.** Hàn nối thép phổ biến.
+**d) Đúng.** Ứng dụng dập tấm.
+
+Câu 2. Về xu hướng ô tô hiện nay:
+a) Ô tô điện dùng động cơ điện và pin. (Đ)
+b) Ô tô hybrid kết hợp động cơ đốt trong và động cơ điện. (Đ)
+c) Ô tô điện không cần hệ thống phanh. (S)
+d) Phanh tái sinh giúp thu hồi năng lượng khi giảm tốc. (Đ)
+Lời giải:
+**a) Đúng.** Cấu tạo ô tô điện.
+**b) Đúng.** Khái niệm hybrid.
+**c) Sai.** Vẫn cần phanh cơ khí.
+**d) Đúng.** Phanh tái sinh nạp lại pin.
+
+Câu 3. Máy biến áp tăng áp ở đầu đường dây truyền tải có U₁ = 10 kV, U₂ = 110 kV, công suất truyền 11 MW.
+a) Tỉ số vòng dây N₂/N₁ = 11. (Đ)
+b) Dòng điện trên đường dây 110 kV xấp xỉ 100 A (coi hệ số công suất bằng 1). (Đ)
+c) Nếu truyền ở 10 kV thì dòng điện nhỏ hơn. (S)
+d) Tăng áp làm giảm hao phí nhiệt trên dây. (Đ)
+Lời giải:
+**a) Đúng.** 110/10 = 11.
+**b) Đúng.** I = 11·10⁶/110·10³ = 100 A.
+**c) Sai.** Ở 10 kV, dòng 1100 A, lớn hơn.
+**d) Đúng.** Hao phí tỉ lệ I².
+
+Câu 4. Về mạch logic điều khiển cửa tự động: cửa mở (Y = 1) khi có người (A = 1) VÀ hệ thống đang bật (B = 1).
+a) Dùng cổng AND là phù hợp. (Đ)
+b) Khi A = 1, B = 0 thì cửa không mở. (Đ)
+c) Khi A = 0, B = 1 thì cửa mở. (S)
+d) Biểu thức là Y = A·B. (Đ)
+Lời giải:
+**a) Đúng.** Điều kiện "và".
+**b) Đúng.** 1·0 = 0.
+**c) Sai.** 0·1 = 0.
+**d) Đúng.** Cổng AND.
