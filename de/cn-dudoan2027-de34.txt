@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 34
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đặc điểm của cách mạng công nghiệp lần thứ nhất là
+*A. cơ khí hoá với máy hơi nước.
+B. tự động hoá bằng máy tính.
+C. trí tuệ nhân tạo.
+D. điện khí hoá.
+Lời giải: Cách mạng công nghiệp 1.0.
+
+Câu 2. Công nghệ xử lí nước thải công nghiệp nhằm
+*A. loại bỏ chất ô nhiễm trước khi thải ra môi trường.
+B. tăng chất độc.
+C. lãng phí nước.
+D. không có tác dụng.
+Lời giải: Bảo vệ môi trường.
+
+Câu 3. Trên bản vẽ, đường trục đối xứng được vẽ bằng
+*A. nét gạch chấm mảnh.
+B. nét liền đậm.
+C. nét đứt mảnh.
+D. nét lượn sóng.
+Lời giải: Quy ước nét vẽ.
+
+Câu 4. Mặt cắt rời được vẽ
+*A. bên ngoài hình chiếu, đường bao bằng nét liền đậm.
+B. ngay trên hình chiếu bằng nét liền mảnh.
+C. bằng nét đứt.
+D. không cần kẻ gạch.
+Lời giải: Quy ước mặt cắt rời.
+
+Câu 5. Khi lựa chọn phương án thiết kế tốt nhất, cần
+*A. so sánh các phương án theo tiêu chí đã đặt ra.
+B. chọn ngẫu nhiên.
+C. chọn phương án đắt nhất.
+D. bỏ qua ý kiến người dùng.
+Lời giải: Đánh giá phương án.
+
+Câu 6. Nhựa nhiệt dẻo có đặc điểm
+*A. chảy mềm khi nung nóng, có thể tái chế.
+B. không thể nung chảy lại.
+C. dẫn điện tốt.
+D. là kim loại.
+Lời giải: Nhựa nhiệt dẻo.
+
+Câu 7. Độ nhám bề mặt ảnh hưởng đến
+*A. khả năng chống mài mòn, độ kín khít của mối ghép.
+B. màu sắc bản vẽ.
+C. tên chi tiết.
+D. tỉ lệ bản vẽ.
+Lời giải: Vai trò độ nhám.
+
+Câu 8. Sản xuất đơn chiếc phù hợp với
+*A. sản phẩm chế tạo theo đơn đặt hàng riêng, số lượng ít.
+B. hàng triệu sản phẩm giống nhau.
+C. sản xuất ô tô hàng loạt.
+D. sản xuất đinh vít.
+Lời giải: Dạng sản xuất.
+
+Câu 9. Tốc độ quay của động cơ thường đo bằng đơn vị
+*A. vòng/phút.
+B. kW.
+C. lít.
+D. bar.
+Lời giải: Đơn vị tốc độ quay.
+
+Câu 10. Ở động cơ 2 kì, mỗi chu trình trục khuỷu quay
+*A. 1 vòng.
+B. 2 vòng.
+C. nửa vòng.
+D. 4 vòng.
+Lời giải: 2 kì = 360°.
+
+Câu 11. Gioăng (đệm) nắp máy có tác dụng
+*A. làm kín giữa nắp máy và thân máy.
+B. đánh lửa.
+C. tăng tốc.
+D. lọc dầu.
+Lời giải: Vai trò gioăng.
+
+Câu 12. Nhiệt độ làm việc bình thường của nước làm mát động cơ ô tô khoảng
+*A. 80–95 °C.
+B. 20 °C.
+C. 200 °C.
+D. 0 °C.
+Lời giải: Nhiệt độ làm việc.
+
+Câu 13. Hệ thống treo có nhiệm vụ
+*A. nối đàn hồi khung xe với bánh xe, giảm rung động.
+B. đổi hướng xe.
+C. truyền mô men tới bánh xe.
+D. cung cấp nhiên liệu.
+Lời giải: Chức năng hệ thống treo.
+
+Câu 14. Công nghệ điện – nhiệt ứng dụng trong
+*A. bàn là, nồi cơm điện, bếp điện.
+B. quạt điện.
+C. đèn LED.
+D. loa.
+Lời giải: Chuyển hoá điện – nhiệt.
+
+Câu 15. Đo điện áp pha của lưới ba pha bốn dây bằng cách mắc vôn kế giữa
+*A. một dây pha và dây trung tính.
+B. hai dây pha.
+C. ba dây pha.
+D. hai dây trung tính.
+Lời giải: Điện áp pha.
+
+Câu 16. Nhà máy nhiệt điện thường đặt gần
+*A. nguồn nhiên liệu (mỏ than) hoặc cảng biển.
+B. sa mạc không có nước.
+C. đỉnh núi cao.
+D. giữa khu dân cư đông đúc.
+Lời giải: Vị trí nhiệt điện.
+
+Câu 17. Khi lắp đặt mạng điện trong nhà cần
+*A. đúng sơ đồ, chọn thiết bị phù hợp, đảm bảo an toàn.
+B. lắp tuỳ ý.
+C. dùng dây trần.
+D. bỏ thiết bị bảo vệ.
+Lời giải: Yêu cầu lắp đặt.
+
+Câu 18. Sử dụng điện an toàn bao gồm
+*A. không chạm vào vật mang điện, giữ khoảng cách với đường dây cao áp.
+B. trèo cột điện.
+C. thả diều gần đường dây.
+D. sửa điện khi chưa ngắt nguồn.
+Lời giải: Quy tắc an toàn.
+
+Câu 19. Cuộn cảm cản trở dòng điện xoay chiều nhiều hơn khi
+*A. tần số tăng.
+B. tần số giảm.
+C. tắt nguồn.
+D. dòng điện một chiều.
+Lời giải: Z_L tăng theo f.
+
+Câu 20. Cảm biến Hall dùng để phát hiện
+*A. từ trường (nam châm).
+B. ánh sáng.
+C. âm thanh.
+D. độ ẩm.
+Lời giải: Hiệu ứng Hall.
+
+Câu 21. Điện áp ra của mạch khuếch đại đảo luôn
+*A. ngược pha với điện áp vào.
+B. cùng pha với điện áp vào.
+C. bằng 0.
+D. lớn hơn nguồn.
+Lời giải: Mạch đảo.
+
+Câu 22. Với A = 1, B = 1, cổng XOR cho đầu ra
+A. 1.
+*B. 0.
+C. 2.
+D. không xác định.
+Lời giải: Hai đầu vào giống nhau → 0.
+
+Câu 23. Mạch dãy có đặc điểm
+*A. đầu ra phụ thuộc đầu vào và trạng thái trước đó.
+B. không có phần tử nhớ.
+C. chỉ gồm cổng NOT.
+D. không cần nguồn.
+Lời giải: Đặc điểm mạch dãy.
+
+Câu 24. Vi điều khiển khác máy tính cá nhân ở chỗ
+*A. tích hợp CPU, bộ nhớ, cổng vào ra trên một chip, dùng cho điều khiển nhúng.
+B. lớn hơn máy tính.
+C. không có bộ nhớ.
+D. không lập trình được.
+Lời giải: Đặc điểm vi điều khiển.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về bản vẽ nhà:
+a) Mặt đứng thể hiện hình dáng bên ngoài của ngôi nhà. (Đ)
+b) Mặt bằng thể hiện vị trí tường, cửa, phòng. (Đ)
+c) Bản vẽ nhà không ghi kích thước. (S)
+d) Mặt cắt thể hiện chiều cao các tầng, kết cấu. (Đ)
+Lời giải:
+**a) Đúng.** Công dụng mặt đứng.
+**b) Đúng.** Công dụng mặt bằng.
+**c) Sai.** Có ghi kích thước.
+**d) Đúng.** Công dụng mặt cắt.
+
+Câu 2. Về hệ thống bôi trơn:
+a) Bôi trơn giảm ma sát và mài mòn. (Đ)
+b) Bôi trơn cưỡng bức dùng bơm dầu tạo áp suất. (Đ)
+c) Động cơ hoạt động tốt hơn khi thiếu dầu. (S)
+d) Đèn báo áp suất dầu sáng khi động cơ chạy là dấu hiệu bất thường. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò bôi trơn.
+**b) Đúng.** Phương pháp bôi trơn cưỡng bức.
+**c) Sai.** Thiếu dầu gây bó máy.
+**d) Đúng.** Cảnh báo áp suất thấp.
+
+Câu 3. Động cơ điện một pha 220 V – 1,1 kW hoạt động 5 h/ngày trong 30 ngày.
+a) Dòng điện định mức xấp xỉ 5 A (coi hệ số công suất bằng 1). (Đ)
+b) Điện năng tiêu thụ trong 30 ngày là 165 kWh. (Đ)
+c) Nên chọn aptomat 1 A để bảo vệ động cơ này. (S)
+d) Vỏ động cơ cần được nối đất. (Đ)
+Lời giải:
+**a) Đúng.** 1100/220 = 5 A.
+**b) Đúng.** 1,1 × 5 × 30 = 165 kWh.
+**c) Sai.** 1 A nhỏ hơn dòng làm việc, aptomat sẽ cắt; cần khoảng 10 A.
+**d) Đúng.** An toàn điện.
+
+Câu 4. Về ứng dụng vi điều khiển trong đời sống:
+a) Máy giặt dùng vi điều khiển để chạy các chương trình giặt. (Đ)
+b) Lò vi sóng dùng vi điều khiển hẹn giờ, chọn chế độ. (Đ)
+c) Vi điều khiển chỉ có trong máy tính để bàn. (S)
+d) Đồ chơi thông minh có thể dùng vi điều khiển. (Đ)
+Lời giải:
+**a) Đúng.** Ứng dụng nhúng.
+**b) Đúng.** Điều khiển chế độ.
+**c) Sai.** Có trong rất nhiều thiết bị.
+**d) Đúng.** Ứng dụng phổ biến.

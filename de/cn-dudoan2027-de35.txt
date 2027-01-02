@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 35
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đánh giá công nghệ theo tiêu chí "hiệu quả" là xem xét
+*A. năng suất, chất lượng, chi phí so với kết quả đạt được.
+B. màu sắc máy móc.
+C. tên người phát minh.
+D. năm ra đời.
+Lời giải: Tiêu chí hiệu quả.
+
+Câu 2. Công nghệ truyền thông không dây được ứng dụng trong
+*A. điện thoại di động, Wi-Fi, Bluetooth.
+B. cày xới đất.
+C. đúc kim loại.
+D. dệt vải.
+Lời giải: Ứng dụng truyền thông không dây.
+
+Câu 3. Chữ viết trên bản vẽ kĩ thuật phải
+*A. rõ ràng, thống nhất, dễ đọc theo tiêu chuẩn.
+B. viết tay tuỳ ý.
+C. dùng chữ trang trí nghệ thuật.
+D. viết nghiêng tuỳ thích.
+Lời giải: Tiêu chuẩn chữ viết.
+
+Câu 4. Hình chiếu phối cảnh thường dùng trong
+*A. bản vẽ kiến trúc, quảng cáo công trình.
+B. bản vẽ chi tiết máy để gia công.
+C. sơ đồ điện.
+D. bảng kê.
+Lời giải: Ứng dụng hình chiếu phối cảnh.
+
+Câu 5. Trong thiết kế, "ràng buộc" là
+*A. các giới hạn phải tuân theo như kích thước, chi phí, thời gian.
+B. màu sản phẩm.
+C. lời quảng cáo.
+D. tên sản phẩm.
+Lời giải: Khái niệm ràng buộc.
+
+Câu 6. Vật liệu dẫn nhiệt kém, dùng làm cán xoong nồi là
+*A. nhựa chịu nhiệt, gỗ.
+B. đồng.
+C. nhôm.
+D. bạc.
+Lời giải: Vật liệu cách nhiệt.
+
+Câu 7. Ghép bằng ren (bu lông – đai ốc) là mối ghép
+*A. tháo được.
+B. cố định không tháo được.
+C. bằng hàn.
+D. bằng đinh tán.
+Lời giải: Phân loại mối ghép.
+
+Câu 8. Máy tiện CNC khác máy tiện vạn năng ở chỗ
+*A. chuyển động dao được điều khiển theo chương trình số.
+B. không có trục chính.
+C. chỉ gia công gỗ.
+D. không cần điện.
+Lời giải: Đặc điểm CNC.
+
+Câu 9. Hiệu suất của động cơ đốt trong hiện nay thường vào khoảng
+*A. 25–45%.
+B. 90–99%.
+C. 1–2%.
+D. 100%.
+Lời giải: Phần lớn nhiệt mất qua khí thải và làm mát.
+
+Câu 10. Nguyên nhân khiến động cơ bị kích nổ là
+*A. tỉ số nén quá cao so với nhiên liệu, góc đánh lửa quá sớm.
+B. dùng dầu bôi trơn tốt.
+C. lọc gió sạch.
+D. nhiệt độ thấp.
+Lời giải: Nguyên nhân kích nổ.
+
+Câu 11. Đầu to thanh truyền lắp với
+*A. chốt khuỷu của trục khuỷu.
+B. pít-tông.
+C. xupap.
+D. bugi.
+Lời giải: Cấu tạo thanh truyền.
+
+Câu 12. Cảm biến nhiệt độ nước làm mát gửi tín hiệu tới
+*A. ECU và đồng hồ nhiệt độ trên bảng táp lô.
+B. bugi.
+C. lốp xe.
+D. gương chiếu hậu.
+Lời giải: Ứng dụng cảm biến trên ô tô.
+
+Câu 13. Dẫn động bốn bánh (4WD) có ưu điểm
+*A. tăng khả năng bám đường, vượt địa hình xấu.
+B. tiết kiệm nhiên liệu nhất.
+C. không cần hộp số.
+D. không cần phanh.
+Lời giải: Ưu điểm 4WD.
+
+Câu 14. Kĩ thuật điện tử giúp ngành y tế
+*A. chế tạo máy chụp X quang, máy siêu âm, máy đo điện tim.
+B. trồng thuốc nam.
+C. nấu thuốc bằng củi.
+D. không liên quan.
+Lời giải: Ứng dụng điện tử trong y tế.
+
+Câu 15. Trên một động cơ ba pha ghi 220/380 V – Δ/Y. Lưới có U_d = 380 V thì phải nối
+*A. hình sao (Y).
+B. hình tam giác (Δ).
+C. song song ba cuộn.
+D. nối tiếp ba cuộn vào một pha.
+Lời giải: Mỗi cuộn chịu 220 V → nối sao ở lưới 380 V.
+
+Câu 16. Điện năng không thể dự trữ với lượng lớn nên hệ thống điện phải
+*A. luôn cân bằng giữa sản xuất và tiêu thụ.
+B. sản xuất tuỳ ý.
+C. tắt hết vào ban đêm.
+D. không cần điều độ.
+Lời giải: Đặc điểm sản xuất điện.
+
+Câu 17. Kìm cắt dây, tua vít, bút thử điện là
+*A. dụng cụ lắp đặt, kiểm tra điện.
+B. dụng cụ nấu ăn.
+C. dụng cụ đo chiều dài.
+D. linh kiện điện tử.
+Lời giải: Dụng cụ thợ điện.
+
+Câu 18. Dùng bút thử điện để
+*A. kiểm tra dây nào có điện (dây pha).
+B. đo chính xác điện áp.
+C. đo điện trở.
+D. tăng điện áp.
+Lời giải: Công dụng bút thử điện.
+
+Câu 19. Điện trở có vòng màu cam – cam – đen – kim nhũ có giá trị
+*A. 33 Ω ± 5%.
+B. 330 Ω ± 5%.
+C. 3,3 Ω ± 5%.
+D. 3,3 kΩ ± 5%.
+Lời giải: 3, 3, ×1 = 33 Ω.
+
+Câu 20. Transistor được dùng như khoá điện tử hoạt động ở hai trạng thái
+*A. tắt (ngưng dẫn) và bão hoà (dẫn hoàn toàn).
+B. chỉ vùng khuếch đại.
+C. chỉ đánh thủng.
+D. phát sáng và tắt.
+Lời giải: Chế độ khoá.
+
+Câu 21. Mạch khuếch đại không đảo có R_ht = 0 (nối tắt) và R₁ hở mạch gọi là
+*A. mạch lặp điện áp (K = 1).
+B. mạch đảo.
+C. mạch so sánh.
+D. mạch tích phân.
+Lời giải: Mạch đệm điện áp.
+
+Câu 22. Với A = 0, B = 1, cổng NAND cho đầu ra
+*A. 1.
+B. 0.
+C. 2.
+D. không xác định.
+Lời giải: 0·1 = 0 → đảo = 1.
+
+Câu 23. 1 byte gồm
+*A. 8 bit.
+B. 4 bit.
+C. 16 bit.
+D. 10 bit.
+Lời giải: Đơn vị thông tin.
+
+Câu 24. Module Bluetooth HC-05 ghép với Arduino cho phép
+*A. điều khiển thiết bị từ điện thoại qua kết nối không dây.
+B. đo nhiệt độ.
+C. chỉnh lưu.
+D. khuếch đại âm thanh.
+Lời giải: Ứng dụng module Bluetooth.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về dung sai và lắp ghép:
+a) Kích thước ghi Ø20±0,05 cho phép sai lệch 0,05 mm về mỗi phía. (Đ)
+b) Dung sai nhỏ thì yêu cầu gia công chính xác hơn. (Đ)
+c) Dung sai càng nhỏ thì chi phí gia công càng rẻ. (S)
+d) Lắp ghép có độ dôi dùng khi cần mối ghép chặt. (Đ)
+Lời giải:
+**a) Đúng.** Sai lệch ±0,05 mm.
+**b) Đúng.** Yêu cầu chính xác.
+**c) Sai.** Chính xác cao thì tốn kém hơn.
+**d) Đúng.** Lắp chặt.
+
+Câu 2. Về ô tô và môi trường:
+a) Khí thải động cơ đốt trong có CO, NOx, hạt bụi. (Đ)
+b) Bộ xúc tác khí thải giúp giảm chất độc hại. (Đ)
+c) Ô tô không ảnh hưởng đến chất lượng không khí đô thị. (S)
+d) Bảo dưỡng động cơ định kì giúp giảm khí thải. (Đ)
+Lời giải:
+**a) Đúng.** Thành phần khí thải.
+**b) Đúng.** Bộ xúc tác ba thành phần.
+**c) Sai.** Giao thông là nguồn ô nhiễm lớn.
+**d) Đúng.** Động cơ tốt cháy sạch hơn.
+
+Câu 3. Đường dây truyền tải công suất 2 MW ở điện áp 22 kV, điện trở dây 5 Ω (hệ số công suất bằng 1).
+a) Dòng điện trên dây xấp xỉ 91 A. (Đ)
+b) Công suất hao phí xấp xỉ 41 kW. (Đ)
+c) Nếu tăng điện áp lên 110 kV, hao phí tăng 25 lần. (S)
+d) Hao phí tỉ lệ nghịch với bình phương điện áp. (Đ)
+Lời giải:
+**a) Đúng.** I = 2·10⁶/22 000 ≈ 91 A.
+**b) Đúng.** P = I²R ≈ 91² × 5 ≈ 41 kW.
+**c) Sai.** Hao phí giảm 25 lần.
+**d) Đúng.** P_hp = P²R/U².
+
+Câu 4. Về mạch logic hai công tắc đèn cầu thang:
+a) Đèn sáng khi hai công tắc ở trạng thái khác nhau có thể mô tả bằng cổng XOR. (Đ)
+b) Gạt bất kì công tắc nào cũng làm đèn đổi trạng thái. (Đ)
+c) Mạch cầu thang cần đúng hai công tắc một cực một ngả thông thường. (S)
+d) Trong thực tế dùng hai công tắc ba cực (hai ngả). (Đ)
+Lời giải:
+**a) Đúng.** Bảng chân lí XOR.
+**b) Đúng.** Tính chất XOR.
+**c) Sai.** Công tắc thường không thực hiện được.
+**d) Đúng.** Công tắc hai ngả.
