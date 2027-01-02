@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 45
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Một hệ thống kĩ thuật gồm nhiều phần tử liên kết với nhau nhằm
+*A. thực hiện một chức năng nhất định.
+B. không có mục đích.
+C. trang trí.
+D. gây tiếng ồn.
+Lời giải: Khái niệm hệ thống kĩ thuật.
+
+Câu 2. Công nghệ điện – cơ được ứng dụng trong
+*A. quạt điện, máy bơm, máy giặt.
+B. bóng đèn sợi đốt.
+C. pin.
+D. bàn là.
+Lời giải: Điện năng → cơ năng.
+
+Câu 3. Trên bản vẽ lắp, chi tiết được đánh số theo
+*A. thứ tự, có đường dẫn và số vị trí, ghi trong bảng kê.
+B. màu sắc.
+C. giá tiền.
+D. khối lượng.
+Lời giải: Đánh số vị trí chi tiết.
+
+Câu 4. Góc 45° trên bản vẽ được ghi
+*A. trên đường kích thước cung tròn, có kí hiệu độ.
+B. bằng chữ R.
+C. bằng kí hiệu Ø.
+D. không bao giờ ghi.
+Lời giải: Ghi kích thước góc.
+
+Câu 5. Yếu tố kinh tế trong thiết kế liên quan đến
+*A. chi phí vật liệu, gia công, vận hành.
+B. màu sắc.
+C. tên thương hiệu.
+D. sở thích cá nhân người thiết kế.
+Lời giải: Yếu tố tài chính.
+
+Câu 6. Kim loại đen gồm
+*A. gang và thép.
+B. đồng và nhôm.
+C. vàng và bạc.
+D. kẽm và thiếc.
+Lời giải: Phân loại kim loại.
+
+Câu 7. Đo đường kính lỗ nhỏ chính xác dùng
+*A. thước cặp (mỏ đo trong) hoặc panme đo trong.
+B. thước dây.
+C. thước lá.
+D. cân.
+Lời giải: Dụng cụ đo lỗ.
+
+Câu 8. Hệ thống quản lí chất lượng trong sản xuất cơ khí giúp
+*A. đảm bảo sản phẩm đạt tiêu chuẩn.
+B. tăng phế phẩm.
+C. giảm chất lượng.
+D. không cần kiểm tra.
+Lời giải: Quản lí chất lượng.
+
+Câu 9. Nguồn động lực của xe máy điện là
+*A. động cơ điện và pin (ắc quy).
+B. động cơ xăng 4 kì.
+C. động cơ điêzen.
+D. sức người.
+Lời giải: Xe máy điện.
+
+Câu 10. Công suất động cơ tăng khi
+*A. tăng lượng hoà khí cháy (mở bướm ga) trong giới hạn.
+B. đóng hoàn toàn bướm ga.
+C. tắt bugi.
+D. tháo xéc măng.
+Lời giải: Điều chỉnh công suất.
+
+Câu 11. Khi xéc măng mòn, hiện tượng thường gặp là
+*A. hao dầu, khói xanh, giảm công suất.
+B. tăng công suất.
+C. tiết kiệm dầu.
+D. máy nổ êm hơn.
+Lời giải: Dấu hiệu mòn xéc măng.
+
+Câu 12. Hệ thống đánh lửa chỉ có trên động cơ
+*A. xăng (và gas).
+B. điêzen.
+C. điện.
+D. hơi nước.
+Lời giải: Động cơ cháy cưỡng bức.
+
+Câu 13. Hệ thống điều hoà không khí trên ô tô thuộc nhóm
+*A. hệ thống điện và tiện nghi.
+B. truyền lực.
+C. treo.
+D. phanh.
+Lời giải: Phân nhóm hệ thống ô tô.
+
+Câu 14. Chức năng của bộ điều khiển trong hệ thống tự động là
+*A. xử lí tín hiệu vào và đưa ra lệnh điều khiển.
+B. phát điện.
+C. chiếu sáng.
+D. làm mát.
+Lời giải: Vai trò bộ điều khiển.
+
+Câu 15. Lưới điện ba pha bốn dây 380/220 V cấp cho một khu nhà; các hộ một pha nên được
+*A. chia đều vào ba pha để tải cân bằng.
+B. dồn hết vào một pha.
+C. nối giữa hai dây pha.
+D. nối giữa dây trung tính và đất.
+Lời giải: Cân bằng tải.
+
+Câu 16. Vai trò của hệ thống điện quốc gia là
+*A. sản xuất, truyền tải, phân phối điện năng đến người tiêu dùng.
+B. sản xuất xăng dầu.
+C. cung cấp nước sạch.
+D. truyền hình.
+Lời giải: Vai trò hệ thống điện.
+
+Câu 17. Cầu dao có chức năng
+*A. đóng cắt mạch điện bằng tay.
+B. tự động đo điện năng.
+C. tăng áp.
+D. chiếu sáng.
+Lời giải: Công dụng cầu dao.
+
+Câu 18. Việc sử dụng điện hợp lí và tiết kiệm giúp
+*A. giảm nhu cầu xây thêm nhà máy điện, bảo vệ môi trường.
+B. tăng khí thải.
+C. tăng hoá đơn.
+D. tăng quá tải.
+Lời giải: Ý nghĩa tiết kiệm điện.
+
+Câu 19. Hai tụ điện 6 μF mắc nối tiếp có điện dung tương đương
+*A. 3 μF.
+B. 12 μF.
+C. 6 μF.
+D. 36 μF.
+Lời giải: Nối tiếp: C = C₁C₂/(C₁ + C₂).
+
+Câu 20. Điốt chỉnh lưu 1N4007 chịu được điện áp ngược tối đa khoảng
+*A. 1000 V.
+B. 5 V.
+C. 12 V.
+D. 100 kV.
+Lời giải: Thông số 1N4007.
+
+Câu 21. Trong mạch khuếch đại đảo, điểm nối vào cửa đảo được gọi là
+*A. điểm đất ảo (điện áp xấp xỉ 0).
+B. điểm nguồn dương.
+C. điểm nguồn âm.
+D. điểm đầu ra.
+Lời giải: Đất ảo.
+
+Câu 22. Cổng AND 3 đầu vào cho đầu ra bằng 1 khi
+*A. cả ba đầu vào bằng 1.
+B. có ít nhất một đầu vào bằng 1.
+C. cả ba đầu vào bằng 0.
+D. hai đầu vào bằng 1.
+Lời giải: Cổng AND.
+
+Câu 23. Số thập phân 9 biểu diễn nhị phân là
+A. 1011.
+*B. 1001.
+C. 1100.
+D. 0110.
+Lời giải: 8 + 1 = 9.
+
+Câu 24. Chân GND trên Arduino là
+*A. chân nối đất (0 V).
+B. chân 5 V.
+C. chân tín hiệu tương tự.
+D. chân reset.
+Lời giải: Chân đất.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ in 3D và CNC:
+a) CNC là phương pháp gia công bớt vật liệu (cắt gọt). (Đ)
+b) In 3D là phương pháp gia công thêm vật liệu (bồi đắp). (Đ)
+c) Máy CNC không cần chương trình điều khiển. (S)
+d) Cả hai công nghệ đều cần mô hình số trên máy tính. (Đ)
+Lời giải:
+**a) Đúng.** CNC cắt gọt.
+**b) Đúng.** In 3D bồi đắp.
+**c) Sai.** CNC chạy theo chương trình (G-code).
+**d) Đúng.** Dữ liệu CAD/CAM.
+
+Câu 2. Về ô tô hybrid:
+a) Ô tô hybrid có cả động cơ đốt trong và động cơ điện. (Đ)
+b) Khi phanh, động cơ điện có thể làm máy phát nạp lại pin. (Đ)
+c) Ô tô hybrid luôn tiêu tốn nhiều nhiên liệu hơn ô tô thường. (S)
+d) Ô tô hybrid giúp giảm khí thải trong đô thị. (Đ)
+Lời giải:
+**a) Đúng.** Khái niệm hybrid.
+**b) Đúng.** Phanh tái sinh.
+**c) Sai.** Thường tiết kiệm nhiên liệu hơn.
+**d) Đúng.** Chạy điện ở tốc độ thấp.
+
+Câu 3. Đường dây một pha dài cấp điện cho tải 2,2 kW ở 220 V; tổng điện trở dây đi và về 0,5 Ω.
+a) Dòng điện trên dây là 10 A. (Đ)
+b) Sụt áp trên dây là 5 V. (Đ)
+c) Công suất hao phí trên dây là 500 W. (S)
+d) Tăng tiết diện dây giúp giảm hao phí. (Đ)
+Lời giải:
+**a) Đúng.** 2200/220 = 10 A.
+**b) Đúng.** 10 × 0,5 = 5 V.
+**c) Sai.** P = I²R = 100 × 0,5 = 50 W.
+**d) Đúng.** R giảm khi tiết diện tăng.
+
+Câu 4. Về điều khiển tốc độ động cơ DC bằng PWM:
+a) PWM thay đổi độ rộng xung để điều chỉnh điện áp trung bình. (Đ)
+b) Độ rộng xung càng lớn, động cơ quay càng nhanh. (Đ)
+c) PWM làm thay đổi tần số điện lưới 50 Hz. (S)
+d) Arduino tạo PWM bằng hàm analogWrite(). (Đ)
+Lời giải:
+**a) Đúng.** Nguyên lí PWM.
+**b) Đúng.** Điện áp trung bình tăng.
+**c) Sai.** PWM không liên quan tần số lưới.
+**d) Đúng.** Hàm tạo PWM.

@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 44
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đâu là sản phẩm của công nghệ vật liệu mới?
+*A. Vật liệu composite sợi carbon.
+B. Gạch đất nung thủ công.
+C. Gỗ tự nhiên chưa xử lí.
+D. Đá cuội.
+Lời giải: Vật liệu mới.
+
+Câu 2. Chuyển giao công nghệ là
+*A. đưa công nghệ từ nơi này sang nơi khác để áp dụng.
+B. huỷ bỏ công nghệ.
+C. giữ bí mật mãi mãi.
+D. bán phế liệu.
+Lời giải: Khái niệm chuyển giao công nghệ.
+
+Câu 3. Khung bản vẽ được vẽ bằng
+*A. nét liền đậm, cách mép giấy một khoảng quy định.
+B. nét đứt.
+C. nét liền mảnh sát mép giấy.
+D. nét gạch chấm.
+Lời giải: Quy ước khung bản vẽ.
+
+Câu 4. Hình chiếu bằng của hình nón đặt đứng là
+*A. hình tròn.
+B. hình tam giác.
+C. hình chữ nhật.
+D. hình vuông.
+Lời giải: Nhìn từ trên.
+
+Câu 5. Thử nghiệm sản phẩm mẫu nhằm
+*A. kiểm tra xem sản phẩm có đạt các tiêu chí đề ra.
+B. trang trí.
+C. bán ngay.
+D. tăng giá.
+Lời giải: Mục đích thử nghiệm.
+
+Câu 6. Vật liệu dùng làm lõi máy biến áp là
+*A. thép kĩ thuật điện (tôn silic).
+B. nhôm.
+C. nhựa.
+D. gỗ.
+Lời giải: Vật liệu dẫn từ.
+
+Câu 7. Máy khoan đứng dùng để
+*A. khoan lỗ chính xác trên chi tiết.
+B. tiện trục.
+C. cắt tôn.
+D. hàn thép.
+Lời giải: Công dụng máy khoan.
+
+Câu 8. Sản xuất cơ khí tác động tới môi trường qua
+*A. tiếng ồn, phoi, dầu thải, khí thải.
+B. không có tác động.
+C. chỉ tạo cây xanh.
+D. chỉ tạo nước sạch.
+Lời giải: Tác động môi trường.
+
+Câu 9. Động cơ đốt trong cung cấp động lực cho máy phát điện trên tàu thuỷ, xe lửa điêzen theo kiểu
+*A. động cơ dẫn động máy phát, điện cấp cho động cơ điện kéo (truyền động điện).
+B. không cần máy phát.
+C. chỉ dùng buồm.
+D. chỉ dùng pin AA.
+Lời giải: Đầu máy điêzen – điện.
+
+Câu 10. Đặc điểm nào không phải của động cơ 4 kì?
+A. Mỗi chu trình trục khuỷu quay 2 vòng.
+B. Có kì nạp, nén, nổ, thải riêng biệt.
+*C. Mỗi vòng quay trục khuỷu có một lần nổ ở mỗi xi lanh.
+D. Thường dùng cơ cấu phối khí xupap.
+Lời giải: Động cơ 4 kì: mỗi 2 vòng mới có 1 lần nổ.
+
+Câu 11. Má khuỷu nối
+*A. cổ trục và chốt khuỷu của trục khuỷu.
+B. pít-tông và xéc măng.
+C. xupap và lò xo.
+D. bugi và bô bin.
+Lời giải: Cấu tạo trục khuỷu.
+
+Câu 12. Két làm mát dầu trên một số động cơ dùng để
+*A. giảm nhiệt độ dầu bôi trơn.
+B. làm nóng dầu.
+C. lọc xăng.
+D. tăng áp suất nước.
+Lời giải: Két làm mát dầu.
+
+Câu 13. Giảm xóc (giảm chấn) thường được lắp
+*A. song song với lò xo hệ thống treo.
+B. trong hộp số.
+C. trong động cơ.
+D. trên vô lăng.
+Lời giải: Bố trí giảm chấn.
+
+Câu 14. Người làm nghề lập trình nhúng cần biết
+*A. điện tử, vi điều khiển, ngôn ngữ lập trình.
+B. chỉ may vá.
+C. chỉ nấu ăn.
+D. chỉ hội hoạ.
+Lời giải: Yêu cầu nghề.
+
+Câu 15. Động cơ ba pha ghi "Δ 380 V" được nối vào lưới 380/220 V theo kiểu
+*A. tam giác.
+B. sao.
+C. song song một pha.
+D. nối tiếp một pha.
+Lời giải: Mỗi cuộn chịu 380 V → nối tam giác.
+
+Câu 16. Điện gió ngoài khơi có ưu điểm
+*A. gió mạnh, ổn định hơn trên đất liền.
+B. không cần tua bin.
+C. không cần truyền tải.
+D. gây ô nhiễm khói bụi.
+Lời giải: Ưu điểm điện gió ngoài khơi.
+
+Câu 17. Sơ đồ lắp đặt mạng điện thể hiện
+*A. vị trí lắp đặt, cách đi dây của thiết bị trong thực tế.
+B. chỉ nguyên lí hoạt động.
+C. chỉ giá thành.
+D. chỉ màu sơn tường.
+Lời giải: Sơ đồ lắp đặt.
+
+Câu 18. Để an toàn khi dùng máy giặt, cần
+*A. nối đất vỏ máy, đặt nơi khô ráo.
+B. đặt trong vũng nước.
+C. dùng dây trần.
+D. bỏ phích cắm ba chấu.
+Lời giải: An toàn máy giặt.
+
+Câu 19. Điện trở có vòng màu nâu – xám – đỏ – kim nhũ có giá trị
+*A. 1,8 kΩ ± 5%.
+B. 180 Ω ± 5%.
+C. 18 kΩ ± 5%.
+D. 182 Ω ± 5%.
+Lời giải: 1, 8, ×10² = 1800 Ω.
+
+Câu 20. Cảm biến tiệm cận điện cảm phát hiện được
+*A. vật kim loại ở gần.
+B. ánh sáng.
+C. âm thanh.
+D. mùi.
+Lời giải: Cảm biến tiệm cận.
+
+Câu 21. Op-amp dùng làm mạch so sánh, nguồn ±12 V; U₊ = 2 V, U₋ = 3 V thì U_ra xấp xỉ
+A. +12 V.
+*B. −12 V.
+C. 0 V.
+D. 1 V.
+Lời giải: U₊ < U₋ → đầu ra bão hoà âm.
+
+Câu 22. Biểu thức (A + B)' theo định lí De Morgan bằng
+*A. A'·B'.
+B. A' + B'.
+C. A·B.
+D. A + B.
+Lời giải: De Morgan.
+
+Câu 23. Dạng tín hiệu ra của flip-flop là
+*A. tín hiệu số (0 hoặc 1).
+B. tín hiệu hình sin.
+C. tín hiệu âm thanh.
+D. ánh sáng.
+Lời giải: Phần tử nhớ số.
+
+Câu 24. Trong Arduino, biến kiểu int dùng để lưu
+*A. số nguyên.
+B. chuỗi kí tự.
+C. số thực có phần thập phân.
+D. giá trị đúng/sai duy nhất.
+Lời giải: Kiểu dữ liệu int.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về thiết kế và công nghệ:
+a) Thiết kế giúp biến ý tưởng thành sản phẩm cụ thể. (Đ)
+b) Công nghệ mới tạo ra khả năng thiết kế sản phẩm mới. (Đ)
+c) Thiết kế không cần quan tâm đến khả năng chế tạo. (S)
+d) Nhà thiết kế cần hiểu về vật liệu và công nghệ gia công. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò thiết kế.
+**b) Đúng.** Công nghệ thúc đẩy thiết kế.
+**c) Sai.** Phải chế tạo được.
+**d) Đúng.** Kiến thức cần có.
+
+Câu 2. Về hệ thống phun xăng điện tử:
+a) ECU nhận tín hiệu từ nhiều cảm biến. (Đ)
+b) Vòi phun được điều khiển bằng tín hiệu điện. (Đ)
+c) Hệ thống không cần bơm xăng. (S)
+d) Phun xăng điện tử giúp tiết kiệm nhiên liệu. (Đ)
+Lời giải:
+**a) Đúng.** Cảm biến lưu lượng khí, nhiệt độ, vị trí bướm ga…
+**b) Đúng.** Vòi phun điện từ.
+**c) Sai.** Cần bơm xăng tạo áp suất.
+**d) Đúng.** Định lượng chính xác.
+
+Câu 3. Máy biến áp có N₁ = 500 vòng, N₂ = 2500 vòng, U₁ = 220 V (bỏ qua hao phí).
+a) Đây là máy tăng áp. (Đ)
+b) U₂ = 1100 V. (Đ)
+c) Dòng điện thứ cấp lớn hơn dòng điện sơ cấp. (S)
+d) Công suất hai cuộn xấp xỉ bằng nhau. (Đ)
+Lời giải:
+**a) Đúng.** N₂ > N₁.
+**b) Đúng.** 220 × 5 = 1100 V.
+**c) Sai.** I₂ = I₁/5, nhỏ hơn.
+**d) Đúng.** Bỏ qua hao phí.
+
+Câu 4. Về mạch báo cháy dùng cảm biến khói và còi:
+a) Cảm biến khói phát hiện khói và gửi tín hiệu. (Đ)
+b) Còi báo động được kích hoạt khi có khói vượt ngưỡng. (Đ)
+c) Mạch báo cháy không cần nguồn điện. (S)
+d) Có thể gửi cảnh báo qua điện thoại bằng module IoT. (Đ)
+Lời giải:
+**a) Đúng.** Vai trò cảm biến.
+**b) Đúng.** Cơ cấu chấp hành.
+**c) Sai.** Cần nguồn (pin hoặc lưới).
+**d) Đúng.** Ứng dụng IoT.
