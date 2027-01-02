@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 47
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Điều nào sau đây là tác động tích cực của công nghệ tới xã hội?
+*A. Nâng cao chất lượng y tế, giáo dục, giao thông.
+B. Gây ô nhiễm.
+C. Gây nghiện thiết bị.
+D. Gây thất nghiệp mà không tạo việc làm mới.
+Lời giải: Tác động tích cực.
+
+Câu 2. Công nghệ mạ điện dùng để
+*A. phủ lớp kim loại mỏng lên bề mặt chống gỉ, trang trí.
+B. cắt thép.
+C. đúc gang.
+D. hàn nhôm.
+Lời giải: Ứng dụng mạ điện.
+
+Câu 3. Số đo kích thước trên bản vẽ là
+*A. kích thước thật của vật thể, không phụ thuộc tỉ lệ.
+B. kích thước đo trên giấy.
+C. kích thước nhân tỉ lệ.
+D. kích thước chia tỉ lệ.
+Lời giải: Quy ước ghi kích thước.
+
+Câu 4. Hình chiếu đứng của hình cầu là
+*A. hình tròn.
+B. hình vuông.
+C. hình tam giác.
+D. hình elip dẹt.
+Lời giải: Hình cầu nhìn từ mọi phía là hình tròn.
+
+Câu 5. Quy trình thiết kế kĩ thuật kết thúc bằng
+*A. lập hồ sơ kĩ thuật và chuyển giao sản xuất.
+B. xác định vấn đề.
+C. tìm hiểu tổng quan.
+D. phác thảo ý tưởng.
+Lời giải: Bước cuối quy trình.
+
+Câu 6. Vật liệu bán dẫn phổ biến để chế tạo linh kiện điện tử là
+*A. silic (Si).
+B. đồng.
+C. nhôm.
+D. cao su.
+Lời giải: Vật liệu bán dẫn.
+
+Câu 7. Kiểm tra độ phẳng bề mặt dùng
+*A. thước thẳng (thước kiểm) và căn lá.
+B. đồng hồ vạn năng.
+C. nhiệt kế.
+D. cân.
+Lời giải: Dụng cụ kiểm tra độ phẳng.
+
+Câu 8. Ứng dụng của cánh tay robot trong kho hàng là
+*A. gắp, xếp, phân loại hàng hoá tự động.
+B. nấu ăn.
+C. trồng cây.
+D. may vá.
+Lời giải: Tự động hoá kho.
+
+Câu 9. Để khởi động động cơ xe máy, có thể dùng
+*A. đề điện hoặc đạp cần khởi động.
+B. bơm nước.
+C. bơm hơi lốp.
+D. bật đèn pha.
+Lời giải: Hệ thống khởi động xe máy.
+
+Câu 10. Động cơ 4 kì xăng có kì nạp kéo dài khoảng
+*A. gần nửa vòng quay trục khuỷu (180° và các góc mở sớm, đóng muộn).
+B. 2 vòng.
+C. 10 vòng.
+D. 0°.
+Lời giải: Mỗi kì ứng với khoảng 180°.
+
+Câu 11. Bạc lót (ổ trượt) trên trục khuỷu giúp
+*A. giảm ma sát, mài mòn giữa trục và ổ đỡ.
+B. đánh lửa.
+C. làm mát.
+D. lọc dầu.
+Lời giải: Vai trò bạc lót.
+
+Câu 12. Bướm ga điều khiển
+*A. lượng không khí (hoặc hoà khí) nạp vào động cơ.
+B. lượng nước làm mát.
+C. lượng dầu bôi trơn.
+D. điện áp bugi.
+Lời giải: Vai trò bướm ga.
+
+Câu 13. Đèn xi nhan (báo rẽ) thuộc hệ thống
+*A. chiếu sáng và tín hiệu.
+B. truyền lực.
+C. lái.
+D. treo.
+Lời giải: Hệ thống điện ô tô.
+
+Câu 14. Bộ điều khiển PID thường dùng để
+*A. điều khiển chính xác nhiệt độ, tốc độ, vị trí trong công nghiệp.
+B. chiếu sáng.
+C. đo khối lượng.
+D. chỉnh lưu.
+Lời giải: Ứng dụng điều khiển PID.
+
+Câu 15. Cho lưới 380/220 V. Tải ba pha gồm ba cuộn dây 38 Ω nối tam giác. Công suất tổng (cos φ = 1) bằng
+A. 3,8 kW.
+*B. 11,4 kW.
+C. 6,6 kW.
+D. 1,27 kW.
+Lời giải: I_p = 10 A; P = 3 × 380 × 10 = 11,4 kW.
+
+Câu 16. Nguồn điện phân tán (điện mặt trời áp mái) có ưu điểm
+*A. sản xuất gần nơi tiêu thụ, giảm tổn thất truyền tải.
+B. tăng tổn thất truyền tải.
+C. cần đường dây 500 kV riêng.
+D. chỉ dùng ban đêm.
+Lời giải: Ưu điểm nguồn phân tán.
+
+Câu 17. Trong mạng điện trong nhà, các đồ dùng điện được mắc
+*A. song song với nhau.
+B. nối tiếp với nhau.
+C. nối tiếp với aptomat tổng và song song với đất.
+D. tuỳ ý.
+Lời giải: Để cùng điện áp 220 V.
+
+Câu 18. Cách bảo quản thiết bị điện an toàn là
+*A. giữ khô ráo, kiểm tra dây dẫn định kì.
+B. để nơi ẩm ướt.
+C. kéo dây để rút phích.
+D. để dây bị chuột cắn.
+Lời giải: Bảo quản thiết bị điện.
+
+Câu 19. Cuộn cảm cho dòng điện một chiều đi qua
+*A. dễ dàng (chỉ có điện trở dây).
+B. không qua.
+C. chỉ qua khi tần số cao.
+D. phát sáng.
+Lời giải: Với dòng một chiều Z_L = 0.
+
+Câu 20. Cảm biến gia tốc (accelerometer) trong điện thoại dùng để
+*A. xác định hướng nghiêng, chuyển động.
+B. đo nhiệt độ.
+C. đo âm thanh.
+D. đo ánh sáng.
+Lời giải: Ứng dụng cảm biến gia tốc.
+
+Câu 21. Mạch khuếch đại không đảo với U_vào = 0,5 V cần U_ra = 4 V thì hệ số khuếch đại phải bằng
+A. 4.
+*B. 8.
+C. 2.
+D. 0,125.
+Lời giải: K = 4/0,5 = 8.
+
+Câu 22. Với A = 1, B = 0, biểu thức Y = A ⊕ B bằng
+*A. 1.
+B. 0.
+C. 2.
+D. không xác định.
+Lời giải: Hai đầu vào khác nhau.
+
+Câu 23. Bộ giải mã 2 sang 4 có
+*A. 2 đầu vào, 4 đầu ra.
+B. 4 đầu vào, 2 đầu ra.
+C. 2 đầu vào, 2 đầu ra.
+D. 4 đầu vào, 4 đầu ra.
+Lời giải: Bộ giải mã n sang 2ⁿ.
+
+Câu 24. Ưu điểm của Arduino cho học sinh là
+*A. mã nguồn mở, dễ lập trình, nhiều thư viện và cảm biến.
+B. rất đắt.
+C. không lập trình được.
+D. chỉ dùng cho nhà máy lớn.
+Lời giải: Ưu điểm Arduino.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vật liệu mới:
+a) Vật liệu nano có tính chất khác biệt so với vật liệu thông thường. (Đ)
+b) Vật liệu composite được dùng trong hàng không, thể thao. (Đ)
+c) Vật liệu mới không có ứng dụng trong đời sống. (S)
+d) Vật liệu thông minh có thể thay đổi tính chất theo tác động bên ngoài. (Đ)
+Lời giải:
+**a) Đúng.** Hiệu ứng kích thước nano.
+**b) Đúng.** Ứng dụng composite.
+**c) Sai.** Ứng dụng rộng rãi.
+**d) Đúng.** Ví dụ hợp kim nhớ hình.
+
+Câu 2. Về hệ thống nhiên liệu xe máy dùng bộ chế hoà khí:
+a) Bộ chế hoà khí hoà trộn xăng với không khí. (Đ)
+b) Bướm ga điều chỉnh lượng hoà khí vào xi lanh. (Đ)
+c) Bộ chế hoà khí định lượng chính xác hơn phun xăng điện tử. (S)
+d) Lọc gió bẩn làm hoà khí đậm, tốn xăng. (Đ)
+Lời giải:
+**a) Đúng.** Chức năng.
+**b) Đúng.** Vai trò bướm ga.
+**c) Sai.** Phun điện tử chính xác hơn.
+**d) Đúng.** Thiếu không khí.
+
+Câu 3. Về sự cố điện thường gặp:
+a) Ngắn mạch xảy ra khi dây pha chạm trực tiếp dây trung tính. (Đ)
+b) Ngắn mạch làm dòng điện tăng đột ngột rất lớn. (Đ)
+c) Aptomat không có tác dụng khi ngắn mạch. (S)
+d) Rò điện ra vỏ thiết bị có thể gây điện giật. (Đ)
+Lời giải:
+**a) Đúng.** Khái niệm ngắn mạch.
+**b) Đúng.** Điện trở mạch rất nhỏ.
+**c) Sai.** Aptomat ngắt khi ngắn mạch.
+**d) Đúng.** Nguy hiểm rò điện.
+
+Câu 4. Về vi điều khiển và IoT trong nông nghiệp:
+a) Có thể đo độ ẩm đất, nhiệt độ để tưới tự động. (Đ)
+b) Dữ liệu cảm biến có thể gửi lên điện thoại qua Wi-Fi. (Đ)
+c) IoT không thể ứng dụng cho nông nghiệp. (S)
+d) Hệ thống giúp tiết kiệm nước và công lao động. (Đ)
+Lời giải:
+**a) Đúng.** Ứng dụng.
+**b) Đúng.** Module Wi-Fi (ví dụ ESP8266).
+**c) Sai.** Nông nghiệp thông minh dùng IoT.
+**d) Đúng.** Lợi ích.

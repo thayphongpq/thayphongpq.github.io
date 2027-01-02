@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 46
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Đổi mới sáng tạo trong công nghệ thường bắt đầu từ
+*A. nhu cầu thực tế và ý tưởng giải quyết vấn đề.
+B. sao chép hoàn toàn.
+C. không có nhu cầu.
+D. ngẫu nhiên không mục đích.
+Lời giải: Nguồn gốc đổi mới.
+
+Câu 2. Công nghệ đúc áp lực thích hợp để sản xuất
+*A. chi tiết hợp kim nhôm, kẽm số lượng lớn, chính xác.
+B. tượng đơn chiếc bằng đất.
+C. trục thép dài.
+D. tấm kính.
+Lời giải: Ứng dụng đúc áp lực.
+
+Câu 3. Đường kích thước của đường kính được vẽ
+*A. đi qua tâm, có kí hiệu Ø trước con số.
+B. không qua tâm.
+C. bằng nét đứt.
+D. bằng chữ R.
+Lời giải: Ghi kích thước đường kính.
+
+Câu 4. Phần mềm vẽ kĩ thuật 2D/3D thông dụng là
+*A. phần mềm CAD.
+B. phần mềm xử lí bảng tính.
+C. phần mềm nghe nhạc.
+D. trình duyệt web.
+Lời giải: Công cụ CAD.
+
+Câu 5. "Tính khả thi" của phương án thiết kế nghĩa là
+*A. có thể thực hiện được với nguồn lực, công nghệ hiện có.
+B. rất đẹp.
+C. rất đắt.
+D. chưa ai làm.
+Lời giải: Tiêu chí khả thi.
+
+Câu 6. Cao su được dùng làm lốp xe, đệm chống rung vì
+*A. đàn hồi tốt, chịu mài mòn, cách điện.
+B. dẫn điện tốt.
+C. cứng như thép.
+D. giòn.
+Lời giải: Tính chất cao su.
+
+Câu 7. Sai số đo có thể do
+*A. dụng cụ, người đo, điều kiện môi trường.
+B. màu sắc vật đo.
+C. tên vật đo.
+D. giá thành vật đo.
+Lời giải: Nguồn sai số.
+
+Câu 8. Tự động hoá giúp doanh nghiệp
+*A. giảm giá thành, tăng chất lượng ổn định.
+B. tăng phế phẩm.
+C. giảm năng suất.
+D. tăng tai nạn.
+Lời giải: Lợi ích tự động hoá.
+
+Câu 9. Tỉ số truyền của hộp số càng lớn (số thấp) thì
+*A. mô men ở bánh xe càng lớn, tốc độ xe càng nhỏ.
+B. tốc độ xe càng lớn.
+C. mô men càng nhỏ.
+D. không ảnh hưởng.
+Lời giải: Số thấp tăng lực kéo.
+
+Câu 10. Nhiên liệu khí (CNG, LPG) dùng cho động cơ đốt trong có ưu điểm
+*A. cháy sạch hơn, ít khí thải độc hại.
+B. tạo nhiều khói đen.
+C. không cháy được.
+D. độc hơn xăng.
+Lời giải: Ưu điểm nhiên liệu khí.
+
+Câu 11. Bugi gồm các bộ phận chính
+*A. điện cực giữa, điện cực bên, sứ cách điện, thân.
+B. pít-tông, xéc măng.
+C. lò xo, nấm.
+D. cánh quạt, trục.
+Lời giải: Cấu tạo bugi.
+
+Câu 12. Nếu thiếu nước làm mát, động cơ có thể
+*A. quá nhiệt, bó máy, hỏng gioăng nắp máy.
+B. chạy êm hơn.
+C. tiết kiệm xăng hơn.
+D. tăng tuổi thọ.
+Lời giải: Hậu quả quá nhiệt.
+
+Câu 13. Lốp không săm (tubeless) có ưu điểm
+*A. khi thủng xì hơi chậm, an toàn hơn.
+B. không bao giờ thủng.
+C. không cần bơm.
+D. nặng hơn lốp có săm.
+Lời giải: Ưu điểm lốp không săm.
+
+Câu 14. Lĩnh vực điện tử viễn thông tạo ra
+*A. mạng điện thoại di động, Internet, truyền hình.
+B. máy cày.
+C. xoong nồi.
+D. quần áo.
+Lời giải: Ứng dụng viễn thông.
+
+Câu 15. Tải ba pha đối xứng nối tam giác có dòng điện pha 5 A, dòng điện dây bằng
+*A. khoảng 8,66 A.
+B. 5 A.
+C. 15 A.
+D. 2,89 A.
+Lời giải: I_d = √3 × 5 ≈ 8,66 A.
+
+Câu 16. Thuỷ điện tích năng dùng để
+*A. tích trữ năng lượng: bơm nước lên hồ khi thừa điện, phát điện khi thiếu.
+B. sản xuất xăng.
+C. lọc nước sinh hoạt.
+D. tưới ruộng.
+Lời giải: Thuỷ điện tích năng.
+
+Câu 17. Kí hiệu "⊗" hoặc vòng tròn có chữ thập trên sơ đồ nguyên lí thường là
+*A. đèn.
+B. tụ điện.
+C. điốt.
+D. transistor.
+Lời giải: Kí hiệu đèn.
+
+Câu 18. Khi thay bóng đèn, cần
+*A. ngắt công tắc hoặc aptomat trước.
+B. thay khi đang có điện, tay ướt.
+C. đứng trên ghế kim loại chạm đất.
+D. không cần chú ý gì.
+Lời giải: An toàn khi thay đèn.
+
+Câu 19. Giá trị điện trở 220 kΩ theo vòng màu bốn vạch là
+*A. đỏ – đỏ – vàng.
+B. đỏ – đỏ – cam.
+C. đỏ – đỏ – đỏ.
+D. đỏ – đỏ – xanh lá.
+Lời giải: 22 × 10⁴ = 220 kΩ; vàng là ×10⁴.
+
+Câu 20. Vai trò của điện trở kéo lên (pull-up) trong mạch số là
+*A. giữ đầu vào ở mức cao khi không có tín hiệu tác động.
+B. khuếch đại tín hiệu.
+C. chỉnh lưu.
+D. phát sáng.
+Lời giải: Tránh thả nổi đầu vào.
+
+Câu 21. Điện áp ra của mạch khuếch đại không đảo luôn
+*A. cùng pha với điện áp vào.
+B. ngược pha.
+C. bằng 0.
+D. lệch pha 90°.
+Lời giải: Mạch không đảo.
+
+Câu 22. Biểu thức logic Y = A'·B có giá trị 1 khi
+*A. A = 0, B = 1.
+B. A = 1, B = 1.
+C. A = 0, B = 0.
+D. A = 1, B = 0.
+Lời giải: 1·1 = 1.
+
+Câu 23. Bộ dồn kênh (multiplexer) có chức năng
+*A. chọn một trong nhiều tín hiệu vào để đưa ra một đầu ra.
+B. khuếch đại.
+C. chỉnh lưu.
+D. lưu trữ năng lượng.
+Lời giải: Chức năng MUX.
+
+Câu 24. Để Arduino gửi dữ liệu lên máy tính hiển thị, dùng lệnh
+*A. Serial.println().
+B. digitalRead().
+C. pinMode().
+D. delay().
+Lời giải: Giao tiếp nối tiếp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về quy trình đọc bản vẽ lắp:
+a) Đọc khung tên, bảng kê để biết tên sản phẩm và các chi tiết. (Đ)
+b) Phân tích hình biểu diễn để biết vị trí các chi tiết. (Đ)
+c) Bản vẽ lắp không có kích thước nào. (S)
+d) Tìm hiểu trình tự tháo lắp và công dụng sản phẩm. (Đ)
+Lời giải:
+**a) Đúng.** Bước 1.
+**b) Đúng.** Phân tích hình biểu diễn.
+**c) Sai.** Có kích thước chung, kích thước lắp ghép.
+**d) Đúng.** Tổng hợp.
+
+Câu 2. Về hệ thống truyền lực xe máy:
+a) Xe số dùng li hợp và hộp số có cấp. (Đ)
+b) Xe tay ga dùng bộ truyền đai vô cấp (CVT). (Đ)
+c) Xe máy không có bộ truyền xích hay đai nào. (S)
+d) Xích tải cần được căng và bôi trơn định kì. (Đ)
+Lời giải:
+**a) Đúng.** Xe số.
+**b) Đúng.** Xe ga.
+**c) Sai.** Có xích (xe số) hoặc đai (xe ga).
+**d) Đúng.** Bảo dưỡng xích.
+
+Câu 3. Một hộ gia đình tiêu thụ 300 kWh/tháng; thay 10 bóng sợi đốt 60 W bằng LED 9 W, mỗi bóng dùng 5 h/ngày.
+a) Mỗi bóng tiết kiệm 51 W. (Đ)
+b) Mỗi ngày tiết kiệm 2,55 kWh. (Đ)
+c) Mỗi tháng (30 ngày) tiết kiệm khoảng 7,65 kWh. (S)
+d) Việc thay đèn LED có lợi cho môi trường. (Đ)
+Lời giải:
+**a) Đúng.** 60 − 9 = 51 W.
+**b) Đúng.** 10 × 51 × 5 = 2550 Wh.
+**c) Sai.** 2,55 × 30 = 76,5 kWh.
+**d) Đúng.** Giảm phát thải.
+
+Câu 4. Về mạch logic bảo vệ máy ép: máy chạy (Y = 1) khi người vận hành nhấn đồng thời hai nút A và B.
+a) Dùng cổng AND là phù hợp. (Đ)
+b) Thiết kế này giúp tay người không ở trong vùng nguy hiểm. (Đ)
+c) Chỉ cần nhấn một nút máy đã chạy. (S)
+d) Y = A·B. (Đ)
+Lời giải:
+**a) Đúng.** Điều kiện đồng thời.
+**b) Đúng.** Hai tay đều bận nhấn nút.
+**c) Sai.** Cần cả hai nút.
+**d) Đúng.** Biểu thức AND.
