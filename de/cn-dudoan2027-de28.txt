@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 28
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Kĩ thuật là
+*A. việc ứng dụng nguyên lí khoa học để thiết kế, chế tạo, vận hành máy móc, công trình.
+B. chỉ là lí thuyết thuần tuý.
+C. một loại vật liệu.
+D. một ngành nghệ thuật.
+Lời giải: Khái niệm kĩ thuật.
+
+Câu 2. Công nghệ sinh học thuộc nhóm công nghệ nào trong các ví dụ sau?
+*A. Công nghệ mới ứng dụng rộng rãi trong y tế, nông nghiệp.
+B. Công nghệ cơ khí đúc.
+C. Công nghệ điện – cơ.
+D. Công nghệ luyện kim.
+Lời giải: Phân loại công nghệ.
+
+Câu 3. Đường gióng kích thước được vẽ bằng
+*A. nét liền mảnh.
+B. nét liền đậm.
+C. nét đứt.
+D. nét gạch chấm đậm.
+Lời giải: Quy ước nét vẽ.
+
+Câu 4. Ren ngoài (ren trục) trên bản vẽ được quy ước vẽ đường đỉnh ren bằng
+*A. nét liền đậm.
+B. nét đứt.
+C. nét liền mảnh.
+D. nét lượn sóng.
+Lời giải: Quy ước vẽ ren.
+
+Câu 5. Nghiên cứu, thu thập thông tin trong thiết kế nhằm
+*A. hiểu rõ vấn đề, các giải pháp đã có và ràng buộc.
+B. bán sản phẩm.
+C. bỏ qua nhu cầu người dùng.
+D. chọn màu trang trí.
+Lời giải: Bước tìm hiểu tổng quan.
+
+Câu 6. Vật liệu gốm kĩ thuật có đặc tính
+*A. cứng, chịu nhiệt cao, cách điện, giòn.
+B. dẻo, dễ uốn.
+C. dẫn điện rất tốt.
+D. nhẹ như xốp.
+Lời giải: Tính chất gốm kĩ thuật.
+
+Câu 7. Dũa, cưa, đục là các dụng cụ
+*A. gia công cơ khí cầm tay.
+B. đo lường.
+C. điện tử.
+D. tháo lắp bằng điện.
+Lời giải: Dụng cụ gia công thủ công.
+
+Câu 8. Dây chuyền sản xuất tự động sử dụng PLC để
+*A. điều khiển trình tự hoạt động của máy móc theo chương trình.
+B. chiếu sáng nhà xưởng.
+C. làm mát động cơ.
+D. đóng gói thủ công.
+Lời giải: Vai trò PLC.
+
+Câu 9. Động cơ đốt trong được phân loại theo nhiên liệu gồm
+*A. động cơ xăng, động cơ điêzen, động cơ gas.
+B. động cơ 1 xi lanh và 2 xi lanh.
+C. động cơ đặt trước và đặt sau.
+D. động cơ màu đỏ và màu đen.
+Lời giải: Phân loại theo nhiên liệu.
+
+Câu 10. Trong động cơ 2 kì, quá trình nạp và thải được thực hiện qua
+*A. các cửa nạp, cửa thải, cửa quét trên xi lanh.
+B. xupap và trục cam.
+C. bugi.
+D. két nước.
+Lời giải: Động cơ 2 kì dùng cửa khí.
+
+Câu 11. Pít-tông có rãnh để lắp
+*A. xéc măng.
+B. bugi.
+C. xupap.
+D. trục cam.
+Lời giải: Cấu tạo pít-tông.
+
+Câu 12. Bơm dầu trong hệ thống bôi trơn cưỡng bức có nhiệm vụ
+*A. đưa dầu có áp suất tới các bề mặt ma sát.
+B. đưa xăng tới vòi phun.
+C. đưa nước tới két.
+D. tạo tia lửa điện.
+Lời giải: Vai trò bơm dầu.
+
+Câu 13. Phanh đĩa trên ô tô hoạt động nhờ
+*A. má phanh kẹp vào đĩa phanh quay cùng bánh xe.
+B. lò xo đẩy bánh xe.
+C. gió thổi ngược.
+D. ắc quy hãm.
+Lời giải: Nguyên lí phanh đĩa.
+
+Câu 14. Cảm biến là thiết bị
+*A. biến đổi đại lượng vật lí (nhiệt, ánh sáng, áp suất…) thành tín hiệu điện.
+B. tạo ra năng lượng điện lớn.
+C. chỉ hiển thị hình ảnh.
+D. thay thế nguồn điện.
+Lời giải: Khái niệm cảm biến.
+
+Câu 15. Cách nối tải ba pha phụ thuộc vào
+*A. điện áp định mức của tải và điện áp lưới.
+B. màu dây.
+C. khối lượng tải.
+D. giờ sử dụng.
+Lời giải: Chọn cách nối sao/tam giác.
+
+Câu 16. Điện mặt trời áp mái giúp hộ gia đình
+*A. tự sản xuất điện, giảm tiền điện, giảm phát thải.
+B. tăng tiền điện.
+C. tăng khí thải.
+D. không sử dụng được.
+Lời giải: Lợi ích điện mặt trời.
+
+Câu 17. Cầu chì bảo vệ mạch điện nhờ
+*A. dây chảy đứt khi dòng điện vượt quá định mức.
+B. tăng điện áp.
+C. giảm tần số.
+D. tạo từ trường.
+Lời giải: Nguyên lí cầu chì.
+
+Câu 18. Khi đi ra khỏi phòng, để tiết kiệm điện nên
+*A. tắt đèn, quạt, điều hoà không cần thiết.
+B. bật hết đèn.
+C. mở cửa khi điều hoà chạy.
+D. để ti vi chờ cả ngày.
+Lời giải: Thói quen tiết kiệm điện.
+
+Câu 19. Biến trở được dùng để
+*A. điều chỉnh giá trị điện trở trong mạch (ví dụ chỉnh âm lượng).
+B. chỉnh lưu.
+C. phát sáng.
+D. lưu trữ điện tích.
+Lời giải: Công dụng biến trở.
+
+Câu 20. Điốt chỉnh lưu cho dòng điện đi qua chủ yếu theo
+*A. một chiều (từ anôt sang catôt).
+B. hai chiều như nhau.
+C. không chiều nào.
+D. chiều từ catôt sang anôt khi phân cực thuận.
+Lời giải: Tính chỉnh lưu của điốt.
+
+Câu 21. Mạch khuếch đại không đảo có hệ số khuếch đại 11, R₁ = 1 kΩ thì R_ht bằng
+A. 11 kΩ.
+*B. 10 kΩ.
+C. 1 kΩ.
+D. 12 kΩ.
+Lời giải: 1 + R_ht/R₁ = 11 → R_ht = 10 kΩ.
+
+Câu 22. Biểu thức Y = (A·B)' là của cổng
+*A. NAND.
+B. NOR.
+C. AND.
+D. OR.
+Lời giải: Đảo của AND.
+
+Câu 23. Bộ giải mã BCD sang LED 7 đoạn dùng để
+*A. hiển thị chữ số thập phân từ mã nhị phân.
+B. khuếch đại âm thanh.
+C. chỉnh lưu.
+D. ổn định điện áp.
+Lời giải: Ứng dụng giải mã.
+
+Câu 24. Cảm biến siêu âm HC-SR04 ghép với Arduino dùng để
+*A. đo khoảng cách.
+B. đo nhiệt độ.
+C. đo độ ẩm.
+D. đo cường độ dòng điện.
+Lời giải: Ứng dụng cảm biến siêu âm.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về hình chiếu vuông góc:
+a) Có ba hình chiếu cơ bản: đứng, bằng, cạnh. (Đ)
+b) Hình chiếu đứng và hình chiếu bằng có cùng chiều dài. (Đ)
+c) Hình chiếu cạnh luôn nằm dưới hình chiếu bằng. (S)
+d) Các hình chiếu phải đặt đúng vị trí theo quy ước. (Đ)
+Lời giải:
+**a) Đúng.** Ba hình chiếu cơ bản.
+**b) Đúng.** Quan hệ gióng.
+**c) Sai.** Hình chiếu cạnh nằm bên phải hình chiếu đứng (góc chiếu thứ nhất).
+**d) Đúng.** Quy ước bố trí.
+
+Câu 2. Về hệ thống làm mát bằng nước:
+a) Van hằng nhiệt giúp động cơ nhanh đạt nhiệt độ làm việc. (Đ)
+b) Nước làm mát hấp thụ nhiệt từ áo nước quanh xi lanh. (Đ)
+c) Nên mở nắp két nước ngay khi động cơ đang rất nóng. (S)
+d) Quạt gió tăng cường làm mát nước trong két. (Đ)
+Lời giải:
+**a) Đúng.** Van hằng nhiệt đóng khi nước còn nguội.
+**b) Đúng.** Nguyên lí trao đổi nhiệt.
+**c) Sai.** Nguy cơ bỏng do nước nóng áp suất cao.
+**d) Đúng.** Vai trò quạt gió.
+
+Câu 3. Một động cơ điện ba pha 380 V, công suất 5,5 kW, hệ số công suất 0,85, nối tam giác.
+a) Động cơ được cấp điện ba pha. (Đ)
+b) Điện áp trên mỗi cuộn dây là 380 V. (Đ)
+c) Dòng điện dây xấp xỉ 20 A. (S)
+d) Đảo hai dây pha bất kì làm động cơ đổi chiều quay. (Đ)
+Lời giải:
+**a) Đúng.** Động cơ ba pha.
+**b) Đúng.** Nối tam giác: U_p = U_d.
+**c) Sai.** I = 5500/(√3·380·0,85) ≈ 9,8 A.
+**d) Đúng.** Đổi thứ tự pha đổi chiều từ trường quay.
+
+Câu 4. Về Arduino:
+a) Arduino Uno có cả chân số và chân tương tự. (Đ)
+b) Có thể lập trình Arduino bằng phần mềm Arduino IDE. (Đ)
+c) Hàm setup() chạy lặp lại liên tục. (S)
+d) Có thể điều khiển độ sáng LED bằng PWM với analogWrite(). (Đ)
+Lời giải:
+**a) Đúng.** 14 chân số, 6 chân tương tự.
+**b) Đúng.** Môi trường lập trình.
+**c) Sai.** setup() chạy một lần.
+**d) Đúng.** PWM điều chỉnh độ sáng.
