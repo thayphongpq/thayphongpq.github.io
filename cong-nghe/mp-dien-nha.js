@@ -35,16 +35,16 @@
     var n = 0;
     TB.forEach(function (x, i) {
       if (!bat[i]) return;
-      var px = 310 + n * 64; n++;
+      var px = 310 + n * 66, lb = n % 2 ? 266 : 248; n++;
       c.strokeStyle = "#475569"; c.lineWidth = 2; c.beginPath(); c.moveTo(px, 120); c.lineTo(px, 200); c.moveTo(px, 160); c.stroke();
       c.fillStyle = co ? "#fde047" : "#cbd5e1"; c.beginPath(); c.arc(px, 215, 16, 0, 7); c.fill();
       if (co) { c.fillStyle = "rgba(253,224,71,0.35)"; c.beginPath(); c.arc(px, 215, 22 + 3 * Math.sin(t / 8 + i), 0, 7); c.fill(); }
-      c.fillStyle = "#0f172a"; c.font = "12px Segoe UI, Arial"; c.fillText(x[0], px - 24, 250);
+      c.fillStyle = "#0f172a"; c.font = "12px Segoe UI, Arial"; c.fillText(x[0], px - c.measureText(x[0]).width / 2, lb);
       c.font = "bold 15px Segoe UI, Arial";
     });
     var tl = Math.min(I / Idm, 1.3);
-    c.fillStyle = "#e2e8f0"; c.fillRect(310, 270, 600, 16); c.fillStyle = tl > 1 ? "#dc2626" : tl > 0.8 ? "#f59e0b" : "#16a34a"; c.fillRect(310, 270, 600 * Math.min(tl, 1), 16);
-    c.fillStyle = "#0f172a"; c.font = "13px Segoe UI, Arial"; c.fillText("Mức tải của aptomat", 310, 265);
+    c.fillStyle = "#e2e8f0"; c.fillRect(310, 296, 600, 16); c.fillStyle = tl > 1 ? "#dc2626" : tl > 0.8 ? "#f59e0b" : "#16a34a"; c.fillRect(310, 296, 600 * Math.min(tl, 1), 16);
+    c.fillStyle = "#0f172a"; c.font = "13px Segoe UI, Arial"; c.fillText("Mức tải của aptomat", 310, 290);
     if (ro) { c.fillStyle = "#dc2626"; c.font = "bold 16px Segoe UI, Arial"; c.fillText("⚡ Rò điện ra vỏ máy giặt!", 560, 60); }
     if (co && P > 0) { c.fillStyle = "#facc15"; for (var k = 0; k < 10; k++) { var s = ((t * Math.min(I / 3 + 1, 8) + k * 68) % 680); c.beginPath(); c.arc(280 + s, 120, 4, 0, 7); c.fill(); } }
   }
