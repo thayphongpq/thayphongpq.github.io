@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 20
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ giúp con người liên lạc tức thời qua khoảng cách xa là một ví dụ về mối quan hệ giữa công nghệ với
+A. tự nhiên.
+*B. xã hội.
+C. vật liệu.
+D. nhiên liệu.
+Lời giải: Công nghệ thông tin liên lạc thay đổi cách con người giao tiếp.
+
+Câu 2. Để đánh giá sản phẩm máy lọc nước, tiêu chí an toàn cần xem xét là
+*A. nước sau lọc đạt chuẩn vệ sinh, thiết bị không rò điện.
+B. màu vỏ máy.
+C. tên cửa hàng bán.
+D. số lượng quảng cáo.
+Lời giải: An toàn sức khoẻ và an toàn điện.
+
+Câu 3. Trong phép chiếu vuông góc, tia chiếu
+*A. vuông góc với mặt phẳng hình chiếu.
+B. song song với mặt phẳng hình chiếu.
+C. đi qua một điểm cố định.
+D. nghiêng 45°.
+Lời giải: Định nghĩa phép chiếu vuông góc.
+
+Câu 4. Hình chiếu phối cảnh thường dùng trong
+A. bản vẽ chế tạo bu lông.
+*B. bản vẽ thiết kế kiến trúc, nội thất để minh hoạ.
+C. sơ đồ mạch điện.
+D. bảng kê chi tiết.
+Lời giải: Phối cảnh tạo hình ảnh trực quan.
+
+Câu 5. Phương tiện hỗ trợ thiết kế kĩ thuật hiện đại gồm
+*A. máy tính, phần mềm CAD, máy in 3D, máy cắt laser.
+B. chỉ có bút chì.
+C. chỉ có thước dây.
+D. chỉ có giấy.
+Lời giải: Công cụ số hỗ trợ thiết kế.
+
+Câu 6. Thép không gỉ (inox) có đặc điểm
+*A. chống ăn mòn tốt nhờ chứa crôm (và niken).
+B. dễ gỉ trong không khí ẩm.
+C. cách điện.
+D. nhẹ hơn nhôm.
+Lời giải: Crôm tạo màng oxit bảo vệ.
+
+Câu 7. Phay là phương pháp gia công phù hợp để tạo
+A. lỗ sâu nhỏ.
+*B. mặt phẳng, rãnh, bánh răng.
+C. vật đúc.
+D. dây điện.
+Lời giải: Ứng dụng của phay.
+
+Câu 8. Tai nạn lao động trong cơ khí có thể giảm nhờ
+A. bỏ qua nội quy.
+*B. huấn luyện an toàn, che chắn máy, trang bị bảo hộ đầy đủ.
+C. làm việc khi mệt mỏi.
+D. tháo bỏ tấm che.
+Lời giải: Biện pháp an toàn lao động.
+
+Câu 9. Nguồn động lực của tàu hoả diesel – điện là
+A. chỉ động cơ điện lấy điện từ đường dây.
+*B. động cơ diesel kéo máy phát điện, cấp điện cho động cơ điện kéo bánh xe.
+C. máy hơi nước.
+D. sức kéo của người.
+Lời giải: Kết hợp động cơ diesel và truyền động điện.
+
+Câu 10. Một động cơ 4 kì quay 3000 vòng/phút. Số chu trình công tác mỗi xi lanh thực hiện trong một phút là
+A. 3000.
+*B. 1500.
+C. 6000.
+D. 750.
+Lời giải: Mỗi chu trình 2 vòng → 3000/2 = 1500.
+
+Câu 11. Trên động cơ, van hằng nhiệt thường đặt ở
+A. bánh xe.
+*B. đường nước ra từ động cơ tới két làm mát.
+C. bình xăng.
+D. ống xả.
+Lời giải: Điều tiết dòng nước qua két.
+
+Câu 12. Thân máy động cơ làm mát bằng nước có
+*A. áo nước bao quanh xi lanh.
+B. cánh tản nhiệt lớn.
+C. bugi.
+D. bánh đà.
+Lời giải: Nước lưu thông trong áo nước.
+
+Câu 13. Trong hệ thống truyền lực, truyền lực chính có nhiệm vụ
+*A. tăng mô men, giảm tốc độ và đổi hướng truyền mô men vuông góc tới bán trục.
+B. ngắt truyền động.
+C. phanh xe.
+D. làm mát dầu.
+Lời giải: Cặp bánh răng côn của truyền lực chính.
+
+Câu 14. Khi thiết kế mạch điện chiếu sáng, công tắc điều khiển một đèn được mắc
+*A. nối tiếp với đèn.
+B. song song với đèn.
+C. song song với nguồn.
+D. không cần mắc.
+Lời giải: Công tắc nối tiếp để đóng cắt dòng qua đèn.
+
+Câu 15. Trong nguồn ba pha nối sao, điểm nối chung ba cuộn dây gọi là
+A. điểm pha.
+*B. điểm trung tính.
+C. điểm nối đất bắt buộc.
+D. điểm tam giác.
+Lời giải: Điểm trung tính nối ra dây trung tính.
+
+Câu 16. Lưới điện thông minh (smart grid) có đặc điểm
+*A. dùng công nghệ số để giám sát, điều khiển hai chiều giữa nguồn và người dùng.
+B. không dùng máy tính.
+C. chỉ có nhiệt điện.
+D. không đo đếm điện năng.
+Lời giải: Tích hợp công nghệ thông tin.
+
+Câu 17. Để bảo vệ mạch điện khi xảy ra ngắn mạch, người ta dùng
+*A. aptomat hoặc cầu chì.
+B. công tắc.
+C. công tơ.
+D. ổ cắm.
+Lời giải: Thiết bị bảo vệ ngắn mạch.
+
+Câu 18. Dòng điện chạy qua cơ thể người theo đường nào nguy hiểm nhất?
+A. Từ ngón tay này sang ngón tay kia cùng bàn tay.
+*B. Từ tay qua ngực (qua tim) xuống chân.
+C. Chỉ qua móng tay.
+D. Qua tóc.
+Lời giải: Dòng đi qua tim gây nguy hiểm nhất.
+
+Câu 19. Tụ điện có điện dung càng lớn thì dung kháng ở cùng tần số càng
+A. lớn.
+*B. nhỏ.
+C. không đổi.
+D. bằng 0 với mọi tần số.
+Lời giải: Z_C = 1/(2πfC).
+
+Câu 20. Transistor trong mạch khuếch đại âm thanh làm việc ở chế độ
+A. luôn ngắt.
+*B. khuếch đại (vùng tuyến tính).
+C. luôn bão hoà.
+D. không cần phân cực.
+Lời giải: Để tín hiệu ra không bị méo.
+
+Câu 21. Mạch lọc thông thấp cho qua tín hiệu có tần số
+*A. thấp, chặn tín hiệu tần số cao.
+B. cao, chặn tần số thấp.
+C. chỉ tần số bằng 0.
+D. mọi tần số.
+Lời giải: Định nghĩa lọc thông thấp.
+
+Câu 22. Mạch dãy khác mạch tổ hợp ở chỗ
+*A. có phần tử nhớ, đầu ra phụ thuộc cả trạng thái trước.
+B. không có đầu vào.
+C. chỉ dùng cổng NOT.
+D. không dùng điện.
+Lời giải: Đặc điểm mạch dãy.
+
+Câu 23. Số nhị phân 1111 bằng số thập phân
+A. 14.
+*B. 15.
+C. 16.
+D. 11.
+Lời giải: 8 + 4 + 2 + 1 = 15.
+
+Câu 24. Khi nạp chương trình cho Arduino, bước "biên dịch" (compile) có tác dụng
+*A. kiểm tra lỗi cú pháp và dịch chương trình sang mã máy.
+B. xoá vi điều khiển.
+C. cấp điện cho LED.
+D. đo điện áp.
+Lời giải: Biên dịch trước khi nạp.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về khoa học, kĩ thuật, công nghệ:
+a) Khoa học trả lời câu hỏi "vì sao", kĩ thuật và công nghệ giải quyết câu hỏi "làm thế nào". (Đ)
+b) Phát minh định luật cảm ứng điện từ là cơ sở cho máy phát điện. (Đ)
+c) Kĩ thuật không cần dựa trên hiểu biết khoa học. (S)
+d) Công nghệ mới có thể tạo ra công cụ giúp khoa học phát triển. (Đ)
+Lời giải:
+**a) Đúng.** Phân biệt vai trò.
+**b) Đúng.** Faraday → máy phát điện.
+**c) Sai.** Kĩ thuật ứng dụng khoa học.
+**d) Đúng.** Ví dụ kính hiển vi điện tử.
+
+Câu 2. Về hệ thống bôi trơn:
+a) Dầu bôi trơn giúp giảm ma sát và mài mòn giữa các chi tiết. (Đ)
+b) Dầu bôi trơn còn giúp làm mát và làm sạch bề mặt ma sát. (Đ)
+c) Thiếu dầu bôi trơn không ảnh hưởng đến động cơ. (S)
+d) Đèn báo áp suất dầu sáng khi động cơ chạy là dấu hiệu cần kiểm tra ngay. (Đ)
+Lời giải:
+**a) Đúng.** Nhiệm vụ chính.
+**b) Đúng.** Nhiệm vụ phụ.
+**c) Sai.** Có thể làm bó máy, hỏng động cơ.
+**d) Đúng.** Áp suất dầu thấp nguy hiểm.
+
+Câu 3. Một máy biến áp phân phối hạ điện áp từ 22 kV xuống 0,4 kV.
+a) Đây là máy biến áp hạ áp. (Đ)
+b) Điện áp phía hạ áp 0,4 kV tương ứng lưới 380/220 V. (Đ)
+c) Máy biến áp làm thay đổi tần số dòng điện từ 50 Hz thành 60 Hz. (S)
+d) Máy biến áp này thuộc lưới phân phối. (Đ)
+Lời giải:
+**a) Đúng.** Điện áp ra nhỏ hơn điện áp vào.
+**b) Đúng.** 0,4 kV ≈ 380 V điện áp dây.
+**c) Sai.** Máy biến áp không đổi tần số.
+**d) Đúng.** 22 kV/0,4 kV là lưới phân phối.
+
+Câu 4. Về cổng logic:
+a) Cổng NOT còn gọi là cổng đảo. (Đ)
+b) Cổng NAND có đầu ra bằng đảo của cổng AND với cùng đầu vào. (Đ)
+c) Cổng NOR có đầu ra bằng 1 khi ít nhất một đầu vào bằng 1. (S)
+d) Có thể dùng IC chứa các cổng logic để lắp mạch báo cháy. (Đ)
+Lời giải:
+**a) Đúng.** Tên gọi khác.
+**b) Đúng.** NAND = NOT AND.
+**c) Sai.** NOR bằng 0 khi có đầu vào bằng 1.
+**d) Đúng.** Ví dụ IC 7432, 7408.

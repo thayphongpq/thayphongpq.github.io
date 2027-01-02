@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 21
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Trong các công nghệ sau, công nghệ nào là công nghệ mới?
+A. Rèn thủ công.
+B. Đúc khuôn cát.
+*C. Công nghệ in 3D kim loại.
+D. Cưa tay.
+Lời giải: In 3D là công nghệ mới.
+
+Câu 2. Việc đánh giá sự phù hợp của bản thân với một nghề kĩ thuật dựa trên
+*A. sở thích, năng lực, sức khoẻ và nhu cầu thị trường lao động.
+B. chỉ mức lương.
+C. ý kiến của một người bạn.
+D. màu đồng phục.
+Lời giải: Các yếu tố chọn nghề.
+
+Câu 3. Tỉ lệ nguyên hình trên bản vẽ là
+A. 1 : 2.
+*B. 1 : 1.
+C. 2 : 1.
+D. 1 : 10.
+Lời giải: Vẽ đúng kích thước thật.
+
+Câu 4. Trên hình chiếu đứng của một vật hình trụ đặt thẳng đứng, ta thấy hình
+A. tròn.
+*B. chữ nhật.
+C. tam giác.
+D. lục giác.
+Lời giải: Nhìn từ trước, hình trụ đứng là hình chữ nhật; nhìn từ trên là hình tròn.
+
+Câu 5. Bước "đề xuất và lựa chọn giải pháp" trong thiết kế kĩ thuật nhằm
+*A. đưa ra nhiều phương án và chọn phương án tốt nhất theo tiêu chí.
+B. bán sản phẩm.
+C. in bản vẽ.
+D. sửa lỗi chính tả.
+Lời giải: Nội dung của bước này.
+
+Câu 6. Nhựa nhiệt rắn thường dùng làm
+A. chai nước tái chế.
+*B. vỏ ổ cắm, công tắc, tay cầm chịu nhiệt.
+C. túi ni lông.
+D. ống hút.
+Lời giải: Chịu nhiệt, không chảy mềm khi nóng.
+
+Câu 7. Rèn khác đúc ở chỗ
+A. rèn dùng kim loại lỏng.
+*B. rèn làm kim loại ở trạng thái rắn (thường nung nóng) biến dạng dẻo dưới lực đập, ép.
+C. rèn không cần lực.
+D. rèn tạo ra phoi.
+Lời giải: Đúc dùng kim loại lỏng; rèn biến dạng dẻo.
+
+Câu 8. Quy trình chế tạo cơ khí thường bắt đầu bằng bước
+*A. thiết kế (lập bản vẽ).
+B. lắp ráp.
+C. đóng gói.
+D. bán hàng.
+Lời giải: Thiết kế là bước đầu.
+
+Câu 9. Động cơ hybrid trên ô tô là sự kết hợp giữa
+*A. động cơ đốt trong và động cơ điện.
+B. hai động cơ diesel.
+C. động cơ hơi nước và động cơ điện.
+D. động cơ điện và pin mặt trời bắt buộc.
+Lời giải: Định nghĩa xe hybrid.
+
+Câu 10. Đường kính xi lanh động cơ thường kí hiệu là
+*A. D.
+B. S.
+C. ε.
+D. R.
+Lời giải: D là đường kính, S là hành trình, ε là tỉ số nén, R là bán kính quay trục khuỷu.
+
+Câu 11. Cơ cấu trục khuỷu – thanh truyền gồm các chi tiết chính
+*A. pít-tông, thanh truyền, trục khuỷu.
+B. xupap, lò xo, trục cam.
+C. bugi, bô bin.
+D. két nước, quạt gió.
+Lời giải: Các chi tiết của cơ cấu trục khuỷu – thanh truyền.
+
+Câu 12. Hệ thống đánh lửa điện tử dùng cảm biến để
+A. bơm xăng.
+*B. xác định thời điểm đánh lửa phù hợp theo tốc độ, tải động cơ.
+C. làm mát bugi.
+D. tăng áp suất dầu.
+Lời giải: ECU tính thời điểm đánh lửa.
+
+Câu 13. Khi lốp xe bị mòn quá giới hạn, nguy cơ là
+A. xe chạy êm hơn.
+*B. giảm bám đường, dễ trượt khi phanh, nhất là đường ướt.
+C. tiết kiệm nhiên liệu.
+D. tăng độ an toàn.
+Lời giải: Gai lốp giúp thoát nước, bám đường.
+
+Câu 14. Kĩ thuật điện có vai trò trong đời sống như
+*A. chiếu sáng, sinh hoạt, thông tin liên lạc, giao thông điện.
+B. chỉ trong nhà máy.
+C. không liên quan đời sống.
+D. chỉ dùng trong quân sự.
+Lời giải: Điện có mặt khắp đời sống.
+
+Câu 15. Tải ba pha đối xứng nối tam giác, dòng điện pha 4 A. Dòng điện dây xấp xỉ
+A. 4 A.
+*B. 6,9 A.
+C. 12 A.
+D. 2,3 A.
+Lời giải: I_d = √3 × 4 ≈ 6,9 A.
+
+Câu 16. Hạn chế của nhà máy thuỷ điện lớn là
+*A. ngập đất rừng, ảnh hưởng hệ sinh thái và dân cư, phụ thuộc lượng nước.
+B. phát thải nhiều CO₂.
+C. cần nhiều than.
+D. không điều chỉnh được công suất.
+Lời giải: Tác động môi trường, xã hội của hồ chứa.
+
+Câu 17. Sơ đồ nguyên lí mạch đèn có ổ cắm: ổ cắm và đèn (kèm công tắc) mắc
+A. nối tiếp nhau.
+*B. song song nhau vào nguồn.
+C. ổ cắm nối tiếp công tắc.
+D. không liên quan.
+Lời giải: Các thiết bị dùng chung điện áp 220 V mắc song song.
+
+Câu 18. Bóng đèn LED có ưu điểm so với đèn sợi đốt là
+*A. hiệu suất cao, tuổi thọ dài, ít toả nhiệt.
+B. tiêu thụ điện nhiều hơn.
+C. tuổi thọ ngắn.
+D. nóng hơn.
+Lời giải: LED tiết kiệm điện.
+
+Câu 19. Điện trở mắc trong mạch phân áp dùng để
+*A. tạo ra điện áp nhỏ hơn từ nguồn lớn hơn.
+B. tích điện.
+C. phát sáng.
+D. chỉnh lưu.
+Lời giải: Cầu phân áp hai điện trở.
+
+Câu 20. Thông số "12 V – 1 A" ghi trên bộ nguồn (adapter) cho biết
+*A. điện áp ra 12 V, dòng điện ra tối đa 1 A.
+B. điện áp vào 12 V.
+C. công suất 1 W.
+D. tần số 12 Hz.
+Lời giải: Thông số đầu ra của bộ nguồn.
+
+Câu 21. Kí hiệu khuếch đại thuật toán trên sơ đồ là
+*A. hình tam giác có hai đầu vào (+, −) và một đầu ra ở đỉnh.
+B. hình tròn có mũi tên.
+C. hình chữ nhật có 3 vạch.
+D. hai vạch song song.
+Lời giải: Kí hiệu op-amp.
+
+Câu 22. Cổng logic NAND ba đầu vào cho đầu ra 0 khi
+*A. cả ba đầu vào bằng 1.
+B. cả ba đầu vào bằng 0.
+C. ít nhất một đầu vào bằng 0.
+D. hai đầu vào bằng 1.
+Lời giải: NAND chỉ bằng 0 khi tất cả bằng 1.
+
+Câu 23. Mạch đếm dùng trong đồng hồ số đếm giây thuộc loại
+A. mạch tổ hợp.
+*B. mạch dãy.
+C. mạch khuếch đại.
+D. mạch chỉnh lưu.
+Lời giải: Cần nhớ trạng thái đếm.
+
+Câu 24. Vi điều khiển được ứng dụng trong nông nghiệp thông minh để
+*A. đọc cảm biến độ ẩm đất và tự động bật máy bơm tưới.
+B. cày ruộng bằng tay.
+C. gặt lúa thủ công.
+D. sản xuất phân bón.
+Lời giải: Ứng dụng tưới tự động.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vật liệu mới:
+a) Vật liệu composite có thể vừa nhẹ vừa bền. (Đ)
+b) Vật liệu nano có kích thước cấu trúc cỡ nanomét. (Đ)
+c) Vật liệu mới luôn rẻ hơn vật liệu truyền thống. (S)
+d) Hợp kim nhớ hình có thể trở lại hình dạng ban đầu khi được nung nóng. (Đ)
+Lời giải:
+**a) Đúng.** Ưu điểm composite.
+**b) Đúng.** Định nghĩa.
+**c) Sai.** Nhiều vật liệu mới đắt.
+**d) Đúng.** Đặc tính nhớ hình.
+
+Câu 2. Về thông số động cơ: một động cơ có V_ct = 125 cm³, V_bc = 12,5 cm³.
+a) Thể tích toàn phần là 137,5 cm³. (Đ)
+b) Tỉ số nén là 11. (Đ)
+c) Tỉ số nén bằng V_ct/V_bc = 10. (S)
+d) Tỉ số nén này phù hợp với động cơ xăng. (Đ)
+Lời giải:
+**a) Đúng.** 125 + 12,5 = 137,5 cm³.
+**b) Đúng.** ε = 137,5/12,5 = 11.
+**c) Sai.** ε = V_tp/V_bc, không phải V_ct/V_bc.
+**d) Đúng.** Động cơ xăng ε khoảng 6–12.
+
+Câu 3. Về hệ thống điện trong gia đình:
+a) Mỗi hộ nên có aptomat tổng và các aptomat nhánh. (Đ)
+b) Dây trung tính có thể không cần nối tới ổ cắm. (S)
+c) Ổ cắm ba chấu có chấu nối đất để bảo vệ an toàn. (Đ)
+d) Vẽ sơ đồ nguyên lí và sơ đồ lắp đặt trước khi thi công. (Đ)
+Lời giải:
+**a) Đúng.** Bảo vệ chọn lọc.
+**b) Sai.** Ổ cắm cần cả dây pha và dây trung tính.
+**c) Đúng.** Chấu nối đất.
+**d) Đúng.** Quy trình thiết kế lắp đặt.
+
+Câu 4. Về mạch khuếch đại thuật toán mắc đảo, R_1 = 2 kΩ, R_ht = 10 kΩ, nguồn ±12 V:
+a) Hệ số khuếch đại bằng −5. (Đ)
+b) Với U_vào = 1 V, U_ra = −5 V. (Đ)
+c) Với U_vào = −2 V, U_ra = −10 V. (S)
+d) Với U_vào = 3 V, đầu ra bão hoà âm. (Đ)
+Lời giải:
+**a) Đúng.** K = −10/2 = −5.
+**b) Đúng.** −5 × 1 = −5 V.
+**c) Sai.** −5 × (−2) = +10 V.
+**d) Đúng.** −15 V vượt nguồn, bão hoà khoảng −12 V.
