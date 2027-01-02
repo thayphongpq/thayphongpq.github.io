@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 23
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Công nghệ nào sau đây thuộc nhóm công nghệ mới, có tác động lớn đến sản xuất?
+*A. Công nghệ in 3D.
+B. Cày bằng trâu.
+C. Dệt vải thủ công.
+D. Giã gạo bằng cối.
+Lời giải: In 3D là công nghệ chế tạo bồi đắp hiện đại.
+
+Câu 2. Tiêu chí "tính kinh tế" khi đánh giá một sản phẩm công nghệ nghĩa là
+*A. chi phí sản xuất, sử dụng hợp lí so với giá trị mang lại.
+B. màu sắc đẹp.
+C. kích thước lớn.
+D. có nhiều chức năng không cần thiết.
+Lời giải: Tiêu chí kinh tế.
+
+Câu 3. Hình chiếu bằng nằm ở vị trí nào so với hình chiếu đứng (phương pháp chiếu góc thứ nhất)?
+*A. Ngay bên dưới.
+B. Ngay bên trên.
+C. Bên trái.
+D. Bên phải.
+Lời giải: Quy ước bố trí hình chiếu.
+
+Câu 4. Đường kính ren trên bản vẽ được kí hiệu bằng chữ
+*A. M (ren hệ mét), ví dụ M20.
+B. R.
+C. Ø cho mọi loại ren.
+D. T.
+Lời giải: Kí hiệu ren hệ mét.
+
+Câu 5. Bước đầu tiên trong quy trình thiết kế kĩ thuật là
+*A. xác định vấn đề, nhu cầu.
+B. chế tạo mẫu.
+C. đánh giá sản phẩm.
+D. lập hồ sơ.
+Lời giải: Thiết kế bắt đầu từ vấn đề cần giải quyết.
+
+Câu 6. Vật liệu polymer có ưu điểm
+*A. nhẹ, cách điện, chống ăn mòn, dễ tạo hình.
+B. dẫn điện rất tốt.
+C. chịu nhiệt trên 2000 °C.
+D. cứng hơn kim cương.
+Lời giải: Đặc tính của polymer.
+
+Câu 7. Dụng cụ nào dùng để đo chính xác đường kính ngoài của trục đến 0,01 mm?
+*A. Panme.
+B. Thước lá.
+C. Thước cuộn.
+D. Ê ke.
+Lời giải: Panme có độ chính xác 0,01 mm.
+
+Câu 8. Robot công nghiệp thường được dùng trong dây chuyền để
+*A. hàn, sơn, lắp ráp, bốc xếp lặp lại với độ chính xác cao.
+B. thay thế toàn bộ kĩ sư thiết kế.
+C. tiếp khách.
+D. trồng lúa.
+Lời giải: Ứng dụng robot công nghiệp.
+
+Câu 9. Trong động cơ đốt trong, thể tích toàn phần bằng
+*A. thể tích công tác cộng thể tích buồng cháy.
+B. thể tích buồng cháy trừ thể tích công tác.
+C. chỉ thể tích buồng cháy.
+D. chỉ thể tích công tác.
+Lời giải: V_tp = V_ct + V_bc.
+
+Câu 10. Nhiên liệu được phun vào đường ống nạp hoặc trực tiếp vào xi lanh nhờ
+*A. vòi phun điều khiển điện tử.
+B. bugi.
+C. két nước.
+D. quạt gió.
+Lời giải: Hệ thống phun xăng điện tử.
+
+Câu 11. Bánh đà lắp ở đầu trục khuỷu có tác dụng
+*A. tích trữ động năng, giúp trục khuỷu quay đều.
+B. làm mát động cơ.
+C. bôi trơn xi lanh.
+D. đánh lửa.
+Lời giải: Vai trò bánh đà.
+
+Câu 12. Hệ thống khởi động trên ô tô thường dùng
+*A. động cơ điện một chiều lấy điện từ ắc quy.
+B. tay quay.
+C. sức gió.
+D. động cơ hơi nước.
+Lời giải: Máy khởi động điện.
+
+Câu 13. Ở ô tô, khi đạp phanh, dầu phanh truyền áp suất tới các xi lanh bánh xe theo
+*A. nguyên lí Pascal (chất lỏng truyền nguyên vẹn áp suất).
+B. định luật Ohm.
+C. định luật Faraday.
+D. nguyên lí Archimedes.
+Lời giải: Phanh thuỷ lực.
+
+Câu 14. Người làm nghề kĩ thuật điện cần có phẩm chất
+*A. cẩn thận, tuân thủ an toàn điện.
+B. liều lĩnh.
+C. làm việc tuỳ tiện.
+D. không cần kiến thức.
+Lời giải: Yêu cầu nghề nghiệp.
+
+Câu 15. Lưới điện ba pha bốn dây có điện áp pha 220 V thì điện áp dây bằng
+A. 220 V.
+*B. khoảng 380 V.
+C. 110 V.
+D. 660 V.
+Lời giải: U_d = √3·U_p ≈ 381 V.
+
+Câu 16. Trạm biến áp phân phối thường hạ điện áp từ
+*A. trung áp (22 kV) xuống 0,4 kV cho khu dân cư.
+B. 220 V lên 500 kV.
+C. 12 V lên 220 V.
+D. 500 kV xuống 5 V.
+Lời giải: Phân phối điện.
+
+Câu 17. Thiết bị đóng cắt dùng điều khiển chiếu sáng trong nhà phổ biến là
+*A. công tắc.
+B. máy biến áp.
+C. ắc quy.
+D. tụ điện.
+Lời giải: Công tắc đóng/ngắt mạch đèn.
+
+Câu 18. Để tiết kiệm điện khi dùng tủ lạnh, nên
+*A. hạn chế mở cửa lâu, không để thức ăn còn nóng vào tủ.
+B. mở cửa thường xuyên.
+C. đặt sát bếp nóng.
+D. cài nhiệt độ thấp nhất quanh năm.
+Lời giải: Sử dụng tủ lạnh tiết kiệm.
+
+Câu 19. Tụ điện có điện dung 100 μF, đơn vị μF bằng
+*A. 10⁻⁶ F.
+B. 10⁻³ F.
+C. 10⁻⁹ F.
+D. 10⁶ F.
+Lời giải: micro = 10⁻⁶.
+
+Câu 20. Điốt zener thường được dùng để
+*A. ổn định điện áp (phân cực ngược ở vùng đánh thủng).
+B. phát sáng.
+C. khuếch đại âm thanh.
+D. đo nhiệt độ.
+Lời giải: Ứng dụng điốt zener.
+
+Câu 21. Mạch khuếch đại không đảo dùng op-amp có R₁ = 10 kΩ, R_ht = 40 kΩ thì hệ số khuếch đại bằng
+A. 4.
+*B. 5.
+C. 0,25.
+D. −4.
+Lời giải: K = 1 + R_ht/R₁ = 1 + 4 = 5.
+
+Câu 22. Cổng NAND có đầu vào A = 1, B = 1 thì đầu ra bằng
+A. 1.
+*B. 0.
+C. không xác định.
+D. 2.
+Lời giải: NAND đảo của AND: 1·1 = 1 → 0.
+
+Câu 23. Số nhị phân 1010 tương ứng với số thập phân
+A. 8.
+*B. 10.
+C. 12.
+D. 5.
+Lời giải: 8 + 2 = 10.
+
+Câu 24. Trong chương trình Arduino, hàm loop() được
+*A. lặp đi lặp lại liên tục sau setup().
+B. chạy một lần duy nhất.
+C. chạy khi tắt nguồn.
+D. không bao giờ chạy.
+Lời giải: Cấu trúc chương trình Arduino.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về vật liệu cơ khí:
+a) Gang có độ cứng cao, giòn, đúc tốt. (Đ)
+b) Nhôm nhẹ, dẫn điện tốt, dùng làm dây dẫn. (Đ)
+c) Cao su là vật liệu kim loại. (S)
+d) Vật liệu composite kết hợp các vật liệu khác nhau để có tính chất tốt hơn. (Đ)
+Lời giải:
+**a) Đúng.** Tính chất của gang.
+**b) Đúng.** Ứng dụng nhôm.
+**c) Sai.** Cao su là vật liệu phi kim (polymer).
+**d) Đúng.** Khái niệm composite.
+
+Câu 2. Một động cơ 4 kì có 4 xi lanh, mỗi xi lanh có thể tích công tác 0,4 lít.
+a) Dung tích động cơ là 1,6 lít. (Đ)
+b) Trong một chu trình, trục khuỷu quay 2 vòng. (Đ)
+c) Mỗi xi lanh sinh công ở cả 4 kì. (S)
+d) Thứ tự nổ hợp lí giúp động cơ chạy êm hơn. (Đ)
+Lời giải:
+**a) Đúng.** 4 × 0,4 = 1,6 L.
+**b) Đúng.** Động cơ 4 kì: 720°.
+**c) Sai.** Chỉ kì nổ sinh công.
+**d) Đúng.** Phân bố lực đều.
+
+Câu 3. Một hộ dùng bếp từ 2000 W trung bình 1,5 h/ngày.
+a) Điện năng tiêu thụ mỗi ngày là 3 kWh. (Đ)
+b) Trong 30 ngày tiêu thụ 90 kWh. (Đ)
+c) Với giá 3000 đ/kWh, tiền điện của bếp mỗi tháng là 180 000 đ. (S)
+d) Dòng điện bếp ở 220 V xấp xỉ 9,1 A. (Đ)
+Lời giải:
+**a) Đúng.** 2 kW × 1,5 h = 3 kWh.
+**b) Đúng.** 3 × 30 = 90 kWh.
+**c) Sai.** 90 × 3000 = 270 000 đ.
+**d) Đúng.** 2000/220 ≈ 9,1 A.
+
+Câu 4. Về mạch điện tử:
+a) Mạch chỉnh lưu cầu dùng 4 điốt. (Đ)
+b) Tụ lọc làm điện áp sau chỉnh lưu bằng phẳng hơn. (Đ)
+c) Transistor chỉ có thể dùng làm điện trở cố định. (S)
+d) IC ổn áp 7805 cho điện áp ra khoảng 5 V. (Đ)
+Lời giải:
+**a) Đúng.** Cầu điốt.
+**b) Đúng.** Vai trò tụ lọc.
+**c) Sai.** Transistor dùng khuếch đại, khoá điện tử.
+**d) Đúng.** 78xx: xx là điện áp ra.
