@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 08
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Triển vọng phát triển của kĩ thuật điện trong tương lai gắn với
+A. giảm sử dụng điện trong sản xuất.
+*B. năng lượng tái tạo, lưới điện thông minh, phương tiện giao thông dùng điện.
+C. chỉ dùng nhiệt điện than.
+D. bỏ hệ thống truyền tải điện.
+Lời giải: Đó là các xu hướng chính của ngành điện.
+
+Câu 2. Nguồn ba pha nối tam giác thì
+*A. điện áp dây bằng điện áp pha.
+B. điện áp dây bằng √3 lần điện áp pha.
+C. có dây trung tính.
+D. dòng điện dây bằng dòng điện pha.
+Lời giải: Nối tam giác: U_d = U_p, I_d = √3·I_p, không có dây trung tính.
+
+Câu 3. Ba bóng đèn 220 V – 100 W nối sao vào lưới 380/220 V, mỗi pha một bóng. Dòng điện trên mỗi dây pha xấp xỉ
+*A. 0,45 A.
+B. 0,26 A.
+C. 0,79 A.
+D. 1,36 A.
+Lời giải: I = P/U = 100/220 ≈ 0,45 A; nối sao I_d = I_p.
+
+Câu 4. Thành phần nào của hệ thống điện quốc gia biến đổi các dạng năng lượng khác thành điện năng?
+*A. Nguồn điện (nhà máy điện).
+B. Lưới điện.
+C. Trạm biến áp.
+D. Phụ tải.
+Lời giải: Nhà máy điện là nguồn điện.
+
+Câu 5. Nhà máy điện gió biến đổi năng lượng theo trình tự
+A. điện năng → cơ năng → động năng gió.
+*B. động năng của gió → cơ năng cánh quạt, tuabin → điện năng.
+C. quang năng → điện năng.
+D. nhiệt năng → cơ năng → điện năng.
+Lời giải: Gió làm quay cánh, qua hộp số quay máy phát.
+
+Câu 6. Công suất định mức 1,5 HP của máy điều hoà xấp xỉ bằng
+A. 150 W.
+*B. 1100 W.
+C. 15 kW.
+D. 1,5 W.
+Lời giải: 1 HP ≈ 746 W → 1,5 HP ≈ 1120 W.
+
+Câu 7. Trong sơ đồ lắp đặt mạch đèn, aptomat nhánh được nối với
+*A. dây pha, trước công tắc và bóng đèn.
+B. dây trung tính, sau bóng đèn.
+C. dây nối đất.
+D. giữa hai cực của bóng đèn.
+Lời giải: Thiết bị bảo vệ đặt trên dây pha ở đầu nhánh.
+
+Câu 8. Dụng cụ nào giúp kiểm tra nhanh dây dẫn có điện hay không?
+A. Thước cặp.
+*B. Bút thử điện.
+C. Panme.
+D. Tua vít dẹt thường.
+Lời giải: Bút thử điện sáng khi chạm vào dây pha có điện.
+
+Câu 9. Để giảm điện năng tiêu thụ của máy giặt, cách làm hợp lí là
+A. giặt mỗi lần một ít quần áo.
+*B. giặt khi đủ lượng quần áo phù hợp, chọn chế độ giặt nước thường.
+C. luôn dùng nước nóng.
+D. để máy ở chế độ chờ cả ngày.
+Lời giải: Giặt đủ tải, hạn chế đun nước nóng giúp tiết kiệm điện.
+
+Câu 10. Tụ điện có kí hiệu 104 (tụ gốm) có điện dung
+A. 104 pF.
+*B. 100 nF.
+C. 10 µF.
+D. 104 µF.
+Lời giải: 10 × 10⁴ pF = 100 000 pF = 100 nF = 0,1 µF.
+
+Câu 11. Transistor lưỡng cực có thể dùng để
+A. chỉ chỉnh lưu dòng điện.
+*B. khuếch đại tín hiệu hoặc làm khoá điện tử.
+C. lưu trữ điện năng lâu dài.
+D. đo điện năng tiêu thụ.
+Lời giải: Hai ứng dụng chính của transistor.
+
+Câu 12. Mạch tích hợp (IC) có ưu điểm so với mạch rời là
+A. kích thước lớn hơn.
+*B. nhỏ gọn, tin cậy, tiêu thụ ít năng lượng, giá thành thấp khi sản xuất hàng loạt.
+C. khó sản xuất hàng loạt.
+D. không cần nguồn điện.
+Lời giải: Tích hợp nhiều linh kiện trên một chip mang lại các ưu điểm này.
+
+Câu 13. Trong mạch phát hiện dòng điện xoay chiều trong dây dẫn, linh kiện báo hiệu khi phát hiện có điện là
+A. tụ điện.
+B. cuộn cảm.
+*C. đèn LED.
+D. diode chỉnh lưu.
+Lời giải: LED sáng khi transistor dẫn.
+
+Câu 14. Mạch khuếch đại đảo: R_1 = 4,7 kΩ, R_ht = 47 kΩ, U_vào = −0,2 V. Điện áp ra là
+A. −2 V.
+*B. 2 V.
+C. 0,2 V.
+D. −0,02 V.
+Lời giải: U_ra = −(47/4,7)·(−0,2) = +2 V.
+
+Câu 15. Mức logic 1 trong mạch số dùng nguồn 5 V thường tương ứng với điện áp
+A. khoảng 0 V.
+*B. gần 5 V.
+C. −5 V.
+D. 220 V.
+Lời giải: Mức cao gần điện áp nguồn, mức thấp gần 0 V.
+
+Câu 16. Cổng NOR hai đầu vào với A = 1, B = 0 cho đầu ra
+*A. 0.
+B. 1.
+C. Bằng B.
+D. Không xác định.
+Lời giải: NOR = NOT(1 + 0) = NOT(1) = 0.
+
+Câu 17. Mạch đếm 4 bit đếm được tối đa bao nhiêu trạng thái?
+A. 4.
+B. 8.
+*C. 16.
+D. 32.
+Lời giải: 2⁴ = 16 trạng thái (0 đến 15).
+
+Câu 18. Vi điều khiển khác máy tính cá nhân ở chỗ
+*A. tích hợp CPU, bộ nhớ, cổng vào/ra trên một chip, dùng để điều khiển thiết bị chuyên dụng.
+B. có màn hình và bàn phím riêng.
+C. không lập trình được.
+D. luôn chạy hệ điều hành Windows.
+Lời giải: Vi điều khiển là máy tính nhỏ trên một chip, dùng trong hệ thống nhúng.
+
+Câu 19. Động cơ có đường kính xi lanh 50 mm, hành trình 50 mm. Thể tích công tác xấp xỉ
+A. 39 cm³.
+*B. 98 cm³.
+C. 196 cm³.
+D. 125 cm³.
+Lời giải: V_ct = π·(D/2)²·S = π × (2,5 cm)² × 5 cm ≈ 98 cm³.
+
+Câu 20. Hệ thống đánh lửa của động cơ xăng có nhiệm vụ
+A. cung cấp xăng cho xi lanh.
+*B. tạo tia lửa điện cao áp ở bugi đúng thời điểm để đốt cháy hỗn hợp.
+C. làm mát động cơ.
+D. khởi động động cơ.
+Lời giải: Bugi bật tia lửa gần cuối kì nén.
+
+Câu 21. Cơ cấu lái thuộc hệ thống nào của ô tô?
+A. Hệ thống truyền lực.
+*B. Hệ thống lái.
+C. Hệ thống phanh.
+D. Hệ thống treo.
+Lời giải: Cơ cấu lái biến chuyển động quay vô lăng thành chuyển động của dẫn động lái.
+
+Câu 22. Dây chuyền sản xuất tự động dùng cảm biến để
+A. trang trí máy móc.
+*B. thu nhận thông tin về sản phẩm, vị trí, trạng thái để bộ điều khiển xử lí.
+C. tăng tiếng ồn.
+D. thay thế hoàn toàn nguồn điện.
+Lời giải: Cảm biến là "giác quan" của hệ thống tự động.
+
+Câu 23. Hình chiếu phối cảnh hai điểm tụ thường dùng để
+A. chế tạo chi tiết máy chính xác.
+*B. biểu diễn các công trình kiến trúc, tạo cảm giác như nhìn thực tế.
+C. ghi kích thước chi tiết.
+D. vẽ sơ đồ điện.
+Lời giải: Phối cảnh cho hình ảnh giống mắt nhìn, dùng nhiều trong kiến trúc.
+
+Câu 24. Trong các tiêu chí đánh giá công nghệ, tiêu chí "độ tin cậy" thể hiện
+A. giá thành của công nghệ.
+*B. khả năng công nghệ hoạt động ổn định, ít hỏng hóc trong thời gian dài.
+C. màu sắc sản phẩm.
+D. số lượng người dùng.
+Lời giải: Độ tin cậy là khả năng hoạt động ổn định theo thời gian.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Một hộ gia đình dùng trung bình 250 kWh điện mỗi tháng.
+a) Nếu cả tháng chỉ dùng một thiết bị 1 kW thì thiết bị đó phải chạy 250 giờ. (Đ)
+b) Thay 10 bóng sợi đốt 60 W bằng 10 bóng LED 9 W, mỗi bóng bật 5 giờ/ngày, mỗi tháng (30 ngày) tiết kiệm được 76,5 kWh. (Đ)
+c) Để điều hoà ở 18 °C sẽ tiết kiệm điện hơn để ở 27 °C. (S)
+d) Rút phích các thiết bị ở chế độ chờ giúp giảm điện năng lãng phí. (Đ)
+Lời giải:
+**a) Đúng.** t = 250/1 = 250 h.
+**b) Đúng.** Tiết kiệm 10 × (60 − 9) × 5 × 30 = 76 500 Wh = 76,5 kWh.
+**c) Sai.** Nhiệt độ đặt càng thấp, máy chạy càng nhiều, tốn điện hơn.
+**d) Đúng.** Chế độ chờ vẫn tiêu thụ điện.
+
+Câu 2. Về cổng logic và mạch số:
+a) Cổng NAND và NOR được gọi là cổng vạn năng vì có thể tạo ra các cổng logic khác. (Đ)
+b) Cổng XOR cho đầu ra 1 khi hai đầu vào giống nhau. (S)
+c) Mạch dãy có phần tử nhớ nên đầu ra phụ thuộc trạng thái trước đó. (Đ)
+d) Cổng AND hai đầu vào cho đầu ra 1 trong 1 trên 4 tổ hợp đầu vào. (Đ)
+Lời giải:
+**a) Đúng.** Chỉ dùng NAND (hoặc NOR) có thể xây dựng mọi hàm logic.
+**b) Sai.** XOR ra 1 khi hai đầu vào khác nhau.
+**c) Đúng.** Đó là đặc điểm của mạch dãy.
+**d) Đúng.** Chỉ tổ hợp A = B = 1 cho ra 1.
+
+Câu 3. Về vật liệu và gia công cơ khí:
+a) Vật liệu có độ dẻo cao dễ rèn, dập, kéo sợi. (Đ)
+b) Khoan là phương pháp gia công không phoi. (S)
+c) Hàn là phương pháp nối các chi tiết kim loại bằng cách nung nóng chỗ nối đến trạng thái chảy hoặc dẻo. (Đ)
+d) Hợp kim nhôm được dùng nhiều trong chế tạo máy bay vì nhẹ và bền. (Đ)
+Lời giải:
+**a) Đúng.** Độ dẻo cho phép biến dạng mà không bị phá huỷ.
+**b) Sai.** Khoan là gia công cắt gọt, tạo phoi.
+**c) Đúng.** Đó là khái niệm hàn.
+**d) Đúng.** Khối lượng riêng nhỏ, độ bền riêng cao.
+
+Câu 4. Một học sinh viết chương trình Arduino làm LED ở chân 13 nhấp nháy: trong loop() có digitalWrite(13, HIGH); delay(500); digitalWrite(13, LOW); delay(500);
+a) Trong setup() cần có lệnh pinMode(13, OUTPUT). (Đ)
+b) LED sáng 0,5 giây rồi tắt 0,5 giây, lặp lại liên tục. (Đ)
+c) Chu kì nhấp nháy của LED là 500 ms. (S)
+d) Đổi delay(500) thành delay(250) ở cả hai chỗ thì LED nhấp nháy nhanh gấp đôi. (Đ)
+Lời giải:
+**a) Đúng.** Chân phải được khai báo là đầu ra.
+**b) Đúng.** Mỗi trạng thái kéo dài 500 ms.
+**c) Sai.** Chu kì = 500 + 500 = 1000 ms.
+**d) Đúng.** Chu kì còn 500 ms, tần số tăng gấp đôi.
