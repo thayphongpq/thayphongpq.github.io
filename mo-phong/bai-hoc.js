@@ -3,6 +3,9 @@
    xem: 1 là video chọn theo tiêu đề, thầy cô nên xem trước khi dùng. Dùng chung cho trang chủ (thẻ mô phỏng) và từng trang mô phỏng. */
 var GLT_CHUONG = {"10": [[1, 3, "I", "Mở đầu", "Introduction"], [4, 12, "II", "Động học", "Kinematics"], [13, 22, "III", "Động lực học", "Dynamics"], [23, 27, "IV", "Năng lượng, công, công suất", "Energy, work and power"], [28, 30, "V", "Động lượng", "Momentum"], [31, 32, "VI", "Chuyển động tròn", "Circular motion"], [33, 34, "VII", "Biến dạng của vật rắn. Áp suất chất lỏng", "Deformation of solids. Liquid pressure"]], "11": [[1, 7, "I", "Dao động", "Oscillations"], [8, 15, "II", "Sóng", "Waves"], [16, 21, "III", "Điện trường", "Electric field"], [22, 26, "IV", "Dòng điện. Mạch điện", "Electric current. Circuits"]], "12": [[1, 7, "I", "Vật lí nhiệt", "Thermal physics"], [8, 13, "II", "Khí lí tưởng", "Ideal gases"], [14, 20, "III", "Từ trường", "Magnetic field"], [21, 26, "IV", "Vật lí hạt nhân", "Nuclear physics"]]};
 var GLT_VIDEO_THAT = {
+"vl10-thang-may": {"yt": "vH5j8FUnvaU", "ten": "A bathroom scale in an elevator", "xem": 1},
+"vl11-dien-truong-deu": {"yt": "j0K_MX0Hh74", "ten": "Electric field between parallel plates (lecture demo)", "xem": 1},
+"vl12-dong-co-dien": {"yt": "lzxf5JVi2O4", "ten": "Physics lab: a simple electric motor", "xem": 1},
 "vl11-coulomb": {"yt": "5a5mB7HMhHg", "ten": "Testing Coulomb's law with a mass balance", "xem": 1},
 "vl11-tu-dien": {"yt": "NLRIAxnW9CE", "ten": "Charge and discharge a capacitor through a light bulb", "xem": 1},
 "vl11-con-lac-don": {"yt": "WRGZkMbOCVU", "ten": "Simple pendulum practical: measuring the period", "xem": 1},
