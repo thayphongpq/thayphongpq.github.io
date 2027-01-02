@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Mô phỏng khuếch đại thuật toán | Góc Lý - Tin</title><link rel="stylesheet" href="mp.css?v=2"></head>
+<body><header><a href="../#/cong-nghe/12">‹ Công nghệ 12</a><h1>Mạch khuếch đại thuật toán – Công nghệ 12 · Chương 7 · Bài 19, 20</h1></header>
+<main><div class="hop"><canvas id="cv" width="1000" height="380"></canvas>
+<div class="dk"><label><input type="radio" name="kieu" value="dao" checked> Khuếch đại đảo</label><label><input type="radio" name="kieu" value="kdao"> Khuếch đại không đảo</label>
+<label>R1 <input id="r1" type="range" min="1" max="50" value="10"> <span id="v1"></span> kΩ</label>
+<label>R_ht <input id="r2" type="range" min="1" max="200" value="47"> <span id="v2"></span> kΩ</label>
+<label>Biên độ vào <input id="uv" type="range" min="1" max="30" value="5"> <span id="vv"></span> V</label></div>
+<p>Hệ số khuếch đại K = <b id="k"></b> · Biên độ ra lí thuyết: <b id="ul"></b> · Nguồn nuôi ±12 V, đầu ra bão hoà ở khoảng ±11 V: <b id="bh"></b></p>
+<p class="phu">Đường xanh: điện áp vào (hình sin 1 kHz); đường đỏ: điện áp ra. Khuếch đại đảo: U_ra = −(R_ht/R1)·U_vào, ngược pha. Không đảo: U_ra = (1 + R_ht/R1)·U_vào, cùng pha.</p></div></main>
+<script src="mp-op-amp.js?v=1"></script></body></html>

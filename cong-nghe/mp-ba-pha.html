@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Mô phỏng mạch điện ba pha | Góc Lý - Tin</title><link rel="stylesheet" href="mp.css?v=2"></head>
+<body><header><a href="../#/cong-nghe/12">‹ Công nghệ 12</a><h1>Mạch điện xoay chiều ba pha – Công nghệ 12 · Chương 2 · Bài 3</h1></header>
+<main><div class="hop"><canvas id="cv" width="1000" height="420"></canvas>
+<div class="dk"><label><input type="radio" name="noi" value="sao" checked> Tải nối sao (Y)</label><label><input type="radio" name="noi" value="tg"> Tải nối tam giác (Δ)</label>
+<label>Điện áp pha nguồn <input id="up" type="range" min="100" max="240" value="220"> <span id="vup"></span> V</label>
+<label>Điện trở mỗi pha tải <input id="r" type="range" min="10" max="200" value="44"> <span id="vr"></span> Ω</label></div>
+<table id="bang"></table>
+<p class="phu">Nguồn nối sao có dây trung tính. Tải nối sao: U_p = U_d/√3, I_d = I_p. Tải nối tam giác: U_p = U_d, I_d = √3·I_p. Tải thuần điện trở, đối xứng; công suất P = 3·U_p·I_p.</p></div></main>
+<script src="mp-ba-pha.js?v=1"></script></body></html>
