@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 33
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Hệ thống kĩ thuật kín (có phản hồi) khác hệ thống hở ở chỗ
+*A. có tín hiệu phản hồi từ đầu ra về để điều chỉnh.
+B. không có đầu vào.
+C. không có đầu ra.
+D. không dùng điện.
+Lời giải: Hệ thống có phản hồi.
+
+Câu 2. Công nghệ gia công áp lực gồm
+*A. rèn, dập, cán, kéo.
+B. tiện, phay.
+C. hàn, cắt laser.
+D. sơn, mạ.
+Lời giải: Gia công áp lực.
+
+Câu 3. Đường kích thước được vẽ
+*A. song song với đoạn cần ghi kích thước, bằng nét liền mảnh, có mũi tên hai đầu.
+B. vuông góc với đoạn cần ghi.
+C. bằng nét đứt.
+D. bằng nét liền đậm.
+Lời giải: Quy ước đường kích thước.
+
+Câu 4. Trên bản vẽ, ren khuất được vẽ bằng
+*A. nét đứt.
+B. nét liền đậm.
+C. nét gạch chấm.
+D. nét lượn sóng.
+Lời giải: Quy ước ren khuất.
+
+Câu 5. Hồ sơ thiết kế kĩ thuật gồm
+*A. bản vẽ, thuyết minh, kết quả thử nghiệm.
+B. chỉ hoá đơn.
+C. chỉ ảnh chụp.
+D. chỉ danh sách khách hàng.
+Lời giải: Nội dung hồ sơ thiết kế.
+
+Câu 6. Tính chịu mài mòn quan trọng đối với chi tiết
+*A. bánh răng, ổ trục, má phanh.
+B. nhãn dán.
+C. vỏ hộp giấy.
+D. tay nắm nhựa trang trí.
+Lời giải: Chi tiết chịu ma sát.
+
+Câu 7. Chọn chuẩn khi gia công nhằm
+*A. xác định vị trí chi tiết so với dụng cụ cắt.
+B. chọn màu sơn.
+C. tính giá bán.
+D. chọn tên sản phẩm.
+Lời giải: Khái niệm chuẩn gia công.
+
+Câu 8. Công nghệ cắt bằng tia laser có ưu điểm
+*A. chính xác, đường cắt hẹp, cắt được biên dạng phức tạp.
+B. chỉ cắt được gỗ.
+C. rất thô.
+D. không cần điện.
+Lời giải: Ưu điểm cắt laser.
+
+Câu 9. Động cơ đốt trong dùng trong nông nghiệp có ở
+*A. máy cày, máy gặt, máy bơm nước.
+B. tủ lạnh.
+C. ti vi.
+D. máy tính.
+Lời giải: Ứng dụng động cơ đốt trong.
+
+Câu 10. Ở động cơ điêzen, kì nạp hút vào xi lanh
+*A. không khí sạch.
+B. hoà khí xăng.
+C. dầu bôi trơn.
+D. khí thải.
+Lời giải: Điêzen nạp không khí.
+
+Câu 11. Chốt pít-tông nối
+*A. pít-tông với đầu nhỏ thanh truyền.
+B. trục khuỷu với bánh đà.
+C. xupap với trục cam.
+D. bugi với nắp máy.
+Lời giải: Cấu tạo nhóm pít-tông.
+
+Câu 12. Trên xe máy, nhiên liệu được cung cấp theo hai dạng hệ thống là
+*A. bộ chế hoà khí và phun xăng điện tử.
+B. bơm cao áp và vòi phun điêzen.
+C. ắc quy và máy phát.
+D. két nước và quạt.
+Lời giải: Hệ thống nhiên liệu xe máy.
+
+Câu 13. Lốp xe bị non hơi sẽ
+*A. tăng lực cản lăn, tốn nhiên liệu, nhanh mòn.
+B. giảm mòn lốp.
+C. tăng tốc độ tối đa.
+D. tiết kiệm nhiên liệu.
+Lời giải: Ảnh hưởng của áp suất lốp.
+
+Câu 14. Kĩ sư điện tử làm việc trong lĩnh vực
+*A. thiết kế mạch điện tử, thiết bị viễn thông, vi mạch.
+B. trồng rừng.
+C. nấu ăn.
+D. bán lẻ quần áo.
+Lời giải: Nghề điện tử.
+
+Câu 15. Một tải ba pha đối xứng có công suất mỗi pha 1 kW thì công suất tổng là
+A. 1 kW.
+*B. 3 kW.
+C. 1,73 kW.
+D. 0,33 kW.
+Lời giải: P = 3P_p.
+
+Câu 16. Lưới điện phân phối cung cấp điện trực tiếp cho
+*A. hộ tiêu thụ (nhà dân, cơ quan, xưởng nhỏ).
+B. nhà máy phát điện.
+C. trạm 500 kV.
+D. vệ tinh.
+Lời giải: Vai trò lưới phân phối.
+
+Câu 17. Đồng hồ vạn năng có thể đo
+*A. điện áp, dòng điện, điện trở.
+B. khối lượng.
+C. nhiệt độ nước sôi.
+D. tốc độ gió.
+Lời giải: Công dụng đồng hồ vạn năng.
+
+Câu 18. Để đảm bảo an toàn khi dùng bình nóng lạnh, cần
+*A. nối đất, lắp chống giật và tắt trước khi tắm (với loại không có chống giật).
+B. mở nắp bình khi tắm.
+C. dùng dây trần.
+D. bỏ rơ le nhiệt.
+Lời giải: An toàn bình nóng lạnh.
+
+Câu 19. Điện trở có vòng màu vàng – tím – cam – kim nhũ có giá trị
+*A. 47 kΩ ± 5%.
+B. 4,7 kΩ ± 5%.
+C. 470 Ω ± 5%.
+D. 473 Ω ± 5%.
+Lời giải: 4, 7, ×10³ = 47 kΩ.
+
+Câu 20. Thyristor (SCR) dẫn điện khi
+*A. được phân cực thuận và có xung kích vào cực điều khiển G.
+B. phân cực ngược.
+C. không có nguồn.
+D. cực G nối đất mãi.
+Lời giải: Điều kiện mở SCR.
+
+Câu 21. Mạch khuếch đại không đảo có K = 3 với U_vào = 2 V, nguồn ±12 V thì U_ra bằng
+*A. 6 V.
+B. −6 V.
+C. 12 V.
+D. 2 V.
+Lời giải: 3 × 2 = 6 V.
+
+Câu 22. Biểu thức Y = A + B' với A = 0, B = 1 cho giá trị
+A. 1.
+*B. 0.
+C. 2.
+D. không xác định.
+Lời giải: 0 + 0 = 0.
+
+Câu 23. LED 7 đoạn loại anôt chung sáng đoạn khi chân đoạn đó ở mức
+*A. thấp (0).
+B. cao (1).
+C. hở mạch.
+D. 220 V.
+Lời giải: Anôt chung nối dương, catôt đoạn nối mức thấp mới sáng.
+
+Câu 24. Vòng lặp for (int i = 0; i < 5; i++) thực hiện thân vòng lặp
+*A. 5 lần.
+B. 4 lần.
+C. 6 lần.
+D. vô hạn.
+Lời giải: i = 0..4.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về công nghệ và đời sống:
+a) Công nghệ giúp nâng cao chất lượng cuộc sống. (Đ)
+b) Lạm dụng thiết bị điện tử có thể ảnh hưởng đến sức khoẻ. (Đ)
+c) Mọi công nghệ mới đều không có tác động tiêu cực. (S)
+d) Người dùng cần sử dụng công nghệ có trách nhiệm. (Đ)
+Lời giải:
+**a) Đúng.** Tác động tích cực.
+**b) Đúng.** Tác động tiêu cực nếu lạm dụng.
+**c) Sai.** Công nghệ có cả mặt tích cực và tiêu cực.
+**d) Đúng.** Ý thức người dùng.
+
+Câu 2. Về hệ thống phanh ô tô:
+a) Phanh chân (phanh chính) dùng khi xe đang chạy. (Đ)
+b) Phanh tay dùng để giữ xe khi đỗ. (Đ)
+c) Dầu phanh có thể thay bằng nước lã. (S)
+d) Hệ thống phanh có thể dùng dẫn động thuỷ lực hoặc khí nén. (Đ)
+Lời giải:
+**a) Đúng.** Công dụng phanh chính.
+**b) Đúng.** Phanh đỗ.
+**c) Sai.** Nước sôi ở nhiệt độ thấp, gây ăn mòn, mất phanh.
+**d) Đúng.** Xe tải lớn dùng khí nén.
+
+Câu 3. Lưới 380/220 V cấp cho ba nhóm đèn: pha A 1000 W, pha B 1000 W, pha C 500 W (nối sao có trung tính).
+a) Tải không đối xứng. (Đ)
+b) Dòng điện pha A xấp xỉ 4,5 A. (Đ)
+c) Dòng trên dây trung tính bằng 0. (S)
+d) Nếu đứt dây trung tính, điện áp các nhóm đèn có thể lệch, đèn dễ cháy. (Đ)
+Lời giải:
+**a) Đúng.** Công suất các pha khác nhau.
+**b) Đúng.** 1000/220 ≈ 4,5 A.
+**c) Sai.** Tải lệch nên có dòng trung tính.
+**d) Đúng.** Vai trò dây trung tính.
+
+Câu 4. Về nguồn một chiều ổn áp 5 V từ điện lưới:
+a) Có biến áp hạ áp, chỉnh lưu, lọc, ổn áp. (Đ)
+b) IC 7805 giúp giữ điện áp ra khoảng 5 V. (Đ)
+c) Bỏ tụ lọc thì điện áp ra phẳng hơn. (S)
+d) Nguồn này có thể cấp cho Arduino. (Đ)
+Lời giải:
+**a) Đúng.** Sơ đồ khối nguồn.
+**b) Đúng.** Ổn áp tuyến tính.
+**c) Sai.** Không có tụ, điện áp nhấp nhô.
+**d) Đúng.** Arduino dùng 5 V.
