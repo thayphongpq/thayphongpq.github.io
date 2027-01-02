@@ -2,7 +2,7 @@
   "use strict";
   var c = document.getElementById("cv").getContext("2d"), c2 = document.getElementById("cv2").getContext("2d");
   var $ = function (id) { return document.getElementById(id); };
-  var xe = null, t = 0;
+  var xe = null, t = 0, xong = null;
   function so(x, n) { return x.toLocaleString("vi-VN", { maximumFractionDigits: n }); }
   function ve1() {
     var F = Number($("f").value), d1 = Number($("d1").value), d2 = Number($("d2").value);
@@ -36,18 +36,18 @@
   }
   function ve2() {
     var k = tinh(); $("vv").textContent = $("v").value + " km/h";
-    if (!xe) $("kq2").textContent = "Quãng đường phản xạ " + so(k.s1, 1) + " m + quãng đường phanh " + so(k.s2, 1) + " m = quãng đường dừng " + so(k.s, 1) + " m";
+    if (!xe && !xong) $("kq2").textContent = "Quãng đường phản xạ " + so(k.s1, 1) + " m + quãng đường phanh " + so(k.s2, 1) + " m = quãng đường dừng " + so(k.s, 1) + " m";
     c2.clearRect(0, 0, 1000, 220);
-    var kx = 900 / 320; // 320 m trên 900 px
+    var tam = Math.max(40, Math.ceil(k.s * 1.25 / 20) * 20), kx = 900 / tam;
     c2.fillStyle = "#475569"; c2.fillRect(0, 140, 1000, 50); c2.strokeStyle = "#fff"; c2.setLineDash([20, 20]); c2.lineWidth = 3; c2.beginPath(); c2.moveTo(0, 165); c2.lineTo(1000, 165); c2.stroke(); c2.setLineDash([]);
     c2.fillStyle = "#0f172a"; c2.font = "12px Segoe UI, Arial";
-    for (var m = 0; m <= 320; m += 40) { c2.fillRect(40 + m * kx, 190, 1, 8); c2.fillText(m + " m", 30 + m * kx, 212); }
+    for (var m = 0; m <= tam; m += tam / 8) { c2.fillRect(40 + m * kx, 190, 1, 8); c2.fillText(Math.round(m) + " m", 30 + m * kx, 212); }
     // vùng
     c2.fillStyle = "rgba(245,158,11,0.5)"; c2.fillRect(40, 130, k.s1 * kx, 8); c2.fillStyle = "rgba(220,38,38,0.6)"; c2.fillRect(40 + k.s1 * kx, 130, k.s2 * kx, 8);
     c2.fillStyle = "#b45309"; c2.font = "bold 13px Segoe UI, Arial"; c2.fillText("phản xạ", 40, 124); c2.fillStyle = "#dc2626"; c2.fillText("phanh", 40 + k.s1 * kx + 4, 124);
     // chướng ngại
     c2.fillStyle = "#dc2626"; c2.font = "28px Segoe UI, Arial"; c2.fillText("⚠", 40 + k.s * kx + 4, 125);
-    var x = xe ? xe.x : 0;
+    var x = xe ? xe.x : xong !== null ? xong : 0;
     c2.fillStyle = "#2563eb"; c2.fillRect(40 + x * kx - 50, 100, 50, 22); c2.fillRect(40 + x * kx - 40, 86, 28, 16);
     c2.fillStyle = "#0f172a"; c2.beginPath(); c2.arc(40 + x * kx - 40, 124, 6, 0, 7); c2.arc(40 + x * kx - 10, 124, 6, 0, 7); c2.fill();
     if (xe && xe.ph) { c2.fillStyle = "#ef4444"; c2.fillRect(40 + x * kx - 53, 104, 4, 8); }
@@ -59,12 +59,12 @@
       if (xe.t > k.tp) xe.ph = true;
       if (xe.ph) { xe.vt = Math.max(0, xe.vt - k.mu * 9.8 * dt); }
       xe.x += xe.vt * dt;
-      if (xe.vt <= 0) { $("kq2").textContent = "Xe dừng sau " + so(xe.x, 1) + " m, mất " + so(xe.t, 1) + " giây kể từ lúc thấy chướng ngại vật."; xe = null; ve2(); }
+      if (xe.vt <= 0) { $("kq2").textContent = "Xe dừng sau " + so(xe.x, 1) + " m, mất " + so(xe.t, 1) + " giây kể từ lúc thấy chướng ngại vật."; xong = xe.x; xe = null; ve2(); }
     }
     t++; if (xe) ve2(); requestAnimationFrame(buoc);
   }
   ["f", "d1", "d2"].forEach(function (id) { $(id).addEventListener("input", ve1); $(id).addEventListener("change", ve1); });
-  ["v", "mu", "tp"].forEach(function (id) { $(id).addEventListener("input", function () { xe = null; ve2(); }); $(id).addEventListener("change", function () { xe = null; ve2(); }); });
-  $("chay").addEventListener("click", function () { xe = { x: 0, t: 0, vt: tinh().v, ph: false }; $("kq2").textContent = "Người lái đang phản xạ…"; });
+  ["v", "mu", "tp"].forEach(function (id) { $(id).addEventListener("input", function () { xe = null; xong = null; ve2(); }); $(id).addEventListener("change", function () { xe = null; xong = null; ve2(); }); });
+  $("chay").addEventListener("click", function () { xong = null; xe = { x: 0, t: 0, vt: tinh().v, ph: false }; $("kq2").textContent = "Người lái đang phản xạ…"; });
   ve1(); ve2(); buoc();
 })();
