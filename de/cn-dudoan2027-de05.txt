@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 05
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Vai trò nào sau đây KHÔNG phải của kĩ thuật điện trong đời sống và sản xuất?
+A. Cung cấp năng lượng cho máy móc, thiết bị.
+B. Là nền tảng cho tự động hoá sản xuất.
+C. Phục vụ chiếu sáng, sinh hoạt.
+*D. Trực tiếp tạo ra nhiên liệu hoá thạch.
+Lời giải: Kĩ thuật điện sản xuất, truyền tải, sử dụng điện năng; không tạo ra nhiên liệu hoá thạch.
+
+Câu 2. Người thợ điện lắp đặt, sửa chữa hệ thống điện cho các toà nhà làm việc chủ yếu trong lĩnh vực
+A. điện tử viễn thông.
+*B. kĩ thuật điện.
+C. cơ khí chế tạo.
+D. công nghệ thông tin.
+Lời giải: Lắp đặt, vận hành mạng điện thuộc lĩnh vực kĩ thuật điện.
+
+Câu 3. Trong máy phát điện xoay chiều ba pha, ba cuộn dây stato được đặt lệch nhau trong không gian một góc
+A. 60°.
+*B. 120°.
+C. 90°.
+D. 180°.
+Lời giải: Ba cuộn dây đặt lệch 120° nên ba suất điện động lệch pha 120°.
+
+Câu 4. Nguồn ba pha nối hình sao có điện áp dây 380 V. Tải ba pha đối xứng nối tam giác mắc vào nguồn này thì điện áp trên mỗi pha của tải là
+A. 220 V.
+*B. 380 V.
+C. 127 V.
+D. 660 V.
+Lời giải: Tải tam giác nhận điện áp dây: U_p tải = U_d = 380 V.
+
+Câu 5. Trong hệ thống điện quốc gia, trạm biến áp tăng áp thường đặt ở
+*A. gần nhà máy điện.
+B. trong mỗi hộ gia đình.
+C. cuối đường dây phân phối hạ áp.
+D. trong tủ điện của lớp học.
+Lời giải: Điện được tăng áp ngay sau nhà máy để truyền tải đi xa.
+
+Câu 6. Ưu điểm nổi bật của nhà máy thuỷ điện là
+A. không phụ thuộc vào lượng mưa.
+B. xây dựng nhanh, rẻ.
+*C. không phát thải khí nhà kính khi vận hành, giá điện thấp, điều tiết được lũ.
+D. không ảnh hưởng đến môi trường sinh thái.
+Lời giải: Thuỷ điện sạch khi vận hành, giá rẻ; nhưng phụ thuộc thuỷ văn và tác động sinh thái.
+
+Câu 7. Trong mạng điện hạ áp sinh hoạt, thiết bị nào đặt trước (gần nguồn hơn) aptomat tổng của hộ gia đình?
+A. Công tắc đèn.
+B. Ổ cắm.
+*C. Công tơ điện.
+D. Bóng đèn.
+Lời giải: Điện từ lưới qua công tơ rồi mới tới aptomat tổng và các nhánh.
+
+Câu 8. Aptomat có dòng định mức 20 A dùng cho mạch ổ cắm. Thiết bị nào sau đây có thể làm aptomat tác động khi cắm chung vào mạch này (điện áp 220 V)?
+A. Một bóng LED 20 W.
+B. Một quạt 60 W và một ti vi 100 W.
+*C. Một bếp từ 2200 W, một ấm siêu tốc 2200 W và một bàn là 1000 W dùng cùng lúc.
+D. Một sạc điện thoại 10 W.
+Lời giải: I = 5400/220 ≈ 24,5 A > 20 A nên aptomat ngắt do quá tải; các trường hợp khác dòng rất nhỏ.
+
+Câu 9. Biện pháp nào sau đây giúp tiết kiệm điện năng hiệu quả nhất cho hệ thống chiếu sáng?
+A. Thay đèn LED bằng đèn sợi đốt.
+*B. Thay đèn sợi đốt bằng đèn LED có cùng độ sáng.
+C. Bật đèn cả ngày.
+D. Dùng nhiều bóng công suất nhỏ hơn thay vì một bóng.
+Lời giải: Đèn LED có hiệu suất phát sáng cao hơn nhiều so với đèn sợi đốt.
+
+Câu 10. Điện trở có vòng màu đỏ – đỏ – nâu – nhũ vàng có trị số
+A. 22 Ω.
+*B. 220 Ω.
+C. 2,2 kΩ.
+D. 22 kΩ.
+Lời giải: Đỏ 2, đỏ 2, nâu ×10 → 220 Ω, sai số ±5 %.
+
+Câu 11. Trên vỏ tụ điện ghi 470 µF – 25 V. Số 25 V cho biết
+A. điện áp tối thiểu để tụ hoạt động.
+*B. điện áp lớn nhất cho phép đặt vào tụ.
+C. điện áp nguồn của mạch luôn bằng 25 V.
+D. dung kháng của tụ là 25 Ω.
+Lời giải: Đó là điện áp định mức; vượt quá tụ có thể bị đánh thủng.
+
+Câu 12. Transistor NPN dẫn điện (ở chế độ khoá) khi
+A. cực B được nối xuống âm nguồn.
+*B. cực B được cấp điện áp dương đủ lớn so với cực E.
+C. cực C hở mạch.
+D. cực E nối dương nguồn, C nối âm.
+Lời giải: NPN cần U_BE dương (khoảng 0,6–0,7 V với silic) để dẫn.
+
+Câu 13. Tín hiệu tương tự là tín hiệu
+*A. biến thiên liên tục theo thời gian.
+B. chỉ có hai mức 0 và 1.
+C. luôn không đổi.
+D. chỉ có trong máy tính.
+Lời giải: Ví dụ tín hiệu âm thanh từ micro.
+
+Câu 14. Mạch khuếch đại đảo có hệ số khuếch đại −20, R_1 = 1 kΩ. Điện trở hồi tiếp R_ht bằng
+A. 2 kΩ.
+B. 21 kΩ.
+*C. 20 kΩ.
+D. 19 kΩ.
+Lời giải: |K| = R_ht/R_1 = 20 → R_ht = 20 kΩ.
+
+Câu 15. Bảng chân lí: A = 0, B = 0 → Y = 0; A = 0, B = 1 → Y = 1; A = 1, B = 0 → Y = 1; A = 1, B = 1 → Y = 0. Đây là cổng
+A. OR.
+B. AND.
+C. NAND.
+*D. XOR.
+Lời giải: Ra 1 khi hai đầu vào khác nhau: cổng XOR.
+
+Câu 16. Có thể tạo cổng NOT từ một cổng NAND hai đầu vào bằng cách
+*A. nối chung hai đầu vào với nhau.
+B. để hở một đầu vào.
+C. nối đầu ra về đầu vào.
+D. không thể tạo được.
+Lời giải: NAND(A, A) = NOT(A·A) = Ā.
+
+Câu 17. Trong các mạch sau, mạch nào là mạch dãy?
+A. Mạch giải mã hiển thị LED 7 đoạn.
+B. Mạch cộng hai bit.
+*C. Mạch đếm nhị phân dùng flip-flop.
+D. Mạch mã hoá bàn phím.
+Lời giải: Mạch đếm cần phần tử nhớ flip-flop.
+
+Câu 18. Bo mạch Arduino Uno nối với máy tính để nạp chương trình thông qua
+A. cổng HDMI.
+*B. cáp USB.
+C. thẻ nhớ SD.
+D. tín hiệu hồng ngoại.
+Lời giải: Chương trình được biên dịch và nạp qua cáp USB.
+
+Câu 19. Thân máy và nắp máy của động cơ đốt trong có nhiệm vụ
+A. biến nhiệt năng thành cơ năng.
+*B. làm giá lắp đặt cho các cơ cấu, hệ thống và cùng với pít-tông tạo thành buồng cháy.
+C. phân phối nhiên liệu cho các xi lanh.
+D. đánh lửa hỗn hợp cháy.
+Lời giải: Thân máy, nắp máy là giá đỡ các bộ phận, nắp máy cùng xi lanh, đỉnh pít-tông tạo buồng cháy.
+
+Câu 20. Xéc-măng lắp trên pít-tông có tác dụng
+A. tăng khối lượng pít-tông.
+*B. làm kín buồng cháy và ngăn dầu bôi trơn lọt vào buồng cháy.
+C. nối pít-tông với thanh truyền.
+D. điều khiển đóng mở xupap.
+Lời giải: Xéc-măng khí làm kín, xéc-măng dầu gạt dầu.
+
+Câu 21. Li hợp trên ô tô có nhiệm vụ
+*A. nối và ngắt truyền động từ động cơ tới hộp số.
+B. thay đổi hướng chuyển động của ô tô.
+C. giảm chấn khi xe đi qua đường xấu.
+D. dừng xe.
+Lời giải: Li hợp ngắt truyền động khi sang số, khởi hành.
+
+Câu 22. Phôi đúc trong khuôn cát thường có đặc điểm nào sau đây?
+A. Độ chính xác rất cao, không cần gia công thêm.
+*B. Có thể tạo hình phức tạp nhưng độ chính xác, độ nhẵn bề mặt thấp, thường phải gia công cắt gọt thêm.
+C. Chỉ đúc được kim loại có nhiệt độ nóng chảy thấp.
+D. Không có rỗ khí.
+Lời giải: Đúc khuôn cát rẻ, hình dạng phức tạp nhưng kém chính xác.
+
+Câu 23. Bản vẽ lắp khác bản vẽ chi tiết ở chỗ bản vẽ lắp có thêm
+A. khung tên.
+B. kích thước.
+*C. bảng kê các chi tiết và thể hiện vị trí tương quan giữa các chi tiết.
+D. hình biểu diễn.
+Lời giải: Bản vẽ lắp có bảng kê; cả hai đều có khung tên, kích thước, hình biểu diễn.
+
+Câu 24. Yếu tố nhân trắc học trong thiết kế kĩ thuật quan tâm đến
+A. giá thành vật liệu.
+*B. kích thước, tư thế cơ thể người sử dụng sản phẩm.
+C. màu sắc sản phẩm.
+D. quy định pháp luật.
+Lời giải: Nhân trắc giúp sản phẩm vừa vặn, dễ dùng với người sử dụng.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Nhà máy điện A dùng than đá, nhà máy B dùng năng lượng mặt trời, nhà máy C là thuỷ điện.
+a) Nhà máy A và C đều dùng tuabin quay máy phát điện. (Đ)
+b) Nhà máy B biến đổi quang năng thành điện năng nhờ pin quang điện. (Đ)
+c) Nhà máy A không phát thải khí CO₂ khi vận hành. (S)
+d) Công suất của nhà máy B ổn định cả ngày lẫn đêm. (S)
+Lời giải:
+**a) Đúng.** Nhiệt điện dùng tuabin hơi, thuỷ điện dùng tuabin nước.
+**b) Đúng.** Pin quang điện biến đổi trực tiếp quang năng thành điện năng.
+**c) Sai.** Đốt than thải nhiều CO₂.
+**d) Sai.** Ban đêm không có nắng, công suất bằng 0 nếu không có lưu trữ.
+
+Câu 2. Cho mạch gồm nguồn 9 V, điện trở R và đèn LED đỏ mắc nối tiếp. LED cần dòng khoảng 20 mA, điện áp rơi trên LED khoảng 2 V.
+a) LED phải được mắc sao cho anode nối phía cực dương nguồn. (Đ)
+b) Giá trị điện trở phù hợp xấp xỉ 350 Ω. (Đ)
+c) Bỏ điện trở R để LED sáng hơn mà vẫn an toàn lâu dài. (S)
+d) Nếu đảo chiều LED, LED vẫn sáng nhưng yếu hơn. (S)
+Lời giải:
+**a) Đúng.** LED là diode, phân cực thuận mới sáng.
+**b) Đúng.** R = (9 − 2)/0,02 = 350 Ω (chọn điện trở chuẩn 330 Ω hoặc 390 Ω).
+**c) Sai.** Không có điện trở hạn dòng, dòng quá lớn làm hỏng LED.
+**d) Sai.** Phân cực ngược LED không sáng.
+
+Câu 3. Về hệ thống làm mát bằng nước của động cơ đốt trong:
+a) Bơm nước tạo dòng nước tuần hoàn qua áo nước của động cơ. (Đ)
+b) Khi động cơ mới khởi động, van hằng nhiệt mở hoàn toàn cho nước qua két làm mát. (S)
+c) Quạt gió giúp tăng khả năng toả nhiệt ở két nước. (Đ)
+d) Thiếu nước làm mát có thể làm động cơ quá nóng, bó kẹt pít-tông. (Đ)
+Lời giải:
+**a) Đúng.** Bơm nước tạo tuần hoàn cưỡng bức.
+**b) Sai.** Khi động cơ còn nguội, van hằng nhiệt đóng để nước không qua két, giúp động cơ nhanh đạt nhiệt độ làm việc.
+**c) Đúng.** Quạt hút gió qua két.
+**d) Đúng.** Quá nhiệt làm giãn nở, kẹt pít-tông, hỏng gioăng nắp máy.
+
+Câu 4. Một nhóm học sinh thiết kế mạch tự bật đèn hành lang khi trời tối dùng quang trở và Arduino.
+a) Quang trở có điện trở giảm khi ánh sáng chiếu vào tăng. (Đ)
+b) Tín hiệu từ quang trở được đưa vào chân tương tự (ví dụ A0) để đọc bằng analogRead. (Đ)
+c) Đèn 220 V có thể nối trực tiếp vào chân số của Arduino để điều khiển. (S)
+d) Có thể dùng mô-đun rơ le để Arduino đóng cắt đèn 220 V an toàn. (Đ)
+Lời giải:
+**a) Đúng.** Đó là đặc tính của quang trở.
+**b) Đúng.** Điện áp cầu phân áp thay đổi liên tục nên đọc bằng chân tương tự.
+**c) Sai.** Chân Arduino chỉ 5 V, dòng vài chục mA; nối 220 V gây hỏng và nguy hiểm.
+**d) Đúng.** Rơ le cách li mạch điều khiển 5 V với mạch động lực 220 V.
