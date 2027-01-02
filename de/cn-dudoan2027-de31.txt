@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 31
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Sản phẩm nào sau đây là thành tựu của công nghệ điều khiển và tự động hoá?
+*A. Robot hút bụi tự động.
+B. Cái cuốc.
+C. Chiếc chổi tre.
+D. Cái nồi đất.
+Lời giải: Thiết bị tự động.
+
+Câu 2. Quản lí chất thải công nghiệp đúng cách giúp
+*A. bảo vệ môi trường và sức khoẻ cộng đồng.
+B. tăng ô nhiễm.
+C. tăng chi phí xã hội do bệnh tật.
+D. không có tác dụng.
+Lời giải: Công nghệ và môi trường.
+
+Câu 3. Tỉ lệ nào là tỉ lệ thu nhỏ?
+*A. 1 : 5.
+B. 5 : 1.
+C. 1 : 1.
+D. 2 : 1.
+Lời giải: Tử nhỏ hơn mẫu.
+
+Câu 4. Trong bản vẽ nhà, mặt bằng là
+*A. hình cắt bằng đi qua cửa sổ, nhìn từ trên xuống.
+B. hình chiếu mặt ngoài của nhà.
+C. hình cắt đứng.
+D. bản vẽ điện.
+Lời giải: Khái niệm mặt bằng.
+
+Câu 5. Yếu tố ảnh hưởng đến thiết kế kĩ thuật gồm
+*A. sản phẩm, công nghệ, tài chính, người sử dụng.
+B. chỉ màu sắc.
+C. chỉ thời tiết.
+D. chỉ sở thích người thiết kế.
+Lời giải: Các yếu tố ảnh hưởng.
+
+Câu 6. Để làm dụng cụ cắt gọt (dao tiện) người ta dùng vật liệu
+*A. thép gió, hợp kim cứng.
+B. nhôm.
+C. đồng thau.
+D. nhựa PVC.
+Lời giải: Vật liệu dụng cụ cắt cần rất cứng.
+
+Câu 7. Dung sai là
+*A. phạm vi sai lệch cho phép của kích thước.
+B. màu vẽ.
+C. tỉ lệ bản vẽ.
+D. tên vật liệu.
+Lời giải: Khái niệm dung sai.
+
+Câu 8. Ứng dụng trí tuệ nhân tạo trong cơ khí là
+*A. kiểm tra lỗi sản phẩm bằng camera và AI.
+B. thay dầu thủ công.
+C. gõ búa bằng tay.
+D. đọc bản vẽ giấy.
+Lời giải: AI trong sản xuất.
+
+Câu 9. Động cơ đốt trong được phân loại theo số hành trình pít-tông trong một chu trình gồm
+*A. động cơ 2 kì và động cơ 4 kì.
+B. động cơ xăng và điêzen.
+C. động cơ 1 và 4 xi lanh.
+D. động cơ làm mát bằng nước và gió.
+Lời giải: Phân loại theo số kì.
+
+Câu 10. Ở kì nổ, pít-tông chuyển động
+*A. từ ĐCT xuống ĐCD do áp suất khí cháy.
+B. từ ĐCD lên ĐCT.
+C. đứng yên.
+D. quay tròn.
+Lời giải: Kì sinh công.
+
+Câu 11. Cơ cấu trục khuỷu – thanh truyền gồm nhóm
+*A. pít-tông, thanh truyền, trục khuỷu.
+B. bugi, bô bin.
+C. két nước, quạt.
+D. lốp, vành.
+Lời giải: Thành phần cơ cấu.
+
+Câu 12. Hệ thống cung cấp nhiên liệu của động cơ điêzen có bộ phận quan trọng là
+*A. bơm cao áp và vòi phun.
+B. bugi.
+C. bộ chế hoà khí.
+D. bô bin.
+Lời giải: Điêzen phun nhiên liệu áp suất cao.
+
+Câu 13. Nếu giảm chấn ô tô hỏng thì
+*A. xe nhún nảy nhiều, kém êm và kém an toàn.
+B. xe chạy êm hơn.
+C. tiết kiệm nhiên liệu hơn.
+D. không ảnh hưởng.
+Lời giải: Vai trò giảm chấn.
+
+Câu 14. Công nghệ điện – cơ chuyển hoá
+*A. điện năng thành cơ năng (ví dụ động cơ điện).
+B. cơ năng thành quang năng.
+C. hoá năng thành nhiệt năng.
+D. quang năng thành hoá năng.
+Lời giải: Công nghệ điện – cơ.
+
+Câu 15. Lưới 380/220 V; tải một pha 220 V được nối
+*A. giữa một dây pha và dây trung tính.
+B. giữa hai dây pha.
+C. giữa dây trung tính và đất.
+D. giữa ba dây pha.
+Lời giải: Tải một pha dùng điện áp pha.
+
+Câu 16. Nguồn điện nào là năng lượng tái tạo?
+*A. Điện mặt trời.
+B. Nhiệt điện than.
+C. Nhiệt điện dầu.
+D. Nhiệt điện khí.
+Lời giải: Năng lượng tái tạo.
+
+Câu 17. Trong mạch điện chiếu sáng, công tắc phải được mắc
+*A. trên dây pha, nối tiếp với đèn.
+B. trên dây trung tính.
+C. song song với đèn.
+D. nối thẳng xuống đất.
+Lời giải: An toàn khi thay bóng.
+
+Câu 18. Cách làm nào giúp tiết kiệm điện khi dùng điều hoà?
+*A. Đặt nhiệt độ khoảng 26–28 °C, đóng kín cửa, vệ sinh lưới lọc.
+B. Đặt 16 °C quanh năm.
+C. Mở cửa sổ khi đang chạy.
+D. Không bao giờ vệ sinh.
+Lời giải: Sử dụng điều hoà tiết kiệm.
+
+Câu 19. Điện trở mắc nối tiếp R₁ = 100 Ω, R₂ = 220 Ω có điện trở tương đương
+A. 120 Ω.
+*B. 320 Ω.
+C. 68,75 Ω.
+D. 22 000 Ω.
+Lời giải: R = R₁ + R₂.
+
+Câu 20. Opto (bộ ghép quang) dùng để
+*A. cách li điện giữa mạch điều khiển và mạch công suất.
+B. khuếch đại âm thanh.
+C. phát sóng radio.
+D. đo nhiệt độ.
+Lời giải: Công dụng opto.
+
+Câu 21. Op-amp lí tưởng có trở kháng vào
+*A. rất lớn (coi như vô cùng).
+B. bằng 0.
+C. bằng 1 Ω.
+D. bằng trở kháng ra.
+Lời giải: Đặc điểm op-amp lí tưởng.
+
+Câu 22. Bảng chân lí cổng OR 2 đầu vào có bao nhiêu trường hợp đầu ra bằng 0?
+*A. 1.
+B. 2.
+C. 3.
+D. 4.
+Lời giải: Chỉ khi A = B = 0.
+
+Câu 23. Mạch điện tử số xử lí tín hiệu có ưu điểm
+*A. ít bị nhiễu, dễ lưu trữ, xử lí bằng máy tính.
+B. luôn liên tục theo thời gian.
+C. không thể lưu trữ.
+D. dễ bị nhiễu hơn tín hiệu tương tự.
+Lời giải: Ưu điểm tín hiệu số.
+
+Câu 24. Giá trị PWM analogWrite(9, 127) cho độ rộng xung khoảng
+*A. 50%.
+B. 100%.
+C. 0%.
+D. 12,7%.
+Lời giải: 127/255 ≈ 50%.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về nghề nghiệp trong lĩnh vực cơ khí:
+a) Kĩ sư chế tạo máy thiết kế, chế tạo máy và thiết bị. (Đ)
+b) Thợ vận hành máy CNC cần đọc được bản vẽ kĩ thuật. (Đ)
+c) Nghề cơ khí không cần tuân thủ an toàn lao động. (S)
+d) Kĩ thuật viên bảo trì giúp máy móc hoạt động ổn định. (Đ)
+Lời giải:
+**a) Đúng.** Nhiệm vụ kĩ sư chế tạo máy.
+**b) Đúng.** Yêu cầu nghề.
+**c) Sai.** An toàn là bắt buộc.
+**d) Đúng.** Vai trò bảo trì.
+
+Câu 2. Về động cơ 2 kì và 4 kì:
+a) Động cơ 2 kì có kết cấu đơn giản hơn. (Đ)
+b) Động cơ 4 kì thường tiết kiệm nhiên liệu hơn. (Đ)
+c) Động cơ 2 kì có quá trình thải sạch hơn động cơ 4 kì. (S)
+d) Với cùng kích thước, động cơ 2 kì có thể cho công suất lớn hơn. (Đ)
+Lời giải:
+**a) Đúng.** Không có xupap, trục cam.
+**b) Đúng.** Ít hao hụt hoà khí.
+**c) Sai.** 2 kì thải kém sạch, có hoà khí lọt ra.
+**d) Đúng.** Mỗi vòng quay có một lần nổ.
+
+Câu 3. Tải ba pha đối xứng gồm ba cuộn dây, mỗi cuộn định mức 220 V, lưới 380/220 V.
+a) Các cuộn dây phải nối hình sao. (Đ)
+b) Nếu nối tam giác, mỗi cuộn chịu 380 V, có thể bị hỏng. (Đ)
+c) Nối sao thì điện áp mỗi cuộn là 380 V. (S)
+d) Nối sao có dây trung tính giúp giữ điện áp pha ổn định khi tải lệch. (Đ)
+Lời giải:
+**a) Đúng.** U_p lưới = 220 V.
+**b) Đúng.** Quá áp.
+**c) Sai.** Nối sao: 220 V.
+**d) Đúng.** Vai trò dây trung tính.
+
+Câu 4. Về mạch cảnh báo nhiệt độ dùng op-amp so sánh:
+a) Một đầu vào nối cảm biến, đầu vào kia nối điện áp ngưỡng. (Đ)
+b) Khi điện áp cảm biến vượt ngưỡng, đầu ra đổi trạng thái. (Đ)
+c) Op-amp so sánh cần mạch hồi tiếp âm để khuếch đại tuyến tính. (S)
+d) Đầu ra có thể điều khiển còi qua transistor. (Đ)
+Lời giải:
+**a) Đúng.** Cấu trúc mạch so sánh.
+**b) Đúng.** Nguyên lí.
+**c) Sai.** Mạch so sánh làm việc ở vùng bão hoà, không cần hồi tiếp âm.
+**d) Đúng.** Khuếch đại dòng để kéo còi.
