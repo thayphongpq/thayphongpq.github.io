@@ -1,0 +1,218 @@
+ĐỀ DỰ ĐOÁN THI TỐT NGHIỆP THPT NĂM 2027 - CÔNG NGHỆ (ĐỊNH HƯỚNG CÔNG NGHIỆP) - ĐỀ SỐ 15
+Thời gian: 50
+
+PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn
+
+Câu 1. Sản phẩm nào sau đây là kết quả của công nghệ điện – cơ?
+A. Bóng đèn LED.
+*B. Quạt điện.
+C. Pin mặt trời.
+D. Tấm kính.
+Lời giải: Quạt điện biến điện năng thành cơ năng.
+
+Câu 2. Hệ thống đèn giao thông tự động chuyển màu theo thời gian đặt trước là hệ thống kĩ thuật
+*A. mạch hở (không có phản hồi từ đầu ra).
+B. mạch kín có cảm biến lưu lượng xe.
+C. không có đầu vào.
+D. chỉ có đầu ra.
+Lời giải: Chuyển màu theo thời gian cố định, không đo đầu ra để điều chỉnh.
+
+Câu 3. Trên bản vẽ, đường kích thước được vẽ bằng nét
+A. liền đậm.
+*B. liền mảnh, có mũi tên ở hai đầu.
+C. đứt mảnh.
+D. gạch chấm đậm.
+Lời giải: Đường kích thước và đường gióng vẽ nét liền mảnh.
+
+Câu 4. Trong bản vẽ lắp, bảng kê ghi
+A. chỉ tên người vẽ.
+*B. số thứ tự, tên gọi, số lượng, vật liệu của các chi tiết.
+C. kích thước từng chi tiết.
+D. giá tiền sản phẩm.
+Lời giải: Nội dung của bảng kê.
+
+Câu 5. Quy trình thiết kế kĩ thuật được mô tả là quá trình lặp vì
+A. chỉ làm một lần.
+*B. sau thử nghiệm, nếu chưa đạt thì quay lại các bước trước để cải tiến.
+C. luôn làm hai lần.
+D. không cần thử nghiệm.
+Lời giải: Lặp lại đến khi đạt tiêu chí.
+
+Câu 6. Vật liệu cao su thường dùng làm gioăng, đệm vì
+*A. có tính đàn hồi, làm kín và giảm chấn tốt.
+B. dẫn điện tốt.
+C. cứng hơn thép.
+D. chịu nhiệt trên 1000 °C.
+Lời giải: Cao su đàn hồi, làm kín.
+
+Câu 7. Khoan là phương pháp gia công tạo
+*A. lỗ trên chi tiết.
+B. mặt phẳng lớn.
+C. ren ngoài.
+D. vật đúc.
+Lời giải: Mũi khoan quay và tiến để tạo lỗ.
+
+Câu 8. An toàn lao động trong xưởng cơ khí yêu cầu
+A. mặc quần áo rộng, đeo trang sức khi đứng máy.
+*B. mặc quần áo gọn gàng, buộc tóc, đeo kính bảo hộ, tuân thủ nội quy vận hành máy.
+C. để dụng cụ bừa bãi.
+D. vận hành máy khi chưa được hướng dẫn.
+Lời giải: Quần áo rộng, tóc dài có thể bị cuốn vào máy.
+
+Câu 9. Bộ phận nào của động cơ đốt trong có nhiệm vụ tích trữ năng lượng, giúp trục khuỷu quay đều?
+A. Xupap.
+*B. Bánh đà.
+C. Bugi.
+D. Bơm nước.
+Lời giải: Bánh đà tích năng ở kì sinh công, giải phóng ở các kì khác.
+
+Câu 10. Ở động cơ 4 kì, tỉ số nén của động cơ xăng thường khoảng
+*A. 6 – 12.
+B. 14 – 22.
+C. 1 – 2.
+D. 40 – 50.
+Lời giải: Động cơ xăng ε khoảng 6–12; diesel khoảng 14–22.
+
+Câu 11. Hệ thống làm mát bằng không khí thường dùng cánh tản nhiệt đúc liền trên
+A. trục khuỷu.
+*B. thân xi lanh và nắp máy.
+C. bánh xe.
+D. hộp số.
+Lời giải: Cánh tản nhiệt tăng diện tích toả nhiệt ra không khí.
+
+Câu 12. Nhiệm vụ của hệ thống treo KHÔNG bao gồm
+A. đỡ thân xe trên cầu xe.
+B. giảm chấn, dập dao động.
+*C. thay đổi tỉ số truyền.
+D. đảm bảo bánh xe bám đường.
+Lời giải: Thay đổi tỉ số truyền là nhiệm vụ của hộp số.
+
+Câu 13. Đèn cảnh báo ABS sáng liên tục trên bảng đồng hồ khi xe chạy cho biết
+A. xe đang chạy đúng tốc độ.
+*B. hệ thống ABS có thể gặp lỗi, cần kiểm tra.
+C. xăng đầy bình.
+D. đèn pha đang bật.
+Lời giải: Đèn ABS sáng khi hệ thống phát hiện lỗi.
+
+Câu 14. Ba suất điện động của máy phát ba pha có
+*A. cùng biên độ, cùng tần số, lệch pha 120°.
+B. khác biên độ, cùng pha.
+C. cùng pha, khác tần số.
+D. lệch pha 90°.
+Lời giải: Đặc điểm nguồn ba pha đối xứng.
+
+Câu 15. Tải ba pha đối xứng nối tam giác, mỗi pha 76 Ω, vào lưới 380 V (điện áp dây). Công suất tải là
+A. 1,9 kW.
+*B. 5,7 kW.
+C. 3,3 kW.
+D. 9,9 kW.
+Lời giải: I_p = 380/76 = 5 A; P = 3 × 380 × 5 = 5700 W.
+
+Câu 16. Sản xuất điện năng từ năng lượng thuỷ triều thuộc nhóm
+*A. năng lượng tái tạo.
+B. năng lượng hoá thạch.
+C. năng lượng hạt nhân.
+D. năng lượng hoá học.
+Lời giải: Thuỷ triều là nguồn tái tạo.
+
+Câu 17. Cấu trúc chung của hệ thống điện trong gia đình gồm
+*A. nguồn điện (sau công tơ), thiết bị đóng cắt – bảo vệ, dây dẫn, các mạch nhánh và đồ dùng điện.
+B. chỉ có bóng đèn.
+C. chỉ có công tơ.
+D. máy biến áp và nhà máy điện.
+Lời giải: Các thành phần chính của hệ thống điện gia đình.
+
+Câu 18. Giảm tiêu thụ điện giờ cao điểm giúp
+A. tăng giá điện.
+*B. giảm áp lực cho hệ thống điện, giảm nguy cơ quá tải và thiếu điện.
+C. tăng hao phí truyền tải.
+D. không có tác dụng.
+Lời giải: Dùng điện hợp lí giờ cao điểm giúp hệ thống ổn định.
+
+Câu 19. Điện trở có giá trị thay đổi được bằng cách xoay núm gọi là
+A. điện trở nhiệt.
+*B. biến trở (chiết áp).
+C. quang trở.
+D. điện trở cầu chì.
+Lời giải: Biến trở dùng để điều chỉnh âm lượng, độ sáng.
+
+Câu 20. Kí hiệu LED trên sơ đồ khác diode thường ở chỗ
+A. không có tam giác.
+*B. có thêm mũi tên hướng ra ngoài biểu thị phát sáng.
+C. có ba chân.
+D. có hình tròn bên trong.
+Lời giải: Mũi tên hướng ra: phát sáng; hướng vào: linh kiện thu sáng (photodiode).
+
+Câu 21. Mạch khuếch đại âm thanh trong loa vi tính thuộc
+*A. điện tử tương tự.
+B. điện tử số.
+C. mạch chỉnh lưu.
+D. mạch đếm.
+Lời giải: Tín hiệu âm thanh là tín hiệu tương tự.
+
+Câu 22. Bảng chân lí cổng AND hai đầu vào có bao nhiêu dòng (tổ hợp đầu vào)?
+A. 2.
+*B. 4.
+C. 8.
+D. 16.
+Lời giải: 2 đầu vào → 2² = 4 tổ hợp.
+
+Câu 23. Thiết bị nào sau đây KHÔNG dùng vi điều khiển?
+A. Lò vi sóng có màn hình cài đặt.
+B. Máy giặt tự động.
+*C. Cái kéo cắt giấy.
+D. Điều khiển từ xa ti vi.
+Lời giải: Kéo là dụng cụ cơ khí đơn giản.
+
+Câu 24. Trong chương trình Arduino, câu lệnh if (giatri < 300) { digitalWrite(13, HIGH); } có nghĩa
+A. luôn bật LED chân 13.
+*B. bật LED ở chân 13 khi giá trị đọc được nhỏ hơn 300.
+C. tắt LED khi giá trị nhỏ hơn 300.
+D. đọc chân 13.
+Lời giải: Lệnh điều kiện if.
+
+PHẦN II. Câu trắc nghiệm đúng sai
+
+Câu 1. Về ngành nghề kĩ thuật, công nghệ:
+a) Kĩ sư cơ khí thường tham gia thiết kế, tính toán máy móc. (Đ)
+b) Thợ điện cần nắm vững các quy định an toàn điện. (Đ)
+c) Nghề kĩ thuật không cần kĩ năng sử dụng máy tính. (S)
+d) Thị trường lao động ngày càng cần nhân lực kĩ thuật có kĩ năng số. (Đ)
+Lời giải:
+**a) Đúng.** Công việc của kĩ sư cơ khí.
+**b) Đúng.** Yêu cầu bắt buộc.
+**c) Sai.** Hầu hết nghề kĩ thuật hiện nay dùng máy tính, phần mềm.
+**d) Đúng.** Xu hướng chuyển đổi số.
+
+Câu 2. Một mạch đèn cầu thang dùng hai công tắc ba cực K1, K2.
+a) Khi K1 và K2 cùng nối vào một dây liên lạc thì đèn sáng. (Đ)
+b) Bấm đổi trạng thái bất kì một công tắc sẽ làm đèn đổi trạng thái (sáng ↔ tắt). (Đ)
+c) Đèn chỉ tắt khi cả hai công tắc cùng bấm đồng thời. (S)
+d) Công tắc K1 phải nối với dây pha (qua aptomat). (Đ)
+Lời giải:
+**a) Đúng.** Mạch kín qua dây liên lạc chung.
+**b) Đúng.** Đó là đặc điểm mạch đảo chiều.
+**c) Sai.** Bấm một công tắc đã đổi trạng thái đèn.
+**d) Đúng.** Công tắc đặt trên dây pha.
+
+Câu 3. Về động cơ đốt trong:
+a) Động cơ xăng dùng bugi để đốt cháy hỗn hợp. (Đ)
+b) Động cơ diesel thường có hiệu suất cao hơn động cơ xăng cùng cỡ. (Đ)
+c) Pít-tông chuyển động quay tròn liên tục trong xi lanh. (S)
+d) Thân máy có thể đúc liền với các xi lanh. (Đ)
+Lời giải:
+**a) Đúng.** Đánh lửa cưỡng bức.
+**b) Đúng.** Tỉ số nén cao hơn nên hiệu suất cao hơn.
+**c) Sai.** Pít-tông chuyển động tịnh tiến lên xuống.
+**d) Đúng.** Thân xi lanh – cacte có thể đúc liền.
+
+Câu 4. Cho mạch gồm nguồn 5 V, điện trở 1 kΩ nối tiếp quang trở; điểm giữa nối chân A0 của Arduino (điện trở 1 kΩ nối với GND, quang trở nối với 5 V).
+a) Khi trời sáng, điện trở quang trở giảm nên điện áp ở A0 tăng. (Đ)
+b) Khi quang trở có điện trở 1 kΩ, điện áp ở A0 là 2,5 V. (Đ)
+c) Khi quang trở có điện trở 4 kΩ, giá trị analogRead(A0) xấp xỉ 512. (S)
+d) Có thể dùng giá trị đọc được để bật đèn khi trời tối. (Đ)
+Lời giải:
+**a) Đúng.** U_A0 = 5·1/(1 + R_q); R_q giảm thì U tăng.
+**b) Đúng.** U = 5 × 1/2 = 2,5 V.
+**c) Sai.** U = 5 × 1/5 = 1 V → analogRead ≈ 1023/5 ≈ 205.
+**d) Đúng.** So sánh với ngưỡng để điều khiển đèn.
